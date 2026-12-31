@@ -1,232 +1,171 @@
 ---
 title: Chiếc xe cuối cùng
+form: 2
+quote: "Năm viên, không kéo. Bảy viên, không kéo. Tôi là lừa chứ có phải cái cân đâu mà thêm bớt."
+by: "Con lừa, theo lời dịch của bác thợ đá"
 ---
 
-::: sofar
-**Chuyện đã qua.** Bức tường bên cánh cổng thứ tám phải đứng được trước khi băng giá đến vào đêm thứ Bảy. Hàng đá chân đã nằm yên, và một cây thước chia vừa từng hòn trong đó, kể cả hòn chẳng ai nhìn thấy. Hàng đá chân thứ hai thì còn thiếu bốn mươi bảy hòn. Bác đánh xe sẽ chở đá từ đống dưới chân đồi lên, và bác Jorvane đã dặn trước rằng ông ấy chẳng làm cái gì nửa vời.
+Con lừa trong bãi của bác thợ đá chỉ biết một con số, đó là sáu. Xe chở sáu viên thì lừa tự cất bước. Chở bảy viên thì lừa ngồi bệt xuống. Chở năm viên thì lừa ngoái đầu lại, nhìn cho đến khi người ta phải ngượng. Thế nên xe nào bác cũng xếp đúng sáu viên, đến lúc không xếp đầy được xe nào nữa thì chỗ đá còn lại nằm trên mặt đất, cạnh cổng.
+
+Sáng nọ có $47$ viên phải chuyển ra chân cầu, và giáo sư Abel nhận việc dắt lừa. Alice, Oliver và bác thợ đá cùng tính xem phải chở mấy chuyến, rồi trước khi đi ăn sáng, mỗi người treo một tờ phiếu lên cổng.
+
+| Phiếu của | Số xe đầy | Số viên còn lại | Cộng lại |
+|---|---:|---:|---|
+| Alice | $7$ | $5$ | $7\cdot6+5=47$ |
+| Oliver | $6$ | $11$ | $6\cdot6+11=47$ |
+| bác thợ đá | $8$ | $-1$ | $8\cdot6-1=47$ |
+
+Oliver đói bụng nên bỏ dở việc đếm. Còn bác thợ thì nghĩ sẵn trong đầu chiếc xe thứ tám, thiếu một viên, bác định sang hàng xóm mượn. Giáo sư cộng lại từng tờ. Cả ba phiếu đều ra $47$. Chẳng ai tính sai, vậy mà ông vẫn chưa biết mình phải đi mấy chuyến.
+
+Phải đòi hỏi thêm điều gì, để trong những tờ phiếu như thế chỉ có một tờ được coi là đúng?
+
+::: {.verse}
+**Ba tờ phiếu**
+
+| Bảy xe, còn lẻ năm viên.
+| Sáu xe, mười một nằm yên chưa mời.
+| Tám xe, mượn một viên thôi.
+| Con lừa chỉ đếm sáu rồi đi luôn.
 :::
 
-"Năm hòn thì trượt," bác đánh xe nói.
+![Hình 1. Ba tờ phiếu cho 47 viên đá. Phiếu nào cộng lại cũng đúng.](figs/01-vi.svg)
 
-Bác nói thế khi chưa ai hỏi câu nào, rồi chỉ vào tấm biển bên thành xe. SÁU HÒN HOẶC KHÔNG HÒN NÀO. Bên dưới, chữ nhỏ hơn: *Tôi nói thật đấy.*
+## Phần dư cho ra phần dư
 
-"Thế bốn hòn ạ?" Oliver hỏi.
+Còn mười một viên thì vẫn xếp đầy được thêm một xe. Vậy mười một chưa phải là phần dư, đó là việc để dành cho lúc khác. Còn $-1$ viên thì có còn gì đâu, đúng hơn là đang thiếu. Phiếu của Alice là tờ không ai sửa cho tốt hơn được. Số viên còn lại của cô không âm, mà cũng không đủ một xe.
 
-"Bốn hòn thì trượt sớm hơn. Sáu hòn nằm mới chặt. Hễ có chỗ hở là một hòn bắt đầu, rồi cả bọn đòi đi theo." Bác nhìn xuống chân đồi, nơi có một ngôi làng và một nhà thờ nhỏ. Nhà thờ có cánh cửa mới. "Hôm ấy có đám cưới," bác đánh xe nói. "Người thì không ai việc gì. Chỉ có cái bánh cưới."
+Vậy ta đòi hai điều ở số viên còn lại: **không nhỏ hơn $0$**, và **ít hơn một xe**. Khi ấy số xe đầy gọi là **thương**, số viên còn lại gọi là **số dư**. Với $47$ viên đá và xe chở $6$ viên, thương là $7$, số dư là $5$.
 
-Con lừa nhìn xuống đất.
+Nghe cứ như bài lớp ba. Nhưng quyển sách này luôn hỏi thêm một câu. Làm sao biết được rằng với số viên đá nào cũng có một tờ phiếu như thế, và không bao giờ có hai tờ?
 
-Đó là sáng thứ Tư. Ở đống dưới chân đồi có bốn mươi bảy hòn đá chân, và chúng phải lên chỗ bức tường. Bác Jorvane đã kịp viết thư kể cho em gái, vì sáng nào trước khi làm việc bác cũng viết cho em. *Em thân mến, hôm nay chị chở bốn mươi bảy hòn đá.* Lá thư đã đi cùng xe sữa.
+## Lúc nào cũng có, và chỉ có một
 
-"Vậy là mấy xe đây?" bác đánh xe hỏi và rút cuốn sổ ra. Cuốn sổ mỏng, dính mỡ, và trong đó mỗi việc chỉ có một dòng.
+Hãy ghi lại số viên còn lại sau $0$ xe, sau $1$ xe, rồi cứ thế tiếp tục.
 
-![Hình 1. Sáu hòn nằm chặt. Năm hòn thì có chỗ hở, và thế là cả bọn đòi đi.](figs/1-six.svg)
+![Hình 2. Số viên còn lại sau 0, 1, 2, ... xe. Mỗi xe lấy đi sáu viên. Trong dải màu từ 0 đến 5 có đúng một số.](figs/02-vi.svg)
 
-## Ba câu trả lời đúng
+Trước hết, **có ít nhất một tờ**. Trong những số vừa ghi, có số không âm, chẳng hạn chính số $47$ ở đầu. Điều 8 trên tấm bảng ở truyện 8.1 nói rằng trong các số không âm ấy có số nhỏ nhất. Liệu số nhỏ nhất đó có từ $6$ trở lên không? Nếu có thì xếp thêm được một xe nữa, số viên còn lại sẽ nhỏ hơn mà vẫn không âm. Nhưng ta đang cầm số nhỏ nhất rồi. Vậy số ấy bé hơn $6$, và đó chính là số ta cần.
 
-"Sáu xe ạ," Oliver nói ngay. "Và thừa mười một hòn."
+Sau nữa, **không có tờ thứ hai**. Giả sử hai người mang đến hai tờ phiếu hợp lệ cho cùng một đống đá. Hai số dư đều nằm từ $0$ đến $5$, nên hơn kém nhau chưa đến $6$. Mặt khác, hai số bất kỳ trong dãy vừa ghi hơn kém nhau một số nguyên lần xe: $0$, $6$, $12$, ... Trong những số này, chỉ có $0$ là bé hơn $6$. Vậy hai số dư bằng nhau, và số xe cũng phải bằng nhau.
 
-"Bảy xe ạ," Alice nói. "Và thừa năm hòn."
+Lập luận ấy chẳng cần gì riêng ở số $47$ hay số $6$. Với $a$ viên đá và xe chở $b$ viên, ta cũng có đúng một số $q$ và đúng một số $r$ thỏa mãn
 
-"Tám xe," anh Jexver nói, vì anh nghĩ lâu hơn. "Và thiếu một hòn."
+$$a=q\cdot b+r\qquad\text{và}\qquad 0\le r<b.$$
 
-Bác đánh xe nhìn hết người này đến người kia. Bác viết cả ba câu ra mặt sau cuốn sổ, câu nọ dưới câu kia, rồi kiểm lại. Bác kiểm hai lần.
+Người ta gọi đây là **thuật toán chia**, tuy đây thật ra là một định lý. Tên gọi ấy là nhờ những chiếc xe: cứ xếp hết xe này đến xe khác thì tìm ra hai số.
 
-$$\begin{aligned}47&=6\cdot6+11\\47&=7\cdot6+5\\47&=8\cdot6-1\end{aligned}$$
+Số viên đá có thể rất ít. Có $6$ viên mà xe chở được tận $47$ viên thì không xe nào đầy, và cả sáu viên còn lại: $6=0\cdot47+6$. Chỉ một loại xe là không dùng được. Có lần Oliver đóng lừa vào chiếc xe đã rơi mất đáy. Xe ấy chở được $0$ viên. Xếp mãi, xếp mãi, chỗ đá còn lại chẳng vơi đi viên nào. Mà cũng chẳng có số dư nào vừa không nhỏ hơn $0$ vừa nhỏ hơn $0$. Cho nên $b$ phải khác $0$.
 
-"Đúng cả," bác nói, giọng như người vừa mua phải ba chiếc giày toàn bên trái. "Thế thì không được. Tôi chỉ có *một* dòng."
+## Món nợ bốn mươi bảy viên
 
-"Vậy bác ghi của cháu đi," Oliver nói. "Của cháu đúng mà."
+Một tuần sau, sự tình đảo ngược. Bãi đá nợ thợ làm cầu $47$ viên, và trong sổ của bác, đó là số $-47$. Oliver có ngay đáp số. "Vẫn thế, chỉ thêm dấu trừ," cậu nói. "Thương là âm bảy, số dư là âm năm." Cộng lại thì đúng, vì $(-7)\cdot6-5=-47$. Nhưng số dư $-5$ nghĩa là đang thiếu, mà ta vừa giao hẹn rằng thiếu thì không tính.
 
-"Nếu thừa mười một hòn," bác đánh xe nói, "thì tôi làm gì với mười một hòn ấy?"
-
-"Bác lấy sáu hòn, rồi bác chở thêm một..." Oliver dừng lại. "Ôi."
-
-"Còn chở được nữa thì tôi không thể ghi là xong," bác đánh xe nói. "Phần thừa phải ít hơn một xe. Không thì đấy đâu phải phần thừa. Đấy là lười." Bác gạch dòng thứ nhất. "Còn hòn thiếu thì tôi làm gì có. Tôi không đặt được trừ một hòn đá xuống cỏ. Phần thừa thì phải có thật ở đấy, hoặc ở đấy không có gì." Bác gạch dòng thứ ba.
-
-Trên giấy còn lại một dòng. Bác đánh xe hài lòng với nó, nhưng Alice thì chưa.
-
-"Sao bác biết lúc nào cũng còn lại một dòng ạ?" cô hỏi. "Ý cháu là đúng một dòng ấy. Lỡ có người khác mang đến một dòng nữa, cũng đúng, mà phần thừa của người ta cũng nhỏ. Nhưng số xe lại khác."
-
-"Ai thế?" bác đánh xe hỏi và ngoái lại nhìn.
-
-"Ai cũng được ạ. Bác có bảy và năm. Người ta có số khác và số khác."
-
-Oliver ngồi ghé lên thành xe. Cậu xếp sỏi thành từng hàng sáu viên, việc cậu vẫn thích làm mỗi khi vừa nói sai. "Thế thì cùng một đống đá mà có hai phần thừa," cậu nói. "Phần của họ và phần của mình. Cả hai đều ít hơn sáu. Chúng cách nhau nhiều nhất là bao nhiêu?"
-
-"Nhiều nhất là năm," Alice nói. "Không với năm."
-
-"Nhưng họ cũng chở mỗi xe sáu hòn. Họ mà chở hơn mình một xe thì phần thừa của họ ít hơn sáu hòn. Hơn hai xe thì ít hơn mười hai. Hai phần thừa lúc nào cũng cách nhau chẵn mấy xe." Cậu đặt một viên sỏi xuống rồi lại nhặt lên. "Vậy chúng cách nhau không, hoặc sáu, hoặc mười hai. Mà lại không được quá năm."
-
-"Vậy là không," Alice nói.
-
-"Vậy là cùng một phần thừa. Thế thì số xe cũng bằng nhau nốt, và họ chỉ chép bài của mình thôi."
-
-Bác đánh xe ghi. *47 hòn. 7 xe. Thừa 5.* Rồi bác thổi cho khô mực, dù bác viết bằng bút chì.
-
-Đến trưa thì bác chở xong bảy chuyến. Năm hòn còn thừa thì mọi người xúm lại lăn trên cỏ bằng mấy khúc gỗ tròn, và việc ấy lâu bằng cả bảy chuyến xe. Rồi hàng đá chân thứ hai nằm trên hàng thứ nhất, từ bức tường cũ đến cổng, từ cổng đến vách đá. Lần đầu tiên trông nó ra dáng một cái gì đó.
-
-"Thế này thì bác quen được đấy," bác Jorvane nói.
-
-## Một lá thư đến sớm quá
-
-Hai giờ chiều, người đưa thư đến. Cô Vernaxa bỏ mũ ra chào, vì đó là người đang làm nhiệm vụ.
-
-Lá thư màu vàng, dán bốn con tem. Bác Jorvane đưa nó ra thật xa, vì bác không mang kính, rồi đọc to.
-
-*Gửi Bãi Đá. Vào mùa đông có trận bão lớn, chúng tôi đã cho bãi mượn bốn mươi bảy hòn đá chân để giữ mái nhà khỏi bay. Bãi chưa trả. Chúng tôi được biết bãi đang có bốn mươi bảy hòn đá. Đề nghị gửi trả trong ngày hôm nay. Chúng tôi cần đá để chặn thư, nếu không thư bay lung tung. Bưu điện.*
-
-Và ở dưới, chữ rất nhỏ: *Cái gì chúng tôi cũng đọc.*
-
-"Bác quên khuấy mất," bác Jorvane nói. "Họ nói đúng. Cái mái có bay đâu."
-
-"Nhưng sao họ biết bác có bốn mươi bảy hòn ạ?" Alice hỏi.
-
-Không ai trả lời. Bác Jorvane nhìn vết mực trên ngón tay mình. Vết mực từ sáng nay.
-
-"Thư của tôi là gửi cho *em gái* tôi cơ mà," bác nói.
-
-Sau lưng họ, hàng đá chân thứ hai nằm trên hàng thứ nhất. Trong đó có bốn mươi bảy hòn, và ngoài số ấy ra, cả bãi chỉ còn đúng một hòn đá chân. Nó nằm cạnh con lừa, và con lừa đang gãi lưng vào nó.
-
-Bác đánh xe mở sổ. "Thôi được," bác nói, vì trả nợ thì cũng là một việc như mọi việc khác. "Mấy xe?"
-
-"Vẫn thế mà, chỉ ngược lại thôi ạ," Alice nói nhanh. "Là âm bốn mươi bảy. Vậy bác thêm dấu trừ vào đằng trước. Âm bảy xe, thừa năm."
-
-Cô nói chắc đến nỗi bác đánh xe đã viết rồi. Bác viết đến số năm. Rồi bác dừng lại, liếm đầu bút chì và bắt đầu tính, vì cái gì bác cũng kiểm lại. Việc ấy mất một lúc.
-
-"Âm bảy xe, tức là bốn mươi hai hòn đi," bác nói. "Còn thừa năm, năm hòn ấy nằm ở đây, tôi đang có. Bốn mươi hai hòn đi mà năm hòn ở đây. Thế là tôi mới giao được ba mươi bảy." Bác nhìn lá thư. "Họ đòi bốn mươi bảy."
-
-"Vậy phần thừa phải là âm năm ạ," Alice nói.
-
-"Tôi không đặt được trừ năm hòn đá xuống cỏ."
-
-Alice mở miệng rồi lại ngậm lại. Cô đã chắc chắn đến thế, mà cái dấu trừ thì có bé tí.
-
-Bây giờ bút chì ở trong tay bạn. Tối nay ở bưu điện phải có bốn mươi bảy hòn đá, không thừa một hòn, không thiếu một hòn. Bác đánh xe chở sáu hòn, hoặc không đi. Còn cái gì ghi ở cột cuối thì phải nằm đây trên cỏ, hoặc phải là không. Bác cần mấy xe, và phần thừa là bao nhiêu?
-
-![Hình 2. Con đường của bác đánh xe, cứ đầy một xe lại có một vạch. Phần thừa bao giờ cũng đo từ vạch bên trái.](figs/2-line.svg)
-
-"Bảy xe thì không đủ," Oliver nói. Cậu lại lấy sỏi ra. "Sau bảy xe vẫn còn năm hòn phải đi, mà năm hòn thì bác không chở được."
-
-"Vậy là bác ấy tắc rồi," anh Jexver nói.
-
-"Không ạ. Bác lấy sáu hòn."
-
-"Thế thì họ thừa một hòn."
-
-"Đúng rồi! Nên bác mang nó về!" Oliver đặt viên sỏi xuống cỏ trước mặt mình. "Tám xe đi xuống. Là bốn mươi tám hòn, quá mất một, và hòn ấy cưỡi lừa về nhà. Rồi nó nằm đây. Đấy là phần thừa! Âm tám xe, thừa *một*."
-
-Bác đánh xe tính lại. Bốn mươi tám hòn đi và một hòn ở đây. Bác gật đầu, gạch dòng cũ và viết dòng mới.
+Con lừa gỡ rối giúp cả nhà, vì lừa chỉ kéo sáu viên hoặc không kéo. Bảy xe đi rồi mà vẫn còn nợ năm viên. Vậy phải có xe thứ tám. Tám xe chở $48$ viên, nợ trả xong, và thợ làm cầu đưa lại một viên.
 
 $$-47=(-8)\cdot6+1$$
 
-"Tám," Alice nói. Cô nhìn hai dòng trong sổ, dòng nọ dưới dòng kia. "Dòng này bảy mà dòng kia tám. Chỗ này thừa năm mà chỗ kia thừa một." Cô nghĩ. "Nó chẳng ngược lại chút nào cả. Lần trước là hòn nào ở lại trên cỏ, lần này là hòn nào quay về. Nhưng lúc nào cũng là hòn nằm *ở đây*."
+Thương là $-8$, vì tám xe đã rời khỏi bãi. Số dư là $1$, chính là viên đá quay về.
 
-"Năm với một là sáu," anh Jexver nói và ghi lại, vì cái gì anh cũng ghi.
+![Hình 3. Món nợ 47 viên. Tám xe chở dư một viên, và viên ấy quay về.](figs/03-vi.svg)
+
+Vì sao lần này số dư không phải là $5$? Nhìn trục số thì thấy ngay. Thương ứng với bội cuối cùng của $6$ chưa vượt quá số đã cho. Với $47$ thì đó là $42$, từ đấy đi sang phải $5$ bước. Với $-47$ thì đó là $-48$, từ đấy chỉ đi $1$ bước. Quãng đường tới bội phía sau nay lại thành quãng đường tính từ bội phía trước. Hai số dư $5$ và $1$ cộng lại vừa đầy một xe.
+
+![Hình 4. Số dư là quãng đường tính từ bội của 6 gần nhất ở bên trái. Ở phía nào của số 0 cũng đo sang phải.](figs/04-vi.svg)
+
+| Số | Thương | Số dư | Thử lại |
+|---:|---:|---:|---|
+| $47$ | $7$ | $5$ | $7\cdot6+5$ |
+| $-47$ | $-8$ | $1$ | $(-8)\cdot6+1$ |
+| $48$ | $8$ | $0$ | $8\cdot6+0$ |
+| $-48$ | $-8$ | $0$ | $(-8)\cdot6+0$ |
+| $4$ | $0$ | $4$ | $0\cdot6+4$ |
+| $0$ | $0$ | $0$ | $0\cdot6+0$ |
+
+Nếu hỏi máy tính thì phải cẩn thận. Đem $-47$ chia cho $6$, các ngôn ngữ C, Java và Go báo phần còn lại là $-5$, đúng như Oliver nói. Python thì báo $1$. Chẳng máy nào hỏng cả. Mỗi bên ký một kiểu phiếu, và người lập trình phải biết mình đang cầm phiếu kiểu nào.
+
+## Sáu ngăn kéo cho mọi số nguyên
+
+Bây giờ, số nguyên nào chia cho $6$ cũng có đúng một số dư. Vậy có thể cất tất cả số nguyên vào sáu ngăn kéo, đánh số từ $0$ đến $5$. Không số nào bị bỏ ở ngoài, cũng không số nào nằm trong hai ngăn. Ngăn $0$ giữ những số mà $6$ chia hết, vì "số dư bằng $0$" với "đo vừa khít" là một.
+
+![Hình 5. Sáu ngăn kéo. Mỗi số nguyên nằm trong đúng một ngăn, kể cả các số âm.](figs/05-vi.svg)
+
+Với xe chở hai viên thì chỉ có hai ngăn. Một ngăn đựng các số $2k$, ngăn kia đựng các số $2k+1$. Đó là số chẵn và số lẻ. Ai cũng tin rằng mỗi số nguyên hoặc chẵn hoặc lẻ, và không số nào vừa chẵn vừa lẻ. Giờ thì niềm tin ấy đã có lý do: số dư lúc nào cũng có, chỉ có một, mà dưới $2$ thì chỉ có $0$ và $1$.
+
+Mấy ngăn kéo còn làm được nhiều hơn. Khách muốn lát $47$ viên đá thành một hình vuông đặc, mỗi hàng có bao nhiêu viên thì có bấy nhiêu hàng. Có lát được không? Cứ xếp thử thì cũng xong. Nhưng ta hãy nhìn bằng con mắt của xe chở ba viên. Cạnh hình vuông dài $3k$, hoặc $3k+1$, hoặc $3k+2$ viên. Không có trường hợp thứ tư.
+
+| Cạnh | Số viên trong hình vuông | Số dư |
+|---|---|---:|
+| $3k$ | $3\,(3k^2)$ | $0$ |
+| $3k+1$ | $3\,(3k^2+2k)+1$ | $1$ |
+| $3k+2$ | $3\,(3k^2+4k+1)+1$ | $1$ |
+
+Vậy một hình vuông lát bằng những viên nguyên vẹn chẳng bao giờ dư $2$ khi chia cho $3$. Mà $47=3\cdot15+2$. Số viên này không lát thành hình vuông được, và mọi số khác trong cùng ngăn cũng thế, dù có dài bao nhiêu chữ số. Ba trường hợp mà xử lý xong vô số hình vuông, là nhờ số nào cũng nằm trong một trong ba ngăn.
+
+![Hình 6. Hình vuông cạnh 5 = 3 + 2. Bốn mảnh có 9, 6, 6 và 4 viên. Chỉ mảnh 4 viên mới để lẻ ra một.](figs/06-vi.svg)
+
+Từ hôm đó, giáo sư chỉ nhận tờ phiếu nào có số viên còn lại không âm và bé hơn $6$. Sáng nào cũng có đúng một tờ như thế, ai viết cũng vậy.
+
+## Con đường đã đi
+
+![Hình 7. Hai lý do ở trên đỡ lấy định lý, còn định lý thì đỡ những ngăn kéo.](figs/07-vi.svg)
+
+Lúc trước, phần thừa là thứ khiến thước không vừa, xe không đầy. Giờ thì phần thừa là câu trả lời thứ hai của mỗi phép chia, và ta tính toán được với nó.
+
+::: {.verse}
+**Chiếc xe cuối cùng**
+
+| Còn đầy được chuyến thì đi,
+| Phần dư chưa đủ, nằm lì trong kho.
+| Dư mà đủ chuyến, xin cho
+| Thêm xe chở nốt, khỏi lo để dành.
+
+| Nợ thì cũng chở cho nhanh,
+| Viên nào được trả lại thành số dư.
+:::
+
+Với cây thước và viên đá cũng làm được như thế. Đặt thước dọc viên đá, được bao nhiêu lần thì đặt bấy nhiêu lần. Mẩu còn lại ngắn hơn cây thước. Vậy mẩu ấy cũng có thể làm thước lắm chứ. Nhưng đem đo cái gì bây giờ?
 
 ## Bí mật toán học
 
-Đây gọi là **phép chia có dư**. Cho $a$ là một số nguyên và $b$ là một số nguyên lớn hơn không. Khi ấy có hai số nguyên $q$ và $r$ sao cho
+> **Thuật toán chia.** Cho hai số nguyên $a$ và $b$ với $b>0$. Có đúng một cặp số nguyên $q$ và $r$ sao cho
+>
+> $$a=qb+r\qquad\text{và}\qquad 0\le r<b.$$
+>
+> $q$ là **thương**, $r$ là **số dư** khi chia $a$ cho $b$. Số dư còn được viết là $a\bmod b$.
+>
+> **Số dư bằng 0.** Với $b>0$: $b\mid a$ khi và chỉ khi $a\bmod b=0$.
+>
+> **Chẵn và lẻ.** Mỗi số nguyên có dạng $2k$ hoặc $2k+1$ với $k$ nguyên, và không số nào có cả hai dạng.
+>
+> Nếu $b$ âm thì định lý vẫn đúng, với $0\le r<\lvert b\rvert$.
 
-$$a=q\cdot b+r\quad\text{và}\quad 0\le r<b,$$
+Cách đọc các ký hiệu: $0\le r<b$ nghĩa là $r$ không nhỏ hơn $0$ và nhỏ hơn $b$, nên có $b$ số dư có thể gặp: $0,1,\dots,b-1$. Viết $47\bmod6=5$, đọc là "bốn mươi bảy mô-đun sáu bằng năm". Chứng minh có hai nửa, mỗi nửa mượn một điều của truyện 8.1. Có một cặp là nhờ số nhỏ nhất trong dãy, tức Điều 8. Không có cặp thứ hai là vì giữa $0$ và $b$ không có bội nào của $b$.
 
-và chỉ có đúng một cặp như thế. $a$ là đống đá, $b$ là số hòn vừa một xe, $q$ là số xe, còn $r$ là **số dư**.
+## Sổ tay của Alice
 
-*Vì sao có một cặp như thế.* Hãy nhìn mọi phần thừa có thể nằm trên cỏ, tức là mọi số $a-qb$ không âm. Có những số như vậy, vì ta cũng được phép cho xe chở đi, bao nhiêu xe tùy cần. Theo quy tắc 8 trên tấm bảng đá, trong đó có một số nhỏ nhất, nếu nó không phải chính là số không. Số ấy có thể bằng $b$ hay lớn hơn không? Không, vì khi ấy ta chất được thêm một xe nữa, và sẽ có một số nhỏ hơn.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| $a=qb+r$ | Những xe đầy và chỗ đá nằm lại | Biến phép chia thành một đẳng thức |
+| $0\le r<b$ | Dải màu | Chọn ra một tờ phiếu giữa nhiều tờ cộng đúng |
+| Số âm | Tám xe đi, một viên quay về | Tính đúng số dư ở phía dưới $0$ |
+| Ngăn kéo | Mỗi số nằm trong đúng một ngăn | Xét vài trường hợp là xong mọi số |
 
-*Vì sao chỉ có một.* Đó là Oliver ngồi trên thành xe. Giả sử $a=qb+r=q'b+r'$, với hai phần thừa đều nhỏ. Khi ấy $r-r'=(q'-q)\,b$, vậy $b$ chia hết hiệu của hai phần thừa. Nhưng hai số từ $0$ đến $b-1$ thì cách nhau chưa đến $b$, và trong khoảng ấy chỉ có một bội của $b$ là $0$. Vậy $r=r'$, và do đó $q=q'$.
+## Thử nghĩ xem
 
-Với một đống đá dưới số không, quy tắc vẫn thế, không đổi một chữ. Trên trục số có một vạch ở mỗi bội của $b$. Số $a$ nằm đúng một vạch hoặc nằm giữa hai vạch. $q$ là vạch ở bên **trái** nó, còn $r$ là quãng phải đi tiếp từ vạch ấy sang phải:
+1. Chia $-100$ cho $7$ thì thương và số dư là bao nhiêu?
+2. Có chương trình kiểm tra $n$ lẻ bằng cách hỏi: phần còn lại khi chia $n$ cho $2$ có bằng $1$ không? Ngôn ngữ dùng để viết chương trình là loại báo $-5$ cho $-47$ và $6$. Chương trình sai với những $n$ nào?
+3. Trong chứng minh rằng luôn có một tờ phiếu hợp lệ, ta dùng điều "xe chở được ít nhất một viên" ở chỗ nào?
 
-$$\begin{aligned}47&=7\cdot6+5,&&\text{giữa }42\text{ và }48,\\-47&=(-8)\cdot6+1,&&\text{giữa }-48\text{ và }-42.\end{aligned}$$
-
-Và số dư bằng không đúng khi $b$ chia hết $a$. Vậy câu chuyện hôm qua chỉ là một dòng trong câu chuyện hôm nay.
-
-::: {.play #carts-and-rest}
-![](figs/play-still.svg)
-
-**Một dòng trong sổ.** Bác đánh xe có sáu việc. Hãy cho xe đến hoặc cho xe đi, đến khi chỗ đá trên cỏ là một phần thừa mà bác chịu nhận. Rồi ghi vào sổ. Trên giấy, hãy vẽ một trục số từ $-50$ đến $50$, đánh vạch ở mỗi bội của 6, rồi tìm vạch bên trái 47 và vạch bên trái $-47$.
+::: {.answers}
+**Lời giải.** 1. $-105=(-15)\cdot7$ là bội cuối cùng chưa vượt quá $-100$, và từ đó đi thêm $5$ bước. Vậy thương là $-15$, số dư là $5$. 2. Sai với các số lẻ âm. Với $-3$, ngôn ngữ ấy báo $-1$, mà $-1$ khác $1$, nên chương trình bảo "không lẻ". Nên hỏi phần còn lại có khác $0$ hay không. 3. Ở chỗ nói rằng thêm một xe thì số viên còn lại nhỏ đi. Nếu xe chở được $0$ viên thì chỗ đá còn lại vẫn y nguyên, và số nhỏ nhất chưa chắc đã ít hơn một xe.
 :::
 
-## Thử tại nhà: hôm ấy là thứ mấy?
+## Ghi chú lịch sử
 
-Một trăm ngày nữa là thứ mấy? Mỗi tuần là một xe, và một xe chở bảy ngày. $100=14\cdot7+2$, vậy mười bốn tuần chẳng làm thay đổi gì, và bạn đếm thêm hai ngày kể từ hôm nay. Bây giờ hãy hỏi *cách đây* 100 ngày là thứ mấy. Phần lớn mọi người đếm lùi hai ngày, và thế là đúng. Nhưng một cuốn lịch chỉ biết đếm tới thì phải làm như bác đánh xe. Nó đếm tới mấy ngày? Hãy lấy lịch thật ra kiểm.
+**Tờ phiếu cho những năm trước 1970.** Năm 2010, Guido van Rossum, người làm ra ngôn ngữ Python, giải thích vì sao Python làm tròn thương xuống phía dưới, nên $-5$ chia $2$ được $-3$. Cũng phép chia ấy, ngôn ngữ C lại cắt về phía số 0. Một ví dụ của ông nói về thời gian. Nhiều máy tính đếm thời gian bằng số giây kể từ đầu năm 1970, và mỗi ngày có $86\,400$ giây. Lấy số giây ấy chia cho $86\,400$, số dư cho biết đang là mấy giờ trong ngày. Một thời điểm trước năm 1970 ứng với số âm. Dùng số dư không âm thì câu trả lời vẫn đúng. Dùng loại kia thì theo ông, kết quả là vô nghĩa.
 
-## Câu đố
+*Nguồn: G. van Rossum, "Why Python's Integer Division Floors", The History of Python, 24 tháng 8 năm 2010.*
 
-1. Hãy điền hộ bác đánh xe dòng này: $-30$ hòn đá, mỗi xe sáu hòn. Còn nếu phải chở năm hòn mà chẳng ai có hơn thì bác ghi gì?
-2. Hãy chia các số chính phương $0,1,4,9,16,25$ cho 3 và ghi lại số dư. Số dư nào không xuất hiện? Hãy chỉ ra rằng nó không bao giờ xuất hiện: số nào cũng là $3k$, hoặc $3k+1$, hoặc $3k+2$.
-3. Anh Jexver chia một số cho 6 và được dư 5. Rồi anh chia số đối của nó cho 6. Anh được số dư nào, và vì sao anh không cần biết đó là số gì?
+**Ngày cuối của một năm dài.** Ngày 31 tháng 12 năm 2008, hàng nghìn máy nghe nhạc cùng một loại đồng loạt ngừng chạy. Đó là những chiếc Zune đời đầu, bộ nhớ 30 gigabyte, của Microsoft. Hãng cho biết lỗi nằm ở đồng hồ bên trong máy, ở cách máy xử lý năm nhuận. Lời khuyên cho người dùng là để máy chạy cạn pin, sạc lại, rồi hôm sau bật lên. Mỗi năm có $365$ hoặc $366$ ngày. Ai muốn từ số ngày đếm ra số năm trọn vẹn thì phải dùng hai cỡ xe, và trước mỗi chiếc xe phải biết sắp đến cỡ nào.
 
-::: answers
-**1.** $-30=(-5)\cdot6+0$, vậy năm xe đi và chẳng có gì quay về. Còn $5=0\cdot6+5$: không xe nào, thừa 5. Đó cũng là một dòng như mọi dòng khác, chỉ có điều con lừa thích nó hơn. **2.** Các số dư là 0, 1, 1, 0, 1, 1. Số dư 2 không xuất hiện. Thật vậy, $(3k)^2=3\cdot3k^2$ có số dư 0, $(3k+1)^2=3(3k^2+2k)+1$ có số dư 1, và $(3k+2)^2=3(3k^2+4k+1)+1$ cũng có số dư 1. **3.** Dư 1. Nếu $a=6q+5$ thì $-a=-6q-5=6(-q-1)+1$. Năm với một là đầy một xe.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Không phải ai cũng viết cùng một dòng cho $-47$. Nhiều máy tính làm tròn về phía số không, và khi ấy chúng nói $-7$ xe, dư $-5$. Đó không phải là tính sai. Đó là một quy ước khác, và ta phải biết máy nào dùng quy ước nào. Trong handbook, và trong cuốn sách này, số dư không bao giờ âm. Còn một điều nữa: sáu hòn đá chân trên một chiếc xe lừa thì nặng quá. Con lừa này khỏe lắm.
-
-## Trên bến tàu
-
-Thế là chiều thứ Tư, họ lại dỡ hàng đá chân thứ hai xuống.
-
-Họ dỡ có thứ tự, từ vách đá đến cổng, rồi từ cổng đến bức tường cũ. Bác đánh xe chở. Sau bảy xe thì còn năm hòn nằm đó, cạnh chúng là hòn đá riêng của con lừa, và thế là sáu. Bác đi chuyến thứ tám lúc trời sập tối. Rồi bác đi bộ về, một tay đặt lên lưng con lừa. Chiếc xe ở lại dưới kia, vì nó không chạy khi chỉ có một hòn. Con lừa cõng hòn đá, và nó đang dỗi.
-
-Họ đặt hòn đá xuống cỏ bên cổng. Trong sổ ghi *Thừa 1*.
-
-"Thế còn bức tường ạ?" Alice hỏi.
-
-Nó cao đúng bằng hôm thứ Ba. Bác Jorvane đi dọc bức tường, rồi đi dọc những đống đá, môi mấp máy đếm. Bác không nói gì về bưu điện. "Còn hai trăm hòn tốt," bác nói. "Chắc thế. Không được thừa một mạch vữa nào. Và vôi thì đủ cho chín hàng, không phải mười." Bác dừng trước bó thước, rút cây sáu ngón ra và ném nó xuống cỏ. "Cây này ngắn quá. Mai bác cần cây dài nhất có thể có."
-
-"Cây dài nhất là sáu mươi ạ," anh Jexver nói.
-
-"Cây dài nhất mà *vừa* cơ," bác Jorvane nói. "Vừa bên này, và vừa cả bên kia."
-
-![Hình 3. Tối thứ Tư. Một hòn đá đã về nhà.](figs/3-back.svg)
-
-Bữa tối chẳng ai nói mấy. Alice viết mấy câu thơ lên chiếc phong bì của bưu điện, ở mặt trong.
-
-::: verse
-| Sáu hòn một chuyến, xe ơi,
-| sáu hòn chuyến nữa, xuống đồi rồi lên.
-| Thừa vài hòn, cứ để yên,
-| nằm đây trên cỏ, cạnh bên cổng này.
-| Nợ người mà thiếu hôm nay,
-| thêm xe nữa nhé, chất đầy rồi đi.
-| Tối về, bác chẳng nói gì,
-| con lừa cõng một hòn, đi rất buồn.
-:::
-
-"Mai bác có viết thư cho em gái nữa không ạ?" Oliver hỏi.
-
-"Có," bác Jorvane nói. Bác nghĩ một lúc. "Bác sẽ viết về thời tiết."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Hôm nay vẫn dùng · Trước năm 1970**
-
-Trong ngôn ngữ lập trình Python, $-5$ chia cho 2, nếu muốn được số nguyên, thì ra $-3$. Trong ngôn ngữ C thì ra $-2$. Guido van Rossum, người làm ra Python, đã giải thích lựa chọn của mình. Nhiều máy tính đếm thời gian bằng giây, kể từ đầu năm 1970. Đem số giây ấy chia cho 86.400 giây của một ngày thì số dư là giờ trong ngày. Với một thời điểm *trước* năm 1970, con số ấy âm. Theo quy tắc của Python, giờ trong ngày vẫn ra đúng. Còn theo quy tắc kia, ông viết, ta sẽ được "một kết quả vô nghĩa".
-
-*Nguồn: Guido van Rossum, "Vì sao phép chia số nguyên của Python làm tròn xuống", blog Lịch sử Python, ngày 24 tháng 8 năm 2010.*
-:::
-
-::: card
-**Có người đã nhầm · Ngày thứ 366**
-
-Ngày 31 tháng 12 năm 2008, hàng nghìn máy nghe nhạc cùng một loại đứng im cùng một lúc, trên khắp thế giới. Đó là những máy Zune đời đầu của Microsoft, loại 30 gi-ga-bai. Năm 2008 là năm nhuận, và hôm ấy là ngày thứ 366 của năm. Hãng tìm ra một lỗi trong chương trình của đồng hồ, ở chỗ xử lý năm nhuận. Cách chữa thì đơn giản. Người ta để máy chạy cho hết pin rồi đợi đến hôm sau. Thế là máy lại chạy.
-
-*Nguồn: BBC News, ngày 31 tháng 12 năm 2008.*
-:::
-
-::: links
-**Truyện sau:** 8.4, *Cây thước dài nhất vừa cả hai*. Một bên cổng là 252 ngón, bên kia là 198 ngón. Oliver lấy hai danh sách, còn Alice lấy hai sợi dây.
-
-**Quay lại:** 8.2, *Chia vào không thừa mẩu nào*, để xem trường hợp số dư bằng không. Và 6.5, *Một người nói thay cả phường*, nơi những số có cùng số dư ở trong cùng một phường.
-
-**Bưu thiếp từ ga S19** (Lượng giác): *"Alice thân mến, có một ông quay âm 400 độ trong cửa hàng rồi hỏi bây giờ ông đang nhìn về đâu. Chúng tôi cho ông quay ngược lại hai vòng, thành ra ông ở chỗ 320. Vẫn là chỗ ấy. Hiện giờ ông đang ngồi nghỉ. Edmund & Sons, chi nhánh Vòng Xoay."*
-
-**Trong Math3 Handbook:** F1, mục 8.3, định lý `thm:division-algorithm`, các ví dụ `ex:div-quotients` và `ex:div-square-mod-three`, hình `fig:division-line`, và chỗ dễ sai `pit:div-negative-remainder`.
-:::
+*Nguồn: BBC News, "Microsoft Zune affected by 'bug'", 31 tháng 12 năm 2008.*
