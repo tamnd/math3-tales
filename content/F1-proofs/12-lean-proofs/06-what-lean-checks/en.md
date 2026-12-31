@@ -1,5 +1,5 @@
 ---
-title: What the Clerk Cannot Know
+title: What the Clerk Is Not Asked
 form: 2
 quote: "We built exactly the house on the plan. It was the neighbour's plan."
 by: "A builder in the Kingdom of Why"
@@ -23,18 +23,18 @@ The clerk had said "No". Oliver had been offended, until he tried $0$, for $0=2\
 
 ![Figure 2. Oliver's plate. The clerk reads what is under the title.](figs/02-en.svg)
 
-| The clerk checks | The clerk cannot know |
+| The clerk checks | The clerk is not asked |
 |---|---|
 | that each step follows | why you wanted to go there |
 | that no case is missing | if your claim is the one in the title |
 | that each letter has been introduced | if your words mean the same to him as to you |
 | that no condition is left unpaid | if anything in the world meets the conditions |
 
-He cannot know it, because nobody has told him. The right-hand side is not on the plate.
+Nothing of the right-hand side is on the plate, so he says nothing about it.
 
 ## The wall of right plates
 
-"You are in good company," said the keeper. On the wall of the gatehouse, where the last sun fell, hung a row of plates. The clerk had said "Yes" to each one of them, and none had opened the gate. They were all right, and all about the wrong thing, and there were four ways to do it.
+"You are in good company," said the keeper. On the wall of the gatehouse, where the last sun fell, hung a row of plates. The clerk had found no fault on any of them, and yet each one had misled its reader. There were four ways to do it.
 
 **Too little.** The first plate had a grand name.
 
@@ -42,22 +42,22 @@ He cannot know it, because nobody has told him. The right-hand side is not on th
 theorem infinitely_many_primes : ∃ p : ℕ, p.Prime := ⟨2, Nat.prime_two⟩
 ```
 
-The sign `∃` says "there is". So the plate says: there is a prime. The proof is the number $2$ and the card that says that $2$ is a prime, and the clerk was content. But that the primes never end is quite another claim: for each $n$ there is a prime above $n$. The name promises this, and the clerk does not read names.
+The sign `∃` says "there is". So the plate says: there is a prime. In the proof the pointed brackets pack a box: they put into it the number $2$ and the card that says that $2$ is a prime. The clerk said "Yes". But that the primes never end is quite another claim: for each $n$ there is a prime above $n$. The name promises this, and the clerk does not read names.
 
 ![Figure 3. Above, what the first plate says. Below, what its name promises: a prime beyond each number.](figs/03-en.svg)
 
 **Conditions that nothing can meet.** The second plate proves that a number is $100$, and it needs one word for it.
 
 ```lean
-theorem odd_bad (n : ℕ) (h1 : n < 3) (h2 : 5 < n) : n = 100 := by
+theorem no_such_n (n : ℕ) (h1 : n < 3) (h2 : 5 < n) : n = 100 := by
   omega
 ```
 
-If $n$ is less than $3$ and larger than $5$, then $n=100$. It is as true as the sentence "each of my elephants can fly", when I have no elephant. Nobody can bring an elephant of mine that stays on the ground. In the same way nobody can bring an $n$ that meets both conditions and is not $100$. The promise is never broken, because it is never used. So before you admire a theorem, look for one thing that meets all its conditions.
+If $n$ is less than $3$ and larger than $5$, then $n=100$. It is as true as the sentence "each of my elephants can fly", when I have no elephant. Nobody can bring an elephant of mine that stays on the ground. In the same way nobody can bring an $n$ that meets both conditions and is not $100$. So before you admire a theorem, look for one thing that meets all its conditions.
 
 ![Figure 4. The two conditions of the second plate. No number lies in both.](figs/04-en.svg)
 
-**Signs with another meaning.** The third plate had only three questions on it, with the answers of the clerk behind the two strokes.
+**Signs with another meaning.** The third plate proves nothing. The order `#eval` asks the clerk to work out a sum, and his answers stand behind the two strokes.
 
 ```lean
 #eval (2 : ℕ) - 5      -- 0
@@ -65,27 +65,27 @@ If $n$ is less than $3$ and larger than $5$, then $n=100$. It is as true as the 
 #eval (1 : ℚ) / 0      -- 0
 ```
 
-Alice thought that he had gone mad. But in his language each sign must give an answer to each pair of numbers, and somebody had to settle which.
+Alice thought that he had gone mad. But in his language each of these signs must give an answer to each pair of numbers, and somebody had to settle which.
 
 | Question | On paper | The rule on the plate |
 |---|---|---|
-| $2-5$, with whole numbers from $0$ on | is not there | stops at $0$ |
+| $2-5$, with whole numbers from $0$ on | cannot be done | stops at $0$ |
 | $7$ divided by $2$, with whole numbers | is not a whole number | $3$, and the rest is dropped |
 | $1$ divided by $0$ | is not allowed | $0$ |
 
-These are rules and not mistakes, as long as you know them. Take $2$, subtract $5$ and add $5$. By these rules this gives $0+5=5$ and not $2$. So the claim $a-b+b=a$ is false there, unless one also asks for $b\le a$. Wherever a minus or a division stands in a claim, try the cases that paper forbids.
+Such rules do no harm to anybody who knows them. Take $2$, subtract $5$ and add $5$. By these rules this gives $0+5=5$ and not $2$. So the claim $a-b+b=a$ is false there, unless one also asks for $b\le a$. Wherever a minus or a division stands in a claim, try the cases that paper forbids.
 
 **Words with another definition.** On the fourth plate somebody had explained to the clerk what a prime is: *a number whose only divisors are 1 and itself.* We all say it like this. Alice tested it on the smallest numbers.
 
 ![Figure 5. The definition of the fourth plate, tested on the numbers 0 to 5. At 1 it says something else than we mean.](figs/05-en.svg)
 
-The number $1$ has only the divisor $1$, and this is $1$ and also itself. So it gets in. But $1$ is no prime. Chapter 9 asks for a number that is at least $2$, and the fourth plate had forgotten to say it. After this, each theorem on that plate was about a slightly different family of numbers.
+The number $0$ stays out, because every number divides $0$, and so it has many other divisors, such as $5$. The number $1$ has only the divisor $1$, and this is $1$ and also itself. So it gets in. But $1$ is no prime. Chapter 9 asks for a number that is at least $2$, and the fourth plate had forgotten to say it. After this, each theorem on that plate was about a slightly different family of numbers.
 
 ::: {.verse}
 **The Clerk and I**
 
 | The clerk has followed every line
-|     From axiom to end.
+|     And come to the very end.
 | He did not tire, and did not say,
 |     "I'll trust you, as a friend."
 |
@@ -102,7 +102,7 @@ The number $1$ has only the divisor $1$, and this is $1$ and also itself. So it 
 
 ## One question about debts
 
-Before they read their own plate, the keeper had them ask it one more question. A plate can hide a debt far down, in a lemma of a lemma. The order `#print axioms` goes all the way down and lists what a theorem rests on. If the word `sorry` was used anywhere, it is on the list. This matters, for with `sorry` one can have anything accepted, even that $n\cdot n=n+n$ for each $n$, which is right for $0$ and for $2$ and wrong for $1$. On a list without debts there are only axioms, the few sentences which the library puts at the beginning and does not prove. There was no debt on theirs.
+Before they read their own plate, the keeper had them ask it one more question. A plate can hide a debt far down, in a lemma of a lemma. The order `#print axioms` goes all the way down and lists what a theorem rests on. If the word `sorry` was used anywhere, it is on the list. This matters, for with `sorry` one can have anything accepted, even that $n\cdot n=n+n$ for each $n$, which is right for $0$ and for $2$ and wrong for $1$. On a list without debts there are only axioms, the few sentences which the library puts at the beginning and does not prove. One of them says that two claims may stand for each other if each follows from the other. There was no debt on theirs.
 
 ## Word by word
 
@@ -120,11 +120,11 @@ Alice had an idea how to read a sentence that one believes one knows already. Yo
 
 ![Figure 6. The claim, and the words that could have stood in it. Each change makes another claim.](figs/06-en.svg)
 
-"What about the ones with a minus?" said Oliver.
+"And the ones with a minus?" said Oliver.
 
-He had been silent for so long that they all looked at him. A fraction can have a minus sign, he said, and the plate spoke of all fractions. The page on the gate had $a$ and $b$ in it, and these were whole numbers without a minus. Did the plate not say more than the page?
+He had been silent for so long that they all looked at him. The line in brass speaks of all fractions, he said, and so of $-\frac75$ too. Did they mean these as well? The page in chalk on the gate takes two whole numbers $a$ and $b$, and there is not one word on it about a minus.
 
-He was right. It said more, and Alice had to look for the reason in her paper from the first morning. Minus times minus is plus, so $(-q)\cdot(-q)=q\cdot q$. If a fraction with a minus had the square $2$, then the same fraction without the minus would have it too, and this is excluded. So the claim holds for them also. But somebody had to ask.
+They did mean them. Minus times minus is plus, so $-\frac75$ has the same square as $\frac75$, and for each $q$ we have $(-q)\cdot(-q)=q\cdot q$. If a fraction with a minus had the square $2$, then the same fraction without the minus would have it too. This was the step that Alice had written into the margin beside line 2 on the first morning. From there it had come into the fair copy and into the brass. Without it a case would have been missing on the plate, and the clerk would have said "No". The page in chalk still leaves it to its reader to ask.
 
 Then Oliver read the line a third time, moving his lips. It was nearly dark when he took the pencil. He wrote his name, and Alice wrote hers next to it.
 
@@ -140,12 +140,12 @@ They stood in the open gate and looked at its other side. It was as black and as
 
 ## The mathematical secret
 
-> **What a yes means.** The claim, just as it is written, follows from the rules of logic, the definitions and the axioms.
+> **What a "Yes" means.** The claim, just as it is written, follows from the rules of logic, the definitions and the axioms.
 >
 > **What it does not mean.** That the claim is the one you had in mind. Four faults are possible in a claim with a right proof:
 >
 > 1. It says less than its name.
-> 2. Its conditions cannot all be met.
+> 2. Its conditions cannot all be met together.
 > 3. A sign has another meaning than on paper, as $2-5=0$ in $\mathbb N$.
 > 4. A definition has another meaning than you intended.
 >
@@ -164,7 +164,7 @@ How to read the signs: $\neg$ says "not", $\exists$ says "there is", and $\mathb
 | A yes is about the claim as written | A title that the clerk does not read | Ask what was proved before I am glad |
 | Too little | One prime under a grand name | Compare the claim with its name |
 | Empty conditions | My elephants, all of which can fly | Look for one example that meets them |
-| Signs and words | A minus that stops at $0$, a prime called $1$ | Test on $0$, $1$, $2$ and $4$ |
+| Signs and words | A minus that stops at $0$, and $1$ called a prime | Test on $0$, $1$, $2$ and $4$ |
 | Changing one word | *Whole number* in place of *fraction* | Find out what each word does |
 | Signing | A line beside the second bolt | Say with my name that I have read it |
 
@@ -175,7 +175,7 @@ How to read the signs: $\neg$ says "not", $\exists$ says "there is", and $\mathb
 3. Somebody shows you a machine-checked theorem with the name *every even number is the sum of two primes*. What do you do before you call the newspaper?
 
 ::: {.answers}
-**Answers.** 1. For $n=0$. There $0-1$ gives $0$, and $0<0$ is false. For $n\ge1$ the claim is true, so the condition $0<n$ repairs it. 2. Nothing is wrong with the proof. But the square of an even number is even, so no $n$ meets both conditions, and the theorem speaks about nothing. 3. Read the claim and not the name. Are all even numbers from $4$ on in it, or only some? What does "prime" mean there, and is $1$ among them? Is there a hidden debt? As the name stands it is false for $2$, since the smallest sum of two primes is $2+2=4$.
+**Answers.** 1. For $n=0$. There $0-1$ gives $0$, and $0<0$ is false. For $n\ge1$ the claim is true, so the condition $0<n$ repairs it. 2. Nothing is wrong with the proof. But the square of an even number is even, so no $n$ meets both conditions, and the theorem speaks about nothing. 3. Read the claim and not the name. Are all even numbers from $4$ on in it, or only some? What does "prime" mean there, and is $1$ among them? Is there a hidden debt? As the name stands it is false for $2$, since the smallest sum of two primes is $2+2=4$. For all even numbers from $4$ on it is a famous open question: up to now nobody has proved it and nobody has found an exception. So a true answer would be news.
 :::
 
 ## History notes

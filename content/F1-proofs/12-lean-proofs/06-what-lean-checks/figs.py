@@ -10,20 +10,20 @@ TEXT = {
         board=['I have read the claim,', 'and it says what we meant.'], title=['NO FRACTION HAS', 'THE SQUARE 2'], notread='not read', plates=['no q with q = 2 · q', 'no q ≠ 0 with q = 2 · q'], ans=['No: 0 = 2 · 0', 'Yes'],
         says='the plate says: there is a prime', name='the name says: beyond each number there is one', n='n', less='n < 3', more='5 < n', both='in both: no number',
         rows=['number', 'only divisors 1 and itself', 'prime'], yes='yes', no='no', claim=['there is no', 'fraction q', 'with q · q', '= 2'], swaps=[['there is a'], ['whole number', 'length'], ['2 · q'], ['4']],
-        marks=[['false'], ['true, says less', 'false'], ['false'], ['false']], clerk=['the clerk', 'each step follows'], person=['a reader', 'the claim is the one we meant'], under=['rules, definitions, axioms', 'no hidden debts', 'word by word', 'tests and examples'], gate='the gate is open',
+        marks=[['false'], ['true, says less', 'false'], ['false'], ['false']], clerk=['the clerk', 'each step follows'], person=['a reader', 'the claim is the one we meant'], under=[['rules, definitions, axioms', 'no case is missing'], ['no hidden debts', 'word by word', 'tests and examples']], gate='the gate is open',
         titles=['The dark gate with the first bolt back and the second shut, a board with an empty line, Oliver, Alice and the keeper',
                 'Two plates with the same title. The title is grey. The first claim fails at 0, the second is accepted', 'Two lines of numbers. Above only the 2 is marked. Below all the primes up to 29 are marked and the line goes on',
                 'A line of numbers with the region below 3 and the region above 5, which do not meet', 'A table for the numbers 0 to 5: the definition of the plate says yes at 1, the real one says no',
-                'The claim in four pieces, and under each piece other words with true or false', 'The open gate rests on two boxes, the clerk and a reader, and each rests on two smaller ones']),
+                'The claim in four pieces, and under each piece other words with true or false', 'The open gate rests on two boxes, the clerk and a reader, and the clerk rests on two smaller ones and the reader on three']),
     'vi': dict(
         board=['Tôi đã đọc khẳng định này,', 'và đây đúng là điều chúng tôi', 'muốn nói.'], title=['KHÔNG PHÂN SỐ NÀO CÓ', 'BÌNH PHƯƠNG BẰNG 2'], notread='không đọc', plates=['không có q để q = 2 · q', 'không có q ≠ 0 để q = 2 · q'], ans=['Không: 0 = 2 · 0', 'Có'],
         says='tấm đồng nói: có một số nguyên tố', name='cái tên nói: sau số nào cũng còn một số nguyên tố', n='n', less='n < 3', more='5 < n', both='thuộc cả hai: không số nào',
         rows=['số', 'chỉ có ước 1 và chính số đó', 'nguyên tố'], yes='có', no='không', claim=['không có', 'phân số q', 'để q · q', '= 2'], swaps=[['có một'], ['số tự nhiên', 'độ dài'], ['2 · q'], ['4']],
-        marks=[['sai'], ['đúng, nói ít hơn', 'sai'], ['sai'], ['sai']], clerk=['người thư ký', 'bước nào cũng suy ra được'], person=['người đọc', 'đúng điều ta muốn nói'], under=['quy tắc, định nghĩa, tiên đề', 'không có nợ giấu', 'đọc từng chữ', 'phép thử và ví dụ'], gate='cổng mở',
+        marks=[['sai'], ['đúng, nói ít hơn', 'sai'], ['sai'], ['sai']], clerk=['người thư ký', 'bước nào cũng suy ra được'], person=['người đọc', 'đúng điều ta muốn nói'], under=[['quy tắc, định nghĩa, tiên đề', 'không sót trường hợp nào'], ['không có nợ giấu', 'đọc từng chữ', 'phép thử và ví dụ']], gate='cổng mở',
         titles=['Cánh cổng sẫm màu, then thứ nhất đã mở, then thứ hai còn đóng, tấm bảng có một dòng trống, Oliver, Alice và người gác cổng',
                 'Hai tấm đồng cùng một nhan đề. Nhan đề màu xám. Khẳng định thứ nhất hỏng ở số 0, khẳng định thứ hai được nhận', 'Hai hàng số. Hàng trên chỉ đánh dấu số 2. Hàng dưới đánh dấu mọi số nguyên tố tới 29 và còn tiếp',
                 'Trục số với phần nhỏ hơn 3 và phần lớn hơn 5, hai phần không gặp nhau', 'Bảng cho các số từ 0 đến 5: định nghĩa trên tấm đồng nói có ở số 1, định nghĩa đúng nói không',
-                'Khẳng định chia làm bốn mảnh, dưới mỗi mảnh là chữ khác kèm đúng hoặc sai', 'Cánh cổng mở tựa trên hai ô, người thư ký và người đọc, mỗi ô tựa trên hai ô nhỏ hơn']),
+                'Khẳng định chia làm bốn mảnh, dưới mỗi mảnh là chữ khác kèm đúng hoặc sai', 'Cánh cổng mở tựa trên hai ô, người thư ký và người đọc, người thư ký tựa trên hai ô nhỏ hơn, người đọc tựa trên ba ô']),
 }
 
 
@@ -34,10 +34,10 @@ def bolt(t, num):
     for y, back in ((80, True), (210, False)):
         s.rect(176, y - 20, 74, 40, '#6d6257', INK, 1.6)
         s.rect(120 if back else 190, y - 8, 120, 16, BRASS, INK, 1.8, r=3)
-    s.rect(352, 60, 250, 100, '#fffdf6', INK, 2, r=5)
-    s.line(372, 98, 582, 98, INK, 2)
+    s.rect(352, 54, 250, 112, '#fffdf6', INK, 2, r=5)
+    s.line(372, 90, 582, 90, INK, 2)
     for i, words in enumerate(t['board']):
-        s.text(477, 117 + i * 18, words, size=14, italic=True)
+        s.text(477, 112 + i * 19, words, size=14, italic=True)
     s.line(10, 312, 692, 312, GREY, 2)
     s.add(kit.person('alice', 400, 312, .95, look=-1), kit.person('oliver', 470, 312, .95, look=-1), kit.person(KEEPER, 632, 312, .95, look=-1), kit.cat(546, 312, .6, look=-1))
     return s
@@ -123,7 +123,7 @@ def words(t, num):
 
 
 def holds(t, num):
-    s = Sheet(700, 330)
+    s = Sheet(700, 380)
     s.rect(250, 14, 200, 48, OAK, INK, 2.4, r=5)
     s.text(350, 44, t['gate'], '#f4f1e8', bold=True, size=18)
     for i, (box, colour) in enumerate(((t['clerk'], BLUE), (t['person'], ORANGE))):
@@ -132,12 +132,13 @@ def holds(t, num):
         s.rect(x, 120, 260, 66, '#fff', colour, 2.6, r=8)
         s.text(x + 130, 146, box[0], colour, bold=True, size=18)
         s.text(x + 130, 172, box[1], size=15)
-        for j in range(2):
+        for j, words in enumerate(t['under'][i]):
             y = 226 + j * 50
             s.rect(x + 10, y, 240, 38, SAND, INK, 1.6, r=6)
-            s.text(x + 130, y + 25, t['under'][i * 2 + j], size=15)
+            s.text(x + 130, y + 25, words, size=15)
+            if j:
+                s.line(x + 130, y - 12, x + 130, y, INK, 1.8)
         s.arrow(x + 130, 222, x + 130, 192, colour, 2.4)
-        s.line(x + 130, 264, x + 130, 275, INK, 1.8)
     return s
 
 
