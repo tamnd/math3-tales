@@ -9,9 +9,9 @@ Không ai dặn Oliver rằng cây cầu này khó tính, nên cậu xắn tay v
 
 Tấm ván ngẫm nghĩ một lát. Rồi nó từ từ chúi đầu xuống, như người cúi chào, và mọi người nghe tiếng nó va vào vách trái, rồi vách phải, rồi lại vách trái, lâu thật lâu.
 
-Cầu là của bác Ponver, người thợ dựng cầu một mình. Bác to ngang như cánh cửa, đeo tạp dề bằng vải buồm, và cài một cây bút chì trong râu, chỗ mà người khác hay để dính vụn bánh. Bác không giận. Khách nào đến cũng bắt đầu bằng đúng tấm ván ấy, nên cứ thứ hai đầu tuần bác lại cưa sẵn một tấm mới. Bác chỉ hỏi câu mà bác vẫn hỏi mọi thứ trên đời, từ ván, tin đồn cho đến món súp: "Thế nó nằm trên cái gì?"
+Cầu là của bác Ponver, người thợ dựng cầu một mình. Bác to ngang như cánh cửa, đeo tạp dề bằng vải buồm, và cài một cây bút chì trong râu, chỗ mà người khác hay để dính vụn bánh. Bác không giận. Khách nào đến cũng bắt đầu bằng đúng tấm ván ấy, nên cứ thứ hai đầu tuần bác lại cưa sẵn một tấm mới. Bác chỉ hỏi câu mà bác vẫn hỏi mọi thứ trên đời, kể cả bát súp: "Thế nó nằm trên cái gì?"
 
-Nó chẳng nằm trên cái gì cả. Nó là điều mà ai cũng mong đến cuối cùng sẽ đúng, vậy mà Oliver đem đặt đầu tiên. Ở hẻm núi này, câu viết trên ván có lý do thì ván nằm yên, còn không có lý do thì đóng bao nhiêu đinh cũng rơi. Nhưng lý do là gì? Và bản thân lý do thì nằm trên cái gì?
+Chẳng nằm trên cái gì cả. Câu ấy ai cũng mong lúc xong cầu sẽ đúng, thế mà Oliver lại đặt trước tiên. Ở hẻm núi này, câu viết trên ván có lý do thì ván nằm yên, còn không có lý do thì đóng bao nhiêu đinh cũng rơi. Nhưng lý do là gì? Và bản thân lý do thì nằm trên cái gì?
 
 ## Hai kiểu rơi
 
@@ -31,7 +31,7 @@ Alice cẩn thận hơn. Cô bé lục trong đống ván, tìm được hai t�
 | Thế là rơi cả hai.
 :::
 
-Lập luận như vậy gọi là **vòng luẩn quẩn**. Câu này lấy câu kia làm lý do, câu kia lại lấy câu này, thành ra chẳng có lý do nào đỡ cả hai. Bác lái đò có thể vẫn là người thật thà. Chỉ là ở đây chưa ai chỉ ra điều đó.
+Lập luận như vậy gọi là **lập luận vòng quanh**, hay nói nôm na là vòng luẩn quẩn. Câu này lấy câu kia làm lý do, câu kia lại lấy câu này, thành ra chẳng có lý do nào đỡ cả hai. Bác lái đò có thể vẫn là người thật thà. Chỉ là ở đây chưa ai chỉ ra điều đó.
 
 ![Hình 1. Ba cách bắt đầu. Tấm đầu không nằm trên cái gì, hai tấm giữa tựa vào nhau, hai tấm cuối nằm trên đá.](figs/01-vi.svg)
 
@@ -41,12 +41,12 @@ Vậy một tấm ván phải nằm trên những tấm *khác*, đã được �
 
 Câu trả lời nào cũng có thể bị hỏi tiếp "vì sao?", và một chuỗi lý do không có chỗ bắt đầu thì không đỡ được ai. Bởi thế trước khi dựng cầu, người ta ngồi lại với nhau và thống nhất xem sẽ bắt đầu từ đâu. Ở hẻm núi này có hai thứ được coi là đá.
 
-| Nằm trong đá | Ví dụ | Được dùng ra sao |
+| Thứ được coi là đá | Ví dụ | Được dùng ra sao |
 |---|---|---|
 | **Tiên đề**: câu mà mọi người chấp nhận, không đòi chứng minh | $ba=ab$, với mọi số $a$ và $b$ | Hợp chỗ nào thì dùng chỗ ấy |
 | **Định nghĩa**: cho biết một từ hay một ký hiệu nghĩa là gì | Bình phương của $a$ là $a$ nhân với $a$, viết là $a^2$ | Thay cái này bằng cái kia, lúc nào cũng được |
 
-Tiên đề chưa hề được chứng minh, và cũng không giả vờ là đã được chứng minh. Tiên đề được bày ra giữa bàn cho mọi người cùng thấy, để ai muốn cãi nhau thì ít ra cũng biết mình đang cãi về cái gì. Đá của hôm nay là số học ở trường: cộng và nhân theo thứ tự nào cũng được, và dấu ngoặc thì nhân phá ra được, $a(b+c)=ab+ac$. Định nghĩa còn khiêm tốn hơn. Định nghĩa không thể sai, vì chẳng khẳng định điều gì về thế giới, chỉ hứa sẽ dùng một từ theo một nghĩa và không dùng theo nghĩa nào khác.
+Tiên đề chưa ai chứng minh, và cũng không làm ra vẻ đã có chứng minh. Người ta bày nó ra giữa bàn cho mọi người cùng thấy, để ai muốn cãi nhau thì ít ra cũng biết mình đang cãi về cái gì. Đá của hôm nay là số học ở trường. Cộng và nhân theo thứ tự nào cũng được. Còn gặp dấu ngoặc thì nhân vào từng số hạng, dù dấu ngoặc đứng bên phải hay bên trái: $a(b+c)=ab+ac$ và $(a+b)c=ac+bc$. Điều sau cùng này gọi là **tính chất phân phối**. Định nghĩa thì khiêm tốn hơn tiên đề. Định nghĩa chẳng khẳng định điều gì về thế giới, chỉ hứa sẽ dùng một từ theo đúng một nghĩa. Tuy vậy vẫn có thể chọn định nghĩa dở, chẳng hạn khi chẳng có thứ gì hợp với nó.
 
 ## Mặt sàn có hai lỗ hổng
 
@@ -63,9 +63,9 @@ Mặt sàn có $7^2=49$ ô, mà $24$ ô còn hở: hai hình chữ nhật, mỗi
 | 5 và 5 | 100 | 25 + 25 = 50 | 50 |
 | 10 và 1 | 121 | 100 + 1 = 101 | 20 |
 
-Alice nhìn cột cuối. Số nào ở đó cũng gấp đôi tích của hai thanh dầm: $2\cdot3\cdot4=24$, $2\cdot1\cdot2=4$, $2\cdot5\cdot5=50$, $2\cdot10\cdot1=20$. Thế là cô nung một câu mới vào ván: *với mọi số $a$ và $b$, $(a+b)^2=a^2+2ab+b^2$.* Nó nằm trên cái gì? Trên bốn hàng của bảng, cô đáp, và cô đặt tấm ván lên đó.
+Alice nhìn cột cuối. Số nào ở đó cũng gấp đôi tích của hai thanh dầm: $2\cdot3\cdot4=24$, $2\cdot1\cdot2=4$, $2\cdot5\cdot5=50$, $2\cdot10\cdot1=20$. Thế là cô nung một câu mới vào ván: *với mọi số $a$ và $b$, $(a+b)^2=a^2+2ab+b^2$.* Tấm này nằm trên cái gì? Trên bốn hàng của bảng, cô đáp, và cô đặt tấm ván lên đó.
 
-Tấm ván đứng vững chừng nào người ta còn đặt một trong bốn cỡ ấy. Đến khi bác Ponver đọc đơn thứ năm, dầm $6$ mét và $1$ mét, thì ván kêu cọt kẹt, vì chưa ai xem $6$ và $1$ ra sao. Bây giờ xem cũng được, và sẽ thấy khớp. Nhưng rồi sẽ có đơn thứ sáu, đơn thứ bảy, và danh sách đơn hàng thì không có trang cuối. Ví dụ rất đáng quý. Nhờ ví dụ mà Alice biết *nên khẳng định điều gì*. Nhưng ví dụ không đỡ nổi lời khẳng định ấy, vì lời ấy nói "với mọi", còn các ví dụ mới nói được "bốn lần".
+Chừng nào khách còn đặt mua một trong bốn cỡ ấy thì tấm ván đứng vững. Đến khi bác Ponver đọc đơn thứ năm, dầm $6$ mét và $1$ mét, thì ván kêu cọt kẹt, vì chưa ai xem $6$ và $1$ ra sao. Bây giờ xem cũng được, và sẽ thấy khớp. Nhưng rồi sẽ có đơn thứ sáu, đơn thứ bảy, và danh sách đơn hàng thì không có trang cuối. Ví dụ rất đáng quý, không có ví dụ thì Alice chẳng biết *nên khẳng định điều gì*. Nhưng lời khẳng định nói "với mọi", còn các ví dụ mới nói được "bốn lần".
 
 ## Năm tấm ván
 
@@ -74,49 +74,42 @@ Không được tự chọn số thì phải dựng mà không cần biết số
 | Tấm | Viết trên ván | Nằm trên |
 |---:|---|---|
 | 1 | $(a+b)^2=(a+b)(a+b)$ | nghĩa của "bình phương" |
-| 2 | $=a(a+b)+b(a+b)$ | tấm 1 và quy tắc phá ngoặc |
-| 3 | $=aa+ab+ba+bb$ | tấm 2 và quy tắc phá ngoặc, dùng hai lần |
+| 2 | $=a(a+b)+b(a+b)$ | tấm 1 và tính chất phân phối |
+| 3 | $=aa+ab+ba+bb$ | tấm 2 và tính chất phân phối, dùng hai lần |
 | 4 | $=a^2+ab+ab+b^2$ | tấm 3, $ba=ab$, và nghĩa của "bình phương" |
 | 5 | $=a^2+2ab+b^2$ | tấm 4 và nghĩa của "hai lần" |
 
 Với hai thanh dầm $3$ và $4$, năm vế phải lần lượt là $7\cdot7$, rồi $21+28$, rồi $9+12+12+16$, rồi vẫn tổng ấy, và $9+24+16$. Vế nào cũng bằng $49$. Hai lỗ hổng trên sàn chính là $ab$ và $ba$ trong tấm 3.
 
-![Hình 3. Cái gì nằm trên cái gì. Mỗi tấm ván nằm trên tấm dưới nó và trên một tảng đá.](figs/03-vi.svg)
+![Hình 3. Cái gì nằm trên cái gì. Tấm 1 chỉ nằm trên đá. Mỗi tấm sau nằm trên tấm dưới nó và trên đá.](figs/03-vi.svg)
 
-Trong hình này có một điều mà đứng trên cầu không thấy được. Mỗi tấm ván nằm trên *hai* thứ. Một là hàng đã có từ trước. Hai là quy tắc cho phép bước từ hàng cũ sang hàng mới. Đặt ván mà quên nói quy tắc thì tấm ván chỉ được đỡ có một đầu.
+Trong hình này có một điều mà đứng trên cầu không thấy được. Tấm 1 chỉ cần đá. Từ tấm 2 trở đi, tấm nào cũng tựa vào *hai* loại. Một là hàng đứng ngay trước. Hai là tảng đá cho phép bước từ hàng cũ sang hàng mới. Ai quên nói tảng đá ấy thì tấm ván chỉ được đỡ có một đầu.
 
-Oliver muốn biết mấy tảng đá nhỏ có ích gì không, vì đằng nào ai chẳng biết. Cậu rút $ba=ab$ ra. Một lúc không thấy gì. Rồi tấm 4 rơi xuống, và tấm 5 rơi trúng chân cậu. Ba tấm đầu vẫn nằm yên. Có những nơi trong toán học thiếu đúng tảng đá này. Với các ma trận ở tập đại số tuyến tính, $BA$ và $AB$ thường khác nhau, và ở đó công thức có $2ab$ thường sai.
+Oliver muốn biết mấy tảng đá nhỏ có ích gì không, vì đằng nào ai chẳng biết. Cậu rút $ba=ab$ ra. Một lúc không thấy gì. Rồi tấm 4 rơi xuống, và tấm 5 rơi trúng chân cậu. Ba tấm đầu vẫn nằm yên. Có những nơi trong toán học thiếu đúng tảng đá này. Ở cuốn Đại số tuyến tính, ta sẽ nhân cả những bảng số với nhau, gọi là ma trận. Với hai ma trận, $BA$ và $AB$ thường khác nhau, và khi ấy công thức có $2ab$ sai.
 
-![Hình 4. Quy tắc ba = ab đã bị rút đi. Tấm 4 và tấm 5 rơi, còn tấm 1, 2 và 3 ở lại.](figs/04-vi.svg)
+![Hình 4. Tiên đề ba = ab đã bị rút đi. Tấm 4 và tấm 5 rơi, còn tấm 1, 2 và 3 ở lại.](figs/04-vi.svg)
 
-Thứ mà hai bạn vừa dựng gọi là **chứng minh**. Đó là một danh sách các câu, và danh sách ấy có chỗ kết thúc. Mỗi câu hoặc là điều đã cho, hoặc là đá, hoặc đã được chứng minh từ trước, hoặc suy ra từ những câu ở trên theo một quy tắc. Câu cuối cùng là câu ta muốn có. Sáng nay Oliver làm ngược lại: cậu bắt đầu bằng câu cuối cùng.
+Thứ mà hai bạn vừa dựng gọi là **chứng minh**. Đó là một danh sách các câu, và danh sách ấy có chỗ kết thúc. Mỗi câu hoặc là điều đã cho, hoặc là đá, hoặc đã được chứng minh từ trước, hoặc suy ra từ những câu ở trên. Câu cuối cùng là câu ta muốn có. Sáng nay Oliver lại bắt đầu bằng chính câu ấy.
 
-Chứng minh cũng là một thứ rất lịch sự. Không ai phải tin bác Ponver vì bác to ngang, hay tin giáo sư Abel vì ông nhiều tuổi. Người đọc cầm bút chì, dừng ở từng hàng, và hỏi hàng ấy nằm trên cái gì. Ai thấy một hàng không có câu trả lời thì cứ việc nói, và vị giáo sư già nhất cũng phải đợi cho đến khi hàng ấy được sửa xong.
+Không ai phải tin bác Ponver vì bác to ngang, hay tin giáo sư Abel vì ông nhiều tuổi. Người đọc cầm bút chì, dừng ở từng hàng, và hỏi hàng ấy nằm trên cái gì. Ai thấy một hàng không có câu trả lời thì cứ việc nói, và vị giáo sư già nhất cũng phải đợi cho đến khi hàng ấy được sửa xong.
 
 ## Mặt sau tấm ván
 
-Một câu đã có chứng minh thì gọi là **định lý**, và từ đó nó đỡ được những câu khác, chẳng khác gì đá. Không ai phải trèo xuống kiểm tra lại. Ở mặt sau mỗi tấm ván, bác Ponver viết thêm một từ, cho biết tấm ấy để làm gì. **Bổ đề** là tấm ván nhỏ, được đặt vì có một tấm lớn hơn cần đến. **Hệ quả** nằm ngay trên một định lý, gần như không tốn cái đinh nào. Thay $b$ bằng $1$ trong tấm 5 là có một hệ quả: $(a+1)^2=a^2+2a+1$. Thế là $21^2$ bằng $400+40+1=441$, và chẳng ai phải đặt bút nhân $21$ với $21$. Những từ này nói tấm ván quan trọng đến đâu. Chúng không nói tấm ván đúng đến đâu. Bổ đề cũng đúng như định lý.
+Một câu đã có chứng minh thì gọi là **định lý**, và từ đó nó đỡ được những câu khác, chẳng khác gì đá. Không ai phải trèo xuống kiểm tra lại. Ở mặt sau mỗi tấm ván, bác Ponver viết thêm một từ. **Bổ đề** là tấm ván nhỏ, được đặt vì có một tấm lớn hơn cần đến. **Hệ quả** nằm ngay trên một định lý, gần như không tốn cái đinh nào. Thay $b$ bằng $1$ trong tấm 5 là có một hệ quả: $(a+1)^2=a^2+2a+1$. Thế là $21^2$ bằng $400+40+1=441$, và chẳng ai phải đặt bút nhân $21$ với $21$. Bổ đề cũng đúng như định lý. Mấy từ này chỉ cho biết tấm ván dùng để làm gì.
 
 ![Hình 5. Hệ quả trên hình vuông 21 nhân 21: một hình vuông cạnh 20, hai dải 20 ô, và một ô lẻ.](figs/05-vi.svg)
 
 ## Hai bờ
 
-Phần lớn khẳng định trong toán học có cùng một dáng: *nếu P thì Q*. Bờ bên này là P, tức **giả thiết**, nghĩa là điều đã cho. Bờ bên kia là Q, tức **kết luận**, nghĩa là nơi ta muốn đến. Hôm nay P là "$a$ và $b$ là hai số", còn Q là công thức. Ở đầu cầu bác Ponver treo một tấm bảng ghi các lối sang. Bây giờ cứ xem nó như bảng giờ tàu ở nhà ga: chưa cần biết mặt mũi từng con tàu.
-
-| Lối sang | Làm gì | Truyện |
-|---|---|---|
-| Trực tiếp | Bắt đầu từ P, dựng đến Q | 3.2 |
-| Từ bờ bên kia | Bắt đầu từ "không Q", dựng đến "không P" | 3.3 |
-| Phản chứng | Cho P và "không Q" cùng vào, rồi đợi một điều vô lý | 3.4 |
-| Theo trường hợp | Đường chia nhánh thì nhánh nào cũng dựng đến Q | 3.5 |
+Phần lớn khẳng định trong toán học có cùng một dáng: *nếu P thì Q*. Bờ bên này là P, tức **giả thiết**, nghĩa là điều đã cho. Bờ bên kia là Q, tức **kết luận**, nghĩa là nơi ta muốn đến. Hôm nay P là "$a$ và $b$ là hai số", còn Q là công thức. Ở đầu cầu bác Ponver treo một tấm bảng vẽ bốn lối sang. Bốn truyện tới sẽ lần lượt đi từng lối, còn bây giờ chỉ cần xem hình.
 
 ![Hình 6. Bốn cách để chắc chắn rằng "nếu P thì Q".](figs/06-vi.svg)
 
 ## Con đường đã đi
 
-![Hình 7. Công việc của cả ngày nằm trên cái gì. Thiếu đá thì không có tấm đầu tiên, thiếu quy tắc thì không có tấm thứ hai.](figs/07-vi.svg)
+![Hình 7. Công việc của cả ngày nằm trên cái gì: đá, điều đã cho, và quy tắc của logic dẫn từ hàng này sang hàng sau.](figs/07-vi.svg)
 
-Đến chiều, mặt sàn có đủ $49$ tấm lát, không còn lỗ nào, nhảy múa trên đó cũng được. Bác Ponver không biết múa, nhưng vừa cài bút chì vào râu bác vừa ngâm nga:
+Đến chiều, mặt sàn có đủ $49$ tấm lát, không còn lỗ nào, nhảy múa trên đó cũng được. Bác Ponver không biết múa, nhưng bác vừa cài lại bút chì vào râu vừa ngâm nga:
 
 ::: {.verse}
 **Tựa vào đâu**
@@ -126,9 +119,9 @@ Phần lớn khẳng định trong toán học có cùng một dáng: *nếu P t
 | Hỏi lần từng tấm xuống sâu,
 | Đến khi chạm đá, bắt đầu trèo lên.
 | Đá là lời hẹn đôi bên,
-| Luật chung đã nhận, chữ nên nghĩa rồi.
-| Cầu này chẳng bắt tin lời,
-| Muốn qua cứ hỏi, hỏi rồi hãy qua.
+| Từ nào nghĩa ấy, chẳng quên bao giờ.
+| Ai mà bụng vẫn còn ngờ,
+| Cứ dừng mà hỏi, đừng vờ đã tin.
 :::
 
 Đoạn cầu tiếp theo cần ván xếp thành đôi, một tấm cho chân trái, một tấm cho chân phải. Bác đẩy cho Oliver một chồng, cho Alice một chồng, rồi bảo hai người đếm. Oliver đếm hai lượt, liếc sang Alice, và không nói gì. Alice đếm những ba lượt, và cũng không nói gì. Hai bạn đã thấy điều gì mà chẳng ai muốn nhắc đến?
@@ -143,16 +136,16 @@ Phần lớn khẳng định trong toán học có cùng một dáng: *nếu P t
 >
 > **Định lý.** Với mọi số $a$ và $b$: $(a+b)^2=a^2+2ab+b^2$.
 
-Cách đọc: "mệnh đề" là từ của logic, chỉ một câu hoặc đúng hoặc sai. Hai chữ $a$ và $b$ thay cho hai số bất kỳ, còn $ab$ là $a$ nhân với $b$. "Hữu hạn" nghĩa là danh sách có chỗ kết thúc. "Quy tắc của logic" là những bước như bước này ở Chương 1: có P, lại có "nếu P thì Q", thì có Q. Đó chính là thứ thứ hai mà mỗi tấm ván nằm lên.
+Cách đọc: "mệnh đề" là từ của logic, chỉ một câu hoặc đúng hoặc sai. Hai chữ $a$ và $b$ thay cho hai số bất kỳ, còn $ab$ là $a$ nhân với $b$. "Hữu hạn" nghĩa là danh sách có chỗ kết thúc. "Quy tắc của logic" là những bước như bước này ở Chương 1: có P, lại có "nếu P thì Q", thì có Q. Với tấm 4 thì P là tấm 3, còn tảng đá $ba=ab$ cho ta "nếu có tấm 3 thì có tấm 4".
 
-Công thức cũng đúng với số âm, dù chẳng thanh dầm nào dài âm mét. Với $5$ và $-2$, vế trái là $3^2=9$, vế phải là $25-20+4=9$. Hình vẽ mặt sàn chỉ biết có độ dài. Năm tấm ván thì chỉ dùng các quy tắc, mà quy tắc thì đúng với mọi số.
+Công thức cũng đúng với số âm, dù chẳng thanh dầm nào dài âm mét. Với $5$ và $-2$, vế trái là $3^2=9$, vế phải là $25-20+4=9$. Hình vẽ mặt sàn chỉ biết có độ dài. Năm tấm ván thì chỉ dùng đá, mà đá thì đúng với mọi số.
 
 ## Sổ tay của Alice
 
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | Chứng minh | Tấm ván nào cũng nằm trên những tấm đặt trước | Biết chắc mà không phải tin lời ai |
-| Vòng luẩn quẩn | Hai quân bài cùng rơi | Nhận ra một lý do lại cần đến chính nó |
+| Lập luận vòng quanh | Hai quân bài cùng rơi | Nhận ra một lý do lại cần đến chính nó |
 | Tiên đề | Đá | Có chỗ để bắt đầu, trước mặt mọi người |
 | Định nghĩa | Lời hứa dùng một từ theo một nghĩa | Thay một từ bằng nghĩa của nó |
 | Ví dụ | Bốn hàng của một danh sách không có trang cuối | Tìm ra điều nên khẳng định |
@@ -166,7 +159,7 @@ Công thức cũng đúng với số âm, dù chẳng thanh dầm nào dài âm 
 3. Một cuốn sách du lịch viết: (A) Quán trọ này tốt, vì đông khách. (B) Quán đông khách, vì có tên trong sách này. (C) Quán có tên trong sách, vì quán tốt. (D) Quán có bảy giường, vì chúng tôi đã đếm. (E) Quán tốt và có bảy giường, do câu A và câu D. Những tấm ván nào đứng được?
 
 ::: {.answers}
-**Lời giải.** 1. Rút tấm 3 thì tấm 4 và tấm 5 rơi. Bỏ nghĩa của "bình phương" thì tấm 1 không còn gì đỡ, nên cả năm tấm đều rơi. 2. Giả thiết: tam giác ấy có một góc vuông. Kết luận: hai góc còn lại cộng lại bằng $90$ độ. Có thể nói lại là "nếu một tam giác có góc vuông thì ...". 3. Chỉ có D. Ba tấm A, B, C tựa vào nhau thành vòng luẩn quẩn, còn E nằm trên A. Quán trọ có khi vẫn tốt, nhưng cuốn sách này chưa chứng minh được điều đó.
+**Lời giải.** 1. Rút tấm 3 thì tấm 4 và tấm 5 rơi. Bỏ nghĩa của "bình phương" thì tấm 1 không còn gì đỡ, nên cả năm tấm đều rơi. 2. Giả thiết: tam giác ấy có một góc vuông. Kết luận: hai góc còn lại cộng lại bằng $90$ độ. Có thể nói lại là "nếu một tam giác có góc vuông thì ...". 3. Chỉ có D. Ba tấm A, B, C tựa vào nhau thành lập luận vòng quanh, còn E nằm trên A. Quán trọ có khi vẫn tốt, nhưng cuốn sách này chưa chứng minh được điều đó.
 :::
 
 ## Ghi chú lịch sử

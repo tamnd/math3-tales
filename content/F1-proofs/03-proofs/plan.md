@@ -6,13 +6,13 @@ The facts that all tales share: Ponver builds alone from the near bank, and he a
 
 | Section | Idea | Wrong belief | Scene |
 | --- | --- | --- | --- |
-| 3.1 | A proof is a finite list of sentences. Each one is given, or stands on the rock, or follows from earlier ones by a rule, and the last one is the claim | A sentence is proved when it sounds right | Oliver lays the plank "This bridge holds" first |
+| 3.1 | A proof is a finite list of sentences. Each one is given, or stands on the rock, or follows from earlier ones, and the last one is the claim | A sentence is proved when it sounds right | Oliver lays the plank "This bridge holds" first |
 | 3.1 | A circle of reasons carries nothing | Two reasons that support each other are two reasons | Two planks lean on each other like playing cards |
 | 3.1 | The chain must start: axioms are accepted, definitions give a meaning to a word | One must prove everything, or nothing is certain | The rock at the edge of the gorge |
 | 3.1 | Examples give a guess, and they do not carry a claim about all numbers | Four good rows are enough for all rows | The deck of 7 by 7 with two holes |
-| 3.1 | Each step lies on two things: the earlier line and a rule. Take one away and see what falls | Small rules are not used | The square of a sum in five planks |
+| 3.1 | Each step after the first lies on two things: the line before it and a piece of rock. Take one away and see what falls | Small axioms are not used | The square of a sum in five planks |
 | 3.1 | Theorem, lemma and corollary say how important a plank is, not how true | A lemma is only half true | The names on the back of the planks |
-| 3.1 | Most claims have the form "if P, then Q", and there are four ways across | There is one way to prove a thing | The table at the bridge head |
+| 3.1 | Most claims have the form "if P, then Q", and there are four ways across | There is one way to prove a thing | The board at the bridge head |
 | 3.2 | Even means 2 times an integer, odd means 2 times an integer and one more. To show it, name the integer | Odd is a feeling about a number | Piles of planks in pairs |
 | 3.2 | A direct proof writes the given words out, writes the goal out, and joins them | One must see the whole way before the first step | Two spare planks make a pair |
 | 3.2 | Two unknown numbers need two letters | The letter k is the word for "half of it" | A plank that holds 7 and 7, and breaks under 7 and 9 |

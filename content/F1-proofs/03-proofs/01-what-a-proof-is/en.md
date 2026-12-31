@@ -9,7 +9,7 @@ Nobody had told Oliver that the bridge was particular, so he helped. Beside the 
 
 The plank thought about it. Then it tipped forward, slowly, like somebody who bows, and they heard it knock against the left wall and against the right wall for a long time.
 
-The bridge belonged to Ponver, who built it alone. He was as broad as a door, he wore an apron of sailcloth, and he kept a pencil in his beard, where other people keep crumbs. He was not angry. Every visitor begins with that plank, and he cuts a new one each Monday. He only asked what he asks of everything, of planks, of news and of soup: "And what does it lie on?"
+The bridge belonged to Ponver, who built it alone. He was as broad as a door, he wore an apron of sailcloth, and he kept a pencil in his beard, where other people keep crumbs. He was not angry. Every visitor begins with that plank, and he cuts a new one each Monday. He only asked what he asks of everything, even of soup: "And what does it lie on?"
 
 It had not lain on anything. It was the thing that everybody wanted to be true at the end, and Oliver had laid it first. In this gorge a plank holds if its sentence has a reason, and if it has none, no nail will help. But then what is a reason? And what does a reason lie on?
 
@@ -26,9 +26,9 @@ Alice was more careful. She looked through the pile until she had two planks tha
 |     A foothold but the other's.
 |
 | "How do you know?" they asked Plank One.
-|     "Because Plank Two was certain."
-| "And how did Two?" "From One, from One!"
-|     Down came the final curtain.
+|     "Plank Two has told me so."
+| "And who told Two?" "Plank One, Plank One!"
+|     They met the stones below.
 :::
 
 This is called a **circle**. Each of the two sentences gives a reason for the other, and so there is no reason under both of them. The ferryman may be an honest man all the same. It has only not been shown here.
@@ -46,7 +46,7 @@ One can ask "why?" of every answer, and a chain of reasons that has no beginning
 | An **axiom**: a sentence that all accept without a proof | $ba=ab$, for all numbers $a$ and $b$ | Use it wherever it fits |
 | A **definition**: it says what a word or a sign means | The square of $a$ is $a$ times $a$, and it is written $a^2$ | Put the one in the place of the other, at any time |
 
-An axiom has not been proved, and it does not pretend to be. It lies on the table where everybody can see it, so that people who quarrel at least know what they quarrel about. The rock for today is the arithmetic of school: one may add and multiply in any order, and a bracket may be multiplied out, $a(b+c)=ab+ac$. A definition is even more modest. It cannot be wrong, because it claims nothing about the world. It only promises to use a word in one way and in no other.
+An axiom has not been proved, and it does not pretend to be. It lies on the table where everybody can see it, so that people who quarrel at least know what they quarrel about. The rock for today is the arithmetic of school. One may add and multiply in any order. And a bracket may be multiplied out, whether it stands on the right or on the left: $a(b+c)=ab+ac$ and $(a+b)c=ac+bc$. This last one is called the **distributive law**, and Ponver says "the bracket law". A definition is more modest than an axiom. It claims nothing about the world, and only promises to use a word in one way and in no other. One can still choose it badly, for example if nothing at all fits it.
 
 ## A deck with two holes
 
@@ -65,7 +65,7 @@ The landing has $7^2=49$ places, and $24$ of them were open: two rectangles, eac
 
 Alice looked at the last column. Each number in it was twice the product of the two beams: $2\cdot3\cdot4=24$, $2\cdot1\cdot2=4$, $2\cdot5\cdot5=50$, $2\cdot10\cdot1=20$. So she burnt a new sentence into a plank: *for all numbers $a$ and $b$, $(a+b)^2=a^2+2ab+b^2$.* What does it lie on? On four good rows, she said, and she laid it on them.
 
-It held as long as the order was one of the four. When Ponver read out the fifth order, beams of $6$ and $1$, it creaked, because nobody had looked at $6$ and $1$. One could look now, and it would fit. But there would be a sixth order, and a seventh, and the list of orders has no end. Examples are worth a lot. They had shown Alice *what* to claim. They could not carry the claim, because the claim says "for all" and the examples say "four times".
+It held as long as the order was one of the four. When Ponver read out the fifth order, beams of $6$ and $1$, it creaked, because nobody had looked at $6$ and $1$. One could look now, and it would fit. But there would be a sixth order, and a seventh, and the list of orders has no end. Examples are worth a lot, and without them Alice would not have known *what* to claim. But the claim says "for all", and the examples say only "four times".
 
 ## Five planks
 
@@ -74,47 +74,40 @@ If one may not choose the numbers, one must build without knowing them. So let $
 | Plank | What is written on it | What it lies on |
 |---:|---|---|
 | 1 | $(a+b)^2=(a+b)(a+b)$ | the meaning of "square" |
-| 2 | $=a(a+b)+b(a+b)$ | plank 1, and the rule for brackets |
-| 3 | $=aa+ab+ba+bb$ | plank 2, and the rule for brackets, twice |
+| 2 | $=a(a+b)+b(a+b)$ | plank 1, and the bracket law |
+| 3 | $=aa+ab+ba+bb$ | plank 2, and the bracket law, twice |
 | 4 | $=a^2+ab+ab+b^2$ | plank 3, and $ba=ab$, and the meaning of "square" |
 | 5 | $=a^2+2ab+b^2$ | plank 4, and the meaning of "twice" |
 
 With the beams $3$ and $4$ the five right sides are $7\cdot7$, then $21+28$, then $9+12+12+16$, the same once more, and $9+24+16$. Each of them is $49$. The two holes in the landing are the $ab$ and the $ba$ in plank 3.
 
-![Figure 3. What lies on what. Each plank lies on the plank under it and on a piece of rock.](figs/03-en.svg)
+![Figure 3. What lies on what. Plank 1 lies on rock alone. Each other plank lies on the plank under it and on rock.](figs/03-en.svg)
 
-There is something in this picture that one does not see from above. Each plank lies on *two* things. One is the line that was there before. The other is a rule that allows the step from the old line to the new one. Take a plank and forget to say the rule, and it hangs by one end.
+There is something in this picture that one does not see from above. Plank 1 needs only the rock. From plank 2 on, each plank lies on *two* sorts of things. One is the line before it. The other is the piece of rock that allows the step from the old line to the new one. Whoever forgets to name the rock leaves a plank that hangs by one end.
 
-Oliver wanted to know if the small pieces of rock are of any use, since everybody knows them anyway. He pulled out $ba=ab$. For a moment nothing happened. Then plank 4 came down, and plank 5 came down on his foot. The first three stayed where they were. There are places in mathematics that do not have this piece of rock. For the matrices of the volume about linear algebra, $BA$ and $AB$ are often two different things, and there the formula with $2ab$ is often false.
+Oliver wanted to know if the small pieces of rock are of any use, since everybody knows them anyway. He pulled out $ba=ab$. For a moment nothing happened. Then plank 4 came down, and plank 5 came down on his foot. The first three stayed where they were. There are places in mathematics that do not have this piece of rock. In the volume about linear algebra we shall multiply whole tables of numbers, called matrices. For two of them $BA$ and $AB$ are often different, and then the formula with $2ab$ is false.
 
-![Figure 4. The rule that ba equals ab is gone. Planks 4 and 5 fall, and planks 1, 2 and 3 stay.](figs/04-en.svg)
+![Figure 4. The axiom ba = ab is gone. Planks 4 and 5 fall, and planks 1, 2 and 3 stay.](figs/04-en.svg)
 
-What they had built is called a **proof**. It is a list of sentences that comes to an end. Each sentence is given, or it is rock, or it was proved earlier, or it follows from sentences above it by a rule. The last sentence is the one that we wanted. This is the opposite of what Oliver had done in the morning, when he began with the last one.
+What they had built is called a **proof**. It is a list of sentences that comes to an end. Each sentence is given, or it is rock, or it was proved earlier, or it follows from sentences above it. The last sentence is the one that we wanted. Oliver had begun with it in the morning.
 
-It is also a polite thing. Nobody has to believe Ponver because he is broad, or Professor Abel because he is old. A reader takes a pencil, stops at each line, and asks what it lies on. Whoever finds a line without an answer may say so, and the oldest professor must wait until it is repaired.
+Nobody has to believe Ponver because he is broad, or Professor Abel because he is old. A reader takes a pencil, stops at each line, and asks what it lies on. Whoever finds a line without an answer may say so, and the oldest professor must wait until it is repaired.
 
 ## What stands on the back
 
-A sentence that has a proof is a **theorem**, and from then on it can carry others, just like rock. Nobody has to climb down and check it again. On the back of each plank Ponver writes one more word, and it says what the plank is for. A **lemma** is a small plank that was laid because a larger one needed it. A **corollary** lies directly on a theorem and needs hardly a nail. Put $1$ in the place of $b$ in plank 5, and you have one: $(a+1)^2=a^2+2a+1$. So $21^2$ is $400+40+1=441$, and no pencil has touched $21$ times $21$. These words say how important a plank is. They do not say how true it is. A lemma is as true as a theorem.
+A sentence that has a proof is a **theorem**, and from then on it can carry others, just like rock. Nobody has to climb down and check it again. On the back of each plank Ponver writes one more word. A **lemma** is a small plank that was laid because a larger one needed it. A **corollary** lies directly on a theorem and needs hardly a nail. Put $1$ in the place of $b$ in plank 5, and you have one: $(a+1)^2=a^2+2a+1$. So $21^2$ is $400+40+1=441$, and no pencil has touched $21$ times $21$. A lemma is just as true as a theorem. The words only say what a plank is for.
 
 ![Figure 5. The corollary on a square of 21 by 21: a square of 20, two strips of 20, and one panel.](figs/05-en.svg)
 
 ## The two banks
 
-Most claims in mathematics have the same shape: *if P, then Q*. The near bank is P, the **hypothesis**, which means what is given. The far bank is Q, the **conclusion**, which means what we want to reach. Here P was "$a$ and $b$ are numbers", and Q was the formula. At the bridge head Ponver keeps a board with the ways across. For now it is like the timetable of a station: one need not know the trains yet.
-
-| Way across | What one does | Tale |
-|---|---|---|
-| Direct | Start at P and build until Q | 3.2 |
-| From the other side | Start at "not Q" and build until "not P" | 3.3 |
-| Contradiction | Let P and "not Q" in together, and wait for something impossible | 3.4 |
-| Cases | Where the road divides, build on each branch until Q | 3.5 |
+Most claims in mathematics have the same shape: *if P, then Q*. The near bank is P, the **hypothesis**, which means what is given. The far bank is Q, the **conclusion**, which means what we want to reach. Here P was "$a$ and $b$ are numbers", and Q was the formula. At the bridge head Ponver keeps a board with four ways across. The next four tales walk over them, one after the other, and for now it is enough to look at the pictures.
 
 ![Figure 6. Four ways to be sure of "if P, then Q".](figs/06-en.svg)
 
 ## The road so far
 
-![Figure 7. What the day lies on. Without the rock there is no first plank, and without the rules there is no second one.](figs/07-en.svg)
+![Figure 7. What the day lies on: rock, what is given, and the rules of logic that lead from line to line.](figs/07-en.svg)
 
 In the evening the landing had $49$ panels and no hole, and one could dance on it. Ponver does not dance, but he hummed while he put the pencil back into his beard:
 
@@ -123,11 +116,11 @@ In the evening the landing had $49$ panels and no hole, and one could dance on i
 
 | Before you trust a plank, be bold
 | And ask it what it has for hold.
-| It names a rule, it names a friend
+| It names the rock, it names a friend
 | That lay there first. Go on. Descend.
 | Ask each of them, and ask once more,
 | And when you reach the canyon floor,
-| The words we chose, the rules we share,
+| The words we chose, the rock we share,
 | Turn round and climb. The bridge is there.
 :::
 
@@ -143,9 +136,9 @@ For the next part he needed planks in pairs, one for the left foot and one for t
 >
 > **Theorem.** For all numbers $a$ and $b$: $(a+b)^2=a^2+2ab+b^2$.
 
-How to read it: "statement" is the word of logic for a sentence that is true or false. The letters $a$ and $b$ stand for any two numbers, and $ab$ means $a$ times $b$. "Finite" says that the list comes to an end. The "rules of logic" are steps like this one from Chapter 1: if we have P, and we have "if P, then Q", then we have Q. It is the second thing on which each plank lies.
+How to read it: "statement" is the word of logic for a sentence that is true or false. The letters $a$ and $b$ stand for any two numbers, and $ab$ means $a$ times $b$. "Finite" says that the list comes to an end. The "rules of logic" are steps like this one from Chapter 1: if we have P, and we have "if P, then Q", then we have Q. For plank 4 the P is plank 3, and the rock $ba=ab$ gives "if plank 3, then plank 4".
 
-The formula holds for negative numbers too, although no beam has a negative length. For $5$ and $-2$ the left side is $3^2=9$, and the right side is $25-20+4=9$. The picture of the landing knows only lengths. The five planks use only the rules, and the rules hold for all numbers.
+The formula holds for negative numbers too, although no beam has a negative length. For $5$ and $-2$ the left side is $3^2=9$, and the right side is $25-20+4=9$. The picture of the landing knows only lengths. The five planks use only the rock, and the rock holds for all numbers.
 
 ## Alice's notebook
 

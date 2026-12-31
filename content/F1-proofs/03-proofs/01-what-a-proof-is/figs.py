@@ -12,25 +12,25 @@ Stack, cliff, grass, ponver, PLANK, EDGE, STONE, DARK = (B[k] for k in ('Stack',
 TEXT = {
     'en': dict(
         air='lies on nothing', circle='lie on each other', rock='lie on rock', holds='THIS BRIDGE HOLDS',
-        m3='3 m', m4='4 m', open='open', square='what "square" means', brackets='rule for brackets', swap='ba = ab', twice='what "twice" means',
+        m3='3 m', m4='4 m', open='open', square=('what "square"', 'means'), brackets=('the bracket', 'law'), swap=('ba = ab',), twice=('what "twice" means',),
         gone='ba = ab is gone', direct='Direct', other='From the other side', contra='Contradiction', cases='Cases', nq='not Q', np='not P', bang='impossible!',
-        road=[('Rock', 'axioms, definitions'), ('Given', 'any a and any b'), ('Rules', 'one for each step'), ('Planks 1 to 4', 'each on two things'), ('Plank 5', 'the claim, at the end')],
+        road=[('Rock', 'axioms, definitions'), ('Given', 'any a and any b'), ('Rules of logic', 'from line to line'), ('Planks 1 to 4', 'on rock and on the line before'), ('Plank 5', 'the claim, at the end')],
         titles=['Left: a plank tips into the gorge. Middle: two planks lean on each other and fall. Right: two planks lie on rock, and Ponver stands beside them',
                 'A square of 7 by 7 places. A square of 9 and a square of 16 are filled, and two rectangles of 12 are open',
-                'Five planks in a stack. Each lies on the one below, and on a rule in the rock at its side',
-                'The same stack without the rule ba = ab: planks 4 and 5 are drawn as falling, planks 1 to 3 stay',
+                'Five planks in a stack. Each lies on the one below, and on a piece of rock at its side. Plank 4 has two pieces of rock',
+                'The same stack without the axiom ba = ab: planks 4 and 5 are drawn as falling, planks 1 to 3 stay',
                 'A square of side 21, cut into a square of 400, two strips of 20 and one panel',
                 'Four small pictures: from P to Q, from not Q to not P, P and not Q lead to something impossible, and a road with two branches to Q',
                 'Rock, what is given and the rules carry planks 1 to 4, and these carry plank 5']),
     'vi': dict(
         air='không nằm trên gì', circle='tựa vào nhau', rock='nằm trên đá', holds='CẦU NÀY VỮNG',
-        m3='3 m', m4='4 m', open='hở', square='nghĩa "bình phương"', brackets='quy tắc phá ngoặc', swap='ba = ab', twice='nghĩa "hai lần"',
+        m3='3 m', m4='4 m', open='hở', square=('nghĩa của', '"bình phương"'), brackets=('tính chất', 'phân phối'), swap=('ba = ab',), twice=('nghĩa của "hai lần"',),
         gone='ba = ab đã bị rút', direct='Trực tiếp', other='Từ bờ bên kia', contra='Phản chứng', cases='Theo trường hợp', nq='không Q', np='không P', bang='vô lý!',
-        road=[('Đá', 'tiên đề, định nghĩa'), ('Điều đã cho', 'a và b bất kỳ'), ('Quy tắc', 'mỗi bước một quy tắc'), ('Tấm 1 đến tấm 4', 'mỗi tấm nằm trên hai thứ'), ('Tấm 5', 'điều cần chứng minh')],
+        road=[('Đá', 'tiên đề, định nghĩa'), ('Điều đã cho', 'a và b bất kỳ'), ('Quy tắc của logic', 'từ hàng này sang hàng sau'), ('Tấm 1 đến tấm 4', 'tựa vào đá và vào hàng đứng trước'), ('Tấm 5', 'điều cần chứng minh')],
         titles=['Bên trái: một tấm ván chúi xuống vực. Ở giữa: hai tấm ván tựa vào nhau cùng rơi. Bên phải: hai tấm ván nằm trên đá, bác Ponver đứng cạnh',
                 'Hình vuông 7 nhân 7 ô. Một hình vuông 9 ô và một hình vuông 16 ô đã lát kín, hai hình chữ nhật 12 ô còn hở',
-                'Năm tấm ván xếp chồng. Mỗi tấm nằm trên tấm dưới và trên một quy tắc trong đá ở bên cạnh',
-                'Chồng ván ấy khi thiếu quy tắc ba = ab: tấm 4 và tấm 5 rơi, tấm 1 đến tấm 3 ở lại',
+                'Năm tấm ván xếp chồng. Mỗi tấm nằm trên tấm dưới và trên một tảng đá ở bên cạnh. Tấm 4 cần hai tảng đá',
+                'Chồng ván ấy khi thiếu tiên đề ba = ab: tấm 4 và tấm 5 rơi, tấm 1 đến tấm 3 ở lại',
                 'Hình vuông cạnh 21 cắt thành một hình vuông 400 ô, hai dải 20 ô và một ô lẻ',
                 'Bốn hình nhỏ: từ P đến Q, từ không Q đến không P, P và không Q dẫn đến điều vô lý, và một con đường có hai nhánh cùng đến Q',
                 'Đá, điều đã cho và các quy tắc đỡ tấm 1 đến tấm 4, và bốn tấm ấy đỡ tấm 5']),
@@ -105,30 +105,36 @@ def stack(s, t, gone=None):
         p.put(k, 350, y, 250, f'{k}.  {ROWS[k]}', kind='top' if k == 5 else 'wood')
     base = 400
     s.poly([(20, base), (680, base), (680, base+46), (20, base+46)], STONE, DARK, 2)
-    pillars = [(right, 1, 'square'), (left, 2, 'brackets'), (right, 4, 'swap'), (left, 5, 'twice')]
-    for x, k, name in pillars:
+    # (left edge, width, middle of the pillar): the two high pieces of rock pass beside the two low ones
+    pillars = [(508, 132, 574, 1, 'square'), (60, 132, 126, 2, 'brackets'), (508, 182, 666, 4, 'swap'), (10, 182, 34, 5, 'twice')]
+    for _left, _wide, foot, k, name in pillars:
         lost = name == gone
-        s.line(x, 412-72*k+34, x, base, '#bdb6aa', 26 if not lost else 2, '' if not lost else '5 7')
-    # the rules stand in the rock and reach up to their plank
-    for x, k, name in pillars:
+        s.line(foot, 412-72*k+34, foot, base, '#bdb6aa', 26 if not lost else 2, '' if not lost else '5 7')
+    # the pieces of rock reach up to their plank
+    for x, w, _foot, k, name in pillars:
         y, lost = 412-72*k, name == gone
         if lost:
-            s.add(f'<rect x="{x-82}" y="{y+4}" width="164" height="32" fill="#fff" stroke="{GREY}" stroke-width="2" stroke-dasharray="6 5"/>')
-            s.text(x, y+26, t['gone'], size=15)
-        else:
-            s.rect(x-82, y+4, 164, 32, STONE, DARK, 2)
-            s.text(x, y+26, t[name], size=15)
+            s.add(f'<rect x="{x}" y="{y+4}" width="{w}" height="32" fill="#fff" stroke="{GREY}" stroke-width="2" stroke-dasharray="6 5"/>')
+            s.text(x+w/2, y+26, t['gone'], size=15)
+            continue
+        two = len(t[name]) == 2
+        s.rect(x, y-4 if two else y+4, w, 48 if two else 32, STONE, DARK, 2)
+        for i, words in enumerate(t[name]):
+            s.text(x+w/2, y+(16+19*i if two else 26), words, size=15)
 
     def arm(x, k):
         y = 412-72*k+20
         if k not in down:
-            s.line(x+82 if x < 350 else x-82, y, 225 if x < 350 else 475, y, EDGE, 6)
+            s.line(192 if x < 350 else 508, y, 225 if x < 350 else 475, y, EDGE, 6)
     for x, k in ((right, 1), (left, 2), (right, 4), (left, 5)):
         if k not in down:
             arm(x, k)
     # plank 3 uses the brackets again
     if 3 not in down:
-        s.line(left+70, 412-140, 225, 412-216+26, EDGE, 6)
+        s.line(172, 412-146, 225, 412-216+26, EDGE, 6)
+    # plank 4 uses the meaning of "square" again; without plank 4 this post ends in the air
+    high = 214 if 4 in down else 156
+    s.path(f'M508 344 H491 V{high}'+('' if 4 in down else ' H475'), stroke=EDGE, width=6)
     for k in ROWS:
         if k > 1 and k not in down:
             s.line(350, 412-72*k+40, 350, 412-72*(k-1), EDGE, 6)
