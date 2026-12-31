@@ -42,4 +42,8 @@ if __name__ == '__main__':
         '0': [1, 2, 3, 4, 5, 6, 7, 8], '1/3': [1, 0, 1, 0, 1, 0, 1, 0], '3/10': [1, 0, 1, 2, 1, 0, 1, 2], '1/2': [-1, 0, 1, 2, 3, 4, 5, 6]}, slopes
     # the piece above the quarter from 1/4 to 1/2 is a quarter-size copy
     assert all(hill(12, F(1, 4) + F(j, 1024)) == F(1, 2) + hill(10, F(j, 256)) / 4 for j in range(257))
+    # question 3: with teeth of height 1/4**k the hill is x(1 - x), after n evenings exactly at the corners
+    for j in range(129):
+        x = F(j, 128)
+        assert sum(zig(2**(k - 1) * x) * 2 / 4**k for k in range(1, 8)) == x * (1 - x)
     print('ok')

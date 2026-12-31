@@ -38,7 +38,7 @@ The picture is a strong hint, but not yet a reason. Not every piece looks like t
 
 After evening $n$ the hill is a broken line. Its board is divided into $2^n$ equal widths, and above each width lies one straight piece. All layers that come later have height 0 at the two ends of each width. So the ends of a piece never move again: they belong to the plan.
 
-Now choose any place $x$ and never leave it. Every evening one straight piece lies above it. (If $x$ is itself a corner, take the piece to its right.) How steep is that piece? Each layer has brought one side of a tooth to it, and this side goes up with slope $1$ or down with slope $-1$. So the slope of the piece is a sum of $n$ numbers, and each one is $+1$ or $-1$.
+Now choose any place $x$ and never leave it. Every evening one straight piece lies above it. (If $x$ is itself a corner, take the piece to its right, and at the right end of the board the piece to its left.) How steep is that piece? Each layer has brought one side of a tooth to it, and this side goes up with slope $1$ or down with slope $-1$. So the slope of the piece is a sum of $n$ numbers, and each one is $+1$ or $-1$.
 
 | Evening | Slope over $x=0.3$ | over $x=\frac13$ | over $x=0$ |
 |---:|---:|---:|---:|
@@ -54,7 +54,7 @@ Look down any column. From one evening to the next the number changes by exactly
 ![Figure 4. The slope of the piece over three places, evening by evening. Every step is one up or one down.](figs/04-en.svg)
 
 ::: {.verse}
-**The restless ruler**
+**The Restless Ruler**
 
 | I laid my ruler on the hill.
 |     It fitted, for a day.
@@ -69,17 +69,15 @@ Look down any column. From one evening to the next the number changes by exactly
 
 ## Why the plan has no slope there
 
-These slopes belong to the pieces of unfinished hills. What do they say about the plan? The two ends of each piece lie on the plan, one on the left of $x$ and one on the right, or at $x$ itself. Call them $A$ and $B$, and call $P$ the point of the plan above $x$. One can go from $A$ to $B$ directly. One can also go from $A$ to $P$ and then from $P$ to $B$. The direct line cannot be steeper than both parts of the detour, and it cannot be less steep than both. Its slope lies between their two slopes. (If $P$ is $A$ itself, the second part is the whole way.)
+These slopes belong to the pieces of unfinished hills. What do they say about the plan? The two ends of each piece lie on the plan, one on the left of $x$ and one on the right, or at $x$ itself. Call them $A$ and $B$, and call $P$ the point of the plan above $x$. One can go from $A$ to $B$ directly. One can also go from $A$ to $P$ and then from $P$ to $B$. The direct line cannot be steeper than both parts of the detour, and it cannot be less steep than both. Its slope lies between their two slopes. In the figure the first part has the slope 2.7 and the second one $-0.1$, and the line has the slope 1. (If $P$ is $A$ or $B$ itself, one part is the whole way.)
 
-![Figure 5. The line from A to B and the detour over P. The slope of the line lies between the slopes of the two parts.](figs/05-en.svg)
+![Figure 5. The line from A to B and the detour over P. The line is blue, the detour orange, and everything is drawn flatter than it is.](figs/05-en.svg)
 
 Suppose now that the plan had a slope at $x$, let us say 0.4. A slope at $x$ means: lines from $P$ to points of the plan close to $P$ have slopes as near to 0.4 as we like (Chapter 7). $A$ and $B$ come closer and closer to $P$, because each evening halves the width. So the slopes of both parts tend to 0.4, and the slope between them has no choice: it tends to 0.4 too. But the slopes between them are the numbers of our table, and they never settle. So there is no slope 0.4 at $x$, and no other number does better.
 
 About $x$ we have used nothing at all. The plan has a slope at no place. It is a continuous curve that is nowhere differentiable, and it is called **Takagi's function**, after the man who thought of it.
 
-It matters that $A$ and $B$ lie on both sides of $x$. If both lay on the right, the piece between them could be far steeper than each line that starts at $P$, and nothing would follow.
-
-One more thing should be said, because it is easy to conclude too much from the last tale. The slopes of the layers are $\pm1$, and the budget $1+1+1+\cdots$ has no total. That alone proved nothing. A test that is silent does not say no. The no came from the count.
+One more thing should be said, because it is easy to conclude too much from the last tale. The slopes of the layers are $\pm1$, and the budget $1+1+1+\cdots$ has no total. That alone proves nothing (Tale 14.5). The proof is in the table: each evening the slope changes by 1.
 
 ## Mountains by halving
 
@@ -104,10 +102,10 @@ The museum paid, and asked for a favour. It wanted to send copies of the hill to
 > **Continuous.** $0\le\frac{s(2^kx)}{2^k}\le\frac1{2^{k+1}}$ and $\sum\frac1{2^{k+1}}=1$. The M-test gives uniform convergence.
 >
 > **No derivative.** For given $x$ and $n\ge1$ choose the integer $j$ with $a_n=\frac j{2^n}\le x<\frac{j+1}{2^n}=b_n$. Then
-> $$D_n=\frac{T(b_n)-T(a_n)}{b_n-a_n}=\sum_{k=0}^{n-1}(\pm1),\qquad |D_{n+1}-D_n|\ge1.$$
+> $$D_n=\frac{T(b_n)-T(a_n)}{b_n-a_n}=\sum_{k=0}^{n-1}(\pm1),\qquad |D_{n+1}-D_n|=1.$$
 > If $T'(x)$ existed, then $D_n\to T'(x)$. But $(D_n)$ is not a Cauchy sequence.
 
-The term with number $k$ is the layer of evening $k+1$, and $\frac12$ is the height of the first tooth. $D_n$ is the slope of the piece above $x$ after evening $n$. For terms with $k\ge n$ the numbers $2^ka_n$ and $2^kb_n$ are integers, so these layers add nothing to $D_n$. The signs depend on $n$ too: the next piece is one half of the last one, on it the old signs stay, and one new sign is added. That is why $D_{n+1}-D_n$ is $1$ or $-1$. The step "$D_n\to T'(x)$" is the detour over $P$, and it needs $a_n\le x\le b_n$.
+The function $s$ is a zigzag along the whole line: it is 0 at the integers and $\frac12$ in the middle between two of them. The term with number $k$ is the layer of evening $k+1$, and $\frac12$ is the height of the first tooth. $D_n$ is the slope of the piece above $x$ after evening $n$. For terms with $k\ge n$ the numbers $2^ka_n$ and $2^kb_n$ are integers, so these layers add nothing to $D_n$. The next piece is one half of the last one. On it the old signs stay, and one new sign is added. That is why $D_{n+1}-D_n$ is $1$ or $-1$. The step "$D_n\to T'(x)$" is the detour over $P$, and it needs $a_n\le x\le b_n$.
 
 ## Alice's notebook
 
@@ -126,13 +124,13 @@ The term with number $k$ is the layer of evening $k+1$, and $\frac12$ is the hei
 3. Vessolm makes the teeth of layer $k$ only $\frac1{4^k}$ metre high, for $k=1,2,3,\ldots$, still with $2^{k-1}$ teeth on the board. How steep are the sides of layer $k$? Can the slopes still walk to and fro for ever?
 
 ::: {.answers}
-**Answers.** 1. The layers give $\frac38$, then $\frac12\cdot\frac14=\frac18$, then $\frac14\cdot\frac12=\frac18$, and after that 0. The height is $\frac58$ metre, reached on evening 3. 2. They are $-1,0,1,2,3$. After that they grow by 1 every evening, so on its right side the hill gets steeper than every line: $\frac12$ is the bottom of a sharp notch. 3. Half a tooth of layer $k$ is $\frac1{2^k}$ metre wide and $\frac1{4^k}$ high, so its sides have the slope $\frac1{2^k}$. These numbers have the total 1, so now the slopes over each place do settle.
+**Answers.** 1. The layers give $\frac38$, then $\frac12\cdot\frac14=\frac18$, then $\frac14\cdot\frac12=\frac18$, and after that 0. The height is $\frac58$ metre, reached on evening 3. 2. They are $-1,0,1,2,3$. After that they grow by 1 every evening, so on its right side the hill gets steeper than every line: $\frac12$ is the bottom of a sharp notch. 3. Half a tooth of layer $k$ is $\frac1{2^k}$ metre wide and $\frac1{4^k}$ high, so its sides have the slope $\frac1{2^k}$. These numbers have the total 1, so now the slopes over each place do settle. Even the corners go away. At $\frac12$ the slopes on the right side go to $-\frac12+\frac14+\frac18+\cdots=0$, and on the left side to 0 too. The finished hill is the smooth curve $x(1-x)$.
 :::
 
 ## History notes
 
-**A curve that came back again and again.** In 1872 Weierstrass gave the Berlin Academy a paper with a continuous function without a slope anywhere, built from cosine waves. It was printed in 1875, by Paul du Bois-Reymond. The hill of zigzags is from 1903. Teiji Takagi called his paper "A simple example of the continuous function without derivative". Others found nearly the same curve later without knowing of him: Bartel van der Waerden in 1930, with tenths in place of halves, and Tambs-Lyche in 1939, who was the first to print a drawing of it, made by hand.
+**A curve that came back again and again.** In 1872 Weierstrass gave the Berlin Academy a paper with a continuous function without a slope anywhere, built from cosine waves. It was printed in 1875, by Paul du Bois-Reymond. The hill of zigzags is from 1903. Teiji Takagi called his paper "A simple example of the continuous function without derivative". Others found nearly the same curve later without knowing of him, for example Bartel van der Waerden in 1930, with tenths in place of halves.
 
-**A plague.** Not everybody was pleased. In 1893 Charles Hermite wrote to Thomas Stieltjes that he turned away in fright from this "lamentable plague" of functions without derivatives. In 1899 Henri Poincaré complained about a mass of bizarre functions that were made to look as little as possible like the honest ones that serve some purpose. The study went on all the same. At which places exactly Takagi's hill becomes infinitely steep was settled only 77 years after his paper.
+**A plague.** Not everybody was pleased. In 1893 Charles Hermite wrote to Thomas Stieltjes that he turned away in fright from this "lamentable plague" of functions without derivatives. In 1899 Henri Poincaré complained about a mass of bizarre functions that were made to look as little as possible like the honest ones that serve some purpose. The study went on all the same. In 1933 a journal asked its readers at which places Takagi's hill is infinitely steep. An answer came in 1936, but it had a mistake that nobody noticed for a long time. It took 77 years until the question was answered correctly.
 
 *Source: P. C. Allaart and K. Kawamura, "The Takagi function: a survey" (2011); A. Pinkus, "Weierstrass and approximation theory" (2000); "The function concept", MacTutor History of Mathematics Archive.*
