@@ -49,11 +49,13 @@ Of the $64$ cuts he had tried $21$, and $43$ were left. One could file those too
 
 Alice's way sounds like nonsense at first. In order to show that there are no two, she began with two.
 
-Suppose somebody has a key that opens door $7$. We call it $b$. And suppose somebody has a key that opens door $7$, and we call it $c$. We know nothing else about them, neither where they hang nor who filed them. What does the lock say? The first tooth of $b$ has height $3$, because the lock wants it. The first tooth of $c$ has height $3$ too, for the same reason. The second tooth is $1$ on both. The third is $4$ on both. So $b$ and $c$ have the same cut. They are one key with two names.
+Suppose somebody has a key that opens door $7$. We call it $b$. And suppose somebody has a key that opens door $7$, and we call it $c$. Perhaps these are two keys. Perhaps it is one key that has been given two names. We do not know, and we know nothing else about them either, not where they hang and not who filed them. What does the lock say? The first tooth of $b$ has height $3$, because the lock wants it. The first tooth of $c$ has height $3$ too, for the same reason. The second tooth is $1$ on both. The third is $4$ on both. So $b$ and $c$ have the same cut. They are one key with two names.
 
 ![Figure 3. Two keys, b and c, of which we know only that they open door 7. The lock fixes each tooth, and tooth by tooth they turn out to be the same.](figs/03-en.svg)
 
-That is the whole proof, and not one key was carried anywhere. It speaks about the key in the kitchen and about the key that will be cut tomorrow, because $b$ and $c$ are **arbitrary**. We were not allowed to assume that they are different. We were not allowed to assume that they are equal either. That had to come out.
+That is the whole proof, and not one key was carried anywhere. It speaks about the key in the kitchen and about the key that will be cut tomorrow, because $b$ and $c$ are **arbitrary**. That they are equal was not put in at the start. It came out at the end.
+
+There is a second way. One may also begin with "let $b$ and $c$ be *different*". Then one has to arrive at something impossible. Here that is soon done: the cuts are different, and yet the lock makes all three teeth the same.
 
 ::: {.verse}
 **Two Names**
@@ -64,7 +66,7 @@ That is the whole proof, and not one key was carried anywhere. It speaks about t
 | The first tooth of them both is three.
 |
 | The next is one, the last is four,
-| On b, on c, the same again.
+| On b, on c, all three the same.
 | So there was one key, and no more.
 | It only had a second name.
 :::
@@ -75,7 +77,7 @@ Does the trick perhaps prove too much? Let us try it at door $12$. If $b$ and $c
 
 ## Letters and numbers
 
-Three houses further down, the postman listened with interest. An address is a promise of exactly this kind. If on the envelope stands *door 7*, there must be a door with that number, or else the letter comes back. And there must not be two, or else he has to choose. A telephone number, a seat in a theatre and a name for a file on a computer live from the same two promises.
+The postman had come in with the letters, and he listened with interest. An address is a promise of exactly this kind. If on the envelope stands *door 7*, there must be a door with that number, or else the letter comes back. And there must not be two, or else he has to choose. A telephone number, a seat in a theatre and a name for a file on a computer live from the same two promises.
 
 ![Figure 5. A letter for number 7 in three streets. In the first nobody gets it. In the third the postman must choose. Only the middle street has the door with number 7.](figs/05-en.svg)
 
@@ -83,7 +85,7 @@ With numbers one proceeds in the same way. Is there exactly one whole number $x$
 
 $$\begin{gathered}2b+1=7\quad\text{and}\quad2c+1=7\\2b+1=2c+1\\2b=2c\\b=c\end{gathered}$$
 
-In the second line both sides are $7$. Then we take away $1$ on both sides, and then we halve. So there is exactly one. That $4$ is no solution would not have been a proof, and that $5$ is none would not have helped much.
+In the second line both sides are $7$. Then we take away $1$ on both sides, and then we halve. So there is exactly one. Oliver's way would be to try $4$, and then $5$, and then $6$. None of them is a solution, but there is always a next number, and that way never ends.
 
 | Equation | Domain | Solutions | Exactly one? |
 |---|---|---|---|
@@ -94,13 +96,13 @@ In the second line both sides are $7$. Then we take away $1$ on both sides, and 
 
 ![Figure 6. Three equations on the whole numbers. No solution, exactly one, and two.](figs/06-en.svg)
 
-The two middle lines have the same equation, and only the domain has changed. Why can it have no second solution on the natural numbers? If $b$ and $c$ were different, one would be smaller, and the smaller natural number has the smaller square. Then the squares could not both be $4$.
+The two middle lines have the same equation, and only the domain has changed. Why can it have no second solution on the natural numbers? Here the second way is the quicker one. If $b$ and $c$ were different, one of them would be smaller, say $b$. Then $b\cdot b$ is at most $b\cdot c$, and $b\cdot c$ is less than $c\cdot c$. So the squares are different, and they cannot both be $4$.
 
-And what is the opposite of "exactly one"? Many people say "none". But the opposite has two doors: there is none, **or** there are at least two different ones. Whoever wants to break the promise may take either.
+And what is the opposite of "exactly one"? The quick answer is "none". But the opposite has two doors: there is none, **or** there are at least two different ones. Whoever wants to break the promise may take either.
 
 ## The road so far
 
-![Figure 7. What lies on what. "The key" rests on two planks, and each of them needs its own proof.](figs/07-en.svg)
+![Figure 7. What lies on what. "The key" rests on two promises, and each of them needs its own proof.](figs/07-en.svg)
 
 Now that both were shown, Kennax could write the small word that had been missing: *This is **the** key to door 7.* The gentleman thanked her, folded the sheet, and lifted his doormat to put it there. Under the mat lay a second key. It was rusty, and it was cut $3$-$1$-$4$.
 
@@ -116,7 +118,7 @@ Nobody spoke for a while. The proof was in order. It was about cuts, and there i
 >
 > **The opposite.** $\lnot\,\exists!\,x\,P(x)$ says: there is no $x$ with $P(x)$, or there are $b\ne c$ with $P(b)$ and $P(c)$.
 
-The mark after the $\exists$ is an exclamation mark, and here it means "exactly one". Nobody is shouting. $\exists!\,x\,(2x+1=7)$ is read "there exists exactly one $x$ with two $x$ plus one equal to seven". The arrow $\Rightarrow$ is read "if, then", as in Chapter 1.
+The mark after the $\exists$ is an exclamation mark, and here it means "exactly one". Nobody is shouting. $\exists!\,x\,(2x+1=7)$ is read "there exists exactly one $x$ with two $x$ plus one equal to seven". The arrow $\Rightarrow$ is read "if, then", as in Chapter 1, and $b\ne c$ is read "$b$ is not equal to $c$".
 
 ## Alice's notebook
 
@@ -140,7 +142,7 @@ The mark after the $\exists$ is an exclamation mark, and here it means "exactly 
 
 ## History notes
 
-**Euclid and the second point.** Take a line $AB$, and over it a point $C$ with fixed distances from $A$ and from $B$. Can there be another such point on the same side? In Book I of the *Elements*, Proposition 7, Euclid shows that there cannot. He begins as Alice does: suppose there were a second point $D$. Then he follows the angles until one of them is equal to another and also much greater than it, "which is impossible". He draws only one of the possible positions of $D$, and later readers added the others. He needs the result at once, in the next proposition, for two triangles whose three sides are equal in pairs.
+**Euclid and the second point.** Take a line $AB$, and over it a point $C$ with fixed distances from $A$ and from $B$. Can there be another such point on the same side? In Book I of the *Elements*, Proposition 7, Euclid shows that there cannot. He takes the second way, the one that begins with "different": suppose there were another point $D$. Then he follows the angles until one of them is equal to another and also much greater than it, "which is impossible". He draws only one of the possible positions of $D$, and later readers added the others. He needs the result at once, in the next proposition, for two triangles whose three sides are equal in pairs.
 
 *Source: Euclid, "Elements", Book I, Proposition 7, edition of D. E. Joyce, Clark University.*
 

@@ -23,7 +23,7 @@ TEXT = {
                 'Planks: at the bottom there is, and for all b and c. On them at least one and at most one. On top exactly one']),
     'vi': dict(
         cases=['không có', 'có một và chỉ một', 'có nhiều hơn một'], tested='đã thử: 20', right='mở được cửa 7: 1', empty='chưa thử: 43', lock='ổ khóa cửa {}', wants='đòi', any_='không kiểm tra', tooth=['răng 1', 'răng 2', 'răng 3'],
-        same='giống nhau', may='có thể khác', one='b = c', stuck='không suy ra được b = c', letter='Số 7', streets=['không ai nhận', 'một cửa, một lá thư', 'cửa nào trong hai?'],
+        same='giống nhau', may='có thể khác', one='b = c', stuck='không suy ra được b = c', letter='Số 7', streets=['không ai nhận', 'một cửa, một lá thư', 'cửa nào đây?'],
         lines=['x² = -1', '2x + 1 = 7', 'x² = 4'], found=['không có', 'một', 'hai'],
         planks=[[(20, 660, 'Có một và chỉ một chiếc chìa', '')], [(20, 330, 'Có ít nhất một', 'chiếc chìa xoay được'), (350, 330, 'Có nhiều nhất một', 'cứ cho là có hai: b = c')],
                 [(20, 330, 'Tồn tại', 'đưa ra một vật chứng'), (350, 330, 'Với mọi b và mọi c', 'cả hai đều tùy ý')]],
@@ -61,13 +61,13 @@ def field(t):
         x, y = 24 + i % 8 * 50, 18 + i // 8 * 42
         right, tried = cut == SEVEN, cut in SHOP
         s.rect(x, y, 48, 40, '#fbdcc0' if right else '#e6ecf2' if tried else '#fff', ORANGE if right else GREY, 3 if right else 1.2, r=3)
-        s.text(x + 24, y + 25, '-'.join(map(str, cut)), INK if right or not tried else GREY, bold=right, size=14)
         if tried:
-            s.line(x + 5, y + 35, x + 43, y + 5, BLUE, 2.6)
+            s.line(x + 5, y + 35, x + 43, y + 5, '#8fb4de', 4)
+        s.text(x + 24, y + 25, '-'.join(map(str, cut)), INK, bold=right, size=14)
     for y, fill, edge, words in ((90, '#e6ecf2', GREY, t['tested']), (160, '#fbdcc0', ORANGE, t['right']), (230, '#fff', GREY, t['empty'])):
         s.rect(452, y, 40, 34, fill, edge, 3 if edge == ORANGE else 1.2, r=3)
         if words == t['tested']:
-            s.line(457, y + 29, 487, y + 5, BLUE, 2.6)
+            s.line(457, y + 29, 487, y + 5, '#8fb4de', 4)
         s.text(506, y + 23, words, at='start', bold=True)
     return s
 
@@ -97,7 +97,7 @@ def names(t, number, wants, b, c, end):
         s.text(582, 114 + 40 * i + 24, t['may'] if w is None else t['same'], ORANGE if w is None else BLUE, at='start', size=15, bold=True)
     s.text(604, 268, end if len(end) < 8 else '', bold=True, size=24, italic=True)
     if len(end) >= 8:
-        s.text(604, 268, end, ORANGE, bold=True, size=14)
+        s.text(596, 268, end, ORANGE, bold=True, size=14)
     return s
 
 
