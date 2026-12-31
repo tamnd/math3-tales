@@ -1,195 +1,173 @@
 ---
 title: No Hook Shared, No Hook Empty
+form: 2
+quote: "Fifty years, and nobody has ever counted me."
+by: "The old attendant, about his coat"
 ---
 
-::: sofar
-**The story so far.** On Saturday the season begins at the opera, and each guest must find the right coat at once. On Wednesday Oliver and Alice found out the system of the old attendant. The slip in each pocket names a seat, and a line on the wall turns the seat into a hook: *Twice. On the left, one less.* By ten in the evening the coats were hanging. One hook had no coat, M24 in the corner, and one coat had no slip. It was small and brown, and it lay on the counter all alone.
+Loxenn had two wishes, and he used one breath for both. "No two coats on one hook and no hook without a coat," he said on Thursday morning, screwed one more hook to the end of the short rail, and went to polish the numbers. On Sunday, after fifty years, he would stop, and somebody had to write such things down.
+
+Alice wrote them down in two lines. Oliver took the pencil and joined the lines with a bracket. It was one wish, he said, and the old man had only said it twice, as old men do. If each coat has a hook of its own, then the coats fill the rail, and that is that.
+
+It sounds sensible. Are the two wishes one wish?
+
+## Four evenings on paper
+
+One finds this out best with few coats. Alice drew four small evenings. In each of them each coat gets exactly one hook, so in each of them there is a function from the coats to the hooks, as in section 5.1.
+
+![Figure 1. Four evenings. In the first no hook is shared, in the second no hook is empty, in the third both are true, and in the fourth neither.](figs/01-en.svg)
+
+| Evening | Coats and hooks | Is a hook shared? | Is a hook empty? |
+|---|---|---|---|
+| first | 3 coats, 4 hooks | no | yes, hook 3 |
+| second | 4 coats, 3 hooks | yes, hook 2 | no |
+| third | 3 coats, 3 hooks | no | no |
+| fourth | 3 coats, 3 hooks | yes, hook 3 | yes, hook 2 |
+
+All four cases occur. So there are two wishes, and each needs a name. A function is called **injective** if no hook is shared, that is, if different coats have different hooks. It is called **surjective** if no hook is empty, that is, if each hook gets at least one coat. If both are true, it is **bijective**, and then each hook has exactly one coat.
+
+Oliver rubbed out his bracket. He had seen only the third evening in his head, because it is the tidiest.
+
+## How to be sure of 120 tickets
+
+With three hooks one simply looks. For the long rail one has to know it before anybody comes. There the coat of ticket $n$ hangs on hook $2n-1$: one doubles the number and takes one away. Do two tickets ever get the same hook?
+
+Oliver tried the tickets 1 to 10 and got ten different odd numbers. That is a good sign, but it says nothing about ticket 87. He wanted to compare all pairs of different tickets, and for 120 tickets there are more than seven thousand of them.
+
+So Alice turned the sentence round. Think of passports. "Different passports have different numbers," says the office. "The same number, so the same passport," says the man at the border. Only one thing could make the first sentence false, two different passports with one number, and exactly the same thing would make the second one false. So the two sentences are true together or false together. For the coats this gives: "if the hooks are the same, then the coats are the same". Such a sentence begins with an equation, and from an equation one can calculate. Take two names, $a$ and $b$, for tickets that lead to the same hook. Then
+
+$$2a-1=2b-1,$$
+
+so $2a=2b$, so $a=b$. The two names were two names for one ticket. Nothing was used about 87 or 120, and so all pairs are done at once.
+
+![Figure 2. Two names lead to one hook. The proof shows that both are names of the same ticket.](figs/02-en.svg)
+
+To refute it is easier. One single pair of coats on one hook is enough.
+
+The other wish has another form of proof. Somebody points to a hook, to any hook at all, and one must name something that hangs there. With the coats alone this fails at hook 2, since all coat hooks are odd. One empty hook is enough to refute it. But count the umbrellas too. For an odd hook $h$ the answer is the coat of ticket $\frac{h+1}{2}$. For an even hook $h$ it is the umbrella of ticket $\frac h2$. For each hook from 1 to 240 this gives a ticket from 1 to 120, so on a rainy evening with all tickets in use no hook is empty.
+
+## The seventh coat
+
+At half past six the first guests came, six of them, and each gave one coat to Alice. She hung them on the short rail, which had seven hooks since the morning. Then she went to fetch the pencil. When she came back, Oliver was standing in front of the rail and looked happy. No hook was shared. No hook was empty. Both wishes of the old man had come true, before the overture and without any trouble.
+
+Alice looked at her list. Six names. She looked at the rail. Seven hooks.
+
+![Figure 3. The short rail on Thursday. Six coats have a ticket, and one has none.](figs/03-en.svg)
+
+If no hook is shared, there are at least as many hooks as coats, for each coat takes one hook away from the others. If no hook is empty, there are at least as many coats as hooks. If both are true, the numbers are equal. "Seven hooks, so seven coats," said Oliver slowly, "and six guests. Then one coat came without a person in it."
+
+They felt the sleeves, one after the other, and found a coat that nobody had brought. It was dark red and had a hole in the left pocket. It was Loxenn's own. He had come out of the back room and was looking at the floor. With one empty hook, he said at last, a rail looks like a mouth with a missing tooth. And so for fifty years, whenever just one hook was left over, he had hung his own coat there.
+
+::: {.verse}
+**The Seventh Coat**
+
+| Six guests came in and gave to us
+| six coats to hang with care.
+| Of seven hooks upon the rail
+| not one of them was bare.
+
+| So who had brought the seventh coat?
+| No ticket bore its name.
+| The keeper, who dislikes a gap,
+| had filled it when he came.
 :::
 
-On Thursday two men came into the cloakroom, one after the other, and each of them had a wish.
+It was his second wish, and when one coat was missing, he had made it come true himself.
 
-The first one was the officer of the fire brigade. He had a brass helmet, a whistle and a tape measure, and he lifted a coat with two fingers and looked at what was behind it. "Two coats on one hook stick out into the passage," he said. "That's fourteen inches. I need the passage. If I find one single hook that is shared by two people, then you don't open."
+## When counting decides, and when it does not
 
-The second one was the director. He looked over his shoulder first. "On Saturday the newspaper is coming," he said. "Last year they counted the empty hooks and wrote it on the front page! An empty hook, that's an empty seat. I don't want one single empty hook."
+The counting can also be used before anything is hung up. If eight people come to a rail with seven hooks, somebody will have to share. No skill helps, and one does not know who it will be. This is called the **drawer principle**: more things than drawers, so one drawer gets at least two things.
 
-Oliver looked along the rails. Three hundred and twelve coats, three hundred and twelve hooks.
+| Things | Drawers | What is certain |
+|---|---|---|
+| 8 coats | 7 hooks | two coats share a hook |
+| 13 people | 12 months | two of them have their birthday in the same month |
+| 367 people | 366 days of the longest year | two of them have the same birthday |
 
-"But that's the same wish," he said. "If nobody shares, they're all full. I promise." He promised it to the officer, and shook his hand, and he promised it to the director, and the director shook his with both of his own. Then the director ran off to telegraph it to the newspaper.
+If there are as many coats as hooks, say seven and seven, the two wishes hang together. If two coats share a hook, only five coats are left for the other six hooks, so one hook stays empty. And if one hook is empty, seven coats hang on at most six hooks, so somebody shares. Either both wishes come true or both fail. Perhaps Oliver had meant this. But it needs two conditions, equal numbers and an end of the rail. Think of a rail without an end, with hooks 1, 2, 3 and so on, and a coat on each. Now each coat moves one hook to the right. No hook is shared, and yet hook 1 is empty.
 
-## Two small rooms
+![Figure 4. A rail without an end. The coats move from n to n + 1, no hook is shared, and hook 1 becomes empty.](figs/04-en.svg)
 
-"Before we look here," said the officer, "we'll do the back rooms."
+## One rule and four answers
 
-They went along behind the stage, the officer, Alice and the director, who had come back. In the room of the orchestra there were twelve hooks, and twenty musicians had hung their coats there. "Wonderful!" said the director. "Not one empty!" The officer blew his whistle. He blew it for such a long time that the second violin came in and asked which note that was meant to be.
+Is the rule $x\mapsto x^2$ injective? Professor Abel, who had come early and had been listed as guest number four, asked this. The honest answer is a question: from where to where?
 
-In the room of the singers there were eight hooks and three coats. The officer walked along and nodded, coat, coat, coat. "In order," he said. The director had covered his eyes with his scarf. "Five empty ones," he said from behind it. "*Five!* If anybody sees that!"
+![Figure 5. On the left from all numbers to all numbers. The line at height 1 meets the curve twice, a shared hook, and the line at height −1 meets it nowhere, an empty hook. On the right from 0 upwards to 0 upwards. Each line meets the curve once.](figs/05-en.svg)
 
-![Figure 1. On the left the room of the orchestra, on the right the room of the singers.](figs/1-rooms.svg)
+| From | To | No hook shared? | No hook empty? |
+|---|---|---|---|
+| all real numbers | all real numbers | no: $-1$ and $1$ both go to 1 | no: nothing goes to $-1$ |
+| numbers from 0 upwards | all real numbers | yes | no: nothing goes to $-1$ |
+| all real numbers | numbers from 0 upwards | no | yes |
+| numbers from 0 upwards | numbers from 0 upwards | yes | yes |
 
-Alice stood in the door between the two rooms. In one of them one man was happy, and in the other room it was the other one. She thought that she ought to tell Oliver about it soon.
+From 0 upwards a greater number has a greater square, so no two of them share one. And each number $b$ from 0 upwards is the square of $\sqrt b$. (That such a root always exists is a fact about the real numbers, which we only borrow here.) The rule was the same four times, and the answers were not. So a function always carries its domain and its codomain with it.
 
-## The hole goes for a walk
+Two rules can also follow each other, as in section 5.3. If different guests give different coats, and different coats get different hooks, then different guests get different hooks. With the other wish it is the same: if each hook has a coat, and each coat has a guest, then each hook has a guest.
 
-Oliver was looking at M24 in the meantime.
+Whoever sells seats on a train makes the same two wishes. He must promise the first, since nobody wants to sit on a stranger. The second he can only hope for.
 
-He had promised that no hook would be empty, and this one was empty. That could be mended. He went to rail K, took the coat from K15 and hung it on M24. It looked very good there. He stepped back, and then he saw K15.
+## The road so far
 
-So he took the coat from F2 and hung it on K15. That was better, for F2 is in the middle, where nobody looks. But the first thing one sees from the door is rail F. So he took the coat from A9.
+![Figure 6. Two wishes, and how each of them is shown and refuted.](figs/06-en.svg)
 
-When Alice came back, he was standing at rail A with an empty hook in front of him. He was out of breath. He had carried the hole through the whole cloakroom, from the last rail to the first, and it was no smaller than before.
+::: {.verse}
+**Two Wishes**
 
-![Figure 2. Each time Oliver fills the hole, he opens another one.](figs/2-hole.svg)
+| If two names lead to just one hook,
+| they name one coat, not two.
+| Point out a hook, whichever one,
+| I name a coat for you.
 
-"There must be one too few," he said. "But I counted them. Three hundred and twelve coats and three hundred and twelve hooks!"
+| The first wish fears a crowded hook,
+| the second fears a gap.
+| You may have both, or one, or none.
+| To mix them is a trap.
+:::
 
-"And did you shift any two onto one hook?"
-
-"No. The officer can come. Not one is shared."
-
-Nobody shares a hook, then. And there are as many hooks as coats. How can one of them be empty all the same? Count the coats once more, but look at where each of them is.
-
-Alice was looking at the counter.
-
-The small brown coat was lying there. It was one of the three hundred and twelve, and it was not hanging on anything. "You've counted it with the others," she said. "But the rule on the wall doesn't begin with a coat. It begins with a seat. There's a slip in three hundred and eleven coats, and in this one there isn't."
-
-"So three hundred and eleven people," said Oliver slowly, "and three hundred and twelve hooks."
-
-"The officer asks: do two of them go to the same hook? No. The director asks: does somebody go to each hook? No again." She thought about it. "The officer looks at the people. The director looks at the hooks. They only sound the same."
-
-Oliver looked at his right hand and then at his left one. He had shaken hands on both.
-
-Then the two of them put three coats back where they belonged, A9, F2 and K15, and that took longer than you would think, because it only worked in one order. After that the hole was back in the corner, on M24.
-
-## The seat behind the pillar
-
-"But somebody ought to go to M24," said Oliver. "Which seat would that be?"
-
-That could be worked out. It is an even number, so it is on the right. Half of it is 12. The last row, on the right, the last seat of all.
-
-"Oh, the one behind the pillar," said the professor. He was reading a poster. "It hasn't been sold for years. One doesn't see anything at all from there. But one can hear better than anywhere else in the house."
-
-They took the lantern and went to look. Row M, right, the twelfth seat. A pillar stood directly in front of it, as thick as an oak tree. On the seat there was so much dust that the lantern made a shadow in it. Nobody had told the professor about a pillar. Alice thought about that on the way back.
-
-When they came back, he was standing at the counter, and he had the small brown coat in his hands. He was looking at the place where the pocket was mended. It was mended with a green thread, in large crooked stitches, as somebody does it who has never done it before. He looked at it a little too long. Then he laid the coat down again, very carefully, and said that he had to see about the train.
-
-There was something in the pocket after all. It was not a slip. It was right at the bottom, under the lining, and Alice only felt it because the thread was scratching her finger. It was an old ticket, worn quite soft. One could no longer read what had been printed on it. But on the back there was something in chalk.
-
-*Remember: not both even.*
-
-"Not both *what?*" said Oliver.
-
-Alice held it under the lamp and turned it round. There was nothing else. She copied the four words into her notebook, on a page of their own, and put the ticket back. Then she took the coat and hung it on M24. She did not do it because of the newspaper. It just had to hang somewhere, and nobody else was going to come for that hook.
-
-![Figure 3. Hook M24, on Thursday evening.](figs/3-coat.svg)
-
-"Three hundred and twelve," said the director from the door, and he counted once more on his fingers and then embraced the officer, who did not care for that. "No hook empty!"
-
-"No hook shared," said the officer.
-
-"Now they do want the same," whispered Oliver.
-
-"No," said Alice. "Now they both get what they want."
+Loxenn's coat stayed where it was, and Alice gave it a line of its own on the list. Behind the wall the orchestra began to play. In three hours the doors would open, and then nobody would come with a coat and ask for a number. They would come with a number and ask for a coat. Can one go from the hook back to the guest?
 
 ## The mathematical secret
 
-A function $f\colon A\to B$ can make the fire officer happy, or the director, or both of them, or neither. There are words for that.
+The sign $a'$ is read "a prime". It is only a second name, and it may turn out to belong to the same element. The strokes in $|A|$ mean the number of elements of $A$. As in section 5.3, $g\circ f$ means: first $f$, then $g$.
 
-It is **injective** if no two things have the same value. Whoever wants to check it begins at the end and goes back:
+> **Injective.** A function $f:A\to B$ is injective if for all $a,a'\in A$: if $f(a)=f(a')$, then $a=a'$. To prove it, start with $f(a)=f(a')$ and arrive at $a=a'$. To refute it, give two different elements with the same value.
+>
+> **Surjective.** The function $f$ is surjective if for each $b\in B$ there is an $a\in A$ with $f(a)=b$. To prove it, take any $b$ and give such an $a$. To refute it, give one $b$ that is no value.
+>
+> **Bijective.** The function $f$ is bijective if it is injective and surjective: for each $b\in B$ there is exactly one $a\in A$ with $f(a)=b$.
+>
+> **Counting.** Let $A$ and $B$ be finite. If $f$ is injective, then $|A|\le|B|$. If $f$ is surjective, then $|A|\ge|B|$. So if $|A|>|B|$, then no function from $A$ to $B$ is injective. This is the drawer principle.
+>
+> **Two in a row.** Let $f:A\to B$ and $g:B\to C$. If both are injective, so is $g\circ f$: from $g(f(a))=g(f(a'))$ follows $f(a)=f(a')$, and from this $a=a'$. If both are surjective, so is $g\circ f$: for $c\in C$ there is a $b$ with $g(b)=c$, and for this $b$ there is an $a$ with $f(a)=b$.
 
-$$f(a)=f(a')\implies a=a'.$$
 
-"If two people come to me with the same hook, then they have to be the same person," says the officer.
+## Alice's notebook
 
-It is **surjective** if each element of $B$ is hit at least once:
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Injective | No hook shared | To know that a number belongs to one coat only |
+| "Same hook, so same coat" | Two names that lead to one hook | To prove it with an equation |
+| Surjective | No hook empty, no missing tooth | To know that each place is reached |
+| Bijective | Exactly one coat on each hook | To pair the things of two sets |
+| Drawer principle | Eight coats and seven hooks | To be certain of a pair without finding it |
 
-$$\text{for each }b\in B\text{ there is an }a\in A\text{ with }f(a)=b.$$
+## Think about it
 
-"Show me any hook you like," says the director, "and I'll show you whose it is." And whoever is both is called **bijective**. Then each hook has exactly one person.
+1. Show that $f(x)=3x+2$, from the real numbers to the real numbers, is bijective.
+2. Take the whole numbers from 0 upwards, and the rule that halves an even number, and halves an odd number after taking one away. So 4 and 5 both go to 2. Is the rule injective? Is it surjective?
+3. The five fingers of a hand lie on an accordion that has only four buttons. Each finger touches one button. What is certain, and what is not?
 
-| Room | People | Hooks | injective | surjective |
-| --- | --- | --- | --- | --- |
-| orchestra | 20 | 12 | no | yes |
-| singers | 3 | 8 | yes | no |
-| guests | 311 | 312 | yes | no |
-| guests and the brown coat | 312 | 312 | yes | yes |
-
-Oliver was not all wrong. If there are *equally many* on both sides, and if one can count them to the end, then each of the two wishes brings the other one along. For if nobody shares, 312 people take up 312 hooks, and none is left. But one has to count the right things, and he had counted a coat that did not go anywhere.
-
-![Figure 4. In the first room only the officer is happy, in the second one only the director, and in the third one both of them are.](figs/4-both.svg)
-
-Whether the officer is content depends on where the people go. Whether the director is content depends also on which hooks belong to the room at all. So $x\mapsto x^2$ alone has no answer yet. From $\mathbb{R}$ to $\mathbb{R}$ it is neither: $-1$ and $1$ share a hook, and nobody ever comes to $-5$. From $[0,\infty)$ to $[0,\infty)$ it is both. The rule is the same, and the room is different.
-
-And if you do two functions one after the other, the wishes last. If both of them are injective, so is $g\circ f$, for whoever kept apart in the first step still keeps apart after the second. If both of them are surjective, so is $g\circ f$.
-
-::: {.play #two-wishes}
-![](figs/play-still.svg)
-
-**The officer and the director.** You have some coats and some hooks, and you decide where each coat hangs. The officer smiles if no hook is shared. The director smiles if no hook is empty. There are four jobs, and one of them cannot be done. On paper, draw the hooks and use coins as coats.
+::: {.answers}
+**Answers.** 1. No value is shared: from $3x+2=3y+2$ follows $3x=3y$ and then $x=y$. None is missed: for a real number $b$ take $x=\frac{b-2}{3}$, and then $3x+2=(b-2)+2=b$. 2. It is not injective, for 4 and 5 have the same value. It is surjective, for each $m$ is the value of $2m$. 3. It is certain that two fingers touch the same button. It is not certain which two, and also not that each button is touched: all five fingers may be on one button.
 :::
 
-## Try it at home: who has more?
+## History notes
 
-Take a handful of dry beans and a handful of matches, and *do not count*. Put one bean next to each match. No match may get two beans. If a match is left over at the end, there were more matches. If a bean is left over, there were more beans. And if nothing is left over, you know that there are equally many, and you still don't know how many. Can you do the same with the people and the shoes in your house?
+**Three words from a French book.** The words injection, surjection and bijection stand together on page 80 of a book about sets from 1954. Its author was Nicolas Bourbaki, and this was the name of a whole group of mathematicians, most of them French. In English people said "one-to-one" and "onto". In 1959 the logician Robin Gandy wrote in a review that standard words for these were badly needed, and asked whether the three from the French book would prove acceptable. They did, though the older expressions are still in use. But "one-to-one" has a weakness: some people mean injective by it, and others mean bijective. The new words name the two wishes one by one.
 
-## Puzzles
+*Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", entries "injection" and "onto", MacTutor.*
 
-1. All numbers here are integers. Who is happy with $f(n)=n+1$, who is happy with $f(n)=2n$, and who is happy with "half of $n$, rounded down"?
-2. There are 30 children in a class, and nobody shares a chair. How many chairs are there at least? And if instead no chair is empty, how many chairs are there at most?
-3. On another evening 312 guests come, and there are 312 hooks. The officer finds one hook that is shared. Can the director be content?
+**Drawers and pigeonholes.** The idea that more things than places must lead to a crowd is often connected with Peter Gustav Lejeune Dirichlet, and the year 1834. In German it is called "Schubfachprinzip", which means the principle of drawers. The English name speaks of a pigeonhole, a small open box for letters. Raphael Robinson used it in a paper which he presented in 1940, with the German word beside it. The principle says that there is a pair and does not say which pair, and exactly this makes it useful: one can be certain without having searched.
 
-::: answers
-**1.** With $n+1$ both of them are happy. With $2n$ only the officer is, for nobody comes to $1$. With the rounded half only the director is: $0$ and $1$ share the $0$, but to each $m$ there comes at least $2m$. **2.** At least 30. At most 30. **3.** No. If two guests share a hook, only 310 are left for the other 311 hooks, and so at least one of these stays empty.
-:::
-
-## Where the story is not quite true
-
-"If there are equally many, one wish brings the other" is only true as long as one can count to the end. If there are hooks for all the numbers 1, 2, 3 and so on, and guest $n$ goes to hook $2n$, then nobody shares, and still every second hook stays empty. Oliver will need exactly that on Saturday. And a real fire officer has better things to do than counting coats. He looks to see whether the doors open outwards.
-
-## On the landing
-
-In the evening they walked along the rails once more, from A to M. The coats hung there quite quietly. At the end hung the small brown one, and its sleeves were a good deal shorter than all the others.
-
-::: verse
-| The officer hunts for a hook that has two,
-| the director for one that has none.
-| Say yes to them both, if you must, and it's true
-| when each of your hooks has just one.
-:::
-
-"It's a child's coat," said Alice.
-
-"And who comes to the opera alone, as a child," said Oliver, "and sits behind a pillar?"
-
-They did not know. And the director did not let them think about it any longer. He came running, and his scarf was a long way behind him. Tomorrow was the dress rehearsal! With an audience! And at the end they would not be standing in a queue at the counter, oh no, he had had an idea. During the last song the coats would go to the *people*.
-
-"The hook is on the coat, so to speak," said the director. "You only have to read your rule from behind."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Where does the word come from? · Three words on trial**
-
-People who write mathematics in English used to say "one-to-one" and "onto". In 1954 a group of French mathematicians, who all signed as Nicolas Bourbaki, printed three new words on page 80 of a book: injection, surjection and bijection. Five years later the logician Robin Gandy reviewed the book. Standard words were badly needed, Gandy wrote, but would these three "prove acceptable"? They did. In fact an American journal had already used all three in 1956. The word injection is a little older. It stood in a paper by Saunders Mac Lane in 1950.
-
-*Source: Jeff Miller, Earliest Known Uses of Some of the Words of Mathematics (I), with the review by R. O. Gandy, 1959, p. 72.*
-:::
-
-::: card
-**It really happened · The brakcet**
-
-Each letter and each sign that a computer can show has a name in the Unicode Standard, and no two signs may have the same name. A name, once given, is never changed again. In this way a program that was written long ago still finds the right sign. But people make names, and people make mistakes. The sign with the number FE18 is called PRESENTATION FORM FOR VERTICAL RIGHT WHITE LENTICULAR BRAKCET. The last word should be "bracket". The spelling mistake was noticed, and it is going to stay. The sign was given a second, correct name, and that one may never be changed either.
-
-*Source: Unicode Consortium, Character Encoding Stability Policies; Unicode Technical Note 27; NameAliases.txt.*
-:::
-
-::: links
-**Next tale:** 5.5, *The Way Back*. The coats go home, and the rule is read from behind. Then come the hats.
-
-**Look back:** 5.2, where one hook made a spy out of two people. With a rule that is injective this could not have happened.
-
-**A postcard from the station D5** (Coding Theory): *"Dear Alice, we send words over a bad line. So we give each word a hook, and we take care that no two hooks are close together. The empty hooks in between are the best thing we have. If a word arrives on one of them, we know that something has jolted it. Please tell your director. Edmund & Sons, Telegrams."*
-
-**In the Math3 Handbook:** F1, section 5.4, the definitions `def:injective`, `def:surjective` and `def:bijective`, the examples `ex:fun-square-not-injective` and `ex:fun-integers-maps`, the pitfall `pit:fun-domain-codomain-matter`, and the propositions `prop:comp-injective` and `prop:comp-surjective`.
-:::
+*Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", entry "pigeonhole principle", MacTutor.*
