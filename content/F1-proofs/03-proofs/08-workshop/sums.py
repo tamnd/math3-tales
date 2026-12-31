@@ -1,4 +1,4 @@
-"""The numbers of the workshop of F1 3: the bridge of eleven pieces, the three glasses, the folded triangle, and ten puzzles."""
+"""The numbers of the workshop of F1 3: the bridge of eleven pieces, the three glasses, the folded triangle, and six puzzles."""
 from collections import deque
 from itertools import combinations, product
 from math import hypot, isqrt, pi, sqrt, tan
@@ -48,12 +48,6 @@ if __name__ == '__main__':
     # 2. the glasses
     least, seen = glasses(3, 2)
     assert least is None and len(seen) == 4 and {sum(s) for s in seen} == {0, 2}
-    assert glasses(3, 2, (0, 1, 0))[0] == 1 and glasses(4, 3)[0] == 4 and glasses(3, 2, (1, 0, 1))[0] is None
-    show = [0, 1, 0]
-    for pick in ((0, 1), (0, 2), (0, 1)):
-        for i in pick:
-            show[i] = 1-show[i]
-    assert show == [1, 1, 1]
     assert {sum(1 if g == 0 else -1 for g in pair) for pair in product((0, 1), repeat=2)} == {2, 0, -2}
     # 3. the triangle
     a, c = FOLDS[0]
@@ -74,8 +68,5 @@ if __name__ == '__main__':
     assert not {2**k for k in range(1, 60)} & {3**k for k in range(1, 60)}
     places = [(i, j) for i in range(8) for j in range(8) if (i, j) not in ((0, 0), (7, 7))]
     assert len(places) == 62 and sorted(sum((i+j) % 2 == b for i, j in places) for b in (0, 1)) == [30, 32]
-    assert {n**4 % 10 for n in range(10)} == {0, 1, 5, 6} and {n*n % 10 for n in range(10)} == {0, 1, 4, 5, 6, 9}
     assert TILES == 4*1_111_111+3 and {(x*x+y*y) % 4 for x in range(4) for y in range(4)} == {0, 1, 2}
-    assert [n*(n+1)*(n+2)*(n+3)+1 for n in (1, 2, 3)] == [25, 121, 361] and all(n*(n+1)*(n+2)*(n+3)+1 == (n*n+3*n+1)**2 for n in range(-30, 30))
-    assert abs((sqrt(2)**sqrt(2))**sqrt(2)-2) < 1e-12
     print('ok')

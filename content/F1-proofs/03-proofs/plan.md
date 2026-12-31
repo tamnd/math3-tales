@@ -25,6 +25,7 @@ The facts that all tales share: Ponver builds alone from the near bank, and he a
 | 3.4 | Let the opposite in, and follow it to something impossible | One must search all fractions to show that none fits | The guest who says that he is the largest number |
 | 3.4 | No fraction has the square 2 | A better saw would find it | The brace of a square frame, and the near misses 7/5 and 17/12 |
 | 3.4 | A proof about one general fraction speaks about all | The proof threw out only one guest | The chair at the table |
+| 3.4 | No integer is both even and odd | Everybody sees it, so it needs no proof | A small guest who says that he is both |
 | 3.4 | The proof stops for 4, and one can name the line | The same words throw out each square root | Oliver throws out the root of 4 |
 | 3.5 | Cases may be proved one by one if together they leave nobody out | Two proofs that need more than is given are two failures | n rows of n + 1 planks |
 | 3.5 | Finitely many cases that cover all are a proof | To check examples and to check all cases is the same thing | The ten last digits of a square |
@@ -40,4 +41,4 @@ The facts that all tales share: Ponver builds alone from the near bank, and he a
 | 3.8 | A sentence that lost its reason is not false, and another reason may carry it | The square root of 2 needs even and odd | A paper triangle that one can fold for ever |
 | 3.8 | A number that each move keeps even shows that a thing cannot be done | A hundred failures show it | Three glasses, two turned at each move |
 
-Four points where the tales add to the plan of the volume. In 3.6 Alice finds a proof on the back of the label, in which the prime 41 was forgotten, and the tale gives the true reason why the rule holds from 0 to 39. In 3.7 the missing nail is two nails, one for each direction of "not even" and "odd". In 3.8 the plank THIS BRIDGE HOLDS, which fell on the first day, is laid as the last one. The end of 3.8 leads to the house with the boxes in Chapter 4.
+Five points where the tales add to the plan of the volume. In 3.6 Alice finds a proof on the back of the label, in which the prime 41 was forgotten, and the tale gives the true reason why the rule holds from 0 to 39. In 3.7 the missing nail is two nails, one for each direction of "not even" and "odd". In 3.5 the odd squares are used to show that 2021 is not a square. In 3.8 the plank THIS BRIDGE HOLDS, which fell on the first day, is laid as the last one. The end of 3.8 leads to the house with the boxes in Chapter 4.

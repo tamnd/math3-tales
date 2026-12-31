@@ -17,23 +17,23 @@ PIECES = {1: (400, 356, 140, {}), 2: (240, 356, 140, {}), 3: (80, 356, 140, {}),
 
 TEXT = {
     'en': dict(
-        flags=['even, odd', 'arithmetic', 'no third sort', 'lowest terms', 'odd × odd = odd', 'never both', 'not both even', 'n² even, so n even', 'p is even', 'q is even', '√2 is not a fraction'],
+        flags=['even, odd', 'arithmetic', 'no third sort', 'lowest terms', 'odd · odd is odd', 'never both', 'not both even', 'n² even, so n even', 'p is even', 'q is even', '√2 is not a fraction'],
         rooms=['0 or 2 upside down', '1 or 3 upside down'], start='start', goal='goal', wall='no move goes across', fold='the fold', before='before', after='after',
         plank='THIS BRIDGE HOLDS', box='ALL THE SPOONS', boxes=['BOOKS', 'LAMPS'],
         titles=['The matchstick bridge: eleven numbered pieces with flags, four pebbles below and seven matches above, and the posts that show what lies on what',
                 'Two rooms with four positions of three glasses each. In a room each position is joined with every other one. A wall stands between the rooms',
                 'A right triangle with sides 70, 70 and 99 is folded. A small triangle with sides 29, 29 and 41 stays uncovered',
-                'A deck with eight rows of eight squares in two colours. Two opposite corners of the same colour are missing, and a plank covers two squares',
-                'Oliver lays the last plank between the bridge and the rock. Behind him Alice, Professor Abel, Ponver and the cat, before him a house with open windows and boxes on the grass']),
+                'A deck with eight rows of eight squares. Two opposite corners are missing, and a plank covers two squares',
+                'Oliver lays the last plank between the bridge and the rock. Behind him stand Alice, Professor Abel and Ponver, the cat is at the front end of the plank, and before them is a house with open windows and boxes on the grass']),
     'vi': dict(
-        flags=['chẵn, lẻ', 'số học', 'chỉ hai loại', 'tối giản', 'lẻ × lẻ = lẻ', 'không cả hai', 'không cùng chẵn', 'n² chẵn thì n chẵn', 'p chẵn', 'q chẵn', '√2 không phải là phân số'],
+        flags=['chẵn, lẻ', 'số học', 'chỉ hai loại', 'tối giản', 'lẻ nhân lẻ ra lẻ', 'lẻ thì không chẵn', 'không cùng chẵn', 'n² chẵn thì n chẵn', 'p chẵn', 'q chẵn', '√2 không phải là phân số'],
         rooms=['0 hoặc 2 chiếc úp', '1 hoặc 3 chiếc úp'], start='lúc đầu', goal='lúc cuối', wall='không lượt nào đi qua', fold='nếp gấp', before='trước', after='sau',
         plank='CẦU NÀY VỮNG', box='TẤT CẢ THÌA', boxes=['SÁCH', 'ĐÈN'],
-        titles=['Cây cầu bằng que diêm: mười một món có đánh số và cắm cờ, bên dưới bốn viên sỏi, bên trên bảy que diêm, và những chân đỡ cho biết món nào nằm trên món nào',
+        titles=['Cây cầu bằng que diêm: mười một mảnh có đánh số và cắm cờ, bên dưới bốn viên sỏi, bên trên bảy que diêm, và những chân đỡ cho biết mảnh nào nằm trên mảnh nào',
                 'Hai phòng, mỗi phòng có bốn cách đặt ba chiếc cốc. Trong một phòng, cách nào cũng nối với mọi cách khác. Giữa hai phòng là bức tường',
                 'Một tam giác vuông có ba cạnh 70, 70 và 99 được gấp lại. Một tam giác nhỏ có ba cạnh 29, 29 và 41 không bị che',
-                'Mặt sàn có tám hàng, mỗi hàng tám ô, tô hai màu. Hai ô góc đối diện cùng màu bị mất, và một tấm ván che hai ô',
-                'Oliver đặt tấm ván cuối cùng giữa cây cầu và bờ đá. Phía sau cậu là Alice, giáo sư Abel, bác Ponver và con mèo, phía trước là ngôi nhà mở toang cửa sổ và những chiếc hộp trên cỏ']),
+                'Mặt sàn có tám hàng, mỗi hàng tám ô. Hai ô góc đối diện bị mất, và một tấm ván che hai ô',
+                'Oliver đặt tấm ván cuối cùng giữa cây cầu và bờ đá. Phía sau cậu là Alice, giáo sư Abel và bác Ponver, con mèo ở đầu trước của tấm ván, phía trước là ngôi nhà mở toang cửa sổ và những chiếc hộp trên cỏ']),
 }
 
 
@@ -116,7 +116,7 @@ def deck(s, t, num):
                 s.line(x+c*j+9, y+c*i+9, x+c*j+c-9, y+c*i+c-9, GREY, 2)
                 s.line(x+c*j+c-9, y+c*i+9, x+c*j+9, y+c*i+c-9, GREY, 2)
             else:
-                s.rect(x+c*j, y+c*i, c, c, '#b98f5a' if (i+j) % 2 == 0 else '#f3e7cf', EDGE, 1.5)
+                s.rect(x+c*j, y+c*i, c, c, '#f3e7cf', EDGE, 1.5)
     s.rect(x+3*c+4, y+4*c+5, 2*c-8, c-10, '#dfe9f5', BLUE, 3, r=4)
 
 
@@ -127,8 +127,9 @@ def last(s, t, num):
     s.rect(0, ground, 214, 12, PLANK, EDGE, 2)
     for x in (30, 100, 170):
         s.rect(x-6, ground+12, 12, 100, PLANK, EDGE, 2)
-    s.add(ponver(34, ground, .92, 1, -40)+person('abel', 86, ground, .8, 1, -50)+person('alice', 128, ground, .8, 1, -50)+cat(160, ground, .6, ORANGE, 1))
-    s.add(person('oliver', 198, ground, .8, 1, -30))
+    s.add(ponver(36, ground, .92, 1, -40)+person('abel', 98, ground, .92, 1, -74)+person('alice', 150, ground, .82, 1, -50))
+    s.add(cat(346, ground-27, .6, look=1))
+    s.add(person('oliver', 196, ground, .82, 1, -30))
     s.add(f'<g transform="rotate(-5 206 {ground})"><rect x="206" y="{ground-16}" width="162" height="22" rx="4" fill="#dfe9f5" stroke="{BLUE}" stroke-width="3"/>'
           f'<text x="287" y="{ground}" text-anchor="middle" font-size="14" font-weight="bold" fill="{INK}">{t["plank"]}</text></g>')
     s.rect(500, 84, 180, ground-84, '#f1e3cd', EDGE, 2.5)

@@ -5,8 +5,8 @@ Tales.start('ruined-bridge', (box, lang) => {
   const P = {
     1: [400, 356, 140, {}, 'even, odd', 'chẵn, lẻ'], 2: [240, 356, 140, {}, 'arithmetic', 'số học'],
     3: [80, 356, 140, {}, 'no third sort', 'chỉ hai loại'], 4: [560, 356, 140, {}, 'lowest terms', 'tối giản'],
-    5: [235, 274, 150, { 1: [298, 345], 2: [215, 215] }, 'odd × odd = odd', 'lẻ × lẻ = lẻ'],
-    6: [400, 274, 150, { 1: [415, 415], 2: [337, 298] }, 'never both', 'không cả hai'],
+    5: [235, 274, 150, { 1: [298, 345], 2: [215, 215] }, 'odd · odd is odd', 'lẻ nhân lẻ ra lẻ'],
+    6: [400, 274, 150, { 1: [415, 415], 2: [337, 298] }, 'never both', 'lẻ thì không chẵn'],
     7: [560, 274, 150, { 1: [497, 458], 4: [575, 575] }, 'not both even', 'không cùng chẵn'],
     8: [230, 208, 330, { 3: [82, 82], 5: [235, 235], 6: [372, 372] }, 'n² even, so n even', 'n² chẵn thì n chẵn'],
     9: [335, 142, 130, { 8: [350, 350] }, 'p is even', 'p chẵn'],
@@ -17,7 +17,7 @@ Tales.start('ruined-bridge', (box, lang) => {
   const out = new Set();
   const fallen = () => { const gone = new Set(out); for (const k of keys) if (Object.keys(P[k][3]).some(j => gone.has(+j))) gone.add(k); return keys.filter(k => gone.has(k) && !out.has(k)); };
   const list = a => a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + (vi ? ' và ' : ' and ') + a.at(-1);
-  const svg = el('svg', { viewBox: '0 0 640 420', role: 'img', 'aria-label': vi ? 'Cây cầu bằng que diêm: mười một món, món nào nằm trên món nào' : 'The matchstick bridge: eleven pieces and what each one lies on' });
+  const svg = el('svg', { viewBox: '0 0 640 420', role: 'img', 'aria-label': vi ? 'Cây cầu bằng que diêm: mười một mảnh, mảnh nào nằm trên mảnh nào' : 'The matchstick bridge: eleven pieces and what each one lies on' });
   const say = el('p', { class: 'say', 'aria-live': 'polite' });
   const buttons = keys.map(k => el('button', { type: 'button', 'aria-label': `${k}, ${name(k)}`, onclick: () => pull(k) }, String(k)));
   const back = el('button', { type: 'button', onclick: () => { out.clear(); draw(); } }, vi ? 'Đặt lại tất cả' : 'Put everything back');
@@ -39,14 +39,14 @@ Tales.start('ruined-bridge', (box, lang) => {
     buttons.forEach((b, i) => b.setAttribute('aria-pressed', out.has(keys[i])));
     const n = down.length, o = keys.filter(k => out.has(k));
     let words;
-    if (!o.length) words = vi ? 'Cây cầu đang đứng. Bạn rút món nào?' : 'The bridge stands. Which piece do you pull out?';
+    if (!o.length) words = vi ? 'Cây cầu đang đứng. Bạn rút mảnh nào?' : 'The bridge stands. Which piece do you pull out?';
     else {
       words = vi ? `Đã rút: ${list(o)}. ` : `Pulled out: ${list(o)}. `;
-      words += !n ? (vi ? 'Không món nào đổ.' : 'Nothing falls.') : n === 1 ? (vi ? `Chỉ món ${down[0]} đổ theo.` : `Only ${down[0]} falls.`)
-        : vi ? `Đổ theo: ${list(down)}. Tất cả ${n} món.` : `These fall: ${list(down)}. That makes ${n}.`;
-      if (o.length === 1 && n === 7) words += vi ? ' Không món nào khác làm đổ được nhiều như thế.' : ' No other single piece brings down so many.';
-      if (o.length > 1 && stands(8)) words += o.length === 5 ? (vi ? ' Món 8 vẫn đứng, và không thể bỏ thêm món nào nữa.' : ' Piece 8 still stands, and no further piece can go.')
-        : vi ? ' Món 8 vẫn đứng.' : ' Piece 8 still stands.';
+      words += !n ? (vi ? 'Không mảnh nào đổ.' : 'Nothing falls.') : n === 1 ? (vi ? `Chỉ mảnh ${down[0]} đổ theo.` : `Only ${down[0]} falls.`)
+        : vi ? `Đổ theo: ${list(down)}. Tất cả ${n} mảnh.` : `These fall: ${list(down)}. That makes ${n}.`;
+      if (o.length === 1 && n === 7) words += vi ? ' Không mảnh nào khác làm đổ được nhiều như thế.' : ' No other single piece brings down so many.';
+      if (o.length > 1 && stands(8)) words += o.length === 5 ? (vi ? ' Mảnh 8 vẫn đứng, và không thể bỏ thêm mảnh nào nữa.' : ' Piece 8 still stands, and no further piece can go.')
+        : vi ? ' Mảnh 8 vẫn đứng.' : ' Piece 8 still stands.';
     }
     say.textContent = words;
   }
