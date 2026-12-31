@@ -26,7 +26,7 @@ TEXT = {
                 'The shares 1, 0, 0.5, 0.333, 0.375, 0.367, 0.368, 0.368 around the height 0.368',
                 'Six steps: turn the handle, add the weights, the border R, nearest zero, a function, the hooks']),
     'vi': dict(
-        scale='cân', weight='nặng', gap='còn thiếu', peg='cộng thẻ tới kẹp số', shirts='số áo',
+        scale='cân', weight='cân nặng', gap='còn thiếu', peg='cộng thẻ tới kẹp số', shirts='số áo',
         lines=['dây toàn số một', 'lũy thừa của hai', 'người lát đường', 'áo lồng trong áo', 'một cái giỏ, E', 'mọi thứ tự, n!'],
         label='nhãn', upto='đến kẹp số', plus='dấu cộng', minus='dấu trừ',
         road=[('Quay tay quay', 'aₙ nặng aₙxⁿ'), ('Cộng trọng lượng', 'cân có đứng yên không?'), ('Ranh giới R', 'quay được bao xa'),
@@ -57,7 +57,7 @@ def handle(t, num):
     s.text(cx, 226, '?', size=22, bold=True)
     s.text(cx, 262, t['scale'], size=15)
     at = washing(s, 250, 70, [1] * 5, 80, w=40)
-    s.text(206, 214, t['weight'], at='end', size=15, bold=True)
+    s.text(206, 182, t['weight'], at='end', size=15, bold=True)
     for k in range(5):
         r = 34 * .5 ** (k / 2)
         s.line(at(k), 111, at(k), 176, GREY, 1.4, '3 4')
@@ -175,10 +175,10 @@ def jumps(t, num):
     s.text(p(7.4, 0)[0], p(0, 1 / e)[1] + 5, '1/e', RED, at='start', size=15, bold=True)
     points = [p(n, v) for n, v in enumerate(exponential(-1, 8))]
     s.curve(points, BLUE, 1.8)
-    for n, (x, y) in enumerate(points):
+    for n, ((x, y), v) in enumerate(zip(points, exponential(-1, 8), strict=True)):
         s.dot(x, y, BLUE, 5.5)
         if n > 1:
-            s.text(x, y - 13 if n % 2 == 0 else y + 24, num(exponential(-1, 8)[n], 4), size=14)
+            s.text(x, y - 13 if n % 2 == 0 else y + 24, num(v) if n in (2, 4) else num(v, 5), size=14)
     return s
 
 

@@ -72,6 +72,9 @@ if __name__ == '__main__':
     assert [round(s, 4) for s in shares] == [1, 0, .5, .3333, .375, .3667, .3681, .3679, .3679]
     assert all((s > 1 / e) == (n % 2 == 0) for n, s in enumerate(shares))
     assert abs(exponential(1, 25)[-1] - e) < 1e-12
+    assert max([1, 2] * 9) == 2 and all(c * .5 ** n <= 2 * .5 ** n for n, c in enumerate([1, 2] * 9))
+    assert totals([1, 0, -1, 0] * 3, 1, 8) == [1, 1, 0, 0, 1, 1, 0, 0]
+    assert round(shares[7], 5) == .36786 < 1 / e
     assert abs(sum(n / 2 ** n for n in range(1, 80)) - 2) < 1e-12
     assert inverse(FACTORIALS, 5) == [1, -1, -1, -3, -13]
     assert factorial(20) / 10 ** 20 < 1 < factorial(25) / 10 ** 25
