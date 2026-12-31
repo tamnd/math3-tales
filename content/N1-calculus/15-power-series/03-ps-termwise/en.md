@@ -11,7 +11,7 @@ Next to her the lamp keeper turned a wick up and down. "I have endlessly many of
 
 ## The answers of the wicks
 
-It was the first lamp again, with the label $1$ on each wick, and its curve is $\frac1{1-x}$. When only wick $n$ burns, one sees the curve $x^n$ on the wall, and its slope at mark $x$ is $nx^{n-1}$. So one can ask each wick for its slope at mark $0.5$. Oliver covered the others with his hat, one after the other, and Alice wrote down the answers.
+It was the first lamp again, with the label $1$ on each wick, and its curve is $\frac1{1-x}$. When only wick $n$ burns, one sees the curve $x^n$ on the wall, and its slope at mark $x$ is $nx^{n-1}$. This is the old rule for powers: $x^3$ has the slope $3x^2$. So one can ask each wick for its slope at mark $0.5$. The keeper let one wick burn at a time, and Alice wrote down the answers.
 
 | Wick | Its curve | Its slope | At mark 0.5 | Sum so far |
 |---:|---|---|---:|---:|
@@ -26,21 +26,23 @@ After wick $10$ the sum is $3.98$, and after wick $20$ it is $4.0000$. The wicks
 
 ![Figure 1. The lath touches the curve at mark 0.5 and meets the floor at mark 0. It climbs 2 spans in half a mark.](figs/01-en.svg)
 
-![Figure 2. Four wicks, each one alone on the wall. The short line shows the slope at mark 0.5.](figs/02-en.svg)
+![Figure 2. Four wicks, each one alone on the wall. The short line shows the slope at mark 0.5. Wick 0 is left out: its line is flat.](figs/02-en.svg)
 
-Six rows and a good ending are no proof. For a sum with a last part the rule is old: the slope of a sum is the sum of the slopes. For an endless sum it can fail. Think of a wall on which waves run, $\frac{\sin(nx)}n$ for $n=1,2,3,\ldots$ The wave with number $n$ is at most $\frac1n$ span high, so the waves sink into the floor, and in the end the wall shows a flat line with slope $0$. But a wave that is $n$ times as low also comes $n$ times as often. At mark $0$ each of them has the slope $1$, the thousandth wave just like the first. The heights settle on the flat line, and the slopes do not settle on its slope.
+Six rows and a good ending are no proof. For a sum with a last part the rule is old: the slope of a sum is the sum of the slopes. For an endless sum it can fail.
 
-![Figure 3. The waves 1, 3 and 9. They get lower and lower, and at mark 0 each of them starts with the slope 1.](figs/03-en.svg)
+Take the wave $\sin x$. It begins at mark $0$ with the slope $1$. The wave $\frac{\sin(nx)}n$ is $n$ times as low and runs $n$ times as fast, so at mark $0$ it has the slope $1$ too. Now build a sum. Its first share is wave $1$, and each later share is the difference between the next wave and the one before. Then the height after $n$ shares is wave $n$. It is at most $\frac1n$ of a span high, so the sum is a flat line with the slope $0$. But at mark $0$ the first share has the slope $1$ and each later one has the slope $1-1=0$. The slopes of the shares add up to $1$, and the sum has the slope $0$.
 
-A small error in the height can therefore hide a large error in the slope. We need something that is less nervous.
+![Figure 3. The waves 1, 3 and 9. Each one is the height of the sum after so many shares. They get lower and lower, and at mark 0 each of them starts with the slope 1.](figs/03-en.svg)
+
+A small error in the height can therefore hide a large error in the slope. With areas this cannot happen.
 
 ## First the area
 
-The area under a curve is patient. Tie a rope at mark $r$ inside the ring, as in the last tale, and light so many wicks that nobody behind the rope misses more than a hair. How wrong is then the area between the floor and the curve, from mark $0$ to a mark $x$ behind the rope? The part that is missing lies in a strip that is at most a hair high and at most $r$ long. So its area is at most a hair times $r$.
+Tie a rope at mark $r$ inside the ring, as in the last tale, and light so many wicks that nobody behind the rope misses more than a hair. How wrong is then the area between the floor and the curve, from mark $0$ to a mark $x$ behind the rope? The part that is missing lies in a strip that is at most a hair high and at most $r$ long. So its area is at most a hair times $r$.
 
 Take $11$ wicks and the marks from $0$ to $0.5$. At most $\frac1{1024}$ of a span is missing in the height, and so at most $\frac1{2048}$ in the area. A thinner hair makes it as small as we like.
 
-But for a finite number of wicks the area of the sum is the sum of the areas. The area under $c_nx^n$ from mark $0$ to mark $x$ is $c_n\frac{x^{n+1}}{n+1}$. So with all wicks the area is
+But for a finite number of wicks the area of the sum is the sum of the areas. The area under $c_nx^n$ from mark $0$ to mark $x$ is $c_n\frac{x^{n+1}}{n+1}$, for this is the curve that starts at $0$ and has the slope $c_nx^n$. So with all wicks the area is
 
 $$c_0x+c_1\frac{x^2}2+c_2\frac{x^3}3+c_3\frac{x^4}4+\cdots$$
 
@@ -50,17 +52,25 @@ One may take the area wick by wick. (To the left of mark $0$ the same strip is t
 
 ## Then the slope, through the area
 
-Now comes the trick. Nobody attacks the slope itself. Write the slopes of the wicks as a new lamp:
+Now comes the trick. Write the slopes of the wicks as a new lamp:
 
 $$g(x)=c_1+2c_2x+3c_3x^2+4c_4x^3+\cdots$$
 
-We call it the *slope lamp*. For the first lamp its labels are $1,2,3,4,\ldots$. It is a lamp like all others, so we may take the area under its curve wick by wick. And what is the area of its shares from mark $0$ to mark $x$? Under $c_1$ it is $c_1x$, under $2c_2t$ it is $c_2x^2$, under $3c_3t^2$ it is $c_3x^3$. These are the shares of the old lamp! Only $c_0$ is missing. So
+We call it the *slope lamp*. For the first lamp its labels are $1,2,3,4,\ldots$. It is a lamp like all others, so we may take the area under its curve wick by wick. And what is the area of its shares from mark $0$ to mark $x$? Let $t$ stand for the marks between $0$ and $x$. Under $c_1$ the area is $c_1x$, under $2c_2t$ it is $c_2x^2$, under $3c_3t^2$ it is $c_3x^3$. These are the shares of the old lamp! Only $c_0$ is missing. So
 
 $$\text{area under }g\text{ from }0\text{ to }x\;=\;f(x)-c_0.$$
 
 The rest is the great theorem of an earlier chapter, the one that joins areas and slopes. If the right edge $x$ of an area moves, the area grows as fast as the curve is high at $x$. For this the curve must be continuous, and the curve of a lamp is: we saw it behind the rope. So the left side has the slope $g(x)$, and the right side has the slope of $f$. They are the same thing, so the slope of $f$ at $x$ is $g(x)$.
 
-One hole is still open. Can the slope lamp be read in the same ring? Its labels are larger, for $n$ stands before each $c_n$. Take a mark $x$ in the ring and a rope at $r$ a little farther out. At the rope the shares of the old lamp are all below some bound $M$. At mark $x$ they are smaller by the factor $q^n$, where $q=\frac{|x|}r$ is less than $1$. So the slope of wick $n$, times $|x|$, is at most $M\,n\,q^n$. Now $n$ grows and $q^n$ shrinks. Who wins? From one wick to the next the bound changes by the factor $\frac{n+1}n\,q$. If $q=0.9$, this is $1.8$ at the start and exactly $1$ at $n=9$, but from wick $19$ on it is less than $0.95$, and then the bounds sink at least as fast as a geometric series. In the end the shrinking wins, for each $q$ below $1$. So the slope lamp can be read in the whole ring. It cannot be read farther out, for its area is the old lamp, and an area lamp shines at least as far as its lamp: its wick takes the old share only times $x$ and divides it by $n+1$. All three, the lamp, its slopes and its areas, have the same $R$.
+One hole is still open. Can the slope lamp be read in the same ring? Its labels are larger, for $n$ stands before each $c_n$. Take a mark $x$ in the ring and a rope at $r$ a little farther out. At the rope the shares of the old lamp are all below some bound $M$. At mark $x$ they are smaller by the factor $q^n$, where $q=\frac{|x|}r$ is less than $1$. So the slope of wick $n$, times $|x|$, is at most $M\,n\,q^n$. Now $n$ grows and $q^n$ shrinks. Who wins? Try $q=0.9$.
+
+| Wick $n$ | 1 | 5 | 10 | 20 | 50 | 100 |
+|---|---:|---:|---:|---:|---:|---:|
+| $n\cdot0.9^n$ | 0.90 | 2.95 | 3.49 | 2.43 | 0.26 | 0.003 |
+
+From wick $n$ to the next one the bound changes by the factor $\frac{n+1}n\cdot0.9$. From wick $19$ on this is less than $0.95$, and then the bounds sink at least as fast as a geometric series. So their total is finite. For another $q$ below $1$ the same happens, only sooner or later. The slope lamp can be read in the whole ring.
+
+It cannot be read farther out. To take areas never makes a ring smaller, for each share is only multiplied by $x$ and divided by $n+1$. And the area lamp of the slope lamp is the old lamp. So the lamp, its slope lamp and its area lamp all have the same $R$.
 
 ![Figure 5. From a lamp to its slopes and back to it through the areas.](figs/05-en.svg)
 
@@ -72,10 +82,10 @@ One hole is still open. Can the slope lamp be read in the same ring? Its labels 
 | Add what all have said that way,
 |     And the whole slope shows.
 |
-| But first the areas, strip by strip,
-|     Held by band and rope:
-| Then the area's moving tip
-|     Hands you back the slope.
+| Take the areas first of all,
+|     Bands will hold them tight.
+| Move their edge along the wall,
+|     And the slope comes right.
 :::
 
 ## The labels stand on the wall
@@ -88,9 +98,9 @@ And there is a present in it. Go to mark $0$. There each wick is silent except w
 |---|---|---|
 | the height | $c_0$ | the height |
 | the slope | $c_1$ | the slope |
-| the slope of the slope | $2c_2$ | one half of it |
-| the third slope | $6c_3$ | one sixth of it |
-| the slope number $n$ | $n!\,c_n$ | one $n!$-th of it |
+| the slope of the slope | $2c_2$ | the result, divided by $2$ |
+| the third slope | $6c_3$ | the result, divided by $6$ |
+| the slope number $n$ | $n!\,c_n$ | the result, divided by $n!$ |
 
 So the curve gives away its labels. Two lamps above mark $0$ that make the same curve near this mark have the same label on each wick. This is useful in the other direction too: however one has found a series for a curve, by a trick or by hard work, it is the only one.
 
@@ -102,7 +112,7 @@ $$\frac12+\frac18+\frac1{24}+\frac1{64}+\frac1{160}+\cdots$$
 
 Ten wicks give $0.693065$. What is missing is $\frac1{11\cdot2^{11}}$ and smaller parts, each at most half of the one before, so together at most $\frac1{11\cdot2^{10}}$, less than $0.0001$. With twenty wicks the sum is $0.6931471$, and less than $0.00000005$ is missing. The next chapter gives this number a name, $\ln2$, the natural logarithm of $2$. That the two are the same we take on trust until then.
 
-One thing the rule does not promise. The number $R$ stays the same, but the two marks at the edge can change their habit.
+One thing the rule does not promise. The number $R$ stays the same, but the two marks at the edge can change.
 
 | Lamp with R = 1 | Shares | At mark 1 | At mark −1 |
 |---|---|---|---|
@@ -126,7 +136,7 @@ The next morning a customer stood in the door with a roll of paper. On it he had
 >
 > Both series have the same radius $R$. So $f$ has derivatives of each order in the ring, and $c_n=\dfrac{f^{(n)}(0)}{n!}$. Two power series with the same sum near $0$ have the same coefficients.
 
-$f'$ is the slope, $f^{(n)}$ is the slope taken $n$ times, and $\int_0^x$ is the area from mark $0$ to mark $x$, with a minus where the curve lies below the floor or where one walks to the left. The first series begins with $n=1$, because wick $0$ has no slope. The rule holds inside the ring. At $x=R$ and $x=-R$ each series must be tested by itself. For other series of functions one needs more: the series of the slopes must converge uniformly, and here the rope gives this for nothing.
+$f'$ is the slope, $f^{(n)}$ is the slope taken $n$ times, and $\int_0^x$ is the area from mark $0$ to mark $x$, with a minus where the curve lies below the floor or where one walks to the left. The first series begins with $n=1$, because wick $0$ has no slope. The rule holds inside the ring. At $x=R$ and $x=-R$ each series must be tested by itself. For another series of functions one must look closer. It is enough that the series itself converges and that the series of its slopes converges uniformly. Here the rope gives both.
 
 ## Alice's notebook
 
@@ -151,10 +161,10 @@ $f'$ is the slope, $f^{(n)}$ is the slope taken $n$ times, and $\int_0^x$ is the
 
 ## History notes
 
-**Ashamed of the figures.** In October 1676 Isaac Newton wrote a long letter to Henry Oldenburg. He told how he had calculated areas under a hyperbola with endless series when he was young, and from them logarithms. For the number of this tale the letter gives $0.6931471805597$. He was ashamed to say, he wrote, to how many places he had carried these calculations, having nothing else to do at that time, because he took too much delight in these inventions.
+**Ashamed of the figures.** In October 1676 Isaac Newton wrote a long letter to Henry Oldenburg. He told how he had calculated areas under a hyperbola with endless series when he was young, and from them logarithms. For the number of this tale the letter gives $0.6931471805597$. Only the last figure is wrong, it should be $9$. He was ashamed to say, he wrote, to how many places he had carried these calculations, having nothing else to do at that time, because he took too much delight in these inventions.
 
 *Source: "Copy of a letter from Newton to Henry Oldenburg, dated 24 October 1676" (in Latin), The Newton Project.*
 
-**The clock maker's series.** The book that made Newton care less about his figures was by Nicolaus Mercator, who was born as Niklaus Kauffman. He had invented a pendulum clock for ships, and for this he was elected to the Royal Society in 1666. Two years later he published the series $x-\frac{x^2}2+\frac{x^3}3-\cdots$ for the logarithm of $1+x$. In 1682 he went to France to plan the waterworks of Versailles, but he fell out with the minister, and the project was not a success.
+**A clock and a series.** The book that made Newton care less about his figures was by Nicolaus Mercator, who was born as Niklaus Kauffman. He had invented a pendulum clock for ships, and for this he was elected to the Royal Society in 1666. Two years later he published the series $x-\frac{x^2}2+\frac{x^3}3-\cdots$ for the logarithm of $1+x$. In 1682 he went to France to plan the waterworks of Versailles, but he fell out with the minister, and the project was not a success.
 
 *Source: "Nicolaus Mercator", MacTutor, University of St Andrews.*

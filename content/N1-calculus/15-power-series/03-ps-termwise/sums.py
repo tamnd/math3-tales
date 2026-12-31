@@ -35,10 +35,11 @@ if __name__ == '__main__':
     twenty = area(HALF, 20)
     assert 0 < log(2) - float(twenty) < F(1, 21 * 2 ** 20) < 5e-8
     # Newton's number in the letter
-    assert abs(0.6931471805597 - log(2)) < 3e-13
+    assert abs(0.6931471805597 - log(2)) < 3e-13 and f'{log(2):.13f}' == '0.6931471805599'
     # n q^n: the factor from one share to the next, q = 9/10
     q = F(9, 10)
     assert all((q * (n + 1) / n < 1) == (n > 9) for n in range(1, 50)) and q * F(20, 19) < F(95, 100)
+    assert [f'{n * .9 ** n:.2f}' for n in (1, 5, 10, 20, 50)] == ['0.90', '2.95', '3.49', '2.43', '0.26'] and f'{100 * .9 ** 100:.3f}' == '0.003'
     # wave n: height at most 1/n, slope at mark 0 is 1
     # labels from slopes at 0: 2/(1-x)^3 has the labels (n+1)(n+2)
     x = F(1, 5)

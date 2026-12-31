@@ -52,6 +52,8 @@ def wicks(t, num):
         s.dot(x0 + .5 * u, y0 - h * u, INK, 5)
         s.line(x0 + .5 * u, y0 - 4, x0 + .5 * u, y0 + 4, INK, 1.5)
         s.text(x0 + .5 * u, y0 + 22, num(.5), size=14)
+        s.text(x0 - 6, y0 - u + 5, 1, at='end', size=14)
+        s.text(x0 - 6, y0 + 5, 0, at='end', size=14)
         s.text(x0 + .5 * u, 30, t['wick'].format(n), size=15, bold=True)
         s.text(x0 + .5 * u, 50, t['slope'].format(('1', '1', '3/4', '1/2')[i]), ORANGE, size=15)
     return s
@@ -92,7 +94,7 @@ def layers(t, num):
     s.curve([(x0 + x * u, y0 - h / (1 - x)) for x in xs], INK, 2.5)
     s.text(x0 + .5 * u + 14, y0 - 2 * h - 2, t['rest'], at='start', size=15)
     s.line(x0, y0, x0 + .5 * u + 40, y0, INK, 1.5)
-    for v in (1, 2):
+    for v in (0, 1, 2):
         s.text(x0 - 12, y0 - v * h + 5, v, at='end', size=14)
     for x in (0, .5):
         s.text(x0 + x * u, y0 + 24, num(x), size=15)
