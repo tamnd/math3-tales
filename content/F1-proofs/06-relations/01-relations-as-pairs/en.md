@@ -5,9 +5,9 @@ quote: "I know everybody in this town. It would be pleasant to be asked about it
 by: "The night watchman, on his way to bed"
 ---
 
-In this town there was a book in which it was written who knew whom. Nobody thought it odd. The town had one lane with twelve houses, a cliff behind it and a railway in front of it, and in the evening there was not much else to write about.
+In this town there was a book in which it was written who knew whom. The town had one lane with twelve houses, a cliff behind it and a railway in front of it, and in the evening there was not much else to write about.
 
-The Book lay on the table of the mayor. He was a round man with a silver chain, and he could not see two things without asking himself which belonged with which. He had sorted his spoons by age and the puddles on the square by depth. On Sunday the town had its feast, and by then he meant to have sorted the people as well. He did not know yet how. But the invitations were written, and on Monday morning he gave the first five to Alice and Oliver, who were staying in the town with Professor Abel and had been careless enough to say at breakfast that they liked to be useful.
+The Book lay on the table of the mayor. He was a round man with a silver chain, and he could not see two things without asking himself which belonged with which. He had sorted his spoons by age and the puddles on the square by depth. On Sunday the town had its feast, and by then he meant to have sorted the people as well. The invitations were written, and on Monday morning he gave the first five to Alice and Oliver. They were staying in the town with Professor Abel, and at breakfast they had been careless enough to say that they liked to be useful.
 
 The letters were for the first five houses: the baker in number 1, the doctor in number 2, the tailor in number 3, the night watchman in number 4 and the smith in number 5. Over each of the five doors hung the same small board: *I open only to people I know.*
 
@@ -29,11 +29,11 @@ One of the lines was *tailor, doctor*. The tailor was in the town hall at that m
 
 ![Figure 1. The page of the Book and the door of number 2. The line "tailor, doctor" is there. The line "doctor, tailor" is not.](figs/01-en.svg)
 
-The doctor was not being rude. The tailor knew him, as one knows a man who has looked down one's throat. But the doctor had looked down a great many throats, and the only face that he remembered was that of the baker, who came every morning. When we say of two people that they know each other, it sounds like one fact. In the Book there are two facts, *tailor, doctor* and *doctor, tailor*, and one can be true without the other.
+The tailor knew the doctor, as one knows a man who has looked down one's throat. But the doctor had looked down a great many throats, and the only face that he remembered was that of the baker, who came every morning. When we say of two people that they know each other, it sounds like one fact. In the Book there are two facts, *tailor, doctor* and *doctor, tailor*, and one can be true without the other.
 
-So each line of the Book is an **ordered pair**. Chapter 4 wrote such a pair in round brackets. With the numbers of the houses, the pair $(3,2)$ is in the Book and the pair $(2,3)$ is not. With curly brackets it would be different: $\{3,2\}$ and $\{2,3\}$ are the same set, the tailor and the doctor side by side, and nobody is first.
+So each line of the Book is an **ordered pair**. Chapter 4 wrote such a pair in round brackets. With the numbers of the houses, the pair $(3,2)$ is in the Book and the pair $(2,3)$ is not. With curly brackets, $\{3,2\}$ and $\{2,3\}$ would be the same set, and nobody would be first.
 
-The two places of a pair may also hold the same person. The pair $(1,1)$ was in the Book, because the baker talked to himself while he kneaded the dough, and got sensible answers. The other four had not reported anything of the kind.
+The two places of a pair may also hold the same person. The pair $(1,1)$ was in the Book, because the baker talked to himself while he kneaded the dough, and got sensible answers.
 
 ## Any page will do
 
@@ -41,35 +41,35 @@ The two places of a pair may also hold the same person. The pair $(1,1)$ was in 
 
 "It means that it is in the Book," said the mayor.
 
-That sounds like an excuse, but it is the definition. A **relation** on a set is a set of ordered pairs of its elements. It does not have to come with a reason or with a rule. If the page were empty, because nobody knew anybody, that would be a relation too. If every possible line stood on it, that would be another one.
+That sounds like an excuse, but it is the definition. A **relation** on a set is a set of ordered pairs of its elements. It does not have to come with a reason or with a rule. An empty page is a relation too, and a page with every possible line on it is another one.
 
-How many pages are possible? Take only two people. There are two choices for the left side and two for the right, so there are $2\cdot2=4$ possible lines. Each line can be there or be missing, which makes $2\cdot2\cdot2\cdot2=16$ different pages. For the five houses there are $5\cdot5=25$ possible lines, and so $2^{25}=33\,554\,432$ pages. The mayor had one of them. He asked for a glass of water.
+How many pages are possible? Take only two people. There are two choices for the left side and two for the right, so there are $2\cdot2=4$ possible lines. Each line can be there or be missing, which makes $2\cdot2\cdot2\cdot2=16$ different pages. For the five houses there are $5\cdot5=25$ possible lines, and so $2^{25}=33\,554\,432$ pages. The mayor had one of them.
 
 ![Figure 2. All sixteen relations on two people. An arrow goes from the one who knows to the one who is known. The first is the empty page, and the last has every line.](figs/02-en.svg)
 
 ## A table and a bundle of arrows
 
-A list is easy to write and slow to use. To find out who may knock at number 2, one has to run a finger down the whole page. So Oliver ruled a table. The person on the left side of a line gives the row, and the person on the right side gives the column. A $1$ says that the line is in the Book, and a $0$ says that it is not.
+A list is easy to write and slow to use. To find out who knows the doctor, one has to run a finger down the whole page. So Oliver ruled a table. The person on the left side of a line gives the row, and the person on the right side gives the column. A $1$ says that the line is in the Book, and a $0$ says that it is not.
 
 ![Figure 3. The page as a table. The row of a person shows whom he knows. The column shows who knows him. The row of the watchman is almost full, and his column is empty.](figs/03-en.svg)
 
-Now each person can be read in two directions. The watchman has four times $1$ in his row. He walks round with his lamp every night, and he knows the baker, the doctor, the tailor and the smith by the light in their windows. In his column there is not a single $1$. By day, when they might meet him, he sleeps.
+Now each person can be read in two directions. The watchman has four times $1$ in his row. He walks round with his lamp every night, and he knows the four others by the light in their windows. In his column there is not a single $1$. By day, when they might meet him, he sleeps.
 
 Alice drew the same ten lines as arrows. Each house is a dot, and each pair is an arrow from the first to the second. The pair $(1,1)$ goes from the baker to the baker, so it becomes a loop.
 
 ![Figure 4. The same ten pairs as ten arrows. Four arrows leave the watchman, and none arrives at him. The pair of the baker with himself is a loop.](figs/04-en.svg)
 
-The list, the table and the drawing hold the same ten facts, and from each of them one can make the other two. The table is good for looking something up, and in the drawing one sees at once who is popular.
+The list, the table and the drawing hold the same ten facts, and from each of them one can make the other two.
 
 ## The chair on the other side
 
-The mayor sat opposite Alice, and while she read he read too. The good chair with the cushion had always stood on that side of the table. So for twenty years he had read the Book from there, and he had taught himself to read letters that stood on their heads.
+The mayor sat opposite Alice, and while she read he read too. The good chair had always stood on that side of the table, and in twenty years he had learned to read letters that stood on their heads.
 
 "*Doctor, tailor*," he read out.
 
 "*Tailor, doctor*," said Alice, with her finger under the same line.
 
-They were both right. For the mayor, what is on Alice's right is on the left, and so he meets the names in the other order. The sentence that belongs to his chair is not "knows". It is "is known by": the doctor is known by the tailor. If one turns every pair of a relation round, one gets a set of pairs again, so one gets a relation again. It is called the **inverse relation**.
+They were both right. What is on Alice's right is on the mayor's left, and so he meets the names in the other order. From his chair the line says "is known by": the doctor is known by the tailor. If one turns every pair of a relation round, one gets a set of pairs again, so one gets a relation again. It is called the **inverse relation**.
 
 ![Figure 5. One line, two chairs. Alice reads "the tailor knows the doctor". The mayor reads "the doctor is known by the tailor".](figs/05-en.svg)
 
@@ -83,7 +83,7 @@ They were both right. For the mayor, what is on Alice's right is on the left, an
 |
 | Two sentences from one black line,
 |     And neither is a lie.
-| Whenever yours is true, so's mine.
+| If yours is true, then so is mine.
 |     Now change your chair, and try.
 :::
 
@@ -101,19 +101,19 @@ So two carriers were enough, and the baker was one of them, because he came at n
 | the smith | the doctor | smith, doctor |
 | the baker | the baker | baker, baker |
 
-The baker knocked at his own door before he opened it, since rules are rules, and he was pleased to see who it was.
+The baker knocked at his own door before he opened it, since rules are rules.
 
 ## Pairs of different things
 
 A relation need not join people with people. For the music on Sunday the mayor had a list of who could play what: the baker the trumpet and the drum, the doctor the drum, the watchman and the smith the triangle, and the tailor nothing at all. Here the left side comes from the set of the people and the right side from the set of the instruments. This is a relation *from* one set *to* another.
 
-It looks a little like a function, the subject of Chapter 5. But a function gives each element of the first set exactly one partner. From the baker two arrows leave, and from the tailor none, so this relation is not a function. Then the mayor made his plan for Sunday, and gave each of the five one instrument. Now exactly one arrow leaves each person, and the plan is a function.
+It looks a little like a function, the subject of Chapter 5. But a function gives each element of the first set exactly one partner. From the baker two arrows leave, and from the tailor none, so this relation is not a function. Then the mayor made his plan for Sunday. He gave each of the five one instrument, and did not ask who could play it. The tailor got a triangle. Now exactly one arrow leaves each person, and the plan is a function: if one asks what somebody plays on Sunday, there is one answer.
 
-![Figure 7. On the left, who can play what. On the right, the plan for Sunday: exactly one arrow leaves each person, so it is a function.](figs/07-en.svg)
+![Figure 7. On the left, who can play what. On the right, the mayor's plan for Sunday, which does not follow the list on the left. Exactly one arrow leaves each person, so the plan is a function.](figs/07-en.svg)
 
-If one turns the arrows of the plan round, two arrows leave the triangle, one to the tailor and one to the watchman. So a function always has an inverse relation, but this relation need not be a function.
+If one turns the arrows of the plan round, two of them leave the triangle, and two leave the drum. So a function always has an inverse relation, but this relation need not be a function.
 
-Numbers have relations too. Professor Abel wrote one on the back of an envelope: *a* divides *b*, for the numbers $1$ to $6$. The $1$ divides all six of them. The $2$ divides $2$, $4$ and $6$, the $3$ divides $3$ and $6$, and $4$, $5$ and $6$ divide only themselves here. That makes $6+3+2+1+1+1=14$ pairs. Read from the other chair, the relation is "is a multiple of". Even the equals sign is a relation. Its pairs are $(1,1)$, $(2,2)$ and so on, and in the table they lie on the diagonal.
+Numbers have relations too. Professor Abel wrote one on the back of an envelope: *a* divides *b*, for the numbers $1$ to $6$. The $1$ divides all six, the $2$ divides $2$, $4$ and $6$, the $3$ divides $3$ and $6$, and the others divide only themselves here. That makes $6+3+2+1+1+1=14$ pairs. From the other chair the relation is "is a multiple of". Even the equals sign is a relation. Its pairs are $(1,1)$, $(2,2)$ and so on, and in the table they lie on the diagonal.
 
 ![Figure 8. "The row number divides the column number", for 1 to 6. The table has 14 ones. The marked diagonal by itself is the relation "is equal to".](figs/08-en.svg)
 
@@ -130,12 +130,12 @@ Numbers have relations too. Professor Abel wrote one on the back of an envelope:
 |     Each only points one way.
 |
 | The watchman goes with lamp in hand,
-|     Four arrows from his door.
-| None points at him, you understand.
-|     That's what a column's for.
+|     Four arrows leave his door.
+| His column shows how many land:
+|     Five noughts, and nothing more.
 :::
 
-By noon all five letters were delivered, and the mayor began to sort. He took each person and put with him everybody whom he knew. With the baker went the doctor, and with the tailor went the doctor. With the smith went the doctor and the tailor. With the watchman went all the others. When he had finished, the doctor stood in five groups, and the watchman was missing from four.
+By noon all five letters were delivered, and the mayor began to sort. He took each person and put with him everybody whom he knew. The doctor went into the group of the baker, of the tailor, of the smith and of the watchman. In his own group he stood as well, together with the baker. So the doctor was in all five groups, and the watchman was only in his own.
 
 The mayor walked round the table and looked at the Book from the other side. It did not help. What must one ask a relation before one may sort a town by it?
 
@@ -151,7 +151,7 @@ The mayor walked round the table and looked at the Book from the other side. It 
 >
 > **Equality.** On $A$ it is the relation $\{(a,a) : a\in A\}$, the diagonal of the table.
 
-Read $a\mathrel R b$ as "$a$ is related to $b$", or put the word of the relation in the place of $R$: "$a$ knows $b$", "$a$ divides $b$". The product $A\times B$ is the set of all ordered pairs with the first from $A$ and the second from $B$.
+The sign $\in$ means "is an element of", and $\subseteq$ means "is a subset of". Read $a\mathrel R b$ as "$a$ is related to $b$", or put the word of the relation in the place of $R$: "$a$ knows $b$", "$a$ divides $b$". The product $A\times B$ is the set of all ordered pairs with the first from $A$ and the second from $B$.
 
 ## Alice's notebook
 
@@ -176,7 +176,7 @@ Read $a\mathrel R b$ as "$a$ is related to $b$", or put the word of the relation
 
 ## History notes
 
-**Who is your friend?** In 2016 four researchers published a study with 84 students of one university course. Each student gave each of the others a mark, from 0 for "I do not know this person" to 5 for "one of my best friends", and a mark of 3 or more counted as friendship. The students expected that most of their friends would say the same of them. Of the 775 friendships, 413 were found on both sides, which is 53 in a hundred. In almost half of them one student called the other a friend, and the other did not.
+**Who is your friend?** In 2016 four researchers published a study with 84 students of one university course. Each student gave each of the others a mark, from 0 for "I do not know this person" to 5 for "one of my best friends", and a mark of 3 or more counted as friendship. The students expected that most of their friends would say the same of them. There were 775 pairs of students in which at least one called the other a friend. In 413 of these pairs both did, which is 53 in a hundred. In the others only one did.
 
 *Source: A. Almaatouq, L. Radaelli, A. Pentland and E. Shmueli, "Are You Your Friends' Friend? Poor Perception of Friendship Ties Limits the Ability to Promote Behavioral Change", PLoS ONE, 2016.*
 
