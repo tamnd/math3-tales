@@ -1,78 +1,69 @@
 # Plan: The Paving Branch
 
-D1, Chapter 6, sections 6.1 to 6.6. This page is for writers. It tells the end.
+D1, Chapter 6, sections 6.1 to 6.6 and the workshop. This page is for writers. The place is the yard of the paver in the City of Bridges: two heaps of stones, three posts with a tower of discs, a gate, a wall for chalk.
 
-| Line | Answer |
-| --- | --- |
-| Trouble | Edmund of the Paving Branch has promised a path to the laundry, and never to lay the same pattern twice. He has short stones and long stones, and he thinks that there are a handful of patterns. A hundred house owners come and want one each |
-| Clock | On Saturday at noon the path must be ready, and the form of the town hall must have a number in it: how many patterns are there? |
-| Mystery | Each count grows out of the counts before it. Can one write down the last number without all the others? And where do Edmund's rabbits come from? |
-| Low point | The end of 6.4. In the night to Friday the finished path sinks into the burrows of the rabbits. Thirty-one stones are gone, and there is one day left |
-| Rescue | 6.6. A walk of planks on a beam. The rabbits stay where they are, and the head of the laundry can hear her own path over her basket |
-| Tool | Look at the last step only. Then find the sequences that keep the rule, and mix them so that the first numbers are right |
-| Door riddle | It is printed over 6.1. The answer is a recurrence with two first numbers |
-| Way out | 6.6. The path ends in the yard of the laundry, and over the yard hangs a line without an end. This opens Chapter 7 |
+The question of the chapter: if each number comes from the numbers before it, can one jump straight to a number far away? The answer: for a rule that only adds fixed multiples of earlier numbers, yes. One tries a power, mixes the powers that fit, and hits the first numbers. A rule that adds something extra needs one more row. A rule that squares has a formula only in a few cases.
 
-## The form
+## The knowledge list
 
-The clerk of the town hall has a rule. Whoever promises that a thing never happens twice must say how often it can happen once. So there is a form with one line, *Patterns for the path to the laundry, 32 steps*. The number in it changes four times, because Edmund changes his stones, and each time the old number is crossed out neatly.
-
-1. 6.1: the line stays empty, because on Sunday evening the red stones come.
-2. 6.2: 2,863,311,531, with long stones in two colours.
-3. 6.5: 3,524,578, with plain stones.
-4. 6.6: 458,330, with planks on a beam. This one is signed.
-
-## The chain
-
-| Day | Tale | What happens | Then |
+| Section | Idea | Wrong belief | Scene |
 | --- | --- | --- | --- |
-| Saturday and Sunday | 6.1 The Last Stone Is One or Two | Fendrisk calls the promise over the town, and a hundred people want a path. Edmund lays patterns by hand and stops laughing. Alice covers the last stone. With ten steps there are 89, with eleven there are 144 | so all the garden gates move out by one step, and there are enough. But on Sunday evening a barge comes, and half of the long stones on it are red |
-| Monday | 6.2 Guess a Power | With two colours the sum of the last two is no longer right. The two clerks add up to 32, and they do not agree. Oliver doubles, Alice finds that minus one keeps the rule too, and a mixture of the two fits | so the clerk has a line that he can check without trusting thirty others. Edmund is so happy that he orders a sample board |
-| Tuesday | 6.3 When Both Guesses Are the Same | A board with all paths of six steps, and stones of any length. Oliver has to carry the stones and wants to know how many. The guess gives two and two. The second sequence was hidden beside the first | so the board hangs in the window: 32 patterns, 112 stones, and Oliver has carried each of them |
-| Wednesday and Thursday | 6.4 One Extra Stone Each Day | The path to the laundry grows by the same path again and one new stone. 1, 3, 7, 15, 31. If the doorstep counts, it is only doubling. The tower of discs in the window does the same thing | so the path is ready a day early, and in the night the ground gives way. Friday is the day of the count, and 34 new pairs of rabbits needed new rooms. Everything is gone but a hole and 89 pairs |
-| Friday | 6.5 Whole Numbers out of a Crooked One | Only plain stones are left, so the number in the form is wrong. The guess gives a number with a root in it. Edmund wants no crooked number in his shop. Two clerks keep it in two columns, and in the end the crooked column cancels | so the number is there, 3,524,578, and Brennisk knocks on the ground and says that it will not carry one stone |
-| Friday night and Saturday | 6.6 The Rule That Runs Away | Planks on a beam, sawn only in the middle. The rule is a square and one more, and no guess fits. They add it up by hand, five lines, and that is allowed. Each path has its own tune | so the form is signed at noon, and the walk ends under the washing line |
+| 6.1 First examples | Say what is counted: paths from the gate to the end, made of stones of 1 and 2 metres, and the order of the stones counts | Two paths of the same stones are the same path | A letter from City Hall wants all different paths of 10 metres |
+| 6.1 | A list that continues well is no reason: 1, 2, 3 and then 5 | The next number is 4 | Oliver writes 10 in the box, in ink |
+| 6.1 | Take the last piece away. What remains is the same thing, only smaller. Sum rule: no path in both groups, none missing | One must draw all paths | The paver remembers only the last stone |
+| 6.1 | A recurrence relation needs initial values, as many as it looks places back | The rule alone gives the numbers | The same rule from 1, 2 and from 1, 3 |
+| 6.1 | The tower: $T_n=2T_{n-1}+1$ is a way, and also no way is shorter | A good way is the best way | The largest disc must go at least once |
+| 6.1 | Lines across the yard: the new line is cut into $n$ parts, so it adds $n$ pieces. It fails if lines are parallel or meet in one point | 1, 2, 4, so 8 | Chalk lines on the ground |
+| 6.2 Distinct roots | A power $r^n$ fits the rule at one place exactly when it fits at all places, because the rule asks the same question everywhere. The question is a quadratic equation | One must test each place | Long stones in two colours, $a_n=a_{n-1}+2a_{n-2}$ |
+| 6.2 | Two powers fit, $2^n$ and $(-1)^n$. A negative number of paths is no path, but it is a row that fits | $-1$ is nonsense, so throw it away | Oliver crosses it out, and then they need it |
+| 6.2 | A multiple of a row that fits also fits, and so does the sum of two | Mixing spoils the rule | Two rows on the wall, added place by place |
+| 6.2 | Two amounts are enough to hit the first two numbers. Two rows that agree at two places and obey one rule agree everywhere | One must hit all places | $\frac23$ and $\frac13$ |
+| 6.2 | The root of the largest size decides the row in the end, the other one only makes it wobble | Both parts matter equally | Nearly double, one too many, one too few |
+| 6.2 | The words: linear, homogeneous, order, characteristic polynomial. The method needs fixed factors. A square or a factor $n$ breaks it | The trick works for each rule | A short table of rules |
+| 6.3 Repeated roots | All paths with stones of any length: $2^{n-1}$. The number of all their stones follows $a_n=4a_{n-1}-4a_{n-2}$ | One must lay out the paths to count the stones | All paths side by side on a meadow. Each path of $n-1$ metres has two children |
+| 6.3 | The equation $x^2=4x-4$ has only one root, 2. One amount cannot hit two numbers | Written twice, it is two answers | Oliver's two keys are the same key |
+| 6.3 | Divide by $2^n$: now the row climbs by the same amount each time. So the second answer is $n2^n$ | The second answer is a lucky find | Stones shared out among the powers of 2 |
+| 6.3 | Where it was hidden: two roots close together, the difference of their powers | $n$ falls from the sky | 2 and 2.1 |
+| 6.3 | $n r^n$ fits only if $r$ is a double root. Three times the same root: also $n^2r^n$ | The factor $n$ always helps | A test with the rule of 6.2 |
+| 6.3 | Meaning: a path of $n$ metres has on average $\frac{n+1}2$ stones | A formula has no meaning | At each metre mark there is a joint or none |
+| 6.4 Inhomogeneous | An extra is added at each step. The guess of a pure power fails | Put the extra into the equation | A pile that is doubled each day, and one stone more |
+| 6.4 | One row that fits is enough at the start: the row that does not move, $c=2c+1$, $c=-1$ | Minus one stone is nonsense | The yard that owes one stone |
+| 6.4 | The difference of two rows with the same extra has no extra. So each row is one fitting row plus a row of the plain rule | Each start needs a new search | Two yards of one foreman, with 1 and with 4 stones on the first day |
+| 6.4 | The guess has the shape of the extra: number, line, power. If the shape already belongs to the plain rule, multiply by $n$ | The guess is luck | Extras of three kinds; the lines of 6.1 and the stones of 6.3 come back |
+| 6.4 | Hit the initial value last | First hit, then add the extra | Oliver's formula gives 0 on the first day |
+| 6.5 Binet | $x^2=x+1$ has the roots $\varphi$ and $\psi$. Neither is a whole number | A counting problem has whole roots | The paths of 6.1 come back |
+| 6.5 | Exchange each square for $\varphi+1$: each power is a whole number of $\varphi$ plus a whole number | Powers of a crooked number become more and more crooked | The table $\varphi^n=F_n\varphi+F_{n-1}$ |
+| 6.5 | The same table for $\psi$. Subtract: the whole parts go, $F_n\sqrt5$ remains. This is why the formula gives whole numbers | A miracle, or an error of the rounding | A box of crumbs that comes out empty |
+| 6.5 | $\psi^n$ is so small that the nearest whole number of $\varphi^n/\sqrt5$ is right | One always needs both parts | The table of the first eight, and Oliver's rounded 1.618 |
+| 6.5 | The quotient of neighbours goes to $\varphi$, once above and once below | The quotient is $\varphi$ | A question at the end of the tale |
+| 6.5 | A path cut in the middle: jumps with whole numbers only | The formula is the best way for a large $n$ | $p_{100}$ from $p_{49}$ and $p_{50}$, in the table of the jumps |
+| 6.6 Nonlinear | Squaring: 2, 4, 16, 256. The guess of a power and the mixture both fail | The trick of 6.2 works again | A book of paths of square stones in two colours. Each page has paths twice as long |
+| 6.6 | A new name: write the numbers as powers of 2, and the exponents only double | One must climb | The number of page 10 has 309 digits and runs along the wall to the house of the painter |
+| 6.6 | Upside down: $x_{n+1}=\frac{x_n}{1+x_n}$ becomes adding 1 | Fractions are harder | A bucket of paint that is thinned with water each evening |
+| 6.6 | A new name for the place: $M(n)=2M(n/2)+n$ with $n=2^k$ | A rule must look one place back | Eight sample stones that are put in order |
+| 6.6 | $b^2+1$: a small extra, and no trick of the chapter helps. One can still climb, and say how fast it grows | Each rule has a formula if one is clever enough | The slab that is cut in the middle or left whole |
+| Workshop | Five numbers do not fix a rule: 1, 2, 4, 8, 16, 31. In the tower each disc moves twice as often as the one below it. Two first numbers and the rule fix the whole row | The row must go on with 32 | A wedding plate with dots on the rim, four coins, four painted boards |
 
-## Who finds what
+## The scenes and the endings
 
-| Tale | Who finds the idea | Who is wrong |
-| --- | --- | --- |
-| 6.1 | Alice, with her foot on the last stone | Edmund twice: a handful, and then seven |
-| 6.2 | Oliver has the doubling, Alice has the minus one | One of the two clerks, and nobody can say which |
-| 6.3 | Oliver, who writes the numbers as something times the power | The trick of Monday |
-| 6.4 | Alice, with the doorstep | Oliver, who puts in the first number too early. Everybody, about the ground |
-| 6.5 | Alice keeps the root as a letter, Oliver sees that the second part is always small | Edmund, who writes 1.618 because a root is untidy |
-| 6.6 | Brennisk has the rule of the saw, Oliver finds that nothing fits, and Lommisk finds what the walk is good for | Edmund, who now believes that each rule has a trick |
+| Tale | Way in | Odd event | Last question |
+| --- | --- | --- | --- |
+| 6.1 | A paver who remembers only the last stone | A 10 written in ink | The next order is for paths of 100 metres. Must one climb each number? |
+| 6.2 | A painted heap: the long stones come in two colours | A path of minus one | What if both guesses come out the same? |
+| 6.3 | A customer who wants to see all paths before she chooses | Oliver's two keys for one lock | What if something new is added every day? |
+| 6.4 | A foreman who adds a stone to be on the safe side | A yard that owes one stone | What do the first paths, without any extra, say to the trick? |
+| 6.5 | A stone cutter who gets an order with a root in it | The box for crumbs stays empty | What if the rule multiplies the number by itself? |
+| 6.6 | A paver who wants to print all paths in a book | A number that walks out of the yard | The row 1, 2, 4, 8, 16: are five numbers enough to know a rule? |
+| Workshop | A plate that the owner does not lend | The painter has 32 on his cart, and it is 31 | A washing line with numbers: can one hold a whole endless row in one hand? |
 
-## Things that must agree
+## Facts of the chapter
 
-- A short stone is one step long, a long stone is two. The step is the step of the head of the laundry when she carries her basket.
-- The path from the gate of a house to its door is ten steps long until Sunday, and eleven after that. The path to the laundry is 32 steps long.
-- The counts for plain stones: 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144. For 32 steps 3,524,578. In 6.1 nobody says this last number.
-- With long stones in two colours: 1, 3, 5, 11, 21, 43, 85, 171, 341, 683, 1,365. For 32 steps 2,863,311,531.
-- The sample board: 1, 3, 8, 20, 48, 112 stones for 1 to 6 steps, on 1, 2, 4, 8, 16, 32 sample paths.
-- The path to the laundry is laid from Sunday: 1, 3, 7, 15, 31 stones, all short, in five colours. The order of the colours is 1 2 1 3 1 2 1 4 1 2 1 3 1 2 1 5 and then the same backwards. With the doorstep it is 32 steps long.
-- The tower in the window has five discs. The stock book of the Branch for Towers says 64.
-- The planks: 1, 2, 5, 26, 677, 458,330 for a beam of 1, 2, 4, 8, 16, 32 steps. One a day lasts for more than 1,250 years.
-- Edmund does not stock minus stones. He says so in 6.2 and in 6.4.
-- The rabbits: Edmund writes the pairs on the hutch door each month, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55. He is told in 6.1 where they come from, and he does not believe it. The next count is on Friday: 89 pairs, 34 more than before. Oliver asks where he will put them, and in 6.4 the ground answers. The pairs of A1 8.7 belong to another Edmund.
-- The old bill in 6.6 is for planks for eight bridges, and the 8 is a 7 in other ink. Brennisk says that somebody could not count. Nobody says more than that.
-- Oliver still takes seven walnuts each day. He still has at least one left.
-- The seven bridges, the coats of the night watch and the clerks are as in Chapters 1 to 5. No bell strikes after dark.
+- The guest is the paver. He has no name, and he remembers only the last stone. The three visitors are Alice, Oliver and Professor Abel.
+- A short stone is 1 metre long, a long stone 2 metres. A path is 1 metre wide. It starts at the gate. The number of paths of $n$ metres is $p_n$, with 1, 2, 3, 5, 8, 13, 21, 34, 55, 89. So $p_n=F_{n+1}$.
+- City Hall allows no two equal paths.
+- Letters: $p_n$ paths, $T_n$ tower, $L_n$ pieces of the yard, $a_n$ the row of the tale, $F_n$ Fibonacci numbers.
+- Metre is a length. "Step" is not used for a length.
 
-## New people
+## Vietnamese words of the chapter
 
-Lommisk (she) is the head of the laundry, and she belongs to Chapter 7 as well. Her basket is always piled so high that she sees only the stones in front of her feet. So she finds her house by the pattern on the ground. She walked into the wrong house twice, and the second time she liked it there. The name follows the list of roots: L, and then *isk*. A search on the web in December 2026 did not find the name.
-
-The Edmund of the Paving Branch is the Edmund of the shop in Chapters 1 to 5.
-
-## Cards
-
-| Tale | Subjects |
-| --- | --- |
-| 6.1 | The poems with 1, 1, 2, 3, 5 and 8 syllables; the question of Wall, Sun and Sun that is still open |
-| 6.2 | Ernst Jacobsthal; the toy that could spell |
-| 6.3 | The car that stops at once; the book *Concrete Mathematics* and the notes in its margin |
-| 6.4 | A backup plan that is a tower of discs; a strip of paper folded twelve times |
-| 6.5 | What the golden ratio did not do; the 657 sunflowers |
-| 6.6 | Stones that sing; the rule that has a formula after all |
+ông thợ lát đường (then: ông thợ), sân, lối đi (not "đường"), viên ngắn, viên dài, cổng, mạch (joint), cọc (post), đĩa (disc), vạch phấn (chalk line), mảnh sân (piece of the yard), dãy (row of numbers), số hạng (term), hệ thức truy hồi, giá trị ban đầu, đa thức đặc trưng, nghiệm, nghiệm bội, nghiệm riêng, thuần nhất, tỉ số vàng, số Fibonacci. In 6.5 the crooked number is "con số dài đuôi", a number with an endless tail behind the comma, and its proper name "số vô tỉ" stands once in the secret. "Hệ số" is the amount of a row in a mixture. "Lẻ" is only used for odd, next to "chẵn".

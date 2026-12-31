@@ -1,274 +1,177 @@
 ---
 title: Good Enough before the Boat Leaves
+form: 2
+quote: "I left at six. Nobody had told me that the sum was not finished."
+by: "The six o'clock boat"
 ---
 
-::: sofar
-**The story so far.** The night watch is back. He had been at home all the time, and ninety-six people with lamps went up the tower and told him the whole sentence. Two questions of the *Report of a Misfortune* are answered. The third wants the chance that not one letter is right, with three digits after the point. The sum for it has a hundred and sixty-one pieces. Today is Friday, and tomorrow the mail boat leaves.
+At half past five the sack was on the boat, the boat was out in the harbour, and the night sorter was on the quay without the sack.
+
+There were a thousand letters in it. On land nobody had looked at them, and the way to the boat had been wet. Each damaged letter would need a new envelope before it reached the next port. New envelopes come in boxes of a hundred, and a rowing boat stood ready to take the boxes across. But how many boxes? The boat would leave at six o'clock.
+
+The boat had a lamp, and the night sorter had one too, for the door of the sorting room opens on the quay. So it was possible to ask. The crew had gone through the sack and written down the faults of every letter, and so they could soon signal back a number. There was only one difficulty, and it was the signal book of the harbour. It has a sign for "How many letters have all of the following faults?", and it has no sign for "at least one".
+
+![Figure 1. The boat can answer, but it understands only one kind of question.](figs/01-en.svg)
+
+There are five faults: wet, torn, paw prints, no stamp and smudged ink. That makes $5$ questions about one fault, $10$ about two at a time, $10$ about three, $5$ about four and $1$ about all five, together $31$ questions. Each question and its answer took one minute. Whoever begins at half past five and asks $31$ questions is finished at one minute past six.
+
+## A sum that stops too soon
+
+The rule of 5.2 counted the sound letters. The damaged ones are all the others, so for them the signs are the other way round. We write $S_1$ for the answers about one fault, added up, $S_2$ for those about two faults, and so on. Then the number of damaged letters is
+
+$$S_1-S_2+S_3-S_4+S_5$$
+
+If the sum is broken off early, what remains is a **partial sum**. The night sorter went to the lamp and Oliver kept the list. By five minutes to six they had asked $25$ questions, and then the rowing boat had to go.
+
+| Time | Asked | Added up | Sum so far |
+|---|---|---:|---:|
+| 5:35 | one fault | $S_1=608$ | 608 |
+| 5:45 | two faults | $S_2=307$ | 301 |
+| 5:55 | three faults | $S_3=113$ | 414 |
+
+![Figure 2. Three sums in twenty-five minutes. Two steps are missing.](figs/02-en.svg)
+
+Oliver thought that a sum without its end was worth as much as a bridge without its end. What do you think? Is there anything to be learned from $608$, $301$ and $414$? And how many boxes would you send?
+
+::: {.verse}
+**Questions by Lamp**
+
+| "How many wet?" The lamp goes blink.
+|     The boat blinks back a number.
+| A seagull wakes, and stops to think,
+|     And settles back to slumber.
+|
+| "How many wet, and torn as well?"
+|     The water's growing colder.
+| Blink, blink. There goes the harbour bell,
+|     And we are one sum older.
 :::
 
-On Friday the kettle came up the ninety-one steps.
+## What happens to one letter
 
-Three brothers carried it, the tall one in front, the middle one at the spout and the small one mostly underneath. They set it down on the stove of the pigeon post, and after that nobody else could get near it. A pigeon sat down on the edge, looked in and called, to hear how it sounded.
+Alice had not been idle for those twenty-five minutes. She did what had helped in 5.2, and asked one letter how often it had been counted.
 
-"One can have a bath in it," said the eldest.
+Take a letter with three faults. It stands on three lists with one fault, so after the first step it has been counted $3$ times. It stands on three lists with two faults, and after the second step it is $3-3=0$ times. After the third step it is $3-3+1=1$ time, and there it stays. Once is right, for it is one damaged letter.
 
-"But only one at a time," said the smallest.
+She did this for each number of faults:
 
-Behind them came the night watch with the lid. He was in his shirt. He had thought about it. If he went out by day in the red coat, people would think that it was six o'clock. In his shirt he was no time at all.
+| Faults of the letter | After step 1 | Step 2 | Step 3 | Steps 4 and 5 |
+|---:|---:|---:|---:|---|
+| 1 | 1 | 1 | 1 | 1, 1 |
+| 2 | 2 | 1 | 1 | 1, 1 |
+| 3 | 3 | 0 | 1 | 1, 1 |
+| 4 | 4 | −2 | 2 | 1, 1 |
+| 5 | 5 | −5 | 5 | 0, 1 |
 
-![Figure 1. The kettle of the three brothers. The night watch has brought the lid, and there are still thirty buckets of water to carry.](figs/6-kettle.svg)
+Read down the columns. After step 1 no letter is counted less than once. After step 2 none is counted more than once. After step 3 none is counted less than once. In one step the errors of all the letters go in the same direction, and none can cancel another. If all of them are counted at least once, then the sum is at least as great as the number of damaged letters. If all of them are counted at most once, it is at most as great.
 
-"When may I open them?" he whispered.
+So the first partial sum is too great or just right, the second too small or just right, and so on in turn. But this table ends at five faults. Is it always so?
 
-"WHEN THE REPORT IS SIGNED!" called Fendrisk from the door. He had the tide table with him. "HIGH WATER TOMORROW AT EIGHT! THE BOAT LEAVES AT EIGHT! THE TIDE DOES NOT WAIT FOR A FORM!"
+## The row above
 
-Postmaster Gurrisk counted on his fingers. A hundred and sixty envelopes to open, a hundred and sixty letters to change round, everything to be shut again and dried. "If we begin at noon," he said, "we'll be done by midnight."
+Look at the letter with four faults. The table says that it is counted $4$, $-2$, $2$ and $1$ times after the first four steps. It should be counted once. So first it is $3$ too many, then $3$ too few, then $1$ too many, and then it is right. Where do these numbers $3$, $3$, $1$, $0$ come from?
 
-"On Fridays I sign until noon," said the clerk of the town hall. He laid the form on the table and unscrewed his pen. "Question three. I see three boxes after the point. What do I write?"
+The letter stands on $4$, $6$, $4$ and $1$ lists. We put a $1$ in front, for the one time that it should be counted, and get the row $1$, $4$, $6$, $4$, $1$ of Pascal's triangle. Now we can write down after each step how much is still missing:
 
-## A hundred and sixty-one pieces
+$$\begin{aligned}1&=1\\1-4&=-3\\1-4+6&=3\\1-4+6-4&=-1\\1-4+6-4+1&=0\end{aligned}$$
 
-The row clerk and the column clerk had already brought their own table. The sum was from Tuesday. One takes 1 away from 1. Then one puts back a half, takes away a third of that, puts back a quarter of that, and so on.
+The $-3$ means three too many, and the $3$ means three too few. Without their signs the numbers are $1$, $3$, $3$, $1$ and at the end $0$. That is the row above in the triangle.
 
-$$1 - 1 + \tfrac12 - \tfrac16 + \tfrac1{24} - \tfrac1{120} + \dots$$
+Figure 3 shows why. In the triangle each number is the sum of the two above it: $4=1+3$, $6=3+3$. So $1-4$ is $1-(1+3)$, and only $-3$ remains. Then comes $6=3+3$. The first $3$ cancels the $-3$, and the second $3$ remains. In each step the old remainder is cancelled, and the next number of the row above is left standing, with the sign of the step.
 
-"Up to the hundred and sixtieth letter," said the row clerk. "In the last piece one divides by a number with 285 digits. We've made a plan, with breaks. We'll be done on a Friday."
+![Figure 3. Each number is split into the two above it. Everything cancels but the last piece.](figs/03-en.svg)
 
-"Today?" asked Gurrisk.
+In the same way a letter with $m$ faults is counted too often after steps $1$, $3$, $5$ and too seldom after steps $2$, $4$, unless it is already right. After step $t$ the error is the number $\binom{m-1}{t}$ from the row above. For our letter with $m=4$ and $t=2$ this is $\binom32=3$. The number is $0$ when $m$ is not greater than $t$, so a letter with few faults is soon counted right.
 
-"No," said the column clerk. "But on a Friday."
+These statements about unfinished sums are called the **Bonferroni inequalities**.
 
-"Nobody needs that," said Oliver. He was standing behind them and looking over their shoulders. They wrote down what they had after each piece. *1. 0. 0.5. 0.3333. 0.375. 0.3667.* "Look, it hardly moves any more. It hops a little less each time. It's 0.367, and that's that."
+## The boots on the chalk line
 
-"Are you sure?" asked Alice.
+What do the three sums say now? At most $608$ letters are damaged. At least $301$ are. At most $414$ are. Alice drew a chalk line on the floor, and the night sorter put one boot on $301$ and the other on $414$. The truth had to be between them. Euclid came, looked at the place, and lay down in it.
 
-"If it's wrong, I'll carry the water for the kettle."
+![Figure 4. The boxes stand at the hundreds. Whatever the truth is, it lies between the boots.](figs/04-en.svg)
 
-The clerk of the town hall likes people who are sure. He wrote a 3, a 6 and a 7 into the three boxes. He wrote in ink.
+For the number of boxes that is enough. Three boxes are too few, since at least $301$ envelopes are needed. Five boxes are certainly enough, since no more than $414$ are. Four would have been a gamble. At five minutes to six the rowing boat went off with five boxes.
 
-"And one seven-hundred-and-twentieth more," said the column clerk, who had not looked up. "0.3681."
+The night sorter went on asking all the same, because he wanted to know the end. At six he had the answers about four faults, $S_4=27$, and the fourth sum was $414-27=387$. Then the big boat blew its whistle and left. The last answer, $S_5=3$, came at one minute past six from a lamp that was already moving away. So
 
-Everybody looked at the 7.
+$$414-27+3=390$$
 
-"There's only the one form," said Gurrisk faintly.
+There were $390$ damaged letters. Four boxes would have been enough, but at five minutes to six nobody could know that. The boat had $110$ envelopes too many, and to this day the crew write a great many letters.
 
-The row clerk owned a knife for scraping out ink. In eleven years he had never needed it for himself, and he said so. He scraped until the 7 was gone, and then he scraped a little more to make it neat. When he blew off the dust, one could see the table through the third box. There were two small holes in the paper, one above the other.
+![Figure 5. All five sums. They lie above the true number and below it in turn.](figs/05-en.svg)
 
-"Nobody writes anything there," said the clerk of the town hall, "until somebody *knows* it."
+## When nearer is not promised
 
-Oliver took the two buckets. The fountain is down on the square, and the kettle holds thirty.
+In our sack each sum came nearer to the truth than the one before. The rule does not promise this. It only tells us whether a sum may be too great or too small.
 
-## Two wrong numbers
+Suppose that ten letters had come through a hailstorm and each of them had all five faults. Then $S_1=50$, $S_2=100$, $S_3=100$, $S_4=50$ and $S_5=10$, and the sums are $50$, $-50$, $50$, $0$, $10$. At most fifty of ten letters are damaged, says the first. At least minus fifty, says the second. Both are true, and nobody can do anything with them. An unfinished sum is worth something when few letters have many faults. In our sack only $15$ of the thousand letters had more than three, and so the third sum was wrong by only $24$.
 
-"So when may one stop?" asked Alice.
+![Figure 6. Ten letters with five faults each. The true number is 10, and the second sum is further away from it than the first.](figs/06-en.svg)
 
-She had sat down on the top stair with the list of the column clerk. On the left she wrote what one has after putting something back, and on the right what one has after taking something away.
+The ten envelopes of 5.3 were a case of the good kind. There we counted the ways without a fault, so the lists with one fault have a minus there, and the share was $1-1+\frac12-\frac16+\cdots$. The rule is the same: after a plus the sum is too great or right, after a minus too small or right. If we stop after $\frac12$ and after $-\frac16$, we see that the share lies from $\frac13$ to $\frac12$, for every number of letters from three on. Two parts more, and it lies from $0.3667$ to $0.3750$, from five letters on.
 
-| after putting back | after taking away |
-| --- | --- |
-| 1 | 0 |
-| 0.5 | 0.3333 |
-| 0.375 | 0.3667 |
-| 0.3681 | |
+The very first sum is used most often, because it needs no pairs. After five minutes the night sorter knew already that seven boxes would do, for $608$ is less than $700$. With chances it is the same. Two alarm bells each ring by mistake on one night in ten. Then there is a false alarm on at most two nights in ten, and on fewer if both sometimes ring in the same night. This is called the **union bound**, or Boole's inequality.
 
-Stop here for a moment. Somebody ends the sum at 0.375 and goes to lunch. You do not know the pieces that are still to come. Is the true number smaller than 0.375 or greater? Or can one not know?
+## The road so far
 
-"The left side comes down," said Alice, "and the right side goes up. Each piece is smaller than the one before it. So whatever you take away next, you never put all of it back. You don't get up to the 0.375 again. On the left it's always too much, and on the right it's always too little."
+![Figure 7. From the signal book to the boots on the chalk line.](figs/07-en.svg)
 
-"Then they're all wrong," said the clerk of the town hall.
+The night sorter rubbed the chalk line away with his sleeve and said, more to himself than to anybody:
 
-"Yes. That's what is good about them! If a number is wrong and I don't know how, I can't use it. But here I know on which side it's wrong. I take one from the left and one from the right, and the true one has to be in between." She held out her hand to the column clerk. "One more, please."
+::: {.verse}
+**Too Many, Too Few**
 
-The column clerk took away one five-thousand-and-fortieth. It gave 0.3679.
+| Add the lists, and you're too high.
+| Take the pairs, and now you lie
+| Far too low. Then threes come in:
+| High again, but wearing thin.
+| When the boat puts out to sea,
+| Where then must the answer be?
+| In between the last two. So
+| Five full boxes had to go.
+:::
 
-"Now it sits between 0.3679 and 0.3681," said Alice. "There are still a hundred and fifty-three pieces, and all of them together only push it about in here." She showed how much that was with two fingers. One could hardly get a letter through. "And with three digits this one is 0.368, and that one is 0.368. So is everything in between."
-
-![Figure 2. The sum after each piece. The blue points are too high and the red points are too low, in turn. The true number lies between each point and the next.](figs/6-swing.svg)
-
-Gurrisk threw his cap into the air, and the chick went with it.
-
-But the clerk of the town hall did not write. He already had one hole in his form. "In the night on the square I kept the minutes," he said, and turned back some pages. "360 people. Then minus twelve. Then 108. Then 96, and that was right. Too much, too little, too much, right. It went in turn there too. But they took away 372, and that is *more* than the 360 before it. Your reason says that each piece is smaller than the one before. Is it a reason, or did we have luck? I don't write luck in ink."
-
-Alice opened her mouth, and then she shut it again. It was half past eleven.
-
-## Two plates
-
-Up the stairs came Oliver with buckets 21 and 22. He put them down, sat down beside them, and heard the whole story. Then he said nothing for as long as it took him to get his breath back.
-
-"You're looking at the whole sum," he said at last. "On the stairs I only ever think of the one step. Take *one* way to put the letters in. Let it be one that mustn't count, because five letters are right in it. How often do we count it?"
-
-He fetched two plates from the landing and took his seven walnuts out of his pocket. The left plate was for too much and the right plate was for too little.
-
-"First we count all the ways. So it's counted once." He put one walnut on the left plate. "Then we take away the lists. Five letters are right, so it stands on five lists. It's taken away five times. It was only there once, so now it's four short." He took the one walnut away and put four on the right plate. "Then the pairs come back. Out of five letters you can make ten pairs. Ten back, and four of them it owed. That's six too many. Then the threes, ten of them, away. Four short. The fours, five of them, back. One too many. And then the one list where all five are right."
-
-He took away the last walnut. Both plates were empty.
-
-"Now it isn't counted any more," he said, "and it shouldn't be."
-
-$$1, \quad -4, \quad 6, \quad -4, \quad 1, \quad 0$$
-
-"One, four, six, four, one," said Professor Abel. "That's the fifth step of the great stair."
-
-"And if only three are right?" Alice was already doing it. "One too many, two short, one too many, nothing. And with one right: one too many, nothing."
-
-![Figure 3. The two plates of Oliver, for one way in which five letters are right. The numbers above are what is put back or taken away.](figs/6-plates.svg)
-
-"They finish at different times," said Oliver. "But as long as they aren't finished, they all sit on the same plate! After putting back they're all on the left. After taking away they're all on the right. Not one of them ever pulls the other way. So the whole heap is too much, or the whole heap is too little."
-
-"And how large the pieces are doesn't matter," said Alice slowly.
-
-"What about the ways that *should* count?" asked the clerk of the town hall.
-
-"They have nothing right in them," said Oliver. "They're counted once at the beginning, and they stand on no list. Nobody touches them again."
-
-The clerk of the town hall looked at the plates. He looked at the walnuts, of which six had worked and one had stayed in the pocket the whole time. Then he looked at his watch, and it was eight minutes to twelve.
-
-"That," he said, "is a reason."
-
-He wrote a 3 and a 6, and in the third box he wrote an 8 round the two holes. "An 8 has two holes anyway," said the row clerk. *For the mayor*, wrote the clerk of the town hall underneath, *who is out for a walk.*
-
-## Steam
-
-At one o'clock the kettle began to sing, and the whole pigeon post became warm and wet and smelled of glue.
-
-Nobody but the night watch could open the envelopes. Everybody else pulled. He held each one in the steam and waited until it let go by itself, and waiting is what he does best. Gurrisk read out what stood on the envelope. Alice read out the name at the top of the letter. And Fendrisk stood by the door and called the result over the town.
-
-"WRONG!" called Fendrisk. "WRONG! WRONG! WRONG!"
-
-They laid each letter that came out on the floor beside its own envelope, as soon as it had one. The three brothers shut them, and the ropemaker hung them up to dry. At six the night watch put on the red coat, so that people knew where they were. At ten he put on the blue one. At eleven there were a hundred and fifty-nine letters on the line, and all of them had been wrong. Fendrisk had no voice left, and he had not been so happy for years.
-
-On the table lay one more envelope. It was brown and older than all the others. It had lain behind the shelf until the shelf fell down.
-
-"You don't have to open that one," said Alice.
-
-"I should like to," whispered the night watch.
-
-"I mean, it's right! The other hundred and fifty-nine letters have found the other hundred and fifty-nine envelopes. There's only one letter left, and there's only one envelope left. So it's in there."
-
-It was quiet. The night watch held the envelope in the steam. He waited. Then he read, first what stood outside and then what stood at the top of the letter.
-
-*To the keeper of the toll, at the bridge without the Market.*
-
-*To the keeper of the toll,* began the letter.
-
-Gurrisk laid his hand on the rest. "One reads the name," he said. "Everything else belongs to him."
-
-"One," whispered the night watch. "In the dark." He whispered it three times. For the rest of the evening he wore it like a fifth hat.
-
-"At least one!" called Oliver. "I bet on at least one! I've *won!*"
-
-"THE CHANCE OF THAT WAS NEARLY TWO IN THREE," croaked Fendrisk. "THAT IS NO ART." But a bet is a bet, and a week is a week. He took up the plates and went to wash them. One could hear him do it down on the square.
-
-## The bridge without the Market
-
-"But where does it go?" asked Gurrisk. In thirty years he had not known a keeper of the toll.
-
-"There are two bridges without the Market," said Oliver, who has been over all of them more often than he likes. "Five of the seven touch the Market Isle. The other two go from the Garden Isle to the banks."
-
-"And there's no toll house on either of them," said Alice. "We'd have seen it."
-
-The night watch had taken his lantern and was holding it up to the wall. There were ten holes. Beside the tenth, the one behind the old shelf, was a small plate, and on it stood TOLL HOUSE.
-
-In the hole sat a pigeon. She looked at the letter and at the night watch. Then she moved a little to one side.
-
-He pushed the letter in beside her. "I'll look in every night," he whispered. "Perhaps somebody comes for it."
-
-![Figure 4. The tenth hole. It has had a plate for a long time, and now it has some post as well.](figs/6-tenth.svg)
+Then he made tea, put paper and pencils on the long table, and invited everybody to try all this for themselves. For one question had been left lying since the evening with the lamp. The number for ten letters could be made out of the number for nine, in a single line. Is there always such a step from one number to the next? But first there is some leftover paper to be used up.
 
 ## The mathematical secret
 
-Let a set have some lists of faults, and let $N$ be the number of things with no fault. $S_0$ is the number of all things, $S_1$ is the sum of all the lists, $S_2$ is the sum over all pairs of lists, and so on. Then $N = S_0 - S_1 + S_2 - \dots$ to the end. If you stop early, the **Bonferroni inequalities** tell you on which side you are:
+> There are some things and some faults. For a group of faults, count the things that have all the faults of the group. $S_j$ is the sum of these counts over all groups of $j$ faults.
+>
+> **Bonferroni inequalities:** let $D$ be the number of things with at least one fault. Then $D\le S_1$, and $D\ge S_1-S_2$, and $D\le S_1-S_2+S_3$, and so on in turn. After a plus the partial sum is at least $D$, after a minus it is at most $D$.
+>
+> **The reason:** a thing with $m\ge1$ faults is counted, after $t$ steps, too often or too seldom by exactly $\binom{m-1}{t}$. All the errors of one step have the same sign.
+>
+> **The union bound:** the chance that at least one of several events happens is at most the sum of their chances. This is $D\le S_1$, divided by the number of all cases.
 
-$$\begin{aligned} N &\le S_0, & N &\ge S_0 - S_1, \\ N &\le S_0 - S_1 + S_2, & N &\ge S_0 - S_1 + S_2 - S_3, \end{aligned}$$
+How to read the signs: $D\le S_1$ means that $D$ is at most $S_1$, and $D\ge S_1-S_2$ means that $D$ is at least $S_1-S_2$. $\binom{m-1}{t}$ is the number of choices of $t$ things out of $m-1$, and it is $0$ if $t$ is greater than $m-1$. An event is something that may happen or not, and its chance is a share of equally likely cases.
 
-and so on in turn. The reason is Oliver's walnuts. A thing with $m$ faults, where $m \ge 1$, should count 0 times. After the step $t$ it counts
+## Alice's notebook
 
-$$1 - \binom{m}{1} + \binom{m}{2} - \dots + (-1)^t \binom{m}{t} = (-1)^t \binom{m-1}{t}$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Partial sum | The sum at five minutes to six | Stop, and still know something |
+| Too many, too few | Two boots on a chalk line | Shut the truth in between two numbers |
+| The row above | Each number is split into two | Know the error of each letter |
+| Not always nearer | Ten letters from the hailstorm | Do not trust a sum only because it is long |
+| The union bound | $608$, before the second question | A quick answer that is never too small |
 
-times. The sign depends on $t$ only, and not on $m$. So all the errors of all the things lie on the same side.
+## Think about it
 
-For the letters a fault is to be right, and all is divided by the number of ways. So the chance lies between any two neighbours in the row $1, 0, \frac12, \frac13, \frac38, \frac{11}{30}, \frac{265}{720}, \frac{1854}{5040}$. The last two are only $\frac1{5040}$ apart.
+1. A hundred letters have the sums $S_1=45$ and $S_2=8$, and nothing more was asked. What do you know about the number of damaged letters? And about the sound ones?
+2. No letter in a sack has more than two faults. After which step can one stop, and why?
+3. Twenty-three people are in a room. There are $253$ pairs, and for each pair the chance of having the same birthday is $\frac1{365}$, if all days are equally likely. What does the union bound say about the chance that some pair has the same birthday?
 
-::: verse
-| The first is too many, the second too few,
-| and so it goes on, to and fro.
-| The answer is sitting between the last two,
-| and that may be all you must know.
-|
-| A hundred and sixty is still far away,
-| the boat leaves tomorrow at eight.
-| Three digits are right, and no more fit today.
-| So sign it. The tide does not wait.
-
-*It hangs in the pigeon post beside the tide table. Fendrisk put it up there, and he says it is an order.*
+::: {.answers}
+**Answers.** 1. At most $45$ and at least $45-8=37$ letters are damaged. So at least $55$ and at most $63$ are sound. 2. After step 2. A letter with one or two faults is counted exactly once from then on, and $S_3$ and all later sums are $0$. 3. The chance is at most $\frac{253}{365}$, which is about $0.69$. This is true but not sharp. The exact chance is about $0.51$, and the volume P1 calculates it. The bound says nothing about how much smaller the chance is.
 :::
 
-::: {.play #last-two}
-![](figs/play-still.svg)
+## History notes
 
-**Stop in time.** Choose a sum and take one piece after the other. After each piece say if you now have too much or too little. The yellow strip shows where the true number can still be. When is it narrow enough for three digits? Then take the numbers up to 1,000. There the pieces first become larger, and it goes in turn all the same. *On paper: put five walnuts for five faults in a row, and play the two plates of Oliver with beans.*
-:::
+**A pianist finds an error.** Carlo Emilio Bonferroni studied the piano and conducting at the conservatory of Turin, until his father had him enrol in mathematics. While still a student he found an error about tossing coins in a book by the famous Émile Borel. He wrote to Borel and got no answer, but in the second edition the error was gone. In 1935 and 1936 he published the inequalities that carry his name. The first of them, our union bound, had already been noted by George Boole.
 
-## Puzzles
+*Source: J. J. O'Connor and E. F. Robertson, "Carlo Emilio Bonferroni", MacTutor.*
 
-1. How many numbers up to 1,000 can be divided by none of 2, 3, 5 and 7? The sum is $1000 - 1175 + 478 - 79 + 4$. What do you know after each piece?
-2. The inspector writes back that she would like four digits. How many pieces more do the clerks need?
-3. In another way six letters are right. What lies on the plates of Oliver after each step?
+**The salmon that was asked its opinion.** In 2009 four scientists put a salmon into a brain scanner and showed it photographs of people. The salmon was dead at the time. All the same, $16$ of $8064$ small points in the picture lit up as if it were thinking. Each point had been asked separately, and at each one there was a small chance of a false alarm. When the scientists allowed for the number of questions, not one point was left. A small chance for each question can be a great chance for all of them together, and the sum of the chances says how great at most.
 
-::: answers
-**1.** One has 1000, then $-175$, 303, 224 and 228. After four pieces you know that it is between 224 and 303, and the last piece makes it 228. The $-175$ is true as well, but it helps nobody. **2.** One more. With one 40,320th they have 0.3679 again, and now the two neighbours agree in four digits. **3.** One on the left, five on the right, ten on the left, ten on the right, five on the left, one on the right, and then nothing. For this Oliver would need more walnuts.
-:::
-
-## Where the story is not quite true
-
-Alice was a little lucky with her digits. If the neighbours had been 0.3674 and 0.3676, they would have been just as close together, and yet one would have written 0.367 and the other 0.368. Then only one thing helps, and that is to go on.
-
-And it does not always get better with each piece. With many long lists the sum can first swing out further and further before it comes back. One always knows the side. How far away one is, one only knows from two neighbours.
-
-## On the landing
-
-At midnight the washing line was full. A hundred and fifty-nine letters hung there in the right envelopes, and at the end hung the report.
-
-At their table the row clerk and the column clerk were still adding. They had come to the twentieth piece. They wished to know how it ends.
-
-All those who were still awake took their own post with them. The Edmund from the Paving Branch got one letter. He opened it, and it was from the laundry.
-
-*Dear Paving Branch,* it said. *Your paths all look the same. Twice now I have gone home to the wrong house. The second time they had already laid a place for me at the table.*
-
-Edmund read it, and then he read it again. He is proud of his paths.
-
-"By next Saturday the laundry gets a path of its own," he said. "And from now on I'll never lay the same pattern twice."
-
-"What have you got to lay?" asked Alice.
-
-"Short stones and long stones," said Edmund. "Why? How many patterns can there be?"
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was it? · The pianist who wrote to Borel**
-
-Carlo Emilio Bonferroni, born in Bergamo in 1892, studied the piano and conducting at the conservatory in Turin. It was his father who made him enrol for mathematics. While he was still a student, he found an error about tossing coins in a book by the famous Émile Borel. He wrote to Borel and never got an answer. But in the second edition the error was gone. His two papers on the inequalities are from 1935 and 1936, and the first one is about life insurance. Many books give 1936 for both.
-
-*Source: J. J. O'Connor and E. F. Robertson, "Carlo Emilio Bonferroni", MacTutor History of Mathematics.*
-:::
-
-::: card
-**How it happened · The salmon that looked at photographs**
-
-Four researchers put an Atlantic salmon into a brain scanner. It was about 18 inches long and "was not alive at the time of scanning". They showed it photographs of people and asked it what these people felt. A scan has 130,000 small places, and each was tested by itself. Several places in the salmon seemed to be thinking. With so many tests, some go wrong by chance. When the researchers corrected for the number of tests, nothing was left, not even with a milder limit. The best known correction of this kind has the name of Bonferroni.
-
-*Source: Craig M. Bennett, Abigail A. Baird, Michael B. Miller and George L. Wolford, "Neural Correlates of Interspecies Perspective Taking in the Post-Mortem Atlantic Salmon", Journal of Serendipitous and Unexpected Results 1, 2010.*
-:::
-
-::: links
-**Next tale:** 6.1, *The Last Stone Is One or Two*, in which Edmund begins to lay stones and soon stops laughing.
-
-**Look back:** 5.3, *Not One Is Right*, where the sum was found and half of a sentence went down the stairs. And 3.1, *The Number on Each Stone*, for the row 1, 4, 6, 4, 1.
-
-**A postcard from the station S20** (The Endless Staircase): *"Dear Oliver, each of our steps is half as high as the one before, and there is no last one. A visitor asked how high it goes. We let him climb ten. He was content. Edmund & Sons, Branch for Stairs."*
-
-**In the Math3 Handbook:** D1, section 5.6, the lemma `lem:ie-partial-binomial`, the theorem `thm:bonferroni` and the examples `ex:ie-bonferroni-primes` and `ex:ie-birthdays`.
-:::
+*Source: C. M. Bennett, A. A. Baird, M. B. Miller and G. L. Wolford, "Neural correlates of interspecies perspective taking in the post-mortem Atlantic Salmon", poster, 2009.*
