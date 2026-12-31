@@ -5,7 +5,7 @@ from sums import LID, PEAS, QUARTERS, f, upto
 TEXT = {
     'en': dict(
         shares=['367', '445', '172', '16'], of='of 1000 bottles', wall='wall 2.109', napkins='wall 1.5', out='out', stays='stays',
-        rows=['27 of 27', '16 of 27', '3 of 27'], kept='296 stay', gone='304 go back', alice='Alice: the peas under the curve', oliver='Oliver: all peas pushed',
+        rows=['27 of 27', '16 of 27', '3 of 27'], kept='296 stay', gone='304 go back', alice='Alice: the peas under the curve', oliver='Oliver: all peas pushed forward',
         demand='the curve demands', quarter=['1st', '2nd', '3rd', '4th'], cut='cut off',
         titles=['The curve of the bottles between nine and ten. It rises to 2.109 at 9:15 and falls to 0 at ten o\'clock. Four coloured areas with the shares 367, 445, 172 and 16 of 1000',
                 'A drawer from above with the curve in it. Nine numbered peas: 6, 8 and 9 lie under the curve, the six others lie behind it',
@@ -15,10 +15,10 @@ TEXT = {
                 'The curve is cut off at the height 1.5. The part above the wall is missing',
                 'The road of the tale in six steps'],
         road=[('The curve', 'cannot be read backwards'), ('Two numbers', 'one pea in the drawer'), ('Under the curve', 'the pea stays'),
-              ('Behind it', 'both numbers go'), ('The wall', 'nowhere too low'), ('The cost', '2.11 peas for one time')]),
+              ('Behind it', 'both numbers go'), ('The wall', 'high enough everywhere'), ('The cost', '2.11 peas for a bottle')]),
     'vi': dict(
         shares=['367', '445', '172', '16'], of='trong 1000 túi', wall='vách 2,109', napkins='vách 1,5', out='bỏ', stays='ở lại',
-        rows=['27 trên 27', '16 trên 27', '3 trên 27'], kept='296 hạt ở lại', gone='304 hạt bị bỏ', alice='Alice: đậu dưới đường cong', oliver='Oliver: mọi hạt bị đẩy vào',
+        rows=['27 trên 27', '16 trên 27', '3 trên 27'], kept='296 hạt ở lại', gone='304 hạt bị bỏ', alice='Alice: đậu dưới đường cong', oliver='Oliver: đẩy về mép trước',
         demand='đường cong đòi hỏi', quarter=['1', '2', '3', '4'], cut='bị cắt',
         titles=['Đường cong của các túi nước nóng từ chín đến mười giờ. Đường lên tới 2,109 lúc 9:15 rồi xuống 0 lúc mười giờ. Bốn phần diện tích ứng với 367, 445, 172 và 16 túi trong 1000',
                 'Ngăn kéo nhìn từ trên xuống, bên trong có đường cong. Chín hạt đậu đánh số: hạt 6, 8 và 9 nằm dưới đường cong, sáu hạt kia nằm phía sau',
@@ -28,7 +28,7 @@ TEXT = {
                 'Đường cong bị cắt ở độ cao 1,5. Phần phía trên vách bị mất',
                 'Con đường của truyện qua sáu bước'],
         road=[('Đường cong', 'không đọc ngược được'), ('Hai con số', 'một hạt đậu'), ('Dưới đường cong', 'hạt đậu ở lại'),
-              ('Phía sau', 'bỏ cả hai số'), ('Cái vách', 'không ở đâu quá thấp'), ('Chi phí', '2,11 hạt cho một giờ')]),
+              ('Phía sau', 'bỏ cả hai số'), ('Cái vách', 'chỗ nào cũng đủ cao'), ('Chi phí', '2,11 hạt cho một túi')]),
 }
 X0, Y0, W, UY = 80, 330, 560, 130
 CLOCK = ['9:00', '9:15', '9:30', '9:45', '10:00']

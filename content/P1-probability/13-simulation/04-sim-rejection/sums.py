@@ -16,7 +16,7 @@ def fair(start, turns):
 
 
 def f(x):
-    """The thickness of the bottles at the part x of the hour."""
+    """The height of the curve of the bottles at the part x of the hour."""
     return 20 * x * (1 - x) ** 3
 
 
@@ -50,12 +50,16 @@ if __name__ == '__main__':
     # the curve: area 1, top at a quarter past nine, 27 : 16 : 3
     assert upto(Q(1)) == 1 and max(f(Q(k, 1000)) for k in range(1001)) == f(Q(1, 4)) == LID == Q(20 * 27, 4 * 64)
     assert [f(Q(k, 4)) / LID * 27 for k in (1, 2, 3)] == [27, 16, 3] and f(Q(1, 2)) == Q(5, 4)
+    for x in (Q(1, 10), Q(1, 4), Q(1, 2), Q(4, 5)):  # the slope, by a difference that is exact up to h^2
+        h = Q(1, 10**6)
+        assert abs((f(x + h) - f(x - h)) / (2 * h) - 20 * (1 - x) ** 2 * (1 - 4 * x)) < Q(1, 10**9)
     assert round(float(f(Q(24, 100))), 3) == round(float(f(Q(26, 100))), 3) == 2.107 and f(Q(0)) == f(Q(1)) == 0
     assert [upto(Q(k, 4)) for k in (1, 2, 3)] == [Q(376, 1024), Q(13, 16), Q(1008, 1024)]
     for k in range(1, 5):  # the same areas with thin boards
         assert abs(sum(f((j + .5) / 4000 * k / 4) for j in range(4000)) * k / 16000 - upto(k / 4)) < 1e-6
     shares = [upto(Q(k + 1, 4)) - upto(Q(k, 4)) for k in range(4)]
     assert [round(1000 * s) for s in shares] == [367, 445, 172, 16]
+    assert [round(600 * s) for s in shares] == [220, 267, 103, 9]
     # the first peas
     first = [(round(x, 4), round(y, 3), round(f(x), 3), y < f(x)) for x, y in PEAS[:9]]
     print(first)

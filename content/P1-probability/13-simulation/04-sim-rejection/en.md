@@ -11,7 +11,7 @@ The curve came from Bodmur's notes of many winters. For a part $x$ of the hour i
 
 $$ f(x)=20x(1-x)^3 . $$
 
-At nine and at ten this is $0$. A quarter past nine is $x=\frac14$, and there the height is $20\cdot\frac14\cdot\frac{27}{64}=2.109$. Just beside it, at $x=0.24$ and at $x=0.26$, it is only $2.107$. There is the top. The height is a thickness and no chance, for it can be larger than $1$. A chance is an area under this curve, and the whole area is $1$.
+At nine and at ten this is $0$. A quarter past nine is $x=\frac14$, and there the height is $20\cdot\frac14\cdot\frac{27}{64}=2.109$. The slope of the curve is $20(1-x)^2(1-4x)$. Before $x=\frac14$ it is positive and after it negative, so there is the top. This height is not a chance, for it is larger than $1$. A chance is an area under this curve, and the whole area is $1$.
 
 | Out of 1000 bottles | 9:00 to 9:15 | 9:15 to 9:30 | 9:30 to 9:45 | 9:45 to 10:00 |
 |---|---:|---:|---:|---:|
@@ -19,11 +19,11 @@ At nine and at ten this is $0$. A quarter past nine is $x=\frac14$, and there th
 
 ![Figure 1. The curve of the hot-water bottles. The four areas are the shares of the four quarters of an hour.](figs/01-en.svg)
 
-To read backwards one would first need the staircase of the areas, and that is a formula with $x^5$ in it. Nobody can solve it for $x$ by a formula. "Then we don't solve it," said Alice, and she asked for dried peas.
+To read backwards one would first need the curve that adds up the areas from nine o'clock on, and that is a formula with $x^5$ in it. They saw no way to solve it for $x$. "Then we don't solve it," said Alice, and she asked for dried peas.
 
 ## Peas in a drawer
 
-The back wall of the drawer stood exactly at the top of the curve, at the height $2.109$. Each pea got two fair numbers from the machine. The first told how far to the right it lay. The second told how far back: it was multiplied by $2.109$. In this way no spot in the drawer was preferred to any other. That holds if the two numbers are fair and know nothing of each other, and as on every evening they assumed it.
+The back wall of the drawer just touched the top of the curve, so it lay $2.109$ behind the front edge. Each pea got two fair numbers from the machine. The first told how far to the right it lay. The second, multiplied by $2.109$, told how far back. They called this the height of the pea, because the height of the curve is measured in the same direction, from the front edge to the back. In this way no spot in the drawer was preferred to any other. That holds if the two numbers are fair and know nothing of each other, and as on every evening they assumed it.
 
 Then there was one rule. If the pea lies under the curve, that is, between the front edge and the curve, it stays, and its place on the front edge is the time for a bottle. If it lies behind the curve, it leaves the drawer.
 
@@ -81,21 +81,21 @@ Oliver was sorry for the peas in the bowl. A pea that lies too far back, he said
 
 | The same 600 peas | 1st quarter | 2nd quarter | 3rd quarter | 4th quarter |
 |---|---:|---:|---:|---:|
-| expected by the curve, of 296 | 109 | 132 | 51 | 5 |
+| expected by the curve, of 296, rounded | 109 | 132 | 51 | 5 |
 | Alice, 296 stayed | 107 | 140 | 45 | 4 |
-| Oliver, all 600 pushed | 161 | 166 | 142 | 131 |
+| Oliver, all 600 pushed forward | 161 | 166 | 142 | 131 |
 
-Alice's counts lie within the usual deviations, which are about $8$, $9$, $6$ and $2$. With Oliver all quarters are nearly alike. That must be so, for if every pea stays, then the curve is no longer asked at all. Only the first number counts, and it is spread evenly over the hour. So a pea that is thrown out must take its first number with it, and the next pea gets two new ones.
+Each of Alice's counts is less than one standard deviation off; these are about $8$, $9$, $6$ and $2$. With Oliver all quarters are nearly alike. That must be so, for if every pea stays, then the curve is no longer asked at all. Only the first number counts, and it is spread evenly over the hour. So a pea that is thrown out must take its first number with it, and the next pea gets two new ones.
 
 ![Figure 4. The 600 peas of the evening. The 296 blue ones lie under the curve.](figs/04-en.svg)
 
-![Figure 5. The peas that stayed, counted in each quarter, and the same count if all peas are pushed forward. The orange lines show what the curve demands.](figs/05-en.svg)
+![Figure 5. The peas that stayed, counted in each quarter, and the same count if all peas are pushed forward. The orange lines show what the curve demands, on the right for 600 peas: 220, 267, 103 and 9.](figs/05-en.svg)
 
-The second mistake is harder to see. The drawer for the napkins was handier, but its back wall stood at $1.5$. A piece of the curve did not fit into it. The peas do not notice that. They still fall, some stay, some go, and it even looks thriftier, because more of them stay. But between the two points where the curve leaves the drawer, all strips now keep every pea, whether the curve is a little too high there or much too high. Out of $1000$ bottles the four quarters would get about $355$, $427$, $199$ and $18$. The rush after nine is flattened, and nobody rings to say so.
+The second mistake is harder to see. The drawer for the napkins was handier, but its back wall stood at $1.5$. A piece of the curve did not fit into it. The peas do not show it, and more of them stay than before. But between the two points where the curve leaves the drawer, all strips now keep every pea, whether the curve is a little too high there or much too high. Out of $1000$ bottles the four quarters would get about $355$, $427$, $199$ and $18$. The rush after nine is flattened.
 
 ![Figure 6. The drawer for the napkins cuts off the top of the curve. The bottles then follow the lower shape.](figs/06-en.svg)
 
-Therefore the wall is checked before the first throw: it must stand nowhere below the curve. If it stands too high, the times are still right. Then only more peas go back into the bowl.
+Therefore the wall is checked before the first throw: at every place it must be at least as high as the curve. If it stands too high, the times are still right. Then only more peas go back into the bowl.
 
 ## What the peas cost
 
@@ -127,7 +127,9 @@ The curve $f(x)\ge0$ stands over the piece from $0$ to $1$. The area under it is
 >
 > **What it costs:** $\frac{M}{A}$ peas for one value, on the average.
 
-Read $v\,M<f(x)$ as "how far back the pea lies is less than the height of the curve at the same place". For the bottles $A=1$ and $M=\frac{135}{64}$. In books this is called *rejection sampling*. The cover above the curve need not be a flat wall. Every curve will do whose times one can already draw, if it is stretched until it lies nowhere below $f$, and the closer it fits, the fewer peas are lost. We take this on trust here; the reason is the same comparison of strips. With many directions the loss grows. A ball fills $0.785$ of its square in the plane and $0.524$ of its cube in space, but in ten directions only $0.0025$ of its box. These shares were calculated elsewhere. For such cases one needs a new idea, and it is waiting two evenings after the next.
+Read $v\,M<f(x)$ as "how far back the pea lies is less than the height of the curve at the same place". For the bottles $A=1$ and $M=\frac{135}{64}$. In books this is called *rejection sampling*. The wall need not be flat. Any curve $g$ will do from which one can already draw, if it is stretched to a curve $c\,g$ that is at every place at least as high as $f$. One draws $x$ from $g$ and keeps it with the chance $\frac{f(x)}{c\,g(x)}$; the reason is the same comparison of strips.
+
+With many numbers at once the loss grows. Take two numbers between $-1$ and $1$ and keep them only if their squares add up to at most $1$. Then $785$ of $1000$ tries stay, for that is a disc in a square. With three numbers $524$ stay. With ten numbers only two or three of $1000$ stay; we take this count on trust. For such cases one needs a new idea, and it comes in three evenings.
 
 ## Alice's notebook
 
