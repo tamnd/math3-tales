@@ -102,6 +102,8 @@ if __name__ == '__main__':
     second = {s: c for c, s in back.items()}
     assert (first, asked) == ({'A': 4, 'B': 2, 'C': 3, 'D': 1}, 6) and (second, asked2) == ({'A': 2, 'B': 1, 'C': 4, 'D': 3}, 6)
     assert places(first) == (6, 12) and places(second) == (12, 6)
+    where = {c: s for s, c in first.items()}
+    assert [CUPS[c].index(where[c]) + 1 for c in (1, 2, 3, 4)] == [2, 3, 4, 3]
     stable = [p for c in permutations(CUPS) if not blocks(p := dict(zip(SPOONS, c, strict=True)))]
     assert len(stable) == 3 and first in stable and second in stable
     # puzzles: a board without two corners, the table, twelve people and nine jobs, equal lists, a second trip

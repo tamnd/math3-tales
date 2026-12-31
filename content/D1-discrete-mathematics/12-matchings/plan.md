@@ -16,6 +16,9 @@ The object that comes back: the clerk has two stamps. The second one says THIS C
 | job, pair, ribbon | việc, cặp, dải ruy băng | a ribbon says "could", a pair says "does" |
 | guard | lính gác | sits on a card and watches each ribbon that ends there |
 | largest matching | ghép cặp lớn nhất | the other kind is "không thêm được cặp nào" |
+| fiddler, miller | anh kéo vĩ cầm, bác thợ xay | "nhạc công" only for the ten musicians of 12.6 |
+| round of a search, ring | lượt, vòng | never "vòng" for a round |
+| pair that blocks a plan | cặp phá vỡ | 12.5 |
 | group of people, the jobs that it knows | nhóm người, những việc mà nhóm biết làm | |
 | perfect matching | ghép cặp hoàn hảo | |
 

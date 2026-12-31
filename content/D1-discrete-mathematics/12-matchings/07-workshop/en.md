@@ -5,7 +5,7 @@ quote: "The broom had no partner at all, and it was the only one dancing."
 by: "The clerk, on the morning after"
 ---
 
-On Sunday the hall was quiet, and there were crumbs in it. The aunts had left on the first coach, and their cousin had slept through it. The board with the ribbons still stood against the wall, and beside it lay a pack of cards, some slips of paper and a tray from the kitchen. The clerk had put up a notice: *Whoever sweeps may also play.*
+On Sunday the hall was quiet, and there were crumbs in it. The aunts had left on the first coach. The board with the ribbons still stood against the wall, and beside it lay a pack of cards, some slips of paper and a tray from the kitchen. The clerk had put up a notice: *Whoever sweeps may also play.*
 
 ## The laboratory
 
@@ -16,16 +16,16 @@ Here are three drawings. In the first two the letters are people and the numbers
 ::: {.play #pairs-guards}
 ![Figure 1. The three drawings.](figs/01-en.svg)
 
-**In which drawings can you find as many pairs as guards?** Guess first. Then choose a drawing, tie the pairs, and set the guards.
+**In which drawings can you find as many pairs as guards?** Guess first, and then try it out.
 
-On paper it goes like this. Copy a drawing and lay a match on each line that is a pair. Put a bean on each dot where a guard sits. Go on until you cannot take away a bean or add a match, and then ask yourself whether it might still be better.
+On paper it goes like this. Copy a drawing. If you choose a line as a pair, lay a match on it. Put a bean on each dot where a guard sits. Go on until you cannot take away a bean or add a match, and then ask yourself whether it might still be better.
 :::
 
 If you have as many pairs as guards, you are done, and nobody needs to check your work. If the two numbers are different, there are two possible reasons. Perhaps you have not looked long enough. Or perhaps they can never meet. The answers stand at the end of the puzzles.
 
 ### Second experiment: thirteen heaps
 
-Take a pack of $52$ cards, shuffle it and deal thirteen heaps of four. Now take *one* card from each heap, so that you hold an ace, a two, a three and so on up to a king, each value once. The suits do not matter. Before you begin, say how often you think it will work: seldom, one time in two, or always?
+Take a pack of $52$ cards, shuffle it and deal thirteen heaps of four. Now take *one* card from each heap, so that you hold each value once. The thirteen values are the ace, the numbers from $2$ to $10$, the jack, the queen and the king. The suits do not matter. Before you begin, say how often you think it will work: seldom, one time in two, or always?
 
 ![Figure 2. Three of the thirteen heaps. In the middle one there are two sevens.](figs/02-en.svg)
 
@@ -46,13 +46,13 @@ You need four spoons, four cups and eight slips of paper. The spoons are called 
 | C | 2, 1, 3, 4 | 3 | B, A, D, C |
 | D | 1, 4, 2, 3 | 4 | C, D, A, B |
 
-First the spoons knock. Each spoon that lies on the table goes into the best cup that has not yet sent it away. If there are two spoons in a cup, the cup keeps the one that it likes better, and the other one goes back to the table. Write down where all of them end up. Then clear the table and do it again, but now the cups ask, and you put a cup beside the spoon that it likes best.
+First the spoons knock. Each spoon that lies on the table goes into the cup that it likes best among those that have not yet sent it away. If there are two spoons in a cup, the cup keeps the one that it likes better, and the other one goes back to the table. Write down where all of them end up. Then clear the table and do it again, but now the cups ask, and you put a cup beside the spoon that it likes best.
 
-At the end count the places. A first wish counts $1$, a second wish $2$, and so on. Add the four numbers of the spoons, and then the four numbers of the cups. Which sum will be smaller if the spoons knock?
+At the end count the places. A first wish counts $1$, a second wish $2$, and so on. Add the four numbers of the spoons, and then the four numbers of the cups. Which sum will be smaller if the spoons knock? Write down your guess before you read on.
+
+If the spoons knock, one gets A4, B2, C3 and D1. The spoons A to D have the sum $1+1+3+1=6$, and the cups $1$ to $4$ have $2+3+4+3=12$. If the cups knock, one gets A2, B1, C4 and D3, and now the spoons have $12$ and the cups have $6$. Six questions are enough each time. Now write other wishes and play again. The side that knocks never loses by it, and the fifth tale gives the reason.
 
 ![Figure 3. Who knocks? The sums of the wishes, both ways.](figs/03-en.svg)
-
-If the spoons knock, one gets A4, B2, C3 and D1. The spoons have the sum $1+1+3+1=6$, and the cups have $3+3+4+2=12$. If the cups knock, one gets A2, B1, C4 and D3, and now the spoons have $12$ and the cups have $6$. Six questions are enough each time. Now shuffle the wishes and play again. The side that knocks can never lose by it, whatever stands on the slips.
 
 ## Puzzles
 
@@ -94,30 +94,32 @@ The first ones are easy. For the last two sit down on the bench.
 ::: {.verse}
 **What the clerk wrote**
 
-| If all have found a hand to hold,
-|     Then write it down, it's done.
-| But if you say it can't be done,
-|     Then show us why, in one.
+| If each has found a hand to hold,
+|     Write down who goes with whom.
+| If not, then write the reason why:
+|     One line is all the room.
 |
 | One line about a group of three
-|     Between two jobs, no more,
-| Or one about a man who walks
-|     And leaves odd groups ashore.
+|     With two jobs and no more,
+| Or one about a man who walks,
+|     And three odd groups ashore.
 |
-| A shrug is not a proof, my dear,
-|     A sigh is not a sign.
-| We looked all week for reasons, and
-|     Each one went on a line.
+| All week we looked for reasons here,
+|     In ribbons, beds and songs.
+| Now each is written on one line
+|     And filed where it belongs.
 :::
 
 ## The next door
 
-In the afternoon the clerk took the ribbons down from the board and rolled them up by length. In eleven years he had never used the second stamp, and now it had come out three times in one week, each time with a reason that fitted on one line. He was thinking of asking for a third stamp, with the words ASK ALICE.
+In the afternoon the clerk took the ribbons down from the board and rolled them up by length. In eleven years he had never used the second stamp, and now it had come out three times in one week. He was thinking of asking for a third stamp, with the words ASK ALICE.
 
-Then somebody pushed a ladder through the door. Behind the ladder came the painters, with eleven pots. The hall was to be painted, and the staircase, and the reading room, but where one paints, one cannot sweep at the same time, and where one sweeps, one cannot varnish. The clerk took a new sheet, wrote each piece of work on it as a dot, and joined two dots if they must not happen at the same time. It looked like Monday's board.
+Then somebody pushed a ladder through the door. Behind the ladder came the painters, with eleven pots. The hall was to be painted, swept and varnished. The staircase and the reading room were to be painted too, and the books had to be carried out. But where one paints, one cannot sweep at the same time, and where one sweeps, one cannot varnish. The clerk took a new sheet, wrote each piece of work on it as a dot, and joined two dots if they must not happen at the same time.
 
 ![Figure 4. A new sheet. Each line joins two jobs that get in each other's way.](figs/04-en.svg)
 
-"The same drawing," said Oliver, "but this time the lines are quarrels."
+"Dots and lines again," said Oliver, "but where are the two sides?"
 
-All week a line had brought two together. Now it said the opposite. Two who are joined must be kept apart. How many colours does that take?
+There were none. The three jobs in the hall even made a ring of three, and Monday's board could never have had one. And the lines had another meaning now: two jobs with a line between them had to be done at different times.
+
+The painters took a brush and gave each time a colour, blue for the morning and yellow for the afternoon. Jobs of the same colour are done together, and two jobs with a line between them need different colours. How many colours does that take?
