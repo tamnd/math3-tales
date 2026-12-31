@@ -53,11 +53,11 @@ Tales.start('three-buttons', (box, lang) => {
     if (yes[1] && yes[3]) return vi ? 'Đây là điều ước thứ hai: đối xứng và bắc cầu mà không phản xạ.' : 'This is the second wish: symmetric and transitive, but not reflexive.';
     if (yes[0] && yes[2] && yes[3]) {
       if (count === 6) return vi ? 'Đây là thứ tự toàn phần: cả ba xếp thành một hàng.' : 'This is a total order: all three stand in a row.';
-      if (count === 5 && least) return vi ? 'Đây là điều ước thứ ba: một thứ tự bộ phận, một chiếc đi trước hai chiếc không so được với nhau.' : 'This is the third wish: a partial order, with one button before two that cannot be compared.';
+      if (count === 5 && least) return vi ? 'Đây là điều ước thứ ba: một thứ tự bộ phận, một chiếc đi trước hai chiếc không so sánh được với nhau.' : 'This is the third wish: a partial order, with one button before two that cannot be compared.';
       return vi ? 'Đây là thứ tự bộ phận, nhưng chưa phải điều ước thứ ba.' : 'This is a partial order, but not yet the third wish.';
     }
     if (yes[2] && yes[3]) return vi ? 'Gần thành một thứ tự bộ phận rồi, chỉ còn thiếu vòng.' : 'This is nearly a partial order. Only loops are missing.';
-    return vi ? 'Không xếp loại được, cũng không xếp thứ tự được. Hãy đổi một mũi tên.' : 'One can neither sort by this nor put in order by it. Change an arrow.';
+    return vi ? 'Không phân loại được, cũng không xếp thứ tự được. Hãy đổi một mũi tên.' : 'One can neither sort by this nor put in order by it. Change an arrow.';
   }
   const NAME = vi ? ['Phản xạ', 'Đối xứng', 'Phản đối xứng', 'Bắc cầu'] : ['Reflexive', 'Symmetric', 'Antisymmetric', 'Transitive'];
   function tell() {

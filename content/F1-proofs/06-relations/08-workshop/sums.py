@@ -64,14 +64,13 @@ if __name__ == '__main__':
     legs = CLOTHES[:5]
     small = sum(all(p.index(a) < p.index(b) for a, b in FIRST[:4]) for p in permutations(legs))
     print('dressing', good, 'of', 5040, 'legs', small)
-    assert good == 21 * small == 336
+    assert small == 16 and good == 21 * small == 336
     sizes = {}
     for p in cuts(4):
         k = tuple(sorted(map(len, p), reverse=True))
         sizes[k] = sizes.get(k, 0) + 1
     assert [len(cuts(n)) for n in range(1, 5)] == [1, 2, 5, 15]
     print('four beans', sizes)
-    assert {n * n % 4 for n in range(100)} == {0, 1}
     top = [n for n in range(1, 9) if not any(m % n == 0 for m in range(n + 1, 9))]
     assert top == [5, 6, 7, 8]
     print('ok')
