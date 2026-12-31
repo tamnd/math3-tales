@@ -9,13 +9,13 @@ The rope makers on the Long River are honest people, and they do nothing that is
 
 The clerk of the works needed a line on which no wheel clicks. The rail could not be repaired, and nobody on the plain knew what to build instead. But one can order a pair of shoes and not know how shoes are made. One must only know what they have to do.
 
-"One line, without gaps," she read. Oliver thought for a moment and drew a single dot on a scrap of paper. It was a very short line, he said, with one number on it, and there was no gap. What must one write so that a lazy man sends the right thing?
+In her book stood *One line*, and after it the two words that she had crossed out on Friday. She read them out all the same: "One line, without gaps." Oliver thought for a moment and drew a single dot on a scrap of paper. It was a very short line, he said, with one number on it, and there was no gap. What must one write so that a lazy man sends the right thing?
 
 ![Figure 1. The first order, and what Oliver sends. There is no gap in his parcel.](figs/01-en.svg)
 
 ## The first two wishes
 
-The clerk of the works took a red pencil. The new thing should be able to do all that the city could do already. So she wrote two wishes under each other.
+The clerk of the works took a red pencil. The new thing should be able to do all that the city could do already. It had no name yet. As a rope maker was going to make it, they called it the rope, and she wrote two wishes for it.
 
 **Wish 1.** The numbers on it can be added, subtracted, multiplied and divided, except by $0$, with the usual rules. All fractions are among them, and there the sums come out as before.
 
@@ -29,7 +29,7 @@ So the two wishes are right, but they are not enough. They do not say what is wr
 
 Alice remembered the stop at $1$. There the heap of all fractions below $1$ had many upper bounds, and one of them was the least. At the click the heap had bounds too, but no least one. So she proposed the sentence: *Each heap of numbers has a least upper bound.*
 
-Oliver sat up and read the sentence again. Then he said that the shop was closed, because no rope maker in the world could make this. There were two heaps for which it could never be done. *Try to find them before you read on. One is very large, and the other is very small.*
+Oliver sat up and read the sentence again. Then he said that the shop was closed, because no rope maker in the world could make this. There were two heaps for which it could never be done. *Try to find them before you read on. One has too much in it, and the other has too little.*
 
 The large one is the heap of all numbers of the rope. Suppose that $b$ were an upper bound of it. Then $b+1$ is on the rope too, by wish 1, and it is larger than $b$. So this heap has no upper bound at all.
 
@@ -50,7 +50,7 @@ This property is called **completeness**. Alice tried it on the heaps that she k
 | all numbers | yes | no | nothing |
 | the empty heap | no | yes, each number | nothing |
 
-Now Oliver looked out at the rail for a long time. The second row was the end of it. The heap with a square below $2$ is not empty, it has a bound, and on the rail it has no least one. For the first time he could not send the rail, and he took his feet from the chair.
+Now Oliver looked out at the rail for a long time. The second row of the table rules it out. The heap with a square below $2$ is not empty, it has a bound, and on the rail it has no least one. For the first time he could not send the rail, and he took his feet from the chair.
 
 ::: {.verse}
 **The Lazy Rope Maker**
@@ -62,7 +62,7 @@ Now Oliver looked out at the rail for a long time. The second row was the end of
 |
 | You asked for numbers one can add,
 |     Can multiply and share.
-| I sent the rail that you have had.
+| I sent the rail you always had.
 |     It clicks. That's your affair.
 |
 | You want least bounds for every heap,
@@ -71,9 +71,9 @@ Now Oliver looked out at the rail for a long time. The second row was the end of
 |     And I won't sell at all.
 |
 | But say: a heap with something in,
-|     And with some bound to it.
+|     And bounds above it, too.
 | Then I must sit down and begin
-|     To make a rope to fit.
+|     To twist a rope for you.
 :::
 
 ## What stands at the click
@@ -81,11 +81,11 @@ Now Oliver looked out at the rail for a long time. The second row was the end of
 Does the wish give what they need? It says only that there is a least bound at the click. Call it $b$. It is at least $1$, because $1$ is in the heap. Alice wanted to know whether $b\cdot b$ is really $2$, or only something near it. They took the heap of all numbers on the rope with a square below $2$. The wish says nothing about squares, but yesterday's rolling does. It uses nothing but adding, multiplying and dividing, so by wish 1 it works on the rope too.
 
 - If the square of $b$ were *more* than $2$, one could roll from $b$ to a smaller number that still has a square above $2$. That number would be a bound as well, and $b$ would not be the *least* one.
-- If the square of $b$ were *less* than $2$, one could roll from $\frac2b$, as yesterday, and get a number that is larger than $b$ and is still in the heap. Then $b$ would not be a *bound*.
+- If the square of $b$ were *less* than $2$, the partner $\frac2b$ would have a square above $2$. One could roll from there to a smaller number $c$, whose square is still above $2$. So $c$ is not in the heap, but its partner $\frac2c$ is. It is larger than $b$, because $c$ is smaller than $\frac2b$. Then $b$ would not be a *bound*. (Yesterday it was the way from $\frac43$ to $\frac32$, to $\frac{17}{12}$ and to $\frac{24}{17}$.)
 
 By wish 2 there is only one case left: $b\cdot b=2$.
 
-![Figure 3. The least bound b at the click. If its square were too large or too small, one roll would show that b is not the least bound.](figs/03-en.svg)
+![Figure 3. The least bound b at the click. If its square were more than 2, one roll would give a smaller bound. If its square were less than 2, the way partner, roll, partner would give a larger number of the heap.](figs/03-en.svg)
 
 So on the rope the diagonal of the square has a number. It is written $\sqrt2$, and one reads it "the root of two". Nobody has built it here. If somebody makes a line with the three wishes, then this number is on it.
 
@@ -96,31 +96,31 @@ In the end the clerk of the works asked what she always asks: what will it be ma
 | Workshop | What stands for a number | At the click |
 |---|---|---|
 | the cut | the heap itself | all fractions below $0$, and all with a square below $2$ |
-| the closing in | a row of fractions that come together | $2,\ \frac32,\ \frac{17}{12},\ \frac{577}{408}$ and so on |
+| the closing in | a row of fractions that come closer and closer together | $2,\ \frac32,\ \frac{17}{12},\ \frac{577}{408}$ and so on |
 | the decimals | an endless row of digits | $1.41421356\ldots$ |
 
 On Wednesday a debt became a number, because they took a whole class of pages for it. On Thursday a class of tickets became the half of $1$. The first workshop does the same with the gap. If there is no number at the edge of a heap, then one takes the heap as the number.
 
-In the third workshop one has to be careful, as with the tickets. One place can have two labels. Take the heap $0$, $0.9$, $0.99$, $0.999$ and so on. It has something in it, and $1$ is a bound, so by wish 3 it has a least bound $s$, and $0.999\ldots$ is a name for it. Now multiply each member by $10$ and subtract $9$. Then $0.9$ becomes $0$, $0.99$ becomes $0.9$, and $0.999$ becomes $0.99$. So the new heap is the old one, with $-9$ added at the lower end, and it has the same bounds. But its least bound was moved with it, to $10s-9$. So $10s-9=s$, and then $9s=9$, and $s=1$. The two labels $0.999\ldots$ and $1$ hang on one number, as $\frac36$ and $\frac12$ are one fare.
+In the third workshop one has to be careful, as with the tickets. One number can have two labels. The labels $0.999\ldots$ and $1$ belong to the same number, as $\frac36$ and $\frac12$ are one fare. The mathematical secret gives the reason.
 
-![Figure 4. Three workshops for the same rope: a heap, two rows that close in, and a row of digits.](figs/04-en.svg)
+![Figure 4. Three workshops for the same rope: a heap that goes on to the left without end, a row that closes in, and a row of digits.](figs/04-en.svg)
 
-How this is done in detail is told in Chapter 1 of the volume N1, where a ferry hangs on such a rope. There it is also said that all ropes that fulfil the three wishes are the same, up to the names of the numbers. We take both on trust here. For an order this is good news. Whatever the rope makers send, it is the right thing.
+How this is done in detail is told in Chapter 1 of the volume N1. There it is also said that all ropes that fulfil the three wishes are the same, up to the names of the numbers. We take both on trust here. So whatever the rope makers send, if it fits the order, it is the right thing.
 
 ## What each step has cost
 
-Before she signed, the clerk of the works made up the bill for the whole week. Each new kind of number can do something that the last one could not. And each time something was lost.
+Before she signed, the clerk of the works made up the bill for the whole week. The first kind had to be taken on trust. Each later kind can do something that the last one could not, and each time something was lost.
 
 | Numbers | What one gains | What one pays |
 |---|---|---|
-| Whole numbers from $0$ | plus and times | the start |
+| Whole numbers from $0$ | plus and times | a street without an end, on trust |
 | With debts | one can always subtract | there is no first number any more |
 | Fractions | one can divide, except by $0$ | no number has a next one |
 | The numbers of the rope | wish 3 | they fit on no list (Chapter 10) |
 
 ![Figure 5. Each kind of number lies in the next one. The rope is still an order, so its frame is dashed.](figs/05-en.svg)
 
-So the later numbers are not better ones. If you want to know how many eggs are left, it is good that there is a next number and a first one, and a list is quite handy too.
+So the later numbers are not better for each purpose. If you want to know how many eggs are left, it is good that there is a next number and a first one, and a list is quite handy too.
 
 ## The road so far
 
@@ -142,9 +142,11 @@ Then she went out and looked at the city: the street, the book of debts, the far
 >
 > **On trust.** There is such an $\mathbb R$, and any two of them are the same up to a bijection that keeps sums, products and order.
 
-How to read the signs: $\mathbb R$ is read "the real numbers", and they are no more real than the others. A total order is an order in which any two elements can be compared, as in Chapter 6.
+How to read the signs: $\mathbb R$ is read "the real numbers", and "real" is only their name. It does not mean that the other numbers are less real. A total order is an order in which any two elements can be compared, as in Chapter 6.
 
 A heap that serves as a number is called a **Dedekind cut**: a nonempty set of fractions, not all of them, that holds with each fraction all the smaller ones too, and that has no greatest element. The last condition is there so that $1$ is one cut and not two. A row of fractions that close in on each other is called a **Cauchy sequence**. There one takes classes again, because many rows close in on the same place.
+
+**Why $0.999\ldots$ is $1$.** Take the heap $0$, $0.9$, $0.99$, $0.999$ and so on. It is not empty, and $1$ is a bound, so by property 3 it has a least bound $s$. This number is what $0.999\ldots$ means. Now multiply each member by $10$ and subtract $9$. Then $0.9$ becomes $0$, $0.99$ becomes $0.9$, and $0.999$ becomes $0.99$. The new heap is the old one, with $-9$ added at the lower end, so it has the same bounds. But its least bound has moved in the same way, to $10s-9$. So $10s-9=s$, and then $9s=9$, and $s=1$.
 
 The bill goes on in a later volume of the handbook. The complex numbers have a number whose square is $-1$, and they pay with the order. For in an ordered field no square is below $0$.
 
@@ -161,11 +163,11 @@ The bill goes on in a later volume of the handbook. The complex numbers have a n
 ## Think about it
 
 1. Somebody orders: "Each heap that is not empty has a least upper bound." Which of the two heaps does the lazy rope maker send back with a complaint?
-2. Which number is the least upper bound of the heap $0$, $0.3$, $0.33$, $0.333$ and so on? Multiply by $10$ and subtract something fitting.
+2. Which number is the least upper bound of the heap $0$, $0.3$, $0.33$, $0.333$ and so on? Use the way of $0.999\ldots$ in the mathematical secret: multiply by $10$ and subtract a number that fits.
 3. Take the whole numbers from $0$ on. Has each nonempty heap of them that has an upper bound a least one? Is wish 3 then enough without wish 1?
 
 ::: {.answers}
-**Answers.** 1. The heap of all numbers. It is not empty, and it has no upper bound. The empty heap makes no trouble in this order. 2. Take ten times the member and subtract $3$. Then $0.33$ becomes $0.3$, and $0.3$ becomes $0$. So $10s-3=s$, and $s=\frac39=\frac13$. 3. Yes. A nonempty heap of whole numbers with an upper bound has only finitely many members, and its largest member is the least bound. So the street of houses fulfils wish 3, but there one cannot even subtract. Each wish is needed.
+**Answers.** 1. The heap of all numbers. It is not empty, and it has no upper bound. The empty heap makes no trouble in this order. 2. Take ten times the member and subtract $3$. Then $0.33$ becomes $0.3$, and $0.3$ becomes $0$. So $10s-3=s$, and $s=\frac39=\frac13$. 3. Yes. A nonempty heap of whole numbers with an upper bound has only finitely many members, and its largest member is the least bound. So the street of houses fulfils wish 3, but there one cannot even subtract. Wish 3 is not enough without wish 1, and the rail shows that wish 1 is not enough without wish 3. Wish 2 is needed too, because without an order the word "bound" in wish 3 would mean nothing.
 :::
 
 ## History notes

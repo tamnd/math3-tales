@@ -8,25 +8,25 @@ from sums import digits
 GREEN, RED, ROOT = '#4d7c5a', '#b3261e', sqrt(2)
 TEXT = {
     'en': dict(order='One line,|without gaps.', parcel='one dot', all='all numbers', empty='nothing', bigger='b + 1 is larger', smaller='b - 1 is a bound too', nob='b is no bound', isb='b is a bound',
-               less='square less than 2', more='square more than 2', larger='larger, and in the heap', least='smaller, and a bound', two='only this is left: b · b = 2',
+               less='square less than 2', more='square more than 2', partner='partner', roll='roll', larger='larger than b, and in the heap', least='smaller, and a bound', two='only this is left: b · b = 2',
                cut='the cut', close='the closing in', dec='the decimals', nest=['whole numbers', 'with debts', 'fractions', 'the numbers of the rope'], ex=['0, 1, 2', '-3', '1/2', '√2'],
                planks=[[(60, 580, 'A number for the diagonal', 'the least bound b has b · b = 2')], [(60, 180, 'Wishes 1 and 2', 'calculate and compare'), (260, 180, 'Wish 3', 'a least bound'), (460, 180, 'The rolling', 'works on the rope too')],
                        [(60, 180, 'The old city', 'tales 11.1 to 11.4'), (260, 380, 'The gap in the rail', 'tale 11.5')]],
                titles=['A sheet with the order One line, without gaps, and an open parcel. In the parcel is a single dot', 'Above, a heap that fills the whole line, with b and b plus 1. Below, a line without a heap, with b and b minus 1',
-                       'Three lines. In the first, the square of b is less than 2, and a roll leads to a larger number of the heap. In the second, it is more than 2, and a roll leads to a smaller bound. In the third, b stands at the edge',
-                       'Three pictures of the root of 2: a heap with its edge, two rows of dots that close in, and a ruler with 1.4, 1.41 and 1.414',
+                       'Three lines. In the first, the square of b is more than 2, and a roll leads to a smaller bound. In the second, it is less than 2. An arrow leads to the partner 2/b, a roll leads back near the edge, and the partner of that place is a larger number of the heap. In the third, b stands at the edge',
+                       'Three pictures of the root of 2: a heap with its edge, a row of dots that closes in, and a ruler with 1.4, 1.41 and 1.414',
                        'Four frames, one in the other: whole numbers, with debts, fractions, the numbers of the rope. The outermost frame is dashed',
                        'Planks: a number for the diagonal lies on the three wishes and on the rolling. These lie on the old city and on the gap in the rail']),
     'vi': dict(order='Một đường thẳng,|không có khe hở.', parcel='một chấm', all='mọi số', empty='không có gì', bigger='b + 1 lớn hơn', smaller='b - 1 cũng là cận trên', nob='b không là cận trên', isb='b là cận trên',
-               less='bình phương nhỏ hơn 2', more='bình phương lớn hơn 2', larger='lớn hơn, vẫn trong đống', least='nhỏ hơn, vẫn là cận trên', two='chỉ còn lại: b · b = 2',
+               less='bình phương nhỏ hơn 2', more='bình phương lớn hơn 2', partner='số đi cặp', roll='lăn', larger='lớn hơn b, vẫn trong đống', least='nhỏ hơn, vẫn là cận trên', two='chỉ còn lại: b · b = 2',
                cut='nhát cắt', close='khép dần', dec='số thập phân', nest=['số tự nhiên', 'có thêm các món nợ', 'phân số', 'các số của sợi dây'], ex=['0, 1, 2', '-3', '1/2', '√2'],
                planks=[[(60, 580, 'Một số cho đường chéo', 'cận trên nhỏ nhất b có b · b = 2')], [(60, 180, 'Điều ước 1 và 2', 'tính toán và so sánh'), (260, 180, 'Điều ước 3', 'có cận trên nhỏ nhất'), (460, 180, 'Phép lăn', 'dùng được cả trên dây')],
                        [(60, 180, 'Thành phố cũ', 'truyện 11.1 đến 11.4'), (260, 380, 'Khe hở trên thanh ray', 'truyện 11.5')]],
                titles=['Một tờ đơn ghi Một đường thẳng, không có khe hở, và một gói hàng mở. Trong gói chỉ có một chấm', 'Ở trên, một đống phủ cả đường thẳng, có b và b cộng 1. Ở dưới, một đường không có đống nào, có b và b trừ 1',
-                       'Ba đường. Ở đường thứ nhất, bình phương của b nhỏ hơn 2, lăn một lần thì tới một số lớn hơn trong đống. Ở đường thứ hai, bình phương lớn hơn 2, lăn một lần thì tới một cận trên nhỏ hơn. Ở đường thứ ba, b đứng ngay mép',
-                       'Ba hình vẽ căn bậc hai của 2: một đống với cái mép, hai hàng chấm khép dần, và một cây thước có 1,4, 1,41 và 1,414',
+                       'Ba đường. Ở đường thứ nhất, bình phương của b lớn hơn 2, lăn một lần thì tới một cận trên nhỏ hơn. Ở đường thứ hai, bình phương nhỏ hơn 2. Một mũi tên dẫn tới số đi cặp 2/b, lăn một lần thì về gần mép, và số đi cặp với chỗ ấy là một số lớn hơn trong đống. Ở đường thứ ba, b đứng ngay mép',
+                       'Ba hình vẽ căn bậc hai của 2: một đống với cái mép, một hàng chấm khép dần, và một cây thước có 1,4; 1,41 và 1,414',
                        'Bốn khung lồng nhau: số tự nhiên, có thêm các món nợ, phân số, các số của sợi dây. Khung ngoài cùng vẽ nét đứt',
-                       'Những tấm ván: một số cho đường chéo nằm trên ba điều ước và phép lăn. Chúng nằm trên thành phố cũ và khe hở của thanh ray']),
+                       'Những tấm ván: một số cho đường chéo dựa trên ba điều ước và phép lăn. Chúng dựa trên thành phố cũ và khe hở của thanh ray']),
 }
 HEAP, BOUNDS = '#e8c9a0', '#cfdcf5'
 
@@ -74,21 +74,32 @@ def heaps(t, num):
 
 
 def least(t, num):
-    s, at = Sheet(700, 400), lambda q: 350 + 900 * (q - ROOT)
-    for y, b, words, note, colour in ((74, 1.25, 'less', 'larger', ORANGE), (204, 1.62, 'more', 'least', BLUE), (334, ROOT, None, 'two', GREEN)):
+    s, at = Sheet(700, 400), lambda q: 350 + 700 * (q - ROOT)
+    for y, b, words, note, colour in ((74, 1.72, 'more', 'least', BLUE), (204, 1.2, 'less', 'larger', ORANGE), (334, ROOT, None, 'two', GREEN)):
         edge = at(b)
         s.rect(30, y - 13, at(ROOT) - 30, 26, HEAP)
         s.rect(at(ROOT), y - 13, 670 - at(ROOT), 26, BOUNDS)
         s.line(30, y, 670, y, INK, 3)
         if words:
-            to = 2 / ((2 / b + b) / 2) if b < ROOT else (b + 2 / b) / 2
             s.text(edge, y + 34, 'b', bold=True, italic=True, size=19)
-            s.text(edge, y - 26, t[words], INK)
-            side = 1 if to > b else -1
-            s.arrow(edge + side * 10, y + 24, at(to) - side * 4, y + 24, colour, 2.5)
             s.dot(edge, y, INK, 6)
-            s.dot(at(to), y, colour, 7)
-            s.text(at(to) + side * 14, y + 52, t[note], colour, at='start' if side > 0 else 'end', bold=True)
+            start = b if b > ROOT else 2 / b
+            to = (start + 2 / start) / 2
+            s.arrow(at(start) - 10, y + 24, at(to) + 4, y + 24, BLUE, 2.5)
+            s.text((at(start) + at(to)) / 2, y + 48, t['roll'], BLUE)
+            s.dot(at(to), y, BLUE, 6)
+            if b > ROOT:
+                s.text(edge, y - 26, t[words], INK)
+                s.text(at(to) - 14, y + 48, t[note], colour, at='end', bold=True)
+            else:
+                s.text(34, y - 26, t[words], INK, at='start')
+                s.path(f'M{edge} {y - 10}Q{(edge + at(start)) / 2} {y - 58} {at(start) - 4} {y - 12}', 'none', GREY, 2)
+                s.arrow(at(start) - 14, y - 19, at(start) - 4, y - 11, GREY, 2)
+                s.text((edge + at(start)) / 2, y - 44, t['partner'], GREY)
+                s.dot(at(start), y, GREY, 6)
+                s.text(at(start) + 12, y + 34, '2/b', bold=True, italic=True, size=19)
+                s.dot(at(2 / to), y, colour, 7)
+                s.text(at(2 / to) + 6, y + 58, t[note], colour, at='end', bold=True)
         else:
             s.dot(edge, y, colour, 9)
             s.text(edge, y + 36, t[note], colour, bold=True, size=18)
@@ -102,8 +113,10 @@ def workshops(t, num):
         s.line(at(1), y, 670, y, INK, 2.5)
     s.rect(at(1) - 14, 36, at(ROOT) - at(1) + 14, 28, HEAP)
     s.line(at(1) - 14, 50, 670, 50, INK, 2.5)
+    for x in (172, 180, 188):
+        s.dot(x, 50, INK, 2)
     s.line(at(ROOT), 28, at(ROOT), 72, RED, 3)
-    for q, colour, label in ((1, ORANGE, '1'), (4 / 3, ORANGE, '4/3'), (24 / 17, ORANGE, None), (2, BLUE, '2'), (3 / 2, BLUE, '3/2'), (17 / 12, BLUE, None)):
+    for q, colour, label in ((2, BLUE, '2'), (3 / 2, BLUE, '3/2'), (17 / 12, BLUE, None)):
         s.dot(at(q), 150, colour, 6)
         if label:
             s.text(at(q), 178, label, colour, bold=True)
@@ -113,7 +126,7 @@ def workshops(t, num):
     s.text(at(1), 266, '1', bold=True)
     s.text(at(1.4), 266, num(1.4, 1), bold=True)
     s.arrow(at(ROOT) + 60, 212, at(ROOT) + 8, 232, GREY, 1.8)
-    s.text(at(ROOT) + 66, 214, f"{num(1.41, 2)}  {num(1.414, 3)} ...", at='start', bold=True)
+    s.text(at(ROOT) + 66, 214, f"{num(1.41, 2)}; {num(1.414, 3)}; ...", at='start', bold=True)
     s.line(at(ROOT), 80, at(ROOT), 136, RED, 1.6, '4 5')
     s.line(at(ROOT), 160, at(ROOT), 212, RED, 1.6, '4 5')
     s.text(at(ROOT), 22, '√2', RED, bold=True)

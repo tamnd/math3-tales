@@ -35,4 +35,4 @@ if __name__ == '__main__':
         if b * b > 2:
             assert roll(b) < b and roll(b)**2 > 2
         else:
-            assert 2 / roll(2 / b) > b and (2 / roll(2 / b))**2 < 2
+            assert (2 / b)**2 > 2 and roll(2 / b)**2 > 2 and 2 / roll(2 / b) > b and (2 / roll(2 / b))**2 < 2
