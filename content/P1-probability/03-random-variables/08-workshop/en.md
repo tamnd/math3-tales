@@ -46,7 +46,7 @@ The next one needs the wheel, but not the lamp ship. One pushes, reads a number 
 
 **Which rule makes a heap that climbs evenly from left to right, like the line in the picture?** Choose before you push. Is there only one?
 
-On paper it goes like this. Draw ten boxes from 0 to 1. Take ten slips with the numbers 0.05, 0.15 and so on up to 0.95, and put them in a cup. Draw one, or two with the first one put back in between, use your rule and make a dot above the box. Thirty dots show the shape.
+On paper it goes like this. Draw ten boxes from 0 to 1. Take ten slips with the numbers 0.05, 0.15 and so on up to 0.95, and put them in a cup. Draw one, or two with the first one put back in between, use your rule and make a dot above the box. A number on the border of two boxes goes to the right one. Thirty dots show the shape.
 :::
 
 Here are the results. Read them only after your guess. The last two columns say how likely the lowest and the highest of the ten boxes is.

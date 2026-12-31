@@ -23,7 +23,7 @@ Giờ hãy đi dọc theo đường cong. Tại $x=0$ ta hỏi về không quá 
 
 Vậy là Oliver tìm được một phần tám thật, có điều đó là phần của những buổi trưa không ai đến. *Độ cao* phía trên một số là xác suất của "không quá số ấy". Còn xác suất của riêng số ấy là *bước nhảy* tại đó, giống như với con tàu ở truyện 3.3. Tại $\tfrac12$ không có bước nhảy nào, nên nửa hành khách có xác suất 0.
 
-Cậu bé cọ ván cầu hỏi xin một nửa chiếc đệm. Từ đó cậu quỳ lên nó mà cọ ván.
+Cậu bé cọ ván cầu hỏi xin một nửa chiếc đệm. Từ đó, lúc cọ ván, cậu có chỗ êm để quỳ.
 
 ::: {.verse}
 **Nửa vị khách**

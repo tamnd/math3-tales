@@ -67,7 +67,7 @@ How does one answer such a question? Alice did it with her hands. She asked "exa
 | at least one passenger | all cards but "nobody" | 7/8 |
 | at most four feet | nobody, washerwoman, tuner, both of these | 4/8 |
 
-A question about the number is always a set of stories. The bag for "at most one" is written $\{X\le1\}$. This looks like a small sum, but it is a name on a bag: all the stories to which the rule $X$ gives a number of at most 1. And a set of stories is something that can have a chance.
+A question about the number is always a set of stories. The bag for "at most one" is written $\{X\le1\}$. This looks like a comparison, but it is a name on a bag: all the stories to which the rule $X$ gives a number of at most 1. And a set of stories is something that can have a chance.
 
 ![Figure 5. The bag with the name "at most one passenger" holds four of the eight cards. Its chance is 4/8.](figs/05-en.svg)
 

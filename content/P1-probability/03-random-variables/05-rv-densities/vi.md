@@ -32,7 +32,7 @@ Nhưng $c$ thì không được chọn tùy ý, vì phải dùng vừa hết hũ
 
 $$f(x)=6\left(\tfrac14-x^2\right)=\tfrac32-6x^2$$
 
-![Hình 1. Mứt trên ổ bánh. Bốn hình chữ nhật là cuốn sổ của cảng, diện tích mỗi hình bằng phần của nó. Đường cong là mô hình của Alice. Cả hai đều có diện tích 1.](figs/01-vi.svg)
+![Hình 1. Mứt trên ổ bánh. Bốn hình chữ nhật là cuốn sổ của cảng, diện tích mỗi hình bằng phần ghi trong bảng. Đường cong là mô hình của Alice. Cả hai đều có diện tích 1.](figs/01-vi.svg)
 
 Giữa hai thời điểm có bao nhiêu mứt? Đó chính là xác suất để tàu vào bến trong quãng ấy. Theo quy tắc của N1, diện tích từ 0 đến $x$ là $\tfrac32x-2x^3$. Với mười lăm phút ngay sau 4 giờ 10, tức là $x=\tfrac14$, ta được $\tfrac38-\tfrac1{32}=\tfrac{11}{32}$, khoảng 0,34. Trong sổ có 110 chuyến trên 320, cũng là $\tfrac{11}{32}$.
 
@@ -121,9 +121,9 @@ Nhưng còn một buổi trong bốn buổi, tàu vào đúng 4 giờ 10. Ở đ
 
 ![Hình 6. Tàu dầu đèn: một cục mứt bằng một phần tư hũ tại 4 giờ 10, phía sau là một lớp mỏng phết đều.](figs/06-vi.svg)
 
-Nếu không có cục nào thì có phải lúc nào cũng có hàm mật độ không? Ai cũng muốn tin như vậy. Năm 1884, Georg Cantor mô tả một đường cong phá hỏng niềm tin ấy. Đường này đi từ 0 lên 1 mà không nhảy lần nào. Trên phần ba chính giữa, nó nằm ngang. Còn lại hai khúc, và trên phần ba chính giữa của mỗi khúc nó lại nằm ngang, cứ thế mãi không dừng. Các đoạn nằm ngang dài tổng cộng $\tfrac13+\tfrac29+\tfrac4{27}+\cdots$, và sau $n$ lượt chỉ còn $(\tfrac23)^n$ quãng đường. Vậy toàn bộ việc leo từ 0 lên 1 diễn ra trên một tập hợp có độ dài 0. Muốn có độ dày trên đó thì lại phải phết mứt lên một thứ không có bề rộng. Sách toán làm rõ điều này trong bài tập của mục 3.5, còn các chi tiết thì ta tạm tin.
+Nếu không có cục nào thì có phải lúc nào cũng có hàm mật độ không? Ai cũng muốn tin như vậy. Năm 1884, Georg Cantor mô tả một đường cong phá hỏng niềm tin ấy. Đường này đi từ 0 lên 1 mà không nhảy lần nào. Trên phần ba chính giữa, đường cong nằm ngang. Còn lại hai khúc, và phần ba chính giữa của mỗi khúc lại là một đoạn nằm ngang, cứ thế mãi không dừng. Các đoạn nằm ngang dài tổng cộng $\tfrac13+\tfrac29+\tfrac4{27}+\cdots$, và sau $n$ lượt chỉ còn $(\tfrac23)^n$ quãng đường. Vậy toàn bộ việc leo từ 0 lên 1 diễn ra trên một tập hợp có độ dài 0. Muốn có độ dày trên đó thì lại phải phết mứt lên một thứ không có bề rộng. Sách toán làm rõ điều này trong bài tập của mục 3.5, còn các chi tiết thì ta tạm tin.
 
-![Hình 7. Đường cong của Cantor. Đường này không có bước nhảy và gần như chỗ nào cũng nằm ngang. Không có hàm mật độ nào ứng với nó.](figs/07-vi.svg)
+![Hình 7. Đường cong của Cantor. Đường này không có bước nhảy và gần như chỗ nào cũng nằm ngang. Đường cong này không ứng với hàm mật độ nào.](figs/07-vi.svg)
 
 ## Con đường đã đi
 

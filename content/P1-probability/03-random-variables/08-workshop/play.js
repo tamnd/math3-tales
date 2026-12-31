@@ -38,7 +38,7 @@ Tales.start('pea-heap', (box, lang) => {
       say.textContent = (vi ? `Số hạt đậu: ${n}. Lần cuối u = ${num(last.u, 2)}${two}, hạt đậu nằm ở ${num(last.x, 2)}.` : `Peas: ${n}. Last push u = ${num(last.u, 2)}${two}, and the pea lies at ${num(last.x, 2)}.`); return;
     }
     const low = num(100 * boxes[0] / n, 0), high = num(100 * boxes[9] / n, 0);
-    let s = vi ? `Số hạt đậu: ${n}. Trong mỗi 100 hạt, ô thấp nhất có ${low} hạt, ô cao nhất có ${high} hạt. Đường dốc cần 1 và 19.` : `Peas: ${n}. Of each 100 peas ${low} are in the lowest box and ${high} in the highest. The slope needs 1 and 19.`;
+    let s = vi ? `Số hạt đậu: ${n}. Trong mỗi 100 hạt, ô thấp nhất có ${low} hạt, ô cao nhất có ${high} hạt. Đường dốc cần 1 và 19.` : `Peas: ${n}. Of each 100 peas the lowest box has ${low} and the highest has ${high}. The slope needs 1 and 19.`;
     if (FIT.every(i => full.has(i))) s += vi ? ' Hai quy tắc khác nhau làm ra cùng một đống.' : ' Two different rules make the same heap.';
     say.textContent = s;
   }

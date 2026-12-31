@@ -121,7 +121,7 @@ Hãy đi từ bên phải về. *Vào muộn nhất một giờ sau 4 giờ 10* 
 
 Đường cong có biết hết mọi điều về độ trễ không? Với các khoảng thì ta vừa thấy là có. Với mọi tập hợp khác có thể hỏi đến, điều đó cũng đúng: **hai biến ngẫu nhiên có cùng hàm phân phối thì có cùng phân phối.** Muốn chứng minh phải dựng các tập hợp ấy từ những khoảng, và cần nhiều dụng cụ hơn ta đang có. Sách toán chứng minh điều này ở tập N6, còn từ đây đến đó ta tạm tin.
 
-Đúng 4 giờ 10 dây xích hạ xuống, và chẳng thấy tàu đâu. Cậu bé đi rửa bát. Alice để ý thấy cậu đếm đĩa: một, hai, ba, và giữa hai chiếc đĩa không bao giờ có nửa chiếc nào. Nếu một con số chỉ đi từng bước nguyên như thế thì đường cong của nó trông ra sao?
+Đúng 4 giờ 10 dây xích hạ xuống, và chẳng thấy tàu đâu. Cậu bé đi rửa bát. Alice để ý thấy cậu đếm đĩa: một, hai, ba, và giữa hai chiếc đĩa không bao giờ có nửa chiếc nào. Nếu một con số chỉ đi từng bước nguyên như thế thì hàm phân phối có hình gì?
 
 ## Bí mật toán học
 

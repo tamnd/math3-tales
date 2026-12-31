@@ -5,7 +5,7 @@ quote: Ai cũng được đẩy bánh lái. Con tàu nào hiện ra thì phải 
 by: Giấy dán trên cửa chòi đò
 ---
 
-Sáng thứ hai, người lái đò treo bánh lái xuống thấp hơn cho ai cũng với tới, rồi chèo sang bờ bên kia, mà ở đó thì người ta vẫn nghe thấy ông như thường. Trên bàn trong chòi có hai tờ giấy từ hôm chủ nhật, một băng giấy, một cây thước và một cái cốc. Ba thí nghiệm dưới đây làm theo thứ tự nào cũng được. Mỗi thí nghiệm có một điều phải đoán trước, và đoán là phần vui nhất.
+Sáng thứ Hai, người lái đò treo bánh lái xuống thấp hơn cho ai cũng với tới, rồi chèo sang bờ bên kia, mà ở đó thì người ta vẫn nghe thấy ông như thường. Trên bàn trong chòi có hai tờ giấy từ hôm Chủ nhật, một băng giấy, một cây thước và một cái cốc. Ba thí nghiệm dưới đây làm theo thứ tự nào cũng được. Mỗi thí nghiệm có một điều phải đoán trước, và đoán là phần vui nhất.
 
 ## Phòng thí nghiệm
 
@@ -46,7 +46,7 @@ Thí nghiệm tiếp theo cần bánh lái, nhưng không cần tàu dầu đèn
 
 **Quy tắc nào làm ra một đống cao dần từ trái sang phải, đi theo đường thẳng trong hình?** Hãy chọn trước khi đẩy. Có phải chỉ có một quy tắc không?
 
-Trên giấy thì làm thế này. Vẽ mười ô từ 0 đến 1. Lấy mười mẩu giấy ghi các số 0,05; 0,15 và cứ thế đến 0,95, rồi bỏ vào cốc. Rút một mẩu, hoặc rút hai mẩu mà mẩu đầu đã trả lại cốc trước khi rút mẩu sau, làm theo quy tắc của bạn và chấm một chấm phía trên ô ấy. Ba mươi chấm là đã thấy hình dạng.
+Trên giấy thì làm thế này. Vẽ mười ô từ 0 đến 1. Lấy mười mẩu giấy ghi các số 0,05; 0,15 và cứ thế đến 0,95, rồi bỏ vào cốc. Rút một mẩu, hoặc rút hai mẩu mà mẩu đầu đã trả lại cốc trước khi rút mẩu sau, làm theo quy tắc của bạn và chấm một chấm phía trên ô ấy. Số nằm đúng ranh giới hai ô thì tính vào ô bên phải. Ba mươi chấm là đã thấy hình dạng.
 :::
 
 Đây là kết quả. Bạn hãy đoán xong rồi mới đọc. Hai cột cuối là xác suất rơi vào ô thấp nhất và ô cao nhất trong mười ô.
@@ -79,12 +79,12 @@ Trung vị là một phần ba. Cách chắc chắn của truyện 3.6 cho thấ
 1. Những hàm nào sau đây là hàm phân phối? (a) 0 cho đến $x=0$, rồi $x^2$ cho đến 1, rồi 1. (b) 0 với $x\le0$ và 1 với $x>0$. (c) 0 với $x<0$, rồi $\tfrac{1+x}3$ với $0\le x<1$, rồi 1.
 2. Một hàm mật độ là $c\,x^2$ từ 0 đến 2 và 0 ở nơi khác. $c$ bằng bao nhiêu? Xác suất để lớn hơn 1 là bao nhiêu, và trung vị nằm ở đâu? Diện tích dưới $x^2$ từ 0 đến $x$ là $\tfrac{x^3}3$.
 3. Tại $k=1,2,3,\ldots$ có những cột cao $\tfrac c{k(k+1)}$. $c$ bằng bao nhiêu? Xác suất để được ít nhất $n$ là bao nhiêu? Hãy dùng $\tfrac1{k(k+1)}=\tfrac1k-\tfrac1{k+1}$.
-4. Một con xúc xắc công bằng cho số $X$. Khoảng cách $|X-3|$ có những cột nào?
+4. Một con xúc xắc cân đối cho số $X$. Khoảng cách $|X-3|$ có những cột nào?
 5. Bạn đẩy bánh lái mười lần. Xác suất để số lớn nhất hơn 0,9 là bao nhiêu? Còn để số nhỏ nhất hơn 0,1?
-6. Một đồng xu công bằng cho $X=0$ hoặc $X=1$. $F(X)$ nhận những giá trị nào? Đó có phải là một số công bằng giữa 0 và 1 không?
-7. Chủ nhật, mỗi người trong tám người có vé đến với xác suất $\tfrac12$, độc lập với những người khác. Người lái đò phải có bao nhiêu chiếc đệm để đủ dùng với xác suất ít nhất 0,9? Trong 256 câu chuyện của chủ nhật, 163 câu chuyện có không quá 4 khách, 56 có 5 khách và 28 có 6 khách.
+6. Một đồng xu cân đối cho $X=0$ hoặc $X=1$. $F(X)$ nhận những giá trị nào? Đó có phải là một số công bằng giữa 0 và 1 không?
+7. Chủ nhật, mỗi người trong tám người có vé đến với xác suất $\tfrac12$, độc lập với những người khác. Người lái đò phải có bao nhiêu chiếc đệm để đủ dùng với xác suất ít nhất 0,9? Trong 256 câu chuyện của Chủ nhật, 163 câu chuyện có không quá 4 khách, 56 có 5 khách và 28 có 6 khách.
 8. Gọi $X$ là độ trễ của tàu thư. $X$ và $-X$ có cùng phân phối không? Xác suất để chúng bằng nhau là bao nhiêu?
-9. Một hàm phân phối có thể có bao nhiêu bước nhảy lớn hơn $\tfrac1{10}$? Vì sao có thể viết mọi bước nhảy của nó thành một danh sách, dù chúng có vô hạn?
+9. Một hàm phân phối có thể có bao nhiêu bước nhảy lớn hơn $\tfrac1{10}$? Vì sao có thể viết mọi bước nhảy của một hàm phân phối thành một danh sách, dù chúng có vô hạn?
 
 ::: {.answers}
 **Lời giải.**

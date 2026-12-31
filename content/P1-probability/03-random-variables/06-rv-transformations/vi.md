@@ -78,7 +78,7 @@ Người lái tàu muối có chiếc đồng hồ từng rơi vào nước mu�
 
 ![Hình 5. Cùng một lượng mứt trên ổ bánh thật và trên ổ bánh của chiếc đồng hồ ngấm nước. Dài gấp đôi, dày một nửa, diện tích như cũ.](figs/05-vi.svg)
 
-**Quy tắc nào kéo dãn thì làm mứt mỏng đi. Quy tắc nào ép lại thì làm mứt dày lên.** Chiếc đồng hồ kéo dãn mọi chỗ như nhau. Phép bình phương thì không. Quanh độ trễ 0 nó ép rất mạnh: mọi độ trễ không quá 6 phút, tức một phần mười giờ, đều có phí không quá $\tfrac1{100}$ bao. Ở phía ngoài xa, nó kéo dãn.
+**Quy tắc nào kéo dãn thì làm mứt mỏng đi. Quy tắc nào ép lại thì làm mứt dày lên.** Chiếc đồng hồ kéo dãn mọi chỗ như nhau. Phép bình phương thì không. Quanh độ trễ 0, phép này ép rất mạnh: mọi độ trễ không quá 6 phút, tức một phần mười giờ, đều có phí không quá $\tfrac1{100}$ bao. Ra phía ngoài xa thì lại kéo dãn.
 
 ![Hình 6. Những độ trễ cách nhau một quãng bằng nhau và phí của chúng. Gần số 0, các mức phí chen chúc.](figs/06-vi.svg)
 

@@ -5,7 +5,7 @@ quote: At six this morning I saw a ship come in that was not there. It was late.
 by: The woman with the two geese
 ---
 
-At six in the morning the ferryman stood on the empty quay and scolded a ship. "YOU ARE LATE!" he called. Behind the shed Oliver stood with a lamp on his head and waited to be allowed to come in.
+At six in the morning the ferryman stood on the empty quay and scolded a ship. "YOU ARE LATE!" he called. Behind the hut Oliver stood with a lamp on his head and waited to be allowed to come in.
 
 The noon ferry had been rehearsed for a long time, with the tin and its eight tickets. Now it was the turn of the lamp ship, and there the tin does not help. The ship is on the dot in one of four cases, and otherwise it comes at some moment of three hours. For each moment one would need a ticket of its own. In place of the tin there was an old ship's wheel on the wall of the hut. The ferryman had written numbers on the rim, from 0 once around to 1, and a needle pointed at it. Whoever pushes the wheel gets a number between 0 and 1, and we suppose that no place on the rim is better than another.
 

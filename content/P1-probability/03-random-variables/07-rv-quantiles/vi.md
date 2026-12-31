@@ -121,7 +121,7 @@ Với tàu dầu đèn thì hỏng. Tại mọi giờ vào bến, đường cong
 
 ![Hình 8. Từ bánh lái đến con tàu.](figs/08-vi.svg)
 
-Đến chủ nhật thì nửa thị trấn đã ra đẩy bánh lái. Riêng cậu bé cọ ván cầu không đủ kiên nhẫn. Cậu nghĩ trong đầu ra ba mươi hai con tàu, viết lên giấy, kẹp tờ giấy vào giữa những tờ khác, và chẳng ai nói gì. Rồi Alice đặt hai tờ cạnh nhau. Trông hai tờ muộn ngang nhau. Chỉ nhìn các con số, có thể biết con tàu nào là do nghĩ ra không?
+Đến Chủ nhật thì nửa thị trấn đã ra đẩy bánh lái. Riêng cậu bé cọ ván cầu không đủ kiên nhẫn. Cậu nghĩ trong đầu ra ba mươi hai con tàu, viết lên giấy, kẹp tờ giấy vào giữa những tờ khác, và chẳng ai nói gì. Rồi Alice đặt hai tờ cạnh nhau. Trông hai tờ muộn ngang nhau. Chỉ nhìn các con số, có thể biết con tàu nào là do nghĩ ra không?
 
 ## Bí mật toán học
 
@@ -149,7 +149,7 @@ Cách đọc các kí hiệu: trong dấu ngoặc nhọn là mọi $x$ mà tại
 
 ## Thử nghĩ xem
 
-1. Hãy vẽ đường cong của một con xúc xắc công bằng với các số từ 1 đến 6. Nếu kim chỉ 0,4 thì ngón tay tìm được số nào? Xúc xắc có những trung vị nào?
+1. Hãy vẽ đường cong của một con xúc xắc cân đối với các số từ 1 đến 6. Nếu kim chỉ 0,4 thì ngón tay tìm được số nào? Xúc xắc có những trung vị nào?
 2. Một mũi phi tiêu cắm vào tấm bia tròn bán kính 1, những phần diện tích bằng nhau có xác suất bằng nhau. Khoảng cách tới tâm không quá $r$ với xác suất $r^2$. Làm thế nào để có khoảng cách ấy từ bánh lái, và trung vị là bao nhiêu?
 3. Có người đọc "lần đầu tiên cao hơn $u$" thay cho "cao ít nhất bằng $u$". Với chuyến đò trưa và $u=\tfrac12$ thì có gì khác? Phân phối của hàng khách tập dượt có đổi không?
 
