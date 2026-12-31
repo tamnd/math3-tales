@@ -20,8 +20,8 @@ TEXT = {
                 'A map: one place, its list, the limit at each place. From there one way goes to what is kept, one to what can be lost, and that one goes on to the question of one day for all'],
         road=[('One pin', 'one place, one list'), ('Each list settles', 'the pointwise limit'), ('Kept', '"at least", "at most"'), ('Can be lost', 'a jump comes in'), ('Two orders', 'row first, column first'), ('Still open', 'one day for all places?')]),
     'vi': dict(
-        place='vị trí x (m)', height='độ cao (m)', day='ngày {}', days='ngày', pin='ghim ở {}', plan='bản vẽ', floor='đáy phẳng, độ cao 0', last='điểm cuối, độ cao 1', gone='đáy không tới đây', half='một điểm lưng chừng', models='các mô hình', top='độ cao 1',
-        row='đi dọc hàng', col='đi xuống cột',
+        place='vị trí x (m)', height='độ cao (m)', day='ngày {}', days='ngày', pin='ghim ở {}', plan='bản vẽ', floor='đáy phẳng, độ cao 0', last='mép cuối, độ cao 1', gone='đáy không tới đây', half='một điểm lưng chừng', models='các mô hình', top='độ cao 1',
+        row='đi dọc hàng', col='đi dọc cột',
         titles=['Bốn đường cong từ độ cao 0 ở đầu trái đến độ cao 1 ở đầu phải. Ngày càng muộn, đường cong càng nằm sát đáy lâu hơn',
                 'Ba hàng điểm theo ngày. Tại 0,5 tụt ngay về 0, tại 0,9 mất khoảng bốn mươi ngày, tại 0,99 sau một trăm ngày vẫn còn hơn một phần ba',
                 'Một đoạn thẳng ở độ cao 0 từ 0 đến 1, cuối đoạn là vòng tròn rỗng, và một điểm đứng một mình ở độ cao 1 phía trên',

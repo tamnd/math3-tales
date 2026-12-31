@@ -33,7 +33,7 @@ The numbers are rounded. A height of 0.000 is still a very thin layer of plaster
 
 Stay at 0.9. After seven evenings the height is about 0.48, and that is less than a half. The next seven evenings do the same to what is left: they make it less than a half of a half. After 70 evenings it has been halved more than ten times, so less than a thousandth of a metre is left. Whatever small height you name, some number of halvings gets below it.
 
-At 0.99 a halving is slow. It takes 69 evenings, but it comes. Does it come at each place before the end? Let $x$ be such a place. The heights there only sink, and they never get below 0, so they have a limit $L$ (Chapter 3). One more evening multiplies all of them by $x$, and so it turns the limit $L$ into $xL$. But it is the same sequence, only one day further on, and its limit is still $L$. So $xL=L$, and since $x$ is less than 1, this is possible only for $L=0$. In the end every place before the end sinks as low as you like.
+At 0.99 a halving is slow. It takes 69 evenings, but it comes. Does it come at each place before the end? Let $x$ be such a place. The heights there only sink, and they never get below 0, so they have a limit $L$ (Chapter 3). One more evening multiplies all heights at this place by $x$. Then the limit is multiplied by $x$ too (Chapter 2) and becomes $xL$. But it is the same sequence, only one day further on, and its limit is still $L$. So $xL=L$, and since $x$ is less than 1, this is possible only for $L=0$. In the end every place before the end sinks as low as you like.
 
 ![Figure 2. Three pins, each with its own list of heights. The pin at 0.99 needs far longer than the pin at 0.9.](figs/02-en.svg)
 
@@ -43,7 +43,7 @@ Now we can say what the finished model is. Go to a place, wait there, and see to
 
 For the school the plan looks like this. At each place before the end the height is 0, and at the end it is 1. So there *is* a cliff in the finished valley, one metre high, although there was none in any of the models.
 
-![Figure 3. The plan of the finished model. The floor goes up to the end, but the last point stands alone at height 1.](figs/03-en.svg)
+![Figure 3. The plan of the finished model. The empty ring says that the floor comes as near to the end as one likes and leaves the end out. The last point stands alone at height 1.](figs/03-en.svg)
 
 How did it get in? Put the pins closer and closer to the end, at 0.9999 and at 0.99999, and make the table in two ways. Go to the right *along a row*: the day stays the same, and the place moves to the end. The model of that day has no jump, so its heights come to 1. Go down *in a column*: the place stays the same, and the days go by. The heights come to 0.
 
@@ -56,11 +56,11 @@ How did it get in? Put the pins closer and closer to the end, at 0.9999 and at 0
 
 ![Figure 4. Two ways into the corner of the table. Along a row one comes to 1, down a column one comes to 0.](figs/04-en.svg)
 
-In the corner where the question mark stands two answers meet. First the place and then the days gives 1. First the days and then the place gives 0. In signs, with the inner limit taken first:
+In the corner where the question mark stands two answers meet. Let the place run to the end first, and only then the days: that gives 1. Let the days run first, and only then the place: that gives 0. In signs, with the inner limit taken first:
 
 $$\begin{gathered}\lim_{n\to\infty}\Big(\lim_{x\to1}x^n\Big)=1,\\ \lim_{x\to1}\Big(\lim_{n\to\infty}x^n\Big)=0\quad(x<1).\end{gathered}$$
 
-Two limits one after the other are like two doors in a corridor of the theatre. It matters through which one you go first. A curve without a jump is a statement about the way along the row, and the finished model was made down the columns. Nobody had promised that the two would agree.
+So it matters which of the two runs first. That a curve has no jump is a statement about the way along a row. But the finished model was made down the columns, and the two ways need not end at the same number.
 
 ::: {.verse}
 **The Scraper**
@@ -71,8 +71,8 @@ Two limits one after the other are like two doors in a corridor of the theatre. 
 |     She did the same again.
 |
 | Each valley had a gentle rise,
-|     No finger found a tear.
-| But where the end of all things lies
+|     No jump was anywhere.
+| But in the plan, to our surprise,
 |     A cliff was standing there.
 :::
 
@@ -90,7 +90,7 @@ at the place $x$, from 0 to 2 metres. Before the first metre $x^n$ goes to 0, so
 
 ![Figure 5. The long board. The models get steeper in the middle. In the plan the floor has height 0, the top has height 1, and one point stands halfway.](figs/05-en.svg)
 
-After 100 days the height at 0.9 metres is less than a tenth of a millimetre, and at 1.1 metres it is about 0.9999 metres. That is good enough for a goat of plaster. The school got the model of day 100, and it has no jump anywhere. Only the plan has one.
+After 100 days the height at 0.9 metres is less than a tenth of a millimetre, and at 1.1 metres it is about 0.9999 metres. That is good enough for a goat of plaster. The school got the model of day 100. This model has no jump, the plan has one.
 
 ## What passes over to the limit
 
@@ -101,7 +101,7 @@ So the finished model does not get everything that its models had. Which things 
 | No height is below 0 | Yes | A limit of numbers that are at least 0 is at least 0 |
 | It never goes down to the right | Yes | Compare two places on each day, then pass to the limit |
 | At 0.9 the height is *more* than 0 | Not surely | "More than" can become "equal" |
-| No jump | Not surely | A jump concerns infinitely many places at once |
+| No jump | Not surely | To see a jump one has to compare a place with all places near it, not with one or two |
 
 A finished model also has a weight and a slope. Whether these pass over is asked in Tale 14.4, with scales.
 
@@ -118,19 +118,19 @@ A finished model also has a weight and a slope. Whether these pass over is asked
 
 ![Figure 6. Each place goes its own way to its limit. Some things come through, and others can get lost.](figs/06-en.svg)
 
-On the evening of day 100 Oliver went along the scraped board of one metre with a list. He asked at each pin from which day on the height was less than a tenth of a metre. At 0.5 it was day 4, at 0.9 day 22, and at 0.99 day 230. Each place had its own answer. But the painter comes once, on one day, and he paints the whole valley. Is there *one* day from which on the model is near to the plan everywhere?
+On the evening of day 100 Oliver sat beside the scraped board of one metre and calculated. From which day on is the height at a pin less than a tenth of a metre? At 0.5 it was day 4, at 0.9 day 22, and at 0.99 it will be day 230. Each place had its own answer. But the painter comes once, on one day, and he paints the whole valley. Is there *one* day from which on the model is near to the plan everywhere?
 
 ## The mathematical secret
 
 > **Pointwise convergence.** Functions $f_1,f_2,f_3,\ldots$ on a set $D$ converge pointwise to $f$ if $\lim_{n\to\infty}f_n(x)=f(x)$ for each $x$ in $D$.
 >
-> **As a bet.** For each $x$ in $D$ and each $\varepsilon>0$ there is an $N$ such that $|f_n(x)-f(x)|<\varepsilon$ for all $n\ge N$. The $N$ may depend on $\varepsilon$ *and on* $x$.
+> **With a day $N$.** For each $x$ in $D$ and each $\varepsilon>0$ there is an $N$ such that $|f_n(x)-f(x)|<\varepsilon$ for all $n\ge N$. The $N$ may depend on $\varepsilon$ *and on* $x$.
 >
 > **What is kept.** If $f_n\ge0$ for all $n$, then $f\ge0$. If all $f_n$ are increasing, $f$ is increasing in the weak sense: $x<y$ gives $f(x)\le f(y)$.
 >
 > **What can be lost.** All $f_n$ can be continuous and $f$ not. On $[0,1]$ the functions $x^n$ converge pointwise to the function that is $0$ for $x<1$ and $1$ for $x=1$.
 
-Read $f_n(x)$ as "the height on day $n$ at the place $x$". The set $D$ holds the places that are asked, for example the board from 0 to 1. The sign $\varepsilon$ (epsilon) says how near the height has to be, and $N$ is the day from which on it is as near as that. In the second box the place is named *before* the day. The friend who names the day already knows the place, and may give a slow place a late day.
+Read $f_n(x)$ as "the height on day $n$ at the place $x$". The set $D$ holds the places that are asked, for example the board from 0 to 1. The sign $\varepsilon$ (epsilon) says how near the height has to be, and $N$ is the day from which on it is as near as that. In the second box the place is named *before* the day. Whoever names the day already knows the place, and may give a slow place a late day.
 
 ## Alice's notebook
 
@@ -154,6 +154,6 @@ Read $f_n(x)$ as "the height on day $n$ at the place $x$". The set $D$ holds the
 
 ## History notes
 
-**A theorem that suffers exceptions.** In his course of 1821 Augustin-Louis Cauchy stated that a convergent series of continuous functions has a continuous sum. Read with today's words, this is false, and our cliff shows why. Niels Henrik Abel wrote in 1826 that the theorem "suffers exceptions". Cauchy was silent about it for a long time. In 1853 he gave a changed version, in which a certain sum has to become small "always", and he explained why an example like that of Abel does not contradict it. He did not mention Abel. What Cauchy meant in 1821 is still debated among historians.
+**A theorem that suffers exceptions.** In his course of 1821 Augustin-Louis Cauchy stated that a convergent series of continuous functions has a continuous sum. A series is a sum without an end, and the sums of its first terms play the part of our models. Read with today's words, this is false, and our cliff shows why. Niels Henrik Abel wrote in 1826 that the theorem "suffers exceptions". Cauchy was silent about it for a long time. In 1853 he gave a changed version, in which every sum of late terms has to become small "always", and he explained why an example like that of Abel does not contradict it. He did not mention Abel. What Cauchy meant in 1821 is still debated among historians.
 
 *Source: M. G. Katz, "A two-track tour of Cauchy's Cours", arXiv 2107.00207, section 6.*
