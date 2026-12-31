@@ -65,7 +65,8 @@ if __name__ == '__main__':
     for half, part in ((10, .197), (17, .244)):
         a = hang(half, 10 * sinh(2))
         assert round((cosh(half / 2 / a) - 1) / (cosh(half / a) - 1), 3) == part
-    assert round(log(1000) / log(2), 2) == 9.97 and [round(log(n), 3) for n in (2, 3, 4, 6, 8, 9)] == [.693, 1.099, 1.386, 1.792, 2.079, 2.197] and round(2 * 1.099, 3) == 2.198
+    assert round(log(1000) / log(2), 2) == 9.97 and [round(log(n), 3) for n in (2, 3, 4, 6, 8, 9)] == [.693, 1.099, 1.386, 1.792, 2.079, 2.197]
+    assert round(2 * 1.099, 3) == 2.198
     assert round(10**3 / 6, 1) == 166.7 and round(10**10 / factorial(10)) == 2756 and round(exp(-10), 6) == .000045
     assert [round(pi / 4 + k * pi, 3) for k in range(4)] == [.785, 3.927, 7.069, 10.21]
     assert int(100 / (2 * pi)) == 15 and round(100 - 30 * pi, 2) == 5.75 and round(cos(100), 3) == .862 and round(sin(100), 3) == -.506
