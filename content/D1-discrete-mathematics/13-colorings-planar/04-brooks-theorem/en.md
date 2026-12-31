@@ -5,11 +5,11 @@ quote: "The yellow bucket has seen more of the islands than I have. It is a pity
 by: "The painter, to the woman in the paint shop"
 ---
 
-The woman in the paint shop counts in a loud voice when she takes money and in a low one when she gives it back. At seven in the morning four buckets stood on her counter, red, white, blue and yellow, and the painter was looking for his purse. A bucket that is still closed in the evening she takes back, less one coin for the dusting. The yellow one had been dusted eleven times since the spring.
+The woman in the paint shop counts in a loud voice when she takes money and in a low one when she gives it back. At seven in the morning four buckets stood on her counter, red, white, blue and yellow, and the painter had just paid for all of them. A bucket that is still closed when he comes back she takes again, less one coin for the dusting. The yellow one had been dusted eleven times since the spring.
 
 The job of this day was the quarter in which the painter lives himself. It has eight islands, and no island has more than three bridges. By the rule of 13.2 four buckets are enough for that, because three neighbours can block three buckets at most. Usually three buckets are enough as well, but the painter does not know this in the morning. If he stands in front of an island in the afternoon and all three are blocked, the shop is an hour away.
 
-So he turned the yellow bucket round and round on the counter. Is there a way to know now, before the first stroke, that he can leave it here?
+So he turned the yellow bucket round and round on the counter. Is there a way to know now, before the first stroke, that he can hand it back?
 
 ![Figure 1. The painter in the shop. The question is about the fourth bucket.](figs/01-en.svg)
 
@@ -42,11 +42,11 @@ The rest is a matter of order. Alice wrote beside each island its distance from 
 | E, $1$ | C red, L red | A | white |
 | A, $0$ | C red, E white | none | blue |
 
-In the third column there is always somebody, except in the last line. This is no accident. An island at distance $4$ has a neighbour at distance $3$, namely the next island on a shortest way home. This neighbour is nearer to A, so its turn comes later, and it is still bare. The same is true for each distance from $1$ on. Only A has no island that is nearer to A.
+In the third column there is always somebody, except in the last line. This is not luck. An island at distance $4$ has a neighbour at distance $3$, namely the next island on a shortest way home. This neighbour is nearer to A, so its turn comes later, and it is still bare. The same is true for each distance from $1$ on. Only A has no island that is nearer to A.
 
 ![Figure 3. The same islands from far to near. The small numbers are the distances from A. Three buckets are enough.](figs/03-en.svg)
 
-Nothing in this reason depends on the eight islands. Let $\Delta$ be the largest number of bridges at one island, as in 13.2. Suppose that the map is in one piece and that one island has fewer than $\Delta$ bridges. Paint from far to near, with this island at the end.
+The same works on other maps. Let $\Delta$ be the largest number of bridges at one island, as in 13.2. Suppose that the map is in one piece and that one island has fewer than $\Delta$ bridges. Paint from far to near, with this island at the end.
 
 1. Each other island has at most $\Delta$ neighbours, and one of them is still bare. So at most $\Delta-1$ buckets are blocked.
 2. The last island has at most $\Delta-1$ neighbours altogether. So at most $\Delta-1$ buckets are blocked there too.
@@ -69,25 +69,33 @@ Among $\Delta$ buckets one is always free. One paint is saved, and one knows it 
 | Leaves one of your paints for the frame of the door.
 :::
 
-The yellow bucket stayed in the shop. The woman gave the money back in a low voice.
+The yellow bucket stayed in the shop. The woman counted the money for it back into his hand in a low voice.
 
 ## When nobody can be the last
 
-For the week after there were two smaller jobs. The first was four islands that are all joined to one another. Each has three bridges, so $\Delta$ is $3$, and no island has fewer. Nobody can be the last. And three buckets are indeed too few, because four islands that are all joined need four paints, as in 13.1. The second job was a ring of five. Each island has two bridges, and two buckets are not enough, because the ring is odd.
+For the week after there were two smaller jobs. The first was four islands that are all joined to one another. Each has three bridges, so $\Delta$ is $3$, and no island has fewer. Nobody can be the last. And three buckets are indeed too few, because four islands that are all joined need four paints, as in 13.1. The second job was a ring of five. Each island has two bridges, and two buckets are not enough, because the ring is odd. In both jobs $\Delta$ buckets are too few.
 
-![Figure 5. Two maps where all islands have the same number of bridges. Here nothing can be saved.](figs/05-en.svg)
+![Figure 5. Two maps where all islands have the same number of bridges. The ring has two bridges at each island and needs three paints. The four islands have three bridges each and need four.](figs/05-en.svg)
 
-From this Oliver made a rule. If all islands have the same number of bridges, the last bucket has to come along. Professor Abel, who needed a tin of varnish, said nothing about it. He only asked for a pencil and drew ten islands on the wrapping paper, a ring of five outside, a star of five inside, and a bridge from each point of the star to the ring. Each island has three bridges. Is this one more map for four buckets?
+From this Oliver made a rule. If all islands have the same number of bridges, the last bucket has to come along. Professor Abel, who had come for a tin of varnish, asked for a pencil and drew ten islands on the wrapping paper, a ring of five outside, a star of five inside, and a bridge from each point of the star to the ring. Each island has three bridges. Is this one more map for four buckets?
 
 Alice tried to choose a last island. She took number 1, with its neighbours 2, 5 and 6. When its turn comes, all three are painted, and if they have three different paints, she is stuck.
 
 "Then they must not be different," said Oliver. "Two and five have no bridge between them. Paint them both red, first of all. Two red neighbours block one bucket."
 
-It is the trick of the eight islands of 13.2, where a whole row was red and blocked only the red bucket. Alice took it up. Islands 2 and 5 are red. The other eight are still in one piece, even if one may not cross 2 and 5. So she could go from far to near again among these eight: 3, 4, 7, 10, then 8, 9, then 6, and at the end 1. Each of them has a bare neighbour on the way to 1, and 1 itself has two red neighbours and one white one.
+It is the trick of the eight islands of 13.2, where a whole row was red and blocked only the red bucket. Alice took it up. Islands 2 and 5 are red. The other eight are still in one piece, even if one may not cross 2 and 5. So she counted the bridges to island 1 once more, without 2 and 5.
 
-![Figure 6. The ten islands with three paints. Islands 2 and 5 were painted first, both red. So island 1 at the top has only two paints around it.](figs/06-en.svg)
+| Bridges to island 1 | $3$ | $2$ | $1$ | $0$ |
+|---|---|---|---|---|
+| Islands | 3, 4, 7, 10 | 8, 9 | 6 | 1 |
 
-Now one can also see what is wrong with the two small jobs. On the four islands each two neighbours are joined, so no two of them can be red together. On the ring of five one can paint the two neighbours of the last island red. But then the last island is cut off from the other two, and these have no bare way to it any more.
+In this order she painted, from left to right. Each island has a bare neighbour on the way to 1, and 1 itself has two red neighbours and one white one.
+
+![Figure 6. The ten islands with three paints. Islands 2 and 5 were painted first, both red. After the colon stands the distance to island 1 without 2 and 5. Island 1 at the top has only two paints around it.](figs/06-en.svg)
+
+Now one can also see what is wrong with the two small jobs. On the four islands each two neighbours are joined, so no two of them can be red together. On the ring of five one can paint the two neighbours of the last island red. But then these two cut the last island off. From the other two islands each way to it leads over a red one, so there is no order from far to near.
+
+![Figure 7. The ring of five with two red neighbours of the last island. The two islands below have only each other, and one of them comes last there and finds both paints blocked.](figs/07-en.svg)
 
 ## Only two exceptions
 
@@ -106,13 +114,13 @@ The conditions are easily misread, so the painter had them written on the lid of
 | Ring of six | $2$ | $2$ | an even ring is no exception |
 | The corners and edges of a cube | $3$ | $2$ | the fewest can still be smaller than $\Delta$ |
 
-In the fourth line one could begin at the far end of the row and end at the near one, and the triangle would never be on the way. For a map in several pieces one has to look at each piece alone.
+The fourth map shows why the piece matters. The row has two ends with only one bridge, so on the row two buckets are enough. But this does not help the triangle, which no bridge joins to the row. The triangle is an odd ring and needs three. For a map in several pieces one has to look at each piece alone.
 
-The school was glad about it too. If one exam shares pupils with at most six others, and this holds for each of a hundred exams, then six mornings are enough. The only exception would be seven exams where each two share a pupil. By 13.2 one would have had to keep a seventh morning free, just in case.
+The school was glad about it too. If one exam shares pupils with at most six others, and this holds for each of a hundred exams, then six mornings are enough, if there are enough rooms. An odd ring of exams would need only three mornings, so it does no harm here. The only exception would be seven exams where each two share a pupil. By 13.2 one would have had to keep a seventh morning free.
 
 ## The road so far
 
-![Figure 7. The way from the fourth bucket to the theorem with two exceptions.](figs/07-en.svg)
+![Figure 8. The way from the fourth bucket to the theorem with two exceptions.](figs/08-en.svg)
 
 When the painter came home, there was a letter under the door. On the new plan of the town the water is to be painted as well, one cup of blue for each stretch of water between the bridges. The plan itself would follow tomorrow. For today there were only two numbers in the letter: twenty islands and thirty bridges, no bridge crosses another one, and one can walk from everywhere to everywhere. "Twelve cups, then," said the painter, and went to bed. How could he know?
 
