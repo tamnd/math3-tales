@@ -31,7 +31,7 @@ $$12\cdot40=480\ \text{minutes}=8\ \text{hours}$$
 
 From ten o'clock, that is six o'clock.
 
-![Figure 2. The same morning for both. Alice was finished after the first door that fitted. Oliver was finished after the last door.](figs/02-en.svg)
+![Figure 2. The same day for both. Alice was finished after the first door that fitted. Oliver was finished after the last door.](figs/02-en.svg)
 
 He could not have saved much. What did he know at each new door, just after its bell had rung?
 
