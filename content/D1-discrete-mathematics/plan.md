@@ -132,7 +132,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 6.2 | Guess a Power | Đoán một lũy thừa | They try if a power fits the rule. Two of them do, and a mixture of the two hits the first two paths |
 | 6.3 | When Both Guesses Are the Same | Khi hai lần đoán trùng nhau | Oliver's trick needs two answers and finds only one. The second one was hidden beside it |
 | 6.4 | One Extra Stone Each Day | Mỗi ngày thêm một viên | Something is added at each step. One answer that fits, and then all the answers of the rule without the extra |
-| 6.5 | Whole Numbers out of a Crooked One | Số nguyên từ một con số lẻ | A formula full of the root of five, and out come 1, 1, 2, 3, 5 without a fraction |
+| 6.5 | Whole Numbers out of a Crooked One | Số nguyên từ một con số dài đuôi | A formula full of the root of five, and out come 1, 1, 2, 3, 5 without a fraction |
 | 6.6 | The Rule That Runs Away | Quy tắc chạy mất dạng | Squaring at each step. A few of these rules become tame with a new name for the numbers. For most there is no trick, and the paver is allowed to say so |
 
 ### Chapter 7: The Endless Washing Line | Dây phơi không có đầu cuối
