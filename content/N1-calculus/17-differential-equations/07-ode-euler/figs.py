@@ -7,10 +7,10 @@ from sums import crossing, euler, heun, lake, same
 TEXT = {
     'en': dict(
         hour='hours after midnight', y='height of the lake (m)', door='doorstep: 1.5 m', lake='the lake', line="Alice's line", late='46 minutes late',
-        steps=('2 h', '1 h', '30 min'), trial='trial step', real='real step', first='first look: slope 0', second='second look: slope 0.1', mean='mean: slope 0.05',
-        t='time t', value='y', true='solution', tea='degrees above the room', minute='time (minutes)', drop='steps of 7.5 minutes', cool='the drop',
+        steps=('2 h', '1 h', '30 min'), trial='trial step', real='real step', first='first look: slope 0', second=('second look:', 'slope 0.1'), mean='mean: slope 0.05',
+        t='time t', value='y', true='solution', step='step ', tea='degrees above the room', minute='time (minutes)', drop='steps of 7.5 minutes', cool='the drop',
         one=('One step', 'step times slope'), short=('Shorter steps', 'half the step: half the error'), good=('A better slope', 'the mean of both ends'),
-        euler=('Many rows', '32 rows: 2.7 cm wrong'), heun=('Few rows', '4 double rows: 1 mm wrong'), stiff=('Strong pull', 'on both ways: too long a step goes wild'),
+        euler=('Many rows', '32 rows: 2.7 cm wrong'), heun=('Few rows', '4 rows, two looks: 1 mm'), stiff=('Strong pull', 'on both ways: too long a step goes wild'),
         titles=['A broken line with steps of two hours that lies flat at first and stays below the curve of the lake. A level line shows the doorstep at 1.5 metres',
                 'The curve of the lake from hour 4 to hour 9 and three broken lines below it. The shorter the steps, the nearer they are',
                 'From midnight to two o’clock: a flat trial step, a slanting arrow at its end, and the real step between the two, which meets the lake',
@@ -19,10 +19,10 @@ TEXT = {
                 'Boxes: from one step one way leads to shorter steps and many rows, another to a better slope and few rows. A warning about a strong pull stands below']),
     'vi': dict(
         hour='số giờ sau nửa đêm', y='độ cao mặt hồ (m)', door='bậc cửa: 1,5 m', lake='cái hồ', line='đường của Alice', late='muộn 46 phút',
-        steps=('2 giờ', '1 giờ', '30 phút'), trial='bước thử', real='bước thật', first='nhìn lần đầu: độ dốc 0', second='nhìn lần hai: độ dốc 0,1', mean='trung bình: độ dốc 0,05',
-        t='thời gian t', value='y', true='nghiệm', tea='số độ hơn căn phòng', minute='thời gian (phút)', drop='bước 7,5 phút', cool='giọt trà',
-        one=('Một bước', 'bước nhân độ dốc'), short=('Bước ngắn hơn', 'nửa bước: nửa sai số'), good=('Độ dốc tốt hơn', 'trung bình của hai đầu'),
-        euler=('Nhiều dòng', '32 dòng: sai 2,7 cm'), heun=('Ít dòng', '4 dòng kép: sai 1 mm'), stiff=('Sức kéo mạnh', 'trên cả hai đường: bước quá dài thì số nhảy loạn'),
+        steps=('2 giờ', '1 giờ', '30 phút'), trial='bước thử', real='bước thật', first='nhìn lần đầu: độ dốc 0', second=('nhìn lần hai:', 'độ dốc 0,1'), mean='trung bình: độ dốc 0,05',
+        t='thời gian t', value='y', true='nghiệm', step='bước ', tea='độ chênh so với căn phòng (độ)', minute='thời gian (phút)', drop='bước 7,5 phút', cool='giọt trà',
+        one=('Một bước', 'bước nhân độ dốc'), short=('Bước ngắn hơn', 'bước còn nửa, sai số còn nửa'), good=('Độ dốc tốt hơn', 'trung bình của hai đầu'),
+        euler=('Nhiều dòng', '32 dòng: sai 2,7 cm'), heun=('Ít dòng', '4 dòng, tính hai lần: 1 mm'), stiff=('Sức kéo mạnh', 'trên cả hai đường: bước quá dài thì số nhảy loạn'),
         titles=['Đường gấp khúc với bước hai giờ, lúc đầu nằm ngang rồi luôn ở dưới đường cong của hồ. Một đường ngang chỉ bậc cửa ở mức 1,5 mét',
                 'Đường cong của hồ từ giờ thứ 4 đến giờ thứ 9 và ba đường gấp khúc ở phía dưới. Bước càng ngắn thì đường càng gần',
                 'Từ nửa đêm đến hai giờ: bước thử nằm ngang, một mũi tên dốc ở cuối bước, và bước thật nằm giữa, gặp đúng mặt hồ',
@@ -102,7 +102,8 @@ def looks(t, num):
     s.dot(*at(2, 0), ORANGE, 7)
     s.dot(*at(2, .1), INK, 7)
     s.text(at(1.95, 0)[0], at(0, .008)[1], t['first'], ORANGE, at='end', bold=True, size=15)
-    s.text(at(2.5, 0)[0] + 6, at(0, .058)[1], t['second'], ORANGE, at='end', bold=True, size=15)
+    for k, words in enumerate(t['second']):
+        s.text(at(2.44, 0)[0], at(0, .028 - .016 * k)[1], words, ORANGE, at='start', bold=True, size=15)
     s.text(at(.95, 0)[0], at(0, .07)[1], t['mean'], at='end', bold=True, size=15)
     s.text(at(2.35, 0)[0], at(0, .152)[1], t['lake'], BLUE, at='end', bold=True, size=15)
     return s
@@ -115,9 +116,8 @@ def growth(t, num):
     for h, colour in ((.5, ORANGE), (.25, INK), (.1, GREY)):
         points = euler(same, h, 2, 1)
         broken(s, at, points, colour, 2.6, h > .2)
-        s.text(at(2, 0)[0] + 12, at(*points[-1])[1] + 6, num(points[-1][1]), colour, at='start', bold=True, size=15)
-    s.text(at(2, 0)[0] + 12, at(0, exp(2))[1] + 2, num(7.39), BLUE, at='start', bold=True, size=15)
-    s.text(at(1.72, 0)[0], at(0, 6.6)[1], t['true'], BLUE, at='end', bold=True, size=15)
+        s.text(at(2, 0)[0] + 12, at(*points[-1])[1] + 6, t['step'] + num(h), colour, at='start', bold=True, size=15)
+    s.text(at(2, 0)[0] + 12, at(0, exp(2))[1] + 2, t['true'], BLUE, at='start', bold=True, size=15)
     return s
 
 

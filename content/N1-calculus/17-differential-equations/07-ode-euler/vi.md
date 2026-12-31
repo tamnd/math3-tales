@@ -1,7 +1,7 @@
 ---
 title: Đi một bước, rồi nhìn lại
 form: 2
-quote: "Đáp số đầu tiên tốn của tôi hai xentimét bút chì. Mà cũng sai chừng ấy."
+quote: "Đáp số đầu tiên tốn của tôi hai xentimét bút chì, mà lại muộn mất bốn mươi sáu phút."
 by: "Alice, với mẩu bút chì rất ngắn"
 ---
 
@@ -13,11 +13,11 @@ $$y'=\frac{t-y^2}{20},\qquad y(0)=0.$$
 
 Nếu hồ dâng 1,5 mét thì nước tràn qua bậc cửa nhà giặt, rồi theo con đường nhỏ chảy xuống làng. Trên đường ấy có một cánh cổng. Dân làng muốn biết mấy giờ thì phải đóng cổng. Họ không hỏi công thức. Họ hỏi mấy giờ, và ngay trong đêm bác Lummane sẽ mang câu trả lời xuống.
 
-Không có công thức nào làm từ các hàm số trong cuốn sách này giải được chỉ dẫn ấy. Điều này ta tạm tin mà không chứng minh. Nhưng chính chỉ dẫn thì vẫn có đó. Ở mỗi lúc và mỗi độ cao, chỉ dẫn cho biết độ dốc, như những nút bấc trong bồn đá ở truyện 17.1.
+Nghiệm của chỉ dẫn ấy không viết được bằng các hàm số trong cuốn sách này. Điều này ta tạm tin mà không chứng minh. Nhưng chính chỉ dẫn thì vẫn có đó. Ở mỗi lúc và mỗi độ cao, chỉ dẫn cho biết độ dốc, như những nút bấc trong bồn đá ở truyện 17.1.
 
 ## Đi thẳng hai giờ liền
 
-Thế là cô bé Alice làm như khi cầm một tấm bản đồ đầy mũi tên. Cô bắt đầu từ chỗ xuất phát, đọc độ dốc ở đó, rồi cứ theo hướng ấy đi thẳng hai giờ. Sau đó cô dừng lại và đọc độ dốc ở chỗ mới.
+Thế là Alice coi chỉ dẫn như một tấm bản đồ đầy mũi tên. Cô bắt đầu từ chỗ xuất phát, đọc độ dốc ở đó, rồi cứ theo hướng ấy đi thẳng hai giờ. Sau đó cô dừng lại và đọc độ dốc ở chỗ mới.
 
 | Giờ $t$ | Độ cao $y$ | Độ dốc $\frac{t-y^2}{20}$ | Tăng trong hai giờ |
 |---:|---:|---:|---:|
@@ -28,9 +28,9 @@ Thế là cô bé Alice làm như khi cầm một tấm bản đồ đầy mũi 
 | 8 | 1,16 | 0,333 | 0,67 |
 | 10 | 1,83 | | |
 
-Đó là **phương pháp Euler**: giá trị mới = giá trị cũ + bước nhân độ dốc. Không cần ý tưởng gì, chỉ cần kiên nhẫn. Giữa giờ thứ 8 và giờ thứ 10 hồ vượt mức 1,5 mét, và nếu nối hai điểm bằng một đoạn thẳng thì đó là lúc 9 giờ 1 phút. Bác Lummane đã xỏ xong một chiếc giày.
+Đó là **phương pháp Euler**: giá trị mới = giá trị cũ + bước nhân độ dốc. Không cần ý tưởng gì, chỉ cần kiên nhẫn. Giữa giờ thứ 8 và giờ thứ 10 hồ vượt mức 1,5 mét, và nếu nối hai điểm bằng một đoạn thẳng thì đó là lúc 9 giờ 1 phút. Bác Lummane đã xỏ xong một chiếc ủng.
 
-Oliver nhìn vào dòng đầu. Theo dòng ấy thì từ nửa đêm đến hai giờ hồ không nhúc nhích chút nào. Mà tuyết đã tan suốt hai giờ rồi! Lúc nửa đêm độ dốc bằng 0, và Alice đã tin số 0 ấy suốt hai giờ liền. Dòng nào cũng vậy. Độ dốc tăng lên trong mỗi bước, còn cô thì lấy độ dốc ở đầu bước. Vì thế đường của cô đi sau mặt hồ, mà báo động muộn thì tệ hơn báo động sớm.
+Oliver nhìn vào dòng đầu. Theo dòng ấy thì từ nửa đêm đến hai giờ hồ không nhúc nhích chút nào. Mà tuyết đã tan suốt hai giờ rồi! Lúc nửa đêm độ dốc bằng 0, và Alice đã tin số 0 ấy suốt hai giờ liền. Cho đến tám giờ, dòng nào cũng vậy: độ dốc tăng lên trong mỗi bước, còn cô thì lấy độ dốc ở đầu bước. Vì thế đường của cô luôn thấp hơn mặt hồ, mà báo động muộn thì tệ hơn báo động sớm.
 
 ![Hình 1. Đường gấp khúc của Alice với bước hai giờ, và cái hồ. Mỗi đoạn giữ nguyên độ dốc ở đầu đoạn, nên cả đường bị tụt lại.](figs/01-vi.svg)
 
@@ -47,25 +47,25 @@ Về sau giáo sư cho máy tính với bước vài giây, nhờ thế ta biế
 | 30 phút | 16 | 1,367 | 5,6 cm |
 | 15 phút | 32 | 1,396 | 2,7 cm |
 
-![Hình 2. Bước 2 giờ, 1 giờ và nửa giờ. Mỗi lần chia đôi bước, đường gấp khúc rút ngắn chừng một nửa khoảng cách đến mặt hồ.](figs/02-vi.svg)
+![Hình 2. Bước 2 giờ, 1 giờ và nửa giờ, đều bắt đầu từ nửa đêm, vẽ từ bốn giờ trở đi. Mỗi lần chia đôi bước, đường gấp khúc rút ngắn chừng một nửa khoảng cách đến mặt hồ.](figs/02-vi.svg)
 
-Bảng này như muốn nói: bước còn một nửa thì sai số còn một nửa. Điều đó có lý do. Trong một bước, đường cong uốn khỏi đoạn thẳng, và theo công thức ở Chương 9 thì mất khoảng $\frac{h^2}2y''$, với $h$ là độ dài bước. Bước còn một nửa thì mỗi bước chỉ mất một phần tư. Nhưng số bước lại gấp đôi, mà hai lần một phần tư là một nửa. Sai số của bước trước được các bước sau mang theo, và sợi dây ở truyện 17.6 giữ cho sai số ấy không lớn lên vô hạn.
+Bảng này như muốn nói: bước còn một nửa thì sai số còn một nửa. Nhìn vào lúc nửa đêm sẽ thấy lý do. Ở đó độ dốc bằng 0, nhưng cứ mỗi giờ tăng thêm 0,05, và đó là $y''$. Theo công thức ở Chương 9, đường cong rời một đoạn thẳng dài $h$ một khoảng chừng $\frac{h^2}2y''$. Với hai giờ thì đó là $\frac{2^2}2\cdot0{,}05=0{,}1$ mét, đúng bằng phần mà dòng đầu đã bỏ sót. Với một giờ thì là $\frac{1^2}2\cdot0{,}05=0{,}025$, chỉ còn một phần tư. Vậy bước còn một nửa thì mỗi bước chỉ mất một phần tư. Nhưng số bước lại gấp đôi, mà hai lần một phần tư là một nửa. Người ta nói phương pháp Euler có **cấp** 1, vì toàn bộ sai số tỉ lệ với lũy thừa bậc nhất của $h$.
 
-Có người tưởng rằng sai số nào cũng nhỏ thì chẳng hại gì. Tưởng thế là nhầm. Phải xem chúng nhỏ đến đâu và có bao nhiêu cái. Nếu bước còn một nửa mà sai số của mỗi bước cũng chỉ còn một nửa thì chẳng được lợi gì.
+Các bước sau mang theo sai số cũ và có thể làm sai số ấy lớn lên. Lớn lên bao nhiêu thì sợi dây ở truyện 17.6 cho biết. Với cái hồ, cho đến tám giờ, nhiều nhất là 3,3 lần.
 
-Bảng này còn dùng được vào một việc nữa. Từ dòng thứ ba đến dòng cuối, độ cao đã nhích 2,9 xentimét, và vẫn còn thiếu 2,7. Vậy lần chia đôi cuối cùng cho biết đại khái còn thiếu bao nhiêu. Muốn thấy điều đó thì không cần biết mặt hồ thật. Đây chỉ là kinh nghiệm chứ không phải chứng minh, nhưng nhờ vậy mà ngay trong đêm Alice biết rằng 8 giờ 21 vẫn còn muộn chừng năm phút.
+Bảng này còn dùng được vào một việc nữa. Từ dòng thứ ba đến dòng cuối, độ cao đã nhích 2,9 xentimét, và vẫn còn thiếu 2,7. Vậy lần chia đôi cuối cùng cho biết đại khái còn thiếu bao nhiêu. Muốn thấy điều đó thì không cần biết mặt hồ thật. Đây chỉ là kinh nghiệm chứ không phải chứng minh, nhưng với đồng hồ cũng dùng được. Từ 8 giờ 26 đến 8 giờ 21, lần chia đôi cuối cùng lợi được năm phút, nên ngay trong đêm Alice biết rằng 8 giờ 21 vẫn còn muộn chừng năm phút.
 
 ::: {.verse}
 **Người đưa tin**
 
 | Đi xong một nửa đường dài,
-| Còn bao nhiêu nữa, chia hai lại vừa.
+| Còn bao nhiêu nữa, chia hai vẫn thừa.
 | Người ta đang ngủ, hay chưa?
 | Đèn chong một ngọn, gió đưa lập lòe.
 | Cổng làng chẳng tới, ai dè
 | Đủ gần thì họ vẫn nghe tiếng mình.
 | Dừng chân giữa chốn lặng thinh,
-| Tù và một tiếng, rung rinh cả làng.
+| Tù và một tiếng, thình lình đèn lên.
 :::
 
 ## Nhìn cả hai đầu bước
@@ -76,7 +76,9 @@ Có một chỗ khó. Muốn có độ dốc ở cuối bước thì cần độ
 
 ![Hình 3. Một bước, hai lần nhìn. Bước thử cho biết độ dốc ở đầu bên kia, còn bước thật thì lấy trung bình.](figs/03-vi.svg)
 
-Đó là **phương pháp Heun**. Đây chính là quy tắc hình thang của Chương 13, đem dùng cho một đường cong mà ta còn chưa biết. Chỉ với bốn bước, mỗi bước hai giờ, phương pháp này cho 1,424 mét vào lúc tám giờ, và sai một milimét. Để xem sai số nhỏ đi thế nào, ta lấy một chỉ dẫn đã biết nghiệm, $y'=y$ xuất phát từ 1, và nhìn vào thời điểm 1.
+Đó là **phương pháp Heun**. Đây chính là quy tắc hình thang của Chương 13, bề rộng nhân với trung bình của hai đầu, đem dùng cho một đường cong mà ta còn chưa biết. Chỉ với bốn bước, mỗi bước hai giờ, phương pháp này cho 1,424 mét vào lúc tám giờ, và sai một milimét. Đi thêm bước thứ năm thì đường này vượt bậc cửa lúc 8 giờ 15 phút. Hai cách khớp nhau, một bên chừng 8 giờ 16, một bên 8 giờ 15, và Alice ghi lên một mảnh giấy: "tám giờ mười lăm".
+
+Sai có một milimét thì cũng nhờ may, vì với cái hồ, bước cuối cùng bù lại một phần sai số của các bước trước. Để xem sai số nhỏ đi thế nào, ta lấy một chỉ dẫn đã biết nghiệm, $y'=y$ xuất phát từ 1, và nhìn vào thời điểm 1.
 
 | Số bước | Sai số của Euler | Sai số của Heun |
 |---:|---:|---:|
@@ -84,13 +86,13 @@ Có một chỗ khó. Muốn có độ dốc ở cuối bước thì cần độ
 | 20 | 0,0650 | 0,00109 |
 | 40 | 0,0332 | 0,00028 |
 
-Với Euler, bước còn một nửa thì sai số còn một nửa, với Heun thì còn khoảng một phần tư. Về con số một phần tư, ở đây ta chỉ có bảng này, và bảng không chứng minh được gì cho những chỉ dẫn khác. Với mọi chỉ dẫn đủ trơn thì điều đó cũng đúng, nhưng ở đây ta tạm tin mà không chứng minh.
+Với Euler, bước còn một nửa thì sai số còn một nửa, với Heun thì còn khoảng một phần tư, nên Heun có cấp 2. Về điều này, ở đây ta chỉ có cái bảng, và bảng không chứng minh được gì cho những chỉ dẫn khác. Với mọi chỉ dẫn đủ trơn thì điều đó cũng đúng, nhưng ở đây ta tạm tin mà không chứng minh.
 
-![Hình 4. Chỉ dẫn y' = y xuất phát từ 1. Bước 0,5, 0,25 và 0,1 đi đến 5,06, 5,96 và 6,73. Nghiệm đạt đến 7,39.](figs/04-vi.svg)
+![Hình 4. Phương pháp Euler cho y' = y xuất phát từ 1, ở đây vẽ đến thời điểm 2. Bước 0,5; 0,25; 0,1 lần lượt đi đến 5,06; 5,96; 6,73. Nghiệm đạt đến 7,39.](figs/04-vi.svg)
 
 ## Khi bước quá dài
 
-Bước quá dài có thể gây ra chuyện tệ hơn là đến muộn. Một giọt trà rơi xuống giấy, ấm hơn căn phòng 10 độ, và một giọt như thế nguội rất nhanh. Giả sử chỉ dẫn của giọt trà là $y'=-20y$, thời gian tính bằng giờ. Oliver đi những bước dài một phần tám giờ, vì cậu thấy bảy phút rưỡi đâu có dài. Mỗi bước nhân với $1-20\cdot\frac18=-1{,}5$. Thế là giọt trà có 10 độ, −15, 22,5, −33,8 rồi 50,6, và hết một giờ thì nóng hơn căn phòng 256 độ. Thật ra lúc đó giọt trà đã nguội như tờ giấy.
+Bước quá dài có thể gây ra chuyện tệ hơn là đến muộn. Một giọt trà rơi xuống giấy. Gọi $y$ là độ chênh của giọt trà so với căn phòng, lúc đầu là 10 độ. Một giọt như thế nguội rất nhanh. Giả sử chỉ dẫn là $y'=-20y$, thời gian tính bằng giờ. Oliver đi những bước dài một phần tám giờ, vì cậu thấy bảy phút rưỡi đâu có dài. Mỗi bước nhân với $1-20\cdot\frac18=-1{,}5$. Thế là theo các con số của cậu, giọt trà lúc đầu ấm hơn căn phòng 10 độ, rồi lạnh hơn 15 độ, rồi ấm hơn 22,5 độ, lạnh hơn 33,8 độ, ấm hơn 50,6 độ, và hết một giờ thì nóng hơn căn phòng 256 độ. Thật ra lúc đó giọt trà đã nguội như tờ giấy.
 
 ![Hình 5. Giọt trà. Bước quá dài thì các số nhảy từ bên này sang bên kia và lớn dần. Đường cong thật thì đi về 0.](figs/05-vi.svg)
 
@@ -102,7 +104,7 @@ Thời tiết ngày mai cũng được tính theo kiểu này: một chỉ dẫn
 
 ![Hình 6. Từ một bước có hai con đường đi tiếp: bước ngắn hơn, hoặc độ dốc tốt hơn. Lời nhắc ở dưới cùng áp dụng cho cả hai.](figs/06-vi.svg)
 
-Mười một giờ đêm, bác Lummane lên đường với mảnh giấy ghi "tám giờ mười lăm". Từ đây đến làng 12,8 kilômét, và mỗi giờ bác đi một nửa quãng còn lại. Đến năm giờ sáng vẫn còn thiếu 200 mét, và lúc nào cũng sẽ còn thiếu. Thế là bác rút trong áo khoác xám ra một chiếc tù và. Trên nhà giặt không ai nghe được tiếng gì, nhưng họ thấy đèn ở cổng làng sáng lên, ngọn này rồi đến ngọn khác. Tám giờ mười lăm, nước hồ chầm chậm tràn qua bậc cửa, và gặp ngay cái bồn đầy nút bấc vẫn còn nguyên nước. Bây giờ phải tháo cạn cái bồn ấy. Rút nút ở chỗ nào đây?
+Mười một giờ đêm, bác Lummane lên đường với mảnh giấy trong tay. Từ đây đến làng 12,8 kilômét, và mỗi giờ bác đi một nửa quãng còn lại. Đến năm giờ sáng vẫn còn thiếu 200 mét, và lúc nào cũng sẽ còn thiếu. Thế là bác rút trong áo khoác xám ra một chiếc tù và. Trên nhà giặt không ai nghe được tiếng gì, nhưng họ thấy đèn ở cổng làng sáng lên, ngọn này rồi đến ngọn khác. Tám giờ mười lăm, nước hồ chầm chậm tràn qua bậc cửa, và gặp ngay cái bồn đầy nút bấc vẫn còn nguyên nước. Bây giờ phải tháo cạn cái bồn ấy. Phải rút nút bịt đáy bồn ở chỗ nào đây?
 
 ## Bí mật toán học
 
@@ -114,7 +116,7 @@ Mười một giờ đêm, bác Lummane lên đường với mảnh giấy ghi "
 >
 > **Phương pháp Heun.** Với $s_1=f(x_k,y_k)$ và $s_2=f(x_k+h,\,y_k+hs_1)$, đặt $y_{k+1}=y_k+\frac h2(s_1+s_2)$.
 
-Cách đọc các ký hiệu: $y(x_k)$ là giá trị thật tại $x_k$, còn $y_k$ là giá trị tính được. $K$ cho biết nghiệm uốn mạnh đến đâu, $L$ là độ căng của sợi dây. Cận này có thừa số $h$: bước còn một nửa thì cận còn một nửa. Điều kiện Lipschitz phải đúng cho mọi độ cao xuất hiện, cả giá trị thật lẫn giá trị tính được.
+Cách đọc các ký hiệu: $y(x_k)$ là giá trị thật tại $x_k$, còn $y_k$ là giá trị tính được. $K$ cho biết nghiệm uốn mạnh đến đâu, $L$ là hệ số của sợi dây. Cận này có thừa số $h$: bước còn một nửa thì cận còn một nửa. Điều kiện Lipschitz phải đúng cho mọi độ cao xuất hiện, cả giá trị thật lẫn giá trị tính được.
 
 *Chứng minh.* Đặt $e_k=|y(x_k)-y_k|$. Theo công thức Taylor (Chương 9), $y(x_{k+1})=y(x_k)+h\,f(x_k,y(x_k))+r_k$ với $|r_k|\le\frac12Kh^2$. Ta trừ đi dòng của phương pháp Euler. Theo điều kiện Lipschitz,
 
@@ -129,7 +131,7 @@ Với cái hồ cho đến tám giờ, ta lấy được $K=0{,}05$ và $L=0{,}1
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | Phương pháp Euler | Đi thẳng, dừng, nhìn lại | Lấy con số từ một chỉ dẫn không có công thức |
-| Cấp 1 | Sai số một phần tư, nhưng số bước gấp đôi | Biết chia đôi bước thì được lợi bao nhiêu |
+| Cấp 1 | Sai số mỗi bước còn một phần tư, nhưng số bước gấp đôi | Biết chia đôi bước thì được lợi bao nhiêu |
 | Lần chia đôi cuối cùng | Nhích 2,9 xentimét, còn thiếu 2,7 | Đoán sai số khi không biết nghiệm |
 | Phương pháp Heun | Một bước thử, rồi lấy trung bình | Độ dốc tốt hơn thay cho bước ngắn hơn |
 | Chỉ dẫn cứng | Giọt trà lúc nóng lúc lạnh | Xem lại bước trước khi tin con số |
@@ -146,10 +148,10 @@ Với cái hồ cho đến tám giờ, ta lấy được $K=0{,}05$ và $L=0{,}1
 
 ## Ghi chú lịch sử
 
-**60 000 người cho thời tiết ngày mai.** Năm 1922, Lewis Fry Richardson xuất bản cuốn *Weather Prediction by Numerical Process*. Trong đó ông lấy các phương trình của không khí và giải từng bước bằng con số. Tất cả đều phải tính bằng tay. Ông tính ra rằng cần 60 000 người thì mới có thời tiết ngày mai trước khi ngày mai đến.
+**Sáu vạn người tính thời tiết ngày mai.** Năm 1922, Lewis Fry Richardson xuất bản cuốn *Weather Prediction by Numerical Process*. Trong đó ông lấy các phương trình của không khí và giải từng bước bằng con số. Tất cả đều phải tính bằng tay. Ông tính ra rằng cần 60 000 người thì mới có thời tiết ngày mai trước khi ngày mai đến.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Lewis Fry Richardson", MacTutor History of Mathematics, Đại học St Andrews.*
 
-**Tính lại bằng tay.** Năm 1962, John Glenn sắp bay quanh Trái Đất. Đường bay của khoang tàu đã được máy điện tử tính sẵn. Ông đề nghị các kỹ sư nhờ Katherine Johnson đưa đúng những con số ấy qua đúng những phương trình ấy bằng tay, trên chiếc máy tính để bàn của bà. Bà nhớ ông đã bảo rằng nếu bà nói các con số ổn thì ông sẵn sàng lên đường. Ông đã bay, và chuyến bay thành công.
+**Tính lại bằng tay.** Năm 1962, John Glenn sắp bay quanh Trái Đất. Đường bay của khoang tàu đã được máy điện tử tính sẵn. Ông đề nghị các kỹ sư nhờ Katherine Johnson đưa đúng những con số ấy qua đúng những phương trình ấy bằng tay, nghĩa là bấm từng phím trên chiếc máy tính cơ học ở bàn bà. "Nếu bà ấy bảo các con số ổn," bà nhớ ông đã nói, "thì tôi sẵn sàng lên đường." Ông đã bay, và chuyến bay thành công.
 
 *Nguồn: NASA, "Katherine Johnson Biography", nasa.gov.*

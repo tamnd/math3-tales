@@ -1,7 +1,7 @@
 ---
 title: One Step, and Look Again
 form: 2
-quote: "The first answer cost me two centimetres of pencil. It was also two centimetres of wrong."
+quote: "The first answer cost me two centimetres of pencil, and it was forty-six minutes late."
 by: "Alice, with a very short pencil"
 ---
 
@@ -30,7 +30,7 @@ So Alice did what one does with a map of arrows. She began at the start, read of
 
 This is **Euler's method**: new value = old value + step times slope. One needs no idea for it, only patience. Between hour 8 and hour 10 the lake passes 1.5 metres, and if one joins the two points by a line, this happens at 9:01. Lummane already had one boot on.
 
-Oliver looked at the first row. By it the lake does not move at all between midnight and two. But the snow had been melting for two hours! At midnight the slope was 0, and Alice had believed this 0 for two whole hours. In each row it is the same. The slope grows during the step, and she takes the one from the beginning. So her line stays behind the lake, and an alarm that comes too late is worse than one that comes too early.
+Oliver looked at the first row. By it the lake does not move at all between midnight and two. But the snow had been melting for two hours! At midnight the slope was 0, and Alice had believed this 0 for two whole hours. Until eight o'clock it is the same in each row: the slope grows during the step, and she takes the one from the beginning. So her line stays below the lake, and an alarm that comes too late is worse than one that comes too early.
 
 ![Figure 1. Alice's broken line with steps of two hours, and the lake. Each piece keeps the slope of its beginning, so the line stays behind.](figs/01-en.svg)
 
@@ -47,13 +47,13 @@ Later the professor let a machine do it with steps of a few seconds, and so we k
 | 30 minutes | 16 | 1.367 | 5.6 cm |
 | 15 minutes | 32 | 1.396 | 2.7 cm |
 
-![Figure 2. Steps of 2 hours, 1 hour and half an hour. Each halving brings the line about halfway to the lake.](figs/02-en.svg)
+![Figure 2. Steps of 2 hours, 1 hour and half an hour, all begun at midnight and shown from four o'clock on. Each halving brings the line about halfway to the lake.](figs/02-en.svg)
 
-The table seems to say: half the step, half the error. There is a reason for it. In one step the curve bends away from the straight piece, and by the formula of Chapter 9 this costs about $\frac{h^2}2y''$, if $h$ is the step. With half the step it is only a quarter in each step. But there are twice as many steps, and twice a quarter is a half. The error of an earlier step is carried along by the later ones, and the rope of 17.6 sees to it that it cannot grow without bounds.
+The table seems to say: half the step, half the error. The reason can be seen at midnight. The slope is 0 there, but it grows by 0.05 in each hour, and this is $y''$. By the formula of Chapter 9 the curve leaves a straight piece of the length $h$ by about $\frac{h^2}2y''$. For two hours this is $\frac{2^2}2\cdot0.05=0.1$ metres, which is just what the first row had missed. For one hour it is $\frac{1^2}2\cdot0.05=0.025$, only a quarter. So half the step costs a quarter in each step. But there are twice as many steps, and twice a quarter is a half. One says that Euler's method has the **order** 1, because the whole error goes with the first power of $h$.
 
-It is a mistake to think that errors do no harm when each one is small. What counts is how small they are and how many. If the error of one step were only half as large at half the step, nothing would be gained.
+The later steps carry an old error along and can make it larger. How much larger, the rope of 17.6 tells. For the lake until eight o'clock it is at most 3.3 times.
 
-The table has one more use. From the third row to the last the height moved by 2.9 centimetres, and 2.7 were still missing. So the last halving shows roughly how much is missing. One can see this without knowing the lake. It is a rule of thumb and no proof, but it told Alice in the night that 8:21 was still about five minutes late.
+The table has one more use. From the third row to the last the height moved by 2.9 centimetres, and 2.7 were still missing. So the last halving shows roughly how much is missing. One can see this without knowing the lake. It is a rule of thumb and no proof, but it works for the clock too. From 8:26 to 8:21 the last halving gained five minutes, so Alice knew in the night that 8:21 was still about five minutes late.
 
 ::: {.verse}
 **The Messenger**
@@ -77,7 +77,9 @@ There is one difficulty. For the slope at the end one needs the height at the en
 
 ![Figure 3. One step with two looks. The trial step gives the slope at the far end, and the real step takes the mean.](figs/03-en.svg)
 
-This is **Heun's method**. It is the trapezoid rule of Chapter 13, used on a curve that one does not know yet. With only four steps of two hours it gives 1.424 metres at eight, and that is wrong by one millimetre. To see how the errors shrink, we take a rule whose solution we know, $y'=y$ with the start 1, and look at the time 1.
+This is **Heun's method**. It is the trapezoid rule of Chapter 13, width times the mean of the two ends, used on a curve that one does not know yet. With only four steps of two hours it gives 1.424 metres at eight, and that is wrong by one millimetre. With the fifth step the line passes the doorstep at 8:15. The two ways agreed, about 8:16 and 8:15, and Alice wrote "a quarter past eight" on a slip of paper.
+
+One millimetre is partly luck, for in the lake the last step undoes a part of the error of the earlier ones. To see how the errors shrink, we take a rule whose solution we know, $y'=y$ with the start 1, and look at the time 1.
 
 | Steps | Error of Euler | Error of Heun |
 |---:|---:|---:|
@@ -85,13 +87,13 @@ This is **Heun's method**. It is the trapezoid rule of Chapter 13, used on a cur
 | 20 | 0.0650 | 0.00109 |
 | 40 | 0.0332 | 0.00028 |
 
-For Euler half the step gives half the error, for Heun about a quarter. For the quarter we have only this table here, and it proves nothing for other rules. That it holds in general, if the rule is smooth enough, we take on trust.
+For Euler half the step gives half the error, for Heun about a quarter, so Heun has the order 2. For this we have only the table here, and it proves nothing for other rules. That it holds in general, if the rule is smooth enough, we take on trust.
 
-![Figure 4. The rule y' = y with the start 1. Steps of 0.5, 0.25 and 0.1 come to 5.06, 5.96 and 6.73. The solution reaches 7.39.](figs/04-en.svg)
+![Figure 4. Euler's method for y' = y with the start 1, here up to the time 2. Steps of 0.5, 0.25 and 0.1 come to 5.06, 5.96 and 6.73. The solution reaches 7.39.](figs/04-en.svg)
 
 ## When the step is too long
 
-A step that is too long can do worse than come too late. A drop of tea had fallen on the paper, 10 degrees warmer than the room, and such a drop cools fast. Let its rule be $y'=-20y$ with the time in hours. Oliver took steps of an eighth of an hour, and seven and a half minutes did not seem long to him. Each step multiplies by $1-20\cdot\frac18=-1.5$. So the drop had 10 degrees, −15, 22.5, −33.8 and 50.6, and at the end of the hour it was 256 degrees hotter than the room. In truth it was as cool as the paper by then.
+A step that is too long can do worse than come too late. A drop of tea had fallen on the paper, 10 degrees warmer than the room, and such a drop cools fast. Let its rule be $y'=-20y$ with the time in hours. Oliver took steps of an eighth of an hour, and seven and a half minutes did not seem long to him. Each step multiplies by $1-20\cdot\frac18=-1.5$. So by his numbers the drop was first 10 degrees warmer than the room, then 15 colder, then 22.5 warmer, 33.8 colder and 50.6 warmer, and at the end of the hour it was 256 degrees hotter than the room. In truth it was as cool as the paper by then.
 
 ![Figure 5. The drop of tea. With steps that are too long the numbers jump from one side to the other and grow. The true curve goes to 0.](figs/05-en.svg)
 
@@ -103,7 +105,7 @@ Weather for tomorrow is computed in this way as well: a rule, a start, one step,
 
 ![Figure 6. From one step two ways lead on: shorter steps, or a better slope. The warning at the bottom holds for both.](figs/06-en.svg)
 
-At eleven Lummane set out with a slip of paper on which stood "a quarter past eight". It was 12.8 kilometres to the village, and they went half of the rest each hour. At five in the morning 200 metres were still missing, and they would always be missing. So Lummane took a horn out of the grey coat. Up in the wash house nobody could hear it, but one saw the lamps go on at the gate, one after the other. At a quarter past eight the lake came over the doorstep, quite slowly, and it found the basin with the corks still full. That now had to be emptied. Where does one pull the plug?
+At eleven Lummane set out with the slip of paper. It was 12.8 kilometres to the village, and they went half of the rest each hour. At five in the morning 200 metres were still missing, and they would always be missing. So Lummane took a horn out of the grey coat. Up in the wash house nobody could hear it, but one saw the lamps go on at the gate, one after the other. At a quarter past eight the lake came over the doorstep, quite slowly, and it found the basin with the corks still full. That now had to be emptied. Where does one pull the plug?
 
 ## The mathematical secret
 
@@ -115,7 +117,7 @@ At eleven Lummane set out with a slip of paper on which stood "a quarter past ei
 >
 > **Heun's method.** With $s_1=f(x_k,y_k)$ and $s_2=f(x_k+h,\,y_k+hs_1)$ let $y_{k+1}=y_k+\frac h2(s_1+s_2)$.
 
-How to read the signs: $y(x_k)$ is the true value at the place $x_k$, and $y_k$ is the computed one. $K$ says how strongly the solution bends, and $L$ is the strength of the rope. The bound has the factor $h$: half the step, half the bound. The Lipschitz condition must hold for all heights that occur, the true ones and the computed ones.
+How to read the signs: $y(x_k)$ is the true value at the place $x_k$, and $y_k$ is the computed one. $K$ says how strongly the solution bends, and $L$ is the number of the rope. The bound has the factor $h$: half the step, half the bound. The Lipschitz condition must hold for all heights that occur, the true ones and the computed ones.
 
 *Proof.* Let $e_k=|y(x_k)-y_k|$. By Taylor's formula (Chapter 9), $y(x_{k+1})=y(x_k)+h\,f(x_k,y(x_k))+r_k$ with $|r_k|\le\frac12Kh^2$. We subtract the line of Euler's method. By the Lipschitz condition
 
@@ -130,7 +132,7 @@ For the lake until eight o'clock one may take $K=0.05$ and $L=0.15$. With $h=\fr
 | Idea | Picture to remember | What it is for |
 |---|---|---|
 | Euler's method | Straight on, stop, look again | Numbers from a rule without a formula |
-| Order 1 | A quarter of the error, but twice as many steps | Know what half the step is worth |
+| Order 1 | A quarter of the error in each step, but twice as many steps | Know what half the step is worth |
 | The last halving | 2.9 centimetres moved, 2.7 still missing | Guess the error without the solution |
 | Heun's method | A trial step, and then the mean | Better slopes in place of shorter steps |
 | A stiff rule | Tea that gets hotter and colder by turns | Check the step before trusting the numbers |
@@ -151,6 +153,6 @@ For the lake until eight o'clock one may take $K=0.05$ and $L=0.15$. With $h=\fr
 
 *Source: J. J. O'Connor and E. F. Robertson, "Lewis Fry Richardson", MacTutor History of Mathematics, University of St Andrews.*
 
-**The check by hand.** In 1962 John Glenn was to fly round the Earth. The path of his capsule had been computed by electronic machines. He asked the engineers to have Katherine Johnson run the same numbers through the same equations by hand, on her desktop calculating machine. "If she says they're good," she remembered him saying, "then I'm ready to go." He flew, and the flight was a success.
+**The check by hand.** In 1962 John Glenn was to fly round the Earth. The path of his capsule had been computed by electronic machines. He asked the engineers to have Katherine Johnson run the same numbers through the same equations by hand. That meant key by key, on a mechanical calculating machine on her desk. "If she says they're good," she remembered him saying, "then I'm ready to go." He flew, and the flight was a success.
 
 *Source: NASA, "Katherine Johnson Biography", nasa.gov.*

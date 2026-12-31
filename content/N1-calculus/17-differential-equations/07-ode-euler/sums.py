@@ -57,6 +57,10 @@ if __name__ == '__main__':
     # both ends of a step: four long steps, and the value at eight is wrong by a millimetre
     both_ends = heun(lake, 2, 8)
     assert abs(both_ends[1][1] - .1) < 1e-12 and round(1000 * abs(both_ends[-1][1] - eight)) == 1
+    assert divmod(round(60 * crossing(heun(lake, 2, 10))), 60) == (8, 15)
+    # the first step: half of h squared times the second slope 0.05, for two hours and for one
+    assert round(2 ** 2 / 2 * .05, 3) == .1 == round(true[2 * 512][1], 1) and round(true[512][1], 3) == .025 == round(1 / 2 * .05, 3)
+    assert round(exp(.15 * 8), 1) == 3.3
     # the rule y' = y, start 1
     assert [round(euler(same, h, 2, 1)[-1][1], 2) for h in (.5, .25, .1)] == [5.06, 5.96, 6.73] and round(exp(2), 2) == 7.39
     table = [(exp(1) - euler(same, 1 / n, 1, 1)[-1][1], exp(1) - heun(same, 1 / n, 1, 1)[-1][1]) for n in (10, 20, 40)]
