@@ -5,9 +5,9 @@ quote: "Tôi không ngủ trong giờ làm. Tôi chỉ nhắm mắt cho vài c�
 by: "Viên thư ký cao của tòa thị chính"
 ---
 
-Hai viên thư ký có thể cùng giữ một tờ giấy rất lâu, nếu không ai tin người kia đủ để buông tay ra trước. Hai ông này đã giữ như thế suốt quãng đường từ quảng trường chợ tới đây. Một ông to ngang, một ông cao. Ông to ngang nắm mép trái, ông cao nắm mép trên, và căng ra giữa hai người là bảng ghi các giỏ đồ nghề.
+Hai viên thư ký có thể cùng giữ một tờ giấy rất lâu, nếu chẳng ai dám tin người kia mà buông tay trước. Hai ông này đã giữ như thế suốt quãng đường từ quảng trường chợ tới đây. Một ông to ngang, một ông cao. Ông to ngang nắm mép trái, ông cao nắm mép trên, và căng ra giữa hai người là bảng ghi các giỏ đồ nghề.
 
-Đã cuối buổi chiều của Ngày đếm hai lần. Bà Brennisk, người coi cầu, vốn phải gõ lên từng tấm ván rồi mới tin, có bốn giỏ đồ nghề. Trong bảng, mỗi giỏ có một hàng, mỗi thứ đồ nghề có một cột. Một dấu nghĩa là thứ ấy có trong giỏ ấy. Tòa thị chính muốn biết số dấu. "Mười một," ông to ngang nói. "Mười," ông cao nói. Từ trưa đến giờ họ chỉ nói với nhau có thế.
+Đã cuối buổi chiều của Ngày đếm hai lần. Bốn cái giỏ là của bà Brennisk, người coi cầu. Bà tự tay xếp từng giỏ, và chỉ nhấc lên là biết giỏ nào. Trong bảng, mỗi giỏ có một hàng, mỗi thứ đồ nghề có một cột. Một dấu nghĩa là thứ ấy có trong giỏ ấy. Tòa thị chính muốn biết số dấu. "Mười một," ông to ngang nói. "Mười," ông cao nói. Từ trưa đến giờ họ chỉ nói với nhau có thế.
 
 ![Hình 1. Bảng ghi các giỏ đồ nghề. Mỗi dấu cho biết một thứ có trong một giỏ.](figs/01-vi.svg)
 
@@ -17,13 +17,15 @@ Hai viên thư ký có thể cùng giữ một tờ giấy rất lâu, nếu kh�
 
 Hóa ra mỗi ông học một trường khác nhau. Ông to ngang đếm theo hàng, ghi một số ở cuối mỗi hàng, rồi cộng bốn số của mình. Ông cao đếm theo cột, ghi một số ở dưới mỗi cột, rồi cộng năm số của mình. Cả hai đã làm như thế hai mươi năm nay.
 
-"Thế thì đâu phải hai đáp số của một câu hỏi," Oliver nói. "Hai ông có hai câu hỏi khác nhau."
+"Thế thì có khi cả hai ông cùng đúng," Oliver nói. "Hàng là một chuyện, cột là chuyện khác."
 
-Alice lắc đầu. Cô bé đặt ngón tay lên một dấu, cái kìm trong giỏ $3$. Dấu này nằm trong một hàng, và chỉ trong hàng ấy. Vậy bốn hàng là bốn nhóm rời nhau, gộp lại thì đủ mọi dấu. Theo quy tắc cộng, các số của các hàng cộng lại bằng số dấu. Rồi cô đặt ngón tay lên đúng dấu ấy lần nữa. Dấu này cũng nằm trong một cột, và chỉ trong cột ấy. Vậy cũng theo quy tắc đó, các số của các cột cộng lại bằng số dấu. Cả hai lần vẫn là chừng ấy dấu, một lần cắt ngang, một lần cắt dọc.
+Alice lắc đầu. Cô bé đặt ngón tay lên một dấu, cái kìm trong giỏ $3$. Dấu này nằm trong một hàng, và chỉ trong hàng ấy. Vậy bốn hàng là bốn nhóm rời nhau, gộp lại thì đủ mọi dấu. Theo quy tắc cộng, cộng số ở cuối mỗi hàng thì ra số dấu. Rồi cô đặt ngón tay lên đúng dấu ấy lần nữa. Dấu này cũng nằm trong một cột, và chỉ trong cột ấy. Vậy cũng theo quy tắc đó, cộng số ở dưới mỗi cột thì cũng ra số dấu. Cả hai lần vẫn là chừng ấy dấu.
 
 Vậy hai tổng phải bằng nhau, dù bảng có thế nào đi nữa. Đếm cùng một đám đồ vật theo hai cách, và biết rằng hai con số phải bằng nhau, gọi là **đếm bằng hai cách**:
 
 $$\text{tổng các hàng}=\text{số dấu}=\text{tổng các cột}$$
+
+Chớ lẫn cách này với đếm trùng. Đếm trùng là lỗi: trong cùng một lần đếm, có thứ bị đếm hai lần. Ở đây chẳng ai mắc lỗi ấy. Có hai lần đếm trọn vẹn, và lần nào cũng đếm mỗi dấu đúng một lần.
 
 ![Hình 2. Vẫn những dấu ấy, đếm theo hàng rồi đếm theo cột. Cả hai tổng đều là 11.](figs/02-vi.svg)
 
@@ -31,7 +33,7 @@ Mười một và mười không bằng nhau. Vậy ít nhất một trong hai �
 
 ## Người ngủ ở cột hai
 
-Cô nhờ hai ông đếm lại lần nữa, đếm to lên. Ông to ngang đọc ba, hai, bốn, hai, và được $11$. Ông cao đọc bốn, rồi bút chì của ông chuyển sang cột thứ hai, cột của những cái cưa. Đến đó thì bút dừng. Mọi người chờ. Cây bút từ từ trượt xuống, trượt ra khỏi mép giấy, rồi ai cũng nghe tiếng ngáy. Ông vẫn đứng thẳng tắp. Đến giờ của ông ấy đấy, ông to ngang bảo. Ngày nào cũng một giấc sau bữa trưa, một giấc trước bữa tối, và ở tòa thị chính chẳng ai tiện nhắc.
+Cô nhờ hai ông đếm lại lần nữa, đếm to lên. Ông to ngang đọc ba, hai, bốn, hai, và được $11$. Ông cao đọc bốn, rồi bút chì của ông chuyển sang cột thứ hai, cột của những cái cưa. Đến đó thì bút dừng. Mọi người chờ. Cây bút từ từ trượt xuống, trượt ra khỏi mép giấy, rồi ai cũng nghe tiếng ngáy. Ông vẫn đứng thẳng tắp. Đến giờ của ông ấy đấy, ông bạn đẫy người bảo. Ngày nào cũng một giấc sau bữa trưa, một giấc trước bữa tối, và ở tòa thị chính chẳng ai tiện nhắc.
 
 Một lát sau ông mở mắt. Một, ông nói rành rọt, rồi đếm tiếp sang cột thứ ba.
 
@@ -44,7 +46,7 @@ Một lát sau ông mở mắt. Một, ông nói rành rọt, rồi đếm tiế
 | Đứng ngủ, rất đàng hoàng.
 |
 | Bút trượt qua cái cưa,
-| Cằm gục xuống, ngáy khẽ.
+| Mắt nhắm lại, ngáy khẽ.
 | Tỉnh dậy, ông nói nhẹ:
 | "Mười. Tôi đếm hết chưa?"
 :::
@@ -61,13 +63,13 @@ Có hai cái cưa, một cái trong giỏ $1$, một cái trong giỏ $3$, và �
 
 ![Hình 3. Hai lỗi che cho nhau. Ông to ngang sót cái giũa, ông cao sót cái cưa, và cả hai cùng được 10.](figs/03-vi.svg)
 
-Hai số khác nhau thì đó là một chứng minh: chắc chắn có lỗi ở đâu đó. Hai số bằng nhau thì mới chỉ là dấu hiệu tốt.
+Hai số khác nhau là bằng chứng chắc chắn: có lỗi ở đâu đó. Hai số bằng nhau thì mới chỉ là dấu hiệu tốt.
 
 ## Cái bảng không ai có
 
 Từ đầu đến giờ, đếm bằng hai cách là một mẹo hay để bắt lỗi thư ký. Bây giờ cách ấy làm được một việc mà không thư ký nào làm nổi.
 
-Bà Brennisk có mười người thợ cho đợt sửa cầu mùa đông. Bà muốn chia họ thành từng đội bốn người, mỗi lần sửa là một đội mới, và để công bằng thì mỗi người thợ phải có mặt trong đúng sáu đội. Thế thì cả thảy bao nhiêu đội? Ông thợ bánh mì đang chờ để biết phải gửi bánh mấy lần.
+Bà Brennisk có mười người thợ cho đợt sửa cầu mùa đông. Bà muốn chia họ thành từng đội bốn người, mỗi lần sửa là một đội mới, không bao giờ cử lại đúng bốn người đã đi chung. Để công bằng thì mỗi người thợ phải có mặt trong đúng sáu đội. Thế thì cả thảy bao nhiêu đội? Ông thợ bánh mì đang chờ để biết phải gửi bánh mấy lần.
 
 Oliver lấy giấy ra và bắt đầu xếp đội. Cậu xếp được mấy đội rất đẹp. Đến đội thứ chín thì người thợ số một đã hết lượt, người thợ số bốn thì hầu như chưa được làm gì, và Oliver xé luôn tờ giấy.
 
@@ -89,9 +91,9 @@ Chưa ai xếp đội cả, vậy mà số đội đã định xong. Alice nhìn
 | 5 | 50 | không thể có |
 | 6 | 60 | 15 |
 
-Cẩn thận: cái bảng chứng minh rằng với $3$ hoặc $5$ thì không có cách xếp. Còn phép chia ra hết thì chưa chứng minh được là có cách xếp. Muốn chắc, phải đưa ra được một cách. Với $2$, $4$ và $6$ thì có, và đây là một cách cho số sáu.
+Cẩn thận: cái bảng chứng minh rằng với $3$ hoặc $5$ thì không có cách xếp. Chia hết thì mới chỉ là có hy vọng, chưa chắc đã có cách xếp. Muốn chắc, phải đưa ra được một cách. Đây là một cách cho số $6$. Riêng mười cột đầu là một cách cho số $4$, còn năm cột cuối là một cách cho số $2$.
 
-![Hình 5. Một cách xếp 15 đội. Mỗi hàng có 6 dấu, mỗi cột có 4 dấu.](figs/05-vi.svg)
+![Hình 5. Một cách xếp 15 đội. Mỗi ô xanh là một dấu. Mỗi hàng có 6 dấu, mỗi cột có 4 dấu. Nét đậm nằm sau đội thứ 10.](figs/05-vi.svg)
 
 ## Mọi cái đinh trong mọi nắm
 
@@ -105,7 +107,7 @@ Với mười cái đinh, mỗi cái có mặt trong $2^9=512$ nắm, vì chín 
 
 $$10\cdot512=5120$$
 
-cái đinh. Chia đều cho $1024$ nắm thì mỗi nắm được $5$: tính trung bình, một nắm chứa nửa hộp. Các cột thì dài dặc và mỗi cột một khác, còn các hàng thì mười lần như nhau. Ai được chọn thì nên cộng theo hàng.
+cái đinh. Chia đều cho $1024$ nắm thì mỗi nắm được $5$: tính trung bình, một nắm chứa nửa hộp. Có tới $1024$ cột, mà tổng của mỗi cột có thể là từ $0$ đến $10$. Hàng thì chỉ có mười, và tổng của hàng nào cũng như nhau. Vậy với bảng này, cộng theo hàng dễ hơn nhiều.
 
 ## Con đường đã đi
 
@@ -120,7 +122,7 @@ Hai viên thư ký ghi $11$ vào tờ khai bằng chung một cây bút chì. C�
 | Đếm ngang, đếm xuống khác gì nhau đâu.
 | Hai bên mà lệch, tìm mau:
 | Có người ngủ gật, gục đầu đó thôi.
-| Một bên khó đếm, hãy ngồi
+| Bên nào khó đếm, xin mời
 | Đếm bên kia đã, chia rồi là xong.
 | Chia không ra hết, đừng mong:
 | Thử bao nhiêu cách cũng không thể thành.
@@ -130,13 +132,13 @@ Trời sập tối, bà Brennisk thắp hai trong bảy ngọn đèn. Ai hôm na
 
 ## Bí mật toán học
 
-> **Đếm bằng hai cách.** Cho hai tập hợp hữu hạn $A$ và $B$, và đánh dấu một số cặp trong $A\times B$. Với $a$ thuộc $A$, gọi $r(a)$ là số cặp được đánh dấu bắt đầu bằng $a$. Với $b$ thuộc $B$, gọi $c(b)$ là số cặp được đánh dấu kết thúc bằng $b$. Khi đó tổng của mọi số $r(a)$ bằng tổng của mọi số $c(b)$. Cả hai đều là số cặp được đánh dấu.
+> **Đếm bằng hai cách.** Cho hai tập hợp hữu hạn $A$ và $B$, và đánh dấu một số cặp trong $A\times B$. Với $a$ thuộc $A$, gọi $r(a)$ là số cặp được đánh dấu bắt đầu bằng $a$, tức số dấu trong hàng $a$. Với $b$ thuộc $B$, gọi $c(b)$ là số cặp được đánh dấu kết thúc bằng $b$, tức số dấu trong cột $b$. Khi đó tổng của mọi số $r(a)$ bằng tổng của mọi số $c(b)$. Cả hai đều là số cặp được đánh dấu.
 >
 > **Hàng đều nhau, cột đều nhau.** Nếu mỗi $a$ có cùng số cặp được đánh dấu là $r$, và mỗi $b$ có cùng số cặp được đánh dấu là $c$, thì $|A|\cdot r=|B|\cdot c$.
 >
 > **Mọi tập con gộp lại.** Tổng số phần tử của mọi tập con của một tập hợp có $n$ phần tử, với $n\ge1$, là $n\cdot2^{n-1}$.
 
-Cách đọc các ký hiệu: $r(a)$ đọc là "r của a", là số dấu trong hàng của $a$, còn $c(b)$ là số dấu trong cột của $b$. Chứng minh chỉ là dùng quy tắc cộng hai lần. Mỗi cặp được đánh dấu có đúng một phần tử thứ nhất, nên các hàng rời nhau và gộp lại thì đủ mọi cặp được đánh dấu. Mỗi cặp ấy cũng có đúng một phần tử thứ hai, nên với các cột cũng vậy. Ở quy tắc cuối, ta đánh dấu cặp gồm một phần tử và một tập con nếu phần tử ấy thuộc tập con ấy. Mỗi phần tử thuộc $2^{n-1}$ tập con, vì $n-1$ phần tử còn lại được trả lời tùy ý. Trong sổ sách của người buôn bán có từ "ghi sổ kép". Đó là một việc khác, dù cách kiểm tra thì giống.
+Cách đọc các ký hiệu: $r(a)$ đọc là "r của a". Trong bảng của hai viên thư ký, $A$ là tập hợp các giỏ, $B$ là tập hợp các thứ đồ nghề, và $r(a)=2$ nếu $a$ là giỏ $2$. Chứng minh chỉ là dùng quy tắc cộng hai lần. Mỗi cặp được đánh dấu có đúng một phần tử thứ nhất, nên các hàng rời nhau và gộp lại thì đủ mọi cặp được đánh dấu. Mỗi cặp ấy cũng có đúng một phần tử thứ hai, nên với các cột cũng vậy. Ở quy tắc cuối, ta đánh dấu cặp gồm một phần tử và một tập con nếu phần tử ấy thuộc tập con ấy. Mỗi phần tử thuộc $2^{n-1}$ tập con, vì $n-1$ phần tử còn lại được trả lời tùy ý.
 
 ## Sổ tay của Alice
 

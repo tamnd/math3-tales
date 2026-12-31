@@ -7,7 +7,7 @@ by: "The tall clerk of the town hall"
 
 Two clerks can hold the same sheet of paper for a long time if neither of them trusts the other to let go. These two had held theirs all the way from the market square. One was broad and one was tall. The broad one had the left edge, the tall one had the top edge, and between them, a little stretched, was the table of the tool baskets.
 
-It was late in the afternoon of the Day of the Two Counts. Brennisk, the bridge master, who knocks on each plank before she trusts it, had four baskets of tools, and the table had a row for each basket and a column for each tool. A mark means that this tool lies in this basket. The town hall wants the number of marks. "Eleven," said the broad clerk. "Ten," said the tall one. That was all they had said since noon.
+It was late in the afternoon of the Day of the Two Counts. The four baskets belonged to Brennisk, the bridge master. She had packed them herself and knew each of them by its weight. The table had a row for each basket and a column for each tool. A mark means that this tool lies in this basket. The town hall wants the number of marks. "Eleven," said the broad clerk. "Ten," said the tall one. That was all they had said since noon.
 
 ![Figure 1. The table of the baskets. Each mark says that a tool lies in a basket.](figs/01-en.svg)
 
@@ -17,13 +17,15 @@ It was late in the afternoon of the Day of the Two Counts. Brennisk, the bridge 
 
 Each of them, it turned out, had been trained in his own school. The broad clerk counted along the rows and wrote a number at the end of each row. Then he added his four numbers. The tall clerk counted down the columns, wrote a number below each column, and added his five. Both had done it like this for twenty years.
 
-"But then you do not have two answers to one question," said Oliver. "You have two questions."
+"Then perhaps both of you are right," said Oliver. "Rows are one thing and columns are another."
 
-Alice shook her head. She put her finger on one mark, the pliers in basket $3$. This mark lies in a row, and only in that one. So the four rows are four groups with nothing in common, and together they hold all the marks. By the sum rule, the numbers of the rows add up to the number of marks. Then she put her finger on the same mark again. It also lies in a column, and only in that one. So by the same rule, the numbers of the columns add up to the number of marks. It is the same heap of marks both times, once cut lengthwise and once cut crosswise.
+Alice shook her head. She put her finger on one mark, the pliers in basket $3$. This mark lies in a row, and only in that one. So the four rows are four groups with nothing in common, and together they hold all the marks. By the sum rule, the numbers of the rows add up to the number of marks. Then she put her finger on the same mark again. It also lies in a column, and only in that one. So by the same rule, the numbers of the columns add up to the number of marks. It is the same heap of marks both times.
 
 So the two sums have to be equal, whatever table it is. To count the same things in two ways, and to know that the two numbers agree, is called **double counting**:
 
 $$\text{sum of the rows}=\text{number of marks}=\text{sum of the columns}$$
+
+The name is a little unlucky. If one thing is counted twice in the same count, that is a mistake. Here nobody makes this mistake. There are two whole counts, and each of them counts each mark once.
 
 ![Figure 2. The same marks, counted along the rows and down the columns. Both sums are 11.](figs/02-en.svg)
 
@@ -46,7 +48,7 @@ After a while he opened his eyes. One, he said briskly, and went on with the thi
 | He woke, and where a saw had been,
 |     He saw no saw, and wrote down "ten".
 | The same eleven marks were seen
-|     By one throughout, by one now and then.
+|     But one had not been counted then.
 :::
 
 | Who counts | His numbers | Sum |
@@ -67,7 +69,7 @@ If the numbers differ, that is a proof: there is a mistake somewhere. If they ag
 
 So far, double counting was a good way to catch a clerk. Now it did something that no clerk can do.
 
-Brennisk had ten workers for the repairs of the winter. She wanted to send them out in teams of four, a new team for each repair, and to be fair, each worker should be in exactly six teams. How many teams would that be? The baker wanted to know how many times to send bread.
+Brennisk had ten workers for the repairs of the winter. She wanted to send them out in teams of four, a new team for each repair, so that the same four never go out together twice. And to be fair, each worker should be in exactly six teams. How many teams would that be? The baker wanted to know how many times to send bread.
 
 Oliver took paper and began to make teams. He made some very nice ones. At the ninth team the first worker had had enough, the fourth had hardly begun, and Oliver tore the paper up.
 
@@ -89,9 +91,9 @@ Nobody had made a plan, and still the number of teams was fixed. Alice looked at
 | 5 | 50 | impossible |
 | 6 | 60 | 15 |
 
-Careful: the table proves that a plan for $3$ or $5$ is impossible. That a division works does not yet prove that a plan exists. For that, one must show one. For $2$, $4$ and $6$ there are plans, and this is one for six.
+Careful: the table proves that a plan for $3$ or $5$ is impossible. That a division works does not yet prove that a plan exists. For that, one must show one. Here is a plan for $6$. Its first ten columns alone are a plan for $4$, and its last five columns are a plan for $2$.
 
-![Figure 5. A plan with 15 teams. Each row has 6 marks and each column has 4.](figs/05-en.svg)
+![Figure 5. A plan with 15 teams. A blue box is a mark. Each row has 6 of them and each column has 4. The thick line stands after team 10.](figs/05-en.svg)
 
 ## All the nails in all the handfuls
 
@@ -105,7 +107,7 @@ With ten nails, each nail is in $2^9=512$ handfuls, because nine other nails are
 
 $$10\cdot512=5120$$
 
-nails. Shared out over $1024$ handfuls, that is $5$ for each: on average, a handful holds half of the box. The columns are long and all different, and the rows are ten times the same. Whoever may choose should add up the rows.
+nails. Shared out over $1024$ handfuls, that is $5$ for each: on average, a handful holds half of the box. There are $1024$ columns, and their sums go from $0$ to $10$. There are only ten rows, and all of them have the same sum. So in this table it is much easier to add up the rows.
 
 ## The road so far
 
@@ -122,22 +124,22 @@ The clerks wrote $11$ into their form with one pencil. Alice wrote on the back o
 |     Somebody slept, the numbers say.
 |
 | And if you cannot count one side,
-|     The other side may be well known.
+|     The other may be quickly done.
 | Then take that sum and just divide.
-|     A fraction says: leave it alone.
+|     It won't come out? Then there is none.
 :::
 
 It was getting dark, and Brennisk lit two of the seven lamps. There would be supper for everybody who had counted today. Nine people were coming, and as they came in they shook hands, some with this one and some with that one. "I have shaken hands with three people," said Alice later to Oliver. So had Oliver. Then all nine said the same: three. And the broad clerk put down his spoon, because something about those nine threes could not be right. What was it?
 
 ## The mathematical secret
 
-> **Double counting.** Let $A$ and $B$ be finite sets, and let some of the pairs in $A\times B$ be marked. For $a$ in $A$ let $r(a)$ be the number of marked pairs that begin with $a$. For $b$ in $B$ let $c(b)$ be the number of marked pairs that end with $b$. Then the sum of all numbers $r(a)$ and the sum of all numbers $c(b)$ are equal. Both are the number of marked pairs.
+> **Double counting.** Let $A$ and $B$ be finite sets, and let some of the pairs in $A\times B$ be marked. For $a$ in $A$ let $r(a)$ be the number of marked pairs that begin with $a$, so the number of marks in row $a$. For $b$ in $B$ let $c(b)$ be the number of marked pairs that end with $b$, so the number of marks in column $b$. Then the sum of all numbers $r(a)$ and the sum of all numbers $c(b)$ are equal. Both are the number of marked pairs.
 >
 > **Equal rows and equal columns.** If each $a$ has the same number $r$ of marked pairs and each $b$ has the same number $c$, then $|A|\cdot r=|B|\cdot c$.
 >
 > **All subsets together.** The sizes of all subsets of a set with $n$ elements, $n\ge1$, add up to $n\cdot2^{n-1}$.
 
-How to read the signs: $r(a)$ is read "r of a" and is the sum of the row of $a$, and $c(b)$ is the sum of the column of $b$. The proof is the sum rule, used twice. Each marked pair has exactly one first element, so the rows are disjoint and hold all marked pairs. It has exactly one second element, so the same is true for the columns. For the last rule, mark the pair of an element and a subset if the element lies in the subset. Each element lies in $2^{n-1}$ subsets, because the other $n-1$ elements answer freely. In the bookkeeping of merchants "double entry" is something else, although it uses a similar check.
+How to read the signs: $r(a)$ is read "r of a". In the table of the clerks, $A$ is the set of the baskets and $B$ is the set of the tools, and $r(a)=2$ if $a$ is basket $2$. The proof is the sum rule, used twice. Each marked pair has exactly one first element, so the rows are disjoint and hold all marked pairs. It has exactly one second element, so the same is true for the columns. For the last rule, mark the pair of an element and a subset if the element lies in the subset. Each element lies in $2^{n-1}$ subsets, because the other $n-1$ elements answer freely.
 
 ## Alice's notebook
 

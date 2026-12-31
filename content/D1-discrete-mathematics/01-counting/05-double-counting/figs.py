@@ -5,7 +5,7 @@ from sums import ASLEEP, CREW, EACH, MISSED, TABLE, WORKERS, columns, handfuls, 
 TEXT = {
     'en': dict(
         tools=['hammer', 'saw', 'file', 'pliers', 'drill'], basket='basket', nail='nail', empty='empty',
-        broad='broad clerk, by rows', tall='tall clerk, by columns', sum='sum', worker='10 workers', team='teams: how many?', each='6 marks', four='4 marks each', all='60 marks',
+        broad='broad clerk, by rows', tall='tall clerk, by columns', sum='sum', worker='10 workers', team='teams: how many?', each='6 marks', four='4 marks each, so 60/4 = 15 teams', all='60 marks',
         plan='15 teams', w='worker',
         road=[('A table', 'a mark for each pair'), ('By rows', 'sum rule'), ('By columns', 'sum rule'),
               ('The same marks', 'so the sums are equal'), ('One side known?', 'then so is the other')],
@@ -13,12 +13,12 @@ TEXT = {
                 'The same table with the sums 3, 2, 4, 2 on the right and 4, 2, 3, 1, 1 below. The corner says 11',
                 'The table twice. On the left the file of basket 1 is not counted, on the right the saw of basket 3. Both sums are 10',
                 'An empty table with ten rows. Beside each row stands 6, and the number of columns is a question mark',
-                'A table with ten rows and fifteen columns. Each row has six dark boxes and each column has four',
+                'A table with ten rows and fifteen columns. Each row has six blue boxes and each column has four. A thick line stands after column 10',
                 'A table with three nails as rows and eight handfuls as columns. The row sums are 4, 4, 4, the column sums 0, 1, 1, 1, 2, 2, 2, 3',
                 'Five steps: a table, by rows, by columns, the same marks, one side tells about the other']),
     'vi': dict(
         tools=['búa', 'cưa', 'giũa', 'kìm', 'khoan'], basket='giỏ', nail='đinh', empty='rỗng',
-        broad='ông to ngang, theo hàng', tall='ông cao, theo cột', sum='tổng', worker='10 người thợ', team='các đội: bao nhiêu đội?', each='6 dấu', four='mỗi cột 4 dấu', all='60 dấu',
+        broad='ông to ngang, theo hàng', tall='ông cao, theo cột', sum='tổng', worker='10 người thợ', team='các đội: bao nhiêu đội?', each='6 dấu', four='mỗi cột 4 dấu, nên 60/4 = 15 đội', all='60 dấu',
         plan='15 đội', w='thợ',
         road=[('Lập bảng', 'mỗi cặp một dấu'), ('Đếm theo hàng', 'quy tắc cộng'), ('Đếm theo cột', 'quy tắc cộng'),
               ('Vẫn những dấu ấy', 'nên hai tổng bằng nhau'), ('Biết một bên?', 'thì biết bên kia')],
@@ -26,7 +26,7 @@ TEXT = {
                 'Bảng ấy với các tổng 3, 2, 4, 2 ở bên phải và 4, 2, 3, 1, 1 ở dưới. Ô góc ghi 11',
                 'Hai lần cùng một bảng. Bên trái sót cái giũa của giỏ 1, bên phải sót cái cưa của giỏ 3. Cả hai tổng là 10',
                 'Một bảng trống có mười hàng. Bên mỗi hàng có số 6, còn số cột là dấu hỏi',
-                'Bảng có mười hàng và mười lăm cột. Mỗi hàng có sáu ô đậm, mỗi cột có bốn ô đậm',
+                'Bảng có mười hàng và mười lăm cột. Mỗi hàng có sáu ô xanh, mỗi cột có bốn ô xanh. Có một nét đậm sau cột 10',
                 'Bảng có ba đinh là ba hàng và tám nắm là tám cột. Tổng các hàng là 4, 4, 4, tổng các cột là 0, 1, 1, 1, 2, 2, 2, 3',
                 'Năm bước: lập bảng, đếm theo hàng, đếm theo cột, vẫn những dấu ấy, bên này cho biết bên kia']),
 }
@@ -109,6 +109,7 @@ def teams(t):
         s.text(x0 + 15 * w + 12, y0 + (i + .5) * h + 6, str(EACH), at='start', size=15, bold=True, colour=BLUE)
         for j, team in enumerate(plan()):
             s.rect(x0 + j * w, y0 + i * h, w, h, BLUE if i in team else SAND, GREY, 1.2)
+    s.line(x0 + 10 * w, y0 - 6, x0 + 10 * w, y0 + WORKERS * h + 6, INK, 4)
     for j in range(15):
         s.text(x0 + (j + .5) * w, y0 + WORKERS * h + 22, str(CREW), size=15, bold=True, colour=ORANGE)
     s.text(x0 + 15 * w + 12, y0 + WORKERS * h + 22, '= 60', at='start', bold=True)
