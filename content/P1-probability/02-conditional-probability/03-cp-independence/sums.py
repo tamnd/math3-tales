@@ -1,44 +1,49 @@
-"""Checks each number of P1 2.3: the book of the hotel, the two witnesses, the test book, the cup, the puzzles and the play."""
+"""The numbers of P1 2.3: a book of 100 evenings, two coins and three lamps on the stairs. All chances are exact, and the coins are tried in all cases."""
 from fractions import Fraction as F
-from itertools import combinations, product
+from itertools import product
+
+# (cat on the wall, lamp on): evenings
+SUMMER = {(1, 1): 18, (1, 0): 12, (0, 1): 42, (0, 0): 28}
+WINTER = {(1, 1): 28, (1, 0): 2, (0, 1): 32, (0, 0): 38}
+LAMP = F(9, 10)
 
 
-def alone(n, a, b, both):
-    """Do two facts with these counts among n know nothing of each other?"""
-    return F(both, n) == F(a, n) * F(b, n)
+def cat(book):
+    return F(book[1, 1] + book[1, 0], sum(book.values()))
+
+
+def lamp(book):
+    return F(book[1, 1] + book[0, 1], sum(book.values()))
+
+
+def lamp_if(book, c):
+    return F(book[c, 1], book[c, 1] + book[c, 0])
+
+
+COINS = [a + b for a, b in product('HT', repeat=2)]
+EVENTS = {'alice': {c for c in COINS if c[0] == 'H'}, 'oliver': {c for c in COINS if c[1] == 'H'}, 'agree': {c for c in COINS if c[0] == c[1]}}
+
+
+def chance(*names):
+    return F(sum(all(c in EVENTS[n] for n in names) for c in COINS), 4)
 
 
 if __name__ == '__main__':
-    # the book of the hotel
-    assert F(9, 20) == F(45, 100) and F(9, 45) == F(20, 100) == F(1, 5) == F(20 - 9, 100 - 45) and alone(100, 20, 45, 9)
-    # two witnesses who know nothing of each other
-    y, b = 5 * F(4, 5)**2, 25 * F(1, 5)**2
-    assert (y, b) == (F(16, 5), 1) and y / (y + b) == F(16, 21) and .76 < float(F(16, 21)) < .77 and F(16, 21) > F(3, 4)
-    assert (5 * y, 5 * b, 5 * 5, 5 * 25) == (16, 5, 25, 125) and 25 * F(4, 5) == 20 and 20 * F(4, 5) == 16 and 125 * F(1, 5) == 25 and 25 * F(1, 5) == 5
-    # the test book: fifty cards
-    assert 50 * F(4, 5)**2 == 32 and 50 * F(1, 5)**2 == 2 and 50 * F(4, 5) * F(1, 5) == 8 and 32 + 8 + 8 + 2 == 50
-    assert not alone(50, 40, 40, 40) and alone(50, 40, 40, 32)
-    # the coin of the porter, the coin of the cook, and the ring on the cup
-    four = [(p, c, p == c) for p, c in product((True, False), repeat=2)]
-    def P(f):
-        return F(sum(1 for w in four if f(w)), 4)
-    for i, j in combinations(range(3), 2):
-        assert P(lambda w, i=i, j=j: w[i] and w[j]) == F(1, 4) == P(lambda w, i=i: w[i]) * P(lambda w, j=j: w[j])
-    assert P(all) == F(1, 4) != F(1, 8)
-    # the opposite
-    assert alone(100, 20, 55, 11) and 20 - 9 == 11
-    # puzzles
-    even, five, four_up = {2, 4, 6}, {5, 6}, {4, 5, 6}
-    assert alone(6, 3, 2, len(even & five)) and not alone(6, 3, 3, len(even & four_up)) and F(2, 3) > F(1, 2)
-    assert not alone(100, 20, 45, 0)
-    a, c = 5 * F(4, 5) * F(1, 5), 25 * F(1, 5) * F(4, 5)
-    assert (a, c) == (F(4, 5), 4) and a / (a + c) == F(1, 6)
-    # the play
-    assert [k for k in range(21) if alone(100, 20, 45, k)] == [9] and [k for k in range(31) if alone(100, 30, 50, k)] == [15]
-    assert [k for k in range(30, 41) if alone(50, 40, 40, k)] == [32] and [k for k in range(11) if alone(100, 10, 15, k)] == []
-    # the card
-    guesses = (10, 4, 10, 3, 10, 1000); n = 1
-    for g in guesses:
-        n *= g
-    assert n == 12_000_000
-    print('P1 2.3: all numbers agree')
+    for book in (SUMMER, WINTER):
+        assert sum(book.values()) == 100 and cat(book) == F(3, 10) and lamp(book) == F(6, 10)
+    assert lamp_if(SUMMER, 1) == lamp_if(SUMMER, 0) == F(6, 10) and F(18, 60) == F(3, 10) and F(6, 10) * F(3, 10) == F(18, 100)
+    for c, l in SUMMER:  # each of the four fields follows the product rule
+        assert F(SUMMER[c, l], 100) == (cat(SUMMER) if c else 1 - cat(SUMMER)) * (lamp(SUMMER) if l else 1 - lamp(SUMMER))
+    assert round(float(lamp_if(WINTER, 1)), 2) == .93 and round(float(lamp_if(WINTER, 0)), 2) == .46 and F(28, 100) != F(18, 100)
+    assert F(6, 10) * F(4, 10) == F(24, 100)  # lamp on and lamp off: together 0, the product is not
+    # the coins
+    assert all(chance(n) == F(1, 2) for n in EVENTS)
+    assert chance('alice', 'oliver') == chance('alice', 'agree') == chance('oliver', 'agree') == F(1, 4)
+    assert chance('alice', 'oliver', 'agree') == F(1, 4) != F(1, 8)
+    # the stairs: all eight cases of three separate lamps
+    weight = {k: LAMP ** sum(k) * (1 - LAMP) ** (3 - sum(k)) for k in product((0, 1), repeat=3)}
+    assert sum(weight.values()) == 1 and weight[1, 1, 1] == F(729, 1000) and weight[0, 0, 0] == F(1, 1000) and 1 - weight[0, 0, 0] == F(999, 1000)
+    assert F(1, 10) / F(1, 1000) == 100  # one pipe for all three
+    # think about it: 0.4, 0.5 and 0.7 for "at least one"
+    assert F(4, 10) + F(5, 10) - F(7, 10) == F(2, 10) == F(4, 10) * F(5, 10)
+    assert F(1, 6) == F(3, 18) and F(5, 36) != F(3, 18)  # two dice: sum 7 and sum 8, first die even
