@@ -5,6 +5,8 @@ ISLES = 'abcde'
 LINES = ['ab', 'ac', 'bc', 'cd', 'de']
 REPORTS = {'north': [3, 3, 2, 2, 2], 'east': [4, 3, 3, 2, 2, 2, 1], 'south': [3, 3, 1, 1], 'west': [4, 4, 4, 1, 1]}
 NORTH = ['pq', 'pr', 'ps', 'qt', 'qr', 'ts']                     # the map that the method builds for the report from the north
+BEFORE = ['vw', 'vz', 'vy', 'xw', 'xz', 'xy']                    # another map for the north: the two 3s are not joined
+AFTER = ['vx', 'vz', 'vy', 'xw', 'xz', 'wy']                     # the lines vw, xy have become vx, wy
 SEVEN = [(i, (i + k) % 7) for i in range(7) for k in (1, 2)]     # seven dots, four lines at each
 EIGHT = [(i, (i + 1) % 8) for i in range(8)] + [(i, i + 4) for i in range(4)]  # eight dots, three lines at each
 
@@ -38,6 +40,7 @@ if __name__ == '__main__':
     assert steps(REPORTS['west']) == ([[4, 4, 4, 1, 1], [3, 3, 0, 0]], False)
     assert not steps(REPORTS['south'])[1]
     assert degrees(NORTH, 'pqrst') == REPORTS['north']
+    assert degrees(BEFORE, 'vxwyz') == degrees(AFTER, 'vxwyz') == REPORTS['north'] and len(set(AFTER)) == 6
     assert degrees(SEVEN, range(7)) == [4] * 7 and len({frozenset(e) for e in SEVEN}) == 14
     assert degrees(EIGHT, range(8)) == [3] * 8 and len({frozenset(e) for e in EIGHT}) == 12
     # the method says yes exactly for the lists that are maps, and an odd list is never one (all lists with up to 6 dots)

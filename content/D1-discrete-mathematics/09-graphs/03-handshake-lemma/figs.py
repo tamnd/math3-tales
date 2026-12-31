@@ -2,33 +2,31 @@
 from math import cos, hypot, pi, sin
 
 from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
-from sums import EIGHT, ISLES, LINES, NORTH, REPORTS, SEVEN, degrees, steps
+from sums import AFTER, BEFORE, EIGHT, ISLES, LINES, NORTH, REPORTS, SEVEN, degrees, steps
 
 TEXT = {
     'en': dict(
         halves='halves', all='5 lines, 10 halves', two='two odd dots', four='four odd dots', none='no odd dot', p7='7 islands, 14 bridges', p8='8 islands, 12 bridges',
-        rep='report', here='on the map', step='step', before='before', after='after',
-        road=[('Scissors', 'each line gives two halves'), ('Sum is 2m', 'an odd sum is wrong'), ('Odd dots', 'come in pairs'),
-              ('nk/2 lines', 'so nk is even'), ('3, 3, 1, 1', 'even is not enough'), ('Largest first', 'yes or no, for sure')],
+        rep='report', here='on the map', step='step', done='finished', before='before', after='after',
+        road=[('East: 17', 'odd, so there is no map'), ('South: 8', 'even, and still no map'), ('North: 0, 0', 'all lines drawn: a map')],
         titles=['The five islands with every line cut in the middle. The dots keep 2, 2, 3, 2 and 1 halves',
                 'Three graphs with their degrees. The first has two odd dots, the second has four, the third has none',
                 'Seven dots in a ring, each joined to the next two on both sides, and eight dots in a ring, each joined to its neighbours and to the dot opposite',
                 'Four dots. The two upper ones are joined to all others. The two lower ones then have degree 2, but the report says 1',
-                'Three steps: first pq, pr, ps, then qt, qr, then ts. The cards change from 3, 3, 2, 2, 2 to noughts',
-                'Before: the lines vw and xy. After: the lines vx and wy',
-                'Six steps from the scissors to a sure answer']),
+                'Three steps: first pq, pr, ps, then qt, qr, then ts. The cards change from 3, 3, 2, 2, 2 to noughts. Then the finished map',
+                'Five islands. v and x have three lines, w, z and y have two. Before: v and x are both joined to w, z and y. After: vw and xy are gone, vx and wy are new',
+                'Three boxes. East: 17 is odd, no map. South: 8 is even, still no map. North: all lines drawn, a map']),
     'vi': dict(
-        halves='nửa', all='5 đường, 10 nửa', two='hai chấm lẻ', four='bốn chấm lẻ', none='không có chấm lẻ', p7='7 đảo, 14 cầu', p8='8 đảo, 12 cầu',
-        rep='báo cáo', here='trên bản đồ', step='bước', before='trước', after='sau',
-        road=[('Cái kéo', 'mỗi đường cho hai nửa'), ('Tổng là 2m', 'tổng lẻ là có lỗi'), ('Chấm bậc lẻ', 'đi thành từng đôi'),
-              ('nk/2 đường', 'nên nk là số chẵn'), ('3, 3, 1, 1', 'tổng chẵn chưa đủ'), ('Lớn nhất trước', 'chắc chắn có hay không')],
+        halves='nửa', all='5 đường, 10 nửa', two='hai chấm bậc lẻ', four='bốn chấm bậc lẻ', none='không có bậc lẻ', p7='7 đảo, 14 cầu', p8='8 đảo, 12 cầu',
+        rep='báo cáo', here='trên bản đồ', step='bước', done='xong', before='trước', after='sau',
+        road=[('Miền đông: 17', 'lẻ, nên không có bản đồ'), ('Miền nam: 8', 'chẵn, vẫn không có'), ('Miền bắc: 0, 0', 'vẽ hết đường: có bản đồ')],
         titles=['Năm hòn đảo với mọi đường nối bị cắt đôi ở giữa. Các chấm giữ 2, 2, 3, 2 và 1 nửa',
-                'Ba đồ thị với các bậc. Đồ thị đầu có hai chấm lẻ, đồ thị thứ hai có bốn, đồ thị thứ ba không có',
+                'Ba đồ thị với các bậc. Đồ thị đầu có hai chấm bậc lẻ, đồ thị thứ hai có bốn, đồ thị thứ ba không có',
                 'Bảy chấm xếp vòng, mỗi chấm nối với hai chấm kế ở mỗi bên, và tám chấm xếp vòng, mỗi chấm nối với hai chấm kề và chấm đối diện',
                 'Bốn chấm. Hai chấm trên nối với mọi chấm khác. Khi ấy hai chấm dưới có bậc 2, mà báo cáo ghi 1',
-                'Ba bước: đầu tiên pq, pr, ps, rồi qt, qr, rồi ts. Các thẻ đổi từ 3, 3, 2, 2, 2 thành toàn số 0',
-                'Trước: hai đường vw và xy. Sau: hai đường vx và wy',
-                'Sáu bước từ cái kéo đến câu trả lời chắc chắn']),
+                'Ba bước: đầu tiên pq, pr, ps, rồi qt, qr, rồi ts. Các thẻ đổi từ 3, 3, 2, 2, 2 thành toàn số 0. Cuối cùng là bản đồ đã xong',
+                'Năm hòn đảo. v và x có ba đường, w, z và y có hai đường. Trước: v và x đều nối với w, z và y. Sau: bỏ vw và xy, thêm vx và wy',
+                'Ba ô. Miền đông: 17 là số lẻ, không có bản đồ. Miền nam: 8 là số chẵn, vẫn không có. Miền bắc: vẽ hết đường, có bản đồ']),
 }
 OLD = [('M', 'U'), ('M', 'U'), ('M', 'L'), ('M', 'L'), ('M', 'G'), ('G', 'U'), ('G', 'L')]
 
@@ -107,21 +105,21 @@ def fails(t, num):
 
 
 def largest(t, num):
-    s = Sheet(700, 290)
-    way, new = steps(REPORTS['north'])[0], [NORTH[:3], NORTH[3:5], NORTH[5:]]
+    s = Sheet(700, 230)
+    way, new = steps(REPORTS['north'])[0], [NORTH[:3], NORTH[3:5], NORTH[5:], []]
     left = dict(zip('pqrst', REPORTS['north'], strict=True))
-    for k in range(3):
-        x0 = 120 + 230 * k
-        at = dict(zip('pqrst', circle(x0, 135, 76, 5), strict=True))
+    for k in range(4):
+        x0 = 88 + 175 * k
+        at = dict(zip('pqrst', circle(x0, 100, 62, 5), strict=True))
         now = sorted((v for v in left if left[v] >= 0), reverse=True)
         assert sorted((left[v] for v in now if v not in 'pqt'[:k]), reverse=True) == way[k]
         for e in sum(new[:k], []):
-            s.line(*at[e[0]], *at[e[1]], GREY, 3)
+            s.line(*at[e[0]], *at[e[1]], GREY if k < 3 else INK, 3)
         for e in new[k]:
             s.line(*at[e[0]], *at[e[1]], ORANGE, 5)
         for v, (x, y) in at.items():
-            s.dot(x, y, INK if v == new[k][0][0] else BLUE, 16, left[v])
-        s.text(x0, 268, f'{t["step"]} {k + 1}', bold=True)
+            s.dot(x, y, INK if k < 3 and v == new[k][0][0] else BLUE, 16, left[v])
+        s.text(x0, 210, f'{t["step"]} {k + 1}' if k < 3 else t['done'], bold=True)
         for e in new[k]:
             for v in e:
                 left[v] -= 1
@@ -130,21 +128,22 @@ def largest(t, num):
 
 
 def swap(t, num):
-    s = Sheet(700, 280)
-    for x0, words, new in ((90, t['before'], False), (430, t['after'], True)):
-        at = {'v': (x0, 50), 'w': (x0, 190), 'x': (x0 + 180, 50), 'y': (x0 + 180, 190)}
-        for e in ('vw', 'xy', 'vx', 'wy'):
-            on = (e in ('vx', 'wy')) == new
-            s.line(*at[e[0]], *at[e[1]], (ORANGE if new else INK) if on else GREY, 5 if on else 2, '' if on else '3 9')
-        for v, p in at.items():
-            s.dot(*p, BLUE, 17, v)
-        s.text(x0 + 90, 250, words, bold=True)
-    s.arrow(325, 120, 375, 120, INK, 3)
+    s = Sheet(700, 320)
+    for x0, words, new in ((60, t['before'], False), (420, t['after'], True)):
+        at = {'v': (x0 + 50, 55), 'x': (x0 + 170, 55), 'w': (x0, 165), 'y': (x0 + 220, 165), 'z': (x0 + 110, 235)}
+        lines = AFTER if new else BEFORE
+        for e in lines:
+            s.line(*at[e[0]], *at[e[1]], ORANGE if e in ('vw', 'xy', 'vx', 'wy') else GREY, 5 if e in ('vw', 'xy', 'vx', 'wy') else 3)
+        for (v, (x, y)), d in zip(at.items(), degrees(lines, at), strict=True):
+            s.dot(x, y, BLUE, 17, v)
+            s.text(*{'v': (x, y - 26), 'x': (x, y - 26), 'w': (x - 28, y + 6), 'y': (x + 28, y + 6), 'z': (x + 30, y + 6)}[v], d, bold=True)
+        s.text(x0 + 110, 300, words, bold=True)
+    s.arrow(330, 130, 372, 130, INK, 3)
     return s
 
 
 def road(t, num):
-    s = Sheet(700, 215)
+    s = Sheet(700, 96)
     s.road(t['road'])
     return s
 

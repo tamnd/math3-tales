@@ -7,7 +7,7 @@ by: "The captain of the eastern mail boat, in his second letter"
 
 On the desk of the map clerk stood three trays. One was for good reports and one was for bad ones. The third was the fullest, and it had a label in her own hand: *Wrong, but where?*
 
-The reports came from the captains. Out at sea there are many groups of islands, and a captain who passed one wrote down how many bridges he had seen at each island. He did not write where they went. The numbers came by post, and the map clerk had to say whether they could be true. She was old, and sailing made her ill. So each doubtful report waited in the third tray until somebody could go and look.
+The reports came from the captains. Out at sea there are many groups of islands, and a captain who passed one wrote down how many bridges he had seen at each island. He did not write where they went. Out there no two islands have more than one bridge between them. The numbers came by post, and the map clerk had to say whether they could be true. She was old, and sailing made her ill. So each doubtful report waited in the third tray until somebody could go and look.
 
 This morning there were four new ones. Oliver was already asking for a boat. Alice took the report from the east, read it once and put it on the bad tray. "Somebody has miscounted here," she said. She had never been to these islands. How could she know?
 
@@ -36,7 +36,7 @@ Now add up the report from the east:
 
 $$4+3+3+2+2+2+1=17$$
 
-This should be twice the number of bridges, and $17$ is not twice a whole number. So nobody has to sail there to know that something is wrong. Which number it is, the sum does not say. The label on the third tray was quite exact.
+This should be twice the number of bridges, and $17$ is not twice a whole number. So nobody has to sail there to know that something is wrong. Which number it is, the sum does not say.
 
 ::: {.verse}
 **Scissors**
@@ -46,19 +46,19 @@ This should be twice the number of bridges, and $17$ is not twice a whole number
 | Each half stays where its end was placed,
 |     And waits for you and me.
 |
-| Now count the halves at every dot,
-|     Then count them line by line.
-| It is the same small heap you've got,
-|     So your sum equals mine.
+| Now count the halves at every dot.
+|     I count them line by line.
+| It is the same small heap we've got:
+|     One number, yours and mine.
 :::
 
 ## Who is odd?
 
-Look at the sum in another way. The even numbers in it may be as they like, for together they are even. So the odd numbers must also give something even. An odd number of odd numbers has an odd sum. So the number of odd ones is even: in each graph, the dots with an odd degree come in pairs, or there are none.
+Look at the sum in another way. The even numbers in it may be as they like, for together they are even. So the odd numbers must also give something even. Two odd numbers have an even sum. With three of them, one is left over beside a pair, and the sum is odd, and with five or seven it is the same. So there must be two of them, or four, or six, or none. In each graph the dots with an odd degree come in pairs.
 
 ![Figure 2. Three maps. The dots with an odd degree are drawn in orange. There are two, four and none.](figs/02-en.svg)
 
-The report from the east has three odd numbers, $3$, $3$ and $1$. With this rule one does not even add. In the old town all four parts are odd, and there four is a good number.
+The report from the east has three odd numbers, $3$, $3$ and $1$. With this rule one does not even add. In the old town all four parts are odd. Four is an even number, so the lemma has nothing against it.
 
 A party is again a good place to try it. Ask all guests how many hands they shook, and send the ones with an odd answer into the kitchen. Then the people in the kitchen can always form pairs, even if they do not want to. If one of them is left over, somebody has forgotten a hand.
 
@@ -86,11 +86,11 @@ The council took the second plan, because the eighth island belonged to the mayo
 
 Three reports were left, with the sums $12$, $8$ and $14$. All were even. Oliver was pleased. He took the stamp *Good*, stamped all three and carried them to the letter box in the hall.
 
-Alice looked at her copy of the report from the south: $3,3,1,1$. Four islands, and at most one bridge between two. An island with $3$ is joined to all the others. There are two such islands. So each of the last two islands is joined to both of them, and has at least two bridges. But the report gives them one.
+Alice looked at her copy of the report from the south: $3,3,1,1$. Four islands, and never two bridges side by side. So an island with $3$ is joined to all the others. There are two such islands. So each of the last two islands is joined to both of them, and has at least two bridges. But the report gives them one.
 
 ![Figure 4. Two islands with three bridges each. Then the others have two bridges, and the report says one.](figs/04-en.svg)
 
-The sum was even, and there is still no such map. The lemma can say no. A yes from it means "perhaps". Oliver spent half an hour in front of the letter box with a ruler and a piece of chewing gum.
+The sum was even, and there is still no such map. An odd sum means "no". An even sum means only "perhaps". Oliver spent half an hour at the letter box and fished the reports out again, with a ruler and a piece of chewing gum.
 
 If twin bridges are allowed, and also bridges that come back to their own island, then the even sum is enough. Take the right number of halves for each dot and tie them together two by two, as they come. Nothing is left over, because the number is even. For simple graphs one has to work a little more.
 
@@ -105,19 +105,21 @@ How can one find out whether a list is a map? Alice laid out a card for each isl
 | 3 | 1, 1, 0 | 1, 0, 1 is left, and sorted. The first 1 sends one line |
 | 4 | 0, 0 | Nothing is open. This is a map |
 
-![Figure 5. The map from the north, step by step. A number shows how many lines are still open before the step. The new lines are orange.](figs/05-en.svg)
+![Figure 5. The map from the north, step by step. A number shows how many lines are still open before the step. The new lines are orange. On the right all is done.](figs/05-en.svg)
 
 In the west it went differently. From $4,4,4,1,1$ the first $4$ sends a line to all the others, and $3,3,0,0$ is left. Now a $3$ needs three islands that still want a line, and there is one. So the answer is no.
 
-But is it really no? Perhaps the first island should have sent its lines somewhere else. This doubt deserves a reason. Suppose that some map has the right numbers, and that there the island $v$ with the largest number is joined to $w$ and not to $x$, although $x$ has at least as many bridges as $w$. One of the neighbours of $w$ is $v$, and $x$ does not have this one. So $x$ must have another neighbour that $w$ does not have. Call it $y$. Now take away the lines $vw$ and $xy$, and draw $vx$ and $wy$.
+But is it really no? Perhaps the first island should have sent its lines somewhere else. Try it with the north. On the left of Figure 6 is another map with the numbers $3,3,2,2,2$. Here the first $3$, called $v$, is joined to three islands with $2$ and not to the other $3$, called $x$. Alice would not have begun like this. Now take away the lines $vw$ and $xy$, and draw $vx$ and $wy$.
 
-![Figure 6. Two lines are exchanged for two others. Each of the four dots keeps its number of lines.](figs/06-en.svg)
+![Figure 6. The lines vw and xy are exchanged for vx and wy. Each island keeps its number of lines.](figs/06-en.svg)
 
-Each of the four islands lost one line and got one. All numbers are as before, and $v$ is now joined to $x$. One can go on like this until $v$ is joined to the largest others. So if there is a map at all, there is also one that begins in Alice's way, and she misses nothing.
+Each of the four islands lost one line and got one. All numbers are as before, and $v$ is joined to the other $3$, as Alice wants it.
+
+This always works. Suppose $v$ is joined to $w$ and not to $x$, and $x$ has no fewer bridges than $w$. One bridge of $w$ goes to $v$, and none of $x$ does. So $x$ must have a neighbour $y$ that is not joined to $w$, and that is not $w$ itself. Then the exchange can be made. After each exchange $v$ is joined to one more of the islands that Alice would choose. It has only so many lines, so this comes to an end. If there is a map at all, there is also one that begins in her way.
 
 ## The road so far
 
-![Figure 7. From the scissors to a sure answer.](figs/07-en.svg)
+![Figure 7. What the numbers said about three of the reports.](figs/07-en.svg)
 
 On the fourth report she wrote her reasons, and below them, for the captains, this.
 
@@ -185,6 +187,6 @@ The sign $\sum_{v\in V}$ says: let $v$ go through all vertices and add up what s
 
 *Source: Leonhard Euler, "Solution of a problem in the geometry of position", English translation by Michael Behrend, cantab.net, Maze texts, sections 16 and 17, read on 31 December 2026.*
 
-**Two people and one method.** Václav Havel published the method with the largest number in 1955, in Czech, in a journal of Prague. His article has four pages and is called "A remark on the existence of finite graphs". S. L. Hakimi found the same rule and published it in 1962, in English, in a journal for applied mathematics. Today it has both names. Each step makes the list shorter by one number, so even a long list is decided after a few minutes with a pencil.
+**Two people and one method.** Václav Havel published the method with the largest number in 1955, in Czech, in a journal of Prague. His article has four pages and is called "A remark on the existence of finite graphs". S. L. Hakimi found the same rule and published it in 1962, in English, in a journal for applied mathematics. Today it has both names.
 
 *Source: Czech Digital Mathematics Library, dml.cz, entry 108220, and Eric W. Weisstein, "Graphic Sequence", MathWorld, both read on 31 December 2026.*
