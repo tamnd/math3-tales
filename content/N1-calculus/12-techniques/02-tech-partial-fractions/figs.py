@@ -5,10 +5,10 @@ from sums import covered, first, low, pot, second
 TEXT = {
     'en': dict(depth='depth x, metres', rate='hours for a metre', whole='the slip', thumb='the thumb', left='what is left: (5x + 1)/(x + 2)', at='at x = 1: the number is 2',
                slip='the slip', minus='minus the piece 2/(x − 1)', cancel='x − 1 stands above and below', rest='one factor fewer', steps=['start at 1/x', '− 1/(x + 1)', '− 1/(x + 1)²', 'x = 1'],
-               split='zeros at −1 and 1', nosplit='no zero', frac='x²/(x² − 1)', pieces='the two pieces alone', gap='1 too low', far='x',
+               split='zeros at −1 and 1', nosplit='no zero', frac='x²/(x² − 1)', pieces='the two pieces alone', gap='1 missing', far='x',
                road={'top': ('Is the top of lower degree?', 'if not, divide first'), 'zero': ('Where is the bottom 0?', 'and how many times?'), 'one': ('once', 'one piece over x − r'), 'two': ('twice', 'over x − r and its square'),
                      'no': ('nowhere', 'the square stays whole'), 't1': ('ln', 'the number by covering'), 't2': ('ln and −1/(x − r)', 'a piece for each power'), 't3': ('ln and arctan', 'a number and x on top')},
-               titles=['Three curves from x = 1.4 to 4: the pieces 2/(x − 1) and 3/(x + 2) and above them their sum. The areas from 2 to 4 are shaded',
+               titles=['The curve of 3/(x + 2) and above it the curve of the slip. From 2 to 4 the band between them is the piece 2/(x − 1)',
                        'A fraction with a thumb on the factor x − 1, and the curve of (5x + 1)/(x + 2), which passes the height 2 at x = 1',
                        'Three boxes in a row: the slip, the slip without the first piece with x − 1 above and below, and 3/(x + 2)',
                        'A number line from 0 to 1. From 1 an arrow goes back by one half, and a second one by one quarter, to one quarter',
@@ -17,10 +17,10 @@ TEXT = {
                        'A path from the slip to three branches: a factor that stands once, a factor that stands twice, and a square without a zero']),
     'vi': dict(depth='độ sâu x, mét', rate='số giờ cho một mét', whole='tờ phiếu', thumb='ngón cái', left='phần còn lại: (5x + 1)/(x + 2)', at='tại x = 1: con số là 2',
                slip='tờ phiếu', minus='trừ đi mảnh 2/(x − 1)', cancel='x − 1 có ở tử và mẫu', rest='mẫu bớt một thừa số', steps=['bắt đầu từ 1/x', '− 1/(x + 1)', '− 1/(x + 1)²', 'x = 1'],
-               split='bằng 0 tại −1 và 1', nosplit='không bằng 0 ở đâu', frac='x²/(x² − 1)', pieces='chỉ hai mảnh', gap='thấp đi 1', far='x',
-               road={'top': ('Bậc của tử có nhỏ hơn không?', 'nếu không thì chia trước'), 'zero': ('Mẫu bằng 0 ở đâu?', 'và mấy lần?'), 'one': ('một lần', 'một mảnh trên x − r'), 'two': ('hai lần', 'trên x − r và bình phương'),
+               split='bằng 0 tại −1 và 1', nosplit='không bằng 0 ở đâu', frac='x²/(x² − 1)', pieces='chỉ hai mảnh', gap='thiếu 1', far='x',
+               road={'top': ('Bậc của tử có nhỏ hơn không?', 'nếu không thì chia trước'), 'zero': ('Mẫu bằng 0 ở đâu?', 'và mấy lần?'), 'one': ('một lần', 'một mảnh có mẫu x − r'), 'two': ('hai lần', 'mẫu x − r và (x − r)²'),
                      'no': ('không ở đâu', 'tam thức để nguyên'), 't1': ('ln', 'con số tìm bằng cách che'), 't2': ('ln và −1/(x − r)', 'mỗi lũy thừa một mảnh'), 't3': ('ln và arctan', 'tử có số và có cả x')},
-               titles=['Ba đường cong từ x = 1,4 đến 4: hai mảnh 2/(x − 1), 3/(x + 2) và tổng của chúng ở trên. Diện tích từ 2 đến 4 được tô màu',
+               titles=['Đường cong 3/(x + 2) và bên trên là đường cong của tờ phiếu. Từ 2 đến 4, dải nằm giữa hai đường là mảnh 2/(x − 1)',
                        'Một phân thức có ngón cái đè lên thừa số x − 1, và đường cong (5x + 1)/(x + 2) đi qua độ cao 2 tại x = 1',
                        'Ba ô xếp hàng ngang: tờ phiếu, tờ phiếu đã bớt mảnh đầu với x − 1 ở cả tử lẫn mẫu, và 3/(x + 2)',
                        'Trục số từ 0 đến 1. Từ 1 một mũi tên lùi một phần hai, mũi tên thứ hai lùi thêm một phần tư, dừng ở một phần tư',
@@ -56,19 +56,20 @@ def sums(t, num):
     x0, y0, u, v = 70, 285, 160, 50
     X, Y = lambda x: x0 + (x - 1) * u, lambda y: y0 - y * v
     axes(s, x0, y0, X(4.15), Y(4.5), [(X(i), i) for i in range(1, 5)], [(Y(i), i) for i in range(1, 5)], (t['depth'], t['rate']))
-    for f, c, o in ((pot, BLUE, .12), (first, ORANGE, .22), (second, GREY, .3)):
-        s.poly([(X(2), y0), *((X(2 + i / 30), Y(f(2 + i / 30))) for i in range(61)), (X(4), y0)], c, opacity=o)
-    for f, c, a in ((pot, BLUE, 1.7), (first, ORANGE, 1.45), (second, GREY, 1.1)):
+    low_edge = [(X(2 + i / 30), Y(second(2 + i / 30))) for i in range(61)]
+    s.poly([(X(2), y0), *low_edge, (X(4), y0)], GREY, opacity=.3)
+    s.poly([*((X(2 + i / 30), Y(pot(2 + i / 30))) for i in range(61)), *reversed(low_edge)], ORANGE, opacity=.25)
+    for f, c, a in ((pot, BLUE, 1.7), (second, GREY, 1.1)):
         s.curve([(X(a + (4 - a) * i / 80), Y(f(a + (4 - a) * i / 80))) for i in range(81)], c, 3)
     s.text(X(1.9), Y(3.6), t['whole'], at='start', bold=True)
     s.text(X(1.9), Y(3.6) + 21, '(5x + 1)/((x − 1)(x + 2))', at='start')
-    s.text(X(4) + 10, Y(first(4)) - 6, '2/(x − 1)', at='start', bold=True)
-    s.text(X(4) + 10, Y(second(4)) + 16, '3/(x + 2)', at='start', bold=True)
-    s.dot(X(3), Y(1.6), BLUE)
-    s.dot(X(3), Y(1), ORANGE)
-    s.dot(X(3), Y(.6), GREY)
-    for y, up in ((1.6, -9), (1, -9), (.6, 20)):
-        s.text(X(3), Y(y) + up, num(y), size=14, bold=True)
+    s.text(X(4) + 10, Y((pot(4) + second(4)) / 2) + 5, '2/(x − 1)', at='start', bold=True)
+    s.text(X(4) + 10, Y(second(4) / 2) + 5, '3/(x + 2)', at='start', bold=True)
+    s.size(X(3), Y(pot(3)), X(3), Y(second(3)))
+    s.size(X(3), Y(second(3)), X(3), y0)
+    s.text(X(3) + 10, Y(1.1) + 5, num(round(first(3), 1)), at='start', size=15, bold=True)
+    s.text(X(3) + 10, Y(.3) + 5, num(round(second(3), 1)), at='start', size=15, bold=True)
+    s.text(X(3), Y(pot(3)) - 12, num(round(pot(3), 1)), size=15, bold=True)
     return s
 
 
@@ -163,8 +164,8 @@ def far(t, num):
     for x in (3, 6):
         s.size(X(x), Y(low(x)), X(x), Y(low(x) - 1))
         s.text(X(x) + 10, Y(low(x) - .5) + 5, t['gap'], at='start', bold=True, size=15)
-    s.text(X(2), Y(2), t['frac'], at='start', size=18, bold=True)
-    s.text(X(7.9), Y(.12), t['pieces'], at='middle', size=15, bold=True)
+    s.text(X(2), Y(1.66), t['frac'], at='start', size=18, bold=True)
+    s.text(X(7.9), Y(.2), t['pieces'], at='middle', size=15, bold=True)
     return s
 
 
