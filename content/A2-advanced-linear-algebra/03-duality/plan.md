@@ -1,100 +1,65 @@
-# Plan: The Wall of Gauges
+# Plan of Chapter 3: The Wall of Gauges
 
-A2, Chapter 3, sections 3.1 to 3.7. This page is for writers. It tells the end.
+This plan is for writers. It is not in the books. The handbook text is Chapter 3 of A2, "Duality". The titles, the place and the guest come from the plan of the volume.
 
-| Line | Answer |
-| --- | --- |
-| Trouble | A wall with four hundred gauges. Each one shows one number, and nobody knows what of |
-| Clock | The gauge inspector reads the wall on Friday at noon. He takes away each gauge without a label, and each gauge that says only what others together say already |
-| Mystery | What does a gauge look at? And who reads the gauges? |
-| Low point | The end of 3.5. All labels are written, and now one can see that most of the gauges must go. Isolka asks how many will stay, and nobody can tell her |
-| Rescue | 3.6. Oliver counts behind the machine and Alice counts in front of it, and both get six. So there is no need to try the gauges one by one |
-| Tool | Do not ask the machine what it looks like. Ask what a gauge says about it |
-| Door riddle | It is printed over 3.1. The answer is a gauge, that is a linear functional. 3.6 answers it |
-| Way out | The wall has the gauges that it needs, thirteen of four hundred. One of them hangs behind the machine and shows what happens in front of it. The belts run backwards here |
+## What the tales share
 
-## The wall
+- **Place.** The deepest hall of the Dark Works has a wall with four hundred gauges for all the machines. In front of the wall stands the machine with two handles. A push is a pair of numbers: notches of the left handle, notches of the right handle. A pull back has a minus sign. Forty gauges of the wall belong to this machine, and number 19 is one of them.
+- **People.** Alice, Oliver, Professor Abel, and the meter reader. The meter reader has no name. He has a ladder, a lamp and a book, comes each evening, and is paid by the number.
+- **The words.** A push is a vector, a gauge is a linear functional, a rod is a basis vector (one pull of a rod moves both handles), a plate is a matrix, a recipe is a polynomial, the nailed gauge is the zero functional. The formal box uses the words of the handbook.
+- **Letters.** $V$ and $W$ are spaces, $v,u,w$ are pushes, $\varphi,\psi$ are gauges, $b_1,b_2$ are rods, $T$ is a machine. At the exit of a machine the numbers are called $p,q,r$.
 
-The wall has ten rows with forty gauges in each row. A gauge has a thin hand, and it can also stand left of nought. Behind each gauge is a chain on little wheels, and each dial of the machine pulls at its own place. So a gauge adds what the dials give it. The label is a strip of tin with one window for each dial. In the window stands what the gauge shows when this dial alone is on one.
+## The knowledge list
 
-| Machine | Dials | Gauges at the start | Gauges on Friday evening |
+| Section | Idea | Wrong belief | Scene |
 | --- | --- | --- | --- |
-| The oil pump, beside the wall, as high as a knee | 2, left and right | 24, one of them the big one | 2 |
-| The locked room | 3 | 16, and five of them have always shown nought | 3 |
-| Number Eight | 8 | 360 | 8 |
-| Together | 13 | 400 | 13 |
+| 3.1 | A linear functional gives one number to each vector and is fair to sums and to multiples | A gauge that shows 0 says that nothing happened | Gauge 19 shows 3, 3 and 0 for three pushes, and at 0 the hat of the professor falls off |
+| 3.1 | It is known by its values on the basis: a row of numbers | One must try all pushes | Alice pushes each handle alone by one notch |
+| 3.1 | A functional is a function on the space and not an arrow in it | The numbers 1 and 2 are the push (1, 2) | Half notches: the number of the push doubles, the number of the gauge halves. A price list and a basket |
+| 3.1 | Its picture is a stack of parallel lines, and pushes on one line look the same | It tells all pushes apart | The lines x + 2y = k |
+| 3.1 | Functionals can be added and scaled: the dual space | Only pushes make a space | Two hands wired to one dial; twice the gauge has lines twice as close |
+| 3.1 | Not each instrument is a functional | Each instrument with one number is one | x + 1, xy, the square of a value |
+| 3.1 | A functional that is not 0 takes each value, and its kernel has codimension 1 | | One line of silent pushes |
+| 3.2 | Coordinates are functionals: the dual basis | To find the amounts one must solve equations each time | Two rods, the handles stand at (3, 1), the reader calls 2 and -1 |
+| 3.2 | One for its own rod, 0 for the other; the lines run along the other rod | | Two pictures with lines |
+| 3.2 | The dual basis is the rows of the inverse matrix | | Rows times columns |
+| 3.2 | Each dual functional depends on the whole basis | The gauge of rod 1 belongs to rod 1 | Rod 2 is exchanged, and gauge 1 is wrong though nobody touched it |
+| 3.2 | Each functional is a mixture of them, so the dimensions are equal | | Gauge 19 is four times one and three times the other |
+| 3.2 | On an endless shelf the coefficient gauges are independent and do not span | It works for each space | The value at 1 looks at all coefficients |
+| 3.3 | A vector gives a number to each functional, so it is a functional on functionals | Only the gauge reads | The book lies on its side |
+| 3.3 | Different vectors are different readers | | Some gauge sees the difference |
+| 3.3 | In finite dimension each reader is a vector | There are more readers | A reader is known by its two answers for x and y |
+| 3.3 | V and its dual match only after a choice, V and the double dual without one | Same dimension means the same thing | Two clerks with different rods write different gauges for (1, 0) |
+| 3.3 | In infinite dimension the map is one to one and not onto | | A reader that shows 0 for each coefficient and 1 for their sum |
+| 3.4 | The annihilator is the space of the functionals that are 0 on a subspace | To describe a room one must go in | A shaft as narrow as a pencil, a room to let |
+| 3.4 | The dimensions add up to the dimension of the space | A larger room has a longer list | A table of rooms and lists |
+| 3.4 | The common zeros of the list are the room again | A list of zeros says nothing | Two planes meet in the shaft |
+| 3.4 | A gauge on the quotient is a gauge that is 0 on the room | | Two people use different places of one shadow |
+| 3.4 | The annihilator is not the orthogonal complement | It is the same as in A1 Chapter 10 | The line of (1, 1) on the clock with two hours |
+| 3.5 | The dual map takes a gauge at the exit to a gauge at the entrance | Backwards means undo | A belt, a cap, and a gauge that is y at the entrance |
+| 3.5 | Its matrix is the transpose | The transpose is only a game with rows | The row (1 0 -1) times the plate |
+| 3.5 | Two machines: the last one comes first on the way back | | The gauge at the end of two machines |
+| 3.5 | The gauges that come back as 0 are the annihilator of the image; T is onto when T' loses nothing | | The gauge 2p - q - 2r |
+| 3.5 | The dual of the derivative: the area comes back as a difference of two values | | A staircase and its steepness |
+| 3.6 | Row rank is column rank | Rows and columns are different things, so why should the counts agree | Oliver counts in front, the meter reader behind |
+| 3.6 | The rows are the gauges that come back; the rank of T' is the rank of T by two subtractions | It is a wonder of row operations | The belts |
+| 3.6 | The image of T' is the annihilator of the kernel, a test for mixtures of rows | | Can one still read x - y afterwards? |
+| 3.6 | Number Eight: 6 from the front and 6 from behind | | Eight dials before and after one beat |
+| 3.6 | Many gauges, few independent ones | Forty gauges say forty things | Forty gauges on two handles |
+| 3.7 | A room one dimension smaller is described by one gauge; m independent gauges take m dimensions, and a dependent one takes none | Each new reading helps | Lamps, one after the other, and a fourth lamp |
+| 3.7 | The Lagrange basis has the evaluations as its dual basis | Between the lamps anything can happen | Heights 1, 2, 5 |
+| 3.7 | Each functional is a mixture of the evaluations: Simpson's rule | Equal shares | Paint for a wall |
+| 3.7 | Exact up to degree 3, not for degree 4; many equal steps are not better | More lamps are always better | The curve that is 0 under each lamp |
 
-The big gauge shows the larger of the two dials of the pump. It goes on Wednesday, and Dunmirra hangs it over her bed. On Friday the cart takes 386 gauges.
+## The ends of the tales
 
-## The chain
-
-| When | Tale | What happens | Then |
-| --- | --- | --- | --- |
-| Wednesday morning | 3.1 One Gauge, One Number | Oliver wants to try each setting, and for Number Eight this takes a hundred and ninety years. Alice needs one try for each dial. But the big gauge, which the old foreman loved, gets a label that lies | so there are 399 labels in the evening, and oil runs over the floor |
-| Wednesday night | 3.2 One for Its Own, Nought for the Rest | The pump has a red and a green lever, and a red and a green gauge that count the pulls. Oliver makes the green lever lighter, and the red gauge goes wrong | so nobody touches a lever any more, and the inspector comes a day early |
-| Thursday morning | 3.3 Who Reads Whom? | The inspector has a book from the Office with the right number for each gauge, and it condemns one gauge. Oliver finds the pump inside the book | so the misprint is in the book, and the inspector asks about the room that nobody can enter |
-| Thursday noon | 3.4 A Room Described from Outside | Five gauges have shown nought for forty years. The inspector takes them for dead. Alice reads what the noughts say | so the room holds one shaft, and its belt runs behind the machines, where one has to crawl |
-| Thursday night | 3.5 The Belt Runs Backwards | Oliver crawls behind the oil mill to read a gauge, and Alice in front knows the number already. He sees that each belt also comes back | so a gauge behind is a gauge in front, and Isolka asks how many will stay |
-| Friday morning | 3.6 Six from Behind | One child counts behind Number Eight and one in front. One of them counts what is said, the other one what is forgotten | so the third line stands on the card, and the cart is loaded |
-| Friday noon until evening | 3.7 Three Lookouts | The inspector must know how much water the channel carries. Three depths are enough, but not in equal parts | so the meter goes too, and Dunmirra takes a thing out of her apron that has two ends for the ears |
-
-## Who finds what
-
-| Tale | Who finds the idea | Who is wrong |
-| --- | --- | --- |
-| 3.1 | Alice | Oliver, who wants to try everything, and then the label of the big gauge |
-| 3.2 | Oliver, on his stomach with a ruler | Oliver, who changed one thing and thought that he had changed one thing |
-| 3.3 | Oliver | The Office, for forty years |
-| 3.4 | Alice, with the labels of Isolka | The inspector, who takes a nought for nothing |
-| 3.5 | Oliver | Nobody. Oliver only works too much |
-| 3.6 | Both, one on each side | Everybody who thinks that rows and columns have nothing to do with each other |
-| 3.7 | Alice, with the rhyme of 3.2 | Oliver with the mean, and the inspector with him |
-
-## The line of the record card
-
-Alice writes it in 3.6, word for word:
-
-"Read backwards from the gauges, it is six as well"
-
-## The sign
-
-It is December. In 3.6 Oliver wants to tear a sheet off the calendar of the stoker, and the calendar has none to tear. It has a wire. Nobody follows the wire.
-
-## Things that must agree
-
-- The gauges of the pump that a tale names: number 7 has the label 1, 2. The red one has 1, −1. The green one has −1, 2. The condemned one, number 19, has 1, −2.
-- The red lever turns the dials by 2 and 1, the green one by 1 and 1. When Oliver has changed it, the green lever turns only the right dial, by 1. Then the red gauge needs the label ½, 0 and the green one −½, 1. On Wednesday night Oliver puts the green lever back.
-- Eight settings of Number Eight are read on Wednesday, and a ninth one as a test: 9 times 360 is 3,240 numbers. The dials are turned with one finger while the brake is on.
-- The book of the Office is the pump at 4 and 1. For number 19 it has 3 where it should have 2.
-- The gauges of the locked room that always show nought: 1, −1, 0 and 0, 1, −1 and 1, 0, −1 and 2, −1, −1 and 1, −2, 1. All three dials in the room hang on one shaft and turn together.
-- The oil mill stands behind the pump. It has the two dials of the pump in front and three pots behind: the first pot is left and right, the second one is two times right, the third one is left. A gauge with the label 1, 0, −1 behind has the label 0, 1 in front.
-- The sample in 3.6 has the rows 1, 2, 1 and 2, 4, 2 and 1, 1, 0. It forgets the setting 1, −1, 1, and it keeps two.
-- The channel is six paces wide. The depths are 1, 4 and 1. The mean gives 12, and the right answer is 18.
-- No number of the plate of Number Eight is printed, and no number of its dials. Chapter 4 chooses the plate. It makes one beat in this chapter, in 3.6, and never two in a row.
-- Euclid looks at the first dial of Number Eight longer than the others do. Nobody asks.
-- Nobody says "functional" before the professor does it at the end of 3.1.
-
-## New people
-
-| Person | Who |
+| Tale | Last question |
 | --- | --- |
-| Isolka | She wipes the glass of the gauges, from a ladder on wheels, and wishes each one good morning. The name comes from *sol*, to stand still. She knows how each hand trembles, and she does not know what any of them shows. On Friday she has thirteen left |
-| Irmirk | The gauge inspector. Hat, waistcoat, thin moustache, an exact person with a cold. The name comes from *mir*, mirror. He believes the book of the Office until Oliver finds the pump in it. He is not a bad man, and he takes the gauges away all the same |
-
-I looked for both names on 2026-12-29 in Wikidata and in Wikipedia and found no person and no figure of a story. The search engines were closed to me on this day, so this is weaker than the search for the names of Chapter 2.
-
-## Cards
-
-| Tale | Subjects |
-| --- | --- |
-| 3.1 | The word "functional"; Godfrey Hounsfield and the scanner |
-| 3.2 | Gibbs and his reciprocal systems, in a book that says "not published"; Leopold Kronecker, who ran a bank first |
-| 3.3 | Samuel Eilenberg, who had two collections; Jurij Vega, who paid a ducat for each error in his tables |
-| 3.4 | The void in the pyramid of Khufu; Inge Lehmann and the inner core of the Earth |
-| 3.5 | Seppo Linnainmaa and the reverse mode; the word "transposed" |
-| 3.6 | The word "rank"; the rank of the multiplication of three by three matrices |
-| 3.7 | Kepler and the wine barrels; Thomas Simpson, weaver |
-
-## The verse for the long song
-
-Each writer of a chapter gives one verse to the song of the volume. The one of this chapter stands in 3.7. It is about a gauge that hangs behind and speaks of what is in front.
+| 3.1 | Can one choose two gauges so that each looks for one thing only? |
+| 3.2 | A gauge gives a number to a push. Who gave the number: the gauge or the push? |
+| 3.3 | What do the gauges say that show nothing? |
+| 3.4 | What does a gauge at the far end of a machine look like at the entrance? |
+| 3.5 | Does one count the same number behind the wall as in front of it? |
+| 3.6 | How few places must one look at to know a whole curve? |
+| 3.7 | The workshop is open |
+| Workshop | Is there a part of a machine that never asks the other parts anything? |

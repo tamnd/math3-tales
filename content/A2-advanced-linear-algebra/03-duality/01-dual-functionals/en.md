@@ -1,243 +1,161 @@
 ---
-title: One Gauge, One Number
+title: The Push That Nobody Read
+form: 2
+quote: "Gauge 212 has shown 0 for thirty years. Either all is well in there, or gauge 212 has died. I have written down 0."
+by: "Remark in the book of the meter reader"
 ---
 
-::: riddle
-| You show me all, I say one thing,
-| one number and no more.
-| Hang up enough of us, and you
-| can read through any door.
+At the end of the deepest hall of the Dark Works stands a wall, and on the wall hang four hundred brass gauges. They belong to all the machines of the Works, and nobody can see them all at once, because the lamp shows about three steps and the wall is as high as a church. Every evening the meter reader comes with a ladder and a book. He climbs up, looks at a dial, says a number, writes it down, and climbs to the next one. He is paid by the number, so he doesn't waste words.
 
-*Chapter 3. The Wall of Gauges*
+In front of the wall stands a machine with two handles. Professor Abel had brought Alice and Oliver down to push it, and Oliver pushed. First he moved each handle one notch forward. Far up on his ladder the meter reader looked at gauge 19 and said "three". Then Oliver put the handles back and moved only the left one, by three notches. "Three," said the meter reader again. At last Oliver pushed the left handle two notches forward and pulled the right one back by one notch. The machine shook from top to bottom. Soot came down from the ceiling, and the professor's hat fell off and rolled under a boiler.
+
+"Zero," said the meter reader, and he wrote: *0, nothing happened*.
+
+Oliver looked at the hat, then at the gauge. How can a gauge miss a push that takes a professor's hat off? And what does it see, if it doesn't see that?
+
+## Only two pushes are needed
+
+A **push** is a pair of numbers: the notches of the left handle and the notches of the right handle, counted from the place where the handles rest. A pull back has a minus sign. So the third push was $(2,-1)$.
+
+![Figure 1. The machine with two handles and gauge 19 above it. Both handles stand one notch forward.](figs/01-en.svg)
+
+Alice wanted to know the rule of gauge 19, and she did not want to try all pushes, because there are too many. She tried the smallest ones. She pushed only the left handle, by one notch, and the gauge showed 1. She pushed only the right one, and it showed 2. From then on she calculated, and Oliver pushed and checked.
+
+| Push | How it is made | Alice calculates | Gauge 19 shows |
+|---|---|---:|---:|
+| $(1,1)$ | left once, right once | $1+2$ | 3 |
+| $(3,0)$ | left three times | $1+1+1$ | 3 |
+| $(2,-1)$ | left twice, right once back | $1+1-2$ | 0 |
+| $(2,2)$ | the push $(1,1)$ twice | $3+3$ | 6 |
+
+So the push $(x,y)$ makes the gauge show $x+2y$. Alice could know this from two pushes because the gauge has two good habits. If two pushes are joined into one, it shows the sum of the two readings. If a push is made $c$ times as large, the reading is $c$ times as large. Both habits belong to the way the gauge is built, and we take the word of the builder for it.
+
+An instrument with these two habits is called a **linear functional**. One writes it with a Greek letter, for example $\varphi$ (say "fee"). If $v$ is a push, then $\varphi(v)$ is the number that the gauge shows for it, and the habits are $\varphi(u+v)=\varphi(u)+\varphi(v)$ and $\varphi(cv)=c\,\varphi(v)$. Our gauge can be written with its two numbers in a row, and the row meets the push as in every matrix product:
+
+$$\varphi(x,y)=\begin{pmatrix}1&2\end{pmatrix}\begin{pmatrix}x\\y\end{pmatrix}=x+2y$$
+
+With ten handles it is the same. Push each handle alone by one notch, write the ten readings in a row, and you know what the gauge says about each push.
+
+## An arrow that isn't there
+
+Oliver had a piece of chalk. "The numbers are 1 and 2," he said. "So gauge 19 is the push $(1,2)$." He drew an arrow on the wall and wrote *19* beside it.
+
+Both are pairs of numbers, so it looks harmless. But a push is a thing that one can do. It moves handles. A gauge moves nothing. It is a question that waits for a push and then answers with a number. In other words, it is a function on the space of the pushes, and not one of the pushes.
+
+The professor showed the difference with a file. He filed new notches between the old ones on the right handle, so that this handle now has half notches. The machine is the same, and so are the pushes and the gauge. Only the counting is new. The push $(1,1)$ is now written $(1,2)$, because its one old notch on the right is two half notches. And gauge 19? A half notch on the right moves its hand by 1, no longer by 2. So its row is now $(1\ \ 1)$, and for our push it shows $1\cdot1+1\cdot2=3$, as before.
+
+![Figure 2. The same push and the same gauge, counted in whole notches and in half notches. On the right side the number of the push doubles and the number of the gauge halves.](figs/02-en.svg)
+
+Oliver's arrow would have become $(1,4)$ like all other pushes, for its right number would double. The number of the gauge became smaller. So the arrow and the gauge do not even stay together when somebody changes the scale. Whoever writes the weight in grams and no longer in kilos has a number a thousand times larger on the list, and the price for one gram is a thousand times smaller. The bill stays the same. A basket is a push, a price list is a gauge, and nobody has ever eaten a price list.
+
+## A gauge sees lines
+
+How should one draw a gauge, if not as an arrow? Mark all pushes for which gauge 19 shows 3. They are $(1,1)$, $(3,0)$, $(5,-1)$ and everything between, and they lie on the straight line $x+2y=3$. The pushes with the reading 2 lie on a second line, the ones with 0 on a third. All these lines are parallel, and the steps from one whole number to the next are equally wide. This stack of lines is the picture of the gauge. A push starts at $(0,0)$, and to read it, you count the lines that it crosses, backwards with a minus sign.
+
+![Figure 3. Gauge 19 as a stack of lines. The pushes (1, 1) and (3, 0) end on line 3. The push (2, −1) lies along line 0 and crosses nothing.](figs/03-en.svg)
+
+That explains the hat. The push $(2,-1)$ runs along line 0. It is a large push, but gauge 19 counts only crossed lines, and this push crosses none. It tells two pushes apart only when they end on different lines. For $(1,1)$ and $(3,0)$ it has the same number, and their difference is $(3,0)-(1,1)=(2,-1)$, the very push that it cannot see.
+
+The pushes with the reading 0 have a name that you know from linear maps: they are the **kernel** of $\varphi$. Here the kernel is a line in a plane. It loses one dimension, and it can't lose more, because all that the gauge can tell is one number. The other way round, a gauge that shows something else than 0 for at least one push can show each number. The push $(1,1)$ gives 3, so $\frac13$ of it gives 1, and $\frac73$ of it gives 7. Chapter 2 would say it so: the shadows that the pushes cast along the kernel are matched one to one with the numbers, so the kernel has **codimension 1**.
+
+::: {.verse}
+**Gauge Nineteen**
+
+| You may push with a roar, you may push with a shout,
+| You may shake all the soot from the wall:
+| If you push me along where my lines are laid out,
+| I shall say I saw nothing at all.
+|
+| But go over one line, just as soft as a mouse,
+| And my hand will move up by a one.
+| I can't say who you are, or describe you the house:
+| I can count, and with that I am done.
 :::
 
-::: sofar
-**The story so far.** Oliver and Alice spend the winter under the Valley of Engines, with a machine that has eight dials and that nobody has ever seen as a whole. On Tuesday evening they walked round its far end with a lamp. There hangs a wall with four hundred gauges. Each of them shows a number, and nobody knows what of.
+## The wall is a space too
+
+Behind the wall one can wire two gauges to one dial, and then the dial shows the sum of their readings. A gauge $\alpha$ that shows only the left handle, $x$, and a gauge $\beta$ that shows only the right one, $y$, become one that shows $x+y$. One can also gear a hand so that it turns twice as far. Such a new instrument has the two good habits again:
+
+$$(\varphi+\psi)(v)=\varphi(v)+\psi(v),\qquad (c\,\varphi)(v)=c\cdot\varphi(v)$$
+
+So gauges can be added and stretched, exactly what one asks of the things in a vector space. The zero of this space is a gauge whose hand is nailed at 0. All linear functionals on a space $V$ together form the **dual space** $V^{*}$ (say "V star"). For the machine with two handles it consists of all rows $(a\ \ b)$. Gauge 19 is $\alpha+2\beta$, one of its elements. It is a vector of $V^{*}$, and it is still no vector of $V$. "Dual" means "belonging to a pair": to each space of pushes belongs a space of gauges.
+
+![Figure 4. Left: x has upright lines, y has level lines, and the lines of the sum x + y run through the corners. Right: twice gauge 19 has its lines twice as close.](figs/04-en.svg)
+
+The right side of the picture has a small surprise. An arrow that is doubled gets longer. A gauge that is doubled gets denser: more lines, closer together, so that the same push crosses twice as many.
+
+## What may hang on the wall
+
+Oliver now found gauges everywhere, and he wanted to hang them all on the wall. The professor tested each one with the two habits.
+
+| Space | Instrument | A linear functional? |
+|---|---|---|
+| Pushes $(x,y)$ | $x+1$ | No. It shows 1 when nobody has pushed, and a double push does not double it |
+| Pushes $(x,y)$ | $xy$ | No. $(1,1)$ gives 1, and the double push $(2,2)$ gives 4 |
+| Recipes, that is polynomials such as $p=1+3t+2t^2$ | the value at one place, for example $p(2)=15$ | Yes. The value of a sum is the sum of the values |
+| Recipes | the area under the curve from 0 to 1 | Yes. Areas add up, below the axis with a minus sign |
+| Recipes | the square of the value at 0 | No. For $2p$ it is 4, for $p$ it is 1 |
+| Plates, that is square matrices | the trace, the sum on the diagonal | Yes |
+| Plates with two rows or more | the determinant | No. For $2$ rows, doubling the plate makes it four times as large |
+
+The numbers here come from a field $F$, and they may just as well be the hours of a clock with five hours, on which Chapter 1 showed that one can add, multiply and divide. A linear functional is always a linear map from $V$ to $F$. Only the picture with the equal steps needs the real numbers.
+
+You have also met gauges in disguise. Each equation of a linear system is a wish for a reading. "$x+2y=3$ and $x-y=0$" means: find the push for which gauge 19 shows 3 and another gauge shows 0. Each gauge allows one line. Where the lines cross, both are content.
+
+![Figure 5. Two gauges, two lines, one push. Gauge 19 shows 3 on one line, the gauge x − y shows 0 on the other, and they cross at (1, 1).](figs/05-en.svg)
+
+## The road so far
+
+![Figure 6. From a hat that fell off to a space of gauges.](figs/06-en.svg)
+
+The meter reader has listened to all this from his ladder. Under *0, nothing happened* he has crossed out two words. Now the book says: *0*. A gauge does not promise more than that.
+
+::: {.verse}
+**What the Zero Means**
+
+| It isn't "nothing there to see".
+| It isn't "all is well".
+| It's only: "Of the kind for me
+| There's nothing I can tell."
 :::
 
-At six in the morning Isolka wished four hundred gauges good morning, one after another, and by half past six she was done.
-
-She did it from a ladder on wheels. She said "Good morning", wiped the glass, and pushed herself on with one foot. The gauges hung in ten rows, with forty in each row, and in each of them a thin hand trembled in front of a number.
-
-"Do they answer?" asked Oliver. It was Wednesday, and he had not had breakfast yet.
-
-"They show a number," said Isolka. "At six in the morning that's more than most people do."
-
-"What of?" asked Alice.
-
-Isolka stopped the ladder. She was a small woman with a cloth in each pocket. In thirty years only one person had asked her this, and he was coming on Friday. She pointed with her chin to a sheet of paper on the brick.
-
-*To the Dark Works. On Friday at noon I shall read the wall. First: a gauge without a label comes down. Second: a gauge that says only what others say together comes down too. Irmirk, Inspector of Gauges.*
-
-"He comes each December," she said. "Up to now he only wanted to look. This is new." Then she wiped number 212, although it was clean.
-
-Under the ladder stood a box with labels, strips of tin with little windows in them. Twenty-four of the strips had two windows, sixteen had three, and three hundred and sixty had eight. All the windows were empty.
-
-"Somebody has thought about this," said Professor Abel, and he held a strip up to the lamp and looked through it. "And then he went home."
-
-## A hundred and ninety years
-
-Beside the wall stood an oil pump, painted red and as high as a knee. It had two dials, one on the left and one on the right. Twenty-four of the gauges belonged to it, and that was what the strips with two windows were for. Sixteen belonged to a room that was locked. All the rest, three hundred and sixty, belonged to Number Eight. The chains of the gauges ran into the wall through a pipe as thick as a calf, and what they did in there one could not see.
-
-"There's only one honest way," said Oliver. "We try everything. The dials of the pump go from nought to nine. Ten times ten, that's a hundred settings. I turn, Isolka reads out, Alice writes. We'll be done by lunch."
-
-"And Number Eight?" asked Dunmirra. She had come without a sound, as she always did.
-
-Oliver counted on his fingers, and then he counted on the wall, with chalk. Ten settings for the first dial, ten for the second one, and so on. A hundred million. If one took a minute for each, and one never slept.
-
-"A hundred and ninety years," he said.
-
-"Friday," said Dunmirra.
-
-So they began with the pump, because one has to begin with something. Oliver turned the right dial by one, and by one again, and Isolka called out twenty-four numbers each time. Alice soon had no room left on her sheet. So she picked out number 7, because she wanted to know at least one of them properly, and she wrote down only that.
-
-| Left | Right | Number 7 shows |
-| --- | --- | --- |
-| 0 | 0 | 0 |
-| 0 | 1 | 2 |
-| 0 | 2 | 4 |
-| 0 | 3 | 6 |
-| 1 | 0 | 1 |
-| 1 | 1 | 3 |
-| 1 | 2 | 5 |
-
-After the seventh line Oliver noticed something about the pencil. It was faster than Isolka.
-
-He put the left dial on three and the right one on two, without saying anything first.
-
-"Seven," said Alice.
-
-"Number 7," called Isolka from the ladder, "seven."
-
-"You can't know that," said Oliver. "We haven't had it yet."
-
-"But I know what one on the left is worth. It's worth one. And one on the right is worth two." Alice looked up. "Three of these and two of those. Three and four."
-
-"It could do something different at three and two. Just because it feels like it."
-
-"Then let's have a look whether it can," said Alice.
-
-Isolka thought about it for some time. Then she took a screwdriver from the pocket with the green cloth, said something quietly to number 7, and lifted it off the wall.
-
-![Figure 1. Wednesday, half past six. The two dials of the pump, the wall with its ten rows, and in the middle the big gauge.](figs/1-wall.svg)
-
-## Two tries
-
-Behind the glass there was a little chain. It ran over two wheels, a small one and one that was twice as large, and then it ran to the hand. The left dial turned the small wheel, and the right dial turned the large one. Each wheel pulled in its piece of the chain. The hand did not know who had pulled. It only showed how much was gone.
-
-"They don't bother each other," said Oliver. He turned the left dial back and forth and watched the large wheel, which stood still. "When the left one pulls, the right one doesn't even hear about it. And what's pulled in just adds up." He was quiet for a moment. "Then I don't need a hundred settings."
-
-"How many, then?" asked the professor.
-
-"Two. The left one alone on one, and the right one alone on one. After that it hasn't got anything new to say."
-
-They did it with all the gauges of the pump at once. Left alone, and Isolka called out her numbers. Right alone, and she called them out again. Alice scratched the first one into the left window of the strip and the second one into the right window. Number 7 got *1, 2*. There was one with *3, 0*, which did not care about the right dial at all. There was one with a minus, *3, −1*, where the right dial let the chain out again, and its hand could go to the left of nought.
-
-After twenty minutes twenty-three labels hung there. Isolka went along the row with her nose close to the tin. She had known them for thirty years, and now she was reading what they were called.
-
-"One is missing," she said.
-
-## The big one
-
-It hung in the middle of the wall, among the gauges of Number Eight, but its chain ran to the pump. It was as large as a tray, it had a brass rim with oak leaves, and one could read it from the stairs. Nobody had to explain whose it was. When Dunmirra's father was foreman here, he had looked at it each evening before he went home.
-
-"Left alone," called Oliver.
-
-"One," called Isolka.
-
-"Right alone."
-
-"One."
-
-"*One, one,*" said Alice, and she scratched it into the tin. "It shows both together." The label looked good under the oak leaves.
-
-"One more," said Oliver, "because it's so nice and large." And he put the left dial on three and the right dial on two.
-
-What will the big gauge show? The label says five. The play has this gauge too, and two others. Try it before you read on.
-
-::: {.play #fair-gauge}
-![](figs/play-still.svg)
-
-**What does the label say?** Turn the two dials of the pump and watch the gauge. Then fill in the two windows and hang the label up. Use as few settings as you can. One of the three gauges has no label at all, and then you must catch it: find a setting where your best label is wrong. On paper: a friend thinks of two numbers $a$ and $b$, you name a setting, and the friend tells you $a$ times left and $b$ times right together. How many questions do you need?
-:::
-
-Everybody looked up.
-
-It showed three.
-
-Oliver knocked on the glass. "We don't knock," said Isolka. He tried three and nought, and there it was three. He tried nought and two, and there it was two. Then he tried both at once, slowly, so that it could keep up. Three.
-
-"It's broken," he said.
-
-"It has never been broken," said Dunmirra.
-
-"No," said Alice. "Put both of them on four." It showed four. "It isn't adding. It shows the *larger* one." And because nobody said anything, she climbed up beside Isolka, and together they turned the thing round.
-
-There was no chain in it. There were two rods, one for the left dial and one for the right dial. They stood next to each other under a little plate, and the hand sat on the plate. The longer rod carried it. The other one stood below and touched nothing.
-
-![Figure 2. Left, number 7: both wheels pull on the same chain. Right, the big gauge: the longer rod carries the plate, and nobody hears about the shorter one. Both have three on the left and two on the right.](figs/2-inside.svg)
-
-"Three and two are one setting," said Alice. "Number 7 takes it apart, gives something to each half, and puts it together again. And it comes out right. The big one can't be taken apart. If I ask it for three and nought, and then for nought and two, and I add that up, I get five. And that's wrong."
-
-"Then we write something else into the windows," said Oliver. "*One, nought.* That gives three." He turned the dials to two and three. "No. That would be two, and it shows three. *Nought, one.* No. What do I write if I want to say 'the larger one'?"
-
-"There are two windows," said Alice. "And you need a number in each."
-
-He tried it with halves. Then he put down the strip.
-
-"First," read Isolka from her ladder, "a gauge without a label comes down."
-
-Dunmirra had stood there with her eyes shut all the time. "He used to say: when the big one is quiet, I can go home," she said.
-
-"There he was right," said Professor Abel. "If the larger one of the two is nought, then both are nought. For that question there is no better gauge on this wall. One only cannot do sums with it."
-
-Dunmirra took the screwdriver from Isolka and turned out the four screws herself. Behind the brass the wall was lighter, a round patch, as clean as on the day when it was built. She put the gauge under her arm.
-
-"Over my bed," she said. "It needn't do sums there."
-
-![Figure 3. Each dot is a setting of the pump. All settings for which number 7 shows the same lie on one straight line, and the lines have equal distances. The lines of the big gauge have a corner.](figs/3-lines.svg)
+One gauge is not enough to know a push. In the last picture, two were enough. But one had to look for the place where two slanting lines cross. Could one build the two gauges so cleverly that each looks for one thing only and leaves the other thing to its neighbour?
 
 ## The mathematical secret
 
-A setting of the pump is a vector $(x,y)$. A gauge makes one number out of it, $f(x,y)$. Number 7 is fair to sums, and to multiples as well:
+> **Linear functional.** Let $V$ be a vector space over a field $F$. A linear functional on $V$ is a linear map $\varphi:V\to F$. This means $\varphi(u+v)=\varphi(u)+\varphi(v)$ and $\varphi(cv)=c\,\varphi(v)$ for all $u,v$ in $V$ and all $c$ in $F$.
+>
+> **Dual space.** The linear functionals on $V$, with $(\varphi+\psi)(v)=\varphi(v)+\psi(v)$ and $(c\varphi)(v)=c\,\varphi(v)$, form a vector space over $F$. It is called the dual space $V^{*}$.
+>
+> **Rows.** On $F^n$ each linear functional has the form $\varphi(x_1,\dots,x_n)=a_1x_1+\dots+a_nx_n$. The number $a_j$ is the value of $\varphi$ on $e_j$, the vector with 1 in place $j$ and 0 elsewhere.
+>
+> **Kernel.** If $\varphi$ is not the zero functional, it takes each value in $F$, and $V/\ker\varphi\cong F$. So its kernel has codimension 1.
 
-$$f(\mathbf u+\mathbf v)=f(\mathbf u)+f(\mathbf v),\qquad f(c\,\mathbf u)=c\,f(\mathbf u)$$
+Read $\varphi:V\to F$ as "phi takes a vector and gives a number". $\ker\varphi$ is the set of all $v$ with $\varphi(v)=0$. The sign $V/\ker\varphi$ is the quotient space of Chapter 2, the space of the shadows along the kernel, and $\cong$ means that two spaces are matched one to one by a linear map.
 
-A function from a vector space to the numbers that keeps these two rules is called a **linear functional**. It is fixed by very little. Each setting is $x$ times $(1,0)$ and $y$ times $(0,1)$ together, and so
+## Alice's notebook
 
-$$f(x,y)=x\,f(1,0)+y\,f(0,1)$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Linear functional | A gauge that is fair to sums | To take one number out of a vector |
+| Row | One notch on each handle alone | To know a gauge from few tries |
+| Level lines | A stack of parallel lines | To see which pushes look the same |
+| Kernel | Push along line 0, and the hat falls off | To know what a gauge misses |
+| Dual space | Two gauges wired to one dial | To add and stretch gauges |
+| Function, not vector | Price list and basket | Not to mix up two spaces when the scale changes |
 
-The two windows of the label are $f(1,0)$ and $f(0,1)$. If the machine has eight dials, there are eight windows. The label is a row of numbers, and one multiplies it with the setting place by place.
+## Think about it
 
-The larger one of $x$ and $y$ is not linear. Nor is $x+y+1$, because it shows 1 when all is quiet, and a linear functional shows 0 there.
+1. A gauge shows 5 when only the left handle is pushed by one notch, and $-1$ when only the right one is. What does it show for $(2,3)$? Find a push that it does not see.
+2. Recipes $p$ of degree at most 2: which of these is a linear functional: $p(0)+p(1)$, or $p(0)\cdot p(1)$, or the highest value of $p$ between 0 and 1?
+3. Two gauges have the same line 0. One of them shows 3 for the push $(1,1)$ and the other shows 12. How are they related?
 
-One can add two gauges and double a gauge, and what comes out is again fair to sums. So all the linear functionals on a space $V$ are a vector space themselves. It is called the **dual space** and written $V^*$.
-
-Not all gauges look at dials. "What does this recipe give at noon?" is a linear functional on the recipes, and "how much steam has gone through in the whole day?" is another one.
-
-## Puzzles
-
-1. A gauge of the pump shows 3 when the left dial alone is on one, and 5 when the right dial alone is on one. What does it show at $(2,1)$? Name two settings where it shows 15.
-2. Oliver builds a gauge that shows "left and right together, and one more, to be on the safe side". Is it fair to sums?
-3. Isolka has lost a label. She remembers only that the gauge showed 5 at $(1,1)$ and 8 at $(2,1)$. What was on the label?
-
-::: answers
-**1.** It shows $2\cdot3+1\cdot5=11$. It shows 15 at $(5,0)$ and at $(0,3)$. **2.** No. It shows 2 at $(1,0)$ and 2 at $(0,1)$, but only 3 at $(1,1)$. One also sees it at once at $(0,0)$, where a fair gauge must show 0. **3.** One more on the left gives 3 more. So the left window says 3, and the right one says $5-3=2$.
+::: {.answers}
+**Answers.** 1. It shows $5\cdot2-1\cdot3=7$. The push $(1,5)$ gives $5-5=0$, and so does each multiple of it. 2. Only the first. The product is 1 for the recipe $p=1$ and 4 for $2p$. The highest value fails with $c=-1$: for $p=t$ it is 1, and for $-t$ it is 0 and not $-1$. 3. The second is four times the first. Subtract four times the first from the second. This new gauge shows 0 on line 0, and also for $(1,1)$, which is not on that line. Together these pushes make all pushes, so the new gauge is nailed at 0.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A test cannot show that a gauge is fair, neither two tries nor a hundred. It could still behave badly at the setting that nobody has tried. What makes Alice sure is the chain behind the glass. And we let the dials be better than dials are. On a real one, seven and five more is off the end of the scale. Here one can go on past nine and also to the left of nought, as one likes.
+**Who gave it the name?** A function that eats whole functions and gives back a number needed a name early in the twentieth century. The Italian Vito Volterra spoke of "functions of lines". MacTutor writes that the French mathematician Jacques Hadamard introduced the word *functional*, and that his lectures on the calculus of variations of 1910 helped to found functional analysis. Jeff Miller's collection of first uses is more careful. Maurice Fréchet, a student of Hadamard, gave his teacher the credit in 1906. But in the paper that he names, the word stands only as an adjective, in "opération fonctionnelle". So perhaps the student made the noun and was too polite to say so.
 
-## On the landing
-
-In the afternoon they did Number Eight. The brake stayed on, and with the brake on one can move a hand with one finger. First dial on one, all the others on nought. Isolka read out three hundred and sixty numbers. Then the second dial. The lamp went from hand to hand, and everybody wrote.
-
-After the eighth time all the windows were full. But Alice still wanted a ninth setting, a crooked one, in which each dial stood somewhere else. She had worked it out for all the gauges before. "In case there's another one like the big one among them," she said. There was none. That made three thousand two hundred and forty numbers, and Oliver's hand felt like somebody else's.
-
-Dunmirra had gone upstairs. One could hear a hammer, four times.
-
-Isolka sat on the lowest step of her ladder and hummed. She had put it together while she was reading out.
-
-::: verse
-| Turn every dial, one step alone,
-| and write down what you read.
-| A gauge that's fair to every sum
-| has told you all you need.
-:::
-
-"There are two that have a painted rim," she said then. "A red one and a green one. Here at the bottom, with the pump. I never knew why." She held up the lamp. The red one had the label *1, −1*, and the green one had *−1, 2*.
-
-"What do they want with a minus?" asked Oliver. He took a step closer, and his shoe made a sound that shoes do not make on a dry floor.
-
-It was oil. It came from under the pump, slowly and in no hurry, and it was already on its way to the stairs.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Where the word comes from · Functional**
-
-A function takes a number and gives a number. Around 1900 mathematicians needed a name for something that takes a whole function, a curve for example, and makes one number of it. Vito Volterra said "functions of other functions". That is correct, but one would not like to say it ten times in an hour. In 1910 Jacques Hadamard published lectures on the calculus of variations, and there the thing got a short name, *functional*. A whole branch of mathematics is called after it today. An adjective had become a noun, and it has kept its odd ending since.
-
-*Source: MacTutor History of Mathematics, "Jacques Hadamard", and J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", letter F.*
-:::
-
-::: card
-**Who was it? · The boy who jumped from haystacks**
-
-Godfrey Hounsfield grew up on a farm in Nottinghamshire. He jumped from the tops of haystacks with a glider that he had made himself, and once he almost blew himself up. Later he built computers for the firm EMI. In 1967, while he thought about how machines recognize patterns, he had the idea for the scanner that looks into a head without opening it. X-rays go through one thin slice in many directions, and each detector gives only a signal, no picture. The computer makes the picture, by solving a large number of equations with as many unknowns. In 1979 Hounsfield got the Nobel Prize for medicine, together with Allan Cormack.
-
-*Source: The Nobel Prize, "Godfrey N. Hounsfield, Biographical", and the press release of 1979.*
-:::
-
-::: links
-**Next tale:** 3.2, *One for Its Own, Nought for the Rest*, about a red lever, a green lever and a lot of oil.
-
-**Look back:** 2.6, *A Row of Halls*, where the lamp finds the wall. And A1 3.1, *The Box with Four Numbers*, where it was also enough to ask two arrows.
-
-**A postcard from the station P2** (Statistics): *"Dear Alice, our gauge shows the mean age of our visitors. It is fair to sums. The one next to it shows the age of the oldest one, and it is not. People prefer the second one. Edmund & Sons, Averages Branch."*
-
-**In the Math3 Handbook:** A2, section 3.1, definitions `def:dual-functional` and `def:dual-space`, examples `ex:dual-rows`, `ex:dual-evaluation` and `ex:dual-integral`.
-:::
+*Source: MacTutor History of Mathematics Archive, "Jacques Hadamard", and Jeff Miller and contributors, "Earliest Known Uses of Some of the Words of Mathematics (F)", same archive.*

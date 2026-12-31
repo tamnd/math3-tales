@@ -1,122 +1,173 @@
-"""The pictures of A2 3.1: the wall, the inside of two gauges, and the settings that look alike to a gauge."""
+"""The six pictures of A2 3.1: a machine with two handles, and a gauge drawn as a stack of lines."""
 from math import cos, radians, sin
 
-from kit import BLUE, GOLD, INK, PAPER, RED, WOOD, arrow, cat, line, person, save, text
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import GAUGE, read, times
 
-DARK, FLOOR, STEAM, IRON, BRICK, TIN = '#3f454d', '#2f343b', '#eef2f3', '#6d7680', '#5b463e', '#c9ced3'
-DUNMIRRA = ('clara', dict(h=158, coat='#4b5a52', hair='#3b3a36'))
-ISOLKA = ('nell', dict(h=126, coat='#7b5a74', hair='#5b4634'))
-IRMIRK = ('dealer', dict(coat='#3f4f5c', hair='#35302c'))
-
-
-def rect(x, y, w, h, c, extra=''):
-    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{c}" {extra}/>'
-
-
-def poly(pts, c, extra=''):
-    return '<path d="M'+' L'.join(f'{x:.1f} {y:.1f}' for x, y in pts)+f' Z" fill="{c}" {extra}/>'
-
-
-def dot(x, y, r, c, extra=''):
-    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{c}" {extra}/>'
-
-
-def minus(n):
-    return str(n).replace('-', '−')
-
-
-def gauge(x, y, r, n, rim=INK, lo=-10, hi=10, size=None, show=True):
-    """A gauge with a hand. Nought is at the top when lo = -hi."""
-    a = radians(-130+260*(n-lo)/(hi-lo))
-    b = [dot(x, y, r, PAPER, f'stroke="{rim}" stroke-width="{max(2, r*.12):.1f}"')]
-    b += [line(x+(r*.76)*sin(t), y-(r*.76)*cos(t), x+(r*.88)*sin(t), y-(r*.88)*cos(t), INK, 1.1) for t in (radians(-130+260*k/10) for k in range(11))]
-    b += [line(x, y, x+r*.7*sin(a), y-r*.7*cos(a), INK, max(2, r*.07)), dot(x, y, max(2.5, r*.09), INK)]
-    return b+([text(x, y+r*.68, minus(n), size or r*.5, INK, 'middle', 'font-weight="700"')] if show else [])
-
-
-def tin(x, y, row, w=34, h=30, size=20, c=INK):
-    """A label: a strip of tin with one window for each dial. (x, y) is the middle."""
-    n = len(row); x0 = x-n*w/2
-    b = [rect(x0-7, y-h/2-5, n*w+14, h+10, TIN, f'rx="4" stroke="{INK}" stroke-width="1.6"')]
-    for i, v in enumerate(row):
-        b += [rect(x0+i*w+3, y-h/2, w-6, h, PAPER, f'stroke="{INK}" stroke-width="1.2"'), text(x0+i*w+w/2, y+size*.35, minus(v), size, c)]
-    return b
+READER = ('officer', dict(coat='#4a5560', hair='#777777'))
+GREEN = '#398d76'
+TEXT = {
+    'en': dict(
+        gauge='gauge 19', shows='shows 3', left='left handle', right='right handle', whole='Counted in notches', half='Right handle in half notches',
+        thepush='the push', thegauge='the gauge', reading='reading', same='Adding two gauges', twice='Gauge 19 and twice gauge 19',
+        name='(1, 1)', other='(3, 0)', blind='(2, −1)', first='gauge 19 shows 3', second='x − y shows 0', cross='(1, 1)',
+        road=[('Two pushes', 'give the row (1 2)'), ('Fair to sums', 'a linear functional'), ('Not an arrow', 'a function on pushes'),
+              ('A stack of lines', 'crossed lines count'), ('Line 0', 'all it cannot see'), ('The dual space', 'gauges can be added')],
+        titles=['The machine with two handles, both one notch forward, and above it a dial whose hand stands at 3. The meter reader stands beside it',
+                'Two tables of numbers: the push (1, 1) and the row (1 2), then the push (1, 2) and the row (1 1). Both give 3',
+                'The parallel lines x + 2y = 0, 1, 2, 3, 4 with three arrows from the origin',
+                'Left the lines of x, of y and of x + y on one grid, right the lines of gauge 19 and between them the lines of twice gauge 19',
+                'The line x + 2y = 3 and the line x − y = 0 cross at (1, 1)',
+                'Six steps: two pushes, fair to sums, not an arrow, a stack of lines, line 0, the dual space']),
+    'vi': dict(
+        gauge='đồng hồ 19', shows='chỉ 3', left='tay gạt trái', right='tay gạt phải', whole='Đếm bằng nấc', half='Tay phải đếm bằng nửa nấc',
+        thepush='cú đẩy', thegauge='đồng hồ', reading='số chỉ', same='Cộng hai đồng hồ', twice='Đồng hồ 19 và gấp đôi nó',
+        name='(1; 1)', other='(3; 0)', blind='(2; −1)', first='đồng hồ 19 chỉ 3', second='x − y chỉ 0', cross='(1; 1)',
+        road=[('Hai cú đẩy', 'cho hàng số (1 2)'), ('Công bằng với tổng', 'phiếm hàm tuyến tính'), ('Không phải mũi tên', 'hàm số trên cú đẩy'),
+              ('Chồng đường thẳng', 'đếm đường bị cắt'), ('Đường số 0', 'mọi thứ nó bỏ sót'), ('Không gian đối ngẫu', 'đồng hồ cộng được')],
+        titles=['Cỗ máy có hai tay gạt cùng ở nấc 1, phía trên là mặt số có kim chỉ số 3. Bác ghi số đứng bên cạnh',
+                'Hai bảng số: cú đẩy (1; 1) với hàng (1 2), rồi cú đẩy (1; 2) với hàng (1 1). Cả hai đều cho 3',
+                'Các đường song song x + 2y = 0, 1, 2, 3, 4 và ba mũi tên từ gốc tọa độ',
+                'Bên trái là các đường của x, của y và của x + y trên cùng một lưới, bên phải là các đường của đồng hồ 19 và của đồng hồ gấp đôi',
+                'Đường thẳng x + 2y = 3 và đường thẳng x − y = 0 cắt nhau tại (1; 1)',
+                'Sáu bước: hai cú đẩy, công bằng với tổng, không phải mũi tên, chồng đường thẳng, đường số 0, không gian đối ngẫu']),
+}
 
 
-def oak(x, y, r):
-    return [f'<ellipse cx="{x+r*sin(t):.1f}" cy="{y-r*cos(t):.1f}" rx="7" ry="4" fill="{GOLD}" stroke="{INK}" stroke-width=".8" transform="rotate({k*30} {x+r*sin(t):.1f} {y-r*cos(t):.1f})"/>' for k, t in ((k, radians(30*k)) for k in range(12))]
+def ends(a, b, k, xs, ys):
+    """The two points where the line ax + by = k leaves the box."""
+    out = []
+    if b:
+        out += [(x, (k - a * x) / b) for x in xs]
+    if a:
+        out += [((k - b * y) / a, y) for y in ys]
+    inside = sorted({(round(x, 6), round(y, 6)) for x, y in out if xs[0] - 1e-9 <= x <= xs[1] + 1e-9 and ys[0] - 1e-9 <= y <= ys[1] + 1e-9})
+    return inside[0], inside[-1]
 
 
-if __name__ == '__main__':
-    # ---- 1: the wall
-    W, H, FL = 760, 430, 372
-    b = [rect(0, 0, W, H, BRICK), rect(0, FL, W, H-FL, FLOOR)]
-    b += [line(0, y, W, y, '#6a544a', 1.5) for y in range(20, FL, 20)]
-    P, X0, Y0, big = 14.4, 170, 40, (460, 124)
-    for r in range(10):
-        for c in range(40):
-            x, y = X0+P*c, Y0+22*r
-            if (x-big[0])**2+(y-big[1])**2 < 42**2:
-                continue
-            a = radians((c*47+r*83) % 260-130)
-            b += [dot(x, y, 5.9, PAPER, f'stroke="{INK}" stroke-width="1"'), line(x, y, x+4*sin(a), y-4*cos(a), INK, 1)]
-    b += gauge(*big, 27, 0, GOLD, 0, 9, show=False)+oak(*big, 32)
-    # the ladder on wheels with Isolka
-    b += [line(640, FL-8, 660, 150, WOOD, 6), line(690, FL-8, 676, 150, WOOD, 6)]+[line(641+i*2.9, FL-28-32*i, 689-i*2, FL-28-32*i, WOOD, 4) for i in range(6)]
-    b += [dot(640, FL-2, 6, INK), dot(690, FL-2, 6, INK), person(ISOLKA, 662, 246, .95, -1, 28)]
-    # the pump
-    b += [rect(36, 296, 116, 76, RED, f'rx="8" stroke="{INK}" stroke-width="3"')]+gauge(66, 332, 21, 0, INK, 0, 9, 13)+gauge(122, 332, 21, 0, INK, 0, 9, 13)
-    b += [f'<path d="M94 296 C94 268 130 262 168 262" fill="none" stroke="{IRON}" stroke-width="9"/>']
-    b += [person('oliver', 200, 404, 1.1, -1, 5), person('alice', 276, 404, 1.1, 1, 25), person('abel', 372, 406, 1.0, 1, 10), person(DUNMIRRA, 474, 406, .98, 1), cat(560, 406, .8)]
-    b += [rect(586, 384, 38, 22, WOOD, f'stroke="{INK}" stroke-width="1.6"'), rect(592, 374, 5, 14, TIN), rect(602, 371, 5, 16, TIN), rect(612, 375, 5, 12, TIN)]
-    save('1-wall.svg', W, H, b, 'A brick wall with ten rows of small gauges and one large gauge with oak leaves in the middle. Isolka stands on a ladder with wheels and wipes a glass. On the left is the red oil pump with two dials, and Oliver, Alice, Professor Abel, Dunmirra and the cat stand in front of the wall')
+def level(s, p, gauge, k, xs, ys, colour=BLUE, width=2, dash=''):
+    (x1, y1), (x2, y2) = ends(*gauge, k, xs, ys)
+    s.line(*p(x1, y1), *p(x2, y2), colour, width, dash)
+    return p(x2, y2)
 
-    # ---- 2: the inside of the two gauges, at the setting (3, 2)
-    W, H = 760, 420
-    b = [rect(0, 0, W, H, '#f6f1e3'), line(380, 20, 380, 400, '#cfc6ae', 2)]
-    b += gauge(190, 92, 72, 7, IRON, 0, 9, 28)
-    ring = f'stroke="{INK}" stroke-width="3"'
-    b += [line(190, 164, 190, 184, INK, 3)]
-    links = [(BLUE, 3), (RED, 4)]
-    x = 190-3.5*30+15
-    for c, n in links:
-        for _ in range(n):
-            b += [f'<ellipse cx="{x:.1f}" cy="196" rx="16" ry="9" fill="none" stroke="{c}" stroke-width="5"/>']
-            x += 30
-    b += [dot(104, 268, 22, '#dbe4f8', ring), dot(104, 268, 4, INK), dot(250, 268, 44, '#f7ddd0', ring), dot(250, 268, 4, INK)]
-    b += [line(104, 208, 104, 244, BLUE, 4), line(250, 208, 250, 222, RED, 4)]
-    b += [text(104, 344, '3 · 1 = 3', 24, BLUE), text(250, 344, '2 · 2 = 4', 24, RED), text(190, 392, '3 + 4 = 7', 28, INK, 'middle', 'font-weight="700"')]
-    b += oak(570, 92, 80)+gauge(570, 92, 72, 3, GOLD, 0, 9, 28)
-    u = 26
-    b += [line(570, 164, 570, 222, INK, 4), rect(490, 220, 160, 12, IRON, f'stroke="{INK}" stroke-width="2"'), rect(480, 232+3*u, 180, 10, INK)]
-    for x, n, c in ((524, 3, BLUE), (616, 2, RED)):
-        b += [rect(x-13, 232+(3-i)*u-u, 26, u, c, f'stroke="{PAPER}" stroke-width="2"') for i in range(n)]
-        b += [text(x, 344, str(n), 24, c)]
-    save('2-inside.svg', W, H, b, 'Left, the inside of number 7. A small wheel pulls three blue links and a large wheel pulls four red links, 3 + 4 = 7, and the hand is on 7. Right, the inside of the big gauge. A blue rod with three pieces carries a plate, a red rod with two pieces does not touch the plate, and the hand is on 3')
 
-    # ---- 3: the settings, and the ones that look alike
-    W, H, K = 760, 400, 32
-    b = []
-    for x0, big in ((48, False), (430, True)):
-        at = lambda x, y, x0=x0: (x0+K*x, 344-K*y)
-        b += [rect(x0-18, 36, 9*K+36, 9*K+38, '#f6f1e3')]
-        if not big:
-            for k in range(1, 27):
-                p = [(k-2*y, y) for y in (max(0, (k-9)/2), min(9, k/2))]
-                b += [line(*at(*p[0]), *at(*p[1]), RED if k == 7 else '#a9b3bd', 4 if k == 7 else 1.6)]
-            hot = [(1, 3), (3, 2), (5, 1), (7, 0)]
-        else:
-            for k in range(1, 10):
-                pts = [at(0, k), at(k, k), at(k, 0)]
-                b += ['<path d="M'+' L'.join(f'{u} {v}' for u, v in pts)+f'" fill="none" stroke="{RED if k == 3 else "#a9b3bd"}" stroke-width="{4 if k == 3 else 1.6}"/>']
-            hot = [(3, y) for y in range(4)]+[(x, 3) for x in range(3)]
-        b += [dot(*at(x, y), 3, IRON) for x in range(10) for y in range(10)]+[dot(*at(*p), 7.5, RED, f'stroke="{PAPER}" stroke-width="1.6"') for p in hot]
-        b += [text(at(x, 0)[0], 384, str(x), 15) for x in range(10)]+[text(x0-26, at(0, y)[1]+5, str(y), 15) for y in range(10)]
-        b += [text(x0+4.5*K, 26, '3' if big else '7', 22, RED, 'middle', 'font-weight="700"')]
-    save('3-lines.svg', W, H, b, 'Two fields with a hundred dots each. On the left straight lines at equal distances go through the dots, and the red line for the reading 7 goes through (1, 3), (3, 2), (5, 1) and (7, 0). On the right the lines have a corner, and the red line for the reading 3 goes from (0, 3) to (3, 3) and down to (3, 0)')
+def dial(s, x, y, r, shown, top, num):
+    """A brass gauge from 0 to top."""
+    s.add(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{SAND}" stroke="#a9873a" stroke-width="7"/>')
+    for k in range(top + 1):
+        a = radians(210 - 240 * k / top)
+        s.line(x + (r - 8) * cos(a), y - (r - 8) * sin(a), x + (r - 16) * cos(a), y - (r - 16) * sin(a), INK, 1.5)
+        s.text(x + (r - 28) * cos(a), y - (r - 28) * sin(a) + 5, num(k), size=14)
+    a = radians(210 - 240 * shown / top)
+    s.arrow(x, y, x + (r - 40) * cos(a), y - (r - 40) * sin(a), ORANGE, 4)
+    s.dot(x, y, INK, 5)
 
-    # ---- the play
-    W, H = 460, 230
-    b = [rect(0, 0, W, H, '#f6f1e3'), rect(24, 74, 176, 104, RED, f'rx="10" stroke="{INK}" stroke-width="3"')]+gauge(68, 126, 34, 3, INK, 0, 9, 18)+gauge(156, 126, 34, 2, INK, 0, 9, 18)
-    b += [arrow(208, 126, 254, 126, INK, 3, 12)]+gauge(340, 92, 70, 0, IRON, -9, 27, show=False)+[text(340, 142, '?', 30, INK, 'middle', 'font-weight="700"')]+tin(340, 200, ('?', '?'))
-    save('play-still.svg', W, H, b, 'The pump with its two dials on 3 and 2, an arrow to a gauge with a question mark, and a label with two windows and two question marks')
+
+def machine(t, num):
+    s = Sheet(700, 400)
+    s.line(20, 385, 680, 385, GREY, 2)
+    dial(s, 350, 98, 78, read(GAUGE, (1, 1)), 6, num)
+    s.text(446, 60, t['gauge'], at='start', bold=True)
+    s.text(446, 84, t['shows'], at='start')
+    s.line(350, 180, 350, 212, '#a9873a', 6)
+    s.rect(190, 212, 320, 173, SAND, INK, 2, r=10)
+    for x, name, colour in ((270, 'left', ORANGE), (430, 'right', ORANGE)):
+        s.line(x, 236, x, 336, INK, 6)
+        for k in range(-1, 3):
+            y = 311 - 25 * k
+            s.line(x + 10, y, x + 20, y, GREY, 2)
+            s.text(x + 28, y + 5, num(k), at='start', size=14)
+        s.rect(x - 22, 311 - 25 - 7, 44, 14, colour, INK, 1.5, r=6)
+        s.text(x, 368, t[name])
+    s.add(kit.person(READER, 590, 385, 1.0, -1, 40), kit.person('oliver', 110, 385, 1.0, 1, 20))
+    return s
+
+
+def scales(t, num):
+    s = Sheet(700, 250)
+    for x0, title, push, gauge in ((40, 'whole', (1, 1), GAUGE), (380, 'half', (1, 2), (1, 1))):
+        s.text(x0 + 140, 28, t[title], bold=True)
+        s.text(x0 + 46, 66, t['thegauge'])
+        s.matrix(x0, 118, [[num(a) for a in gauge]], w=44, fill=lambda i, j: (BLUE, .16))
+        s.text(x0 + 145, 66, t['thepush'])
+        s.matrix(x0 + 123, 96, [[num(a)] for a in push], w=44, fill=lambda i, j: (ORANGE, .2))
+        s.text(x0 + 200, 144, '=', size=20)
+        s.text(x0 + 247, 66, t['reading'])
+        s.cell(x0 + 223, 114, 48, 44, num(read(gauge, push)), SAND, 1, bold=True)
+        a, b, c, d = *gauge, *push
+        s.text(x0 + 140, 222, f'{a} · {c} + {b} · {d} = {read(gauge, push)}')
+    s.line(350, 20, 350, 230, GREY, 1.5, '5 5')
+    return s
+
+
+def stack(t, num):
+    s = Sheet(700, 400)
+    xs, ys = (-1, 5), (-1, 2)
+    p = s.plane(150, 260, 85, xs, ys, names=('x', 'y'), num=num)
+    for k in range(5):
+        x, y = level(s, p, GAUGE, k, xs, (-1.35, 2.35), BLUE, 3 if k == 0 else 2)
+        s.text(x + 8, y + (18 if k < 4 else 6), num(k), size=16, bold=True, at='start')
+    s.arrow(*p(0, 0), *p(1, 1), ORANGE, 4)
+    s.arrow(*p(0, 0), *p(3, 0), ORANGE, 4)
+    s.arrow(*p(0, 0), *p(2, -1), GREEN, 4)
+    for (x, y), key, dx, dy in (((1, 1), 'name', 14, -10), ((3, 0), 'other', 14, -12), ((2, -1), 'blind', -46, 20)):
+        a, b = p(x, y)
+        wide = 7.4 * len(t[key])
+        s.rect(a + dx - 4, b + dy - 15, wide, 21, '#fff', opacity=.85)
+        s.text(a + dx, b + dy, t[key], at='start', bold=True)
+    s.text(20, 26, t['gauge'] + ': x + 2y', at='start', bold=True)
+    return s
+
+
+def together(t, num):
+    s = Sheet(700, 370)
+    s.text(175, 26, t['same'], bold=True)
+    s.text(525, 26, t['twice'], bold=True)
+    box = ((0, 3), (0, 3))
+    p = s.plane(50, 300, 78, *box, grid=False, num=num)
+    for k in range(1, 4):
+        level(s, p, (1, 0), k, *box, BLUE, 1.5)
+        level(s, p, (0, 1), k, *box, GREEN, 1.5)
+    for k in range(1, 6):
+        level(s, p, (1, 1), k, *box, ORANGE, 3)
+    for y0, colour, name in ((345, BLUE, 'x'), (345, GREEN, 'y'), (345, ORANGE, 'x + y')):
+        x0 = {'x': 60, 'y': 130, 'x + y': 200}[name]
+        s.line(x0, y0, x0 + 24, y0, colour, 3)
+        s.text(x0 + 30, y0 + 5, name, at='start')
+    p = s.plane(400, 300, 78, *box, grid=False, num=num)
+    for k in range(1, 18):
+        level(s, p, times(2, GAUGE), k, *box, ORANGE, 1.5, '5 4') if k % 2 else level(s, p, GAUGE, k // 2, *box, BLUE, 2.5)
+    s.line(400, 345, 424, 345, BLUE, 3)
+    s.text(430, 350, 'x + 2y', at='start')
+    s.line(510, 345, 534, 345, ORANGE, 2, '5 4')
+    s.text(540, 350, '2x + 4y', at='start')
+    return s
+
+
+def crossing(t, num):
+    s = Sheet(700, 330)
+    xs, ys = (-1, 4), (-1, 2)
+    p = s.plane(190, 210, 80, xs, ys, names=('x', 'y'), num=num)
+    x, y = level(s, p, GAUGE, 3, xs, (-1, 2), BLUE, 3)
+    s.text(x - 60, y + 42, t['first'], at='start', bold=True)
+    x, y = level(s, p, (1, -1), 0, (-1, 2), (-1, 2.2), ORANGE, 3)
+    s.text(x + 10, y + 4, t['second'], at='start', bold=True)
+    a, b = p(1, 1)
+    s.dot(a, b, INK, 7)
+    s.text(a + 14, b - 6, t['cross'], at='start', bold=True)
+    return s
+
+
+def way(t, num):
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip((machine, scales, stack, together, crossing, way), t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)
