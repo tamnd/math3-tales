@@ -1,267 +1,177 @@
 ---
 title: Bảy ngọn đèn, tám cái móc
+form: 2
+quote: "Tôi đếm hai lần, và cả hai lần chỉ có mình tôi ngạc nhiên."
+by: "Oliver, ngày cuối tháng Mười"
 ---
 
-::: riddle
-| Đếm tôi theo những hàng ngang,
-| đếm theo cột dọc rõ ràng ghi sau.
-| Nếu hai con số khác nhau,
-| thì ai đó đã gục đầu ngủ quên.
+Cửa kho của sở cầu có hai ổ khóa, vì dân phố này tin rằng việc gì chỉ làm một lần thì mới xong một nửa. Mỗi năm, vào ngày cuối tháng Mười, mọi thứ sau cánh cửa ấy đều phải được đếm. Một người đi một vòng mà đếm, rồi một người khác lại đi một vòng nữa mà đếm, và cả hai con số được bỏ vào phong bì gửi lên tòa thị chính. Chẳng ai còn nhớ lệ ấy có từ đâu. Người ta chỉ gọi đó là Ngày đếm hai lần, và mặc quần áo cũ để làm cho xong.
 
-*Chương 1. Thị trấn đếm hai lần*
+Năm nay bà Brennisk cần người giúp. Bà là người coi cầu của thành phố, dáng to khỏe, quanh năm khoác áo đi mưa màu vàng xanh. Trước khi tin một tấm ván nào, bà phải gõ lên đó đã, và có người từng thấy bà gõ cả vào ổ bánh mì. Bà có bảy cây cầu phải trông, một cây búa, và không một chút kiên nhẫn nào với sổ sách. Thế là Alice và Oliver đến giúp. Giáo sư Abel cũng đến, vì nghe nói sẽ có súp.
+
+"Đèn trước," bà Brennisk nói. Bà chỉ lên tường, nơi có một dãy tám cái móc trống, rồi chỉ xuống sàn, nơi một đám đèn đứng lộn xộn như những vị khách chưa ai giới thiệu với ai.
+
+## Còn thừa một cái móc
+
+Alice nhặt một ngọn đèn dưới sàn, treo lên móc thứ nhất. Cô bé treo ngọn nữa lên móc thứ hai. Mỗi móc một ngọn, cô treo mãi cho tới khi dưới sàn chẳng còn ngọn nào.
+
+![Hình 1. Mỗi ngọn đèn có một cái móc riêng, và một cái móc không có đèn.](figs/01-vi.svg)
+
+Còn thừa một cái móc. Vậy là đèn ít hơn móc. Điều ấy chắc chắn không kém gì mọi điều chắc chắn khác trước bữa sáng, mà chưa ai phải nói ra một con số.
+
+Với tách và đĩa cũng làm được như thế, với mũ và đầu người cũng vậy. Ta ghép từng đôi, một thứ bên này với một thứ bên kia, rồi xem còn thừa gì. Nếu cả hai bên đều không thừa gì thì hai bên nhiều bằng nhau. Cách ghép mà mỗi thứ ở bên này có đúng một bạn ở bên kia, và ngược lại, gọi là một **song ánh**. Giữa những ngọn đèn và bảy cái móc đầu có một song ánh. Giữa những ngọn đèn và cả tám cái móc thì không.
+
+Oliver tưởng thế là xong việc. Nhưng tờ khai của tòa thị chính đâu có hỏi "Có đủ móc không?" Trên đó chỉ ghi "Đèn:", và sau hai chữ ấy là một ô nhỏ bỏ trống. Ô ấy đòi một con số.
+
+## Con số làm việc gì
+
+Alice cắt giấy làm thẻ, viết lên các thẻ $1$, $2$, $3$ và những số tiếp theo. Rồi cô đi dọc bức tường, buộc cho mỗi ngọn đèn một thẻ. Cô bắt đầu từ thẻ $1$, lấy thẻ lần lượt, không bỏ sót thẻ nào. Khi ngọn đèn nào cũng có thẻ, tấm thẻ cuối cùng mang số $7$.
+
+![Hình 2. Đếm những ngọn đèn là ghép chúng với các số từ 1 đến 7.](figs/02-vi.svg)
+
+Vẫn là trò treo đèn lúc nãy, chỉ khác là lần này móc làm bằng số. Đếm một đám đồ vật là ghép chúng với các số $1$, $2$, $3$ cho đến một số cuối cùng $n$. Các số ấy gộp lại có một cái tên ngắn: $[n]$ là tập hợp các số nguyên từ $1$ đến $n$, nên $[7]=\{1;2;3;4;5;6;7\}$. **Tập hợp** là một nhóm trong đó mỗi thứ chỉ có mặt một lần, và thứ tự không quan trọng.
+
+Gọi $L$ là tập hợp những ngọn đèn, ta viết
+
+$$|L|=7$$
+
+và đọc là "số phần tử của $L$ bằng $7$". Hai vạch đứng ấy hỏi: "Có bao nhiêu?" Một bức tường trống không cần thẻ nào cả, nên số phần tử là số $0$.
+
+## Oliver tìm ra ngọn đèn thứ tám
+
+Giờ đến lượt đếm thứ hai, và là lượt của Oliver. Cuối kho rất tối. Cậu bèn gỡ ngọn đèn đầu tiên khỏi móc, thắp lên rồi cầm theo để soi. "Một," cậu nói với ngọn đèn trong tay, vì bắt đầu từ ngọn ấy thì mới công bằng. Rồi cậu đi dọc tường mà đếm những ngọn còn lại: hai, ba, bốn, năm, sáu, bảy. Đi hết một vòng, cậu quay về, treo ngọn đèn lên móc cũ, lùi lại một bước để ngắm cả dãy, và thấy ở đó có một ngọn đèn đang treo. "Tám," Oliver nói, rồi ghi số ấy vào ô.
+
+Kết quả trông thật đẹp. Tám cái móc, tám ngọn đèn. Chỉ có cái móc trống là không chịu khớp, và Oliver nhìn cái móc ấy một hồi lâu, mong sao đừng thấy nữa.
+
+::: {.verse}
+**Ngọn đèn thứ tám**
+
+| Cầm đèn đi đếm đèn,
+| Đèn cầm tay: số một.
+| Thêm sáu ngọn trên tường
+| Thành bảy, không bỏ sót.
+|
+| Treo đèn về móc cũ,
+| Quay lại thấy đèn treo.
+| "Tám!" Cậu reo rồi viết,
+| Móc trống đứng nhìn theo.
 :::
 
-::: sofar
-**Chuyện đã qua.** Hôm thứ Bảy, mười hai quả chuông ở vùng Đồi Chuông cùng ngân lên một lúc, và từ đỉnh đồi Oliver và Alice nhìn thấy biển. Giữa biển có một thị trấn nằm trên nhiều hòn đảo, cầu nhiều đến mức đếm không xuể. Chuyến tàu cuối mang tới một tấm bưu thiếp. Người gửi hỏi hai anh em có đi qua được bảy cây cầu cổ, mỗi cây đúng một lần hay không. Hôm nay là thứ Hai đầu tiên của tháng Tám, và phà sắp cập bến.
+Giáo sư Abel xin đứng ra phân xử bằng những tấm thẻ của Alice. Ông buộc cho mỗi ngọn đèn đúng một thẻ, rất cẩn thận, vậy mà thẻ cuối cùng của ông cũng mang số $8$. Mọi người đã bắt đầu lo, cho tới khi Alice cúi nhìn xuống gầm ghế. Thẻ số $5$ rơi ở đó, và giáo sư đã đi từ $4$ sang $6$ mà không hay.
+
+Vậy số cuối cùng chưa chắc đã là câu trả lời. Phải ghép cho đúng, mà ghép thì có bốn cách sai, hai cách về phía đèn và hai cách về phía số.
+
+| Sai ở đâu | Số cuối cùng | Chuyện đã xảy ra với bảy ngọn đèn |
+|---|---:|---|
+| Một ngọn đèn nhận hai số | 8 | Đèn của Oliver vừa là đầu vừa là cuối |
+| Một số bị bỏ qua | 8 | Thẻ số 5 nằm dưới gầm ghế |
+| Một ngọn đèn không có số | 6 | Ngọn ấy đứng khuất sau cánh cửa |
+| Hai ngọn đèn chung một số | 6 | Chúng treo sát nhau trong chỗ tối |
+
+![Hình 3. Hai lần đếm ra 8. Ở trên, một ngọn đèn có hai thẻ. Ở dưới, thiếu mất một thẻ.](figs/03-vi.svg)
+
+## Bắt đầu từ đâu có quan trọng không?
+
+Oliver đếm lại lần nữa, không cầm đèn. Lần này cậu bắt đầu từ phía cửa sổ, muốn nhảy tới ngọn nào thì nhảy, nhưng cho mỗi ngọn một số và không bỏ qua số nào. Cậu dừng ở số $7$.
+
+Ai cũng hài lòng, trừ Alice. Cô đi từ trái sang phải, còn Oliver thì nhảy tới nhảy lui, nên gần như ngọn đèn nào cũng mang một số của cô và một số khác của cậu. Vì sao hai người lại phải dừng ở cùng một số? Cả Ngày đếm hai lần đều dựa vào điều đó, vậy mà xưa nay chưa ai hỏi.
+
+Cô thử với bốn ngọn đèn. Thẻ của cô treo theo thứ tự $1$, $2$, $3$, $4$. Thẻ của Oliver treo theo thứ tự $3$, $1$, $4$, $2$. Rồi cô cho hai tấm thẻ của Oliver đổi chỗ, sao cho thẻ $1$ của cậu về đúng ngọn đèn mang số $1$ của cô. Sau đó cô làm như vậy với số $2$, rồi với số $3$.
+
+![Hình 4. Thẻ của Oliver đổi chỗ, mỗi lần hai tấm, cho tới khi treo y như thẻ của Alice. Không thêm thẻ nào, cũng không bớt thẻ nào.](figs/04-vi.svg)
+
+Hai tấm thẻ đổi chỗ cho nhau thì không có thẻ mới nào vào, cũng không có thẻ nào ra. Sau lần đổi cuối, mỗi ngọn đèn mang cùng một số ở cả hai người. Vậy thẻ của hai người là như nhau, và số cuối cùng cũng như nhau. Bảy ngọn đèn hay bảy nghìn ngọn đều làm được như thế. Thế nhỡ Oliver đếm đúng cả mà vẫn có nhiều hơn Alice một thẻ thì sao? Các thẻ từ $1$ đến $7$ của cậu lần lượt về những ngọn đèn có thẻ của cô. Khi ấy đèn đã hết, và thẻ số $8$ của cậu không còn chỗ nào để treo. Nếu người có nhiều hơn là Alice thì cũng lý lẽ ấy, chỉ đổi tên hai người.
+
+Bởi vậy mỗi tập hợp chỉ có một số, dù ai đếm và dù bắt đầu từ đâu.
+
+## Từ tấm ván 15 đến tấm ván 40
+
+Bà Brennisk nãy giờ không nghe. Bà ở ngoài kia gõ ván. "Ván trên cây cầu dài có đánh số," bà nói, "và từ số $15$ đến số $40$ thì gõ nghe mục cả. Bà cần bao nhiêu tấm mới?"
+
+"Bốn mươi trừ mười lăm," Oliver đáp. "Hai mươi lăm ạ."
+
+Alice thử một đoạn ngắn trước. Ván $15$, $16$, $17$ là ba tấm, mà $17-15$ chỉ bằng $2$. Rồi cô làm như đã làm với đèn: cho mỗi tấm ván một số mới, bắt đầu từ $1$. Cô lấy số cũ trừ đi $14$. Ván $15$ thành $1$, ván $16$ thành $2$, và ván $40$ thành $26$.
+
+![Hình 5. Trừ mỗi số đi 14, các tấm ván từ 15 đến 40 được ghép với các số từ 1 đến 26.](figs/05-vi.svg)
+
+Bà Brennisk cần $26$ tấm. Nói chung, nếu $a$ không lớn hơn $b$ thì từ $a$ đến $b$ có
+
+$$b-a+1$$
+
+số nguyên. Con số $25$ của Oliver không phải là vô nghĩa. Đó là số bước chân phải đi từ tấm ván $15$ đến tấm ván $40$. Cậu đã đếm bước chân, trong khi người ta hỏi về ván.
+
+Trên cầu, cách bốn tấm lại có một tấm sơn trắng, để ban đêm người ta nhìn ra mép cầu. Đó là các tấm $15$, $20$, $25$, $30$, $35$ và $40$. Chia mỗi số cho $5$, ta ghép được chúng với các số từ $3$ đến $8$. Vậy trong đám ván mục có $8-3+1=6$ tấm trắng.
+
+## Cây cọc ở cuối
+
+Việc tiếp theo là hàng lan can. Lan can dài $30$ mét, cứ $3$ mét có một cây cọc, và hai đầu đều phải có cọc. "Ba mươi chia ba," Oliver nói, lần này thận trọng hơn, và cậu vẽ thử mấy đoạn ngắn trước khi nói tiếp.
+
+| Chiều dài lan can | 3 m | 6 m | 9 m | 30 m |
+|---|---:|---:|---:|---:|
+| Số khoảng giữa các cọc | 1 | 2 | 3 | 10 |
+| Số cọc | 2 | 3 | 4 | 11 |
+
+Phép chia đếm các khoảng. Hãy ghép mỗi khoảng với cây cọc ở ngay bên trái. Khoảng nào cũng có cọc, còn cây cọc cuối cùng bên phải thì không có khoảng nào.
+
+![Hình 6. Mỗi khoảng ghép với cây cọc bên trái. Còn thừa một cây, nên 10 khoảng cần 11 cọc.](figs/06-vi.svg)
+
+Lại đúng như bức tường có những cái móc: ghép đôi từ đầu đến cuối, và cuối cùng thừa ra một. Với $30$ mét thì có $10$ khoảng và $11$ cây cọc.
+
+## Con đường đã đi
+
+![Hình 7. Từ ghép đôi đến phép đếm, rồi đến những chỗ phải cộng thêm một.](figs/07-vi.svg)
+
+Trong ô của tờ khai giờ có hai con số, số $7$ của Alice và số $7$ của Oliver. Alice ghim những tấm thẻ lên tường để dành cho năm sau, kèm theo mấy dòng về những điều học được trong buổi sáng:
+
+::: {.verse}
+**Lời những tấm thẻ**
+
+| Mỗi đèn một thẻ mà thôi,
+| Thẻ đi lần lượt, chớ rơi tấm nào.
+| Đếm xuôi đếm ngược ra sao,
+| Vẫn về một số, khác nào được đâu.
+| Khoảng nào cũng có cọc đầu,
+| Dư ra một cọc đứng sau cuối hàng.
 :::
 
-Oliver định làm thị trưởng xong trước bữa trưa.
-
-Cậu đi đôi giày tốt nhất. Suốt đêm trên phà cậu ngủ với tấm bưu thiếp giấu trong ngực áo, và khi phà va nhẹ vào Đảo Chợ, cậu là người thứ hai nhảy qua lan can. Con mèo là người thứ nhất.
-
-"Bảy cây cầu," Oliver nói. "Cây nào cũng đi một lần, không cây nào đi hai lần. Mất bao lâu đâu?"
-
-Ở bến có một tấm bảng, trên bảng dán một tờ cáo thị đóng dấu đỏ.
-
-> **Ai đi qua cả bảy cây cầu của khu phố cổ mà không đi cây nào hai lần thì được làm thị trưởng một ngày trong lễ hội tháng Mười Một.**
->
-> *Ký thay thị trưởng, hiện đang đi dạo.*
-
-Bên dưới, người ta viết bút chì những dòng nho nhỏ. *Sót một cây. Sót một cây. Sót hai cây, nhưng hôm ấy có sương mù. Sót một cây và gặp vợ tôi.* Những dòng cũ nhất đã mờ đến mức chỉ còn đọc được mỗi chữ *sót*.
-
-Giáo sư Abel đọc tấm bảng từ trên xuống dưới, đọc cả phần bút chì. "Thị trưởng đi dạo lâu chưa bác?" ông hỏi người đang giữ dây phà.
-
-"Một trăm năm," người ấy đáp. "Tính đến tháng Mười Một."
-
-## Cuộc đi dạo đựng trong túi giấy
-
-Cạnh tấm bảng là một quầy hàng của Edmund & Sons, chi nhánh Lát Đường. Quầy bán những cuộc đi dạo. Mỗi cuộc đi dạo đựng trong một túi giấy, và trong túi có bảy quả óc chó.
-
-"Qua mỗi cây cầu cậu ăn một quả," ông Edmund ở quầy nói. "Đi hết các cây cầu thì túi rỗng. Chúng tôi nhận lại túi rỗng."
-
-"Bác đã nhận lại được bao nhiêu cái rồi ạ?" Alice hỏi.
-
-"Chưa cái nào," Edmund nói. "Nhưng chỗ để thì chúng tôi vẫn dành sẵn."
-
-Oliver cầm một túi rồi đi. Alice ngồi xuống cọc buộc thuyền và vẽ thị trấn. Khu phố cổ có bốn phần, giữa các phần đều là nước. Nằm giữa là Đảo Chợ. Từ đó có hai cây cầu sang Bờ Trên và hai cây sang Bờ Dưới. Đảo Vườn thì có một cây cầu sang mỗi phần trong ba phần còn lại.
-
-Hai cộng hai cộng ba. "Bảy," Alice nói với con mèo.
-
-![Hình 1. Khu phố cổ với bảy cây cầu: Đảo Chợ bên trái, Đảo Vườn bên phải, Bờ Trên và Bờ Dưới.](figs/1-town.svg)
-
-Oliver sang Bờ Trên bằng cây cầu này rồi về bằng cây cầu kia. Với Bờ Dưới cậu cũng làm thế. Cậu sang Đảo Vườn, rồi từ đó lên Bờ Trên. Cậu đã ăn sáu quả óc chó và đang rất vui.
-
-Rồi cậu đứng lại. Cả ba cây cầu của Bờ Trên đều đã gặp cậu rồi. Trong túi còn một quả óc chó, và ở phía bên kia thị trấn có một cây cầu chưa gặp cậu lần nào.
-
-"Anh bắt đầu sai chỗ," cậu nói khi quay về. "Phải bắt đầu từ Đảo Vườn."
-
-Cậu bắt đầu từ Đảo Vườn. Một tiếng sau cậu đứng ở Bờ Dưới, và cả ba cây cầu của Bờ Dưới đều đã gặp cậu. Trong túi còn một quả óc chó.
-
-![Hình 2. Hai cuộc đi dạo ngày thứ Hai. Các số cho biết thứ tự những cây cầu đã đi. Trên mỗi hình có một cây cầu mang quả óc chó và không có số.](figs/1-walks.svg)
-
-Sau lưng cậu có tiếng gõ lên gỗ. *Cốc. Cốc. Cốc.*
-
-"Còn một quả hả?" một giọng nói cất lên. "Lúc nào cũng còn một. Hôm nào xui thì hai."
-
-Đó là một người nhỏ bé, nhanh nhẹn, mặc áo dầu màu vàng xanh và đội mũ vải dầu. Trời không một gợn mây và nóng như trong lò bánh. Tay người ấy cầm một cái búa. Trước khi đặt chân lên tấm ván nào, người ấy gõ vào nó rồi nghe nó trả lời.
-
-"Sao bác biết là còn một?" Oliver hỏi. "Cháu đã nói gì đâu."
-
-"Vì cậu đang nhìn vào túi," người ấy nói. "Ai có túi rỗng thì đã nhìn tôi."
-
-## Bản danh sách
-
-Đó là bà Brennisk, người trông coi các cây cầu, và bà dẫn cả nhóm về kho của mình. Dọc đường bà gõ bốn mươi mốt tấm ván, và vừa ý ba mươi chín tấm.
-
-"Ngày nào cậu cũng được thử," bà bảo Oliver. "Cầu có người đi thì mới tốt. Nhưng tôi đang cần hai người biết đếm."
-
-"Ai mà chẳng biết đếm ạ," Oliver nói.
-
-"Ở đây ai cũng biết trước phải ra bao nhiêu," Brennisk nói. "Thế là nó ra đúng bấy nhiêu."
-
-Trưa thứ Bảy, tòa thị chính cần bản danh sách hằng năm ghi mọi thứ trong thị trấn. Với bản danh sách ấy, thị trấn có một quy định. Thứ gì cũng phải đếm hai lần, và hai lần phải theo hai cách khác nhau, vì ai đã nhầm một lần thì lần sau sẽ nhầm y như thế. Có một năm họ chỉ đếm một lần. Họ trả tiền cho 400 tấm ván và nhận về 40 tấm.
-
-"Hai con số phải khớp nhau," Brennisk nói. "Lúc ấy tôi mới viết bằng mực. Hai mươi năm nay tôi chỉ mong có một cuốn sổ mà số nào cũng khớp."
-
-"Thế các số có khớp không ạ?" Alice hỏi.
-
-"Khớp hết, trừ một," Brennisk nói. Bà không nói số nào.
-
-## Tấm 15 đến tấm 40
-
-Nhưng trước đã có một việc gấp hơn. Đêm qua một chiếc sà lan không thắp đèn đã đâm vào cầu tàu cá. Ván trên cầu tàu được đánh số, từ bờ ra phía biển. Tấm số 14 vẫn còn, tấm số 41 cũng còn. Mọi tấm từ 15 đến 40 đều đã mất, kể cả 15 và 40. Bốn giờ chiều thuyền cá sẽ về.
-
-"Ván mới để ở nhà kho đầu kia đảo," Brennisk nói. "Xe đẩy cũng ở đó. Cậu chở về cho tôi mấy tấm?"
-
-Hãy dừng lại một chút và trả lời trước Oliver. Chỗ trống đầu tiên là số 15, chỗ trống cuối cùng là số 40. Phải xếp lên xe bao nhiêu tấm?
-
-"Bốn mươi trừ mười lăm," Oliver nói. "Hai mươi lăm." Cậu đã chạy đi rồi.
-
-Bốn giờ kém mười lăm cậu quay về, mặt đỏ gay, với hai mươi lăm tấm ván. Mọi người lát từng tấm một, Brennisk cầm búa đi theo sau. *Cốc,* tấm 38 đáp. *Cốc,* tấm 39 đáp. Rồi bà vung búa lần nữa, và chẳng có gì đáp lại, vì ở đó chẳng có gì.
-
-Qua lỗ hổng thấy một con cá nhỏ. Nó ngước lên, vẻ rất quan tâm. Euclid nhìn xuống, cũng rất quan tâm.
-
-![Hình 3. Bốn giờ kém mười lăm ở cầu tàu cá. Tấm ván số 41 vẫn còn. Xe đẩy đã hết ván.](figs/1-pier.svg)
-
-"Chắc có một tấm rơi dọc đường," Oliver nói.
-
-"Lúc anh về em đếm rồi," Alice nói. "Đúng hai mươi lăm."
-
-Không còn thời gian đi lấy thêm. Thuyền đã vào bến, và cả buổi chiều hôm ấy, giỏ cá trích nào cũng phải chuyền qua lỗ hổng, từ tay người này sang tay người kia. Người đứng ngay lỗ hổng là Oliver. Cuộc đi dạo thứ ba của cậu kết thúc trước khi bắt đầu.
-
-## Tấm đầu tiên mang số một
-
-Alice ngồi trên tấm ván 14, tay cầm bút chì. "Nhưng tại sao chứ?" cô nói. "Bốn mươi trừ mười lăm *đúng là* hai mươi lăm. Phép tính không sai."
-
-"Hai đứa đã đếm cái gì?" giáo sư hỏi. Ông đang cầm đuôi một con cá trích và có vẻ không hiểu vì sao mình lại cầm nó.
-
-"Đếm ván ạ."
-
-"Thật à?" giáo sư nói.
-
-Alice ngẫm nghĩ. Khi đếm, người ta chỉ tay vào từng thứ. Thứ đầu tiên là "một", thứ kế tiếp là "hai", cứ thế, mỗi thứ nhận đúng một số. Oliver chẳng chỉ tay vào cái gì cả. Cậu lấy hai con số sơn trên ván, mà những con số ấy bắt đầu từ bờ chứ đâu phải từ lỗ hổng.
-
-"Lỗ hổng bắt đầu ở 15," cô nói chậm rãi. "Vậy 15 phải được gọi là một. Còn 16 là hai."
-
-Cô viết thành hai hàng. Mười lăm đi với một, mười sáu đi với hai. Lần nào cũng phải trừ đi cùng một số, và số ấy không phải mười lăm. Nó là mười bốn, vì có mười bốn tấm ván vẫn còn nguyên.
-
-![Hình 4. Mỗi số sơn trên ván nhận một số đếm. Tấm đầu tiên nhận số một, và số nào cũng phải trừ đi 14.](figs/1-pairs.svg)
-
-"Còn bốn mươi," Alice nói, "là hai mươi sáu."
-
-"Nếu trừ đi mười lăm," Oliver nói vọng từ lỗ hổng, tay ôm một giỏ cá, "thì tấm đầu tiên lại mang số không." Cậu nghĩ thêm một lát. "Anh quên mất tấm số không. Anh chạy ngang qua nó mà không thấy."
-
-"Ai cũng quên cả," Brennisk nói. "Tôi thì cứ dặn hai mươi lăm tấm, thêm một tấm cho cá. Nhờ thế mà nhớ."
-
-## Cái móc thứ tám
-
-Buổi tối họ ngồi trong kho, ai cũng sặc mùi cá trích.
-
-Dọc tường có một thanh xà gắn móc, và trên móc treo những ngọn đèn cầu. Buổi sáng đèn được đem về lau. Chập tối đèn lại ra đi, mỗi cây cầu một ngọn.
-
-"Đếm chỗ này ghi vào danh sách giúp tôi," Brennisk nói. Bà nói hơi nhanh quá.
-
-Alice không đếm gì cả. Cô chỉ nhìn. Mỗi móc treo một ngọn đèn, và ở cuối thanh xà có một cái móc chẳng treo gì.
-
-"Thiếu một ngọn đèn rồi," Oliver nói.
-
-Họ mang đèn ra ngoài. Mỗi cây cầu nhận một ngọn, không cây nào tối, và không thừa ngọn đèn nào. Khi trở về, Oliver đi dọc thanh xà và xem từng cái móc. Cái cuối cùng không mới hơn những cái khác, và cũng nhẵn bóng y như thế.
-
-"Vậy là số đèn bằng số cầu," cậu nói, "còn số móc nhiều hơn số đèn một cái. Mà cháu chưa phải đọc con số nào."
-
-"Hay là tùy cách treo," Brennisk nói. "Tôi đã treo từ bên trái. Đã treo từ bên phải, treo theo cỡ, có lần còn nhắm mắt mà treo. Hai mươi năm rồi."
-
-![Hình 5. Những ngọn đèn cầu trên thanh xà. Cái móc cuối cùng cũng cũ như những cái khác.](figs/1-hooks.svg)
-
-"Không thể tùy cách treo được ạ," Alice nói. "Nếu thứ Ba đèn treo kín các móc, mà thứ Tư lại dư một móc, thì phải có một ngọn đèn biến mất. Thứ tự không quan trọng. Phải không ông?" Cô nhìn giáo sư.
-
-"Trong túi cháu có chiếc chìa khóa bạc," giáo sư nói. "Ở Vương quốc Vì Sao, nó nói gì về hai đống đồ?"
-
-"Rằng hai đống bằng nhau nếu ghép đôi được chúng," Oliver nói. "Một với một, không thừa bên nào."
-
-"Thế thì ổ khóa này đã mở từ lâu rồi," giáo sư nói. "Đếm cũng là việc ấy, chỉ có điều một trong hai đống làm bằng các con số."
-
-Brennisk cầm cuốn sổ và cây bút chì. *Đèn, đếm theo cầu: 7. Đèn, đếm theo móc: 8.* Bà nhìn hai dòng ấy và không cầm đến bút mực.
-
-"Mai đến lượt dây thừng," bà nói. "Thừa hai cuộn. Thế còn tệ hơn thiếu hai cuộn nhiều. Làm sao một cái kho lại có nhiều dây hơn số dây từng được làm ra?"
+"Giờ đến dây thừng," bà Brennisk nói, và đặt ngọn đèn xuống giữa hai cái kệ. Kệ trên có mấy cuộn dây, kệ dưới cũng có mấy cuộn. Oliver đếm kệ trên, Alice đếm kệ dưới, và Oliver sắp sửa cộng lại. Đúng lúc ấy cậu thấy một sợi dây dài, nửa nằm trên kệ trên, nửa nằm dưới kệ dưới. Sợi dây ấy thuộc về kệ nào? Truyện sau bắt đầu từ sợi dây đó.
 
 ## Bí mật toán học
 
-**Đếm** các phần tử của một tập hợp nghĩa là ghép đôi chúng với các số $1, 2, 3, \ldots, n$. Mỗi phần tử nhận đúng một số, và mỗi số thuộc về đúng một phần tử. Khi ấy $n$ là **số phần tử** của tập hợp, và với tập hợp $A$ ta viết $|A| = n$. Một cách ghép đôi như thế, không thừa bên nào, gọi là một **song ánh**.
+> **Định nghĩa.** Một **song ánh** giữa hai tập hợp $A$ và $B$ cho mỗi phần tử của $A$ một bạn ở trong $B$, sao cho mỗi phần tử của $B$ là bạn của đúng một phần tử của $A$.
+>
+> **Định nghĩa.** Đặt $[n]=\{1;2;\dots;n\}$ và $[0]=\varnothing$. Tập hợp $A$ có **$n$ phần tử**, viết là $|A|=n$, nếu có một song ánh giữa $[n]$ và $A$.
+>
+> **Mỗi tập hợp một số.** Nếu $|A|=m$ và $|A|=n$ thì $m=n$.
+>
+> **Nguyên lý ghép đôi.** Hai tập hợp hữu hạn có cùng số phần tử khi và chỉ khi giữa chúng có một song ánh.
+>
+> **Các số nguyên liên tiếp.** Nếu $a\le b$ thì có $b-a+1$ số nguyên $k$ thỏa mãn $a\le k\le b$.
 
-Câu chuyện dựa trên hai điều. Điều thứ nhất: $n$ không phụ thuộc vào thứ tự. Hôm nay đếm đúng theo cách này, ngày mai đếm đúng theo cách khác, ta vẫn được cùng một số. Điều thứ hai: hai tập hợp hữu hạn có cùng số phần tử khi và chỉ khi ghép đôi được chúng với nhau. Muốn biết thế chẳng cần con số nào. Bảy quả óc chó với bảy cây cầu là đủ, và Edmund không cần học bảy nghĩa là gì.
+Cách đọc các ký hiệu: $\{\ \}$ chứa các phần tử của một tập hợp, $\varnothing$ là tập hợp rỗng, còn $|A|$ là số phần tử của $A$; sách giáo khoa cũng viết là $n(A)$. Dấu ba chấm trong $\{1;2;\dots;n\}$ nghĩa là "tiếp tục như thế đến $n$". Một tập hợp là hữu hạn nếu đếm được nó bằng một $[n]$ nào đó. Nguyên lý ghép đôi đúng theo cả hai chiều. Nếu hai tập hợp đã ghép đôi với nhau, đếm xong tập này là đếm xong tập kia, vì mỗi phần tử trao số của mình cho bạn. Nếu cả hai có $n$ phần tử, ta cho hai phần tử mang số $1$ làm bạn với nhau, hai phần tử mang số $2$ làm bạn với nhau, và tiếp tục như thế.
 
-Ở cầu tàu, Alice ghép số $k$ với số $k - 14$:
+## Sổ tay của Alice
 
-$$15 \mapsto 1, \quad 16 \mapsto 2, \quad \ldots, \quad 40 \mapsto 26.$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Song ánh | Đèn treo lên móc, hai bên không thừa gì | So sánh mà không cần số |
+| Phép đếm | Mỗi đèn một thẻ, không bỏ qua thẻ nào | Cho mỗi tập hợp một số |
+| Hai thứ tự đếm | Những tấm thẻ đổi chỗ | Tin được lần đếm thứ hai |
+| $b-a+1$ | Trừ số của mỗi tấm ván đi 14 | Đếm từ số này đến số kia |
+| Cọc và khoảng | Cây cọc cuối không có khoảng | Biết khi nào phải cộng một |
 
-Tổng quát, các số nguyên từ $a$ đến $b$, tính cả hai đầu, được ghép với các số từ $1$ đến $b - a + 1$. Vậy có tất cả
+## Thử nghĩ xem
 
-$$b - a + 1$$
+1. Bây giờ lan can là một vòng tròn quanh miệng giếng, dài $30$ mét và cứ $3$ mét có một cây cọc. Cần bao nhiêu cọc, và cây cọc thừa lúc trước đi đâu mất?
+2. Từ $100$ đến $1000$ có bao nhiêu số nguyên chia hết cho $7$?
+3. Viết các chữ cái của từ MISSISSIPPI thành một danh sách thì được $11$ mục. Tập hợp các chữ cái của từ ấy có mấy phần tử? Sai kiểu nào trong bốn kiểu thì ra $11$?
 
-số. Hiệu $b - a$ đếm một thứ khác, và thứ ấy cũng có ích. Nó đếm số bước từ số này sang số kế tiếp. Một hàng rào thẳng có mười cái cọc thì có chín khoảng trống, và không ít người làm vườn đã mua nhầm số cọc. Trước khi làm phép trừ, hãy hỏi mình đang đếm cọc hay đếm khoảng trống.
-
-::: verse
-| Chỉ tay cái một, cái hai,
-| mỗi thứ một số, chẳng ai hai lần.
-| Đếm từ xa, đếm từ gần,
-| đếm xong số cuối muôn phần giống nhau.
-
-*Brennisk đọc mấy câu này mỗi khi đếm ván. Ai đi cùng cũng phải đọc theo, kể cả giáo sư.*
+::: {.answers}
+**Lời giải.** 1. Mười cây. Mỗi khoảng vẫn ghép với cây cọc bên trái, nhưng trên vòng tròn thì cây cọc cuối cũng có một khoảng, nên không còn thừa cây nào. 2. Số đầu tiên là $105=7\cdot15$, số cuối cùng là $994=7\cdot142$. Chia cho $7$, ta ghép được chúng với các số từ $15$ đến $142$. Vậy có $142-15+1=128$ số. 3. Bốn: M, I, S và P. Đếm ra $11$ là vì một chữ cái nhận nhiều số, chẳng hạn chữ I nhận bốn số. Đó là dòng đầu tiên trong bảng, và Oliver đã làm thế với ngọn đèn của mình.
 :::
 
-## Thử tại nhà: cái cầu thang
+## Ghi chú lịch sử
 
-Hãy đứng dưới chân cầu thang và nhìn các bậc. Đoán trước rồi viết ra giấy: có bao nhiêu bậc, và nếu đi từng bậc một thì bạn phải nhấc chân bao nhiêu lần? Sau đó đặt lên mỗi bậc một đồng xu, và đặt thêm một đồng ở chỗ sàn nơi bạn xuất phát. Đi lên và nhặt hết xu. Số đồng xu có bằng số lần nhấc chân không?
+**Ngôi đền dài thừa một khoảng.** Khoảng hai nghìn năm trước, nhà xây dựng La Mã Vitruvius viết mười quyển sách về kiến trúc. Trong quyển thứ ba, ông chỉ cách làm một ngôi đền dài gấp đôi chiều rộng: số khoảng giữa các cột ở mặt bên phải gấp đôi số khoảng ở mặt trước. Ông nhắc rằng có những người lại lấy số cột gấp đôi, và họ có vẻ đã nhầm, vì khi đó chiều dài thừa ra một khoảng so với mức cần có. Chẳng hạn mặt trước có $6$ cột thì có $5$ khoảng, nên mặt bên cần $10$ khoảng, tức là $11$ cột. Nếu dựng $12$ cột thì thành $11$ khoảng.
 
-Rồi làm lại với một tờ lịch. Bạn đi chơi ngày 9 và về nhà ngày 16. Bao nhiêu ngày bạn cần áo sạch, và bao nhiêu đêm bạn cần giường ngủ?
-
-::: {.play #pier-planks}
-![](figs/play-still.svg)
-
-**Chiếc xe đẩy.** Một số tấm ván của cầu tàu đã mất. Hãy chọn số ván xếp lên xe rồi lát xuống. Cây búa sẽ cho biết bạn đúng hay sai. *Trên giấy: viết các số từ 1 đến 50 thành một hàng. Một người lấy dải giấy che một đoạn và chỉ đọc số đầu và số cuối bị che. Người kia nói cần bao nhiêu chiếc cúc để đặt kín các số ấy. Rồi đặt cúc xuống mà xem.*
-:::
-
-## Câu đố
-
-1. Ở tiệm bánh, mỗi người đợi cầm một số thứ tự. Bạn cầm số 63, còn bảng báo đang phục vụ số 38. Trước bạn có bao nhiêu người, tính cả người đang được phục vụ?
-2. Một cây cầu dài 60 mét. Hai đầu cầu có hai ngọn đèn, và ở giữa cứ 5 mét lại có một ngọn. Có tất cả bao nhiêu ngọn đèn? Còn quanh một cái ao tròn chu vi 60 mét thì có bao nhiêu?
-3. Từ 100 đến 200 có bao nhiêu số nguyên chia hết cho 7? Đừng viết hết ra. Hãy ghép chúng với một thứ gì đó.
-
-::: answers
-**1.** Đó là những người cầm số 38 đến 62, tức là 62 − 38 + 1 = 25 người. Số của chính bạn không tính. **2.** Có 60 : 5 = 12 khoảng, nên trên cầu có 13 ngọn đèn. Quanh ao có 12 ngọn, vì khoảng cuối cùng kết thúc ngay ở ngọn đèn đầu tiên. **3.** Đó là 7 · 15 = 105, 7 · 16, cứ thế đến 7 · 28 = 196. Ghép mỗi số với thừa số của nó: từ 15 đến 28, tức là 28 − 15 + 1 = 14 số.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Oliver bảo mình chưa dùng con số nào. Đúng là cậu chưa dùng, nhưng có người đã bỏ đúng bảy quả óc chó vào túi, và người ấy thì đã đếm.
-
-Alice tin chắc rằng thứ tự không quan trọng, và lý do cô đưa ra nghe rất trọn vẹn. Lý do ấy tốt, nhưng nó dùng một điều: một đống hữu hạn không bao giờ ghép đôi được với một phần của chính nó. Cuốn handbook có cách chứng minh, và phải làm khá cẩn thận. Với những đống không bao giờ hết thì điều ấy sai, như bạn đã thấy ở Vương quốc Vì Sao.
-
-Ngoài ra, ván mới thì chưa có số. Hôm sau Brennisk mới sơn số lên, và lần nào bà cũng sơn từ tấm cuối.
-
-## Trên bến tàu
-
-"Hai lần, lần nào cũng còn một quả," Oliver nói. Hai anh em ngồi trên bến phà, thả chân trên mặt nước. Cậu lấy hai quả óc chó trong túi áo ra ngắm. "Ngày đầu mà thế là khá. Chỉ sót có một."
-
-"Mỗi lần lại sót một cây khác," Alice nói.
-
-"Thì anh đang nói thế đấy. Cây nào cũng đi được cả. Chỉ cần đi được hết trong cùng một lượt."
-
-Sau lưng họ, đèn đã sáng trên các cây cầu, mỗi cây một ngọn. Alice đếm bóng đèn dưới nước, rồi đếm lại từ đầu bên kia.
-
-"Bao nhiêu?" giáo sư hỏi.
-
-"Bảy ạ," Alice nói. "Cả hai lần."
-
-Euclid ăn mất hai quả óc chó. Trước đó chẳng ai biết nó thích món này.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có người đã nhầm · Gấp đôi số cột**
-
-Một ngôi đền Hy Lạp phải dài gấp đôi bề rộng. Có những người thợ nghĩ chuyện ấy dễ: mặt trước sáu cột thì mặt bên mười hai cột. Khoảng hai nghìn năm trước, kiến trúc sư La Mã Vitruvius giải thích chuyện gì sẽ xảy ra. Sáu cột có năm khoảng trống, còn mười hai cột có mười một. Ông viết rằng những người gấp đôi số cột "có vẻ đã nhầm, vì khi ấy chiều dài dường như thừa ra một khoảng giữa hai cột". Phải gấp đôi số khoảng trống. Như thế được mười khoảng, tức là mười một cột.
-
-*Nguồn: Vitruvius, "The Ten Books on Architecture", quyển III, chương 4, bản dịch của M. H. Morgan, 1914, Project Gutenberg.*
-:::
-
-::: card
-**Có thật đấy · Những tờ biên lai thiêu rụi tòa nghị viện**
-
-Suốt nhiều thế kỷ, kho bạc nước Anh viết biên lai trên gỗ. Họ khắc những vạch lên một thanh gỗ rồi chẻ đôi nó theo chiều dọc. Người thu thuế giữ một nửa, kho bạc giữ nửa kia. Khi đối chiếu, họ áp hai nửa vào nhau, và vạch nào cũng phải gặp nửa còn lại của nó. Chẳng ai cần đọc một con số. Đến năm 1826 những thanh gỗ ấy không còn được dùng nữa. Năm 1834, hai xe chở đầy thanh gỗ cũ bị đem đốt trong những lò đặt dưới sàn. Lửa bùng lên không dập được, và cả hai viện của Nghị viện đều cháy rụi.
-
-*Nguồn: Richard Tye, "A History Lost: The English Tally", Gower Initiative for Modern Money Studies, 2019.*
-:::
-
-::: links
-**Truyện sau:** 1.2, *Không ở kệ này thì ở kệ kia*, nơi một cái kho có nhiều dây thừng hơn số dây từng được làm ra.
-
-**Quay lại:** F1 10.7, *Cánh cổng có hai lỗ khóa*. Ở đó hai đống đồ bằng nhau nếu ghép đôi được chúng. Ở đây một trong hai đống là 1, 2, 3 và cứ thế.
-
-**Bưu thiếp từ ga F1** (Chứng minh): *"Oliver thân mến, chúng tôi đã ghép mọi số với mọi số chẵn. Không thừa bên nào cả. Các số chẵn khá ngạc nhiên. Đừng thử trò này với quả óc chó. Edmund & Sons, chi nhánh Vương quốc Vì Sao."*
-
-**Trong Math3 Handbook:** D1, mục 1.1, định nghĩa `def:finite-count`, mệnh đề `prop:cnt-same-size` và cạm bẫy `pit:cnt-fencepost`.
-:::
+*Nguồn: Vitruvius, "The Ten Books on Architecture", quyển III, chương 4, bản dịch tiếng Anh của M. H. Morgan, 1914, Project Gutenberg.*

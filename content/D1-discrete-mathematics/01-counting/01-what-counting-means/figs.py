@@ -1,125 +1,162 @@
-"""The pictures of D1 1.1. The town, the walks and the pier are drawn from the same numbers as in sums.py."""
-from kit import GOLD, GREEN, INK, PAPER, RED, SOFT, WOOD, cat, line, person, save, text
+"""The seven pictures of D1 1.1: lamps with tickets, planks and posts, drawn from the numbers of sums.py."""
+from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
+from sums import ALICE, FIRST, HOOKS, LAMPS, LAST, OLIVER, STEP, swaps
 
-WATER, LAND, EDGE = '#a9cfdd', '#d9e2bf', '#8ea06c'
-OIL = '#8f9a3c'
-
-
-def brennisk(x, y, s=1.0, look=1, arm=None, belt=True):
-    """The bridge master in oilskins, with an oilskin hat and a hammer in her belt."""
-    g = person(('clara', dict(h=112, coat=OIL, hair='#7b4b2a')), x, y, s, look, arm)
-    hat = f'<path d="M-19 -100 C-22 -132 15 -130 16 -101 L25 -96 C10 -99 -14 -98 -27 -91 Z" fill="{OIL}" stroke="{INK}" stroke-width="1.3" stroke-linejoin="round"/>'
-    coat = f'<path d="M-2 -62 L13 -62 L16 -16 L-7 -16 Z" fill="{OIL}"/><path d="M3 -74 L4 -17" stroke="{INK}" stroke-width="1.1"/><path d="M-14 -44 H15" stroke="#5a4632" stroke-width="4"/>'
-    hammer = belt*'<path d="M-10 -52 L-14 -24" stroke="#8a6a48" stroke-width="4" stroke-linecap="round"/><rect x="-18" y="-58" width="17" height="8" rx="2" fill="#6b7280"/>'
-    front = person(('clara', dict(h=112, coat=OIL, hair='#7b4b2a')), 0, 0, 1, 1, arm)
-    a = front[front.index('<line x1="7" y1="-70.0"'):front.index('<circle cx="0"')]  # the arm goes over the coat
-    return g + f'<g transform="translate({x} {y}) scale({s*look} {s})">{coat}{hammer}{a}{hat}</g>'
-
-
-def walnut(x, y, s=1.0):
-    return (f'<g transform="translate({x} {y}) scale({s})"><ellipse rx="10" ry="8.5" fill="#b8834a" stroke="#6d4a26" stroke-width="1.4"/>'
-            '<path d="M0 -8.5 C3 -4 -3 0 0 8.5 M-6 -4 q3 3 0 7 M6 -4 q-3 3 0 7" fill="none" stroke="#6d4a26" stroke-width="1.2"/></g>')
-
-
-# where each bridge lies on a map of 620 by 360, from end to end
-SPOTS = {'mu1': (140, 72, 140, 140), 'mu2': (270, 72, 270, 140), 'ml1': (140, 220, 140, 288), 'ml2': (270, 220, 270, 288),
-         'mg': (322, 180, 412, 180), 'ug': (486, 72, 486, 140), 'lg': (486, 220, 486, 288)}
-
-
-def deck(x1, y1, x2, y2):
-    """A wooden bridge with planks and two rails."""
-    g = f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{WOOD}" stroke-width="22"/>'
-    n = 8
-    for i in range(n+1):
-        x, y = x1+(x2-x1)*i/n, y1+(y2-y1)*i/n
-        dx, dy = (11, 0) if x1 == x2 else (0, 11)
-        g += line(x-dx, y-dy, x+dx, y+dy, '#8a6a48', 1.2)
-    for d in (-11, 11):
-        dx, dy = (d, 0) if x1 == x2 else (0, d)
-        g += line(x1+dx, y1+dy, x2+dx, y2+dy, '#6d4f30', 2.6)
-    return g
+LIGHT, WOOD = '#f3c64b', '#8a6a48'
+TEXT = {
+    'en': dict(
+        empty='no lamp', lamps='lamps', numbers='numbers', twice='two tickets', under='5 is missing', left='Oliver: "eight"', right='Professor Abel: "eight"',
+        alice='Alice', oliver='Oliver', swap=['1 and 3 change places', '2 and 3 change places', '3 and 4 change places'], old='plank', new='new number', take='take away 14',
+        white='white planks', gap='gap', post='no gap', short='9 metres: 3 gaps, 4 posts', long='30 metres: 10 gaps, 11 posts',
+        road=[('Pairs', 'no numbers needed'), ('Tickets 1 to n', 'pairs with numbers'), ('Swap tickets', 'one number for a set'),
+              ('Planks a to b', 'b − a + 1'), ('Gaps and posts', 'one post is left')],
+        titles=['Eight hooks in a row. Seven of them have a lamp and the last one is empty',
+                'Seven lamps, and under each one a ticket with a number from 1 to 7',
+                'Two rows of seven lamps. In the first row one lamp has the tickets 1 and 8. In the second row the numbers go from 4 to 6',
+                'Four rows of four tickets. In each step two tickets change places, and at the end the order is 1, 2, 3, 4',
+                'Planks with the numbers 15, 16, 17 and so on to 40, and below them the numbers 1, 2, 3 and so on to 26',
+                'Two railings. An arrow goes from each gap to the post on its left, and the last post has no arrow',
+                'Five steps: pairs, tickets, swaps, planks, gaps and posts']),
+    'vi': dict(
+        empty='không có đèn', lamps='đèn', numbers='số', twice='hai thẻ', under='thiếu thẻ 5', left='Oliver: "tám"', right='Giáo sư Abel: "tám"',
+        alice='Alice', oliver='Oliver', swap=['1 và 3 đổi chỗ', '2 và 3 đổi chỗ', '3 và 4 đổi chỗ'], old='tấm ván', new='số mới', take='trừ đi 14',
+        white='ván trắng', gap='khoảng', post='không có khoảng', short='9 mét: 3 khoảng, 4 cọc', long='30 mét: 10 khoảng, 11 cọc',
+        road=[('Ghép đôi', 'chưa cần đến số'), ('Thẻ từ 1 đến n', 'ghép với các số'), ('Đổi chỗ thẻ', 'mỗi tập hợp một số'),
+              ('Ván a đến ván b', 'b − a + 1'), ('Khoảng và cọc', 'thừa một cây cọc')],
+        titles=['Tám cái móc thành một dãy. Bảy móc có đèn, móc cuối trống',
+                'Bảy ngọn đèn, dưới mỗi ngọn là một thẻ mang số từ 1 đến 7',
+                'Hai dãy bảy ngọn đèn. Ở dãy đầu, một ngọn mang cả thẻ 1 và thẻ 8. Ở dãy sau, số đi từ 4 sang 6',
+                'Bốn dãy, mỗi dãy bốn thẻ. Mỗi bước có hai thẻ đổi chỗ, cuối cùng thứ tự là 1, 2, 3, 4',
+                'Những tấm ván mang số 15, 16, 17 cho đến 40, bên dưới là các số 1, 2, 3 cho đến 26',
+                'Hai hàng lan can. Từ mỗi khoảng có mũi tên sang cây cọc bên trái, cây cọc cuối không có mũi tên',
+                'Năm bước: ghép đôi, thẻ số, đổi chỗ thẻ, tấm ván, khoảng và cọc']),
+}
 
 
-def house(x, y, s=1.0, wall='#fff'):
-    return f'<g transform="translate({x} {y}) scale({s})"><rect x="-12" y="-16" width="24" height="16" fill="{wall}" stroke="{INK}"/><path d="M-15 -16 L0 -29 L15 -16 Z" fill="{RED}" stroke="{INK}"/><rect x="-3" y="-9" width="6" height="9" fill="{WOOD}"/></g>'
+def lamp(s, x, y, k=1.0):
+    """A lamp whose ring is at (x, y)."""
+    s.arc(x, y + 9 * k, 9 * k, 0, 180, INK, 2)
+    s.rect(x - 12 * k, y + 9 * k, 24 * k, 7 * k, INK, r=2)
+    s.rect(x - 10 * k, y + 16 * k, 20 * k, 26 * k, LIGHT, INK, 1.8, r=3)
+    s.path(f'M{x} {y+37*k}c{-6*k} {-5*k} {-3*k} {-9*k} 0 {-15*k}c{3*k} {6*k} {6*k} {10*k} 0 {15*k}z', '#fff', ORANGE, 1.5)
+    s.rect(x - 13 * k, y + 42 * k, 26 * k, 6 * k, INK, r=2)
 
 
-def tree(x, y, s=1.0):
-    return f'<g transform="translate({x} {y}) scale({s})"><rect x="-2" y="-8" width="4" height="8" fill="#7a5a3a"/><circle cy="-16" r="10" fill="{GREEN}"/></g>'
+def hook(s, x, y, colour=INK):
+    s.path(f'M{x} {y-16}V{y+2}a7 7 0 0 0 7 -6', stroke=colour, width=3)
 
 
-def town(houses=True):
-    b = [f'<rect width="620" height="360" fill="{WATER}"/>', f'<path d="M0 0 H620 V66 C540 88 420 70 330 80 C220 90 90 70 0 84 Z" fill="{LAND}" stroke="{EDGE}" stroke-width="2"/>']
-    b += [f'<path d="M0 360 H620 V292 C520 276 420 292 320 280 C210 270 100 292 0 276 Z" fill="{LAND}" stroke="{EDGE}" stroke-width="2"/>']
-    b += [f'<path d="M70 180 C66 138 120 128 200 130 C290 130 334 146 336 180 C334 216 280 230 200 230 C120 232 74 222 70 180 Z" fill="{LAND}" stroke="{EDGE}" stroke-width="2"/>']
-    b += [f'<path d="M398 180 C398 146 440 130 486 130 C536 130 568 150 568 180 C568 212 532 230 486 230 C438 230 398 214 398 180 Z" fill="{LAND}" stroke="{EDGE}" stroke-width="2"/>']
-    b += [deck(*p) for p in SPOTS.values()]
-    if houses:
-        b += [house(x, y, s) for x, y, s in ((60, 50, 1), (100, 40, 1.1), (196, 48, 1.2), (236, 38, .9), (330, 46, 1), (380, 40, 1.2), (560, 48, 1), (60, 336, 1.1), (190, 330, 1), (222, 342, 1.2), (340, 334, 1), (400, 342, 1.1), (556, 336, 1), (176, 196, 1.1), (206, 184, 1.5), (238, 198, 1.1))]
-        b += [tree(x, y, s) for x, y, s in ((440, 60, .8), (300, 330, .9), (430, 176, 1), (452, 200, 1.1), (520, 172, 1.2), (540, 198, .9), (506, 204, .8), (112, 184, .8))]
-    b += [f'<path d="M{x} {y} q6 -5 12 0 t12 0" fill="none" stroke="#fff" stroke-width="1.8"/>' for x, y in ((20, 130), (30, 230), (352, 110), (356, 250), (584, 120), (586, 240), (194, 108), (190, 254))]
-    return b
+def ticket(s, x, y, words, colour=BLUE, w=30):
+    s.rect(x - w / 2, y, w, 26, colour, r=4, opacity=.16)
+    s.rect(x - w / 2, y, w, 26, stroke=colour, r=4)
+    s.text(x, y + 19, words, bold=True)
 
 
-# ---- 1: the town
-b = town() + [cat(296, 196, .42)]
-save('1-town.svg', 620, 360, b, 'A town in the water with four parts: a large island on the left with two bridges up, two bridges down and one to the right; an island with trees on the right, with one bridge up, one down and one to the left')
+def wall(t, tickets):
+    s = Sheet(700, 190 if tickets else 170)
+    s.rect(30, 22, 640, 14, WOOD, r=3)
+    n = LAMPS if tickets else HOOKS
+    for i in range(n):
+        x = 82 + i * (640 - 104) / (n - 1)
+        hook(s, x, 52)
+        if i < LAMPS:
+            lamp(s, x, 48, 1.15)
+            if tickets:
+                s.line(x, 104, x, 126, GREY, 1.5)
+                ticket(s, x, 126, str(i + 1))
+        else:
+            s.ring(x, 84, 30, 36, ORANGE, 2)
+            s.text(x, 142, t['empty'], bold=True)
+    return s
 
-# ---- 2: the two walks
-WALKS = ((['mu1', 'mu2', 'ml1', 'ml2', 'mg', 'ug'], 'lg'), (['mg', 'lg', 'ml1', 'mu1', 'mu2', 'ml2'], 'ug'))
-b = []
-for i, (order, missed) in enumerate(WALKS):
-    g = town(False)
-    for n, k in enumerate(order, 1):
-        x1, y1, x2, y2 = SPOTS[k]
-        g += [f'<circle cx="{(x1+x2)/2}" cy="{(y1+y2)/2}" r="23" fill="{PAPER}" stroke="{INK}" stroke-width="2"/>', text((x1+x2)/2, (y1+y2)/2+11, n, 32)]
-    x1, y1, x2, y2 = SPOTS[missed]
-    g += [f'<circle cx="{(x1+x2)/2}" cy="{(y1+y2)/2}" r="29" fill="{PAPER}" stroke="{RED}" stroke-width="5"/>', walnut((x1+x2)/2, (y1+y2)/2, 1.9)]
-    b += [f'<g transform="translate({10+375*i} 12) scale(.58)">{"".join(g)}</g>', f'<rect x="{10+375*i}" y="12" width="359.6" height="208.8" fill="none" stroke="{INK}"/>']
-save('1-walks.svg', 755, 233, b, 'Two small maps of the town. On the first one six bridges have the numbers 1 to 6, and a walnut lies on the bridge between the right island and the lower bank; on the second one it lies on the bridge between the right island and the upper bank')
 
-# ---- 3: the pier
-b = ['<rect width="760" height="330" fill="#e6f1f5"/><rect y="236" width="760" height="94" fill="#a9cfdd"/>']
-b += [f'<path d="M{x} {y} q8 -6 16 0 t16 0" fill="none" stroke="#fff" stroke-width="2"/>' for x, y in ((30, 300), (180, 312), (300, 296), (590, 306), (690, 290))]
-first, w = 34, 86
-for i, n in enumerate(range(first, 43)):
-    x = 4+i*w
-    if n != 40: b += [f'<rect x="{x}" y="196" width="{w-5}" height="18" rx="2" fill="{WOOD if n > 40 else "#d9b98a"}" stroke="#6d4f30"/>', text(x+w/2-3, 211, n, 16, INK)]
-b += [f'<rect x="{x}" y="214" width="14" height="86" fill="#7a5a3a"/>' for x in (60, 232, 404, 510, 616)]
-b += [line(0, 217, 520, 217, '#6d4f30', 4), line(604, 217, 760, 217, '#6d4f30', 4)]
-gap = 4+6*w+w/2-3
-b += [f'<ellipse cx="{gap}" cy="270" rx="17" ry="8" fill="{GOLD}"/><path d="M{gap-15} 270 l-13 -8 v16 Z" fill="{GOLD}"/><circle cx="{gap+9}" cy="267" r="2" fill="{INK}"/>']
-b += [brennisk(462, 196, 1.02, 1, -20, belt=False), line(504, 141, 536, 166, '#8a6a48', 5), '<rect x="527" y="158" width="26" height="13" rx="2" fill="#6b7280" transform="rotate(38 540 164)"/>']
-b += [f'<path d="M112 172 L204 172 L190 138 L96 138 Z" fill="#a8743f" stroke="{INK}"/><path d="M204 172 L262 142" stroke="#6d4f30" stroke-width="5" stroke-linecap="round"/><circle cx="116" cy="182" r="14" fill="{PAPER}" stroke="{INK}" stroke-width="4"/>']
-b += [person('oliver', 290, 196, 1.02, -1, -14), person('alice', 362, 196, 1.02, 1, -40), cat(640, 196, .8, look=-1)]
-save('1-pier.svg', 760, 330, b, 'A pier with planks that have numbers from 34 to 42. Between 39 and 41 there is a gap, and a fish looks up through it. A person in oilskins holds a hammer over the gap; Oliver stands at an empty barrow')
+def wrong(t):
+    s = Sheet(700, 330)
+    for row, (title, numbers) in enumerate(((t['left'], [[1, 8], [2], [3], [4], [5], [6], [7]]), (t['right'], [[1], [2], [3], [4], [6], [7], [8]]))):
+        y = 34 + row * 160
+        s.text(30, y - 8, title, at='start', bold=True)
+        for i, tickets in enumerate(numbers):
+            x = 80 + i * 90
+            lamp(s, x, y, .95)
+            bad = len(tickets) == 2 or (row and i == 4)
+            for j, n in enumerate(tickets):
+                ticket(s, x + (j - (len(tickets) - 1) / 2) * 35, y + 60, str(n), ORANGE if bad else BLUE)
+        if row:
+            x = 80 + 3.5 * 90
+            s.arrow(x, y + 112, x, y + 86, ORANGE, 2)
+            s.text(x, y + 128, t['under'], bold=True)
+        else:
+            s.text(80, y + 106, t['twice'], bold=True)
+    return s
 
-# ---- 4: the pairs
-b = []
-cells = [15, 16, 17, 18, None, 38, 39, 40]
-for i, k in enumerate(cells):
-    x = 48+i*76
-    if k is None: b += [text(x, 62, '. . .', 24), text(x, 182, '. . .', 24)]; continue
-    c = RED if k in (15, 40) else INK
-    b += [f'<rect x="{x-32}" y="36" width="64" height="38" rx="3" fill="#d9b98a" stroke="#6d4f30"/>', text(x, 62, k, 22), line(x, 82, x, 144, c, 2.2), f'<circle cx="{x}" cy="174" r="25" fill="#fff" stroke="{c}" stroke-width="2.4"/>', text(x, 182, k-14, 22, c)]
-save('1-pairs.svg', 628, 216, b, 'Two rows. Above are the planks 15, 16, 17, 18 and so on to 38, 39, 40. A line goes from each to a number below: 1, 2, 3, 4 and so on to 24, 25, 26')
 
-# ---- 5: seven lamps, eight hooks
-b = ['<rect width="760" height="330" fill="#efe3cd"/><rect y="292" width="760" height="38" fill="#b9966b"/>', *(line(0, y, 760, y, '#dfcfb2', 1.5) for y in (70, 140, 210, 280))]
-b += [f'<rect x="60" y="44" width="640" height="20" rx="3" fill="{WOOD}" stroke="#6d4f30"/>']
-for i in range(8):
-    x = 106+i*78
-    b += [f'<path d="M{x} 62 V78 C{x} 92 {x+14} 92 {x+14} 80" fill="none" stroke="{INK}" stroke-width="4" stroke-linecap="round"/>']
-    if i < 7: b += [f'<path d="M{x-9} 108 C{x-9} 84 {x+23} 84 {x+23} 108" fill="none" stroke="#a88a3c" stroke-width="3"/><rect x="{x-10}" y="106" width="34" height="8" rx="2" fill="#a88a3c"/><rect x="{x-7}" y="114" width="28" height="34" fill="#ffe9a8" stroke="{INK}" stroke-width="1.3"/>'
-                    f'<path d="M{x+7} 142 c-7 -7 0 -12 0 -19 c5 7 7 13 0 19 Z" fill="#e8973a"/><rect x="{x-11}" y="148" width="36" height="8" rx="2" fill="#a88a3c"/>']
-b += [person('oliver', 560, 316, 1.1, 1, 52), person('alice', 180, 316, 1.1, 1, -50), brennisk(330, 316, 1.12, 1, -50), person('abel', 90, 316, 1.0, 1), cat(660, 316, .95, look=-1)]
-save('1-hooks.svg', 760, 330, b, 'A beam with eight hooks. On seven of them hangs a lamp, and the last one is empty. Oliver points at the empty hook; Alice, the professor, Brennisk and the cat look at the beam')
+def changes(t):
+    steps = swaps(OLIVER, ALICE)
+    s = Sheet(700, 370)
+    s.text(150, 30, t['alice'], at='end', bold=True)
+    for i, n in enumerate(ALICE):
+        lamp(s, 210 + i * 80, 14, .9)
+        ticket(s, 210 + i * 80, 66, str(n), GREY)
+    for k, row in enumerate(steps):
+        y = 128 + k * 62
+        if k == 0:
+            s.text(150, y + 19, t['oliver'], at='end', bold=True)
+        moved = [i for i, n in enumerate(row) if k + 1 < len(steps) and steps[k + 1][i] != n]
+        for i, n in enumerate(row):
+            ticket(s, 210 + i * 80, y, str(n), ORANGE if i in moved else BLUE)
+        if moved:
+            a, b = (210 + i * 80 for i in moved)
+            s.line(a, y + 28, b, y + 60, ORANGE, 1.8)
+            s.line(b, y + 28, a, y + 60, ORANGE, 1.8)
+            s.text(490, y + 50, t['swap'][k], at='start', size=15)
+    return s
 
-# ---- the still picture of the play
-b = []
-for i in range(26):
-    x, y = 14+(i % 13)*30, 24+(i//13)*62
-    full = i < 25
-    b += [f'<rect x="{x}" y="{y}" width="26" height="40" rx="2" fill="{"#d9b98a" if full else PAPER}" stroke="{"#6d4f30" if full else RED}" stroke-width="{1.2 if full else 2.4}"/>', text(x+13, y+26, 15+i, 14, INK if full else RED)]
-b += [line(10, 158, 408, 158, SOFT, 1)]
-save('play-still.svg', 418, 166, b, 'The numbers 15 to 40 in two rows. A plank lies on each number but the last one, which is red')
+
+def planks(t):
+    s = Sheet(700, 210)
+    shown = [FIRST, FIRST + 1, FIRST + 2, FIRST + 3, None, LAST - 2, LAST - 1, LAST]
+    s.text(118, 66, t['old'], at='end', bold=True)
+    s.text(118, 168, t['new'], at='end', bold=True)
+    for i, n in enumerate(shown):
+        x = 140 + i * 68
+        if n is None:
+            for y in (62, 162):
+                for d in (0, 12, 24):
+                    s.dot(x + 18 + d, y, GREY, 3)
+            continue
+        s.rect(x, 20, 58, 84, '#fff' if n % 5 == 0 else '#d9b98c', WOOD, 2, r=3)
+        s.text(x + 29, 68, str(n), bold=True, size=18)
+        s.arrow(x + 29, 108, x + 29, 142, GREY, 2)
+        ticket(s, x + 29, 148, str(n - FIRST + 1), w=42)
+    s.text(140 + 4 * 68 + 30, 131, '− 14', bold=True)
+    return s
+
+
+def railing(t):
+    s = Sheet(700, 270)
+    for y, gaps, wide, words in ((80, 3, 330, t['short']), (210, 10, 640, t['long'])):
+        s.text(30, y - 54, words, at='start', bold=True)
+        w = wide / gaps
+        s.line(30, y - 26, 30 + wide, y - 26, WOOD, 5)
+        for i in range(gaps + 1):
+            x = 30 + i * w
+            last = i == gaps
+            s.line(x, y - 34, x, y + 22, ORANGE if last else BLUE, 7)
+            if not last:
+                s.text(x + w / 2, y + 40, str(i + 1), size=15)
+                s.arrow(x + w / 2, y + 2, x + 8, y + 2, BLUE, 2)
+        if gaps == 3:
+            s.text(30 + wide + 14, y + 8, t['post'], at='start', size=15, bold=True)
+            s.text(30 + wide + 14, y - 16, f'{gaps} · {STEP} = 9 m', at='start', size=15)
+    return s
+
+
+def draw(lang, t, num):
+    pictures = [wall(t, False), wall(t, True), wrong(t), changes(t), planks(t), railing(t)]
+    road = Sheet(700, 220)
+    road.road(t['road'])
+    for i, s in enumerate([*pictures, road]):
+        s.save(f'{i + 1:02d}', lang, t['titles'][i])
+
+
+both(draw, TEXT)
