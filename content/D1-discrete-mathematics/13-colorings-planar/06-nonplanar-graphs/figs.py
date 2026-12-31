@@ -9,23 +9,23 @@ from sums import EIGHT, HOUSES, LINES, MEADOW, NINE, PATHS, WELLS, painter, pull
 GRASS, PATH, STONE, WALL = '#dcebd0', '#c9a55c', '#c9ced6', '#f7e3c8'
 TEXT = {
     'en': dict(
-        steps=['2 steps', '3 steps', '4 steps'], why=['the same path back', 'two houses side by side', 'it works'], full='five islands, all joined', wells='houses and wells',
-        road=[('Eight paths', 'the ninth is missing'), ('Suppose it is done', 'five patches of grass'), ('At least four', 'house, well, house, well'), ('20 against 18', 'nobody can do it'), ('3v − 6 and 2v − 4', 'too many bridges'), ('Two troublemakers', 'and no others')],
+        steps=['2 steps', '3 steps', '4 steps'], why=['the same path back', 'no path between houses', 'it works'], full='five islands, all joined', wells='houses and wells',
+        road=[('Eight paths', 'the ninth is missing'), ('Suppose it is done', 'five patches of grass'), ('At least four', 'house, well, house, well'), ('Count the sides', '20 needed, 18 there'), ('3v − 6 and 2v − 4', 'too many bridges'), ('Two troublemakers', 'and no others')],
         titles=['A green meadow with the houses A, C and E and the wells 1, 2 and 3. The painter holds a stick, Oliver a bag of sand, Alice stands beside them, and the cat looks on',
                 'Three houses, three wells and eight paths. Four patches of grass have the numbers I to IV. A dashed line starts at E and ends with a cross at a path',
-                'Three small drawings. Two steps go out and back on one path. Three steps would put two houses side by side. Four steps go house, well, house, well',
+                'Three small drawings. Two steps go out and back on one path. Three steps would need a path from house to house. Four steps go house, well, house, well',
                 'Five islands with nine lines that do not cross. A dashed line from the middle island down stops at another line',
-                'On the left five islands in a ring, all joined, on the right three houses over three wells, all joined. Small dots lie on some of the lines',
-                'Six boxes: eight paths, suppose it is done, at least four, twenty against eighteen, two limits, two troublemakers']),
+                'On the left five islands in a ring, all joined, on the right three houses over three wells, each house joined to each well. Small islands lie on some of the lines',
+                'Six boxes: eight paths, suppose it is done, at least four, count the sides, two limits, two troublemakers']),
     'vi': dict(
-        steps=['2 bước', '3 bước', '4 bước'], why=['quay về cùng một lối', 'hai nhà đứng liền nhau', 'được'], full='năm đảo nối hết với nhau', wells='nhà và giếng',
-        road=[('Tám lối đi', 'thiếu lối thứ chín'), ('Cứ cho là đã xong', 'năm khoảnh cỏ'), ('Ít nhất là bốn', 'nhà, giếng, nhà, giếng'), ('20 và 18', 'không ai làm được'), ('3v − 6 và 2v − 4', 'quá nhiều cầu'), ('Hai kẻ gây rối', 'và không còn ai khác')],
+        steps=['2 bước', '3 bước', '4 bước'], why=['quay về cùng một lối', 'không có lối nhà sang nhà', 'được'], full='năm đảo đôi một nối với nhau', wells='nhà và giếng',
+        road=[('Tám lối đi', 'thiếu lối thứ chín'), ('Cứ cho là đã xong', 'năm khoảnh cỏ'), ('Ít nhất là bốn', 'nhà, giếng, nhà, giếng'), ('Đếm các bên', 'cần 20, có 18'), ('3v − 6 và 2v − 4', 'quá nhiều cầu'), ('Hai kẻ gây rối', 'và không còn ai khác')],
         titles=['Bãi cỏ xanh có ba nhà A, C, E và ba giếng 1, 2, 3. Bác thợ sơn cầm que, Oliver xách túi cát, Alice đứng bên cạnh, con mèo ngồi nhìn',
                 'Ba nhà, ba giếng và tám lối đi. Bốn khoảnh cỏ mang số từ I đến IV. Một đường đứt nét đi từ E và dừng ở dấu chéo bên một lối đi',
-                'Ba hình nhỏ. Hai bước là đi ra rồi quay về trên cùng một lối. Ba bước thì có hai nhà đứng liền nhau. Bốn bước là nhà, giếng, nhà, giếng',
+                'Ba hình nhỏ. Hai bước là đi ra rồi quay về trên cùng một lối. Ba bước thì phải có lối từ nhà sang nhà. Bốn bước là nhà, giếng, nhà, giếng',
                 'Năm đảo với chín đường không cắt nhau. Một đường đứt nét đi từ đảo ở giữa xuống dưới thì dừng ở một đường khác',
-                'Bên trái là năm đảo xếp vòng, nối hết với nhau, bên phải là ba nhà ở trên và ba giếng ở dưới, nối hết với nhau. Có những chấm nhỏ nằm trên vài đường',
-                'Sáu ô: tám lối đi, cứ cho là đã xong, ít nhất là bốn, hai mươi và mười tám, hai chặn trên, hai kẻ gây rối']),
+                'Bên trái là năm đảo xếp vòng, đôi một nối với nhau, bên phải là ba nhà ở trên và ba giếng ở dưới, nhà nào cũng có lối đến giếng nào. Có những đảo nhỏ nằm trên vài đường',
+                'Sáu ô: tám lối đi, cứ cho là đã xong, ít nhất là bốn, đếm các bên, hai chặn trên, hai kẻ gây rối']),
 }
 
 
@@ -113,15 +113,16 @@ def draw(lang, t, num):
     five = [(170 + 105 * cos(radians(72 * i - 90)), 132 + 105 * sin(radians(72 * i - 90))) for i in range(5)]
     for a, b in combinations(five, 2):
         s.line(*a, *b, '#8a6a42', 3)
-    for a, b, part in ((0, 1, .5), (0, 2, .3), (3, 4, .35), (3, 4, .65), (1, 3, .55)):
-        s.dot(*(five[a][i] + part * (five[b][i] - five[a][i]) for i in (0, 1)), INK, 5)
+    small = [(five[a], five[b], part) for a, b, part in ((0, 1, .5), (0, 2, .2), (3, 4, .35), (3, 4, .65), (1, 3, .5))]
     for x, y in five:
         s.add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="13" fill="#e9dfc4" stroke="{INK}" stroke-width="1.8"/>')
     at = {h: (410 + 110 * i, 55) for i, h in enumerate(HOUSES)} | {w: (410 + 110 * i, 220) for i, w in enumerate(WELLS)}
     for a, b in PATHS:
         s.line(*at[a], *at[b], '#8a6a42', 3)
-    for a, b, part in (('A', '1', .5), ('E', '3', .4), ('E', '3', .65), ('A', '3', .36)):
-        s.dot(*(at[a][i] + part * (at[b][i] - at[a][i]) for i in (0, 1)), INK, 5)
+    small += [(at[a], at[b], part) for a, b, part in (('A', '1', .5), ('E', '3', .4), ('E', '3', .65), ('A', '3', .42))]
+    for p, q, part in small:
+        x, y = (p[i] + part * (q[i] - p[i]) for i in (0, 1))
+        s.add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="7" fill="#e9dfc4" stroke="{INK}" stroke-width="1.8"/>')
     place(s, at)
     s.text(170, 284, t['full'], bold=True)
     s.text(520, 284, t['wells'], bold=True)

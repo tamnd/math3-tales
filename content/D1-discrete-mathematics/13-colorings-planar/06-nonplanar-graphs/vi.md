@@ -7,7 +7,7 @@ by: "Mảnh giấy dán trên cổng vườn"
 
 Ba ngôi nhà trên bãi cỏ tên là A, C và E, còn ba cái giếng mang số 1, 2 và 3. Người nhà A không nói chuyện với người nhà C từ hồi có chuyện cái thang. Người nhà E không nói với bên nào cả, để khỏi mang tiếng thiên vị. Nhà nào cũng muốn đến được cả ba giếng, vì một giếng nước ngọt, một giếng nước mát, còn một giếng thì lắm chuyện hay. Và dọc đường thì không ai muốn gặp ai.
 
-Vì thế bác thợ sơn cần chín lối đi, từ mỗi nhà một lối đến mỗi giếng, và không lối nào được chạm vào lối khác. Lối đi dài bao nhiêu, ngoằn ngoèo thế nào cũng được. Bác cầm que vạch những đường đầu tiên lên cỏ, Oliver xách túi cát trắng đi theo sau, còn Alice có một cây bút chì và mặt sau của tờ hóa đơn cũ. Lúc ấy là hai giờ chiều.
+Vì thế bác thợ sơn cần chín lối đi, từ mỗi nhà một lối đến mỗi giếng, và không lối nào được cắt lối nào. Lối đi dài bao nhiêu, ngoằn ngoèo thế nào cũng được. Bác cầm que vạch những đường đầu tiên lên cỏ, Oliver xách túi cát trắng đi theo sau, còn Alice có một cây bút chì và mặt sau của tờ hóa đơn cũ. Lúc ấy là hai giờ chiều.
 
 Mới đầu công việc thật vui. Xong năm lối thì họ nghỉ một lát. Liệu có thêm được cả bốn lối còn lại không?
 
@@ -24,7 +24,7 @@ Bốn giờ chiều đã có tám lối đi. Chỉ còn thiếu lối từ nhà 
 | Oliver, lần nữa | $8$ | từ C đến giếng 2 |
 | Bác thợ sơn | $8$ | từ A đến giếng 1 |
 
-Trời đã sẩm tối. "Không làm được đâu," Oliver nói. Alice không chắc là cậu được phép nói thế. Bốn lần thử thì cũng chỉ là bốn lần thử. Có vô số lối đi ngoằn ngoèo, không ai thử hết được. Họ mới chỉ biết rằng mình chưa tìm ra cách.
+Trời đã sẩm tối. "Không làm được đâu," Oliver nói. Alice không chắc là cậu được phép nói thế. Có vô số lối đi ngoằn ngoèo, không ai thử hết được. Họ mới chỉ biết rằng mình chưa tìm ra cách.
 
 ![Hình 2. Lần thử đầu của Oliver. Có tám lối đi, bốn khoảnh cỏ, và thiếu lối thứ chín. Khoảnh lớn ở bên ngoài mang số IV.](figs/02-vi.svg)
 
@@ -38,15 +38,15 @@ $$2-6+9=5$$
 
 khoảnh cỏ. Cô không biết hình dạng của chúng, nhưng phải có đúng năm khoảnh.
 
-Bây giờ ta đi một lượt quanh một khoảnh cỏ, men theo các lối đi. Lối nào cũng dẫn từ nhà đến giếng hoặc từ giếng về nhà. Vì thế trên đường ta gặp nhà và giếng xen kẽ nhau, và khi về đến chỗ xuất phát thì số lối đã qua là số chẵn. Hai thì ít quá. Khi ấy ta đi ra theo một lối rồi quay về ngay ở phía bên kia của chính lối đó, và chỉ khi bãi cỏ không còn lối nào khác thì như thế mới là đi hết một vòng. Vậy ít nhất phải là bốn.
+Bây giờ ta đi một lượt quanh một khoảnh cỏ, men theo các lối đi. Lối nào cũng dẫn từ nhà đến giếng hoặc từ giếng về nhà. Vì thế trên đường ta gặp nhà và giếng xen kẽ nhau, và khi về đến chỗ xuất phát thì số lối đã qua là số chẵn. Có thể là hai không? Như thế là đi ra theo một lối rồi men mé bên kia của chính lối ấy mà về, tức là cả bãi cỏ chỉ có một lối. Nhưng bãi cỏ này có chín. Vậy ít nhất phải là bốn.
 
 ![Hình 3. Đi quanh một khoảnh cỏ. Hai hoặc ba lối thì không thể được, còn bốn thì được: nhà, giếng, nhà, giếng.](figs/03-vi.svg)
 
 Rồi đến phép đếm hai bên mà bác thợ sơn vẫn làm. Năm khoảnh, mỗi khoảnh có ít nhất bốn lối bao quanh, thì cần ít nhất $5\cdot4=20$ bên. Nhưng lối đi nào cũng chỉ có hai bên, nên chín lối chỉ có $2\cdot9=18$. Cần hai mươi bên, mà chỉ có mười tám.
 
-Vậy bãi cỏ có chín lối đi ấy không tồn tại. **Không ai vẽ được chín lối đi từ ba nhà đến ba giếng mà không có chỗ cắt nhau.** Lý lẽ này nói về mọi lối đi cùng một lúc, kể cả những lối chưa ai thử. Nó chẳng cần đến một buổi tối nào ngoài bãi cỏ.
+Vậy bãi cỏ có chín lối đi ấy không tồn tại. **Không ai vẽ được chín lối đi từ ba nhà đến ba giếng mà không có chỗ cắt nhau.** Lý lẽ này nói về mọi lối đi cùng một lúc, kể cả những lối chưa ai thử.
 
-Tám lối đi cũng kiểm tra được bằng cách ấy. Chúng tạo ra $2-6+8=4$ khoảnh, cần ít nhất $16$ bên, và có đúng $16$. Vậy khoảnh nào cũng có đúng bốn lối bao quanh. Ở đây không có lối nào là ngõ cụt, nên ta gặp hai nhà khác nhau và hai giếng khác nhau, và mỗi nhà trong hai nhà ấy đều có lối đến cả hai giếng. Nếu E và giếng 1 cùng nằm bên một khoảnh thì chúng đã được nối rồi. Vì thế lối thứ chín bao giờ cũng bắt đầu ở một khoảnh và phải kết thúc ở một khoảnh khác.
+Tám lối đi cũng kiểm tra được bằng cách ấy. Chúng tạo ra $2-6+8=4$ khoảnh, cần ít nhất $16$ bên, và có đúng $16$. Vậy khoảnh nào cũng có đúng bốn lối bao quanh. Nhà nào, giếng nào cũng có ít nhất hai lối, nên không có ngõ cụt nào buộc ta quay lại. Vì thế trong bốn bước ta gặp hai nhà khác nhau và hai giếng khác nhau, và mỗi nhà trong hai nhà ấy đều có lối đến cả hai giếng. Nếu E và giếng 1 cùng nằm bên một khoảnh thì chúng đã được nối rồi. Vậy không khoảnh nào nằm bên cả hai, và lối thứ chín thế nào cũng phải cắt một lối khác.
 
 ::: {.verse}
 **Lối đi thứ chín**
@@ -56,44 +56,55 @@ Tám lối đi cũng kiểm tra được bằng cách ấy. Chúng tạo ra $2-6
 | Thêm đường thứ chín đánh liều,
 | Quanh co mãi vẫn gặp nhiều lối ngang.
 |
-| Cỏ chia năm khoảnh đàng hoàng,
-| Thì hai mươi phía xếp hàng mới xong.
-| Chín đường đếm hết ngoài trong,
-| Chỉ mười tám phía, đừng mong thêm gì.
+| Chia làm năm khoảnh rõ ràng,
+| Hai mươi bên cỏ xếp hàng mới xong.
+| Chín đường đếm cả ngoài trong,
+| Chỉ mười tám đó, đừng mong thêm gì.
+|
+| Bắc cầu rồi bước lên đi,
+| Gặp người hàng xóm, cười khì chào nhau.
 :::
 
 ## Bao nhiêu cầu là quá nhiều?
 
-Cũng lý lẽ ấy cho một quy tắc dùng được với mọi bản đồ. Giả sử một bản đồ liền một mảnh có $v\ge3$ đảo và $e$ cây cầu, được vẽ mà không có chỗ cắt nhau, và có $f$ vùng nước. Giữa hai đảo có nhiều nhất một cây cầu. Khi ấy đi quanh vùng nước nào ta cũng gặp ít nhất ba cây cầu, nên tất cả các vùng nước cần ít nhất $3f$ bên. Mà chỉ có $2e$. Ta thay $f$ bằng con số mà 13.5 cho biết:
+Phép đếm ấy dùng được cho cả những bản đồ khác. Hãy lấy năm đảo đôi một nối với nhau. Chúng có mười cây cầu. Nếu không có chỗ cắt nhau thì phải có $2-5+10=7$ vùng nước. Đi quanh một vùng nước phải qua ít nhất ba cây cầu, nên cần ít nhất $7\cdot3=21$ bên. Nhưng mười cây cầu chỉ có $20$. Vậy không thể vẽ năm đảo đôi một nối với nhau mà không có chỗ cắt nhau.
 
-$$\begin{aligned}3(2-v+e)&\le2e\\6-3v+3e&\le2e\\e&\le3v-6\end{aligned}$$
+Bây giờ làm lại bằng chữ. Giả sử một bản đồ liền một mảnh có $v\ge3$ đảo và $e$ cây cầu, được vẽ mà không có chỗ cắt nhau, và có $f$ vùng nước. Giữa hai đảo có nhiều nhất một cây cầu. Đi quanh một vùng nước mà chỉ có hai bước thì phải là đi ra rồi quay về trên cây cầu duy nhất của bản đồ. Nhưng bản đồ liền một mảnh có ba đảo thì có ít nhất hai cây cầu. Vậy đi quanh vùng nào cũng mất ít nhất ba bước, và tất cả các vùng nước cần ít nhất $3f$ bên. Mà chỉ có $2e$, nên $3f\le2e$. Ta thay $f$ bằng con số mà 13.5 cho biết, $f=2-v+e$:
+
+$$\begin{aligned}3(2-v+e)&\le2e\\6-3v+3e&\le2e\\6-3v+e&\le0\\e&\le3v-6\end{aligned}$$
+
+Trước hết ta nhân ra để bỏ dấu ngoặc, rồi trừ $2e$ ở cả hai vế, cuối cùng chuyển $6-3v$ sang vế kia.
 
 Bản đồ gồm nhiều mảnh thì còn ít cầu hơn nữa, vì vẫn có thể bắc thêm vài cây để nối các mảnh lại. Vậy chặn trên này đúng cho mọi bản đồ có ít nhất ba đảo và vẽ được mà không có chỗ cắt nhau.
 
-Năm đảo được có $3\cdot5-6=9$ cây cầu. Nếu cả năm đảo đều nối với nhau thì có $10$ cây. Vậy không thể vẽ năm đảo nối hết với nhau mà không có chỗ cắt nhau. Người quy hoạch thị trấn nào hiểu điều đó thì chẳng cần đến cục tẩy.
+Năm đảo được có nhiều nhất $3\cdot5-6=9$ cây cầu, và chín cây thì vẽ được.
 
 ![Hình 4. Năm đảo với chín cây cầu. Cây thứ mười, từ đảo ở giữa đến đảo dưới cùng, sẽ phải cắt một cây khác.](figs/04-vi.svg)
 
-Nếu không có vòng ba đảo nào thì đi quanh một vùng nước mất ít nhất bốn bước, như ở bãi cỏ. Khi ấy cũng bằng cách trên ta có $4f\le2e$, và được chặn trên chặt hơn là $e\le2v-4$. Với nhà và giếng, nó cho $2\cdot6-4=8$.
+Trên bãi cỏ không có vòng nào gồm ba, vì nhà và giếng xen kẽ nhau. Bản đồ nào không có vòng ba đảo thì đi quanh một vùng nước mất ít nhất bốn bước. Khi ấy cũng bằng cách trên ta có $4f\le2e$, và được chặn trên chặt hơn là $e\le2v-4$. Với nhà và giếng, nó cho $2\cdot6-4=8$.
 
 | Bản đồ | Đảo | Cầu | Chặn trên $3v-6$ | Vẽ không cắt nhau? |
 |---|---|---|---|---|
-| Bốn đảo nối hết với nhau | $4$ | $6$ | $6$ | được, xem 13.5 |
-| Góc và cạnh của khối lập phương | $8$ | $12$ | $18$ | được, xem 13.5 |
-| Năm đảo nối hết với nhau | $5$ | $10$ | $9$ | không |
+| Bốn đảo đôi một nối với nhau | $4$ | $6$ | $6$ | được, xem 13.5 |
+| Đỉnh và cạnh của hình lập phương | $8$ | $12$ | $18$ | được, là hình vuông nhỏ trong hình vuông lớn ở 13.5 |
+| Năm đảo đôi một nối với nhau | $5$ | $10$ | $9$ | không |
 | Ba nhà, ba giếng | $6$ | $9$ | $12$ | không |
 
 Hãy nhìn dòng cuối. Chặn trên $12$ không hề cấm chín lối đi, thế mà vẫn không vẽ được. Các chặn trên chỉ nói theo một chiều. Bản đồ có quá nhiều cầu thì không vẽ được. Còn nếu số cầu không quá nhiều thì ta chưa biết gì cả.
 
 ## Chỉ có hai kẻ gây rối
 
-Điều đáng ngạc nhiên là ngoài hai bản đồ này ra không còn lý do nào khác. Năm 1930 Kazimierz Kuratowski chứng minh rằng bản đồ nào không vẽ được mà không cắt nhau thì bên trong nó có một trong hai bản đồ ấy, hoặc năm đảo, hoặc nhà và giếng. Đôi khi phải nhìn kỹ mới thấy, vì trên các lối đi có thể còn những đảo nhỏ mà ta đi ngang qua. Định lý này ta tạm tin.
+Có vô số bản đồ vẽ kiểu gì cũng có chỗ cắt nhau. Năm 1930 Kazimierz Kuratowski chứng minh rằng bên trong bản đồ nào như thế cũng có một trong hai bản đồ của ta, hoặc năm đảo, hoặc nhà và giếng. Đôi khi phải nhìn kỹ mới thấy, vì trên các lối đi có thể còn những đảo nhỏ mà ta đi ngang qua. Định lý này ta tạm tin.
 
-![Hình 5. Hai kẻ gây rối, bên trái là năm đảo, bên phải là nhà và giếng. Những chấm nhỏ nằm trên đường cũng chẳng giúp được gì.](figs/05-vi.svg)
+![Hình 5. Hai kẻ gây rối, bên trái là năm đảo, bên phải là nhà và giếng. Có thêm những đảo nhỏ dọc đường thì cũng vậy thôi.](figs/05-vi.svg)
 
 Những người làm bảng mạch điện biết rõ cả hai. Dây dẫn được in lên bảng thành những đường đồng mảnh, và hai đường chạm nhau thì chập mạch. Nếu trong sơ đồ có một trong hai bản đồ này thì một lớp không đủ, và phải có dây chui qua lỗ sang mặt bên kia của bảng.
 
-Còn một kết quả nữa mà ta sẽ cần đến. Số cầu ở một đảo là bậc của đảo ấy. Hãy cộng bậc của tất cả các đảo. Cây cầu nào cũng có hai đầu, nên tổng là $2e$, và tổng này nhiều nhất là $6v-12$. Số ấy nhỏ hơn $6v$. Nếu mỗi đảo trong $v$ đảo đều có từ sáu cây cầu trở lên thì tổng phải ít nhất là $6v$. Vậy **bản đồ nào không có chỗ cắt nhau cũng có một đảo với nhiều nhất năm cây cầu**, dù nó có cả triệu đảo.
+## Một đảo có nhiều nhất năm cây cầu
+
+Còn một kết quả nữa mà truyện sau sẽ cần đến. Số cầu ở một đảo là bậc của đảo ấy. Mười hai đảo, không có chỗ cắt nhau, thì có nhiều nhất $3\cdot12-6=30$ cây cầu, tức là $60$ đầu cầu. Nếu đảo nào trong mười hai đảo cũng có sáu cây cầu thì phải có $72$ đầu cầu. Vậy có một đảo chỉ có nhiều nhất năm cây.
+
+Có bao nhiêu đảo thì cũng thế. Hãy cộng bậc của tất cả các đảo. Cây cầu nào cũng có hai đầu, nên tổng là $2e$, và tổng này nhiều nhất là $6v-12$. Số ấy nhỏ hơn $6v$. Nếu mỗi đảo trong $v$ đảo đều có từ sáu cây cầu trở lên thì tổng phải ít nhất là $6v$. Vậy **bản đồ nào không có chỗ cắt nhau cũng có một đảo với nhiều nhất năm cây cầu**.
 
 ## Con đường đã đi
 
@@ -103,9 +114,9 @@ Họ về trễ bữa tối. Sáng hôm sau bác thợ sơn lấy cánh cửa nh
 
 ## Bí mật toán học
 
-> **Hai đồ thị không phẳng:** $K_5$ có năm đỉnh nối hết với nhau. $K_{3,3}$ có ba nhà và ba giếng, nhà nào cũng nối với giếng nào. Không đồ thị nào trong hai đồ thị này vẽ được trên mặt phẳng mà không có chỗ cắt nhau.
+> **Hai đồ thị không phẳng:** $K_5$ có năm đỉnh đôi một nối với nhau. $K_{3,3}$ có ba nhà và ba giếng, nhà nào cũng nối với giếng nào. Không đồ thị nào trong hai đồ thị này vẽ được trên mặt phẳng mà không có chỗ cắt nhau.
 >
-> **Chặn trên:** cho $G$ là đơn đồ thị phẳng có $v\ge3$ đỉnh và $e$ cạnh. Khi đó
+> **Chặn trên:** cho $G$ là đơn đồ thị phẳng (giữa hai đỉnh có nhiều nhất một cạnh), có $v\ge3$ đỉnh và $e$ cạnh. Khi đó
 >
 > $$e\le3v-6$$
 >
@@ -142,7 +153,7 @@ Với $K_5$ ta có $10>9$, với $K_{3,3}$ ta có $9>8$. Riêng chặn trên th�
 
 ## Ghi chú lịch sử
 
-**Nước, khí đốt và điện.** Henry Dudeney người Anh chuyên nghĩ ra câu đố cho báo và tạp chí. Trong một cuốn sách năm 1917 ông viết rằng có những câu đố cũ chẳng bao giờ để cho thế gian yên, và riêng về câu này ông đã nhận được nhiều thư đến lạ lùng. Ông gọi nó là "Nước, khí đốt và điện", với ba ngôi nhà muốn có đường ống từ ba nhà máy, và ông bảo nó già hơn đèn điện nhiều, thậm chí già hơn cả khí đốt. Rồi ông thừa nhận rằng nếu hiểu cho chặt chẽ thì không có lời giải. Với những ai cứ nài nỉ, ông có một mẹo: chủ ngôi nhà thứ nhất cho phép công ty nước đặt ống dẫn đến một nhà khác xuyên thẳng qua nhà mình.
+**Nước, khí đốt và điện.** Henry Dudeney người Anh chuyên nghĩ ra câu đố cho báo và tạp chí. Trong một cuốn sách năm 1917 ông viết rằng có những câu đố cũ cứ quấy rầy thiên hạ mãi, và riêng về câu này ông đã nhận được nhiều thư đến lạ lùng. Ông gọi nó là "Nước, khí đốt và điện", với ba ngôi nhà muốn có đường ống từ ba nhà máy, và ông bảo nó có trước đèn điện từ lâu, thậm chí trước cả khí đốt. Rồi ông thừa nhận rằng nếu hiểu cho chặt chẽ thì không có lời giải. Với những ai cứ nài nỉ, ông có một mẹo: chủ ngôi nhà thứ nhất cho phép công ty nước đặt ống dẫn đến một nhà khác xuyên thẳng qua nhà mình.
 
 *Nguồn: H. E. Dudeney, "Amusements in Mathematics", 1917, câu đố 251 và lời giải, Project Gutenberg.*
 
