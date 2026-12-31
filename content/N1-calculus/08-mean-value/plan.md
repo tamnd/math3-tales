@@ -2,88 +2,80 @@
 
 N1, Chapter 8, sections 8.1 to 8.8. This page is for writers. It tells the end.
 
-| Line | Answer |
-| --- | --- |
-| Trouble | A letter for Oliver. On Saturday the first post stamped his card at 10.00 and the second one at 10.30. Between them lie nine kilometres, and fifteen kilometres an hour is allowed. Nobody saw him. A case can be closed only by a witness or by a reason. As long as it is open, the gate of the town stays shut for the pony and the sledge of the miller, and the flour stays outside |
-| Clock | The court closes its book on Saturday at noon. What is open then waits for the thaw. The town has bread until Saturday |
-| Mystery | The sledge has a runner that sings, and the watchman heard it six times. Why six? And what does Oliver not say? |
-| Low point | 8.7. They have a paper for one drive with flour. Oliver reckons with the mean of two speeds, and they come to the gate three minutes late |
-| Rescue | Alice draws the drive. The picture explains the six songs, and Oliver becomes his own witness |
-| Tool | What starts and ends at the same height was flat at some place in between |
-| Door riddle | It is printed over 8.1. The answer is a highest place |
-| Way out | On Saturday the judge fines him three crowns, for eighteen kilometres an hour. That much can be proved. Oliver says that it was twenty-seven for a time, and he pays twelve. The gate opens, and the flour goes in. The town is called Nearly. This opens Chapter 9 |
+The promise of the chapter: a derivative is measured at one point, and this chapter shows how it decides about a whole curve. Each tale stands alone. No shared plot. The judge is the guest of 8.3, 8.4, 8.5 and 8.8. She wants a reason for each sentence. In Vietnamese she is always "bà thẩm phán".
 
-## The place
+## The knowledge list
 
-The mill is below, and the town is above, at the foot of the high mountain. The first post stands near the mill, and the second one stands before the gate of the town. The sledge road between them goes round a hill and is nine kilometres long. The river goes straight, through a gorge with steps in it, and that is much shorter. A sledge cannot climb steps.
+| Section | Idea | Wrong belief | Scene |
+|---|---|---|---|
+| 8.1 | A box from a sheet of tin, volume $x(12-2x)^2$, best at $x=2$ | The cube holds the most | Oliver's box for sandwiches |
+| 8.1 | At a highest point inside, the slope is $0$, because the slopes from the left are not negative and those from the right not positive | One must try all sizes | One more bend of the tin, on both sides of $2$ |
+| 8.1 | A local maximum is highest only near its place, $\delta$ | Local is the same as highest | The bump on the garden path |
+| 8.1 | The method on $[a,b]$: compare the critical points and the two ends | The flat place wins | The doorstep at the end of the path |
+| 8.1 | Flat is not enough, $x^3$. A corner has no slope, $\lvert x\rvert$. An end can be steep | Flat means top | A resting place, the bottom of a gutter |
+| 8.2 | Equal ends give an instant with speed $0$ | What stands still would stay up | The pancake |
+| 8.2 | The proof: highest and lowest value, then Fermat | It is a law of pancakes | Euclid in the curtain |
+| 8.2 | It says that there is an instant, and not which or how many | Exactly one | Two instants in the curtain |
+| 8.2 | A corner or a jump breaks it | Equal ends are enough | A rubber ball, a clock that falls from 24 to 0 |
+| 8.2 | Between two zeros of $f$ lies one of $f'$, so one can count roots | One needs the roots to count them | $x^5+x=1$ |
+| 8.3 | Between two instants the speed is once equal to the mean speed | The mean is a number that nobody drove | Two stamps, nine kilometres, thirty minutes |
+| 8.3 | The proof: subtract the even drive, then Rolle | Without a witness nothing is known | The sledge that is only thought of |
+| 8.3 | The slope of a chord is the slope of a tangent. All conditions | It needs a sledge | The tilted picture |
+| 8.3 | An estimate without a calculator, $\sqrt{101}$ | One needs the exact place $c$ | A square garden of 101 square metres |
+| 8.3 | Cauchy's form: one instant for two functions | Use the theorem twice | The map of the road |
+| 8.4 | Slope $0$ on an interval means constant | It is so by definition | The cat, the sausage and the notebook |
+| 8.4 | The interval must be in one piece | One missing page is harmless | The torn page |
+| 8.4 | Equal derivatives differ by a constant | Same speed, same place | Two sledges on one road |
+| 8.4 | The sign of $f'$ says up or down, and it tells tops from bottoms | $f'\ge0$ at one point is enough | The stairs of the cat |
+| 8.4 | A bound for $f'$ is a bound for the change | Without the path nothing is known | How far can a cat be in five seconds |
+| 8.5 | A derivative takes each value between two of its values | A speed can jump | The toll for exactly twelve |
+| 8.5 | The proof: subtract $12t$ and look at the lowest point | The speed is continuous, so it is clear | The gap to an even sledge |
+| 8.5 | A derivative can shake without a limit, $x^2\sin(1/x)$ | Each derivative is continuous | The needle of the speedometer |
+| 8.5 | If $f'$ has a limit at a point where $f$ is continuous, it is the derivative | Two formulas always make a corner | Two pieces of rail |
+| 8.5 | A step is no derivative | Each function is a speed | The switch |
+| 8.6 | $0/0$ says nothing | It is $1$, or it is $0$ | The photograph of the start |
+| 8.6 | The quotient of the ways goes to the quotient of the speeds, by Cauchy's form | Compare the places | Two sledges from one post |
+| 8.6 | Twice, and the rule reads backwards | Once is enough | $(1-\cos x)/x^2$, the swing |
+| 8.6 | When it fails: no $0/0$, no limit of $f'/g'$ | It works for each fraction | Oliver uses it at breakfast |
+| 8.7 | Convex: the chord lies above the curve | Tight is straight | The washing line |
+| 8.7 | The slopes of the chords grow, $f'$ grows, $f''\ge0$, the curve lies above its tangents | Convex means going up | The broom under the line |
+| 8.7 | Jensen with equal and with unequal weights | The mean goes through each formula | Two square cakes, up and down the hill |
+| 8.8 | The six questions, from the domain to the sketch | Three points make a curve | The poster of a wanted curve |
+| 8.8 | Inflection point, where the bending changes | $f''=0$ is enough | The place where the road turns the other way |
+| 8.8 | Two whole portraits, $x^3-3x$ and $x/(1+x^2)$ | A curve must go off somewhere | The second poster |
 
-The court sits in the gate. The judge has a window above the arch, and she does not come down. Everything that she wants to see goes up to her in a tin box on a rope. The children, the professor and the cat live in the second post all the week. The pony has a stable there, and the sledge stands in the yard with a seal of wax on it.
+## The tales
 
-## The drive
+| Section | English | Vietnamese |
+|---|---|---|
+| 8.1 | Flat at the Top | Trên đỉnh thì phẳng |
+| 8.2 | Up and Back Again | Lên rồi lại xuống |
+| 8.3 | The Fine without a Witness | Khoản phạt không có nhân chứng |
+| 8.4 | The Cat Who Never Moved | Con mèo không hề nhúc nhích |
+| 8.5 | The Speed Leaves Out Nothing Either | Vận tốc cũng không bỏ sót gì |
+| 8.6 | Zero against Zero | Không đấu với không |
+| 8.7 | The Rope That Sags | Sợi dây võng xuống |
+| 8.8 | The Portrait of a Curve | Chân dung một đường cong |
 
-This table is the truth about Saturday. All tales use it, and nobody knows it before 8.8, except Oliver. Between two rows the speed grows or falls evenly.
+## Words of the chapter in Vietnamese
 
-| Minutes after 10.00 | Speed in kilometres an hour | Metres from the first post | What happens |
-| --- | --- | --- | --- |
-| 0 | 0 | 0 | The first stamp |
-| 4 | 27 | 900 | |
-| 10 | 27 | 3,600 | |
-| 13 | 0 | 4,275 | He sees that the letter is gone, and stops |
-| 14 | −13.5 | 4,162.5 | He drives back |
-| 15 | 0 | 4,050 | He picks the letter out of the snow |
-| 19 | 27 | 4,950 | |
-| 26 | 27 | 8,100 | |
-| 30 | 0 | 9,000 | The second stamp |
+| English | Vietnamese |
+|---|---|
+| sledge | xe trượt |
+| post | trạm |
+| the judge | bà thẩm phán |
+| slope | hệ số góc, độ dốc |
+| chord | dây cung |
+| flat | nằm ngang |
+| highest place inside | điểm cao nhất ở bên trong |
 
-The mean is eighteen. He drove exactly eighteen four times, at 10.02 and 40 seconds, at 10.11, at 10.17 and 40 seconds, and at 10.27 and 20 seconds. He passed the place of the letter at 10.11 and 16 seconds for the first time, so there he was driving at nearly sixteen.
+## The drive of 8.3
 
-The left runner of the sledge sings when it goes at exactly twelve kilometres an hour, forwards or backwards. So it sang six times: at 1.78, 11.67, 13.89, 14.11, 16.78 and 28.22 minutes after ten. The two in the middle are close together, and they are soft, because then the sledge went backwards.
+Nine kilometres from 10.00 to 10.30. The speed changes evenly between these times.
 
-## The fine
+| Minute | 0 | 4 | 10 | 13 | 14 | 15 | 19 | 26 | 30 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Speed (km/h) | 0 | 27 | 27 | 0 | −13.5 | 0 | 27 | 27 | 0 |
+| Metres | 0 | 900 | 3600 | 4275 | 4162.5 | 4050 | 4950 | 8100 | 9000 |
 
-One crown for each kilometre an hour above fifteen, and the highest speed counts that can be proved. For eighteen that is three crowns. For twenty-seven it is twelve. The purse of the children holds twelve crowns on Monday, and it holds them still on Saturday. Offers of Edmund are refused.
-
-## The chain
-
-| Day | Tale | What happens | Then |
-| --- | --- | --- | --- |
-| Monday | 8.1 Flat at the Top | The court gives each guest one sheet of tin, and what one can fold from it is filled with soup once a day. Alice cuts squares from the corners. The largest box has a level top on its curve | so they have a good box, and it goes up to the judge on the rope |
-| Tuesday | 8.2 Up and Back Again | The box comes back down into Alice's hand. The judge pulled it herself and says that it never stopped. Alice shows that it stood still, and nobody saw it | so the judge admits a reason without a witness. In the box lies a question: "And eighteen?" |
-| Wednesday | 8.3 The Fine without a Witness | Oliver thinks of a second sledge that goes at eighteen the whole way. The distance between the two is nought at both ends, so at some instant it stood still, and then both went equally fast. He has proved his own guilt | so the case could be closed. But the judge does not close it before she knows what a speed is good for |
-| Thursday morning | 8.4 The Driver Who Never Moved | The speed of Jothsev was nought all night, and in the morning he was forty metres further on. Alice finds that the paper has a gap at midnight | so he is free after eleven years, and he can drive the mare of the court |
-| Thursday evening | 8.5 The Speed Leaves Out Nothing Either | The watchman heard the runner six times. Oliver says that the speed made a jerk. He shows himself that a speed cannot jump | so he was once at twelve at the least, and there is only one sledge. But why six times? |
-| Friday morning | 8.6 Zero against Zero | The judge will break the seal for one drive, if the pony is not more than twice as fast as the mare at the first instant. Nought against nought gives no answer. The speeds of the speeds do, and it is two | so they get a paper for one drive with flour |
-| Friday afternoon | 8.7 The Rope That Sags | Oliver takes the mean of ten and fifteen. The drive takes ninety minutes and not eighty-six and a half. It is a loss | so the flour is outside, and only a closed case opens the gate |
-| Saturday | 8.8 The Portrait of a Curve | The clerk can file a case only with a picture of the event. Alice asks a few questions and draws the whole drive | so the six songs are explained, the case is closed, and Chapter 9 begins |
-
-The batons are a tin box (8.1), a slip in the box (8.2), a sledge that nobody sees (8.3), a strip of paper with a gap (8.4), the book of the watchman (8.5), a paper for one drive (8.6), a rope with lamps (8.7) and a picture (8.8).
-
-## Who finds what
-
-| Tale | Who finds the idea | Who is wrong |
-| --- | --- | --- |
-| 8.1 | Alice, with a hair's breadth on both sides | Oliver, who thinks that all boxes from one sheet hold the same |
-| 8.2 | Alice, who asks for the highest place | The judge, and Oliver, who thinks that standing still takes time |
-| 8.3 | Oliver, against himself | Oliver, who thinks that a mean speed is nobody's speed |
-| 8.4 | Alice, who asks for the two ends of the paper | The first clerk of the case, and Jothsev, who has begun to doubt himself |
-| 8.5 | Oliver, who takes the lowest place of a distance | Oliver, with his jerk |
-| 8.6 | Alice, who asks for the speeds of both ways | Alice, who uses it again where nothing is nought |
-| 8.7 | Oliver, afterwards, with the rope of lamps | Oliver. It is a loss |
-| 8.8 | Alice draws, and Oliver tells | The judge, who said that nobody had been there |
-
-## New people
-
-- **Jolumm**, the judge, a woman at a window. She believes nothing that she cannot check, and she is glad when somebody shows her that she was wrong. She says "Granted" and "Not granted". The name comes from the old word for near. A search of the web on 2026-12-29 found no book, film or game with it.
-- **Jothsev**, an old sledge driver. He has been sitting in his own sledge in the yard of the post for eleven years, because his case is open. His name comes from two old words, for never and for flow. A search of the web on 2026-12-29 found no book, film or game with it.
-- **The clerk** of the second post, who stamps, files and rings the bell. He has no name.
-- **Edmund** of this land rents out witnesses by the half hour.
-
-## Things that must agree
-
-- Oliver says already in 8.1 that he drove fast. He never lies. In 8.5 he says that there was a jerk, and he turns red. The letter that fell from the sledge is told only in 8.8.
-- In 8.1 to 8.7 nobody says the name of the town. They say "the town".
-- The number on the stake is said only in the last scene of 8.8.
-- The judge fines the highest speed that can be proved. In 8.3 that is eighteen. Nobody may say in 8.3 that it was not more.
-- The mill and the miller do not appear. The miller has lent the sledge and needs it back on Saturday.
-- That a curve is flat at its highest place is new in 8.1. That there is a highest place at all is 6.3. That a corner has no speed is 7.3. That a speed has a speed is 7.6.
-- How well a curve can be copied from one point is the business of Chapter 9. How far one gets with a given speed is the business of Chapters 10 and 11. The table of the drive is for writers, and in 8.8 the metres come from the stamps and from the poles of the road.
+He goes back for his hat. He drives exactly 18 four times. The fine is one crown for each kilometre an hour above fifteen.
