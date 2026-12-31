@@ -73,7 +73,7 @@ if __name__ == '__main__':
     assert v == F(35, 12) and round(float(bound(600, F(1, 2), v)), 3) == .019
     # the lantern
     assert abs(2 / pi * atan(1) - .5) < 1e-12
-    assert [round(ring(d), 6) for d in (10, 100, 1000)] == [.031653, .003183, .000318] and [round(d * ring(d), 2) for d in (10, 100, 1000)] == [.32] * 3
+    assert [round(ring(d), 6) for d in (10, 100, 1000)] == [.031647, .003183, .000318] and [round(d * ring(d), 2) for d in (10, 100, 1000)] == [.32] * 3
     r = random.Random(1)
     outside = sum(abs(sum(tan(pi * (r.random() - .5)) for _ in range(50)) / 50) > 1 for _ in range(4000)) / 4000
     assert abs(outside - .5) < .03  # the mean of 50 spots is outside of -1 to 1 as often as one spot

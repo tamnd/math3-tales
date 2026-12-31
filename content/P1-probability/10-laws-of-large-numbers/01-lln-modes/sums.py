@@ -26,7 +26,7 @@ def lit(n, place=PLACE):
 
 
 SEEN = [n for n in range(1, 541) if lit(n)]  # the minutes from nine in the evening to six in the morning
-PAUSES = [b - a for a, b in zip(SEEN, SEEN[1:])]
+PAUSES = [b - a for a, b in zip(SEEN, SEEN[1:], strict=False)]
 
 
 if __name__ == '__main__':
