@@ -11,15 +11,15 @@ TEXT = {
     'en': dict(
         r='R', b='B', step='3 places', good='no even trio', red9='place 9 red: 1, 5, 9', blue9='place 9 blue: 7, 8, 9', same='4 and 6 have the same colour', diff='4 and 6 have different colours',
         clubs=['club 1', 'club 2', 'club 3', 'club 4'], more='and so on', friends='all know each other', strangers='1, 2, 4, 7 and so on: all strangers', start='the list', pick='guest {}: {}', later='all later ones',
-        road=[('Eight candles', 'two of each in turn'), ('Nine candles', 'always an even trio'), ('A list without an end', 'any size is not endless'),
+        road=[('Eight candles', 'no even trio'), ('Nine candles', 'always an even trio'), ('A list without an end', 'any size is not endless'),
               ('One guest at a time', 'keep an endless side'), ('A letter for each', 'it speaks for the later ones'), ('One letter is endless', 'so the group is, too')],
         titles=['Eight candles on a shelf, with equal distances between the blue candles 2, 5 and 8', 'The row red, red, blue, blue, red, red, blue, blue, and the two choices for place 9',
                 'Two rows of nine candles with the order in which the colours are forced', 'Four clubs with 1, 2, 3 and 4 guests, and dashed lines between their first guests',
                 'Four rows with the numbers 1 to 24, in which more and more numbers are crossed out', 'The guests 1, 2, 3, 5, 7 and 11 with lines to all later ones', 'Six steps from the candles to the endless list']),
     'vi': dict(
         r='Đ', b='X', step='3 chỗ', good='không có bộ ba cách đều', red9='chỗ 9 đỏ: 1, 5, 9', blue9='chỗ 9 xanh: 7, 8, 9', same='4 và 6 cùng màu', diff='4 và 6 khác màu',
-        clubs=['hội 1', 'hội 2', 'hội 3', 'hội 4'], more='và cứ thế tiếp tục', friends='đôi một quen nhau', strangers='1, 2, 4, 7 và cứ thế tiếp tục: đôi một lạ nhau', start='danh sách', pick='khách {}: {}', later='mọi người sau',
-        road=[('Tám cây nến', 'lần lượt mỗi màu hai cây'), ('Chín cây nến', 'luôn có bộ ba cách đều'), ('Danh sách vô tận', 'đông chưa phải là vô tận'),
+        clubs=['câu lạc bộ 1', 'câu lạc bộ 2', 'câu lạc bộ 3', 'câu lạc bộ 4'], more='và cứ thế mãi', friends='đôi một quen nhau', strangers='1, 2, 4, 7, v.v.: đôi một lạ nhau', start='danh sách', pick='khách {}: {}', later='mọi người sau',
+        road=[('Tám cây nến', 'không bộ ba cách đều'), ('Chín cây nến', 'luôn có bộ ba cách đều'), ('Danh sách vô tận', 'đông chưa phải là vô tận'),
               ('Mỗi lần một vị khách', 'giữ một bên vô tận'), ('Mỗi người một chữ cái', 'nói thay cho người sau'), ('Một chữ xuất hiện mãi', 'nên nhóm ấy vô tận')],
         titles=['Tám cây nến trên kệ, ba cây nến xanh 2, 5 và 8 cách đều nhau', 'Hàng đỏ, đỏ, xanh, xanh, đỏ, đỏ, xanh, xanh, và hai lựa chọn cho chỗ 9',
                 'Hai hàng chín cây nến và thứ tự mà màu bị ép buộc', 'Bốn hội có 1, 2, 3 và 4 người, và các nét đứt nối những người đứng đầu',
@@ -82,7 +82,7 @@ def cases(t):
             if n in frame:
                 s.rect(x - 25, y - 86, 50, 118, 'none', INK, 2, 6)
             candle(s, x, y, c, n)
-            if step:
+            if step is not None:
                 s.text(x, y - 98, step, size=15)
     return s
 

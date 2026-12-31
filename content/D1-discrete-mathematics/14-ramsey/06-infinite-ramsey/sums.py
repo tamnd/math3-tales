@@ -60,6 +60,7 @@ if __name__ == '__main__':
         assert all(knows(g, h) == (c == 'r') for i, (g, c, _) in enumerate(steps) for h, _, _ in steps[i + 1:])
     assert blue[0][2][:6] == [2, 3, 4, 5, 6, 7] and blue[1][2][:6] == [3, 5, 7, 9, 11, 13] and blue[2][2][:6] == [5, 7, 11, 13, 17, 19]
     assert [x % p for x in (31, 61, 91) for p in (2, 3, 5)] == [1] * 9
+    assert 2 * 3 * 5 * 7 == 210 and even('rb' * 4) and all(x not in 'rb' * 50 for x in ('rr', 'bb'))
     # clubs of 1, 2, 3 and so on guests
     assert [next(g for g in range(1, 99) if club(g) == k) for k in range(1, 6)] == [1, 2, 4, 7, 11]
     print('ok')
