@@ -25,6 +25,10 @@ if __name__ == '__main__':
     assert 15 - 2 * 6 == 3 and 5 == 2 * 2 + 1 and 5 - 2 * (5 - 3) == 1 and 15 == 2 * 6 + 3
     assert all(252 * x + 198 * y == c for c, x, y in CORDS) and 4 * 252 == 1008 and 5 * 198 == 990
     assert 36 == 198 - 3 * 54 and 18 == 54 - 36
+    # the recipe for 18 in short lines, and five small jugs out with three large ones in
+    assert 36 == 198 - 3 * 252 + 3 * 198 == 4 * 198 - 3 * 252 and 18 == (252 - 198) - (4 * 198 - 3 * 252) == 4 * 252 - 5 * 198
+    assert 3 * 5 - 5 * 3 == 0 and (3 * 3 - 5) + (3 * 5 - 5 * 3) == 2 * 5 - 2 * 3 == 4
+    assert 9 - 2 * 4 == 1 == gcd(4, 9) and lcm(4, 6) == 12 and gcd(4, 6) * 12 == 24 == 4 * 6 and 6 % 4
     for a in range(1, 16):
         for b in range(1, 16):
             made = amounts(a, b)
