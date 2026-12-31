@@ -122,7 +122,7 @@ On the back of the plan, where only the cook would see it, stood:
 | But where? To know that there is one
 |     Is good. To hold it's better.
 |
-| And if the mean is ten or more,
+| And if the mean is one or more,
 |     The argument falls still.
 | A plan may lie behind the door,
 |     Or none, search how you will.

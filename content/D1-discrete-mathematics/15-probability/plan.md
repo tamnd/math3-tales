@@ -19,7 +19,7 @@ The question of the chapter: what is a chance, what does a new fact do to it, an
 | 15.2 | The answer depends on how rare the thing is | The instrument has one quality for all places | The same barometer in three towns |
 | 15.3 Independence | A fact that does not change the chance: the product rule | Independent means that two events cannot come together | The wind on Monday and on Friday |
 | 15.3 | A fair coin has no memory. This is a part of the model | After five heads a tail is due | Two rows that are left |
-| 15.3 | Independent in pairs is weaker than independent all together | To test the pairs is sufficient | Three watchers and two coins under hats |
+| 15.3 | Independent in pairs is weaker than independent all together | To test the pairs is sufficient | Three facts about two coins under hats |
 | 15.3 | Multiply a chain of parts, and a spare part helps. One storm for all parts breaks the rule | The chances of parts always multiply | The telegraph line |
 | 15.4 Expectation | A random variable is a number for each outcome. The expectation adds weight times value | The expected value is the value that one expects | Three hats and never two of them right |
 | 15.4 | The expectation of a sum is the sum of the expectations, also for events that depend on each other | One must know who influences whom | The table of six cases, added by rows and by columns |
@@ -46,7 +46,7 @@ The question of the chapter: what is a chance, what does a new fact do to it, an
 | 15.3 | Wednesday | Monday and Friday were never introduced | The keeper tells what is under a hat | How many hats go home on their own heads? |
 | 15.4 | Wednesday evening | A hat stand beside a window | Councillors whose heads changed size | What does an average hide? |
 | 15.5 | Thursday | Two letters with one average | The postman of Dray swims | How many guests make two birthdays on one day likely? |
-| 15.6 | Friday | A cake with one name | Oliver cannot sleep for tea | Is there a plan of the table at which nobody is bored? |
+| 15.6 | Friday | A cake with two names | Oliver cannot sleep for tea | Is there a plan of the table at which nobody is bored? |
 | 15.7 | Saturday, six o'clock | A proof and no plan | Oliver throws 253 coins | Will it rain? |
 | Workshop | Saturday, later | A medal | The keeper keeps nine tenths of it | Does a correct method finish before dark? |
 
