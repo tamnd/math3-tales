@@ -2,7 +2,7 @@
 from math import sqrt
 
 import kit
-from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Plane, Sheet, both
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Plane, Sheet, both
 from sums import BAGS, EDGES, NOON, f, moved
 
 JAM, WOOD, GREEN, GOLD = '#b8324f', '#d9b98c', '#7f9a4a', '#f5cf5b'

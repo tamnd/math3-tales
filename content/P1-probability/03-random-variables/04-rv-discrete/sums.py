@@ -58,7 +58,8 @@ if __name__ == '__main__':
     assert abs(late / 40000 - .125) < .01
     # a bar on each fraction between 0 and 1
     assert [str(q) for q in fractions(9)] == ['1/2', '1/3', '2/3', '1/4', '3/4', '1/5', '2/5', '3/5', '4/5']
-    assert Fraction(1, 2) + Fraction(1, 4) + Fraction(1, 32) == Fraction(25, 32) and [q for q in fractions(9)[:7] if q <= Fraction(1, 2)] == [Fraction(1, 2), Fraction(1, 3), Fraction(1, 4), Fraction(1, 5), Fraction(2, 5)]
+    assert Fraction(1, 2) + Fraction(1, 4) + Fraction(1, 32) == Fraction(25, 32)
+    assert [q for q in fractions(9)[:7] if q <= Fraction(1, 2)] == [Fraction(1, 2), Fraction(1, 3), Fraction(1, 4), Fraction(1, 5), Fraction(2, 5)]
     # Think about it
     die = list(product(range(1, 7), repeat=2))
     gaps = [sum(abs(a - b) == d for a, b in die) for d in range(6)]

@@ -61,7 +61,7 @@ def sign(s, who, x, y, k):
 
 def story(s, q, x, y, w=50, h=50, k=.66):
     s.rect(x, y, w, h, SAND, INK, 1.3, 5)
-    for who, (dx, dy) in zip(q, {0: [], 1: [(0, 0)], 2: [(-12, 0), (12, 0)], 3: [(-12, -12), (12, -12), (0, 12)]}[len(q)]):
+    for who, (dx, dy) in zip(q, {0: [], 1: [(0, 0)], 2: [(-12, 0), (12, 0)], 3: [(-12, -12), (12, -12), (0, 12)]}[len(q)], strict=False):
         sign(s, who, x + w / 2 + dx, y + h / 2 + dy, k)
 
 

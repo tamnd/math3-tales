@@ -1,5 +1,5 @@
 """The eight pictures of P1 3.5, drawn from the density of the mail boat, the lamp ship and Cantor's curve."""
-from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Plane, Sheet, both
+from sheet import BLUE, GREY, INK, PALE, SAND, Plane, Sheet, both
 from sums import BOOK, F, cantor, f, middle
 
 JAM, TICKS = '#b8324f', ((-.5, '3.40'), (-.25, '3.55'), (0, '4.10'), (.25, '4.25'), (.5, '4.40'))

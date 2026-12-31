@@ -38,7 +38,7 @@ if __name__ == '__main__':
     assert F(0) - before(0) == QUARTER and F(1) - before(1) == 0
     assert F(1) - before(0) == Fraction(1, 2) and F(1) - F(0) == QUARTER
     grid = [Fraction(i, 20) for i in range(-40, 101)]
-    assert all(F(a) <= F(b) for a, b in zip(grid, grid[1:]))
+    assert all(F(a) <= F(b) for a, b in zip(grid, grid[1:], strict=False))
     assert all(abs(F(Fraction(1, n)) - F(0)) == Fraction(1, 4 * n) for n in (1, 2, 3)) and F(Fraction(-1, 1000)) == 0
     # the second way: 40000 ships from a fixed start
     rng = Random(33)

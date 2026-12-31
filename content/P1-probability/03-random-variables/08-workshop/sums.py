@@ -52,7 +52,7 @@ if __name__ == '__main__':
     assert abs(sum(sum(r.random() <= .25 for _ in range(4)) == 1 for _ in range(40000)) / 40000 - float(one)) < .01
     # the four rules: the chances of the lowest and the highest tenth
     assert [round(f(.1), 2) for f in RULES] == [.32, .01, .02, .01] and [round(1 - f(.9), 2) for f in RULES] == [.05, .19, .02, .19]
-    for f, make in zip(RULES, MAKE):
+    for f, make in zip(RULES, MAKE, strict=False):
         xs = [make(r.random(), r.random()) for _ in range(40000)]
         assert all(abs(sum(x <= y for x in xs) / 40000 - f(y)) < .01 for y in (.1, .3, .5, .7, .9))
     # the strip of 20 cm: the shorter piece as a part of the longer one

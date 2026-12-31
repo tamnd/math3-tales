@@ -26,7 +26,7 @@ def flag(story):
 
 
 if __name__ == '__main__':
-    assert {frozenset(s) for s in STORIES} == {frozenset(n for n, on in zip(NAMES, row) if on) for row in product((0, 1), repeat=3)}
+    assert {frozenset(s) for s in STORIES} == {frozenset(n for n, on in zip(NAMES, row, strict=False) if on) for row in product((0, 1), repeat=3)}
     assert [heads(s) for s in STORIES] == [0, 1, 1, 1, 2, 2, 2, 3]
     assert [feet(s) for s in STORIES] == [0, 2, 2, 6, 4, 8, 8, 10]
     assert [chance(lambda s, k=k: heads(s) == k) for k in range(4)] == [EIGHTH, 3 * EIGHTH, 3 * EIGHTH, EIGHTH]

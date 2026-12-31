@@ -30,7 +30,7 @@ EDGES = [60 * sqrt(k / 4) for k in range(5)]  # delays in minutes with the fees 
 
 if __name__ == '__main__':
     assert [round(e, 1) for e in EDGES] == [0, 30, 42.4, 52, 60]
-    both_sides = [2 * (b - a) for a, b in zip(EDGES, EDGES[1:])]
+    both_sides = [2 * (b - a) for a, b in zip(EDGES, EDGES[1:], strict=False)]
     assert [round(x, 1) for x in both_sides] == [60, 24.9, 19.1, 16.1] and abs(sum(both_sides) - 120) < 1e-9
     share = [x / 120 for x in both_sides]
     assert [round(x, 3) for x in share] == [.5, .207, .159, .134]

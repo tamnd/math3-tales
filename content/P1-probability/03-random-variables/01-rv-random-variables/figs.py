@@ -51,7 +51,7 @@ def card(s, story, x, y, w=62, h=62, fill=SAND, k=1.0):
     """One story as a card with its corner at (x, y)."""
     s.rect(x, y, w, h, fill, INK, 1.4, 6)
     spots = {0: [], 1: [(0, 0)], 2: [(-15, 0), (15, 0)], 3: [(-15, -15), (15, -15), (0, 15)]}[len(story)]
-    for who, (dx, dy) in zip(story, spots):
+    for who, (dx, dy) in zip(story, spots, strict=False):
         sign(s, who, x + w / 2 + dx * k, y + h / 2 + dy * k, .82 * k)
 
 

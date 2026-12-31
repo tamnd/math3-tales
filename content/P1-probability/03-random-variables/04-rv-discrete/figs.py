@@ -27,7 +27,7 @@ TEXT = {
 def steps(s, p, jumps=ORANGE, low=-.7, high=3.7):
     """The stair F over the plane p."""
     edge = [low, 0, 1, 2, 3, high]
-    for a, b in zip(edge, edge[1:]):
+    for a, b in zip(edge, edge[1:], strict=False):
         h = float(stair(NOON, a))
         s.line(*p(a, h), *p(b, h), BLUE, 3.5)
     for k in range(4):

@@ -67,7 +67,7 @@ if __name__ == '__main__':
     late = [float(F(back(r.random()))) for _ in range(40000)]
     assert min(late) == .25 and abs(late.count(.25) / 40000 - .25) < .01 and not any(g <= .2 for g in late)
     # minus the logarithm, with 1 - u
-    assert all(abs(1 - exp(-(-log(1 - u))) - u) < 1e-12 for u in (.1, .5, .9))
+    assert all(abs(exp(log(1 - u)) - (1 - u)) < 1e-12 for u in (.1, .5, .9))
     # Think about it: the target, F(r) = r * r; the die
     assert Fraction(1, 2) ** 2 == Fraction(1, 4) and round(.5 ** .5, 2) == .71
     die = lambda u: next(k for k in range(1, 7) if Fraction(k, 6) >= u)
