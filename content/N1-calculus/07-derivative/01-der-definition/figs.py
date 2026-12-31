@@ -1,57 +1,134 @@
-"""The pictures of N1 7.1: the cork in the race, the best stopwatch, and the averages from both sides."""
-from math import cos, pi, sin
+"""The pictures of N1 7.1: the channel, the two rows of averages, the turning line, the two curves, the third power."""
+import os
+import sys
 
-from kit import BLUE, GREEN, INK, PAPER, RED, SOFT, WOOD, arrow, cat, line, person, save, text
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import STEPS, average, cube, way
 
-SKY, SNOW, STONE, WATER, WALL, BRASS, GLOW = '#dce6ee', '#f6f8fa', '#b9b6ad', '#8fb3cf', '#efe6d3', '#c79a2b', '#f3d98b'
-MILLER = ('clara', dict(coat='#efe9dc', hair='#8a7f74'))
+MILLER = ('nell', dict(h=142, coat='#7d6247', hair='#cfc8b8'))
+TEXT = {
+    'en': dict(titles=['The channel with the marks of the seconds', 'Averages before and after the wheel', 'Lines through two points and the tangent', 'The distance and its derivative', 'Two tangents of the third power', 'The steps of the tale'],
+               gate='gate', wheel='place of the wheel', sec='s', before='before the wheel', after='after the wheel', speed='level line: 2 m/s, the speed at t = 10',
+               times=['1 second', '1 tenth', '1 hundredth'], secant=['from 4 to 10: slope 1.4', 'from 7 to 10: slope 1.7'], tangent='tangent: slope 2', way='distance (m)', deriv='speed (m/s)', time='time (s)',
+               slope='slope 2', height='height 2', again='meets again at −2', touch='touches at 1', cross='crosses at 0', level='tangent at 0', road=[
+                   ('Marks', 'place at each second'), ('An average', 'distance over time'), ('Shorter and shorter', 'before and after'), ('Not at the instant', '0/0 gives no answer'),
+                   ('Closing in', 'the limit for h to 0'), ('The derivative', 'slope of the tangent')]),
+    'vi': dict(titles=['Cái máng với dấu phấn của từng giây', 'Tốc độ trung bình trước và sau bánh xe', 'Các đường thẳng qua hai điểm và tiếp tuyến', 'Quãng đường và đạo hàm', 'Hai tiếp tuyến của lũy thừa bậc ba', 'Các bước của câu chuyện'],
+               gate='cửa nước', wheel='chỗ đặt bánh xe', sec='s', before='trước bánh xe', after='sau bánh xe', speed='đường ngang: 2 m/s, tốc độ tại t = 10',
+               times=['1 giây', '1 phần mười', '1 phần trăm'], secant=['từ 4 đến 10: độ dốc 1,4', 'từ 7 đến 10: độ dốc 1,7'], tangent='tiếp tuyến: độ dốc 2', way='quãng đường (m)', deriv='tốc độ (m/s)', time='thời gian (s)',
+               slope='độ dốc 2', height='độ cao 2', again='gặp lại tại −2', touch='chạm tại 1', cross='cắt qua tại 0', level='tiếp tuyến tại 0', road=[
+                   ('Dấu phấn', 'chỗ đến sau mỗi giây'), ('Tốc độ trung bình', 'đường chia thời gian'), ('Ngắn dần', 'phía trước và phía sau'), ('Không đúng lúc ấy', '0/0 không trả lời'),
+                   ('Tiến dần tới 2', 'giới hạn khi h về 0'), ('Đạo hàm', 'độ dốc tiếp tuyến')]),
+}
 
 
-def cork(x, y, r=7):
-    return f'<rect x="{x-r}" y="{y-r*.7:.1f}" width="{2*r}" height="{1.4*r:.1f}" rx="2.5" fill="#c98f55" stroke="{INK}" stroke-width="1.4"/>'
+def channel(s, lang, t, num):
+    x = lambda m: 90 + 48 * m
+    m = float(way(7))
+    s.add(kit.person('oliver', x(m) + 46, 156 + 42 * (x(m) - 34) / 610 + 6, .9, 1, -20))
+    s.poly([(80, 168), (690, 210), (690, 250), (80, 250)], SAND)
+    s.poly([(80, 156), (690, 198), (690, 210), (80, 168)], BLUE, opacity=.35)
+    y = lambda m: 156 + 42 * (x(m) - 80) / 610
+    for i in range(11):
+        w = float(way(i))
+        last = i in (0, 10)
+        s.line(x(w), y(w) + 14, x(w), y(w) + (32 if last or i > 4 else 24), ORANGE if last else INK, 2.5)
+        if i in (0, 3, 4, 5, 6, 7, 8, 9, 10):
+            s.text(x(w), y(w) + 48, f'{i} s', bold=last, size=15)
+    s.rect(82, 92, 7, 62, INK)
+    s.text(86, 84, t['gate'])
+    s.rect(x(m) - 8, y(m) - 8, 16, 12, '#b8814f', INK, 1, 3)
+    s.add(kit.person(MILLER, 34, 250, 1, 1, 18))
+    s.line(x(10), y(10) - 10, x(10), 96, ORANGE, 2, '6 5')
+    s.text(x(10), 84, t['wheel'], bold=True)
 
 
-def watch(x, y, r, s, c=INK, hand=0):
-    b = [f'<rect x="{x-6}" y="{y-r-14}" width="12" height="14" fill="{BRASS}" stroke="{INK}" stroke-width="1.4"/>', f'<circle cx="{x}" cy="{y}" r="{r}" fill="{PAPER}" stroke="{BRASS}" stroke-width="7"/>', f'<circle cx="{x}" cy="{y}" r="{r+3.5}" fill="none" stroke="{INK}" stroke-width="1.4"/>', f'<circle cx="{x}" cy="{y}" r="{r-3.5}" fill="none" stroke="{INK}" stroke-width="1.2"/>']
-    b += [line(x+(r-6)*cos(k*pi/6), y+(r-6)*sin(k*pi/6), x+(r-12)*cos(k*pi/6), y+(r-12)*sin(k*pi/6), INK, 1.4) for k in range(12)]
-    return b+[f'<rect x="{x-30}" y="{y-2}" width="60" height="28" rx="4" fill="#fff" stroke="{INK}" stroke-width="1.4"/>', text(x, y+19, s, 20, c), line(x, y-8, x+(r-18)*sin(hand), y-8-(r-24)*cos(hand), RED, 2.6)]
+def averages(s, lang, t, num):
+    s.line(60, 160, 660, 160, ORANGE, 3)
+    s.text(350, 24, t['speed'], bold=True)
+    s.text(48, 166, '2', bold=True)
+    for side, xs, colour in ((-1, (110, 210, 300), BLUE), (1, (590, 490, 400), INK)):
+        for k, (h, px) in enumerate(zip(STEPS, xs, strict=True)):
+            v = float(average(way, 10, side * h))
+            py = 160 - side * (110, 52, 14)[k]
+            s.line(px, 160, px, py, colour, 1.5)
+            s.dot(px, py, colour, 6)
+            s.text(px, py + (22 if side < 0 else -12), num(v, k + 1), size=16, bold=True)
+            s.text(px, 160 + (-10 if side < 0 else 22), t['times'][k], size=14)
+    s.text(200, 312, t['before'], bold=True)
+    s.text(500, 312, t['after'], bold=True)
 
 
-if __name__ == '__main__':
-    # 1: the race, forty pixels for a metre
-    W, H = 640, 320
-    def X(t): return 34+4*t*t
-    b = [f'<rect width="{W}" height="{H}" fill="{SKY}"/>', f'<path d="M0 128 Q120 96 250 120 T640 104 V320 H0 Z" fill="{SNOW}"/>', f'<rect x="0" y="176" width="{W}" height="44" fill="{WATER}"/>', f'<rect x="20" y="212" width="{W-20}" height="40" fill="{WOOD}" stroke="{INK}" stroke-width="1.6"/>', line(20, 176, W, 176, INK, 1.6)]
-    b += [f'<rect x="22" y="112" width="10" height="100" fill="{STONE}" stroke="{INK}" stroke-width="1.6"/>', line(27, 122, 63, 73, INK, 5), person(MILLER, 86, 172, .86, -1, 62)]
-    b += [f'<circle cx="{X(10)}" cy="128" r="64" fill="none" stroke="{INK}" stroke-width="2.4" stroke-dasharray="7 7"/>']+[line(X(10), 128, X(10)+64*cos(k*pi/4), 128+64*sin(k*pi/4), INK, 1.4, 'stroke-dasharray="4 7"') for k in range(8)]
-    b += [line(X(t), 214, X(t), 250, '#fff', 3.6) for t in range(1, 13)]+[text(X(t), 274, str(t), 18, RED if t == 10 else INK) for t in (0, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12)]
-    b += [cork(X(t), 180, 6 if t < 9 else 8) for t in (2, 3, 4, 5, 6, 7, 8, 9)]+[person('oliver', 306, 172, .9, 1, 34)]
-    b += [line(X(a)+2, 296, X(a+1)-2, 296, BLUE, 2.6) for a in (4, 8, 10)]+[line(X(a)+d, 291, X(a)+d, 301, BLUE, 2.6) for a, d in ((4, 2), (5, -2), (8, 2), (9, -2), (10, 2), (11, -2))]
-    save('1-race.svg', W, H, b, 'A long wooden channel with a gate on the left. The marks of twelve seconds get further and further apart, and a dashed circle stands at the tenth')
+def turning(s, lang, t, num):
+    p = s.plane(70, 330, 42, (0, 13), (0, 15), step=5, unit_y=19, grid=True, names=('', ''))
+    s.text(400, 366, t['time'], size=15)
+    s.text(84, 24, t['way'], at='start', size=15)
+    for a, c in ((4, GREY), (7, INK)):
+        m = (10 - float(way(a))) / (10 - a)
+        ends = [(x, 10 + m * (x - 10)) for x in (a - 1.6, 12.6)]
+        s.line(*p(*ends[0]), *p(*ends[1]), c, 2, '7 5')
+        s.dot(*p(a, float(way(a))), c, 5)
+    s.line(*p(5.2, .4), *p(12.6, 15.2), ORANGE, 3)
+    s.curve([p(i / 10, (i / 10) ** 2 / 10) for i in range(124)])
+    s.dot(*p(10, 10), ORANGE, 7)
+    s.text(120, 186, t['tangent'], bold=True, at='start', size=15)
+    for (px, py), k in (((116, 214), 0), ((116, 242), 1)):
+        s.line(px - 26, py - 5, px - 4, py - 5, (GREY, INK)[k], 2.5, '7 5')
+        s.text(px + 4, py, t['secant'][k], at='start', size=15)
+    s.line(90, 181, 112, 181, ORANGE, 3)
 
-    # 2: three times the same watch
-    W, H = 640, 270
-    b = []
-    for x, s, hand in ((106, '10.0', 5.2), (320, '0.0', .05), (534, '?', 0)):
-        b += watch(x, 82, 56, s, RED if s != '10.0' else INK, hand)
-    b += [line(24, 196, 188, 196, INK, 5)]+[line(24+16.4*k, 188, 24+16.4*k, 204, INK, 1.6) for k in range(11)]+[text(106, 240, '10 m', 21)]
-    b += [f'<path d="M292 222 V188 Q292 181 299 181 V170 Q302 164 306 170 V178 V166 Q310 160 314 166 V178 V165 Q318 159 322 165 V178 V169 Q326 163 330 169 V196 L340 188 Q347 186 346 193 L332 214 V222 Z" fill="#f0cba8" stroke="{INK}" stroke-width="1.6" stroke-linejoin="round"/>', text(320, 252, '10 cm', 21)]
-    b += [f'<circle cx="534" cy="196" r="4.5" fill="{INK}"/>', text(534, 240, '0 cm', 21)]
-    save('2-watch.svg', W, H, b, 'Three stopwatches. Over ten metres the watch shows 10.0, over a hand of ten centimetres it shows 0.0, and over a single point there is a question mark')
 
-    # 3: from both sides
-    W, H = 640, 330
-    b = [f'<path d="M298 {y-90} L70 {y-14} H570 L342 {y-90} Z" fill="{GLOW}" opacity=".45"/>' for y in (166, 266)]
-    for y, lo, hi in ((66, '1.9', '2.1'), (166, '1.99', '2.01'), (266, '1.999', '2.001')):
-        b += [line(50, y, 590, y, INK, 2)]+[line(70+25*j, y-(9 if j % 10 == 0 else 5), 70+25*j, y+(9 if j % 10 == 0 else 5), INK, 1.8 if j % 10 == 0 else 1.1) for j in range(21)]
-        b += [arrow(70, y, 296, y, BLUE, 5, 14), arrow(570, y, 344, y, GREEN, 5, 14), f'<circle cx="320" cy="{y}" r="8" fill="{RED}" stroke="{INK}" stroke-width="1.6"/>']
-        b += [text(70, y+32, lo, 21, BLUE), text(570, y+32, hi, 21, GREEN), text(320, y+34, '2', 26, RED)]
-    save('3-sides.svg', W, H, b, 'Three number lines, each ten times finer than the one above. From the left and from the right an arrow comes closer to the 2 in the middle')
+def pair(s, lang, t, num):
+    p = s.plane(90, 190, 42, (0, 12), (0, 15), step=5, unit_y=10)
+    q = s.plane(90, 390, 42, (0, 12), (0, 3), step=1, unit_y=42, grid=False, numbers=False)
+    for i in (5, 10):
+        s.text(q(i, 0)[0], 410, i, GREY, size=14)
+    for j in (1, 2):
+        s.text(80, q(0, j)[1] + 5, j, GREY, at='end', size=14)
+    s.curve([p(i / 10, (i / 10) ** 2 / 10) for i in range(121)])
+    s.line(*q(0, 0), *q(12, 2.4), BLUE, 2.5)
+    s.line(*p(8, 6), *p(12, 14), ORANGE, 3)
+    s.line(*p(10, 10), *p(10, 0), GREY, 1.5, '5 5')
+    s.line(p(10, 0)[0], 216, *q(10, 0), GREY, 1.5, '5 5')
+    s.dot(*p(10, 10), ORANGE)
+    s.dot(*q(10, 2), ORANGE)
+    s.text(p(10, 10)[0] - 14, p(10, 10)[1] - 6, t['slope'], at='end', bold=True)
+    s.text(q(10, 2)[0] - 14, q(10, 2)[1] - 8, t['height'], at='end', bold=True)
+    s.text(104, 28, t['way'], at='start')
+    s.text(104, 262, t['deriv'], at='start')
+    s.text(350, 432, t['time'])
 
-    # the play on paper: two marks move towards the instant
-    W, H = 620, 220
-    b = [f'<rect x="96" y="96" width="428" height="26" fill="{WATER}" stroke="{INK}" stroke-width="1.4"/>', f'<rect x="96" y="122" width="428" height="14" fill="{WOOD}" stroke="{INK}" stroke-width="1.4"/>', cork(310, 98, 13)]
-    b += [arrow(150, 66, 286, 66, BLUE, 4, 13), arrow(470, 66, 334, 66, GREEN, 4, 13), text(180, 52, '1.9', 21, BLUE), text(442, 52, '2.1', 21, GREEN), text(310, 62, '?', 32, RED)]
-    b += [line(x, 124, x, 134, '#fff', 3.4) for x in (150, 230, 286, 310, 334, 390, 470)]
-    b += [person('alice', 52, 206, 1, 1, 34), person('oliver', 570, 206, 1.02, -1, 30), cat(310, 206, .6, INK, 1), line(14, 207, 606, 207, SOFT, 2)]
-    save('play-still.svg', W, H, b, 'A cork in a channel. From the left comes 1.9 and from the right comes 2.1, and above the cork stands a question mark')
+
+def third(s, lang, t, num):
+    p = s.plane(210, 200, 62, (-2, 2), (-8, 8), step=1, unit_y=19, grid=False, numbers=False)
+    pts = [i / 50 for i in range(-104, 104)]
+    s.curve([p(x, cube(x)) for x in pts])
+    s.line(*p(-2.25, -8.75), *p(3, 7), ORANGE, 2.5)
+    for a in (1, -2):
+        s.dot(*p(a, cube(a)), ORANGE)
+    s.text(p(1, 1)[0] + 16, p(1, 1)[1] + 12, t['touch'], at='start')
+    s.text(p(-2, -8)[0] - 6, p(-2, -8)[1] + 30, t['again'], at='start')
+    for i in (-2, -1, 1, 2):
+        s.text(p(i, 0)[0] + (8 if i == 1 else 0), 200 + (18 if i > 0 else -10), str(i).replace('-', '−'), GREY, size=14)
+    q = s.plane(540, 200, 110, (-1, 1), (-1, 1), unit_y=130, grid=False, numbers=False)
+    s.line(410, 200, 670, 200, ORANGE, 3)
+    s.curve([q(i / 50, cube(i / 50)) for i in range(-54, 55)])
+    s.dot(*q(0, 0), ORANGE)
+    s.text(552, 226, t['cross'], at='start')
+    s.text(410, 188, t['level'], at='start')
+
+
+def road(s, lang, t, num):
+    s.road(t['road'])
+
+
+def draw(lang, t, num):
+    for i, (picture, h) in enumerate(((channel, 265), (averages, 325), (turning, 380), (pair, 445), (third, 400), (road, 215))):
+        s = Sheet(700, h)
+        picture(s, lang, t, num)
+        s.save(f'{i + 1:02d}', lang, t['titles'][i])
+
+
+both(draw, TEXT)

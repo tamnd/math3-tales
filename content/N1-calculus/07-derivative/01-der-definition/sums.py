@@ -1,29 +1,46 @@
-"""The sums of N1 7.1: the cork in the race, the averages round ten seconds, the stopwatch, and the puzzles."""
+"""The numbers of N1 7.1: the cork on the channel, its averages near ten seconds, and the quotients of six functions."""
 from fractions import Fraction as F
+from math import sqrt
 
 
-def s(t):                                      # metres after t seconds
-    return F(t)**2/10
+def way(t):
+    """Metres from the gate after t seconds."""
+    return F(t) ** 2 / 10 if not isinstance(t, float) else t * t / 10
 
 
-def mean(a, h, f=s):
-    return (f(F(a)+F(h))-f(a))/F(h)
+def average(f, a, h):
+    return (f(a + h) - f(a)) / h
 
 
-# the day, the race, and what Oliver writes beside the chalk marks
-assert F(43200, 24*60*60) == F(1, 2) and s(10) == 10 and mean(0, 10) == 1
-assert [s(t)*10 for t in range(1, 13)] == [1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144]
-# the second before the wheel and the second after it
-assert mean(10, -1) == F('1.9') and mean(10, 1) == F('2.1') and s(9) == F('8.1') and s(11) == F('12.1')
-assert [mean(10, h) for h in ('-.5', '.5', '-.1', '.1', '-.01', '.01')] == [F(x) for x in ('1.95', '2.05', '1.99', '2.01', '1.999', '2.001')]
-assert s(F('10.1')) == F('10.201') and s(F('9.9')) == F('9.801') and s(F('10.1'))-10 == F('.201') and 10-s(F('9.9')) == F('.199')
-assert all(mean(10, F(k, 1000)) == 2+F(k, 10000) for k in range(-9999, 5000) if k)
-# a hand of ten centimetres is over before the watch says 0.1, and 2.0005 is refused with a hundredth of a second or less
-assert F('.1')/mean(10, F('.05')) < F('.05') < F('.1') and F('.1')/F('.1') == 1
-assert mean(10, F('.001')) == F('2.0001') < F('2.0005') and abs(mean(10, F('.09'))-2) < F('.01') and abs(mean(10, F('-.09'))-2) < F('.01')
-# the same at each place, and the cube
-assert all(mean(a, h) == F(a, 5)+h/10 for a in range(1, 13) for h in (F(1, 7), F(-1, 9))) and [F(a, 5) for a in (0, 1, 5, 10)] == [0, F('.2'), 1, 2]
-cube = lambda x: F(x)**3                       # noqa: E731
-assert all(mean(1, h, cube) == 3+3*h+h*h for h in (F(1, 7), F(-1, 9))) and mean(5, F('.1')) == F('1.01') and F(100, 20) == 5
-assert all(x**3-(3*x-2) == (x-1)**2*(x+2) for x in range(-5, 6))
-print('ok')
+STEPS = [F(1), F(1, 10), F(1, 100)]
+
+
+def cube(x):
+    return x ** 3
+
+
+if __name__ == '__main__':
+    assert [way(t) for t in (1, 2, 3, 5, 9, 10, 11, 12)] == [F(1, 10), F(4, 10), F(9, 10), F(25, 10), F(81, 10), 10, F(121, 10), F(144, 10)]
+    assert average(way, F(10), F(-10)) == 1
+    assert [average(way, F(10), -h) for h in STEPS] == [F(19, 10), F(199, 100), F(1999, 1000)]
+    assert [average(way, F(10), h) for h in STEPS] == [F(21, 10), F(201, 100), F(2001, 1000)]
+    assert [10 - way(10 - h) for h in STEPS] == [F(19, 10), F(199, 1000), F(1999, 100000)]
+    # the quotients, exact, at many places
+    for a in (F(1), F(3, 2), F(-2), F(7)):
+        for h in (F(1, 3), F(-1, 7), F(1, 1000)):
+            assert average(way, a, h) == a / 5 + h / 10
+            assert average(lambda x: 3 * x, a, h) == 3
+            assert average(lambda x: x * x, a, h) == 2 * a + h
+            assert average(cube, a, h) == 3 * a * a + 3 * a * h + h * h
+            assert average(lambda x: 1 / x, a, h) == -1 / (a * (a + h))
+            if a > 0:
+                assert abs(average(sqrt, float(a), float(h)) - 1 / (sqrt(a + h) + sqrt(a))) < 1e-9
+    assert [average(cube, F(1), h) for h in STEPS[1:]] == [F(331, 100), F(30301, 10000)]
+    assert [average(cube, F(1), -h) for h in STEPS[1:]] == [F(271, 100), F(29701, 10000)]
+    # the tangent of the cube at 1 is 3x - 2, and it meets the curve again at -2
+    assert 3 * -2 - 2 == cube(-2) == -8 and all(cube(x) - 3 * x + 2 == (x - 1) ** 2 * (x + 2) for x in (F(1, 3), -5, 4))
+    # the tangent of the cork at 10
+    assert 10 + 2 * (12 - 10) == 14 and way(12) - 14 == F(4, 10)
+    # question 1: 5 t^2 at t = 2, question 3: slope 3 at both 1 and -1
+    assert average(lambda t: 5 * t * t, F(2), F(1, 10)) == F(205, 10) and 3 * 1 == 3 * (-1) ** 2
+    print('ok')

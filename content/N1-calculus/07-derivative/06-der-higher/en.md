@@ -1,241 +1,161 @@
 ---
 title: How Fast the Fast Gets Faster
+form: 2
+quote: "I kept perfectly still. It was the cup that left."
+by: "Half a cup of tea, speaking from a pair of trousers"
 ---
 
-::: sofar
-**The story so far.** The old wheel broke at fourteen minutes past nine, and the clock on its shaft has stood at 9.14 ever since. Now a new one hangs in the race, made for two metres a second. The gate goes up by a crank and a round drum, slowly, one centimetre for each number. At 9.14 the wheel shall turn. From then on it is three hours to the ninth sack. And the letter in Oliver's pocket still has no answer.
+On the road from the mill down to the town there are four letter boxes, and the sledge has to stop at each of them. It was drawn by the mule that the miller had lent, and this mule had four ways of starting. Professor Abel still had half a cup of tea. He was wet already, and so he declared the tea to be an instrument, and nobody was allowed to drink it. Alice and Oliver were allowed to come along. They sat behind him on the sacks and looked into the cup. On the open road, where the speed stayed the same, the tea was level, however fast they went. At each start it climbed up the back wall of the cup, and at each stop it climbed up the front. *What does tea measure, if it does not measure the speed?*
+
+## The speed of the speed
+
+Let us write down the speed of the sledge for a few seconds, once on the open road, once at a start and once at a stop.
+
+| | Speed, second by second (m/s) | Change in each second | The tea |
+|---|---|---:|---|
+| Open road | 4, 4, 4, 4 | 0 | level |
+| Start | 0, 2, 4 | 2 | up at the back |
+| Stop | 4, 2, 0 | −2 | up at the front |
+
+The tea follows the second column of numbers. It shows how fast the speed changes. The speed is a function of the time, so it can have a derivative too. This is the derivative of the derivative, and it is called the **second derivative**. Let $f(t)$ be the position of the sledge on the road, in metres. Then $f'(t)$ is the speed, with a minus sign if the sledge goes backwards. And $f''(t)$ is the speed of the speed, which is also called the **acceleration**. It is counted in metres a second, for each second, written m/s².
+
+![Figure 1. Three cups on the same sledge, which goes to the right. Only the change of the speed makes the tea slant.](figs/01-en.svg)
+
+How much does the tea slant? Here we take one sentence from physics on trust: with the acceleration $a$ the surface gets about the slope $\frac a{10}$. With $a=2$ this is $\frac15$. In a cup that is $8$ centimetres wide the tea then stands $0.8$ centimetres higher at the back than before. A cup that is full to the brim cannot keep that.
+
+The cork of Chapter 7.1 also has an acceleration. Its distance is $\frac{t^2}{10}$, its speed is $\frac t5$, and the derivative of this is $\frac15$, at each instant the same. In each second the cork gets faster by one fifth of a metre a second. And what comes after that? The derivative of the constant $\frac15$ is $0$.
+
+![Figure 2. The cork: its distance, its speed and its acceleration, one under the other. Each graph shows the slope of the one above it.](figs/02-en.svg)
+
+::: {.verse}
+**Half a Cup of Tea**
+
+| We travel fast, the tea is flat.
+| We travel slow, the same.
+| And nobody can read from that
+| How fast or far we came.
+|
+| But when we start, it climbs behind,
+| And when we stop, before.
+| The change of speed is all you'll find
+| In half a cup, no more.
 :::
 
-On Saturday at half past eight, by the professor's watch, all of them stood behind the rope in the snow, and nobody spoke. The clock of the mill said 9.14. It had been saying so for a week.
+## Three letter boxes
 
-"This one doesn't count," said the miller through the window, from her crank. "This one's for trying." And she began. "One. Two."
+"Then a start is a start," said Oliver. "First the speed is nothing, and then it is something." The professor gave him the pencil and made him write down what the mule did. Before the instant $0$ the sledge stood still each time.
 
-The gate rose without a sound. Under it the water came out as a thread, then as a ribbon. The first paddle moved, as if somebody had said good morning to it. "Five. Six." The second one followed, and the third. "Nine. Ten." The peg sprang in. The wheel turned, large and dark and dripping, with two metres a second at the rim. Nothing cracked. Nothing cracked at eleven, and nothing at thirty.
+| Letter box | Position after $t$ seconds | Speed | Second derivative | At the instant $0$ |
+|---|---:|---:|---:|---|
+| first | $2t$ | $2$ | $0$ | the speed jumps from 0 to 2 |
+| second | $t^2$ | $2t$ | $2$ | the speed does not jump, the second derivative does |
+| third | $\frac{t^3}3$ | $t^2$ | $2t$ | neither of them jumps |
 
-"It holds," said the wheelwright. He had to say it twice, because the first time there was only steam. Then he put his pencil into its case. They had not known until then that it had one. "I'm going to bed."
+At the first box the mule was in full swing before the rope was tight. The graph of the position has a corner, and at $0$ there is no speed, as with the wheel in Chapter 7.3. A quarter of the tea was gone. At the second box the sledge had a speed at each instant, and it began with $0$. But from one instant to the next the tea stood slanted, and it splashed. At the third box the mule was thinking of something else. For a whole second it leaned into the rope little by little. The tea leaned back little by little too, and not one drop was lost.
 
-"You're not," said the miller.
+![Figure 3. Three starts. In the top row the position, below it the speed, below that the second derivative. The orange corner moves down one step each time, and below it there is a jump. The last graph of the first start is pale, because at 0 there is not even a first derivative.](figs/03-en.svg)
 
-She stood in the door. In her hand she had the cup, and her sleeve was wet up to the elbow.
+In the top row the second and the third start look nearly the same. You need the tea to see the difference.
 
-## Twice
+## The fourth letter box
 
-"When the stone runs, there's a cup of tea on it," said the miller, "full to the brim, close to the middle. It goes round with the stone, and I look at it. As long as the tea's quiet, everything's well. It has just slopped over. Twice."
+At the fourth box the mule went too far, up a small slope. The sledge slid back, and the mule held it by the rope, so that it got slower and slower. It stood still just at the box, and set off again at once. We count the position from the box, forward is plus, and the instant $0$ is the one at which the sledge stands there. In the last two seconds before it the position was $t^2$, and from then on it was $t^3$. So at the time $-2$ the sledge was $4$ metres past the box, and its speed was $2\cdot(-2)=-4$. That means $4$ metres a second backwards.
 
-"When?" asked the wheelwright.
+Oliver calculated with care. Both formulas give the position $0$ at the instant $0$. The speeds are $2t$ and $3t^2$, and both give $0$ too. "They fit," he said. "It is one smooth ride." And he took the cup and held it full of confidence over his own knees.
 
-"At nought, when I began. And at ten."
+Now to the next step. The second derivatives are $2$ on the left and $6t$ on the right. At $0$ one says $2$, and the other says $0$. The tea had been standing slanted, and from one instant to the next it was to be level. Oliver now had trousers like the professor's.
 
-"And in between?"
+![Figure 4. The fourth start. The positions meet, the speeds meet, and the second derivatives do not.](figs/04-en.svg)
 
-"Not a drop. In between it leaned a bit to one side and kept still."
+At a joint one must not only compare the formulas. One must take the difference quotient, and take it anew for each order. For the speed at $0$ it is $\frac{f(h)}h$, and this is $h$ on the left and $h^2$ on the right. Both go to $0$, so $f'(0)=0$. For the second derivative it is $\frac{f'(h)}h$. This is $2$ on the left and $3h$ on the right. There is no common limit, and so $f''(0)$ does not exist.
 
-"A drop of tea!" said the wheelwright.
+::: {.verse}
+**At the Joint**
 
-"That's no drop of tea, that's a blow. Something goes through the whole mill there, twice each morning. Today it's the tea. In a month it's a wedge. By spring it's a paddle." She put the cup down in front of him. "You've made me a wheel for two. It holds. Now somebody make me a mill for thirty years."
-
-"But at ten there isn't any corner now!" said Alice. She had worked it out herself on Wednesday, and she was a little hurt. "Up to ten the way is $t\cdot t$ by ten, and after that it's always two. It fits. The ruler lies on it from both sides."
-
-"So the cup is wrong," said the professor kindly.
-
-They all looked at the cup.
-
-"It's when the wheel gets *faster* that tea slops over," said Oliver. "Everybody knows that. You start off, and it's in your lap."
-
-"Between nought and ten it got faster the whole time," said the miller. "And there it kept still."
-
-Alice wrote the speeds on the door, below the nails from Tuesday. The wheel had stood, and then it had gone at a fifth of a metre after one second, two fifths after two, and so on. She took centimetres, because she was tired of commas and points.
-
-| Count | −2 | −1 | 0 | 1 | 2 | 3 | ... | 9 | 10 | 11 | 12 |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| Speed, in centimetres a second | 0 | 0 | 0 | 20 | 40 | 60 | ... | 180 | 200 | 200 | 200 |
-
-Have a look at this row before you read on. In between, all is quiet, although the wheel gets faster and faster there. At nought and at ten something happens. What is it?
-
-## One floor down
-
-"I'll bend it," said Alice, and fetched the lath.
-
-It was no longer the way that she had on the door, but the *speed*. The nails went along the bottom as far as nought. Then they went up in a straight line, like a roof, and from ten on they ran along level at two hundred. The lath lay well on all three pieces. But at nought it did not want to go round, and at ten it did not want to either. It creaked.
-
-"There they are," said Alice. "Both of them. They haven't gone. They've only gone one floor down."
-
-Oliver put his finger on the roof. "Here it gets twenty more each second," he said slowly. "And here, before nought, it gets nothing more. And after ten, nothing more. So the speed..." He stopped, and then it came out of him all at once. "The *speed* has got a speed! How fast the fast gets faster! You just do the same thing again! First nought, and then without any warning it's twenty, and at ten it's nought again, bang. *That's* what the cup feels."
-
-"And as long as it's twenty all the time?"
-
-"Then it leans to one side and gets used to it. It isn't the fast that slops over, and it isn't the getting faster. It's when the getting faster *jumps*."
-
-"The second derivative," said the professor. "That is all there is to the name. One takes the derivative, and then one takes the derivative of that. On the road it is called the acceleration."
-
-"And what comes after that?" asked Alice.
-
-"The third."
-
-"And after that?"
-
-"You have understood it," said the professor.
-
-![Figure 1. The round drum. The speed rises like a roof. Where the roof begins and where it ends there is a corner, and there the tea slops over. In between the cup leans and keeps still.](figs/1-round.svg)
-
-## What the lemon was good for
-
-"So the speed mustn't begin like a roof," said the wheelwright. He had taken the pencil out of its case again. "It must begin with nothing. And not only the speed. The *getting faster* must begin with nothing, and it must end with nothing."
-
-"Nothing at the beginning and nothing at the end," said Alice. She had heard that before. She had even seen it, on Thursday evening, from the ladder, with the lamp in her hand. It had swung to one side, and it had got slower, and it had not knocked against anything.
-
-"Sixty in the middle," said Oliver at the same time, "and at the tips..."
-
-They looked at each other, and then they both ran. On the ladder to the loft there is room for only one, so they argued about it on the way up.
-
-The lemon hung on its nail.
-
-At its tip a turn takes no rope. So at first the gate hardly rises, then faster and faster up to the thick middle, and then less and less, down to the other tip. Oliver took his finger along the whole train, and Alice wrote.
-
-| Count | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| Speed with the round drum | 0 | 20 | 40 | 60 | 80 | 100 | 120 | 140 | 160 | 180 | 200 |
-| Speed with the lemon | 0 | 6 | 21 | 43 | 70 | 100 | 130 | 157 | 179 | 194 | 200 |
-| How much faster a second, with the lemon | 0 | 11 | 19 | 25 | 29 | 30 | 29 | 25 | 19 | 11 | 0 |
-
-"At ten it's two metres as well," said Oliver. "And the third row begins with nothing and ends with nothing!"
-
-"*Clever*," said the wheelwright. "He said it was a clever one. And I hung it up for forty years as if it were a ham."
-
-"And my kitchen?" said the miller. "That was sixty-five."
-
-"Forty wide by one and a half makes sixty," said Alice. "The five came from the side board. Does it still go out?"
-
-The miller went and kicked the side board. It did not move. In the night it had frozen in, exactly where the hole was forty wide, and it would stay frozen until the thaw.
-
-"Sixty," said the miller. "Then I keep my feet dry until March."
-
-![Figure 2. Three floors for each drum: the way, the speed, and how fast the speed grows. With the round drum there are two corners on the middle floor and two jumps below. With the lemon the corners are on the lowest floor.](figs/2-floors.svg)
-
-They changed the drums. The miller filled the cup so full that the tea stood higher than the rim, and carried it to the stone without breathing. The professor looked at his watch and raised his hand. He let it fall at fourteen minutes past nine. "One," said the miller.
-
-The wheel began to move, and nobody could have said when. It just was not standing still any more. At five it was rolling. At nine you would have sworn that it had always been turning. At ten the peg sprang in, and nobody noticed.
-
-The clock on the shaft gave a tick. For a week it had been wrong, except twice a day, and now it was right and went on from there.
-
-They crowded round the stone. In the middle the cup was going round, full to above the brim, and in the tea there was a small lamp, which was the lamp from the ceiling. It did not even tremble.
-
-::: {.play #still-tea}
-![](figs/play-still.svg)
-
-**Can you do it without a drop?** You choose how much faster the wheel gets, at the counts 0, 2, 4, 6, 8 and 10. Above it you see the speed that comes out. At the end it has to be the speed that was ordered, and the tea must stay in the cup. Later you may not go above a limit, and in the last round the wheel has to stop. On paper, take a full cup on a tray and carry it round a table. Watch when it slops over.
+| The places meet, the speeds meet too,
+| And still there's tea outside.
+| The next one falls to nought from two.
+| And that no cup can hide.
+|
+| So put the quotient to the test
+| At every step anew.
+| One step may hold like all the rest,
+| The next may break in two.
 :::
+
+## Down to nothing, or never
+
+One can go on. The derivative of $f''$ is $f'''$, and because the strokes soon get hard to count, one writes a number in brackets from about the fourth on: $f^{(4)}$, and in general $f^{(n)}$. The brackets say that this is not a power. Let us try it with two functions:
+
+| | $f$ | $f'$ | $f''$ | $f'''$ | $f^{(4)}$ |
+|---|---:|---:|---:|---:|---:|
+| a polynomial | $x^3-2x$ | $3x^2-2$ | $6x$ | $6$ | $0$ |
+| one over $x$ | $\frac1x$ | $-\frac1{x^2}$ | $\frac2{x^3}$ | $-\frac6{x^4}$ | $\frac{24}{x^5}$ |
+
+A polynomial loses one power at each step, and in the end nothing is left. With $\frac1x$ it goes the other way. By Chapter 7.5 the derivative of $\frac1{x^n}$ is $-\frac n{x^{n+1}}$. So each step brings a new factor, first $1$, then $2$, then $3$, and a new minus sign. So the $n$-th derivative is $\frac{n!}{x^{n+1}}$, with a minus sign if $n$ is odd. Here $n!$ means $1\cdot2\cdot3\cdots n$.
+
+For a product the rule of the two strips is used twice. From $f'g+fg'$ we get $f''g+f'g'$ and $f'g'+fg''$, together
+
+$$(fg)''=f''g+2f'g'+fg''.$$
+
+These are the numbers $1,2,1$ from $(a+b)^2=a^2+2ab+b^2$. There $ab$ comes twice, once as $a\cdot b$ and once as $b\cdot a$. Here $f'g'$ comes twice, because $f$ can get its stroke first, or $g$.
+
+## A ladder
+
+So there are different degrees of smoothness, and they have names. A function on an open interval is of **class $C^0$** if it is continuous. It is of class $C^1$ if it has a derivative everywhere and this derivative is continuous, and of class $C^2$ if the same holds for the second derivative too. This goes on for each $k$. What is in $C^2$ is also in $C^1$, for where there is a second derivative, the first one has no jump, by Chapter 7.3.
+
+![Figure 5. The ladder of smoothness. Each start of the mule stands on the highest rung that it reaches.](figs/05-en.svg)
+
+The starts of the mule show that each rung is a real one. The first is in $C^0$ only, the second and the fourth are in $C^1$ and not in $C^2$, and the third is in $C^2$ and not in $C^3$. Polynomials stand above all rungs. One can take their derivative as often as one likes, and this is called $C^\infty$ or **smooth**.
+
+Why does one ask that the derivative be continuous? Because it need not be. The function $x^2\sin\frac1x$ from Chapter 7.3, with the value $0$ at $0$, has a derivative everywhere, and at $0$ it is $0$. At all other places the rules give the slope $2x\sin\frac1x-\cos\frac1x$. (That the cosine is the derivative of the sine comes in Chapter 16.) Close to $0$ the first part is very small, but the second swings between $-1$ and $1$ again and again. So the derivative exists at each place, and still it is not continuous.
+
+What is all this good for? A force makes an acceleration and not a speed, and so physics is written with second derivatives. And whoever lays rails must not join a straight piece directly to a circle. The place and the direction would fit, but the bend would begin all at once, and each cup on the train would notice. So one puts a piece between them in which the bend grows little by little.
+
+## The road so far
+
+![Figure 6. From the cup of tea to the ladder.](figs/06-en.svg)
+
+At the bottom of the hill two posts stood by the road, a kilometre apart. At each a clerk sat in a small hut and wrote down in a book when a sledge went by, to the second, and sent the time to the other one by telegraph. That was all they did. Between the posts there was a wood, and nobody saw the road there. The professor held the empty cup out into the wind to dry it. Then he asked the second clerk how fast they had been in the wood. The clerk looked at the two times, and he began to smile. What could he know?
 
 ## The mathematical secret
 
-> **Higher derivatives.** If the derivative $f'$ has a derivative itself, this is called the second derivative $f''$. Go on in the same way, and you get $f'''$, and in general $f^{(n)}$. A function is of class $C^k$ if it has $k$ derivatives and the $k$-th one is continuous. If that holds for each $k$, the function is called smooth.
+> **Higher derivatives.** Let $f$ be differentiable on an open interval. If $f'$ is differentiable at $a$, then
+> $$f''(a)=(f')'(a)$$
+> is the **second derivative** of $f$ at $a$. In the same way $f^{(n)}=\bigl(f^{(n-1)}\bigr)'$, and $f^{(0)}=f$.
+>
+> **Classes.** $f$ is of **class $C^k$** on an open interval if $f^{(k)}$ exists at each point of it and is continuous. $f$ is **smooth**, or of class $C^\infty$, if this is so for each $k$. Then
+> $$C^\infty\subseteq\dots\subseteq C^2\subseteq C^1\subseteq C^0,$$
+> and each step from $C^{k+1}$ to $C^k$ brings in new functions.
 
-$C^0$ means: no jump. $C^1$ means: the way has a speed everywhere, and the speed does not jump. That is Wednesday's lesson, and the round drum passes. $C^2$ means: the speed too has a speed, and that one does not jump either. The round drum fails, and the lemon passes.
+The sign $\subseteq$ means "is contained in". So each class lies in the next one on its right, and the smooth functions lie in all of them.
 
-The way with the round drum is $0$ before the start and then $t^2/10$. So the speed is $0$ and then $t/5$, with a corner at $0$, and the second derivative would have to be $0$ from the left and $\frac15$ from the right. With the lemon the way is
+## Alice's notebook
 
-$$\frac{t^3}{50}-\frac{t^4}{1000},$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Second derivative | The slanted tea | How fast the speed changes |
+| $f^{(n)}$ | Strokes, and then a number in brackets | Going on as long as it goes |
+| $(fg)''$ | 1, 2, 1 | The product rule, used twice |
+| The joint | The trousers of Oliver | A check with the quotient for each order |
+| Class $C^k$ | The ladder of the mule | To say how smooth a function is |
 
-and its second derivative is $\frac{3t}{25}-\frac{3t^2}{250}$. This is $0$ at $t=0$ and at $t=10$, and so it joins on to the nought on both sides.
+## Think about it
 
-One floor lower the lemon has its corners as well. They are only further down. In the same way $x\,|x|$ is $C^1$ and not $C^2$, and $|x|^3$ is $C^2$ and not $C^3$, and you can build such a function for each step of the stair. At the places where two pieces meet, you must look yourself, at each floor. The formulas left and right do not do it for you.
+1. A sledge goes $5$ metres a second and the tea is level. What can you say about the acceleration? And if the tea is level in a sledge that stands still?
+2. The function $x\,|x|$ is $x^2$ on the right of $0$ and $-x^2$ on the left. On which rung of the ladder does it stand?
+3. Find the second derivative of $x^2\cdot x^3$, once with the rule for the product and once directly.
 
-A polynomial is smooth, and with each step it loses a power. $t^4$ becomes $4t^3$, $12t^2$, $24t$, $24$, and then nought for ever. And a product has a second derivative with a two in it, because each strip gets new strips: $(fg)''=f''g+2f'g'+fg''$.
-
-## Puzzles
-
-1. Find all derivatives of $t^3-2t^2+5$. From which one on is there only nought?
-2. A sledge has gone $20t-t^3$ metres after $t$ seconds. How fast is it at $t=2$? Is it getting faster or slower there?
-3. Let $f(x)=x^2$ for $x\le0$ and $f(x)=x^3$ for $x>0$. Does it have a corner at $0$? Does the first derivative have one?
-
-::: answers
-**1.** $3t^2-4t$, then $6t-4$, then $6$, and from the fourth on nought. **2.** The speed is $20-3t^2$, which is 8 metres a second. The second derivative is $-6t=-12$, so it is getting slower. **3.** $f$ has none, because from both sides the slope goes to $0$. But $f'$ is $2x$ on the left and $3x^2$ on the right, with the slopes $2$ and $0$. So $f'$ has a corner, and $f$ is $C^1$ and not $C^2$.
+::: {.answers}
+**Answers.** 1. In both cases it is $0$. The tea cannot tell the two sledges apart. 2. The derivative is $2x$ on the right and $-2x$ on the left. At $0$ the quotient is $\frac{h\,|h|}h=|h|$ and goes to $0$. So $f'(x)=2\,|x|$ everywhere. That is continuous, but it has a corner at $0$. So the function is in $C^1$ and not in $C^2$. 3. The rule gives $2\cdot x^3+2\cdot2x\cdot3x^2+x^2\cdot6x=20x^3$. Directly: $x^5$ has the derivative $5x^4$, and this has the derivative $20x^3$.
 :::
 
-## Where the story is not quite true
+## History notes
 
-The tea in a real cup would lean over so little, at a fifth of a metre a second in each second, that you would need good eyes. And on a stone that turns it also feels the way round. But a cup that is full to above the brim is a good judge all the same.
+**Equal increases in equal times.** In his "Two New Sciences" Galileo Galilei defined the evenly accelerated motion: in equal times the speed gets equal increases. One of his speakers proposes something else, namely that the speed grows with the *distance* that has been covered. The answer is that this is wrong, and that the author himself had shared the same error for some time. In our words the right definition says that the derivative of the speed is constant. The cork in the channel is such a motion.
 
-In real things nothing jumps at once. Wood bends, rope stretches, and a corner is rounded off a little. For the person who feels it, a jump and a very quick change are the same.
+*Source: Galileo Galilei, "Two New Sciences", translated by H. Crew and A. de Salvio, Third Day, Galileo and Einstein, University of Virginia.*
 
-## On the landing
+**Strokes and letters.** The strokes in $f'$ and $f''$ come from Joseph-Louis Lagrange. He used them in 1797 in his book "Théorie des fonctions analytiques". Gottfried Wilhelm Leibniz had written $dx$ and $dy$ since a manuscript of November 1675, more than a hundred years earlier. Both ways are still in use. In the letters of Leibniz the second derivative is written $\frac{d^2f}{dx^2}$. The strokes are shorter, and the letters say by what one takes the derivative.
 
-"Now we can answer it," said Oliver.
-
-He put the letter on the lid of the flour chest. *How fast does it flow at one instant? I shall be at the source.* On the day when it came he had wanted to write "a metre every second" below it, and to post it at the next corner.
-
-"It'll get wet up there," said Alice. "It must be something that one can keep in one's head." And she wrote, and he told her what was missing, and she told him that it did not rhyme.
-
-::: verse
-| In no time at all it goes no way at all,
-| and still it is fast, or it's slow.
-| Take less and less time, from before and behind.
-| One number is left. Then you know.
-|
-| The way has a speed, and the speed has one too,
-| and that one may have one again.
-| We'll gladly work out any one that you like.
-| You just have to tell us the *when*.
-:::
-
-Below it Oliver wrote: *For example, two metres a second, in the race of the mill, at ten.*
-
-"The letter box is up at the gate of the town," said the miller. "It's emptied at eleven."
-
-"And Edmund?" asked Alice. "He'll be here at 12.14."
-
-The miller pointed at the door. A slip was stuck there. *Edmund & Sons regret. After an examination of the figures, waiting has been given up. The sledge is for sale.*
-
-"So there's only mine now," said the miller. "Take it, but be back when I'm tying the ninth sack. Nine kilometres. There are two posts on the road, one down here and one before the gate. A clerk sits in each, and stamps the time on your card."
-
-"And what else does he write down?"
-
-"Nothing else. The time."
-
-"So he can't see how fast I'm going," said Oliver. He was already sitting on the sledge. "Only when I'm there."
-
-"I can't see that, either," said the miller. "And the pony's slow. It takes one step for each number that I count. Always has. One, two, three. You'll see."
-
-Oliver took the reins. "One," he said, and the pony took a step. He thought about it. "Four," he said. "Nine. Sixteen!"
-
-The pony pricked up its ears. Nobody had ever counted to it like that. "Twenty-five!" they heard from the gate of the yard, "thirty-six!", and then only the runners, and one of them was singing.
-
-Where the sledge had cut the corner, the snow had slid off a stake. Alice went over to it. It had a number and nothing else, and she wrote it in her notebook, below the others.
-
-*1,024.*
-
-![Figure 3. Saturday, a little after half past nine. The wheel turns, the stake has a number, and the pony has found out how squares go.](figs/3-yard.svg)
-
-"How fast is he going?" asked the professor, and shaded his eyes with his hand.
-
-"At which instant?" said Alice.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**At work today · Two metres per second, per second, per second**
-
-How fast the acceleration changes is felt in your stomach. The third derivative of the way has a name in the international standard ISO 2041: *jerk*. Those who design trains are usually asked to keep it below 2 metres per second cubed, for the comfort of the passengers. A track does not change from a straight line to a round bend at once, either. In between lies a curve that begins to bend with nothing and then bends more and more evenly. It is called a clothoid, and it is the lemon of the railway.
-
-*Source: Physics FAQ, "What term is used for the third derivative of displacement?"; D. Eager, A.-M. Pendrill, N. Reistad, European Journal of Physics 37 (2016) 065008.*
-:::
-
-::: card
-**Where the word comes from · Snap, crackle and pop**
-
-Speed, acceleration, jerk. And then? For the fourth derivative there is no name on which all agree. Some say *jounce*, and many say *snap*. Whoever says snap calls the fifth and the sixth one *crackle* and *pop*. A paper by three authors uses the words in earnest, for roller coasters and trampolines. Its authors reason just as Alice did: speed does not switch on at once, so there is acceleration. That does not switch on at once either, so there is jerk. And so on, down the stairs.
-
-*Source: D. Eager, A.-M. Pendrill, N. Reistad, "Beyond velocity and acceleration: jerk, snap and higher derivatives", European Journal of Physics 37 (2016) 065008.*
-:::
-
-::: links
-**Next tale:** 8.1, *Flat at the Top*. On Monday there is a letter for Oliver, and it is not an answer.
-
-**Look back:** 7.3, *The Corner on the Wheel*. There the corner was on the top floor, and it cost a paddle.
-
-**A postcard from the station N7** (The Ocean of Functions): *"Dear Alice, there is water down here without any corner, on any floor, as deep as we have dived. Where one of our diving bells is let down softly enough, nobody notices the start. Edmund & Sons, Diving Bells."*
-
-**In the Math3 Handbook:** N1, section 7.6, definitions `def:higher-derivative` and `def:class-ck`, examples `ex:der-higher` and `ex:der-ck-ladder`, pitfall `pit:der-ck-check-point`.
-:::
+*Source: J. Miller, "Earliest Uses of Symbols of Calculus", MacTutor.*
