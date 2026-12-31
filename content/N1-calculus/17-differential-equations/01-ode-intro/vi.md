@@ -75,7 +75,7 @@ Ngoài chúng ra còn đường nào khác không? Hôm nay ta tạm tin là kh�
 
 ## Thả từ đâu?
 
-Riêng phương trình thì chưa chọn ra một đường cong nào. Phương trình cho phép cả một họ đường cong, mỗi số $C$ một đường. Chỗ thả nút bấc mới là thứ quyết định, và nó có tên là **giá trị ban đầu**. Tại $x=0$ ta có $e^0=1$, nên chỗ thả là $1+C$. Nút của Oliver thả ở 1,1 ứng với $C=0{,}1$, nút của Alice thả ở 0,9 ứng với $C=-0{,}1$. Số $e^3$ xấp xỉ 20,1, thế là 10 xentimét cách cây gậy lúc đầu đã thành khoảng 2 mét.
+Riêng phương trình thì chưa chọn ra một đường cong nào. Phương trình cho phép cả một họ đường cong, mỗi số $C$ một đường. Chỗ thả nút bấc mới là thứ quyết định, và chỗ ấy có tên là **giá trị ban đầu**. Tại $x=0$ ta có $e^0=1$, nên chỗ thả là $1+C$. Nút của Oliver thả ở 1,1 ứng với $C=0{,}1$, nút của Alice thả ở 0,9 ứng với $C=-0{,}1$. Số $e^3$ xấp xỉ 20,1, thế là 10 xentimét cách cây gậy lúc đầu đã thành khoảng 2 mét.
 
 | Chỗ thả | $C$ | Sau 1 m | Sau 2 m | Ở tấm lưới |
 |---:|---:|---:|---:|---:|
@@ -149,6 +149,6 @@ Một nghiệm luôn đi kèm với một khoảng, và khoảng ấy có thể 
 
 ## Ghi chú lịch sử
 
-**Đường cong chỉ biết qua tiếp tuyến.** Florimond de Beaune sinh năm 1601 ở Blois, có điền trang, từng học luật và làm toán vì thích. Trong một bài toán của ông, đường cong không được cho trước. Ông cho một tính chất của tiếp tuyến và hỏi đường cong ấy là đường nào. Cuối thế kỷ 17, người ta gọi loại bài này là "bài toán ngược của tiếp tuyến". Ngày 5 tháng 3 năm 1639, ông kể cho Marin Mersenne biết ông cần đến nó để làm gì: ông muốn chứng minh rằng một sợi dây rung và một con lắc mất cùng một thời gian cho dao động nhỏ và dao động lớn. Các nhà viết tiểu sử cho rằng câu hỏi ấy đi trước thời đại năm mươi năm, vì khó mà phát biểu được nếu không có vi phân và tích phân.
+**Đường cong chỉ biết qua tiếp tuyến.** Florimond de Beaune sinh năm 1601 ở Blois, có điền trang, từng học luật và làm toán vì thích. Trong một bài toán của ông, đường cong không được cho trước. Ông cho một tính chất của tiếp tuyến và hỏi đường cong ấy là đường nào. Cuối thế kỷ 17, người ta gọi loại bài này là "bài toán ngược của tiếp tuyến". Ngày 5 tháng 3 năm 1639, ông kể cho Marin Mersenne biết ông cần đến bài toán ấy để làm gì: ông muốn chứng minh rằng một sợi dây rung và một con lắc mất cùng một thời gian cho dao động nhỏ và dao động lớn. Các nhà viết tiểu sử cho rằng câu hỏi ấy đi trước thời đại năm mươi năm, vì khó mà phát biểu được nếu không có vi phân và tích phân.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Florimond de Beaune", MacTutor History of Mathematics, Đại học St Andrews.*

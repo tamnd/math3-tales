@@ -70,7 +70,7 @@ Cột cuối là người quen cũ. Đó là $1000e^{-t/10}$, chỗ tuyết khi 
 
 $$\text{mọi nghiệm}=\underbrace{10t-100}_{\text{một nghiệm có mưa}}+\underbrace{C\,e^{-t/10}}_{\text{mọi nghiệm không mưa}}.$$
 
-Chính đường thẳng $10t-100$ cũng là một nghiệm. Coi là một đống tuyết thì trước ngày 10 nó vô nghĩa, vì nằm dưới 0, nhưng là thành viên trong họ thì nó vẫn làm được việc. Phần $Ce^{-t/10}$ chứa tất cả những gì chỗ xuất phát muốn nói, và phần ấy tắt dần. Bác Lummane đứng dưới chiếc ô hỏng từ nãy, nhìn hết cánh đồng này sang cánh đồng kia. Bác bảo 40 ngày nữa thì nhìn tuyết không ai đoán được cánh đồng nào từng trọc.
+Chính đường thẳng $10t-100$ cũng là một nghiệm. Coi là một đống tuyết thì trước ngày 10 đường này vô nghĩa, vì nằm dưới 0, nhưng là thành viên trong họ thì vẫn làm được việc. Phần $Ce^{-t/10}$ chứa tất cả những gì chỗ xuất phát muốn nói, và phần ấy tắt dần. Bác Lummane đứng dưới chiếc ô hỏng từ nãy, nhìn hết cánh đồng này sang cánh đồng kia. Bác bảo 40 ngày nữa thì nhìn tuyết không ai đoán được cánh đồng nào từng trọc.
 
 ::: {.verse}
 **Hai cánh đồng**

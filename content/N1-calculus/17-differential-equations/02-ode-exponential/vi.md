@@ -59,7 +59,7 @@ Ta đặt cạnh đống tuyết một cái cốc có nước dâng lên. Lúc �
 | 14 | 246,6 | 4,055 | 1000 |
 | 21 | 122,5 | 8,166 | 1000 |
 
-Hai cột đầu đã làm tròn, còn tích thì đúng bằng 1000, và muốn thấy điều đó không cần công thức nào cho tuyết. Gọi $y$ là một đường bất kỳ biết nghe lời, dù ta đã biết hay chưa, và gọi $w$ là lượng nước trong cốc, với $w'=\frac{w}{10}$. Quy tắc đạo hàm của tích cho độ dốc của tích:
+Số tấn tuyết và số lít nước đã làm tròn, còn tích thì đúng bằng 1000, và muốn thấy điều đó không cần công thức nào cho tuyết. Gọi $y$ là một đường bất kỳ biết nghe lời, dù ta đã biết hay chưa, và gọi $w$ là lượng nước trong cốc, với $w'=\frac{w}{10}$. Quy tắc đạo hàm của tích cho độ dốc của tích:
 
 $$(yw)'=y'w+yw'=-\frac{yw}{10}+\frac{yw}{10}=0.$$
 
@@ -90,7 +90,7 @@ Con số 1000 đã biến mất khỏi phép tính. Một đống 40 tấn nằm
 
 ![Hình 4. Cứ 6,93 ngày tuyết lại còn một nửa, dù trước đó có bao nhiêu.](figs/04-vi.svg)
 
-Vậy ngày nào chỗ trũng sạch tuyết? Đường cong không cho ngày nào cả, vì $1000e^{-t/10}$ không bao giờ bằng 0. Nhưng nó cho biết bao giờ còn dưới 10 tấn: sau $10\ln100\approx46$ ngày. Đến lúc ấy thì cũng không nên tin đường cong nữa. Chỉ dẫn được đo trên những đống tuyết lớn, vào những ngày lặng gió. Một mảng tuyết mỏng cuối cùng trên bàn đá còn tùy vào nắng, vào gió, và tan theo cách riêng. Giấy mời mới ghi ngày 50, kèm lời dặn mang theo một cái xẻng.
+Vậy ngày nào chỗ trũng sạch tuyết? Đường cong không cho ngày nào cả, vì $1000e^{-t/10}$ không bao giờ bằng 0. Nhưng đường cong cho biết bao giờ còn dưới 10 tấn: sau $10\ln100\approx46$ ngày. Đến lúc ấy thì cũng không nên tin đường cong nữa. Chỉ dẫn được đo trên những đống tuyết lớn, vào những ngày lặng gió. Một mảng tuyết mỏng cuối cùng trên bàn đá còn tùy vào nắng, vào gió, và tan theo cách riêng. Giấy mời mới ghi ngày 50, kèm lời dặn mang theo một cái xẻng.
 
 ## Trà nguội về hai mươi độ
 

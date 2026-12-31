@@ -59,7 +59,7 @@ Next to the heap we put a glass in which water rises. At the start it holds 1 li
 | 14 | 246.6 | 4.055 | 1,000 |
 | 21 | 122.5 | 8.166 | 1,000 |
 
-The first two columns are rounded, but the product stays at 1,000 exactly, and that can be seen without any formula for the snow. Let $y$ be any curve that obeys, known or unknown, and let $w$ be the glass, with $w'=\frac{w}{10}$. The product rule gives the slope of the product:
+The numbers for the snow and the glass are rounded, but the product stays at 1,000 exactly, and that can be seen without any formula for the snow. Let $y$ be any curve that obeys, known or unknown, and let $w$ be the glass, with $w'=\frac{w}{10}$. The product rule gives the slope of the product:
 
 $$(yw)'=y'w+yw'=-\frac{yw}{10}+\frac{yw}{10}=0.$$
 
