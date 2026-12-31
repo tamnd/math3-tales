@@ -1,0 +1,144 @@
+---
+title: Ba buổi tối yên lặng
+form: 2
+quote: "Ông ấy phải nghỉ nói ba ngày. Những người ở cách đây hai dặm đã gửi lời cảm ơn tôi."
+by: "Bác sĩ của bến cảng"
+---
+
+Sáng hôm sau ngày thị trưởng lên tàu, ông Fendrisk há miệng định chào mọi người thì không có tiếng nào phát ra. Ông đã dùng hết giọng cho ba chiếc mũ. Bác sĩ của bến cảng giơ đèn soi vào cổ họng ông như soi xuống hầm rượu, rồi bắt ông nghỉ nói ba ngày.
+
+Với một sĩ quan cờ hiệu thì chuyện ấy cũng chẳng đáng ngại. Ông chăng một sợi dây ngang căn phòng tròn và trả lời bằng những gì mình có. Một lá cờ trắng nghĩa là có, hai lá cờ trắng nghĩa là không, còn lá sọc xanh nghĩa là "không có trong bảng". Ông vẫn nghiêm khắc y như trước, chỉ dễ chịu hơn nhiều.
+
+Alice và Oliver tận dụng ba buổi tối yên lặng ấy. Mỗi tối hai bạn làm một thí nghiệm, không ai ngắt lời. Bạn cần giấy, kéo, bút chì, hai que diêm và một nắm đậu.
+
+## Phòng thí nghiệm
+
+### Thí nghiệm thứ nhất: những chồng giấy cao bằng nhau
+
+Quy tắc của cả chương là: viết ra tất cả, có kể thứ tự, xem mỗi thứ đã được viết mấy lần, rồi chia. Muốn vậy thì thứ nào cũng phải được viết số lần như nhau. Tối đầu tiên, Alice muốn biết liệu có thể nhìn ra điều đó trước khi xếp giấy hay không.
+
+Cô cắt giấy thành từng mảnh nhỏ, mỗi mảnh ghi một danh sách. Có sáu câu hỏi, và với mỗi câu cô viết ra đủ mọi danh sách có thể có. Rồi cô xáo lên. Oliver phải nói mình sẽ chia cho mấy, hoặc nói rằng các chồng sẽ không cao bằng nhau. Nói xong cậu mới được xếp.
+
+| | Câu hỏi | Mảnh giấy ghi gì | Số mảnh | Hai mảnh cùng nghĩa khi |
+|---|---|---|---:|---|
+| 1 | Đội hai người chọn trong bốn người A, B, C, D | Hai chữ, ghế thứ nhất và ghế thứ hai | 12 | trên đó là cùng hai người ấy |
+| 2 | Từ ghép bằng bốn lá cờ A, A, N, N | A, a, N, n theo một thứ tự (chữ thường là lá cờ thứ hai) | 24 | đổi hết sang chữ hoa thì đọc như nhau |
+| 3 | Tín hiệu hai lá cờ chọn trong bốn lá | Lá trên và lá dưới | 12 | không khác nhau chút nào |
+| 4 | Vòng bốn ngọn đèn, hai đỏ hai trắng | Màu đèn, đọc một vòng | 6 | xoay vòng này thì được vòng kia |
+| 5 | Bốn thuyền trưởng quanh bàn tròn, ảnh trong gương coi như một | Bốn chữ, đọc một vòng quanh bàn | 24 | xoay bàn, hoặc soi gương rồi xoay, thì được nhau |
+| 6 | Hai viên kẹo giống nhau cho ba em 1, 2, 3 | Em nhận viên thứ nhất và em nhận viên thứ hai | 9 | mỗi em đều được số kẹo như nhau trên cả hai mảnh |
+
+Số mảnh giấy tính theo quy tắc nhân. Đội hai người có $4\cdot3=12$ danh sách, từ và thuyền trưởng có $4!=24$, tín hiệu có $4\cdot3=12$, còn kẹo có $3\cdot3=9$ vì một em có thể nhận cả hai viên. Với vòng đèn, ta chọn hai chỗ đỏ trong bốn chỗ, và $\binom42=6$.
+
+*Với mỗi câu trong sáu câu, hãy nói bạn sẽ chia cho mấy, hoặc nói rằng các chồng không bằng nhau.* Nếu đọc trên màn hình, bạn vừa đoán xong thì giấy tự xếp thành chồng. Lần đầu Oliver đoán đúng bốn câu, trong khi cậu tin chắc là đúng cả sáu.
+
+::: {.play #sorted-slips}
+![Hình 1. Mười hai mảnh giấy của câu hỏi thứ nhất, nằm lẫn lộn trên sàn. Người bên trái ngồi ghế thứ nhất.](figs/01-vi.svg)
+
+Trên giấy: viết đủ các mảnh giấy của một câu, đoán, và ghi lại điều mình đoán. Rồi xếp những mảnh cùng nghĩa vào một chồng. Đếm số mảnh trong từng chồng, sau đó đếm số chồng.
+:::
+
+### Thí nghiệm thứ hai: đậu trên ba chiếc đĩa
+
+Buổi tối thứ hai diễn ra ở gian bếp bên dưới căn phòng tròn, vì cần có đậu. Người nấu bếp cho mượn một nắm, có đếm hẳn hoi.
+
+Oliver muốn chia đậu ra ba chiếc đĩa. Các hạt đậu giống nhau, ba chiếc đĩa đứng thành dãy nên phân biệt được, và đĩa nào để trống cũng được. Thật ra cậu không cần đến đĩa. Một dãy đậu có xen hai que diêm đã nói đủ mọi điều: đậu trước que thứ nhất nằm trên đĩa một, đậu giữa hai que nằm trên đĩa hai, đậu sau que thứ hai nằm trên đĩa ba. Đó là phương pháp vách ngăn của mục 2.3.
+
+1. Lấy 0 hạt đậu, tức là chỉ có hai que diêm. Có đúng một dãy.
+2. Lấy 1 hạt và xếp đủ mọi dãy. Rồi lấy 2 hạt, rồi 3 hạt. Vẽ từng dãy lên giấy kẻ ô trước khi xếp dãy khác.
+3. Đếm số dãy.
+
+| Số hạt đậu | 0 | 1 | 2 | 3 | 4 | 5 |
+|---|---:|---:|---:|---:|---:|---:|
+| Số dãy | 1 | 3 | 6 | 10 | ? | ? |
+
+![Hình 2. Tất cả các dãy có một hạt, hai hạt và ba hạt đậu.](figs/02-vi.svg)
+
+Bây giờ hãy dừng lại và đoán hai số còn thiếu, đừng xếp thêm và cũng đừng dùng công thức. Alice nhìn bốn số đầu là đoán được, rồi lại không dám tin mình. Bốn số nối nhau trông đẹp mắt chưa phải là lý do để biết số thứ năm.
+
+Lý do thì nằm ngay trên bàn. Hãy lấy các dãy ba hạt và chia làm hai nhóm. Ở nhóm đầu, đĩa ba để trống, tức là dãy kết thúc bằng một que diêm. Ở nhóm sau, đĩa ba có ít nhất một hạt. Nhóm đầu có mấy dãy? Còn nhóm sau, bạn đã gặp ở đâu rồi? Câu trả lời ở cuối trang.
+
+### Thí nghiệm thứ ba: những chiếc vòng giấy
+
+Tối thứ ba đến lượt các vòng đèn, lần này có năm chỗ. Vòng bốn chỗ đã bị ông Fendrisk đặt lên nóc tủ, vì không hợp với ngăn kéo nào.
+
+1. Cắt 32 dải giấy kẻ ô, mỗi dải năm ô. Tô mỗi dải một kiểu khác nhau. Có $2^5=32$ kiểu, vì ô nào cũng hoặc tô đậm, hoặc để trắng.
+2. Uốn mỗi dải thành vòng, mặt có nét chì quay ra ngoài, rồi kẹp lại. Nhớ chừa một mẩu giấy nhỏ cho chiếc kẹp, kẻo mất một ô.
+3. Xếp chung những vòng mà sau khi xoay thì trông như nhau.
+
+![Hình 3. Một dải năm ô và chiếc vòng làm từ dải ấy. Dải bên phải cũng cho đúng chiếc vòng đó.](figs/03-vi.svg)
+
+Mỗi vòng có thể cắt ra ở năm chỗ. Oliver bèn đề nghị lấy $\frac{32}5$, và thấy ngay đó không phải số nguyên. Ông Fendrisk kéo lá cờ sọc xanh lên.
+
+Sẽ có bao nhiêu vòng khác nhau? Hãy đoán trước. Rồi xếp, và đếm số dải trong từng nhóm. Hãy tìm nhất là những nhóm nhỏ hơn các nhóm khác. Sau đó thử hỏi vì sao với năm chỗ lại ít nhóm nhỏ đến thế, trong khi với bốn chỗ có nhóm một, nhóm hai và nhóm bốn.
+
+## Câu đố
+
+1. Cuốn sổ tín hiệu của cột cờ sáu lá được xếp theo thứ tự từ điển. Có một dòng là 3 5 2 6 4 1. Dòng tiếp theo là gì?
+2. Một chiếc thuyền đi năm ô về phía đông và ba ô về phía bắc, mỗi lần một ô (Hình 4). Có bao nhiêu đường đi? Bao nhiêu đường đi qua chiếc phao nằm cách nơi xuất phát hai ô về phía đông và một ô về phía bắc? Bao nhiêu đường tránh được phao?
+3. Dùng hết các chữ cái của MISSISSIPPI thì kéo lên được bao nhiêu từ?
+4. Một ổ khóa có mã gồm bốn chữ số từ 0 đến 9. Có bao nhiêu mã? Bao nhiêu mã mà chữ số nào cũng lớn hơn chữ số đứng trước? Bao nhiêu mã mà không chữ số nào nhỏ hơn chữ số đứng trước? Mỗi câu hỏi thuộc về ngăn kéo nào?
+5. Tám thuyền trưởng ngồi vào một chiếc bàn tròn. Trong đó có hai anh em không được ngồi cạnh nhau. Có bao nhiêu cách xếp chỗ, nếu xoay bàn không tính là khác?
+6. Phải chia mười hai em nhỏ thành ba đội, mỗi đội bốn em. Các đội không có tên. Có bao nhiêu cách?
+7. Gieo ba con xúc xắc giống nhau. Ông Fendrisk viết: có $6^3=216$ danh sách, ba con xúc xắc có $3!=6$ thứ tự, vậy nhìn thấy được $\frac{216}6=36$ kết quả khác nhau. Sai ở đâu, và số đúng là bao nhiêu?
+8. Hãy tìm hai vòng sáu ô, tô đậm hoặc để trắng, là ảnh trong gương của nhau, thế mà xoay cách nào vòng này cũng không thành vòng kia.
+
+![Hình 4. Vùng biển của câu đố 2, có nơi xuất phát, chiếc phao và ngọn hải đăng.](figs/04-vi.svg)
+
+::: {.answers}
+**Lời giải.**
+
+1. 3 5 4 1 2 6. Ở cuối dòng, đọc từ trái sang phải, các số 6 4 1 cứ giảm dần, nên không thể xếp lại chúng thành dòng nào đứng sau trong từ điển. Vì thế số 2 đứng trước phải lớn lên. Trong các số phía sau, số vừa đủ lớn hơn 2 là 4. Phần còn lại xếp tăng dần: 1 2 6.
+2. Có tám bước, và ta chọn ba bước đi về phía bắc: $\binom83=56$. Đến phao có $\binom31=3$ đường, từ phao còn ba bước đông và hai bước bắc, $\binom52=10$. Vậy $3\cdot10=30$ đường qua phao và $56-30=26$ đường tránh phao.
+3. Có mười một chữ cái: một M, bốn I, bốn S và hai P. Vậy có $\frac{11!}{4!\,4!\,2!}=34\,650$ từ.
+4. Với mọi mã, các vị trí là đồ vật và các chữ số là hộp. Vị trí khác nhau, hộp chứa bao nhiêu cũng được: $10^4=10\,000$. Trong mã tăng dần, bốn chữ số khác nhau, và chọn xong thì chỉ có một thứ tự. Đó là ngăn kéo của đội chèo thuyền: $\binom{10}4=210$. Nếu chữ số được lặp lại nhưng không được giảm, ta chỉ cần biết mỗi chữ số có mặt mấy lần. Đó là ngăn kéo của kẹo: $\binom{10+4-1}4=\binom{13}4=715$.
+5. Nếu hai anh em không giận nhau thì có $7!=5040$ cách. Khi họ ngồi cạnh nhau, ta coi họ là một vị khách có hai thứ tự: $2\cdot6!=1440$ cách. Còn lại $5040-1440=3600$.
+6. Nếu đội có tên thì có $\frac{12!}{4!\,4!\,4!}=34\,650$ cách. Không đội nào trống và các em đều khác nhau, nên bỏ tên đi ta được các chồng cao bằng nhau, mỗi chồng $3!=6$ cách, và còn $\frac{34\,650}6=5775$ cách. Câu 3 cũng ra 34 650 không phải là tình cờ: vì $\frac{12}{4!}=\frac1{2!}$ nên $\frac{12\cdot11!}{4!\,4!\,4!}=\frac{11!}{4!\,4!\,2!}$.
+7. Các chồng không cao bằng nhau. Ba số khác nhau thì có 6 danh sách, nhưng 1, 1, 2 chỉ có 3 danh sách, còn 1, 1, 1 chỉ có một. Ba con xúc xắc là ba đồ vật giống nhau trong sáu hộp có tên, nên có $\binom{6+3-1}3=\binom83=56$ kết quả. Thử lại: 20 kết quả có ba số khác nhau, 30 kết quả có một đôi, 6 kết quả có ba số giống nhau, và $20\cdot6+30\cdot3+6\cdot1=216$.
+8. Chẳng hạn, đọc theo chiều kim đồng hồ: đậm, đậm, trắng, đậm, trắng, trắng, và đậm, đậm, trắng, trắng, đậm, trắng. Vòng nào cũng chỉ có một chỗ hai ô đậm nằm sát nhau. Đi tiếp theo chiều kim đồng hồ từ đôi ấy, vòng thứ nhất có một ô trắng, vòng thứ hai có hai ô trắng.
+
+*Những mảnh giấy.* Câu 1: mỗi chồng 2 mảnh, và $\frac{12}2=6$ đội. Câu 2: mỗi chồng $2\cdot2=4$ mảnh, và $\frac{24}4=6$ từ. Câu 3: mỗi chồng 1 mảnh, nên chia cho 1. Có 12 tín hiệu. Câu 4: không bằng nhau. Hai đèn đỏ cạnh nhau thì có 4 mảnh, hai đèn đỏ đối diện thì chỉ có 2 mảnh, vì xoay nửa vòng không làm gì thay đổi. Vậy có 2 vòng. Câu 5: mỗi chồng $4\cdot2=8$ mảnh, và $\frac{24}8=3$ cách. Mỗi cách chỉ cho biết ai ngồi đối diện A. Câu 6: không bằng nhau. Ba chồng có 1 mảnh (cả hai viên cho một em) và ba chồng có 2 mảnh, vậy có 6 cách. Các que diêm của mục 2.3 cũng cho như vậy: $\binom42=6$. Câu cuối là một cái bẫy. Hai viên kẹo giống nhau trông tựa một đội hai người, nhưng không ai ngồi được hai ghế, còn một em thì ăn được hai viên kẹo.
+
+*Những hạt đậu.* Với 4 hạt có 15 dãy, với 5 hạt có 21 dãy. Nếu đĩa ba để trống thì ba hạt nằm trên hai đĩa, và đĩa một có 0, 1, 2 hoặc 3 hạt. Như thế có 4 dãy. Nếu đĩa ba không trống, hãy lấy bớt ở đó một hạt. Còn lại là một dãy hai hạt, và mỗi dãy hai hạt xuất hiện đúng một lần. Vậy có $4+6=10$ dãy. Cũng như thế, mỗi số bằng số đứng trước cộng với số hạt đậu, rồi cộng thêm 1: $10+5=15$ và $15+6=21$. Lý do này dùng được cho mọi số hạt đậu.
+
+*Những chiếc vòng giấy.* Có 8 vòng. Vòng toàn trắng và vòng toàn đậm, mỗi vòng chỉ có một dải. Mọi vòng khác đều có năm dải, và $2+\frac{30}5=8$. Vì sao không có nhóm nào ở giữa 1 và 5? Nếu một vòng xoay đi một, hai, ba hoặc bốn chỗ mà trông vẫn như cũ thì ta có thể xoay như thế thêm nhiều lần nữa. Với năm chỗ, ô đầu tiên sẽ lần lượt đến mọi chỗ, nên tất cả các ô cùng màu. Với bốn chỗ thì không phải vậy, vì xoay hai chỗ rồi xoay hai chỗ nữa là vòng đã về vị trí cũ, và một nửa số chỗ chẳng bao giờ được ghé qua. (Với vòng năm chỗ, lật úp vòng lại cũng không làm số ấy thay đổi.)
+:::
+
+## Sổ tay của cả chương
+
+Trong lúc Oliver quét giấy vụn, Alice chép sáu truyện vào một trang. Cột thứ ba trả lời câu hỏi mà ông Fendrisk ít thích nhất.
+
+| Truyện | Đầu tiên viết ra những gì | Mỗi thứ được viết mấy lần? | Còn lại |
+|---|---|---|---|
+| 2.1 Tín hiệu | $6\cdot5\cdot4=120$ danh sách ba lá cờ | một lần | 120 tín hiệu |
+| 2.2 Đội chèo thuyền | $10\cdot9\cdot8\cdot7=5040$ danh sách | $4!=24$ lần | $\binom{10}4=210$ |
+| 2.3 Kẹo | $3^7=2187$ danh sách | số lần không như nhau, nên đi lối khác: kẹo và que diêm | $\binom97=36$ |
+| 2.4 Từ | $6!=720$ thứ tự cho BANANA | $3!\cdot2!=12$ lần | 60 từ |
+| 2.5 Bàn tròn | $6!=720$ cách xếp chỗ | 6 lần, vì bàn có 6 vị trí xoay | $5!=120$ |
+| 2.5 Vòng đèn | $2^4=16$ kiểu | số lần không như nhau, nên đếm dấu: 24 | $\frac{24}4=6$ vòng |
+| 2.6 Mũ | $2^3=8$ cách khi hộp có tên | $2!=2$ lần | 4 cách khi hộp không tên |
+
+::: {.verse}
+**Trước khi chia**
+
+| Trước tiên viết đủ từng dòng,
+| Dòng nào chung nghĩa, xếp trong một chồng.
+| So chồng cao thấp mà trông,
+| Bằng thì chia nhé, bằng không xin đừng.
+| Còn ba câu hỏi, chớ ngừng:
+| Giống không, tên có, chứa chừng bao nhiêu?
+:::
+
+## Cánh cửa tiếp theo
+
+Đêm thứ ba, ông Fendrisk không ngủ được, vì một người cả ngày không quát thì tối chẳng thấy mệt. Ông lấy một xấp thẻ trắng, ghi lên mỗi thẻ một số đội chèo thuyền. Ông bắt đầu với câu lạc bộ không có hội viên nào, rồi đến câu lạc bộ một, hai, ba và bốn người. Lần nào ông cũng hỏi: có bao nhiêu đội không người, bao nhiêu đội một người, bao nhiêu đội hai người, cứ thế cho đến khi ai cũng cầm chèo.
+
+Ông bày thẻ lên sàn căn phòng tròn, mỗi câu lạc bộ một dòng, dòng dưới lùi sang trái một chút so với dòng trên. Sáng ra, khi Alice và Oliver lên tới nơi, trên sàn gần như không còn chỗ đặt chân.
+
+![Hình 5. Những tấm thẻ trên sàn. Các câu lạc bộ có 0, 1, 2, 3 và 4 người. Dòng cho năm người vẫn còn trống.](figs/05-vi.svg)
+
+Dòng tiếp theo có sáu thẻ, chưa ghi gì. Ông Fendrisk đã gọt sẵn bút chì và lập sẵn danh sách năm cái tên. Oliver đứng một chân giữa hai tấm thẻ của dòng cuối, nhìn xuống tấm thẻ trắng nằm bên dưới.
+
+"ĐỨNG YÊN ĐÓ!" ông Fendrisk quát, và cả ba cùng giật mình, vì giọng ông đã trở lại.
+
+Oliver đứng yên. Bên trái cậu là số 4, bên phải là số 6, và ngay dưới chân là một tấm thẻ trống. Liệu có thể biết phải ghi gì lên đó mà không đếm lấy một đội nào không?
