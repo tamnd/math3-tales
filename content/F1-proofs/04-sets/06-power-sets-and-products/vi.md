@@ -1,5 +1,5 @@
 ---
-title: Mọi cách xếp ba chiếc mũ
+title: Mang theo những chiếc mũ nào?
 form: 2
 quote: "Một cái đầu là đủ rồi, miễn là đi qua cửa cho cẩn thận."
 by: "Ông khách có ba chiếc mũ"
@@ -7,15 +7,15 @@ by: "Ông khách có ba chiếc mũ"
 
 Ông khách lên gác xép, đội cả ba chiếc mũ cùng một lúc: trên đầu là mũ ngủ, trên mũ ngủ là mũ rơm, trên mũ rơm là mũ chóp cao. "Ở nhà tôi không chọn được," ông nói. "Thế nên thứ Sáu ra ga tôi sẽ chọn."
 
-Vì vậy ông mới cần hộp. Hôm thứ Sáu ông có thể chọn cách nào thì phải có sẵn một chiếc hộp cho cách ấy, trên nắp dán danh sách những chiếc mũ. Đến lúc đó ông chỉ cần nói một tiếng với người khuân vác.
+Vì vậy ông mới cần hộp. Hôm thứ Sáu ông có thể chọn cách nào thì phải có sẵn một hộp cho cách ấy. Đến lúc đó ông chỉ cần nói một tiếng với người khuân vác.
 
-Oliver cầm bút chì và bắt tay vào xếp. Ba hộp có một mũ. Ba hộp có hai mũ. Một hộp có cả ba. Thế là bảy, cậu không bỏ sót gì, và cậu thắt một chiếc nơ lên hộp cuối cùng.
+Nhưng một chiếc mũ không thể nằm trong hai hộp cùng một lúc. Oliver bèn cầm bút chì vẽ những tấm thẻ nhỏ, mỗi thẻ một chiếc mũ. Thẻ nằm trong hộp nghĩa là chiếc mũ ấy được mang theo. Rồi cậu bắt tay vào xếp. Ba hộp có một mũ. Ba hộp có hai mũ. Một hộp có cả ba. Thế là bảy, cậu không bỏ sót gì, và cậu thắt một chiếc nơ lên hộp cuối cùng.
 
 Ông khách đi dọc hàng hộp, cúi chào từng chiếc. Rồi ông hỏi hộp thứ tám đâu. Hộp nào cơ?
 
-![Hình 1. Ông khách, ba chiếc mũ và bảy chiếc hộp của Oliver.](figs/01-vi.svg)
+![Hình 1. Ông khách, ba chiếc mũ và bảy hộp của Oliver. Mũ ở trong hộp chỉ là hình vẽ trên thẻ.](figs/01-vi.svg)
 
-## Chiếc hộp dành cho không mũ nào
+## Chiếc hộp cho người không mang mũ
 
 "Giả sử thứ Sáu tôi không muốn mang chiếc nào," ông khách nói.
 
@@ -23,9 +23,9 @@ Oliver cầm bút chì và bắt tay vào xếp. Ba hộp có một mũ. Ba hộ
 
 "Nhưng người khuân vác sẽ đứng tay không, rồi anh ta tưởng mình bỏ quên thứ gì."
 
-Nói thế cũng phải. "Không mang mũ nào" là một cách chọn như mọi cách khác. Nó cũng cần một danh sách, và trên danh sách ấy không có gì. Bà Quonna xuống bếp, mang lên chiếc hộp dẹt màu xám mà Oliver đã xếp hôm thứ Hai. Lần đầu tiên trong đời, nó là chiếc hộp cần tìm.
+Nói thế cũng phải. "Không mang mũ nào" là một cách chọn như mọi cách khác. Nó cũng cần một hộp, và trong hộp ấy không có tấm thẻ nào. Bà Quonna xuống bếp, mang lên chiếc hộp dẹt màu xám mà Oliver đã xếp hôm thứ Hai. Bây giờ mới có việc cho nó.
 
-Như vậy có tám hộp. Bà Quonna đã khâu vào mỗi chiếc mũ một con số: $1$ cho mũ chóp cao, $2$ cho mũ rơm, $3$ cho mũ ngủ. Tám danh sách trông thế này:
+Như vậy có tám hộp. Để viết cho gọn, ta gọi mũ chóp cao là $1$, mũ rơm là $2$, mũ ngủ là $3$. Tám hộp trông thế này:
 
 $$
 \begin{gathered}
@@ -36,9 +36,9 @@ $$
 \end{gathered}
 $$
 
-Mỗi danh sách là một tập con của $A=\{1,2,3\}$, và không thiếu tập con nào. Tập hợp gồm mọi tập con của $A$ gọi là **tập lũy thừa** của $A$, viết là $\mathcal P(A)$.
+Mỗi hộp là một tập con của tập hợp mũ $A=\{1,2,3\}$, và không thiếu tập con nào. Tập hợp gồm mọi tập con của $A$ gọi là **tập lũy thừa** của $A$, viết là $\mathcal P(A)$.
 
-![Hình 2. Tám chiếc hộp. Chiếc rỗng là chiếc dễ bị quên.](figs/02-vi.svg)
+![Hình 2. Tám hộp. Hộp rỗng là hộp dễ bị quên.](figs/02-vi.svg)
 
 ::: {.verse}
 **Bài ca của ông khách**
@@ -46,7 +46,7 @@ Mỗi danh sách là một tập con của $A=\{1,2,3\}$, và không thiếu t�
 | Đầu thì có một mà thôi,
 |     Mũ thì ba chiếc, chọn rồi lại thay.
 | Mũ cao hợp phố ban ngày,
-|     Mũ rơm hợp nắng, gió bay xuống đồng.
+|     Mũ rơm hợp nắng gió lay ngoài đồng.
 | Còn kia mũ ngủ, chăn bông,
 |     Cả ba đều muốn, mà lòng chẳng yên.
 | Thôi thì hộp rỗng đem lên,
@@ -57,7 +57,7 @@ Mỗi danh sách là một tập con của $A=\{1,2,3\}$, và không thiếu t�
 
 Làm sao biết chắc rằng không có hộp thứ chín? Lúc có bảy hộp, trông cũng đủ cả rồi.
 
-Alice hỏi từng chiếc mũ một: cậu có đi không? Mũ chóp cao có hai cách trả lời. Với mỗi cách ấy, mũ rơm có hai cách, rồi với mỗi cách nữa, mũ ngủ lại có hai. Vậy có $2\cdot2\cdot2=8$ dãy câu trả lời. Mỗi dãy cho một hộp, và hai dãy khác nhau cho hai hộp khác nhau, vì chúng trả lời khác nhau về ít nhất một chiếc mũ. Cũng không còn hộp nào nằm ngoài, vì hộp nào cũng tự trả lời được cả ba câu.
+Alice hỏi từng chiếc mũ một: bạn có đi không? Mũ chóp cao có hai cách trả lời. Với mỗi cách ấy, mũ rơm có hai cách, rồi với mỗi cách nữa, mũ ngủ lại có hai. Vậy có $2\cdot2\cdot2=8$ dãy câu trả lời. Mỗi dãy cho một hộp, và hai dãy khác nhau cho hai hộp khác nhau, vì chúng trả lời khác nhau về ít nhất một chiếc mũ. Cũng không còn hộp nào nằm ngoài, vì hộp nào cũng tự trả lời được cả ba câu.
 
 Bấy giờ ông khách sực nhớ ở nhà còn chiếc mũ thứ tư, nhỏ, xanh lá, có cắm lông chim. Thêm một mũ thì thêm một hộp, Oliver nghĩ, và cậu đi lấy hộp thứ chín. Nhưng mỗi hộp trong tám hộp cũ có thể giữ nguyên, hoặc nhận thêm chiếc mũ xanh lá. Mỗi hộp thành hai, nên có mười sáu hộp.
 
@@ -72,37 +72,43 @@ Bấy giờ ông khách sực nhớ ở nhà còn chiếc mũ thứ tư, nhỏ, 
 | $4$ | $2\cdot8$ | $16$ |
 | $10$ | gấp đôi mười lần | $1024$ |
 
-Với $n$ chiếc mũ thì có $2^n$ hộp. Khi $n=0$, ta được $2^0=1$, và thế là phải: người chẳng có mũ nào vẫn có một cách chọn, là chiếc hộp rỗng. Một tiệm bánh pizza có mười loại nhân thì ghi được $1024$ loại bánh khác nhau lên thực đơn, và loại đầu tiên chẳng có nhân gì.
+Với $n$ chiếc mũ thì có $2^n$ hộp. Khi $n=0$, ta được $2^0=1$, và thế là phải: người chẳng có mũ nào vẫn có một cách chọn, là chiếc hộp rỗng. Một tiệm bánh pizza có mười loại đồ phủ thì ghi được $1024$ loại bánh khác nhau lên thực đơn, và loại đầu tiên chẳng phủ gì cả.
 
-![Hình 4. Tám chiếc hộp ở các đỉnh của một hình lập phương. Đi dọc một cạnh là cho vào hoặc lấy ra một chiếc mũ.](figs/04-vi.svg)
+Cũng có thể đặt tám hộp ở tám đỉnh của một hình lập phương. Đi dọc một cạnh thì có đúng một chiếc mũ được cho vào hoặc lấy ra. Ở xưởng cuối chương sẽ có một chuyến đi dọc các cạnh này.
+
+![Hình 4. Tám hộp ở các đỉnh của một hình lập phương. Đi dọc một cạnh là cho vào hoặc lấy ra một chiếc mũ.](figs/04-vi.svg)
 
 Ông khách không muốn xếp chiếc mũ xanh lá. Ông vẫn giữ con số ba.
 
 ## Một thùng đầy hộp
 
-Bà Quonna cho cả tám chiếc hộp vào một cái thùng lớn. "Mũ chóp cao có trong thùng không?" giáo sư Abel hỏi, tay đang giữ nắp thùng.
+Bà Quonna cho cả tám hộp vào một cái thùng lớn. "Mũ chóp cao có trong thùng không?" giáo sư Abel hỏi, tay đang giữ nắp thùng.
 
-Có chứ, Oliver định nói, nhưng rồi cậu nhớ đến chiếc cúc trong hộp thiếc. Trong thùng có tám món, và món nào cũng là một chiếc hộp. Mũ chóp cao không phải là một trong số đó. Trong thùng có $\{1\}$, tức là chiếc hộp chỉ đựng mũ chóp cao, mà cái hộp ấy thì không phải là cái mũ. Vì thế $\{1\}\in\mathcal P(A)$, nhưng $1\notin\mathcal P(A)$.
+Có chứ, Oliver định nói, nhưng rồi cậu nhớ đến chiếc cúc trong hộp thiếc. Trong thùng có tám món, và món nào cũng là hộp. Mũ chóp cao không phải là một trong số đó. Trong thùng có $\{1\}$, tức là hộp chỉ có tấm thẻ mũ chóp cao, mà hộp thì không phải là mũ. Vì thế $\{1\}\in\mathcal P(A)$, nhưng $1\notin\mathcal P(A)$.
 
-Nhờ cái thùng này, hai quan hệ không bao giờ được lẫn với nhau có một chiếc cầu nối:
+Hai dấu $\in$ và $\subseteq$ không bao giờ được lẫn với nhau. Nhưng cái thùng này bắc cho chúng một nhịp cầu:
 
 $$S\in\mathcal P(A)\iff S\subseteq A$$
 
-Là *một món trong thùng* cũng chính là *một tập con của các chiếc mũ*. Còn thùng của người không có mũ nào thì đựng gì? Một chiếc hộp, và hộp ấy rỗng: $\mathcal P(\varnothing)=\{\varnothing\}$. Bản thân cái thùng thì không rỗng.
+*Món nào trong thùng* cũng là *một tập con của tập hợp mũ*, và ngược lại. Còn thùng của người không có mũ nào thì đựng gì? Một chiếc hộp, và hộp ấy rỗng: $\mathcal P(\varnothing)=\{\varnothing\}$. Bản thân cái thùng thì không rỗng.
 
-![Hình 5. Bên trái là ba chiếc mũ. Bên phải là cái thùng. Trong thùng chỉ có hộp, không có chiếc mũ nào nằm rời.](figs/05-vi.svg)
+![Hình 5. Bên trái là ba chiếc mũ. Bên phải là cái thùng. Trong thùng chỉ có hộp, không có chiếc mũ nào nằm rời bên ngoài hộp.](figs/05-vi.svg)
 
-## Ngày trước, đêm sau
+## Mũ ban ngày, mũ ban đêm
 
-Hộp $\{2,3\}$ gây phiền ngay cả khi chưa đến thứ Sáu. Ông khách đem ra dùng thử. Ông muốn một chiếc đội ban ngày, một chiếc đội ban đêm. Thế là ông xuống uống trà với mũ ngủ trên đầu, còn lúc nằm nghỉ thì đội mũ rơm, và nó đâm vào tai. Danh sách chỉ ghi những chiếc mũ nào, không ghi chiếc nào trước. Mà danh sách như thế là đúng phép, vì $\{2,3\}=\{3,2\}$.
+Hộp $\{2,3\}$ gây phiền ngay cả khi chưa đến thứ Sáu. Ông khách đem ra dùng thử. Trong hai chiếc mũ ấy, ông muốn một chiếc đội ban ngày, một chiếc đội ban đêm. Nhưng hộp chỉ cho biết có những mũ nào, không cho biết chiếc nào dành cho ban ngày. Thế là ông xuống ăn sáng với mũ ngủ trên đầu, còn ban đêm thì đội mũ rơm đi ngủ, và nó đâm vào tai. Chiếc hộp chẳng có lỗi gì, vì $\{2,3\}=\{3,2\}$.
 
-Những lúc như vậy ta cần một **cặp có thứ tự**. Cặp có chỗ thứ nhất và chỗ thứ hai, viết trong ngoặc tròn. $(2;3)$ nghĩa là: ban ngày mũ rơm, ban đêm mũ ngủ. $(3;2)$ là một cặp khác. Hai cặp chỉ bằng nhau khi giống nhau ở chỗ thứ nhất *và* giống nhau ở chỗ thứ hai. Cũng có cặp $(1;1)$: mũ chóp cao, cả ngày lẫn đêm.
+Những lúc như vậy ta cần một **cặp có thứ tự**. Cặp có chỗ thứ nhất và chỗ thứ hai, viết trong ngoặc tròn. $(2;3)$ nghĩa là: ban ngày mũ rơm, ban đêm mũ ngủ. $(3;2)$ là một cặp khác. Hai cặp chỉ bằng nhau khi giống nhau ở chỗ thứ nhất *và* giống nhau ở chỗ thứ hai. Cũng có cặp $(1;1)$: mũ chóp cao, cả ngày lẫn đêm. (Cẩn thận: ở 4.1, chính kí hiệu $(2;3)$ là một khoảng. Chỉ câu văn chung quanh mới cho biết đang nói đến cái nào.)
 
-Cặp có phải là một loại đồ mới, khiến bà Quonna phải mua thêm loại hộp mới không? Alice chẳng muốn mua gì cả. Cô đặt hai chiếc hộp vào trong một chiếc hộp. Hộp thứ nhất chỉ đựng chiếc mũ ban ngày, hộp thứ hai đựng cả hai chiếc:
+Cặp có phải là một loại đồ mới, khiến bà Quonna phải mua thêm loại hộp mới không? Alice chẳng muốn mua gì cả. Cô đặt hai chiếc hộp vào trong một chiếc hộp. Hộp thứ nhất chỉ có tấm thẻ của mũ ban ngày, hộp thứ hai có cả hai tấm thẻ:
 
 $$(2;3)\quad\text{trở thành}\quad\{\{2\},\{2,3\}\}$$
 
-Bây giờ đọc được thứ tự rồi, tuy chẳng chiếc hộp nào biết thứ tự là gì. Chiếc mũ nằm trong *mọi* hộp nhỏ là chiếc thứ nhất. Chiếc còn lại là chiếc thứ hai. Nếu không có chiếc còn lại, như ở $\{\{1\}\}$, thì chiếc thứ nhất giữ cả hai chỗ. Vì thế không ai nhầm được hai cặp khác nhau.
+Bây giờ đọc được thứ tự rồi, tuy chẳng chiếc hộp nào biết thứ tự là gì. Chiếc mũ có mặt trong *cả hai* hộp nhỏ là chiếc thứ nhất: ở đây là mũ rơm $2$. Chiếc còn lại là chiếc thứ hai.
+
+Với $(1;1)$ thì sao? Hộp nhỏ thứ nhất là $\{1\}$. Hộp nhỏ thứ hai là $\{1,1\}$, mà đó lại là $\{1\}$, vì một món được gọi tên hai lần vẫn là một món. Vậy hộp lớn là $\{\{1\},\{1\}\}=\{\{1\}\}$, bên trong chỉ có một hộp. Ai mở ra mà chỉ thấy một hộp nhỏ thì biết rằng cùng một chiếc mũ giữ cả hai chỗ. Trường hợp nào cũng đọc lại được chỗ thứ nhất và chỗ thứ hai, nên hai cặp khác nhau không bao giờ cho cùng một hộp.
+
+Làm thế để được gì? Nhờ vậy, cặp cũng là một tập hợp như mọi tập hợp khác. Mọi quy tắc của chương này dùng được cho cả cặp, không ai phải viết thêm quy tắc mới.
 
 ![Hình 6. Một chiếc hộp có hai mũ không cho biết chiếc nào trước. Hai chiếc hộp trong một chiếc hộp thì cho biết.](figs/06-vi.svg)
 
@@ -133,8 +139,8 @@ Mỗi lần tìm ghế trong nhà hát là bạn dùng một cặp như thế: h
 | Trong hộp không có mũ,
 | Một hộp, thế mà thôi.
 |
-| Mũ đến, hộp nào cũng
-| Được hỏi: "Có hay không?"
+| Mũ đến hỏi từng hộp:
+| "Nhận tôi hay là không?"
 | Một giữ nguyên, một nhận,
 | Thế là hộp thêm đông.
 |
@@ -159,7 +165,7 @@ Mỗi lần tìm ghế trong nhà hát là bạn dùng một cặp như thế: h
 >
 > **Tích Descartes:** $A\times B$ là tập hợp gồm mọi cặp $(a;b)$ với $a\in A$ và $b\in B$. Nếu $A$ có $m$ phần tử, $B$ có $n$ phần tử thì $A\times B$ có $m\cdot n$ phần tử.
 
-Kí hiệu $\mathcal P(A)$ đọc là "tập lũy thừa của $A$", và cái tên ấy hợp với các lũy thừa của hai. $A\times B$ đọc là "A nhân B", và số phần tử cũng được nhân với nhau. Ngoặc nhọn quên thứ tự, ngoặc tròn thì nhớ. Có một kí hiệu phải cẩn thận: $(0;1)$ có thể là một cặp, cũng có thể là một khoảng như ở 4.1, và chỉ câu văn chung quanh mới cho biết là cái nào.
+Kí hiệu $\mathcal P(A)$ đọc là "tập lũy thừa của $A$", và cái tên ấy hợp với các lũy thừa của hai. $A\times B$ đọc là "A nhân B", và số phần tử cũng được nhân với nhau. Và xin nhớ: $\{2,3\}=\{3,2\}$, nhưng $(2;3)\neq(3;2)$.
 
 ## Sổ tay của Alice
 

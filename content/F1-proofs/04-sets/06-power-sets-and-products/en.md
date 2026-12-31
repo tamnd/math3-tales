@@ -7,13 +7,13 @@ by: "The gentleman with three hats"
 
 The gentleman had come up to the attic in all three hats at once: on his head a nightcap, on the nightcap a straw hat, and on the straw hat a top hat. "At home I could not decide," he said. "So I shall decide on Friday, at the station."
 
-That is why he needed the boxes. For each choice that he might make on Friday, a box was to stand ready with a list of the hats on its lid. Then he would only have to say one word to the porter.
+That is why he needed the boxes. For each choice that he might make on Friday, a box was to stand ready. Then he would only have to say one word to the porter.
 
-Oliver took a pencil and packed. Three boxes with one hat. Three boxes with two hats. One box with all three. That made seven, he had left nothing out, and he tied a bow round the last one.
+But one hat cannot lie in two boxes at once. So Oliver took a pencil and drew small cards, each with one hat on it. A card in a box means: this hat comes along. Then he packed. Three boxes with one hat. Three boxes with two hats. One box with all three. That made seven, he had left nothing out, and he tied a bow round the last one.
 
 The gentleman went along the row and bowed to each box. Then he asked for the eighth. Which one?
 
-![Figure 1. The gentleman, his three hats, and the seven boxes of Oliver.](figs/01-en.svg)
+![Figure 1. The gentleman, his three hats, and the seven boxes of Oliver. The hats in the boxes are only drawn on cards.](figs/01-en.svg)
 
 ## The box for no hat
 
@@ -23,9 +23,9 @@ The gentleman went along the row and bowed to each box. Then he asked for the ei
 
 "But the porter will stand there with empty hands, and he will think that he has forgotten something."
 
-It was a fair point. "No hat" is a choice like the others. It also needs its list, and on this list there is nothing. Quonna went to the kitchen and came back with the flat grey box that Oliver had packed on Monday. For the first time in its life it was the right one.
+It was a fair point. "No hat" is a choice like the others. It also needs its box, and in this box there is no card. Quonna went to the kitchen and came back with the flat grey box that Oliver had packed on Monday. Now there was a use for it.
 
-So there are eight boxes. Quonna had sewn a number into each hat: $1$ for the top hat, $2$ for the straw hat, $3$ for the nightcap. Then the eight lists look like this:
+So there are eight boxes. To write less, let $1$ be a short name for the top hat, $2$ for the straw hat and $3$ for the nightcap. Then the eight boxes look like this:
 
 $$
 \begin{gathered}
@@ -36,7 +36,7 @@ $$
 \end{gathered}
 $$
 
-Each list is a part of the set $A=\{1,2,3\}$, and no part is missing. The set of all parts of $A$ is called the **power set** of $A$ and is written $\mathcal P(A)$.
+Each box is a part of the set of hats $A=\{1,2,3\}$, and no part is missing. The set of all parts of $A$ is called the **power set** of $A$ and is written $\mathcal P(A)$.
 
 ![Figure 2. The eight boxes. The empty one is the one that is easy to forget.](figs/02-en.svg)
 
@@ -46,7 +46,7 @@ Each list is a part of the set $A=\{1,2,3\}$, and no part is missing. The set of
 | I have three hats, I have one head,
 |     And so I must decide.
 | The tall one likes a city street,
-|     The straw the countryside.
+|     The straw, the countryside.
 |
 | The nightcap only likes the bed.
 |     And if they don't agree,
@@ -75,6 +75,8 @@ Then the gentleman remembered that he had a fourth hat at home, a small green on
 
 With $n$ hats there are $2^n$ boxes. For $n=0$ this gives $2^0=1$, and that is right: whoever owns no hat at all still has one choice, the empty box. A pizza baker with ten toppings can write $1024$ different pizzas on his menu, and the first of them has nothing on it.
 
+The eight boxes can also stand at the corners of a cube. If you go along an edge, just one hat comes in or goes out. In the workshop there will be a walk along these edges.
+
 ![Figure 4. The eight boxes at the corners of a cube. Along an edge one hat goes in or out.](figs/04-en.svg)
 
 The gentleman did not want to have the green hat packed. He kept to three.
@@ -83,27 +85,31 @@ The gentleman did not want to have the green hat packed. He kept to three.
 
 Quonna put the eight boxes into a large crate. "Is the top hat in the crate?" asked Professor Abel, who was holding the lid.
 
-Of course, Oliver wanted to say, and then he thought of the button in the tin. The crate holds eight things, and each of them is a box. The top hat is not one of them. In the crate there is $\{1\}$, the box with the top hat alone, and that is not the top hat. So $\{1\}\in\mathcal P(A)$, but $1\notin\mathcal P(A)$.
+Of course, Oliver wanted to say, and then he thought of the button in the tin. The crate holds eight things, and each of them is a box. The top hat is not one of them. In the crate there is $\{1\}$, the box that has only the card of the top hat in it, and a box is not a hat. So $\{1\}\in\mathcal P(A)$, but $1\notin\mathcal P(A)$.
 
-With this crate, the two words that are never to be mixed get a bridge:
+The signs $\in$ and $\subseteq$ must never be mixed up. But this crate makes a bridge between them:
 
 $$S\in\mathcal P(A)\iff S\subseteq A$$
 
 To be a *thing in the crate* is the same as to be a *part of the hats*. And what is in the crate of somebody without hats? One box, and it is empty: $\mathcal P(\varnothing)=\{\varnothing\}$. The crate itself is not empty.
 
-![Figure 5. On the left the three hats. On the right the crate. In it there are only boxes, not one hat lies loose.](figs/05-en.svg)
+![Figure 5. On the left the three hats. On the right the crate. In it there are only boxes, and no hat lies loose between them.](figs/05-en.svg)
 
 ## First the day, then the night
 
-The box $\{2,3\}$ gave trouble even before Friday. The gentleman tried it out. He wanted to wear one hat by day and one by night. He came down to tea in his nightcap and had lain down for his nap in the straw hat, and it had scratched. But the list had only said which hats, not which one first. And that is how it should be, for $\{2,3\}=\{3,2\}$.
+The box $\{2,3\}$ gave trouble even before Friday. The gentleman tried it out. He wanted to wear one of the two hats by day and one by night. But the box says only which hats, not which one is for the day. So he came to breakfast in the nightcap, and at night he slept in the straw hat, and it scratched. The box had done nothing wrong, for $\{2,3\}=\{3,2\}$.
 
-For such a case one needs an **ordered pair**. It has a first and a second place and is written with round brackets. $(2,3)$ means: the straw hat by day, the nightcap by night. $(3,2)$ is the other pair. Two pairs are equal only if they agree in the first place *and* in the second. The pair $(1,1)$ exists too: it is the top hat, day and night.
+For such a case one needs an **ordered pair**. It has a first and a second place and is written with round brackets. $(2,3)$ means: the straw hat by day, the nightcap by night. $(3,2)$ is the other pair. Two pairs are equal only if they agree in the first place *and* in the second. The pair $(1,1)$ exists too: it is the top hat, day and night. (Take care: in 4.1 the same sign $(2,3)$ was an interval. Only the sentence around it tells which of the two is meant.)
 
-Is the pair a new kind of thing, for which Quonna must buy new boxes? Alice did not want to buy any. She put two boxes into one box. In the first she put only the hat for the day, in the second both hats:
+Is the pair a new kind of thing, for which Quonna must buy new boxes? Alice did not want to buy any. She put two boxes into one box. In the first she put only the card for the day, in the second both cards:
 
 $$(2,3)\quad\text{becomes}\quad\{\{2\},\{2,3\}\}$$
 
-Now the order can be read, although no box knows any order. The hat that lies in *each* of the inner boxes is the first. The other one is the second. If there is no other one, as with $\{\{1\}\}$, then the first hat has both places. So nobody can mix up two different pairs.
+Now the order can be read, although no box knows any order. The hat that is in *each* of the inner boxes is the first: here it is the straw hat $2$. The other one is the second.
+
+What happens with $(1,1)$? The first inner box is $\{1\}$. The second is $\{1,1\}$, and that is $\{1\}$ again, because a thing that is named twice is still one thing. So the big box is $\{\{1\},\{1\}\}=\{\{1\}\}$, with only one box in it. Whoever finds just one inner box knows that the same hat has both places. In each case the first and the second place can be read again, so two different pairs never give the same box.
+
+Why should one want this? With it, a pair is a set like all others. All rules of this chapter hold for pairs too, and nobody has to write new ones.
 
 ![Figure 6. A box with two hats does not say which is first. Two boxes in a box do.](figs/06-en.svg)
 
@@ -155,7 +161,7 @@ In the evening everything was packed except the lists. There was a whole folder 
 >
 > **Cartesian product:** $A\times B$ is the set of all pairs $(a,b)$ with $a\in A$ and $b\in B$. If $A$ has $m$ elements and $B$ has $n$, then $A\times B$ has $m\cdot n$.
 
-The curly $\mathcal P$ is read "the power set of", and the name fits the powers of two. $A\times B$ is read "A times B", and the numbers of elements are multiplied too. Curly brackets forget the order, round ones keep it. Take care with one sign: $(0,1)$ can be a pair or an interval from 4.1, and only the sentence around it tells which.
+The curly $\mathcal P$ is read "the power set of", and the name fits the powers of two. $A\times B$ is read "A times B", and the numbers of elements are multiplied too. And remember: $\{2,3\}=\{3,2\}$, but $(2,3)\neq(3,2)$.
 
 ## Alice's notebook
 

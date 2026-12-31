@@ -11,7 +11,7 @@ from things import CARD, EDGE, block, thing  # noqa: E402
 GENT = ('edmund', dict(coat='#5b4a6b', hair='#c9c4ba'))
 TEXT = {
     'en': dict(
-        three='3 hats', two='with two', one='with one', all='with all', seven='seven boxes', names=['top hat', 'straw hat', 'nightcap'], coats=['grey', 'red'], none='no hat', hat=['no hat', 'the top hat comes', 'the straw hat comes', 'the nightcap comes'],
+        three='3 hats', two='with two', one='with one', all='with all', seven='seven boxes', names=['top hat', 'straw hat', 'nightcap'], coats=['grey', 'red'], none='no hat', hat=['no hat', 'top hat comes', 'straw hat comes', 'nightcap comes'],
         a='A: three hats', pa='the crate 𝒫(A): eight boxes', set='{2, 3} = {3, 2}', which='which one first?', pair='(2, 3): straw hat by day, nightcap by night', kur='{{2}, {2, 3}}', first='in both: first',
         road=[('One question for each hat', 'are you coming?'), ('A row of answers', 'one box, one part'), ('Power set', '2ⁿ boxes, ∅ is one'), ('First and second place', '(a, b)'), ('Product A × B', 'a table, m · n pairs')],
         titles=['A gentleman with a nightcap, a straw hat and a top hat on his head, and seven boxes with one, two or three hats',
@@ -24,8 +24,8 @@ TEXT = {
                 'A question for each hat leads to rows of answers and to the power set. First and second place lead to the product']),
     'vi': dict(
         three='3 mũ', two='có hai mũ', one='có một mũ', all='có cả ba', seven='bảy chiếc hộp', names=['mũ chóp cao', 'mũ rơm', 'mũ ngủ'], coats=['xám', 'đỏ'], none='không mũ', hat=['chưa có mũ', 'mũ chóp cao đến', 'mũ rơm đến', 'mũ ngủ đến'],
-        a='A: ba chiếc mũ', pa='cái thùng 𝒫(A): tám chiếc hộp', set='{2, 3} = {3, 2}', which='chiếc nào trước?', pair='(2; 3): ban ngày mũ rơm, ban đêm mũ ngủ', kur='{{2}, {2, 3}}', first='ở cả hai: thứ nhất',
-        road=[('Hỏi từng chiếc mũ', 'cậu có đi không?'), ('Một dãy câu trả lời', 'một hộp, một tập con'), ('Tập lũy thừa', '2ⁿ hộp, kể cả ∅'), ('Chỗ thứ nhất, thứ hai', '(a; b)'), ('Tích A × B', 'một bảng, m · n cặp')],
+        a='A: ba chiếc mũ', pa='cái thùng 𝒫(A): tám chiếc hộp', set='{2, 3} = {3, 2}', which='chiếc nào trước?', pair='(2; 3): ban ngày mũ rơm, ban đêm mũ ngủ', kur='{{2}, {2, 3}}', first='có trong cả hai hộp: chiếc thứ nhất',
+        road=[('Hỏi từng chiếc mũ', 'bạn có đi không?'), ('Một dãy câu trả lời', 'một hộp, một tập con'), ('Tập lũy thừa', '2ⁿ hộp, kể cả ∅'), ('Chỗ thứ nhất, thứ hai', '(a; b)'), ('Tích A × B', 'một bảng, m · n cặp')],
         titles=['Ông khách đội mũ ngủ, mũ rơm và mũ chóp cao chồng lên nhau, bên cạnh là bảy hộp có một, hai hoặc ba mũ',
                 'Tám chiếc hộp: một hộp rỗng, ba hộp một mũ, ba hộp hai mũ, một hộp ba mũ',
                 'Bốn hàng: một hộp, hai hộp, bốn hộp, tám hộp. Ở mỗi hàng, một nửa số hộp nhận thêm chiếc mũ mới',
@@ -37,13 +37,22 @@ TEXT = {
 }
 
 
-def packed(s, box, x, y, w=104, h=46, k=.62, new=None):
-    """A box with small hats in it. (x, y) is the middle of its upper side."""
+def card(s, a, x, y, k):
+    """A small card with a hat drawn on it. (x, y) is the middle of its lower side."""
+    s.rect(x - 25.5 * k, y - 50 * k, 51 * k, 53 * k, '#fff', GREY, 1.2, r=2)
+    thing(s, a, x, y - 5 * k, .78 * k)
+
+
+def packed(s, box, x, y, w=104, h=46, k=.62, new=None, pile=False):
+    """A box with cards in it. (x, y) is the middle of its upper side. pile puts the cards one above the other."""
     s.rect(x - w / 2, y, w, h, '#dcdcd6' if not box else CARD, GREY if not box else EDGE, 2, r=4, opacity=.8 if not box else .55)
     row = [a for a in HATS if a in box]
-    k = min(k, (w - 8) / 54 / max(1, len(row)))
+    k = k if pile else min(k * 1.15, (w - 8) / 54 / max(1, len(row)), (h - 8) / 54)
     for i, a in enumerate(row):
-        thing(s, a, x + (i - (len(row) - 1) / 2) * 53 * k, y + h - 8, k)
+        if pile:
+            card(s, a, x, y + h - 6 - 56 * k * i, k)
+        else:
+            card(s, a, x + (i - (len(row) - 1) / 2) * 54 * k, y + h - 6, k)
     if new:
         s.rect(x - w / 2, y, w, h, 'none', ORANGE, 3, r=4)
 
@@ -56,12 +65,15 @@ def draw(lang, t, num):
     thing(s, 'night', 92, 158, 1.35)
     thing(s, 'straw', 92, 137, 1.25)
     thing(s, 'top', 92, 112, 1.25)
-    for (x, y), box in zip(((284, 40), (408, 40), (532, 40), (284, 130), (408, 130), (532, 130), (408, 220)), eight[1:], strict=True):
+    for (x, y), box in zip(((284, 40), (408, 40), (532, 40), (284, 130), (408, 130), (532, 130), (408, 224)), eight[1:], strict=True):
         packed(s, box, x, y, 112, 56, .72)
     for y, words in ((40, 'one'), (130, 'two'), (220, 'all')):
         s.text(692, y + 34, t[words], at='end', size=15)
-    s.path('M400 206 C380 192 372 214 406 218 C442 214 434 192 412 206', '#c8372d', '#8a2a22', 1.5)
-    s.text(408, 312, t['seven'], bold=True, size=18)
+    for d in (-1, 1):
+        s.path(f'M408 212 L{408 + 9 * d} 230 L{408 + 17 * d} 226 Z', '#c8372d', '#8a2a22', 1.5)
+        s.path(f'M408 212 L{408 + 30 * d} 198 C{408 + 36 * d} 206 {408 + 36 * d} 218 {408 + 30 * d} 226 Z', '#e0574b', '#8a2a22', 1.5)
+    s.add('<circle cx="408" cy="212" r="6" fill="#c8372d" stroke="#8a2a22" stroke-width="1.5"/>')
+    s.text(408, 318, t['seven'], bold=True, size=18)
     s.save('01', lang, t['titles'][0])
 
     s = Sheet(700, 300)
@@ -75,20 +87,20 @@ def draw(lang, t, num):
     s.text(566, 28, t['none'], ORANGE, bold=True)
     s.save('02', lang, t['titles'][1])
 
-    s = Sheet(700, 340)
+    s = Sheet(700, 430)
     rows = [[()]]
     for hat in HATS:
         rows.append([b + e for b in rows[-1] for e in ((), (hat,))])
     for i, row in enumerate(rows):
-        y, step = 26 + 80 * i, 560 / len(row)
+        y, step = 20 + 80 * i, 576 / len(row)
         s.text(8, y + 6, t['hat'][i], at='start', size=14)
         s.text(8, y + 34, str(len(row)), at='start', size=22, bold=True, colour=BLUE)
         for j, b in enumerate(row):
-            x = 136 + step * (j + .5)
-            packed(s, b, x, y, 66 if i == 3 else 92, 46, .38 if i == 3 else .54, new=i and j % 2)
+            x = 118 + step * (j + .5)
+            packed(s, b, x, y, 60 if i == 3 else 116, 150 if i == 3 else 50, .82 if i == 3 else .66, new=i and j % 2, pile=i == 3)
             if i < 3:
                 for d in (-1, 1):
-                    s.line(x, y + 48, x + d * step / 4, y + 78, GREY, 1.5)
+                    s.line(x, y + 52, x + d * step / 4, y + 78, GREY, 1.5)
     s.save('03', lang, t['titles'][2])
 
     s = Sheet(700, 400)
