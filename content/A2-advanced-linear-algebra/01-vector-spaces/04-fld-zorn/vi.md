@@ -1,230 +1,171 @@
 ---
-title: Danh sách không ai đọc nổi
+title: Cái nhãn dán lên tấm thẻ trắng
+form: 2
+quote: "Tấm này không có lỗi nào. Trên đó đã có chữ nào đâu mà sai."
+by: "Ông Forsolk, nói về một tấm thẻ trống"
 ---
 
-::: sofar
-**Chuyện đã qua.** Trưa thứ Bảy người chở dầu sẽ đến, và bác ấy rót dầu cho kệ chứ không rót cho đống. Ở kệ công thức, những lọ đứng hàng đầu đã được ghi lại. Chúng nhiều vô tận, nhưng có một quy luật cho biết phải viết tiếp thế nào. Hôm nay là thứ Năm, đến lượt kệ thanh sắt, nơi hàng đầu còn trống trơn. Oliver đã cá là đến bữa tối cậu sẽ có danh sách. Nếu thua thì cậu rửa bát.
+Ông Forsolk viết đầu đề trước, vì đầu đề bao giờ cũng dễ: *Các lọ của kệ này.* Rồi ông nhìn cái kệ. Rồi ông nhìn tấm thẻ.
+
+Với kệ công thức, ông đã điền một tấm thẻ như thế từ nhiều năm trước, trên đó ghi $1,x,x^2,\dots$ Đó là một cơ sở: từ những lọ ấy pha được mọi công thức, và mỗi công thức chỉ có một hóa đơn. Với kệ phiếu ghi hai số, thẻ ghi $(1,0)$ và $(0,1)$. Lần này đến lượt kệ chứa mọi dãy số vô tận, và sau chuyện của Oliver hôm trước, chẳng ai muốn đọc cho ông viết chữ đầu tiên. Những lọ đánh số được là quá ít cho kệ ấy. Vậy có những lọ nào đủ dùng hay không?
+
+![Hình 1. Hai tấm thẻ đã điền xong. Tấm thứ ba, dành cho kệ chứa mọi dãy số vô tận, mới có đầu đề, bên dưới chưa có gì.](figs/01-vi.svg)
+
+"Có thì phải lấy ra được," Oliver nói, "còn không lấy ra được thì là không có." Câu này nghe đáng khắc lên trên cửa. Nhưng trong truyện này thì câu ấy sai.
+
+## Cho thêm một lọ vào
+
+Alice bắt đầu từ đầu bên kia. Cô không đòi có đủ mọi lọ ngay một lúc. Cô lấy vài lọ độc lập tuyến tính, nghĩa là món nào cũng chỉ có một hóa đơn, rồi hỏi xem có thể cho thêm lọ nào vào nữa không.
+
+Khi nào thì một lọ $v$ được vào? Nếu $v$ pha được từ các lọ đang có thì không, vì khi ấy $v$ có hai hóa đơn. Nhưng nếu $v$ **không** pha được từ các lọ ấy thì cứ việc vào, chẳng hại gì. Giả sử họ mới có một hóa đơn cho $\mathbf 0$, trong đó lượng của $v$ là $a$:
+
+$$a\,v+(\text{vài lọ cũ})=\mathbf 0$$
+
+Nếu $a$ khác 0, ta chia cho $a$, và $v$ hóa ra pha được từ các lọ cũ. Điều đó đã bị loại từ đầu. Vậy $a=0$, trên hóa đơn chỉ còn các lọ cũ, mà các lọ cũ thì độc lập tuyến tính, nên mọi lượng còn lại cũng bằng 0.
+
+![Hình 2. Hai mũi tên độc lập tuyến tính với tới cả một mặt phẳng. Mũi tên v chĩa ra ngoài mặt phẳng ấy thì được vào thêm, còn mũi tên w nằm trong mặt phẳng thì không.](figs/02-vi.svg)
+
+Thế là có kế hoạch. Chừng nào trên kệ còn thứ không pha được, hãy đặt chính thứ ấy ra phía trước thành một lọ. Còn khi không lọ nào vào thêm được nữa? Khi ấy chẳng còn thứ gì không pha được. Các lọ vừa độc lập tuyến tính vừa với tới tất cả, và đó là một cơ sở. Một họ độc lập tuyến tính không thể mở rộng thêm chính là một cơ sở.
+
+"Vậy ta cứ làm tới khi xong," Oliver nói. Cậu bày ra $e_1$, rồi $e_2$, rồi $e_3$. Hôm trước đã được một bài học, nên lần này cậu không tự mình đi tới cuối kệ. Cậu tưởng tượng là mình đã đi rồi. Tất cả $e_1,e_2,e_3,\dots$ đứng thành một hàng. Đã xong chưa?
+
+Chưa xong. Dãy số $(1,1,1,\dots)$ vẫn vào thêm được. Sau dãy ấy còn dãy khác, và sau vô hạn dãy như thế vẫn còn dãy khác nữa. Có thể đi tiếp "vô hạn lần, rồi lại vô hạn lần", mà chẳng ai nói được tối nào thì về tới nhà.
+
+## Hộp trong hộp
+
+Nãy giờ giáo sư vẫn nhắm mắt ngồi nghe. Ông hỏi hai bạn: cuối một ngày như thế, khi vô hạn bước đã ở lại phía sau, các cháu cầm được gì trong tay?
+
+Alice vẽ mỗi chặng thành một cái hộp: hộp chứa $e_1$, bọc ngoài là hộp chứa $e_1,e_2$, bọc ngoài nữa là hộp chứa $e_1,e_2,e_3$, và cứ thế. Một bộ sưu tập gồm các tập hợp mà trong hai tập bất kỳ luôn có một tập nằm trong tập kia gọi là một **xích**. Cuối ngày, ta gom tất cả những gì từng nằm trong một hộp nào đó. Họ lớn này có còn độc lập tuyến tính không? Từng hộp thì có. Nhưng họ lớn không phải một hộp trong xích, đó là một thứ mới, và biết đâu tới phút chót lại có lỗi lẻn vào.
+
+![Hình 3. Vài hộp của một xích, và một hộp lớn bọc ngoài tất cả. Lỗi nếu có cũng chỉ cần vài lọ, ở đây là ba, và ba lọ ấy đã cùng nằm trong một hộp phía trong.](figs/03-vi.svg)
+
+Không có lỗi nào lẻn vào cả, và lý do lại là cái giỏ. Lỗi nghĩa là một hóa đơn cho $\mathbf 0$ với các lượng khác 0. Nhưng hóa đơn nào cũng chỉ có hữu hạn dòng! Mỗi lọ trên hóa đơn từng nằm trong một hộp, vậy chỉ có hữu hạn hộp phải xét, và trong một xích thì hộp lớn nhất trong số đó chứa hết các hộp kia. Thế là cả tờ hóa đơn đã nằm gọn trong một hộp, mà hộp này thì độc lập tuyến tính. Cái điều làm chuyến đi của Oliver vô vọng giờ lại giữ cho hộp lớn được an toàn.
+
+::: {.verse}
+**Hộp trong hộp**
+
+| Hộp này nằm gọn hộp kia,
+| Hộp to ôm hết, chẳng chia chỗ nào.
+| Có chăng lỗi mới lẻn vào,
+| Mà khi còn nhỏ hộp nào cũng không?
+|
+| Lỗi thì đếm được lọ dùng,
+| Vài ba lọ ấy vốn cùng hộp xưa.
+| Hộp xưa đã kiểm kỹ chưa?
+| Kiểm rồi, sạch lỗi, ta vừa ký tên.
 :::
 
-Đến chín giờ thì Oliver đã có một cái bàn, một cây bút chì, ngọn đèn và một cái gối lót ghế.
+Vậy cuối ngày không bao giờ bị tắc. Dựng xích nào từ các họ độc lập tuyến tính đi nữa, vẫn có một họ độc lập tuyến tính chứa hết các họ trong xích, và từ đó lại đi tiếp được. Chỉ còn thiếu mỗi chữ "xong".
 
-"Nào," cậu nói, "có bao nhiêu thanh ạ?"
+## Câu nói làm nốt phần còn lại
 
-"Mỗi độ dài một thanh," Forsolk nói.
+Chữ ấy có được nhờ một mệnh đề mang tên Max Zorn.
 
-Oliver viết *1 mét* lên đầu trang giấy và gạch chân. Trông rất ra dáng.
+**Bổ đề Zorn.** Cho một bộ sưu tập không rỗng gồm các tập hợp. Nếu mỗi xích trong đó đều nằm trong một thành viên của bộ sưu tập, thì bộ sưu tập có một thành viên **tối đại**: không nằm trong thành viên nào lớn hơn.
 
-Cần nói thêm rằng kệ thanh sắt đếm bằng phân số. Bên cạnh kệ có một cỗ máy lo việc ấy, một cỗ máy có bánh răng, mà bánh răng thì bao giờ cũng có số răng nguyên. Đút một thanh vào thì nó đi ra dài bằng hai phần ba, hoặc gấp bảy, hoặc bằng mười một phần tám. Phân số nào cỗ máy cũng làm được, ngoài ra nó không làm được gì khác. Còn hai thanh thì có thể đặt nối đuôi nhau, hoặc đặt song song để bớt thanh này khỏi thanh kia.
+| Từ | Trong nhà kho |
+|---|---|
+| Bộ sưu tập | mọi họ lọ độc lập tuyến tính của kệ này |
+| Xích | các hộp, hộp nọ nằm trong hộp kia |
+| Thành viên bọc ngoài cả xích | hộp lớn, vẫn độc lập tuyến tính |
+| Thành viên tối đại | họ độc lập tuyến tính không cho thêm được lọ nào: một cơ sở |
 
-"Chỉ một thanh là anh có mọi phân số," Oliver nói. "Thế là gần xong rồi còn gì."
+"Tối đại" không có nghĩa là "lớn nhất trong tất cả". Với các công thức có lũy thừa tới $x$, hai họ $\{1,x\}$ và $\{1,1+x\}$ đều tối đại, mà không họ nào nằm trong họ kia.
 
-"Còn thanh này thì sao?" Alice hỏi. Cô đang quỳ dưới sàn. Sàn ở đây lát bằng những tấm sắt vuông, mỗi cạnh một mét, và cô vừa đặt một thanh lên một tấm, chéo từ góc này sang góc kia. Vừa khít.
+Điều kiện về các xích không phải để trang trí. Hãy lấy bộ sưu tập gồm mọi họ công thức độc lập tuyến tính **hữu hạn**. Các hộp $\{1\}$, $\{1,x\}$, $\{1,x,x^2\}$ và cứ thế là một xích, nhưng hộp lớn bọc ngoài có vô hạn lọ, nên không thuộc bộ sưu tập. Và đúng là ở đây không có thành viên tối đại: với họ hữu hạn nào ta cũng thêm được một lũy thừa cao hơn mọi lũy thừa đang có.
 
-Oliver cầm lấy mà đo. Nó dài hơn 1,4 mét và ngắn hơn 1,5 mét. Nó dài hơn 1,41 và ngắn hơn 1,42. Cậu biết thanh này. Có lần nó đã lấy mất của cậu trọn một buổi tối, và đến cuối buổi tối ấy thì cậu biết rằng không phân số nào trúng được nó.
+![Hình 4. Bên trái, quanh xích nào cũng có một thành viên của bộ sưu tập. Bên phải chỉ cho phép các họ hữu hạn, và không thành viên nào bọc được cả xích.](figs/04-vi.svg)
 
-"Căn hai," cậu nói. "Cho nó vào danh sách." Cậu viết nó xuống dưới thanh thứ nhất. "Có hai thanh này thì anh làm được ba mét cộng nửa đường chéo, đại loại thế. Được rồi. Thanh tiếp theo."
+Vì sao bổ đề Zorn đúng? Chỗ này phải nói thật. Truyện này không chứng minh bổ đề, và cũng không suy ra được bổ đề từ những quy ước cơ bản khác về tập hợp. Các nhà toán học chấp nhận bổ đề như một quy ước cơ bản riêng. Bổ đề nói cùng một điều với một quy ước khác, tiên đề chọn: có bao nhiêu hộp đi nữa, miễn là không hộp nào rỗng, ta được phép lấy từ mỗi hộp một thứ, dù không có quy tắc nào bảo phải lấy thứ gì. Tập F1 đã gặp tiên đề này ở những trang cuối về tập vô hạn, và sách tra cứu, mục 1.4 của tập này, chỉ rõ tiên đề được dùng ở đâu.
 
-![Hình 1. Cái thanh đặt chéo trên tấm sàn. Từ thanh một mét, cỗ máy làm được 1,4 rồi 1,41 rồi 1,414, nhưng không bao giờ làm được thanh này.](figs/4-diagonal.svg)
+Trả cái giá ấy, ta được nhiều thứ. **Mọi không gian vector đều có cơ sở**, trên kệ có gì cũng vậy. Hơn thế, ta có thể bắt đầu các hộp từ một họ độc lập tuyến tính bất kỳ, nên họ độc lập tuyến tính nào cũng mở rộng được thành một cơ sở. Và nếu chỉ xét các lọ lấy trong một họ với tới tất cả, ta tìm được một cơ sở nằm ngay trong họ ấy. Khi chỉ cần hữu hạn lọ thì mọi việc tự kết thúc sau vài bước, chẳng cần tới bổ đề nào.
 
-## Bốn mươi năm của ông bác
+## Trên thẻ ghi gì?
 
-Mười giờ cậu có căn ba. Mười rưỡi cậu có căn năm và căn bảy, và cậu nhận ra một điều. "Toàn số nguyên tố," cậu nói. "Căn tám chỉ là hai lần đường chéo. Thế là đồ thừa. Nhưng căn của mỗi số nguyên tố mới lại là một thanh mới! Anh chẳng phải đi tìm nữa. Viết một dòng là xong." Và cậu viết.
+Vậy là cuối cùng ông Forsolk cũng viết được. Ông viết, nét chữ chắc nịch: *Kệ này có cơ sở.*
 
-*1, √2, √3, √5, √7, √11, cứ thế, căn của mọi số nguyên tố.*
+Oliver cúi xuống tấm thẻ. "Thế là những lọ nào?" Khoảng bên dưới vẫn trắng. Chứng minh nói rằng có một họ tối đại, nhưng không nói cách gọi tên lấy một lọ nào ngoài mấy lọ đầu. Giống như một lá thư niêm phong của một người thật thà, quả quyết rằng ở đâu đó có một chiếc chìa khóa.
 
-Cậu ngả người ra ghế. Mới mười một giờ kém hai mươi. "Vô tận," cậu nói, "mà vẫn viết ra được. Như mấy cái lọ hôm qua. Alice, em đi xả nước vào chậu là vừa."
+![Hình 5. Tấm thẻ như đang treo ở đó hôm nay.](figs/05-vi.svg)
 
-Có tiếng ho, và đó là Forsolk. Bác vừa đặt lên bàn một chồng sách. Có bốn mươi quyển, quyển nào cũng đóng bìa xám, và trên gáy quyển nào cũng ghi *Danh sách*. Quyển thứ hai ghi *Danh sách, bản cuối*. Quyển thứ ba ghi *Danh sách, bản cuối, đã sửa*.
+::: {.verse}
+**Tấm thẻ trắng**
 
-"Mỗi năm một quyển," Forsolk nói. "Năm nào ông cũng chép lại quyển trước, rồi thêm vào một ít."
+| Thẻ ghi: có cơ sở.
+| Rồi hết, chẳng thêm gì.
+| Oliver lật ngược
+| Xem mặt sau có chi.
+|
+| Mặt sau còn trắng nữa.
+| Cậu hỏi: lọ nào đây?
+| Thẻ nói đúng sự thật,
+| Mà cậu vẫn ngứa tay.
+:::
 
-Oliver mở quyển đầu tiên. Trang thứ nhất ghi: *1, √2, √3, √5, √7, √11, cứ thế, căn của mọi số nguyên tố.*
+Có làm được gì với một cơ sở chưa ai trông thấy không? Có một cô bán ruy băng làm được. Quy tắc của cô là hai đoạn mua chung thì giá bằng giá từng đoạn cộng lại, $f(s+t)=f(s)+f(t)$. Ai cũng nghĩ khi ấy ruy băng dài gấp đôi thì giá gấp đôi, và giá cứ thế tỉ lệ với độ dài. Cô lấy 1 đồng cho 1 mét, và để khuyến mại, 0 đồng cho $\sqrt2$ mét.
 
-"Của cháu mà!" Oliver nói.
+Cô có được phép làm thế không? Các số thực là một không gian vector trên trường số hữu tỉ, vì độ dài thì cộng được, và kéo giãn được theo phân số. Trong không gian này, $1$ và $\sqrt2$ độc lập tuyến tính, bởi $\sqrt2$ không phải là phân số. Vậy mỗi độ dài $a+b\sqrt2$ với $a$, $b$ là phân số chỉ có một hóa đơn, và cô cứ việc lấy giá $a$. Không người khách nào bắt được cô nói trước quên sau.
 
-"Ông ấy đến chỗ đó vào ngày thứ hai," Forsolk nói.
+| Độ dài | Tính ra mét, khoảng | Giá |
+|---|---|---|
+| $1$ | 1 | 1 |
+| $2\sqrt2$ | 2,83 | 0 |
+| $3-2\sqrt2$ | 0,17 | 3 |
+| $3+2\sqrt2$ | 5,83 | 3 |
 
-"Thế sao lại có quyển thứ hai ạ?"
+Đoạn dài bằng một gang tay giá ba đồng, còn đoạn dài bằng cái ghế sô pha thì cho không. Thế những độ dài khác, $\sqrt3$ hay $\pi$? Hãy mở rộng $1,\sqrt2$ thành một cơ sở của tất cả số thực trên trường số hữu tỉ, rồi cho mọi phần tử khác của cơ sở giá 0. Bây giờ độ dài nào cũng có giá, và cộng lại vẫn khớp. Không ai lập nổi bảng giá đầy đủ. Nhưng việc bảng giá ấy tồn tại dạy ta một điều: chỉ biết "giá các phần cộng lại thành giá cả đoạn" thì chưa đủ để kết luận giá tỉ lệ với độ dài. Phải có thêm một điều kiện, chẳng hạn "không giá nào nhỏ hơn 0". Khi ấy đoạn dài hơn không bao giờ rẻ hơn đoạn ngắn hơn, và mỗi độ dài bị kẹp giữa những phân số, mà với phân số thì giá đúng là tỉ lệ.
 
-Alice đã lấy cái nắp tròn của thùng dầu, bề ngang đúng một mét. Cô quấn một sợi dây quanh nắp, vừa một vòng, rồi cắt một thanh dài bằng sợi dây. Thanh ấy dài hơn ba mét một chút. Cô đặt nó lên bàn, không nói một lời.
+![Hình 6. Giá của các độ dài a + b√2 với a, b nguyên từ −4 đến 4. Đường thẳng là giá tỉ lệ với độ dài. Mọi điểm ở đây đều tuân theo quy tắc f(s + t) = f(s) + f(t).](figs/06-vi.svg)
 
-Nhìn là biết Oliver đang cố làm ra nó. Cậu thử bằng các căn. Cậu thử bằng rất nhiều căn. Cuối cùng cậu mở quyển thứ hai. *Mọi thanh của quyển thứ nhất*, ở đó ghi, *thêm một vòng quanh cái nắp.*
+## Con đường đã đi
 
-"Từ căn của các số tự nhiên thì không làm ra được cái nắp," giáo sư Abel nói. "Loài người mất hơn hai nghìn năm mới biết chắc điều ấy. Ông bác của bác Forsolk hẳn phải là một người rất kiên nhẫn."
+![Hình 7. Con đường của truyện này. Bước đi từ xích tới thành viên tối đại là bước ta tạm tin.](figs/07-vi.svg)
 
-"Ông là một người rất hay *ngạc nhiên*," Forsolk nói.
-
-Cứ thế mà tiếp. Đến quyển thứ ba thì ông bác lấy cả nắp nhân nắp, đến quyển thứ tư là nắp nhân nắp nhân nắp. Đến quyển thứ chín thì ông thấy rằng cái ấy cũng viết được bằng một dòng. Trong quyển thứ mười hai có một thanh dài 2,718 mét và lẻ một ít, đằng sau có dấu hỏi, rồi ông gạch nó đi, viết lại, rồi lại gạch đi, cả thảy mười một lần.
-
-"Ông không bao giờ biết được nó có phải đồ thừa hay không," Forsolk nói. "Gặp ai ông cũng hỏi. Cuối cùng ông để nó ở ngoài."
-
-## Đóng chung một quyển
-
-Oliver không chịu thua. Cậu ăn bánh mì ngay trên chồng sách, và đến hai giờ thì quyển số mười bảy có vụn bánh. Kim đồng hồ trong bếp chạy nhanh hơn mọi ngày, hễ ai đang cá cược thì đồng hồ đều thế.
-
-"Quyển nào cũng nằm trọn trong quyển sau," cậu nói. "Ông bác được chỗ ấy. Ông chẳng bao giờ bỏ đi thứ gì." Cậu xếp chúng thành một hàng. "Mà không quyển nào có đồ thừa. Ông cẩn thận lắm. Giả sử ông không bao giờ ngừng, và cứ mỗi năm lại có một quyển, mãi mãi. Thế thì anh mang tất cả ra hiệu đóng sách, nhờ họ đóng chung thành một quyển. Một quyển thật dày, quyển nào có gì thì trong ấy có hết."
-
-"Thế nếu trong quyển dày có đồ thừa?" Alice hỏi.
-
-"Có quyển nào có đâu."
-
-"Không quyển nào có, nếu xét *từng* quyển. Nhưng anh đang đổ chung vô tận quyển vào nhau. Biết đâu một thanh ở quyển thứ ba, một thanh ở quyển chín mươi và một thanh ở quyển bốn nghìn lại cùng nhau làm ra một thanh khác. Chuyện ấy chỉ lộ ra khi tất cả đã nằm chung một chỗ."
-
-Oliver há miệng, rồi lại ngậm vào.
-
-Bạn nghĩ sao? Đồ thừa là một thanh làm được từ các thanh khác trong cùng danh sách. Không quyển nào có đồ thừa, và quyển nào cũng nằm trọn trong quyển sau. Trong quyển dày có thể có đồ thừa không?
-
-Cậu đi đi lại lại một lúc, lần này chẳng có gì cho cậu giẫm phải. Rồi cậu đứng sững trước cỗ máy và nhìn nó. Một thanh đi vào. Một thanh khác đặt nối đuôi, rồi một thanh nữa.
-
-"Muốn chỉ ra một thanh thừa thì anh cần mấy thanh?" cậu hỏi chậm rãi.
-
-"Tùy," Alice nói. "Ba. Hoặc một trăm."
-
-"Nhưng không phải *vô tận!* Y như mấy đơn hàng của em hôm qua. Cái gì làm ra được thì làm ra từ một nhúm thôi. Vậy là em bảo anh: *đây, thanh này thừa, em làm nó từ mấy thanh này này*. Được, thế là mấy quyển? Quyển thứ ba, quyển chín mươi, quyển bốn nghìn. Hết. Một nhúm quyển." Cậu chạy dọc theo hàng sách rồi dừng lại, tay còn giơ lên. "Mà trong nhúm ấy có một quyển đứng sau cùng. Và quyển ấy *chứa* hết các quyển trước! Thế thì cả cái đồ thừa của em nằm trong *quyển ấy*. Nhưng quyển ấy làm gì có. Ông bác cẩn thận lắm." Cậu thở không ra hơi. "Nó không trốn được. Muốn trốn thì nó cần tất cả các quyển, mà nó chỉ nằm trong có vài quyển."
-
-Alice nghĩ lại từ đầu, như lần nào cô cũng làm, vì cô muốn tìm ra chỗ thủng. Cô không tìm thấy chỗ nào.
-
-"Chỉ được là nhờ quyển nào cũng nằm trong quyển sau," cuối cùng cô nói. "Nếu là những quyển bất kỳ thì có thể quyển này có một mét và đường chéo, quyển kia có một thanh liền dài bằng cả hai, và anh sẽ đóng luôn đồ thừa vào sách."
-
-"Nhưng chúng nằm trong nhau," Oliver nói, mặt mày rạng rỡ.
-
-![Hình 2. Những quyển sách, quyển nào cũng nằm trọn trong quyển sau. Ai bảo có đồ thừa thì phải chỉ ra các thanh làm nên nó, mà các thanh ấy chỉ có hữu hạn. Thế là chúng đã đứng sẵn trong cùng một quyển.](figs/4-books.svg)
-
-## Quyển cuối cùng
-
-"Vậy là anh có một quyển dày," Alice nói. "Đấy đã là danh sách chưa?"
-
-Đã bốn rưỡi chiều. Oliver nhìn các thanh trên kệ. Chúng nằm đó trong ánh đèn, mỗi độ dài một thanh, và trông chúng chẳng có vẻ gì là đã hao đi mấy.
-
-"Nếu còn thanh nào anh không làm ra được," cậu nói, "thì anh viết thêm nó vào. Thế là anh có một quyển mới. Rồi anh lại làm từ đầu, với những quyển mới, mãi mãi, và lại đem đóng chung. Mà nếu vẫn chưa đủ thì..." Cậu ngừng lại. "Ông Abel ơi, chuyện này *có lúc nào* dừng không ạ?"
-
-"Đúng câu hỏi ấy đấy," giáo sư Abel nói. "Và ông phải nói với các cháu một điều mà ông ít khi phải nói. Không ai chứng minh được điều đó cho cháu từ những điều đơn giản hơn. Cũng không ai bác bỏ được nó. Có một quy tắc về chuyện này, và người ta có thể nhận nó hoặc để nó đấy. Hầu như ai cũng nhận."
-
-"Quy tắc nói gì ạ?"
-
-"Nó nói về những quyển sách. Giả sử hễ cháu có một dãy sách đúng loại, quyển nào cũng nằm trong quyển sau, thì cháu đóng chung lại được, và cái được ra vẫn là một quyển đúng loại. Thế thì, quy tắc nói, có một quyển mà không thể thêm gì vào nữa."
-
-Yên lặng. Môi Alice khẽ mấp máy.
-
-"*Đúng loại* nghĩa là không có đồ thừa," Oliver nói. "Mà cháu đóng chung được. Cháu vừa chỉ ra xong!" Cậu nhảy dựng lên, cái gối rơi xuống sàn. "Thế thì có một quyển không thêm được gì nữa. Mà nếu còn thanh nào cháu không làm ra được từ quyển ấy thì cháu đã thêm được nó vào. Vậy là chẳng còn thanh nào như thế. Cháu làm được *tất cả*. Mà lại không có đồ thừa. Nó đấy! Danh sách đấy! Nó *có thật!*"
-
-"Nó có thật," giáo sư nói. Trông ông vui như thể vừa có người tặng quà.
-
-"Anh thắng rồi," Oliver nói.
-
-Đúng lúc ấy chuông gọi ăn tối reo.
-
-"Anh đọc em nghe đi," Alice nói.
-
-"Đọc gì?"
-
-"Danh sách ấy. Anh cá là đến bữa tối anh có nó. Nó bắt đầu thế nào?"
-
-"Một mét," Oliver nói. "Rồi đến đường chéo. Nếu em thích."
-
-"Còn ở giữa?"
-
-Oliver nhìn bốn mươi quyển sách, nhìn tờ giấy một dòng của mình, rồi nhìn giáo sư. Giáo sư nhìn lên trần, mà ở đó chẳng thấy được gì, vì đèn không soi tới.
-
-"Quy tắc không bảo làm sao để đến được đó," Oliver nói khẽ. "Nó không bảo trong ấy có những gì. Nó chỉ bảo là có."
-
-"Phải," giáo sư Abel nói. "Nó chỉ nói có vậy. Chưa bao giờ nó nói với ai nhiều hơn."
-
-Forsolk cầm bút chì và viết vào cột thứ ba, rất chậm: *Có. Là những thanh nào thì không ai biết.* Vào cột thứ tư bác viết: *vô tận*. Rồi bác vỗ vỗ lên chồng bốn mươi quyển, như người ta vỗ một con chó vừa chạy đường xa về.
-
-![Hình 3. Năm rưỡi chiều thứ Năm. Quyển mới nào cũng chứa trọn quyển trước, và cạnh mỗi quyển đã viết xong lại có một thanh không nằm trong đó. Bây giờ Oliver biết là có một quyển cuối cùng. Cậu không biết trong đó có gì.](figs/4-table.svg)
+Tấm thẻ được treo lên. Oliver đi quanh tấm thẻ thêm một vòng, rồi bảo rằng chữ "có" thì cậu cũng đành chịu được, nhưng ít ra cậu muốn biết là có bao nhiêu lọ. Câu hỏi hay, và trong đó có một cái bẫy. Hai người chọn hai bộ lọ khác nhau cho cùng một kệ, liệu có nhất thiết phải dùng số lọ bằng nhau không?
 
 ## Bí mật toán học
 
-Một danh sách vector không có đồ thừa, nghĩa là không vector nào làm được từ hữu hạn vector khác trong đó, thì gọi là **độc lập tuyến tính**. Một cơ sở là một danh sách độc lập mà từ nó làm ra được tất cả. Nếu còn thiếu thứ gì thì ta thêm được thứ đó vào mà không sinh ra đồ thừa. Vậy cơ sở chính là danh sách độc lập **không thêm được gì nữa**.
+> **Mở rộng:** nếu $S$ là tập độc lập tuyến tính trong $V$ và $v$ không thuộc không gian sinh bởi $S$, thì $S\cup\{v\}$ độc lập tuyến tính. Vậy một tập độc lập tuyến tính tối đại là một cơ sở.
+>
+> **Xích:** một bộ sưu tập các tập hợp mà với hai tập bất kỳ $A$, $B$ trong đó, $A\subseteq B$ hoặc $B\subseteq A$.
+>
+> **Bổ đề Zorn** (một tiên đề, tương đương với tiên đề chọn): nếu trong một bộ sưu tập không rỗng $\mathcal C$ gồm các tập hợp, mỗi xích đều có một thành viên của $\mathcal C$ chứa mọi tập của xích, thì $\mathcal C$ có một thành viên tối đại.
+>
+> **Định lý.** Cho $V$ là không gian vector trên trường $F$.
+>
+> 1. $V$ có cơ sở.
+> 2. Mỗi tập độc lập tuyến tính nằm trong một cơ sở.
+> 3. Mỗi hệ sinh của $V$ chứa một cơ sở.
+> 4. Mỗi không gian con $W$ có một **phần bù**: một không gian con $U$ sao cho mỗi $v$ trong $V$ viết được thành $v=w+u$ với đúng một $w$ thuộc $W$ và một $u$ thuộc $U$.
 
-Trong một không gian như của bốn công tắc thì cứ thêm mãi rồi cũng xong. Ở đây thì không xong, kể cả sau vô tận bước. Cho những chỗ như thế có một quy tắc gọi là **bổ đề Zorn**. Trong đó, một *xích* là một bộ những thứ mà cứ lấy hai thứ thì bao giờ cũng có một thứ nằm trong thứ kia. Quy tắc nói: nếu trên mỗi xích gồm những thứ đúng loại lại có một thứ đúng loại chứa hết chúng, thì có một thứ không nằm trong thứ nào lớn hơn.
+Cách đọc các ký hiệu: $S\cup\{v\}$ là tập $S$ thêm $v$ vào, còn $A\subseteq B$ nghĩa là mọi phần tử của $A$ đều thuộc $B$. Hệ sinh của $V$ là một tập có không gian sinh bằng $V$. Với dòng 4, ta lấy một cơ sở của $W$ rồi mở rộng thành cơ sở của $V$. Các phần tử thêm vào sinh ra $U$. Đó là một lựa chọn: trong mặt phẳng, đường thẳng nào qua $\mathbf 0$ mà khác $W$ cũng là phần bù của đường thẳng $W$.
 
-Chỉ phải kiểm tra đúng một điều, và Oliver đã làm. Hãy gộp mọi danh sách của một xích lại. Nếu có đồ thừa thì chỉ cần hữu hạn thanh để chỉ ra nó, $r_1, \dots, r_k$. Mỗi thanh nằm trong một danh sách nào đó của xích, và danh sách lớn nhất trong $k$ danh sách ấy chứa tất cả. Nhưng trong nó không có đồ thừa. Vậy **không gian vector nào cũng có cơ sở**.
+## Sổ tay của Alice
 
-Với các số thực, đếm bằng phân số, cơ sở như thế còn có tên riêng. Nó gọi là cơ sở Hamel. Khi ấy mỗi độ dài là tổng của hữu hạn thanh hàng đầu, mỗi thanh nhân với một phân số, và chỉ có đúng một cách. Chưa ai viết ra được một cơ sở nào như vậy. Một danh sách có thanh thứ nhất, thứ hai, thứ ba, cứ thế, thì không bao giờ đủ, vì từ nó chỉ làm ra được số độ dài nhiều bằng số các số tự nhiên, mà độ dài thì nhiều hơn thế.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Một lọ được vào thêm | Mũi tên chĩa ra ngoài mặt phẳng | Mở rộng một họ mà không sinh lỗi |
+| Xích | Hộp nọ trong hộp kia | Mô tả những gì đạt được sau vô hạn bước |
+| Hộp lớn | Hóa đơn chỉ có hữu hạn dòng | Chứng minh tới cuối vẫn không hỏng gì |
+| Tối đại | Không lọ nào vào thêm được | Đó là một cơ sở |
+| "Có" | Tấm thẻ trắng với một câu đúng | Chứng minh những điều về mọi không gian vector |
 
-::: verse
-| Có mà chẳng biết ở đâu,
-| đọc không thành tiếng, chép lâu chẳng thành.
-| Trong kia chẳng có thừa thanh,
-| muốn thêm thanh nữa cũng đành bó tay.
-| Hỏi tìm đâu, biết đâu đây.
-| Thôi, đưa chồng bát, việc này thì xong.
+## Thử nghĩ xem
 
-*Oliver hát bên chậu rửa bát, tối thứ Năm.*
+1. Họ $(1,1,0)$, $(0,1,1)$ gồm các bộ ba phân số là độc lập tuyến tính. Hãy mở rộng thành một cơ sở.
+2. Xét bộ sưu tập mọi tập con của $\{1,2,3,\dots\}$ không chứa **đủ** tất cả các số. Có thành viên tối đại không? Điều kiện của bổ đề Zorn có đúng không?
+3. Cô bán ruy băng lấy bao nhiêu cho $5-\sqrt2$ mét và cho $\sqrt2-1$ mét?
+
+::: {.answers}
+**Lời giải.** 1. Cần một bộ số không pha được từ hai bộ kia. Những thứ pha được là $(a,a+b,b)$, tức là số ở giữa bằng tổng hai số ngoài. Bộ $(1,0,0)$ không như vậy nên được vào thêm. Ba bộ này là một cơ sở, vì từ đó ta được $(0,1,0)$ rồi $(0,0,1)$. 2. Có nhiều thành viên tối đại: tất cả các số trừ đúng một số, ví dụ trừ số 7. Nhưng điều kiện thì không đúng. Các tập $\{1\}$, $\{1,2\}$, $\{1,2,3\}$ và cứ thế là một xích, mà chỉ tập gồm mọi số mới chứa hết các tập ấy. Vậy bổ đề nói "nếu", còn thành viên tối đại vẫn có thể tồn tại khi không có điều kiện này. 3. Với $5-\sqrt2$, cô lấy 5 đồng. Với $\sqrt2-1$, giá là $-1$: ai chịu mang đoạn ấy đi thì được cô trả một đồng.
 :::
 
-## Thử tại nhà: đến khi không đặt được nữa
+## Ghi chú lịch sử
 
-Bạn hãy kẻ một bảng bốn nhân bốn ô vuông. Hai người thay nhau đặt quân đô-mi-nô, nghĩa là gạch hai ô nằm cạnh nhau. Ai không còn chỗ đặt thì thua. Cuối ván, bạn có một hình không thêm được gì nữa. Hãy chơi vài ván và đếm số quân. Có khi được tám quân, có khi bảy, có khi chỉ sáu. Vậy "không thêm được gì nữa" chưa có nghĩa là "nhiều nhất có thể".
+**Cái tên mà Zorn không đặt.** Max Zorn sinh ở Krefeld năm 1906. Năm 1935 ông đăng bài báo "A remark on method in transfinite algebra". Ông gọi mệnh đề của mình là "nguyên lý tối đại", và muốn đại số dùng nguyên lý ấy như một tiên đề. Trước đó Felix Hausdorff và Kazimierz Kuratowski đã nêu những nguyên lý tương tự. Cái tên "bổ đề Zorn" được in trong một cuốn sách của John Tukey năm 1940. Về sau chính Zorn kể rằng cái tên ấy đã truyền miệng từ trước khi bài báo ra đời. Nhiều năm liền, ông còn ra một bản tin chỉ có một tờ giấy, tự gọi là tờ báo nhỏ nhất thế giới.
 
-Với những thanh ở hàng đầu thì có như vậy không? Có khi nào người này xong với ba thanh, còn người khác xong với năm thanh? Bạn để dành câu hỏi này đến mai nhé.
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Max August Zorn", MacTutor, University of St Andrews; J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (Z)".*
 
-::: {.play #book-binder}
-![](figs/play-still.svg)
+**Một cơ sở cho mọi số thực.** Năm 1905, Georg Hamel dùng một cơ sở như thế cho đúng câu hỏi của cô bán ruy băng: những hàm số nào thỏa mãn $f(s+t)=f(s)+f(t)$? Ông lấy một cơ sở của các số thực trên trường số hữu tỉ, và đó là một trong những bài báo đầu tiên công khai dùng tiên đề chọn. Đến nay, loại cơ sở này vẫn được gọi là cơ sở Hamel.
 
-**Người đóng sách.** Trước mặt bạn là mấy quyển sách ghi danh sách các thanh, và không quyển nào có đồ thừa. Có đóng chung chúng lại được không? Nếu bạn cho là được thì cứ đem đóng. Nếu bạn cho là sẽ sinh ra đồ thừa thì hãy chạm vào những thanh tố cáo nó. Có năm việc. *Trên giấy: viết vài thanh như 1, √2 và 1 + √2 lên các mảnh giấy, chia thành hai chồng không có đồ thừa, rồi nhờ ai đó gộp lại.*
-:::
-
-## Câu đố
-
-1. Danh sách đang có 1, √2 và √3. Trong các thanh sau, thanh nào là đồ thừa: √4, √6, √8, √12?
-2. Oliver được bắt đầu bằng thanh nào tùy ý. Cậu bắt đầu bằng thanh 1 + √2. Cậu thêm thanh nào thì làm được mọi thanh *a* + *b*√2, với *a* và *b* là phân số?
-3. Có một người bán thanh sắt theo luật lạ. Đặt hai thanh nối đuôi nhau thì trả tiền cả hai. Thanh một mét giá một đồng, nhưng đường chéo √2 thì cho không. Thanh 3 + 2√2 giá bao nhiêu? Còn các thanh dài 1,4 rồi 1,41 rồi 1,414 mét thì giá bao nhiêu?
-
-::: answers
-**1.** √4 là 2, √8 là 2√2 và √12 là 2√3, nên ba thanh này là đồ thừa. √6 thì không. Người ta chứng minh được rằng không có phân số *a*, *b*, *c* nào cho *a* + *b*√2 + *c*√3 = √6. **2.** Chẳng hạn thanh một mét. Khi ấy √2 là thanh thứ nhất bớt thanh thứ hai. Thêm √2 hoặc 1 − √2 cũng được. **3.** 3 + 2√2 giá 3 đồng. Các thanh kia giá 1,4 rồi 1,41 rồi 1,414 đồng, vì chúng là những phân số của một mét. Chúng tiến ngày càng gần đến đường chéo mà giá tiền thì chẳng hay biết gì. Nếu có danh sách đầy đủ thì có thể định giá kiểu ấy cho mọi độ dài trên đời.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Chuyện thanh sắt có dấu hỏi là thật, và tra cứu được. Thanh dài 2,718 mét và lẻ một ít là số $e$, còn vòng quanh cái nắp là số $\pi$. Nếu trong danh sách đã có 1 và $\pi$ thì $e$ có phải là đồ thừa không? Đến nay cả thế giới chưa ai biết. Chẳng ai tin là thế, nhưng cũng chẳng ai loại trừ được.
-
-Và trong kho không thể có thanh nào dài đúng √2 mét. Một thanh thật thì kết thúc đâu đó giữa hai nguyên tử. Cái kệ là một cách để nói về mọi độ dài cùng một lúc.
-
-## Trên bến tàu
-
-Có năm cái bát, năm cái thìa, một cái nồi và một cái muôi rất to. Oliver rửa, Alice lau, còn Euclid ngồi giữa hai người và trông chừng để không thứ gì từng là cá bị rơi xuống nước.
-
-"Chuyện mấy quyển sách thì anh đúng," một lúc sau Alice nói. "Em không tìm ra chỗ thủng nào."
-
-"Anh đúng mà anh vẫn rửa bát," Oliver nói. "Anh không biết là làm được cả hai cùng lúc."
-
-Bà Dunmirra đã đến từ lúc nào. Bà đứng ở cửa, tay đặt lên khung cửa. "Có đấy, mà chưa ai thấy," bà nói. "Tôi cũng biết một thứ như thế."
-
-Bà hất đầu về phía bức tường có tám mặt số, rồi bà lấy một cái khăn lau.
-
-"Bác Forsolk ơi," Alice gọi, "mai có việc gì dễ không ạ? Thứ gì nho nhỏ, đếm được ấy?"
-
-"Mấy cái bảng công tắc," Forsolk nói vọng ra từ kho. "Ba công tắc thôi. Ở đây có hai tờ khai cho chúng, của hai người coi kho." Có tiếng giấy sột soạt. "Sau câu hỏi thứ tư thì một người viết số ba. Người kia viết số bốn."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Người ấy là ai? · Người có quyển sách cuối cùng**
-
-Max Zorn sinh năm 1906 ở Krefeld, nước Đức. Ông là học trò của Emil Artin ở Hamburg. Năm 1933 ông phải rời nước Đức vì chính sách của Đức Quốc xã, rồi sang Mỹ. Năm 1935 ông công bố cái quy tắc đưa người ta đến quyển sách cuối cùng. Ông gọi nó là "nguyên lý cực đại". Cái tên "bổ đề Zorn" là do người khác đặt: năm 1940 nó đã được in trong một cuốn sách của John Tukey. Trước ông đã có những người tìm ra các quy tắc tương tự, trong đó có Felix Hausdorff và Kazimierz Kuratowski. Zorn mất năm 1993 ở Bloomington, bang Indiana.
-
-*Nguồn: J. J. O'Connor và E. F. Robertson, "Max August Zorn", MacTutor, Đại học St Andrews; Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics (Z)".*
-:::
-
-::: card
-**Có thật đấy · Bộ phim mang tên một bổ đề**
-
-Năm 1970, nhà làm phim người Mỹ Hollis Frampton làm một bộ phim tên là *Zorns Lemma*, không có dấu phẩy trên. Phần giữa phim dài bốn mươi bảy phút. Ở đó người xem thấy những chữ trên biển hiệu cửa hàng, mỗi giây một chữ, theo thứ tự bảng chữ cái. Ông dùng 24 chữ cái. Rồi các chữ cái lần lượt biến mất, và mỗi lần lại có một cảnh lặng lẽ thế vào chỗ ấy. Thay cho X là một đống lửa trong đêm, thay cho Z là những con sóng. Cuối cùng không còn chữ nào. Không thể nói là bộ phim giải thích bổ đề. Nhưng người xem bắt đầu chờ cái lúc không còn gì để thay nữa.
-
-*Nguồn: Wanda Bershen, "Zorns Lemma", Artforum.*
-:::
-
-::: links
-**Truyện sau:** 1.5, *Bảy đường thẳng qua số không*, ở đó hai người coi kho cùng đếm ba cái công tắc.
-
-**Quay lại:** A1 5.3, *Chiếc hộp lót nhung đỏ*. Câu hỏi về mọi độ dài và mọi phân số được hỏi lần đầu ở đó, và chưa ai trả lời.
-
-**Bưu thiếp từ ga G4** (Đa tạp): *"Gửi cháu Alice, thành phố chúng tôi đầy bản đồ. Tấm mới nào cũng khớp với mọi tấm cũ. Chúng tôi đã chứng minh rằng có một bộ lớn nhất. Chúng tôi chưa đóng nó thành sách. Edmund & Sons, chi nhánh Tập Bản Đồ."*
-
-**Trong Math3 Handbook:** A2, mục 1.4, các định lý `thm:fld-zorn` và `thm:fld-basis-exists`, hình `fig:fld-zorn-chain`, nhận xét `rem:fld-hamel-additive`, và cái bẫy `pit:fld-zorn-not-algorithm`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Georg Karl Wilhelm Hamel", MacTutor, University of St Andrews.*

@@ -1,230 +1,171 @@
 ---
-title: The List That Nobody Can Read Out
+title: The Label on a White Card
+form: 2
+quote: "It is in perfect order. There is nothing on it that could be wrong."
+by: "Forsolk, about an empty card"
 ---
 
-::: sofar
-**The story so far.** On Saturday at noon the oil carrier comes, and he gives oil to shelves and not to heaps. For the shelf with the recipes the jars in front are written down. There are endlessly many, but a pattern shows how they go on. Now it is Thursday, and it is the turn of the rods, where nothing stands in front. Oliver has bet that he will have the list by supper. If he loses, he does the washing-up.
+Forsolk wrote the headline first, because a headline is the easy part: *Jars for this shelf.* Then he looked at the shelf. Then he looked at the card.
+
+For the recipes he had filled in such a card years ago, and it said $1,x,x^2,\dots$ That is a basis: each recipe can be mixed from these jars, and with one bill only. For the slips with two numbers the card said $(1,0)$ and $(0,1)$. This time it was the shelf of all endless lists, and after what had happened to Oliver nobody wanted to dictate the first word. Jars that one can number are too few for it. So are there any jars at all that will do?
+
+![Figure 1. Two cards are filled in. The third one, for the shelf of all endless lists, has a headline and nothing below it.](figs/01-en.svg)
+
+"If it exists, one can fetch it," said Oliver, "and if one can't fetch it, it doesn't exist." This sounds like a sentence that one could carve over a door. In this tale it goes wrong.
+
+## Put one more in
+
+Alice made a start from the other side. She did not ask for all jars at once. She took a few that were independent, that is, with one bill for each thing, and asked whether another one could join them.
+
+When may a jar $v$ join? If $v$ can be mixed from the others, it may not, because then it has two bills. But if $v$ **cannot** be mixed from them, it may join without any harm. Suppose that the enlarged family had a bill for $\mathbf 0$, with the amount $a$ of $v$ in it:
+
+$$a\,v+(\text{some of the old jars})=\mathbf 0$$
+
+If $a$ is not 0, one divides by $a$, and $v$ comes out as a mixture of the old jars. That was excluded. So $a=0$, and then only old jars are left on the bill, and they are independent, so all their amounts are 0 too.
+
+![Figure 2. Two independent arrows reach a whole plane. An arrow v that sticks out of the plane may join them, and an arrow w in the plane may not.](figs/02-en.svg)
+
+So there is a plan. As long as something on the shelf cannot be mixed, put it in front as a jar. And when nothing more can join? Then there is nothing left that cannot be mixed. The jars are independent, they reach all, and that is a basis. An independent family that cannot be made larger is a basis.
+
+"Then we go on until we are finished," said Oliver. He put $e_1$ in front, then $e_2$, then $e_3$, and because he had learned something the day before, he did not go to the end himself. He imagined that he had been there. All $e_1,e_2,e_3,\dots$ were standing in a row. Was it finished?
+
+It was not. The list $(1,1,1,\dots)$ could still join. After it came others, and after endlessly many of these there were still others. One could go on "endlessly often, and then endlessly often again", and nobody could say on which evening one would be home.
+
+## Boxes in boxes
+
+The professor had been listening with his eyes closed. He asked what they had in their hands at the end of such a day, when endlessly many steps were behind them.
+
+Alice drew each stage as a box: the box with $e_1$, round it the box with $e_1,e_2$, round it the box with $e_1,e_2,e_3$, and so on. A collection of sets in which of any two one lies inside the other is called a **chain**. At the end of the day one puts everything together that was in any of the boxes. Is this large family still independent? Each single box was. But it is not a member of the chain, it is something new, and perhaps a fault has crept in at the last moment.
+
+![Figure 3. Some boxes of a chain, and one large box round all of them. A fault would need only a few jars, here three, and these already lie together in one of the inner boxes.](figs/03-en.svg)
+
+It has not, and the basket is the reason. A fault would be a bill for $\mathbf 0$ with amounts that are not 0. But a bill has only finitely many lines! Each jar on it was in some box, so there are finitely many boxes, and in a chain the largest of these contains the others. So the whole bill was already in one box, and this box had been independent. What made Oliver's walk hopeless now makes the large box safe.
+
+::: {.verse}
+**Boxes in Boxes**
+
+| Put box in box in box in box,
+|     And round them all one more.
+| Is there a fault that now unlocks
+|     And was not there before?
+|
+| A fault takes jars that one can count,
+|     A dozen, say, or two.
+| One box holds all of that amount,
+|     And it was faultless too.
 :::
 
-By nine o'clock Oliver had a table, a pencil, the lamp and a cushion.
+So one never gets stuck at the end of a day. Whatever chain of independent families one has built, there is an independent family that contains them all, and from there one can go on. The only thing that is still missing is the word "finished".
 
-"So," he said, "how many rods are there?"
+## The sentence that does the rest
 
-"One of each length," said Forsolk.
+This word is supplied by a sentence that carries the name of Max Zorn.
 
-Oliver wrote *1 metre* at the top of his paper and underlined it. It looked very good.
+**Zorn's lemma.** Let a collection of sets be given that is not empty. If each chain in it lies inside one member of the collection, then the collection has a **maximal** member: one that lies inside no larger member.
 
-One must know that the shelf with the rods counts with fractions. For that there was a machine beside it, with gears, and gears have whole teeth. One put in a rod, and it came out two thirds as long, or seven times as long, or eleven eighths. It could do each fraction and nothing else. And two rods one could lay end to end, or side by side, to take one off the other.
+| Word | In the store |
+|---|---|
+| The collection | all independent families of jars for this shelf |
+| A chain | boxes, each inside the next |
+| One member round the chain | the large box, which is still independent |
+| A maximal member | an independent family that nothing more can join: a basis |
 
-"With one rod I get all the fractions," said Oliver. "Then I'm nearly finished."
+"Maximal" does not mean "the largest of all". For the recipes with powers up to $x$ the families $\{1,x\}$ and $\{1,1+x\}$ are both maximal, and neither lies inside the other.
 
-"What about this?" asked Alice. She was kneeling on the floor. The iron plates there were squares, a metre along each side, and she had laid a rod across one of them from corner to corner. It fitted exactly.
+The condition about the chains is not decoration. Take the collection of all **finite** independent families of recipes. The boxes $\{1\}$, $\{1,x\}$, $\{1,x,x^2\}$ and so on are a chain, but the large box round them has endlessly many jars, so it does not belong to the collection. And indeed there is no maximal member here: to each finite family one can add a power that is higher than all in it.
 
-Oliver took it and measured. It was longer than 1.4 metres and shorter than 1.5. It was longer than 1.41 and shorter than 1.42. He knew this rod. It had once cost him an entire evening, and at the end of it he had known that no fraction hits it.
+![Figure 4. On the left, a member of the collection lies round each chain. On the right, only finite families are allowed, and nothing in the collection lies round the whole chain.](figs/04-en.svg)
 
-"The root of two," he said. "It goes on the list." He wrote it under the first one. "And with those two I get three metres and half a diagonal, and so on. All right. Next."
+Why is Zorn's lemma true? Here we must be honest. It is not proved in this tale, and it does not follow from the other ground rules for sets. Mathematicians accept it as a ground rule of its own. It says the same as another ground rule, the axiom of choice: if there are ever so many boxes, and none of them is empty, one may take one thing out of each, also without a rule that says which one. Volume F1 has met this rule in its last pages about infinite sets, and the handbook shows in Section 1.4 of this volume where it is used.
 
-![Figure 1. The rod across the floor plate. The machine can make 1.4 and 1.41 and 1.414 out of the rod with one metre, but it can never make this one.](figs/4-diagonal.svg)
+For this price one gets much. **Each vector space has a basis**, whatever lies on its shelf. More than that: one can start the boxes with any independent family, so each independent family can be enlarged to a basis. And if one looks only at jars from a family that reaches all, one finds a basis inside it. If only finitely many jars are needed, all this comes to an end by itself after a few steps, and one needs no lemma.
 
-## The forty years of the uncle
+## What is on the card
 
-At ten he had the root of three. At half past ten he had the root of five and the root of seven, and he noticed something. "They're primes," he said. "The root of eight is only two diagonals. That would be a double. But the root of each new prime is a new rod! I don't have to look for them. I can write it in one line." And he wrote it.
+So Forsolk could write after all. He wrote with a firm hand: *This shelf has a basis.*
 
-*1, √2, √3, √5, √7, √11 and so on, the roots of all primes.*
+Oliver bent over the card. "And which one?" The space below stayed white. The proof says that there is a maximal family, and it says nothing about how to name a single jar beyond the first few. It is like a sealed letter from an honest man who states that somewhere there is a key.
 
-He leaned back. It was twenty to eleven. "Endless," he said, "and written down. Like the jars yesterday. Alice, you can start to fill the sink."
+![Figure 5. The card as it hangs there today.](figs/05-en.svg)
 
-There was a cough, and it came from Forsolk. He had put a pile of books on the table. There were forty, and they were all bound in grey, and on each back was written *The List*. On the second one was written *The List, final*. On the third one was written *The List, final, corrected*.
+::: {.verse}
+**The White Card**
 
-"One for each year," said Forsolk. "Each year he copied the last book, and then he added something."
+| "There is a basis," says the card,
+|     And not a word beside.
+| So Oliver looked long and hard
+|     And tried the other side.
+|
+| The other side was just as white.
+|     "And where?" he asked. "And which?"
+| The card was true. The card was right.
+|     It did not scratch his itch.
+:::
 
-Oliver opened the first one. On the first page it said, *1, √2, √3, √5, √7, √11 and so on, the roots of all primes.*
+Can one do anything with a basis that nobody has seen? A ribbon seller could. Her rule is that two pieces together cost what the pieces cost one by one: $f(s+t)=f(s)+f(t)$. Everybody would think that then a ribbon twice as long costs twice as much, and that the price is simply proportional to the length. She has 1 coin for 1 metre and, as a special offer, 0 coins for $\sqrt2$ metres.
 
-"That's mine!" said Oliver.
+Is she allowed to? The real numbers are a vector space over the fractions, because one can add lengths and stretch them by fractions. In it $1$ and $\sqrt2$ are independent, since $\sqrt2$ is not a fraction. So each length $a+b\sqrt2$ with fractions $a$ and $b$ has one bill only, and she may charge $a$ for it. No customer can ever catch her in a contradiction.
 
-"He got there on the second day," said Forsolk.
+| Length | in metres, about | Price |
+|---|---|---|
+| $1$ | 1 | 1 |
+| $2\sqrt2$ | 2.83 | 0 |
+| $3-2\sqrt2$ | 0.17 | 3 |
+| $3+2\sqrt2$ | 5.83 | 3 |
 
-"And why is there a second book?"
+A piece as long as a finger costs three coins, and a piece as long as a sofa costs nothing. And other lengths, $\sqrt3$ or $\pi$? Enlarge $1,\sqrt2$ to a basis of all real numbers over the fractions, and set the price of all other members of the basis to 0. Now each length has a price, and the sums are still right. Nobody can draw up the full price list. But that it exists teaches something: "the prices of the parts add up" is not enough for a proportional price. One more condition is needed, and "no price is below 0" will do. Then a longer piece never costs less than a shorter one, and each length is squeezed between fractions, for which the price is proportional.
 
-Alice had taken the round lid of the oil can, which is a metre across, and she had put a string round it, once, and cut a rod as long as the string. It was a little longer than three metres. She laid it on the table without a word.
+![Figure 6. Prices of the lengths a + b√2 for whole numbers a and b from −4 to 4. The line is the proportional price. All these points obey the rule f(s + t) = f(s) + f(t).](figs/06-en.svg)
 
-You could see that Oliver was trying to make it. He tried it with roots. He tried it with very many roots. In the end he opened the second book. *All the rods of the first book*, it said there, *and in addition the way round the lid.*
+## The road so far
 
-"The lid cannot be made from roots of whole numbers," said Professor Abel. "It took people more than two thousand years to be sure of that. Your uncle, Mr Forsolk, must have been a very patient person."
+![Figure 7. The road of this tale. The step from the chain to the maximal member is taken on trust.](figs/07-en.svg)
 
-"He was a very *surprised* person," said Forsolk.
-
-So it went on. In the third book the uncle had also taken the lid times the lid, and in the fourth one the lid times the lid times the lid. In the ninth book he had seen that one can write this in one line as well. In the twelfth there was a certain rod of 2.718 metres and something, and behind it stood a question mark, and then he had crossed it out, and written it in again, and crossed it out again, eleven times in all.
-
-"He never found out if it was a double," said Forsolk. "He asked everybody. In the end he left it out."
-
-## Bound into one
-
-Oliver did not give up. He ate his bread over the books, and at two o'clock he had crumbs in number seventeen. The hands of the kitchen clock went round faster than usual, as they do when one has bet on something.
-
-"Each of them is inside the next one," he said. "That's the good thing about him. He never threw anything away." He laid them in a row. "And in none of them is there a double. He was careful. Suppose that he had never stopped, and there were a book for each year for ever. Then I'd take them all to the bookbinder and have them bound into one. One thick one, with everything in it that's in any of them."
-
-"And if there's a double in the thick one?" asked Alice.
-
-"There isn't one in any of them."
-
-"Not in any *single* one. But you're throwing endlessly many together. Perhaps a rod from the third book and a rod from the ninetieth and one from the four thousandth make another one between them. That only comes out when they're all in one."
-
-Oliver opened his mouth and shut it again.
-
-What do you think? A double is a rod that one can make from other rods of the same list. In no single book is there a double, and each book is contained in the next one. Can there be one in the thick book?
-
-He walked up and down for a bit, and this time there was nothing for him to tread on. Then he stood still in front of the machine and looked at it. One rod went in. Another rod was laid end to end with it, and then another.
-
-"How many rods do I need for a double?" he asked slowly.
-
-"That depends," said Alice. "Three. Or a hundred."
-
-"But not *endlessly* many! It's the same as with your orders yesterday. If something is made, it's made from a handful. So you tell me, *here, this one is a double, I made it out of these*. All right, how many are there? The third book, the ninetieth, the four thousandth. That's all. It's a handful of books." He ran along the row and stopped with his hand in the air. "And one of the handful is the last. And that one has all the earlier ones *inside* it! So your whole double is in *that* book. But there's none in that book. I looked. He was careful." He was quite out of breath. "It can't hide. It would need all the books to hide in, and it only fits into a few."
-
-Alice went through it again from the beginning, as she always did, because she wanted to find the hole. She did not find one.
-
-"It only works because each one is inside the next," she said at last. "If they were just any books, one could have the diagonal in it, and another the diagonal and a metre in one piece, and then you'd bind yourself a double."
-
-"But they are inside each other," said Oliver, and he beamed.
-
-![Figure 2. Books, each contained in the next. Whoever claims that there is a double must show the rods for it, and these are finitely many. So they all stand already in one single book.](figs/4-books.svg)
-
-## The last book
-
-"So then you've got a thick book," said Alice. "Is it the list?"
-
-It was half past four. Oliver looked at the rods on the shelf. They lay there in the lamplight, one of each length, and they did not look as if they had been hit very hard.
-
-"If there's still one that I can't make," he said, "then I write that in as well. Then I've got a new book. Then I do the same thing again, with new books, for ever, and I have them bound again. And if that isn't enough..." He stopped. "Professor, does this stop at *some* point?"
-
-"That is precisely the question," said Professor Abel. "And I must tell you something that I do not often have to say. Nobody can prove it to you from simpler things. Nobody can refute it either. There is a rule about it, and one may accept it or leave it. Nearly everybody accepts it."
-
-"What does it say?"
-
-"It speaks of books. Suppose that whenever you have a row of books of the right kind, each in the next one, you can also bind them, and that what comes out is again a book of the right kind. Then, says the rule, there is a book to which nothing can be added."
-
-It was quiet. Alice moved her lips a little.
-
-"The right kind is: no doubles," said Oliver. "And I can bind them. I've just shown it!" He jumped up, and the cushion fell to the floor. "So there's one to which nothing can be added. And if there were a rod that I can't make from it, I could add it. So there's no such rod. I can make them *all*. And there's no double in it. That's it! That's the list! It *exists!*"
-
-"It exists," said the professor. He looked as happy as if somebody had given him a present.
-
-"I've won," said Oliver.
-
-Then the bell rang for supper.
-
-"Read it to me," said Alice.
-
-"What?"
-
-"The list. You bet that you'd have it by supper. How does it begin?"
-
-"With one metre," said Oliver. "Then the diagonal. If you like."
-
-"And in the middle?"
-
-Oliver looked at the forty books, and at his own sheet with one line on it, and at the professor. The professor looked at the ceiling, and there was nothing to be seen there, because the lamp did not reach so far.
-
-"The rule doesn't say how one gets there," said Oliver quietly. "It doesn't say what's in it. It only says that there is one."
-
-"Yes," said Professor Abel. "That is all it says. It has never told anybody more."
-
-Forsolk took a pencil and wrote in the third column, very slowly, *There are some. Which, nobody knows.* And in the fourth one he wrote *endless*. Then he patted the pile with the forty books, as one pats a dog that has run a long way.
-
-![Figure 3. Half past five on Thursday. Each new book contains the one before it, and beside each finished book lies a rod that is not in it. Oliver knows by now that there is a last book. He does not know what is in it.](figs/4-table.svg)
+The card was hung up. Oliver walked round it once more, and then he said that he could live with "exists", but that he would like to know at least how many jars it was. That is a good question, and there is a trap in it. If two people choose different jars for the same shelf, must they need the same number?
 
 ## The mathematical secret
 
-A list of vectors has no doubles if none of them can be made from finitely many others. Then it is called **independent**. A basis is an independent list from which one can make everything. If something is still missing, one can add it, and no double comes of it. So a basis is the same as an independent list **to which nothing can be added**.
+> **Enlarging:** if $S$ is a linearly independent set in $V$ and $v$ is not in the span of $S$, then $S\cup\{v\}$ is linearly independent. So a maximal linearly independent set is a basis.
+>
+> **Chain:** a collection of sets such that for any two of them $A\subseteq B$ or $B\subseteq A$.
+>
+> **Zorn's lemma** (an axiom, equivalent to the axiom of choice): if in a non-empty collection $\mathcal C$ of sets each chain has a member of $\mathcal C$ that contains all sets of the chain, then $\mathcal C$ has a maximal member.
+>
+> **Theorem.** Let $V$ be a vector space over a field $F$.
+>
+> 1. $V$ has a basis.
+> 2. Each linearly independent set is contained in a basis.
+> 3. Each set whose span is $V$ contains a basis.
+> 4. For each subspace $W$ there is a **complement**: a subspace $U$ such that each $v$ in $V$ is $v=w+u$ for exactly one $w$ in $W$ and one $u$ in $U$.
 
-In a space like that of the four switches one simply adds until it is over. Here it is not over, not even after endlessly many steps. For this there is a rule that is called **Zorn's lemma**. In it a *chain* is a collection in which of any two things one is always contained in the other. The rule says: if above each chain of things of the right kind there is again a thing of the right kind, then there is one that is contained in no larger one.
+How to read the signs: $S\cup\{v\}$ is the set $S$ with $v$ put in, and $A\subseteq B$ means that each member of $A$ is in $B$. For line 4 one takes a basis of $W$ and enlarges it to a basis of $V$. The members that were added have the span $U$. It is a choice: in the plane each line through $\mathbf 0$ except $W$ itself is a complement of the line $W$.
 
-One has to check only one thing, and Oliver did it. Put together all the lists of a chain. If there were a double, it would need only finitely many rods, $r_1, \dots, r_k$. Each of them is in some list of the chain, and the largest of these $k$ lists contains them all. But in it there is no double. So **each vector space has a basis**.
+## Alice's notebook
 
-For the real numbers, counted with fractions, such a basis even has a name. It is called a Hamel basis. Each length is then in exactly one way a sum of finitely many front rods, each times a fraction. Nobody has ever written one down. A list with a first, a second and a third rod and so on can never be enough, for from it one can make only as many lengths as there are whole numbers, and there are more lengths than that.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| A jar may join | An arrow that sticks out of the plane | To make a family larger without a fault |
+| Chain | Boxes, each inside the next | To describe what has been reached after endlessly many steps |
+| The large box | A bill has finitely many lines | The proof that nothing breaks at the end |
+| Maximal | Nothing more can join | It is a basis |
+| "Exists" | A white card with one true sentence | To prove things about all vector spaces |
 
-::: verse
-| It's there, it is there, and I cannot say where,
-| I can't read it out and I can't write it down.
-| It hasn't a double, not one rod to spare,
-| and nothing to add to it, uphill or down.
-| I'd show you the place, if it only had one.
-| So hand me the plates. That at least can be done.
+## Think about it
 
-*Sung by Oliver over the sink, on Thursday evening.*
+1. The family $(1,1,0)$, $(0,1,1)$ of lists of three fractions is independent. Enlarge it to a basis.
+2. Look at the collection of all subsets of the whole numbers $1,2,3,\dots$ that do not contain **all** of them. Does it have a maximal member? Does the condition of Zorn's lemma hold?
+3. What does the ribbon seller charge for $5-\sqrt2$ metres and for $\sqrt2-1$ metres?
+
+::: {.answers}
+**Answers.** 1. One needs a list that cannot be mixed from the two. The mixtures are $(a,a+b,b)$, so the middle number is the sum of the outer ones. For $(1,0,0)$ this is not so, and it may join. The three are a basis, because from them one gets $(0,1,0)$ and then $(0,0,1)$. 2. There are many maximal members: all numbers except one of them, for example all except 7. But the condition does not hold. The sets $\{1\}$, $\{1,2\}$, $\{1,2,3\}$ and so on are a chain, and only the set of all whole numbers contains all of them. So the lemma says "if", and a maximal member can exist without it. 3. For $5-\sqrt2$ she charges 5. For $\sqrt2-1$ she charges $-1$: she pays one coin to everybody who takes that piece away.
 :::
 
-## Try it at home: until nothing more fits
+## History notes
 
-Draw a board with four by four squares. Two people take turns to put down a domino, that is, to cross out two squares that lie side by side. Whoever cannot find a place any more has lost. In the end you have a pattern to which nothing can be added. Play it several times and count the dominoes. Sometimes there are eight, sometimes seven, and sometimes only six. So "nothing can be added" does not yet mean "as many as possible".
+**A name that Zorn did not choose.** Max Zorn was born in Krefeld in 1906. In 1935 he published the paper "A remark on method in transfinite algebra". He called his sentence a "maximum principle", and he wanted it to be used in algebra as an axiom. Felix Hausdorff and Kazimierz Kuratowski had stated similar principles earlier. The name "Zorn's lemma" stands in print in a book by John Tukey of 1940. Zorn himself said later that the name was already going round before the paper was out. For years he also published a newsletter of one sheet, which called itself the world's smallest newspaper.
 
-Is it like that with the front rods too? Can one person come to the end with three and another one with five? Keep the question for tomorrow.
+*Source: J. J. O'Connor and E. F. Robertson, "Max August Zorn", MacTutor, University of St Andrews; J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (Z)".*
 
-::: {.play #book-binder}
-![](figs/play-still.svg)
+**A basis for all real numbers.** Georg Hamel used such a basis in 1905 for the question of the ribbon seller: which functions satisfy $f(s+t)=f(s)+f(t)$? For this he took a basis of the real numbers over the fractions, and it was one of the first papers that used the axiom of choice openly. To this day a basis of this kind is called a Hamel basis.
 
-**The bookbinder.** Before you are some books with lists of rods, and there is no double in any of them. May one bind them into one? If you think so, have them bound. If you think that a double comes of it, touch the rods that give it away. There are five jobs. *On paper: write a few rods like 1, √2 and 1 + √2 on slips, make two piles without doubles, and let somebody put them together.*
-:::
-
-## Puzzles
-
-1. On the list stand 1, √2 and √3. Which of these rods would be doubles: √4, √6, √8, √12?
-2. Oliver may begin with whatever he likes. He begins with the rod 1 + √2. Which rod can he add, so that he can make all the rods *a* + *b*√2 with fractions *a* and *b*?
-3. A dealer sells rods by a strange rule. If one lays two rods end to end, one pays for both. A rod with one metre costs one crown, but the diagonal, √2, costs nothing. What does the rod 3 + 2√2 cost? And what do rods with 1.4 and 1.41 and 1.414 metres cost?
-
-::: answers
-**1.** √4 is 2, √8 is 2√2 and √12 is 2√3, so these three are doubles. √6 is not. One can show that no fractions *a*, *b*, *c* give *a* + *b*√2 + *c*√3 = √6. **2.** For example the rod with one metre. Then √2 is the first one less the second one. √2 or 1 − √2 would do as well. **3.** 3 + 2√2 costs 3 crowns. The others cost 1.40, 1.41 and 1.414 crowns, for they are fractions of a metre. They come nearer and nearer to the diagonal, and the price does not notice. With a finished list one could set such a price for each length in the world.
-:::
-
-## Where the story is not quite true
-
-The book with the question mark is true, and one can look it up. The rod with 2.718 metres and something is the number $e$, and the way round the lid is the number $\pi$. If one has 1 and $\pi$ on the list already, is $e$ a double? Nobody in the world knows it to this day. Nobody believes it, but nobody can rule it out.
-
-And in the shop there cannot be a rod with exactly √2 metres. A real rod ends somewhere between two atoms. The shelf is a way to speak about all lengths at once.
-
-## On the landing
-
-There were five bowls, five spoons, a pot and a very large ladle. Oliver washed, Alice dried, and Euclid sat between them and saw to it that nothing went into the water that had been fish.
-
-"You were right about the books," said Alice after a while. "I couldn't find a hole."
-
-"I was right and I'm washing up," said Oliver. "I didn't know that one could do both."
-
-Dunmirra had come in. She stood in the door, with her hand on the frame. "It's there, and nobody has seen it," she said. "I know something like that."
-
-She nodded in the direction of the wall with the eight dials, and she took a cloth.
-
-"Mr Forsolk," called Alice, "is there anything easy tomorrow? Something small, that one can count?"
-
-"The panels," said Forsolk from the store. "Three switches. We've got two forms for them, from two storekeepers." There was a rustle. "Behind the fourth question the one has written a three. The other one has written a four."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was it? · The man with the last book**
-
-Max Zorn was born in Krefeld in 1906. He was a student of Emil Artin in Hamburg. In 1933 he had to leave Germany because of the policy of the Nazis, and he went to the United States. In 1935 he published the rule with which one gets to the last book. He called it a "maximum principle". The name "Zorn's lemma" came from others: it was in print by 1940, in a book of John Tukey. Similar rules had been found before him, among others by Felix Hausdorff and Kazimierz Kuratowski. Zorn died in Bloomington in Indiana in 1993.
-
-*Source: J. J. O'Connor and E. F. Robertson, "Max August Zorn", MacTutor, University of St Andrews; Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics (Z)".*
-:::
-
-::: card
-**It really exists · A film with the name of a lemma**
-
-In 1970 the American Hollis Frampton made a film with the title *Zorns Lemma*, without an apostrophe. In its middle part, for forty-seven minutes, one sees words from shop signs, one for each second, in the order of the alphabet. He uses 24 letters. Then the letters disappear one after another, and each time a silent picture takes the place. For X there is a fire at night, and for Z there are waves. In the end no word is left. One cannot say that the film explains the lemma. But one begins to wait for the moment at which nothing more can be replaced.
-
-*Source: Wanda Bershen, "Zorns Lemma", Artforum.*
-:::
-
-::: links
-**Next tale:** 1.5, *Seven Lines through Nought*, where two storekeepers have counted the same three switches.
-
-**Look back:** A1 5.3, *The Red Velvet Box*. The question about all lengths and all fractions was asked there for the first time, and nobody answered it.
-
-**A postcard from the station G4** (Manifolds): *"Dear Alice, we have a town full of maps. Each new one agrees with all the old ones. We have proved that there is a largest collection. We have not bound it. Edmund & Sons, Atlas Branch."*
-
-**In the Math3 Handbook:** A2, section 1.4, the theorems `thm:fld-zorn` and `thm:fld-basis-exists`, the figure `fig:fld-zorn-chain`, the remark `rem:fld-hamel-additive`, and the pitfall `pit:fld-zorn-not-algorithm`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Georg Karl Wilhelm Hamel", MacTutor, University of St Andrews.*

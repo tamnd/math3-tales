@@ -1,106 +1,158 @@
-"""The pictures of A2 1.4. All rods are drawn to scale."""
-from math import cos, radians, sin, sqrt
+"""The seven pictures of A2 1.4: three cards, an arrow that sticks out, boxes in boxes, two collections, the white card, the prices, the road."""
+from math import sqrt
 
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, SKIN, arrow, cat, line, person, save, text
+from kit import person
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import prices
 
-NIGHT = '#24262e'
-GLOW = '#f6dd9a'
-CREAM = '#f3ead6'
-BRASS = '#c79a2b'
-
-
-def dark(w, h, lights, ident='g'):
-    """A room without windows: night everywhere, and a circle of light (x, y, radius) for each lamp."""
-    g = ''.join(f'<radialGradient id="{ident}{i}" gradientUnits="userSpaceOnUse" cx="{x}" cy="{y}" r="{r}"><stop offset="0" stop-color="{GLOW}"/><stop offset=".55" stop-color="#b9a06a"/><stop offset=".82" stop-color="#5a5348"/><stop offset="1" stop-color="{NIGHT}"/></radialGradient>' for i, (x, y, r) in enumerate(lights))
-    b = f'<defs>{g}</defs><rect width="{w}" height="{h}" fill="{NIGHT}"/>'
-    return b + ''.join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="url(#{ident}{i})"/>' for i, (x, y, r) in enumerate(lights))
-
-
-def lamp(x, y, s=1.0, lit=True):
-    """The one lamp, standing on its base or held at its ring; (x, y) is the middle of the base."""
-    glass = GLOW if lit else '#6b7280'
-    g = f'<path d="M-12 0 H12 L9 -9 H-9 Z M-8 -36 H8 L5 -45 H-5 Z" fill="#6b4a2a" stroke="{INK}" stroke-width="1.2"/><rect x="-9" y="-36" width="18" height="27" rx="4" fill="{glass}" stroke="{INK}" stroke-width="1.4"/>'
-    if lit: g += '<path d="M0 -12 C-7 -18 -2 -23 0 -31 C3 -23 7 -18 0 -12 Z" fill="#e8762c"/>'
-    g += f'<path d="M-6 -45 C-9 -62 9 -62 6 -45" fill="none" stroke="{INK}" stroke-width="2"/>'
-    return f'<g transform="translate({x} {y}) scale({s})">{g}</g>'
-
-
-def forsolk(x, y, s=1.0, look=1, arm=None):
-    """The storekeeper: broad, a felt hat and two scarves. He stands still."""
-    a = radians(-62 if arm is None else arm); ax, ay = 10+44*cos(a), -74-44*sin(a)
-    g = '<path d="M-12 -18 V-3 H-5 M12 -18 V-3 H19" fill="none" stroke="#3b3a36" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>'
-    g += '<path d="M-20 -82 H20 L29 -20 H-29 Z" fill="#7d6a4c" stroke="#7d6a4c" stroke-width="10" stroke-linejoin="round"/><path d="M6 -78 L9 -18" stroke="#fff" stroke-width="1.3" opacity=".5"/>'
-    g += f'<path d="M10 -74 L{ax:.1f} {ay:.1f}" stroke="{PAPER}" stroke-width="15" stroke-linecap="round"/><path d="M10 -74 L{ax:.1f} {ay:.1f}" stroke="#7d6a4c" stroke-width="12" stroke-linecap="round"/><circle cx="{ax:.1f}" cy="{ay:.1f}" r="5.6" fill="{SKIN}"/>'
-    g += f'<circle cx="0" cy="-106" r="17" fill="{SKIN}"/><path d="M7 -101 q7 -4 13 1 q-7 4 -13 -1" fill="#8d8a86"/><circle cx="5" cy="-108" r="1.8" fill="{INK}"/><circle cx="12" cy="-108" r="1.8" fill="{INK}"/><path d="M-17 -103 C-21 -112 -17 -119 -9 -119 L-9 -104 Z" fill="#8d8a86"/>'
-    g += f'<path d="M-19 -90 C-8 -82 10 -82 19 -90" fill="none" stroke="{RED}" stroke-width="10" stroke-linecap="round"/><path d="M-20 -81 C-8 -73 10 -73 21 -81" fill="none" stroke="{GREEN}" stroke-width="9" stroke-linecap="round"/><path d="M-11 -78 L-15 -52" stroke="{GREEN}" stroke-width="8"/><path d="M-3 -84 L-4 -58" stroke="{RED}" stroke-width="8"/>'
-    g += f'<path d="M-29 -115 C-14 -120 14 -120 29 -114" fill="none" stroke="#4a4036" stroke-width="6" stroke-linecap="round"/><path d="M-17 -117 C-18 -139 -6 -136 0 -133 C8 -138 18 -136 16 -117 Z" fill="#5a4e42" stroke="{INK}" stroke-width="1.2"/>'
-    return f'<g transform="translate({x} {y}) scale({s*look} {s})">{g}</g>'
+FORSOLK = ('boris', dict(coat='#5d6b52', hair='#4a4038'))
+WOOD = '#8a6a45'
+TEXT = {
+    'en': dict(
+        cards=[('slips', '(1, 0), (0, 1)'), ('recipes', '1, x, x², x³, ...'), ('endless lists', '')], head='Jars for this shelf', reach='all that can be mixed', joins='may join', no='may not', out='all of them together',
+        fault='a fault?', yes='all independent families', finite='finite ones only', inside='inside', outside='not inside', card=['This shelf has', 'a basis.'], length='length in metres', price='price', fair='proportional',
+        road=[('Put one more in', 'if it cannot be mixed'), ('Boxes in boxes', 'a chain'), ('The large box', 'finitely many lines'),
+              ("Zorn's lemma", 'taken on trust'), ('Nothing can join', 'that is a basis'), ('A white card', 'it says "exists"')],
+        titles=['Forsolk sits on his stool in front of three cards. The first says (1, 0), (0, 1), the second 1, x, x², x³ and so on, the third has only a headline',
+                'A flat plane with two arrows in it and a third arrow w in the plane. An arrow v sticks out upwards',
+                'Four boxes, one inside the other, with the jars e1 to e6. Three marked jars lie in the third box. A dashed box lies round all',
+                'Two collections as large frames. On the left the box round the chain lies inside the frame, on the right it lies outside',
+                'Alice and Oliver before a large card: This shelf has a basis. The rest of the card is white',
+                '81 points with the price from −4 to 4 on nine levels, far from the straight line of the proportional price',
+                'Six steps: put one more in, boxes in boxes, the large box, Zorn’s lemma, nothing can join, a white card']),
+    'vi': dict(
+        cards=[('phiếu', '(1, 0), (0, 1)'), ('công thức', '1, x, x², x³, ...'), ('dãy số vô tận', '')], head='Các lọ của kệ này', reach='mọi thứ pha được', joins='được vào', no='không được', out='gom tất cả lại',
+        fault='có lỗi?', yes='mọi họ độc lập tuyến tính', finite='chỉ các họ hữu hạn', inside='ở bên trong', outside='không ở bên trong', card=['Kệ này', 'có cơ sở.'], length='độ dài tính ra mét', price='giá', fair='tỉ lệ',
+        road=[('Cho thêm một lọ', 'nếu không pha được'), ('Hộp trong hộp', 'một xích'), ('Hộp lớn', 'hóa đơn hữu hạn dòng'),
+              ('Bổ đề Zorn', 'ta tạm tin'), ('Không thêm được', 'đó là cơ sở'), ('Tấm thẻ trắng', 'chỉ ghi chữ "có"')],
+        titles=['Ông Forsolk ngồi trên ghế đẩu trước ba tấm thẻ. Tấm thứ nhất ghi (1, 0), (0, 1), tấm thứ hai ghi 1, x, x², x³ và cứ thế, tấm thứ ba chỉ có đầu đề',
+                'Một mặt phẳng có hai mũi tên, và mũi tên thứ ba w cũng nằm trong mặt phẳng. Mũi tên v chĩa lên trên, ra ngoài mặt phẳng',
+                'Bốn cái hộp lồng nhau với các lọ từ e1 đến e6. Ba lọ được đánh dấu nằm trong hộp thứ ba. Một hộp nét đứt bọc ngoài tất cả',
+                'Hai bộ sưu tập vẽ thành hai khung lớn. Bên trái, hộp bọc cả xích nằm trong khung, bên phải thì nằm ngoài khung',
+                'Alice và Oliver đứng trước một tấm thẻ lớn ghi: Kệ này có cơ sở. Phần còn lại của tấm thẻ để trắng',
+                '81 điểm có giá từ −4 đến 4 trên chín mức, nằm xa đường thẳng của giá tỉ lệ',
+                'Sáu bước: cho thêm một lọ, hộp trong hộp, hộp lớn, bổ đề Zorn, không thêm được, tấm thẻ trắng']),
+}
 
 
-IRON = '#8a94a0'
-M = 30  # one metre on a page
-NAMES = [('1', 1), ('√2', sqrt(2)), ('√3', sqrt(3)), ('√5', sqrt(5)), ('√7', sqrt(7)), ('√11', sqrt(11))]
+def cards(t, num):
+    s = Sheet(700, 300)
+    s.rect(0, 0, 700, 300, '#2f3040')
+    s.path('M400 0L120 268H690Z', fill='#fdf6de')
+    s.rect(0, 268, 700, 32, '#4a4438')
+    for k, (name, words) in enumerate(t['cards']):
+        x = 156 + 158 * k
+        s.line(x + 75, 30, x + 75, 46, INK, 2)
+        s.dot(x + 75, 30, INK, 3.5)
+        s.rect(x, 46, 150, 104, '#fff', INK, 1.8, 4)
+        s.text(x + 75, 70, t['head'], size=14, bold=True)
+        s.line(x + 12, 80, x + 138, 80, GREY, 1.2)
+        s.text(x + 75, 116, words, BLUE, size=17)
+        s.rect(x + 8, 160, 134, 26, SAND, INK, 1.2, 3)
+        s.text(x + 75, 178, name, size=15)
+    s.rect(60, 236, 60, 7, '#6b4a2c', INK, 1.5, 2)
+    for x in (66, 114):
+        s.line(x, 243, x, 268, '#6b4a2c', 5)
+    s.add(person(FORSOLK, 90, 262, .95, 1, 50), person('oliver', 612, 288, .74, -1), person('alice', 656, 288, .74, -1))
+    return s
 
 
-def rod(x, y, n, c=IRON, h=9):
-    return f'<rect x="{x}" y="{y-h/2}" width="{n:.1f}" height="{h}" rx="2.5" fill="{c}" stroke="{INK}" stroke-width="1.2"/>'
+def joins(t, num):
+    s = Sheet(700, 300)
+    s.poly([(60, 260), (470, 260), (610, 140), (200, 140)], BLUE, opacity=.13)
+    o = (280, 214)
+    s.arrow(*o, 430, 224, BLUE, 3)
+    s.arrow(*o, 340, 156, BLUE, 3)
+    s.arrow(*o, 446, 178, GREY, 2.5)
+    s.arrow(*o, 220, 44, ORANGE, 3.5)
+    s.dot(*o, INK, 5)
+    s.text(456, 172, 'w', size=18, bold=True, at='start')
+    s.text(206, 40, 'v', size=18, bold=True, at='end')
+    s.text(234, 44, t['joins'], at='start')
+    s.text(456, 192, t['no'], size=15, at='start')
+    s.text(140, 284, t['reach'], size=15, at='start')
+    return s
 
 
-def page(x, y, w, h, n, hot=(), size=20):
-    """A book with a list of n rods; (x, y) is its upper left corner."""
-    g = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="4" fill="#6b7280" stroke="{INK}" stroke-width="2"/><rect x="{x+10}" y="{y+5}" width="{w-15}" height="{h-10}" fill="#fffdf6"/>'
-    for k in range(n):
-        g += text(x+34, y+31+33*k, NAMES[k][0], size, RED if k in hot else INK) + rod(x+56, y+25+33*k, M*.72*NAMES[k][1], RED if k in hot else IRON)
-    return g
+def chain(t, num):
+    s = Sheet(700, 300)
+    y = 134
+    for w, h in ((84, 56), (166, 82), (330, 160), (496, 200)):
+        s.rect(40, y - h / 2, w, h, BLUE, INK, 1.8, 10, .07)
+    s.rect(26, y - 114, 648, 228, 'none', ORANGE, 2.5, 12)
+    for k, x in enumerate((82, 162, 246, 328, 412, 494)):
+        mark = k in (0, 2, 3)
+        s.dot(x, y, ORANGE if mark else GREY, 19)
+        s.text(x, y + 6, 'e' + '₁₂₃₄₅₆'[k], '#fff', bold=True)
+    s.text(610, y + 6, '...', GREY, size=24, bold=True)
+    s.text(350, 278, t['out'], bold=True)
+    s.path(f'M82 {y + 24}Q205 {y + 70} 328 {y + 24}', stroke=ORANGE, width=2.5)
+    s.text(266, y + 68, t['fault'], size=15)
+    return s
 
 
-def diagonal():
-    W, H = 780, 340
-    a = 230; x, y = 40, 290
-    b = [f'<rect width="{W}" height="{H}" fill="#efe6d2"/>', f'<rect x="{x}" y="{y-a}" width="{a}" height="{a}" fill="#c9d0d6" stroke="{INK}" stroke-width="3"/>']
-    b += [f'<circle cx="{x+20+i*(a-40)}" cy="{y-20-j*(a-40)}" r="5" fill="#6b7280"/>' for i, j in ((1, 0), (0, 1))]
-    b += [f'<path d="M{x} {y} L{x+a} {y-a}" stroke="{INK}" stroke-width="15"/><path d="M{x+2} {y-2} L{x+a-2} {y-a+2}" stroke="{RED}" stroke-width="11"/>', text(x+a/2, y+32, '1', 28), text(x+a+22, y-a/2+9, '1', 28)]
-    u, v, s = 350, 200, 380/.03  # the piece of the ruler from 1.39 to 1.42
-    at = lambda t: u+s*(t-1.39)  # noqa: E731
-    b += [line(u, v, u+392, v, INK, 4)]
-    b += [line(at(1.39+.001*k), v, at(1.39+.001*k), v+(22 if k % 10 == 0 else 11), INK, 2.4 if k % 10 == 0 else 1.4) for k in range(31)]
-    b += [arrow(at(t), v-h, at(t), v-5, BLUE, 3, 11) + text(at(t)+d, v-h-10, n, 25, BLUE) for t, n, h, d in ((1.4, '1.4', 42, 0), (1.41, '1.41', 42, 0), (1.414, '1.414', 88, -40))]
-    b += [line(at(sqrt(2)), v-130, at(sqrt(2)), v+46, RED, 3.5), text(at(sqrt(2))+4, v+78, '√2', 32, RED)]
-    save('4-diagonal.svg', W, H, b, 'A square iron plate with a red rod from corner to corner, and a piece of a ruler on which 1.4, 1.41 and 1.414 stand to the left of the root of two')
+def collections(t, num):
+    s = Sheet(700, 310)
+    for left, good in ((18, True), (366, False)):
+        s.text(left + 158, 24, t['yes'] if good else t['finite'], bold=True)
+        s.rect(left, 38, 316, 172 if not good else 252, SAND, INK, 2, 10)
+        for k, words in enumerate(('1', '1, x', '1, x, x²')):
+            s.rect(left + 14 + 100 * k, 116, 84, 40, '#fff', BLUE, 2, 6)
+            s.text(left + 56 + 100 * k, 142, words)
+            if k:
+                s.text(left + 106 - 100 + 100 * k, 142, '⊂', size=15)
+        s.text(left + 158, 190, '...', GREY, size=22, bold=True)
+        s.rect(left + 62, 226, 192, 40, '#fff', ORANGE if good else GREY, 2.5, 6)
+        s.text(left + 158, 252, '1, x, x², x³, x⁴, ...')
+        s.text(left + 158, 284, t['inside'] if good else t['outside'], size=15)
+        s.arrow(left + 158, 196, left + 158, 222, ORANGE if good else GREY, 2.5, '' if good else '5 4')
+    return s
 
 
-def books():
-    W, H = 780, 330
-    b = [page(12+128*k, 40+0*k, 122, 215, k+1, {1: (1,), 2: (2,), 4: (1, 2, 4)}.get(k, ())) for k in range(5)]
-    b += [f'<circle cx="{664+16*k}" cy="150" r="4.5" fill="{INK}"/>' for k in range(3)]
-    b += [f'<rect x="712" y="28" width="58" height="236" rx="5" fill="#7a3b2e" stroke="{INK}" stroke-width="2.5"/>'] + [line(712, y, 770, y, BRASS, 4) for y in (56, 236)]
-    b += [f'<path d="M201 262 C220 322 500 326 572 264" fill="none" stroke="{RED}" stroke-width="3"/>', f'<path d="M329 262 C350 300 500 304 556 262" fill="none" stroke="{RED}" stroke-width="3"/>', arrow(560, 274, 575, 260, RED, 3, 12)]
-    save('4-books.svg', W, H, b, 'Five books in a row, each with one rod more than the one before. Two red rods from the second and the third book stand with a third red rod in the fifth. Behind them comes one thick book')
+def white(t, num):
+    s = Sheet(700, 310)
+    s.dot(350, 16, INK, 4)
+    s.rect(200, 22, 300, 262, '#fff', INK, 2.5, 5)
+    s.rect(208, 30, 284, 246, 'none', PALE_LINE, 1, 3)
+    s.text(350, 62, t['card'][0], size=22, bold=True)
+    s.text(350, 90, t['card'][1], size=22, bold=True)
+    s.line(230, 106, 470, 106, GREY, 1.2)
+    s.add(person('oliver', 150, 296, 1.05, 1, 50), person('alice', 560, 296, 1.05, -1))
+    return s
 
 
-def table():
-    W, H = 780, 340
-    b = [dark(W, H, [(410, 150, 330)], 't')]
-    b += ['<rect x="150" y="214" width="470" height="14" fill="#6d4f30" stroke="#17181d" stroke-width="1.5"/>'] + [f'<rect x="{x}" y="228" width="14" height="100" fill="#5b4630"/>' for x in (170, 586)]
-    for k in range(6):
-        x, h = 196+58*k, 46+9*k
-        b += [f'<rect x="{x}" y="{214-h}" width="{13+3*k}" height="{h}" fill="#8d9299" stroke="{INK}" stroke-width="1.6"/>', line(x+2, 214-h+9, x+11+3*k, 214-h+9, CREAM, 3)]
-        t = 40+h*.75
-        b += [f'<path d="M{x+22+3*k} 213 L{x+35+3*k} {213-t:.0f}" stroke="{INK}" stroke-width="8"/><path d="M{x+22+3*k} 212 L{x+35+3*k} {214-t:.0f}" stroke="{(RED, GOLD, BLUE, GREEN, "#8b5cf6", "#0f766e")[k]}" stroke-width="5"/>']
-    b += [lamp(584, 214, 1.25), person('oliver', 118, 328, 1.15, 1, 12), person('alice', 662, 328, 1.12, -1, 20), forsolk(728, 328, 1.12, -1, -70), cat(372, 328, 1.05, '#121318')]
-    save('4-table.svg', W, H, b, 'A table in the lamplight with grey books, each larger than the one before, and beside each a rod in another colour. Oliver, Alice and Forsolk stand around it, and the cat sits below')
+PALE_LINE = '#d8d2c2'
 
 
-def still():
-    W, H = 420, 250
-    b = [f'<rect width="{W}" height="{H}" fill="{NIGHT}"/>']
-    for x, n in ((14, 2), (146, 3)):
-        b += [page(x, 44, 122, 150, n, (), 21)]
-    b += [arrow(276, 119, 304, 119, GLOW, 5, 15), '<rect x="318" y="30" width="84" height="180" rx="6" fill="#7a3b2e" stroke="#17181d" stroke-width="2"/>'] + [line(318, y, 402, y, BRASS, 5) for y in (58, 182)] + [text(360, 136, '?', 50, GLOW)]
-    save('play-still.svg', W, H, b, 'Two books with rods, an arrow, and a thick book with a question mark')
+def tariff(t, num):
+    s = Sheet(700, 340)
+    for y in range(-4, 5):
+        s.line(46, 172 - 34 * y, 654, 172 - 34 * y, PALE, 1)
+        s.text(34, 177 - 34 * y, num(y), GREY, at='end', size=14)
+    p = s.plane(360, 172, 29, (-10, 10), (-4, 4), grid=False, unit_y=34, numbers=False)
+    for x in range(-10, 11, 2):
+        if x:
+            s.text(p(x, 0)[0], 190, num(x), GREY, size=14)
+    s.text(12, 18, t['price'], at='start', size=15)
+    s.text(690, 334, t['length'], at='end', size=15)
+    s.line(*p(-4.4, -4.4), *p(4.4, 4.4), BLUE, 2.5)
+    for x, y in prices():
+        s.dot(*p(x, y), ORANGE, 4.5)
+    s.text(p(4.5, 4.5)[0] + 8, p(0, 4.4)[1] - 2, t['fair'], BLUE, at='start', bold=True)
+    s.ring(*p(3 - 2 * sqrt(2), 3), 10, colour=INK, width=2, dash='')
+    s.ring(*p(2 * sqrt(2), 0), 10, colour=INK, width=2, dash='')
+    return s
 
 
-diagonal()
-books()
-table()
-still()
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip((cards, joins, chain, collections, white, tariff, road), t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)
