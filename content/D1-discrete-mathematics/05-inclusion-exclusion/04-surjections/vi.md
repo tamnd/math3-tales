@@ -1,239 +1,184 @@
 ---
 title: Không ai ra về tay không
+form: 2
+quote: "Chẳng ai viết cho tôi cả, và lần nào tôi cũng trả lời ngay."
+by: "Giáo sư Abel"
 ---
 
-::: sofar
-**Chuyện đã qua.** Khả năng để không một lá thư nào đúng chỗ là hơn một phần ba một chút. Người gác đêm nghe được khúc cuối của câu ấy mà không nghe được khúc đầu, và ông bỏ đi. Đèn lồng của ông nằm ở bậc thang cuối cùng, cửa sổ nhà ông tối om. Đêm qua chẳng ai báo giờ. Trong *Tờ khai sự cố* vẫn còn thiếu ba chữ số.
+Giáo sư Abel mang theo kính đọc sách, vì nghe nói tối nay sẽ có thư. Xưa nay chẳng ai viết cho ông bao giờ. Ông còn thay cả cổ áo mới.
+
+Trên bàn có bảy lá thư. Trận bão đã cuốn mất địa chỉ, và chẳng ai còn tìm ra được chủ của chúng. Quy định của bưu điện ghi rằng lá thư nào cũng phải được trao cho một người. Trao cho ai thì quy định không nói. Cô hàng xóm tối qua thèm có một lá thư thì lại không đến được, vì trong đám khách có người đã mời cô ăn tối. Thế là bác phân thư ca đêm mời ba người khác cũng chẳng bao giờ có thư: Alice, Oliver và giáo sư.
+
+Bác bày ra ba cái khay, mỗi người một cái, và để cho công bằng, bác lấy một con xúc xắc trong hộp đồ thất lạc. Ra mặt một, hai thì thư về tay Alice, ba, bốn thì về tay Oliver, năm, sáu thì về tay giáo sư. Bác gieo cho từng lá, mỗi lá một lần. Gieo xong, Alice có bốn lá, Oliver có ba. Trong khay thứ ba là Euclid, chú mèo vừa phát hiện ra cái khay này vừa khít với mình.
+
+![Hình 1. Bảy lá thư cho ba cái khay. Khay thứ ba chẳng hề trống, nhưng trong đó không có lá thư nào.](figs/01-vi.svg)
+
+Giáo sư bảo không sao, không sao cả, rồi tháo kính ra, rồi lại đeo vào. Nhìn cảnh ấy, ai mà không nao lòng. "Chuyện này có hay xảy ra không ạ?" Oliver hỏi. Bạn nghĩ sao? Nếu bác phân thư chia bảy lá thư kiểu này trong một trăm buổi tối, thì sẽ có chừng bao nhiêu buổi có người ra về tay không?
+
+## Thế nào là một cách chia
+
+Ta đếm các cách chia thư. Bảy lá thư khác nhau, lá thì màu xanh, lá thì thơm mùi oải hương, và ba người cũng khác nhau. Một **cách chia** cho biết từng lá thư về tay ai. Lá nào được trao trước, lá nào trao sau thì không tính, và thư nằm trong khay ra sao cũng mặc.
+
+Một quy tắc đưa mỗi lá thư đến đúng một người được các nhà toán học gọi là một **hàm** (còn gọi là **ánh xạ**) từ các lá thư đến những người nhận. Nếu ai cũng nhận được ít nhất một lá, hàm ấy gọi là một **toàn ánh**. Ta viết $\operatorname{Sur}(7,3)$ cho số toàn ánh từ bảy lá thư đến ba người. Đó là con số ta đang tìm.
+
+Đếm tất cả các cách chia thì dễ. Lá đầu tiên có $3$ nơi để đến, lá thứ hai cũng $3$, cứ thế mãi, nên có $3^7=2187$ cách. Con xúc xắc không thiên vị khay nào, cũng chẳng nhớ lần trước mình ra mặt gì. Vậy cả $2187$ cách có khả năng như nhau, và tỉ lệ các cách có người tay không sẽ trả lời câu hỏi của Oliver.
+
+## Mỗi người một lá đã, còn lại tính sau
+
+Oliver biết ngay phải làm thế nào để không ai bị bỏ quên. Trước hết mỗi người nhận một lá, rồi những lá còn lại muốn rơi vào đâu thì rơi. Đó là một cách phát thư rất hay. Nhưng đem ra đếm thì có ổn không?
+
+Ta thử với bốn lá thư. Alice nhận một trong $4$ lá, Oliver một trong $3$ lá còn lại, giáo sư một trong $2$ lá. Lá cuối cùng về tay ai trong $3$ người cũng được. Vậy có $4\cdot3\cdot2\cdot3=72$ cách.
+
+Nhưng hãy nhìn các khay khi mọi việc đã xong. Giáo sư có lá $1$ và lá $2$. Có thể lá $1$ đến trước, còn lá $2$ là lá thừa đến sau. Cũng có thể ngược lại. Khi thư đã nằm yên, chẳng ai còn thấy được lá nào đến trước. Đây chỉ là một cách chia, vậy mà Oliver đã đếm hai lần.
+
+![Hình 2. Hai câu chuyện, mà thư trong các khay thì y như nhau. Lá viền đứt là lá đến sau cùng.](figs/02-vi.svg)
+
+Với bốn lá thư, cách chia nào cũng gặp chuyện ấy, vì luôn có đúng một người được hai lá. Vậy Oliver chỉ việc chia đôi, và $36$ là đúng. Cậu mừng lắm, đề nghị từ nay cứ thế mà chia đôi. Với năm lá thư, cậu được $5\cdot4\cdot3\cdot9=540$, một nửa là $270$. Sự thật thì khác:
+
+| Số thư trong các khay | Số cách | Oliver đếm mỗi cách | Số của Oliver |
+|---|---:|---:|---:|
+| ba, một, một | 60 | 3 lần | 180 |
+| hai, hai, một | 90 | $2\cdot2=4$ lần | 360 |
+| cộng lại | 150 | | 540 |
+
+Trong khay có ba lá, lá nào cũng có thể là lá đến đầu tiên. Còn hai khay hai lá thì mỗi khay có hai khả năng. Vậy có cách được đếm ba lần, có cách được đếm bốn lần, và không phép chia nào sửa được cả hai cùng lúc. Với bảy lá thư, Oliver được $7\cdot6\cdot5\cdot81=17\,010$. Nhiều thật, trong khi tất cả chỉ có $2187$ cách.
+
+## Khay trống là một lỗi
+
+Đồ nghề thì ta có sẵn rồi. Ở mục 5.2, ta đã đếm những thứ không có lỗi nào bằng cách lần lượt bớt đi rồi trả lại. Lần này, mỗi thứ là một cách chia thư, còn lỗi là một cái khay trống. Có ba lỗi có thể xảy ra, mỗi người một lỗi.
+
+Ta lại bắt đầu với bốn lá thư và $3^4=81$ cách. Nếu khay của Alice bỏ trống, mỗi lá chỉ còn $2$ nơi để đến, nên có $2^4=16$ cách như thế. Trong số đó có những cách mà một khay khác cũng trống, và ta cứ để yên vậy. Với Oliver và với giáo sư cũng thế. Nếu hai khay chọn trước cùng trống, mọi lá thư dồn vào khay thứ ba, chỉ có $1$ cách, và có ba cặp khay. Cả ba khay cùng trống thì không thể, vì thư phải về tay ai đó. Vậy
+
+$$81-3\cdot16+3\cdot1=81-48+3=36$$
+
+Có thể kiểm tra bằng đường khác. Có một người được hai lá, và có $3$ kiểu chọn người ấy. Có $6$ kiểu chọn hai lá cho người ấy, rồi hai người kia chia nhau hai lá còn lại theo $2$ cách. Tất cả là $3\cdot6\cdot2=36$.
+
+![Hình 3. Tất cả 81 cách chia bốn lá thư cho ba người. Bốn dấu trong một ô cho biết ai được các lá 1, 2, 3, 4. Ở 36 ô màu xanh, không ai bị bỏ quên.](figs/03-vi.svg)
+
+Bảy lá thư cũng chẳng khó hơn. Nếu một khay chọn trước bỏ trống thì có $2^7=128$ cách:
+
+$$\operatorname{Sur}(7,3)=3^7-3\cdot2^7+3\cdot1^7=2187-384+3=1806$$
+
+Tổng quát, giả sử có $n$ lá thư và $k$ người, ít nhất là một lá và một người. Ta chọn $j$ người có khay bỏ trống. Số kiểu chọn là $\binom kj$ của Chương 3, ở mục 5.3 ta đã viết là $\frac{k!}{j!\,(k-j)!}$. Thư về tay $k-j$ người còn lại theo $(k-j)^n$ cách. Quy tắc của mục 5.2 cho
+
+$$\operatorname{Sur}(n,k)=k^n-\binom k1(k-1)^n+\binom k2(k-2)^n-\cdots$$
+
+và cứ thế cho đến khi cả $k$ khay cùng trống, mà trường hợp ấy thì có $0$ cách.
+
+## Mười bảy buổi tối trong một trăm
+
+Giờ thì đến câu hỏi của Oliver. Trong $2187$ cách, có $2187-1806=381$ cách khiến ai đó không có thư. Tỉ lệ ấy khoảng $0{,}174$. Cứ một trăm buổi tối thì chừng $17$ buổi có người ra về tay không, tức là trung bình cứ sáu buổi lại có hơn một buổi như thế.
+
+Còn hỏi người tay không ấy có phải giáo sư không thì lại là câu hỏi khác. Số cách mà khay của ông bỏ trống chính là $2^7=128$ cách ở trên, và $128/2187\approx0{,}059$. Vậy cứ một trăm buổi thì ông tay không chừng $6$ buổi, Alice và Oliver cũng thế. Ba lần $128$ là $384$ chứ không phải $381$, vì $3$ cách có hai khay trống khi ấy bị đếm hai lần.
+
+![Hình 4. Cả 2187 cách chia. Trong 378 cách có đúng một khay trống, trong 3 cách có hai khay trống.](figs/04-vi.svg)
+
+| Số thư cho ba người | Tất cả các cách | Không ai tay không | Tỉ lệ |
+|---:|---:|---:|---:|
+| 3 | 27 | 6 | 0,22 |
+| 4 | 81 | 36 | 0,44 |
+| 5 | 243 | 150 | 0,62 |
+| 6 | 729 | 540 | 0,74 |
+| 7 | 2187 | 1806 | 0,83 |
+
+![Hình 5. Tỉ lệ những cách mà không ai tay không. Tỉ lệ này tăng chậm và không bao giờ đến được 1, vì lúc nào cũng có những cách để một khay trống.](figs/05-vi.svg)
+
+Khi thư quá ít, công thức vẫn đúng. Với hai lá thư và ba người, kết quả là $9-12+3=0$, và đúng thế, hai lá thư thì không làm vui lòng được ba người. Với ba lá thư, kết quả là $27-24+3=6$, tức là $3!$, vì khi ấy mỗi người được đúng một lá, và chỉ còn chuyện ai được lá nào.
+
+::: {.verse}
+**Khay của giáo sư**
+
+| Khay này nằm bốn lá,
+| Khay kia xếp ba tờ.
+| Khay thứ ba ngó kỹ:
+| Một chú mèo đang mơ.
+|
+| Giáo sư cầm khay lắc,
+| Mong có lá rơi ra.
+| Mèo rơi ra, ngơ ngác,
+| Nhìn ông, rồi bỏ qua.
+|
+| "Tôi quen rồi," ông nói,
+| "Chẳng sao, có gì đâu.
+| Thư người ta chưa tới,
+| Tôi đáp trước vài câu."
 :::
 
-Hôm thứ Tư không có bánh mì.
+## Ba bưu kiện không tên
 
-Trước tiệm bánh có một hàng người, và họ đã đứng đấy lâu lắm rồi, tuy chẳng ai nói được là lâu bao nhiêu. Trong tiệm tối om. Cuối cùng bà hoa tiêu ném một viên sỏi lên khung cửa sổ phía trên cửa tiệm. Cửa sổ mở ra, và bác thợ bánh đội mũ ngủ ngó xuống.
+Bác phân thư gom thư lại rồi gieo xúc xắc thêm một lượt từ đầu. Lần này ai cũng có phần. Giáo sư được một lá. Thư giục ông trả một cuốn sách thư viện mượn đã mười một năm. Sách ấy không phải ông mượn, nhưng ông đọc lá thư ba lần, và khen văn viết hay tuyệt.
 
-"Đã bốn giờ đâu," bác nói.
+Muốn giữ lại một lá thư như thế thì phải có con dấu của bưu điện trung tâm. Vậy là bảy lá thư lên đường đi đóng dấu rồi lại về, trong ba bưu kiện màu xám, không bưu kiện nào rỗng, và cả ba trông giống hệt nhau. Trên bưu kiện không đề tên. Có bao nhiêu cách gói bảy lá thư như thế?
 
-"Mặt trời lên rồi!" có người gọi.
+Hãy lấy một cách gói bất kỳ. Đồ bên trong ba bưu kiện khác nhau, nên ba cái tên đề lên đó được $3!=6$ kiểu. Mỗi kiểu cho ta một cách chia thư, như ở Hình 6. Ngược lại, cách chia nào trong $1806$ cách của ta cũng chỉ đến từ một cách gói. Vậy có $1806/6=301$ cách gói. Với bốn lá thư thì có $36/6=6$ cách, và số này thì vẽ ra được. Số cách gói $n$ thứ vào $k$ bưu kiện như vậy gọi là **số Stirling loại hai**, viết là $S(n,k)$. Do đó
 
-Mặt trời thì bác thợ bánh có thấy. Bác đã ngó ra mười một lần rồi. "Bốn giờ là lúc ông gác đêm mặc áo vàng, đội mũ lông đi qua," bác nói. "Đã có cái mũ lông nào đi qua đâu. Vậy là chưa bốn giờ." Rồi bác đóng cửa sổ lại, vì bác còn phải ngủ cho đủ giấc.
+$$\operatorname{Sur}(n,k)=k!\cdot S(n,k)$$
 
-![Hình 1. Sáng thứ Tư, không rõ mấy giờ. Bác thợ bánh đã ngó ra mười một lần, và chẳng có cái mũ lông nào đi qua.](figs/4-bakery.svg)
+![Hình 6. Sáu cách gói bốn lá thư vào ba bưu kiện. Đề tên lên bưu kiện thì mỗi cách gói thành sáu cách chia.](figs/06-vi.svg)
 
-"Ông gác đêm đi phà mất rồi," những người trong hàng bảo nhau. Ai cũng biết chuyện ấy. Họ nghe bác thợ bện thừng nói, bác thợ bện thừng nghe ông trưởng bưu điện nói, ông trưởng bưu điện nghe Oliver nói. Còn Oliver thì nghe chính Oliver nói. Cậu hơi đỏ mặt và không nói gì.
+Điều kiện không bưu kiện nào rỗng là quan trọng. Nếu cả bảy lá nằm trong một bưu kiện thì hai bưu kiện kia rỗng, và không ai phân biệt được hai cái ấy. Khi đó ba cái tên chỉ đề được theo $3$ kiểu khác nhau, không phải $6$. Vì thế $2187$, là số tất cả các cách chia, không chia hết cho $6$.
 
-Trong túi cậu có bảy quả óc chó, như mọi ngày. Chưa bao giờ có nhiều người nhìn chúng đến thế.
+Giáo sư không đợi gói xong. Ông về nhà viết ngay thư trả lời, dài bốn trang, bàn về các thư viện. Ông không biết phải gửi cho ai, nên để trống phong bì rồi bỏ vào thùng thư gần nhất. Tối hôm sau, trên giá có lá thư thứ tám không địa chỉ.
 
-## Cháu trai yêu quý
+## Con đường đã đi
 
-Ở bưu điện bồ câu có ba anh em trai đang đứng. Ba người ba cỡ, và chẳng ai đội mũ. Đứng cạnh họ là ông thư ký tòa thị chính, tay cầm một tờ giấy.
+![Hình 7. Từ ba cái khay đến ba bưu kiện.](figs/07-vi.svg)
 
-"Chuyến thuyền sáng nay có bảy lá thư," Gurrisk nói. "Khô. Nguyên. Không có vết chân nào." Ông nói như người ta nói về một giống chim hiếm. "Thư của bà cô gửi cho ba cậu này. Thế mà mọi người xem này."
+Tối hôm ấy con xúc xắc bị gieo mười bốn lần, và đây là điều xúc xắc muốn nói:
 
-Ông mở lá thứ nhất. *Cháu trai yêu quý*, thư viết. Ông mở lá thứ hai. *Cháu trai yêu quý*, thư viết. Cả bảy lá đều bắt đầu như thế, và chẳng lá nào ghi tên. Có lá kể về một con ngỗng, có lá kể về cái đầu gối của bà. Có một lá dài mười một trang.
+::: {.verse}
+**Lời con xúc xắc**
 
-"Bà cô lúc nào cũng thế," anh cả nói. "Tháng trước cô gửi cho bọn tôi bảy cái mũ. Cũng chẳng ghi cái nào của ai."
+| Thư nào cũng có ba nơi,
+| Hơn hai nghìn cách thư rơi vào khay.
+| Chọn khay, để trống khay này,
+| Cách nào khay ấy trắng tay, gạch dần.
+| Ba khay ba lượt xoay vần,
+| Thư dồn một chỗ, hai lần gạch đi.
+| Trả về ba cách, nhớ ghi:
+| Khay nào cũng có thư thì giữ nguyên.
+:::
 
-Alice ngẩng lên. "Bảy chiếc mũ khác nhau ạ?" cô hỏi. "Đứa nào cũng đòi một chiếc, không thì sẽ có hét?"
-
-"Có hét thật," cậu út nói. "Tờ giấy vẫn còn ở chỗ ông giữ cờ. Mũ thì nằm trên giường ở nhà, và chưa ai tính xong thì chưa ai được đụng vào."
-
-"Thế thì việc này đơn giản thôi," ông thư ký tòa thị chính nói và đọc tờ giấy của mình. Ông ký thay mặt thị trưởng, hiện đang đi dạo.
-
-*Điều 11. Thư không ghi tên thì phát bằng cách bốc thăm. Trong hộp có mỗi cách phát một lá thăm. Cách nào khiến có người ra về tay không thì phải bỏ ra trước. Sau đó bốc một lá.*
-
-"Vậy có bao nhiêu lá thăm?" ông hỏi. "Tôi cần con số để điền vào tờ khai. Xin cho trước mười hai giờ trưa."
-
-"Bao giờ thì mười hai giờ trưa?" Gurrisk hỏi. Mọi người nhìn nhau.
-
-## Hai mươi bảy hàng
-
-Đếm tất cả các cách thì chẳng khó gì. Lá thư con ngỗng có thể đến tay một trong ba anh em, lá thư đầu gối cũng một trong ba, và cứ thế bảy lần. Vậy là 2.187.
-
-"Phải có người viết hết ra," Oliver nói, và vừa nói xong thì cậu nhận thấy sau lưng mình im hẳn. Ông thư ký hàng đã đặt cái thìa xuống. Bà thư ký cột đã mở cây thước lớn.
-
-"Hai mươi bảy hàng," ông thư ký hàng nói.
-
-"Tám mươi mốt cột," bà thư ký cột nói. "Mỗi cách một ô. Trong ô ghi ai được lá số 1, ai được lá số 2, cứ thế đến lá số 7."
-
-Trông họ hạnh phúc lắm. Mười một năm nay chưa ai giao cho họ một tờ giấy như thế. Họ viết từ hai đầu và gặp nhau ở giữa. Rồi ba anh em cắt nó ra, và tất cả các lá thăm được bỏ vào một cái hộp. Có đúng 2.187 lá, vì ba anh em vừa cắt vừa đếm. Có việc mà làm thì cũng đỡ nghĩ đến bữa sáng.
-
-"Bây giờ thì bỏ ra," ông thư ký tòa thị chính nói. Ông lấy một tờ danh sách sạch và quay sang anh cả. "Có bao nhiêu lá thăm mà cậu chẳng được gì?"
-
-"Thế nghĩa là thư nào cũng về tay hai người kia," Alice nói. "Hai nhân hai, bảy lần như thế. 128 ạ."
-
-"Còn tôi?" anh hai hỏi.
-
-"Cũng 128. Ai cũng thế."
-
-"Ba lần 128 là 384," ông thư ký nói và viết vào tờ khai bằng mực. "Vậy trong hộp còn 1.803 lá."
-
-Rồi họ trải hết thăm ra sàn và tìm những lá mà anh cả không được gì. Họ tìm được 128 lá. Ông thư ký gật đầu, lấy dây buộc lại.
-
-Bây giờ họ tìm những lá mà anh hai không được gì, trong số thăm còn trên sàn. Trước khi đọc tiếp, bạn thử nói xem: họ tìm được bao nhiêu?
-
-## Thiếu một lá
-
-"127," bà thư ký cột nói.
-
-"128," ông thư ký tòa thị chính nói. "Tờ khai ghi thế."
-
-Họ đếm lại. 127. Thiếu một lá. Họ tìm dưới gầm bàn, tìm giữa mấy bao ngô, còn ông thư ký hàng thì lại nằm bẹp xuống, vì ông đã thuộc đường. Ông tìm được thêm một cái thìa.
-
-"Tìm tiếp cho người thứ ba," ông thư ký tòa thị chính nói. Giọng ông đã mỏng đi. Họ tìm những lá mà cậu út không được gì. Có 126 lá.
-
-"Thiếu hai!" ông thư ký kêu lên. "Lần này thiếu hai, lần trước thiếu một, thế là ba. Ba lá thăm đã bị *lấy cắp*. Chúng vẫn ở trong căn phòng này, và có người đang giấu chúng trong túi." Ông nhìn vào túi Oliver. Quả thật là cái túi rất đầy.
-
-"Óc chó đấy ạ," Oliver nói.
-
-"Cho tôi xem."
-
-Thế là Oliver bày óc chó lên bàn, cả bảy quả. Mọi người cùng nhìn. Ba anh em nhìn theo một kiểu riêng, vì họ chưa ăn sáng.
-
-"Bảy quả óc chó," cậu út nói. "Mà bọn mình có ba người."
-
-Trong lúc ông thư ký còn đang ghi rằng đó là óc chó, và vì khó mà nhét bảy quả óc chó trở lại túi khi có ba người đói đang nhìn, Oliver bắt đầu chia. Đầu tiên cậu cho cậu út cả bảy quả, để xem trông thế nào. Trông rất bất công. Anh cả chẳng có gì. Anh hai cũng chẳng có gì.
-
-"Cả hai người đều chẳng có gì," Oliver nói chầm chậm. Cậu chưa lấy lại óc chó. "Đây cũng là một cách mà. Cách này có trong một lá thăm. Cả bảy lá cho người út! Thế lá thăm ấy đâu rồi?" Cậu quay lại nhìn bó thăm có buộc dây. "Anh cả không được gì. Vậy là mình bỏ nó ra rồi, nó ở *trong kia*. Thế mà bác thư ký lại đi tìm nó lần nữa, vì anh hai cũng không được gì. Bác ấy muốn bỏ nó ra hai lần. Mà nó thì chỉ có một!"
-
-Alice đã tháo dây. Lá thăm ấy nằm dưới cùng bó, và trên đó cả bảy lá thư đều về tay cậu út.
-
-"Lá cho anh hai tất cả cũng ở đây," cô nói. "Trên đó anh cả không được gì, mà cậu út cũng không. Còn lá cho anh cả tất cả thì nằm trong bó 127 lá. Vậy có ba lá thăm, lá nào cũng có tên trong hai danh sách."
-
-![Hình 2. Con số trong danh sách và con số trên sàn nhà. Danh sách nào cũng có 128 lá thăm, nhưng có ba lá nằm trong hai danh sách. Mỗi lá chỉ bỏ ra được một lần.](figs/4-piles.svg)
-
-"Chẳng ai lấy cắp gì cả," Oliver nói. "Chỉ là bác bớt ba lá ấy đi hai lần. Trên giấy thì làm được. Chứ với lá thăm thì không."
-
-Ông thư ký nhìn tờ khai của mình. Nó viết bằng mực. "Thế là tôi phải trả lại ba," ông nói.
-
-"Vâng."
-
-"Trả cho ai?"
-
-"Cho con số ạ," Alice nói.
-
-$$2187 - 3 \cdot 128 + 3 = 1806$$
-
-Họ đếm chỗ thăm còn lại trong hộp. Việc ấy rất lâu, nhưng ai cũng xúm vào, và có đúng 1.806 lá.
-
-"Nhỡ có lá mà cả ba người đều chẳng được gì thì sao," ông thư ký hàng nói. "Khi ấy phải có hàng thứ tư."
-
-"Cả ba đều chẳng được gì thì ai cầm thư?" bà thư ký cột hỏi. Ông nghĩ một lúc, và thấy rằng hàng thứ tư để trống.
-
-## Ngăn kéo
-
-"ĐÃ NHẬN!" có tiếng gọi từ dưới lên. Viên sĩ quan giữ cờ đang đứng ngoài phố. Ông vừa nghe thấy một con số, mà với các con số thì tai ông thính lắm. Một tay ông kẹp một cái ngăn kéo, tay kia cầm một tờ giấy.
-
-"BẢY CÁI MŨ, BA ANH EM," ông gọi. "TỜ NÀY NẰM TRONG TỦ CỦA TÔI BA TUẦN NAY. MŨ THÌ CŨNG 1.806 CHỨ?"
-
-"Nói về cái gì cũng thế cả, bác ạ," Oliver gọi xuống.
-
-Fendrisk leo lên, gần đến tận nơi. Hôm nay hai cánh tay ông rất ngoan, vì chúng có cái ngăn kéo mà ôm. Ông đặt nó xuống bậc thang. Mặt trước vẫn còn chữ *Trống* viết bằng phấn. Ông lấy ống tay áo lau chữ ấy đi.
-
-Rồi Alice viết quy tắc cho ông ra một tờ giấy, không phải với số bảy và số ba, mà sao cho bao nhiêu thứ và bao nhiêu người cũng dùng được: lấy tất cả các cách, bớt những cách bỏ sót một người, thêm những cách bỏ sót hai người, và cứ thế qua lại. Cô đặt nó vào ngăn kéo, còn Fendrisk đẩy tờ giấy về mấy cái mũ vào theo. Các thứ khác nhau, người nhận khác nhau, và không ai về tay không.
-
-"Giờ chỉ còn bốn ngăn trống," ông nói. "CÒN TRỐNG BAO LÂU THÌ CHƯA BIẾT ĐƯỢC."
-
-![Hình 3. Hàng đầu tiên của cái tủ đã đầy. Ngăn bên phải từng mang chữ "Trống" suốt ba tuần.](figs/4-drawer.svg)
-
-Ông thư ký tòa thị chính nhắm mắt, quay mặt đi, và bốc một lá thăm trong hộp. Ai nấy nín thở. Anh hai được lá thư số 5, và chỉ một lá ấy thôi. Anh cả được hai lá, còn cậu út được bốn.
-
-Không ai hét. Anh hai nhìn lá thư duy nhất của mình, rồi anh mỉm cười. Đó là lá dài mười một trang.
+Bác phân thư đã ngán những lá thư vô chủ lắm rồi. Bác quyết định từ nay lá nào cũng phải dán một nhãn ghi số, chẳng hạn "lá thứ 90 trong số 360 lá". Oliver nhận viết nhãn, mà mực thì chẳng còn bao nhiêu. Cậu nghĩ, lá thứ $90$ trong $360$ thì cũng như $1$ trong $4$ mà thôi. Những nhãn nào viết gọn lại được như thế, và bao nhiêu nhãn thì không?
 
 ## Bí mật toán học
 
-Bạn chia $n$ thứ khác nhau cho $k$ người, và không ai được ra về tay không. Nếu thứ nào cũng biết mình về tay ai thì đó là một ánh xạ từ các thứ đến những người nhận. Nếu nó đến được với tất cả mọi người thì ta gọi nó là một **toàn ánh**.
+> **Hàm** (còn gọi là ánh xạ) từ các lá thư đến những người nhận đưa mỗi lá thư đến đúng một người. **Toàn ánh** là hàm không bỏ quên ai. Số toàn ánh từ $n$ thứ đến $k$ thứ được viết là $\operatorname{Sur}(n,k)$.
+>
+> **Công thức:** với $n\ge1$ và $k\ge1$, $\operatorname{Sur}(n,k)=\displaystyle\sum_{j=0}^{k}(-1)^j\binom kj(k-j)^n$.
+>
+> **Thiếu thư, vừa đủ thư:** $\operatorname{Sur}(n,k)=0$ nếu $n<k$, và $\operatorname{Sur}(n,n)=n!$.
+>
+> **Khi không có tên:** gọi $S(n,k)$ là số cách gói $n$ thứ khác nhau vào $k$ bưu kiện trông giống hệt nhau, không bưu kiện nào rỗng. Khi đó $\operatorname{Sur}(n,k)=k!\cdot S(n,k)$.
 
-Có tất cả $k^n$ ánh xạ. Nếu chỉ ra trước $j$ người không được gì thì còn $(k-j)^n$ ánh xạ. Có $\binom{k}{j}$ cách chỉ ra $j$ người. Nguyên lý bao hàm và loại trừ cho
+Cách đọc các ký hiệu: $\binom kj$ là số cách chọn $j$ người trong $k$ người, còn $(k-j)^n$ là số cách chia $n$ lá thư cho những người còn lại. Dấu $\sum$ với $j=0$ ở dưới và $k$ ở trên bảo ta thay $j$ bằng $0$, $1$, cứ thế cho đến $k$, rồi cộng tất cả. Thừa số $(-1)^j$ làm cho dấu đổi luân phiên, bắt đầu bằng dấu cộng.
 
-$$\operatorname{Sur}(n, k) = \sum_{j=0}^{k} (-1)^j \binom{k}{j} (k-j)^n .$$
+## Sổ tay của Alice
 
-Với bảy lá thư và ba anh em, đó là $3^7 - 3 \cdot 2^7 + 3 \cdot 1^7 = 1806$.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Toàn ánh | Khay nào cũng có thư | Nói chính xác thế nào là "không ai bị bỏ quên" |
+| Khay trống là một lỗi | Còn hai nơi để đến thay vì ba | Dùng được quy tắc của mục 5.2 |
+| Mỗi người một lá đã | Hai câu chuyện, các khay y như nhau | Nhận ra chỗ đếm lặp |
+| $\operatorname{Sur}(7,3)=1806$ | 17 buổi tối trong một trăm | Biết mấy khi có người ra về tay không |
+| Chia cho $k!$ | Bưu kiện xám không đề tên | Đi từ người nhận sang bưu kiện |
 
-Công thức còn biết cả khi việc ấy không làm được. Với hai lá thư cho ba anh em, nó nói $9 - 3 \cdot 4 + 3 = 0$. Còn ba lá thư cho ba anh em thì nó nói $27 - 3 \cdot 8 + 3 = 6 = 3!$, vì khi ấy mỗi người được đúng một lá.
+## Thử nghĩ xem
 
-Nếu thay ba anh em bằng ba cái túi giấy giống hệt nhau thì mỗi cách hiện ra $3! = 6$ lần. Vậy có $1806 / 6 = 301$ cách xếp thư vào ba túi mà không túi nào trống. Con số ấy thuộc về một ngăn kéo khác. Fendrisk chưa bỏ gì vào đó, vì một quy tắc bắt phải bớt đi, trả lại rồi còn chia nữa thì ông không muốn hét xuống cầu thang. Chương 8 có một quy tắc gọn hơn.
+1. Năm lá thư chia cho hai người, không ai phải về tay không. Có bao nhiêu cách? Và có bao nhiêu cách gói năm lá thư ấy vào hai bưu kiện không đề tên, không bưu kiện nào rỗng?
+2. Bốn lá thư và bốn người. Hãy viết tổng với $4^4$, $3^4$, $2^4$ và $1^4$. Kết quả phải là số nào, vì sao?
+3. Oliver đề nghị: "Cứ gieo đi, có ai tay không thì gieo lại từ đầu." Khi ấy $1806$ cách chia không bỏ quên ai có còn khả năng như nhau không?
 
-::: verse
-| Ba anh em, bảy lá thư,
-| chia sao cũng viết, chẳng trừ cách chi.
-| Ai về tay trắng, bớt đi,
-| bớt ba lượt thế, có khi quá tay.
-|
-| Một người ôm hết cả đây
-| là hai người trắng bàn tay một lần.
-| Tờ ấy bị bớt hai phần,
-| trả ba tờ lại cho cân bài này.
-
-*Ba anh em đọc bài này, mỗi người một giọng, và cứ đến chữ "bớt" thì có người ném một lá thăm.*
+::: {.answers}
+**Lời giải.** 1. Có tất cả $2^5=32$ cách, trong đó có hai cách mà một người ôm hết. Vậy có $32-2=30$ cách chia, và nếu không đề tên thì có $30/2=15$ cách gói. 2. $256-4\cdot81+6\cdot16-4\cdot1=256-324+96-4=24$. Kết quả phải là $4!=24$, vì bốn lá thư cho bốn người thì mỗi người được đúng một lá. 3. Còn. Trong mỗi lượt gieo, các cách ấy có khả năng như nhau, còn lượt nào hỏng thì quên hẳn đi. Vậy không cách nào trong $1806$ cách được ưu ái hơn. Có điều, có thể phải gieo lại mấy lượt mới xong.
 :::
 
-::: {.play #ticket-box}
-![](figs/play-still.svg)
+## Ghi chú lịch sử
 
-**Hộp thăm.** Bốn lá thư chia cho ba anh em, và mỗi lá thăm là một trong 81 cách. Hãy bỏ ra mọi lá thăm mà người thứ nhất không được gì, rồi đến người thứ hai, rồi người thứ ba. Mỗi lần, hãy đoán trước xem sẽ tìm được bao nhiêu lá. Sau đó thử với ba lá thư, rồi hai lá. *Trên giấy: viết tám cách chia ba lá thư cho hai người ra tám mẩu giấy, rồi bỏ đi những mẩu phải bỏ.*
-:::
+**Hơn ba cân kim cương.** Tháng 12 năm 1877, tàu hơi nước European chìm ngoài khơi đảo Ushant. Người ta vớt được thư từ, nhưng tất cả đã ngấm nước biển. Trong một túi thư từ Cape Town, những người phân thư ở London thấy các gói kim cương đã trôi mất địa chỉ, và dưới đáy, lẫn trong bột giấy nát, là chừng bảy pound kim cương rời, tức hơn ba ki-lô-gam. Các gói còn nguyên thì tìm được chủ. Những viên rời thì không phân biệt được nữa, nên người ta bán chung với giá 19 000 bảng rồi chia tiền cho những người có phần. James Wilson Hyde kể rằng không một ai trong số họ phàn nàn.
 
-## Câu đố
+*Nguồn: J. W. Hyde, "The Royal Mail: Its Curiosities and Romance", Chương VI, Project Gutenberg.*
 
-1. Anh cả đi biển, và bảy lá thư chỉ còn chia cho hai người. Có bao nhiêu cách để ai cũng được ít nhất một lá?
-2. Bà cô chỉ viết năm lá thư cho ba anh em. Khi ấy trong hộp còn bao nhiêu lá thăm?
-3. Năm chiếc mũ khác nhau chia cho bốn chị em, ai cũng đòi ít nhất một chiếc. Hãy tìm con số bằng công thức. Bạn có tìm được nó mà không cần bớt gì không?
+**Từ mới, liệu có ai dùng?** Tên tiếng Pháp và tiếng Anh của toàn ánh là "surjection". Từ này xuất hiện cùng với "injection" (đơn ánh) và "bijection" (song ánh) trong bộ sách của Nicolas Bourbaki, ở một tập in năm 1954. Năm 1959, một người điểm sách là R. O. Gandy viết rằng toán học rất cần những từ tốt cho các khái niệm này, và hỏi rồi đây người ta có chịu dùng ba từ ấy không. Người ta đã dùng, kể cả trong tiếng Anh, tuy tiếng Anh vẫn giữ cả từ ngắn "onto". Trong tiếng Việt, "toàn" nghĩa là trọn vẹn: toàn bộ người nhận đều có phần.
 
-::: answers
-**1.** $2^7 - 2 = 126$. Chỉ phải bỏ ra hai lá thăm cho một người tất cả. Đó chính là con số tìm được ở lượt cậu út: trên những lá ấy cậu chẳng được gì, còn hai người kia ai cũng có phần. **2.** $243 - 3 \cdot 32 + 3 = 150$. **3.** $1024 - 4 \cdot 243 + 6 \cdot 32 - 4 = 240$. Không cần bớt: có đúng một người được hai chiếc mũ. Có 10 cách chọn đôi mũ ấy, rồi bốn gói chia cho bốn người theo 24 cách. $10 \cdot 24 = 240$.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Muốn bốc thăm thì chẳng ai phải viết hết thăm ra. Cứ gieo xúc xắc cho từng lá thư, và nếu cuối cùng có người tay không thì làm lại từ đầu. Như thế cũng công bằng y hệt. Trong 1.806 cách, cách nào cũng có khả năng như nhau, mà cái hộp thì cứ để ở nhà. Nhưng bạn thử nói điều ấy với ông thư ký hàng xem.
-
-Bốc thăm kiểu này công bằng ở chỗ ai cũng có khả năng như ai. Điều đó không có nghĩa là ai cũng được bằng nhau. Lá thăm hai, một, bốn chẳng kém gì lá thăm hai, hai, ba.
-
-## Trên bến tàu
-
-Gần trưa thì có bánh mì. Bác thợ bánh ngó ra lần thứ mười hai, và vừa lúc ấy bà hoa tiêu đi qua, mình khoác áo mưa vàng, đầu đội cái mũ lông của ông nội. Bà là người thực tế, và bà đang đói.
-
-Óc chó của Oliver cũng vơi đi. Cậu đã chia sáu quả, mỗi người hai quả. Còn một. Lúc nào cũng còn một.
-
-"Bọn tôi ở lại giúp," anh cả nói. "Có việc gì làm không?"
-
-"Một trăm sáu mươi cái phong bì," Gurrisk nói. "Thứ Sáu sẽ mở. Rồi còn phải dán lại, nếu dán được."
-
-"Dùng hơi nước," ba anh em cùng nói một lúc. Ai có bảy cái mũ thì đều rành về hơi nước, vì mũ hay bị bẹp. Ở nhà họ có một cái ấm to đến mức tắm trong ấy cũng được.
-
-Anh hai vẫn đang đọc. Anh đã đến trang chín. "Nghe này," anh nói. "*Trên Đồi Chuông này không ai ngủ quên bao giờ. Ban đêm có một người thư ký của Phòng hồ sơ ước số cầm chuông tay đi khắp nơi, giờ nào cũng rung. Có thể mượn ông ấy.*"
-
-Trên cầu thang im hẳn. Tối nay trời lại sẽ tối.
-
-"Ở thành phố mình sau khi trời tối thì chẳng có gì đánh chuông cả," Alice nói. "Không ai biết vì sao ạ?"
-
-Nhưng ông thư ký tòa thị chính đã rút trong cặp ra một tờ đơn mới. *Thay mặt thị trưởng*, ông viết, *hiện đang đi dạo. Một thư ký. Kèm chuông.*
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Hôm nay vẫn dùng · 980 miếng dán**
-
-Cuốn sưu tập của giải vô địch bóng đá thế giới 2026 có chỗ cho 980 miếng dán khác nhau, bán theo gói bảy miếng. Nếu gói nào cũng may thì 140 gói là đủ. Ba nhà nghiên cứu ở Natal, Brazil, cho máy tính chơi thử. Nếu chỉ có hai người đổi cho nhau, trung bình mỗi người cần hơn 740 gói. Với 1.000 người gặp nhau đổi thường xuyên thì chỉ cần 166 gói. Quy tắc tệ nhất là miếng lấp lánh chỉ đổi lấy miếng lấp lánh. Tốt nhất là về cuối thì rộng lòng cho đi.
-
-*Nguồn: Luana Ferraz Alvarenga, Caetano Alvarenga Costa và César Rennó-Costa, "The Power of Altruism in Sticker Economics", arXiv 2606.10330, 2026.*
-:::
-
-::: card
-**Từ này ở đâu ra? · Surjection, toàn ánh**
-
-Suốt một thời gian dài, các nhà toán học không có từ cố định cho những ánh xạ đến được mọi chỗ, hay những ánh xạ không đến chỗ nào hai lần. Tiếng Anh nói "onto" và "one-to-one", còn thứ có cả hai tính chất thì là "one-to-one onto". Từ injection được in ra năm 1950. Năm 1954, một cuốn sách tiếng Pháp về tập hợp của Nicolas Bourbaki đưa ra cả nhà: injection, surjection và bijection. Năm năm sau, một người viết bài phê bình, R. O. Gandy, nói rằng những từ chuẩn như thế là "rất cần", và hỏi liệu ba từ ấy có được chấp nhận không. Chúng được chấp nhận, mà lại nhanh.
-
-*Nguồn: Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics", mục injection, surjection và bijection.*
-:::
-
-::: links
-**Truyện sau:** 5.5, *Người thư ký từ vùng đồi chuông*, khi ông rung chuông lúc mười hai giờ, rồi lại rung lúc một giờ.
-
-**Quay lại:** 2.6, *Mười hai ngăn kéo*. Ở đó Alice nói: "Em phải trả lại một ít. Cái này em chưa làm được."
-
-**Bưu thiếp từ ga D5** (Lý thuyết mã): *"Oliver thân mến, từ nào chúng tôi gửi đi cũng kèm vài chữ cái dự phòng, lỡ dọc đường có chữ rơi mất. Nay có người gửi trả các chữ dự phòng, buộc gọn gàng, kèm lời cảm ơn. Edmund & Sons, chi nhánh Điện tín."*
-
-**Trong Math3 Handbook:** D1, mục 5.4, định nghĩa `def:surjection-count`, định lý `thm:surjection-count`, hệ quả `cor:ie-surjection-identities`, mệnh đề `prop:ie-stirling-formula` và ví dụ `ex:ie-toys`.
-:::
+*Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (I)", MacTutor.*

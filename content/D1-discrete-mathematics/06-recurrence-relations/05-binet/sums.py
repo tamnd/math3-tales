@@ -1,75 +1,62 @@
-"""The numbers of D1 6.5, worked out again."""
+"""The numbers of D1 6.5: whole numbers of paths out of the powers of (1 + root of 5) / 2, and paths cut in the middle."""
 from decimal import Decimal, getcontext
-from fractions import Fraction as Q
-from math import isqrt
 
 getcontext().prec = 60
 ROOT = Decimal(5).sqrt()
-PHI, PSI = (1+ROOT)/2, (1-ROOT)/2
-
-fib = [0, 1]
-while len(fib) < 101: fib.append(fib[-1]+fib[-2])
-paths = [1, 1]  # the number of patterns for n steps, with plain short and long stones
-while len(paths) < 33: paths.append(paths[-1]+paths[-2])
-assert paths == fib[1:34] and paths[10] == 89 and paths[32] == 3524578 and fib[11] == 89
-
-# Between one and two: the number times itself, against the number and one more
-rows = {'1.5': ('2.25', '2.5'), '1.6': ('2.56', '2.6'), '1.7': ('2.89', '2.7'), '1.61': ('2.5921', '2.61')}
-rows |= {'1.62': ('2.6244', '2.62'), '1.618': ('2.617924', '2.618'), '1.619': ('2.621161', '2.619')}
-for r, (square, more) in rows.items(): assert Decimal(r)**2 == Decimal(square) and Decimal(r)+1 == Decimal(more)
-assert [Decimal(r)**2 < Decimal(r)+1 for r in rows] == [True, True, False, True, False, True, False]
-assert all(d*d % 10 for d in range(1, 10))  # the last digit of a square is never lost, so the number never ends
-assert Decimal('-0.618')**2 == Decimal('0.381924') and Decimal('-0.618')+1 == Decimal('0.382')
-assert abs(PHI**2-PHI-1) < Decimal('1e-50') and abs(PSI**2-PSI-1) < Decimal('1e-50') and abs((2*PHI-1)**2-5) < Decimal('1e-50')
-assert abs(PHI+PSI-1) < Decimal('1e-50') and abs(PHI*PSI+1) < Decimal('1e-50')
-
-# The mixture, and the whole number that is nearest
-for n in range(33): assert abs((PHI**(n+1)-PSI**(n+1))/ROOT-paths[n]) < Decimal('1e-40')
-for n in range(101): assert round(PHI**n/ROOT) == fib[n] and abs(PSI**n/ROOT) < Decimal('0.5')
-assert [str(round(PHI**(n+1)/ROOT, 3)) for n in (1, 2, 3, 4, 10)] == ['1.171', '1.894', '3.065', '4.960', '88.998']
-assert Decimal('5e-8') < abs(PSI**33/ROOT) < Decimal('6e-8')
+PHI, PSI = (1 + ROOT) / 2, (1 - ROOT) / 2
+F = [0, 1]
+while len(F) < 110:
+    F.append(F[-1] + F[-2])
+P = [1] + [F[n + 1] for n in range(1, 105)]      # P[n]: the paths of n metres
 
 
-def edmund(phi, n):
-    """The count for n steps with only a few digits; the root of five is twice the number less one."""
-    p = Decimal(phi)
-    return round(p**(n+1)/(2*p-1))
+def paths(n):
+    if n < 0:
+        return []
+    return [()] if n == 0 else [w + (1,) for w in paths(n - 1)] + [w + (2,) for w in paths(n - 2)]
 
 
-assert edmund('1.618', 10) == 89 and [edmund(p, 32) for p in ('1.618', '1.61803', '1.618034')] == [3522243, 3524304, 3524579]
-assert 3524578-3522243 == 2335
-assert [k for k in range(1, 15) if edmund(str(round(PHI, k)), 32) == paths[32]][0] == 8 and str(round(PHI, 8)) == '1.61803399'
-p, first = 1.0, None  # with the 16 digits of an ordinary computer number it goes wrong between 70 and 80
-for n in range(101):
-    if first is None and round(p/5**.5) != fib[n]: first = n
-    p *= (1+5**.5)/2
-assert 70 < first < 80
+def times(u, v):
+    """The product of a + b*x and c + d*x, where x*x is replaced by x + 1. Whole numbers only."""
+    (a, b), (c, d) = u, v
+    return a * c + b * d, a * d + b * c + b * d
 
-# The two columns: a and b stand for (a + b·√5)/2
-col = [(1, 1)]
-while len(col) < 33:
-    a, b = col[-1]
-    assert (a+5*b) % 2 == 0 == (a+b) % 2
-    col.append(((a+5*b)//2, (a+b)//2))
-assert col[:7] == [(1, 1), (3, 1), (4, 2), (7, 3), (11, 5), (18, 8), (29, 13)] and [b for _, b in col] == fib[1:34]
-for k, (a, b) in enumerate(col, 1): assert a*a-5*b*b == (-4 if k % 2 else 4) and a == round(PHI**k+PSI**k)
-jump, seen, k = (3, 1), [], 2
-while k <= 32:
-    assert jump == col[k-1]; seen.append((k, *jump))
-    a, b = jump
-    assert (a*a+5*b*b)//2 == a*a-2
-    jump, k = (a*a-2, a*b), 2*k
-assert seen == [(2, 3, 1), (4, 7, 3), (8, 47, 21), (16, 2207, 987), (32, 4870847, 2178309)]
-assert (4870847+2178309)//2 == 3524578 and 4870847+2178309 == 7049156
 
-# The secret, the play and the puzzles
-for m in range(50):
-    x, y = fib[m], fib[m+1]
-    assert fib[2*m] == x*(2*y-x) and fib[2*m+1] == x*x+y*y
-assert fib[100] == 354224848179261915075 and len(str(fib[100])) == 21
-for n in range(2, 12): assert abs(PHI**n-(fib[n]*PHI+fib[n-1])) < Decimal('1e-50')
-quotients = [Q(paths[n+1], paths[n]) for n in range(1, 11)]
-assert quotients[:5] == [2, Q(3, 2), Q(5, 3), Q(8, 5), Q(13, 8)] and quotients[9] == Q(144, 89)
-assert [q*q > q+1 for q in quotients] == [True, False]*5 and abs(Decimal(144)/89-PHI) < Decimal('0.00006')
-assert isqrt(5*10**16) == 223606797 and 565+67 == 632 and round(100*565/768) == 74
-print('ok')
+if __name__ == '__main__':
+    assert P[1:11] == [1, 2, 3, 5, 8, 13, 21, 34, 55, 89] and all(len(paths(n)) == P[n] for n in range(1, 13))
+    assert all(r * r != r + 1 for r in range(-100, 101)) and 1 + 1 == 2 and 2 * 2 == 4 and 2 + 1 == 3
+    assert round(PHI, 5) == Decimal('1.61803') and round(PSI, 5) == Decimal('-0.61803') and abs(PHI - PSI - ROOT) < Decimal(10)**-50
+    assert [str(round(PHI**n, 3)) for n in range(1, 6)] == ['1.618', '2.618', '4.236', '6.854', '11.090']
+    power = (0, 1)
+    for n in range(1, 60):
+        assert power == ((F[n - 1], F[n]))
+        for x in (PHI, PSI):
+            assert abs(x**n - (F[n] * x + F[n - 1])) < Decimal(10)**-30
+        assert round((PHI**n - PSI**n) / ROOT) == F[n] == round(PHI**n / ROOT)
+        power = times(power, (0, 1))
+    assert F[2:7] == [1, 2, 3, 5, 8]
+    near = [str(round(PHI**n / ROOT, 3)) for n in range(1, 9)]
+    assert near == ['0.724', '1.171', '1.894', '3.065', '4.960', '8.025', '12.985', '21.010']
+    assert Decimal('0.447') < 1 / ROOT < Decimal('0.448')
+    assert str(round(PSI / ROOT, 3)) == '-0.276' and all(abs(PSI**n / ROOT) < abs(PSI / ROOT) for n in range(2, 60))
+    # The rounded number 1.618: good up to 16, wrong at 17.
+    rough = [Decimal('1.618')**n / ROOT for n in range(40)]
+    assert all(round(rough[n]) == F[n] for n in range(17)) and str(round(rough[17], 2)) == '1596.43' and F[17] == 1597 == P[16]
+    # A path cut in the middle.
+    for m in range(2, 7):
+        for n in range(2, 7):
+            whole = paths(m + n)
+            joint = [w for w in whole if m in [sum(w[:i]) for i in range(len(w) + 1)]]
+            assert len(joint) == P[m] * P[n] and len(whole) - len(joint) == P[m - 1] * P[n - 1]
+    assert 8 * 8 + 5 * 5 == 89 and P[11:14] == [144, 233, 377]
+    assert P[25] == 233 * 377 + 144 * 233 == 121393 and P[24] == 233**2 + 144**2 == 75025 and P[23] == 144 * 233 + 89 * 144 == 46368
+    assert P[50] == P[25]**2 + P[24]**2 == 20365011074 and P[49] == P[24] * P[25] + P[23] * P[24] == 12586269025
+    assert P[100] == P[50]**2 + P[49]**2 == 573147844013817084101 and len(str(P[100])) == 21
+    # Puzzles: quotients, 1 + root of 2, Lucas numbers.
+    q = [P[n + 1] / P[n] for n in range(1, 9)]
+    assert all((q[i] > PHI) != (q[i + 1] > PHI) for i in range(7)) and [round(x, 3) for x in q[2:6]] == [1.667, 1.6, 1.625, 1.615]
+    lucas = [1, 3]
+    while len(lucas) < 12:
+        lucas.append(lucas[-1] + lucas[-2])
+    assert lucas[:6] == [1, 3, 4, 7, 11, 18] and all(round(PHI**n + PSI**n) == lucas[n - 1] for n in range(1, 13))
+    print('6.5: all numbers are right')

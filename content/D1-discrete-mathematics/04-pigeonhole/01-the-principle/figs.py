@@ -1,100 +1,163 @@
-"""The pictures of D1 4.1: the pigeon post, its nine holes and its ten pigeons."""
-from kit import GOLD, INK, PAPER, RED, WOOD, arrow, line, person, save, text
+"""The seven pictures of D1 4.1: the wall with nine holes, five attempts, nine ones, a cap, four arrangements, five pairs, and the road."""
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
+from sums import ATTEMPTS, NAMES, ODD, PAIRS, SIX
 
-OAK, DARK, WALL, NIGHT = '#c49a6a', '#3a2c20', '#efe4cc', '#46506e'
-GREYS = ['#8e99a8', '#a9b1ba', '#7c8796', '#b8a99a', '#96a0ad', '#c3c7cb', '#858f9b', '#a39488', '#9aa6b5', '#707b8a']
-
-
-def pigeon(x, y, s=1.0, c='#8e99a8', look=1, legs=True):
-    """A pigeon; (x, y) is the point between its feet."""
-    g = (f'<path d="M-3 -9 L-5 0 H-1 M5 -9 L5 0 H9" fill="none" stroke="{RED}" stroke-width="2" stroke-linecap="round"/>' if legs else '')
-    g += f'<path d="M-14 -18 L-36 -11 L-34 -5 L-12 -8 Z" fill="{c}" stroke="{INK}" stroke-width="1"/><path d="M-20 -14 C-14 -30 6 -32 13 -44 C20 -48 26 -42 24 -34 C22 -18 12 -6 -4 -7 C-12 -7 -18 -9 -20 -14 Z" fill="{c}" stroke="{INK}" stroke-width="1.1"/>'
-    g += f'<path d="M-24 -12 C-14 -25 0 -25 6 -20 C2 -11 -10 -9 -24 -12 Z" fill="#fff" opacity=".38"/><path d="M12 -36 C16 -30 21 -30 24 -33 C22 -24 18 -20 14 -18 C10 -24 10 -30 12 -36 Z" fill="#4d7c5a" opacity=".55"/><path d="M24 -41 L32 -38 L24 -36 Z" fill="{GOLD}" stroke="{INK}" stroke-width=".8"/><circle cx="19" cy="-41" r="1.9" fill="{INK}"/>'
-    return f'<g transform="translate({x:.1f} {y:.1f}) scale({s*look} {s})">{g}</g>'
-
-
-def eyes(x, y, s=1.0):
-    return ''.join(f'<circle cx="{x+d*s:.1f}" cy="{y:.1f}" r="{2.6*s:.1f}" fill="#ffd76a"/>' for d in (-5, 5))
-
-
-def gurrisk(x, y, s=1.0, look=1, arm=-40):
-    """The postmaster: small, in a grey coat and a flat cap."""
-    return person(('officer', dict(h=112, coat='#7b7f77', hair='#d5d2ca', legs='#4a4a45')), x, y, s, look, arm)
-
-
-def mid(i, x, y, w, h):
-    """The middle of the floor of hole i (1 to 9)."""
-    r, c = divmod(i-1, 3)
-    return x+(c+.5)*w, y+(r+1)*h-10
-
-
-def holes(x, y, w, h, wood=OAK):
-    """The nine holes in the oak, in three rows."""
-    b = [f'<rect x="{x-14}" y="{y-12}" width="{3*w+28}" height="{3*h+22}" rx="6" fill="{wood}" stroke="#7a5830" stroke-width="2.5"/>']
-    for i in range(1, 10):
-        u, v = mid(i, x, y, w, h); a = w*.37
-        b += [f'<path d="M{u-a:.1f} {v:.1f} V{v-h*.42:.1f} C{u-a:.1f} {v-h*.76:.1f} {u+a:.1f} {v-h*.76:.1f} {u+a:.1f} {v-h*.42:.1f} V{v:.1f} Z" fill="{DARK}" stroke="#6d4f30" stroke-width="2"/>',
-              line(u-a-5, v+1, u+a+5, v+1, '#8a6436', 4), f'<circle cx="{u-w*.41:.1f}" cy="{v-h*.72:.1f}" r="9.5" fill="{GOLD}" stroke="#7a5830"/>', text(u-w*.41, v-h*.72+5, i, 14, INK)]
-    return ''.join(b)
+WOOD, STRAW, FEATHER = '#ead9b5', '#d9b65a', '#8fa3b5'
+GURRISK = ('edmund', dict(h=108, coat='#8a6a4a', hair='#b9b4aa'))
+TEXT = {
+    'en': dict(
+        rule=('In each hole', 'at most', 'one pigeon.'), attempt='Attempt {}', wall='in the wall: at most 9', birds='pigeons: 10', cap='not in a hole',
+        ways=['one pair', 'three pairs', 'three in one', 'all in one'], full='full pair', six='six numbers', five='five numbers',
+        road=[('Count the things', 'ten pigeons'), ('Count the holes', 'nine holes'), ('Check two things', 'more things, all in holes'),
+              ('Some hole is shared', 'at least two in it'), ('Which one?', 'it does not say'), ('Other holes', 'months, pairs, hairs')],
+        titles=['Gurrisk stands beside a wooden wall with nine holes, numbered 1 to 9. Ten pigeons with their names sit on a rail, and a letter says: in each hole at most one pigeon',
+                'Five small walls with the numbers of pigeons in their holes. In each attempt at least one hole has two or more',
+                'Nine holes with at most one pigeon each make at most nine. The tenth pigeon has no hole of its own',
+                'Each of the nine holes has one pigeon. Oliver stands beside the wall and the tenth pigeon, Juno, sits on his cap',
+                'Four walls with ten pigeons: one hole with two, three holes with two, one hole with three, and all ten in one hole',
+                'The numbers 1 to 10 in five pairs. With 1, 3, 4, 6, 8 and 10 the pair 3 and 4 is full. With 1, 3, 5, 7 and 9 no pair is full',
+                'Six boxes: count the things, count the holes, check two things, some hole is shared, it does not say which one, other holes']),
+    'vi': dict(
+        rule=('Mỗi ô chuồng', 'không được', 'quá một con.'), attempt='Lần {}', wall='trong tường: nhiều nhất 9', birds='bồ câu: 10', cap='không ở trong ô',
+        ways=['một ô có hai', 'ba ô có hai', 'một ô có ba', 'mười con một ô'], full='cặp đủ đôi', six='sáu số', five='năm số',
+        road=[('Đếm số vật', 'mười con bồ câu'), ('Đếm số ô', 'chín ô chuồng'), ('Kiểm tra hai điều', 'nhiều hơn, đều trong ô'),
+              ('Có ô phải ở chung', 'ít nhất hai vật'), ('Là ô nào?', 'nguyên lý không nói'), ('Những ô khác', 'tháng, cặp số, sợi tóc')],
+        titles=['Ông Gurrisk đứng cạnh bức tường gỗ có chín ô chuồng, đánh số từ 1 đến 9. Mười chú bồ câu có tên đậu trên lan can, và lá thư viết: mỗi ô chuồng không được quá một con',
+                'Năm bức tường nhỏ ghi số bồ câu trong từng ô. Lần nào cũng có ít nhất một ô chứa hai con trở lên',
+                'Chín ô, mỗi ô nhiều nhất một con, thì có nhiều nhất chín con. Con thứ mười không có ô riêng',
+                'Mỗi ô trong chín ô có một con bồ câu. Oliver đứng cạnh tường và con thứ mười, Juno, đậu trên mũ cậu',
+                'Bốn bức tường với mười con bồ câu: một ô có hai con, ba ô có hai con, một ô có ba con, và cả mười con trong một ô',
+                'Các số từ 1 đến 10 xếp thành năm cặp. Với 1, 3, 4, 6, 8 và 10 thì cặp 3 và 4 đủ đôi. Với 1, 3, 5, 7 và 9 thì không cặp nào đủ đôi',
+                'Sáu khung: đếm số vật, đếm số ô, kiểm tra hai điều, có ô phải ở chung, nguyên lý không nói ô nào, những ô khác']),
+}
 
 
-def shelf(x, y, w, h, rows=7, cols=4):
-    """The letter shelf that nobody has ever moved."""
-    b = [f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="#8a6238" stroke="#5d4122" stroke-width="3"/>']
-    a, d = (w-12)/cols, (h-12)/rows
-    for r in range(rows):
-        for c in range(cols):
-            u, v = x+6+c*a, y+6+r*d
-            b += [f'<rect x="{u+3:.1f}" y="{v+3:.1f}" width="{a-6:.1f}" height="{d-6:.1f}" fill="#5d4122"/>']
-            b += [f'<rect x="{u+6+j*5:.1f}" y="{v+d*.32-(r*3+c*5+j)%4*2:.1f}" width="4" height="{d*.68-5+(r*3+c*5+j)%4*2:.1f}" fill="{("#fffdf7", "#f3e2b8", "#dfe8ee")[(r+c+j) % 3]}"/>' for j in range((r*5+c*3) % 4+1)]
-    return ''.join(b)
+def pigeon(s, x, y, k=1.0, colour=FEATHER, look=1):
+    """A pigeon that stands at (x, y)."""
+    s.add(f'<g transform="translate({x} {y}) scale({k * look} {k})"><path d="M-3 -6V0M4 -6V0" stroke="{ORANGE}" stroke-width="2"/>'
+          f'<path d="M-15 -14 L-31 -9 L-28 -18 Z" fill="{colour}" stroke="{INK}"/><ellipse cx="0" cy="-15" rx="17" ry="11" fill="{colour}" stroke="{INK}"/>'
+          f'<path d="M-13 -16 Q0 -26 7 -13 Q-3 -7 -13 -16Z" fill="#fff" fill-opacity=".45" stroke="{INK}" stroke-width=".8"/>'
+          f'<path d="M21 -31 l9 3 l-9 3 Z" fill="{STRAW}" stroke="{INK}" stroke-width=".8"/><circle cx="15" cy="-28" r="8" fill="{colour}" stroke="{INK}"/><circle cx="17" cy="-29.5" r="1.5" fill="{INK}"/></g>')
 
 
-def cap(x, y, s=1.0):
-    return f'<g transform="translate({x} {y}) scale({s})"><path d="M-17 4 C-18 -12 14 -14 15 4 Z" fill="#2f5fa8" stroke="{INK}" stroke-width="1.2"/><path d="M-17 4 H-26" stroke="{INK}" stroke-width="4" stroke-linecap="round"/><circle cx="-9" cy="-3" r="2.4" fill="{DARK}"/></g>'
+def wall(s, x, y, u, inside):
+    """The wall with its corner at (x, y) and holes of the width u. inside(k, cx, cy) draws what is in hole k."""
+    s.rect(x, y, 3 * u + 16, 3 * u + 16, WOOD, INK, 1.6, r=6)
+    for k in range(9):
+        cx, cy = x + 8 + u * (k % 3 + .5), y + 8 + u * (k // 3 + .5)
+        inside(k, cx, cy)
 
 
-if __name__ == '__main__':
-    # ---- 1: the long room under the roof
-    b = [f'<rect width="800" height="450" fill="{WALL}"/><path d="M0 0 H800 V34 H0 Z" fill="#a07a4a"/><rect y="386" width="800" height="64" fill="#c9a473"/>']
-    b += [line(0, y, 800, y, '#a9834f', 1.4) for y in (402, 422)] + [f'<path d="M{x} 34 L{x+34} 0" stroke="#7a5830" stroke-width="7"/>' for x in (20, 210, 430, 650)]
-    H = (48, 76, 88, 94); b += [holes(*H), shelf(356, 34, 128, 352)]
-    b += ['<rect x="560" y="84" width="118" height="128" fill="#cfe6f2" stroke="#7a5830" stroke-width="7"/><path d="M619 84 V212 M560 148 H678" stroke="#7a5830" stroke-width="4"/><path d="M566 196 C590 184 640 190 672 180 V208 H566 Z" fill="#a9cfdd"/>']
-    b += [pigeon(*mid(i, *H), .84, GREYS[i], d) for i, d in ((2, 1), (6, -1), (7, 1))]
-    b += [pigeon(590, 80, .8, GREYS[1]), pigeon(642, 80, .8, GREYS[4], -1), pigeon(752, 428, .85, GREYS[5], -1), pigeon(772, 440, .85, GREYS[8], -1), pigeon(452, 436, .85, GREYS[9])]
-    b += [person('oliver', 592, 424, 1.3, 1, -20), person('alice', 516, 420, 1.3, 1, 30), gurrisk(694, 422, 1.35, -1, 5), pigeon(492, 336, .7, GREYS[0], -1, False)]
-    b += [f'<circle cx="{x}" cy="{y}" r="2" fill="#8a6436"/>' for x, y in ((640, 440), (652, 434), (668, 443), (717, 441), (661, 433), (728, 445))]
-    save('1-post.svg', 800, 450, b, 'A long room under a roof. On the left are nine holes with the numbers 1 to 9 in an oak wall, and close beside them a letter shelf goes up to the ceiling. An old man in a cap talks to Oliver and Alice, and pigeons sit everywhere')
+def counts(s, x, y, u, row):
+    def one(k, cx, cy):
+        n = row[k]
+        s.add(f'<circle cx="{cx}" cy="{cy}" r="{u * .4:.1f}" fill="{ORANGE if n > 1 else "#fff"}" fill-opacity="{1 if n > 1 else .9}" stroke="{INK}" stroke-width="1.3"/>')
+        s.text(cx, cy + 6, n, '#fff' if n > 1 else INK if n else GREY, bold=n > 1)
+    wall(s, x, y, u, one)
 
-    # ---- 2: nine in bed and one in the hand
-    b = [f'<rect width="800" height="420" fill="{NIGHT}"/><rect y="366" width="800" height="54" fill="#6b5a48"/><circle cx="560" cy="250" r="190" fill="#ffe9a8" opacity=".20"/><circle cx="560" cy="250" r="110" fill="#ffe9a8" opacity=".24"/>']
-    H = (40, 60, 100, 96); b += [holes(*H, '#94744f')]
-    b += [pigeon(*mid(i, *H), .9, GREYS[i-1], 1 if i % 2 else -1) for i in range(1, 10)]
-    b += [person('oliver', 440, 392, 1.15, -1, 8), pigeon(388, 304, 1, GREYS[9], -1, False), person('alice', 560, 392, 1.1, 1, -4)]
-    b += [f'<path d="M599 300 C599 282 623 282 623 300" fill="none" stroke="{GOLD}" stroke-width="3"/><rect x="600" y="300" width="22" height="30" rx="4" fill="#ffe08a" stroke="{GOLD}" stroke-width="3"/><path d="M611 324 C605 316 611 312 611 306 C617 313 616 318 611 324 Z" fill="{RED}"/>']
-    b += [person('abel', 710, 404, 1.1, -1, -20), f'<path d="M656 406 C640 362 668 344 708 346 C752 342 772 364 762 406 Z" fill="#d9c69a" stroke="{INK}"/>', pigeon(664, 316, .75, GREYS[2], 1, False)]
-    save('1-tenth.svg', 800, 420, b, 'The pigeon post at night. In each of the nine holes sits one pigeon. Oliver stands in front of them with the tenth one in his hands. Alice holds a lamp and turns her back to the wall, and the professor sits with a pigeon in his arm')
 
-    # ---- 3: at most one in each hole
-    H = (40, 34, 104, 92); b = [holes(*H)]
-    b += [pigeon(*mid(i, *H), .9, GREYS[i-1], 1 if i % 2 else -1) for i in range(1, 10)]
-    b += [arrow(392, 170, 452, 170, INK, 4, 14)]
-    b += [text(480+i*32, 182, 1, 32) for i in range(9)] + [text(496+i*32, 180, '+', 22, '#7a7568') for i in range(8)]
-    b += [line(470, 200, 748, 200, INK, 2.5), text(608, 258, '9', 60), pigeon(690, 300, 1.25, GREYS[9], -1), text(752, 270, '?', 44, RED), text(752, 300, '10', 26, RED)]
-    save('1-nine.svg', 800, 334, b, 'On the left are nine holes with one pigeon in each. On the right the nine ones are added, and the sum is 9. The tenth pigeon stands beside the sum with a question mark')
+def rail(t, num):
+    s = Sheet(700, 380)
 
-    # ---- 4: the cap
-    b = [f'<rect width="800" height="400" fill="{WALL}"/><rect y="350" width="800" height="50" fill="#c9a473"/>']
-    H = (40, 50, 100, 94); b += [holes(*H)] + [pigeon(*mid(i, *H), .9, GREYS[i-1], -1 if i % 2 else 1) for i in range(1, 10)]
-    b += [person('oliver', 486, 380, 1.5, 1, -80), cap(486, 212, 1.55), pigeon(486, 201, 1.15, GREYS[9], 1), person('alice', 610, 380, 1.4, -1, 40), gurrisk(714, 380, 1.4, -1, -60)]
-    b += [text(552, 170, '10', 30, RED)]
-    save('1-cap.svg', 800, 400, b, 'Each of the nine holes has one pigeon. The tenth one sits on Oliver with his cap and makes itself comfortable. Oliver stands very straight, Alice points at him, and the postmaster looks on')
+    def one(k, cx, cy):
+        s.dot(cx, cy, '#5a4632', 24)
+        s.text(cx - 28, cy - 20, k + 1, size=14)
+    wall(s, 250, 16, 68, one)
+    s.add(kit.person(GURRISK, 180, 234, 1.25, 1))
+    s.rect(500, 40, 170, 104, '#fff', INK, 1.4, r=4)
+    for i, words in enumerate(t['rule']):
+        s.text(585, 72 + i * 25, words, size=17, italic=True)
+    s.line(20, 332, 680, 332, '#a07b4a', 6)
+    for i, name in enumerate(NAMES):
+        x = 52 + i * 66
+        pigeon(s, x, 330, 1.02, look=1 if i < 5 else -1)
+        s.text(x, 360, name, size=15)
+    return s
 
-    # ---- the play, before it starts
-    b = [f'<rect width="418" height="250" fill="{WALL}"/>']
-    for i in range(10):
-        x, y, on = 37+(i % 5)*70, 36+i//5*82, i+1 in (1, 3, 6, 7)
-        b += [f'<rect x="{x}" y="{y}" width="62" height="70" rx="9" fill="{"#f3dfa6" if on else PAPER}" stroke="{RED if i in (5, 6) else "#8a6436"}" stroke-width="{4 if i in (5, 6) else 1.6}"/>', text(x+31, y+(25 if on else 45), i+1, 20 if on else 28)]
-        if on: b += [pigeon(x+31, y+65, .8, GREYS[i])]
-    b += [text(209, 228, '?', 40, RED), line(40, 216, 180, 216, WOOD, 4), line(238, 216, 378, 216, WOOD, 4)]
-    save('play-still.svg', 418, 250, b, 'Ten cards with the numbers 1 to 10. A pigeon sits on the 1, the 3, the 6 and the 7, and the 6 and the 7 have a red edge')
+
+def five(t, num):
+    s = Sheet(700, 180)
+    for i, row in enumerate(ATTEMPTS):
+        x = 14 + i * 137
+        s.text(x + 61, 26, t['attempt'].format(i + 1), bold=True)
+        counts(s, x, 40, 35.5, row)
+    return s
+
+
+def ones(t, num):
+    s = Sheet(700, 230)
+    for k in range(9):
+        x = 20 + k * 58
+        s.rect(x, 50, 52, 60, WOOD, INK, 1.4, r=5)
+        pigeon(s, x + 24, 98, .8)
+        s.text(x + 26, 38, 1, bold=True)
+        if k < 8:
+            s.text(x + 55, 38, '+')
+    s.rect(566, 50, 114, 60, 'none', ORANGE, 2, r=5)
+    pigeon(s, 623, 98, .9, '#e9a15f')
+    s.text(623, 38, '?', ORANGE, bold=True, size=20)
+    s.size(20, 132, 536, 132, t['wall'])
+    s.size(20, 176, 680, 176, t['birds'])
+    return s
+
+
+def cap(t, num):
+    s = Sheet(700, 300)
+
+    def one(k, cx, cy):
+        s.dot(cx, cy, '#f7efe0', 31)
+        s.ring(cx, cy, 31, colour=INK, dash='')
+        pigeon(s, cx - 2, cy + 17, .95)
+        s.text(cx - 34, cy - 24, k + 1, size=14)
+    wall(s, 110, 20, 82, one)
+    x, y, k = 500, 288, 1.55
+    s.add(kit.person('oliver', x, y, k, -1, 20))
+    s.add(f'<g transform="translate({x} {y}) scale({k})"><path d="M-17 -111 C-18 -128 16 -128 17 -111 Z" fill="#7a3b2e" stroke="{INK}"/><path d="M-26 -110 H14" stroke="{INK}" stroke-width="4" stroke-linecap="round"/></g>')
+    pigeon(s, x, y - 122 * k + 2, 1.05, '#e9a15f', -1)
+    s.text(x + 44, y - 122 * k - 14, 'Juno', at='start', bold=True)
+    s.text(x + 44, y - 122 * k + 6, t['cap'], at='start', size=15)
+    return s
+
+
+def four(t, num):
+    s = Sheet(700, 200)
+    rows = ([1, 1, 1, 1, 1, 2, 1, 1, 1], [2, 0, 1, 2, 1, 1, 0, 2, 1], [1, 1, 0, 1, 3, 1, 1, 1, 1], [0, 0, 0, 0, 10, 0, 0, 0, 0])
+    for i, row in enumerate(rows):
+        assert sum(row) == 10
+        x = 22 + i * 170
+        counts(s, x, 14, 43, row)
+        s.text(x + 73, 184, t['ways'][i])
+    return s
+
+
+def pairs(t, num):
+    s = Sheet(700, 250)
+    for row, (chosen, name) in enumerate(((SIX, t['six']), (ODD, t['five']))):
+        y = 34 + row * 116
+        s.text(14, y + 41, name, at='start', bold=True)
+        for i, pair in enumerate(PAIRS):
+            x, full = 138 + i * 112, set(pair) <= set(chosen)
+            s.rect(x, y, 102, 70, WOOD, ORANGE if full else INK, 3.5 if full else 1.4, r=8)
+            for j, n in enumerate(pair):
+                cx, on = x + 27 + j * 48, n in chosen
+                dash = '' if on else ' stroke-dasharray="4 4"'
+                s.add(f'<circle cx="{cx}" cy="{y + 35}" r="19" fill="{BLUE if on else "#fff"}" stroke="{BLUE if on else GREY}" stroke-width="1.6"{dash}/>')
+                s.text(cx, y + 41, n, '#fff' if on else GREY, bold=on)
+            if full:
+                s.text(x + 51, y - 9, t['full'], size=15, bold=True)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip((rail, five, ones, cap, four, pairs, road), t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)
