@@ -4,19 +4,19 @@ from sums import RULES, N, floors
 
 TEXT = {
     'en': dict(
-        storey='storey', clerks='clerks', sheets='sheets', one='clerk', single='sheet', rules=['one stamp', 'each sheet', 'each with each'], total='together', top='the top storey', rest='all other storeys',
-        sides=['40', '7', '60', '3'], middle='together 540', four='four below each door', three='three below each door', jobs='smallest jobs',
-        road=[('The Bureau', '127 stamps, not 64'), ('Three orders', 'three kinds of house'), ('The number r', 'from storey to storey'),
-              ('Four products', 'nothing saved'), ('Three products', '11 times 9 has all four'), ('A new power', 'about 1.585')],
+        storey='storey', clerks='clerks', sheets='sheets', each='{} sheets each', each1='1 sheet each', one='clerk', rules=['one stamp', 'each sheet', 'each with each'], total='together', top='the top storey', rest='all other storeys',
+        sides=['40', '7', '60', '3'], middle='together 540', four='four below each door', three='three below each door', jobs='jobs at the bottom',
+        road=[('The Bureau', '127 stamps for 64 sheets'), ('Three orders', 'three kinds of house'), ('The number r', 'from storey to storey'),
+              ('Four products', 'the way from school'), ('Three products', '11 times 9 has all four'), ('A new power', 'about 1.585')],
         titles=['A house with seven storeys. The director sits at the top, and each clerk has two clerks below, down to 64 at the bottom',
                 'Three times seven bars: growing downwards, all equal, and shrinking downwards', 'A square for the top storey, and beside it a second one that is filled by halves, quarters and eighths',
                 'A rectangle with the sides 40 + 7 and 60 + 3 and the areas 2400, 120, 420 and 21',
                 'Two houses with four storeys: 1, 4, 16, 64 jobs and 1, 3, 9, 27 jobs', 'Six steps: the Bureau, three orders, the number r, four products, three products, a new power']),
     'vi': dict(
-        storey='tầng', clerks='thư ký', sheets='tờ', one='thư ký', single='tờ', rules=['một dấu', 'từng tờ', 'tờ gặp tờ'], total='tổng cộng', top='tầng trên cùng', rest='tất cả các tầng khác',
-        sides=['40', '7', '60', '3'], middle='cộng lại 540', four='bốn người dưới mỗi cửa', three='ba người dưới mỗi cửa', jobs='việc nhỏ nhất',
-        road=[('Phòng Chia Đôi', '127 dấu thay vì 64'), ('Ba đơn hàng', 'ba kiểu nhà'), ('Con số r', 'từ tầng trên xuống'),
-              ('Bốn tích', 'không bớt được gì'), ('Ba tích', '11 nhân 9 chứa cả bốn'), ('Số mũ mới', 'khoảng 1,585')],
+        storey='tầng', clerks='thư ký', sheets='tờ', each='mỗi người {} tờ', each1='mỗi người 1 tờ', one='thư ký', rules=['một dấu', 'từng tờ', 'tờ gặp tờ'], total='tổng cộng', top='tầng trên cùng', rest='tất cả các tầng khác',
+        sides=['40', '7', '60', '3'], middle='cộng lại 540', four='bốn người dưới mỗi cửa', three='ba người dưới mỗi cửa', jobs='việc ở tầng đáy',
+        road=[('Phòng Chia Đôi', '127 dấu cho 64 tờ'), ('Ba đơn hàng', 'ba kiểu nhà'), ('Con số r', 'từ tầng trên xuống'),
+              ('Bốn tích', 'như cách ở trường'), ('Ba tích', '11 nhân 9 chứa cả bốn'), ('Số mũ mới', 'khoảng 1,585')],
         titles=['Tòa nhà bảy tầng. Giám đốc ngồi trên cùng, mỗi thư ký có hai thư ký ở tầng dưới, cho đến 64 người ở dưới cùng',
                 'Ba lần bảy thanh: dài dần xuống dưới, bằng nhau, và ngắn dần xuống dưới', 'Một hình vuông cho tầng trên cùng, bên cạnh là hình vuông thứ hai được lấp bằng một nửa, một phần tư, một phần tám',
                 'Hình chữ nhật có hai cạnh 40 + 7 và 60 + 3, với các diện tích 2400, 120, 420 và 21',
@@ -25,7 +25,7 @@ TEXT = {
 
 
 def house(t, num):
-    s, x0, w, h = Sheet(700, 400), 110, 420, 46
+    s, x0, w, h = Sheet(700, 400), 90, 390, 46
     s.poly([(x0 - 14, 52), (x0 + w / 2, 8), (x0 + w + 14, 52)], SAND, INK)
     middle = lambda k, i: x0 + w * (i + .5) / 2**k
     for k in range(7):
@@ -33,7 +33,8 @@ def house(t, num):
         s.rect(x0, y, w, h, '#fff', INK, 1.5)
         s.text(x0 - 12, y + 30, k + 1, GREY, at='end')
         n = 2**k
-        s.text(x0 + w + 16, y + 30, f"{n} {t['clerks'] if n > 1 else t['one']}, {N // n} {t['sheets'] if N // n > 1 else t['single']}", at='start', size=15)
+        each = f"{N} {t['sheets']}" if n == 1 else t['each1'] if n == N else t['each'].format(N // n)
+        s.text(x0 + w + 16, y + 30, f"{n} {t['clerks'] if n > 1 else t['one']}, {each}", at='start', size=15)
     for k in range(6):
         for i in range(2**k):
             for j in (2 * i, 2 * i + 1):
@@ -107,7 +108,7 @@ def dismissed(t, num):
                     s.line(middle(k, i), ys[k], middle(k + 1, a * i + j), ys[k + 1], GREY, 1)
         for k in range(4):
             for i in range(a**k):
-                s.dot(middle(k, i), ys[k], BLUE if a == 4 else ORANGE, [9, 7, 4.5, 2.2][k])
+                s.dot(middle(k, i), ys[k], BLUE if a == 4 else ORANGE, [9, 7, 4.5, 1.7][k])
         s.text(x0 + w / 2, 304, f"{a**3} {t['jobs']}", bold=True)
     return s
 

@@ -51,6 +51,10 @@ if __name__ == '__main__':
     assert floors(8, 4, 2, 1) == [8, 16, 32, 64] and floors(8, 3, 2, 1) == [8, 12, 18, 27]
     assert round(log2(3), 3) == 1.585 and round(log2(7), 3) == 2.807 and abs(3**10 - 1024**log2(3)) < 1e-6
     assert abs(log(9, 3) - 2) < 1e-12
+    # a house with r = 3/4: each storey takes a quarter of what is missing from four times the top one
+    row = floors(8, 3, 2, 2)
+    assert row == [64, 48, 36, 27] and [256 - sum(row[:j]) for j in (1, 2)] == [192, 144] and all(4 * row[j] == 256 - sum(row[:j]) for j in range(1, 4))
+    assert sum(floors(2**12, 3, 2, 2)) < 4 * 4**12
     # questions
     assert floors(8, 4, 2, 2) == [64] * 4 and floors(8, 8, 2, 2) == [64, 128, 256, 512] and floors(8, 1, 2, 1) == [8, 4, 2, 1]
     assert [2**j * (2**(6 - j)) * (6 - j) for j in range(7)] == [384, 320, 256, 192, 128, 64, 0] and comb(7, 2) * 64 == 1344

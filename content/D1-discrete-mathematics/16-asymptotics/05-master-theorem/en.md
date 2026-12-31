@@ -13,7 +13,7 @@ The first order was a bundle of 64 sheets that had to be stamped. Oliver put one
 
 ![Figure 1. The seven storeys of the Bureau. Each clerk has two clerks below.](figs/01-en.svg)
 
-The house had $1+2+4+8+16+32+64=127$ clerks and used 127 stamps. Before the Bureau was founded, one person stamped 64 sheets with 64 stamps. Nothing at all had been saved, and the ferry had left without passengers.
+The house had $1+2+4+8+16+32+64=127$ clerks and used 127 stamps. Before the Bureau was founded, one person stamped 64 sheets with 64 stamps. So the house used almost twice as many, and the ferry had left without passengers.
 
 ::: {.verse}
 **The Song of the Bureau**
@@ -29,7 +29,7 @@ The house had $1+2+4+8+16+32+64=127$ clerks and used 127 stamps. Before the Bure
 | And so the whole must still be done.
 :::
 
-And yet yesterday halving had turned 17 hours into 42 minutes. When does it help, and when not?
+And yet yesterday halving had saved the pilot most of 17 hours: merging the slips took at most 42 minutes. When does it help, and when not?
 
 ## Where the weight lies
 
@@ -66,7 +66,7 @@ If the bundle is twice as thick, the house gets one more storey. With 128 sheets
 
 ## One number decides
 
-Not each house has two clerks below each door, and not each part is a half. So let each clerk pass on $a$ parts, let each part have $\frac1b$ of the size, and let the own part of a clerk with $n$ sheets be $n^d$ stamps. In the third order $a=2$, $b=2$ and $d=2$.
+Not each house has two clerks below each door, and not each part is a half. So let $a$ be the number of clerks below each door. In the Bureau $a=2$. Each of them gets a bundle that is $\frac1b$ as thick. For halves $b=2$. And let the own part of a clerk with $n$ sheets be $n^d$ stamps. In the first order $d=0$, because $n^0=1$, in the second $d=1$, and in the third $d=2$.
 
 What does the second storey weigh, compared with the first? There are $a$ clerks, and each has $\left(\frac nb\right)^d$ stamps to do. Together that is
 
@@ -74,21 +74,23 @@ $$a\cdot\left(\frac nb\right)^d=\frac a{b^d}\cdot n^d$$
 
 So on the way down the weight is multiplied by $r=\frac a{b^d}$. On the next storey the same thing happens again, because the same rule hangs on each door. In the three orders $r$ was 2, 1 and $\frac12$. This one number says where the weight lies.
 
+Take a house with $r=\frac34$. Three clerks sit below each door, each gets half of the bundle, and the order is "each with each". For 8 sheets the storeys weigh 64, 48, 36 and 27. How far can this go if the house is higher? Never to $4\cdot64=256$. After the top storey 192 are missing, and 48 is a quarter of it. Then 144 are missing, and 36 is a quarter of that. So each storey takes a quarter of what is still missing. In the same way any $r$ below 1 gives a fixed factor, namely $\frac1{1-r}$: for $\frac12$ it is 2, and for $\frac34$ it is 4.
+
 - **$r$ below 1.** The weight lies at the top. All storeys together are the top one times a fixed factor, so the work is $\Theta(n^d)$.
 - **$r$ equal to 1.** All storeys weigh the same. The work is $n^d$ times the number of storeys, that is $\Theta(n^d\log n)$.
-- **$r$ above 1.** The weight lies at the bottom. Seen from below, each storey is smaller than the one under it by the same factor, so all together are the lowest times a fixed factor. The work is as large as the number of smallest jobs, up to a factor.
+- **$r$ above 1.** The weight lies at the bottom. Seen from below, each storey is $\frac1r$ times the one under it, and that is a factor below 1. So all together are the lowest times a fixed factor. The work is as large as the number of jobs at the bottom, up to a factor.
 
-How many smallest jobs are there? On each storey there are $a$ times as many as above. If one has to divide $n$ by $b$ exactly $k$ times until 1 is left, then there are $a^k$. This rule with its three cases is called the **master theorem**.
+How many jobs are there at the bottom? On each storey there are $a$ times as many as above. If one has to divide $n$ by $b$ exactly $k$ times until 1 is left, then there are $a^k$. This rule with its three cases is called the **master theorem**.
 
 ## The dismissal
 
-The last order was a small one. 47 boats had to pay a toll of 63 pence each. Oliver was pleased, for a number can be cut in the middle too: 47 is 40 and 7, and 63 is 60 and 3. That makes four small products for four clerks.
+The last order was a small one. 47 boats had to pay a toll of 63 pence each. Oliver was pleased, for a number can be cut in the middle too: 47 is 40 and 7, and 63 is 60 and 3. That makes four small products for four clerks. Then come the zeros: $40\cdot60$ has two of them, $40\cdot3$ and $7\cdot60$ have one, and $7\cdot3$ has none.
 
 $$\begin{gathered}4\cdot6=24,\quad4\cdot3=12,\quad7\cdot6=42,\quad7\cdot3=21\\2400+120+420+21=2961\end{gathered}$$
 
-![Figure 4. The toll as a rectangle with the sides 47 and 63. The two middle fields belong together.](figs/04-en.svg)
+![Figure 4. The toll as a rectangle with the sides 47 and 63. The two orange fields belong together.](figs/04-en.svg)
 
-With longer numbers it goes on like this. Two numbers with $n$ digits become four products of numbers with half as many digits, and each clerk has about $n$ steps of own work, for writing and adding. So $a=4$, $b=2$, $d=1$ and $r=2$. The weight lies at the bottom, and there sit $4^k$ clerks for $n=2^k$ digits. That is $2^k\cdot2^k=n^2$. At school one multiplies each digit with each digit and also gets $n^2$. The whole house had saved nothing again.
+With longer numbers it goes on like this. Two numbers with $n$ digits become four products of numbers with half as many digits, and each clerk has about $n$ steps of own work, for writing and adding. So $a=4$, $b=2$, $d=1$ and $r=2$. The weight lies at the bottom, and there sit $4^k$ clerks for $n=2^k$ digits. That is $2^k\cdot2^k=n^2$. At school one multiplies each digit with each digit and also gets $n^2$. Again the house was no better than the way from school.
 
 "Then one of the four must go," said the director.
 
@@ -102,7 +104,7 @@ The 24 and the 21 are known already, because one needs them anyway. What is left
 
 ![Figure 5. The house with four clerks below each door, and the house with three, for numbers with 8 digits.](figs/05-en.svg)
 
-There are now more additions than before, but these are own work, and the own work only changes the factor in front of $n$. The number of clerks below each door is 3 instead of 4, and this counts on each storey anew. With $n=2^k$ digits one cuts $k$ times, and instead of $4^k$ smallest jobs there are $3^k$.
+There are now more additions than before, but these are own work, and the own work only changes the factor in front of $n$. The number of clerks below each door is 3 instead of 4, and this counts on each storey anew. With $n=2^k$ digits one cuts $k$ times, and instead of $4^k$ jobs at the bottom there are $3^k$. The table counts only these, the products of single digits.
 
 | Digits | Cuts | With four products | With three products |
 |---:|---:|---:|---:|
@@ -111,9 +113,9 @@ There are now more additions than before, but these are own work, and the own wo
 | 64 | 6 | 4096 | 729 |
 | 1024 | 10 | 1 048 576 | 59 049 |
 
-Now $r=\frac32$, so the weight still lies at the bottom, and the work grows like $3^k$ for $n=2^k$. As a power of $n$ this is $n^{\log_23}$, and $\log_23\approx1.585$. (Both $3^k$ and $n^{\log_23}$ have the logarithm $k\log_23$ to the base 2, so they are equal.) One dismissed clerk has changed the power itself. One thing we take on trust: a sum such as $4+7$ can have one digit more than its parts, and this does not change the result. For short numbers it is not worth the trouble, and one uses the way from school.
+Now $r=\frac32$, so the weight still lies at the bottom, and the work grows like $3^k$ for $n=2^k$. As a power of $n$ this is $n^{\log_23}$, and $\log_23\approx1.585$. Here is why. The number $\log_23$ is the one with $2^{\log_23}=3$. So $3^k=(2^{\log_23})^k=(2^k)^{\log_23}=n^{\log_23}$. With one clerk fewer below each door the power has gone from 2 down to 1.585. One thing we take on trust: a sum such as $4+7$ can have one digit more than its parts, and this does not change the result. For short numbers it is not worth the trouble, and one uses the way from school.
 
-So the answer to Oliver's question is that halving saves work only if there are fewer small jobs than one would expect, or if the parts are easier to put together than the whole is to do. For a bundle of sheets that need a stamp each, neither is the case.
+Does halving always save work, then? No. A sheet that needs a stamp needs it in each house, so a bundle of stamps has nothing to gain. Slips to be sorted have: merging costs only $n$ on each storey, and that is far less than to compare each with each. And $r$ says where one can save. If $r$ is below 1, make the own part cheaper, for the top storey decides. If $r$ is above 1, pass on fewer parts, for the bottom decides. If $r$ is 1, all storeys cost the same, and one pays for their number.
 
 ## The road so far
 
@@ -126,8 +128,8 @@ So the answer to Oliver's question is that halving saves work only if there are 
 | Then pay the top and little more.
 | The work is equal on them all:
 | Then count the floors from roof to hall.
-| The work gets more as you go down:
-| The lowest floor then wears the crown.
+| The work gets more on floors below:
+| Then down to the last floor you go.
 :::
 
 At noon the Bureau closed, because the ferry came back for its passengers. The pilot went to the harbour kitchen, for a new order had come in. Six islands wanted soup on the next day, each a pot of its own. A bundle can be cut in the middle, and a number too. But who finds the shortest way to each of six islands, so that the soup arrives hot?
@@ -143,9 +145,9 @@ At noon the Bureau closed, because the ferry came back for its passengers. The p
 > $$\begin{aligned}r<1:&\quad T(n)=\Theta(n^d)\\r=1:&\quad T(n)=\Theta(n^d\log n)\\r>1:&\quad T(n)=\Theta(n^{\log_ba})\end{aligned}$$
 >
 > **Three products instead of four:**
-> $$ad+bc=(a+b)(c+d)-ac-bd$$
+> $$pt+qs=(p+q)(s+t)-ps-qt$$
 
-How to read the signs: $T(n)$ is the number of steps for size $n$, and $c$ is a fixed positive number. Here $n$ is a power of $b$, so that each cut comes out even, and $n^{\log_ba}$ is then the number of smallest jobs $a^k$. If a larger problem never needs fewer steps, the result holds for the other sizes too, since each size lies between two powers of $b$. In the last line $a$, $b$, $c$, $d$ are the parts of the two numbers, for example 4, 7, 6, 3. The rule does not cover everything: the own work must be a power of $n$, and all parts must have the same size.
+How to read the signs: $T(n)$ is the number of steps for size $n$, and $c$ is a fixed positive number. The number $\log_ba$ is the one with $b^{\log_ba}=a$, for example $\log_24=2$. Here $n$ is a power of $b$, so that each cut comes out even, and $n^{\log_ba}$ is then $a^k$, the number of jobs at the bottom. If a larger problem never needs fewer steps, the result holds for the other sizes too, since each size lies between two powers of $b$. In the last line $p$, $q$ and $s$, $t$ are the parts of the two numbers, for example 4, 7 and 6, 3. The rule does not cover everything: the own work must be a power of $n$, and all parts must have the same size.
 
 ## Alice's notebook
 
@@ -160,7 +162,7 @@ How to read the signs: $T(n)$ is the number of steps for size $n$, and $c$ is a 
 ## Think about it
 
 1. A clerk does $n^2$ stamps and passes on four halves. Which case is it, and how does the work grow? And with eight halves?
-2. For squares full of numbers, which are called matrices, the school way makes 8 products of half the size. Volker Strassen found a way with 7, and the own work is $n^2$. Which $r$ has each way, and which powers come out?
+2. Two square tables of numbers, called matrices, can be multiplied. You need not know how. The school way makes 8 products of tables with half the side, and its own work is $n^2$. Volker Strassen found a way with 7 products and the same kind of own work. Which $r$ has each way, and which powers come out?
 3. In binary search one looks once and passes on one half. What are $a$, $b$, $d$ and $r$, and what does the master theorem say?
 
 ::: {.answers}
