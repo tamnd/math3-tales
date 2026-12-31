@@ -19,7 +19,7 @@ Oliver was there too, with a plate of sandwiches. He had promised to wait for th
 | "I'll wait," said Oliver, "for the last,
 |     And then I'll go to bed."
 | He ate a sandwich for each ten,
-|     And still they came ahead.
+|     And soon he had no bread.
 |
 | He asked a pigeon passing by,
 |     "Are you the last of all?"
@@ -64,7 +64,7 @@ Other numbers in the table do not help. Whatever they are, nine numbers have a l
 | Odd numbers to hole 2, even numbers to hole 5 | 2 and 5 |
 | Numbers 1 to 8 to the holes 1 to 8, all the others to hole 9 | only 9 |
 
-![Figure 3. Three evenings of the dream. The number of holes that fill without end is nine, two and one. It is never zero.](figs/03-en.svg)
+![Figure 3. Three evenings of the dream. The number of holes that fill without end is nine, then two, then one.](figs/03-en.svg)
 
 ## Can one see which hole it is?
 
@@ -80,13 +80,13 @@ You need not dream to meet such a case. Write out the number of the wrong wheel:
 
 $$\pi=3.14159265358979\ldots$$
 
-After the point stand endlessly many digits, and there are only ten kinds. The places are the pigeons, and the digits 0 to 9 are the holes. So some digit comes back endlessly often. It must even be two digits. If one digit alone came endlessly often, then after some place there would be nothing but this digit, as in
+After the point stand endlessly many digits, and there are only ten kinds. The places are the pigeons, and the digits 0 to 9 are the holes. So some digit comes back endlessly often. In fact at least two digits do. Suppose that only one digit did. Then each of the other nine digits would have a last place. After the latest of these nine places there would be nothing but the one digit, as in
 
 $$0.12777\ldots=\frac{23}{180},$$
 
-and such a number is always a fraction, because the endless tail of equal digits is one. (Here the tail is $\frac7{900}$, and the front is $\frac{12}{100}$.) But $\pi$ is not a fraction, which we took on trust on Monday.
+and such a number is always a fraction. Here the front, $0.12$, is $\frac{12}{100}$. For the tail we use $0.777\ldots=\frac79$. It stands two places further to the right, so it is a hundred times smaller, and that is $\frac7{900}$. But $\pi$ is not a fraction, which we took on trust on Monday.
 
-Which two are they? Here it becomes quiet. In the first thousand places all ten digits come between 93 and 116 times, and the 7 comes 95 times. Nothing in this makes the 7 look different from the others. But in March 2024 four mathematicians still wrote that it is not even known whether each digit comes infinitely often. A thousand places are only the beginning of a logbook.
+Which digits are they? That is not known. In the first thousand places all ten digits come between 93 and 116 times, and the 7 comes 95 times. Nothing in this makes the 7 look different from the others. But in March 2024 four mathematicians still wrote that it is not even known whether each digit comes infinitely often. The first thousand places are like the first lines of a logbook, and we do not know how it goes on.
 
 ![Figure 5. The first thousand places of the number, sorted into ten holes. The picture says nothing about the places that come later.](figs/05-en.svg)
 
@@ -98,21 +98,21 @@ The word *finitely* before the holes is needed too. In a dream the wall can also
 
 Now Gurrisk dreamed of the landing. The ten people were gone, and in their place stood a queue with a first person and no last one. In the queue of ten there was a stair of four. Is there a stair without an end here?
 
-It is early, and the sun comes up over the far side, where the queue goes on. Everybody looks that way. A person *sees the sunrise* if nobody further on is taller. Look at three queues, with heights in metres, as large as one likes in a dream.
+It is early, and the sun comes up over the far side, where the queue goes on. Everybody looks that way. A person *sees the sunrise* if nobody further on is taller. Somebody of the same height is not in the way, because one can just look over that head. Now that heights may be equal, we also need one more kind of stair. A stair *never rises* if from each person to the next the height falls or stays the same. Look at three queues, with heights in metres, as large as one likes in a dream.
 
 | The heights, from the first person on | Who sees the sunrise | An endless stair |
 |---|---|---|
 | 1, 2, 3, 4, and so on | nobody | everybody, rising |
-| 2, 1, 2, 1, and so on | those with 2 metres | 2, 2, 2, and so on, never rising |
+| 2, 1, 2, 1, and so on | those with 2 metres | 2, 2, 2, and so on, which never rises |
 | 9, 7, 5, then $\frac12$, $\frac23$, $\frac34$, $\frac45$, and so on | the first three | from $\frac12$ on, rising |
 
 Each queue does it differently. But there are only two holes: *sees the sunrise* and *does not see it*.
 
-Suppose first that endlessly many people see it. Leave out the others. Of those who are left, nobody has a taller one further on. So from one to the next the height falls or stays the same, and it never rises.
+Suppose first that endlessly many people see it. Leave out the others. Of those who are left, nobody has a taller one further on. So from one to the next the height falls or stays the same. This is an endless stair that never rises.
 
 Suppose now that only finitely many see it. Then there is a last one who sees it, and we begin just behind this person. (If nobody sees it, we begin with the first person.) From here on everybody has somebody taller further on. Take the first person. Go on to somebody taller, from there to somebody taller again, and so on. This never stops, and it is a rising stair without an end.
 
-So each endless queue has an endless part that rises or an endless part that never rises. The words *never rises* cannot be replaced by *falls*, because in the queue of twos nobody is shorter than another.
+So each endless queue has an endless stair that rises or an endless stair that never rises. The words *never rises* cannot be replaced by *falls*, because in the queue of twos nobody is shorter than another.
 
 ![Figure 6. The queue 9, 7, 5, then one half, two thirds, three quarters and so on. Three people see the sunrise. Behind them everybody has a taller one further on. The heights below one metre are drawn larger than they are.](figs/06-en.svg)
 
@@ -130,10 +130,10 @@ In the morning Gurrisk found a sheet of paper under his pillow. He could not rem
 | And one of them comes after all
 |     The others, near or far.
 |
-| But at the window there is one
-|     That follows even this.
-| So some hole never has a last.
-|     I can't say which it is.
+| But at the window waits one more,
+|     And somewhere it must go.
+| So some hole never has a last,
+|     But which, I do not know.
 :::
 
 On the mat lay a parcel from the Head Office. It was the saw, six days late. Before breakfast there was a tenth hole beside the door, and that evening each of the ten pigeons had a hole of its own, until Juno moved in with Ada because it was warmer there.
@@ -142,7 +142,7 @@ Oliver was a little sorry that it was over. He wished to have it all once more i
 
 ## The mathematical secret
 
-> **The infinite pigeonhole principle.** If infinitely many things are put into finitely many holes, then some hole has infinitely many of them. In other words: finitely many finite sets together make a finite set.
+> **The infinite pigeonhole principle.** If infinitely many things are put into finitely many holes, then some hole has infinitely many of them. Read from the back: if each of finitely many holes has only finitely many things, then there are only finitely many things in all.
 >
 > **Sequences with few values.** If a sequence $a_1,a_2,a_3,\dots$ takes only finitely many different values, then one value stands at infinitely many places.
 >

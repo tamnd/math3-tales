@@ -5,7 +5,7 @@ from sums import COUNT, LAST
 WOOD, STRAW, FEATHER, NIGHT, SUN = '#ead9b5', '#d9b65a', '#8fa3b5', '#2f3f5c', '#f6d873'
 TEXT = {
     'en': dict(
-        without='and so on', last='last pigeon', hole='hole', next='number 501', evenings=('in turn', 'odd to 2, even to 5', '1 to 8 alone, the others to 9'), first='the first book', second='the second book',
+        without='and so on', last='last pigeon', hole='hole', next='number 501', evenings=('in turn', 'odd to 2, even to 5', '1 to 8 alone,|the others to 9'), first='the first book', second='the second book',
         same='the same for 1 000 000 lines', to='to {}', times='how often each digit comes in the first 1000 places', sees='sees the sunrise', not_='does not see it',
         road=[('Nine holes', 'each has a last one?'), ('Nine numbers', 'one is the largest'), ('The next pigeon', 'has no hole'),
               ('One endless hole', 'some, but not each'), ('Watching', 'does not tell which'), ('Endless queue', 'two holes, one stair')],
@@ -17,12 +17,12 @@ TEXT = {
                 'Columns for the heights 9, 7, 5 and then one half, two thirds, three quarters and so on. A line of sunlight touches the first three from the right. An arrow goes up along the small ones',
                 'Six boxes: nine holes, nine numbers, the next pigeon, one endless hole, watching, endless queue']),
     'vi': dict(
-        without='cứ thế tiếp', last='con cuối cùng', hole='ô', next='con số 501', evenings=('lần lượt', 'lẻ vào 2, chẵn vào 5', '1 đến 8 riêng, còn lại vào 9'), first='cuốn thứ nhất', second='cuốn thứ hai',
+        without='cứ thế tiếp', last='con cuối cùng', hole='ô', next='chú số 501', evenings=('lần lượt', 'lẻ vào 2, chẵn vào 5', '1 đến 8 mỗi con một ô,|còn lại vào 9'), first='cuốn thứ nhất', second='cuốn thứ hai',
         same='giống nhau suốt 1 000 000 dòng', to='vào ô {}', times='số lần mỗi chữ số xuất hiện trong 1000 vị trí đầu', sees='thấy mặt trời mọc', not_='không thấy',
         road=[('Chín ô', 'ô nào cũng có con cuối?'), ('Chín số', 'có một số lớn nhất'), ('Con tiếp theo', 'không còn ô để vào'),
               ('Một ô vô tận', 'có ô, không phải mọi ô'), ('Ngồi canh', 'không biết được ô nào'), ('Hàng vô tận', 'hai ô, một cầu thang')],
         titles=['Bầu trời đêm với một hàng bồ câu dài, càng xa càng nhỏ, và bức tường có chín ô. Những con đầu mang số 1, 2, 3, 4',
-                'Chín vạch ngang, mỗi ô một vạch, có dấu chặn ở con cuối cùng. Vạch dài nhất dừng ở 500, của ô 3. Con số 501 đứng sau đó với một dấu hỏi',
+                'Chín vạch ngang, mỗi ô một vạch, có dấu chặn ở con cuối cùng. Vạch dài nhất dừng ở 500, của ô 3. Chú số 501 đứng sau đó với một dấu hỏi',
                 'Ba bức tường. Bức thứ nhất cả chín ô màu cam, bức thứ hai là ô 2 và ô 5, bức thứ ba chỉ có ô 9. Các ô màu cam đầy thêm mãi',
                 'Hai cuốn sổ có các dòng 1, 2, 3 đến 1 000 000, dòng nào ở cả hai cuốn cũng ghi ô 3. Sau đó cuốn thứ nhất ghi ô 3, cuốn thứ hai ghi ô 7',
                 'Mười cột cho các chữ số từ 0 đến 9, cao 93, 116, 103, 102, 93, 97, 94, 95, 101 và 106',
@@ -91,7 +91,8 @@ def evenings(t, num):
             s.ring(cx, cy, 21, colour=INK, width=1.3, dash='')
             s.text(cx, cy + 6, k + 1, '#fff' if hot else INK, bold=hot)
         wall(s, x, 14, 52, one)
-        s.text(x + 86, 216, word, size=14, bold=True)
+        for i, part in enumerate(word.split('|')):
+            s.text(x + 86, 212 + 19 * i, part, size=14, bold=True)
     return s
 
 
