@@ -19,7 +19,7 @@ The dairyman sat down on the top step. They spent the whole day up there, with a
 
 In tale 12.8 nobody knew a print, and three evenings in the garden were the best of all 125 plans. Now the last print is at the tea house. So tonight the tiger is in the garden, at the kite loft or at the ferry, with the chance $\frac13$ each. *At which three places should the bowl stand, so that the tiger comes upon it at least once with the largest chance?* The places are fixed today, and the same place may be named again. Write down your plan and your guess for its chance before you go on.
 
-On a screen, choose three places and then press the first button. The second button lets 1,000 paper tigers walk by the rule and counts how many of them come upon a bowl. Such a count is an estimate: it can easily be 30 away from the true number. The page always begins its random numbers at the same point, so your first count is the one that all other readers get, too.
+On a screen, choose three places and then press the first button. The second button lets 1,000 paper tigers walk by the rule and counts how many of them come upon a bowl. Such a count is an estimate: it can easily be 30 away from the true number. The page always begins its random numbers at the same point, so with the same plan your first count is the one that all other readers get, too.
 
 ::: {.play #three-bowls}
 ![Figure 1. The paw marks the last print, and the numbers mark the bowls of the three evenings. The bar shows how likely it is that the tiger meets the first, the second or the third bowl first, if all three stand in the garden.](figs/01-en.svg)

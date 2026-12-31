@@ -19,7 +19,7 @@ Bác bán sữa ngồi xuống bậc thang trên cùng. Cả ngày hôm ấy h�
 
 Trong truyện 12.8 không ai biết dấu chân nào, và ba tối liền ở khu vườn là cách tốt nhất trong cả 125 cách đặt. Bây giờ dấu chân cuối cùng nằm ở quán trà. Vậy đêm nay con cọp ở khu vườn, gác diều hoặc bến phà, mỗi nơi với xác suất $\frac13$. *Nên đặt bát sữa ở ba nơi nào để xác suất gặp con cọp ít nhất một lần là lớn nhất?* Phải chọn cả ba nơi ngay hôm nay, và được chọn một nơi nhiều lần. Hãy viết ra cách đặt của bạn, đoán luôn xác suất, rồi mới đọc tiếp.
 
-Trên màn hình, bạn chọn ba nơi rồi bấm nút thứ nhất. Nút thứ hai thả 1000 con cọp giấy đi theo quy tắc và đếm xem bao nhiêu con gặp bát sữa. Con số đếm được chỉ là ước lượng, dễ lệch chừng 30 con so với số đúng. Lần nào mở trang, dãy số ngẫu nhiên cũng bắt đầu từ cùng một chỗ, nên lần đếm đầu tiên của bạn giống hệt của mọi bạn đọc khác.
+Trên màn hình, bạn chọn ba nơi rồi bấm nút thứ nhất. Nút thứ hai thả 1000 con cọp giấy đi theo quy tắc và đếm xem bao nhiêu con gặp bát sữa. Con số đếm được chỉ là ước lượng, dễ lệch chừng 30 con so với số đúng. Lần nào mở trang, dãy số ngẫu nhiên cũng bắt đầu từ cùng một chỗ, nên nếu chọn cùng ba nơi thì lần đếm đầu tiên của bạn giống hệt của mọi bạn đọc khác.
 
 ::: {.play #three-bowls}
 ![Hình 1. Dấu chân cọp đánh dấu nơi cuối cùng nhìn thấy, các con số là bát sữa của từng tối. Thanh bên dưới cho biết khả năng con cọp gặp bát thứ nhất, thứ hai hay thứ ba trước tiên, nếu cả ba tối đều đặt ở khu vườn.](figs/01-vi.svg)

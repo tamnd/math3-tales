@@ -39,10 +39,11 @@ Tales.start('three-bowls', (box, lang) => {
     if (shown) {
       const p = parts(plan), x = sum(p), values = all.map(q => sum(parts(q))), top = Math.max(...values), ties = values.filter(v => v > top - 1e-9).length;
       mine = Math.max(mine, x);
-      s += T(`The chance to meet the tiger is ${num(100 * x)} per cent: ${p.map(v => num(100 * v)).join(' + ')}. `, `Xác suất gặp con cọp là ${num(100 * x)} phần trăm: ${p.map(v => num(100 * v)).join(' + ')}. `);
+      s += T(`The chance to meet the tiger is about ${num(100 * x)} per cent: ${p.map(v => num(100 * v)).join(' + ')}. `, `Xác suất gặp con cọp là khoảng ${num(100 * x)} phần trăm: ${p.map(v => num(100 * v)).join(' + ')}. `);
       if (x > top - 1e-9) s += ties > 1 ? T(`No plan is better. There are ${ties} plans as good as this one, counting this one.`, `Không cách nào hơn được nữa. Kể cả cách này có ${ties} cách tốt như nhau.`) : T('No plan is better, and no other one is as good.', 'Không cách nào hơn được nữa, và cũng không cách nào khác bằng.');
       else s += T(`Some plan is better. Your best one so far has ${num(100 * mine)} per cent.`, `Vẫn còn cách hơn. Cách tốt nhất bạn đã thử được ${num(100 * mine)} phần trăm.`);
     }
+    else if (met < 0) s += T('What is your guess? Then press "Show the chance".', 'Bạn đoán bao nhiêu? Đoán rồi thì bấm "Xem xác suất".');
     if (met >= 0) s += T(` Of 1,000 paper tigers ${met} came to a bowl on its evening. Such a count can easily be 30 away from the chance.`, ` Trong 1000 con cọp giấy, ${met} con gặp bát sữa. Con số đếm như thế dễ lệch chừng 30 con.`);
     say.textContent = s;
   }

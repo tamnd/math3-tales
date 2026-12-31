@@ -4,7 +4,7 @@ P1, Chapter 12, sections 12.1 to 12.8 and the workshop. This page is for writers
 
 The question of the chapter: what can one say about a walk that has no memory? The answer: one table for one night is enough for every number of nights. If the walk can get everywhere and has no rhythm, then after a long time the start does not matter, and five weights say where to wait.
 
-The story takes sixteen days. On Monday they count the book. On Wednesday a school class has its breakfast, on Thursday they look at the clock, on Friday and Saturday they wait for the garden, on Sunday a moth gets lost, and on Monday it rains. Then the great fog comes, and nobody sees a print for nine mornings. On the tenth day of the fog they plan the bowl of milk.
+The story takes three weeks and one day. On the first Monday they count the book, and they plan the breakfast of a school class for Wednesday. On Thursday they look at the clock in the kite loft, and from there they wait for the garden until Sunday. On Sunday evening a moth gets lost, and on the second Monday it rains and forty beans walk. In that night the great fog comes, and nobody sees a print for twelve mornings, from Tuesday (day 9) to Saturday (day 20). The paper tigers of 12.7 walk on Thursday (day 11). On the tenth day of the fog (Thursday, day 18) they plan the bowl of milk, and on Sunday (day 21) there is a print in the garden. The workshop is on the Monday after it, with a print at the tea house.
 
 ## The knowledge list
 
@@ -45,7 +45,9 @@ The story takes sixteen days. On Monday they count the book. On Wednesday a scho
 | 12.8 The long run | The share of nights in a place goes to its weight, with chance 1 | A long book proves the weights | The book again |
 | 12.8 | Backward the long run obeys the same rule, if the traffic on each path is balanced | Backward means another rule | Two beans each way |
 | 12.8 | To compare plans, take the nights on which the tiger is missed | Three different places catch more than one | 125 plans for three bowls. The best is garden, garden, garden with 11/15 |
-| 12.8 | The best plan depends on what one knows | The garden is always right | After a print at the tea house (workshop) |
+| 12.8 | The best plan depends on what one knows | The garden is always right | After a print at the tea house four plans with 20/27 are better than three times the garden with 19/27 (workshop) |
+| Workshop | A function of a chain need not be a chain | Less paper, same rule | A lazy clerk who writes only "tea house" or "elsewhere" |
+| Workshop | A walk on a map with paths has weights as the numbers of paths | A knight comes back sooner if it has few jumps | 168 moves from the corner to the corner |
 
 ## The scenes and the endings
 
@@ -56,7 +58,7 @@ The story takes sixteen days. On Monday they count the book. On Wednesday a scho
 | 12.3 | A clock that has a tiger in place of a cuckoo | Oliver wants a cake and lands in the pond | How long does one wait for the garden? |
 | 12.4 | A teacher with nineteen children asks how long | The benches start to grow | And if the street had no end? |
 | 12.5 | A moth that cannot find the lamp | Oliver walks by coin and comes back for supper | Do weights exist that stay? |
-| 12.6 | Rain and forty beans | A bean on the floor | How fast does the start get lost? |
-| 12.7 | A blank page in the book | Two paper tigers that hold paws | What can one do with five weights? |
-| 12.8 | Warm milk | White whiskers on the wrong face | Try it yourself |
-| Workshop | The landing of the tower | Three bowls after a print at the tea house | Can one let the walk go a thousand times on paper? |
+| 12.6 | Rain and forty beans | A bean on the floor | How long does it matter that today the tiger was in the garden? |
+| 12.7 | A blank page in the book | Two paper tigers that hold paws | What can one do for a tiger that nobody sees, with nothing but five weights? |
+| 12.8 | Warm milk | White whiskers on the wrong face | Which plan is best after a print at the tea house? |
+| Workshop | An order in ink | Oliver is right by 1/27, and Murloda lets him off one cup of 27 | Can one let the walk go a thousand times on paper? |
