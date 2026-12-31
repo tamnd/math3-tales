@@ -19,7 +19,7 @@ $$3\cdot3\cdot3\cdot3\cdot3\cdot3\cdot3=3^7=2187$$
 
 bản ghi câu trả lời. Con số này đếm đúng, nhưng đếm một thứ khác: số cách chia bảy viên kẹo khác nhau. Ở đây như thế là thừa rất nhiều, vì chỉ có Oliver biết viên nào nói gì, còn bọn trẻ chỉ thấy mình được mấy viên.
 
-Nhưng ở mục 2.2 cậu đã học được một điều. Đếm thừa thì chia cho số thứ tự. Bảy viên kẹo có $7!=5040$ thứ tự, thế là cậu chia:
+Nhưng ở mục 2.2 cậu đã học được một điều. Đếm thừa thì chia cho số cách xếp thứ tự. Bảy viên kẹo có $7!=5040$ thứ tự, thế là cậu chia:
 
 $$\frac{2187}{5040}=0{,}43\ldots$$
 

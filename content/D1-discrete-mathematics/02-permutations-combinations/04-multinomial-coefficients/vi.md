@@ -30,7 +30,7 @@ Cô bé Alice nhìn theo chiếc thuyền đang tiến vào mà không hề do d
 
 Cô lấy ba lá chữ A, treo lần lượt theo mọi thứ tự vào ba chỗ dành cho chữ A. Từ ngoài khơi nhìn vào, chẳng có gì thay đổi. Ba lá ấy có $3!=6$ thứ tự. Hai lá chữ N cũng đổi chỗ cho nhau được, thêm $2!=2$ thứ tự. Lá chữ B đứng yên.
 
-| Chữ cái | Số lá | Số thứ tự trong nhóm |
+| Chữ cái | Số lá | Số cách xếp trong nhóm |
 |---|---|---|
 | A | 3 | $3!=6$ |
 | N | 2 | $2!=2$ |
@@ -132,7 +132,7 @@ Bà thuyền trưởng hỏi tin nhắn cho bà là gì. Ông Fendrisk đưa bà
 | Những thứ giống nhau | Ba lá A đổi chỗ, thuyền không hay biết | Từ có chữ lặp lại, dãy gạch có viên cùng màu |
 | Chọn chỗ cho từng chữ | Chọn chỗ cho A, rồi cho N, rồi cho B | Cách thứ hai, không cần chia |
 | Hộp có tên | Dưới tên mỗi thủy thủ là chữ cái của ca trực | Chia đội, phân ca, chia bài |
-| Hộp không tên | Ba cặp trong ngày chủ nhật | Chia thêm một lần cho số thứ tự của các hộp cùng cỡ |
+| Hộp không tên | Ba cặp trong ngày chủ nhật | Chia thêm một lần cho số cách xếp các hộp cùng cỡ |
 | Lũy thừa của một tổng | Lấy từ mỗi ngoặc một chữ | Tìm một hệ số mà không phải khai triển hết |
 
 ## Thử nghĩ xem
@@ -151,6 +151,6 @@ Bà thuyền trưởng hỏi tin nhắn cho bà là gì. Ông Fendrisk đưa bà
 
 *Nguồn: The Sidereal Messenger of Galileo Galilei and a part of the preface to Kepler's Dioptrics, bản dịch của E. S. Carlos, Project Gutenberg, sách số 46036.*
 
-**Quy tắc trong sách Lilavati.** Trong sách "Lilavati", nhà toán học Ấn Độ Bhaskara hỏi có thể viết bao nhiêu số bằng các chữ số 2, 2, 1, 1. Quy tắc của ông: lấy số thứ tự như khi các chữ số khác nhau, rồi chia cho số thứ tự của những chữ số giống nhau. Tức là lấy 24 chia cho 2 rồi lại chia cho 2, được 6, và ông viết ra đủ sáu số. Với các chữ số 4, 8, 5, 5, 5, ông cũng làm như vậy và được 20. Những chồng của ANNA chính là những chồng của 2, 2, 1, 1.
+**Quy tắc trong sách Lilavati.** Trong sách "Lilavati", nhà toán học Ấn Độ Bhaskara hỏi có thể viết bao nhiêu số bằng các chữ số 2, 2, 1, 1. Quy tắc của ông: lấy số cách xếp như khi các chữ số khác nhau, rồi chia cho số cách xếp của những chữ số giống nhau. Tức là lấy 24 chia cho 2 rồi lại chia cho 2, được 6, và ông viết ra đủ sáu số. Với các chữ số 4, 8, 5, 5, 5, ông cũng làm như vậy và được 20. Những chồng của ANNA chính là những chồng của 2, 2, 1, 1.
 
 *Nguồn: Bhaskara, Lilavati, chương 13, trong: Algebra, with Arithmetic and Mensuration, bản dịch của H. T. Colebrooke, London 1817, archive.org.*

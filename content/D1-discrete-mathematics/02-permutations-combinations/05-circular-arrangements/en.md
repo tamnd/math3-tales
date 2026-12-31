@@ -83,7 +83,7 @@ Alice drew them all and sorted them, and there were six.
 
 ![Figure 6. The 16 patterns of the four lamps, in six piles. The piles do not have the same size.](figs/06-en.svg)
 
-It was the condition of the division rule that had been forgotten. The captains are six different men, so that each turn changes the plan. Lamps can be alike. If all four are white, no turn changes anything, and this pattern lies in its pile alone. If red and white take turns, there are two patterns in the pile. Only three of the six piles have the full four.
+It was the condition of the division rule that had been forgotten. The captains are six different men, so that each turn changes the plan. Lamps can be alike. If all four are white, no turn changes anything, and this pattern lies in its pile alone. If red and white alternate, there are two patterns in the pile. Only three of the six piles have the full four.
 
 One can save the division all the same, if one counts something else. For each turn we ask how many of the 16 patterns look the same after it as before. A turn by one place gives each lamp the place of its neighbour, so that nothing changes only if all four are alike, and that is true for 2 patterns. The same holds for a turn by three places, which is a turn by one place backwards. After a turn by two places each lamp stands where the opposite one was. So opposite lamps must be alike, and the two pairs can be coloured in $2\cdot2=4$ ways.
 

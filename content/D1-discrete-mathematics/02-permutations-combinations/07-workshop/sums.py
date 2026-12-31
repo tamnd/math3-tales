@@ -98,12 +98,8 @@ if __name__ == '__main__':
     assert paths(5, 3) == 56 == comb(8, 3)
     assert paths(5, 3, (2, 1)) == 30 == 3 * 10
     assert 56 - 30 == 26
-    dice = {}
-    for p in product(range(1, 7), repeat=3):
-        dice.setdefault(tuple(sorted(p)), []).append(p)
-    assert len(dice) == 56 == comb(8, 3)
-    assert [sum(len(v) == s for v in dice.values()) for s in (6, 3, 1)] == [20, 30, 6]
-    assert 20 * 6 + 30 * 3 + 6 * 1 == 216 == 6**3
+    tiles = {tuple(sorted(p)) for p in product(range(7), repeat=2)}
+    assert len(tiles) == 28 == comb(8, 2) == 7 + (49 - 7) // 2
     assert after((3, 5, 2, 6, 4, 1)) == (3, 5, 4, 1, 2, 6)
     seats = [p for p in permutations(range(1, 8)) if p[0] != 1 and p[-1] != 1]
     assert len(seats) == 3600 == factorial(7) - 2 * factorial(6)
