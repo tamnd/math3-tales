@@ -1,6 +1,5 @@
 """The pictures of D1 14.5, drawn from the paintings in sums.py."""
 from itertools import combinations
-from math import cos, pi, sin
 
 from sheet import BLUE, GREY, INK, Sheet, both
 from sums import HOOKS, THREE, TWO
@@ -10,20 +9,20 @@ LOOK = {'r': (RED, ''), 'b': (BLUE, '7 6'), 'p': (PURPLE, '1 7'), '': (GREY, '')
 TEXT = {
     'en': dict(
         spoon='{} spoonfuls', spoon1='1 spoonful', trap='a sum trap', twice='a trap with a second helping', none='no colour left', red5='red: 1 + 4 = 5', blue5='blue: 2 + 3 = 5',
-        rims=['red', 'blue', 'purple'], hook='hook', dist='{} hooks', who=['the botanist', 'the dentist', 'the engraver'], six='hooks 1 to 6', plate='plate', trio=['hooks 1, 2 and 6', 'distances 1, 4 and 5', 'plates 1, 4 and 5 are red'],
+        rims=['red', 'blue', 'purple'], hook='hook', dist='{} hooks', who=['the botanist', 'the dentist', 'the engraver'], trio='hooks {}, {} and {}', red='three red plates',
         road=[('Coloured plates', 'avoid a, b and a + b'), ('Two colours', 'four plates, not five'), ('Hang up the coats', 'distances are plates'),
               ('Force a trio', '6 or 17 guests'), ('Trio is a trap', 'a short and a short: a long'), ('Always an end', 'for each number of colours')],
         titles=['Plates 1, 3 and 4 with the same rim, and plates 1, 1 and 2 with the same rim', 'Plates 1 red, 2 blue, 3 blue, 4 red, and plate 5 without a colour',
                 'Thirteen plates with three kinds of rims, and bows between plates with the sum 14', 'Guests at the hooks 2, 6 and 9 with the distances 4, 3 and 7',
-                'Six guests at six hooks, and the red trio at 1, 2 and 6', 'Six steps from the plates to the hooks and back']),
+                'Six guests at six hooks, with the red trio 1, 2, 6 on the left and the red trio 1, 5, 6 on the right', 'Six steps from the plates to the hooks and back']),
     'vi': dict(
         spoon='{} thìa', spoon1='1 thìa', trap='một cái bẫy cộng', twice='bẫy của người xin thêm', none='không còn màu nào', red5='đỏ: 1 + 4 = 5', blue5='xanh: 2 + 3 = 5',
-        rims=['đỏ', 'xanh', 'tím'], hook='móc', dist='{} móc', who=['nhà thực vật học', 'ông nha sĩ', 'bà thợ khắc'], six='các móc từ 1 đến 6', plate='đĩa', trio=['móc 1, 2 và 6', 'khoảng cách 1, 4 và 5', 'các đĩa 1, 4 và 5 đều đỏ'],
+        rims=['đỏ', 'xanh', 'tím'], hook='móc', dist='{} móc', who=['nhà thực vật học', 'ông nha sĩ', 'bà thợ khắc'], trio='móc {}, {} và {}', red='ba đĩa đỏ',
         road=[('Đĩa có viền màu', 'tránh a, b và a + b'), ('Hai màu', 'bốn đĩa, không phải năm'), ('Treo áo lên móc', 'khoảng cách là số đĩa'),
               ('Buộc phải có bộ ba', '6 hoặc 17 khách'), ('Bộ ba là cái bẫy', 'ngắn cộng ngắn bằng dài'), ('Luôn phải dừng', 'với mọi số màu')],
         titles=['Các đĩa 1, 3 và 4 có viền giống nhau, và các đĩa 1, 1 và 2 có viền giống nhau', 'Đĩa 1 đỏ, đĩa 2 xanh, đĩa 3 xanh, đĩa 4 đỏ, và đĩa 5 chưa có màu',
                 'Mười ba đĩa với ba loại viền, và các đường cong nối hai đĩa có tổng 14', 'Các vị khách ở móc 2, 6 và 9, khoảng cách 4, 3 và 7',
-                'Sáu vị khách ở sáu móc, và bộ ba đỏ ở móc 1, 2 và 6', 'Sáu bước từ đĩa ra móc áo rồi trở lại']),
+                'Sáu vị khách ở sáu móc, bên trái là bộ ba đỏ 1, 2, 6, bên phải là bộ ba đỏ 1, 5, 6', 'Sáu bước từ đĩa ra móc áo rồi trở lại']),
 }
 
 
@@ -102,21 +101,26 @@ def hooks(t):
 
 
 def six(t):
-    s, rim = Sheet(700, 300), TWO | {5: 'r'}
-    at = {n: (220 + 108 * sin(2 * pi * (n - 1) / 6), 140 - 108 * cos(2 * pi * (n - 1) / 6)) for n in range(1, 7)}
-    s.poly([at[1], at[2], at[6]], fill=RED, opacity=.16)
-    for p, q in combinations(at, 2):
-        c, dash = LOOK[rim[q - p]]
-        s.line(*at[p], *at[q], c, 4.2 if {p, q} <= {1, 2, 6} else 1.6, dash)
-    for n, p in at.items():
-        s.dot(*p, INK, 15, n)
-    s.text(220, 286, t['six'], bold=True)
-    for i, word in enumerate(t['trio']):
-        s.text(410, 60 + 30 * i, word, at='start', bold=i == 0)
+    s, rim = Sheet(700, 360), TWO | {5: 'r'}
+    for x0, trio in ((50, (1, 2, 6)), (400, (1, 5, 6))):
+        at = {n: x0 + 50 * (n - 1) for n in range(1, 7)}
+        s.line(x0 - 26, 160, x0 + 276, 160, INK, 4)
+        for n, x in at.items():
+            s.path(f'M{x} 160 v12 a6 6 0 0 0 12 0', stroke=INK, width=2.5)
+            s.text(x, 198, n, INK if n in trio else GREY, bold=n in trio)
+        for p, q in combinations(trio, 2):
+            assert rim[q - p] == 'r'
+            r, high = (at[q] - at[p]) / 2, {1: 24, 4: 50, 5: 104}[q - p]
+            s.path(f'M{at[p]} 144 A{r} {high} 0 0 1 {at[q]} 144', stroke=RED, width=3.4)
+            s.text((at[p] + at[q]) / 2, 144 - high - 9, q - p, bold=True)
+        for n, x in at.items():
+            s.dot(x, 144, INK if n in trio else GREY, 12, n)
+        s.text(x0 + 125, 228, t['trio'].format(*trio), bold=True)
     for i, n in enumerate((1, 4, 5)):
-        plate(s, 440 + 90 * i, 184, n, rim[n], 26)
-    s.text(485, 192, '+', bold=True, size=22)
-    s.text(575, 192, '=', bold=True, size=22)
+        plate(s, 200 + 90 * i, 292, n, rim[n], 26)
+    s.text(245, 300, '+', bold=True, size=22)
+    s.text(335, 300, '=', bold=True, size=22)
+    s.text(430, 298, t['red'], at='start', bold=True)
     return s
 
 

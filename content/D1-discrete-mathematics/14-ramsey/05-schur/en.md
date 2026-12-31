@@ -17,7 +17,7 @@ How many plates, from 1 upwards, can be painted without a trap? Oliver took the 
 
 ## Two colours
 
-Oliver painted plate 1 red. Blue would have done just as well, since only the names would change. After that he had no choice any more.
+Oliver painted plate 1 red. Blue would have done just as well, since only the names would change. After that he had no choice any more. Plate 4 was settled before plate 3, so it stands before it in the table.
 
 | Plate | Rim | Because |
 |---:|---|---|
@@ -34,10 +34,10 @@ For four plates this works, and there is no other way, except that one may excha
 ::: {.verse}
 **The Painter's Complaint**
 
-| Plate one was red, so two was blue,
-|     For one and one make two.
-| And four was red, for two and two
-|     Make four, and they were blue.
+| He gave plate one a rim of red,
+|     And blue was left for two.
+| "No blue for me," plate number four said,
+|     "For two and two are blue."
 |
 | And three was blue, for three and one
 |     Make four, and four was red.
@@ -59,7 +59,7 @@ Plate 14 fits nowhere. For red there is $1+13$, for blue $2+12$, for purple $5+9
 
 ![Figure 3. Thirteen plates in three colours. Each bow joins two plates of one colour that hold 14 spoonfuls together, so plate 14 fits nowhere.](figs/03-en.svg)
 
-Here one cannot try all paintings any more, at least not for each number of colours. A reason is needed, and it was hanging in the hall.
+Nobody can try all paintings for each number of colours. A reason is needed, and it was hanging in the hall.
 
 ## The coat hooks
 
@@ -71,17 +71,17 @@ Each distance is a whole number, so it is the number of a plate. Now let the pla
 
 What does a trio mean now? It means three guests whose three lines have one colour. So the plates of their three distances have one colour, and two of these numbers add up to the third. That is a sum trap. If the two short distances are equal, it is a trap with a second helping, and for this reason we had to allow $a=b$ from the beginning.
 
-And trios are something that we can force. For two colours, six guests are enough. They hang their coats on the hooks 1 to 6. Their distances are 1 to 5, so we need the plates 1 to 5. The first tale finds a trio among the guests, and the trio is a sum trap among five plates. This is exactly what Oliver found with his brush.
+And trios are something that we can force. For two colours, six guests are enough. They hang their coats on the hooks 1 to 6. The plates are the distances between them, and no distance is larger than $6-1=5$. So five plates colour all lines of six guests. The first tale finds a trio among the guests, and the trio is a sum trap among the five plates. This is exactly what Oliver found with his brush.
 
-![Figure 5. Oliver tries red for plate 5. The six guests at the hooks 1 to 6 show him the trap: the trio at the hooks 1, 2 and 6 has the distances 1, 4 and 5.](figs/05-en.svg)
+![Figure 5. Oliver tries red for plate 5, and the six guests show him the trap twice. The trio at the hooks 1, 2 and 6 has the distances 1, 4 and 5. The trio at the hooks 1, 5 and 6 has the distances 4, 1 and 5. The other lines are left out.](figs/05-en.svg)
 
-For three colours, 17 guests are enough, by the third Thursday. They stand at the hooks 1 to 17, and their distances are 1 to 16. So 16 plates in three colours always have a sum trap, and no cleverness will ever reach plate 100. And because there is such a number of guests for each number of colours, there is an end for each number of colours. With ten colours one goes further, but not forever. This is the **theorem of Schur**.
+For three colours, 17 guests are enough, by the third Thursday. They stand at the hooks 1 to 17, and their distances are 1 to 16. So 16 plates in three colours always have a sum trap, and nobody will ever reach plate 100. And because there is such a number of guests for each number of colours, there is an end for each number of colours. With ten colours one goes further, but not forever. This is the **theorem of Schur**.
 
-Notice what has happened. Numbers have no friends, and nobody had asked them for a plan. Yet a sentence about dinner guests gave us a sentence about addition.
+So a sentence about dinner guests has given us a sentence about addition.
 
 ## What the guests do not know
 
-The guests say 5 for two colours, and that is the exact answer. For three colours they say 16. Is that exact as well? No. A small program has gone through all paintings without a trap. It found some for 13 plates and none for 14. The guests are too cautious here, because the plans that come from plates are special plans. The line between hooks 1 and 3 must have the same colour as the line between hooks 5 and 7.
+The guests say 5 for two colours, and that is the exact answer. For three colours they say 16. Is that exact as well? No. A small program has gone through all paintings without a trap. It found some for 13 plates and none for 14. The guests are too cautious here, because the plans that come from plates are special plans. The line between hooks 1 and 3 must have the same colour as the line between hooks 5 and 7, since both belong to plate 2. In the third tale there is a plan for 16 guests without a trio. That plan does not follow this rule, and no plan for 16 guests that comes from plates can avoid a trio.
 
 | Colours | Guests that force a trio | So a trap is sure with | In truth it is sure from |
 |---:|---:|---:|---|
@@ -104,11 +104,11 @@ When the paint was dry, Oliver was still offended. First the guests had always f
 
 > **Definition.** A set of positive whole numbers is **sum-free** if it never contains $a$, $b$ and $a+b$ together. Here $a=b$ is allowed.
 >
-> **Theorem (Schur).** Let $r$ be a number of colours, and let $N+1$ guests be enough to force a trio in $r$ colours. If the numbers $1,\dots,N$ are coloured with $r$ colours, there are $a$, $b$ and $a+b$ among them with one colour.
+> **Theorem (Schur).** Let $r$ be a number of colours, and let $N+1$ guests be enough to force a trio in $r$ colours. If the numbers $1,\dots,N$ are coloured with $r$ colours, there are $a$, $b$ and $a+b$ among them with one colour. (There is one guest more than there are numbers, because $N+1$ hooks in a row have only the distances 1 to $N$.)
 >
 > **Proof.** Take the points $1,\dots,N+1$ and give the line between $i$ and $j$ the colour of the number $|i-j|$, which lies between 1 and $N$. There is a trio $i<j<k$. Put $a=j-i$ and $b=k-j$. Then $a+b=k-i$, and these three numbers have one colour.
 >
-> **Values.** The largest $N$ without a trap is 1, 4 and 13 for one, two and three colours.
+> **Values.** One can paint at most 1, 4 and 13 plates without a trap, for one, two and three colours.
 
 How to read the signs: $|i-j|$ is the distance of the hooks $i$ and $j$, the larger number minus the smaller one. In other words the theorem says that the numbers $1,\dots,N$ cannot be divided into $r$ sum-free sets.
 
