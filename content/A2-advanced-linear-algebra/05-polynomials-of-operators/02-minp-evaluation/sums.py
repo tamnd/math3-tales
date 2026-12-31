@@ -1,68 +1,68 @@
-"""Check the numbers of tale 5.2: the trainer, the mistake of Oliver, the order of two recipes, the gauge and the puzzles."""
-I2 = [[1, 0], [0, 1]]
+"""The numbers of A2 5.2: the plate 2 1 over 1 2 in the place of x."""
 
 
-def mul(A, B):
-    return [[sum(a*b for a, b in zip(r, c, strict=False)) for c in zip(*B, strict=False)] for r in A]
+def mul(a, b):
+    return [[sum(u * v for u, v in zip(row, col)) for col in zip(*b)] for row in a]
 
 
-def comb(*parts):
-    """The sum of number times plate."""
-    n = len(parts[0][1])
-    return [[sum(c*P[i][j] for c, P in parts) for j in range(n)] for i in range(n)]
+def mix(*parts):
+    """The sum of k times plate for pairs (k, plate)."""
+    first = parts[0][1]
+    return [[sum(k * m[i][j] for k, m in parts) for j in range(len(first[0]))] for i in range(len(first))]
 
 
-def put(p, A):
-    """Put the plate A into the recipe p. The list p begins with the jar 1."""
-    n = len(A); one = [[int(i == j) for j in range(n)] for i in range(n)]
-    S, Q = [[0]*n for _ in range(n)], one
-    for c in p:
-        S, Q = comb((1, S), (c, Q)), mul(A, Q)
-    return S
+def one(n):
+    return [[int(i == j) for j in range(n)] for i in range(n)]
 
 
-def run(A, v, k):
-    out = [v]
-    for _ in range(k):
-        out.append([sum(a*x for a, x in zip(r, out[-1], strict=False)) for r in A])
+def go(a, v):
+    return [sum(p * q for p, q in zip(row, v)) for row in a]
+
+
+def recipe(p, a):
+    """p(a) for a list of coefficients, the constant first."""
+    out, power = mix((0, a)), one(len(a))
+    for k in p:
+        out, power = mix((1, out), (k, power)), mul(power, a)
     return out
 
 
-def mix(p, slips):
-    return [sum(c*s[i] for c, s in zip(p, slips, strict=False)) for i in range(len(slips[0]))]
+A, I = [[2, 1], [1, 2]], one(2)
+SQUARE = mul(A, A)
+SILENT = recipe([3, -4, 1], A)
+WRONG = [[SQUARE[i][j] - 4 * A[i][j] + 3 for j in range(2)] for i in range(2)]
+LESS_ONE, LESS_THREE = mix((1, A), (-1, I)), mix((1, A), (-3, I))
+READINGS = {v: [list(v), go(A, v), go(SQUARE, v)] for v in ((1, 0), (0, 1))}
+PUSH = [5, 1]
+STEP = go(LESS_ONE, PUSH)
+B = [[1, 1], [0, 1]]
+AB, BA = mul(A, B), mul(B, A)
+SWAP = recipe([1, -3, 1], A)
+R = [[0, -1, 0], [1, 0, 0], [0, 0, 1]]
+R_FLOOR, R_AXIS = recipe([1, 0, 1], R), recipe([-1, 1], R)
 
-
-M, WISH = [[1, 1], [1, 0]], [-1, 1, 0, 1]
-slips = run(M, [1, 0], 3)
-assert slips == [[1, 0], [1, 1], [2, 1], [3, 2]] and mix(WISH, slips) == [3, 3]
-# Oliver takes one off each dial
-both = lambda v: [a+b for a, b in zip(run(M, v, 3)[3], run(M, v, 1)[1], strict=False)]
-oliver = lambda v: [a-1 for a in both(v)]
-assert both([1, 0]) == [4, 3] and oliver([1, 0]) == [3, 2] and oliver([0, 0]) == [-1, -1]
-assert oliver([2, 0]) == [7, 5] != [6, 4] and mix(WISH, run(M, [2, 0], 3)) == [6, 6] and mix(WISH, run(M, [0, 0], 3)) == [0, 0]
-# the mixture is one plate, and it is three times the old one
-assert put(WISH, M) == [[3, 3], [3, 0]] == comb((3, M)) and mix(WISH, run(M, [0, 1], 3)) == [3, 0]
-assert mul(M, M) == comb((1, M), (1, I2)) and put([0, 0, 0, 1], M) == [[3, 2], [2, 1]]
-# two recipes one after the other, in both orders
-p, q = [1, 1], [-1, 1]
-a = mix(p, run(M, [1, 0], 1)); b = mix(q, run(M, [1, 0], 1))
-assert (a, mix(q, run(M, a, 1))) == ([2, 1], [1, 1]) and (b, mix(p, run(M, b, 1))) == ([0, 1], [1, 1]) and mix([-1, 0, 1], slips) == [1, 1]
-# the cracked gauge: slips 0 to 3, and the plate of Number Eight behind it
-gauge = [7, 1, -4, 0]
-assert sum(c*g for c, g in zip(WISH, gauge, strict=False)) == -6
-# an arrow with a number: put the number in
-S = [[2, 1], [1, 2]]
-P = put([1, -3, 1], S)
-val = lambda p, x: sum(c*x**k for k, c in enumerate(p))
-assert P == [[0, 1], [1, 0]] and (val([1, -3, 1], 3), val([1, -3, 1], 1)) == (1, -1)
-assert put([-2, 1], S) == P and (val([-2, 1], 3), val([-2, 1], 1)) == (1, -1)
-# puzzles
-B = [[1, 1], [0, 2]]
-assert put([0, -3, 1], B) == mul(B, comb((1, B), (-3, I2))) == [[-2, 0], [0, -2]]
-Z = [[0, 1], [0, 0]]
-assert mul(comb((1, M), (1, Z)), comb((1, M), (-1, Z))) != comb((1, mul(M, M)), (-1, mul(Z, Z)))
-# x^3 + x - 1 = (x + 1)(x^2 - x - 1) + 3x, and x^2 - x - 1 is nought on the plate
-assert put([-1, -1, 1], M) == [[0, 0], [0, 0]]
-assert all(x**3+x-1 == (x+1)*(x*x-x-1)+3*x for x in range(9))
-assert put([-1, 0, 0, 0, 1], M) == comb((3, M), (1, I2)) == [[4, 3], [3, 1]] or put([0, 0, 0, 0, 1], M) == [[5, 3], [3, 2]]
-print('5.2 ok')
+if __name__ == '__main__':
+    zero = [[0, 0], [0, 0]]
+    assert SQUARE == [[5, 4], [4, 5]] and SILENT == zero and WRONG == [[0, 3], [3, 0]]
+    assert LESS_ONE == [[1, 1], [1, 1]] and LESS_THREE == [[-1, 1], [1, -1]]
+    assert mul(LESS_ONE, LESS_THREE) == mul(LESS_THREE, LESS_ONE) == zero
+    assert READINGS == {(1, 0): [[1, 0], [2, 1], [5, 4]], (0, 1): [[0, 1], [1, 2], [4, 5]]}
+    for r in READINGS.values():
+        assert [r[2][i] - 4 * r[1][i] + 3 * r[0][i] for i in range(2)] == [0, 0]
+    assert go(A, PUSH) == [11, 7] and STEP == [6, 6] and go(LESS_THREE, STEP) == [0, 0]
+    assert AB == [[2, 3], [1, 3]] and BA == [[3, 3], [1, 2]]
+    plus, minus = mix((1, A), (1, B)), mix((1, A), (-1, B))
+    assert mul(plus, minus) != mix((1, SQUARE), (-1, mul(B, B)))
+    assert SWAP == [[0, 1], [1, 0]] and 9 - 9 + 1 == 1 and 1 - 3 + 1 == -1
+    assert go(A, [1, 1]) == [3, 3] and go(A, [1, -1]) == [1, -1]
+    assert go(SWAP, [1, 1]) == [1, 1] and go(SWAP, [1, -1]) == [-1, 1]
+    assert R_FLOOR == [[0, 0, 0], [0, 0, 0], [0, 0, 2]] and R_AXIS == [[-1, -1, 0], [1, -1, 0], [0, 0, 0]]
+    assert mul(R_FLOOR, R_AXIS) == mix((0, R))
+    for p in ([1, 0, 1], [-1, 1], [2, 5, -1, 3]):
+        assert mul(recipe(p, R), R) == mul(R, recipe(p, R))
+    # the questions
+    assert recipe([2, 0, 1], A) == [[7, 4], [4, 7]] and 9 + 2 == 11 and 1 + 2 == 3
+    assert go([[7, 4], [4, 7]], [1, 1]) == [11, 11] and go([[7, 4], [4, 7]], [1, -1]) == [3, -3]
+    d = [[0, 1, 0], [0, 0, 2], [0, 0, 0]]  # the derivative of a + bx + cx^2
+    assert recipe([0, 0, 0, 1], d) == mix((0, d)) and recipe([0, 0, 1], d) == [[0, 0, 2], [0, 0, 0], [0, 0, 0]]
+    print('ok')
