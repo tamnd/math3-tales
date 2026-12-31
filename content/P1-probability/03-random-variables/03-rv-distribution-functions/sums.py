@@ -40,6 +40,8 @@ if __name__ == '__main__':
     grid = [Fraction(i, 20) for i in range(-40, 101)]
     assert all(F(a) <= F(b) for a, b in zip(grid, grid[1:], strict=False))
     assert all(abs(F(Fraction(1, n)) - F(0)) == Fraction(1, 4 * n) for n in (1, 2, 3)) and F(Fraction(-1, 1000)) == 0
+    # the full dot: one hour, half an hour and one minute after 4.10
+    assert [F(h) - F(0) for h in (1, Fraction(1, 2), Fraction(1, 60))] == [QUARTER, Fraction(1, 8), Fraction(1, 240)]
     # the second way: 40000 ships from a fixed start
     rng = Random(33)
     ships = [0.0 if rng.random() < .25 else 3 * rng.random() for _ in range(40000)]
