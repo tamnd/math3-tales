@@ -55,37 +55,41 @@ This is the sense in which the conditional expectation is the best guess. No rul
 
 ## The shadow
 
-A sum of squares, and a line without cross products. Alice had seen that before, in the volume of linear algebra, where a lamp shone straight down on a table (A1, Chapters 10 and 11). There the squares of the sides added up because of a right angle. Where is the right angle in an orchard?
+A sum of squares, and a line without cross products. Alice knew that from triangles. There the squares of the two short sides add up to the square of the long one, and the reason is a right angle. Where is the right angle in an orchard?
 
-Take an orchard so small that one can draw it. Two trees stand on sand and give $1$ and $3$ baskets, one stands on clay and gives $4$. Write the three numbers as a list, $(1,3,4)$. A list of three numbers is a point in space. A card also makes a list, but not every list. It cannot tell the two sand trees apart, so it says the same number twice, $(a,a,b)$. All these points together fill a plane, and the point of the trees lies beside it.
+Take an orchard so small that one can draw it. Two trees stand on sand and give $1$ and $3$ baskets, one stands on clay and gives $4$. Write the three numbers as a list, $(1,3,4)$. A list of three numbers is a point in space. A card also makes a list, but not every list. It cannot tell the two sand trees apart, so it says the same number twice, $(a,a,b)$. All these points together fill a plane, and the point of the trees lies off it.
 
-The mean square of the miss is the square of the distance between the two points, divided by three. The best card is the point of the plane that lies nearest to the trees. From the lamp we know how to find it. One goes to the plane at a right angle and arrives at the shadow. Here the shadow must be $(2,2,4)$, the means of the two soils.
+The mean square of the miss is the square of the distance between the two points, divided by three. So the best card is the point of the plane that lies nearest to the trees. Think of the plane as a floor, and of a lamp that shines straight down on it. The trees hang in the air, and their shadow lies right below them. From any other card one can go along the floor to the shadow and then straight up. These two ways meet at a right angle, so the direct way is the long side of a right triangle, and it is longer than the climb alone. The nearest point is the shadow. Here it must be $(2,2,4)$, the means of the two soils.
 
-![Figure 4. The point of the trees and its shadow on the plane of the cards. The orange way meets the plane at a right angle.](figs/04-en.svg)
+![Figure 4. The plane of the cards, drawn as a floor. Each crossing is a card with whole numbers. Beside the three ways stand the squares of their lengths.](figs/04-en.svg)
 
-Is the angle right? What is left between the trees and the shadow is $(1,3,4)-(2,2,4)=(-1,1,0)$. For lists we tested a right angle by multiplying place by place and adding up. The plane has the directions $(1,1,0)$ and $(0,0,1)$. With the first one we get $-1+1+0=0$, with the second $0$. So "the misses inside each soil cancel" and "the rest stands at a right angle to the plane" are the same sentence. Another card, $(1,1,5)$, has the square distance $0+4+1=5$ from the trees. On the way over the shadow it is $2+3$, as Pythagoras wants it.
+Do the numbers agree? Take the other card $(1,1,5)$. Its square distance from the trees is $0+4+1=5$. From the shadow to the trees it is $1+1+0=2$, from the card to the shadow $1+1+1=3$. And $5=2+3$, as Pythagoras wants it.
 
-Nothing is different with twenty trees, only the drawing fails. The book is one list with twenty places. The cards form a flat piece with three free directions, one for each soil, and the shadow of the book on it is the card $2$, $5$, $7$. Oliver's rules with one number for all trees lie on a line inside this flat piece, and the shadow of the book on that line is $4$. The three points make a right triangle.
+That is no accident of this card. The climb is $(1,3,4)-(2,2,4)=(-1,1,0)$, the misses of the three trees. A way along the floor has the form $(s,s,t)$, since the two sand trees always get the same number. If one adds the two ways and squares, the cross products are $-s+s+0=0$. So "the misses inside each soil cancel" and "the climb stands at a right angle to the floor" are the same sentence.
+
+With twenty trees nobody can draw it any more, but one calculates in the same way. The book is one list with twenty places. The cards are lists too, but with only three free numbers, one for each soil. The shadow of the book on them is the card $2$, $5$, $7$.
+
+Oliver has only one free number, the same for all trees. The nearest of these cards is $4$, $4$, $4$. The book, the weaver's card and Oliver's card are the corners of a right triangle.
 
 ![Figure 5. Pythagoras in the orchard. Beside the sides stand the mean squares, for the long side 5.5 and for the short ones 4.5 and 1.](figs/05-en.svg)
 
-That is the $5.5=4.5+1$ of the last tale. And if one throws the shadow of the book first on the flat piece of the cards and then from there on the line, one arrives at the same $4$ as with one throw. This is the tower rule of the third tale.
+That is the $5.5=4.5+1$ of the last tale. And if one throws the shadow of the book first on all the cards and then from there on Oliver's, one arrives at the same $4$ as with one throw. This is the tower rule of the third tale.
 
-The straight line of Chapter 7 fits in here as well. If $X$ is a number and one allows only rules of the form $a+bX$, one looks for the shadow on a smaller flat piece. It is the best line. The conditional expectation is the shadow on the large one, on which each rule lies, straight or not. It can only be nearer or equally near.
+The straight line that Chapter 7 laid through a cloud of points fits in here as well. If $X$ is a number and one allows only rules of the form $a+bX$, the nearest of them is that line. The conditional expectation is the nearest of all rules, straight or bent. So it lies nearer than the line, or just as near.
 
 ## Best at what?
 
 The buyer nodded and asked two more questions. Does the weaver's card always win? In a single autumn it need not. If he draws the loam tree with nine baskets, his own card with the $9$ is perfect. The weaver's card is best for the mean over all draws.
 
-And what if he takes off the size of the miss and not its square? Suppose three trees on one soil gave $1$, $1$ and $10$ baskets. The mean is $4$, and it misses by $3+3+6=12$ baskets altogether. The guess $1$, the middle one of the three numbers, misses by $0+0+9=9$.
+And what if he takes off the size of the miss and not its square? Suppose three trees on one soil gave $1$, $1$ and $10$ baskets. The mean is $4$, and the squares of its misses add up to $9+9+36=54$. The guess $1$, the middle one of the three numbers, gets $0+0+81=81$. For squares the $4$ is better. But the sizes of the misses add up to $3+3+6=12$ for the $4$ and only to $0+0+9=9$ for the $1$.
 
 ![Figure 6. Three trees, two guesses, two ways to pay. The way of paying decides which guess is better.](figs/06-en.svg)
 
-So "best" belongs to the square. Whoever pays for sizes should ask for the number in the middle, the median. For squares there is a good reason besides the easy calculation: a large miss is often much worse than two small ones, and with squares it also costs much more.
+So "best" belongs to the square. Whoever pays for sizes should ask for the number in the middle, the median. A guess that moves up from the middle comes nearer to the trees above it, but it leaves at least as many trees behind. The buyer had a reason for his squares. For ten misses of one basket he takes off $10$ coins, since he can live with them. For one miss of ten baskets he takes off $100$, since on that day his cart comes home empty.
 
-There is one more thing that the weaver's card does not promise. Somebody who knows the tree beside the well can write a line of its own for it and lose less. That does not contradict anything. He sees more than the soil, and his flat piece has one more direction.
+There is one more thing that the weaver's card does not promise. Somebody who knows the tree beside the well can write a line of its own for it and lose less. He sees more than the soil, and he has one more free number.
 
-Whoever cleans the noise out of a telephone call works with this shadow. The telephone knows only what the microphone has heard, voice and street together. Among all rules that turn this into a voice it looks for the one with the smallest mean square of the miss, and the best one there is is a conditional expectation.
+A telephone that cleans the noise out of a call looks for this shadow too. It knows only what the microphone has heard, voice and street together. Of all rules that turn this into a voice, the one with the smallest mean square of the miss is a conditional expectation. A real telephone only comes near to it.
 
 ## The road so far
 
@@ -94,20 +98,20 @@ Whoever cleans the noise out of a telephone call works with this shadow. The tel
 ::: {.verse}
 **The Shadow**
 
-| The book has put a point up high
-| That no card ever meets.
-| The cards lie flat beneath the sky
-| Like twenty ironed sheets.
+| The twenty trees are up in space,
+| One point, and out of reach.
+| The cards below it have their place,
+| One point of floor for each.
 |
-| The lamp shines down, the shadow lands,
-| And there one card is found.
-| From where each other card now stands
-| The way is longer round:
+| The lamp above it throws its light,
+| The shadow marks the floor.
+| The card right there pays for the height,
+| And it pays nothing more.
 |
-| Along the floor it has to go
-| To where the shadow lies,
-| And then the climb from there below
-| Is for all cards one size.
+| A card that lies some steps away
+| Pays for this height as well,
+| And squares the steps it has to pay
+| From where the shadow fell.
 :::
 
 The buyer signed for the weaver's card. On the way out he drank from the tap of the rain barrel behind the shed. The barrel has a lid, and only its upper half has a window of glass. "Today I can see the water", he said, "and on other days I see that I cannot see it. What does your card say then?" There were no soils here to give a row to, and a slice did not seem to fit either.
@@ -121,7 +125,7 @@ The buyer signed for the weaver's card. On the way out he drank from the tap of 
 > **Right angle.** For each such rule $h$
 > $$E[(Y-g(X))\,h(X)]=0$$
 
-Here $E[UV]$ plays the part that the product of two lists played for the trees. Two random variables stand at a right angle if $E[UV]=0$, and $E[U^2]$ is the square of a length. The second line follows from the third tale. Once $X$ is known, $h(X)$ is a fixed number and may be taken out, and the mean of $Y-g(X)$ is $0$. The first line is the square of $(Y-g(X))+(g(X)-h(X))$. In its cross product stands the rule $g-h$, and so it is $0$ by the second line. Nothing here needs a table. It holds for densities as well, where no space with finitely many directions would be enough.
+Here $E[UV]$ plays the part that the product of two lists played for the trees. Two random variables stand at a right angle if $E[UV]=0$, and $E[U^2]$ is the square of a length. The second line follows from the third tale. Once $X$ is known, $h(X)$ is a fixed number and may be taken out, and the mean of $Y-g(X)$ is $0$. The first line is the square of $(Y-g(X))+(g(X)-h(X))$. In its cross product stands the rule $g-h$, and so it is $0$ by the second line. Nothing here needs a table. It holds for densities as well, where a rule has infinitely many free numbers.
 
 ## Alice's notebook
 
@@ -131,7 +135,7 @@ Here $E[UV]$ plays the part that the product of two lists played for the trees. 
 | One soil | A curve with its bottom at 7 | The mean is the best single number |
 | The extra price | 1, and the distance of the cards on top | How much a wrong rule costs |
 | The shadow | A lamp over the plane of the cards | The best guess is the nearest point |
-| Right angle | The rest $(-1,1,0)$ | How to test that a guess is the best |
+| Right angle | The climb $(-1,1,0)$ | How to test that a guess is the best |
 | Another way to pay | 1, 1 and 10 | With sizes the middle number wins |
 
 ## Think about it
@@ -141,7 +145,7 @@ Here $E[UV]$ plays the part that the product of two lists played for the trees. 
 3. A forecaster knows the temperature of today and guesses the one of tomorrow with the best rule. His neighbour knows today's temperature and today's wind. Can the neighbour's best rule be worse?
 
 ::: {.answers}
-**Answers.** 1. The mean is $5$, and the squares $9$, $1$ and $16$ have the mean $26/3\approx8.67$. The guess $6$ lies $1$ from the mean, so its mean square is $26/3+1=29/3\approx9.67$. 2. The shadow is the mean of all, $8/3$ in each place. The rest is $(-\tfrac53,\tfrac13,\tfrac43)$, and with the direction $(1,1,1)$ it gives $-\tfrac53+\tfrac13+\tfrac43=0$. 3. Not if one measures by the mean square. The neighbour may simply forget the wind, so each rule of the forecaster is one of his rules too. On a single day he can still be further off.
+**Answers.** 1. The mean is $5$, and the squares $9$, $1$ and $16$ have the mean $26/3\approx8.67$. The guess $6$ lies $1$ from the mean, so its mean square is $26/3+1=29/3\approx9.67$. 2. The shadow is the mean of all, $8/3$ in each place. The climb is $(-\tfrac53,\tfrac13,\tfrac43)$, a way along these cards has the form $(s,s,s)$, and the products add up to $s\,(-\tfrac53+\tfrac13+\tfrac43)=0$. 3. Not if one measures by the mean square. The neighbour may simply forget the wind, so each rule of the forecaster is one of his rules too. On a single day he can still be further off.
 :::
 
 ## History notes

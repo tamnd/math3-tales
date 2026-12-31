@@ -55,6 +55,9 @@ if __name__ == '__main__':
     assert F(sum(card), 20) == 4
     # another way to pay: the size of the miss. For 1, 1, 10 the middle number beats the mean
     assert sum(abs(y - 4) for y in (1, 1, 10)) == 12 and sum(abs(y - 1) for y in (1, 1, 10)) == 9 and F(12, 3) == 4
+    assert sum((y - 4) ** 2 for y in (1, 1, 10)) == 54 and sum((y - 1) ** 2 for y in (1, 1, 10)) == 81
+    # a way along the floor has the form (s, s, t), and its products with the climb cancel
+    assert all(dot((-1, 1, 0), (s, s, u)) == 0 for s in range(-5, 6) for u in range(-5, 6))
     # a card with a line for the tree beside the well
     rest_sand = TREES['sand'][:-1]
     assert sum(rest_sand) == 16 and F(16, 9) < 2

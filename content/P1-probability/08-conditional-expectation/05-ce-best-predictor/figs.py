@@ -7,24 +7,24 @@ GREEN = '#5b8a3c'
 GROUND = {'sand': '#ecd9a0', 'clay': '#d9a587', 'loam': '#b79b7c'}
 TEXT = {
     'en': dict(soil=dict(sand='sand', clay='clay', loam='loam'), who=['Oliver', 'the cook', 'the buyer', 'the gardener', 'the weaver'], price='20 coins minus the square of the miss', guess='guess for the loam',
-               cost='mean square of the miss', bottom='2 is left', trees='the trees: (1, 3, 4)', shadow='the shadow: (2, 2, 4)', other='another card: (1, 1, 5)', plane='all cards (a, a, b)', left='what is left, 1',
-               base='between the soils, 4.5', whole='all, 5.5', four='every tree 4', card='the card 2, 5, 7', book='the book', first='tree 1', second='tree 2', third='tree 3', squares='squares: the 4 is better', sizes='sizes: the 1 is better',
+               cost='mean square of the miss', bottom='2 is left', trees='the trees (1, 3, 4)', shadow='the shadow (2, 2, 4)', other='the card (1, 1, 5)', plane='all cards (a, a, b)', left='inside the soils, 1',
+               base='between the soils, 4.5', whole='all, 5.5', four='the card 4, 4, 4', card='the card 2, 5, 7', book='the book', first='a, for sand', second='b, for clay', squares='squares: the 4 is better', sizes='sizes: the 1 is better',
                sum='sum {}', cards=['4, 4, 4', '3, 5, 8', '1, 6, 9', '2, 6, 7', '2, 5, 7'], road=[('Five cards', 'who loses least?'), ('One soil', 'the mean is the bottom'), ('All soils', '1 and something more'), ('The shadow', 'a right angle'), ('Pythagoras', '5.5 = 4.5 + 1'), ('Best for what?', 'squares, and only the soil')],
                titles=['Five cards with guesses for sand, clay and loam: Oliver 4, 4, 4, the cook 3, 5, 8, the buyer 1, 6, 9, the gardener 2, 6, 7, the weaver 2, 5, 7',
                        'A curve over the guess for the loam. It is lowest at 7, where the mean square of the miss is 2, and one step to each side it is 3',
                        'Five bars. Each has a part of the length 1, and behind it an extra part of 4.5, 0.75, 1.75, 0.25 and 0',
-                       'A plane that holds all cards. The point of the trees stands beside it, and the shortest way to the plane meets it at a right angle in the shadow',
+                       'The plane of the cards as a floor with crossing lines. The point of the trees hangs above the card 2, 2, 4, its shadow. The climb has the square 2, the way along the floor to the card 1, 1, 5 the square 3, the direct way the square 5',
                        'A right triangle. The two short sides have the squares 4.5 and 1, the long side has the square 5.5',
                        'The numbers 1, 1 and 10 with two guesses, 4 and 1. With squares the sums are 54 and 81, with the sizes 12 and 9',
                        'The road of the tale in six steps, from five cards to the question what best means']),
-    'vi': dict(soil=dict(sand='đất cát', clay='đất sét', loam='đất thịt'), who=['Oliver', 'bà bếp', 'người mua', 'bác làm vườn', 'bà đan giỏ'], price='20 xu trừ đi bình phương chỗ sai', guess='số đoán cho đất thịt',
-               cost='trung bình bình phương chỗ sai', bottom='còn lại 2', trees='các cây: (1; 3; 4)', shadow='cái bóng: (2; 2; 4)', other='tấm thẻ khác: (1; 1; 5)', plane='mọi tấm thẻ (a; a; b)', left='phần còn lại, 1',
-               base='giữa các loại đất, 4,5', whole='tất cả, 5,5', four='cây nào cũng 4', card='tấm thẻ 2, 5, 7', book='cuốn sổ', first='cây 1', second='cây 2', third='cây 3', squares='bình phương: số 4 tốt hơn', sizes='độ lớn: số 1 tốt hơn',
-               sum='tổng {}', cards=['4; 4; 4', '3; 5; 8', '1; 6; 9', '2; 6; 7', '2; 5; 7'], road=[('Năm tấm thẻ', 'ai mất ít nhất?'), ('Một loại đất', 'đáy nằm ở trung bình'), ('Mọi loại đất', '1 và một phần thêm'), ('Cái bóng', 'một góc vuông'), ('Pythagoras', '5,5 = 4,5 + 1'), ('Tốt nhất về mặt nào?', 'bình phương, chỉ biết đất')],
+    'vi': dict(soil=dict(sand='đất cát', clay='đất sét', loam='đất thịt'), who=['Oliver', 'bà bếp', 'người mua', 'bác làm vườn', 'bà đan giỏ'], price='20 xu trừ đi bình phương sai số', guess='số đoán cho đất thịt',
+               cost='sai số bình phương trung bình', bottom='còn lại 2', trees='các cây (1; 3; 4)', shadow='cái bóng (2; 2; 4)', other='tấm thẻ (1; 1; 5)', plane='mọi tấm thẻ (a; a; b)', left='trong từng loại đất, 1',
+               base='giữa các loại đất, 4,5', whole='tất cả, 5,5', four='tấm thẻ 4, 4, 4', card='tấm thẻ 2, 5, 7', book='cuốn sổ', first='a, cho đất cát', second='b, cho đất sét', squares='bình phương: số 4 tốt hơn', sizes='độ lớn: số 1 tốt hơn',
+               sum='tổng {}', cards=['4, 4, 4', '3, 5, 8', '1, 6, 9', '2, 6, 7', '2, 5, 7'], road=[('Năm tấm thẻ', 'ai mất ít nhất?'), ('Một loại đất', 'đáy nằm ở trung bình'), ('Mọi loại đất', '1 và một phần thêm'), ('Cái bóng', 'một góc vuông'), ('Pythagoras', '5,5 = 4,5 + 1'), ('Tốt nhất về mặt nào?', 'bình phương, chỉ biết đất')],
                titles=['Năm tấm thẻ đoán cho đất cát, đất sét và đất thịt: Oliver 4, 4, 4, bà bếp 3, 5, 8, người mua 1, 6, 9, bác làm vườn 2, 6, 7, bà đan giỏ 2, 5, 7',
-                       'Đường cong theo số đoán cho đất thịt. Chỗ thấp nhất ở 7, tại đó trung bình của bình phương chỗ sai là 2, lệch sang mỗi bên một bước thì là 3',
+                       'Đường cong theo số đoán cho đất thịt. Chỗ thấp nhất ở 7, tại đó sai số bình phương trung bình là 2, lệch sang mỗi bên một bước thì là 3',
                        'Năm thanh. Thanh nào cũng có một phần dài 1, sau đó là phần thêm 4,5, 0,75, 1,75, 0,25 và 0',
-                       'Một mặt phẳng chứa mọi tấm thẻ. Điểm của các cây nằm bên ngoài, đường ngắn nhất đến mặt phẳng gặp nó vuông góc tại cái bóng',
+                       'Mặt phẳng các tấm thẻ vẽ như mặt sàn có kẻ ô. Điểm của các cây lơ lửng trên tấm thẻ 2, 2, 4, cái bóng của nó. Đoạn leo có bình phương 2, đoạn dọc sàn đến tấm thẻ 1, 1, 5 có bình phương 3, đường đi thẳng có bình phương 5',
                        'Một tam giác vuông. Hai cạnh góc vuông có bình phương 4,5 và 1, cạnh huyền có bình phương 5,5',
                        'Các số 1, 1 và 10 với hai số đoán là 4 và 1. Tính bình phương thì tổng là 54 và 81, tính độ lớn thì tổng là 12 và 9',
                        'Sáu bước của câu chuyện, từ năm tấm thẻ đến câu hỏi tốt nhất nghĩa là gì']),
@@ -36,7 +36,7 @@ def cards(t, num):
     for k, (who, card) in enumerate(zip(t['who'], CARDS, strict=True)):
         x = 14 + 106 * k
         s.rect(x, 40, 98, 160, '#fffdf5', INK, 1.5, r=8)
-        s.text(x + 49, 28, who, size=15, bold=True)
+        s.text(x + 49, 28, who, size=13, bold=True)
         for i, (soil, c) in enumerate(zip(SOILS, card, strict=True)):
             s.rect(x + 8, 50 + 49 * i, 82, 41, GROUND[soil], r=5)
             s.text(x + 14, 75 + 49 * i, t['soil'][soil], at='start', size=14)
@@ -89,37 +89,47 @@ def bars(t, num):
 
 
 def shadow(t, num):
-    s = Sheet(700, 430)
+    s = Sheet(700, 302)
+    u = 80                                                         # one unit of length along the floor and straight up
 
-    def p(a, b, c):                                                # the three trees as three directions: to the front, to the right, up
-        return 170 - 30 * a + 84 * b, 236 + 30 * a + 12 * b - 42 * c
-    o = p(0, 0, 0)
-    for end, name, dx, dy in (((3.6, 0, 0), t['first'], 0, 18), ((0, 5.4, 0), t['second'], 0, 22), ((0, 0, 5.3), t['third'], -30, 14)):
-        s.arrow(*o, *p(*end), GREY, 1.6, head=8)
-        s.text(p(*end)[0] + dx, p(*end)[1] + dy, name, GREY, size=15)
-    s.poly([p(0, 0, 0), p(3.7, 3.7, 0), p(3.7, 3.7, 5), p(0, 0, 5)], BLUE, BLUE, 1.2, opacity=.15)
+    def p(x, y, z):                                                # a list of three numbers; the cards (a, a, b) lie on the floor
+        a, up = (x + y) / 2, (y - x) / 2 ** .5
+        return 196 + u * 2 ** .5 * a - 34 * (z - 2), 112 + 32 * (z - 2) - u * up
+    edge = [p(0, 0, 2), p(4, 4, 2), p(4, 4, 6), p(0, 0, 6)]
+    s.poly(edge, BLUE, BLUE, 1.2, opacity=.15)
+    for k in range(5):
+        s.line(*p(k, k, 2), *p(k, k, 6), GREY, 1)
+        s.line(*p(0, 0, 2 + k), *p(4, 4, 2 + k), GREY, 1)
+        s.text(p(k, k, 6)[0] - 6, p(k, k, 6)[1] + 20, k, GREY, size=14)
+        s.text(p(4, 4, 2 + k)[0] + 14, p(4, 4, 2 + k)[1] + 5, 2 + k, GREY, at='start', size=14)
+    s.text(p(2, 2, 6)[0], p(2, 2, 6)[1] + 42, t['first'], GREY, size=15)
+    s.text(p(4, 4, 5)[0] + 34, p(4, 4, 5)[1] + 5, t['second'], GREY, at='start', size=15)
     a, b, c = p(1, 3, 4), p(2, 2, 4), p(1, 1, 5)
+    s.poly([a, b, c], '#fff', opacity=.45)
     s.line(*a, *b, ORANGE, 4)
     s.line(*b, *c, BLUE, 3)
     s.line(*a, *c, INK, 2, '7 5')
-    q = [p(2 - .22, 2 + .22, 4), p(2 - .22, 2 + .22, 4 - .35), p(2, 2, 4 - .35)]
-    s.poly([b, *q], stroke=INK, width=1.4)
+    h = ((c[0] - b[0]) * .12, (c[1] - b[1]) * .12)
+    s.poly([(b[0], b[1] - 16), (b[0] + h[0], b[1] - 16 + h[1]), (b[0] + h[0], b[1] + h[1]), b], stroke=INK, width=1.4)
     s.dot(*a, ORANGE, 8)
     s.dot(*b, BLUE, 8)
     s.dot(*c, INK, 6)
-    s.text(a[0] + 14, a[1] + 2, t['trees'], ORANGE, at='start', bold=True)
-    s.text(b[0] - 8, b[1] + 40, t['shadow'], BLUE, bold=True)
-    s.text(c[0], c[1] - 14, t['other'], INK, at='start', size=15)
-    s.text(p(3.7, 3.7, 0)[0] + 10, p(3.7, 3.7, 0)[1] - 24, t['plane'], BLUE, at='start', size=15)
+    s.text(a[0] + 14, a[1] + 4, t['trees'], ORANGE, at='start', bold=True)
+    s.text(b[0] + 14, b[1] + 22, t['shadow'], BLUE, at='start', bold=True)
+    s.text(c[0] - 6, c[1] + 24, t['other'], INK, size=15, bold=True)
+    s.text(a[0] + 12, (a[1] + b[1]) / 2 + 6, 2, ORANGE, at='start', bold=True)
+    s.text((b[0] + c[0]) / 2 + 4, (b[1] + c[1]) / 2 + 20, 3, BLUE, bold=True)
+    s.text((a[0] + c[0]) / 2 - 12, (a[1] + c[1]) / 2 - 4, 5, INK, at='end', bold=True)
+    s.text(p(4, 4, 2)[0], p(4, 4, 2)[1] - 12, t['plane'], BLUE, at='end', size=15)
     return s
 
 
 def triangle(t, num):
     s = Sheet(700, 320)
     u = 150
-    a, b = (120, 236), (120 + u * 4.5 ** .5, 236)
+    a, b = (140, 236), (140 + u * 4.5 ** .5, 236)
     c = (b[0], 236 - u)
-    s.poly([(40, 282), (600, 282), (670, 200), (110, 200)], BLUE, opacity=.12)
+    s.poly([(10, 290), (610, 290), (680, 200), (80, 200)], BLUE, opacity=.12)
     s.line(*a, *b, BLUE, 4)
     s.line(*b, *c, ORANGE, 4)
     s.line(*a, *c, INK, 3)
