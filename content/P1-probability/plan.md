@@ -157,9 +157,9 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 8.1 | One Mean for Each Soil | Mỗi loại đất một trung bình | They sort the trees by soil and take the mean in each group. From the means comes the mean of all |
 | 8.2 | A Slice through the Cloud | Một lát cắt qua đám mây | The blossom weighs exactly 3.2 grams. No tree has exactly that, and they cut a slice all the same |
 | 8.3 | A Guess That Is Itself a Chance | Phỏng đoán cũng là may rủi | Before one looks at the soil, the best guess is not yet a number. It is a rule that waits for the soil |
-| 8.4 | Between the Soils and inside Them | Giữa các loại đất và bên trong | Part of the spread comes from the soils and part from the trees. The two parts add up exactly |
+| 8.4 | Between the Soils and inside Them | Giữa các loại đất và trong từng loại | Part of the spread comes from the soils and part from the trees. The two parts add up exactly |
 | 8.5 | The Buyer Pays for Squares | Người mua trả theo bình phương | They try other rules, and each loses. The best guess is a shadow, as in A1 |
-| 8.6 | The Mean of What You May See | Trung bình của điều được thấy | Now one may only ask certain questions. The best guess is the one that agrees with all sums that these questions can see |
+| 8.6 | The Mean of What You May See | Trung bình theo những gì nhìn thấy | Now one may only ask certain questions. The best guess is the one that agrees with all sums that these questions can see |
 | 8.7 | Nobody Knows How Many Baskets | Chẳng ai biết bao nhiêu giỏ | A sum with an unknown number of terms. The mean number times the mean basket is right, if nobody stops because he has seen the next basket |
 
 ### Chapter 9: The Cupboard with Two Dice | Chiếc tủ hai con xúc xắc
