@@ -5,7 +5,7 @@ quote: "I have locked the piano, as you wished. It would like to know what it ha
 by: "Kennax, on the back of a slip"
 ---
 
-In the Kingdom of Why a gate opens for a good reason and for nothing else. Only in Twelve Door Street are the doors so old-fashioned that they want a key as well. The street has six doors on each side, numbered from $1$ to $12$, and at its corner stands the shop of Kennax the locksmith. Her hands are black up to the wrists. Behind her belt she carries three files, a coarse one, a middle one and a fine one, and she scratches her head with the fine one when she thinks.
+In the Kingdom of Why a gate opens for a good reason and for nothing else. Only in Twelve Door Street are the doors so old-fashioned that they want a key as well. The street has six doors on each side, numbered from $1$ to $12$, and at its corner stands the shop of Kennax the locksmith. Her hands are black up to the wrists. Behind her belt she carries three files, and when she thinks she scratches her head with the finest one.
 
 Alice and Oliver had come to help her for a week. On Monday at noon she wanted to know which doors were locked, because the open ones had to be locked before the night. So she gave them a stack of printed slips. When she was young she had ordered twelve different slips, one for each door, and it had cost her a fortune. Then she saw that all twelve were the same from the third word on. Since that day she has had only one kind printed, and there is a hole at the front.
 
@@ -34,19 +34,19 @@ A hole is hard to read aloud, so one gives it a letter. The slip becomes *door $
 
 ## What may go into the hole
 
-Oliver had a sharp pencil and a large supply of slips. When the twelve doors were done he had not even begun to enjoy himself. So he wrote that the piano was not locked, and the jam cupboard, and the hen house, and so on through the whole neighbourhood. He tried each lid and each handle first, and it was all perfectly true. He finished with *Sunday is locked*, looked at it for a long time, and could not decide.
+Oliver had a sharp pencil and a large supply of slips. When the twelve doors were done he had not even begun to enjoy himself. So he took another slip, wrote *the piano* into the hole and a small *not* above the printed words. He did the same with the jam cupboard, the hen house, and so on through the whole neighbourhood. He tried each lid and each handle first, and it was all perfectly true. He finished with *Sunday is locked*, looked at it for a long time, and could not decide.
 
 Kennax had expected $12$ slips and she got $31$. She is a conscientious woman. She took her heavy bag, went into the house at number $4$ and locked the piano, although somebody was playing on it. She locked the jam cupboard with a spoon still inside. Then she came to Sunday, and with that one she stood for a while in front of the calendar.
 
-It was nobody's lie. Something had been left out: what may go into the hole at all. This must be agreed before the first slip is filled in. Everything that is allowed in the hole forms the **domain** of the predicate. For Kennax the domain has twelve things in it, the doors of the street, and from now on we write down only their numbers:
+It was nobody's lie. A Sunday can be neither locked nor open, so this last slip was neither true nor false. It was no statement at all. Something had been left out: what may go into the hole. This must be agreed before the first slip is filled in. Everything that is allowed in the hole forms the **domain** of the predicate, and each thing in it is an **element** of the domain. For Kennax the domain has twelve elements, the doors of the street, and from now on we write down only their numbers:
 
 $$D=\{1,2,3,\dots,12\}$$
 
-The curly brackets hold a collection together, as a string holds a parcel. Beside door $12$, by the way, somebody has painted a thirteenth door on the wall, with a brass knob made of yellow paint. Is it a door? Oliver voted yes, and Kennax voted no. One could have agreed on either. The slips only fail if nobody agrees on anything. Kennax pays for the paper, so the painted door stayed outside.
+The curly brackets hold a collection together, as a string holds a parcel. Beside door $12$, by the way, somebody has painted a thirteenth door on the wall, with a brass knob made of yellow paint. Is it a door? Oliver voted yes, and Kennax voted no. One could have agreed on either, as long as one agrees. Kennax pays for the paper, so the painted door stayed outside.
 
 ![Figure 2. The domain is a fence round the hole. The twelve doors are inside. The painted door, the piano and Sunday stay outside.](figs/02-en.svg)
 
-It seems a small matter, a line in small print. But look at another slip with a hole, *twice $x$ is $1$*. Which numbers make it true?
+How much does it matter? Look at another slip with a hole, *twice $x$ is $1$*. Which numbers make it true?
 
 | What may go in | $2x=1$ is true for | $x^2=4$ is true for |
 |---|---|---|
@@ -54,7 +54,9 @@ It seems a small matter, a line in small print. But look at another slip with a 
 | all whole numbers, also below zero | nothing | $2$ and $-2$ |
 | all fractions as well | $\frac12$ | $2$ and $-2$ |
 
-Twice a whole number is even, and $1$ is not. So nobody in the street can help. But in the kitchen, where half a spoon is a perfectly good thing, there is an answer. In the last column the domain is just as important. Since $(-2)\cdot(-2)=4$, the number $-2$ makes the slip true too, but there is no door $-2$. And no number has been forgotten: $x^2=4$ says $(x-2)(x+2)=0$, and a product is $0$ only if one of its factors is $0$.
+Twice a whole number is even, and $1$ is not. So nobody in the street can help. But in the kitchen, where half a spoon is a perfectly good thing, there is an answer. In the last column the domain is just as important. Since $(-2)\cdot(-2)=4$, the number $-2$ makes the slip true too, but there is no door $-2$.
+
+Has a number been forgotten in the last column? Multiply out $(x-2)(x+2)$. You get $x^2+2x-2x-4$, and that is $x^2-4$. So if $x^2=4$, then $(x-2)(x+2)=4-4=0$. A product is $0$ only if one of its factors is $0$. The first factor is $0$ for $x=2$, the second for $x=-2$, and there is no third.
 
 ::: {.verse}
 **The Slip**
@@ -85,7 +87,7 @@ $$\{2,5,6,9,11\}$$
 
 A truth set can be empty, like the one of $2x=1$ among the doors. It can also be the whole domain, as for the slip *door $x$ is made of something*. Both are proper answers.
 
-Now the words of Chapter 1 can go to work as well. Take a second slip $Q(x)$: *the number of door $x$ is larger than $8$*. One can join two slips with "and" or "or", or put "not" in front of one. There is no new rule for it. One takes one door after the other, puts it into both holes at once, and does what one did with statements.
+Now the words of Chapter 1 can go to work as well. Take a second slip $Q(x)$: *the number of door $x$ is larger than $8$*. One can join two slips with "and" or "or", or put "not" in front of one. There is no new rule for it. One takes one door after the other, puts it into both holes at once, and does what one did with statements. In the table, $\land$ is read "and" and $\lor$ is read "or".
 
 | Door $x$ | $P(x)$: locked | $Q(x)$: larger than 8 | $P(x)\land Q(x)$ | $P(x)\lor Q(x)$ |
 |---|---|---|---|---|
@@ -104,7 +106,7 @@ A shop on a computer works in this way. *This shoe is red and costs less than th
 
 On the counter lay a different block of slips. It did not belong to the lock business. In a street where the neighbours borrow from each other, somebody must keep the accounts:
 
-![Figure 5. A slip with two holes, and the sugar of the street. An arrow goes from the one who owes to the one who gets it.](figs/05-en.svg)
+![Figure 5. A slip with two holes, and the sugar of the street. An arrow goes from the one who owes to the one who gets it. The arrow from 3 to 8 has two colours, because it answers both questions.](figs/05-en.svg)
 
 *Door $x$ owes door $y$ a cup of sugar.* For short, $S(x,y)$. It takes a pair of doors, and the pair has an order. $S(3,8)$ is true. Alice read the slip in a hurry, filled it in backwards and delivered it, and the lady behind door $8$, who had never owed anything to anybody, did not speak to the shop until the evening. $S(8,3)$ is false.
 
@@ -128,7 +130,7 @@ In the evening the $19$ surplus slips went into the stove. The twelve good ones 
 >
 > **Connectives.** $\lnot P(x)$, $P(x)\land Q(x)$, $P(x)\lor Q(x)$ and $P(x)\Rightarrow Q(x)$ are predicates on the same domain. For each $a$ one uses the truth tables of Chapter 1.
 
-$P(x)$ is read "P of x". The signs are those of Chapter 1: $\lnot$ is "not", $\land$ is "and", $\lor$ is "or", and $\Rightarrow$ is "if ... then". Two predicates on the same domain with the same truth set are called equivalent, as $x^2=4$ and $x=2$ are on the numbers of the doors. On all whole numbers they are not.
+The signs are those of Chapter 1: $\lnot$ is "not", $\land$ is "and", $\lor$ is "or", and $\Rightarrow$ is "if ... then". The next tale has work for the last one. Two predicates on the same domain with the same truth set are called equivalent, as $x^2=4$ and $x=2$ are on the numbers of the doors. On all whole numbers they are not.
 
 ## Alice's notebook
 
@@ -152,7 +154,7 @@ $P(x)$ is read "P of x". The signs are those of Chapter 1: $\lnot$ is "not", $\l
 
 ## History notes
 
-**A universe for one sentence.** What may go into the hole needed a name. In 1849 Augustus De Morgan called it "the universe of a proposition", and he said himself that he was "inventing a new technical name". His example is a small universe. Let it be *man*, he writes, and then *Briton* and *alien* are simple opposites. In a larger universe a teapot would be neither. That teapot is ours and not his. In 1881 John Venn wrote that "we must be supposed to know the nature and limits of the universe of discourse with which we are concerned". Kennax's fence has the same purpose.
+**A universe for one sentence.** What may go into the hole needed a name. In a paper printed in 1849 Augustus De Morgan called it "the universe of a proposition", and he said himself that he was "inventing a new technical name". His example is a small universe. Let it be *man*, he writes, and then *Briton* and *alien* are simple opposites. In a larger universe, with a teapot of ours in it, there would be things that are neither. In 1881 John Venn wrote that "we must be supposed to know the nature and limits of the universe of discourse with which we are concerned". Kennax's fence has the same purpose.
 
 *Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", letter U, MacTutor.*
 

@@ -11,7 +11,7 @@ TEXT = {
     'en': dict(
         locked='is locked', put=['nothing', 'door 1', 'door 2'], hole=['', 'Door 1', 'Door 2'], says=['neither', 'false', 'true'], notyet='waits for a door',
         domain='the domain D: twelve doors', out='not in the domain', things=['a painted door', 'a piano', 'Sunday'], shut='locked', open='not locked',
-        rows=['P(x): locked', 'Q(x): larger than 8', 'P(x) and Q(x)', 'P(x) or Q(x)', 'not P(x)'], note='a filled cell: true for this door',
+        rows=['P(x): locked', 'Q(x): larger than 8', 'P(x) and Q(x)', 'P(x) or Q(x)', 'not P(x)'], note='a coloured cell: true for this door',
         owes='Door        owes door        a cup of sugar.', s='S(3, 8) is true. S(8, 3) is false.', gets='S(3, y): the arrows that leave 3', from_='S(x, 8): the arrows that reach 8',
         planks=[[(40, 200, 'Equations', 'solve = find the truth set'), (240, 180, 'And, or, not', 'door by door')],
                 [(40, 380, 'Truth set', 'the elements that make it true'), (420, 240, 'One hole filled', 'a predicate is left')],
@@ -21,7 +21,7 @@ TEXT = {
                 'A fence round the twelve doors of the street. A painted door, a piano and a calendar page with Sunday stand outside the fence',
                 'The street with six doors in each of two rows. Doors 2, 5, 6, 9 and 11 have a closed padlock, the others an open one',
                 'A table with the doors 1 to 12 and five lines: P, Q, P and Q, P or Q, not P. The filled cells show the truth sets',
-                'A slip with two holes, and four arrows between the doors 3, 5, 8 and 12: from 3 to 5, from 3 to 8, from 5 to 8, from 8 to 12',
+                'A slip with two holes, and three arrows between the doors 3, 5 and 8: from 3 to 5, from 3 to 8, from 5 to 8',
                 'Planks that lie on each other: the domain at the bottom, then predicates with one and two holes, then the truth set, then equations and connectives']),
     'vi': dict(
         locked='đang khóa', put=['chưa điền', 'cửa 1', 'cửa 2'], hole=['', 'Cửa 1', 'Cửa 2'], says=['chưa đúng, chưa sai', 'sai', 'đúng'], notyet='chờ một cánh cửa',
@@ -31,12 +31,12 @@ TEXT = {
         planks=[[(40, 200, 'Phương trình', 'giải = tìm tập đúng'), (240, 180, 'Và, hoặc, không', 'xét từng cửa')],
                 [(40, 380, 'Tập đúng', 'những phần tử làm cho câu đúng'), (420, 240, 'Điền một chỗ', 'còn lại một vị từ')],
                 [(40, 380, 'Một chỗ trống: P(x)', 'điền vào thì đúng hoặc sai'), (420, 240, 'Hai chỗ trống: S(x, y)', 'thứ tự là quan trọng')],
-                [(20, 660, 'Miền của biến', 'những gì được điền vào chỗ trống')]],
+                [(20, 660, 'Miền của biến', 'những gì được phép điền vào chỗ trống')]],
         titles=['Ba tờ phiếu có chữ đang khóa. Tờ đầu còn chỗ trống và đang chờ, tờ thứ hai ghi cửa 1 và sai, tờ thứ ba ghi cửa 2 và đúng',
                 'Hàng rào quanh mười hai cánh cửa của phố. Cửa vẽ, đàn piano và tờ lịch Chủ nhật đứng ngoài hàng rào',
                 'Phố có hai dãy, mỗi dãy sáu cửa. Các cửa 2, 5, 6, 9 và 11 có ổ khóa đóng, các cửa khác có ổ khóa mở',
                 'Bảng các cửa từ 1 đến 12 với năm dòng: P, Q, P và Q, P hoặc Q, không P. Các ô tô màu cho thấy tập đúng',
-                'Tờ phiếu có hai chỗ trống, và bốn mũi tên giữa các cửa 3, 5, 8 và 12: từ 3 tới 5, từ 3 tới 8, từ 5 tới 8, từ 8 tới 12',
+                'Tờ phiếu có hai chỗ trống, và ba mũi tên giữa các cửa 3, 5 và 8: từ 3 tới 5, từ 3 tới 8, từ 5 tới 8',
                 'Những tấm ván nằm chồng lên nhau: miền của biến ở dưới cùng, rồi vị từ một và hai chỗ trống, rồi tập đúng, rồi phương trình và các phép nối']),
 }
 
@@ -115,8 +115,9 @@ def lines(t):
             s.rect(188 + n * 38, y, 32, 32, (ORANGE if r < 2 else BLUE) if on else PALE, None, r=4, opacity=.75 if on else .5)
             if on:
                 s.dot(204 + n * 38, y + 16, INK, 5)
-    s.rect(220, 262, 16, 16, BLUE, r=3, opacity=.75)
-    s.dot(228, 270, INK, 3)
+    for x, colour in ((198, ORANGE), (220, BLUE)):
+        s.rect(x, 262, 16, 16, colour, r=3, opacity=.75)
+        s.dot(x + 8, 270, INK, 3)
     s.text(244, 275, t['note'], at='start', size=14)
     return s
 
@@ -134,8 +135,8 @@ def sugar(t):
             s.rect(x, 28, 52, 32, PALE, INK, 1.4, r=3)
             s.text(x + 26, 50, 'xy'[i], italic=True, size=18)
             x += 62
-    at = {3: (120, 150), 5: (320, 220), 8: (520, 150), 12: (640, 220)}
-    colours = {(3, 5): ORANGE, (3, 8): ORANGE, (5, 8): BLUE, (8, 12): GREY}
+    at = {3: (140, 150), 5: (350, 220), 8: (560, 150)}
+    colours = {(3, 5): ORANGE, (3, 8): ORANGE, (5, 8): BLUE}
     for a, b in SUGAR:
         (x1, y1), (x2, y2) = at[a], at[b]
         x1, x2 = x1 + 28, x2 - 28

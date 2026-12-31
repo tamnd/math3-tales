@@ -3,7 +3,7 @@ from fractions import Fraction as F
 
 DOORS = list(range(1, 13))
 LOCKED = [2, 5, 6, 9, 11]                                  # Monday at noon
-SUGAR = [(3, 5), (3, 8), (5, 8), (8, 12)]                  # (who owes, who is owed)
+SUGAR = [(3, 5), (3, 8), (5, 8)]                           # (who owes, who is owed)
 
 
 def truth(p, domain):
@@ -36,6 +36,7 @@ if __name__ == '__main__':
     assert [truth(lambda x: 2 * x == 1, d) for d in (DOORS, whole, parts)] == [[], [], [F(1, 2)]]
     assert [sorted(truth(lambda x: x * x == 4, d)) for d in (DOORS, whole, parts)] == [[2], [-2, 2], [-2, 2]]
     # two holes
+    assert truth(lambda y: owes(8, y), DOORS) == []         # the lady behind door 8 owes nothing to anybody
     assert owes(3, 8) and not owes(8, 3) and not owes(5, 5)
     assert truth(lambda y: owes(3, y), DOORS) == [5, 8] and truth(lambda x: owes(x, 8), DOORS) == [3, 5]
     assert len(DOORS) ** 2 == 144 and 12 + 19 == 31
