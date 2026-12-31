@@ -84,7 +84,8 @@ def walks(t, num):
         for a, b in zip(sorted(at), sorted(at)[1:], strict=False):
             if b == a + 1:
                 (x1, y1), (x2, y2) = at[a], at[b]
-                s.line(x1, y1, x2, y2, BLUE, 2.6)
+                jump = b in (walk(0, c) for c in range(5)) or (name == 'squares' and b in (walk(r, 0) for r in range(5)))
+                s.line(x1, y1, x2, y2, GREY if jump else BLUE, 1.8 if jump else 3, '5 5' if jump else '')
         for n, (x, y) in at.items():
             special = (x, y) == (x0 + 29 + 58 * 3, 94 + 58 * 3)
             s.dot(x, y, '#fdeedd' if special else '#e9f0dc', 16)

@@ -145,7 +145,7 @@ def claims(t, num):
     s.rect(56, 154, 242, 10, WOOD, DARK, 1.6)
     for g in range(4):
         x = 90 + 58 * g
-        s.path(f'M {x} 164 V 180 A 7 7 0 0 0 {x + 14} 180 V 174', INK, 3)
+        s.path(f'M {x} 164 V 180 A 7 7 0 0 0 {x + 14} 180 V 174', stroke=INK, width=3)
     for k in range(13):
         x = 385 + 23 * k
         s.line(x, 80, x, 98, INK, 2)

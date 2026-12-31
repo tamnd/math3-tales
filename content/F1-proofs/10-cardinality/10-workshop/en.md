@@ -71,7 +71,7 @@ Take a napkin or a sheet with squares, and think of it as endless to the right a
 | 3 | 3 | 24 | 15 | never |
 | 9 | 9 | 180 | 99 | never |
 
-![Figure 2. Two walks over the napkin. On the left the peas go along the slants, and after pea 14 the walk leaves the picture for a time. On the right they go down a new column and then along a new row.](figs/03-en.svg)
+![Figure 2. Two walks over the napkin. On the left the peas go along the slants. On the right they go down a new column and then along a new row. Each dashed line is a jump to the start of the next piece.](figs/03-en.svg)
 
 Both walks reach each square, and they give different numbers. So the number of a pea says something about the walk. That each square gets a number at all says something about the napkin: the pairs are countable. The third walk also uses peas without end and does not get beyond the first row. A plan that fails does not show that all plans fail.
 

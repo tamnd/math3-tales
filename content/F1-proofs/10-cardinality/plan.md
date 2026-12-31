@@ -22,7 +22,7 @@ This page is for writers. It has one line for each idea that a reader can explai
 | --- | --- | --- | --- |
 | 10.1 | Two collections have the same size if their members can be paired one to one. No number is needed | One must count to compare | Cups on saucers. A guest for each room |
 | 10.1 | An endless collection can have the same size as a part of itself: $n\mapsto n+1$ and $n\mapsto2n$ | The part is always smaller than the whole | The guests move one door on. A bus with a seat for each number |
-| 10.1 | One pairing that works is enough, and one that fails proves nothing | A room is left over, so the annex is larger | The bill of the builder for one more room, not paid for thirty years |
+| 10.1 | One pairing that works is enough, and an attempt that leaves something over does not prove that the sizes differ | A room is left over, so the annex is larger | The bill of the builder for one more room, not paid for thirty years |
 | 10.1 | The integers have the size of the natural numbers | A corridor with two directions is twice as large | The round of the porter between the cellar and the upper floor |
 | 10.1 | An interval has as many points as a longer interval and as the whole line | Longer means more points | A ribbon that is pulled. A lamp in a bowl |
 | 10.1 | Same size is an equivalence relation | Each pair of collections needs a new pairing | Two pairings, one after the other |
@@ -55,7 +55,7 @@ This page is for writers. It has one line for each idea that a reader can explai
 | 10.8 | Countable is the smallest infinite size, and the real numbers have a larger one | Between two sizes there is always another | The shelves of the cupboard, with a gap |
 | 10.8 | The continuum hypothesis says that there is no size between. The usual axioms can neither prove nor refute it, if they do not contradict each other | It is an open question, or a matter of taste | A card with a question that a guest has left |
 | 10.8 | To prove this one needs two worlds in which all the rules hold | One needs only to try long enough | Two hotels with the same three rules for greeting |
-| 10.8 | The axiom of choice is also independent of the other rules. It lets one compare any two sizes, and it has strange results | Choice is always harmless, or always false | Shoes and socks |
+| 10.8 | The axiom of choice is also independent of the other rules. It lets one compare any two sizes. The two balls from one ball stand only in the history note | Choice is always harmless, or always false | Shoes and socks |
 | 10.9 | A rule describes an endless list on one line | An endless object needs endless paper | A suitcase with a hundred pages of even numbers, and a form with half a page |
 | 10.9 | The clerk accepts the proof of the exact statement, and a finite proof speaks of all lists | He must read the whole list | The proof of the diagonal at the window. A yes for five hats on four hooks is no yes for thirteen umbrellas |
 | 10.9 | Known facts are found by the program, and they rest on proofs too | "It is known" is a reason without a proof | One word that fetches the proof from the shelf |

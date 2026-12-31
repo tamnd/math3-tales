@@ -71,7 +71,7 @@ Hãy lấy một chiếc khăn giấy hay một tờ giấy kẻ ô vuông, và 
 | 3 | 3 | 24 | 15 | không bao giờ |
 | 9 | 9 | 180 | 99 | không bao giờ |
 
-![Hình 2. Hai lối đi trên chiếc khăn. Bên trái, các hạt đậu đi theo những hàng chéo, và sau hạt 14 thì lối đi ra ngoài hình một lúc. Bên phải, chúng đi xuống một cột mới, rồi đi dọc một hàng mới.](figs/03-vi.svg)
+![Hình 2. Hai lối đi trên chiếc khăn. Bên trái, các hạt đậu đi theo những hàng chéo, hết hàng này đến hàng khác. Bên phải, chúng đi xuống một cột mới, rồi đi dọc một hàng mới. Mỗi nét đứt là một bước nhảy đến đầu đoạn kế tiếp.](figs/03-vi.svg)
 
 Cả hai lối đi đều tới mọi ô, và chúng cho những con số khác nhau. Vậy số của hạt đậu cho ta biết về lối đi. Còn việc ô nào cũng có một số thì cho ta biết về chiếc khăn: các cặp số là đếm được. Lối đi thứ ba cũng dùng vô hạn hạt đậu mà không ra khỏi hàng đầu tiên. Một cách hỏng chưa có nghĩa là cách nào cũng hỏng.
 
