@@ -41,7 +41,10 @@ if __name__ == '__main__':
     assert 5040 * 10 / 60 / 24 == 35 and 210 * 10 / 60 == 35
     assert len(PAIRS) == 6 == 12 // 2 and {len(p) for p in PAIRS.values()} == {2}
     assert SIZES == [1, 10, 45, 120, 210, 252, 210, 120, 45, 10, 1] and SIZES == SIZES[::-1]
-    assert all(comb(n, k) == perm(n, k) // factorial(k) == factorial(n) // factorial(k) // factorial(n - k) == len(list(combinations(range(n), k))) for n in range(9) for k in range(n + 1))
+    for n in range(9):
+        for k in range(n + 1):
+            assert comb(n, k) == perm(n, k) // factorial(k) == factorial(n) // factorial(k) // factorial(n - k)
+            assert comb(n, k) == len(list(combinations(range(n), k)))
     assert comb(3, 5) == 0 == len(list(combinations(range(3), 5)))
     captains = [(c, crew) for crew in crews for c in crew]
     assert len(captains) == 210 * 4 == 840 == 10 * 84 and comb(9, 3) == 9 * 8 * 7 // 6 == 84
