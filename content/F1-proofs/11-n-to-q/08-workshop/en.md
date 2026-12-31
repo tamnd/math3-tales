@@ -22,14 +22,14 @@ Alice noticed that for the next digit one needs only the remainder. Whatever hap
 ::: {.play #remainder-walk}
 ![Figure 1. The seven remainders of a division by 7. The walk starts in house 1.](figs/01-en.svg)
 
-On paper: draw the seven houses. In house $r$ calculate $10\cdot r$, divide by $7$, call out the digit and go to the remainder. In house $1$ that is $10=1\cdot7+3$, so you call "one" and go to house $3$. Then do the same with $8$ and with $12$ in the place of $7$.
+On paper: draw the seven houses. In house $r$ calculate $10\cdot r$, divide by $7$, call out the digit and go to the remainder. In house $1$ that is $10=1\cdot7+3$, so you call "one" and go to house $3$. Then divide by $8$, with eight houses, and by $12$, with twelve houses.
 :::
 
 What the other numbers do stands after the third experiment, so that you can walk by yourself first.
 
 ### 2. The cup that settles its debts
 
-You need a cup, nine black beans and five white ones. A black bean is a fish that one has, and a white bean is a fish that one owes. So the cup is a page in the book of debts, *has 9, owes 5*. Shut your eyes and take out two beans. If they have different colours, both go into the saucer, for one pays a debt with a fish. If they have the same colour, both go back. Shake, and go on until all the beans in the cup have one colour. Which colour will that be, and how many beans? Ask everybody at the table for a guess, and do it three times.
+You need a cup, eleven black beans and eleven white ones. Begin with nine black ones and five white ones in the cup. A black bean is a fish that one has, and a white bean is a fish that one owes. So the cup is a page in the book of debts, *has 9, owes 5*. Shut your eyes and take out two beans. If they have different colours, both go into the saucer, because one fish pays for one fish that is owed. If they have the same colour, both go back. Shake, and go on until the cup has beans of only one colour, or none at all. What will be left? Ask everybody at the table for a guess, and do it three times. Then try the other two cups of the table.
 
 ![Figure 2. One draw from the cup. Two different colours leave together, and two of the same colour go back.](figs/02-en.svg)
 
@@ -39,11 +39,11 @@ You need a cup, nine black beans and five white ones. A black bean is a fish tha
 | second cup | $2$ | $6$ | $4$ white |
 | both poured together | $11$ | $11$ | nothing |
 
-The beans come out in another order each time, and the end is always the same. Whoever takes away one black and one white bean goes from the page $(9,5)$ to $(8,4)$, then to $(7,3)$, and so on. All these pages are the same account. It stops at a page where nothing is owed or nothing is there, and for this account that can only be $(4,0)$. So each debt and each number of Wednesday has one shortest page, and the cup finds it. The drawer at the small window has one ticket for each fare in just this way.
+The beans come out in another order each time, and the end is always the same. Whoever takes away one black and one white bean goes from the page $(9,5)$ to $(8,4)$, then to $(7,3)$, and so on. All these pages are the same account. It stops as soon as one of the two numbers is $0$, and for this account that is the page $(4,0)$. So each debt and each number of Wednesday has one shortest page, and the cup finds it. The drawer at the small window has one ticket for each fare in just this way.
 
 And the last row? $4$ fish too many and $4$ fish too few make $0$. The cup has added.
 
-### 3. The gap in the drawer of the desk
+### 3. A sheet of paper for the diagonal
 
 Take two sheets of A4 paper. Lay the first one down and fold it so that its short edge lies exactly on its long edge. The crease is the diagonal of a square, and its side is the short edge. Now lay the long edge of the second sheet along the crease. What do you see?
 
@@ -69,23 +69,23 @@ The paper makers did not choose this number to please the railway. They want the
 | $\frac17$ | $1,3,2,6,4,5$ and back to $1$ | $142857$, again and again |
 | $\frac18$ | $1,2,4,0$ | $125$, and then only $0$ |
 | $\frac1{12}$ | $1,10,4$ and $4$ again | $083$, and then only $3$ |
-| $\frac1{13}$ | $1,10,9,12,3,4$ and back to $1$ | $076923$, again and again |
+| $\frac1{13}$ (not in the picture) | $1,10,9,12,3,4$ and back to $1$ | $076923$, again and again |
 
-After six digits Oliver was back in house $1$. From the same house the walk goes on in the same way, so the digits repeat, and he could put down his pencil. With $7$ there are only seven houses. After at most seven steps he must be in a house where he has been before. The same holds with $12$ houses or with a million of them. So the digits of a fraction either stop or, from some place on, go round and round. Nothing else can happen.
+After six digits Oliver was back in house $1$. From the same house the walk goes on in the same way, so the digits repeat, and he could put down his pencil. With $7$ there are only seven houses. After at most seven steps he must be in a house where he has been before. The same holds with $12$ houses or with a million of them. So the digits of a fraction either stop or, from some place on, go round and round.
 
-The clerk of the works looked at Figure 4 with one eyebrow up. There were the ring and the loop, the wrong streets that she had forbidden a week ago. As a street for the numbers they were no use. As a walk of remainders they are exactly right.
+The clerk of the works looked at Figure 4 with one eyebrow up. There were the ring and the loop, the wrong streets that she had forbidden a week ago. They cannot be a street for the numbers, but the remainders walk on them every day.
 
 ## Puzzles
 
-The first four are good for the way home. For the last three one needs a biscuit.
+The first four are good for the way home. For 5, think of the fraction in lowest terms. For 6, calculate with the two fares first, and only then with letters. For 7, compare the number with a hundred times the number. The last three are the hardest, and there one may take a biscuit.
 
 1. The painter has put new plates on the street: $5$, $8$, $11$, $14$, $17$ and so on. The first plate is $5$, and "next" means three more. On this street the two lines of plus are built anew, with these plates as the numbers. What is $11$ plus $11$?
 2. Build "double" from "next" with two lines, without plus. Then calculate the double of $3$ step by step.
 3. Which of these pages are the same account? $(3,8)$, $(7,2)$, $(0,5)$, $(6,11)$, $(5,0)$.
 4. Two rules for a page $(a,b)$. Rule A: multiply $a$ by $b$. Rule B: take the smaller number from the larger one. Which of the two gives an answer about the *account*, whichever page one shows?
 5. What does the drawer of the small window keep for $\frac05$, and what for $\frac{-6}{-9}$?
-6. Oliver's sum of fares, top plus top over bottom plus bottom, was no sum. But try it on $\frac35$ and $\frac23$. Where does the result lie? Show that this is always so, if both fares have a lower number above $0$ and the first is the smaller one.
-7. Which fraction is $0.272727\ldots$? Multiply by $100$.
+6. Oliver's way with two fares, top plus top over bottom plus bottom, did not give their sum. But try it on $\frac35$ and $\frac23$. Where does the result lie? Show that this is always so, if both fares have a lower number above $0$ and the first is the smaller one.
+7. Which fraction is $0.272727\ldots$?
 8. For which numbers $q$ from $2$ to $12$ do the digits of $\frac1q$ stop?
 9. Is there a fraction whose square is $8$? Use what you know from Friday.
 10. Look at $0.101001000100001\ldots$, where after each $1$ there is one $0$ more than before. Is it a fraction?
@@ -100,7 +100,7 @@ The first four are good for the way home. For the last three one needs a biscuit
 5. For $\frac05$ it keeps $0$ and $1$, since $5$ divides both $0$ and $5$. For $\frac{-6}{-9}$ it keeps $2$ and $3$.
 6. One gets $\frac58$, and $\frac35<\frac58<\frac23$, for $3\cdot8=24$ is less than $5\cdot5=25$, and $5\cdot3=15$ is less than $8\cdot2=16$. In general, let $\frac ab<\frac cd$, that is, $ad<bc$. Then $a(b+d)=ab+ad$ is less than $ab+bc=b(a+c)$, so the result is above $\frac ab$. In the same way $(a+c)d=ad+cd$ is less than $bc+cd=(b+d)c$, so it is below $\frac cd$.
 7. Call it $x$. Then $100x=27.2727\ldots=27+x$. So $99x=27$, and $x=\frac{27}{99}=\frac3{11}$. As on Saturday, one takes on trust here that an endless row of digits is a number and may be multiplied by $100$ in this way.
-8. For $2,4,5,8,10$. The digits stop if $q$ divides one of the numbers $10,100,1000$ and so on, for then $\frac1q$ is so many tenths, hundredths or thousandths. And if they stop, for example after three places, then $\frac1q=\frac k{1000}$ with a whole number $k$. So $1000=k\cdot q$, and $q$ divides such a number. The others, $3,6,7,9,11,12$, divide none of them, because each of them has a prime factor other than $2$ and $5$.
+8. For $2,4,5,8,10$. The digits stop if $q$ divides one of the numbers $10,100,1000$ and so on. For example $1000=125\cdot8$, so $\frac18=\frac{125}{1000}=0.125$. And if they stop, for example after three places, then $\frac1q=\frac k{1000}$ with a whole number $k$. So $1000=k\cdot q$, and $q$ divides such a number. The others, $3,6,7,9,11,12$, divide none of them, because each of them has a prime factor other than $2$ and $5$.
 9. No. If $q\cdot q=8$, then $\frac q2\cdot\frac q2=\frac84=2$. But no fraction has the square $2$.
 10. No. If it were a fraction, its digits would stop or repeat a block from some place on. They do not stop, because another $1$ always comes. And if a block repeated, one could go so far out that a row of zeros is longer than two blocks. A whole block lies in this row, so the block is made of zeros, and after it no $1$ could come. (The second labels of Saturday do not help. They end in nines, and these repeat too.)
 :::
@@ -115,7 +115,7 @@ The first four are good for the way home. For the last three one needs a biscuit
 | What is a fraction? | A class of tickets *a coins for b children* | The lower number is never $0$ |
 | Are the fractions enough for a line? | No. A wheel clicks where the square is $2$ | Between two different fractions there is always another one, and that does not close the gap |
 | How does one say what is missing? | Order a least upper bound for each heap that is not empty and has an upper bound | Nobody has built the rope in this chapter |
-| What is a "yes" at the small window worth? | The proof fits the claim on the paper | The clerk does not know what one meant |
+| What is a "yes" at the small window worth? | The proof fits the claim on the paper | The man at the window does not know what one meant |
 
 ::: {.verse}
 **What the City Is Made Of**
@@ -125,15 +125,15 @@ The first four are good for the way home. For the last three one needs a biscuit
 | The houses all were built the same,
 |     And each had one ahead.
 |
-| A debt fills pages by the score,
-|     A fare has tickets, too.
-| It does not matter, at the door,
-|     Which one is shown by you.
+| One debt has pages by the score,
+|     And any page will do.
+| One fare has tickets, more and more,
+|     And each of them is true.
 |
 | The fractions lie on every side,
 |     As close as you may care,
-| And still the wheel, on its short ride,
-|     Goes click. No fraction's there.
+| And still the wheel clicks on its ride:
+|     There is no fraction there.
 :::
 
 In the afternoon the clerk of the works took the board down. HERE A CITY OF NUMBERS WILL STAND was no longer true, because it stood. Oliver asked if he might take the board home, and she asked him what it was made of. This time he knew. It was made of wood, and the back was still empty.
@@ -142,8 +142,8 @@ In the afternoon the clerk of the works took the board down. HERE A CITY OF NUMB
 
 He carried the board under his arm along the street, past the fish shop and the tram stop, to the end of the rail. Behind the last sleeper there was a gate that they had not seen before. It was old, older than the city, and somebody had covered it with chalk from top to bottom: line under line, small signs, and at the bottom a box that was neatly drawn.
 
-Alice read the first line. *No fraction has the square 2.* Their rail had been standing on this sentence since Friday.
+Alice read the first line. *No fraction has the square 2.* This was the reason why the wheel had clicked on Friday.
 
 ![Figure 5. The last gate behind the rail, with a proof in old chalk. Some of the lines can hardly be read any more.](figs/05-en.svg)
 
-"Good that it is proved," said Oliver. She nodded, and then she stopped nodding. The whole city rested on proofs: plus, the debts, the fares, the click. Each of them had been written by somebody, and everybody had been glad that it was there. She put her finger on a line in the middle, and it left a white spot on her fingertip. Who has ever read this one line by line? Who checks a proof?
+"Good that it is proved," said Oliver. She nodded, but she did not look away from the gate. The whole city rested on proofs. On Sunday the man at the window had read some of them line by line, but he reads only what is written in his own language. This proof was in chalk, and somebody had written it for people. She put her finger on a line in the middle, and it left a white spot on her fingertip. Who had ever read it from the first line to the last? And how does one person check a proof of another?
