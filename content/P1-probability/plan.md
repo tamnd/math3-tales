@@ -166,12 +166,12 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
-| 9.1 | All Chances on One Hanger | Mọi cơ may trên một móc áo | The archivist hangs the whole table on the powers of one letter. The slope at one is the mean |
+| 9.1 | All Chances on One Hanger | Cả bảng xác suất trên một móc áo | The archivist hangs the whole table on the powers of one letter. The slope at one is the mean |
 | 9.2 | Two Dice, One Product | Hai con xúc xắc, một tích | To add two chances, they multiply two hangers. Nobody has to slide anything any more |
 | 9.3 | Will the Name Die Out? | Dòng họ có tắt không? | A family with a chance number of children in each generation. The answer is where a curve meets a line, and at first Oliver takes the wrong meeting |
 | 9.4 | One Curve with All Means | Một đường cong chứa mọi trung bình | For laws without steps they use the exponential function. The first slope is the mean, the second one gives the spread, and it goes on |
-| 9.5 | The Same Sums, as Often | Cùng tổng, cùng độ thường | The two odd dice in the door of the cupboard. The hangers are the same, and so is the law of the sum |
-| 9.6 | How Rare Is That Far? | Xa thật xa thì hiếm đến đâu? | With one curve they bound the chance of values that lie far out. The bound falls much faster than a promise from the mean and the spread |
+| 9.5 | The Same Sums, as Often | Hai con xúc xắc lạ, những tổng quen | The two odd dice in the door of the cupboard. The hangers are the same, and so is the law of the sum |
+| 9.6 | So Far Out, How Rare Is It? | Lệch xa đến thế thì hiếm đến đâu? | With one curve they bound the chance of values that lie far out. The bound falls much faster than a promise from the mean and the spread |
 
 ### Chapter 10: In the Long Run | Về lâu về dài
 
