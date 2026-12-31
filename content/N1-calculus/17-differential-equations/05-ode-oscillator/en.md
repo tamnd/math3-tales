@@ -99,7 +99,7 @@ All this holds as long as the pull is exactly in proportion to the distance. A s
 
 ![Figure 6. Two ways start at the rule. Sine and cosine give solutions, and the energy says that there are no more. The orange box tells how long one round takes.](figs/06-en.svg)
 
-Towards evening Lummane had come to rest at last and tied the rope. They climbed into the boat with the remark that half of the rest each day was more restful. On the shore they had left a bucket full of water that morning. Now it stood there empty, with a small hole in the bottom, and the stones around it were still wet. The rules of this chapter all tell what comes afterwards. Can one also run them backwards and find out when the bucket became empty?
+Towards evening Lummane had come to rest at last and tied the rope. They climbed into the boat with the remark that half of the rest each day was more restful. On the shore they had left a bucket full of water that morning. Now it stood there empty. The plug from the hole in its bottom lay beside it, and the stones around it were still wet. The rules of this chapter all tell what comes afterwards. Can one also run them backwards and find out when the bucket became empty?
 
 ## The mathematical secret
 

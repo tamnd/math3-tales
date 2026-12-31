@@ -98,7 +98,7 @@ Tất cả chỉ đúng chừng nào sức kéo còn tỉ lệ đúng với kho�
 
 ![Hình 6. Hai con đường đi từ chỉ dẫn. Sin và cosin cho các nghiệm, còn năng lượng cho biết không có thêm nghiệm nào. Ô màu cam cho biết một vòng mất bao lâu.](figs/06-vi.svg)
 
-Đến chiều tối bác Lummane mới đứng yên được và buộc xong dây. Bác bước sang thuyền, bảo rằng mỗi ngày đi một nửa quãng còn lại vẫn đỡ mệt hơn. Sáng nay họ để lại trên bờ một xô đầy nước. Giờ chiếc xô đứng đó cạn khô, dưới đáy có một lỗ nhỏ, và những hòn đá xung quanh vẫn còn ướt. Các chỉ dẫn trong chương này đều nói về sau sẽ ra sao. Liệu có cho chúng chạy ngược được không, để biết chiếc xô cạn từ lúc nào?
+Đến chiều tối bác Lummane mới đứng yên được và buộc xong dây. Bác bước sang thuyền, bảo rằng mỗi ngày đi một nửa quãng còn lại vẫn đỡ mệt hơn. Sáng nay họ để lại trên bờ một xô đầy nước. Giờ chiếc xô đứng đó cạn khô. Cái nút bịt lỗ dưới đáy nằm lăn bên cạnh, và những hòn đá xung quanh vẫn còn ướt. Các chỉ dẫn trong chương này đều nói về sau sẽ ra sao. Liệu có cho chúng chạy ngược được không, để biết chiếc xô cạn từ lúc nào?
 
 ## Bí mật toán học
 
