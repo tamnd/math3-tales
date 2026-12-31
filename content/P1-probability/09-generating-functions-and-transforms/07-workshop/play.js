@@ -15,8 +15,8 @@ Tales.start('factor-cards', (box, lang) => {
     const rows = [0, 1].map(tickets), kids = [];
     rows.forEach((row, d) => {
       const y = 4 + 164 * d, bad = row.findIndex(n => n < 0), list = faces(row), per = 18;
-      kids.push(el('rect', { x: 4, y, width: 632, height: 156, rx: 8, fill: '#f6f1e6', stroke: '#8a8a8a' }), text(16, y + 40, die(d), 18, INK, 'start', 700));
-      let x = vi ? 108 : 76;
+      kids.push(el('rect', { x: 4, y, width: 632, height: 156, rx: 8, fill: '#f6f1e6', stroke: '#8a8a8a' }), text(16, y + 40, die(d), vi ? 16 : 18, INK, 'start', 700));
+      let x = vi ? 99 : 76;
       const card = (name, w, colour) => { kids.push(el('rect', { x, y: y + 14, width: w, height: 40, rx: 5, fill: '#fff', stroke: colour, 'stroke-width': 2.5 }), text(x + w / 2, y + 40, name, 16, INK, 'middle', 700)); x += w + 5; };
       card('s', 30, BLUE);
       NAME.forEach((n, i) => { if (where[i] === d) card(n, WIDE[i] - 10, i > 3 ? ORANGE : BLUE); });
