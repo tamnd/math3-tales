@@ -29,11 +29,11 @@ Two things can happen, and still one of them may be much heavier than the other.
 
 Alice fetched dry sand and the kitchen scales. For each morning in the book she weighed out one gram, and she filled it into four bags, one bag for each word. So the bags held one kilogram together, because a thousand grams are a kilogram.
 
-![Figure 1. One kilogram of sand in four bags. The width of each part is its weight.](figs/01-en.svg)
+![Figure 1. One kilogram of sand, divided into four parts. The width of each part is its weight.](figs/01-en.svg)
 
-The things that can happen are called **outcomes**. They must be named in such a way that on each morning one of the names fits, and only one. The number on the bag is the **weight** of the outcome. No weight is less than $0$, and all of them together make $1$. A finite list of outcomes with such weights is a **finite probability space**. That sounds like a hall with pillars, and here it is a shelf with four bags. The weight of an outcome is also called its **probability**, or its chance.
+The things that can happen are called **outcomes**. They must be named in such a way that on each morning one of the names fits, and only one. The number on the bag is the **weight** of the outcome. No weight is less than $0$, and all of them together make $1$. A finite list of outcomes with such weights is a **finite probability space**. The name is long, and what it names here is a kitchen shelf with four bags. The weight of an outcome is also called its **probability**, or its chance.
 
-So the keeper had a number for the mayor: the chance of rain was $0.1$, or one in ten. Two things have to be said about it before it goes into an envelope. The count is exact, one hundred mornings in a thousand. But that next Saturday is a morning like those in the book, no better and no worse than a grain picked blindly out of the kilogram, is a belief. This belief makes the number an estimate. The rules for working with weights cannot tell you where the weights come from. They tell you what follows once you have accepted them.
+So the keeper had a number for the mayor: the chance of rain was $0.1$, or one in ten. Two things have to be said about it before it goes into an envelope. The count is exact, one hundred mornings in a thousand. But that next Saturday is a morning like those in the book, as if we picked one gram out of the kilogram with our eyes shut, is a belief. This belief makes the number an estimate. The rules for working with weights cannot tell you where the weights come from. They tell you what follows once you have accepted them.
 
 ## A question is a basket
 
@@ -49,11 +49,11 @@ The empty basket weighs $0$: it is the question that no morning answers with yes
 
 $$P(\text{not damp})=1-0.3=0.7$$
 
-This little sum is worth remembering. Sometimes the basket holds a hundred bags and the shelf only one, and then it is much less work to weigh the shelf.
+The event "not $A$" is called the **complement** of $A$. This little sum is worth remembering. Sometimes the basket holds a hundred bags and the shelf only one, and then it is much less work to weigh the shelf.
 
 ## The Sunday forecast
 
-On Sundays the keeper sleeps late. Her predecessor had made an arrangement for that. The milkman throws two dice on the doorstep, a red one and a blue one, adds the two numbers, and looks up the forecast on a card beside the door. The card has eleven lines, from $2$ to $12$. At $2$ it says *snow*, at $7$ it says *fog*, and at $12$ it says *frogs*. For twenty years the city had wondered why there was so much fog in its Sunday paper.
+On Sundays the keeper sleeps late. Her predecessor had made an arrangement for that. The milkman throws two dice on the doorstep, a red one and a blue one, adds the two numbers, and looks up the forecast on a card beside the door. The card has eleven lines, from $2$ to $12$. At $2$ it says *snow*, at $7$ it says *fog*, and at $12$ it says *frogs*. The forecast goes into the Sunday paper, and for twenty years the city had wondered why there was so much fog in it.
 
 Oliver counted the lines. There were eleven sums, so he gave each of them one eleventh. Then frogs would be in the paper about once in eleven Sundays, and Alice thought that somebody would have mentioned it.
 
@@ -86,14 +86,14 @@ One may use the eleven sums as outcomes, if one likes. They are a finite probabi
 |     And no one asks them why.
 |
 | A two brings snow, a twelve brings frogs,
-|     And both of them are rare.
-| Of six times six there's just one square
-|     That either has for its share.
+|     And both of them are rare:
+| Of thirty-six, the snow has one,
+|     The frogs one other square.
 |
 | But fog is seven, and for fog
 |     Six squares are set aside,
 | From one and six to six and one.
-|     No wonder that we sighed.
+|     So fog goes far and wide.
 :::
 
 ## The bell and the gong
@@ -108,7 +108,7 @@ So take them away once. The keeper is woken with the chance
 
 $$\frac6{36}+\frac6{36}-\frac2{36}=\frac{10}{36}$$
 
-In the same way for any two events $A$ and $B$: add the two chances, and subtract the chance that both happen. If the two events have no outcome in common, there is nothing to subtract. That is why fog and rain could simply be added. And if you do not know how much they have in common, the plain sum still tells you something, because the true chance is at most as large. Here it says: no more than $\frac{12}{36}$.
+In the same way for any two events $A$ and $B$: add the two chances, and subtract the chance that both happen. If the two events have no outcome in common, they are called **mutually exclusive**, and there is nothing to subtract. That is why fog and rain could simply be added. If you do not know how much two events have in common, the plain sum is still useful, because the true chance is never larger than this sum. For the bell and the gong it says: no more than $\frac{12}{36}$.
 
 "Not" helps with the dice too. How large is the chance of at least one $6$? The squares without any $6$ are $5\cdot5=25$, so it is
 
@@ -120,7 +120,7 @@ At four o'clock the keeper wrote "One in ten" and closed the envelope. The answe
 
 ![Figure 6. From a question about the morning to a number.](figs/06-en.svg)
 
-Nobody at the table could say whether it would rain on Saturday, and nobody can say it now. But "nobody knows" is not the end of the matter. One can list what may happen, give each outcome its weight, and add. Professor Abel put the four bags back on the shelf, and Alice wrote on the envelope of the mayor:
+Nobody at the table knew whether it would rain on Saturday. Still, they had been able to list what may happen, to give each outcome its weight, and to add. Professor Abel put the four bags back on the shelf, and Alice wrote on the envelope of the mayor:
 
 ::: {.verse}
 **The Shelf**
@@ -135,15 +135,17 @@ Nobody at the table could say whether it would rain on Saturday, and nobody can 
 | If two such questions share a way,
 |     Don't count its weight for two.
 |
-| Where every way weighs just the same,
-|     You only have to count.
-| The sums of two dice don't: a two
-|     Has got the least amount.
+| Where every way has equal weight,
+|     To count the ways is right.
+| But next to seven, twelve is thin,
+|     And two is just as light.
 :::
 
 While they were drinking tea, the barometer on the wall made a small sound, and its needle went down. The keeper looked at it and pulled her cardigan closer. In the book, rain had one morning in ten. Is it still one in ten, once you have seen that needle?
 
 ## The mathematical secret
+
+How to read the signs: $\Omega$ is the shelf with all outcomes, and $\omega$ is one bag on it. $\omega\in A$ says that the outcome $\omega$ is in the event $A$. $A\subseteq B$ says that every outcome of $A$ is also in $B$. The large $\sum$ is an order to add: with $\omega\in A$ below it, you add one weight for each outcome in $A$. $A\cup B$ is the event that $A$ or $B$ happens, or both, and $A\cap B$ is the event that both happen. $\lvert A\rvert$ is the number of outcomes in $A$, and $\varnothing$ is the empty basket.
 
 > A **finite probability space** is a finite set $\Omega$ of outcomes with a weight $p(\omega)\ge0$ for each outcome $\omega$, such that all the weights add up to $1$.
 >
@@ -154,8 +156,6 @@ While they were drinking tea, the barometer on the wall made a small sound, and 
 > **Rules:** $P(\varnothing)=0$, $P(\Omega)=1$, and $P(\text{not }A)=1-P(A)$. If $A\subseteq B$, then $P(A)\le P(B)$.
 >
 > $$P(A\cup B)=P(A)+P(B)-P(A\cap B)\le P(A)+P(B)$$
-
-How to read the signs: $\Omega$ is the shelf with all outcomes, and $\omega$ is one bag on it. $A\cup B$ is the event that $A$ or $B$ happens, or both, and $A\cap B$ is the event that both happen. $\lvert A\rvert$ is the number of outcomes in $A$, and $\varnothing$ is the empty basket.
 
 ## Alice's notebook
 

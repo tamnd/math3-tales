@@ -37,9 +37,9 @@ That does not make the needle useless. Without any news, rain had one morning in
 
 ## What is left over
 
-What did Alice do there? She took the fact "the needle has fallen", and crossed out all mornings that do not agree with it. $730$ of them went. Among the rest she looked for rain. This is how a new fact works, whatever it is about: it removes outcomes, and it changes nothing in those that stay.
+What did Alice do there? She took the fact "the needle has fallen", and crossed out all mornings that do not agree with it. $730$ of them went. Among the rest she looked for rain. This is how a new fact works, whatever it is about. It removes outcomes, and those that stay keep their proportions: before and after, there are two dry mornings for each rainy one in the column of the fallen needle.
 
-One thing remains to be put right. In weights, the mornings after a fall make only $0.27$, and the weights of a probability space must make $1$. So measure what is left against its own total:
+One thing remains to be put right. In weights, the mornings after a fall make only $0.27$, and the weights of a probability space must make $1$. So divide each weight that is left by the total $0.27$. This makes all of them larger by the same factor, and together they are $1$ again:
 
 $$P(\text{rain, if fallen})=\frac{0.09}{0.27}=\frac13$$
 
@@ -53,11 +53,11 @@ There is one case in which this fails. If $B$ has the weight $0$, nothing is lef
 
 ## The cat and the chairs
 
-The plate and the city had asked two different questions. *Of the rainy mornings, how many had a fall before them?* That is $90$ of $100$. *Of the mornings after a fall, how many were rainy?* That is $90$ of $270$. The ninety are the same. Only the crowd in which they stand is another one.
+The plate and the city had asked two different questions. *Of the rainy mornings, how many had a fall before them?* That is $90$ of $100$. *Of the mornings after a fall, how many were rainy?* That is $90$ of $270$. The ninety are the same mornings. They are compared with $100$ mornings in the first question, and with $270$ in the second.
 
 ![Figure 3. The same 90 mornings, once among all mornings with rain and once among all mornings after a fall.](figs/03-en.svg)
 
-You would never confuse the two if the matter were furniture. The cat Euclid, asleep on the third chair, has four legs, and so has nearly every cat. But of the things with four legs in this kitchen, one is a cat, one is the table, and six are chairs. To know "most cats have four legs" is not yet to know that a thing with four legs is a cat.
+You would never confuse the two if the matter were furniture. Euclid, the cat that goes everywhere with Alice, was asleep on the third chair. He has four legs, and so has nearly every cat. But of the things with four legs in this kitchen, one is a cat, one is the table, and six are chairs. To know "most cats have four legs" is not yet to know that a thing with four legs is a cat.
 
 ::: {.verse}
 **The Brass Plate**
@@ -74,8 +74,8 @@ You would never confuse the two if the matter were furniture. The cat Euclid, as
 |
 | A cat has four legs, let us say.
 |     Is every chair a cat?
-| A question turned the other way
-|     Needs counting, after that.
+| A sentence turned the other way
+|     May be as wrong as that.
 :::
 
 ## A road with forks
@@ -94,11 +94,11 @@ To build a probability from all the roads that lead to it is called the rule of 
 
 $$P(\text{rain}\mid\text{fallen})=\frac{0.1\cdot0.9}{0.1\cdot0.9+0.9\cdot0.2}=\frac{0.09}{0.27}=\frac13$$
 
-One end, divided by all the ends that agree with the news. This is **Bayes' rule**. It turns "a fall, if rain" into "rain, if a fall", and it needs one number that the plate does not mention: how rare rain is.
+One end, divided by all the ends that agree with the news. This is **Bayes' rule**. It turns "a fall, if rain" into "rain, if a fall", and it needs two numbers that the plate does not mention. One is $0.2$: how often the needle also falls before a dry morning. The other is $0.1$: how rare rain is.
 
 ## The same needle in three places
 
-How much does that one number matter? The colleague by the sea has the same make of barometer. Suppose that it has the same $0.9$ and $0.2$ there. But in his town every second morning is wet. And suppose that a third one hangs in a desert, where it rains on one morning in a hundred.
+How much does the second of these numbers matter? The colleague by the sea has the same make of barometer. Suppose that it has the same $0.9$ and $0.2$ there. But in his town every second morning is wet. And suppose that a third one hangs in a desert, where it rains on one morning in a hundred.
 
 | Place | Rain | Fallen, and rain | Fallen, and dry | Rain, if fallen |
 |---|---:|---:|---:|---:|
@@ -108,11 +108,11 @@ How much does that one number matter? The colleague by the sea has the same make
 
 ![Figure 5. One make of barometer in three places: the chance of rain before the news, and after the needle has fallen.](figs/05-en.svg)
 
-The same needle, and three answers. By the sea you take the umbrella. In the desert the needle falls, and it still stays dry on $22$ of $23$ such mornings.
+By the sea you take the umbrella. In the desert the needle falls, and it still stays dry on $22$ of $23$ such mornings.
 
-Doctors know this well, because a medical test is a needle too. It may find nine ill people in ten, and also give an alarm for some healthy ones. If the illness is rare enough, most of the alarms come from healthy people. This is a reason for a second test, and no reason to pack one's bag.
+Doctors know this well, because a medical test is a needle too. It may find nine ill people in ten, and also give an alarm for some healthy ones. If the illness is rare enough, most of the alarms come from healthy people. A second test helps, because it is made only for the people with an alarm. Among them the illness is no longer so rare, and so a second alarm says much more than the first one.
 
-At noon the keeper took a small hammer and added a second line to the plate: *Also before 2 dry mornings out of 10.* Oliver, who had been right about nothing since breakfast, asked if one third was enough for an umbrella. The keeper thought that this was a question about umbrellas. How likely the rain is, one can count. How much one minds being wet, one has to ask oneself.
+At noon the keeper took a small hammer and added a second line to the plate: *Also before 2 dry mornings out of 10.* How rare rain is she left to the book, because that can change. Oliver, who had been right about nothing since breakfast, asked if one third was enough for an umbrella. The keeper said that he would have to ask himself how much he minded being wet.
 
 ## The road so far
 
@@ -130,16 +130,16 @@ And Saturday? The needle speaks about the next morning and about no other, so th
 |
 | Each fork you pass along the way
 | Takes its own share of all you weigh,
-| So multiply from fork to end,
-| Then add the ends that news will send.
+| So multiply, and when you're through
+| Add every end where the news is true.
 |
 | And when a good sign points to rain,
 | Ask: is rain rare? Then count again.
-| A good sign, where the rain is rare,
-| May have more dry days in its care.
+| A sign that's good, where rain is rare,
+| May mostly come when skies are fair.
 :::
 
-In the afternoon a farmer knocked at the door. The west wind had blown on Monday, he said, and when it blows on Monday, his grandmother used to look out for it on Friday. The keeper wrote it down, because she writes everything down. Alice looked at the note for a long time. A fact can raise a chance, and it can lower it. Can a new fact also be of no use at all?
+In the afternoon a farmer knocked at the door. There had been a west wind on Monday, he said, and after a west wind on Monday his grandmother had always expected another one on Friday. The keeper wrote it down, because she writes everything down. Alice looked at the note for a long time. A fact can raise a chance, and it can lower it. Can a new fact also be of no use at all?
 
 ## The mathematical secret
 
@@ -177,7 +177,7 @@ How to read the signs: $P(A\mid B)$ is read "the probability of $A$ given $B$", 
 3. A rival sells a barometer whose needle is painted on, and it always points to "dry". On how many of the thousand mornings is it right? On how many is the keeper's right, if a fall means "rain" and no fall means "dry"? Which one would you rather have?
 
 ::: {.answers}
-**Answers.** 1. $720$ of the $730$ mornings were dry, so $\frac{72}{73}$, about $0.986$. 2. Six squares have a sum from $10$, and five of them have a $6$ (only $5+5$ has none), so it is $\frac56$. The other way round, eleven squares have a $6$, and the same five have a sum from $10$, so it is $\frac5{11}$. 3. The painted one is right on $900$ mornings, the keeper's on $90+720=810$. But the painted needle never says anything new: after it, the chance of rain is still $\frac1{10}$. The keeper's needle changes it to $\frac13$ or to $\frac1{73}$. To be right often is easy where rain is rare. To help is something else.
+**Answers.** 1. $720$ of the $730$ mornings were dry, so $\frac{72}{73}$, about $0.986$. 2. Six squares have a sum from $10$, and five of them have a $6$ (only $5+5$ has none), so it is $\frac56$. The other way round, eleven squares have a $6$, and the same five have a sum from $10$, so it is $\frac5{11}$. 3. The painted one is right on $900$ mornings, the keeper's on $90+720=810$. But the painted needle never says anything new: after it, the chance of rain is still $\frac1{10}$. The keeper's needle changes it to $\frac13$ or to $\frac1{73}$, and this is a help when you decide about an umbrella.
 :::
 
 ## History notes

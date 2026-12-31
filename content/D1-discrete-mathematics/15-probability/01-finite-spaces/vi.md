@@ -7,9 +7,9 @@ by: "Con xúc xắc đỏ"
 
 Ngài thị trưởng muốn câu trả lời gói gọn trong một chữ, và để tiện đựng chữ ấy, ngài gửi kèm một chiếc phong bì dán sẵn tem. Thứ Bảy này, như mọi năm, cả thành phố sẽ ăn sáng trên cây cầu dài nhất, với sáu trăm chiếc ghế, bốn trăm quả trứng và một đội kèn đồng. *Thứ Bảy có mưa không?* ngài viết. *Có hay không, xin trả lời ngay.*
 
-Hôm ấy là thứ Hai, và lá thư nằm trên bàn bếp của trạm thời tiết, trên ngọn đồi phía sau thành phố. Bác giữ trạm thời tiết đi quanh cái bàn. Nếu bác viết "không" mà trời mưa, sáu trăm người sẽ ngồi ướt sũng trên cầu và nhớ đến bác. Nếu bác viết "có" mà trời nắng, họ sẽ ngồi nhà và cũng nhớ đến bác. Mà viết chữ nào thì bác cũng nói dối, vì bác có biết đâu. Thế nên bác mời giáo sư Abel lên đồi, và ông dẫn theo Alice với Oliver.
+Hôm ấy là thứ Hai, và lá thư nằm trên bàn bếp của trạm thời tiết, trên ngọn đồi phía sau thành phố. Bác giữ trạm thời tiết, một phụ nữ quen nói thật, đi quanh cái bàn. Nếu bác viết "không" mà trời mưa, sáu trăm người sẽ ngồi ướt sũng trên cầu và nhớ đến bác. Nếu bác viết "có" mà trời nắng, họ sẽ ngồi nhà và cũng nhớ đến bác. Mà viết chữ nào thì bác cũng nói dối, vì bác có biết đâu. Thế nên bác mời giáo sư Abel lên đồi, và ông dẫn theo Alice với Oliver.
 
-Oliver thấy chuyện này chẳng có gì khó. "Trời hoặc mưa, hoặc tạnh," cậu nói. "Có hai khả năng, vậy mỗi bên một nửa."
+Oliver thấy chuyện này chẳng có gì khó. "Trời hoặc mưa, hoặc không mưa," cậu nói. "Có hai khả năng, vậy mỗi bên một nửa."
 
 "Thứ Bảy này, đàn vịt hoặc khiêng cây cầu đi mất, hoặc để nó nguyên chỗ cũ," bác giữ trạm nói. "Thế cũng mỗi bên một nửa à?"
 
@@ -29,11 +29,11 @@ Có hai điều có thể xảy ra, nhưng một điều có thể nặng hơn �
 
 Alice đi lấy cát khô và cái cân nhà bếp. Mỗi buổi sáng trong sổ, cô bé cân ra một gam cát, rồi trút vào bốn chiếc túi, mỗi chữ một túi. Một nghìn gam là một ki-lô-gam, nên bốn túi cộng lại nặng vừa đúng một ki-lô-gam.
 
-![Hình 1. Một ki-lô-gam cát chia vào bốn túi. Bề rộng của mỗi phần là trọng lượng của nó.](figs/01-vi.svg)
+![Hình 1. Một ki-lô-gam cát chia thành bốn phần. Bề rộng của mỗi phần là trọng lượng của nó.](figs/01-vi.svg)
 
-Những điều có thể xảy ra gọi là các **kết quả**. Phải đặt tên cho chúng sao cho sáng nào cũng khớp với một cái tên, và chỉ một mà thôi. Con số ghi trên túi là **trọng lượng** của kết quả ấy. Không trọng lượng nào nhỏ hơn $0$, và tất cả cộng lại bằng $1$. Một danh sách hữu hạn các kết quả có trọng lượng như thế là một **không gian xác suất hữu hạn**. Nghe như tên một tòa nhà có hàng cột đá, còn ở đây nó là cái kệ bếp để bốn túi cát. Trọng lượng của một kết quả cũng được gọi là **xác suất** của kết quả ấy.
+Những điều có thể xảy ra gọi là các **kết quả**. Phải đặt tên cho chúng sao cho sáng nào cũng khớp với một cái tên, và chỉ một mà thôi. Con số ghi trên túi là **trọng lượng** của kết quả ấy (sách khác có khi gọi là trọng số). Không trọng lượng nào nhỏ hơn $0$, và tất cả cộng lại bằng $1$. Một danh sách hữu hạn các kết quả có trọng lượng như thế là một **không gian xác suất hữu hạn**. Cái tên thì dài, mà ở đây nó chỉ là tên của cái kệ bếp để bốn túi cát. Trọng lượng của một kết quả cũng được gọi là **xác suất** của kết quả ấy.
 
-Thế là bác giữ trạm đã có một con số cho ngài thị trưởng: xác suất trời mưa là $0{,}1$, tức một phần mười. Trước khi bỏ con số ấy vào phong bì, phải nói rõ hai điều. Phép đếm thì chính xác, một trăm buổi trong một nghìn buổi. Còn bảo rằng sáng thứ Bảy tới cũng giống các buổi sáng trong sổ, như một hạt cát nhắm mắt bốc ra từ cả ki-lô-gam, thì đó là một niềm tin. Vì niềm tin ấy, con số này chỉ là một ước lượng. Các quy tắc tính toán không cho biết trọng lượng từ đâu mà có. Chúng chỉ cho biết điều gì sẽ theo sau, một khi ta đã chấp nhận các trọng lượng đó.
+Thế là bác giữ trạm đã có một con số cho ngài thị trưởng: xác suất trời mưa là $0{,}1$, tức một phần mười. Trước khi bỏ con số ấy vào phong bì, phải nói rõ hai điều. Phép đếm thì chính xác: một trăm buổi trong một nghìn buổi. Còn bảo rằng sáng thứ Bảy tới cũng chỉ là một buổi như các buổi trong sổ, như thể ta nhắm mắt bốc một gam cát trong cả ki-lô-gam, thì đó là một niềm tin. Vì niềm tin ấy, con số này chỉ là một ước lượng. Các quy tắc tính toán không cho biết trọng lượng từ đâu mà có. Chúng chỉ cho biết: đã nhận các trọng lượng ấy thì phải suy ra điều gì.
 
 ## Mỗi câu hỏi là một chiếc giỏ
 
@@ -49,15 +49,15 @@ Chiếc giỏ rỗng nặng $0$: đó là câu hỏi mà chẳng buổi sáng n�
 
 $$P(\text{không ẩm})=1-0{,}3=0{,}7$$
 
-Phép trừ nhỏ này rất đáng nhớ. Có khi trong giỏ là một trăm túi mà trên kệ chỉ có một, lúc ấy cân cái kệ đỡ mất công hơn nhiều.
+Biến cố "không $A$" gọi là **biến cố đối** của $A$. Phép trừ nhỏ này rất đáng nhớ. Có khi trong giỏ là một trăm túi mà trên kệ chỉ có một, lúc ấy cân cái kệ đỡ mất công hơn nhiều.
 
 ## Bản dự báo ngày Chủ nhật
 
-Chủ nhật, bác giữ trạm dậy muộn. Người giữ trạm đời trước đã lo sẵn việc này. Anh đưa sữa ném hai con xúc xắc lên bậc cửa, một con đỏ và một con xanh, cộng hai số lại, rồi dò lời dự báo trên tấm bìa treo cạnh cửa. Tấm bìa có mười một dòng, từ $2$ đến $12$. Dòng $2$ ghi *tuyết*, dòng $7$ ghi *sương*, dòng $12$ ghi *mưa ếch*. Suốt hai mươi năm, cả thành phố cứ thắc mắc sao báo Chủ nhật lắm sương đến thế.
+Chủ nhật, bác giữ trạm dậy muộn. Người giữ trạm đời trước đã lo sẵn việc này. Anh đưa sữa gieo hai con xúc xắc lên bậc cửa, một con đỏ và một con xanh, cộng hai số lại, rồi dò lời dự báo trên tấm bìa treo cạnh cửa. Tấm bìa có mười một dòng, từ $2$ đến $12$. Dòng $2$ ghi *tuyết*, dòng $7$ ghi *sương*, dòng $12$ ghi *mưa ếch*. Lời dự báo ấy được in lên tờ báo Chủ nhật, và suốt hai mươi năm, cả thành phố cứ thắc mắc sao tờ báo lắm sương đến thế.
 
 Oliver đếm số dòng. Có mười một tổng, vậy cậu chia cho mỗi tổng một phần mười một. Nếu thế thì cứ khoảng mười một Chủ nhật lại có một lần mưa ếch trên mặt báo, và Alice nghĩ rằng chuyện ấy hẳn đã có người nhắc tới.
 
-Cô không bắt đầu từ tấm bìa mà bắt đầu từ hai con xúc xắc. Mỗi con là một khối lập phương, và nhìn hay sờ thì sáu mặt đều như nhau. Con đỏ chẳng hề để ý đến con xanh. Vậy có $6\cdot6=36$ cặp gồm một số đỏ và một số xanh, và không có lý do gì để cặp này nặng hơn cặp kia. Mỗi cặp nhận $\frac1{36}$. Đây cũng là một niềm tin, nhưng nó dựa vào hình dạng của khối lập phương chứ không dựa vào một nghìn buổi sáng.
+Cô bé bỏ tấm bìa sang một bên và bắt đầu từ hai con xúc xắc. Mỗi con là một khối lập phương, và nhìn hay sờ thì sáu mặt đều như nhau. Con đỏ chẳng hề để ý đến con xanh. Vậy có $6\cdot6=36$ cặp gồm một số đỏ và một số xanh, và không có lý do gì để cặp này nặng hơn cặp kia. Mỗi cặp nhận $\frac1{36}$. Đây cũng là một niềm tin, nhưng nó dựa vào hình dạng của khối lập phương chứ không dựa vào một nghìn buổi sáng.
 
 ![Hình 3. 36 cặp số của hai con xúc xắc, trong mỗi ô là tổng. Sáu ô có tổng bằng 7 được tô màu xanh.](figs/03-vi.svg)
 
@@ -71,28 +71,28 @@ Tổng $7$ nằm ở sáu ô, từ $1+6$ đến $6+1$, nên sương có xác su�
 |---|---:|---:|---:|---:|---:|---:|
 | Số ô của mỗi tổng | 1 | 2 | 3 | 4 | 5 | 6 |
 
-Oliver muốn tận mắt thấy, bèn ném xúc xắc mười lần. Cậu được hai lần sương, không lần nào tuyết, và một lần mưa ếch. Chuyện đó chẳng chứng minh được gì cho ai. Trong mười lần ném, gần như điều gì cũng có thể xảy ra, còn số ô thì đã đếm xong mà chẳng phải ném lần nào.
+Oliver muốn tận mắt thấy, bèn gieo xúc xắc mười lần. Cậu được hai lần sương, không lần nào tuyết, và một lần mưa ếch. Chuyện đó chẳng chứng minh được gì cho ai. Trong mười lần gieo, gần như điều gì cũng có thể xảy ra, còn số ô thì đã đếm xong mà chẳng phải gieo lần nào.
 
 ![Hình 4. Trọng lượng của mười một tổng. Đường nét đứt là một phần mười một của Oliver.](figs/04-vi.svg)
 
-Ai thích thì vẫn có thể lấy mười một tổng ấy làm kết quả. Chúng cũng là một không gian xác suất hữu hạn, với các trọng lượng trong Hình 4, cộng lại đúng $\frac{36}{36}$. Có điều các trọng lượng ấy không bằng nhau, nên không được đếm dòng. Chuyện "một nửa" lúc nãy cũng vậy. Oliver đã đếm những cái tên mà quên hỏi mỗi cái tên nặng bao nhiêu.
+Ai thích thì vẫn có thể lấy mười một tổng ấy làm kết quả. Chúng cũng là một không gian xác suất hữu hạn, với các trọng lượng trong Hình 4, cộng lại đúng $\frac{36}{36}$. Có điều các trọng lượng ấy không bằng nhau, nên không được đếm dòng. Chuyện "một nửa" lúc nãy cũng vậy. Oliver mới đếm tên, chưa hỏi mỗi tên nặng bao nhiêu.
 
 ::: {.verse}
 **Dự báo ngày Chủ nhật**
 
 | Sáng nay bác ngủ giường êm,
 | Hai con xúc xắc ngoài thềm lo mưa.
-| Đỏ xanh lăn mãi mới vừa,
+| Đỏ xanh, một cú lăn bừa,
 | Cộng nhau ra bảy, sương đưa khắp trời.
 | Mười hai thì ếch rơi rơi,
-| Ba mươi sáu ngả, một nơi ếch về.
-| Sương thì sáu ngả, nhiều ghê,
+| Ba mươi sáu cặp, một nơi ếch về.
+| Sương thì sáu cặp, nhiều ghê,
 | Bảo sao Chủ nhật tứ bề trắng phau.
 :::
 
 ## Cái chuông và cái chiêng
 
-Ở cuối tấm bìa còn mấy chữ in nhỏ: *Ra hai số giống nhau thì rung chuông. Được từ mười trở lên thì đánh chiêng.* Bác giữ trạm hỏi, thế thì bác hay bị đánh thức đến mức nào?
+Ở cuối tấm bìa còn mấy chữ in nhỏ: *Ra hai số giống nhau thì rung chuông. Được từ mười trở lên thì đánh chiêng.* Bác giữ trạm hỏi, thế thì xác suất bác bị đánh thức là bao nhiêu?
 
 Hai số giống nhau nằm ở $6$ ô. Tổng từ mười trở lên nằm ở $3+2+1=6$ ô. Oliver cộng lại được $12$. Nhưng khi cả hai con cùng ra $5$, hoặc cùng ra $6$, anh đưa sữa một tay rung chuông, một tay đánh chiêng. Hai ô ấy nằm trong cả hai chiếc giỏ, và Oliver đã cân chúng hai lần.
 
@@ -102,7 +102,7 @@ Vậy phải bớt đi một lần. Xác suất bác giữ trạm bị đánh th
 
 $$\frac6{36}+\frac6{36}-\frac2{36}=\frac{10}{36}$$
 
-Với hai biến cố $A$ và $B$ nào cũng thế: cộng hai xác suất, rồi trừ đi xác suất để cả hai cùng xảy ra. Nếu hai biến cố không có chung kết quả nào thì chẳng có gì để trừ. Chính vì vậy mà lúc nãy ta cộng thẳng sương với mưa. Còn nếu không biết phần chung là bao nhiêu, tổng ấy vẫn có ích, vì xác suất thật không thể lớn hơn tổng. Ở đây tổng cho biết: nhiều nhất là $\frac{12}{36}$.
+Với hai biến cố $A$ và $B$ nào cũng thế: cộng hai xác suất, rồi trừ đi xác suất để cả hai cùng xảy ra. Hai biến cố không có chung kết quả nào gọi là hai biến cố **xung khắc**, và khi ấy chẳng có gì để trừ. Chính vì vậy mà lúc nãy ta cộng thẳng sương với mưa. Còn nếu không biết phần chung là bao nhiêu, tổng ấy vẫn có ích, vì xác suất thật không bao giờ lớn hơn tổng. Với cái chuông và cái chiêng, tổng cho biết: nhiều nhất là $\frac{12}{36}$.
 
 Phép "không" cũng giúp được hai con xúc xắc. Xác suất có ít nhất một mặt $6$ là bao nhiêu? Số ô không có mặt $6$ nào là $5\cdot5=25$, vậy xác suất ấy là
 
@@ -114,26 +114,28 @@ Bốn giờ chiều, bác giữ trạm viết "Một phần mười" rồi dán 
 
 ![Hình 6. Từ một câu hỏi về buổi sáng đến một con số.](figs/06-vi.svg)
 
-Quanh bàn bếp chẳng ai nói được thứ Bảy có mưa hay không, và bây giờ cũng vậy. Nhưng "chẳng ai biết" chưa phải là hết chuyện. Ta có thể kể ra những điều có thể xảy ra, trao cho mỗi kết quả một trọng lượng, rồi cộng lại. Giáo sư Abel xếp bốn túi cát lên kệ, còn Alice viết lên phong bì của ngài thị trưởng:
+Quanh bàn bếp chẳng ai biết thứ Bảy có mưa hay không. Dù vậy, họ đã kể ra được những điều có thể xảy ra, cho mỗi kết quả một trọng lượng, rồi cộng lại. Giáo sư Abel xếp bốn túi cát lên kệ, còn Alice viết lên phong bì của ngài thị trưởng:
 
 ::: {.verse}
 **Cái kệ bếp**
 
 | Sáng mai có mấy kiểu trời,
-| Mỗi trời một túi, cân rồi ghi tên.
-| Cộng vào tất cả túi trên,
+| Mỗi trời một túi, cân rồi đặt lên.
+| Cộng đi cho đủ mọi tên,
 | Vừa tròn là một, chẳng thêm chút nào.
 | Hỏi điều gì, cứ gom vào
 | Những trời nói "có", cộng bao nhiêu phần.
 | Hai câu chung túi thì cần
-| Trừ đi một lượt phần cân tính thừa.
-| Nặng bằng nhau cả thì vừa:
-| Đếm ô là đủ, khỏi đưa cân nào.
+| Bớt đi một lượt, kẻo cân hai lần.
+| Ô nào cũng nặng một phần,
+| Đếm ô là đủ, chẳng cần đến cân.
 :::
 
 Mọi người đang uống trà thì chiếc phong vũ biểu trên tường kêu khẽ một tiếng, và cây kim tụt xuống. Bác giữ trạm nhìn nó rồi khép áo len lại. Trong sổ, mười buổi sáng thì có một buổi mưa. Khi đã thấy cây kim kia tụt, có còn là một phần mười nữa không?
 
 ## Bí mật toán học
+
+Cách đọc các ký hiệu: $\Omega$ là cái kệ có mọi kết quả, còn $\omega$ là một túi trên kệ. $\omega\in A$ nghĩa là kết quả $\omega$ nằm trong biến cố $A$. $A\subseteq B$ nghĩa là kết quả nào của $A$ cũng nằm trong $B$. Dấu $\sum$ lớn là lệnh cộng: dưới nó ghi $\omega\in A$ thì ta cộng trọng lượng của từng kết quả trong $A$. $A\cup B$ là biến cố xảy ra khi có $A$ hoặc $B$, hoặc cả hai, còn $A\cap B$ là biến cố cả hai cùng xảy ra. $\lvert A\rvert$ là số kết quả trong $A$, và $\varnothing$ là chiếc giỏ rỗng.
 
 > **Không gian xác suất hữu hạn** là một tập hữu hạn $\Omega$ gồm các kết quả, mỗi kết quả $\omega$ có một trọng lượng $p(\omega)\ge0$, sao cho tổng mọi trọng lượng bằng $1$.
 >
@@ -144,8 +146,6 @@ Mọi người đang uống trà thì chiếc phong vũ biểu trên tường k�
 > **Quy tắc:** $P(\varnothing)=0$, $P(\Omega)=1$, và $P(\text{không }A)=1-P(A)$. Nếu $A\subseteq B$ thì $P(A)\le P(B)$.
 >
 > $$P(A\cup B)=P(A)+P(B)-P(A\cap B)\le P(A)+P(B)$$
-
-Cách đọc các ký hiệu: $\Omega$ là cái kệ có mọi kết quả, còn $\omega$ là một túi trên kệ. $A\cup B$ là biến cố xảy ra khi có $A$ hoặc $B$, hoặc cả hai, còn $A\cap B$ là biến cố cả hai cùng xảy ra. $\lvert A\rvert$ là số kết quả trong $A$, và $\varnothing$ là chiếc giỏ rỗng.
 
 ## Sổ tay của Alice
 
@@ -170,7 +170,7 @@ Cách đọc các ký hiệu: $\Omega$ là cái kệ có mọi kết quả, còn
 
 ## Ghi chú lịch sử
 
-**Ba con xúc xắc và một người kiên nhẫn.** Thế kỷ 17, dân chơi xúc xắc bối rối vì trò ném ba con. Tổng $9$ và tổng $10$ đều ghép được từ sáu bộ ba, chẳng hạn $9$ từ $1$, $2$, $6$. Vậy mà, theo lời Galileo, quan sát lâu ngày khiến người chơi cho rằng $10$ lợi hơn $9$. Ông tìm ra lý do trên giấy. Bộ ba số khác nhau có sáu cách ra, bộ có hai số giống nhau có ba cách, bộ ba số giống nhau có một cách. Vậy trong $216$ cách ném, $27$ cách cho tổng $10$ và $25$ cách cho tổng $9$. Sáu bộ ba ấy không nặng bằng nhau.
+**Ba con xúc xắc và một người kiên nhẫn.** Thế kỷ 17, dân chơi xúc xắc bối rối vì trò gieo ba con. Tổng $9$ và tổng $10$ đều ghép được từ sáu bộ ba, chẳng hạn $9$ từ $1$, $2$, $6$. Vậy mà, theo lời Galileo, quan sát lâu ngày khiến người chơi cho rằng $10$ lợi hơn $9$. Ông tìm ra lý do trên giấy. Bộ ba số khác nhau có sáu cách ra, bộ có hai số giống nhau có ba cách, bộ ba số giống nhau có một cách. Vậy trong $216$ cách gieo, $27$ cách cho tổng $10$ và $25$ cách cho tổng $9$. Sáu bộ ba ấy không nặng bằng nhau.
 
 *Nguồn: Galileo, "Sopra le scoperte dei dadi", bản dịch tiếng Anh trên trang của Đại học York, "Galileo and dice".*
 

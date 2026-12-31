@@ -5,7 +5,7 @@ from sums import BOOK, DOUBLES, PAIRS, TEN, WAYS
 TEXT = {
     'en': dict(names=['sun', 'cloud', 'fog', 'rain'], whole='1 kilogram = 1000 mornings', kg='kg', basket='basket: the rolls get damp', shelf='shelf: the rolls stay crisp',
                red='red die', blue='blue die', sum='sum', line='1/11 ≈ 3.27/36', weights='weight in 36ths', snow='snow', frogs='frogs', fog='fog',
-               bell='6 doubles: bell', gong='6 sums from 10: gong', two='2 squares: both', all='6 + 6 − 2 = 10 squares',
+               bell='6 doubles: bell', gong='6 with 10 or more: gong', two='2 squares: both', all='6 + 6 − 2 = 10 squares',
                road=[('Outcomes', 'name all that can happen'), ('Weights', 'together they are 1'), ('Event', 'the bags in the basket'),
                      ('Not', '1 minus the basket'), ('Equal weights', 'it is enough to count'), ('Two baskets', 'add, subtract the overlap')],
                titles=['A bar of one kilogram in four parts: sun 0.4, cloud 0.3, fog 0.2, rain 0.1', 'Fog and rain lie in a basket of weight 0.3, sun and cloud stay on a shelf with 0.7',
@@ -89,7 +89,7 @@ def bars(t, num):
         x = 60 + k * 56
         s.rect(x, base - ways * unit, 40, ways * unit, BLUE, None, opacity=.75 if n == 7 else .4, r=3)
         s.text(x + 20, base + 22, num(n), bold=True)
-        s.text(x + 20, base - ways * unit + 22, num(ways), size=15)
+        s.text(x + 20, base - 10, num(ways), size=15)
         for m, name in ((2, 'snow'), (7, 'fog'), (12, 'frogs')):
             if n == m:
                 s.text(x + 20, base + 44, t[name], size=15)
