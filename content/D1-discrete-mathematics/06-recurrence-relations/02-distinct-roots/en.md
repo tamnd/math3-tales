@@ -33,7 +33,7 @@ Oliver climbed a little: 1, 3, 5, 11, 21, 43. He could have gone on like that up
 
 ## A question that is always the same
 
-A row that doubles exactly is made of the powers of 2: 2, 4, 8, 16, 32. Does this row keep the paver's rule? Oliver tried it at the first places where one can try.
+The best known row that doubles each time is the row of the powers of 2: 2, 4, 8, 16, 32. Does this row keep the paver's rule? Oliver tried it at the first places where one can try.
 
 $$8=4+2\cdot2,\qquad 16=8+2\cdot4,\qquad 32=16+2\cdot8$$
 
@@ -43,11 +43,17 @@ Must one now test the powers of 2 at every place, up to the end of the world? Lo
 
 ![Figure 2. Three places in the row of the powers of 2. After dividing, each of them asks the same question.](figs/02-en.svg)
 
-That is the reason for guessing a power. In a row of powers one gets from each number to the next with the same factor. So the three numbers that the rule compares always stand to each other in the same way, wherever one looks. Take the powers of any number $r$ except 0. At place $n$ the rule asks for $r^n=r^{n-1}+2r^{n-2}$. Divide by $r^{n-2}$, and $n$ is gone:
+That is the reason for guessing a power. In a row of powers one gets from each number to the next with the same factor. Take the powers of any number $r$ except 0. At place 4 the rule asks for $r^4=r^3+2r^2$, and dividing by $r^2$ leaves $r^2=r+2$. At place 5 it asks for $r^5=r^4+2r^3$. Here one divides by $r^3$, and again $r^2=r+2$ is left. At place $n$ the rule asks for $r^n=r^{n-1}+2r^{n-2}$. Divide by $r^{n-2}$, and $n$ is gone:
 
 $$r^2=r+2.$$
 
-If this one equation is true, the powers of $r$ keep the rule at every place, and if it is false, they fail at every place. Endlessly many questions have become a single one. It can be written as $r^2-r-2=0$, which is $(r-2)(r+1)=0$, and a product is 0 only if one of its factors is 0. So exactly two numbers will do. One is 2, and the other is $-1$.
+If this one equation is true, the powers of $r$ keep the rule at every place, and if it is false, they fail at every place.
+
+A number for which an equation is true is called a **root** of the equation. One root is known already, since $2^2=2+2$. To see if there are others, bring everything to one side: $r^2-r-2=0$. The left side is a product,
+
+$$r^2-r-2=(r-2)(r+1).$$
+
+You can test this by multiplying out: $r\cdot r+r-2r-2$. A product is 0 only if one of its factors is 0. So $r-2=0$ or $r+1=0$, and there are exactly two roots, 2 and $-1$. Indeed $(-1)^2=1$, and $-1+2=1$.
 
 Oliver took the chalk and crossed out the $-1$. The powers of $-1$ are $-1,1,-1,1$. Somebody who orders paths of one metre would then have minus one path. He would have to bring one along and leave it there.
 
@@ -62,7 +68,7 @@ Oliver took the chalk and crossed out the $-1$. The powers of $-1$ are $-1,1,-1,
 | He brought a path. They thanked him much
 |     And put it by the door,
 | And now the yard had none at all,
-|     Which was one path more.
+|     And that was one path more.
 :::
 
 ## Two wrong rows
@@ -91,29 +97,29 @@ Add the two lines, and $c$ drops out: $6b=4$. So $b=\frac23$, and then $c=\frac1
 
 $$a_n=\tfrac23\cdot2^n+\tfrac13\cdot(-1)^n=\frac{2^{n+1}+(-1)^n}3$$
 
-But only the first two numbers were put right. Who says that the others are right too? The rule does. The row of the paths and the mixture have the same first two numbers. The rule makes the third number out of these two, so the third is the same in both. The fourth comes from the second and the third, so it is the same as well, and it goes on like that, as far as there are paths.
+But only the first two numbers were put right. Are the others right too? The row of the paths and the mixture have the same first two numbers. The rule makes the third number out of these two, so the third is the same in both. The fourth comes from the second and the third, so it is the same as well, and it goes on like that, as far as there are paths.
 
-![Figure 4. The mixture for one to four metres. Take two thirds of the power of 2. One third taken off (white tip) or put on (orange tip) makes it a whole number.](figs/04-en.svg)
+![Figure 4. The mixture for one to four metres. The thick line stands at two thirds of the power of 2. One third taken off (white) or put on (orange) gives the number of paths.](figs/04-en.svg)
 
-For twenty metres they had to multiply 2 by itself until there were twenty-one of them. $2^{10}$ is 1024, so $2^{20}=1024^2=1\,048\,576$, and $2^{21}=2\,097\,152$. Add 1, since 20 is even, and divide by 3. That makes 699 051 different paths. The painter needed a longer cart.
+For twenty metres they had to multiply 2 by itself until there were twenty-one of them. $2^{10}$ is 1024, so $2^{20}=1024^2=1\,048\,576$, and $2^{21}=2\,097\,152$. Add 1, since 20 is even, and divide by 3. That makes 699 051 different paths, and the painter wrote it on his cart.
 
 ## What the formula says
 
-Now one can see why the numbers nearly double. The first part, $\frac23\cdot2^n$, doubles exactly. The second part is a third, added or taken away, and it never gets larger. So the root that is farthest from 0 decides how the row grows, unless its amount is 0, and the other one only makes it wobble. The number of paths is always the whole number next to $\frac23\cdot2^n$. For ten metres that is $682{.}67$, and there are 683 paths.
+Now one can see why the numbers nearly double. The first part, $\frac23\cdot2^n$, doubles exactly. The second part is a third, added or taken away, and it never gets larger. So the root 2 decides how the row grows, and the root $-1$ only makes it wobble. The number of paths is always the whole number nearest to $\frac23\cdot2^n$. For ten metres that is $682{.}67$, and there are 683 paths.
 
-![Figure 5. The number of paths, divided by the power of 2. The points lie by turns above and below two thirds, and each time the distance is halved.](figs/05-en.svg)
+![Figure 5. The number of paths, divided by the power of 2. The points lie by turns below and above two thirds, and each time the distance is halved. The scale on the left begins at 0.4 and not at 0.](figs/05-en.svg)
 
-If the painter had left his neighbour a yard with 2 paths of one metre and 4 paths of two metres, then $b=1$ and $c=0$, and there would be no wobble at all.
+If the painter had left his neighbour a yard with 2 paths of one metre and 4 paths of two metres, then $b=1$ and $c=0$, and there would be no wobble at all. In general the root that is farthest from 0 decides, if its amount is not 0 and if there is only one such root. The roots 2 and $-2$ are equally far from 0, and then neither part can be forgotten.
 
-The rule was good-natured in two ways. It is **linear**: it takes earlier numbers, multiplies them by fixed numbers and adds. And it is **homogeneous**: nothing else is added. Where one of these is missing, a row of powers does not hold, or two rows cannot be mixed.
+The rule was good-natured in three ways. It is **linear**: it adds multiples of earlier numbers, and it never multiplies two of them or squares one. It is **homogeneous**: nothing else is added. And its factors, here 1 and 2, are fixed numbers, the same at each place. The table shows what happens when one of these is missing.
 
 | Rule | What happens to the guess $r^n$ | Does the trick work? |
 |---|---|---|
 | $a_n=a_{n-1}+2a_{n-2}$ | One question, two roots | Yes, with two amounts |
 | $a_n=2a_{n-1}+a_{n-2}-2a_{n-3}$ | One question, $r^3=2r^2+r-2$, with the roots 1, $-1$ and 2 | Yes, with three amounts |
-| $a_n=a_{n-1}^2$ | The question changes with $n$ | No. And 2 + 3 squared is 25, not 4 + 9 |
-| $D_n=(n-1)(D_{n-1}+D_{n-2})$, the wrong envelopes | The factor $n-1$ changes with $n$ | No |
-| $T_n=2T_{n-1}+1$, the tower | The 1 does not shrink when one divides | Not like this |
+| $a_n=a_{n-1}^2$ | The question changes with $n$ | No, and two rows cannot be mixed: $(2+3)^2=25$, but $2^2+3^2=13$ |
+| $D_n=(n-1)(D_{n-1}+D_{n-2})$, the wrong envelopes | The factor $n-1$ changes with $n$ | No. Two rows can still be mixed, but no power keeps the rule |
+| $T_n=2T_{n-1}+1$, the tower | The 1 is divided too, and $n$ stays in the question | Not like this |
 
 ## The road so far
 
@@ -132,10 +138,10 @@ The rule was good-natured in two ways. It is **linear**: it takes earlier number
 | And what two rows can do alone,
 |     Their sum does as before.
 
-| So take two thirds, so take a third,
-|     And set the first two right:
-| The rule itself will do the rest,
-|     To twenty and out of sight.
+| So take two thirds, and take a third,
+|     And set the first two straight:
+| The rule itself will do the rest
+|     At three, at four, at eight.
 :::
 
 The paver liked the new trick and tried it at once on another rule. After a while he came back with his piece of paper. He had asked for two powers, and he had got 2 and 2. What does one do if both guesses come out the same?
@@ -146,7 +152,7 @@ The paver liked the new trick and tried it at once on another rule. After a whil
 >
 > $$r^2=p\,r+q.$$
 >
-> The polynomial $x^2-p\,x-q$ is the **characteristic polynomial**. If it has two different roots $r$ and $s$, then each row that keeps the rule is a mixture
+> The expression $x^2-p\,x-q$ is called the **characteristic polynomial**, and its roots are the numbers $x$ that make it 0. If it has two different roots $r$ and $s$, then each row that keeps the rule is a mixture
 >
 > $$a_n=b\,r^n+c\,s^n,$$
 >
@@ -154,7 +160,7 @@ The paver liked the new trick and tried it at once on another rule. After a whil
 >
 > With order $k$ and $k$ different roots it is the same, with $k$ amounts and $k$ first numbers. We take this last sentence on trust.
 
-The sign $r^n$ is read "$r$ to the power $n$". For two roots one always finds $b$ and $c$, because the two equations $rb+sc=a_1$ and $r^2b+s^2c=a_2$ have the determinant $rs(s-r)$, and this is not 0 when the roots are different and none of them is 0.
+The sign $r^n$ is read "$r$ to the power $n$". For two roots one always finds $b$ and $c$, because in the two equations $rb+sc=a_1$ and $r^2b+s^2c=a_2$ one of them can be made to drop out. Take the second equation and subtract $s$ times the first. Then $r(r-s)\,b=a_2-s\,a_1$ is left. The roots are different and none of them is 0, so $r(r-s)$ is not 0, and one can divide by it.
 
 ## Alice's notebook
 
@@ -173,7 +179,7 @@ The sign $r^n$ is read "$r$ to the power $n$". For two roots one always finds $b
 3. Start with 1, 1 and use the rule $a_n=a_{n-1}-a_{n-2}$. Write down ten numbers. Why does no ordinary number $r$ fit here?
 
 ::: {.answers}
-**Answers.** 1. The equation is $r^2=5r-6$, so $(r-2)(r-3)=0$. From $2b+3c=1$ and $4b+9c=5$ one gets $c=1$ and $b=-1$, so $a_n=3^n-2^n$. The third number is $27-8=19$, and the rule says $5\cdot5-6\cdot1=19$. 2. Yes. The rule can also be read backwards: $a_{n-2}=\frac12(a_n-a_{n-1})$. So the places 5 and 6 fix place 4, then 3, then 2, then 1. 3. The row is $1,1,0,-1,-1,0,1,1,0,-1$, and it runs in a circle of six. The equation would be $r^2-r+1=0$. But $r^2-r+1=(r-\frac12)^2+\frac34$ is never less than $\frac34$. With the complex numbers there are two roots, and then the trick works again.
+**Answers.** 1. The equation is $r^2=5r-6$, so $(r-2)(r-3)=0$. From $2b+3c=1$ and $4b+9c=5$ one gets $c=1$ and $b=-1$, so $a_n=3^n-2^n$. The third number is $27-8=19$, and the rule says $5\cdot5-6\cdot1=19$. 2. Yes. The rule can also be read backwards: $a_{n-2}=\frac12(a_n-a_{n-1})$. So the places 5 and 6 fix place 4, then 3, then 2, then 1. 3. The row is $1,1,0,-1,-1,0,1,1,0,-1$, and it runs in a circle of six. The equation would be $r^2-r+1=0$. But $r^2-r+1=(r-\frac12)^2+\frac34$ is never less than $\frac34$. There is a larger world of numbers, the complex numbers, in which a square can be negative. There the equation has two roots, and the trick works again.
 :::
 
 ## History notes

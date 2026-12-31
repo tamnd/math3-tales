@@ -13,7 +13,7 @@ TEXT = {
         titles=['The coloured paths: one of one metre, three of two metres, five of three metres',
                 'Three lines, 8 = 4 + 2 times 2, 16 = 8 + 2 times 4, 32 = 16 + 2 times 8, which all lead to 4 = 2 + 2 after dividing',
                 'The powers of 2, the powers of minus one and their sum 1, 5, 7, 17, each with the rule at place 4',
-                'Bars for one to four metres: two thirds of the power of 2, and one third taken away or added, make 1, 3, 5 and 11',
+                'Bars for one to four metres: a line at two thirds of the power of 2, and one third taken away or added, make 1, 3, 5 and 11',
                 'The quotients 1/2, 3/4, 5/8, 11/16 and so on lie by turns below and above two thirds and come closer and closer',
                 'Six steps: two colours, nearly double, one question, mixed rows, two amounts, twenty metres']),
     'vi': dict(
@@ -91,12 +91,16 @@ def mixture(t, num):
             s.rect(x, floor - blue, 60, third, 'none', ORANGE, 2)
         else:
             s.rect(x, floor - blue, 60, blue, LONG, INK, 1.5)
-            s.rect(x, floor - blue - third, 60, third, ORANGE, ORANGE, 2)
-        s.text(x + 30, floor - blue - 12, str(A[n]), size=19, bold=True)
+            s.rect(x, floor - blue - third, 60, third, WARM, ORANGE, 2)
+        s.line(x - 8, floor - blue, x + 68, floor - blue, INK, 4)
+        s.text(x + 30, floor - blue - (12 if n % 2 else third + 8), str(A[n]), size=19, bold=True)
         s.text(x + 30, floor + 24, f"{n} {t['one'] if n == 1 else t['unit']}", size=15)
         s.text(x + 30, floor + 50, f'{(B * TWOS[n]).numerator}/3 {"−" if n % 2 else "+"} 1/3', size=16)
-    for y, fill, edge, word in ((50, LONG, INK, t['blue']), (92, ORANGE, ORANGE, t['plus']), (134, 'none', ORANGE, t['minus'])):
-        s.rect(446, y - 13, 26, 16, fill, edge, 2)
+    for y, fill, edge, word in ((50, None, INK, t['blue']), (92, WARM, ORANGE, t['plus']), (134, 'none', ORANGE, t['minus'])):
+        if fill is None:
+            s.line(442, y - 5, 474, y - 5, INK, 4)
+        else:
+            s.rect(446, y - 13, 26, 16, fill, edge, 2)
         s.text(480, y, word, at='start', size=15)
     return s
 
@@ -109,6 +113,7 @@ def wobble(t, num):
     s.line(70, 214, 70, 30, INK, 2)
     s.line(70, level, 660, level, GREY, 2, '7 5')
     s.text(60, level + 6, '2/3', at='end')
+    s.text(60, 219, num(.4), at='end', size=15)
     points = [(20 + n * 78, base - high * A[n] / TWOS[n]) for n in range(1, 9)]
     s.curve(points, '#7fa8cc', 2)
     for n, (x, y) in enumerate(points, 1):
