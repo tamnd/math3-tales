@@ -1,5 +1,5 @@
 """The curve with handles: every number of N1 14.7. Run it, and it checks itself."""
-from math import comb
+from math import comb, cos, exp, lgamma, log, pi
 
 
 def valley(x):
@@ -45,6 +45,26 @@ def through(f, n, x):
     return total
 
 
+def crowded(f, n, x):
+    """The polynomial through n + 1 points of f that stand closer together towards both ends."""
+    top = low = 0
+    for k in range(n + 1):
+        place = (1 - cos(pi * k / n)) / 2
+        if abs(x - place) < 1e-13:
+            return f(place)
+        share = (-1)**k * (.5 if k in (0, n) else 1) / (x - place)
+        top, low = top + share * f(place), low + share
+    return top / low
+
+
+def middle(n):
+    """How far the wire with n + 1 handles is above the middle of the hill, for even n; handles beyond nine spreads weigh nothing."""
+    wide, start = min(n // 2, int(4.5 * n**.5)), lgamma(n + 1) - n * log(2)
+    step = wide // 20000 | 1
+    pairs = [(exp(start - lgamma(n // 2 + j + 1) - lgamma(n // 2 - j + 1)), zigzag(.5 + j / n, 45)) for j in range(-wide, wide + 1, step)]
+    return sum(w * h for w, h in pairs) / sum(w for w, _ in pairs) - .5
+
+
 def gap(g, f, points=400):
     return max(abs(g(i / points) - f(i / points)) for i in range(points + 1))
 
@@ -74,4 +94,10 @@ if __name__ == '__main__':
             assert sum(w for k, w in enumerate(weights(n, x)) if abs(k / n - x) >= .1) <= 1 / (4 * n * .01)
     wire = [sum(w * h for w, h in zip(weights(256, i / 1024), handles(zigzag, 256), strict=True)) for i in range(1025)]
     assert round(max(abs(wire[i] - zigzag(i / 1024)) for i in range(1025)), 2) == .08
+    # the numerical example for the far handles, and the price of one millimetre
+    assert abs(.25 / 100 / .1**2 - .25) < 1e-12 and abs(.25 / 1000 / .1**2 - .025) < 1e-12
+    assert abs(middle(256) - (curve(handles(zigzag, 256), .5) - .5)) < 1e-6
+    assert 2**24 > 16e6 and middle(2**24) > .001
+    assert round(gap(lambda x: crowded(valley, 20, x), valley, 2000), 3) == .015
+    assert gap(lambda x: crowded(zigzag, 256, x), zigzag, 4096) < .01
     print('ok')

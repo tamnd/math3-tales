@@ -18,17 +18,17 @@ TEXT = {
                 'The hill with bumps on bumps and two smooth curves that follow it. The curve with 257 handles is nearer than the one with 17',
                 'An arch drawn with four handles, two at its feet and two above. Threads and beads lead to one point of the arch',
                 'A map: the average divides into near handles and far handles, and both parts lead to one number n for all places'],
-        road=[('An average', 'of all the handles'), ('Near handles', 'one rope length d'), ('Far handles', 'little weight if n is large'), ('One n for all places', 'a polynomial close by')]),
+        road=[('An average', 'of all the handles'), ('Near handles', 'one width d for the board'), ('Far handles', 'little weight if n is large'), ('One n for all places', 'a polynomial close by')]),
     'vi': dict(
-        place='vị trí x (m)', height='độ cao (m)', valley='cái thung', wire='sợi dây', through='qua mọi tay cầm', hill='ngọn đồi', count='{} tay cầm', total='nhóm xa: {}', weight='trọng số',
-        titles=['Cái thung đáy nhọn với năm tay cầm. Sợi dây là một lòng chảo tròn, chỉ chạm hai tay cầm ngoài cùng và nằm cao hơn đáy',
-                'Cái thung với mười một tay cầm. Đường đi qua tất cả văng lên văng xuống ở gần hai mép. Sợi dây là một lòng chảo êm phía trên thung',
+        place='vị trí x (m)', height='độ cao (m)', valley='thung lũng', wire='sợi dây', through='qua mọi tay cầm', hill='ngọn đồi', count='{} tay cầm', total='nhóm xa: {}', weight='trọng số',
+        titles=['Thung lũng đáy nhọn với năm tay cầm. Sợi dây là một lòng chảo tròn, chỉ chạm hai tay cầm ngoài cùng và nằm cao hơn đáy',
+                'Thung lũng với mười một tay cầm. Đường đi qua tất cả văng lên văng xuống ở gần hai mép. Sợi dây là một lòng chảo êm phía trên thung lũng',
                 'Năm tay cầm nối nhau bằng chỉ, bốn hạt cườm ở giữa các sợi chỉ, rồi ba, hai và một hạt. Hạt cuối nằm trên sợi dây',
                 'Ba biểu đồ cột về trọng số tại chỗ 0,3. Càng nhiều tay cầm, trọng số càng dồn về quanh 0,3',
                 'Ngọn đồi có ụ mọc trên ụ và hai đường cong trơn chạy theo. Đường với 257 tay cầm gần hơn đường với 17',
                 'Một vòm cong vẽ bằng bốn tay cầm, hai ở chân và hai ở trên. Chỉ và hạt cườm dẫn tới một điểm của vòm',
                 'Sơ đồ: phép lấy trung bình chia thành nhóm gần và nhóm xa, cả hai cùng dẫn tới một số n cho mọi chỗ'],
-        road=[('Lấy trung bình', 'của mọi tay cầm'), ('Nhóm gần', 'chung một độ dài dây d'), ('Nhóm xa', 'n lớn thì trọng số nhỏ'), ('Một n cho mọi chỗ', 'có đa thức ở sát bên')]),
+        road=[('Lấy trung bình', 'của mọi tay cầm'), ('Nhóm gần', 'chung một độ rộng d'), ('Nhóm xa', 'n lớn thì trọng số nhỏ'), ('Một n cho mọi chỗ', 'có đa thức sát ngọn đồi')]),
 }
 XS = [i / 200 for i in range(201)]
 

@@ -31,7 +31,7 @@ Such a curve exists: through five points with different places there is exactly 
 | 17 | about 5.6 | 0.098 |
 | 21 | about 48 | 0.088 |
 
-With 21 handles his curve touches the valley at 21 places, and close to the ends, between two handles, it shoots up to the height of a church tower. It is right at all points where somebody looks, and wild at the places between them. The poor wire, which touches almost nothing, gets better each time.
+With 21 handles his curve touches the valley at 21 places, and close to the ends, between two handles, it shoots up to the height of a church tower. The wire touches almost nothing, but it gets better each time.
 
 ![Figure 2. Eleven handles. The curve through all of them swings out near the ends, the wire stays calm.](figs/02-en.svg)
 
@@ -45,25 +45,29 @@ Behind the front plate Alice found threads. Choose a place, say $x=\frac12$. A t
 
 In numbers: $0.5,\ 0.25,\ 0,\ 0.25,\ 0.5$ becomes $0.375,\ 0.125,\ 0.125,\ 0.375$, then $0.25,\ 0.125,\ 0.25$, then $0.1875,\ 0.1875$, and finally $0.1875$. At another place $x$ the beads do not sit in the middle, but at the part $x$ of each thread. For $x=0.3$ they have gone three tenths of the way from the left end of the thread to its right end.
 
-So the height of the wire is an average of the heights of the handles, and each handle has a weight in it. Take the threads backwards. A traveller starts at the last bead and walks towards the handles. At each bead he goes right with the chance $x$ and left with the chance $1-x$, and after 4 steps he reaches a handle. The weight of a handle is his chance to arrive there. At $x=0.3$ the five weights are about $0.24$, $0.41$, $0.26$, $0.08$ and $0.01$. Together they are 1.
+So the height of the wire is an average of the heights of the handles, and each handle has a weight in it. Each bead takes the share $1-x$ of its height from the left end of its thread and the share $x$ from the right end. Now read the threads backwards. A traveller starts at the last bead and walks towards the handles. At each bead he goes left with the chance $1-x$ and right with the chance $x$, and after 4 steps he reaches a handle. Along a way his chances are multiplied, and different ways are added, just as the shares are. So the weight of a handle is his chance to arrive there. The middle handle needs 2 steps to the right and 2 to the left. There are 6 such ways, and at $x=0.3$ its weight is $6\cdot0.3^2\cdot0.7^2$, about 0.26. All five weights are there about $0.24$, $0.41$, $0.26$, $0.08$ and $0.01$. Together they are 1.
 
 The curve that is made in this way is the **Bernstein polynomial** of the valley, of degree at most 4. With $n+1$ handles it has degree at most $n$.
 
 ## Why the wire comes close
 
-After $n$ steps with the chance $x$ the traveller has gone right about $nx$ times. So he arrives near the handle at the place $x$, and the more steps, the more sharply he does so. That is the whole secret of the wire: it asks mainly the handles that stand nearby.
+After $n$ steps with the chance $x$ the traveller has gone right about $nx$ times. So he arrives near the place $x$, and the more steps, the more sharply he does so. The wire listens mainly to the handles that stand nearby.
 
-![Figure 4. The weights of the handles at the place 0.3, for 5, 17 and 65 handles. Blue handles are less than 0.1 away.](figs/04-en.svg)
+![Figure 4. The weights of the handles at the place 0.3, for 5, 17 and 65 handles. Blue handles are less than 0.1 away. The bars get lower, because more handles share the weight 1.](figs/04-en.svg)
 
 How close is close enough? Let a gap be given, and divide it into two halves. We sort the handles into near ones and far ones.
 
-*Near handles.* The board has two ends, and they belong to it. So a hill without a jump has one rope length for the whole board (Chapter 6): two places that are less than this width $d$ apart differ in height by less than half the gap. All handles nearer than $d$ therefore stand almost at the right height, and their average is wrong by less than half the gap.
+*Near handles.* The board has two ends, and they belong to it. So for a hill without a jump one width $d$ serves the whole board: any two places less than $d$ apart differ in height by less than half the gap. Chapter 6 called this uniform continuity. All handles nearer than $d$ therefore stand almost at the right height, and their average is wrong by less than half the gap.
 
-*Far handles.* They may stand at quite wrong heights, but no more wrong than twice the largest height of the hill, and a largest height exists (Chapter 6). What saves us is that they weigh little. The average of the squared distance between $x$ and the traveller's handle is $\frac{x(1-x)}n$. We take this formula on trust here. It is never more than $\frac1{4n}$. A far handle has a squared distance of at least $d^2$, so the weight of all far handles together is at most
+*Far handles.* They may stand at quite wrong heights, but the error of each is at most twice the largest height of the hill, and a largest height exists (Chapter 6). What saves us is that they weigh little. Take the distance from $x$ to the handle where the traveller arrives, and square it. The average of this square is $\frac{x(1-x)}n$. We take this formula on trust here.
+
+Try it with $n=100$ at $x=\frac12$. The average square is $\frac{0.25}{100}=0.0025$. Call a handle far if it is at least $0.1$ away. Its square is then at least $0.01$. If the far handles had the weight $W$ together, they alone would bring at least $W\cdot0.01$ into the average. But the whole average is only $0.0025$, so $W$ is at most $\frac14$. With $n=1000$ it is at most $\frac1{40}$.
+
+In general the average square is at most $\frac1{4n}$, because $x(1-x)$ is largest in the middle, where it is $\frac14$. A far handle has a square of at least $d^2$. So the weight of all far handles together is at most
 
 $$\frac1{4nd^2}.$$
 
-With $n$ large enough, this pushes their share below the second half of the gap. And look: in $d$ and in $\frac1{4nd^2}$ there is no $x$. The same $n$ serves all places. That is a common day, and the wires converge **uniformly** to the hill.
+Their part of the error is at most this weight times twice the largest height. With $n$ large enough, that is less than the second half of the gap. Neither $d$ nor $\frac1{4nd^2}$ depends on $x$, so the same $n$ serves all places. That is a common day, and the wires converge **uniformly** to the hill.
 
 We have used nothing about the hill except that it has no jump on a board with both its ends. So each such hill, even the one that is smooth nowhere, has a polynomial as close to it as one likes, at all places at once. This is **Weierstrass's approximation theorem**.
 
@@ -71,33 +75,37 @@ We have used nothing about the hill except that it has no jump on a board with b
 
 ## The price, and the edge of the board
 
-The wire is reliable, but it is not fast. For the valley the largest gap is at the bottom: 0.188 metres with $n=4$, then 0.098 with $n=16$, 0.050 with $n=64$ and 0.025 with $n=256$. Four times as many handles halve the gap. For the hill it is worse: with 257 handles there are still about 8 centimetres missing. One millimetre is possible, says the theorem. It does not say that it is cheap, and for a machine one uses thriftier polynomials.
+The wire is reliable, but it is not fast. For the valley the largest gap is at the bottom: 0.188 metres with $n=4$, then 0.098 with $n=16$, 0.050 with $n=64$ and 0.025 with $n=256$. Four times as many handles halve the gap. For the hill it is worse. With 257 handles the wire is still wrong by about 8 centimetres, and the museum had asked for one millimetre. The theorem says that a millimetre can be reached. It does not say at what price: even with 16 million handles the wire is more than a millimetre too high at the middle of the hill.
+
+There are thriftier polynomials. Oliver's curve through all points becomes good if the points stand closer together towards both ends, in the right way. For the valley with 21 points the largest gap is then 1.5 centimetres instead of 48 metres. For the hill with 257 points it is just under 1 centimetre.
 
 The condition about the ends is needed. Take the height $\frac1x$ on the board from 0 to 1 without the place 0. It has no jump, but it rises beyond every number near 0. A polynomial stays below some height on the whole board. So somewhere the gap between them is more than one metre, whatever polynomial one takes.
 
-What the wire is good at is being led. If the handles may also move sideways, a few of them make a rounded shape, and whoever pulls at one sees the whole curve follow softly. Many drawing programs work like this, and so are the outlines of letters on a screen described, with three or four handles for each piece. Take that on trust, or open a drawing program and look for the handles.
+What the wire is good at is being led. Professor Abel, who had come to see the machine, pulled at one handle, and the whole curve followed softly. If the handles may also move sideways, a few of them make a rounded shape. Many drawing programs work like this, and so are the outlines of letters on a screen described, with three or four handles for each piece. Take that on trust, or open a drawing program and look for the handles.
 
 ![Figure 6. One arch of a letter, made with four handles. The threads are drawn for one place.](figs/06-en.svg)
 
 ::: {.verse}
-**The wire**
+**The Wire**
 
-| It does not touch the pegs it hears,
+| It does not touch all those it hears,
 |     It bends to each a bit.
 | The near ones shout into its ears,
 |     The far ones talk to it.
 |
-| And add more pegs, and more again,
-|     And it will come as near
-| As you have asked, on hill and plain,
-|     With one bound, there and here.
+| More handles, and at every place
+|     The gap gets small at last.
+| The wire comes at its own pace,
+|     And that is not so fast.
 :::
 
 ## The road so far
 
 ![Figure 7. The gap has two parts. The near handles need a hill without a jump and a board with ends, the far handles need many steps.](figs/07-en.svg)
 
-The schools got their hills, with a note about the missing centimetres. Seven boards now hang in Vessolm's workshop. Oliver walked past them and said that from now on he would name a common day for every hill that anybody showed him. "Good," said Alice, and she picked up a pencil. "I choose the hill, you name the day. Do you think I can still find a late place?"
+The schools got hills cut along Oliver's curve with 257 points, and the museum got an honest letter. "The gap is one centimetre, not one millimetre," wrote Vessolm. "A polynomial for your millimetre exists. It needs more handles than my machine can hold."
+
+Seven boards now hang in the workshop. Oliver walked past them and said that from now on he would name a common day for every hill that anybody showed him. "Good," said Alice, and she picked up a pencil. "I choose the hill, you name the day. Do you think I can still find a late place?"
 
 ## The mathematical secret
 
@@ -108,7 +116,7 @@ The schools got their hills, with a note about the missing centimetres. Seven bo
 > **Reason.** Let $|f|\le M$, and let $\delta$ belong to $\frac\varepsilon2$ in the uniform continuity of $f$. Then for all $x\in[0,1]$
 > $$|B_nf(x)-f(x)|\le\underbrace{\frac\varepsilon2}_{\text{near}}+\underbrace{2M\cdot\frac1{4n\delta^2}}_{\text{far}}.$$
 
-$f\big(\frac kn\big)$ is the height of the handle with number $k$, counted from 0. $\binom nk$ counts the ways with $k$ steps to the right, and $\binom nkx^k(1-x)^{n-k}$ is the weight. The weights are not negative and their sum is 1. The Greek letter $\varepsilon$ is the allowed gap, and $\delta$ is the rope length $d$ of the story. For $n>\frac M{\varepsilon\delta^2}$ the right side is less than $\varepsilon$. A board from $a$ to $b$ is first stretched or squeezed to the length 1. The polynomials for different $n$ are different in all their coefficients. They are not the partial sums of one power series.
+$f\big(\frac kn\big)$ is the height of the handle with number $k$, counted from 0. $\binom nk$ counts the ways with $k$ steps to the right, and $\binom nkx^k(1-x)^{n-k}$ is the weight. The weights are not negative and their sum is 1. The Greek letter $\varepsilon$ is the allowed gap, and $\delta$ is the width $d$ of the story. For $n>\frac M{\varepsilon\delta^2}$ the right side is less than $\varepsilon$. A board from $a$ to $b$ is first stretched or squeezed to the length 1. When $n$ grows, the constant term stays $f(0)$, but the other coefficients change in general. So the polynomials $B_nf$ are in general not the partial sums of one power series.
 
 ## Alice's notebook
 
