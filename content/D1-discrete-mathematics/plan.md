@@ -107,7 +107,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
 | 4.1 | Ten Pigeons, Nine Holes | Mười bồ câu, chín ô chuồng | They try for an evening to get around it. It is not the fault of the pigeons |
-| 4.2 | Somebody Is at Least Average | Có người ít nhất cũng bằng mức trung bình | A hundred pigeons and nine holes, and one hole has at least twelve in it. Nobody can say which |
+| 4.2 | Somebody Is at Least Average | Đâu thể ai cũng dưới mức trung bình | A hundred pigeons and nine holes, and one hole has at least twelve in it. Nobody can say which |
 | 4.3 | What the Hole Is | Cái gì là ô chuồng | Points on a stamp, sums of coins, days in a row. The trick is always to find the holes |
 | 4.4 | The Lighthouse That Came Back | Ngọn hải đăng quay về | The lamp turns by the same crooked angle each minute. Within ten minutes it points almost where it began, and the holes are pieces of the circle |
 | 4.5 | The Queue for the Ferry | Hàng người chờ phà | Ten people in a row. Four of them get taller or four of them get shorter, whatever the row is |
@@ -154,7 +154,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 8.1 | The New One Sits Down, or Takes a New Boat | Người mới ngồi ghép, hay lấy thuyền mới | One person more, and only two things can happen. So the next number comes from the last ones |
 | 8.2 | The Song with Four Lines | Bài hát bốn câu | Which lines rhyme with which? There are fifteen ways, as many as for four friends in boats |
 | 8.3 | Round Dances on the Pier | Những vòng múa trên cầu tàu | Everybody takes one hand, and the pier falls into rings. They count the ways by the number of rings |
-| 8.4 | Turn the Heap on Its Side | Lật nghiêng đống hàng | Crates in rows, the longest below. Seen from the side it is another heap, with as many crates |
+| 8.4 | Turn the Heap on Its Side | Lật nghiêng đống thùng | Crates in rows, the longest below. Seen from the side it is another heap, with as many crates |
 | 8.5 | The Last Drawers | Những ngăn kéo cuối cùng | Balls and boxes, alike or not: a chest with twelve drawers, one for each case, is full at last |
 
 ### Chapter 9: The Map without Distances | Tấm bản đồ không có khoảng cách
