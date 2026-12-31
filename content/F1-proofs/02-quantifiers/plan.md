@@ -1,60 +1,41 @@
-# Plan: A Key for Every Door
+# Knowledge list: A Key for Every Door
 
-F1, Chapter 2, sections 2.1 to 2.6. This page is for writers. It tells the end.
+This page is for writers. It has one line for each idea that a reader can explain after a tale. The place is the street with twelve doors, "Twelve Door Street" and "phố Mười Hai Cửa". The people are Alice, Oliver, Professor Abel, the cat Euclid and Kennax, the locksmith. The clerk at the small window comes in 2.6 only.
 
-| Line | Answer |
-| --- | --- |
-| Trouble | The locksmith has promised: "For every door there is a key." The town has paid for: "There is a key for every door." Each side holds up its paper, both papers are signed, and nobody hears that they are different |
-| Clock | The case is heard on Saturday at noon. If the locksmith loses, the shop closes, and nobody else can open the second gate |
-| Mystery | A door in a house wall that opens to bricks. On its inside is the second line of the old chalk |
-| Low point | 2.4. The children hear the difference at last, and it makes things worse. What the town has paid for cannot exist |
-| Rescue | 2.6. The two papers do not contradict each other. A third paper gets a "yes", and the town wants something that it can have |
-| Tool | Ask what goes into the hole, and ask who goes first |
-| Door riddle | It is printed over 2.1. Two promises with the same words. The answer is the order |
-| Way out | The guard punches the second hole, the gate opens, and behind it the rails end at a gorge. This opens Chapter 3 |
-
-## The chain
-
-| Day | Tale | What happens | Then |
+| Section | Idea | Wrong belief | Scene |
 | --- | --- | --- | --- |
-| Sunday | 2.1 The Sentence with a Hole in It | The mayor needs a list for the court from a form: "____ is locked". Alice brings 23 doors and Oliver 32. Nobody has miscounted. They have put different things into the hole. One of the things of Oliver is a door that is only painted, and with it on the list the locksmith loses at once | so they fix what a door is, and there are 60 of them |
-| Monday | 2.2 Every Door and Some Door | The locksmith must show "for every door there is a key" before the judge's clerk. Alice shows "some door opens with a hairpin" in one minute. Oliver tries 60 doors, ten minutes for each. The last one opens to bricks, and chalk is on it. Then a new door is hung, and his list is out of date | but Alice has a reason that does not look at the doors one by one |
-| Tuesday and Wednesday | 2.3 How to Catch a Boaster | A pedlar sells the mayor a key that "opens every door in this town". Oliver says that it opens none, and loses at the first door. The pedlar shows nineteen doors that he has chosen himself. Oliver needs one door, and it is number 12 | so the mayor turns to the locksmith: then she shall make such a key, for she has promised it |
-| Thursday | 2.4 The Promise with Two Ends | They put the two papers side by side. In a game with keys and doors Alice sees that all depends on who chooses first. Doors 7 and 12 want a different first tooth, so no key opens both | the town wants a thing that cannot exist. The locksmith packs |
-| Friday | 2.5 The One and Only | For the gate the court asks for more: there is a key, and there is only one. Alice tries forty other keys and thinks that this is a reason. Oliver compares two keys that both open, tooth by tooth | so the gate has one key, and nobody has cut it |
-| Saturday | 2.6 The Clerk Asks Who Goes First | At the small window the clerk names a door before the locksmith gives a key, or after it. That is the whole case. The third paper is "for every key there is a door that it does not open" | so there is a shelf with a hook for each door, a mayor who stands straight, and a gate that opens |
+| 2.1 | A predicate is a sentence with a hole. It becomes a statement when an element of the domain goes in | "... is locked" is already true or false | Kennax prints slips with a hole |
+| 2.1 | The domain is agreed first, and the answer depends on it | The domain is a small matter that one can leave out | Oliver locks the piano. The same equation on doors, on whole numbers and on spoons |
+| 2.1 | The truth set has all elements that make a true statement. To solve an equation is to find its truth set | An equation is a statement | Five locked doors of twelve |
+| 2.1 | "Not", "and" and "or" work on predicates, element by element | They need a new rule | The night slips |
+| 2.1 | With two holes the order counts, and one filled hole leaves a predicate | Two holes are filled in any order | Door 3 owes door 8 a cup of sugar |
+| 2.2 | "There is" means at least one. One example is enough, and it is called a witness | "Some" means a few, but not all | Alice finds one cat flap |
+| 2.2 | "For all" means each element, also the last one | Eleven good cases of twelve are enough | Oliver rings twelve bells and drinks twelve cups of tea |
+| 2.2 | An argument for one arbitrary element speaks for all. Examples never do this on an endless domain | Forty primes in a row are a proof | The formula n² + n + 41 |
+| 2.2 | The truth can change with the domain | The square of a number is never smaller than the number | The number 1/2 |
+| 2.2 | "For all" goes with "if", "there is" goes with "and". "For all" over nothing is true | A sentence about yellow doors is false if there is no yellow door | The yellow doors that hang upside down |
+| 2.3 | The opposite of "for all" is "there is one that does not" | The opposite of "all" is "none" | The boast on the sign and the bent key |
+| 2.3 | The opposite of "there is" is "for all, not" | One bad try is enough against "there is" | A box of 15 found keys at door 5 |
+| 2.3 | On a short list "for all" is a long "and", and "there is" is a long "or" | The two rules are new | Three keys on a hook |
+| 2.3 | The condition stays in the opposite | The condition is negated too | Keys that were cut on a Monday, and the odd primes |
+| 2.4 | "For every door there is a key" and "there is a key for every door" are two promises | Both papers say the same | Two signed papers and a table of five keys and five doors |
+| 2.4 | In the picture one asks for a mark in each column, or for a full row | One mark in each column makes a full row | The table with coloured cells |
+| 2.4 | The strong paper gives the weak one, but not the other way | They follow from each other | Doors 8 and 11 want different first teeth |
+| 2.4 | The second player has seen the first move. The sentence is true exactly when the player for "there is" can always win | The order is only style | The game at the counter. For each integer there is a larger one |
+| 2.5 | "Exactly one" is two claims: at least one, and at most one | One shows uniqueness by trying other things that fail | The only key to door 7, and a second one under the mat |
+| 2.5 | For "at most one", take two that both fit and show that they are equal | One must know the solution first | Three teeth, one after the other |
+| 2.5 | The number of solutions depends on the lock and on the domain | An equation has one solution | A table of locks with 0, 1, 4, 16 and 64 cuts. The equation x² = 4 |
+| 2.5 | The opposite of "exactly one" is "none, or two different ones" | The opposite is "none" | The painted door and door 8 |
+| 2.6 | A proof of "for all" is a rule that takes any element and gives a proof for it | One hands over many examples | The clerk names a number first |
+| 2.6 | A proof of "there is" is a pair: the witness and the reason | The witness alone is enough | A parcel with two parts |
+| 2.6 | The order of the quantifiers is the order of the turns at the window | One can use a name before it is given | Oliver hands in his answer too early |
+| 2.6 | The window checks the proof, not the meaning | A yes says that the statement is the one that was meant | The wrong paper with a right proof |
 
-The batons are a thing (the list of 60 doors), a change in the world (the new door), a person who comes in (the pedlar), a question (who chooses first) and a thing that is missing (the key of the gate).
+## The facts of the street
 
-## Who finds what
-
-| Tale | Who finds the idea | Who is wrong |
-| --- | --- | --- |
-| 2.1 | Oliver | Both. Each has a list that the other one cannot find a fault in |
-| 2.2 | Alice | Oliver, who thinks that 60 doors are a reason for the 61st |
-| 2.3 | Oliver | Oliver first, who answers "every" with "none" |
-| 2.4 | Alice | Everybody in town, for a year |
-| 2.5 | Oliver | Alice, who thinks that forty bad keys show that there is no second good one |
-| 2.6 | Both | Nobody. That is the surprise |
-
-## New people
-
-- **Kennax**, the locksmith. She keeps a copy of each key that she has cut, in buckets. Her wish is to see all of them hang in their places once. A search of the web on 2026-12-29 found no figure with this name. In Vietnamese she is "bà Kennax".
-- **The mayor** has only a trade. The mayor carries the keys of the town in one pocket and leans to that side. The wish of the mayor is one key instead of all these.
-- **The pedlar** has only a trade. He believes what he says. He has tried his key on nineteen doors, and he remembers these.
-
-The clerk at the small window is the one of Chapter 1. The clerk says "yes" or "no" and nothing else.
-
-## Things that must agree
-
-- The town is called the town of doors. Every house has more doors than windows.
-- A door is what hangs on hinges and lets a grown person walk through. On Sunday there are 60, with a painted number on each. On Monday evening there are 61. The case is about the 60 doors of Sunday, because the list is signed.
-- On Sunday at noon 24 of the 60 are locked. Alice had left out number 60, the door that opens to bricks. Oliver had eight things more: an oven, a hen house, a piano, a diary, a jam cupboard, a cat flap, the case of a cello and a door that is painted on the wall of the theatre.
-- A key is a list of three teeth, and each tooth has a height from 1 to 5. There are 125 keys. A lock wants a height at some of the three places and does not mind the other ones. The table of the 60 locks is in the file `sums.py` of tale 2.3, and the later tales use the same table.
-- Door 7 wants 2 at the first place and door 12 wants 5 there. No key opens both.
-- The key of the pedlar is 2-3-4. It opens 45 of the 60 doors, and door 12 is not one of them. No key opens more.
-- The lock of the gate wants 4-1-3. It is not one of the 60 doors.
-- The locksmith may not cut or turn a key for anybody before the case is heard. Therefore the gate stays shut all the week. For the court she may show a key.
-- The train stands at a small platform beside the gate. The children sleep in the last coach.
-- The chalk line on door 60: "Then there are two whole numbers, p above and q below, not both even". Nobody explains it.
-- The two papers are quoted again in 10.6 and in 12.3. The words are "For every door there is a key" and "There is a key for every door".
+- The street has twelve doors with the numbers 1 to 12. Beside door 12 there is a door that is only painted on the wall. It has no number, no hinge and no lock, and it does not belong to the twelve.
+- The keys have three teeth, and each tooth has a height from 1 to 4. So there are 64 cuts. "The same key" means the same cut.
+- A lock looks at some of the three teeth and wants a fixed height there. Door 8 wants 2 at the first tooth. Door 9 wants 3 at the second. Door 10 wants 1 at the third. Door 11 wants 4 at the first. Door 12 wants 3 at the second and 1 at the third. Door 7 wants 3, 1 and 4, so it looks at all three.
+- The five keys of 2.4 are A = 2-3-4, B = 4-3-1, C = 2-1-1, D = 4-2-2 and E = 2-3-1. The lock of door 11 is changed at the end of 2.4 and then wants 2 at the first tooth.
+- Doors 3 and 9 are blue. Doors 3, 7, 9 and 10 have a cat flap. No door is yellow. Each door has a bell.
+- Monday is 2.1, Tuesday 2.2, and so on. Saturday is 2.6. Alice and Oliver help in the shop of Kennax for this week. The workshop is on Sunday.

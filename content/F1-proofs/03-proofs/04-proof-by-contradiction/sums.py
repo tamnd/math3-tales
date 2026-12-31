@@ -1,36 +1,32 @@
-"""Every number and every claim of F1 3.4 that a reader can check."""
-from fractions import Fraction as F
+"""The numbers of F1 3.4: the near misses for the root of 2, cancelling, the parity steps, and the plank that is missing for the root of 4."""
+from fractions import Fraction
 from math import gcd, isqrt, sqrt
 
-LIST = [(3, 2), (7, 5), (17, 12), (41, 29)]                               # what Oliver cuts on Thursday
-assert [(p*p, 2*q*q) for p, q in LIST] == [(9, 8), (49, 50), (289, 288), (1681, 1682)]
-assert [p*p-2*q*q for p, q in LIST] == [1, -1, 1, -1]                     # too long, too short, too long, too short
-for (p, q), (r, s) in zip(LIST, LIST[1:], strict=False): assert s == p+q and r == p+q+q  # the rule of Oliver
-p, q = 1, 1
-for _ in range(60): assert abs(p*p-2*q*q) == 1; p, q = p+2*q, p+q          # puzzle 3: it stays off by one for ever
-for p in range(-40, 41):
-    for q in range(-40, 41): assert (p+2*q)**2-2*(p+q)**2 == -(p*p-2*q*q)  # and this is why
-assert 41*41 == 1681                                                      # Friday needs it
-assert abs(41/29-sqrt(2)) < 1/2000                                        # less than half a millimetre on a rod of one metre
+TRIES = [(7, 5), (17, 12), (41, 29), (99, 70)]
 
-assert all(isqrt(2*q*q)**2 != 2*q*q for q in range(1, 200001))            # no fraction with a lower number up to 200000
-for p in range(1, 60):                                                    # the four chairs
-    for q in range(1, 60):
-        a, b = p*p, 2*q*q
-        if p % 2: assert a % 2 == 1 and b % 2 == 0
-        elif q % 2: assert a % 4 == 0 and b % 4 == 2
-        else: assert gcd(p, q) >= 2
-# the folded paper: legs a and long side c give legs c-a and long side 2a-c
-c, a = 41, 29; seen = []
-while a > 1: c, a = 2*a-c, c-a; seen.append((c, a))
-assert seen == [(17, 12), (7, 5), (3, 2), (1, 1)]
-for a in range(1, 30):
-    for c in range(1, 60): assert (2*a-c)**2-2*(c-a)**2 == -(c*c-2*a*a)
-# puzzle 1: the root of 4 is 2; p*p = 4*q*q makes p even and says nothing about q
-assert F(2, 1)**2 == 4 and 2*2 == 4*1*1
-# puzzle 2: half of a positive fraction is smaller and positive
-assert all(0 < F(p, q)/2 < F(p, q) for p in range(1, 20) for q in range(1, 20))
-# the tablet
-x = 1+F(24, 60)+F(51, 3600)+F(10, 216000)
-assert f'{float(x):.8f}' == '1.41421296' and f'{sqrt(2):.8f}' == '1.41421356' and abs(x-F(141421296296, 10**11)) < F(1, 10**10)
-y = 42+F(25, 60)+F(35, 3600); assert 30*x == y                            # side 30, and the line across
+
+def row(p, q):
+    """The square of the upper number, twice the square of the lower one, and the difference."""
+    return p*p, 2*q*q, p*p-2*q*q
+
+
+def cancel(p, q):
+    """All stages of cancelling by the smallest common factor."""
+    out = [(p, q)]
+    while (g := gcd(p, q)) > 1:
+        d = next(k for k in range(2, g+1) if g % k == 0)
+        p, q = p//d, q//d
+        out.append((p, q))
+    return out
+
+
+if __name__ == '__main__':
+    assert [row(*t) for t in TRIES] == [(49, 50, -1), (289, 288, 1), (1681, 1682, -1), (9801, 9800, 1)]
+    assert [round(p/q, 4) for p, q in TRIES] == [1.4, 1.4167, 1.4138, 1.4143] and round(sqrt(2), 4) == 1.4142
+    assert cancel(42, 30) == [(42, 30), (21, 15), (7, 5)]
+    # a test, not a proof: no fraction with a denominator up to 20 000 has the square 2
+    assert all(isqrt(2*q*q)**2 != 2*q*q for q in range(1, 20001))
+    assert Fraction(2, 1)**2 == 4 and [(p, q) for q in range(1, 50) for p in range(1, 120) if p*p == 4*q*q and gcd(p, q) == 1] == [(2, 1)]
+    assert all(2*k != 2*j+1 for k in range(-50, 51) for j in range(-50, 51))  # a test, not a proof
+    assert 4*(1/2) == 2  # the square on the diagonal is made of four halves of the frame
+    print('ok')
