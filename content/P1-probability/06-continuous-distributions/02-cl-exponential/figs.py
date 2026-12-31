@@ -12,8 +12,8 @@ TEXT = {
         whole='the whole curve', cut='the first year is gone', rest='the rest, made 1000 high', again='it is the same curve', more='months from now',
         two='chance of two more', age='age, in hours or months', candle='candle', lamp='lamp', dead='the candle has burned out',
         door='lamp over the door', stairs='lamp on the stairs', pair='both', chance='chance that it still burns',
-        road=[('1000 lamps', 'each month a tenth goes'), ('Ask more often', 'the limit e to the minus t/10'), ('Rate and mean', '1/10 and 10 months'),
-              ('The birthday', 'the age cancels'), ('Only one law', 'a half month is a root'), ('Two lamps', 'the rates add')],
+        road=[('1000 lamps', 'the same danger at each age'), ('Ask more often', 'the limit e to the minus t/10'), ('Rate and mean', '1/10 and 10 months'),
+              ('The birthday', 'the age cancels'), ('Only one law', 'half a month: a square root'), ('Two lamps', 'the rates add')],
         titles=['A door in a wall. Over the door hangs a burning lamp, and beside it stands a cake with one candle. At the right a new lamp in an open box',
                 'A curve falls from 1000 at month 0 to 50 at month 30. At 6.9 months it is at 500, at 10 months at 368, at 12 months at 301',
                 'On the left the curve with its first year crossed out. On the right the rest of it, made taller, is equal to the whole curve',
@@ -25,8 +25,8 @@ TEXT = {
         whole='cả đường cong', cut='bỏ năm đầu', rest='phần còn lại, kéo cao lên 1000', again='vẫn là đường cong ấy', more='tháng, kể từ bây giờ',
         two='xác suất cháy thêm hai', age='tuổi, tính bằng giờ hoặc tháng', candle='nến', lamp='đèn', dead='nến đã cháy hết',
         door='đèn trên cửa', stairs='đèn cầu thang', pair='cả hai', chance='xác suất còn cháy',
-        road=[('1000 ngọn đèn', 'mỗi tháng mất một phần mười'), ('Xem dày hơn', 'giới hạn là e mũ trừ t/10'), ('Tốc độ và kỳ vọng', '1/10 và 10 tháng'),
-              ('Ngày sinh nhật', 'tuổi triệt tiêu'), ('Chỉ một phân phối', 'nửa tháng là một căn'), ('Hai ngọn đèn', 'hai tốc độ cộng lại')],
+        road=[('1000 ngọn đèn', 'mối nguy không theo tuổi'), ('Xem dày hơn', 'giới hạn là e mũ trừ t/10'), ('Tốc độ và kỳ vọng', '1/10 và 10 tháng'),
+              ('Ngày sinh nhật', 'tuổi triệt tiêu'), ('Chỉ một phân phối', 'nửa tháng: lấy căn bậc hai'), ('Hai ngọn đèn', 'hai tốc độ cộng lại')],
         titles=['Một cánh cửa trên tường. Phía trên treo ngọn đèn đang cháy, bên cạnh có chiếc bánh cắm một ngọn nến. Bên phải là chiếc đèn mới trong hộp mở',
                 'Đường cong đi từ 1000 ở tháng 0 xuống 50 ở tháng 30. Ở 6,9 tháng là 500, ở 10 tháng là 368, ở 12 tháng là 301',
                 'Bên trái là đường cong với năm đầu bị gạch bỏ. Bên phải, phần còn lại được kéo cao lên và trùng với cả đường cong',
@@ -99,8 +99,8 @@ def thousand(t, num):
 
 def birthday(t, num):
     s = Sheet(700, 330)
-    p = axes(s, 62, 260, 8.6, 190, (0, 12, 24, 30), t['months'], None, (0, .5, 1), num, lambda v: int(1000 * v))
-    s.rect(*p(0, 1), 12 * 8.6, 190, GREY, opacity=.18)
+    p = axes(s, 62, 260, 10, 190, (0, 12, 24, 30), t['months'], None, (0, .5, 1), num, lambda v: int(1000 * v))
+    s.rect(*p(0, 1), 12 * 10, 190, GREY, opacity=.18)
     s.poly([p(12, 0)] + [p(12 + k * .3, lit(12 + k * .3)) for k in range(61)] + [p(30, 0)], ORANGE, opacity=.35)
     curve(s, p, lit, 0, 12, GREY, 2.5)
     curve(s, p, lit, 12, 30, ORANGE)
@@ -109,8 +109,8 @@ def birthday(t, num):
     s.text(62, 30, t['whole'], at='start', bold=True)
     s.text(p(13, 0)[0], 92, t['cut'], at='start', size=15)
     s.line(p(13, 0)[0] - 4, 88, p(8, 0)[0], 104, INK, 1.2)
-    s.arrow(336, 160, 392, 160, INK, 3)
-    p = axes(s, 440, 260, 12.4, 190, (0, 6, 12, 18), t['more'], None, (0, .5, 1), num, lambda v: int(1000 * v))
+    s.arrow(376, 160, 430, 160, INK, 3)
+    p = axes(s, 486, 260, 10, 190, (0, 6, 12, 18), t['more'], None, (0, .5, 1), num, lambda v: int(1000 * v))
     s.poly([p(0, 0)] + [p(k * .3, lit(k * .3)) for k in range(61)] + [p(18, 0)], ORANGE, opacity=.35)
     curve(s, p, lit, 0, 18, ORANGE)
     s.text(676, 30, t['rest'], at='end', bold=True)

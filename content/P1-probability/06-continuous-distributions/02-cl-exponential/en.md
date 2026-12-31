@@ -7,7 +7,7 @@ by: "The lamp over the door, on its first birthday"
 
 On the day when the lamp over the door of the tea house was one year old, Oliver brought it a cake and its successor. The successor was a new lamp in a box. He had read that lamps of this kind burn for ten months on average, and here was one that had burned for twelve. It was two months late, he said, and it would be wise to change it before it went out and left the guests in the fog.
 
-The tea mistress cut the cake and left the box shut. This lamp could not wear out, she said. She filled it each evening and gave it a new wick whenever it needed one. Only an accident could put an end to it: a gust of wind, a moth with too much ambition, a guest with an umbrella. Then the glass broke, and that was that. The maker had sold thousands of such lamps, and ten months was the average of all of them.
+The tea mistress cut the cake and left the box shut. This lamp could not wear out, she said. She filled it each evening and gave it a new wick whenever it needed one. Only an accident could put an end to it: a gust of wind, a moth in a hurry, a guest with an umbrella. Then the glass broke, and that was that. The maker had sold thousands of such lamps, and ten months was the average of all of them.
 
 Is a lamp that has burned for a year nearer to its end than the new one in the box?
 
@@ -27,15 +27,15 @@ But the wind does not wait for the end of the month. So one looks twice a month,
 | twice a month | 1/20 | $1000\cdot0.95^{24}\approx292$ |
 | each day | 1/300 | $1000\cdot(\tfrac{299}{300})^{360}\approx301$ |
 
-If one looks more and more often, the number comes nearer and nearer to one value. That is the limit which makes the number $e$: when $n$ grows, $\bigl(1-\frac xn\bigr)^n$ comes near to $e^{-x}$. Here $x$ is $12\cdot\frac1{10}=1.2$, and $1000\,e^{-1.2}\approx301$. In the same way, the chance that a lamp still burns after $t$ months is
+If one looks more and more often, the number comes nearer and nearer to one value. That is the limit which makes the number $e\approx2.718$: when $n$ grows, $\bigl(1-\frac xn\bigr)^n$ comes near to $e^{-x}$. Here $x$ is $12\cdot\frac1{10}=1.2$, and a calculator gives $e^{-1.2}\approx0.301$. That is 301 lamps of 1000. In the same way, the chance that a lamp still burns after $t$ months is
 
 $$\mathbb P(T>t)=e^{-t/10}.$$
 
-A waiting time $T$ with this rule has the **exponential distribution**. One writes $T\sim\mathrm{Exp}(\lambda)$. The number $\lambda$, read "lambda", is the **rate**: how many accidents would come in one month to a lamp that is replaced at once each time. Here it is $\lambda=\frac1{10}$, and in general the chance to wait longer than $t$ is $e^{-\lambda t}$.
+A waiting time $T$ with this rule has the **exponential distribution**. One writes $T\sim\mathrm{Exp}(\lambda)$. The number $\lambda$, read "lambda", is the **rate**, the number of accidents per month on average. To count them, imagine a hook on which each broken lamp is replaced at once. Here there is one accident in ten months, so $\lambda=\frac1{10}$. In general the chance to wait longer than $t$ is $e^{-\lambda t}$.
 
-![Figure 2. A thousand lamps. In each month a tenth of those that burn would go out, so the curve falls more and more slowly.](figs/02-en.svg)
+![Figure 2. A thousand lamps. They go out at the rate of a tenth per month of those that still burn. The fewer burn, the fewer go out, and the curve falls more and more slowly.](figs/02-en.svg)
 
-How thick is the chance around the time $t$? What goes out is a tenth per month of what still burns. So the density is $\lambda e^{-\lambda t}$, the rate times the share that is left. It is highest at the start, and not because new lamps are weak. At the start there are most lamps.
+How thick is the chance around the time $t$? At each moment the lamps go out at the rate of a tenth per month of those that still burn. So the density is $\lambda e^{-\lambda t}$, the rate times the share that is left. It is highest at the start, and not because new lamps are weak. At the start there are most lamps.
 
 The rate is not the chance for a whole month. In the first month 95 lamps of 1000 go out and not 100, because a lamp that is out cannot go out a second time.
 
@@ -92,9 +92,9 @@ Perhaps other laws forget too? Let $G(t)$ be the share of new lamps that burn lo
 
 $$G(s+t)=G(s)\,G(t).$$
 
-Write $q$ for the share after one month. Then the share after two months is $q\cdot q=q^2$, and after $n$ months $q^n$. What about half a month? Two halves make a month, so $G(\frac12)$ times itself is $q$, and $G(\frac12)=\sqrt q$. In the same way a third of a month gives the cube root, and each fraction $\frac mn$ gives $q^{m/n}$. The times that are not fractions lie between fractions, as near as one likes. And the share never goes up while time passes, so there is no room left: $G(t)=q^t$ for every $t$.
+Suppose that $0.81$ of the lamps are left after one month. How many were left after half a month? Two halves make a month, so the share times itself must be $0.81$. It is $0.9$, the square root. Now write $q$ for any share after one month. After two months it is $q\cdot q=q^2$, after $n$ months $q^n$, and after half a month $\sqrt q$. In the same way a third of a month gives the cube root, and each fraction $\frac mn$ gives $q^{m/n}$. The times that are not fractions lie between fractions, as near as one likes. And the share never goes up while time passes, so there is no room left: $G(t)=q^t$ for every $t$.
 
-So one number, the share after one month, fixes the whole curve. This share is not 1, because then no lamp would ever go out. It is not 0, because then even the shortest time would have the share 0, and no lamp would ever burn. For each number between them there is a rate with $q=e^{-\lambda}$, and $q^t=e^{-\lambda t}$. A waiting time that forgets, at every age, has the exponential distribution. There is no other one.
+So one number, the share after one month, fixes the whole curve. This share is not 1, because then no lamp would ever go out. It is not 0, because the roots of 0 are 0 too: then nothing would be left after half a month, after a third, after the shortest time, and no lamp would ever burn. For each number between them there is a rate with $q=e^{-\lambda}$, and $q^t=e^{-\lambda t}$. A waiting time that forgets, at every age, has the exponential distribution. There is no other one.
 
 Things that wear out do not forget. The tea mistress has a candle in the window that burns out at some moment between 8 and 12 hours, all moments alike. Compare the two.
 
@@ -117,11 +117,11 @@ Two dangers are at work, and they do not know of each other: no gust reaches bot
 
 $$e^{-t/10}\cdot e^{-t/5}=e^{-\left(\frac1{10}+\frac15\right)t}=e^{-\frac3{10}t}.$$
 
-The first of two independent exponential waits is exponential again, and the rates add. The mean is $\frac{10}3$, about 3.3 months. That is shorter than each of the two, because sometimes the good lamp goes out first.
+The first of two independent exponential waits is exponential again, and the rates add. The mean is $\frac{10}3$, about 3.3 months. That is shorter than 5 months too. In ten months one expects one accident at the door and two on the stairs, so about one time in three the lamp over the door is the first.
 
 ![Figure 5. One lamp, the other lamp, and both together. After 3 months both still burn with the chance 0.741 · 0.549, about 0.407.](figs/05-en.svg)
 
-The law is at home where things break by chance and not by age. An atom of carbon 14 has no wick. In every 5700 years about half of the atoms that are left fall apart, and an atom that has waited for a million years is as good as new. From the share that is left in an old piece of wood one can read when the tree stopped growing. For people, shoes and candles the law is wrong, because they do get old.
+The law is at home where things break by chance and not by age. An atom of carbon 14 does not wear out. In every 5700 years about half of the atoms that are left fall apart, and an atom that has waited for a million years is as good as new. From the share that is left in an old piece of wood one can read when the tree stopped growing. For people, shoes and candles the law is wrong, because they do get old.
 
 ## The road so far
 
@@ -141,7 +141,7 @@ The law is at home where things break by chance and not by age. An atom of carbo
 |     To where it had begun.
 |
 | And what can never feel its age
-|     Falls only in one way:
+|     Falls so by night and day:
 | In equal times, at every stage,
 |     The same share goes away.
 :::
@@ -160,13 +160,13 @@ The tea mistress poured three cups to go with it, by eye, as always. One was a l
 >
 > **The first of two:** if $S\sim\mathrm{Exp}(\lambda)$ and $T\sim\mathrm{Exp}(\mu)$ are independent, then $\min(S,T)\sim\mathrm{Exp}(\lambda+\mu)$.
 
-Take care with the number in the brackets. Here it is the rate. Some books and programs write the mean in this place, and then $\mathrm{Exp}(10)$ is our lamp and not a lamp that goes out ten times a month. The mean and the median can be checked with the table, and the variance comes from the integral of $t^2\lambda e^{-\lambda t}$.
+In the third line $\ln2\approx0.693$ is the number with $e^{\ln2}=2$. Take care with the number in the brackets of $\mathrm{Exp}$. Here it is the rate. Some books and programs write the mean in this place, and then $\mathrm{Exp}(10)$ is our lamp and not a lamp that goes out ten times a month. The mean and the median can be checked with the table, and the variance comes from the integral of $t^2\lambda e^{-\lambda t}$.
 
 ## Alice's notebook
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
-| Exponential distribution | A thousand lamps, and each month a tenth of the rest | Waits for an accident |
+| Exponential distribution | A thousand lamps, and the same danger at each age | Waits for an accident |
 | Rate and mean | 10 000 months of light, 1000 accidents | Turn one into the other: $\frac1\lambda$ |
 | Median | Half of the lamps are gone after 6.9 months | See that the average is not the usual |
 | Memoryless | The curve without its first year | Decide if early change helps |
@@ -177,15 +177,15 @@ Take care with the number in the brackets. Here it is the rate. Some books and p
 
 1. A lamp has burned for two years. What is the chance that it burns for one more year?
 2. The tea mistress changes the candle in the window after 8 hours each time. What does she gain, and what does it cost her?
-3. The lamp over the door and the lamp on the stairs burn. Is it possible that the good lamp goes out first, and would you call this unfair?
+3. The lamp over the door and the lamp on the stairs burn. Can the lamp over the door go out first, and would you call this unfair?
 
 ::: {.answers}
-**Answers.** 1. It is $e^{-1.2}\approx0.30$, as for a new lamp. The two years do not count. 2. The window is never dark, because each candle burns for at least 8 hours. It costs her on average 2 hours of each candle, since a candle burns for 10 hours on average. 3. It is possible. Of three accidents, two come to the stairs and one to the door on average, so the good lamp is first about one time in three. A smaller rate is no promise.
+**Answers.** 1. It is $e^{-1.2}\approx0.30$, as for a new lamp. The two years do not count. 2. The window is never dark, because each candle burns for at least 8 hours. It costs her on average 2 hours of each candle, since a candle burns for 10 hours on average. 3. Yes, about one time in three, as we saw. It is not unfair. A smaller rate makes an accident rarer, but it does not forbid it.
 :::
 
 ## History notes
 
-**A bulb without a birthday problem.** In the fire station of Livermore in California hangs a light bulb that was first installed in 1901. It moved in 1903 and in 1976. In May 2013 its supply failed, and it was dark for at least nine and a half hours. Then somebody plugged it in again, and it shone. It gives 4 watts of light at present, 60 when it was new. One lamp proves nothing about the law of lamps, and this one was picked because it is old.
+**A bulb of more than a hundred years.** In the fire station of Livermore in California hangs a light bulb that was first installed in 1901. It moved in 1903 and in 1976. In May 2013 its supply failed, and it was dark for at least nine and a half hours. Then somebody plugged it in again, and it shone. It uses 4 watts of power at present, and it used 60 when it was new. One lamp proves nothing about the law of lamps, and this one was picked because it is old.
 
 *Source: the page "Facts" of the committee for the bulb, centennialbulb.org.*
 
