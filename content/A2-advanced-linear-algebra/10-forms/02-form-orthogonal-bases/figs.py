@@ -53,7 +53,7 @@ def surface(s, f, ox, oy, unit, rise, reach=N, n=14, low=-8, high=8):
 def order(t, num):
     s = Sheet(700, 330)
     at = surface(s, floor, 340, 150, 100, 9, high=11, low=-5)
-    for p, dy, name in (((1, 1), 0, t['a']), ((1, -1), 0, t['b'])):
+    for p, name in (((1, 1), t['a']), ((1, -1), t['b'])):
         x, y = at(*p)
         s.dot(x, y, INK, 5)
         end, down = (430, 275) if p[1] < 0 else (560, 200)
