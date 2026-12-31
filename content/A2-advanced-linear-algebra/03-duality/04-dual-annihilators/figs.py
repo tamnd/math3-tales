@@ -1,145 +1,164 @@
-"""The pictures of tale 3.4: the locked room, two planes that meet in one line, and the list against the room."""
+"""The six pictures of A2 3.4: a shaft as wide as a pencil, the gauges that show 0 in it, and two planes that meet."""
 from math import cos, radians, sin
 
-from kit import BLUE, GOLD, INK, PAPER, RED, cat, line, person, save, text
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import LIST, OTHER, ROOMS, SAME, SHAFT, read, times
 
-DARK, FLOOR, STEAM, IRON, BRICK, TIN = '#3f454d', '#2f343b', '#eef2f3', '#6d7680', '#5b463e', '#c9ced3'
-DUNMIRRA = ('clara', dict(h=158, coat='#4b5a52', hair='#3b3a36'))
-ISOLKA = ('nell', dict(h=126, coat='#7b5a74', hair='#5b4634'))
-IRMIRK = ('dealer', dict(coat='#3f4f5c', hair='#35302c'))
-
-
-def rect(x, y, w, h, c, extra=''):
-    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{c}" {extra}/>'
-
-
-def poly(pts, c, extra=''):
-    return '<path d="M'+' L'.join(f'{x:.1f} {y:.1f}' for x, y in pts)+f' Z" fill="{c}" {extra}/>'
-
-
-def dot(x, y, r, c, extra=''):
-    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{c}" {extra}/>'
-
-
-def minus(n):
-    return str(n).replace('-', '−')
-
-
-def gauge(x, y, r, n, rim=INK, lo=-10, hi=10, size=None, show=True):
-    """A gauge with a hand. Nought is at the top when lo = -hi."""
-    a = radians(-130+260*(n-lo)/(hi-lo))
-    b = [dot(x, y, r, PAPER, f'stroke="{rim}" stroke-width="{max(2, r*.12):.1f}"')]
-    b += [line(x+(r*.76)*sin(t), y-(r*.76)*cos(t), x+(r*.88)*sin(t), y-(r*.88)*cos(t), INK, 1.1) for t in (radians(-130+260*k/10) for k in range(11))]
-    b += [line(x, y, x+r*.7*sin(a), y-r*.7*cos(a), INK, max(2, r*.07)), dot(x, y, max(2.5, r*.09), INK)]
-    return b+([text(x, y+r*.68, minus(n), size or r*.5, INK, 'middle', 'font-weight="700"')] if show else [])
-
-
-def tin(x, y, row, w=34, h=30, size=20, c=INK):
-    """A label: a strip of tin with one window for each dial. (x, y) is the middle."""
-    n = len(row); x0 = x-n*w/2
-    b = [rect(x0-7, y-h/2-5, n*w+14, h+10, TIN, f'rx="4" stroke="{INK}" stroke-width="1.6"')]
-    for i, v in enumerate(row):
-        b += [rect(x0+i*w+3, y-h/2, w-6, h, PAPER, f'stroke="{INK}" stroke-width="1.2"'), text(x0+i*w+w/2, y+size*.35, minus(v), size, c)]
-    return b
+GREEN = '#398d76'
+NAMES = ['x − y', 'y − z', '3x − y − 2z', 'x + y']
+TEXT = {
+    'en': dict(
+        axes=['x: to the right', 'y: back', 'z: up'], corner='corner', shaft='shaft', ball='(1, 1, 1)', ball2='(2, 2, 2)', listed='on the list', off='not on the list',
+        rooms=['the corner', 'the shaft', 'the plane x = y', 'the whole rock'], room='room', list='list', size='dimension',
+        one='x − y = 0', two='y − z = 0', near='(1, 0, 0)', far='(3, 2, 2)', shadow='one shadow',
+        road=[('Zeros in the room', 'the annihilator'), ('Two gauges', 'make the whole list'), ('Small room', 'long list: sum 3'),
+              ('Two planes', 'give the shaft back'), ('One shadow', 'only the list reads it'), ('Not perpendicular', 'works on each field')],
+        titles=['A cube of two metres with its corner at the origin and the shaft on its diagonal, through (1, 1, 1) and (2, 2, 2)',
+                'Four dials for the place (1, 1, 1). Three hands stand at 0, the hand of x + y stands at 2',
+                'Four bars of length 3, divided between room and list: 0 and 3, 1 and 2, 2 and 1, 3 and 0',
+                'In a cube the upright plane x = y and the slanting plane y = z cross in the diagonal, the shaft',
+                'The shaft and a line parallel to it through (1, 0, 0) and (3, 2, 2), with the readings of x − y and x + y at both places',
+                'Six steps: zeros in the room, two gauges, small room, two planes, one shadow, not perpendicular']),
+    'vi': dict(
+        axes=['x: sang phải', 'y: vào sâu', 'z: lên cao'], corner='góc sàn', shaft='đường hầm', ball='(1; 1; 1)', ball2='(2; 2; 2)', listed='có trong danh sách', off='không có',
+        rooms=['cái góc', 'đường hầm', 'mặt phẳng x = y', 'cả khối đá'], room='phòng', list='danh sách', size='số chiều',
+        one='x − y = 0', two='y − z = 0', near='(1; 0; 0)', far='(3; 2; 2)', shadow='một cái bóng',
+        road=[('Số 0 trong phòng', 'linh hóa tử'), ('Hai đồng hồ', 'làm ra cả danh sách'), ('Phòng nhỏ', 'danh sách dài: tổng 3'),
+              ('Hai mặt phẳng', 'trả lại đường hầm'), ('Một cái bóng', 'chỉ danh sách đọc được'), ('Khác vuông góc', 'đúng trên mọi trường')],
+        titles=['Khối lập phương cạnh hai mét có một đỉnh ở gốc, đường hầm là đường chéo qua (1; 1; 1) và (2; 2; 2)',
+                'Bốn mặt số cho điểm (1; 1; 1). Ba kim đứng ở 0, kim của x + y đứng ở 2',
+                'Bốn thanh dài 3, chia cho phòng và danh sách: 0 và 3, 1 và 2, 2 và 1, 3 và 0',
+                'Trong khối lập phương, mặt phẳng đứng x = y và mặt phẳng nghiêng y = z cắt nhau theo đường chéo, đó là đường hầm',
+                'Đường hầm và một đường song song đi qua (1; 0; 0) và (3; 2; 2), kèm số chỉ của x − y và x + y tại hai điểm',
+                'Sáu bước: số 0 trong phòng, hai đồng hồ, phòng nhỏ, hai mặt phẳng, một cái bóng, khác vuông góc']),
+}
 
 
-def flat(x0, y0, k, yaw=28, tilt=20):
-    """A view of space. at(a, b, c) is a point of the paper, and a third number says how near it is."""
-    ca, sa, ct, st = cos(radians(yaw)), sin(radians(yaw)), cos(radians(tilt)), sin(radians(tilt))
-
-    def at(a, b, c):
-        u, v = a*ca-b*sa, a*sa+b*ca
-        return x0+k*u, y0-k*(c*ct+v*st)
-    return at
+def space(x0, y0, u):
+    """Places in space on the sheet: x to the right, y back, z up."""
+    return lambda x, y, z: (x0 + u * (x + .5 * y), y0 - u * (z + .32 * y))
 
 
-def hull(pts):
-    """The corners of the outline of some points, once round."""
-    half = []
-    for q in (sorted(pts), sorted(pts, reverse=True)):
-        h = []
-        for p in q:
-            while len(h) > 1 and (h[-1][0]-h[-2][0])*(p[1]-h[-2][1]) <= (h[-1][1]-h[-2][1])*(p[0]-h[-2][0]):
-                h.pop()
-            h.append(p)
-        half += h[:-1]
-    return half
+def cube(s, p, n, width=1.2):
+    for a in (0, n):
+        for b in (0, n):
+            hidden = '5 5' if a == n and b == 0 else ''
+            s.line(*p(0, a, b), *p(n, a, b), GREY, width, hidden)
+            s.line(*p(a, 0, b), *p(a, n, b), GREY, width, '5 5' if a == 0 and b == 0 else '')
+            s.line(*p(a, b, 0), *p(a, b, n), GREY, width, '5 5' if a == 0 and b == n else '')
 
 
-def axes(at, r, names=('1', '2', '3')):
-    b = []
-    for i, n in enumerate(names):
-        e = [0, 0, 0]; e[i] = r
-        b += [line(*at(0, 0, 0), *at(*e), IRON, 1.6)]
-        e[i] = r*1.16
-        x, y = at(*e); b.append(text(x, y+6, n, 17, IRON, 'middle', 'font-weight="700"'))
-    return b
+def shaft(t, num):
+    s = Sheet(700, 370)
+    p = space(170, 320, 92)
+    cube(s, p, 2)
+    s.arrow(*p(0, 0, 0), *p(2.5, 0, 0), INK, 2)
+    s.arrow(*p(0, 0, 0), *p(0, 2.5, 0), INK, 2)
+    s.arrow(*p(0, 0, 0), *p(0, 0, 2.5), INK, 2)
+    for i, (name, place, dx, dy) in enumerate((('x', (2.5, 0, 0), 12, 5), ('y', (0, 2.5, 0), 12, 2), ('z', (0, 0, 2.5), 0, -10))):
+        x, y = p(*place)
+        s.text(x + dx, y + dy, name, bold=True)
+        s.text(520, 200 + 26 * i, t['axes'][i], at='start')
+    s.line(*p(-.3, -.3, -.3), *p(2.4, 2.4, 2.4), ORANGE, 7)
+    # the three metres that lead to (1, 1, 1)
+    for a, b in (((0, 0, 0), (1, 0, 0)), ((1, 0, 0), (1, 1, 0)), ((1, 1, 0), (1, 1, 1))):
+        s.line(*p(*a), *p(*b), BLUE, 3.5)
+    for k, name in ((1, 'ball'), (2, 'ball2')):
+        x, y = p(*times(k, SHAFT))
+        s.dot(x, y, INK, 7)
+        s.text(x + 14, y + 14, t[name], at='start', bold=True)
+    x, y = p(2.4, 2.4, 2.4)
+    s.text(x + 12, y + 4, t['shaft'], at='start', bold=True)
+    x, y = p(0, 0, 0)
+    s.text(x - 14, y - 8, t['corner'], at='end')
+    return s
 
 
-def plane(at, u, v, r, c, op):
-    p = [at(*[r*(s*u[i]+t*v[i]) for i in range(3)]) for s, t in ((-1, -1), (1, -1), (1, 1), (-1, 1))]
-    return [poly(p, c, f'opacity="{op}" stroke="{INK}" stroke-width="1.4"')]
+def dials(t, num):
+    s = Sheet(700, 240)
+    for i, (gauge, name) in enumerate(zip([*LIST, OTHER], NAMES, strict=True)):
+        x, y, r, shown = 95 + 170 * i, 110, 62, read(gauge, SHAFT)
+        s.add(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{SAND}" stroke="#a9873a" stroke-width="6"/>')
+        for k in range(-3, 4):
+            a = radians(90 - 40 * k)
+            s.text(x + (r - 17) * cos(a), y - (r - 17) * sin(a) + 5, num(k), size=14)
+        a = radians(90 - 40 * shown)
+        s.arrow(x, y, x + 30 * cos(a), y - 30 * sin(a), ORANGE if shown else BLUE, 4)
+        s.dot(x, y, INK, 4)
+        s.text(x, 30, name, bold=True)
+        s.text(x, 204, t['off'] if shown else t['listed'], size=15)
+    return s
 
 
-if __name__ == '__main__':
-    # ---- 1: the door
-    W, H, FL = 760, 400, 340
-    b = [rect(0, 0, W, H, BRICK), rect(0, FL, W, H-FL, '#4a4f57')]+[line(0, y, W, y, '#6a544a', 1.5) for y in range(20, FL, 20)]
-    b += [rect(296, 116, 168, 224, '#59616a', f'stroke="{INK}" stroke-width="4"')]+[dot(x, y, 4, '#2f343b') for x in (308, 452) for y in range(130, 330, 24)]+[rect(300, 332, 160, 8, '#15171a'), dot(436, 232, 9, '#15171a'), rect(433, 232, 6, 18, '#15171a')]
-    for k, l in enumerate([(1, -1, 0), (0, 1, -1), (1, 0, -1), (2, -1, -1), (1, -2, 1)]):
-        b += gauge(50+92*k if k < 3 else 510+92*(k-3), 60, 29, 0, IRON, -16, 16, 16)+tin(50+92*k if k < 3 else 510+92*(k-3), 108, l, 21, 20, 13)
-    for k, (l, n) in enumerate([((1, 1, 1), 12), ((1, 0, 0), 4)]):
-        b += gauge(604+92*k, 170, 29, n, IRON, -16, 16, 16)+tin(604+92*k, 218, l, 21, 20, 13)
-    b += [person(IRMIRK, 236, 378, 1.1, -1, 40), person('abel', 96, 380, 1.05, 1), person('oliver', 520, 384, 1.05, -1, 30), person('alice', 600, 386, 1.0, -1, 60), person(ISOLKA, 690, 384, 1.0, -1)]
-    b += [cat(378, 372, .75)]
-    save('1-door.svg', W, H, b, 'An iron door without a window, with a narrow gap at its foot, and the cat sits in front of it. Five gauges with the labels 1, −1, 0 and 0, 1, −1 and 1, 0, −1 and 2, −1, −1 and 1, −2, 1 show 0. The gauge with 1, 1, 1 shows 12, and the one with 1, 0, 0 shows 4')
+def bars(t, num):
+    s = Sheet(700, 270)
+    for x, key, colour in ((300, 'room', ORANGE), (430, 'list', BLUE)):
+        s.rect(x, 14, 20, 16, colour, r=3, opacity=.75)
+        s.text(x + 28, 28, t[key], at='start', bold=True)
+    for i, ((a, b), name) in enumerate(zip(ROOMS, t['rooms'], strict=True)):
+        y = 50 + 46 * i
+        s.text(218, y + 23, name, at='end')
+        s.rect(236, y, 130 * a, 34, ORANGE, r=3, opacity=.75)
+        s.rect(236 + 130 * a + (2 if a else 0), y, 130 * b, 34, BLUE, r=3, opacity=.75)
+        for x, n in ((236 + 65 * a, a), (236 + 130 * a + 65 * b, b)):
+            if n:
+                s.text(x, y + 23, num(n), '#fff', bold=True)
+    for k in range(4):
+        s.text(236 + 130 * k, 254, num(k), GREY, size=14)
+    s.text(218, 254, t['size'], GREY, at='end', size=14)
+    return s
 
-    # ---- 2: two noughts, two planes, one line
-    W, H = 760, 330
-    b = []
-    d1, u1, d2, u2 = (1, 1, 0), (0, 0, 1), (0, 1, 1), (1, 0, 0)
-    for j, x in enumerate((128, 380, 632)):
-        at = flat(x, 180, 52)
-        if j != 1:
-            b += plane(at, d1, u1, 1.45, RED, .45)
-        if j != 0:
-            b += plane(at, d2, u2, 1.45, BLUE, .4)
-        b += axes(at, 2.0)
-        if j == 2:
-            b.append(line(*at(-1.6, -1.6, -1.6), *at(1.6, 1.6, 1.6), INK, 6))
-        b += tin(x, 28, [(1, -1, 0), (0, 1, -1), (1, -1, 0)][j], 28, 24, 16) if j < 2 else tin(x-52, 28, (1, -1, 0), 27, 24, 16)+tin(x+52, 28, (0, 1, -1), 27, 24, 16)
-    save('2-planes.svg', W, H, b, 'Space with one axis for each of the three dials. On the left is the plane where the gauge 1, −1, 0 shows nought. In the middle is the plane for 0, 1, −1. On the right are both planes, and they meet in one line that goes up at a slant')
 
-    # ---- 3: the list and the room
-    W, H = 760, 250
-    b = []
-    for j, x in enumerate((100, 288, 476, 664)):
-        at = flat(x, 172, 32)
-        c = [(p, q, r) for p in (-1.5, 1.5) for q in (-1.5, 1.5) for r in (-1.5, 1.5)]
-        E = [(p, q) for i, p in enumerate(c) for q in c[i+1:] if sum(s != t for s, t in zip(p, q, strict=True)) == 1]
-        if j == 0:
-            b.append(poly(hull([at(*p) for p in c]), GOLD, 'opacity=".6"'))
-        b += [line(*at(*p), *at(*q), IRON, 1.3) for p, q in E]
-        if j == 1:
-            b += plane(at, d1, u1, 1.5, GOLD, .7)
-        if j == 2:
-            b.append(line(*at(-1.5, -1.5, -1.5), *at(1.5, 1.5, 1.5), GOLD, 7))
-        if j == 3:
-            b.append(dot(*at(0, 0, 0), 8, GOLD, f'stroke="{INK}" stroke-width="1.6"'))
-        for k in range(j):
-            b += gauge(x+(k-(j-1)/2)*52, 34, 21, 0, IRON, size=13)
-        if not j:
-            b.append(text(x, 44, '–', 28, INK, 'middle'))
-    save('3-list.svg', W, H, b, 'Four boxes. With no gauge on nought the whole box is gold. With one gauge a plane is left, with two gauges a line, and with three gauges one point')
+def planes(t, num):
+    s = Sheet(700, 350)
+    p = space(200, 305, 105)
+    cube(s, p, 2)
+    s.poly([p(0, 0, 0), p(2, 2, 0), p(2, 2, 2), p(0, 0, 2)], fill=BLUE, stroke=BLUE, width=2, opacity=.28)
+    s.poly([p(0, 0, 0), p(2, 0, 0), p(2, 2, 2), p(0, 2, 2)], fill=GREEN, stroke=GREEN, width=2, opacity=.28)
+    s.line(*p(0, 0, 0), *p(2, 2, 2), ORANGE, 7)
+    x, y = p(0, 0, 1.2)
+    s.text(x - 14, y, t['one'], at='end', bold=True)
+    x, y = p(1.6, 0, 0)
+    s.text(x, y + 26, t['two'], bold=True)
+    x, y = p(2, 2, 2)
+    s.text(x + 14, y + 5, t['shaft'], at='start', bold=True)
+    return s
 
-    # ---- the play
-    W, H = 460, 250
-    at = flat(230, 128, 42)
-    b = [rect(0, 0, W, H, '#f6f1e3')]
-    for p in range(-2, 3):
-        for q in range(-2, 3):
-            for r in range(-2, 3):
-                on = p == q
-                b.append(dot(*at(p*.8, q*.8, r*.8), 5 if on else 2, RED if on else '#b9b4a6'))
-    b += tin(62, 40, (1, -1, 0), 28, 26, 16)+tin(62, 88, (0, 1, -1), 28, 26, 16)+tin(398, 40, (1, 0, -1), 28, 26, 16)+tin(398, 88, (1, -2, 1), 28, 26, 16)
-    save('play-still.svg', W, H, b, 'A cube of dots, one dot for each setting of the three dials. The dots on one slanted plane are large and red. At the sides are four labels with three windows')
+
+def shadow(t, num):
+    s = Sheet(700, 410)
+    p = space(110, 340, 82)
+    s.arrow(*p(0, 0, 0), *p(4.2, 0, 0), GREY, 1.5)
+    s.arrow(*p(0, 0, 0), *p(0, 3, 0), GREY, 1.5)
+    s.arrow(*p(0, 0, 0), *p(0, 0, 3), GREY, 1.5)
+    s.line(*p(-.2, -.2, -.2), *p(2.6, 2.6, 2.6), ORANGE, 6)
+    s.line(*p(.9, -.1, -.1), *p(3.5, 2.5, 2.5), INK, 2.5, '8 5')
+    x, y = p(2.6, 2.6, 2.6)
+    s.text(x - 6, y - 10, t['shaft'], bold=True)
+    x, y = p(3.5, 2.5, 2.5)
+    s.text(x + 8, y + 4, t['shadow'], at='start', bold=True)
+    for place, name in zip(SAME, ('near', 'far'), strict=True):
+        x, y = p(*place)
+        s.dot(x, y, BLUE, 8)
+        y += 26 if name == 'near' else 20
+        s.text(x + 18, y, t[name], at='start', bold=True)
+        s.text(x + 18, y + 24, f'x − y = {num(read(LIST[0], place))}', at='start')
+        s.text(x + 118, y + 24, f'x + y = {num(read(OTHER, place))}', at='start')
+    for name, place, dx, dy in (('x', (4.2, 0, 0), 12, 5), ('y', (0, 3, 0), 12, 0), ('z', (0, 0, 3), 0, -10)):
+        x, y = p(*place)
+        s.text(x + dx, y + dy, name)
+    return s
+
+
+def way(t, num):
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip((shaft, dials, bars, planes, shadow, way), t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)
