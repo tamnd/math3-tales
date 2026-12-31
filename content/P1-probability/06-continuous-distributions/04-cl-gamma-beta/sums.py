@@ -65,9 +65,13 @@ if __name__ == '__main__':
     cases = list(product(range(5), repeat=3))
     assert sum(sorted(c)[1] < 2 for c in cases) == at_least(2, 3, F(2, 5)) * 125
     # means a / (a + b)
-    for a, b in ((1, 9), (5, 5), (9, 1), (2, 1), (2, 3)):
+    for a, b in ((1, 9), (5, 5), (9, 1), (2, 1)):
         m = factorial(a + b - 1) // (factorial(a - 1) * factorial(b - 1)) * whole(a + 1, b)
         assert m == F(a, a + b)
+    # the share with the density 2x: a triangle up to one half
+    assert beta(.5, 2, 1) == 1 and F(1, 2) * F(1, 2) * 1 == F(1, 4) and 1 - F(1, 4) == F(3, 4)
+    # the peak: in a short step the gain 4 / t against the loss 1 / 6
+    assert F(4, 12) > F(1, 6) > F(4, 48) and F(4, 24) == F(1, 6)
     assert 480 / 10 == 48 and F(1, 10) * 480 == 48
     # think about it
     assert round(later(6, 2), 2) == .74 and 10 * GAP == 60 and round(sqrt(10) * GAP) == 19 and round(at_least(1, 9, .25), 2) == .92

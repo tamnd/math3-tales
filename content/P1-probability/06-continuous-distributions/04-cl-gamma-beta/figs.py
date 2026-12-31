@@ -14,11 +14,11 @@ TEXT = {
         shapes=['flat', 'hump', 'slope', 'bowl'], pairs=['Beta(1, 1)', 'Beta(5, 5)', 'Beta(2, 1)', 'Beta(½, ½)'],
         road=[('Five chairs', 'count, do not watch the door'), ('Five numbers', 'a sum from Poisson'), ('The belly', 'its peak is at 24 minutes'),
               ('The chairs remember', 'the door does not'), ('Nine guests', 'four on each side of the fifth'), ('Shares', 'curves from 0 to 1')],
-        titles=['Five empty chairs in a row with the numbers 1 to 5. At the right a big pot stands beside a cold stove. Alice and Oliver look at the chairs',
+        titles=['Five empty chairs in a row with the numbers 1 to 5. At the right a big pot stands beside a cold stove. Alice and Oliver look at the chairs, Professor Abel stands next to the stove',
                 'Four curves over 0 to 90 minutes. The curve for the first guest falls from the start. Those for the second, fifth and tenth guest rise from 0, are lower and lower, and have their peaks at 6, 24 and 54',
                 'Two curves. On the left the wait from the opening, with a tiny coloured area in the first twelve minutes. On the right the rest of the wait after half an hour, with a large coloured area',
                 'Nine dots on a line from eight to four. Above it three curves: the first guest near the morning, the fifth around noon, the last near four',
-                'Four small pictures: a flat line, a hump, a rising slope, and a bowl that is high at both ends',
+                'Four small pictures: a flat line, a hump, a rising slope whose right half is dark, and a bowl that is high at both ends',
                 'Six steps: five chairs, five numbers, the belly, the chairs remember, nine guests, shares']),
     'vi': dict(
         five='từ người khách thứ năm', minutes='phút', thick='độ dày của xác suất', names=['người thứ nhất', 'thứ hai', 'thứ năm', 'thứ mười'],
@@ -27,11 +27,11 @@ TEXT = {
         shapes=['phẳng', 'bướu', 'dốc', 'lòng bát'], pairs=['Beta(1; 1)', 'Beta(5; 5)', 'Beta(2; 1)', 'Beta(½; ½)'],
         road=[('Năm chiếc ghế', 'đếm ghế, đừng nhìn cửa'), ('Năm con số', 'một tổng Poisson'), ('Cái bụng', 'cao nhất ở 24 phút'),
               ('Ghế biết nhớ', 'cửa thì không'), ('Chín người khách', 'bốn người ở mỗi bên'), ('Tỉ lệ', 'đường cong từ 0 đến 1')],
-        titles=['Năm chiếc ghế trống xếp hàng, đánh số từ 1 đến 5. Bên phải là chiếc ấm lớn cạnh cái bếp nguội. Alice và Oliver nhìn những chiếc ghế',
+        titles=['Năm chiếc ghế trống xếp hàng, đánh số từ 1 đến 5. Bên phải là chiếc ấm lớn cạnh cái bếp nguội. Alice và Oliver nhìn những chiếc ghế, giáo sư Abel đứng cạnh bếp',
                 'Bốn đường cong từ 0 đến 90 phút. Đường của người thứ nhất đi xuống ngay từ đầu. Đường của người thứ hai, thứ năm và thứ mười đi lên từ 0, mỗi đường một thấp, cao nhất ở 6, 24 và 54',
                 'Hai đường cong. Bên trái là thời gian đợi từ lúc mở cửa, mười hai phút đầu chỉ có một diện tích tí xíu. Bên phải là phần còn lại sau nửa tiếng, diện tích tô màu lớn hơn nhiều',
                 'Chín chấm trên một trục từ 8 đến 16 giờ. Phía trên có ba đường cong: người đầu tiên gần buổi sáng, người thứ năm quanh giữa trưa, người cuối cùng gần 16 giờ',
-                'Bốn hình nhỏ: đường nằm ngang, cái bướu, con dốc đi lên, và lòng bát cao ở hai đầu',
+                'Bốn hình nhỏ: đường nằm ngang, cái bướu, con dốc đi lên có nửa bên phải tô sẫm, và lòng bát cao ở hai đầu',
                 'Sáu bước: năm chiếc ghế, năm con số, cái bụng, ghế biết nhớ, chín người khách, tỉ lệ']),
 }
 
@@ -41,7 +41,7 @@ def chairs(t, num):
     s.rect(0, 0, 700, 290, WALL)
     s.rect(0, 262, 700, 28, SAND)
     for k in range(5):
-        x = 150 + 66 * k
+        x = 138 + 63 * k
         s.rect(x, 152, 8, 110, '#8a6a4a', INK, 1.5, 2)
         s.rect(x, 206, 44, 9, '#8a6a4a', INK, 1.5, 2)
         s.rect(x + 36, 215, 8, 47, '#8a6a4a', INK, 1.5, 2)
@@ -51,7 +51,7 @@ def chairs(t, num):
     s.add(f'<g transform="translate(590 182) scale(1.35)"><path d="M-34 0C-46 -14 -38 -46 0 -46C38 -46 46 -14 34 0Z" fill="{COPPER}" stroke="{INK}" stroke-width="2"/>'
           f'<path d="M36 -14L58 -40L50 -46L28 -30Z" fill="{COPPER}" stroke="{INK}" stroke-width="2"/><path d="M-24 -42C-20 -74 20 -74 24 -42" fill="none" stroke="{INK}" stroke-width="4.5"/><circle cx="0" cy="-50" r="5" fill="{INK}"/></g>')
     s.text(590, 56, t['five'], size=16, bold=True)
-    s.add(kit.person('alice', 46, 262, 1.1, 1), kit.person('oliver', 102, 262, 1.1, 1))
+    s.add(kit.person('alice', 42, 262, 1.1, 1), kit.person('oliver', 96, 262, 1.1, 1), kit.person('abel', 484, 262, 1.1, 1))
     return s
 
 
@@ -69,13 +69,13 @@ def path(x, y, high, g, a, b, n=180):
 
 def waits(t, num):
     s = Sheet(700, 340)
-    x, y, high = lambda v: 60 + v * 6.7, 280, 1400
+    x, y, high = lambda v: 60 + v * 6.7, 280, 3000
     s.line(60, y, 670, y, GREY, 2)
     s.line(60, y, 60, 40, GREY, 1.5)
     s.text(60, 28, t['thick'], at='start', size=15, bold=True)
     for r, colour in ((1, INK), (2, GREEN), (5, ORANGE), (10, BLUE)):
-        s.curve(path(x, y, high, lambda v, r=r: gamma(v, r), 0, 90), colour, 3.5)
-    for (v, h), name, colour in zip(((4.2, 142), (12.5, 78), (28, 50), (56, 38)), t['names'], (INK, GREEN, ORANGE, BLUE), strict=True):
+        s.curve(path(x, y, high, lambda v, r=r: gamma(v, r), 4.4 if r == 1 else 0, 90), colour, 3.5)
+    for (v, h), name, colour in zip(((5.8, 222), (12, 146), (27, 106), (56, 76)), t['names'], (INK, GREEN, ORANGE, BLUE), strict=True):
         s.text(x(v), y - h, name, colour, 'start', 15, True)
     s.line(x(24), y, x(24), y - high * gamma(24), ORANGE, 1.5, '4 4')
     floor(s, x, y, (0, 12, 24, 30, 48, 60, 90), (0, 12, 24, 30, 48, 60, 90), t['minutes'])
@@ -125,6 +125,9 @@ def shapes(t, num):
         a, b = (.013, .987) if k == 3 else (0, 1)
         pts = path(x, y, high, g, a, b, 240)
         s.poly([(x(0) if k < 3 else x(a), y)] + pts + [(x(1) if k < 3 else x(b), y)], colour, opacity=.16)
+        if k == 2:
+            s.poly([(x(.5), y), (x(.5), y - high), (x(1), y - 2 * high), (x(1), y)], colour, opacity=.45)
+            s.text(x(.5), y + 20, '½', size=14)
         s.curve(pts, colour, 3.5)
         s.line(x(0), y, x(1), y, GREY, 2)
         s.line(x(0), y - high, x(1), y - high, PALE, 1.5)

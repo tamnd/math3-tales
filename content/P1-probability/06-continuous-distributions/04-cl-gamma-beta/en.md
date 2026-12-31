@@ -19,6 +19,8 @@ The fifth guest is harder to catch, because one would have to follow five waits 
 
 $$\mathbb P(k\text{ guests})=e^{-5}\,\frac{5^k}{k!}.$$
 
+Here $k!$ is the product $1\cdot2\cdots k$, and $0!=1$.
+
 | Guests after 30 minutes | 0 | 1 | 2 | 3 | 4 | together |
 |---|---:|---:|---:|---:|---:|---:|
 | Chance | 0.007 | 0.034 | 0.084 | 0.140 | 0.175 | 0.440 |
@@ -39,21 +41,23 @@ The sum of $r$ independent exponential waits with the same rate $\lambda$ has a 
 | The second waited just the same
 |     And did not know of that.
 |
-| One wait was long and one was brief,
-|     And when one adds all five,
-| The short ones bring the long relief.
-|     That is how five arrive.
+| Five waits there were, some short, some long.
+|     The pot looked cold and glum.
+| It does not start its morning song
+|     Until all five have come.
 :::
 
 ## A curve with a belly
 
-How thick is the chance around the time $t$? The fifth guest comes in a thin slice of time just after $t$ if two things happen: exactly four guests came before $t$, and one comes in the slice. The first has the chance $e^{-t/6}\,\frac{(t/6)^4}{4!}$. The second has the thickness $\frac16$, whatever happened before. So the density of $T_5$ is
+How thick is the chance around the time $t$? The fifth guest comes in a thin slice of time just after $t$ if two things happen: exactly four guests came before $t$, and one comes in the slice. The first has the chance $e^{-t/6}\,\frac{(t/6)^4}{4!}$. The second has the density $\frac16$ for each minute, whatever happened before. So the density of $T_5$ is
 
 $$\frac16\cdot\frac{(t/6)^4}{4!}\,e^{-t/6}.$$
 
-The lamp had its greatest thickness at the start. Here the density is 0 at the start, because nobody can be the fifth before four others have come. Then the power $t^4$ pushes the curve up, and later the falling $e^{-t/6}$ wins. Between them the curve has a belly. The highest place is at 24 minutes, that is four times six, and not at 30.
+The lamp had its greatest thickness at the start. Here the density is 0 at the start, because nobody can be the fifth before four others have come. Then the power $t^4$ pushes the curve up, and later the falling $e^{-t/6}$ wins. Between them the curve has a belly.
 
-![Figure 2. The waits for the first, the second, the fifth and the tenth guest. The first curve is the lamp. The others start at 0 and have a belly.](figs/02-en.svg)
+Where is the highest place? In one short minute $t^4$ grows by about $\frac4t$ of itself, and $e^{-t/6}$ loses about $\frac16$ of itself. At $t=12$ the gain is $\frac4{12}$, more than $\frac16$, and the curve climbs. At $t=48$ it is only $\frac4{48}$, and the curve falls. Gain and loss are equal when $t$ is four times six. So the highest place is at 24 minutes, and not at 30.
+
+![Figure 2. The waits for the first, the second, the fifth and the tenth guest. The first curve is the lamp, and it starts higher up than the picture reaches. The others start at 0 and have a belly.](figs/02-en.svg)
 
 The more guests one waits for, the more even the belly becomes on both sides, and it begins to look like the hill of the teacups. Chapter 11 says why.
 
@@ -81,7 +85,7 @@ The fifth is the one in the middle, with four before and four after, and it is t
 
 He comes before noon with the chance $\frac12$, for noon is a mirror. And the four guests on each side hold him near the middle, but not very tightly: on about 43 days of 100 he is more than an hour away from it.
 
-Now measure the day from 0 to 1, so that noon is $\frac12$. The density at the place $x$ is found as before. Somebody must come in the thin slice at $x$, four of the others before it and four after. There are 9 guests for the slice, and then $\binom84=70$ ways to choose the four early ones of the other 8. Together this makes $9\cdot70=630$, and the density is
+Now measure the day from 0 to 1, so that noon is $\frac12$. The density at the place $x$ is found as before. Somebody must come in the thin slice at $x$, four of the others before it and four after. There are 9 guests for the slice. Then one chooses the four early ones of the other 8, and the number of ways to choose 4 of 8 is $\binom84=70$. Together this makes $9\cdot70=630$, and the density is
 
 $$630\,x^4(1-x)^4.$$
 
@@ -93,7 +97,7 @@ The nine guests cut the day into ten pieces, and on average all ten are equally 
 
 ## A curve for a share
 
-There is a second use for these curves. Which share of the guests comes before noon? It is a number between 0 and 1, and it is another one on each day. One cannot describe it with a hill, because a hill goes on below 0 and above 1. The beta curves live exactly on this piece, and two numbers bend them into many shapes.
+There is a second use for these curves. Which share of the guests comes before noon? It is a number between 0 and 1, and it is another one on each day. The hill of the teacups does not fit well, because it goes on below 0 and above 1. The beta curves live exactly on this piece, and two numbers bend them into many shapes.
 
 | Beta | Shape | What the days would be like |
 |---|---|---|
@@ -102,11 +106,11 @@ There is a second use for these curves. Which share of the guests comes before n
 | (2, 1) | slope | large shares are more likely |
 | (½, ½) | bowl | on most days nearly all or nearly none |
 
-![Figure 5. Four beta curves. All of them stand on the piece from 0 to 1, and each has the area 1.](figs/05-en.svg)
+![Figure 5. Four beta curves on the piece from 0 to 1, each with the area 1. The dark part of the slope holds the shares above one half.](figs/05-en.svg)
 
-The bowl has powers with a minus half, and it uses numbers between the factorials. They come from the **gamma function** $\Gamma$, a curve that passes through all factorials: $\Gamma(r)=(r-1)!$ for each whole number $r\ge1$. With it the gamma law too has a meaning for $r=\frac12$, and we shall need this soon. The function and the law have the same name, but one gives a number and the other describes a wait.
+Suppose the tea mistress finds that her share follows $\mathrm{Beta}(2,1)$, with the density $2x$. On how many days do more than half of the guests come before noon? The shares below $\frac12$ belong to a triangle with the width $\frac12$ and the height $1$, and its area is $\frac14$. So it happens on three days of four. The mean share is $\frac2{2+1}$, two thirds.
 
-The two laws of this tale belong together. If one asks which part of the wait for the fifth guest is over when the second one comes, the answer is a share, and its law is $\mathrm{Beta}(2,3)$. We take this from Chapter 7 on trust.
+The bowl has the powers $-\frac12$, and the factor in front of it needs numbers between the factorials. They come from the gamma function $\Gamma$ in the box below. With it the gamma law has a meaning for $r=\frac12$ too, and the next tale will need this.
 
 ## The road so far
 
@@ -115,14 +119,14 @@ The two laws of this tale belong together. If one asks which part of the wait fo
 ::: {.verse}
 **The Door and the Chairs**
 
-| The door forgets who last came through.
+| The door forgets how many came.
 |     The five chairs know it well.
-| Count empty ones: the time still due
-|     Is all that they can tell.
+| They keep the number, not the name,
+|     And that is all they tell.
 |
-| Nine guests came in upon one day.
+| Nine guests came on the market day.
 |     The fifth had, left and right,
-| Four guests to hold him from the way
+| Four guests who would not let him stray
 |     To morning or to night.
 :::
 
@@ -140,7 +144,7 @@ There would be a fine. It would not grow with the error, but with the square of 
 >
 > **Gamma function:** $\Gamma(r)=\int_0^\infty x^{r-1}e^{-x}\,dx$, and $\Gamma(r)=(r-1)!$ for whole numbers $r\ge1$.
 
-The factor in front of each density is there so that the area is 1. For the fifth of nine guests we found it by counting, $630=\frac{9!}{4!\,4!}$. This gives an integral as a present: the area under $x^4(1-x)^4$ from 0 to 1 is $\frac1{630}$. As with the lamp, some books write $\frac1\lambda$ in the place of the rate.
+The sign $\int_0^\infty$ means the area under the curve from 0 on, without end. The factor in front of each density is there so that the area is 1. For the fifth of nine guests we found it by counting, $630=\frac{9!}{4!\,4!}$. This gives an integral as a present: the area under $x^4(1-x)^4$ from 0 to 1 is $\frac1{630}$. As with the lamp, some books write $\frac1\lambda$ in the place of the rate.
 
 ## Alice's notebook
 
@@ -165,7 +169,7 @@ The factor in front of each density is there so that the area is 1. For the fift
 
 ## History notes
 
-**The man who counted telephone calls.** Agner Krarup Erlang joined the Copenhagen Telephone Company in 1908. In 1909 he showed that telephone calls which come at random follow the Poisson distribution. In 1917 he published a formula for lost calls and waiting times, and telephone companies in many countries used it, among them the British Post Office. A caller who waits for a free line and a pot that waits for guests have the same mathematics.
+**The man who counted telephone calls.** Agner Krarup Erlang joined the Copenhagen Telephone Company in 1908. In 1909 he showed that telephone calls which come at random follow the Poisson distribution. In 1917 he published a formula for lost calls and waiting times, and telephone companies in many countries used it, among them the British Post Office. Sums of exponential waits, like the one of our pot, are often named after him.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Agner Krarup Erlang", MacTutor History of Mathematics.*
 
