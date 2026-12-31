@@ -7,7 +7,7 @@ TEXT = {
     'en': dict(
         x='minutes', y='litres', tape='minutes on the tape', to='2 litres', three='3 litres', six='6 litres', high='height 1/t', each='0.693',
         boxes=dict(tap=('First tap', 'minutes to litres'), wall=('Area under 1/t', 'from 1 to x'), back=('Read backwards', 'litres to minutes'), strips=('Strips', 'low sum, high sum'),
-                   ln=('One number: ln x', 'width divided by t'), add=('Rule for multiplying', 'ln(xy) = ln x + ln y'), slope=('Slope 1/x', 'no ceiling, but slow')),
+                   ln=('One number: ln x', 'minutes and area agree'), add=('Rule for multiplying', 'ln(xy) = ln x + ln y'), slope=('Slope 1/x', 'minutes per litre')),
         titles=['The curve of the first tap. From 2, 3 and 6 litres one goes across to the curve and down to the minutes 0.693, 1.099 and 1.792',
                 'The curve of the logarithm. It falls steeply near 0 litres, is 0 at 1 litre, 1 at 2.72 litres and about 2.3 at 10 litres',
                 'A tape with minutes. The piece from 0 to 0.693 and a piece with the length 1.099 end together at 1.792',
@@ -17,13 +17,13 @@ TEXT = {
     'vi': dict(
         x='phút', y='lít', tape='số phút trên thước dây', to='2 lít', three='3 lít', six='6 lít', high='độ cao 1/t', each='0,693',
         boxes=dict(tap=('Vòi thứ nhất', 'từ số phút ra số lít'), wall=('Diện tích dưới 1/t', 'từ 1 đến x'), back=('Đọc ngược', 'từ số lít ra số phút'), strips=('Các dải hẹp', 'tổng thấp, tổng cao'),
-                   ln=('Cùng một số: ln x', 'bề rộng chia cho t'), add=('Quy tắc nhân', 'ln(xy) = ln x + ln y'), slope=('Đạo hàm 1/x', 'không có trần, nhưng chậm')),
+                   ln=('Cùng một số: ln x', 'số phút bằng diện tích'), add=('Logarit của tích', 'ln(xy) = ln x + ln y'), slope=('Đạo hàm 1/x', 'mỗi lít tốn mấy phút')),
         titles=['Đường cong của vòi thứ nhất. Từ 2, 3 và 6 lít đi ngang sang đường cong rồi đi xuống các phút 0,693; 1,099 và 1,792',
                 'Đường cong logarit. Đường này tụt rất sâu ở gần 0 lít, bằng 0 tại 1 lít, bằng 1 tại 2,72 lít và khoảng 2,3 tại 10 lít',
                 'Thước dây chia theo phút. Đoạn từ 0 đến 0,693 và đoạn dài 1,099 nối nhau, kết thúc ở 1,792',
                 'Đường cong có độ cao 1 chia cho t từ 1 đến 2, với mười dải thấp nằm dưới và mười dải cao nhô lên trên',
                 'Đường cong có độ cao 1 chia cho t từ 1 đến 8. Các mảnh từ 1 đến 2, từ 2 đến 4 và từ 4 đến 8 khác màu mà bằng nhau',
-                'Sơ đồ hai con đường. Vòi thứ nhất đọc ngược và các dải dưới đường 1 chia cho t gặp nhau ở một số là ln x. Từ đó có mũi tên đến quy tắc nhân và đến đạo hàm']),
+                'Sơ đồ hai con đường. Vòi thứ nhất đọc ngược và các dải dưới đường 1 chia cho t gặp nhau ở một số là ln x. Từ đó có mũi tên đến logarit của tích và đến đạo hàm']),
 }
 
 
