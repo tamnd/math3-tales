@@ -26,7 +26,7 @@ Với bốn viên bi và ba cái hộp, cái tủ lúc ấy như thế này.
 
 ![Hình 1. Cái tủ của Phòng cờ hiệu. Bốn ngăn chỉ có dấu hỏi.](figs/01-vi.svg)
 
-Số $36$ là của chương 5, nhờ bớt đi những cách có hộp trống rồi trả lại một ít. Các số $15$ và $3$ là cách đếm bằng những vạch ngăn ở chương 2. Cột giữa toàn số không, vì bốn viên bi không thể nằm mỗi viên một hộp trong ba hộp. Còn bốn ngăn trống đều thuộc về những cái hộp không tên.
+Số $36$ là của chương 5, nhờ bớt đi những cách có hộp trống rồi trả lại một ít. Các số $15$ và $3$ là cách đếm bằng những vạch ngăn ở chương 2. Cột giữa toàn số 0, vì bốn viên bi không thể nằm mỗi viên một hộp trong ba hộp. Còn bốn ngăn trống đều thuộc về những cái hộp không tên.
 
 ## Nửa cách từ đâu mà ra
 
