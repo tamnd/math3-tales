@@ -1,232 +1,187 @@
 ---
 title: Dây đai chạy ngược
+form: 2
+quote: "Đồ thất lạc: một chiếc mũ. Gửi ở lối ra, nhận ở lối vào, sớm hơn chủ nhân mười một phút."
+by: "Nhãn trên kệ phòng giữ đồ thất lạc"
 ---
 
-::: sofar
-**Chuyện đã qua.** Ông thanh tra chỉ được gỡ những đồng hồ không nói thêm điều gì mới. Năm cái đồng hồ lúc nào cũng chỉ không đã kể cho hai anh em về một căn phòng khóa, trong ấy chỉ có một cái trục. Cái trục ấy kéo cối xay dầu ở sau máy bơm, và lối vào chỗ cối chỉ cao ngang đầu gối. Trong đó có một cái đồng hồ, lâu rồi không ai đọc. Bây giờ là tối thứ Năm, ăn xong rồi, bát đĩa cũng rửa xong rồi.
+Cỗ máy hai tay gạt dài hơn người ta tưởng. Sau bức tường là một hành lang, và phải đến tận cuối hành lang mới thấy máy cho ra cái gì. Oliver muốn xem tận mắt. Cậu đi bộ mười lăm phút, tới nơi thì thấy ba chiếc kim và một chiếc đồng hồ đồng. Cậu đặt mũ lên dây đai để gãi đầu. Ở đầu ấy dây đai vòng qua một cái trống: tầng trên chạy từ lối vào tới lối ra, tầng dưới chạy ngược về. Chiếc mũ vòng qua trống rồi biến mất.
+
+Mười lăm phút sau cậu về tới lối vào. Bác ghi số ngồi trên cái xô úp ngược, chìa mũ ra cho cậu. Chiếc mũ chỉ đi mất bốn phút. Nhưng Oliver lại nhìn vào quyển sổ. Trong đó có số chỉ của chiếc đồng hồ ở lối ra, đủ cho mọi cú đẩy tối nay, mà bác thì chưa hề rời cái xô.
+
+"Bác có ra đấy bao giờ," bác nói. "Bác đọc ngay ở đây."
+
+Ở đây làm gì có chiếc đồng hồ nào như thế. Vậy bác đọc cái gì?
+
+## Máy cho ra cái gì
+
+Ba chiếc kim ở lối ra tên là $p$, $q$ và $r$. Khi hai tay gạt làm cú đẩy $(x;\ y)$, ba kim dịch đi
+
+$$p=x+y,\qquad q=2y,\qquad r=x$$
+
+Mỗi con số ở lối ra là tổng những bội của các con số ở lối vào. Vậy cỗ máy là một ánh xạ tuyến tính $T$ từ không gian $V$ của các cú đẩy đến không gian $W$ của các vị trí kim. Chiếc đồng hồ ở lối ra thuộc về $W$. Nó chỉ kim thứ nhất trừ kim thứ ba, $\psi=p-r$ (đọc là "psi").
+
+![Hình 1. Tầng trên của dây đai chở các cú đẩy tới lối ra. Tầng dưới chạy ngược về lối vào, lần này có thêm một chiếc mũ.](figs/01-vi.svg)
+
+| Cú đẩy $(x;\ y)$ | Ba kim $(p;\ q;\ r)$ | Đồng hồ ở lối ra $p-r$ |
+|---|---|---:|
+| $(1;\ 1)$ | $(2;\ 2;\ 1)$ | 1 |
+| $(3;\ 0)$ | $(3;\ 0;\ 3)$ | 0 |
+| $(2;\ -1)$ | $(1;\ -2;\ 2)$ | $-1$ |
+
+Alice so cột đầu với cột cuối rồi bật cười. Lần nào đồng hồ ở lối ra cũng chỉ đúng phần việc của *tay gạt phải*. Tính ra cũng thấy. Thay $p$ bằng $x+y$, thay $r$ bằng $x$, ta được $p-r=(x+y)-x=y$.
+
+Vậy bác ghi số chẳng cần đi đâu. Bác chỉ cần nhìn tay gạt phải. Chiếc đồng hồ ở lối ra, ghép với cỗ máy đứng trước nó, *chính là* một chiếc đồng hồ ở lối vào: qua máy trước, qua đồng hồ sau, và cuối cùng cú đẩy thành một con số. Người ta viết chiếc đồng hồ mới này là $\psi\circ T$, đọc là "psi sau T". Quy tắc đưa mỗi đồng hồ $\psi$ ở lối ra về đồng hồ $\psi\circ T$ ở lối vào gọi là **ánh xạ đối ngẫu** của $T$, viết là $T'$ (đọc là "T phẩy"):
+
+$$T'(\psi)=\psi\circ T,\qquad T:V\to W,\qquad T':W^{*}\to V^{*}$$
+
+Hãy nhìn các mũi tên. $T$ đưa cú đẩy đi xuôi từ $V$ sang $W$. $T'$ đưa đồng hồ đi ngược từ $W^{*}$ về $V^{*}$.
+
+![Hình 2. Cú đẩy đi từ trái sang phải. Mũi tên dưới là chiếc đồng hồ của lối vào: một bước của nó bằng hai bước của các mũi tên trên.](figs/02-vi.svg)
+
+## Đi về không phải là làm lại từ đầu
+
+Oliver có cách hiểu riêng về tầng dưới của dây đai. "Nó chạy ngược nên nó gỡ lại hết," cậu nói. "Tớ đặt số 1 lên ở lối ra, thế là ở lối vào rơi ra cú đẩy đã sinh ra số 1."
+
+Nhưng là cú đẩy nào? $(1;\ 1)$ làm đồng hồ chỉ 1, mà $(3;\ 1)$ cũng vậy: ba kim đến $(4;\ 2;\ 3)$, và $4-3=1$. Chỉ có số 1 trong tay thì không ai biết đó là cú đẩy nào. Tầng dưới chẳng đưa cú đẩy nào về cả. Thứ nó đưa về là một câu hỏi. Ở lối ra, câu hỏi là "$p-r$ bằng bao nhiêu?", về đến lối vào thì thành "$y$ bằng bao nhiêu?". Với cú đẩy nào hai câu ấy cũng có chung một câu trả lời.
+
+::: {.verse}
+**Hai tầng dây đai**
+
+| Tầng trên chở cú đẩy đi,
+| Đường về câu hỏi rầm rì ngược dây.
+| Hỏi từ cuối xưởng về đây,
+| Đến nơi tay gạt, hỏi tay của mình.
 :::
 
-"Hồi tám tuổi tôi chui vào như chuột," Dunmirra nói. "Lên chín thì tôi chui vào như cái nút chai. Từ đó cha tôi không hỏi con số ấy nữa."
+## Tấm biển đọc từ bên trái
 
-Irmirk có một tờ mẫu cho việc này. "Điều mười hai," ông đọc. "Mỗi đồng hồ phải được đọc năm lần, tại chỗ, bởi một người có tên."
-
-"Cháu có tên ạ," Oliver nói.
-
-Họ đưa cho cậu một ngọn đèn và cái tạp dề cũ nhất của Isolka. Cậu nằm sấp xuống. Cái lỗ sau máy bơm nuốt cái đầu trước, rồi đến cái áo kẻ, cuối cùng là đôi ủng.
-
-Trong ấy ấm và có mùi da cũ. Bốn sợi dây đai chạy từ máy bơm qua tường rồi vòng quanh các bánh xe của cối. Sau dây đai có ba cái bình thủy tinh đứng thành hàng, thành bình khắc vạch. Dầu là do máy bơm đẩy sang: bình thứ nhất nhận số của mặt trái cộng với số của mặt phải, bình thứ hai nhận hai lần mặt phải, bình thứ ba nhận đúng mặt trái. Sau cái bình cuối là cái đồng hồ. Oliver lấy tay áo lau, và lau xong thì đọc được nhãn. *1; 0; −1.*
-
-"Anh có nghe em nói không?" Alice gọi.
-
-"Cái gì?"
-
-*Phạch*, dây đai nói. *Phạch, phạch, phạch.*
-
-Thế là gọi nhau cũng không được. Alice xoay mặt số ở đằng trước, Oliver đọc ở đằng sau, rồi cậu phải bò ra để nói.
-
-## Năm lần, tại chỗ
-
-Bên trái ba, bên phải một. Ba bình chỉ bốn, hai và ba. Oliver nhìn đồng hồ rồi bò ra, bò lùi, vì trong ấy không ai quay người được.
-
-"Một," cậu nói.
-
-Irmirk ghi vào. Alice xoay sang hai và hai, và đôi ủng lại biến mất.
-
-"Hai," Oliver nói khi quay ra. Bây giờ tai cậu đã đen.
-
-Năm và không. "Không," cậu nói. Bò xa thế mà được một số không.
-
-Một và bốn. Lần này khi cậu ra thì trên sàn trước mặt Alice có một mảnh giấy. Nó nằm úp.
-
-"Bốn," Oliver nói.
-
-Cô lật mảnh giấy lên. Trên đó ghi *4*.
-
-"Em nhìn trộm!"
-
-"Nhìn qua tường ạ?" Alice nói. "Nó chỉ một, mà mặt phải ở số một. Nó chỉ hai, mà mặt phải ở số hai. Rồi không, rồi bốn. Cái đồng hồ ấy treo ở sau tất cả, trong bóng tối, sau ba cái bình. Thế mà nó chỉ đúng cái đang ở trước mũi em."
-
-"Tình cờ thôi," Oliver nói. Cậu chưa chịu nhận là mình bò mất công. "Trong ấy có tận ba cái bình! Cô ấy còn chẳng biết là *có* mặt số bên phải." Cô ấy là cái đồng hồ. Cậu đã ở với Isolka hai ngày rồi.
-
-Cậu bò vào lần thứ năm. Bốn và ba. Đồng hồ chỉ ba.
-
-Cậu không ra.
-
-![Hình 1. Hai mặt số ở 1 và 4. Oliver đọc đồng hồ sau mấy cái bình, còn đằng trước thì câu trả lời đã nằm sẵn trên sàn.](figs/1-crawl.svg)
-
-## Nằm ngửa
-
-Cậu đã xoay được người lại, vừa đủ chỗ, và giờ thì nằm ngửa nhìn lên mấy sợi dây đai.
-
-"Cô hỏi những ai?" cậu nói với cái đồng hồ. Điều đó ghi ngay trên nhãn. Hỏi bình thứ nhất một lần. Bình thứ hai không hỏi. Bình thứ ba cũng một lần, nhưng là để trừ đi. "Thế *mấy bình ấy* thì hỏi ai?"
-
-Nằm dưới thì thấy ngay. Từ mặt trái có hai sợi dây đai. Một sợi đến bình thứ nhất, một sợi đến bình thứ ba. Vậy là mặt trái đến với đồng hồ bằng hai đường, một lần qua bình thứ nhất thì cộng vào, một lần qua bình thứ ba thì trừ đi. Một và trừ một.
-
-"Thế là chẳng còn gì," Oliver nói với ngọn đèn.
-
-Từ mặt phải cũng có hai sợi. Một sợi đến bình thứ nhất. Sợi kia đến bình thứ hai, qua một bánh xe nhỏ biến một thành hai, nhưng bình thứ hai thì có ai hỏi đâu. Một và không.
-
-"Còn đây là một."
-
-Không phải tình cờ. Cậu nằm thêm một lúc, vì ai vừa bò năm lần mất công thì cũng cần một lúc. Nhờ thế mà cậu nhìn thấy. Sợi dây đai nào cũng có hai nửa. Nửa trên chạy từ máy bơm vào, đến chỗ các bình. Còn nửa dưới chạy chiều kia. Nó chạy về.
-
-Trong túi cậu có một mẩu phấn.
-
-Ở đằng trước, Alice ngồi cạnh máy bơm và đợi. *Phạch.* Trên một sợi dây của mặt trái, một số 1 màu trắng chui ra khỏi tường. *Phạch, phạch.* Trên sợi kia là −1. Trên hai sợi của mặt phải thì có 1 và 0.
-
-Alice nhìn mấy con số. Đó là chữ của Oliver, vậy là gửi cho cô. "Ở mặt trái, một và trừ một," cô nói chậm rãi. "Được không. Ở mặt phải, một và không. Được một." Cô lấy một thanh thiếc và ghi *0; 1*.
-
-"Cháu có cái gì đấy?" Irmirk hỏi.
-
-"Một cái nhãn ạ," Alice nói. "Đồng hồ treo trong kia, nhưng đây là nhãn của nó ở ngoài này."
-
-Rồi đôi ủng ra, rồi cái áo kẻ, cuối cùng là một khuôn mặt mà chỉ còn đôi mắt là của Oliver.
-
-"Dầu thì chạy vào," cậu nói, "còn nhãn thì chạy ra! Nó về bằng đúng mấy sợi dây ấy. Chẳng cần đến mấy cái bình. Chẳng cần đến *anh* nữa."
-
-![Hình 2. Bên trên, các con số chạy từ mặt số đến đồng hồ. Bên dưới, nhãn của đồng hồ chạy về trên đúng những sợi dây ấy, và ở mỗi mặt số ta cộng những gì về đến nơi.](figs/2-belts.svg)
-
-Isolka nãy giờ vẫn nghe, một tay trong túi tạp dề. Giờ bà rút tay ra, và trong tay có một cái đồng hồ. Nó nhỏ, nhãn *1; 1; 1*. "Thế nếu treo cô này vào trong ấy?" bà hỏi. "Cô ấy hỏi cả ba bình. Ra ngoài này thì nhãn của cô ấy là gì?"
-
-Oliver đã ngồi bệt xuống sàn. Cậu không định bò nữa. Còn bạn nghĩ sao? Trong trò chơi bạn xoay được các mặt số để so, và có thêm hai đồng hồ nữa. Bạn hãy tìm ra nhãn rồi mới đọc tiếp.
-
-::: {.play #the-belts}
-![](figs/play-still.svg)
-
-**Cái nhãn đằng trước.** Đằng sau có một đồng hồ mà bạn không đổi được. Đằng trước có một cái mà bạn viết được nhãn. Hai cái phải chỉ như nhau, và không phải chỉ ở một vị trí. Bạn xoay các mặt số mà xem. Làm trên giấy thì để mặt số ở 1 và 0 rồi đọc đồng hồ đằng sau, sau đó để ở 0 và 1.
-:::
-
-"Hai, ba," Oliver nói. "Mặt trái đi đến bình thứ nhất và bình thứ ba. Thế là hai. Mặt phải đến bình thứ nhất một lần, còn đến bình thứ hai thì gấp đôi. Thế là ba."
-
-Bên trái ba, bên phải một: hai lần ba cộng ba lần một là chín. Rốt cuộc cậu vẫn bò vào, treo đồng hồ lên và nhìn. Bốn, hai và ba. Chín.
-
-"Lần cuối đấy nhé," cậu nói khi đã ra ngoài.
-
-## Đọc dọc, không đọc ngang
-
-Irmirk đã kẻ một cái bảng. Chẳng ai lấy làm lạ.
-
-| | Mặt trái | Mặt phải |
-| --- | ---: | ---: |
-| Bình thứ nhất | 1 | 1 |
-| Bình thứ hai | 0 | 2 |
-| Bình thứ ba | 1 | 0 |
-
-"Khi tôi biết các mặt số và muốn biết một cái bình," ông nói, "thì tôi đọc ngang. Bình thứ nhất: trái một lần, phải một lần. Nhưng cậu bé này biết nhãn đằng sau và muốn biết nhãn đằng trước. Cậu ấy đọc dọc. Mặt trái: bình thứ nhất và bình thứ ba." Ông nhìn cái bảng, như thể nó ở trong nhà ông đã bao năm mà ông chưa từng thấy lưng nó. "Vẫn là một cái bảng. Chẳng cần tờ mẫu thứ hai."
-
-"Bà Delia làm thế đấy ạ," Alice nói. "Với cây cầu. Bà cho mũi tên nằm xuống rồi đặt nó trước tấm biển, và ai cũng tưởng bà làm sai."
-
-Rồi họ nghĩ ra đủ thứ đồng hồ, vì bây giờ chẳng tốn gì cả. Oliver nói nhãn đằng sau, Alice nói nhãn đằng trước. "*2; −1; −2*," Oliver nói.
-
-"Trái, hai và trừ hai. Phải, hai và trừ hai." Alice nhíu mày. "Không, không."
-
-"Ở mọi vị trí à?" Irmirk hỏi. Tay ông đã thò vào áo gi lê. Ông rút tay ra, và tay không có gì. "Khoan," ông nói. "*Cái gì* bằng không?"
-
-Im lặng một lúc, rồi Alice cười trước tiên. Vì ông hỏi đúng. Hai lần bình thứ nhất thì lúc nào cũng bằng bình thứ hai cộng với hai lần bình thứ ba. Máy bơm muốn đẩy gì thì đẩy, ba cái bình không thể đứng khác thế được.
-
-"Còn một cái máy nữa," Dunmirra nói. "Ở sau cối. Nó có hai cái chai. Chai thứ nhất rót từ bình thứ nhất và bình thứ ba, chai thứ hai rót từ bình thứ hai và bình thứ ba."
-
-"Trong ấy cao bao nhiêu ạ?" Oliver hỏi.
-
-Dunmirra úp bàn tay xuống sàn. Mọi người nhìn Euclid. Euclid nhìn bức tường.
-
-"Nhưng có cần ai vào đâu," Oliver nói. "Nếu trong ấy treo một đồng hồ *1; 1*, thì nhãn chạy về qua hai cái chai trước. Bình thứ nhất một, bình thứ hai một, bình thứ ba hai. Sau đó nó mới chạy về qua cối." Cậu đếm. "Ba, ba."
-
-"Vậy là máy cuối cùng lại đi đầu," Alice nói.
-
-"Tất nhiên. Nó bắt đầu từ đằng sau mà."
-
-"Như đi ủng thôi," Dunmirra nói. "Buổi sáng thì tất trước ủng sau. Buổi tối thì ủng trước."
-
-![Hình 3. Hai cái máy, cái nọ sau cái kia. Dầu đi qua cối trước. Nhãn đi qua hai cái chai trước.](figs/3-two.svg)
-
-## Bí mật toán học
-
-Cái máy $T$ đưa các vị trí trong $V$ đến lượng dầu trong các bình, ở $W$. Đồng hồ đằng sau là một phiếm hàm tuyến tính $\psi$ trên $W$. Cho máy chạy trước rồi mới đọc, thì ta có một đồng hồ đằng trước, trên $V$. Nó tên là $T'(\psi)$:
-
-$$T'(\psi)=\psi\circ T$$
-
-Vậy $T$ đi từ $V$ đến $W$, còn $T'$ đi từ $W^*$ về $V^*$. Cái $T'$ này là **ánh xạ đối ngẫu**. Viết bằng số thì nhãn của đồng hồ nằm xuống trước cái bảng của máy:
+Cỗ máy có một tấm biển, tức là ma trận $A$ với mỗi kim một hàng. Đồng hồ $\psi=p-r$ là hàng $(1\ \ 0\ \ {-1})$. Trong $\psi\circ T$, hàng này nhân với tấm biển, và phép nhân ấy làm được từ trước khi có cú đẩy nào:
 
 $$\begin{pmatrix}1&0&-1\end{pmatrix}\begin{pmatrix}1&1\\0&2\\1&0\end{pmatrix}=\begin{pmatrix}0&1\end{pmatrix}$$
 
-Nếu muốn các nhãn cũng đứng lên như mọi cột khác thì phải lật cái bảng, cho hàng thành cột. Đó là phép chuyển vị ở A1. Hồi ấy nó là một trò với tấm gương. Bây giờ ta biết nó để làm gì: đó là bảng của cái máy chạy ngược.
+Hàng $(0\ \ 1)$ chính là đồng hồ $y$. Bác ghi số gọi việc này là "đưa đồng hồ về nhà", và với mỗi chiếc bác chỉ làm một lần. Từ đó trở đi bác chỉ cần hai tay gạt.
 
-Một quy tắc ở A1 cũng có lý do rồi. Nếu $T$ chạy trước, $S$ chạy sau, thì nhãn chạy về qua $S$ trước:
+| Đồng hồ ở lối ra | Hàng | Về nhà thành |
+|---|---|---|
+| $p$ | $(1\ \ 0\ \ 0)$ | $x+y$, hàng $(1\ \ 1)$ |
+| $q$ | $(0\ \ 1\ \ 0)$ | $2y$, hàng $(0\ \ 2)$ |
+| $r$ | $(0\ \ 0\ \ 1)$ | $x$, hàng $(1\ \ 0)$ |
+| $p-r$ | $(1\ \ 0\ \ {-1})$ | $y$, hàng $(0\ \ 1)$ |
+
+Ba chiếc đơn giản nhất về nhà thành ba hàng của tấm biển. Còn $p-r$ về nhà thành hàng thứ nhất trừ hàng thứ ba. Vậy bản thân $T'$ cũng tuyến tính: tổng về thành tổng, bội về thành bội. Thế thì $T'$ cũng có tấm biển của mình. Trên tấm biển của một ánh xạ, các ảnh được viết thành cột. Vì vậy ta phải viết các hàng của $A$ thành cột, và được **ma trận chuyển vị** $A^{\mathsf T}$:
+
+$$A=\begin{pmatrix}1&1\\0&2\\1&0\end{pmatrix},\qquad A^{\mathsf T}=\begin{pmatrix}1&0&1\\1&2&0\end{pmatrix}$$
+
+![Hình 3. Số 2 trên hai tấm biển là cùng một số chỉ: kim q đi được bao xa khi tay gạt phải nhích một nấc.](figs/03-vi.svg)
+
+Trong bài tập ở trường, chuyển vị giống như một trò chơi: lật nghiêng cái bảng, chẳng ai biết để làm gì. Lý do nằm ở đây. Mỗi con số trên tấm biển thuộc về một tay gạt và một chiếc kim. Ai đi từ phía tay gạt thì gặp nó trong cột của tay gạt ấy. Ai mang đồng hồ về nhà thì gặp nó trong hàng của chiếc kim ấy. Điều này đúng với mọi cơ sở của $V$ và mọi cơ sở của $W$, miễn là phía đồng hồ ta dùng các cơ sở đối ngẫu.
+
+## Hai cỗ máy nối nhau
+
+Sau lối ra còn cỗ máy thứ hai, $S$. Nó nhận vị trí của ba kim và làm hai kim khác dịch chuyển, $s=p+q+r$ và $t=q$. Ở cuối treo đồng hồ $s-t$. Về đến tay gạt thì nó là đồng hồ nào?
+
+Ta đi về từng bước một. Trước hết qua $S$: $s-t=(p+q+r)-q=p+r$. Rồi qua $T$: $p+r=(x+y)+x=2x+y$. Để kiểm tra, ta có thể nối hai máy trước đã. Cả hai cùng nhau cho $s=2x+3y$ và $t=2y$, và $s-t$ lại bằng $2x+y$.
+
+![Hình 4. Cú đẩy đi qua T trước, qua S sau. Đồng hồ về nhà qua S trước, qua T sau.](figs/04-vi.svg)
+
+Trên đường về, cỗ máy cuối lại gặp trước tiên, chuyến đi nào mà chẳng vậy. Hai máy nối nhau viết là $ST$, $T$ trước rồi đến $S$, nên
 
 $$(ST)'=T'S'$$
 
-Những đồng hồ đằng sau mà lúc nào cũng chỉ không thì cũng là người quen. Chúng chỉ không trên tất cả những gì máy có thể đưa ra. Vậy chúng là linh hóa tử của ảnh, đúng như trong truyện trước:
+Với tấm biển $B$ của $S$ và $A$ của $T$, đó là quy tắc quen thuộc $(BA)^{\mathsf T}=A^{\mathsf T}B^{\mathsf T}$. Nhiều người đã phải học thuộc lòng quy tắc này. Thật ra nó chỉ nói rằng khi về nhà, ta đi qua các phòng theo thứ tự ngược lại.
+
+## Những chiếc đồng hồ về tay không
+
+Không phải chiếc nào cũng mang được gì về. Lấy $2p-q-2r$. Ở lối vào nó là $2(x+y)-2y-2x=0$, một chiếc đồng hồ bị đóng đinh ở số 0. Bản thân chiếc đồng hồ chẳng hỏng hóc gì. Nếu có ai lấy tay đẩy riêng kim thứ ba tới $(0;\ 0;\ 1)$ thì nó chỉ $-2$. Nhưng không cú đẩy nào làm được thế. Ba chiếc kim có ba chiều, mà hai tay gạt chỉ với tới một mặt phẳng trong đó, là ảnh của $T$.
+
+![Hình 5. Những vị trí mà cú đẩy với tới tạo thành một mặt phẳng. Đồng hồ 2p − q − 2r chỉ 0 trên cả mặt phẳng. Vị trí (0; 0; 1) nằm ngoài, và ở đó đồng hồ chỉ −2.](figs/05-vi.svg)
+
+Một chiếc đồng hồ về nhà thành 0 khi và chỉ khi nó chỉ 0 ở mọi vị trí mà cú đẩy với tới được. Danh sách này ta đã biết từ câu chuyện trước. Đó là linh hóa tử của một căn phòng, và lần này căn phòng là ảnh:
 
 $$\ker T'=(\operatorname{im}T)^0$$
 
-## Câu đố
+Vậy đứng ở lối vào cũng biết được ở lối ra có chỗ nào ngoài tầm với hay không. Nếu các cú đẩy với tới toàn bộ $W$ thì chỉ chiếc bị đóng đinh mới về nhà thành 0. Nếu còn sót một vị trí thì có một đồng hồ chỉ 0 trên ảnh mà không chỉ 0 ở vị trí ấy, và chiếc này về nhà thành 0. Nói gọn: $T$ là toàn ánh khi và chỉ khi $T'$ không làm mất chiếc đồng hồ nào.
 
-1. Sau cối treo một đồng hồ nhãn *0; 1; −1*. Ở đằng trước nhãn của nó là gì? Cái đồng hồ này bạn đã gặp rồi, và nó có viền màu.
-2. Một máy khác có hai mặt số và hai cái bình. Bình thứ nhất nhận hai lần mặt trái và một lần mặt phải. Bình thứ hai nhận một lần mặt trái và ba lần mặt phải. Đằng sau treo một đồng hồ nhãn *1; −1*. Ở đằng trước nhãn của nó là gì? Cái này thì là người quen cũ của Irmirk.
-3. Isolka muốn có một đồng hồ ở sau cối mà chỉ cho biết mặt trái. Oliver tìm được một cái ngay. Alice tìm được một cái khác, và cái ấy không hỏi bình thứ ba. Đó là hai cái nào? Sao hai đồng hồ khác nhau ở đằng sau mà ra đằng trước lại là một?
+## Diện tích dưới độ dốc
 
-::: answers
-**1.** Trái: $0+0-1=-1$. Phải: $0+2-0=2$. Vậy là *−1; 2*, đồng hồ xanh. **2.** Trái: $2-1=1$. Phải: $1-3=-2$. Vậy là *1; −2*, cái số 19. **3.** Oliver lấy *0; 0; 1*, vì bình thứ ba chính là mặt trái. Alice lấy *1; −½; 0*: bình thứ nhất, rồi bỏ mặt phải ra. Hai lần hiệu của hai cái là *2; −1; −2*, mà đồng hồ này lúc nào cũng chỉ không. Thế nên đứng đằng trước thì không ai thấy chúng khác nhau.
+Cỗ máy cũng có thể làm việc với đa thức. $D$ nhận độ cao $h$ của một con đường, một đa thức bậc nhiều nhất là 2, và cho ra độ dốc, tức là đạo hàm. Với con đường $h=t^2+3t$ thì độ dốc là $2t+3$.
+
+Ở lối ra treo một chiếc đồng hồ đo diện tích phía dưới độ dốc, từ $t=0$ đến $t=1$. Trên đoạn ấy độ dốc tăng đều từ 3 lên 5. Diện tích bằng hình chữ nhật có chiều cao ở chính giữa là 4, vậy bằng 4. Còn ở lối vào, đối với chính con đường, chiếc đồng hồ này là gì? Lấy $h=at^2+bt+c$. Độ dốc $2at+b$ đi từ $b$ tới $2a+b$, chiều cao ở chính giữa là $a+b$, và số đó bằng $h(1)-h(0)$. Đồng hồ "diện tích" về nhà thành đồng hồ "độ cao ở cuối trừ độ cao ở đầu".
+
+![Hình 6. Bên trái: con đường lên từ 0 tới 4. Bên phải: diện tích phía dưới độ dốc bằng 4.](figs/06-vi.svg)
+
+Điều này không chỉ đúng với những con đường ấy. Đó là định lý cơ bản của giải tích, và ở đây nó là một câu về chiếc đồng hồ trên đường về nhà.
+
+## Một nghìn tay gạt
+
+Một chương trình biết học có rất nhiều tay gạt, và ở cuối có một đồng hồ cho biết câu trả lời sai đến mức nào. Nên vặn tay gạt nào, vặn bao nhiêu? Ta có thể thử riêng từng tay gạt. Hoặc ta đưa đồng hồ về nhà một lần, và hàng của nó ở lối vào có sẵn một con số cho mỗi tay gạt.
+
+Giả sử giữa tay gạt và đồng hồ có hai tấm biển, mỗi tấm 1.000 hàng và 1.000 cột. Một hàng nhân với một tấm biển như thế tốn một triệu phép nhân, còn hai tấm biển nhân với nhau tốn một tỉ.
+
+| Thứ tự làm | Số phép nhân |
+|---|---:|
+| đưa đồng hồ qua $B$, rồi qua $A$ | 2.000.000 |
+| tính $BA$ trước, rồi mới đến đồng hồ | 1.001.000.000 |
+
+Các bước của một chương trình thật thì không tuyến tính. Nhưng khi tay gạt chỉ nhích rất ít, mỗi bước gần như một ánh xạ tuyến tính, và trên đường về đồng hồ đi qua chính những ánh xạ ấy. Phương pháp này gọi là lan truyền ngược. Các mô hình ngôn ngữ lớn được huấn luyện bằng cách đó.
+
+## Con đường đã đi
+
+![Hình 7. Từ chiếc mũ ở tầng dưới dây đai đến một ánh xạ đi theo chiều kia.](figs/07-vi.svg)
+
+Giờ thứ gì ngại xách, Oliver đều thả lên dây đai cho chạy về. Phòng giữ đồ thất lạc đã phải nhờ cậu viết tên vào găng tay.
+
+::: {.verse}
+**Đồ thất lạc**
+
+| Một găng, một mũ, một thìa,
+| Theo dây trở lại đầu kia đủ đầy.
+| Còn bao cú đẩy trưa nay
+| Ra đi một mạch, từ rày biệt tăm.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+Tấm biển của một cỗ máy treo trong một ô trổ thủng qua tường, nên nhìn được từ cả hai phía. Oliver đứng trước tường, đếm xem có bao nhiêu cột nói lên điều mới. Bác ghi số đứng sau tường, đếm các hàng, tức là những đồng hồ về nhà. Hai người chẳng hề hẹn nhau điều gì. Liệu họ có đếm ra cùng một con số không?
 
-Phấn không bám được trên da dính dầu, và dây đai chạy vòng thì cứ đưa cùng một con số về mãi. Với một cái cối thật, bốn con số bằng phấn cũng không đủ, vì dầu còn đọng và da còn trượt. Nhãn chạy về được gọn gàng như thế chỉ vì bình nào cũng cộng sòng phẳng. Và không ai rót được vào bình ít hơn không giọt dầu, dù mặt số có quay sang bên trái số không cũng chẳng sao.
+## Bí mật toán học
 
-## Trên bến tàu
+> **Ánh xạ đối ngẫu.** Cho $T:V\to W$ là một ánh xạ tuyến tính giữa hai không gian vector trên $F$. Ánh xạ đối ngẫu của nó là $T':W^{*}\to V^{*}$ với $T'(\psi)=\psi\circ T$. Ánh xạ này tuyến tính.
+>
+> **Ma trận.** Nếu $V$, $W$ hữu hạn chiều và $T$ có ma trận $A$ theo một cơ sở của $V$ và một cơ sở của $W$, thì $T'$ có ma trận $A^{\mathsf T}$ theo hai cơ sở đối ngẫu.
+>
+> **Hai ánh xạ.** Với $T:U\to V$ và $S:V\to W$ ta có $(ST)'=T'S'$. Nếu $T$ là một đẳng cấu thì $T'$ cũng vậy, và $(T^{-1})'=(T')^{-1}$.
+>
+> **Cái bị mất.** Với mọi số chiều, $\ker T'=(\operatorname{im}T)^0$. Vậy $T$ là toàn ánh khi và chỉ khi $\ker T'=\{0\}$.
 
-Đêm đã khuya. Trong xưởng dây đai vẫn chạy, vì cối phải chạy ban đêm. Oliver đã rửa ba lần, và Dunmirra bảo bây giờ cậu sạch như cái máy bơm. Đó là một lời khen.
+$\psi\circ T$ đọc từ phải sang trái: $T$ trước, $\psi$ sau. Dấu phẩy trong $T'$ không liên quan gì đến đạo hàm. Nhiều sách viết ánh xạ đối ngẫu là $T^{*}$ hoặc $T^{t}$. Trong tập này, dấu sao được dành cho một ánh xạ khác ở Chương 8.
 
-::: verse
-| Dầu theo dây chạy vào trong,
-| nhãn theo dây ấy đi vòng trở ra.
-| Kẻ bò lấm mũi đằng xa,
-| người ngồi trước máy biết là số chi.
+## Sổ tay của Alice
+
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Ánh xạ đối ngẫu $T'$ | Đồng hồ ở lối ra, đọc ở tay gạt | Trả lời ngay ở đầu một câu hỏi về cuối |
+| Đi về không phải là gỡ lại | Câu hỏi về nhà, cú đẩy thì không | Để khỏi nhầm $T'$ với ánh xạ ngược của $T$ |
+| Ma trận chuyển vị | Một con số, gặp từ hai phía | Đưa đồng hồ về nhà bằng phép tính |
+| $(ST)'=T'S'$ | Về nhà qua căn phòng cuối trước tiên | Đi ngược qua nhiều bước |
+| $\ker T'=(\operatorname{im}T)^0$ | $2p-q-2r$ về nhà thành 0 | Thấy được chỗ cú đẩy không với tới |
+| Lan truyền ngược | Một chuyến về cho một nghìn tay gạt | Huấn luyện các chương trình biết học |
+
+## Thử nghĩ xem
+
+1. Từ $(x;\ y)$ một cỗ máy làm ra $(2x-y;\ x+3y)$, và đồng hồ ở lối ra chỉ tổng của hai số. Ở lối vào nó là đồng hồ nào? Hãy kiểm tra bằng cú đẩy $(1;\ 1)$.
+2. Ma trận $A$ có 3 hàng và 5 cột. Cỗ máy có bao nhiêu tay gạt, bao nhiêu kim? Một hàng ở lối ra dài bao nhiêu, và khi về nhà thì dài bao nhiêu?
+3. Từ $(x;\ y)$ một cỗ máy làm ra $(x+y;\ 2x+2y)$. Hãy tìm một đồng hồ ở lối ra không bị đóng đinh mà về nhà thành 0. Nó cho biết điều gì về cỗ máy?
+
+::: {.answers}
+**Lời giải.** 1. $(2x-y)+(x+3y)=3x+2y$. Với $(1;\ 1)$ máy cho $(1;\ 4)$, tổng là 5, và $3+2=5$. 2. Máy có 5 tay gạt và 3 kim. Ở lối ra một hàng có 3 số, về tới lối vào thì có 5 số. 3. Hai lần kim thứ nhất trừ kim thứ hai: $2(x+y)-(2x+2y)=0$. Vậy cỗ máy không phải là toàn ánh. Nó chỉ với tới những vị trí có số thứ hai gấp đôi số thứ nhất.
 :::
 
-Isolka đã đặt cái hộp đựng các thanh thiếc xuống sàn, dưới ngọn đèn. Bây giờ mọi nhãn đều đã viết xong. Hai ngày nay viết được cái nào họ mừng cái ấy. Bà lấy ra cái số 31, đưa nó lại cạnh cái số 7 và cái đỏ, và thấy rằng nó chỉ nói đúng điều hai cái kia gộp lại đã nói. Bà đặt nó sang bên trái. Bà lấy cái tiếp theo. Bà lại đặt sang bên trái.
+## Ghi chú lịch sử
 
-Chẳng ai dạy bà việc ấy. Bà chỉ ngồi nghe thôi.
+**Một buổi chiều trong công viên.** Khó nói ai là người đầu tiên nghĩ ra cách đưa một chiếc đồng hồ ngược về qua cả một phép tính dài, vì nhiều người cùng nghĩ ra. Ông Seppo Linnainmaa, người Phần Lan, kể rằng ý ấy đến với ông năm 1970, vào một buổi chiều nắng trong một công viên ở Copenhagen. Ông muốn biết những sai số làm tròn nhỏ của máy tính dồn lại thế nào trong kết quả, nên mỗi bước tính là một tay gạt của ông. Nhà toán học Andreas Griewank, người sưu tầm những chuyện như thế, cho biết Gerardi Ostrowski đã dùng ý này sớm hơn chừng năm năm, trong ngành hóa công nghiệp. Cả hai đều không nghĩ đến những chương trình biết học.
 
-"Thế sau Số Tám thì sao?" Irmirk hỏi khẽ. Ông hỏi cho phải phép, để nói sang chuyện khác.
+*Nguồn: Andreas Griewank, "Who Invented the Reverse Mode of Differentiation?", Documenta Mathematica, Extra Volume ISMP, 2012.*
 
-"Ở đó có tám cái nhỏ," Dunmirra nói. "Mỗi mặt số một cái. Chúng cho biết sau một nhịp thì các mặt số ở đâu. Nhưng đêm nay thì không. Cả nhà đang ngủ."
-
-Chồng bên trái giờ đã cao hơn chồng bên phải. Isolka không ngẩng lên.
-
-"Sẽ còn được mấy cái ở lại?" bà hỏi.
-
-Irmirk nhìn Alice. Alice nhìn Oliver. Sau bức tường, dây đai vẫn chạy đi rồi chạy về.
-
-"Bọn cháu chưa biết ạ," Alice nói.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Một buổi chiều nắng trong công viên**
-
-Một phép tính dài có rất nhiều bước nhỏ, và ở mỗi bước máy tính lại làm tròn đi một chút. Seppo Linnainmaa ở Helsinki muốn biết mỗi chỗ sai nhỏ xíu ấy đến cuối cùng nặng bao nhiêu. Ý nghĩ đến vào năm 1970, một buổi chiều nắng, trong một công viên ở Copenhagen: bắt đầu từ cuối và đi ngược lại qua tất cả các bước, đúng một lần. Thế là biết hết cho mọi chỗ sai cùng một lúc. Người khác cũng nghĩ ra điều ấy. Khoảng năm năm trước đó nó đã được dùng trong kỹ thuật hóa học, và chẳng bao lâu thì dự báo thời tiết cũng dùng. Trong các mạng nơ-ron nó tên là lan truyền ngược, và nhờ nó mà chúng học.
-
-*Nguồn: A. Griewank, "Who Invented the Reverse Mode of Differentiation?", Documenta Mathematica, Extra Volume ISMP, 2012.*
-:::
-
-::: card
-**Từ này ở đâu ra? · Đặt sang chỗ khác**
-
-Cái bảng đã lật thì tiếng Việt gọi là chuyển vị: *chuyển* là dời, *vị* là chỗ. Tiếng Anh cũng nghĩ như thế, *transpose* là đặt sang chỗ khác. Lúc đầu đó chỉ là một từ để tả: năm 1858 Arthur Cayley viết "ma trận được chuyển vị", trong một bài báo về cách tính với ma trận. Mãi về sau mới có danh từ ngắn gọn. Ví dụ đầu tiên trong từ điển Oxford là năm 1937, lấy từ một cuốn sách đại số của A. A. Albert: "Ma trận vuông nào cũng đồng dạng với chuyển vị của nó." Cái tên nói người ta làm gì với cái bảng. Nó không nói làm thế để làm gì. Muốn biết thì phải ra sau cỗ máy mà nhìn.
+**Cái bảng lật nghiêng.** Năm 1858 Arthur Cayley viết một bài dài về ma trận, trong đó có cụm từ "transposed matrix", tức là ma trận chuyển vị. Một câu trong bài nói rằng một ma trận ghép với ma trận chuyển vị của nó thì cho một ma trận đối xứng, nghĩa là lật nghiêng vẫn như cũ. Danh từ ngắn gọn "transpose" thì trẻ hơn nhiều. Các từ điển lịch sử ghi năm 1937, trong một cuốn sách đại số của A. A. Albert, với một câu nghe như câu đố: mọi ma trận vuông đều đồng dạng với chuyển vị của nó. Với Cayley, từ ấy chỉ một cái bảng đã đổi chỗ hàng và cột. Coi cái bảng ấy là của một ánh xạ riêng, đi giữa các không gian phiếm hàm, là cách nhìn của người đời sau.
 
 *Nguồn: Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics", chữ T.*
-:::
-
-::: links
-**Truyện sau:** 3.6, *Đếm từ phía sau cũng sáu*, ở đó Oliver đếm một bên, Alice đếm bên kia.
-
-**Quay lại:** 3.4, *Căn phòng tả từ bên ngoài*, ở đó một số không nói được nhiều điều. Và A1 3.5, *Tấm gương của những con số*, ở đó bà Delia cho mũi tên nằm xuống.
-
-**Bưu thiếp từ ga G4** (Đa tạp): *"Oliver thân mến, tấm bản đồ giấy của chúng tôi trải được lên đồi, chứ đồi thì không trải lên bản đồ được. Nhưng độ cao đo ở trên đồi thì đọc được hết trên giấy. Edmund & Sons, chi nhánh Bản Đồ."*
-
-**Trong Math3 Handbook:** A2, mục 3.5, định nghĩa `def:dual-map`, ví dụ `ex:dual-map-matrix-example`, định lý `thm:dual-map-matrix`, mệnh đề `prop:dual-map-rules`, mệnh đề `prop:dual-map-kernel`.
-:::

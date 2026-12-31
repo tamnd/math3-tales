@@ -100,7 +100,7 @@ The numbers are the same. But the plane lies in the rock, and the list hangs on 
 
 There is one more warning. On the endless shelf of the polynomials one also gets each room back from its list. But not each space of gauges is the full list of a room. Take all mixtures of the coefficient gauges. Only the polynomial 0 gets 0 from all of them. But the list of this tiny room contains *all* gauges, also $\sigma$, the sum of all coefficients, and $\sigma$ was not among the mixtures.
 
-## A letter with one zero too many
+## A letter with one wrong digit
 
 A list of zeros guards each message that is sent as a row of digits 0 and 1. The simplest rule says: of three digits $x,y,z$ the last one is chosen so that $x+y+z=0$ on the clock with two hours. The allowed rows $000,011,101,110$ form a room of dimension 2, and its list has one gauge that is not nailed, $x+y+z$.
 
