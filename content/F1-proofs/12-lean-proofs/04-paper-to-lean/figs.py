@@ -1,4 +1,4 @@
-"""The seven pictures of F1 12.4: the bench, boxes and bags, the first line, four moments, two orders, twenty cases, the page in brass."""
+"""The seven pictures of F1 12.4: the bench, boxes and bags, the first line, five moments, two orders, twenty cases, the page in brass."""
 import kit
 from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
 from sums import SQUARES, B, K, L
@@ -7,18 +7,18 @@ BRASS, GOOD, WOOD, RED = '#e3c26b', '#398d76', '#b9a27e', '#b5382c'
 TEXT = {
     'en': dict(
         have='HAVE', owe='OWE', bags='12 = 3 · 4', all='60 = 12 · 5 = 3 · 20', parts=['its name', 'three letters and their kind', 'given', 'given', 'the claim', 'here the proof begins'],
-        steps=['start', 'rcases, twice', 'use k * l', 'rw, then ring'], empty='empty', find=['find c', 'find b'], none='no b here', yes='Yes', no='No', rest='remainder',
-        page=['1 suppose', '2 lowest terms', '3 and 4', '5 a² even', '6 a even', '7 a = 2c', '8 b² = 2c²', '9 b even', '10 against 2'], debt='owed: the lemma', ticket='red ticket',
+        steps=['start', 'rcases, twice', 'use k * l', 'rw [hl, hk]', 'ring'], empty='empty', find=['find c', 'find b'], none='no b here', yes='Yes', no='No', rest='remainder',
+        page=['1 suppose', '2 lowest terms', '3, 4 a² = 2b²', '5 a² even', '6 a even', '7 a = 2c', '8 b² = 2c²', '9 b even', '10 against line 2'], debt='owed: the lemma', ticket='red ticket',
         titles=['A long bench with two trays, have and owe, a plate with the word PLEASE and a small window with a grille', 'Five boxes, each with four bags of three dots',
-                'The first line of the plate in six pieces, each with its meaning', 'Four pairs of trays: the goal changes and at the end the tray is empty',
+                'The first line of the plate in six pieces, each with its meaning', 'Five pairs of trays: the boxes are opened, the goal changes and at the end the tray is empty',
                 'On the left the order hl, hk succeeds, on the right the order hk, hl fails because there is no b', 'Twenty cells with n from 0 to 19 and the remainder of the square, 0 or 1',
                 'Nine lines of the page; lines 6 and 9 hang on a debt with a red ticket']),
     'vi': dict(
-        have='ĐANG CÓ', owe='CÒN NỢ', bags='12 = 3 · 4', all='60 = 12 · 5 = 3 · 20', parts=['cái tên', 'ba chữ cái và loại', 'đã cho', 'đã cho', 'khẳng định', 'chứng minh bắt đầu ở đây'],
-        steps=['lúc đầu', 'rcases, hai lần', 'use k * l', 'rw, rồi ring'], empty='trống', find=['tìm c', 'tìm b'], none='không có b', yes='Có', no='Không', rest='số dư',
-        page=['1 giả sử', '2 tối giản', '3 và 4', '5 a² chẵn', '6 a chẵn', '7 a = 2c', '8 b² = 2c²', '9 b chẵn', '10 trái với 2'], debt='còn nợ: bổ đề', ticket='thẻ đỏ',
+        have='ĐANG CÓ', owe='CÒN NỢ', bags='12 = 3 · 4', all='60 = 12 · 5 = 3 · 20', parts=['cái tên', 'ba chữ cái và loại của chúng', 'đã cho', 'đã cho', 'khẳng định', 'chứng minh bắt đầu ở đây'],
+        steps=['lúc đầu', 'rcases, hai lần', 'use k * l', 'rw [hl, hk]', 'ring'], empty='trống', find=['tìm c', 'tìm b'], none='không có b', yes='Có', no='Không', rest='số dư',
+        page=['1 giả sử', '2 tối giản', '3, 4 a² = 2b²', '5 a² chẵn', '6 a chẵn', '7 a = 2c', '8 b² = 2c²', '9 b chẵn', '10 trái với dòng 2'], debt='còn nợ: bổ đề', ticket='thẻ đỏ',
         titles=['Bàn thợ dài với hai cái khay đang có và còn nợ, một tấm đồng và ô cửa nhỏ có song sắt', 'Năm chiếc hộp, mỗi hộp có bốn túi ba chấm',
-                'Dòng đầu của tấm đồng tách thành sáu mảnh, mỗi mảnh có ghi ý nghĩa', 'Bốn cặp khay: đích thay đổi và cuối cùng khay trống',
+                'Dòng đầu của tấm đồng tách thành sáu mảnh, mỗi mảnh có ghi ý nghĩa', 'Năm cặp khay: các hộp được mở, đích thay đổi và cuối cùng khay trống',
                 'Bên trái thứ tự hl, hk thành công, bên phải thứ tự hk, hl hỏng vì không có b', 'Hai mươi ô với n từ 0 đến 19 và số dư của bình phương, 0 hoặc 1',
                 'Chín dòng của trang giấy; dòng 6 và dòng 9 treo trên một món nợ có thẻ đỏ']),
 }
@@ -80,22 +80,24 @@ def anatomy(t, num):
 
 
 def moments(t, num):
-    s = Sheet(700, 270)
-    have = (['a ∣ b', 'b ∣ c'], ['b = a · k', 'c = b · l'], ['b = a · k', 'c = b · l'], ['b = a · k', 'c = b · l'])
-    owe = ('a ∣ c', 'a ∣ c', 'c = a · (k · l)', t['empty'])
-    for i in range(4):
-        x = 10 + i * 174
-        s.text(x + 78, 24, t['steps'][i], bold=True, size=15)
-        s.rect(x, 40, 156, 92, '#fff', GOOD, 2.2, r=6)
-        s.text(x + 78, 60, t['have'], GOOD, bold=True, size=14)
+    s = Sheet(700, 300)
+    opened = ['k,  b = a · k', 'l,  c = b · l']
+    have = (['a ∣ b', 'b ∣ c'], opened, opened, opened, opened)
+    owe = (['a ∣ c'], ['a ∣ c'], ['c', '= a · (k · l)'], ['a · k · l', '= a · (k · l)'], [t['empty']])
+    for i in range(5):
+        x = 8 + i * 140
+        s.text(x + 62, 24, t['steps'][i], bold=True, size=15)
+        s.rect(x, 40, 124, 96, '#fff', GOOD, 2.2, r=6)
+        s.text(x + 62, 62, t['have'], GOOD, bold=True, size=14)
         for j, words in enumerate(have[i]):
-            s.text(x + 78, 86 + j * 26, words)
-        s.rect(x, 150, 156, 76, '#fff', ORANGE, 2.2, r=6)
-        s.text(x + 78, 170, t['owe'], ORANGE, bold=True, size=14)
-        s.text(x + 78, 204, owe[i], GREY if i == 3 else INK, italic=i == 3, bold=i in (0, 2))
-        if i < 3:
-            s.line(x + 158, 190, x + 167, 190, INK, 2.2)
-            s.poly([(x + 172, 190), (x + 164, 185), (x + 164, 195)], INK, INK)
+            s.text(x + 62, 90 + j * 26, words, size=16)
+        s.rect(x, 156, 124, 110, '#fff', ORANGE, 2.2, r=6)
+        s.text(x + 62, 178, t['owe'], ORANGE, bold=True, size=14)
+        for j, words in enumerate(owe[i]):
+            s.text(x + 62, (220 if len(owe[i]) == 1 else 208) + j * 26, words, GREY if i == 4 else INK, italic=i == 4, bold=i in (0, 2, 3), size=16)
+        if i < 4:
+            s.line(x + 126, 212, x + 132, 212, INK, 2.2)
+            s.poly([(x + 138, 212), (x + 130, 207), (x + 130, 217)], INK, INK)
     return s
 
 
