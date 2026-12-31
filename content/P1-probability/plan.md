@@ -85,11 +85,11 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
 | 2.1 | Now You Know a Little | Giờ bạn đã biết một chút | A cab with a round lamp, says one. They cross out all others and give the weights new sizes |
-| 2.2 | A Yellow Cab, Probably | Taxi màu vàng, có lẽ thế | The witness is right four times of five, and most cabs are blue. So it was probably a blue one all the same |
+| 2.2 | A Yellow Cab, Probably | Một chiếc taxi vàng, có lẽ thế | The witness is right four times of five, and most cabs are blue. So it was probably a blue one all the same |
 | 2.3 | Two Things That Know Nothing of Each Other | Hai việc chẳng biết gì nhau | The lamp of the hotel and the cat on the wall. If you hear of the one, the other one keeps its chance. Three things need more care |
 | 2.4 | How Long Has the Player Enough? | Người chơi trụ được bao lâu? | A guest with few buttons plays a fair game against a house with many. They compute how it ends, without waiting |
-| 2.5 | Some Time or Never Again | Rồi sẽ có hay không bao giờ nữa | A game whose chance gets smaller each night. In the one kind it stops for good, and in the other kind it comes again and again |
-| 2.6 | Three Doors and One Host | Ba cánh cửa và một chủ nhà | Bodmur gives away a breakfast behind one of three doors. The quarrel ends when Alice asks what the host knows and what he always does |
+| 2.5 | Some Time or Never Again | Còn nữa, hay chẳng bao giờ nữa? | A game whose chance gets smaller each night. In the one kind it stops for good, and in the other kind it comes again and again |
+| 2.6 | Three Doors and One Host | Ba cánh cửa và một người dẫn trò | Bodmur gives away a breakfast behind one of three doors. The quarrel ends when Alice asks what the host knows and what he always does |
 
 ### Chapter 3: A Number for Each Fate | Mỗi số phận một con số
 
