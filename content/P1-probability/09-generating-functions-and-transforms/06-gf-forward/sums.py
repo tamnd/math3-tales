@@ -40,7 +40,8 @@ if __name__ == '__main__':
     assert [round(1 / bound(s)) for s in (F(3, 2), 2, 3, 4, 10)] == [3280, 92923, 479838, 229350, 9]
     assert round(1 / tail(75) / 1000) == 3548 and round(1 / tail(60)) == 35 and near(1 / tail(90), 6.5e16, 1)
     assert round(1 / bound(best(60), 60), 1) == 7.5 and near(1 / bound(9, 90), 9.7e15, 1) and 1 / promise(90) == 64
-    assert 7 < bound(3) / tail(75) < 7.5 and round(F(4, 100) / tail(75) / 1000) == 142 and round(F(2, 100) / tail(75) / 1000) == 71 and round(100 * 10 / 11) == 91
+    assert 7 < bound(3) / tail(75) < 7.5 and round(F(4, 100) / tail(75) / 1000) == 142 and round(F(2, 100) / tail(75) / 1000) == 71
+    assert round(100 * 10 / 11) == 91
     # the best s, by trying many values, and the balance of slopes
     for a in (60, 69, 75, 90):
         assert all(bound(best(a), a) <= bound(F(i, 50), a) for i in range(51, 700)) and F(100) / (1 + best(a)) == a / best(a)
