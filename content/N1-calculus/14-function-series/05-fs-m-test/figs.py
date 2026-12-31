@@ -7,7 +7,7 @@ from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
 from sums import budget, hill, spent
 
 yard = runpy.run_path(str(Path(__file__).parent.parent / 'yard.py'))
-frame, fork, key = yard['frame'], yard['fork'], yard['key']
+frame, fork, hole, key = yard['frame'], yard['fork'], yard['hole'], yard['key']
 COLOURS = (GREY, BLUE, ORANGE, INK)
 
 TEXT = {
@@ -24,8 +24,8 @@ TEXT = {
         road=[('One number per layer', 'the same for all places'), ('It has a total', 'uniform convergence'), ('It has no total', 'the test is silent'), ('No jump', 'and weigh by layers'), ('Slopes?', 'a budget of their own'),
               ('Look more closely', 'it can go well or badly')]),
     'vi': dict(
-        place='vị trí x (m)', height='độ cao (cm)', change='thay đổi (cm)', day='tối {}', used='đã dùng sau tối thứ 5', rest='còn sắp tới', less='chưa đến 2 cm', five='sau tối thứ 5', plan='bản vẽ',
-        whole='cả tấm ván', piece='từ 0 đến 0,9', layer='lớp {}', ceiling='lớp nào cũng cần 1', small='ngân sách',
+        place='vị trí x (m)', height='độ cao (cm)', change='thay đổi (cm)', day='tối {}', used='đã dùng sau tối thứ 5', rest='còn lại', less='chưa đến 2 cm', five='sau tối thứ 5', plan='bản vẽ',
+        whole='cả tấm ván', piece='từ 0 đến 0,9', layer='lớp {}', ceiling='lớp nào cũng cần ngân sách 1', small='ngân sách',
         weight='cân nặng nửa bên trái (kg)', none='0',
         titles=['Bốn đường sóng có 1, 2, 3 và 4 nhịp lên xuống. Độ cao của các nhịp là 10, 2,5, 1,11 và 0,625 xentimét',
                 'Một thanh ghép từ các ngân sách 10, 2,5, 1,11, 0,625 và 0,4, sau đó là một khúc ngắn cho tất cả các tối về sau',
@@ -102,6 +102,7 @@ def powers(t, num):
                 s.dot(*at(.9, .9**n), colour, 5)
         if foot:
             s.line(*at(0, 1), *at(1, 1), INK, 2, '7 5')
+            hole(s, *at(1, 1), INK, 5)
             s.text(at(.5, 0)[0], at(0, 1)[1] - 10, foot, size=14)
         key(s, x0 + 14, 92, [(f'k = {n}', c) for n, c in zip((1, 3, 10, 40), COLOURS, strict=True)], 20)
     return s

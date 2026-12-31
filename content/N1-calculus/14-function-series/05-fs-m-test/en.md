@@ -7,7 +7,7 @@ by: "Vessolm, on the first page of her account book"
 
 Vessolm the model maker had an account book with a string, so that no wind could turn its pages. On the newest page stood the order of the museum: *One hill, one metre long. Made of thin layers. Each evening one more layer. There is no last one.* The museum wanted a promise in writing that this would become a proper hill, without a jump, and it wanted the promise before the first evening.
 
-The layers were made with combs. On the first evening Vessolm pulled a comb with one wide tooth through the plaster of a thick slab, on the second evening one with two teeth, on evening $k$ one with $k$ teeth. A comb takes plaster away in one place and piles it up beside it. At the place $x$, measured in metres, evening $k$ changes the height by
+The layers were made with combs. On the first evening Vessolm pulled a comb with one wide tooth through the plaster of a thick slab, on the second evening one with two teeth, on evening $k$ one with $k$ teeth. A comb adds no plaster. It takes plaster away in one place and piles it up beside it. So what we call a *layer* is the change that one evening makes, up in some places and down in others. At the place $x$, measured in metres, evening $k$ changes the height by
 
 $$\frac{10}{k^2}\,\sin(2\pi kx)\ \text{centimetres}.$$
 
@@ -28,7 +28,7 @@ Oliver wanted to go along the board with a pin. "At each place we have an endles
 
 Even if he could finish with infinitely many places, it would not be enough. We have seen smooth models that settled at each place, and the plan had a cliff (Tale 14.1). For a plan without a jump the models need a common day: for each width one day from which on the gap to the plan is less than this width at all places at once. In the language of the books, the convergence must be **uniform** (Tale 14.2).
 
-But how does one measure the gap to a plan that nobody has? All we know are the layers. So Vessolm turned the page and wrote, for each evening, only one number: the *largest* change that this evening can make anywhere on the board. She did not ask where. This is the **budget** of the layer.
+But how does one measure the gap to a plan that nobody has? All we know are the layers. So Vessolm turned the page and wrote, for each evening, only one number: the *largest* change that this evening can make anywhere on the board. The place does not go into the book. This is the **budget** of the layer.
 
 | Evening | Budget (cm) | Budget used so far | What is still to come, all together |
 |---:|---:|---:|---:|
@@ -41,13 +41,17 @@ The last column needs a reason, because infinitely many numbers are still to com
 
 $$\frac{10}{k^2}<\frac{10}{(k-1)k}=\frac{10}{k-1}-\frac{10}k.$$
 
-If one adds the right sides from the evening after $n$ on, almost everything cancels, and never more than $\frac{10}n$ comes out. So the whole budget has a total, and after evening $n$ less than $\frac{10}n$ centimetres of it are left.
+Write out the right sides from evening 6 on:
+
+$$\Big(\frac{10}5-\frac{10}6\Big)+\Big(\frac{10}6-\frac{10}7\Big)+\Big(\frac{10}7-\frac{10}8\Big)+\cdots$$
+
+What one bracket takes away the next one gives back. However far one adds, at most the first number remains, $\frac{10}5=2$. So after evening 5 less than 2 centimetres are still to come, and in the same way less than $\frac{10}n$ after evening $n$. The whole budget has a total.
 
 ![Figure 2. The budget of the evenings, one beside the other. After evening 5 less than 2 centimetres are still to come.](figs/02-en.svg)
 
 ## The same rest for all places
 
-Now go to any place $x$ and look only at the changes there. Each of them is at most as large as its budget. The budget has a total. So the sum of the changes at this place converges, and even absolutely, by the comparison test of Chapter 4. This is so at each place, and therefore there is a plan.
+Now go to any place $x$ and look only at the changes there. Each of them is at most as large as its budget. The budget has a total. So the sum of the changes at this place converges, by the comparison test of Chapter 4. It would converge even if all of them went up. The books call this absolute convergence. This is so at each place, and therefore there is a plan.
 
 And how far is the model of evening $n$ from this plan at the place $x$? What is missing are the later changes. All together they are at most as large as the rest of the budget, less than $\frac{10}n$ centimetres. In this number there is no $x$. The rest of the budget is the same for all places, and it goes to 0. So there is a common day: from evening 10 on the model is nowhere a centimetre or more away from the plan, from evening 100 on nowhere a millimetre. Vessolm knows this before she has touched the first comb.
 
@@ -58,22 +62,22 @@ This is the **test of Weierstrass**, often called the M-test. If each layer has 
 ::: {.verse}
 **The Account Book**
 
-| Write down how thick each layer can
-|     At any place be made.
-| Don't ask me where. Just add, and then
-|     See what is to be paid.
+| One number for each comb I write,
+|     The most that it can change.
+| If these add up, the rest is slight,
+|     However far you range.
 |
-| If all those numbers have a sum,
-|     The rest gets small, and so
-| No place can hide what is to come:
-|     The rest is all they owe.
+| Nobody saw the hill as yet,
+|     It still has far to go.
+| But for each place one bound is set:
+|     The rest. And that I know.
 :::
 
 ## What the museum gets for it
 
 Each layer is a sine without a jump, and a finite sum of such layers has none either. With the common day the plan has no jump (Tale 14.3). The first promise could be written.
 
-The museum also asked for the weight, for the floor under the hill. With a common day one may weigh the plan by weighing the layers one after the other (Tale 14.4). With Vessolm's walls one metre times one centimetre weighs one kilogram. Take only the left half of the board, from 0 to 0.5. If $k$ is even, the comb has made as many piles there as hollows, all alike, and the layer adds 0. If $k$ is odd, one pile is left over, and the integral gives $\frac{10}{\pi k^3}$ kilograms. The first of these numbers are 3.183, then 0.118, 0.025 and 0.009. All together they come to about 3.35 kilograms. For this nobody needed a formula for the height of the hill.
+The museum also asked for the weight, for the floor under the hill. With a common day one may weigh the plan by weighing the layers one after the other (Tale 14.4). With Vessolm's walls one metre times one centimetre weighs one kilogram. On the whole board each comb only moves plaster, so the slab stays as heavy as it was. But the floor must know how much of it goes to the left half, from 0 to 0.5. If $k$ is even, the comb has made as many piles there as hollows, all alike, and the layer adds 0. If $k$ is odd, one pile is left over. It is $\frac1{2k}$ metre wide and $\frac{10}{k^2}$ centimetres high, and its integral is $\frac{10}{\pi k^3}$ kilograms. The first of these numbers are 3.183, then 0.118, 0.025 and 0.009. All together the left half gets about 3.35 kilograms heavier, and the right half as much lighter.
 
 ![Figure 4. The left half of the hill, weighed layer by layer. Even layers add nothing.](figs/04-en.svg)
 
@@ -87,9 +91,9 @@ centimetres for each metre. Its largest size is about $\frac{62.8}k$. The number
 
 There are two more traps. The first is a budget that changes with the place. Take layers of thickness $x^k$ centimetres, for $k=0,1,2,\ldots$, on the board from 0 up to, but not including, 1. At each single place the layers have a total: 2 centimetres at 0.5, 10 at 0.9, 100 at 0.99. But close to the end each layer comes as near to 1 as one likes. Its budget is 1, and $1+1+1+\cdots$ has no total. On the shorter piece from 0 to 0.9 the budget of layer $k$ is $0.9^k$, and there all is well.
 
-![Figure 5. The layers x to the power k. On the whole board each one needs the budget 1, on the piece up to 0.9 the budgets shrink.](figs/05-en.svg)
+![Figure 5. The layers x to the power k. On the whole board each one needs the budget 1, on the piece up to 0.9 the budgets shrink. The open ring says that the end does not belong to the board.](figs/05-en.svg)
 
-The second trap is to read the test backwards. Lay flat layers, equally thick everywhere: put on 1 centimetre, take off $\frac12$, put on $\frac13$, take off $\frac14$. The height settles (Chapter 4), and because all places are alike, there is a common day. But the budget $1+\frac12+\frac13+\cdots$ has no total. The budget counts each layer at its full size and knows nothing of layers that work against each other. If it has a total, the hill is safe. If it has none, one has to look more closely.
+The second trap is to read the test backwards. Lay flat layers, equally thick everywhere: put on 1 centimetre, take off $\frac12$, put on $\frac13$, take off $\frac14$. The height settles (Chapter 4), and because all places are alike, there is a common day. But the budget $1+\frac12+\frac13+\cdots$ has no total. The budget counts each layer at its full size and knows nothing of layers that work against each other. So a budget without a total does not say that the hill is bad. It says nothing.
 
 ## The road so far
 
@@ -107,7 +111,7 @@ The museum signed. A week later it sent a second order, with a drawing of the la
 >
 > **For the slope.** If the $u_k$ have continuous derivatives on $[a,b]$, if $\sum u_k$ converges at one place of $[a,b]$ and $\sum u_k'$ converges uniformly on $[a,b]$, for example by the M-test, then $\big(\sum u_k\big)'=\sum u_k'$.
 
-The function $u_k$ is layer $k$, and $M_k$ is its budget, one number for all places. The model of day $n$ is the partial sum $u_1(x)+\cdots+u_n(x)$, and that a *series* converges uniformly means that these partial sums do. The best choice for $M_k$ is $\sup|u_k|$, but each larger number is allowed too, as long as the total stays finite. The test is a sufficient condition, not a necessary one.
+The function $u_k$ is layer $k$, and $M_k$ is its budget, one number for all places. The model of evening $n$ is the partial sum $u_1(x)+\cdots+u_n(x)$, and that a *series* converges uniformly means that these partial sums do. The best choice for $M_k$ is $\sup|u_k|$, but each larger number is allowed too, as long as the total stays finite. The test is a sufficient condition, not a necessary one.
 
 ## Alice's notebook
 
@@ -117,7 +121,7 @@ The function $u_k$ is layer $k$, and $M_k$ is its budget, one number for all pla
 | The rest of the budget | A strip that is equally wide everywhere | See the common day without knowing the plan |
 | Layer by layer | Kilograms in a list | Integrate a sum term by term |
 | Slopes have their own budget | $\frac{62.8}k$ has no total | Ask again before one takes slopes term by term |
-| One number for all places | $x^k$ next to the end | Notice a budget that cheats |
+| One number for all places | $x^k$ next to the end | Notice a budget that changes with the place |
 | Enough, not necessary | On, off, on, off with flat layers | Do not call a sum bad because the test is silent |
 
 ## Think about it
