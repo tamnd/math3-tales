@@ -70,6 +70,7 @@ Look down any column. From one evening to the next the number changes by exactly
 ## Why the plan has no slope there
 
 These slopes belong to the pieces of unfinished hills. What do they say about the plan? The two ends of each piece lie on the plan, one on the left of $x$ and one on the right, or at $x$ itself. Call them $A$ and $B$, and call $P$ the point of the plan above $x$. One can go from $A$ to $B$ directly. One can also go from $A$ to $P$ and then from $P$ to $B$. The direct line cannot be steeper than both parts of the detour, and it cannot be less steep than both. Its slope lies between their two slopes. (If $P$ is $A$ itself, the second part is the whole way.)
+
 ![Figure 5. The line from A to B and the detour over P. The slope of the line lies between the slopes of the two parts.](figs/05-en.svg)
 
 Suppose now that the plan had a slope at $x$, let us say 0.4. A slope at $x$ means: lines from $P$ to points of the plan close to $P$ have slopes as near to 0.4 as we like (Chapter 7). $A$ and $B$ come closer and closer to $P$, because each evening halves the width. So the slopes of both parts tend to 0.4, and the slope between them has no choice: it tends to 0.4 too. But the slopes between them are the numbers of our table, and they never settle. So there is no slope 0.4 at $x$, and no other number does better.
