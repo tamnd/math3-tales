@@ -39,6 +39,10 @@ if __name__ == '__main__':
     assert isclose(2 - 2 * sqrt(.04), 1.6) and isclose(2 - 2 * sqrt(.0001), 1.98) and isclose(area(lambda x: 1 / sqrt(x), .04, 1), 1.6, rel_tol=1e-6)
     # the slip that nobody can work out
     assert round(exp(-1), 3) == .368 and round(area(lambda x: exp(-x * x), 1, 8), 3) == .139
+    assert all((2 + sin(k / 10)) / (k / 10) >= 1 / (k / 10) for k in range(10, 900))      # the fourth village
+    for p in (.5, .8, 1, 3):      # the axes exchanged
+        y = .3 ** -p
+        assert isclose(y ** (-1 / p), .3)
     # two ends
     assert isclose(area(lambda x: x, -10, 20), 150) and isclose(area(lambda x: x, -10, 10), 0, abs_tol=1e-9)
     assert isclose(2 * atan(1e9), pi, rel_tol=1e-6)

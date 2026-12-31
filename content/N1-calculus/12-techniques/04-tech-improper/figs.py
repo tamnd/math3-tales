@@ -6,22 +6,22 @@ from sums import bill, other
 
 TEXT = {
     'en': dict(depth='depth x, metres', rate='coins for a metre', up='Upper Village: 4/x²', low='Lower Village: 4/x', stop='stop at', coins='coins', four='the box for 4 coins',
-               chim='the chimney', turned='turned on its side', area='area 1', dear='e⁻ˣ, area 0.368', cheap='e^(−x²), about 0.139', gap='gap at 0', way1='no price', bad='−1 − 1 = −2 is wrong',
+               chim='the chimney', turned='the axes exchanged', area='area 1', dear='e⁻ˣ, area 0.368', cheap='e^(−x²), about 0.139', gap='gap at 0', way1='no total', bad='−1 − 1 = −2 is wrong',
                road={'far': ('far away', 'stop at b, b grows'), 'high': ('beside a gap', 'stop at c, c goes to the gap'), 'two': ('two open ends', 'ask twice'), 'q': ('Is there a formula?', ''),
-                     'yes': ('yes', 'find the limit'), 'no': ('no', 'compare with a dearer one'), 'p': ('1/xᵖ', 'far away: p > 1. Near 0: p < 1')},
+                     'yes': ('yes', 'find the limit'), 'no': ('no', 'compare with one that you know'), 'c': ('below a finite one: finite', 'above an endless one: endless'), 'p': ('1/xᵖ', 'far away: p > 1. Near 0: p < 1')},
                titles=['Two curves from x = 1 to 8. 4/x lies above 4/x², and both go down to the axis',
                        'Two staircases of bills for the depths 2, 4, 8, 16 and 32. The upper one passes 13 coins, the lower one stays below 4',
-                       'The curve 1/√x above the interval from 0 to 1, and the same region turned on its side: a square and the area under 1/y²',
+                       'The curve 1/√x above the interval from 0 to 1, and the same region with the axes exchanged: a square and the area under 1/y²',
                        'Two curves from x = 1 on. e^(−x²) lies below e^(−x)',
                        'The curve 1/x² with its two endless branches beside 0 and a dashed step across the gap',
                        'Three kinds of endless lead to the question for a formula. Yes leads to a limit, no to a comparison']),
     'vi': dict(depth='độ sâu x, mét', rate='số đồng cho một mét', up='làng Thượng: 4/x²', low='làng Hạ: 4/x', stop='dừng ở', coins='đồng', four='cái hộp bốn đồng',
-               chim='ống khói', turned='xoay nằm ngang', area='diện tích 1', dear='e⁻ˣ, diện tích 0,368', cheap='e^(−x²), chừng 0,139', gap='đứt ở 0', way1='không có giá', bad='−1 − 1 = −2 là sai',
+               chim='ống khói', turned='đổi chỗ hai trục', area='diện tích 1', dear='e⁻ˣ, diện tích 0,368', cheap='e^(−x²), chừng 0,139', gap='đứt ở 0', way1='không có tổng', bad='−1 − 1 = −2 là sai',
                road={'far': ('ra xa mãi', 'dừng ở b, cho b lớn lên'), 'high': ('cạnh chỗ đứt', 'dừng ở c, cho c tới chỗ đứt'), 'two': ('hai đầu bỏ ngỏ', 'hỏi hai lần'), 'q': ('Có công thức không?', ''),
-                     'yes': ('có', 'tính giới hạn'), 'no': ('không', 'so với một hàm đắt hơn'), 'p': ('1/xᵖ', 'ra xa: p > 1. Gần 0: p < 1')},
+                     'yes': ('có', 'tính giới hạn'), 'no': ('không', 'so với một hàm đã biết'), 'c': ('dưới hàm hữu hạn: hữu hạn', 'trên hàm vô hạn: vô hạn'), 'p': ('1/xᵖ', 'ra xa: p > 1. Gần 0: p < 1')},
                titles=['Hai đường cong từ x = 1 đến 8. 4/x nằm trên 4/x², và cả hai hạ dần xuống trục',
                        'Hai cầu thang hóa đơn cho các độ sâu 2, 4, 8, 16 và 32. Cái trên vượt 13 đồng, cái dưới không bao giờ tới 4',
-                       'Đường cong 1/√x trên khoảng từ 0 đến 1, và cũng hình ấy xoay nằm ngang: một hình vuông và diện tích dưới 1/y²',
+                       'Đường cong 1/√x trên khoảng từ 0 đến 1, và cũng hình ấy khi đổi chỗ hai trục: một hình vuông và diện tích dưới 1/y²',
                        'Hai đường cong từ x = 1 trở đi. e^(−x²) nằm dưới e^(−x)',
                        'Đường cong 1/x² với hai nhánh vô tận cạnh số 0 và một bước đứt nét qua chỗ đứt',
                        'Ba kiểu vô tận dẫn đến câu hỏi có công thức không. Có thì tính giới hạn, không thì so sánh']),
@@ -43,17 +43,16 @@ def axes(s, x0, y0, right, top, xs=(), ys=(), names=('', '')):
 
 
 def prices(t, num):
-    s = Sheet(700, 330)
-    x0, y0, u, v = 80, 265, 80, 50
+    s = Sheet(700, 410)
+    x0, y0, u, v = 80, 345, 80, 70
     X, Y = lambda x: x0 + (x - 1) * u, lambda y: y0 - y * v
     axes(s, x0, y0, X(8.1), Y(4), [(X(i), i) for i in range(1, 9)], [(Y(i), i) for i in range(1, 5)], (t['depth'], t['rate']))
     for f, c in ((lambda x: 4 / x, ORANGE), (lambda x: 4 / x ** 2, BLUE)):
         pts = [(X(1 + i * .07), Y(f(1 + i * .07))) for i in range(101)]
         s.poly([(pts[0][0], y0), *pts, (pts[-1][0], y0)], c, opacity=.2)
         s.curve(pts, c, 3)
-    s.text(X(2.3), Y(2), t['low'], ORANGE, 'start', bold=True)
-    s.line(X(1.45), Y(1.1), X(2.35), Y(3.25), BLUE, 1.2)
-    s.text(X(2.42), Y(3.25), t['up'], BLUE, 'start', bold=True)
+    s.text(X(2.2), Y(2), t['low'], ORANGE, 'start', bold=True)
+    s.text(X(2.55), Y(.72), t['up'], BLUE, 'start', 15, True)
     return s
 
 
@@ -70,7 +69,7 @@ def doubling(t, num):
             s.rect(x, y0 - b * v, w / 2 - 8, (b - a) * v, c, c, 1.2, opacity=.55)
     s.text(x0 + 24, 62, t['low'], ORANGE, 'start', bold=True)
     s.text(x0 + 24, 84, t['up'], BLUE, 'start', bold=True)
-    for i in range(1, 5):
+    for i in range(5):
         s.text(x0 + i * w + w / 4 + 2, y0 - other(2 ** (i + 1)) * v - 7, '+' + num(2.77), ORANGE, size=14, bold=True)
     for i, words in enumerate(('+2', '+1', '+1/2', '+1/4', '+1/8')):
         s.text(x0 + i * w + w * .75 - 2, y0 - 9, words, INK, size=14, bold=True)
@@ -82,13 +81,14 @@ def chimney(t, num):
     u = 62
     x0, y0 = 70, 320
     pts = [(x0 + u / y ** 2, y0 - u * y) for y in [1 + i * .05 for i in range(72)]]
-    s.poly([(x0, y0), (x0 + u, y0), *pts, (x0, pts[-1][1])], ORANGE, opacity=.22)
+    s.poly([(x0, y0 - u), *pts, (x0, pts[-1][1])], ORANGE, opacity=.22)
     s.rect(x0, y0 - u, u, u, BLUE, opacity=.25)
     s.curve(pts, ORANGE, 3)
     s.arrow(x0, y0, x0 + 2 * u, y0, INK, 1.5, head=8)
     s.arrow(x0, y0, x0, 24, INK, 1.5, head=8)
     s.line(x0 + u, y0, x0 + u, y0 - u, INK, 1.5)
     s.line(x0, y0 - u, x0 + u, y0 - u, INK, 1.2, '4 4')
+    s.text(x0 + u / 2, y0 - u / 2 + 5, '1', size=17, bold=True)
     s.text(x0 + u, y0 + 21, '1', size=15)
     s.text(x0 - 10, y0 - u + 5, '1', at='end', size=15)
     s.text(x0 + 2 * u + 6, y0 + 21, 'x', size=15)
@@ -156,7 +156,7 @@ def minus(t, num):
 def road(t, num):
     s = Sheet(700, 400)
     place = {'far': (15, 14, 210, 66, BLUE), 'high': (238, 14, 224, 66, BLUE), 'two': (475, 14, 210, 66, BLUE), 'q': (225, 134, 250, 46, SAND),
-             'yes': (90, 236, 220, 66, ORANGE), 'no': (390, 236, 220, 66, ORANGE), 'p': (60, 326, 280, 66, SAND)}
+             'yes': (90, 236, 220, 66, ORANGE), 'no': (390, 236, 220, 66, ORANGE), 'p': (60, 326, 280, 66, SAND), 'c': (360, 326, 280, 66, SAND)}
     for k, (x, y, w, h, c) in place.items():
         s.rect(x, y, w, h, c, INK, 1.5, r=9, opacity=1 if c == SAND else .16)
         s.text(x + w / 2, y + 28, t['road'][k][0], bold=True)
@@ -166,6 +166,7 @@ def road(t, num):
     s.arrow(300, 182, 220, 232, INK, 2)
     s.arrow(400, 182, 480, 232, INK, 2)
     s.line(200, 303, 200, 325, INK, 1.5)
+    s.line(500, 303, 500, 325, INK, 1.5)
     return s
 
 
