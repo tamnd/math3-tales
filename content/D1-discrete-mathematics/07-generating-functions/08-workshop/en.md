@@ -19,7 +19,7 @@ They worked in the loft until the landlord knocked. This page tells you what the
 
 You need two strips of paper and a pencil. Draw three boxes of the same size on each strip. Write $3$, $1$, $2$ into the boxes of the first strip. That is a line with the pegs $0$, $1$ and $2$, counted from the left. The second line has the cards $2$, $1$, $1$. Write it on the second strip, but turned round: $1$, $1$, $2$. Now its peg $0$ is on the right.
 
-1. Lay the second strip below the first, so far to the left that only its last box lies under a box of the first strip.
+1. Lay the second strip below the first, so far to the left that only its last box lies under the first box of the first strip.
 2. Multiply the numbers that lie one above the other, and add the products. Write down the sum.
 3. Push the lower strip one box to the right and do the same again. After five steps the strips have passed each other.
 
@@ -54,16 +54,18 @@ First guess whether it can be done. Then try it. If you read on a screen, change
 ::: {.play #second-die}
 ![Figure 3. Oliver's die and the empty die. The outlines show in how many of the 36 throws each sum has to come up.](figs/03-en.svg)
 
-On paper: one line has to be divided by another. Oliver's die is the line $x+2x^2+2x^3+x^4$. Let $b_1,b_2,b_3,\dots$ be the cards of the second die: $b_1$ says how many faces have a $1$, and so on. The product must have the cards $1,2,3,4,5,6,5,4,3,2,1$ on the pegs $2$ to $12$. Go from peg to peg, as with the inverse. On peg $2$ there is only $1\cdot b_1$, and this must be $1$. On peg $3$ there is $1\cdot b_2+2\cdot b_1$, and this must be $2$. On peg $4$ there is $1\cdot b_3+2\cdot b_2+2\cdot b_1$, and this must be $3$. From peg $5$ on there are four terms. Go on until six faces are painted, and then test the pegs that are left.
+On paper: one line has to be divided by another. Oliver's die is the line $x+2x^2+2x^3+x^4$. It has a $0$ on peg $0$, and such a line has no inverse. But we may move it one peg towards the window, and the line of the sums too. The second die stays the same, and Oliver's line now begins with a $1$. So the division works. For the steps one can leave both lines where they are. Let $b_1,b_2,b_3,\dots$ be the cards of the second die: $b_1$ says how many faces have a $1$, and so on. The product must have the cards $1,2,3,4,5,6,5,4,3,2,1$ on the pegs $2$ to $12$. Go from peg to peg, as with the inverse. On peg $2$ there is only $1\cdot b_1$, and this must be $1$. On peg $3$ there is $1\cdot b_2+2\cdot b_1$, and this must be $2$. On peg $4$ there is $1\cdot b_3+2\cdot b_2+2\cdot b_1$, and this must be $3$. From peg $5$ on there are four terms. Go on until six faces are painted, and then test the pegs that are left.
 :::
 
 ### Third experiment: forty times four slips
 
-Write the numbers $1$ to $4$ on four slips of paper and put them into a hat. Draw them one by one without looking, and lay them in a row on the table. Then count the places from left to right: one, two, three, four. If a slip lies at the place with its own number, it lies right. Write down how many slips lie right, and put all four back. Do this forty times. It goes faster if somebody else keeps the list.
+Write the numbers $1$ to $4$ on four slips of paper and put them into a hat. Draw them one by one without looking, and lay them in a row on the table. Then count the places from left to right: one, two, three, four. If a slip lies at the place with its own number, it lies right. Write down how many slips lie right, and put all four back. Do this forty times. It goes faster if somebody else keeps the list. If you have enough patience, do the same with thirteen slips.
 
 Guess first. In how many of the forty rounds will no slip lie right? Which number of right slips will never come up? And how many slips lie right in one round on average?
 
-The four hooks of Friday know what to expect. Of the $24$ orders, $9$ have no slip at its own place, $8$ have one, $6$ have two and $1$ has four. Forty rounds are $\frac{40}{24}$ times as many. The lower half of the table is for thirteen slips. There the line expects that no slip lies right in about $\frac1e$ of the rounds.
+The four hooks of Friday know what to expect. Of the $24$ orders, $9$ have no slip at its own place, $8$ have one, $6$ have two and $1$ has four. For the $8$, choose the right slip in $4$ ways. The other three can all lie wrong in $2$ ways. For the $6$, choose the two right slips in $6$ ways. The other two must then change places. Forty rounds are $\frac{40}{24}$ times as many.
+
+With thirteen slips, no slip lies right in about $\frac1e$ of the rounds. For exactly one there are $13$ slips to choose from and $W_{12}$ orders for the others. Now $\frac{13\cdot W_{12}}{13!}=\frac{W_{12}}{12!}$, and this is again about $\frac1e$.
 
 | Slips that lie right | 0 | 1 | 2 | 3 | 4 or more |
 |---|---:|---:|---:|---:|---:|
@@ -74,13 +76,15 @@ The four hooks of Friday know what to expect. Of the $24$ orders, $9$ have no sl
 
 (On this page a computer draws the slips, with random numbers. Your evening will have other numbers.)
 
-![Figure 4. Forty rounds with four slips and forty rounds with thirteen. The outlines are what the line expects, and the full bars are one evening.](figs/04-en.svg)
+![Figure 4. Forty rounds with four slips and forty rounds with thirteen. The outlines are what the line expects, and the full bars are one evening. The numbers belong to the full bars.](figs/04-en.svg)
 
 With four slips there are never exactly three that lie right. If three lie at their own places, only one place is free for the fourth, and it is the right one.
 
-Now count all right slips together. On this evening there were $15+2\cdot10+4\cdot3=47$ in the forty rounds with four slips and $42$ in the forty rounds with thirteen, so a little more than one in a round both times. One can expect exactly one, and it does not matter how many slips are in the hat. Each of the four slips lies right in $6$ of the $24$ orders, because the other three can then lie in $3!=6$ orders. That makes $4\cdot6=24$ right slips in $24$ orders. With $n$ slips there are $n\cdot(n-1)!$ right slips in $n!$ orders, and these two numbers are equal.
+Now count all right slips together. On this evening there were $15+2\cdot10+4\cdot3=47$ in the forty rounds with four slips. With thirteen, the two rounds in the last column had four each, and so there were $8+2\cdot10+3\cdot2+4\cdot2=42$. That is a little more than one in a round both times. One can expect exactly one, and it does not matter how many slips are in the hat. Each of the four slips lies right in $6$ of the $24$ orders, because the other three can then lie in $3!=6$ orders. That makes $4\cdot6=24$ right slips in $24$ orders. With $n$ slips there are $n\cdot(n-1)!$ right slips in $n!$ orders, and these two numbers are equal.
 
 ## Puzzles
+
+Puzzles 5, 6 and 7 are harder than the others.
 
 1. Multiply $52\cdot34$ with two paper strips. What are the three cards, and what is carried to the next peg?
 2. In how many ways can one pay $100$ pence with coins of $1$ and $2$? Which line has the answer on peg $100$?
@@ -114,28 +118,28 @@ At five o'clock Alice wrote the whole week on one paper strip, and the strip was
 
 | Tale | The question | What one writes down | What becomes of it | Take care |
 |---|---|---|---|---|
-| Two bundles | How many pairs have the size $n$? | A card on each peg, $a_0+a_1x+a_2x^2+\cdots$ | The product: pegs add, cards multiply | Do not multiply peg by peg |
-| The stamp | How does an endless line fit on a label? | $(1-x)(1+x+x^2+\cdots)=1$ | $\frac1{1-x}$, and division makes running totals | Card $0$ on peg $0$: no inverse |
-| Peg fifty | What hangs far out? | The line minus its moved copies | A fraction, split by its brackets | A bracket that comes twice brings a factor $n+1$ |
-| Shirts in shirts | What if a thing is made of two smaller ones? | $C=1+xC^2$ | A square root, and $\frac1{n+1}\binom{2n}n$ | A guess from four numbers can fail at five shirts |
-| Pay day | How many payments make $n$ pence? | One factor $\frac1{1-x^k}$ for each coin | Brackets cancel, and two counts are equal | $5+1$ and $1+5$ are one payment |
-| Four hooks | What if the things have names? | The cards $\frac{a_n}{n!}$ | The old product also chooses the names | Multiply by $n!$ at the end |
-| The handle | May $x$ be a number? | The border $R$ | Inside, the label tells the value | Outside, the line tears |
+| 1. Two bundles | How many pairs have the size $n$? | A card on each peg, $a_0+a_1x+a_2x^2+\cdots$ | The product: pegs add, cards multiply | Do not multiply peg by peg |
+| 2. The stamp | How does an endless line fit on a label? | $(1-x)(1+x+x^2+\cdots)=1$ | $\frac1{1-x}$, and division makes running totals | Card $0$ on peg $0$: no inverse |
+| 3. Peg fifty | What hangs far out? | The line minus its moved copies | A fraction, split by its brackets | A bracket that comes twice brings a factor $n+1$ |
+| 4. Shirts in shirts | What if a thing is made of two smaller ones? | $C=1+xC^2$ | A square root, and $\frac1{n+1}\binom{2n}n$ | A guess from four numbers can fail at five shirts |
+| 5. Pay day | How many payments make $n$ pence? | One factor $\frac1{1-x^k}$ for each coin | Brackets cancel, and two counts are equal | $5+1$ and $1+5$ are one payment |
+| 6. Four hooks | What if the things have names? | The cards $\frac{a_n}{n!}$ | The old product also chooses the names | Multiply by $n!$ at the end |
+| 7. The handle | May $x$ be a number? | The border $R$ | Inside, the label tells the value | Outside, the line tears |
 
-Under the table she wrote what the seven tales have in common: say how a thing is put together from smaller things, and write the same sentence with lines. "And" is a product, and "or" is a sum. Then calculate with the lines, and at the end read one card.
+Under the table she wrote what the seven tales have in common: say how a thing is put together from smaller things, and write the same sentence with lines. "And" is a product. "Or" is a sum, if no thing is of both kinds. Then calculate with the lines, and at the end read one card.
 
 ::: {.verse}
 **And, Or**
 
-| For "this and that" take line times line,
-|     For "this or that" take plus.
-| The pegs will add, the cards combine
-|     And do the work for us.
+| For "this and that" we multiply,
+|     For "this or that" we add,
+| But only if no thing slips by
+|     That both the bundles had.
 |
-| A name sewn in? Divide the card.
-|     A rule? Take off the twin.
-| One card is left to read. How hard
-|     Is that, once you begin?
+| If shirts have names, divide each card
+|     Before the lines are tied.
+| The last step then is not so hard:
+|     You read what pegs provide.
 :::
 
 At six the landlord came. He threw his dice twenty times on the ironing table and was content with the sums. Only after that did he look at the faces.

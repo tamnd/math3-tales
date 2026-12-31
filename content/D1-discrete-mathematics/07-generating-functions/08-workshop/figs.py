@@ -21,7 +21,7 @@ TEXT = {
                 'Rounds with 0, 1, 2, 3, 4 or more right slips. Four slips: 12, 15, 10, 0, 3. Thirteen slips: 18, 8, 10, 2, 2',
                 'Ada, Ben, Cora and Dirk on the pier, and in front of it four like rowing boats']),
     'vi': dict(
-        step='bước', cards='thẻ', stays='giữ lại', first='con của Oliver', second='con thứ hai', more='từ 4', four='bốn lá thăm', many='mười ba lá thăm',
+        step='bước', cards='thẻ', stays='giữ lại', first='con của Oliver', second='con thứ hai', more='≥ 4', four='bốn lá thăm', many='mười ba lá thăm',
         expected='dự đoán', evening='một buổi tối', under='số lá đúng chỗ',
         titles=['Hai dải giấy ba ô. Dải trên 3, 1, 2 nằm yên, dải dưới 1, 1, 2 đi sang phải một ô ở mỗi bước trong năm bước',
                 'Một sợi dây có các thẻ 28, 15, 2. Các chữ số 8, 7, 3 giữ lại, số 2 đi từ kẹp số 0 sang kẹp số 1, số 1 đi từ kẹp số 1 sang kẹp số 2',
@@ -93,7 +93,7 @@ def rounds(t, num):
             s.rect(x + 7, base - f * u, 34, f * u, BLUE, None, 0, 0, .55)
             if h:
                 s.poly([(x, base), (x, base - h * u), (x + 48, base - h * u), (x + 48, base)], 'none', ORANGE, 2.4)
-            s.text(x + 24, base - max(f, h) * u - 7, f, bold=True)
+            s.text(x + 24, base - f * u + (15 if f and h >= f else -7), f, bold=True)
             s.text(x + 24, base + 20, t['more'] if k == 4 else k, size=15)
         s.text(x0 + 156, base + 42, t['under'], size=14)
     s.rect(236, 290, 16, 11, 'none', ORANGE, 2.2)

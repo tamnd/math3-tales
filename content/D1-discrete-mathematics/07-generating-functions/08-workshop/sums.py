@@ -107,6 +107,7 @@ if __name__ == '__main__':
     assert [round(expected(4, k), 1) for k in range(5)] == [15.0, 13.3, 10.0, 0.0, 1.7]
     assert [round(expected(13, k), 1) for k in range(4)] == [14.7, 14.7, 7.4, 2.5]
     assert round(40 - sum(expected(13, k) for k in range(4)), 1) == 0.8
+    assert SUIT[:5] == [18, 8, 10, 2, 2] and sum(k * n for k, n in enumerate(SUIT)) == 42 == 8 + 2 * 10 + 3 * 2 + 4 * 2
     # puzzle 1: 52 x 34 on the strips
     assert times([2, 5], [4, 3]) == [8, 26, 15] and 52 * 34 == 1768 == 8 + 260 + 1500
     # puzzle 2: ones and twos
