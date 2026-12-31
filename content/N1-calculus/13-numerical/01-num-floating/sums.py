@@ -56,6 +56,12 @@ if __name__ == '__main__':
         exact = ((DEPTH + h)**3 - DEPTH**3) / h
         assert exact == RATE + D('6.9') * h + h * h
         assert abs(float(quotient(h)[2] - RATE)) <= sum(bounds(h)) + 0.006
+    # with the step 0.01 both contents are rounded up, by 0.0036 and 0.003: this goes away in the difference
+    ups = show((DEPTH + STEPS[1])**3) - (DEPTH + STEPS[1])**3, show(DEPTH**3) - DEPTH**3
+    assert ups[1] == D('0.003') and D('0.0036') < ups[0] < D('0.0037')
+    assert (DEPTH + STEPS[0])**3 == D('13.824') and (DEPTH + STEPS[0])**3 - DEPTH**3 == D('1.657')
+    # between 1 and 10 the marks are 0.001 apart
+    assert show('9.9994') == D('9.999') and show('1.0005001') == D('1.001')
     assert ((DEPTH + STEPS[0])**3 - DEPTH**3) / STEPS[0] == D('16.57')
     assert show(3 * DEPTH**2 + 3 * DEPTH * STEPS[3] + STEPS[3]**2) == D('15.87')
     # one third, three times

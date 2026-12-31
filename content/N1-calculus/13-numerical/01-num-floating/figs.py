@@ -23,10 +23,10 @@ TEXT = {
     'vi': dict(
         thousand='\u202f', true='số thật', eight='tám giờ', nine='chín giờ', minus='hiệu', last='hàng cuối giữ được: hàng chục', point='dấu phẩy',
         gap1='cách nhau 0,1', gap2='cách nhau 1', move='13,4 về 13', singly='vào lần lượt', together='cộng với nhau trước', lost='mất cả 300', arrives='đủ cả 300 tới nơi', times='một trăm lần',
-        first='tám giờ: 62\u202f384', second='chín giờ: 62\u202f357', same='giống nhau, bị triệt tiêu', left='phần còn lại', truth='đúng: 27', fuzzy='nhòe: mỗi phía nhiều nhất 5', wide='nhòe: nhiều nhất 10',
+        first='tám giờ: 62\u202f384', second='chín giờ: 62\u202f357', same='giống nhau, bị triệt tiêu', left='phần còn lại', truth='đúng: 27', fuzzy='có thể lệch tới 5 ở mỗi phía', wide='có thể lệch tới 10',
         step='bước h (mét)', error='sai số', method='sai số phương pháp', rounding='sai số làm tròn lớn nhất', best='tốt nhất: khoảng 0,04', short='bước ngắn', long='bước dài',
         road=[('Kết quả nào cũng bị làm tròn', 'lệch nhiều nhất một phần 2000'),
-              [('Số lớn cộng số nhỏ', 'số nhỏ bị', 'nuốt mất'), ('Hai số gần nhau trừ nhau', 'các chữ số tốt', 'triệt tiêu'), ('Chia cho bước nhỏ', 'sai số tăng', 'như 1/h')],
+              [('Số lớn cộng số nhỏ', 'số nhỏ bị', 'nuốt mất'), ('Hai số gần nhau trừ nhau', 'các chữ số chắc', 'triệt tiêu'), ('Chia cho bước nhỏ', 'sai số tăng', 'như 1/h')],
               [('Cộng số nhỏ trước',), ('Đo thẳng cái hiệu',), ('Bước vừa phải,', 'hoặc trừ trên giấy')]],
         titles=['Hai chiếc hộp đồng có bốn ô cửa. Đưa vào 62384 thì các ô cửa hiện 62380. Đưa vào 62357 thì hiện 62360',
                 'Cây thước từ 5 đến 15. Đến 10 các vạch sát nhau, sau 10 các vạch thưa gấp mười. Mũi tên dời 13,4 về vạch 13',

@@ -19,9 +19,9 @@ Oliver turned again, and it was 20 again. The keeper took a cloth and wiped the 
 
 The trouble had happened before the subtraction. Four windows hold four digits, and 62,384 has five. The machine does not complain about this. It shows the nearest number that it can show, and that is 62,380. For 62,357 it shows 62,360. The difference of these two is 20, and it is worked out without a mistake.
 
-![Figure 1. What goes into the box and what stands in the windows. The arrow shows the place of the last digit that the machine can keep.](figs/01-en.svg)
+![Figure 1. What goes into the box and what stands in the windows. The arrow shows the place of the last digit that the machine can keep. The pale 0 after it is only painted on the brass.](figs/01-en.svg)
 
-Which numbers can this machine show? All those with at most four digits. The first digit is not 0, and the pointer says where the decimal point stands. Because the point can float to the left and to the right, such a number is called a **floating point number**. In this way the same four windows serve for the pool and for the thickness of a hair. All others are rounded, and what this costs is called the **rounding error**.
+Which numbers can this machine show? All those with at most four digits. The first digit is not 0, except in the number 0 itself, and the pointer says where the decimal point stands. Because the point can float to the left and to the right, such a number is called a **floating point number**. In this way the same four windows serve for the pool and for the thickness of a hair. All others are rounded, and what this costs is called the **rounding error**.
 
 | True number | In the windows | Next mark after it | Rounding error |
 |---:|---:|---:|---:|
@@ -30,7 +30,7 @@ Which numbers can this machine show? All those with at most four digits. The fir
 | 62.384 | 62.38 | 62.39 | 0.004 |
 | 62,384 | 62,380 | 62,390 | 4 |
 
-You can think of a ruler that carries a mark for each number the machine knows. Near 1 the marks are 0.001 apart. Near 62,000 they are 10 apart, because there the fourth digit counts tens. A number is moved to the nearest mark, so it moves by at most half a gap: by at most 5 buckets here, and by at most 0.0005 near 1.
+You can think of a ruler that carries a mark for each number the machine knows. From 1 to 10 the marks are 0.001 apart. Near 62,000 they are 10 apart, because there the fourth digit counts tens. A number is moved to the nearest mark, so it moves by at most half a gap: by at most 5 buckets here, and by at most 0.0005 between 1 and 10.
 
 ![Figure 2. The ruler of a smaller machine with two windows. Up to 10 its marks are 0.1 apart, and after 10 they are 1 apart.](figs/02-en.svg)
 
@@ -40,13 +40,13 @@ The marks spread, and the error grows with them. But compared with the number it
 
 On wet days a pipe on the roof brings rain water into the pool, 3 buckets a minute. Oliver wanted to know what a hundred minutes of rain would do. The windows showed 62,380. He added 3, and they showed 62,380. He is thorough, so he went on and turned the crank a hundred times, once for each minute of rain.
 
-After a hundred turns his arm was tired and the windows showed 62,380. The true sum is 62,383 after the first turn, and the nearest mark to that is 62,380. So the second turn starts where the first had started, and so does each turn after it. Three hundred buckets had gone in, and not one had arrived.
+After a hundred turns his arm was tired and the windows showed 62,380. The true sum is 62,383 after the first turn, and the nearest mark to that is 62,380. So the second turn starts where the first had started, and so does each turn after it. All three hundred buckets were lost in this way.
 
 Alice began at the other end. She first added the hundred threes to each other: 3, 6, 9, and so on to 300. All these numbers fit into the windows, and nothing is rounded. Then she added the 300 to the pool in one turn, and the machine showed 62,680.
 
 ![Figure 3. The same numbers in two orders. One after the other they are swallowed, and together they are seen.](figs/03-en.svg)
 
-At school we learn that $(a+b)+c$ is the same as $a+(b+c)$. For numbers it is. For this machine it need not be, because it rounds after each step. If you add many numbers of different sizes, begin with the small ones.
+At school we learn that $(a+b)+c$ is the same as $a+(b+c)$. That is true for numbers. But this machine rounds after each step, and then the two ways can give two results. If you add many numbers of different sizes, begin with the small ones.
 
 ::: {.verse}
 **A Hundred Times Three**
@@ -59,26 +59,28 @@ At school we learn that $(a+b)+c$ is the same as $a+(b+c)$. For numbers it is. F
 | "Come one by one," the big sum said,
 |     "And I shall never know.
 | Come in together, friends, instead,
-|     And up my windows go."
+|     And you will see me grow."
 :::
 
 ## What the big number takes along
 
 Now back to the leak. In the first number the machine lost 4 buckets, in the second it was 3 too many. That is nothing among sixty thousand. Both together make 7, and 7 is what was missing in the result. But now it is 7 out of 27.
 
-The errors have not grown. The numbers have shrunk around them. Both of them began with 62,3, and in the subtraction this part is gone, together with all the digits that one could trust. What is left is the difference of the last digits, and these had been rounded.
+The errors are as small as before, but the number that carries them is now small too. Both readings began with 62,3, and in the subtraction this part is gone, together with all the digits that one could trust. What is left is the difference of the last digits, and these had been rounded.
 
-![Figure 4. Two long bars with a small uncertain end. When the long equal parts are taken away, almost only the uncertain ends are left.](figs/04-en.svg)
+![Figure 4. Two long bars with a small uncertain end. When the long equal parts are taken away, almost only the uncertain ends are left. The bars are not to scale.](figs/04-en.svg)
 
 This is called **cancellation**. A calculation in which two near numbers are subtracted can lose nearly all its digits in one turn of the crank, and the machine does not ring a bell for it. The result 20 looks as clean as any other number.
 
-What can one do? Do not find a small number as the difference of two big ones, if there is another way. Alice took a bucket, sat down below the gate, and held it under the leak from ten to eleven. A bucket was full about every two minutes, and at eleven she had emptied it 27 times. She was wet to the elbows. But 27 has two digits, and the machine has room for four.
+What can one do? On the newspaper Alice had kept all five digits, so her 27 was right, and with a pencil one can always do the same. But then the keeper had two answers and no way to see which one was true. So Alice measured the small number itself, and not as the difference of two big ones. She took a bucket, sat down below the gate, and held it under the leak from ten to eleven. A bucket was full about every two minutes, and at eleven she had emptied it 27 times. She was wet to the elbows. But 27 has two digits, and the machine has room for four.
 
 ## The shorter, the worse
 
-Sometimes a difference is the whole point. The derivative of a function at a place is the number to which the quotients settle: take a small step $h$, look how much the value has changed, and divide by $h$. The smaller $h$ is, the better. So we learned it, with numbers that nobody rounds.
+Sometimes one cannot do without a difference. Behind the house lies a pit that gets wider towards the top. When the water in it is $x$ metres deep, it holds $x^3$ cubic metres. Today it is 2.3 metres deep. How fast does the content grow just at this depth, in cubic metres for each metre?
 
-Behind the house lies a pit that gets wider towards the top. When the water in it is $x$ metres deep, it holds $x^3$ cubic metres. Today it is 2.3 metres deep. How many cubic metres does it take for each further metre, just at this depth? The rule for the derivative of $x^3$ gives $3x^2$, and that is $3\cdot2.3^2=15.87$. So here we know what should come out, and we can watch the machine. For the content at 2.3 metres it shows 12.17, and the true value is 12.167.
+Let the water rise by 0.1 metres. The content goes from 12.167 to 13.824 cubic metres, which is 1.657 more. That was a tenth of a metre, so for a whole metre it would be 16.57. Such a number, the change divided by the step $h$, is a **quotient**. It is a little too large, for on the way up the pit has become wider. With shorter steps the quotients come nearer to one number, and this number is the **derivative** at 2.3. So we learned it, with numbers that nobody rounds.
+
+The rule for the derivative of $x^3$ gives $3x^2$, and that is $3\cdot2.3^2=15.87$. So we know what should come out, and we can watch the machine. It has to keep 12.17 for the 12.167. The contents were worked out on paper and rounded once, since a depth such as 2.3001 has too many digits for the windows.
 
 | Step $h$ | Content at $2.3+h$, in the windows | Minus 12.17 | Divided by $h$ |
 |---:|---:|---:|---:|
@@ -89,11 +91,11 @@ Behind the house lies a pit that gets wider towards the top. When the water in i
 
 At first it comes nearer to 15.87. Then it runs away, and at the end the machine says that the pit takes no water at all.
 
-Two different errors are at work. The first one would be there without any rounding: the pit gets wider on the way up, so with the step 0.1 one gets 16.57 and not 15.87. This is the **method error**. It is nearly $7h$ here, and it shrinks with the step. The second one is the rounding error. Each content can be wrong by 0.005, so the difference can be wrong by 0.01, and then it is divided by $h$. For $h=0.001$ this can be 10. It grows when the step shrinks.
+Two different errors are at work. The first one would be there without any rounding: with the step 0.1 one gets 16.57 and not 15.87. This is the **method error**. Below we shall see that it is $3xh+h^2$, and with $x=2.3$ this is $6.9h$ and a very small rest. So it shrinks with the step. The second one is the rounding error. Each content can be wrong by 0.005, so the difference can be wrong by 0.01, and then it is divided by $h$. For $h=0.001$ this can be 10. It grows when the step shrinks.
 
-![Figure 5. The two errors in the pit. The method error falls as the step gets shorter, and the largest rounding error rises. They cross where the step is about 0.04. On both axes each mark is ten times the one before.](figs/05-en.svg)
+![Figure 5. The two errors in the pit. The method error falls as the step gets shorter, and the largest rounding error rises. They cross where the step is about 0.04. The picture reckons with the worst rounding. On both axes each mark is ten times the one before.](figs/05-en.svg)
 
-So the best step is somewhere in the middle, and "as small as possible" is bad advice for a machine. But here one can do better and subtract on paper, before the machine has rounded anything:
+So the best step is somewhere in the middle, and "as small as possible" is bad advice for a machine. With the worst rounding it is about 0.04. In the table 0.01 did better, but that was luck: both contents had been rounded up by nearly the same amount, and in the difference this went away. But here one can do better and subtract on paper, before the machine has rounded anything:
 
 $$\frac{(x+h)^3-x^3}{h}=3x^2+3xh+h^2$$
 
@@ -139,7 +141,7 @@ Why does $u$ look like this? Write $x$ with the first digit before the point, su
 
 ## Think about it
 
-1. A machine has three windows. What does it show for 4,996, and for 0.04996? How far apart are its neighbours there?
+1. A machine has three windows. What does it show for 4,996, and for 0.04996? How far apart are the marks there?
 2. On the machine with four windows, work out $(5000+0.4)+0.4$ and then $5000+(0.4+0.4)$.
 3. The machine shall find $\sqrt{101}-\sqrt{100}$. It shows 10.05 for $\sqrt{101}$. What does the difference give? Then use $\sqrt{101}-10=\dfrac1{\sqrt{101}+10}$. Why is this better?
 
