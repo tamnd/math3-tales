@@ -1,294 +1,197 @@
 ---
 title: The First Lamp and the Next
+form: 2
+quote: "Nobody has ever complained about the last step. We take this as praise."
+by: "The mason, in a letter to the keeper of the lamps"
 ---
 
-::: riddle
-| How many we are in the row, I don't know.
-| I know only one, and she stands just below.
-| If she has a light, then I soon have one too.
-| But who holds a match to the first of us? You.
+The keeper of the lamps had never once finished his work. Behind his house a staircase is cut into the cliff, with a lamp on every step, and each evening he had to light them all. He needed two minutes for a lamp. A night of twelve hours has $720$ minutes, so by sunrise he had lit $360$ lamps, and then it was day and he could put them out again.
 
-*Chapter 7. The Lamp That Lights the Next*
+Above him the steps went on. The staircase has a first step, the flat stone at the foot, and its number is $0$. After each step there is a next one. A last step was never cut. The mason had been asked for one, and had asked back what it was needed for.
+
+The keeper had signed a paper. "All the lamps shall burn," it said, and he had worried about the word "all" for thirty years. How can one be sure of all the lamps, if no life is long enough to visit them?
+
+## Forty lamps in a book
+
+On the first evening of their visit Oliver went up behind the keeper with a notebook. Lamp $1$ burned, and he wrote it down. Lamp $2$ burned, and so did lamp $3$. At lamp $40$ he had a stitch in his side, so he sat down and closed the book. Forty lamps, and not one exception! On the cover he wrote that all of them burn. One step higher, lamp $41$ was still dark.
+
+![Figure 1. Oliver on step 40. In his book there are forty lamps that burn. The next one is not in it.](figs/01-en.svg)
+
+Professor Abel turned the book over and wrote an old rule on the back. Take a whole number, multiply it by itself, add the number, and add $41$. Does a prime come out, a number larger than $1$ that can be divided only by $1$ and by itself?
+
+| The number $n$ | $n\cdot n+n+41$ | Is it a prime? |
+|---:|---:|---|
+| $0$ | $41$ | yes |
+| $1$ | $43$ | yes |
+| $2$ | $47$ | yes |
+| $10$ | $151$ | yes |
+| $39$ | $1601$ | yes |
+| $40$ | $1681=41\cdot41$ | no |
+
+The rows between them say yes as well. A small program tried all the numbers from $0$ to $39$ for this book. That makes forty good cases, one after the other, and the next one is bad. Good cases help us to guess. About a case that nobody has looked at they say nothing, and on a staircase without a last step there is always such a case.
+
+## The box of matches
+
+On the second evening the keeper had just lit lamp $7$ when his matches slipped out of his hand. The box hopped down the stairs to the foot of the cliff, and he went after it. So for the first time in thirty years a lamp on this staircase was left to itself, and Alice was standing beside it.
+
+Each lamp has a small brass arm with a wick at the end. The keeper used to hang his hat on it. Now lamp $7$ grew warm, and the brass stretched. After three minutes the arm bent over and touched lamp $8$, and lamp $8$ burned. Then the arm of lamp $8$ began to move.
+
+The keeper had never seen this, because he had always been one minute too quick.
+
+![Figure 2. The drawing in the keeper's kitchen. There is no number on it, only "this step" and "the next step".](figs/02-en.svg)
+
+In his kitchen hung the drawing from which all the lamps were made. Alice studied it for a long time. It showed one lamp and the lamp after it, and one could see how the arm works. It did not say which lamp it was. So what one learns from it holds for each lamp, also for those that nobody will ever visit: *if this lamp burns, it lights the next one.*
+
+To prove something for all whole numbers in this way, from each one to the next, is called **induction**. The passage from one number to the next is the **inductive step**. Oliver liked the word step, and he thought that this was the whole of it.
+
+::: {.verse}
+**Thirty Years**
+
+| He struck a match, he struck one more,
+|     He climbed till it was day,
+| And never saw what brass is for,
+|     Because he did not stay.
+|
+| One night the box of matches fell.
+|     He chased it down the stair,
+| And lamp by lamp it went as well
+|     Without the keeper there.
 :::
-
-::: sofar
-**The story so far.** Oliver, Alice and Professor Abel want to reach the river that never stops, and the only railway line there runs through the Kingdom of Why. It has twelve gates. On Saturday evening a whole town lifted the iron bar of the sixth one. Behind it the rails go up a cliff, and a staircase goes up beside them. The cat Euclid started to climb at once, and he has not come back.
-:::
-
-"Two hundred and eleven," said the old man, "and then I fell over."
-
-He was sitting at the foot of the staircase on a kitchen stool. His left leg lay on a second stool, in plaster, as white as a candle.
-
-"What did you fall over?" asked Oliver.
-
-"Nothing. I turned round. One shouldn't turn round."
-
-His name was Ixvern. He was the keeper of the lamps, he was as thin as a ladder, and he smelled of oil. Behind him the staircase went up the cliff, step upon step, and on each step stood a lamp, and at the top it went into a cloud. Not one of the lamps was lit. It was Sunday evening, and it was getting dark.
-
-"How many are there?" asked Alice.
-
-"I've counted them twice. The first time I was at four hundred and something, and a lady opened a window and asked me what I was doing. *Counting*, I said. And then I'd lost it."
-
-"And the second time?"
-
-"The same lady. She wanted to know how far I'd got."
-
-## A match for the ground floor
-
-The rails went up beside the stairs, but the train did not. Across the track lay a barrier, red and white, and on it hung a sign. THIS LINE OPENS WHEN EACH STEP IS LIT.
-
-"Why?" said Oliver.
-
-"Because the plough stops where it is dark," said Vernaxa, the guard, and she blew into her hands.
-
-The snow plough lived at the top. On Saturday night it would come down the cliff for the first time that winter, along the stairs, from lamp to lamp. Where a lamp was missing it would stop, and nobody can pass a plough on a track like this one.
-
-"It stood there until spring once," said Ixvern. "Step ninety. I'd forgotten the oil. There was a train down here, too, behind the barrier. In March they all came out in new pullovers." He looked at his leg. "So on Sunday before the plough I have a rehearsal. That's today. Only I can't climb."
-
-"Do you light every one of them yourself?" asked Alice.
-
-"Me? I light one."
-
-He took a matchbox out of his coat. The first match was burnt, and he put it back. The second one was good, and he pointed with it at a lamp that stood right beside his stool, on the bare ground. "That one. Step nought. The others do it by themselves."
-
-Then they saw the hands. Each lamp had one, a small hand of brass, no longer than a spoon, and it lay folded against the glass as if the lamp were asleep.
-
-"When she gets warm, she stretches," said Ixvern. "Then the hand reaches up to the next step and turns the key of the lamp there. So that one burns, and gets warm, and stretches. And so on."
-
-"Then why do you have to go up?" asked Alice.
-
-He looked at her as if she had asked why one has to breathe. "To see if she does it! I walk behind. At each lamp I wait until she's lit the next one. *Good*, I say, and then I go up a step. Thirty years I've done that. How else would I know?"
-
-"And what does it look like from here, when they all burn?"
-
-"I can't tell you," said Ixvern. "I've always been behind it. This year I wanted to see it once. So I turned round."
-
-For a moment nobody said anything. Then Oliver held out his hand for the matches.
-
-"I'll walk behind it," he said.
-
-## Number forty
-
-The match hissed, and lamp nought burned. After a while the brass hand moved. It opened, it felt along the edge of the next step, and it found the key. *Tack.* On step one there was a light.
-
-"Good," said Oliver, and went up a step.
-
-*Tack.* "Good." *Tack.* "Good." At step ten he had learned not to hurry, for a hand took as long as it took. At step twenty he could see over the roofs of the town. At step thirty-nine there were forty lamps burning, from nought to thirty-nine, and he stopped saying "good".
-
-Forty. He knew that number. It was in his pocket, on a small tag of tin. On the bridge of Ponver the builder forty planks had held, one after the other, and Oliver had said: "They all hold." Then he had stepped on the next one.
-
-He took out the tag to look at it. His fingers were cold. *Tink*, went the tag, and *tink*, *tink*, *tink*, all the way down the stairs.
-
-Lamp thirty-nine was warm now, and its hand opened. Oliver did not breathe. The hand felt along the edge. *Tack.*
-
-Lamp forty burned. "Good," whispered Oliver. But that was not much help, for now it was the turn of forty-one.
-
-![Figure 1. Forty lamps have done it. Oliver waits for the next one, and Alice brings him his number.](figs/1-forty.svg)
-
-Somebody was coming up the stairs. It was Alice. She had the tin tag between her teeth, and she was carrying a brass hand without a lamp.
-
-"You've lost your number," she said, when her mouth was free. "And this is a spare one, from his drawer. He has a whole drawer full, and you can't see which step any of them is for. They're all made from one drawing."
-
-Oliver was still looking at lamp forty. "It's the same as on the bridge," he said. "Forty are right. And what does that prove? Nothing at all. You have to go to each one."
-
-"Ponver asked you something then," said Alice. "He asked what each plank *lies on*."
-
-"On the beams. Each plank by itself. That's just it! Number forty had nothing to do with number thirty-nine. So nobody could know about it before he stood on it."
-
-Alice sat down on the step and laid the spare hand across her knees. "And this one here?" she said, and pointed at lamp forty. "Why does she burn?"
-
-Oliver opened his mouth. He looked at lamp forty. He looked at lamp thirty-nine, whose hand was still holding on to the key. Then he looked at the hand on Alice's knees, which was for no step at all, or for any. He shut his mouth again.
-
-Sit down beside the two of them for a moment. Forty good planks said nothing about the next plank. Do forty lamps say more about the next lamp? And suppose you may ask Ixvern only two questions about his staircase, and after that you must know if all the lamps will burn, also the ones in the cloud. Which two?
-
-"The planks didn't hold each other," said Oliver slowly. "But the lamps do." And then he spoke fast. "If this one burns, the next one burns! And it doesn't matter which one is *this one*!"
-
-"Say it with a number," said Alice.
-
-"With any number! If forty burns, then forty-one burns. If a thousand burns, then a thousand and one burns. I needn't go up and look at a thousand. It has the same hand!"
-
-"If there is a thousand."
-
-"That doesn't matter either! I don't have to know how many there are." He looked up to where the stairs went into the cloud. Then he took a step back from the lamp and put both hands in his pockets.
-
-*Tack*, went lamp forty, without him.
-
-On step forty-one hung a wreath. The town had put it there on Saturday, and nobody had looked at anything but the wreath. Now the light fell on the front of the step. Somebody had written on it with chalk. It was old chalk, and Alice knew the hand.
-
-*Write p as twice r.*
-
-"What's r?" asked Oliver.
-
-"Half of p, I suppose," said Alice. She took out her notebook and copied the line. Six lines stood there already, one from each gate.
-
-But Oliver was on his way down, two steps at a time.
 
 ## Supper in the dark
 
-"You needn't climb!" he shouted from step thirty. "You never had to climb!" he shouted from step ten. "If one of them burns, the next one burns! And that's true for each of them! That's all you need to know!"
+On the third evening Oliver sent the keeper to bed. Each lamp lights the next, so nobody had to climb any more. They set the table at the foot of the stairs and waited for the light to go up over their heads.
 
-Ixvern listened with his head on one side. "True for each of them," he said. "Yes. I've looked at that for thirty years." He turned it over for a while, as one turns over a coin from another country. "Then I could sit here. I could sit here and see it come up."
+It became dark. They found the soup by its smell, and Oliver buttered his sleeve. The arms were in order, every single one. Where was the mistake?
 
-"From below," said Oliver. "With soup."
+"If this lamp burns, it lights the next one." The sentence begins with *if*. About a lamp that does not burn it promises nothing. That evening no lamp burned, so no arm had to move, and every arm had kept its promise. Somebody has to light lamp $0$.
 
-So they did it properly. Ixvern shut the big tap at the foot of the stairs, and the oil stopped, and all the lamps went out. The professor had made soup on the stove of the last coach. They put five chairs beside the barrier, in a row, as in a theatre, and Vernaxa took off her cap. Ixvern opened the tap again. The oil ran. He folded his hands on his stomach.
+On the fourth evening Oliver did that himself. Now lamps $0$ to $9$ burned, and above them it was dark. On step $9$ sat Euclid the cat, on the warm brass arm, and with a cat on it an arm does not bend.
 
-"Thirty years," he said.
+| Evening | Is lamp $0$ lit? | Does each arm work? | Which lamps get their light? |
+|---|---|---|---|
+| The third | no | yes | none |
+| The fourth | yes | all but the arm of lamp $9$ | $0$ to $9$ |
+| The fifth | yes | yes | every lamp |
 
-They ate their soup. The staircase was dark.
+![Figure 3. Three evenings on the stairs. Only with both things, the first lamp and all the arms, does the light go on and on.](figs/03-en.svg)
 
-"It takes a moment," said Oliver. "The hand has to get warm first."
+Two things are needed, then, and they are different in kind. The first lamp is one fact about one step, and one goes there and looks. The arm is one reason for all steps together. For it one looks at the drawing, once.
 
-They all had a second plate. It was good soup, as far as one could see. In the town a clock struck eight. A star came out between two clouds, and that was the only light far and wide.
+The light takes its time. Lamp $5000$ has its turn after $5000\cdot3=15\,000$ minutes, which is more than ten days, so from now on the keeper left the lamps burning by day as well. With sentences instead of lamps nobody has to wait.
 
-"Perhaps your rule's wrong," said Ixvern politely.
+## A sentence on each step
 
-"It is not!" said Oliver. "If it's wrong, there's a lamp up there that burns, and the next one stays dark. Show me one!"
+How does a sentence get on a step? One says of a number $n$ something that is true or false, and hangs it on step $n$. If the sentence is true, the lamp burns.
 
-They all looked. There was not a single one.
+Here is one from Oliver. He has one sweet, and each day somebody doubles his sweets. After $n$ days he has $2^n$ of them, which means $n$ doublings of the number $1$. He says that after $n$ days there are at least $n+1$.
 
-![Figure 2. Every lamp keeps its word. So far nobody can hold that against them.](figs/2-supper.svg)
+| Days $n$ | $0$ | $1$ | $2$ | $3$ | $4$ |
+|---|---:|---:|---:|---:|---:|
+| Sweets $2^n$ | $1$ | $2$ | $4$ | $8$ | $16$ |
+| Promised, $n+1$ | $1$ | $2$ | $3$ | $4$ | $5$ |
 
-"He's right," said Alice after a while. "Each of them has promised: *if I burn, you burn.* And each of them keeps it." She put down her spoon. "And none of them burns."
+Five good cases are no proof, as we know. So we look for the first lamp and the arm. Lamp $0$ burns, because $1$ is at least $1$.
 
-The professor scraped his plate. He took great care over it. "Who has the matches?" he asked.
+For the arm, look at the third day first. There are $8$ sweets, which is at least $4$. Doubling makes them at least twice $4$, that is $8$, and only $5$ were promised for the fourth day. Now without a number: let $k$ be some day, and *if* there are at least $k+1$ sweets on this day, there are at least $2(k+1)$ on the next. That is $k+2$ and another $k$, so it is never less than $k+2$:
 
-Nobody had them. The box was lying on the ground beside lamp nought, where Oliver had dropped it when he started to climb, and the lamp stood next to his chair, cold and black, with her little hand folded. She had been standing there all the time.
+$$2^{k+1}=2\cdot2^k\ \ge\ 2(k+1)=(k+2)+k\ \ge\ k+2.$$
 
-Oliver went as red as the barrier. He had been so glad about all the lamps in the cloud that he had forgotten the one at his feet.
+![Figure 4. The arm of Oliver's sentence. The upper bars say what we may use, the lower bars what we need.](figs/04-en.svg)
 
-"It's two things," he said. "The first one has to burn. *And* each one has to light the next."
+Lamp $0$ burns and the arm works for each $k$, so the sentence is true for all whole numbers.
 
-"On the bridge you had the first one, and no next," said Alice.
+Alice had a doubt here. *Have we not used the very thing that we wanted to show?* We wanted it for all days. We used it for one day $k$, and only after the word "if". Nobody has said that lamp $k$ burns. We have only said what happens to its neighbour in case it does. This "if" part is called the **induction hypothesis**, and the look at the first lamp is the **base case**.
 
-"And here I had every next, and no first."
+## Where the light begins
 
-Ixvern was already leaning down from his stool. He put back a burnt match, and another. Then lamp nought had a light, and he sat up again, and this time nobody got up to walk behind it.
+Oliver now claimed more: after $n$ days there are *more than* $2n$ sweets. Lamp $0$ burns, since $1$ is more than $0$. But on day $1$ there are $2$ sweets, and on day $2$ there are $4$, and neither is more than $2n$. On day $3$ there are $8$, which is more than $6$, and from there the arms work. For if $2^k$ is more than $2k$, its double is more than $4k$, and from $k=1$ on $4k$ is at least $2(k+1)$.
 
-*Tack.* *Tack.* It climbed as an old man climbs, step by step, and never two at once. Ten lamps. Twenty. The wreath came out of the dark, and went by, and hung below in the light. Ixvern did not move. His plate was tilting on his knees, and he did not notice.
+![Figure 5. Oliver's second claim. Lamps 1 and 2 stay dark. If one lights lamp 3, all the lamps from 3 on get their light.](figs/05-en.svg)
 
-"So that's how it looks," he said.
+So one may light the first lamp higher up. Then one knows the sentence from there on, and about the steps below one has to look by hand.
 
-"And up there in the cloud?" asked Alice. "We can't see those."
+And here is a proof with something wrong in it. *Every whole number is equal to the next one. For if $k=k+1$, then add $1$ on both sides, and $k+1=k+2$. So it passes on from each number to the next.* Look for the bad line before you read on.
 
-He thought about it. One could see that it was new to him. "Do they all have a hand?" he asked.
+There is no bad line. Each arm is in perfect order. One line is missing, the one about the first lamp, and it cannot be written, because $0=1$ is false.
 
-"You said so."
+## Does the light get everywhere?
 
-"From one drawing," said Ixvern. "Well, then," and he leaned back. "Then I needn't have gone."
+One thing we have taken on trust. How do we know that no step is left out? We know it because of what we mean by whole numbers: each of them is reached if one starts at $0$ and goes to the next one often enough. Step $5000$ is reached after $5000$ times. In Chapter 11 the numbers are built, and this property is built into them.
+
+It is not true of every collection of numbers. Suppose that a second staircase hung on the cliff, with the steps $\frac12$, $1\frac12$, $2\frac12$ and so on. Its arms work too. Lamp $0$ burns, and still nothing ever happens there, because no way leads to it from $0$.
+
+![Figure 6. The second staircase has good arms as well. But from step 0 no arm leads over to it.](figs/06-en.svg)
+
+## The road so far
+
+![Figure 7. What lies on what. The light needs two things from us, and one from the numbers.](figs/07-en.svg)
+
+The word "all" had frightened the keeper for thirty years. It takes one match and one look at a drawing.
+
+::: {.verse}
+**Two Things**
+
+| Each lamp that burns will light the next.
+|     They do it, every one.
+| But if the first is cold and dark,
+|     Then nothing is begun.
+|
+| One burning lamp at number nought,
+|     One arm that will not bend,
+| And where the cat sits on the brass
+|     The light comes to an end.
+|
+| So light the lowest, and then show
+|     That any arm will do,
+| And name whatever step you like:
+|     The light will get there too.
+:::
+
+The keeper slept until noon. Then he sat down on the third step, without a match in his hand, and for the first time he looked at the stairs themselves. They are built of square blocks: one block at step $1$, two at step $2$, three at step $3$. How many blocks are there in a staircase that goes up to step $100$, and must one really count them?
 
 ## The mathematical secret
 
-Let $P(n)$ be a sentence about the number $n$, for example "lamp $n$ burns". The numbers are $0,1,2,3$ and so on. The rule of the staircase is called the **principle of induction**. It says: if
+> **Induction.** For each whole number $n=0,1,2,\dots$ let $P(n)$ be a sentence that is true or false. Suppose that
+>
+> 1. $P(0)$ is true (the base case), and
+> 2. for each whole number $k$: if $P(k)$ is true, then $P(k+1)$ is true (the inductive step).
+>
+> Then $P(n)$ is true for every whole number $n$.
+>
+> **Another start.** If $P(m)$ is true and the step holds for each $k\ge m$, then $P(n)$ is true for every $n\ge m$.
+>
+> **Why.** If a set $S$ of whole numbers contains $0$, and with each number also the next one, then $S$ contains all of them. Take for $S$ the numbers $n$ for which $P(n)$ is true.
 
-- $P(0)$ is true, and
-- for each $n$, if $P(n)$ is true, then $P(n+1)$ is true,
+Read $P(n)$ as "P of $n$", the sentence on step $n$. The letter $k$ stands for some step, and we do not know which. The property under "Why" belongs to the whole numbers themselves. In this book it is a starting point, and nothing in this chapter proves it.
 
-then $P(n)$ is true for each natural number $n$.
+## Alice's notebook
 
-The first line is the **base case**. It is the match. The second line is the **induction step**, and it is the brass hand. It does not say that any lamp burns. It only says what follows if one does. At supper the second line was true all the time, and the first was not.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Many good cases | Forty lamps in a book, and the next one dark | To guess, and never to prove "all" |
+| Base case | The match at lamp $0$ | Something is true at last, and not only "if" |
+| Inductive step | One drawing for all lamps | One reason instead of endlessly many tests |
+| Induction hypothesis | The word "if" on the drawing | It lets us use step $k$ on the way to step $k+1$ |
+| Another start | The match at lamp $3$ | Claims that are false for small numbers |
+| No step left out | The second staircase, which stays dark | It says why the whole numbers allow this |
 
-Why does the light reach everybody? Because each natural number can be reached from $0$ by going up one step, and one more, and so on. There are no others. And one does not have to climb. One looks at the step once, with an $n$ that one knows nothing about.
+## Think about it
 
-Here is a proof of this kind. Fold a sheet of paper in the middle, again and again. After $n$ folds it has $2^n$ layers. We claim that there are always more layers than folds, that is, $2^n\ge n+1$.
+1. Show that $3^n$ is at least $2n+1$ for each whole number $n$. What is the first lamp, and what is the arm?
+2. A friend has tested a claim about whole numbers for the numbers from $0$ to one million. It was always true. What does your friend know, and what is still missing?
+3. All arms work, and somebody lights only lamp $5$. Which lamps burn in the end? What does that mean for a sentence that is true for $n=5$?
 
-*The match.* No fold, one layer: $2^0=1\ge 0+1$.
-
-*The hand.* Let $n$ be a number for which it is right, so $2^n\ge n+1$. One more fold doubles the layers:
-
-$$\begin{aligned}2^{n+1}&=2\cdot 2^n\\&\ge 2(n+1)=(n+2)+n\\&\ge n+2.\end{aligned}$$
-
-That is the claim for $n+1$. So it holds for all numbers, and also for the thousandth fold, which no hand on earth can make.
-
-![Figure 3. The layers after 0, 1, 2, 3 and 4 folds, and a red line one above the number of folds.](figs/3-folds.svg)
-
-Nothing says that the match must be held to lamp $0$. If the first true sentence is $P(3)$ and each one lights the next from there on, then $P(n)$ is true for all $n\ge 3$. About the lamps below it one then knows nothing.
-
-::: {.play #twelve-lamps}
-![](figs/play-still.svg)
-
-**Twelve lamps.** In each round you see where a match is held and what the brass hands can do. Tap the lamps that will burn, and then give them the light. Can you say it before you see it? On paper, draw twelve dots in a row and an arrow for each hand, and let somebody else choose where the match goes.
+::: {.answers}
+**Answers.** 1. The first lamp: $3^0=1$ and $2\cdot0+1=1$. The arm: if $3^k$ is at least $2k+1$, then three times as much is at least $6k+3$, and that is at least $2k+3$, the promise for $k+1$. 2. The claim is true for these $1\,000\,001$ numbers, and it is a good guess for the others. What is missing is one reason that leads from each number to the next. 3. Lamp $5$ and all the lamps above it burn. If the step holds for each $k\ge5$, the sentence is true from $5$ on. About $0$, $1$, $2$, $3$ and $4$ we know nothing.
 :::
 
-## Try it at home: the spoon that nobody puts down
+## History notes
 
-You need at least three people at a table, each with a spoon in the air. Everybody promises: "If the person on my left puts down the spoon, I put mine down too." Then wait. All of you keep the promise, perfectly, and you can sit there until breakfast. Then one of you puts down a spoon for no reason at all. Which of the two lines of the rule was missing, and who has just brought it?
+**A name by the way.** The proof is older than its name. In 1838 Augustus De Morgan wrote the article "Induction (Mathematics)" for the *Penny Cyclopaedia*. In it he suggested the name "successive induction". He used the words "mathematical induction" too, but only in passing, and this second name is the one that stayed. In Germany the usual name became "complete induction", after Richard Dedekind had used it in a paper of 1887. All these names contain the word for what Oliver did with his notebook, to guess a rule from many cases. The proof with the first lamp and the arm does something else.
 
-## Puzzles
+*Source: Jeff Miller and contributors, "Earliest Known Uses of Some of the Words of Mathematics (M)", MacTutor History of Mathematics Archive.*
 
-1. A smith makes longer hands. Each hand reaches past the next lamp and turns the key of the one after it. Ixvern lights lamp 0 only. Which lamps burn? What is the smallest number of matches with which all of them burn, and where must he hold them?
-2. "All steps are equally high," says a traveller. "I'll prove that step $n$ is as high as step $n+1$, that is, $n=n+1$. Say it's right for one $n$. Then I add one on both sides, and $n+1=n+2$. So it's right for the next." Is there a mistake in that sum? What is wrong with the proof?
-3. For which of the numbers $0,1,2,3,4,5$ is $2^n>2n$? Find the lamp to which one must hold the match, so that all the later ones burn. Show the step too.
+**A cascade.** The French mathematician Henri Poincaré asked how a proof can speak about all numbers at once. He wrote the small conclusions one under the other. The theorem is true of $1$. If it is true of $1$, it is true of $2$, so it is true of $2$. If it is true of $2$, it is true of $3$, and so on. They are arranged, he says, "if you will allow me the expression", in a cascade. One could go down as far as one likes in this way and would never reach all numbers. But all the "if" lines have one form, so one sentence can stand for them, and the endless row is "reduced to a phrase of a few lines".
 
-::: answers
-**1.** The lamps with even numbers. He needs two matches, for lamp 0 and for lamp 1. **2.** The sum is right, and so is the step. If $n=n+1$ were true for one number, it would be true for the next. But it is not true for the first, for $0=1$ is false. It is the supper in the dark once more: each promise is kept, and nothing burns. **3.** It holds for 0, because $1>0$. For 1 and 2 it fails, because $2>2$ and $4>4$ are false. From 3 on it holds: $8>6$. The step: if $2^n>2n$, then $2^{n+1}>4n=2n+2n\ge 2n+2$, as soon as $n\ge 1$. Lamp 0 burned too, but it did not light lamp 1, for the step works only from 1 on.
-:::
-
-## Where the story is not quite true
-
-A staircase in a cliff has a last step, though nobody has counted so far. The numbers have none, and for them the rule was made. A light would also need an endless time for an endless staircase. In mathematics nobody waits. As soon as the two lines are proved, all the sentences are true, and all at once. And "made from one drawing" is a good reason to believe in a brass hand, but it is not a proof. For a number $n$ there is a proof, and one has to write it down.
-
-## On the landing
-
-The light climbed on. It was so high now that one no longer heard the *tack*. It was only a small bright point that jumped, and stood still, and jumped. And then it stood still.
-
-They waited. Oliver counted up to a hundred.
-
-"Which one is that?" asked Ixvern.
-
-"Sixty-three," said Oliver. He had been counting under his breath, all the time, and nobody had spoken to him.
-
-"Then the next one's the first landing," said Ixvern. "They're laying a new floor there. I'd forgotten. The lamp doesn't stand on her place, she's leaning on the wall somewhere." High up in the dark one could see it if one had good eyes: a small brass hand, stretched out as far as it would go, and nothing there to hold on to.
-
-![Figure 4. Sixty-four lamps burn, from 0 to 63. The last one reaches for the next.](figs/4-stop.svg)
-
-"So it isn't true for *each* of them," said Alice.
-
-"For each of them except one," said Oliver. He looked at the black sky above lamp sixty-three. One hand found no key, and it was dark all the way up. He took back his plate, which had gone cold. "Then somebody has to go up there tomorrow."
-
-Alice was writing on the back of the supper bill, for Ixvern had said that there ought to be a song about people who keep their word in the dark.
-
-::: verse
-| "If you burn," said each lamp to the lamp just below,
-| "I burn." And they meant it, and each one said so.
-| They all kept their word, and they stood there all night
-| as true as could be, and without any light.
-| Then somebody came with a match, and lit one,
-| and sat down again. And the rest had been done.
-:::
-
-"And Euclid?" asked Oliver. "He's somewhere up there. In the dark."
-
-"Cats see in the dark," said the professor.
-
-"Yes," said Alice. "But the plough doesn't see cats."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · A cascade**
-
-How can somebody with only one life know something about endlessly many numbers? The French mathematician Henri Poincaré thought about this question in *Science and Hypothesis*. Without induction one would have to say: it is true for 1, so it is true for 2, so it is true for 3, and one would never be done. The steps, he wrote, "follow one another, if one may use the expression, in a cascade". Induction puts all of them into one sentence. "This unending series of syllogisms is thus reduced to a phrase of a few lines." A syllogism is a small conclusion of the kind "if this, then that; this; so that".
-
-*Source: Henri Poincaré, Science and Hypothesis, chapter I, English translation of 1905.*
-:::
-
-::: card
-**Where the word comes from · A name by the way**
-
-Merchants, doctors and detectives use induction too: they see many cases and guess the rule. That is what Oliver did on the bridge. The proof with the first case and the next is something else, and yet it has the same name. In 1838 Augustus De Morgan wrote the article "Induction (Mathematics)" for the *Penny Cyclopaedia*. He suggested the name "successive induction". At the end he also used the words "mathematical induction", only by the way. The second name stayed. In Germany one says "complete induction", since a paper by Richard Dedekind of 1887.
-
-*Source: Jeff Miller, Earliest Known Uses of Some of the Words of Mathematics, letter M, MacTutor History of Mathematics.*
-:::
-
-::: links
-**Next tale:** 7.2, *The Floor with One Tile Missing*. The lamp on the landing needs one square of the floor. Which one? Ixvern has an answer to that. He has several.
-
-**Look back:** 3.6, *Forty Good Planks*. There forty planks held, and Oliver got his tin tag. And 6.7, *The Lowest of the High Steps*, where the wreath came to step 41.
-
-**A postcard from the station N10** (Dynamical Systems): *"Dear Oliver, we sell a machine that says what comes next. It has never been wrong. It has also never said anything, for nobody has told it where to begin. Please send a beginning. Edmund & Sons, Next Branch."*
-
-**In the Math3 Handbook:** F1, section 7.1, theorem `thm:induction`, example `ex:ind-first-proof`, pitfall `pit:ind-no-base-case`, and figure `fig:dominoes`.
-:::
+*Source: Henri Poincaré, Science and Hypothesis, Part I, Chapter I, in The Foundations of Science, translated by George Bruce Halsted, Project Gutenberg.*
