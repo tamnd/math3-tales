@@ -55,6 +55,7 @@ if __name__ == '__main__':
     assert done == set(NAMES) and near('Goose', ten) == ['Drum', 'Fork']
     # the two threads meet at Barrel
     assert [BACK['Goose'], BACK['Drum'], BACK['Hat'], BACK['Egg']] == ['Drum', 'Barrel', 'Egg', 'Barrel']
+    assert near('Goose', ten) == ['Drum', 'Fork'] and [n for n in near('Egg', ten) if FAR[n] == 1] == ['Barrel', 'Candle']
     walls = {frozenset(b) for b in BRIDGES}
     assert all(frozenset(p) in walls for p in zip(RING, RING[1:] + RING[:1], strict=True)) and len(RING) == 2 * (3 - 1) + 1
     # a round of four fits

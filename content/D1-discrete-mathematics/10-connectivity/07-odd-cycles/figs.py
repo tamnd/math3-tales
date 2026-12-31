@@ -6,11 +6,11 @@ from sums import BAD, BRIDGES, COLOUR, FAR, NAMES, RING, WAVE
 
 TEXT = {
     'en': dict(names=dict(zip(NAMES, NAMES, strict=True), Comma='Comma'), red='red', white='white', hook='hook', eye='eye', fits='fits', far='distance', start='start', fail='red or white?', five='five bridges', six='six bridges', same='same distance', k='two equal threads',
-               road=[('Paint one landing', 'free to choose'), ('Go out in rings', 'even red, odd white'), ('A bad bridge', 'the same distance'), ('Two threads back', 'equally long'), ('An odd ring', 'two colours never fit'), ('No odd ring', 'then the paint fits')],
+               road=[('Paint one landing', 'Anchor red, the rest follows'), ('Go out in waves', 'even red, odd white'), ('A bad bridge', 'Goose 3, Hat 3'), ('Two threads back', '2 + 2 + 1 = 5'), ('An odd ring', 'two colours never fit'), ('No odd ring', 'the map is bipartite')],
                titles=['A bridge with a red and a white end, and the map of nine islands with eleven places for bridges', 'The nine islands with two colours and the distance from Anchor; the bridge from Goose to Hat does not fit', 'The nine islands with numbers 1 to 6, from Goose to Ink',
                        'A ring of five islands, coloured by turns', 'Two threads from the ends of a bad bridge to the point where they meet', 'A ring of six islands, coloured by turns', 'Six steps from the first pot to the rule']),
     'vi': dict(names=dict(zip(NAMES, ['Mỏ Neo', 'Thùng', 'Nến', 'Trống', 'Trứng', 'Nĩa', 'Ngỗng', 'Mũ', 'Mực'], strict=True), Comma='Dấu Phẩy'), red='đỏ', white='trắng', hook='móc', eye='khuyên', fits='vừa', far='khoảng cách', start='nơi bắt đầu', fail='đỏ hay trắng?', five='năm cây cầu', six='sáu cây cầu', same='cùng khoảng cách', k='hai sợi chỉ dài bằng nhau',
-               road=[('Sơn một bến', 'tùy ý chọn màu'), ('Đi ra từng vòng', 'chẵn đỏ, lẻ trắng'), ('Một cây cầu hỏng', 'hai đầu cùng khoảng cách'), ('Hai sợi chỉ về', 'dài bằng nhau'), ('Có vòng lẻ', 'hai màu không vừa'), ('Không có vòng lẻ', 'thì sơn vừa mọi chỗ')],
+               road=[('Sơn một bến', 'Mỏ Neo đỏ, rồi hết chọn'), ('Đi ra từng lớp', 'chẵn đỏ, lẻ trắng'), ('Một cây cầu hỏng', 'Ngỗng 3, Mũ 3'), ('Hai sợi chỉ về', '2 + 2 + 1 = 5'), ('Có vòng lẻ', 'hai màu không khớp'), ('Không có vòng lẻ', 'đồ thị hai phía')],
                titles=['Một cây cầu có đầu đỏ và đầu trắng, và bản đồ chín hòn đảo với mười một chỗ đặt cầu', 'Chín hòn đảo với hai màu và khoảng cách từ Mỏ Neo; cây cầu từ Ngỗng đến Mũ không vừa', 'Chín hòn đảo với các số từ 1 đến 6, từ Ngỗng đến Mực',
                        'Một vòng năm hòn đảo, hai màu thay phiên', 'Hai sợi chỉ từ hai đầu một cây cầu hỏng về nơi gặp nhau', 'Một vòng sáu hòn đảo, hai màu thay phiên', 'Sáu bước từ thùng sơn đầu tiên đến quy tắc']),
 }
@@ -88,8 +88,9 @@ def draw(lang, t, num):
 
     # 4 the ring of five
     s = Sheet(700, 290)
-    at = ring(s, t, RING, 350, 150, 96, {q: 'RW'[i % 2] for i, q in enumerate(RING) if i})
-    x, y = at['Barrel']
+    five = [RING[(2 - i) % 5] for i in range(5)]  # from Goose back to Barrel and on to Hat
+    at = ring(s, t, five, 350, 150, 96, {q: COLOUR[q] for q in five[1:]})
+    x, y = at['Goose']
     s.text(x + 56, y - 8, t['fail'], ORANGE, at='start', bold=True)
     s.text(350, 160, t['five'], bold=True)
     s.save('04', lang, t['titles'][3])
