@@ -146,7 +146,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 7.2 | The Sum at the Edge | Tổng ở mép bảng | From the large table one gets the two small ones at the edge. From the small ones nobody gets the large one |
 | 7.3 | If the Table Is a Product | Khi cái bảng là một tích | The sea wind and the hill wind know nothing of each other exactly if each cell is a product. Then the day of the kite feast can be computed |
 | 7.4 | Two Winds Added | Cộng hai ngọn gió | How strong is the pull of both? They slide one law over the other one, and two flat laws give a roof |
-| 7.5 | They Go Up Together | Cùng lên với nhau | One number says if two things rise together. For one pair it is 0, and yet the one knows all about the other |
+| 7.5 | They Go Up Together | Cùng lên cùng xuống | One number says if two things rise together. For one pair it is 0, and yet the one knows all about the other |
 | 7.6 | A Straw on a Round Table | Cọng rơm trên bàn tròn | How often is a straw longer than the side of the triangle? Three people throw it in three ways and are all right |
 | 7.7 | Tall Fathers, Less Tall Sons | Cha cao, con bớt cao | The kite maker shows a cloud of points in the form of an egg. The best line through it is less steep than Oliver bets |
 
