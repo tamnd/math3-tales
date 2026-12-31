@@ -7,12 +7,12 @@ GOLD = '#f2d98d'
 FIRST = (7, 3)
 TEXT = {
     'en': dict(
-        before='the start', after='after one move', new='new row', place='dancer', card='holds', found='The ring of dancer 1:', rounds='27 rounds', together='who sits together', knows='who knows whom',
+        before='the start', after='after one move', new='new row', place='dancer', card='holds', found='The ring of dancer 1:', rounds='27 rounds', together='who sat together', knows='who knows whom',
         pairs=['baker 1 and tailor 2', 'tailor 2 and gardener 3', 'postwoman 4 and clockmaker 5', 'clockmaker 5 and tailor 2'],
         titles=['Ten coins in rows of seven and three, and the same coins after one move', 'Eight cards in a row and the ring of dancer 1', 'How often each heap of buns comes in 27 rounds', 'Three boats with six passengers, and four pairs who know each other']),
     'vi': dict(
-        before='lúc đầu', after='sau một nước', new='hàng mới', place='người', card='nắm tay', found='Vòng của người 1:', rounds='27 lượt', together='ai ngồi với ai', knows='ai quen ai',
-        pairs=['thợ bánh 1 và thợ may 2', 'thợ may 2 và làm vườn 3', 'đưa thư 4 và thợ đồng hồ 5', 'thợ đồng hồ 5 và thợ may 2'],
+        before='lúc đầu', after='sau một nước đi', new='hàng mới', place='người', card='nắm tay', found='Vòng của người 1:', rounds='27 lượt', together='sáng nay ai ngồi với ai', knows='ai quen ai',
+        pairs=['bác thợ bánh 1 và bác thợ may 2', 'bác thợ may 2 và bác làm vườn 3', 'cô đưa thư 4 và bác thợ đồng hồ 5', 'bác thợ đồng hồ 5 và bác thợ may 2'],
         titles=['Mười đồng xu xếp thành hàng bảy và hàng ba, và vẫn những đồng xu ấy sau một nước đi', 'Tám tấm thẻ xếp thành dãy và vòng của người số 1', 'Mỗi đống bánh gặp mấy lần trong 27 lượt', 'Ba chiếc thuyền chở sáu người khách, và bốn cặp quen nhau']),
 }
 
@@ -53,9 +53,10 @@ def cards(t, num):
     for k, a in enumerate(ring):
         b = ring[(k + 1) % len(ring)]
         x, u, h = at[a - 1], at[b - 1], 16 + 13 * abs(a - b)
-        d = 8 if u > x else -8
-        s.path(f'M{x + d} 104 C{x + d} {104 - h * 1.3:.0f} {u - d} {104 - h * 1.3:.0f} {u - d} 104', 'none', ORANGE, 2.5)
-        s.poly([(u - d, 108), (u - d - 6, 96), (u - d + 6, 96)], ORANGE, None)
+        out, into = x + 9, u - 9  # an arrow starts on the right of a number and ends on its left
+        s.path(f'M{out} 104 C{out} {104 - h * 1.3:.0f} {into} {104 - h * 1.3:.0f} {into} 98', 'none', ORANGE, 2.5)
+        s.dot(out, 104, ORANGE, 4)
+        s.poly([(into, 108), (into - 6, 96), (into + 6, 96)], ORANGE, None)
     s.text(350, 246, t['found'] + ' ' + ' → '.join(map(str, (*ring, 1))), INK, size=17)
     return s
 

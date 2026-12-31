@@ -93,4 +93,8 @@ if __name__ == '__main__':
     apart = [p for p in partitions(4) if not any(b[i + 1] - b[i] == 1 for b in p for i in range(len(b) - 1))]
     assert len(apart) == 5 == len(list(partitions(3)))
     assert sorted('|'.join(''.join(map(str, b)) for b in p) for p in apart) == ['13|24', '13|2|4', '14|2|3', '1|24|3', '1|2|3|4']
+    assert [sum(len(p) == k for p in apart) for k in (2, 3, 4)] == [1, 3, 1] == [sum(len(p) == k for p in partitions(3)) for k in (1, 2, 3)]
+    parts = {(n, k): sum(len(h) == k for h in heaps(n)) for n in range(1, 13) for k in range(1, 4)}
+    assert parts[12, 3] == parts[11, 2] + parts[9, 3] == 5 + 7 and parts[12, 2] == 6
+    assert move((3, 2, 1)) == (3, 2, 1)
     print('D1 8 workshop: all sums are right')

@@ -46,7 +46,7 @@ Trong toán học, một vòng như vậy gọi là một **chu trình** của h
 
 ## Mười lăm, hay nhiều hơn?
 
-Trong túi Alice vẫn còn $B_4=15$ của câu chuyện trước. Cô nghĩ rằng có bao nhiêu cách chia bốn người xuống thuyền thì có bấy nhiêu cách chia họ vào các vòng. Rồi cô đếm các bàn tay. Người thứ nhất được chọn một trong $4$ bàn tay trái, người thứ hai chọn trong $3$ bàn tay còn lại, người thứ ba trong $2$, và người cuối nắm bàn tay cuối. Vậy có $4\cdot3\cdot2\cdot1=24$ điệu múa. Chín điệu kia ở đâu ra?
+Trong túi Alice vẫn còn $B_4=15$ của truyện trước. Cô nghĩ rằng có bao nhiêu cách chia bốn người xuống thuyền thì có bấy nhiêu cách chia họ vào các vòng. Rồi cô đếm các bàn tay. Người thứ nhất được chọn một trong $4$ bàn tay trái, người thứ hai chọn trong $3$ bàn tay còn lại, người thứ ba trong $2$, và người cuối nắm bàn tay cuối. Vậy có $4\cdot3\cdot2\cdot1=24$ điệu múa. Chín điệu kia ở đâu ra?
 
 | Cỡ của các vòng | Số cách chia nhóm | Số điệu của mỗi nhóm | Số điệu múa |
 |---|---:|---:|---:|

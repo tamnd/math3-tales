@@ -21,10 +21,10 @@ Tales.start('coin-rows', (box, lang) => {
     step.disabled = rest; back.disabled = n === 0;
     if (rest) ended.add(start);
     if (!n) say.textContent = vi ? `Đống xu là ${sum(heap)}. Theo bạn, có lúc nào nó đứng yên không?` : `The heap is ${sum(heap)}. Do you think that it will ever stand still?`;
-    else if (!rest) say.textContent = vi ? `Nước ${n}: ${old.length === 1 ? 'hàng duy nhất' : `mỗi hàng trong ${old.length} hàng`} mất một đồng xu, và hàng mới có ${old.length} đồng. Đống xu là ${sum(heap)}.` : `Move ${n}: ${old.length === 1 ? 'the only row' : `each of the ${old.length} rows`} gave one coin, and the new row has ${old.length}. The heap is ${sum(heap)}.`;
+    else if (!rest) say.textContent = vi ? `Nước đi ${n}: ${old.length === 1 ? 'hàng duy nhất' : `mỗi hàng trong ${old.length} hàng`} mất một đồng xu, và hàng mới có ${old.length} đồng. Đống xu là ${sum(heap)}.` : `Move ${n}: ${old.length === 1 ? 'the only row' : `each of the ${old.length} rows`} gave one coin, and the new row has ${old.length}. The heap is ${sum(heap)}.`;
     else {
       const all = ended.size === 4;
-      say.textContent = vi ? `Nước ${n} lại cho ${sum(heap)}. Đống xu đứng yên từ nước ${n - 1}.` + (all ? ' Cả bốn cách bắt đầu đều dừng ở cùng một đống.' : ' Các đống khác thì sao?')
+      say.textContent = vi ? `Nước đi ${n} lại cho ${sum(heap)}. Đống xu đứng yên từ nước đi ${n - 1}.` + (all ? ' Cả bốn cách bắt đầu đều dừng ở cùng một đống.' : ' Các đống khác thì sao?')
         : `Move ${n} gives ${sum(heap)} again. The heap has stood still since move ${n - 1}.` + (all ? ' All four starts end in the same heap.' : ' What about the other starts?');
     }
   }

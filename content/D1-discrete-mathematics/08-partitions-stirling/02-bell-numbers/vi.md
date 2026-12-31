@@ -48,7 +48,7 @@ Cộng lại được $1+6+3+4+1=15$ khổ, còn $49$ phương án kia làm thuy
 
 ## Mười lăm khổ hát, mười lăm chuyến thuyền
 
-Câu nào vần với câu nào? Nếu xếp các câu cùng vần vào một nhóm thì mỗi câu ở trong đúng một nhóm, và không nhóm nào rỗng. Đó là một phân hoạch, như ở câu chuyện 8.1, khi bốn người đi chung thuyền. Ở đó, số thuyền đã ghi trên vé. Ở đây không ai bảo khổ hát phải có mấy vần. Vậy ta cộng hàng của số bốn trong bảng ở 8.1: một vần có $1$ cách, hai vần có $7$ cách, ba vần có $6$ cách, bốn vần có $1$ cách, và $1+7+6+1=15$.
+Câu nào vần với câu nào? Nếu xếp các câu cùng vần vào một nhóm thì mỗi câu ở trong đúng một nhóm, và không nhóm nào rỗng. Đó là một phân hoạch, như ở truyện 8.1, khi bốn người đi chung thuyền. Ở đó, số thuyền đã ghi trên vé. Ở đây không ai bảo khổ hát phải có mấy vần. Vậy ta cộng hàng của số bốn trong bảng ở 8.1: một vần có $1$ cách, hai vần có $7$ cách, ba vần có $6$ cách, bốn vần có $1$ cách, và $1+7+6+1=15$.
 
 Để ghi lại các kiểu gieo vần, người ta dùng chữ cái. Câu đầu nhận chữ $a$. Mỗi câu sau nhận chữ của những câu cùng vần với nó, hoặc, nếu vần của nó là vần mới, nhận chữ cái tiếp theo chưa dùng. Vì thế ta không được tùy ý chọn thứ tự chữ cái, và không kiểu nào bị viết hai lần. Bài hát của bến thuyền, chỉ có câu $2$ vần với câu $4$, là $abcb$.
 
@@ -149,7 +149,7 @@ Lên bờ rồi, các vị khách vẫn còn ngân nga. Bác làm vườn nắm 
 >
 > **Bảng tam giác.** Bắt đầu với số $1$. Mỗi hàng bắt đầu bằng số cuối của hàng trên, và mỗi số tiếp theo bằng số bên trái nó cộng với số nằm ngay trên số bên trái ấy. Hàng có $n$ số bắt đầu bằng $B_{n-1}$ và kết thúc bằng $B_n$.
 
-$S(n,k)$ là số phân hoạch có đúng $k$ khối, ở câu chuyện 8.1. Vì sao mỗi quan hệ tương đương đến từ một phân hoạch? Hãy cho mỗi phần tử $a$ một nhóm, gồm tất cả những phần tử có quan hệ với $a$. Theo quy tắc đầu, $a$ ở trong nhóm của chính nó. Bây giờ giả sử nhóm của $a$ và nhóm của $b$ có chung phần tử $x$. Khi ấy $a$ có quan hệ với $x$, $x$ có quan hệ với $b$, nên $a$ có quan hệ với $b$, và phần tử nào có quan hệ với một trong hai thì cũng có quan hệ với phần tử kia. Vậy hai nhóm ấy là một.
+$S(n,k)$ là số phân hoạch có đúng $k$ khối, ở truyện 8.1. Vì sao mỗi quan hệ tương đương đến từ một phân hoạch? Hãy cho mỗi phần tử $a$ một nhóm, gồm tất cả những phần tử có quan hệ với $a$. Theo quy tắc đầu, $a$ ở trong nhóm của chính nó. Bây giờ giả sử nhóm của $a$ và nhóm của $b$ có chung phần tử $x$. Khi ấy $a$ có quan hệ với $x$, $x$ có quan hệ với $b$, nên $a$ có quan hệ với $b$, và phần tử nào có quan hệ với một trong hai thì cũng có quan hệ với phần tử kia. Vậy hai nhóm ấy là một.
 
 ## Sổ tay của Alice
 

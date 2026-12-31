@@ -165,7 +165,7 @@ Hãy đọc hệ thức thành lời: phần tử cuối cùng vào một trong 
 
 ## Ghi chú lịch sử
 
-**Một bảng số thời Edo.** Năm 1782 ở Nhật Bản, Masanobu Saka đưa ra hệ thức của câu chuyện này trong tác phẩm *Sanpō-Gakkai*. Ông dùng nó để tính các số cho đến mười một thứ. Còn các số ấy thì trước ông đã có người tìm ra. Chúng nằm trong cuốn *Methodus Differentialis* mà James Stirling in năm 1730. Với Stirling, chúng chẳng dính dáng gì đến các nhóm. Ông viết lũy thừa qua giai thừa giảm vì muốn tính tổng của những chuỗi vô hạn cho nhanh hơn, và ông không dùng hệ thức mà về sau Saka mới đưa ra.
+**Một bảng số thời Edo.** Năm 1782 ở Nhật Bản, Masanobu Saka đưa ra hệ thức của truyện này trong tác phẩm *Sanpō-Gakkai*. Ông dùng nó để tính các số cho đến mười một thứ. Còn các số ấy thì trước ông đã có người tìm ra. Chúng nằm trong cuốn *Methodus Differentialis* mà James Stirling in năm 1730. Với Stirling, chúng chẳng dính dáng gì đến các nhóm. Ông viết lũy thừa qua giai thừa giảm vì muốn tính tổng của những chuỗi vô hạn cho nhanh hơn, và ông không dùng hệ thức mà về sau Saka mới đưa ra.
 
 *Nguồn: Toufik Mansour và Matthias Schork, "Commutation Relations, Normal Ordering, and Stirling Numbers", CRC Press, 2016, chương 1.*
 
