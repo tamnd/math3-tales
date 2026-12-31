@@ -28,8 +28,8 @@ Tales.start('two-books', (box, lang) => {
   function draw() {
     const kids = [], f = FAST[fast], m = MUCH[much], jump = fast === 3 && day === 2;
     const X = x => 50 + 58 * x, Y = y => 180 - 32 * y, U = x => 366 + 58 * x, V = y => 306 - 28 * y;
-    axes(kids, X, Y, [-4, -2, 0, 2, 4], (vi ? 'sổ Nhanh ' : 'How Fast ') + (fast + 1));
-    axes(kids, U, V, [0, 3, 6, 9], (vi ? 'sổ Nhiều ' : 'How Much ') + m.name);
+    axes(kids, X, Y, [-4, -2, 0, 2, 4], (vi ? 'Sổ Nhanh ' : 'How Fast ') + (fast + 1));
+    axes(kids, U, V, [0, 3, 6, 9], (vi ? 'Sổ Nhiều ' : 'How Much ') + m.name);
     if (fast === 3) kids.push(line(X(0), Y(3), X(2), Y(3), BLUE, 4), line(X(2), Y(-1), X(4), Y(-1), BLUE, 4), dot(X(2), Y(3), BLUE, '#fff'), dot(X(2), Y(-1), BLUE));
     else kids.push(line(X(0), Y(f(0)), X(4), Y(f(4)), BLUE, 4));
     if (!jump) kids.push(line(X(day), Y(0), X(day), Y(f(day)), BLUE, 2, { 'stroke-dasharray': '5 5' }), dot(X(day), Y(f(day)), INK));

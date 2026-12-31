@@ -19,7 +19,7 @@ TEXT = {
                        'Bên trái: nước trong ca lúc 0, 5, 10, 15 và 20 giây, từ 0 đến 700. Bên phải: bốn bậc với lưu lượng 20, 30, 40 và 50',
                        'Đường cong 1/x từ 1 đến 4 trên giấy kẻ ô, mười ô là độ dài 1. Ô sẫm nằm dưới đường cong, ô nhạt bị chạm vào',
                        'Đường cong căn của 1 + x bình phương từ 0 đến 2 với bốn tấm ván bên dưới và bốn tấm vải bên trên'],
-               fast='sổ Nhanh {}', much='sổ Nhiều {}', day='ngày', water='nước (ml)', flow='lưu lượng trung bình (ml mỗi giây)', time='thời gian (s)', boards='ván: 2,67', cloth='vải: 3,29', page='trang: ?', f='√(1 + x²)'),
+               fast='Sổ Nhanh {}', much='Sổ Nhiều {}', day='ngày', water='nước (ml)', flow='lưu lượng trung bình (ml mỗi giây)', time='thời gian (s)', boards='ván: 2,67', cloth='vải: 3,29', page='trang: ?', f='√(1 + x²)'),
 }
 
 
@@ -47,12 +47,12 @@ def jug(t, num):
     left = Graph(s, 72, 256, 12, .27, (0, 20), (0, 700), ('', t['water']), num, range(0, 21, 5), (0, 250, 500))
     right = Graph(s, 400, 256, 12, 3.6, (0, 20), (0, 52), ('', t['flow']), num, range(0, 21, 5), range(0, 51, 10))
     for k in range(4):
-        a, b = 5 * k, 5 * k + 5
-        s.line(*left.at(a, JUG[k]), *left.at(b, JUG[k + 1]), ORANGE, 2.5)
+        a = 5 * k
         v = (JUG[k + 1] - JUG[k]) / 5
         x, y = right.at(a, v)
         s.rect(x, y, 60, 256 - y, BLUE, BLUE, opacity=.24)
         s.line(x, y, x + 60, y, BLUE, 3)
+    left.curve(lambda x: 15 * x + x * x, 0, 20, ORANGE, 2.5)
     for k in range(5):
         left.dot(5 * k, JUG[k])
         if k:
@@ -69,7 +69,7 @@ def squared(t, num):
     for k in range(10, 40):
         low, high = 100 // (k + 1), -(-100 // k)
         for r in range(high):
-            s.rect(x0 + (k - 10) * u, y0 - (r + 1) * u, u, u, BLUE, opacity=.42 if r < low else .14)
+            s.rect(x0 + (k - 10) * u, y0 - (r + 1) * u, u, u, BLUE, opacity=.55 if r < low else .24)
     for k in range(31):
         s.line(x0 + k * u, y0, x0 + k * u, y0 - 10 * u, '#bbb' if k % 10 else INK, 1)
     for r in range(11):

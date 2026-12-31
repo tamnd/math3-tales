@@ -38,6 +38,8 @@ if __name__ == '__main__':
     steps = [b - a for a, b in zip(JUG, JUG[1:], strict=False)]
     assert steps == [100, 150, 200, 250] and [s / 5 for s in steps] == [20, 30, 40, 50] and sum(steps) == 700
     assert 20 / 5 == 4 and 20 / 1 == 20 and 20 / 20 == 1
+    # the curve through the readings: the flow 15 + 2t grows evenly
+    assert [15 * t + t * t for t in range(0, 21, 5)] == JUG
     # the squares
     assert squares(1, 2) == (63, 77) and squares(2, 4) == (58, 79) and round(100 * log(2)) == 69
     count = 0
@@ -55,7 +57,8 @@ if __name__ == '__main__':
     assert abs(area(lambda x: x**3 * (1 + x**4)**2, 0, 1) - 7 / 12) < 1e-5
     assert round(3 * .693 + 2 * 1.099, 3) == 4.277 and 72 == 2**3 * 3**2 and round(log(72), 3) == 4.277
     assert 28 * log(2) < 20 < 29 * log(2) and 28 * .693 < 20 < 29 * .693
-    # the next door
+    # the next door: by parts with v = x the new integral has the height x^2 / sqrt(1 + x^2)
+    assert abs(area(lambda x: sqrt(1 + x * x) + x * x / sqrt(1 + x * x), 0, 2) - 2 * sqrt(5)) < 1e-5
     exact = (2 * sqrt(5) + asinh(2)) / 2
     low = sum(.5 * sqrt(1 + (k / 2)**2) for k in range(4))
     high = low + .5 * (sqrt(5) - 1)
