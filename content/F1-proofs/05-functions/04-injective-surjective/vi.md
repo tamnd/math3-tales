@@ -1,195 +1,169 @@
 ---
 title: Không móc nào chung, không móc nào trống
+form: 2
+quote: "Năm mươi năm rồi mà chưa ai đếm đến tôi."
+by: "Người giữ áo già, nói về chiếc áo của mình"
 ---
 
-::: sofar
-**Chuyện đã qua.** Thứ Bảy này nhà hát khai mạc mùa diễn, và mỗi vị khách phải tìm được đúng áo của mình ngay lập tức. Hôm thứ Tư, Oliver và Alice đã tìm ra cách sắp xếp của người trông áo cũ. Mẩu giấy trong mỗi chiếc túi ghi một chỗ ngồi, và một dòng chữ trên tường biến chỗ ngồi thành cái móc: *Gấp đôi. Bên trái, bớt một.* Đến mười giờ tối thì áo đã treo xong. Có một cái móc không có áo, M24 ở trong góc, và có một chiếc áo không có mẩu giấy. Nó nhỏ, màu nâu, và nằm một mình trên quầy.
+Ông Loxenn có hai điều ước mà chỉ nói trong một hơi. "Không hai áo nào chung một móc, không móc nào thiếu áo," ông bảo vào sáng thứ Năm, rồi vặn thêm một cái móc vào cuối thanh treo ngắn và đi lau các con số. Chủ nhật này, sau năm mươi năm, ông sẽ nghỉ, nên những điều như thế phải có người chép lại.
+
+Cô bé Alice chép thành hai dòng. Oliver cầm lấy bút chì, vẽ một dấu ngoặc nối hai dòng làm một. Cậu bảo đó chỉ là một điều ước, ông cụ nói hai lần thôi, người già hay thế. Áo nào cũng có móc riêng thì áo sẽ treo kín thanh, thế là xong.
+
+Nghe cũng phải. Nhưng hai điều ước ấy có đúng là một không?
+
+## Bốn buổi tối trên giấy
+
+Muốn biết thì cứ thử với vài chiếc áo. Alice vẽ bốn buổi tối nho nhỏ. Trong mỗi buổi, mỗi chiếc áo có đúng một cái móc, nên buổi nào ta cũng có một hàm đi từ áo đến móc, như ở mục 5.1.
+
+![Hình 1. Bốn buổi tối. Buổi đầu không móc nào chung, buổi thứ hai không móc nào trống, buổi thứ ba được cả hai, buổi thứ tư chẳng được điều nào.](figs/01-vi.svg)
+
+| Buổi | Áo và móc | Có móc chung không? | Có móc trống không? |
+|---|---|---|---|
+| thứ nhất | 3 áo, 4 móc | không | có, móc 3 |
+| thứ hai | 4 áo, 3 móc | có, móc 2 | không |
+| thứ ba | 3 áo, 3 móc | không | không |
+| thứ tư | 3 áo, 3 móc | có, móc 3 | có, móc 2 |
+
+Cả bốn trường hợp đều xảy ra. Vậy đây là hai điều ước, và mỗi điều cần một cái tên. Một hàm được gọi là **đơn ánh** nếu không có móc chung, nghĩa là áo khác nhau thì móc khác nhau. Hàm được gọi là **toàn ánh** nếu không có móc trống, nghĩa là móc nào cũng có ít nhất một chiếc áo. Được cả hai thì gọi là **song ánh**, và khi ấy trên mỗi móc có đúng một chiếc áo.
+
+Oliver tẩy dấu ngoặc đi. Lúc nãy trong đầu cậu chỉ có buổi tối thứ ba, vì buổi ấy ngăn nắp nhất.
+
+## Làm sao biết chắc với 120 tấm vé
+
+Có ba cái móc thì nhìn là xong. Với thanh treo dài, ta phải biết trước khi có người đến. Ở đó chiếc áo của vé $n$ treo ở móc $2n-1$: nhân đôi số vé rồi bớt một. Liệu có hai tấm vé nào về cùng một móc không?
+
+Oliver thử các vé từ 1 đến 10 và được mười số lẻ khác nhau. Đó là dấu hiệu tốt, nhưng chưa nói được gì về vé 87. Cậu định so từng cặp vé khác nhau, mà 120 tấm vé thì có hơn bảy nghìn cặp.
+
+Thế là Alice lật ngược câu lại. Hãy nghĩ đến hộ chiếu. Nơi cấp nói: "Hộ chiếu khác nhau thì số khác nhau." Người gác biên giới nói: "Trùng số thì là cùng một hộ chiếu." Chỉ có một điều làm câu thứ nhất sai, đó là hai hộ chiếu khác nhau mang chung một số, và cũng đúng điều ấy làm câu thứ hai sai. Vậy hai câu cùng đúng hoặc cùng sai. Với áo, ta được câu: "nếu cùng một móc thì cùng một áo". Câu này mở đầu bằng một đẳng thức, mà từ đẳng thức thì tính tiếp được. Ta lấy hai cái tên $a$ và $b$, chỉ những tấm vé cùng dẫn tới một cái móc. Khi đó
+
+$$2a-1=2b-1,$$
+
+suy ra $2a=2b$, suy ra $a=b$. Hai cái tên hóa ra là tên của cùng một tấm vé. Trong lập luận chẳng có gì nhắc đến 87 hay 120, nên mọi cặp vé đều được xét xong một lượt.
+
+![Hình 2. Hai cái tên dẫn tới một cái móc. Chứng minh cho thấy cả hai đều là tên của cùng một tấm vé.](figs/02-vi.svg)
+
+Bác bỏ thì dễ hơn nhiều. Chỉ một cặp áo chung móc là đủ.
+
+Điều ước kia có cách chứng minh khác. Ai đó chỉ vào một cái móc, móc nào tùy ý, và ta phải nói được thứ gì đang treo ở đó. Nếu chỉ tính áo thì hỏng ngay ở móc 2, vì áo toàn treo ở móc lẻ. Một móc trống là đủ để bác bỏ. Nhưng hãy tính cả ô. Với móc lẻ $h$, câu trả lời là áo của vé $\frac{h+1}{2}$. Với móc chẵn $h$, đó là ô của vé $\frac h2$. Mỗi móc từ 1 đến 240 đều ứng với một tấm vé từ 1 đến 120, nên vào một tối mưa mà vé phát hết thì không móc nào trống.
+
+## Chiếc áo thứ bảy
+
+Sáu rưỡi tối, những vị khách đầu tiên đến. Họ có sáu người, mỗi người đưa cho Alice một chiếc áo. Cô treo áo lên thanh ngắn, thanh này từ sáng nay có bảy móc. Rồi cô đi tìm bút chì. Lúc quay lại, cô thấy Oliver đứng trước thanh treo, mặt mày hớn hở. Không móc nào chung. Không móc nào trống. Cả hai điều ước của ông cụ đã thành sự thật ngay từ trước khúc dạo đầu, mà chẳng ai phải vất vả gì.
+
+Alice nhìn danh sách của mình. Sáu cái tên. Cô nhìn thanh treo. Bảy cái móc.
+
+![Hình 3. Thanh treo ngắn tối thứ Năm. Sáu chiếc áo có vé, còn một chiếc thì không.](figs/03-vi.svg)
+
+Nếu không có móc chung thì số móc ít nhất phải bằng số áo, vì mỗi chiếc áo chiếm riêng một móc. Nếu không có móc trống thì số áo ít nhất phải bằng số móc. Được cả hai thì hai số bằng nhau. "Bảy móc, vậy là bảy áo," Oliver nói chậm rãi, "mà khách có sáu. Thế là có một chiếc áo đến đây mà không có ai ở trong."
+
+Hai bạn lần từng ống tay áo, và tìm ra chiếc áo chẳng ai mang đến. Áo màu đỏ sẫm, túi trái thủng một lỗ. Đó là áo của chính ông Loxenn. Ông vừa từ phòng trong bước ra, mắt nhìn xuống sàn. Mãi sau ông mới nói rằng thanh treo mà hở một móc thì trông như hàm răng sún. Cho nên suốt năm mươi năm, hễ chỉ còn đúng một móc trống là ông treo áo mình vào đó.
+
+::: {.verse}
+**Chiếc áo thứ bảy**
+
+| Sáu người sáu áo đến đây,
+| mà sao bảy móc treo đầy, bạn ơi?
+| Áo thừa ai bỏ quên rồi?
+| Thưa không, áo của chính người trông coi.
+
+| Năm mươi năm chẳng nghỉ ngơi,
+| giữ cho hàng móc nụ cười đủ răng.
 :::
 
-Thứ Năm, hai người đàn ông lần lượt bước vào phòng gửi áo, và mỗi người có một điều muốn xin.
+Điều ước thứ hai là của ông, và mỗi khi thiếu một chiếc áo, chính tay ông làm cho thành.
 
-Người thứ nhất là ông đội trưởng cứu hỏa. Ông đội mũ đồng, mang một cái còi và một cuộn thước dây. Ông nhấc một chiếc áo lên bằng hai ngón tay để xem đằng sau có gì. "Hai chiếc áo một móc thì thò ra lối đi," ông nói. "Ba mươi lăm phân. Tôi cần lối đi ấy. Tôi mà thấy một cái móc nào có hai người dùng chung, dù chỉ một cái, thì nhà hát khỏi mở cửa."
+## Khi nào chỉ cần đếm, khi nào đếm không đủ
 
-Người thứ hai là ông giám đốc. Ông ngó ra sau lưng trước đã. "Thứ Bảy này nhà báo đến," ông nói. "Năm ngoái họ đếm móc trống rồi đăng lên trang nhất! Một cái móc trống tức là một chiếc ghế trống. Tôi không muốn có cái móc trống nào, dù chỉ một cái."
+Phép đếm dùng được cả khi chưa treo chiếc áo nào. Nếu tám người đến một thanh treo có bảy móc thì thế nào cũng có người phải treo chung. Khéo tay mấy cũng không tránh được, và ta chưa biết đó sẽ là ai. Điều này được gọi là **nguyên lý ngăn kéo**, ở Việt Nam quen gọi là **nguyên lý Dirichlet**: đồ nhiều hơn ngăn thì có một ngăn chứa ít nhất hai món.
 
-Oliver nhìn dọc các dãy móc. Ba trăm mười hai chiếc áo, ba trăm mười hai cái móc.
+| Đồ vật | Ngăn | Điều chắc chắn |
+|---|---|---|
+| 8 chiếc áo | 7 cái móc | có hai áo chung một móc |
+| 13 người | 12 tháng | có hai người sinh cùng tháng |
+| 367 người | 366 ngày của năm dài nhất | có hai người trùng ngày sinh |
 
-"Nhưng hai điều ấy là một mà," cậu nói. "Không ai dùng chung thì móc nào cũng có áo. Cháu xin hứa." Cậu hứa với ông đội trưởng và bắt tay ông, rồi cậu hứa với ông giám đốc, và ông giám đốc bắt tay cậu bằng cả hai tay. Rồi ông giám đốc chạy đi đánh điện cho tòa báo.
+Khi số áo bằng số móc, chẳng hạn bảy và bảy, thì hai điều ước gắn với nhau. Nếu hai áo chung một móc thì chỉ còn năm áo cho sáu móc kia, nên ắt có một móc trống. Còn nếu có một móc trống thì bảy áo treo trên nhiều nhất là sáu móc, nên ắt có áo phải treo chung. Vậy hai điều ước hoặc cùng thành, hoặc cùng hỏng. Có lẽ Oliver đã nghĩ đến điều ấy. Nhưng cần tới hai điều kiện: hai số bằng nhau, và thanh treo có điểm cuối. Hãy tưởng tượng một thanh treo không có điểm cuối, với các móc 1, 2, 3 và cứ thế mãi, móc nào cũng có áo. Bây giờ mỗi chiếc áo dời sang phải một móc. Không có móc nào chung, vậy mà móc 1 lại trống.
 
-## Hai căn phòng nhỏ
+![Hình 4. Thanh treo không có điểm cuối. Áo dời từ móc n sang móc n + 1, không móc nào chung, còn móc 1 thành trống.](figs/04-vi.svg)
 
-"Trước khi xem ở đây," ông đội trưởng nói, "ta xem các phòng phía sau đã."
+## Một quy tắc, bốn câu trả lời
 
-Họ đi ra sau sân khấu: ông đội trưởng, Alice, và ông giám đốc vừa quay lại. Phòng của dàn nhạc có mười hai cái móc, và hai mươi nhạc công đã treo áo ở đó. "Tuyệt vời!" ông giám đốc nói. "Không cái nào trống!" Ông đội trưởng thổi còi. Ông thổi lâu đến nỗi người chơi vĩ cầm thứ hai phải vào hỏi đấy là nốt gì.
+Quy tắc $x\mapsto x^2$ có phải là đơn ánh không? Người hỏi là giáo sư Abel. Tối ấy ông đến sớm và đứng thứ tư trong danh sách khách. Trả lời cho thật thà thì phải hỏi lại: đi từ đâu đến đâu?
 
-Phòng của ca sĩ có tám cái móc và ba chiếc áo. Ông đội trưởng đi dọc bức tường và gật đầu, áo, áo, áo. "Ổn cả," ông nói. Ông giám đốc đã lấy khăn quàng che mắt. "Năm cái trống," tiếng ông vọng ra từ sau chiếc khăn. "*Năm* cái! Nhỡ ai trông thấy!"
+![Hình 5. Bên trái: từ mọi số đến mọi số. Đường ngang ở độ cao 1 gặp đồ thị hai lần, đó là móc chung. Đường ngang ở độ cao −1 không gặp đồ thị, đó là móc trống. Bên phải: từ các số từ 0 trở lên đến các số từ 0 trở lên. Đường ngang nào cũng gặp đồ thị đúng một lần.](figs/05-vi.svg)
 
-![Hình 1. Bên trái là phòng của dàn nhạc, bên phải là phòng của ca sĩ.](figs/1-rooms.svg)
+| Đi từ | Đến | Không móc nào chung? | Không móc nào trống? |
+|---|---|---|---|
+| mọi số thực | mọi số thực | sai: $-1$ và $1$ cùng về 1 | sai: không số nào về $-1$ |
+| các số từ 0 trở lên | mọi số thực | đúng | sai: không số nào về $-1$ |
+| mọi số thực | các số từ 0 trở lên | sai | đúng |
+| các số từ 0 trở lên | các số từ 0 trở lên | đúng | đúng |
 
-Alice đứng ở khung cửa giữa hai căn phòng. Ở phòng này thì ông này vui, sang phòng kia lại là ông kia. Cô bé nghĩ mình nên sớm nói chuyện này với Oliver.
+Từ 0 trở lên, số lớn hơn có bình phương lớn hơn, nên không hai số nào chung bình phương. Còn mỗi số $b$ từ 0 trở lên đều là bình phương của $\sqrt b$. (Căn bậc hai ấy lúc nào cũng có: đó là một tính chất của số thực mà ở đây ta chỉ mượn dùng.) Cả bốn lần quy tắc vẫn thế, vậy mà câu trả lời khác nhau. Vì vậy một hàm luôn mang theo tập xác định và tập đích của mình.
 
-## Cái lỗ trống đi dạo
+Hai quy tắc cũng có thể nối nhau như ở mục 5.3. Nếu khách khác nhau gửi áo khác nhau, và áo khác nhau treo móc khác nhau, thì khách khác nhau có móc khác nhau. Điều ước kia cũng vậy: nếu móc nào cũng có áo, và áo nào cũng có khách, thì móc nào cũng có khách.
 
-Trong lúc ấy, Oliver đang nhìn móc M24.
+Người bán vé tàu có đúng hai điều ước ấy. Điều thứ nhất thì phải hứa, vì chẳng ai muốn ngồi lên đùi người lạ. Điều thứ hai thì chỉ dám mong.
 
-Cậu đã hứa sẽ không có cái móc nào trống, thế mà cái này trống. Nhưng chuyện ấy sửa được. Cậu sang dãy K, lấy chiếc áo ở K15 và treo lên M24. Trông rất đẹp. Cậu lùi lại một bước, và rồi cậu nhìn thấy K15.
+## Con đường đã đi
 
-Thế là cậu lấy chiếc áo ở F2 treo lên K15. Như vậy đã khá hơn, vì F2 ở giữa phòng, chẳng ai để ý. Nhưng từ cửa bước vào, cái đầu tiên người ta trông thấy lại là dãy F. Thế là cậu lấy chiếc áo ở A9.
+![Hình 6. Hai điều ước, cách chứng minh và cách bác bỏ từng điều.](figs/06-vi.svg)
 
-Khi Alice trở về, Oliver đang đứng ở dãy A, trước mặt là một cái móc trống. Cậu thở hổn hển. Cậu đã khuân cái lỗ trống đi khắp phòng, từ dãy cuối về dãy đầu, mà nó chẳng nhỏ đi chút nào.
+::: {.verse}
+**Hai điều ước**
 
-![Hình 2. Mỗi lần Oliver lấp một chỗ trống, cậu lại mở ra một chỗ trống khác.](figs/2-hole.svg)
+| Hai tên về một móc chung,
+| hóa ra một áo mang cùng hai tên.
+| Móc nào bạn trỏ tay lên,
+| tôi tìm được áo treo trên móc này.
 
-"Chắc là thiếu một chiếc," cậu nói. "Nhưng anh đếm rồi mà. Ba trăm mười hai chiếc áo và ba trăm mười hai cái móc!"
+| Móc chung, điều một bó tay,
+| móc còn để trống, hỏng ngay điều nhì.
+:::
 
-"Anh có dồn hai chiếc vào một móc không?"
-
-"Không. Ông đội trưởng cứ việc đến. Không có cái móc nào chung cả."
-
-Vậy là không ai dùng chung móc. Và có bao nhiêu áo thì có bấy nhiêu móc. Sao vẫn có một cái móc trống được? Bạn hãy đếm lại số áo, nhưng lần này nhìn xem từng chiếc đang ở đâu.
-
-Alice nhìn ra mặt quầy.
-
-Chiếc áo nâu nhỏ nằm ở đó. Nó là một trong ba trăm mười hai chiếc, và nó chẳng treo vào đâu cả. "Anh đếm luôn cả nó rồi," cô bé nói. "Nhưng quy tắc trên tường đâu có bắt đầu từ chiếc áo. Nó bắt đầu từ chỗ ngồi. Ba trăm mười một chiếc áo có mẩu giấy, còn chiếc này thì không."
-
-"Vậy là ba trăm mười một người," Oliver nói chậm rãi, "và ba trăm mười hai cái móc."
-
-"Ông đội trưởng hỏi: có hai người nào đến cùng một móc không? Không. Ông giám đốc hỏi: móc nào cũng có người đến chứ? Cũng không." Cô bé ngẫm nghĩ. "Ông đội trưởng nhìn những con người. Ông giám đốc nhìn những cái móc. Nghe thì giống nhau, thế thôi."
-
-Oliver nhìn bàn tay phải, rồi nhìn bàn tay trái của mình. Cậu đã bắt tay cả hai ông.
-
-Rồi hai đứa trả ba chiếc áo về chỗ cũ, A9, F2 và K15. Việc ấy lâu hơn ta tưởng, vì chỉ có một thứ tự làm được. Xong xuôi, cái lỗ trống lại nằm trong góc, ở M24.
-
-## Chiếc ghế sau cây cột
-
-"Nhưng phải có người nào đó đến M24 chứ," Oliver nói. "Đó là ghế nào nhỉ?"
-
-Cái ấy thì tính được. Số chẵn, vậy là bên phải. Một nửa của nó là 12. Hàng ghế cuối cùng, bên phải, chiếc ghế ngoài cùng.
-
-"À, cái ghế sau cây cột," giáo sư nói. Ông đang đọc một tờ áp phích. "Bao nhiêu năm nay có bán vé ghế ấy đâu. Ngồi đó chẳng trông thấy gì cả. Nhưng nghe thì rõ hơn bất cứ chỗ nào trong nhà."
-
-Hai đứa xách đèn đi xem. Hàng M, bên phải, ghế thứ mười hai. Ngay trước ghế có một cây cột to như một cây sồi. Trên mặt ghế bụi dày đến nỗi ánh đèn soi vào thấy cả bóng. Chẳng có ai kể với giáo sư về cây cột nào hết. Trên đường quay lại, Alice nghĩ về chuyện đó.
-
-Lúc hai đứa quay lại, giáo sư đang đứng bên quầy, chiếc áo nâu nhỏ trên tay. Ông nhìn chỗ túi áo được vá. Nó vá bằng chỉ xanh lá, mũi khâu to và xiên xẹo, như của người chưa cầm kim bao giờ. Ông nhìn hơi lâu quá một chút. Rồi ông đặt chiếc áo xuống, rất nhẹ tay, và nói ông phải ra xem đoàn tàu thế nào.
-
-Hóa ra trong túi vẫn có một thứ. Không phải mẩu giấy ghi chỗ. Nó nằm tận dưới đáy, bên dưới lớp vải lót, và Alice sờ thấy chỉ vì sợi chỉ cứ cào vào ngón tay. Đó là một tấm vé cũ, đã mềm oặt. Không còn đọc được trên vé in gì. Nhưng ở mặt sau có một dòng viết bằng phấn.
-
-*Nhớ nhé: không phải cả hai đều chẵn.*
-
-"Cả hai *cái gì* cơ?" Oliver nói.
-
-Alice giơ tấm vé dưới ngọn đèn và lật đi lật lại. Không còn gì nữa. Cô bé chép dòng chữ ấy vào sổ, dành riêng cho nó một trang, rồi bỏ tấm vé về chỗ cũ. Sau đó cô cầm chiếc áo và treo nó lên M24. Cô làm thế không phải vì nhà báo. Chỉ là nó cũng phải có chỗ mà treo, và sẽ chẳng có ai khác đến tìm cái móc ấy.
-
-![Hình 3. Móc M24, tối thứ Năm.](figs/3-coat.svg)
-
-"Ba trăm mười hai," ông giám đốc nói từ ngoài cửa. Ông bấm đốt ngón tay đếm lại một lần nữa, rồi ôm chầm lấy ông đội trưởng, người vốn không ưa chuyện ấy. "Không móc nào trống!"
-
-"Không móc nào chung," ông đội trưởng nói.
-
-"Giờ thì hai ông muốn cùng một thứ rồi," Oliver thì thầm.
-
-"Không," Alice nói. "Giờ thì ông nào cũng được cái ông ấy muốn."
+Chiếc áo của ông Loxenn vẫn treo ở chỗ cũ, và Alice dành riêng cho chiếc áo một dòng trong danh sách. Sau bức tường, dàn nhạc bắt đầu chơi. Ba giờ nữa các cánh cửa sẽ mở, và khi đó sẽ chẳng ai đưa áo để xin số. Họ sẽ đưa số để xin áo. Liệu ta có đi được từ cái móc trở về với vị khách không?
 
 ## Bí mật toán học
 
-Một hàm số $f\colon A\to B$ có thể làm vui ông đội trưởng, hoặc ông giám đốc, hoặc cả hai, hoặc chẳng ai cả. Những điều đó đều có tên.
+Ký hiệu $a'$ đọc là "a phẩy". Đó chỉ là một cái tên thứ hai, và có thể rốt cuộc $a'$ chính là $a$. Hai gạch đứng trong $|A|$ chỉ số phần tử của $A$. Như ở mục 5.3, $g\circ f$ nghĩa là: $f$ trước, $g$ sau.
 
-Hàm số là **đơn ánh** nếu không có hai vật nào có cùng một giá trị. Muốn kiểm tra, ta bắt đầu từ cuối rồi đi ngược lên:
+> **Đơn ánh.** Hàm $f:A\to B$ là đơn ánh nếu với mọi $a,a'\in A$: nếu $f(a)=f(a')$ thì $a=a'$. Để chứng minh, bắt đầu từ $f(a)=f(a')$ và đi tới $a=a'$. Để bác bỏ, đưa ra hai phần tử khác nhau có cùng giá trị.
+>
+> **Toàn ánh.** Hàm $f$ là toàn ánh nếu với mọi $b\in B$ tồn tại $a\in A$ sao cho $f(a)=b$. Để chứng minh, lấy $b$ tùy ý rồi chỉ ra một $a$ như thế. Để bác bỏ, đưa ra một $b$ không phải là giá trị của hàm.
+>
+> **Song ánh.** Hàm $f$ là song ánh nếu vừa là đơn ánh vừa là toàn ánh: với mỗi $b\in B$ có đúng một $a\in A$ sao cho $f(a)=b$.
+>
+> **Phép đếm.** Cho $A$ và $B$ hữu hạn. Nếu $f$ là đơn ánh thì $|A|\le|B|$. Nếu $f$ là toàn ánh thì $|A|\ge|B|$. Vì vậy, nếu $|A|>|B|$ thì không hàm nào từ $A$ đến $B$ là đơn ánh. Đó là nguyên lý ngăn kéo, tức nguyên lý Dirichlet.
+>
+> **Hai hàm nối nhau.** Cho $f:A\to B$ và $g:B\to C$. Nếu cả hai là đơn ánh thì $g\circ f$ cũng vậy: từ $g(f(a))=g(f(a'))$ suy ra $f(a)=f(a')$, rồi suy ra $a=a'$. Nếu cả hai là toàn ánh thì $g\circ f$ cũng vậy: với $c\in C$ có $b$ sao cho $g(b)=c$, và với $b$ ấy có $a$ sao cho $f(a)=b$.
 
-$$f(a)=f(a')\implies a=a'.$$
 
-"Nếu có hai người đến gặp tôi với cùng một cái móc," ông đội trưởng nói, "thì hai người ấy phải là một."
+## Sổ tay của Alice
 
-Hàm số là **toàn ánh** nếu mỗi phần tử của $B$ đều được chạm đến ít nhất một lần:
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Đơn ánh | Không móc nào chung | Để biết một con số chỉ thuộc về một chiếc áo |
+| "Cùng móc thì cùng áo" | Hai cái tên dẫn tới một móc | Để chứng minh bằng một đẳng thức |
+| Toàn ánh | Không móc nào trống, không răng nào sún | Để biết chỗ nào cũng có thứ đi tới |
+| Song ánh | Mỗi móc đúng một chiếc áo | Để ghép đôi các phần tử của hai tập hợp |
+| Nguyên lý ngăn kéo | Tám chiếc áo và bảy cái móc | Để chắc chắn có một cặp mà không phải đi tìm |
 
-$$\text{với mỗi }b\in B\text{ có một }a\in A\text{ sao cho }f(a)=b.$$
+## Thử nghĩ xem
 
-"Cứ chỉ cho tôi một cái móc bất kỳ," ông giám đốc nói, "tôi sẽ nói nó của ai." Còn hàm số nào được cả hai thì gọi là **song ánh**. Khi đó mỗi cái móc có đúng một người.
+1. Hãy chứng minh rằng $f(x)=3x+2$, từ tập số thực đến tập số thực, là song ánh.
+2. Xét các số nguyên từ 0 trở lên, với quy tắc: số chẵn thì chia đôi, số lẻ thì bớt một rồi chia đôi. Chẳng hạn 4 và 5 đều về 2. Quy tắc này có phải là đơn ánh không? Có phải là toàn ánh không?
+3. Năm ngón của một bàn tay đặt lên chiếc đàn xếp chỉ có bốn nút. Mỗi ngón chạm một nút. Điều gì chắc chắn, điều gì chưa chắc?
 
-| Phòng | Người | Móc | đơn ánh | toàn ánh |
-| --- | --- | --- | --- | --- |
-| dàn nhạc | 20 | 12 | không | có |
-| ca sĩ | 3 | 8 | có | không |
-| khách | 311 | 312 | có | không |
-| khách và chiếc áo nâu | 312 | 312 | có | có |
-
-Oliver không sai hẳn. Nếu hai bên có *số lượng bằng nhau*, và nếu ta đếm được đến hết, thì điều ước này kéo theo điều ước kia. Vì nếu không ai dùng chung, 312 người chiếm 312 cái móc, và chẳng còn cái nào thừa. Nhưng phải đếm cho đúng thứ cần đếm, mà cậu thì đã đếm cả một chiếc áo chẳng đi đến đâu.
-
-![Hình 4. Ở phòng thứ nhất chỉ ông đội trưởng vui, ở phòng thứ hai chỉ ông giám đốc vui, còn ở phòng thứ ba thì cả hai ông đều vui.](figs/4-both.svg)
-
-Ông đội trưởng có vui hay không là tùy mọi người đi đến đâu. Ông giám đốc có vui hay không thì còn tùy trong phòng có những cái móc nào. Vì thế, chỉ nói $x\mapsto x^2$ thôi thì chưa trả lời được. Từ $\mathbb{R}$ đến $\mathbb{R}$, nó không được điều nào: $-1$ và $1$ dùng chung một móc, còn $-5$ thì chẳng bao giờ có ai đến. Từ $[0,\infty)$ đến $[0,\infty)$, nó được cả hai. Vẫn quy tắc ấy, chỉ khác căn phòng.
-
-Và nếu ta làm hai hàm nối tiếp nhau thì điều ước vẫn giữ được. Nếu cả hai hàm đều là đơn ánh thì $g\circ f$ cũng vậy, vì ai đã tách nhau ở bước thứ nhất thì sau bước thứ hai vẫn tách nhau. Nếu cả hai đều là toàn ánh thì $g\circ f$ cũng là toàn ánh.
-
-::: {.play #two-wishes}
-![](figs/play-still.svg)
-
-**Ông đội trưởng và ông giám đốc.** Bạn có vài chiếc áo và vài cái móc, và bạn quyết định treo áo nào ở đâu. Ông đội trưởng cười nếu không có móc nào chung. Ông giám đốc cười nếu không có móc nào trống. Có bốn việc, và một việc trong số đó không thể làm được. Trên giấy, hãy vẽ những cái móc và dùng đồng xu làm áo.
+::: {.answers}
+**Lời giải.** 1. Không có giá trị chung: từ $3x+2=3y+2$ suy ra $3x=3y$, rồi $x=y$. Không có giá trị nào bị bỏ sót: với số thực $b$, lấy $x=\frac{b-2}{3}$, ta được $3x+2=(b-2)+2=b$. 2. Không phải đơn ánh, vì 4 và 5 có cùng giá trị. Là toàn ánh, vì mỗi $m$ là giá trị tại $2m$. 3. Chắc chắn có hai ngón chạm cùng một nút. Chưa chắc là hai ngón nào, và cũng chưa chắc nút nào cũng có ngón chạm: cả năm ngón có thể dồn vào một nút.
 :::
 
-## Thử tại nhà: bên nào nhiều hơn?
+## Ghi chú lịch sử
 
-Lấy một nắm đậu và một nắm que diêm, và *đừng đếm*. Đặt cạnh mỗi que diêm một hạt đậu. Không que diêm nào được hai hạt. Cuối cùng nếu thừa một que diêm thì diêm nhiều hơn. Nếu thừa một hạt đậu thì đậu nhiều hơn. Còn nếu không thừa gì cả, bạn biết hai bên bằng nhau, mà vẫn không biết là bao nhiêu. Bạn có làm được như thế với người và giày trong nhà không?
+**Ba từ trong một cuốn sách Pháp.** Các từ "injection", "surjection" và "bijection", tức đơn ánh, toàn ánh và song ánh, cùng xuất hiện ở trang 80 một cuốn sách về tập hợp in năm 1954. Tác giả là Nicolas Bourbaki, và đó là tên chung của cả một nhóm nhà toán học, phần đông là người Pháp. Trong tiếng Anh, người ta vẫn nói "one-to-one" và "onto". Năm 1959, nhà logic Robin Gandy viết trong một bài điểm sách rằng những khái niệm này rất cần có từ chuẩn, và hỏi liệu ba từ trong cuốn sách Pháp có được chấp nhận không. Chúng đã được chấp nhận, dù cách nói cũ vẫn còn. Nhưng "one-to-one" có một chỗ yếu: người thì hiểu là đơn ánh, người thì hiểu là song ánh. Các từ mới gọi tên từng điều ước một.
 
-## Câu đố
+*Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", các mục "injection" và "onto", MacTutor.*
 
-1. Ở đây mọi số đều là số nguyên. Ai vui với $f(n)=n+1$, ai vui với $f(n)=2n$, và ai vui với "một nửa của $n$, làm tròn xuống"?
-2. Một lớp có 30 bạn, và không ai ngồi chung ghế. Có ít nhất bao nhiêu chiếc ghế? Còn nếu thay vào đó là không ghế nào trống, thì có nhiều nhất bao nhiêu chiếc ghế?
-3. Một tối khác có 312 vị khách và 312 cái móc. Ông đội trưởng tìm thấy một cái móc dùng chung. Ông giám đốc có thể vui được không?
+**Ngăn kéo và chuồng bồ câu.** Ý tưởng "đồ nhiều hơn chỗ thì phải chen nhau" thường được gắn với Peter Gustav Lejeune Dirichlet và năm 1834, vì thế ta quen gọi là nguyên lý Dirichlet. Trong tiếng Đức, nguyên lý này có tên "Schubfachprinzip", nghĩa là nguyên lý ngăn kéo. Tên tiếng Anh dùng chữ "pigeonhole", vốn là lỗ chuồng bồ câu, và cũng là ô nhỏ để thư. Raphael Robinson đã dùng tên ấy trong một bài báo trình bày năm 1940, bên cạnh từ tiếng Đức. Nguyên lý nói rằng có một cặp mà không nói cặp nào, và chính nhờ thế mà hữu ích: ta có thể chắc chắn dù chưa hề đi tìm.
 
-::: answers
-**1.** Với $n+1$ thì cả hai ông đều vui. Với $2n$ thì chỉ ông đội trưởng vui, vì không ai đến $1$. Với một nửa làm tròn xuống thì chỉ ông giám đốc vui: $0$ và $1$ dùng chung số $0$, nhưng số $m$ nào cũng có ít nhất $2m$ đến. **2.** Ít nhất 30. Nhiều nhất 30. **3.** Không. Nếu hai vị khách dùng chung một móc thì chỉ còn 310 người cho 311 cái móc kia, nên ít nhất một cái phải trống.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-"Hai bên bằng nhau thì điều ước này kéo theo điều ước kia" chỉ đúng khi ta đếm được đến hết. Nếu có móc cho tất cả các số 1, 2, 3 và cứ thế mãi, và vị khách thứ $n$ đến móc $2n$, thì chẳng ai dùng chung, vậy mà cứ hai cái móc lại có một cái trống. Thứ Bảy này, Oliver sẽ cần đến đúng điều ấy. Còn một đội trưởng cứu hỏa thật thì có việc khác quan trọng hơn là đếm áo. Ông ấy xem cửa có mở ra phía ngoài hay không.
-
-## Trên bến tàu
-
-Buổi tối, hai đứa đi dọc các dãy móc một lần nữa, từ A đến M. Những chiếc áo treo im lìm. Ở tận cùng là chiếc áo nâu nhỏ, và tay áo của nó ngắn hơn tay áo của mọi chiếc khác một đoạn dài.
-
-::: verse
-| Một ông sợ móc hai người,
-| một ông sợ móc cả đời trống không.
-| Muốn cho hai vị vừa lòng:
-| mỗi đinh đúng một áo bông là xong.
-:::
-
-"Đây là áo trẻ con," Alice nói.
-
-"Trẻ con thì ai lại đi xem nhà hát một mình," Oliver nói, "rồi ngồi sau một cây cột?"
-
-Hai đứa không biết. Mà ông giám đốc cũng chẳng để cho chúng nghĩ lâu hơn. Ông chạy đến, chiếc khăn quàng bay mãi phía sau. Ngày mai là buổi tổng duyệt! Có cả khán giả! Và cuối buổi sẽ không ai phải xếp hàng trước quầy, không hề, ông vừa nghĩ ra một ý. Trong lúc hát bài cuối cùng, áo sẽ tự đến với *người*.
-
-"Cái móc thì biết rồi, đúng không nào," ông giám đốc nói. "Các cháu chỉ việc đọc ngược quy tắc lên thôi."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Từ này ở đâu ra? · Ba từ ra mắt**
-
-Người viết toán bằng tiếng Anh ngày trước nói "one-to-one" (một đối một) và "onto" (lên trên). Năm 1954, một nhóm nhà toán học Pháp cùng ký tên chung là Nicolas Bourbaki in ba từ mới ở trang 80 một cuốn sách: injection, surjection và bijection. Tiếng Việt gọi là đơn ánh, toàn ánh và song ánh. Năm năm sau, nhà logic học Robin Gandy viết bài giới thiệu cuốn sách. Gandy viết rằng rất cần có những từ chung, nhưng liệu ba từ này "có được chấp nhận không?" Có. Thật ra, một tạp chí ở Mỹ đã dùng cả ba từ ngay từ năm 1956. Từ injection thì có sớm hơn một chút: năm 1950 nó đã nằm trong một bài của Saunders Mac Lane.
-
-*Nguồn: Jeff Miller, Earliest Known Uses of Some of the Words of Mathematics (I), có trích bài giới thiệu sách của R. O. Gandy, 1959, trang 72.*
-:::
-
-::: card
-**Có thật đấy · Chữ "brakcet"**
-
-Mỗi chữ cái, mỗi ký hiệu mà máy tính hiện ra được đều có một cái tên trong Chuẩn Unicode, và không có hai ký hiệu nào trùng tên. Tên đã đặt rồi thì không bao giờ đổi nữa. Nhờ thế, một chương trình viết từ lâu vẫn tìm được đúng ký hiệu. Nhưng tên là do người đặt, mà người thì có lúc nhầm. Ký hiệu mang số FE18 tên là PRESENTATION FORM FOR VERTICAL RIGHT WHITE LENTICULAR BRAKCET. Từ cuối cùng đáng lẽ phải là "bracket", nghĩa là dấu ngoặc. Người ta đã thấy lỗi chính tả ấy, và nó sẽ ở lại đó. Ký hiệu được cho thêm một cái tên thứ hai, viết đúng, và cái tên này rồi cũng không được đổi.
-
-*Nguồn: Unicode Consortium, Character Encoding Stability Policies; Unicode Technical Note 27; NameAliases.txt.*
-:::
-
-::: links
-**Truyện sau:** 5.5, *Đường về của chiếc áo*. Áo lên đường về nhà, và quy tắc được đọc ngược lại. Rồi đến lượt những chiếc mũ.
-
-**Quay lại:** 5.2, nơi một cái móc biến hai người thành một tên gián điệp. Nếu quy tắc là đơn ánh thì chuyện ấy đã không thể xảy ra.
-
-**Bưu thiếp từ ga D5** (Lý thuyết mã): *"Alice thân mến, chúng tôi gửi các từ qua một đường dây rất xấu. Vì thế chúng tôi cho mỗi từ một cái móc, và để ý sao cho không có hai cái móc nào ở gần nhau. Những cái móc trống ở giữa là thứ quý nhất của chúng tôi. Từ nào đến nơi mà rơi vào một trong số đó, chúng tôi biết ngay là nó đã bị xóc dọc đường. Nhờ cháu nói lại với ông giám đốc. Edmund & Sons, phòng Điện tín."*
-
-**Trong Math3 Handbook:** F1, mục 5.4, các định nghĩa `def:injective`, `def:surjective` và `def:bijective`, các ví dụ `ex:fun-square-not-injective` và `ex:fun-integers-maps`, cạm bẫy `pit:fun-domain-codomain-matter`, và các mệnh đề `prop:comp-injective` và `prop:comp-surjective`.
-:::
+*Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", mục "pigeonhole principle", MacTutor.*

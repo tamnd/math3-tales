@@ -1,250 +1,173 @@
 ---
 title: A Plank Lies on Two Planks
+form: 2
+quote: "Planks may be left here. Opinions must be taken home again."
+by: "Notice at the edge of the gorge"
 ---
 
-::: riddle
-| I hold because of what I'm lying on,
-| and that holds too, and so on, down to stone.
-| Pull out one piece, and all above is gone.
-| No word of mine has ever stood alone.
+Nobody had told Oliver that the bridge was particular, so he helped. Beside the gorge lay a pile of planks, and a sentence was burnt into each of them in neat letters. He chose the longest one. THIS BRIDGE HOLDS, it said. Oliver read it, agreed with it, and pushed it out over the edge.
 
-*Chapter 3. The Bridge of Because*
+The plank thought about it. Then it tipped forward, slowly, like somebody who bows, and they heard it knock against the left wall and against the right wall for a long time.
+
+The bridge belonged to Ponver, who built it alone. He was as broad as a door, he wore an apron of sailcloth, and he kept a pencil in his beard, where other people keep crumbs. He was not angry. Every visitor begins with that plank, and he cuts a new one each Monday. He only asked what he asks of everything, even of soup: "And what does it lie on?"
+
+It had not lain on anything. It was the thing that everybody wanted to be true at the end, and Oliver had laid it first. In this gorge a plank holds if its sentence has a reason, and if it has none, no nail will help. But then what is a reason? And what does a reason lie on?
+
+## Two ways to fall
+
+Alice was more careful. She looked through the pile until she had two planks that belonged together. *The ferryman never lies, because he says so himself.* And: *We can believe what he says, because he never lies.* She pushed both of them out and leaned them against each other like two playing cards. They stood! Ponver looked at the left one and asked his question, and Alice pointed to the right one. He looked at the right one and asked his question again. She opened her mouth to answer, and the planks went down together, arm in arm.
+
+::: {.verse}
+**The Two Planks**
+
+| They leaned so close, they held so tight,
+|     They nodded like two brothers,
+| And neither had, to left or right,
+|     A foothold but the other's.
+|
+| "How do you know?" they asked Plank One.
+|     "Plank Two has told me so."
+| "And who told Two?" "Plank One, Plank One!"
+|     They met the stones below.
 :::
 
-::: sofar
-**The story so far.** The small train is on its way through the Kingdom of Why, where a gate opens only for a reason. The long green ticket has two holes. On Saturday night the train went through the second gate and stopped after one carrot, because there the rails stop. They run out over an edge, and below it is dark. Oliver pushed a pebble over with his shoe. Nobody heard it land, not that night and not on Sunday.
-:::
+This is called a **circle**. Each of the two sentences gives a reason for the other, and so there is no reason under both of them. The ferryman may be an honest man all the same. It has only not been shown here.
 
-On Monday at breakfast the pebble landed.
+![Figure 1. Three beginnings. The first plank lies on nothing, the next two lie on each other, and the last two lie on rock.](figs/01-en.svg)
 
-It was a small sound from far down, like a teaspoon in another house. They all put their cups on the table.
+So a plank must lie on *other* planks, which were there before it. But those want others under them, and these want others again. It looked as if one could never begin at all. Ponver did not explain anything. He took one step to the side. Behind him, where the edge was broken off like a loaf, the lowest planks of the bridge lay on rock.
 
-"Thirty-four hours," said Vernaxa. She had written down the departure.
+## What the rock is made of
 
-"So it's rather deep," said Oliver, in the voice of somebody who finds this interesting.
+One can ask "why?" of every answer, and a chain of reasons that has no beginning never carries anybody. So people sit down together before they build, and they agree on where to begin. In this gorge two sorts of things are rock.
 
-Then the hammering began.
+| On the rock | An example | What one may do with it |
+|---|---|---|
+| An **axiom**: a sentence that all accept without a proof | $ba=ab$, for all numbers $a$ and $b$ | Use it wherever it fits |
+| A **definition**: it says what a word or a sign means | The square of $a$ is $a$ times $a$, and it is written $a^2$ | Put the one in the place of the other, at any time |
 
-At the edge stood a man who had not been there on Sunday. He was as broad as a door, he wore an apron made of sailcloth, and in his beard, between two shavings, stuck a pencil. Beside him lay a heap of planks that was higher than the train. The gorge in front of him went from left to right as far as one could see, and the other side was so far away that the trees on it looked like parsley.
+An axiom has not been proved, and it does not pretend to be. It lies on the table where everybody can see it, so that people who quarrel at least know what they quarrel about. The rock for today is the arithmetic of school. One may add and multiply in any order. And a bracket may be multiplied out, whether it stands on the right or on the left: $a(b+c)=ab+ac$ and $(a+b)c=ac+bc$. This last one is called the **distributive law**, and Ponver says "the bracket law". A definition is more modest than an axiom. It claims nothing about the world, and only promises to use a word in one way and in no other. One can still choose it badly, for example if nothing at all fits it.
 
-"Good morning," said Alice. "We're looking for the third gate."
+## A deck with two holes
 
-"You're standing in front of it," said the man.
+After that there was work to do. The first landing of the bridge was to be a square, and its side was one beam of $3$ metres and one beam of $4$ metres, laid end to end. How many panels does it need, if each panel is a square of $1$ metre? Oliver took $3^2=9$ and $4^2=16$, added them, and carried $25$ panels down the path in five walks. He laid them out, and he was sorry to see that one could look through the landing in two places.
 
-Oliver looked. He saw the rails, three steps of them, and then air. "There's nothing there!"
+![Figure 2. The landing has 7 times 7 places. The 9 and the 16 panels fill two corners, and two rectangles of 12 places are open.](figs/02-en.svg)
 
-"That's why it's shut," said the man.
+The landing has $7^2=49$ places, and $24$ of them were open: two rectangles, each of $3$ by $4$. This was not the fault of the numbers, for the next orders on the list went the same way.
 
-He was called Ponver, and he was building the bridge. He had until Saturday evening.
+| Beams | Whole landing | The two squares | Open places |
+|---|---:|---:|---:|
+| 3 and 4 | 49 | 9 + 16 = 25 | 24 |
+| 1 and 2 | 9 | 1 + 4 = 5 | 4 |
+| 5 and 5 | 100 | 25 + 25 = 50 | 50 |
+| 10 and 1 | 121 | 100 + 1 = 101 | 20 |
 
-"And why only until then?" asked Alice.
+Alice looked at the last column. Each number in it was twice the product of the two beams: $2\cdot3\cdot4=24$, $2\cdot1\cdot2=4$, $2\cdot5\cdot5=50$, $2\cdot10\cdot1=20$. So she burnt a new sentence into a plank: *for all numbers $a$ and $b$, $(a+b)^2=a^2+2ab+b^2$.* What does it lie on? On four good rows, she said, and she laid it on them.
 
-"Because then the wind comes," said Vernaxa. "It comes up the gorge once every autumn, and it takes whatever isn't held by something. Trains too."
+It held as long as the order was one of the four. When Ponver read out the fifth order, beams of $6$ and $1$, it creaked, because nobody had looked at $6$ and $1$. One could look now, and it would fit. But there would be a sixth order, and a seventh, and the list of orders has no end. Examples are worth a lot, and without them Alice would not have known *what* to claim. But the claim says "for all", and the examples say only "four times".
 
-## The longest plank
+## Five planks
 
-Oliver does not like to stand about when something is being built. He walked round the heap and chose the longest plank. Something was written on it, as on all of them, burnt into the wood in neat letters. He carried it to the edge and pushed it out into the air, as far as it would go.
-
-Ponver took the pencil out of his beard. "What does it lie on?" he asked.
-
-"On nothing yet," said Oliver. "But it's a really good one. Look, it says *The bridge holds*."
-
-The plank thought about it for a moment. Then it tipped forward, slowly, like somebody who bows, and was gone.
-
-They heard it for a long time. It knocked against the left wall and against the right wall and against the left wall, softer and softer. Whenever one thought that it was over, it knocked once more. Ponver had taken off his cap. He put it on again only when there had been nothing for a whole minute.
-
-"That one is the last one," he said. "Everybody takes it first. I've cut it fourteen times this autumn."
-
-Alice had been watching closely. "It has to lie on something," she said. "On another plank." She looked through the heap for two that would fit each other, and she found them quickly. *The train is on time, because it leaves when the watch of the guard says so.* And: *The watch of the guard is right, because the train leaves by it and is on time.* She pushed both of them out and leaned them against each other like two playing cards.
-
-And they stood!
-
-"What does this one lie on?" asked Ponver.
-
-"On that one."
-
-"And that one?"
-
-"On this one," said Alice, and while she was saying it she knew. The two planks went down together, arm in arm, and one heard them for even longer, because there were two of them.
-
-"My watch *is* right," said Vernaxa.
-
-"Because?"
-
-"Because the train is on time." She looked at the watch, and then she held it to her ear.
-
-![Figure 1. Monday morning at the third gate. The plank that Oliver laid first is on its way down.](figs/1-edge.svg)
-
-"But then one can never begin at all!" cried Alice. "Every plank wants another one under it. And that one wants another one, and so on, all the way down, and it's thirty-four hours down there!"
-
-Ponver did not answer. He only moved one step to the side. Behind him, where the edge was broken off like the edge of a loaf, there were already three planks. They did not lie on other planks. They lay on the rock.
-
-"Oh," said Alice. "And what does the rock lie on?"
-
-"I've never asked it," said Ponver. "It was here first."
-
-## Eleven good planks
-
-The bridge was to stand on trestles, and a trestle has three legs. The wall of the gorge goes down in steps. So the second leg is always one plank longer than the first, and the third is one plank longer than the second. How far down the first one has to go, nobody could say. It was foggy down there.
-
-"The planks come from the sawmill in bundles of three," said Ponver. "If one is left over at the end, it lies about. What lies about, the wind takes. So I'm not opening a bundle before I know that the three legs come out even. For every depth."
-
-"But that can be tried out," said Oliver. "Say the first leg has one plank. Then the others have two and three, and that makes six. That's two bundles." He already had the chalk in his hand. "Two, three and four make nine. That's three bundles. Four, five and six are fifteen. It comes out!"
-
-He wrote each one on a plank, and he did it neatly. Ponver asked what they lay on. "On counting," said Oliver, and that was rock, and they held. At ten o'clock he had eleven planks. They stood along the edge, one beside the other, and each of them could have carried a horse.
-
-"Now go across," said Ponver.
-
-Oliver stood on the first one. He looked at the second one. It did not reach any further out than the first one. None of them did. They were eleven good planks, and they all stood on the near side.
-
-"I can make more," he said.
-
-"How many more?" asked the professor, who had come with the teapot. It was a real question. He wanted to know how many cups.
-
-"As many as there are depths," said Oliver, and he sat down.
-
-Here you may stop for a moment and try it yourself. There are three heaps of planks. Each has one more than the one before, and you may not know how many the first one has. Why does it come out in threes *every time*? A list will not do. It has to be a reason that does not ask about the depth.
-
-## One plank walks
-
-Alice had taken the sugar. She was building the legs beside the teapot, because she wanted to see them: four lumps, five lumps, six lumps. The professor waited politely with his cup.
-
-"This looks crooked," she said. "I don't like it." She took the top lump from the highest tower and put it on the lowest one.
-
-Then she kept her hand in the air.
-
-Five, five, five.
-
-"Oliver! They're the same!" she said. "One takes a plank from the longest leg and puts it on the shortest. The one is one too long, and the other is one too short. And then all three are like the one in the middle!"
-
-"That's with four, five and six," said Oliver. He had grown careful since ten o'clock.
-
-"I never looked if it was four," said Alice. "It's always *one* too long. And always *one* too short. The steps are made like that. The legs can be as long as they like." She held her hand over the towers so that nobody could see them. "How many are under here? I don't know. But it's three times the one in the middle. So it comes out."
-
-Oliver looked at the hand. Then he looked at his eleven planks. "One doesn't need a single number," he said.
-
-"What does it lie on?" asked Ponver.
-
-And now it took them the whole morning. It is one thing to have a hand over some sugar, and it is another thing to say it in such a way that a man like Ponver can nail it down. Whatever Alice said, he asked his one question, and then something had to be put underneath. At noon there were six planks. They had gone from the top to the bottom, but Ponver numbered them from the bottom to the top, because he had to stand on them.
+If one may not choose the numbers, one must build without knowing them. So let $a$ and $b$ be any two numbers. That is all that is given, and nobody may use anything else about them. From there they built upwards, one line after another, and at each line Ponver asked his question. Read the table from the top, and ask it with him.
 
 | Plank | What is written on it | What it lies on |
-| --- | --- | --- |
-| 1 | The legs have $n$, $n+1$ and $n+2$ planks. | rock: the gorge is like that |
-| 2 | If a plank walks from one leg to another, there are still as many planks. | rock: we have known this since school |
-| 3 | After one plank has walked, each leg has $n+1$. | 1 |
-| 4 | Together there are three times $n+1$ planks. | 2 and 3 |
-| 5 | "In bundles of three" means: three times a whole number. | rock: that is what the word means |
-| 6 | The three legs come out in bundles of three. | 4 and 5 |
+|---:|---|---|
+| 1 | $(a+b)^2=(a+b)(a+b)$ | the meaning of "square" |
+| 2 | $=a(a+b)+b(a+b)$ | plank 1, and the bracket law |
+| 3 | $=aa+ab+ba+bb$ | plank 2, and the bracket law, twice |
+| 4 | $=a^2+ab+ab+b^2$ | plank 3, and $ba=ab$, and the meaning of "square" |
+| 5 | $=a^2+2ab+b^2$ | plank 4, and the meaning of "twice" |
 
-"Number 6 is the one that I wanted to have first," said Oliver.
+With the beams $3$ and $4$ the five right sides are $7\cdot7$, then $21+28$, then $9+12+12+16$, the same once more, and $9+24+16$. Each of them is $49$. The two holes in the landing are the $ab$ and the $ba$ in plank 3.
 
-"Everybody wants that one first," said Ponver. He drove a nail through number 6 into number 4 and another one into number 5, and then he jumped on it with both feet.
+![Figure 3. What lies on what. Plank 1 lies on rock alone. Each other plank lies on the plank under it and on rock.](figs/03-en.svg)
 
-It held.
+There is something in this picture that one does not see from above. Plank 1 needs only the rock. From plank 2 on, each plank lies on *two* sorts of things. One is the line before it. The other is the piece of rock that allows the step from the old line to the new one. Whoever forgets to name the rock leaves a plank that hangs by one end.
 
-![Figure 2. On the left the sugar on Monday: one lump walks, and the towers are equal. On the right the legs, with their feet in the fog. The plank that walks does not mind how long they are.](figs/2-legs.svg)
+Oliver wanted to know if the small pieces of rock are of any use, since everybody knows them anyway. He pulled out $ba=ab$. For a moment nothing happened. Then plank 4 came down, and plank 5 came down on his foot. The first three stayed where they were. There are places in mathematics that do not have this piece of rock. In the volume about linear algebra we shall multiply whole tables of numbers, called matrices. For two of them $BA$ and $AB$ are often different, and then the formula with $2ab$ is false.
 
-"May I pull one out?" asked Oliver. "Only to see it."
+![Figure 4. The axiom ba = ab is gone. Planks 4 and 5 fall, and planks 1, 2 and 3 stay.](figs/04-en.svg)
 
-Ponver thought that this was a sensible wish. So Oliver pulled out number 2, which had looked so unimportant, and number 4 came down, and number 6 came down on his foot. Numbers 1, 3 and 5 stayed as they were. He put it back. Then he pulled out number 5, and only number 6 fell.
+What they had built is called a **proof**. It is a list of sentences that comes to an end. Each sentence is given, or it is rock, or it was proved earlier, or it follows from sentences above it. The last sentence is the one that we wanted. Oliver had begun with it in the morning.
 
-"One can see from above what a plank is good for," he said, and rubbed his foot. "One only has to take it away."
+Nobody has to believe Ponver because he is broad, or Professor Abel because he is old. A reader takes a pencil, stops at each line, and asks what it lies on. Whoever finds a line without an answer may say so, and the oldest professor must wait until it is repaired.
 
-![Figure 3. The six planks. Three lie on rock, and each of the others lies on the ones that its nails go into. If you pull out number 2, what falls?](figs/3-stack.svg)
+## What stands on the back
 
-"What you have built there has a name," said the professor. "It is called a **proof**." He looked into the sugar bowl. "And I would still like to have two lumps."
+A sentence that has a proof is a **theorem**, and from then on it can carry others, just like rock. Nobody has to climb down and check it again. On the back of each plank Ponver writes one more word. A **lemma** is a small plank that was laid because a larger one needed it. A **corollary** lies directly on a theorem and needs hardly a nail. Put $1$ in the place of $b$ in plank 5, and you have one: $(a+1)^2=a^2+2a+1$. So $21^2$ is $400+40+1=441$, and no pencil has touched $21$ times $21$. A lemma is just as true as a theorem. The words only say what a plank is for.
+
+![Figure 5. The corollary on a square of 21 by 21: a square of 20, two strips of 20, and one panel.](figs/05-en.svg)
+
+## The two banks
+
+Most claims in mathematics have the same shape: *if P, then Q*. The near bank is P, the **hypothesis**, which means what is given. The far bank is Q, the **conclusion**, which means what we want to reach. Here P was "$a$ and $b$ are numbers", and Q was the formula. At the bridge head Ponver keeps a board with four ways across. The next four tales walk over them, one after the other, and for now it is enough to look at the pictures.
+
+![Figure 6. Four ways to be sure of "if P, then Q".](figs/06-en.svg)
+
+## The road so far
+
+![Figure 7. What the day lies on: rock, what is given, and the rules of logic that lead from line to line.](figs/07-en.svg)
+
+In the evening the landing had $49$ panels and no hole, and one could dance on it. Ponver does not dance, but he hummed while he put the pencil back into his beard:
+
+::: {.verse}
+**What It Lies On**
+
+| Before you trust a plank, be bold
+| And ask it what it has for hold.
+| It names the rock, it names a friend
+| That lay there first. Go on. Descend.
+| Ask each of them, and ask once more,
+| And when you reach the canyon floor,
+| The words we chose, the rock we share,
+| Turn round and climb. The bridge is there.
+:::
+
+For the next part he needed planks in pairs, one for the left foot and one for the right. He pushed one pile to Oliver and one pile to Alice and told them to count. Oliver counted his twice, looked over to Alice, and said nothing. Alice had counted hers three times, and she did not say anything either. What had they found that neither of them wanted to talk about?
 
 ## The mathematical secret
 
-A **proof** of a statement is a finite chain of statements that ends with this statement. Each link is something that is given, or a definition, or something that has been proved before, or it follows from links that come earlier. It must be possible to ask at each link: *what does it lie on?* And there must be an answer.
+> A **proof** of a statement is a finite list of statements that ends with this statement. Each one in the list
+>
+> - is an axiom, a definition, or a theorem that has been proved before, or
+> - is a hypothesis of the statement, or
+> - follows from earlier ones in the list by a rule of logic.
+>
+> **Theorem.** For all numbers $a$ and $b$: $(a+b)^2=a^2+2ab+b^2$.
 
-There are three faults that you have seen today. The plank of Oliver lay on nothing: it was the thing that had to be shown. The planks of Alice lay on each other: that is a circle. And the eleven examples were all true, but none of them said anything about the twelfth. An example may show you *what* is true, and this is worth a lot. It does not show *that* it is true for all.
+How to read it: "statement" is the word of logic for a sentence that is true or false. The letters $a$ and $b$ stand for any two numbers, and $ab$ means $a$ times $b$. "Finite" says that the list comes to an end. The "rules of logic" are steps like this one from Chapter 1: if we have P, and we have "if P, then Q", then we have Q. For plank 4 the P is plank 3, and the rock $ba=ab$ gives "if plank 3, then plank 4".
 
-Here is a proof that you know from school, with all its nails. For all numbers $a$ and $b$
+The formula holds for negative numbers too, although no beam has a negative length. For $5$ and $-2$ the left side is $3^2=9$, and the right side is $25-20+4=9$. The picture of the landing knows only lengths. The five planks use only the rock, and the rock holds for all numbers.
 
-$$\begin{aligned}(a+b)^2&=(a+b)(a+b)&&\text{a square is a number times itself}\\&=a(a+b)+b(a+b)&&\text{multiply out}\\&=a^2+ab+ba+b^2&&\text{multiply out, twice}\\&=a^2+2ab+b^2&&\text{because }ba=ab\end{aligned}$$
+## Alice's notebook
 
-Read it with a pencil in your beard, or wherever you keep it. Cover the right side, and ask at each sign of equality why it is allowed to stand there.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Proof | Each plank lies on earlier ones | To be sure without having to believe anybody |
+| Circle | Two playing cards that go down together | To notice when a reason needs itself |
+| Axiom | The rock | To begin somewhere, in front of everybody |
+| Definition | A promise to use a word in one way | To put a meaning in the place of a word |
+| Examples | Four rows of a list without an end | To find out what to claim |
+| Theorem, lemma, corollary | The word on the back of a plank | To say what a plank is for |
+| Hypothesis and conclusion | The near bank and the far bank | To know where to start and where to arrive |
 
-With the plank that walks, the proof of the morning fits into one line. Call the middle leg $m$. Then the legs are $m-1$, $m$ and $m+1$, and
+## Think about it
 
-$$(m-1)+m+(m+1)=3m.$$
+1. Somebody pulls plank 3 out of Figure 3. Which planks fall? And what if the meaning of "square" is taken away?
+2. "In a triangle with a right angle, the other two angles make $90$ degrees together." What is the hypothesis, and what is the conclusion? The word "if" does not stand there.
+3. A guidebook says: (A) The inn is good, because many guests go there. (B) Many guests go there, because it is in this book. (C) It is in this book, because it is good. (D) The inn has seven beds, because we counted them. (E) The inn is good and has seven beds, because of A and D. Which planks hold?
 
-::: {.play #plank-yard}
-![](figs/play-still.svg)
-
-**The plank yard.** The planks lie there in a muddle. Take one, and say what it lies on: on rock, or on which of the others. When each plank lies on something, let go of the rope and see what stays up. There are two yards. In the second one there is a plank that is true and holds, and it is no use at all. On paper, write each sentence on a slip, lay each slip on the ones that it needs, and let somebody else pull one out.
+::: {.answers}
+**Answers.** 1. Without plank 3 the planks 4 and 5 fall. Without the meaning of "square" plank 1 has nothing under it, so all five fall. 2. Hypothesis: the triangle has a right angle. Conclusion: the other two angles make $90$ degrees together. One can say it as "if a triangle has a right angle, then ...". 3. Only D. The planks A, B and C lie on each other in a circle, and E lies on A. The inn may be good, but this book has not shown it.
 :::
 
-## Try it at home: down to the rock
+## History notes
 
-One person says a sentence that is true, for example that there will be no more cake today. The other one asks only one thing: "What does it lie on?" You go on until both of you agree that it is rock. "Because I say so" is not rock. In most families one is at the rock after four questions, and after five questions one goes to bed.
+**"This is impossible!"** The philosopher Thomas Hobbes was forty years old when he first looked at geometry. His friend John Aubrey tells how it happened. Euclid's *Elements* lay open in a gentleman's library, at proposition 47 of the first book, which is the theorem of Pythagoras. Hobbes read it, swore, and said: "this is impossible!" So he read the proof. It referred him back to an earlier proposition, and he read that one, and that one referred him back to another. In the end he was convinced. "This made him in love with geometry," writes Aubrey.
 
-## Puzzles
+*Source: John Aubrey, "Brief Lives", volume 1, edited by Andrew Clark, Project Gutenberg, eBook 47787.*
 
-1. A trestle with four legs, of $n$, $n+1$, $n+2$ and $n+3$ planks. Does it come out in bundles of four? Try some first, and then find a reason for all depths.
-2. A trestle with five legs, of $n$ to $n+4$ planks, and bundles of five. Which planks walk?
-3. In a guidebook there are five sentences. (A) The inn is good, because many guests go there. (B) Many guests go there, because it is in this book. (C) It is in this book, because it is good. (D) The inn has seven beds, for we have counted them. (E) It is good and has seven beds, by A and D. You let go of the rope. What stays up?
+**A theorem without its planks.** In the winter of 1896 to 1897 an expedition led by B. P. Grenfell and A. S. Hunt dug in the rubbish piles of the old town of Oxyrhynchus in Egypt. One small piece of papyrus from there has a theorem from the second book of Euclid's *Elements*, in Greek, with its drawing. A scholar has dated it to the years between 75 and 125. There is nothing of the proof on it. The proposition before it in the same book is about the square of a sum, like this tale, and a small trace of it seems to stand at the upper edge. The papyrus is now at the University of Pennsylvania.
 
-::: answers
-**1.** It never comes out. $1+2+3+4=10$, $2+3+4+5=14$, and two are left over each time. The reason: $n+(n+1)+(n+2)+(n+3)=4n+6=4(n+1)+2$. So there are $n+1$ bundles for each leg and two planks too many, however deep it is. **2.** The fifth leg gives two planks to the first, and the fourth gives one to the second. Then each has $n+2$, and together there are $5(n+2)$. **3.** Only D. The sentences A, B and C lie on each other in a circle, and E lies on A. The inn may be good all the same. Only nobody has shown it here.
-:::
-
-## Where the story is not quite true
-
-Nobody writes down all the planks. In a book on mathematics the small ones are left out, those that each reader can lay without help, and how small is small depends on the reader. This is why the same proof is one page in one book and four pages in another. Sometimes the writer thinks that a plank is small, and it is not even there. We shall come to that. And the rock is not quite as old as Ponver says. People have chosen where to begin, and they have argued about it for more than two thousand years.
-
-## On the landing
-
-In the evening the first trestle stood, and nobody could see its feet. Ponver built as fast as one gave him reasons, and today it had been six.
-
-They sat on the steps of the last coach and let their legs hang. Euclid looked down over the edge for a while and decided that it was not his affair.
-
-::: verse
-| "What does it lie on?" the carpenter said.
-| It lay on a wish, and it's gone.
-| So don't lay the plank that is best in your head,
-| but one that has something it's on.
-:::
-
-"What's that?" said Alice.
-
-On the far side of the gorge there was a light. It was as small as the head of a match. It went slowly along the edge, stopped just opposite them, and stood still for as long as it takes to drink half a cup of tea. Then it went out.
-
-![Figure 4. Monday evening. The feet of the first trestle are in the fog. On the far side somebody has a lamp.](figs/4-lamp.svg)
-
-"Who is that over there?" asked Oliver.
-
-"Somebody with a lamp," said Vernaxa.
-
-Ponver had not looked up. He was counting. "Tomorrow comes the deck," he said into his beard. "One on the left, one on the right. For that I need the planks in pairs, and there must be nothing left over." And he pushed one heap to Oliver and one heap to Alice.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · "This is impossible!"**
-
-Thomas Hobbes, the philosopher, was forty years old when he looked into a geometry book for the first time. It lay open in a gentleman's library, at the theorem of Pythagoras in the first book of Euclid. He swore, his friend John Aubrey tells us, and said: "This is impossible!" So he read the proof. It sent him back to an earlier theorem, and he read that one. That one sent him back to another. And so on, down to the beginning, until at last he was convinced. "This made him in love with geometry," writes Aubrey. Hobbes had asked at each plank what it lies on, and he had begun at the top.
-
-*Source: John Aubrey, "Brief Lives", ed. Andrew Clark, 1898, vol. 1, p. 332.*
-:::
-
-::: card
-**Go and see · A theorem without its reason**
-
-In the winter of 1896 to 1897 Bernard Grenfell and Arthur Hunt dug in the rubbish heaps of an old town on the Nile. Its name was Oxyrhynchus. Among the papers that people had thrown away there was a small piece with a theorem of Euclid and a drawing. It is one of the oldest drawings from the *Elements* that we have. A scholar has dated it to the years between 75 and 125. The theorem is on it, and the picture is on it. Of the proof there is nothing. The fragment belongs to a museum at the University of Pennsylvania, and there are photographs of it on the internet.
-
-*Source: Bill Casselman, "One of the oldest extant diagrams from Euclid", University of British Columbia.*
-:::
-
-::: links
-**Next tale:** 3.2, *Two Odd Piles*. Oliver and Alice count planks, and both of them keep something to themselves.
-
-**Look back:** 2.2, *Every Door and Some Door*. There Oliver ran to sixty doors, and then a new door was hung. Here he has eleven planks, and nobody can tell him how many depths there are.
-
-**A postcard from the station F13** (Proof Theory): *"Dear Alice, here we measure how high a proof has to climb. Ours has reached the fourth floor and asks if there is a roof. Please send rope, and no reasons, we have enough. Edmund & Sons, Ladder Branch."*
-
-**In the Math3 Handbook:** F1, section 3.1, definition `def:proof` and the warning `pit:pf-examples-not-proof`.
-:::
+*Source: Bill Casselman, "One of the oldest extant diagrams from Euclid", University of British Columbia; David E. Joyce, "Euclid's Elements", Book II, Proposition 4, Clark University.*

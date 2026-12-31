@@ -1,175 +1,172 @@
 ---
 title: First the Coat, Then the Number
+form: 2
+quote: "I did both things that I was told. I do not see why the order should be my business."
+by: "Alice, with a wet sleeve"
 ---
 
-::: sofar
-**The story so far.** On Saturday the season begins, and 312 coats must find their owners. Fovenna, who kept the cloakroom for forty-one years, has retired and has taken her system along. On Tuesday Oliver and Alice found a slip of paper in every pocket that they put their hands into. On each slip is a letter, then left or right, and then a number. *C right 5. K left 11.* And in the dark hall behind the curtain a seat folded up all by itself.
+"Your number, please!" said Oliver to the first guest on Wednesday, before anybody had touched the guest's coat. He had seen that the attendants of all great cloakrooms say this, and he wished to say it too.
+
+The guest looked at his coat, then at Oliver, and asked what number that might be. It was a fair question. A guest has no number. He has a coat, the coat gets a hook, and the hook has a number. Whoever wants the number must first go by way of the coat.
+
+Loxenn, the keeper of the cloakroom, said nothing. He took the coat, hung it up, and wrote "5" on a slip of paper. Then he looked out of the window. It had begun to rain, and in one hour a hundred and twenty people would come in with a coat **and** an umbrella each.
+
+Two steps, one after the other: that sounds like something which cannot go wrong. But does it matter which one is the first?
+
+## Two rules make one rule
+
+There were three early guests: a doctor, a baker and a painter. A first list, call it $f$, said which coat belongs to which guest. A second list, call it $g$, said on which hook each coat hangs. Alice held the two lists side by side.
+
+![Figure 1. First f, from the guests to the coats, then g, from the coats to the hooks. The long arrow below does both at once.](figs/01-en.svg)
+
+| Guest | Coat, by the rule $f$ | Hook, by the rule $g$ |
+|---|---|---|
+| doctor | black | 5 |
+| baker | green | 2 |
+| painter | striped | 4 |
+
+If one covers the middle column with a hand, there is still a list. It leads from each guest directly to a number, and it gives exactly one number, because $f$ gives exactly one coat and $g$ gives this coat exactly one hook. So two functions, one after the other, make a new function. It is called the **composition** of the two.
+
+For this the middle must fit. Each coat that $f$ hands over must be a coat which $g$ knows. If the painter had come in a tent, the first list would have said "tent", and the second list would have looked the other way.
+
+And here only one order has a sense at all. Nobody can obey "first the hook, then the coat". The second list knows coats and no guests, so it cannot be asked first, as Oliver had found out.
+
+## The rule for the long rail
+
+For the crowd there was the long rail, with 240 hooks for 120 tickets. The hooks belong together in pairs. Hooks 1 and 2 are for ticket 1, hooks 3 and 4 are for ticket 2, and so on. In each pair the coat hangs on the first hook and the umbrella on the second, so that the water runs down beside the coat.
+
+![Figure 2. The first pairs of the long rail. Ticket n has the coat on the hook before 2n and the umbrella on hook 2n.](figs/02-en.svg)
+
+"Umbrella: double the number," said Loxenn. "Coat: double it, then take one away." Ticket 3 has its umbrella on hook 6, and its coat one hook before that, on hook 5. Oliver took the umbrellas and Alice took the coats.
+
+Alice had good reasons to hurry. She thought that she could take the one away at the beginning, while the number was still small, and double afterwards. The same two steps, she thought, and less to carry in the head.
+
+| Ticket | Double, then take one away | Take one away, then double | Umbrella |
+|---:|---:|---:|---:|
+| 1 | $2-1=1$ | $0\cdot2=0$ | 2 |
+| 2 | $4-1=3$ | $1\cdot2=2$ | 4 |
+| 3 | $6-1=5$ | $2\cdot2=4$ | 6 |
+| 4 | $8-1=7$ | $3\cdot2=6$ | 8 |
+
+The coat of ticket 3 came to hook 4. There the umbrella of ticket 2 was hanging already, and it let its water run into the left pocket. The coat of ticket 4 came to hook 6, to the umbrella of ticket 3. So it went on along the rail: from ticket 2 on, each coat shared a hook with the wet umbrella of the ticket before. And with the coat of ticket 1 Alice walked up and down in front of the rail, for she was looking for hook 0. To the left of hook 1 there was a wall.
+
+![Figure 3. The wrong order. The coats of tickets 2, 3 and 4 share a hook with the umbrella of the ticket before, and for the coat of ticket 1 there is no hook.](figs/03-en.svg)
+
+::: {.verse}
+**Hook Number Nought**
+
+| "Now double it, then take one off,"
+| was what the old man said.
+| But Alice took one off at first
+| and doubled that instead.
+
+| Umbrella one dripped on coat two,
+| and two dripped on coat three.
+| And coat one looked for number nought,
+| a hook that could not be.
 :::
 
-The seat had been Euclid. He had slept on it, he had got up, and so it had folded.
+Oliver did not laugh, since it was not his sleeve. He wrote the two ways down for a ticket $n$ and found the place where they part. If one doubles first, one gets $2n$, and then one is taken away: $2n-1$. If one takes the one away first, one gets $n-1$, and then the whole of this is doubled, the missing one too. Now two are missing: $2(n-1)=2n-2$. So Alice was always one hook too far to the left, for each ticket, and she had not made a single mistake in her sums.
 
-It was the fifth seat to the right of the aisle, in the third row. On its back was a small brass plate, and on the plate was *C 5*. When Alice held up the slip next to it on Wednesday morning, she did not have to say anything.
+## The cat makes it clear
 
-"They aren't hooks," said Oliver. "They're *seats*."
+While they hung the coats up again, the cat Euclid went for a walk. In front of the door was a puddle, and on a chair lay a velvet cape. He lay down on the cape, slept a little, and then walked through the puddle. The cape stayed dry. A little later he did it the other way round: he walked through the puddle, and then he lay down on the cape.
 
-The hall has thirteen rows, from A to M. In the middle goes the aisle, and on each side of it there are twelve seats, and one counts from the aisle outwards. Whoever has been going to the opera for years has the same seat for years. Fovenna had put the seat into each pocket. A coat could go to Loxenn, or to the moon, and one would still know where its owner sits.
+![Figure 4. Two steps in two orders. Cape, then puddle: the cape is dry. Puddle, then cape: the cape is wet.](figs/04-en.svg)
 
-![Figure 1. Wednesday morning in the hall. Euclid shows them C right 5.](figs/1-hall.svg)
+He had done the same two things both times, and one could see from the cape in which order. One counterexample is enough, so the sentence "the order never matters" is false.
 
-"Then we're finished!" said Oliver. "The people come and say their seat."
+For some pairs it does not matter. "Add 2" and "add 3" can change places, because both orders add 5. With another pair one has to look again.
 
-"And on which hook does the seat hang?" asked Alice.
+In a shop the order can cost money. A thing costs 100 coins, and one has a discount of 20 percent and a voucher for 10 coins.
 
-## The line on the wall
+| Order | First step | Second step |
+|---|---|---|
+| discount, then voucher | $100-20=80$ | $80-10=70$ |
+| voucher, then discount | $100-10=90$ | $90-18=72$ |
 
-Rail C had to be for row C, that much they found out alone. There are thirteen rails and thirteen rows. But on a rail there is no left and no right, only the numbers from 1 to 24.
+In the second order the discount is only 20 percent of 90, and this is 18. Both bills are correct, each for its own rule. Whoever writes a program or a contract must say which step is the first.
 
-They looked for half the morning. They looked under the counter and in the lamp, and in the end they found it where one looks last, because one has it before one's eyes all day. It was on the wall next to rail A. The painters had gone over it in June with yellow paint, and it had come through again. It was written in pencil, in small upright letters.
+There is a sign for "one after the other", a small ring. If $f$ comes first and $g$ second, one writes $g\circ f$ and reads "g after f". The first step stands on the right, and that looks as if somebody had put it the wrong way round. But look at the two lists of the evening. The hook of the doctor is $g(f(\text{doctor}))=g(\text{black})=5$. The rule $f$ stands closest to the doctor, so it is asked first and hands its answer to $g$. One reads such a line from the inside to the outside.
 
-*Twice. On the left, one less.*
+For the long rail let $d$ be the rule "double" and $s$ the rule "take one away". Then Loxenn's rule is $s\circ d$, and for ticket 3 it gives $s(d(3))=s(6)=5$. Alice had used $d\circ s$.
 
-"Is that all?" said Oliver.
+## Three steps and one that does nothing
 
-"She did say that it was simple," said the professor. He had to go to the stage then, because the singer wanted to know whether one can faint on a high C.
+Professor Abel came in out of the rain, held out ticket 3, and saw the lists. From him to his ticket was one step, "double" was the second, and "take one away" was the third. He wanted to know whether they would join the first two steps or the last two.
 
-They shared the work. Alice took the coats of the left side, 156 of them, and Oliver took those of the right side. For the right side the rule was short: twice. C right 5 goes to hook C10. Alice had more to do. She took the first slip, *K left 11*. On the left, one less, that is 10. Twice, that is 20. She hung the coat on K20, and it hung there very nicely.
+Alice joined the first two into one rule. It led from the professor to 6 at once, and then from 6 to 5. Oliver joined the last two. He went from the professor to 3, and then from 3 to 5 at once. Both came to hook 5, for the road was the same, with the same three steps in the same order. Brackets only say which two steps are joined first. So one may leave them out and write $s\circ d\circ p$, where $p$ is the first step.
 
-She was quick. After an hour she had hung up all but thirteen of her coats. These thirteen lay on the counter. They all belonged to seat 1 on the left, one from each row, and something was the matter with them. One less than 1 is 0, and twice 0 is 0. She had been along all the rails with the lantern, but there was no hook 0. "Perhaps they painted over it," she said.
+There is also a step that does nothing. In summer, when the opera is closed, the rule of the cloakroom is "each thing stays where it is". This is the **identity**. It is for functions what adding 0 is for numbers. One needs it to say that a thing came back unchanged: a guest hands in his coat and gets the same coat again, so the two steps together are the identity.
 
-Then Oliver came with his half. He wanted to hang *K right 10* on hook K20. There was a coat there already. On K18 there was a coat too, and on K16. He went from rail to rail with a hundred and fifty-five coats on a trolley, and on each rail only one of his hooks was free, the very last one.
+## The way back
 
-"You're on my hooks," said Oliver.
+Which guests have coats on hooks 5, 6 or 7? Walk back, and undo the last step first. Before one was taken away, the numbers were 6, 7 or 8. Before they were doubled, they were 3 or 4, and for 7 there is nothing, because no ticket number doubled gives 7.
 
-"I did what it says!" said Alice. "Everything that it says!"
+![Figure 5. The way back from the hooks 5, 6 and 7 to the tickets 3 and 4. The last step is undone first.](figs/05-en.svg)
 
-And she had. Look at the line on the wall once more, and at what she did with seat 11, and with seat 1. She left nothing out and she put nothing in. What went wrong?
+## The road so far
 
-## Snow and a brush
+![Figure 6. From two lists to one rule, and what the order does.](figs/06-en.svg)
 
-While they were standing there, there was a crash behind the stage.
+::: {.verse}
+**The Puddle and the Cape**
 
-The snow at the opera is made of flour. There is a flat tray of it by the stage door, for the third act, and next to it, across the way, there is a round brush as high as a cat, which turns when one pulls a cord. The actors hold their shoes against it before they go home. The second violin was just pulling the cord. And Euclid had seen a mouse.
+| The cape at first, the puddle next:
+| the velvet cape stays dry.
+| The puddle first, and then the cape:
+| the paw prints tell you why.
 
-He shot through under the brush, he jumped, and he landed in the tray. When he came out at the other end, he was white. He was a white cat with two green eyes, and he looked as if somebody had said something unkind to him. He went straight across the counter, over the thirteen coats, and on each of them he left four white paws.
+| The rule that stands beside the n
+| is always first to go.
+| You may put brackets where you like.
+| The order matters, though.
+:::
 
-"But he's been under the brush!" cried the second violin. "I saw it myself! That's what it's *for!*"
-
-"Yes," said Oliver. "Before."
-
-He stood quite still. Then he picked up the cat, carried him at arm's length round to the other side, and let him run back. Now the tray came first and the brush after it. It was the same tray and the same brush. Euclid ran through, and he came out black, with a parting down the middle.
-
-![Figure 2. The same cat, the same flour and the same brush, twice.](figs/2-euclid.svg)
-
-"He did both, each time," said Oliver slowly. "First the flour and then the brush: black. First the brush and then the flour: white. Nothing is left out. It's only the other way round." He turned to the wall. "What does it say *first?*"
-
-"Twice," read Alice. And after a moment, very quietly: "Oh."
-
-First twice, then one less. K left 11 is 22 and then 21. And left 1 is 2 and then 1. There had never been a hook 0. There was hook 1, the first on each rail, and she had been looking past it with the lantern the whole time.
-
-"How many of them are wrong now?" asked Oliver.
-
-She did not want to work it out, but it worked itself out. Doubled and then one less, or one less and then doubled: that made one hook's difference, for each of them. "All of them," said Alice. "All hundred and fifty-six. And each of them only by one."
-
-![Figure 3. The rule of the wall, and what Alice made of it.](figs/3-orders.svg)
-
-It took until the evening. The hooks on a rail have two sides, and now one could see why. The odd hooks look to the left and the even ones to the right, and where two people sit side by side with only the aisle between them, their coats hang back to back, on 1 and 2. The paw prints came out of twelve of the coats. On the thirteenth they are still there today, if one knows where to look.
+At ten o'clock all coats hung on the right hooks, and those that had been wet were nearly dry. Oliver walked along the rail and looked for a hook with two coats, but he found none. Was that luck on this evening? Or can one know, before anybody comes, that two tickets never get the same hook?
 
 ## The mathematical secret
 
-If the result of one function is what a second one begins with, one can do them one after the other. For $f\colon A\to B$ and $g\colon B\to C$ the **composition** is the function
+The line $f:A\to B$ says that $f$ sends each element of $A$ to one element of $B$. The set $f^{-1}(T)$ is the preimage of $T$: all elements that $f$ sends into $T$.
 
-$$g\circ f\colon A\to C,\qquad (g\circ f)(a)=g(f(a)).$$
+> **Composition.** Let $f:A\to B$ and $g:B\to C$ be functions. The composition $g\circ f:A\to C$ is the function with $(g\circ f)(a)=g(f(a))$ for each $a\in A$. First $f$ is used, then $g$.
+>
+> **Order.** In general $g\circ f$ and $f\circ g$ are different functions, and often only one of them exists. One counterexample shows it: for $d(n)=2n$ and $s(n)=n-1$ on the whole numbers, $(s\circ d)(1)=1$ and $(d\circ s)(1)=0$.
+>
+> **Brackets.** For $f:A\to B$, $g:B\to C$ and $h:C\to D$ we have $h\circ(g\circ f)=(h\circ g)\circ f$. Proof: at each $a\in A$ both sides have the value $h(g(f(a)))$, and two functions with the same domain, the same codomain and the same values are equal.
+>
+> **Identity.** The identity of $A$ is the function $\mathrm{id}_A:A\to A$ with $\mathrm{id}_A(a)=a$. For $f:A\to B$ we have $f\circ\mathrm{id}_A=f=\mathrm{id}_B\circ f$.
+>
+> **Preimages go backwards.** For $T\subseteq C$ we have $(g\circ f)^{-1}(T)=f^{-1}(g^{-1}(T))$.
 
-One says "$g$ after $f$". The $f$ is on the right, and still it comes first, because it is nearest to the $a$. "Then it's written the wrong way round," said Oliver, when the professor put it on the back of a poster. "Yes," said the professor. "One gets used to it. Not quite, but nearly."
+The last line is the walk back from hooks 5, 6 and 7. The last step was $s$, so it is asked first: $s^{-1}(\{5,6,7\})=\{6,7,8\}$. Then $d$ is asked: $d^{-1}(\{6,7,8\})=\{3,4\}$. These are the two tickets.
 
-With coats: let $s$ take each coat to the seat on its slip, and let $h$ take each seat to its hook. Then $h\circ s$ takes each coat to its hook. First the coat, then the number. The other way round there is nothing at all, for $s$ wants a coat, and $h$ would hand it a hook.
+## Alice's notebook
 
-With numbers both ways often exist, and they need not agree. Let $d(k)=2k$ and $m(k)=k-1$. On the wall it says $m\circ d$. Alice did $d\circ m$:
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Composition $g\circ f$ | Guest, coat, hook, with a hand over the coat | To make one rule from two |
+| The middle must fit | The painter in a tent | To see if two rules can be joined |
+| Order | A wet cat on a velvet cape | To ask which step is the first |
+| Brackets do not matter | From the professor to 5, in two ways | To split a long rule where it is convenient |
+| Identity | The cloakroom in summer | To say "nothing has changed" |
 
-| Seat $k$ on the left | 1 | 2 | 6 | 12 |
-| --- | --- | --- | --- | --- |
-| first twice, then one less: $2k-1$ | 1 | 3 | 11 | 23 |
-| first one less, then twice: $2(k-1)$ | 0 | 2 | 10 | 22 |
+## Think about it
 
-So in general $g\circ f\neq f\circ g$. What does not matter is the brackets. With three steps,
+1. The rule $t$ multiplies by 3 and the rule $u$ adds 2. Calculate $(u\circ t)(1)$ and $(t\circ u)(1)$. Is there a number for which both orders give the same?
+2. A function sends each child to its mother, and another one sends each person to the year of birth. In which order can one join them, and what does the result tell?
+3. Break the rule $x\mapsto\sqrt{x^2+1}$ into three steps and put them in order. Which step is undone first if one walks back?
 
-$$h\circ(g\circ f)=(h\circ g)\circ f,$$
-
-for both sides give $h(g(f(a)))$. Euclid can rest before the last station or after the first one. He only must not take them in another order.
-
-And there is one step that one can put in anywhere without anybody noticing: doing nothing. It is called the **identity**, $\operatorname{id}(a)=a$, and $f\circ\operatorname{id}_A=f=\operatorname{id}_B\circ f$. Oliver had it the whole time. On the right side one doubles, and then comes the step for which there is nothing written on the wall.
-
-::: {.play #two-machines}
-![](figs/play-still.svg)
-
-**One machine after the other.** A number goes in on the left. You put the machines in a row, and at the end the number must be the one that the director wants. There are four wishes, and one of them cannot be granted. On paper, write each machine on a slip, and change the order of the slips until it comes out right.
+::: {.answers}
+**Answers.** 1. $(u\circ t)(1)=3+2=5$ and $(t\circ u)(1)=3\cdot3=9$. No. In the first order one gets $3x+2$, in the second $3(x+2)=3x+6$, and this is always 4 more. 2. First the mother, then the year: the result is the year in which the mother of the child was born. The other order has no sense, since a year has no mother. 3. First square, then add 1, then take the square root. If one walks back, the square root is undone first, because it was the last step.
 :::
 
-## Try it at home: the folded sheet
+## History notes
 
-You need a sheet of paper, a pair of scissors and a pencil. Do these two things: *fold the sheet in half* and *cut off one corner* (not one on the fold). First do it in this order, and unfold the sheet. Then take a new sheet and do it in the other order. How many corners are missing now? Then look for two things in the kitchen which one can do in either order, and nobody can taste it.
+**Programs like garden hoses.** On 11 October 1964 Doug McIlroy of Bell Laboratories wrote a memo about computer programs. "We should have some ways of connecting programs like garden hose," it says, so that one can screw in another segment when it becomes necessary to treat the data in another way. Dennis Ritchie later kept the page on the wall of his office, held by a magnet. The idea came to life in the system Unix as the "pipe": the result of one program flows directly into the next one. A line with three programs and two pipes is a composition, and there too the segments must fit and the order matters.
 
-## Puzzles
+*Source: D. M. Ritchie, "Prophetic Petroglyphs", Bell Labs, with a picture of the page of 1964.*
 
-1. Let $f(x)=x+3$ and $g(x)=2x$. What are $(g\circ f)(4)$ and $(f\circ g)(4)$? What are $g\circ f$ and $f\circ g$ as formulas?
-2. Somebody writes $(x+1)^2=x^2+1$. Which two steps have they exchanged? Try it with $x=3$. Is there a number for which it is right by accident?
-3. In a family there is the function *mother of*. What is *mother of* after *mother of*? And is *mother of* after *father of* the same as *father of* after *mother of*?
+**An arrow from about 1940.** The notation $f(x)$ was used by Euler as early as 1734. The arrow in $f:A\to B$ is about two hundred years younger. Saunders Mac Lane wrote in 1971 that it appeared in topology in about 1940, probably first in papers or lectures of Witold Hurewicz. It soon took the place of an occasional notation, $f(X)\subset Y$. Mac Lane remarked that a notation, the arrow, had led to a concept, the category, a theory in which composition is the main thing. With arrows one can see at once if the middle fits: the tip of the first must stand where the second begins.
 
-::: answers
-**1.** $14$ and $11$. $(g\circ f)(x)=2(x+3)=2x+6$, and $(f\circ g)(x)=2x+3$. **2.** On the left one first adds 1 and then squares, on the right it is the other way round. For $x=3$ this gives $16$ and $10$. It is right only for $x=0$, where both give 1. **3.** The mother of the mother is one grandmother. The mother of the father is the other grandmother, and the father of the mother is a grandfather. So the two are not the same.
-:::
-
-## Where the story is not quite true
-
-Not all steps are as touchy as the flour and the brush. Whether you first double and then multiply by three, or the other way round, you get the same. One has to look each time. And a real cat would have gone round the tray, and the brush, and the second violin.
-
-## On the landing
-
-At ten in the evening the rails looked like a rail should look: a coat on each hook, row after row, on both sides. Oliver walked along with the lantern and counted. Rail A, rail B, and so on, and at the very back rail M.
-
-::: verse
-| First into the flour, then under the brush:
-| he's black as before, and there's no need to rush.
-| But first through the brush and then into the flour:
-| you'll be cleaning your trousers for more than an hour.
-:::
-
-"Finished?" asked the director from the door.
-
-"Almost," said Oliver.
-
-There was one hook without a coat. It was M24, right at the end, in the corner. That would have been no trouble at all, for there was also a coat without a hook. It lay on the counter, all alone. It was small and brown, and one of its pockets had been mended with a different thread.
-
-"Then hang it there," said the director, "and good night."
-
-"But there's no slip in it," said Alice.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · Like a garden hose**
-
-On 11 October 1964 Doug McIlroy of Bell Labs in America wrote down on one page what mattered most. The first point was: "We should have some ways of connecting programs like garden hose". Whoever needs another step should be able to screw in another piece. Some years later the system Unix got its pipes, and they do just that: what comes out of one program runs straight into the next. Dennis Ritchie, one of the two who began Unix, kept the page on the wall of his office, held by a magnet. McIlroy, he says, came very near to using his power as a manager to get the pipes.
-
-*Source: Dennis Ritchie, "Prophetic Petroglyphs", Bell Labs.*
-:::
-
-::: card
-**How it happened · The arrow is young**
-
-Euler wrote $f(x)$ in 1734. For the arrow in $f\colon X\to Y$ people had to wait another two hundred years. According to Saunders Mac Lane it came up in topology about 1940, probably in papers or lectures of Witold Hurewicz. Before that some wrote $f(X)\subset Y$. The arrow spread fast. With it one can draw functions, one after the other, like stations on a line, and see at a glance which of them can be joined. Mac Lane says that here a way of writing led to a new idea: from the arrows came the theory of categories.
-
-*Source: Saunders Mac Lane, Categories for the Working Mathematician, 1971, p. 29, quoted in Jeff Miller, Earliest Uses of Function Symbols.*
-:::
-
-::: links
-**Next tale:** 5.4, *No Hook Shared, No Hook Empty*. Two people want something, and it sounds the same.
-
-**Look back:** 5.1, where a coat was put back on the hill and got a second hook. There the trouble was two answers for one coat. Here it is two steps for one answer.
-
-**A postcard from the station F6** (Category Theory): *"Dear Oliver, here we no longer ask what is inside the things. We look only at the arrows, and at which of them fit together. It is very quiet. Yesterday somebody put up an arrow that does nothing, and we were all quite moved. Edmund & Sons, Arrow Department."*
-
-**In the Math3 Handbook:** F1, section 5.3, the definitions `def:composition` and `def:fun-identity`, the examples `ex:fun-compose-formulas` and `ex:fun-composite-machine`, and the proposition `prop:fun-comp-assoc`.
-:::
+*Source: J. Miller, "Earliest Uses of Function Symbols", MacTutor History of Mathematics, which quotes S. Mac Lane, "Categories for the Working Mathematician", 1971.*

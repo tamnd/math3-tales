@@ -1,312 +1,228 @@
 ---
 title: Chiếc đinh còn thiếu
+form: 2
+quote: "Đinh cong xin bỏ lại vào hộp. Đừng đóng lại vào cầu."
+by: "Nắp hộp đinh của bác Ponver"
 ---
 
-::: sofar
-**Chuyện đã qua.** Cây cầu của ông Ponver đã bắc từ vách đá này sang vách đá kia. Hôm thứ Sáu, tấm ván số 40 nứt, và cả túi đinh rơi xuống vực. Bốn tấm cuối được giữ bằng đinh tháo từ giường của Oliver. Hôm nay là thứ Bảy. Chiều tối gió sẽ đến, và tấm ván nào không có gì giữ thì gió mang đi. Đoàn tàu vẫn đứng ở bờ bên này. Trong vách đá bờ bên kia có một ô cửa sổ nhỏ, và tấm bìa treo ở đó ghi rằng tám giờ thì mở cửa.
+Ở ô cửa nhỏ của trạm thu phí, không ai chào buổi sáng. Người thư ký cầm tờ giấy, đọc, rồi trả lại kèm một câu thật ngắn. Tờ giấy của Oliver quay về khi cậu còn đang cúi chào. Câu ấy là "không được".
+
+Đó là chứng minh hay nhất của hai bạn, cái chứng minh của ngày thứ ba: nếu bình phương của một số nguyên chẵn thì số nguyên ấy chẵn. Oliver đã chép lại bằng nét chữ đẹp nhất của mình và buộc thêm một dải ruy băng. Trong đó chỉ có ba tấm ván. Alice đã đi qua ba tấm ấy, bác Ponver cũng đã đi qua.
+
+Sau tấm thứ nhất có một vết bút chì nhỏ.
+
+| Tấm | Câu | Trả lời |
+|---:|---|---|
+| 1 | Cho $n$ là số nguyên không chẵn. Khi đó $n$ lẻ | không được |
+| 2 | Khi đó $n^2$ lẻ, theo 3.2 | chưa đọc |
+| 3 | Vậy $n^2$ không chẵn | chưa đọc |
+
+Một số đã không chẵn thì ngoài lẻ ra còn có thể là gì nữa? Người thư ký thấy thiếu cái gì?
+
+![Hình 1. Ô cửa nhỏ có song sắt. Tờ giấy đi vào, rồi quay ra kèm một câu ngắn.](figs/01-vi.svg)
+
+## Điều ai cũng biết
+
+Oliver sửa tờ giấy. Buổi sáng hôm ấy cậu thử bốn lần.
+
+| Cái mới trên tờ giấy | Trả lời |
+|---|---|
+| Tấm thứ nhất, viết to gấp đôi | không được |
+| "Điều này ai cũng biết" | không được |
+| "Giáo sư Abel cũng nghĩ thế" | không được |
+| Một chiếc bánh quy | không được |
+
+Chiếc bánh quy cũng quay về. Người thư ký không khó tính. Anh ta chỉ làm một việc. Trong phòng có một cái tủ nhiều ngăn kéo, và trong các ngăn kéo là những định nghĩa, những quy tắc, cùng mọi định lý mà anh ta đã có lần kiểm tra. Với mỗi câu, người thư ký xem nó có phải là điều đã cho không, có nằm trong ngăn kéo nào không, hay có suy ra được từ những câu trước nhờ một quy tắc không. Nếu có thì đọc tiếp câu sau. Nếu không thì dừng và nói "không được".
+
+Một chứng minh được viết đầy đủ đến mức từng bước kiểm tra được như vậy gọi là **chứng minh hình thức**. Trong thế giới của chúng ta, người thư ký là một chương trình máy tính. Có vài chương trình như thế, và chương trình trong cuốn sách này tên là **Lean**.
+
+::: {.verse}
+**Ô cửa nhỏ**
+
+| Nộp tờ giấy đẹp mực xanh,
+| Thưa: "Ai cũng biết, rành rành từ lâu."
+| Tìm từng ngăn kéo, lắc đầu:
+| "Điều ai cũng biết nằm đâu trong này?"
+| Bánh quy tôi biếu tận tay,
+| Vết chì vẫn nhắc: "Câu này vì sao?"
 :::
 
-Đúng tám giờ, ô cửa sổ hé ra bằng một bàn tay.
+## Hai từ tưởng là một
 
-Nó to bằng cái khay trà, có song sắt, và sau song sắt là một cái chao đèn màu xanh. Dưới chao đèn có hai bàn tay thò ra từ ống tay áo xám. Oliver nhận ra ngay.
+Trong lúc Oliver đi tìm một cây bút to hơn, Alice làm việc mà lúc nào cũng làm được: cô viết rõ các từ có nghĩa là gì. Cả hai định nghĩa cô đã có từ 3.2.
 
-"Sao họ đến được đây?" cậu hỏi.
+*$n$ không chẵn* nghĩa là: **không có** số nguyên $k$ nào mà $n=2k$.
 
-"Vì hôm nay là thứ Bảy," cô Vernaxa nói. Cô kẹp một tờ mẫu dưới nách. "*Cầu được mở cho tàu qua khi cả cây cầu đã được đọc hết và bên dưới có một chữ Có.*" Cô lật tờ mẫu lại. Mặt sau chẳng có gì.
+*$n$ lẻ* nghĩa là: **có** một số nguyên $j$ mà $n=2j+1$.
 
-Trong đêm, họ đã chép lại cây cầu, chép hết, vào mặt sau những tờ hóa đơn của ông Ponver. Alice viết, còn Oliver lấy mứt dán các tờ lại với nhau. Mỗi tấm ván một dòng, và cạnh mỗi dòng ghi rõ nó nằm trên cái gì. Cả thảy thành một cuộn to bằng cánh tay. Alice rất hài lòng. Có một dòng, cô còn dừng lại và nghĩ ra được một điều đang thiếu. *Thừa một, vậy nó không chẵn*, tấm ván ghi thế, và cô viết thêm bằng chữ nhỏ: *vì nếu không thì 1 sẽ là hai lần một số nguyên.*
+Câu đầu nói rằng một thứ đang thiếu. Câu sau nói rằng một thứ đang có. Làm sao đi từ câu này sang câu kia?
 
-"Chẳng ai để ý đâu," lúc ấy Oliver nói.
+| Số | Hai lần một số nguyên? | Hai lần một số nguyên cộng một? |
+|---:|---|---|
+| $6$ | $6=2\cdot3$ | không |
+| $7$ | không | $7=2\cdot3+1$ |
+| $-5$ | không | $-5=2\cdot(-3)+1$ |
+| $\tfrac12$ | không | không |
 
-"Em để ý," Alice nói.
+Hàng cuối cho thấy chỗ khó. Số $\tfrac12$ không chẵn, mà cũng không lẻ. Vậy chỉ riêng "không chẵn" thì chưa dẫn đến "lẻ". Phải dùng đến việc $n$ là số nguyên, và phải biết một điều về số nguyên: *mỗi số nguyên đều chẵn hoặc lẻ.* Đó là câu ở ngã rẽ trong 3.5, rằng không có loại thứ ba. Hôm dựng cầu từ bờ bên kia, hai bạn đã dùng câu ấy mà chẳng nói gì. Một câu nhỏ bị thiếu như thế, ta sẽ gọi là một **chiếc đinh**, vì nó giữ hai tấm ván lại với nhau.
 
-Hai bàn tay nắm lấy đầu cuộn giấy và kéo vào. Một ngón tay bắt đầu đi.
+![Hình 2. Từ "không chẵn" có hai cánh cửa đi ra. Với số nguyên, câu ở ngã rẽ đóng một cánh lại.](figs/02-vi.svg)
 
-## Ngón tay
+Bây giờ bác Ponver cũng nhớ ra. Ngày thứ ba bác đã dừng ở đúng chỗ này, bút chì giơ lên. Bác định nói một điều gì đó, rồi thì đến giờ ăn súp.
 
-Nó đi hết dòng thứ nhất rồi dừng. "Có," ô cửa sổ nói. Nó đi hết dòng thứ hai, rồi quay lại dòng thứ nhất. "Có."
+Chính chiếc đinh ấy thì nằm trên cái gì? Khi chia một số nguyên cho $2$, số dư là $0$ hoặc $1$. Trường hợp đầu thì số ấy chẵn, trường hợp sau thì số ấy lẻ. Vì sao số dư lại như thế thì đến Chương 8 mới chứng minh, còn từ giờ đến đó ta tạm tin. Người thư ký thì không cần tin. Chiếc đinh ấy đã nằm trong một ngăn kéo, cùng với chứng minh của nó.
 
-Nó không vội. Chín giờ mà vẫn còn là thứ Hai. Ông Ponver đứng cạnh ô cửa sổ, mũ cầm tay, và cứ mỗi tiếng có ông lại gật đầu, như người ta gật đầu chào người quen ở bên kia đường. Mười rưỡi, ngón tay đến thứ Ba, đến hai chồng ván lẻ. Có. Có. Euclid nằm trên bậu cửa, đưa mũi theo ngón tay.
+Alice viết thêm câu còn thiếu vào tờ giấy. Người thư ký đọc tấm 1, đọc chiếc đinh, đọc tấm 2, rồi nói "không được".
 
-Ở phía tây, vệt vàng đã rộng bằng cái khăn quàng. Cỏ ở mép vực vẫn đứng thẳng. Nhưng thỉnh thoảng có một ngọn tự dưng cúi xuống rồi lại đứng lên.
+Lần này vết chì nằm sau tấm 3. *Vậy $n^2$ không chẵn.* Hai bạn biết rằng $n^2$ lẻ. Nhưng ai bảo một số lẻ thì không thể đồng thời chẵn? Lại là một điều ai cũng biết. Chiếc đinh này thì đã có sẵn. Đó là câu của vị khách nhỏ ở 3.4, và bác Ponver vẫn còn để trong túi. Alice bèn viết thêm cả câu đó.
 
-"Trưa là mình qua xong," Oliver nói.
+| Câu | Nội dung | Nằm trên |
+|---:|---|---|
+| 1 | $n$ là số nguyên và không chẵn | chỗ bắt đầu |
+| 2 | Mỗi số nguyên đều chẵn hoặc lẻ | chiếc đinh từ 3.5 |
+| 3 | $n$ lẻ | câu 1 và câu 2 |
+| 4 | $n^2$ lẻ | câu 3 và 3.2 |
+| 5 | Không số nguyên nào vừa chẵn vừa lẻ | chiếc đinh từ 3.4 |
+| 6 | $n^2$ không chẵn | câu 4 và câu 5 |
 
-Ngón tay đến thứ Tư. *Nếu $n$ nhân $n$ chẵn thì $n$ chẵn.* Nó đi qua các dòng bên dưới, cho tới dòng cuối. Nó dừng. Nó đi ngược lên, rồi lại đi xuống.
+"Được," người thư ký nói.
 
-"Không," ô cửa sổ nói.
+Giọng anh ta y hệt như khi nói "không được". Oliver vẫn đưa cho anh ta chiếc bánh quy.
 
-![Hình 1. Thứ Bảy, mười một giờ mười lăm. Cuộn giấy đã vào đến thứ Tư, và đang quay trở ra.](figs/1-roll.svg)
+## Nét chữ của người thư ký
 
-## Ai cũng tin
+Ở ô cửa này người ta không viết bằng tiếng Việt. Đây là một trang mà người thư ký nhận. Trang ấy nói rằng tổng của hai số nguyên lẻ là số chẵn, tức là chứng minh đầu tiên của Alice và Oliver ở 3.2.
 
-Tất cả cùng nói một lúc.
+```lean
+example : ∀ m n : ℤ, Odd m → Odd n → Even (m + n) := by
+  intro m n hm hn
+  rcases hm with ⟨k, hk⟩
+  rcases hn with ⟨j, hj⟩
+  exact ⟨k + j + 1, by omega⟩
+```
 
-"Nhưng đường ray đang *nằm* trên đó mà!" Oliver kêu. "Từ hôm thứ Tư! Đóng đinh vào khe rồi! *Có* cái khe thật!" Cậu đẩy một mẩu giấy qua khe hẹp: *Có 14 hàng. Tôi đếm rồi.* Không. Cậu lấy mẩu khác: *Tôi đếm hai lần rồi.* Không. Còn chuyện cậu từng đếm ra mười lăm, và một lần đếm cả con mèo, thì cậu không ghi.
+Bạn không cần tự viết được trang này. Nhưng bạn đọc được, vì bạn đã biết chứng minh. Ta đếm các hàng từ chữ `example`. Hàng đầu là điều cần chứng minh: với mọi $m$ và $n$ trong các số nguyên `ℤ`, nếu $m$ lẻ và $n$ lẻ thì $m+n$ chẵn. Sau chữ `by` là chứng minh.
 
-"Cháu đã nhảy lên nó rồi," cậu nói qua song sắt. "Ai cũng nhảy rồi. Cả *con mèo* cũng nhảy rồi."
+| Từ | Nói theo lời của ta |
+|---|---|
+| `intro` | Cho $m$ và $n$ là số nguyên. Gọi hai điều "$m$ lẻ" và "$n$ lẻ" là `hm` và `hn` |
+| `rcases hm` | Vì $m$ lẻ nên có một số $k$ mà $m=2k+1$. Gọi điều này là `hk` |
+| `rcases hn` | Cũng vậy với $n$, bằng một chữ cái thứ hai là $j$ |
+| `exact` | Đây là vật chứng, $k+j+1$. Phần tính toán do người phụ việc `omega` kiểm tra |
 
-Hai bàn tay đặt lên nhau và chờ.
+Trong khi ta viết, lúc nào Lean cũng cho xem hai danh sách: những gì đã có, và điều còn phải chứng minh. Trước điều thứ hai có dấu `⊢`. Đó chính là bờ bên này và bờ bên kia, và sau mỗi hàng thì khoảng trống lại hẹp đi.
 
-"Thế là nó sai à?" ông Ponver hỏi. Dưới bộ râu, mặt ông tái đi. Vì trên tấm ván thứ Tư là sàn của cây kim, là đường ray, và cả thanh chống của thứ Năm nữa.
+![Hình 3. Cái đã có và cái cần có: sau hàng đầu, sau hàng thứ tư, và lúc kết thúc.](figs/03-vi.svg)
 
-"*Không* đâu có nghĩa là sai ạ," Alice nói. "Nó nghĩa là mình chưa chứng tỏ được." Cô biết điều ấy từ thị trấn của những cánh cửa. Biết thế cũng chẳng đỡ gì. Chính cô đã đóng tấm ván này, trong cái giỏ, và cả tuần cô chưa làm được việc gì hay hơn. "Chứng minh ấy tốt mà," cô nói. "Giáo sư còn đặt tên cho nó."
+Còn đây là chứng minh có những chiếc đinh.
 
-Họ nhìn giáo sư. Ông đang cầm mẩu giấy chỉ có mỗi một chữ, và đọc nó như đọc một bức thư dài.
+```lean
+example (n : ℤ) (h : Even (n ^ 2)) : Even n := by
+  by_contra hn
+  rw [Int.not_even_iff_odd] at hn
+  have h2 : Odd (n ^ 2) := hn.pow
+  rw [← Int.not_even_iff_odd] at h2
+  exact h2 h
+```
 
-"Là tôi thì tôi đã cho qua," ông nói. "Hôm thứ Tư tôi *đã* cho qua. Lúc ấy tôi cầm đèn."
+Hàng đầu cho ta điều `h`, "$n^2$ chẵn". Còn `Int.not_even_iff_odd` là tên của một ngăn kéo, trong đó có câu: *một số nguyên không chẵn khi và chỉ khi nó lẻ.*
 
-Một luồng gió trườn lên qua mép vực. Chưa phải là gió thật. Nó chỉ nhấc cái nắp bình cà phê, ngó vào trong, rồi đậy lại.
+| Hàng | Chữ | Nói theo lời của ta |
+|---:|---|---|
+| 2 | `by_contra hn` | Giả sử $n$ không chẵn. Vị khách này tên là `hn` |
+| 3 | `rw [...] at hn` | Viết lại `hn` nhờ câu trong ngăn kéo. Giờ nó nói "$n$ lẻ": chiếc đinh thứ nhất |
+| 4 | `have h2 ... := hn.pow` | Vậy ta có điều mới `h2`, "$n^2$ lẻ", vì lũy thừa của số lẻ là số lẻ |
+| 5 | `rw [← ...] at h2` | Vẫn ngăn kéo ấy, đọc theo chiều ngược lại. Giờ `h2` nói "$n^2$ không chẵn": chiếc đinh thứ hai |
+| 6 | `exact h2 h` | `h2` mâu thuẫn với `h`, và khách phải ra về |
 
-"Đưa em cuộn giấy," Alice nói.
+Đó chính là những tấm ván trên tờ giấy. Chỉ có đoạn cuối là mới: câu "$n^2$ không chẵn" được đặt bên cạnh điều đã cho `h`, nên trang này là một chứng minh phản chứng. Nếu bỏ hàng thứ ba đi thì người thư ký nói "không được". Chúng tôi đã thử.
 
-Đây là thứ Tư, từng dòng một. Không dòng nào có lỗi, vậy mà ô cửa sổ đã nói không, và nó sẽ không nói vì sao. Đâu đó trong này có một chỗ không có gì đỡ bên dưới. Bạn hãy đọc như một người hôm ấy không có mặt, và tìm ra chỗ đó trước Alice.
+![Hình 4. Hai chiếc đinh nằm trong cùng một ngăn kéo. Một chiếc đóng từ phía trước, chiếc kia đóng từ phía sau.](figs/04-vi.svg)
 
-> 1. *Giả sử $n$ không chẵn.* Ta bắt đầu ở đấy, từ bờ bên kia.
-> 2. *Khi ấy $n=2k+1$, với một số nguyên $k$.* Từ 1.
-> 3. *Khi ấy $n\cdot n=2(2k^2+2k)+1$.* Từ 2, nhân ra.
-> 4. *Thừa một, vậy $n\cdot n$ không chẵn.* Từ 3, vì nếu không thì 1 sẽ là hai lần một số nguyên.
-> 5. *Vậy nếu $n\cdot n$ chẵn thì $n$ chẵn.* Từ 1 đến 4, đọc từ phía trên.
+## Một chữ "được" chẳng để làm gì
 
-## Chỗ mà người ta không nói gì
+Thế rồi Oliver đâm ra bạo dạn. Cậu nộp một định lý của riêng mình: *nếu một số nguyên vừa chẵn vừa lẻ thì nó bằng $1000$.* Người thư ký nói "được".
 
-Họ ngồi xuống mặt cầu, cuộn giấy vắt ngang đầu gối. Ông Ponver ngồi đối diện. "Bác hỏi nhé," ông nói. "Lần nào bác cũng hỏi. Bốn."
+Oliver muốn đem đóng khung. Nhưng câu ấy là một cây cầu mà không ai bước lên được. Không có số nguyên nào vừa chẵn vừa lẻ, nên lời hứa chẳng bao giờ phải thực hiện, và theo Chương 1 thì nó đúng. Nó đúng y như câu "mọi con voi trong cái cốc rỗng này đều màu xanh".
 
-"Nằm trên ba ạ," Alice nói. "Và trên số một. Cái đó cháu nghĩ ra hồi đêm."
+![Hình 5. Một cây cầu tốt, có chứng minh, và không có ai đi qua nó được.](figs/05-vi.svg)
 
-"Ba?"
+Người thư ký đã kiểm tra chứng minh. Còn câu ấy có nói đúng điều Oliver muốn nói hay không thì anh ta không biết được. Phải có người đọc hàng đầu và nghĩ về nó, và đó là việc của con người. Hai chữ "không được" cũng phải hiểu cho đúng.
 
-"Nằm trên hai. Là phép nhân ạ." Oliver lấy ngón tay tính lại ngay trên ván. "Đúng rồi."
+| Trả lời | Nghĩa là | Không có nghĩa là |
+|---|---|---|
+| được | mỗi bước của chứng minh này đều có lý do | câu ấy nói đúng điều bạn muốn nói |
+| không được | tờ giấy này chưa phải là chứng minh | câu ấy sai |
 
-"Hai. Nó nằm trên cái gì?"
+Câu về bình phương chẵn thì hôm thứ ba đã đúng rồi, và chứng minh cũ cũng chẳng gian dối gì. Khi người viết cho người đọc, có thể bỏ qua một chiếc đinh mà người đọc tự đóng vào được. Người thư ký chỉ hỏi xem chiếc đinh ấy có thật hay không. Phần lớn các lần là có. Thỉnh thoảng người ta tìm nó rất lâu, và ô cửa này được dựng lên chính vì những lần như thế.
 
-"Trên một ạ," Alice nói.
+## Con đường đã đi
 
-"Nằm thế nào?"
+![Hình 6. Chứng minh của ngày thứ ba với hai chiếc đinh. Cả hai đều nằm trên đá.](figs/06-vi.svg)
 
-"Thì, không chẵn thì là lẻ. Mà *lẻ* nghĩa là..." Cô ngừng lại.
+Tờ giấy có chữ "được" được treo trong trạm thu phí, và bác Ponver đóng tờ có chữ "không được" ngay bên cạnh. Bên dưới bác khắc nung mấy câu vào gỗ:
 
-"*Lẻ* nghĩa là gì?" ông Ponver hỏi.
+::: {.verse}
+**Chiếc đinh**
 
-Họ đi ngược về thứ Ba, đến những tấm ván thấp nhất, nơi hai chữ ấy nằm trên đá. *Chẵn nghĩa là: mấy cặp. Lẻ nghĩa là: mấy cặp, và thêm một.* Oliver đọc to hai lần.
+| Ván tốt, dây cũng bền,
+| Không câu nào nói sai.
+| Chúng tôi cùng bước lên,
+| Hát vang suốt nhịp dài.
+|
+| Nhìn xuống, chẳng thấy đinh:
+| Chỗ ấy còn để trống.
+| Cái đinh trong đầu mình,
+| Chưa ai đem ra đóng.
+:::
 
-"Trong này chẳng có chữ *không* nào cả," cậu nói. "Xưa nay anh cứ tưởng *lẻ* là nói gọn của *không chẵn*."
-
-"Em cũng thế," Alice nói. "Em nói ra rồi mà. Em bảo: *Nó không chẵn, vậy nó lẻ.* Em còn nói to nữa. Thế mà em không viết vào." Cô quay sang ông Ponver. "Mà bác cũng không hỏi."
-
-"Có chứ," ông Ponver nói. "Bác nói *Ưm*." Ông nhìn hai bàn tay mình. "Bác đang ngậm sợi dây."
-
-"Thế thì có thể có ai đó đứng ở giữa," Oliver chậm rãi nói. "Không ở đây mà cũng không ở kia. Như ông khách với tách trà ấy."
-
-"Nhưng có ai đứng đấy đâu!" Alice nói. "Làm gì có..." Cô đưa tay bịt miệng. Rồi cô bỏ tay ra. "Anh Oliver. Hôm qua anh nung chữ gì? Lúc anh giậm chân tại chỗ ấy?"
-
-Cậu đã bật dậy. "*Số nguyên nào cũng chẵn hoặc lẻ!*"
-
-![Hình 2. Đá của thứ Ba và tấm ván của thứ Sáu. Đá nói chữ *lẻ* nghĩa là gì. Nó không nói rằng chẳng có loại số thứ ba.](figs/2-gap.svg)
-
-"Khoan," ông Ponver nói. "Tấm ván thứ Sáu nằm trên cái gì? Nếu nó nằm trên tấm thứ Tư thì hôm thứ Hai hai cháu đã gặp chuyện ấy rồi đấy."
-
-Họ xem lại. Nó nằm trên nghĩa của hai chữ ấy, ngoài ra không nằm trên gì nữa. Thứ Sáu chưa bao giờ cần đến thứ Tư. Luồn nó xuống dưới được.
-
-"Thế là mình vẫn *có* nó," Oliver nói. "Có từ hôm qua đến giờ. Chỉ là nó nằm ở chỗ khác."
-
-## Số 40
-
-Alice viết nó vào cuộn giấy, chen giữa dòng thứ nhất và dòng thứ hai, chữ nhỏ như người ta phải viết khi đã không chừa chỗ.
-
-> 1½. *Số nguyên nào cũng chẵn hoặc lẻ (thứ Sáu). Theo dòng 1 thì nó không chẵn. Vậy $n$ lẻ.*
-
-"Thế còn trên cầu?" cô Vernaxa hỏi. "Vì bây giờ trên giấy có một chiếc đinh. Mà trên cầu thì không."
-
-Chẳng ai nghĩ đến chuyện đó. Alice trèo vào giỏ. Lần này ông Ponver buộc dây vào cột cần trục, quấn hai vòng, và để miệng rảnh. Cô xuống dưới sàn của cây kim, và ở đó không còn yên tĩnh nữa. Gió ngân nga ở mép các tấm ván, như người ta thổi vào miệng chai. Cô giơ đèn soi tấm ván thứ nhất của thứ Tư, rồi tấm thứ hai. Hai tấm nằm khít lên nhau y như hôm đầu. Và ở giữa có một lỗ đinh, tròn trịa, sạch sẽ, cô thọc vừa ngón tay út.
-
-"Trong này không có gì cả!" cô gọi lên.
-
-"Thế nó giữ được bằng cái gì?" Oliver gọi xuống.
-
-Cô nghĩ một lát. "Bằng việc ai cũng chắc chắn," cô gọi.
-
-"Em cần một chiếc đinh!"
-
-Phía trên im lặng. Rồi cô nghe họ lộn túi ra. Một cái nút chai. Nửa củ cà rốt. Một cái còi thiếc, nhưng cái ấy còn phải dùng. Giường thì hết đinh, còn cái túi thì vẫn đang rơi.
-
-Oliver để tay trong túi quần và giữ chặt một thứ. Đó là một miếng thiếc nhỏ có số $40$, và xuyên qua mép nó là một chiếc đinh, vẫn thẳng tắp, vì nó chưa phải giữ cái gì lâu hơn một cú nhảy.
-
-Cậu lấy răng gỡ chiếc đinh ra khỏi miếng thiếc. Miếng thiếc cậu cất lại vào túi, còn chiếc đinh cậu đặt lên cái xẻng xúc than, rồi họ thả dây đưa xuống cho cô.
-
-"Nó nằm trên cái gì?" ông Ponver gọi từ trên. Tiếng ông vang lại.
-
-"Trên *thứ Sáu!*" Alice hét lên, và gõ búa.
-
-![Hình 3. Dưới cây kim, bốn rưỡi chiều. Chiếc đinh của tấm ván số 40 vừa khít.](figs/3-nail.svg)
-
-## Có
-
-Ngón tay đi hết dòng 1. "Có." Nó đi hết cái dòng chen vào, rồi rẽ sang phải, chỗ thứ Sáu còn cuộn lại, nó mở thứ Sáu ra, đọc, đọc cả tảng đá dưới thứ Sáu, rồi quay về. Gió lật đầu cuộn giấy. Cô Vernaxa phải lấy chân giữ.
-
-"Có," ô cửa sổ nói.
-
-Rồi mọi việc nhanh hẳn. Hai, có. Ba, có. Bốn, có. Năm. Thứ Năm, vốn nằm trên thứ Tư, có. Ngã ba, có, có, và có. Bốn tấm ván của chiều thứ Sáu, từng tấm một: có, có, có, có. Bàn tay với lấy con dấu.
-
-Nó không nói rằng cây cầu đẹp. Nó nói có, y như nó đã nói lúc tám giờ năm phút, rồi kéo cửa sổ xuống, vì đã sáu giờ.
-
-"Đi thôi!" cô Vernaxa nói.
-
-Đoàn tàu đã đốt lò từ trưa. Nó ra cầu chậm bằng bước chân, ông Ponver đi trước, đi giật lùi, hai tay dang rộng, như người ta dắt con bò qua bậc cửa. Trụ cầu thứ nhất đỡ lấy nó mà không nói một lời. Cây kim đỡ. Thanh chống đỡ, cái thanh mà chưa ai nói được nó dài bao nhiêu. Trên những tấm ván ngắn, nằm thành từng cặp, nghe được tiếng bánh xe đếm: *hai, hai, hai*. Rồi đến bốn tấm cuối, ở đó Oliver đi bộ cạnh đầu máy, và chỉ đặt chân vào chỗ nào có chiếc đinh từ giường của cậu.
-
-Khi toa cuối cùng đã đứng trên cỏ thì gió đến.
-
-Nó dâng lên từ lòng vực như thể có ai vừa rút một cái nút. Nó luồn qua các trụ cầu từ bên dưới, sờ dọc từng tấm ván, hết tấm này đến tấm khác, tìm một tấm không nằm trên gì cả. Nó lay. Nó thử tấm thứ Tư rất lâu. Ông Ponver đứng ở mép vực, ôm mũ trước ngực, đầu nghiêng một bên. Công việc của cả tuần đang hát.
-
-Không có gì rơi.
+Đó là truyện cuối cùng của tuần này, nhưng chưa phải là buổi tối cuối cùng. Bác Ponver cầm đèn, mở cửa xưởng. Giữa xưởng có một cây cầu nhỏ xếp bằng que diêm, trong đó có đủ các tấm ván của một chứng minh. Bác bảo mỗi người được rút đúng một mảnh. Muốn cho đổ nhiều nhất thì bạn rút mảnh nào?
 
 ## Bí mật toán học
 
-Cái còn thiếu hôm thứ Bảy gọi là một **lỗ hổng**. Lỗ hổng không phải là một câu sai. Dòng nào của thứ Tư cũng đúng, và câu cuối cũng đúng. Nhưng chứng minh không phải là một danh sách những dòng đúng. Từ dòng này sang dòng sau phải có một bước mà ai cũng kiểm tra được, kể cả người chưa tin câu cuối. Đây là thứ Tư với đủ đinh.
+> **Cái đã thiếu.** Với mỗi số nguyên $n$: $n$ không chẵn khi và chỉ khi $n$ lẻ.
+>
+> **Người thư ký kiểm tra cái gì.** Chứng minh hình thức là một danh sách các bước viết bằng một ngôn ngữ cố định. Một chương trình như Lean chỉ nhận nó nếu mỗi bước suy ra được, theo các quy tắc, từ giả thiết, từ định nghĩa và từ những gì đã chứng minh trước đó.
 
-**Nếu $n^2$ chẵn thì $n$ chẵn.** Giả sử $n$ không chẵn. *Số nguyên nào cũng chẵn hoặc lẻ*, nên $n$ lẻ, và $n=2k+1$. Khi ấy
+Cách đọc: câu thứ nhất là hai câu, như mọi khi có "khi và chỉ khi". "Không chẵn thì lẻ" nói rằng không có loại thứ ba. "Lẻ thì không chẵn" nói rằng không số nguyên nào thuộc cả hai loại. Mỗi câu cần một chứng minh riêng.
 
-$$n^2=2(2k^2+2k)+1,$$
-
-nên $n^2$ lẻ. *Không số nguyên nào vừa chẵn vừa lẻ*, vì từ $2a=2b+1$ sẽ suy ra $1=2(a-b)$. Vậy $n^2$ không chẵn.
-
-Hai câu in nghiêng là một cặp, và rất dễ lẫn với nhau. Câu thứ nhất dẫn từ "không chẵn" sang "lẻ", câu thứ hai dẫn từ "lẻ" sang "không chẵn". Đêm trước Alice đã nghĩ ra câu thứ hai. Chuyện vẫn hay như thế: người ta tìm được một lỗ hổng, hài lòng, rồi đi ngang qua lỗ hổng kia.
-
-Người thư ký là hình ảnh của **Lean**, một chương trình kiểm tra chứng minh. Ở đó, sáng thứ Tư trông như thế này. `Even n` và `Odd n` là hai chữ nằm trên đá, chẵn và lẻ, `¬` là *không*, và sau `exact` là thứ ta đem nộp.
+Truyện trước cũng viết vừa một trang cho người thư ký. `¬` nghĩa là "không", `ℕ` là các số tự nhiên $0,1,2,3$ và tiếp theo nữa, còn `Nat.Prime` nghĩa là "là số nguyên tố".
 
 ```lean
-example (n : ℤ)
-    (hn : ¬ Even n) :
-    Odd n := by
-  exact hn
+example : ¬ ∀ n : ℕ, Nat.Prime (n ^ 2 + n + 41) := by
+  intro h
+  have h40 := h 40
+  norm_num at h40
 ```
 
-Nói bằng lời: đây là một lý do `hn` rằng $n$ không chẵn. Tôi muốn có rằng $n$ lẻ. Xin nộp: `hn`. Lean nói không, và nói như thế này:
+Kho ngăn kéo mà Lean dùng ở đây tên là Mathlib. Cả ba trang đều lấy từ cẩm nang Math 3.0, cuốn giáo trình đi cùng với những truyện này, và chúng tôi đã đưa chúng qua Lean thêm một lần nữa.
 
-> *Type mismatch* `hn` *has type* `¬Even n` *but is expected to have type* `Odd n`
+## Sổ tay của Alice
 
-Đó là bước nhảy của Alice, đúng từng chữ. Cô có trong tay một cái "không chẵn", mà người ta lại hỏi cô một cái "lẻ". Còn đây là cả tấm ván, với chiếc đinh của nó:
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Chứng minh hình thức | Người thư ký có ngăn kéo mà không có ý kiến | Để từng bước đều được kiểm tra |
+| Chiếc đinh còn thiếu | "Không chẵn" và "lẻ", ở giữa có khe hở | Tìm những bước ai cũng làm mà không ai viết |
+| Viết rõ nghĩa của từ | Cái gì đang thiếu, cái gì đang có | Xem hai từ có thật sự nói cùng một điều không |
+| Điều cần chứng minh và điều đã có | Bờ bên kia và bờ bên này | Biết còn phải làm gì |
+| Chữ "được" chẳng để làm gì | Cây cầu không ai bước lên được | Nhớ tự mình đọc điều được chứng minh |
 
-```lean
-theorem wednesday (n : ℤ)
-    (h : Even (n * n)) :
-    Even n := by
-  by_contra hn
-  have f := Int.even_or_odd n
-  rcases f with e | o
-  · exact hn e
-  · have q := o.mul o
-    rw [← Int.not_even_iff_odd] at q
-    exact q h
-```
+## Thử nghĩ xem
 
-Bạn đọc nó như đọc một cây cầu là được, không cần biết viết.
+1. Một tờ giấy ghi: "$x^2=9$. Vậy $x=3$." Người thư ký đặt vết chì ở đâu? Phải thêm gì vào tờ giấy để bước ấy đúng?
+2. Có người viết: "Nếu $n$ là một số và không dương thì $n$ âm." Thiếu chiếc đinh nào? Hãy tìm trường hợp mà người viết đã quên.
+3. Hãy đọc trang về số $40$. Hàng nào là bước chân của Oliver lên tấm ván?
 
-| trong Lean | trên cầu |
-| --- | --- |
-| `by_contra hn` | Giả sử $n$ không chẵn. Gọi điều này là `hn` |
-| `have f := ...` | Tấm ván thứ Sáu: $n$ chẵn hoặc lẻ |
-| `rcases f with e \| o` | ngã ba: bên trái $n$ chẵn, bên phải $n$ lẻ |
-| `exact hn e` | trái: vừa chẵn vừa không chẵn, vậy không ai đứng ở đây được |
-| `have q := o.mul o` | phải: lẻ nhân lẻ là lẻ, cái khay bánh của thứ Ba |
-| `rw [...] at q` | lẻ cũng là không chẵn |
-| `exact q h` | nhưng $n\cdot n$ chẵn, điều đó đã cho. Ở đây cũng không ai đứng được |
-
-Đọc xong, Lean không nói gì. Đó là tiếng có của nó. Nó kiểm tra điều được viết ra, chứ không kiểm tra xem đó có phải là câu bạn định nói hay không. Và nó không tìm ra chiếc đinh. Việc ấy Alice phải làm.
-
-::: {.play #nail-hole}
-![](figs/play-still.svg)
-
-**Cái lỗ ở đâu?** Trước ô cửa sổ có sáu tờ giấy. Chọn cái lỗ giữa hai dòng, chọn một mẩu giấy, rồi nộp. Người thư ký biết tính toán và chỉ nói *Có* hoặc *Không*. Nếu bí, hãy hỏi ông Ponver, ông sẽ chỉ vào một dòng. Có một tờ không có lỗ nào, và có một tờ thì không chiếc đinh nào cứu được. Nếu chơi trên giấy, hãy viết một chứng minh, bỏ đi một lý do, rồi để những người khác tìm.
+::: {.answers}
+**Lời giải.** 1. Sau câu "vậy $x=3$". Từ $x^2=9$ chỉ suy ra được $x=3$ hoặc $x=-3$. Nếu tờ giấy ghi thêm rằng $x$ dương thì bước ấy đúng. 2. Thiếu câu nói rằng không có loại thứ ba, mà ở đây câu ấy sai: $0$ không dương và cũng không âm. Chiếc đinh này không rèn được. Phải sửa chính điều cần chứng minh, ví dụ thành "âm hoặc bằng $0$". 3. `have h40 := h 40`. Vị khách `h` nói rằng mọi số ấy đều nguyên tố, và ở đây khách bị hỏi về số $40$. Ở hàng cuối, người phụ việc `norm_num` tính ra $1681$, thấy rằng nó không nguyên tố, và khách bị bác bỏ.
 :::
 
-## Thử tại nhà: một cốc nước
+## Ghi chú lịch sử
 
-Một người làm thư ký và đứng trong bếp. Người kia nói phải làm gì để lấy một cốc nước, và người thư ký chỉ làm đúng điều được nói, không làm gì khác. *Rót nước vào cốc.* Cốc nào? Nó còn ở trong tủ. Tủ đã mở chưa? Hãy đếm xem bạn đã bỏ qua bao nhiêu bước vì ai mà chẳng biết. Rồi đổi vai.
+**Chiếc đinh còn thiếu của Euclid.** Trong Quyển VII của bộ *Cơ sở*, định nghĩa thứ bảy nói số lẻ là gì: là số không chia được thành hai phần bằng nhau, *hoặc* là số hơn kém một số chẵn đúng một đơn vị. Đó là hai cách mô tả, còn việc chúng cùng chỉ những số như nhau thì ở đó không được chứng minh. David Joyce nhận xét điều này trong bản in của ông. Ông nói thêm rằng một mệnh đề về sau, IX.22, có dùng bước ấy, và mệnh đề này cùng nhiều mệnh đề dựa vào nó chưa được chứng minh trọn vẹn chừng nào khe hở chưa được lấp. Đó chính là chiếc đinh trong truyện này.
 
-## Câu đố
+*Nguồn: David E. Joyce, "Euclid's Elements", phần dẫn giải cho Định nghĩa VII.7 và Mệnh đề IX.22, Đại học Clark.*
 
-1. Có người viết: *Cho $x^2=4x$. Vậy $x=4$.* Người thư ký nói không. Bước nào đã không được viết ra? Và có chiếc đinh nào cho cái lỗ này không?
-2. Trong chứng minh Lean dài, ở dòng `exact hn e`: tại đó ta có những gì trong tay, và vì sao thế là đủ?
-3. Đây là một chứng minh rằng $n^2+n$ luôn chẵn. *Nếu $n$ chẵn thì $n^2$ và $n$ đều chẵn, và tổng cũng thế. Nếu $n$ lẻ thì $n^2$ và $n$ đều lẻ, mà tổng hai số lẻ là chẵn.* Hãy viết ra mọi tấm ván mà chứng minh này nằm trên. Có bốn tấm, và một trong số đó không có mặt ở dòng nào.
+**Người thư ký cho một chứng minh rất dài.** Xếp những quả cầu bằng nhau thế nào cho khít nhất? Năm 1998, Samuel Ferguson và Thomas Hales có một chứng minh rằng cách xếp của người bán hoa quả là tốt nhất. Các nhà phản biện thấy nó khó kiểm tra đến mức mãi năm 2006 nó mới được in đầy đủ, mà vẫn không kèm theo sự xác nhận trọn vẹn của họ. Năm 2003, Hales công bố một dự án để từng bước được kiểm tra bằng những chương trình cùng loại với người thư ký. Bản báo cáo về công việc đã hoàn thành ra mắt vào tháng 1 năm 2015. Phần khó nhất cần khoảng $5000$ giờ máy tính.
 
-::: answers
-**1.** Người ấy đã chia cho $x$. Muốn thế phải có chiếc đinh "$x$ khác 0", mà chiếc đinh ấy không có, vì $x=0$ cũng thỏa mãn $x^2=4x$. Cái lỗ này không lấp được, và câu ấy sai. **2.** Ta có `e`, rằng $n$ chẵn, và `hn`, rằng $n$ không chẵn. Hai điều ấy mâu thuẫn với nhau, nên con đường này đóng lại. **3.** Chẵn nhân chẵn là chẵn và lẻ nhân lẻ là lẻ, đó là một tấm cho các bình phương, cái khay bánh của thứ Ba. Chẵn cộng chẵn là chẵn. Lẻ cộng lẻ là chẵn, hai chồng ván. Và tấm không có mặt ở dòng nào: số nguyên nào cũng chẵn hoặc lẻ.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Cây cầu thật không đứng vững nhờ có ai chứng minh. Nó đứng vững vì có người đã tính, đã đo, rồi lấy gấp đôi số gỗ. Và người ta cũng không viết chứng minh như viết cuộn giấy ấy. Nếu chiếc đinh nào cũng viết ra thì chẳng ai đọc đến cuối, nên người ta bỏ bớt những gì mà người đọc tự điền được. Thế là được phép. Nhưng khi có người hỏi thì phải điền vào được. Với Lean thì *bắt buộc* phải điền, nên một chứng minh trong Lean thường dài hơn nhiều so với chứng minh trong sách.
-
-## Trên bến tàu
-
-Cô Vernaxa rút tấm vé dài màu xanh trong áo khoác ra và bấm cái lỗ thứ ba.
-
-"Vì người thư ký nói có ạ?" Alice hỏi.
-
-"Vì ta đang ở bờ bên kia," cô Vernaxa nói.
-
-Ngọn đèn đứng trong cỏ, sau ngọn đèn là một cái xe, và trước cái xe là một con ngựa đang sổ mũi. Một người đánh xe đi quanh đống ván thừa, tấm 41, tấm 44 và những gì còn lại, và gõ gõ vào chúng.
-
-"Chúng có nứt không?" người đánh xe hỏi.
-
-"Tiếc là có ạ," Oliver nói. "Tấm này nứt thành bốn mươi ba thanh. Bằng nhau hết."
-
-"*May* là có," người đánh xe nói. "Tôi đóng thùng. Không thì lại phải cưa." Con ngựa nhìn đống ván và thở dài. Người đánh xe lấy một nửa. "Từ hôm thứ Hai, tối nào tôi cũng đứng đây chờ sang. Tôi làm cho một ngôi nhà. Chín tầng, chật đến tận nóc, mà một tuần nữa phải trống không. Tất cả vào hộp. Sáu giờ thứ Bảy thì chủ mới đến." Người đánh xe nhìn vào hai bàn tay Alice, rồi hai bàn tay Oliver. "Hai cháu có quen ai biết xếp đồ không?"
-
-Ông Ponver không nghe. Ông đã úp một cái xô ở mép vực và ngồi lên đó, khoác chăn, như người ta ngồi nghe hòa nhạc. Đây là cái đêm mà vì nó ông đã xây cầu. Gió thổi, cây cầu ngân nga, và không có gì rơi, và không có gì rơi. Oliver ngồi với ông, Alice cũng ngồi.
-
-Một giờ sáng thì họ nghe thấy. Nó vọng lên từ rất sâu, và rất nhỏ. *Tóc.*
-
-Ông Ponver bỏ mũ xuống.
-
-"Đấy là số 40," Oliver nói.
-
-Họ lắng nghe thêm một lúc. Rồi đinh cũng tới. Nghe như tiếng mưa.
-
-::: verse
-| Ai ai cũng biết cả rồi,
-| nên không ai nói một lời nào ra.
-| Ngón tay đi dọc, đi qua,
-| dừng đây, quay lại, vẫn là dừng đây.
-:::
-
-Trong toa cuối, đèn vẫn sáng. Giáo sư ngồi ở bàn, trước mặt là mẩu giấy của ô cửa sổ, trên đó có một chữ.
-
-"Vì ông giận ạ?" Alice hỏi.
-
-"Không," giáo sư nói. "Ông đã đọc chứng minh này nhiều lần đến nỗi không còn đọc dòng ấy nữa." Ông cất mẩu giấy vào ngăn kéo, để ngay phía trước, chỗ ông sẽ nhìn thấy. "Ngủ ngon nhé. Ông Ponver muốn xin lại cái chăn đấy."
-
-"Bác ấy đang giữ ấm cho cái xô," Oliver ngáp, rồi nằm xuống sàn bên cạnh giường mình.
-
-![Hình 4. Đêm thứ Bảy, mười một giờ. Không có gì rơi.](figs/4-wind.svg)
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có người đã nhầm · Chiếc đinh mà Euclid bỏ sót**
-
-Trong quyển chín bộ *Cơ sở* của Euclid, mệnh đề 22 nói rằng cộng một số chẵn các số lẻ thì được tổng chẵn. Euclid lấy bớt một ở mỗi số, và khi ấy phần còn lại của số nào cũng chẵn. Đó là bước đi từ "lẻ" sang "chẵn và thêm một". Bước ấy được nhắc đến trong một định nghĩa ở quyển bảy, nhưng không được chứng minh ở đâu cả. David Joyce, người đã đưa cả mười ba quyển lên mạng kèm chú giải, viết rằng chừng nào lỗ hổng chưa được lấp thì mệnh đề này và nhiều mệnh đề dựa vào nó vẫn chưa có căn cứ. Câu ấy đúng, và lỗ hổng lấp được. Bộ sách đã hơn hai nghìn tuổi, mà người ta vẫn hỏi nó nằm trên cái gì.
-
-*Nguồn: David E. Joyce, "Euclid's Elements", quyển IX, mệnh đề 22, Clark University.*
-:::
-
-::: card
-**Hôm nay vẫn dùng · Hai mươi hai tác giả và hai chương trình**
-
-Xếp những quả cầu thế nào cho khít nhất? Kepler tin rằng cứ xếp như ở quầy hoa quả. Năm 1998, Thomas Hales công bố một chứng minh, với rất nhiều phần tính bằng máy. Chứng minh được in năm 2006, nhưng những người phản biện đã không xác nhận được trọn vẹn. Thế là Hales khởi xướng một dự án tên là Flyspeck, để máy kiểm tra từng bước. Bản báo cáo có hai mươi hai tác giả, còn việc kiểm tra do hai chương trình làm, HOL Light và Isabelle. Nó ra mắt tháng 1 năm 2015. Hai chương trình đã xem từng chiếc đinh. Trước đó, con người phải viết hết chúng ra.
-
-*Nguồn: Thomas Hales và các tác giả khác, "A Formal Proof of the Kepler Conjecture", arXiv 1501.02155.*
-:::
-
-::: links
-**Truyện sau:** 4.1, *Chiếc hộp không nhớ thứ tự*. Chín tầng nhà, một tuần lễ, và Oliver ghi cùng một cái thìa hai lần vào danh sách.
-
-**Quay lại:** 3.3, *Cây cầu bắc từ bờ bên kia*. Nếu từ hôm thứ Tư bạn có một mẩu giấy trong túi thì bây giờ lấy ra được rồi.
-
-**Bưu thiếp từ ga F24** (Đại Sảnh Chép Sách): *"Alice thân mến, chúng tôi đang chép lại cả thư viện bằng thứ chữ máy đọc được. Mười một hôm trước chúng tôi gặp mấy chữ 'ai cũng thấy'. Đến nay vẫn ở trang ấy. Edmund & Sons, chi nhánh Chép Sách."*
-
-**Trong Math3 Handbook:** F1, mục 3.7, hình `fig:pf-lean-goal`. Tấm ván thứ Tư là `prop:square-even-iff`, còn chiếc đinh là `prop:even-or-odd`.
-:::
+*Nguồn: Thomas Hales và những người khác, "A formal proof of the Kepler conjecture", arXiv 1501.02155.*
