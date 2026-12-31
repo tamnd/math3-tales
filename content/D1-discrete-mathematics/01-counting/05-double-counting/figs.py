@@ -68,8 +68,8 @@ def table(t, sums):
 
 
 def hidden(t):
-    s, w, h, y0 = Sheet(700, 250), 48, 38, 60
-    for x0, lost, words in ((80, MISSED, t['broad']), (418, ASLEEP, t['tall'])):
+    s, w, h, y0 = Sheet(700, 250), 45, 38, 60
+    for x0, lost, words in ((78, MISSED, t['broad']), (424, ASLEEP, t['tall'])):
         seen = without(TABLE, lost)
         s.text(x0 + 2.5 * w, 22, words, bold=True)
         baskets(s, t, x0, y0, w, h, seen, lost)
