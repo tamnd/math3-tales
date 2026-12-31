@@ -7,9 +7,9 @@ by: "Notice on the door of the great room"
 
 There is no name on the door of the painter's house. There used to be one, but he paints the door every spring, and he paints whatever is in front of him. By now the name lies under forty coats of paint, and the whole town on the islands calls him the painter of the islands, or, when something is dripping, just "Painter!"
 
-On this Friday he was sitting on the stairs of the school with five buckets and nothing to do. He had the order to paint the great room, but from Monday on the great room belonged to the exams. There were six of them, and the list on the door gave each one a morning of its own. As long as there is an exam in the room, no bucket may be opened next to it.
+On this Friday he was standing at the door of the great room of the school with five buckets and nothing to do. He had the order to paint the room, but from Monday on it belonged to the exams. There were six of them, and the list on the door gave each one a morning of its own. As long as there is an exam in the room, no bucket may be opened next to it.
 
-Alice and Oliver sat down on the stair below him, because Professor Abel was still looking for the cat. The painter pointed at the list with his brush. The room is large enough for two exams at once, he said, or for three. So did it really have to be six mornings? How few would do?
+Alice, who likes to draw maps, and her friend Oliver stood there too. They were looking after Euclid, the cat of Professor Abel, while the professor went back for his glasses. The painter pointed at the list. The room is large enough for two exams at once, he said, or for three. So did it really have to be six mornings? How few would do?
 
 ![Figure 1. The painter with his buckets in front of the great room. The list on the door has six exams and six mornings.](figs/01-en.svg)
 
@@ -28,7 +28,7 @@ But the exams are written by pupils. A boy who writes physics and also chemistry
 | History | mathematics, biology, drawing |
 | Drawing | mathematics, history, physics |
 
-The painter does not like tables. He took a board and made a dot for each exam, and where two exams have a common pupil he drew a line between the dots. This is a map of the kind that we met in Chapter 9, a **graph**: dots and lines, and nothing else counts. Where a dot sits and how long a line is does not matter. He could have put mathematics at the edge, and the drawing would have been uglier, but it would have been the same graph.
+The painter does not like tables. He took a board and made a dot for each exam, and where two exams have a common pupil he drew a line between the dots. This is a map of the kind that we met in Chapter 9, a **graph**: dots and lines, and nothing else counts. Where a dot sits and how long a line is does not matter. He could have put mathematics at the edge, and the picture would have been uglier, but it would have been the same graph.
 
 ![Figure 2. Six dots for the six exams. A line means that at least one pupil writes both. There are ten lines.](figs/02-en.svg)
 
@@ -50,7 +50,7 @@ He tried it first on small maps, at the edge of the board. For a square he took 
 | A square | $2$ | it has a line, so one paint fails |
 | $n$ dots, all joined | $n$ | no two of them can share a paint |
 
-The smallest number of paints with which a graph $G$ can be coloured is called its **chromatic number**. One writes $\chi(G)$ and reads it "chi of G"; the letter is Greek, and it sounds like the beginning of "kite". For the square the number is $2$, and for four dots that are all joined it is $4$. So the painter's question has a shorter form now. How much is $\chi$ of the exams?
+The smallest number of paints with which a graph $G$ can be coloured is called its **chromatic number**. One writes $\chi(G)$ and reads it "chi of G"; the letter is Greek, and it sounds like the beginning of "kite". For the square the number is $2$, and for four dots that are all joined to one another it is $4$. So the painter's question has a shorter form now. How much is $\chi$ of the exams?
 
 ## Four mornings are enough
 
@@ -65,7 +65,7 @@ Physics and biology have no line between them, so both became red. Chemistry and
 | Wednesday | blue | drawing |
 | Thursday | yellow | mathematics |
 
-The painter checked all ten lines with his thumb, and Friday was his. He already had a brush in his hand when Professor Abel came round the corner with Euclid under his arm.
+The painter checked all ten lines with his thumb, and Friday was his. He already had a brush in his hand when Professor Abel came round the corner with his glasses on his nose.
 
 "And three mornings?" asked the professor.
 
@@ -91,25 +91,25 @@ $$\chi(\text{exams})=4$$
 **Monday Is Red**
 
 | Monday is red, and two can write.
-| Tuesday takes in two more, in white.
-| Drawing has Wednesday, blue and wide.
-| Mathematics has no one at its side.
+| Tuesday has two more, in white.
+| Wednesday is blue, for drawing alone.
+| Thursday is yellow, for maths on its own.
 |
 | "Take one day less!" the people say.
 | Then two joined dots must share a day,
-| And in the room there will be one
-| Who sits two exams and finishes none.
+| And somebody sits there in despair
+| With half of himself on either chair.
 :::
 
 ## What Oliver had divided
 
-And the three of Oliver? Alice did not want to throw it away. Mathematics has a line to everybody, so on each morning there are at most two exams. Two are possible, for example physics and biology. With three mornings one can place at most $3\cdot2=6$ exams, and with two mornings at most $4$. So the six exams need at least $6:2=3$ mornings. Oliver's division was correct. It answers another question, namely which number one can certainly not get below.
+And the three of Oliver? Alice did not want to throw it away. Mathematics is alone on its morning, and of the five exams in the ring no three can be written together, as we have just seen. So on each morning there are at most two exams. Two are possible, for example physics and biology. With three mornings one can place at most $3\cdot2=6$ exams, and with two mornings at most $4$. So the six exams need at least $6:2=3$ mornings. Oliver's division was correct. It answers another question, namely which number one can certainly not get below.
 
-There is a second quick test of this kind. Look for dots that are all joined to one another. Mathematics, physics and chemistry are three such dots, so they need three paints between them. There is no group of four.
+There is a second quick test of this kind. Look for dots that are all joined to one another. Mathematics, physics and chemistry are three such dots, so they need three paints between them. A group of four does not exist here. It would contain three exams of the ring that are all joined. But in the ring each exam is joined only to its two neighbours, and these two have no line between them.
 
 ![Figure 6. Two quick tests. On the left three dots that are all joined. On the right two dots without a line, and no larger group is without one.](figs/06-en.svg)
 
-Each test says "at least three", and the truth is four. Such tests are often a help, because they take a minute. But they only say where one cannot go. If a plan with three mornings had turned up, the test would have shown that it was the best one. Here it left a gap, and Alice had to close it by thinking about the ring.
+Each test says "at least three", and the truth is four. Such tests are often a help, because they take a minute. If a plan with three mornings had turned up, the test would have shown that it was the best one. Here it left a gap, and Alice had to close it by thinking about the ring.
 
 The painter's board can be used for more than schools. Two radio stations that can be heard in the same place must not send on the same frequency. Draw a dot for each station and a line for each such pair, and the paints are the frequencies.
 
@@ -129,7 +129,7 @@ The painter looked at his five buckets. Nobody had given him a map of the whole 
 >
 > **Small cases:** a graph with at least one dot and no line has $\chi=1$. A graph with a line has $\chi\ge2$. If all $n$ dots are joined to one another, the graph is called $K_n$, and $\chi(K_n)=n$.
 >
-> **Two lower limits:** let $\omega(G)$ be the size of a largest group of dots that are all joined, and $\alpha(G)$ the size of a largest group without a line. If $G$ has $n\ge1$ dots, then
+> **Two lower limits:** let $\omega(G)$ be the size of a largest group of dots that are all joined to one another, and $\alpha(G)$ the size of a largest group without a line. If $G$ has $n\ge1$ dots, then
 >
 > $$\chi(G)\ge\omega(G),\qquad \chi(G)\ge\frac{n}{\alpha(G)}$$
 
@@ -142,7 +142,7 @@ The signs $\omega$ and $\alpha$ are the Greek letters omega and alpha. The first
 | A line | One pupil and two chairs | Say which two must be kept apart |
 | Colouring | A paint for each morning | Turn a plan into a picture |
 | $\chi(G)$ | The fewest buckets | Ask for the best plan |
-| $\omega(G)$ | Three exams, each with a line to the others | A quick lower limit |
+| $\omega(G)$ | Three exams, all joined to one another | A quick lower limit |
 | $n/\alpha(G)$ | Oliver's division | Another lower limit |
 | "Four, and not three" | A plan, and a reason | Prove that a plan is the best one |
 
@@ -153,7 +153,7 @@ The signs $\omega$ and $\alpha$ are the Greek letters omega and alpha. The first
 3. Six exams stand in a ring, and mathematics has a line to all six. How many mornings do these seven exams need?
 
 ::: {.answers}
-**Answers.** 1. No. It can be written on Monday with physics and biology, because it has no line to either of them. Fewer than four are still impossible, because the old six exams are all still there. 2. Three. Mathematics and physics on Monday, chemistry and history on Tuesday, biology and drawing on Wednesday. Two are too few, because mathematics, chemistry and biology are all joined. 3. Three. Round a ring of six, white and blue can take turns, and mathematics is red. Mathematics and two neighbours are all joined, so two mornings are too few. The ring of six is easier than the ring of five.
+**Answers.** 1. No. It can be written on Monday with physics and biology, because it has no line to either of them. Fewer than four are still impossible, because the old six exams are all still there. 2. Three. Mathematics and physics on Monday, chemistry and history on Tuesday, biology and drawing on Wednesday. Two are too few, because mathematics, chemistry and biology are all joined. 3. Three. Round a ring of six, white and blue can take turns, and mathematics is red. Mathematics and two neighbours in the ring are all joined, so two mornings are too few. The ring of six is easier than the ring of five.
 :::
 
 ## History notes
@@ -162,6 +162,6 @@ The signs $\omega$ and $\alpha$ are the Greek letters omega and alpha. The first
 
 *Source: D. J. A. Welsh and M. B. Powell, "An upper bound for the chromatic number of a graph and its application to timetabling problems", The Computer Journal 10, 1967, pages 85-86 (record at Crossref).*
 
-**When the quick test tells the truth.** For some graphs the largest group of joined dots gives the chromatic number exactly, and this stays true if one takes some dots away, whichever they are. Claude Berge called them perfect, and in 1961 he guessed which graphs these are: no odd ring of five or more dots may appear by itself, neither among the lines nor among the missing lines. For about forty years nobody could prove it. Maria Chudnovsky grew up in Haifa and wrote her doctoral thesis in Princeton, and there she worked on it with Neil Robertson, Paul Seymour and Robin Thomas. They announced the proof in May 2002, one month before Berge died. In print it has 179 pages.
+**When the quick test tells the truth.** For some graphs the largest group of dots that are all joined gives the chromatic number exactly, and this stays true if one takes some dots away, whichever they are. Claude Berge called them perfect, and in 1961 he guessed which graphs these are: an odd ring of five or more dots must always have a line that cuts across it. The same must hold in the graph of the missing lines, where two dots are joined exactly when they are not joined in the first graph. For about forty years nobody could prove it. Maria Chudnovsky grew up in Haifa and wrote her doctoral thesis in Princeton, and there she worked on it with Neil Robertson, Paul Seymour and Robin Thomas. They announced the proof in May 2002, one month before Berge died. In print it has 179 pages.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Maria Chudnovsky", MacTutor.*

@@ -2,12 +2,12 @@
 from math import cos, pi, sin
 
 import kit
-from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sheet import GREY, INK, ORANGE, SAND, Sheet, both
 from sums import EXAMS, MORNINGS, RING, SHARED, bucket, chart, painter, ring, spot
 
 TEXT = {
     'en': dict(
-        exams=dict(M='mathematics', P='physics', C='chemistry', B='biology', H='history', D='drawing'), room='great room', exam='Exams',
+        exams=dict(M='mathematics', P='physics', C='chemistry', B='biology', H='history', D='drawing'), centre='maths', room='great room', exam='Exams',
         days=['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], small=['a line', 'all joined', 'a square', 'wrong'], days4=['Monday', 'Tuesday', 'Wednesday', 'Thursday'],
         two='two chosen', three='three chosen', full='all joined: 3', free='no line: 2',
         road=[('A dot', 'one exam'), ('A line', 'a common pupil'), ('A paint', 'one morning'), ('Four paints', 'a plan shows it'), ('Not three', 'the ring of five'), ('χ = 4', 'both together')],
@@ -19,16 +19,16 @@ TEXT = {
                 'The six exams twice. First mathematics, physics and chemistry are marked, which are all joined. Then physics and biology are marked, which have no line',
                 'Six boxes: a dot is an exam, a line is a common pupil, a paint is a morning, four paints are enough, three are not, so the number is four']),
     'vi': dict(
-        exams=dict(M='Toán', P='Lý', C='Hóa', B='Sinh', H='Sử', D='Vẽ'), room='phòng lớn', exam='Lịch thi',
-        days=['T2', 'T3', 'T4', 'T5', 'T6', 'T7'], small=['một đường', 'nối hết', 'hình vuông', 'sai'], days4=['thứ Hai', 'thứ Ba', 'thứ Tư', 'thứ Năm'],
-        two='chọn hai', three='chọn ba', full='nối hết với nhau: 3', free='không có đường nối: 2',
+        exams=dict(M='Toán', P='Lý', C='Hóa', B='Sinh', H='Sử', D='Vẽ'), centre='Toán', room='phòng lớn', exam='Lịch thi',
+        days=['T2', 'T3', 'T4', 'T5', 'T6', 'T7'], small=['một đường', 'đôi một nối nhau', 'hình vuông', 'sai'], days4=['thứ Hai', 'thứ Ba', 'thứ Tư', 'thứ Năm'],
+        two='chọn hai', three='chọn ba', full='đôi một nối với nhau: 3', free='không có đường nối: 2',
         road=[('Một chấm', 'một môn thi'), ('Một đường', 'có học trò chung'), ('Một màu', 'một buổi sáng'), ('Bốn màu', 'có lịch thi làm chứng'), ('Không thể ba', 'vì vòng năm môn'), ('χ = 4', 'nhờ cả hai điều')],
         titles=['Bác thợ sơn đội mũ giấy đứng cạnh năm thùng sơn. Hai bạn nhỏ nhìn tờ lịch sáu môn thi trên cửa',
                 'Môn Toán ở giữa có đường nối với năm môn kia, năm môn ấy đứng thành một vòng xung quanh',
-                'Hai chấm nối nhau với hai màu, ba chấm nối hết với ba màu, hình vuông với hai màu, và một hình vuông có hai đường mà hai đầu cùng màu',
+                'Hai chấm nối nhau với hai màu, ba chấm đôi một nối nhau với ba màu, hình vuông với hai màu, và một hình vuông có hai đường mà hai đầu cùng màu',
                 'Sáu môn thi đã có màu: Lý và Sinh đỏ, Hóa và Sử trắng, Vẽ xanh, Toán vàng',
                 'Hai vòng năm chấm. Ở vòng thứ nhất chọn hai chấm không cạnh nhau. Ở vòng thứ hai chọn ba chấm, và có hai chấm cạnh nhau',
-                'Đồ thị sáu môn thi vẽ hai lần. Lần đầu đánh dấu Toán, Lý, Hóa, ba môn nối hết với nhau. Lần sau đánh dấu Lý và Sinh, hai môn không có đường nối',
+                'Đồ thị sáu môn thi vẽ hai lần. Lần đầu đánh dấu Toán, Lý, Hóa, ba môn đôi một nối với nhau. Lần sau đánh dấu Lý và Sinh, hai môn không có đường nối',
                 'Sáu ô: chấm là môn thi, đường là học trò chung, màu là buổi sáng, bốn màu là đủ, ba màu thì không, nên con số là bốn']),
 }
 
@@ -42,13 +42,19 @@ def names(s, places, t, x, y, r=17, size=16):
     """The name of each exam outside the ring."""
     for d, (a, b) in places.items():
         if d == 'M':
-            wide = .55 * size * len(t['exams'][d]) + 4
-            s.rect(a - wide / 2, b + r + 5, wide, size + 5, '#fff')
-            s.text(a, b + r + 5 + size, t['exams'][d], bold=True, size=size)
+            s.text(a, b + r + 2.2 * size, t['centre'], bold=True, size=size)  # low enough to stay clear of the two lines
         elif abs(a - x) < 5:
             s.text(a, b - r - 9, t['exams'][d], bold=True, size=size)
         else:
             s.text(a + (r + 8) * (1 if a > x else -1), b + (6 if b < y else 16), t['exams'][d], at='start' if a > x else 'end', bold=True, size=size)
+
+
+def mark(s, x, y, chosen):
+    """A dot without a paint. A chosen one is orange, which is no paint of the painter, and has a tick."""
+    s.dot(x, y, ORANGE if chosen else SAND, 17)
+    s.ring(x, y, 17, colour=INK, width=2, dash='')
+    if chosen:
+        s.path(f'M{x - 7:.1f} {y:.1f}l5 6l9 -12', stroke='#fff', width=3.5)
 
 
 def scene(lang, t):
@@ -114,10 +120,7 @@ def draw(lang, t, num):
         for a, b in near:
             s.line(*at[a], *at[b], INK, 8)
         for d in at:
-            s.dot(*at[d], ORANGE if d in chosen else SAND, 17)
-            s.ring(*at[d], 17, colour=INK, width=2, dash='')
-            if d in chosen:
-                s.path(f'M{at[d][0] - 7:.1f} {at[d][1]:.1f}l5 6l9 -12', stroke='#fff', width=3.5)
+            mark(s, *at[d], d in chosen)
         s.text(x, 262, words, bold=True)
     s.save('05', lang, t['titles'][4])
 
@@ -129,8 +132,7 @@ def draw(lang, t, num):
             if a in chosen and b in chosen:
                 s.line(*at[a], *at[b], INK, 5)
         for d in at:
-            s.dot(*at[d], BLUE if d in chosen else PALE, 17)
-            s.ring(*at[d], 17, colour=INK, width=2 if d in chosen else 1, dash='')
+            mark(s, *at[d], d in chosen)
         names(s, at, t, x, 165, size=14)
         s.text(x, 312, words, bold=True)
     s.save('06', lang, t['titles'][5])
