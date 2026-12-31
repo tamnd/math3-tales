@@ -1,266 +1,191 @@
 ---
 title: Mười bồ câu, chín ô chuồng
+form: 2
+quote: "Tôi đã đếm đi đếm lại ba lượt, và rất tiếc phải báo rằng lũ bồ câu nói đúng."
+by: "Ông Gurrisk, trưởng trạm bồ câu, trong thư gửi Sở Bưu chính"
 ---
 
-::: riddle
-| Chín nhà cửa mở chờ mong,
-| mười con về tổ, vào trong hết rồi.
-| Thế nào cũng có một nơi
-| hai con một chỗ, hỏi thời chẳng thưa.
+Cho đến hôm thứ Năm ấy, Alice và Oliver chỉ mới đếm những thứ bày ra trước mắt, nên chẳng ai dặn trước hai bạn về cái nhà bồ câu.
 
-*Chương 4. Thiếu một ô chuồng*
+Nhà bồ câu nằm trên hòn đảo nhỏ nhất của Quần đảo, trên đỉnh bốn mươi bậc đá, và là của bưu điện. Đó là một bức tường gỗ khoét chín ô tròn, xếp thành ba hàng, mỗi hàng ba ô, đánh số từ 1 đến 9. Sau mỗi ô là một ngăn nhỏ lót rơm, chỗ ngủ của những chú bồ câu đưa thư. Trông nom chúng là ông Gurrisk, trưởng trạm bồ câu, một người nhỏ bé, hiền lành, túi áo túi quần nào cũng đầy vụn bánh mì. Chú nào về đúng giờ thì ông cho ăn từ túi bên trái, chú nào về muộn thì từ túi bên phải. Vụn bánh hai bên giống hệt nhau, để không chú nào phải tủi thân.
+
+Tối hôm ấy, ông đứng trước bức tường, tay cầm một lá thư của Sở Bưu chính. Thư rất ngắn, như mọi lá thư do người chưa gặp bồ câu bao giờ viết ra: *Mỗi ô chuồng không được quá một con.*
+
+Trên lan can, Ada, Bix, Coro, Dot, Elma, Fitz, Gus, Hob, Ivy và Juno đang đậu thành một dãy. Vị chi là mười con.
+
+![Hình 1. Quy định của Sở, bức tường có chín ô chuồng và mười chú bồ câu trên lan can.](figs/01-vi.svg)
+
+## Một buổi tối với cái thang
+
+Oliver bảo chuyện này chỉ cần ngăn nắp là xong. Có lần cậu đã nhét được cái lều vào lại đúng cái túi của nó, và từ dạo ấy cậu tin rằng thứ gì trên đời cũng vừa, miễn là biết gấp. Cậu vác thang ra và lập một kế hoạch. Rồi thêm một kế hoạch nữa.
+
+| Lần thử | Kế hoạch của Oliver | Hỏng ở đâu |
+|---|---|---|
+| 1 | Theo thứ tự chữ cái, bắt đầu từ ô 1 | Ô 9 có cả Ivy lẫn Juno |
+| 2 | Con nhỏ vào trước | Ô 4 có hai con |
+| 3 | Con lễ phép vào trước | Ô 1 có hai con, con nọ mời con kia vào trước |
+| 4 | Vào từng đôi cho nhanh | Từ ô 1 đến ô 5, mỗi ô hai con |
+| 5 | Nhắm mắt mà xếp | Ô 7 có ba con |
+
+Hễ nhấc một chú ra khỏi ô chật thì phải tìm chỗ khác cho chú, mà chỗ nào cũng đã có chủ. Cái rắc rối cứ chạy quanh bức tường như nếp nhăn cuối cùng trên tấm thảm: giẫm xuống chỗ này thì nó lại phồng lên ở chỗ kia.
+
+![Hình 2. Năm lần thử. Số trong mỗi ô là số bồ câu của ô ấy, và những ô có từ hai con trở lên được tô màu cam.](figs/02-vi.svg)
+
+Alice ngồi ở bậc đá trên cùng, quay lưng lại bức tường, vì bồ câu không thích bị ai nhìn lúc đi ngủ. Cô bé nghe tiếng thang xê dịch lần thứ sáu.
+
+"Kết quả thế nào thì khỏi cần kể," cô nói. "Có hai chú đang nằm chung một ô."
+
+Cô không hề ngoái lại. Ông Gurrisk ngạc nhiên đến nỗi đưa nhầm vụn bánh cho Oliver.
+
+## Quay lưng lại mà vẫn biết
+
+Alice bảo: cứ cho là Oliver đã làm được, và ô nào cũng chỉ có một con hoặc bỏ trống. Vậy ta đi dọc bức tường mà cộng. Ô 1 góp nhiều nhất là một con, ô 2 góp thêm nhiều nhất một con nữa, và cứ thế cho đến ô 9:
+
+$$1+1+1+1+1+1+1+1+1=9$$
+
+Nghĩa là trong tường có nhiều nhất chín con. Nhưng số con đã vào là mười. Cộng số con của các ô lại thì phải ra đúng số bồ câu, vì mỗi chú nằm trong một ô và chỉ một ô thôi. (Ở Chương 1, đó là quy tắc cộng: chia một đống thành nhiều phần không phần nào chồng lên phần nào, thì cộng cỡ của các phần lại sẽ được cỡ của cả đống.) Vậy điều ta vừa giả sử không thể đúng, và phải có một ô chứa ít nhất hai con.
+
+![Hình 3. Nếu không ô nào có con thứ hai thì đến chín con là tường đã đầy. Con thứ mười buộc phải vào chung với ai đó.](figs/03-vi.svg)
+
+Điều này gọi là **nguyên lý Dirichlet**, còn có tên là **nguyên lý chuồng bồ câu**. Nếu số vật đem xếp nhiều hơn số ô, thì có ô nhận ít nhất hai vật.
+
+Nghe qua thì tưởng bồ câu cũng nghĩ ra được. Nhưng hãy để ý xem Alice đã không cần đến những gì. Cô không cần kế hoạch, không cần thang, cũng không cần biết tên con nào. Phép cộng của cô nói về năm lần thử đã hỏng, và cả về những lần chưa ai thử. Có bao nhiêu lần như thế? Mỗi chú có thể vào một trong chín ô, mà ở Chương 1 ta đã nhân các lựa chọn như vậy với nhau, nên mười chú có
+
+$$9^{10}=3\,486\,784\,401$$
+
+cách đi ngủ. Cứ mỗi phút thử một cách, cả ngày lẫn đêm, thì Oliver phải bận hơn $6600$ năm. Một dòng cộng đã giải quyết xong tất cả.
+
+## Chú bồ câu thứ mười tìm được lối thoát
+
+Đúng lúc ấy có tiếng reo từ trên thang. Oliver đã làm được rồi. Cậu mời mọi người lại xem, mọi người lại xem, và quả thật: cậu lấy ngón tay chỉ từng ô một, ô nào cũng có một con, không ô nào có hai.
+
+Cậu quên chưa đếm cái mũ của mình. Alice viết mấy câu này lên mặt sau lá thư:
+
+::: {.verse}
+**Chú thứ mười**
+
+| Chín ô đều có chủ,
+| Chín con đã ngủ say.
+| Juno nghiêng đầu ngó,
+| Thấy chiếc mũ, đậu ngay.
+|
+| "Xong rồi!" cậu reo lớn,
+| "Mỗi ô một con thôi!"
+| "Thế ai trên mũ cậu
+| Đang gặm bánh của tôi?"
+|
+| Mũ mà tính là ổ
+| Thì chín hóa thành mười.
+| Mười con, mười chỗ ngủ,
+| Luật cũng phải mỉm cười.
 :::
 
-::: sofar
-**Chuyện đã qua.** Hôm thứ Bảy, phiếu bầu được đọc lên trên bậc thang lớn. Xabrisk thắng được bến cảng và thua mất vụ cược. Rồi có tin báo bão, và ngay trong giờ ấy tất cả bồ câu của trạm bưu điện bồ câu cùng bay về nhà một lượt. Bão thổi suốt Chủ nhật. Bây giờ là thứ Hai, trời sạch như cái đĩa vừa rửa, và Thành phố Những Cây Cầu đang ăn sáng.
+Nguyên lý không hề sai. Nguyên lý nói về mười con bồ câu đều *ở trong ô*, mà Juno thì chẳng ở trong ô nào.
+
+![Hình 4. Chín con trong chín ô, và một con trên mũ. Nguyên lý không nói gì về con nào chưa vào ô.](figs/04-vi.svg)
+
+Vậy trước khi dùng nguyên lý, có hai điều phải kiểm tra. Số vật phải nhiều hơn số ô, và vật nào cũng phải thật sự nằm trong một ô. Nếu coi chiếc mũ là một ô thì có mười chỗ cho mười con, chẳng con nào buộc phải ở chung. Chúng vẫn có thể ở chung, nếu quý nhau. Chín con với chín ô cũng vậy, nguyên lý im lặng: có thể mỗi con một ô, cũng có thể hai con chung một ô và một ô khác bỏ trống.
+
+## Những điều nguyên lý không nói
+
+Juno được bế vào tường, và lúc này ô 6 có hai con. Ông Gurrisk hỏi có nên báo với Sở rằng lần nào cũng sẽ là ô 6 hay không. Alice xem lại năm lần thử rồi lập cho ông một bảng.
+
+| Điều ta muốn biết | Nguyên lý có nói không? |
+|---|---|
+| Ô nào có hai con | Không. Lúc thì ô 9, lúc thì ô 4, lúc thì ô 1 |
+| Con nào ở chung với con nào | Không |
+| Chỉ có một ô bị chung | Không. Lần 4 có tới năm ô |
+| Không ô nào có ba con | Không. Lần 5, ô 7 có ba con |
+| Không ô nào trống | Không. Lần 4 có bốn ô trống |
+| Có ô chứa ít nhất hai con | Có, tối nào cũng đúng |
+
+Giống như có người bảo bạn rằng trong một chiếc áo khoác của bạn có một đồng xu, nhưng không chịu nói áo nào. Một câu như thế gọi là khẳng định về sự **tồn tại**: vật ấy có đó, còn tìm bằng cách nào là chuyện khác. Có khi ta chỉ biết được đến thế, và nhiều khi biết đến thế là đủ.
+
+![Hình 5. Bốn cách xếp mười con bồ câu vào chín ô. Nguyên lý đúng trong cả bốn, và không phân biệt cách nào với cách nào.](figs/05-vi.svg)
+
+Nguyên lý còn đọc ngược lại được. Giả sử từ đảo khác có người viết thư kể rằng bồ câu của ông ta đã về đủ, và không có hai con nào chung ô. Thế thì số bồ câu của ông ta không vượt quá số ô. Ta biết mà chẳng cần sang tận nơi, vì nếu bồ câu nhiều hơn ô thì đã có hai con ở chung. Một quy tắc không bao giờ gửi hai vật khác nhau vào cùng một chỗ gọi là **đơn ánh**. Từ mười vật vào chín chỗ thì không có đơn ánh nào, và vì thế quy định của Sở không ai làm theo nổi.
+
+## Những cái ô không lót rơm
+
+Ô không nhất thiết phải bằng gỗ. Hãy mời mười ba người đến và hỏi mỗi người sinh vào tháng nào. Người là bồ câu, mười hai tháng là các ô, mà $13$ lớn hơn $12$. Vậy có hai người sinh cùng tháng, và ta biết điều đó khi chưa ai kịp trả lời.
+
+Lần này các ô đã có sẵn. Thường thì ta phải tự dựng lấy. Mười chú bồ câu của ông Gurrisk đeo vòng chân ghi các số từ 1 đến 10, mỗi chú một số, và mỗi sáng có sáu chú bay đi đưa thư. Ông để ý thấy trong sáu chú ấy bao giờ cũng có hai chú mang số liền nhau, chẳng hạn 3 và 4, và ông ngỡ là do chúng thân nhau.
+
+Alice xếp mười số thành năm cặp: 1 với 2, 3 với 4, 5 với 6, 7 với 8, 9 với 10. Đó là các ô. Sáu số vào năm cặp, nên có một cặp nhận cả hai số, mà hai số trong một cặp thì liền nhau.
+
+![Hình 6. Năm cặp là năm ô. Hàng trên chọn sáu số, và một cặp đã đủ đôi. Hàng dưới chọn năm số, và không cặp nào phải đủ đôi.](figs/06-vi.svg)
+
+Phải là sáu số mới chắc. Với năm số thì vẫn tránh được, chẳng hạn 1, 3, 5, 7 và 9. Điều này phải nói riêng, vì nguyên lý hứa cho sáu số chứ không nói gì về năm số. Một ví dụ là đủ.
+
+Vậy mỗi lần dùng nguyên lý, ta lại hỏi đúng ba câu.
+
+| Vật là gì? | Ô là gì? | Chung ô nghĩa là gì? |
+|---|---|---|
+| Mười chú bồ câu | Chín ô chuồng | Hai chú ngủ chung |
+| Mười ba người | Mười hai tháng | Hai người sinh cùng tháng |
+| Sáu số từ 1 đến 10 | Năm cặp số liền nhau | Hai số được chọn liền nhau |
+| Hai triệu người trong một thành phố | Các số từ 0 đến 999 999 | Hai người có số sợi tóc bằng nhau |
+
+Ở hàng cuối, mỗi người vào cái ô mang số sợi tóc của mình. Ta đành tin lời các bác thợ cắt tóc rằng không ai có đến một triệu sợi. Vậy là có một triệu ô cho hai triệu người, và đâu đó trong thành phố có hai người nhiều tóc đúng bằng nhau, không hơn kém một sợi. Hai người ấy chưa quen nhau.
+
+## Con đường đã đi
+
+![Hình 7. Con đường của truyện này. Phải kiểm tra hai điều rồi mới có câu trả lời.](figs/07-vi.svg)
+
+Trời đã tối hẳn khi ông Gurrisk ngồi xuống viết thư trả lời. Ông sợ văn xuôi nghe có vẻ cộc lốc, nên ông viết bằng thơ, và bỏ thêm một mẩu vụn bánh vào phong bì.
+
+::: {.verse}
+**Thư trả lời của ông Gurrisk**
+
+| Kính thưa các vị cấp trên,
+| Luật vừa đọc hết, xin biên mấy dòng.
+| Chín ô, mười khách ở trong,
+| Con nào con nấy co vòng ngủ say.
+| Giả như đủ chỗ riêng tây,
+| Cộng vào được chín, chưa đầy số chim.
+| Ổ chung đâu đó, khỏi tìm:
+| Thiếu ô, chứ có phải chim lỗi gì.
+| Xin cho mượn chiếc cưa đi,
+| Khoét thêm ô nữa, tức thì ngủ riêng.
 :::
 
-Con bồ câu đáp xuống đĩa bơ.
-
-Nó màu xám, chân đeo một chiếc vòng ghi số 6. Nó nhìn Oliver bằng một mắt, rồi quay đầu nhìn cậu bằng mắt kia, như thể mắt thứ nhất không tin nổi. Ở chân còn lại có buộc một dải giấy. Alice mở ra.
-
-*Gửi các nhà đếm,* trong giấy viết. *Xin hãy đến giúp. Chỗ tôi thừa một con mà tôi không biết là con nào. Gurrisk, bưu điện bồ câu.*
-
-"Thừa một con gì cơ?" Oliver hỏi.
-
-Con bồ câu bước ngang qua ổ bánh mì sang lọ mứt.
-
-## Trạm bưu điện yên tĩnh nhất thế giới
-
-Bưu điện bồ câu ở Đảo Chợ, ngay dưới mái kho thóc cũ. Muốn đến đó phải trèo chín mươi mốt bậc, và mười bậc cuối phải đi bằng đầu ngón chân, vì có tấm biển xin mọi người làm thế. Trên ấy là một căn phòng dài có một cửa sổ. Bên trái, một mảng tường làm bằng gỗ sồi cũ, và trong gỗ có chín cái ô, xếp ba hàng, mỗi hàng ba ô. Mỗi ô to bằng một ổ bánh mì, phía trên gắn một con số bằng đồng. Sát ngay bên cạnh là giá đựng thư, cao đến tận trần nhà.
-
-"Tôi xin lỗi nhé," một ông già đội mũ lưỡi trai nói, mà là nói với con bồ câu trên vai Alice. "Chưa đến chín giờ đã bắt cậu phải bay."
-
-Đó là ông Gurrisk, trưởng trạm. Ông nhỏ người, tóc bạc, hiền lành, và khi đi thì mỗi bước đầu ông lại gật một cái. Túi áo nào của ông cũng có vụn bánh mì. Ông cho con bồ câu một ít, cho nhầm Oliver một ít, rồi dẫn họ đến trước một tấm bảng trên tường.
-
-*Nội quy bưu điện bồ câu. 1. Mỗi con bồ câu của bưu điện ngủ trong một ô. 2. Không con nào phải ở chung ô với con khác. Ký thay thị trưởng, hiện đang đi dạo.*
-
-"Nội quy tốt đấy chứ," ông Gurrisk nói. "Ba mươi năm nay tôi chưa lần nào phải đọc đến. Thế mà bây giờ, các cháu xem." Ông mở một cuốn sổ. "Tối thứ Bảy, số 4 và số 7 ngồi chung ở ô 2. Tối Chủ nhật thì số 1 và số 9, ở ô 6. Tôi đã nói chuyện với cả bốn. Với số 4 tôi hơi nặng lời." Ông hạ giọng. "Rồi cái này đến."
-
-Đó là một lá thư, con tem dán thẳng đến mức có thể đặt bút kẻ dòng theo nó. Bà thanh tra bưu điện sẽ đến vào trưa thứ Bảy. Bà muốn thấy mỗi con bồ câu có ô riêng, và bà muốn thấy rằng không bao giờ có chuyện khác.
-
-"Có bao nhiêu con ạ?" Alice hỏi.
-
-"Mười," ông Gurrisk nói. "Xưa nay vẫn là mười. Nhưng lúc nào cũng có một con đang đưa thư ở ngoài. Từ khi có tin bão thì cả mười đều ở nhà."
-
-"Thế thì ông cho một con đi chỗ khác," Oliver nói.
-
-Ông Gurrisk gật đầu, nhưng không nhúc nhích. "Con nào?" ông hỏi.
-
-Trong phòng im phăng phắc. Mười con bồ câu thôi ăn và nhìn Oliver. Cậu nhìn xuống giày của mình.
-
-![Hình 1. Bưu điện bồ câu dưới mái kho thóc. Trên tường có chín ô. Bên cạnh là giá đựng thư mà chưa ai từng xê dịch.](figs/1-post.svg)
-
-## Chuyện thứ tự
-
-"Chỉ là chuyện thứ tự thôi," Oliver nói, khi chỉ còn họ với đàn bồ câu. "Chúng muốn vào thế nào thì vào. Bưu điện ai lại làm thế. Phải có người giúp chúng." Cậu quay ngược chiếc mũ. "Tối nay con nào cũng sẽ ngồi trong ô của mình. Anh cược một buổi rửa bát."
-
-"Đằng nào bát cũng là anh rửa," Alice nói.
-
-"Thế thì anh cược cả tuần sau."
-
-Bồ câu đi ngủ khi trời tối. Trước lúc đó Oliver chuẩn bị mọi thứ. Cậu bỏ vào mỗi ô ba hạt đậu, để không ô nào ngon hơn ô nào. Đến giữa buổi chiều thì hóa ra đậu ở ô 5 là ngon nhất. Ba con bồ câu kể cho nhau nghe chuyện ấy.
-
-Chập tối cậu làm lại từ đầu, không có đậu. Cậu ôm số 1 bằng hai tay, đặt vào ô 1. Cậu đặt số 2 vào ô 2. Mọi việc rất trôi chảy. Đàn bồ câu ấm áp và buồn ngủ nên để yên cho cậu ôm, và với con nào cậu cũng nói chuyện một lát. Số 9 vào ô 9. Rồi cậu quay lại lấy con cuối cùng, quay về phía tường, và bưng số 10 đi dọc các ô như người phục vụ bưng khay qua một quán đông khách.
-
-"Hừm," cậu nói.
-
-"Thừa một con," ông Gurrisk nói. "Tôi xin lỗi nhé."
-
-"Tại con này," Oliver nói. "Lúc nào cũng là con cuối cùng gây chuyện. Ta bắt đầu bằng nó vậy." Cậu lấy tất cả ra. Cậu đặt số 10 vào ô 1, rồi số 9 vào ô 2, cứ thế đi ngược lại. Mọi việc rất trôi chảy. Cuối cùng cậu đứng đó, trên tay là số 1.
-
-"Lúc nãy con này ngoan lắm mà," cậu nói.
-
-Cậu bắt đầu từ giữa. Cậu bắt đầu từ dưới cùng bên phải. Cậu xếp những con béo trước, rồi những con gầy trước. Có một lần cậu hát.
-
-"Có thể làm theo bao nhiêu thứ tự nhỉ?" giáo sư Abel hỏi. Ông ngồi trên một bao thư, trong khuỷu tay có một con bồ câu đang ngủ.
-
-Chuyện này Oliver biết từ hồi treo cờ. "Mười cách cho con đầu, rồi chín, rồi tám," cậu nói và với lấy viên phấn. "3.628.800."
-
-"Mỗi thứ tự mất bao lâu?"
-
-"Một khắc đồng hồ ạ."
-
-"Vậy thì khoảng một trăm lẻ ba năm nữa cháu thử xong," giáo sư nói. "Nhưng chúng phải chịu ngồi yên."
-
-![Hình 2. Chín giờ rưỡi tối thứ Hai. Đây là thứ tự thứ mười một. Chín con đã lên giường, còn một con trên tay Oliver.](figs/1-tenth.svg)
-
-## Quay lưng vào tường
-
-Alice cầm đèn. Bồ câu buồn ngủ thì không ưa đèn. Vì thế cô cầm thấp xuống, đứng quay lưng vào tường và nhìn cái giá đựng thư.
-
-Mười giờ, Oliver nghĩ ra một cách. Nếu mình thật nhanh, cậu nghĩ, chúng sẽ không kịp làm sai. Cậu vớ hết con này đến con khác, nhét vào nhanh hết mức, bằng cả hai tay, chẳng nhìn số, con trước chưa kịp quay mình thì con sau đã vào. Rồi cậu lùi lại. Tay cậu trống không. Cả mười con đã ở trong tường.
-
-"Em đừng quay lại!" cậu thì thầm. "Hình như anh làm được rồi."
-
-"Chưa đâu," Alice nói. "Có hai con ở chung."
-
-"Em có nhìn thấy đâu."
-
-"Không ạ."
-
-"Thế ở ô nào?"
-
-"Em không biết."
-
-"Là hai con nào?"
-
-"Cái đó em cũng không biết."
-
-"Thế thì em có biết gì đâu," Oliver nói.
-
-Nhưng cô biết. Cô chẳng nhìn thấy gì, cũng chẳng nghe thấy gì, vậy mà cô nói đúng. Sao lại thế được? Bạn biết đủ những gì Alice biết: có chín ô, có mười con bồ câu, và tất cả đều ở trong tường. Hãy dừng ở đây một lát, rồi nói điều đó bằng một câu.
-
-"Giả sử em sai," Alice nói với cái giá đựng thư. "Vậy thì không chỗ nào có hai con ở chung. Vậy thì mỗi ô có một con, hoặc chẳng có con nào. Cả bức tường có bao nhiêu con?"
-
-"Một, với một, với một," Oliver nói, ngón tay lần theo các ô. "Chín."
-
-"Nhiều nhất là chín. Thế anh đã cho vào bao nhiêu con?"
-
-"Mười."
-
-"Đấy," Alice nói, và bây giờ cô mới quay lại.
-
-Oliver cầm đèn soi từng ô. Trong ô 5, tít phía sau, có hai đôi mắt sáng lên. Đó là số 3 và số 10. Chúng ngồi sát vào nhau, và trông khá hài lòng.
-
-"Anh chỉ cần làm theo cách khác thôi," Oliver nói, nhưng cậu nói chậm hơn trước.
-
-"Em có nói gì đến cách làm đâu?" Alice hỏi. "Em không dùng đến nó. Em không dùng mấy hạt đậu, cũng không dùng bài hát. Hôm nay anh làm cách nào em còn chẳng biết. Em chỉ dùng số mười với số chín."
-
-Cậu nghĩ đến một trăm lẻ ba năm. Suốt ngần ấy thời gian, trong từng thứ tự của 3.628.800 thứ tự, vẫn cứ là mười với chín.
-
-"Vậy là không phải lỗi của đàn bồ câu," cậu nói.
-
-![Hình 3. Điều Alice nói với cái giá đựng thư. Nếu mỗi ô có nhiều nhất một con thì cả bức tường có nhiều nhất chín con. Vậy con thứ mười hoặc không ở trong tường, hoặc không ở một mình.](figs/1-nine.svg)
-
-Ông Gurrisk đã ngồi xuống bậc thang gỗ trên cùng. "Tôi đã nặng lời với số 4," ông nói. Ông đứng dậy, đi đến ô 7, và đứng đó một lúc, tay cầm mũ.
-
-## Chiếc mũ
-
-Tìm ra lối thoát là số 10. Ánh đèn làm nó thức giấc. Nó chui ra khỏi ô 5, ngó mọi người, rồi bay lên đầu Oliver. Ở đó nó xoay mình hai vòng rồi ngủ tiếp.
-
-Oliver đứng im. Chỉ có mắt cậu đưa dọc bức tường. "Em đếm đi," cậu nói qua kẽ răng.
-
-Alice đếm. Ô 1 một con, ô 2 một con, cả chín ô mỗi ô một con. "Không con nào phải ở chung ô với con khác," cô đọc trên bảng.
-
-"Anh thắng rồi!" Oliver thì thầm. "Anh thắng rồi, và từ nay anh không bao giờ được cử động nữa."
-
-"Còn điều một nữa mà," Alice nói.
-
-*Mỗi con bồ câu của bưu điện ngủ trong một ô.* Mọi người nhìn chiếc mũ của Oliver. Nó màu xanh, và bên trái có một cái lỗ, nhưng lỗ bé tí.
-
-"Vậy là giữ được điều hai," Alice chậm rãi nói, "nếu chịu phạm điều một. Và giữ được điều một nếu chịu phạm điều hai. Chỉ có giữ cả hai thì không được. Mười với chín thì không được."
-
-"Bao nhiêu năm nay tôi không nhìn ra điều ấy," ông Gurrisk nói. "Lúc nào cũng có một con ở ngoài. Bồ câu đang bay thì cần gì ô."
-
-![Hình 4. Mười con bồ câu, không con nào phải ở chung ô. Nhưng có một con phạm điều một.](figs/1-cap.svg)
-
-Ông lấy xuống một cuốn sách to hơn cả ông, cuốn cũ nhất của bưu điện. Trên trang đầu, bằng mực nâu, ai đó đã viết: *Hôm nay khai trương, với mười con bồ câu và mười ô.*
-
-"Họ không biết đếm," ông Gurrisk nói. "Ông nội tôi vẫn bảo thế. Chúng tôi giữ nó vì chữ đẹp."
-
-Alice đếm lại các ô. Cô đếm từ trái sang, rồi đếm từ trên xuống. Cả hai lần đều là chín. Phía trên ô 5 sơn đã bong một chút, và dưới con số bằng đồng cô thấy mấy chữ cũ hơn. Chúng ghép thành *ĐẢO*.
-
-"Thừa một cái móc," Oliver nói từ dưới con bồ câu của cậu, "và thiếu một ô chuồng. Thị trấn này không có duyên với việc đếm."
+Sở Bưu chính không gửi cưa. Sở gửi một tờ lịch. Thứ Bảy này là cuộc đua lớn, và mọi con bồ câu dự thi sẽ nghỉ đêm ở chỗ ông Gurrisk. Cả thảy một trăm con. Biết rằng có hai con phải chung ô thì lúc này chẳng an ủi được bao nhiêu. Cái ô đông nhất sẽ đông đến mức nào?
 
 ## Bí mật toán học
 
-Điều Alice biết có tên là **nguyên lý chuồng bồ câu**, hay **nguyên lý Dirichlet**. Nếu xếp $n + 1$ vật vào $n$ ngăn thì có một ngăn chứa ít nhất hai vật.
+> **Nguyên lý Dirichlet (nguyên lý chuồng bồ câu).** Nếu xếp nhiều hơn $n$ vật vào $n$ ô thì có ô chứa ít nhất hai vật.
+>
+> **Lý do.** Nếu ô nào cũng chứa nhiều nhất một vật thì tất cả chỉ có nhiều nhất $n$ vật.
+>
+> **Nói bằng ánh xạ.** Cho $A$ và $B$ là hai tập hợp hữu hạn với $\lvert A\rvert>\lvert B\rvert$, và $f\colon A\to B$ là một ánh xạ. Khi đó có $a\ne a'$ trong $A$ sao cho $f(a)=f(a')$.
+>
+> **Đọc ngược lại.** Nếu $f\colon A\to B$ là đơn ánh thì $\lvert A\rvert\le\lvert B\rvert$.
 
-Chứng minh chính là điều cô nói với cái giá đựng thư. Giả sử không ngăn nào có hai vật. Khi ấy mỗi ngăn trong $n$ ngăn có nhiều nhất một vật, nên tất cả các ngăn cộng lại có nhiều nhất $n$ vật. Nhưng ta có những $n + 1$ vật. Vậy điều giả sử là sai.
+Cách đọc các ký hiệu: $\lvert A\rvert$ là số phần tử của tập hợp $A$. Ánh xạ $f\colon A\to B$ là một quy tắc gửi mỗi phần tử của $A$ vào một chỗ trong $B$, nên $f(a)$ là ô của chú bồ câu $a$. Dấu phẩy trên $a'$ chỉ để đặt thêm một tên thứ hai. Đơn ánh nghĩa là hai phần tử khác nhau thì vào hai chỗ khác nhau.
 
-Trông nó chẳng có gì, và có thể bạn sẽ hỏi vì sao nó lại có tên. Nó có tên nhờ những thứ mà nó *không* cần đến. Nó không hỏi các vật vào ngăn bằng cách nào. Nó đúng với từng thứ tự trong 3.628.800 thứ tự Oliver có thể xếp đàn bồ câu, và đúng với mọi cách khác nữa, nên chẳng ai phải thử.
+## Sổ tay của Alice
 
-Bù lại, nó giữ riêng một điều. Nó nói rằng có một ngăn như thế. Nó không nói là ngăn nào.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Nguyên lý Dirichlet | Mười con trên lan can, chín ô trên tường | Biết chắc có hai vật ở chung |
+| Lý do của nguyên lý | Tổng của chín số 1 | Giải quyết mọi trường hợp một lượt |
+| Hai điều phải kiểm tra | Juno trên chiếc mũ | Biết khi nào nguyên lý im lặng |
+| Tồn tại | Đồng xu trong một chiếc áo khoác | Biết là có, dù chưa biết ở đâu |
+| Đơn ánh | Mỗi con một ô | So hai số lượng mà không cần đếm |
+| Chọn ô | 3 và 4 trong một cặp | Biến câu hỏi thành chuyện bồ câu |
 
-Và trước khi dùng nó, hãy hỏi hai câu. Số vật có đúng là nhiều hơn số ngăn không? Và có đúng là vật nào cũng nằm trong một ngăn không? Chỉ một con bồ câu trên mũ là đủ hỏng việc. Nếu số ngăn bằng số vật thì nguyên lý không nói gì. Khi ấy có thể có hai vật ở chung, cũng có thể không.
+## Thử nghĩ xem
 
-Ngăn không nhất thiết phải bằng gỗ sồi. Mười ba người ngồi trong một căn phòng. Các ngăn là mười hai tháng, và mỗi người thuộc về tháng sinh của mình. Vậy có hai người sinh cùng tháng, và bạn biết điều đó trước khi người đầu tiên kịp mở miệng.
+1. Có mười con bồ câu và chín ô, và Oliver bảo: "Vậy ô 5 không trống." Cậu nói có đúng không? Vì sao?
+2. Trong túi có nhiều chiếc tất thuộc năm màu, màu nào cũng nhiều. Trong bóng tối phải lấy ra bao nhiêu chiếc để chắc chắn có hai chiếc cùng màu? Nếu có người bỏ thêm tất màu thứ sáu thì sao?
+3. Lại lấy sáu số khác nhau từ 1 đến 10. Lần này các cặp là 1 với 10, 2 với 9, 3 với 8, 4 với 7, 5 với 6. Bây giờ bạn biết thêm điều gì về sáu số ấy?
 
-::: verse
-| Chín ô đón cả mười anh,
-| đêm hôm xếp chậm xếp nhanh đủ trò.
-| Mỗi anh một chỗ nằm co,
-| chín anh là hết chỗ cho ngủ rồi.
-|
-| Vậy là có một ô thôi
-| hai anh nằm sát, đừng ngồi trách chim.
-| Ô nào? Ai biết mà tìm!
-| Tôi không hề ngó, mà tin chắc là.
-
-*Mỗi tối ông Gurrisk đọc cho đàn bồ câu nghe. Riêng số 4 được nghe đoạn sau hai lần.*
+::: {.answers}
+**Lời giải.** 1. Không. Nguyên lý bảo rằng có một ô chứa hai con, chứ không nói gì về ô 5. Ở lần thử 4 ô 5 có hai con, nhưng lần khác cả mười con có thể chen nhau trong ô 1. 2. Sáu chiếc. Tất là vật, năm màu là năm ô. Lấy năm chiếc thì vẫn có thể mỗi chiếc một màu. Với sáu màu thì cần bảy chiếc. 3. Có hai số cộng lại bằng 11, vì sáu số vào năm cặp, mà hai số trong mỗi cặp có tổng là 11. Vẫn sáu số ấy, chọn ô khác thì được câu trả lời khác.
 :::
 
-## Thử tại nhà: rút bài nhắm mắt
+## Ghi chú lịch sử
 
-Bạn cần một bộ bài 52 lá, không có phăng teo. Hãy nhờ ai đó xáo bài và xòe ra trước mặt bạn. Nhắm mắt lại và rút năm lá. Trước khi mở mắt, hãy nói: "Có hai lá cùng chất."
+**Tóc và tiền vàng.** Nguyên lý này có trước cái tên của mình khá lâu. Năm 1622, Jean Leurechon in ở Pont-à-Mousson một cuốn sách gồm nhiều mệnh đề toán học. Ở trang thứ hai, ông viết bằng tiếng Latinh rằng phải có hai người đàn ông có cùng số sợi tóc, và với tiền vàng hay những thứ tương tự cũng thế. Hai năm sau, câu ấy xuất hiện lại trong một cuốn sách trò chơi toán học bằng tiếng Pháp, lần này kèm theo lý do. Lần đầu tiên được biết đến mà nguyên lý được dùng trong toán học là năm 1842, khi Peter Gustav Lejeune Dirichlet dùng nó cho những phân số ở gần một số cho trước. Ở Việt Nam, nguyên lý vẫn mang tên ông.
 
-Lần nào bạn cũng đúng, vì các ô chuồng là cơ, rô, chuồn và bích. Sau đó hãy đố mọi người: phải rút bao nhiêu lá để chắc chắn có hai lá cùng số, chẳng hạn hai lá bảy hay hai lá K? Đợi ai cũng nói một con số rồi mới thử.
-
-::: {.play #full-house}
-![](figs/play-still.svg)
-
-**Làm được, hay không thể.** Hãy chọn các số sao cho không phạm luật. Nếu bạn tin rằng chẳng ai làm được, hãy bấm nút kia. Nhưng cẩn thận. Trong bốn vòng có hai vòng làm được. *Trên giấy: hãy viết các số từ 1 đến 10. Thử đánh dấu sáu số sao cho không có hai số nào liền nhau. Các ngăn nằm ở đâu?*
-:::
-
-## Câu đố
-
-1. Trong ngăn kéo tối om có mười chiếc tất xanh và mười chiếc tất đỏ lẫn lộn. Phải lấy ra bao nhiêu chiếc để chắc chắn có một đôi cùng màu? Bao nhiêu chiếc để chắc chắn có một đôi màu xanh?
-2. Hãy chọn sáu số bất kỳ trong các số từ 1 đến 10. Hãy chỉ ra rằng có hai số cộng lại bằng 11. Bạn cần bao nhiêu ngăn, và trong mỗi ngăn có gì?
-3. Cứ cho là không ai có quá 200.000 sợi tóc. Một thành phố có 200.001 người, trong đó có một người không có sợi tóc nào. Có nhất thiết phải có hai người cùng số sợi tóc không?
-
-::: answers
-**1.** Ba chiếc để có một đôi, vì chỉ có hai màu. Để có một đôi xanh thì cần mười hai chiếc, vì mười chiếc đầu có thể toàn màu đỏ. Nguyên lý chuồng bồ câu không nói gì về màu. **2.** Năm ngăn: {1, 10}, {2, 9}, {3, 8}, {4, 7} và {5, 6}. Sáu số vào năm ngăn, nên có hai số từ cùng một ngăn, và chúng cộng lại bằng 11. **3.** Không. Số sợi tóc có thể là 0, 1, 2 và cứ thế đến 200.000, tức là 200.001 ngăn. Với đúng ngần ấy người thì chẳng có gì chắc chắn. Thêm một người nữa thì chắc chắn.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Bồ câu thật sẽ không để một cậu bé bế đi ngủ mười một lần trong một buổi tối. Sau lần thứ ba thì nó đã đậu trên nóc nhà. Và bồ câu đưa thư thật chỉ bay một chiều, là chiều về nhà. Trước đó phải có người bỏ chúng vào giỏ mang đi xa, rồi chúng mới mang thư bay về. Ở Thành phố Những Cây Cầu chúng bay cả đi lẫn về, vì chúng là bồ câu trong truyện, và vì ông trưởng trạm nhờ chúng rất lịch sự.
-
-Không phải ở nước nào chín giờ tối trời cũng đã tối. Ở đây đang là cuối tháng Tám.
-
-## Trên bến tàu
-
-Lúc họ về, ông Gurrisk tiễn đến cây cầu cuối cùng. Ông đã viết thư trả lời bà thanh tra trên một dải giấy bé xíu. *Thưa bà thanh tra, lúc nào cũng có hai con ở chung. Tôi biết điều này từ một cô bé không hề nhìn. Nhất định phải thế.* Số 6 đã mang thư đi, đi ngay, chẳng đợi ai nhờ.
-
-"Bà ấy sẽ nói gì ạ?" Alice hỏi.
-
-"Bà ấy chỉ tin những gì đã nhìn thấy," ông Gurrisk nói. "Trên đầu thư của bà ấy in thế." Đầu ông gật hai cái, dù ông đang đứng yên. "Tôi không cho con nào đi cả. Các cháu có để ý không? Tôi chẳng biết phải nói với nó thế nào."
-
-Rồi ông trở về với chín mươi mốt bậc thang của mình.
-
-Oliver rửa bát. Tối nay cậu không đếm đĩa. Trong bảy hạt óc chó cậu còn lại một hạt, và sau tai cậu có một chiếc lông trắng nhỏ. "Anh chỉ muốn biết một điều," cậu nói. "Mười con mà chín ô thì thừa một. Thế bao nhiêu con thì là thừa nhiều?"
-
-Chẳng ai trả lời. Euclid đã đứng dậy. Nó nhìn ra mặt nước, nơi mẩu cuối cùng của buổi tối vẫn còn hơi sáng. Ở đó có một đám mây. Mây thấp, màu xám, và nó đang tiến lại gần, ngược chiều gió.
-
-Và nó gù.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Người ấy là ai? · Người không cần đếm tóc**
-
-Năm 1622, ở thị trấn Pont-à-Mousson nước Pháp, một thầy giáo dòng Tên là Jean Leurechon viết một câu ngắn: nhất thiết phải có hai người cùng số sợi tóc. Ông không nói vì sao. Hai năm sau, một cuốn sách in ở chính thị trấn ấy giải thích. Giả sử có 100 người, sách viết, và không ai có quá 99 sợi tóc. Nếu 99 người đầu có số tóc khác nhau cả thì người thứ một trăm có bao nhiêu? Rồi sách nói tiếp đến những con chim có số lông bằng nhau, và đến hai trang giấy có số chữ bằng nhau. Đó là lần dùng nguyên lý chuồng bồ câu sớm nhất mà hai nhà sử học tìm được. Nó có trước công trình của Dirichlet, người thường được ghi công, khoảng hai trăm năm.
-
-*Nguồn: Benoît Rittaud và Albrecht Heeffer, "The pigeonhole principle, two centuries before Dirichlet".*
-:::
-
-::: card
-**Chuyện xảy ra thế nào? · Ba nghìn lá thư dưới một cái đuôi**
-
-Mùa đông năm 1870, Paris bị quân địch vây kín, không lá thư nào vào được. Khinh khí cầu bay ra, qua đầu quân địch, mang theo những giỏ bồ câu. Người ta đưa bồ câu đến gần thành phố hết mức còn an toàn, rồi chúng bay về nhà. Lúc đầu mỗi con mang một tin trên giấy mỏng. Rồi nhà nhiếp ảnh René Dagron thu nhỏ các trang giấy đến mức một mảnh phim chứa khoảng ba nghìn tin. Một con bồ câu mang được từ mười hai đến mười tám mảnh như thế, trong một ống lông ngỗng buộc vào lông đuôi, tất cả chưa đến một gam. Ở Paris người ta dùng đèn chiếu phim lên tường, và các thư ký chép lại. Nhiều con bị lạc mất, nên cùng một tin phải gửi đi gửi lại nhiều lần.
-
-*Nguồn: bài "A Message brought to Paris by Pigeon Post in 1870-71", tạp chí Micscape, microscopy-uk.org.uk.*
-:::
-
-::: links
-**Truyện sau:** 4.2, *Có người ít nhất cũng bằng mức trung bình*, ở đó đám mây có chín mươi cái mỏ, và cái mỏ nào cũng mệt.
-
-**Quay lại:** 1.1, *Bảy ngọn đèn, tám cái móc*. Ở đó thừa một cái móc, và đến giờ vẫn chưa ai biết nó dùng để làm gì.
-
-**Bưu thiếp từ ga D4** (Phương pháp xác suất): *"Alice thân mến, cháu biết chắc là có chúng, mà không nói được là ở đâu. Chúng tôi làm việc ấy để kiếm sống. Cháu cần chín ô chuồng, còn chúng tôi chỉ cần một đồng xu. Edmund & Sons, chi nhánh Đồng Xu."*
-
-**Trong Math3 Handbook:** D1, mục 4.1, định lý `thm:pigeonhole` và các ví dụ `ex:pig-consecutive`, `ex:pig-remainders`, `ex:pig-hairs`.
-:::
+*Nguồn: Mathematical Garden, "Finite Sets and their Cardinalities" (2020), mục về nguyên lý chuồng bồ câu, dẫn lại Benoît Rittaud và Albrecht Heeffer, The Mathematical Intelligencer 36 (2014), trang 27 đến 29.*

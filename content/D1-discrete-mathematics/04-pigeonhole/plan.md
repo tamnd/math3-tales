@@ -1,91 +1,57 @@
 # Plan: One Hole Too Few
 
-D1, Chapter 4, sections 4.1 to 4.6. This page is for writers. It tells the end.
+D1, Chapter 4, sections 4.1 to 4.6 and the workshop. This page is for writers. The place is the smallest island of the Archipelago: a pigeon house with nine holes, a post office, a lighthouse and the landing of the ferry. The only guest is Gurrisk, postmaster of the pigeons. The first question comes from Chapter 3: what can one be sure of without knowing where it is?
 
-| Line | Answer |
-| --- | --- |
-| Trouble | The pigeon post has ten pigeons and nine holes. The rules of the post say that no pigeon shares a hole, and each evening two of them do |
-| Clock | The inspector of the posts comes on Saturday at noon and wants to see that it never happens |
-| Mystery | The oldest book of the post says "ten pigeons, ten holes". Everybody thinks that the founders could not count |
-| Low point | 4.5. On Friday the postmaster gives up. He takes off his cap and leaves the post, and while he is away the storm opens the window and blows all the letters out of their envelopes |
-| Rescue | 4.5 and 4.6. The postmaster is the tenth person in the queue, and so he sees that ten can be right and nine wrong. On Saturday he lets the inspector try, and she finds the reason herself |
-| Tool | Ask what the holes are. If there is one thing more than there are holes, two of them are together, and nobody has to look |
-| Door riddle | It is printed over 4.1. The answer is the nine holes of the post |
-| Way out | 4.6. The inspector signs that it must happen. Behind the fallen letter shelf is the tenth hole, with the name of a toll house that nobody knows. On the floor lie all the letters and all the envelopes. This opens Chapter 5 |
+## Facts that stay the same
 
-## The rule of the pigeon post
+- The wall has nine holes in three rows of three, with the numbers 1 to 9.
+- The ten pigeons of the house are Ada, Bix, Coro, Dot, Elma, Fitz, Gus, Hob, Ivy and Juno. Juno is the last one.
+- Tale 4.1 is on a Thursday evening. The race of the hundred pigeons is on the Saturday after it (4.2). The post office is open on Monday (4.3). The lighthouse is on Monday evening (4.4). The ferry leaves on Tuesday morning (4.5). The dream is in the night after that (4.6).
+- "Hole" is the place of a pigeon, and later each place that a thing can be put into. Squares, chains, remainders, pieces of a circle and cards are holes too.
 
-The rules hang on the wall and are signed "for the mayor, who is out for a walk".
+## The knowledge list
 
-1. Each pigeon of the post sleeps in a hole.
-2. No pigeon shares its hole.
-
-Each of the two rules can be kept alone. With ten pigeons and nine holes nobody can keep both. There is an easy way out, which is to send one pigeon away. The postmaster cannot do that, because he would have to say which one.
-
-In each tale it is again **ten and nine**. There are ten things, and there are nine places for them, and the places look different each time.
-
-| Tale | The ten | The nine holes |
-| --- | --- | --- |
-| 4.1 | pigeons | holes in the wall |
-| 4.2 | ten times ten pigeons | the same holes, and now each one has several guests |
-| 4.3 | spots on a stamp, totals of letters, numbers up to 18 | small squares, remainders, odd parts |
-| 4.4 | dots on the dial of a clock | the pieces of the ring between them |
-| 4.5 | people in a queue | pairs of two small numbers |
-| 4.6 | evenings without end | the holes in the wall again |
-
-## The chain
-
-| Day | Tale | What happens | Then |
+| Section | Idea | Wrong belief | Scene |
 | --- | --- | --- | --- |
-| Monday | 4.1 Ten Pigeons, Nine Holes | Oliver carries pigeons for a whole evening. Alice stands with her back to the wall and knows that two are together, and she cannot say where | so the postmaster writes to the inspector that it must happen, and far out over the sea a cloud begins to coo |
-| Tuesday | 4.2 Somebody Is at Least Average | Ninety guests have lost their roofs in the storm. The inspector answers that no hole may be fuller than the average. The boards hold eleven pigeons, and one hole has at least twelve | so they count by the light of a lamp and put the only plank under the right hole, and the letters of the last nine days are still lying there |
-| Wednesday | 4.3 What the Hole Is | Oliver opens a counter for things that must happen and takes a walnut for each answer. The holes are squares, remainders and odd parts | so he is rich, and a man brings him a clock that is always wrong |
-| Thursday | 4.4 A Fraction by the Post | The clock with one hand gains a little more than three hours each day. After seven days it is right to half a minute, and the ring of the clock says that something like this must happen | so 22/7 flies to the inspector, and the telegram says that she comes tomorrow night on the ferry, storm or no storm |
-| Friday | 4.5 The Queue for the Ferry | Nine people stand in the rain and cannot hold the tarpaulin. The tenth one makes it possible, whoever it is. It is the postmaster, who has left the post | so nobody is in the post when the window opens, and the letter shelf falls |
-| Saturday | 4.6 Pigeons without End | The inspector wants to stay until each hole has been shared for the last time. She sees that this evening does not come, and she signs | so the post may keep its pigeons, and all the letters lie on the floor |
+| 4.1 | More things than holes, and each thing is in a hole: some hole has at least two things | With enough care each can have its own | Oliver, a ladder and one evening |
+| 4.1 | The reason is a sum: at most one in each of nine holes is at most nine in all | One must try all the ways | $9^{10}$ ways to go to bed, and one line of addition |
+| 4.1 | Both conditions are needed | The principle has an exception | The tenth pigeon sits on Oliver's cap |
+| 4.1 | It says that a shared hole exists. It does not say which hole, who, how many, or that no hole is empty | There is exactly one shared hole with exactly two | Five attempts, five pictures |
+| 4.1 | Read from the back: if nobody shares, there are at most as many things as holes (injective map) | Two different statements | The rule of the Head Office |
+| 4.1 | Things, holes, and what sharing means: three questions for each use | Holes are made of wood | Months, pairs of neighbours, numbers of hairs |
+| 4.2 | $m$ things in $n$ holes: some hole has at least $\lceil m/n\rceil$ | The fullest hole has exactly that many | 100 pigeons and 9 holes give at least 12 |
+| 4.2 | The sign $\lceil x\rceil$ is the smallest whole number that is not below $x$ | It is the ordinary rounding | 11.1 becomes 12 |
+| 4.2 | The number cannot be made larger: spread evenly, and no hole has more than $\lceil m/n\rceil$ | A good promise is the best promise | One hole of 12 and eight of 11 |
+| 4.2 | In a list of numbers some number is at least the average, and some number is at most the average. This is also true for numbers that are not whole | All can be above the average | Nine complaints on one day |
+| 4.2 | It does not say how many are above the average, or which | Half of them are above | The hole with all hundred |
+| 4.2 | Averages find a hidden sum: ten bags in a ring, three neighbours with at least 17. The best possible promise is 18, so a bound from the average can be too modest | A bound that is proved is the best one | The ring of ten bags |
+| 4.3 | The work is to choose the holes: few enough, and sharing must mean what we want | The problem says what the holes are | Ten crumbs on a stamp, and three ways to cut it |
+| 4.3 | Ten points in a square of side 3: two at most $\sqrt2$ apart. A point on a line goes to one of its squares | The points must be in the middle of a square | The stamp |
+| 4.3 | Eleven numbers from 1 to 20: one divides another. The holes are chains of doubles | The holes are always equally large | The rings of the pigeons |
+| 4.3 | Nine days: a run of days in a row whose total is divisible by 9. The pigeons are the running totals | The pigeons are the things that the question names | The letters of nine days |
+| 4.3 | Ten coins from 1 to 100: two groups without a common coin and with equal sums. The pigeons are the groups | Ten coins are too few for a hundred values | 1023 groups and fewer than 1000 sums |
+| 4.4 | Ten directions and nine pieces of the circle: two are in one piece, and their difference in minutes brings the lamp nearly back | A crooked angle never comes near its start | The lamp that jumps once a minute |
+| 4.4 | The gaps between ten directions add up to a full turn, so one gap is at most a tenth | The best bound comes from the first choice of holes | 40 degrees becomes 36 |
+| 4.4 | For each real $\alpha$ and each $n$ there are $q\le n$ and $p$ with $\lvert q\alpha-p\rvert\le1/(n+1)$, so $\lvert\alpha-p/q\rvert<1/q^2$ | A fraction with the bottom $q$ is only good to $1/(2q)$ | 22/7, 333/106 and 355/113 |
+| 4.4 | An irrational $\alpha$ has endlessly many such fractions, a rational one only finitely many | More digits are the only way to be near | The lamp that comes back exactly |
+| 4.5 | Among ten different heights in a row four rise or four fall, whatever the row is | A clever mix avoids it | Oliver arranges the queue |
+| 4.5 | Each person gets a card with two numbers, and no two cards are equal | One must search all groups of four | The later one is taller or shorter |
+| 4.5 | Nine cards with numbers up to 3, and ten people | The proof is a new trick | The wall with nine holes again |
+| 4.5 | With nine people it can be avoided | Nine would be enough | 3 2 1, 6 5 4, 9 8 7 |
+| 4.5 | $rs+1$ people: $r+1$ rise or $s+1$ fall. Among $n$ people there is a stair of at least $\sqrt n$ | The length grows with half of the row | The table of queues |
+| 4.6 | Endlessly many things in finitely many holes: some hole gets endlessly many | Each hole gets endlessly many | A dream in which the pigeons do not stop |
+| 4.6 | Nobody can find the hole by watching for a time | The leader after a million evenings is the hole | Two books that begin alike |
+| 4.6 | It fails for endlessly many holes | Endless is always endless in one place | A wall without an end |
+| 4.6 | The digits of $\pi$: at least two digits come back without end, and nobody has proved it for the digit 7 | What is seen in the first trillion digits is proved | Ten holes for the digits |
+| 4.6 | Each endless row of numbers has an endless part that rises or an endless part that never rises | One needs a rule for the row | Who sees the sunrise |
 
-## Who finds what
+## The way in and the end of each tale
 
-| Tale | Who finds the idea | Who is wrong |
-| --- | --- | --- |
-| 4.1 | Alice, with her back to the wall | Oliver, who blames the pigeons |
-| 4.2 | Oliver, while he pours tea | The inspector, who takes the average for a limit. Alice, who wants to know which hole it is |
-| 4.3 | Oliver, all day long, and once Alice | Everybody who looks for the pigeons first and not for the holes |
-| 4.4 | Alice and the professor's dots | Oliver, who bets that the clock will never be right |
-| 4.5 | Both of them: Alice writes the two numbers, Oliver sees that there are nine labels | The baker, who wants to change places |
-| 4.6 | Alice, and then the inspector herself | The inspector, and the people who thought that the founders could not count |
-
-## Things that must agree
-
-- The pigeons have rings with the numbers 1 to 10. The holes have brass numbers from 1 to 9 and stand in three rows: 1, 2, 3 at the top, then 4, 5, 6, then 7, 8, 9. Under the brass there are older names, painted over.
-- To the right of the holes stands the large letter shelf. It reaches up to the ceiling. Nobody has ever moved it.
-- Until last week one pigeon was always on the way, so nobody noticed that there is one hole too few. Since the storm warning of Saturday all ten are at home.
-- The notebook of the postmaster: on Saturday No. 4 and No. 7 shared hole 2. On Sunday No. 1 and No. 9 shared hole 6. On Monday it was No. 3 and No. 10 in hole 5.
-- On Tuesday evening the holes 1 to 9 have 9, 14, 11, 12, 8, 15, 10, 11 and 10 pigeons. The guests fly home on Wednesday morning.
-- The letters of the nine days from Monday of last week to this Tuesday: 29, 37, 19, 40, 34, 15, 11, 23, 24. A bag holds nine letters. From Wednesday to Saturday it was 108 letters, and that is 12 full bags.
-- The clock has one hand, the long one. Each day it gains $\pi$ hours, which is a little less than 3 hours and 8.5 minutes. It was set right on Saturday at noon. After seven days it is 22 turns ahead, but for half a minute.
-- A pigeon carries a strip of paper for three digits.
-- The nine people in the queue stand so that no four of them get taller and no four get shorter. The tenth one is the postmaster.
-- The inspector comes for one night. She is a woman with a suitcase and a ruler. Nobody says her name.
-- At the end the shelf has fallen, the tenth hole has a plate with the words TOLL HOUSE, and a chick has hatched. So there are eleven pigeons and ten holes.
-- On the floor lie as many envelopes as letters. The night watch wants to help on the night to Sunday. At night the night watch sees nothing.
-- Oliver still takes seven walnuts each day. He still has at least one left.
-
-## New people
-
-| Person | Who |
-| --- | --- |
-| Gurrisk | The postmaster of the pigeon post. He is old, small and gentle, he has crumbs in all his pockets, and at each step his head nods like that of a pigeon. He says sorry to the pigeons, also when it was their fault. A search of the web on 2026-12-29 found no person or figure with this name |
-| The inspector of the posts | She believes only what she has seen, and so she has seen a lot. She is not unfriendly. First she is a letter, then a postcard, then a telegram |
-| The clockmaker | He brings the clock with one hand. He is a trade and has no name |
-
-## Cards
-
-| Tale | Subjects |
-| --- | --- |
-| 4.1 | The two men with the same number of hairs, 1622 and 1624; the pigeons of Paris and the letters on film |
-| 4.2 | Drivers who are better than the others; the friends who catch the flu first |
-| 4.3 | The boy Pósa and his soup; the word "pigeonhole" and the German drawer |
-| 4.4 | Zu Chongzhi and his lost book; the 206 teeth of Saturn |
-| 4.5 | Esther Klein, George Szekeres and the problem with a happy ending; patience, a game that sorts |
-| 4.6 | Which digits of $\pi$ never stop; Winkie, who came home with oil on her feathers |
+| Tale | Way in | Comic event | The question at the end |
+| --- | --- | --- | --- |
+| 4.1 | A letter from the Head Office with one rule | The tenth pigeon finds a place that is not a hole | How full is the fullest hole when a hundred come? |
+| 4.2 | Gurrisk must order one bowl that is large enough | Nine complaints with the same words | What is the hole when there is no wall? |
+| 4.3 | A sneeze over a new stamp | Oliver takes the scissors | Can a circle be cut into holes too? |
+| 4.4 | A pigeon that is afraid of the dark | Oliver runs after the light | Is there order in a row of people who did not want any? |
+| 4.5 | A picture for a stamp, and nobody gives up a place | Oliver sorts the queue so that it has no order | What if the row has no end? |
+| 4.6 | Gurrisk counts pigeons to fall asleep | Oliver waits for the last pigeon with sandwiches | Can one do this at the kitchen table? |
