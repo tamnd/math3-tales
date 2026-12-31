@@ -24,7 +24,7 @@ She measures heights in whole hundreds of metres and pulls in whole kilograms. C
 
 So 36 kites fly at 300 metres, and $25+45=70$ kites pull with at most 2 kilograms. Oliver took 36 hundredths of the 70 and got a little more than 25.
 
-Alice put a hundred matches in a row instead. The matches for the 36 high kites she marked from the left, and those for the 70 gentle kites from the right. Because $36+70$ is 106, at least 6 matches had both marks. Then she marked the gentle ones from the left as well, and now all 36 had both. By moving the marks one at a time she could reach each number between.
+Alice put a hundred matches in a row instead. The matches for the 36 high kites she marked from the left, and those for the 70 gentle kites from the right. That makes $36+70=106$ marks on only 100 matches, so at least 6 matches had both. Then she marked the gentle ones from the left as well, and now all 36 had both. By moving the marks one at a time she could reach each number between.
 
 ![Figure 2. The same two books, laid in two ways. In the first, 6 kites are high and gentle. In the second, 36 are.](figs/02-en.svg)
 
@@ -50,9 +50,9 @@ The harbour master can have $13+2=15$ kites. It is far less than Oliver thought.
 |     And will not know again.
 |
 | The cards knew both of every kite,
-|     The height, the pull, the string.
-| They warmed the workshop half a night
-|     And did not say a thing.
+|     A height and pull for each.
+| They warmed the loft from morning light,
+|     And now are out of reach.
 :::
 
 ## One kite, one point
@@ -73,7 +73,7 @@ A shoe shop needs the same. A list of the lengths of all feet and a list of thei
 
 ## The table with the words "at most"
 
-Orders love the words "at most". On Tuesday somebody asked for a kite for a balcony, at most 200 metres high and with at most 2 kilograms. That is four cells, $17+6+9+23=55$. To save herself this work the kite maker made a second table. In each place stands the number of all kites whose height is at most that of the column and whose pull is at most that of the row.
+Orders love the words "at most". On Tuesday of the next week somebody asked for a kite for a balcony, at most 200 metres high and with at most 2 kilograms. That is four cells, $17+6+9+23=55$. To save herself this work the kite maker made a second table. In each place stands the number of all kites whose height is at most that of the column and whose pull is at most that of the row.
 
 | | Height at most 1 | at most 2 | at most 3 |
 |---|---:|---:|---:|
@@ -85,7 +85,7 @@ Chapter 3 had such a table for one number. For two numbers it is called the **jo
 
 $$F(x,y)=P(X\le x,\,Y\le y).$$
 
-It belongs to a corner. Everything to the left of the point $(x,y)$ and below it counts. For example $F(2,2)=\frac{55}{100}$.
+It belongs to a corner of the plane: everything to the left of the point $(x,y)$ and below it counts. For example $F(2,2)=\frac{55}{100}$.
 
 Look at the top row, 27, 64, 100. No kite pulls with more than 3 kilograms, so in this row the pull forbids nothing, and it is the "at most" table of the height alone. The right column, 25, 70, 100 from below, is that of the pull alone. So the two books are still there, at the edge of the table.
 
@@ -116,11 +116,11 @@ It grows to the right and it grows upward. Then the kite maker asked how many of
 
 "I have been short of kites before," said the kite maker, "but never like this."
 
-For one number, Chapter 3 asked that the "at most" function grows from near 0 to near 1 and takes the upper value at each jump. For two numbers there is one condition more: the corner rule may not give a negative number for any rectangle.
+For one number, Chapter 3 asked that the "at most" function grows from near 0 to near 1. Where it jumps, as from 27 to 64 at the height 2, it already has the upper value there. For two numbers there is one condition more: the corner rule may not give a negative number for any rectangle.
 
 ## A kite that comes down anywhere
 
-On Wednesday a string broke. The kite came down on the field behind the loft, a square with a side of 100 metres. Take the side as 1, and suppose that no part of the field is preferred. Then the chance of a region is its area. For one number between 0 and 1, in Chapter 1, it was the length.
+One day later a string broke. The kite came down on the field behind the loft, a square with a side of 100 metres. Take the side as 1, and suppose that no part of the field is preferred. Then the chance of a region is its area. For one number between 0 and 1, in Chapter 1, it was the length.
 
 Now the pair is the landing place, and it has no table. There are too many places, and each single one has the area 0 and so the chance 0. The regions have chances all the same. At one corner of the field stands a post with a goat on a string of 100 metres. The goat reaches a quarter of a disc of radius 1. So it finds the kite with the chance
 
@@ -130,13 +130,13 @@ The function $F$ is there too. For $x$ and $y$ between 0 and 1 the corner region
 
 ![Figure 6. On the field a chance is an area. Left the quarter disc of the goat, right the corner region of the point (0.5, 0.6).](figs/06-en.svg)
 
-The quarter disc is not a rectangle. But one can fill it with small rectangles, and with smaller ones along its edge, and the corner rule gives the chance of each. So $F$ knows the chance of the goat as well. That $F$ always fixes the whole joint distribution, for each region that has a chance at all, we take on trust here. The proof needs the measures of the volume N6.
+The quarter disc is not a rectangle. But one can fill it with small rectangles, and with smaller ones along its edge, and the corner rule gives the chance of each. So $F$ knows the chance of the goat as well. That $F$ always fixes the whole joint distribution, for each region that has a chance at all, we take on trust here. The proof belongs to the volume on measure (N6).
 
 ## The road so far
 
 ![Figure 7. From two books to one table.](figs/07-en.svg)
 
-The kite maker sent fifteen kites to the pier. Then she laid the sheet with the first table under the window, so that the ink could dry. She did not copy it into two books. The wood under the window was warm from the sun, and Euclid the cat had been looking for a warm place since the morning.
+By then the sheet with the two tables was full of sums and thumb marks, so the kite maker took a clean one. In the morning she copied the sums at the edge from her two books, and in the evening the nine cells. The "at most" table she left out, because one can always make it from the first by adding. She lit the stove with the old sheet and laid the new one under the window, so that the ink could dry. The wood there was still warm from the sun, and Euclid the cat had been looking for a warm place all day.
 
 If one part of a table is gone, how much of it can one find again?
 
@@ -154,13 +154,13 @@ If one part of a table is gone, how much of it can one find again?
 >
 > **The single ones:** if $y$ grows without end, $F(x,y)$ goes to $P(X\le x)$. If $x$ grows without end, it goes to $P(Y\le y)$. These two do not fix $F$.
 
-The sign $\in$ is read "lies in". A Borel set is a set that one can build from rectangles, in finitely or countably many steps, and each region that one can draw is of this kind. Chapter 1 told why one cannot take simply all sets.
+The sign $\in$ is read "lies in". A Borel set is a set that one can build from rectangles step by step. There may be endlessly many steps, if one can number them 1, 2, 3 and so on. Each region that one can draw is of this kind. Chapter 1 told why one cannot take simply all sets.
 
 ## Alice's notebook
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
-| The pair $(X,Y)$ | One hand, one kite, two numbers | Keep together what belongs together |
+| The pair $(X,Y)$ | One hand, one kite, two numbers | Ask about both numbers at once |
 | Joint distribution | Dots in a region of the plane | Answer each question about both |
 | $F(x,y)$ | A corner, open to the left and down | Answer "at most" without a new count |
 | Corner rule | Taken away twice, given back once | Get each rectangle from $F$ |

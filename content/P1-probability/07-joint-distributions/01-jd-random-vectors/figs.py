@@ -12,7 +12,7 @@ TEXT = {
         x='height X, in hundreds of metres', y='pull Y (kg)', order='the order: 15 kites',
         corner=[['height and pull', 'at most 3'], ['height', 'at most 1'], ['pull', 'at most 1'], ['both', 'at most 1'], ['both', 'more than 1']], axes='height X to the right, pull Y upward',
         top='Oliver’s “at most” table', inside='the kites in the cells', row=['pull 3', 'pull 1 or 2'], col=['height 1 or 2', 'height 3'],
-        rows=['pull at most 3', 'pull at most 2'], cols=['height at most 2', 'height at most 3'],
+        rows=['pull at most 3', 'pull at most 2'], cols=['height at most 2', 'at most 3'],
         goat='post with the goat', gfield='chance: area of the quarter disc', rfield='F(0.5, 0.6) = 0.5 · 0.6 = 0.3',
         road=[('Two lists', '36 and 70'), ('One table', '15 kites for the pier'), ('One point', 'the pair (X, Y)'),
               ('Each region', 'joint distribution'), ('A corner', 'F(x, y), “at most”'), ('Four corners', 'a rectangle, never below 0')],
@@ -29,7 +29,7 @@ TEXT = {
         x='độ cao X, tính bằng trăm mét', y='sức kéo Y (kg)', order='đơn hàng: 15 con',
         corner=[['cao và kéo', 'nhiều nhất 3'], ['cao', 'nhiều nhất 1'], ['kéo', 'nhiều nhất 1'], ['cả hai', 'nhiều nhất 1'], ['cả hai', 'hơn 1']], axes='độ cao X tính sang phải, sức kéo Y tính lên trên',
         top='Bảng “nhiều nhất” của Oliver', inside='số diều trong các ô', row=['kéo 3', 'kéo 1 hoặc 2'], col=['cao 1 hoặc 2', 'cao 3'],
-        rows=['kéo nhiều nhất 3', 'kéo nhiều nhất 2'], cols=['cao nhiều nhất 2', 'cao nhiều nhất 3'],
+        rows=['kéo nhiều nhất 3', 'kéo nhiều nhất 2'], cols=['cao nhiều nhất 2', 'nhiều nhất 3'],
         goat='cọc buộc dê', gfield='xác suất: diện tích phần tư hình tròn', rfield='F(0,5; 0,6) = 0,5 · 0,6 = 0,3',
         road=[('Hai danh sách', '36 và 70'), ('Một cái bảng', '15 con cho cầu tàu'), ('Một điểm', 'cặp (X; Y)'),
               ('Mỗi vùng', 'phân phối đồng thời'), ('Một cái góc', 'F(x; y), “nhiều nhất”'), ('Bốn góc', 'hình chữ nhật, không âm')],
@@ -159,20 +159,20 @@ def corners(t, num):
 def minus(t, num):
     s = Sheet(700, 250)
     s.text(240, 30, t['top'], bold=True)
-    s.text(565, 30, t['inside'], bold=True)
+    s.text(577, 30, t['inside'], bold=True)
     for j, y in enumerate((3, 2)):
         s.text(118, 118 + 66 * j, t['rows'][j], at='end', size=14)
         for i, x in enumerate((2, 3)):
             s.cell(130 + 116 * i, 84 + 66 * j, 110, 58, num(INVENTED[x, y]), BLUE, .18, bold=True)
     for i in (0, 1):
         s.text(185 + 116 * i, 70, t['cols'][i], size=14)
-        s.text(518 + 100 * i, 70, t['col'][i], size=14)
-        s.text(458, 118 + 66 * i, t['row'][i], at='end', size=14)
+        s.text(530 + 100 * i, 70, t['col'][i], size=14)
+        s.text(470, 118 + 66 * i, t['row'][i], at='end', size=14)
     inside = ((INVENTED[2, 3] - INVENTED[2, 2], MINUS), (INVENTED[2, 2], INVENTED[3, 2] - INVENTED[2, 2]))
     for j in (0, 1):
         for i in (0, 1):
             bad = inside[j][i] < 0
-            s.cell(470 + 100 * i, 84 + 66 * j, 94, 58, num(inside[j][i]), ORANGE if bad else SAND, .85 if bad else 1, '#fff' if bad else INK, bold=bad)
+            s.cell(482 + 100 * i, 84 + 66 * j, 94, 58, num(inside[j][i]), ORANGE if bad else SAND, .85 if bad else 1, '#fff' if bad else INK, bold=bad)
     return s
 
 

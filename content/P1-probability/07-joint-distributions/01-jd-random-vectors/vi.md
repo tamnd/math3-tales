@@ -24,7 +24,7 @@ Bác đo độ cao tròn đến hàng trăm mét, đo sức kéo tròn đến ki
 
 Vậy có 36 con lên được 300 mét, và $25+45=70$ con kéo nhiều nhất 2 kilôgam. Oliver lấy 36 phần trăm của 70, được hơn 25 một chút.
 
-Alice thì xếp một trăm que diêm thành hàng. Cô đánh dấu 36 que cho những con bay cao, tính từ bên trái, rồi đánh dấu 70 que cho những con kéo nhẹ, tính từ bên phải. Vì $36+70$ là 106 nên ít nhất 6 que mang cả hai dấu. Sau đó cô đánh dấu những con kéo nhẹ cũng từ bên trái, và lần này cả 36 que đều có hai dấu. Dời từng dấu một, cô đi được qua mọi số nguyên ở giữa.
+Alice thì xếp một trăm que diêm thành hàng. Cô đánh dấu 36 que cho những con bay cao, tính từ bên trái, rồi đánh dấu 70 que cho những con kéo nhẹ, tính từ bên phải. Thế là $36+70=106$ dấu trên chỉ 100 que, nên ít nhất 6 que mang cả hai dấu. Sau đó cô đánh dấu những con kéo nhẹ cũng từ bên trái, và lần này cả 36 que đều có hai dấu. Dời từng dấu một, cô đi được qua mọi số nguyên ở giữa.
 
 ![Hình 2. Cùng hai cuốn sổ, xếp theo hai cách. Cách thứ nhất có 6 con vừa bay cao vừa kéo nhẹ. Cách thứ hai có 36 con.](figs/02-vi.svg)
 
@@ -73,7 +73,7 @@ Tiệm giày cũng cần đúng thứ ấy. Một danh sách chiều dài và m�
 
 ## Cái bảng "nhiều nhất"
 
-Đơn hàng hay dùng chữ "nhiều nhất". Thứ ba, có người hỏi mua diều chơi ở ban công, cao nhiều nhất 200 mét, kéo nhiều nhất 2 kilôgam. Đó là bốn ô, $17+6+9+23=55$. Để khỏi phải cộng mỗi lần có người hỏi, bác thợ diều lập một bảng thứ hai. Ở mỗi ô, bác ghi số con diều có độ cao không quá số của cột và sức kéo không quá số của hàng.
+Đơn hàng hay dùng chữ "nhiều nhất". Thứ ba tuần sau, có người hỏi mua diều chơi ở ban công, cao nhiều nhất 200 mét, kéo nhiều nhất 2 kilôgam. Đó là bốn ô, $17+6+9+23=55$. Để khỏi phải cộng mỗi lần có người hỏi, bác thợ diều lập một bảng thứ hai. Ở mỗi ô, bác ghi số con diều có độ cao không quá số của cột và sức kéo không quá số của hàng.
 
 | | Cao nhiều nhất 1 | nhiều nhất 2 | nhiều nhất 3 |
 |---|---:|---:|---:|
@@ -85,9 +85,9 @@ Tiệm giày cũng cần đúng thứ ấy. Một danh sách chiều dài và m�
 
 $$F(x;\,y)=P(X\le x,\,Y\le y).$$
 
-Hàm này gắn với một cái góc: tính tất cả những gì nằm bên trái và bên dưới điểm $(x;\ y)$. Chẳng hạn $F(2;\ 2)=\frac{55}{100}$.
+Hàm này ứng với một góc của mặt phẳng: tính tất cả những gì nằm bên trái và bên dưới điểm $(x;\ y)$. Chẳng hạn $F(2;\ 2)=\frac{55}{100}$.
 
-Hãy nhìn hàng trên cùng, 27, 64, 100. Không con diều nào kéo quá 3 kilôgam, nên ở hàng này điều kiện về sức kéo không loại con nào, và đây là bảng "nhiều nhất" của riêng độ cao. Cột bên phải, đọc từ dưới lên là 25, 70, 100, là của riêng sức kéo. Vậy hai cuốn sổ vẫn còn đó, nằm ở mép bảng.
+Hãy nhìn hàng trên cùng, 27, 64, 100. Không con diều nào kéo quá 3 kilôgam, nên đòi hỏi về sức kéo ở hàng này con nào cũng đạt, và đây là bảng "nhiều nhất" của riêng độ cao. Cột bên phải, đọc từ dưới lên là 25, 70, 100, là của riêng sức kéo. Vậy hai cuốn sổ vẫn còn đó, nằm ở mép bảng.
 
 Từ bảng này có tìm lại được từng nhóm diều không? Giả sử ai đó muốn diều cao hơn 1 và kéo hơn 1. Alice cầm bút chì, chỉ dùng bốn con số. Số diều cao nhiều nhất 3 và kéo nhiều nhất 3 là 100. Bớt đi 27 con cao nhiều nhất 1, bớt đi 25 con kéo nhiều nhất 1. Khi ấy 17 con vừa thấp vừa nhẹ đã bị bớt hai lần, nên phải cộng trả một lần:
 
@@ -103,7 +103,7 @@ $$\begin{aligned}&P(a<X\le b,\;c<Y\le d)\\&\quad=F(b;\,d)-F(a;\,d)-F(b;\,c)+F(a;
 
 ## Âm hai mươi con diều
 
-Oliver không muốn mỗi lần có thêm một trăm con diều lại chờ ba ngày. Cậu ngồi vào bàn, tự nghĩ ra một bảng "nhiều nhất". Cậu bảo chỉ cần số tăng dần sang phải và tăng dần lên trên, vì cho phép nhiều hơn thì được nhiều hơn. Đây là một phần của bảng ấy:
+Oliver không muốn mỗi lần có thêm một trăm con diều lại chờ ba ngày. Cậu ngồi vào bàn, tự nghĩ ra một bảng "nhiều nhất". Cậu bảo chỉ cần số tăng dần sang phải và tăng dần lên trên, vì nới giới hạn ra thì số diều không thể giảm. Đây là một phần của bảng ấy:
 
 | | Cao nhiều nhất 2 | nhiều nhất 3 |
 |---|---:|---:|
@@ -116,11 +116,11 @@ Số có tăng sang phải, có tăng lên trên. Rồi bác thợ diều hỏi 
 
 "Bác từng thiếu diều," bác thợ diều nói, "nhưng chưa bao giờ thiếu đến mức này."
 
-Với một con số, Chương 3 đòi hỏi hàm "nhiều nhất" tăng từ gần 0 đến gần 1, và ở mỗi chỗ nhảy thì lấy giá trị phía trên. Với hai con số có thêm một điều kiện: dù chọn hình chữ nhật nào, quy tắc bốn góc cũng không được cho ra số âm.
+Với một con số, Chương 3 đòi hỏi hàm "nhiều nhất" tăng từ gần 0 đến gần 1. Ở chỗ nhảy, như từ 27 lên 64 tại độ cao 2, hàm lấy ngay giá trị phía trên. Với hai con số có thêm một điều kiện: dù chọn hình chữ nhật nào, quy tắc bốn góc cũng không được cho ra số âm.
 
 ## Con diều rơi ở đâu cũng được
 
-Thứ tư, một sợi dây đứt. Con diều rơi xuống bãi cỏ sau gác diều, một hình vuông mỗi cạnh 100 mét. Lấy cạnh ấy làm 1, và giả sử không chỗ nào trên bãi được ưu tiên. Khi ấy xác suất của một vùng là diện tích của nó. Ở Chương 1, với một con số giữa 0 và 1, xác suất là độ dài.
+Hôm sau, một sợi dây đứt. Con diều rơi xuống bãi cỏ sau gác diều, một hình vuông mỗi cạnh 100 mét. Lấy cạnh ấy làm 1, và giả sử không chỗ nào trên bãi được ưu tiên. Khi ấy xác suất của một vùng là diện tích của nó. Ở Chương 1, với một con số giữa 0 và 1, xác suất là độ dài.
 
 Bây giờ cặp số là chỗ diều rơi, và không lập bảng được nữa. Có quá nhiều chỗ, mà mỗi điểm riêng lẻ có diện tích 0, nên có xác suất 0. Các vùng thì vẫn có xác suất. Ở một góc bãi có cái cọc buộc một con dê, dây dài 100 mét. Con dê đi tới được một phần tư hình tròn bán kính 1. Vậy nó gặp con diều với xác suất
 
@@ -130,13 +130,13 @@ Hàm $F$ cũng vẫn còn. Với $x$ và $y$ giữa 0 và 1, vùng ở góc là 
 
 ![Hình 6. Trên bãi cỏ, xác suất là diện tích. Bên trái là phần tư hình tròn của con dê, bên phải là vùng góc của điểm (0,5; 0,6).](figs/06-vi.svg)
 
-Phần tư hình tròn không phải hình chữ nhật. Nhưng ta lấp được nó bằng những hình chữ nhật nhỏ, sát mép thì dùng hình nhỏ hơn nữa, và quy tắc bốn góc cho xác suất của từng hình. Vậy $F$ cũng biết xác suất của con dê. Hàm $F$ luôn xác định trọn vẹn phân phối đồng thời, cho mọi vùng có xác suất. Điều này ở đây ta tạm tin, vì chứng minh cần đến độ đo của tập N6.
+Phần tư hình tròn không phải hình chữ nhật. Nhưng ta lấp được nó bằng những hình chữ nhật nhỏ, sát mép thì dùng hình nhỏ hơn nữa, và quy tắc bốn góc cho xác suất của từng hình. Vậy $F$ cũng biết xác suất của con dê. Hàm $F$ luôn xác định trọn vẹn phân phối đồng thời, cho mọi vùng mà ta gán được xác suất. Điều này ở đây ta tạm tin, chứng minh thuộc về tập sách về độ đo (N6).
 
 ## Con đường đã đi
 
 ![Hình 7. Từ hai cuốn sổ đến một cái bảng.](figs/07-vi.svg)
 
-Bác thợ diều gửi mười lăm con diều ra cầu tàu. Rồi bác đặt tờ giấy có cái bảng thứ nhất dưới cửa sổ cho khô mực. Lần này bác không chép ra hai cuốn sổ nữa. Mặt gỗ dưới cửa sổ được nắng sưởi ấm, mà con mèo Euclid từ sáng đã đi tìm một chỗ ấm.
+Đến lúc này, tờ giấy có hai cái bảng đã đầy phép tính và dấu tay, nên bác thợ diều lấy một tờ sạch. Buổi sáng bác chép các tổng ở mép từ hai cuốn sổ, buổi tối chép chín ô bên trong. Bảng "nhiều nhất" thì bác bỏ qua, vì lúc nào cũng cộng lại được từ bảng thứ nhất. Bác nhóm lò bằng tờ giấy cũ, rồi đặt tờ mới dưới cửa sổ cho khô mực. Mặt gỗ ở đó còn ấm nắng, mà con mèo Euclid thì cả ngày đi tìm một chỗ ấm.
 
 Nếu một phần của bảng mất đi thì phần còn lại giúp ta tìm lại được bao nhiêu?
 
@@ -154,17 +154,17 @@ Nếu một phần của bảng mất đi thì phần còn lại giúp ta tìm l
 >
 > **Từng số riêng:** khi $y$ tăng ra vô cực, $F(x;\ y)$ tiến đến $P(X\le x)$. Khi $x$ tăng ra vô cực, nó tiến đến $P(Y\le y)$. Hai hàm riêng này không xác định được $F$.
 
-Dấu $\in$ đọc là "thuộc". Tập Borel là tập dựng được từ các hình chữ nhật, qua hữu hạn hoặc đếm được bước, và mọi vùng ta vẽ được đều thuộc loại này. Chương 1 đã kể vì sao không thể lấy tất cả các tập.
+Dấu $\in$ đọc là "thuộc". Tập Borel là tập dựng được dần từ các hình chữ nhật. Số bước có thể vô hạn, miễn là đánh số được bước 1, bước 2, bước 3 và cứ thế. Mọi vùng ta vẽ được đều thuộc loại này. Chương 1 đã kể vì sao không thể lấy tất cả các tập.
 
 ## Sổ tay của Alice
 
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| Cặp $(X;\ Y)$ | Một bàn tay, một con diều, hai con số | Giữ hai thứ đi với nhau ở cạnh nhau |
+| Cặp $(X;\ Y)$ | Một bàn tay, một con diều, hai con số | Hỏi về cả hai số cùng một lúc |
 | Phân phối đồng thời | Những chấm trong một vùng của mặt phẳng | Trả lời mọi câu hỏi về cả hai số |
 | $F(x;\ y)$ | Một cái góc mở về bên trái và xuống dưới | Trả lời "nhiều nhất" mà không phải đếm lại |
 | Quy tắc bốn góc | Bớt hai lần thì cộng trả một lần | Từ $F$ tìm ra mọi hình chữ nhật |
-| Không bao giờ âm | Âm hai mươi con diều của Oliver | Biết một bảng có thể có thật hay không |
+| Không bao giờ âm | Âm hai mươi con diều của Oliver | Biết một bảng như thế có tồn tại được không |
 | Hai danh sách riêng | Hai cuốn sổ và một nắm tro ấm | Nhớ điều mà chúng không nói |
 
 ## Thử nghĩ xem
