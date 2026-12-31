@@ -40,6 +40,10 @@ if __name__ == '__main__':
     assert times(HALF[:4], HALF[:4])[:5] == [1, 1, 0, 0, F(5, 64)]
     assert times(HALF, HALF)[:40] == [1, 1] + [0] * 38
     assert times(times(labels(F(1, 3), 20), labels(F(1, 3), 20)), labels(F(1, 3), 20))[:20] == [1, 1] + [0] * 18
+    # the table of the slope lamp
+    down = [(n + 1) * HALF[n + 1] for n in range(4)]
+    both = [p + q for p, q in zip(down, [0, *down], strict=False)]
+    assert down == [F(1, 2), F(-1, 4), F(3, 16), F(-5, 32)] and both == [F(1, 2), F(1, 4), F(-1, 16), F(1, 32)]
     # (n+1) c_(n+1) + n c_n = c_n / 2
     assert all((n + 1) * HALF[n + 1] + n * HALF[n] == HALF[n] / 2 for n in range(39))
     # the ratio of two shares at the size x: |1/2 - n|/(n + 1) < 1 and it goes to 1

@@ -5,34 +5,43 @@ from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
 from sums import side
 
 TEXT = {
-    'en': dict(spans='height, spans', small='side 1, area 1', strip='x/2', hole='missing: x²/4', ring='the ring of light', power='exponent {}', stop='here it stops', on='and so on',
+    'en': dict(spans='height, spans', small='side 1, area 1', strip='x/2', hole='missing', cut='cut off: x²/8 wide', ring='the ring of light', power='exponent {}', stop='here it stops', on='and so on',
                light='the light B', square='its square', ratio='the square divided by 1 + x', side='the side', after='wick {}', dark='dark', area='area {}', times='read here, then times {}',
                road=[('Strips and corners', 'one label at each step'), ('The labels', '1, 1/2, −1/8, 1/16'), ('The rule', 'times (a − n)/(n + 1)'), ('A flat line', 'the square is 1 + x'), ('The light is the side', 'inside the ring'), ('Never at height 0', 'so it stays above the floor')],
-               titles=['A square carpet with two strips and a missing corner', 'Two rows of labels, one that stops and one that goes on', 'The light, its square and a flat line', 'The square root of 1 + x and its lamp',
+               titles=['A square carpet with two strips and a missing corner, and two thin strips cut off', 'Two rows of labels, one that stops and one that goes on', 'The light, its square and a flat line', 'The square root of 1 + x and its lamp',
                        'Areas far away are read near the lamp', 'From strips and rule to the side of the carpet']),
-    'vi': dict(spans='độ cao, gang', small='cạnh 1, diện tích 1', strip='x/2', hole='còn hở: x²/4', ring='vòng sáng', power='số mũ {}', stop='dừng ở đây', on='và cứ thế',
+    'vi': dict(spans='độ cao, gang', small='cạnh 1, diện tích 1', strip='x/2', hole='còn hở', cut='cắt bớt: rộng x²/8', ring='vòng sáng', power='số mũ {}', stop='dừng ở đây', on='và cứ thế',
                light='ánh sáng B', square='bình phương của nó', ratio='bình phương chia cho 1 + x', side='cạnh tấm thảm', after='sợi số {}', dark='tối', area='diện tích {}', times='đọc ở đây, rồi nhân {}',
-               road=[('Dải vải và góc', 'mỗi bước được một nhãn'), ('Các nhãn', '1, 1/2, −1/8, 1/16'), ('Quy tắc', 'nhân với (a − n)/(n + 1)'), ('Đường nằm ngang', 'bình phương là 1 + x'), ('Ánh sáng là cạnh', 'ở trong vòng sáng'), ('Không bao giờ cao 0', 'nên luôn ở trên sàn')],
-               titles=['Tấm thảm vuông có thêm hai dải và một góc hở', 'Hai hàng nhãn, một hàng dừng và một hàng đi mãi', 'Ánh sáng, bình phương của nó và một đường nằm ngang', 'Căn bậc hai của 1 + x và ngọn đèn của nó',
+               road=[('Dải vải và góc', 'mỗi bước được một nhãn'), ('Các nhãn', '1, 1/2, −1/8, 1/16'), ('Quy tắc', 'nhân với (a − n)/(n + 1)'), ('Đường nằm ngang', 'bình phương là 1 + x'), ('Ánh sáng là cạnh', 'ở trong vòng sáng'), ('Không chạm độ cao 0', 'nên luôn ở trên sàn')],
+               titles=['Tấm thảm vuông có thêm hai dải và một góc hở, rồi hai dải mảnh bị cắt bớt', 'Hai hàng nhãn, một hàng dừng và một hàng đi mãi', 'Ánh sáng, bình phương của nó và một đường nằm ngang', 'Căn bậc hai của 1 + x và ngọn đèn của nó',
                        'Những diện tích ở xa được đọc gần đèn', 'Từ dải vải và quy tắc đến cạnh tấm thảm']),
 }
 
 
 def carpet(t, num):
     s = Sheet(700, 330)
-    x, y, a, b = 190, 70, 230, 56
+    x, y, a, b = 50, 76, 200, 60                       # x/2 = 0.3, so x^2/8 = 0.045
     s.rect(x, y, a, a, BLUE, INK, opacity=.18)
     s.rect(x + a, y, b, a, ORANGE, INK, opacity=.4)
     s.rect(x, y - b, a, b, ORANGE, INK, opacity=.4)
     s.line(x + a, y - b, x + a + b, y - b, GREY, 2, '6 5')
     s.line(x + a + b, y - b, x + a + b, y, GREY, 2, '6 5')
-    s.text(x + a / 2, y + a / 2 + 6, t['small'], size=17, bold=True)
+    s.text(x + a / 2, y + a / 2 + 6, t['small'], size=16, bold=True)
     s.text(x + a / 2, y - b / 2 + 6, t['strip'], size=16, bold=True)
     s.text(x + a + b / 2, y + a / 2 + 6, t['strip'], size=16, bold=True)
-    s.text(x + a + b + 14, y - b / 2 + 6, t['hole'], at='start', size=16, bold=True)
-    s.text(x + a / 2, y + a + 22, num(1), size=16)
-    s.text(x + a + b / 2, y + a + 22, t['strip'], size=16)
-    s.text(x - 14, y + a / 2 + 6, num(1), size=16)
+    s.text(x + a + b / 2, y - b / 2 + 6, 'x²/4', size=16, bold=True)
+    s.text(x + a + b + 10, y - b / 2 + 6, t['hole'], at='start', size=15)
+    s.text(x + a / 2, y + a + 24, num(1), size=16)
+    s.text(x + a + b / 2, y + a + 24, t['strip'], size=16)
+    s.text(x - 16, y + a / 2 + 6, num(1), size=16)
+    x, y, a, b = 415, 16, 260, 9
+    s.rect(x, y + b, a - b, a - b, BLUE, INK, opacity=.18)
+    s.rect(x, y, a, b, GREY, INK, opacity=.5)
+    s.rect(x + a - b, y, b, a, GREY, INK, opacity=.5)
+    s.line(x + a / 2, y + 40, x + a / 2, y + b + 3, INK, 1.5)
+    s.text(x + a / 2, y + 58, t['cut'], size=15, bold=True)
+    s.line(x + a - 60, y + 70, x + a - b - 3, y + 92, INK, 1.5)
+    s.text(x + a / 2, y + a + 24, '1 + x/2', size=16)
     return s
 
 
@@ -121,7 +130,7 @@ def scaling(t, num):
         s.dot(x0 + at * u, y, BLUE, 7)
         s.path(f'M {fx - 8} {y - 14} Q {(fx + x0) / 2} {y - 62} {x0 + at * u + 14} {y - 16}', stroke=BLUE, width=2)
         s.arrow(x0 + at * u + 22, y - 20, x0 + at * u + 8, y - 11, BLUE, 2)
-        s.text(x0 + at * u + (6 if far == '9' else 18), y + 26, near, BLUE, size=15, bold=True)
+        s.text(x0 + at * u + (6 if far == '9' else 28), y + 26, near, BLUE, size=15, bold=True)
         s.text(x0 + at * u + 6, y + 48, t['times'].format(by), BLUE, 'start', 15)
     return s
 
