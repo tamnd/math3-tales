@@ -11,8 +11,8 @@ RIGHT, FIRST, SECOND = 76988, 76998, 76898  # the true product, and the two bill
 if __name__ == '__main__':
     assert 52 == 7 * 7 + 3 and 40 == 5 * 7 + 5 and 92 == 13 * 7 + 1 and (3 + 5) % 7 == 1
     assert [n for n in range(1, 60) if n % 7 == 3] == [3, 10, 17, 24, 31, 38, 45, 52, 59] and -1 % 7 == 6
-    assert 52 * 40 == 2080 == 297 * 7 + 1 and 15 % 7 == 1 and 49 * 35 + 49 * 5 + 3 * 35 + 15 == 2080
-    assert [49 * 35, 49 * 5, 3 * 35, 3 * 5] == [1715, 245, 105, 15] and all(x % 7 == 0 for x in (1715, 245, 105))
+    assert 52 * 27 == 1404 == 200 * 7 + 4 and 27 == 3 * 7 + 6 and 18 % 7 == 4 and 49 * 21 + 49 * 6 + 3 * 21 + 18 == 1404
+    assert [49 * 21, 49 * 6, 3 * 21, 3 * 6] == [1029, 294, 63, 18] and all(x % 7 == 0 for x in (1029, 294, 63))
     assert SHEETS * PRICE == RIGHT and [digits(n) for n in (SHEETS, PRICE, RIGHT, FIRST, SECOND)] == [10, 11, 38, 39, 38]
     assert [n % 9 for n in (SHEETS, PRICE, RIGHT, FIRST, SECOND)] == [1, 2, 2, 3, 2]
     assert [n % 7 for n in (SHEETS, PRICE, RIGHT, FIRST, SECOND)] == [3, 3, 2, 5, 3] and 3 * 3 % 7 == 2

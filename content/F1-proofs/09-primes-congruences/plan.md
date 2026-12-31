@@ -24,7 +24,7 @@ The days: Monday 9.1, Tuesday 9.2, Wednesday 9.3, Thursday 9.4, Friday morning 9
 | 9.3 | The sentence fails in Even Street | Unique factorization holds in each world of numbers | 60 = 2 · 30 = 6 · 10 |
 | 9.3 | Divisors, greatest common divisor and least common multiple from the recipe | One must try all numbers | 24 divisors of 360, 360 and 84 |
 | 9.4 Congruences | Two numbers are congruent if their difference is a multiple of n, and this is the same as equal remainders | The quotient matters too | The hand on the clock with seven hours |
-| 9.4 | One may take remainders before one adds or multiplies | Only for sums | 52 · 40 parcels |
+| 9.4 | One may take remainders before one adds or multiplies | Only for sums | 52 · 27 parcels |
 | 9.4 | The rule of nines and its reason | The digit sum is a trick without a reason | A bill of 76988 |
 | 9.4 | A clock can prove a mistake and never the opposite | A bill that passes is right | 76898 passes the nines and fails the sevens |
 | 9.4 | One may not cancel each factor | Equal products have equal factors | A clock with six hours |
