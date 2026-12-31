@@ -43,7 +43,7 @@ Giờ có thể nói phỏng đoán tốt nhất là gì mà chưa cần nói c�
 1. Nó chỉ dùng những gì nhìn thấy.
 2. Với mọi câu hỏi $A$ mà nhìn qua ô kính là trả lời được, $E[g;A]=E[Y;A]$.
 
-Quy tắc như thế gọi là kỳ vọng có điều kiện khi biết những gì nhìn thấy. Oliver đọc hai dòng ấy hai lượt. "Chẳng thấy bảo phải tìm bằng cách nào cả", cậu nói. Alice thì nghĩ hay chính là ở chỗ đó.
+Quy tắc như thế gọi là kỳ vọng có điều kiện khi biết những gì nhìn thấy. Oliver đọc hai dòng ấy hai lượt rồi than rằng chẳng thấy bảo phải tìm bằng cách nào cả. Alice thì nghĩ hay chính là ở chỗ đó.
 
 Cần cả hai điều kiện. Bỏ điều thứ nhất đi thì có người sẽ đòi sáng nào cũng ghi mực nước thật. Khi ấy tổng nào cũng khớp, nhưng những sáng kính khô có ai đọc được mực nước thật mà ghi.
 

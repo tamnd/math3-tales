@@ -123,7 +123,8 @@ Bà bếp khen cái kệ rồi hỏi một thứ mà chưa ai có sẵn. Để v
 >
 > **Đồng nhất thức Wald.** Dòng thứ nhất vẫn đúng khi $N$ phụ thuộc vào các $W_i$, miễn là $E[N]<\infty$ và với mỗi $i$, câu hỏi "$N\ge i$?" trả lời được từ $W_1,\dots,W_{i-1}$.
 
-Ở đây $\mu$ đọc là muy, $\sigma^2$ đọc là xích-ma bình phương. Trong hầm nhà bếp, $W_i$ là cân nặng của giỏ thứ $i$, với $\mu=20$ và $\sigma^2=9$. Nếu $N=0$ thì tổng bằng $0$. Phần đầu suy từ quy tắc tháp và công thức phương sai toàn phần, với $E[S\mid N]=\mu N$ và $\operatorname{Var}(S\mid N)=\sigma^2N$. 
+Ở đây $\mu$ đọc là muy, $\sigma^2$ đọc là xích-ma bình phương. Trong hầm nhà bếp, $W_i$ là cân nặng của giỏ thứ $i$, với $\mu=20$ và $\sigma^2=9$. Nếu $N=0$ thì tổng bằng $0$. Phần đầu suy từ quy tắc tháp và công thức phương sai toàn phần, với $E[S\mid N]=\mu N$ và $\operatorname{Var}(S\mid N)=\sigma^2N$.
+
 Với đồng nhất thức Wald, ta đếm theo từng giỏ như trong truyện. "$N\ge i$" nghĩa là giỏ thứ $i$ được xếp. Lấy $W_i$ nhân với $1$ nếu giỏ ấy được xếp, với $0$ nếu không. Cộng tất cả lại thì được $S$. Giỏ thứ $i$ có được xếp hay không thì đã biết trước khi tung đồng xu của nó. Vì vậy thừa số ấy độc lập với $W_i$, và số hạng có trung bình $\mu P(N\ge i)$. Các xác suất $P(N\ge1)$, $P(N\ge2)$ và cứ thế cộng lại bằng $E[N]$ (Chương 4), giống như $1+\tfrac12+\tfrac14=1{,}75$ ở trên. Vì phải cộng vô hạn trung bình nên mới cần $E[N]<\infty$.
 
 Công thức phương sai thì không đúng cho loại quy tắc này. Với quy tắc nghỉ sau giỏ đai sắt, bốn dãy cho phương sai $170{,}75$, còn công thức lại ra $290{,}75$.
