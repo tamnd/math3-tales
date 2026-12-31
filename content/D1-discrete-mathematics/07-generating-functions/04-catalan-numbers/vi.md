@@ -13,7 +13,7 @@ Oliver đưa bà chiếc tiếp theo và tự hỏi bà có bao nhiêu lựa ch�
 
 ## Ba chiếc áo, năm cách
 
-Trước hết phải nói rõ thế nào là một cách. Áo giống hệt nhau, nên chiếc nào nằm ngoài cũng vậy. Thứ tự từ trái sang phải thì có tính, trên sào cũng như ở trong lòng áo. Áo trống treo bên trái, áo có lồng treo bên phải, đó là một cách. Đổi chỗ hai chiếc ấy thì được cách thứ hai.
+Trước hết phải nói rõ thế nào là một cách. Áo giống hệt nhau, nên chiếc nào nằm ngoài cũng vậy. Thứ tự từ trái sang phải thì có tính, trên sào cũng như ở trong lòng áo. Áo trống treo bên trái, áo chứa một chiếc khác treo bên phải, đó là một cách. Đổi chỗ hai chiếc ấy thì được cách thứ hai.
 
 Một chiếc áo chỉ có một cách treo. Hai chiếc thì có $2$ cách: treo cạnh nhau, hoặc chiếc này nằm trong chiếc kia. Ba chiếc thì có $5$ cách.
 
@@ -33,7 +33,7 @@ Alice không tin quy tắc ấy. Nó cho ra những con số, nhưng chẳng dí
 
 Sào nào có áo thì cũng có một chiếc đầu hàng, ở ngoài cùng bên trái. Chiếc áo này chia những chiếc còn lại thành hai nhóm: nhóm nằm trong nó, và nhóm treo bên phải nó. Nhóm bên trong làm thành một hàng, nhóm bên phải cũng làm thành một hàng. Mỗi hàng ấy lại là một sào áo lồng trong áo, chỉ có điều ít áo hơn.
 
-![Hình 2. Chiếc áo đầu hàng chia những chiếc còn lại làm hai. Một số nằm trong nó, số còn lại treo bên phải.](figs/02-vi.svg)
+![Hình 2. Chiếc áo đầu hàng chia n chiếc còn lại làm hai. Ở đây k chiếc nằm trong nó, n − k chiếc treo bên phải.](figs/02-vi.svg)
 
 Có bốn chiếc áo thì khi treo chiếc đầu hàng rồi, còn lại ba. Bên trong nó có thể có $0$, $1$, $2$ hoặc $3$ chiếc, những chiếc khác ở bên phải. Mỗi cách lồng bên trong ghép được với mỗi cách treo bên phải, nên ta nhân. Rồi ta cộng bốn trường hợp:
 
@@ -50,29 +50,29 @@ Vậy số $14$ của Oliver là đúng. Với năm chiếc áo thì còn lại 
 
 Cộng lại được $14+5+4+5+14=42$, chứ không phải $41$.
 
-Đúng lúc ấy Oliver chui ra từ sau mấy chiếc giỏ, tay cầm bốn mươi mốt bức vẽ. Cậu bảo đã tìm khắp rồi, không còn cách nào nữa. Alice lật từng tờ. Thiếu mất cách mà cả năm chiếc áo lồng hết vào nhau. Giáo sư Abel liền bảo Oliver bỏ tấm chăn ra. Trên gác lạnh quá, và cách thứ bốn mươi hai thì cậu đang mặc trên người.
+Đúng lúc ấy Oliver chui ra từ sau mấy chiếc giỏ, tay cầm bốn mươi mốt bức vẽ. Cậu bảo đã tìm khắp rồi, không còn cách nào nữa. Alice lật từng tờ. Thiếu mất cách mà cả năm chiếc áo lồng hết vào nhau. Giáo sư Abel liền bảo Oliver bỏ tấm chăn ra. Gác lạnh, nên cậu đã mặc năm chiếc áo lồng vào nhau: cách thứ bốn mươi hai ở ngay trên người cậu.
 
-Một dãy số khớp được một lúc chưa phải là lý do. Chiếc áo đầu hàng mới là lý do, vì có bao nhiêu áo thì cách tách ấy vẫn dùng được. Các số $1,1,2,5,14,42,\dots$ gọi là **số Catalan**, và ta viết $C_n$ cho số cách treo $n$ chiếc áo. Có $n+1$ chiếc thì khi treo chiếc đầu hàng rồi, còn lại $n$ chiếc:
+Quy tắc của Oliver khớp được bốn số đầu, nhưng thế chưa chứng tỏ gì. Quy tắc của Alice thì có lý do, vì có bao nhiêu áo cũng tách được ở chiếc đầu hàng. Các số $1,1,2,5,14,42,\dots$ gọi là **số Catalan**, và ta viết $C_n$ cho số cách treo $n$ chiếc áo. Có $n+1$ chiếc thì khi treo chiếc đầu hàng rồi, còn lại $n$ chiếc. Nếu $k$ chiếc nằm bên trong thì $n-k$ chiếc ở bên phải:
 
 $$C_{n+1}=C_0C_n+C_1C_{n-1}+\cdots+C_nC_0.$$
 
 ::: {.verse}
-**Chiếc áo ngoài cùng**
+**Chiếc áo đầu hàng**
 
-| Chiếc áo treo ngoài cùng,
-| Trong bụng có mấy người?
-| Những ai còn ở lại
-| Treo bên phải mà phơi.
+| Mở chiếc áo đầu hàng,
+| Xem mấy áo trong lòng.
+| Những chiếc còn lại đó
+| Bên phải, xếp thành dòng.
 |
-| Trong không ai cũng được,
-| Trong một hay trong hai,
-| Hay tất cả chui hết,
-| Chẳng còn ai ở ngoài.
+| Số cách xếp bên trong
+| Nhân số cách bên phải.
+| Trong chứa từ không chiếc
+| Đến tất cả còn lại.
 |
-| Cách trong nhân cách ngoài,
-| Được một tích cho ngay.
-| Cộng bấy nhiêu tích lại,
-| Là đủ số cách bày.
+| Mỗi trường hợp một tích,
+| Cộng hết lại là xong.
+| Năm áo: bốn hai cách,
+| Khỏi ngồi vẽ lòng vòng.
 :::
 
 ## Sợi dây nằm trong chính nó
@@ -85,21 +85,21 @@ $$C=1+x\,C^2.$$
 
 ![Hình 4. Dây C, dây C nhân C, rồi chính dây ấy dời đi một kẹp và thêm số 1 ở đầu. Dây cuối cùng lại là C.](figs/04-vi.svg)
 
-Nói thành lời thì đây là điều ta đã biết. Một sào hoặc là trống, đó là số $1$. Hoặc nó có một chiếc áo đầu hàng, đó là $x$, và hai sào nữa, một ở trong, một ở bên phải, đó là $C\cdot C$. Viết nhãn cho sợi dây này lẽ ra đã dễ, nếu $C$ không đứng ở cả hai vế.
+Nói thành lời thì đây là điều ta đã biết. Một sào hoặc là trống, đó là số $1$. Hoặc nó có một chiếc áo đầu hàng, đó là $x$, và hai sào nữa, một ở trong, một ở bên phải, đó là $C\cdot C$. Giá $C$ không đứng ở cả hai vế thì viết nhãn cho dây này đã dễ.
 
 ## Căn bậc hai của một sợi dây phơi
 
-Ở trường, ta giải loại phương trình này bằng cách tạo ra một bình phương. Giáo sư viết một dây mới lên mặt sau tờ hóa đơn, $D=1-2xC$, rồi bình phương nó:
+Ở trường, gặp phương trình có $C$ và $C^2$ thì ta tạo ra một bình phương đủ. Giáo sư cũng làm thế trên mặt sau một tờ hóa đơn. Ông nhân $C=1+xC^2$ với $4x$, chuyển $4xC$ và $4x$ sang vế kia, rồi cộng thêm $1$:
 
-$$\begin{gathered}D^2=1-4xC+4x\cdot xC^2\\=1-4xC+4x\,(C-1)\\=1-4x.\end{gathered}$$
+$$\begin{gathered}4xC=4x+4x^2C^2\\1-4xC+4x^2C^2=1-4x.\end{gathered}$$
 
-Ở bước thứ hai ông dùng $xC^2=C-1$, tức là chính phương trình của ta. Ẩn $C$ đã biến mất.
+Vế trái là một bình phương đủ, vì $(1-u)^2=1-2u+u^2$, ở đây $u=2xC$. Vậy dây $D=1-2xC$ có bình phương bằng $1-4x$, và trong bình phương ấy không còn $C$ nữa.
 
 Alice muốn nhìn tận mắt trên các kẹp. Dây $D$ có số $1$ ở kẹp số $0$, sau đó là các số Catalan nhân với $-2$: $1,-2,-2,-4,-10,-28$. Trong $D\cdot D$, kẹp số $1$ có $-2-2=-4$. Kẹp số $2$ có $-2+4-2=0$, kẹp số $3$ có $-4+4+4-4=0$, còn kẹp số $4$ có $-10+8+4+8-10=0$.
 
 ![Hình 5. Dây D và bình phương của nó. Từ kẹp số 2 trở đi, thẻ nào của bình phương cũng là 0.](figs/05-vi.svg)
 
-Vậy sợi dây $D$ dài vô tận, nhân với chính nó, cho ra một dây chỉ có hai thẻ. Dây nào có bình phương bằng $1-4x$ thì gọi là **căn bậc hai** của $1-4x$. Nếu thẻ đầu tiên là $1$ thì chỉ có một dây như thế, vì ta điền được nó từng kẹp một: ở mỗi kẹp số $n$ có $2d_n$ cộng với những thứ đã biết. Vậy $D=\sqrt{1-4x}$, và từ $D=1-2xC$ ta có cái nhãn của $C$:
+Vậy sợi dây $D$ dài vô tận, nhân với chính nó, cho ra một dây chỉ có hai thẻ. Dây nào có bình phương bằng $1-4x$ thì gọi là **căn bậc hai** của $1-4x$. Nếu thẻ đầu tiên là $1$ thì chỉ có một dây như thế, vì ta tìm được lần lượt từng thẻ. Giả sử đã biết $1$ và $-2$, còn thẻ tiếp theo là $d$. Ở kẹp số $2$ của bình phương, $1\cdot d$, $(-2)\cdot(-2)$ và $d\cdot1$ gặp nhau. Tổng là $2d+4$ và phải bằng $0$, nên $d=-2$. Những thẻ sau cũng thế: thẻ mới góp mặt hai lần, còn mọi thứ khác trên kẹp ấy đều đã biết. Vậy $D=\sqrt{1-4x}$, và từ $D=1-2xC$ ta có cái nhãn của $C$:
 
 $$C=\frac{1-\sqrt{1-4x}}{2x}.$$
 
@@ -107,7 +107,7 @@ $$C=\frac{1-\sqrt{1-4x}}{2x}.$$
 
 ## Bà thợ giặt đi dọc theo dây
 
-Nhãn có dấu căn thì ngắn đấy, nhưng làm sao đọc từ đó ra tấm thẻ ở kẹp số $10$? Bà thợ giặt có một mẹo làm bằng tay. Bà đi dọc theo dây, nhân mỗi tấm thẻ với số của kẹp giữ nó, rồi treo nó gần cửa sổ hơn một kẹp. Thẻ ở kẹp số $0$ thành $0$ và được cất đi. Dây mới gọi là **đạo hàm**, viết bằng một nét phẩy nhỏ, $D'$. Ai đã biết từ này qua độ dốc của đường cong thì sẽ gặp lại đúng quy tắc ấy, còn ở đây nó chỉ là một quy tắc cho các tấm thẻ.
+Nhãn có dấu căn thì ngắn đấy, nhưng làm sao đọc từ đó ra tấm thẻ ở kẹp số $10$? Ta có thể điền từng kẹp như vừa rồi, nhưng khi ấy thẻ nào cũng cần đến mọi thẻ đứng trước. Bà thợ giặt có một mẹo làm bằng tay để đi nhanh hơn. Bà đi dọc theo dây, nhân mỗi tấm thẻ với số của kẹp giữ nó, rồi treo nó gần cửa sổ hơn một kẹp. Thẻ ở kẹp số $0$ thành $0$ và được cất đi. Dây mới gọi là **đạo hàm**, viết bằng một nét phẩy nhỏ, $D'$. Ai đã biết từ này qua độ dốc của đường cong thì sẽ gặp lại đúng quy tắc ấy, còn ở đây nó chỉ là một quy tắc cho các tấm thẻ.
 
 Với $D$, các kẹp cho $1\cdot(-2)$, $2\cdot(-2)$, $3\cdot(-4)$, $4\cdot(-10)$, vậy $D'=-2-4x-12x^2-40x^3-\cdots$.
 
@@ -117,15 +117,17 @@ Mẹo này rất hợp với phép nhân. Hai thẻ ở kẹp $i$ và kẹp $j$ 
 
 $$(A\cdot B)'=A'\cdot B+A\cdot B'.$$
 
-Bây giờ lấy $D\cdot D=1-4x$ và áp dụng mẹo cho cả hai vế: $2D\,D'=-4$. Nhân hai vế với $D$, dùng $D^2=1-4x$, rồi chia đôi:
+Bây giờ lấy $D\cdot D=1-4x$ và áp dụng mẹo cho cả hai vế. Vế trái cho $D'D+DD'$, tức là $2D\,D'$. Vế phải cho $-4$. Chia đôi thì được $D\,D'=-2$. Nhân hai vế với $D$ một lần nữa: $D^2D'=-2D$. Mà $D^2$ là $1-4x$, nên
 
 $$(1-4x)\,D'=-2D.$$
 
-Dấu căn không còn nữa, và phương trình này đọc được từng kẹp một. Gọi $d_n$ là thẻ của $D$ ở kẹp số $n$. Kẹp số $n$ của $D'$ giữ $(n+1)d_{n+1}$, kẹp số $n$ của $4xD'$ giữ $4n\,d_n$. Vậy $(n+1)d_{n+1}-4n\,d_n=-2d_n$. Với $n\ge1$, ta thay $d_{n+1}=-2C_n$ và $d_n=-2C_{n-1}$ rồi chia cho $-2$:
+Phương trình này đọc được từng kẹp một. Gọi $d_n$ là thẻ của $D$ ở kẹp số $n$, và hãy nhìn kẹp số $4$. Kẹp số $4$ của $D'$ giữ $5d_5$. Kẹp số $4$ của $4xD'$ giữ $4$ lần tấm thẻ mà $D'$ có ở kẹp số $3$, tức là $4\cdot4d_4$. Vậy $5d_5-16d_4=-2d_4$, hay $5d_5=14d_4$. Với $d_4=-10$ ta được $d_5=-28$, đúng như trên dây.
+
+Ở kẹp số $n$, cũng các bước ấy cho $(n+1)d_{n+1}=(4n-2)\,d_n$. Với $n\ge1$ thì $d_{n+1}=-2C_n$ và $d_n=-2C_{n-1}$. Chia cho $-2$ và cho $n+1$, ta có
 
 $$C_n=\frac{4n-2}{n+1}\,C_{n-1}.$$
 
-Từ nay mỗi thẻ chỉ cần đúng một thẻ đứng trước. Từ $14$ được $\frac{18}6\cdot14=42$, và từ $42$ được $\frac{22}7\cdot42=132$. Hệ số nhân luôn nhỏ hơn $4$, và càng ra xa càng gần $4$.
+Bây giờ mỗi thẻ chỉ cần tấm thẻ đứng ngay trước nó. Từ $14$ được $\frac{18}6\cdot14=42$, và từ $42$ được $\frac{22}7\cdot42=132$. Hệ số nhân luôn nhỏ hơn $4$, và càng ra xa càng gần $4$.
 
 Ta còn có thể đi hết các kẹp trong một lần. Hệ số nhân là $\frac{2(2n-1)}{n+1}$. Nhân cả tử lẫn mẫu với $n$ thì nó thành $\frac{2n(2n-1)}{n(n+1)}$. Nhân các phân số này với nhau cho $1,2,\dots,n$ thì trên tử có đủ các số từ $1$ đến $2n$. Dưới mẫu có $n!$ và $(n+1)!$. Vậy
 
@@ -135,7 +137,7 @@ Với bốn chiếc áo thì được $\frac15\cdot70=14$, với mười chiếc
 
 ## Họ hàng của những chiếc áo
 
-Một chiếc áo mở ra rồi khép lại thì giống như một cặp dấu ngoặc. Vậy năm cách treo ba chiếc áo cũng là năm cách viết ba cặp ngoặc: `((()))`, `(()())`, `(())()`, `()(())`, `()()()`. Gặp ngoặc mở thì đi lên, gặp ngoặc đóng thì đi xuống, ta được một con đường qua những ngọn đồi, không bao giờ chui xuống dưới mặt đất. Có những họ hàng khác nhìn không giống lắm, nhưng họ nào cũng tách được ở một chỗ thành hai phần nhỏ hơn cùng loại, và khi ấy thì quy tắc vẫn là một.
+Một chiếc áo mở ra rồi khép lại thì giống như một cặp dấu ngoặc. Vậy năm cách treo ba chiếc áo cũng là năm cách viết ba cặp ngoặc: `()()()`, `()(())`, `(())()`, `(()())`, `((()))`. Gặp ngoặc mở thì đi lên, gặp ngoặc đóng thì đi xuống, ta được một con đường qua những ngọn đồi, không bao giờ chui xuống dưới mặt đất. Có những họ hàng khác nhìn không giống lắm, nhưng họ nào cũng tách được ở một chỗ thành hai phần nhỏ hơn cùng loại, và hai phần bất kỳ thì ghép lại được ở một chỗ như thế. Vì vậy quy tắc vẫn là một.
 
 | Ta đếm cái gì | Tách ở đâu |
 |---|---|
@@ -144,9 +146,9 @@ Một chiếc áo mở ra rồi khép lại thì giống như một cặp dấu 
 | Các cách cắt một đa giác $n+2$ đỉnh thành tam giác, theo đường nối các đỉnh | Ở tam giác nằm trên cạnh đáy |
 | Các thứ tự thực hiện $n$ phép nhân trong $a_0a_1\cdots a_n$ | Ở phép nhân làm sau cùng |
 
-![Hình 7. Bốn họ với n = 3. Mỗi cột có một thành viên của mỗi họ, tách theo cùng một cách.](figs/07-vi.svg)
+![Hình 7. Bốn họ với n = 3. Mỗi cột có một thành viên của mỗi họ, tách theo cùng một cách: món tách ra màu xanh dương, phần thứ nhất màu cam, phần thứ hai màu xanh lá.](figs/07-vi.svg)
 
-Họ cuối cùng được dùng hằng ngày. Nhân các ma trận theo thứ tự nào trong số ấy cũng ra cùng một tích, nhưng công sức bỏ ra thì khác nhau, và một chương trình nhân mười ma trận có $C_9=4862$ thứ tự để chọn.
+Họ cuối cùng có ích cho máy tính. Ma trận là một bảng số, và các bảng số cũng nhân được với nhau. Nhân mười bảng theo thứ tự nào trong số ấy cũng ra cùng một tích, nhưng công sức bỏ ra thì khác nhau, và chương trình có $C_9=4862$ thứ tự để chọn.
 
 ## Con đường đã đi
 
@@ -159,12 +161,12 @@ Họ cuối cùng được dùng hằng ngày. Nhân các ma trận theo thứ t
 
 | Dây dài khuất nẻo sương mờ,
 | Đem nhân với chính nó, giờ còn hai:
-| Một rồi trừ bốn, chẳng sai,
-| Các nơi còn lại chẳng ai ghi gì.
-| Căn dài, tích ngắn, lạ kỳ:
-| Ngắn thì hai thẻ, dài thì vào sương.
-| Áo trong áo, kể trăm đường,
-| Hỏi căn, căn đáp tỏ tường từng con.
+| Một, rồi trừ bốn. Ra ngoài
+| Kẹp nào cũng chỉ giữ hoài số không.
+| Căn dài vào tận mênh mông,
+| Bình phương hai thẻ, nằm không hết bàn.
+| Áo trong áo, cách muôn vàn,
+| Đọc căn thì khỏi vẽ tràn giấy ra.
 :::
 
 Cả ngày hôm ấy, thứ tự từ trái sang phải là chuyện quan trọng. Nhưng hôm sau là ngày trả công, mà những đồng xu trong túi thì chẳng có bên trái, cũng chẳng có bên phải. Có bao nhiêu cách trả một hóa đơn, nếu chỉ tính là dùng những đồng xu nào mà không tính thứ tự?
@@ -179,7 +181,7 @@ Cả ngày hôm ấy, thứ tự từ trái sang phải là chuyện quan trọn
 >
 > **Công thức:** $C_n=\dfrac{4n-2}{n+1}\,C_{n-1}$ với $n\ge1$, và $C_n=\dfrac1{n+1}\binom{2n}n=\dfrac{(2n)!}{n!\,(n+1)!}$.
 
-Đọc $C=1+xC^2$ là "hoặc trống, hoặc có một chiếc áo cùng hai sào nhỏ hơn". Một loại đối tượng được đếm bằng số Catalan khi mỗi đối tượng không trống tách được theo đúng một cách thành một món và hai đối tượng nhỏ hơn cùng loại.
+Đọc $C=1+xC^2$ là "hoặc trống, hoặc có một chiếc áo cùng hai sào nhỏ hơn". Một loại đối tượng được đếm bằng số Catalan nếu có đủ ba điều. Có đúng một đối tượng trống. Mỗi đối tượng khác tách được theo đúng một cách thành một món và hai đối tượng nhỏ hơn cùng loại. Và hai đối tượng bất kỳ của loại ấy đều ghép được với nhau như thế. Những hàng áo trống không đạt điều thứ ba: ta tách được chúng ở chiếc đầu hàng, nhưng không được lồng gì vào trong chiếc ấy.
 
 ## Sổ tay của Alice
 
@@ -199,7 +201,7 @@ Cả ngày hôm ấy, thứ tự từ trái sang phải là chuyện quan trọn
 3. Vì sao căn bậc hai của $1-4x$ không thể là một dây có đầu cuối?
 
 ::: {.answers}
-**Lời giải.** 1. Khi ấy bốn chiếc kia đều nằm trong chiếc đầu hàng, và đó là trường hợp cuối của bảng: $14\cdot1=14$. 2. Bốn cách. Áo trống bên trái và áo có lồng bên phải bây giờ được coi như áo có lồng bên trái và áo trống bên phải. 3. Nếu dây kết thúc bằng thẻ $c$ ở kẹp số $m\ge1$ thì bình phương của nó có $c\cdot c$ ở kẹp số $2m$, và số này khác $0$. Nhưng $1-4x$ không có gì sau kẹp số $1$, nên $2m$ phải bằng $1$, điều này không thể có. Còn nếu dây chỉ có một thẻ ở kẹp số $0$ thì bình phương của nó không có gì ở kẹp số $1$.
+**Lời giải.** 1. Khi ấy bốn chiếc kia đều nằm trong chiếc đầu hàng, và đó là trường hợp cuối của bảng: $14\cdot1=14$. 2. Bốn cách. Khi ấy áo trống bên trái với áo chứa một chiếc bên phải cũng giống như đổi chỗ hai chiếc ấy cho nhau. 3. Nếu dây kết thúc bằng thẻ $c$ ở kẹp số $m\ge1$ thì bình phương của nó có $c\cdot c$ ở kẹp số $2m$, và số này khác $0$. Nhưng $1-4x$ không có gì sau kẹp số $1$, nên $2m$ phải bằng $1$, điều này không thể có. Còn nếu dây chỉ có một thẻ ở kẹp số $0$ thì bình phương của nó không có gì ở kẹp số $1$.
 :::
 
 ## Ghi chú lịch sử

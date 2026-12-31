@@ -33,7 +33,7 @@ Alice did not trust the rule. It told her what the numbers were, but it had noth
 
 Each rope with at least one shirt has a first shirt, at the left end. This shirt splits the others into two groups: those inside it, and those to the right of it. The ones inside form a row, and the ones to the right form a row. Each of these rows is again a rope full of shirts within shirts, only shorter.
 
-![Figure 2. The first shirt splits the others. Some hang inside it, and the rest hang to its right.](figs/02-en.svg)
+![Figure 2. The first shirt splits the n others. Here k of them hang inside it, and n − k hang to its right.](figs/02-en.svg)
 
 With four shirts, three are left when the first one hangs. Inside the first can be $0$, $1$, $2$ or $3$ of them, and the rest are on the right. Each way to fill the first shirt goes with each way to hang the rest, so we multiply. Then we add the four cases:
 
@@ -50,24 +50,24 @@ So Oliver's $14$ was right. For five shirts four are left, and the sum has five 
 
 Together these are $14+5+4+5+14=42$, and not $41$.
 
-At this moment Oliver came out from behind the baskets with forty-one drawings. He had looked everywhere, he said, and there were no more. Alice went through the sheets. The way with all five shirts one inside the other was missing. Then Professor Abel asked Oliver to take off his blanket. The loft had been cold, and under the blanket he was wearing it.
+At this moment Oliver came out from behind the baskets with forty-one drawings. He had looked everywhere, he said, and there were no more. Alice went through the sheets. The way with all five shirts one inside the other was missing. Then Professor Abel asked Oliver to take off his blanket. The loft was cold, and under the blanket he was wearing five shirts, one inside the other.
 
-A list of numbers that goes on well for a while is no reason. The first shirt is one, because it works for each number of shirts. The numbers $1,1,2,5,14,42,\dots$ are called **Catalan numbers**, and one writes $C_n$ for the number of ways with $n$ shirts. With $n+1$ shirts, $n$ are left when the first one hangs:
+Oliver's rule fitted the first four numbers, and that proves nothing. Alice's rule has a reason, for one can cut at the first shirt whatever the number of shirts is. The numbers $1,1,2,5,14,42,\dots$ are called **Catalan numbers**, and one writes $C_n$ for the number of ways with $n$ shirts. With $n+1$ shirts, $n$ are left when the first one hangs. If $k$ of them are inside, $n-k$ are on the right:
 
 $$C_{n+1}=C_0C_n+C_1C_{n-1}+\cdots+C_nC_0.$$
 
 ::: {.verse}
 **The First Shirt**
 
-| The first shirt hangs beside the door,
-|     And some are tucked inside.
-| The others, be they less or more,
-|     Hang freely at its side.
+| The first shirt hangs beside the wall.
+|     Look in, and count with care:
+| It may hold none, it may hold all
+|     The others hanging there.
 |
-| Inside are none, or one, or two,
-|     Or all except this one.
-| For every case a product's due.
-|     Add them, and you are done.
+| Take ways inside times ways beside:
+|     So every case is done.
+| Then add the cases you have tried,
+|     From none to all but one.
 :::
 
 ## A line inside itself
@@ -84,17 +84,17 @@ In words this is what we know already. A rope is empty, that is the $1$. Or it h
 
 ## The square root of a washing line
 
-In school one solves such an equation by making a full square. The professor wrote a new line on the back of an invoice, $D=1-2xC$, and squared it:
+In school one solves an equation with $C$ and $C^2$ by making a full square. The professor did the same on the back of an invoice. He multiplied $C=1+xC^2$ by $4x$, took $4xC$ and $4x$ to the other sides, and added $1$:
 
-$$\begin{gathered}D^2=1-4xC+4x\cdot xC^2\\=1-4xC+4x\,(C-1)\\=1-4x.\end{gathered}$$
+$$\begin{gathered}4xC=4x+4x^2C^2\\1-4xC+4x^2C^2=1-4x.\end{gathered}$$
 
-In the second step he used $xC^2=C-1$, which is our equation. The unknown $C$ has dropped out.
+The left side is a full square, because $(1-u)^2=1-2u+u^2$, here with $u=2xC$. So the line $D=1-2xC$ has the square $1-4x$, and in this square there is no $C$ any more.
 
 Alice wanted to see it on the pegs. In $D$ there is a $1$ on peg $0$, and after it come the Catalan numbers times $-2$: $1,-2,-2,-4,-10,-28$. In $D\cdot D$ there is $-2-2=-4$ on peg $1$. On peg $2$ there is $-2+4-2=0$, on peg $3$ there is $-4+4+4-4=0$, and on peg $4$ there is $-10+8+4+8-10=0$.
 
 ![Figure 5. The line D and its square. All cards of the square from peg 2 on are 0.](figs/05-en.svg)
 
-So the endless line $D$, multiplied by itself, gives a line with two cards. A line whose square is $1-4x$ is called a **square root** of $1-4x$. If its first card is $1$, there is only one, because one can fill it peg by peg: on each peg $n$ stands $2d_n$ plus things that are known. So $D=\sqrt{1-4x}$, and from $D=1-2xC$ we get the label of $C$:
+So the endless line $D$, multiplied by itself, gives a line with two cards. A line whose square is $1-4x$ is called a **square root** of $1-4x$. If its first card is $1$, there is only one, because one can find its cards one after the other. Suppose we know $1$ and $-2$, and the next card is $d$. On peg $2$ of the square $1\cdot d$, $(-2)\cdot(-2)$ and $d\cdot1$ come together. This is $2d+4$ and must be $0$, so $d=-2$. In the same way each later card comes in twice, and all the rest on its peg is known. So $D=\sqrt{1-4x}$, and from $D=1-2xC$ we get the label of $C$:
 
 $$C=\frac{1-\sqrt{1-4x}}{2x}.$$
 
@@ -102,7 +102,7 @@ To divide by $2x$ is allowed here, although $x$ has no inverse. On peg $0$ of $1
 
 ## The laundress goes along the line
 
-A label with a root is short, but how does one read the card on peg $10$ from it? For this the laundress has a trick with her hands. She goes along a line, multiplies each card by the number of its peg, and hangs it one peg nearer to the window. The card on peg $0$ becomes $0$ and is taken away. The new line is called the **derivative** and is written with a small stroke, $D'$. Those who know the word from the slopes of curves will find the same rule there, but here it is only a rule for cards.
+A label with a root is short, but how does one read the card on peg $10$ from it? One could fill the pegs one by one, as we just did, but each card needs all the cards before it. The laundress has a trick with her hands that makes this shorter. She goes along a line, multiplies each card by the number of its peg, and hangs it one peg nearer to the window. The card on peg $0$ becomes $0$ and is taken away. The new line is called the **derivative** and is written with a small stroke, $D'$. Those who know the word from the slopes of curves will find the same rule there, but here it is only a rule for cards.
 
 For $D$ the pegs give $1\cdot(-2)$, $2\cdot(-2)$, $3\cdot(-4)$, $4\cdot(-10)$, so $D'=-2-4x-12x^2-40x^3-\cdots$.
 
@@ -112,15 +112,17 @@ The trick fits well with products. A pair of cards from the pegs $i$ and $j$ lan
 
 $$(A\cdot B)'=A'\cdot B+A\cdot B'.$$
 
-Now take $D\cdot D=1-4x$ and apply the trick to both sides: $2D\,D'=-4$. Multiply both sides by $D$, use $D^2=1-4x$, and halve:
+Now take $D\cdot D=1-4x$ and apply the trick to both sides. The left side gives $D'D+DD'$, that is $2D\,D'$. The right side gives $-4$. Half of this is $D\,D'=-2$. Multiply both sides by $D$ once more: $D^2D'=-2D$. And $D^2$ is $1-4x$:
 
 $$(1-4x)\,D'=-2D.$$
 
-The root is gone, and this equation can be read peg by peg. Let $d_n$ be the card of $D$ on peg $n$. On peg $n$ of $D'$ hangs $(n+1)d_{n+1}$, and on peg $n$ of $4xD'$ hangs $4n\,d_n$. So $(n+1)d_{n+1}-4n\,d_n=-2d_n$. For $n\ge1$ we put in $d_{n+1}=-2C_n$ and $d_n=-2C_{n-1}$, and divide by $-2$:
+This equation can be read peg by peg. Let $d_n$ be the card of $D$ on peg $n$, and look at peg $4$. On peg $4$ of $D'$ hangs $5d_5$. On peg $4$ of $4xD'$ hangs $4$ times the card that $D'$ has on peg $3$, and this is $4\cdot4d_4$. So $5d_5-16d_4=-2d_4$, or $5d_5=14d_4$. With $d_4=-10$ it gives $d_5=-28$, as it should.
+
+On peg $n$ the same steps give $(n+1)d_{n+1}=(4n-2)\,d_n$. For $n\ge1$ these cards are $d_{n+1}=-2C_n$ and $d_n=-2C_{n-1}$. We divide by $-2$ and by $n+1$:
 
 $$C_n=\frac{4n-2}{n+1}\,C_{n-1}.$$
 
-Each card needs only one card before it now. From $14$ comes $\frac{18}6\cdot14=42$, and from $42$ comes $\frac{22}7\cdot42=132$. The factor is always less than $4$, and far out it is nearly $4$.
+Now each card needs only the card just before it. From $14$ comes $\frac{18}6\cdot14=42$, and from $42$ comes $\frac{22}7\cdot42=132$. The factor is always less than $4$, and far out it is nearly $4$.
 
 One can even do all the steps at once. The factor is $\frac{2(2n-1)}{n+1}$. Multiply it above and below by $n$, and it becomes $\frac{2n(2n-1)}{n(n+1)}$. If one multiplies these factors for $1,2,\dots,n$, then above stand all the numbers from $1$ to $2n$. Below stand $n!$ and $(n+1)!$. So
 
@@ -130,7 +132,7 @@ For four shirts it is $\frac15\cdot70=14$, and for ten shirts $\frac1{11}\cdot18
 
 ## Relatives of the shirts
 
-A shirt that opens and closes is a pair of brackets. So the five ways for three shirts are also the five ways to write three pairs of brackets: `((()))`, `(()())`, `(())()`, `()(())`, `()()()`. If one goes up for each opening bracket and down for each closing one, one gets a path over hills that never goes below the ground. Other relatives look less alike, but each can be cut at one place into two smaller ones of its own kind, and then the rule is the same.
+A shirt that opens and closes is a pair of brackets. So the five ways for three shirts are also the five ways to write three pairs of brackets: `()()()`, `()(())`, `(())()`, `(()())`, `((()))`. If one goes up for each opening bracket and down for each closing one, one gets a path over hills that never goes below the ground. Other relatives look less alike, but each can be cut at one place into two smaller ones of its own kind, and any two can be joined at such a place. So the rule is the same.
 
 | What is counted | Where one cuts |
 |---|---|
@@ -139,9 +141,9 @@ A shirt that opens and closes is a pair of brackets. So the five ways for three 
 | Ways to cut a polygon with $n+2$ corners into triangles, corner to corner | At the triangle on the bottom edge |
 | Orders in which one can do the $n$ multiplications in $a_0a_1\cdots a_n$ | At the multiplication that is done last |
 
-![Figure 7. Four families for n = 3. Each column shows one member of each family, cut in the same way.](figs/07-en.svg)
+![Figure 7. Four families for n = 3. Each column shows one member of each family, cut in the same way: the piece is blue, the first part orange, the second green.](figs/07-en.svg)
 
-The last family is of daily use. Matrices give the same product in each of these orders, but the work differs, and a program that multiplies ten matrices has $C_9=4862$ orders to choose from.
+The last family matters to computers. A matrix is a table of numbers, and tables can be multiplied too. The product of ten of them is the same in each order, but the work is not, and a program has $C_9=4862$ orders to choose from.
 
 ## The road so far
 
@@ -157,10 +159,10 @@ The choir received its shirts back in one very thick parcel. On the paper Alice 
 | The cards went out before our eyes,
 |     And only two cards stayed.
 |
-| The square is short, the root is long
+| The square is short. The root is long
 |     And goes into the mist,
-| And shirts in shirts, a silent throng,
-|     Are counted in its list.
+| And should your choir be forty strong,
+|     Its number's on the list.
 :::
 
 All day the order from left to right had counted. But the next day was pay day, and coins in a purse have no left and no right. In how many ways can one pay a bill, if only the coins count and not their order?
@@ -175,7 +177,7 @@ All day the order from left to right had counted. But the next day was pay day, 
 >
 > **Formula:** $C_n=\dfrac{4n-2}{n+1}\,C_{n-1}$ for $n\ge1$, and $C_n=\dfrac1{n+1}\binom{2n}n=\dfrac{(2n)!}{n!\,(n+1)!}$.
 
-Read $C=1+xC^2$ as "empty, or one shirt with two smaller ropes". A family of things has the Catalan numbers whenever each thing that is not empty can be cut in exactly one way into one piece and two smaller things of the same family.
+Read $C=1+xC^2$ as "empty, or one shirt with two smaller ropes". A family of things has the Catalan numbers if three things are true. There is exactly one empty thing. Each other thing can be cut in exactly one way into one piece and two smaller things of the family. And every two things of the family may be put together in this way. Rows of empty shirts fail the third test: they can be cut at the first shirt, but nothing may be put inside it.
 
 ## Alice's notebook
 

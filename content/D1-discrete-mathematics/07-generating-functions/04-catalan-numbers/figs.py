@@ -31,7 +31,7 @@ TEXT = {
         rows=['áo', 'đồi', 'ngũ giác', 'tích'],
         road=[('Chiếc áo đầu hàng', 'bên trong và bên phải'), ('Tổng các cặp', '1, 1, 2, 5, 14, 42'), ('Một phương trình', 'C = 1 + xC·C'),
               ('Tạo bình phương', 'căn của 1 − 4x'), ('Đạo hàm', 'chỉ cần một thẻ trước'), ('Công thức', 'đọc thẻ, khỏi đi bộ')],
-        titles=['Năm cách treo ba chiếc áo: ba chiếc một hàng, một áo có lồng và một áo trống theo hai thứ tự, một áo chứa hai áo, ba áo lồng vào nhau',
+        titles=['Năm cách treo ba chiếc áo: ba chiếc một hàng, một áo chứa một áo và một áo trống theo hai thứ tự, một áo chứa hai áo, ba áo lồng vào nhau',
                 'Một sào áo có chiếc đầu hàng. Bên trong nó là một hàng áo, bên phải nó là một hàng áo khác',
                 'Mười bốn cách treo bốn chiếc áo chia thành bốn nhóm, có 0, 1, 2 và 3 chiếc trong áo đầu hàng',
                 'Ba sợi dây: 1, 1, 2, 5, 14, 42; rồi 1, 2, 5, 14, 42, 132; rồi lại 1, 1, 2, 5, 14, 42',
@@ -165,11 +165,12 @@ def trick(t, num):
 
 
 def triangles(shirts, low, high):
-    """The triangle on the edge from low to high, and then the triangles on both sides of it."""
+    """The triangle on the edge from low to high, and then the triangles on both sides of it. Each comes with its side: 0, 1 inside, 2 right."""
     if not shirts:
         return []
     third = low + len(signs(shirts[0])) // 2 + 1
-    return [(low, third, high)] + triangles(shirts[0], low, third) + triangles(shirts[1:], third, high)
+    inside, right = triangles(shirts[0], low, third), triangles(shirts[1:], third, high)
+    return [((low, third, high), 0)] + [(tri, 1) for tri, _ in inside] + [(tri, 2) for tri, _ in right]
 
 
 def brackets(shirts, letters):
@@ -196,8 +197,8 @@ def relatives(t, num):
             s.line(x + (i - 3) * u, 164 - height * u, x + (i - 2) * u, 164 - new * u, BLUE if i in (0, first) else ORANGE if i < first else GREEN, 3)
             height = new
         corner = [(x + 46 * sin(pi + pi / 5 + 2 * pi * i / 5), 262 - 46 * cos(pi + pi / 5 + 2 * pi * i / 5)) for i in range(5)]
-        for i, tri in enumerate(triangles(shirts, 0, 4)):
-            s.poly([corner[v] for v in tri], CUT[0] if i == 0 else WHITE, INK, 1.5, 1, True)
+        for tri, side in triangles(shirts, 0, 4):
+            s.poly([corner[v] for v in tri], CUT[side], INK, 1.5, 1, True)
         for px, py in corner:
             s.dot(px, py, INK, 3)
         s.text(x, 348, brackets(shirts, 'abcd'), size=15)
