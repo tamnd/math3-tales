@@ -188,7 +188,7 @@ The sum is the mean number of returns, since means may be added (Chapter 4). In 
 
 **A question on a net of streets.** George Pólya was born in Budapest and taught in Zürich when he published his theorem in 1921. The article in the Mathematische Annalen has a title that speaks of streets: "Über eine Aufgabe der Wahrscheinlichkeitsrechnung betreffend die Irrfahrt im Straßennetz", a problem of probability about wandering in a network of streets. He showed that the walker gets back to the start with the chance $1$ in one and in two dimensions, but not in three or more.
 
-*Sources: MacTutor, "George Pólya". G. Pólya, Mathematische Annalen 84 (1921), 149-160.*
+*Source: MacTutor, "George Pólya". G. Pólya, Mathematische Annalen 84 (1921), 149-160.*
 
 **The number 0.3405.** That a moth in space may stay away is one thing. How often it comes back is another. George Watson computed the integral behind this number in 1939. The return chance is about $0.340537$. For a walk in four dimensions it is smaller, about $0.1932$.
 

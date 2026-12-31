@@ -177,4 +177,4 @@ For the tiger, $N=2$. In general the last statement needs a fact about whole num
 
 **Balls in two urns.** A well known chain with the period 2 is named after Tatiana and Paul Ehrenfest. There are balls in two urns, and at each step one ball, picked by chance, moves to the other urn. So the number of balls in the first urn is even, odd, even, odd. In 1907 the two lived in Saint Petersburg, and every other week they held a colloquium at home that often lasted until midnight or longer.
 
-*Sources: Levin, Peres and Wilmer, Markov Chains and Mixing Times. MacTutor, "Tatiana Ehrenfest-Afanassjewa".*
+*Source: Levin, Peres and Wilmer, Markov Chains and Mixing Times. MacTutor, "Tatiana Ehrenfest-Afanassjewa".*

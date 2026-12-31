@@ -191,7 +191,7 @@ The time $k_i$ is infinite if the chain may miss $A$ altogether, for then one wa
 
 **The first printed book.** In 1655 the Dutchman Christiaan Huygens heard in Paris about the letters that Pascal and Fermat had exchanged on games of chance. Back in Holland he wrote a small work on the subject, "De Ratiociniis in Ludo Aleae", the first printed work on probability. He also solved a problem about two players who win counters from each other until one of them has none. Today it is called the gambler's ruin.
 
-*Sources: MacTutor, "Christiaan Huygens". E. Shoesmith, "Huygens' solution to the gambler's ruin problem", Historia Mathematica 13 (1986).*
+*Source: MacTutor, "Christiaan Huygens". E. Shoesmith, "Huygens' solution to the gambler's ruin problem", Historia Mathematica 13 (1986).*
 
 **A board game for mathematicians.** In 1993 three mathematicians published an article in The Mathematical Gazette with the title "How long is a game of snakes and ladders?" That game is a Markov chain too. The next field depends only on the field where one stands and on the die. Its last field is absorbing.
 
