@@ -1,4 +1,4 @@
-"""The six pictures of tale 11.5: two clocks at four moments, one clock over the other, the strips by both clocks, the clock inside a formula, the clock 1/t, the map."""
+"""The six pictures of tale 11.5: two clocks at five moments, one clock over the other, the strips by both clocks, the clock inside a formula, the clock 1/t, the map."""
 import os
 import sys
 from math import cos, pi, sin, sqrt
@@ -9,25 +9,25 @@ from archive import BLUE, GREY, INK, PALE, SAND, SOFT, Graph, forked
 from sheet import Sheet, both
 
 TEXT = {
-    'en': dict(titles=['Four pairs of clocks. The watch shows 12:00, 1:00, 1:44 and 2:00, the wall clock shows 12:00, 1:00, 3:00 and 4:00',
+    'en': dict(titles=['Five pairs of clocks. The watch shows 12:00, 1:00, 1:25, 1:44 and 2:00, the wall clock shows 12:00, 1:00, 2:00, 3:00 and 4:00',
                        'The curve u = t squared from 0 to 2. Steps of half an hour below become steps of 0.25, 0.75, 1.25 and 1.75 at the left',
                        'Two regions with four strips each: at the left over the hours of the watch, at the right over the hours of the wall clock. Strips of the same number are equal in area',
                        'Two regions of area 3.393: t times the root of 1 + t squared from 0 to 2, and half the root of u from 1 to 5',
                        'The curve 1/t from −1 to 1, with a break at 0',
                        'A map: another clock changes the letter, the width and the ends. These meet in one page, and then come the clock in a formula and the clock that runs back or breaks'],
-               watch='watch', wall='wall clock', t='t, watch', u='u, wall clock', moves='it moves by', left='(1 + t²) · 2t', right='1 + u', root='t · √(1 + t²)', half='√u / 2', land='area {}', none='at 0 no time',
+               watch='watch', wall='wall clock', t='t, watch', u='u, wall clock', moves='it moves by', left='(1 + t²) · 2t', right='1 + u', root='t · √(1 + t²)', half='√u / 2', land='area {}', none='at t = 0 it shows no time',
                shows='x = 1/t', tt='t',
                road=[('Another clock', 'u = g(t)'), ('The letter', 'f(u) becomes f(g(t))'), ('The width', "times the speed g′(t)"), ('The ends', 'read from the new clock'), ('One page, two clocks', 'chain rule, then tale 11.3'),
                      ('A clock in a formula', 'its speed must be there'), ('Back is allowed', 'but a break is not')]),
-    'vi': dict(titles=['Bốn cặp đồng hồ. Đồng hồ quả quýt chỉ 12:00, 1:00, 1:44 và 2:00, đồng hồ tường chỉ 12:00, 1:00, 3:00 và 4:00',
+    'vi': dict(titles=['Năm cặp đồng hồ. Đồng hồ bỏ túi chỉ 12:00, 1:00, 1:25, 1:44 và 2:00, đồng hồ tường chỉ 12:00, 1:00, 2:00, 3:00 và 4:00',
                        'Đường cong u = t bình phương từ 0 đến 2. Các bước nửa giờ ở dưới thành các bước 0,25, 0,75, 1,25 và 1,75 ở bên trái',
-                       'Hai miền, mỗi miền bốn dải: bên trái theo giờ của đồng hồ quả quýt, bên phải theo giờ của đồng hồ tường. Hai dải cùng số có diện tích bằng nhau',
+                       'Hai miền, mỗi miền bốn dải: bên trái theo giờ của đồng hồ bỏ túi, bên phải theo giờ của đồng hồ tường. Hai dải cùng số có diện tích bằng nhau',
                        'Hai miền có diện tích 3,393: t nhân căn của 1 + t bình phương từ 0 đến 2, và một nửa căn của u từ 1 đến 5',
                        'Đường cong 1/t từ −1 đến 1, đứt đoạn tại 0',
-                       'Bản đồ: đổi đồng hồ là đổi chữ, đổi bề rộng và đổi hai đầu mút. Ba thứ gặp nhau ở một trang, rồi đến đồng hồ trong công thức và đồng hồ chạy lùi hoặc hỏng'],
-               watch='quả quýt', wall='đồng hồ tường', t='t, quả quýt', u='u, đồng hồ tường', moves='kim đi được', left='(1 + t²) · 2t', right='1 + u', root='t · √(1 + t²)', half='√u / 2', land='diện tích {}', none='tại 0 không có giờ',
+                       'Bản đồ: đổi đồng hồ là đổi chữ, đổi bề rộng và đổi cận. Ba thứ gặp nhau ở một trang, rồi đến đồng hồ trong công thức và đồng hồ chạy lùi hoặc hỏng'],
+               watch='đồng hồ bỏ túi', wall='đồng hồ tường', t='t, đồng hồ bỏ túi', u='u, đồng hồ tường', moves='kim đi được', left='(1 + t²) · 2t', right='1 + u', root='t · √(1 + t²)', half='√u / 2', land='diện tích {}', none='tại t = 0 không chỉ giờ nào',
                shows='x = 1/t', tt='t',
-               road=[('Một đồng hồ khác', 'u = g(t)'), ('Chữ', 'f(u) thành f(g(t))'), ('Bề rộng', 'nhân tốc độ g′(t)'), ('Hai đầu mút', 'đọc trên đồng hồ mới'), ('Một trang, hai đồng hồ', 'đạo hàm hàm hợp, truyện 11.3'),
+               road=[('Một đồng hồ khác', 'u = g(t)'), ('Chữ', 'f(u) thành f(g(t))'), ('Bề rộng', 'nhân tốc độ g′(t)'), ('Hai cận', 'đọc trên đồng hồ mới'), ('Một trang, hai đồng hồ', 'đạo hàm hàm hợp, truyện 11.3'),
                      ('Đồng hồ trong công thức', 'tốc độ phải có sẵn'), ('Chạy lùi thì được', 'hỏng giữa chừng thì không')]),
 }
 HALVES = (0, .5, 1, 1.5, 2)
@@ -51,7 +51,7 @@ def clocks(t, num):
     s = Sheet(700, 326)
     s.text(132, 76, t['watch'], at='end', size=15)
     s.text(132, 232, t['wall'], at='end', size=15)
-    for x, a, b, c, d in ((210, 0, 0, '12:00', '12:00'), (346, 1, 1, '1:00', '1:00'), (482, sqrt(3), 3, '1:44', '3:00'), (618, 2, 4, '2:00', '4:00')):
+    for x, a, b, c, d in ((198, 0, 0, '12:00', '12:00'), (309, 1, 1, '1:00', '1:00'), (420, sqrt(2), 2, '1:25', '2:00'), (531, sqrt(3), 3, '1:44', '3:00'), (642, 2, 4, '2:00', '4:00')):
         face(s, x, 70, a, GREY)
         s.text(x, 144, c, bold=True)
         face(s, x, 226, b, BLUE)
@@ -77,20 +77,20 @@ def over(t, num):
 
 
 def strips(t, num):
-    s = Sheet(700, 324)
-    left = Graph(s, 62, 262, 110, 10, (0, 2), (0, 20), ('', t['left']), num, HALVES, (0, 10, 20))
-    right = Graph(s, 400, 262, 55, 20, (0, 4), (0, 5), ('', t['right']), num, range(5), (0, 1, 5))
-    s.text(left.at(1, 0)[0], 308, t['t'], size=15)
-    s.text(right.at(2, 0)[0], 308, t['u'], size=15)
+    s = Sheet(700, 392)
+    left = Graph(s, 62, 330, 130, 14, (0, 2), (0, 20), ('', t['left']), num, HALVES, (0, 10, 20))
+    right = Graph(s, 400, 330, 65, 28, (0, 4), (0, 5), ('', t['right']), num, range(5), (0, 1, 5))
+    s.text(left.at(1, 0)[0], 376, t['t'], size=15)
+    s.text(right.at(2, 0)[0], 376, t['u'], size=15)
     for k, (a, b, shade) in enumerate(zip(HALVES, HALVES[1:], SHADES, strict=False), 1):
         left.land(lambda x: (1 + x * x) * 2 * x, a, b, BLUE, shade)
         right.land(lambda x: 1 + x, a * a, b * b, BLUE, shade)
         if b < 2:
             s.line(*left.at(b, 0), *left.at(b, (1 + b * b) * 2 * b), BLUE, 1.4)
             s.line(*right.at(b * b, 0), *right.at(b * b, 1 + b * b), BLUE, 1.4)
-        m = (a + b) / 2
-        s.text(left.at(m, 0)[0], left.at(0, max(1.2, m * m * 2.2))[1] + (4 if k > 1 else -26), str(k), bold=True)
-        s.text(right.at((a * a + b * b) / 2, 0)[0], right.at(0, .5)[1] - (2 if k > 1 else 30), str(k), bold=True)
+        x, y = {1: (.43, .14), 2: (.8, .5), 3: (1.27, 2), 4: (1.77, 5)}[k]
+        s.text(*left.at(x, y), k, bold=True, size=12 if k == 1 else 16)
+        s.text(*right.at((a * a + b * b) / 2, .35), k, bold=True, size=15)
     left.curve(lambda x: (1 + x * x) * 2 * x, 0, 2, BLUE)
     right.curve(lambda x: 1 + x, 0, 4, BLUE)
     return s
@@ -124,7 +124,7 @@ def broken(t, num):
     g.dot(-1, -1, BLUE)
     g.dot(1, 1, BLUE)
     s.text(g.at(.42, 0)[0], g.at(0, 3.4)[1], t['shows'], at='start', bold=True)
-    s.rect(350 - 86, 186 - 40, 172, 26, SAND, INK, width=1.2, r=6)
+    s.rect(350 - 112, 186 - 40, 224, 26, SAND, INK, width=1.2, r=6)
     s.text(350, 186 - 21, t['none'], size=15)
     return s
 

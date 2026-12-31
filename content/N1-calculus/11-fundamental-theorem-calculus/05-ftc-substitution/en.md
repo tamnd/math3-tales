@@ -15,7 +15,7 @@ That morning the large river had pushed the water back again, as on the ninth da
 
 Alice wrote down both times, all afternoon. When the watch is $t$ hours past noon, the wall clock shows $u=t^2$. So a time $u$ on the wall belongs to the time $\sqrt u$ on the watch.
 
-![Figure 1. The watch and the wall clock at four moments of the afternoon.](figs/01-en.svg)
+![Figure 1. The watch and the wall clock at five moments of the afternoon.](figs/01-en.svg)
 
 | Hour of the wall clock | Begins, by the watch | Ends, by the watch | Lasts |
 |---|---:|---:|---:|
@@ -24,7 +24,7 @@ Alice wrote down both times, all afternoon. When the watch is $t$ hours past noo
 | 2 to 3 | 1.414 | 1.732 | 19 minutes |
 | 3 to 4 | 1.732 | 2 | 16 minutes |
 
-So much for the tea. But the clerk had also written this afternoon into How Fast, and he had only his own clock for it. The page says: at the time $u$ the flow is $1+u$, in units of ten thousand cubic metres, *for each hour of this clock*. From tale 11.3 we know what to do. The page of How Much for this flow is $u+\frac{u^2}2$, and
+So much for the tea. But the clerk had also written this afternoon into How Fast, and he had only his own clock for it. The page says: at the time $u$ the flow is $1+u$, in units of ten thousand cubic metres, *for each hour of this clock*. (At noon this gives 1, although the water stands still. But then the clock stands still too, and a whole hour of it would never end. By the watch the flow at noon is 0, as we shall see.) From tale 11.3 we know what to do. We need the page of How Much for this flow, that is, an antiderivative of it. It is $u+\frac{u^2}2$, and
 
 $$\int_0^4(1+u)\,du=4+\frac{16}2=12$$
 
@@ -32,9 +32,9 @@ That makes 120,000 cubic metres between twelve and four. The lock, however, has 
 
 To change the clock in an integral is called **substitution**. Oliver found it easy. "Where the page says $u$, I write $t^2$. And the afternoon went from 0 to 2." He got $\int_0^2(1+t^2)\,dt=2+\frac83$, and that is about 4.67.
 
-We hang up another clock, and more than half of the water is gone? "Whose hours are these?" asked Professor Abel, and he pointed at the flow.
+Only the clock is another one, and more than half of the water is gone? "Whose hours are these?" asked Professor Abel, and he pointed at the flow.
 
-## An hour is not an hour
+## How far the hand moves
 
 The flow $1+t^2$ is still counted for each hour of the wall clock. But Oliver had multiplied it by hours of the watch. So for each half hour of the watch we have to look how far the hand on the wall has moved in that time.
 
@@ -45,15 +45,15 @@ The flow $1+t^2$ is still counted for each hour of the wall clock. But Oliver ha
 | 1 to 1.5 | 1 to 2.25 | 1.25 | 2.625 | 3.281 |
 | 1.5 to 2 | 2.25 to 4 | 1.75 | 4.125 | 7.219 |
 
-The last column has the sum 12. The river is saved. (The flow $1+u$ grows evenly, so its value in the middle of a piece is exactly its mean. That is why nothing is lost by rounding here.)
+The last column has the sum 12, as before. (The flow $1+u$ grows evenly, so its value in the middle of a piece is exactly its mean. That is why nothing is lost by rounding here.)
 
 ![Figure 2. The time on the wall clock over the time on the watch. Four equal steps below become four unequal steps at the left.](figs/02-en.svg)
 
-How far does the hand move in a short time $h$? From $t$ to $t+h$ it moves by $(t+h)^2-t^2=(2t+h)\cdot h$. At half past one, with $h=0.1$, this is $3.1\cdot0.1$. The shorter the time, the closer the factor comes to $2t$, and $2t$ is the slope of $t^2$. It is the speed of the wall clock: that many of its hours pass in one hour of the watch. So for each hour of the watch the flow is $(1+t^2)\cdot2t$, and
+How far does the hand move in a short time $h$? From $t$ to $t+h$ it moves by $(t+h)^2-t^2=(2t+h)\cdot h$. At half past one, with $h=0.1$, this is $3.1\cdot0.1$. The shorter the time, the closer the factor comes to $2t$, and $2t$ is the slope of $t^2$. It is the speed of the wall clock: that many of its hours pass in one hour of the watch. So for each hour of the watch the flow is $(1+t^2)\cdot2t$. At noon, for $t=0$, this is 0, as it must be for still water. And
 
 $$\int_0^2(1+t^2)\cdot2t\,dt=\int_0^4(1+u)\,du=12$$
 
-![Figure 3. The same afternoon by the watch and by the wall clock. The strips are cut at the same moments, and strips of the same number have equal areas.](figs/03-en.svg)
+![Figure 3. The same afternoon by the watch and by the wall clock. The strips are cut at the same moments, and one unit of area has the same size in both pictures. So strips of the same number are equally large.](figs/03-en.svg)
 
 ::: {.verse}
 **The Clock at the River**
@@ -63,21 +63,21 @@ $$\int_0^2(1+t^2)\cdot2t\,dt=\int_0^4(1+u)\,du=12$$
 | It's four o'clock, it's only two,
 |     And no one's had a taste.
 |
-| Would you count by other hours
-|     The water at your door?
-| Stretch each hour as it was stretched,
+| If you would count by other hours
+|     The water at your door,
+| Then multiply by how they run,
 |     And find the twelve once more.
 :::
 
 ## One page, read with two clocks
 
-A strip is a rough thing, and we have only looked at one afternoon. But the reason is short. Let $f$ be the flow by the wall clock, let $F$ be its page in How Much, and let $g(t)$ be what the wall clock shows. Then $F(g(t))$ is the same page, read with the watch. The chain rule of Chapter 7 gives its slope: $f(g(t))\cdot g'(t)$. So by tale 11.3 the integral of this is the last page minus the first page, and these two pages are $F(g(b))$ and $F(g(a))$:
+Strips give only a rough sum, and this was only one afternoon. The reason for every clock is short. Let $f$ be the flow by the wall clock, let $F$ be its page in How Much, and let $g(t)$ be what the wall clock shows. Then $F(g(t))$ is the same page, read with the watch. The chain rule of Chapter 7 says: the slope of the outer function, taken at the inner one, times the slope of the inner one. This is $f(g(t))\cdot g'(t)$. So by tale 11.3 the integral of this is the last page minus the first page, and these two pages are $F(g(b))$ and $F(g(a))$:
 
 $$\int_a^bf(g(t))\,g'(t)\,dt=\int_{g(a)}^{g(b)}f(u)\,du$$
 
 For this, $f$ and $g'$ must be continuous. Then everything here has an integral, and $f$ has a page.
 
-Three things change together: the letter, the width of the strips, and the ends. The ends are read from the new clock. Whoever forgets one of the three gets another river.
+Three things change together: the letter, the width of the strips, and the ends. The ends are read from the new clock, and schoolbooks call this changing the limits. If one of the three is forgotten, the result is in general wrong.
 
 | What was changed | Integral | Result |
 |---|---|---:|
@@ -89,13 +89,13 @@ The 144 is not nonsense. It would be the water of an afternoon that lasts four h
 
 ## Look for the clock
 
-The rule is most useful where no clock hangs on a wall. Take $\int_0^2t\sqrt{1+t^2}\,dt$. Alice looked at what stands under the root and called it a clock: $u=1+t^2$. Its speed is $2t$, and in front of the root there is half of that. At $t=0$ this clock shows 1, and at $t=2$ it shows 5. So
+The rule is most useful where no clock hangs on a wall. Take $\int_0^2t\sqrt{1+t^2}\,dt$. Alice looked at what stands under the root and called it a clock: $u=1+t^2$. Its speed is $2t$. In front of the root stands $t$, and this is $\frac12\cdot2t$, one half of the speed. At $t=0$ this clock shows 1, and at $t=2$ it shows 5. So
 
 $$\int_0^2t\sqrt{1+t^2}\,dt=\frac12\int_1^5\sqrt u\,du=\frac{5\sqrt5-1}3\approx3.393$$
 
-The page for $\sqrt u$ is $\frac23u\sqrt u$. The clerk had it at once. He keeps the pages of the powers in a cabinet, with a drawer for each power. Oliver no longer trusted hurried hours, so he added four strips of the first integral by hand. He got 3.36.
+The page for $\sqrt u$ is $\frac23u\sqrt u$. The clerk had it at once. He keeps the pages of the powers in a cabinet, with a drawer for each power. Oliver no longer trusted hurried hours, so he added four strips of the first integral by hand, each with its height in the middle. He got 3.36.
 
-If the $t$ in front were missing, this clock would be of no use. We would have to put in its speed, and it is not there. So the first question is always: does the speed of my clock stand somewhere in the formula?
+If the $t$ in front were missing, this clock would be of no use. We would have to multiply by its speed, and it is not there. So the first question is always: does the speed of my clock stand somewhere in the formula?
 
 ![Figure 4. At the left the land under the root with the factor in front, from 0 to 2. At the right half of the root alone, from 1 to 5. Both have the area 3.393.](figs/04-en.svg)
 
@@ -105,7 +105,7 @@ In the last hour before noon the water had flowed upstream. The wheel turned the
 
 By the wall clock we go from 1 back to 0 and then up to 4. On the way back the water that goes upstream counts with a minus, $-1.5$. Then the hand crosses the same hour forward, and we get $+1.5$. This hour is there twice, and it cancels. From 1 to 4 there remain $12-1.5=10.5$, and this is $\int_1^4(1+u)\,du$. The rule looks only at the first and the last time on the clock. So the clock may run back.
 
-But at each instant it must show some time. Take the land under $\frac1{1+x^2}$ from $-1$ to 1. On this whole stretch the height is at least $\frac12$, so the area is at least 1. Now choose the clock $x=\frac1t$. It shows $-1$ at $t=-1$ and 1 at $t=1$, so the ends fit. Its speed is $-\frac1{t^2}$. The product $\frac1{1+x^2}\cdot\bigl(-\frac1{t^2}\bigr)$ becomes $-\frac1{1+t^2}$, and the area would be equal to its own negative. Only 0 can do that.
+But a clock must show a time at every moment between the two ends. Take the land under $\frac1{1+x^2}$ from $-1$ to 1. On this whole stretch the height is at least $\frac12$, so the area is at least 1. Now choose the clock $x=\frac1t$. It shows $-1$ at $t=-1$ and 1 at $t=1$, so the ends fit. Its speed is $-\frac1{t^2}$. So we multiply $\frac1{1+x^2}$, with $x=\frac1t$, by this speed. In the denominator we get $\bigl(1+\frac1{t^2}\bigr)\cdot t^2=t^2+1$, and the product is $-\frac1{1+t^2}$. That is the old height with a minus, only the letter has changed, and the ends are $-1$ and 1 as before. So the area would be equal to its own negative. Only 0 can do that, and the area is at least 1.
 
 Where is the mistake? At $t=0.1$ this clock shows 10, at $t=0.01$ it shows 100, and at $t=0$ it shows nothing at all. It never gets from $-1$ to 1. A clock that breaks between the two ends must not be used.
 
@@ -117,7 +117,7 @@ Where is the mistake? At $t=0.1$ this clock shows 10, at $t=0.01$ it shows 100, 
 
 Professor Abel lent the clerk his watch for the next tea. It lasted an hour, and it was hot. After that a second clock hung in the west room, one with a spring. Under the new clock the clerk put the label "People", and under the old one the label "Water". He also wrote a petition to the lock: the river should please flow more evenly, at least from three to four.
 
-In the evening he put the page of $\sqrt u$ back into the cabinet. The drawers go by the power: drawer 2 has $\frac{u^3}3$, drawer 1 has $\frac{u^2}2$, drawer 0 has $u$. For the next one down he had no key. What lies in the drawer of $\frac1u$?
+In the evening he put the page of $\sqrt u$ back into the cabinet. The drawers go by the power: drawer 2 has $\frac{u^3}3$, drawer 1 has $\frac{u^2}2$, drawer 0 has $u$. For the next one down he had no key. It was the drawer of $\frac1u$.
 
 ## The mathematical secret
 
@@ -151,7 +151,7 @@ The clock $g$ need not grow. It need not even show each time only once.
 
 ## History notes
 
-**Clocks that ran with water.** In Egypt water clocks were in use by 1500 BC. The water ran out through a hole in the bottom of a vessel, and lines on the inside showed the time that had passed. When the vessel gets empty, the pressure drops and the water runs more slowly. The early clocks did not allow for this. The first who succeeded in making a pendulum clock was Christiaan Huygens in 1656. The early ones had errors of less than one minute a day.
+**Clocks that ran with water.** In Egypt water clocks were in use by 1500 BC. The water ran out through a hole in the bottom of a vessel, and lines on the inside showed the time that had passed. When the vessel gets empty, the pressure drops and the water runs more slowly. The early clocks did not allow for this.
 
 *Source: J. J. O'Connor and E. F. Robertson, "A history of time: Classical time", MacTutor History of Mathematics, University of St Andrews.*
 
