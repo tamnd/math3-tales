@@ -1,91 +1,147 @@
-"""The pictures of D1 1.2. The ropes are the sets of sums.py: 12 on the left, 9 on the right, 3 on both, and a belt."""
-from itertools import product
+"""The seven pictures of D1 1.2: ropes on shelves, squares in a window, and a crate of pulleys."""
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import EACH, LOWER, PANES, PULLEYS, UPPER
 
-from kit import GREEN, INK, PAPER, RED, SOFT, WOOD, cat, line, person, save, text
-
-OIL, HEMP, LONG = '#8f9a3c', '#c9a66b', '#c2410c'
-
-
-def brennisk(x, y, s=1.0, look=1, arm=None):
-    """The bridge master in oilskins, with a rope as a belt, the hammer in it and the seal of the ropemaker at the end."""
-    g = person(('clara', dict(h=112, coat=OIL, hair='#7b4b2a')), x, y, s, look, arm)
-    hat = f'<path d="M-19 -100 C-22 -132 15 -130 16 -101 L25 -96 C10 -99 -14 -98 -27 -91 Z" fill="{OIL}" stroke="{INK}" stroke-width="1.3" stroke-linejoin="round"/>'
-    coat = f'<path d="M-2 -62 L13 -62 L16 -16 L-7 -16 Z" fill="{OIL}"/><path d="M3 -74 L4 -17" stroke="{INK}" stroke-width="1.1"/>'
-    hammer = '<path d="M-10 -52 L-14 -24" stroke="#8a6a48" stroke-width="4" stroke-linecap="round"/><rect x="-18" y="-58" width="17" height="8" rx="2" fill="#6b7280"/>'
-    belt = f'<path d="M-14 -44 H15 M9 -44 C12 -36 9 -32 12 -26" stroke="{HEMP}" stroke-width="5" fill="none"/><path d="M-14 -44 H15" stroke="#8a6a3c" stroke-width="5" stroke-dasharray="1.5 4"/><circle cx="12" cy="-22" r="6" fill="{RED}" stroke="{INK}"/>'
-    front = person(('clara', dict(h=112, coat=OIL, hair='#7b4b2a')), 0, 0, 1, 1, arm)
-    a = front[front.index('<line x1="7" y1="-70.0"'):front.index('<circle cx="0"')]
-    return g + f'<g transform="translate({x} {y}) scale({s*look} {s})">{coat}{hammer}{belt}{a}{hat}</g>'
-
-
-def coil(x, y, c=HEMP, seal=False, s=1.0):
-    """A coil of rope that lies on a shelf, seen from the front."""
-    g = ''.join(f'<ellipse cx="0" cy="{-6-7*i}" rx="21" ry="6.5" fill="{c}" stroke="#6d4f30" stroke-width="1.2"/>' for i in range(3))
-    g += '<ellipse cx="0" cy="-21" rx="9" ry="2.6" fill="#5a4632"/>' + seal*f'<circle cx="19" cy="-12" r="5.5" fill="{RED}" stroke="{INK}"/>'
-    return f'<g transform="translate({x} {y}) scale({s})">{g}</g>'
-
-
-def dallisk(x, y, s=1.0, look=1):
-    """The ropemaker: large, calm, in a blue smock, on a coil of rope."""
-    seat = ''.join(f'<ellipse cx="0" cy="{-8-9*i}" rx="40" ry="11" fill="{HEMP}" stroke="#6d4f30" stroke-width="1.3"/>' for i in range(3))
-    g = person(('clara', dict(h=134, coat='#4a6a8a', hair='#8d5a35')), 0, 0, 1.12, 1, -48)
-    bulk = '<path d="M-20 -106 C-46 -88 -48 -44 -40 -16 H44 C50 -48 42 -90 20 -106 Z" fill="#4a6a8a"/>'
-    front = g[g.index('<line x1="7"'):]
-    front = front[:front.index('<circle cx="0"')]
-    return f'<g transform="translate({x} {y}) scale({s*look} {s})">{seat}{g}{bulk}<g transform="scale(1.12)">{front}</g></g>'
+HEMP, WOOD = '#c9a66b', '#8a6a48'
+TEXT = {
+    'en': dict(
+        up='upper shelf', down='lower shelf', oliver='Oliver', alice='Alice', plus='+ 4', long='the long rope', sum='5 + 4 = 9', true='but 8 ropes',
+        size=['1 pane wide: 9', '2 panes wide: 4', '3 panes wide: 1'], box=['box 2 wide: 1 square', 'box 3 wide: 2 squares'],
+        dry='80 dry', oil='20 oiled',
+        road=[('Two groups', 'nothing in both'), ('Add', 'tickets go on'), ('Counted twice?', 'take it away'),
+              ('Something missing?', 'look for a new shelf'), ('The rest', 'all minus the others')],
+        titles=['An upper shelf with four coils of rope, numbers 1 to 4, and a lower shelf with three, numbers 1 to 3',
+                'Four tickets of Oliver and three tickets of Alice. Hers change from 1, 2, 3 to 5, 6, 7',
+                'The two shelves with a long rope that lies on both. It has the ticket 5 from above and the ticket 4 from below',
+                'Three windows with nine panes. A square of one, of four and of nine panes is coloured',
+                'Two boxes on nails. The box of two by two panes has one tilted square, and the box of three by three has two',
+                'Ten rows of ten pulleys. In columns 5 and 10 they are coloured',
+                'Five steps: two groups, add, look for what is counted twice, look for what is missing, the rest']),
+    'vi': dict(
+        up='kệ trên', down='kệ dưới', oliver='Oliver', alice='Alice', plus='+ 4', long='sợi dây dài', sum='5 + 4 = 9', true='nhưng chỉ có 8 sợi',
+        size=['rộng 1 ô: 9 hình', 'rộng 2 ô: 4 hình', 'rộng 3 ô: 1 hình'], box=['khung rộng 2 ô: 1 hình', 'khung rộng 3 ô: 2 hình'],
+        dry='80 cái khô', oil='20 cái có dầu',
+        road=[('Hai nhóm', 'không có gì chung'), ('Cộng', 'thẻ nối tiếp nhau'), ('Đếm hai lần?', 'bớt phần chung'),
+              ('Còn thiếu gì?', 'tìm thêm một kệ'), ('Phần còn lại', 'tất cả trừ phần kia')],
+        titles=['Kệ trên có bốn cuộn dây mang số 1 đến 4, kệ dưới có ba cuộn mang số 1 đến 3',
+                'Bốn thẻ của Oliver và ba thẻ của Alice. Thẻ của Alice đổi từ 1, 2, 3 thành 5, 6, 7',
+                'Hai kệ và một sợi dây dài nằm trên cả hai. Sợi dây có thẻ 5 của kệ trên và thẻ 4 của kệ dưới',
+                'Ba cửa sổ chín ô kính. Lần lượt tô màu một hình vuông một ô, bốn ô và chín ô',
+                'Hai khung đinh. Khung hai nhân hai ô có một hình vuông nghiêng, khung ba nhân ba ô có hai hình',
+                'Mười hàng, mỗi hàng mười cái ròng rọc. Cột 5 và cột 10 được tô màu',
+                'Năm bước: hai nhóm, cộng, tìm phần đếm hai lần, tìm phần còn thiếu, phần còn lại']),
+}
 
 
-def room(w=760, h=350):
-    return [f'<rect width="{w}" height="{h}" fill="#efe3cd"/><rect y="{h-46}" width="{w}" height="46" fill="#b9966b"/>', *(line(0, y, w, y, '#dfcfb2', 1.5) for y in range(60, h-50, 60))]
+def coil(s, x, y):
+    """A coil of rope whose lowest point is at (x, y)."""
+    for i in range(3):
+        s.add(f'<ellipse cx="{x}" cy="{y - 9 - 9 * i}" rx="27" ry="9" fill="{HEMP}" stroke="{WOOD}" stroke-width="1.6"/>')
+    s.add(f'<ellipse cx="{x}" cy="{y - 27}" rx="13" ry="4" fill="#5a4632"/>')
 
 
-LEFT = list(product((92, 162), (48, 98, 148, 198, 248, 296)))            # twelve places
-RIGHT = [(92, 470), (92, 526), (92, 582), (92, 638), (92, 694), (162, 470), (162, 526), (162, 582), (162, 638)]
-BOTH = [(LEFT[9], RIGHT[5]), (LEFT[10], RIGHT[6]), (LEFT[11], RIGHT[7])]  # the three long ropes
+def ticket(s, x, y, words, colour=BLUE, w=32):
+    s.rect(x - w / 2, y, w, 26, '#fff', r=4)
+    s.rect(x - w / 2, y, w, 26, colour, r=4, opacity=.16)
+    s.rect(x - w / 2, y, w, 26, stroke=colour, r=4)
+    s.text(x, y + 19, words, bold=True)
 
 
-def store(show):
-    """The two shelves and the wall. With show, the three long ropes are red and one sees how they go through the hole."""
-    b = room()
-    for x, w in ((12, 318), (440, 286)):
-        b += [f'<rect x="{x}" y="{y}" width="{w}" height="9" fill="{WOOD}" stroke="#6d4f30"/>' for y in (92, 162)]
-        b += [f'<rect x="{x+d}" y="52" width="8" height="252" fill="{WOOD}" stroke="#6d4f30"/>' for d in (0, w-8)]
-    b += ['<path d="M364 0 H396 V304 H394 C394 262 366 262 366 304 H364 Z" fill="#a8845a" stroke="#6d4f30" stroke-width="1.5"/>', *(line(365, y, 395, y, '#8a6a48', 1.2) for y in range(30, 260, 38))]
-    reds = {p for pair in BOTH for p in pair} if show else set()
-    if show:
-        for k, ((_, x1), (_, x2)) in enumerate(BOTH):
-            y = 288+7*k
-            b += [f'<path d="M{x1} 150 V{y-14} Q{x1} {y} {x1+14} {y} H{x2-14} Q{x2} {y} {x2} {y-14} V150" fill="none" stroke="{LONG}" stroke-width="4"/>']
-    b += [coil(x, y, '#e8a184' if (y, x) in reds else HEMP) for y, x in LEFT + RIGHT]
-    return b
+def shelves(t, long):
+    s = Sheet(700, 300 if long else 280)
+    for y, name, n, who, colour in ((96, t['up'], UPPER, t['oliver'], BLUE), (226, t['down'], LOWER, t['alice'], ORANGE)):
+        s.rect(150, y, 520 if not long else 440, 10, WOOD, r=2)
+        s.text(20, y - 22, name, at='start', bold=True)
+        s.text(20, y, who, at='start', size=15)
+        for i in range(n):
+            x = 200 + i * 78
+            coil(s, x, y)
+            ticket(s, x, y + 16, str(i + 1), colour)
+    if long:
+        # one end lies on the upper shelf, the other end on the lower shelf
+        points = 'M500 90H568C626 90 626 128 600 150C574 174 640 190 600 220H440'
+        s.path(points, stroke=WOOD, width=13, extra='stroke-linecap="round"')
+        s.path(points, stroke=HEMP, width=10, extra='stroke-linecap="round"')
+        ticket(s, 530, 112, str(UPPER + 1), BLUE)
+        ticket(s, 510, 242, str(LOWER + 1), ORANGE)
+        s.text(450, 24, t['long'], at='start', bold=True)
+        s.arrow(510, 34, 548, 78, INK, 1.8)
+        s.text(200, 24, f"{t['sum']}, {t['true']}", at='start', bold=True)
+    return s
 
 
-SLEEPER = (f'<path d="M414 296 C442 300 446 286 462 292" fill="none" stroke="{INK}" stroke-width="6" stroke-linecap="round"/><ellipse cx="380" cy="293" rx="42" ry="12" fill="{INK}"/>'
-           f'<circle cx="336" cy="291" r="13" fill="{INK}"/><path d="M325 284 L324 270 L334 279 Z M338 279 L346 269 L348 285 Z" fill="{INK}"/><path d="M326 291 q3 3 6 0" fill="none" stroke="{PAPER}" stroke-width="1.6"/>')
-# ---- 1: the store; 2: the three long ropes
-b = store(False) + [person('alice', 90, 332, 1.05, -1, 40), person('oliver', 670, 332, 1.05, 1, 46), SLEEPER]
-save('2-store.svg', 760, 350, b, 'A store with a wall in the middle. On the left are twelve coils of rope and Alice, on the right nine coils and Oliver. A black cat sleeps in a hole at the bottom of the wall, with its head on the left and its tail on the right')
-b = store(True) + [person('alice', 90, 332, 1.05, 1, 30), person('oliver', 690, 332, 1.05, -1, 8), cat(236, 336, .7)]
-save('2-hole.svg', 760, 350, b, 'The same store. Three coils on the left and three coils on the right are red, and three red ropes go from the left ones through the hole in the wall to the right ones')
+def join(t):
+    s = Sheet(700, 200)
+    s.text(30, 47, t['oliver'], at='start', bold=True)
+    s.text(420, 47, t['alice'], at='start', bold=True)
+    for i in range(UPPER):
+        x = 120 + i * 60
+        ticket(s, x, 28, str(i + 1), BLUE, 40)
+        s.arrow(x, 60, x, 128, GREY, 2)
+        ticket(s, x, 136, str(i + 1), BLUE, 40)
+    for i in range(LOWER):
+        x = 510 + i * 60
+        ticket(s, x, 28, str(i + 1), ORANGE, 40)
+        s.arrow(x, 60, 120 + (UPPER + i) * 60, 128, ORANGE, 2)
+        ticket(s, 120 + (UPPER + i) * 60, 136, str(UPPER + i + 1), ORANGE, 40)
+    s.text(560, 122, t['plus'], at='start', bold=True, size=18)
+    return s
 
-# ---- 3: two rings
-b = ['<circle cx="225" cy="150" r="134" fill="#d9a41c" fill-opacity=".16" stroke="#a87c10" stroke-width="3"/>', '<circle cx="405" cy="150" r="118" fill="#2f6f8f" fill-opacity=".16" stroke="#2f6f8f" stroke-width="3"/>']
-b += [coil(x, y, s=.86) for x, y in product((142, 188, 234), (104, 162, 220))]
-b += [coil(x, y, '#e8a184', s=.86) for x, y in ((323, 118), (323, 162), (323, 206))]
-b += [coil(x, y, s=.86) for x, y in product((424, 470), (104, 162, 220))]
-b += [text(130, 40, 12, 24, '#8a6408'), text(500, 46, 9, 24, '#2f6f8f'), text(188, 330, 9, 24), text(323, 330, 3, 24, RED), text(447, 330, 6, 24), text(250, 330, '+', 22), text(385, 330, '+', 22), text(535, 330, '= 18', 24)]
-b += [line(188, 246, 188, 306, SOFT, 1.2, 'stroke-dasharray="3 4"'), line(323, 246, 323, 306, SOFT, 1.2, 'stroke-dasharray="3 4"'), line(447, 246, 447, 306, SOFT, 1.2, 'stroke-dasharray="3 4"')]
-save('2-rings.svg', 600, 348, b, 'Two rings that overlap. Nine ropes lie only in the left ring, three lie in both and six only in the right one. Below stands 9 + 3 + 6 = 18')
 
-# ---- 4: the seals and the belt
-b = room(760, 330) + [f'<rect x="20" y="76" width="720" height="9" fill="{WOOD}" stroke="#6d4f30"/>']
-b += [coil(48+39*i, 76, '#e8a184' if i in (9, 10, 11) else HEMP, True, .78) for i in range(18)]
-b += [dallisk(120, 312, .96), person('oliver', 390, 312, 1.08, 1, 24), brennisk(520, 312, 1.3, 1, -30), cat(590, 312, .9, look=-1), person('alice', 280, 312, 1.08, 1, -40), person('abel', 690, 312, 1.0, -1)]
-save('2-belt.svg', 760, 330, b, 'A long shelf with eighteen coils, each with one red seal. Brennisk wears a rope as a belt, and a red seal hangs from its end. The cat looks at it. Oliver points; Dallisk sits on a coil')
+def window(s, x, y, n, cell, nails=False):
+    s.rect(x, y, n * cell, n * cell, '#eef4f8', INK, 2.5)
+    for i in range(1, n):
+        s.line(x + i * cell, y, x + i * cell, y + n * cell, GREY, 1.8)
+        s.line(x, y + i * cell, x + n * cell, y + i * cell, GREY, 1.8)
+    if nails:
+        for i in range(n + 1):
+            for j in range(n + 1):
+                s.dot(x + i * cell, y + j * cell, INK, 4)
 
-# ---- the still picture of the play
-X, Y, D = 104, 24, 70
-b = [f'<rect x="{X-14}" y="{Y-14}" width="{3*D+28}" height="{3*D+28}" rx="4" fill="{WOOD}"/>', *(f'<rect x="{X+D*i}" y="{Y+D*j}" width="{D}" height="{D}" fill="#dcebf0" stroke="#6d4f30" stroke-width="4"/>' for i, j in product(range(3), range(3)))]
-b += [f'<path d="M{X+D} {Y} L{X+3*D} {Y+D} L{X+2*D} {Y+3*D} L{X} {Y+2*D} Z" fill="{RED}" fill-opacity=".16" stroke="{RED}" stroke-width="4"/>', f'<rect x="{X}" y="{Y+D}" width="{2*D}" height="{2*D}" fill="{GREEN}" fill-opacity=".16" stroke="{GREEN}" stroke-width="4"/>']
-b += [f'<circle cx="{X+D*i}" cy="{Y+D*j}" r="6" fill="{PAPER}" stroke="{INK}" stroke-width="2"/>' for i, j in product(range(4), range(4))]
-save('play-still.svg', 418, 260, b, 'A window with nine panes and a dot on each of its sixteen corners. One square with upright sides and one tilted square are drawn on it')
+
+def sizes(t):
+    s, cell = Sheet(700, 230), 54
+    for k, words in enumerate(t['size'], 1):
+        x = 40 + (k - 1) * 229
+        window(s, x, 18, PANES, cell)
+        s.rect(x, 18, k * cell, k * cell, ORANGE, ORANGE, 4, opacity=.28)
+        s.text(x + 1.5 * cell, 212, words, bold=True)
+    return s
+
+
+def tilted(t):
+    s, cell = Sheet(700, 270), 62
+    for x, n, words, turns in ((60, 2, t['box'][0], (1,)), (270, 3, t['box'][1], (1,)), (486, 3, None, (2,))):
+        y = 18
+        window(s, x, y, n, cell, True)
+        for a in turns:
+            c, b = n * cell, a * cell
+            s.poly([(x + b, y), (x + c, y + b), (x + c - b, y + c), (x, y + c - b)], ORANGE, ORANGE, 4, .22)
+        if words:
+            s.text(x + n * cell / 2 if n == 2 else 471, 246, words, bold=True)
+    return s
+
+
+def crate(t):
+    s = Sheet(700, 300)
+    for k in range(1, PULLEYS + 1):
+        i, j = divmod(k - 1, 10)
+        x, y = 60 + j * 44, 24 + i * 28
+        oiled = k % EACH == 0
+        s.rect(x - 19, y - 12, 38, 24, ORANGE if oiled else SAND, r=11, opacity=.35 if oiled else 1)
+        s.text(x, y + 5, str(k), size=14, bold=oiled)
+    for y, words, colour, o in ((110, t['oil'], ORANGE, .35), (170, t['dry'], SAND, 1)):
+        s.rect(530, y - 16, 34, 22, colour, GREY, 1, r=10, opacity=o)
+        s.text(574, y, words, at='start', bold=True)
+    return s
+
+
+def draw(lang, t, num):
+    pictures = [shelves(t, False), join(t), shelves(t, True), sizes(t), tilted(t), crate(t)]
+    road = Sheet(700, 220)
+    road.road(t['road'])
+    for i, s in enumerate([*pictures, road]):
+        s.save(f'{i + 1:02d}', lang, t['titles'][i])
+
+
+both(draw, TEXT)
