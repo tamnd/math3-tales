@@ -107,7 +107,6 @@ def house(t, num):
             s.path(f'M{x - 19} {y + 24}v-22a19 19 0 0 1 38 0v22z', '#141c28', INK, 2)
             s.rect(x - 25, y + 24, 50, 6, '#8d6a3d', INK, 1)
     pigeon(s, 512, 128, 1.5, '#b9c3d1')
-    s.dot(630, 48, '#f3e6b3', 20)
     return s
 
 
