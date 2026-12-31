@@ -3,7 +3,7 @@ import sys
 from math import sqrt
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), *['..'] * 4, 'figs'))
-from sheet import BLUE, GREY, INK, ORANGE, SAND, Plane, Sheet, both
+from sheet import BLUE, GREY, INK, ORANGE, Plane, Sheet, both
 from sums import MEAN, box, fines, height, ride
 
 GLASS, WATER = '#dbe8ee', '#8fb7d3'
@@ -19,8 +19,8 @@ TEXT = {
                 'The curve of the root of x and three copies made at 1: a level line, a slanted line and a bent curve']),
     'vi': dict(
         km='km', minutes='phút', even='đi đều, 18 km/h', last='lần chạm cuối', ruler='cái thước', cups='số cốc', cm='cm', widest='chỗ rộng nhất', bend='điểm uốn',
-        volume='cm³', side='x (cm)', root='√x', copies=['độ cao', 'thêm độ dốc', 'thêm độ cong'], point='một điểm',
-        titles=['Một đường trơn từ 0 đến 9 kilômét trong ba mươi phút, có một chỗ dốc đúng bằng đường đứt nét nối hai góc',
+        volume='cm³', side='x (cm)', root='√x', copies=['độ cao', 'thêm độ dốc', 'thêm cách cong'], point='một điểm',
+        titles=['Một đường liền, không gãy góc, từ 0 đến 9 kilômét trong ba mươi phút, có một chỗ dốc đúng bằng đường đứt nét nối hai góc',
                 'Cái thước được đẩy lên khỏi đường nối hai góc cho đến khi chạm đường cong lần cuối',
                 'Cái bình tròn có chín vạch, ở giữa vạch sát nhau, và đường cong của mực nước theo số cốc',
                 'Đường cong thể tích của cái hộp, nằm ngang ở gần 4 xentimét và dốc ở gần 2',
@@ -91,6 +91,8 @@ def flask(t, num):
     for h in levels[1:]:
         half = sqrt(max(36 - (h - 6) ** 2, 0)) * k
         s.line(x0 - half, y0 - h * k, x0 + half, y0 - h * k, BLUE, 2)
+    for n, h in enumerate(levels[1:], 1):
+        s.text(x0, y0 - h * k + 13, str(n), size=13)
     s.line(x0 + r + 4, y0 - r, x0 + r + 20, y0 - r, ORANGE, 2.5)
     s.text(x0 + r + 26, y0 - r + 5, t['widest'], ORANGE, at='start', bold=True, size=15)
     frame(s, q, (0, 3, 6, 9), (0, 3, 6, 9, 12), 10.2, 13.4, num, (t['cups'], t['cm']))
@@ -109,11 +111,14 @@ def popcorn(t, num):
     frame(s, p, (0, 2, 4, 6, 8, 10), (0, 500, 1000), 10.5, 1250, num, (t['side'], t['volume']))
     s.curve([p(k / 20, box(k / 20)) for k in range(0, 211)], BLUE, 4)
     for a, b in ((2, 2.5), (4, 4.5)):
-        s.poly([p(a, 0), p(a, box(a)), p(b, box(b)), p(b, 0)], SAND, INK, 1.4, opacity=.8)
+        s.line(*p(a, 0), *p(a, box(a)), GREY, 1.4, '3 5')
+        s.line(*p(b, 0), *p(b, box(b)), GREY, 1.4, '3 5')
+        s.line(*p(a, box(a)), *p(b, box(a)), INK, 1.6)
+        s.line(*p(b, box(a)), *p(b, box(b)), ORANGE, 4)
         s.dot(*p(a, box(a)), ORANGE, 6)
         s.dot(*p(b, box(b)), ORANGE, 6)
     s.text(p(2.2, 0)[0] - 12, p(0, 1000)[1], num(114, sign=True), at='end', bold=True)
-    s.text(p(4.25, 0)[0], p(0, 1180)[1], num(-10), bold=True)
+    s.text(p(4.25, 0)[0], p(0, 1180)[1], num(-10.6), bold=True)
     return s
 
 

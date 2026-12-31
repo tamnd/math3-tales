@@ -93,7 +93,8 @@ if __name__ == '__main__':
     # the box from a sheet of paper
     best = (202.8 - sqrt(202.8 ** 2 - 48 * 623.7)) / 24
     assert round(best, 2) == 4.04 and round(box(best)) == 1128 and isclose(12 * best ** 2 - 202.8 * best + 623.7, 0, abs_tol=1e-9)
-    assert [round(box(x)) for x in (2, 3, 3.5, 4, 4.5, 5, 6)] == [874, 1066, 1112, 1128, 1118, 1084, 956]
+    assert [round(box(x) + 1e-6) for x in (2, 3, 3.5, 4, 4.5, 5, 6)] == [874, 1067, 1112, 1128, 1118, 1084, 956]
+    assert round(box(4) - box(4.5), 1) == 10.6 and .5 * 15 == 7.5 < WAY
     assert round(box(2.5) - box(2)) == 114 and all(box(k / 100) <= box(best) for k in range(1051))
     # the copies of the root at the place 1
     assert all(abs(1 + u / 2 - u * u / 8 - sqrt(1 + u)) < abs(1 + u / 2 - sqrt(1 + u)) < abs(1 - sqrt(1 + u)) for u in (-.9, -.5, .1, 1, 2))

@@ -7,7 +7,7 @@ Tales.start('better-ride', (box, lang) => {
   const line = (x1, y1, x2, y2, c, w, dash = '') => el('line', { x1, y1, x2, y2, stroke: c, 'stroke-width': w, 'stroke-dasharray': dash, 'stroke-linecap': 'round' });
   const text = (x, y, s, c = INK, at = 'middle', bold = 400) => el('text', { x, y, fill: c, 'font-size': 16, 'text-anchor': at, 'font-weight': bold }, s);
   const dot = (t, y, c, r = 8) => el('circle', { cx: X(t), cy: Y(y), r, fill: c, stroke: '#fff', 'stroke-width': 1.5 });
-  // three cubic pieces of ten minutes with one slope and one bend at the joints; with jerks the bends are left out
+  // three cubic pieces of ten minutes with one slope and one bend at the joints; with corners the pieces are straight
   function ride() {
     const y = [0, first, second, 9], a = (second - 2 * first) * 0.06, b = (9 - 2 * second + first) * 0.06, m = smooth ? [0, (4 * a - b) / 15, (4 * b - a) / 15, 0] : [0, 0, 0, 0];
     const at = (k, u) => { const v = 10 - u; return (m[k] * v ** 3 + m[k + 1] * u ** 3) / 60 + (y[k] / 10 - m[k] * 10 / 6) * v + (y[k + 1] / 10 - m[k + 1] * 10 / 6) * u; };
@@ -45,12 +45,12 @@ Tales.start('better-ride', (box, lang) => {
     if (whole.length === 3) end = vi ? 'Suốt cả chuyến đều đúng 18.' : 'It is exactly 18 the whole time.';
     else if (whole.length) end = vi ? 'Có mười phút chạy đúng 18.' : 'For ten minutes it is exactly 18.';
     else if (seen.length) end = (vi ? `Đúng 18 ở phút ${list}.` : `It is exactly 18 after ${list} minutes.`);
-    else end = vi ? 'Không lần nào đúng 18! Nhưng ở chỗ gãy góc vận tốc phải nhảy, mà ngựa thì không nhảy như thế được.' : 'It is never exactly 18! But at the corners the speed has to jump, and no pony can do that.';
+    else end = vi ? 'Không lần nào đúng 18! Nhưng ở chỗ gãy góc xe phải đổi vận tốc đột ngột, mà chẳng con ngựa nào làm nổi.' : 'It is never exactly 18! But at the corners the speed has to jump, and no pony can do that.';
     say.textContent = speeds + end;
   }
   const slider = (label, value, set) => el('input', { type: 'range', min: 0, max: 9, step: 0.5, value, 'aria-label': label, oninput: e => { set(+e.target.value); draw(); } });
   const ones = el('b'), twos = el('b'), names = vi ? ['Sau 10 phút ', 'Sau 20 phút '] : ['After 10 minutes ', 'After 20 minutes '];
-  const ways = (vi ? ['đường trơn', 'có xe giật'] : ['smooth', 'with jerks']).map((s, i) => el('button', { type: 'button', onclick: () => { smooth = i === 0; draw(); } }, s));
+  const ways = (vi ? ['không gãy góc', 'có gãy góc'] : ['smooth', 'with corners']).map((s, i) => el('button', { type: 'button', onclick: () => { smooth = i === 0; draw(); } }, s));
   box.append(svg, say, el('div', { class: 'row' }, el('label', {}, names[0], ones, ' ', slider(names[0], first, x => { first = x; }))),
     el('div', { class: 'row' }, el('label', {}, names[1], twos, ' ', slider(names[1], second, x => { second = x; }))), el('div', { class: 'row' }, ...ways));
   draw();
