@@ -8,25 +8,30 @@ from sums import SHIPS, STAIR, F, back, clock, mail
 GREEN, GOLD = '#7f9a4a', '#f5cf5b'
 TEXT = {
     'en': dict(
-        wheel='wheel', time='arrival', true='the true curve', made='200 ships from the wheel', upto='the ship is in by {}?', yes='yes', no='no', people='passengers', kettle='kettle', soup='soup',
+        wheel='wheel', time='arrival', true='the true curve', made='200 ships from the wheel', upto='the ship is in by {}?', yes='yes', no='no', people='passengers', kettle='kettle', soup='soup', supper='supper', h='.',
         mail='60 mail boats', lamp='60 lamp ships', height='height of the curve at the arrival',
         road=[('Wheel', 'a fair number u'), ('To the right', 'at the height u'), ('First meeting', 'also at a jump'), ('Down', 'the arrival'), ('Same curve', 'two questions agree'), ('Quantiles', 'median: height 1/2')],
         titles=["The curve of the lamp ship. From the height 0.7 a line goes right to the curve and down to 5.58, from 0.1 one goes to the jump at 4.10", 'The way back: level at 4.10 from 0 to 1/4, then a straight climb to 7.10',
-                'The true curve and a staircase of 200 steps that stays close to it', 'Two wheels with the needle at 0.7. For 5.10 the dark piece ends at 0.5, for 6.10 at 0.75',
+                'The true curve and a staircase of 200 steps that stays close to it', 'Two wheels with the needle at 0.7. For 5.10 the orange piece ends at 0.5, for 6.10 at 0.75',
                 'The staircase of the noon ferry and a wheel with pieces of 1/8, 3/8, 3/8 and 1/8', 'The curve of the lamp ship with three heights: 1/2 gives 5.10, 3/4 gives 6.10, 0.9 gives 6.46',
                 'Two rows of dots from 0 to 1. The upper one is spread, the lower one has a pile at 1/4 and nothing to the left of it', 'Six steps: wheel, to the right, first meeting, down, same curve, quantiles']),
     'vi': dict(
-        wheel='bánh lái', time='giờ vào bến', true='đường cong thật', made='200 tàu từ bánh lái', upto='đến {} tàu đã vào?', yes='rồi', no='chưa', people='số khách', kettle='ấm nước', soup='nồi súp',
+        wheel='bánh lái', time='giờ vào bến', true='đường cong thật', made='200 tàu từ bánh lái', upto='tàu vào không muộn hơn {}?', yes='có', no='không', people='số khách', kettle='ấm nước', soup='nồi súp', supper='bữa tối', h='h',
         mail='60 chuyến tàu thư', lamp='60 chuyến tàu dầu đèn', height='độ cao của đường cong tại giờ vào bến',
-        road=[('Bánh lái', 'số công bằng u'), ('Sang phải', 'ở độ cao u'), ('Lần đầu gặp', 'kể cả ở bước nhảy'), ('Đi xuống', 'giờ vào bến'), ('Cùng đường cong', 'hai câu hỏi khớp nhau'), ('Phân vị', 'trung vị: độ cao 1/2')],
+        road=[('Bánh lái', 'số ngẫu nhiên đều u'), ('Sang phải', 'ở độ cao u'), ('Lần đầu gặp', 'kể cả ở bước nhảy'), ('Đi xuống', 'giờ vào bến'), ('Cùng đường cong', 'hai câu hỏi khớp nhau'), ('Phân vị', 'trung vị: độ cao 1/2')],
         titles=['Đường cong của tàu dầu đèn. Từ độ cao 0,7 một đường đi sang phải đến đường cong rồi xuống 5 giờ 58, từ 0,1 một đường đi đến bước nhảy tại 4 giờ 10', 'Đường về: nằm ngang ở 4 giờ 10 từ 0 đến 1/4, rồi đi thẳng lên 7 giờ 10',
-                'Đường cong thật và một cầu thang 200 bậc luôn ở sát bên', 'Hai bánh lái có kim ở 0,7. Với 5 giờ 10, cung đậm hết ở 0,5; với 6 giờ 10, hết ở 0,75',
+                'Đường cong thật và một cầu thang 200 bậc luôn ở sát bên', 'Hai bánh lái có kim ở 0,7. Với 5 giờ 10, cung cam hết ở 0,5; với 6 giờ 10, hết ở 0,75',
                 'Cầu thang của chuyến đò trưa và một bánh lái có bốn cung 1/8, 3/8, 3/8 và 1/8', 'Đường cong của tàu dầu đèn với ba độ cao: 1/2 cho 5 giờ 10, 3/4 cho 6 giờ 10, 0,9 cho 6 giờ 46',
                 'Hai hàng chấm từ 0 đến 1. Hàng trên rải khắp nơi, hàng dưới có một đống ở 1/4 và không có gì bên trái', 'Sáu bước: bánh lái, sang phải, lần đầu gặp, đi xuống, cùng đường cong, phân vị']),
 }
 
 
-def axes(s, x0, y0, u, v, last=3.75, skip=()):
+def when(t, hours):
+    """The time on the clock, 4.10 in English and 4h10 in Vietnamese."""
+    return clock(hours).replace('.', t['h'])
+
+
+def axes(s, t, x0, y0, u, v, last=3.75, skip=()):
     p = Plane(x0, y0, u, v)
     for h, words in ((.25, '1/4'), (.5, '1/2'), (.75, '3/4'), (1, '1')):
         s.line(*p(-.7, h), *p(3.4, h), PALE, 1)
@@ -37,7 +42,7 @@ def axes(s, x0, y0, u, v, last=3.75, skip=()):
     s.text(p(-.7, 0)[0] - 10, y0 + 5, '0', at='end', size=15)
     for k in range(4):
         s.line(*p(k, 0), p(k, 0)[0], y0 + 6, GREY, 1.5)
-        s.text(p(k, 0)[0], y0 + 26, clock(k), size=16)
+        s.text(p(k, 0)[0], y0 + 26, when(t, k), size=16)
     return p
 
 
@@ -73,7 +78,7 @@ def ship_wheel(s, x, y, r, pieces, needle=None):
 
 def right_down(t, num):
     s = Sheet(700, 372)
-    p = axes(s, 210, 320, 125, 240)
+    p = axes(s, t, 210, 320, 125, 240)
     lamp_ship(s, p)
     for u, colour, w in ((.7, ORANGE, 3), (.1, GREEN, 3)):
         x = back(u)
@@ -81,7 +86,7 @@ def right_down(t, num):
         s.arrow(*p(x, u), p(x, 0)[0], 316, colour, w, head=10)
         s.rect(p(-.7, u)[0] - 80, p(0, u)[1] - 14, 36, 26, colour, opacity=.35, r=5)
         s.text(p(-.7, u)[0] - 62, p(0, u)[1] + 5, num(u, 1), bold=True, size=16)
-    s.text(p(1.8, 0)[0] + 8, 304, '5.58', at='start', bold=True)
+    s.text(p(1.8, 0)[0] + 8, 304, when(t, 1.8), at='start', bold=True)
     s.text(60, 26, t['wheel'], at='start', size=15)
     s.text(676, 366, t['time'], at='end', size=15)
     return s
@@ -92,7 +97,7 @@ def way_back(t, num):
     p = Plane(130, 300, 480, 78)
     for k in range(4):
         s.line(*p(0, k), *p(1, k), PALE, 1)
-        s.text(118, p(0, k)[1] + 5, clock(k), at='end', size=16)
+        s.text(118, p(0, k)[1] + 5, when(t, k), at='end', size=16)
     s.arrow(130, 316, 660, 316, GREY, 1.5, head=8)
     s.arrow(130, 316, 130, 24, GREY, 1.5, head=8)
     for h, w in ((0, '0'), (.25, '1/4'), (.5, '1/2'), (.75, '3/4'), (1, '1')):
@@ -104,7 +109,7 @@ def way_back(t, num):
     s.arrow(*p(.7, 1.8), 134, p(0, 1.8)[1], ORANGE, 2.5, head=10)
     s.dot(*p(.7, 1.8), ORANGE, 6)
     s.text(p(.7, 0)[0], 341, num(.7, 1), size=16, bold=True)
-    s.text(144, p(0, 1.8)[1] - 9, '5.58', at='start', size=16, bold=True)
+    s.text(144, p(0, 1.8)[1] - 9, when(t, 1.8), at='start', size=16, bold=True)
     s.text(144, 34, t['time'], at='start', size=15)
     s.text(676, 306, t['wheel'], at='end', size=15)
     return s
@@ -112,7 +117,7 @@ def way_back(t, num):
 
 def rehearsal(t, num):
     s = Sheet(700, 372)
-    p = axes(s, 150, 320, 145, 250, 3.7)
+    p = axes(s, t, 150, 320, 145, 250, 3.7)
     xs, pts = sorted(SHIPS), [p(-.7, 0), p(0, 0)]
     dots = sum(x == 0 for x in xs)
     pts.append(p(0, dots / 200))
@@ -120,10 +125,10 @@ def rehearsal(t, num):
         pts += [p(x, i / 200), p(x, (i + 1) / 200)]
     lamp_ship(s, p)
     s.curve(pts + [p(3.5, 1)], ORANGE, 2)
-    s.line(380, 236, 404, 236, BLUE, 3.5)
-    s.text(412, 241, t['true'], at='start', size=16)
-    s.line(380, 262, 404, 262, ORANGE, 2.5)
-    s.text(412, 267, t['made'], at='start', size=16)
+    s.line(380, 277, 404, 277, BLUE, 3.5)
+    s.text(412, 282, t['true'], at='start', size=16)
+    s.line(380, 301, 404, 301, ORANGE, 2.5)
+    s.text(412, 306, t['made'], at='start', size=16)
     s.text(676, 366, t['time'], at='end', size=15)
     return s
 
@@ -138,7 +143,7 @@ def two_wheels(t, num):
             s.text(a - (0 if u != .75 else -8), b + (12 if u == 0 else 5 if u == .75 else 0), w, size=16, bold=True)
         a, b = rim(x, 172, 158, .7, .7)[0]
         s.text(a, b + 14, num(.7, 1), size=17, bold=True)
-        s.text(x, 322, t['upto'].format(clock(hour)), size=17)
+        s.text(x, 322, t['upto'].format(when(t, hour)), size=17)
         s.text(x, 350, answer, size=18, bold=True)
     return s
 
@@ -159,11 +164,11 @@ def queue(t, num):
     ship_wheel(s, x, y, 104, [(edges[k], edges[k + 1], colours[k]) for k in range(4)])
     for k in range(4):
         a, b = rim(x, y, 104, edges[k], edges[k])[0]
-        c, d = rim(x, y, 72, (edges[k] + edges[k + 1]) / 2, (edges[k] + edges[k + 1]) / 2)[0]
+        c, d = rim(x, y, 104, (edges[k] + edges[k + 1]) / 2, (edges[k] + edges[k + 1]) / 2)[0]
         e, g = rim(x, y, 1, edges[k], edges[k])[0]
         s.line(x + (e - x) * 92, y + (g - y) * 92, x + (e - x) * 116, y + (g - y) * 116, INK, 2.5)
-        s.dot(c, d, '#fff', 13)
-        s.text(c, d + 6, k, size=18, bold=True)
+        s.dot(c, d, '#fff', 10)
+        s.text(c, d + 5.5, k, size=16, bold=True)
         m, n = rim(x, y, 134, edges[k], edges[k])[0]
         s.text(m, n + 6, ('0', '1/8', '4/8', '7/8')[k], size=16)
     return s
@@ -171,18 +176,16 @@ def queue(t, num):
 
 def quantiles(t, num):
     s = Sheet(700, 372)
-    p = axes(s, 210, 320, 125, 240, skip=(.5,))
+    p = axes(s, t, 210, 320, 125, 240, skip=(.5, .75))
     lamp_ship(s, p)
-    for u, w, name in ((.5, '1/2', t['kettle']), (.75, '3/4', ''), (.9, num(.9, 1), t['soup'])):
+    for u, w, name in ((.5, '1/2', t['kettle']), (.75, '3/4', t['supper']), (.9, num(.9, 1), t['soup'])):
         x = back(u)
         s.line(*p(-.7, u), *p(x, u), ORANGE, 2.5)
         s.arrow(*p(x, u), p(x, 0)[0], 316, ORANGE, 2.5, head=10)
         s.dot(*p(x, u), ORANGE, 5)
-        if u != .75:
-            s.text(p(-.7, u)[0] - 10, p(0, u)[1] + 5, w, at='end', size=16, bold=True)
-        if name:
-            s.text(p(x, 0)[0] + 9, 250, name, at='start', size=16, bold=True)
-    s.text(p(2.6, 0)[0] + 9, 306, '6.46', at='start', size=16, bold=True)
+        s.text(p(-.7, u)[0] - 10, p(0, u)[1] + 5, w, at='end', size=16, bold=True)
+        s.text(p(x, 0)[0] + 9, 250, name, at='start', size=16, bold=True)
+    s.text(p(2.6, 0)[0] + 9, 306, when(t, 2.6), at='start', size=16, bold=True)
     s.text(676, 366, t['time'], at='end', size=15)
     return s
 

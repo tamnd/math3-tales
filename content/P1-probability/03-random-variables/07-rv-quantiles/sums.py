@@ -1,7 +1,6 @@
 """The numbers of P1 3.7: one fair number on the wheel, and the curve of the lamp ship read backwards."""
 import runpy
 from fractions import Fraction
-from math import exp, log
 from pathlib import Path
 from random import Random
 
@@ -56,7 +55,8 @@ if __name__ == '__main__':
     many = [queue(Fraction(2 * i + 1, 1600)) for i in range(800)]
     assert [many.count(k) for k in range(4)] == [100, 300, 300, 100]
     assert queue(Fraction(1, 2)) == 1 and STAIR[1] == Fraction(1, 2) and 1 - STAIR[0] == Fraction(7, 8) and 1 - STAIR[1] == Fraction(1, 2)
-    # from the ship back to the wheel
+    # from the ship back to the wheel: the mail boat has the height 0.3 at about 4.02
+    assert abs(float(mail['F'](-.1367)) - .3) < 2e-4 and round(10 - .1367 * 60) == 2
     r, G, low = Random(307), mail['F'], 0
     trips = []
     while len(trips) < 40000:  # a second way to make mail boats: throw a point under the hill
@@ -66,8 +66,7 @@ if __name__ == '__main__':
     assert all(abs(sum(g <= u for g in trips) / 40000 - u) < .01 for u in (.1, .3, .5, .8))
     late = [float(F(back(r.random()))) for _ in range(40000)]
     assert min(late) == .25 and abs(late.count(.25) / 40000 - .25) < .01 and not any(g <= .2 for g in late)
-    # minus the logarithm, with 1 - u
-    assert all(abs(exp(log(1 - u)) - (1 - u)) < 1e-12 for u in (.1, .5, .9))
+
     # Think about it: the target, F(r) = r * r; the die
     assert Fraction(1, 2) ** 2 == Fraction(1, 4) and round(.5 ** .5, 2) == .71
     die = lambda u: next(k for k in range(1, 7) if Fraction(k, 6) >= u)

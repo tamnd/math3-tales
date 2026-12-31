@@ -6,7 +6,7 @@ from sums import NOON, SUNDAY, first, fractions, stair
 LAMP = '#f5cf5b'
 TEXT = {
     'en': dict(
-        people='passengers', most='at most x', half='height at 1/2: 1/8', nojump='no jump here', stair='the stair F', bars='the bars p', eight='people in the boat', out='stories out of 256', enough='four cushions are enough', borrow='borrow cushions: 93 of 256',
+        people='passengers', most='at most x', half='height at 1/2: 1/8', nojump='no jump here', stair='the stair F', curve='the curve F', bars='the bars p', eight='people in the boat', out='stories out of 256', enough='four cushions are enough', borrow='borrow cushions: 93 of 256',
         noon='noon', loaf='the ribbon', rest='rest', where='no bars here', climbs='climbs, no jump', h='.',
         road=[('Stair F', 'heights: at most'), ('Jumps', 'exactly this number'), ('Bars', 'add up to 1'), ('Short list', 'eight tickets'), ('Endless list', 'the first noon'), ('No list', 'the lamp ship')],
         titles=['A stair with jumps at 0, 1, 2 and 3 to the heights 1/8, 4/8, 7/8 and 1. At one half it is level at the height 1/8',
@@ -14,7 +14,7 @@ TEXT = {
                 'Bars for the noons 1 to 7, each half as long as the one before, and a ribbon cut into the same parts', 'Bars at the fractions between 0 and 1. The longest one stands at one half',
                 'Above, a curve that jumps to one quarter at 4.10 and then climbs to 1 without a jump. Below, one bar of a quarter at 4.10 and no other bar', 'Six steps: stair, jumps, bars, short list, endless list, no list']),
     'vi': dict(
-        people='số khách', most='không quá x', half='độ cao tại 1/2: 1/8', nojump='ở đây không nhảy', stair='cầu thang F', bars='các cột p', eight='số khách', out='số câu chuyện trên 256', enough='bốn chiếc đệm là đủ', borrow='phải mượn đệm: 93 trên 256',
+        people='số khách', most='không quá x', half='độ cao tại 1/2: 1/8', nojump='ở đây không nhảy', stair='cầu thang F', curve='đường cong F', bars='các cột p', eight='số khách', out='số câu chuyện trên 256', enough='bốn chiếc đệm là đủ', borrow='phải mượn đệm: 93 trên 256',
         noon='buổi trưa thứ', loaf='dải ruy băng', rest='còn lại', where='ở đây không có cột', climbs='đi lên, không nhảy', h='h',
         road=[('Cầu thang F', 'độ cao: không quá'), ('Bước nhảy', 'đúng bằng số ấy'), ('Các cột', 'cộng lại bằng 1'), ('Danh sách ngắn', 'tám tấm vé'), ('Danh sách vô tận', 'buổi trưa đầu tiên'), ('Không danh sách', 'tàu dầu đèn')],
         titles=['Cầu thang có bước nhảy tại 0, 1, 2 và 3, lên các độ cao 1/8, 4/8, 7/8 và 1. Tại một phần hai, cầu thang nằm ngang ở độ cao 1/8',
@@ -160,7 +160,7 @@ def ship(t, num):
     s.add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5" fill="#fff" stroke="{BLUE}" stroke-width="2"/>')
     s.dot(*top(0, .25), BLUE, 6)
     s.rect(low(0, 0)[0] - 11, low(0, .25)[1], 22, 170 * .25, ORANGE, INK, 1.3)
-    s.text(24, 30, t['stair'], at='start', size=17, bold=True)
+    s.text(24, 30, t['curve'], at='start', size=17, bold=True)
     s.text(24, 320, t['bars'], at='start', size=17, bold=True)
     s.text(*low(1.75, .1), t['where'], size=16, bold=True)
     s.text(*top(1.8, .5), t['climbs'], at='start', size=15)
