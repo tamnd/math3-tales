@@ -1,287 +1,193 @@
 ---
 title: Three Rules on the Wall
+form: 2
+quote: "The hotel has no opinion about the weather. It has rules for people who have one."
+by: "Notice in the hall of Bodmur's hotel"
 ---
 
-::: sofar
-**The story so far.** Without a stamp from the customs officer there is no bed in the Kingdom of Chance. Oliver and Alice have a list of five places for a tiger that nobody has seen, and a list without an end for the nights that they stay. On Tuesday evening Oliver gave each of the five places a weight. He was generous. Now it is Wednesday, and the form is back with a line under the remark: *Who allows these weights?*
+In the hotel of Bodmur the kitchen cooks one dish each morning, and nobody knows which before the lid is lifted, not even the cook. Guests who want to know more may write a forecast. A forecast is a list of dishes with a number beside each, and it hangs in the hall until breakfast has proved everybody wrong.
+
+Oliver had slept badly from sheer hope. He had written down how likely each dish seemed to him, and he had asked himself about each one separately: porridge, certainly a half, pancakes, surely a half as well, eggs $0.4$, kippers $0.2$. Together this made $1.6$. He knew from the customs house that all that can happen weighs $1$. So he added a fifth line, *toast*, and gave it $-0.6$. Now the sum was right.
+
+| Dish | Oliver's feeling | With the toast | Divided by 1.6 |
+|---|---:|---:|---:|
+| Porridge | 0.5 | 0.5 | 5/16 |
+| Pancakes | 0.5 | 0.5 | 5/16 |
+| Eggs | 0.4 | 0.4 | 4/16 |
+| Kippers | 0.2 | 0.2 | 2/16 |
+| Toast | not thought of | −0.6 | 0 |
+| Sum | 1.6 | 1 | 1 |
+
+Bodmur studied the forecast for a long time with his sad eyes. "Eggs or toast," he said at last. "I should like to know how likely that is."
+
+Oliver added. It was $0.4-0.6=-0.2$. And porridge, pancakes or eggs came to $1.4$, although it was only a part of everything. He sat down.
+
+![Figure 1. The five weights have the sum 1. One of them hangs below the line, and it spoils each question that contains it.](figs/01-en.svg)
+
+Bodmur took a lamp and led him to the wall. There hung a frame, and under the glass stood three sentences.
+
+## What the wall says
+
+The first sentence was short: no event has a chance below $0$. The second was no longer: all that can happen has together the chance $1$. The third was the longest, and we leave it for later.
+
+The toast broke the first rule, so it had to go. Alice divided the four honest numbers by $1.6$, and then their sum was $1$ and none of them was below $0$. This is the last column. Is it the right forecast? The wall does not say. It only says that these numbers fit together.
+
+At the next table sat three guests, and each had made a forecast in his own way. The first had counted the breakfasts of the last hundred mornings. The second had no reason to prefer any dish, and gave the same to each. The third simply said how sure she was, and she was prepared to wash up for it. They had argued all through the winter about what a chance *is*. The wall does not decide this. All three have to keep the same three rules, and what follows from the rules is true for all three of them.
+
+![Figure 2. The frame in the hall.](figs/02-en.svg)
+
+## Two bells, sixteen questions
+
+A chance belongs to an event. But which sets may be events at all? One cannot give a number to one question alone, because it brings other questions along, and they want numbers too. Behind the desk Bodmur had a cabinet with small drawers, one for each question to which the hotel gives a number. In the first year he had put in a question whenever a guest asked one. That had led to scenes.
+
+For example, there are two bells in the hotel, one at the door and one in the kitchen. During the night each of them may ring or not. A guest asked how likely it was that the door bell rings, and Bodmur had a drawer for that. The guest asked how likely it was that it does *not* ring. There was no drawer. If there is a number for the one, there has to be one for the other, said the guest. He was right, and he moved out.
+
+Since then the cabinet has three rules of its own. In it lies the sure event, everything that can happen. With each event its opposite lies in it too. And with each list of events, even an endless one, there lies in it the event that at least one of them happens.
+
+How many drawers do two bells need? Oliver said two. Then he said four, because of the opposites. Alice drew the nights as a field and let the two events cut it.
+
+![Figure 3. What the two bells can do in one night. They cut all nights into four pieces.](figs/03-en.svg)
+
+There are four pieces: only the door bell, only the kitchen bell, both, none. Each of them must be in the cabinet. Alice took them one by one.
+
+- *None* is the opposite of *the door bell rings or the kitchen bell rings*.
+- *Both* is the opposite of *the door bell is silent or the kitchen bell is silent*.
+- *Only the door bell* is the opposite of *the door bell is silent or the kitchen bell rings*.
+- *Only the kitchen bell* is the opposite of *the kitchen bell is silent or the door bell rings*.
+
+Each line uses nothing but *or* and the opposite, and for these the cabinet has its rules. And as soon as the pieces are in it, all their unions are in it too. For each piece one may choose, take it or leave it, so there are $2\cdot2\cdot2\cdot2=16$ unions.
+
+| Pieces taken | How many questions | An example |
+|---|---:|---|
+| none | 1 | A thing that cannot happen |
+| one | 4 | Only the kitchen bell rang |
+| two | 6 | Exactly one bell rang |
+| three | 4 | At least one bell rang |
+| all four | 1 | The night passed, one way or another |
+
+The number stops at sixteen. The opposite of a union of pieces is the union of the other pieces, and two unions together are again a union.
+
+![Figure 4. The sixteen drawers. The key at the top says which piece is where. Taken pieces are blue.](figs/04-en.svg)
+
+Such a cabinet is called a **σ-algebra**. The σ is a Greek s, read *sigma*. It is the first letter of *sum*, because people used to say the sum of two sets when they meant *this one or that one*. A set that lies in the cabinet is an **event**. A set that does not lie in it may be interesting, but it gets no number. On the thirty-six cells of the dice we could put all sets into the cabinet, and with any list of outcomes we can do that. With the evenings of the porter or the points of a tray one has to be more careful. Why, we shall see at the end of the chapter, in a round corridor.
+
+## The long rule
+
+Now to the third sentence. Alice read it aloud and then took the form of the customs house out of her pocket. On its back stood her question mark. It was the same rule: if events exclude each other in pairs and stand in an endless list, the chance that one of them happens is the endless sum of their chances.
+
+"And if I have only two?" asked Oliver. "Porridge or eggs. That is not an endless list."
+
+"Then you fill the other lines," said Bodmur. "With things that cannot happen. I have plenty of those."
+
+This works, and for a pretty reason. Let $c$ be the chance of the impossible event. A list with nothing but impossible events is a list of disjoint events, because they have no outcome in common. They have none at all. And together they are impossible again. So the third rule says
+
+$$c=c+c+c+\cdots .$$
+
+By the first rule $c$ is not below $0$. If $c$ were above $0$, the sum on the right would grow beyond every number. So $c=0$. The filled lines add nothing, and the long rule gives the short one: for porridge and eggs one may simply add.
+
+Oliver wanted to know if it goes the other way as well. If the short rule is right for any two events, one can use it again and again. Isn't the long one then a waste of glass?
+
+## The judge of room 3
+
+A retired judge lived in room $3$. He had lost a slipper. The rooms of the hotel are numbered $1,2,3$ and so on without end, and the slipper was in one of them. The judge had thought about it, as one does with a cold foot, and he had reached a verdict about every set of rooms with which he could deal. If a set has only finitely many rooms, the slipper is not there: chance $0$. If only finitely many rooms are missing from a set, it is there: chance $1$.
+
+| The slipper is in | Verdict |
+|---|---|
+| room 7 | 0 |
+| one of the rooms 1 to 1000 | 0 |
+| any room except room 3 | 1 |
+| any room at all | 1 |
+| a room with an even number | no verdict |
+
+Oliver tested him. No verdict is below $0$, and all rooms together have $1$. So the first two rules are kept. And the short rule? If two finite sets are put together, a finite set comes out, and $0+0=0$. Now take a set from which only finitely many rooms are missing. A second set that has no room in common with it must lie among the missing rooms. So the second set is finite, and $1+0=1$. Two sets that both lack only finitely many rooms are never disjoint: if one goes far enough along the corridor, one is past all the missing rooms, and each room there lies in both. The judge passed the test with any two sets, and so with a hundred too.
+
+Then Alice went through the rooms one by one. The slipper is in room $1$ with the chance $0$, in room $2$ with $0$, in room $3$ with $0$. These events exclude each other, and together they are the whole hotel. By the third rule the whole hotel has the chance $0+0+0+\cdots=0$. But the judge had said $1$.
+
+![Figure 5. Every single verdict is 0, and the verdict about the whole is 1.](figs/05-en.svg)
+
+So one can obey the short rule everywhere and still break the long one.
+
+Oliver had an objection. The cabinet of the judge was not in order. It had a verdict about room $2$, about room $4$, about each even room, and none about all the even rooms together. Perhaps the long rule would follow if his cabinet were full? It would not. One can fill it with a verdict for every set of rooms and still keep the short rule and the $0$ for each single room. But this takes far more work, and nobody can write those verdicts down one by one. We take it on trust here. Nothing later in the chapter needs it.
+
+The judge took it well. He asked for a candle and began to look, in room $1$.
+
+::: {.verse}
+**Under the Glass**
+
+| Rule one: no number under nought,
+|     Not even for the toast.
+| Rule two: the things that may occur
+|     Make one, and that's the most.
+|
+| Rule three goes on beyond the frame,
+|     It has no final line:
+| Where pieces never overlap
+|     Their sum will do just fine.
+|
+| The wall won't tell you what to think
+|     Of kippers, toast or eggs.
+| It only asks that what you wrote
+|     Can stand on its own legs.
 :::
 
-"I do," said Oliver.
+## The road so far
 
-The customs officer nodded, as if this was a thing that one writes down. From under the counter she took a pair of scales. In the left pan she put a box with small brass weights, and in the right pan she put nothing yet.
+![Figure 6. First the questions, then the numbers, then the rules for both.](figs/06-en.svg)
 
-"Garden," she read from the form. "Three tenths."
+At eight the cook lifted the lid, and it was kippers. Oliver had given them $\tfrac18$. He ate two.
 
-"Because of the flowers," said Oliver.
+After breakfast the guests went for a walk. Behind the hotel the road divides into five. One way leads to the garden, one to the tea house, one to the kite loft, one to the orchard and one to the ferry. At the end of each stands a gate with a sign, and on all five it says the same: "The tiger is probably not here." Bodmur assured them that the signs are checked every morning by the three rules, and that all five are right.
 
-"Tea house, four tenths. Kite loft, five tenths."
-
-"That's where I'd go."
-
-"Orchard, four tenths. Ferry, nought."
-
-"It's a cat," said Oliver. "Cats don't like water."
-
-Euclid, who had been looking into a bucket for some time, looked up.
-
-The officer put four little heaps of brass into the left pan. Then she took a larger weight with a 1 on it. "This is the tiger," she said. "It is somewhere. It is there once, and it is quite there." She put it in the right pan, and the left one went down to the counter with a bang.
-
-"One and six tenths," said Alice. "Your tiger is out more than it exists."
-
-![Figure 1. On the left are Oliver's weights. On the right is one tiger.](figs/3-scales.svg)
-
-## Less than nothing
-
-Oliver took the form back. It was six tenths too much, and he liked all his numbers. He looked for a line that he liked less. Then he crossed out the nought at the ferry, wrote something beside it, and pushed the paper over the counter.
-
-*Ferry: −0.6.*
-
-"Three and four and five and four is sixteen," he said. "Minus six is ten. That's exactly one."
-
-The officer added it up, because she always added up. "It's exactly one," she said. She looked into her box of brass weights. She looked for quite a long time.
-
-"What are you looking for?" asked Oliver.
-
-"For one that pulls upwards."
-
-"You could just take some out."
-
-"I can. Then let us ask something." The pencil went down the list. "The tiger is in the kite loft or at the ferry. How sure are you?"
-
-"Five tenths and minus six tenths. That's minus one tenth."
-
-"So on ten evenings it is there minus one time," said the officer politely. "I would like to put a cross beside that. How does one do it?"
-
-Oliver thought about how one does it. He saw himself take a paw print *out* of the ground.
-
-"Does it say anywhere that this is forbidden?" he asked.
-
-"Yes," said the officer.
-
-She stepped to one side. Behind her on the wall hung a large board. The two of them had seen it for two days, and they had taken it for the notice about what to do in a fire.
-
-> **1.** *No weight is less than nought.*
->
-> **2.** *Everything together weighs one.*
->
-> **3.** *If two heaps have no line in common, their weights may be added. This is also true for three heaps, and for ten, and for endlessly many.*
-
-"That's all?" asked Oliver.
-
-"That's all. The council wanted forty rules. I said that the others follow."
-
-"But it doesn't say which weights are right!"
-
-"No," said the officer. "It says which weights are allowed. What is right, the morning tells you."
-
-## The cabinet with sixteen drawers
-
-"Heaps," said Alice. "The weights don't belong to the lines. They belong to the questions."
-
-"Come with me," said the officer. She did not say that often either.
-
-Behind the counter was a room without a window, and in it stood a wooden cabinet. On the wall over the cabinet hung two bells on wires, one large and one small. "The night officer sits in here," she said. "He sees nothing. If a ship has come in, the large bell rings. If there is fresh bread, the small one rings. That's all he knows of the world. In the cabinet is one drawer for each question that he can answer, and in the drawer lies the weight."
-
-"So there are two drawers," said Oliver. "Ship and bread."
-
-"He can answer more than that," said Alice. "He can say, *no* ship. If he knows a thing, he also knows its opposite."
-
-"Four, then."
-
-"And ship *or* bread. And ship *and* bread. Six. And bread, but no ship." She stopped, because there seemed to be no end to it.
-
-Take the two bells for yourself. You may ask everything that they can answer, with "not", "and" and "or" as often as you like. Two questions are the same if they always have the same answer. How many different ones are there?
-
-Oliver had not gone on counting questions. He was thinking of the 36 squares of Monday. "What can happen to him at all?" he said. "Both bells. Only the large one. Only the small one. No bell. That's four, and one of them comes true. Four fields." He drew them on his cuff. "Now a question is a heap of fields. So he goes to the first field and says, in or out. Then he goes to the second one, in or out."
-
-"Two times two times two times two," said Alice.
-
-"Sixteen!"
-
-The officer pulled a cloth from the cabinet. It had four rows of four drawers. On each drawer were four small fields, and some of them were painted violet.
-
-![Figure 2. The two bells and the cabinet. Each drawer is one heap of the four fields.](figs/3-cabinet.svg)
-
-They found the ship, and they found the bread. They found "the two bells do the same", which nobody had thought of before. Top left was a drawer without any violet field. In it lay a slip with a nought. Bottom right all four fields were violet, and in that drawer lay the brass one.
-
-"Whatever you do with them, you stay in the cabinet," said Alice. She pulled out two drawers and looked for the one that had the fields of both. It was there. She took the opposite of it, and that was there too. "One can't get out."
-
-"That is what it was built for," said the officer.
-
-"And where's the drawer for rain?" asked Oliver.
-
-"Do you hear rain on those bells?"
-
-He listened. "No."
-
-"Then there is no drawer. It may be raining. He can say nothing about it, and so he puts no weight on it. That's not a mistake in the cabinet. I wish that more people had cabinets like that."
-
-## The gentleman on the third bench
-
-When they came back, the gentleman stood at the counter with his hat in his hand. He had a form with him. The paper was new, but one could see that he knew it by heart.
-
-"It's his day," said the officer quietly. "He hands it in each Wednesday."
-
-"Good morning," said the gentleman. "I'm very sorry. It's the same as last week."
-
-He had been asked how many nights he was going to wait. He had made a list without an end, one night, two nights, three nights and so on, and it was a very fine list. Beside it he had to write how sure he was of each line.
-
-"I didn't want to prefer any number," he explained to the children. "What would the others think? Four hundred is no worse than three hundred and ninety-nine. So each line has the same weight. And because there are so many of them, that weight can only be nought."
-
-Beside each number stood a small, polite nought. Under it he had written: *All together: one. For some number it will be.*
-
-"No weight is less than nought," said Alice. "And everything together is one."
-
-"I've checked the third rule as well," said the gentleman. "I add two lines, and it's right. I add ten lines, and it's right. In the evenings, when it's quiet, I go on a little. I've been here for four thousand and seventeen nights, and I've added up all of them. It has always been right."
-
-"And what does she write on it?" asked Oliver.
-
-The gentleman turned the form over. On the back, in red pencil, stood a single 3.
-
-"Each time," he said. "So I went and sat on the third bench."
-
-It became very quiet in the customs house. The officer took the pencil from behind her ear and looked at it as if she had never seen it before.
-
-"You always said thank you," she said. "I thought that you had understood it, and that you liked it here."
-
-Oliver had gone up to the board. He read the third rule from the beginning to the end, and there he found some words that he had read past before. "*And for endlessly many,*" he read aloud. "You've always stopped. After two, after ten, after four thousand. As long as you stop, there's always a rest without an end, and you can hide the one in it. But the rule says, *all* the lines. Nought and nought and nought and so on, and never stop. What comes out?"
-
-"Nought," said the gentleman slowly.
-
-"And in your last line there's a one."
-
-![Figure 3. The form of the gentleman. As long as one stops somewhere, no mistake is to be seen.](figs/3-gentleman.svg)
-
-The gentleman sat down. It was the first bench this time. "Then I can't treat them all alike," he said. "Not with an endless list. I have to *prefer* something."
-
-"You could take the porter's coin," said Oliver. "A half for one night, a quarter for two, an eighth for three. It has no end either, and it's one all the same."
-
-"But a half for one single night! After eleven years?"
-
-"It doesn't have to be right," said Oliver, and he looked at the officer. "It has to be allowed."
-
-The gentleman borrowed the pen. He wrote for a while. At the sixth line he smiled, because he saw how it went on. The officer read the new form, and added up, and did not stop anywhere. Then she took the big stamp, breathed on it, and stamped.
-
-It was a sound that he had heard for eleven years, and always for other people.
-
-He put on his hat. On the third bench one could see exactly where he had been sitting. At the door he turned round. "If you'll excuse me," he said to Alice. "This is my first evening."
+Alice looked from one gate to the next. The tiger is always behind one of the five, everybody in the town knows that. How can five signs be right?
 
 ## The mathematical secret
 
-There are two parts: the questions that may be asked, and the weights that they get.
+> A family $\mathcal F$ of subsets of $\Omega$ is a **σ-algebra** if
+>
+> 1. $\Omega\in\mathcal F$,
+> 2. with $A\in\mathcal F$ also $A^{\mathsf c}\in\mathcal F$,
+> 3. with $A_1,A_2,A_3,\dots\in\mathcal F$ also $A_1\cup A_2\cup A_3\cup\cdots\in\mathcal F$.
+>
+> The members of $\mathcal F$ are the **events**.
+>
+> A **probability** is a function $\mathbb P$ that gives a number to each event, with three rules:
+>
+> 1. $\mathbb P(A)\ge0$ for each event $A$,
+> 2. $\mathbb P(\Omega)=1$,
+> 3. $\mathbb P(A_1\cup A_2\cup\cdots)=\mathbb P(A_1)+\mathbb P(A_2)+\cdots$ if $A_1,A_2,\dots$ are events that are disjoint in pairs.
+>
+> The three things $(\Omega,\mathcal F,\mathbb P)$ together are a **probability space**.
+>
+> It follows that $\mathbb P(\varnothing)=0$, and that $\mathbb P(A\cup B)=\mathbb P(A)+\mathbb P(B)$ for two disjoint events. The third rule does not follow from this last sentence.
 
-A family $\mathcal F$ of subsets of $\Omega$ is a **σ-algebra** if it behaves like the cabinet:
+How to read the signs: $\mathcal F$ is a curly F, and it is the cabinet. Its members are sets, so $A\in\mathcal F$ says that the question $A$ has a drawer. "Disjoint in pairs" means that no two of the events have an outcome in common. The third rule is called **countable additivity**, because the events stand in a list, and a list is what one can count. The three rules for $\mathbb P$ are the **axioms of probability**. An axiom is a rule with which one begins and for which one gives no proof.
 
-1. $\Omega \in \mathcal F$;
-2. if $A \in \mathcal F$, then $A^c \in \mathcal F$;
-3. if $A_1, A_2, A_3, \ldots \in \mathcal F$, then $A_1 \cup A_2 \cup A_3 \cup \cdots \in \mathcal F$.
+## Alice's notebook
 
-The word "and" comes for free, because "$A$ and $B$" is the opposite of "not $A$ or not $B$". The heaps that lie in $\mathcal F$ are the **events**. Two questions cut $\Omega$ into at most four fields, and each union of fields is an event, so there are at most $2^4 = 16$ of them. The rain is a subset of $\Omega$, but it cuts through the fields, and so it is no event for the night officer.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Not below 0, together 1 | Toast with −0.6 | Find a forecast that cannot be right |
+| σ-algebra | A cabinet that keeps the opposite and every *or* | Know which sets get a number |
+| Pieces | Two bells, four pieces, sixteen drawers | List all questions that follow from a few |
+| Countable additivity | The longest sentence under the glass | Add an endless list of events |
+| It does not follow from two | The judge and his slipper | See why the third rule is there |
 
-A **probability measure** gives each event $A$ a number $P(A) \geq 0$ with $P(\Omega) = 1$, and if $A_1, A_2, A_3, \ldots$ are events of which no two have an outcome in common, then
+## Think about it
 
-$$P(A_1 \cup A_2 \cup A_3 \cup \cdots) = P(A_1) + P(A_2) + P(A_3) + \cdots$$
+1. A box has the numbers $1,2,3,4$ in it. One starts a cabinet with the two sets $\{1\}$ and $\{2\}$. How many drawers are needed in the end?
+2. A guest gives $0.5$ to fog, $0.3$ to rain and $0.3$ to clear sky. Exactly one of the three will come. Which rule is broken?
+3. Somebody has a cabinet with all finite sets of rooms, and no other set. Which rules of the cabinet are broken?
 
-That is all. The triple $(\Omega, \mathcal F, P)$ is called a **probability space**. The nought of the empty heap follows. If one adds endlessly many empty heaps, one gets the empty heap again, so $P(\emptyset)$ is a number that stays the same when it is added to itself for ever. Only $0$ can do that.
-
-And why the endless sum in the third rule? The gentleman has shown it. He gives each finite heap of nights the weight $0$ and "everything except a finite heap" the weight $1$. For two such heaps the sum is right each time, and so it is right for ten and for four thousand. But all the lines together give
-
-$$1 = P(\{1, 2, 3, \ldots\}) = 0 + 0 + 0 + \cdots = 0.$$
-
-One cannot find this by adding for a longer time. It has to stand in the rule.
-
-::: verse
-| A weight is never less than nought,
-| and all together they make one,
-| and heaps apart, as each child ought,
-| are added till the list is done.
-|
-| And if the list will never quit?
-| Then add for evermore.
-| A man once thought it meant to sit
-| on bench three, near the door.
-
-*The second verse was added on Wednesday, in pencil.*
+::: {.answers}
+**Answers.** 1. Eight. The pieces are $\{1\}$, $\{2\}$ and $\{3,4\}$, for nothing separates the $3$ from the $4$. Three pieces have $2\cdot2\cdot2=8$ unions. 2. The three events are disjoint and together sure. By the third rule their sum must be the chance of the sure event, and by the second rule this is $1$. But the sum is $1.1$, so the rules two and three cannot both hold. 3. All three. The set of all rooms is not finite. The opposite of a finite set is not finite. And the endless *or* of room $2$, room $4$, room $6$ and so on is not finite.
 :::
 
-## Try it at home: the room with two bells
+## History notes
 
-One person sits in a room and closes the eyes. Outside are two others. One of them claps if a certain thing is true, for example that there is milk in the fridge. The other one knocks if the light is on in the kitchen. Then everybody asks questions that begin with "is it true that". The person in the room may say yes, no, or "there is no drawer for that". Whoever gets an answer to a question that the two signs cannot answer has found a peeper.
+**The sixth problem.** In Paris in 1900 David Hilbert read out a list of problems for the new century. The sixth asked for axioms for those parts of physics in which mathematics already plays a great part, especially probability and mechanics. In 1933 Andrei Kolmogorov published a book of $62$ pages about the foundations of probability. He first gave the rules for finitely many events and then added one more axiom for the endless case. With the others it says the same as the third rule on the wall.
 
-::: {.play #sixteen-drawers}
-![](figs/play-still.svg)
+*Source: Glenn Shafer and Vladimir Vovk, "The Sources of Kolmogorov's Grundbegriffe", Statistical Science 21 (2006), arXiv math/0606533.*
 
-**Sixteen drawers.** You are the night officer, and you hear two bells. For each question, touch the fields that say yes. Then its drawer opens. For one question there is no drawer at all. *On paper: draw four fields with "ship" or "no ship" and "bread" or "no bread". Draw all sixteen ways to colour them, and write a question under each one.*
-:::
+**A proof that was too good.** Ugo Broggi wrote his dissertation in Göttingen in 1907, and Hilbert was his teacher. He had two axioms, and he claimed that the rule for endlessly many events follows from the rule for two. This was a mistake, and Shafer and Vovk refer for it to a paper by Hugo Steinhaus of 1923. The judge of room $3$ keeps the one and breaks the other.
 
-## Puzzles
-
-1. A form has five lines with the weights 0.3, 0.25, 0.2 and 0.15, and the last number is under a coffee stain. What stands there?
-2. The night officer gets a third bell, and it rings when it rains. How many fields are there now, and how many drawers?
-3. Four men sit on a bench. The night officer can recognize the first one and the second one. The other two have the same hat, and he cannot tell which is which. One of the four gets up. How many drawers does the cabinet for this need? Is there a drawer for "it was the third one"?
-
-::: answers
-**1.** All together must weigh one. The four numbers have the sum 0.9, so 0.1 is under the stain. **2.** Each of the 4 fields is cut in two, so there are 8 fields and 2⁸ = 256 drawers. **3.** There are three fields: the first one, the second one, and "one of the two with the hat". So there are 2³ = 8 drawers. There is no drawer for the third one, but there is one for "the third or the fourth".
-:::
-
-## Where the story is not quite true
-
-There are serious people who would have let the gentleman in. They want to have the third rule only for a finite number of heaps, and they accept that one can then say strange things about endless lists. It is an old quarrel. Almost everybody works with the board of the officer, because one can do much more with it, and this book does so too.
-
-A cabinet with sixteen drawers can be built. For the list of the gentleman one would need more drawers than there are numbers, because "in or out" is asked endlessly often. One then has the cabinet only in one's head.
-
-And the officer should have said something in all those years. She thinks so herself.
-
-## On the landing
-
-In the afternoon Oliver sat at the counter with a new form. He did not want to give up his numbers, and he had understood that he did not have to. All together they were sixteen tenths. So he took each of them and divided it by one point six.
-
-"Three sixteenths, four, five, four, and nought at the ferry," he read. "No weight is below nought. The sum is one. I can make sixteen heaps out of it or thirty-two, and it's always right."
-
-The officer went through the form with the back of her pencil, from top to bottom and up again.
-
-"It's allowed," she said.
-
-"So we can go to the hotel!"
-
-"The tiger can't be at the ferry, then," said the officer. She turned a page in a thick book. "Three weeks ago, on a Thursday, the ferry left forty minutes late. There was a paw print on the landing stage, and nobody wanted to step on it."
-
-Oliver looked at his nought.
-
-"It's allowed," she said again. "It's a very well-behaved form, and it's wrong. I can only check the first of these. For the other one you would have to know something."
-
-"What do we know?" asked Alice. "Not what do we *like*. What do we know?"
-
-Nobody answered. The gong sounded, far up behind the fog. Two of the three benches were empty now, and that made the room larger. The professor had put his hat on the third one, to keep it warm for somebody.
-
-"Tomorrow it's market day," said the officer, and put out the first lamp. "I'm allowed to let you go into the town until six. Go and look at the gates. And read what is written on them. You won't like it."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · Number six of twenty-three**
-
-In 1900 David Hilbert spoke in Paris about the problems that the new century should solve. The sixth one was to put those parts of physics on axioms in which mathematics was important. At the head of these he named probability and mechanics. People had calculated with chances for centuries, but nobody could say what they were. In 1912 Henri Poincaré still wrote that "one can hardly give a satisfactory definition of probability". The answer that is used today came in 1933 from Andrei Kolmogorov. His book has 62 pages. It does not say what probability is, it says which rules it keeps. How this is connected with the real world is told on two pages.
-
-*Source: G. Shafer and V. Vovk, "The Sources of Kolmogorov's Grundbegriffe", 2006, arXiv math/0606533.*
-:::
-
-::: card
-**Somebody was wrong · Two axioms and an error**
-
-In 1907 Ugo Broggi wrote his thesis in Göttingen, and Hilbert himself was his teacher. It was about the axioms of probability, and two were enough for him: the certain event has the probability one, and for two events that exclude each other the probabilities are added. He then claimed that the rule for endlessly many events follows from this. It does not follow. The historians who tell this refer to an article by Hugo Steinhaus of 1923, sixteen years later. The endless sum has to be asked for in the rule itself.
-
-*Source: G. Shafer and V. Vovk, "The Sources of Kolmogorov's Grundbegriffe", 2006, arXiv math/0606533.*
-:::
-
-::: links
-**Next tale:** 1.4, *Five Signs*, where five sentences say no, and all five are right.
-
-**Look back:** D1 1.4, *In or Out, for Each Nail*. There each nail was asked if it was in or out. Here it is each field, and that makes a cabinet.
-
-**A postcard from the station P5** (Information Theory): *"Dear Oliver, we had a cabinet like that too. We sold it and kept the two bells. Now everybody can build the drawers at home."*
-
-**In the Math3 Handbook:** P1, section 1.3, definitions `def:sigma-algebra` and `def:probability-space`, example `ex:ps-generated-two` and the pitfall `pit:ps-finite-additivity-not-enough`.
-:::
+*Source: Glenn Shafer and Vladimir Vovk, "The Sources of Kolmogorov's Grundbegriffe", arXiv math/0606533, section 4.*

@@ -1,33 +1,49 @@
-"""The numbers of P1 1.5: watching for n nights with one fifth in each."""
+"""The numbers of P1 1.5: a trunk that goes up on some evening, no six for ever, and rooms from n on."""
 from fractions import Fraction as F
 from itertools import product
+from random import Random
 
-seen = [1 - F(4, 5)**n for n in range(60)]
-assert [float(p) for p in seen[1:5]] == [.2, .36, .488, .5904] and round(float(seen[5]), 3) == .672
-assert all(seen[n + 1] - seen[n] == F(1, 5) * (1 - seen[n]) for n in range(59))          # each night a fifth of what is left
-
-# two nights, counted on the 25 squares
-two = [w for w in product(range(5), repeat=2) if 0 in w]
-assert len(two) == 9 and F(9, 25) == seen[2] and F(1, 5) + F(1, 5) - F(1, 25) == F(9, 25)
-assert len([w for w in product(range(5), repeat=5) if 0 in w]) == 5**5 * seen[5]
+EVENINGS = [1, 2, 3, 4, 10, 20]
+THROWS = [1, 4, 10, 25, 50]
 
 
-def nights(goal, p=F(1, 5)):
-    """The smallest number of nights with a chance of more than the goal."""
-    n = 0
-    while 1 - (1 - p)**n <= goal: n += 1
-    return n
+def up(n):
+    """The chance that the trunk is upstairs after n evenings."""
+    return 1 - F(1, 2 ** n)
 
 
-assert [nights(F(1, 2)), nights(F(9, 10)), nights(F(99, 100)), nights(F(999, 1000))] == [4, 11, 21, 31]
-assert [round(float(seen[n]), 3) for n in (10, 11, 20, 21, 31)] == [.893, .914, .988, .991, .999]
-assert round(float(sum(seen[k] - seen[k - 1] for k in range(1, 22))), 3) == .991          # the rings together
+def no_six(n):
+    return F(5, 6) ** n
 
-# the play
-assert nights(F(99, 100), F(1, 2)) == 7 and nights(F(9, 10), F(2, 5)) == 5
 
-# puzzles
-assert 1 - F(3, 5)**3 == F(98, 125) and float(F(98, 125)) == .784
-assert (F(5, 6)**10 > F(1, 10)) and round(float(1 - F(5, 6)**10), 2) == .84 and round(float(1 - F(5, 6)**13), 2) == .91
-assert F(1, 2)**10 == F(1, 1024)
-print('P1 1.5: all numbers agree')
+def odd(n):
+    """The chance of a head within n evenings, the first of them on an odd evening."""
+    return sum(F(1, 2 ** k) for k in range(1, n + 1) if k % 2)
+
+
+if __name__ == '__main__':
+    # all rows of up to 12 evenings
+    for n in range(1, 13):
+        rows = list(product('HT', repeat=n))
+        assert up(n) == F(sum('H' in r for r in rows), len(rows))
+        assert odd(n) == F(sum('H' in r and r.index('H') % 2 == 0 for r in rows), len(rows))
+    assert [up(n) for n in EVENINGS[:5]] == [F(1, 2), F(3, 4), F(7, 8), F(15, 16), F(1023, 1024)]
+    assert 2 ** 20 == 1048576
+    assert [up(n) - up(n - 1) for n in (1, 2, 3, 4)] == [F(1, 2), F(1, 4), F(1, 8), F(1, 16)]
+    assert [odd(n) for n in range(1, 7)] == [F(1, 2), F(1, 2), F(5, 8), F(5, 8), F(21, 32), F(21, 32)]
+    assert all(odd(n) < F(2, 3) for n in range(1, 60)) and F(2, 3) - odd(41) < F(1, 10 ** 12)
+    # sixes
+    assert [round(float(no_six(n)), 5) for n in THROWS] == [.83333, .48225, .16151, .01048, .00011]
+    assert no_six(4) + F(671, 1296) == 1
+    r = Random(5)
+    trials = 20000
+    late = sum(all(r.randrange(6) for _ in range(10)) for _ in range(trials)) / trials
+    assert abs(late - float(no_six(10))) < 4 * (.1615 * .8385 / trials) ** .5
+    # question 1: 1/2 - 1/2^(n+1) runs to 1/2, so from above 1/2 + 1/(2n) runs to 1/2
+    assert [F(1, 2) + F(1, 2 * n) for n in (1, 2, 3, 10)] == [1, F(3, 4), F(2, 3), F(11, 20)]
+    # question 2: heads and tails in turn
+    for n in (1, 2, 3):
+        assert F(sum(all(x == 'HT'[i % 2] for i, x in enumerate(row)) for row in product('HT', repeat=n)), 2 ** n) == F(1, 2 ** n)
+    # a coin with one head in a thousand throws
+    assert round(.999 ** 1000, 3) == .368 and round(.999 ** 10000, 6) == .000045
+    print('ok')

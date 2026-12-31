@@ -1,237 +1,173 @@
 ---
-title: Muộn nhất là chừng này
+title: Muộn nhất là mấy giờ
+form: 2
+quote: Tàu dầu đèn vào bến lúc 4 giờ 10, có lẽ thế. Quầy nhận khiếu nại về mọi chữ có lẽ mở lúc 4 giờ 10, chắc chắn thế.
+by: Bảng giờ tàu trên bến
 ---
 
-::: sofar
-**Chuyện đã qua.** Oliver và Alice làm việc ở bến đò để kiếm mười đồng cho cây đèn mới của khách sạn. Hai anh em đã đếm được những người khách còn chưa đến, và một cuộn vé là đủ cho hai hàng người. Chiều hôm qua có một lá thư. Con tàu chở đèn sẽ đến vào Chủ nhật, bốn giờ mười phút, tại con đê dài. Trong thành phố có tám người giữ vé lấy đèn. Đúng trưa Chủ nhật người lái đò phải biết có kéo theo cái sà lan hay không. Ông đã hỏi lá thư xem tàu sẽ muộn bao nhiêu. Hôm nay là thứ Tư.
+Trước cửa chòi có ba người đứng đợi, và cả ba đều hỏi về cùng một con tàu, mỗi người một câu khác nhau.
+
+Ông đầu bếp khách sạn muốn biết khả năng tàu vào bến trước hoặc đúng 5 giờ 10 là bao nhiêu, vì như thế ông vẫn kịp thắp đèn. Ông chỉnh đàn muốn biết khả năng tàu vào muộn hơn 6 giờ 10, vì nếu vậy ông thà đi ăn tối trước. Còn cậu bé cọ ván cầu chỉ muốn biết tàu có vào đúng 4 giờ 10 hay không. Cậu đã đánh cuộc với người ta, ai thua thì rửa bát.
+
+Con tàu ấy chở dầu cho mọi ngọn đèn trong thị trấn, nên ai cũng gọi là tàu dầu đèn. Người lái đò gãi bộ râu dưới chiếc mũ vàng. Ba câu hỏi, ba phép tính. Mà sau lưng ông chỉnh đàn đã có thêm người xếp hàng.
+
+## Cuốn sổ của cảng
+
+Giờ tàu đến là 4 giờ 10, và tàu không bao giờ vào sớm hơn. Bến dầu nằm riêng trong một vũng nhỏ có dây xích chắn ngang, đúng 4 giờ 10 xích mới hạ. Các tàu khác đậu ở bến khác, muốn vào lúc nào thì vào. Nếu tàu dầu đèn tới kịp và đợi sẵn trước dây xích, tàu sẽ lướt vào đúng 4 giờ 10. Nếu không kịp thì tàu còn ở ngoài kia, dò đường trong sương. Xưa nay, chậm lắm là 7 giờ 10 tàu đã vào.
+
+Viên quản lý cảng đã ghi lại 200 buổi chiều, và ông thích số má phải phẳng phiu.
+
+| Tàu vào bến lúc nào | Số buổi chiều |
+|---|---:|
+| đúng 4 giờ 10 | 50 |
+| sau 4 giờ 10, muộn nhất 4 giờ 40 | 25 |
+| sau 4 giờ 40, muộn nhất 5 giờ 10 | 25 |
+| sau 5 giờ 10, muộn nhất 5 giờ 40 | 25 |
+| sau 5 giờ 40, muộn nhất 6 giờ 10 | 25 |
+| sau 6 giờ 10, muộn nhất 6 giờ 40 | 25 |
+| sau 6 giờ 40, muộn nhất 7 giờ 10 | 25 |
+
+![Hình 1. 200 chuyến tàu trong sổ của cảng. Một phần tư dồn vào đúng một thời điểm, số còn lại rải đều trong ba giờ.](figs/01-vi.svg)
+
+Từ đó Alice dựng một mô hình. Với xác suất $\tfrac14$, tàu vào đúng 4 giờ 10. Với xác suất $\tfrac34$, tàu vào muộn hơn, và khi đó mọi thời điểm trong ba giờ có khả năng như nhau. Đây là một giả thiết về con tàu. Cuốn sổ cho ta lý do để tin, chứ chưa phải là chứng minh.
+
+## Lọ đậu khô
+
+Người lái đò có một chiếc lọ muối dưa bỏ không và một túi đậu khô. Ông hình dung lại buổi chiều, cho cả 200 chuyến tàu diễn ra cùng một lúc. Cứ có một tàu vào bến, ông thả một hạt đậu vào lọ.
+
+Đúng 4 giờ 10, 50 hạt đậu rơi rào một cái. Sau đó các hạt rơi lần lượt từng hạt. Muốn biết đến lúc này đã có bao nhiêu tàu vào bến, chỉ cần liếc nhìn chiếc lọ.
+
+![Hình 2. Chiếc lọ ở bốn thời điểm. Mực đậu cho biết bao nhiêu trong số 200 tàu đã vào bến, muộn nhất là lúc ghi dưới lọ.](figs/02-vi.svg)
+
+| Muộn nhất lúc | 4h10 | 4h40 | 5h10 | 5h40 | 6h10 | 6h40 | 7h10 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Số tàu đã vào | 50 | 75 | 100 | 125 | 150 | 175 | 200 |
+| Phần trong tất cả các tàu | 1/4 | 3/8 | 1/2 | 5/8 | 3/4 | 7/8 | 1 |
+
+Giờ đến những thời điểm nằm giữa. Gọi $t$ là độ trễ tính bằng giờ: $t=0$ là lúc 4 giờ 10, $t=1$ là lúc 5 giờ 10. Thử $t=1$ trước. Các tàu đúng giờ đã vào, đó là một phần tư của tất cả. Các tàu muộn chiếm ba phần tư. Chúng rải đều trong ba giờ, mà mới qua một giờ, nên một phần ba số tàu muộn đã vào. Một phần ba của ba phần tư là một phần tư. Cộng lại được $\tfrac14+\tfrac14=\tfrac12$, đúng như trong bảng.
+
+Với $t$ bất kỳ từ 0 đến 3, trong số tàu muộn đã có $\tfrac t3$ vào bến. So với tất cả các tàu, đó là $\tfrac t3\cdot\tfrac34=\tfrac t4$. Vậy
+
+$$F(t)=\tfrac14+\tfrac t4=\frac{1+t}4$$
+
+Trước 4 giờ 10 chưa tàu nào vào, nên $F(t)=0$ khi $t$ âm. Sau 7 giờ 10 tàu nào cũng đã vào, nên $F(t)=1$ khi $t>3$.
+
+![Hình 3. Hàm phân phối của độ trễ. Trước 4 giờ 10 đường này nằm ở 0, tại đó nhảy lên một phần tư, rồi đi dần lên 1.](figs/03-vi.svg)
+
+Đó là **hàm phân phối**: với mỗi số $t$, hàm này cho xác suất để độ trễ không quá $t$. Một đường cong duy nhất dùng được cho tất cả những người đang xếp hàng.
+
+## Con tàu đi lùi
+
+Oliver tự vẽ một đường cong, không cần đến đậu. Cậu cho đường ấy lên đến lúc năm giờ, rồi thoai thoải hạ xuống về phía tối. Cậu còn giải thích được. Càng khuya càng ít tàu vào bến. Vậy xác suất càng khuya càng nhỏ, và đường cong phải đi xuống.
+
+Người lái đò nhìn tờ giấy rất lâu. "THẾ CẬU ĐUỔI CON TÀU NÀO RA KHƠI?" ông hỏi.
+
+![Hình 4. Đường cong của Oliver bảo rằng lúc 5 giờ 10 có nhiều tàu trong bến hơn lúc 7 giờ 10. Vậy phải có tàu đã đi ra.](figs/04-vi.svg)
+
+Oliver đã lẫn hai câu hỏi với nhau. "Xác suất để tàu vào bến ngay lúc này là bao nhiêu?" thì về tối có thể nhỏ đi. "Xác suất để đến lúc này tàu đã vào bến là bao nhiêu?" thì không thể. Tàu đã vào trước năm giờ thì cũng là đã vào trước sáu giờ. Số tàu của *muộn nhất sáu giờ* gồm đủ số tàu của *muộn nhất năm giờ*, và còn thêm vài chiếc nữa. Tập hợp lớn hơn thì xác suất không bao giờ nhỏ hơn.
+
+![Hình 5. Mỗi dải là tập hợp mọi thời điểm cho đến một giờ nào đó. Dải kéo về bên trái xa bao nhiêu cũng được, kể cả những lúc chưa có tàu nào vào. Dải trước nằm gọn trong dải sau.](figs/05-vi.svg)
+
+Cho nên hàm phân phối không bao giờ đi xuống. Đường này có thể nằm ngang một quãng khi không tàu nào vào, và có thể nhảy. Càng đi xa về bên phải, đường càng sát 1, muốn sát đến đâu cũng được, vì sớm muộn gì tàu nào cũng vào. Càng đi xa về bên trái, đường càng sát 0, vì không có con tàu nào vào sớm hơn mọi thời điểm. Với tàu dầu đèn, đường cong chạm hẳn tới 0 và tới 1.
+
+::: {.verse}
+**Đường cong đi xuống**
+
+| Cậu vẽ đường lên dốc,
+| Sau năm giờ xuống dần:
+| "Khuya rồi, tàu vào bến
+| Chỉ còn được vài lần."
+|
+| Người lái đò hỏi lại:
+| "Tàu năm giờ ghé qua,
+| Tám giờ còn nằm đó,
+| Chiếc nào phải lùi ra?"
+|
+| Đường đếm tàu đã đến
+| Lúc nhảy vọt lên cao,
+| Lúc nằm ngang bất động,
+| Không tụt xuống lần nào.
 :::
 
-Bảy giờ sáng, trước lều đã có một hàng người. Họ chẳng muốn sang bờ bên kia. Họ muốn biết một chuyện.
+## Ba câu trả lời từ một đường cong
 
-"Tàu có đúng giờ không?" bác thợ bánh hỏi. Bác có một vé lấy đèn, và bột mì dính trên lông mày.
+Giờ thì hàng người trước chòi vơi đi rất nhanh.
 
-"Nó có đến trong khoảng từ năm đến sáu giờ không?" bà Corlod hỏi. "Trước đó tôi bận lái xe, sau đó tôi bận ăn."
+Ông đầu bếp hỏi *muộn nhất 5 giờ 10*. Đó là $F(1)=\tfrac12$. Ông chỉnh đàn hỏi *muộn hơn 6 giờ 10*. Đó là tất cả những gì không thuộc *muộn nhất 6 giờ 10*, tức là $1-F(2)=1-\tfrac34=\tfrac14$. Một bà muốn biết tàu có vào sau 4 giờ 40 và muộn nhất 5 giờ 40 hay không, vì quãng ấy bà đứng bên cửa sổ. Bà lấy số tàu đã vào đến 5 giờ 40, bớt đi số tàu đã vào đến 4 giờ 40: $\tfrac58-\tfrac38=\tfrac14$.
 
-"Có muộn hơn sáu giờ không?" ông ở Sở Đèn hỏi. "Tôi chỉ cần biết có muộn hơn sáu giờ hay không." Chủ nhật ông cũng muốn về nhà.
+![Hình 6. "Muộn nhất 5 giờ 10" là một độ cao, "muộn hơn 6 giờ 10" là phần còn thiếu cho đủ 1, "ở giữa" là hiệu của hai độ cao, còn "đúng 4 giờ 10" là bước nhảy.](figs/06-vi.svg)
 
-"Tôi viết lên bảng rồi đấy," người lái đò nói, bằng cái giọng dành cho bờ bên kia. "Ngay sau lưng bà con."
+Còn lại cậu bé với chồng bát. *Đúng 4 giờ 10* chính là bước nhảy. Ngay trước 4 giờ 10 đường cong ở 0, đúng 4 giờ 10 ở $\tfrac14$, và hiệu của chúng là xác suất của riêng thời điểm này. Còn ngay trước 5 giờ 10, đường cong đã sát $\tfrac12$, muốn sát đến đâu cũng được. Vậy *đúng 5 giờ 10* chẳng còn lại phần nào, xác suất bằng 0. Chỉ ở chỗ đường cong nhảy, một thời điểm đơn lẻ mới có xác suất khác 0.
 
-Mọi người quay lại. Trên bảng ghi: *Tàu chở đèn. Muộn.*
+Đến chỗ nhảy thì phải đọc thật chậm. *Trước 4 giờ 10* có xác suất 0. *Muộn nhất 4 giờ 10* có xác suất $\tfrac14$. Ông đầu bếp tính thêm một lần: từ 4 giờ 10 đến 5 giờ 10, tức là $F(1)-F(0)=\tfrac12-\tfrac14=\tfrac14$. Nhưng khi trừ như thế, ông đã gạt đi tất cả những tàu vào đúng 4 giờ 10, mà đó lại là những tàu ngoan nhất. Tính cả chúng thì được $\tfrac12$.
 
-"Đấy đâu phải là con số," bà Corlod nói.
+| Câu hỏi | Đọc trên đường cong | Xác suất |
+|---|---|---:|
+| muộn nhất 5 giờ 10 | $F(1)$ | 1/2 |
+| muộn hơn 6 giờ 10 | $1-F(2)$ | 1/4 |
+| sau 4 giờ 40, muộn nhất 5 giờ 40 | $F(1{,}5)-F(0{,}5)$ | 1/4 |
+| đúng 4 giờ 10 | bước nhảy tại 0 | 1/4 |
+| từ 4 giờ 10 đến 5 giờ 10, tính cả hai đầu | $F(1)$ trừ giá trị ngay trước 4 giờ 10 | 1/2 |
 
-"Tôi biết đến đâu thì viết đến đấy."
+## Chấm đặc và chấm rỗng
 
-Thật ra ông biết nhiều hơn thế. Trong lều có một cuốn sổ dày bọc vải dầu, ghi lại mọi con tàu từng cập con đê dài. Tàu chở đèn đã đến đây bốn mươi lần. Alice đọc từng dòng, Oliver chép lại. Mất nửa tiếng, vì chữ khó đọc. Chưa lần nào tàu đến sớm. Chưa lần nào muộn quá ba tiếng. Và có mười dòng ghi: *4.10, đúng giờ.*
+Trên Hình 3, tại 4 giờ 10 có hai chấm: một chấm rỗng ở độ cao 0 và một chấm đặc ở $\tfrac14$. Chấm đặc là giá trị của hàm. Chọn chấm nào có phải là tùy ý không?
 
-## Mỗi phút một con số
+Hãy đi từ bên phải về. Sau 4 giờ 10 một giờ, nửa giờ, rồi một phút, đã có bao nhiêu tàu trong bến? Lần nào cũng có đủ một phần tư tàu đúng giờ, cộng thêm một phần $\tfrac t4$ tàu muộn.
 
-"Cháu sẽ làm cho mọi người một danh sách," Oliver nói. "Cuộn vé cho câu *bao nhiêu* có trọng lượng cho số không, một, hai và ba. Lần này thì mỗi phút một trọng lượng. Thế là ai cũng tra được."
+![Hình 7. Từ một giờ xuống còn một phút sau 4 giờ 10. Phần tư đúng giờ vẫn nguyên, phần tàu muộn co lại, cuối cùng chẳng còn gì.](figs/07-vi.svg)
 
-Cậu bắt đầu từ bốn giờ mười. Mười chuyến trong bốn mươi, tức là một phần tư. Bác thợ bánh gật đầu rồi mang con số ấy về nhà.
+Phần tàu muộn tiến tới 0, nên các độ cao hạ dần về $\tfrac14$. Đó cũng là giá trị tại 4 giờ 10, vì vậy chấm đặc nằm ở đó. Hàm phân phối nào cũng thế. Khi quãng thời gian sau bước nhảy ngắn dần, tàu muộn nào rồi cũng bị loại ra. Chẳng hạn tàu muộn một giây thì đã không còn trong *muộn nhất nửa giây sau 4 giờ 10*. Ở lại chỉ có những tàu vào đúng 4 giờ 10. Truyện 1.5 đã cho thấy: khi các tập hợp nhỏ dần, xác suất của chúng tiến tới xác suất của phần còn lại.
 
-Tiếp theo là bốn giờ mười một. Không có tàu nào. Mười hai, không có. Mười ba, mười bốn, mười lăm, chẳng có gì. Đến bốn giờ mười sáu thì có một chuyến. Rồi lại chẳng có gì.
+Đi từ bên trái thì khác. *Muộn nhất một giây trước 4 giờ 10* có xác suất 0, và mọi lúc sớm hơn cũng thế. Dù đến gần 4 giờ 10 bao nhiêu, ta vẫn thiếu những tàu đúng giờ. Vì vậy bên trái đường cong có thể hở, còn nhìn từ bên phải thì đường cong luôn liền mạch. Ta sẽ cần điều này ở truyện 3.7, khi đọc đường cong theo chiều ngược lại.
 
-Khi làm đến bảy giờ mười, cậu có một trăm năm mươi phút mang số không, và ba mươi phút mỗi phút đúng một con tàu lẻ loi. Cậu nghiêng đầu ngắm.
+## Con đường đã đi
 
-"Có một lần tàu đến lúc 5.22, còn 5.23 thì chưa bao giờ," cậu nói. "Thế không có nghĩa 5.22 là một phút tốt. Giá mà bác ấy có bốn mươi chuyến khác, thì các số một sẽ nằm ở chỗ khác hết."
+![Hình 8. Một đường cong, và những gì đọc được từ đó mà không cần phép tính mới.](figs/08-vi.svg)
 
-"Trừ mười chuyến kia," Alice nói.
+Đường cong có biết hết mọi điều về độ trễ không? Với các khoảng thì ta vừa thấy là có. Với mọi tập hợp khác có thể hỏi đến, điều đó cũng đúng: **hai biến ngẫu nhiên có cùng hàm phân phối thì có cùng phân phối.** Muốn chứng minh phải dựng các tập hợp ấy từ những khoảng, và cần nhiều dụng cụ hơn ta đang có. Sách toán chứng minh điều này ở tập N6, còn từ đây đến đó ta tạm tin.
 
-"Trừ mười chuyến kia. Bốn giờ mười thì có gì đặc biệt nhỉ?"
-
-"Cái xích," người lái đò nói. "Trước giờ ấy thì cảng không mở. Ba giờ nó đến, thì nó đợi ở ngoài, và bốn giờ mười là nó đúng giờ." Ông ngẫm nghĩ. "Ngoài biển thì giờ giấc do sương mù định. Nhưng chỗ cái xích có đồng hồ."
-
-Vậy là có một phút nặng thật sự, còn những phút khác thì khó mà cho nổi phút nào một trọng lượng. Bà Corlod vẫn kiên nhẫn đợi. "Thế còn từ năm đến sáu giờ?" bà hỏi.
-
-## Mỗi câu hỏi một tấm bảng
-
-"Vậy ta không làm theo phút nữa," Oliver nói. "Ta làm theo câu hỏi." Cậu lấy một tấm bảng mới, viết: *Từ 5 đến 6 giờ.* Rồi cậu đếm trong sổ. Mười chuyến, một phần tư.
-
-Tấm bảng thứ hai cậu viết cho ông ở Sở Đèn. *Muộn hơn 6 giờ.* Cậu phải đếm lại từ đầu.
-
-Rồi người làm chứng bán kính đến. Ông muốn biết tàu có đến trong khoảng từ bốn rưỡi đến sáu giờ kém mười lăm không, vì ông cần ánh sáng. Đó là tấm bảng thứ ba. Cô hải quan hỏi từ năm giờ kém hai mươi đến sáu giờ hai mươi. Quán trà hỏi *không sớm hơn năm giờ*. Đến chín giờ thì đã có mười một tấm bảng dựng quanh lều, và người lái đò không ra ngoài được nữa.
-
-"Còn bao nhiêu tấm nữa đây?" ông gọi từ trong lều.
-
-Oliver tính thử. Nếu chỉ lấy bảy thời điểm cách nhau nửa tiếng, từ bốn giờ mười đến bảy giờ mười, thì đã có hai mươi mốt câu hỏi kiểu *từ mấy giờ đến mấy giờ*. Mà quán trà thì đã đòi chia đến từng mười lăm phút.
-
-"Thế này thì không bao giờ xong," cậu nói rồi bỏ viên phấn xuống.
-
-## Lúc ấy tàu đã vào chưa?
-
-Alice đã ngồi xuống cuộn dây thừng, cạnh con mèo, và đọc các tấm bảng. Phải một lúc sau cô mới thấy điều gì ở chúng làm cô khó chịu.
-
-"Cái nào cũng là một cửa sổ," cô nói. "Mỗi cửa sổ có hai mép. Bảy thời điểm thì được hai mươi mốt cửa sổ, nhưng chỉ có bảy cái *mép* thôi." Cô đứng dậy. "Em muốn hỏi câu khác. Với mỗi thời điểm chỉ hỏi đúng một điều. *Lúc ấy tàu đã vào chưa?*"
-
-"Bốn giờ mười," Oliver nói rồi tra sổ. "Mười trên bốn mươi."
-
-"Bốn giờ bốn mươi?"
-
-"Mười chuyến ấy, thêm năm chuyến nữa. Mười lăm."
-
-Giờ thì nhanh hẳn, vì không phải đếm lại từ đầu lần nào nữa. Chỉ cần cộng thêm những chuyến mới. Hai mươi, hai mươi lăm, ba mươi, ba mươi lăm. Đến bảy giờ mười thì đủ cả bốn mươi.
-
-"Thế là một hàng số," Alice nói, "và mỗi cửa sổ là hiệu của hai mép. Từ năm giờ mười đến sáu giờ mười nhé? Sáu giờ mười đã vào: ba mươi. Năm giờ mười đã vào: hai mươi. Hai mươi chuyến ấy đến từ trước rồi, nên không nằm trong cửa sổ. Còn mười. Một phần tư."
-
-Oliver nhìn tấm bảng đầu tiên của mình. Một phần tư. Cậu nhìn sang các tấm khác, cả mười một tấm, lần lượt từng tấm một. Rồi cậu lẳng lặng bắt tay vào dọn lối ra cho người lái đò.
-
-Họ đóng bảy cái đinh lên vách lều, cái nọ cạnh cái kia, mỗi nửa tiếng một cái. Từ mặt đất họ đo lên. Cái đầu tiên cao một phần tư, cái cuối cùng cao hết cỡ. Và vì quanh đó sẵn dây thừng, Alice căng một sợi từ đinh này sang đinh khác. Nó đi lên thẳng tắp như một cái cầu tàu.
-
-![Hình 1. Sợi dây trên vách lều. Hàng dưới là giờ, còn độ cao phía trên cho biết có thể tin đến đâu rằng lúc ấy tàu đã vào.](figs/3-rope.svg)
-
-"Thế bên trái cái đinh đầu tiên thì sao?" Oliver hỏi.
-
-"Trước bốn giờ mười thì chưa bao giờ tàu vào. Vậy dây nằm dưới đất." Cô để nó nằm dưới đất. Đến cái đinh đầu tiên, sợi dây dựng đứng lên, một phần tư bức vách, rồi mới bắt đầu leo dốc.
-
-"Có một cái bậc," người lái đò nói.
-
-"Cái xích của bác đấy ạ," Alice nói.
-
-Bây giờ đến lượt bạn. Người làm chứng đẩy kính lên trán nên đứng đó không đọc được. Ông hỏi xác suất để tàu đến muộn hơn năm giờ mười, nhưng không muộn hơn sáu giờ bốn mươi. Bạn trả lời ông thế nào?
-
-Đến sáu giờ bốn mươi là bảy phần tám. Đến năm giờ mười là một nửa. "Ba phần tám ạ," Alice nói. Người làm chứng ghi luôn lên cổ tay áo.
-
-## Đến lúc ấy hay trước lúc ấy
-
-Đến trưa thì nửa thành phố đã đọc sợi dây. Người này đi, người khác đến. Chẳng ai còn phải hỏi gì nữa.
-
-Chỉ có một vụ cãi nhau. Bác thợ bánh bảo lúc bốn giờ mười tàu đã vào với xác suất một phần tư. Ông đưa thư bảo lúc bốn giờ mười là số không. Hai người đứng trước cùng một cái đinh, và người nào cũng chỉ tay vào sợi dây. Bác thợ bánh chỉ vào đầu trên của cái bậc, ông đưa thư chỉ vào chân nó.
-
-"Hai bác hỏi câu gì ạ?" Alice hỏi.
-
-"*Đến* bốn giờ mười thì tàu đã vào chưa," bác thợ bánh nói.
-
-"*Trước* bốn giờ mười thì tàu đã vào chưa," ông đưa thư nói.
-
-"Vào giờ khác thì hỏi kiểu nào cũng thế," Oliver nói. "Nhưng ở đây có mười con tàu ngồi giữa hai câu." Cậu treo một miếng đồng tròn lên đầu trên của cái bậc. Ở chân bậc cậu treo một cái vòng rèm, gần như toàn là lỗ. "Hỏi kiểu *đến lúc ấy* thì tính theo miếng đặc."
-
-Sau đó yên ắng cho đến ba giờ. Ba giờ thì ngoài kia ồn lên, và đó là bà Murloda, tay kẹp cái dùi bọc nỉ. Chín giờ tối bà đánh cồng, và bà luôn muốn biết chính xác từ giờ đến lúc ấy còn bao lâu.
-
-"Đến năm giờ mười, tàu đã vào: một nửa," bà đọc. "Còn năm giờ hai mươi lăm thì... chỉ có hai phần năm?" Bà bước lại gần. "Vậy là nó đến, rồi nó lại đi mất à?"
-
-Mọi người chạy ra. Giữa hai cái đinh, sợi dây võng xuống như cái võng. Trên đó phơi hai cái áo.
-
-"Dây này tốt mà," cô thợ giặt nói.
-
-"Nó *không thể* đi xuống được!" Alice nói. "Năm giờ mười mà đã vào, thì năm giờ hai mươi lăm cũng đã vào rồi. Ai đã đến thì là đã đến!"
-
-"Phơi đồ ướt lên thì cái gì cũng đi xuống hết," cô thợ giặt nói. Nhưng cô vẫn gỡ áo ra. Cô có thù oán gì với toán đâu.
-
-![Hình 2. Sợi dây lúc ba giờ chiều. Trên đời không con tàu nào có sợi dây như thế.](figs/3-shirts.svg)
+Đúng 4 giờ 10 dây xích hạ xuống, và chẳng thấy tàu đâu. Cậu bé đi rửa bát. Alice để ý thấy cậu đếm đĩa: một, hai, ba, và giữa hai chiếc đĩa không bao giờ có nửa chiếc nào. Nếu một con số chỉ đi từng bước nguyên như thế thì hàm phân phối có hình gì?
 
 ## Bí mật toán học
 
-::: verse
-| Từ không đi đến tận cùng,
-| dọc đường chẳng xuống, chỉ dừng hoặc lên.
-| Khi thoai thoải, lúc nằm yên,
-| có khi một bước nhảy liền lên cao.
+> **Hàm phân phối** của biến ngẫu nhiên $X$ là
+>
+> $$F(x)=\mathbb P(X\le x)\qquad\text{với mỗi số thực }x.$$
+>
+> 1. $F$ không giảm: nếu $a\le b$ thì $F(a)\le F(b)$.
+> 2. $F(x)$ tiến tới $0$ khi $x\to-\infty$ và tiến tới $1$ khi $x\to\infty$.
+> 3. $F$ **liên tục phải**: khi $x$ giảm về $a$ thì $F(x)$ tiến tới $F(a)$.
+>
+> Gọi $F(a-)$ là giới hạn bên trái. Khi đó $F(a-)=\mathbb P(X<a)$, và với $a<b$
+>
+> $$\begin{gathered}\mathbb P(X=a)=F(a)-F(a-),\\ \mathbb P(X>a)=1-F(a),\\ \mathbb P(a<X\le b)=F(b)-F(a),\\ \mathbb P(a\le X\le b)=F(b)-F(a-).\end{gathered}$$
 
-*Viết trên một mẩu giấy buộc ở đầu dây. Nút buộc là của Oliver, câu vần là của Alice.*
+Cách đọc các ký hiệu: $\mathbb P(X\le x)$ là xác suất để số ngẫu nhiên $X$ không vượt quá số cố định $x$. Nhiều giáo trình ở Việt Nam định nghĩa $F(x)=\mathbb P(X<x)$. Khi đó hàm liên tục trái, và tại bước nhảy chấm đặc nằm ở dưới. Cả hai cách đều đúng, chỉ cần biết sách mình đọc dùng cách nào. $x\to\infty$ nghĩa là $x$ lớn lên vượt mọi giới hạn, còn $F(a-)$, đọc là "F tại a trừ", là độ cao ngay sát bên trái $a$. Viết $F(t)$ hay $F(x)$ đều được, chỉ có chỗ mà ta đọc trên đường cong mới quan trọng.
+
+## Sổ tay của Alice
+
+| Ý tưởng | Hình ảnh cần nhớ | Dùng để làm gì |
+|---|---|---|
+| Hàm phân phối | Lọ đậu khô | Một đường cong cho mọi câu hỏi kiểu "muộn nhất lúc nào" |
+| Không bao giờ đi xuống | Con tàu đi lùi | Nhận ra ngay một đường cong sai |
+| Muộn hơn | Phần còn thiếu cho đủ 1 | Trả lời mà không cần phép tính mới |
+| Ở giữa | Hiệu của hai độ cao | Tính xác suất của mỗi khoảng |
+| Bước nhảy | Dây xích hạ lúc 4 giờ 10 | Thấy xác suất của một thời điểm |
+| Chấm đặc | Phần tư đúng giờ vẫn nguyên, phần tàu muộn co lại | Phân biệt "trước" với "muộn nhất" |
+
+## Thử nghĩ xem
+
+1. Một con xúc xắc cân đối cho số $X$. $F(4{,}7)$ bằng bao nhiêu? Bước nhảy tại $4{,}7$ lớn bao nhiêu?
+2. Từ 5 giờ 10 đến 5 giờ 40, sương không cho tàu nào qua, còn những lúc khác tàu vẫn vào như trước. Trong nửa giờ ấy đường cong trông thế nào?
+3. Oliver vẽ một đường cong bắt đầu từ 0, đi lên không nhảy, rồi dừng ở độ cao 0,9 cho mọi giờ về sau. Đường ấy nói gì về con tàu?
+
+::: {.answers}
+**Lời giải.** 1. "Không quá 4,7" nghĩa là 1, 2, 3 hoặc 4, nên $F(4{,}7)=\tfrac46=\tfrac23$. Bước nhảy ở đó bằng 0, vì xúc xắc không bao giờ ra 4,7. 2. Đường nằm ngang. Đến 5 giờ 40, số tàu đã vào không nhiều hơn so với lúc 5 giờ 10. Đoạn nằm ngang nghĩa là con số không bao giờ rơi vào quãng đó. 3. Với xác suất 0,1, tàu sẽ không bao giờ vào, dù có đợi bao lâu. Khi đó độ trễ không phải lúc nào cũng là một số, và đường cong ấy không phải là hàm phân phối: càng về bên phải, đường cong phải càng sát 1, muốn sát đến đâu cũng được.
 :::
 
-Cho $T$ là một biến ngẫu nhiên. **Hàm phân phối** của nó là hàm
+## Ghi chú lịch sử
 
-$$F(t) = P(T \le t).$$
+**Một điểm của đường cong trên bản tin.** Khi công bố tỉ lệ tàu đúng giờ, một hãng đường sắt đang đọc hàm phân phối của mình tại một chỗ. Ở Đức, một chuyến tàu được coi là đúng giờ nếu trễ không quá 5 phút 59 giây. Tháng 11 năm 2026, hãng Deutsche Bahn công bố 55,0 phần trăm cho tàu đường dài và 85,6 phần trăm cho tàu khu vực. Vậy 55,0 phần trăm là độ cao của đường cong tại 5 phút 59 giây, tính từ các chuyến tàu của một tháng. Con số ấy không cho biết 45,0 phần trăm còn lại trễ bao lâu. Muốn biết phải có phần đường cong ở xa hơn về bên phải.
 
-Với mỗi số $t$, nó chỉ trả lời một câu hỏi: có bao nhiêu trọng lượng nằm ở $t$ hoặc bên trái $t$? Cho $T$ là số giờ tàu đến muộn, tính từ 4.10. Khi đó sợi dây là
-
-$$F(t) = \begin{cases} 0 & \text{nếu } t < 0, \\ \dfrac{1+t}{4} & \text{nếu } 0 \le t < 3, \\ 1 & \text{nếu } t \ge 3. \end{cases}$$
-
-**Mọi hàm như thế có chung những gì.** Nó không bao giờ đi xuống, vì ai đã có mặt ở $t$ thì sau đó vẫn còn ở đấy. Càng về bên trái nó càng gần 0, gần bao nhiêu cũng được, và càng về bên phải nó càng gần 1. Còn nếu ta tiến đến một điểm từ bên phải, thì các giá trị chạy về đúng giá trị tại điểm ấy. Đó là miếng đồng đặc ở đầu trên của bậc. Hàm nào có ba tính chất này thì cũng là sợi dây của một biến ngẫu nhiên nào đó. Làm ra biến ấy thế nào, truyện 3.7 sẽ kể.
-
-**Cửa sổ là một hiệu.** Với $a < b$ ta có
-
-$$P(a < T \le b) = F(b) - F(a), \qquad P(T > a) = 1 - F(a).$$
-
-**Bậc là một trọng lượng.** Gọi $F(t-)$ là độ cao ta tới được khi đi từ bên trái. Nó ứng với câu hỏi *trước lúc ấy*, nên $F(t-) = P(T < t)$. Chiều cao của bậc là xác suất của đúng một điểm này:
-
-$$P(T = t) = F(t) - F(t-).$$
-
-Tại $t = 0$ ta được $\frac14 - 0$. Tại mọi thời điểm khác thì bằng không, vì ở đó sợi dây không có bậc. Vậy nếu cửa sổ bắt đầu đúng ở một cái bậc, ta phải hỏi xem cái bậc có thuộc cửa sổ hay không:
-
-| Câu hỏi | Xác suất |
-| --- | --- |
-| từ 4.10 trở đi, muộn nhất 5.10 | $F(1) - F(0-) = \frac12$ |
-| muộn hơn 4.10, muộn nhất 5.10 | $F(1) - F(0) = \frac14$ |
-| trước 4.10 | $F(0-) = 0$ |
-| muộn nhất 4.10 | $F(0) = \frac14$ |
-
-**Sợi dây biết hết.** Nếu hai biến ngẫu nhiên có cùng hàm phân phối thì chúng có cùng phân phối. Không có câu hỏi nào về con số ấy mà sợi dây không trả lời được. Thay vì mỗi đám số một xác suất, chỉ cần một đường cong duy nhất.
-
-![Hình 3. Hàm $F$. Chấm đặc thuộc về nó, chấm rỗng thì không. Cửa sổ từ 5.10 đến 6.10 là hiệu của hai độ cao.](figs/3-curve.svg)
-
-## Thử tại nhà: lúc ấy đã dậy chưa?
-
-Hãy hỏi mười người xem Chủ nhật vừa rồi họ dậy lúc mấy giờ. Đừng xếp các giờ ấy thành danh sách từng phút. Hãy hỏi với từng nửa tiếng một: *đến lúc ấy* đã có bao nhiêu người dậy? Vẽ thành một đường trên giấy kẻ ô, mỗi người một ô.
-
-Tìm những chỗ dốc và những chỗ phẳng. Nếu có ai sáng nào cũng dậy đúng bảy giờ vì con chó, thì ở bảy giờ có một cái bậc. Sau đó vẽ tờ thứ hai về giờ đi ngủ, rồi soi cả hai tờ lên ánh sáng. Một tờ cho thấy con người, tờ kia cho thấy con chó.
-
-::: {.play #ship-window}
-![](figs/play-still.svg)
-
-**Cửa sổ đợi tàu.** Hãy dịch hai mép của cửa sổ. Cả hai mép đều thuộc về nó. Mỗi người trong hàng muốn có một xác suất nhất định, và có người không thích đợi lâu. Người cuối cùng thì còn thích đợi ít hơn nữa. *Trên giấy: vẽ đường cong lên giấy kẻ ô, cao 16 ô, rộng 12 ô, rồi đo xem trong cửa sổ nó lên thêm bao nhiêu.*
-:::
-
-## Câu đố
-
-1. Hãy vẽ đường cong $F$ cho số khách buổi trưa, với 1/8, 3/8, 3/8 và 1/8 đặt ở 0, 1, 2 và 3. Tại 1 nó cao bao nhiêu? Tại 1,7 cao bao nhiêu? Cái bậc ở 1 cao bao nhiêu?
-2. Gieo hai con xúc xắc, và $M$ là số lớn hơn. Khi đó $F(k) = \frac{k^2}{36}$ với $k = 1, \ldots, 6$. Xác suất để số lớn hơn đúng bằng 4 là bao nhiêu?
-3. Bà Murloda muốn nằm trên giường cho đến khi có thể nói tàu đã vào với xác suất ba phần năm. Chủ nhật bà được dậy muộn nhất lúc mấy giờ?
-
-::: answers
-**1.** Tại 1 nó cao một nửa, vì số không và số một cộng lại là 4/8. Tại 1,7 vẫn là một nửa, vì giữa 1 và 2 chẳng có gì thêm vào. Bậc ở 1 cao 3/8. **2.** $F(4) - F(3) = \frac{16}{36} - \frac{9}{36} = \frac{7}{36}$. Chẳng ai phải đếm từng cặp. **3.** Từ $\frac{1+t}{4} = \frac35$ ta được $t = 1{,}4$ giờ, tức là 84 phút. Vậy là 5.34 chiều. Bà quen rồi.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Bốn mươi chuyến tàu thì cũng chỉ là bốn mươi chuyến tàu. Giữa hai cái đinh sợi dây thẳng là vì hai anh em căng nó thẳng. Cuốn sổ chẳng biết gì về 5.23, và chuyến tàu thứ bốn mươi mốt thì chưa đọc cuốn sổ. Càng nhiều chuyến tàu thì đường cong như thế càng tốt lên theo nghĩa nào, đó là chuyện của ga P2.
-
-Và có những nơi người ta tính theo cái vòng rỗng. Vài cuốn sách cũ, trong đó có cuốn nổi tiếng của Kolmogorov năm 1933, hỏi *sớm hơn* chứ không hỏi *muộn nhất là*. Đường cong của họ vẫn thế, chỉ khác ở các bậc. Vậy khi mở một cuốn sách lạ, trước hết hãy tìm cái dấu: $<$ hay $\le$.
-
-## Trên bến tàu
-
-Chiều đến, sương mù kéo về và lấy mất nửa trên của sợi dây. Oliver đếm xem đã có bao nhiêu người đến. Cả tám người giữ vé đều đã đọc. Cả tám đều gật đầu.
-
-"Tốt rồi," cậu nói. "Giờ ai cũng biết tàu muộn bao nhiêu."
-
-"Chẳng ai biết tàu muộn bao nhiêu cả," Alice nói. "Ai cũng biết mình có thể tin đến đâu thôi."
-
-"Tôi cũng biết rồi," người lái đò nói. "Tôi có sợi dây cho câu *muộn bao nhiêu*." Ông bấm đốt ngón tay, và dừng lại ở ngón thứ hai. "Thế bao nhiêu người đi?"
-
-Hai anh em nhìn nhau. Tám người đã đọc sợi dây rồi lại về nhà. Chẳng một ai nói Chủ nhật mình có đi hay không.
-
-"Bác thợ bánh bảo để bác xem đã," Oliver nói.
-
-"Bà Corlod bảo có lẽ."
-
-"Ông bán kính chẳng nói có cũng chẳng nói không," người lái đò nói, "nhưng nói rất lâu."
-
-Giáo sư Abel treo dây câu lên, như chiều nào ông cũng làm, vào cái đinh ở năm giờ bốn mươi. Trên dây có một con cá nhỏ, và nó ngước nhìn dọc theo sợi thừng.
-
-"Nếu sợi dây này là cho con tàu," ông nói, "thì với con người ta treo cái gì?"
-
-"Cũng thế ạ," Oliver nói. "Chỉ có điều..." Cậu đặt tay lên sợi dây, giữa hai cái đinh, chỗ hai rưỡi. "Chỉ có điều không thể có hai người rưỡi được."
-
-## Một tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Hôm nay vẫn dùng · Khi nào thì tàu hỏa đúng giờ?**
-
-Đường sắt Đức trả lời câu này bằng một điểm trên đường cong. Một lần dừng ở ga được coi là đúng giờ nếu tàu đến muộn chưa tới sáu phút so với bảng giờ, vậy 5 phút 59 giây vẫn là đúng giờ. Tháng 11 năm 2026, với tàu đường dài thì 55,0 phần trăm số lần dừng đạt như thế, với tàu vùng thì 85,6 phần trăm. Cho hành khách còn có một con số thứ hai, lấy ở một điểm khác: họ có đến nơi mà muộn chưa tới mười lăm phút không? Với tàu đường dài tháng ấy là 60,9 phần trăm. Vẫn những con tàu ấy, chỉ khác câu hỏi. Ai có cả đường cong thì có thể tự chọn số phút cho mình.
-
-*Nguồn: Deutsche Bahn, "Erläuterung Pünktlichkeitswerte für den November 2026", deutschebahn.com.*
-:::
-
-::: links
-**Truyện sau:** 3.4, *Chỉ có người nguyên*, nơi Oliver trút 256 vỏ sò từ bát này sang bát khác, và sợi dây biến thành cầu thang.
-
-**Quay lại:** 1.5, *Mỗi đêm thêm một chút*. Ở đó xác suất của những đám lớn dần chạy về giới hạn. Nhờ thế mà sợi dây khớp đúng ở bên phải mỗi cái đinh.
-
-**Bưu thiếp từ ga N6** (Độ đo): *"Alice thân mến, nghe nói em đã treo một sợi dây. Ở đây, sợi dây nào không đi xuống thì chúng tôi làm thành thước đo. Chỗ nào dốc thì một gang tay cũng dài. Ở cái xích của em, chỉ một điểm đã dài bằng cả một tiếng ở chỗ khác trên dây."*
-
-**Trong Math3 Handbook:** P1, mục 3.3, định nghĩa `def:distribution-function`, định lý `thm:cdf-properties` và `thm:cdf-determines-distribution`, và cạm bẫy `pit:rv-less-or-equal`.
-:::
+*Nguồn: Deutsche Bahn, "Erläuterung Pünktlichkeitswerte für den November 2026", deutschebahn.com, đọc ngày 31 tháng 12 năm 2026.*
