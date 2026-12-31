@@ -36,13 +36,13 @@ There was the $5$, and each step of it had a reason. In the same way the two lin
 
 Oliver was pleased that $3+2$ and $2+3$ gave the same. He had known it since he was four years old, and now he had checked it. He looked at the table and checked nine more pairs. For him the matter was settled: in a sum the order does not count.
 
-The clerk of the works asked him where he had read that. The two walks in Figure 1 are different walks. One starts at $3$ and is short, the other starts at $2$ and is long. The table shows that they meet for a few pairs. It is silent about $58+71$, and there are pairs that nobody will ever try.
+The clerk of the works asked him where he had read that. The two walks in Figure 1 are different walks. One starts at $3$ and has two steps, the other starts at $2$ and has three. The table shows that they meet for a few pairs. It is silent about $58+71$, and there are pairs that nobody will ever try.
 
 Professor Abel had listened from an upturned bucket. He said nothing against it. He only asked Alice to change one word in the second line: *for one step more, go **two** doors on.* She wrote a small circle for this new sum:
 
 $$\begin{aligned}m\circ0&=m\\ m\circ s(n)&=s(s(m\circ n))\end{aligned}$$
 
-These two lines are as good as the old ones. They give each pair of numbers a result. And now look at the slip of Oliver.
+These two lines are as good as the old ones. Like the two lines for the bread, they give each pair of numbers one result, and that was the thing which we took on trust in 11.1. And now look at the slip of Oliver.
 
 ![Figure 3. The rule with double steps. From house 3 two double steps lead to 7, and from house 2 three double steps lead to 8.](figs/03-en.svg)
 
@@ -53,32 +53,36 @@ These two lines are as good as the old ones. They give each pair of numbers a re
 
 So a sum that is made of two lines may well care about the order. If plus does not care, there must be a reason for it, and the reason must be in its own two lines.
 
-## Three lamps
+## Three chains of lamps
 
-They looked for the reason with the lamps of Chapter 7. To show something for all numbers $n$, one shows it for $0$, and one shows that each number hands it on to the next one. Three lamps were needed, one after the other.
+They looked for the reason with the lamps of Chapter 7. To show something for all numbers $n$, one shows it for $0$, and one shows that each number hands it on to the next one. So there is one lamp for each $n$, and together they make a chain. Three chains were needed, one after the other.
 
-**The first lamp: $0+n=n$.** This looks like the first line of the plan, but it is not. The first line has the $0$ on the right: no steps, so one stays. Here the $0$ is on the left: one starts at the very first house and goes $n$ steps. For $n=0$ it holds, since $0+0=0$ by the first line. And if $0+4=4$, then $0+5=s(0+4)=s(4)=5$. The same words work for each $n$: if $0+n=n$, then
+**The first chain: $0+n=n$.** This looks like the first line of plus, but that line has the $0$ on the right: no steps, so one stays. Here the $0$ is on the left: one starts at the very first house and goes $n$ steps. For $n=0$ it holds, since $0+0=0$ by the first line. And if $0+4=4$, then $0+5=s(0+4)=s(4)=5$. The same words work for each $n$: if $0+n=n$, then
 
 $$0+s(n)=s(0+n)=s(n).$$
 
-![Figure 4. The lamps of 0 + n = n. The first one burns because of the first line, and each lamp lights the next one because of the second line.](figs/04-en.svg)
+![Figure 4. The chain of lamps for 0 + n = n. The first lamp burns because of the first line, and each lamp lights the next one because of the second line.](figs/04-en.svg)
 
-**The second lamp: $s(m)+n=s(m+n)$.** If one starts one house further on, one arrives one house further on. Compare two rows of the table of sums:
+**The second chain: $s(m)+n=s(m+n)$.** If one starts one house further on, one arrives one house further on. Compare two rows of the table of sums:
 
 | $n$ | 0 | 1 | 2 | 3 |
 |---|---:|---:|---:|---:|
 | $3+n$ | 3 | 4 | 5 | 6 |
 | $4+n$ | 4 | 5 | 6 | 7 |
 
-At $n=0$ the lower row is one ahead, because it starts one house further on. With each step both rows go one house on, so the lower row stays one ahead. That is the whole proof.
+At $n=0$ the lower row is one ahead, because it starts one house further on. With each step both rows go one house on, so the lower row stays one ahead. In signs: suppose that the lamp of $n$ burns, so that $s(m)+n=s(m+n)$. Then
 
-**The third lamp: $m+n=n+m$.** Take $m=3$ first. For $n=0$ the claim is $3+0=0+3$. The left side is $3$ by the plan, and the right side is $3$ by the first lamp. Now suppose that the lamp of $n$ burns, so that $3+n=n+3$. Then
+$$s(m)+s(n)=s(s(m)+n)=s(s(m+n))=s(m+s(n)).$$
+
+The first and the last step are the second line of plus, and the middle step is the lamp of $n$. For $m=3$ and $n=2$ this is $4+3=s(4+2)=s(6)=s(3+3)$. So the lamp of $s(n)$ burns too.
+
+**The third chain: $m+n=n+m$.** Take $m=3$ first. For $n=0$ the claim is $3+0=0+3$. The left side is $3$ by the first line of plus, and the right side is $3$ by the first chain. Now suppose that the lamp of $n$ burns, so that $3+n=n+3$. Then
 
 $$3+s(n)=s(3+n)=s(n+3)=s(n)+3.$$
 
-The first step is the second line of the plan. The middle step is the lamp of $n$. The last step is the second lamp. So the lamp of $s(n)$ burns too. Nothing here needs the number $3$, and the same lines work for each $m$.
+The first step is the second line of plus. The middle step is the lamp of $n$. The last step is the second chain, read from right to left. So the lamp of $s(n)$ burns too. Nothing here needs the number $3$, and the same lines work for each $m$.
 
-And the double steps? There the first lamp goes out at the first step: by the new lines $0\circ1=s(s(0\circ0))=s(s(0))=2$, and not $1$. A proof shows with its own hands where it needs the true plan, and Oliver's nine pairs could not show that.
+And the double steps? There the first chain breaks at once: $0\circ0=0$, but by the new second line $0\circ1=s(s(0\circ0))=s(s(0))=2$, and not $1$. So this proof is no proof for $\circ$, as it should be.
 
 ## What the swap is good for
 
@@ -92,18 +96,18 @@ The postman of the new street had to calculate $2+97$. Oliver offered to walk it
 | He counted doors, as walkers do,
 |     And sat down at eleven.
 |
-| She started out from ninety-seven
-|     And took two steps, no more.
-| He heard her call, at door eleven,
-|     That she was at the door.
+| She turned the slip and read it so:
+|     From ninety-seven, two.
+| He still had eighty-eight to go
+|     When she called out, "I'm through!"
 |
-| Each sum, since they had proved the swap,
-|     Has two ways to be done.
-| The wise look which is first to stop,
-|     And choose the shorter one.
+| Each sum may start at either door:
+|     The proof says that they meet.
+| Start at the door whose plate shows more,
+|     And you will spare your feet.
 :::
 
-Every child who counts on from the larger number uses the third lamp. It is allowed because it has been proved for all pairs, also for $2$ and $97$.
+Every child who counts on from the larger number uses the third chain. It is allowed because it has been proved for all pairs, also for $2$ and $97$.
 
 In the afternoon the clerk of the works got two more things for her store, and both were made of plus. **Times** has two lines again: $m\cdot0=0$, and $m\cdot s(n)=m\cdot n+m$. So $2\cdot3$ is three walks of two steps, one behind the other, from house $0$.
 
@@ -113,11 +117,11 @@ And **is at most** needs no lines at all. We say $m\le n$ if some walk leads fro
 
 ## The road so far
 
-![Figure 6. What lies on what. The swap lies on two smaller lamps, and they lie on the two lines of plus.](figs/06-en.svg)
+![Figure 6. What lies on what. The swap lies on the first and the second chain, and they lie on the two lines of plus.](figs/06-en.svg)
 
 Oliver got his slip back with a stamp on it. He was still thinking of the walks. Forward one could go from each house as far as one wanted. He stood at house $2$ and tried to go five steps back, and after two steps he stood at house $0$ with one foot in the air.
 
-Behind him the cat Euclid was sitting in front of the fish shop. He had two fish in his dish. On the door hung a bill that said that he owed five. Which house number has a cat like that?
+Behind him the cat Euclid was sitting in front of the fish shop. He had two fish in his dish. On the door hung a slip which said that he owed five. Which house number has a cat like that?
 
 ## The mathematical secret
 
@@ -137,7 +141,7 @@ Behind him the cat Euclid was sitting in front of the fish shop. He had two fish
 
 How to read the signs: in a definition by recursion the first line speaks about $0$ and the second about "the next one". With $n=0$ the second line gives $m+1=s(m+0)=s(m)$, so "the next one" and "plus one" are the same from now on.
 
-Cancelling is proved by a lamp on $k$. For $k=0$ it says that $m=n$ if $0+m=0+n$, and this is the first lamp. From $k$ to $s(k)$, the second lamp turns $s(k)+m=s(k)+n$ into $s(k+m)=s(k+n)$. No two houses share a next house, so $k+m=k+n$, and the lamp of $k$ says $m=n$. We need this in tale 11.3.
+Cancelling has a chain of its own, with one lamp for each $k$. For $k=0$ it says that $m=n$ if $0+m=0+n$, and this follows from the first chain. From $k$ to $s(k)$, the second chain turns $s(k)+m=s(k)+n$ into $s(k+m)=s(k+n)$. No two houses share a next house, so $k+m=k+n$, and the lamp of $k$ says $m=n$. We need this in tale 11.3.
 
 ## Alice's notebook
 
@@ -146,7 +150,7 @@ Cancelling is proved by a lamp on $k$. For $k=0$ it says that $m=n$ if $0+m=0+n$
 | Plus in two lines | A walk from house $m$ with $n$ steps | Build sums from "next" |
 | The table of sums | Each cell is the next after its left neighbour | Fill the sums one by one |
 | The double steps | 7 at one end and 8 at the other | See that a sum may care about the order |
-| Zero on the left | A walk from the first house | The first lamp of the proof |
+| Zero on the left | A walk from the first house | The first chain of the proof |
 | The swap | Two walks, one door | Choose the shorter walk |
 | Times and "at most" | Walks one behind the other | Build more without new material |
 

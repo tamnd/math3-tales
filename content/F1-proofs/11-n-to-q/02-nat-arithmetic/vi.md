@@ -13,11 +13,11 @@ Oliver thọc tay vào hai cái túi rỗng. Phải dặn con phố thế nào �
 
 ## Phép cộng trong hai dòng
 
-Cô bé Alice viết $s(3)$ để chỉ nhà kế tiếp của nhà số $3$, nên $s(3)=4$. Rồi cô nhớ đến chuyện bánh mì hôm thứ Hai. Cả một con phố vô tận đã được chia bánh chỉ bằng hai dòng, một dòng cho nhà số $0$ và một dòng cho "nhà kế tiếp". Biết đâu phép cộng cũng làm được như vậy. Cộng $2$ vào $3$ là bắt đầu ở nhà số $3$ rồi đi hai bước. Vậy cô cần một dòng cho trường hợp không bước bước nào, và một dòng cho trường hợp bước thêm một bước:
+Cô bé Alice viết $s(3)$ để chỉ nhà kế tiếp của nhà số $3$, nên $s(3)=4$. (Chữ $s$ lấy từ "successor", tiếng Anh nghĩa là "số liền sau".) Rồi cô nhớ đến chuyện bánh mì hôm thứ Hai. Cả một con phố vô tận đã được chia bánh chỉ bằng hai dòng, một dòng cho nhà số $0$ và một dòng cho "nhà kế tiếp". Biết đâu phép cộng cũng làm được như vậy. Cộng $2$ vào $3$ là bắt đầu ở nhà số $3$ rồi đi hai bước. Vậy cô cần một dòng cho lúc đứng yên, và một dòng cho lúc đi thêm một bước:
 
 $$\begin{aligned}m+0&=m\\ m+s(n)&=s(m+n)\end{aligned}$$
 
-Dòng thứ nhất nói: ai không bước thì ở nguyên chỗ cũ. Dòng thứ hai nói: muốn đi nhiều hơn $n$ bước một bước, hãy đi $n$ bước, rồi đi thêm một bước. Đây là những gì hai dòng ấy làm với tờ phiếu của Oliver, và với chính tờ phiếu ấy đọc ngược lại.
+Dòng thứ nhất nói: ai không bước thì ở nguyên chỗ cũ. Dòng thứ hai nói: muốn đi $n$ bước và thêm một bước nữa, hãy đi $n$ bước đã, rồi bước thêm. Đây là những gì hai dòng ấy làm với tờ phiếu của Oliver, và với chính tờ phiếu ấy đọc ngược lại.
 
 | Ba cộng hai | Hai cộng ba |
 |---|---|
@@ -36,13 +36,13 @@ Số $5$ đây rồi, và bước nào đi tới nó cũng có lý do. Cứ như
 
 Oliver hài lòng vì $3+2$ và $2+3$ ra cùng một số. Cậu biết điều này từ năm lên bốn, và giờ thì cậu đã kiểm tra. Cậu nhìn vào bảng, kiểm tra thêm chín cặp nữa. Với cậu thế là xong: trong phép cộng, thứ tự không quan trọng.
 
-Bà đốc công hỏi cậu đọc điều ấy ở đâu. Hai chuyến đi trong Hình 1 là hai chuyến khác nhau. Một chuyến bắt đầu ở nhà $3$ và ngắn, chuyến kia bắt đầu ở nhà $2$ và dài. Cái bảng cho thấy chúng gặp nhau ở một vài cặp. Về $58+71$ thì bảng không nói gì, và có những cặp số mà sẽ chẳng bao giờ có ai thử.
+Bà đốc công hỏi cậu đọc điều ấy ở đâu. Hai chuyến đi trong Hình 1 là hai chuyến khác nhau. Một chuyến bắt đầu ở nhà $3$ và có hai bước, chuyến kia bắt đầu ở nhà $2$ và có ba bước. Cái bảng cho thấy chúng gặp nhau ở một vài cặp. Về $58+71$ thì bảng không nói gì, và có những cặp số mà sẽ chẳng bao giờ có ai thử.
 
 Giáo sư Abel ngồi trên một cái xô úp ngược, nãy giờ vẫn nghe. Ông không phản đối câu nào. Ông chỉ nhờ Alice sửa một chữ trong dòng thứ hai: *mỗi khi bước thêm một bước thì đi qua **hai** cửa.* Cô vẽ một khoanh nhỏ làm dấu cho phép tính mới này:
 
 $$\begin{aligned}m\circ0&=m\\ m\circ s(n)&=s(s(m\circ n))\end{aligned}$$
 
-Hai dòng này cũng tử tế như hai dòng cũ. Cặp số nào cũng nhận được một kết quả. Và bây giờ, hãy nhìn lại tờ phiếu của Oliver.
+Hai dòng này cũng tử tế như hai dòng cũ. Cũng như hai dòng chia bánh mì, chúng cho mỗi cặp số đúng một kết quả, và đó chính là điều ta đã tạm tin ở truyện 11.1. Bây giờ, hãy nhìn lại tờ phiếu của Oliver.
 
 ![Hình 3. Quy tắc bước đôi. Từ nhà 3, hai bước đôi dẫn tới nhà 7. Từ nhà 2, ba bước đôi dẫn tới nhà 8.](figs/03-vi.svg)
 
@@ -53,67 +53,71 @@ Hai dòng này cũng tử tế như hai dòng cũ. Cặp số nào cũng nhận 
 
 Vậy một phép tính làm bằng hai dòng hoàn toàn có thể kén thứ tự. Nếu phép cộng không kén, thì phải có lý do, và lý do phải nằm trong chính hai dòng của nó.
 
-## Ba ngọn đèn
+## Ba dãy đèn
 
-Họ đi tìm lý do bằng những ngọn đèn của Chương 7. Muốn chỉ ra một điều cho mọi số $n$, ta chỉ ra nó cho số $0$, rồi chỉ ra rằng số nào cũng truyền được nó cho số kế tiếp. Lần này cần ba ngọn đèn, thắp lần lượt.
+Họ đi tìm lý do bằng những ngọn đèn của Chương 7. Muốn chỉ ra một điều cho mọi số $n$, ta chỉ ra nó cho số $0$, rồi chỉ ra rằng số nào cũng truyền được nó cho số kế tiếp. Vậy mỗi số $n$ có một ngọn đèn, và các ngọn đèn làm thành một dãy. Lần này cần ba dãy đèn, thắp lần lượt.
 
-**Ngọn đèn thứ nhất: $0+n=n$.** Trông thì giống dòng thứ nhất của bản thiết kế, nhưng không phải. Dòng thứ nhất có số $0$ ở bên phải: không bước, nên ở nguyên chỗ cũ. Ở đây số $0$ nằm bên trái: ta bắt đầu ở nhà đầu phố và đi $n$ bước. Với $n=0$ thì điều này có sẵn, vì $0+0=0$ theo dòng thứ nhất. Và nếu $0+4=4$ thì $0+5=s(0+4)=s(4)=5$. Với số $n$ nào cũng nói được y như vậy: nếu $0+n=n$ thì
+**Dãy đèn thứ nhất: $0+n=n$.** Trông thì giống dòng thứ nhất của phép cộng, nhưng dòng ấy có số $0$ ở bên phải: không bước, nên ở nguyên chỗ cũ. Ở đây số $0$ nằm bên trái: ta bắt đầu ở nhà đầu phố và đi $n$ bước. Với $n=0$ thì điều này có sẵn, vì $0+0=0$ theo dòng thứ nhất. Và nếu $0+4=4$ thì $0+5=s(0+4)=s(4)=5$. Với số $n$ nào cũng nói được y như vậy: nếu $0+n=n$ thì
 
 $$0+s(n)=s(0+n)=s(n).$$
 
-![Hình 4. Những ngọn đèn của 0 + n = n. Ngọn đầu cháy nhờ dòng thứ nhất, và mỗi ngọn thắp ngọn kế tiếp nhờ dòng thứ hai.](figs/04-vi.svg)
+![Hình 4. Dãy đèn của 0 + n = n. Ngọn đầu cháy nhờ dòng thứ nhất, và mỗi ngọn thắp ngọn kế tiếp nhờ dòng thứ hai.](figs/04-vi.svg)
 
-**Ngọn đèn thứ hai: $s(m)+n=s(m+n)$.** Ai bắt đầu xa hơn một nhà thì đến nơi cũng xa hơn một nhà. Hãy so sánh hai hàng của bảng cộng:
+**Dãy đèn thứ hai: $s(m)+n=s(m+n)$.** Ai bắt đầu xa hơn một nhà thì đến nơi cũng xa hơn một nhà. Hãy so sánh hai hàng của bảng cộng:
 
 | $n$ | 0 | 1 | 2 | 3 |
 |---|---:|---:|---:|---:|
 | $3+n$ | 3 | 4 | 5 | 6 |
 | $4+n$ | 4 | 5 | 6 | 7 |
 
-Ở chỗ $n=0$, hàng dưới hơn hàng trên một nhà, vì nó bắt đầu xa hơn một nhà. Mỗi bước, cả hai hàng cùng đi thêm một nhà, nên hàng dưới vẫn hơn một nhà. Chứng minh chỉ có vậy.
+Ở chỗ $n=0$, hàng dưới hơn hàng trên một nhà, vì nó bắt đầu xa hơn một nhà. Mỗi bước, cả hai hàng cùng đi thêm một nhà, nên hàng dưới vẫn hơn một nhà. Viết bằng ký hiệu: giả sử ngọn đèn của số $n$ đang cháy, tức là $s(m)+n=s(m+n)$. Khi đó
 
-**Ngọn đèn thứ ba: $m+n=n+m$.** Trước hết lấy $m=3$. Với $n=0$, ta cần $3+0=0+3$. Vế trái là $3$ theo bản thiết kế, vế phải là $3$ nhờ ngọn đèn thứ nhất. Bây giờ giả sử ngọn đèn của số $n$ đang cháy, tức là $3+n=n+3$. Khi đó
+$$s(m)+s(n)=s(s(m)+n)=s(s(m+n))=s(m+s(n)).$$
+
+Dấu bằng đầu và dấu bằng cuối dùng dòng thứ hai của phép cộng, dấu bằng ở giữa dùng ngọn đèn của $n$. Với $m=3$ và $n=2$ thì đó là $4+3=s(4+2)=s(6)=s(3+3)$. Vậy ngọn đèn của $s(n)$ cũng cháy.
+
+**Dãy đèn thứ ba: $m+n=n+m$.** Trước hết lấy $m=3$. Với $n=0$, ta cần $3+0=0+3$. Vế trái là $3$ theo dòng thứ nhất của phép cộng, vế phải là $3$ nhờ dãy đèn thứ nhất. Bây giờ giả sử ngọn đèn của số $n$ đang cháy, tức là $3+n=n+3$. Khi đó
 
 $$3+s(n)=s(3+n)=s(n+3)=s(n)+3.$$
 
-Dấu bằng đầu là dòng thứ hai của bản thiết kế. Dấu bằng ở giữa là ngọn đèn của $n$. Dấu bằng cuối là ngọn đèn thứ hai. Vậy ngọn đèn của $s(n)$ cũng cháy. Không chỗ nào cần đến con số $3$, và với số $m$ nào thì mấy dòng này cũng dùng được.
+Dấu bằng đầu dùng dòng thứ hai của phép cộng. Dấu bằng ở giữa dùng ngọn đèn của $n$. Dấu bằng cuối dùng dãy đèn thứ hai, đọc từ phải sang trái. Vậy ngọn đèn của $s(n)$ cũng cháy. Không chỗ nào cần đến con số $3$, và với số $m$ nào thì mấy dòng này cũng dùng được.
 
-Còn những bước đôi thì sao? Ở đó ngọn đèn thứ nhất tắt ngay từ bước đầu: theo hai dòng mới, $0\circ1=s(s(0\circ0))=s(s(0))=2$, chứ không phải $1$. Một chứng minh tự chỉ ra chỗ nào nó cần đến bản thiết kế thật, còn chín cặp số của Oliver thì không chỉ ra được.
+Còn những bước đôi thì sao? Ở đó dãy đèn thứ nhất đứt ngay từ đầu: $0\circ0=0$, nhưng theo dòng thứ hai mới thì $0\circ1=s(s(0\circ0))=s(s(0))=2$, chứ không phải $1$. Vậy chứng minh này không dùng được cho dấu $\circ$, và thế mới phải.
 
 ## Đổi chỗ để làm gì
 
-Bác đưa thư của con phố mới cần tính $2+97$. Oliver xin đi bộ giúp bác. Cậu xuất phát từ nhà số $2$. Alice chờ một lát, nhìn tờ phiếu, xoay ngược nó lại, rồi xuất phát từ nhà số $97$.
+Bác đưa thư của con phố mới cần tính $2+97$. Oliver xin đi bộ giúp bác. Cậu xuất phát từ nhà số $2$. Alice chờ một lát, nhìn tờ phiếu, xoay ngược lại, rồi xuất phát từ nhà số $97$.
 
 ::: {.verse}
 **Hai lối đến nhà chín mươi chín**
 
 | Cậu đi từ cửa số hai,
-| Chín mươi bảy bước còn dài lắm thay.
-| Đến nhà mười một, mỏi giày,
-| Cậu ngồi nghỉ, chẳng buồn xoay xở gì.
+| Chín mươi bảy bước còn dài dưới chân.
+| Đến nhà mười một, tần ngần,
+| Cậu ngồi xuống nghỉ, chẳng cần vội chi.
 |
 | Cô quay ngược phiếu rồi đi,
-| Chín mươi bảy ấy, bước thì có hai.
+| Từ nhà chín bảy, bước thì có hai.
 | Cậu nghe cô gọi thật dài:
 | "Tớ đang ở cửa, đợi ai đây mà!"
 |
 | Tổng nào cũng có hai nhà
-| Để mình xuất phát, chọn ra nhà nào.
-| Khôn thì nhìn trước xem sao,
-| Từ nhà số lớn mà vào cho mau.
+| Để mình xuất phát, gần xa khác nhau.
+| Muốn nhanh, hãy ngó trước sau,
+| Từ nhà số lớn, đi mau hơn nhiều.
 :::
 
-Đứa trẻ nào biết đếm tiếp từ số lớn hơn cũng đang dùng ngọn đèn thứ ba. Làm thế được là vì điều ấy đã được chứng minh cho mọi cặp số, kể cả cặp $2$ và $97$.
+Đứa trẻ nào biết đếm tiếp từ số lớn hơn cũng đang dùng dãy đèn thứ ba. Làm thế được là vì điều ấy đã được chứng minh cho mọi cặp số, kể cả cặp $2$ và $97$.
 
 Buổi chiều, kho của bà đốc công có thêm hai món, cả hai đều làm từ phép cộng. **Phép nhân** cũng có hai dòng: $m\cdot0=0$, và $m\cdot s(n)=m\cdot n+m$. Vậy $2\cdot3$ là ba chuyến đi, mỗi chuyến hai bước, nối đuôi nhau từ nhà số $0$.
 
 ![Hình 5. Hai nhân ba: ba chuyến đi, mỗi chuyến hai bước, bắt đầu từ nhà 0. Các số dưới phố là 2 nhân 1, 2 nhân 2 và 2 nhân 3.](figs/05-vi.svg)
 
-Còn **không vượt quá** thì chẳng cần dòng nào. Ta viết $m\le n$ nếu có một chuyến đi dẫn từ $m$ tới $n$, nghĩa là $n=m+k$ với một số $k$ nào đó. Vậy $3\le5$, vì $5=3+2$. Và $3\le3$, vì chuyến đi được phép không có bước nào. Phép nhân cũng không kén thứ tự, và điều này cũng chứng minh được bằng những ngọn đèn. Cuốn cẩm nang làm việc đó ở Mục 11.2, còn ở đây ta tạm tin.
+Còn **không vượt quá**, ở trường gọi là "nhỏ hơn hoặc bằng", thì chẳng cần dòng nào. Ta viết $m\le n$ nếu có một chuyến đi dẫn từ $m$ tới $n$, nghĩa là $n=m+k$ với một số $k$ nào đó. Vậy $3\le5$, vì $5=3+2$. Và $3\le3$, vì chuyến đi được phép không có bước nào. Phép nhân cũng không kén thứ tự, và điều này cũng chứng minh được bằng những ngọn đèn. Cuốn cẩm nang làm việc đó ở Mục 11.2, còn ở đây ta tạm tin.
 
 ## Con đường đã đi
 
-![Hình 6. Cái gì nằm trên cái gì. Việc đổi chỗ nằm trên hai ngọn đèn nhỏ hơn, và chúng nằm trên hai dòng của phép cộng.](figs/06-vi.svg)
+![Hình 6. Cái gì dựa trên cái gì. Việc đổi chỗ dựa trên dãy đèn thứ nhất và thứ hai, còn hai dãy ấy dựa trên hai dòng của phép cộng.](figs/06-vi.svg)
 
 Oliver nhận lại tờ phiếu, lần này có đóng dấu. Cậu vẫn nghĩ về những chuyến đi. Đi tới thì từ nhà nào cũng đi được xa bao nhiêu tùy ý. Cậu đứng ở nhà số $2$ và thử lùi năm bước. Lùi được hai bước, cậu đứng ở nhà số $0$, một chân giơ giữa không trung.
 
@@ -137,7 +141,7 @@ Sau lưng cậu, chú mèo Euclid đang ngồi trước tiệm cá. Trên đĩa 
 
 Cách đọc các ký hiệu: trong một định nghĩa đệ quy, dòng đầu nói về $0$, dòng sau nói về số liền sau. Với $n=0$, dòng sau cho $m+1=s(m+0)=s(m)$, nên từ nay "số liền sau" và "cộng một" là một.
 
-Giản ước được chứng minh bằng ngọn đèn theo $k$. Với $k=0$, ta cần: nếu $0+m=0+n$ thì $m=n$, và đó chính là ngọn đèn thứ nhất. Từ $k$ sang $s(k)$, ngọn đèn thứ hai biến $s(k)+m=s(k)+n$ thành $s(k+m)=s(k+n)$. Không có hai nhà nào chung nhà kế tiếp, nên $k+m=k+n$, và ngọn đèn của $k$ cho $m=n$. Ta sẽ cần điều này ở truyện 11.3.
+Giản ước được chứng minh bằng quy nạp theo $k$, tức là thêm một dãy đèn, mỗi số $k$ một ngọn. Với $k=0$, ta cần: nếu $0+m=0+n$ thì $m=n$, và điều đó có ngay từ dãy đèn thứ nhất. Từ $k$ sang $s(k)$, dãy đèn thứ hai biến $s(k)+m=s(k)+n$ thành $s(k+m)=s(k+n)$. Không có hai nhà nào chung nhà kế tiếp, nên $k+m=k+n$, và ngọn đèn của $k$ cho $m=n$. Ta sẽ cần điều này ở truyện 11.3.
 
 ## Sổ tay của Alice
 
@@ -146,7 +150,7 @@ Giản ước được chứng minh bằng ngọn đèn theo $k$. Với $k=0$, t
 | Phép cộng trong hai dòng | Đi $n$ bước từ nhà $m$ | Dựng phép cộng từ "kế tiếp" |
 | Bảng cộng | Mỗi ô là số kế tiếp của ô bên trái | Điền dần từng tổng |
 | Bước đôi | Một đầu là 7, đầu kia là 8 | Thấy rằng có phép tính kén thứ tự |
-| Số 0 ở bên trái | Chuyến đi từ nhà đầu phố | Ngọn đèn thứ nhất của chứng minh |
+| Số 0 ở bên trái | Chuyến đi từ nhà đầu phố | Dãy đèn thứ nhất của chứng minh |
 | Đổi chỗ | Hai chuyến đi, một cánh cửa | Chọn chuyến ngắn hơn |
 | Phép nhân và "không vượt quá" | Những chuyến đi nối đuôi nhau | Dựng thêm mà không cần vật liệu mới |
 

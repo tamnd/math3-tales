@@ -3,18 +3,18 @@ from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
 from sums import plus, times
 
 TEXT = {
-    'en': dict(start='start', one='one use of the second line', first='the first line', second='second line',
-               planks=[[(160, 380, 'm + n = n + m', 'the third lamp')], [(60, 280, '0 + n = n', 'the first lamp'), (360, 280, 's(m) + n = s(m + n)', 'the second lamp')],
+    'en': dict(start='start at', one='one use of the second line', first='the first line', second='second line',
+               planks=[[(160, 380, 'm + n = n + m', 'the third chain')], [(60, 280, '0 + n = n', 'the first chain'), (360, 280, 's(m) + n = s(m + n)', 'the second chain')],
                        [(60, 380, 'The two lines of plus', 'no step, and one step more'), (460, 180, 'The lamps', 'Chapter 7')], [(60, 380, 'Recursion on the street', 'tale 11.1'), (460, 180, 'Rule 3', 'no other houses')]],
                titles=['A street with two walks: from house 3 two steps, and from house 2 three steps. Both end at house 5', 'The table of the sums for the numbers 0 to 4, with an arrow from each cell to the next one on the right',
                        'Two walks with double steps: from house 3 to 5 and 7, and from house 2 to 4, 6 and 8', 'A row of lamps with the numbers 0 to 4. The first burns by the first line, and each one lights the next',
-                       'Three walks of two steps on the street, from 0 to 2, from 2 to 4 and from 4 to 6', 'Planks: the swap lies on two lamps, these lie on the two lines of plus and on the lamps of Chapter 7']),
-    'vi': dict(start='xuất phát', one='một lần dùng dòng thứ hai', first='dòng thứ nhất', second='dòng thứ hai',
-               planks=[[(160, 380, 'm + n = n + m', 'ngọn đèn thứ ba')], [(60, 280, '0 + n = n', 'ngọn đèn thứ nhất'), (360, 280, 's(m) + n = s(m + n)', 'ngọn đèn thứ hai')],
-                       [(60, 380, 'Hai dòng của phép cộng', 'không bước, và bước thêm một bước'), (460, 180, 'Những ngọn đèn', 'Chương 7')], [(60, 380, 'Định nghĩa đệ quy trên con phố', 'truyện 11.1'), (460, 180, 'Quy tắc 3', 'không còn nhà nào khác')]],
+                       'Three walks of two steps on the street, from 0 to 2, from 2 to 4 and from 4 to 6', 'Planks: the swap lies on two chains, these lie on the two lines of plus and on the lamps of Chapter 7']),
+    'vi': dict(start='xuất phát từ', one='một lần dùng dòng thứ hai', first='dòng thứ nhất', second='dòng thứ hai',
+               planks=[[(160, 380, 'm + n = n + m', 'dãy đèn thứ ba')], [(60, 280, '0 + n = n', 'dãy đèn thứ nhất'), (360, 280, 's(m) + n = s(m + n)', 'dãy đèn thứ hai')],
+                       [(60, 380, 'Hai dòng của phép cộng', 'đứng yên, và đi thêm một bước'), (460, 180, 'Những ngọn đèn', 'Chương 7')], [(60, 380, 'Định nghĩa đệ quy trên con phố', 'truyện 11.1'), (460, 180, 'Quy tắc 3', 'không còn nhà nào khác')]],
                titles=['Một con phố với hai chuyến đi: từ nhà 3 đi hai bước, từ nhà 2 đi ba bước. Cả hai dừng ở nhà 5', 'Bảng cộng của các số từ 0 đến 4, có mũi tên từ mỗi ô sang ô bên phải',
                        'Hai chuyến đi bước đôi: từ nhà 3 tới 5 rồi 7, và từ nhà 2 tới 4, 6 rồi 8', 'Một hàng đèn mang số từ 0 đến 4. Ngọn đầu cháy nhờ dòng thứ nhất, và ngọn nào cũng thắp ngọn kế tiếp',
-                       'Ba chuyến đi hai bước trên phố, từ 0 tới 2, từ 2 tới 4 và từ 4 tới 6', 'Những tấm ván: việc đổi chỗ nằm trên hai ngọn đèn, và chúng nằm trên hai dòng của phép cộng và những ngọn đèn của Chương 7']),
+                       'Ba chuyến đi hai bước trên phố, từ 0 tới 2, từ 2 tới 4 và từ 4 tới 6', 'Những tấm ván: việc đổi chỗ dựa trên hai dãy đèn, và chúng dựa trên hai dòng của phép cộng và những ngọn đèn của Chương 7']),
 }
 
 
@@ -57,7 +57,7 @@ def sums_table(t, num):
         s.text(x0 - 22, y0 + n * (h + 12) + 25, n, at='end', bold=True)
         for m in range(5):
             x, y, path = x0 + n * (w + 26), y0 + m * (h + 12), m == 3 and n <= 2
-            s.cell(x, y, w, h, plus(m, n), ORANGE if path else BLUE, .4 if path else .3 if n == 0 else .08, bold=path)
+            s.cell(x, y, w, h, plus(m, n), ORANGE if path and n else BLUE, .4 if path and n else .3 if n == 0 else .08, bold=path)
             if n < 4:
                 s.arrow(x + w + 4, y + h / 2, x + w + 22, y + h / 2, INK if path and n < 2 else GREY, 2, head=8)
     s.rect(x0, 332, 18, 18, BLUE, r=3, opacity=.3)

@@ -28,7 +28,8 @@ if __name__ == '__main__':
     assert ring(0, 0) == 0 and ring(0, 1) == 2
     assert all(plus(0, n) == n and plus(s(3), n) == s(plus(3, n)) for n in range(12))
     assert [plus(3, n) for n in range(4)] == [3, 4, 5, 6] and [plus(4, n) for n in range(4)] == [4, 5, 6, 7]
-    assert plus(2, 97) == plus(97, 2) == 99 and 11 - 2 == 9
+    assert plus(2, 97) == plus(97, 2) == 99 and 11 - 2 == 9 and 99 - 11 == 88
+    assert plus(4, 3) == s(plus(4, 2)) == s(s(plus(3, 2))) == s(plus(3, 3)) == 7
     assert [times(2, n) for n in range(4)] == [0, 2, 4, 6] and all(times(m, n) == m * n for m in range(9) for n in range(9))
     assert star(3, 2) == 2 and star(2, 3) == 3 and all(times(0, n) == 0 for n in range(9))
     print('ok')
