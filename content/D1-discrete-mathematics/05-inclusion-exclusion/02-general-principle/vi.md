@@ -1,244 +1,180 @@
 ---
 title: Bớt đi, trả lại, rồi lại bớt
+form: 2
+quote: "Số thư lành lặn của tôi còn thua cả con số 0, và tôi chẳng biết xếp chúng lên giá nào."
+by: "Bác phân thư ca đêm, về dòng thứ hai của một phép tính"
 ---
 
-::: sofar
-**Chuyện đã qua.** Trong bóng tối, người gác đêm đã nhét một trăm sáu mươi lá thư vào phong bì, và chẳng ai biết lá nào nằm ở đâu. Chưa điền xong *Tờ khai sự cố* thì không được mở phong bì nào. Hôm Chủ nhật có 140 lá bị hư: bị ướt, bị rách, hoặc bị bồ câu giẫm lên. Con số ấy đã nằm trong tờ khai, viết bằng mực. Đến tối còn hai mươi lá lành, và một chú chim non ngồi trên đống thư ấy khám phá ra cái mỏ của mình.
+Trong phòng phân thư có âm một trăm linh một lá thư lành lặn. Bác phân thư ca đêm đọc con số ấy hai lần rồi bỏ mũ xuống. Ba mươi năm nay bác đã làm mất ba lá thư và một chiếc găng tay, nhưng mất nhiều hơn số mình có thì chưa bao giờ.
+
+Mọi chuyện bắt đầu từ mấy con tem. Bưu điện trung tâm muốn tính cả thư mất tem vào thư hỏng, và có $36$ lá như thế. Vậy là bây giờ có bốn danh sách: ướt, rách, có dấu chân, mất tem. Với hai danh sách và ba danh sách thì cả phòng đã biết phải làm gì. Lấy $175$ lá thư làm gốc rồi bớt các danh sách đi:
+
+$$175-(102+88+50+36)=175-276=-101$$
+
+"Rồi sẽ qua thôi ạ," Alice nói. "Có những lá mình đã bớt hai lần, ba lần rồi. Bây giờ thì mình trả lại."
+
+Họ so bốn danh sách theo từng cặp. Bốn danh sách có sáu cặp: danh sách thứ nhất ghép được với ba danh sách kia, danh sách thứ hai thêm hai cặp, danh sách thứ ba thêm một cặp với danh sách cuối. Sáu cặp có chung $184$ lá, và $-101+184=83$. Lần này lại thừa, vì lá nào nằm trong ba danh sách thì đã được trả quá tay. Thế là họ bớt những lá có mặt trong ba danh sách một lúc, rồi sau cùng trả lại những lá có mặt trong cả bốn.
+
+![Hình 1. Sợi dây trên bếp lò lại kín chỗ. Lần này treo trên đó là các danh sách, mỗi nhóm lỗi một tờ.](figs/01-vi.svg)
+
+## Mười sáu danh sách
+
+Một danh sách có tiêu đề như "ướt, mất tem" ghi mọi lá thư vừa ướt vừa mất tem. Tiêu đề không hề nói rằng lá thư ấy không còn lỗi nào khác. Một lá vừa ướt vừa rách lại mất tem cũng có tên ở đây. Danh sách chỉ đòi vài lỗi nhất định, còn về những lỗi khác thì im lặng.
+
+Danh sách đầu tiên không có tiêu đề. Danh sách ấy chẳng đòi gì cả, nên đủ $175$ lá thư đều có tên. Đây là cả sợi dây:
+
+| Tiêu đề có | Số danh sách | Số thư trên đó, cộng lại | Dấu | Kết quả đến lúc này |
+|---|---:|---|---:|---:|
+| Không lỗi nào | 1 | $175$ | $+$ | 175 |
+| Một lỗi | 4 | $102+88+50+36=276$ | $-$ | −101 |
+| Hai lỗi | 6 | $60+32+25+28+23+16=184$ | $+$ | 83 |
+| Ba lỗi | 4 | $20+18+12+10=60$ | $-$ | 23 |
+| Bốn lỗi | 1 | $8$ | $+$ | 31 |
+
+Hàng cuối nói rằng có $31$ lá lành lặn. Nhưng cái bảng này cứ như ngồi không yên. Mới $175$ đã tụt xuống dưới $0$, rồi $83$, rồi $23$, rồi dừng lại, và ta được mời tin vào đúng con số ở chỗ dừng tình cờ ấy.
+
+![Hình 2. Kết quả đung đưa qua lại. Sau danh sách cuối cùng, kết quả đứng yên ở 31.](figs/02-vi.svg)
+
+Hai danh sách thì đúng, ba danh sách cũng đúng. Đó là một quy luật nhìn thấy, mà nhìn thấy thì chưa phải là lý do. Biết đâu với bốn danh sách, một lá thư xui xẻo nào đó bị đếm hai lần, một lá khác không được đếm lần nào, và hai chỗ sai che cho nhau. Là bạn thì bạn làm gì để chắc chắn?
+
+## Một lá thư đi dọc sợi dây
+
+Alice làm như người ta vẫn làm trước một đám đông ồn ào. Cô thôi nhìn đám đông và hỏi chuyện một người.
+
+Cô chọn lá thư số $71$. Lá này ướt, có dấu chân, lại mất tem, nhưng không rách. Ta viết $A$ cho ướt, $B$ cho rách, $C$ cho dấu chân, $D$ cho mất tem. Lá số $71$ có tên trong bao nhiêu danh sách trên dây?
+
+Danh sách nào chỉ đòi những lỗi mà lá này mang thì có tên lá này. Danh sách nào có $B$ trong tiêu đề thì không. Vậy lá số $71$ có mặt ở danh sách không tiêu đề, ở $A$, $C$ và $D$, ở $AC$, $AD$ và $CD$, và ở $ACD$. Đó là tám danh sách, cộng theo dấu thì được
+
+$$1-3+3-1=0$$
+
+Lá thư vào phép tính bốn lần với dấu cộng và ra khỏi đó bốn lần với dấu trừ. Tính xong xuôi thì coi như chưa hề được đếm. Và phải thế mới đúng, vì ta đang đếm thư lành lặn, mà lá số $71$ thì chẳng lành lặn chút nào.
+
+![Hình 3. Mười sáu danh sách. Lá thư số 71 có các lỗi A, C và D, nên có tên trong tám danh sách, bốn mang dấu cộng, bốn mang dấu trừ.](figs/03-vi.svg)
+
+Thư có số lỗi khác thì sao? Lá có hai lỗi nằm trong $1$ danh sách không tiêu đề, $2$ danh sách một lỗi và $1$ danh sách đủ hai lỗi. Lá có bốn lỗi nằm trong cả mười sáu danh sách. Các con số này là người quen cũ ở Chương 3, chính là các hàng của tam giác Pascal, vì một tiêu đề hai lỗi trong bốn lỗi là một cách chọn hai thứ từ bốn thứ.
+
+| Số lỗi của lá thư | Số danh sách có tên lá này | Tính theo dấu | Cộng lại |
+|---:|---:|---|---:|
+| 0 | 1 | $1$ | 1 |
+| 1 | 2 | $1-1$ | 0 |
+| 2 | 4 | $1-2+1$ | 0 |
+| 3 | 8 | $1-3+3-1$ | 0 |
+| 4 | 16 | $1-4+6-4+1$ | 0 |
+
+Hàng nào cũng ra $0$, trừ hàng đầu. Với bốn lỗi, bảng này đã là một chứng minh, vì lá thư nào cũng có hàng của mình trong đó. Nhưng bưu điện trung tâm thừa sức nghĩ ra lỗi thứ năm, rồi lỗi thứ sáu. Ta muốn biết vì sao phần cộng và phần trừ luôn bằng nhau.
+
+## Điệu nhảy
+
+Bác phân thư gỡ tám danh sách của lá số $71$ xuống và đặt lên bàn. Tính bác thích đồ vật nằm thành đôi. Bác đặt tờ không tiêu đề cạnh $A$, đặt $C$ cạnh $AC$, $D$ cạnh $AD$, và $CD$ cạnh $ACD$. Không thừa tờ nào.
+
+![Hình 4. Tám danh sách của lá thư số 71, xếp thành từng đôi. Hai tờ trong một đôi chỉ khác nhau lỗi A, nên một tờ mang dấu cộng, tờ kia mang dấu trừ.](figs/04-vi.svg)
+
+Bạn nhìn thử một đôi bất kỳ. Tiêu đề thứ hai là tiêu đề thứ nhất thêm chữ "ướt". Ngoài ra không khác gì. Tờ này hơn tờ kia đúng một lỗi, nên nếu một tờ có số lỗi chẵn thì tờ kia có số lỗi lẻ, và hai dấu trái nhau. Trong phép tính, mỗi đôi góp $1-1=0$.
+
+Bây giờ mới đến câu hỏi chính: với lá thư hỏng nào cũng làm được như thế chăng? Lấy một lá thư có bao nhiêu lỗi cũng được, miễn là ít nhất một, rồi chọn ra một trong các lỗi ấy. Ta gọi đó là lỗi dẫn nhảy. Mỗi danh sách có tên lá thư này hoặc đòi lỗi dẫn nhảy, hoặc không đòi. Nếu không đòi, hãy viết thêm lỗi dẫn nhảy vào tiêu đề. Lá thư có lỗi ấy, nên cũng có tên trong danh sách mới. Nếu có đòi, hãy gạch lỗi ấy đi. Lá thư vẫn còn tên, vì giờ danh sách đòi ít hơn trước. Vậy danh sách nào cũng có bạn nhảy, hai tờ là bạn nhảy của nhau, và không tờ nào phải đứng ngoài. Mỗi đôi góp $0$, nên cuối cùng lá thư được đếm $0$ lần, dù mang một lỗi hay năm mươi lỗi.
+
+Còn lá thư không có lỗi nào? Oliver thử với lá số $12$. Lá này đi qua trận bão mà chẳng hề hấn gì, chỉ hơi có vẻ ngạc nhiên. Cậu không bắt đầu được. Chẳng có lỗi nào để dẫn nhảy. Lá số $12$ chỉ có tên trong một danh sách, tờ không tiêu đề, và tờ ấy mang dấu cộng. Nhân tiện, Euclid đã ngủ trên chính tờ ấy suốt một tiếng đồng hồ. Vậy mỗi lá thư lành lặn được đếm một lần.
+
+Toàn bộ bí mật chỉ có thế. Mỗi lá thư hỏng tính $0$ lần, mỗi lá lành lặn tính một lần, nên kết quả chính là số thư lành lặn. Có $31$ lá, và ta không cần phải tin nữa.
+
+::: {.verse}
+**Điệu nhảy trên dây**
+
+| Trên dây từng cặp cùng nhau,
+| Bên thì dấu cộng, bên sau dấu trừ.
+| Khác nhau một lỗi, lắc lư,
+| Cộng vào thành số không như chưa từng.
+| Riêng thư lành lặn ngập ngừng,
+| Không mang một lỗi để cùng kết đôi.
+| Nhạc tan, từng cặp đi rồi,
+| Thư lành còn lại, đếm thôi, một lần.
 :::
 
-Với một kẻ mới ba ngày tuổi, cái mỏ là một khám phá lớn. Có thể cắm nó vào các thứ. Có thể rút nó ra, và thế là ở đó có một cái lỗ mà trước kia chưa có, lại là cái lỗ của chính mình.
+## Quy tắc và cái giá của nó
 
-Đến sáng thứ Hai, chú chim non đã làm được ba mươi sáu cái lỗ. Nó rất công bằng. Nó không chỉ chọn những lá lành, mà mổ cả những lá ướt lẫn những lá rách, lần nào cũng đúng góc dán tem. Giờ thì nó ngủ trong cái mũ lưỡi trai của ông trưởng bưu điện Gurrisk.
+Một nhóm lỗi là một tập hợp, ta gọi là $J$. Số lỗi trong nhóm là $\lvert J\rvert$. Gọi $A_J$ là tập hợp mọi thứ có ít nhất các lỗi trong $J$. Nếu $J$ là tập rỗng, viết là $\varnothing$, thì chẳng đòi gì cả, và $A_\varnothing$ gồm tất cả mọi thứ. Khi đó số những thứ không có lỗi nào là
 
-"Tờ khai," Gurrisk nói. Ông cầm nó giơ ra thật xa. "Một trăm bốn mươi. Bằng mực."
+$$\sum_J(-1)^{\lvert J\rvert}\,\lvert A_J\rvert$$
 
-"Nó mổ mất mấy lá lành ạ?" Alice hỏi.
+Dấu $\sum$ nghĩa là "cộng hết lại", ở đây là cộng qua mọi nhóm lỗi $J$. Thừa số $(-1)^{\lvert J\rvert}$ chính là dấu cộng hay dấu trừ: bằng $1$ khi $\lvert J\rvert$ chẵn và bằng $-1$ khi $\lvert J\rvert$ lẻ. Thường thì ta gom các danh sách có cùng số lỗi, viết $S_1$ cho tổng của mọi danh sách một lỗi, $S_2$ cho tổng của mọi danh sách hai lỗi, và cứ thế. Nếu có tất cả $N$ thứ thì
 
-Họ đi xem. Bốn lá.
+$$\text{không lỗi}=N-S_1+S_2-S_3+S_4-\cdots$$
 
-"Thế thì nhanh thôi," Oliver nói. "Thêm bốn lá hư. Cháu ghim bốn mẩu." Cậu ghim. "Một trăm bốn mươi bốn. Ba mươi hai lá kia có mẩu giấy rồi, một mẩu là đủ." Cậu cầm cây bút tốt, sửa số 0 thành số 4, và gần như không ai nhận ra. Lúc nãy cậu còn năm mươi mẩu, giờ còn bốn mươi sáu, mà chưa đến chín giờ. Oliver thấy ngày thứ Hai nào cũng nên như thế.
+Đó là **nguyên lý bao hàm và loại trừ**. Ở mục 5.1 ta đếm thư hỏng, ở đây ta đếm thư lành lặn. Vẫn là một quy tắc, vì thư hỏng là phần còn lại: $175-31=144$, và đó chính là $S_1-S_2+S_3-S_4$.
 
-Giáo sư Abel xoay tờ khai lại và đặt ngón tay lên câu hỏi thứ hai. *Hư những gì? Hãy chỉ ra vì sao các con số ấy dẫn tới con số ở câu 1.*
+Quy tắc này trả lời một câu hỏi, "bao nhiêu thứ không có lỗi nào", và nhờ thế cả câu "bao nhiêu thứ có ít nhất một lỗi". Rất dễ lỡ miệng hỏi sang một câu khác. Oliver lấy hai tổng đầu, $276-184=92$, rồi tuyên bố có $92$ lá mang đúng một lỗi. Nhưng một lá có hai lỗi được tính hai lần trong $276$ và một lần trong $184$, nên vẫn còn nằm lại trong số $92$. Thật ra chỉ có $56$ lá mang đúng một lỗi.
 
-"Bây giờ có bốn kiểu hư," ông nói. "Chúng dẫn tới con số nào?"
+![Hình 5. Vẫn 175 lá thư ấy, xếp theo số lỗi. "Không lỗi nào", "ít nhất một" và "đúng một" là ba câu hỏi khác nhau.](figs/05-vi.svg)
 
-## Mười lăm danh sách
+Quy tắc cũng có cái giá của nó. Mỗi lỗi có thể có hoặc không có trong tiêu đề, nên cứ thêm một lỗi thì số danh sách tăng lên hai lần. Bốn lỗi cần $16$ danh sách, năm lỗi cần $32$, mười lỗi cần $1024$. Sợi dây sẽ phải chăng hai vòng quanh bến cảng.
 
-Tòa thị chính cử người sang giúp, và người giúp leo lên cầu thang, mang theo cả ghế riêng. Đó là ông thư ký hàng, người to ngang, và bà thư ký cột, người cao. Hai người ngồi chung một bàn đã mười một năm, và trong từng ấy thời gian họ mới đồng ý với nhau được một điều, đó là một tổng số.
+## Khi các danh sách giống hệt nhau
 
-"Hư thì phải có danh sách," ông thư ký hàng nói.
+Có khi chẳng ai phải viết danh sách nào. Bưu kiện trong phòng phân thư mang số có năm chữ số, từ $00000$ đến $99999$. Có lần bác phân thư tự hỏi bao nhiêu số trong đó có đủ mặt chữ số $1$, chữ số $2$ và chữ số $3$.
 
-"Danh sách thì phải treo trên tường," bà thư ký cột nói.
+Gặp bài nào thuộc loại này cũng nên hỏi ba câu. Tất cả gồm những gì? Ở đây là $100\,000$ con số. Lỗi cần tránh là gì? Chỗ này phải cẩn thận: lỗi là thiếu một chữ số. Thiếu $1$ là một lỗi, thiếu $2$ là lỗi khác, thiếu $3$ là lỗi thứ ba. Và ta có đếm được những thứ mang vài lỗi cho trước không? Khi thiếu chữ số $1$, mỗi vị trí trong năm vị trí nhận một trong $9$ chữ số, nên có $9^5=59\,049$ số. Thiếu $2$ hay thiếu $3$ cũng vậy. Thiếu hai chữ số thì có $8^5=32\,768$ số, thiếu cả ba thì có $7^5=16\,807$ số. Vậy $S_1$ là ba số bằng nhau, $S_2$ cũng là ba số bằng nhau:
 
-Đến mười một giờ thì chúng treo đủ. Đầu tiên là bốn tờ, mỗi kiểu hư một tờ. Rồi sáu tờ, mỗi cặp hai kiểu hư một tờ, vì một lá thư có thể vừa ướt vừa rách, hoặc vừa ướt vừa bị mổ, và cứ thế. Rồi bốn tờ cho từng bộ ba, và cuối cùng một tờ riêng cho những lá bị đủ thứ. Bốn, sáu, bốn, một. Cả thảy mười lăm danh sách, tờ nào cũng ghi nó có bao nhiêu lá thư.
+$$\begin{aligned}&100\,000-3\cdot59\,049+3\cdot32\,768-16\,807\\&=100\,000-177\,147+98\,304-16\,807=4350\end{aligned}$$
 
-| số kiểu hư | các danh sách | cộng lại |
-| --- | --- | --- |
-| một | ướt 102 · rách 88 · chân 50 · mổ 36 | **276** |
-| hai | ướt, rách 60 · ướt, chân 32 · rách, chân 28 · ướt, mổ 25 · rách, mổ 23 · chân, mổ 16 | **184** |
-| ba | ướt, rách, chân 20 · ướt, rách, mổ 18 · ướt, chân, mổ 12 · rách, chân, mổ 10 | **60** |
-| bốn | đủ cả 8 | **8** |
+Có tin được không? Ta hỏi thử câu ấy với các số có ba chữ số, vì ở đó ta đã biết đáp số. Một số có ba chữ số mà đủ mặt $1$, $2$ và $3$ thì không còn chỗ cho chữ số nào khác, nên chỉ có $123$, $132$, $213$, $231$, $312$ và $321$. Còn quy tắc cho $1000-3\cdot729+3\cdot512-343=6$.
 
-"Cháu biết làm rồi," Oliver nói. "Hôm qua vừa làm xong. Mỗi danh sách một kiểu hư thì ghim một mẩu. Mỗi cặp gỡ một mẩu. Mỗi bộ ba trả lại một mẩu. Thế là lá nào cũng có đúng một."
+![Hình 6. Các số có ba chữ số. Bốn thanh là bốn phần của phép tính, và còn lại sáu số.](figs/06-vi.svg)
 
-Ông thư ký hàng ghi. "Hai trăm bảy mươi sáu," ông nói. "Bớt một trăm tám mươi tư, còn chín mươi hai. Thêm sáu mươi là một trăm năm mươi hai."
+## Con đường đã đi
 
-"Một trăm bốn mươi bốn chứ ạ," Alice nói.
+![Hình 7. Con đường đến lý do. Phép tính nói về cả đám đông, còn lý do thì nói về một lá thư.](figs/07-vi.svg)
 
-"Một trăm năm mươi hai," ông thư ký hàng nói, và xoay tờ giấy cho cô xem.
+Đêm đã khuya. Chiếc đồng hồ trên cửa, đung đưa suốt buổi tối mà chẳng được ai khen lấy một câu, hắng giọng:
 
-"Mà có mười sáu lá lành," bà thư ký cột nói. "Thành ra một trăm sáu mươi tám lá thư. Ở đây chỉ có một trăm sáu mươi." Bà nhìn xuống sàn, nhìn gầm bàn, rồi nhìn Oliver. "Thiếu tám lá."
+::: {.verse}
+**Chiếc đồng hồ trên cửa**
 
-Thế là họ đi tìm tám lá thư. Họ xê cái giá. Họ xê mấy bao ngô. Ông thư ký hàng nằm bẹp xuống, thò tay vào khe sau bức tường đến tận vai, và ở đó ông tìm được một cái thìa. Sau ba khắc đồng hồ, bưu điện bồ câu sạch hơn bao nhiêu năm nay, có thêm một cái thìa, và chẳng thêm lá thư nào.
+| Đồng hồ tích tắc nhỏ to:
+| "Lúc thừa lúc thiếu, chớ lo, cứ chờ.
+| Hỏi từng lá một, bất ngờ,
+| Lá nào có lỗi, hai bờ bằng nhau.
+| Cộng, trừ xóa sạch còn đâu,
+| Lá lành một dấu cộng đầu, đếm thôi."
+:::
 
-## Tám lá thư
-
-Alice thì không tìm gì cả. Cô ngồi trên sàn, trên đầu gối là một lá thư. Đó là lá thư khổ nhất hôm qua, vừa ướt vừa rách vừa bị giẫm, và qua một đêm nó còn khổ hơn.
-
-"Không phải thiếu tám lá đâu ạ," cô nói. "Lá này có những hai mẩu."
-
-Cô đã cầm nó đi từ danh sách này sang danh sách khác. Nó có tên trong cả bốn tờ ở hàng đầu, nên được bốn mẩu. Nó có tên trong cả sáu tờ của các cặp, nên mất sáu mẩu. "Giờ nó còn thiếu hai mẩu nữa mới bằng không," Alice nói. "Rồi nó có tên trong cả bốn tờ của các bộ ba, nên được trả lại bốn. Bốn bớt sáu thêm bốn là hai." Cô lật lá thư lại. "Có mấy lá bị đủ thứ ạ?"
-
-Mọi người nhìn tờ giấy cuối cùng trên tường. Trên đó ghi số 8.
-
-"Hôm qua các bộ ba là hàng cuối," Oliver nói chầm chậm. "Nên trả lại xong là đúng. Nhưng bây giờ sau các bộ ba còn một hàng nữa. Cháu trả lại quá tay rồi, phải bớt đi lần nữa."
-
-"Một trăm năm mươi hai bớt tám," bà thư ký cột nói. Bà nói với ông thư ký hàng, rất khẽ, và đó là một tổng số. "Một trăm bốn mươi bốn."
-
-![Hình 1. Mười lăm danh sách trên tường. Có tên trong mỗi tờ ở hàng một và hàng ba thì lá thư được một mẩu giấy. Có tên trong mỗi tờ ở hàng hai và hàng bốn thì nó mất một mẩu. Giọt nước là ướt, tờ giấy nham nhở là rách, bàn chân là bị giẫm, cái mỏ là bị mổ.](figs/2-wall.svg)
-
-"Khoan đã," Gurrisk nói. Trong mũ của ông có gì vừa cựa quậy. "Nhỡ nó khám phá ra nó còn làm được gì nữa thì sao?"
-
-Mọi người nhìn chú chim non. Nó đã thức dậy và đang nghĩ.
-
-Vậy thử có kiểu hư thứ năm. Bạn hãy lấy một lá thư bị cả năm kiểu. Nó có tên trong bao nhiêu danh sách, và nếu cứ thêm, bớt, thêm, bớt, thêm như thế thì nó còn lại mấy mẩu giấy?
-
-## Ai được làm trước
-
-Họ tìm ra bằng hai cách, và một trong hai cách ấy rất ồn.
-
-Hai vị thư ký muốn làm thử tận tay. Thay cho mẩu giấy, họ lấy ngô trong bao của bồ câu, mỗi hạt thay một mẩu, để khỏi ai phải viết. Bầy bồ câu nhích lại gần.
-
-"Tôi thêm," ông thư ký hàng nói. "Cho các tờ một kiểu hư và các tờ ba kiểu. Còn bà bớt, cho các tờ hai kiểu và tờ bốn kiểu. Nhưng tôi làm trước."
-
-"Tôi làm trước," bà thư ký cột nói. "Phần tôi ít hơn, làm cho xong."
-
-"Lá thư không có hạt nào thì bà bớt làm sao được!"
-
-"Thì tôi ghi sổ. Lá thư nợ tôi một hạt."
-
-Và bà bắt đầu. Khi bà đi hết một lượt, chẳng lá thư nào có hạt ngô nào, và cả đám nợ bà một trăm chín mươi hai hạt. Riêng lá trên đầu gối Alice nợ bảy. Gurrisk không dám nhìn. Rồi ông thư ký hàng xách bao ngô đi. Ông thêm, thêm mãi, đầu tiên hai trăm bảy mươi sáu hạt, rồi sáu mươi hạt, và nợ nần được trả hết món này đến món khác. Cuối cùng ông đứng đó tay không, mà lúc đầu ông cứ đinh ninh là mình sẽ đúng.
-
-Họ đếm. Trên mỗi lá thư hư có đúng một hạt ngô. Những lá lành không có hạt nào và cũng chẳng nợ ai. Sau đó thì không đếm lại được nữa, vì bầy bồ câu chỉ chờ có thế.
-
-"Ra như nhau," bà thư ký cột nói.
-
-"Ừ," ông thư ký hàng nói. Đó là lần thứ hai trong mười một năm.
-
-![Hình 2. Lá thư bị cả bốn kiểu hư. Ông thư ký hàng cho nó tám, bà thư ký cột lấy của nó bảy. Ai làm trước cũng vậy.](figs/2-clerks.svg)
-
-Alice làm cách kia, trên giấy, và chẳng ai nghe thấy gì. Cô không lấy hết đống thư. Cô lấy một lá thôi, cho nó một kiểu hư, rồi hai, rồi cứ thế, và ghi ra mỗi hàng có bao nhiêu danh sách mang tên nó.
-
-| số kiểu hư | thêm, bớt, thêm, bớt, thêm | còn |
-| --- | --- | --- |
-| 1 | 1 | 1 |
-| 2 | 2 − 1 | 1 |
-| 3 | 3 − 3 + 1 | 1 |
-| 4 | 4 − 6 + 4 − 1 | 1 |
-| 5 | 5 − 10 + 10 − 5 + 1 | 1 |
-
-"Năm kiểu hư thì có ba mươi mốt danh sách," cô nói, "mười sáu tờ thêm và mười lăm tờ bớt. Lúc nào cũng còn một. Nhưng em không hiểu vì sao. Em đâu thể kẻ bảng mãi cho đến khi mọi thứ trên đời đều hư."
-
-## Cái tách không có đĩa
-
-Đến trưa ai cũng được uống trà. Gurrisk có sáu cái tách và năm cái đĩa lót, vì cái đĩa thứ sáu là bồn tắm của bồ câu. Uống xong, Oliver rửa, như mọi khi. Cậu xếp lên giá, tách với đĩa, tách với đĩa, và cuối cùng còn một cái tách đứng một mình.
-
-"Tách nhiều hơn đĩa một cái," Oliver nói. Cậu không hề đếm. Cậu cũng chẳng biết có bao nhiêu cái, vì cả Edmund cũng vừa lên và uống ké của ai đó. Cậu nhìn cái tách, rồi nhìn lên tường. Nước chảy ngược vào ống tay áo.
-
-"Cho cháu xin lá thư khổ nhất," cậu nói.
-
-Cậu cầm nó đứng trước mười lăm danh sách, đặt một ngón tay lên một tờ ở hàng đầu. "*Rách*," cậu đọc. "Tờ này bác ấy thêm một mẩu." Cậu đặt một ngón của tay kia lên một tờ ở hàng hai. "*Rách, và ướt nữa*. Tờ này bà ấy bớt một mẩu. Hai tờ này là tách với đĩa. Đi với nhau thì thành chẳng có gì."
-
-"*Chân*," Alice nói, cô đã đứng ngay bên cạnh. "Với *chân và ướt*."
-
-"*Rách và mổ*, bớt. Còn *rách, mổ và ướt*, thêm. Trên tờ giấy ghi gì cũng được! Nếu chưa có chữ *ướt* thì anh viết thêm chữ *ướt* vào, thế là ra bạn của nó. Còn nếu có chữ *ướt* rồi thì anh gạch đi, thế là quay lại tờ cũ. Tờ này bao giờ cũng dài hơn tờ kia một chữ. Nên một tờ thêm thì tờ kia bớt."
-
-Tay cậu còn ướt, và cậu gỡ các tờ giấy trên tường xuống, từng đôi một, chồng lên nhau trên bàn. Được bảy đôi. Giấy thì chẳng khá lên chút nào. Trên tường còn đúng một tờ.
-
-"*Ướt*," Alice đọc. "Nếu gạch chữ ấy đi..."
-
-"...thì chẳng còn chữ nào," Oliver nói, "mà ta đâu có danh sách trống. Nó là cái tách." Cậu mừng quá, đặt luôn lá thư vào chậu rửa, mà với lá thư ấy thì cũng chẳng khác gì mấy. "Còn đúng một mẩu. Năm kiểu hư cũng còn một, một trăm kiểu cũng còn một. Lá nào không ướt thì anh lấy chữ *rách* mà làm. Chỉ cần có một kiểu hư là làm được."
-
-"Thế nó chẳng hư gì cả thì sao?" ông thư ký hàng hỏi.
-
-"Thì nó không có tên trong danh sách nào. Chẳng ai cho nó gì, cũng chẳng ai lấy của nó gì."
-
-![Hình 3. Bảy đôi danh sách. Trong mỗi đôi, một tờ thiếu giọt nước của chữ "ướt", một tờ thêm và một tờ bớt. Riêng tờ "ướt" không có bạn.](figs/2-pairs.svg)
-
-"Cái đó," giáo sư Abel nói, "gọi là nguyên lý bao hàm và loại trừ. Lấy vào, bỏ ra, rồi lại lấy vào." Ông lau khô cái tách không có đĩa rồi lơ đãng bỏ vào túi áo khoác.
-
-Dưới câu hỏi thứ hai của tờ khai, họ viết:
-
-$$276 - 184 + 60 - 8 = 144$$
-
-Hai vị thư ký ký tên, một người bên trái, một người bên phải. Ai cũng thấy bên mình đẹp hơn.
+Bản báo cáo thứ ba được gửi đi. Đến đêm hôm sau, thư của chuyến kế tiếp đã khô, nhưng trời ẩm làm keo trên phong bì bong ra hết. Bác phân thư đang có mười lá thư ở bên này bàn, mười chiếc phong bì trống ở bên kia bàn, thì đèn tắt. Bác vẫn cứ bỏ từng lá thư vào từng phong bì. Khả năng để không lá nào vào đúng chỗ là bao nhiêu?
 
 ## Bí mật toán học
 
-Bạn có $n$ tập hợp hữu hạn $A_1, \dots, A_n$, mỗi kiểu hư một tập. Với mỗi cách chọn vài tập trong số đó, danh sách tương ứng gồm những phần tử nằm trong tất cả các tập đã chọn. Cộng số phần tử của các danh sách một tập, bớt các danh sách hai tập, thêm các danh sách ba tập, và cứ thế. Kết quả là số phần tử của hợp:
+> Có $N$ thứ, mỗi thứ có thể mang vài lỗi trong số $n$ lỗi. Với một nhóm lỗi $J$, $A_J$ là tập hợp những thứ có **ít nhất** các lỗi trong $J$, còn $A_\varnothing$ là tập hợp tất cả mọi thứ.
+>
+> **Nguyên lý bao hàm và loại trừ:** số những thứ không có lỗi nào là $\displaystyle\sum_J(-1)^{\lvert J\rvert}\,\lvert A_J\rvert$, mỗi nhóm $J$ trong $2^n$ nhóm cho một số hạng.
+>
+> **Vẫn thế, gom lại cho gọn:** gọi $S_j$ là tổng của mọi $\lvert A_J\rvert$ với $\lvert J\rvert=j$. Khi đó $\text{không lỗi}=N-S_1+S_2-S_3+\cdots+(-1)^nS_n$.
+>
+> **Ít nhất một lỗi:** $N-\text{không lỗi}=S_1-S_2+S_3-\cdots$.
+>
+> **Vì sao:** với một thứ có ít nhất một lỗi, các nhóm $J$ có đếm thứ ấy chia được thành từng đôi trái dấu. Một thứ không có lỗi nào chỉ được đếm bởi $J=\varnothing$.
 
-$$\begin{aligned} \lvert A_1 \cup \dots \cup A_n \rvert ={}& \sum_i \lvert A_i \rvert - \sum_{i<j} \lvert A_i \cap A_j \rvert \\ & + \sum_{i<j<k} \lvert A_i \cap A_j \cap A_k \rvert - \dots \end{aligned}$$
+Cách đọc các ký hiệu: $\varnothing$ là tập rỗng, một nhóm chẳng có gì bên trong. Số $\lvert J\rvert$ cho biết nhóm có bao nhiêu lỗi, và $(-1)^{\lvert J\rvert}$ bằng $1$ khi số ấy chẵn, bằng $-1$ khi số ấy lẻ.
 
-Dấu cuối cùng là cộng nếu $n$ lẻ và là trừ nếu $n$ chẵn.
+## Sổ tay của Alice
 
-**Vì sao.** Hãy hỏi một phần tử nằm trong ít nhất một tập, và gọi một trong các tập chứa nó là $W$. Mỗi danh sách có tên nó hoặc có $W$, hoặc không. Thêm $W$ vào, hoặc bỏ $W$ ra: thế là các danh sách đi thành từng đôi, và trong mỗi đôi một tờ tính với dấu cộng, một tờ với dấu trừ. Chỉ riêng danh sách $W$ không có bạn, vì bỏ $W$ đi thì nó trống không. Vậy mỗi phần tử được đếm đúng $1$ lần.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Danh sách chỉ đòi chứ không cấm | Lá số 71 có tên trong tám trên mười sáu danh sách | Hiểu $A_J$ nghĩa là gì |
+| Hỏi một lá thư | Ngón tay lần dọc sợi dây | Chứng minh một tổng về cả đám đông |
+| Lỗi dẫn nhảy | Danh sách xếp đôi, một cộng một trừ | Thấy vì sao lá thư hỏng cho 0 |
+| Danh sách không tiêu đề | Euclid ngủ trên đó | Thấy vì sao lá thư lành lặn cho 1 |
+| Ba câu hỏi | Những con số thiếu 1, thiếu 2 hoặc thiếu 3 | Bắt đầu mọi bài thuộc loại này |
 
-Nếu phần tử ấy nằm trong $m$ tập thì điều này nói rằng $m - \binom{m}{2} + \binom{m}{3} - \dots = 1$. Đó chính là dòng ở Chương 3 có dấu cộng trừ xen kẽ, nơi mọi thứ triệt tiêu, chỉ khác là số $1$ đứng đầu dòng thì chẳng ai có danh sách cho nó.
+## Thử nghĩ xem
 
-Nhiều khi ta cần những phần tử không nằm trong tập nào. Khi đó lấy tất cả trừ đi hợp: trên sàn là $160 - 144 = 16$.
+1. Lá thư số $30$ bị rách và mất tem, ngoài ra không sao cả. Lá này có tên trong những danh sách nào? Hãy xếp các danh sách ấy thành từng đôi với lỗi dẫn nhảy là "rách".
+2. Có bao nhiêu số có bốn chữ số, từ $0000$ đến $9999$, có đủ mặt $1$, $2$ và $3$?
+3. Trong chứng minh, ta đã chọn một lỗi của lá thư. Nếu chọn một lỗi khác của lá thư ấy thì có sao không?
 
-::: verse
-| Tờ một chữ, tôi thêm vào,
-| tờ hai chữ, bà gỡ nào có sai.
-| Ba thêm, bốn bớt, xong bài,
-| lá hư một mẩu, chẳng hai bao giờ.
-|
-| Tờ không chữ *ướt*, xin chờ,
-| viết thêm chữ *ướt* là tờ có đôi.
-| Từng đôi gỡ xuống hết rồi,
-| chỉ riêng tờ *ướt* lẻ loi trên tường.
-
-*Hai vị thư ký thay nhau đọc trên cầu thang. Nửa sau là của Oliver, và cậu nói về một lá thư bị ướt.*
+::: {.answers}
+**Lời giải.** 1. Trong bốn danh sách: tờ không tiêu đề, $B$, $D$ và $BD$. Hai đôi là tờ không tiêu đề với $B$, và $D$ với $BD$. Hai tờ mang dấu cộng, hai tờ mang dấu trừ. 2. Quy tắc cho $10^4-3\cdot9^4+3\cdot8^4-7^4=10\,000-19\,683+12\,288-2401=204$. 3. Không sao. Các đôi sẽ khác đi, nhưng mỗi danh sách vẫn có đúng một bạn nhảy trái dấu. Chỉ cần lỗi ấy là lỗi mà lá thư có thật. Nếu chọn phải một lỗi mà lá thư không có, bạn nhảy sẽ là một danh sách không có tên lá thư.
 :::
 
-::: {.play #cup-and-saucer}
-![](figs/play-still.svg)
+## Ghi chú lịch sử
 
-**Hai tờ đi thành đôi.** Một lá thư bị ba kiểu hư và có tên trong bảy danh sách. Hãy chạm vào hai tờ chỉ khác nhau đúng một kiểu hư. Một tờ thêm, một tờ bớt, nên cả hai cùng được gỡ xuống. Bạn gỡ được đến đâu? Ở lượt hai, lá thư bị bốn kiểu hư và có tên trong mười lăm danh sách. Ở lượt ba, bạn phải để lại đúng tờ đã định trước. *Trên giấy: viết mười lăm danh sách ra mười lăm mẩu giấy rồi xếp thành đôi.*
-:::
+**Viên sĩ quan và những dấu ngoặc.** Daniel da Silva là sĩ quan hải quân Bồ Đào Nha, dạy hàng hải và thiên văn cho các sĩ quan tương lai. Rồi ông lâm bệnh, và phần lớn công trình toán của ông ra đời trong những năm không còn đứng lớp được nữa. Công trình về lý thuyết số của ông được in ở Lisbon năm 1854, kèm lời ghi rằng ông ốm quá nên chưa viết xong hai chương cuối. Ít ai để ý đến công trình ấy, vì các nhà toán học Bồ Đào Nha thời ấy gần như bị tách khỏi những nơi khác. Trong đó ông viết $S_a$ cho phần của tập hợp $S$ có tính chất $a$. Phần không có tính chất nào trong ba tính chất $a$, $b$, $c$ được ông viết là $S(1-a)(1-b)(1-c)$. Nhân các dấu ngoặc ra, ta được tám số hạng, mang đúng những dấu của các danh sách trong truyện.
 
-## Câu đố
-
-1. Chú chim non học thêm được trò thứ sáu. Bây giờ trên tường treo bao nhiêu danh sách, và bao nhiêu tờ là tờ thêm?
-2. Từ 1 đến 210 có bao nhiêu số không chia hết cho số nào trong các số 2, 3, 5 và 7?
-3. Ông thư ký hàng làm mất tờ ghi những lá bị đủ thứ. Mười bốn tờ kia vẫn treo trên tường, và ông biết trong 160 lá có 16 lá lành. Ông có viết lại được tờ bị mất mà không cần xem lá thư nào không?
-
-::: answers
-**1.** 63 danh sách, vì mỗi kiểu trong sáu kiểu hư hoặc có mặt trên tờ giấy hoặc không, và tờ trống thì không treo. 32 tờ thêm và 31 tờ bớt. **2.** 48. Có 105, 70, 42 và 30 số chia hết cho 2, 3, 5 và 7. Sáu cặp cho 35, 21, 15, 14, 10 và 6 số, các bộ ba cho 7, 5, 3 và 2 số, còn chia hết cho cả bốn thì chỉ có chính số 210. Vậy $247 - 101 + 17 - 1 = 162$ số chia hết cho ít nhất một số, và $210 - 162 = 48$. **3.** Được. Có 144 lá hư, mà $276 - 184 + 60 = 152$. Vậy tờ bị mất phải ghi số 8.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Bồ câu non ba ngày tuổi chưa mổ được gì. Lúc đầu nó còn chưa mở mắt, và bố mẹ phải mớm cho ăn. Chú chim non ở Thành phố Những Cây Cầu làm gì cũng sớm.
-
-Và bức tường sẽ sớm hết chỗ. Với mười kiểu hư đã có 1.023 danh sách, mà tờ nào cũng phải có người đếm. Quy tắc thì đúng, nhưng tốn công. Nó trở nên dễ chịu khi mọi danh sách trong cùng một hàng dài bằng nhau. Khi ấy mỗi hàng chỉ cần một con số. Ngày mai chuyện sẽ đúng như thế, và cũng may, vì ngày mai có đến một trăm sáu mươi kiểu hư.
-
-## Trên bến tàu
-
-Có sáu cái đĩa, vì hai vị thư ký ở lại ăn tối.
-
-"Hai câu đầu xong rồi," Oliver nói. "Còn mỗi câu thứ ba. Mà câu ấy anh thuộc lòng: có một lá đúng chỗ. Ít nhất một lá. Anh cược một tuần rửa bát."
-
-"Thì anh vẫn rửa suốt đấy thôi," Alice nói.
-
-"Thế nên cược mới lời."
-
-Trên tháp tín hiệu bên kia bến cảng, Fendrisk đang thu cờ. Buổi tối mặt nước yên lắm, nói câu nào cũng nghe thấy. Viên sĩ quan giữ cờ buông sợi dây, nghĩ một lát, rồi kéo hai lá cờ lên trở lại. Giờ thì Alice đã thuộc cuốn sổ tín hiệu.
-
-"*Không đồng ý*," cô đọc. "Bác Fendrisk bảo chẳng lá nào đúng chỗ. Chắc chắn không lá nào."
-
-Lúc ấy trên chín mươi mốt bậc thang có tiếng chân, hay đúng hơn là không nghe thấy tiếng chân, và nhờ thế họ biết là ai. Người gác đêm đang đi lên. Dưới nách ông kẹp một cái gối nhỏ. "Cho chú chim non," ông thì thầm. "Nằm trên thư khó ngủ lắm." Đến cửa ông dừng lại. "Nghe nói trên này đang làm tính. Về mấy cái phong bì của tôi, phải không?"
-
-"Ngày mai," giáo sư Abel nói.
-
-"Tôi mong đến mai quá," người gác đêm thì thầm.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có người đã nhầm · Tên trộm trong hòm thư**
-
-Mùa xuân năm 1884, ông Lockett ở Shewbridge Hall, vùng Cheshire, đang đợi một lá thư có tấm séc mười bảng. Ông thấy lá thư trong hòm thư ngoài cổng, nhưng nó đã bị hư, còn tấm séc thì biến mất. Ông phóng ngựa ngay đến Nantwich, báo mất trộm với bưu điện và với cảnh sát. Về nhà, ông nhìn kỹ hơn vào hòm thư. Trong đó có chim sẻ ngô ở. Tấm séc nằm trên đường, cách đó chừng hai mươi mét. Mùa xuân năm trước, một đôi chim cũng đã nuôi con trong chính hòm thư ấy, dù ngày nào cũng có thư thả vào.
-
-*Nguồn: James Wilson Hyde, "The Royal Mail: Its Curiosities and Romance", bản in lần thứ ba, 1889, chương XVII.*
-:::
-
-::: card
-**Người ấy là ai? · Abraham de Moivre**
-
-Ông sinh ở Pháp, từng bị giam ở đó vì đức tin của mình, rồi sang London. Ở đấy ông đi dạy học từ nhà này sang nhà khác. Khi biết đến cuốn *Principia* của Newton, ông mua một cuốn, cắt rời ra, và mỗi lần đọc vài trang trên đường từ học trò này đến học trò kia. Trong cuốn sách của ông về may rủi có một bài toán mà người gác đêm hẳn sẽ thích: các chữ cái được "lấy lẫn lộn, gặp sao hay vậy", và hỏi khả năng để vài chữ đứng đúng chỗ còn các chữ khác thì không. Người ta kể rằng về già mỗi đêm ông ngủ thêm mười lăm phút, và từ đó ông tính ra ngày mình mất.
-
-*Nguồn: J. J. O'Connor và E. F. Robertson, "Abraham de Moivre", MacTutor History of Mathematics Archive, Đại học St Andrews.*
-:::
-
-::: links
-**Truyện sau:** 5.3, *Không lá nào đúng chỗ*, khi có người nghe qua cánh cửa một con số không dành cho mình.
-
-**Quay lại:** 5.1, *Ướt, rách, hoặc cả hai*. Ở đó ba vòng dây là đủ. Bốn vòng tròn thì không xếp sao cho đủ mọi phần được, nên các danh sách phải treo lên tường.
-
-**Bưu thiếp từ ga F2** (Logic): *"Oliver thân mến, nội quy nhà chúng tôi ghi: ai không có tên trong danh sách những người không có tên trong danh sách thì được vào. Từ thứ Ba đến giờ vẫn có hai người đứng ở cửa ghép đôi các chữ không. Edmund & Sons, chi nhánh Biển báo."*
-
-**Trong Math3 Handbook:** D1, mục 5.2, định lý `thm:inclusion-exclusion`, hệ quả `cor:ie-symmetric`, ví dụ `ex:ie-digits` và chỗ dễ nhầm `pit:ie-none-or-some`.
-:::
+*Nguồn: MacTutor History of Mathematics, "Daniel Augusto da Silva"; S. O. Marques, "Um método de Daniel Augusto da Silva", 2012.*

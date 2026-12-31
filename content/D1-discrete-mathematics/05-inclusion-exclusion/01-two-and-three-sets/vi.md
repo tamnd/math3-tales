@@ -30,7 +30,7 @@ Hỏi chính những lá thư thì không được nữa, vì giờ này chúng 
 
 Hai bạn đánh số phong bì rồi bày ra sàn. Oliver làm mưa. Chẳng may Euclid đang ngủ trên đống phong bì, và khi mưa bắt đầu rơi thì chú mèo bỏ đi, theo đường thẳng, giương đủ mọi móng vuốt. Trận bão kết thúc sớm hơn dự định, và hai bạn ngồi đếm. Bảy phong bì bị ướt. Sáu phong bì bị rách. Vị chi mười ba phong bì hỏng trong số mười hai chiếc.
 
-Vẫn chuyện lạ ấy, nhưng lần này nó đủ bé để nhìn cho kỹ. Trước khi đọc tiếp, bạn thử đoán xem: chiếc phong bì thứ mười ba ở đâu?
+Vẫn chuyện lạ ấy, nhưng lần này đủ bé để nhìn cho kỹ. Trước khi đọc tiếp, bạn thử đoán xem: chiếc phong bì thứ mười ba ở đâu?
 
 Alice lấy dây quây một vòng quanh những phong bì ướt, rồi một vòng nữa quanh những phong bì rách. Chỉ có một cách quây được: hai vòng phải chờm lên nhau.
 
@@ -85,7 +85,7 @@ Có một điều nên để ý. Con số $60$ không tính ra được từ $10
 
 ## Cứ bốn ô, cứ sáu ô
 
-Đôi khi có thể biết phần "cả hai" mà không cần danh sách nào, nếu chịu nghĩ xem nó nghĩa là gì. Trong phòng phân thư có một bức tường $100$ ô đựng thư, đánh số từ $1$ đến $100$. Trận bão qua đây lại ngăn nắp lạ lùng: cứ bốn ô thì có một ô đọng nước, cứ sáu ô thì có một ô bật mất cánh cửa. Bác thợ mộc phải ghé bao nhiêu ô?
+Đôi khi có thể biết phần "cả hai" mà không cần danh sách nào, nếu chịu nghĩ xem "cả hai" nghĩa là gì. Trong phòng phân thư có một bức tường $100$ ô đựng thư, đánh số từ $1$ đến $100$. Trận bão qua đây lại ngăn nắp lạ lùng: cứ bốn ô thì có một ô đọng nước, cứ sáu ô thì có một ô bật mất cánh cửa. Bác thợ mộc phải ghé bao nhiêu ô?
 
 Các ô đọng nước mang số chia hết cho $4$, nên có $100/4=25$ ô. Với số $6$, ta chia $100$ cho $6$ rồi bỏ phần dư, vì sau ô $96$ không còn đủ sáu ô nữa. Được $16$ ô. Còn "cả hai" thì Oliver đáp ngay không cần nghĩ: vừa cứ bốn ô vừa cứ sáu ô, tức là cứ hai mươi tư ô. Đó là các ô $24$, $48$, $72$ và $96$, và bác thợ mộc phải ghé $25+16-4=37$ ô.
 
@@ -120,7 +120,7 @@ Dĩ nhiên là vô lý. Thêm một kiểu hỏng thì số thư hỏng có th�
 
 ![Hình 5. Ba vòng dây. Chỉ còn phong bì số 12 là lành lặn.](figs/05-vi.svg)
 
-Đó là số 7, nằm ngay chính giữa. Nó đã ướt, đã rách, lại bị giẫm lên, nên được đếm ba lần. Nhưng số 7 cũng thuộc về cả ba cặp, nên bị bớt ba lần. Chiếc phong bì hỏng nặng nhất phòng lại vắng mặt trong số những chiếc bị hỏng. Phải trả nó lại, một lần.
+Đó là số 7, nằm ngay chính giữa. Chiếc này đã ướt, đã rách, lại bị giẫm lên, nên được đếm ba lần. Nhưng số 7 cũng thuộc về cả ba cặp, nên bị bớt ba lần. Chiếc phong bì hỏng nặng nhất phòng lại vắng mặt trong số những chiếc bị hỏng. Phải trả lại chiếc ấy, một lần.
 
 | Phong bì có | Được đếm trong danh sách | Bị bớt trong các cặp | Được trả lại | Cuối cùng |
 |---|---:|---:|---:|---:|
@@ -146,7 +146,7 @@ Bảy con số, không lá nào ở hai chỗ, và tổng là $140$. Bác phân 
 
 ![Hình 8. Từ hai danh sách đến ba. Phần nào đếm thừa thì bớt đi, phần nào bớt thừa thì trả lại.](figs/08-vi.svg)
 
-Ấm nước trên bếp lò cũng có đôi lời về chuyện này. Nó lấy hơi thật dài rồi hát:
+Ấm nước trên bếp lò cũng có đôi lời về chuyện này. Ấm lấy hơi thật dài rồi hát:
 
 ::: {.verse}
 **Bài hát của ấm nước**
@@ -201,6 +201,6 @@ Cách đọc các ký hiệu: $\lvert A\rvert$ đọc là "số phần tử củ
 
 ## Ghi chú lịch sử
 
-**Một trăm người lính già.** Lewis Carroll, người viết chuyện Alice ở xứ sở thần tiên, từng in những câu đố dưới dạng truyện kể trên một tạp chí và trả lời bạn đọc ngay ở đó. Có câu hỏi về một trăm người lính già. Trong số họ, 70 người mất một mắt, 75 người mất một tai, 80 người mất một cánh tay, 85 người mất một chân. Có ít nhất bao nhiêu người mất cả bốn? Mười chín câu trả lời gửi về. Carroll cho in lời giải của một bạn đọc ký tên là Polar Star và nói rằng nó hay hơn lời giải của chính ông: có $70+75+80+85=310$ vết thương trên $100$ người, nên nếu mỗi người nhận ba vết thì vẫn còn mười vết, vậy có ít nhất mười người mang đủ bốn. Cũng như trong bản báo cáo đầu tiên của bác phân thư, tổng các danh sách lớn hơn số người, vì một người có tên trong nhiều danh sách.
+**Một trăm người lính già.** Lewis Carroll, người viết chuyện Alice ở xứ sở thần tiên, từng in những câu đố dưới dạng truyện kể trên một tạp chí và trả lời bạn đọc ngay ở đó. Có câu hỏi về một trăm người lính già. Trong số họ, 70 người mất một mắt, 75 người mất một tai, 80 người mất một cánh tay, 85 người mất một chân. Có ít nhất bao nhiêu người mất cả bốn? Mười chín câu trả lời gửi về. Carroll cho in lời giải của một bạn đọc ký tên là Polar Star và nói rằng lời giải ấy hay hơn lời giải của chính ông: có $70+75+80+85=310$ vết thương trên $100$ người, nên nếu mỗi người nhận ba vết thì vẫn còn mười vết, vậy có ít nhất mười người mang đủ bốn. Cũng như trong bản báo cáo đầu tiên của bác phân thư, tổng các danh sách lớn hơn số người, vì một người có tên trong nhiều danh sách.
 
 *Nguồn: Lewis Carroll, "A Tangled Tale", Knot X và phần lời giải, Project Gutenberg.*
