@@ -1,5 +1,6 @@
 import os
 import sys
+from math import sin
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), *['..'] * 4, 'figs'))
 import kit
@@ -25,16 +26,16 @@ TEXT = {
                 'The steps of the tale in six boxes']),
     'vi': dict(
         mat='tấm thảm', sill='bậu cửa sổ', stove='lò sưởi', plate='cái đĩa', metres='cách thảm (mét)', hours='giờ', chord='dây cung: 3 m trong 1 giờ',
-        tangent='dốc bằng dây cung', missing='mất trang', zero='hệ số góc 0', way='quãng đường (mét)', minutes='phút', gap='200 m',
-        same=['Cùng vận tốc', 'độ chênh không đổi'], cubes=['Hệ số góc 3x²', 'dời lên hoặc dời xuống'], climbs='đi lên', falls='đi xuống', sign='dấu',
+        tangent='dốc bằng dây cung', missing='mất trang', zero='độ dốc 0', way='quãng đường (mét)', minutes='phút', gap='200 m',
+        same=['Cùng vận tốc', 'độ chênh không đổi'], cubes=['Độ dốc 3x²', 'dời lên hoặc dời xuống'], climbs='đi lên', falls='đi xuống', sign='dấu',
         seconds='giây', left='mét về bên trái', right='mét về bên phải', here='mèo có thể ở đây', never='không ở đây',
         steps=[('Quyển sổ', 'thời điểm nào cũng dốc 0'), ('Hai chỗ khác nhau?', 'thì có lúc dốc khác 0'), ('Trang bị mất', 'một khoảng liền một mảnh'),
-               ('Cùng hệ số góc', 'độ chênh không đổi'), ('Xét dấu', 'cộng thì lên, trừ thì xuống'), ('Mức chặn', '8 m/s trong 5 s, 40 m')],
+               ('Cùng độ dốc', 'độ chênh không đổi'), ('Xét dấu', 'cộng thì lên, trừ thì xuống'), ('Mức chặn', '8 m/s trong 5 s, 40 m')],
         titles=['Phòng xử với mèo Euclid trên tấm thảm trước lò sưởi và cái đĩa không trên bậu cửa sổ cách đó ba mét',
                 'Một đường đi có thể có của mèo từ 0 đến 3 mét giữa mười giờ và mười một giờ, dây cung, và một tiếp tuyến song song với dây cung',
                 'Khoảng cách đến tấm thảm: bằng 0 đến mười giờ mười lăm, bằng 3 mét từ mười giờ ba mươi, ở giữa là chỗ trống',
                 'Hai đường cong quãng đường luôn hơn kém nhau 200 mét, và năm đường cong x mũ ba dời lên dời xuống, một đường đi qua điểm 1, 2',
-                'Đường cong có đỉnh tại trừ 1 và đáy tại 3, ở dưới là các dấu cộng, trừ, cộng của hệ số góc',
+                'Đường cong có đỉnh tại trừ 1 và đáy tại 3, ở dưới là các dấu cộng, trừ, cộng của độ dốc',
                 'Những chỗ mèo có thể tới trong năm giây tạo thành một cái nêm từ 0 đến 40 mét về cả hai bên',
                 'Sáu ô ghi lại các bước của câu chuyện']),
 }
@@ -56,11 +57,16 @@ def court(t, num):
     s.text(560, 192, t['sill'], bold=True)
     s.add(f'<ellipse cx="220" cy="248" rx="66" ry="11" fill="{RUST}" fill-opacity=".55"/>')
     s.add(kit.cat(220, 246, 1))
+    s.dot(220 + 8, 246 - 34, '#e9b93c', 4.5)
     s.text(220, 288, t['mat'], bold=True)
     s.line(560, 200, 560, 262, GREY, 1.5, '4 5')
     s.size(296, 262, 560, 262, '', gap=2)
     s.text(428, 254, '3 m', bold=True)
-    s.add(kit.person('alice', 330, 236, .95, look=-1, arm=-20))
+    s.rect(388, 178, 74, 8, '#b08a5b', INK, 1.2)
+    for x in (396, 454):
+        s.line(x, 186, x, 240, '#8a6a42', 5)
+    s.rect(404, 171, 36, 7, '#fff', INK, 1.2)
+    s.add(kit.person('alice', 352, 240, .95, look=1, arm=5))
     return s
 
 
@@ -108,12 +114,12 @@ def torn(t, num):
     s.line(*p(1.5, 3), *p(2.5, 3), BLUE, 5)
     for u, y in ((0, 0), (1.25, 0), (1.5, 3), (2.5, 3)):
         s.dot(*p(u, y), INK, 6)
-    s.text(p(.6, 0)[0], 234, t['zero'], size=16)
-    s.text(p(2, 0)[0], p(0, 3)[1] - 14, t['zero'], size=16)
+    s.text(p(.85, 0)[0], 234, t['zero'], size=16)
+    s.text(p(2.2, 0)[0], p(0, 3)[1] - 14, t['zero'], size=16)
     s.text(p(1.375, 0)[0], 160, '?', RUST, bold=True, size=34)
     s.text(p(1.25, 0)[0] - 12, 130, t['missing'], RUST, at='end', bold=True)
-    s.add(kit.cat(p(.6, 0)[0], 212, .7))
-    s.add(kit.cat(p(2, 0)[0], p(0, 3)[1] + 66, .7, look=-1))
+    s.add(kit.cat(p(.4, 0)[0], 246, .7))
+    s.add(kit.cat(p(1.75, 0)[0], p(0, 3)[1] - 4, .7, look=-1))
     return s
 
 
@@ -143,8 +149,9 @@ def brothers(t, num):
     for c in (-1, 0, 1, 2):
         s.curve([q(k / 50, (k / 50) ** 3 + c) for k in range(-70, 71) if -2.4 < (k / 50) ** 3 + c < 4.2], BLUE if c == 1 else GREY, 3.8 if c == 1 else 2)
     s.dot(*q(1, 2), ORANGE, 7)
-    s.rect(q(1, 2)[0] + 14, q(1, 2)[1] - 10, 50, 22, '#fff')
-    s.text(q(1, 2)[0] + 18, q(1, 2)[1] + 6, '(1; 2)' if num(.5) == '0,5' else '(1, 2)', at='start', bold=True)
+    s.line(*q(1, 0), *q(1, 2), GREY, 1.5, '4 5')
+    s.line(*q(0, 2), *q(1, 2), GREY, 1.5, '4 5')
+    s.text(q(0, 2)[0] - 9, q(0, 2)[1] - 6, num(2), INK, at='end', bold=True, size=15)
     s.text(q(1, 0)[0] + 13, 238, num(1), GREY, size=14)
     s.text(530, 358, t['cubes'][1], size=16)
     return s
@@ -182,28 +189,28 @@ def signs(t, num):
 
 
 def wedge(t, num):
-    s = Sheet(700, 300)
-    p = Plane(350, 250, 6.6, 38)
-    s.poly([p(0, 0), p(-40, 5), p(40, 5)], BLUE, None, opacity=.18)
-    s.line(*p(0, 0), *p(-40, 5), BLUE, 3)
-    s.line(*p(0, 0), *p(40, 5), BLUE, 3)
-    s.arrow(350, 250, 350, 34, GREY, 1.5, head=8)
-    s.line(60, 250, 640, 250, GREY, 1.5)
-    for x in (-40, -20, 20, 40):
-        s.line(p(x, 0)[0], 250, p(x, 0)[0], 255, GREY, 1.5)
-        s.text(p(x, 0)[0], 272, num(abs(x)), GREY, size=14)
-    s.text(350, 272, '0', GREY, size=14)
+    s = Sheet(700, 320)
+    p = Plane(130, 160, 98, 2.9)
+    s.poly([p(0, 0), p(5, -40), p(5, 40)], BLUE, None, opacity=.18)
+    for side in (-40, 40):
+        s.line(*p(0, 0), *p(5, side), BLUE, 3)
+    s.arrow(130, 160, 672, 160, GREY, 1.5, head=8)
+    s.line(130, 290, 130, 30, GREY, 1.5)
+    for x in (-40, -20, 0, 20, 40):
+        s.line(125, p(0, x)[1], 130, p(0, x)[1], GREY, 1.5)
+        if x:
+            s.text(120, p(0, x)[1] + 5, num(abs(x)), GREY, at='end', size=14)
+    s.curve([p(k / 40, 6 * sin(1.2 * k / 40)) for k in range(201)], ORANGE, 3)  # its slope is 7.2 at most
+    s.dot(*p(5, 6 * sin(6)), ORANGE, 6)
     for y in (1, 2, 3, 4, 5):
-        s.text(342, p(0, y)[1] + 5, num(y), GREY, at='end', size=14)
-    s.text(360, 38, t['seconds'], at='start', size=15)
-    s.text(p(-30, 0)[0], 292, t['left'], size=15)
-    s.text(p(30, 0)[0], 292, t['right'], size=15)
-    way = [(0, 0), (4, .7), (5, 1.4), (-2, 2.4), (-9, 3.5), (-6, 4.2), (-12, 5)]
-    s.curve([p(*w) for w in way], ORANGE, 3)
-    s.dot(*p(-12, 5), ORANGE, 6)
-    s.text(p(15, 0)[0] - 6, p(0, 4)[1], t['here'], size=16)
-    s.text(p(-31, 0)[0], p(0, 1.5)[1], t['never'], size=16)
-    s.add(kit.cat(350, 249, .55))
+        s.line(p(y, 0)[0], 160, p(y, 0)[0], 165, GREY, 1.5)
+        s.text(p(y, 0)[0], 182, num(y), GREY, size=14)
+    s.text(672, 146, t['seconds'], at='end', size=15)
+    s.text(140, 34, t['left'], at='start', size=15)
+    s.text(140, 298, t['right'], at='start', size=15)
+    s.text(p(3.9, 0)[0], p(0, 16)[1], t['here'], size=16)
+    s.text(p(1.4, 0)[0], p(0, 28)[1], t['never'], size=16)
+    s.add(kit.cat(84, 172, .6))
     return s
 
 

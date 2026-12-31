@@ -124,7 +124,7 @@ Oliver nộp ba đồng curon. Nếu tính theo hai mươi bảy kilômét một
 | Dù chẳng ai thấy gì.
 :::
 
-Lúc khóa cửa phòng xử, bà thẩm phán thấy thiếu một thứ. Trên bậu cửa sổ lúc trước có một cái xúc xích. Bây giờ ở đó chỉ còn cái đĩa, và mèo Euclid đang nằm trên tấm thảm trước lò sưởi. Mèo ta ở trong phòng suốt cả buổi sáng. Alice trông chừng từ đầu và dám thề rằng tại mỗi thời điểm vận tốc của mèo đều bằng $0$. Vậy đã đủ để nói mèo chưa hề rời tấm thảm hay không?
+Lúc khóa cửa phòng xử, bà thẩm phán thấy thiếu một thứ. Trên bậu cửa sổ lúc trước có một cái xúc xích. Bây giờ ở đó chỉ còn cái đĩa, và mèo Euclid đang nằm trên tấm thảm trước lò sưởi. Mèo ta ở trong phòng suốt cả buổi sáng. Cổ mèo có đeo chuông. Alice ngồi nghe tiếng chuông từ đầu và dám thề rằng tại mỗi thời điểm vận tốc của mèo đều bằng $0$. Vậy đã đủ để nói mèo chưa hề rời tấm thảm hay không?
 
 ## Bí mật toán học
 

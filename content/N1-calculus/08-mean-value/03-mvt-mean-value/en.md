@@ -125,7 +125,7 @@ Oliver paid three crowns. For twenty-seven kilometres an hour it would have been
 | When you divide them, say.
 :::
 
-While the judge was locking the court, she missed something. On the window sill there had been a sausage. Now there was a plate there, and on the mat before the stove lay Euclid, who had been in the room the whole morning. Alice had been watching him and could swear that at each instant his speed had been $0$. Is that enough to say that he never left the mat?
+While the judge was locking the court, she missed something. On the window sill there had been a sausage. Now there was a plate there, and on the mat before the stove lay Euclid, who had been in the room the whole morning. He wears a bell. Alice had been listening for it and could swear that at each instant his speed had been $0$. Is that enough to say that he never left the mat?
 
 ## The mathematical secret
 

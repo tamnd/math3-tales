@@ -5,7 +5,7 @@ quote: "The accused gave no statement. He washed one ear, and later the other."
 by: "Minutes of the court, kept by the clerk"
 ---
 
-The sausage had been the judge's lunch. At nine it lay on a plate on the window sill, and at noon there was only the plate. In the room there had been one person without a lawyer: Euclid. He lay on the mat before the stove, three metres from the window, with his eyes shut. Alice spoke for him. She had sat beside him from nine to half past eleven and had written down his speed, page after page, and on each page there was the same number. At each instant it had been $0$. So he had stayed where he was.
+The sausage had been the judge's lunch. At nine it lay on a plate on the window sill, and at noon there was only the plate. In the room there had been one person without a lawyer: Euclid. He sat on the mat before the stove, three metres from the window. Alice spoke for him. From nine to half past eleven she had done her homework at the table, with her back to him, and had listened. Euclid wears a bell, and as long as it is silent, his speed is $0$. She had written down the speed, page after page, and on each page there was the same number. At each instant it had been $0$. So he had stayed where he was.
 
 "The first sentence is about instants," said the judge. "The second is about a morning. How do you get from one to the other?"
 
@@ -21,19 +21,19 @@ Alice tried it from the other end. Suppose he wasn't in the same place all the t
 
 ![Figure 2. Suppose he was in two places. Then the chord isn't level, and somewhere a tangent has the same slope as the chord. In the book no such slope occurs.](figs/02-en.svg)
 
-If $f(t)$ is his distance from the mat at the time $t$, it looks like this. For any two times $x<y$ there is a $c$ between them with
+Let $f(t)$ say how many metres he has gone from the mat towards the window at the time $t$. (For the steps to the side one does the same once more.) Then it looks like this. For any two times $x<y$ there is a $c$ between them with
 
 $$f(y)-f(x)=f'(c)\,(y-x)=0\cdot(y-x)=0.$$
 
-So $f(x)=f(y)$. **If the derivative is $0$ everywhere on an interval, the function is constant there.** It sounds like nothing at all. But from the definition alone nobody gets there, because the definition looks at one instant at a time. The mean value theorem is the bridge from the instants to the morning.
+So $f(x)=f(y)$. **If the derivative is $0$ everywhere on an interval, the function is constant there.** It sounds like nothing at all. But the derivative looks at one instant at a time, and the sentence speaks about a whole morning. Our bridge between the two is the mean value theorem.
 
 ## The witness with the broom
 
 The judge was satisfied with the sentence and not with the cat. She called two witnesses. The clerk had stepped over Euclid on the mat at ten o'clock. The woman with the broom had swept under his tail at eleven, and that was on the window sill.
 
-Now there was a proof that he couldn't have moved, and there were two people who had seen him in two places. Oliver looked from one to the other. The judge didn't. "A proof is a contract," she said. "It speaks of each instant between ten and eleven. Count the pages."
+Now there was a proof that he hadn't moved, and there were two people who had seen him in two places. Oliver looked from one to the other. The judge didn't. "Your proof needs each instant between ten and eleven," she said. "Count the pages."
 
-There was a page for each quarter of an hour. The one from a quarter past ten to half past ten was missing. It turned up in Oliver's coat. He had needed paper for his defence against the fine, and Alice had torn the page out for him and had held the ink.
+There was a page for each quarter of an hour. The one from a quarter past ten to half past ten was missing. It was empty, and it was in Oliver's coat. He had needed paper for his defence against the fine. So Alice had torn out a page and had gone out into the corridor with him to hold the ink. When she came back, the bell was silent, and she wrote down noughts again without turning round.
 
 | Time | 9:00 to 10:15 | 10:15 to 10:30 | 10:30 to 11:30 |
 |---|---|---|---|
@@ -43,7 +43,7 @@ There was a page for each quarter of an hour. The one from a quarter past ten to
 
 ![Figure 3. The distance from the mat. On each of the two pieces the slope is 0, and on each of them the distance is constant. But they are two different constants.](figs/03-en.svg)
 
-So the book was right at each instant that it had, and still the cat was somewhere else in the end. (By noon he was on the mat again, but then the book was already closed.) The proof needs the whole way from $x$ to $y$, without a hole. The times must form **one interval in one piece**. The function $\frac x{|x|}$ is the same case without a cat. It is $-1$ for all negative $x$ and $1$ for all positive $x$, it has the slope $0$ wherever it is defined, and it isn't constant. At $0$ it is missing.
+So the book was right at each instant that it had, and still the cat was somewhere else in the end. (By noon he was on the mat again, but then the book was already closed.) The proof needs the whole way from $x$ to $y$, without a hole. The times must form **one interval in one piece**. The function $\frac x{|x|}$ is the same case without a cat. For $-5$ it is $\frac{-5}5=-1$, and for $3$ it is $\frac33=1$. So it is $-1$ for all negative $x$ and $1$ for all positive $x$. It has the slope $0$ wherever it is defined, and it isn't constant. At $0$ it is missing.
 
 ::: {.verse}
 **The Book of Noughts**
@@ -81,15 +81,15 @@ What works with $0$ works with a sign as well. If the slope is above $0$ at each
 
 At $-1$ it goes from climbing to falling. So there is a local maximum, with the height $\frac53$. At $3$ it goes from falling to climbing, and there is a local minimum, with the height $-9$. This is the **first derivative test**. It settles what Fermat's rule left open: a level place with a change from $+$ to $-$ is a top, from $-$ to $+$ a bottom, and with the same sign on both sides it is neither.
 
-The curve $x^3$ is such a case. Its slope $3x^2$ is $0$ at $0$, and yet the curve climbs without a rest, from each $x$ to each larger one. Who climbs strictly may be level at an instant. So from "it climbs" follows only that the slope is nowhere below $0$. And the plus is needed on a whole piece. The slope at one single place says nothing about how long the climbing lasts.
+The curve $x^3$ is such a case. Its slope $3x^2$ is $0$ at $0$, and yet the curve climbs all the time. Who climbs without a rest may still have level ground under his feet for an instant. So from "it climbs" follows only that the slope is nowhere below $0$. And the plus is needed on a whole piece. A plus at one single place doesn't even promise that the curve climbs on some small piece around it. (The last tale of this chapter has a puzzle about that.)
 
 ## What the signs are good for
 
-A penny in a hundred is little. What becomes of a sum that grows by a hundredth a hundred times, each time from its new size? Oliver guessed: it doubles, since a hundred hundredths are one whole. It is at least that. For $x>-1$ and each whole number $n\ge1$
+A bank pays one crown of interest for a hundred crowns each year, and the interest stays in the bank and earns interest too. What becomes of the money in a hundred years? Oliver guessed that it doubles, since a hundred hundredths are one whole. It is at least that. For $x>-1$ and each whole number $n\ge1$
 
 $$(1+x)^n\ge1+nx.$$
 
-To see why, look at the gap $g(x)=(1+x)^n-1-nx$. Its slope is $n\big((1+x)^{n-1}-1\big)$. For $x$ between $-1$ and $0$ it isn't above $0$, and for positive $x$ it isn't below. So the gap falls until $0$ and climbs from there. At $0$ it is $0$, and that is its lowest value. This is **Bernoulli's inequality**. For $x=0.01$ and $n=100$ it says "at least double". The calculator says $2.7048$ times.
+To see why, look at the gap $g(x)=(1+x)^n-1-nx$. By Chapter 7 its slope is $n(1+x)^{n-1}-n=n\big((1+x)^{n-1}-1\big)$. If $x$ is positive, $1+x$ is more than $1$, its powers aren't less than $1$, and the slope isn't below $0$. If $x$ lies between $-1$ and $0$, then $1+x$ lies between $0$ and $1$, its powers aren't more than $1$, and the slope isn't above $0$. So the gap never climbs before $0$ and never falls after it. At $0$ it is $0$, and that is its lowest value. This is **Bernoulli's inequality**. For $x=0.01$ and $n=100$ it says "at least double". The calculator says $2.7048$ times.
 
 A limit for the speed is good for something too. A cat does eight metres a second at most, let us say. Then after five seconds he is at most $40$ metres away, wherever he went, because his mean speed was the speed of some instant. The judge calculated with it how far away Euclid could have been during the missing quarter of an hour. In $900$ seconds he makes $7200$ metres, so he could have gone to a place $3.6$ kilometres off and back again.
 
@@ -104,10 +104,10 @@ So there were a great many sausages that he could have reached. The judge gave h
 ::: {.verse}
 **What the Slope Knows**
 
-| If all along the slope is plus,
-| The curve goes up the hill.
-| If all along it's nought for us,
-| The curve is standing still.
+| A slope that's plus along the way
+| Will take you up the hill.
+| A slope that's nought the livelong day
+| Will keep you standing still.
 |
 | From plus to minus, there's a crest,
 | From minus up, a dale.
