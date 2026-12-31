@@ -1,5 +1,5 @@
 ---
-title: How Rare Is That Far?
+title: So Far Out, How Rare Is It?
 form: 2
 quote: "I asked if the cupboard had treated me fairly. The answer was 'probably'. I have framed it."
 by: "The baker, to everybody who comes for bread"
@@ -19,7 +19,7 @@ Let $X$ be the number of heads in one evening. The tosses are independent, and e
 
 First make a guess of your own. Three of four letters with "probably": how many years must one wait for such an evening?
 
-Oliver did not guess. He remembered the promise of chapter 4, which needs only the mean and the variance. The chance to lie at least $d$ away from the mean is at most the variance divided by $d^2$. Here $d$ is $25$:
+Oliver did not guess. He remembered the promise of chapter 4, which needs only the mean and the variance. The chance to lie at least $d$ away from the mean is at most the variance divided by $d^2$. This is **Chebyshev's inequality**. Here $d$ is $25$:
 
 $$\frac{25}{25^2}=\frac1{25}=0.04$$
 
@@ -27,7 +27,7 @@ That is at most one evening in $25$. In a year this could be $365\cdot0.04=14.6$
 
 The promise is true. But it says "at most", and it does not know what $X$ is. It holds for each number with this mean and this variance, so it must be careful enough for the worst of them. We know much more. We know the whole table of $X$, and it hangs on one hanger.
 
-## The stretched pegs
+## Heavier tickets far out
 
 Could we add up the chances of $75$, $76$ and so on up to $100$? That is correct, and the calculating machine of the archivist can do it. By hand it means $26$ terms, and the first one has a numerator with $24$ digits. We are looking for something that fits on one line.
 
@@ -67,19 +67,19 @@ All five statements are true. The best of them is the one with the rarest evenin
 
 ![Figure 3. The bound for each s. Each mark on the left is ten times lower than the one above it.](figs/03-en.svg)
 
-Why is it $3$? A small $s$ hardly stretches the far pegs. A large $s$ stretches the very last ones most, from $90$ to $100$, and they fill the whole $G(s)$, though we did not ask for them. The best $s$ puts the weight where our border is. Look at one toss: after the factor, tails weighs $\frac12$ and heads weighs $\frac12s$. For $s=3$ these are $1$ part and $3$ parts. That is how a coin would look that shows heads in three of four tosses, and a hundred tosses of it have the mean $75$. In tale 9.4 the factor moved the hill. Here it moves the middle from $50$ to exactly $75$.
+Why is it $3$? A small $s$ hardly makes the far tickets heavier. A large $s$ does too much. With $s=10$ most of the weight lies around peg $91$, far beyond our border, and $G(s)$ is large because of it. The best $s$ puts the weight where our border is. Look at one toss: after the factor, tails weighs $\frac12$ and heads weighs $\frac12s$. For $s=3$ these are $1$ part and $3$ parts. That is how a coin would look that shows heads in three of four tosses, and a hundred tosses of it have the mean $75$. In tale 9.4 the factor moved the hill. Here it moves the middle from $50$ to exactly $75$.
 
 ![Figure 4. Blue: a hundred tosses of the fair coin. Orange: the same table after the factor for s = 3, divided by its sum. Its middle is at 75.](figs/04-en.svg)
 
-The derivative says the same. The quotient is smallest where its logarithm $100\ln(1+s)-75\ln s$ has the slope $0$, that is, where $\frac{100}{1+s}=\frac{75}s$. This gives $100s=75+75s$, so $s=3$. The bound is then $\frac{2^{100}}{3^{75}}\approx0.0000021$.
+The derivative says the same. (If you do not know the sign $\ln$, skip this paragraph.) The logarithm $\ln$ undoes the exponential function, it turns products into sums, and the slope of $\ln s$ is $\frac1s$. A quotient is smallest where its logarithm is smallest. Here that is $100\ln(1+s)-75\ln s$ plus a constant. Its slope is $0$ where $\frac{100}{1+s}=\frac{75}s$. This gives $100s=75+75s$, so $s=3$. The bound is then $\frac{2^{100}}{3^{75}}\approx0.0000021$.
 
 ::: {.verse}
 **A Hundred Stamps**
 
 | The coin came down. He read its face
 | And pressed a stamp in its right place.
-| For heads he answered "probably",
-| For tails the stamp would not agree.
+| For heads a hopeful word in red,
+| For tails the other stamp instead.
 | At midnight he had done them all.
 | The ink was low, the pile was tall.
 | A hundred people, still in doubt,
@@ -96,23 +96,23 @@ The archivist then let his machine add the far terms after all. Here are the thr
 | 75 | 1 evening in 25 | 1 in 480,000 | 1 in 3,500,000 |
 | 90 | 1 evening in 64 | 1 in $9.7\cdot10^{15}$ | 1 in $6.5\cdot10^{16}$ |
 
-The promise counts both sides, too few heads and too many. Here the sides are equally likely, so one may halve it, and the column of the promise becomes $8$, $50$ and $128$. Near the middle the new bound is then no better than the old promise. Far out it is another world. For $75$ it is about seven times too large, and the promise is more than a hundred thousand times too large.
+The promise counts both sides, too few heads and too many. Here the sides are equally likely, so one may halve it, and the column of the promise becomes $8$, $50$ and $128$. Near the middle the new bound is then no better than the old promise. Far out it is much better. For $75$ the new bound is about $7$ times too large. The promise in the table is about $142{,}000$ times too large, and half of it is still about $71{,}000$ times too large.
 
 ![Figure 5. The chance of a or more heads, and the two bounds. Each mark on the left is a hundred times lower than the one above it.](figs/05-en.svg)
 
-The reason becomes clear if we take more letters, and ask again for three quarters or more with "probably". The promise for $n$ letters is the variance $\frac n4$ divided by $\left(\frac n4\right)^2$, so $\frac4n$. Ten times as many letters make it ten times smaller. In the new bound, each letter brings a factor of its own, $\frac{1+s}2$ divided by $s^{3/4}$. For $s=3$ this is about $0.877$. Each further letter multiplies the bound by $0.877$ once more. For $100$ letters we get $0.0000021$, and for $1{,}000$ letters we get the tenth power of it: at most one evening in a number with $57$ digits.
+The reason becomes clear if we take more letters, and ask again for three quarters or more with "probably". The promise for $n$ letters is the variance $\frac n4$ divided by $\left(\frac n4\right)^2$, so $\frac4n$. Ten times as many letters make it ten times smaller. In the new bound, $n$ letters give $\left(\frac{1+s}2\right)^n$, divided by $s$ to the power $\frac34n$. So each letter brings one factor of its own, $\frac{1+s}2$ divided by $s^{3/4}$. For $s=3$ this is about $0.877$. Each further letter multiplies the bound by $0.877$ once more. For $100$ letters we get $0.0000021$, and for $1{,}000$ letters we get the tenth power of it: at most one evening in a number with $57$ digits.
 
 ## The evening with one coin
 
 The product came from independence. One evening the archivist was so tired that he tossed one coin for all hundred letters together. Each letter alone still got "probably" with the chance $\frac12$. But now $X$ was $100$ or $0$, and the pad was empty with the chance $\frac12$. The way through $\frac{G(s)}{s^a}$ is still allowed, but $G$ is another function, $\frac12+\frac12s^{100}$. For $a=75$ no $s$ makes the bound smaller than $\frac12$, since it may not be smaller than the truth.
 
-And the function must be finite. For values without steps one writes $s=e^t$ and bounds with $e^{-ta}M(t)$, by the same thought. The town council of tale 9.4 has no finite $M(t)$ for $t>0$, so there is no bound. That fits: the chance that its answer needs more than $1{,}000$ days is one in a thousand, and this is far from impossible.
+And the function must be finite. For values without steps one writes $s=e^t$ and bounds with $e^{-ta}M(t)$, by the same thought. The town council of tale 9.4 has no finite $M(t)$ for $t>0$, so this way gives no bound. That fits: the chance that its answer needs more than $1{,}000$ days is one in a thousand, and this is far from impossible.
 
 ## The road so far
 
 ![Figure 6. From a promise to a bound that knows the whole table.](figs/06-en.svg)
 
-That evening the coin gave $52$ heads. The archivist hung the hanger of the hundred stamps on the curtain rail, beside the umbrellas and the bell. From one function he could now read a chance, a mean and a spread, multiply it for a sum, and bound what lies far out. In chapter 10 the same bound will tell how many crossings of a ferry are enough. In chapter 11 the curves of this chapter will show why there are hills everywhere. And for the council, volume P3 has a relative of $M(t)$ that is finite for each law.
+That evening the coin gave $52$ heads. The archivist hung the hanger of the hundred stamps on the curtain rail, beside the umbrellas and the bell. From one function he could now read a chance, a mean and a spread, multiply it for a sum, and bound what lies far out. In chapter 10 the same bound will tell how many crossings of a ferry are enough. In chapter 11 the functions of this chapter will show why the hill appears wherever many small parts add up. And for the council, volume P3 has a relative of $M(t)$ that is finite for each law.
 
 Alice had cleared the table, but she had kept the eight cards with the factors of the two dice. If one lays them in front of somebody who does not know the answer, will he find the second pair by himself?
 
@@ -120,11 +120,11 @@ Alice had cleared the table, but she had kept the eight cards with the factors o
 
 > **Bound for a count:** let $X$ have values in $0,1,2,\dots$ and the generating function $G$. For each $s>1$ and each $a$,
 >
-> $$P(X\ge a)\le\frac{G(s)}{s^a}.$$
+> $$\mathbb P(X\ge a)\le\frac{G(s)}{s^a}.$$
 >
 > **Bound in general (Chernoff):** for each random variable $X$ and each $t>0$,
 >
-> $$P(X\ge a)\le e^{-ta}\,M_X(t).$$
+> $$\mathbb P(X\ge a)\le e^{-ta}\,M_X(t).$$
 >
 > Each $t>0$ gives a true bound, and one chooses the $t$ that makes it smallest. If $M_X(t)$ is infinite, the line says nothing.
 >
@@ -136,7 +136,7 @@ How to read the signs: with $s=e^t$ the first bound is the second one for a coun
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
-| Stretch the far pegs | The umbrellas with $s=2$ | Bound a far piece without adding it up |
+| Make the far tickets heavier | The umbrellas with $s=2$ | Bound a far piece without adding it up |
 | Choose $s$ yourself | The bowl with its lowest point at $3$ | Get the best bound |
 | Move the middle | The hill from $50$ to $75$ | Know why this $s$ is best |
 | One factor per letter | $0.877$ once more each time | See how fast far values become rare |

@@ -13,28 +13,28 @@ TEXT = {
         yes='probably', no='probably not', ink='74 prints', coin='the coin', letters='100 letters', before='chance', after='chance times 2ᵏ', at='the whole sum: 3.8', peg='number of umbrellas',
         level=['1 in 10', '1 in 100', '1 in 1,000', '1 in 10,000', '1 in 100,000', '1 in 1,000,000'], old='promise of chapter 4', lowest='best: s = 3', exact='exact chance',
         heads='number of heads', fair='fair coin', bent='after the factor, s = 3', border='border 75', best='best bound', promise='promise',
-        far=['1', '1 in 10²', '1 in 10⁴', '1 in 10⁶', '1 in 10⁸', '1 in 10¹⁰', '1 in 10¹²'], a='a',
-        road=[('The promise', 'only mean and variance'), ('Stretch', 'factor sᵏ on each peg'), ('The bound', 'G(s) divided by sᵃ'),
+        far=['1', '1 in 10²', '1 in 10⁴', '1 in 10⁶', '1 in 10⁸', '1 in 10¹⁰', '1 in 10¹²', '1 in 10¹⁴', '1 in 10¹⁶'], a='a',
+        road=[('The promise', 'only mean and variance'), ('Factors', 'sᵏ on each peg k'), ('The bound', 'G(s) divided by sᵃ'),
               ('Best s', 'the middle goes to a'), ('One factor each', 'far values: rare quickly'), ('Conditions', 'independent, finite')],
         titles=['The archivist at a table with ten piles of letters, a coin, two stamps and an ink pad',
                 'Bars for the four chances, and beside them the bars after the factors 1, 2, 4 and 8',
                 'A curve that falls from s = 1 to its lowest point at s = 3 and climbs again until s = 10, with a dashed line for the promise and one for the exact chance',
                 'A blue hill of bars around 50 and an orange hill of bars around 75',
                 'Three falling curves for the borders 50 to 90. The promise stays high, the best bound falls steeply just above the exact chance',
-                'Six boxes: the promise, stretch, the bound, best s, one factor each, conditions']),
+                'Six boxes: the promise, factors, the bound, best s, one factor each, conditions']),
     'vi': dict(
         yes='có lẽ có', no='có lẽ không', ink='đóng 74 lần', coin='đồng xu', letters='100 lá thư', before='xác suất', after='xác suất nhân 2ᵏ', at='cả tổng: 3,8', peg='số ô',
         level=['1 / 10', '1 / 100', '1 / 1000', '1 / 10 000', '1 / 100 000', '1 / 1 000 000'], old='lời hứa của chương 4', lowest='tốt nhất: s = 3', exact='xác suất đúng',
-        heads='số mặt ngửa', fair='đồng xu cân đối', bent='sau khi nhân thừa số, s = 3', border='mốc 75', best='chặn tốt nhất', promise='lời hứa',
-        far=['1', '1 / 10²', '1 / 10⁴', '1 / 10⁶', '1 / 10⁸', '1 / 10¹⁰', '1 / 10¹²'], a='a',
-        road=[('Lời hứa', 'chỉ kỳ vọng và phương sai'), ('Kéo giãn', 'thừa số sᵏ ở mỗi mấu'), ('Cái chặn', 'G(s) chia cho sᵃ'),
-              ('Số s tốt nhất', 'chỗ giữa dời đến a'), ('Mỗi lần một thừa số', 'giá trị xa hiếm đi nhanh'), ('Điều kiện', 'độc lập, hữu hạn')],
+        heads='số mặt ngửa', fair='đồng xu cân đối', bent='sau khi nhân thừa số, s = 3', border='mốc 75', best='chặn trên tốt nhất', promise='lời hứa',
+        far=['1', '1 / 10²', '1 / 10⁴', '1 / 10⁶', '1 / 10⁸', '1 / 10¹⁰', '1 / 10¹²', '1 / 10¹⁴', '1 / 10¹⁶'], a='a',
+        road=[('Lời hứa', 'chỉ kỳ vọng và phương sai'), ('Thẻ xa nặng thêm', 'thừa số sᵏ ở mỗi mấu'), ('Chặn trên', 'G(s) chia cho sᵃ'),
+              ('Số s tốt nhất', 'tâm dời đến a'), ('Mỗi lần một thừa số', 'giá trị xa hiếm đi nhanh'), ('Điều kiện', 'độc lập, hữu hạn')],
         titles=['Ông giữ kho bên bàn có mười chồng thư, một đồng xu, hai con dấu và một hộp mực',
                 'Các cột cho bốn xác suất, bên cạnh là các cột sau khi nhân thừa số 1, 2, 4 và 8',
                 'Đường cong đi xuống từ s = 1 đến điểm thấp nhất tại s = 3 rồi lên lại đến s = 10, có đường đứt nét cho lời hứa và cho xác suất đúng',
                 'Ngọn đồi cột màu xanh quanh số 50 và ngọn đồi cột màu cam quanh số 75',
-                'Ba đường đi xuống theo mốc từ 50 đến 90. Lời hứa vẫn cao, chặn tốt nhất xuống dốc ngay phía trên xác suất đúng',
-                'Sáu ô: lời hứa, kéo giãn, cái chặn, số s tốt nhất, mỗi lần một thừa số, điều kiện']),
+                'Ba đường đi xuống theo mốc từ 50 đến 90. Lời hứa vẫn cao, chặn trên tốt nhất xuống dốc ngay phía trên xác suất đúng',
+                'Sáu ô: lời hứa, thẻ xa nặng thêm, chặn trên, số s tốt nhất, mỗi lần một thừa số, điều kiện']),
 }
 
 
@@ -43,8 +43,9 @@ def stamp(s, x, y, words, w):
     s.rect(x - 5, y - 44, 10, 26, '#8a6a42', INK, 1.5, r=4)
     s.dot(x, y - 48, '#8a6a42', 9)
     s.rect(x - 26, y - 18, 52, 14, '#8a6a42', INK, 1.5, r=2)
-    s.rect(x - w / 2, y + 36, w, 28, '#fff', ONE['RED'], 2, r=3)
-    s.text(x, y + 55, words, ONE['RED'], bold=True, size=15)
+    s.line(x, y - 57, x, y - 72, GREY, 1.5)
+    s.rect(x - w / 2, y - 100, w, 28, '#fff', ONE['RED'], 2, r=3)
+    s.text(x, y - 81, words, ONE['RED'], bold=True, size=15)
 
 
 def draw(lang, t, num):
@@ -121,12 +122,12 @@ def draw(lang, t, num):
     s.line(*q(74.5, 0), q(74.5, 0)[0], 48, INK, 1.8, '6 5')
     s.text(q(74.5, 0)[0], 40, t['border'], size=15)
     s.text(q(50, 0)[0], 84, t['fair'], bold=True, size=15)
-    s.text(q(88, 0)[0] - 6, 66, t['bent'], bold=True, size=15 if lang == 'en' else 14)
+    s.text(q(88, 0)[0] + 10, 66, t['bent'], bold=True, size=15 if lang == 'en' else 14)
     s.text(365, 300, t['heads'], size=15)
     s.save('04', lang, next(names))
 
     s = Sheet(700, 420)
-    q = Plane(110 - 50 * 11, 30, 11, 26)
+    q = Plane(110 - 50 * 11, 30, 11, 19)
     for i, words in enumerate(t['far']):
         s.line(*q(50, -2 * i), *q(90, -2 * i), PALE, 1)
         s.text(102, q(0, -2 * i)[1] + 5, words, GREY, at='end', size=14)
@@ -135,8 +136,8 @@ def draw(lang, t, num):
     for k in range(50, 91, 10):
         s.text(q(k, 0)[0], 384, k, GREY, size=14)
     s.text(340, 410, t['a'], size=15)
-    shown = [k for k in range(51, 91) if log10(float(tail(k))) > -12.7]
-    low = [k for k in range(51, 91) if log10(float(bound(best(k), k))) > -12.7]
+    shown = [k for k in range(51, 91) if log10(float(tail(k))) > -17.2]
+    low = [k for k in range(51, 91) if log10(float(bound(best(k), k))) > -17.2]
     s.curve([q(k, min(0, log10(float(promise(k))))) for k in range(51, 91)], INK, 3)
     s.curve([q(k, log10(float(bound(best(k), k)))) for k in low], ORANGE, 3)
     s.curve([q(k, log10(float(tail(k)))) for k in shown], BLUE, 3)
