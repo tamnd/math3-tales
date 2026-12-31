@@ -7,15 +7,15 @@ from sums import NEED
 TEXT = {
     'en': dict(mark='mark', spans='height, spans', wicks='{} wicks', full='the full curve', need='wicks', edge='edge', rope='rope', at='at mark {}',
                first='First game', second='Second game', keeper='the keeper names a number', oliver='Oliver goes to a mark', w1='Oliver wins', w2='the keeper wins', band='band',
-               jump='jump of 1 span', thin='band of 0.1', half='halfway', yours='your mark', wick='wick',
+               jump='jump of 1 span', never='cannot be', thin='band of 0.1', half='halfway', yours='your mark', wick='wick',
                road=[('One number for all marks?', 'the marks of an interval'), ('The whole ring', 'first lamp: no'), ('Behind a rope', 'always yes'), ('Up to the edge', 'yes, if the bill is finite'),
                      ('No jump behind the rope', 'a thin band shows it'), ('No jump in the ring', 'a rope halfway to the edge')],
                titles=['The curve of the first lamp and three running heights', 'The number of wicks at four marks', 'The bet in two orders', 'The band around the curve between two ropes',
                        'Sizes of shares at the rope and behind it', 'A jump against a thin band, and a rope halfway', 'Where one number of wicks is enough, and what follows']),
     'vi': dict(mark='vạch', spans='độ cao, gang', wicks='{} sợi bấc', full='đường cong đầy đủ', need='số sợi bấc', edge='mép', rope='dây thừng', at='ở vạch {}',
                first='Kiểu thứ nhất', second='Kiểu thứ hai', keeper='bác giữ đèn hô một số', oliver='Oliver chọn một vạch', w1='Oliver thắng', w2='bác giữ đèn thắng', band='dải',
-               jump='nhảy 1 gang', thin='dải 0,1', half='chính giữa', yours='vạch đang xét', wick='sợi bấc',
-               road=[('Một số cho mọi vạch?', 'các vạch của một quãng'), ('Cả vòng sáng', 'đèn đầu tiên: không'), ('Phía trong dây', 'luôn có'), ('Tới tận mép', 'có, nếu hóa đơn hữu hạn'),
+               jump='nhảy 1 gang', never='không thể có', thin='dải 0,1', half='chính giữa', yours='vạch đang xét', wick='sợi bấc',
+               road=[('Một số cho mọi vạch?', 'các vạch của một đoạn'), ('Cả vòng sáng', 'đèn đầu tiên: không'), ('Phía trong dây', 'luôn có'), ('Tới tận mép', 'có, nếu hóa đơn hữu hạn'),
                      ('Trong dây: không nhảy', 'nhờ một dải hẹp'), ('Cả vòng: không nhảy', 'chăng dây ở chính giữa')],
                titles=['Đường cong của ngọn đèn đầu tiên và ba độ cao dở dang', 'Số sợi bấc cần ở bốn vạch', 'Cuộc cá cược theo hai thứ tự', 'Dải quanh đường cong ở giữa hai sợi dây',
                        'Độ lớn các phần góp ở chỗ chăng dây và phía trong', 'Bước nhảy trước một dải hẹp, và sợi dây ở chính giữa', 'Khi nào một số sợi bấc là đủ, và được gì']),
@@ -52,7 +52,7 @@ def heights(t, num):
         x, v = pts[-1]
         s.text(x0 + u + 12, y0 - v * h + (0 if k == 20 else 5), t['wicks'].format(k), colour, 'start', 14, True)
     s.curve([(x0 + x * u, y0 - full(x) * h) for x in xs if full(x) < 12.6], BLUE, 3.5)
-    s.text(x0 + .8 * u, y0 - 7.6 * h, t['full'], BLUE, 'end', 15, True)
+    s.text(x0 + .74 * u, y0 - 7.6 * h, t['full'], BLUE, 'end', 15, True)
     s.text(20, 24, t['spans'], at='start', size=15)
     s.text(x0 - .25 * u, y0 + 44, t['mark'], size=14)
     return s
@@ -108,7 +108,10 @@ def band(t, num):
 def shares(t, num):
     s = Sheet(700, 290)
     y0, h, w = 220, 250, 24
-    for x0, x, name in ((30, .5, t['at'].format(num(.5))), (255, .7, t['at'].format(num(.7))), (480, .9, t['rope'] + ', ' + num(.9))):
+    for v in (.2, .4, .6):
+        s.line(40, y0 - v * h, 690, y0 - v * h, PALE, 1)
+        s.text(34, y0 - v * h + 5, num(v), at='end', size=13)
+    for x0, x, name in ((45, .5, t['at'].format(num(.5))), (270, .7, t['at'].format(num(.7))), (495, .9, t['rope'] + ', ' + num(.9))):
         s.line(x0, y0, x0 + 8 * w, y0, INK, 1.5)
         for i in range(8):
             n = i + 4
@@ -137,6 +140,7 @@ def jump(t, num):
     s.dot(x0, y0 - f(0) - 96, '#ffffff', 3)
     s.line(x0, y0 - f(0) - 88, x0, y0 - f(0) - 4, INK, 1.4, '5 4')
     s.text(x0 - 12, y0 - f(0) - 52, t['jump'], at='end', size=15, bold=True)
+    s.text(x0 + 60, y0 - f(0) - 68, t['never'], BLUE, 'start', 15, True)
     s.text(x0 + 60, y0 - f(0) + 34, t['thin'], ORANGE, 'start', 15, True)
     # right: the marks from 0.96 to 1, to scale
     a, c, y = 420, 650, 180
