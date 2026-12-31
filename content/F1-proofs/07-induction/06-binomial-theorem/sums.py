@@ -1,5 +1,5 @@
 """The numbers of tale 7.6. The names are for figs.py; run this file to test all of them."""
-from itertools import combinations, product
+from itertools import combinations, permutations, product
 from math import comb, factorial
 
 
@@ -43,6 +43,7 @@ if __name__ == '__main__':
     assert 16 + 4 * 8 + 6 * 4 + 4 * 2 + 1 == 81 == 3 ** 4
     # jumps
     assert 5 * 4 // 2 == 10 and 10 * 9 * 8 == 720 and 720 // 6 == 120 == comb(10, 3)
+    assert len(set(permutations((2, 4, 9)))) == 6 and 5 * 4 * 3 * 2 // (3 * 2) == 5 * 4
     assert 6 * 5 * 4 // 6 == 20 and 2 ** 6 == 64
     assert (1 + 1) ** 3 == 8
     for x in range(-5, 9):

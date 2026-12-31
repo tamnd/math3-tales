@@ -6,10 +6,10 @@ from sums import ROWS
 STONE = '#dcd8cc'
 TEXT = {
     'en': dict(row='row', l='left', r='right', L='L', R='R', a='Euclid at a stone', a1='left or right, turn after turn', b='A row of brackets', b1='a or b, bracket after bracket',
-               m='The same words', m1='row n, stone k: k times R, or k times b', x='Sum of the two above', x1='the last letter: L or R', y='Choose k out of n', y1='the places of the R', z='Binomial theorem', z1='(a + b) to the n',
+               m='The same rows of letters', m1='row n, stone k: k times R, or k times b', x='Sum of the two above', x1='the last letter: L or R', y='Choose k out of n', y1='the places of the R', z='Binomial theorem', z1='(a + b) to the n',
                t1='A triangle of stones, rows 0 to 4, with the cat at the top', t2='Two stones of row 3 and the middle stone of row 4', t3='A triangle of numbers, rows 0 to 6', t4='A square floor of 8 by 8 tiles with two square carpets', t5='Row 4 and row 5 with two arrows from each number of row 4', t6='Boxes that carry the results'),
     'vi': dict(row='hàng', l='trái', r='phải', L='T', R='P', a='Euclid trên phiến đá', a1='trái hoặc phải, hết lần này đến lần khác', b='Một dãy dấu ngoặc', b1='a hoặc b, hết ngoặc này đến ngoặc khác',
-               m='Cùng những dãy chữ', m1='hàng n, phiến k: có k chữ P, hay k chữ b', x='Tổng của hai số ở trên', x1='chữ cuối cùng: T hoặc P', y='Chọn k trong n', y1='chỗ của các chữ P', z='Định lý nhị thức', z1='(a + b) mũ n',
+               m='Chung một loại dãy chữ', m1='hàng n, phiến k: có k chữ P, hay k chữ b', x='Tổng của hai số ở trên', x1='chữ cuối cùng: T hoặc P', y='Chọn k trong n', y1='chỗ của các chữ P', z='Định lý nhị thức', z1='(a + b) mũ n',
                t1='Tam giác các phiến đá, hàng 0 đến hàng 4, con mèo ở trên đỉnh', t2='Hai phiến của hàng 3 và phiến giữa của hàng 4', t3='Tam giác các số, hàng 0 đến hàng 6', t4='Nền vuông 8 nhân 8 viên gạch với hai tấm thảm vuông', t5='Hàng 4 và hàng 5, mỗi số của hàng 4 có hai mũi tên', t6='Các ô đỡ lấy kết luận'),
 }
 
@@ -63,7 +63,7 @@ def draw(lang, t, num):
     s.save('02', lang, t['t2'])
 
     s = Sheet(700, 392)
-    triangle(s, 7, 372, 32, 86, 54, {(4, 1): BLUE, (4, 2): BLUE, (5, 2): ORANGE}, w=29, h=18)
+    triangle(s, 7, 372, 32, 86, 54, {(3, 1): BLUE, (3, 2): BLUE, (4, 2): ORANGE}, w=29, h=18)
     for n in range(7):
         s.text(52, 38 + 54 * n, f"{t['row']} {n}")
     s.save('03', lang, t['t3'])
