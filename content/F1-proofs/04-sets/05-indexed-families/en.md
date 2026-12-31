@@ -5,17 +5,17 @@ quote: "Dear customer, your parcel is in the next box."
 by: "Notice on every box of the shelf"
 ---
 
-On Wednesday morning Alice was found on the long shelf in the corridor. She lay on her stomach with a magnifying glass and had got to box number $1000$. "It is not the last one," she said without looking up.
+On Wednesday morning Alice was found at the long shelf in the corridor, at the end by the wall. She stood on tiptoe with a magnifying glass and had got to box number $1000$. "It is not the last one," she said without looking up.
 
 The shelf was one metre long and began at the wall. On it stood boxes without a floor, one inside the other, and all of them began at the wall too. Box $1$ reached one metre along the shelf, box $2$ half a metre, box $3$ a third of a metre, and box $n$ reached $\frac1n$ of a metre. Box $40$ was $2.5$ centimetres long. Box $1000$ was as long as a grain of sand is wide, one millimetre. After it came box $1001$.
 
 On the wall hung a sheet from Quonna: "What lies in *all* boxes is to be packed first." Oliver had already prepared a red label for it. What do you stick it on?
 
-![Figure 1. The first boxes on the shelf. Each one begins at the wall and is shorter than the one before.](figs/01-en.svg)
+![Figure 1. The first boxes on the shelf. Each one begins at the wall and is shorter than the one before. Alice is looking for the last one.](figs/01-en.svg)
 
 ## Three evenings
 
-Quonna did not think much of climbing about on shelves before breakfast. She took down the visitors' book of the house. In it stood the guests of the last three evenings.
+Quonna did not think much of counting boxes before breakfast. She took down the visitors' book of the house. In it stood the guests of the last three evenings.
 
 | Evening | Guests |
 |---|---|
@@ -35,9 +35,9 @@ Whoever has tried to find an evening for three friends knows this. The first can
 
 ## A box for each number
 
-When each index has its own set, we speak of a **family of sets**. In the visitors' book the index was a day. On the shelf it is a number: the family is $A_1,A_2,A_3,\ldots$, and $A_n$ holds all places that are less than $\frac1n$ metre away from the wall. The wall itself does not belong to it, for one cannot put anything into a wall. So $A_n=(0,\frac1n)$.
+Often we have many sets and want to say which one we mean. The name tag of a set is then called its **index**. When each index has its own set, we speak of a **family of sets**. In the visitors' book the index was a day: Sunday had one set of guests, Monday another. On the shelf it is a number: the family is $A_1,A_2,A_3,\ldots$, and $A_n$ holds all places that are less than $\frac1n$ metre away from the wall. For now the wall itself does not count. So $A_n=(0,\frac1n)$.
 
-The two old words can now work on endlessly many boxes at once:
+Union and intersection can now work on endlessly many boxes at once:
 
 $$
 \begin{aligned}
@@ -48,7 +48,7 @@ $$
 
 The union is quickly found. All boxes lie inside box $1$, so together they hold just what box $1$ holds. The red label is about the intersection.
 
-Oliver had a reason to be full of hope. In no box is there nothing. The first ten boxes have something in common, namely all that lies in box $10$. The first thousand have something in common, namely all that lies in box $1000$. However far you go, there is always something left. "So there is also something that is in all of them," he said.
+Oliver had a reason to be full of hope. There is room in every box. The first ten boxes have something in common, namely all that lies in box $10$. The first thousand have something in common, namely all that lies in box $1000$. However far you go, there is always something left. "So there is also something that is in all of them," he said.
 
 ![Figure 3. The boxes one below the other. The dashed line shows the bead at 0.3 metre: it is in three boxes, and box 4 is too short for it.](figs/03-en.svg)
 
@@ -64,7 +64,7 @@ Oliver put it down at $0.3$ metre. Box $1$ held it, box $2$ held it, and so did 
 | $0.01$ m | $1$ to $99$ | $100$ |
 | $0.000\,001$ m | $1$ to $999\,999$ | $1\,000\,000$ |
 
-![Figure 4. Very close to the bead at one centimetre. Box 99 still goes past it, and box 100 ends just there.](figs/04-en.svg)
+![Figure 4. Very close to the bead at one centimetre. Box 99 still goes past it, and box 100 ends just there. At the two slashes a long piece of each box is left out.](figs/04-en.svg)
 
 ::: {.verse}
 **The Bead on the Shelf**
@@ -80,7 +80,7 @@ Oliver put it down at $0.3$ metre. Box $1$ held it, box $2$ held it, and so did 
 |     And still not in them all.
 :::
 
-Three beads that fail are only three examples. But one can see what happens each time. If the bead lies at the fraction $\frac pq$ of a metre, then box $q$ throws it out: this box reaches only to $\frac1q$, and $\frac1q\le\frac pq$. And for *each* place $x>0$, whether it is a fraction or not, there is a whole number $n$ with $n>\frac1x$. Then $\frac1n<x$, and box $n$ is too short. That there is always such a number $n$ we take on trust here. It is called the **property of Archimedes**, and the volume about the real numbers will prove it.
+Three beads that fail are only three examples. But one can see what happens each time. If the bead lies at the fraction $\frac pq$ of a metre, then box $q$ throws it out: this box reaches only to $\frac1q$, and $\frac1q\le\frac pq$. And for *each* place $x>0$, whether it is a fraction or not, there is a box that is too short. Take a whole number $n$ with $n>\frac1x$. Then $n\cdot x>1$, and so $x>\frac1n$. For $x=0.3$ this is $\frac1x=3.33\ldots$, so $n=4$ will do, and $\frac14$ is less than $0.3$. Why is there always such an $n$? It says that the length $x$, taken often enough, gets longer than one metre. We take that on trust here. It is called the **property of Archimedes**, and the volume about the real numbers will prove it.
 
 So each place is thrown out by some box, and nothing lies in all of them:
 
@@ -90,7 +90,7 @@ Quonna took the red label and put it back into the drawer.
 
 ## Where the hope was wrong
 
-Each step of Oliver was right up to the word "so". "Each box has a bead" allows a different bead for each box. "One bead is in each box" needs one that does it all alone. In Chapter 2 you saw that "for each" and "there is" must not change places, and here endlessly many boxes hang on it.
+Each step of Oliver was right up to the word "so". "Each box has a bead" allows a different bead for each box. "One bead is in each box" needs one and the same bead for all of them. In Chapter 2 you saw that "for each" and "there is" must not change places, and here endlessly many boxes hang on it.
 
 ![Figure 5. On the left each box has its own bead. On the right one bead would have to lie in each box, and it fails.](figs/05-en.svg)
 
@@ -98,19 +98,19 @@ For the first ten boxes the hope was right, because there is a *last* box there.
 
 ## A nail in the wall
 
-One thing did hang there after all. In the wall, just where the shelf began, there was a small brass nail. If the wall counts too, box $n$ is the interval $[0,\frac1n]$, and the nail at the place $0$ lies in each of them. Any other place is thrown out as before. So this time the intersection is not empty:
+There was one thing after all. In the wall, just where the shelf began, there was a small brass nail. If the wall counts too, box $n$ is the interval $[0,\frac1n]$, and the nail at the place $0$ lies in each of them. What about a bead at $\frac12$? Box $2$ now holds its end, so it no longer throws this bead out. But box $3$ does, because $\frac13<\frac12$. It is the same for each place $x>0$: there is an $n$ with $\frac1n<x$, and then $x$ is outside box $n$, with or without its end. So this time the intersection is not empty:
 
 $$\bigcap_{n}\left[0,\tfrac1n\right]=\{0\}$$
 
-Alice held the red label over the nail. Nobody had to pack it, said Quonna, for it was holding up the shelf.
+Alice held the red label over the nail. Quonna told her to leave the nail where it was. It was holding up the shelf.
 
 ![Figure 6. With the wall, the nail at 0 lies in each box. It is the only place that does.](figs/06-en.svg)
 
-At noon a cloth had to go over the shelf against the dust. Quonna pulled it from the right towards the wall. At step $n$ a piece of $\frac1n$ metre was still open, so the cloth covered $B_n=(\frac1n,1]$. No step covers everything. But each place $x>0$ gets covered at *some* step, as soon as $\frac1n<x$. The union of all steps is therefore $(0,1]$. The nail is never covered.
+At noon a cloth had to go over the shelf against the dust. Quonna pulled it from the right towards the wall. At step $n$ a piece of $\frac1n$ metre was still open, so the cloth covered $B_n=(\frac1n,1]$. At step $1$ nothing was covered yet, at step $2$ the right half, and no step covers everything. But each place $x>0$ gets covered at *some* step, as soon as $\frac1n<x$. The union of all steps is therefore $(0,1]$. The nail is never covered.
 
 ![Figure 7. The cloth at steps 2 to 6, and at the bottom the union of all steps. The wall stays open.](figs/07-en.svg)
 
-De Morgan is at home here too. To be outside the union means to be outside *each* of the sets. To be outside the intersection means to be outside *at least one* of them. The "not" goes in, and the big sign turns over.
+De Morgan's laws hold here too. Go back to the visitors' book. The milkman never came. He is outside the union, and that means outside *each* of the three sets. The postman is outside the intersection, and for that one evening is enough: he is outside *at least one* of the sets, the one for Tuesday. The "not" goes in, and the big sign turns over.
 
 ## The road so far
 
@@ -149,17 +149,17 @@ Quonna wrote on the shelf: "Goes as a whole." On the stairs to the attic stood a
 >
 > **The shelf**, with $n=1,2,3,\ldots$: $\bigcap(0,\frac1n)=\varnothing$, $\bigcap[0,\frac1n]=\{0\}$, $\bigcup(\frac1n,1]=(0,1]$.
 
-The big signs $\bigcup$ and $\bigcap$ are the small ones for many sets at once, and below them stands which indices take part. The union belongs to "there is", the intersection to "for all". Why must $I$ not be empty for the intersection? With no box at all there is no box that throws anything out. Then everything whatsoever would be in the intersection, and in 4.7 you will see that there is no box for everything.
+The big signs $\bigcup$ and $\bigcap$ are the small ones for many sets at once, and below them stands which indices take part. The union belongs to "there is", the intersection to "for all". Why must $I$ not be empty for the intersection? A thing is outside the intersection only if some box throws it out. With no box at all, nothing is ever thrown out, and the intersection would have to hold everything. In 4.7 you will see that no set holds everything.
 
 ## Alice's notebook
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
-| $\bigcup A_i$ | A card for each guest who came once | "In at least one" |
+| $\bigcup A_i$ | A card for each guest who came at least once | "In at least one" |
 | $\bigcap A_i$ | The cake for nobody | "In each one" |
 | $\bigcap(0,\frac1n)=\varnothing$ | The bead that is pushed on and on | Finitely many boxes are not all boxes |
 | $\bigcap[0,\frac1n]=\{0\}$ | The brass nail | The end point decides |
-| "Each has one" and "one for each" | Crowns for kings | Keep "for each" and "there is" in order |
+| "Each has one" and "one for all" | Crowns for kings | Keep "for each" and "there is" in order |
 
 ## Think about it
 

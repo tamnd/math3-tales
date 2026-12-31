@@ -7,7 +7,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from kit import person  # noqa: E402
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both  # noqa: E402
 from sums import EVENINGS, GUESTS, inside  # noqa: E402
-from things import CARD, EDGE, RED, block, piece  # noqa: E402
+from things import CARD, EDGE, RED, block, piece, signs  # noqa: E402
 
 TEXT = {
     'en': dict(
@@ -23,13 +23,13 @@ TEXT = {
                 'Five bars that end at one and come nearer and nearer to the wall, and their union',
                 'Two words at the bottom, then family, union and intersection, and three results on top']),
     'vi': dict(
-        wall='bức tường', metre='1 mét', half='½', box='hộp', guests=['thợ bánh', 'đưa thư', 'chỉnh đàn', 'bà cô', 'làm vườn', 'ống khói'], days=['Chủ nhật', 'Thứ Hai', 'Thứ Ba'], card='được thiệp: 6', cake='được bánh: 0',
+        wall='bức tường', metre='1 mét', half='½', box='hộp', guests=['thợ bánh', 'đưa thư', 'lên dây đàn', 'bà dì', 'làm vườn', 'thông ống khói'], days=['Chủ nhật', 'Thứ Hai', 'Thứ Ba'], card='được thiệp: 6', cake='được bánh: 0',
         cm='1 cm', out='nằm ngoài', each='Mỗi hộp có một hạt', one='Một hạt trong mọi hộp?', nail='chiếc đinh', only='trong mọi hộp: chỉ có 0', step='bước', union='gộp mọi bước: (0; 1]', bar='(0; 1/{})', nbar='[0; 1/{}]', cbar='(1/{}; 1]',
         road=[('"Tồn tại", "với mọi"', 'Chương 2'), ('Mỗi chỉ số một hộp', '1, 2, 3, ... hay một ngày'), ('Hợp', 'thuộc ít nhất một'), ('Giao', 'thuộc mọi'), ('Không có hộp cuối', '⋂ (0; 1/n) = ∅'), ('Tính cả bức tường', '⋂ [0; 1/n] = {0}'), ('Tấm vải', '⋃ (1/n; 1] = (0; 1]')],
         titles=['Những chiếc hộp lồng nhau, chiếc nào cũng bắt đầu từ bức tường. Alice cầm kính lúp nhìn cái kệ',
                 'Bảng ba buổi tối và sáu người khách, đánh dấu bằng chấm. Không người khách nào có chấm ở cả ba buổi',
                 'Bảy thanh bắt đầu từ bức tường, dài một, một nửa, một phần ba và cứ thế. Đường nét đứt ở 0,3 gặp ba thanh đầu',
-                'Đầu cuối của các hộp 98 đến 101 quanh chỗ một xăng-ti-mét, và hạt cườm ở đúng một xăng-ti-mét',
+                'Đầu mút của các hộp 98 đến 101 quanh chỗ một xăng-ti-mét, và hạt cườm ở đúng một xăng-ti-mét',
                 'Bên trái năm hộp với năm hạt cườm, bên phải năm hộp và một hạt cườm nằm ngoài các hộp ngắn',
                 'Năm thanh tính cả bức tường. Chiếc đinh ở 0 nằm trong tất cả',
                 'Năm thanh kết thúc ở một, mỗi lúc một gần bức tường hơn, và hợp của chúng',
@@ -48,34 +48,34 @@ def bead(s, x, y, r=7, colour=RED):
 
 
 def draw(lang, t, num):
-    s = Sheet(700, 290)
-    x0, w = 44, 520
-    wall(s, x0, 20, 216)
-    s.rect(x0, 222, 560, 14, '#b98a4e', EDGE, 1.5)
+    s = Sheet(700, 360)
+    x0, w = 44, 600
+    wall(s, x0, 20, 336)
+    s.rect(x0, 222, 640, 14, '#b98a4e', EDGE, 1.5)
     for n in range(1, 9):
         high = 170 - 17 * (n - 1)
         s.rect(x0, 222 - high, w / n, high, CARD, EDGE, 2, opacity=.5)
     for n in range(1, 5):
         s.text(x0 + w / n - 12, 222 - 170 + 17 * (n - 1) + 24, str(n), size=16, bold=True, at='end')
-    s.text(x0, 262, '0', size=15)
     s.text(x0 + w / 2, 262, t['half'], size=16)
     s.text(x0 + w, 262, t['metre'], size=15)
-    s.add(person('alice', 636, 234, 1, -1, arm=20))
-    s.line(596, 168, 584, 156, INK, 5)
-    s.add(f'<circle cx="574" cy="146" r="15" fill="#eef6fb" fill-opacity=".8" stroke="{INK}" stroke-width="4"/>')
+    s.line(20, 354, 684, 354, GREY, 1.5)
+    s.add(person('alice', 112, 354, 1.05, -1, arm=150))
+    s.line(75, 262, 63, 244, INK, 5)
+    s.add(f'<circle cx="54" cy="230" r="15" fill="#eef6fb" fill-opacity=".8" stroke="{INK}" stroke-width="4"/>')
     s.save('01', lang, t['titles'][0])
 
     s = Sheet(700, 260)
     for j, name in enumerate(t['guests']):
-        s.text(196 + 92 * j, 36, name, size=15, bold=True)
-        s.line(150 + 92 * j, 50, 150 + 92 * j, 196, PALE, 1.5)
+        s.text(190 + 89 * j, 36, name, size=13 if lang == 'vi' else 15, bold=True)
+        s.line(145 + 89 * j, 50, 145 + 89 * j, 196, PALE, 1.5)
     for i, (day, who) in enumerate(zip(t['days'], EVENINGS.values(), strict=True)):
         y = 74 + 48 * i
         s.line(20, y - 24, 690, y - 24, GREY, 1.5)
         s.text(136, y + 6, day, at='end', bold=True)
         for j, guest in enumerate(GUESTS):
             if guest in who:
-                s.dot(196 + 92 * j, y, BLUE, 11)
+                s.dot(190 + 89 * j, y, BLUE, 11)
     s.line(20, 194, 690, 194, GREY, 1.5)
     s.text(270, 230, t['card'], BLUE, bold=True, size=18)
     s.text(560, 230, t['cake'], ORANGE, bold=True, size=18)
@@ -105,11 +105,15 @@ def draw(lang, t, num):
     s = Sheet(700, 250)
     def near(v):  # centimetres from 0.96 to 1.03
         return 130 + (float(v) - .97) * 9000
+    wall(s, 130, 14, 186)
     s.line(near(1), 16, near(1), 204, ORANGE, 2, '6 5')
     for i, n in enumerate((98, 99, 100, 101)):
         y = 40 + 44 * i
         s.text(96, y + 6, f'{t["box"]} {n}', at='end', bold=True)
-        s.line(112, y, near(F(100, n)), y, BLUE if n < 100 else GREY, 8)
+        s.line(130, y, near(F(100, n)), y, BLUE if n < 100 else GREY, 8)
+        s.poly([(186, y + 10), (194, y - 10), (206, y - 10), (198, y + 10)], '#fff', '#fff', 1)
+        s.line(186, y + 10, 194, y - 10, INK, 2)
+        s.line(198, y + 10, 206, y - 10, INK, 2)
         s.add(f'<circle cx="{near(F(100, n)):.1f}" cy="{y}" r="8" fill="#fff" stroke="{BLUE if n < 100 else GREY}" stroke-width="3"/>')
         if n < 100:
             bead(s, near(1), y, 8)
@@ -136,18 +140,18 @@ def draw(lang, t, num):
 
     s = Sheet(700, 300)
     place = scale(140, 500)
-    wall(s, 140, 14, 220)
+    wall(s, 140, 14, 256)
     for n in range(1, 6):
         y = 40 + 40 * (n - 1)
         s.text(110, y + 6, t['nbar'].format(n), at='end', bold=True)
         piece(s, place, y, 0, F(1, n), True, True)
         s.dot(140, y, ORANGE, 7)
-    s.arrow(130, 246, 672, 246, GREY, 1.5, head=8)
-    s.path('M128 252 L140 246 L128 240 Z', '#d9a441', INK, 1.2)
+    s.arrow(140, 246, 672, 246, GREY, 1.5, head=8)
+    s.path('M120 246 L128 242 H142 V238 H147 V254 H142 V250 H128 Z', '#e8b030', INK, 1.4)
     for v, words in ((0, '0'), (F(1, 2), num(.5)), (1, '1 m')):
-        s.line(place(v), 241, place(v), 251, GREY, 1.5)
-        s.text(place(v), 270, words, size=15)
-    s.text(104, 270, t['nail'], ORANGE, at='end', size=15, bold=True)
+        s.line(place(v), 247 if v == 0 else 241, place(v), 251, GREY, 1.5)
+        s.text(place(v) + (10 if v == 0 else 0), 274, words, size=15)
+    s.text(112, 251, t['nail'], ORANGE, at='end', size=15, bold=True)
     s.text(460, 200, t['only'], ORANGE, bold=True, size=18)
     s.save('06', lang, t['titles'][5])
 
@@ -179,6 +183,7 @@ def draw(lang, t, num):
     s.arrow(180, 114, 130, 82, INK, 2)
     s.arrow(470, 114, 380, 82, INK, 2)
     s.arrow(530, 114, 570, 82, INK, 2)
+    signs(s)
     s.save('08', lang, t['titles'][7])
 
 
