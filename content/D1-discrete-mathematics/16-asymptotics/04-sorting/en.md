@@ -180,6 +180,6 @@ How to read the signs: $\lceil x\rceil$ is $x$ rounded up to a whole number, so 
 
 ## History notes
 
-**A sort with a wink.** Many computer lists are nearly in order before anybody sorts them. In the source code of the language Python there is a text by Tim Peters about a way to use this. It goes over the list once, looks for pieces that are in order already, makes pieces that are too short longer by insertion, and merges the pieces. For a list of $N$ things that is in order from the start, $N-1$ comparisons are enough. He calls it an adaptive, stable, natural mergesort (adaptive: it uses the order that is there; stable: equal things keep their order), and gives it a modest name: "timsort (hey, I earned it <wink>)".
+**A sort with a wink.** Many computer lists are nearly in order before anybody sorts them. In the source code of the language Python there is a text by Tim Peters about a way to use this. It goes over the list once, looks for pieces that are in order already, makes pieces that are too short longer by insertion, and merges the pieces. For a list of $N$ things that is in order from the start, $N-1$ comparisons are enough. He calls it an adaptive, stable, natural mergesort (adaptive: it uses the order that is there; stable: equal things keep their order), and gives it a modest name: "timsort (hey, I earned it \<wink\>)".
 
 *Source: T. Peters, listsort.txt, in the folder Objects of the source code of CPython.*
