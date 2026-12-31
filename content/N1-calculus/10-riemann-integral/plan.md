@@ -30,7 +30,7 @@ Boards measure from inside and are orange. Sheets measure from outside and are b
 | 10.4 | If the depth only grows, the errors stack in one column | One needs a formula for the river | Oliver tidies the leftover pieces |
 | 10.4 | No continuity is needed there, also with infinitely many steps | A jump spoils the area | A staircase without a last step |
 | 10.4 | If the edge is continuous on a closed piece, one width of strip serves everywhere | A hill needs its own trick | The garden, with a level of trust: uniform continuity |
-| 10.4 | It fails when the depth has no bound | Continuous is enough | A ditch at the gate |
+| 10.4 | It fails when the depth has no bound | Continuous is enough | A marsh at the gate |
 | 10.5 | Pieces add up, also in any order of the ends | The walk back also counts as plus | Three buyers |
 | 10.5 | Sums and multiples of functions | The lowest of a sum is the sum of the lowest | A field with a slanting path |
 | 10.5 | Land below the road counts as a debt, and the integral of the size does not | Less than nothing cannot be an area | The garden that is owed |
@@ -46,7 +46,7 @@ Boards measure from inside and are orange. Sheets measure from outside and are b
 | 10.8 | Dirichlet's function has no Riemann integral | Finer posts always help | A blade of grass at each fraction |
 | 10.8 | The fractions can be covered with as little as one likes | Dense means much | Ribbons that are halved |
 | 10.8 | Thomae's function has an integral, although it jumps at each fraction | Too many jumps spoil it | Shorter blades |
-| 10.8 | Lebesgue's criterion, told on trust | | A table of four meadows |
+| 10.8 | Lebesgue's criterion, told on trust | | A table of three pieces of land |
 | 10.8 | A limit of integrable functions need not be integrable | | One blade more each day |
 | 10.9 | Three experiments: squares on a plate, four posts, a tray of rice | | The Road Office wants an account |
 
