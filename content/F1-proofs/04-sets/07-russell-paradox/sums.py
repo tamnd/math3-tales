@@ -1,55 +1,29 @@
-"""Numbers of the tale F1 4.7. Lists are rows of ticks: row a, column b is 1 if the list a names the list b."""
+"""The five lists in the folder of F1 4.7: who names whom, the diagonal, and what no list can do."""
 from itertools import product
 
-# The string: 61 lists of boxes, then nineteen strips. Strip k (k > 1) names strip k - 1. Strip 1 names the 61 lists, the other eighteen strips and itself.
-box, strip = [f'box {i}' for i in range(1, 62)], [f'strip {i}' for i in range(1, 20)]
-string = box+strip
-names = {b: set() for b in box} | {strip[k]: {strip[k-1]} for k in range(1, 19)} | {strip[0]: set(box) | set(strip[1:]) | {strip[0]}}
-assert len(string) == 61+19 == 80 == len(names[strip[0]])
-assert all(any(x in names[y] for y in string) for x in string)
-last = {x for x in string if x not in names[x]}
-assert len(last) == 79 == 60+19 and strip[0] not in last
+LISTS = ('kitchen', 'hats', 'stain', 'all', 'paper')
+NAMES = {'kitchen': {'kettle', 'spoon', 'string', 'duck', 'candle'}, 'hats': {'top', 'straw', 'night'}, 'stain': {'kitchen', 'all'},
+         'all': set(LISTS), 'paper': {*LISTS, 'wrapping paper'}}
+TABLE = [[b in NAMES[a] for b in LISTS] for a in LISTS]
+NEW = {a for a in LISTS if a not in NAMES[a]}
 
-# The order of the carter, with the last list itself among the lists: neither with line eighty nor without it.
-for own in (True, False):
-    row = last | ({'last'} if own else set())
-    assert ('last' in row) != ('last' not in row) and ('last' in row) == own
-    assert ('last' in row) != (not own)
-# Without the last list on the string the order holds, and the last list is another one than each on the string.
-assert all((x in last) == (x not in names[x]) for x in string) and all(last != names[x] for x in string)
-
-# No row of a table of n lists is the diagonal turned round: all tables up to 4 by 4.
-for n in range(1, 5):
-    for t in product((0, 1), repeat=n*n):
-        rows = [t[i*n:i*n+n] for i in range(n)]
-        flip = tuple(1-rows[i][i] for i in range(n))
-        assert flip not in rows and all(flip[i] != rows[i][i] for i in range(n))
-assert 100*100 == 10_000
-
-# Puzzle 1: the barber lives in the village. Nobody can be such a barber in a village of up to three people.
-for n in (1, 2, 3):
-    for t in product((0, 1), repeat=n*n):
-        shaves = [t[i*n:i*n+n] for i in range(n)]
-        assert not any(all(shaves[b][x] == 1-shaves[x][x] for x in range(n)) for b in range(n))
-# Puzzle 2: A = {empty, {empty}}.
-E = frozenset()
-A = frozenset({E, frozenset({E})})
-R = frozenset(x for x in A if x not in x)
-assert R == A and R not in A and len(A) == 2
-# Puzzle 3: a list of the lists that do name themselves may name itself or not.
-
-
-def fits(order): return [own for own in (0, 1) if own == order(own)]
-
-
-assert fits(lambda own: 1-own) == [] and fits(lambda own: own) == [0, 1]
-
-# Figure 5 and the play: four lists, their ticks, and the last row.
-T = ((0, 1, 0, 1), (1, 1, 0, 0), (0, 0, 0, 1), (1, 0, 1, 1))
-assert [1-T[i][i] for i in range(4)] == [1, 0, 1, 0]
-P = ((1, 0, 1, 0), (0, 0, 1, 1), (1, 1, 0, 0), (0, 1, 0, 1))
-assert [1-P[i][i] for i in range(4)] == [0, 1, 1, 0]
-
-# Loxenn is seventy-nine; one evening's coats, thirteen rails with twenty-four hooks in 5.1; the sign has four words; the dates of the letters.
-assert 13*24 == 312 and len('THIS HOUSE IS EMPTY'.split()) == 4 and 22-16 == 6
-print('F1 4.7: all sums are right')
+if __name__ == '__main__':
+    assert NEW == {'kitchen', 'hats', 'stain'} and [TABLE[i][i] for i in range(5)] == [False, False, False, True, True]
+    row = [not TABLE[i][i] for i in range(5)]
+    assert {a for a, yes in zip(LISTS, row, strict=True) if yes} == NEW and all(row[i] != TABLE[i][i] for i in range(5))
+    # in each table with 3 rows the turned diagonal is not one of the rows
+    for cells in product((False, True), repeat=9):
+        table = [cells[3 * i:3 * i + 3] for i in range(3)]
+        assert tuple(not table[i][i] for i in range(3)) not in table
+    # "P exactly when not P" is false in both cases, and so is the sign of the barber
+    assert not any(p == (not p) for p in (True, False))
+    assert not any(shaves_himself == (not shaves_himself) for shaves_himself in (True, False))
+    # small sets as frozensets: the things of A that are not in themselves are not a thing of A
+    e = frozenset()
+    one, both = frozenset({e}), frozenset({e, frozenset({e})})
+    for a in (e, one, both, frozenset({both, e})):
+        r = frozenset(x for x in a if x not in x)
+        assert r not in a and r == a
+    # question 1: a folder with three lists
+    t = {'a': {'a', 'b'}, 'b': {'a'}, 'c': {'c'}}
+    assert {k for k in t if k not in t[k]} == {'b'} and {'b'} not in t.values()

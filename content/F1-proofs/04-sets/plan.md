@@ -56,6 +56,6 @@ The question of the chapter: a proof speaks about "all these things". What is su
 - The cupboard of 4.4 has twelve cups: 1 broken and blue, 2 broken and white, 4 whole and blue, 5 whole and white.
 - The shelf of 4.5: box $n$ holds each place on the shelf that is less than $\frac1n$ metre from the wall, without the wall itself.
 - The hats of 4.6: a top hat, a straw hat, a nightcap. Two coats, a grey one and a red one.
-- The lists of 4.7: the kitchen list, the hat list, the list of all lists in the folder, the list of things made of paper. The last two name themselves.
+- The five lists of 4.7: the kitchen list, the hat list, the list of the lists with a coffee stain (it names the kitchen list and the list of all lists), the list of all lists in the folder, the list of things made of paper. The last two name themselves.
 - No Lean code is shown. The handbook shows none in this chapter. Tale 4.7 names the type `Set ℕ` in words.
 - `things.py` in this folder draws the things for the pictures of all tales.
