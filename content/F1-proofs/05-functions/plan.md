@@ -39,7 +39,7 @@ The guest is Loxenn. He is seventy-nine, has a white moustache and has kept the 
 | 5.4 | Loxenn makes two wishes in one breath | The seventh coat | Can one go from the hook back to the guest? |
 | 5.5 | The last song is a machine that produces guests | A small gentleman under a large hat | What if the row of hooks has no end? |
 | 5.6 | Three words are missing on a slip | The builder on the harbour bridge | How does one convince somebody who only says yes or no? |
-| 5.7 | A window that is as large as a hymn book | A gentleman who was in the list twice | Can there be one fault and no more? |
+| 5.7 | A small window with an iron grille | A gentleman who was in the list twice | Can there be one fault and no more? |
 | Workshop | An evening with nothing to do until the last song | Loxenn puts on the seventh coat, and the finished list gets its hook | What if one thing is joined to many, or to itself? |
 
 ## What must agree
@@ -48,7 +48,7 @@ The guest is Loxenn. He is seventy-nine, has a white moustache and has kept the 
 - The short rail by the door has six hooks on Monday. On Tuesday evening Loxenn uses it again. On Thursday it has seven hooks, because he has screwed on one more at the end. In each of the small examples the text says how many hooks there are.
 - The long rail has 240 hooks for 120 tickets. The rule is: ticket n has the coat on hook 2n - 1 and the umbrella on hook 2n. The coat rule is "double, then take one away".
 - In the wrong order ticket n gets 2(n - 1). That is the umbrella hook of ticket n - 1, and for ticket 1 it is hook 0, which does not exist.
-- The seventh coat on Thursday is Loxenn's own.
+- The seventh coat on Thursday is Loxenn's own. The rule is the same in all tales: he hangs it up whenever just one hook is left over. If two or more hooks are empty, they stay empty.
 - The builder works on Saturday. The new rail is in the foyer. He numbers until he stands on the harbour bridge with number 700.
 - Loxenn never says "easy" and never explains first. Professor Abel comes in some tales, asks one question or writes the short sentence at the end of the work.
 - The coats in the cloakroom of Edmund (A1 6.6) belong to another book. This chapter does not use them.
@@ -60,12 +60,15 @@ The guest is Loxenn. He is seventy-nine, has a white moustache and has kept the 
 | cloakroom, hook, rail | phòng gửi áo, cái móc, thanh treo |
 | ticket | tấm vé |
 | list | danh sách |
+| empty set | tập rỗng |
+| drawer principle | nguyên lý ngăn kéo, nguyên lý Dirichlet |
+| to prove | chứng minh |
 | shared hook, empty hook | móc chung, móc trống |
 | function, domain, codomain, value | hàm, tập xác định, tập đích, giá trị |
 | range | tập giá trị |
 | image, preimage | ảnh, tạo ảnh |
 | composition, identity, inverse | hàm hợp, hàm đồng nhất, hàm ngược |
 | injective, surjective, bijective | đơn ánh, toàn ánh, song ánh |
-| sequence, finite list, indexed family | dãy, bộ, họ tập hợp đánh theo chỉ số |
+| sequence, finite list, indexed family | dãy, bộ, họ tập hợp được đánh chỉ số |
 | Loxenn | ông Loxenn, he calls the two "các cháu" |
 | the builder, the clerk | bác thợ, người thư ký |
