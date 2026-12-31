@@ -17,7 +17,7 @@ TEXT = {
                 'Four rows of rooms. They begin at room 1, 2, 3 and 4, and each goes on without end to the right',
                 'Six steps: with a date, growing events, rings, third rule, no jump, down as well']),
     'vi': dict(
-        evenings='số đêm', some='có một đêm: 1', added='mảnh mới nhất', before='từ các đêm trước',
+        evenings='số đêm', some='rốt cuộc rương cũng lên: 1', added='mảnh mới nhất', before='từ các đêm trước',
         first='{} phòng đầu', all_='mọi phòng', jump='bước nhảy', verdict='xác suất',
         yard='sân', ring='vành', by='đến đêm {} đã lên', only='đêm {} mới lên',
         throws='số lần gieo một con xúc xắc', nosix='chưa có mặt 6', never='không bao giờ có mặt 6: 0',
@@ -73,15 +73,13 @@ def jump(s, t, _):
 
 def yards(s, t, _):
     shades = [(SAND, 1), (BLUE, .22), (ORANGE, .3), (BLUE, .4)]
-    x, y = 24, 250
+    x, y = 216, 134
     for k in (3, 2, 1, 0):
         w, h = 120 + k * 88, 76 + k * 52
         c, o = shades[k]
-        s.rect(x, y - h, w, h, '#fff', r=14)
-        s.rect(x, y - h, w, h, c, INK, 2, 14, o)
-    for k in range(4):
-        h = 76 + k * 52
-        s.text(x + 14, y - h + 26 if k else y - 34, t['yard'] if k == 0 else f'{t["ring"]} {k}', at='start', bold=True, size=15)
+        s.rect(x - w / 2, y - h / 2, w, h, '#fff', r=14)
+        s.rect(x - w / 2, y - h / 2, w, h, c, INK, 2, 14, o)
+        s.text(x, y - h / 2 + 19 if k else y + 5, f'{t["ring"] if k else t["yard"]} {k + 1}', bold=True, size=15)
     for k in range(4):
         yy = 60 + k * 50
         c, o = shades[k]
