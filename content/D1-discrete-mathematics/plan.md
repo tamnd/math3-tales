@@ -164,9 +164,9 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 9.1 | Four Dots, Seven Lines | Bốn chấm, bảy đường | Alice leaves everything out but who is joined to whom. Then she knows why nobody has ever done it |
 | 9.2 | At Most One Line between Two | Giữa hai chấm tối đa một đường | For most questions a second bridge changes nothing, and they agree on a plain kind of map |
 | 9.3 | The Odd Ones Come in Pairs | Những bậc lẻ đi thành đôi | Each line has two ends. A map with one odd dot has a mistake in it, and the map clerk has a stack of them |
-| 9.4 | A Shelf of Old Friends | Kệ bạn cũ | All joined to all, a ring, a path, two sides, a cube. They will meet each of them again |
+| 9.4 | A Shelf of Old Friends | Một kệ toàn bạn cũ | All joined to all, a ring, a path, two sides, a cube. They will meet each of them again |
 | 9.5 | The Map of the Missing Bridges | Bản đồ những cây cầu không có | Alice draws exactly the lines that are not there, and this is a map as well |
-| 9.6 | The Ring and the Star | Chiếc vòng và ngôi sao | Two plates with five pins. Nobody takes off a thread, and still they are the same graph. Two others have equal numbers everywhere and are different |
+| 9.6 | The Ring and the Pentagram | Chiếc vòng và sao năm cánh | Two plates with five pins. Nobody takes off a thread, and still they are the same graph. Two others have equal numbers everywhere and are different |
 | 9.7 | Two Ways to Keep a Map | Hai cách cất một tấm bản đồ | A large table with many zeros, or a list of neighbours for each dot. Which one is better depends on what one asks |
 
 ### Chapter 10: The Lowest Tide | Con nước ròng nhất năm
