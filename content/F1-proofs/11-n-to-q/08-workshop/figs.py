@@ -93,7 +93,7 @@ def walks(t, num):
         cx, r = (118, 346, 570)[i], 84 if q < 12 else 90
         at = ring_of(cx, 160, r, q)
         path = walk(q)[0]
-        for a, b in zip(path, path[1:]):
+        for a, b in zip(path[:-1], path[1:], strict=True):
             (x1, y1), (x2, y2) = at(a), at(b)
             if a == b:
                 s.ring(x1 + 24, y1 + 4, 12, None, BLUE, 2.4, None)

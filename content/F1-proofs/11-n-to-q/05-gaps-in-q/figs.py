@@ -3,7 +3,7 @@ from fractions import Fraction as F
 from math import cos, pi, sin, sqrt
 
 import kit
-from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sheet import BLUE, INK, ORANGE, SAND, Sheet, both
 from sums import rolls
 
 GREEN, RED, ROOT = '#4d7c5a', '#b3261e', sqrt(2)
