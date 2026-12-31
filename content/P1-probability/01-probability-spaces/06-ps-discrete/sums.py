@@ -1,41 +1,72 @@
-"""The numbers of P1 1.6: one pound of sand on endlessly many keys."""
+"""The numbers of P1 1.6: weights on endlessly many keys, their order, and keys in baskets."""
 from fractions import Fraction as F
-from itertools import accumulate
 from math import log
 
-# all alike: a hundredth on each of 101 keys is too much, and a thousandth on each of 1000 keys is all
-assert 101 * F(1, 100) > 1 and 1000 * F(1, 1000) == 1
 
-# halves
-half = [F(1, 2**n) for n in range(1, 60)]
-assert all(1 - s == h for s, h in zip(accumulate(half), half, strict=True))              # what is left in the jar
-assert 2**20 == 1048576 and len(str(2**412)) == 125
-
-# a half, a third, a quarter: the chain breaks at the third key
-assert F(1, 2) + F(1, 3) < 1 < F(1, 2) + F(1, 3) + F(1, 4) == F(13, 12)
+def half(n):
+    return F(1, 2 ** n)
 
 
-def key(n):
-    """The weight of key n in the list of Alice."""
-    return F(1, n) - F(1, n + 1)
+def slow(n):
+    return F(1, n * (n + 1))
 
 
-assert [key(n) for n in range(1, 6)] == [F(1, 2), F(1, 6), F(1, 12), F(1, 20), F(1, 30)]
-assert all(key(n) == F(1, n * (n + 1)) for n in range(1, 500))
-assert all(1 - s == F(1, n + 1) for n, s in enumerate(accumulate(key(n) for n in range(1, 500)), 1))
-assert key(20) == F(1, 420) and key(412) == F(1, 170156) and round(170156 / 365.25) == 466
-assert 70214 * 70215 == 4930076010
-assert sum(key(n) for n in range(1, 10)) == F(9, 10)                                     # so one tenth is for key 10 and more
-assert abs(float(sum(key(n) for n in range(1, 4001, 2))) - log(2)) < 3e-4 and round(log(2), 3) == .693
+def die(n):
+    """The first six of a good die comes at throw n."""
+    return F(5, 6) ** (n - 1) * F(1, 6)
 
-# the play: 1/(n(n+1)(n+2)) needs 4, thirds need 2, 1/(n(n+1)) needs 1
-assert abs(4 * sum(F(1, n * (n + 1) * (n + 2)) for n in range(1, 300)) - 1) < F(1, 40000)
-assert abs(float(2 * sum(F(1, 3**n) for n in range(1, 40))) - 1) < 1e-12
-assert abs(float(3 * sum(F(1, 4**n) for n in range(1, 40))) - 1) < 1e-12
 
-# puzzles
-assert sum(F(1, 8**k) for k in range(1, 40)) < F(1, 7) < sum(F(1, 8**k) for k in range(1, 40)) + F(1, 8**39)
-assert F(2, 3) / (1 - F(1, 3)) == 1
-assert 1 - F(1, 100) == F(99, 100) and 1 - F(1, 2**6) < F(99, 100) < 1 - F(1, 2**7)
-assert round(log(2) / log(10), 3) == .301 and round(1 - log(9) / log(10), 3) == .046
-print('P1 1.6: all numbers agree')
+def judge(n):
+    return F(n == 3)
+
+
+ORDER = [2, 1, 4, 3, 6, 5, 8, 7]  # the order in which Oliver picks up the keys
+
+
+def basket(n):
+    """The basket of a room: 1 for odd rooms, 2 for 2, 6, 10 and so on, 3 for 4, 12, 20 and so on."""
+    k = 1
+    while n % 2 == 0:
+        n, k = n // 2, k + 1
+    return k
+
+
+if __name__ == '__main__':
+    # equal weights of a thousandth
+    assert 1000 * F(1, 1000) == 1 and 1001 * F(1, 1000) > 1
+    # sums of the first n, and the rest
+    for n in range(1, 200):
+        assert sum(half(k) for k in range(1, n + 1)) == 1 - half(n)
+        assert sum(slow(k) for k in range(1, n + 1)) == 1 - F(1, n + 1)
+        assert sum(die(k) for k in range(1, n + 1)) == 1 - F(5, 6) ** n
+        assert slow(n) == F(1, n) - F(1, n + 1)
+    assert [half(n) for n in range(1, 5)] == [F(1, 2), F(1, 4), F(1, 8), F(1, 16)]
+    assert [slow(n) for n in range(1, 5)] == [F(1, 2), F(1, 6), F(1, 12), F(1, 20)]
+    assert [round(float(die(n)), 3) for n in range(1, 5)] == [.167, .139, .116, .096]
+    assert [1 - sum(w(k) for k in range(1, 5)) for w in (half, slow, judge)] == [F(1, 16), F(1, 5), 0]
+    assert round(float(F(5, 6) ** 4), 3) == .482
+    # from room 10 on
+    assert 1 - sum(half(k) for k in range(1, 10)) == F(1, 512) and 1 - sum(slow(k) for k in range(1, 10)) == F(1, 10)
+    assert round(1 / 512, 3) == .002 and 1 - sum(slow(k) for k in range(1, 1000)) == F(1, 1000)
+    # even rooms: 1/3 on the first board, about 0.307 on the second one
+    assert abs(sum(half(k) for k in range(2, 80, 2)) - F(1, 3)) < F(1, 10 ** 12)
+    assert abs(sum(1 / (k * (k + 1)) for k in range(2, 10 ** 6, 2)) - (1 - log(2))) < 1e-5 and round(1 - log(2), 3) == .307
+    # another order
+    s, run = 0, []
+    for n in ORDER[:6]:
+        s += half(n)
+        run.append(s)
+    assert run == [F(1, 4), F(3, 4), F(13, 16), F(15, 16), F(61, 64), F(63, 64)]
+    # with weights below 0 the order counts: 1 - 1/2 + 1/3 - 1/4 and so on, or two above 0 and then one below
+    n = 300000
+    one = sum((-1) ** (k + 1) / k for k in range(1, n + 1))
+    two = sum(1 / (4 * k - 3) + 1 / (4 * k - 1) - 1 / (2 * k) for k in range(1, n + 1))
+    assert abs(one - .693) < .001 and abs(two - 1.040) < .001
+    # baskets: 2/3, 4/15, 16/255 on the first board
+    big = [sum(half(n) for n in range(1, 400) if basket(n) == k) for k in range(1, 9)]
+    assert all(abs(a - b) < F(1, 10 ** 12) for a, b in zip(big, [F(2, 3), F(4, 15), F(16, 255)], strict=False))
+    assert 1 - sum(big) < half(200)
+    assert [basket(n) for n in range(1, 13)] == [1, 2, 1, 3, 1, 2, 1, 4, 1, 2, 1, 3]
+    # question 2: weights c/3^n from n = 0 on
+    assert abs(sum(F(2, 3) * F(1, 3 ** n) for n in range(60)) - 1) < F(1, 10 ** 12)
+    print('ok')
