@@ -24,7 +24,7 @@ Two things come back in several tales. The first is the glass that grows: one mu
 | 17.3 | The logistic curve: fast at first, fastest at half, then slow | Growth that starts by its size goes on by its size | The rumour of the snowball in the village |
 | 17.4 | $y'+py=q$: multiply by the right factor $e^P$, and the left side is one slope | Something from outside spoils each method | Rain on the snow |
 | 17.4 | Each start has exactly one solution, on the whole interval | One has to believe it | The proof is the calculation itself |
-| 17.4 | One solution plus all solutions without rain | Each start needs a new calculation | Two snow fields in the same rain, one with 1,000 tonnes and one with 0, that become alike |
+| 17.4 | One solution plus all solutions without rain | Each start needs a new calculation | Two snow fields in the same rain, one with 1,000 tonnes and one with 0, that come close to each other |
 | 17.4 | The start can be forgotten or magnified: it depends on the sign of $p$ | A small mistake at the start always stays small | Snow in the rain, a drip in a hospital, and the corks of 17.1 |
 | 17.5 | $y''=-y$: the pull is to the middle and grows with the distance | A thing that is pulled to the middle comes to rest there | A long pole that floats upright, with Lummane on it |
 | 17.5 | Height and speed together go round a circle: $y^2+v^2$ does not change | Pull and speed are the same thing | The height is 3, 4, −3, −4, and the two squares always make 25 |
@@ -52,4 +52,4 @@ Two things come back in several tales. The first is the glass that grows: one mu
 | 17.5 | Lummane steps on a floating pole | Lummane passes the place where they want to stop, again and again | An empty bucket, its plug beside it, and wet stones around it |
 | 17.6 | An inquiry with three witnesses | The three reports do not agree, and the rule accepts all three | A rule for the lake that has no formula |
 | 17.7 | A pencil of which half is left | The one who must bring the warning goes half of the rest each hour | A horn |
-| 08 | The basin has to be emptied, and the chain of its plug hangs in the grating | The cork that was thrown in Chapter 7 comes by | Lummane is 1.2 centimetres from the gate, and the river goes on |
+| 08 | The basin has to be emptied, and the chain of its plug hangs in the grating | The cork that was thrown in Chapter 7 comes by | Lummane is 1.2 centimetres from the gate, and they listen to the river |
