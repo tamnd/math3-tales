@@ -5,7 +5,7 @@ quote: "Năm mươi năm rồi mà chưa ai đếm đến tôi."
 by: "Người giữ áo già, nói về chiếc áo của mình"
 ---
 
-Ông Loxenn có hai điều ước mà chỉ nói trong một hơi. "Không hai áo nào chung một móc, không móc nào thiếu áo," ông bảo vào sáng thứ Năm, rồi vặn thêm một cái móc vào cuối thanh treo ngắn và đi lau các con số. Ông đã giữ phòng gửi áo của nhà hát suốt năm mươi năm, Chủ nhật này ông nghỉ, nên những điều như thế phải có người chép lại.
+Ông Loxenn có hai điều ước mà chỉ nói trong một hơi. "Không hai áo nào chung một móc, không móc nào thiếu áo," ông bảo vào sáng thứ Năm, rồi vặn thêm một cái móc vào cuối thanh treo ngắn và đi lau các con số. Chủ nhật này, sau năm mươi năm, ông sẽ nghỉ, nên những điều như thế phải có người chép lại.
 
 Cô bé Alice chép thành hai dòng. Oliver cầm lấy bút chì, vẽ một dấu ngoặc nối hai dòng làm một. Cậu bảo đó chỉ là một điều ước, ông cụ nói hai lần thôi, người già hay thế. Áo nào cũng có móc riêng thì áo sẽ treo kín thanh, thế là xong.
 
@@ -32,9 +32,9 @@ Oliver tẩy dấu ngoặc đi. Lúc nãy trong đầu cậu chỉ có buổi t�
 
 Có ba cái móc thì nhìn là xong. Với thanh treo dài, ta phải biết trước khi có người đến. Ở đó chiếc áo của vé $n$ treo ở móc $2n-1$: nhân đôi số vé rồi bớt một. Liệu có hai tấm vé nào về cùng một móc không?
 
-Oliver thử các vé từ 1 đến 10 và được mười số lẻ khác nhau. Đó là dấu hiệu tốt, nhưng chưa nói được gì về vé 87. Cậu định so từng cặp vé khác nhau, mà 120 tấm vé thì có hơn bảy nghìn cặp. Vả lại chữ "khác nhau" thật khó đem ra tính. Ta không cộng trừ được gì vào hai bên của chữ ấy.
+Oliver thử các vé từ 1 đến 10 và được mười số lẻ khác nhau. Đó là dấu hiệu tốt, nhưng chưa nói được gì về vé 87. Cậu định so từng cặp vé khác nhau, mà 120 tấm vé thì có hơn bảy nghìn cặp.
 
-Thế là Alice lật ngược câu lại. Nói "áo khác nhau thì móc khác nhau" cũng là nói "nếu móc giống nhau thì áo giống nhau". Câu sau mở đầu bằng một đẳng thức, mà có đẳng thức thì làm việc được. Ta lấy hai cái tên $a$ và $b$, chỉ những tấm vé cùng dẫn tới một cái móc. Khi đó
+Thế là Alice lật ngược câu lại. Hãy nghĩ đến hộ chiếu. Nơi cấp nói: "Hộ chiếu khác nhau thì số khác nhau." Người gác biên giới nói: "Trùng số thì là cùng một hộ chiếu." Chỉ có một điều làm câu thứ nhất sai, đó là hai hộ chiếu khác nhau mang chung một số, và cũng đúng điều ấy làm câu thứ hai sai. Vậy hai câu cùng đúng hoặc cùng sai. Với áo, ta được câu: "nếu cùng một móc thì cùng một áo". Câu này mở đầu bằng một đẳng thức, mà từ đẳng thức thì tính tiếp được. Ta lấy hai cái tên $a$ và $b$, chỉ những tấm vé cùng dẫn tới một cái móc. Khi đó
 
 $$2a-1=2b-1,$$
 
@@ -42,7 +42,7 @@ suy ra $2a=2b$, suy ra $a=b$. Hai cái tên hóa ra là tên của cùng một t
 
 ![Hình 2. Hai cái tên dẫn tới một cái móc. Chứng minh cho thấy cả hai đều là tên của cùng một tấm vé.](figs/02-vi.svg)
 
-Muốn bác bỏ thì cần ít hơn nhiều. Chỉ một cặp áo chung móc là đủ, chẳng ai đòi cặp thứ hai.
+Bác bỏ thì dễ hơn nhiều. Chỉ một cặp áo chung móc là đủ.
 
 Điều ước kia có cách chứng minh khác. Ai đó chỉ vào một cái móc, móc nào tùy ý, và ta phải nói được thứ gì đang treo ở đó. Nếu chỉ tính áo thì hỏng ngay ở móc 2, vì áo toàn treo ở móc lẻ. Một móc trống là đủ để bác bỏ. Nhưng hãy tính cả ô. Với móc lẻ $h$, câu trả lời là áo của vé $\frac{h+1}{2}$. Với móc chẵn $h$, đó là ô của vé $\frac h2$. Mỗi móc từ 1 đến 240 đều ứng với một tấm vé từ 1 đến 120, nên vào một tối mưa mà vé phát hết thì không móc nào trống.
 
@@ -56,13 +56,13 @@ Alice nhìn danh sách của mình. Sáu cái tên. Cô nhìn thanh treo. Bảy 
 
 Nếu không có móc chung thì số móc ít nhất phải bằng số áo, vì mỗi chiếc áo chiếm riêng một móc. Nếu không có móc trống thì số áo ít nhất phải bằng số móc. Được cả hai thì hai số bằng nhau. "Bảy móc, vậy là bảy áo," Oliver nói chậm rãi, "mà khách có sáu. Thế là có một chiếc áo đến đây mà không có ai ở trong."
 
-Hai bạn lần từng ống tay áo, và tìm ra chiếc áo chẳng ai mang đến. Áo màu đỏ sẫm, túi trái thủng một lỗ. Đó là áo của chính ông Loxenn. Ông vừa từ phòng trong bước ra, mắt nhìn xuống sàn. Mãi sau ông mới nói rằng thanh treo mà còn móc trống thì trông như hàm răng sún, cho nên suốt năm mươi năm, tối nào ông cũng treo áo mình vào cái móc cuối cùng còn lại.
+Hai bạn lần từng ống tay áo, và tìm ra chiếc áo chẳng ai mang đến. Áo màu đỏ sẫm, túi trái thủng một lỗ. Đó là áo của chính ông Loxenn. Ông vừa từ phòng trong bước ra, mắt nhìn xuống sàn. Mãi sau ông mới nói rằng thanh treo mà hở một móc thì trông như hàm răng sún. Cho nên suốt năm mươi năm, hễ chỉ còn đúng một móc trống là ông treo áo mình vào đó.
 
 ::: {.verse}
 **Chiếc áo thứ bảy**
 
 | Sáu người sáu áo đến đây,
-| đếm qua bảy móc, móc đầy cả thôi.
+| mà sao bảy móc treo đầy, bạn ơi?
 | Áo thừa ai bỏ quên rồi?
 | Thưa không, áo của chính người trông coi.
 
@@ -70,11 +70,11 @@ Hai bạn lần từng ống tay áo, và tìm ra chiếc áo chẳng ai mang đ
 | giữ cho hàng móc nụ cười đủ răng.
 :::
 
-Điều ước thứ hai là của riêng ông, và xưa nay vẫn do chính ông làm cho thành sự thật.
+Điều ước thứ hai là của ông, và mỗi khi thiếu một chiếc áo, chính tay ông làm cho thành.
 
 ## Khi nào chỉ cần đếm, khi nào đếm không đủ
 
-Phép đếm dùng được cả khi chưa treo chiếc áo nào. Nếu tám người đến một thanh treo có bảy móc thì thế nào cũng có người phải treo chung. Khéo tay mấy cũng không tránh được, và ta chưa biết đó sẽ là ai. Điều này được gọi là **nguyên lý ngăn kéo**: đồ nhiều hơn ngăn thì có một ngăn chứa ít nhất hai món.
+Phép đếm dùng được cả khi chưa treo chiếc áo nào. Nếu tám người đến một thanh treo có bảy móc thì thế nào cũng có người phải treo chung. Khéo tay mấy cũng không tránh được, và ta chưa biết đó sẽ là ai. Điều này được gọi là **nguyên lý ngăn kéo**, ở Việt Nam quen gọi là **nguyên lý Dirichlet**: đồ nhiều hơn ngăn thì có một ngăn chứa ít nhất hai món.
 
 | Đồ vật | Ngăn | Điều chắc chắn |
 |---|---|---|
@@ -82,7 +82,7 @@ Phép đếm dùng được cả khi chưa treo chiếc áo nào. Nếu tám ng�
 | 13 người | 12 tháng | có hai người sinh cùng tháng |
 | 367 người | 366 ngày của năm dài nhất | có hai người trùng ngày sinh |
 
-Khi số áo bằng số móc thì có một điều hay: hễ có móc chung là ở chỗ khác mất đi một móc, nên hai điều ước hoặc cùng thành, hoặc cùng hỏng. Có lẽ Oliver đã nghĩ đến điều ấy. Nhưng cần tới hai điều kiện: hai số bằng nhau, và thanh treo có điểm cuối. Hãy tưởng tượng một thanh treo không có điểm cuối, với các móc 1, 2, 3 và cứ thế mãi, móc nào cũng có áo. Bây giờ mỗi chiếc áo dời sang phải một móc. Không có móc nào chung, vậy mà móc 1 lại trống.
+Khi số áo bằng số móc, chẳng hạn bảy và bảy, thì hai điều ước gắn với nhau. Nếu hai áo chung một móc thì chỉ còn năm áo cho sáu móc kia, nên ắt có một móc trống. Còn nếu có một móc trống thì bảy áo treo trên nhiều nhất là sáu móc, nên ắt có áo phải treo chung. Vậy hai điều ước hoặc cùng thành, hoặc cùng hỏng. Có lẽ Oliver đã nghĩ đến điều ấy. Nhưng cần tới hai điều kiện: hai số bằng nhau, và thanh treo có điểm cuối. Hãy tưởng tượng một thanh treo không có điểm cuối, với các móc 1, 2, 3 và cứ thế mãi, móc nào cũng có áo. Bây giờ mỗi chiếc áo dời sang phải một móc. Không có móc nào chung, vậy mà móc 1 lại trống.
 
 ![Hình 4. Thanh treo không có điểm cuối. Áo dời từ móc n sang móc n + 1, không móc nào chung, còn móc 1 thành trống.](figs/04-vi.svg)
 
@@ -90,7 +90,7 @@ Khi số áo bằng số móc thì có một điều hay: hễ có móc chung l�
 
 Quy tắc $x\mapsto x^2$ có phải là đơn ánh không? Người hỏi là giáo sư Abel. Tối ấy ông đến sớm và đứng thứ tư trong danh sách khách. Trả lời cho thật thà thì phải hỏi lại: đi từ đâu đến đâu?
 
-![Hình 5. Phép bình phương, với mọi số ở đầu vào và với chỉ những số từ 0 trở lên. Đường ngang nào gặp đồ thị hai lần thì đó là một móc chung.](figs/05-vi.svg)
+![Hình 5. Bên trái: từ mọi số đến mọi số. Đường ngang ở độ cao 1 gặp đồ thị hai lần, đó là móc chung. Đường ngang ở độ cao −1 không gặp đồ thị, đó là móc trống. Bên phải: từ các số từ 0 trở lên đến các số từ 0 trở lên. Đường ngang nào cũng gặp đồ thị đúng một lần.](figs/05-vi.svg)
 
 | Đi từ | Đến | Không móc nào chung? | Không móc nào trống? |
 |---|---|---|---|
@@ -99,9 +99,9 @@ Quy tắc $x\mapsto x^2$ có phải là đơn ánh không? Người hỏi là gi
 | mọi số thực | các số từ 0 trở lên | sai | đúng |
 | các số từ 0 trở lên | các số từ 0 trở lên | đúng | đúng |
 
-Từ 0 trở lên, số lớn hơn có bình phương lớn hơn, nên không hai số nào chung bình phương. Còn mỗi số $b$ từ 0 trở lên đều là bình phương của $\sqrt b$. Cả bốn lần quy tắc vẫn thế, chỉ có áo và thanh treo là khác. Vì vậy một hàm luôn mang theo tập xác định và tập đích của mình.
+Từ 0 trở lên, số lớn hơn có bình phương lớn hơn, nên không hai số nào chung bình phương. Còn mỗi số $b$ từ 0 trở lên đều là bình phương của $\sqrt b$. (Căn bậc hai ấy lúc nào cũng có: đó là một tính chất của số thực mà ở đây ta chỉ mượn dùng.) Cả bốn lần quy tắc vẫn thế, vậy mà câu trả lời khác nhau. Vì vậy một hàm luôn mang theo tập xác định và tập đích của mình.
 
-Còn một điều nữa nên biết. Hai quy tắc có thể nối nhau như ở mục 5.3, từ khách đến áo rồi từ áo đến móc. Nếu không quy tắc nào đưa hai thứ về một chỗ thì cả chặng đường cũng không. Nếu không quy tắc nào để chỗ trống thì cả chặng đường cũng không để.
+Hai quy tắc cũng có thể nối nhau như ở mục 5.3. Nếu khách khác nhau gửi áo khác nhau, và áo khác nhau treo móc khác nhau, thì khách khác nhau có móc khác nhau. Điều ước kia cũng vậy: nếu móc nào cũng có áo, và áo nào cũng có khách, thì móc nào cũng có khách.
 
 Người bán vé tàu có đúng hai điều ước ấy. Điều thứ nhất thì phải hứa, vì chẳng ai muốn ngồi lên đùi người lạ. Điều thứ hai thì chỉ dám mong.
 
@@ -112,18 +112,20 @@ Người bán vé tàu có đúng hai điều ước ấy. Điều thứ nhất 
 ::: {.verse}
 **Hai điều ước**
 
-| Hai tên chỉ tới móc này,
-| ấy là một áo ai bày hai tên.
+| Hai tên về một móc chung,
+| hóa ra một áo mang cùng hai tên.
 | Móc nào bạn trỏ tay lên,
-| tôi xin nói được áo trên móc này.
+| tôi tìm được áo treo trên móc này.
 
-| Một điều sợ chỗ chen dày,
-| điều kia sợ chỗ hở ngay giữa hàng.
+| Móc chung, điều một bó tay,
+| móc còn để trống, hỏng ngay điều nhì.
 :::
 
-Chiếc áo của ông Loxenn vẫn treo ở chỗ cũ, và Alice dành cho nó một dòng riêng trong danh sách. Sau bức tường, dàn nhạc bắt đầu chơi. Ba giờ nữa các cánh cửa sẽ mở, và khi đó sẽ chẳng ai đưa áo để xin số. Họ sẽ đưa số để xin áo. Liệu ta có đi được từ cái móc trở về với vị khách không?
+Chiếc áo của ông Loxenn vẫn treo ở chỗ cũ, và Alice dành riêng cho chiếc áo một dòng trong danh sách. Sau bức tường, dàn nhạc bắt đầu chơi. Ba giờ nữa các cánh cửa sẽ mở, và khi đó sẽ chẳng ai đưa áo để xin số. Họ sẽ đưa số để xin áo. Liệu ta có đi được từ cái móc trở về với vị khách không?
 
 ## Bí mật toán học
+
+Ký hiệu $a'$ đọc là "a phẩy". Đó chỉ là một cái tên thứ hai, và có thể rốt cuộc $a'$ chính là $a$. Hai gạch đứng trong $|A|$ chỉ số phần tử của $A$. Như ở mục 5.3, $g\circ f$ nghĩa là: $f$ trước, $g$ sau.
 
 > **Đơn ánh.** Hàm $f:A\to B$ là đơn ánh nếu với mọi $a,a'\in A$: nếu $f(a)=f(a')$ thì $a=a'$. Để chứng minh, bắt đầu từ $f(a)=f(a')$ và đi tới $a=a'$. Để bác bỏ, đưa ra hai phần tử khác nhau có cùng giá trị.
 >
@@ -131,11 +133,10 @@ Chiếc áo của ông Loxenn vẫn treo ở chỗ cũ, và Alice dành cho nó 
 >
 > **Song ánh.** Hàm $f$ là song ánh nếu vừa là đơn ánh vừa là toàn ánh: với mỗi $b\in B$ có đúng một $a\in A$ sao cho $f(a)=b$.
 >
-> **Phép đếm.** Cho $A$ và $B$ hữu hạn. Nếu $f$ là đơn ánh thì $|A|\le|B|$. Nếu $f$ là toàn ánh thì $|A|\ge|B|$. Vì vậy, nếu $|A|>|B|$ thì không hàm nào từ $A$ đến $B$ là đơn ánh. Đó là nguyên lý ngăn kéo.
+> **Phép đếm.** Cho $A$ và $B$ hữu hạn. Nếu $f$ là đơn ánh thì $|A|\le|B|$. Nếu $f$ là toàn ánh thì $|A|\ge|B|$. Vì vậy, nếu $|A|>|B|$ thì không hàm nào từ $A$ đến $B$ là đơn ánh. Đó là nguyên lý ngăn kéo, tức nguyên lý Dirichlet.
 >
 > **Hai hàm nối nhau.** Cho $f:A\to B$ và $g:B\to C$. Nếu cả hai là đơn ánh thì $g\circ f$ cũng vậy: từ $g(f(a))=g(f(a'))$ suy ra $f(a)=f(a')$, rồi suy ra $a=a'$. Nếu cả hai là toàn ánh thì $g\circ f$ cũng vậy: với $c\in C$ có $b$ sao cho $g(b)=c$, và với $b$ ấy có $a$ sao cho $f(a)=b$.
 
-Ký hiệu $a'$ đọc là "a phẩy", đó chỉ là một cái tên thứ hai. Có thể rốt cuộc $a'$ chính là $a$, và trong chứng minh đúng là như thế. Hai gạch đứng trong $|A|$ chỉ số phần tử của $A$.
 
 ## Sổ tay của Alice
 
@@ -163,6 +164,6 @@ Ký hiệu $a'$ đọc là "a phẩy", đó chỉ là một cái tên thứ hai.
 
 *Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", các mục "injection" và "onto", MacTutor.*
 
-**Ngăn kéo và chuồng bồ câu.** Ý tưởng "đồ nhiều hơn chỗ thì phải chen nhau" thường được gắn với Peter Gustav Lejeune Dirichlet và năm 1834. Trong tiếng Đức, nguyên lý này có tên "Schubfachprinzip", nghĩa là nguyên lý ngăn kéo. Tên tiếng Anh dùng chữ "pigeonhole", vốn là lỗ chuồng bồ câu, và cũng là ô nhỏ để thư. Raphael Robinson đã dùng tên ấy trong một bài báo trình bày năm 1940, bên cạnh từ tiếng Đức. Nguyên lý nói rằng có một cặp mà không nói cặp nào, và chính nhờ thế mà hữu ích: ta có thể chắc chắn dù chưa hề đi tìm.
+**Ngăn kéo và chuồng bồ câu.** Ý tưởng "đồ nhiều hơn chỗ thì phải chen nhau" thường được gắn với Peter Gustav Lejeune Dirichlet và năm 1834, vì thế ta quen gọi là nguyên lý Dirichlet. Trong tiếng Đức, nguyên lý này có tên "Schubfachprinzip", nghĩa là nguyên lý ngăn kéo. Tên tiếng Anh dùng chữ "pigeonhole", vốn là lỗ chuồng bồ câu, và cũng là ô nhỏ để thư. Raphael Robinson đã dùng tên ấy trong một bài báo trình bày năm 1940, bên cạnh từ tiếng Đức. Nguyên lý nói rằng có một cặp mà không nói cặp nào, và chính nhờ thế mà hữu ích: ta có thể chắc chắn dù chưa hề đi tìm.
 
 *Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", mục "pigeonhole principle", MacTutor.*

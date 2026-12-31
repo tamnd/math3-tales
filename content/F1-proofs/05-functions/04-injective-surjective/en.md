@@ -5,7 +5,7 @@ quote: "Fifty years, and nobody has ever counted me."
 by: "The old attendant, about his coat"
 ---
 
-Loxenn had two wishes, and he used one breath for both. "No two coats on one hook and no hook without a coat," he said on Thursday morning, screwed one more hook to the end of the short rail, and went to polish the numbers. He had kept the cloakroom of the opera for fifty years, on Sunday he would stop, and somebody had to write such things down.
+Loxenn had two wishes, and he used one breath for both. "No two coats on one hook and no hook without a coat," he said on Thursday morning, screwed one more hook to the end of the short rail, and went to polish the numbers. On Sunday, after fifty years, he would stop, and somebody had to write such things down.
 
 Alice wrote them down in two lines. Oliver took the pencil and joined the lines with a bracket. It was one wish, he said, and the old man had only said it twice, as old men do. If each coat has a hook of its own, then the coats fill the rail, and that is that.
 
@@ -32,9 +32,9 @@ Oliver rubbed out his bracket. He had seen only the third evening in his head, b
 
 With three hooks one simply looks. For the long rail one has to know it before anybody comes. There the coat of ticket $n$ hangs on hook $2n-1$: one doubles the number and takes one away. Do two tickets ever get the same hook?
 
-Oliver tried the tickets 1 to 10 and got ten different odd numbers. That is a good sign, but it says nothing about ticket 87. He wanted to compare all pairs of different tickets, and for 120 tickets there are more than seven thousand of them. "Different" is an awkward word for calculating. One cannot do anything with it on two sides of a line.
+Oliver tried the tickets 1 to 10 and got ten different odd numbers. That is a good sign, but it says nothing about ticket 87. He wanted to compare all pairs of different tickets, and for 120 tickets there are more than seven thousand of them.
 
-So Alice turned the sentence round. "Different coats have different hooks" says the same as "if the hooks are the same, then the coats are the same". This is a sentence that begins with an equation, and with equations one can work. Take two names, $a$ and $b$, for tickets that lead to the same hook. Then
+So Alice turned the sentence round. Think of passports. "Different passports have different numbers," says the office. "The same number, so the same passport," says the man at the border. Only one thing could make the first sentence false, two different passports with one number, and exactly the same thing would make the second one false. So the two sentences are true together or false together. For the coats this gives: "if the hooks are the same, then the coats are the same". Such a sentence begins with an equation, and from an equation one can calculate. Take two names, $a$ and $b$, for tickets that lead to the same hook. Then
 
 $$2a-1=2b-1,$$
 
@@ -42,7 +42,7 @@ so $2a=2b$, so $a=b$. The two names were two names for one ticket. Nothing was u
 
 ![Figure 2. Two names lead to one hook. The proof shows that both are names of the same ticket.](figs/02-en.svg)
 
-To show the contrary one needs much less. One single pair of coats on one hook is enough, and nobody asks for a second.
+To refute it is easier. One single pair of coats on one hook is enough.
 
 The other wish has another form of proof. Somebody points to a hook, to any hook at all, and one must name something that hangs there. With the coats alone this fails at hook 2, since all coat hooks are odd. One empty hook is enough to refute it. But count the umbrellas too. For an odd hook $h$ the answer is the coat of ticket $\frac{h+1}{2}$. For an even hook $h$ it is the umbrella of ticket $\frac h2$. For each hook from 1 to 240 this gives a ticket from 1 to 120, so on a rainy evening with all tickets in use no hook is empty.
 
@@ -56,7 +56,7 @@ Alice looked at her list. Six names. She looked at the rail. Seven hooks.
 
 If no hook is shared, there are at least as many hooks as coats, for each coat takes one hook away from the others. If no hook is empty, there are at least as many coats as hooks. If both are true, the numbers are equal. "Seven hooks, so seven coats," said Oliver slowly, "and six guests. Then one coat came without a person in it."
 
-They felt the sleeves, one after the other, and found a coat that nobody had brought. It was dark red and had a hole in the left pocket. It was Loxenn's own. He had come out of the back room and was looking at the floor. A rail with an empty hook, he said at last, looks like a mouth with a missing tooth, and so on each evening for fifty years he had hung his coat on the last hook that was left.
+They felt the sleeves, one after the other, and found a coat that nobody had brought. It was dark red and had a hole in the left pocket. It was Loxenn's own. He had come out of the back room and was looking at the floor. With one empty hook, he said at last, a rail looks like a mouth with a missing tooth. And so for fifty years, whenever just one hook was left over, he had hung his own coat there.
 
 ::: {.verse}
 **The Seventh Coat**
@@ -67,12 +67,12 @@ They felt the sleeves, one after the other, and found a coat that nobody had bro
 | not one of them was bare.
 
 | So who had brought the seventh coat?
-| It did not come by train.
-| It has a hole, it has no guest,
-| it smells of lamps and rain.
+| No ticket bore its name.
+| The keeper, who dislikes a gap,
+| had filled it when he came.
 :::
 
-It was his second wish, and he had always made it come true himself.
+It was his second wish, and when one coat was missing, he had made it come true himself.
 
 ## When counting decides, and when it does not
 
@@ -84,7 +84,7 @@ The counting can also be used before anything is hung up. If eight people come t
 | 13 people | 12 months | two of them have their birthday in the same month |
 | 367 people | 366 days of the longest year | two of them have the same birthday |
 
-For the same numbers of coats and hooks something nice happens: a shared hook costs a hook somewhere else, so either both wishes come true or both fail. Perhaps Oliver had meant this. But it needs two conditions, equal numbers and an end of the rail. Think of a rail without an end, with hooks 1, 2, 3 and so on, and a coat on each. Now each coat moves one hook to the right. No hook is shared, and yet hook 1 is empty.
+If there are as many coats as hooks, say seven and seven, the two wishes hang together. If two coats share a hook, only five coats are left for the other six hooks, so one hook stays empty. And if one hook is empty, seven coats hang on at most six hooks, so somebody shares. Either both wishes come true or both fail. Perhaps Oliver had meant this. But it needs two conditions, equal numbers and an end of the rail. Think of a rail without an end, with hooks 1, 2, 3 and so on, and a coat on each. Now each coat moves one hook to the right. No hook is shared, and yet hook 1 is empty.
 
 ![Figure 4. A rail without an end. The coats move from n to n + 1, no hook is shared, and hook 1 becomes empty.](figs/04-en.svg)
 
@@ -92,7 +92,7 @@ For the same numbers of coats and hooks something nice happens: a shared hook co
 
 Is the rule $x\mapsto x^2$ injective? Professor Abel, who had come early and had been listed as guest number four, asked this. The honest answer is a question: from where to where?
 
-![Figure 5. The square with all numbers as inputs, and with the numbers from 0 upwards only. A level line that is hit twice is a shared hook.](figs/05-en.svg)
+![Figure 5. On the left from all numbers to all numbers. The line at height 1 meets the curve twice, a shared hook, and the line at height −1 meets it nowhere, an empty hook. On the right from 0 upwards to 0 upwards. Each line meets the curve once.](figs/05-en.svg)
 
 | From | To | No hook shared? | No hook empty? |
 |---|---|---|---|
@@ -101,9 +101,9 @@ Is the rule $x\mapsto x^2$ injective? Professor Abel, who had come early and had
 | all real numbers | numbers from 0 upwards | no | yes |
 | numbers from 0 upwards | numbers from 0 upwards | yes | yes |
 
-From 0 upwards a greater number has a greater square, so no two of them share one. And each number $b$ from 0 upwards is the square of $\sqrt b$. The rule was the same four times. The coats and the rail were not. That is why a function carries its domain and its codomain with it.
+From 0 upwards a greater number has a greater square, so no two of them share one. And each number $b$ from 0 upwards is the square of $\sqrt b$. (That such a root always exists is a fact about the real numbers, which we only borrow here.) The rule was the same four times, and the answers were not. So a function always carries its domain and its codomain with it.
 
-One more thing is good to know. Two rules can follow each other, as in section 5.3, from guests to coats and from coats to hooks. If neither of them ever sends two things to one place, then the whole way does not do it either. If neither of them leaves a place empty, the whole way leaves none empty.
+Two rules can also follow each other, as in section 5.3. If different guests give different coats, and different coats get different hooks, then different guests get different hooks. With the other wish it is the same: if each hook has a coat, and each coat has a guest, then each hook has a guest.
 
 Whoever sells seats on a train makes the same two wishes. He must promise the first, since nobody wants to sit on a stranger. The second he can only hope for.
 
@@ -115,19 +115,21 @@ Whoever sells seats on a train makes the same two wishes. He must promise the fi
 **Two Wishes**
 
 | If two names lead to just one hook,
-| they name one coat, no more.
-| And when you point to any hook,
-| I say whose coat it bore.
+| they name one coat, not two.
+| Point out a hook, whichever one,
+| I name a coat for you.
 
 | The first wish fears a crowded hook,
-| the second fears a bare.
-| You may have both, or one, or none,
-| so ask for each with care.
+| the second fears a gap.
+| You may have both, or one, or none.
+| To mix them is a trap.
 :::
 
 Loxenn's coat stayed where it was, and Alice gave it a line of its own on the list. Behind the wall the orchestra began to play. In three hours the doors would open, and then nobody would come with a coat and ask for a number. They would come with a number and ask for a coat. Can one go from the hook back to the guest?
 
 ## The mathematical secret
+
+The sign $a'$ is read "a prime". It is only a second name, and it may turn out to belong to the same element. The strokes in $|A|$ mean the number of elements of $A$. As in section 5.3, $g\circ f$ means: first $f$, then $g$.
 
 > **Injective.** A function $f:A\to B$ is injective if for all $a,a'\in A$: if $f(a)=f(a')$, then $a=a'$. To prove it, start with $f(a)=f(a')$ and arrive at $a=a'$. To refute it, give two different elements with the same value.
 >
@@ -139,7 +141,6 @@ Loxenn's coat stayed where it was, and Alice gave it a line of its own on the li
 >
 > **Two in a row.** Let $f:A\to B$ and $g:B\to C$. If both are injective, so is $g\circ f$: from $g(f(a))=g(f(a'))$ follows $f(a)=f(a')$, and from this $a=a'$. If both are surjective, so is $g\circ f$: for $c\in C$ there is a $b$ with $g(b)=c$, and for this $b$ there is an $a$ with $f(a)=b$.
 
-The sign $a'$ is read "a prime" and is only a second name. It may turn out to be the same element, and in the proof it does. The strokes in $|A|$ mean the number of elements of $A$.
 
 ## Alice's notebook
 

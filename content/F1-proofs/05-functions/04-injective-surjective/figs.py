@@ -12,24 +12,24 @@ from cloak import BROWN, FOG, FUR, GREEN, LOXENN, NAVY, RED, coat, rail  # noqa:
 WINE = '#7a2f3a'
 TEXT = {
     'en': dict(head=['no hook shared', 'no hook empty', 'both', 'neither'], names=['ticket a', 'ticket b'], hook='one hook',
-               guests='six coats of guests', his='no ticket', before='before', after='after', gone='empty', all='all numbers', half='from 0 upwards', two='hit twice', one='hit once',
+               guests='six coats of guests', his='no ticket', before='before', after='after', gone='empty', all='all numbers to all numbers', half='0 upwards to 0 upwards', two='hit twice', one='hit once', zero='hit nowhere',
                road=[('Two wishes', 'four cases'), ('No hook shared', 'same hook, same coat'), ('No hook empty', 'name a coat for each'), ('To refute', 'one pair, or one hook'),
                      ('Counting', 'more coats than hooks'), ('From where to where?', 'the answer depends on it')],
                titles=['Four arrow diagrams from coats to hooks. In the first hook 3 is empty, in the second hook 2 is shared, in the third each hook has one coat, in the fourth hook 3 is shared and hook 2 empty',
                        'Two tickets with the names a and b lead to the same hook. Beside it one ticket that carries both names',
                        'A rail with seven hooks and seven coats. Six carry the numbers 1 to 6, the last one is dark red and carries a question mark. Loxenn stands beside it',
                        'Two rails without an end. Above, a coat on each hook. Below, each coat one hook further to the right, and hook 1 empty',
-                       'Two curves of the square. On the left the level line at height 1 meets the whole curve twice, on the right it meets the half curve once',
+                       'Two curves of the square. On the left the level line at height 1 meets the whole curve twice and the line at height minus 1 meets it nowhere. On the right the axis begins at 0, and the line at height 1 meets the half curve once',
                        'Six steps: two wishes, no hook shared, no hook empty, how to refute, counting, from where to where']),
     'vi': dict(head=['không móc chung', 'không móc trống', 'được cả hai', 'hỏng cả hai'], names=['vé a', 'vé b'], hook='một cái móc',
-               guests='sáu chiếc áo của khách', his='không có vé', before='trước', after='sau', gone='trống', all='mọi số', half='từ 0 trở lên', two='gặp hai lần', one='gặp một lần',
-               road=[('Hai điều ước', 'bốn trường hợp'), ('Không móc chung', 'cùng móc thì cùng áo'), ('Không móc trống', 'móc nào cũng nói được áo'), ('Để bác bỏ', 'một cặp, hoặc một móc'),
+               guests='sáu chiếc áo của khách', his='không có vé', before='trước', after='sau', gone='trống', all='mọi số đến mọi số', half='từ 0 trở lên đến từ 0 trở lên', two='gặp hai lần', one='gặp một lần', zero='không gặp',
+               road=[('Hai điều ước', 'bốn trường hợp'), ('Không móc chung', 'cùng móc thì cùng áo'), ('Không móc trống', 'móc nào cũng có áo'), ('Để bác bỏ', 'một cặp, hoặc một móc'),
                      ('Đếm', 'áo nhiều hơn móc'), ('Từ đâu đến đâu?', 'câu trả lời tùy vào đó')],
                titles=['Bốn sơ đồ mũi tên từ áo đến móc. Ở sơ đồ đầu móc 3 trống, sơ đồ hai móc 2 chung, sơ đồ ba mỗi móc một áo, sơ đồ bốn móc 3 chung và móc 2 trống',
                        'Hai tấm vé mang tên a và b dẫn tới cùng một cái móc. Bên cạnh là một tấm vé mang cả hai tên',
                        'Thanh treo có bảy móc và bảy chiếc áo. Sáu chiếc mang số từ 1 đến 6, chiếc cuối màu đỏ sẫm mang dấu hỏi. Ông Loxenn đứng bên cạnh',
                        'Hai thanh treo không có điểm cuối. Ở trên móc nào cũng có áo. Ở dưới mỗi áo dời sang phải một móc và móc 1 trống',
-                       'Hai đường cong của phép bình phương. Bên trái đường ngang ở độ cao 1 gặp cả đường cong hai lần, bên phải gặp nửa đường cong một lần',
+                       'Hai đường cong của phép bình phương. Bên trái đường ngang ở độ cao 1 gặp cả đường cong hai lần, đường ngang ở độ cao trừ 1 không gặp. Bên phải trục bắt đầu từ 0, và đường ngang ở độ cao 1 gặp nửa đường cong một lần',
                        'Sáu bước: hai điều ước, không móc chung, không móc trống, cách bác bỏ, đếm, từ đâu đến đâu']),
 }
 
@@ -79,7 +79,7 @@ def seventh(t):
     s = Sheet(700, 270)
     xs = [58 + 76 * i for i in range(HOOKS)]
     rail(s, 22, 552, 58, xs, list(range(1, HOOKS + 1)))
-    for i, colour in enumerate((FOG, GREEN, FUR, NAVY, BROWN, RED)):
+    for i, colour in enumerate((FOG, GREEN, FUR, NAVY, BROWN, '#d9b24a')):
         coat(s, xs[i], 80, colour, i + 1)
     assert GUESTS == 6
     coat(s, xs[-1], 80, WINE, '?')
@@ -107,16 +107,18 @@ def endless(t):
 
 
 def square(t, num):
-    s = Sheet(700, 300)
-    for k, (word, low, hits) in enumerate(((t['all'], -2, (-1, 1)), (t['half'], 0, (1,)))):
-        p = s.plane(180 + 340 * k, 240, 60, (-2, 2), (0, 3), unit_y=56, names=('', ''), num=num, step=1)
-        s.curve([p(x / 50, (x / 50) ** 2) for x in range(max(low * 50, -92), 93)], BLUE, 3.2)
-        s.line(*p(-2.2, 1), *p(2.2, 1), ORANGE, 2.6, '7 5')
-        for x in hits:
-            assert x * x == 1
-            s.dot(*p(x, 1), ORANGE, 7)
-        s.text(180 + 340 * k, 26, word, bold=True)
-        s.text(180 + 340 * k, 288, t['two'] if len(hits) == 2 else t['one'], ORANGE, bold=True)
+    s = Sheet(700, 312)
+    levels = {1: 'one', -1: 'zero'}
+    for k, (word, low, x0, mid) in enumerate(((t['all'], -2, 156, 156), (t['half'], 0, 452, 530))):
+        p = s.plane(x0, 226, 60, (low, 2), (-1 if k == 0 else 0, 2), unit_y=60, names=('', ''), num=num, step=1)
+        s.curve([p(x / 50, (x / 50) ** 2) for x in range(-77 if low else 0, 78)], BLUE, 3.2)
+        for y in (1, -1) if low else (1,):
+            hits = [x for x in range(low, 3) if x * x == y]
+            s.line(*p(low - .2 if low else 0, y), *p(2.2, y), ORANGE, 2.6, '7 5')
+            for x in hits:
+                s.dot(*p(x, y), ORANGE, 7)
+            s.text(p(2.2, y)[0] + 8, p(0, y)[1] + 5, t['two'] if len(hits) == 2 else t[levels[y]], ORANGE, bold=True, at='start')
+        s.text(mid, 28, word, bold=True)
     return s
 
 
