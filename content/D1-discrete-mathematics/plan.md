@@ -236,7 +236,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 15.2 | The Barometer Has Fallen | Phong vũ biểu đã tụt | A good test says "rain", and still it stays dry more often than not. Alice counts the mornings |
 | 15.3 | What the Coin Does Not Know | Điều đồng xu không biết | Does the wind on Monday tell anything about Friday? Three things can be strangers in pairs and not all together |
 | 15.4 | What One May Expect | Có thể trông đợi bao nhiêu | How many hats get back to their owners? One, on average, and the sum does not care who knows whom |
-| 15.5 | How Far from the Middle | Cách mức giữa bao xa | Two islands have the same mean rain, and on one of them nobody needs a coat |
+| 15.5 | How Far from the Middle | Cách trung bình bao xa | Two islands have the same mean rain, and on one of them nobody needs a coat |
 | 15.6 | Twenty-Three Birthdays | Hai mươi ba ngày sinh | Two guests with the same birthday, and a set of pictures of which the last one takes so long to come |
 | 15.7 | It Must Exist, Because the Chance Is Not Zero | Phải tồn tại, vì xác suất khác 0 | They throw a coin for each pair of guests and prove with it that a good plan of the table exists |
 
