@@ -19,7 +19,7 @@ TEXT = {
                 'Two large red islands, marked as first, each joined to six small white islands, marked as later',
                 'Six boxes: the greedy rule, nobody gets stuck, the limit delta plus one, the order decides, a best order exists, large islands first']),
     'vi': dict(
-        north='bắc', south='nam', after=['sau 2 đảo', 'sau 4 đảo', 'sau 6 đảo', 'sau 8 đảo'], turn='đến lượt đảo này', first='dùng được', blocked='bị chặn',
+        north='bắc', south='nam', after=['sau 2 đảo', 'sau 4 đảo', 'sau 6 đảo', 'sau 8 đảo'], turn='đến lượt đảo này', first='thùng đầu tiên còn dùng được', blocked='bị chặn',
         four='4 thùng', two='2 thùng', order=['1, 2, 3, 4, 5, 6, 7, 8', '1, 3, 5, 7, 2, 4, 6, 8'], seven='bảy cây cầu, hai màu', large='sơn trước', small='sơn sau',
         road=[('Quy tắc tham lam', 'thùng đầu còn dùng được'), ('Không bị kẹt', 'chặn nhiều nhất Δ thùng'), ('χ ≤ Δ + 1', 'với mọi thứ tự'), ('Bốn hay hai', 'do thứ tự quyết định'), ('Thứ tự tốt nhất', 'bản đồ nào cũng có'), ('Đảo lớn trước', 'thường là thứ tự tốt')],
         titles=['Oliver đội mũ giấy, cầm chổi, đứng trên một hòn đảo có ngôi nhà. Bác thợ sơn đứng cạnh năm thùng sơn đậy nắp, một con dê đứng nhìn',
@@ -101,15 +101,16 @@ def draw(lang, t, num):
     s.text(60, 216, t['south'])
     s.save('02', lang, t['titles'][1])
 
-    s = Sheet(700, 230)
+    s = Sheet(700, 480)
     for i, n in enumerate((2, 4, 6, 8)):
-        at = rows(26 + 175 * i, 62, 41, 84)
-        for a, b in BRIDGES:
-            s.line(*at[a], *at[b], INK if max(a, b) <= n else '#c4c4c4', 1.8)
+        x, y = 50 + 360 * (i % 2), 48 + 236 * (i // 2)
+        at = rows(x, y, 80, 112)
+        for a, b in sorted(BRIDGES, key=lambda e: max(e) <= n):
+            s.line(*at[a], *at[b], INK if max(a, b) <= n else '#c4c4c4', 2.4 if max(a, b) <= n else 1.6)
         for k in ISLANDS:
-            spot(s, *at[k], OLIVER[k] if k <= n else 0, lang, 14)
-            s.text(at[k][0], at[k][1] + (-21 if k % 2 else 33), k, size=14, bold=k <= n)
-        s.text(26 + 175 * i + 61, 216, t['after'][i], bold=True)
+            spot(s, *at[k], OLIVER[k] if k <= n else 0, lang)
+            s.text(at[k][0], at[k][1] + (-24 if k % 2 else 36), k, bold=k <= n)
+        s.text(x + 120, y + 176, t['after'][i], bold=True)
     s.save('03', lang, t['titles'][2])
 
     s = Sheet(700, 230)
@@ -129,7 +130,7 @@ def draw(lang, t, num):
     s.path('M332 156V164H508V156', stroke=INK, width=1.8)
     s.text(420, 186, t['blocked'], bold=True)
     s.arrow(560, 176, 560, 150, INK, 2.2)
-    s.text(560, 196, t['first'], bold=True)
+    s.text(560, 200 if lang == 'en' else 214, t['first'], bold=True)
     s.save('04', lang, t['titles'][3])
 
     s = Sheet(700, 290)

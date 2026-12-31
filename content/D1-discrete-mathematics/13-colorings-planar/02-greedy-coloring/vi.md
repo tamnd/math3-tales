@@ -5,7 +5,7 @@ quote: "Thùng đã mở nắp, cửa hàng không nhận lại, kể cả khi c
 by: "Giấy dán trên quầy cửa hàng sơn"
 ---
 
-Hôm ấy Oliver cũng được làm thợ sơn một ngày. Cậu có một chiếc mũ giấy sụp đến tận lông mày, mỗi tay một cây chổi, và một quy tắc học thuộc từ lúc còn ngồi trên thuyền. Đến một hòn đảo. Nhìn sang những đảo có cầu nối với nó, xem các đảo ấy đã sơn màu gì. Rồi dò các thùng theo thứ tự đỏ, trắng, xanh, vàng, hồng, và lấy thùng đầu tiên mà chưa đảo hàng xóm nào dùng.
+Hôm ấy Oliver cũng được làm thợ sơn một ngày. Cậu có một chiếc mũ giấy sụp đến tận lông mày, một cây chổi, và một quy tắc học thuộc từ lúc còn ngồi trên thuyền. Đến một hòn đảo. Nhìn sang những đảo có cầu nối với nó, xem các đảo ấy đã sơn màu gì. Rồi dò các thùng theo thứ tự đỏ, trắng, xanh, vàng, hồng, và lấy thùng đầu tiên mà chưa đảo hàng xóm nào dùng.
 
 Thuyền chở mọi người đến tám hòn đảo nằm thành hai hàng. Đảo được đánh số như nhà trên phố, số lẻ ở phía bắc, số chẵn ở phía nam. Từ mỗi đảo lẻ có cầu sang mỗi đảo chẵn, trừ bốn chỗ. Giữa 1 và 2, giữa 3 và 4, 5 và 6, 7 và 8 chỉ có đò. Bác lái đò xưa nay vẫn cho rằng cầu làm hỏng phong cảnh.
 
@@ -40,7 +40,7 @@ Cách làm này có tên hẳn hoi. Đến đảo nào thì lấy thứ tốt nh
 
 ## Không ai bị kẹt cả
 
-Thùng hồng còn nguyên nắp, và đó không phải là may. Hãy lấy một đảo bất kỳ, đúng lúc đến lượt đảo ấy. Đảo có ba cây cầu, vậy có ba hàng xóm. Mỗi hàng xóm chặn được nhiều nhất một thùng, là thùng mà hàng xóm ấy đã dùng. Trong bốn thùng đầu có thể bị chặn ba, chứ không thể bị chặn cả bốn. Vậy trên bản đồ này không bao giờ phải mở thùng thứ năm, dù đi theo thứ tự nào.
+Thùng hồng còn nguyên nắp, và đó không phải chuyện may rủi. Hãy lấy một đảo bất kỳ, đúng lúc đến lượt đảo ấy. Đảo có ba cây cầu, vậy có ba hàng xóm. Mỗi hàng xóm chặn được nhiều nhất một thùng, là thùng mà hàng xóm ấy đã dùng. Trong bốn thùng đầu có thể bị chặn ba, chứ không thể bị chặn cả bốn. Vậy trên bản đồ này không bao giờ phải mở thùng thứ năm, dù đi theo thứ tự nào.
 
 ![Hình 4. Trường hợp khó nhất cho một đảo có ba cây cầu. Ba thùng bị chặn, thùng thứ tư vẫn dùng được.](figs/04-vi.svg)
 
@@ -58,12 +58,12 @@ Không cây cầu nào nối hai đảo phía bắc với nhau. Vì thế đảo
 
 ![Hình 5. Vẫn những hòn đảo ấy, vẫn quy tắc ấy. Bên trái theo thứ tự 1, 2, 3 cho đến 8. Bên phải phía bắc trước, phía nam sau.](figs/05-vi.svg)
 
-Oliver tìm chỗ sai trong quy tắc, nhưng quy tắc không sai. Bốn màu của cậu là một cách tô đúng. Một thùng thì không thể đủ, vì có cầu, nên sắc số của bản đồ này là $2$. Cậu đã mở gấp đôi số thùng cần thiết. Quy tắc hứa sẽ không lấy quá $\Delta+1$ màu. Quy tắc không hứa sẽ tìm ra số màu ít nhất.
+Oliver tìm chỗ sai trong quy tắc, nhưng quy tắc không sai. Bốn màu của cậu là một cách tô đúng. Một thùng thì không thể đủ, vì có cầu, nên sắc số của bản đồ này là $2$. Cậu đã mở gấp đôi số thùng cần thiết. Quy tắc chỉ hứa không dùng quá $\Delta+1$ màu, chứ không hứa tìm ra số ít nhất.
 
 | Bản đồ | Số cầu nhiều nhất ở một đảo, $\Delta$ | Chặn trên $\Delta+1$ | Số màu ít nhất $\chi$ |
 |---|---|---|---|
 | Tám hòn đảo | $3$ | $4$ | $2$ |
-| Bốn đảo, đảo nào cũng nối với nhau | $3$ | $4$ | $4$ |
+| Bốn đảo đôi một nối với nhau | $3$ | $4$ | $4$ |
 | Sáu môn thi ở 13.1 | $5$ | $6$ | $4$ |
 | Một đảo có bảy cây cầu sang bảy đảo nhỏ | $7$ | $8$ | $2$ |
 
@@ -77,31 +77,31 @@ Dòng thứ hai cho thấy không thể hạ chặn trên này xuống cho mọi
 | Ba cầu, ba hàng xóm,
 | Chặn được ba thùng thôi.
 | Thùng thứ tư còn đấy,
-| Cứ mở nắp mà bôi.
+| Hết lo bị kẹt rồi.
 |
 | Vẫn một quy tắc ấy,
 | Bờ bắc trước, nam sau,
-| Bốn thùng trên giấy nợ
+| Bốn thùng ghi trên giấy
 | Chỉ còn lại hai màu.
 :::
 
 ## Lúc nào cũng có thứ tự tốt chứ?
 
-Có, với bản đồ nào cũng có. Giả sử ai đó đưa cho bạn một cách sơn tốt nhất, ít màu nhất. Hãy lấy hết các đảo đỏ của bức ấy trước, rồi đến các đảo trắng, rồi các đảo xanh, cứ thế, và sơn lại từ đầu theo quy tắc. Hai đảo trong nhóm đỏ không có cầu nối, nên nhóm thứ nhất chỉ cần thùng thứ nhất. Một đảo trong nhóm thứ hai chỉ có hàng xóm đã sơn ở nhóm thứ nhất, nên thùng thứ nhất hoặc thùng thứ hai còn dùng được. Một đảo trong nhóm thứ ba tìm được thùng trong ba thùng đầu. Không nhóm nào phải mở đến thùng đứng sau số thứ tự của mình, và cuối cùng số thùng đã mở không nhiều hơn trong cách sơn tốt nhất.
+Có, với bản đồ nào cũng có. Giả sử ai đó đưa cho bạn một cách sơn tốt nhất, ít màu nhất. Hãy lấy hết các đảo đỏ của bức ấy trước, rồi đến các đảo trắng, rồi các đảo xanh, cứ thế, và sơn lại từ đầu theo quy tắc. Hai đảo trong nhóm đỏ không có cầu nối, nên nhóm thứ nhất chỉ cần thùng thứ nhất. Một đảo trong nhóm thứ hai chỉ có hàng xóm đã sơn ở nhóm thứ nhất, nên thùng thứ nhất hoặc thùng thứ hai còn dùng được. Một đảo trong nhóm thứ ba tìm được thùng trong ba thùng đầu. Nhóm thứ mấy thì nhiều nhất cũng chỉ mở đến thùng thứ mấy, và cuối cùng số thùng đã mở không nhiều hơn trong cách sơn tốt nhất.
 
-Khổ nỗi phải biết trước một cách sơn tốt nhất thì mới viết được thứ tự ấy ra. Chưa ai biết một phương pháp nhanh nào tìm được số màu ít nhất cho mọi bản đồ. Cũng chưa ai chứng minh được là không có. Phần ghi chú lịch sử nói thêm về chuyện này, còn ở đây ta tạm tin.
+Khổ nỗi phải biết trước một cách sơn tốt nhất thì mới viết được thứ tự ấy ra. Chưa ai biết một phương pháp nhanh nào tìm được số màu ít nhất cho mọi bản đồ. Cũng chưa ai chứng minh được là không có. Ở đây ta tạm tin rằng câu hỏi ấy vẫn còn để ngỏ, và phần ghi chú lịch sử nói thêm về nó.
 
-Vì thế thợ sơn dùng những thứ tự thường là tốt. Bác thợ già bắt đầu từ những đảo có nhiều cầu nhất. Lấy hai đảo lớn, mỗi đảo sáu cây cầu, và sáu đảo nhỏ, đảo nào cũng nối với cả hai đảo lớn. Ở đây $\Delta+1$ là $7$. Nhưng nếu sơn hai đảo lớn trước thì đảo lớn thứ hai có nhiều nhất một hàng xóm đã sơn. Các đảo còn lại chỉ có hai cây cầu. Vậy không đảo nào bị chặn quá hai thùng, và ba thùng là đủ. Một đảo chỉ đáng lo khi vừa nhiều cầu vừa đến lượt muộn.
+Vì thế thợ sơn dùng những thứ tự thường là tốt. Bác thợ già bắt đầu từ những đảo có nhiều cầu nhất. Một đảo chỉ đáng lo khi vừa nhiều cầu vừa đến lượt muộn, vì chỉ khi ấy mới có nhiều hàng xóm được sơn trước nó. Lấy hai đảo lớn, mỗi đảo sáu cây cầu, và sáu đảo nhỏ, đảo nào cũng nối với cả hai đảo lớn. Ở đây $\Delta+1$ là $7$. Nhưng nếu sơn hai đảo lớn trước thì đảo lớn thứ hai có nhiều nhất một hàng xóm đã sơn. Các đảo còn lại chỉ có hai cây cầu. Vậy không đảo nào bị chặn quá hai thùng, và điều đó hứa rằng ba thùng là đủ. Thật ra ở đây chỉ phải mở hai. Cả hai đảo lớn đều đỏ, nên đảo nhỏ nào cũng chỉ thấy toàn đỏ và lấy trắng.
 
-![Hình 7. Hai đảo lớn được sơn trước. Sau đó đảo nào cũng chỉ có hai cây cầu.](figs/07-vi.svg)
+![Hình 7. Hai đảo lớn được sơn trước, sau đó đảo nào cũng chỉ có hai cây cầu. Chặn trên hứa ba màu, còn thực tế dùng hai.](figs/07-vi.svg)
 
-Có khi thứ tự tốt tự đến. Một khách sạn nhỏ cho mỗi người khách mới tới vào phòng trống đầu tiên, và đó chính là quy tắc của Oliver: hai người khách ở cùng một lúc thì cần hai phòng. Khi có khách phải mở phòng 5 lần đầu tiên, thì đúng lúc ấy các phòng từ 1 đến 4 đều có người. Vậy cùng lúc có năm người khách trong nhà, và không cách xếp nào chỉ dùng bốn phòng được. Cứ theo thứ tự khách tới, khách sạn tham lam không bao giờ mở thừa phòng.
+Có khi thứ tự tốt tự đến. Một khách sạn nhỏ cho mỗi người khách mới tới vào phòng trống đầu tiên. Đó chính là quy tắc của Oliver. Khách là chấm, phòng là màu, và hai người khách ở cùng một lúc thì có đường nối, vì họ cần hai phòng. Lần đầu tiên có khách phải vào phòng số 5, thì đúng lúc ấy các phòng từ 1 đến 4 đều có người. Vậy cùng lúc có năm người khách trong nhà, và không cách xếp nào chỉ dùng bốn phòng được. Cứ theo thứ tự khách tới, khách sạn tham lam không bao giờ mở thừa phòng.
 
 ## Con đường đã đi
 
 ![Hình 8. Từ quy tắc đến những thứ tự tốt.](figs/08-vi.svg)
 
-Tòa thị chính trả tiền, nhưng gửi kèm một lá thư. Cờ của thị trấn màu đỏ và trắng, thư viết, nên với các đảo tiếp theo thì hai màu ấy là vừa đẹp. Bác thợ sơn xách thùng xanh, thùng vàng và thùng hồng cất lại vào kho. Với tám hòn đảo kia, hai thùng là đủ, còn với ba đảo nối hết với nhau thì không. Nhìn bản đồ, có cách nào biết được điều đó trước khi sơn hỏng mất một nửa không?
+Tòa thị chính trả tiền, và gửi kèm một lá thư. Cờ của thị trấn màu đỏ và trắng, thư viết, nên với các đảo tiếp theo thì hai màu ấy là vừa đẹp. Bác thợ sơn xách thùng xanh, thùng vàng và thùng hồng cất lại vào kho. Với tám hòn đảo kia, hai thùng là đủ, còn với ba đảo đôi một nối với nhau thì không. Nhìn bản đồ, có cách nào biết được điều đó trước khi sơn hỏng mất một nửa không?
 
 ## Bí mật toán học
 
@@ -113,11 +113,11 @@ Tòa thị chính trả tiền, nhưng gửi kèm một lá thư. Cờ của th�
 >
 > **Thứ tự quyết định:** đồ thị nào cũng có một thứ tự để tô màu tham lam dùng đúng $\chi(G)$ màu. Với thứ tự khác, số màu có thể nhiều hơn.
 >
-> **Bậc lớn trước:** nếu $\deg(v_1)\ge\deg(v_2)\ge\dots\ge\deg(v_n)$ thì tô màu tham lam theo thứ tự này dùng nhiều nhất
+> **Bậc lớn trước:** xếp các đỉnh nhiều cạnh lên đầu. Ở mỗi vị trí $i$ của thứ tự, hãy nhìn hai số, là bậc cộng một, và chính số $i$, rồi giữ lại số nhỏ hơn. Số lớn nhất trong những số được giữ lại là một chặn trên cho số màu. Viết bằng ký hiệu: nếu $\deg(v_1)\ge\deg(v_2)\ge\dots\ge\deg(v_n)$ thì tô màu tham lam theo thứ tự này dùng nhiều nhất
 >
 > $$\max_{1\le i\le n}\ \min(\deg(v_i)+1,\ i)\quad\text{màu}$$
 
-Dòng cuối nhìn mỗi đỉnh hai lần. Đỉnh ở vị trí $i$ có $\deg(v_i)$ đỉnh kề, và trước nó chỉ có $i-1$ đỉnh đã tô. Vì vậy màu của đỉnh ấy không lớn hơn $\deg(v_i)+1$ và cũng không lớn hơn $i$, ta lấy số nhỏ hơn trong hai số. Rồi trong tất cả các vị trí, ta lấy giá trị lớn nhất. Với hai đảo lớn, các bậc là $6,6,2,2,2,2,2,2$, các số nhỏ hơn là $1,2,3,3,3,3,3,3$, và chặn trên là $3$. Tất cả đều là chặn trên. Chặn trên nhỏ là tin mừng, còn chặn trên lớn không có nghĩa là bản đồ cần nhiều màu.
+Hãy lấy hai đảo lớn và sáu đảo nhỏ. Theo thứ tự này, các bậc là $6,6,2,2,2,2,2,2$. Ở vị trí $1$ hai số là $7$ và $1$, ở vị trí $2$ là $7$ và $2$, ở vị trí $3$ là $3$ và $3$, còn ở vị trí $8$ là $3$ và $8$. Số nhỏ hơn ở từng vị trí là $1,2,3,3,3,3,3,3$, và chặn trên là $3$. Lý do thì đồ thị nào cũng như nhau. Đỉnh ở vị trí $i$ có $\deg(v_i)$ đỉnh kề, và trước nó chỉ có $i-1$ đỉnh đã tô, nên màu của nó không lớn hơn $\deg(v_i)+1$ và cũng không lớn hơn $i$. Tất cả đều là chặn trên. Chặn trên nhỏ là tin mừng, còn chặn trên lớn không có nghĩa là bản đồ cần nhiều màu.
 
 ## Sổ tay của Alice
 
@@ -132,16 +132,16 @@ Dòng cuối nhìn mỗi đỉnh hai lần. Đỉnh ở vị trí $i$ có $\deg(
 ## Thử nghĩ xem
 
 1. Bốn đảo nằm thành một dãy, có cầu giữa 1 và 2, 2 và 3, 3 và 4. Hãy tìm một thứ tự khiến Oliver phải mở ba thùng. Có thứ tự nào phải mở bốn thùng không?
-2. "Quy tắc đã mở bốn thùng, vậy phải có bốn đảo nối hết với nhau." Với tám hòn đảo, câu này có đúng không?
+2. "Quy tắc đã mở bốn thùng, vậy phải có bốn đảo đôi một nối với nhau." Với tám hòn đảo, câu này có đúng không?
 3. Đảo thứ chín có cầu sang cả tám đảo. Bây giờ $\Delta+1$ bằng bao nhiêu, và bản đồ mới cần mấy màu?
 
 ::: {.answers}
-**Lời giải.** 1. Thứ tự 1, 4, 2, 3. Đảo 1 và đảo 4 màu đỏ, đảo 2 màu trắng, còn đảo 3 đứng giữa một đảo trắng và một đảo đỏ nên màu xanh. Bốn thùng thì không thể, vì $\Delta=2$. 2. Không. Ngay cả ba đảo nối hết với nhau cũng không có, vì trong ba đảo bất kỳ luôn có hai đảo cùng một hàng, và không cây cầu nào nối hai đảo ấy. Bốn thùng là do thứ tự mà ra. 3. $\Delta+1=9$, vì đảo mới có tám cây cầu. Bản đồ cần ba màu: phía bắc đỏ, phía nam trắng, đảo mới xanh. Hai màu thì không đủ, vì chẳng hạn các đảo 1, 4 và 9 nối hết với nhau.
+**Lời giải.** 1. Thứ tự 1, 4, 2, 3. Đảo 1 và đảo 4 màu đỏ, đảo 2 màu trắng, còn đảo 3 đứng giữa một đảo trắng và một đảo đỏ nên màu xanh. Bốn thùng thì không thể, vì $\Delta=2$. 2. Không. Ngay cả ba đảo đôi một nối với nhau cũng không có, vì trong ba đảo bất kỳ luôn có hai đảo cùng một hàng, và không cây cầu nào nối hai đảo ấy. Bốn thùng là do thứ tự mà ra. 3. $\Delta+1=9$, vì đảo mới có tám cây cầu. Bản đồ cần ba màu: phía bắc đỏ, phía nam trắng, đảo mới xanh. Hai màu thì không đủ, vì chẳng hạn các đảo 1, 4 và 9 đôi một nối với nhau.
 :::
 
 ## Ghi chú lịch sử
 
-**Số mười hai trong danh sách.** Năm 1972 Richard Karp công bố một danh sách hai mươi mốt bài toán. Bài số 12 hỏi: một đồ thị cho trước có tô được bằng một số màu cho trước hay không. Chưa bài nào trong hai mươi mốt bài có phương pháp nhanh, và bài báo của Karp cho thấy chúng cùng đứng cùng ngã: hễ một bài có phương pháp nhanh thì bài nào cũng có. Về sau ông kể rằng ông trình bày các kết quả này lần đầu ở một buổi xê mi na thân mật tại nhà Donald Knuth, rồi vào tháng 4 năm 1972 tại một hội nghị của công ty IBM.
+**Số mười hai trong danh sách.** Năm 1972 Richard Karp công bố một danh sách hai mươi mốt bài toán. Bài số 12 hỏi: một đồ thị cho trước có tô được bằng một số màu cho trước hay không. Chưa bài nào trong hai mươi mốt bài có phương pháp nhanh, và bài báo của Karp cho thấy số phận của chúng gắn liền với nhau: hễ một bài có phương pháp nhanh thì bài nào cũng có. Về sau ông kể rằng ông trình bày các kết quả này lần đầu ở một buổi xê mi na thân mật tại nhà Donald Knuth, rồi vài tháng sau, trong năm 1972, tại một hội nghị của công ty IBM.
 
 *Nguồn: R. M. Karp, "Reducibility Among Combinatorial Problems", 1972, in lại kèm lời giới thiệu của tác giả trong "50 Years of Integer Programming 1958-2008".*
 
