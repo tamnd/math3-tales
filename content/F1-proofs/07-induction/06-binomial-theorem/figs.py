@@ -1,107 +1,121 @@
-"""The pictures of F1 7.6."""
-from itertools import product
+"""The pictures of tale 7.6."""
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import ROWS
 
-from kit import BLUE, GOLD, INK, PAPER, RED, WOOD, cat, line, person, save, text
-
-ROCK, ROCK2, LIT, SKY, SNOW = '#6d6577', '#544d60', '#ffd36b', '#cfe3f1', '#f4f8fb'
-# top, left and right face of a piece of ice, by the number of short sides
-ICE = {0: ('#cdeaf6', '#93c9e2', '#6fb0cf'), 1: ('#d5ecc9', '#a5cf93', '#7fb26a'), 2: ('#fbe6ae', '#ecc566', '#cf9f35'), 3: ('#f7cdbc', '#e79a7e', '#cc7453')}
-
-
-def cloud(x, y, s=1.0, c='#8d95a8', o=.95): return f'<path transform="translate({x} {y}) scale({s})" d="M-90 20 Q-112 -10 -74 -18 Q-66 -48 -30 -38 Q-8 -64 24 -40 Q62 -52 70 -20 Q106 -14 90 20 Z" fill="{c}" opacity="{o}"/>'
-
-
-def clock(x, y, s=1.0, on=False, ice=False, num=None):
-    """A lamp above the cloud; its foot is at (x, y). Under the glass hangs a letter, below it are the clockwork and the crank."""
-    g = f'<circle cx="0" cy="-78" r="26" fill="{LIT}" opacity=".45"/>' if on else ''
-    g += f'<path d="M0 0 V-60 M-9 0 H9" stroke="{INK}" stroke-width="4" stroke-linecap="round"/><path d="M-9 -66 L-11 -88 H11 L9 -66 Z" fill="{LIT if on else "#8b8a86"}" stroke="{INK}" stroke-width="1.8"/><path d="M-14 -88 L0 -99 L14 -88 Z" fill="{INK}"/>'
-    if on: g += '<path d="M0 -68 C-6 -73 -1 -77 0 -83 C2 -77 6 -73 0 -68 Z" fill="#e8762c"/>'
-    g += f'<rect x="-13" y="-61" width="26" height="24" rx="2" fill="{PAPER}" stroke="{GOLD}" stroke-width="2.6"/>'
-    g += text(0, -43, str(num), 17 if num < 100 else 13) if num is not None else ''.join(line(-8, v, 8 if v < -44 else 2, v, INK, 1.4) for v in (-54, -49, -44))
-    g += f'<rect x="-10" y="-33" width="20" height="16" rx="3" fill="{GOLD}" stroke="{INK}" stroke-width="1.6"/><path d="M10 -25 H18 V-16 H24" stroke="{INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/>'
-    if ice: g += '<path d="M-19 -66 Q-25 -48 -17 -33 Q0 -26 17 -32 Q26 -48 19 -65 Q0 -74 -19 -66 Z" fill="#a9d6ea" stroke="#4d8fb0" stroke-width="2" opacity=".93"/><path d="M-10 -58 l7 -5 M-12 -48 l14 -11 M4 -38 l8 -7" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>'
-    return f'<g transform="translate({x:.1f} {y:.1f}) scale({s})">{g}</g>'
+STONE = '#dcd8cc'
+TEXT = {
+    'en': dict(row='row', l='left', r='right', L='L', R='R', a='Euclid at a stone', a1='left or right, turn after turn', b='A row of brackets', b1='a or b, bracket after bracket',
+               m='The same words', m1='row n, stone k: k times R, or k times b', x='Sum of the two above', x1='the last letter: L or R', y='Choose k out of n', y1='the places of the R', z='Binomial theorem', z1='(a + b) to the n',
+               t1='A triangle of stones, rows 0 to 4, with the cat at the top', t2='Two stones of row 3 and the middle stone of row 4', t3='A triangle of numbers, rows 0 to 6', t4='A square floor of 8 by 8 tiles with two square carpets', t5='Row 4 and row 5 with two arrows from each number of row 4', t6='Boxes that carry the results'),
+    'vi': dict(row='hàng', l='trái', r='phải', L='T', R='P', a='Euclid trên phiến đá', a1='trái hoặc phải, hết lần này đến lần khác', b='Một dãy dấu ngoặc', b1='a hoặc b, hết ngoặc này đến ngoặc khác',
+               m='Cùng những dãy chữ', m1='hàng n, phiến k: có k chữ P, hay k chữ b', x='Tổng của hai số ở trên', x1='chữ cuối cùng: T hoặc P', y='Chọn k trong n', y1='chỗ của các chữ P', z='Định lý nhị thức', z1='(a + b) mũ n',
+               t1='Tam giác các phiến đá, hàng 0 đến hàng 4, con mèo ở trên đỉnh', t2='Hai phiến của hàng 3 và phiến giữa của hàng 4', t3='Tam giác các số, hàng 0 đến hàng 6', t4='Nền vuông 8 nhân 8 viên gạch với hai tấm thảm vuông', t5='Hàng 4 và hàng 5, mỗi số của hàng 4 có hai mũi tên', t6='Các ô đỡ lấy kết luận'),
+}
 
 
-def block(ox, oy, u, at, size, col, sw=1.6, more=''):
-    """A box in oblique view. x goes to the right and down, y to the left and down, z up; (ox, oy) is the far bottom corner of the room."""
-    (x, y, z), (dx, dy, dz) = at, size
-    p = lambda a, b, c: f'{ox+(a-b)*.8*u:.1f} {oy+(a+b)*.42*u-c*u:.1f}'
-    x1, y1, z1 = x+dx, y+dy, z+dz
-    faces = ((col[0], (p(x, y, z1), p(x1, y, z1), p(x1, y1, z1), p(x, y1, z1))), (col[1], (p(x, y1, z), p(x1, y1, z), p(x1, y1, z1), p(x, y1, z1))), (col[2], (p(x1, y, z), p(x1, y1, z), p(x1, y1, z1), p(x1, y, z1))))
-    return ''.join(f'<path d="M{" L".join(q)} Z" fill="{c}" stroke="{INK}" stroke-width="{sw}" stroke-linejoin="round" {more}/>' for c, q in faces)
+def stone(s, x, y, words='', w=30, h=19, fill=STONE, colour=INK, size=18):
+    s.path(f'M{x - w} {y + 2}Q{x - w + 2} {y - h} {x - w * .4} {y - h}L{x + w * .5} {y - h + 2}Q{x + w} {y - h + 3} {x + w} {y}Q{x + w - 3} {y + h} {x + w * .4} {y + h}L{x - w * .5} {y + h - 1}Q{x - w} {y + h - 2} {x - w} {y + 2}z',
+           fill=fill, stroke=INK, width=1.5)
+    if words != '':
+        s.text(x, y + 6, words, colour, bold=True, size=size)
 
 
-def pieces(ox, oy, u, gap):
-    """The block of ten after three cuts at six, pulled apart by `gap` spans. The largest piece is in front, at the bottom."""
-    out = []
-    for w in product('ab', repeat=3):
-        # along x and y the long side is near (4 to 10), along z it is below (0 to 6)
-        at = [(4+gap if c == 'a' else 0) for c in w[:2]]+[0 if w[2] == 'a' else 6+gap]
-        size = [6 if c == 'a' else 4 for c in w]
-        out.append((sum(at), at, size, ICE[w.count('b')]))
-    return ''.join(block(ox, oy, u, at, size, col) for _, at, size, col in sorted(out, key=lambda t: t[0]))
+def triangle(s, rows, cx, y, dx, dy, colours, numbers=True, **stones):
+    """The stones of the triangle. The left turn goes half a place to the left, the right turn half a place to the right."""
+    at = lambda n, k: (cx + (k - n / 2) * dx, y + n * dy)
+    for n in range(rows - 1):
+        for k in range(n + 1):
+            for m in (k, k + 1):
+                (a, b), (c, d) = at(n, k), at(n + 1, m)
+                s.line(a, b, c, d, GREY, 1.8)
+    for n in range(rows):
+        for k in range(n + 1):
+            stone(s, *at(n, k), ROWS[n][k] if numbers else '', fill=colours.get((n, k), STONE), colour='#fff' if (n, k) in colours else INK, **stones)
+    return at
 
 
-def cutter(x, y, s=1.0, look=1, arm=None):
-    """The ice cutter: old and broad, a white shawl, a grey coat, thick gloves."""
-    g = person(('clara', dict(h=112, coat='#5f6f7d', hair='#e4e1d8')), x, y, s, look, arm)
-    return g+f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M-18 -72 Q0 -58 18 -72 L22 -58 Q0 -44 -22 -58 Z" fill="#c2410c" stroke="{INK}" stroke-width="1"/></g>'
+def draw(lang, t, num):
+    s = Sheet(700, 354)
+    at = triangle(s, 5, 366, 64, 112, 64, {}, numbers=False, w=36, h=19)
+    for n in range(5):
+        s.text(66, 70 + 64 * n, f"{t['row']} {n}", bold=True)
+    s.add(kit.cat(366, 58, .8, look=1))
+    for k in range(5):
+        s.text(at(4, k)[0], 326, k, bold=True)
+    s.text(322, 96, t['l'], at='end', size=15)
+    s.text(410, 96, t['r'], at='start', size=15)
+    s.save('01', lang, t['t1'])
+
+    s = Sheet(700, 300)
+    words = lambda w: w.replace('L', t['L']).replace('R', t['R'])
+    for x, ways, last, c in ((200, ('RLL', 'LRL', 'LLR'), 'R', BLUE), (500, ('RRL', 'RLR', 'LRR'), 'L', ORANGE)):
+        for i, w in enumerate(ways):
+            s.text(x + 76 * (i - 1), 34, words(w), c, bold=True, size=17)
+            s.arrow(x + 76 * (i - 1), 44, x + 22 * (i - 1), 78, GREY, 1.8, head=9)
+        stone(s, x, 104, 3, 46, 23)
+        side = 1 if x < 350 else -1
+        s.arrow(x + 40 * side, 128, 350 - 46 * side, 194, c, 3)
+        s.text(x + 60 * side, 178, words(last), c, bold=True, size=20)
+    stone(s, 350, 214, 6, 52, 25, size=22)
+    for i, w in enumerate(('RLLR', 'LRLR', 'LLRR', 'RRLL', 'RLRL', 'LRRL')):
+        s.text(100 + 100 * i, 276, words(w), BLUE if i < 3 else ORANGE, bold=True, size=17)
+    s.save('02', lang, t['t2'])
+
+    s = Sheet(700, 392)
+    triangle(s, 7, 372, 32, 86, 54, {(4, 1): BLUE, (4, 2): BLUE, (5, 2): ORANGE}, w=29, h=18)
+    for n in range(7):
+        s.text(52, 38 + 54 * n, f"{t['row']} {n}")
+    s.save('03', lang, t['t3'])
+
+    s = Sheet(700, 336)
+    u, x, y = 34, 214, 46
+    for i in range(8):
+        for j in range(8):
+            s.rect(x + i * u, y + j * u, u, u, '#f4efe2', '#b9ae97', 1.2)
+    for a, n, c in ((0, 5, BLUE), (5, 3, ORANGE)):
+        s.rect(x + a * u + 1, y + a * u + 1, n * u - 2, n * u - 2, c, c, 1, r=4, opacity=.8)
+        s.rect(x + a * u + 8, y + a * u + 8, n * u - 16, n * u - 16, 'none', '#fff', 2, r=3)
+        s.text(x + (a + n / 2) * u, y - 14, n, c, bold=True, size=19)
+        s.text(x - 18, y + (a + n / 2) * u + 6, n, c, bold=True, size=19)
+        s.line(x + a * u + 3, y - 6, x + (a + n) * u - 3, y - 6, c, 3)
+        s.line(x - 6, y + a * u + 3, x - 6, y + (a + n) * u - 3, c, 3)
+    s.add(kit.cat(x + 6.4 * u, y + 3.6 * u, .8, look=-1))
+    s.rect(x, y, 8 * u, 8 * u, 'none', INK, 2.4)
+    s.save('04', lang, t['t4'])
+
+    s = Sheet(700, 250)
+    up, down = ('a⁴', 'a³b', 'a²b²', 'ab³', 'b⁴'), ('a⁵', 'a⁴b', 'a³b²', 'a²b³', 'ab⁴', 'b⁵')
+    for k in range(5):
+        a = 126 + 112 * k
+        for m, c in ((k, BLUE), (k + 1, ORANGE)):
+            s.arrow(a + (-14 if m == k else 14), 90, 70 + 112 * m + (12 if m == k else -12), 164, c, 2.6)
+        stone(s, a, 66, ROWS[4][k], 34, 20)
+        s.text(a, 34, up[k], size=17)
+    for k in range(6):
+        stone(s, 70 + 112 * k, 188, ROWS[5][k], 34, 20)
+        s.text(70 + 112 * k, 232, down[k], size=17)
+    s.text(76, 122, '· a', BLUE, bold=True, size=18)
+    s.text(626, 122, '· b', ORANGE, bold=True, size=18)
+    s.save('05', lang, t['t5'])
+
+    s = Sheet(700, 372)
+    for i, k in enumerate('ab'):
+        x = 20 + 340 * i
+        s.rect(x, 288, 320, 72, SAND, INK, r=9)
+        s.text(x + 160, 318, t[k], bold=True)
+        s.text(x + 160, 342, t[k + '1'], size=15)
+        s.arrow(x + 160, 284, 280 + 140 * i, 228, INK, 2)
+    s.rect(150, 152, 400, 72, '#fff', BLUE, 2.5, r=9)
+    s.text(350, 182, t['m'], bold=True, size=18)
+    s.text(350, 206, t['m1'], size=15)
+    for i, k in enumerate('xyz'):
+        x = 8 + 230 * i
+        s.arrow(260 + 90 * i, 148, x + 112, 94, INK, 2)
+        s.rect(x, 16, 224, 72, '#fff', ORANGE, 2.5, r=9)
+        s.text(x + 112, 46, t[k], bold=True)
+        s.text(x + 112, 70, t[k + '1'], size=15)
+    s.save('06', lang, t['t6'])
 
 
-def saw(x, y, w, turn=0):
-    teeth = ''.join('l5 8 l5 -8 ' for _ in range(int(w/10)))
-    return f'<g transform="translate({x} {y}) rotate({turn})"><path d="M0 0 {teeth} L{int(w/10)*10} -13 Q{w/2} -21 0 -13 Z" fill="#c9d1d6" stroke="{INK}" stroke-width="1.6" stroke-linejoin="round"/><path d="M0 -15 v-15 M{int(w/10)*10} -15 v-15" stroke="{WOOD}" stroke-width="7" stroke-linecap="round"/></g>'
-
-
-# ---- 1: the block and the two chests
-W, H = 760, 430
-b = [f'<rect width="{W}" height="{H}" fill="{SKY}"/>', cloud(90, 96, 1.0, '#ffffff', .9), cloud(650, 70, 1.1, '#ffffff', .9), f'<path d="M0 300 H{W} V{H} H0 Z" fill="{SNOW}"/><path d="M0 300 H{W}" stroke="#b9cbd8" stroke-width="2"/>']
-b += [clock(40, 330, 1.0, True), block(330, 280, 17, (0, 0, 0), (10, 10, 10), ICE[0], 2)]
-b += [person('oliver', 176, 396, .95, 1, 70), person('alice', 120, 404, .95, 1), person('abel', 72, 412, .98, 1)]
-b += [f'<path d="M500 398 H742 M508 398 Q486 396 490 372 M548 398 V380 M700 398 V380" stroke="{WOOD}" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M506 380 H738" stroke="#8a6238" stroke-width="10" stroke-linecap="round"/>']
-b += [f'<rect x="516" y="274" width="102" height="102" fill="#a87446" stroke="{INK}" stroke-width="2.4"/><rect x="525" y="283" width="84" height="84" fill="#5b3f25" stroke="{INK}" stroke-width="1.6"/><rect x="636" y="308" width="68" height="68" fill="#a87446" stroke="{INK}" stroke-width="2.4"/><rect x="643" y="315" width="54" height="54" fill="#5b3f25" stroke="{INK}" stroke-width="1.6"/>']
-b += [text(567, 338, '6', 34, '#fff'), text(670, 352, '4', 26, '#fff'), text(330, 74, '10', 34, INK), cutter(478, 424, 1.0, -1, 40), saw(420, 384, 130, -62)]
-save('1-block.svg', W, H, b, 'A snowy landing: a cube of ice, higher than the people, with the number 10 above it; Oliver measures it with his hand, Alice and Professor Abel look on; on the right the ice cutter with a long saw and a sledge with two open chests, marked 6 and 4')
-
-# ---- 2: what came out
-W, H, u = 760, 430, 13
-b = [f'<rect width="{W}" height="{H}" fill="#fffdf7"/>', pieces(196, 214, u, 3.2), line(400, 30, 400, 400, '#d8d2c2', 2)]
-rows = ((0, (6, 6, 6), 1, 118), (1, (6, 6, 4), 3, 206), (2, (6, 4, 4), 3, 296), (3, (4, 4, 4), 1, 372))
-for k, size, n, y in rows:
-    for j in range(n): b += [block(508+j*86, y-(24 if k else 34), 8.4 if k else 9, (0, 0, 0), size, ICE[k])]
-    b += [text(420, y-18, f'{n}', 38, RED, 'start')]
-save('2-pieces.svg', W, H, b, 'On the left the block of ice pulled apart into eight pieces; on the right the pieces in four rows: 1 large cube, 3 plates, 3 bars, 1 small cube')
-
-# ---- 3: the floor
-W, H = 760, 420
-b = [f'<rect width="{W}" height="{H}" fill="{ROCK}"/>', f'<path d="M0 0 H{W} V34 Q560 52 380 38 Q180 26 0 46 Z" fill="{SNOW}"/><path d="M0 {H} H{W} V396 Q560 380 380 392 Q180 402 0 386 Z" fill="{SNOW}"/>']
-b += [line(66, 30, 40, 400, '#4a4353', 9), line(690, 30, 716, 400, '#4a4353', 9)]
-for n, row in enumerate(((1,), (1, 1), (1, 2, 1), (1, 3, 3, 1), (0,)*5)):
-    for k, v in enumerate(row):
-        x, y = 380+(k-n/2)*92, 92+n*62
-        b += [f'<ellipse cx="{x}" cy="{y}" rx="32" ry="24" fill="{ROCK2}" stroke="{INK}" stroke-width="1.8"/>'+(text(x, y+11, str(v), 32, '#fff') if v else f'<path d="M{x-24} {y+3} q24 14 48 0" stroke="#7d7488" stroke-width="3" fill="none"/>')]
-b += [person('oliver', 132, 372, 1.0, 1, 10), person('alice', 640, 366, 1.0, -1)]
-save('3-floor.svg', W, H, b, 'The stone floor of the landing with rows of numbers cut into it: 1, then 1 1, then 1 2 1, then 1 3 3 1, and below them five hollows without numbers; Oliver and Alice stand beside it')
-
-# ---- 4: from row three to row four
-W, H = 760, 470
-b = [f'<rect width="{W}" height="{H}" fill="#fffdf7"/>']
-three = {k: [''.join(w) for w in product('ab', repeat=3) if w.count('b') == k] for k in range(4)}
-four = {k: sorted((''.join(w) for w in product('ab', repeat=4) if w.count('b') == k), key=lambda w: w[-1]) for k in range(5)}
-X3, X4 = [152+k*152 for k in range(4)], [76+k*152 for k in range(5)]
-for k in range(4):
-    b += [line(X3[k], 160, X4[k]+8, 224, BLUE, 3), line(X3[k], 160, X4[k+1]-8, 224, RED, 3), f'<rect x="{X3[k]-48}" y="54" width="96" height="104" rx="8" fill="{ICE[k][0]}" stroke="{INK}" stroke-width="1.8"/>', text(X3[k], 40, str(len(three[k])), 30, INK)]
-    b += [text(X3[k], 112-(len(three[k])-1)*14+j*28, w, 24, INK) for j, w in enumerate(three[k])]
-for k in range(5):
-    b += [f'<rect x="{X4[k]-52}" y="226" width="104" height="186" rx="8" fill="{PAPER}" stroke="{INK}" stroke-width="1.8"/>', text(X4[k], 446, str(len(four[k])), 32, INK)]
-    b += [text(X4[k], 326-(len(four[k])-1)*14+j*28, f'{w[:-1]}<tspan fill="{BLUE if w[-1] == "a" else RED}" font-weight="700">{w[-1]}</tspan>', 24, INK) for j, w in enumerate(four[k])]
-save('4-next-row.svg', W, H, b, 'Above, four boxes with the words of three letters: 1, 3, 3, 1. From each box a blue line goes down to the left, where an a is added, and a red line to the right, where a b is added. Below, five boxes with the words of four letters: 1, 4, 6, 4, 1')
-
-# ---- the play, standing still
-b = ['<rect width="420" height="260" fill="#fffdf7"/>']
-for k, c in enumerate('abba'):
-    x = 66+k*96
-    b += [f'<rect x="{x-38}" y="46" width="76" height="112" rx="10" fill="{PAPER}" stroke="{INK}" stroke-width="2.4"/><rect x="{x-32}" y="{54 if c == "a" else 104}" width="64" height="46" rx="6" fill="{"#93c9e2" if c == "a" else "#e79a7e"}"/>', text(x, 88, 'a', 32, INK), text(x, 138, 'b', 32, INK)]
-b += [text(210, 226, 'abba', 40, INK), cat(372, 246, .8, '#1f2024', -1)]
-save('play-still.svg', 420, 260, b, 'Four brackets, each with a switch between a and b; they stand at a, b, b, a, and below them is the word abba')
+both(draw, TEXT)
