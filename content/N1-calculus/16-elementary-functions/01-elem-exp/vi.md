@@ -13,7 +13,7 @@ Oliver thấy tay vặn là phải vặn. Cậu mở vòi thứ nhất.
 
 ## Mười phút
 
-Dưới vòi có một cái bồn, trong bồn đọng sẵn một lít nước từ bao nhiêu năm nay. Oliver nhìn đồng hồ, còn Alice thì ghi lại những gì cô bé thấy. Ba phút đầu, vòi chảy hiền lành. Đến phút thứ năm, Alice kéo ghế ra xa. Đến phút thứ mười, bác thợ phải lội qua phòng để khóa vòi, trong lúc một cái ghế đẩu lững lờ trôi ngang. Nước ngập quá đầu gối Oliver, và cậu tin rằng giờ thì cậu biết chữ thứ nhất trên tấm thẻ rồi: *Ít* thôi.
+Dưới vòi có một cái bồn, trong bồn đọng sẵn một lít nước từ bao nhiêu năm nay. Oliver nhìn đồng hồ, còn Alice thì ghi lại những gì cô bé thấy. Ba phút đầu, vòi chảy hiền lành. Đến phút thứ năm, Alice kéo ghế ra xa. Đến phút thứ mười, bác thợ phải lội qua phòng để khóa vòi, trong lúc một cái ghế đẩu lững lờ trôi ngang. Nước ngập quá đầu gối Oliver, và cậu tin rằng giờ thì cậu biết chữ thứ nhất trên tấm thẻ là chữ gì.
 
 | Số phút từ lúc mở | Số lít trong bồn | Lưu lượng lúc ấy (lít mỗi phút) |
 |---:|---:|---:|
@@ -26,23 +26,23 @@ Dưới vòi có một cái bồn, trong bồn đọng sẵn một lít nước 
 
 Vòi bình thường thì phút nào cũng chảy như phút nào. Vòi này càng lúc càng chảy mạnh, và mạnh thêm bao nhiêu thì cứ nhìn hai cột cuối của Alice: hai cột giống hệt nhau. *Ở mỗi thời điểm, trong bồn có bao nhiêu lít thì vòi chảy bấy nhiêu lít mỗi phút.* Cái vòi như thể ngó vào bồn rồi mới quyết định rót. Nếu để đến phút thứ hai mươi thì sẽ có 485 triệu lít, bằng cả một cái hồ.
 
-![Hình 1. Số lít nước trong bồn. Nếu cứ giữ nguyên lưu lượng lúc ấy thì một phút sau nước sẽ gấp đôi. Vì thế những đường thẳng chạm vào đường cong đều xuất phát từ độ cao 0, sớm hơn đúng một phút.](figs/01-vi.svg)
+![Hình 1. Số lít nước trong bồn. Đường thẳng chạm vào đường cong cho biết lưu lượng lúc ấy. Trong một phút, lưu lượng ấy rót được đúng bằng số nước đang có, nên kéo ngược đường thẳng nào về cũng gặp mức 0 đúng một phút trước đó.](figs/01-vi.svg)
 
 Làm sao tính được số nước ấy? Muốn biết trong bồn có bao nhiêu thì phải biết lưu lượng. Muốn biết lưu lượng thì phải biết trong bồn có bao nhiêu. Bên nào cũng chờ bên kia. Oliver đề nghị vặn vòi thêm lần nữa để xem. Bác thợ thì lấy búa, đục tường.
 
 ## Phía sau bức tường
 
-Sau lớp gạch là một hàng ống, ống sau nhỏ hơn ống trước, và hàng ống không có điểm cuối. Bác đánh số từng ống, bắt đầu từ số 0, rồi giảng lần lượt.
+Sau lớp gạch là một hàng ống, và hàng ống không có điểm cuối. Bác đánh số từng ống, bắt đầu từ số 0, rồi giảng lần lượt.
 
 *Ống số 0* là một lít có sẵn lúc đầu. Lít nước này đã đòi hỏi rồi: chừng nào còn nằm trong bồn thì vòi còn phải chảy 1 lít mỗi phút.
 
-*Ống số 1* lo việc trả món nợ đó. Ống chảy 1 lít mỗi phút, nên sau $x$ phút góp được $x$ lít. Nhưng $x$ lít mới này cũng nằm trong bồn, và cũng đòi thêm một lưu lượng nữa: $x$ lít mỗi phút.
+*Ống số 1* lo việc trả món nợ đó. Ống chảy 1 lít mỗi phút, nên sau $x$ phút góp được $x$ lít. Nhưng $x$ lít mới này cũng nằm trong bồn, và cũng đòi vòi chảy thêm $x$ lít mỗi phút.
 
-*Ống số 2* trả nợ thay cho ống số 1. Lượng nước nào tăng với tốc độ $x$? Ở Chương 7, đạo hàm của $x^2$ là $2x$, vậy một nửa của $x^2$ có đạo hàm là $x$. Sau $x$ phút, ống số 2 góp $\frac{x^2}{2}$ lít. Chỗ nước ấy lại đòi.
+*Ống số 2* trả nợ thay cho ống số 1. Lượng nước nào tăng với tốc độ $x$? Ở Chương 7, đạo hàm của $x^2$ là $2x$, vậy một nửa của $x^2$ có đạo hàm là $x$. Sau $x$ phút, ống số 2 góp $\frac{x^2}{2}$ lít. Chỗ nước ấy lại đòi thêm.
 
 *Ống số 3* trả nợ thay cho ống số 2, nên phải tăng với tốc độ $\frac{x^2}{2}$. Đạo hàm của $x^3$ là $3x^2$, vậy lấy một phần sáu là vừa: $\frac{x^3}{6}$.
 
-Các ống sau cũng thế. Ống số 4 góp $\frac{x^4}{24}$, ống số $n$ góp $\frac{x^n}{n!}$, trong đó $n!$ là cách viết gọn của $1\cdot2\cdot3\cdots n$. Ống nào cũng trả nợ cho ống đứng ngay trước. Tất cả gộp lại:
+Các ống sau cũng thế. Ống số 4 góp $\frac{x^4}{24}$, ống số $n$ góp $\frac{x^n}{n!}$, trong đó $n!$ là cách viết gọn của $1\cdot2\cdot3\cdots n$, còn $0!$ thì quy ước bằng 1. Ống nào cũng trả nợ cho ống đứng ngay trước. Tất cả gộp lại:
 
 $$
 \exp x=1+x+\frac{x^2}{2}+\frac{x^3}{6}+\frac{x^4}{24}+\cdots
@@ -55,32 +55,32 @@ Tổng vô hạn này chính là **hàm mũ**, và $\exp x$ đọc là "exp củ
 | 1 phút | 1 | 1 | 0,5 | 0,167 | 0,042 | 0,008 | 0,001 | 0,0002 | 2,718 |
 | 3 phút | 1 | 3 | 4,5 | 4,5 | 3,375 | 2,025 | 1,013 | 0,673 | 20,086 |
 
-![Hình 2. Các ống sau 3 phút. Mấy ống đầu góp mỗi lúc một nhiều, nhưng từ ống số 5 trở đi, ống sau chỉ góp nhiều nhất bằng nửa ống trước.](figs/02-vi.svg)
+![Hình 2. Các ống sau 3 phút. Mấy ống đầu góp mỗi lúc một nhiều, nhưng từ ống số 6 trở đi, mỗi ống chỉ góp nhiều nhất bằng nửa ống đứng trước.](figs/02-vi.svg)
 
 ::: {.verse}
 **Hàng ống**
 
 | Ống đầu góp một lít thôi,
-| Thế mà đòi nước phải trôi vào đều.
-| Ống hai trả nợ, nước nhiều,
-| Mà càng có lắm càng kêu chưa vừa.
-| Nợ này ống tiếp phải đưa,
-| Ống sau nhỏ nữa, vẫn chưa cuối cùng.
+| Thế mà đã réo đòi rồi, lạ thay.
+| Ống sau trả nợ ống này,
+| Góp vừa xong đã nợ ngay thêm lần.
+| Ống nào cũng trả chuyên cần,
+| Rồi sinh nợ mới, xoay vần không ngơi.
 :::
 
 ## Hai nỗi lo về một hàng không dứt
 
-Nhiều ống như thế, cộng lại có ra một số hữu hạn không? Sau 3 phút, ống số 2 và ống số 3 còn góp nhiều hơn ống số 1 kia mà. Ta hãy xem ống sau bằng mấy phần ống trước: ống số $n+1$ góp bằng $\frac{x}{n+1}$ lần ống số $n$. Với $x=3$, từ ống số 5 sang ống số 6 tỉ số ấy là $\frac36$, về sau còn nhỏ hơn. Vậy mọi ống sau ống số 5 cộng lại còn ít hơn $\frac12+\frac14+\frac18+\cdots$ của ống số 5, tức là chưa bằng một ống số 5. Ở phút 100, các ống lớn lên rất lâu, nhưng qua ống số 199 thì cũng bắt đầu giảm từng nửa một như thế. *Ở phút nào thì cả hàng cũng có tổng hữu hạn*, vì sớm muộn gì $n$ cũng lớn hơn $2x$. Đây chính là tiêu chuẩn tỉ số ở Chương 4.
+Nhiều ống như thế, cộng lại có ra một số hữu hạn không? Sau 3 phút, ống số 2 và ống số 3 còn góp nhiều hơn ống số 1 kia mà. Ta hãy xem ống sau bằng mấy phần ống trước: ống số $n+1$ góp bằng $\frac{x}{n+1}$ lần ống số $n$. Với $x=3$, từ ống số 5 sang ống số 6 tỉ số ấy là $\frac36$, về sau còn nhỏ hơn. Vậy mọi ống sau ống số 5 cộng lại còn ít hơn $\frac12+\frac14+\frac18+\cdots$ của ống số 5, tức là chưa bằng một ống số 5. Ở phút 100, phần góp của các ống còn tăng một hồi lâu, nhưng qua ống số 199 thì ống sau cũng không quá nửa ống trước. *Ở phút nào thì cả hàng cũng có tổng hữu hạn*, vì sớm muộn gì $n$ cũng lớn hơn $2x$. Đây chính là tiêu chuẩn tỉ số ở Chương 4.
 
-Nỗi lo thứ hai: cả cái tổng ấy có theo đúng luật của vòi không? Chương 15 cho phép ta lấy đạo hàm của một tổng như thế theo từng số hạng. Đạo hàm của ống số 0 là 0, vì lít nước ấy đứng yên. Đạo hàm của ống số 1 là ống số 0, của ống số 2 là ống số 1, và các ống sau cũng thế. Cả hàng dịch lên một chỗ. Vì hàng không có điểm cuối nên dịch xong chẳng thiếu ống nào:
+Nỗi lo thứ hai: cả cái tổng ấy có theo đúng luật của vòi không? Chương 15 cho phép ta lấy đạo hàm của một tổng như thế theo từng số hạng. Đạo hàm của ống số 0 là 0, vì lít nước ấy đứng yên. Đạo hàm của ống số 1 là ống số 0, của ống số 2 là ống số 1, và các ống sau cũng thế. Xếp các đạo hàm ấy thành hàng thì lại được đúng hàng ống cũ. Vì hàng không có điểm cuối nên chẳng thiếu ống nào:
 
 $$
 \exp' x=\exp x .
 $$
 
-Giả sử có người khóa hết các ống sau ống số 5. Khi ấy đạo hàm chỉ còn các ống từ 0 đến 4. Một tổng có điểm cuối thì không bao giờ bằng đạo hàm của chính mình được. Hàng ống bắt buộc phải vô hạn.
+Giả sử có người khóa hết các ống sau ống số 5. Khi ấy đạo hàm chỉ còn các ống từ 0 đến 4. Một hàng bắt đầu bằng một lít mà dừng lại ở đâu đó thì không bao giờ bằng đạo hàm của chính mình.
 
-![Hình 3. Mở dần từng ống. Với các ống từ 0 đến 3, tổng bám sát vòi được chừng một phút. Với các ống từ 0 đến 6 thì được hơn hai phút.](figs/03-vi.svg)
+![Hình 3. Mở dần từng ống. Chỉ với ống 0 và ống 1, tổng là một đường thẳng, chẳng mấy chốc đã rời khỏi vòi. Với các ống từ 0 đến 3, tổng bám sát vòi được chừng một phút. Với các ống từ 0 đến 6 thì được hơn hai phút.](figs/03-vi.svg)
 
 ## Cộng hóa thành nhân
 
@@ -102,7 +102,7 @@ $$
 
 ## Trước lúc bắt đầu
 
-Vậy bồn cạn lúc nào? Oliver vặn tay vặn về $-1$, tức là một phút trước lúc bắt đầu. Quy tắc vừa rồi trả lời ngay, vì $\exp(-1)\cdot\exp1=\exp0=1$. Vậy trước đó một phút, trong bồn có $\frac1{2{,}718}$, khoảng 0,37 lít. Ở phút $-4$ thì hàng ống trông rất đáng ngại. Các ống số lẻ bây giờ hút nước ra, và các tổng nhảy lên nhảy xuống thế này: 1; −3; 5; −5,67; 5; −3,53; 2,16. Một cái bồn chứa ít hơn cả không có gì! Nhưng rồi những bước nhảy nhỏ dần, và cuối cùng tổng là $\frac1{\exp4}$, khoảng 0,018 lít, chưa đầy bốn thìa cà phê.
+Vậy bồn cạn lúc nào? Oliver vặn tay vặn về $-1$, tức là một phút trước lúc bắt đầu. Bảng các tích không hề hỏi thời gian là trước hay sau lúc bắt đầu, nên công thức cộng ở đây vẫn đúng và trả lời được ngay: $\exp(-1)\cdot\exp1=\exp0=1$. Vậy trước đó một phút, trong bồn có $\frac1{2{,}718}$, khoảng 0,37 lít. Ở phút $-4$ thì hàng ống trông rất đáng ngại. Các ống số lẻ bây giờ hút nước ra, và các tổng nhảy lên nhảy xuống thế này: 1; −3; 5; −5,67; 5; −3,53; 2,16. Bồn mà còn ít nước hơn cả bồn cạn! Nhưng rồi những bước nhảy nhỏ dần, và cuối cùng tổng là $\frac1{\exp4}$, khoảng 0,018 lít, chưa đầy bốn thìa cà phê.
 
 ![Hình 5. Phút −4, cộng từng ống một. Các tổng nhảy lên trên rồi xuống dưới 0, còn tổng cuối cùng là một số dương nhỏ.](figs/05-vi.svg)
 
@@ -114,13 +114,13 @@ $$
 e=\exp1=2{,}71828\ldots
 $$
 
-Theo quy tắc trên, $\exp3=e\cdot e\cdot e=e^3$. Còn $\exp\frac12$ nhân với chính số ấy thì ra $e$, nên $\exp\frac12=\sqrt e$. Với số nguyên và phân số, cái vòi nói giống hệt lũy thừa ở trường. Vì thế người ta viết $e^x$ thay cho $\exp x$. Còn với một số như $\sqrt2$, chẳng ai nói được "nhân với chính mình căn hai lần" nghĩa là gì, nên ở đó hàng ống *quyết định* $e^x$ bằng bao nhiêu.
+Theo công thức cộng, $\exp3=e\cdot e\cdot e=e^3$. Còn $\exp\frac12$ nhân với chính số ấy thì ra $e$, nên $\exp\frac12=\sqrt e$. Cứ thế, với số nguyên nào và phân số nào cái vòi cũng cho đúng lũy thừa đã học ở trường. Vì thế người ta viết $e^x$ thay cho $\exp x$. Còn với một số như $\sqrt2$, chẳng ai nói được "nhân với chính mình căn hai lần" nghĩa là gì, nên ở đó hàng ống *quyết định* $e^x$ bằng bao nhiêu.
 
 Bất cứ thứ gì lớn lên theo đúng tỉ lệ với độ lớn của mình cũng đi theo cái vòi này, chỉ khác nhau ở nhịp đồng hồ: món tiền được cộng lãi từng khoảnh khắc, hay men trong khối bột ấm, chừng nào còn đủ đường.
 
 ## Con đường đã đi
 
-![Hình 6. Từ luật của vòi ta dựng được hàng ống. Từ hàng ống có hai con đường đi ra: một đường đến đạo hàm, một đường đến quy tắc cộng.](figs/06-vi.svg)
+![Hình 6. Từ luật của vòi ta dựng được hàng ống. Từ hàng ống có hai con đường đi ra: một đường đến đạo hàm, một đường đến công thức cộng.](figs/06-vi.svg)
 
 ::: {.verse}
 **Cái bồn**
@@ -149,15 +149,15 @@ Buổi tối, sàn nhà đã khô, tờ đơn đầu tiên được gửi tới.
 >
 > **Đạo hàm.** $\exp'x=\exp x$ và $\exp0=1$.
 >
-> **Quy tắc cộng.** $\exp(x+y)=\exp x\cdot\exp y$ với mọi số thực $x$ và $y$.
+> **Công thức cộng.** $\exp(x+y)=\exp x\cdot\exp y$ với mọi số thực $x$ và $y$.
 >
 > **Hệ quả.** $\exp(-x)=\dfrac1{\exp x}$. Hàm mũ dương ở mọi nơi và luôn tăng. Với mỗi phân số $r$ ta có $\exp r=e^r$, còn với những số $x$ khác thì $e^x$ được *định nghĩa* là $\exp x$.
 
 Cách đọc các ký hiệu: $\sum_{n=0}^{\infty}$ nghĩa là "cộng với $n=0,1,2,\ldots$, không dứt". $n!$ đọc là "n giai thừa", và $0!=1$. Dấu phẩy trong $\exp'$ chỉ đạo hàm của Chương 7.
 
-Vì sao chuỗi hội tụ: tỉ số của hai số hạng liền nhau là $\frac{|x|}{n+1}$, và với mỗi $x$ cố định, tỉ số ấy dần về 0. Vậy ngọn đèn của đa thức vô hạn này không có mép sáng. Bán kính hội tụ của chuỗi là vô cực.
+Vì sao chuỗi hội tụ: tỉ số của hai số hạng liền nhau là $\frac{|x|}{n+1}$, và với mỗi $x$ cố định, tỉ số ấy dần về 0. Vậy với $x$ nào thì sớm muộn các ống cũng bắt đầu giảm quá nửa, và không có $x$ nào làm tổng hỏng cả. Nói theo Chương 15, bán kính hội tụ của chuỗi là vô cực.
 
-Số $e$ từng có mặt trong cuốn sách này. Ở Chương 3, đó là giới hạn của $\left(1+\frac1n\right)^n$, với $n=1000$ thì được khoảng 2,7169. Vẫn là số ấy. Khai triển dấu ngoặc ra, các số hạng đầu là $1+1+\frac12\left(1-\frac1n\right)+\cdots$, và mỗi số hạng dần về phần của ống cùng số ở phút 1. Việc tất cả cùng tiến một lúc như thế có được không thì cần chứng minh. Chứng minh không khó, nhưng ở đây ta tạm tin.
+Số $e$ từng có mặt trong cuốn sách này. Ở Chương 3, đó là giới hạn của $\left(1+\frac1n\right)^n$, với $n=1000$ thì được khoảng 2,7169. Vẫn là số ấy. Khai triển dấu ngoặc ra, các số hạng đầu là $1+1+\frac12\left(1-\frac1n\right)+\cdots$, và khi $n$ tăng, số hạng thứ nhất, thứ hai, thứ ba lần lượt tiến đến phần góp của ống số 0, số 1, số 2 ở phút 1. Từng số hạng thì như thế, nhưng cả tổng có tiến theo không thì còn phải chứng minh. Chứng minh không khó, nhưng ở đây ta tạm tin.
 
 ## Sổ tay của Alice
 
@@ -165,7 +165,7 @@ Số $e$ từng có mặt trong cuốn sách này. Ở Chương 3, đó là gi�
 |---|---|---|
 | $\exp'=\exp$ | Cái vòi rót bằng đúng số nước đang có | Mọi thứ lớn lên theo tỉ lệ với độ lớn của mình |
 | $\sum\frac{x^n}{n!}$ | Ống nào cũng trả nợ cho ống đứng trước | Tính ra con số, từng số hạng một |
-| Hội tụ với mọi $x$ | Các ống lớn lên, rồi giảm từng nửa một | Phút nào cũng dùng được tổng này |
+| Hội tụ với mọi $x$ | Phần góp tăng, rồi cứ mỗi bước giảm quá nửa | Phút nào cũng dùng được tổng này |
 | $\exp(x+y)=\exp x\exp y$ | Lít nào cũng như lít đầu tiên | Đổi phép cộng thành phép nhân |
 | $\exp x>0$ | Cái bồn chưa bao giờ cạn | Lúc nào cũng chia được cho $e^x$ |
 | $e^x$ với mọi số thực $x$ | Hàng ống quyết định | Lũy thừa có số mũ $\sqrt2$ |

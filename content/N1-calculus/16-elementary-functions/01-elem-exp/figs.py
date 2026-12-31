@@ -8,7 +8,7 @@ TEXT = {
     'en': dict(
         x='minutes', y='litres', one='1 minute', up='flow', pipe='pipe', after='litres after 3 minutes', half='each at most half of the one before', tap='the tap', upto='pipes 0 to {}',
         two='pipes of minute 2', single='pipes of minute 1', strips=['pipe 0', 'pipe 1', 'pipe 2', 'pipe 3'], sum='minute 3:', total='total: 0.018', plus='pipes added so far',
-        boxes=dict(law=('The law', 'flow equals content'), row=('The pipes', 'each pays for the last'), total=('A finite total', 'the pipes halve'), slope=('Its own slope', 'the row moves by one'),
+        boxes=dict(law=('The law', 'flow equals content'), row=('The pipes', 'each pays for the last'), total=('A finite total', 'the pipes halve'), slope=('Its own slope', 'the same row again'),
                    add=('Rule for adding', 'minutes add, litres multiply'), never=('Never empty', 'exp x · exp(−x) = 1'), power=('The power eˣ', 'for each number x')),
         titles=['A rising curve through 1 at minute 0. Three straight lines touch it at minutes 0, 1 and 2, and each meets the time axis exactly one minute earlier',
                 'Seven bars for pipes 0 to 6 after 3 minutes: 1, 3, 4.5, 4.5, 3.375, 2.025 and 1.013 litres',
@@ -19,14 +19,14 @@ TEXT = {
     'vi': dict(
         x='phút', y='lít', one='1 phút', up='lưu lượng', pipe='ống', after='số lít góp được sau 3 phút', half='ống sau nhiều nhất bằng nửa ống trước', tap='cái vòi', upto='ống 0 đến {}',
         two='các ống ở phút 2', single='các ống ở phút 1', strips=['ống 0', 'ống 1', 'ống 2', 'ống 3'], sum='phút 3:', total='tổng: 0,018', plus='số ống đã cộng',
-        boxes=dict(law=('Luật của vòi', 'lưu lượng bằng số lít'), row=('Hàng ống', 'ống sau trả nợ ống trước'), total=('Tổng hữu hạn', 'các ống giảm nửa một'), slope=('Đạo hàm là chính mình', 'cả hàng dịch một chỗ'),
-                   add=('Quy tắc cộng', 'cộng phút là nhân lít'), never=('Không bao giờ cạn', 'exp x · exp(−x) = 1'), power=('Lũy thừa eˣ', 'với mọi số thực x')),
+        boxes=dict(law=('Luật của vòi', 'lưu lượng bằng số lít'), row=('Hàng ống', 'ống sau trả nợ ống trước'), total=('Tổng hữu hạn', 'ống sau không quá nửa'), slope=('Đạo hàm là chính mình', 'lại đúng hàng ống cũ'),
+                   add=('Công thức cộng', 'cộng phút là nhân lít'), never=('Không bao giờ cạn', 'exp x · exp(−x) = 1'), power=('Lũy thừa eˣ', 'với mọi số thực x')),
         titles=['Đường cong đi lên, qua độ cao 1 ở phút 0. Ba đường thẳng chạm vào đường cong ở các phút 0, 1, 2, mỗi đường gặp trục thời gian sớm hơn đúng một phút',
                 'Bảy cột cho các ống từ 0 đến 6 sau 3 phút: 1; 3; 4,5; 4,5; 3,375; 2,025 và 1,013 lít',
                 'Đường cong của vòi và ba đường của các tổng với các ống từ 0 đến 1, từ 0 đến 3, từ 0 đến 6, lần lượt rời khỏi đường cong',
                 'Bảng tích bốn hàng bốn cột. Những dải chéo nối các tích có tổng hai số ống bằng nhau',
                 'Đường gấp khúc của các tổng ở phút −4: 1; −3; 5; −5,67; 5; −3,53; 2,16, các bước nhảy nhỏ dần',
-                'Sơ đồ: luật của vòi dẫn đến hàng ống. Từ hàng ống, một mũi tên đi xuống qua tổng hữu hạn đến đạo hàm, một mũi tên sang phải đến quy tắc cộng, rồi đến bồn không bao giờ cạn và lũy thừa']),
+                'Sơ đồ: luật của vòi dẫn đến hàng ống. Từ hàng ống, một mũi tên đi xuống qua tổng hữu hạn đến đạo hàm, một mũi tên sang phải đến công thức cộng, rồi đến bồn không bao giờ cạn và lũy thừa']),
 }
 
 
@@ -83,13 +83,13 @@ def pipes(t, num):
     s.text(30, 28, t['after'], at='start', bold=True)
     for n, v in enumerate(THREE):
         x, high = 60 + 88 * n, v * 44
-        s.rect(x, 260 - high, 52, high, ORANGE if n >= 5 else BLUE, r=3)
+        s.rect(x, 260 - high, 52, high, ORANGE if n >= 6 else BLUE, r=3)
         s.text(x + 26, 260 - high - 10, num(v + 1e-9, 3 if n > 3 else None), size=15)
         s.text(x + 26, 282, f"{t['pipe']} {n}", size=15)
     s.line(40, 260, 660, 260, GREY, 1.5)
     s.text(662, 58, t['half'], at='end', size=15)
-    s.line(500, 72, 640, 72, ORANGE, 2)
-    s.arrow(570, 72, 570, 130, ORANGE, 2)
+    s.line(588, 72, 660, 72, ORANGE, 2)
+    s.arrow(614, 72, 614, 186, ORANGE, 2)
     return s
 
 

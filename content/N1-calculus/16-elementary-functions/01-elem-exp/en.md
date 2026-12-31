@@ -26,13 +26,13 @@ There was one litre in the tub below the tap, and it had been there for years. O
 
 An honest tap gives the same amount in each minute. This one gives more and more, and Alice's last two columns say how much more: they are the same column. *At each moment the tap gives as many litres per minute as there are in the tub.* It looks into the tub, so to speak, and brings as much again. After twenty minutes there would have been 485 million litres. That is a lake.
 
-![Figure 1. The litres in the tub. In one minute at the present flow, the water would double. So the straight lines that touch the curve all start one minute earlier, at the height 0.](figs/01-en.svg)
+![Figure 1. The litres in the tub. A straight line that touches the curve shows the flow of that moment. In one minute the flow brings as much as there is, so each of these lines, followed backwards, reaches the height 0 exactly one minute earlier.](figs/01-en.svg)
 
-How can one work out such an amount? To know how much is in the tub, one has to know the flow. To know the flow, one has to know how much is in the tub. Everything seems to wait for everything else. Oliver suggested turning the wheel again to see. The plumber took a hammer and opened the wall.
+How can one work out such an amount? To know how much is in the tub, one has to know the flow. To know the flow, one has to know how much is in the tub. Each waits for the other. Oliver suggested turning the wheel again to see. The plumber took a hammer and opened the wall.
 
 ## Behind the wall
 
-Behind the tiles lay a row of pipes, each thinner than the one before, and the row had no end. She put a number on each of them, beginning with 0, and explained them one after the other.
+Behind the tiles lay a row of pipes, and the row had no end. She put a number on each of them, beginning with 0, and explained them one after the other.
 
 *Pipe 0* is the litre that was there at the start. It asks for something: as long as this litre is in the tub, the tap must give 1 litre per minute.
 
@@ -42,7 +42,7 @@ Behind the tiles lay a row of pipes, each thinner than the one before, and the r
 
 *Pipe 3* pays for pipe 2. It has to grow with the speed $\frac{x^2}{2}$. The slope of $x^3$ is $3x^2$, so a sixth of it is right: $\frac{x^3}{6}$.
 
-So it goes on. Pipe 4 brings $\frac{x^4}{24}$, and pipe $n$ brings $\frac{x^n}{n!}$, where $n!$ is short for $1\cdot2\cdot3\cdots n$. Each pipe pays for the one before it. Together they bring
+So it goes on. Pipe 4 brings $\frac{x^4}{24}$, and pipe $n$ brings $\frac{x^n}{n!}$, where $n!$ is short for $1\cdot2\cdot3\cdots n$, and $0!$ is 1 by agreement. Each pipe pays for the one before it. Together they bring
 
 $$
 \exp x=1+x+\frac{x^2}{2}+\frac{x^3}{6}+\frac{x^4}{24}+\cdots
@@ -55,35 +55,35 @@ This endless sum is the **exponential function**, and $\exp x$ is read "exp of x
 | 1 minute | 1 | 1 | 0.5 | 0.167 | 0.042 | 0.008 | 0.001 | 0.0002 | 2.718 |
 | 3 minutes | 1 | 3 | 4.5 | 4.5 | 3.375 | 2.025 | 1.013 | 0.673 | 20.086 |
 
-![Figure 2. The pipes after 3 minutes. The first ones bring more and more, but from pipe 5 on each brings at most half of the one before.](figs/02-en.svg)
+![Figure 2. The pipes after 3 minutes. The first ones bring more and more, but from pipe 6 on each brings at most half of the one before.](figs/02-en.svg)
 
 ::: {.verse}
 **The Pipes**
 
-| The first pipe brought a litre in
+| Pipe nought had brought a litre in
 |     And asked to have it paid.
-| The second paid, but what it brought
+| Pipe one paid up, but what it brought
 |     Was one more debt it made.
 |
-| The third one paid the second's debt,
-|     The fourth one paid the third.
-| Each pipe was thinner than the last,
-|     And none had the last word.
+| Pipe two came in and paid for one,
+|     Pipe three then paid for two,
+| And every pipe, when it was done,
+|     Had left a new bill due.
 :::
 
 ## Two worries about an endless row
 
 Does so much water add up to a finite amount at all? After 3 minutes, pipes 2 and 3 bring more than pipe 1. But look at how one pipe follows from the other: pipe $n+1$ brings $\frac{x}{n+1}$ times as much as pipe $n$. For $x=3$ this is $\frac36$ from pipe 5 to pipe 6, and later it is less. So everything after pipe 5 is less than $\frac12+\frac14+\frac18+\cdots$ of pipe 5, which is one pipe 5 at most. At minute 100 the pipes grow for a long time, but after pipe 199 the same halving begins. *At every minute the row has a finite total*, because sooner or later $n$ is larger than $2x$. It is the ratio test of Chapter 4.
 
-And does the whole sum obey the law of the tap? Chapter 15 allows us to take the slope of such a sum term by term. The slope of pipe 0 is 0, because its litre does not change. The slope of pipe 1 is pipe 0, the slope of pipe 2 is pipe 1, and so on. The whole row moves up by one place, and as it has no end, nothing is missing afterwards:
+And does the whole sum obey the law of the tap? Chapter 15 allows us to take the slope of such a sum term by term. The slope of pipe 0 is 0, because its litre does not change. The slope of pipe 1 is pipe 0, the slope of pipe 2 is pipe 1, and so on. Put all these slopes in a row, and it is the old row again. As the row has no end, no pipe is missing in it:
 
 $$
 \exp' x=\exp x .
 $$
 
-If somebody closed all pipes after number 5, the slope would have only the pipes 0 to 4. A sum that ends can never be its own slope. The row must be endless.
+If somebody closed all pipes after number 5, the slope would have only the pipes 0 to 4. A row that starts with a litre and stops somewhere is never its own slope.
 
-![Figure 3. One pipe after the other is opened. With pipes 0 to 3 the sum follows the tap for about one minute, with pipes 0 to 6 for more than two.](figs/03-en.svg)
+![Figure 3. One pipe after the other is opened. With pipes 0 and 1 the sum is a straight line and leaves the tap soon. With pipes 0 to 3 it follows the tap for about one minute, with pipes 0 to 6 for more than two.](figs/03-en.svg)
 
 ## Adding becomes multiplying
 
@@ -105,7 +105,7 @@ That is exactly what pipe 2 brings at minute 3. With letters it is $\frac{x^2}{2
 
 ## Before the start
 
-When was the tub empty? Oliver put the wheel at $-1$, one minute before the start. The rule answers at once, because $\exp(-1)\cdot\exp1=\exp0=1$. So one minute earlier there was $\frac1{2.718}$, or about 0.37 of a litre. At minute $-4$ the pipes look alarming. The ones with odd numbers now take water away, and the sums jump about like this: 1, −3, 5, −5.67, 5, −3.53, 2.16. A tub with less than nothing in it! But then the jumps get smaller, and the total is $\frac1{\exp4}$, about 0.018 litres, not quite four teaspoons.
+When was the tub empty? Oliver put the wheel at $-1$, one minute before the start. The table of products did not ask whether a time lies after the start or before it, so the rule for adding holds here too, and it answers at once: $\exp(-1)\cdot\exp1=\exp0=1$. So one minute earlier there was $\frac1{2.718}$, or about 0.37 of a litre. At minute $-4$ the pipes look alarming. The ones with odd numbers now take water away, and the sums jump about like this: 1, −3, 5, −5.67, 5, −3.53, 2.16. A tub with less than nothing in it! But then the jumps get smaller, and the total is $\frac1{\exp4}$, about 0.018 litres, not quite four teaspoons.
 
 ![Figure 5. Minute −4, pipe by pipe. The sums jump above and below 0, and the total is a small positive number.](figs/05-en.svg)
 
@@ -117,7 +117,7 @@ $$
 e=\exp1=2.71828\ldots
 $$
 
-By the rule, $\exp3=e\cdot e\cdot e=e^3$. And $\exp\frac12$, multiplied by itself, is $e$, so it is $\sqrt e$. For whole numbers and fractions the tap agrees with the powers from school. That is why one writes $e^x$ instead of $\exp x$. For a number like $\sqrt2$, where nobody can say what "multiplied by itself root two times" means, the pipes *decide* what $e^x$ is.
+By the rule, $\exp3=e\cdot e\cdot e=e^3$. And $\exp\frac12$, multiplied by itself, is $e$, so it is $\sqrt e$. In the same way the tap agrees with the powers from school for each whole number and each fraction. That is why one writes $e^x$ instead of $\exp x$. For a number like $\sqrt2$, where nobody can say what "multiplied by itself root two times" means, the pipes *decide* what $e^x$ is.
 
 Whatever grows in proportion to its own size follows this tap, only with another clock: money that earns interest at each moment, or yeast in warm dough as long as it has enough sugar.
 
@@ -128,14 +128,14 @@ Whatever grows in proportion to its own size follows this tap, only with another
 ::: {.verse}
 **The Tub**
 
-| The tub said, "I have hardly much.
+| The tub said, "I haven't much.
 |     One litre, and it's old."
 | "I'll bring one litre," said the tap,
 |     "A minute, fresh and cold."
 |
 | "Now I have more," replied the tub.
 |     "Then I bring more," it said.
-| The stool went floating through the door,
+| "Who turned that wheel?" the plumber asked,
 |     And Oliver turned red.
 |
 | Turn back the clock. The water sinks,
@@ -158,7 +158,7 @@ In the evening, when the floor was dry again, the first order came in. A guest w
 
 How to read the signs: $\sum_{n=0}^{\infty}$ says "add up for $n=0,1,2,\ldots$ without end". $n!$ is read "n factorial", and $0!=1$. The dash in $\exp'$ means the slope, the derivative of Chapter 7.
 
-Why the row converges: the quotient of two neighbouring terms is $\frac{|x|}{n+1}$, and this goes to 0 for each fixed $x$. So the lamp of this endless polynomial has no edge at all. Its radius of convergence is infinite.
+Why the row converges: the quotient of two neighbouring terms is $\frac{|x|}{n+1}$, and this goes to 0 for each fixed $x$. So for each $x$ the halving begins at some pipe, and there is no $x$ for which the sum fails. In the words of Chapter 15, the radius of convergence is infinite.
 
 The number $e$ has been in this book before. In Chapter 3 it was the limit of $\left(1+\frac1n\right)^n$, which is about 2.7169 for $n=1000$. It is the same number. If one multiplies the bracket out, the first terms are $1+1+\frac12\left(1-\frac1n\right)+\cdots$, and each term tends to the pipe with the same number at minute 1. That all of them may do so at the same time needs a proof, which is not hard. Here we take it on trust.
 
