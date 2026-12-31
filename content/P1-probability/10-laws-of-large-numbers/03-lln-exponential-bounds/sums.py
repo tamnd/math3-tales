@@ -1,7 +1,7 @@
 """The numbers of P1 10.3: the red questions of the harbour office, the slate, Hoeffding's promise, and a count that is stopped at pleasure."""
 import random
 from fractions import Fraction as F
-from math import ceil, comb, exp, log, sqrt
+from math import ceil, comb, exp, lgamma, log, sqrt
 
 FACTORS = (1.2, 1.5, 2, 3)
 
@@ -24,6 +24,12 @@ def band(n, doubt=.05):
 def far(n, d):
     """The exact chance that the share of a fair coin in n throws is at least d away from 1/2."""
     return F(sum(comb(n, k) for k in range(n + 1) if abs(F(k, n) - F(1, 2)) >= F(d)), 2 ** n)
+
+
+def bernoulli(n):
+    """The chance that the share of a thing with the chance 3/5 is off by more than 1/50 in n cases."""
+    return sum(exp(lgamma(n + 1) - lgamma(k + 1) - lgamma(n - k + 1) + k * log(.6) + (n - k) * log(.4))
+               for k in range(n + 1) if abs(50 * k - 30 * n) > n)
 
 
 def slate(factor, n=100, least=60):
@@ -65,7 +71,7 @@ if __name__ == '__main__':
     assert 13 < 5000 / 365.25 < 14 and 5 < 1845 / 365.25 < 5.1
     assert abs(float(far(100, '1/10')) - .0569) < 5e-5 and 2.7e-10 < float(far(1000, '1/10')) < 2.8e-10
     assert [round(slate(f), 2) for f in FACTORS] == [.24, .13, .35, 29.90]
-    assert abs(slate(1.5) - .1335) < 5e-5 and 1.75e-9 < slate(1.5, 1000, 600) < 1.85e-9
+    assert abs(slate(1.5) - .1335) < 5e-5 and abs(exp(-2) - .1353) < 5e-5 and 1.75e-9 < slate(1.5, 1000, 600) < 1.85e-9
     assert abs(slate(1.5) ** 10 / slate(1.5, 1000, 600) - 1) < 1e-9
     assert min(range(105, 400, 5), key=lambda f: slate(f / 100)) == 150
     assert abs(band(10_000) - .0136) < 5e-5 and abs(band(1000) - .0429) < 5e-5
@@ -79,5 +85,9 @@ if __name__ == '__main__':
     print('helpers that miss', sum(abs(x - .5) > band(1000) for x in h), 'worst', max(h), min(h))
     # Bernoulli's own case, with the promise of this tale; answers of the questions
     assert new('1/50', '1/1001') == 9503
+    low = 1 / 1001  # 6519 cases are too few, some smaller numbers pass, and from 6520 on all of them do
+    assert bernoulli(6490) > low > bernoulli(6491) and bernoulli(6519) > low and all(bernoulli(n) < low for n in range(6520, 6600))
+    h40 = [x + band(1000) for x in helpers() if x + band(1000) < .5]
+    assert len(h40) == 1 and round(h40[0], 5) == .49995
     assert (ceil(old('1/50', '1/20')), new('1/50', '1/20')) == (12_500, 4612)
     print('ok')
