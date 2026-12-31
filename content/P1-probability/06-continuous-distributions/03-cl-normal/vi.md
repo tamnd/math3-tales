@@ -123,9 +123,9 @@ Vì sao lại đúng là đường cong này mà không phải một đường k
 | Thấp dần và rất dài.
 :::
 
-Sáng hôm sau, cốc đong được cất đi và trà lại là trà. Bà chủ quán lấy chiếc ấm lớn xuống. Bà chỉ đun ấm này khi trong quán đã có năm người khách, ít hơn thì không bõ củi.
+Sáng hôm sau, cốc đong được cất đi và trà lại là trà. Bà chủ quán lấy chiếc ấm lớn xuống. Sáng nào cũng phải có đủ năm người khách bà mới đặt ấm này lên bếp, ít hơn thì không bõ củi.
 
-Mới có một ông khách, đang ngồi đọc báo. Đợi một người thì ta đã biết là đợi thế nào. Nhưng bao lâu nữa thì người thứ năm bước vào?
+Trong quán chưa có ai. Khách đến tình cờ như tai nạn đến với ngọn đèn, nên thời gian đợi người đầu tiên có phân phối nào thì ta đã biết. Nhưng bao lâu nữa thì người thứ năm bước vào?
 
 ## Bí mật toán học
 

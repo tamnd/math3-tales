@@ -129,9 +129,9 @@ Why does just this curve appear, and not another one? A cup goes wrong through m
 |     The floor, and never will.
 :::
 
-Next morning the measuring glass was put away, and the tea was ordinary tea again. The tea mistress took down the big pot. She heats it only when five guests are sitting in the room, because it is not worth the wood for fewer.
+Next morning the measuring glass was put away, and the tea was ordinary tea again. The tea mistress took down the big pot. She puts it on the fire when the fifth guest of the morning has come in, because for fewer it is not worth the wood.
 
-There was one guest, and he was reading a newspaper. One knows how long a single wait is. But how long is it until the fifth one comes in?
+The room was still empty. Guests come by chance, as the accidents of the lamp do, so one knows the law of the wait for the first of them. But how long is it until the fifth one comes in?
 
 ## The mathematical secret
 
