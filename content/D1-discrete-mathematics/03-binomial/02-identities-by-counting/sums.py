@@ -1,28 +1,31 @@
-"""The numbers of D1 3.2: the teams, the pile and the stick on the stair."""
-from collections import Counter
+"""The numbers of tale 3.2. Each identity is checked by listing the crews."""
 from itertools import combinations
 from math import comb
 
-TEAMS = list(combinations(range(1, 8), 3))
-LAYERS = [m*(m+1)//2 for m in range(1, 6)]
-assert LAYERS == [1, 3, 6, 10, 15] and sum(LAYERS) == 35 == len(TEAMS) == 7*6*5//6 and 7*6*5 == 210
-assert [Counter(max(t) for t in TEAMS)[c] for c in range(3, 8)] == LAYERS
-assert all(sum(c in t for t in TEAMS) == 15 for c in range(1, 8))
+CREWS = list(combinations(range(1, 8), 3))
+BY_TOP = {top: [c for c in CREWS if max(c) == top] for top in range(3, 8)}
+BY_BANK = {k: [c for c in CREWS if sum(r <= 4 for r in c) == k] for k in range(4)}
+LAYERS = [n * (n + 1) // 2 for n in range(1, 7)]
 
-# The stick: the handle lies on the stones (k, k) to (n, k), and the blade on (n+1, k+1).
-assert all(sum(comb(j, k) for j in range(k, n+1)) == comb(n+1, k+1) for n in range(101) for k in range(n+1))
-assert [comb(j, 3) for j in range(3, 7)] == [1, 4, 10, 20] and comb(7, 4) == 35 and [comb(j, 1) for j in range(1, 6)] == [1, 2, 3, 4, 5] and comb(6, 2) == 15
-assert comb(3, 2)+comb(4, 2)+comb(5, 2) == 19 and comb(6, 3) == 20
-assert all(comb(n, k) == comb(n, n-k) for n in range(101) for k in range(n+1)) and comb(7, 3) == comb(7, 4) == 35
-
-# The eighth child, and the oranges in the net below step ten. The professor has eaten one.
-assert comb(7, 2) == 21 == 1+2+3+4+5+6 and comb(8, 3) == 56 == 35+21
-NET = [0, 1, 3, 6, 12, 13, 10, 7, 2, 1, 0]
-assert sum(NET) == 55 and len(NET) == 11
-
-# Puzzles, the hockey field and the postcard.
-assert sum(range(1, 11)) == 55 and sum(m*(m+1)//2 for m in range(1, 11)) == 220 == comb(12, 3) == 12*11*10//6
-UP = [sum(sum(c <= 4 for c in t) == j for t in TEAMS) for j in range(4)]
-assert UP == [comb(4, j)*comb(3, 3-j) for j in range(4)] == [1, 12, 18, 4] and sum(UP) == 35
-assert sum(range(1, 101)) == comb(101, 2) == 5050 and comb(22, 11) == 705432 and comb(102, 3) == 171700
-assert sum(m*(m+1)//2 for m in range(1, 5)) == 20 == comb(6, 3)
+if __name__ == '__main__':
+    assert len(CREWS) == 35 == comb(7, 3) == comb(7, 4)
+    assert [len(v) for v in BY_TOP.values()] == [1, 3, 6, 10, 15]
+    assert [len(v) for v in BY_BANK.values()] == [1, 12, 18, 4] == [comb(4, k) * comb(3, 3 - k) for k in range(4)]
+    assert 3 * 35 == 105 == 7 * 15 and comb(6, 2) == 15
+    assert LAYERS == [1, 3, 6, 10, 15, 21] and sum(LAYERS) == 56 == comb(8, 3)
+    assert 1 + 2 + 3 + 4 == 10 == comb(5, 2) and sum(range(1, 101)) == 5050 == comb(101, 2)
+    assert 1 + 16 + 36 + 16 + 1 == 70 == comb(8, 4)
+    assert 1 + 4 + 9 + 16 == 30 == comb(5, 3) + comb(6, 3) == 10 + 20
+    assert 7 * 6 * 5 / 6 == 35 and 1 + 4 + 10 == 15 == comb(6, 4)
+    assert comb(20, 18) == comb(20, 2) == 190
+    for n in range(13):
+        for k in range(n + 1):
+            assert comb(n, k) == comb(n, n - k)
+            assert sum(comb(j, k) for j in range(k, n + 1)) == comb(n + 1, k + 1)
+            if k:
+                assert k * comb(n, k) == n * comb(n - 1, k - 1)
+        assert sum(comb(n, k) ** 2 for k in range(n + 1)) == comb(2 * n, n)
+        for m in range(8):
+            for r in range(n + m + 1):
+                assert sum(comb(m, k) * comb(n, r - k) for k in range(r + 1)) == comb(m + n, r)
+    print('ok')

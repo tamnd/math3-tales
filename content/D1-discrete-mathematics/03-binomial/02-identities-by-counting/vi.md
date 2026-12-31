@@ -1,279 +1,155 @@
 ---
 title: Cây gậy khúc côn cầu
+form: 2
+quote: "Tôi đã ba mươi mốt lần bị bỏ lại trên bến, và lần nào tôi cũng là nửa còn lại của quyết định."
+by: "Một tay chèo không có thuyền"
 ---
 
-::: sofar
-**Chuyện đã qua.** Mỗi viên đá trên bậc thang lớn cho biết có bao nhiêu lối nhảy xuống đến nó. Từ hôm thứ Hai các con số đã trở lại, xuống tới bậc mười, và bà thợ đá đang khắc chúng. Thứ Bảy này thị trấn sẽ có thuyền trưởng cảng mới, và mỗi lá phiếu là một bước nhảy. Thuyền trưởng Xabrisk cược rằng ông sẽ dẫn trước từ lá phiếu đầu đến lá phiếu cuối. Cả thị trấn tin là Oliver đã nhận lời cược với ông. Còn Oliver thì không chắc là mình chưa nhận.
+Có ai bỏ quên một cây gậy khúc côn cầu trên bậc thang bến cảng, mà ở Thành phố những cây cầu thì chẳng ai chơi môn ấy. Hôm đó nước ròng, thêm hai bậc nữa nhô lên khỏi mặt nước. Cây gậy nằm chéo trên những viên đá ướt. Cán gậy đè lên các số $1$, $3$, $6$, $10$ và $15$, còn đầu gậy ngắn quặt sang phía bên kia, chạm vào viên đá mang số $35$.
+
+Bà trông bậc thang chống chổi đứng nhìn, không đụng vào cây gậy. "Vừa khít," bà nói.
+
+![Hình 1. Cây gậy khúc côn cầu trên bậc thang. Các số nằm dưới cán gậy cộng lại thành số nằm dưới đầu gậy.](figs/01-vi.svg)
+
+Vừa khít thật, vì $1+3+6+10+15=35$. Hôm trước Alice đã cộng đúng năm viên đá ấy mà không nói được vì sao tổng lại cũng là một viên đá. Trên bậc thang bến cảng, mỗi số là tổng của hai số ngay trên nó, và các nhà toán học gọi bậc thang này là tam giác Pascal. Nhưng ở đây có tới năm số nằm trên một đường chéo, chẳng số nào ở ngay trên số nào.
+
+Alice và Oliver đẩy cây gậy lên, đẩy cây gậy xuống. Hai bạn đi từ mép theo những đường chéo khác, đến cuối thì rẽ. $1+2+3+4=10$ đúng, $1+4+10=15$ cũng đúng. Các nhà toán học gọi đó là **hằng đẳng thức gậy khúc côn cầu**. Một **hằng đẳng thức** là một đẳng thức đúng với mọi số được phép thay vào, mà ba ví dụ đúng thì chưa đủ để có hằng đẳng thức. Muốn có thì phải tìm ra lý do.
+
+## Ba mươi lăm đội chèo trên bến
+
+Viên đá mang số $35$ nằm ở bậc $7$, vị trí $3$. Vậy nó đếm số đội ba người lập được từ bảy tay chèo. (Bậc trên cùng là bậc $0$, và vị trí trên mỗi bậc cũng tính từ $0$.) Thứ tự trong đội không quan trọng.
+
+Bà cụ gọi bảy tay chèo ra. Trên áo họ có số từ $1$ đến $7$. Họ lần lượt xếp thành đủ $35$ đội, còn Oliver ghi danh sách. Rồi Alice phải sắp danh sách cho gọn. Với mỗi đội, cô chỉ hỏi một điều: **số áo lớn nhất** là số mấy?
+
+Hãy lấy các đội có số áo lớn nhất là $5$. Người số $5$ có trên thuyền, còn người số $6$ và số $7$ thì không. Hai người kia lấy từ các số $1$ đến $4$, và chọn hai trong bốn người thì có $6$ cách. Số $6$ ấy cũng có trên bậc thang, ở bậc $4$, vị trí $2$, và đang nằm dưới cán gậy.
+
+![Hình 2. Cả 35 đội, xếp theo số áo lớn nhất. Năm cột dài đúng bằng các số nằm dưới cán gậy.](figs/02-vi.svg)
+
+| Số áo lớn nhất | Hai người kia lấy từ | Số đội |
+|---|---|---|
+| $3$ | $1,2$ | $1$ |
+| $4$ | $1,2,3$ | $3$ |
+| $5$ | $1,2,3,4$ | $6$ |
+| $6$ | $1,2,3,4,5$ | $10$ |
+| $7$ | $1,2,3,4,5,6$ | $15$ |
+
+Số áo lớn nhất không thể là $1$ hay $2$, vì trên thuyền có ba người. Đội nào cũng có một số áo lớn nhất, và chỉ một mà thôi. Vậy mỗi đội đứng trong đúng một cột, và cả năm cột gộp lại là $35$ đội.
+
+Đó chính là lý do, và lý do này không phụ thuộc vào số bảy. Thêm mỗi tay chèo là thêm một cột, và cán gậy dài ra. Nếu thuyền có bốn chỗ thì phải chọn ba người có số nhỏ hơn số lớn nhất, và cây gậy dời vào trong một đường chéo. Khi cán gậy nằm trên đường chéo của vị trí $2$, ta có:
+
+$$\binom22+\binom32+\binom42+\binom52+\binom62=\binom73.$$
+
+::: {.verse}
+**Một, ba, rồi sáu, rồi mười**
+
+| Một, ba, rồi sáu, rồi mười,
+| Thêm mười lăm nữa thì người ta thôi.
+| Đầu cong đặt xuống đây rồi,
+| Ba mươi lăm đó, sẵn ngồi một nơi.
+|
+| Đội nào cũng có một người
+| Lưng mang số lớn, chọn nơi xếp hàng.
+| Năm hàng, chẳng đội nào sang
+| Đứng hai hàng được, rõ ràng đếm xong.
 :::
 
-Bức tường tòa thị chính chưa thua trận khúc côn cầu nào.
+Cây gậy ngắn nhất mà có ích nằm trên đường chéo của vị trí $1$, nơi các viên đá ghi $1$, $2$, $3$, $4$, cứ thế tiếp tục. Ở đó, gậy cho ta tổng của những số nguyên đầu tiên. Cộng mọi số từ $1$ đến $100$ thì đầu gậy nằm ở bậc $101$, vị trí $2$, và số ở đó là $\frac{101\cdot100}2=5050$.
 
-Lũ trẻ đấu với nó trên khoảng sân nhỏ ở đầu bậc thang lớn. Ba đứa chơi, những đứa còn lại ngồi ghế dự bị. Ai đánh bóng trúng tường ở khoảng giữa hai ống máng thì được một bàn. Nhưng bóng sẽ bật lại, và nếu không ai chặn được thì tường được một bàn. Hôm thứ Ba này tỉ số là 212 trên 40, nghiêng về bức tường. Rồi quả bóng vọt qua viên đá đầu tiên, nhảy từng bậc một xuống dưới, và rơi tõm xuống cảng.
+## Dưới tấm vải buồm
 
-"Quả cuối cùng đấy," cô bé sún răng nói.
+Cạnh tường bến cảng có một đống gì đó phủ tấm vải buồm cũ. Bà cụ kéo tấm vải ra. Đó là một hình chóp xếp bằng đạn đại bác, từ thời thành phố còn có kẻ thù. Mỗi lớp là một hình tam giác: trên cùng một viên, rồi ba viên, rồi sáu viên.
 
-Có bảy đứa, và áo chúng mang số từ 1 đến 7. Cô bé sún răng mặc áo số 7. Cậu bé hôm qua mặc áo số 1.
+![Hình 3. Sáu lớp của hình chóp, từ đỉnh xuống đất.](figs/03-vi.svg)
 
-Bên cạnh viên đá trên cùng, bà thuyền trưởng tàu *Banana* đang xếp một thứ gì đó. Đó là một đống cam. Tàu chở hoa quả của bà lớn nhất cảng, và đống cam này để dành cho thứ Bảy, mừng thuyền trưởng cảng mới. Ai trúng thì bà cũng vui. Cam thì ai mà chẳng ăn.
+Có tất cả bao nhiêu viên đạn? Tam giác có các hàng $1$, $2$ và $3$ viên thì gồm $1+2+3=6$ viên. Vậy số viên trong mỗi lớp là một tổng trên đường chéo của vị trí $1$, nghĩa là các số ấy nằm nối nhau trên đường chéo của vị trí $2$. Cây gậy thứ hai cộng các lớp lại. Với sáu lớp,
 
-"Các cháu lấy một quả mà chơi," bà nói. "Mỗi quả cam dùng được một trận. Sau đó nó thành nước cam."
+$$1+3+6+10+15+21=56=\binom83=\frac{8\cdot7\cdot6}{3\cdot2\cdot1}.$$
 
-Lũ trẻ nhìn nhau. Rồi cả bọn nói cùng một lúc. Nếu là đấu thật thì ai cũng phải có lượt. Không phải chỉ mỗi người, mà là mỗi đội. Đội ba người nào cũng phải đấu với bức tường một trận, không thì bất công.
+Không ai phải nhấc viên đạn nào. Công thức ở cuối là công thức của chương 2: chọn ba thứ có thứ tự, rồi chia cho $6$ thứ tự của ba thứ ấy.
 
-"Được thôi," bà thuyền trưởng nói. "Nhưng bác phải biết các cháu cần mấy quả. Mà đống này có mấy quả thì bác cũng chịu. Bác dỡ cam trong thùng ra xếp, đến lớp thứ ba thì có người gọi bác."
+## Vẫn những đội chèo ấy
 
-"Để cháu đếm cho ạ," Oliver nói.
+Sắp $35$ đội ấy theo kiểu khác thì được một hằng đẳng thức khác. Bà cụ biết thêm ba kiểu ghi danh sách nữa.
 
-![Hình 1. Khoảng sân ở đầu bậc thang lớn. Bức tường được 212 bàn, lũ trẻ được 40, và chúng không còn bóng.](figs/2-square.svg)
+**Ai ở lại trên bến?** Chọn ba người đi cũng là chọn bốn người ở lại. Với đội $2$, $3$, $7$, bốn người ở lại là $1$, $4$, $5$, $6$. Mỗi đội có riêng bốn người ở lại, và mỗi nhóm bốn người ở lại ứng với một đội. Vậy $\binom73=\binom74$. Cũng vì thế, bậc nào của bậc thang đọc từ trái sang hay từ phải sang đều giống nhau.
 
-## Hai lần ba mươi lăm
+**Ai cầm lái?** Bây giờ một trong ba người phải làm **người cầm lái**. Oliver chọn người cầm lái trước, có $7$ cách. Hai người kia lấy từ sáu người còn lại, có $15$ cách. "Vậy có $7\cdot15=105$ đội," cậu nói.
 
-Đống cam nào cũng có một tật xấu. Nó chỉ cho ta thấy mặt ngoài.
+Nhưng chỉ có $35$ đội. Sai ở đâu? Trong danh sách của Oliver, đội $2$, $3$, $7$ xuất hiện ba lần: một lần số $2$ cầm lái, một lần số $3$, một lần số $7$. Cậu đã đếm các đội kèm theo người cầm lái. Những cặp ấy còn đếm được theo thứ tự khác, chọn đội trước rồi mới chọn người cầm lái, và được $35\cdot3$. Hai danh sách gồm cùng những cặp ấy, nên
 
-Oliver đi quanh nó hai vòng. Rồi cậu cúi xuống nhìn ngang. Có năm lớp, và mỗi lớp là một hình tam giác. Trên cùng là một quả. Nó nằm trong chỗ trũng giữa ba quả khác. Dưới ba quả ấy là sáu quả, xếp thành hàng 1, 2 và 3. Rồi đến mười, thêm một hàng nữa. Rồi đến mười lăm.
+$$3\cdot\binom73=7\cdot\binom62=105.$$
 
-"1, 3, 6, 10 với 15," cậu nói. "Ba mươi lăm!"
+Cái sai ấy hóa ra lại có ích. Nó dẫn từ viên đá này sang viên đá khác: từ số $15$ ở bậc $6$ ta được $\frac{7\cdot15}3=35$ ở bậc $7$.
 
-Alice ngồi trên ghế dự bị với lũ trẻ, và cô vừa đếm một thứ khác. "Chỗ thứ nhất trong đội có bảy bạn để chọn," cô nói, "chỗ thứ hai có sáu, chỗ thứ ba có năm. Vậy là 210."
+![Hình 4. Một đội với ba người cầm lái. Bên trái: chọn đội trước. Bên phải: chọn người cầm lái trước.](figs/04-vi.svg)
 
-"Lại số ấy à?" Oliver nói.
+**Họ ở bờ nào?** Các tay chèo từ $1$ đến $4$ ở Bờ Trên, các tay chèo từ $5$ đến $7$ ở Bờ Dưới. Trên thuyền có mấy người Bờ Trên? Có thể không ai, một, hai hoặc ba người. Lấy một người Bờ Trên thì có $4$ cách, lấy hai người Bờ Dưới thì có $3$ cách. Cách nào bên này cũng đi được với mọi cách bên kia, nên ta nhân: $4\cdot3=12$.
 
-"Nhưng ai đứng trước thì cũng thế. Ba bạn xếp hàng được sáu kiểu, mà vẫn chỉ là một đội. Nên hôm nay nó phải chia cho sáu." Cô ngẩng lên. "Ba mươi lăm."
+| Từ Bờ Trên | Từ Bờ Dưới | Số đội |
+|---|---|---|
+| $0$ trong $4$ | $3$ trong $3$ | $1\cdot1=1$ |
+| $1$ trong $4$ | $2$ trong $3$ | $4\cdot3=12$ |
+| $2$ trong $4$ | $1$ trong $3$ | $6\cdot3=18$ |
+| $3$ trong $4$ | $0$ trong $3$ | $4\cdot1=4$ |
 
-"Ba mươi lăm đội," bà thuyền trưởng nói, "và ba mươi lăm quả cam." Bà nhìn đống cam. "Vậy là vừa hết. May thật."
+![Hình 5. Lại 35 đội ấy, lần này chia thành bốn hình chữ nhật. Mỗi cạnh hình chữ nhật đếm số cách chọn ở một bờ.](figs/05-vi.svg)
 
-"May thật," Oliver nói.
+Và $1+12+18+4=35$. Đó là **hằng đẳng thức Vandermonde**. Hai bờ có bao nhiêu người, thuyền có mấy chỗ, hằng đẳng thức này vẫn đúng.
 
-Alice không nói gì. Cô cũng đi quanh đống cam, và cô đi lâu hơn cậu.
+## Con đường đã đi
 
-"Trông không giống may," cô nói. "Trông cứ như đống cam đã biết trước."
+![Hình 6. Một danh sách đội chèo, sắp theo bốn kiểu.](figs/06-vi.svg)
 
-## Ai cầm quả cam
+Cả ngày hôm ấy chẳng ai phải tính toán nhiều. Từ sáng đến tối vẫn là $35$ đội chèo ấy. Chỉ có câu hỏi thay đổi, và mỗi câu hỏi chia danh sách thành những nhóm khác. Lần nào các nhóm gộp lại cũng phải đủ $35$ đội, nên mỗi câu hỏi cho ta một đẳng thức, và đẳng thức ấy kể được bằng lời, không cần công thức.
 
-"Phải có người cầm cam chứ," cô bé sún răng nói. Cô bé vẫn đang nghĩ đến trận đấu. "Ai mặc số lớn nhất thì cầm. Luật thế."
-
-"Luật có từ bao giờ?" cậu bé áo số 1 hỏi.
-
-"Từ bây giờ."
-
-Alice quay lại. "Em nói lại xem nào," cô nói.
-
-Trong mỗi đội ba người, bạn mặc số lớn nhất cầm quả cam. Có bao nhiêu đội mà bạn số 7 cầm cam? Và bao nhiêu đội mà bạn số 6 cầm? Hãy dừng ở đây một lát, và nhìn đống cam xem.
-
-"Nếu em cầm thì em cần thêm hai người," bạn số 7 nói. "Trong sáu người kia."
-
-"Mười lăm đội," Alice nói.
-
-"Còn nếu em cầm," bạn số 6 nói, "thì chị ấy không ở trong đội, chứ không thì chị ấy cầm mất rồi." Cậu ngẫm nghĩ, và chuyện ấy không làm cậu buồn. "Vậy là hai trong năm người."
-
-"Mười."
-
-Bạn số 5 cần hai trong bốn người, và thế là sáu. Bạn số 4 cần hai trong ba, và thế là ba. Bạn số 3 chỉ có thể rủ số 1 và số 2. Thế là một đội.
-
-Một lúc lâu chẳng ai nói gì. Cả bọn nhìn đống cam: mười lăm, mười, sáu, ba, một.
-
-"Lớp dưới cùng là của em!" cô bé sún răng reo lên. "Cả lớp luôn!"
-
-"Ra thế nên mới vừa khít," Oliver chậm rãi nói. "Mỗi lớp là một bạn. Và mỗi quả cam là một đội."
-
-"Em chẳng có lớp nào," cậu bé nói.
-
-"Số 1 thì không bao giờ là lớn nhất," Alice nói. "Nhưng em vẫn có mặt trong mười lăm đội. Không ai có nhiều hơn em đâu. Bạn nào cũng mười lăm."
-
-![Hình 2. Năm lớp của đống cam, tách rời ra. Số trên áo là bạn cầm quả cam, còn trên mỗi quả cam là số của hai bạn kia.](figs/2-layers.svg)
-
-## Cây gậy trên bậc thang
-
-Oliver đã lấy một cây gậy ở ghế dự bị. Cậu chống gậy, vì đứng thế trông oai. Rồi cậu thôi không chống nữa.
-
-"1, 3, 6, 10, 15," cậu nói. "Chúng nằm trên bậc thang kìa! Hôm qua anh phải cộng cả lũ." Cậu chạy xuống bậc hai. Ở mép bên phải có số 1. Chéo xuống bên trái là số 3, chéo xuống nữa là 6, rồi 10, rồi 15. Chúng nằm trên một đường, như một hàng cúc áo. Oliver đặt cán gậy dài lên trên, và cán gậy che vừa đủ cả năm số.
-
-Nhưng gậy khúc côn cầu có cái lưỡi ở đầu, mà cái lưỡi thì cong. Từ số 15 nó quặt xuống phía bên kia, sang phải. Oliver cúi xuống.
-
-Dưới lưỡi gậy là số 35.
-
-"Alice!" cậu gọi. "Cây gậy biết làm tính cộng!"
-
-Cậu thử ở những chỗ khác. Cậu đặt gậy lên 1, 4, 10, 20, và lưỡi gậy nằm trên 35. Cậu đặt lên 1, 2, 3, 4, 5, và lưỡi gậy nằm trên 15. Rồi cậu đặt nó ở quãng giữa, lên 3, 6 và 10. Cộng lại là 19, mà dưới lưỡi gậy lại ghi 20.
-
-"Chỗ này nó hỏng rồi," Oliver nói.
-
-"Anh bỏ quên số 1," Alice nói. "Đuôi cán gậy phải nằm ở mép. Dừng ở đâu cũng được, nhưng không phải bắt đầu ở đâu cũng được."
-
-![Hình 3. Cán gậy nằm trên 1, 3, 6, 10 và 15, còn lưỡi gậy nằm trên tổng của chúng.](figs/2-stick.svg)
-
-"Nhưng sao nó biết được nhỉ?" Oliver hỏi.
-
-Alice ngồi xuống viên số 35. "Bây giờ anh lại là mọi lối đi," cô nói. "Anh đến chỗ em bằng cách nào? Anh cần ba bước sang phải, ở đâu đó trên đường. Vậy phải có một bước là bước sang phải cuối cùng. Sau bước ấy thì sao?"
-
-"Sau bước ấy thì chỉ còn sang trái." Cậu nhìn những viên đá phía trên cô. Chéo lên bên phải sau lưng cô là một đường đá thứ hai, sát ngay cạnh cây gậy. "Lúc đó anh đã ở trên đường của em, và cứ thế mà xuống."
-
-"Thế ngay trước bước sang phải cuối cùng, anh ở đâu?"
-
-Oliver nhìn cây gậy. "Ở một trong mấy viên này," cậu nói. "Đúng một viên trong số này. Và có bao nhiêu lối đến đó thì đá đã ghi sẵn." Cậu bật cười. "Là cô bé sún răng! Bước sang phải cuối cùng chính là người cầm quả cam."
-
-"Bảy bước, mỗi bạn một bước," Alice nói. "Ai ở trong đội thì nhảy sang phải."
-
-"Em còn thấy thứ khác nữa," cậu bé nói. Cậu đã đi theo họ, và đang đứng trên bậc bảy, vì cậu bảy tuổi. "Có hai số giống nhau. Đây là 35, kia cũng là 35."
-
-Oliver mở miệng, nhưng cậu cũng không biết vì sao.
-
-"Kia là ghế dự bị," cậu bé nói. "Ba người chơi thì bốn người ngồi đó. Nên có bao nhiêu đội thì có bấy nhiêu ghế dự bị."
-
-Alice nhìn cậu bé. "Em biết chuyện ấy từ bao giờ?"
-
-"Em ngồi đó suốt mà," cậu bé nói.
-
-## Đứa trẻ thứ tám
-
-Buổi chiều ấy đáng lẽ đã trọn vẹn. Họ có 35 đội và 35 quả cam, và họ còn bốc thăm xong trận đầu. Đúng lúc đó một cậu bé chạy từ góc tòa thị chính ra. Cậu vừa ở nhà bà một tuần. Áo cậu mang số 8.
-
-"Cho tớ chơi với!" cậu gọi.
-
-"Thế là thêm bao nhiêu đội?" bà thuyền trưởng tàu *Banana* hỏi.
-
-"Bạn ấy có số lớn nhất," Oliver nói. "Nên bạn ấy cầm cam, và cần hai trong bảy người. Vậy là 21. Tính cả các đội kia thì 56." Cậu hài lòng về mình. "Chỉ là thêm một lớp thôi mà."
-
-"Bác còn một thùng nữa," bà thuyền trưởng nói.
-
-Thế là họ bày 21 quả cam ra sân. Đó là một tam giác đẹp đẽ, mỗi cạnh sáu quả. Ai cũng nhìn nó. Rồi ai cũng nhìn đống cam.
-
-"Lớp này lớn nhất," Alice chậm rãi nói. "Nó phải nằm dưới cùng."
-
-"Thì mình đặt nó xuống dưới cùng," Oliver nói.
-
-"Dưới cùng thì đống cam đang nằm rồi."
-
-"Đẩy vào là được. Đẩy từ bên cạnh. Như luồn cái khay." Tay cậu vẫn cầm cây gậy. "Nếu ai đó nhấc lên một chút ở đây, còn anh đẩy ở kia..."
-
-"Anh Oliver," Alice nói.
-
-"Một chút thôi," Oliver nói.
-
-Đống cam vốn là thứ lịch sự. Mỗi quả nằm trong chỗ trũng của ba quả khác và giữ yên, còn ba quả kia cũng giữ yên vì có nó đè lên. Cả đời nó chỉ có một khoảnh khắc quên hết những điều ấy.
-
-Quả cam đầu tiên nhảy qua viên đá trên cùng. Rồi tất cả cùng nhảy. Chúng nhảy đúng kiểu người ta vẫn nhảy ở đó, lúc sang trái, lúc sang phải, vì trên bậc thang này chẳng có gì nằm thẳng dưới cái gì. Bà thợ đá đang ngồi ở bậc sáu khắc số 15. Bà giơ búa lên, và cam chạy qua hai bên bà. Giáo sư ngồi trên viên đá trên cùng. Ông nhấc hai chân lên, rồi nhấc tờ báo lên.
-
-Dưới bậc mười có một tấm lưới đang phơi trên đá. Đó là lưới của thuyền chổi. Cam lăn vào đó rồi nằm lại.
-
-Rồi mọi thứ lặng đi, và người ta nghe thấy bức tường. Nghe như nó vừa thắng thêm trận nữa.
-
-![Hình 4. Tấm lưới dưới bậc mười. Cam xuống bằng đủ mọi lối, và chúng nằm không đều.](figs/2-net.svg)
-
-Bà Pelandrisk đã ở đó rồi. Bà đội mũ rơm đứng trong lưới nhìn đống cam, nhưng bà chưa nhặt vội.
-
-"Tôi chưa thấy thế này bao giờ," bà nói. "Tôi vẫn hay nhặt được đồ đúng chỗ người ta đánh rơi. Còn đây thì xem này. Cứ dồn cả vào giữa."
-
-Đúng thế thật. Ở hai đầu bậc chẳng có quả nào. Rồi đến một hai quả, rồi sáu bảy quả, còn ở giữa thì chúng nằm chồng lên nhau.
-
-"Chúng thích chỗ giữa," Oliver nói. Cậu đã chạy hết cả bậc thang, thở không ra hơi, và cậu mừng là mọi người đang nói sang chuyện khác.
-
-Alice ngước nhìn những viên đá, từ số 1 ở mép đến số 252. "Không," cô nói. "Em nghĩ chúng chẳng thích gì cả." Nhưng cô không nói thêm nữa, và nhìn là biết cô đã cất câu ấy đi để dành.
-
-Bà Pelandrisk nhặt cam trả lại, từng quả một. Việc ấy khá lâu, vì quả nào bà cũng ngắm trước đã. Có 55 quả.
+Tối đến, nước triều dâng và cuốn cây gậy đi. Alice nhìn những bậc còn khô. Cây gậy cộng dọc theo bậc thang. Thế còn những viên đá nằm cạnh nhau trên cùng một bậc? Liệu có thể cộng tất cả bằng một phép tính duy nhất, chẳng cần nhìn từng viên không? Và nếu cứ cộng một viên lại trừ một viên thì sao?
 
 ## Bí mật toán học
 
-Trước hết là chiếc ghế dự bị. Ai chọn ba bạn trong bảy bạn thì cũng đã chọn luôn bốn bạn không chơi. Vậy có bao nhiêu đội thì có bấy nhiêu ghế dự bị, và bậc nào của bậc thang đọc từ trái hay từ phải cũng như nhau:
+> **Định nghĩa.** **Hằng đẳng thức** là đẳng thức đúng với mọi giá trị được phép của các chữ trong đó. Chứng minh bằng cách **đếm bằng hai cách** là đếm cùng một tập hợp theo hai cách rồi cho hai kết quả bằng nhau.
+>
+> **Tính đối xứng.** Với $0\le k\le n$ ta có $\binom nk=\binom n{n-k}$.
+>
+> **Người cầm lái.** Với $n\ge1$ và $k\ge1$ ta có
+>
+> $$k\binom nk=n\binom{n-1}{k-1}.$$
+>
+> **Gậy khúc côn cầu.** Với $0\le k\le n$ ta có
+>
+> $$\binom kk+\binom{k+1}k+\dots+\binom nk=\binom{n+1}{k+1}.$$
+>
+> **Vandermonde.** Với $m,n,r\ge0$ ta có
+>
+> $$\binom m0\binom nr+\binom m1\binom n{r-1}+\dots+\binom mr\binom n0=\binom{m+n}r.$$
+>
+> Ký hiệu $\binom nk$ đọc là "tổ hợp chập $k$ của $n$" và đếm số cách chọn $k$ người từ $n$ người. Nếu $k>n$ thì số ấy bằng $0$, nên dòng nào đòi một bờ góp nhiều người hơn số người bờ ấy có thì không thêm gì vào tổng. Trong hằng đẳng thức gậy khúc côn cầu, vế phải chọn $k+1$ người từ $n+1$ người. Nếu số lớn nhất của họ là $j+1$ thì $k$ người kia lấy từ $j$ người đầu, và ta được số hạng $\binom jk$. Trong hằng đẳng thức Vandermonde, một bờ có $m$ người, bờ kia có $n$ người, và thuyền có $r$ chỗ.
 
-$$\binom{n}{k} = \binom{n}{n-k}.$$
+## Sổ tay của Alice
 
-Rồi đến cây gậy. Hãy xếp các đội ba người trong bảy bạn theo số áo lớn nhất. Nếu đó là số 7 thì còn thiếu hai người trong sáu người. Nếu là số 6 thì còn thiếu hai trong năm, cứ thế xuống đến số 3:
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Hằng đẳng thức nhờ phép đếm | Một danh sách, hai kiểu sắp xếp | Chứng minh đẳng thức mà không cần tính |
+| Tính đối xứng | Người đi và người ở lại | Thay $\binom{20}{18}$ bằng $\binom{20}2=190$ |
+| Gậy khúc côn cầu | Số áo lớn nhất | Cộng một đường chéo của bậc thang |
+| Người cầm lái | Chọn đội trước, hay chọn người lái trước | Dẫn từ một viên đá sang một viên ở bậc kế tiếp |
+| Vandermonde | Hai bờ, một chiếc thuyền | Tách một nhóm lớn thành hai nhóm nhỏ |
 
-$$\binom{2}{2} + \binom{3}{2} + \binom{4}{2} + \binom{5}{2} + \binom{6}{2} = 1 + 3 + 6 + 10 + 15 = 35 = \binom{7}{3}.$$
+## Thử nghĩ xem
 
-Số 3 và số 7 chẳng có gì đặc biệt. Chọn $k+1$ bạn trong $n+1$ bạn thì cũng thế:
+1. Alice sắp danh sách theo số áo lớn nhất. Nếu sắp theo số áo nhỏ nhất thì có gì thay đổi?
+2. Vì sao $1+16+36+16+1$ là một số ở bậc $8$? Đó là bình phương của các viên đá ở bậc $4$. Gợi ý: cho mỗi bờ bốn tay chèo.
+3. Vì sao $1+4+9+16$ là tổng của hai viên đá? Trong truyện 3.1, mỗi số chính phương là tổng của hai viên đá kề nhau trên đường chéo của vị trí $2$: $4=1+3$, $9=3+6$, $16=6+10$.
 
-$$\binom{k}{k} + \binom{k+1}{k} + \dots + \binom{n}{k} = \binom{n+1}{k+1}.$$
-
-Các nhà toán học gọi đây là **đẳng thức gậy khúc côn cầu**. Tên ấy không phải chúng tôi bịa ra đâu.
-
-Với $k = 2$ thì đó là đống cam: năm lớp, sáu lớp hay một trăm lớp. Với $k = 1$ thì đó là một người bạn cũ, $1 + 2 + \dots + n = \binom{n+1}{2}$. Lần nào cũng là một thứ được đếm theo hai cách, một lần đếm gộp và một lần chia thành từng đống. Để chứng minh, chẳng ai phải tính toán gì. Chỉ cần hỏi xem ai cầm quả cam.
-
-::: verse
-| Đặt đuôi cán gậy mép thang,
-| cứ theo đường chéo mà sang bậc dài.
-| Cán che bao số ở ngoài,
-| lưỡi cong nằm dưới cộng hoài chẳng sai.
-|
-| Ba người một đội ra oai,
-| số to đi trước, chọn hai theo cùng.
-| Cam chồng từng lớp ung dung,
-| có người đẩy nhẹ, cả vùng cam lăn.
-
-*Lũ trẻ hét bài này vào bức tường. Oliver muốn người ta bỏ câu cuối đi.*
+::: {.answers}
+**Lời giải.** 1. Số áo nhỏ nhất có thể là $1$, $2$, $3$, $4$ hoặc $5$. Nếu là $1$ thì hai người kia lấy từ sáu người có số lớn hơn, được $15$ đội. Rồi lần lượt là $10$, $6$, $3$ và $1$. Vẫn những cột ấy theo thứ tự ngược lại, vì có thể đảo số áo: $1$ thành $7$, $2$ thành $6$. 2. Hãy chọn bốn trong tám người, mỗi bờ có bốn người. Nếu $k$ người ở Bờ Trên thì $4-k$ người ở Bờ Dưới, và số cách là $\binom4k\binom4{4-k}$. Theo tính đối xứng, hai thừa số bằng nhau, nên tích là một bình phương. Cộng lại được $\binom84=70$, và $1+16+36+16+1=70$. 3. Viết $1=0+1$ thì bốn số chính phương là $(0+1)+(1+3)+(3+6)+(6+10)$. Các số đứng đầu mỗi cặp cho $0+1+3+6=10$, các số đứng sau cho $1+3+6+10=20$. Cả hai đều là gậy khúc côn cầu, nên tổng bằng $\binom53+\binom63=10+20=30$. Bao nhiêu số chính phương liên tiếp kể từ $1$ cũng cộng được chính xác theo cách này.
 :::
 
-## Thử tại nhà: một đống bốn lớp
+## Ghi chú lịch sử
 
-Bạn cần hai mươi viên tròn bằng nhau. Bi ve là tốt, đất nặn viên tròn hay kẹo tròn cũng được. Xếp mười viên thành hình tam giác, mỗi cạnh bốn viên, rồi chặn quanh bằng mấy quyển sách hoặc một vòng dây. Sau đó đặt sáu viên vào các chỗ trũng, rồi ba, rồi một.
+**Đạn đại bác của ngài Walter.** Walter Raleigh hỏi nhà toán học Thomas Harriot mấy câu về những chồng đạn đại bác. Trên một bản thảo ghi ngày 12 tháng 12 năm 1591, Harriot lập một bảng để trả lời. Bảng cho biết phải xếp bao nhiêu viên ở đáy hình chóp khi biết tổng số đạn, với đáy tam giác, đáy vuông và đáy chữ nhật. Câu hỏi thứ hai đi theo chiều ngược lại: có sẵn hình chóp, hỏi trong đó có bao nhiêu viên. Harriot cũng trả lời được. Với hình chóp đáy tam giác, số ấy là một hệ số nhị thức, như ở đống đạn cạnh tường bến cảng.
 
-Bây giờ hãy dỡ đống ấy từ trên xuống và ghi lại 1, 3, 6, 10. Đây là đống của những đội nào? Hãy phát số từ 1 đến 6 cho sáu người, hay sáu chiếc thìa, rồi tìm cho mỗi viên bi một đội ba người. Còn nếu bạn muốn thêm một lớp nữa thì hãy bắt đầu từ lớp ấy.
+*Nguồn: MacTutor, "Thomas Harriot", https://mathshistory.st-andrews.ac.uk/Biographies/Harriot/*
 
-::: {.play #hockey-stick}
-![](figs/play-still.svg)
+**Bốn bài báo.** Alexandre-Théophile Vandermonde chơi đàn vĩ cầm và mãi đến năm $35$ tuổi mới chuyển sang toán học. Năm 1771 ông được bầu vào viện hàn lâm ở Paris. Toàn bộ công trình toán học của ông là bốn bài báo trong các năm 1770 đến 1772. Ngày nay người ta biết đến ông nhiều nhất nhờ một định thức mang tên ông, và định thức ấy không hề có trong bài nào của bốn bài báo. Hằng đẳng thức về hai bờ sông cũng mang tên ông.
 
-**Dưới lưỡi gậy là số nào?** Cán gậy nằm trên các viên đá, bắt đầu từ mép. Số dưới lưỡi gậy bị che mất. Hãy nói xem đó là số nào, rồi nhấc lưỡi gậy lên. Sau đó kéo gậy dài thêm một viên đá và xem có gì thay đổi. *Trên giấy: hãy vẽ bậc thang đến bậc bảy và cắt một cây gậy khúc côn cầu từ một dải giấy. Con số mới liên quan thế nào với con số cũ?*
-:::
-
-## Câu đố
-
-1. Một đống cam có mười lớp. Lớp dưới cùng có mấy quả, và cả đống có mấy quả? Bạn có thể tìm viên đá ấy: nó nằm trên bậc mười hai.
-2. Trong bảy bạn có bốn bạn ở Bờ Trên và ba bạn ở Bờ Dưới. Có bao nhiêu đội ba người không có ai ở Bờ Trên? Bao nhiêu đội có một, hai, ba bạn ở đó? Cộng bốn số ấy lại thì được bao nhiêu?
-3. Đặt gậy lên 1, 2, 3, 4 và cứ thế cho đến 100. Dưới lưỡi gậy ghi số nào?
-
-::: answers
-**1.** Lớp dưới cùng có 1 + 2 + ... + 10 = 55 quả. Cả đống có $\binom{12}{3}$ quả, tức là 12 · 11 · 10 chia cho 6, được 220. **2.** 1, rồi 4 · 3 = 12, rồi 6 · 3 = 18, rồi 4. Cộng lại vẫn là 35, vì mỗi đội nằm trong đúng một trong bốn nhóm. Điều này cũng có tên, là **đẳng thức Vandermonde**, và nó đúng với hai nhóm bất kỳ. **3.** 5.050, vì $\binom{101}{2}$ là 101 · 100 chia cho 2.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Một đống 35 quả cam đứng rất vững, và đó còn là cách xếp khít nhất. Nhưng nếu nó đổ thì 56 quả lăn xuống cùng một lúc, và quả nọ xô quả kia. Chúng không lần lượt chọn trái hay phải như những lá phiếu. Đống cam trong lưới vẫn sẽ cao nhất ở giữa, nhưng không ngay ngắn đến thế.
-
-Còn một đội khúc côn cầu trên cỏ thật thì có mười một người ra sân. Từ 22 bạn có thể lập 705.432 đội mười một người, và chẳng tàu hoa quả nào có từng ấy cam.
-
-## Trên bến tàu
-
-Buổi tối, Oliver xếp cam lại vào thùng, một mình cậu làm hết. Cậu bắt đầu từ lớp dưới cùng.
-
-"Vẫn thiếu một quả," cậu nói. "Có 56 quả cơ mà. Bà Pelandrisk nhặt được mọi thứ, mà bà ấy nhặt được 55."
-
-"Thành nước cam rồi," bà thuyền trưởng tàu *Banana* nói. "Chuyện thường."
-
-Họ ăn tối, rồi Oliver rửa bát. Lúc ấy Alice giơ một chiếc đĩa lên. Trên đĩa có một dải vỏ cam. Dải vỏ dài lắm, và liền một mạch.
-
-Giáo sư Abel gấp tờ báo lại. "Nó chạy qua chỗ ông," ông nói. "Ông vừa nhấc chân lên, và ông cứ tưởng nó mời mình."
-
-Oliver lau khô chiếc đĩa. "Thế chúng thích chỗ giữa hay không?" cậu hỏi.
-
-"Thứ Năm anh hỏi lại em nhé," Alice nói.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có thật đấy · Một Chủ nhật với đạn đại bác**
-
-Ngài Walter Raleigh có tàu, và trên tàu có những đống đạn đại bác. Ông hỏi Thomas Harriot hai câu. Nếu có chừng này viên đạn thì phải đặt bao nhiêu viên ở lớp dưới cùng? Và nếu nhìn thấy một đống thì trong đó có bao nhiêu viên? Harriot giúp ông chuyện tàu bè, chuyện sao trời và cả chuyện sổ sách. Trên một tờ giấy đề ngày 12 tháng 12 năm 1591, hôm ấy là Chủ nhật, Harriot kẻ một bảng trả lời, cho các đống có đáy tam giác, hình vuông và hình chữ nhật. Rồi ông nghĩ tiếp, về cách các quả cầu lấp đầy không gian và về nguyên tử. Ông nhắc đến chuyện xếp cầu trong thư gửi Kepler. Kepler tin rằng mình biết cách xếp khít nhất. Đến năm 1998 mới có chứng minh, của Thomas Hales.
-
-*Nguồn: MacTutor History of Mathematics, "Thomas Harriot".*
-:::
-
-::: card
-**Người ấy là ai? · Bốn bài báo và một cây vĩ cầm**
-
-Alexandre-Théophile Vandermonde yêu âm nhạc trước tiên, và nhạc cụ của ông là vĩ cầm. Năm 35 tuổi ông mới đến với toán học. Ông viết bốn bài báo toán, bài đầu tiên vào năm 1770, và chỉ có thế. Về sau ông làm thí nghiệm về cái lạnh cùng Bézout và nhà hóa học Lavoisier, sau đợt sương giá dữ dội năm 1776. Ngày nay người ta biết tên ông nhiều nhất qua một bảng số, định thức Vandermonde. Nhưng trong bốn bài báo của ông không hề có nó. Nhà toán học Lebesgue cho rằng đã có ai đó đọc nhầm ký hiệu của ông. Đẳng thức trong câu đố thứ hai cũng mang tên ông. Người ta đã biết nó từ lâu trước đó: Chu Thế Kiệt nêu nó ở Trung Quốc năm 1303.
-
-*Nguồn: MacTutor History of Mathematics, "Alexandre-Théophile Vandermonde"; Math3 Handbook, D1, ghi chú của Chương 3.*
-:::
-
-::: links
-**Truyện sau:** 3.3, *Cộng cả bậc một lúc*, nơi hai thư ký cộng suốt đêm, còn bác Edmund chỉ cần một quả óc chó.
-
-**Quay lại:** 3.1, *Con số trên mỗi viên đá*. Ở đó các lối đến một viên đá được đếm theo bước nhảy cuối cùng. Hôm nay là bước sang phải cuối cùng.
-
-**Bưu thiếp từ ga D11** (Toán tổ hợp olympic): *"Oliver thân mến, học trò của chúng tôi có bốn tiếng rưỡi để tính một đống cam một trăm lớp. Có một bạn mới một phút đã nói 171.700. Từ lúc ấy đến giờ bạn ấy chỉ ngồi ăn. Xin gửi thêm. Edmund & Sons, chi nhánh Cam."*
-
-**Trong Math3 Handbook:** D1, mục 3.2, mệnh đề `prop:bin-symmetry`, định lý `thm:hockey-stick`, ví dụ `ex:bin-cannonballs` và định lý `thm:vandermonde`.
-:::
+*Nguồn: MacTutor, "Alexandre-Théophile Vandermonde", https://mathshistory.st-andrews.ac.uk/Biographies/Vandermonde/*

@@ -1,72 +1,32 @@
-# Plan: The Stair of Adding Stones
+# Plan of the chapter: The Stair of Adding Stones
 
-D1, Chapter 3, sections 3.1 to 3.6. This page is for writers. It tells the end.
+The place is the harbour stair of the City of Bridges. The top step has one stone and each lower step has one stone more. From a stone one can hop to the two stones below it. The guest is the keeper of the harbour stair, an old woman with a broom. She has no name. The stair is Pascal's triangle, and a step of the stair is a row of it.
 
-| Line | Answer |
-| --- | --- |
-| Trouble | Two people want to be the captain of the harbour. One of them, Xabrisk, bets that he will be ahead from the first vote to the last, and everybody looks at Oliver |
-| Clock | Oliver must say yes or no on Friday evening. The votes are read out on Saturday |
-| Mystery | How many of the 210 ways to the stone of the winner stay on his side of the stair? No stone shows that number |
-| Low point | 3.4. On Thursday Oliver bets that the middle will come, because its stone is the largest one, and he loses. Then he trusts no number on the stair any more |
-| Rescue | 3.5. A dishcloth is folded along the middle line, and each bad way that begins on the right side gets a partner that begins on the wrong side |
-| Tool | A stone is a sum of the two above it, and it also counts ways and crews. If you cannot find it in one of the three, look in another one |
-| Door riddle | It is printed over 3.1. The answer is a stone of the stair |
-| Way out | 3.6. The votes are read, and after the sixth one it is a tie. Xabrisk wins the harbour and loses the bet. Then a storm warning comes, and all the pigeons of the post fly home at once. This opens Chapter 4 |
+Words that stay the same in all tales: the top step is step 0, the first place from the left is place 0, a move from step to step is a **hop** (vi: cú nhảy), a list of hops from the top is a **way down** (vi: đường xuống), and people in a boat are a **crew** of **rowers** (vi: đội chèo, tay chèo). "Bậc" in the Vietnamese text is a step of the stair and never a degree.
 
-## The rule of the stair
+## The knowledge list
 
-On the great stair nobody walks. One hops, to the left or to the right, because each stone lies below the gap between two others. The top stone is step 0.
-
-When the town votes, each vote is one hop. A vote for Pelandrisk is a hop to the left, and a vote for Xabrisk is a hop to the right. So the stone at the end tells the result, and its number tells in how many orders the votes could have come. Down the middle of the stair goes a line of stones, one on each second step. Whoever stands on that line has a tie.
-
-## The chain
-
-| Day | Tale | What happens | Then |
+| Section | Idea | Wrong belief | Scene |
 | --- | --- | --- | --- |
-| Monday | 3.1 The Number on Each Stone | The numbers on the stones are worn away, and Oliver wants to hop down in all the ways and count. Alice adds the two stones above. On step 10 lies the 210, the same number as the crews of last Tuesday | so the stair is ready for the vote, and Xabrisk stands on the 210 and offers his bet |
-| Tuesday | 3.2 The Hockey Stick | Seven children play hockey and make teams of three. Five layers of oranges are 35 oranges, and the stair knows it without adding. Then an eighth child comes | so the pile gets a new layer, and it does not hold. All the oranges roll down the great stair |
-| Wednesday | 3.3 A Whole Step at Once | The town hall wants the sum of each step. Edmund plays a game with walnuts on the stair, and with one walnut, with two and with minus one the whole step adds up | so they know that the vote has 1,024 orders, and that the even stones and the odd ones weigh the same |
-| Thursday | 3.4 The Largest Stone in the Middle | The town is afraid of a tie. The stone of the tie is the largest one, and still a tie comes less than once in four times | so Oliver loses a bet on the middle, and he has only one evening left for the other one |
-| Friday | 3.5 Always Ahead | Of the 210 ways 42 stay on the side of Xabrisk. Oliver folds the bad ones over the line, and then he can count them | so he says yes to the bet, and he knows how often he would lose it |
-| Saturday | 3.6 The Stair in Winter Light | The order said that each second stone gets white paint. Oliver paints the odd ones. The votes are read, and from the tower they see a triangle full of triangles | so the bet is lost, the captain goes out into the storm, and the pigeons come home |
+| 3.1 | The number on a stone counts the ways down to it and also the crews. A matching of ways and crews shows it, and so does the rule of adding | "Two choices for each hop, so 32 ways lead to the stone": this counts the ways to the whole step | A number is worn away, and the keeper has to carve it again |
+| 3.2 | One set of crews, counted in four orders, gives four identities: symmetry, the hockey stick, the helmsman, two villages | "A sum that is right five times is right for ever" | A hockey stick lies on the stair, and 35 crews are sorted on the quay |
+| 3.3 | The whole step stands in one formula, and one can put a number into it: 1, minus 1, 2, 10. A crew with a helmsman gives the average | "Minus one gives 0 for each step": the top step gives 1 | A slate at the keeper's door with the letter x on it |
+| 3.4 | The middle is largest, because the factor from stone to stone falls below 1. Its share of the step still goes down to 0 | "Exactly half heads in 100 tosses is nearly sure": the chance is less than one in twelve | A bet with coins on a wet evening |
+| 3.5 | The bad orders that begin with a yes are folded over the middle line and become all orders that begin with a no. So 1/5 of the orders of 6 to 4 are always ahead | "Six to four leads most of the time from the first vote to the last" | The town votes on a cat, and Oliver bets on the reading of the votes |
+| 3.6 | The odd stones make copies of the top of the stair, and the binary digits of the step say how many there are. For a prime p the inside of step p is divisible by p | "Step n is always divisible by n inside": step 4 has a 6 | The keeper paints the odd stones white in December |
+| 3.7 | Workshop: a play on the votes, coins on the kitchen table, a play with the painted stair, ten puzzles | | |
 
-## Who finds what
+## The scenes and the endings
 
-| Tale | Who finds the idea | Who is wrong |
-| --- | --- | --- |
-| 3.1 | Alice, with the cat | Oliver, who wants to hop down in all the ways |
-| 3.2 | Oliver lays the stick on the stair. Alice says why | Oliver, who wants to push a layer under the pile |
-| 3.3 | Alice sees the brackets | The two clerks, who add all night |
-| 3.4 | Alice | Oliver, who takes the likeliest for the likely |
-| 3.5 | Oliver, all by himself | Xabrisk, and Alice for half a page |
-| 3.6 | Both of them | The order of the town hall, which says "each second stone" |
+| Tale | Way in | Odd event | Last question |
+| --- | --- | --- | --- |
+| 3.1 | A number is missing | The keeper will not carve a number that counts nothing | Is it an accident that 1, 3, 6, 10 and 15 add up to a stone at the side? |
+| 3.2 | A thing left on the stair | The same 35 crews line up four times | Can one add a whole step without looking at its stones? |
+| 3.3 | A slate with a gap | One rower climbs in and out, and all crews are paired | If the sizes gather round the middle, how large is the middle stone? |
+| 3.4 | A bet | The best guess loses eleven times out of twelve | How often does one side lead all the time? |
+| 3.5 | An election | A paper is folded and a bad reading becomes a different reading | What is left if one keeps only odd and even? |
+| 3.6 | Paint is short | A triangle full of triangles looks up from the stair | What can one be sure of without counting? (the workshop has the door to Chapter 4) |
 
-## Things that must agree
+## Taken on trust
 
-- Steps and stones are counted from 0. The stone $k$ of step $n$ says $\binom{n}{k}$, and $k$ is the number of hops to the right. Step 10 is 1, 10, 45, 120, 210, 252, 210, 120, 45, 10, 1.
-- The stair lies behind the town hall and goes down into the harbour. On Monday the numbers of the steps 0 to 4 can still be read. The mason cuts the new numbers down to step 10. At low tide on Saturday 16 steps are dry, and more go on below the water.
-- The council has ten members, so there are ten votes. Xabrisk has asked all of them, and it will be six for him and four for Pelandrisk.
-- The bet: after the first vote he is ahead, and he stays ahead until the last vote. A tie on the way is enough to lose it. If he wins, Oliver washes up on the tug for all of August. If he loses, he sails behind the broom boat for one whole day.
-- The votes come in this order: Xabrisk, Xabrisk, Pelandrisk, Xabrisk, Pelandrisk, Pelandrisk, Xabrisk, Xabrisk, Pelandrisk, Xabrisk. After the sixth vote it is 3 to 3.
-- The crews of 2.2: ten people in the order Brennisk, Dallisk, the baker, the night watch, the row clerk, the column clerk, the pilot, the clerk of the town hall, Edmund, Oliver. With Oliver there are 84 crews, and without him 126.
-- On Saturday, from the signal tower, they see a stair on the Upper Bank, just across the water. It goes down to the water and ends there. Nobody says anything about a bridge.
-- Oliver still takes seven walnuts each day. He still has at least one left.
-
-## New people
-
-| Person | Who |
-| --- | --- |
-| Xabrisk | The skipper of the tug. He pulls the large ships into the harbour, so he is always in front. He goes first through each door and never looks behind him. He is not a bad man, and in the storm he goes out last. A search of the web on 2026-12-29 found no person or figure with this name |
-| Pelandrisk | She has the broom boat, which sails last in the evening and picks up what the others have lost. So she sees everybody from behind, and she gives things back. She does not hurry. A search of the web on 2026-12-29 found no person or figure with this name |
-| The mason | She cuts the numbers. She cuts slowly, and she likes short ones |
-
-## Cards
-
-| Tale | Subjects |
-| --- | --- |
-| 3.1 | The mountain of jewels in the verse of old India; Jia Xian and Yang Hui, who said whose table it was |
-| 3.2 | Harriot, Raleigh and the cannonballs; Vandermonde and the determinant that he never wrote |
-| 3.3 | Professor Moriarty and the binomial theorem; the poem of Pessoa |
-| 3.4 | Kerrich, who tossed a coin 10,000 times; the student Erdős and the primes |
-| 3.5 | André, who did not use the reflection that has his name; the tie in Virginia |
-| 3.6 | The triangles on the church floors of Rome; Lucas and the largest prime found by hand |
+The size $4^n/\sqrt{\pi n}$ of the middle stone (N1 Chapter 12) and the bell curve (P1 Chapter 11). The tales say so.

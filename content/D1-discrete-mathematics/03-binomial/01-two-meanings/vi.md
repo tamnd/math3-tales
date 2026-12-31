@@ -1,278 +1,159 @@
 ---
 title: Con số trên mỗi viên đá
+form: 2
+quote: "Xin đừng khắc tên lên bậc thang. Mỗi viên đá đã có sẵn điều để nói."
+by: "Tấm biển ở đầu bậc thang bến cảng"
 ---
 
-::: riddle
-| Hai viên nằm cạnh trên tôi,
-| cộng vào thành số khắc nơi thân này.
-| Bao nhiêu lối xuống tới đây,
-| nhìn con số ấy là hay tỏ tường.
+Một đêm mùa thu, biển cuốn mất một con số trên bậc thang bến cảng. Sáng hôm sau, Alice và Oliver cùng giáo sư Abel từ Phòng cờ hiệu đi xuống thì thấy viên đá trơ ra, không còn chữ số nào. Trước viên đá là bà trông bậc thang, một bà cụ lúc nào cũng cầm chổi. Hôm nay bà cầm thêm một cái đục, và bà không biết phải khắc số mấy.
 
-*Chương 3. Bậc thang của những viên đá biết cộng*
+Bậc thang bến cảng của Thành phố những cây cầu bắt đầu từ phố trên bằng đúng một viên đá. Bậc kế tiếp có hai viên, bậc sau nữa có ba viên, cứ thế rộng dần xuống tới mép nước. Mỗi viên đá nằm ngay dưới khe giữa hai viên của bậc trên. Vậy từ viên nào cũng nhảy xuống được hai viên của bậc dưới, một viên bên trái và một viên bên phải. Và trên mỗi viên đá có một con số.
+
+![Hình 1. Sáu bậc đầu tiên của bậc thang bến cảng. Viên đá màu cam bị mất số.](figs/01-vi.svg)
+
+Oliver tìm ra quy luật rất nhanh. Hai bên mép toàn số một. Mỗi số khác bằng tổng hai số nằm ngay trên nó, chẳng hạn $1+3=4$ và $3+3=6$. Phía trên viên đá trống là $4$ và $6$. "Mười," cậu nói, và bà cụ đặt mũi đục lên đá.
+
+"Mười cái gì ạ?" Alice hỏi.
+
+Bà cụ lại hạ cái đục xuống. Bốn mươi năm nay bà chưa từng khắc một con số nào mà chẳng đếm cái gì cả.
+
+## Mười đường xuống
+
+Các nhà toán học gọi bậc thang này là **tam giác Pascal**, và các con số trên đó là **hệ số nhị thức**. Ở chương 7 của tập F1, hai bạn đã gặp mấy bậc đầu tiên, hồi cưa khối nước đá và nhân $a+b$ với chính nó. Khi ấy đó là một cái bảng để tính. Bà cụ thì biết một câu chuyện giản dị hơn. "Con số cho biết có bao nhiêu đường dẫn xuống viên đá," bà nói. "Đường nào bà cũng quét."
+
+Một **đường xuống** xuất phát từ viên đá trên cùng. Mỗi cú nhảy đưa ta từ một bậc xuống bậc ngay dưới, không bao giờ nhảy lên. Bậc trên cùng được bà cụ gọi là bậc $0$, vì đứng ở đó khi chưa nhảy cú nào. Viên đá trống nằm ở bậc $5$, nên đường nào tới đó cũng gồm năm cú nhảy. Các vị trí trên một bậc thì bà đếm từ trái sang, và cũng đếm từ $0$. Nhờ vậy, vị trí cho biết ta đã nhảy sang phải mấy lần. Viên đá trống ở vị trí $2$.
+
+Vậy một đường xuống viên đá này là một dãy năm cú nhảy, trong đó có hai cú sang phải. Thứ tự thì tùy ý. Dưới đây là tất cả các đường ấy, T là sang trái và P là sang phải.
+
+![Hình 2. Cả mười đường xuống viên đá trống. Hàng trên: cú nhảy cuối sang trái. Hàng dưới: cú nhảy cuối sang phải.](figs/02-vi.svg)
+
+Có mười đường. Nhưng vì sao phép cộng lại cho ra cùng con số ấy? Chỉ cần nhìn cú nhảy cuối cùng. Ai tới viên đá trống cũng phải từ một trong hai viên ngay trên nó. Có bốn đường xuống viên mang số $4$, rồi cú nhảy cuối sang phải. Có sáu đường xuống viên mang số $6$, rồi cú nhảy cuối sang trái. Không đường nào thuộc cả hai nhóm, cũng không đường nào bị bỏ sót. Theo quy tắc cộng ở chương 1, có $4+6=10$ đường, và lý do ấy đúng cho mọi viên đá có hai viên nằm trên.
+
+Oliver thì đếm cách khác. Mỗi cú nhảy có hai hướng, có năm cú nhảy, và $2\cdot2\cdot2\cdot2\cdot2=32$. Phép tính không sai, nhưng trả lời một câu hỏi khác. $32$ đường ấy kết thúc ở đâu đó trên bậc $5$, còn chỉ mười đường kết thúc ở viên đá trống. Cộng mọi viên đá của bậc này lại thì phải được $32$, và quả đúng như vậy:
+
+$$1+5+10+10+5+1=32.$$
+
+Thêm một cú nhảy thì số đường xuống tăng gấp đôi. Thế là biết tổng của cả một bậc mà không cần cộng.
+
+| Bậc | Các viên đá | Tổng |
+|---|---|---|
+| $0$ | $1$ | $1$ |
+| $1$ | $1,\ 1$ | $2$ |
+| $2$ | $1,\ 2,\ 1$ | $4$ |
+| $3$ | $1,\ 3,\ 3,\ 1$ | $8$ |
+| $4$ | $1,\ 4,\ 6,\ 4,\ 1$ | $16$ |
+| $5$ | $1,\ 5,\ 10,\ 10,\ 5,\ 1$ | $32$ |
+
+## Hai tay chèo trong năm người
+
+Bà cụ còn có một chiếc thuyền hai chỗ, và trên bến có năm tay chèo đang chờ được đi. Trên mũ của họ có các chữ A, B, C, D và E. Lập được bao nhiêu đội chèo hai người? Trong một đội không có thứ tự: A với B cũng là đội B với A. Alice viết ra hết.
+
+$$\text{AB, AC, AD, AE, BC, BD, BE, CD, CE, DE}$$
+
+Lại mười. Có thể đó là tình cờ. Trên đời thiếu gì thứ có đủ mười cái, và hai con số bằng nhau thì chưa chứng minh được điều gì. Alice muốn thấy tận mắt mỗi đội chèo là đường xuống nào.
+
+Cô cho năm tay chèo lần lượt trả lời: bạn có đi thuyền không? Có thì nhảy sang phải, không thì nhảy sang trái. Với đội BD, các câu trả lời là không, có, không, có, không. Đó là đường T P T P T, và đường này kết thúc ở viên đá trống, vì có hai cú sang phải.
+
+![Hình 3. Đội BD trở thành một đường xuống. Tay chèo A cho cú nhảy đầu, tay chèo E cho cú nhảy cuối.](figs/03-vi.svg)
+
+Đọc ngược lại cũng được. Lấy một đường bất kỳ xuống viên đá trống, ta biết ngay ai ngồi trên thuyền, và số người ấy đúng bằng hai. Vậy mỗi đội có đường riêng, mỗi đường có đội riêng, không bên nào thừa ra ai. Hai nhóm ghép được với nhau như thế thì nhiều bằng nhau, và ta còn chẳng cần đếm. Chương 1 gọi cách ghép ấy là một song ánh.
+
+::: {.verse}
+**Năm người trên bến**
+
+| Năm người trên bến ngồi trông,
+| "Đi không?" Người lắc: "Tôi không đi thuyền."
+| Người sau gật, đứng lên liền,
+| Kẻ lười ở lại, người hiền bước ra.
+| Người kia chê nắng, ở nhà,
+| Hai người rẽ sóng, cả ba ngồi nhìn.
 :::
 
-::: sofar
-**Chuyện đã qua.** Trong hai tuần, Oliver và Alice đã đếm Thành phố Những Cây Cầu hai lần, rồi tìm cho mỗi chiếc thuyền diễu hành một tín hiệu riêng. Hôm thứ Bảy các thuyền chạy qua, và tín hiệu nào cũng được đọc đúng. Chỉ còn thừa lại một trang sách, viết về một lá cờ chẳng ai biết. Hôm nay lại là thứ Hai, và bến cảng cần một thuyền trưởng cảng mới.
-:::
+## Hỏi người cuối cùng
 
-Trên bậc thang lớn của Thành phố Những Cây Cầu chẳng ai bước cả. Người ta nhảy.
+Còn một lý do thứ hai, và lý do này chẳng cần đến bậc thang. Hãy chỉ hỏi tay chèo E.
 
-Bậc thang ấy bắt đầu sau tòa thị chính bằng một viên đá duy nhất. Bậc kế tiếp có hai viên, bậc sau nữa có ba, cứ thế nó rộng dần ra cho đến khi chìm xuống nước cảng. Không viên nào nằm thẳng dưới viên nào. Mỗi viên nằm dưới khe giữa hai viên bên trên. Cho nên ai đứng trên một viên đá mà muốn xuống thì phải quyết định: nhảy sang trái hay nhảy sang phải.
+Nếu E đi, thuyền còn một chỗ, dành cho một trong bốn người kia. Có $4$ đội như vậy: AE, BE, CE, DE. Nếu E không đi, cả hai chỗ thuộc về bốn người kia, và có $6$ đội: AB, AC, AD, BC, BD, CD. Tất cả là $4+6=10$.
 
-Trẻ con trong thị trấn nhảy như thế suốt ngày. Thứ Hai này có chín đứa, và chúng nhanh lắm.
+![Hình 4. Mười đội chèo chia làm hai nhóm. Đội nào bên trái cũng có E, còn bên phải không đội nào có E.](figs/04-vi.svg)
 
-"Anh cũng nhảy được," Oliver nói.
+Vậy số đội chèo cũng cộng với nhau y như các viên đá. Hai bên lại khởi đầu giống nhau. Thuyền không có chỗ ngồi nào thì chỉ có một cách xếp, là không ai đi. Thuyền đủ chỗ cho tất cả thì cũng chỉ có một cách. Đó là các số một ở hai bên mép. Hai bảng số khởi đầu giống nhau rồi tiếp tục theo cùng một quy tắc thì không bao giờ lệch nhau. Viên đá ở bậc $n$, vị trí $k$ mang đúng số đội $k$ người chọn từ $n$ tay chèo, và ở bậc nào cũng thế.
 
-"Trái hay phải?" Alice hỏi.
+Số này viết là $\binom nk$, đọc là "tổ hợp chập $k$ của $n$". Với viên đá trống,
 
-"Xuống," Oliver nói, và cậu nhảy.
+$$\binom52=\binom41+\binom42=4+6=10.$$
 
-Đến bậc thứ năm, cậu suýt đáp trúng ông thư ký tòa thị chính. Ông đang quỳ, tay cầm một chiếc bàn chải đánh răng.
+Nếu thuyền có nhiều chỗ hơn số tay chèo thì không đội nào ngồi kín được. Vậy $\binom56=0$, và ta có thể tưởng tượng bên ngoài bậc thang toàn là số $0$. Khi ấy cả các số một ở mép cũng theo đúng quy luật, vì $1=0+1$.
 
-"Coi chừng con số!" ông kêu lên.
+## Một viên đá dưới nước
 
-Trên mỗi viên đá có một con số, như số nhà vậy. Hay đúng hơn là từng có. Ở mấy bậc đầu người ta còn đọc được. Viên trên cùng ghi số 1. Dưới nó là 1 và 1, rồi 1, 2, 1, rồi 1, 3, 3, 1, rồi 1, 4, 6, 4, 1. Từ đó trở xuống, đá nhẵn thín như bánh xà phòng. Đã hai trăm năm trẻ con nhảy trên đó.
+Buổi chiều, bà cụ chỉ cây chổi ra phía cảng. Bậc thang còn kéo dài xuống dưới mặt nước. Viên đá ở bậc $10$, vị trí $4$ mang số mấy?
 
-"Thứ Bảy này hội đồng chọn thuyền trưởng cảng mới," ông thư ký nói. "Ông thuyền trưởng cũ đã mua một ngôi nhà mà từ đó không nhìn thấy tí nước nào. Hội đồng có mười người, vậy là mười lá phiếu, và phiếu được đọc lên từng lá một. Cứ mỗi lá tôi nhảy xuống một bậc. Phiếu cho người này thì nhảy sang trái, cho người kia thì nhảy sang phải." Mặt ông hơi đỏ lên. "Tôi nhảy thay mặt thị trưởng, hiện đang đi dạo."
+Theo quy luật cộng thì phải tính hết các bậc phía trên. Với đội chèo thì có lối tắt, đã tìm ra ở chương 2. Hãy xếp bốn người trong mười tay chèo vào bốn chỗ ngồi có đánh số. Chỗ thứ nhất có mười người để chọn, chỗ thứ hai chín, rồi tám, rồi bảy, và $10\cdot9\cdot8\cdot7=5040$. Nhưng trong một đội chèo, chỗ ngồi không có số. Bốn người ngồi vào bốn chỗ được theo $4\cdot3\cdot2\cdot1=24$ thứ tự, nên mỗi đội đã bị đếm $24$ lần.
 
-"Còn những con số ạ?" Alice hỏi.
+$$\binom{10}4=\frac{10\cdot9\cdot8\cdot7}{4\cdot3\cdot2\cdot1}=\frac{5040}{24}=210$$
 
-"Con số trên viên đá cho biết tôi có thể đến đó bằng bao nhiêu lối. Chúng tôi ghi nó vào sổ. Thế là khỏi ai phải ghi tôi đã đi lối nào." Ông nhìn những viên đá nhẵn. "Bốn giờ chiều bà thợ đá đến, và tôi phải bảo bà ấy khắc số gì. Khắc đến bậc mười. Mà tôi chỉ có mỗi cái bàn chải này."
+| Câu hỏi | Cách tìm con số | Trả lời |
+|---|---|---|
+| Có bao nhiêu đường xuống viên đá này? | Cộng hai viên ngay trên, hết bậc này đến bậc khác | $210$ |
+| Có bao nhiêu đội bốn người chọn từ mười người? | Chọn có thứ tự, rồi chia cho $24$ | $210$ |
 
-"Đến được bằng bao nhiêu lối," Oliver nói. "Dễ thôi ạ. Cứ đi hết mọi lối rồi đếm." Nói đoạn cậu đã quay trở lên.
+![Hình 5. Bậc 10 nằm dưới nước. Nhờ đếm đội chèo mà biết con số, chẳng ai phải lặn xuống.](figs/05-vi.svg)
 
-![Hình 1. Bậc thang lớn sau tòa thị chính. Trên cùng có một viên đá, còn dưới cùng có bao nhiêu viên thì chẳng ai biết.](figs/1-stair.svg)
+Phép cộng không biết là có thể chia, còn phép chia chẳng biết gì về bậc thang. Hai bên khớp nhau vì cùng đếm những đội chèo ấy. Con số này còn xuất hiện ở một nơi thứ ba. Khi nhân hết $(1+x)^5$ ra, ta lấy từ mỗi dấu ngoặc trong năm dấu ngoặc hoặc số $1$ hoặc chữ $x$, và con số đứng trước $x^2$ cho biết có bao nhiêu cách lấy $x$ đúng hai lần. Đó lại là mười đội chèo, chỉ thay tay chèo bằng dấu ngoặc.
 
-## Xuống bằng đủ mọi lối
+## Con đường đã đi
 
-Trước tiên cậu thử với một viên còn đọc được số. Nó nằm chính giữa bậc bốn và ghi số 6. (Viên trên cùng không tính là một bậc, ông thư ký giải thích. Đứng ở đó thì đã nhảy bước nào đâu.) Oliver nhảy hai lần sang trái, hai lần sang phải. Rồi cậu nhảy trái, phải, trái, phải. Sau sáu lối thì không còn lối nào mới, dù cậu đã cố tìm.
+![Hình 6. Từ một viên đá trống đến một con số biết đếm.](figs/06-vi.svg)
 
-"Sáu!" cậu reo. "Đúng rồi!"
+Bà cụ khắc số $10$, thổi sạch bụi đá, rồi quét bụi xuống năm bậc. Viên đá lại nói điều nó vẫn nói xưa nay: mười đường xuống, hay mười đội chèo.
 
-![Hình 2. Sáu lối xuống viên đá chính giữa bậc bốn. Lối nào cũng có hai bước sang trái và hai bước sang phải.](figs/1-six.svg)
-
-Rồi cậu chọn viên thứ ba từ bên trái của bậc năm, một viên đã nhẵn. Lần này lâu hơn. Lũ trẻ nhảy cùng vì muốn giúp, và mỗi đứa giúp một kiểu. Một khắc đồng hồ sau, Oliver có chín lối, một cậu bé có mười một, còn cô bé sún răng có mười bốn. Hai trong số đó dẫn tới một viên đá khác.
-
-"Mới là bậc năm thôi đấy," Oliver nói. Cậu thở không ra hơi. "Xuống đến bậc mười thì có bao nhiêu lối ạ?"
-
-Giáo sư ngồi trên viên đá trên cùng, tay cầm tờ báo. Chỗ ấy ngồi rất yên, vì chẳng ai nhảy qua viên trên cùng.
-
-"Tính cho cả bậc hả?" ông nói. "Để ông nghĩ xem. Nhiều hơn số phút từ giờ đến bốn giờ chiều."
-
-Oliver cũng ngồi xuống.
-
-## Chẳng ai từ trên trời rơi xuống
-
-Trên viên thứ ba từ bên trái của bậc năm có Euclid đang nằm. Nó không nhảy. Nó đi thẳng xuống, qua khe qua cạnh, vì mèo chẳng quan tâm người ta định dùng bậc thang ra sao.
-
-Alice nhìn nó một lúc.
-
-"Giả sử nó nhảy," cô nói, "thì ngay trước đó nó ở đâu?"
-
-"Trước cái gì?"
-
-"Trước bước nhảy cuối cùng."
-
-Oliver ngước lên. "Ở kia," cậu nói và chỉ viên đá phía trên bên trái con mèo. "Hoặc ở kia."
-
-"Không còn chỗ nào khác ạ?"
-
-"Còn chỗ nào nữa? Có ai từ trên trời rơi xuống đâu."
-
-"Thế thì anh có đủ rồi đấy," Alice nói. "Đủ hết các lối."
-
-Hai viên đá phía trên Euclid, một viên ghi số 4, một viên ghi số 6. Có bao nhiêu lối nhảy xuống viên đá nó đang nằm? Hãy nghĩ đến bước nhảy cuối cùng, và dừng ở đây một lát.
-
-"Lối nào đến chỗ Euclid cũng phải qua viên số 4 hoặc viên số 6," Alice nói. "Không thể qua cả hai, vì hai viên nằm trên cùng một bậc. Có bốn lối xuống viên này, và sau mỗi lối là một bước sang phải. Có sáu lối xuống viên kia, rồi một bước sang trái. Vậy là bốn với sáu."
-
-"Mười," Oliver nói. Cậu quay sang cậu bé. "Anh biết ngay mười một là sai mà."
-
-"Anh có chín thôi," cô bé sún răng nói.
-
-![Hình 3. Bước nhảy cuối cùng đến chỗ con mèo xuất phát từ viên số 4 hoặc viên số 6. Vậy có mười lối, và chẳng ai phải nhảy hết cả mười.](figs/1-last-hop.svg)
-
-Từ đó mọi việc chạy nhanh. Alice viết phấn, Oliver cộng. Ở mép thì bên trên chỉ có một viên, nên số 1 vẫn là số 1. Còn mọi chỗ khác đều có hai. Bậc năm là 1, 5, 10, 10, 5, 1. Bậc sáu là 1, 6, 15, 20, 15, 6, 1. Họ không nhảy nữa. Họ bò bằng đầu gối, và lũ trẻ cho rằng thế là thụt lùi.
-
-Ba giờ rưỡi, họ xuống tới bậc mười. Bậc này có mười một viên: 1, 10, 45, 120, 210, 252, 210, 120, 45, 10, 1.
-
-## Lại hai trăm mười
-
-"210," Alice nói và ngồi xuống gót chân. "Số này mình gặp rồi."
-
-Họ gặp nó hôm thứ Ba tuần trước. Mười người muốn chèo chiếc thuyền của thị trưởng, mà thuyền chỉ có bốn chỗ. Có 210 đội chèo.
-
-"Hôm ấy là chuyện chèo thuyền," Oliver nói. "Còn đây là chuyện nhảy. Chắc số chỉ có chừng ấy thôi, nên vài số phải làm hai việc."
-
-Giáo sư Abel gấp tờ báo lại. "Trong danh sách mười người hôm ấy, ai đứng đầu nhỉ?" ông hỏi.
-
-"Bà Brennisk ạ," Alice nói. "Rồi bà Dallisk. Rồi bác thợ bánh." Cô ngừng lại. Cô nhìn lên bậc thang và đếm số bậc, dù cô biết thừa có bao nhiêu. "Anh Oliver! Anh lên viên trên cùng đi. Em đọc danh sách, và em nói ai được lên thuyền. Ai lên thuyền thì anh nhảy sang phải. Ai ở lại bờ thì anh nhảy sang trái."
-
-Oliver trèo lên. Cậu thích việc này hơn là làm tính cộng.
-
-"Bà Brennisk, ở lại," Alice đọc. "Bà Dallisk, lên. Bác thợ bánh, ở lại. Bác gác đêm, lên. Ông thư ký hàng, ở lại. Bà thư ký cột, ở lại. Bà hoa tiêu, lên. Ông thư ký tòa thị chính, ở lại. Bác Edmund hạt óc chó, ở lại. Oliver, lên."
-
-Oliver đứng trên viên thứ năm từ bên trái. Viên ấy ghi số 210.
-
-"Đội khác nhé," Alice nói. "Bà Brennisk, lên!"
-
-Lần này người chèo là bà Brennisk, bác thợ bánh, ông thư ký hàng và bác Edmund. Oliver đi xuống bằng một lối khác hẳn. Cậu nhảy qua những viên đá khác, vòng qua phía bên kia của con mèo. Nhưng cuối cùng cậu lại đứng trên viên thứ năm từ bên trái.
-
-"Phải là viên này thôi," cậu chậm rãi nói. "Bốn lần sang phải, dù là ai đi nữa. Thuyền có bốn chỗ mà."
-
-"Còn anh đi xuống bằng lối khác thì thành đội khác," Alice nói. "Mỗi đội là một lối, và mỗi lối là một đội."
-
-"Thế thì hôm ấy có cần chèo đâu," Oliver nói. "Hỏi bậc thang là xong."
-
-Cậu nhìn bước nhảy cuối cùng, vì đó là bước của chính cậu. Cậu đứng thứ mười trong danh sách. Nếu cậu lên thuyền, cậu đến từ bên trái, từ viên đá ghi 84. Nếu cậu ở lại, cậu đến từ bên phải, từ viên 126.
-
-"Vậy là 84 đội có anh," cậu nói, "còn 126 đội không cần đến anh." Cậu ngẫm nghĩ. "Nhiều đội thế cơ à."
-
-"Tại thuyền nhỏ thôi," Alice nói.
-
-![Hình 4. Đội thứ nhất là một lối đi xuống. Các số từ 1 đến 10 là mười người trong danh sách. Ai lên thuyền thì nhảy sang phải, và bước cuối cùng là của Oliver.](figs/1-crew.svg)
-
-## Người đi trước
-
-Một người đàn ông mặc áo khoác đỏ đi xuống, ở chính giữa bậc thang. Sau lưng ông không có ai. Ông không ngoái lại xem, nhưng ông chắc chắn như thế.
-
-"Xabrisk," ông nói. "Thuyền trưởng tàu kéo. Tôi kéo tàu lớn vào cảng. Chúng đến đâu thì tôi đã ở đó trước rồi." Ông chìa tay cho ông thư ký, và khi ông thư ký nắm được tay ông thì ông đã đi gần qua mất.
-
-"Ông ấy là một trong hai người," ông thư ký nói.
-
-"Thế người kia đâu ạ?" Oliver hỏi.
-
-"Ở trên cùng," Alice nói.
-
-Trên cùng có một người phụ nữ đội mũ rơm đang quét viên đá thứ nhất. Bà quét chẳng vội vàng gì. Quét xong bà ngắm nó một lát, rồi mới sang viên thứ hai. Bà tên là Pelandrisk, ông thư ký nói, và bà có chiếc thuyền chổi. Chiều tối thuyền ấy ra sau cùng và nhặt những gì người khác đánh rơi.
-
-"Tôi đã hỏi đủ mười người trong hội đồng," Xabrisk nói. "Sáu phiếu cho tôi, bốn phiếu cho bà ấy. Vậy thứ Bảy này ông nhảy sáu lần sang phải, bốn lần sang trái, rồi ông đứng ở đây." Ông đặt chiếc ủng lên một viên đá.
-
-"210 lối," Oliver đọc.
-
-"Tôi chỉ cần một lối," Xabrisk nói. "Mà tôi nói thêm điều này nữa. Tôi sẽ dẫn trước. Không phải chỉ lúc kết thúc đâu. Tôi dẫn trước từ lá phiếu đầu đến lá phiếu cuối." Ông lấy gót ủng vạch một đường chính giữa bậc thang, qua các số 2, 6, 20, 70 và 252. "Chỗ này là hòa phiếu. Rời viên trên cùng rồi thì ông ấy sẽ không đặt chân lên đường này lần nào. Tôi chưa bao giờ đi sau ai. Đi ngang hàng với ai tôi cũng chưa."
-
-"Nhưng cái đó còn tùy phiếu được đọc theo thứ tự nào chứ ạ," Alice nói.
-
-"Vậy thì mời ai đó cược với tôi," Xabrisk nói và nhìn quanh. "Nếu tôi dẫn trước từ đầu đến cuối, người ấy rửa bát trên tàu kéo, trọn tháng Tám. Nếu không, tôi chạy theo sau thuyền chổi một ngày."
-
-Chẳng ai nói gì. Oliver hít một hơi. Cậu chỉ định thở thôi, nhưng ai cũng nhìn cậu.
-
-"Cậu có thời gian đến chiều tối thứ Sáu," Xabrisk nói. "Thế là phải chăng rồi." Rồi ông đi xuống cảng, và ông là người đến đó đầu tiên.
-
-"210 lối," Oliver nói khẽ. "Có bao nhiêu lối luôn ở phía ông ấy nhỉ?"
-
-Alice nhìn viên đá. "Cái đó thì đá không ghi," cô nói.
-
-Bốn giờ, bà thợ đá đến, mang theo búa và một túi đầy đục. Bà ngắm những con số bằng phấn hồi lâu. Rồi bà khắc số 1 đầu tiên, vì số ấy ngắn nhất.
+Alice ngồi cao hơn một chút, nhìn dọc theo một hàng đá chạy chéo: $1$, $3$, $6$, $10$. Viên kế tiếp trên hàng chéo ấy nằm ở bậc $6$ và mang số $15$. Cô cộng cả năm số lại, được $35$. "Ở bậc $7$ có một viên mang số $35$ đấy," bà cụ nói, vì các viên đá dưới nước bà đều thuộc lòng. Từ cuối hàng chéo, chỉ cần một cú nhảy sang phía bên kia là tới viên ấy. Đó là tình cờ, hay lại có một đội chèo đứng đằng sau?
 
 ## Bí mật toán học
 
-Hãy đánh số các bậc từ 0, và trên mỗi bậc cũng đánh số các viên đá từ 0, từ trái sang phải. Con số trên viên $k$ của bậc $n$ được viết là
+> **Định nghĩa.** Cho $n$ và $k$ là các số tự nhiên, kể từ $0$. **Hệ số nhị thức** $\binom nk$ là số cách chọn $k$ phần tử từ $n$ phần tử khác nhau mà không kể thứ tự. Mỗi cách chọn như vậy là một **tổ hợp chập $k$ của $n$**.
+>
+> **Quy tắc Pascal.** Với $n\ge1$ và $k\ge1$ ta có
+>
+> $$\binom nk=\binom{n-1}{k-1}+\binom{n-1}k.$$
+>
+> **Hai mép.** Với mọi $n$ ta có $\binom n0=\binom nn=1$. Nếu $k>n$ thì $\binom nk=0$.
+>
+> **Công thức.** Với $0\le k\le n$ ta có
+>
+> $$\binom nk=\frac{n!}{k!\,(n-k)!}.$$
+>
+> **Đường xuống.** Có đúng $\binom nk$ dãy gồm $n$ cú nhảy trong đó $k$ cú sang phải và $n-k$ cú sang trái.
+>
+> **Cả một bậc.** Với mọi $n$ ta có
+>
+> $$\binom n0+\binom n1+\dots+\binom nn=2^n.$$
+>
+> Ký hiệu $\binom nk$ đọc là "tổ hợp chập $k$ của $n$", trong sách phổ thông thường viết là $C_n^k$. Ký hiệu $n!$ (giai thừa) là tích các số nguyên từ $1$ đến $n$, chẳng hạn $4!=24$, còn $0!$ bằng $1$. Công thức chính là phép tính trong truyện viết dưới dạng khác: trong $\frac{10!}{4!\,6!}$, số $6!$ khử hết các thừa số từ $6$ xuống $1$, và còn lại $\frac{10\cdot9\cdot8\cdot7}{4!}$. Trong quy tắc Pascal, số thứ nhất ở vế phải đếm các cách chọn có chứa một phần tử định trước, số thứ hai đếm các cách chọn không chứa phần tử ấy.
 
-$$\binom{n}{k},$$
+## Sổ tay của Alice
 
-và người ta đọc là "tổ hợp chập $k$ của $n$". Nó có hai nghĩa, và hôm nay hai nghĩa ấy gặp nhau.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Hệ số nhị thức | Con số ở bậc $n$, vị trí $k$ | Đếm số cách chọn $k$ từ $n$ |
+| Đường xuống | Một dãy cú nhảy sang trái và sang phải | Biến một cách chọn thành một đường vẽ được |
+| Song ánh | Mỗi đội chèo có đường riêng | Cho thấy hai số bằng nhau mà không cần đếm |
+| Quy tắc Pascal | Hỏi một tay chèo: đi hay ở? | Dựng cả một bậc từ bậc ngay trên |
+| Công thức | Viên đá dưới nước | Tính một số, không cần các bậc phía trên |
 
-Nghĩa thứ nhất là một **quy tắc**. Ở mép thì luôn là 1, còn ở mọi chỗ khác
+## Thử nghĩ xem
 
-$$\binom{n+1}{k+1} = \binom{n}{k} + \binom{n}{k+1}.$$
+1. Tay chèo E bị ốm và ở nhà. Còn lại bao nhiêu đội hai người, và con số ấy nằm ở đâu trên bậc thang?
+2. Vì sao trên bậc $5$ không có số nào lớn hơn $32$, dù ta chưa biết một viên đá nào ở đó?
+3. Hai viên đá ở vị trí $2$ của bậc $5$ và bậc $6$ mang số $10$ và $15$. Tổng của chúng là $25=5\cdot5$. Vì sao đó không phải là tình cờ? Gợi ý: một bảng năm hàng, năm cột có $25$ ô.
 
-Đó là **quy tắc Pascal**. Nghĩa thứ hai là một **phép đếm**: từ $n$ vật có thể chọn ra bao nhiêu bộ gồm $k$ vật.
-
-Vì sao hai con số ấy bằng nhau? Hãy lấy một vật và để mắt đến nó, như Oliver để mắt đến chính mình. Mỗi bộ hoặc có nó, hoặc không có nó. Nếu có, bạn còn phải chọn $k$ vật trong $n$ vật còn lại. Nếu không, bạn phải chọn cả $k+1$ vật trong $n$ vật còn lại. Vậy phép đếm cũng tuân theo quy tắc. Hai bên bắt đầu bằng những số 1 giống nhau ở mép, và từ đó trở đi quy tắc không cho ai lựa chọn nữa.
-
-$$\binom{10}{4} = \binom{9}{3} + \binom{9}{4} = 84 + 126 = 210$$
-
-Những lối đi xuống đứng ở giữa hai nghĩa ấy. Một lối có $n$ bước là một dãy "trái" và "phải", và viên $k$ là nơi ta đến sau $k$ bước sang phải. Bước cuối cùng cho ta quy tắc. Còn ai chọn xem $k$ bước nào trong $n$ bước sẽ sang phải thì người ấy đã chọn một bộ.
-
-::: verse
-| Trên cùng một tảng đứng chơi,
-| trái rồi lại phải, xuống nơi bến thuyền.
-| Chẳng ai rơi tự cõi tiên:
-| tìm viên ở dưới, qua viên phía trên.
-|
-| Hai viên trên ấy kề bên,
-| cộng đôi con số, ghi liền xuống đây.
-| Mất đừng cúi kiếm loay hoay,
-| nhìn lên một bậc thấy ngay lại rồi.
-
-*Lũ trẻ vừa hát vừa nhảy. Hai câu cuối là của bà Pelandrisk, người đã nhặt được rất nhiều thứ dưới chân.*
+::: {.answers}
+**Lời giải.** 1. Còn sáu đội, vì cả hai tay chèo lúc này đều lấy từ bốn người kia. Đó là viên đá ở bậc $4$, vị trí $2$, tức là viên ở ngay phía trên bên phải của viên mang số $10$. 2. Các số trên bậc này đếm đường xuống, và mỗi đường trong $32$ đường chỉ kết thúc ở một viên đá. Vậy cả bậc cộng lại là $32$, và không số nào lớn hơn được. 3. Xét ô ở hàng $i$ và cột $j$. Nếu $i<j$ thì hai số ấy là một cách chọn hai số từ năm số, và có $10$ ô như vậy. Phía dưới đường chéo cũng có $10$ ô, thêm $5$ ô trên đường chéo là $15$. Đó cũng là $\binom62$, vì theo quy tắc Pascal $\binom62=\binom51+\binom52=5+10$. Bảng không còn ô nào khác, nên $10+15=25$. Với $n$ hàng thì cũng làm như thế, và $\binom n2+\binom{n+1}2=n^2$.
 :::
 
-## Thử tại nhà: bậc thang đồng xu
+## Ghi chú lịch sử
 
-Hãy xếp một bậc thang bằng đồng xu trên bàn: một đồng, rồi hai, rồi ba, cứ thế đến sáu. Đặt lên mỗi đồng một mẩu giấy nhỏ, và viết số 1 lên mẩu trên cùng. Bây giờ hãy điền các mẩu còn lại, từ trên xuống dưới.
+**Tam giác có trước Pascal.** Năm 1261, thầy giáo Trung Quốc Dương Huy (Yang Hui) viết một cuốn sách về một tập bài toán cổ, bộ Cửu chương toán thuật. Trong sách có hình tam giác vẽ đến hàng thứ sáu: 1, 6, 15, 20, 15, 6, 1. Ông nói mình học được điều đó từ một cuốn sách của Giả Hiến (Jia Xian), người sống trước ông khoảng hai trăm năm và bản gốc đã thất lạc. Blaise Pascal viết cuốn Luận về tam giác số học sau Dương Huy khoảng bốn trăm năm. Các nhà sử học của trang MacTutor viết rằng Pascal không phải người đầu tiên nghiên cứu tam giác này, và công trình của ông về đề tài ấy là quan trọng nhất. Ngày nay tam giác mang tên ông trong nhiều ngôn ngữ, và mỗi hàng mới vẫn được làm ra từ hàng trên bằng phép cộng.
 
-Sau đó hãy cất đi một mẩu giấy và đố một người khác tìm lại con số. Nếu hai đồng phía trên còn giấy thì dễ. Giờ hãy cất một mẩu, và cất thêm một trong hai mẩu phía trên nó. Vẫn tìm được, nếu đi từ dưới lên và trừ thay vì cộng.
-
-::: {.play #hop-down}
-![](figs/play-still.svg)
-
-**Mọi lối đến một viên đá.** Euclid nằm trên một viên đá. Hãy nhảy xuống chỗ nó, sang trái hoặc sang phải, và tìm mỗi lối đúng một lần. Bậc thang đếm giúp bạn, và nó biết nếu bạn đi lại một lối cũ. Trước khi bắt đầu, bạn có nói được là có bao nhiêu lối không? *Trên giấy: hãy vẽ bậc thang đến bậc năm rồi tô các lối đến một viên đá bằng bút chì màu. Bao nhiêu lối đi qua viên bên trái trong hai viên phía trên nó?*
-:::
-
-## Câu đố
-
-1. Bậc mười bắt đầu bằng 1, 10, 45, 120. Bậc mười một bắt đầu thế nào? Không được nhảy.
-2. Một viên đá ghi số 21, viên phía trên bên trái nó ghi số 6. Viên phía trên bên phải ghi số gì, và viên 21 nằm ở bậc nào?
-3. Hãy đi xuống dọc theo viên thứ ba của các bậc: 1, 3, 6, 10, 15. Cộng mỗi số với số kế tiếp: 1 + 3, rồi 3 + 6, rồi 6 + 10, rồi 10 + 15. Bạn thấy gì?
-
-::: answers
-**1.** 1, 11, 55, 165. Mỗi số là tổng của hai số phía trên: 1 + 10, 10 + 45 và 45 + 120. **2.** 15, vì 21 − 6 = 15. Số 6 và số 15 nằm cạnh nhau ở bậc sáu, nên số 21 nằm ở bậc bảy. **3.** 4, 9, 16, 25: đó là các số chính phương. Hãy cắt một hình vuông gồm $n$ hàng chấm theo đường chéo. Phần nằm trên đường chéo có $\binom{n}{2}$ chấm, còn phần chứa cả đường chéo có $\binom{n+1}{2}$ chấm. Với $n = 5$ thì 10 + 15 = 25.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Bà thợ đá khắc số đến bậc mười, và thế là ổn. Nhưng các con số lớn lên nhanh lắm. Viên đá chính giữa bậc ba mươi sẽ phải mang số 155.117.520, còn đến bậc một trăm thì con số ấy có ba mươi chữ số. Khi đó đá thì ít mà số thì nhiều.
-
-Vả lại, một bậc thang thật mà trên cùng chỉ có một viên đá thì vào tòa thị chính bất tiện lắm. Thị trấn cũng biết thế. Phía trước còn một cầu thang nữa, dành cho những người xách túi đi chợ.
-
-## Trên bến tàu
-
-Chiều tối có ba cái đĩa và ba cái cốc. Oliver vừa rửa vừa nghĩ đến tháng Tám.
-
-"Bếp trên tàu kéo rộng bằng chừng nào ạ?" cậu hỏi.
-
-"Nhỏ thôi," giáo sư Abel nói. "Nhưng nghe đâu từ mùa xuân đến giờ chưa ai rửa bát trong đó."
-
-Oliver ăn một hạt óc chó. Đó là hạt thứ ba. Cậu thò tay vào túi tìm hạt thứ tư thì thấy túi có một cái lỗ, và túi rỗng không.
-
-Có tiếng ai ho khẽ, rất lịch sự. Cuối bến có một chiếc thuyền nhỏ, mũi thuyền gắn một cái chổi to, và bà Pelandrisk đội mũ rơm ngồi trong thuyền. Bà chìa ra bốn hạt óc chó.
-
-"Bậc hai, bậc năm, và hai hạt ở bậc bảy," bà nói. "Cháu nhảy hơi lệch sang trái đấy."
-
-"Bà không thấy khó chịu ạ?" Alice hỏi. "Vì ông ấy lúc nào cũng đi trước?"
-
-Bà Pelandrisk nghĩ một lát. "Cũng phải có người đi trước chứ," bà nói. "Với lại từ chỗ bà nhìn ông ấy rõ lắm." Rồi bà đẩy thuyền ra, và chiếc thuyền chổi đi vào buổi tối, sau tất cả những thuyền khác.
-
-Oliver đếm lại mấy hạt óc chó cho chắc. Rồi cậu đếm một thứ khác trên đầu ngón tay, và cậu cần đến cả mười ngón.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Ngọn núi châu báu**
-
-Ở Ấn Độ thời cổ, người ta nghiên cứu nhịp điệu của thơ tiếng Phạn. Một câu thơ là một dãy âm tiết dài và ngắn, và họ muốn biết có bao nhiêu câu khác nhau. Học giả Pingala viết về việc ấy bằng những câu ngắn và khó hiểu. Người ta cho rằng ông đã tìm ra một tam giác số, trong đó mỗi số ở bên trong là tổng của hai số phía trên. Tên tiếng Phạn của nó có nghĩa là "ngọn núi châu báu đang lan rộng". Đó là núi Meru, trong thần thoại làm bằng vàng và đá quý. Câu hỏi nào dẫn Pingala đến tam giác ấy thì không chắc, vì ta đọc ông nhờ những người chú giải sống sau ông rất lâu. Một người trong số đó, Bhatt, gặp lại đúng tam giác ấy khi đếm những câu $n$ âm tiết có đúng $r$ âm tiết ngắn.
-
-*Nguồn: Rachel Wells Hall, "Math for Poets and Drummers".*
-:::
-
-::: card
-**Người ấy là ai? · Một bảng số và một người trung thực**
-
-Ở Trung Quốc, tam giác ấy có trong một cuốn sách của Dương Huy viết năm 1261. Nó đi đến hàng 1, 6, 15, 20, 15, 6, 1. Dương Huy không nói là mình tìm ra. Ông viết rằng nó là của Giả Hiến, người sống trước ông khoảng hai trăm năm và đã biết tạo mỗi số từ hai số phía trên. Cả hai cuốn sách của Giả Hiến đều đã mất. Ta biết đến tam giác của ông chỉ vì Dương Huy đã nói nó là của ai. Năm 1303, Chu Thế Kiệt đưa bảng ấy vào sách của mình, đến lũy thừa thứ tám. Ông cũng không nói nó là của ông. Ông gọi nó là "bảng của phương pháp cổ".
-
-*Nguồn: MacTutor History of Mathematics, "Jia Xian", "Yang Hui" và "Zhu Shijie".*
-:::
-
-::: links
-**Truyện sau:** 3.2, *Cây gậy khúc côn cầu*, ở đó 35 quả cam xếp thành một đống, và bậc thang đã biết trước rồi.
-
-**Quay lại:** 2.2, *Thủy thủ đoàn không có thứ tự*. Ở đó lần đầu tiên người ta đếm được 210 đội, nhờ một chiếc thuyền, một cái thùng đỏ và những đôi chân ướt.
-
-**Bưu thiếp từ ga D12** (Thuật toán): *"Oliver thân mến, chúng tôi đã làm bậc thang của cậu đến bậc sáu mươi. Cái máy cộng 1.770 lần và không nhân lần nào. Nó hãnh diện lắm và muốn biết làm thế để làm gì. Edmund & Sons, chi nhánh Phép Cộng."*
-
-**Trong Math3 Handbook:** D1, mục 3.1, quy tắc `eq:bin-pascal-rule`, định lý `thm:choose-counts-subsets`, hệ quả `cor:bin-row-sum` và ví dụ `ex:bin-two-proofs`.
-:::
+*Nguồn: MacTutor, "Yang Hui", "Jia Xian" và "Blaise Pascal", https://mathshistory.st-andrews.ac.uk/Biographies/Yang_Hui/, https://mathshistory.st-andrews.ac.uk/Biographies/Jia_Xian/ và https://mathshistory.st-andrews.ac.uk/Biographies/Pascal/*

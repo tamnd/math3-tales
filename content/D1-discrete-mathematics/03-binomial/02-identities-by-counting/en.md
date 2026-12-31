@@ -1,279 +1,155 @@
 ---
 title: The Hockey Stick
+form: 2
+quote: "I have been left on the quay thirty-one times, and each time I was the other half of the decision."
+by: "A rower without a boat"
 ---
 
-::: sofar
-**The story so far.** Each stone of the great stair says in how many ways one can hop down to it. Since Monday the numbers stand there again, down to step ten, and the mason is cutting them. On Saturday the town gets a new captain of the harbour, and each vote is a hop. The skipper Xabrisk bets that he will be ahead from the first vote to the last. The whole town believes that Oliver has bet against him. Oliver is not sure that he has not.
+Somebody had left a hockey stick on the harbour stair, and nobody in the City of Bridges plays hockey. It was low tide, and two more steps of the stair had come out of the water. The stick lay slanting on the wet stones. Its handle covered the numbers $1$, $3$, $6$, $10$ and $15$, and its short blade pointed the other way, to the stone with the $35$.
+
+The keeper of the stair leaned on her broom and did not touch it. "It fits," she said.
+
+![Figure 1. The hockey stick on the stair. The numbers under the handle add up to the number under the blade.](figs/01-en.svg)
+
+It did fit, for $1+3+6+10+15=35$. Alice had added up these five stones the day before and could not say why the sum was a stone too. On the harbour stair each number is the sum of the two above it, and mathematicians call the stair Pascal's triangle. But here are five numbers in a slanting line, and none of them stands above another.
+
+Alice and Oliver pushed the stick up and down. From the edge they followed other lines, and each time they made the turn at the end. $1+2+3+4=10$ was right, and $1+4+10=15$ was right as well. Mathematicians know it as the **hockey stick identity**. An **identity** is an equation that holds for all numbers one may put into it, and three good examples do not make one. For that you need a reason.
+
+## Thirty-five crews on the quay
+
+The stone with the $35$ is on step $7$ at place $3$. So it counts the crews of three that can be made from seven rowers. (The top step has number $0$, and the places on a step also begin with $0$.) The order in a crew does not matter.
+
+The keeper called seven rowers. They wore the numbers from $1$ to $7$ on their shirts, and they built all $35$ crews, one after the other, while Oliver kept the list. Then Alice had to put the list in order. She asked for only one thing in each crew: what is the **highest number** on a shirt?
+
+Take the crews whose highest number is $5$. Rower $5$ is in the boat, and the rowers $6$ and $7$ are not. The other two come from the rowers $1$ to $4$, and two out of four can be chosen in $6$ ways. This $6$ stands on the stair as well, on step $4$ at place $2$, and it lay under the handle.
+
+![Figure 2. All 35 crews, sorted by the highest number. The five columns are as long as the numbers under the handle.](figs/02-en.svg)
+
+| Highest number | The other two come from | Crews |
+|---|---|---|
+| $3$ | $1,2$ | $1$ |
+| $4$ | $1,2,3$ | $3$ |
+| $5$ | $1,2,3,4$ | $6$ |
+| $6$ | $1,2,3,4,5$ | $10$ |
+| $7$ | $1,2,3,4,5,6$ | $15$ |
+
+The highest number cannot be $1$ or $2$, because three rowers are in the boat. Each crew has one highest number and only one. So each crew stands in exactly one column, and the columns together have all $35$.
+
+That is the reason, and it does not depend on the seven. With more rowers there is one column more for each, and the handle gets longer. With a boat for four, the other three are chosen below the highest number, and the stick lies one line further in. For a handle on the line of place $2$ it looks like this:
+
+$$\binom22+\binom32+\binom42+\binom52+\binom62=\binom73.$$
+
+::: {.verse}
+**One and Three and Six and Ten**
+
+| One and three and six and ten,
+| Add fifteen, and stop right then.
+| Where the handle meets the blade
+| There the sum lies ready-made.
+|
+| Let the highest number say
+| In which list it stands today.
+| Every crew is on one list,
+| None is doubled, none is missed.
 :::
 
-The wall of the town hall has never lost a game of hockey.
+The shortest useful stick lies on the line of place $1$, where the stones say $1$, $2$, $3$, $4$ and so on. There it gives the sum of the first whole numbers. If you add all numbers from $1$ to $100$, the blade lies on step $101$ at place $2$, and there you find $\frac{101\cdot100}2=5050$.
 
-The children play against it on the small square at the top of the great stair. Three of them play, and the others sit on the bench. Whoever hits the wall between the two drainpipes has scored. But then the ball comes back, and if nobody stops it, the wall has scored. On this Tuesday it was 212 to 40 for the wall. Then the ball went over the first stone and down the stair, hop by hop, and into the harbour.
+## Under the sailcloth
 
-"That was the last one," said the girl with the missing tooth.
+At the harbour wall there is a heap under an old sailcloth. The keeper pulled the cloth away. It was a pyramid of cannonballs from the time when the city still had enemies. Each layer is a triangle, with one ball on top, then three, then six.
 
-There were seven children, and they had numbers on their shirts, from 1 to 7. The girl with the missing tooth was the 7. The small boy from yesterday was the 1.
+![Figure 3. The six layers of the pyramid, from the top to the ground.](figs/03-en.svg)
 
-Beside the top stone stood the skipper of the *Banana*, and she was building something. It was a pile of oranges. She had the largest fruit boat in the harbour, and the pile was for Saturday, for the new captain. She did not mind who it was. Everybody eats oranges.
+How many balls are there? A triangle with rows of $1$, $2$ and $3$ balls has $1+2+3=6$. So the numbers of the layers are the sums on the line of place $1$, and that means they stand under each other on the line of place $2$. A second stick adds the layers. With six layers,
 
-"You could play with one of these," she said. "One orange lasts for one game. After that it's juice."
+$$1+3+6+10+15+21=56=\binom83=\frac{8\cdot7\cdot6}{3\cdot2\cdot1}.$$
 
-The children looked at one another. Then they all spoke at once. If there were real games, everybody had to have a turn. Not only everybody: every team. Each team of three had to play against the wall once, or it was unfair.
+Nobody had to lift a ball. The formula at the end is the one from Chapter 2: choose three in order, and divide by the $6$ orders of three people.
 
-"That's all right," said the skipper. "But I must know how many oranges you need. And I don't know how many there are in the pile. I built it from the crates, and at the third layer somebody spoke to me."
+## The same crews again
 
-"I'll count them," said Oliver.
+If you order the same $35$ crews in another way, you get another identity. The keeper knew three more ways to keep the list.
 
-![Figure 1. The square at the top of the great stair. The wall has 212 goals, the children have 40, and they have no ball.](figs/2-square.svg)
+**Who stays on the quay?** Whoever chooses three to go also chooses four to stay. For the crew $2$, $3$, $7$ the four are $1$, $4$, $5$, $6$. Each crew has its own four who stay, and each four belong to one crew. So $\binom73=\binom74$, and in the same way each step of the stair reads the same from the left and from the right.
 
-## Thirty-five, twice
+**Who holds the rudder?** Now one of the three has to be the **helmsman**, who steers. Oliver took the helmsman first, and there are $7$ rowers for that. The other two come from the six who are left, which gives $15$ choices. "So there are $7\cdot15=105$ crews," he said.
 
-A pile of oranges has a bad habit. It shows you only the outside.
+But there are $35$. Where does it go wrong? Oliver's list has the crew $2$, $3$, $7$ three times: once with $2$ at the rudder, once with $3$ and once with $7$. He had counted crews together with their helmsman. You can count these pairs in another order too, first the crew and then its helmsman, and that is $35\cdot3$. Both lists have the same pairs, so
 
-Oliver walked round it twice. Then he bent down and looked at it from the side. There were five layers, and each layer was a triangle. On the top lay one orange. It lay in the hollow between three others. Under the three were six, in rows of 1, 2 and 3. Then came ten, with one row more. Then came fifteen.
+$$3\cdot\binom73=7\cdot\binom62=105.$$
 
-"1 and 3 and 6 and 10 and 15," he said. "Thirty-five!"
+The mistake is useful after all. It leads from one stone to another: from $15$ on step $6$ you get $\frac{7\cdot15}3=35$ on step $7$.
 
-Alice sat on the bench with the children, and she had counted something else. "For the first place in the team there are seven children," she said, "then six, then five. That's 210."
+![Figure 4. One crew with three helmsmen. On the left one chooses the crew first, on the right the helmsman.](figs/04-en.svg)
 
-"That one again?" said Oliver.
+**Where do they live?** The rowers $1$ to $4$ live on the Upper Bank, and the rowers $5$ to $7$ live on the Lower Bank. How many in the boat come from the Upper Bank? There can be none, one, two or three. For one from the Upper Bank there are $4$ choices, and for the two from the Lower Bank there are $3$. Each choice goes with each, so one multiplies: $4\cdot3=12$.
 
-"But it doesn't matter who comes first. Three children can stand in a row in six ways, and it's still the same team. So today it wants to be divided by six." She looked up. "Thirty-five."
+| From the Upper Bank | From the Lower Bank | Crews |
+|---|---|---|
+| $0$ of $4$ | $3$ of $3$ | $1\cdot1=1$ |
+| $1$ of $4$ | $2$ of $3$ | $4\cdot3=12$ |
+| $2$ of $4$ | $1$ of $3$ | $6\cdot3=18$ |
+| $3$ of $4$ | $0$ of $3$ | $4\cdot1=4$ |
 
-"Thirty-five teams," said the skipper, "and thirty-five oranges." She looked at the pile. "So nothing's left. What a lucky thing."
+![Figure 5. The 35 crews once more, now as four rectangles. The side of a rectangle counts the choices on one bank.](figs/05-en.svg)
 
-"What a lucky thing," said Oliver.
+And $1+12+18+4=35$. This is **Vandermonde's identity**. It holds for each number of people on the two banks and for each boat.
 
-Alice said nothing. She walked round the pile as well, and she took longer over it than he had.
+## The road so far
 
-"It doesn't look like luck," she said. "It looks as if the pile knew."
+![Figure 6. One list of crews, sorted in four ways.](figs/06-en.svg)
 
-## Who carries the orange
+Nobody calculated much on this day. The $35$ crews stayed the same from morning to evening. Only the question changed, and with each question the list fell into other groups. The groups together must have $35$ crews each time, so each question gives an equation, and one can say it aloud without a formula.
 
-"Somebody has to carry it," said the girl with the missing tooth. She was still thinking about the game. "The one with the highest number carries the orange. That's a rule."
-
-"Since when?" asked the small boy with the 1.
-
-"Since now."
-
-Alice turned round. "Say that again," she said.
-
-In each team of three the child with the highest number carries the orange. How many teams are there in which the 7 carries it? And how many are there in which the 6 does? Stop here for a moment, and look at the pile.
-
-"If I carry it, I need two more," said the 7. "Out of the other six."
-
-"That's fifteen teams," said Alice.
-
-"And if I carry it," said the 6, "then she isn't in it, or she'd have it." He thought about that, and it did not make him sad. "So it's two out of five."
-
-"Ten."
-
-The 5 needed two out of four, and that was six. The 4 needed two out of three, and that was three. The 3 could only take the 1 and the 2. That was one team.
-
-Nobody said anything for a moment. They all looked at the pile: fifteen, ten, six, three, one.
-
-"The bottom ones are mine!" cried the girl with the missing tooth. "The whole layer!"
-
-"So that's why it comes out," said Oliver slowly. "Each layer is a child. And each orange is a team."
-
-"I've got no layer," said the small boy.
-
-"The 1 is never the highest," said Alice. "But you're in fifteen teams all the same. Nobody is in more. Everybody is in fifteen."
-
-![Figure 2. The five layers of the pile, taken apart. The number on each shirt is the child who carries the orange, and on each orange stand the two others.](figs/2-layers.svg)
-
-## The stick on the stair
-
-Oliver had taken a hockey stick from the bench. He leaned on it, because that looks good. Then he stopped leaning.
-
-"1, 3, 6, 10, 15," he said. "They lie on the stair! Yesterday I had to add them." He ran down to step two. There is a 1 at the right edge. Below it to the left lies the 3, below that the 6, then the 10, and then the 15. They lie in one line, like a row of buttons. Oliver laid the long handle of the stick on them, and it covered all five.
-
-But a hockey stick has a blade at the end, and it is bent. From the 15 it went down to the other side, to the right. Oliver bent down.
-
-Under the blade lay the 35.
-
-"Alice!" he called. "The stick can add!"
-
-He tried it in other places. He laid it on 1, 4, 10, 20, and the blade lay on 35. He laid it on 1, 2, 3, 4, 5, and the blade lay on 15. Then he put it down in the middle, on 3, 6 and 10. That makes 19, and under the blade it said 20.
-
-"Here it's broken," said Oliver.
-
-"You left out the 1," said Alice. "The end of the handle has to lie at the edge. It can stop where it likes, but it can't begin where it likes."
-
-![Figure 3. The stick lies on 1, 3, 6, 10 and 15, and its blade lies on their sum.](figs/2-stick.svg)
-
-"But why does it know that?" asked Oliver.
-
-Alice sat down on the 35. "You're all ways again," she said. "How do you get to me? You need three hops to the right, somewhere. So there's a last one of them. And after that?"
-
-"After that there's only left." He looked at the stones above her. Behind her, to the right and up, there went a second line of stones, close beside the stick. "Then I'm on your line, and I just come down on it."
-
-"And where were you before the last hop to the right?"
-
-Oliver looked at the stick. "On one of those," he said. "On exactly one of those. And in as many ways as it says on the stone." He began to laugh. "It's the girl with the tooth! The last hop to the right is the one who carries the orange."
-
-"Seven hops, one for each child," said Alice. "Whoever is in the team hops to the right."
-
-"I can see something else," said the small boy. He had come after them, and he was standing on step seven, because it was his age. "There are two of them. Here's a 35, and there's a 35."
-
-Oliver opened his mouth, but he did not know either.
-
-"That's the bench," said the small boy. "If three play, four sit there. So there are as many benches as teams."
-
-Alice looked at him. "How long have you known that?"
-
-"I'm on it a lot," said the small boy.
-
-## The eighth child
-
-It could have been a good afternoon. They had 35 teams and 35 oranges, and they had even drawn lots for the first game. Then a boy came round the corner of the town hall. He had been at his grandmother's for a week. His shirt had the number 8.
-
-"I'm in!" he called.
-
-"How many more teams is that?" asked the skipper of the *Banana*.
-
-"He has the highest number," said Oliver. "So he carries the orange, and he needs two out of seven. That's 21. And with the others it's 56." He was pleased with himself. "It's just one more layer."
-
-"I have another crate," said the skipper.
-
-So they laid out 21 oranges on the stones of the square. It was a fine triangle, with six oranges on each side. Everybody looked at it. Then everybody looked at the pile.
-
-"It's the largest one," said Alice slowly. "It belongs at the bottom."
-
-"Then we put it at the bottom," said Oliver.
-
-"The pile is standing on the bottom."
-
-"One could push it under. From the side. Like a tray." He still had the stick in his hand. "If somebody lifts a little here, and I push there..."
-
-"Oliver," said Alice.
-
-"Only a little," said Oliver.
-
-A pile of oranges is a polite thing. Each orange lies in the hollow of three others and holds still, and the three hold still as well because it lies on them. There is only one moment in its life when it forgets all that.
-
-The first orange hopped over the top stone. Then all of them came. They hopped as one has to hop there, a little to the left and a little to the right, because on this stair nothing lies straight below anything else. The mason was sitting on step six and cutting a 15. She lifted her hammer, and the oranges went past her on both sides. The professor sat on the top stone. He lifted his feet, and after that his newspaper.
-
-Below step ten a net lay on the stones to dry. It was the net of the broom boat. The oranges rolled into it and stayed there.
-
-Then it was quiet, and one could hear the wall. It sounded as if it had won again.
-
-![Figure 4. The net below step ten. The oranges came down in many ways, and they do not lie there evenly.](figs/2-net.svg)
-
-Pelandrisk was already there. She stood in the net with her straw hat and looked at the oranges, but she did not pick them up yet.
-
-"I've never seen that," she said. "I always find things where somebody has lost them. But look at this. Everything's in the middle."
-
-It was true. At the two ends of the step there was not a single orange. Then came one or two, then six or seven, and in the middle they lay on top of one another.
-
-"They like the middle," said Oliver. He had run down the whole stair and was out of breath, and he was glad that they spoke about something else.
-
-Alice looked up at the stones, from the 1 at the edge to the 252. "No," she said. "I don't think they like anything." But then she did not say any more, and one could see that she had put it away for later.
-
-Pelandrisk picked up the oranges and gave them back, one after the other. It took a while, because she looked at each one first. There were 55.
+In the evening the tide came in and took the hockey stick with it. Alice looked at the steps that were still dry. The sticks run down the stair. But what about the stones side by side on one step? Could one add them all in a single calculation, without a look at them? And what happens if one adds and subtracts by turns?
 
 ## The mathematical secret
 
-First the bench. Whoever chooses three out of seven has also chosen the four who do not play. So there are as many teams as benches, and each step of the stair reads the same from the left and from the right:
+> **Definition.** An **identity** is an equation that is true for all allowed values of its letters. A proof by **double counting** counts one set in two ways and puts the two results equal.
+>
+> **Symmetry.** For $0\le k\le n$ we have $\binom nk=\binom n{n-k}$.
+>
+> **Helmsman.** For $n\ge1$ and $k\ge1$ we have
+>
+> $$k\binom nk=n\binom{n-1}{k-1}.$$
+>
+> **Hockey stick.** For $0\le k\le n$ we have
+>
+> $$\binom kk+\binom{k+1}k+\dots+\binom nk=\binom{n+1}{k+1}.$$
+>
+> **Vandermonde.** For $m,n,r\ge0$ we have
+>
+> $$\binom m0\binom nr+\binom m1\binom n{r-1}+\dots+\binom mr\binom n0=\binom{m+n}r.$$
+>
+> The sign $\binom nk$ is read "$n$ choose $k$" and counts the choices of $k$ out of $n$ people. If $k>n$ it is $0$, so a line that asks one bank for too many people adds nothing. In the hockey stick the right side chooses $k+1$ people out of $n+1$. If their highest number is $j+1$, the other $k$ come from the first $j$ people, and this gives the term $\binom jk$. In Vandermonde's identity there are $m$ people on one bank and $n$ on the other, and the boat has $r$ seats.
 
-$$\binom{n}{k} = \binom{n}{n-k}.$$
+## Alice's notebook
 
-Then the stick. Sort the teams of three out of seven children by the highest shirt. If it is the 7, two are missing out of six. If it is the 6, two are missing out of five, and so on down to the 3:
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Identity by counting | One list, two ways to sort it | It proves an equation without calculating |
+| Symmetry | Those who go and those who stay | It replaces $\binom{20}{18}$ by $\binom{20}2=190$ |
+| Hockey stick | The highest shirt number | It adds a slanting line of the stair |
+| Helmsman | The crew first, or the rudder first | It leads from one stone to a stone on the next step |
+| Vandermonde | Two banks, one boat | It splits a large group into two smaller ones |
 
-$$\binom{2}{2} + \binom{3}{2} + \binom{4}{2} + \binom{5}{2} + \binom{6}{2} = 1 + 3 + 6 + 10 + 15 = 35 = \binom{7}{3}.$$
+## Think about it
 
-There is nothing special about the 3 and the 7. For $k+1$ children out of $n+1$ it goes in the same way:
+1. Alice sorted by the highest number. What changes if she sorts by the lowest number on a shirt?
+2. Why is $1+16+36+16+1$ a number on step $8$? These are the squares of the stones on step $4$. Hint: put four rowers on each bank.
+3. Why is $1+4+9+16$ the sum of two stones? In Tale 3.1 each square number was the sum of two neighbours on the line of place $2$: $4=1+3$, $9=3+6$, $16=6+10$.
 
-$$\binom{k}{k} + \binom{k+1}{k} + \dots + \binom{n}{k} = \binom{n+1}{k+1}.$$
-
-Mathematicians call this the **hockey stick identity**. We did not make that up.
-
-With $k = 2$ it is the pile: five layers, or six, or a hundred. With $k = 1$ it is an old friend, $1 + 2 + \dots + n = \binom{n+1}{2}$. Each time one thing is counted in two ways, all at once and sorted into heaps. Nobody has to calculate for the proof. One only has to ask who carries the orange.
-
-::: verse
-| Lay down the stick with its end at the side,
-| over the stones, for the stair there is wide.
-| Long as it likes may the handle then go:
-| all that it covers, the blade has to know.
-|
-| Three make a team, and the highest one leads.
-| Two of the lower ones, that's all he needs.
-| Heap upon heap lay the oranges there,
-| till somebody pushed them. They're under the stair.
-
-*The children shout it at the wall. Oliver would like to have the last line taken out.*
+::: {.answers}
+**Answers.** 1. The lowest number can be $1$, $2$, $3$, $4$ or $5$. If it is $1$, the other two come from the six higher ones, and that gives $15$ crews. Then follow $10$, $6$, $3$ and $1$. The columns are the same in the opposite order, because one can turn the numbers round: $1$ becomes $7$ and $2$ becomes $6$. 2. Choose four out of eight, with four people on each bank. If $k$ come from the Upper Bank, $4-k$ come from the Lower Bank, and that is $\binom4k\binom4{4-k}$. By the symmetry both factors are equal, so it is a square. Together this gives $\binom84=70$, and $1+16+36+16+1=70$. 3. With $1=0+1$ the four squares are $(0+1)+(1+3)+(3+6)+(6+10)$. The first numbers of the pairs are $0+1+3+6=10$ and the second ones are $1+3+6+10=20$. Both are hockey sticks, so the sum is $\binom53+\binom63=10+20=30$. That is an exact way to add square numbers, however many there are.
 :::
 
-## Try it at home: a pile with four layers
+## History notes
 
-You need twenty balls of the same size. Marbles are good, and so are balls of clay or round sweets. Lay ten of them in a triangle, with four on each side, and put four books or a loop of string around it. Then lay six in the hollows, then three, then one.
+**Cannonballs for Sir Walter.** Walter Raleigh asked the mathematician Thomas Harriot some questions about stacks of cannonballs. On a manuscript with the date 12 December 1591 Harriot set out a table for the answers. It shows how many balls must lie at the bottom of a pyramid when the number of all balls is given, for a base with three sides, a square base and an oblong base. A second question went the other way: given the pyramid, how many balls are in it? Harriot answered that too. For a pyramid on a triangle this number is a binomial coefficient, as in the heap at the harbour wall.
 
-Now take the pile apart from the top and write down 1, 3, 6, 10. For which teams is this the pile? Give the numbers 1 to 6 to six people, or to six spoons, and find a team of three for each ball. And if you want to have one layer more, begin with that one.
+*Source: MacTutor, "Thomas Harriot", https://mathshistory.st-andrews.ac.uk/Biographies/Harriot/*
 
-::: {.play #hockey-stick}
-![](figs/play-still.svg)
+**Four papers.** Alexandre-Théophile Vandermonde played the violin and turned to mathematics only at the age of $35$. In 1771 he was elected to the academy in Paris. His whole mathematical work is four papers from the years 1770 to 1772. He is best known today for a determinant that has his name, and this determinant appears in none of the four. The identity with the two banks also has his name.
 
-**What lies under the blade?** The handle of the stick lies on the stones, and it begins at the edge. The number under the blade is hidden. Say what it is, and then lift the blade. Then make the stick longer by one stone and look at what has changed. *On paper: draw the stair down to step seven and cut a hockey stick out of a strip of paper. What has the new number to do with the old one?*
-:::
-
-## Puzzles
-
-1. A pile has ten layers. How many oranges are there in the lowest one, and how many are there in the pile? You may look for the stone: it lies on step twelve.
-2. Four of the seven children live on the Upper Bank, and three on the Lower Bank. How many teams of three have nobody from the Upper Bank? How many have one, two or three? What do you get if you add the four numbers?
-3. Lay the stick on 1, 2, 3, 4 and so on until 100. What does it say under the blade?
-
-::: answers
-**1.** In the lowest layer there are 1 + 2 + ... + 10 = 55 oranges. In the pile there are $\binom{12}{3}$, and that is 12 · 11 · 10 divided by 6, so 220. **2.** 1, then 4 · 3 = 12, then 6 · 3 = 18, then 4. Together they are 35 again, because each team is in exactly one of the four heaps. This has a name too, **Vandermonde's identity**, and it works with any two groups. **3.** 5,050, because $\binom{101}{2}$ is 101 · 100 divided by 2.
-:::
-
-## Where the story is not quite true
-
-A pile of 35 oranges stands well, and it is even the best way to stack them. But if it falls down, 56 oranges come at the same time, and they push one another. They do not choose left or right one by one, as the votes do. The heap in the net would still be highest in the middle, but not in such good order.
-
-And a real hockey team has eleven players on a field. From 22 children one could make 705,432 teams of eleven, and no fruit boat has that many oranges.
-
-## On the landing
-
-In the evening Oliver put the oranges into the crates again, all by himself. He began with the bottom layer.
-
-"One is still missing," he said. "We had 56. Pelandrisk finds everything, and she found 55."
-
-"Juice," said the skipper of the *Banana*. "That happens."
-
-They ate, and Oliver washed up. Then Alice held up a plate. There was a piece of orange peel on it. It was very long and all in one piece.
-
-Professor Abel folded his newspaper. "It came past me," he said. "I had just lifted my feet, and I thought it was an invitation."
-
-Oliver dried the plate. "Do they like the middle or not?" he asked.
-
-"Ask me on Thursday," said Alice.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**It really happened · A Sunday with cannonballs**
-
-Sir Walter Raleigh had ships, and on the ships there were cannonballs in piles. He asked Thomas Harriot two questions. If you have so many balls, how many must you put in the bottom layer? And if you see a pile, how many balls are in it? Harriot was his man for ships, stars and accounts. On a sheet with the date 12 December 1591, which was a Sunday, he drew a table with the answers, for piles on a triangle, a square and an oblong. Then he went on thinking, about how balls can fill space and about atoms. He mentioned the packing of balls in his letters to Kepler. Kepler believed that he knew the closest way to pack them. The proof came in 1998, from Thomas Hales.
-
-*Source: MacTutor History of Mathematics, "Thomas Harriot".*
-:::
-
-::: card
-**Who was it? · Four papers and a violin**
-
-Alexandre-Théophile Vandermonde loved music first, and his instrument was the violin. He turned to mathematics when he was 35. He wrote four mathematical papers, the first one in 1770, and that was all. Later he did experiments on cold with Bézout and with the chemist Lavoisier, after the hard frost of 1776. Today his name is best known for a table of numbers, the Vandermonde determinant. But it is nowhere in his four papers. The mathematician Lebesgue thought that somebody had misread his notation. The identity in our second puzzle also has his name. It was known long before: Zhu Shijie stated it in China in 1303.
-
-*Source: MacTutor History of Mathematics, "Alexandre-Théophile Vandermonde"; Math3 Handbook, D1, notes to Chapter 3.*
-:::
-
-::: links
-**Next tale:** 3.3, *A Whole Step at Once*, where two clerks add all night, and Edmund does it with a walnut.
-
-**Look back:** 3.1, *The Number on Each Stone*. There the ways to one stone were counted by the last hop. Today it was the last hop to the right.
-
-**A postcard from the station D11** (Olympiad Combinatorics): *"Dear Oliver, our pupils had four and a half hours for a pile with a hundred layers. One of them said 171,700 after a minute. Since then she has been eating. Please send more. Edmund & Sons, Orange Branch."*
-
-**In the Math3 Handbook:** D1, section 3.2, the proposition `prop:bin-symmetry`, the theorem `thm:hockey-stick`, the example `ex:bin-cannonballs` and the theorem `thm:vandermonde`.
-:::
+*Source: MacTutor, "Alexandre-Théophile Vandermonde", https://mathshistory.st-andrews.ac.uk/Biographies/Vandermonde/*
