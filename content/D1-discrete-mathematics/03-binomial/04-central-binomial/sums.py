@@ -34,7 +34,7 @@ if __name__ == '__main__':
         assert share(n) == prod(Fraction(j - 1, j) for j in range(2, n + 1, 2))
         assert Fraction(1, 2 * n) <= share(n) ** 2 < Fraction(1, n + 1)
     p, q = [Fraction(j - 1, j) for j in range(2, 11, 2)], [Fraction(j, j + 1) for j in range(2, 11, 2)]
-    assert all(a < b for a, b in zip(p, q)) and prod(p) * prod(q) == Fraction(1, 11) and prod(p) == Fraction(252, 1024)
+    assert all(a < b for a, b in zip(p, q, strict=True)) and prod(p) * prod(q) == Fraction(1, 11) and prod(p) == Fraction(252, 1024)
     assert .0994 < sqrt(1 / 101) < .0996 and .0707 < sqrt(1 / 200) < .0708
     hundred = [comb(100, k) / 2 ** 100 for k in range(101)]
     assert round(hundred[49], 4) == .0780 and round(sum(hundred[45:56]), 3) == .729 and max(hundred) == hundred[50]

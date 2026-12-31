@@ -1,5 +1,7 @@
 """The pictures of tale 3.5: a reading on the stair, ten small readings, the fold, the 210 orders, squared paper, the road."""
-from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from itertools import pairwise
+
+from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
 from sums import FIVE, GROUPS, READING, fold, leads
 
 TEXT = {
@@ -41,9 +43,9 @@ def reading(t, num):
     stones(s, 10, x0, y0, dx, dy, 6)
     s.line(x0, 8, x0, 362, ORANGE, 2, '7 6')
     p = spots(READING, x0, y0, dx, dy)
-    for a, b in zip(p, p[1:]):
+    for a, b in pairwise(p):
         s.arrow(*a, *b, BLUE, 3, head=8)
-    for (x, y), lead in zip(p, leads(READING)):
+    for (x, y), lead in zip(p, leads(READING), strict=True):
         s.dot(x, y, ORANGE if lead == 0 and y > y0 else BLUE, 7)
     s.text(24, 60, t['behind'], at='start', bold=True, size=15)
     s.text(676, 60, t['ahead'], BLUE, at='end', bold=True, size=15)

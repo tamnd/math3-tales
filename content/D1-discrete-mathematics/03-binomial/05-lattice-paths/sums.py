@@ -33,7 +33,8 @@ def never(yes, no):
     return [w for w in ways(yes, no) if min(leads(w)) >= 0]
 
 
-GROUPS = {'no': [w for w in ways(3, 2) if w[0] == 'L'], 'tie': [w for w in ways(3, 2) if w[0] == 'R' and not ahead(w)], 'good': [w for w in ways(3, 2) if ahead(w)]}
+GROUPS = {'no': [w for w in ways(3, 2) if w[0] == 'L'], 'tie': [w for w in ways(3, 2) if w[0] == 'R' and not ahead(w)],
+          'good': [w for w in ways(3, 2) if ahead(w)]}
 FIVE = never(3, 3)
 
 if __name__ == '__main__':
@@ -47,7 +48,8 @@ if __name__ == '__main__':
             assert sorted(map(fold, tie)) == sorted(first) and all(fold(fold(x)) == x for x in tie)
             assert Fraction(len(good), len(w)) == Fraction(a - b, a + b) and Fraction(len(first), len(w)) == Fraction(b, a + b)
         for b in range(a + 1):
-            assert len(never(a, b)) == sum(map(ahead, ways(a + 1, b))) == comb(a + b, b) - (comb(a + b, b - 1) if b else 0) == Fraction(a - b + 1, a + 1) * comb(a + b, b)
+            assert len(never(a, b)) == sum(map(ahead, ways(a + 1, b))) == Fraction(a - b + 1, a + 1) * comb(a + b, b)
+            assert len(never(a, b)) == comb(a + b, b) - (comb(a + b, b - 1) if b else 0)
     assert len(ways(6, 4)) == 210 and comb(9, 3) == 84 and sum(map(ahead, ways(6, 4))) == 42 == 210 - 84 - 84
     assert len(never(6, 4)) == 90 and Fraction(90, 210) == Fraction(3, 7)
     assert [len(never(n, n)) for n in range(1, 6)] == [1, 2, 5, 14, 42] and [comb(2 * n, n) for n in range(1, 6)] == [2, 6, 20, 70, 252]

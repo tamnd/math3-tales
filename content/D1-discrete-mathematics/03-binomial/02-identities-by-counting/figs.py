@@ -1,7 +1,8 @@
 """The pictures of tale 3.2: the stick on the stair, five columns of crews, the cannonballs, the helmsman, two banks, the road."""
+from math import comb
+
 from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
 from sums import BY_BANK, BY_TOP, LAYERS
-from math import comb
 
 TEXT = {
     'en': dict(
@@ -102,7 +103,7 @@ def banks(t, num):
     for k, crews in BY_BANK.items():
         rows, cols = comb(4, k), comb(3, 3 - k)
         s.text(x, 24, f'{rows} · {cols} = {len(crews)}', at='start', bold=True)
-        for i, c in enumerate(crews):
+        for c in crews:
             uppers = sorted({tuple(r for r in d if r <= 4) for d in crews})
             lowers = sorted({tuple(r for r in d if r > 4) for d in crews})
             a, b = uppers.index(tuple(r for r in c if r <= 4)), lowers.index(tuple(r for r in c if r > 4))

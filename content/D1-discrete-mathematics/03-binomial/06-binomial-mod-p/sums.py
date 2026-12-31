@@ -45,6 +45,7 @@ if __name__ == '__main__':
     for p in (2, 3, 5, 7):
         assert all(comb(n, k) % p == lucas(n, k, p) for n in range(90) for k in range(n + 1))
     assert digits(10, 3) == [1, 0, 1] and digits(4, 3) == [1, 1] and comb(10, 4) == 210 == 3 * 70
-    assert digits(47, 5) == [2, 4, 1] and digits(12, 5) == [2, 2] and comb(47, 12) == 52251400851 and len(str(comb(100, 37))) == 28 and len(str(comb(31, 15))) == 9 and lucas(47, 12, 5) == 1
+    assert digits(47, 5) == [2, 4, 1] and digits(12, 5) == [2, 2] and comb(47, 12) == 52251400851 and lucas(47, 12, 5) == 1
+    assert len(str(comb(100, 37))) == 28 and len(str(comb(31, 15))) == 9
     assert len(THREE) == 6 ** 3 == 216 and 3 ** 10 == 59049 and 1024 * 1025 // 2 == 524800
     print('ok')

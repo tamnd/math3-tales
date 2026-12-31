@@ -79,7 +79,7 @@ def doublings(t, num):
     s.text(24, 188, t['two'], at='start', bold=True, size=15)
     rows = [(30, [(400, 0)]), (124, [(260, 0), (540, 8)]), (218, [(190, 0), (330, 2), (470, 8), (610, 10)])]
     for (y1, up), (y2, low), part in ((rows[0], rows[1], 8), (rows[1], rows[2], 2)):
-        for i, (x, a) in enumerate(low):
+        for i, (x, _) in enumerate(low):
             px = up[i // 2][0]
             right = i % 2
             s.arrow(px + (12 if right else -12), y1 + 20, x, y2 - 24, ORANGE if right else GREY, 2.4)

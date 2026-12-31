@@ -4,7 +4,7 @@ from itertools import product
 from math import comb
 
 ROWERS = 'ABCD'
-CREWS = [''.join(r for r, inside in zip(ROWERS, bits) if inside) for bits in product((0, 1), repeat=4)]
+CREWS = [''.join(r for r, inside in zip(ROWERS, bits, strict=True) if inside) for bits in product((0, 1), repeat=4)]
 PAIRS = [(c, c + 'D') for c in CREWS if 'D' not in c]
 SEATS = [(k, comb(4, k), 2 ** k, comb(4, k) * 2 ** k) for k in range(5)]
 HELM = [(k, comb(4, k), k * comb(4, k)) for k in range(5)]

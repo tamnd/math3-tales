@@ -1,6 +1,6 @@
 """The numbers of the workshop of D1 3: a bucket of slips, 32 beans on step 5, the stair divided by its own number, ten puzzles."""
 from fractions import Fraction
-from itertools import combinations, product
+from itertools import combinations, pairwise, product
 from math import comb, factorial, prod
 from random import Random
 
@@ -38,7 +38,7 @@ def remainders(d, steps=STEPS):
     rows = [[1]]
     while len(rows) < steps:
         r = rows[-1]
-        rows.append([1] + [(a + b) % d for a, b in zip(r, r[1:])] + [1])
+        rows.append([1] + [(a + b) % d for a, b in pairwise(r)] + [1])
     return rows
 
 
@@ -58,13 +58,13 @@ def heaps(beans, places):
     """All ways to lay the beans on the places."""
     for bars in combinations(range(beans + places - 1), places - 1):
         cut = (-1, *bars, beans + places - 1)
-        yield tuple(b - a - 1 for a, b in zip(cut, cut[1:]))
+        yield tuple(b - a - 1 for a, b in pairwise(cut))
 
 
 def weight(heap):
     """How many of the 32 ** 32 evenings give this heap."""
     out = factorial(BEANS)
-    for n, c in zip(heap, STEP5):
+    for n, c in zip(heap, STEP5, strict=True):
         out = out // factorial(n) * c ** n
     return out
 
@@ -79,7 +79,8 @@ if __name__ == '__main__':
                 orders = [[1 if i not in c else -1 for i in range(n)] for c in combinations(range(n), no)]
                 good = sum(all(sum(o[:i + 1]) > 0 for i in range(n)) for o in orders)
                 assert Fraction(good, len(orders)) == Fraction(yes - no, n)
-    assert [y for y in range(51, 100) if Fraction(2 * y - 100, 100) == Fraction(1, 2)] == [75] and [y for y in range(5, 8) if Fraction(2 * y - 8, 8) == Fraction(1, 2)] == [6]
+    assert [y for y in range(51, 100) if Fraction(2 * y - 100, 100) == Fraction(1, 2)] == [75]
+    assert [y for y in range(5, 8) if Fraction(2 * y - 8, 8) == Fraction(1, 2)] == [6]
     assert Fraction(55 - 45, 100) == Fraction(1, 10)
     # the beans
     assert STEP5 == [1, 5, 10, 10, 5, 1] and sum(STEP5) == BEANS and sum(BEAN_ROW) == BEANS and BEAN_ROW[2] + BEAN_ROW[3] == 17

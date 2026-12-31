@@ -1,4 +1,6 @@
 """The pictures of tale 3.1: the stair, the ten ways, a crew as a way, two heaps of crews, a stone under water, the road."""
+from itertools import pairwise
+
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
 from sums import CREWS, STAIR, WAYS, way
 
@@ -72,10 +74,10 @@ def crew(t, num):
     for n, hop in enumerate(hops, 1):
         k += hop == 'R'
         points.append(place(n, k, 490, 26, 48, 46))
-    for i, (a, b) in enumerate(zip(points, points[1:])):
+    for i, (a, b) in enumerate(pairwise(points)):
         s.arrow(*a, *b, ORANGE if hops[i] == 'R' else BLUE, 3.5)
     s.dot(*points[-1], INK, 8)
-    for i, (r, hop) in enumerate(zip('ABCDE', hops)):
+    for i, (r, hop) in enumerate(zip('ABCDE', hops, strict=True)):
         y = 49 + 46 * i
         s.dot(60, y, ORANGE if hop == 'R' else BLUE, 16, r)
         s.text(100, y + 6, t['yes'] if hop == 'R' else t['no'], at='start', bold=hop == 'R')
