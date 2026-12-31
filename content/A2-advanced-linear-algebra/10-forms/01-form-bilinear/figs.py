@@ -156,11 +156,10 @@ def ways(t, num):
 
 def draw(lang, t, num):
     assert mover_plate(A, P) == [[1, 0], [1, 3]]
-    pictures = [trades(t, num), lines(t, num), two_grids(t, num), readings(t, num), ways(t, num)]
-    s = Sheet(700, 210)
-    s.road(t['road'])
-    for k, s in enumerate([*pictures, s]):
-        s.save(f'{k + 1:02d}', lang, t['titles'][k])
+    road = Sheet(700, 210)
+    road.road(t['road'])
+    for k, picture in enumerate([trades(t, num), lines(t, num), two_grids(t, num), readings(t, num), ways(t, num), road]):
+        picture.save(f'{k + 1:02d}', lang, t['titles'][k])
 
 
 both(draw, TEXT)
