@@ -6,20 +6,20 @@ JAM, TICKS = '#b8324f', ((-.5, '3.40'), (-.25, '3.55'), (0, '4.10'), (.25, '4.25
 TEXT = {
     'en': dict(
         hour='chance for each hour', minute='for each minute', day='for each day', book='the harbour book', model="Alice's model", area='area = chance', line='a line: area 0', chance='chance of the piece', per='for each hour', whole='area 1',
-        thick='thickness f', jam='jam so far, F', half='half a jar', lump='lump: 1/4 of the jar', layer='3/4 of the jar, spread over 3 hours', level='level', to='0 to 1',
+        thick='thickness f', jam='jam so far, F', lump='weight 1/4, no width', layer='area 3/4', high='height 1/4 for each hour', level='level', h='.',
         road=[('Heaps', 'finer and finer'), ('Loaf and jam', 'one jar is 1'), ('Density f', 'chance for each hour'), ('Area', 'chance of an interval'), ('F', 'its slope is f'), ('Lumps', 'no density')],
         titles=['A hill over the hour from 3.40 to 4.40 with the height 1.5 at 4.10, and four boxes with the heights 0.625, 1.375, 1.375 and 0.625',
                 'The hill with a dark area from 4.10 to 4.25, and a thin upright line at 3.55', 'Three pieces around 4.10 of 30, 12 and 6 minutes, with their chances and their heights',
                 'The same hill three times. The top is 1.5 for each hour, 0.025 for each minute, 36 for each day', 'Above the hill, below the distribution function from 0 to 1. It is steepest at 4.10',
-                'A high narrow lump at 4.10 and a low even layer from 4.10 to 7.10', "Cantor's curve from 0 to 1 with level pieces at 1/2, 1/4, 3/4 and smaller ones", 'Six steps: heaps, loaf and jam, density, area, F, lumps']),
+                'An upright arrow at 4.10 with the weight 1/4, and a low even layer from 4.10 to 7.10 with the height 1/4 and the area 3/4', "Cantor's curve from 0 to 1 with level pieces at 1/2, 1/4, 3/4 and smaller ones", 'Six steps: heaps, loaf and jam, density, area, F, lumps']),
     'vi': dict(
-        hour='xác suất tính cho một giờ', minute='tính cho một phút', day='tính cho một ngày', book='sổ của cảng', model='mô hình của Alice', area='diện tích = xác suất', line='một vạch: diện tích 0', chance='xác suất của khúc', per='tính cho một giờ', whole='diện tích 1',
-        thick='độ dày f', jam='số mứt đến lúc ấy, F', half='nửa hũ', lump='cục mứt: 1/4 hũ', layer='3/4 hũ, phết đều trong 3 giờ', level='nằm ngang', to='0 đến 1',
-        road=[('Các đống', 'nhỏ dần mãi'), ('Bánh và mứt', 'một hũ là 1'), ('Hàm mật độ f', 'tính cho một giờ'), ('Diện tích', 'xác suất của khoảng'), ('F', 'có độ dốc là f'), ('Cục mứt', 'không có mật độ')],
+        hour='xác suất trên mỗi giờ', minute='trên mỗi phút', day='trên mỗi ngày', book='sổ của cảng', model='mô hình của Alice', area='diện tích = xác suất', line='một vạch: diện tích 0', chance='xác suất của khúc', per='trên mỗi giờ', whole='diện tích 1',
+        thick='độ dày f', jam='số mứt đến lúc ấy, F', lump='nặng 1/4, không có bề rộng', layer='diện tích 3/4', high='cao 1/4 trên mỗi giờ', level='nằm ngang', h='h',
+        road=[('Các đống', 'nhỏ dần mãi'), ('Bánh và mứt', 'một hũ là 1'), ('Hàm mật độ f', 'xác suất trên mỗi giờ'), ('Diện tích', 'xác suất của khoảng'), ('F', 'có độ dốc là f'), ('Cục mứt', 'không có mật độ')],
         titles=['Đường cong trên quãng từ 3 giờ 40 đến 4 giờ 40, cao 1,5 tại 4 giờ 10, và bốn hình chữ nhật cao 0,625, 1,375, 1,375 và 0,625',
                 'Đường cong với phần diện tích đậm từ 4 giờ 10 đến 4 giờ 25, và một vạch đứng mảnh tại 3 giờ 55', 'Ba khúc quanh 4 giờ 10 dài 30, 12 và 6 phút, kèm xác suất và độ cao',
-                'Cùng một đường cong ba lần. Đỉnh cao 1,5 tính cho một giờ, 0,025 tính cho một phút, 36 tính cho một ngày', 'Phía trên là độ dày, phía dưới là hàm phân phối từ 0 đến 1, dốc nhất tại 4 giờ 10',
-                'Một cục mứt cao và hẹp tại 4 giờ 10, và một lớp thấp phẳng từ 4 giờ 10 đến 7 giờ 10', 'Đường cong của Cantor từ 0 đến 1, có các đoạn nằm ngang ở 1/2, 1/4, 3/4 và những đoạn ngắn hơn', 'Sáu bước: các đống, bánh và mứt, hàm mật độ, diện tích, F, cục mứt']),
+                'Cùng một đường cong ba lần. Đỉnh cao 1,5 trên mỗi giờ, 0,025 trên mỗi phút, 36 trên mỗi ngày', 'Phía trên là độ dày, phía dưới là hàm phân phối từ 0 đến 1, dốc nhất tại 4 giờ 10',
+                'Một mũi tên đứng tại 4 giờ 10, ghi nặng 1/4, và một lớp thấp phẳng từ 4 giờ 10 đến 7 giờ 10, cao 1/4, diện tích 3/4', 'Đường cong của Cantor từ 0 đến 1, có các đoạn nằm ngang ở 1/2, 1/4, 3/4 và những đoạn ngắn hơn', 'Sáu bước: các đống, bánh và mứt, hàm mật độ, diện tích, F, cục mứt']),
 }
 
 
@@ -27,7 +27,7 @@ def hill(p, a=-.5, b=.5, n=80):
     return [p(a + (b - a) * i / n, float(f(a + (b - a) * i / n))) for i in range(n + 1)]
 
 
-def loaf(s, p, y0, marks, words='', left=-.62, right=.62, ticks=TICKS, size=15):
+def loaf(s, p, y0, marks, t, left=-.62, right=.62, size=15):
     """Axes with the loaf below the line. marks are pairs of a height and its words."""
     for h, w in marks:
         s.line(*p(left, h), *p(right, h), PALE, 1)
@@ -36,16 +36,15 @@ def loaf(s, p, y0, marks, words='', left=-.62, right=.62, ticks=TICKS, size=15):
     s.rect(a - 4, y0, b - a + 8, 16, SAND, INK, 1.3, 7)
     s.arrow(*p(left, 0), *p(left, 1.72), GREY, 1.5, head=8)
     s.line(*p(left, 0), *p(right, 0), GREY, 1.5)
-    for x, w in ticks:
-        s.text(p(x, 0)[0], y0 + 36, w, size=size)
-    if words:
-        s.text(p(left, 0)[0], p(0, 1.8)[1], words, at='start', size=15)
+    for x, w in TICKS:
+        s.text(p(x, 0)[0], y0 + 36, w.replace('.', t['h']), size=size)
+    s.text(p(left, 0)[0], p(0, 1.8)[1], t['hour'], at='start', size=15)
 
 
 def model(t, num):
     s = Sheet(700, 400)
     p = Plane(350, 340, 460, 170)
-    loaf(s, p, 340, ((.5, num(.5, 1)), (1, 1), (1.5, num(1.5, 1))), t['hour'])
+    loaf(s, p, 340, ((.5, num(.5, 1)), (1, 1), (1.5, num(1.5, 1))), t)
     for k, n in enumerate(BOOK):
         x, h = -.5 + k / 4, n / 320 * 4
         s.rect(*p(x, h), 115, 170 * h, BLUE, INK, 1.2, opacity=.3)
@@ -63,7 +62,7 @@ def areas(t, num):
     p = Plane(350, 340, 460, 170)
     s.poly([p(-.5, 0), *hill(p), p(.5, 0)], JAM, opacity=.18)
     s.poly([p(0, 0), *hill(p, 0, .25), p(.25, 0)], JAM, opacity=.75)
-    loaf(s, p, 340, ((.5, num(.5, 1)), (1, 1), (1.5, num(1.5, 1))), t['hour'])
+    loaf(s, p, 340, ((.5, num(.5, 1)), (1, 1), (1.5, num(1.5, 1))), t)
     s.curve(hill(p), JAM, 3)
     s.line(*p(-.25, 0), *p(-.25, float(f(-.25))), INK, 1.6)
     s.rect(p(.125, 0)[0] - 30, p(0, .72)[1] - 18, 60, 26, '#fff', r=5)
@@ -84,7 +83,7 @@ def pieces(t, num):
         s.poly([p(-a, 0), *hill(p, -a, a), p(a, 0)], JAM, opacity=.75)
         s.curve(hill(p), JAM, 2.5)
         s.line(*p(-.52, 0), *p(.52, 0), GREY, 1.5)
-        s.text(p(0, 0)[0], 236, '4.10', size=15)
+        s.text(p(0, 0)[0], 236, f"4{t['h']}10", size=15)
         s.text(p(0, 0)[0], 36, f'{m} min' if t['per'] == 'for each hour' else f'{m} phút', size=17, bold=True)
         c = float(middle(m))
         s.text(p(0, 0)[0], 268, t['chance'], size=14.5)
@@ -107,7 +106,7 @@ def units(t, num):
         s.text(p(0, 0)[0], p(0, .45)[1], t['whole'], size=15)
         s.text(p(-.05, 0)[0], 26, words if i else t['per'], size=15)
         for x, w in ((-.5, '3.40'), (.5, '4.40')):
-            s.text(p(x, 0)[0], 218, w, size=14)
+            s.text(p(x, 0)[0], 218, w.replace('.', t['h']), size=14)
     return s
 
 
@@ -130,23 +129,23 @@ def two(t, num):
     s.text(64, 262, t['jam'], at='start', size=17, bold=True)
     for x, w in TICKS:
         s.line(q(x, 0)[0], 446, q(x, 0)[0], 452, GREY, 1.5)
-        s.text(q(x, 0)[0], 474, w, size=15)
-    s.text(q(.1, 0)[0], 492, '4.16', size=15)
+        s.text(q(x, 0)[0], 474, w.replace('.', t['h']), size=15)
+    s.text(q(.1, 0)[0], 492, f"4{t['h']}16", size=15)
     return s
 
 
 def lamp(t, num):
     s = Sheet(700, 330)
     p = Plane(130, 260, 150, 260)
-    s.rect(p(-.25, 0)[0], 260, 550, 16, SAND, INK, 1.3, 7)
+    s.rect(p(0, 0)[0], 260, 450, 16, SAND, INK, 1.3)
     s.rect(*p(0, .25), 450, 65, JAM, INK, 1.2, opacity=.5)
-    s.rect(p(0, 0)[0] - 7, 60, 14, 200, JAM, INK, 1.3)
     s.line(40, 260, 670, 260, GREY, 1.5)
-    s.text(154, 84, t['lump'], at='start', size=16, bold=True)
-    s.text(p(1.5, 0)[0], p(0, .33)[1], t['layer'], size=16)
-    s.text(p(0, .25)[0] + 462, p(0, .25)[1] + 6, '1/4', at='start', size=15)
+    s.arrow(p(0, 0)[0], 260, p(0, 0)[0], 60, JAM, 5, head=16)
+    s.text(154, 84, t['lump'], at='start', size=17, bold=True)
+    s.text(p(1.5, 0)[0], p(0, .125)[1] + 6, t['layer'], size=17, bold=True)
+    s.text(p(1.5, 0)[0], p(0, .25)[1] - 12, t['high'], size=16)
     for k in range(4):
-        s.text(p(k, 0)[0], 300, f'{4 + k}.10', size=16)
+        s.text(p(k, 0)[0], 300, f"{4 + k}{t['h']}10", size=16)
     return s
 
 

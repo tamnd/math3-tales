@@ -46,7 +46,7 @@ if __name__ == '__main__':
     # the constant: the boards under 1/4 - x^2 have the area 1/6
     n = 20000
     area = sum(.25 - (-.5 + (i + .5) / n) ** 2 for i in range(n)) / n
-    assert abs(area - 1 / 6) < 1e-8 and Q - Fraction(1, 12) == Fraction(1, 6)
+    assert abs(area - 1 / 6) < 1e-8 and 2 * Fraction(1, 8) / 3 == Fraction(1, 12) and Q - Fraction(1, 12) == Fraction(1, 6)
     assert f(0) == Fraction(3, 2) and f(Fraction(1, 2)) == 0 and f(Q) == Fraction(9, 8) and F(Fraction(1, 2)) == 1 and F(Fraction(-1, 2)) == 0
     assert F(Q) - F(0) == Fraction(3, 8) - Fraction(1, 32) == Fraction(11, 32) == Fraction(110, 320) and round(11 / 32, 2) == .34
     # smaller and smaller pieces around 4.10
@@ -71,6 +71,7 @@ if __name__ == '__main__':
     assert Fraction(3, 4) / 3 == Q
     # Cantor's curve: flat pieces of the total length 1
     assert sum(Fraction(2 ** k, 3 ** (k + 1)) for k in range(40)) == 1 - Fraction(2, 3) ** 40
+    assert Fraction(2, 3) ** 10 < Fraction(1, 50) < Fraction(2, 3) ** 9
     assert cantor(.5) == .5 and cantor(.2) == .25 and cantor(.8) == .75 and abs(cantor(1 - 1e-15) - 1) < 1e-8
     # Think about it
     assert 2 * Fraction(1, 2) == 1 and Fraction(3, 8) * Fraction(8, 3) == 1
