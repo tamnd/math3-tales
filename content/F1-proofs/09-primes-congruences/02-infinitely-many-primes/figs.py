@@ -12,17 +12,17 @@ TEXT = {
     'en': dict(
         titles=['The stamps on three letters', 'The steps of 2, 3 and 5 at house 31', 'The house 30031', 'The letter to the closed album', 'The same letter again',
                 'What lies on what in tale 9.2'],
-        house='house {}', none='no stamp', steps='steps of {}', one='1 too near', big='house 30031', pages='the album with six pages', notin='not in the album',
-        album='album: closed', letter=['To the house whose number', 'is the product of all', 'the stamps in your album,', 'plus one.'], n='{} pages', plus='1 more stamp',
-        ask='letter', boxes=[('Chapter 7', 'each number from 2 up', 'is a product of primes'), ('One step too near', 'the product plus one', 'leaves remainder 1'),
+        house='house {}', none='no stamp', steps='steps of {}', one='1 step after 30', big='house 30031', pages='the album with six pages', notin='not in the album',
+        album='album: closed', letter=['To the house whose number', 'is the product of all', 'the stamps in your album,', 'plus one.'], n='{} pages', plus='missing:', also='{} and {}',
+        ask='letter', boxes=[('Chapter 7', 'each number from 2 up', 'is a product of primes'), ('One step further', 'the product plus one', 'leaves remainder 1'),
                              ('A missing stamp', 'one prime at least', 'is not in the album'), ('Infinitely many', 'no finite list', 'is complete')]),
     'vi': dict(
         titles=['Tem trên ba lá thư', 'Bước chân của 2, 3 và 5 ở nhà số 31', 'Nhà số 30 031', 'Lá thư gửi cuốn album đóng kín', 'Vẫn lá thư ấy',
                 'Điều gì dựa vào điều gì trong truyện 9.2'],
-        house='nhà số {}', none='khỏi dán tem', steps='bước dài {}', one='gần quá 1', big='nhà số 30 031', pages='cuốn album sáu trang', notin='không có trong album',
-        album='album: đóng kín', letter=['Kính gửi căn nhà có số', 'bằng tích của tất cả', 'các con tem trong album', 'của bà, cộng thêm 1.'], n='{} trang', plus='thêm 1 con tem',
-        ask='lá thư', boxes=[('Chương 7', 'mỗi số từ 2 trở lên là', 'tích các số nguyên tố'), ('Gần quá 1', 'tích cộng 1', 'chia thì dư 1'),
-                             ('Con tem còn thiếu', 'ít nhất một số nguyên tố', 'không có trong album'), ('Vô hạn', 'không danh sách hữu hạn', 'nào đủ cả')]),
+        house='nhà số {}', none='khỏi dán tem', steps='bước dài {}', one='cách 30 một bước', big='nhà số 30 031', pages='cuốn album sáu trang', notin='không có trong album',
+        album='album: đóng kín', letter=['Kính gửi căn nhà có số', 'bằng tích của tất cả', 'các con tem trong album', 'của bà, cộng thêm 1.'], n='{} trang', plus='còn thiếu:', also='{} và {}',
+        ask='lá thư', boxes=[('Chương 7', 'mỗi số từ 2 trở lên là', 'tích các số nguyên tố'), ('Thêm một bước', 'tích cộng 1', 'chia thì dư 1'),
+                             ('Con tem còn thiếu', 'ít nhất một số nguyên tố', 'không có trong album'), ('Vô hạn', 'không danh sách hữu hạn', 'nào là đầy đủ')]),
 }
 
 
@@ -104,9 +104,10 @@ def again(t, num):
         s.text(x + 25 * n - 3, 44, t['n'].format(n), size=17)
         x += 50 * n + 8
         s.arrow(x, 82, x + 112, 82, INK, 2.5)
+        new = sorted(set(recipe(house((2, 3, 5, 31)[:n]))))
         s.text(x + 54, 70, t['ask'], size=16)
         s.text(x + 56, 126, t['plus'], ORANGE, size=15, bold=True)
-        s.text(x + 56, 150, recipe(house((2, 3, 5, 31)[:n]))[0], ORANGE, size=17, bold=True)
+        s.text(x + 56, 150, new[0] if len(new) == 1 else t['also'].format(*new), ORANGE, size=17, bold=True)
         x += 124
     return s
 

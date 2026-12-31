@@ -13,7 +13,7 @@ Sáng thứ Ba, bà giảng cho hai bạn nghe tem dùng để làm gì. Ngày x
 
 Cách này dùng được cho mọi nhà từ số 2 trở đi, vì số tự nhiên nào từ 2 trở lên cũng là số nguyên tố hoặc tách được thành tích các số nguyên tố (Chương 7). Vậy nếu trong ngăn kéo có đủ mọi số nguyên tố thì gửi thư đến nhà nào cũng được. Cuốn album giữ mỗi loại tem một con, để làm mẫu cho thợ in.
 
-Cô bé Alice xin xem, nhưng bà trưởng bưu điện đặt tay lên bìa. Hai bạn mà lật ra, bà nói, có khi sẽ thấy thiếu một con. Bà sẽ đặt in con tem ấy rồi dán vào. Đến thứ Tư hai bạn lại thấy thiếu một con khác, rồi thứ Năm lại thế, và rốt cuộc chỉ chứng tỏ rằng bà cẩu thả. Bà muốn biết chuyện khác cơ. Có cuốn album nào đủ được không?
+Cô bé Alice xin xem, nhưng bà trưởng bưu điện đặt tay lên bìa. Bà bảo hai bạn mà lật ra thì có khi sẽ thấy thiếu một con. Bà sẽ đặt in con tem ấy rồi dán vào. Đến thứ Tư hai bạn lại thấy thiếu một con khác, rồi thứ Năm lại thế, và rốt cuộc chỉ chứng tỏ rằng bà cẩu thả. Bà muốn biết chuyện khác cơ. Có cuốn album nào đủ được không?
 
 ## Một cuốn album nhỏ
 
@@ -27,11 +27,11 @@ Có chứ, nhà số 7. Nhưng số 7 là do nhìn mà thấy. Alice muốn mộ
 | 3 | vừa hết, được 10 | 1 |
 | 5 | vừa hết, được 6 | 1 |
 
-Không thể khác được. Sau 30, bội tiếp theo của 2 là 32, của 3 là 33, của 5 là 35. Nhà số 31 gần quá, chưa con tem nào với tới. Đã không chia hết cho con tem nào trong album thì 31 không thể là tích của những con tem ấy, dù ta dán ba con hay ba trăm con.
+Không thể khác được. Sau 30, bội tiếp theo của 2 là 32, của 3 là 33, của 5 là 35. Nhà số 31 đứng trước cả ba. Đã không chia hết cho con tem nào trong album thì 31 không thể là tích của những con tem ấy, dù ta dán ba con hay ba trăm con.
 
-![Hình 2. Đến 30, cả ba hàng bước chân gặp nhau. Sang nhà kế tiếp thì chưa hàng nào tới.](figs/02-vi.svg)
+![Hình 2. Đến 30, cả ba hàng bước chân cùng đặt vào một căn nhà. Sang nhà kế tiếp thì chưa hàng nào tới.](figs/02-vi.svg)
 
-Nhưng thư gửi nhà số 31 vẫn phải có tem, vì số nào từ 2 trở lên cũng là tích của các số nguyên tố. Vậy album thiếu một số nguyên tố. Ở đây con tem thiếu chính là 31.
+Nhưng thư gửi nhà số 31 vẫn phải có tem, vì số nào từ 2 trở lên cũng là tích của các số nguyên tố. (Bưu điện gọi các số nguyên tố ấy là công thức của con số, giống như công thức nấu ăn: công thức của 12 là 2, 2, 3. Đừng nhầm với công thức trong sách toán.) Vậy album thiếu một số nguyên tố. Ở đây con tem thiếu chính là 31.
 
 ## Oliver nhìn thấy một cỗ máy
 
@@ -44,15 +44,15 @@ Oliver còn thấy nhiều hơn thế. Cứ nhân tất cả các số nguyên t
 | 2, 3, 5, 7 | 210 | 211 | phải |
 | 2, 3, 5, 7, 11 | 2310 | 2311 | phải |
 
-Cậu mất cả một tiếng đồng hồ, vì muốn chắc về 2311 thì phải thử mọi số nguyên tố đến 47. Bốn lần đều phải. Cậu đã tính chuyện đặt đóng khung gỗ cho cỗ máy.
+Cậu mất cả một tiếng đồng hồ, vì muốn chắc về 2311 thì phải thử mọi số nguyên tố đến 47. Bốn lần đều phải. Cậu đã tính thuê đóng khung gỗ cho cỗ máy.
 
 Alice xin quay thêm một vòng. Album 2, 3, 5, 7, 11, 13 cho tích 30 030, cộng 1 là 30 031. Sáu con tem trong album thì khỏi thử, vì số nào chia cũng dư 1. Cô thử từ 17, rồi 19, rồi 23, và đến lần thứ mười một thì chia hết: $30\,031=59\cdot509$. Đó không phải số nguyên tố.
 
 ![Hình 3. Nhà số 30 031 cần hai con tem, 59 và 509. Cả hai đều không có trong cuốn album sáu trang.](figs/03-vi.svg)
 
-Cỗ máy của Oliver hỏng rồi. Nhưng hãy nhìn hai con tem kia. Cả 59 lẫn 509 đều là số nguyên tố (với 509, ta thử đến 19 và lần nào cũng dư), và cả hai đều không có trong album. Chúng không thể có trong album, vì những con tem trong album chia đều dư 1. Vậy lá thư vẫn làm xong việc của mình. Lá thư không nói: "Tôi là một số nguyên tố mới." Lá thư nói: "Tôi cần một số nguyên tố mà bà chưa có."
+Cỗ máy của Oliver hỏng rồi. Nhưng hãy nhìn hai con tem kia. Cả 59 lẫn 509 đều là số nguyên tố (với 509, ta thử các số nguyên tố đến 19, vì $23\cdot23=529$ đã quá lớn, và lần nào cũng dư), và cả hai đều không có trong album. Chúng không thể có trong album, vì những con tem trong album chia đều dư 1. Vậy lá thư vẫn làm xong việc của mình: dẫn ta đến những số nguyên tố mà album chưa có.
 
-Con tem còn thiếu cũng không nhất thiết lớn hơn những con đã có. Album chỉ có 2 và 7 cho ta $2\cdot7+1=15$, và nhà số 15 cần tem 3 và tem 5. Lần này lá thư tìm ra một lỗ hổng ở giữa.
+Con tem còn thiếu cũng không nhất thiết lớn hơn những con đã có. Album chỉ có 2 và 7 cho ta $2\cdot7+1=15$, và nhà số 15 cần tem 3 và tem 5. Cả hai đều nằm giữa 2 và 7.
 
 ## Lá thư gửi đến căn nhà chưa biết số
 
@@ -68,11 +68,11 @@ Bà trưởng bưu điện đọc hai lượt. Rồi bà mang album ra sau quầ
 **Địa chỉ trên phong bì**
 
 | Nhân từ sáng đến xế chiều,
-|     Phong bì chật kín vẫn nhiều số thêm.
+|     Phong bì kín chữ, bút liều viết thêm.
 | Chữ bò xuống cả chiếc rèm,
 |     Lên bàn, lên vách, lem nhem tay bà.
 |
-| Còn thêm số một nữa mà,
+| Cuối cùng số một bước ra,
 |     Suýt quên, bé tí như là hạt kê.
 | Số con con thế mà ghê:
 |     Tem trong cuốn ấy đều chê không vừa.
@@ -80,7 +80,7 @@ Bà trưởng bưu điện đọc hai lượt. Rồi bà mang album ra sau quầ
 
 ![Hình 4. Album vẫn đóng mà thư vẫn viết được. Địa chỉ nói về cuốn album mà không cần biết bên trong có gì.](figs/04-vi.svg)
 
-Trong khi ấy Alice ngồi uống trà. Cô không cần đến con số. Trong album có những con tem nào cũng mặc, tích của chúng chia hết cho từng con một. Vậy với từng con, căn nhà kế tiếp lại gần quá, chỉ hơn có 1, nên chia thì dư 1. (Số 1 không phải số nguyên tố, nên với con tem nào thì dư 1 cũng là còn dư thật.) Số nhà ấy ít nhất là 2, nên là tích của các số nguyên tố. Trong các số nguyên tố này, không số nào có trong album.
+Trong khi ấy Alice ngồi uống trà. Cô không cần đến con số. Album có những con tem nào cũng được: tích của chúng chia hết cho từng con. Căn nhà kế tiếp chỉ hơn tích ấy 1 đơn vị, nên chia cho con tem nào cũng dư 1. (Số 1 không phải số nguyên tố, nên với con tem nào thì dư 1 cũng là còn dư thật.) Số nhà ấy ít nhất là 2, nên là tích của các số nguyên tố. Trong các số nguyên tố này, không số nào có trong album.
 
 Bà trưởng bưu điện bảo cả vương quốc làm gì có căn nhà nào như thế. Có lẽ vậy. Nhưng con số thì có, mà câu hỏi là về con số.
 
@@ -90,9 +90,9 @@ Thì lá thư lại dùng được lần nữa. Chữ trên phong bì vẫn th�
 
 ![Hình 5. Sau mỗi trang dán thêm, vẫn lá thư ấy lại đòi một con tem nữa.](figs/05-vi.svg)
 
-Điều này đúng cho mọi cuốn album có trang cuối. Trang cuối thì liên quan gì ở đây? Không có trang cuối thì phép nhân không bao giờ xong, và không có tích để mà cộng 1. Vậy lá thư chứng minh được chừng này, không hơn: ai viết ra hữu hạn số nguyên tố, dù ít hay nhiều, thì cũng đã bỏ sót một số. Vì thế người ta nói có **vô hạn** số nguyên tố. Vô hạn ở đây không phải một con số do ai đó đếm được. Từ ấy có nghĩa là không danh sách hữu hạn nào đủ cả.
+Điều này đúng cho mọi cuốn album có trang cuối. Trang cuối thì liên quan gì ở đây? Không có trang cuối thì phép nhân không bao giờ xong, và không có tích để mà cộng 1. Vậy lá thư chứng minh được chừng này, không hơn: ai viết ra hữu hạn số nguyên tố, dù ít hay nhiều, thì cũng đã bỏ sót một số. Vì thế người ta nói có **vô hạn** số nguyên tố. Nói thế có nghĩa là không danh sách hữu hạn nào là đầy đủ.
 
-Nhiều người kể chứng minh này theo lối khác: giả sử danh sách đã đủ, rồi đi đến một mâu thuẫn. Như thế cũng được. Nhưng lá thư của Alice không cần giả sử gì. Đưa một danh sách ra, lá thư dẫn ta đến một số nguyên tố nằm ngoài danh sách. Chỉ có điều lá thư không nói ngay đó là số nào. Muốn biết, phải tách một số lớn thành thừa số, và đến truyện 9.7 ta sẽ mừng là việc ấy khó.
+Nhiều người kể chứng minh này theo lối khác: giả sử danh sách đã đủ, rồi đi đến một mâu thuẫn. Như thế cũng được. Nhưng lá thư của Alice không cần giả sử như vậy. Cứ đưa ra một danh sách, đủ hay chưa cũng được, lá thư dẫn ta đến một số nguyên tố nằm ngoài danh sách. Chỉ có điều lá thư không nói ngay đó là số nào. Muốn biết, phải tách một số lớn thành thừa số, và đến truyện 9.7 ta sẽ mừng là việc ấy khó.
 
 ## Con đường đã đi
 
@@ -104,12 +104,12 @@ Nhiều người kể chứng minh này theo lối khác: giả sử danh sách 
 | Nhân tem cả cuốn với nhau,
 |     Con nào cũng khớp, trước sau vẫn vừa.
 | Cộng thêm số một, thử chưa?
-|     Con nào cũng hóa ra thừa một ngay.
+|     Chia đâu cũng thấy còn thừa một đây.
 |
-| Ắt còn tem lạ đâu đây,
-|     Dán vào, nhân lại, cuốn này thiếu thêm.
+| Ắt còn thiếu một con này,
+|     Dán vào, nhân lại, cuốn dày thiếu thêm.
 | Dẫu cho dán suốt ngày đêm,
-|     Dẫu dày vẫn thiếu con tem chưa vào.
+|     Vẫn còn thiếu một con tem ở ngoài.
 :::
 
 Bà trưởng bưu điện gỡ tấm biển "Đủ cả" trên tủ tem xuống, đem treo vào hũ mứt. Rồi bà hơ một chiếc phong bì trên hơi nước của ấm trà để gỡ tem dùng lại, và các con tem lần lượt rơi vào chậu. Nhìn tem thì biết ngay số nhà. Nhưng nếu chỉ thấy số nhà, có chắc biết được trên thư đã dán những con tem nào không?
@@ -120,6 +120,8 @@ Bà trưởng bưu điện gỡ tấm biển "Đủ cả" trên tủ tem xuống
 >
 > **Chứng minh.** Đặt $N=p_1\cdot p_2\cdots p_k+1$. Khi đó $N\ge2$, nên có một số nguyên tố $q$ chia hết $N$. Nếu $q$ có trong danh sách thì $q$ cũng chia hết tích $N-1$. Khi ấy $q$ chia hết hiệu $N-(N-1)=1$, mà không số nguyên tố nào chia hết 1. Vậy $q$ không có trong danh sách.
 
+Chữ "nếu" trong chứng minh này không giả sử rằng danh sách đã đủ. Số nguyên tố $q$ đã được tìm ra rồi, ta chỉ hỏi số ấy có thể nằm ở đâu.
+
 Các số nhỏ viết ở chân, như trong $p_1$ và $p_2$, chỉ để đánh số các số nguyên tố của danh sách: số thứ nhất, số thứ nhì, cho đến số cuối cùng mang chỉ số $k$. Dấu ba chấm thay cho những số ở giữa. Danh sách cũng có thể trống. Khi ấy tích được coi là 1, và $N=2$ dẫn đến số nguyên tố 2.
 
 Chứng minh dùng một sự thật của Chương 7: số tự nhiên nào từ 2 trở lên cũng có ước nguyên tố. Chứng minh không hề nói $N$ là số nguyên tố, và cũng không thể nói thế, vì $30\,031=59\cdot509$.
@@ -128,11 +130,11 @@ Chứng minh dùng một sự thật của Chương 7: số tự nhiên nào t�
 
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| Tích cộng 1 | Nhà số 31 gần quá, các tem 2, 3 và 5 chưa với tới | Một số không chia hết cho số nguyên tố nào trong danh sách |
-| Mỗi danh sách, một số nguyên tố mới | Lá thư gửi cuốn album đóng kín | Không danh sách hữu hạn nào đủ cả |
+| Tích cộng 1 | Nhà số 31 ngay sau nhà số 30, và 2, 3, 5 đều chưa bước tới | Một số không chia hết cho số nguyên tố nào trong danh sách |
+| Mỗi danh sách, một số nguyên tố mới | Lá thư gửi cuốn album đóng kín | Không danh sách hữu hạn nào là đầy đủ |
 | Tích cộng 1 có thể là hợp số | Nhà số 30 031 cần tem 59 và tem 509 | Đừng khẳng định nhiều hơn điều đã chứng minh |
 | Số nguyên tố mới có thể nhỏ | Album 2, 7 thiếu 3 và 5 | "Mới" chỉ có nghĩa là "chưa có trong danh sách" |
-| Vô hạn | Cuốn album không có trang cuối | Một câu nói về mọi danh sách hữu hạn |
+| Vô hạn | Cuốn album không có trang cuối | Một câu nói về mọi danh sách hữu hạn, và không phải là một con số |
 
 ## Thử nghĩ xem
 

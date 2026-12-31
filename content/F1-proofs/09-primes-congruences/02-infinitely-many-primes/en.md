@@ -27,11 +27,11 @@ There is house 7, but it was found by looking. Alice wanted a way to find such a
 | 3 | 10 times | 1 |
 | 5 | 6 times | 1 |
 
-It could not be otherwise. After 30 the next multiple of 2 is 32, the next multiple of 3 is 33, and the next multiple of 5 is 35. House 31 is too near. No stamp of the album goes into 31, and so 31 cannot be a product of such stamps, whether one uses three of them or three hundred.
+It could not be otherwise. After 30 the next multiple of 2 is 32, the next multiple of 3 is 33, and the next multiple of 5 is 35. House 31 comes before all three. No stamp of the album goes into 31, and so 31 cannot be a product of such stamps, whether one uses three of them or three hundred.
 
 ![Figure 2. At 30 all three rows of steps meet. One house further, none of them has arrived.](figs/02-en.svg)
 
-But 31 has stamps, since each number from 2 up has a recipe of primes. So a prime is missing in the album. Here it is 31 itself.
+But 31 has stamps, since each number from 2 up is a product of primes. (The post office calls these primes the recipe of the number, like the list of what goes into a soup. The recipe of 12 is 2, 2, 3.) So a prime is missing in the album. Here it is 31 itself.
 
 ## Oliver sees a machine
 
@@ -50,9 +50,9 @@ Alice asked for one more turn of the handle. The album 2, 3, 5, 7, 11 and 13 giv
 
 ![Figure 3. The house 30031 needs two stamps, 59 and 509. Neither of them is in the album with six pages.](figs/03-en.svg)
 
-Oliver's machine was broken. But look at the two stamps. Both 59 and 509 are primes (for 509 one tries up to 19, and all fail), and neither is in the album. They could not be in it, because the stamps of the album leave 1. So the letter does its work all the same. It does not say "I am a new prime". It says "I need a prime that you do not have".
+Oliver's machine was broken. But look at the two stamps. Both 59 and 509 are primes (for 509 one tries the primes up to 19, since $23\cdot23=529$ is too large, and all fail), and neither is in the album. They could not be in it, because the stamps of the album leave 1. So the letter does its work all the same: it leads to primes that the album does not have.
 
-And the missing one need not be larger than the others. An album with only 2 and 7 gives $2\cdot7+1=15$, and this needs the stamps 3 and 5. The letter found a hole in the middle.
+And the missing one need not be larger than the others. An album with only 2 and 7 gives $2\cdot7+1=15$, and this needs the stamps 3 and 5. Both lie between the 2 and the 7.
 
 ## The letter to a house without a number
 
@@ -70,7 +70,7 @@ At noon the front of the envelope was full. She turned it over. In the afternoon
 | She multiplied by twenty-three
 |     And filled the envelope.
 | She wrote across the cloth for tea,
-|     Her cuff, and then the soap.
+|     And up the curtain rope.
 |
 | By eighty-nine she reached the wall,
 |     And still it would not end.
@@ -85,7 +85,7 @@ At noon the front of the envelope was full. She turned it over. In the afternoon
 
 ![Figure 4. The album is shut, and the letter is written all the same. The address speaks of the album without knowing it.](figs/04-en.svg)
 
-Meanwhile Alice drank her tea. She did not need the number. Whatever stamps are in the album, each of them goes into their product. So for each of them the next house is too near, by one, and leaves remainder 1. (No prime is 1, so a remainder of 1 is a real remainder for each stamp.) The house has a number of at least 2, so it has a recipe of primes. None of these primes is in the album.
+Meanwhile Alice drank her tea. She did not need the number. Whatever stamps are in the album, each of them goes into their product. The next house is only one further, so for each of them it leaves remainder 1. (No prime is 1, so a remainder of 1 is a real remainder for each stamp.) The house has a number of at least 2, so it has a recipe of primes. None of these primes is in the album.
 
 There is no such house, said the postmistress, not in the whole kingdom. That may be. But there is such a number, and it was the number that they had asked about.
 
@@ -95,9 +95,9 @@ Then the letter could be used again. The words on the envelope would be the same
 
 ![Figure 5. After each new page the same letter asks for one more stamp.](figs/05-en.svg)
 
-This can be said of each album that has a last page. Where does the last page come in? Without it the multiplying would never be finished, and there would be no product to which one could add one. So the letter proves this and no more: whoever writes down finitely many primes, few or many, has left one out. For this one says that there are **infinitely many** primes. This is not a number that somebody has counted. It says that no finite list is complete.
+This can be said of each album that has a last page. Where does the last page come in? Without it the multiplying would never be finished, and there would be no product to which one could add one. So the letter proves this and no more: whoever writes down finitely many primes, few or many, has left one out. In short, there are **infinitely many** primes. This means that no finite list is complete.
 
-Many people tell the proof in another way: suppose that the list is complete, and then a contradiction appears. That is allowed. But Alice's letter needs no such supposing. Give it a list, and it leads to a prime that is not on the list. It only does not tell at once which prime that is. For this one must take a large number apart, and in tale 9.7 we shall be glad that this is hard.
+Many people tell the proof in another way: suppose that the list is complete, and then a contradiction appears. That is allowed. But Alice's letter need not suppose that. Give it a list, complete or not, and it leads to a prime that is not on the list. It only does not tell at once which prime that is. For this one must take a large number apart, and in tale 9.7 we shall be glad that this is hard.
 
 ## The road so far
 
@@ -108,8 +108,8 @@ Many people tell the proof in another way: suppose that the list is complete, an
 
 | Take every prime your book can show
 | And multiply them in a row.
-| Each of them goes in evenly.
-| Now add a one, and you will see
+| Each prime goes in and comes out clean.
+| Now add a one. What does it mean?
 |
 | That each is left with one to spare.
 | Some prime goes in. It is not there.
@@ -125,6 +125,8 @@ The postmistress took down the sign "Complete" from her cupboard and hung it on 
 >
 > **Proof.** Let $N=p_1\cdot p_2\cdots p_k+1$. Then $N\ge2$, so some prime $q$ divides $N$. If $q$ were on the list, $q$ would divide the product $N-1$ too. Then $q$ would divide the difference $N-(N-1)=1$, and no prime does that. So $q$ is not on the list.
 
+The word "if" in this proof does not suppose that the list is complete. The prime $q$ has been found already, and one only asks where it can be.
+
 The small numbers below, as in $p_1$ and $p_2$, only count the primes of the list: the first, the second, up to the last, which is number $k$. The dots stand for the ones between. The list may even be empty. Then the product counts as 1, and $N=2$ leads to the prime 2.
 
 The proof uses one fact from Chapter 7, that each number from 2 up has a prime divisor. It does not use that $N$ is prime, and it could not, as $30031=59\cdot509$ shows.
@@ -133,7 +135,7 @@ The proof uses one fact from Chapter 7, that each number from 2 up has a prime d
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
-| Product plus one | House 31 is one step too near for 2, 3 and 5 | A number into which no prime of the list goes |
+| Product plus one | House 31 is one step after 30, and 2, 3 and 5 are not there yet | A number into which no prime of the list goes |
 | A new prime for each list | The letter to the closed album | No finite list is complete |
 | The number need not be prime | 30031 needs the stamps 59 and 509 | Do not claim more than the proof gives |
 | The new prime may be small | The album 2, 7 lacks 3 and 5 | "New" means only "not on the list" |
