@@ -1,102 +1,57 @@
 # Plan: Shadows in the Steam
 
-A2, Chapter 2, sections 2.1 to 2.6. This page is for writers. It tells the end.
+A2, Chapter 2, sections 2.1 to 2.6 and the workshop. This page is for writers. The place is the boiler gallery of the Dark Works. The only guest is Gessolk, the stoker, who says a thing in two sentences. The first question comes from Chapter 1: one number says how large a space is, and what is left of it if we agree not to see one of its directions? The question of the whole chapter is: which differences do we agree not to see?
 
-| Line | Answer |
-| --- | --- |
-| Trouble | The boiler has blown off, and the gallery is full of steam. The valve is on the far side. An order for the valve can go through the steam only as a shadow, and many different pins throw the same shadow |
-| Clock | The boiler must cool slowly for three days, until noon on Tuesday. Too little at the valve, and it blows again. Too much, and it cracks, and there is no steam until the summer |
-| Mystery | Who is the giant that waves on the steam? And why did the boiler blow at all? |
-| Low point | The end of 2.4. The steam is too thin for a shadow and too hot for a person, and the last morning is still to come |
-| Rescue | 2.5. The rule over the valve says one thing about the last hour, and one thing that is known is one signal less |
-| Tool | Say first what you want to forget. Then ask what is left |
-| Door riddle | It is printed over 2.1. The answer is a slat, the line of all pins with the same shadow. 2.1 answers it |
-| Way out | They go through the gallery and meet the stoker, who is no giant. Number Eight makes one beat from each of two starts, and both end on the same eight numbers. Behind the machine is a wall with four hundred gauges |
+## The facts of the chapter
 
-## What one may forget
+- The floor of the gallery has a brass nail. A place is $(x,y)$: $x$ steps away from the blind and $y$ steps along it.
+- The lamp has a thick glass and sends all its light along $(2,1)$, towards the blind. The blind stands at $x=0$. Its slats are half a step apart, and slat $n$ gets the light of all places with $2y-x=n$.
+- In 2.1 and 2.2 the letter $W$ is the line of all multiples of $(2,1)$.
+- The buckets stand at $(1,1)$, $(3,2)$ and $(5,3)$, on slat 1. In 2.2 the second pair of walks is $(0,2)$ and $(4,4)$, on slat 4.
+- The days of the chapter: 2.1 is Monday, 2.2 is Tuesday, 2.3 is Wednesday, 2.4 is Thursday, 2.5 is Friday, 2.6 is Saturday, and the workshop is Sunday.
+- Number Eight stands in 2.6 only: one beat forgets two directions, and the images have the sizes 8, 6, 5, 4, 4.
 
-The two signallers do not agree on this, and both are wrong.
+## The knowledge list
 
-| Person | What they say | What is wrong |
-| --- | --- | --- |
-| Gerdisk | One may forget nothing. Each hole of the table is another signal | Sixty holes throw twenty different shadows. Forty-one books say the same things again and again |
-| Gilmirk | One may forget what is small | Small things add up. A quarter turn in each hour is thirty turns after five days |
-| The light | One may forget what lies along the light, and nothing else. It does not matter how large it is | This is right, because two walks along the light are again a walk along the light |
-
-## The signal table
-
-The table is of iron and has sixty holes. A hole has two numbers. The first one counts to the right, from 0 to 9. The second one counts away from the steam, from 0 to 5. One pin as tall as a hand goes into a hole. The signal lamp has a lens and is screwed to the wall, so its light always comes from the same side. On its way to the steam the light goes two holes to the left for each row that it goes forward. The pin in $(x,y)$ throws its shadow on the mark $x-2y$.
-
-The marks hang on a chain in front of the steam, from −10 to 9, and one can read them from both sides. The mark is the number of turns for the valve. A minus means "close". The stoker answers through a pipe with as many knocks. For "close" a small hammer is used. For nought there is no knock, and one has to wait.
-
-## The chain
-
-| When | Tale | What happens | Then |
+| Section | Idea | Wrong belief | Scene |
 | --- | --- | --- | --- |
-| Saturday evening | 2.1 All on One Slat | The order is "four", and the pin stands on three. Oliver moves it two to the right and one back, and again there are three knocks, and again. Alice finds the slats | so the order can go out, but on the steam somebody huge lifts an arm |
-| Sunday, which does not exist below | 2.2 How to Add Two Shadows | Two orders come in one hour. Oliver and Alice take different holes, get different holes, and get the same slat. With the rule of Gilmirk it goes wrong, and Gilmirk tells what happened to the boiler | so one may add slats, but now the draught is wrong, and the box with the flaps has a jammed lever |
-| Sunday night | 2.3 What Comes Out Is What Was Not Forgotten | Three levers move two flaps. Gerdisk ties the settings into bundles, and Gilmirk writes down what comes out. Both get thirty-seven. Oliver bets that Number Eight forgets nothing | so the flaps are right, but in the morning the steam has split |
-| Monday | 2.4 Two Curtains | Two banks of steam lie one behind the other, and Gilmirk sits between them. Oliver thinks that nothing at all is left. The second curtain can only forget what the first one has left | so the orders go through until the evening, and then the steam is too thin |
-| Tuesday morning | 2.5 One Condition, One Direction Less | Four hours are left, and the steam can carry two signals. The recipe has three numbers. At noon the valve must stand on nought, and this is worth one number | so at noon there is no knock, and that is the right answer |
-| Tuesday evening | 2.6 A Row of Halls | They cross the gallery. The stoker is tiny and has kept the soup warm for three days. Four halls in a row have numbers on the doors, and one number is gone. Then Number Eight makes one beat from each of two starts | so the card has a second line, and behind the machine is a wall of gauges |
+| 2.1 | Things with the same shadow differ by an arrow of $W$, and $W$ is a subspace | One shadow means one thing | Three buckets in one line with the light |
+| 2.1 | The coset $v+W$ is all of $v+w$. Its name uses one point, and each point of it does | Three names are three lines | Oliver has three labels and finds one line |
+| 2.1 | $u+W=v+W$ exactly when $u-v$ is in $W$ | One must compare all points | One subtraction decides |
+| 2.1 | Two cosets are equal or have no common point, and each vector is in one | Lines of light can cross | The floor is ruled like a page |
+| 2.1 | The three rules of an equivalence relation are the three rules of a subspace | "Nearly the same" would do as well | Shadows at 0, 0.6 and 1.2 |
+| 2.1 | A coset is a subspace only if it is $W$ itself | Each line is a subspace | $(1,1)+(3,2)$ leaves the line |
+| 2.1 | The solutions of a system are a coset | Cosets are something new | Three sacks with the weight 3 together, $x^2+C$ |
+| 2.2 | Cosets are added and stretched by their representatives | A sum of lines depends on who adds | Two walks end at $(1,3)$ and $(7,6)$, both on slat 5 |
+| 2.2 | Well defined is a question, and some rules fail | Each rule for points is a rule for lines | The rule that exchanges the two numbers |
+| 2.2 | $V/W$ is the space whose vectors are the cosets. Its zero is $W$ | $V/W$ is $V$ without $W$ | Oliver brings a saw |
+| 2.2 | The quotient map $q$ is linear and onto, and its kernel is $W$ | $q$ picks one point of the line | From the floor to the blind |
+| 2.2 | New vectors that complete a basis of $W$ give a basis of $V/W$, so $\dim V/W=\dim V-\dim W$ in finite dimension | The size is divided | A tune of three notes |
+| 2.2 | A normal form gives each coset one name | A coset has a natural name without a choice | The tune begins with 0 |
+| 2.2 | On a clock the number of vectors is divided | The word quotient has no reason | 25 vectors in 5 cosets of 5 |
+| 2.3 | The loads with one result are one coset of the kernel | The dial can tell the loads apart | Three loads of coal, and the dial shows 3 |
+| 2.3 | A map gives a map on $V/W$ exactly when it is zero on $W$, and there is only one | Each gauge can read a line | $2x+2y$ can, $x$ cannot |
+| 2.3 | $V/\ker T\cong\operatorname{im}T$ | The machine does something new to each load | Forget, then rename |
+| 2.3 | Rank and nullity follow without a basis | They are a trick with pivots | $2-1=1$ |
+| 2.3 | $V/W$ is not a part of $V$. A complement is a copy, and it is chosen | The quotient lies in the floor | Both axes are copies |
+| 2.3 | The syndrome: forget the message and keep the mistake | One must know the message to find the mistake | Seven lamps, one of them wrong |
+| 2.4 | Two curtains one after the other are one curtain, if the first direction is among those that the second forgets | The order of forgetting leaves a trace | $(5,4,7)$, then $(4,7)$, then 7 |
+| 2.4 | The subspaces of $V/U$ are the subspaces of $V$ that contain $U$ | After forgetting, nothing is known of the planes | A book, seen along its spine |
+| 2.4 | $U/(U\cap W)\cong(U+W)/W$ | $W$ must lie in $U$ if one wants to divide by it | A ramp and the layers of steam |
+| 2.4 | All of these are one method: a map, its kernel, its image | Three theorems must be learned by heart | The table of the three |
+| 2.5 | Codimension is the size of what is missing, $\dim V/W$ | Endless minus endless is a number | Oliver counts shelves |
+| 2.5 | It counts independent conditions | Each lock costs one | A fourth lock that costs nothing |
+| 2.5 | Subspaces of codimension $k$ are the kernels of maps onto $F^k$ | A subspace is given only by what is in it | Three readings |
+| 2.5 | The remainder is the name of a coset of $F[x]/(m)$, and it has as many numbers as the degree of $m$ | Division with remainder is only for sums | $x^3$ and $6x^2-11x+6$ |
+| 2.5 | $\mathbb R[x]/(x^2+1)$ is a copy of the complex numbers | $i$ must be believed | $x^2$ and $-1$ have one shadow |
+| 2.5 | Codimension adds along a chain, and it can be infinite | Locks work only together | One lock after the other, the even recipes |
+| 2.6 | Exact: what the next map forgets is what the last one brought | Exact means correct | Nothing arrives in the last hall |
+| 2.6 | A 0 at the start makes the first map injective, a 0 at the end makes the last one surjective | The two empty rooms are decoration | Two empty rooms |
+| 2.6 | A short exact sequence is a subspace and its quotient, so $\dim V=\dim U+\dim W$ | The middle hall is known without its size | Halls with 2, 5 and 3 |
+| 2.6 | It splits, and the way back is a choice | There is one right way back | $(5,2)$ in two ways |
+| 2.6 | Clocks where one only adds need not split | Splitting comes free everywhere | The clock with four hours |
+| 2.6 | In a longer exact row the sizes with changing signs add up to 0 | Only three halls can be counted | Halls with 1, 3, 4 and 2 |
 
-## Who finds what
+## The workshop
 
-| Tale | Who finds the idea | Who is wrong |
-| --- | --- | --- |
-| 2.1 | Alice | Oliver, who counts holes. He washes up for a week |
-| 2.2 | Oliver says why it must be so | Gilmirk, for five days |
-| 2.3 | Alice for the lever, Gerdisk and Gilmirk for the number, without wanting to | Oliver, with the bet about Number Eight. He pays in 2.6 |
-| 2.4 | Alice | Oliver, who lets a thing be forgotten twice |
-| 2.5 | Oliver finds the third number | Oliver, one hour earlier, with "endless less one" |
-| 2.6 | Oliver for the door, Alice for the two directions | Everybody, about the giant |
-
-## The line of the record card
-
-Alice writes it in the last scene of 2.6, word for word:
-
-"One beat forgets two directions. Six are left."
-
-The bet is made in 2.3 and settled in 2.6, because the hall of Number Eight can be reached only through the gallery.
-
-## The sign
-
-The volume plan has no sign for this chapter. The calendar in the gallery hangs behind the steam and is seen once, in 2.6. It shows November, and nobody speaks of it.
-
-## Things that must agree
-
-- Holes on the slat 3: (3,0), (5,1), (7,2), (9,3). On the slat 4: (4,0), (6,1), (8,2). On the slat 2: (2,0), (4,1), (6,2), (8,3). On the slat 0: (0,0), (2,1), (4,2), (6,3), (8,4). Sixty holes and twenty slats.
-- The boiler blew because Gilmirk left out a quarter turn in each hour for five days: 120 hours, 30 turns.
-- The box of the draught: the first flap shows lever one and lever two together, and the second flap shows lever two and lever three together. Each lever goes from 0 to 3. There are 64 settings and 37 results. What it forgets is one up, one down, one up.
-- Monday: the ring sits on a needle in the hole $(x,y)$ on the notch $z$, from 0 to 3. On the net of the first curtain its shadow is at $(x-2y,z)$. Gilmirk puts his pin into the same hole of a second table, and through both curtains it is $x-2y-2z$. Three directions, then two, then one. The net is made of the string of 2.3.
-- Tuesday: the hours are 0, 1, 2 and 3, from nine to noon. The recipe is $6+t-t^2$, and the valve goes 6, 6, 4, 0. The two signals are 6 and 1.
-- The wall beside the iron door is a window. The stoker reads the chain through it. Her lamp hangs one step behind her and seven steps from the steam, so her shadow is seven times as large. The old way to Number Eight begins halfway down the gallery, and since Saturday a pipe lies across it.
-- The halls have 2, 5, 4 and 1 on their doors. What goes from hall to hall is 2, then 3, then 1.
-- Alice reads the plate of Number Eight under the cover and finds two directions that it forgets. The tale prints no number of the plate and no number of a dial. Chapter 4 chooses the plate.
-- Number Eight makes one beat, then the brake goes on. It never makes two beats in a row in this chapter.
-- Nobody in the chapter says "quotient" before the professor does it in 2.2.
-
-## New people
-
-| Person | Who |
-| --- | --- |
-| Gerdisk | The first signaller. Thin, with ink on the chin. Writes a log with each hole of each signal, and is at book forty-one. Has never thrown away a piece of string and can say which one is which |
-| Gilmirk | The second signaller. Round, sleepy and friendly. Writes nothing down and says "near enough" |
-| Gessolk | The stoker on the far side. About eighty, smaller than Alice, with a tall hat. Has stood at the valve for forty years, and the name comes from *sol*, to stand still. On the steam she is a giant, because she stands close to her lamp. The reader learns the name and all this only in 2.6 |
-
-A search of the web on 2026-12-29 found no person of a story with one of these names. "Gilmirk" is the user name of a private person on two sites.
-
-## Cards
-
-| Tale | Subjects |
-| --- | --- |
-| 2.1 | The giant on the Brocken; the word "coset" |
-| 2.2 | The index of the exchange in Vancouver, which lost half of itself by cutting off digits; the word "quotient" |
-| 2.3 | Otto Hölder, who said that his idea was neither new nor difficult; metamers, which are different light that the eye sees as one colour |
-| 2.4 | The Phantasmagoria of Robertson, with ghosts on smoke; the first digits of a postal code |
-| 2.5 | Adi Shamir and the shared secret; the triple point of water |
-| 2.6 | Witold Hurewicz; a free book to read on |
-
-## The verse for the long song
-
-Each writer of a chapter gives one verse to the song of the volume. The one of this chapter stands in 2.6. It is about two starts that end as one.
+A play in which the reader decides which rules work for lines of light. Rice on squared paper. The trick with seven coins. Nine puzzles, the notebook of the chapter, one poem, and the question of Chapter 3.

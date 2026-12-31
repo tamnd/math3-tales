@@ -1,232 +1,161 @@
 ---
 title: Chung một nan mành
+form: 2
+quote: "Xô: một cái. Ai đếm ra ba là đã đứng trong hơi nước quá lâu."
+by: "Sổ kê đồ nghề của người đốt lò, thứ hai"
 ---
 
-::: riddle
-| Chọn kim nào cũng là ta,
-| gọi tên một chiếc là ra cả hàng.
-| Hàng bên kề sát chẳng sang,
-| bóng ai nấy ở một làng riêng thôi.
+Bà Gessolk, người đốt lò, vừa mất hai cái xô đựng than, mà mất ngay sau lưng cái thứ ba.
 
-*Chương 2. Bóng in trên hơi nước*
+Gian lò hơi của Xưởng Tối nằm sâu dưới Thung Lũng Động Cơ. Hơi nước ở đây dày đến mức chẳng ai nhìn thẳng vào một vật nào. Cuối gian có ngọn đèn chụp kính dày, rọi hết ánh sáng về một hướng dọc theo sàn. Đầu gian bên này treo một tấm mành, mỗi nan có đánh số. Bà Gessolk ngồi sau mành, tay cầm cái muôi, nhìn bóng mà biết đồ. Sáng thứ hai hôm ấy bà thấy một cái bóng trên nan số 1, và bà ghi vào sổ: một cái xô.
+
+Nhưng chính tay Oliver đã đặt ba cái xô xuống đó. Cậu đi vào làn hơi, sờ từng cái, đếm to thành tiếng. Rồi cậu quay ra sau mành đếm lại, và chỉ đếm được một.
+
+Ba vật trên sàn sao lại thành một vật trên mành? Tấm mành đã bỏ qua cái gì?
+
+## Nhìn sàn nhà từ trên xuống
+
+Trên sàn có đóng một chiếc đinh đồng. Từ chiếc đinh, ta đếm bước: trước hết là $x$ bước ra xa tấm mành, sau đó là $y$ bước đi dọc theo mành. Ba cái xô đặt ở $(1,1)$, $(3,2)$ và $(5,3)$. Ánh sáng đi từ phía bên kia lại. Cứ tiến $2$ bước về phía mành thì nó lệch sang bên $1$ bước.
+
+![Hình 1. Sàn gian lò nhìn từ trên xuống. Mỗi số ở mép trái là một nan mành. Vệt sáng đi qua ba cái xô kết thúc ở nan 1.](figs/01-vi.svg)
+
+Ta đi theo ánh sáng từ cái xô ở $(5,3)$. Hai bước về phía mành, một bước sang bên, thế là tới $(3,2)$, đúng chỗ cái xô thứ hai. Lại hai bước và một bước nữa, tới $(1,1)$, chỗ cái xô cuối cùng. Từ đây đến mành chỉ còn một bước, nên ánh sáng lệch thêm nửa bước và chạm mành ở độ cao $\frac12$. Các nan cách nhau nửa bước, vậy đó là nan 1.
+
+Chỗ nào trên sàn cũng tính được như vậy, và có một cách viết ngắn gọn. Muốn tới mành, ánh sáng phải đi $x$ bước, dọc đường nó mất $\frac x2$ bước độ cao. Nó chạm mành ở độ cao $y-\frac x2$. Mỗi bước có hai nan, nên đó là nan mang số $2y-x$.
+
+| Vật | Chỗ đứng | $2y-x$ | Nan |
+|---|---|---:|---:|
+| Xô thứ nhất | $(1,1)$ | $2-1$ | 1 |
+| Xô thứ hai | $(3,2)$ | $4-3$ | 1 |
+| Xô thứ ba | $(5,3)$ | $6-5$ | 1 |
+| Con mèo Euclid | $(2,2)$ | $4-2$ | 2 |
+| Cái ghế đẩu | $(0,2)$ | $4-0$ | 4 |
+| Chiếc đinh đồng | $(0,0)$ | $0-0$ | 0 |
+
+Giữa hai nan, ta hình dung còn những nan khác, mảnh bao nhiêu tùy ý, để chỗ nào trên sàn cũng có nan của mình. Sàn nhà thì cứ coi như rộng mãi, cần đến đâu có đến đó.
+
+## Ta thỏa thuận không nhìn thấy những khác biệt nào?
+
+Bà Gessolk nhờ cô bé Alice tìm xem ba cái xô có gì chung. Alice không nhìn mấy cái xô. Cô nhìn quãng đường từ cái nọ sang cái kia:
+
+$$(3,2)-(1,1)=(2,1),\qquad(5,3)-(1,1)=(4,2)$$
+
+Hiệu thứ hai gấp đôi hiệu thứ nhất, và cả hai đều nằm dọc theo ánh sáng. Dời một cái xô đi $(2,1)$, hoặc đi một bội bất kỳ của $(2,1)$, thì bóng vẫn ở yên chỗ cũ. Nhìn vào con số $2y-x$ là hiểu: $y$ tăng $1$ thì được thêm $2$, còn $x$ tăng $2$ thì lại mất đúng $2$ ấy.
+
+Chiều ngược lại cũng đúng. Giả sử hai chỗ có chung một nan, và từ chỗ này sang chỗ kia phải đi $(a,b)$. Khi đó $2b-a=0$, tức $a=2b$, nên quãng đường ấy là $(2b,b)=b\,(2,1)$. Như thế, tấm mành bỏ qua đúng những bội của $(2,1)$, ngoài ra không bỏ qua khác biệt nào khác. Ta đặt tên cho chúng:
+
+$$W=\{t\,(2,1): t\in\mathbb R\}$$
+
+$W$ chính là vệt sáng đi qua chiếc đinh. Đó là một không gian con, như trong Chương 4 của cuốn sách đầu tiên: có chứa $(0,0)$, và cộng hay co giãn bên trong thì không bao giờ ra ngoài.
+
+Có thể coi tấm mành là một lời thỏa thuận. Ai đã ngồi sau mành thì đồng ý không nhìn thấy những khác biệt thuộc $W$. Mọi khác biệt còn lại vẫn nguyên đó. Con mèo chỉ cách cái xô thứ nhất một bước theo mỗi chiều, nhưng $(1,1)$ không phải là bội của $(2,1)$, cho nên mèo có cái bóng riêng.
+
+## Ba tấm nhãn, một đường thẳng
+
+Oliver muốn lấy phấn ra cho rõ trắng đen. Cậu vẽ lên sàn đường thẳng gồm mọi chỗ bị cái xô ở $(1,1)$ che khuất hoặc che khuất cái xô ấy. Muốn có đường này thì xuất phát từ $(1,1)$ rồi cộng thêm lần lượt mọi thứ trong $W$:
+
+$$(1,1)+W=\{(1,1)+t\,(2,1): t\in\mathbb R\}$$
+
+Với $t=-1$ ta được $(-1,0)$, với $t=\frac12$ được $(2,\frac32)$, với $t=1$ được $(3,2)$. Một tập hợp như thế gọi là một **lớp kề** của $W$. Ta đọc là "một, một cộng $W$", và ý muốn nói cả đường thẳng, không phải một điểm.
+
+Rồi cậu viết nhãn thứ hai cho cái xô thứ hai, $(3,2)+W$, và nhãn thứ ba cho cái thứ ba, $(5,3)+W$. Tay cầm hai tấm nhãn, cậu đi tới đi lui tìm hai đường thẳng ứng với chúng. Nhưng từ $(3,2)$, lấy $t=-1$ thì về $(1,1)$, lấy $t=1$ thì tới $(5,3)$, đi tiếp nữa cũng chỉ gặp lại những chỗ lúc nãy. Trên sàn có một đường thẳng, và cuối cùng cả ba tấm nhãn đều nằm trên đó.
+
+![Hình 2. Một đường thẳng mang ba cái tên. Hai mũi tên là hai hiệu, và cả hai đều nằm dọc theo ánh sáng.](figs/02-vi.svg)
+
+Điểm được ghi trong tên gọi là **phần tử đại diện**. Nó thay mặt cho cả đường thẳng, và điểm nào khác trên đường ấy cũng làm được việc này. Khi nào hai cái tên chỉ cùng một đường? Không cần so từng điểm, chỉ cần một phép trừ: $u+W$ và $v+W$ là cùng một lớp kề khi và chỉ khi $u-v$ thuộc $W$.
+
+::: {.verse}
+**Một cái bóng**
+
+| Ba xô đứng giữa làn hơi,
+| Nhìn lên mành chỉ bóng rơi một hình.
+| Đẩy theo ánh sáng: lặng thinh,
+| Bóng kia vẫn đậu nan mình, chẳng đi.
+| Đẩy ngang nửa bước: tức thì
+| Bóng sang nan khác, còn gì giống xưa.
 :::
 
-::: sofar
-**Chuyện đã qua.** Nhà kho của Xưởng Tối đã ngăn nắp, và đầu mỗi cái giá đều có một con số. Alice giữ một tấm thẻ ghi hai câu về Số Tám, cỗ máy tám mặt số sẽ bị đem bán sắt vụn vào cuối tháng Hai. Hôm thứ Bảy người ta rót dầu vào đèn. Rồi ở gian hầm bên cạnh có cái gì đó phụt lên như một ấm nước to khủng khiếp.
-:::
+## Không kẽ hở, không cắt nhau
 
-Chẳng có gì để nhìn cả, mà cái chẳng có gì ấy thì nhiều vô kể.
+Hai vệt sáng khác nhau có thể đi qua chung một điểm không? Giả sử $p$ nằm trên $u+W$ và cũng nằm trên $v+W$. Khi đó $p=u+w$ và $p=v+w'$, với $w$ và $w'$ thuộc $W$. Vậy $u+w=v+w'$, suy ra $u-v=w'-w$. Hiệu này lại thuộc $W$, nên theo phép thử ở trên, hai lớp kề là một. Nói cách khác, hai lớp kề hoặc trùng nhau, hoặc không có điểm chung.
 
-Gian hầm nồi hơi dài một trăm hai mươi bước. Tối thứ Bảy này người ta thấy được đúng hai bước. Sau đó là hơi nước. Nó đứng kín từ tường này sang tường kia, từ sàn lên đến vòm, trắng xóa và im phăng phắc, như tấm ga giường ai phơi lên rồi quên mất.
+Cũng không điểm nào bị bỏ sót, vì mỗi $v$ đều nằm trên lớp kề $v+W$ của chính nó: cứ lấy $w=0$. Cả sàn nhà được kẻ dòng như một trang vở tập viết. Mỗi chỗ nằm trên đúng một dòng, và mỗi dòng có nan của mình.
 
-"Bà ấy xả hơi rồi," Dunmirra nói. Bà ấy đây là cái nồi hơi. Bà đốc công phải khom người dưới vòm cuốn, hai mắt nhắm lại, vì bà đang nghe. "Van ở đầu bên kia. Phải để nguội trong ba ngày, đến trưa thứ Ba, mỗi lúc một tí. Van mở ít quá thì nồi lại phụt. Mở nhiều quá thì nồi nứt. Mà nứt là đến mùa hè mới có hơi."
+![Hình 3. Sàn nhà được kẻ bằng các lớp kề. Đường đậm đi qua chiếc đinh, và đó chính là W.](figs/03-vi.svg)
 
-"Thế ai vặn van ạ?" Alice hỏi.
+Ai đã đọc cuốn sách về tập hợp thì biết tên chung của chuyện này. Một quan hệ như "có chung bóng với" là quan hệ tương đương nếu nó giữ ba quy tắc, và khi ấy nó chia tất cả thành những lớp không chồng lên nhau. Ở đây các lớp là các lớp kề, và mỗi quy tắc có được là nhờ một tính chất của $W$:
 
-"Thợ lò. Ở đằng kia."
+| Điều ta chờ đợi ở "chung bóng" | Hiệu | $W$ phải làm được gì |
+|---|---|---|
+| $u$ chung bóng với chính nó | $u-u=0$ | chứa $0$ |
+| $u$ chung bóng với $v$ thì $v$ chung bóng với $u$ | $v-u=-(u-v)$ | chứa vector đối |
+| $u$ đi với $v$, $v$ đi với $p$ thì $u$ đi với $p$ | $u-p=(u-v)+(v-p)$ | chứa tổng |
 
-"Vậy thì mình gọi sang, bảo phải vặn bao nhiêu."
+Oliver đề nghị một tấm mành dễ tính hơn. Theo cậu, hai cái bóng cách nhau chưa tới một nan thì cứ coi là một. Alice vẽ ba cái bóng, ở $0$, ở $0{,}6$ và ở $1{,}2$. Theo luật của Oliver, bóng đầu giống bóng giữa, bóng giữa giống bóng cuối. Nhưng từ bóng đầu tới bóng cuối là $1{,}2$, nên hai bóng này lại khác nhau. Quy tắc thứ ba hỏng, và chẳng ai nói được nhóm này hết ở đâu, nhóm kia bắt đầu từ đâu.
 
-"Gọi đi," Dunmirra nói.
+![Hình 4. Quan hệ "gần giống" không truyền tiếp được. Hai bóng cạnh nhau thì đủ gần, còn hai bóng ở hai đầu thì không.](figs/04-vi.svg)
 
-Oliver gọi. Hơi nước nuốt sạch, không trả lại tiếng nào. Từ rất xa vọng về một tiếng gầm, mà thật ra nó vẫn ở đó từ nãy đến giờ.
+## Bạn đã gặp chúng rồi
 
-"Đứng cạnh van thì chỉ nghe thấy van," Dunmirra nói. "Có một cái ống. Thợ lò gõ vào ống thì bên này nghe được. Bên này gõ thì vô ích. Nên chúng tôi dùng đèn."
+Còn một cái bẫy. Vệt sáng trông giống không gian con, nhưng nói chung thì không phải. Ta cộng hai điểm của nó, $(1,1)+(3,2)=(4,3)$, rồi xem nan: $6-4=2$. Tổng đã ra khỏi đường thẳng, còn vector $0$ thì chưa bao giờ nằm trên đó. Trong tất cả các lớp kề, chỉ riêng $W$ là không gian con. Những lớp kề khác là không gian con bị đẩy sang một bên, và chúng có tên là **không gian con afin**.
 
-## Cái bàn sáu mươi lỗ
+Đường thẳng của chúng ta cũng là tập hợp mọi nghiệm của phương trình $2y-x=1$. Ở Chương 6 của cuốn sách đầu tiên, mọi nghiệm của một hệ tuyến tính là một nghiệm cộng với tất cả những gì bị ma trận đưa về vector $0$. Đó đã là một lớp kề, lúc ấy chỉ thiếu cái tên.
 
-Ngọn đèn hiệu bắt vít vào tường, ở tít trên cao bên phải. Thấu kính của nó to bằng cái đĩa, nên ánh sáng không loe ra mà đi xuống thành một chùm thẳng, chênh chếch. Trong chùm sáng ấy, sát ngay hơi nước, có một cái bàn sắt. Mặt bàn có sáu mươi lỗ, mười lỗ hàng ngang và sáu hàng lùi dần ra sau. Một lỗ cắm cây kim sắt cao bằng bàn tay. Cây kim có bóng. Cái bóng rơi lên hơi nước, xám và rõ nét, đúng chỗ có một sợi xích treo những con số. Đứng bên này đọc được, và theo lời Dunmirra thì đứng bên kia cũng đọc được.
+Trong một căn phòng cần ba số cũng vậy. Ba bao than nặng $x$, $y$ và $z$ tạ, cả thảy là $3$ tạ. Một nghiệm là $(1,1,1)$, một nghiệm khác là $(3,0,0)$. Hiệu của chúng là $(2,-1,-1)$, có tổng các số bằng $0$. Lần này $W$ là mặt phẳng gồm mọi bộ số có tổng bằng $0$. Các lớp kề của nó cũng là mặt phẳng, tấm nọ sau tấm kia như những tờ giấy trong một xấp, mỗi tổng khối lượng có một tờ.
 
-Có hai người đàn ông đứng bên bàn, và họ không nhìn nhau.
+![Hình 5. Ba lớp kề trong phòng: những bộ số có tổng bằng 1, 2 và 3. Hình chỉ vẽ góc nằm giữa các trục. Các mặt phẳng còn kéo ra mọi phía và không bao giờ gặp nhau.](figs/05-vi.svg)
 
-"Lỗ năm, một," người gầy nói và ghi vào sổ. Trên cằm ông có vết mực. "Bóng ở số ba. Sáu giờ mười bảy phút. Gerdisk, tín hiệu viên thứ nhất. Đây là quyển bốn mươi mốt."
+Lại có lớp kề chẳng đứng ở chỗ nào cả. Những hàm số có độ dốc $2x$ là $x^2$, $x^2+3$, $x^2-7$ và nhiều nữa. Ở trường người ta viết $x^2+C$. Cái mà ta thỏa thuận không nhìn thấy ở đây là hằng số.
 
-"Ba hay tầm tầm đấy," người tròn trịa đang dựa vào tường nói. "Gilmirk. Cũng tín hiệu viên thứ nhất."
+| Ở đâu | Thứ ta không nhìn thấy: $W$ | Một lớp kề |
+|---|---|---|
+| Sàn nhà | các bội của $(2,1)$ | đường thẳng của ba cái xô |
+| Ba bao than | những bộ số có tổng bằng $0$ | mọi bộ số có tổng bằng $3$ |
+| Hàm số có độ dốc | các hằng số | $x^2+C$ |
 
-"Số ba nghĩa là gì ạ?" Oliver hỏi.
+## Con đường đã đi
 
-"Vặn van ba vòng. Mở," Gerdisk nói. "Có dấu trừ là đóng."
+![Hình 6. Từ ba cái xô đến sàn nhà kẻ dòng.](figs/06-vi.svg)
 
-*Coong*, cái ống trên tường kêu. *Coong. Coong.*
+Chiều tối bà Gessolk sửa lại sổ. Một cái bóng, bà ghi, sau lưng nó là cả một đường thẳng. Đã nhiều năm rồi sổ kê đồ nghề của bà mới dài thêm ra.
 
-"Đã nhận," Gerdisk nói, và ông ghi cả điều đó vào sổ.
-
-![Hình 1. Bàn tín hiệu. Đèn chiếu từ bên phải, cây kim cắm ở lỗ (5; 1), và bóng của nó rơi lên số 3. Từ cả hai phía đều đọc được các con số.](figs/1-gallery.svg)
-
-## Bốn
-
-Sáu giờ rưỡi, lệnh tiếp theo theo ống nói từ buồng bơm chạy xuống. Lệnh là "bốn".
-
-"Tôi không dại gì mà quyết xem cắm kim vào đâu," Gilmirk nói. "Ông ấy ghi hết đấy."
-
-"Bốn mươi năm nay chưa có hai tín hiệu nào giống nhau," Gerdisk nói. "Trong một ngày tôi chưa cắm kim vào cùng một lỗ bao giờ. Không thế thì làm sao phân biệt được?"
-
-"Có sáu mươi lỗ," Oliver nói. "Vậy là có sáu mươi tín hiệu. Lỗ này là ba thì lỗ bên cạnh phải là số khác. Để cháu tìm số bốn cho." Cậu nhìn sang giáo sư, lúc ấy đang lau hơi nước trên kính. "Cháu cược một chầu rửa bát."
-
-"Rửa bao lâu?" giáo sư hỏi.
-
-"Một tuần ạ."
-
-Cậu rút cây kim ở lỗ $(5;1)$ ra. Nghĩa là năm lỗ sang phải và lùi một hàng khỏi hơi nước. Cậu không muốn làm nửa vời, nên cậu dời kim hai lỗ sang phải và lùi thêm một hàng, vào lỗ $(7;2)$. Ai nhìn cũng thấy đây là chỗ khác hẳn. Gerdisk ghi vào sổ, vẻ hài lòng.
-
-*Coong. Coong. Coong.*
-
-"Ba," Alice nói.
-
-"Thì đi tiếp." Oliver cắm kim vào $(9;3)$, lại hai lỗ sang phải và lùi một hàng. Giờ nó đứng gần sát mép bàn, và đèn rọi vào nó từ rất gần. Cái bóng trượt trên hơi nước, ngẫm nghĩ một lát, rồi dừng.
-
-*Coong. Coong. Coong.*
-
-"Bác ấy ngủ gật rồi," Oliver nói.
-
-"Bác ấy *nhìn* đấy," Alice nói. Cô không đứng bên bàn. Cô đứng trước màn hơi nước, chỗ có cái bóng. "Anh Oliver, không phải tại thợ lò đâu. Cái bóng có nhúc nhích gì đâu. Anh bê cây kim đi nửa cái bàn mà nó vẫn ở số ba."
-
-Oliver vòng qua bàn, nhìn sợi xích, quay lại, nhìn cây kim, rồi vòng qua lần nữa.
-
-"Không thể thế được," cậu nói. "Hai lỗ khác nhau hoàn toàn mà."
-
-## Ánh sáng làm gì trên đường đi
-
-Alice cúi xuống cho mắt ngang mặt bàn rồi nhìn dọc theo ánh sáng. Lúc này ngọn đèn ở sau lưng cô. Cô thấy cây kim ở $(9;3)$. Cô thấy lỗ $(7;2)$ và lỗ $(5;1)$, cái nọ sau lưng cái kia, y như người ta xếp hàng.
-
-"Chúng đứng thành một hàng," cô nói. "Ánh sáng đi xuống lối này, cứ tiến một hàng thì nó lệch sang trái hai lỗ. Nó qua chín, ba. Rồi qua bảy, hai. Rồi qua năm, một. Rồi qua ba, không, thế là đến hơi nước. Anh cắm kim vào chỗ nào trong hàng cũng thế thôi. Đằng nào ánh sáng cũng đi hết cả hàng."
-
-![Hình 2. Cái bàn nhìn từ trên xuống. Cả bốn lỗ trên vệt sáng đậm đều in bóng lên số 3. Oliver đã dời cây kim đi dọc theo ánh sáng.](figs/2-line.svg)
-
-"Vậy là anh đi cùng đường với ánh sáng," Oliver nói chậm rãi. "Những hai lần."
-
-"Mà chẳng đến đâu cả. Đối với cái bóng thì thế." Cô cầm cây kim cắm vào $(6;1)$, chỉ cách lỗ đầu tiên đúng một lỗ. Cái bóng nhảy sang bên.
-
-*Coong. Coong. Coong. Coong.*
-
-"Bốn!" Oliver nói. "Nhưng nó ở ngay *bên cạnh* mà. Có đi được mấy đâu."
-
-"Không mấy thật. Nhưng là đi ngang qua ánh sáng."
-
-Gerdisk đã ngừng viết. Ông giở quyển bốn mươi mốt lùi lại một trang, rồi một trang nữa.
-
-Cây kim cắm ở lỗ $(4;1)$. Thợ lò thấy số mấy? Hãy tìm ba lỗ khác cũng cho số ấy. Rồi thử tìm một lỗ nằm trên hai hàng cùng lúc. Bạn làm thử đi rồi hẵng đọc tiếp.
-
-::: {.play #slat-finder}
-![](figs/play-still.svg)
-
-**Tìm nan mành.** Bạn cắm kim vào các lỗ. Mỗi việc cho một con số, và bạn phải tìm mọi lỗ có bóng rơi lên số ấy. Ở việc thứ ba, cái đèn treo chỗ khác. Ở việc cuối, bạn được phép nói là không làm được. Làm trên giấy thì vẽ mười lỗ ngang, sáu hàng, rồi cứ hai lỗ sang phải, lùi một hàng mà đi.
-:::
-
-## Tấm mành
-
-"Hai," Oliver nói. "Bốn, bớt đi vì lùi một hàng, còn hai. Thế thì có hai, không. Có sáu, hai. Có tám, ba. Anh cứ đi lên đi xuống trong hàng là ra."
-
-Alice mượn viên phấn trong tạp dề của Dunmirra và vẽ các hàng lên mặt bàn. Đầu tiên là hàng của số ba. Hàng của số bốn nằm bên cạnh, hàng của số hai nằm bên kia. Tất cả chạy cùng một hướng. Khi vẽ kín bàn, cô đếm được hai mươi vệt phấn. Oliver đếm lại, cũng hai mươi.
-
-"Trông như tấm mành ở cửa sổ nhà cô Clara," cậu nói. "Toàn nan mành, nằm cạnh nhau."
-
-"Có lỗ nào nằm trên hai nan không anh?"
-
-Oliver đi tìm. Cậu tìm rất giỏi, vì cậu muốn tìm thấy. "Không," cuối cùng cậu nói. "Thế thì nó phải có hai cái bóng. Mà chỉ có một ngọn đèn." Cậu còn tìm thêm một lát, theo thói quen. "Cũng chẳng có lỗ nào không nằm trên nan nào. Lỗ nào chẳng có bóng ở *đâu đó*."
-
-![Hình 3. Tấm mành. Sáu mươi lỗ nằm trên hai mươi nan. Nan của số không đi qua góc (0; 0). Nan nào khác cũng chính là nó, đẩy sang bên.](figs/3-blind.svg)
-
-"Vậy các ông có bao nhiêu tín hiệu?" giáo sư hỏi. "Sáu mươi chăng?"
-
-Một lúc lâu chẳng ai nói gì, nhất là Gerdisk. Oliver đếm các số trên sợi xích, từ trừ mười đến chín.
-
-"Hai mươi," cậu nói. "Và một tuần rửa bát."
-
-"Tôi đã bảo mà," Gilmirk nói từ chỗ bức tường. "Tầm tầm là được. Gần như cái gì cũng quên được hết."
-
-"Không được đâu ạ!" Alice nói. "Sáu, một ở sát ngay năm, một, mà là tín hiệu khác. Còn chín, ba ở tận đầu bàn bên kia, mà lại y như nhau. Không phải cái gì *nhỏ* thì được quên. Cái gì đi dọc theo ánh sáng mới được quên."
-
-"Chẳng cái gì được quên hết," Gerdisk nói. Ông nói với quyển bốn mươi mốt, và đặt tay lên nó. "Lỗ nào cũng là một lỗ khác."
-
-Điều đó ông cũng nói đúng. Cái khổ với hai ông này là ở chỗ ấy.
+Rồi bà giơ hai mảnh giấy lên trước đèn. Mảnh thứ nhất ghi "một quãng đường tới nan 1", mảnh kia ghi "một quãng đường tới nan 4", chẳng mảnh nào nói rõ tới chỗ nào. "Mai hai cháu đi nối hai quãng này với nhau," bà bảo. "Rồi cho ta biết số nan." Chỉ biết hai cái bóng thì có cộng được hai cái bóng không?
 
 ## Bí mật toán học
 
-Ta viết một lỗ là $\mathbf v=(x;y)$. Đi dọc theo ánh sáng nghĩa là cộng $(2;1)$, một lần hay nhiều lần, tiến hay lùi. Tất cả những quãng đi ấy, tính từ số không, hợp thành một đường thẳng $W$ qua $(0;0)$. Đó là một **không gian con**: số không nằm trong nó, và nếu cộng hai quãng đi hay kéo dài một quãng thì ta vẫn ở trong nó.
+> **Định nghĩa.** Cho $W$ là không gian con của không gian vector $V$ trên trường $F$, và $v\in V$. Lớp kề của $v$ là $v+W=\{v+w: w\in W\}$. Mỗi phần tử của nó gọi là một phần tử đại diện.
+>
+> **Phép thử.** $u+W=v+W$ khi và chỉ khi $u-v\in W$, và điều này cũng có nghĩa là $u\in v+W$.
+>
+> **Phân hoạch.** Hai lớp kề của $W$ hoặc bằng nhau, hoặc không có phần tử chung, và mỗi vector của $V$ thuộc đúng một lớp kề. Quan hệ "$u-v\in W$" là một quan hệ tương đương, các lớp tương đương chính là các lớp kề.
+>
+> **Có phải không gian con không.** Lớp kề $v+W$ là không gian con chỉ khi $v\in W$, và khi ấy nó là $W$.
 
-Hai lỗ $\mathbf u$ và $\mathbf v$ có cùng một bóng nếu quãng đi từ lỗ này sang lỗ kia nằm trong $W$. Ta viết $\mathbf u\sim\mathbf v$. Mọi lỗ có cùng bóng với $\mathbf v$ làm thành một nan mành, và nó có tên:
+Dấu $\in$ đọc là "thuộc". Cặp ngoặc nhọn chứa một tập hợp, và dấu hai chấm trong đó ở đây có nghĩa là "với mọi": lấy $v+w$ với mọi $w$ thuộc $W$. Trong khung không có chỗ nào đòi hỏi số thực hay số chiều hữu hạn. Mọi điều đều đúng trên trường bất kỳ, kể cả khi không gian có vô hạn chiều.
 
-$$\mathbf v+W=\{\mathbf v+\mathbf w:\mathbf w\in W\}$$
+## Sổ tay của Alice
 
-Đây là một **lớp kề** của $W$. Nó theo ba luật sau.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| $W$ | Vệt sáng đi qua chiếc đinh | Nói rõ khác biệt nào không tính |
+| Lớp kề $v+W$ | Mọi thứ có chung một bóng | Coi nhiều vật là một |
+| Phần tử đại diện | Một cái xô thay mặt cả đường thẳng | Đặt tên cho đường thẳng |
+| Phép thử $u-v\in W$ | Một quãng dọc theo ánh sáng | So hai đường bằng một phép trừ |
+| Phân hoạch | Sàn nhà kẻ dòng như trang vở | Biết mỗi vật có đúng một lớp |
+| Không gian con afin | Đường thẳng không đi qua đinh | Tả mọi nghiệm cùng một lúc |
 
-- $\mathbf u+W$ và $\mathbf v+W$ là cùng một nan đúng khi $\mathbf u-\mathbf v$ nằm trong $W$.
-- Hai nan thì hoặc là một, hoặc không có điểm nào chung.
-- Điểm nào cũng nằm trên đúng một nan.
+## Thử nghĩ xem
 
-Trong truyện, $W$ là nan của số không, và bóng của $(x;y)$ là $x-2y$. Các nan khác trông giống hệt $W$, nhưng chúng không phải là không gian con, vì $(0;0)$ không nằm trên chúng. Nan của số ba còn không giữ nổi tổng của chính nó: $(3;0)+(5;1)=(8;1)$, và lỗ này in bóng lên số sáu.
+1. Bây giờ cho $W$ là đường thẳng gồm mọi bội của $(1,2)$. Trong hai điểm $(5,5)$ và $(4,4)$, điểm nào thuộc $(3,1)+W$?
+2. Có người xoay ngọn đèn cho ánh sáng chạy dọc theo tấm mành, theo hướng $(0,1)$. Các lớp kề của $W$ mới là gì? Mỗi lớp kề có còn bóng trên mành không?
+3. Bốn công tắc, mỗi cái tắt ($0$) hoặc bật ($1$), và ta tính như trên mặt đồng hồ hai giờ, nghĩa là $1+1=0$. Cho $W$ gồm $0000$, $1100$, $0011$ và $1111$. Lớp kề của $1000$ gồm những bộ số nào? Có bao nhiêu lớp kề?
 
-Bạn đã gặp nan mành từ trước rồi. Nếu một hệ phương trình tuyến tính có nghiệm thì tất cả các nghiệm hợp lại thành một nan: lấy một nghiệm, rồi cộng thêm mọi thứ mà các phương trình biến thành không.
-
-## Câu đố
-
-1. Lệnh là "đóng một vòng", vậy con số là −1. Có thể dùng những lỗ nào?
-2. Có người bắt ngọn đèn sang chỗ khác, và ánh sáng đi thẳng, không lệch sang trái nữa. Bây giờ các nan mành trông thế nào, và có bao nhiêu tín hiệu?
-3. Hãy tìm mọi cặp số có $x+y=7$. Bắt đầu bằng một cặp. Bạn cộng thêm gì để ra các cặp khác, và nan của số không ở đâu?
-
-::: answers
-**1.** $(1;1)$, $(3;2)$, $(5;3)$, $(7;4)$ và $(9;5)$. **2.** Mọi lỗ có cùng số thứ nhất làm thành một nan. Có mười tín hiệu, và hàng nào thì cũng thế cả. **3.** Một cặp là $(7;0)$. Các cặp khác đều từ nó mà ra, khi ta cộng thêm một bội của $(-1;1)$. Nan của số không là đường thẳng $x+y=0$, nó đi qua $(0;0)$. Đường thẳng $x+y=7$ thì không.
+::: {.answers}
+**Lời giải.** 1. Hai hiệu là $(2,4)$ và $(1,3)$. Hiệu đầu là $2\,(1,2)$, nên $(5,5)$ thuộc lớp kề ấy. Hiệu sau không phải là bội của $(1,2)$, nên $(4,4)$ không thuộc. 2. Đó là những đường thẳng $x=c$ chạy dọc theo mành. Ánh sáng không tới mành nữa nên chẳng có bóng nào. Các lớp kề thì vẫn có đủ. Tấm mành chỉ là một cách để nhìn chúng. 3. Cộng $1000$ vào cả bốn bộ: $1000$, $0100$, $1011$ và $0111$. Có $16$ bộ số, mỗi lớp kề có $4$ bộ, không lớp nào chồng lên lớp nào. Vậy có $4$ lớp kề.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Mặt phẳng không có sáu mươi lỗ mà có vô số điểm, và mỗi nan là cả một đường thẳng không có đầu mút. Trên bàn thì nan mành hết ở mép bàn, và nan của số −10 chỉ có đúng một lỗ. Đèn thật thì ánh sáng loe ra. Khi ấy kim càng gần đèn bóng càng to, và các đường không nằm song song mà gặp nhau ở ngọn đèn. Vì thế ngọn đèn này mới cần thấu kính tốt. Còn hơi nước thì chẳng bao giờ treo im như tấm ga giường suốt ba ngày, kể cả ở Xưởng Tối.
+**Tên mới và dấu mới.** Năm 1801, Carl Friedrich Gauss mở đầu cuốn *Disquisitiones arithmeticae* bằng một thỏa thuận giống như ở tấm mành. Nếu số $a$ chia hết hiệu của $b$ và $c$ thì $b$ và $c$ được gọi là đồng dư, còn $a$ gọi là môđun. Chẳng hạn $-16$ và $9$ đi với nhau theo môđun $5$, vì chúng cách nhau $25$. Ông dùng dấu $\equiv$ để viết điều đó. Một nhà phê bình trên tờ *Monthly Review* thì không vui. Năm 1808, người này ước gì Gauss "đừng sa vào việc bày ra tên mới và dấu mới", vì chúng làm người đọc thêm nhọc. Dấu ấy đến nay vẫn dùng, và các lớp kề trong truyện này cũng dựa trên ý ấy, với một không gian con ở chỗ của môđun.
 
-## Trên bến tàu
-
-Ở dưới lòng đất, về nhà nghĩa là về đến chỗ thang máy dừng. Thợ ở đây gọi chỗ ấy là bến tàu, vì lúc nào nó cũng có nước. Những giọt nước rơi vào cái bình năm lít, còn Oliver thì rửa mười một cái chén. Cậu cho bóng những cái chén in lên tường và tìm xem có hai cái nào chung một bóng không.
-
-"Em nói sao cho anh nhớ được ấy," cậu nói. "Lần sau anh muốn thắng."
-
-Alice ngồi ở bậc thang cuối và thử đọc cho con mèo nghe.
-
-::: verse
-| Từ kim này bước sang kia,
-| đi theo chiều sáng thì chia bóng chung.
-| Xa bao nhiêu cũng là cùng,
-| lệch ngang một ngón, xin đừng bảo "gần".
-|
-| Chỉ vì lệch có một phân,
-| hai người hai bóng, muôn phần chẳng chung.
-:::
-
-Giáo sư quay lại gian hầm một lần nữa để lấy cái ô để quên. Lúc ông đi xuống bậc thang thì ông lại quên nó rồi.
-
-"Cây kim không còn trên bàn nữa," ông nói. "Gerdisk bỏ nó trong túi áo. Thế mà trên hơi nước vẫn có một cái bóng."
-
-Họ đi ra xem. Cái bóng cao từ sàn lên đến vòm, và nó đội cái mũ cao như ống khói. Nó giơ lên một cánh tay dài như chiếc thuyền, chầm chậm, rồi hạ xuống. Rồi nó lại giơ lên lần nữa.
-
-"Thợ lò đấy," Gilmirk nói. "Người khổng lồ. Chúng tôi vẫn nghĩ thế mà."
-
-Alice tìm cây kim của cái bóng ấy. Ở bên này chẳng có cây nào cả.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Đi mà xem · Người khổng lồ trên núi**
-
-Brocken là ngọn núi cao nhất miền bắc nước Đức, 1 141 mét. Nếu bạn đứng trên đó, sau lưng là mặt trời thấp, trước mặt là sương mù, thì có thể bạn sẽ thấy trên trời một hình người xám khổng lồ. Bạn cử động thì nó cũng cử động, vì đó là bóng của chính bạn. Cái bóng không rơi lên bức tường mà rơi lên vô số giọt nước nhỏ, nên trông nó to quá cỡ và như thể đang sống. Johann Esaias Silberschlag đã tả nó ở đấy vào năm 1780. Những ngày sương mù mùa thu là lúc dễ gặp nhất, mà ngay người làm việc ở vườn quốc gia cũng hiếm khi thấy. Dùng đèn pha ô tô cũng làm ra được.
-
-*Nguồn: Harzer Tourismusverband, "The Brocken Spectre", harzinfo.de.*
-:::
-
-::: card
-**Từ này ở đâu ra? · Lớp kề**
-
-Những nan mành trong truyện này, tiếng Anh gọi là *coset*, đã hơn một trăm năm nay. Một bộ sưu tập về lần đầu xuất hiện của các từ toán học tìm thấy nó vào năm 1910, trong một bài báo của G. A. Miller đăng ở *Quarterly Journal of Pure and Applied Mathematics*. Bản thân sự vật thì có trước cái tên. Tiếng Việt gọi là *lớp kề*, và cái tên hợp với tấm mành: các lớp nằm kề nhau, mỗi lỗ thuộc một lớp, và không lỗ nào một mình mà là cả lớp.
-
-*Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", chữ C, MacTutor.*
-:::
-
-::: links
-**Truyện sau:** 2.2, *Cộng hai cái bóng*. Ở đó hai lệnh đến trong cùng một giờ mà chỉ có một cây kim.
-
-**Quay lại:** A1 6.2 và 6.3. Ở đó một khung cửa sổ ép mọi thứ thành phẳng, và người gác cổng ghi vào sổ xem mất bao nhiêu chiều. Ở đây ta hỏi những chiều đã mất làm gì với tất cả phần còn lại.
-
-**Bưu thiếp từ ga G4** (Đa tạp): *"Alice thân mến, ở xứ chúng tôi ánh sáng đi đường cong. Nên nan mành của chúng tôi cũng cong, nhưng chúng vẫn nằm cạnh nhau, và chẳng nan nào chạm nan nào. Chúng tôi bán mành theo từng nan và đếm hai lần. Edmund & Sons, chi nhánh Xứ Cong."*
-
-**Trong Math3 Handbook:** A2, mục 2.1, định nghĩa `def:quo-coset`, mệnh đề `prop:quo-coset-equal`, ví dụ `ex:quo-solution-set`, cạm bẫy `pit:quo-coset-not-subspace`.
-:::
+*Nguồn: Jeff Miller và các cộng tác viên, "Earliest Known Uses of Some of the Words of Mathematics (C)", mục "Congruent", MacTutor History of Mathematics Archive.*

@@ -1,234 +1,164 @@
 ---
 title: All on One Slat
+form: 2
+quote: "One bucket. Whoever says three has been in the steam too long."
+by: "The stoker's list of tools, Monday"
 ---
 
-::: riddle
-| Pick any one of all my pins,
-| and you have picked my name.
-| My neighbours never touch my line.
-| Their shadow's not the same.
+Gessolk the stoker had lost two coal buckets, and she had lost them behind the third.
 
-*Chapter 2. Shadows in the Steam*
+The boiler gallery of the Dark Works lies deep under the Valley of Engines, and it is so full of steam that nobody there looks at a thing directly. At the far end burns a lamp with a thick glass, which sends all its light the same way across the floor. At the near end hangs a blind with numbered slats. Behind the blind sat Gessolk with her ladle, looking at shadows. On this Monday she saw one shadow, on slat 1, and she wrote one bucket in her list.
+
+Oliver had put down three buckets himself. He went into the steam, touched them one after another and counted them aloud. Then he came back to the blind and counted again, and there was one.
+
+How can three things on the floor be one thing on the blind? And what has the blind left out?
+
+## The floor from above
+
+There is a brass nail in the floor. From the nail one counts steps, first $x$ steps away from the blind and then $y$ steps along it. The three buckets stood at $(1,1)$, $(3,2)$ and $(5,3)$. The light comes from the other side: for each $2$ steps that it goes towards the blind, it goes $1$ step to the side.
+
+![Figure 1. The floor of the gallery from above. Each number at the left edge is a slat of the blind. The light that passes the three buckets ends on slat 1.](figs/01-en.svg)
+
+Follow the light from the bucket at $(5,3)$. Two steps towards the blind and one to the side, and it is at $(3,2)$, where the next bucket stands. Again two and one, and it is at $(1,1)$, at the last bucket. From there it has only one more step to the blind, so it goes half a step to the side and arrives at the height $\frac12$. The slats are half a step apart, so this is slat 1.
+
+For any other place one can do the same, and there is a short way to write it. The light needs $x$ steps to the blind and loses $\frac x2$ steps of its height on the way. It arrives at the height $y-\frac x2$, and with two slats to a step this is the slat with the number $2y-x$.
+
+| Thing | Place | $2y-x$ | Slat |
+|---|---|---:|---:|
+| First bucket | $(1,1)$ | $2-1$ | 1 |
+| Second bucket | $(3,2)$ | $4-3$ | 1 |
+| Third bucket | $(5,3)$ | $6-5$ | 1 |
+| Euclid the cat | $(2,2)$ | $4-2$ | 2 |
+| A stool | $(0,2)$ | $4-0$ | 4 |
+| The brass nail | $(0,0)$ | $0-0$ | 0 |
+
+Between two slats we think of more slats, as thin as we like, so that every place on the floor has one. The floor itself goes on as far as we need.
+
+## Which differences do we agree not to see?
+
+Gessolk asked Alice to find out what the three buckets had in common. Alice did not look at the buckets. She looked at the steps from one to another:
+
+$$(3,2)-(1,1)=(2,1),\qquad(5,3)-(1,1)=(4,2)$$
+
+The second is twice the first, and both lie along the light. A bucket may be moved by $(2,1)$, or by any multiple of it, and the shadow stays where it is. In the number $2y-x$ one can see why: $y$ grows by $1$, which gives $2$ more, and $x$ grows by $2$, which takes the $2$ away again.
+
+It works backwards too. Suppose two places have the same slat, and the step from one to the other is $(a,b)$. Then $2b-a=0$, so $a=2b$, and the step is $(2b,b)=b\,(2,1)$. So the blind leaves out exactly the multiples of $(2,1)$ and no other difference. We give them a name:
+
+$$W=\{t\,(2,1): t\in\mathbb R\}$$
+
+This $W$ is the line of light through the nail. It is a subspace, as in Chapter 4 of the first book: it contains $(0,0)$, and one can add and stretch in it without leaving it.
+
+You can think of the blind as an agreement. Everybody who sits behind it has agreed not to see the differences in $W$. All other differences are still there. The cat sits only one step from the first bucket in each direction, but $(1,1)$ is not a multiple of $(2,1)$, and so the cat has a shadow of its own.
+
+## Three labels, one line
+
+Oliver wanted the matter settled with chalk. On the floor he drew the line of all places that are hidden behind the bucket at $(1,1)$ or in front of it. One gets them by starting at $(1,1)$ and adding everything in $W$:
+
+$$(1,1)+W=\{(1,1)+t\,(2,1): t\in\mathbb R\}$$
+
+For $t=-1$ this is $(-1,0)$, for $t=\frac12$ it is $(2,\frac32)$, and for $t=1$ it is $(3,2)$. Such a set is called a **coset** of $W$. One reads "one, one plus $W$", and one means the whole line and not a point.
+
+Then he wrote a second label for the second bucket, $(3,2)+W$, and a third for the third, $(5,3)+W$. With the two labels in his hand he walked up and down and looked for the two lines that belonged to them. But from $(3,2)$ one gets with $t=-1$ to $(1,1)$ and with $t=1$ to $(5,3)$, and further steps lead to the same places as before. There was one line, and in the end all three labels lay on it.
+
+![Figure 2. One line with three names. The arrows are the differences, and both lie along the light.](figs/02-en.svg)
+
+The point in the name is called a **representative**. It speaks for the whole line, and any other point of the line could do it as well. When do two names mean the same line? One need not compare all the points. One subtraction is enough: $u+W$ and $v+W$ are the same coset exactly when $u-v$ lies in $W$.
+
+::: {.verse}
+**One Shadow**
+
+| Three buckets stood along the beam,
+| One shadow met the blind.
+| "One bucket," wrote she in the steam,
+| And two were left behind.
+|
+| So push a bucket down the light,
+| The blind will never know.
+| But push it sideways, left or right,
+| And see its shadow go.
 :::
 
-::: sofar
-**The story so far.** The store of the Dark Works is in order, and each shelf has one number on its end. Alice has a card with two sentences on it about Number Eight, the machine with eight dials that is to be scrapped at the end of February. On Saturday the oil was poured into the lamps. Then something in the next gallery went off like a very large kettle.
-:::
+## No gap and no crossing
 
-There was nothing to see, and there was a great deal of it.
+Can two different lines of light share a point? Suppose that $p$ lies on $u+W$ and also on $v+W$. Then $p=u+w$ and $p=v+w'$, with $w$ and $w'$ in $W$. So $u+w=v+w'$, and therefore $u-v=w'-w$. This difference is again in $W$, and by our test the two cosets are the same. So two cosets are either the same or have no point in common.
 
-The boiler gallery is a hundred and twenty steps long. On this Saturday evening one could see two of them. After that came the steam. It stood from wall to wall and from the floor to the roof, white and quite still, like a sheet that somebody has hung up and forgotten.
+And no point is left out, because each $v$ lies on its own coset $v+W$: take $w=0$. The whole floor is ruled like a page in a copybook. Each place is on exactly one line, and each line has its slat.
 
-"She has blown off," said Dunmirra. She meant the boiler. She had to stoop under the arch, and she had her eyes shut, because she was listening. "The valve is at the other end. She must cool for three days, until noon on Tuesday, a bit at a time. If the valve gives her too little, she blows again. If it gives her too much, she cracks. Then we have no steam until the summer."
+![Figure 3. The floor is ruled with cosets. The dark line goes through the nail, and it is W itself.](figs/03-en.svg)
 
-"And who turns the valve?" asked Alice.
+Whoever has read the book on sets knows the general name for this. A relation such as "has the same shadow as" is an equivalence relation if it keeps three rules, and then it cuts everything into classes that do not overlap. Here the classes are the cosets, and each rule comes from one property of $W$:
 
-"The stoker. Over there."
+| What one expects of "the same shadow" | The difference | What $W$ must be able to do |
+|---|---|---|
+| $u$ has the same shadow as itself | $u-u=0$ | contain $0$ |
+| If $u$ has the shadow of $v$, then $v$ has the shadow of $u$ | $v-u=-(u-v)$ | contain opposites |
+| If $u$ goes with $v$ and $v$ goes with $p$, then $u$ goes with $p$ | $u-p=(u-v)+(v-p)$ | contain sums |
 
-"Then we'll call out how far to turn it."
+Oliver proposed a kinder blind. For him two shadows should already count as the same if they are less than one slat apart. Alice drew three shadows, at $0$, at $0.6$ and at $1.2$. By Oliver's rule the first is the same as the second, and the second the same as the third. But from the first to the third it is $1.2$, so these two are different. The third rule breaks, and nobody can say where one group ends and the next begins.
 
-"Call," said Dunmirra.
+![Figure 4. Nearly the same is not handed on. Each neighbour is close enough, but the two ends are not.](figs/04-en.svg)
 
-Oliver called. The steam took it all and gave nothing back. From far away came a roar, and it had been there all the time.
+## You have met them before
 
-"Beside the valve one hears the valve," said Dunmirra. "There is a pipe. When the stoker knocks on it, we hear that. The other way round it is no use. We use the lamp."
+One trap is left. A line of light looks like a subspace, but in general it is none. Add two of its points, $(1,1)+(3,2)=(4,3)$, and look at the slat: $6-4=2$. The sum has left the line, and the zero vector was never on it. Among all the cosets only $W$ itself is a subspace. The others are subspaces that were pushed aside, and they are called **affine subspaces**.
 
-## The table with sixty holes
+Our line is also the set of all solutions of the equation $2y-x=1$. In Chapter 6 of the first book, all solutions of a linear system were one solution plus everything that the matrix sends to zero. That was a coset, and only the word was missing.
 
-The signal lamp was screwed to the wall, high up on the right. It had a lens as large as a plate, so that its light did not spread but came down in a straight, slanting beam. In the beam stood a table of iron, close to the steam. It had sixty holes, ten to the right and six rows back, and in one of them stood a pin as tall as a hand. The pin threw a shadow. The shadow fell on the steam, grey and sharp, and there hung a chain with numbers on it. One could read them from this side and, said Dunmirra, from the other side as well.
+It is the same in a room with three numbers. Three sacks of coal weigh $x$, $y$ and $z$ hundredweight, and together they weigh $3$. One solution is $(1,1,1)$, another is $(3,0,0)$. Their difference is $(2,-1,-1)$, and its numbers add up to $0$. So $W$ is now the plane of all lists with the sum $0$. Its cosets are planes too, one behind the other like the sheets of a pad, one for each total weight.
 
-Two men stood at the table and did not look at each other.
+![Figure 5. Three cosets in a room: the lists with the sum 1, 2 and 3. Only the corners between the axes are drawn. The planes go on in all directions and never meet.](figs/05-en.svg)
 
-"Hole five, one," said the thin one, and he wrote it down. He had ink on his chin. "Shadow on three. Seventeen minutes past six. Gerdisk, first signaller. This is book forty-one."
+And there is a coset without any place to stand. The functions with the slope $2x$ are $x^2$, $x^2+3$, $x^2-7$ and so on. At school one writes $x^2+C$. What one agrees not to see there is the constant.
 
-"Three or so," said the round one, who was leaning on the wall. "Gilmirk. Also first signaller."
+| Where | What we do not see: $W$ | One coset |
+|---|---|---|
+| The floor | multiples of $(2,1)$ | the line of the three buckets |
+| Three sacks | lists with the sum $0$ | all lists with the sum $3$ |
+| Functions with a slope | the constants | $x^2+C$ |
 
-"What does the three mean?" asked Oliver.
+## The road so far
 
-"Three turns of the valve. Open," said Gerdisk. "With a minus it means close."
+![Figure 6. From three buckets to the ruled floor.](figs/06-en.svg)
 
-*Tock*, said a pipe on the wall. *Tock. Tock.*
+In the evening Gessolk corrected her list. One shadow, she wrote now, and behind it a whole line. It was the first entry in years that she had made longer.
 
-"Received," said Gerdisk, and he wrote that down as well.
-
-![Figure 1. The signal table. The lamp comes from the right, the pin stands in the hole (5, 1), and its shadow falls on the mark 3. The numbers can be read from both sides.](figs/1-gallery.svg)
-
-## Four
-
-The next order came down the tube from the pump room at half past six. It was "four".
-
-"I shan't be the one who decides where the pin goes," said Gilmirk. "He writes it all down."
-
-"In forty years no two signals have been the same," said Gerdisk. "I have never put the pin into the same hole on the same day. How else should I tell them apart?"
-
-"There are sixty holes," said Oliver. "So there are sixty signals. If one hole says three, the next one says something else. I'll find four." He looked at the professor, who was cleaning the steam off his glasses. "I bet the washing-up."
-
-"For how long?" asked the professor.
-
-"A week."
-
-He took the pin out of the hole $(5,1)$. That means five to the right and one row back from the steam. He did not want to do too little, and so he put it two to the right and one row further back, into $(7,2)$. One could see at once that this was a different place. Gerdisk wrote it down with pleasure.
-
-*Tock. Tock. Tock.*
-
-"Three," said Alice.
-
-"Then further." Oliver put the pin into $(9,3)$, again two to the right and one back. It stood nearly at the edge of the table now, and the lamp shone on it from quite close. The shadow slid over the steam, thought about it, and stopped.
-
-*Tock. Tock. Tock.*
-
-"He's asleep," said Oliver.
-
-"He's *looking*," said Alice. She was not standing at the table. She was standing in front of the steam, where the shadow was. "Oliver, it's not the stoker. The shadow hasn't moved. You've carried the pin over half the table, and it's still on three."
-
-Oliver came round the table, looked at the chain, went back, looked at the pin, and came round again.
-
-"That can't be," he said. "They're two completely different holes."
-
-## What the light does on its way
-
-Alice bent down until her eye was as low as the table, and she looked along the light. From there the lamp was behind her. She saw the pin in $(9,3)$. She saw the hole $(7,2)$ and the hole $(5,1)$, and they were all behind each other, like people in a queue.
-
-"They're standing in one line," she said. "The light comes down here, and for each row that it goes forward, it goes two holes to the left. It goes over nine, three. Then over seven, two. Then over five, one. Then over three, nought, and then it's at the steam. It doesn't matter where in the queue you put the pin. The light goes along the whole of it anyway."
-
-![Figure 2. The table from above. All four holes on the thick line throw their shadow on the mark 3. Oliver has moved the pin along the light.](figs/2-line.svg)
-
-"So I walked with the light," said Oliver slowly. "Twice."
-
-"And you didn't get anywhere. Not for the shadow." She took the pin and put it into $(6,1)$, one single hole beside the first one. The shadow jumped.
-
-*Tock. Tock. Tock. Tock.*
-
-"Four!" said Oliver. "But that's *next* to it. That's hardly any way at all."
-
-"It's not much. But it's across the light."
-
-Gerdisk had stopped writing. He turned back one page in book forty-one, and then another one.
-
-The pin stands in the hole $(4,1)$. Which number does the stoker see? Find three other holes that say the same. Then look for a hole that lies on two lines at once. Try it before you read on.
-
-::: {.play #slat-finder}
-![](figs/play-still.svg)
-
-**The slat finder.** Put pins into the holes. Each job names a mark, and you must find all the holes that throw their shadow on it. In the third job the lamp hangs in another place. In the last job you may also say that it cannot be done. On paper, draw ten holes by six, and go two to the right and one row back again and again.
-:::
-
-## The blind
-
-"Two," said Oliver. "Four, less one row, makes two. And then two, nought. And six, two. And eight, three. I just go up and down the queue."
-
-Alice borrowed the chalk from Dunmirra's apron and drew the queues on the table. First came the queue of three. The queue of four was beside it, and the queue of two was on the other side. They all ran in the same direction. When the whole table was full, she counted twenty chalk lines, and Oliver counted them after her and got twenty as well.
-
-"It looks like the blind in Clara's window," he said. "Lots of slats, side by side."
-
-"Is there a hole that's on two of them?"
-
-Oliver searched. He was good at it, because he wanted to find one. "No," he said in the end. "It would have to throw two shadows. There's one lamp." He went on searching for a moment, out of habit. "And there's none that's on no slat at all. Each one throws *something*."
-
-![Figure 3. The blind. Sixty holes lie on twenty slats. The slat of nought goes through the corner (0, 0). Each other slat is the same one, pushed to the side.](figs/3-blind.svg)
-
-"So how many signals have you got?" asked the professor. "Sixty?"
-
-Nobody said anything for a while, least of all Gerdisk. Oliver counted the numbers on the chain, from minus ten to nine.
-
-"Twenty," he said. "And a week of washing-up."
-
-"I said so," said Gilmirk from the wall. "Near enough is good enough. You can forget nearly all of it."
-
-"You cannot!" said Alice. "Six, one is right next to five, one, and it's another signal. And nine, three is on the other side of the table, and it's the same. You mayn't forget what's *small*. You may forget what goes along the light."
-
-"One may forget nothing at all," said Gerdisk. He said it to book forty-one, and he put his hand on it. "Each hole is a different hole."
-
-He was right about that, too. That was the trouble with the two of them.
+Then she held two slips of paper against the lamp. One said "a walk to slat 1", the other said "a walk to slat 4", and neither said to which place. "Tomorrow you do one after the other," she told the two. "And I want to know the slat." Can one add two shadows if one knows only the shadows?
 
 ## The mathematical secret
 
-Write a hole as $\mathbf v=(x,y)$. Going along the light means adding $(2,1)$, once or often, forwards or backwards. All these walks together, beginning at nought, make a line $W$ through $(0,0)$. It is a **subspace**: nought is in it, and if you add two of its walks or stretch one, you stay in it.
+> **Definition.** Let $W$ be a subspace of a vector space $V$ over a field $F$, and let $v\in V$. The coset of $v$ is $v+W=\{v+w: w\in W\}$. Each element of it is called a representative.
+>
+> **The test.** $u+W=v+W$ exactly when $u-v\in W$, and this is the same as $u\in v+W$.
+>
+> **The partition.** Two cosets of $W$ are equal or have no common element, and each vector of $V$ lies in exactly one coset. The relation "$u-v\in W$" is an equivalence relation, and its classes are the cosets.
+>
+> **Subspace or not.** The coset $v+W$ is a subspace only if $v\in W$, and then it is $W$.
 
-Two holes $\mathbf u$ and $\mathbf v$ throw the same shadow if the walk from one to the other lies in $W$. One writes $\mathbf u\sim\mathbf v$. All holes that throw the same shadow as $\mathbf v$ make one slat, and it has a name:
+The sign $\in$ means "lies in". The braces hold a set, and the colon in them means "for all" here: take $v+w$ for all $w$ in $W$. Nothing in the box asks for the real numbers or for a finite dimension. It holds over every field and for spaces without end.
 
-$$\mathbf v+W=\{\mathbf v+\mathbf w:\mathbf w\in W\}$$
+## Alice's notebook
 
-This is a **coset** of $W$. Here are its three rules.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| $W$ | The line of light through the nail | Say which differences do not count |
+| Coset $v+W$ | Everything with one shadow | Treat many things as one |
+| Representative | One bucket speaks for its line | Give the line a name |
+| Test $u-v\in W$ | One step along the light | Compare two lines by one subtraction |
+| Partition | A floor ruled like a page | Know that each thing has exactly one class |
+| Affine subspace | A line that misses the nail | Describe all solutions at once |
 
-- $\mathbf u+W$ and $\mathbf v+W$ are the same slat exactly if $\mathbf u-\mathbf v$ lies in $W$.
-- Two slats are either the same, or they have no point in common.
-- Each point lies on one slat.
+## Think about it
 
-In the tale $W$ is the slat of nought, and the shadow of $(x,y)$ is $x-2y$. All other slats look like $W$, but they are not subspaces, because $(0,0)$ is not on them. The slat of three does not even keep its own sums: $(3,0)+(5,1)=(8,1)$, and this throws its shadow on six.
+1. Now let $W$ be the line of all multiples of $(1,2)$. Which of the points $(5,5)$ and $(4,4)$ lies in $(3,1)+W$?
+2. Somebody turns the lamp until the light runs along the blind, in the direction $(0,1)$. What are the cosets of the new $W$? Is there still a shadow on the blind for each of them?
+3. Four switches are each off ($0$) or on ($1$), and one calculates with them as on a clock with two hours, so $1+1=0$. Let $W$ contain $0000$, $1100$, $0011$ and $1111$. Which lists are in the coset of $1000$? How many cosets are there?
 
-You have met slats before. If a system of linear equations has a solution, then all its solutions together are one slat: one of them, plus everything that the equations turn into nought.
-
-## Puzzles
-
-1. The order is "close by one", so the mark is −1. Which holes can one use?
-2. Somebody has screwed the lamp to another place, and the light goes straight on, without going to the left. What are the slats now, and how many signals are there?
-3. Find all pairs of numbers with $x+y=7$. Begin with one of them. What do you add to get the others, and where is the slat of nought?
-
-::: answers
-**1.** $(1,1)$, $(3,2)$, $(5,3)$, $(7,4)$ and $(9,5)$. **2.** All holes with the same first number make one slat. There are ten signals, and the row does not matter at all. **3.** One pair is $(7,0)$. All others come from it when you add a multiple of $(-1,1)$. The slat of nought is the line $x+y=0$, and it goes through $(0,0)$. The line $x+y=7$ does not.
+::: {.answers}
+**Answers.** 1. The differences are $(2,4)$ and $(1,3)$. The first is $2\,(1,2)$, so $(5,5)$ lies in the coset. The second is no multiple of $(1,2)$, so $(4,4)$ does not. 2. They are the lines $x=c$, which run along the blind. The light no longer reaches the blind, so there is no shadow. The cosets are there all the same. The blind is only a way to look at them. 3. Add $1000$ to all four: $1000$, $0100$, $1011$ and $0111$. There are $16$ lists, each coset has $4$, and none overlap. So there are $4$ cosets.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A plane does not have sixty holes but endlessly many points, and each slat is a whole line without ends. On the table a slat ends at the edge, and the slat of −10 has only one hole. A real lamp also spreads its light. Then the shadow gets larger if the pin comes closer to the lamp, and the lines are not side by side but meet in the lamp. That is why this lamp needs a good lens. And steam does not hang as still as a sheet for three days, not even in the Dark Works.
+**New names and new signs.** In 1801 Carl Friedrich Gauss began his book *Disquisitiones arithmeticae* with an agreement like the one behind the blind. If a number $a$ divides the difference of $b$ and $c$, then $b$ and $c$ are called congruent, and $a$ is called the modulus. So $-16$ and $9$ go together for the modulus $5$, because they differ by $25$. For this he used the sign $\equiv$. A reviewer in the *Monthly Review* was not grateful. In 1808 he wished that Gauss "had not been tempted into the invention of new names and new signs", because they gave the reader more work. The sign is still in use, and the cosets of this tale rest on the same idea with a subspace in the place of the modulus.
 
-## On the landing
-
-Below the ground one goes home as far as the place where the lift stops. The workers call it the landing, because there is always water in it. The drips fell into the five-litre jug, and Oliver washed eleven cups. He put the shadows of the cups on the wall and looked for two that had the same one.
-
-"Say it so that I can remember it," he said. "I want to win next time."
-
-Alice sat on the lowest step and tried it out on the cat.
-
-::: verse
-| Walk from the one pin to the other.
-| Did you walk the way of the light?
-| Then one is as good as the other,
-| though it's miles away in the night.
-|
-| But if you went off by a finger
-| in any direction but this,
-| then two are the shadows, and two they stay,
-| and "near enough" is a miss.
-:::
-
-The professor had gone back to the gallery once more to fetch his umbrella. When he came down the steps, he had forgotten it again.
-
-"The pin is not in the table any more," he said. "Gerdisk has it in his pocket. And there is a shadow on the steam."
-
-They went and looked. It reached from the floor to the roof, and it wore a hat as tall as a chimney. It lifted an arm as long as a boat, slowly, and let it down again. Then it lifted it once more.
-
-"That's the stoker," said Gilmirk. "A giant. We have always thought so."
-
-Alice looked for the pin that belonged to it. There was none on this side.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Go and see · The giant on the mountain**
-
-The Brocken is the highest mountain in the north of Germany, 1,141 metres high. If you stand up there with the low sun behind you and fog in front of you, you may see a huge grey figure in the sky. It moves when you move, because it is your own shadow. It does not fall on a wall but on countless small drops of water, and so it looks much too large, and it seems to be alive. Johann Esaias Silberschlag described it there in 1780. Foggy days in autumn are the best time, and even the people who work in the national park see it rarely. One can make the same thing with the headlights of a car.
-
-*Source: Harzer Tourismusverband, "The Brocken Spectre", harzinfo.de.*
-:::
-
-::: card
-**Where the word comes from · Coset**
-
-The slats of this tale have been called *cosets* in English for more than a hundred years. A collection of the first uses of mathematical words finds it in 1910, in a paper by G. A. Miller in the *Quarterly Journal of Pure and Applied Mathematics*. The thing itself is older than the word. Nobody at the signal table has ever used it, but it fits. The holes on one slat belong together, and no single one of them is the slat.
-
-*Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", letter C, MacTutor.*
-:::
-
-::: links
-**Next tale:** 2.2, *How to Add Two Shadows*, where two orders come in one hour and there is only one pin.
-
-**Look back:** A1 6.2 and 6.3. There a window made everything flat, and the keeper wrote into the account book how many directions were lost. Here we ask what the lost directions do to all the others.
-
-**A postcard from the station G4** (Manifolds): *"Dear Alice, in our country the light goes in curves. So our slats are bent, but they still lie side by side, and no two of them touch. We sell blinds by the slat and count them twice. Edmund & Sons, Bent Country Branch."*
-
-**In the Math3 Handbook:** A2, section 2.1, definition `def:quo-coset`, proposition `prop:quo-coset-equal`, example `ex:quo-solution-set`, pitfall `pit:quo-coset-not-subspace`.
-:::
+*Source: Jeff Miller and contributors, "Earliest Known Uses of Some of the Words of Mathematics (C)", entry "Congruent", MacTutor History of Mathematics Archive.*
