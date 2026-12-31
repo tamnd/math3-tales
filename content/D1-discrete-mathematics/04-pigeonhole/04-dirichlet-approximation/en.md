@@ -9,15 +9,15 @@ Juno should have been home by six that Monday, and Gurrisk went to the window so
 
 She is a brave pigeon by day. At night she sits down wherever she is, and she flies only along the beam of the lighthouse, when it points at the pigeon house and she can see the whole way home. The beam need not hit the door. If it misses by no more than five degrees, she can still see the roof.
 
-But the lighthouse was broken. Its lamp was meant to turn once between two flashes, and to flash each minute straight at the pigeon house. Now a wrong wheel had been put in. It was as wide *across* as the rim of the little drum of the lamp was long *around*. The way around a wheel is $\pi$ times the way across, so while the wheel turned once, which took a minute, the drum had to turn $\pi$ times. That is $3.14159\ldots$ turns.
+But the lighthouse was broken. Its lamp was meant to turn once between two flashes, and to flash each minute straight at the pigeon house. Now a wrong wheel had been put in. A rope runs around this wheel and around the small drum on which the lamp stands. The *diameter* of the wheel, which is the way across, was as long as the *circumference* of the drum, which is the way around. And the circumference of the wheel is $\pi$ times its diameter. So while the wheel turned once, which took a minute, it pulled the drum around $\pi$ times. That is $3.14159\ldots$ turns.
 
 Three full turns do not matter, because a lamp that has turned three times looks where it looked before. What is left is $0.14159\ldots$ of a turn. A full turn has 360 degrees, so this is $50.973$ degrees. From one flash to the next the beam jumped on by this angle.
 
-![Figure 1. The wheel is as wide as the rim of the drum is long. One turn of the wheel makes the drum turn 3.14 times.](figs/01-en.svg)
+![Figure 1. The diameter of the wheel is as long as the circumference of the drum. One turn of the wheel makes the drum turn 3.14 times.](figs/01-en.svg)
 
 Flash 0 still hit the pigeon house. "And when does it come back?" asked Gurrisk.
 
-It is not hard to see that this was a bad question. The number $\pi$ is **irrational**: it is not a fraction of whole numbers, which we take on trust here, because the proof needs the tools of another volume. If the lamp stood exactly at the start after some number of flashes, say 50, then 50 times $\pi$ would be a whole number of turns, and $\pi$ would be a fraction with the bottom 50. So the beam never comes back exactly. A step of this kind we shall call a crooked step.
+Exactly, it never comes back. The number $\pi$ is **irrational**: it is not a fraction of whole numbers, which we take on trust here, because the proof needs the tools of another volume. If the lamp stood exactly at the start after some number of flashes, say 50, then 50 times $\pi$ would be a whole number of turns, and $\pi$ would be a fraction with the bottom 50. So the beam never comes back exactly. A step of this kind we shall call a crooked step.
 
 ## Oliver runs
 
@@ -28,8 +28,8 @@ Oliver took a lantern for Juno and ran to the place on the shore where the light
 
 | The light was here, so there he ran.
 |     The light was somewhere new.
-| He ran to that, and it was gone,
-|     And so was half his shoe.
+| He ran to that one. It was gone
+|     Before he got there, too.
 |
 | He ran around the island once,
 |     Six flashes and one more,
@@ -53,11 +53,11 @@ A circle has no corner where the scissors could begin. But it can be cut like a 
 
 In her picture these were the flashes 1 and 8, at $51.0$ and $47.8$ degrees, and also 2 and 9. But this does not help Juno yet. Two flashes are near *each other*, and she wants one that is near the pigeon house.
 
-Here comes the step on which everything rests. From flash 1 to flash 8 the lamp made seven jumps, and after them it stood $3.2$ degrees behind the place where it had been. The lamp is a machine and does not know where it stands. Seven jumps do the same from every place: they always put it $3.2$ degrees back. So let it begin at the pigeon house, at flash 0. Seven jumps later, at flash 7, it is $3.2$ degrees short of the pigeon house. Near each other became near the start, by a subtraction: $8-1=7$.
+But we can get the one from the other. From flash 1 to flash 8 the lamp made seven jumps, and after them it stood $3.2$ degrees behind the place where it had been. The lamp is a machine and does not know where it stands. Seven jumps do the same from every place: they always put it $3.2$ degrees back. So let it begin at the pigeon house, at flash 0. Seven jumps later, at flash 7, it is $3.2$ degrees short of the pigeon house. A subtraction has turned "near each other" into "near the start": $8-1=7$.
 
-![Figure 3. The same seven jumps from two places. From flash 1 to flash 8, and from flash 0 to flash 7, the beam falls back by 3.2 degrees.](figs/03-en.svg)
+![Figure 3. The same seven jumps from two places. From flash 1 to flash 8, and from flash 0 to flash 7, the beam falls back by 3.2 degrees. The grey arc is the way of the seven jumps, without the full turns.](figs/03-en.svg)
 
-We have used the crooked angle only to draw the picture. The argument works for each angle, because nine pieces are too few for ten flashes, whatever the lamp does. So each lamp of this kind points within 40 degrees of its start again after at most nine minutes.
+The argument works for each angle, because nine pieces are too few for ten flashes, whatever the lamp does. So each lamp of this kind points within 40 degrees of its start again after at most nine minutes.
 
 And if 40 degrees are too many? Cut finer. Juno needs 5 degrees, and $360/5$ is 72. Take 72 pieces and the 73 flashes from 0 to 72. Two are in one piece, and the number of jumps between them is at most 72. So Gurrisk could be sure on Monday evening, without knowing the angle, that Juno would see her road within 72 minutes. With this lamp it took seven. She came in at the window, ate from the right pocket, and wished to be told that she had been punctual.
 
@@ -71,30 +71,35 @@ So with at most nine jumps the lamp comes within a tenth of a turn of its start.
 
 ## What the lamp knows about fractions
 
-"Seven jumps are 22 turns," said Oliver. Each jump had three full turns, which makes 21, and the last one he had run himself. He was nearly right. Seven jumps are $7\pi\approx21.99115$ turns, and $22$ turns would be $0.00885$ of a turn more, which is the $3.2$ degrees again. If $7\pi$ is nearly 22, then $\pi$ is nearly $22/7$. The mistake is seven times smaller than $0.00885$:
+"Seven jumps are 22 turns," said Oliver. Each jump has three full turns, and seven jumps have 21. The rest of a jump is $0.14159\ldots$ of a turn, and seven of these rests make nearly one turn more, the one around the island that he had run. So he was nearly right. Seven jumps are $7\pi\approx21.99115$ turns, and $22$ turns would be $0.00885$ of a turn more, which is the $3.2$ degrees again. If $7\pi$ is nearly 22, then $\pi$ is nearly $22/7$. To get from $7\pi$ and 22 to $\pi$ and $22/7$ we divide by 7, and the mistake is divided by 7 too:
 
 $$\frac{22}{7}-\pi=0.00126\ldots$$
 
 Is this good for a fraction with the bottom 7? The fractions with this bottom stand on the number line with gaps of $1/7$. So the nearest one to any number is at most half a gap away, which is $1/14$ or about $0.071$. That is all that one can promise for the bottom 7 alone. The fraction $22/7$ is more than fifty times nearer than that.
 
-![Figure 5. The number line near 3. The fractions with the bottom 7 stand far apart, and one of them almost touches the number.](figs/05-en.svg)
+![Figure 5. The number line near 3. The fractions with the bottom 7 stand far apart, and one of them is very near to the number. Below, this place is enlarged.](figs/05-en.svg)
 
-The lamp explains why some bottoms are so good. Suppose that $q$ jumps bring the lamp to within $\frac1{n+1}$ of a turn from its start, with $q$ not above $n$. Then $q\pi$ is that near to a whole number $p$. Divide by $q$: the fraction $p/q$ misses $\pi$ by at most $\frac1{q(n+1)}$. And $n+1$ is more than $q$, so the mistake is less than $1/q^2$. For $q=7$ this is $1/49$ instead of $1/14$. The larger $q$ is, the more this gains.
+The lamp explains why some bottoms are so good. Forget the exact numbers for a moment, and take only what the ten flashes promise: one of the first nine jumps ends within $\frac1{10}$ of a turn of the start. Here it is jump 7. So $7\pi$ misses a whole number, 22, by at most $\frac1{10}$. Divide by 7, and $\pi$ misses $22/7$ by at most $\frac1{70}$. This is less than $\frac1{49}$, which is $1/7^2$.
 
-| Fraction | Bottom $q$ | What any bottom $q$ gives, $1/(2q)$ | The promise $1/q^2$ | True mistake |
+With letters it is the same. We take the flashes 0 to $n$, and some jump $q$, not above $n$, ends within $\frac1{n+1}$ of a turn of the start. So $q\pi$ misses a whole number $p$ by at most $\frac1{n+1}$. Divide by $q$, and $\pi$ misses $p/q$ by at most $\frac1{q(n+1)}$. Since $n+1$ is more than $q$, this is less than $1/q^2$.
+
+| Fraction | Bottom $q$ | What any bottom $q$ gives, $1/(2q)$ | What the lamp promises for its $q$, $1/q^2$ | True mistake |
 |---|---|---|---|---|
 | 3/1 | 1 | 0.5 | 1 | 0.1416 |
+| 9/3 | 3 | 0.1667 | 0.1111 | 0.1416 |
 | 22/7 | 7 | 0.0714 | 0.0204 | 0.0013 |
 | 333/106 | 106 | 0.0047 | 0.000089 | 0.000083 |
 | 355/113 | 113 | 0.0044 | 0.000078 | 0.0000003 |
 
-The bottom lines were calculated by a machine, and the last one is a prize: after 113 minutes the lamp is about a hundredth of a degree from its start. The table also shows that the promise does not hold for *each* $q$. It holds for some, and the lamp finds them.
+In the first row the promise is no help, for $1$ is more than $0.5$. For the bottom 2 the two are equal, and from 3 on the promise is the better one. But it does not hold for *each* $q$. The nearest fraction with the bottom 3 is $9/3$, and it misses $\pi$ by $0.1416$, which is more than $1/9$. The promise holds for some bottoms, and the lamp finds them. The last two rows were calculated by a machine. After 113 minutes the lamp is about a hundredth of a degree from its start.
 
 ## How many such fractions are there?
 
-For $\pi$ there are endlessly many. Suppose that somebody has a finite list of them. None of them is equal to $\pi$, so each misses it by something, and there is a smallest miss. Now choose $n$ so large that $\frac1{n+1}$ is smaller still. The lamp gives a fraction whose mistake is at most $\frac1{q(n+1)}$, and so it is nearer to $\pi$ than any on the list. The list was not complete.
+For $\pi$ there are endlessly many. Suppose that somebody has a finite list of them. None of them is equal to $\pi$, so each misses it by something, and there is a smallest miss. Now choose $n$ so large that $\frac1{n+1}$ is smaller still. The lamp gives a fraction whose mistake is at most $\frac1{q(n+1)}$. This is not more than $\frac1{n+1}$, and so the fraction is nearer to $\pi$ than any on the list. The list was not complete.
 
-This works for each irrational number. For a fraction it fails, and one sees why at a lamp that jumps by $3/8$ of a turn. After eight jumps it has made exactly three turns and stands at its start. There is nothing left to come nearer to. Any other fraction $p/q$ differs from $3/8$ by at least $\frac1{8q}$, because the difference has the bottom $8q$ and is not 0. This is less than $1/q^2$ only for $q$ below 8, and that leaves finitely many.
+This works for each irrational number. For a fraction it fails. Take a lamp that jumps by $3/8$ of a turn. After eight jumps it has made exactly three turns and stands at its start. So $3/8$ itself has the mistake 0. Which other fractions miss $3/8$ by less than $1/q^2$?
+
+Try the bottom 10. The difference between $3/8$ and a fraction with the bottom 10 can be written with the bottom $8\cdot10=80$, and its top is not 0. So it is at least $\frac1{80}$. But the promise asks for less than $\frac1{100}$, and this cannot be. For each bottom $q$ from 8 on it is the same: the difference is at least $\frac1{8q}$, and this is not less than $\frac1{q^2}$. Only the bottoms 1 to 7 are left, and each of them has only a few fractions near $3/8$. Together these are finitely many.
 
 ![Figure 6. A lamp with the step 3/8. It uses eight directions and comes back exactly at flash 8.](figs/06-en.svg)
 
@@ -118,7 +123,7 @@ Gurrisk rubbed the window clean, and Alice wrote the rule on the pane with her f
 |     Will bring you close to here.
 :::
 
-The mechanic promised to come with the ferry on Tuesday morning. A circle has some order of its own, and so has the lamp. But at the landing people would stand as they had come, tall ones and short ones, and none of them had thought about order at all. Is there any order in such a row?
+The mechanic promised to come with the ferry on Tuesday morning. The lamp had an order that nobody had seen at first. At the landing people would stand as they had come, tall ones and short ones, and none of them had thought about order at all. Is there any order in such a row?
 
 ## The mathematical secret
 
@@ -143,11 +148,11 @@ How to read the signs: $\alpha$ is the number of turns between two flashes, $q$ 
 | Ten gaps | The circle, unrolled | One gap is at most the average |
 | Finer pieces | 72 pieces for 5 degrees | To choose how near is near enough |
 | Good fractions | 22 turns in seven minutes | To come nearer than $1/(2q)$ |
-| Crooked or not | The lamp with $3/8$ | To tell an irrational number from a fraction |
+| Irrational or not | The lamp with $3/8$ | To tell an irrational number from a fraction |
 
 ## Think about it
 
-1. A lamp turns $\sqrt2=1.4142\ldots$ times between two flashes. Find where it stands at the flashes 0 to 5, in parts of a turn with two digits. Which two are nearest to each other, and which fraction do they give for $\sqrt2$?
+1. A lamp turns $\sqrt2=1.4142\ldots$ times between two flashes. Find where it stands at the flashes 0 to 5, in parts of a turn with two digits after the point. Which two are nearest to each other, and which fraction do they give for $\sqrt2$?
 2. Gurrisk wants a lamp that is back within one degree of its start. For how many minutes must he be ready to wait, if he does not know the step?
 3. A lamp jumps by $2/5$ of a turn. Which directions does it use, and when does it return exactly?
 

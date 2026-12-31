@@ -9,15 +9,15 @@ by: "Juno, bồ câu số 10, theo cách hiểu của ông Gurrisk"
 
 Ban ngày Juno là một cô bồ câu can đảm. Đêm xuống thì đang ở đâu Juno đậu luôn ở đấy, và chỉ chịu bay dọc theo luồng sáng của ngọn hải đăng, khi luồng sáng chỉ về phía nhà bồ câu và soi rõ suốt đường về. Đèn không cần chiếu trúng cửa. Lệch không quá năm độ thì Juno vẫn thấy mái nhà.
 
-Khổ nỗi ngọn hải đăng đang hỏng. Đáng lẽ giữa hai lần lóe sáng, đèn quay đúng một vòng, và cứ mỗi phút lại lóe thẳng vào nhà bồ câu. Nhưng người ta đã lắp nhầm một bánh xe. Bề *ngang* của bánh xe bằng đúng một vòng *quanh* vành cái trống nhỏ của đèn. Một vòng quanh bánh xe dài gấp $\pi$ lần bề ngang, nên khi bánh xe quay một vòng, hết một phút, thì cái trống phải quay $\pi$ vòng. Tức là $3{,}14159\ldots$ vòng.
+Khổ nỗi ngọn hải đăng đang hỏng. Đáng lẽ giữa hai lần lóe sáng, đèn quay đúng một vòng, và cứ mỗi phút lại lóe thẳng vào nhà bồ câu. Nhưng người ta đã lắp nhầm một bánh xe. Một sợi dây vòng qua bánh xe ấy và qua cái trống nhỏ có gắn đèn. *Đường kính* của bánh xe lại dài đúng bằng *chu vi* của cái trống. Mà chu vi bánh xe thì gấp $\pi$ lần đường kính của nó. Vì thế khi bánh xe quay một vòng, hết một phút, nó kéo cái trống quay $\pi$ vòng. Tức là $3{,}14159\ldots$ vòng.
 
 Ba vòng trọn thì không đáng kể, vì đèn quay đủ ba vòng lại nhìn về hướng cũ. Phần còn lại là $0{,}14159\ldots$ vòng. Cả vòng có 360 độ, vậy phần ấy là $50{,}973$ độ. Từ lần lóe này sang lần lóe sau, luồng sáng nhảy thêm một góc như thế.
 
-![Hình 1. Bề ngang của bánh xe bằng một vòng quanh cái trống. Bánh xe quay một vòng thì trống quay 3,14 vòng.](figs/01-vi.svg)
+![Hình 1. Đường kính bánh xe bằng chu vi cái trống. Bánh xe quay một vòng thì trống quay 3,14 vòng.](figs/01-vi.svg)
 
 Lần lóe số 0 còn chiếu đúng nhà bồ câu. "Thế bao giờ đèn quay lại chỗ này?" ông Gurrisk hỏi.
 
-Hỏi thế là hỏi hỏng rồi. Số $\pi$ là **số vô tỉ**, nghĩa là không phải phân số của hai số nguyên. Điều này ở đây ta đành tin, vì muốn chứng minh phải cần công cụ của một tập khác. Nếu sau một số lần lóe, chẳng hạn 50, đèn đứng đúng chỗ xuất phát, thì 50 lần $\pi$ sẽ là một số vòng nguyên, và $\pi$ sẽ là phân số có mẫu số 50. Vậy luồng sáng không bao giờ trở lại đúng hẳn chỗ cũ. Một bước nhảy kiểu ấy ta sẽ gọi là bước lệch.
+Đúng hẳn chỗ này thì không bao giờ. Số $\pi$ là **số vô tỉ**, nghĩa là không phải phân số của hai số nguyên. Điều này ở đây ta đành tin, vì muốn chứng minh phải cần công cụ của một tập khác. Nếu sau một số lần lóe, chẳng hạn 50, đèn đứng đúng chỗ xuất phát, thì 50 lần $\pi$ sẽ là một số vòng nguyên, và $\pi$ sẽ là phân số có mẫu số 50. Vậy luồng sáng không bao giờ trở lại đúng hẳn chỗ cũ. Một bước nhảy kiểu ấy ta sẽ gọi là bước lệch.
 
 ## Oliver chạy
 
@@ -26,7 +26,7 @@ Oliver xách đèn lồng đi đón Juno, chạy đến chỗ bờ biển vừa 
 ::: {.verse}
 **Oliver đuổi theo ánh đèn**
 
-| Đèn lóe sáng bên này,
+| Đèn lóe sáng đằng kia,
 | Cậu chạy ào lại đó.
 | Đến nơi, đèn đã tắt,
 | Sáng lại tận đằng nọ.
@@ -53,17 +53,17 @@ Vòng tròn không có góc nào để cái kéo bắt đầu. Nhưng có thể 
 
 Trên hình của cô, đó là lần số 1 và số 8, ở $51{,}0$ và $47{,}8$ độ, rồi cả số 2 và số 9. Nhưng thế vẫn chưa giúp gì cho Juno. Hai lần lóe ấy ở gần *nhau*, còn Juno thì cần một lần lóe ở gần nhà bồ câu.
 
-Đến đây là bước quyết định. Từ lần số 1 đến lần số 8, đèn nhảy bảy bước, và nhảy xong thì đứng lùi lại $3{,}2$ độ so với chỗ ban đầu. Đèn là một cỗ máy, đâu biết mình đang đứng ở chỗ nào. Từ chỗ nào thì bảy bước cũng làm một việc như nhau: lùi đi $3{,}2$ độ. Vậy hãy cho đèn bắt đầu từ nhà bồ câu, ở lần số 0. Bảy bước sau, ở lần số 7, đèn còn thiếu $3{,}2$ độ là đến nhà bồ câu. Từ chỗ gần nhau ta được chỗ gần điểm xuất phát, nhờ một phép trừ: $8-1=7$.
+Nhưng từ điều này ta suy ra được điều kia. Từ lần số 1 đến lần số 8, đèn nhảy bảy bước, và nhảy xong thì đứng lùi lại $3{,}2$ độ so với chỗ ban đầu. Đèn là một cỗ máy, đâu biết mình đang đứng ở chỗ nào. Xuất phát từ đâu thì bảy bước cũng cho kết quả như nhau: lùi $3{,}2$ độ. Vậy hãy cho đèn bắt đầu từ nhà bồ câu, ở lần số 0. Bảy bước sau, ở lần số 7, đèn còn thiếu $3{,}2$ độ là đến nhà bồ câu. Một phép trừ đã đổi "gần nhau" thành "gần chỗ xuất phát": $8-1=7$.
 
-![Hình 3. Vẫn bảy bước ấy, đi từ hai chỗ. Từ lần 1 đến lần 8, và từ lần 0 đến lần 7, luồng sáng đều lùi 3,2 độ.](figs/03-vi.svg)
+![Hình 3. Vẫn bảy bước ấy, đi từ hai chỗ. Từ lần 1 đến lần 8, và từ lần 0 đến lần 7, luồng sáng đều lùi 3,2 độ. Vòng cung xám là đường đi của bảy bước, đã bỏ các vòng trọn.](figs/03-vi.svg)
 
-Ta chỉ dùng đến con số của góc lệch khi vẽ hình. Lập luận thì đúng cho mọi góc, vì chín miếng là quá ít cho mười lần lóe, dù đèn có làm gì đi nữa. Vậy đèn nào kiểu này cũng trở về cách chỗ xuất phát chưa đến 40 độ, sau nhiều nhất chín phút.
+Lập luận này đúng cho mọi góc, vì chín miếng là quá ít cho mười lần lóe, dù đèn có làm gì đi nữa. Vậy đèn nào kiểu này cũng trở về cách chỗ xuất phát chưa đến 40 độ, sau nhiều nhất chín phút.
 
 Thế 40 độ còn xa quá thì sao? Thì cắt nhỏ hơn. Juno cần 5 độ, mà $360/5$ là 72. Lấy 72 miếng và 73 lần lóe, từ số 0 đến số 72. Có hai lần rơi vào cùng một miếng, và số bước giữa hai lần ấy nhiều nhất là 72. Vậy ngay tối thứ Hai, chẳng cần biết góc lệch, ông Gurrisk đã có thể tin chắc rằng trong vòng 72 phút Juno sẽ thấy đường về. Với ngọn đèn này thì chỉ mất bảy phút. Juno bay vào qua cửa sổ, ăn vụn bánh từ túi bên phải, và đòi được công nhận là đúng giờ.
 
 ## Tốt hơn chín miếng một chút
 
-Chín miếng là do Alice chọn, và không có chúng cũng được. Chính mười hướng của đèn đã cắt vòng tròn thành mười khoảng, và các khoảng cộng lại được 360 độ. Theo quy tắc hôm thứ Bảy, có một khoảng không vượt quá mức trung bình, tức là $36$ độ. Hai lần lóe ở hai đầu khoảng ấy là đôi mà ta cần.
+Chín miếng là Alice tự chọn. Bỏ đi cũng chẳng sao. Chính mười hướng của đèn đã cắt vòng tròn thành mười khoảng, và các khoảng cộng lại được 360 độ. Theo quy tắc hôm thứ Bảy, có một khoảng không vượt quá mức trung bình, tức là $36$ độ. Hai lần lóe ở hai đầu khoảng ấy là đôi mà ta cần.
 
 Vậy với nhiều nhất chín bước, đèn về cách chỗ xuất phát không quá một phần mười vòng. Cũng như thế, với nhiều nhất $n$ bước, đèn về cách chỗ xuất phát không quá $\frac1{n+1}$ vòng, vì các lần lóe từ số 0 đến số $n$ tạo ra $n+1$ khoảng. Có thể hứa hơn nữa không? Không thể, nếu hứa cho mọi ngọn đèn. Đèn nào nhảy mỗi bước đúng 36 độ thì trong chín lần lóe đầu tiên sau lúc xuất phát, lần nào cũng còn cách chỗ cũ ít nhất 36 độ.
 
@@ -71,30 +71,35 @@ Vậy với nhiều nhất chín bước, đèn về cách chỗ xuất phát kh
 
 ## Ngọn đèn biết gì về phân số
 
-"Bảy bước là 22 vòng," Oliver bảo. Mỗi bước có ba vòng trọn, bảy bước là 21, còn vòng cuối thì chính cậu đã chạy. Cậu nói gần đúng. Bảy bước là $7\pi\approx21{,}99115$ vòng, còn $22$ vòng thì dài hơn thế $0{,}00885$ vòng, vẫn là $3{,}2$ độ khi nãy. Nếu $7\pi$ gần bằng 22 thì $\pi$ gần bằng $22/7$. Sai số nhỏ hơn $0{,}00885$ bảy lần:
+"Bảy bước là 22 vòng," Oliver bảo. Mỗi bước có ba vòng trọn, bảy bước là 21 vòng. Phần còn lại của mỗi bước là $0{,}14159\ldots$ vòng, và bảy phần ấy gộp lại được gần một vòng nữa, đúng cái vòng quanh đảo mà cậu đã chạy. Vậy cậu nói gần đúng. Bảy bước là $7\pi\approx21{,}99115$ vòng, còn $22$ vòng thì dài hơn thế $0{,}00885$ vòng, vẫn là $3{,}2$ độ khi nãy. Nếu $7\pi$ gần bằng 22 thì $\pi$ gần bằng $22/7$. Từ $7\pi$ và 22 sang $\pi$ và $22/7$, ta đã chia cho 7, nên sai số cũng được chia cho 7:
 
 $$\frac{22}{7}-\pi=0{,}00126\ldots$$
 
-Với một phân số có mẫu số 7 thì như thế có tốt không? Trên trục số, các phân số có mẫu số 7 đứng cách nhau từng quãng $1/7$. Vậy lấy số nào thì phân số gần nhất cũng cách số ấy nhiều nhất nửa quãng, tức là $1/14$, chừng $0{,}071$. Chỉ biết mẫu số là 7 thì ta hứa được đến thế thôi. Phân số $22/7$ thì gần hơn thế hơn năm mươi lần.
+Với một phân số có mẫu số 7 thì như thế có tốt không? Trên trục số, các phân số có mẫu số 7 đứng cách nhau từng quãng $1/7$. Vậy lấy số nào thì phân số gần nhất cũng cách số ấy nhiều nhất nửa quãng, tức là $1/14$, chừng $0{,}071$. Chỉ biết mẫu số là 7 thì ta hứa được đến thế thôi. Phân số $22/7$ còn gần hơn thế, gấp trên năm mươi lần.
 
-![Hình 5. Trục số ở gần số 3. Các phân số có mẫu số 7 đứng xa nhau, và một phân số gần như chạm vào số pi.](figs/05-vi.svg)
+![Hình 5. Trục số ở gần số 3. Các phân số có mẫu số 7 đứng xa nhau, và một phân số ở rất gần số pi. Bên dưới là chỗ ấy được phóng to.](figs/05-vi.svg)
 
-Ngọn đèn cho biết vì sao có những mẫu số tốt đến vậy. Giả sử sau $q$ bước, đèn về cách chỗ xuất phát không quá $\frac1{n+1}$ vòng, với $q$ không vượt quá $n$. Khi ấy $q\pi$ gần một số nguyên $p$ đến chừng ấy. Chia cho $q$: phân số $p/q$ lệch khỏi $\pi$ nhiều nhất $\frac1{q(n+1)}$. Mà $n+1$ lớn hơn $q$, nên sai số nhỏ hơn $1/q^2$. Với $q=7$ thì được $1/49$ thay vì $1/14$. Mẫu số $q$ càng lớn thì càng lợi.
+Ngọn đèn cho biết vì sao có những mẫu số tốt đến vậy. Hãy tạm quên các số chính xác, và chỉ dùng điều mà mười lần lóe đã hứa: trong chín bước đầu, có một bước đưa đèn về cách chỗ xuất phát không quá $\frac1{10}$ vòng. Ở đây là bước 7. Vậy $7\pi$ lệch khỏi một số nguyên, là 22, nhiều nhất $\frac1{10}$. Chia cho 7, ta thấy $\pi$ lệch khỏi $22/7$ nhiều nhất $\frac1{70}$. Số này nhỏ hơn $\frac1{49}$, tức là $1/7^2$.
 
-| Phân số | Mẫu số $q$ | Mẫu số $q$ nào cũng cho được, $1/(2q)$ | Lời hứa $1/q^2$ | Sai số thật |
+Nói bằng chữ thì cũng thế. Ta lấy các lần lóe từ số 0 đến số $n$, và có một bước $q$ nào đó, không vượt quá $n$, đưa đèn về cách chỗ xuất phát không quá $\frac1{n+1}$ vòng. Vậy $q\pi$ lệch khỏi một số nguyên $p$ nhiều nhất $\frac1{n+1}$. Chia cho $q$, ta thấy $\pi$ lệch khỏi $p/q$ nhiều nhất $\frac1{q(n+1)}$. Vì $n+1$ lớn hơn $q$ nên số này nhỏ hơn $1/q^2$.
+
+| Phân số | Mẫu số $q$ | Mẫu số $q$ nào cũng cho được, $1/(2q)$ | Ngọn đèn hứa cho mẫu $q$ của nó, $1/q^2$ | Sai số thật |
 |---|---|---|---|---|
 | 3/1 | 1 | 0,5 | 1 | 0,1416 |
+| 9/3 | 3 | 0,1667 | 0,1111 | 0,1416 |
 | 22/7 | 7 | 0,0714 | 0,0204 | 0,0013 |
 | 333/106 | 106 | 0,0047 | 0,000089 | 0,000083 |
 | 355/113 | 113 | 0,0044 | 0,000078 | 0,0000003 |
 
-Hai hàng cuối do máy tính ra, và hàng chót là một món quà: sau 113 phút, đèn chỉ còn cách chỗ xuất phát chừng một phần trăm độ. Bảng này cũng không nói rằng *mẫu số nào* cũng giữ được lời hứa. Chỉ một số mẫu số làm được, và ngọn đèn tìm ra chúng.
+Ở hàng đầu, lời hứa chẳng giúp được gì, vì $1$ lớn hơn $0{,}5$. Với mẫu số 2 thì hai bên bằng nhau, và từ 3 trở đi lời hứa tốt hơn. Nhưng không phải *mẫu số nào* cũng giữ được lời hứa. Phân số gần nhất có mẫu số 3 là $9/3$, lệch khỏi $\pi$ đến $0{,}1416$, nhiều hơn $1/9$. Chỉ một số mẫu số giữ được, và ngọn đèn tìm ra chúng. Hai hàng cuối do máy tính ra. Sau 113 phút, đèn chỉ còn cách chỗ xuất phát chừng một phần trăm độ.
 
 ## Có bao nhiêu phân số như thế?
 
-Với $\pi$ thì có vô hạn. Giả sử có người đưa ra một danh sách hữu hạn. Không phân số nào trong đó bằng $\pi$, nên phân số nào cũng lệch một chút, và có một độ lệch nhỏ nhất. Bây giờ chọn $n$ lớn đến mức $\frac1{n+1}$ còn nhỏ hơn cả độ lệch ấy. Ngọn đèn cho ta một phân số có sai số không quá $\frac1{q(n+1)}$, nên phân số này gần $\pi$ hơn mọi phân số trong danh sách. Vậy danh sách ấy chưa đủ.
+Với $\pi$ thì có vô hạn. Giả sử có người đưa ra một danh sách hữu hạn. Không phân số nào trong đó bằng $\pi$, nên phân số nào cũng lệch một chút, và có một độ lệch nhỏ nhất. Bây giờ chọn $n$ lớn đến mức $\frac1{n+1}$ còn nhỏ hơn cả độ lệch ấy. Ngọn đèn cho ta một phân số có sai số không quá $\frac1{q(n+1)}$. Số này không vượt quá $\frac1{n+1}$, nên phân số ấy gần $\pi$ hơn mọi phân số trong danh sách. Vậy danh sách ấy chưa đủ.
 
-Số vô tỉ nào cũng làm được như thế. Với một phân số thì không, và một ngọn đèn nhảy mỗi bước $3/8$ vòng sẽ cho thấy vì sao. Sau tám bước đèn đã quay đúng ba vòng và đứng ngay chỗ xuất phát. Không còn gì để đến gần hơn nữa. Phân số $p/q$ nào khác $3/8$ cũng cách $3/8$ ít nhất $\frac1{8q}$, vì hiệu của chúng có mẫu số $8q$ và không bằng 0. Con số ấy chỉ nhỏ hơn $1/q^2$ khi $q$ nhỏ hơn 8, nên chỉ còn lại hữu hạn phân số.
+Số vô tỉ nào cũng làm được như thế. Với một phân số thì không. Hãy lấy ngọn đèn nhảy mỗi bước $3/8$ vòng. Sau tám bước, đèn đã quay đúng ba vòng và đứng ngay chỗ xuất phát. Vậy chính $3/8$ có sai số bằng 0. Còn những phân số nào khác lệch khỏi $3/8$ chưa đến $1/q^2$?
+
+Hãy thử mẫu số 10. Hiệu giữa $3/8$ và một phân số có mẫu số 10 viết được với mẫu số $8\cdot10=80$, và tử số không bằng 0. Vậy hiệu ấy ít nhất là $\frac1{80}$. Nhưng lời hứa đòi hiệu nhỏ hơn $\frac1{100}$, và điều đó không thể xảy ra. Mẫu số $q$ nào từ 8 trở lên cũng thế: hiệu ít nhất là $\frac1{8q}$, mà số này không nhỏ hơn $\frac1{q^2}$. Chỉ còn các mẫu số từ 1 đến 7, và mỗi mẫu số chỉ có vài phân số ở gần $3/8$. Gộp lại thì chỉ có hữu hạn phân số.
 
 ![Hình 6. Ngọn đèn có bước nhảy 3/8 vòng. Đèn dùng tám hướng và về đúng chỗ cũ ở lần lóe số 8.](figs/06-vi.svg)
 
@@ -108,14 +113,14 @@ Số vô tỉ nào cũng làm được như thế. Với một phân số thì k
 **Bước lệch**
 
 | Bước đi lệch mãi quanh vòng,
-| Không khi nào trúng vào trong chỗ đầu.
+| Muốn về đúng chỗ, đừng hòng được đâu.
 | Nhưng đi cho đủ dài lâu,
 | Phải hai bước nọ gần nhau một lần.
-| Giữa hai bước đó, đếm dần,
-| Đi thêm bằng ấy, lại gần chỗ xưa.
+| Đếm xem cách mấy bước chân,
+| Đi ngần bước ấy, lại gần chỗ xưa.
 :::
 
-Người thợ máy hẹn sáng thứ Ba sẽ đi phà sang sửa. Vòng tròn vốn đã có trật tự của mình, ngọn đèn cũng thế. Nhưng ở bến phà, người ta đến sao thì đứng vậy, người cao người thấp, chẳng ai nghĩ gì đến trật tự. Trong một hàng người như thế có trật tự nào không?
+Người thợ máy hẹn sáng thứ Ba sẽ đi phà sang sửa. Ngọn đèn có một trật tự mà lúc đầu chẳng ai nhìn ra. Còn ở bến phà, người ta đến sao thì đứng vậy, người cao người thấp, chẳng ai nghĩ gì đến trật tự. Trong một hàng người như thế có trật tự nào không?
 
 ## Bí mật toán học
 
@@ -127,9 +132,9 @@ Người thợ máy hẹn sáng thứ Ba sẽ đi phà sang sửa. Vòng tròn v
 >
 > $$\Bigl\lvert\alpha-\frac pq\Bigr\rvert\le\frac1{q(n+1)}<\frac1{q^2}.$$
 >
-> **Có bao nhiêu.** Nếu $\alpha$ là số vô tỉ thì có vô hạn phân số $p/q$ có sai số nhỏ hơn $1/q^2$. Nếu $\alpha$ là một phân số thì chỉ có hữu hạn.
+> **Có bao nhiêu.** Nếu $\alpha$ là số vô tỉ thì có vô hạn phân số $p/q$ có sai số nhỏ hơn $1/q^2$. Nếu $\alpha$ là số hữu tỉ thì chỉ có hữu hạn phân số như thế.
 
-Cách đọc các ký hiệu: $\alpha$ là số vòng đèn quay giữa hai lần lóe, $q$ là số bước nhảy, và $p$ là số vòng nguyên gần nhất. Hai vạch trong $\lvert x\rvert$ chỉ độ lớn của $x$, bỏ dấu đi, nên $\lvert q\alpha-p\rvert$ là khoảng cách từ đèn đến chỗ xuất phát, tính bằng vòng. Số vô tỉ là số không viết được thành phân số của hai số nguyên.
+Cách đọc các ký hiệu: $\alpha$ là số vòng đèn quay giữa hai lần lóe, $q$ là số bước nhảy, và $p$ là số vòng nguyên gần nhất. Hai vạch trong $\lvert x\rvert$ chỉ độ lớn của $x$, bỏ dấu đi, nên $\lvert q\alpha-p\rvert$ là khoảng cách từ đèn đến chỗ xuất phát, tính bằng vòng. Số hữu tỉ là số viết được thành phân số của hai số nguyên, như $3/8$. Số vô tỉ là số không viết được như thế.
 
 ## Sổ tay của Alice
 
@@ -140,11 +145,11 @@ Cách đọc các ký hiệu: $\alpha$ là số vòng đèn quay giữa hai lầ
 | Mười khoảng | Vòng tròn trải thẳng | Có một khoảng không quá mức trung bình |
 | Cắt nhỏ hơn | 72 miếng cho 5 độ | Muốn gần đến đâu thì chọn đến đó |
 | Phân số tốt | 22 vòng trong bảy phút | Đến gần hơn $1/(2q)$ |
-| Lệch hay không lệch | Ngọn đèn $3/8$ vòng | Phân biệt số vô tỉ với phân số |
+| Vô tỉ hay hữu tỉ | Ngọn đèn $3/8$ vòng | Phân biệt hai loại số ấy |
 
 ## Thử nghĩ xem
 
-1. Một ngọn đèn quay $\sqrt2=1{,}4142\ldots$ vòng giữa hai lần lóe. Hãy tìm chỗ đứng của đèn ở các lần lóe từ số 0 đến số 5, tính bằng phần của một vòng, lấy hai chữ số. Hai lần nào gần nhau nhất, và chúng cho phân số nào gần $\sqrt2$?
+1. Một ngọn đèn quay $\sqrt2=1{,}4142\ldots$ vòng giữa hai lần lóe. Hãy tìm chỗ đứng của đèn ở các lần lóe từ số 0 đến số 5, tính bằng phần của một vòng, lấy hai chữ số sau dấu phẩy. Hai lần nào gần nhau nhất, và chúng cho phân số nào gần $\sqrt2$?
 2. Ông Gurrisk muốn đèn về cách chỗ xuất phát không quá một độ. Nếu không biết bước nhảy thì ông phải sẵn sàng chờ bao nhiêu phút?
 3. Một ngọn đèn nhảy mỗi bước $2/5$ vòng. Đèn dùng những hướng nào, và khi nào thì về đúng chỗ cũ?
 
@@ -154,6 +159,6 @@ Cách đọc các ký hiệu: $\alpha$ là số vòng đèn quay giữa hai lầ
 
 ## Ghi chú lịch sử
 
-**Phân số từ một cuốn sách đã mất.** Zu Chongzhi (Tổ Xung Chi), sống ở Trung Quốc từ năm 429 đến năm 501, đưa ra hai phân số cho $\pi$. Ông gọi $22/7$ là giá trị gần đúng và $355/113$ là giá trị chính xác, và ông biết rằng số ấy nằm giữa $3{,}1415926$ và $3{,}1415927$. Sử nhà Tùy có chép lại điều này. Cuốn sách trình bày phương pháp của ông đã mất, nên không ai biết ông tìm ra phân số thứ hai bằng cách nào. Phân số ấy nằm ở hàng cuối trong bảng ở trên, và không phân số nào có mẫu số nhỏ hơn mà gần $\pi$ hơn.
+**Phân số từ một cuốn sách đã mất.** Zu Chongzhi (Tổ Xung Chi), sống ở Trung Quốc từ năm 429 đến năm 501, đưa ra hai phân số cho $\pi$. Ông gọi $22/7$ là giá trị gần đúng và $355/113$ là giá trị chính xác, và ông biết rằng số ấy nằm giữa $3{,}1415926$ và $3{,}1415927$. Tùy thư, bộ sử của nhà Tùy, có chép lại điều này. Cuốn sách trình bày phương pháp của ông đã mất, nên không ai biết ông tìm ra phân số thứ hai bằng cách nào. Phân số ấy nằm ở hàng cuối trong bảng ở trên, và không phân số nào có mẫu số nhỏ hơn mà gần $\pi$ hơn.
 
 *Nguồn: MacTutor History of Mathematics, Đại học St Andrews, "Zu Chongzhi".*

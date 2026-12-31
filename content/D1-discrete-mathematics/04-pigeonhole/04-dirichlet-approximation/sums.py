@@ -5,7 +5,7 @@ from math import floor, pi, sqrt
 STEP = pi % 1 * 360                      # degrees that are left after the full turns
 FLASH = [k * STEP % 360 for k in range(10)]
 PIECE = [floor(d / 40) for d in FLASH]
-NEAR = [(3, 1), (22, 7), (333, 106), (355, 113)]
+NEAR = [(3, 1), (9, 3), (22, 7), (333, 106), (355, 113)]
 
 
 def gaps(angles):
@@ -34,10 +34,10 @@ if __name__ == '__main__':
     # the fractions
     assert round(7 * pi, 4) == 21.9911 and round(22 - 7 * pi, 4) == .0089 and round(22 / 7 - pi, 5) == .00126
     assert round((22 - 7 * pi) * 360, 1) == 3.2 and round(1 / 14, 3) == .071 and 50 < (1 / 14) / (22 / 7 - pi) < 60
-    assert [round(1 / (2 * q), 4) for _, q in NEAR] == [.5, .0714, .0047, .0044]
-    assert [round(1 / q ** 2, 6) for _, q in NEAR] == [1, .020408, .000089, .000078]
-    assert [round(abs(pi - p / q), 7) for p, q in NEAR] == [.1415927, .0012645, .0000832, .0000003]
-    assert all(abs(pi - p / q) < 1 / q ** 2 for p, q in NEAR)
+    assert [round(1 / (2 * q), 4) for _, q in NEAR] == [.5, .1667, .0714, .0047, .0044]
+    assert [round(1 / q ** 2, 6) for _, q in NEAR] == [1, .111111, .020408, .000089, .000078]
+    assert [round(abs(pi - p / q), 7) for p, q in NEAR] == [.1415927, .1415927, .0012645, .0000832, .0000003]
+    assert [abs(pi - p / q) < 1 / q ** 2 for p, q in NEAR] == [True, False, True, True, True] and round(3 * pi) == 9
     assert round(abs(113 * pi - 355) * 360, 3) == .011
     assert all(abs(pi - round(q * pi) / q) > abs(pi - 355 / 113) for q in range(1, 113))
     # Dirichlet for some numbers and all n up to 200
