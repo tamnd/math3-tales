@@ -32,11 +32,12 @@ if __name__ == '__main__':
     assert round(low, 2) == .46 and round(fac(low), 4) == .8856
     # the hump of ten
     assert round((10 / e) ** 10) == 453999 and factorial(10) == 3628800 and hump(10, 10) > hump(9.9, 10) and hump(10, 10) > hump(10.1, 10)
-    # the hump of a hundred beside the bell
-    rows = {-20: (.099, .135), -10: (.585, .607), 0: (1, 1), 10: (.626, .607), 20: (.171, .135)}
-    for u, row in rows.items():
-        got = exp(100 * log(1 + u / 100) - u), exp(-u * u / 200)
+    # the hump beside the bell, for ten and for a hundred
+    rows = {(10, -4): (.330, .449), (10, -2): (.793, .819), (10, 0): (1, 1), (10, 2): (.838, .819), (10, 4): (.530, .449), (100, 12): (.513, .487)}
+    for (n, u), row in rows.items():
+        got = exp(n * log(1 + u / n) - u), exp(-u * u / (2 * n))
         assert tuple(round(v, 3) for v in got) == row
+    assert round(log(1.1), 4) == .0953 and round(.1 - .1 ** 2 / 2, 4) == .095
     # Stirling
     for n, a, d in ((1, .9221, 4), (2, 1.919, 3), (5, 118.02, 2), (10, 3598696, 0)):
         assert round(stirling(n), d) == a
@@ -51,5 +52,6 @@ if __name__ == '__main__':
     for k in range(1, 11):
         p *= (2 * k / (2 * k - 1)) * (2 * k / (2 * k + 1))
     assert round(p, 3) == 1.534 and round(pi / 2, 3) == 1.571
+    assert isclose(2 * (2 / 3 * 4 / 5) ** 2, 2 * 2 / 3 * 4 / 3 * 4 / 5 * 2 / 5)
     assert isclose(gamma(.5), sqrt(pi)) and round(sqrt(pi), 3) == 1.772
     print('ok')

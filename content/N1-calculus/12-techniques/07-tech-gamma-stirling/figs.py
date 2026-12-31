@@ -6,7 +6,7 @@ from sums import fac, hump
 
 TEXT = {
     'en': dict(what='over 1/2: ?', wells='number of wells', orders='number of orders', area='area {}', root='√t · e^(−t)', half='one half', whole='the whole bell: √π', same='both areas 0.8862',
-               low='lowest near 0.46: 0.8856', wall='wall at −1', at='(1/2)! = 0.8862', hump='hump for 10', bell='bell e^(−u²/20)', u='distance u from the top',
+               low='between 0 and 1 never below 0.8856', wall='wall at −1', at='(1/2)! = 0.8862', hump='hump for 10', bell='bell e^(−u²/20)', u='place u, counted from the top',
                road={'m': ('The machine: ∫ tⁿ e^(−t) dt', 'a wheel for n'), 'b': ('The bell: area √π', 'from the hill of sand'), 'n': ('n whole', 'by parts: n!'), 'h': ('n = 1/2', '½√π ≈ 0.8862'), 's': ('n large', '√(2πn) · (n/e)ⁿ')},
                titles=['Points at 0!, 1!, 2!, 3! and 4!, and a dashed line with a question mark at one half',
                        'Three humps under t, t² and t³ times e^(-t), with the areas 1, 2 and 6',
@@ -14,9 +14,9 @@ TEXT = {
                        'The curve of x! from -1 to 3.4 through the points of the factorials, with a wall at -1',
                        'The hump of t to the 10 times e^(-t), divided by its height, and a bell around the same top',
                        'The machine leads to n!, to one half and to large n. The bell leads to the last two as well']),
-    'vi': dict(what='trên 1/2: ?', wells='số giếng', orders='số thứ tự', area='diện tích {}', root='√t · e^(−t)', half='một nửa', whole='cả quả chuông: √π', same='hai diện tích đều là 0,8862',
-               low='thấp nhất gần 0,46: 0,8856', wall='bức tường ở −1', at='(1/2)! = 0,8862', hump='cái bướu ứng với 10', bell='quả chuông e^(−u²/20)', u='khoảng cách u tới đỉnh',
-               road={'m': ('Cỗ máy: ∫ tⁿ e^(−t) dt', 'bánh xe chỉnh n'), 'b': ('Quả chuông: diện tích √π', 'nhờ ngọn đồi cát'), 'n': ('n nguyên', 'tính từng phần: n!'), 'h': ('n = 1/2', '½√π ≈ 0,8862'), 's': ('n lớn', '√(2πn) · (n/e)ⁿ')},
+    'vi': dict(what='trên 1/2: ?', wells='số giếng', orders='số cách xếp thứ tự', area='diện tích {}', root='√t · e^(−t)', half='một nửa', whole='cả quả chuông: √π', same='hai diện tích đều là 0,8862',
+               low='giữa 0 và 1 không thấp hơn 0,8856', wall='bức tường ở −1', at='(1/2)! = 0,8862', hump='cái bướu ứng với 10', bell='quả chuông e^(−u²/20)', u='độ lệch u so với đỉnh',
+               road={'m': ('Cỗ máy: ∫ tⁿ e^(−t) dt', 'có núm chỉnh n'), 'b': ('Quả chuông: diện tích √π', 'nhờ ngọn đồi cát'), 'n': ('n nguyên', 'tính từng phần: n!'), 'h': ('n = 1/2', '½√π ≈ 0,8862'), 's': ('n lớn', '√(2πn) · (n/e)ⁿ')},
                titles=['Các điểm 0!, 1!, 2!, 3! và 4!, và một đường đứt nét với dấu hỏi ở một phần hai',
                        'Ba cái bướu dưới t, t² và t³ nhân với e^(-t), diện tích 1, 2 và 6',
                        'Bên trái là diện tích dưới √t nhân e^(-t), bên phải là quả chuông với nửa phải được tô. Hai diện tích đều là 0,8862',
@@ -101,15 +101,14 @@ def curve(t, num):
         s.line(X(0) - 4, Y(i), X(0) + 4, Y(i), INK, 1.5)
         s.text(X(0) - 10, Y(i) + 5, i, at='end', size=14)
     s.line(X(-1), 320, X(-1), 30, GREY, 1.8, '6 5')
-    s.text(X(-1) - 10, 370, t['wall'], INK, 'start', size=14)
+    s.text(X(-1) - 25, 368, t['wall'], INK, 'start', size=14)
     s.curve([(X(i / 100), Y(fac(i / 100))) for i in range(-88, 332, 2)], BLUE, 3)
     for i in range(4):
         s.dot(X(i), Y(factorial(i)), BLUE, 6)
     s.dot(X(.5), Y(fac(.5)), ORANGE, 6)
     s.line(X(.5), Y(fac(.5)) - 8, X(.75), Y(3.5), GREY, 1.2)
     s.text(X(.55), Y(3.8), t['at'], ORANGE, 'start', bold=True)
-    s.line(X(.46), Y(.7), X(.75), 356, GREY, 1.2)
-    s.text(X(.8), 366, t['low'], INK, 'start', size=14)
+    s.text(X(0) - 4, 368, t['low'], INK, 'start', size=14)
     return s
 
 

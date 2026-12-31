@@ -12,60 +12,64 @@ He asked at the office of the Lower Village whether he could leave the box empty
 ::: {.verse}
 **Box Fourteen**
 
-| A form came in, and it was proud,
+| The digger had a form to write,
 |     With boxes in a row,
-| And not one blank would be allowed:
-|     The heading told him so.
+| And none of them could stay all white:
+|     The office told him so.
 |
 | "How many orders?" asked the box.
-|     The digger scratched his head.
+|     He sat and scratched his head.
 | "I've dug one half, and mostly rocks.
 |     So half a one?" he said.
 :::
 
-There are no orders of half a well, and the professor said so. Nobody can count them. But one can ask something else: is there a number that fits between $0!=1$ and $1!=1$ by the rules of the factorial? For this we need a way to get at $n!$ that does not count.
+There are no orders of half a well, and the professor said so. Nobody can count them. But one can ask something else. Walk down the factorials: $4!=24$, divided by $4$ this is $3!=6$, divided by $3$ it is $2!=2$, and divided by $2$ it is $1!=1$. One step more, divided by $1$, and one gets $0!=1$. So this is the value that one gives to $0!$. Is there also a number for $\frac12$, between $0!$ and $1!$, that follows the same rule? For this we need a way to get at $n!$ that does not count.
 
 ![Figure 1. The factorials are points. The question is what belongs over one half.](figs/01-en.svg)
 
 ## A machine for factorials
 
-The one rule that a factorial follows from step to step is $n!=n\cdot(n-1)!$. A factor comes down, and the number becomes smaller by one. That is just what a power does in integration by parts! Take the area
+The rule of the walk is $n!=n\cdot(n-1)!$. A factor comes down, and the number becomes smaller by one. A power does the same when one takes its derivative: $t^3$ becomes $3t^2$. So let us look for the factorial in an area with a power:
 
 $$\int_0^\infty t^n\,e^{-t}\,dt .$$
 
-For $n=0$ it is $1$. For $n=3$ we go by parts. The factor $t^3$ is made simpler, and $-e^{-t}$ is the tool for the other one:
+For $n=0$ it is $1$. For $n=3$ we go by parts, that is, we read the product rule backwards. We take the derivative of $t^3$, and for the other factor $e^{-t}$ the tool $-e^{-t}$:
 
 $$\int_0^\infty t^3e^{-t}\,dt=\Bigl[-t^3e^{-t}\Bigr]_0^\infty+3\int_0^\infty t^2e^{-t}\,dt .$$
 
-The bracket is $0$ at the lower end. At the far end $e^{-t}$ wins against each power. For $t=5$ the product $t^3e^{-t}$ is still $0.84$, for $t=10$ it is $0.045$, and for $t=20$ only $0.00002$. So the bracket falls away, and the area for $3$ is three times the area for $2$. In the same way that one is twice the area for $1$, and that is once the area for $0$. All together this gives $3\cdot2\cdot1\cdot1=6$, and with $n$ in place of $3$
+The bracket means the value at the upper end minus the value at the lower end. At the lower end it is $0$. At the far end $e^{-t}$ wins against each power. For $t=5$ the product $t^3e^{-t}$ is still $0.84$, for $t=10$ it is $0.045$, and for $t=20$ only $0.00002$. So the bracket falls away, and the area for $3$ is three times the area for $2$. In the same way that one is twice the area for $1$, and that is once the area for $0$. All together this gives $3\cdot2\cdot1\cdot1=6$, and with $n$ in place of $3$
 
 $$\int_0^\infty t^n\,e^{-t}\,dt=n! .$$
 
 ![Figure 2. The areas under t, t² and t³, each times e^(−t), are 1, 2 and 6.](figs/02-en.svg)
 
-An endless area, and out comes a whole number. And now look at the left side once more. Nothing in it says that $n$ has to be a whole number. One can turn the wheel to $\frac12$. The area stays finite, because $\sqrt t$ is never more than $1+t$, and for $1$ and for $t$ the areas are finite.
+Now look at the left side once more. Nothing in it says that $n$ has to be a whole number. It is as if the machine had a wheel for $n$, and one can turn the wheel to $\frac12$. The area stays finite, because $\sqrt t$ is never more than $1+t$, and for $1$ and for $t$ the areas are finite.
 
 ## The wheel stands at one half
 
-For $x!$ we take from now on the area with $t^x$, for each $x$ for which it is finite. This is not proved, it is agreed. But the agreement keeps the rule: by parts one gets $x!=x\cdot(x-1)!$ again, between the whole numbers too. One could draw other curves through the points, with waves between them. If one asks for the rule and also for a curve that bends upwards in a certain regular way, only this one is left. That is a theorem, and we take it on trust.
+For $x!$ we take from now on the area with $t^x$, for each $x$ for which it is finite. This is an agreement, and nobody has to prove it. It is a good one, because it keeps the rule: by parts one gets $x!=x\cdot(x-1)!$ again, between the whole numbers too. One could draw other curves through the points that keep the rule, with waves between them. But if one also asks that the curve of $\ln(x!)$ never bends downwards, only ours is left. That is a theorem, and we take it on trust.
 
 So box $14$ needs the area under $\sqrt t\,e^{-t}$. The professor changed the variable, $t=x^2$ and $dt=2x\,dx$. Then $\sqrt t=x$, and
 
 $$\bigl(\tfrac12\bigr)!=\int_0^\infty\sqrt t\,e^{-t}\,dt=\int_0^\infty x\cdot2x\,e^{-x^2}\,dx .$$
 
-The part $2x\,e^{-x^2}$ has the tool $-e^{-x^2}$. By parts the $x$ goes away, the bracket is $0$ at both ends, and what remains is $\int_0^\infty e^{-x^2}\,dx$. This is one half of the bell curve. The area of the whole bell is $\sqrt\pi$, as the last tale found with a hill of sand. So
+Once more we go by parts. The factor $2x\,e^{-x^2}$ has the tool $-e^{-x^2}$, and the factor $x$ has the derivative $1$:
+
+$$\int_0^\infty x\cdot2x\,e^{-x^2}\,dx=\Bigl[-x\,e^{-x^2}\Bigr]_0^\infty+\int_0^\infty e^{-x^2}\,dx .$$
+
+The bracket is $0$ at both ends. What remains is one half of the bell curve. The area of the whole bell is $\sqrt\pi$, as the last tale found with a hill of sand. So
 
 $$\bigl(\tfrac12\bigr)!=\tfrac12\sqrt\pi\approx0.8862 .$$
 
 ![Figure 3. The area under √t times e^(−t) is as large as one half of the bell.](figs/03-en.svg)
 
-The digger wrote "$\frac12\sqrt\pi$" in box $14$, and it just fitted. With the rule one gets the next values for nothing.
+The digger wrote "$\frac12\sqrt\pi$" in box $14$, and it just fitted. From this one value the rule gives the next ones.
 
 | $x$ | $0$ | $\frac12$ | $1$ | $\frac32$ | $2$ | $\frac52$ | $3$ |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | $x!$ | 1 | 0.8862 | 1 | 1.3293 | 2 | 3.3234 | 6 |
 
-For example $\frac32!=\frac32\cdot0.8862\approx1.3293$. Between $0$ and $1$ the curve sags a little. Its lowest point is near $0.46$, with the height $0.8856$. And to the left it ends at a wall. At $-1$ the area would be that under $\frac{e^{-t}}t$, and near $0$ this is as endless as the area under $\frac1t$. So $(-1)!$ has no value.
+For example $\bigl(\frac32\bigr)!=\frac32\cdot0.8862\approx1.3293$. Between $0$ and $1$ the curve sags a little. Its lowest point is near $0.46$, with the height $0.8856$. And to the left it ends at a wall. At $-1$ the area would be that under $\frac{e^{-t}}t$, and near $0$ this is as endless as the area under $\frac1t$. So $(-1)!$ has no value.
 
 ![Figure 4. The curve of x!. It goes through all the points, sags between 0 and 1, and climbs up a wall at −1.](figs/04-en.svg)
 
@@ -75,24 +79,36 @@ On Friday the form came back. The office had no objection to $\pi$. But now it w
 
 The same machine helps, if one looks at the shape of the area. Let us begin with $10!$, the area under $t^{10}e^{-t}$. The derivative is $t^9e^{-t}(10-t)$. So the curve goes up as far as $t=10$ and down after that. It is a hump, and its top has the height $10^{10}e^{-10}=\bigl(\frac{10}e\bigr)^{10}\approx453\,999$. For each $n$ the top is at $t=n$ and $\bigl(\frac ne\bigr)^n$ high.
 
-How wide is the hump? Go a distance $u$ from the top, to $t=n+u$, and divide by the height of the top. What remains is $\bigl(1+\frac un\bigr)^ne^{-u}$. Its logarithm is $n\ln\bigl(1+\frac un\bigr)-u$. For a small $h$ one has $\ln(1+h)\approx h-\frac{h^2}2$. With $h=\frac un$ this gives $u-\frac{u^2}{2n}-u$, and the two $u$ cancel. So near the top the hump looks like
+How wide is the hump? We stay with $10!$ and go $2$ to the right of the top, to $t=12$. The height there, divided by the height of the top, is
+
+$$\frac{12^{10}\,e^{-12}}{10^{10}\,e^{-10}}=\Bigl(1+\frac2{10}\Bigr)^{10}e^{-2}\approx0.838 .$$
+
+In the same way one gets $\bigl(1+\frac un\bigr)^ne^{-u}$ for $n!$ and the place $t=n+u$. To see what this is, take the logarithm. It is $n\ln\bigl(1+\frac un\bigr)-u$.
+
+For a small $h$ the number $\ln(1+h)$ is nearly $h-\frac{h^2}2$. For $h=0.1$ the two are $0.0953$ and $0.0950$. (Their derivatives $\frac1{1+h}$ and $1-h$ are nearly the same too.) We put in $h=\frac un$:
+
+$$n\Bigl(\frac un-\frac{u^2}{2n^2}\Bigr)-u=-\frac{u^2}{2n} .$$
+
+This was the logarithm. So near the top the hump looks like
 
 $$e^{-u^2/(2n)} .$$
 
-That is a bell! For $n=100$ one can compare them.
+That is a bell! For $n=10$ one can compare them.
 
-| Distance $u$ from the top | $-20$ | $-10$ | $0$ | $10$ | $20$ |
+| Place $u$, counted from the top | $-4$ | $-2$ | $0$ | $2$ | $4$ |
 |---|---:|---:|---:|---:|---:|
-| Hump divided by its height | 0.099 | 0.585 | 1 | 0.626 | 0.171 |
-| Bell $e^{-u^2/200}$ | 0.135 | 0.607 | 1 | 0.607 | 0.135 |
+| Hump divided by its height | 0.330 | 0.793 | 1 | 0.838 | 0.530 |
+| Bell $e^{-u^2/20}$ | 0.449 | 0.819 | 1 | 0.819 | 0.449 |
 
-It is not the same, but near the top it is close, and it gets better as $n$ grows. The bell $e^{-u^2/(2n)}$ is the bell $e^{-x^2}$ stretched by $\sqrt{2n}$, so its area is $\sqrt{2n}\cdot\sqrt\pi=\sqrt{2\pi n}$. Times the height of the top this makes
-
-$$n!\approx\sqrt{2\pi n}\,\Bigl(\frac ne\Bigr)^n .$$
+Near the top the two are close, and they get closer as $n$ grows. For $n=10$ the hump is about half as high as its top at $u=4$, with $0.530$ against $0.449$. For $n=100$ this happens at $u=12$, and there it is $0.513$ against $0.487$.
 
 ![Figure 5. The hump for 10, divided by its height, and the bell beside it. The hump leans a little to the right.](figs/05-en.svg)
 
-This is **Stirling's formula**. That the sides of the hump do no harm needs a proof with bounds, and we leave it out and trust it. Here one can at least see how good the formula is.
+The bell $e^{-u^2/(2n)}$ is the bell $e^{-x^2}$ stretched by $\sqrt{2n}$, so its area is $\sqrt{2n}\cdot\sqrt\pi=\sqrt{2\pi n}$. Times the height of the top this makes
+
+$$n!\sim\sqrt{2\pi n}\,\Bigl(\frac ne\Bigr)^n .$$
+
+This is **Stirling's formula**. The sign $\sim$ says: divide the left side by the right side, and the quotient goes to $1$ as $n$ grows. That the sides of the hump do no harm, where it does not look like a bell, needs a proof with bounds. We leave it out and take it on trust. But one can calculate how good the formula is.
 
 | $n$ | $1$ | $2$ | $5$ | $10$ |
 |---|---:|---:|---:|---:|
@@ -100,7 +116,7 @@ This is **Stirling's formula**. That the sides of the hump do no harm needs a pr
 | Formula | 0.922 | 1.919 | 118.02 | 3 598 696 |
 | $n!$ divided by the formula | 1.0844 | 1.0422 | 1.0168 | 1.0084 |
 
-At $10$ it is too small by $30\,104$. This difference even grows with $n$. But compared with $n!$ it gets smaller and smaller, and the quotient in the last line goes to $1$. The sign $\sim$ means just this. For $100$ wells the formula gives $9.32\cdot10^{157}$, and the true number begins with $9.33\cdot10^{157}$. The error is less than one in a thousand, and it fits into the box.
+At $10$ it is too small by $30\,104$. This difference even grows with $n$. But compared with $n!$ it gets smaller and smaller, and the quotient in the last line goes to $1$. For $100$ wells the formula gives $9.32\cdot10^{157}$, and the true number begins with $9.33\cdot10^{157}$. The error is less than one in a thousand, and it fits into the box.
 
 ## The road so far
 
@@ -117,10 +133,10 @@ At $10$ it is too small by $30\,104$. This difference even grows with $n$. But c
 | I turned it to a half, and then
 |     There came the root of π.
 | I turned it up to ten times ten:
-|     A bell, a mountain high.
+|     A bell stood broad and high.
 :::
 
-The office thanked him and sent the last page. There one had to fill in the price of a well for which nobody had a formula. There was only a list of measured prices, one for each metre, and a note in red: "The sum is needed today before noon." The digger looked at the box with the tools, and then at the clock. What does one do if there is no formula at all?
+The office thanked him and sent the last page. There one had to fill in the total for a well whose price followed no formula. There was only a list of measured prices, one for each metre, and a note in red: "The total is needed today before noon." The digger looked at the box with the tools, and then at the clock. What does one do if there is no formula at all?
 
 ## The mathematical secret
 
@@ -136,7 +152,7 @@ The office thanked him and sent the last page. There one had to fill in the pric
 >
 > $$n!\sim\sqrt{2\pi n}\,\Bigl(\frac ne\Bigr)^n .$$
 
-$\Gamma$ is the Greek capital letter gamma. It is shifted by $1$ against the factorial. The sign $\sim$ means that the quotient of both sides goes to $1$, and not that the difference goes to $0$. The letter $t$ is the variable under the integral, and $x$ stands still while one adds.
+$\Gamma$ is the Greek capital letter gamma. It is shifted by $1$ against the factorial. The sign $\sim$ speaks only of the quotient. The difference of both sides may grow. The letter $t$ is the variable under the integral, and $x$ stands still while one adds.
 
 ## Alice's notebook
 
@@ -150,17 +166,17 @@ $\Gamma$ is the Greek capital letter gamma. It is shifted by $1$ against the fac
 
 ## Think about it
 
-1. What is $\int_0^\infty t^4e^{-t}\,dt$, and what is $\bigl(\frac72\bigr)!$? You may use $\frac52!\approx3.3234$.
+1. What is $\int_0^\infty t^4e^{-t}\,dt$, and what is $\bigl(\frac72\bigr)!$? You may use $\bigl(\frac52\bigr)!\approx3.3234$.
 2. Why is $\bigl(-\frac12\bigr)!=\sqrt\pi$? Use the rule with $x=\frac12$. Is the area finite, although $\frac1{\sqrt t}$ is endlessly high at $0$?
-3. Two half steps, from $n!$ over $\bigl(n+\frac12\bigr)!$ to $(n+1)!$, multiply by $n+1$. Far out both are nearly equal, so each is about $\sqrt n$. (For $n=100$ the first one is $10.037$.) Write $n!$ and $\bigl(n+\frac12\bigr)!$ as products and find what this says about $\frac21\cdot\frac23\cdot\frac43\cdot\frac45\cdot\frac65\cdot\frac67\cdots$
+3. From $n!$ to $(n+1)!$ one multiplies by $n+1$. Make this step in two halves, with $\bigl(n+\frac12\bigr)!$ in the middle. For a large $n$ both halves multiply by nearly the same number, so each by about $\sqrt n$. (For $n=100$ the first half multiplies by $10.037$.) Write $n!$ and $\bigl(n+\frac12\bigr)!$ as products and find what this says about $\frac21\cdot\frac23\cdot\frac43\cdot\frac45\cdot\frac65\cdot\frac67\cdots$
 
 ::: {.answers}
-**Answers.** 1. $4!=24$. And $\frac72\cdot3.3234\approx11.632$. 2. $\frac12!=\frac12\cdot\bigl(-\frac12\bigr)!$, so it is $2\cdot\frac12\sqrt\pi=\sqrt\pi\approx1.772$. Yes: near $0$ the area under $\frac1{\sqrt t}$ is finite, and far out $e^{-t}$ takes care of it. 3. One has $\bigl(n+\frac12\bigr)!=\frac12!\cdot\frac32\cdot\frac52\cdots\frac{2n+1}2$, and this is about $n!\sqrt n$. So $\frac12!\approx\sqrt n\cdot\frac{2\cdot4\cdots2n}{3\cdot5\cdots(2n+1)}$. The square of this is the product up to $\frac{2n}{2n+1}$, times $\frac n{2n+1}$, and the last factor goes to $\frac12$. So $\frac\pi4$ is half of the product, and the product goes to $\frac\pi2$. It is slow: after $20$ factors it is $1.534$ in place of $1.571$. This is the **product of Wallis**.
+**Answers.** 1. $4!=24$. And $\frac72\cdot3.3234\approx11.632$. 2. $\bigl(\frac12\bigr)!=\frac12\cdot\bigl(-\frac12\bigr)!$, so it is $2\cdot\frac12\sqrt\pi=\sqrt\pi\approx1.772$. Yes: near $0$ the area under $\frac1{\sqrt t}$ is finite, and far out $e^{-t}$ takes care of it. 3. By whole steps up from $\frac12$ one gets $\bigl(n+\frac12\bigr)!=\bigl(\frac12\bigr)!\cdot\frac32\cdot\frac52\cdots\frac{2n+1}2$. The half step says that this is about $\sqrt n\cdot n!$, and $n!=\frac22\cdot\frac42\cdots\frac{2n}2$. Divide, and all the twos below cancel: $\bigl(\frac12\bigr)!\approx\sqrt n\cdot\frac23\cdot\frac45\cdots\frac{2n}{2n+1}$. Now square both sides. On the left stands $\frac\pi4$. On the right stands our product up to $\frac{2n}{2n+1}$, times $\frac n{2n+1}$. For $n=2$ one can see it: $2\cdot\bigl(\frac23\cdot\frac45\bigr)^2=\bigl(\frac21\cdot\frac23\cdot\frac43\cdot\frac45\bigr)\cdot\frac25$. The last factor goes to $\frac12$. So $\frac\pi4$ is half of the endless product, and the product goes to $\frac\pi2$. It is slow: after $20$ factors it is $1.534$ in place of $1.571$. This is the **product of Wallis**.
 :::
 
 ## History notes
 
-**Stirling filled in the box.** In 1730 James Stirling published a book about series and about values between the terms of a sequence. One of his examples is a sequence in which each term is the one before, multiplied by the number of its place, so the terms are the factorials. He asked for the value halfway between the first two, and calculated it to ten decimal places. It is our $\frac12\sqrt\pi$. The same book holds the formula for large factorials that has his name today. Both ends of the machine are in it, the half and the large number.
+**Stirling filled in the box.** In 1730 James Stirling published a book about series and about values between the terms of a sequence. One of his examples is a sequence in which each term is the one before, multiplied by the number of its place, so the terms are the factorials. He asked for the value halfway between the first two, and calculated it to ten decimal places. It is our $\frac12\sqrt\pi$. The same book holds the formula for large factorials that has his name today.
 
 *Source: J. J. O'Connor and E. F. Robertson, "James Stirling", MacTutor.*
 
