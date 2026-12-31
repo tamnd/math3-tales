@@ -16,7 +16,7 @@ The place is a town on islands in the Archipelago of Bridges. Everything here co
 | 4 | One Hole Too Few | Thiếu một ô chuồng | A pigeon house with nine holes, a lighthouse, a queue | Gurrisk, postmaster of the pigeons | Why too many things in too few places must share, and how to find the places |
 | 5 | The Wrong Envelopes | Thư lạc phong bì | A sorting room after a storm: wet, torn and wrong letters | The night sorter | How to count when the groups overlap, by taking away and giving back |
 | 6 | The Paving Branch | Chi nhánh lát đường | A yard with short and long stones, paths, a tower of discs | The paver | How each number can come from the numbers before it, and how one finds a formula for it |
-| 7 | The Endless Washing Line | Dây phơi không có đầu cuối | A line with one number on each peg | The laundress | How a whole sequence becomes one object, and what one can do with it |
+| 7 | The Endless Washing Line | Dây phơi dài vô tận | A line with one number on each peg | The laundress | How a whole sequence becomes one object, and what one can do with it |
 | 8 | Who Shares a Boat | Ai đi chung thuyền | Boats, a song of four lines, round dances, crates | The ferrywoman | How many ways there are to sort things into groups, rings and heaps |
 | 9 | The Map without Distances | Tấm bản đồ không có khoảng cách | The map room: dots, lines, plates with pins | The map clerk | What a graph is, what it leaves out, and when two drawings are the same graph |
 | 10 | The Lowest Tide | Con nước ròng nhất năm | The old town on foot: bridges, fog, a thread | Brennisk, the bridge master | How to find a way, the shortest way, the way over each bridge once, and why the way to each island once is so hard |
@@ -135,7 +135,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 6.5 | Whole Numbers out of a Crooked One | Số nguyên từ một con số dài đuôi | A formula full of the root of five, and out come 1, 1, 2, 3, 5 without a fraction |
 | 6.6 | The Rule That Runs Away | Quy tắc chạy mất dạng | Squaring at each step. A few of these rules become tame with a new name for the numbers. For most there is no trick, and the paver is allowed to say so |
 
-### Chapter 7: The Endless Washing Line | Dây phơi không có đầu cuối
+### Chapter 7: The Endless Washing Line | Dây phơi dài vô tận
 
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
@@ -143,7 +143,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 7.2 | The Line of Ones | Sợi dây toàn số một | One on each peg for ever, and it is short to write down. All other lines are made from it |
 | 7.3 | Read It off the Line | Đọc ngay trên dây | The paths of the paver hang here too. They take the line apart, and each part is an old friend |
 | 7.4 | Shirts within Shirts | Áo lồng trong áo | In how many ways can things be put one inside the other? The line answers with a square root |
-| 7.5 | Only Odd Coins, or No Coin Twice | Chỉ xu lẻ, hay không xu nào lặp | Two rules for paying, and for each bill they allow the same number of ways |
+| 7.5 | Only Odd Coins, or No Coin Twice | Chỉ đồng số lẻ, hay không đồng nào lặp | Two rules for paying, and for each bill they allow the same number of ways |
 | 7.6 | The Line for Things with Names | Sợi dây cho những thứ có tên | If each shirt has a name, the pegs need another weight. In how many ways can no shirt hang on its own peg? |
 | 7.7 | May One Put a Number In? | Có được thay số vào không? | So far the line was only a line. Now they ask when it is also a function, and when it tears |
 
@@ -164,9 +164,9 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 9.1 | Four Dots, Seven Lines | Bốn chấm, bảy đường | Alice leaves everything out but who is joined to whom. Then she knows why nobody has ever done it |
 | 9.2 | At Most One Line between Two | Giữa hai chấm tối đa một đường | For most questions a second bridge changes nothing, and they agree on a plain kind of map |
 | 9.3 | The Odd Ones Come in Pairs | Những bậc lẻ đi thành đôi | Each line has two ends. A map with one odd dot has a mistake in it, and the map clerk has a stack of them |
-| 9.4 | A Shelf of Old Friends | Kệ bạn cũ | All joined to all, a ring, a path, two sides, a cube. They will meet each of them again |
+| 9.4 | A Shelf of Old Friends | Một kệ toàn bạn cũ | All joined to all, a ring, a path, two sides, a cube. They will meet each of them again |
 | 9.5 | The Map of the Missing Bridges | Bản đồ những cây cầu không có | Alice draws exactly the lines that are not there, and this is a map as well |
-| 9.6 | The Ring and the Star | Chiếc vòng và ngôi sao | Two plates with five pins. Nobody takes off a thread, and still they are the same graph. Two others have equal numbers everywhere and are different |
+| 9.6 | The Ring and the Pentagram | Chiếc vòng và sao năm cánh | Two plates with five pins. Nobody takes off a thread, and still they are the same graph. Two others have equal numbers everywhere and are different |
 | 9.7 | Two Ways to Keep a Map | Hai cách cất một tấm bản đồ | A large table with many zeros, or a list of neighbours for each dot. Which one is better depends on what one asks |
 
 ### Chapter 10: The Lowest Tide | Con nước ròng nhất năm
@@ -190,7 +190,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 11.3 | The Net inside the Net | Tấm lưới trong tấm lưới | From all the bridges they keep just enough to get everywhere |
 | 11.4 | Always the Cheapest One | Lúc nào cũng chọn sợi rẻ nhất | Oliver is greedy and takes the cheapest cable that closes no ring. For once greed is right |
 | 11.5 | The Tree of Questions | Cái cây câu hỏi | Yes to the left, no to the right. With twenty questions one finds one island in a million |
-| 11.6 | A Letter for Each Tree | Mỗi cây một lá thư | Four islands have sixteen nets. Alice writes each one as a word of two island names and can read it back |
+| 11.6 | A Telegram for Each Tree | Mỗi cây một bức điện | Four islands have sixteen nets. Alice writes each one as a word of two island names and can read it back |
 | 11.7 | The Machine That Counts Trees | Cỗ máy đếm cây | Put the bridges into a table, strike one row and one column, and one number tells how many nets there are |
 
 ### Chapter 12: A Job for Everybody | Việc cho mọi người
@@ -223,10 +223,10 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | --- | --- | --- | --- |
 | 14.1 | Three Who Know Each Other | Ba người quen nhau | With five guests it can be avoided, and the plan is a ring and a star. With six it cannot |
 | 14.2 | Eighteen Guests | Mười tám vị khách | For four of a kind one needs eighteen. For five of a kind nobody knows the number |
-| 14.3 | Friends, Strangers and Cousins | Bạn, người lạ và họ hàng | A third colour comes to the table, and there is still a number that is large enough |
+| 14.3 | Friends, Strangers and Cousins | Người quen, người lạ và họ hàng | A third colour comes to the table, and there is still a number that is large enough |
 | 14.4 | A Good Plan That Nobody Has Seen | Một sơ đồ tốt mà chưa ai thấy | They count all plans and all bad ones, and some must be left over. Nobody can show one |
 | 14.5 | One Plate Plus Another Plate | Một đĩa cộng một đĩa khác | Numbered plates in two colours. By five at the latest there are a, b and their sum in one colour |
-| 14.6 | Order Has the Last Word | Trật tự nói lời cuối | Nine candles in two colours: three at equal distances always have the same one |
+| 14.6 | Order Has the Last Word | Rốt cuộc vẫn là trật tự | Nine candles in two colours: three at equal distances always have the same one |
 
 ### Chapter 15: Will It Rain on Saturday? | Thứ Bảy có mưa không?
 
@@ -236,7 +236,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 15.2 | The Barometer Has Fallen | Phong vũ biểu đã tụt | A good test says "rain", and still it stays dry more often than not. Alice counts the mornings |
 | 15.3 | What the Coin Does Not Know | Điều đồng xu không biết | Does the wind on Monday tell anything about Friday? Three things can be strangers in pairs and not all together |
 | 15.4 | What One May Expect | Có thể trông đợi bao nhiêu | How many hats get back to their owners? One, on average, and the sum does not care who knows whom |
-| 15.5 | How Far from the Middle | Cách mức giữa bao xa | Two islands have the same mean rain, and on one of them nobody needs a coat |
+| 15.5 | How Far from the Middle | Cách trung bình bao xa | Two islands have the same mean rain, and on one of them nobody needs a coat |
 | 15.6 | Twenty-Three Birthdays | Hai mươi ba ngày sinh | Two guests with the same birthday, and a set of pictures of which the last one takes so long to come |
 | 15.7 | It Must Exist, Because the Chance Is Not Zero | Phải tồn tại, vì xác suất khác 0 | They throw a coin for each pair of guests and prove with it that a good plan of the table exists |
 
