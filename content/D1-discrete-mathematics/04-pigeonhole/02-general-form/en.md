@@ -1,223 +1,172 @@
 ---
 title: Somebody Is at Least Average
+form: 2
+quote: "I have a hundred guests and no complaints, except the nine that came before breakfast."
+by: "Gurrisk, in the logbook of the pigeon house, after the race"
 ---
 
-::: sofar
-**The story so far.** The pigeon post has ten pigeons and nine holes, and its rules say that no pigeon shares a hole. Oliver tried it a whole evening long. Alice did not even look, and she knew that two of them are always together. The postmaster wrote that to the inspector, who comes on Saturday. Then a cloud came over the sea, low and grey and against the wind, and it cooed.
+The hundred pigeons of the race would land on Saturday at sunset, and on Friday morning Gurrisk still sat over the order form for the bowls.
+
+In a pigeon house everybody eats at home. The guests of one hole stand around one bowl, and each needs a place at the rim. The shop sold bowls with ten places, with eleven, with twelve and so on, but it sold them only in sets of nine equal ones, and the bigger sets cost more. *How many places?* asked the form. Gurrisk had written "at least two", because this was what he had learned on Thursday. He looked at it for a while. It was true, and it was of no use to anybody.
+
+![Figure 1. A hundred guests, nine holes and one empty line on the form. How full will the fullest hole be?](figs/01-en.svg)
+
+## First with ten guests
+
+A hundred pigeons are a great many to think about before breakfast. So Alice took his own ten, and only the three holes of the top row.
+
+Could each of the three holes have three pigeons or fewer? Then there would be at most $3+3+3=9$ pigeons, and there are ten. So one hole has four at least. It is the sum of Thursday again. The only thing that has changed is the number that we suppose for each hole: it was one, and now it is three.
+
+![Figure 2. Three holes with three pigeons each are full at nine. The tenth pigeon makes a hole with four.](figs/02-en.svg)
+
+Now the hundred. Suppose that no hole has more than eleven. Nine holes with eleven are
+
+$$9\cdot 11=99,$$
+
+and there are a hundred guests. So some hole has at least twelve pigeons, and a bowl with eleven places is too small for it. This is certain already on Friday, while the guests are still at home and washing their feet.
+
+## A division and a small roof
+
+How did Alice hit upon eleven? She shared the pigeons out. A hundred divided by nine is $11.11\ldots$, and this is the **average**: the number that each hole would have if all of them had the same. No hole can have $11.11\ldots$ pigeons, because pigeons come whole. So the promise is the next whole number, which is twelve.
+
+The number that we get in this way has a sign that looks like a room without a floor. $\lceil x\rceil$ is the smallest whole number that is not below $x$. It is called the **ceiling** of $x$, as if $x$ stood in a room and looked up. This is not the rounding of the shops, where $11.11$ becomes $11$. A ceiling is never under one's head. And if $x$ is whole already, then it touches the ceiling, and $\lceil 11\rceil$ is $11$.
+
+![Figure 3. The ceiling is the first whole number that one meets on the way up. A whole number is its own ceiling.](figs/03-en.svg)
+
+| Things | Holes | Things divided by holes | Some hole has at least |
+|---|---|---|---|
+| 10 pigeons | 3 | 3.33 | 4 |
+| 10 pigeons | 9 | 1.11 | 2 |
+| 99 pigeons | 9 | 11 | 11 |
+| 100 pigeons | 9 | 11.11 | 12 |
+| 100 people | 12 months | 8.33 | 9 |
+
+The second line is the pigeonhole principle of Thursday, so the new rule contains the old one. And the reason is the same for each line of the table, also for lines that nobody has written yet. Let $c$ be the ceiling. It is the *smallest* whole number that is not below the quotient, so $c-1$ is below it, as $11$ is below $11.11$. If each hole had at most $c-1$ things, then all the holes together would have fewer things than there are. So some hole has at least $c$.
+
+## Is twelve the best promise?
+
+Gurrisk held his pen over the form. Twelve places were surely needed. But were they enough, or could a cleverer person than Alice promise that some hole always has thirteen?
+
+A promise about all arrangements is broken by a single one. So Oliver looked for an arrangement in which no hole has more than twelve. He dealt out a hundred dry peas like a pack of cards, one for hole 1, one for hole 2, and on to hole 9, and then again from the start. After eleven rounds $99$ peas were gone. The last one went to hole 1.
+
+![Figure 4. A hundred peas, dealt out one by one. One hole has twelve and eight have eleven. The dashed line is the average.](figs/04-en.svg)
+
+Here the fullest hole has twelve. So nobody can promise thirteen, and twelve is the largest number that is right for each arrangement. These are two separate pieces of work. The sum showed that no arrangement stays below twelve, and the peas showed that one arrangement stops there.
+
+"Then twelve will do," said Gurrisk, "if they sit down like peas." He wrote *12* on the form.
+
+## Nine complaints
+
+They did not sit down like peas. Each hole had been given to the pigeons of one island, and on Sunday morning, before breakfast, nine complaints lay on the mat, one from each hole.
+
+::: {.verse}
+**Nine Letters on the Mat**
+
+| Nine letters came before the tea,
+|     And all of them agreed:
+| "We have more birds than average here,
+|     And so we need more seed."
+|
+| "If every hole had more than that,"
+|     Wrote Gurrisk kindly, "then
+| A hundred birds would be too few.
+|     Please go and count again."
 :::
 
-There were ninety of them.
+He had not yet looked into a single hole. How did he know that somebody was wrong? The average is the number that gives back exactly a hundred when it is taken nine times. If each of the nine holes had more than the average, then together they would have more than a hundred. So some hole has at most the average, and it had no reason to write.
 
-They came from the Long Coast. The storm had taken seven dovecotes there, roofs and all, and the last thing that anybody had seen of the roofs was that they flew better than the pigeons. Now the ninety sat on the rafters of the pigeon post, on the ladder, on the mailbags and on the lamp. One sat on Gurrisk's cap, and he pretended not to notice, so that it would not feel ashamed.
+The same sum works from the other side. If each hole had less than the average, then together they would have less than a hundred. So some hole has at least the average.
 
-"They only want to stay for one night," he said. "I told them it was full. I said it twice." His head nodded. "And then I said that they could stay."
+Neither of these two sums asks whether the things are whole. Three parcels weigh $2.5$, $4$ and $3.1$ kilos. Together this is $9.6$, and the average is $3.2$. One parcel is at least as heavy as that, and one is at most as heavy. This is so in every list of numbers: some number in it is at least the average, and some number is at most the average. If all are equal, then each of them is both.
 
-"Ninety and ten," said Oliver. "In nine holes."
+Then Gurrisk went up the ladder and counted.
 
-"They're used to it. At home they sleep in heaps. It's only the boards." Gurrisk pointed to the floor of hole 1. On the edge somebody had burned small letters into the wood. *Holds eleven pigeons. The carpenter.* "He was a careful man. When he wrote eleven, he meant eleven."
+| Hole | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+|---|---|---|---|---|---|---|---|---|---|
+| Pigeons | 14 | 12 | 9 | 13 | 12 | 12 | 13 | 8 | 7 |
 
-![Figure 1. Tuesday morning in the pigeon post. Ninety guests have come, and nobody is on the floor who did not look for a place first.](figs/2-guests.svg)
+![Figure 5. Saturday night. Six holes are above the average of 11.11, and three are below it.](figs/05-en.svg)
 
-## A postcard in very straight writing
+Holes 3, 8 and 9 had complained without a reason, and the other six were right. So it is not true that half of a list is always above its average and half below. In the arrangement of the peas one hole was above, and eight were below. If eight holes have twelve pigeons each and the ninth has the last four, then eight are above. All nine are never above.
 
-No. 6 was back from the inspector. She had answered on a postcard, which she had written along a ruler.
+And the bowls? The rule had promised twelve *or more*, and it was more. Holes 1, 4 and 7 had fourteen, thirteen and thirteen. Four pigeons found no place at the rim, and Gurrisk let them eat from his pockets. They wrote no complaint.
 
-*To the pigeon post. "It must be so" is not a report. I shall see it on Saturday. Until then: no hole may be fuller than the average. The inspector of the posts.*
+## Ten bags in a ring
 
-"That's kind of her," said Gurrisk. "She allows more than one now."
+There was grain for the breakfast in ten bags. They weighed 1, 2, 3 and so on up to 10 kilos, one bag of each weight, and somebody had put them on the floor in a ring, without any plan. Oliver wanted to carry three neighbours at once. "However they stand," said Alice, "there are three neighbours with 17 kilos or more." She did not look at the ring for this.
 
-"What's the average?" asked Oliver, and he worked it out himself, because he wanted to have it behind him. "A hundred pigeons, nine holes. That's eleven and a ninth."
+There is no wall in this question, and no pigeon either. But there are ten groups of three neighbours, one for each bag that can be the first of its group. Write down the ten weights and add them up. Each bag has been weighed three times, because it is the first of one group, the second of another and the last of a third. All the bags together have $1+2+\dots+10=55$ kilos. So the ten weights have the sum $3\cdot 55=165$, and their average is $16.5$. One of the groups is at least as heavy as that, and in whole kilos this is at least $17$.
 
-"And the boards hold eleven," said Alice.
+![Figure 6. One order of the ten bags. The three bags that are joined weigh 18 kilos.](figs/06-en.svg)
 
-They looked at each other, and then at the ceiling, where a hundred pigeons were trying to be light.
+In the ring of the picture the ten weights are 15, 14, 18, 17, 15, 18, 17, 16, 18 and 17. The heaviest is not 17 but 18. Is there an order in which no group has more than 17? A machine tried all the orders and found none. So the promise of 17 is true, and yet it is not the best one. With the bowls the average gave the best promise. Here it gave one that is a little too modest, and only a separate look can tell the two cases apart. (The third question below shows how to do it without a machine.)
 
-There was still one spare plank. It stood behind the door, it was as long as one hole is wide, and if one nailed it under a board, the board held one pigeon more. Gurrisk had kept it for years. He had never known for which hole.
+## The road so far
 
-"Then we must find out which hole is going to be too full tonight," said Alice. She took the chalk and the notebook. She asked which holes the pigeons liked, from which side the guests would come, and who had quarrelled with whom. After an hour she had two pages and four different answers.
+![Figure 7. The road of this tale. The promise and the arrangement that reaches it are two different steps.](figs/07-en.svg)
 
-"Perhaps none of them will be too full," said Oliver. "A ninth of a pigeon isn't much."
+In the evening the guests flew home. Gurrisk washed nine bowls, and Alice wrote on the back of the order form.
 
-"Perhaps," said Alice. She rubbed out one of the answers and wrote it down again.
+::: {.verse}
+**How Full Is Full?**
 
-## Oliver pours the tea
+| Eleven each is ninety-nine,
+|     And one still has no bed.
+| So some hole has a dozen birds,
+|     Or more, as I have said.
+|
+| Which hole it is I cannot tell
+|     Until I climb and look.
+| I only know there is a hole,
+|     And put it in the book.
+|
+| A dozen is the least I'll find
+|     Behind the fullest door,
+| And if they spread out evenly,
+|     It is not one bird more.
+:::
 
-At four o'clock Gurrisk made tea. He had one pot and nine cups, one for each hole, and no two of the cups were alike. Oliver was allowed to pour, since he was in the way.
-
-"Fair shares, please," said the professor. "A ninth of the pot for each cup."
-
-Pouring fairly is hard when each cup has a shape of its own. Oliver poured, and he looked, and he poured some back. "Now everybody has too little," he said when he had been along the whole row. He bent down until his nose was level with the table. "Each single cup has less than its share. I can see it."
-
-"That's possible," said the professor. "Look into the pot."
-
-Oliver lifted the lid. "There's still some in it. Of course there is! If each one has less than a ninth, then all nine together have less than the pot." He poured the rest into the cup with the crack, down to the last drop, and shook the pot. "Empty. And now there's one that has at least a ninth."
-
-"Which one?" asked Alice, without looking up from her two pages.
-
-"No idea. This one here, perhaps, or that round one. You can't tell with these cups. But there's one, because the pot is em..."
-
-He stopped with the pot in his hand. He looked at the nine cups, and then at the nine holes.
-
-"Alice," he said. "You can put your chalk away."
-
-What did Oliver see? There are a hundred pigeons, and in the evening nobody is left on the rafters, so the pot is empty. Think about the fullest hole. How few pigeons can it have? Take your pencil now, and be careful with the ninth.
-
-![Figure 2. Nine cups and one pot. If each cup had less than a ninth, there would still be tea in the pot.](figs/2-tea.svg)
-
-"One of the holes gets at least the average," said Oliver. "At least eleven and a ninth. But there are no ninths of pigeons. So it's twelve."
-
-"At least twelve," said Alice.
-
-"And if I try to stay at eleven everywhere, I get nine times eleven. That's ninety-nine." He pointed to the rafters. "And one of you stays up there and has a cold night."
-
-Alice looked at the postcard. "No hole may be fuller than the average," she read. "But then no hole could have twelve, and all of them together would have ninety-nine at most. She has forbidden something that can't be left out."
-
-"She only had bad luck with the number," said the professor. "With ninety-nine pigeons it would work. All the holes would have to be exactly alike, and then nobody is above the average. As soon as one of them is below it, another one must be above it. That holds for pigeons, and it holds for inspectors."
-
-"So one board will break tonight," said Gurrisk. He had gone pale. "And I have one plank, and I don't know for which one."
-
-"You don't have to know that," said Oliver. "Not before tonight." He was so pleased with himself that he poured tea into the sugar bowl.
-
-## The night count
-
-They put all the mailbags under the holes, in case a board was quicker than they were. When it got dark, a hundred pigeons flew down from the rafters. It sounded like a very long letter that somebody tears into very small pieces. Then it was quiet, and then something creaked.
-
-"Nobody breathe," said Oliver.
-
-Alice went along the wall with the lamp and counted beaks. She wrote the numbers on the oak with chalk, hole after hole: 9, 14, 11, and in the second row 12, 8, 15, and in the third 10, 11, 10.
-
-"A hundred," she said. "The fullest is hole 6, with fifteen."
-
-"I said at least twelve," said Oliver.
-
-"But there are three that have more than eleven. We only have one plank."
-
-![Figure 3. The night count. The red line is the average, 11 and a ninth. Three holes are above it, and there would always be at least one.](figs/2-count.svg)
-
-It creaked again. Oliver looked at the numbers as he had looked at the cups. One had too much and one had too little, and there was nothing in the pot.
-
-"Pour some back," he said.
-
-He took three pigeons out of hole 2, and out of hole 4 he took one. He had practised this for a whole evening, and now he was good at it. They hardly woke up. He took three out of hole 6. That was seven pigeons. Two went into hole 1 and three into hole 5, and holes 7 and 9 each got one.
-
-"Eleven," counted Alice. "Eleven, eleven, eleven, eleven, twelve, eleven, eleven, eleven."
-
-"Eight times eleven and once twelve," said Oliver, with a nail between his teeth. "That's a hundred, and not one more would fit." He nailed the plank under hole 6. He knocked very softly, and after each knock Gurrisk said sorry.
-
-Then they listened. There was no creaking any more.
-
-![Figure 4. Eight holes with eleven and one with twelve. It cannot be done with less, and the one plank is under the right hole.](figs/2-plank.svg)
-
-"For years it stood behind the door," said Gurrisk, "and I always asked which one. I should have asked how many."
-
-The knocking had loosened the brass number of hole 6. It hung on one nail, and below it one could read what had been there before, in faded paint: *UPPER BANK*. Alice held the lamp nearer.
-
-"Did the holes have names in the old days?" she asked.
-
-"Probably," whispered Gurrisk. "The people who painted them also thought there were ten."
+In the pigeon house one always knew what a hole was, because one could put one's arm into it. With the ring of bags it was harder already. And on Monday the post office opened, a room with a counter, a stamp and a pair of scissors, and with no hole anywhere. What is the hole if there is no wall?
 
 ## The mathematical secret
 
-Oliver's teapot is the **general form** of the pigeonhole principle. If you put $N$ things into $n$ boxes, then some box has at least
+> **The general pigeonhole principle.** If $m$ things are put into $n$ holes, then some hole has at least $\lceil m/n\rceil$ things.
+>
+> **The reason.** Put $c=\lceil m/n\rceil$. Then $c-1<m/n$. If each hole had at most $c-1$ things, there would be at most
+>
+> $$n(c-1)<n\cdot\frac{m}{n}=m$$
+>
+> things in all.
+>
+> **It is the best promise.** If the things are dealt out one by one, hole after hole, then no hole gets more than $\lceil m/n\rceil$.
+>
+> **Averages.** Let $a_1,\dots,a_n$ be numbers with the average $A=(a_1+\dots+a_n)/n$. Then some $a_i\ge A$ and some $a_j\le A$.
 
-$$\left\lceil \frac{N}{n} \right\rceil$$
+How to read the signs: $\lceil x\rceil$ is the ceiling of $x$, the smallest whole number that is not below $x$. $a_1,\dots,a_n$ is a list of $n$ numbers, and the small number below says which place it has in the list.
 
-things in it. The brackets with the feet missing at the bottom mean "round up to a whole number". They are called the ceiling, because one goes up until one bumps one's head. So $\lceil 100/9 \rceil = 12$, and $\lceil 99/9 \rceil = 11$, for a number that is whole already stays where it is.
+## Alice's notebook
 
-The proof is the one with the empty pot. Suppose that each box had fewer than $N/n$ things. Then all $n$ boxes together would have fewer than $n \cdot N/n = N$. But all the $N$ things are in them. So one box has at least $N/n$, and since things come whole, it has at least the next whole number.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Fullest hole | 9 times 11 is only 99 | To know how full it is at least |
+| Ceiling | The first whole number on the way up | To turn a division into a promise |
+| Best promise | Peas, dealt out one by one | To see that no more can be promised |
+| Average | Nine complaints on the mat | Somebody is at least average, somebody at most |
+| Counting the same thing often | Each bag in three groups | To find an average that nobody has given |
+| Modest promise | 17 was promised, and 18 is true | To know that a bound need not be the best |
 
-For $N = n + 1$ this is the tale of yesterday. Ten pigeons in nine holes make $\lceil 10/9 \rceil = 2$.
+## Think about it
 
-The first half of it needs no pigeons at all. It holds for tea, for marks at school and for the length of noses. Of any numbers, **at least one is as large as the average or larger**, and at least one is as small as the average or smaller. If one of them is above it, then another one must be below it.
+1. There are 30 children in a class. How many of them have their birthday on the same day of the week this year, at least? How many children must a class have so that you can promise five?
+2. The average of five numbers is 20. Can four of them be above 20? Can all five?
+3. In the ring of ten bags, two groups that begin at neighbouring bags have two bags in common. Why do they never have the same weight? Use this to show that some group has at least 18 kilos.
 
-And again the principle does not say which box it is. Alice looked for the hole for an hour. Oliver asked only for the number, and the number was enough to get the plank ready.
-
-::: verse
-| Pour out the pot till the last drop is gone,
-| down the long table, and leave out not one.
-| If every cup had too little inside,
-| where is the tea then, and where does it hide?
-|
-| So there's a cup that has got its fair share,
-| perhaps even more, but we cannot say where.
-| Birds do not come in a piece and a bit:
-| eleven and something, and twelve have to sit.
-
-*Oliver's song for pouring. Since then the sugar bowl has been called the tenth cup.*
+::: {.answers}
+**Answers.** 1. Five, because $30/7$ is $4.28\ldots$, and its ceiling is 5. For five children on one day 29 are enough, since 7 days with four children each make only 28. 2. Four can, for example 21, 21, 21, 21 and 16. Five cannot, because then the sum would be more than 100. 3. The two groups differ in one bag, and no two bags have the same weight. Now suppose that no group has more than 17. Two neighbouring groups cannot both have 17, so at most five of the ten groups have 17, and the others have at most 16. That makes at most $5\cdot17+5\cdot16=165$, and 165 is the true sum. So the weights around the ring must be 17, 16, 17, 16 and so on. From one group to the next, a bag leaves and the bag three places further on comes in. So the bag three places on is one kilo lighter, and the bag three places after that is one kilo heavier again. Then two different bags have the same weight, and this cannot be.
 :::
 
-## Try it at home: twenty peas
+## History notes
 
-You need a muffin tin with six hollows, or six cups, and twenty dried peas. Shut your eyes and let the peas drop into the hollows, as you like. Now all of them must be in some hollow, so put the ones from the floor back.
-
-Before you count, say two things: "In one hollow there are at least four. In one hollow there are at most three." Both are always right, for the average is a little more than three. Then try to make the fullest hollow as poor as you can. How many hollows have four peas then?
-
-::: {.play #ring-sums}
-![](figs/play-still.svg)
-
-**The round table.** The numbers 1 to 10 sit round a table, and each three neighbours are added up. The largest of these ten sums is red. Swap two numbers by tapping one and then the other, and make the largest sum as small as you can. *On paper: write the numbers in a circle and add up each three neighbours. What do the ten sums make together, and what is their average?*
-:::
-
-## Puzzles
-
-1. A hundred people are in a hall. How many of them have their birthday in the same month at least? How many people must come in before you can be sure of ten?
-2. The inspector's rule says that no hole may be fuller than the average. For ninety-nine pigeons in nine holes, how many ways are there to keep it, if only the number in each hole counts?
-3. On the night count the holes had 9, 14, 11, 12, 8, 15, 10, 11 and 10 pigeons. In the morning each of the hundred pigeons says how many were in its hole. Is the average of these hundred answers also eleven and a ninth?
-
-::: answers
-**1.** At least 9, because $\lceil 100/12 \rceil = 9$. For ten in one month you need $12 \cdot 9 + 1 = 109$ people, so nine more. With 108 there could be exactly nine in each month. **2.** Only one: eleven in each hole. As soon as one hole has fewer, another has more. **3.** No, it is larger. The answer 15 is given fifteen times, and the answer 8 only eight times. All the answers together make $9^2 + 14^2 + 11^2 + 12^2 + 8^2 + 15^2 + 10^2 + 11^2 + 10^2 = 1152$, so the average is 11.52. Full holes have more pigeons to complain about them.
-:::
-
-## Where the story is not quite true
-
-A board that holds eleven pigeons does not break under the twelfth. Real boards are not so exact, and a careful carpenter leaves room for a few guests. But if you load a shelf and never ask how much it can hold, there is a last book, and you will hear it.
-
-At the round table of the play the average of the ten sums is 16.5. So the largest sum is at least 17. That is right, but nobody can reach 17. The pigeonhole principle tells you what you cannot get under. It does not promise that you get so far down. If you have played until you can go no further, you will find the reason in the answer of the table.
-
-## On the landing
-
-The professor washed up that evening, because Oliver had been right, and because he had asked for it so nicely. There were nine cups.
-
-"It wasn't difficult," said Oliver. He had said it on the way down, and again on the bridge. "One just mustn't ask *which*. One must ask *how many*. I could do that all day."
-
-"Could you?" asked the professor, and dried a cup.
-
-Alice sat on the edge of the landing with her feet above the water. The guests would fly on in the morning. The people of the Market Isle had seen the ninety go in, and now they had also heard that no board had broken. In this town news needs no pigeon.
-
-Somebody coughed. At the end of the landing stood a man with a parcel under his arm. Behind him stood a woman with a very small stamp, and behind her stood a boy, two fishermen and the baker. They had made a queue.
-
-"Is it here," asked the man, "that somebody knows things without looking?"
-
-Oliver put the last walnut of the day into his mouth, so that he had time to think.
-
-"We open at nine," he said.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Somebody was wrong · The very good drivers**
-
-In 1981 the psychologist Ola Svenson published a small experiment. He had asked 161 people in the United States and in Sweden how safely or how skilfully they drove, compared with the others in the experiment. In the American group 88 percent believed that they were safer than the driver in the middle, and in the Swedish group 77 percent did. For the driver in the middle that cannot be true, since by its meaning not more than half can be safer than the middle one. It is not a question of bad manners. Each single one of them could have been right. Only all of them together could not.
+**Better than the others.** In 1981 Ola Svenson reported a small experiment. He asked students in the United States and in Sweden how safely they drove, compared with the other people in the room. In the American group 88 percent believed that they were safer than the driver in the middle, and in the Swedish group 77 percent. The driver in the middle is the one that has as many safer drivers on one side as less safe ones on the other. So at most half of a group can be safer than this driver. With the average it is different: there all but one can be above it, as eight of the nine holes can.
 
 *Source: Ola Svenson, "Are we all less risky and more skillful than our fellow drivers?", Acta Psychologica 47 (1981), 143 to 148.*
-:::
-
-::: card
-**At work today · Your friends get the flu first**
-
-People with many friends are named as a friend by many others. So if you choose people at random and then take one friend of each, the friends know more people on average than the first ones did. It is the same as with the full holes, which have more pigeons to tell about them. Nicholas Christakis and James Fowler used this in late 2009 at Harvard College. They followed 744 students in a flu outbreak, some chosen at random and some named as friends. In the group of friends the flu was about two weeks earlier, 13.9 days. Whoever wants to see an outbreak early can watch the friends.
-
-*Source: Nicholas A. Christakis and James H. Fowler, "Social Network Sensors for Early Detection of Contagious Outbreaks", PLoS ONE 5 (2010), e12948.*
-:::
-
-::: links
-**Next tale:** 4.3, *What the Hole Is*, where a whole town wants to know what must happen, and each answer costs a walnut.
-
-**Look back:** 4.1, *Ten Pigeons, Nine Holes*. There were only ten of them then, and that was already one too many.
-
-**A postcard from the station P1** (Probability): *"Dear Oliver, on average each guest of ours has won something. The guests say that they do not know him. Please ask your teapot who it was. Edmund & Sons, Lottery Branch."*
-
-**In the Math3 Handbook:** D1, section 4.2, the definition `def:pig-ceiling`, the theorem `thm:pigeonhole-general`, the proposition `prop:pig-average` and the examples `ex:pig-months` and `ex:pig-circle`.
-:::
