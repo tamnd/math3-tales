@@ -1,244 +1,186 @@
 ---
 title: Đỏ trên xanh khác xanh trên đỏ
+form: 2
+quote: "Cỏ khô rất ngon. Tôi chỉ thắc mắc mình đã làm gì mà được đãi như thế."
+by: "Thị trưởng, trong thư cảm ơn gửi bến cảng"
 ---
 
-::: riddle
-| Cờ treo ba lá một dây,
-| đổi chỗ, thuyền khác đáp ngay tức thì.
-| Bốn người một chiếc thuyền đi,
-| đổi chỗ, chẳng có chuyện gì đổi thay.
+Bến cảng đã rải cỏ khô lên tấm thảm đỏ và đặt sẵn một xô nước bên cạnh, vì tháp tín hiệu báo có một con bò sắp đến. Đúng mười giờ, thị trưởng bước từ phà xuống. Ông nhìn đống cỏ, rồi nhìn xô nước, và vốn là người lịch sự, ông cúi xuống uống một ngụm.
 
-*Chương 2. Phòng cờ hiệu*
+Tín hiệu ấy phát đi từ căn phòng tròn trên đỉnh tháp. Ở đó ông Fendrisk, người phụ trách cờ hiệu, trông coi một cột cờ, một cuốn sách và một chiếc tủ mười hai ngăn kéo. Lúc nào ông cũng nói như hét, vì suốt bốn mươi năm ông chỉ trò chuyện với những người ở cách mình hai dặm. Ai lại gần, ông liền lùi một bước. Sáng hôm ấy cô bé Alice và cậu bạn Oliver lên tháp giúp ông. "ĐỎ, XANH, VÀNG!" ông Fendrisk hô, và Oliver buộc đúng ba lá cờ ấy vào dây rồi kéo lên. Khổ nỗi cậu buộc từ nhầm đầu dây, thành ra lá vàng lại bay ở trên cùng.
+
+Tín hiệu bao giờ cũng đọc từ trên xuống. Trên tháp này, thứ tự cũng là một phần của lời nhắn.
+
+| Trên cùng | Ở giữa | Dưới cùng | Bến cảng đọc được |
+|---|---|---|---|
+| đỏ | xanh | vàng | "Thị trưởng sắp đến" |
+| vàng | xanh | đỏ | "Một con bò sắp đến" |
+
+![Hình 1. Cùng ba lá cờ trên hai cột. Cột bên trái báo thị trưởng, cột bên phải báo con bò.](figs/01-vi.svg)
+
+::: {.verse}
+**Đọc từ trên xuống**
+
+| Đỏ trên thì trải thảm ra,
+| Đỏ nằm ở dưới, thế là bò sang.
+| Vẫn là đỏ với xanh, vàng,
+| Chỉ thay thứ tự, tin càng khác xa.
 :::
 
-::: sofar
-**Chuyện đã qua.** Suốt một tuần, Oliver và Alice đếm Thành phố Những Cây Cầu, thứ nào cũng đếm hai lần. Hôm thứ Bảy danh sách đã được ký, trong đó có một dòng ghi *thừa một cái móc*. Chiều tối, trên tháp tín hiệu có người cầm hai lá cờ vẫy xuống bến tàu, và Oliver vẫy lại bằng chiếc khăn lau đĩa. Hôm nay là thứ Hai, và chiếc khăn lau đĩa đã có hồi âm.
+Sau buổi sáng đó, ông Fendrisk muốn có một cuốn sách tín hiệu mới. Sách phải ghi mọi tín hiệu mà số cờ của ông tạo ra được, mỗi tín hiệu đúng một lần, để từ nay không ai phải đoán nữa. Cuốn sách ấy cần bao nhiêu dòng? Và làm sao biết chắc mình không bỏ sót dòng nào?
+
+## Một ngăn kéo, ba lá cờ
+
+Trước khi đếm, phải nói rõ mình đếm cái gì. Ngăn kéo đầu tiên của chiếc tủ đựng sáu lá cờ, mỗi loại một lá. Giữa lá cờ có khâu một con số: 1 là đỏ, 2 là xanh dương, 3 là vàng, 4 là trắng, 5 là đen, 6 là cờ sọc. Một tín hiệu gồm ba lá trong số đó, treo lá nọ dưới lá kia. Hai tín hiệu chỉ được coi là giống nhau nếu lá trên cùng, lá giữa và lá dưới cùng đều giống nhau.
+
+Riêng ba lá đỏ, xanh, vàng đã treo được sáu tín hiệu, không cái nào trùng cái nào.
+
+![Hình 2. Tất cả tín hiệu dùng ba lá 1, 2 và 3. Có sáu thứ tự.](figs/02-vi.svg)
+
+Với cả ngăn kéo thì Oliver tính rất nhanh. Cậu bảo: trên cùng có sáu cách chọn, ở giữa sáu cách, dưới cùng sáu cách, vậy là $6\cdot6\cdot6=216$. Rồi cậu định treo dòng đầu tiên trong danh sách của mình, đỏ, đỏ, đỏ, và cứ đứng ngẩn trước ngăn kéo với một lá cờ đỏ duy nhất trên tay.
+
+Con số của cậu đếm đúng, nhưng đếm một thứ khác: số tín hiệu của một ngăn kéo có mỗi loại cờ ba lá. Trong ngăn kéo này, mỗi loại chỉ có một. Vậy ta lần lại từng chỗ. Chỗ trên cùng có sáu lá để chọn. Treo xong một lá thì trong ngăn còn năm, lá nào trong năm lá ấy cũng treo được vào giữa. Thế là có $6\cdot5=30$ cách mở đầu. Sau mỗi cách mở đầu, ngăn kéo còn bốn lá cho chỗ dưới cùng. Theo quy tắc nhân ở Chương 1, khi cách mở đầu nào cũng có cùng một số cách đi tiếp thì ta được phép nhân. Tổng cộng có
+
+$$6\cdot5\cdot4=120$$
+
+tín hiệu. Nếu lá trên cùng là đỏ, năm lá còn lại sẽ khác với khi lá trên cùng là xanh. Còn những lá nào là tùy lá đã chọn, nhưng còn mấy lá thì lúc nào cũng vậy. Phép nhân chỉ cần biết còn mấy lá.
+
+![Hình 3. Một lượt chọn cờ. Những lá còn lại thay đổi theo lựa chọn, nhưng lúc nào cũng còn năm, rồi còn bốn.](figs/03-vi.svg)
+
+![Hình 4. Đủ 120 tín hiệu, viết bằng số. Mỗi khối có chung lá trên cùng, và khối nào cũng có 20 tín hiệu. Thị trưởng 123 và con bò 321 có màu cam.](figs/04-vi.svg)
+
+Một **chỉnh hợp chập $k$ của $n$** là một danh sách gồm $k$ thứ khác nhau lấy từ $n$ thứ cho trước. Hai danh sách khác thứ tự là hai chỉnh hợp khác nhau. Mỗi tín hiệu là một chỉnh hợp chập 3 của 6 lá cờ. Số chỉnh hợp này có ký hiệu riêng, $6^{\underline3}$, đọc là "sáu giảm ba". Nét gạch dưới số 3 nhắc rằng cứ sang một thừa số lại giảm đi một. Bỏ nét gạch ấy đi, ta được lũy thừa $6^3$, tức là con số 216 của Oliver. Sách giáo khoa thường viết số này là $A_6^3$, và viết $A_n^k$ khi có $n$ thứ và $k$ chỗ.
+
+Có $n$ thứ và $k$ chỗ thì có $k$ thừa số:
+
+$$n^{\underline k}=n\,(n-1)\,(n-2)\cdots(n-k+1)$$
+
+Thừa số cuối trông hơi lạ, nhưng chỉ cần hỏi trong ngăn kéo còn gì là tìm ra. Khi đến lượt chỗ cuối cùng, ta đã dùng $k-1$ thứ, nên còn $n-(k-1)$ thứ, tức là $n-k+1$. Với sáu lá cờ và ba chỗ, đó là $6-3+1=4$.
+
+## Cột cờ trống và lá cờ thứ bảy
+
+Treo ba lá chỉ là thói quen của tháp này. Với độ dài khác, công thức vẫn trả lời được.
+
+| Số lá trên dây | Các thừa số | Số tín hiệu |
+|---|---|---|
+| 0 | không có | 1 |
+| 1 | $6$ | 6 |
+| 2 | $6\cdot5$ | 30 |
+| 3 | $6\cdot5\cdot4$ | 120 |
+| 6 | $6\cdot5\cdot4\cdot3\cdot2\cdot1$ | 720 |
+| 7 | $6\cdot5\cdot4\cdot3\cdot2\cdot1\cdot0$ | 0 |
+
+Dòng đầu của bảng không hề nhầm. Có đúng một cách để không treo gì cả, và từ bến cảng ai cũng nhìn thấy: cột cờ trống nghĩa là "Tôi không có gì để nói". Ông Fendrisk hiếm khi dùng đến tín hiệu này. Vì thế người ta quy ước $n^{\underline0}=1$. Dòng cuối cũng đúng. Đến chỗ thứ bảy thì ngăn kéo đã rỗng, thừa số bằng $0$, và không có tín hiệu nào như thế.
+
+Nếu cả sáu lá đều được kéo lên thì chẳng còn phải chọn lá nào, chỉ còn thứ tự. Một chỉnh hợp dùng hết cả $n$ thứ gọi là một **hoán vị** của chúng. Số hoán vị là
+
+$$n!=n\,(n-1)\cdots2\cdot1$$
+
+đọc là "$n$ giai thừa". Sáu lá cờ có $6!=720$ hoán vị.
+
+Hai con số 120 và 720 ăn khớp với nhau. Lấy một tín hiệu ba lá bất kỳ rồi treo ba lá còn lại xuống dưới theo một thứ tự nào đó. Có $3!=6$ cách treo, nên mỗi tín hiệu là phần đầu của đúng sáu hoán vị, và $120\cdot6=720$. Đọc ngược lại, ta được công thức thứ hai cho số chỉnh hợp, đúng với mọi $k$ từ $0$ đến $n$:
+
+$$n^{\underline k}=\frac{n!}{(n-k)!}$$
+
+Khi $k=n$, mẫu số là $0!$. Người ta quy ước $0!=1$, vì khi không có gì để sắp xếp thì cũng chỉ có một cách sắp xếp, và nhờ vậy công thức vẫn đúng.
+
+![Hình 5. Tín hiệu 1, 2, 3 là phần đầu của sáu hoán vị của cả sáu lá cờ.](figs/05-vi.svg)
+
+Ông Fendrisk rất muốn treo thử cho bằng hết. Giả sử mỗi phút ông treo một tín hiệu, không ngủ và cũng không ăn tối, thì để treo đủ mọi thứ tự của một bộ cờ ông cần chừng này thời gian:
+
+| Số lá, dùng hết | Số hoán vị | Thời gian |
+|---|---|---|
+| 3 | 6 | 6 phút |
+| 6 | 720 | 12 giờ |
+| 8 | 40 320 | 28 ngày |
+| 10 | 3 628 800 | 2520 ngày, gần 7 năm |
+
+Cứ thêm một lá cờ thì thời gian lại nhân với số lá cờ sau khi thêm.
+
+## Dòng kế tiếp trong sách
+
+Con số cho biết sách phải dài bao nhiêu, chứ không cho biết phải viết gì vào đó. Về chuyện này ông Fendrisk theo thứ tự của từ điển. Trước hết so lá trên cùng, rồi đến lá ngay dưới nó, cứ thế mà so, số nhỏ hơn thì đứng trước.
+
+Ông tập trước với cột cờ nhỏ ở bến, nơi lúc nào cũng treo đủ bốn lá 1, 2, 3 và 4. Cuốn sách của cột này có $4!=24$ dòng. Dòng đầu là 1234, các số chỉ tăng. Dòng cuối là 4321, các số chỉ giảm. Viết đến giữa chừng, ông dừng bút. Dòng cuối cùng ông vừa viết là 2431. Sau nó là dòng nào?
+
+| Bước | Việc phải làm | Dòng chữ số |
+|---|---|---|
+| 1 | Từ cuối dòng đi sang trái chừng nào số còn tăng: 1, 3, 4. Tiếp theo là 2, nhỏ hơn 4. Dừng ở đó. | **2** 4 3 1 |
+| 2 | Trong những số đứng bên phải nó, tìm số nhỏ nhất mà vẫn lớn hơn 2. Đó là 3. | 2 4 **3** 1 |
+| 3 | Đổi chỗ hai số ấy cho nhau. | 3 4 2 1 |
+| 4 | Viết ngược lại cả đoạn đứng bên phải chỗ vừa dừng. | 3 1 2 4 |
+
+![Hình 6. Từ 2431 sang dòng kế tiếp là 3124. Cột càng cao thì số càng lớn.](figs/06-vi.svg)
+
+Vì sao giữa hai dòng này không sót dòng nào? Đoạn đuôi 431 giảm từ đầu đến cuối. Trong mọi thứ tự của 4, 3 và 1, đó là thứ tự đứng sau cùng, nên không còn dòng nào bắt đầu bằng 2 nữa. Số đứng đầu phải tăng, nhưng tăng ít nhất có thể, vì vậy 3 thế chỗ 2. Còn lại 1, 2 và 4, và trong các dòng bắt đầu bằng 3, dòng đầu tiên xếp ba số ấy tăng dần. Sau khi đổi chỗ, đoạn đuôi là 4, 2, 1. Đoạn ấy vẫn giảm, cho nên chỉ cần viết ngược lại là xong.
+
+Lúc nào đoạn đuôi cũng vẫn giảm. Số 2 vào đúng chỗ số 3 vừa rời đi. Những số đứng trước chỗ ấy lớn hơn 3, nên cũng lớn hơn 2. Những số đứng sau chỗ ấy nhỏ hơn 2, vì trong đuôi, 3 là số nhỏ nhất mà vẫn lớn hơn 2.
+
+Chỗ dừng cũng có thể nằm ở giữa dòng. Sau dòng 1243, ta đi qua 3 và 4 rồi dừng ở 2. Đổi 2 với 3 thì được 1342, viết ngược đuôi 42 thì được 1324. Số 1 đứng trước chỗ dừng giữ nguyên, vì vẫn còn những dòng sau bắt đầu bằng 1. Chỉ riêng 4321 không có chỗ nào để dừng, và sách kết thúc ở đó. Một cuốn sách mở đầu bằng dòng đầu tiên, từ mỗi dòng đi sang đúng dòng kế tiếp và kết thúc bằng dòng cuối cùng thì không thể thiếu dòng nào.
+
+![Hình 7. Cuốn sách của cột cờ nhỏ với 24 dòng. Hai dòng trong ví dụ được đánh dấu.](figs/07-vi.svg)
+
+Cuốn sách lớn cũng viết theo thứ tự ấy, sáu khối, mỗi khối hai mươi dòng. Thị trưởng, 123, đứng ở dòng 1, còn con bò, 321, ở dòng 45. Sau con bò là dòng nào? Trong 321 không có chỗ nào để dừng, vậy mà sách vẫn còn, vì trong ngăn kéo còn ba lá cờ. Ông Fendrisk bèn viết thêm ba lá ấy vào sau tín hiệu, theo thứ tự giảm: 321654. Đó là hoán vị cuối cùng trong sáu hoán vị bắt đầu bằng 321. Bây giờ ta đi qua 4, 5, 6 và dừng ở 1. Trong đuôi, số nhỏ nhất lớn hơn 1 là 4, và quy tắc cho 324156. Vậy tín hiệu kế tiếp là 324.
+
+## Con đường đã đi
+
+![Hình 8. Từ đống cỏ khô trên thảm đến một cuốn sách không thiếu dòng nào.](figs/08-vi.svg)
+
+Có 120 tín hiệu, vì chỗ thứ nhất có sáu lựa chọn, chỗ thứ hai lúc nào cũng còn năm và chỗ thứ ba lúc nào cũng còn bốn. Sách không thiếu dòng nào, vì sách đi từ dòng đầu đến dòng cuối, và sau mỗi dòng là đúng dòng kế tiếp.
+
+::: {.verse}
+**Dòng kế tiếp**
+
+| Lần từ cuối, số tăng dần,
+| Gặp con số nhỏ, dừng chân lại liền.
+| Tìm trong đuôi số kề trên,
+| Đổi rồi viết ngược đuôi liền phía sau.
+| Dòng nào giảm suốt từ đầu,
+| Ông ơi, cất bút, còn đâu dòng nào!
 :::
 
-Trên cửa tháp tín hiệu có một tấm biển. *Phòng cờ hiệu*, tấm biển ghi. *Xin đứng xa mà nói.*
-
-Họ đứng xa mà nói. Chẳng ăn thua gì, vì viên sĩ quan ở tít trên cao, giữa ông với cánh cửa là một trăm bốn mươi bậc thang. Thế là giáo sư leo lên, Alice và Oliver leo lên. Euclid cũng leo lên. Chẳng ai mời nó, nhưng nó muốn biết phía trên mình có những gì.
-
-Trên đỉnh tháp là một cái sân tròn, chính giữa dựng một cột cờ. Cạnh cột cờ là chiếc tủ có mười hai ngăn kéo, và cạnh chiếc tủ là một người gầy gò mặc áo khoác xanh. Thấy họ, ông đi giật lùi cho đến khi lan can chặn ông lại.
-
-"CHÀO BUỔI SÁNG!" ông hét. Họ chỉ cách ông bốn bước chân.
-
-"Chào bác ạ," Alice nói.
-
-"ĐÃ NHẬN!" người gầy gò hét, và ông bình tĩnh lại được một chút. "Mong các vị thứ lỗi. Tôi tên là Fendrisk. Bốn mươi năm nay tôi toàn nói chuyện với những người ở cách tôi ba ki-lô-mét. Người ta đứng gần thế này thì tôi chẳng biết để hai cánh tay vào đâu."
-
-Ông thử giấu tay ra sau lưng. Hai cánh tay không chịu ở yên đó.
-
-## Chiếc khăn lau đĩa nói gì
-
-"Cậu là người có chiếc khăn," Fendrisk nói và nhìn Oliver.
-
-"Cháu chỉ định chào thôi mà," Oliver nói.
-
-"Chào là hai tay, không có khăn." Fendrisk lấy trong tủ ra một cuốn sách dày và chìa về phía họ, tay duỗi thẳng để cuốn sách ở xa mình hết mức. "*Một mảnh vải, vẫy bằng tay phải: Tôi nhận. Nhận hết.*"
-
-"Nhận hết cái gì ạ?" Alice hỏi.
-
-"Nhận điều tôi đã hỏi. Từ tháng Ba, chiều nào tôi cũng hỏi. *Ai tìm được cho mỗi chiếc thuyền diễu hành một tín hiệu?* Một tín hiệu chỉ tới nơi khi có người đáp lại. Mà chưa ai đáp lần nào." Ông nhìn Oliver như người ta nhìn một con tàu chở bánh mì. "Thế rồi có cậu."
-
-"Diễu hành nào ạ?" Oliver hỏi. Cậu hỏi rất khẽ.
-
-Cuộc diễu hành diễn ra vào thứ Bảy. Mọi chiếc thuyền trong cảng đều chạy qua trước tháp, trên cột buồm mỗi chiếc treo một tín hiệu. Fendrisk đọc tín hiệu ấy rồi kéo đúng tín hiệu ấy lên cột cờ của tháp, nghĩa là "đã nhận". Khi đó ông thư ký tòa thị chính nhìn vào danh sách và cảm ơn chiếc thuyền về những việc nó đã làm cho thị trấn. Ông cảm ơn thay mặt thị trưởng, hiện đang đi dạo.
-
-"Hay quá," Alice nói.
-
-"Năm ngoái có hai mươi tín hiệu và 119 chiếc thuyền," Fendrisk nói. "Tôi chỉ có hai mươi thôi. Những thuyền còn lại có gì treo nấy, và phần lớn là quần. Ông thư ký đã cảm ơn thuyền chở than vì những bông hoa tuyệt đẹp." Ông nghĩ lại chuyện ấy. "Mấy người chở than cảm động lắm. Nhưng thuyền hoa thì từ đó đến nay không thèm nói chuyện với chúng tôi."
-
-![Hình 1. Sân trên đỉnh tháp tín hiệu. Fendrisk có sáu lá cờ, một cột cờ và cả một bến cảng.](figs/1-tower.svg)
-
-Ông kéo ngăn thứ nhất ra. Trong ngăn có sáu lá cờ nằm ngay ngắn cạnh nhau. Một lá đỏ, một lá xanh, một lá vàng, một lá trắng và một lá đen. Lá thứ sáu có sọc. Trên cùng màu lục, dưới cùng màu lục, ở giữa màu lam, và một vạch nâu bắc ngang qua phần màu lam.
-
-"Thế thì thêm lá thứ bảy," Oliver nói. "Hoặc treo nhiều lá hơn trên một dây."
-
-"Lá cờ mới phải có nghĩa," Fendrisk nói, "mà xin một cái nghĩa ở tòa thị chính thì mất mười một tháng. Còn thuyền nhỏ chỉ treo được nhiều nhất ba lá. Thêm lá thứ tư là đầu bếp không chui ra khỏi cửa được." Hai cánh tay ông giơ lên, và ông kéo chúng xuống. "Tối nay phòng may bắt đầu may cờ cho các thuyền. Trước lúc đó tôi phải biết sáu lá cờ có đủ không. Cậu đã nói là cậu nhận. Nhận hết. Sách ghi rõ ràng."
-
-## Treo ngược
-
-Trước tiên Fendrisk làm mẫu cho họ xem. Phòng cờ hiệu có quy định hẳn hoi. Lấy ba lá cờ trong ngăn kéo, rồi buộc vào dây theo đúng thứ tự chúng nằm trong ngăn. Đỏ luôn ở trên xanh, xanh luôn ở trên vàng. Sau đó thì kéo.
-
-"Theo cách này có hai mươi tín hiệu," ông nói. "Mùa xuân nào tôi cũng kéo hết một lượt cho cờ khỏi ẩm. Giờ đến lượt cậu."
-
-Oliver lấy lá đỏ, lá xanh và lá vàng. Cậu muốn làm cho thật tốt, và vì muốn làm thật tốt nên cậu làm thật nhanh. Cậu buộc, cậu kéo, và ba lá cờ bay vút lên. Lá vàng ở trên cùng, còn lá đỏ ở dưới cùng.
-
-Fendrisk tái mặt.
-
-"Ngược rồi," ông thì thầm. Đó là lần đầu tiên có người nghe thấy ông thì thầm. "Hạ xuống. Nhanh lên, kẻo có ai nhìn thấy!"
-
-Nhưng đã có người nhìn thấy. Tít ngoài khơi, trên một chiếc thuyền bé như vỏ quả óc chó, một thủy thủ đứng dậy vẫy cả hai tay. Fendrisk đọc to lên, vì lúc nào ông cũng đọc to. "*Cái gì thế? Sách của tôi không có.*" Ông ngồi phịch xuống một cái thùng. "Tôi từng bị thế một lần. Hồi năm đầu tiên. Tôi chưa kể với ai cả."
-
-"Cháu xin lỗi," Oliver nói. Cậu nắm lấy sợi dây. Rồi cậu không kéo nữa.
-
-"Khoan đã," cậu nói. "Làm sao chú ấy biết được?"
-
-"Biết cái gì?"
-
-"Biết là sách không có. Nếu với chú ấy nó vẫn là tín hiệu cũ thì chú ấy đã đáp như mọi khi rồi. Chú ấy ở cách đây ba ki-lô-mét, vậy mà chú ấy thấy đó là một tín hiệu khác." Oliver bắt đầu đi vòng quanh cột cờ. "Ai cũng bảo đây là tín hiệu cũ mà cháu làm sai. Nhưng nó có sai đâu. Nó là một tín hiệu chưa ai dùng thôi!"
-
-Fendrisk ngước nhìn lá cờ vàng, rồi lá cờ xanh, rồi lá cờ đỏ. Bốn mươi năm nay ông đã canh sao cho không bao giờ có thứ như thế treo trên đó.
-
-![Hình 2. Vẫn ba lá cờ ấy. Dây bên trái có trong sách, và lời đáp tới ngay. Dây bên phải thì không.](figs/1-upside.svg)
-
-"Vậy đỏ trên xanh là một chiếc thuyền," Alice nói, "còn xanh trên đỏ là chiếc khác."
-
-"Ý anh là thế đấy," Oliver nói. Cậu không đợi ai hỏi có bao nhiêu tín hiệu. "Ba chỗ trên dây, mỗi chỗ có sáu lá để chọn. Giống ổ khóa của cái hộp đinh. Sáu nhân sáu nhân sáu là 216. Đủ cho hai cuộc diễu hành!" Cậu đút tay vào túi quần. "Xong. Thế là xong. Nhận hết là chừng đó thôi ạ?"
-
-"Đỏ, đỏ, xanh," Alice nói.
-
-"Gì cơ?"
-
-"Đó là một trong 216 tín hiệu của anh. Em muốn xem nó." Cô đã kéo ngăn kéo ra rồi. "Bác phải kéo đúng tín hiệu ấy lên thì mới là đã nhận. Phải không bác Fendrisk?"
-
-"Phải," Fendrisk nói. Ông lấy lá cờ đỏ buộc vào dây. Rồi ông thò tay vào ngăn kéo lần nữa, và bàn tay ông ở nguyên trong đó.
-
-Trong ngăn kéo mỗi loại cờ chỉ có một lá. Tháp phải đáp lại từng chiếc thuyền bằng đúng ba lá cờ như của nó. Bây giờ có bao nhiêu tín hiệu? Bạn hãy lấy bút chì và dừng ở đây một lát.
-
-## Ngăn kéo vơi dần
-
-"Không còn lá đỏ nào," Fendrisk nói. "Nó ở trên kia rồi."
-
-"Cho nên ổ khóa mới khác," Alice nói. "Mình vặn bánh xe thứ nhất đến số sáu thì bánh xe thứ hai đâu có hay biết gì. Các số của nó vẫn còn đủ. Còn ngăn kéo thì biết."
-
-Cô ngồi xuống sàn trước ngăn kéo. "Lá trên cùng thì được chọn thoải mái. Sáu lá, vậy là sáu cách. Đến lá giữa thì trong ngăn chỉ còn năm. Em không biết là năm lá nào. Cái đó còn tùy lá nào đang ở trên kia. Nhưng lúc nào cũng là năm."
-
-"Và bốn cho lá dưới cùng," Oliver nói. Cậu đã rút tay ra khỏi túi quần. "Sáu nhân năm là ba mươi. Ba mươi nhân bốn." Con số nhỏ đi thì cậu không thích, nhưng con số ra được thì cậu thích. "120."
-
-![Hình 3. Ngăn kéo vơi dần. Lá trên cùng có sáu lá để chọn, lá giữa có năm, lá dưới cùng có bốn.](figs/1-drawer.svg)
-
-Fendrisk im lặng một lúc. Rồi ông cầm cuốn sách cũ lên và lấy ngón tay đếm trên bìa.
-
-"Tôi có hai mươi," ông nói. "Đỏ, xanh, vàng là một trong số đó. Nếu lỡ tay thì từ một cái ấy làm ra được mấy cái?"
-
-Alice xếp ba lá cờ lên sàn, lá nọ dưới lá kia, rồi xếp lại, rồi lại xếp lại. Đến khi không ra cách nào mới nữa thì cô có sáu cách.
-
-"Hai mươi nhân sáu," Fendrisk nói. "Cũng là 120." Ông đã đứng dậy. Ông còn bước lại gần thêm một bước. "Vậy là suốt bốn mươi năm, cứ sáu tín hiệu trong ngăn kéo này thì tôi bỏ mất năm. Mà tôi cứ tưởng đó là lỗi."
-
-![Hình 4. Một dòng trong cuốn sách cũ là sáu tín hiệu trong cuốn sách mới. Lần nào cũng là ba lá cờ ấy.](figs/1-six.svg)
-
-"119 chiếc thuyền," Oliver nói. "Mà có 120 tín hiệu. Còn thừa một." Cậu thấy thế là ổn. Mấy quả óc chó của cậu hôm nào cũng vậy.
-
-Lúc ấy họ nghe có tiếng người trên cầu thang. Phải chờ khá lâu, vì có tới một trăm bốn mươi bậc. Cuối cùng ông thư ký tòa thị chính cũng lên tới sân, tay cầm một tờ giấy, thở không ra hơi.
-
-"Thêm một chiếc nữa," ông nói. "Tôi quên mất nó, vì nó luôn chạy sau cùng. Trên thuyền không có ai, nhưng năm nào nó cũng đi."
-
-Chẳng ai cần hỏi đó là thuyền của ai.
-
-"Một trăm hai mươi," Alice nói. "Vừa khít."
-
-Fendrisk quay lại bên lan can. Mỗi tay ông cầm một lá cờ, ông quay về phía phòng may ở bên kia quảng trường và vẫy. Bản tin khá dài. Ông vẫy xong thì bên đó có một ô cửa sổ mở ra, và một người thò tay cầm chiếc kéo cắt tách một cái vào không khí.
-
-"Đã nhận," Fendrisk sung sướng nói.
+Sách viết xong, ông Fendrisk lại thấy trên bàn một danh sách nữa, ghi tên bốn người chèo thuyền: bác thợ bánh, bác hoa tiêu, Edmund, Oliver. Bên dưới có ai đó viết thêm: Oliver, Edmund, bác hoa tiêu, bác thợ bánh. Ông chấm bút vào lọ mực, định ghi đội thứ hai thành một dòng riêng. Nhưng đó có phải là đội thứ hai không?
 
 ## Bí mật toán học
 
-Bạn có $n$ vật khác nhau, và bạn xếp $k$ vật trong số đó thành một hàng. Không vật nào được dùng hai lần, và thứ tự có ý nghĩa. Một hàng như thế gọi là một **chỉnh hợp** chập $k$. Chỗ thứ nhất có $n$ cách chọn, chỗ thứ hai có $n-1$ cách, cứ thế tiếp tục, và có tất cả $k$ chỗ. Vậy quy tắc nhân cho
+> **Chỉnh hợp.** Một chỉnh hợp chập $k$ của $n$ thứ là một danh sách gồm $k$ thứ khác nhau lấy từ $n$ thứ ấy, có kể thứ tự. Số chỉnh hợp là
+>
+> $$n^{\underline k}=n\,(n-1)\cdots(n-k+1),\qquad n^{\underline0}=1$$
+>
+> Một hoán vị của $n$ thứ là một chỉnh hợp dùng hết cả $n$ thứ. Có $n!=n\,(n-1)\cdots2\cdot1$ hoán vị, và $0!=1$.
+>
+> Nếu mỗi thứ được phép lặp lại thì có $n^k$ danh sách độ dài $k$.
 
-$$n^{\underline{k}} = n\,(n-1)\,(n-2)\cdots(n-k+1).$$
+*Cách đọc các ký hiệu.* $n^{\underline k}$ là tích của $k$ thừa số, bắt đầu từ $n$ rồi mỗi lần giảm đi một. Tích ấy gọi là giai thừa giảm, sách giáo khoa viết là $A_n^k$. Trong chuyện lá cờ, $n=6$ và $k=3$. Nếu $k$ lớn hơn $n$ thì có một thừa số bằng $0$, và cả tích bằng $0$. Nếu $k$ không lớn hơn $n$ thì $n^{\underline k}=\frac{n!}{(n-k)!}$.
 
-Người ta đọc là "$n$ lũy thừa giảm $k$". Nét gạch dưới chữ $k$ nhắc rằng các thừa số giảm dần. Với mấy lá cờ thì $6^{\underline{3}} = 6 \cdot 5 \cdot 4 = 120$.
+*Vì sao đúng.* Dù những chỗ đầu được điền thế nào, số thứ còn lại vẫn như nhau: mỗi bước bớt đi một. Vì vậy quy tắc nhân được phép nhân các con số ấy với nhau.
 
-Trong đó có một bước nhỏ mà Alice đã nhìn ra. Quy tắc nhân không đòi hỏi lần chọn thứ hai lúc nào cũng chọn trong cùng những vật ấy. Sau lá đỏ, bạn chọn trong những lá khác với khi chọn sau lá xanh. Quy tắc chỉ đòi hỏi *số* cách chọn lần nào cũng như nhau, và ở đây lần nào cũng là năm.
+## Sổ tay của Alice
 
-Nếu dùng hết cả $n$ vật thì hàng ấy gọi là một **hoán vị**. Số hoán vị là
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Chỉnh hợp | Ba lá cờ trên dây, đọc từ trên xuống | Tín hiệu, mật khẩu không lặp ký tự, ba người về đầu trong cuộc chạy |
+| Giai thừa giảm | Ngăn kéo cứ mỗi bước lại vơi đi một lá | Đếm mà không cần liệt kê |
+| Hoán vị | Kéo hết cờ lên, chỉ còn chuyện thứ tự | Xếp người đứng chờ, xếp chỗ ngồi, thứ tự các quân bài |
+| Được phép lặp lại | Ngăn kéo có nhiều lá mỗi loại | Khóa số: ở đây phải dùng $n^k$ |
+| Dòng kế tiếp | Đoạn đuôi giảm, nên số đứng trước nó phải lớn lên | Viết ra mọi thứ tự mà không sót |
 
-$$n! = n\,(n-1)\cdots 2 \cdot 1,$$
+## Thử nghĩ xem
 
-và người ta đọc là "$n$ giai thừa". Ba lá cờ treo được theo $3! = 6$ thứ tự. Cả sáu lá thì treo được theo $6! = 720$ thứ tự, nếu cửa của đầu bếp cao hơn.
+1. Mười người thi chạy, không có hai người nào về cùng lúc. Có bao nhiêu khả năng cho ba vị trí đầu?
+2. Ngăn kéo thứ hai có rất nhiều cờ của mỗi loại trong sáu loại. Bao nhiêu tín hiệu ba lá có ít nhất hai lá cùng loại?
+3. Trong sách của cột cờ nhỏ, sau dòng 1432 là dòng nào? Còn trong cuốn sách lớn, ba lá lấy từ sáu lá, dòng cuối cùng là dòng nào?
 
-Ổ khóa thì khác. Ở đó một số được dùng lại, nên có $n \cdot n \cdots n = n^k$ cách. Trước khi đếm, bạn hãy hỏi một vật dùng xong thì đi đâu. Nó trở về ngăn kéo, hay nó ở lại trên dây?
-
-![Hình 5. Tất cả 120 tín hiệu. Trong mỗi hàng hai mươi tín hiệu, lá trên cùng giống nhau. Hai mươi tín hiệu của cuốn sách cũ có khung.](figs/1-all.svg)
-
-::: verse
-| Đỏ trên xanh, chiếc chở mì,
-| xanh trên đỏ, chiếc chở chì chở than.
-| Chẳng thêm, chẳng bớt, chẳng gian,
-| chỉ là hai lá đổi hàng cho nhau.
-|
-| Sáu cho lá ở trên đầu,
-| rồi năm, rồi bốn, hết đâu mà tìm.
-| Trăm hai thuyền lướt như chim,
-| đều từ ngăn nhỏ lặng im mà thành.
-
-*Fendrisk làm bài này và gửi đi từ trên tháp. Ông mất cả buổi chiều, và có ba chiếc thuyền xin ông nói lại lần nữa.*
+::: {.answers}
+**Lời giải.** 1. $10\cdot9\cdot8=720$, vì người về nhất có mười khả năng, về nhì có chín, về ba có tám. 2. Tất cả có $6^3=216$ tín hiệu. Trong đó 120 tín hiệu có ba lá khác nhau. Vậy có $216-120=96$ tín hiệu có ít nhất hai lá cùng loại. 3. Đoạn đuôi 432 giảm, đứng trước nó là 1. Số nhỏ nhất lớn hơn 1 là 2, đổi chỗ được 2431, viết ngược đoạn đuôi thì được 2134. Dòng cuối của cuốn sách lớn là 654. Viết thêm cờ trong ngăn kéo vào sau thì được 654321, giảm từ đầu đến cuối.
 :::
 
-## Thử tại nhà: dây phơi
+## Ghi chú lịch sử
 
-Hãy lấy sáu chiếc tất trông khác hẳn nhau và một sợi dây. Treo ba chiếc thành một hàng. Đó là một tín hiệu, và có 120 tín hiệu như thế. Bạn rủ một người nữa cùng viết ra giấy nghĩa của mười tín hiệu: *xuống đi, có bánh đấy*, hoặc *đừng vào, tôi đang nghĩ*.
+**Một từ có sẵn trong sổ.** Trước trận Trafalgar năm 1805, đô đốc Nelson muốn nhắn cả hạm đội rằng nước Anh tin mỗi người sẽ làm tròn bổn phận. Ông dùng từ "confides" (tin chắc). Viên sĩ quan tín hiệu Pasco xin thay bằng "expects" (trông đợi), vì từ ấy có trong bảng từ vựng của cờ hiệu, còn "confides" thì phải đánh vần. Nelson đồng ý. Bản tin cần mười hai lượt kéo cờ, tám lượt cho những từ có sẵn và bốn lượt cho bốn chữ cái của "duty" (bổn phận). Bảng mã kiểu này cho mỗi từ một con số, từ nào không có số thì mỗi chữ cái tốn một lượt cờ.
 
-Bây giờ hãy nhờ người bạn ấy đọc tín hiệu từ phía bên kia sợi dây. Chiếc tất đầu tiên của bạn là chiếc cuối cùng của người ấy, và cái bánh biến thành chuyện khác. Hãy treo sợi dây dọc từ trên xuống, thì nhìn từ phía nào cũng như nhau. Giờ thì bạn biết vì sao người ta treo cờ lá nọ dưới lá kia.
+*Nguồn: "Admiral Lord Nelson and his Navy", trang về tín hiệu "England expects", aboutnelson.co.uk.*
 
-::: {.play #flag-rope}
-![](figs/play-still.svg)
+**Mười hai quả chuông.** Người kéo chuông ở Anh rung cả dàn chuông theo một thứ tự, rồi lại theo một thứ tự khác. Cuốn "Tintinnalogia" in năm 1671 có bảng cho biết có bao nhiêu thứ tự: 6 với ba quả chuông, 24 với bốn, 5040 với bảy và 479 001 600 với mười hai. Sách còn tính nếu mười hai người rung mỗi giờ 720 thứ tự, suốt ngày đêm, thì phải hơn bảy mươi lăm năm mới hết. Những con số trong bảng chính là các giai thừa.
 
-**Thuyền nào đây?** Fendrisk đã ghi 120 chiếc thuyền vào danh sách, theo thứ tự của ngăn kéo. Thuyền 1 có đỏ, xanh và vàng, còn thuyền 120 có sọc, đen và trắng. Một chiếc thuyền gọi số của nó. Hãy treo ba lá cờ của nó, từ trên xuống dưới. Nếu nhầm thuyền, bạn sẽ được biết đó là thuyền số mấy. Sau hai ba chiếc thì bạn không cần danh sách nữa. *Trên giấy: cắt sáu mảnh giấy sáu màu và xếp lần lượt các tín hiệu từ 1 đến 24. Lá nào đổi nhiều nhất, lá nào đổi ít nhất?*
-:::
-
-## Câu đố
-
-1. Có bao nhiêu tín hiệu dùng một lá cờ, hai lá, bốn lá, năm lá và cả sáu lá? Trong đó có hai con số bằng nhau. Vì sao?
-2. Trong danh sách của Fendrisk, thuyền 20 có đỏ, sọc và đen. Thuyền 21 có những lá cờ nào?
-3. Phòng may làm cho mỗi chiếc trong 120 chiếc thuyền ba lá cờ. Phải may bao nhiêu lá đỏ?
-
-::: answers
-**1.** 6, rồi 6 · 5 = 30, rồi 6 · 5 · 4 · 3 = 360, rồi 720, và lại 720. Khi năm lá đã treo trên dây thì trong ngăn kéo còn một lá, và nó chỉ có thể vào chỗ cuối cùng. Vậy mỗi tín hiệu năm lá ứng với đúng một tín hiệu sáu lá. **2.** Xanh, đỏ và vàng. Với lá đỏ trên cùng có 5 · 4 = 20 tín hiệu, và thuyền 20 là chiếc cuối trong số đó. Vậy lá trên cùng đổi thành xanh, bên dưới là những lá đầu tiên còn trong ngăn kéo. **3.** 60. Các thuyền cần 3 · 120 = 360 lá cờ, và không màu nào được ưu tiên hơn màu nào, nên mỗi màu có 360 : 6 = 60 lá.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Tàu thật có nhiều cờ hơn thế. Bộ luật tín hiệu quốc tế có cho mỗi chữ cái một lá, và với ba lá khác nhau trong 26 lá thì bạn làm được 26 · 25 · 24 = 15.600 tín hiệu. Về ngăn kéo, ta cũng đã nói rằng không lá nào được dùng hai lần, vì tháp chỉ có mỗi loại một lá. Tàu thật đã tìm ra cách vượt qua chuyện ấy, và cách đó nằm trên tấm thẻ thứ hai.
-
-Còn đỏ trên xanh khác xanh trên đỏ chỉ vì sợi dây có đầu trên. Nếu gió giật sợi dây xuống và vo cờ thành một đống trên boong, thì chỉ có hai mươi đống chứ không phải 120. Thứ tự không nằm trong lá cờ. Nó nằm ở sợi dây.
-
-## Trên bến tàu
-
-Chiều ấy có ba cái đĩa, và Oliver rửa rất nhanh. Rồi cậu nhét chiếc khăn lau đĩa vào túi, thật sâu, để nó không nói được gì nữa.
-
-"Anh hiểu thế nghĩa là gì chứ," Alice nói. Cô đang vẽ sáu lá cờ vào sổ. "Nếu ai treo cờ ngược thì người ấy không còn là người treo sai nữa. Người ấy thành người khác."
-
-"Thì tất cả phải treo cho đúng," Oliver nói. "Cả 120 chiếc." Cậu ăn một quả óc chó. Đó là quả thứ sáu. Quả thứ bảy nằm trên ván và nhìn cậu.
-
-Giáo sư Abel đã mượn cuốn sách cũ và ngồi đọc như người ta đọc báo. "Có năm lá cờ treo một mình cũng được," ông nói. "Đỏ là *dừng lại*. Xanh là *có cá*. Vàng là *có ai ở đó không?* Trắng là *chúc ngủ ngon*. Còn đen là *bữa tối*, thầy thấy thế hơi buồn."
-
-"Thế còn lá sọc ạ?" Alice hỏi.
-
-Ông lật trang và đưa cuốn sách ra trước ánh đèn. Đầu trang có một lá cờ sọc nhỏ, vẽ rất cẩn thận, lục rồi lam rồi lục, có cả vạch nâu. Bên dưới không có gì.
-
-"Có người quên viết," Oliver nói.
-
-"Có người đã vẽ nó," giáo sư nói. "Chẳng ai vẽ thế mà không để làm gì." Rồi ông kẹp một mảnh vỏ óc chó vào giữa hai trang để còn tìm lại chỗ ấy.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có thật đấy · Một từ quá dài**
-
-Trước trận Trafalgar năm 1805, đô đốc Nelson muốn gửi cho cả hạm đội một câu: "Nước Anh tin rằng ai cũng sẽ làm tròn bổn phận." Sĩ quan tín hiệu John Pasco hỏi ông có thể thay chữ "tin" bằng chữ "mong" không. Chữ "mong" có số trong sách tín hiệu, còn chữ "tin" thì phải đánh vần từng chữ cái. Nelson đồng ý. Câu ấy cần mười hai lượt kéo cờ. Chữ "bổn phận" trong sách cũng không có, nên bốn trong mười hai lượt chỉ dành cho các chữ cái của nó: 4, 21, 19 và 24. Trong bảng chữ cái ấy, U là chữ thứ 21, còn T là chữ thứ 19.
-
-*Nguồn: bài về tín hiệu của Nelson, navalmarinearchive.com.*
-:::
-
-::: card
-**Hôm nay vẫn dùng · Lá cờ có nghĩa là "lại lá ấy"**
-
-Nhiều con tàu chỉ mang theo một bộ cờ hiệu. Khi đó không lá nào treo được hai lần trên một dây. Bộ luật tín hiệu quốc tế có cách giải quyết. Đi kèm cờ chữ và cờ số còn có ba lá cờ dài gọi là cờ thế. Lá thứ nhất nghĩa là "lại lá trên cùng", lá thứ hai nghĩa là "lại lá thứ hai", và lá thứ ba nghĩa là "lại lá thứ ba". Vậy tín hiệu VV là lá cờ V, bên dưới là cờ thế thứ nhất. Muốn báo số 1100, tàu kéo cờ 1, cờ thế thứ nhất, cờ 0, cờ thế thứ ba. Trong một nhóm, không cờ thế nào được dùng hai lần.
-
-*Nguồn: Bộ luật tín hiệu quốc tế, bản của Hoa Kỳ, Pub. 102, Chương 1.*
-:::
-
-::: links
-**Truyện sau:** 2.2, *Thủy thủ đoàn không có thứ tự*. Mười người muốn chèo thuyền của thị trưởng, mà thuyền chỉ có bốn chỗ.
-
-**Quay lại:** 1.4, truyện về chiếc hộp đinh. Ổ khóa của hộp có 1.000 số, vì không bánh xe nào biết các bánh xe kia đang làm gì.
-
-**Bưu thiếp từ ga D2** (Tổ hợp): *"Oliver thân mến, có bốn người khách gặp nhau trước cửa tiệm. Mỗi người được bắt tay một người khác, hoặc không bắt tay ai. Chuyện đó có mười cách, và hết cách nào họ lại làm lại từ đầu. Edmund & Sons, chi nhánh Tấm Gương."*
-
-**Trong Math3 Handbook:** D1, mục 2.1, các định nghĩa `def:permutation` và `def:falling-factorial`, các định lý `thm:count-injections` và `thm:count-permutations`, thuật toán `alg:next-permutation` và chỗ dễ nhầm `pit:sel-repetition`.
-:::
+*Nguồn: Tintinnalogia, or, the Art of Ringing, London 1671, Project Gutenberg, sách số 18567.*
