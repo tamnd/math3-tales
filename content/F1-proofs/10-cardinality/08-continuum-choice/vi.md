@@ -5,7 +5,7 @@ quote: "Đồ khách để quên: một chiếc găng tay, một chiếc ô, m�
 by: "Tờ kê dán trên cánh tủ phía sau quầy"
 ---
 
-Buổi tối, bác trực đêm mở khóa chiếc tủ cất đồ khách bỏ quên, và trên ngăn cao nhất, giữa hai chiếc găng tay lẻ, có một câu hỏi.
+Buổi tối, bác trực đêm mở khóa chiếc tủ cất đồ khách bỏ quên, và trên ngăn cao nhất, giữa một chiếc găng tay lẻ và một chiếc ô, có một câu hỏi.
 
 Nó được viết trên một tấm thẻ nhỏ. *Có tập hợp nào cỡ lớn hơn các căn phòng mà nhỏ hơn các điệu trống không?* Một vị khách đã để quên nó từ nhiều năm trước. Bác trực đêm chưa bao giờ vứt đi, vì chẳng ai nỡ vứt một câu hỏi mà biết đâu có người quay lại tìm.
 
@@ -113,7 +113,7 @@ Vậy chuyện tấm thẻ đã hết chưa? Có người bảo rằng chẳng c
 
 ![Hình 6. Cái gì dựa trên cái gì. Hai thế giới cùng bộ quy tắc cho thấy bộ quy tắc không giải quyết được một câu hỏi. Với phép chọn và với khoảng trống đều có những thế giới như vậy.](figs/06-vi.svg)
 
-Bác trực đêm lấy con dấu, ấn thật cẩn thận lên tấm thẻ: *Không trả lời được bằng các quy tắc của khách sạn. Đã chứng minh.* Rồi bác đặt nó về chỗ cũ, giữa hai chiếc găng tay.
+Bác trực đêm lấy con dấu, ấn thật cẩn thận lên tấm thẻ: *Không trả lời được bằng các quy tắc của khách sạn. Đã chứng minh.* Rồi bác đặt nó về chỗ cũ, giữa chiếc găng tay và chiếc ô.
 
 ::: {.verse}
 **Tấm thẻ trong tủ**

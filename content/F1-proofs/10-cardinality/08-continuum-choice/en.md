@@ -5,7 +5,7 @@ quote: "Lost property: one glove, one umbrella, one question. The question has b
 by: "List on the door of the cupboard behind the desk"
 ---
 
-In the evening the porter unlocked the cupboard with the things that guests had forgotten, and on the top shelf, between two single gloves, lay a question.
+In the evening the porter unlocked the cupboard with the things that guests had forgotten, and on the top shelf, between a single glove and an umbrella, lay a question.
 
 It stood on a small card. *Is there a collection that is larger in size than the rooms and smaller than the drums?* A guest had left it behind many years ago. The porter had never thrown it away, because nobody throws away a question that may still be called for.
 
@@ -113,7 +113,7 @@ Is the story of the card over, then? Some people say that nothing more is to be 
 
 ![Figure 6. What rests on what. Two worlds with the same rules show that the rules do not settle a question. For choice and for the gap there are such worlds.](figs/06-en.svg)
 
-The porter took a stamp and pressed it on the card with care: *Cannot be answered with the rules of the house. Proved.* Then he put it back between the gloves.
+The porter took a stamp and pressed it on the card with care: *Cannot be answered with the rules of the house. Proved.* Then he put it back between the glove and the umbrella.
 
 ::: {.verse}
 **The Card in the Cupboard**
