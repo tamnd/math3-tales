@@ -172,7 +172,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
 | 10.1 | Houses with a Light | Những ngôi nhà có đèn | Four houses up to stone 10, twenty-five up to stone 100. Alice draws a curve through the lights |
-| 10.2 | How Many Zeros at the End | Có bao nhiêu số 0 ở cuối | A product of a hundred numbers, and they can say how often a prime is in it without working it out |
+| 10.2 | How Many Zeros at the End | Có bao nhiêu chữ số 0 ở cuối | A product of a hundred numbers, and they can say how often a prime is in it without working it out |
 | 10.3 | The Large Number in the Middle | Con số lớn ở giữa | It stands in the middle of a row. All the primes between n and 2n must be in it |
 | 10.4 | Not Too Many, Not Too Few | Không quá nhiều, không quá ít | They still cannot count the houses, but they can put a fence on each side of the number |
 | 10.5 | Before the Lantern Goes Out | Trước khi đèn tắt | Oil from n to 2n. There is always a house in time, and Oliver stops counting the stones |

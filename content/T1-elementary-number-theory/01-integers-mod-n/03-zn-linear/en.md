@@ -56,7 +56,7 @@ A question of this kind can have no answer, and it can have seven. Can it also h
 
 For $21$ nothing has been lost. The sentence "$14x-21$ is a multiple of $35$" says the same as "$2x-3$ is a multiple of $5$", because one may divide the whole equation $14x-21=35k$ by $7$, where $k$ counts the rounds, and multiply by $7$ again. At five fields $2$ is a unit, that is, a step that can be undone, since $2$ and $5$ have no common divisor except $1$. It is undone by $3$, as one finds by trying, because $3\cdot2=6\equiv1$. So multiply both sides by $3$. On the left $x$ alone is left, on the right there is $9$, and that is $4$. There is exactly one answer:
 
-$$14x\equiv21\pmod{35}\quad\Longleftrightarrow\quad2x\equiv3\pmod5\quad\Longleftrightarrow\quad x\equiv9\equiv4\pmod5$$
+$$14x\equiv21\pmod{35}\iff2x\equiv3\pmod5\iff x\equiv9\equiv4\pmod5$$
 
 The arrows have two heads, because each step can also be taken back. No answer gets lost on the way, and no false one comes in.
 

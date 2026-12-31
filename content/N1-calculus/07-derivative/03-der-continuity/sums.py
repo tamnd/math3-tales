@@ -1,39 +1,58 @@
-"""The sums of N1 7.3: the jump that has no speed, the wheel that stands and then runs, the four bad places, the puzzles and the cards."""
+"""The numbers of N1 7.3: the wheel that starts at ten, the cat that leaps, the crack, the needle between boards and between curves."""
 from fractions import Fraction as F
-from math import isclose, pi, sin
 
 
-def wheel(t):                                  # how far the rim has gone, in metres: it stands until ten, then it goes with the water at 2
-    return max(F(0), 2*(F(t)-10))
+def rim(t):
+    """Metres that a mark on the rim has gone after t seconds."""
+    return 0 if t <= 10 else 2 * (t - 10)
 
 
-def mean(f, a, h):
-    return (f(F(a)+F(h))-f(F(a)))/F(h)
+def cat(t):
+    """The height of the cat in metres, as the miller tells it."""
+    return F(1, 2) if t <= 10 else F(5, 2)
 
 
-# a jump of a hand (ten centimetres): in a tenth, a hundredth, a thousandth of a second
-assert [F(1, 10)/h for h in (F(1, 10), F(1, 100), F(1, 1000))] == [1, 10, 100]
-# the wheel: every average before ten is 0, every average after ten is 2
-assert all(mean(wheel, 10, -h) == 0 and mean(wheel, 10, h) == 2 for h in (F(1), F(1, 2), F(1, 10), F(1, 100), F(1, 10**6)))
-assert [wheel(t) for t in (8, 9, 10, 11, 12)] == [0, 0, 0, 2, 4]
-# the sheets: enlarged, the picture of the corner stays the same; the lath of the water is 10 cm for a second and 10 cm for a metre
-assert all((wheel(10+x*h)-wheel(10))/h == wheel(10+x)-wheel(10) for h in (F(1, 10), F(1, 100)) for x in (F(-1), F(-1, 3), F(2, 5), F(1)))
-# not at nine, not at eleven: there one number stays
-assert mean(wheel, 9, F(1, 10)) == mean(wheel, 9, -F(1, 10)) == 0 and mean(wheel, 11, F(1, 10)) == mean(wheel, 11, -F(1, 10)) == 2
-# the proof: a gap is a speed times a time; at the wheel of the water 2.01 * 0.1
-assert mean(lambda t: t*t/10, 10, F(1, 10))*F(1, 10) == F('0.201')
-# the bad places: the third root over 0, the two that tremble
-assert all(isclose((h**(1/3))/h, h**(-2/3)) for h in (.1, .001)) and isclose(.001**(1/3)/.001, 100) and isclose(1e-6**(1/3)/1e-6, 10000)
-hi, lo = [1/(2*pi*k+pi/2) for k in (5, 500)], [1/(2*pi*k-pi/2) for k in (5, 500)]
-assert all(isclose(sin(1/h), 1, abs_tol=1e-9) for h in hi) and all(isclose(sin(1/h), -1, abs_tol=1e-9) for h in lo)
-assert all(abs(h*sin(1/h)) <= h for h in (.1, .01, .001))
-# puzzles: the sledge stands four seconds and then goes 1 m/s; the wheel that goes with the cork until ten and then on at 2; x|x|
-sledge = lambda t: max(F(0), F(t)-4)           # noqa: E731
-assert mean(sledge, 4, -F(1, 9)) == 0 and mean(sledge, 4, F(1, 9)) == 1 and mean(sledge, 5, F(1, 9)) == mean(sledge, 5, -F(1, 9)) == 1
-soft = lambda t: t*t/10 if t <= 10 else 10+2*(t-10)   # noqa: E731
-assert mean(soft, 10, F(1, 100)) == 2 and mean(soft, 10, -F(1, 100)) == 2-F(1, 1000)
-# the cards: 2.5 inches and 2 inches in centimetres; the ball turns from 90 to 110 miles an hour within 0.7 thousandths of a second
-assert isclose(2.5*2.54, 6.35) and isclose(2*2.54, 5.08)
-mph = .44704
-assert round(90*mph) == 40 and round(110*mph) == 49 and isclose(5.125*.0283495*200*mph/.0007, 18436, rel_tol=.01) and 1.8 < 18436/9.81/1000 < 1.9
-print('ok')
+def quotient(f, a, h):
+    return (f(a + h) - f(a)) / h
+
+
+def needle(x, power=1):
+    """The line that goes from the upper edge at 1 to the lower edge at 1/2 and so on. The edges are x and -x, or the square of x."""
+    if x <= 0:
+        return F(0)
+    b, side = F(1), 1
+    while x < b / 2:
+        b, side = b / 2, -side
+    p, q = side * b ** power, -side * (b / 2) ** power
+    return q + (p - q) * (x - b / 2) / (b / 2)
+
+
+STEPS = [F(1), F(1, 10), F(1, 100), F(1, 1000)]
+
+if __name__ == '__main__':
+    for h in STEPS:
+        assert quotient(rim, 10, h) == 2 and quotient(rim, 10, -h) == 0
+        assert quotient(cat, 10, -h) == 0
+    assert [quotient(cat, 10, h) for h in STEPS] == [2, 20, 200, 2000]
+    # a line of slope 1 at the corner: error divided by h
+    assert [(rim(10 + h) - h) / h for h in (F(1, 10), F(-1, 10))] == [1, -1]
+    # the cork: averages between 1.9 and 2.1 for steps up to one second, so the change is at most 2.1 h
+    for h in STEPS + [-h for h in STEPS]:
+        q = ((10 + h) ** 2 / 10 - 10) / h
+        assert F(19, 10) <= q <= F(21, 10)
+    assert F(21, 10) * F(1, 100) == F(21, 1000)
+    # the cube root: h = 1/8, 1/1000, 1/1000000 has the root 1/2, 1/10, 1/100
+    assert [r / r ** 3 for r in (F(1), F(1, 2), F(1, 10), F(1, 100))] == [1, 4, 100, 10000]
+    # the needle
+    for k in range(8):
+        x = F(1, 2 ** k)
+        assert needle(x) == (-1) ** k * x and needle(x, 2) == (-1) ** k * x * x
+        assert needle(x) / x == (-1) ** k and needle(x, 2) / x == (-1) ** k * x
+    for i in range(1, 400):
+        x = F(i, 400)
+        assert abs(needle(x)) <= x and abs(needle(x, 2)) <= x * x
+    # questions: |x^2 - 4| at 2; x^2 and 2x - 1 at 1
+    for h in (F(1, 10), F(1, 1000)):
+        assert abs(abs((2 + h) ** 2 - 4) / h - 4) == h and abs(abs((2 - h) ** 2 - 4) / -h + 4) == h
+        assert ((1 - h) ** 2 - 1) / -h == 2 - h and (2 * (1 + h) - 1 - 1) / h == 2
+    print('ok')
