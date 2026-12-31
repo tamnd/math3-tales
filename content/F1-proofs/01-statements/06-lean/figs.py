@@ -17,8 +17,8 @@ TEXT = {
         gate=["Chỉ dành cho|hành khách|nói được vì sao."], yes="được", no="không", parts=["từ khóa", "tên", "khẳng định", "chứng minh"], colon="sau dấu hai chấm", sign="sau dấu :=",
         half=["chứng minh của p", "chứng minh của q"], old="h, chứng minh của p và q", new="cặp mới, chứng minh của q và p",
         into="hp", inw="ghi kẹt", machine=["hpq", "hnq"], mid="đèn sáng", out="mâu|thuẫn", whole="cỗ máy cho \"không p\": ghi không kẹt",
-        who=["Người thư ký", "Con người"], clerk=["Bước nào cũng đúng quy tắc?", "Chứng minh có cho", "đúng khẳng định này?"], people=["Điều cho sẵn có đúng?", "Khẳng định có nói", "đúng ý mình?", "Vì sao điều ấy đúng?"],
-        chain="chứng minh, từng bước một", check="người thư ký nói \"được\"", valid="khẳng định suy ra được|từ những điều cho sẵn", seen="con người đã xem:|biển đúng, đèn tắt", end="tàu chạy từ sân ga số 2"),
+        who=["Người thư ký", "Con người"], clerk=["Mọi bước có đúng quy tắc không?", "Có chứng minh đúng", "khẳng định này không?"], people=["Các tiền đề có đúng không?", "Khẳng định có nói", "đúng ý mình không?", "Vì sao điều ấy đúng?"],
+        chain="chứng minh, từng bước một", check="người thư ký nói \"được\"", valid="khẳng định suy ra được|từ các tiền đề", seen="con người đã xem:|biển đúng, đèn tắt", end="tàu chạy từ sân ga số 2"),
 }
 WOOD, DARK, GREEN = "#c9a36b", "#8a6236", "#2f6b4a"
 
