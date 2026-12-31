@@ -1,7 +1,7 @@
 """The tables of tale 1.2, by all cases. The pictures import them. Run: uv run tools/tales.py figs F1/01-02"""
 from itertools import product
 
-ROWS = [(True, False), (False, True), (True, True), (False, False)]  # Alice, the professor, Oliver, the cat
+ROWS = [(True, True), (True, False), (False, True), (False, False)]  # Oliver, Alice, the professor, the cat
 AND = [p and q for p, q in ROWS]
 OR = [p or q for p, q in ROWS]
 CUPS = [(True, True), (True, False), (False, True), (False, False)]  # milk, lemon
@@ -13,7 +13,7 @@ def rows(n):
 
 
 if __name__ == "__main__":
-    assert AND == [False, False, True, False] and OR == [True, True, True, False]
+    assert AND == [True, False, False, False] and OR == [True, True, True, False]
     assert sorted(ROWS) == sorted(rows(2)) == sorted(CUPS)
     assert [len(rows(n)) for n in (1, 2, 3, 10)] == [2, 4, 8, 1024]
     one = [(p or q) and not (p and q) for p, q in CUPS]

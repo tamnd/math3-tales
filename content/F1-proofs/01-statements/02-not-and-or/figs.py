@@ -5,22 +5,22 @@ from sums import CUPS, READINGS
 
 TEXT = {
     "en": dict(
-        titles=["The waiting room with the tea trolley, the door and the board above it", "Three wires: two side by side, one with two gaps, and one that works the wrong way round",
+        titles=["The waiting room with the tea trolley, the door and the board above it", "The wires: two side by side, one with two gaps, and one that works the wrong way round, in its two cases",
                 "Two, four and eight cases", "Four cups of tea and three ways to read the label", "Level scales, and the numbers that are not greater than b",
                 "The map of tale 1.2"],
         card=["This guest", "has taken", "tea or cake."], tea="tea", cake="cake", door="to the platforms",
-        wires=['"or"', '"and"', '"not"'], when=["one lamp is enough", "both lamps must burn", "rings when it is dark"],
+        wires=['"or"', '"and"', '"not"'], when=["one lamp is enough", "both lamps must burn", "dark lamp: it rings", "burning lamp: silent"],
         lamps=["1 lamp", "2 lamps", "3 lamps"], t="T", f="F", cases="cases", label="not milk and lemon", milk="milk", lemon="lemon", plain="plain",
         read=["not both", "no milk, and lemon", "neither"], a="Alice", o="Oliver", less="less than b", equal="equal", greater="greater than b", ng="not greater than b",
         parts="two statements p, q", boxes=["p and q", "p or q", "not p"], need=["both lamps", "at least one lamp", "turns the value"],
         table="truth table: all the cases", made=["not (p and q)|not both", "(not p) and (not q)|neither", "(p or q) and not (p and q)|one of the two, not both"]),
     "vi": dict(
-        titles=["Phòng đợi với xe đẩy trà, cánh cửa và tấm bảng phía trên", "Ba kiểu mắc dây: hai dây song song, một dây có hai chỗ hở, và một dây làm ngược",
+        titles=["Phòng đợi với xe đẩy trà, cánh cửa và tấm bảng phía trên", "Các kiểu mắc dây: hai dây song song, một dây có hai chỗ hở, và một dây làm ngược trong cả hai trường hợp",
                 "Hai, bốn và tám trường hợp", "Bốn tách trà và ba cách đọc mẩu giấy", "Chiếc cân thăng bằng, và những số không lớn hơn b",
                 "Bản đồ của chuyện 1.2"],
         card=["Vị khách này", "đã dùng", "trà hoặc bánh."], tea="trà", cake="bánh", door="ra sân ga",
-        wires=['"hoặc"', '"và"', '"không"'], when=["một đèn sáng là đủ", "cả hai đèn phải sáng", "đèn tắt thì chuông reo"],
-        lamps=["1 đèn", "2 đèn", "3 đèn"], t="Đ", f="S", cases="trường hợp", label="không sữa và chanh", milk="sữa", lemon="chanh", plain="trà suông",
+        wires=['"hoặc"', '"và"', '"không"'], when=["một đèn sáng là đủ", "cả hai đèn phải sáng", "đèn tắt: chuông reo", "đèn sáng: chuông im"],
+        lamps=["1 đèn", "2 đèn", "3 đèn"], t="Đ", f="S", cases="trường hợp", label="không cho sữa và chanh", milk="sữa", lemon="chanh", plain="trà suông",
         read=["không phải cả hai", "không sữa, và có chanh", "không thứ nào cả"], a="Alice", o="Oliver", less="nhỏ hơn b", equal="bằng nhau", greater="lớn hơn b", ng="không lớn hơn b",
         parts="hai mệnh đề p, q", boxes=["p và q", "p hoặc q", "không p"], need=["cả hai đèn", "ít nhất một đèn", "lật giá trị"],
         table="bảng chân trị: đủ mọi trường hợp", made=["không (p và q)|không phải cả hai", "(không p) và (không q)|không thứ nào cả", "(p hoặc q) và không (p và q)|một trong hai, không phải cả hai"]),
@@ -81,6 +81,13 @@ def room(t, num):
     s.path("M124 160q8 10 16 0t16 0t17 0t17 0v-8h-66z", "#fff", INK, 1.2)
     s.dot(157, 148, "#c0392b", 5)
     s.add(guard(246, g, look=-1, arm=5), person("alice", 312, g, look=1), person("abel", 372, g, s=.95, look=1), person("oliver", 440, g, look=1, arm=5))
+    s.line(447, 197, 470, 220, "#fff", 11)
+    s.line(447, 197, 470, 220, "#2f6f8f", 8)
+    s.dot(471, 221, "#f0cba8", 4.6)
+    s.poly([(462, 215), (486, 215), (486, 204), (464, 208)], "#f0c58c", INK, 1.2)
+    s.dot(478, 201, "#c0392b", 2.8)
+    s.path("M474 180h20c0 9-3 13-10 13s-10-4-10-13z", "#fff", INK, 1.4)
+    s.path("M494 182c7-1 7 7-1 7", stroke=INK, width=1.4)
     s.rect(530, 118, 116, 154, "#7d5a3a", INK, 2)
     s.dot(542, 206, "#e3b23c", 4)
     s.rect(536, 130, 104, 62, "#fff", INK, 1.2, r=2)
@@ -97,11 +104,12 @@ def room(t, num):
     return s
 
 
-def gap(s, x, y, on):
-    """A gap in the wire of 44 px, with its lamp above."""
+def gap(s, x, y, on, closed=None):
+    """A gap in the wire of 44 px, with its lamp above. A burning lamp closes it, if nothing else is said."""
+    closed = on if closed is None else closed
     s.dot(x, y, INK, 4)
     s.dot(x + 44, y, INK, 4)
-    if on:
+    if closed:
         s.line(x, y, x + 44, y, BLUE, 4)
     else:
         s.line(x, y, x + 36, y - 20, INK, 3)
@@ -109,10 +117,11 @@ def gap(s, x, y, on):
 
 
 def wires(t, num):
-    s = Sheet(700, 392)
-    for i, (word, when) in enumerate(zip(t["wires"], t["when"], strict=True)):
-        y = (84, 216, 336)[i]
-        s.text(20, y + 6, word, at="start", bold=True, size=18)
+    s = Sheet(700, 452)
+    for i, (word, when) in enumerate(zip([*t["wires"], ""], t["when"], strict=True)):
+        y = (84, 212, 330, 416)[i]
+        if word:
+            s.text(20, y + (49 if i == 2 else 6), word, at="start", bold=True, size=18)
         s.line(104, y, 150, y, BLUE, 4)
         s.text(560, y + 6, when, size=15)
         if i == 0:
@@ -131,14 +140,11 @@ def wires(t, num):
             bell(s, 430, y, False)
         else:
             s.line(150, y, 220, y, BLUE, 4)
-            s.dot(220, y, INK, 4)
-            s.dot(264, y, INK, 4)
-            s.line(220, y, 264, y, BLUE, 4)
-            lamp(s, 242, y - 32, False, 9)
-            s.line(264, y, 410, y, BLUE, 4)
-            bell(s, 430, y)
+            gap(s, 220, y, i == 3, closed=i == 2)
+            s.line(264, y, 410, y, BLUE if i == 2 else GREY, 4)
+            bell(s, 430, y, i == 2)
         if i < 2:
-            s.line(20, (148, 266)[i], 680, (148, 266)[i], "#ddd", 1.5)
+            s.line(20, (148, 260)[i], 680, (148, 260)[i], "#ddd", 1.5)
     return s
 
 
@@ -163,7 +169,7 @@ def tree(t, num):
 
 def cups(t, num):
     s = Sheet(700, 330)
-    s.rect(24, 34, 160, 34, "#fff", INK, 1.5, r=3)
+    s.rect(12, 34, 184, 34, "#fff", INK, 1.5, r=3)
     s.text(104, 56, t["label"], italic=True, size=15)
     names = [f'{t["milk"]} + {t["lemon"]}', t["milk"], t["lemon"], t["plain"]]
     for i, ((milk, lemon), name) in enumerate(zip(CUPS, names, strict=True)):
@@ -195,6 +201,7 @@ def scales(t, num):
         s.rect(x - 38, 112, 76, 44, colour, INK, 1.5, r=5)
         s.path(f"M{x - 12} 112v-9h24v9", stroke=INK, width=3)
         s.text(x, 139, name, "#fff", bold=True, size=15)
+        s.text(x, 186, "a" if x < 350 else "b", italic=True, size=18)
     s.line(290, 197, 410, 197, INK, 3)
     y = 268
     s.line(30, y, 350, y, BLUE, 7)
