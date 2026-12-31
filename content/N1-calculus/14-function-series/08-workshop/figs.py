@@ -17,8 +17,8 @@ TEXT = {
                 'A hill of 16 straight pieces on squared paper, and below it the lines of rounds 1, 2 and 3',
                 'The models of days 2, 5 and 10 follow the curve 1/(1 − x) between −1 and 1 and leave it outside']),
     'vi': dict(
-        boards=['vách đá', 'khe núi', 'chuột chũi', 'ván ngắn'], day='ngày {}', plan='bản vẽ', x='x (m)', shine='x', goal='1/(1 − x)', height='độ cao',
-        titles=['Bốn đồ thị nhỏ có mô hình của ngày 1, 3, 10 và bản vẽ: vách đá, khe núi, chuột chũi và ván ngắn',
+        boards=['vách đá', 'hẻm núi', 'chuột chũi', 'ván ngắn'], day='ngày {}', plan='bản vẽ', x='x (m)', shine='x', goal='1/(1 − x)', height='độ cao',
+        titles=['Bốn đồ thị nhỏ có mô hình của ngày 1, 3, 10 và bản vẽ: vách đá, hẻm núi, chuột chũi và ván ngắn',
                 'Ba tay cầm nối bằng hai đoạn thẳng, và ba đoạn nữa chạm vào một đường cong tròn tại các phần một phần tư, một phần hai và ba phần tư',
                 'Một ngọn đồi gồm 16 đoạn thẳng trên giấy kẻ ô, phía dưới là các đường của lượt 1, 2 và 3',
                 'Các mô hình của ngày 2, 5 và 10 đi theo đường 1/(1 − x) giữa −1 và 1, ra ngoài thì rời xa']),
@@ -40,7 +40,9 @@ def boards(t, num):
         if not i:
             hole(s, *at(1, 0), INK, 5)
             s.dot(*at(1, 1), INK, 5)
-    key(s, 602, 100, [(t['day'].format(1), GREY), (t['day'].format(3), ORANGE), (t['day'].format(10), BLUE), (t['plan'], INK)])
+    key(s, 602, 100, [(t['day'].format(1), GREY), (t['day'].format(3), ORANGE), (t['day'].format(10), BLUE)])
+    s.line(602, 166, 626, 166, INK, 2.4, '6 5')
+    s.text(636, 171, t['plan'], at='start', size=15)
     return s
 
 

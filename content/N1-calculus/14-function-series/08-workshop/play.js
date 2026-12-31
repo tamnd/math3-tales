@@ -3,14 +3,14 @@ Tales.start('late-place', (box, lang) => {
   // each board: name, height on day n, plan, ends, the place where Alice looks on day n, and the days that are good
   const BOARDS = [
     { name: vi ? 'vách đá' : 'cliff', f: (n, x) => x ** n, plan: x => x < 1 ? 0 : 1, a: 0, b: 1, late: n => .5 ** (1 / n), good: () => false },
-    { name: vi ? 'khe núi' : 'gorge', f: (n, x) => Math.sqrt(x * x + 1 / n ** 2), plan: Math.abs, a: -1, b: 1, late: () => 0, good: n => n > 10 },
+    { name: vi ? 'hẻm núi' : 'gorge', f: (n, x) => Math.sqrt(x * x + 1 / n ** 2), plan: Math.abs, a: -1, b: 1, late: () => 0, good: n => n > 10 },
     { name: vi ? 'chuột chũi' : 'mole', f: (n, x) => n * x / (1 + n * n * x * x), plan: () => 0, a: 0, b: 1, late: n => 1 / n, good: () => false },
     { name: vi ? 'ván ngắn' : 'short board', f: (n, x) => x ** n, plan: () => 0, a: 0, b: .9, late: () => .9, good: n => n > 21 },
   ];
   const DAYS = [1, 10, 100, 1000], TOP = 1.5, big = n => n === 1000 && !vi ? '1,000' : String(n);
   const short = (x, d) => { const s = num(x, d); return /[.,]/.test(s) ? s.replace(/0+$/, '').replace(/[.,]$/, '') : s; };
   let board = 0, day = 10, looked = false; const tried = BOARDS.map(() => new Set());
-  const svg = el('svg', { viewBox: '0 0 640 350', role: 'img', 'aria-label': vi ? 'Một tấm ván: bản vẽ, dải rộng 0,1 mét quanh bản vẽ, và mô hình của ngày đã chọn.' : 'One board: the plan, a strip of 0.1 metre around the plan, and the model of the chosen day.' });
+  const svg = el('svg', { viewBox: '0 0 640 350', role: 'img', 'aria-label': vi ? 'Một tấm ván: bản vẽ, dải trải 0,1 mét về mỗi phía của bản vẽ, và mô hình của ngày đã chọn.' : 'One board: the plan, a strip that reaches 0.1 metre up and down from the plan, and the model of the chosen day.' });
   const say = el('p', { class: 'say', 'aria-live': 'polite' });
   const line = (x1, y1, x2, y2, c, w, more = {}) => el('line', { x1, y1, x2, y2, stroke: c, 'stroke-width': w, 'stroke-linecap': 'round', ...more });
   const text = (x, y, s, c = INK, size = 16, a = 'middle') => el('text', { x, y, fill: c, 'font-size': size, 'text-anchor': a }, s);
@@ -41,10 +41,10 @@ Tales.start('late-place', (box, lang) => {
       kids.push(line(X(x), Y(s.plan(x)), X(x), Y(h), RED, 4), el('circle', { cx: X(x), cy: Y(h), r: 8, fill: RED, stroke: '#fff', 'stroke-width': 1.5 }));
       const where = short(x, 5), size = g < .00001 ? (vi ? 'gần như 0' : 'almost 0') : (vi ? short(g, g < .001 ? 5 : 3) + ' mét' : short(g, g < .001 ? 5 : 3) + ' metre');
       words = vi ? `Alice nhìn vào chỗ x = ${where}. Khe hở ở đó: ${size}. ` : `Alice looks at the place x = ${where}. The gap there is ${size}. `;
-      if (ok) words += vi ? 'Không chỗ nào tệ hơn, và về sau khe chỉ hẹp lại. Ngày này được.' : 'No place is worse, and later the gap only shrinks. This day is good.';
+      if (ok) words += vi ? 'Không chỗ nào tệ hơn, và về sau khe hở chỉ hẹp lại. Ngày này được.' : 'No place is worse, and later the gap only shrinks. This day is good.';
       else if (day < 1000) words += (board === 1 && day === 10 ? (vi ? 'Đúng bằng 0,1, mà cần phải dưới 0,1. ' : 'That is exactly 0.1, and less than 0.1 was asked for. ') : '') + (vi ? 'Ngày này bị loại. Thử ngày muộn hơn nhé?' : 'This day is lost. Try a later one?');
       else words += vi ? 'Ngày 1000 cũng bị loại. Ngày có muộn hơn nữa thì Alice chỉ việc đổi chỗ.' : 'Even day 1,000 is lost. If you name a later one, Alice only has to change her place.';
-      if (BOARDS.every((b, i) => b.good(1000) ? [...tried[i]].some(b.good) : tried[i].has(1000))) words += vi ? ' Bốn tấm ván đã xong: khe núi và ván ngắn có ngày chung, hai tấm kia thì không.' : ' All four boards are done: the gorge and the short board have a common day, the other two have none.';
+      if (BOARDS.every((b, i) => b.good(1000) ? [...tried[i]].some(b.good) : tried[i].has(1000))) words += vi ? ' Bốn tấm ván đã xong: hẻm núi và ván ngắn có ngày chung, hai tấm kia thì không.' : ' All four boards are done: the gorge and the short board have a common day, the other two have none.';
     }
     svg.replaceChildren(...kids); say.textContent = words;
     boards.forEach((b, i) => b.setAttribute('aria-pressed', String(i === board)));
