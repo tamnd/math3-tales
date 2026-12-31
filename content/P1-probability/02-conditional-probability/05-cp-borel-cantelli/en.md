@@ -1,207 +1,185 @@
 ---
 title: Some Time or Never Again
+form: 2
+quote: "Closed. Closed. Closed. Not closed. I have stopped sharpening the pencil for that one."
+by: "The clerk of the court, on the shelf marked R to Z"
 ---
 
-::: sofar
-**The story so far.** In the fog somebody has broken the lamp of the hotel. It comes to four ninths that it was a yellow cab of Corlod's, and that is not "probably", so nobody can end the case. The lamp costs ten coins. Last night Corlod had eight of them for a short while, and then she had a biscuit. A case that is three days old goes into the drum. If the red ball is drawn, it is called again, and each day there is one white ball more.
+What goes down to the cellar of the court never comes up again, and so the clerk sends nothing down before he is sure. On Wednesday he had the file of the dice under his arm. That one was easy. The hotel had sent the dice away on a holiday, and in their place hung a notice.
+
+*New from tonight: two games without dice. Every evening, for ever. Whoever finds the gold has breakfast. Whoever does not dries one cup.*
+
+On the first evening the left game has a bowl with one ball in it, and the ball is golden. On the second evening there are two balls, one of them golden, on the third evening three. The player draws one ball with closed eyes. The right game has a board. On the first evening it has one square, and the square is golden. On the second evening it has two rows of two squares, on the third three rows of three, and one square is always golden. The player draws a row and a column by lot. By the twentieth evening the board would have $400$ squares, and the hotel had already asked the neighbour for his wall.
+
+![Figure 1. The two games on the evenings 1, 2, 3 and 10. There is always one piece of gold.](figs/01-en.svg)
+
+The judge meant to play both games every evening. The clerk took two new files, wrote "Bowl" on one and "Board" on the other, and stopped. When could he close them? He needed an evening after which the judge would never win again.
+
+| Evening | 1 | 2 | 10 | 100 | n |
+|---|---:|---:|---:|---:|---:|
+| Chance at the bowl | 1 | 1/2 | 1/10 | 1/100 | 1/n |
+| Chance at the board | 1 | 1/4 | 1/100 | 1/10 000 | 1/n² |
+
+Both chances shrink towards $0$. What do you expect? Most people say that both games run dry some day, and that the board only does it sooner. Oliver said so too. Then he played both games in advance, with lots from a hat, for $200$ evenings, and began again twelve times.
+
+![Figure 2. Twelve trials of 200 evenings with each game. Each dot is a win. This is an illustration with a fixed start, and it proves nothing.](figs/02-en.svg)
+
+At the board the dots soon stop. At the bowl they get thinner, but here and there one still comes, once even on evening $196$. Does it stop later? No picture can say that, because each picture ends somewhere.
+
+## What does "again and again" mean?
+
+First the clerk needs a proper sentence for his label. "The judge wins often" is no use. A thousand wins are many, and yet there can be a last one, and after it the file is closed.
+
+Alice suggested to think of a book with one page for each evening. The wins happen **infinitely often** if you may open the book at any page you like, and further on there is always still another win. The opposite is: there is a page after which no win comes. Then there are only finitely many wins, perhaps two, perhaps a million, and one of them is the last.
+
+![Figure 3. Two books of evenings. In the upper one a win comes after each page. In the lower one there is a last win.](figs/03-en.svg)
+
+If $A_n$ is the event "win on evening $n$", then one writes "infinitely often" like this:
+
+$$\bigcap_{m\ge1}\,\bigcup_{n\ge m}A_n.$$
+
+The large cup says: on evening $m$ or on some later one there is a win. The large cap says: and this holds for each $m$. It is the sentence with the book, word for word.
+
+::: {.verse}
+**Again**
+
+| A thousand wins can have a last,
+|     And so can ten times ten.
+| But turn the page, however far:
+|     There stands a win again.
+|
+| That is the test, and there is none
+|     Who does the test tonight.
+| For every page there has to be
+|     A later one to write.
 :::
 
-On Thursday morning the drum was turned for the first time.
+## The board
 
-It stood in the court beside the bath, and it was made of wood and had a crank. The man from the lamp office put in the red ball. He turned the crank eleven times, as rule nine says. Then he shut his eyes, so that it should be fair, and he put in his hand and took out the only ball there was.
+Let us take the board first and ask on evening $100$: how likely is it that the judge ever wins there again? He could win on evening $101$, or on $102$, or on both. If we simply add the chances of all later evenings, we count some cases double. So the sum is perhaps too large, but never too small:
 
-"Red!" he cried. He sounded surprised.
+$$\mathbb P(\text{a win after evening }100)\le\frac1{101^2}+\frac1{102^2}+\frac1{103^2}+\cdots$$
 
-So the case was called. The judge asked what was new. Nothing was new. It was four ninths, and everybody went home again.
+How large is this sum without an end? A small trick measures it. In $\frac1{101^2}$ we make one factor below the line a little smaller, and the fraction becomes a little larger:
 
-"That was the worst day," said the man from the lamp office kindly, and he dropped the first white ball into the drum. "Tomorrow it's a half. Next week it's one in eight. In a year it's one in three hundred and sixty-six. It goes to nought, Mrs Corlod, and so it stops."
+$$\frac1{101\cdot101}<\frac1{100\cdot101}=\frac1{100}-\frac1{101}.$$
 
-"When?" asked Corlod.
+The next one is smaller than $\frac1{101}-\frac1{102}$, the one after that smaller than $\frac1{102}-\frac1{103}$. If one adds, each piece that was taken away is given back at once. However long one adds, one stays below $\frac1{100}$.
 
-"When it's small enough."
+![Figure 4. The pieces between 1, 1/2, 1/3, 1/4 fill a strip of length 1. In each piece the chance of one evening at the board has room.](figs/04-en.svg)
 
-## The umbrella
+So after evening $100$ the judge ever wins at the board again with a chance below $\frac1{100}$. In the same way it is below $\frac1{1000}$ after evening $1000$, and below $\frac1m$ after evening $m$. Now to "infinitely often". For that a win would have to come after evening $100$, and after evening $1000$, and after each evening. So this event is less likely than $\frac1{100}$, less likely than $\frac1{1000}$, less likely than each $\frac1m$. Only $0$ is left for it. **Almost surely**, that is with the chance $1$, there is a last win at the board.
 
-He was not unfriendly, and he wanted to show them that it was true. So he fetched the drum book, a fat one with a strap. "Here. The case of the wet umbrella. My grandfather put it into the drum. Somebody had opened his umbrella in the tea house, and somebody else had soup." He ran his finger down the page. "Red on the first day. On the second day. On the fifth, the fourteenth, the thirty-third. You see how rare it's getting? Then on the hundred and twentieth, and then not until day three hundred and seventy-one."
+We have used only that the chances of all evenings together have a finite sum. For then what is still to come after evening $m$ becomes as small as one likes. N1 calls this the tail of a sum. This is the **first lemma of Borel and Cantelli**: if the sum of the chances is finite, then almost surely only finitely many of the events happen. Nobody asked whether the evenings are independent, because adding too much is allowed in any case.
 
-"And then?" asked Alice.
+## The bowl
 
-"Then on day one thousand and two."
+At the bowl the same sum gives nothing. The evenings $101$ to $200$ are a hundred evenings, and each has at least the chance $\frac1{200}$. Together that is at least $\frac12$. The two hundred evenings after that bring at least $\frac12$ again, and so do the next four hundred. The sum $1+\frac12+\frac13+\frac14+\cdots$ climbs above every number.
 
-"And then?"
+But an infinite sum is not yet a win. A chance is never more than $1$, so the sum only says: this way of estimating is too coarse. We need another way, and we know it from the robe with the buttons. Count the losers.
 
-The man turned a few pages. "On day two thousand nine hundred and ninety-nine," he said, rather more slowly. "And on day nine thousand one hundred and ten. That was last spring. I was there. The umbrella is in a museum."
+For that we must assume something. Each evening the balls are mixed anew, and no evening knows of another. The evenings are independent, and we may multiply. The judge loses on evening $101$ with the chance $\frac{100}{101}$, on evening $102$ with $\frac{101}{102}$, and so on. He loses on all evenings from $101$ to $N$ with the chance
 
-"So it hasn't stopped," said Alice.
+$$\frac{100}{101}\cdot\frac{101}{102}\cdot\frac{102}{103}\cdots\frac{N-1}{N}=\frac{100}{N}.$$
 
-"But it's *hardly there* any more!"
+Each number above the line finds itself again below the line, one fraction earlier. Only the first and the last are left.
 
-"Hardly there isn't the same as over," said Corlod. She had begun to polish her bell with the end of her scarf, as she always did when she did not want to say something loud.
+| No win from evening 101 to evening | 200 | 1000 | 10 000 | 1 000 000 |
+|---|---:|---:|---:|---:|
+| Chance | 1/2 | 1/10 | 1/100 | 1/10 000 |
 
-![Figure 1. The first day of the drum. There is one ball in it.](figs/5-drum.svg)
+![Figure 5. The chance that the bowl has given no win since evening 100. Each time the number of the evening doubles, the chance halves.](figs/05-en.svg)
 
-## Everything crosses out
+"Never again after evening $100$" is less likely than each of these numbers, so it has the chance $0$. The same sum with any other evening $m$ instead of $100$ gives $\frac mN$, and this goes to $0$ as well. So the clerk may ask about evening $1$, about evening $2$, about every one of them: "Was that the end?" has each time the chance $0$, and a list of zeros has the sum $0$. Almost surely the wins at the bowl never end. They only let one wait longer and longer.
 
-Oliver had sat down on the edge of the bath with a pencil. "I want to know something quite small," he said. "Let's say that it's day one hundred. How sure is it that she's left in peace until day two hundred?"
+## When does this work?
 
-"Very sure, I'd think," said the man from the lamp office. "It's only one in a hundred each day."
+The fractions of the bowl fell away so nicely because they were these fractions. For other chances one needs the curve $e^{-x}$ from N1. The straight line $1-x$ touches it at $0$, and everywhere else it runs below, because the curve always bends upwards. So
 
-"On the next day there are a hundred and one balls, and a hundred are white." Oliver wrote it down. "Then a hundred and one of a hundred and two. The drum doesn't remember, so I may multiply. And so on, up to a hundred and ninety-nine of two hundred." It was a long line, and it went once round the bath. He looked at it, and he already took a breath to start with the sums.
+$$1-x\le e^{-x}\quad\text{for each number }x.$$
 
-"Stop," he said to himself. "There's a hundred and one below. And there's a hundred and one above, right beside it. *That crosses out.*" He crossed it out. "The hundred and two as well. And the hundred and three. They all cross out!"
+If the events have the chances $p_1,p_2,p_3$ and so on and are independent, then none of those from $m+1$ to $N$ happens with the chance
 
-He crawled along the bath and crossed out, till only one number was left at the very beginning and one at the very end.
+$$(1-p_{m+1})\cdots(1-p_N)\le e^{-(p_{m+1}+\cdots+p_N)}.$$
 
-Now it is your turn, too. The first fraction was a hundred over a hundred and one, and the last one was a hundred and ninety-nine over two hundred. In between everything crosses out. How sure is it that Corlod is left in peace for the whole hundred days?
+If the sum in the exponent grows above every number, the right side goes to $0$. That is the **second lemma of Borel and Cantelli**: if the events are independent and the sum of their chances is infinite, then almost surely infinitely many of them happen.
 
-"A hundred over two hundred," read Alice. "*That's a half?*"
+![Figure 6. The line 1 - x never rises above the curve of e to the power -x. They touch at 0.](figs/06-en.svg)
 
-"Only a half," said Oliver. He could not believe it himself. "And from two hundred to four hundred it's a half as well, since it's the same sum. And from four hundred to eight hundred too. It's always a half!"
+::: {.verse}
+**Add Them Up**
 
-"Like the porter with his coin," said Alice. "Tails, he rests, and tails, he rests. But for *ever* tails?"
+| Each evening's chance is smaller still,
+|     And yet you cannot say
+| From that alone if wins go on
+|     Or stop for good one day.
+|
+| So add the chances, one by one,
+|     And see how far they climb.
+| If there's a top they never pass,
+|     The wins run out in time.
+|
+| But if they climb past every mark
+|     And each draw stands alone,
+| Then after every win there comes
+|     Another, date unknown.
+:::
 
-"That has the chance nought," said Oliver. "He gets up again, and then again. The rests become longer, that's all." He looked at the drum. "It comes back. And however often it has come, it comes back once more."
+Is "independent" only there to please Professor Abel? The hotel gave the answer itself. It has a lazy waiter who does not like to count balls. He wanted to save work. On the first evening he draws one single number between $0$ and $1$, all places alike, and puts the slip in his pocket. On evening $n$ the player wins if the number on the slip is smaller than $\frac1n$.
 
-The man from the lamp office closed the book. He did it very gently. "But it goes to nought," he said.
+The notice stays true: on each evening the chance is $\frac1n$, exactly as at the bowl, and the sum is infinite. But suppose that the slip says $0.03$. Then the player wins on the evenings $1$ to $33$, because $\frac1{33}$ is still larger than $0.03$. On evening $34$ he loses, and after that he loses for ever, because $\frac1n$ only becomes smaller. It is like this with every number on the slip except $0$, and exactly $0$ has the chance $0$. Almost surely there is a last win.
 
-"Yes," said Alice. "But not fast enough."
+![Figure 7. One slip decides all evenings. With 0.03 the wins end after evening 33.](figs/07-en.svg)
 
-## What is still to come
+| Game | Sum of the chances | Evenings independent? | Wins |
+|---|---|---|---|
+| Board | finite | does not matter | almost surely a last one |
+| Bowl, mixed each evening | infinite | yes | almost surely again and again |
+| Slip of the lazy waiter | infinite | no | almost surely a last one |
 
-"Then I'll have to drive to this bath when I'm ninety," said Corlod.
+## The road so far
 
-"A little later, that's all," said the judge, who was the only one who had known it. Nobody had asked her.
+![Figure 8. From a file that cannot be closed to a sum that decides.](figs/08-en.svg)
 
-Alice was walking round the drum. "It isn't enough that each day is small," she said. "One has to look at *everything that's still to come*. With this drum there's one in a hundred and one, and one in a hundred and two, and so on. If I put it all into one pot, then by day two hundred there's already more than a half in it. After that there's another half. It never gets less, what's still to come." She stopped. "And if it were *really* rare? Such that what's to come fits into a small pot?"
+The clerk now knew what to write. On the board: "To be closed after evening $100$. Chance of a mistake below $\frac1{100}$." On the bowl he wrote nothing, and he put the file beside the ink, where it will stay.
 
-"Two drums!" said Oliver. "It only counts if *both* are red on the same day. On day ten that's not one in ten, but one in a hundred."
-
-"Ten times ten," said Alice. "And on day eleven one in a hundred and twenty-one. How sure is it then that anything still comes at all?"
-
-They worked it out on the floor. It crossed out here too, only one had to look for it a little longer. From day ten on, for all days there are, it came to one tenth. It was not one tenth for each day. It was one tenth for the whole of eternity.
-
-![Figure 2. What is still to come. With one drum there is a new half again and again. With two drums all pieces fit into one box.](figs/5-pots.svg)
-
-"But rule nine says *one* drum," said the man from the lamp office unhappily.
-
-"The king may allow one thing each day," said the judge. "Who's king today?"
-
-It was a boy of six. He was sitting at the back with the crown over his ears, and he had not used up his permission yet. He had kept it for the evening, for he wanted to stay up until ten o'clock, which nobody in the whole town may do. He thought about it for a very long time. One could see it in the crown.
-
-"Will the lady ring her bell for me?" he asked at last.
-
-"All the way home," said Corlod.
-
-"Then there may be two," said the king.
-
-## The last time
-
-Bodmur sent up a second drum. It was really for washing potatoes. From Friday on, both of them were turned, and both got a white ball each day.
-
-"So, when is it over?" asked Corlod. She had one foot on the pedal already, and the king sat behind her with both hands on the crown.
-
-"After the first day it's a half that it never comes again," said Oliver. "After day nine it's nine tenths. After day ninety-nine it's ninety-nine hundredths. Some time there's a last time, that's sure. It has the chance one."
-
-"And how do I know that it *was* the last time?"
-
-Oliver looked at Alice. Alice looked at the drums.
-
-"You don't," said Alice. "One day it'll have been the last time. Nobody will come and tell you. You'll only notice that it's been quiet for a long while."
-
-Corlod thought about that. "It's the same with my grandmother's cab," she said. "One day I'd oiled it for the last time, and I didn't know." Then she rang the bell, for quite a long time, and the king laughed so much that the crown slipped down to his nose.
-
-![Figure 3. Each line is a case, each point is a red day. Each step to the right doubles the days. Above there is one drum, below there are two.](figs/5-cases.svg)
+He thought longest about the slip. Bowl and slip had shown the same chance on every evening, and yet one ends and the other does not. So it is not enough to know what one sees. One must know how it has come about. And as if it had waited for this sentence, a new matter was knocking at the door. It was about a breakfast and three doors, and two people were both completely sure. What had they forgotten to ask?
 
 ## The mathematical secret
 
-::: verse
-| It goes to nought, the clerk has said,
-| and so it stops one day.
-| It goes to nought, but not so fast
-| that it will stay away.
+> **Infinitely often:** the events $A_1,A_2,\dots$ happen infinitely often if after each $m$ there is still an $n\ge m$ for which $A_n$ happens. In signs $\bigcap_{m\ge1}\bigcup_{n\ge m}A_n$. The opposite is that only finitely many happen.
+>
+> **First lemma of Borel and Cantelli:** if $\sum_{n}\mathbb P(A_n)$ is finite, then almost surely only finitely many $A_n$ happen.
+>
+> **Second lemma of Borel and Cantelli:** if the $A_n$ are independent and $\sum_{n}\mathbb P(A_n)$ is infinite, then almost surely infinitely many $A_n$ happen.
 
-*Found on Friday in the drum book, below the wet umbrella. Nobody has owned up.*
+Read $\sum_n\mathbb P(A_n)$ as "the chances of all evenings, added". The first lemma needs no independence. The second one does, as the slip shows. "Almost surely" means "with the chance $1$", and neither lemma tells you the evening of the last win or of the next one.
+
+## Alice's notebook
+
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Infinitely often | A book, and after each page one more win | To say "again and again" exactly |
+| Finite sum | The board, and a tail below 1/m | To close a file |
+| Infinite sum and independent | The bowl, and 100/N | To know that something always comes back |
+| Without independence | One slip for all evenings | To check the second lemma before using it |
+
+## Think about it
+
+1. In a third game the chance on evening $n$ is $\frac1{2^n}$. How likely is it at most that one wins after evening $10$? Do the wins stop?
+2. In a fourth game the chance on evening $n$ is $\frac1{\sqrt n}$, and the evenings are independent. Do the wins stop?
+3. A monkey hits a typewriter with $26$ letters. Each letter has the same chance, and no hit knows of another. Cut the row of letters into groups of four. With what chance is a group the word MATH? Will it come again and again?
+
+::: {.answers}
+**Answers.** 1. At most $\frac1{2^{11}}+\frac1{2^{12}}+\cdots=\frac1{2^{10}}=\frac1{1024}$. The sum is finite, so almost surely there is a last win. 2. No. $\frac1{\sqrt n}$ is at least $\frac1n$, so the sum is infinite as well, and the evenings are independent. Almost surely the wins never end. 3. There are $26^4=456{,}976$ words of four letters, so each group is MATH with the chance $\frac1{456{,}976}$. This number does not shrink, and if one adds it without an end, one gets above every number. The groups are independent. So almost surely MATH comes again and again. One only needs a patient monkey.
 :::
 
-Let $A_n$ be the event that day $n$ is red. "It comes again and again" means that for each day $m$ there is a red day after it:
+## History notes
 
-$$\limsup_{n\to\infty} A_n = \bigcap_{m\ge1}\ \bigcup_{n\ge m} A_n.$$
+**The man who looked up Dante's stars.** Francesco Paolo Cantelli, after whom the two lemmas are named together with Émile Borel, did not begin with chance. He first worked at the observatory in Palermo. There he examined the positions of the stars that Dante mentions in the *Divine Comedy*, and asked whether they fit the year 1300 or the year 1301. His investigation spoke for 1301. Later he turned to statistics and to the mathematics of insurance.
 
-**First lemma of Borel and Cantelli.** If $\sum P(A_n)$ is finite, then with chance one only finitely many $A_n$ happen. The chance that something still comes after day $m$ is at most the sum of all that is still to come, and this rest goes to nought. For two drums, $\frac14 + \frac19 + \frac1{16} + \dots$ stays below 0.645.
+*Source: J. J. O'Connor and E. F. Robertson, "Francesco Paolo Cantelli", MacTutor History of Mathematics, University of St Andrews.*
 
-**Second lemma.** If $\sum P(A_n)$ is infinite *and the events are independent*, then with chance one infinitely many of them happen. For one drum,
+**What real monkeys type.** In 2003 students and lecturers from Plymouth put a computer into the enclosure of six macaques at Paignton Zoo. Elmo, Gum, Heather, Holly, Mistletoe and Rowan had it for a month. They partly destroyed the machine and produced five pages, mostly with the letter s. Towards the end the letters A, J, L and M appeared as well. No word was found. So in question 3 the assumption "each letter has the same chance" is about a monkey on paper.
 
-$$\frac{100}{101}\cdot\frac{101}{102}\cdots\frac{199}{200} = \frac12, \qquad \frac{100}{101}\cdots\frac{N-1}{N} = \frac{100}{N} \to 0.$$
-
-| Never again after day | One drum | Two drums |
-| --- | --- | --- |
-| 1 | 0 | 1/2 |
-| 9 | 0 | 9/10 |
-| 99 | 0 | 99/100 |
-| $n$ | 0 | $n/(n+1)$ |
-
-**The lazy clerk.** Why must the days be independent? A lazy clerk does not want to draw each day. He spins the hand of a dial *once*, and he writes: day $n$ is red if the hand has stopped in the first $\frac1n$ of the dial. Each day has the right chance, exactly $\frac1n$, and nobody who looks at one day notices anything. But if the hand is at 0.03, then day 33 is red, and after it there is no red day any more. The first lemma does not mind lazy clerks. The second one does.
-
-## Try it at home: the growing pack
-
-Take a pack of cards, one of them with a red cross. Start with this card alone, and before each further draw add a plain card. Shuffle well, draw one, and put it back. Write down the days with the red cross, up to day 32. On average there are about four of them.
-
-Now do the same with two packs, and write down only the days on which both show the cross. The first day always counts. In about half of all games it remains the only one.
-
-::: {.play #two-drums}
-![](figs/play-still.svg)
-
-**The drum book.** You turn the drum for forty-five years. Each row has twice as many days as the one before. First you have one drum and then two, and in the end you say from which day on Corlod can sleep. *On paper: throw a coin for each row of one drum. Heads means that there is at least one red day in it.*
-:::
-
-## Puzzles
-
-1. It is day ten, and there is one drum. How sure is it that the case is not called until day forty?
-2. Somebody throws a coin for ever. On day $n$ they throw it $n$ times, and the day is red if it is heads each time. Do the red days come again and again, or do they stop?
-3. A cat walks over a keyboard for ever. There are 26 keys, and each step hits one of them, all alike and without a memory. Does it write MATH at some time? How often?
-
-::: answers
-**1.** $\frac{10}{11}\cdot\frac{11}{12}\cdots\frac{39}{40} = \frac{10}{40} = \frac14$. Twice the days are doubled, and that is a half of a half. **2.** They stop. The chances are $\frac12, \frac14, \frac18, \dots$, and all together are one. From day five on, all that is still to come is only $\frac1{16}$. **3.** Cut the text into pieces of four letters. Each piece is MATH with chance $\frac{1}{26^4} = \frac{1}{456976}$. This is small, but it does not get smaller, and the sum is infinite. The pieces are independent. So it writes MATH with chance one, and it does so infinitely often. Euclid says that it would not occur to him.
-:::
-
-## Where the story is not quite true
-
-No drum is turned for ever, and no town lasts that long. "Again and again" is a sentence about endlessly many days, and nobody has had so many. What one can check is the sentence with the hundred days: it is a half, today and in a thousand years.
-
-And even in this story there may be a case that never comes again although there is only one drum. It is possible. It only has the chance nought, just like the coin that shows tails for ever.
-
-## On the landing
-
-On Friday both drums were quiet. On Saturday they were quiet too, and Corlod slept until eight.
-
-"It's nice," she said, "but nobody has found out who it was."
-
-That was true. The bill for the lamp still lay with the man from the lamp office, four ninths were still four ninths, and in front of the hotel hung a lantern from the cellar.
-
-On Saturday evening Bodmur put a sheet of paper on the breakfast tables. He had drawn three doors on it, and he had needed an hour, since he was an exact man. *Tomorrow at nine*, it said below. *Behind one of these doors stands the large breakfast with the waffles. One guest may choose. Then I shall help a little.*
-
-"What does he mean by *help*?" asked Alice.
-
-"Well, help," said Oliver. "What can go wrong there?"
-
-## A card from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Nobody knows yet · Two primes, and then?**
-
-For each odd prime $p$, the number $2^{p-1}-1$ is a multiple of $p$. Very seldom it is even a multiple of $p^2$. In 1913 Waldemar Meissner found the first such prime, 1093, and in 1922 N. G. W. H. Beeger found the second one, 3511. They are called Wieferich primes. Since then people have looked at all primes up to $2^{64}$, which is about 18 followed by eighteen noughts, and there is no third one. Does another one come at some time, or never again? One can treat it as a drum that is red for $p$ with chance $\frac1p$. Then endlessly many would come, but very slowly. The Prime Glossary answers the question if there are infinitely many like this: "Probably, but little is known about their distribution."
-
-*Source: The On-Line Encyclopedia of Integer Sequences, A001220; The Prime Glossary, "Wieferich prime", t5k.org. The search reached $2^{64}$ in December 2022.*
-:::
-
-::: links
-**Next tale:** 2.6, *Three Doors and One Host*, with waffles, and with a man who only wants to help.
-
-**Look back:** 2.4, *How Long Has the Player Enough?*, for coins without a memory. And 1.2, *A Coin That Never Has to Stop*, where the porter rested for the first time.
-
-**A postcard from the station P3** (Probability Theory): *"Dear both, we have a whole drawer of sentences that are true with chance one. The chance is never a third. For independent things, what happens in the far end is always sure or hopeless. Please bring waffles."*
-
-**In the Math3 Handbook:** P1, section 2.5, definition `def:limsup-events`, theorems `thm:borel-cantelli-first` and `thm:borel-cantelli-second`, and example `ex:cp-monkey`.
-:::
+*Source: "No words to describe monkeys' play", BBC News, 9 May 2003.*
