@@ -11,17 +11,19 @@ The keeper of the stair leaned on her broom and did not touch it. "It fits," she
 
 ![Figure 1. The hockey stick on the stair. The numbers under the handle add up to the number under the blade.](figs/01-en.svg)
 
-It did fit, for $1+3+6+10+15=35$. Alice had added up these five stones the day before and could not say why the sum was a stone too. On the harbour stair each number is the sum of the two above it, and mathematicians call the stair Pascal's triangle. But here are five numbers in a slanting line, and none of them stands above another.
+It did fit, for $1+3+6+10+15=35$. Alice had added up these five stones the day before and could not say why the sum was a stone too. On the harbour stair each number is the sum of the two above it, and mathematicians call the stair Pascal's triangle. But here five numbers lie on a slanting line, and nobody has said that they belong together.
 
-Alice and Oliver pushed the stick up and down. From the edge they followed other lines, and each time they made the turn at the end. $1+2+3+4=10$ was right, and $1+4+10=15$ was right as well. Mathematicians know it as the **hockey stick identity**. An **identity** is an equation that holds for all numbers one may put into it, and three good examples do not make one. For that you need a reason.
+Alice and Oliver tried the stick on other lines. They always began at the edge and made the turn at the end. $1+2+3+4=10$ was right, and $1+4+10=15$ was right as well. Then Oliver let the handle begin one stone later, at the $3$. That gave $3+6+10+15=34$, and the blade was still on the $35$. So the handle must begin at the edge, or the $1$ is missing.
+
+Mathematicians know it as the **hockey stick identity**. An **identity** is an equation that holds for all numbers one may put into it, and three good examples do not make one. For that you need a reason.
 
 ## Thirty-five crews on the quay
 
-The stone with the $35$ is on step $7$ at place $3$. So it counts the crews of three that can be made from seven rowers. (The top step has number $0$, and the places on a step also begin with $0$.) The order in a crew does not matter.
+The stone with the $35$ is on step $7$ at place $3$. So it counts the crews of three that can be made from seven rowers. (The top step has number $0$, and the places on a step also begin with $0$.) All five stones under the handle are at place $2$ of their steps. We call such a slanting line the **line of place $2$**.
 
 The keeper called seven rowers. They wore the numbers from $1$ to $7$ on their shirts, and they built all $35$ crews, one after the other, while Oliver kept the list. Then Alice had to put the list in order. She asked for only one thing in each crew: what is the **highest number** on a shirt?
 
-Take the crews whose highest number is $5$. Rower $5$ is in the boat, and the rowers $6$ and $7$ are not. The other two come from the rowers $1$ to $4$, and two out of four can be chosen in $6$ ways. This $6$ stands on the stair as well, on step $4$ at place $2$, and it lay under the handle.
+The order in a crew does not matter. Take the crews whose highest number is $5$. Rower $5$ is in the boat, and the rowers $6$ and $7$ are not. The other two come from the rowers $1$ to $4$, and two out of four can be chosen in $6$ ways. This $6$ stands on the stair as well, on step $4$ at place $2$, and it lay under the handle.
 
 ![Figure 2. All 35 crews, sorted by the highest number. The five columns are as long as the numbers under the handle.](figs/02-en.svg)
 
@@ -35,9 +37,11 @@ Take the crews whose highest number is $5$. Rower $5$ is in the boat, and the ro
 
 The highest number cannot be $1$ or $2$, because three rowers are in the boat. Each crew has one highest number and only one. So each crew stands in exactly one column, and the columns together have all $35$.
 
-That is the reason, and it does not depend on the seven. With more rowers there is one column more for each, and the handle gets longer. With a boat for four, the other three are chosen below the highest number, and the stick lies one line further in. For a handle on the line of place $2$ it looks like this:
+That is the reason, and it does not depend on the seven. With more rowers there is one column more for each, and the handle gets longer. For the handle on the line of place $2$ the equation looks like this:
 
 $$\binom22+\binom32+\binom42+\binom52+\binom62=\binom73.$$
+
+With a boat for four, the highest number has three others below it. So the handle lies on the line of place $3$, and the blade points to place $4$.
 
 ::: {.verse}
 **One and Three and Six and Ten**
@@ -53,19 +57,21 @@ $$\binom22+\binom32+\binom42+\binom52+\binom62=\binom73.$$
 | None is doubled, none is missed.
 :::
 
-The shortest useful stick lies on the line of place $1$, where the stones say $1$, $2$, $3$, $4$ and so on. There it gives the sum of the first whole numbers. If you add all numbers from $1$ to $100$, the blade lies on step $101$ at place $2$, and there you find $\frac{101\cdot100}2=5050$.
+On the line of place $1$ the stones say $1$, $2$, $3$, $4$ and so on. There the stick gives the sum of the first whole numbers. If you add all numbers from $1$ to $100$, the blade lies on step $101$ at place $2$, and there you find $\frac{101\cdot100}2=5050$.
 
 ## Under the sailcloth
 
 At the harbour wall there is a heap under an old sailcloth. The keeper pulled the cloth away. It was a pyramid of cannonballs from the time when the city still had enemies. Each layer is a triangle, with one ball on top, then three, then six.
 
-![Figure 3. The six layers of the pyramid, from the top to the ground.](figs/03-en.svg)
+![Figure 3. The six layers of the pyramid, seen from above. In the heap each layer lies on the next one.](figs/03-en.svg)
 
-How many balls are there? A triangle with rows of $1$, $2$ and $3$ balls has $1+2+3=6$. So the numbers of the layers are the sums on the line of place $1$, and that means they stand under each other on the line of place $2$. A second stick adds the layers. With six layers,
+How many balls are there? The third layer has rows of $1$, $2$ and $3$ balls, and $1+2+3=6$. That is a stick on the line of place $1$, and its blade points to the $6$ on the line of place $2$. Each layer is such a sum. So the layers $1$, $3$, $6$, $10$, $15$, $21$ are the first six stones on the line of place $2$.
+
+Now put a second stick on these six stones. Its blade points to step $8$, place $3$, and there is the number of all balls:
 
 $$1+3+6+10+15+21=56=\binom83=\frac{8\cdot7\cdot6}{3\cdot2\cdot1}.$$
 
-Nobody had to lift a ball. The formula at the end is the one from Chapter 2: choose three in order, and divide by the $6$ orders of three people.
+The fraction at the end is the formula from Chapter 2: choose three in order, and divide by the $6$ orders of three people.
 
 ## The same crews again
 
@@ -79,11 +85,11 @@ But there are $35$. Where does it go wrong? Oliver's list has the crew $2$, $3$,
 
 $$3\cdot\binom73=7\cdot\binom62=105.$$
 
-The mistake is useful after all. It leads from one stone to another: from $15$ on step $6$ you get $\frac{7\cdot15}3=35$ on step $7$.
+So the mistake leads from one stone to another: from $15$ on step $6$ you get $\frac{7\cdot15}3=35$ on step $7$.
 
-![Figure 4. One crew with three helmsmen. On the left one chooses the crew first, on the right the helmsman.](figs/04-en.svg)
+![Figure 4. One crew with three helmsmen. On the left one chooses the crew first. On the right one chooses the helmsman first; number 7 is drawn, and each of the other six has 15 pairs as well.](figs/04-en.svg)
 
-**Where do they live?** The rowers $1$ to $4$ live on the Upper Bank, and the rowers $5$ to $7$ live on the Lower Bank. How many in the boat come from the Upper Bank? There can be none, one, two or three. For one from the Upper Bank there are $4$ choices, and for the two from the Lower Bank there are $3$. Each choice goes with each, so one multiplies: $4\cdot3=12$.
+**Where do they live?** The rowers $1$ to $4$ live on the Upper Bank, and the rowers $5$ to $7$ live on the Lower Bank. How many in the boat come from the Upper Bank? There can be none, one, two or three. For one from the Upper Bank there are $4$ choices, and for the two from the Lower Bank there are $3$. Each choice on one bank goes with each choice on the other, so one multiplies: $4\cdot3=12$.
 
 | From the Upper Bank | From the Lower Bank | Crews |
 |---|---|---|
@@ -98,11 +104,11 @@ And $1+12+18+4=35$. This is **Vandermonde's identity**. It holds for each number
 
 ## The road so far
 
-![Figure 6. One list of crews, sorted in four ways.](figs/06-en.svg)
+![Figure 6. The crew 2, 3, 7 in all four lists.](figs/06-en.svg)
 
-Nobody calculated much on this day. The $35$ crews stayed the same from morning to evening. Only the question changed, and with each question the list fell into other groups. The groups together must have $35$ crews each time, so each question gives an equation, and one can say it aloud without a formula.
+The $35$ crews stayed the same from morning to evening. Each question put them into other groups, and the groups together must have $35$ crews each time. So each question gives an equation.
 
-In the evening the tide came in and took the hockey stick with it. Alice looked at the steps that were still dry. The sticks run down the stair. But what about the stones side by side on one step? Could one add them all in a single calculation, without a look at them? And what happens if one adds and subtracts by turns?
+In the evening the tide came in and took the hockey stick with it. Nobody ever asked for it. Alice looked at the steps that were still dry. The sticks run down the stair. But what about the stones side by side on one step? Could one add them all in a single calculation? And what happens if one adds and subtracts by turns?
 
 ## The mathematical secret
 
@@ -138,7 +144,7 @@ In the evening the tide came in and took the hockey stick with it. Alice looked 
 
 1. Alice sorted by the highest number. What changes if she sorts by the lowest number on a shirt?
 2. Why is $1+16+36+16+1$ a number on step $8$? These are the squares of the stones on step $4$. Hint: put four rowers on each bank.
-3. Why is $1+4+9+16$ the sum of two stones? In Tale 3.1 each square number was the sum of two neighbours on the line of place $2$: $4=1+3$, $9=3+6$, $16=6+10$.
+3. Why is $1+4+9+16$ the sum of two stones? Hint: a square number is the sum of two neighbours on the line of place $2$, for example $4=1+3$, $9=3+6$ and $16=6+10$.
 
 ::: {.answers}
 **Answers.** 1. The lowest number can be $1$, $2$, $3$, $4$ or $5$. If it is $1$, the other two come from the six higher ones, and that gives $15$ crews. Then follow $10$, $6$, $3$ and $1$. The columns are the same in the opposite order, because one can turn the numbers round: $1$ becomes $7$ and $2$ becomes $6$. 2. Choose four out of eight, with four people on each bank. If $k$ come from the Upper Bank, $4-k$ come from the Lower Bank, and that is $\binom4k\binom4{4-k}$. By the symmetry both factors are equal, so it is a square. Together this gives $\binom84=70$, and $1+16+36+16+1=70$. 3. With $1=0+1$ the four squares are $(0+1)+(1+3)+(3+6)+(6+10)$. The first numbers of the pairs are $0+1+3+6=10$ and the second ones are $1+3+6+10=20$. Both are hockey sticks, so the sum is $\binom53+\binom63=10+20=30$. That is an exact way to add square numbers, however many there are.

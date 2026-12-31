@@ -1,4 +1,4 @@
-"""The pictures of tale 3.2: the stick on the stair, five columns of crews, the cannonballs, the helmsman, two banks, the road."""
+"""The pictures of tale 3.2: the stick on the stair, five columns of crews, the cannonballs, the helmsman, two banks, one crew in four lists."""
 from math import comb
 
 from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
@@ -7,18 +7,18 @@ from sums import BY_BANK, BY_TOP, LAYERS
 TEXT = {
     'en': dict(
         titles=['A hockey stick on the stair from step 2 to step 7', 'The 35 crews in five columns, sorted by the highest number', 'Six layers of cannonballs',
-                'One crew with three helmsmen, and one helmsman with fifteen pairs', 'The 35 crews as four rectangles', 'The road: one list of crews in four orders'],
-        step='step', top='highest', layer='layer', crews='crews', first='crew first', rudder='helmsman first', pairs='15 pairs for the other seats',
+                'One crew with three helmsmen, and one helmsman with fifteen pairs', 'The 35 crews as four rectangles', 'The crew 2, 3, 7 sorted in four ways'],
+        step='step', line='line of place 2', place='place', top='highest:', layer='layer', crews='crews', first='crew first', rudder='helmsman first', pairs='15 pairs for the other seats',
         three='3 helmsmen for each crew', upper='Upper Bank', lower='Lower Bank', side='Side by side: the choices on the Lower Bank. Downwards: the choices on the Upper Bank.',
-        road=[('One list', '35 crews of three'), ('Highest number', '1 + 3 + 6 + 10 + 15'), ('Who stays?', 'three go, four stay'), ('Helmsman', '35 · 3 = 7 · 15'),
-              ('Two banks', '1 + 12 + 18 + 4')]),
+        four=[('Highest number: 7', 'in the column of 15 crews'), ('Who stays?', '1, 4, 5 and 6 stay on the quay'), ('Who holds the rudder?', 'three pairs of crew and helmsman'),
+              ('Two banks', 'two Upper, one Lower Bank: 18 crews')]),
     'vi': dict(
         titles=['Cây gậy khúc côn cầu trên bậc thang, từ bậc 2 đến bậc 7', 'Ba mươi lăm đội trong năm cột, xếp theo số áo lớn nhất', 'Sáu lớp đạn đại bác',
-                'Một đội với ba người cầm lái, và một người cầm lái với mười lăm cặp', 'Ba mươi lăm đội thành bốn hình chữ nhật', 'Con đường: một danh sách đội chèo theo bốn kiểu sắp xếp'],
-        step='bậc', top='lớn nhất', layer='lớp', crews='đội', first='chọn đội trước', rudder='chọn người cầm lái trước', pairs='15 cặp cho hai chỗ còn lại',
+                'Một đội với ba người cầm lái, và một người cầm lái với mười lăm cặp', 'Ba mươi lăm đội thành bốn hình chữ nhật', 'Đội gồm các số 2, 3 và 7, sắp theo bốn kiểu'],
+        step='bậc', line='đường chéo của vị trí 2', place='vị trí', top='số lớn nhất:', layer='lớp', crews='đội', first='chọn đội trước', rudder='chọn người cầm lái trước', pairs='15 cặp cho hai chỗ còn lại',
         three='3 người cầm lái cho mỗi đội', upper='Bờ Trên', lower='Bờ Dưới', side='Chiều ngang: các cách chọn ở Bờ Dưới. Chiều dọc: các cách chọn ở Bờ Trên.',
-        road=[('Một danh sách', '35 đội ba người'), ('Số áo lớn nhất', '1 + 3 + 6 + 10 + 15'), ('Ai ở lại?', 'ba đi, bốn ở lại'), ('Người cầm lái', '35 · 3 = 7 · 15'),
-              ('Hai bờ', '1 + 12 + 18 + 4')]),
+        four=[('Số áo lớn nhất: 7', 'ở cột có 15 đội'), ('Ai ở lại?', '1, 4, 5 và 6 ở lại trên bến'), ('Ai cầm lái?', 'ba cặp gồm đội và người lái'),
+              ('Hai bờ', 'hai người Bờ Trên, một người Bờ Dưới: 18 đội')]),
 }
 
 
@@ -27,7 +27,7 @@ def place(n, k, x0=375, y0=26, dx=72, dy=42):
 
 
 def stick(t, num):
-    s = Sheet(700, 350)
+    s = Sheet(700, 376)
     a, b, c = place(2, 2), place(6, 2), place(7, 3)
     s.path(f'M{a[0] + 9} {a[1] - 12}L{b[0]} {b[1]}Q{b[0] - 10} {b[1] + 26} {b[0] + 14} {b[1] + 34}L{c[0]} {c[1]}', stroke=ORANGE, width=48, extra='stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".28"')
     for n in range(8):
@@ -38,6 +38,10 @@ def stick(t, num):
             under, blade = k == 2 and 2 <= n <= 6, (n, k) == (7, 3)
             s.rect(x - 29, y - 16, 58, 32, '#f3c9a3' if under else ORANGE if blade else SAND, ORANGE if under or blade else GREY, r=6)
             s.text(x, y + 6, comb(n, k), '#fff' if blade else INK, bold=under or blade)
+    s.text(a[0] + 44, a[1] + 6, t['line'], ORANGE, 'start', 15)
+    s.text(20, 368, t['place'], at='start', size=15)
+    for k in range(8):
+        s.text(place(7, k)[0], 368, k, size=15, bold=k == 3)
     return s
 
 
@@ -64,8 +68,10 @@ def balls(t, num):
             for k in range(row + 1):
                 s.dot(x + wide / 2 + (k - row / 2) * 2 * r, 128 - (i - 1 - row) * r * 1.74, '#5b6470', r - .6)
         s.text(x + wide / 2, 24, f"{t['layer']} {i}", size=15)
-        s.text(x + wide / 2, 168, many, bold=True, size=18)
-        x += wide + 62 - 3.4 * i
+        s.text(x + wide / 2, 160, many, bold=True, size=18)
+        x += wide + 59 - 3.4 * i
+        s.text(x - 29.5 + 1.7 * i, 160, '+' if i < 6 else '=', size=18)
+    s.text(x + 2, 160, sum(LAYERS), ORANGE, 'start', 18, bold=True)
     return s
 
 
@@ -114,14 +120,29 @@ def banks(t, num):
     return s
 
 
-def road(t, num):
-    s = Sheet(700, 215)
-    s.road(t['road'])
+def four(t, num):
+    s = Sheet(700, 300)
+    s.line(350, 10, 350, 290, GREY, 1.5, '6 5')
+    s.line(14, 150, 686, 150, GREY, 1.5, '6 5')
+    for (x, y), (head, foot) in zip(((24, 0), (374, 0), (24, 150), (374, 150)), t['four'], strict=True):
+        s.text(x, y + 28, head, at='start', bold=True)
+        s.text(x, y + 132, foot, at='start', size=15)
+    seats(s, 100, 78, (2, 3, 7), 7)
+    seats(s, 390, 78, (2, 3, 7), None)
+    for i, r in enumerate((1, 4, 5, 6)):
+        s.dot(556 + 34 * i, 75, GREY, 14, r)
+    for i, r in enumerate((2, 3, 7)):
+        for j, q in enumerate((2, 3, 7)):
+            s.dot(48 + 104 * i + 29 * j, 222, ORANGE if q == r else BLUE, 13, q)
+    s.rect(390, 194, 130, 50, BLUE, opacity=.13)
+    s.rect(540, 194, 130, 50, ORANGE, opacity=.13)
+    for x, r, c in ((437, 2, BLUE), (473, 3, BLUE), (605, 7, ORANGE)):
+        s.dot(x, 219, c, 14, r)
     return s
 
 
 def draw(lang, t, num):
-    for n, picture in enumerate((stick, columns, balls, rudder, banks, road), 1):
+    for n, picture in enumerate((stick, columns, balls, rudder, banks, four), 1):
         picture(t, num).save(f'{n:02d}', lang, t['titles'][n - 1])
 
 

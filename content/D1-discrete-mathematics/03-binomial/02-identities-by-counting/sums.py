@@ -13,6 +13,7 @@ if __name__ == '__main__':
     assert [len(v) for v in BY_BANK.values()] == [1, 12, 18, 4] == [comb(4, k) * comb(3, 3 - k) for k in range(4)]
     assert 3 * 35 == 105 == 7 * 15 and comb(6, 2) == 15
     assert LAYERS == [1, 3, 6, 10, 15, 21] and sum(LAYERS) == 56 == comb(8, 3)
+    assert 3 + 6 + 10 + 15 == 34 and (2, 3, 7) in BY_TOP[7] and (2, 3, 7) in BY_BANK[2]
     assert 1 + 2 + 3 + 4 == 10 == comb(5, 2) and sum(range(1, 101)) == 5050 == comb(101, 2)
     assert 1 + 16 + 36 + 16 + 1 == 70 == comb(8, 4)
     assert 1 + 4 + 9 + 16 == 30 == comb(5, 3) + comb(6, 3) == 10 + 20
