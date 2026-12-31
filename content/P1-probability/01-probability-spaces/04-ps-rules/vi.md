@@ -98,12 +98,12 @@ Xoay ngược lại thì ta có một quy tắc cho các tấm biển. Có hai t
 ::: {.verse}
 **Hội đồng tiết kiệm sơn**
 
-| Hội đồng tiếc mấy hộp sơn,
-| Gộp năm tấm biển cho đơn giản nhà.
-| Bà thợ kẻ biển kêu: "Khà!
-| Từng câu thì đúng, gộp ra sai liền."
-| Bà ngồi kẻ một dòng trên:
-| "Cọp trong năm chốn, nhớ then cổng vào."
+| Hội đồng tiếc mấy hộp sơn:
+| Một câu năm biển, gộp dồn một thôi.
+| Bà rằng: gộp vậy hỏng rồi,
+| Từng câu thì đúng, gộp lời thì sai.
+| Sơn xong một tấm thật dài:
+| Cọp trong năm chốn, nhớ cài cổng nghe.
 :::
 
 ## Con đường đã đi

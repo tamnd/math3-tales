@@ -45,7 +45,7 @@ Each sign keeps its promise when it is asked alone. Asked together, each takes i
 
 With other lengths the numbers in the middle would change. The end would not. All five together have the chance $0$, because the tiger is somewhere. And four together? They are true only if the tiger is at the fifth place, and this has a chance below a half. So no sign for four places may say *probably* either, whatever the tiger prefers.
 
-![Figure 2. Each further sign takes its piece away. Beyond the middle line one may no longer say *probably*.](figs/02-en.svg)
+![Figure 2. Each further sign takes its piece away. If less than a half is left, one may no longer say *probably*.](figs/02-en.svg)
 
 The painter put the lid on the pot with the word *none* in it.
 
@@ -159,7 +159,7 @@ How to read the signs: $A\subseteq B$ says *whenever $A$ happens, $B$ happens to
 3. Of a hundred guests seventy take tea and sixty take coffee. How many at least take both? How many at most?
 
 ::: {.answers}
-**Answers.** 1. There are $15$, $10$ and $6$. In pairs they share $5$, $3$ and $2$, and the number $30$ is in all three. So $15+10+6-5-3-2+1=22$. 2. Each statement is wrong with the chance $0.01$, and a hundred of these have the sum $1$. So the bound says only that at least one is wrong with a chance of at most $1$, and this we knew. If the statements do not depend on each other, all are right with the chance $0.99^{100}pprox0.366$. 3. At least $70+60-100=30$, because only a hundred guests are there. At most $60$, if all who take coffee take tea as well.
+**Answers.** 1. There are $15$, $10$ and $6$. In pairs they share $5$, $3$ and $2$, and the number $30$ is in all three. So $15+10+6-5-3-2+1=22$. 2. Each statement is wrong with the chance $0.01$, and a hundred of these have the sum $1$. So the bound says only that at least one is wrong with a chance of at most $1$, and this we knew. If the statements do not depend on each other, all are right with the chance $0.99^{100}\approx0.366$. 3. At least $70+60-100=30$, because only a hundred guests are there. At most $60$, if all who take coffee take tea as well.
 :::
 
 ## History notes

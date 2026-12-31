@@ -5,7 +5,7 @@ from sums import PLACES, TOGETHER, pearls, six
 TEXT = {
     'en': dict(
         places=['garden', 'tea house', 'kite loft', 'orchard', 'ferry'], sign='the sign at the garden: not here', half='half',
-        signs=['1 sign', '2 signs', '3 signs', '4 signs', '5 signs'], ok='probably', no='not probably', left='left',
+        signs=['1 sign', '2 signs', '3 signs', '4 signs', '5 signs'], ok='probably', no='less than half', left='left',
         first='first die: 6', second='second die: 6', both_='both', lamp='lamp', night='night {}', counted='counted at lamp {}', none='not counted',
         dice='number of dice', oliver='sum of Oliver: n/6', exact='exact chance', one='1',
         road=[('Three rules', 'the wall in the hall'), ('Opposite', '1 minus the chance'), ('Larger event', 'at least as likely'), ('Or', 'take the overlap away'), ('Union bound', 'the sum is enough'), ('And', 'good promises wear out')],
@@ -17,7 +17,7 @@ TEXT = {
                 'Six steps: three rules, opposite, larger event, or, union bound, and']),
     'vi': dict(
         places=['vườn', 'quán trà', 'gác diều', 'vườn quả', 'bến phà'], sign='tấm biển ở vườn: không ở đây', half='một nửa',
-        signs=['1 tấm', '2 tấm', '3 tấm', '4 tấm', '5 tấm'], ok='có lẽ', no='không được nói có lẽ', left='còn',
+        signs=['1 tấm', '2 tấm', '3 tấm', '4 tấm', '5 tấm'], ok='có lẽ', no='chưa tới một nửa', left='còn',
         first='con thứ nhất ra 6', second='con thứ hai ra 6', both_='cả hai', lamp='đèn', night='đêm {}', counted='tính ở ngọn số {}', none='không tính',
         dice='số con xúc xắc', oliver='tổng của Oliver: n/6', exact='xác suất đúng', one='1',
         road=[('Ba điều luật', 'bức tường ở sảnh'), ('Biến cố đối', '1 trừ đi xác suất'), ('Biến cố lớn hơn', 'xác suất không nhỏ hơn'), ('Phép hoặc', 'bớt đi phần chung'), ('Bất đẳng thức cộng', 'chỉ cần tính tổng'), ('Phép và', 'lời hứa hao dần')],
