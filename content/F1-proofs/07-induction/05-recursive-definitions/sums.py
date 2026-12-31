@@ -1,81 +1,55 @@
-"""Every number and every claim of F1 7.5 that a reader can check."""
-from functools import cache
-from itertools import product
+"""The numbers of tale 7.5. The names are for figs.py; run this file to test all of them."""
+from math import factorial
 
 
-def ask_down(n):
-    """Oliver: reads letter n and goes down until a letter gives a number. Returns the number and the letters that he read."""
-    if n == 0: return 1, 1
-    value, read = ask_down(n-1)
-    return 2*value, read+1
+def moves(n, a='A', b='B', c='C'):
+    """The list of moves that note n gives: (shade, from, to). The stack goes from post a to post b."""
+    return [] if n == 0 else moves(n - 1, a, c, b) + [(n, a, b)] + moves(n - 1, c, b, a)
 
 
-@cache
-def fib(n): return n if n < 2 else fib(n-1)+fib(n-2)
+def play(n):
+    """Do the moves and make sure that no shade ever stands on a smaller one."""
+    posts = {'A': list(range(n, 0, -1)), 'B': [], 'C': []}
+    for k, a, b in moves(n):
+        assert posts[a].pop() == k and (not posts[b] or posts[b][-1] > k)
+        posts[b].append(k)
+    return posts
 
 
-def walk(n, tally):
-    """Letters that ask the two below them. Letters 1 and 2 say 'once'. Counts how often each letter is read."""
-    tally[n] = tally.get(n, 0)+1
-    return 1 if n <= 2 else walk(n-1, tally)+walk(n-2, tally)
+def ways(n):
+    """The ways up n steps, by one or by two at a time, all written out."""
+    return [[]] if n == 0 else [w + [1] for w in ways(n - 1)] + ([w + [2] for w in ways(n - 2)] if n > 1 else [])
 
 
-# the ten letters
-turns = [ask_down(n)[0] for n in range(10)]
-assert turns == [1, 2, 4, 8, 16, 32, 64, 128, 256, 512] == [2**n for n in range(10)]
-assert sum(ask_down(n)[1] for n in range(10)) == 55 and 10+9+8 == 27 and turns[9] == 512 and turns[8] == 256 and turns[7] == 128
-assert sum(turns[:9]) == 511 and sum(turns) == 1023 and divmod(1023, 60) == (17, 3)
-for n in range(60): assert sum(2**k for k in range(n+1)) == 2**(n+1)-1
-
-# nine letters without the lowest one: each start fits
-for start in range(1, 50): assert all(b == 2*a for a, b in zip([start*2**k for k in range(9)], [start*2**k for k in range(1, 10)], strict=True))
-assert [3*2**k for k in range(3)] == [3, 6, 12]
-
-# the three bad letters: n = n+1 has no solution, n = n has all of them, and halving never ends on a whole number for ever
-assert not [n for n in range(10**4) if n == n+1]
-for start in range(1, 500):
-    k = 0
-    while start % 2 == 0: start //= 2; k += 1
-    assert start % 2 == 1 and k <= 8
-
-# letters that ask two others
-F = [fib(n) for n in range(13)]
-assert F[1:11] == [1, 1, 2, 3, 5, 8, 13, 21, 34, 55]
-for n in range(1, 21):
-    tally = {}
-    assert walk(n, tally) == fib(n) and sum(tally.values()) == 2*fib(n)-1
-    assert all(tally[k] == fib(n-k+1) for k in range(2, n+1)) and (n < 3 or tally[1] == fib(n-2))
-tally = {}
-walk(5, tally)
-assert tally == {5: 1, 4: 1, 3: 2, 2: 3, 1: 2} and sum(tally.values()) == 9
-assert [2*fib(n)-1 for n in (5, 6, 8, 10)] == [9, 15, 41, 109] and 2*fib(30)-1 == 1664079 and fib(30) == 832040
-
-# the tower: brute force for the least number of moves
-def tower(n):
-    start, goal = (0,)*n, (2,)*n
-    seen, front, d = {start}, [start], 0
-    while goal not in seen:
-        d, new = d+1, []
-        for s in front:
-            for a, b in product(range(3), repeat=2):
-                ta, tb = [i for i in range(n) if s[i] == a], [i for i in range(n) if s[i] == b]
-                if a != b and ta and (not tb or ta[0] < tb[0]):
-                    t = s[:ta[0]]+(b,)+s[ta[0]+1:]
-                    if t not in seen: seen.add(t); new.append(t)
-        front = new
-    return d
+def opened(n):
+    """How many notes are opened if one follows them to the letter."""
+    return 1 if n < 2 else 1 + opened(n - 1) + opened(n - 2)
 
 
-assert [tower(n) for n in range(1, 7)] == [1, 3, 7, 15, 31, 63] and 2**8-1 == 255 and 2**10-1 == 1023
+MOVES = [2 ** n - 1 for n in range(9)]
+CLIMB = [1, 1]
+while len(CLIMB) < 31:
+    CLIMB.append(CLIMB[-1] + CLIMB[-2])
 
-# puzzle 1: factorials
-f = [1]
-for n in range(1, 7): f.append(n*f[-1])
-assert f == [1, 1, 2, 6, 24, 120, 720] and sum(f[:6]) == 154
-# puzzle 2: (a) 5, 8, 11, ...; (c) 7, 5, 3, 1 then nothing; (d) needs the two lowest
-assert [5+3*n for n in range(4)] == [5, 8, 11, 14]
-for a1 in (1, 4):
-    s = [1, a1]
-    while len(s) < 6: s.append(s[-1]+s[-2])
-    assert (s == [1, 1, 2, 3, 5, 8]) == (a1 == 1)
-print('sums of 7.5 ok')
+if __name__ == '__main__':
+    assert MOVES == [0, 1, 3, 7, 15, 31, 63, 127, 255] == [len(moves(n)) for n in range(9)]
+    assert all(play(n) == {'A': [], 'B': list(range(n, 0, -1)), 'C': []} for n in range(9))
+    assert moves(8)[127][0] == 8                            # line 128 of the long list is the largest shade
+    assert 255 == 4 * 60 + 15
+    assert CLIMB[:11] == [1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89] == [len(ways(n)) for n in range(11)]
+    assert all(opened(n) == 2 * CLIMB[n] - 1 for n in range(20))
+    assert opened(5) == 15 and opened(10) == 177 and 2 * CLIMB[30] - 1 == 2692537 and CLIMB[30] == 1346269
+    assert sorted(map(tuple, ways(4))) == sorted([(1, 1, 1, 1), (2, 1, 1), (1, 2, 1), (1, 1, 2), (2, 2)])
+    assert [factorial(n) for n in range(7)] == [1, 1, 2, 6, 24, 120, 720]
+    assert 1 + 4 + 9 + 16 == 30
+    # the bad rule x(n) = x(2n) - n fits many rows: n, n + 1, n + 2 ...
+    for c in range(5):
+        assert all(n + c == (2 * n + c) - n for n in range(100))
+    assert 2 ** 64 - 1 == 18446744073709551615
+    f = [0, 1, 1, 2, 3, 5, 8, 13]
+    assert sum(x * x for x in f[:7]) == 104 == 8 * 13
+    x = [2]
+    for _ in range(5):
+        x.append(3 * x[-1] - 2)
+    assert x == [2, 4, 10, 28, 82, 244] == [3 ** n + 1 for n in range(6)]
+    print('ok')

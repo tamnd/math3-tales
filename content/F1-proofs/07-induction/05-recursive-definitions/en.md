@@ -1,204 +1,169 @@
 ---
 title: The Rule That Calls Itself
+form: 2
+quote: "Pancakes: make the batter from yesterday, but fresh. For yesterday's batter see yesterday."
+by: "Kitchen notebook of the keeper's aunt"
 ---
 
-::: sofar
-**The story so far.** On Saturday evening each lamp on the long staircase must burn, so that the snow plough comes down and the seventh gate opens. Up to the cloud they all burn, for each lamp has a brass hand that lights the next one. But above the cloud it is too cold for brass. There stand ten lamps with a clockwork and a crank, and over each one hangs a letter under glass. Oliver has just read the second letter. It says how often one has to wind the clockwork, and it does not say how often.
+Note number $8$ was a cheek. It did not know how the work was done. It only knew somebody who knew. *First do what note $7$ says. Then move the largest one. Then do again what note $7$ says.*
+
+The work was about lampshades. In the keeper's shed stand three posts, and on the left one were eight glass shades, one on top of the other, the largest at the bottom. They belong on the right post. One can carry only one at a time, and no shade may stand on a smaller one, or the smaller one breaks. The keeper's grandfather had written nine notes about it, with the numbers $0$ to $8$. Each says how one carries that many shades from one post to another.
+
+![Figure 1. Eight shades and three posts. All of them are to go to the post on the right.](figs/01-en.svg)
+
+Oliver took out note $7$. *First do what note $6$ says. Then move the largest one. Then do again what note $6$ says.* He took out note $6$, and it sent him to note $5$. He began to feel that somebody was making fun of him.
+
+But at the very bottom lay note $0$, and there stood: *Do nothing.*
+
+A rule that is given in this way, with a start and with a way from each number to the next, is a **recursive definition**. It explains a thing by the same thing, only one size smaller. And because the sizes are whole numbers, this ends at $0$ after eight times.
+
+## What the note knows
+
+Is it a good rule, or only a cheeky one? Take the largest shade. It can be moved only when nothing stands on it, and only to an empty post. So the seven others must all be on the third post at that moment. To bring them there is a task for seven shades. Then the largest one moves, once. Then the seven must come back onto it, and that is again a task for seven.
+
+![Figure 2. Note 3, in three parts. The two small shades go aside, the largest one moves, and the two come back on top.](figs/02-en.svg)
+
+So the note says all that there is to say, and it leaves the rest to its neighbour. Whoever calls a note says from which post to which. The largest shade does not disturb the seven: it lies at the bottom, and each of them may stand on it.
+
+How many moves does this take? Note $0$ needs none. Each further note needs twice as many as the one before, and one more for the largest shade. If $a_n$ is the number of moves for $n$ shades, then
+
+$$a_0=0,\qquad a_{n+1}=2a_n+1.$$
+
+| Shades $n$ | $0$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ | $7$ | $8$ |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Moves $a_n$ | $0$ | $1$ | $3$ | $7$ | $15$ | $31$ | $63$ | $127$ | $255$ |
+
+*Add one to each number in the lower row, and you will see something that you know.*
+
+The numbers become $1,2,4,8,16$ and so on. Each is twice the one before, and there is a reason: $a_{n+1}+1=2a_n+2=2(a_n+1)$. The first one is $1$, so $a_n+1=2^n$, and $a_n=2^n-1$. A rule that goes from number to number and a proof that goes from number to number fit each other like key and lock.
+
+::: {.verse}
+**Eight Asks Seven**
+
+| "I do not know the work," says Eight,
+|     "But Seven knows it well."
+| And Seven says the same of Six,
+|     And down and down they tell.
+|
+| At Nought there lies a little note
+|     With nothing left to do.
+| And from that nothing, one by one,
+|     The work comes up to you.
 :::
 
-"Read it out," said Alice.
+## The long list
 
-Oliver read: "*Wind me twice as often as the letter below me says.*"
+Oliver did not want to be sent around any more. He wanted *one* list, with each move on a line of its own, and he wrote it with a pencil on the kitchen tablecloth. At line $127$ he had reached the edge of the table. All that was on the cloth was that the seven small shades stood aside. The largest had not moved yet.
 
-"And what does the letter below it say?"
+He counted what was still to come: line $128$ for the largest shade, and then $127$ lines more. "The nine notes say the same thing," said the keeper, who would have liked to have his tablecloth back.
 
-They looked. The letter below was the lowest one of all, and on it sat a lump of ice as thick as a loaf. One saw that there was a letter in there, and that was all one saw.
+A list becomes twice as long with each shade. The notes become one note more. This is what one gains by letting a rule call itself, and it is also the reason why Oliver could not believe it at first. One looks for the work in the note, and it is not there. It is in the going down and coming up.
 
-"Then the third one," said Oliver. He climbed up and wiped. "*Wind me twice as often as the letter below me says.*" He climbed on. "*Wind me twice as often as the letter below me says.*" His voice got smaller and smaller. After the tenth he came down again, and he had icicles on his scarf. "Nine letters," he said, "and not one number! They all just talk about each other!"
+![Figure 3. Going down, each note calls the next smaller one. Coming up, each one gives back a number of moves.](figs/03-en.svg)
 
-"Turn the crank a bit," said Alice. "Perhaps it works anyway."
+## Notes that are worth nothing
 
-"Better not." The professor had put on his glasses and was bending over a small plate at the edge of the clockwork. *Not less, or I shall not strike. Not more, or my spring breaks.*
+Can one write anything on such notes? Alice tried a few in which each note gives a number. *Which of these four rules would you trust? Try to find note $3$ with each of them.*
 
-![Figure 1. Thursday, above the cloud. Ten letters, and one of them is under the ice.](figs/1-letters.svg)
+| Rule | Notes without a rule | What happens at note $3$ |
+|---|---|---|
+| twice the number of the note before, plus $1$ | note $0$ says $0$ | $0,1,3,7$, all is well |
+| the note before, plus $2$ | none | it goes down to note $0$, and there is nothing |
+| the two notes before, added | note $0$ says $0$ | note $1$ asks note $-1$, which does not exist |
+| the note with twice my number, minus my number | note $0$ says $0$ | it asks $6$, then $12$, then $24$, and never comes to an end |
 
-## The forbidden letter
+In the second rule there is no ground. In the third one ground note is not enough, because the rule looks two steps back, and so two are needed. It is the same as with the four matches in 7.3. The fourth looks upwards, where there is no ground.
 
-Oliver sat down on a step. "It's no good," he said. "It's forbidden."
+With a good rule each note has exactly one value. Let two people follow it separately. At note $0$ they have the same number, and if they agree at some note, they agree at the next, because they do the same with the same number. So they agree everywhere. This too is induction. That all the values together really make one endless row, we shall take on trust here. Chapter 11 builds it.
 
-"What is?"
+Many old friends are such rules, and one had only not seen it because of the dots.
 
-"That the letter talks about the letter. The box at the guard's post couldn't stand that, either. *This sentence is false*, and then it ticked the whole night long. And Quonna only packs a new box out of a box that's already there." He pointed upwards with his glove. "There it says *letter*, and it's a letter that says it. It's calling itself."
+| Name | At the bottom | From $n$ to $n+1$ | The first values |
+|---|---|---|---|
+| the power $2^n$ | $2^0=1$ | times $2$ | $1,2,4,8,16$ |
+| the sum of $1$ to $n$ | $0$ | plus $n+1$ | $0,1,3,6,10$ |
+| the factorial $n!$ | $0!=1$ | times $n+1$ | $1,1,2,6,24,120$ |
 
-"Not itself," said Alice. "The one below."
+$n!$, read "n factorial", is the product of all the numbers from $1$ to $n$. At the bottom of a sum stands $0$, and at the bottom of a product stands $1$. With these one can begin without changing anything.
 
-"That's a letter, too."
+## One step or two
 
-"Write one down for me that you wouldn't trust at all," said the professor, and gave him a pencil.
+The keeper climbs the stairs one step at a time or two at a time, just as he likes. In how many different ways can he reach step $4$? Oliver found five: $1+1+1+1$, $2+1+1$, $1+2+1$, $1+1+2$ and $2+2$.
 
-Oliver needed no time to think. He took three old envelopes out of his pocket and wrote.
+For step $10$ he did not want to write them all down, and Alice asked for a note. *From where does the keeper come when he arrives at step $10$?* From step $9$ or from step $8$, there is no other place. So the number of ways to $10$ is the number of ways to $9$ plus the number of ways to $8$.
 
-*Wind me once more than this letter says.*
+![Figure 4. The last stride. To each step there leads one stride from the step below, and one from two steps below.](figs/04-en.svg)
 
-*Wind me as often as this letter says.*
+This rule looks two steps back, so it needs two ground notes. To step $0$ there is one way, to stay where you are, and to step $1$ there is also one. Then it goes on with $1,1,2,3,5,8,13,21,34,55,89$. Each number is the sum of the two before it. They are called the Fibonacci numbers, and there are $89$ ways to step $10$.
 
-*Wind me half as often as the letter above me says.*
+Oliver followed the notes to the letter. Note $10$ sent him to $9$ and to $8$. Note $9$ sent him to $8$ and to $7$. He had been at $8$ already, but the note did not ask about that, and he ran again. By the time that he was finished, he had opened $177$ notes, some of them more than thirty times.
 
-"With the first one no number fits," he said. "If I wind seven times, it wants eight. If I wind eight times, it wants nine. With the second one each number fits, and that's no help, either. And with the third one I climb and climb, and there's always one more above, and I never come back." He held the envelopes up to the glass. "And now show me the difference."
+![Figure 5. All the notes that are opened for step 5. There are 15 of them, and note 2 is opened three times.](figs/05-en.svg)
 
-![Figure 2. Three letters by Oliver. No number fits the first one, each number fits the second one, and the third one sends you up and up.](figs/2-bad.svg)
+Alice had written on the wall $1$ and $1$, then always the sum of the last two. That was nine additions. The rule was the same and so was the result. A rule says *what* the number is. How one best gets there is another question. For step $30$ Oliver would have to open $2\,692\,537$ notes, and Alice would have to add $29$ times.
 
-Now you, before Alice answers. Here are nine letters that all say the same, and a tenth one that nobody can read. How much do you know with the nine? If you may have a single letter thawed, is this one enough? And what is it that the letters under glass do, and Oliver's three do not?
+::: {.verse}
+**The Last Two**
 
-## Down, and down again
+| To climb to ten, ask nine and eight,
+|     And each of them asks two.
+| They ask and ask the same old things
+|     And run the whole night through.
+|
+| But write two numbers on the wall
+|     And add them, and go on:
+| Nine little sums, and you are up
+|     Before the night is gone.
+:::
 
-"They ask *downwards*," said Alice. "Each one asks only the one below it. Yesterday the postmistress said: you go down, and at some point there's the ground." She put her glove on the lump of ice. "Here's the ground. This one has nobody left to ask. So it has to say it by itself."
+## The road so far
 
-"And if it doesn't?"
+![Figure 6. What lies on what. A good rule needs a ground and a way down, and then induction can use it.](figs/06-en.svg)
 
-"Then we know nothing at all. If it says three, then they go three, six, twelve. If it says five, five, ten, twenty. The nine are right with all of them."
+In the afternoon the eight shades stood on the right post. It had taken $255$ moves, a minute for each, four hours and a quarter, and not one shade was broken. The keeper looked at them happily. Then he remembered that the *left* post was the right one.
 
-So everything hung on one letter. Alice held the lantern against the ice, the professor poured the rest of his tea over it, and Oliver breathed on it until he was dizzy. There was a crack. The lump slid off, went down the stairs in long jumps and disappeared into the cloud.
-
-*Wind me once*, said the letter.
-
-"One," said Alice. "That's nice."
-
-"I'm not going to trust it before I've followed one of them right to the end," said Oliver. "And I'm starting with the hardest." He climbed up to the tenth lamp. One could hear him. "Twice as often as the ninth! And that one: twice as often as the eighth!" He came down, letter by letter, with a finger folded for each, touched the lowest one, turned round and climbed up again, and at each letter he doubled aloud. "Five hundred and twelve!" he called down from the top. Then he began with the ninth. "Twice as often as the eighth! And that one ..."
-
-Alice had found the pencil. She wrote a 1 on the post of the lowest lamp. She took one step. "Twice as often as the letter below me says," she read, looked at the post below, and wrote a 2. She took one step and wrote a 4. She did not go down again a single time.
-
-When Oliver had done the eighth lamp and was on his way back to the seventh, she was sitting on the top step, dangling her legs. Behind her on the post it said 512.
-
-"How did you do that?" cried Oliver. He was quite out of breath. "I've read twenty-seven letters!"
-
-"Ten," said Alice. "I asked the one below, just like you. Only it had written it down."
-
-![Figure 3. Oliver goes down to the lowest letter each time. Alice goes up once and leaves the answer behind.](figs/3-two-ways.svg)
-
-He went from post to post and compared. At the tenth it said 512, at the ninth 256, at the eighth 128. "The same," he said. He pushed the scarf up out of his face. "I went quite differently, and it's the same. It *can't* come out differently, can it?"
-
-"If two people begin with the same number," said Alice, "and then both do the same with it ..."
-
-"Then they've got the same number again," said Oliver. "And then again." He took his three envelopes and tore them up, and he did it with some respect.
-
-## One more than all of them
-
-In front of each clockwork there hung a little plate, black and as thin as a leaf, and it was turned towards the lamp below. "That gets warm from light alone," said the professor. "For this it needn't be warm outside."
-
-Alice gave the lowest crank one turn. The burning lamp below shone on the black plate, something clicked, a match scraped, and the first lamp above the cloud was lit. Two turns, and the second was lit. Four. Eight. It went up as if by itself.
-
-"That goes fast," said Oliver at sixteen.
-
-At sixty-four he took his gloves off, and at a hundred and twenty-eight his scarf. They took turns now. At the ninth lamp Oliver counted aloud up to two hundred and fifty-six, and when it was lit, he lay down on his back in the snow and steamed.
-
-"How many have you got behind you?" asked the professor. "All nine lamps together?"
-
-Oliver added it up in the air with his finger. "Five hundred and eleven," he said. "And how many are still to come?" Then he sat up. "*One lamp*," he said. "There's only one lamp left. And it wants *more than all of them together!*"
-
-"By one turn," said Alice.
-
-"Is it always like that?"
-
-Alice looked down along the posts. One and two is three, and then comes four. One and two and four is seven, and then comes eight. "Whatever you've got behind you," she said, "it's one less than what comes next. And then you wind that one, too, and then you've got the same again, and once more, and ..." She stopped, for Oliver had already begun to crank.
-
-![Figure 4. All the turns so far, and beside them the turns of the next lamp. One is always missing.](figs/4-one-more.svg)
+Oliver went up to the large landing to have some peace. There the mason has laid stones in the shape of a triangle, one in the first row, two in the second, three in the third. Euclid came down over them, from stone to stone, each time to the left or to the right, and every evening he took another way. How many ways are there to each stone?
 
 ## The mathematical secret
 
-The letters are a **recursive definition**. If $a_n$ is the number of turns of lamp $n$, and the lowest one is lamp $0$, then the ten letters say in two lines what a list says in ten:
+> **Recursive definition.** A row of numbers $a_0,a_1,a_2,\dots$ is fixed by a start $a_0$ and a rule that gives $a_{n+1}$ from $n$ and $a_n$. There is at most one such row. If the rule looks $r$ places back, it needs $r$ starts.
+>
+> **Sum and product.** For numbers $a_1,a_2,a_3,\dots$
+> $$\begin{gathered}\sum_{i=1}^{0}a_i=0,\qquad \sum_{i=1}^{n+1}a_i=\Bigl(\sum_{i=1}^{n}a_i\Bigr)+a_{n+1},\\ \prod_{i=1}^{0}a_i=1,\qquad \prod_{i=1}^{n+1}a_i=\Bigl(\prod_{i=1}^{n}a_i\Bigr)\cdot a_{n+1}.\end{gathered}$$
+>
+> **Factorial.** $0!=1$ and $(n+1)!=(n+1)\cdot n!$.
+>
+> **Fibonacci numbers.** $F_0=0$, $F_1=1$ and $F_{n+2}=F_{n+1}+F_n$.
 
-$$a_0=1,\qquad a_{k+1}=2\,a_k .$$
+Read $\sum_{i=1}^{n}a_i$ as "the sum of the $a_i$ for $i$ from $1$ to $n$". The letter $i$ only counts, and any other letter would do. For example $\sum_{i=1}^{4}i^2=1+4+9+16=30$. The sign $\prod$ does the same for a product. The usual row of Fibonacci numbers begins one place earlier than ours, with $0$. So the number of ways up to step $n$ is $F_{n+1}$.
 
-The name of the thing is on both sides, and still nothing is going round in a circle, for on the right there is a *smaller* number. Whoever asks for $a_9$ is sent to $a_8$, from there to $a_7$, and by the well-ordering principle from 7.4 there is no way down that goes on for ever. At $0$ there stands a number.
+## Alice's notebook
 
-Can two people follow the letters and get different numbers? Say that Alice has $a_n$ and Oliver $b_n$. At the start $a_0=b_0$. And if $a_k=b_k$, then $2a_k=2b_k$, so $a_{k+1}=b_{k+1}$. By induction they agree on each lamp. That is the use of the two lines: *the first letter and the step fix all of them.*
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| A rule that calls itself | Note $8$ sends one to note $7$ | A long work in one short sentence |
+| The ground | Note $0$: do nothing | Without it the rule says nothing |
+| Double and one more | Seven aside, the largest, seven back | $2^n-1$ moves |
+| Look down, and far enough | The four rules on the notes | To tell a good rule from a bad one |
+| The last stride | From step $9$ or from step $8$ | To find a rule by asking what came last |
+| Keep the results | Two numbers on the wall | The same rule with less work |
 
-In the same way one proves that $a_n=2^n$. And the sum that made Oliver sit up is
+## Think about it
 
-$$1+2+4+\dots+2^n=2^{n+1}-1 .$$
+1. A row begins with $a_0=2$, and $a_{n+1}=3a_n-2$. Calculate it up to $a_4$. Guess a formula and prove it.
+2. Why is $0!=1$ and not $0$? Look at what would become of $1!$.
+3. The keeper now also takes three steps at a time. Which rule gives the number of ways to step $n$, how many ground notes does it need, and how many ways are there to step $5$?
 
-It is true for $n=0$, for $1=2-1$. If it is true for $k$, one adds $2^{k+1}$ on both sides, and on the right there is $2\cdot 2^{k+1}-1=2^{k+2}-1$.
-
-By the way, the three dots in a sum are only a wink, too. Whoever wants to be exact says it recursively: $\sum_{i=1}^{0}a_i=0$ and $\sum_{i=1}^{k+1}a_i=\bigl(\sum_{i=1}^{k}a_i\bigr)+a_{k+1}$. So an empty sum is $0$, and a longer one is a shorter one with one more thing added.
-
-A letter may also ask *two* others. If each says "as often as the two letters below me say together", then the two lowest ones must both give a number. With $1$ and $1$ one gets the **Fibonacci numbers** $1,1,2,3,5,8,13,\dots$ And here it becomes expensive if one writes nothing down. For then Oliver has to go off twice from each letter, and twice again from the next.
-
-::: {.play #ask-again}
-![](figs/play-still.svg)
-
-**How many letters does Oliver read?** Each letter asks the two below it, and the two lowest ones say "once". Oliver writes nothing down, and Alice writes everything down. Choose a letter, guess, and then let him walk. Next to each letter it says how often he has read it. Look at these numbers from top to bottom. On paper, write the letter 5 at the top of the page, below it 4 and 3, and then for each number the two that it asks, until only ones and twos are left.
+::: {.answers}
+**Answers.** 1. $2,4,10,28,82$. They are one larger than $1,3,9,27,81$, so the guess is $a_n=3^n+1$. The start is right, $3^0+1=2$. The step: if $a_n=3^n+1$, then $3a_n-2=3^{n+1}+3-2=3^{n+1}+1$. 2. $1!$ is $1\cdot0!$. With $0!=0$ all factorials would be $0$. The product that has nothing in it must be the number with which one multiplies without a change, and this is $1$. 3. The last stride comes from one, two or three steps below, so one adds the three numbers before. This needs three ground notes, for $0$, $1$ and $2$: $1$, $1$, $2$. Then come $4$, $7$ and $13$, so there are $13$ ways to step $5$.
 :::
 
-## Try it at home: the tower that moves house
+## History notes
 
-Lay three saucers on the table and stack coins on one of them, the largest at the bottom, the smallest on top. The tower has to move to another saucer. In each move you may take one coin, and a larger one never lies on a smaller one.
+**The gentleman from Siam.** In 1883 a puzzle with discs on three pegs came out in Paris. Its author was given as a certain N. Claus of Siam, of the college of Li-Sou-Stian. The letters of Claus, put into another order, make Lucas, and the French mathematician Édouard Lucas was the man behind it. A story came with the puzzle: in a temple priests move $64$ golden discs by the same rules. This takes them at least $2^{64}-1$ moves. It is the same rule as for the lampshades, called sixty-four times.
 
-With one coin it is one move. With two it is three, and with three it is seven. How do you do it with four? By a letter that calls itself: *Move the tower without the largest coin aside. Lay the largest one across. Move the tower without the largest one on top of it.* How does one move the tower without the largest coin? The letter knows that, too. And how many moves does it take? Twice as many as for the tower with one coin less, and one more. So it is $1$, $3$, $7$, $15$, and with ten coins it is $1023$. Exactly so many turns were wound above the cloud.
+*Source: "The Towers of Hanoi", MacTutor History of Mathematics Archive.*
 
-## Puzzles
+**Rabbits behind a wall.** Leonardo of Pisa, whom we call Fibonacci, put a question into his book of calculation, the *Liber abaci*. A man puts a pair of rabbits in a place with a wall on all sides. Each pair brings another pair into the world every month, beginning with its second month. How many pairs are there after a year? In each month one has the pairs of the month before, and in addition a young pair for each pair that was there two months before. These are the two ground notes and the last stride of the keeper, only with ears.
 
-1. On another staircase the lowest letter, number $0$, says "once", and letter number $n$ says "$n$ times as often as the letter below me". What do letters $1$ to $5$ say in numbers? How many turns are there up to letter $5$?
-2. Which of these letters fix a number for each step? (a) Letter $0$: five times. Each other one: three times more than the letter below me. (b) Letter $0$: once. Each other one: as often as the two letters below me together. (c) Each letter: twice as often as the letter below me.
-3. For the letters that ask the two below them, letter $1$ and letter $2$ say "once". Oliver reads $1$ letter for each of them. For letter $3$ he reads letter $3$, letter $2$ and letter $1$, which makes $3$. Show that for letter $n$ he reads $2F_n-1$ letters, where $F_n$ is the $n$-th Fibonacci number.
-
-::: answers
-**1.** $1, 2, 6, 24, 120$. Together with letter $0$ that is $154$ turns. The number that letter $n$ gives is called $n!$, "$n$ **factorial**", and $0!=1$ is the lowest letter. **2.** Only (a): $5, 8, 11, 14, \dots$ In (b) letter $1$ asks two letters below it, and there is only one. A second number is missing, and each number would do. In (c) the ground is missing, that is the lump of ice. **3.** By strong induction. For $1$ and $2$ it is right, for $2\cdot 1-1=1$. For letter $n$ he reads the letter itself, and then he goes off once for $n-1$ and once for $n-2$: $1+(2F_{n-1}-1)+(2F_{n-2}-1)=2(F_{n-1}+F_{n-2})-1=2F_n-1$. For letter $10$ that is $109$, and for letter $30$ it is more than one and a half million.
-:::
-
-## Where the story is not quite true
-
-We have shown that the letters allow at most *one* number for each lamp. That there *is* one, for all the infinitely many $n$ at once, seems plain: one just goes on climbing. But "goes on" is a word from the staircase and not from set theory. In the handbook the proof of this comes in Chapter 11, and until then one may climb without worrying. And a spring that needs exactly $512$ turns, and breaks at the $513$th, would not be sold by any honest clockmaker.
-
-## On the landing
-
-While Oliver was winding, the professor wrote something on the back of a parcel form, and Alice pushed it under the glass of the lowest letter, for the next person who comes up here and thinks that this is forbidden.
-
-::: verse
-| I asked a lamp how much to wind. It told me: "Ask below."
-| I asked the next. It said the same, and so on down the row.
-| The lowest one asked nobody. It told me: "Only one."
-| Then each could tell the lamp above, and so the work was done.
-| A rule may call itself by name and still be good and sound,
-| if every call goes one step down and one step is the ground.
-:::
-
-"Five hundred and ten," counted Oliver up above. "Five hundred and eleven. Five hundred and ..." There was a click, and a match scraped.
-
-On the inside of the last glass there was one more line, in very small letters. *Good for three evenings.* Oliver counted Thursday, Friday, Saturday on his glove, and then he kissed the clockwork.
-
-The light of the tenth lamp fell on the last landing. Behind it there was nothing left but the last few steps and the top. That was how it ought to have been. But the light went as far as the middle of the landing, and there it stopped. It became green, and then blue, and then it was gone.
-
-Something was standing there. It was as wide as the track and as high as it was wide, it had corners like a parcel, and it was quite smooth. Oliver put his hand on it and pulled it back at once.
-
-"Ice," he said. "Who puts something like *that* here?"
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Where the word comes from · A name with itself inside**
-
-In September 1983 Richard Stallman announced that he wanted to write a free operating system. He called it GNU, and that stands for "GNU's Not Unix". If you want to know what the G means, you have to open the name again, and inside there is another G. By the account of the project itself the name was chosen, among other things, because it is a recursive acronym. Unlike Alice's letters, it never gets to the ground. For a name that does no harm. One says it as one syllable, with a hard g.
-
-*Source: GNU Project, Overview of the GNU System, gnu.org.*
-:::
-
-::: card
-**It really happened · Professor Claus from Siam**
-
-In 1883 a new puzzle appeared in France: three pegs, and on one of them eight discs, the largest at the bottom. On the box it said that the game had been brought back from Tonkin by Professor N. Claus of Siam, mandarin of the college of Li-Sou-Stian. One would look for this professor in vain. *Claus* is made of the letters of *Lucas*, and behind the name was the French mathematician Édouard Lucas. The game is called the Tower of Hanoi. With eight discs one needs at least $255$ moves, and the way to do it is a rule that calls itself.
-
-*Source: Paul K. Stockmeyer, The Tower of Hanoi (the box cover); MacTutor History of Mathematics, Édouard Lucas; Cut the Knot, Tower of Hanoi.*
-:::
-
-::: links
-**Next tale:** 7.6, *The Triangle on the Landing*. Oliver has a saw and a plan, and the plan has a hole in it.
-
-**Look back:** 4.7, *The List That Could Not Be Finished*. There a list was allowed to look at itself, and nothing good came of it. Quonna's rule, to take only from what is already there, holds here, too: each letter takes from the one below it.
-
-**A postcard from the station S4** (Big Numbers): *"Dear Alice, for the same thing with sixty-four lamps we can offer you a very sturdy crank. Please order in good time. If one turns once a second, delivery is late by a great deal. Edmund & Sons."*
-
-**In the Math3 Handbook:** F1, section 7.5, proposition `prop:recursion-unique`, definitions `def:sum-notation`, `def:factorial` and `def:fibonacci`, proposition `prop:ind-fib-calls`, and pitfall `pit:ind-bad-recursion`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Leonardo Pisano Fibonacci", MacTutor History of Mathematics Archive.*
