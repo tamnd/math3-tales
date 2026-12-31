@@ -1,46 +1,56 @@
-"""The numbers of D1 2.3: seven alike sweets for three children."""
-from collections import Counter
-from itertools import combinations, product
+"""The numbers of D1 2.3: ways to share sweets that look alike, rows of sweets and matchsticks, and throws of three dice."""
+from itertools import combinations, combinations_with_replacement, product
 from math import comb, factorial
 
-# Oliver asks each sweet to whom it goes, and then he divides by the orders of seven sweets.
-ROADS = list(product('TMS', repeat=7))
-assert len(ROADS) == 3*3*3*3*3*3*3 == 2187 and factorial(7) == 5040 and 2*2187 < 5040
-
-# The children only see how many. These classes are not equally large.
-SHARE = Counter(tuple(r.count(c) for c in 'TMS') for r in ROADS)
-assert SHARE[7, 0, 0] == 1 and SHARE[6, 0, 1] == 7 and SHARE[1, 2, 4] == 7*15 and SHARE[2, 3, 2] == 210
+SWEETS, CHILDREN = 7, 3
 
 
-# Alice: nine places, and two of them are matchsticks.
-def share(sticks):
-    a, b = sticks
-    return a, b-a-1, 8-b
+def shares(k, n):
+    """All lists of n whole numbers from 0 on with the sum k: what each child gets."""
+    if n == 1:
+        return [(k,)]
+    return [(first, *rest) for first in range(k, -1, -1) for rest in shares(k - first, n - 1)]
 
 
-ROWS = {share(s) for s in combinations(range(9), 2)}
-assert ROWS == set(SHARE) and len(ROWS) == 9*8//2 == 36 == comb(9, 2)
-assert share((1, 4)) == (1, 2, 4) and share((4, 5)) == (4, 0, 3) and share((0, 8)) == (0, 7, 0)
-assert 120+36 > 120 and 36*11 == 396 and 396//12 == 33
+def row(share):
+    """The row of sweets (o) and matchsticks (|) that belongs to a share."""
+    return '|'.join('o' * s for s in share)
 
-# Nobody gets nothing: two of the six gaps.
-FAIR = [s for s in ROWS if min(s) > 0]
-assert len(FAIR) == 6*5//2 == 15 == comb(6, 2) and len(ROWS)-len(FAIR) == 21
-assert [sum(s[i] for s in FAIR) for i in range(3)] == [35, 35, 35] and 15*7 == 105
-assert not any(a == b == c for a, b, c in ROWS)
 
-# The puzzles: four children, at least two for each child, and seven different toys.
-assert comb(10, 3) == 120 == sum(sum(p) == 7 for p in product(range(8), repeat=4))
-assert sorted(s for s in ROWS if min(s) > 1) == [(2, 2, 3), (2, 3, 2), (3, 2, 2)]
+def answers(share):
+    """In how many of the lists 'which sweet goes to whom' this share appears."""
+    n = factorial(sum(share))
+    for s in share:
+        n //= factorial(s)
+    return n
 
-# The wishes of the play: the first four can be done, each in one way, and the fifth cannot.
-WISH = [lambda a, b, c: (a, b, c) == (2, 3, 2), lambda a, b, c: b == 7, lambda a, b, c: b == 0 and a == c+1,
-        lambda a, b, c: a == b and c == 1, lambda a, b, c: a == b == c]
-assert [sum(w(*s) for s in ROWS) for w in WISH] == [1, 1, 1, 1, 0]
 
-# Three dice of one colour, and the classes there.
-dice = Counter(tuple(sorted(d)) for d in product(range(6), repeat=3))
-assert len(dice) == 56 == comb(8, 3) and set(dice.values()) == {1, 3, 6} and 216//6 == 36
+ALL = shares(SWEETS, CHILDREN)
+SMALL = shares(2, 3)
+EXAMPLES = [(7, 0, 0), (6, 1, 0), (5, 1, 1), (3, 2, 2)]
+DICE = {kinds: len({p for p in product(range(1, 7), repeat=3) if tuple(sorted(p)) == kinds}) for kinds in combinations_with_replacement(range(1, 7), 3)}
 
-# The experiment: ten walnuts, three bowls. The card: four resonators and seven grains. The postcard: seven brackets of three kinds.
-assert comb(6, 2) == 15 and comb(10, 3) == 120 and 4+2+0+1 == 7 and comb(9, 2) == 36
+if __name__ == '__main__':
+    assert 3 ** 7 == 2187 and factorial(7) == 5040 and .43 < 2187 / 5040 < .44
+    count = {}
+    for who in product(range(3), repeat=7):  # each sweet says who gets it
+        share = tuple(who.count(c) for c in range(3))
+        count[share] = count.get(share, 0) + 1
+    assert set(count) == set(ALL) and len(ALL) == 36 == comb(9, 2) == comb(9, 7) and sum(count.values()) == 2187
+    assert all(answers(s) == n for s, n in count.items())
+    assert [answers(s) for s in EXAMPLES] == [1, 7, 42, 210]
+    assert len({row(s) for s in ALL}) == 36 and all(len(row(s)) == 9 and row(s).count('|') == 2 for s in ALL)
+    assert {row(s) for s in ALL} == {''.join('|' if i in two else 'o' for i in range(9)) for two in combinations(range(9), 2)}
+    assert row((3, 2, 2)) == 'ooo|oo|oo' and row((4, 0, 3)) == 'oooo||ooo' and row((0, 7, 0)) == '|ooooooo|'
+    assert len(SMALL) == 6 == comb(4, 2) and 3 ** 2 == 9
+    assert all(len(shares(k, n)) == comb(n + k - 1, k) == comb(n + k - 1, n - 1) for k in range(8) for n in range(1, 6))
+    assert sum(min(s) >= 1 for s in ALL) == 15 == comb(6, 2)  # one for each child first
+    assert sum(s[0] >= 3 for s in ALL) == 15 == comb(6, 2)  # three for the big child first
+    assert sum(s[2] <= 2 for s in ALL) == 21 == 36 - 15 == 8 + 7 + 6
+    assert all(sum(min(s) >= 1 for s in shares(k, n)) == comb(k - 1, n - 1) for k in range(1, 9) for n in range(1, k + 1))
+    assert len(DICE) == 56 == comb(8, 3) and sum(DICE.values()) == 216 and 216 / 6 == 36
+    assert sorted(set(DICE.values())) == [1, 3, 6] and [list(DICE.values()).count(v) for v in (1, 3, 6)] == [6, 30, 20]
+    assert len(shares(3, 12)) == 364 == comb(14, 3)
+    assert sum(min(s) >= 2 for s in shares(11, 3)) == 21 == comb(7, 2)
+    assert len(shares(6, 4)) == 84 == comb(9, 3) == 9 * 8 * 7 // 6
+    print('ok')

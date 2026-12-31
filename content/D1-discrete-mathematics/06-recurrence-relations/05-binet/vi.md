@@ -1,257 +1,174 @@
 ---
-title: Số nguyên từ một con số lẻ
+title: Số nguyên từ một con số dài đuôi
+form: 2
+quote: "Thưa ngài, chiều dài này sau dấu phẩy còn dài lắm. Tôi xin tính tiền theo từng chữ số."
+by: "Bà thợ cắt đá, trong thư gửi Tòa Thị chính"
 ---
 
-::: sofar
-**Chuyện đã qua.** Tối thứ Năm lối đi đến hiệu giặt đã xong, ba mươi mốt viên đá năm màu và một bậc cửa cũ. Đêm ấy đất sụt. Bây giờ sau hàng giậu là một cái hố, và trong hố là đàn thỏ của ông Edmund. Đá màu mất hết, đá đỏ dài cũng mất hết. Trưa thứ Bảy lối đi phải xong. Bây giờ là sáng thứ Sáu, và chưa ai báo cho ông thư ký tòa thị chính.
+Bà thợ cắt đá đã nhận đủ loại đơn đặt hàng, nhưng chưa thấy đơn nào là một phương trình. Người ta đặt một viên đá dài $x$ mét, còn $x$ là bao nhiêu thì tờ giấy ghi $x^2=x+1$, xin cắt cho thật đúng. Bà đọc đi đọc lại hai lượt. Rồi bà lấy chiếc cưa dài nhất cùng một cái hộp rỗng để đựng vụn đá, và sang Chi nhánh lát đường xem ai là người viết.
+
+Người viết là Oliver. Lá thư cũ của Tòa Thị chính đang nằm trên bàn, hỏi số lối đi dài một trăm mét lát bằng viên ngắn và viên dài thường. Quy tắc là $p_n=p_{n-1}+p_{n-2}$, chẳng cộng thêm gì, nên có thể đoán một lũy thừa rồi đem chia, như với những viên đá sơn màu. Cậu được $x^2=x+1$.
+
+Oliver đã thử hết những số nguyên mà cậu thích. Với số 1 thì vế trái là 1, vế phải là 2. Với số 2 thì vế trái là 4, vế phải là 3. Vậy nghiệm phải nằm ở giữa, và đến đấy thì cậu bí. Cậu bèn viết thư mời người có nghề.
+
+## Hai nghiệm
+
+Nghiệm của phương trình là số làm cho hai vế bằng nhau, còn căn bậc hai của 5 là số có bình phương bằng 5. Nhờ số sau mà tìm được số trước. Bớt $x$ ở cả hai vế thì vế trái là $x^2-x$. Đó gần như là bình phương của $x-\frac12$, tức là $x^2-x+\frac14$. Chỉ thiếu có $\frac14$, nên ta cộng thêm vào cả hai vế:
+
+$$\begin{aligned}x^2-x&=1\\x^2-x+\tfrac14&=1+\tfrac14\\\bigl(x-\tfrac12\bigr)^2&=\tfrac54\end{aligned}$$
+
+Vậy $x-\frac12$ bằng $\frac{\sqrt5}2$ hoặc $-\frac{\sqrt5}2$. Nghiệm lớn gọi là $\varphi$, nghiệm kia gọi là $\psi$. Đó là hai chữ cái Hy Lạp, đọc là phi và psi.
+
+$$\begin{gathered}\varphi=\frac{1+\sqrt5}2=1{,}61803\ldots\\\psi=\frac{1-\sqrt5}2=-0{,}61803\ldots\end{gathered}$$
+
+![Hình 1. Đường cong $x^2$ và đường thẳng $x+1$. Hai đường gặp nhau ở hai chỗ, và chẳng chỗ nào là số nguyên.](figs/01-vi.svg)
+
+Cả hai đều là những con số dài đuôi. Oliver gọi như thế những số mà sau dấu phẩy các chữ số cứ chạy mãi, chẳng bao giờ quay vòng lặp lại. (Căn bậc hai của 5 đúng là một số như thế, chuyện này ở đây ta tạm tin.) Lũy thừa của chúng trông cũng chẳng khá hơn: $1{,}618$, $2{,}618$, $4{,}236$, $6{,}854$, $11{,}090$, số nào cũng mới chỉ viết ba chữ số sau dấu phẩy. Vậy mà phải lấy những dãy như thế trộn thành số lối đi 1, 2, 3, 5, 8. Oliver không tin nổi. Cậu bảo, trộn hai cái đuôi dài vô tận thì chỉ được cái đuôi thứ ba. Xưa nay chưa ai lát nửa lối đi, càng không ai lát lối đi có dấu căn.
+
+Bà thợ cắt đá đặt chiếc hộp xuống đất. Theo bà thì thế nào cũng có vụn.
+
+## Chẳng có gì rơi vào hộp
+
+Bà cắt một viên dài $\varphi$ mét, cố gắng đúng được đến đâu hay đến đó. Sắp cắt đến viên dài $\varphi^2$ mét, tay đã cầm cưa, thì Alice ngăn lại. Viên ấy chẳng cần phải cắt. Chính tờ đơn đã nói thế, bình phương của số này bằng chính số ấy cộng thêm 1:
+
+$$\varphi^2=\varphi+1.$$
+
+Vậy chỉ cần lấy một viên dài $\varphi$ mét và một viên ngắn dài một mét đặt nối nhau là có $\varphi^2$ mét, đúng tuyệt đối, chẳng rơi hạt vụn nào. Lũy thừa tiếp theo thì sao? Nhân với $\varphi$ một lần nữa, và hễ gặp bình phương thì lại đổi:
+
+$$\varphi^3=\varphi^2+\varphi=(\varphi+1)+\varphi=2\varphi+1.$$
+
+Đó là hai viên dài $\varphi$ mét và một viên dài một mét. Cứ thế mà làm tiếp.
+
+![Hình 2. Các lũy thừa của phi, xếp bằng những viên đá nguyên thuộc hai loại: loại dài phi mét và loại dài một mét.](figs/02-vi.svg)
+
+| Lũy thừa | Số viên dài $\varphi$ mét | Số viên dài một mét |
+|---|---:|---:|
+| $\varphi^1$ | 1 | 0 |
+| $\varphi^2$ | 1 | 1 |
+| $\varphi^3$ | 2 | 1 |
+| $\varphi^4$ | 3 | 2 |
+| $\varphi^5$ | 5 | 3 |
+| $\varphi^6$ | 8 | 5 |
+
+Oliver dò ngón tay dọc theo các cột. Các lối đi nằm cả ở đó. Bao nhiêu rắc rối nằm cả trong một viên $\varphi$, và ta chỉ đếm xem cần viên ấy mấy lần.
+
+Về sau cũng phải như thế. Giả sử một lũy thừa cần 8 viên dài $\varphi$ mét và 5 viên dài một mét. Nhân với $\varphi$ thì tám viên trước thành tám cái $\varphi^2$, tức là 8 viên $\varphi$ và 8 viên một mét. Năm viên sau thành 5 viên $\varphi$. Cộng lại được 13 viên $\varphi$ và 8 viên một mét. Vậy số đầu của dòng mới là tổng hai số trên dòng cũ, $8+5$, còn số sau là số đầu của dòng cũ, 8. Cột sau luôn đi chậm hơn cột đầu một dòng.
+
+Cột đầu, 1, 1, 2, 3, 5, 8, là dãy các **số Fibonacci** $F_n$, với $F_0=0$ và $F_1=1$. Đó là dãy số lối đi, thêm một số 1 đứng trước, nên $p_n=F_{n+1}$. Với mọi $n$ từ 1 trở lên, bảng trên nói rằng
+
+$$\varphi^n=F_n\,\varphi+F_{n-1}.$$
+
+::: {.verse}
+**Chiếc hộp đựng vụn**
+
+| Bà mang cưa lớn tới nơi,
+| Đặt thêm chiếc hộp, đợi rơi vụn đầy.
+| Nối hai loại đá thẳng ngay,
+| Viên nào cũng trọn, hộp này rỗng không.
+| Chốt gài vẫn đủ hai vòng,
+| Xách về trịnh trọng như trong có hàng.
 :::
 
-Thứ Sáu là ngày đếm thỏ, nên ông Edmund đếm thỏ. Trong những việc phải làm hôm ấy, đó là việc duy nhất còn làm được.
+## Nghiệm kia giúp một tay
 
-Ông nằm sấp bên mép hố và lấy ngón tay chỉ. Lần này dễ hơn mọi tháng, vì ông nhìn được vào tất cả các phòng. Euclid ngồi cạnh và cũng đếm, nhưng nó không nói nó đếm đến đâu. Rồi ông Edmund ra cái chuồng, nơi có số 55 viết phấn, và viết bên dưới một số mới.
+Tuy vậy, dòng nào cũng còn một chữ $\varphi$, mà chẳng ai lát được $F_n\varphi$ lối đi. Đến đây thì cần nghiệm kia. Bà thợ không cắt được viên dài $\psi$ mét, vì số ấy nhỏ hơn 0. Nhưng tính toán thì vẫn được. Cả bảng trên chỉ dùng đúng một điều, là bình phương của số ấy bằng số ấy cộng 1. Với $\psi$ điều này cũng đúng, nên $\psi$ cũng có đúng bảng ấy, với đúng những số nguyên ấy. Lấy hai dòng của lũy thừa bậc năm:
 
-*89.*
+$$\begin{aligned}\varphi^5&=5\varphi+3\\\psi^5&=5\psi+3\end{aligned}$$
 
-Ông nhìn nó một lúc. "Thêm ba mươi tư đôi," ông nói. "Hôm Chủ nhật cháu đã bảo tôi chúng từ đâu ra."
+Lấy dòng trên trừ dòng dưới. Số 3 mất đi, còn lại $5(\varphi-\psi)$. Mà hiệu của hai nghiệm là $\sqrt5$, vì một nghiệm hơn $\frac12$ đúng nửa $\sqrt5$, nghiệm kia kém $\frac12$ đúng nửa $\sqrt5$. Vậy hiệu của hai lũy thừa bậc năm bằng đúng $5$ lần $\sqrt5$. Ở chỗ thứ $n$ thì bằng $F_n$ lần $\sqrt5$, vì thế
 
-"Vâng ạ," Oliver nói.
+$$F_n=\frac{\varphi^n-\psi^n}{\sqrt5}.$$
 
-"Tôi cứ tưởng cháu nói đùa."
+![Hình 3. Hai dòng của lũy thừa bậc năm. Phần giống nhau mất đi, còn lại một số nguyên lần căn bậc hai của 5. Các ô chỉ để đếm, không cho biết viên đá dài bao nhiêu, vì $\psi$ nhỏ hơn 0.](figs/03-vi.svg)
 
-Vào cửa hiệu, ông kéo tấm rèm che cái kệ dài. Trên kệ có đá xám ngắn, có đá xám dài, và không có gì khác. Đó là những viên cả tuần nay chẳng ai thèm. "Ta lát một lối mới bên cạnh cái hố," ông nói. "Lối trơn thôi. Thế thì con số trong tờ khai vẫn đúng, phải không?"
+Công thức đầy dấu căn mà lại cho số nguyên là vì thế. Hiệu ấy đúng bằng một số nguyên nhân với $\sqrt5$, chia cho $\sqrt5$ thì còn lại số nguyên. Đến đây ta chưa làm tròn lần nào. Nói theo kiểu những viên đá sơn màu thì hai hệ số là $\frac1{\sqrt5}$ và $-\frac1{\sqrt5}$.
 
-Không đúng nữa. Con số trong tờ khai là tính cho đá dài có hai màu.
+## Số mười bảy
 
-Chín giờ, ông thư ký tòa thị chính mang thước kẻ đến. Trước hết ông ra xem cái hố, và ngả mũ chào nó. Rồi ông kẻ một nét ngang qua 2.863.311.531, chậm rãi và rất thẳng. "Một con số tốt," ông nói. "Trưa nay tôi cần số mới. Thứ Sáu tòa thị chính đóng cửa lúc mười hai giờ."
+Số $\psi$ nằm giữa $-1$ và 0, nên các lũy thừa của $\psi$ mỗi lúc một gần 0. Đem chia cho $\sqrt5$ thì lũy thừa đầu tiên được $-0{,}276$, và các lũy thừa sau còn gần 0 hơn nữa. Bỏ chúng đi thì ta lệch khỏi số đúng chưa đến nửa đơn vị, và số nguyên gần nhất chính là số đúng.
 
-Theo sau ông là ông thư ký hàng và bà thư ký cột. Lần này hai người kê hai cái bàn sát nhau, ngồi cạnh nhau, và đang gọt bút. Với đá trơn thì mỗi số là tổng của hai số đứng trước. "Cộng đến ba mươi hai," ông thư ký hàng vui vẻ nói. "Mười một giờ là xong. Rồi cộng lại một lần nữa cho chắc."
+| $n$ | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---:|---:|---:|---:|---:|---:|
+| $\varphi^n:\sqrt5$ | $0{,}724$ | $1{,}171$ | $1{,}894$ | $3{,}065$ | $4{,}960$ | $8{,}025$ |
+| $F_n$ | 1 | 1 | 2 | 3 | 5 | 8 |
 
-"Khoan ạ," Oliver nói. "Không phải cộng đâu. Chỉ cần đoán thôi!"
+![Hình 4. Thương cách số Fibonacci bao xa. Thương lần lượt nằm dưới rồi nằm trên, và không bao giờ ra khỏi dải nửa đơn vị.](figs/04-vi.svg)
 
-## Giữa một và hai
+Oliver làm lành ngay với công thức và muốn tính luôn cho một trăm mét, lấy $1{,}618$ thay cho $\varphi$. Suốt một hồi lâu mọi chuyện đều ổn. Nhưng với $n=17$ cậu được $1596{,}43$, tức là 1596, trong khi quy tắc nói 1597. Cậu đã cắt đuôi sau ba chữ số, và mỗi lần nhân thì sai số nhỏ ấy lại lớn thêm. Với một trăm mét thì phải biết hơn hai mươi chữ số của $\varphi$. Muốn đếm chính xác tuyệt đối thì bà thợ cắt đá có cách hay hơn.
 
-Bây giờ thì cậu đã biết cách. Ta đoán rằng số nào cũng bằng số trước nhân với $r$. Khi ấy quy tắc của đá trơn đòi
+Bà bảo tấm nào dài thì bà cắt ở giữa. Vậy hãy nhìn vào giữa một lối đi mười mét. Hoặc ở đó có mạch, và trước mạch là 5 mét tùy ý, sau mạch là 5 mét tùy ý, được $8\cdot8$ lối. Hoặc có một viên dài nằm vắt qua chỗ giữa, trước viên ấy là 4 mét, sau là 4 mét, được $5\cdot5$ lối. Cộng lại là $64+25=89$, đúng con số của lá thư đầu tiên. Không nhất thiết phải cắt ở giữa. Trên lối đi dài $m+n$ mét, sau $m$ mét cũng hoặc có mạch, hoặc có một viên dài vắt qua. Vậy với hai chiều dài bất kỳ từ hai mét trở lên,
 
-$$r^2 = r + 1.$$
+$$p_{m+n}=p_m\,p_n+p_{m-1}\,p_{n-1}.$$
 
-"Số ấy nhân với chính nó phải bằng nó thêm một," Oliver nói. "Một thì bé quá. Hai thì to quá. Hôm thứ Hai cháu mới nghĩ được đến đấy."
+![Hình 5. Một lối đi mười mét, cắt ở giữa. Hoặc có mạch, hoặc có một viên dài nằm vắt qua.](figs/05-vi.svg)
 
-"Và hôm thứ Hai tôi đã bảo là ở giữa chẳng có gì," ông Edmund nói. Ông ra tận cái kệ để chỉ. Bên trái là đá ngắn, bên phải là đá dài, ở giữa là một tấm ván dày bằng ngón tay. "Đấy là gỗ," ông nói.
+Quy tắc cho họ $p_{10}$ đến $p_{13}$, là 89, 144, 233 và 377. Từ đó họ nhảy.
 
-Oliver vẫn cứ thử.
+| Mét | Cắt thế nào | Số lối |
+|---:|---|---:|
+| 23 | $144\cdot233+89\cdot144$ | 46 368 |
+| 24 | $233\cdot233+144\cdot144$ | 75 025 |
+| 25 | $233\cdot377+144\cdot233$ | 121 393 |
 
-| số ấy | nhân với chính nó | thêm một | |
-| --- | --- | --- | --- |
-| 1,6 | 2,56 | 2,6 | bé quá |
-| 1,7 | 2,89 | 2,7 | to quá |
-| 1,61 | 2,5921 | 2,61 | bé quá |
-| 1,62 | 2,6244 | 2,62 | to quá |
-| 1,618 | 2,617924 | 2,618 | bé quá |
-| 1,619 | 2,621161 | 2,619 | to quá |
+Cắt thêm ba lần nữa là đủ: 49 mét thành 24 và 25, rồi 50 thành 25 và 25, và 100 thành 50 và 50.
 
-"Lúc nào cũng phải thêm một chữ số nữa," cậu nói. "Thế nào chẳng có lúc hết."
+$$\begin{aligned}p_{49}&=p_{24}\,p_{25}+p_{23}\,p_{24}\\&=75\,025\cdot121\,393+46\,368\cdot75\,025\\&=12\,586\,269\,025\\[4pt]p_{50}&=p_{25}\,p_{25}+p_{24}\,p_{24}\\&=121\,393^2+75\,025^2\\&=20\,365\,011\,074\\[4pt]p_{100}&=p_{50}\,p_{50}+p_{49}\,p_{49}\\&=20\,365\,011\,074^2+12\,586\,269\,025^2\\&=573\,147\,844\,013\,817\,084\,101\end{aligned}$$
 
-"Không hết được đâu," Alice nói. Nãy giờ cô vẫn nhìn cột giữa. "Nếu số của anh có ba chữ số sau dấu phẩy thì nhân với chính nó sẽ ra sáu chữ số. Còn thêm một thì vẫn là ba. Nên hai bên không bao giờ bằng nhau. Anh viết bao nhiêu chữ số cũng thế."
+Số cuối cùng có hai mươi mốt chữ số, và chữ số nào cũng đúng. Alice viết vào ô của Tòa Thị chính, cái ô vẫn bé tí như cũ. Chín chữ số cuối phải viết sang mặt sau.
 
-![Hình 1. Giữa một và hai. Lần nào nhìn gần hơn, con số cũng lại nằm giữa hai vạch.](figs/5-between.svg)
+## Con đường đã đi
 
-Chẳng ai thích điều ấy, và ông Edmund là người không thích nhất. "Một con số lẻ," ông nói. "Đá thế thì tôi cắt làm sao. Đến cái giá tôi cũng không ghi được."
+![Hình 6. Từ đơn đặt đá dài $x$ mét đến một số nguyên.](figs/06-vi.svg)
 
-"Mà còn một số thứ hai nữa cơ," Alice nói. "Hôm thứ Hai có hai số mà." Lần này cô sang ngay phía bên kia số không, nơi ông Edmund chẳng bao giờ nhìn. Cô thử −0,6, rồi −0,62, rồi cô dừng lại và đặt mẩu giấy của mình cạnh tờ của Oliver. "−0,618. Nó có đúng những chữ số *của anh*!"
+::: {.verse}
+**Hai con số dài đuôi**
 
-"Chúng đi có đôi đấy," giáo sư Abel nói. Ông vẫn ngồi trên cầu thang với chén trà. "Số nào khớp thì một trừ đi số ấy cũng khớp. Oliver, cháu lấy hai lần con số lẻ của cháu rồi bớt một đi. Nhân cái đó với chính nó thì được gì?"
-
-Oliver viết hết nửa trang, rồi mọi thứ rụng đi, chỉ còn lại số năm.
-
-$$(2r - 1)^2 = 4(r^2 - r) + 1 = 5$$
-
-Vậy $2r - 1$ là một số mà nhân với chính nó thì được năm. Người ta viết nó là $\sqrt 5$, và ở phía bên kia số không có $-\sqrt 5$. Hai con số lẻ là
-
-$$\varphi = \frac{1 + \sqrt 5}{2} = 1{,}6180339\ldots \qquad \psi = \frac{1 - \sqrt 5}{2} = -0{,}6180339\ldots$$
-
-Đó là hai chữ cái Hy Lạp, đọc là *phi* và *psi*. Giáo sư bảo rằng số nào không có chỗ kết thúc thì có quyền được một cái tên ngắn.
-
-## Ông Edmund dọn cho gọn
-
-Bây giờ phải trộn hai dãy. Oliver lấy các lũy thừa của $\varphi$ trừ đi các lũy thừa của $\psi$. Lúc đầu được 0, rồi $\sqrt 5$, và sau đó quy tắc tự lo nốt: lại $\sqrt 5$, rồi hai lần $\sqrt 5$, ba lần, năm lần, tám lần. "Đấy chính là số kiểu lát," cậu nói. "Chỉ có điều số nào cũng dính một cái $\sqrt 5$. Thế thì chia cho nó! Với 32 bước thì lấy lũy thừa thứ 33."
-
-$$\text{số kiểu cho } n \text{ bước} = \frac{\varphi^{\,n+1} - \psi^{\,n+1}}{\sqrt 5}$$
-
-Rồi cậu thấy thêm một điều. "Mà cái phần thứ hai cứ mệt dần. Lần nào cũng nhân với 0,618, lúc trên số không, lúc dưới số không. Nó luôn bé hơn một nửa. Bỏ nó đi cũng được! Chỉ lấy phần thứ nhất, rồi lấy số nguyên gần nhất."
-
-Cậu thử với một bước, hai bước, ba, bốn: 1,17, rồi 1,89, rồi 3,07, rồi 4,96. Các số nguyên gần nhất là 1, 2, 3, 5.
-
-"Số nguyên gần nhất," ông Edmund nói. Ông chỉ chờ có mấy chữ ấy. Ông cầm phấn và viết lên cái bảng trên quầy, to và ngay ngắn: *1,618*. "Đấy. Có chỗ kết thúc rồi. Còn $\sqrt 5$ thì ta lấy 2,236, tức là hai lần nó bớt một, thế là êm đẹp cả." Với mười bước ông được 89. Đúng, và cũng đúng số thỏ. Vậy là ông tính luôn 32 bước, hết mười một tờ giấy gói hàng, và được 3.522.243.
-
-Lúc ấy là mười giờ rưỡi. Ông thư ký tòa thị chính đã chấm bút vào mực.
-
-"Cháu lấy thêm hai chữ số," Oliver nói từ đầu quầy bên kia. "1,61803. Và cháu được 3.524.304."
-
-Bạn nghĩ một chút rồi hãy đọc tiếp. Với mười bước thì 1,618 là đủ tốt. Vì sao với ba mươi hai bước lại không đủ?
-
-"Nó bé hơn một tí tẹo," Alice nói. "Rồi mình nhân với nó, thế là lại bé hơn một tí tẹo nữa. Ba mươi ba lần. Mà trong lúc ấy các số đã to ra rồi. Một tí của một số to thì không còn là một tí."
-
-Oliver thử 1,618034, số này thì hơi *to* quá. Nó cho cậu 3.524.579. Bây giờ trên quầy có ba con số, và số nào trông cũng rất tự tin.
-
-"Thế tôi được tin những chữ số nào?" ông thư ký tòa thị chính hỏi, và ông lại lau bút.
-
-## Hai cột
-
-"Đừng viết nó là bao nhiêu," Alice nói.
-
-Mọi người nhìn cô.
-
-"Cháu nói $\sqrt 5$ ấy ạ. Lúc nào mọi người cũng viết nó *bằng* bao nhiêu, mà có bao giờ bằng hẳn đâu. Hãy viết nó *làm* được gì! Nhân nó với chính nó thì được năm. Mình chỉ biết về nó có thế, và điều ấy đúng hoàn toàn." Cô lấy một tờ giấy sạch và kẻ một đường ở giữa. "Bên này là các số trơn. Bên này là các số có dính $\sqrt 5$. Và không bao giờ để lẫn."
-
-"Hai cột," bà thư ký cột nói. Bà đặt miếng bánh mì xuống.
-
-Họ viết theo số nửa, vì $\varphi$ gồm một nửa và một nửa của $\sqrt 5$. Vậy $\varphi$ là 1 bên trái và 1 bên phải. Khi nhân thêm một lần với $\varphi$, có lúc hai số lẻ gặp nhau và thành số năm, mà số năm thì trơn, nên nó dọn sang bên trái. Ông thư ký hàng lo bên trái, bà thư ký cột lo bên phải, và cách làm như sau. Số trơn mới là một nửa của *trơn cộng năm lần lẻ*. Số lẻ mới là một nửa của *trơn cộng lẻ*.
-
-| lũy thừa của $\varphi$ | số nửa trơn | số nửa lẻ |
-| --- | --- | --- |
-| 1 | 1 | 1 |
-| 2 | 3 | 1 |
-| 3 | 4 | 2 |
-| 4 | 7 | 3 |
-| 5 | 11 | 5 |
-| 6 | 18 | 8 |
-| 7 | 29 | 13 |
-
-![Hình 2. Mười một giờ sáng thứ Sáu. Lần này hai người thư ký ngồi cạnh nhau.](figs/5-columns.svg)
-
-"Thỏ đấy," ông Edmund nói, tay chỉ cột bên phải. "Chúng làm gì ở trong này?"
-
-"Còn số kia, số $\psi$?" ông thư ký hàng hỏi.
-
-"Vẫn tờ giấy này thôi ạ," Alice nói chậm rãi, "chỉ có dấu trừ trước mỗi số lẻ. Vậy lấy tờ này trừ tờ kia thì cả cột trơn biến mất. Còn cột lẻ thì có hai lần. Hai lần một nửa, tức là một. Rồi chia cho $\sqrt 5$, thế là nó hết lẻ!"
-
-$$\frac{29 + 13\sqrt 5}{2} - \frac{29 - 13\sqrt 5}{2} = 13\sqrt 5$$
-
-Hai cái bàn kê sát nhau im phăng phắc. Không con số lẻ nào bị cắt cụt, và cũng chẳng còn số lẻ nào thừa ra. Chúng chỉ có mặt để đưa các số nguyên sang bờ bên kia.
-
-"Nhưng thế thì ta lại đang cộng," ông thư ký hàng nói. Ông nói không phải để trách ai. "Ba mươi ba dòng. Mà đã mười một giờ mười."
-
-Lần này người bật dậy là Oliver. "Không cần cả ba mươi ba! Bác có lũy thừa thứ 2 rồi. Nhân dòng ấy với chính nó thì được thứ 4. Nhân tiếp với chính nó thì được thứ 8!" Họ làm thử. Ở cột phải chỉ cần lấy trơn nhân lẻ. Ở cột trái thì lấy trơn nhân với chính nó rồi bớt hai, còn vì sao thì câu đố thứ hai biết.
-
-| lũy thừa của $\varphi$ | số nửa trơn | số nửa lẻ |
-| --- | --- | --- |
-| 2 | 3 | 1 |
-| 4 | 7 | 3 |
-| 8 | 47 | 21 |
-| 16 | 2.207 | 987 |
-| 32 | 4.870.847 | 2.178.309 |
-
-Sau đó chỉ còn một bước đơn để đến số 33, một nửa của trơn cộng lẻ:
-
-$$\frac{4.870.847 + 2.178.309}{2} = 3.524.578.$$
-
-Năm dòng rưỡi. Rồi hai người thư ký vẫn cộng nốt tất cả các dòng kia, vì họ đã mong từ sáng, và ra đúng số ấy. Mười hai giờ kém bốn phút, ông thư ký tòa thị chính viết 3.524.578 vào tờ khai rồi chạy. Chưa ai từng thấy ông chạy.
-
-Ông Edmund xóa số 1,618 trên bảng. Nếu cứ theo nó thì ông đã phải bảo 2.335 người rằng lối đi của họ không tồn tại. Rồi ông lấy cưa, và cưa một khe trong tấm ván trên kệ, giữa đá ngắn và đá dài. Cái khe rộng bằng ngón tay, bên trong không có gì, và phía trên có ghim một mẩu giấy.
-
-::: verse
-| Một thì bé quá,
-| hai thì to rồi.
-| Ở giữa có số
-| đuôi dài lôi thôi.
-| Nhân nó với nó,
-| chỉ thêm một thôi.
-
-*Đây là lời xin lỗi của ông Edmund gửi con số lẻ. Ông bảo ông không bán nó, nhưng nó cứ ở lại đấy cũng được.*
+| Dài đuôi hai số chung lời:
+| "Thêm cho một nữa là tôi bình phương."
+| Viết ra hai bảng tỏ tường,
+| Trừ cho nhau, hết vấn vương phần thừa.
+| Căn năm chia nốt là vừa,
+| Hiện ra số lối, như xưa vẫn nguyên.
 :::
+
+Bà thợ cắt đá xách chiếc hộp rỗng về nhà. Oliver thì để ý thấy, ở mấy dòng cuối họ gần như chỉ đem một số nhân với chính số ấy. Làm thế nhanh thật. Nếu có một quy tắc chỉ làm mỗi việc đó, số mới nào cũng là số cũ nhân với chính mình, thì sẽ ra sao?
 
 ## Bí mật toán học
 
-Số $\varphi$ gọi là **tỉ lệ vàng**. Phương trình $r^2 = r + 1$ có hai nghiệm khác nhau, nên mẹo hôm thứ Hai dùng được, và cách trộn hai dãy cho ta **công thức Binet**. Nếu đếm như trong handbook, với $F_0 = 0$ và $F_1 = 1$, thì
+> Phương trình $x^2=x+1$ có hai nghiệm là $\varphi=\frac{1+\sqrt5}2$, gọi là **tỉ số vàng**, và $\psi=\frac{1-\sqrt5}2$. Với các **số Fibonacci** $F_0=0$, $F_1=1$, $F_n=F_{n-1}+F_{n-2}$ và với mọi $n\ge1$,
+>
+> $$\begin{gathered}\varphi^n=F_n\,\varphi+F_{n-1},\qquad\psi^n=F_n\,\psi+F_{n-1}\\F_n=\frac{\varphi^n-\psi^n}{\sqrt5}\end{gathered}$$
+>
+> Dòng cuối là **công thức Binet**. $F_n$ là số nguyên gần $\varphi^n:\sqrt5$ nhất. Số lối đi dài $n$ mét là $p_n=F_{n+1}$.
 
-$$F_n = \frac{\varphi^n - \psi^n}{\sqrt 5}.$$
+Số có các chữ số sau dấu phẩy kéo dài mãi mà không lặp lại theo vòng gọi là **số vô tỉ**. Ba dấu chấm sau $1{,}61803$ thay cho cái đuôi ấy. Ở dòng công thức đầu, $F_n$ và $F_{n-1}$ là số nguyên. Mọi phần không nguyên đều nằm trong $\varphi$ và $\psi$.
 
-Lối đi $n$ bước có $F_{n+1}$ kiểu lát. Nhìn công thức thì tưởng không bao giờ ra được số nguyên, thế mà lần nào cũng ra. Đó là vì $\varphi^n$ và $\psi^n$ chỉ khác nhau ở dấu của $\sqrt 5$, nên mọi phần trơn triệt tiêu nhau.
+## Sổ tay của Alice
 
-Vì $\psi$ nằm giữa −1 và 0 nên các lũy thừa của nó nhỏ dần. Vậy $F_n$ là số nguyên **gần nhất** với $\varphi^n/\sqrt 5$. Cũng vì thế, thương của hai số cạnh nhau, $F_{n+1}/F_n$, tiến ngày càng gần $\varphi$.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Đổi bình phương | $\varphi^2$ là một viên $\varphi$ và một viên 1 mét | Giữ cho lũy thừa cao vẫn gọn |
+| Hai nghiệm chung một quy tắc | Hai dòng cùng có số 5 và số 3 | Trừ đi thì phần nguyên mất |
+| Công thức Binet | Chiếc hộp đựng vụn vẫn rỗng | Thấy dãy lớn lên thế nào |
+| Nghiệm nhỏ | $1596{,}43$ và số 1597 | Số nguyên gần nhất là đúng, nếu $\varphi$ đủ chính xác |
+| Cắt ở giữa | Có mạch, hoặc có viên vắt qua | Nhảy xa mà chỉ dùng số nguyên |
 
-Tất cả đều đúng hoàn toàn, nhưng chỉ khi $\varphi$ là $\varphi$ đúng. Ai cắt cụt nó thì phải biết đáp số có bao nhiêu chữ số, và cần nhiều hơn thế vài chữ số. Với 32 bước, ông Edmund cần đến tám chữ số sau dấu phẩy.
+## Thử nghĩ xem
 
-Cách nhảy của hai người thư ký có một người họ hàng không dính căn, gọi là **nhân đôi nhanh**:
+1. Dãy 1, 3, 4, 7, 11, 18 có cùng quy tắc nhưng khác các số đầu. Dãy ấy cần bao nhiêu phần $\varphi^n$ và bao nhiêu phần $\psi^n$? Gợi ý: hãy tính $\varphi+\psi$ và $\varphi^2+\psi^2$.
+2. Chia mỗi số lối đi cho số đứng trước: $\frac32,\frac53,\frac85,\frac{13}8$. Các thương ấy tiến lại gần số nào, và vì sao chúng lần lượt nằm dưới rồi nằm trên số ấy?
+3. Vì sao công thức $p_{m+n}=p_mp_n+p_{m-1}p_{n-1}$ không đếm lối nào hai lần, và vì sao không bỏ sót lối nào?
 
-$$F_{2k} = F_k\,(2F_{k+1} - F_k), \qquad F_{2k+1} = F_k^2 + F_{k+1}^2.$$
-
-Nhờ nó, máy tính chỉ cần mười lần nhảy là đến $F_{1000}$.
-
-::: {.play #enough-digits}
-![](figs/play-still.svg)
-
-**Bao nhiêu chữ số thì đủ?** Hãy chọn lối đi dài mấy bước, và cho ông Edmund giữ mấy chữ số sau dấu phẩy. Rồi xem số nguyên của ông lệch bao nhiêu so với số đúng. Với 32 bước thì ít nhất cần mấy chữ số? *Trên giấy: lấy 1,6 thay cho* $\varphi$ *và 2,2 thay cho* $\sqrt 5$*. Đến mấy bước thì số nguyên gần nhất vẫn còn đúng?*
+::: {.answers}
+**Lời giải.** 1. Trong $\varphi+\psi$, hai dấu căn triệt tiêu nhau, và tổng bằng 1. Vì $\varphi^2=\varphi+1$ và $\psi^2=\psi+1$, tổng hai bình phương là $1+2=3$. Vậy cả hai hệ số đều bằng 1, và dãy là $\varphi^n+\psi^n$. Đó là các số Lucas. 2. Chúng tiến lại gần $\varphi$. Khi $n$ lớn thì lũy thừa của $\psi$ hầu như không đáng kể, số lối gần bằng $\varphi^{n+1}:\sqrt5$, nên đi từ chỗ này sang chỗ kế tiếp là gần như nhân với $\varphi$. Vì $\psi$ âm nên lũy thừa của $\psi$ lúc cộng vào, lúc trừ đi. Vậy các thương là $1{,}5$, rồi $1{,}667$, rồi $1{,}6$, rồi $1{,}625$. 3. Sau $m$ mét thì hoặc có mạch, hoặc không có, chẳng bao giờ được cả hai, nên không lối nào thuộc cả hai nhóm. Nếu không có mạch thì viên đá nằm ở chỗ ấy phải là viên dài, mỗi bên một mét. Vậy trước viên ấy còn $m-1$ mét, sau viên ấy còn $n-1$ mét, và lối nào cũng thuộc một trong hai nhóm.
 :::
 
-## Câu đố
+## Ghi chú lịch sử
 
-1. Ai biết $\varphi^2 = \varphi + 1$ thì chẳng bao giờ phải nhân. Hãy viết $\varphi^3$, $\varphi^4$ và $\varphi^5$ thành vài lần $\varphi$ cộng một số nguyên. Bạn gặp những số nào?
-2. Trong bảng thứ nhất của hai người thư ký, lấy số trơn nhân với chính nó, rồi trừ đi năm lần số lẻ nhân với chính nó. Làm cho bốn dòng đầu. Bạn thấy gì? Và vì sao từ đó suy ra *trơn nhân với chính nó rồi bớt hai* khi nhảy từ một lũy thừa chẵn?
-3. Chia mỗi số kiểu lát cho số đứng trước: $\frac21$, $\frac32$, $\frac53$, $\frac85$, $\frac{13}8$. Số nào lớn hơn $\varphi$, số nào bé hơn? Rồi tiếp tục thế nào?
+**Công thức của ai?** Công thức mang tên Jacques Binet, người viết ra năm 1843. Nhưng ông không phải người đầu tiên. Abraham de Moivre đã tìm ra từ lâu trước đó, vào năm 1718. Vậy là công thức phải đợi 125 năm mới có tên. Cũng trong năm 1843, Binet được bầu vào Viện Hàn lâm Khoa học Paris, và đến năm 1856 thì ông làm chủ tịch viện.
 
-::: answers
-**1.** $\varphi^3 = 2\varphi + 1$, $\varphi^4 = 3\varphi + 2$, $\varphi^5 = 5\varphi + 3$. Lại là thỏ, ở cả hai chỗ. **2.** −4, 4, −4, 4. Với lũy thừa chẵn thì luôn là 4, nên năm lần bình phương số lẻ bằng bình phương số trơn bớt 4. Khi nhân dòng ấy với chính nó, bên trái được một nửa của *bình phương số trơn cộng năm lần bình phương số lẻ*. Đó là một nửa của *hai lần bình phương số trơn, bớt 4*. **3.** Chúng thay phiên nhau: lớn hơn, bé hơn, lớn hơn, bé hơn, lớn hơn. Thương lệch khỏi $\varphi$ một lũy thừa của $\psi$ chia cho một số kiểu lát, mà lũy thừa của $\psi$ thì mỗi lần lại đổi dấu. $\frac{144}{89}$ bé hơn, nhưng chưa lệch đến 0,0001.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Jacques Philippe Marie Binet", MacTutor History of Mathematics.*
 
-## Chỗ câu chuyện nói chưa thật
+**Đếm hoa hướng dương.** Trên mặt bông hướng dương, các hạt xếp thành những vòng xoắn, có vòng xoắn sang trái, có vòng xoắn sang phải. Người ta hay nói số vòng xoắn lúc nào cũng là số Fibonacci. Năm 2016 có một bài báo kể về một cuộc thí nghiệm với những người tình nguyện, họ đã góp lại 657 bông hướng dương. Trong 768 lần đếm đủ rõ ràng, có 565 lần ra số Fibonacci, tức là khoảng ba phần tư. Có 49 lần nữa thiếu đúng một vòng, và 17 lần thừa đúng một vòng.
 
-Không ai nhân ba mươi hai lần với 1,618 trên giấy gói hàng trong một giờ mà không sai chỗ nào. Ông Edmund bảo ông làm được. Con số của ông đúng là con số mà máy cũng tính ra.
-
-Còn với 32 bước thì đi qua căn bậc hai là đi đường vòng. Ba mươi mốt phép cộng còn đỡ mệt hơn ngần ấy lời bàn. Chỉ khi lối đi thật dài thì nhảy mới có lợi.
-
-## Trên bến tàu
-
-Chiều thứ Sáu, họ đã có con số, và họ có đá. Ông Edmund đặt viên đá xám đầu tiên lên cỏ bên cạnh cái hố, rất nhẹ tay.
-
-"Là tôi thì tôi không làm thế đâu, con ạ," có người nói.
-
-Đó là bà Brennisk, người trông coi các cây cầu, mặc áo mưa, cái búa giắt ở thắt lưng. Người gác đêm đã thì thào kể cho bà nghe về một tiếng động như tiếng ghế bành. Bà nhìn cái hố không lâu. Bà quỳ xuống cạnh viên đá và lấy đốt ngón tay gõ xuống đất, như người ta gõ cửa.
-
-*Cốc.*
-
-Nghe đúng như gõ cửa. Rồi từ bên dưới có ai gõ lại.
-
-"Chúng giậm chân sau đấy ạ," Oliver nói. "Khi chúng lo."
-
-Bà Brennisk bò thêm mấy bước, gõ ở bên kia cái hố, gõ cạnh hàng giậu, gõ sát chân tường. Chỗ nào nghe cũng thế. "Dưới này toàn là phòng khách," bà nói. "Không đỡ nổi một viên đá nào đâu. Bên này không, bên kia cũng không. Muốn lát đá thì phải đuổi thỏ đi."
-
-Ông Edmund nhìn xuống. Con thỏ con lại đang ngồi trước cửa phòng mình.
-
-"Không," ông nói.
-
-![Hình 3. Bên cạnh cái hố. Bà Brennisk gõ, và có ai đó trả lời.](figs/5-knock.svg)
-
-Không ai nhắc gì đến con số trong tờ khai. Lúc ấy là ba giờ mười lăm, và trưa thứ Bảy bà Lommisk sẽ đứng ở đầu ngõ với cái giỏ của bà. Bà Brennisk đã đứng dậy. Bà không nhìn xuống đất nữa. Bà nhìn con ngõ, rồi nhìn bậc cửa cũ ở đầu bên kia, và nheo một mắt lại.
-
-"Ba mươi hai bước," bà nói. "Tôi từng bắc những cái dài hơn, mà bên dưới là nước."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có người đã nhầm · Những việc tỉ lệ vàng không làm**
-
-Nhiều cuốn sách viết rằng Đại Kim tự tháp chứa tỉ lệ vàng, vì các tư tế Ai Cập đã kể với Herodotus như thế. Năm 1992 George Markowsky mở sách ra tra. Herodotus không hề viết vậy. Câu chuyện bắt nguồn từ một cuốn sách của John Taylor in năm 1859. Có người lại vẽ một hình chữ nhật vàng quanh đền Parthenon, và nhiều phần của ngôi đền thò ra ngoài. Ai đo hai chiều dài với sai số một phần trăm thì được thương có sai số chừng hai phần trăm, và nhờ thế tìm thấy tỉ lệ vàng ở khắp nơi. Cái tên cũng không cổ: "goldener Schnitt" (lát cắt vàng) có lẽ được in lần đầu năm 1835, trong sách của Martin Ohm.
-
-*Nguồn: George Markowsky, "Misconceptions about the Golden Ratio", The College Mathematics Journal 23 (1992).*
-:::
-
-::: card
-**Chuyện xảy ra thế nào? · 657 bông hướng dương**
-
-Hạt hướng dương xếp thành các đường xoắn, có đường xoắn sang trái, có đường xoắn sang phải. Đếm các đường ấy, người ta hay gặp 34, 55 hoặc 89. Hay gặp đến mức nào? Alan Turing từng suy nghĩ về những hình như thế. Kỷ niệm một trăm năm ngày sinh của ông, năm 2012, Bảo tàng Khoa học và Công nghiệp ở Manchester mời mọi người trồng hướng dương rồi đếm. Họ có dữ liệu của 657 bông. Phần đáng tin nhất gồm 768 lần đếm đường xoắn, trong đó 565 lần, tức 74 phần trăm, ra những số trên cửa chuồng thỏ. Các lần khác thì không, và nhờ có ghi cả chúng mà danh sách mới có ích. Có những lần lệch một, và thiếu một thì hay gặp hơn thừa một.
-
-*Nguồn: Jonathan Swinton, Erinma Ochu và The MSI Turing's Sunflower Consortium, "Novel Fibonacci and non-Fibonacci structure in the sunflower", Royal Society Open Science 3 (2016).*
-:::
-
-::: links
-**Truyện sau:** 6.6, *Quy tắc chạy mất dạng*, khi bà Brennisk mang đến một cái dầm và một cái cưa, và đoán kiểu gì cũng không khớp nữa.
-
-**Quay lại:** 6.2, *Đoán một lũy thừa*, nơi hai người thư ký còn ngồi quay lưng vào nhau. Và 6.1, *Viên cuối dài một hay dài hai*, nơi những con số trên cửa chuồng chỉ là câu đố với một mình ông Edmund.
-
-**Bưu thiếp từ ga S11** (Biểu thức và phương trình): *"Oliver thân mến, có một vị khách mang trả một con số vì nó không có chỗ kết thúc. Chúng tôi cho nó một chữ cái. Giờ thì phong bì nào nó cũng vừa. Edmund & Sons, chi nhánh Chữ Cái."*
-
-**Trong Math3 Handbook:** D1, mục 6.5, định nghĩa `def:golden-ratio` và định lý `thm:binet`, với các mệnh đề `prop:rec-fib-nearest`, `prop:rec-fib-ratio` và `prop:rec-doubling`. Cách nhảy của hai người thư ký là thuật toán `alg:fast-doubling`.
-:::
+*Nguồn: J. Swinton, E. Ochu và nhiều người khác, "Novel Fibonacci and non-Fibonacci structure in the sunflower", Royal Society Open Science 3 (2016).*

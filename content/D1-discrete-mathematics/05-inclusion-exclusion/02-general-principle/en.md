@@ -1,244 +1,211 @@
 ---
 title: Take Away, Give Back, Take Away
+form: 2
+quote: "I had fewer sound letters than none at all, and I did not know which shelf to put them on."
+by: "The night sorter, about the second line of a sum"
 ---
 
-::: sofar
-**The story so far.** The night watch has put a hundred and sixty letters into envelopes in the dark, and nobody knows which letter is where. No envelope may be opened before the *Report of a Misfortune* is complete. On Sunday 140 letters were damaged: wet, torn, or walked on by pigeons. That number stands in the report in ink. In the evening twenty letters were still clean, and a chick sat on top of them and discovered its beak.
+In the second line of the sum there were minus one hundred and one sound letters. The night sorter read the number twice and took off his cap. In thirty years he had lost three letters and a glove, but never more than he had.
+
+It had begun with the stamps. The head office wished to have the letters without a stamp among the damaged ones, and the list of these had $36$ letters on it. The letters themselves had been delivered long ago, but now there were four lists: wet, torn, paw prints and no stamp. Everybody in the room knew what to do with two lists and with three. You start with all the $175$ letters, and you take the lists away:
+
+$$175-(102+88+50+36)=175-276=-101$$
+
+"That will pass," said Alice. "We've taken some of them away twice, and three times. Now we give back."
+
+They compared the four lists two at a time, which makes six pairs, and then three at a time, which makes four groups.
+
+| On two lists | Letters | On three lists | Letters |
+|---|---:|---|---:|
+| Wet, torn | 60 | Wet, torn, paw prints | 20 |
+| Wet, paw prints | 32 | Wet, torn, no stamp | 18 |
+| Wet, no stamp | 25 | Wet, paw prints, no stamp | 12 |
+| Torn, paw prints | 28 | Torn, paw prints, no stamp | 10 |
+| Torn, no stamp | 23 | | |
+| Paw prints, no stamp | 16 | | |
+| Together | 184 | Together | 60 |
+
+They gave back the pairs, and $-101+184=83$. That was too many again, for a letter on three lists had now been given back too often. So they took away the $60$ on three lists, and at last they gave back the $8$ letters that stood on all four.
+
+![Figure 1. The string above the stove is full again. This time the lists hang on it, one for every group of faults, each with its sign below.](figs/01-en.svg)
+
+## Sixteen lists
+
+A list with a heading such as "wet, no stamp" holds every letter that is wet and has no stamp. It does not say that the letter has no other fault. A letter that is wet and torn and has no stamp stands on it too. The list asks for certain faults and says nothing about the others.
+
+The first list has no heading. It asks for nothing, and so every one of the $175$ letters stands on it. Here is the whole string:
+
+| The heading has | Lists | Letters on them, added up | Sign | The sum so far |
+|---|---:|---|---:|---:|
+| No fault | 1 | $175$ | $+$ | 175 |
+| One fault | 4 | $102+88+50+36=276$ | $-$ | −101 |
+| Two faults | 6 | $60+32+25+28+23+16=184$ | $+$ | 83 |
+| Three faults | 4 | $20+18+12+10=60$ | $-$ | 23 |
+| Four faults | 1 | $8$ | $+$ | 31 |
+
+The last line says that $31$ letters are sound. But the table is a restless thing. It says $175$, then less than nothing, then $83$, then $23$, and then it stops, and we are asked to believe the number on which it stopped.
+
+![Figure 2. The sum swings to and fro. After the last list it stands at 31.](figs/02-en.svg)
+
+It worked for two lists and for three, but that does not prove it for four. Perhaps with four lists some unlucky letter is counted twice, and another one not at all, and the two mistakes cover each other. What would you do to be sure?
+
+## One letter goes along the string
+
+Alice stopped looking at the crowd and asked one of them.
+
+She chose letter $71$. It was wet, it had paw prints on it, and it had lost its stamp, but it was not torn. Let us write $A$ for wet, $B$ for torn, $C$ for paw prints and $D$ for no stamp. On how many of the sixteen lists does letter $71$ stand?
+
+It stands on each list that asks only for faults which it has. On the lists with $B$ in the heading it is missing. So it stands on the list without a heading, on $A$, $C$ and $D$, on $AC$, $AD$ and $CD$, and on $ACD$. These are eight lists, and their signs are
+
+$$1-3+3-1=0$$
+
+Letter $71$ comes into the sum four times with a plus and goes out four times with a minus. When all is done, it has not been counted. And so it should be, because we are counting the sound letters, and letter $71$ is anything but sound.
+
+![Figure 3. The sixteen lists. Letter 71 has the faults A, C and D, and it stands on eight of them, four with a plus and four with a minus.](figs/03-en.svg)
+
+What happens to letters with another number of faults? A letter with two faults stands on $1$ list without a heading, on $2$ with one fault and on $1$ with both. A letter with four faults stands on all sixteen. The numbers of lists are the rows of Pascal's triangle from Chapter 3, because a heading with two faults out of four is a choice of two things out of four.
+
+| Faults of the letter | Lists on which it stands | With their signs | Together |
+|---:|---:|---|---:|
+| 0 | 1 | $1$ | 1 |
+| 1 | 2 | $1-1$ | 0 |
+| 2 | 4 | $1-2+1$ | 0 |
+| 3 | 8 | $1-3+3-1$ | 0 |
+| 4 | 16 | $1-4+6-4+1$ | 0 |
+
+Always $0$, except in the first line. With four lists a letter has $0$, $1$, $2$, $3$ or $4$ faults, so every letter belongs to one of these lines, and for four lists the table is a proof. But the head office is quite capable of thinking of a fifth fault, and of a sixth. We should like to know why the plus and the minus are always equal.
+
+## The dance
+
+The night sorter took letter $71$'s eight lists down from the string and laid them on the table. He liked things to lie in pairs. He put the list without a heading beside $A$, and $C$ beside $AC$, and $D$ beside $AD$, and $CD$ beside $ACD$. Nothing was left over.
+
+![Figure 4. The eight lists of letter 71, two by two. The partners differ only by the fault A, so one has a plus and the other a minus.](figs/04-en.svg)
+
+In each pair the second heading is the first one with "wet" added. So if one has an even number of faults, the other has an odd number, and their signs are opposite. In the sum each pair gives $1-1=0$.
+
+Now for the real question: does this work for every damaged letter? Take a letter with any number of faults, but at least one, and pick one of its faults. We call it the dancing fault. Each list on which the letter stands either asks for the dancing fault or it does not. If it does not, add the dancing fault to the heading. The letter has that fault, so it stands on the new list too. If the list does ask for it, strike it out, and the letter still stands on the list, because now less is asked. So every list has a partner, and it is the partner of its partner, and no list is left without one. All pairs give $0$, and the letter is counted $0$ times in the end, whether it has one fault or fifty.
+
+And a letter without a fault? Oliver tried it with letter $12$, which was not on any of the four lists. He could not begin. There was no fault to dance with. Letter $12$ stands only on the list without a heading, on which Euclid had been asleep for the last hour, and that list has a plus. So a sound letter is counted once.
+
+Each damaged letter counts $0$ times and each sound letter counts once, so the sum is the number of sound letters, and there are $31$ of them.
+
+::: {.verse}
+**The Dance on the String**
+
+| The lists were dancing, two by two,
+|     Along the drying line.
+| "I carry one fault more than you,"
+|     Said one. "Your hand in mine!
+|
+| I am a minus, you a plus,
+|     So turn with me, and bow!
+| Whoever adds the two of us
+|     Gets nothing anyhow."
+|
+| One little letter, clean and dry,
+|     Had not a fault to show.
+| The music played, the pairs went by,
+|     And still it did not go.
+|
+| The pairs went out, as candles do,
+|     And in the morning sun
+| The clean ones stood there, all in view,
+|     And each of them was one.
 :::
 
-A beak is a great discovery if one is three days old. One can put it into things. One can pull it out again, and then there is a hole in the thing that was not there before, and it is one's own hole.
+## The rule and its price
 
-By Monday morning the chick had made thirty-six of them. It was fair about it. It had not only taken the clean letters, it had taken the wet ones and the torn ones too, and always the corner with the stamp. Now it slept in Postmaster Gurrisk's cap.
+A group of faults is a set, and we call it $J$. The number of faults in it is $\lvert J\rvert$. Let $A_J$ be the set of all things that have at least the faults in $J$. If $J$ is the empty set, written $\varnothing$, nothing is asked, and $A_\varnothing$ holds everything. Then the number of things without any fault is
 
-"The report," said Gurrisk. He held it far away from himself. "A hundred and forty. In ink."
+$$\sum_J(-1)^{\lvert J\rvert}\,\lvert A_J\rvert$$
 
-"How many of the clean ones did it get?" asked Alice.
+The sign $\sum$ says "add up", here over all groups $J$ of faults. The factor $(-1)^{\lvert J\rvert}$ is the plus or minus: it is $1$ when $\lvert J\rvert$ is even and $-1$ when it is odd. Take $J=\{A,B\}$, wet and torn. Here $\lvert J\rvert=2$, so the sign is plus. The set $A_J$ holds the $60$ letters that are wet and torn, whatever else is wrong with them, and so this term is $+60$. For $J=\{A,B,C\}$ the term is $-20$.
 
-They looked. It was four.
+Usually we put the lists with equally many faults together and write $S_1$ for the sum of all lists with one fault, $S_2$ for those with two, and so on. With $N$ things in all:
 
-"Then it's quick," said Oliver. "Four new letters are damaged. I pin four slips." He pinned them. "A hundred and forty-four. The other thirty-two had a slip already, and one is enough." He took the good pen, made the 0 into a 4, and it hardly showed. He had fifty slips before and forty-six now, and it was not yet nine. Oliver thought that this was how all Mondays should be.
+$$\text{none}=N-S_1+S_2-S_3+S_4-\cdots$$
 
-Professor Abel turned the report round and put his finger on the second question. *What are the damages? Show that they lead to the number in question 1.*
+This is the **principle of inclusion and exclusion**. In 5.1 we counted the damaged letters, and here we count the sound ones. It is the same rule, because the damaged ones are the rest. If we take the whole sum away from $175$, the $175$ in it goes out, and every other sign turns round:
 
-"Now there are four damages," he said. "What do they lead to?"
+$$175-(175-276+184-60+8)=276-184+60-8=144$$
 
-## Fifteen lists
+So $S_1-S_2+S_3-S_4$ is the number of damaged letters.
 
-The town hall had sent help, and the help came up the stairs with its own chairs. It was the row clerk, who is broad, and the column clerk, who is tall. They have shared a desk for eleven years, and in all that time they have agreed on one thing, and that was a total.
+The rule answers one question, "how many have none", and with it "how many have at least one". It is easy to ask it something else by mistake. Oliver took the first two sums, $276-184=92$, and announced that $92$ letters had exactly one fault. But a letter with two faults is in $276$ twice and in $184$ once, so it is still there in the $92$. Somebody had to go through the lists letter by letter. There were $56$ letters that stood on exactly one of them, $52$ on two, $28$ on three and $8$ on four.
 
-"Damages are lists," said the row clerk.
+![Figure 5. The same 175 letters by the number of their faults. "None", "at least one" and "exactly one" are three questions.](figs/05-en.svg)
 
-"Lists hang on a wall," said the column clerk.
+The rule also has its price. Each fault can stand in a heading or not, so with every new fault the number of lists doubles. Four faults need $16$ lists, five need $32$, and ten need $1024$.
 
-By eleven o'clock they hung. First there were four, one for each damage. Then there were six, one for each pair of damages, because a letter can be wet and torn, or wet and pecked, and so on. Then came four for the threes, and at the end one single sheet for the letters that had everything. That was four and six and four and one. There were fifteen lists, and on each of them stood how many letters it held.
+## When the lists are equally long
 
-| damages | lists | together |
-| --- | --- | --- |
-| one | wet 102 · torn 88 · feet 50 · pecked 36 | **276** |
-| two | wet, torn 60 · wet, feet 32 · torn, feet 28 · wet, pecked 25 · torn, pecked 23 · feet, pecked 16 | **184** |
-| three | wet, torn, feet 20 · wet, torn, pecked 18 · wet, feet, pecked 12 · torn, feet, pecked 10 | **60** |
-| four | all of them 8 | **8** |
+Sometimes nobody has to write a list at all. The parcels in the sorting room have numbers with five digits, from $00000$ to $99999$. The night sorter once wondered how many of them have a $1$, a $2$ and a $3$ somewhere.
 
-"I know how it goes," said Oliver. "We did it yesterday. A slip for each list with one damage. One off for each pair. One back for each three. Then every letter has exactly one."
+Three questions help with every problem of this kind. What are all the things? Here they are the $100{,}000$ numbers. What are the faults that we want to avoid? This is the place to be careful: the fault is that a digit is missing. No $1$ is one fault, no $2$ is another, and no $3$ is the third. And can we count the things that have certain faults? Without a $1$, each of the five places can hold any of $9$ digits, so there are $9^5=59{,}049$ numbers. It is the same without a $2$ or without a $3$. Without two of the digits there are $8^5=32{,}768$, and without all three there are $7^5=16{,}807$. So $S_1$ is three equal numbers and $S_2$ is three equal numbers:
 
-The row clerk wrote. "Two hundred and seventy-six," he said. "Less a hundred and eighty-four is ninety-two. And sixty is a hundred and fifty-two."
+$$\begin{aligned}&100{,}000-3\cdot59{,}049+3\cdot32{,}768-16{,}807\\&=100{,}000-177{,}147+98{,}304-16{,}807=4350\end{aligned}$$
 
-"A hundred and forty-four," said Alice.
+Let us try it with three digits, where we know the answer. A number with three digits that has a $1$, a $2$ and a $3$ has nothing else, so there are only $123$, $132$, $213$, $231$, $312$ and $321$. And the rule says $1000-3\cdot729+3\cdot512-343=6$.
 
-"A hundred and fifty-two," said the row clerk, and he turned the sheet so that she could see it.
+![Figure 6. Numbers with three digits. The bars are the four parts of the sum, and six numbers are left. A number without a 1 and without a 2 is in the second bar twice, so this bar can be longer than the first.](figs/06-en.svg)
 
-"And sixteen are clean," said the column clerk. "That makes a hundred and sixty-eight letters. There are only a hundred and sixty here." She looked at the floor, under the table and at Oliver. "Eight letters are missing."
+## The road so far
 
-So they looked for eight letters. They moved the shelf. They moved the bags of corn. The row clerk lay on his stomach and put his arm into a gap behind the wall as far as the shoulder, and there he found a spoon. After three quarters of an hour the pigeon post was cleaner than it had been in years, and it had a spoon more and not one letter.
+![Figure 7. The road to the reason. The sum is about the crowd, and the reason is about one letter.](figs/07-en.svg)
 
-## The eight
+It had grown late. The clock over the door, which had been swinging all evening without anybody praising it for that, cleared its throat:
 
-Alice had not looked for anything. She sat on the floor with one letter on her knees. It was yesterday's worst letter, the one that was wet and torn and walked on, and during the night it had become worse still.
+::: {.verse}
+**The Clock over the Door**
 
-"It isn't that eight are missing," she said. "This one has two slips."
+| "Too many first, and then too few,"
+| Remarked the clock, "as clocks will do.
+| I swing, and when my swing is done
+| I ask the letters, one by one.
+| Whoever has a fault to show
+| Goes in and out, goes to and fro,
+| And in the end it comes to nought.
+| The sound ones count once, as they ought."
+:::
 
-She had gone from list to list with it. It was on all four lists of the first row, so it got four. It was on all six lists of the pairs, so it lost six. "Now it has two less than nothing," said Alice. "Then it's on all four lists of the threes, and it gets four back. And four less six and four is two." She turned the letter over. "How many have everything?"
-
-They all looked at the last sheet on the wall. It said 8.
-
-"Yesterday the threes were the last," said Oliver slowly. "So there I gave back and it was right. But now something comes after the threes. I've given them too much, and I must take it away again."
-
-"One hundred and fifty-two less eight," said the column clerk. She said it to the row clerk, very quietly, and it was the total. "A hundred and forty-four."
-
-![Figure 1. The fifteen lists on the wall. From the first and the third row a letter gets a slip for each list. For the second and the fourth row it loses one. The drop means wet, the ragged paper torn, the foot walked on, and the beak pecked.](figs/2-wall.svg)
-
-"One moment," said Gurrisk. In his cap something had moved. "What happens if it finds out what else it can do?"
-
-They all looked at the chick. It had woken up and was thinking.
-
-A fifth damage, then. Take a letter that has all five. On how many lists does it stand, and what is left of its slips if you go on in the same way, give, take, give, take, give?
-
-## Who may begin
-
-They worked it out in two ways, and one of them was loud.
-
-The two clerks wanted to see it done. For slips they took corn out of the pigeons' bag, one grain for each slip, so that nobody had to write. The pigeons moved closer.
-
-"I'll give," said the row clerk. "For the lists with one damage and for those with three. You take, for the lists with two and for the one with four. But I begin."
-
-"I'll begin," said the column clerk. "I have less to do, and then it's done."
-
-"You can't take a grain from a letter that hasn't got one!"
-
-"I'll write it down. Then the letter owes me one."
-
-And she began. When she had been round once, no letter had a grain, and all together they owed her a hundred and ninety-two. The letter on Alice's knees alone had seven debts. Gurrisk could not look at it. Then the row clerk went round with the bag. He gave and gave, first two hundred and seventy-six, then sixty, and the debts were paid one after the other. At the end he stood there with empty hands, and he had been so sure that he would be proved right.
-
-They counted. On every damaged letter lay one grain. The clean ones had none and owed nothing. After that one could not count again, because the pigeons had been waiting for the end.
-
-"It comes to the same," said the column clerk.
-
-"Yes," said the row clerk. It was the second time in eleven years.
-
-![Figure 2. The letter with all four damages. The row clerk gives it eight slips, the column clerk takes seven. In which order does not matter.](figs/2-clerks.svg)
-
-Alice did the other way, on paper, and nobody heard it. She did not take all the letters. She took one, and gave it first one damage, then two, and so on, and she wrote down how many lists there were in each row.
-
-| damages | give, take, give, take, give | left |
-| --- | --- | --- |
-| 1 | 1 | 1 |
-| 2 | 2 − 1 | 1 |
-| 3 | 3 − 3 + 1 | 1 |
-| 4 | 4 − 6 + 4 − 1 | 1 |
-| 5 | 5 − 10 + 10 − 5 + 1 | 1 |
-
-"With five damages it's thirty-one lists," she said, "and sixteen give and fifteen take. There's always one left. But I don't see why. I can't make a table until everything there is can go wrong."
-
-## The cup without a saucer
-
-At noon there was tea for everybody. Gurrisk owned six cups and five saucers, for the sixth one was the bath of the pigeons. Afterwards Oliver washed up, as always. He put them on the board, cup and saucer, cup and saucer, and at the end there stood a cup alone.
-
-"One cup more than saucers," said Oliver. He had not counted them. He did not even know how many there were, because Edmund had come up too and had drunk from somewhere. He looked at the cup, and then he looked at the wall. The water ran down his sleeve.
-
-"Give me the worst letter," he said.
-
-He stood in front of the fifteen lists with it, and he put a finger on a sheet in the first row. "*Torn*," he read. "He gives you a slip for that." He put a finger of the other hand on a sheet in the second row. "*Torn, and wet as well*. She takes one for that. These two are cup and saucer. Together they do nothing."
-
-"*Feet*," said Alice, and she was beside him already. "And *feet and wet*."
-
-"*Torn and pecked*. She takes. And *torn and pecked and wet*, he gives. It doesn't matter what is on the sheet! If it doesn't say *wet*, I write *wet* on it, and I've got its partner. And if it does say *wet*, I cross it out, and I'm back again. One is always one longer than the other. So one of them gives and the other takes."
-
-He had wet hands and took the sheets off the wall, two and two, and put them on top of each other on the table. There were seven pairs. The paper did not get better by it. One sheet still hung there.
-
-"*Wet*," read Alice. "If you cross that out..."
-
-"...then nothing is on it," said Oliver, "and we have no list for nothing. It's the cup." He was so pleased that he put the letter into the sink, which made no difference to it any more. "One slip stays. It stays with five damages, and with a hundred. And if a letter isn't wet, then I take *torn* and do it with *torn*. It only needs one damage to do it with."
-
-"And if it has none?" asked the row clerk.
-
-"Then it's on no list. And nobody gives it anything, and nobody takes anything."
-
-![Figure 3. Seven pairs of lists. In each pair the drop for "wet" is missing on one sheet, one gives and the other takes. The sheet "wet" alone has no partner.](figs/2-pairs.svg)
-
-"That," said Professor Abel, "is the principle of inclusion and exclusion. One takes in, one shuts out, one takes in." He dried the cup without a saucer and put it into his coat by mistake.
-
-Under the second question of the report they wrote:
-
-$$276 - 184 + 60 - 8 = 144$$
-
-The two clerks signed, one on the left and one on the right. Each of them thought that theirs was the better side.
+The fourth report went off. By the night after, the letters of the next post had dried, but in the damp the glue of their envelopes had given up. The night sorter had ten letters on one side of the table and ten empty envelopes on the other when the lamp went out. He put every letter into an envelope all the same. What are the chances that not one of them is right?
 
 ## The mathematical secret
 
-You have $n$ finite sets $A_1, \dots, A_n$, one for each damage. For each choice of some of them, let the list hold the things that lie in all the chosen sets. Add up the sizes of the lists with one set, take away those with two, add those with three, and so on. This gives the size of the union:
+> There are $N$ things, and each of them may have some of $n$ faults. For a group $J$ of faults, $A_J$ is the set of the things that have **at least** the faults in $J$, and $A_\varnothing$ is the set of all things.
+>
+> **Principle of inclusion and exclusion:** the number of things without any fault is $\displaystyle\sum_J(-1)^{\lvert J\rvert}\,\lvert A_J\rvert$, with one term for each of the $2^n$ groups $J$.
+>
+> **The same, sorted:** let $S_j$ be the sum of all $\lvert A_J\rvert$ with $\lvert J\rvert=j$. Then $\text{none}=N-S_1+S_2-S_3+\cdots+(-1)^nS_n$.
+>
+> **At least one fault:** $N-\text{none}=S_1-S_2+S_3-\cdots$.
+>
+> **Why:** for a thing with at least one fault, the groups $J$ that count it go in pairs with opposite signs. A thing without a fault is counted only by $J=\varnothing$.
 
-$$\begin{aligned} \lvert A_1 \cup \dots \cup A_n \rvert ={}& \sum_i \lvert A_i \rvert - \sum_{i<j} \lvert A_i \cap A_j \rvert \\ & + \sum_{i<j<k} \lvert A_i \cap A_j \cap A_k \rvert - \dots \end{aligned}$$
+How to read the signs: $\varnothing$ is the empty set, a group with nothing in it. The number $\lvert J\rvert$ says how many faults are in the group, and $(-1)^{\lvert J\rvert}$ is $1$ for an even number and $-1$ for an odd number.
 
-The last sign is a plus if $n$ is odd and a minus if $n$ is even.
+## Alice's notebook
 
-**Why.** Ask one thing that lies in at least one set, and call one of its sets $W$. Each of its lists either has $W$ in it or not. Put $W$ in, or take it out: so the lists go together in pairs, and in each pair one is counted with plus and one with minus. Only the list $W$ alone has no partner, because without $W$ it would be empty. So each thing is counted exactly $1$ time.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| A list asks and does not forbid | Letter 71 on eight of sixteen lists | Know what $A_J$ means |
+| Ask one letter | A finger that goes along the string | Prove a sum about a crowd |
+| The dancing fault | Lists in pairs, plus and minus | See why every damaged letter gives 0 |
+| The list without a heading | Euclid asleep on it | See why every sound letter gives 1 |
+| Three questions | Numbers without a 1, a 2 or a 3 | Start any problem of this kind |
 
-If the thing lies in $m$ sets, then this says $m - \binom{m}{2} + \binom{m}{3} - \dots = 1$. It is the line from Chapter 3 in which the signs change and everything goes away, except for the $1$ at the front, which nobody has a list for.
+## Think about it
 
-Often one wants the things that lie in none of the sets. Then you take the union away from everything: on the floor these were $160 - 144 = 16$.
+1. Letter $30$ is torn and has no stamp, and nothing else is wrong with it. On which lists does it stand? Put them into pairs with "torn" as the dancing fault.
+2. How many numbers with four digits, from $0000$ to $9999$, have a $1$, a $2$ and a $3$?
+3. In the proof we picked one fault of the letter. Would it matter if we picked another one?
 
-::: verse
-| I give for one, you take for two,
-| I give for three, you take for four.
-| When all the fifteen lists are through,
-| each has one slip, and none has more.
-|
-| Each list without the word of *wet*
-| has got a twin with *wet* put in.
-| They meet, and nothing's left, and yet
-| the list of *wet* has got no twin.
-
-*The two clerks said it on the stairs, in turn. The second half is by Oliver, and he means a letter that is wet.*
+::: {.answers}
+**Answers.** 1. On four lists: the one without a heading, $B$, $D$ and $BD$. The pairs are the list without a heading with $B$, and $D$ with $BD$. Two have a plus and two have a minus. 2. The rule gives $10^4-3\cdot9^4+3\cdot8^4-7^4=10{,}000-19{,}683+12{,}288-2401=204$. 3. No. The partners would be different, but every list would still have exactly one, with the opposite sign. We only need one fault that the letter really has. If we picked a fault that it does not have, the partner would be a list on which the letter does not stand.
 :::
 
-::: {.play #cup-and-saucer}
-![](figs/play-still.svg)
+## History notes
 
-**Two lists that go together.** A letter has three damages and is on seven lists. Tap two sheets that differ in exactly one damage. One gives a slip, the other takes one, and so both can go. How far do you get? In the second round the letter has four damages and is on fifteen lists. In the third one you say beforehand which sheet is to be left. *On paper: write the fifteen lists on slips and lay them in pairs.*
-:::
+**An officer and his brackets.** Daniel da Silva was an officer of the Portuguese navy, and he taught navigation and astronomy to future officers. Then he fell ill, and most of his mathematics was done in the years when he could no longer teach. His work on the theory of numbers was printed in Lisbon in 1854, with a note that he had been too ill to finish the last two chapters. It was largely ignored, because the mathematicians of Portugal were so cut off from the others. In it he writes $S_a$ for the part of a set $S$ that has the property $a$. For the part that has none of the properties $a$, $b$, $c$ he writes $S(1-a)(1-b)(1-c)$. If you multiply the brackets out, you get eight terms with the signs of our lists.
 
-## Puzzles
-
-1. The chick learns a sixth thing. How many lists hang on the wall now, and how many of them give?
-2. How many of the numbers from 1 to 210 can be divided by none of the numbers 2, 3, 5 and 7?
-3. The row clerk has lost the sheet with the letters that have everything. The other fourteen lists still hang there, and he knows that 16 of 160 letters are clean. Can he write the lost sheet again without looking at one letter?
-
-::: answers
-**1.** 63 lists, for each of the six things is on a list or not, and the empty list does not hang there. 32 of them give and 31 take. **2.** 48. By 2, 3, 5 and 7 you can divide 105, 70, 42 and 30 numbers. For the six pairs it is 35, 21, 15, 14, 10 and 6, for the threes 7, 5, 3 and 2, and for all four it is the number 210 alone. So $247 - 101 + 17 - 1 = 162$ can be divided by at least one, and $210 - 162 = 48$. **3.** Yes. 144 letters are damaged, and $276 - 184 + 60 = 152$. So the lost sheet must say 8.
-:::
-
-## Where the story is not quite true
-
-A pigeon chick cannot peck when it is three days old. It is blind at first and is fed by its parents. The chick in the City of Bridges is early in all things.
-
-And the wall would soon be too small. With ten damages there are 1,023 lists, and for each one somebody has to count. The rule is exact, but it is a lot of work. It becomes good when all lists of one row have the same length. Then one needs only one number for each row. Tomorrow that is just what will happen, and this is lucky, for tomorrow there are a hundred and sixty damages.
-
-## On the landing
-
-There were six plates, because the clerks had stayed.
-
-"The first two questions are done," said Oliver. "Then there's only the third. And I know that one by heart: one letter is right. At least one. I bet a week of washing-up."
-
-"You always wash up," said Alice.
-
-"That's why it's a good bet."
-
-On the signal tower on the other side of the harbour, Fendrisk was taking in the flags. It is quiet over the water in the evening, and one hears every word. The officer of the flags let the rope go, thought for a moment and pulled up two flags again. Alice knew the book of signals by now.
-
-"*Against it*," she read. "Fendrisk says that not one is right. Surely not one."
-
-They could hear steps on the ninety-one stairs then, or rather they could not hear them, and from this they knew who it was. The night watch was going up. He had a cushion under his arm. "For the chick," he whispered. "Letters are hard to sleep on." He stopped at the door. "They're doing sums up there, I hear. It's about my envelopes, isn't it?"
-
-"Tomorrow," said Professor Abel.
-
-"I'm looking forward to it," whispered the night watch.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Somebody was wrong · The thief in the letter box**
-
-In the spring of 1884 a Mr Lockett of Shewbridge Hall in Cheshire was waiting for a letter with a cheque for ten pounds. He found the letter in his box at the gate, but it was damaged, and the cheque was gone. He rode to Nantwich at once and reported the robbery at the post office and to the police. When he was back he looked into the box more closely. A pair of tomtits lived in it. The cheque lay twenty yards away on the road. In the spring before, a pair had raised its young in the same box, though letters were dropped into it every day.
-
-*Source: James Wilson Hyde, "The Royal Mail: Its Curiosities and Romance", third edition, 1889, chapter XVII.*
-:::
-
-::: card
-**Who was it? · Abraham de Moivre**
-
-He was born in France, was locked up there because of his faith, and went to London. There he gave lessons from house to house. When he got to know Newton's *Principia*, he bought a copy, cut it up, and read a few pages at a time on the way from one pupil to the next. In his own book about chance there is a problem that would please the night watch: letters of the alphabet are "taken promiscuously as it happens", and one asks how probable it is that some stand in their right places and others do not. People tell that in old age he slept fifteen minutes longer each night, and worked out from this the day of his death.
-
-*Source: J. J. O'Connor and E. F. Robertson, "Abraham de Moivre", MacTutor History of Mathematics Archive, University of St Andrews.*
-:::
-
-::: links
-**Next tale:** 5.3, *Not One Is Right*, where somebody hears a number through a door that was not meant for him.
-
-**Look back:** 5.1, *Wet or Torn or Both*. There three rings of rope were enough. Four round rings cannot be laid so that every part is there, and so the lists had to go on the wall.
-
-**A postcard from the station F2** (Logic): *"Dear Oliver, our house rule says: who is not in the list of those who are not in the list may come in. Since Tuesday two people have been standing at the door and pairing off their nots. Edmund & Sons, Branch for Signs."*
-
-**In the Math3 Handbook:** D1, section 5.2, the theorem `thm:inclusion-exclusion`, the corollary `cor:ie-symmetric`, the example `ex:ie-digits` and the pitfall `pit:ie-none-or-some`.
-:::
+*Source: MacTutor History of Mathematics, "Daniel Augusto da Silva"; S. O. Marques, "Um método de Daniel Augusto da Silva", 2012.*

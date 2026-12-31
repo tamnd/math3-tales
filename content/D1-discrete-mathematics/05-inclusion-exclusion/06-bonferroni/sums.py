@@ -1,53 +1,53 @@
-"""The numbers of D1 5.6: 161 pieces, seven walnuts, and three digits that are right."""
-from fractions import Fraction as F
-from itertools import permutations
-from math import comb, factorial
+"""The numbers of 5.6: a thousand letters, five faults, and what the unfinished sum is worth."""
+from fractions import Fraction
+from itertools import accumulate
+from math import comb, factorial, prod
 
-# the running sum for a hundred and sixty letters
-pieces = [F((-1)**k, factorial(k)) for k in range(161)]
-runs, s = [], F(0)
-for p in pieces:
-    s += p
-    runs.append(s)
-true = runs[-1]
-assert len(pieces) == 161 and len(str(factorial(160))) == 285
-assert [f'{float(r):.4f}'.rstrip('0').rstrip('.') for r in runs[:8]] == ['1', '0', '0.5', '0.3333', '0.375', '0.3667', '0.3681', '0.3679']
-assert runs[6] == F(265, 720) and runs[7] == F(1854, 5040)
-assert all((r > true) == (k % 2 == 0) for k, r in enumerate(runs[:-1]))
-assert round(float(runs[5]), 3) == 0.367 and {round(float(r), 3) for r in runs[6:]} == {0.368}
-assert all(runs[7] <= r <= runs[6] for r in runs[6:]) and len(runs[8:]) == 153
-assert runs[6]-runs[7] == F(1, 5040)
-# the bound is the same for a full count of small numbers of letters
-for n in range(1, 8):
-    none = sum(all(p[i] != i for i in range(n)) for p in permutations(range(n)))
-    r = [sum(F((-1)**j, factorial(j)) for j in range(t+1))*factorial(n) for t in range(n+1)]
-    assert r[-1] == none and all((v >= none) if t % 2 == 0 else (v <= none) for t, v in enumerate(r))
+BY_NUMBER = [610, 240, 100, 35, 12, 3]  # letters with 0, 1, 2, 3, 4, 5 faults
+S = [sum(n * comb(m, j) for m, n in enumerate(BY_NUMBER)) for j in range(1, 6)]
+PARTIAL = list(accumulate((-1) ** j * v for j, v in enumerate(S)))
+DAMAGED = sum(BY_NUMBER[1:])
 
-# what one way with m right letters adds to the running sum
-def plate(m): return [sum((-1)**j*comb(m, j) for j in range(t+1)) for t in range(m+1)]
-assert plate(5) == [1, -4, 6, -4, 1, 0] and [comb(5, j) for j in range(6)] == [1, 5, 10, 10, 5, 1]
-assert plate(3) == [1, -2, 1, 0] and plate(1) == [1, 0] and plate(6) == [1, -5, 10, -10, 5, -1, 0]
-assert all(plate(m)[t] == (-1)**t*comb(m-1, t) for m in range(1, 12) for t in range(m+1))
-assert max(map(abs, plate(5))) == 6
 
-# Monday and the square at night
-assert [276, 276-184, 276-184+60, 276-184+60-8] == [276, 92, 152, 144]
-assert [360, 360-372, 360-372+120, 360-372+120-12] == [360, -12, 108, 96] and 372 > 360
+def counted(m, t):
+    """How often a letter with m faults is counted after t steps."""
+    return sum((-1) ** (j + 1) * comb(m, j) for j in range(1, t + 1))
 
-# the water: thirty buckets, two on each walk
-assert 30/2 == 15
 
-# puzzles
-def S(j):
-    from itertools import combinations
-    from math import prod
-    return sum(1000//prod(c) for c in combinations((2, 3, 5, 7), j))
-assert [S(j) for j in range(5)] == [1000, 1175, 478, 79, 4]
-r = [sum((-1)**j*S(j) for j in range(t+1)) for t in range(5)]
-assert r == [1000, -175, 303, 224, 228] and sum(all(m % p for p in (2, 3, 5, 7)) for m in range(1, 1001)) == 228
-assert [f'{float(v):.4f}' for v in runs[6:9]] == ['0.3681', '0.3679', '0.3679'] and all(f'{float(v):.4f}' == '0.3679' for v in runs[7:])
-# the two bridges that do not touch the Market
-assert 7-5 == 2
-# the steps of the endless staircase: 1/2 + 1/4 + ... after ten
-assert 1-sum(F(1, 2**k) for k in range(1, 11)) == F(1, 1024)
-print('ok')
+def unlucky(n, m, steps):
+    """The sums after each step if n letters have m faults each."""
+    return [n * counted(m, t) for t in range(1, steps + 1)]
+
+
+if __name__ == '__main__':
+    assert sum(BY_NUMBER) == 1000 and DAMAGED == 390
+    assert S == [608, 307, 113, 27, 3] and PARTIAL == [608, 301, 414, 387, 390]
+    assert [comb(5, j) for j in range(1, 6)] == [5, 10, 10, 5, 1] and 5 + 10 + 10 == 25 and 25 + 5 + 1 == 31
+    # the clock: one question a minute from half past five
+    assert 30 + 5 == 35 and 35 + 10 == 45 and 45 + 10 == 55 and 30 + 31 == 61
+    # one letter: too often or too seldom by a number of the row above, and the side is known
+    for m in range(1, 30):
+        for t in range(1, 30):
+            assert counted(m, t) - 1 == (-1) ** (t + 1) * comb(m - 1, t)
+    table = [[counted(m, t) for t in range(1, 6)] for m in range(1, 6)]
+    assert table == [[1, 1, 1, 1, 1], [2, 1, 1, 1, 1], [3, 0, 1, 1, 1], [4, -2, 2, 1, 1], [5, -5, 5, 0, 1]]
+    assert [comb(4, j) for j in range(5)] == [1, 4, 6, 4, 1] and [comb(3, j) for j in range(4)] == [1, 3, 3, 1]
+    assert [1, 1 - 4, 1 - 4 + 6, 1 - 4 + 6 - 4, 1 - 4 + 6 - 4 + 1] == [1, -3, 3, -1, 0]
+    # the errors, from the letters themselves
+    assert [p - DAMAGED for p in PARTIAL] == [218, -89, 24, -3, 0]
+    assert [sum(n * comb(m - 1, t) for m, n in enumerate(BY_NUMBER) if m) for t in range(1, 6)] == [218, 89, 24, 3, 0]
+    assert 12 * 1 + 3 * 4 == 24 and 35 * 1 + 12 * 3 + 3 * 6 == 89
+    assert 500 >= 414 > 400 and 301 > 300 and 500 - 390 == 110 and 600 < 608 < 700 and 414 - 27 == 387
+    assert sum(BY_NUMBER[4:]) == 15 and comb(3, 2) == 3 == 1 - counted(4, 2) and [counted(4, t) - 1 for t in range(1, 5)] == [3, -3, 1, 0]
+    # ten letters with five faults each: nearer is not promised
+    assert unlucky(10, 5, 5) == [50, -50, 50, 0, 10]
+    # the share of 5.3, first with two and three parts, then with four and five
+    share = [sum(Fraction((-1) ** j, factorial(j)) for j in range(t + 1)) for t in range(7)]
+    assert share[2] == Fraction(1, 2) and share[3] == Fraction(1, 3) and share[4] == Fraction(3, 8) and share[5] == Fraction(11, 30)
+    assert float(share[4]) == .375 and f'{float(share[5]):.4f}' == '0.3667'
+    # twenty-three birthdays
+    same = 1 - prod(Fraction(365 - i, 365) for i in range(23))
+    assert comb(23, 2) == 253 and f'{253 / 365:.2f}' == '0.69' and f'{float(same):.2f}' == '0.51'
+    # the second question
+    assert 100 - 45 + 8 == 63
+    print('ok')

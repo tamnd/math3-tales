@@ -78,16 +78,16 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 1.3 | Three Coats and Four Hats | Ba áo khoác, bốn mũ | How many ways to dress for the rain? Oliver adds, and Alice hangs them in a rectangle |
 | 1.4 | In or Out, for Each Nail | Vào hay ra, hỏi từng cái đinh | Each nail of the box is asked one question. Ten nails give 1024 handfuls, with the empty one |
 | 1.5 | Count the Rows, Count the Columns | Đếm theo hàng, đếm theo cột | Two clerks count the same table in two directions, and if they do not agree, one of them is asleep |
-| 1.6 | Nine People and an Odd Number of Hands | Chín người và số bàn tay lẻ | Nine guests each say that they have shaken three hands. Brennisk knows without asking that somebody is wrong |
+| 1.6 | Nine People and an Odd Number of Hands | Chín người, hai mươi bảy bàn tay | Nine guests each say that they have shaken three hands. Brennisk knows without asking that somebody is wrong |
 
 ### Chapter 2: The Office of Flags | Phòng cờ hiệu
 
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
 | 2.1 | Red over Blue Is Not Blue over Red | Đỏ trên xanh khác xanh trên đỏ | Three flags on a mast out of six in the drawer, and the order says who is coming |
-| 2.2 | The Crew Has No Order | Thủy thủ đoàn không có thứ tự | Four rowers out of ten. Whoever counts them in order has counted each crew twenty-four times |
+| 2.2 | The Crew Has No Order | Đội chèo không kể thứ tự | Four rowers out of ten. Whoever counts them in order has counted each crew twenty-four times |
 | 2.3 | Sweets, and Matchsticks between Them | Kẹo và những que diêm ngăn giữa | Seven sweets for three children, and two matchsticks tell the whole story |
-| 2.4 | The Flag Word with Double Letters | Lá cờ có chữ lặp lại | Four flags of one kind and four of another. If they change places, nobody on the shore sees it |
+| 2.4 | The Flag Word with Double Letters | Tên thuyền có chữ lặp lại | Four flags of one kind and four of another. If they change places, nobody on the shore sees it |
 | 2.5 | Where Does a Round Table Begin? | Bàn tròn bắt đầu từ đâu? | They all move one chair on, and it is the same dinner |
 | 2.6 | Twelve Drawers | Mười hai ngăn kéo | Are the balls alike, are the boxes alike, may one stay empty? The officer has a drawer for each case, and some are still empty |
 
@@ -132,7 +132,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 6.2 | Guess a Power | Đoán một lũy thừa | They try if a power fits the rule. Two of them do, and a mixture of the two hits the first two paths |
 | 6.3 | When Both Guesses Are the Same | Khi hai lần đoán trùng nhau | Oliver's trick needs two answers and finds only one. The second one was hidden beside it |
 | 6.4 | One Extra Stone Each Day | Mỗi ngày thêm một viên | Something is added at each step. One answer that fits, and then all the answers of the rule without the extra |
-| 6.5 | Whole Numbers out of a Crooked One | Số nguyên từ một con số lẻ | A formula full of the root of five, and out come 1, 1, 2, 3, 5 without a fraction |
+| 6.5 | Whole Numbers out of a Crooked One | Số nguyên từ một con số dài đuôi | A formula full of the root of five, and out come 1, 1, 2, 3, 5 without a fraction |
 | 6.6 | The Rule That Runs Away | Quy tắc chạy mất dạng | Squaring at each step. A few of these rules become tame with a new name for the numbers. For most there is no trick, and the paver is allowed to say so |
 
 ### Chapter 7: The Endless Washing Line | Dây phơi không có đầu cuối
