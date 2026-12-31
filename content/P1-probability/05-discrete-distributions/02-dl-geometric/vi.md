@@ -111,7 +111,7 @@ Chiều ngược lại cũng đúng. Giả sử một quãng đợi đếm bằn
 
 ## Còn lần thứ hai?
 
-Oliver lại nghĩ xa hơn. Làm vua một lần thì có thể là ăn may. Bao lâu thì được lần thứ hai? Với chén trà, giả sử lần thứ hai rơi vào sáng thứ tư. Khi đó ô cuối phải có vương miện, và trong ba ô trước nó có đúng một ô nữa. Có ba dải như vậy, mỗi dải có xác suất $(\frac13)^2(\frac23)^2$, cộng lại là $\frac4{27}$. Nói chung, ô cuối đã định sẵn, còn $r-1$ lần thành công kia tự chọn chỗ trong $n-1$ ô đầu. Đó là **phân phối nhị thức âm**. Nó trả lời câu hỏi: lần thành công thứ $r$ đến vào lúc nào?
+Oliver lại nghĩ xa hơn. Làm vua một lần thì có thể là ăn may. Bao lâu thì được lần thứ hai? Với chén trà, giả sử lần thứ hai rơi vào sáng thứ tư. Khi đó ô cuối phải có vương miện, và trong ba ô trước nó có đúng một ô nữa. Có ba dải như vậy, mỗi dải có xác suất $(\frac13)^2(\frac23)^2$, cộng lại là $\frac4{27}$. Nói chung, ô cuối đã định sẵn, còn $r-1$ lần thành công kia tự chọn chỗ trong $n-1$ ô đầu. Đó là **phân phối nhị thức âm**. Phân phối này trả lời câu hỏi: lần thành công thứ $r$ đến vào lúc nào?
 
 ![Hình 7. Vương miện thứ hai đến vào sáng thứ tư. Ô cuối chắc chắn có vương miện, còn chiếc đầu tiên có ba chỗ để chọn.](figs/07-vi.svg)
 

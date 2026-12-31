@@ -7,7 +7,7 @@ by: "The woman who sweeps the lot house"
 
 Once a year the clerk of the urn takes an evening off, and then somebody has to stay with the crown. This time she gave the key to Alice. "The rice is in the cupboard," she said, "the letters are in the basket, and nobody knows why there is a die in the umbrella stand." At nine the gong sounded, all the doors of the town closed, and whoever was in the lot house had to stay there until the morning.
 
-So they had a long night, a table and a lamp. This page tells you what they did, and you can do it too. The numbers of "one evening" come from a computer with a fixed start. Yours will be different, and that is the point.
+So Alice and Oliver had a long night, a table and a lamp. This page tells you what they did, and you can do it too. The numbers of "one evening" were thrown by a computer, in a way that can be repeated: the same program always gives the same numbers. Yours will be different.
 
 ## The laboratory
 
@@ -24,7 +24,7 @@ Each grain lands in a given square with the chance $\frac1{36}$, if your hand ha
 | Squares, mean by the law | 8.0 | 12.0 | 9.0 | 4.5 | 1.7 | 0.7 |
 | Squares, one evening | 9 | 10 | 9 | 6 | 2 | 0 |
 
-![Figure 1. The board of that evening. Nine squares are empty, although there are enough grains for all.](figs/01-en.svg)
+![Figure 1. The board of that evening. Nine squares are empty, although there are enough grains for all. In the pictures of this page each grain has been moved a little inside its square, so that it does not lie on a line or on another grain.](figs/01-en.svg)
 
 If your middle squares get far more than the edge, your hand has stayed in one place. Then the chances of the squares are not equal, and the board shows it to you. Do it once more with cooked rice that sticks together, and count the empty squares again.
 
@@ -33,7 +33,7 @@ Now a game. Three boards lie on the table, each with 54 grains. On one of them e
 ::: {.play #three-boards}
 ![Figure 2. Three boards with 54 grains each. Only one of them was filled grain by grain and by chance.](figs/02-en.svg)
 
-On paper: decide with your eye first. Then count the empty squares on each board and compare with the table above. The answer stands at the end of the page.
+On paper: decide with your eye first. Then count the empty squares on each board and compare with the table above. The answer stands under "Answers", after the puzzles.
 :::
 
 ### Second experiment: a die that is asked to remember
@@ -47,11 +47,16 @@ How many of the waits are longer than 3 rolls? How many are longer than 6, and s
 | Of 36 waits, mean by the law | 36 | 20.8 | 12.1 | 7.0 | 4.0 |
 | One evening | 36 | 20 | 15 | 10 | 4 |
 
-Now the test of the memory. Take only the waits longer than 6, cross out their first six rolls, and look at the rest as if they were new. If a six were due by then, few of these rests could be longer than 3 rolls. By the law the share is $(\frac56)^3\approx0.58$, exactly as from the start. On that evening it was 20 of 36 from the start and 10 of 15 afterwards. That is 0.56 and 0.67, and with so few waits nothing better can be asked for.
+Now the test of the memory. Take only the waits longer than 6, cross out their first six rolls, and look at the rest as if they were new. If a six were due by then, few of these rests could be longer than 3 rolls. By the law the share is $(\frac56)^3\approx0.58$, exactly as from the start. On that evening it was 20 of 36 from the start and 10 of 15 afterwards. That is 0.56 and 0.67. Is 0.67 too far from 0.58? For the share among 15 waits, the standard deviation is $\sqrt{0.58\cdot0.42/15}\approx0.13$. So a distance of 0.09 is nothing unusual.
 
 ![Figure 3. The 36 waits of the evening, in order of length. To the right of the line lies what is left after six rolls in vain.](figs/03-en.svg)
 
-The same row answers a third question without another roll. Cut it into pieces of ten and count the sixes in each piece. You have changed the card, and not the die.
+The same row also answers another question without a new roll: how many sixes come in ten rolls? The row of that evening had 240 rolls. Alice cut it into 24 pieces of ten and counted the sixes in each. The die is the same, but the card is now $\operatorname{Bin}(10,\frac16)$.
+
+| Sixes in ten rolls | 0 | 1 | 2 | 3 or more |
+|---|---:|---:|---:|---:|
+| Of 24 pieces, mean by the law | 3.9 | 7.8 | 7.0 | 5.4 |
+| One evening | 2 | 12 | 6 | 4 |
 
 ### Third experiment: twice as much post
 
@@ -88,14 +93,14 @@ On paper: begin with $e^{-2.5}\approx0.0821$, and multiply by $\frac{2.5}1$, $\f
 7. $\operatorname{Poisson}(4)$. One may think of all possible letters, to the king and to the clerk, as one large crowd of independent trials with small chances, and then only the mean is left. A morning without any letter has the chance $e^{-2.5}\cdot e^{-1.5}=e^{-4}\approx0.018$.
 8. (a) $\operatorname{Hyp}(52,26,13)$. (b) $\operatorname{Bin}(730,\frac1{365})$, if all days are equally likely and nobody has a twin there. This is nearly $\operatorname{Poisson}(2)$. (c) None of the six. With each new street the chance for the next new one gets smaller. But it is a sum of waits, and the mean is $\frac{50}{50}+\frac{50}{49}+\cdots+\frac{50}1\approx225$ mornings. (d) $\operatorname{NegBin}(5,\frac16)$.
 
-*The three boards.* Board C was filled by chance. It has 7 empty squares, and the variance of its 36 counts is 1.25. The law gives 8 and about 1.46. On board A the rice was wet: 22 squares are empty, and the variance is 4.25. Board B is Oliver's. He left no square empty and put no more than two grains into any, and the variance is 0.25. Chance is less careful.
+*The three boards.* Board C was filled by chance. It has 7 empty squares, and the variance of its 36 counts is 1.25. By the law of Poisson the mean number of empty squares is 8. For the variance the exact card is $\operatorname{Bin}(54,\frac1{36})$, which gives $54\cdot\frac1{36}\cdot\frac{35}{36}\approx1.46$, and the Poisson card gives nearly the same, 1.5. On board A the rice was wet: 22 squares are empty, and the variance is 4.25. Board B is Oliver's. He left no square empty and put no more than two grains into any, and the variance is 0.25.
 
-*The hooks.* For the mean 2.5 she needs 7 hooks, and then about 4 mornings of 1000 are too many for them. For the mean 5 she needs 11 and not 14. For the mean 10 she needs 18. The mean doubles, but the standard deviation $\sqrt\lambda$ only grows by the factor $\sqrt2\approx1.41$. So the reserve above the mean can grow more slowly than the mean.
+*The hooks.* For the mean 2.5 she needs 7 hooks, and then about 4 mornings of 1000 are too many for them. For the mean 5 she needs 11 and not 14. For the mean 10 she needs 18. The mean doubles, but the standard deviation $\sqrt\lambda$ only grows by the factor $\sqrt2\approx1.41$. Above the mean she keeps a reserve of 4.5, 6 and 8 hooks. So the reserve grows with the mean, but more slowly.
 :::
 
 ## The notebook of the chapter
 
-At four in the morning Alice wrote the chapter on one page. Oliver held the lamp, and the cat held the page.
+At four in the morning Alice wrote the chapter on one page. Oliver held the lamp, and the cat sat on the page.
 
 | Tale | The question | Law and mean | Picture to remember | Take care |
 |---|---|---|---|---|
@@ -106,25 +111,25 @@ At four in the morning Alice wrote the chapter on one page. Oliver held the lamp
 | Raisins and stars | How many in one place, or in one hour? | $\operatorname{Poisson}(\lambda t)$, $\lambda t$ | An hour cut into slots | Clumps are normal, and one looks in many places |
 | The cards | Which law is it? | Three questions | Six cards and the doors between them | Some counts have no card |
 
-Under the table she wrote what holds the page together: it is always a row of trials with two results. One can count the successes, or count until a success. The lots can go back, or not. And if the trials are many and the chances tiny, only the mean is left.
+Under the table she wrote what holds the page together: behind each of the six cards there is a row of trials with two results. One can count the successes, or count until a success. The lots can go back, or not. And if the trials are many and the chances tiny, only the mean is left.
 
 ::: {.verse}
 **Before You Take a Card**
 
-| How many? That question comes to an end.
-|     How long? That one may go on.
-| And if the lots stay in the palm of your hand,
-|     Each changes the next to be drawn.
+| How many? The end of the count has been set.
+|     How long? You may wait the whole day.
+| And if you hold on to each lot that you get,
+|     The chances will change on the way.
 |
-| And where there are many, and each of them rare,
+| But where there are many, and each of them rare,
 |     One number will do for them all,
 | For letters, for raisins, for stars in the air:
 |     The mean, be it large, be it small.
 |
-| But look at the lots and the way they are taken
-|     Before you take cards from the wall.
+| So look at the lots and the way they are taken
+|     Before you reach out for a card.
 | Some counts, though the urn is quite honestly shaken,
-|     Will fit on no card there at all.
+|     Fit none of the six, and are hard.
 :::
 
 ## The next door

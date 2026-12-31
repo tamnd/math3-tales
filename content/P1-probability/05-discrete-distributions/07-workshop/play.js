@@ -1,19 +1,34 @@
 // Two plays: three boards of rice, and hooks for the letters.
 Tales.start('three-boards', (box, lang) => {
   const { el, num } = Tales, vi = lang === 'vi', INK = '#3b3a36', EMPTY = '#f3d9a8', NAMES = ['A', 'B', 'C'];
-  // the boards of the picture: two digits for each place, in tenths of a square
+  // the boards of the picture: three digits for each place, in hundredths of a square
   const FIRST = {
-    A: '443444354536454544454743550655075706241526172414252424222622143317351433340235043402542655245624241426142314150313031304522452235423053003310634264326422742164714471745442344264224013802390437472848274826223522342336',
-    B: '050513062304220832064308540507160511161416142315371742125316022703241626162425232226312343214828522754250132053517371234253533363636443756310747134323412444334235434841474653475646045406561553265732563354445547535352',
-    C: '323929062104382254334420345222525719431056460139134733321815400218305204052053054654341757260753130525425311225919025433424406290338572134335221131737241151433509454003090901260457251616364418290025040636080258042601',
+    A: '449333436365468366468462437456473430540061565080579051227180265178256120253253238220269224132337171354161324320020368061343041541280555252580232244153274147224128164037128027137058520255520222551220061320030320072349280451245422277420170480140470176449451235424259420228020349026380058377448280480248480280220370229335250362',
+    B: '051051135062238041223080326066437080540056076169057120147140179144239157371175427129535161022271038243168271168239254238221260320232430220480280521276547257020323054352172372127342257359331365363360440374562320074473134431234420247448331425360439480420478464537476564459042548067569156538266574327566335535445551473536538523',
+    C: '325380280063220048380220557345440220341527223521572180431120567460020375130477321320180159429020180320520043054220542065467545341171572268078531130056255424536120229580180021534323421444060280050380576220349336526220138173372250120520438357080453420049080080020266045574254169167360446180280028250051072357080029580045250020',
   };
-  const read = s => s.match(/.{4}/g).map(p => [(+p.slice(0, 2) + 0.5) / 10, (+p.slice(2) + 0.5) / 10]);
+  const read = s => s.match(/.{6}/g).map(p => [(+p.slice(0, 3) + 0.5) / 100, (+p.slice(3) + 0.5) / 100]);
   const rnd = (a, b) => a + (b - a) * Math.random();
   const mix = v => { for (let i = v.length - 1; i > 0; i--) { const j = Math.floor(rnd(0, i + 1)); [v[i], v[j]] = [v[j], v[i]]; } return v; };
   const MAKE = {
     chance: () => Array.from({ length: 54 }, () => [rnd(0, 6), rnd(0, 6)]),
     hand: () => mix(Array.from({ length: 36 }, (_, i) => i % 2)).flatMap((two, i) => mix([[0.28, 0.3], [0.7, 0.3], [0.3, 0.7], [0.7, 0.7], [0.5, 0.5]]).slice(0, 1 + two).map(([u, v]) => [i % 6 + u + rnd(-0.13, 0.13), Math.floor(i / 6) + v + rnd(-0.13, 0.13)])),
     wet: () => Array.from({ length: 18 }, () => [Math.floor(rnd(0, 6)) + rnd(0.25, 0.75), Math.floor(rnd(0, 6)) + rnd(0.25, 0.75)]).flatMap(([x, y]) => [0, 1, 2].map(() => [x + rnd(-0.2, 0.2), y + rnd(-0.2, 0.2)])),
+  };
+  // move the grains a little inside their squares, clear of the lines and of each other
+  const inside = v => Math.min(0.8, Math.max(0.2, v));
+  const clear = grains => {
+    const g = grains.map(([x, y]) => [Math.floor(x), Math.floor(y), x % 1, y % 1]);
+    for (let n = 0; n < 300; n++) g.forEach((p, i) => {
+      for (let j = 0; j < i; j++) {
+        const q = g[j], far = Math.hypot(p[2] - q[2], p[3] - q[3]);
+        if (p[0] !== q[0] || p[1] !== q[1] || far >= 0.31) continue;
+        const push = (0.32 - far) / 2 / (far || 1), dx = far ? (p[2] - q[2]) * push : 0.1, dy = (p[3] - q[3]) * push;
+        p[2] = inside(p[2] + dx); p[3] = inside(p[3] + dy); q[2] = inside(q[2] - dx); q[3] = inside(q[3] - dy);
+      }
+      p[2] = inside(p[2]); p[3] = inside(p[3]);
+    });
+    return g.map(([a, b, x, y]) => [a + x, b + y]);
   };
   const HOW = vi ? { chance: 'từng hạt rơi ngẫu nhiên', hand: 'xếp bằng tay', wet: 'gạo ướt, rơi từng cụm' } : { chance: 'grain by grain and by chance', hand: 'laid by hand', wet: 'wet rice in lumps' };
   let kinds = ['wet', 'hand', 'chance'], boards = NAMES.map(n => read(FIRST[n])), pick = -1, right = 0, tries = 0;
@@ -43,7 +58,7 @@ Tales.start('three-boards', (box, lang) => {
   const picks = NAMES.map((n, k) => button(vi ? `Bảng ${n}` : `Board ${n}`, vi ? `Tôi đoán bảng ${n} là ngẫu nhiên` : `I say board ${n} was by chance`, () => { if (pick >= 0) return; pick = k; tries++; if (kinds[k] === 'chance') right++; show(); }));
   function show() { picks.forEach(b => { b.disabled = pick >= 0; }); draw(); tell(); }
   box.append(svg, say, el('div', { class: 'row' }, ...picks,
-    button(vi ? 'Ba bảng mới' : 'New boards', vi ? 'Làm ba bảng mới' : 'Fill three new boards', () => { kinds = mix(['wet', 'hand', 'chance']); boards = kinds.map(k => MAKE[k]()); pick = -1; show(); })));
+    button(vi ? 'Ba bảng mới' : 'New boards', vi ? 'Làm ba bảng mới' : 'Fill three new boards', () => { kinds = mix(['wet', 'hand', 'chance']); boards = kinds.map(k => clear(MAKE[k]())); pick = -1; show(); })));
   show();
 });
 

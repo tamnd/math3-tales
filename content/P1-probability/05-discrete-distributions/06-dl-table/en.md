@@ -5,13 +5,13 @@ quote: "First they bought six hooks from me, and now six drawing pins. I should 
 by: "The ironmonger of the town"
 ---
 
-Oliver had a system. He emptied the basket on the long table of the lot house, forty-one letters in all, and sorted them by what they were about. If a letter spoke of lots, it went to the left, because lots are binomial, as everybody knows from the teacup. If it spoke of raisins or stars, it went to the right, because raisins are Poisson. Whoever was waiting for something came into the middle. Twenty minutes later there were three neat piles, and he bet the washing-up on them.
+Oliver had a system. He emptied the basket on the long table of the lot house, forty-one letters in all, and sorted them by what they were about. If a letter spoke of lots, it went to the left, because lots are binomial, or so he thought. If it spoke of raisins or stars, it went to the right, because raisins are Poisson. Whoever was waiting for something came into the middle. Twenty minutes later there were three neat piles, and he bet the washing-up on them.
 
 Meanwhile Alice had pinned six cards to the wall, one for each law of the last weeks. On each of them she had drawn an example with small numbers.
 
 ![Figure 1. The six cards on the wall. Most of the small pictures come from the teacup.](figs/01-en.svg)
 
-The clerk of the urn walked once along the table. It was shortly before lunch, so she contradicted nobody. She only pulled five letters out of the left pile and laid them side by side.
+The clerk of the urn walked once along the table. She contradicted nobody. She only pulled five letters out of the left pile and laid them side by side.
 
 ## One urn, five questions
 
@@ -25,7 +25,7 @@ The clerk of the urn walked once along the table. It was shortly before lunch, s
 
 All five letters were about the same ten lots in the same urn, and yet they needed five different cards. (The first card is new on the wall, but not in the chapter. The law of a single Bernoulli trial, with 1 for a success and 0 for a failure, is written $\operatorname{Ber}(p)$.)
 
-The pile on the right was no better. On its top lay this letter: "In my bowl there are 6 raisins and 4 nuts. I take three things with my eyes closed. How many raisins do I get?" That is a handful from which nothing goes back, just as with the seven bearers. Its card is $\operatorname{Hyp}(10,6,3)$ and not Poisson, raisins or no raisins.
+The pile on the right was no better. On its top lay this letter: "In my bowl there are 6 raisins and 4 nuts. I take three things with my eyes closed. How many raisins do I get?" That is a handful from which nothing goes back, just as with the seven bearers. Its card is $\operatorname{Hyp}(10,6,3)$ and not Poisson.
 
 So neither the urn nor the raisin decides. What decides is how one draws and what one counts: which trials there are, what chances they have, and whether they influence each other. This description is called the **model**. A law belongs to a model and not to a thing. Oliver tipped all three piles back into the basket.
 
@@ -40,7 +40,7 @@ Before the second attempt, Alice completed the cards. She wrote on each the ques
 | $\operatorname{Geom}(p)$ | On which trial comes the first success? | $\frac1p$ | $\frac{1-p}{p^2}$ |
 | $\operatorname{NegBin}(r,p)$ | On which trial comes success number $r$? | $\frac rp$ | $\frac{r(1-p)}{p^2}$ |
 | $\operatorname{Hyp}(N,K,n)$ | How many of $K$ marked lots are in a handful of $n$ from $N$? | $n\frac KN$ | $n\frac KN(1-\frac KN)\frac{N-n}{N-1}$ |
-| $\operatorname{Poisson}(\lambda)$ | How many rare things come, if $\lambda$ come on average? | $\lambda$ | $\lambda$ |
+| $\operatorname{Poisson}(\lambda)$ | How many rare things come in one stretch of time or space, if $\lambda$ come on average? | $\lambda$ | $\lambda$ |
 
 Only the variance in the fourth line is new. Success number $r$ comes after $r$ waits. The urn has no memory, so these waits are independent, and their variances add up.
 
@@ -48,15 +48,15 @@ Only the variance in the fourth line is new. Success number $r$ comes after $r$ 
 
 Now each letter was asked the same three questions, in this order.
 
-**What is fixed?** Either the number of trials is fixed and we count the successes, or the number of successes is fixed and we count the trials. People write "how many" in the one case and "how long" in the other.
+**What is fixed?** Sometimes the end of the count is fixed: ten rolls, one handful, one evening. Then we count the successes up to this end. Sometimes the number of successes is fixed, and we count the trials until we have them. The words of a letter are a bad guide here. "How many rolls until the first six?" begins with "how many", and yet it is a wait.
 
 ![Figure 2. The same strip of mornings, once read up to a fixed morning and twice up to a fixed crown.](figs/02-en.svg)
 
-**Do the trials leave each other alone?** If the lot goes back and the urn is stirred, each trial has the same chance, whatever the others have brought. In a handful this is not so, and we look at the hypergeometric card. This question can hardly ever be answered from the letter alone. One has to assume something, and one should say so.
+**Do we know how many trials there are?** With ten rolls we do. But nobody can say how many stars might fall tonight. If there are very many possible trials, each with a tiny chance, and we know only the mean, then we look at the Poisson card. (A letter that waits has no fixed number of trials and skips this question.)
 
-**Do we know the trials at all?** Nobody can say how many stars might fall tonight. If there are very many trials, each with a tiny chance, and we only know the mean, then it is the Poisson card.
+**Has each trial the same chance, whatever the others bring?** This asks for two things. The chance must not change from trial to trial, and no trial may influence another. If the lot goes back and the urn is stirred, both are true. In a handful each lot changes the chances of the next one, and we look at the hypergeometric card. If the trials disturb each other in some other way, there may be no card at all. This question can hardly ever be answered from the letter alone. One has to assume something, and one should say so.
 
-![Figure 3. The way of a letter through the three questions. One exit has no card.](figs/03-en.svg)
+![Figure 3. The way of a letter through the three questions. The last question is the same for all letters, and one exit has no card.](figs/03-en.svg)
 
 | The letter | What is fixed | Card | Mean |
 |---|---|---|---:|
@@ -74,12 +74,12 @@ The angler must assume that no fish tells the others about his hook. The owner o
 | Don't look at the raisins, don't look at the crown,
 |     Don't look at the stars or the post.
 | Ask first what was settled before you sat down,
-|     The tries, or the hits you want most.
+|     The end, or the hits you want most.
 |
-| Then ask if each draw leaves the others alone,
-|     Then ask if you know where they end,
-| Or is it the mean, and the mean on its own?
-|     The answer's the card you should send.
+| Then ask if the number of trials is known,
+|     Or only the mean, and no more.
+| Then ask if each trial goes its way alone,
+|     With the same chance as those gone before.
 :::
 
 ## The same rolls, read twice
@@ -100,7 +100,7 @@ And the negative binomial card says:
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Chance | 0.0046 | 0.0116 | 0.0193 | 0.0268 | 0.0335 | 0.0391 | 0.0434 | 0.0465 |
 
-The eight numbers of the second table add up to 0.2248. To wait and to count are the same story, told once with the clock and once with the fingers.
+The eight numbers of the second table add up to 0.2248. To wait for the third six and to count the sixes are two ways to read the same rolls.
 
 ## Doors between the cards
 
@@ -113,32 +113,32 @@ Two more doors lead to a card that is simpler and only nearly right. If the hand
 | none | 0.8674 | 0.8681 | 0.8694 |
 | one | 0.1254 | 0.1240 | 0.1217 |
 
-Only the first column is exact. At the first door one forgets that the lots run out, and at the second how many were drawn. For the bowl with raisins and nuts both doors are shut, because three of ten is no small part, and $\frac6{10}$ is no small chance.
+Only the first column is exact. The binomial card forgets that a lot which has been drawn is missing from the urn. The Poisson card also forgets that there were only seven draws, and keeps nothing but the mean, $7\cdot\frac1{50}=0.14$. For the bowl with raisins and nuts both doors are shut, because three of ten is no small part, and $\frac6{10}$ is no small chance.
 
-![Figure 5. The six cards and their doors. A dashed arrow leads to a law that is only nearly right.](figs/05-en.svg)
+![Figure 5. The six cards and their doors. A dashed arrow leads to a law that is only nearly right. The blue double arrow joins two different laws that can answer the same question.](figs/05-en.svg)
 
 ## A letter without a card
 
 One letter was left. "How many different streets will be king this month?"
 
-Oliver liked it at once. There are 50 streets, and each of them gets at least one crown in 30 mornings with the chance $1-(\frac{49}{50})^{30}\approx0.455$. So the number of trials is fixed, the chance is always the same, and the card is $\operatorname{Bin}(50,0.455)$ with the mean 22.7. He bet once more. But lunch was over by now, and the clerk put her finger on the end of his table.
+Oliver liked it at once. There are 50 streets, and each of them gets at least one crown in 30 mornings with the chance $1-(\frac{49}{50})^{30}\approx0.455$. So the number of trials is fixed, the chance is always the same, and the card is $\operatorname{Bin}(50,0.455)$ with the mean 22.7. He bet once more. The clerk put her finger on the end of his table.
 
 | Different streets in a month | up to 20 | 21 to 25 | 26 to 30 | more than 30 |
 |---|---:|---:|---:|---:|
 | By the binomial card | 0.265 | 0.520 | 0.201 | 0.014 |
 | Exact | 0.111 | 0.829 | 0.060 | 0 |
 
-According to the card, more than 30 streets are king in some months. But a month has only 30 mornings. Oliver had skipped the second question. The streets do not leave each other alone, since a morning on which one street is king is lost for the 49 others. It is not a handful either, for the same street can come twice.
+According to the card, more than 30 streets are king in some months. But a month has only 30 mornings. Oliver had read only half of the third question. The chance is the same for all streets, but not whatever the others do: a morning on which one street is king is lost for the 49 others. It is not a handful either, for the same street can come twice.
 
 ![Figure 6. The number of different streets in a month. The bars are exact, and the marks belong to the wrong card.](figs/06-en.svg)
 
-There is no card for this letter. The exact line needed a long calculation, morning after morning. Yet not everything was wrong: the mean of 22.7 is right, because means may be added without independence. So if no card fits, one goes back to the beginning of the chapter, to the strips and to the sums of small means.
+There is no card for this letter. The exact line was calculated by a computer, one morning after the other: if $j$ different streets have been king so far, the next morning brings a new one with the chance $\frac{50-j}{50}$. Yet not everything was wrong. The mean of 22.7 is right, because means may be added without independence. So if no card fits, one goes back to the beginning of the chapter, to the strips and to the sums of small means.
 
 By evening the basket was empty, and Oliver had two evenings of washing-up in front of him.
 
-On the next morning he was not on the bench. He had not gone there for days, since the urn does not notice who is sitting and who is not. He stood in the kitchen, up to his elbows in the water, when somebody knocked and called out the name of a sailor. It took him a moment to understand that this was he. It was the 47th morning since he had taken over the lot. About 9 people in 100 are king by then, and nobody in the lot house looked for a reason. The man with the cushion, who by now had 946 strokes on the wall, shook his wet hand.
+On the next morning he was not on the bench. He had not gone there for days, since the urn does not notice who is sitting and who is not. He stood in the kitchen, up to his elbows in the water, when somebody knocked and called out the name of a sailor. It took him a moment to remember that he was the sailor. It was the 47th morning since he had taken over the lot. About 9 people in 100 are king by then, and nobody in the lot house looked for a reason. The man with the cushion, who by now had 946 strokes on the wall, shook his wet hand.
 
-The crown slid down to his ears. A king may leave the baking to his street, and Lantern Street baked. But he may not pass on lost bets, as it turned out, and so on that evening one could see a king with a dishcloth.
+The crown slid down to his ears. A king may leave the baking to his street, and Lantern Street baked. But he may not pass on lost bets, as it turned out, and so on that evening one could see a king with a dishcloth. At nine the gong struck, as on every evening, and the crown went back to its hook in the lot house.
 
 ## The road so far
 
@@ -147,9 +147,9 @@ The crown slid down to his ears. A king may leave the baking to his street, and 
 ::: {.verse}
 **The King in the Kitchen**
 
-| He sat there and nothing, he sat there, and then
-|     He thought that he might as well stop.
-| The urn didn't notice the where or the when,
+| He sat on the bench for some forty long days,
+|     Then thought that he might as well stop.
+| The urn doesn't notice who goes and who stays,
 |     And his lot came along to the top.
 |
 | It wasn't his due, and it wasn't a prize
@@ -158,7 +158,7 @@ The crown slid down to his ears. A king may leave the baking to his street, and 
 |     And the gong took it off him at nine.
 :::
 
-When the last cup was dry, Oliver put the kettle on. How long would it take until it sang? He looked at the wall of cards in his mind, and found no place for the answer. Each of the six cards counts something, and there is no line between 3 and 4 on any of them. But a kettle can sing after three and a half minutes, or a little later than that. What does a law look like, if any length of time may come out?
+The next morning there was a knock again. The clerk had come to ask for her one free evening of the year, and somebody would have to stay with the crown until the morning. There was rice in the cupboard, she said, and a die somewhere, and the six cards were still on the wall. How well do the cards fit when one stops calculating and begins to throw?
 
 ## The mathematical secret
 
@@ -182,10 +182,10 @@ How to read the signs: the braces mean an event, so $\{T_r\le n\}$ is everything
 |---|---|---|
 | A law belongs to a model | One urn, five letters, five cards | Not to choose by the words of a story |
 | First question | A strip with an end, or a strip up to a crown | Tell counting from waiting |
-| Second question | Does the lot go back? | Tell trials that are free from a handful |
-| Third question | Moths of which only the mean is known | Find the Poisson card |
+| Second question | Moths of which only the mean is known | Find the Poisson card |
+| Third question | Does the lot go back? | Tell independent trials from a handful |
 | Count and wait | Two readers of the same ten rolls | Change a wait into a count that ends |
-| No card | 31 kings in 30 mornings | Look at what the card allows |
+| No card | 31 different streets in 30 mornings | Look at what the card allows |
 
 ## Think about it
 
@@ -199,6 +199,6 @@ How to read the signs: the braces mean an event, so $\{T_r\le n\}$ is everything
 
 ## History notes
 
-**Old laws with young names.** The law of a handful without return is older than its name by almost three hundred years. It is the solution of a problem that Christiaan Huygens printed in 1657 in his small book on games of chance, and James Bernoulli and Abraham de Moivre later solved the general case. The name "hypergeometric distribution" is found in the title of a paper of 1936. The name "negative binomial distribution" appears in 1920, in a paper by Major Greenwood and Udny Yule on repeated illnesses and accidents.
+**Older than its name.** The law of a handful without return is older than its name by almost three hundred years. It is the solution of a problem that Christiaan Huygens printed in 1657 in his small book on games of chance, and Jacob Bernoulli and Abraham de Moivre later solved the general case. The name "hypergeometric distribution" is found in the title of a paper of 1936. The name "negative binomial distribution" appears in 1920, in a paper by Major Greenwood and Udny Yule on repeated illnesses and accidents.
 
 *Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", pages H and N, MacTutor.*

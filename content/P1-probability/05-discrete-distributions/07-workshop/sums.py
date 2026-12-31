@@ -1,7 +1,7 @@
 """The numbers of the workshop of P1 5: rice on squares, waits with a die, hooks for letters, and the puzzles."""
 import random
 from fractions import Fraction
-from math import comb, exp, factorial, log
+from math import comb, exp, factorial, hypot, log, sqrt
 from pathlib import Path
 
 SQUARES, GRAINS = 36, 54
@@ -37,6 +37,21 @@ def lumpy(seed):
         x, y = rng.randrange(6) + rng.uniform(.25, .75), rng.randrange(6) + rng.uniform(.25, .75)
         grains += [(x + rng.uniform(-.2, .2), y + rng.uniform(-.2, .2)) for _ in range(3)]
     return grains
+
+
+def clear(grains):
+    """Move the grains a little inside their squares, clear of the lines and of each other. The counts stay as they are."""
+    grains = [(int(x), int(y), x % 1, y % 1) for x, y in grains]
+    for _ in range(300):
+        for i, (a, b, x, y) in enumerate(grains):
+            for j, (c, d, u, v) in enumerate(grains[:i]):
+                if (a, b) == (c, d) and (far := hypot(x - u, y - v)) < .31:
+                    push = (.32 - far) / 2 / (far or 1)
+                    dx, dy = ((x - u) * push, (y - v) * push) if far else (.1, 0)
+                    x, y, u, v = (min(.8, max(.2, w)) for w in (x + dx, y + dy, u - dx, v - dy))
+                    grains[j] = (c, d, u, v)
+            grains[i] = (a, b, min(.8, max(.2, x)), min(.8, max(.2, y)))
+    return [(a + x, b + y) for a, b, x, y in grains]
 
 
 def counts(grains):
@@ -75,13 +90,15 @@ def hooks(m, too_many=.01):
 
 
 # One evening: the rice, and the waits. The three boards of the game: A wet rice, B laid by hand, C by chance.
-EVENING, WAITS = rice(505), waits(36, 505)
-BOARDS = {'A': lumpy(508), 'B': polite(508), 'C': rice(508)}
+FALLEN, WAITS = rice(505), waits(36, 505)
+EVENING = clear(FALLEN)
+THROWN = {'A': lumpy(508), 'B': polite(508), 'C': rice(508)}
+BOARDS = {name: clear(grains) for name, grains in THROWN.items()}
 
 
 def short(grains):
-    """The grains as signs for play.js: two digits for each place, in tenths of a square."""
-    return ''.join(f'{int(10 * x):02d}{int(10 * y):02d}' for x, y in grains)
+    """The grains as signs for play.js: three digits for each place, in hundredths of a square."""
+    return ''.join(f'{int(100 * x):03d}{int(100 * y):03d}' for x, y in grains)
 
 
 def table(m, last):
@@ -103,15 +120,26 @@ if __name__ == '__main__':
     assert Fraction(GRAINS, SQUARES) == Fraction(3, 2)
     assert table(1.5, 5) == [8.0, 12.0, 9.0, 4.5, 1.7, .7]
     assert tally(counts(EVENING)) == [9, 10, 9, 6, 2, 0]
+    assert counts(EVENING) == counts(FALLEN) and all(counts(BOARDS[n]) == counts(THROWN[n]) for n in BOARDS)
     assert all(0 <= v < 6 for grains in BOARDS.values() for spot in grains for v in spot)
     assert [len(g) for g in BOARDS.values()] == [54] * 3
     assert [counts(g).count(0) for g in BOARDS.values()] == [22, 0, 7] and max(counts(BOARDS['B'])) == 2
     assert [spread(counts(g)) for g in BOARDS.values()] == [4.25, .25, 1.25] and round(54 * 35 / 36 ** 2, 2) == 1.46
+    for grains in [EVENING, *BOARDS.values()]:
+        assert min(hypot(a[0] - b[0], a[1] - b[1]) for i, a in enumerate(grains) for b in grains[:i]) > .28
 
     # the waits
     assert [round(36 * (5 / 6) ** n, 1) for n in (0, 3, 6, 9, 12)] == [36, 20.8, 12.1, 7.0, 4.0]
     assert [sum(w > n for w in WAITS) for n in (0, 3, 6, 9, 12)] == [36, 20, 15, 10, 4]
     assert round((5 / 6) ** 3, 2) == .58 and round(20 / 36, 2) == .56 and round(10 / 15, 2) == .67
+
+    assert round(sqrt(.58 * .42 / 15), 2) == .13
+    # the same row in pieces of ten
+    row = [int(i == w) for w in WAITS for i in range(1, w + 1)]
+    pieces = [sum(row[i:i + 10]) for i in range(0, len(row), 10)]
+    assert len(row) == 240 and tally(pieces, 3) == [2, 12, 6, 4]
+    assert [round(24 * binom(10, 1 / 6, k), 1) for k in range(3)] == [3.9, 7.8, 7.0]
+    assert round(24 * (1 - sum(binom(10, 1 / 6, k) for k in range(3))), 1) == 5.4
 
     # the hooks
     assert [hooks(m) for m in (2.5, 5, 10)] == [7, 11, 18]

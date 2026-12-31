@@ -5,12 +5,12 @@ from sums import BOARDS, EVENING, SQUARES, WAITS, counts, poisson, tally
 
 TEXT = {
     'en': dict(
-        squares='squares', grains='grains in the square', law='mean by the law', rolls='rolls', six='after 6 rolls', letters='letters', mean='mean 2.5', hooks='6 hooks', floor='on the floor',
+        squares='squares', grains='grains in the square', law='mean by the law', rolls='rolls', six='after 6 rolls', letters='letters', mean='mean 2.5', hooks='6 hooks', floor='on the floor', more='5 or more',
         count='How many?', time='How long?', minutes='minutes',
         titles=['A board of six by six squares with 54 grains, and bars that count the squares', 'Three boards with 54 grains each', 'Bars of the 36 waits, cut by a line after six rolls',
                 'Bars of the law with mean 2.5, dark from seven letters on', 'Six numbered boxes, and a line with a kettle and a lamp']),
     'vi': dict(
-        squares='số ô', grains='số hạt trong ô', law='trung bình theo phân phối', rolls='số lần gieo', six='sau 6 lần', letters='số thư', mean='trung bình 2,5', hooks='6 cái móc', floor='rơi xuống sàn',
+        squares='số ô', grains='số hạt trong ô', law='trung bình theo phân phối', rolls='số lần gieo', six='sau 6 lần', letters='số thư', mean='trung bình 2,5', hooks='6 cái móc', floor='rơi xuống sàn', more='từ 5 trở lên',
         count='Bao nhiêu?', time='Bao lâu?', minutes='phút',
         titles=['Bảng sáu nhân sáu ô với 54 hạt gạo, và các cột đếm số ô', 'Ba bảng ô, mỗi bảng 54 hạt gạo', 'Các thanh của 36 quãng đợi, cắt bởi một vạch sau sáu lần gieo',
                 'Các cột của phân phối có trung bình 2,5; đậm màu từ bảy bức thư', 'Sáu chiếc hộp đánh số, và một trục có chiếc ấm và ngọn đèn']),
@@ -30,19 +30,21 @@ def board(s, x0, y0, unit, grains, empty=False):
 def rice_board(t, num):
     s = Sheet(700, 330)
     board(s, 24, 18, 49, EVENING, True)
-    x0, base, up = 390, 262, 17
+    x0, base, up = 380, 262, 17
     s.line(x0 - 8, base, 676, base, GREY, 1.5)
     for k, n in enumerate(tally(counts(EVENING))):
-        x, law = x0 + k * 48, SQUARES * poisson(1.5, k)
+        x, law = x0 + k * 46 + (16 if k == 5 else 0), SQUARES * poisson(1.5, k)
         if k == 5:
             law = SQUARES * (1 - sum(poisson(1.5, j) for j in range(5)))
         s.rect(x, base - n * up, 36, n * up, ORANGE, r=1, opacity=.7)
         s.line(x - 3, base - law * up, x + 39, base - law * up, INK, 2.5)
-        s.text(x + 18, base + 20, num(k) + ('+' if k == 5 else ''), size=14)
+        s.text(x + 18, base + 20, t['more'] if k == 5 else num(k), size=14)
+        if n:
+            s.text(x + 18, base - 8, num(n), bold=True, size=14)
     s.text(x0 - 8, 30, t['squares'], at='start', size=15)
     s.text(676, base + 44, t['grains'], at='end', size=15)
-    s.line(652, 96, 676, 96, INK, 2.5)
-    s.text(676, 84, t['law'], at='end', size=14)
+    s.line(500, 25, 524, 25, INK, 2.5)
+    s.text(532, 30, t['law'], at='start', size=14)
     return s
 
 

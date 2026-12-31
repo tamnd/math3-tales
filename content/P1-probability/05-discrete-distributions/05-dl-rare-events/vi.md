@@ -83,7 +83,7 @@ Có tất cả 50 phố. Mỗi tháng, trung bình có $50\cdot0{,}0217\approx1{
 
 ![Hình 5. Một tháng và 50 phố. Mỗi ô vuông là một phố, với những vương miện phố ấy được nhận.](figs/05-vi.svg)
 
-Một điều hiếm không còn hiếm nữa, nếu ta nhìn vào nhiều nơi rồi mới chỉ tay vào nơi nó xảy ra. Nếu những người ở chợ muốn biết thêm về phố Cầu, họ phải nói tên phố ấy trước, rồi sang tháng sau hãy đếm.
+Một điều hiếm không còn hiếm nữa, nếu ta nhìn vào nhiều nơi rồi mới chỉ tay vào nơi điều ấy xảy ra. Nếu những người ở chợ muốn biết thêm về phố Cầu, họ phải nói tên phố ấy trước, rồi sang tháng sau hãy đếm.
 
 ## Khi nho khô dính vào nhau
 

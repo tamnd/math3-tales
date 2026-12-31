@@ -50,7 +50,7 @@ Bảng ghi đủ mọi giá trị của $X$ kèm xác suất của từng giá t
 
 ## Sáu mươi phần trăm của cái gì?
 
-Với phố Đèn Lồng, $p=\frac{10}{500}=\frac1{50}$ và $n=30$. Chỉ có một dải không có vương miện nào, và xác suất của nó là $(\frac{49}{50})^{30}\approx0{,}545$. Muốn có hai vương miện, ta chọn hai trong 30 ô. Ô thứ nhất có 30 cách chọn, ô thứ hai còn 29 cách, và làm thế thì cặp ô nào cũng bị đếm hai lần. Vậy có $\binom{30}2=\frac{30\cdot29}2=435$ dải. Mỗi dải có xác suất $(\frac1{50})^2(\frac{49}{50})^{28}\approx0{,}000227$, và $435\cdot0{,}000227\approx0{,}099$. Các dòng khác cũng tính bằng công thức ấy. Để dễ hình dung, hãy nghĩ đến 1000 tháng được chia đúng theo các xác suất rồi làm tròn. Lịch thật thì chẳng bao giờ ngay ngắn được thế.
+Với phố Đèn Lồng, $p=\frac{10}{500}=\frac1{50}$ và $n=30$. Chỉ có một dải không có vương miện nào, và xác suất của dải ấy là $(\frac{49}{50})^{30}\approx0{,}545$. Muốn có hai vương miện, ta chọn hai trong 30 ô. Ô thứ nhất có 30 cách chọn, ô thứ hai còn 29 cách, và làm thế thì cặp ô nào cũng bị đếm hai lần. Vậy có $\binom{30}2=\frac{30\cdot29}2=435$ dải. Mỗi dải có xác suất $(\frac1{50})^2(\frac{49}{50})^{28}\approx0{,}000227$, và $435\cdot0{,}000227\approx0{,}099$. Các dòng khác cũng tính bằng công thức ấy. Để dễ hình dung, hãy nghĩ đến 1000 tháng được chia đúng theo các xác suất rồi làm tròn. Lịch thật thì chẳng bao giờ ngay ngắn được thế.
 
 | Số vương miện trong tháng | Xác suất | Trong 1000 tháng | Số vương miện của các tháng ấy |
 |---:|---:|---:|---:|
@@ -85,7 +85,7 @@ Muốn tìm trung bình thì không cần đến bảng. Một buổi sáng đem
 
 ## Lên bậc rồi xuống bậc
 
-Vì sao các dòng trong bảng nhỏ đi nhanh thế? Hãy đi từ không có vương miện nào đến một chiếc. Dải trống biến thành 30 dải khác nhau, vì vương miện có thể nằm ở ô nào cũng được. Nhưng trong mỗi dải ấy, một thừa số $\frac{49}{50}$ đã đổi thành $\frac1{50}$, nên xác suất của nó chỉ còn $\frac1{49}$ so với trước. Gộp lại, ta phải nhân với $\frac{30}{49}\approx0{,}61$, và $545\cdot0{,}61$ thì vào khoảng 334.
+Vì sao các dòng trong bảng nhỏ đi nhanh thế? Hãy đi từ không có vương miện nào đến một chiếc. Dải trống biến thành 30 dải khác nhau, vì vương miện có thể nằm ở ô nào cũng được. Nhưng trong mỗi dải ấy, một thừa số $\frac{49}{50}$ đã đổi thành $\frac1{50}$, nên xác suất chỉ còn $\frac1{49}$ so với trước. Gộp lại, ta phải nhân với $\frac{30}{49}\approx0{,}61$, và $545\cdot0{,}61$ thì vào khoảng 334.
 
 Từ một lên hai vương miện, còn 29 ô trống. Nhưng làm như thế thì dải mới nào cũng bị đếm hai lần. Chẳng hạn, dải có vương miện ở ô 3 và ô 8 có thể sinh ra từ dải chỉ có ô 3, mà cũng có thể từ dải chỉ có ô 8. Do đó thừa số chỉ là $\frac{29}{2}\cdot\frac1{49}\approx0{,}30$. Khi đã có $k$ vương miện thì còn $30-k$ ô trống. Dải mới có $k+1$ vương miện, chiếc nào cũng có thể là chiếc đến sau cùng, nên dải ấy bị đếm $k+1$ lần. Thừa số của bước này là
 
