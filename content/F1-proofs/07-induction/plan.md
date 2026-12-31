@@ -1,62 +1,50 @@
 # Plan: The Lamp That Lights the Next
 
-F1, Chapter 7, sections 7.1 to 7.7. This page is for writers. It tells the end.
+F1, Chapter 7, sections 7.1 to 7.7, and the workshop. This page is for writers. It is not in the books.
 
-| Line | Answer |
-| --- | --- |
-| Trouble | The rails go up a cliff beside a long staircase. The seventh gate is a barrier at the foot. It opens when each step is lit. The keeper of the lamps has always climbed behind the light, and now he has a leg in plaster |
-| Clock | On Saturday night the snow plough comes down the cliff. It stops where it is dark, and there it stands until spring |
-| Mystery | How many steps are there? Whoever begins to count gets into a talk with somebody and forgets the number. And where is Euclid, who went up on Saturday and did not come back? |
-| Low point | 7.6. On Friday a cube of ice stands on the last landing, as wide as the track, and no lamp shines through it |
-| Rescue | 7.7. Two slips of paper. One is about the first lamp, and one is about each lamp and the next. With these the clerk says yes to all steps, also to those that nobody can see |
-| Tool | Two questions for a staircase. Does the first one burn? Does each one light the next? |
-| Door riddle | It is printed over 7.1. The answer is a lamp of the staircase |
-| Way out | All the lamps burn. The plough comes down, the barrier goes up, and the train climbs past the lamps. At the top is a yard full of stones. One of them is one finger too long. This opens Chapter 8 |
+The place is a staircase that is cut into a cliff. It has a first step with the number 0, and each step has a next one. A lamp stands on each step. Each lamp has a brass arm that lights the next lamp when it is warm. The guest is the keeper of the lamps. He has no name.
 
-## The chain
+The summit of the chapter has two sides. In 7.1 two small facts, the first lamp and the arm, are enough for all whole numbers. In 7.4 the smallest dark step says the same thing from the other side.
 
-| Day | Tale | What happens | Then |
+The clock of the chapter: in 7.1 the keeper learns that the arms do his work, and from then on the lamps burn day and night. The other tales come later in the same summer. No tale needs the plot of another one.
+
+| Section | Idea | Wrong belief | Scene |
 | --- | --- | --- | --- |
-| Sunday evening | 7.1 The First Lamp and the Next | Oliver climbs behind the light and does not trust it. On step 40 he understands that he need not walk along. He is so glad about the rule that at supper everybody waits for the light, and nobody has lit the first lamp | the light goes up and stops at the first landing. The floor there is open, and the lamp has no place to stand |
-| Monday | 7.2 The Floor with One Tile Missing | The landing has 64 squares. The lamp post needs one of them, and the tile layer has only elbows of three squares. The keeper changes his mind three times about the square. Oliver's floor is right for one of them only | the floor that fits for every square is easier to find than the floor for one. The lamp stands, and the light goes on to the first houses |
-| Tuesday | 7.3 Stamps of Four and Five | Between the houses the lamps have no hands. The people light them, but only when a letter comes. A letter to door n costs n, and the post office has stamps of four and of five only | from door 12 on each letter can be paid. The six doors before that are near enough to shout |
-| Wednesday night | 7.4 The Smallest Culprit | The mayor has seen a dark step through her telescope. Oliver wants to look at each step. Alice wants to look at the lowest dark step only, and there is none | what the mayor saw was Euclid. He sat in front of a lamp. In the morning he is gone again, upwards |
-| Thursday | 7.5 The Rule That Calls Itself | It is too cold for brass hands. Ten lamps have a clockwork, and the letter on each says: wind me twice as often as the letter below me says. Oliver does not trust a letter that speaks of itself | the letters are good, for each one asks a lower one, and the lowest one asks nobody. The light goes on to the last landing |
-| Friday | 7.6 The Triangle on the Landing | The cube of ice. Oliver says that two blocks will do, a small cube and a large one, and they do not fill the place. Three cuts give eight pieces of four kinds | the numbers of the pieces are in the triangle on the floor. The ice goes down on the sledge, and the children too |
-| Saturday | 7.7 The Clerk and the Dark Steps | The clerk at the barrier wants to know if each step is lit. No, says the clerk to three hundred lamps that Oliver has seen | two slips, and yes. Ixvern sees the staircase lit for the first time. The plough comes. Vernaxa punches the seventh hole, and the train goes up |
-
-The batons are a landing without a floor, a lamp with no hands beside it, a dark step, a cat who goes on upwards, a letter, a cube of ice and a sledge.
-
-## Who finds what
-
-| Tale | Who finds the idea | Who is wrong |
-| --- | --- | --- |
-| 7.1 | Oliver, with the question of the builder Ponver | Oliver, who forgets the first lamp |
-| 7.2 | Alice | Oliver, whose floor is right for one square |
-| 7.3 | Oliver finds the step by four. Alice finds that it needs four beginnings | Oliver, who begins with door 12 only |
-| 7.4 | Alice | The mayor, and Oliver, who wants to search |
-| 7.5 | Alice walks down and writes it up | Oliver, who thinks that each letter about itself is bad |
-| 7.6 | Oliver, with the saw | Oliver, before he takes the saw |
-| 7.7 | Both, and each of them brings one slip | Everybody who has seen many lamps |
-
-## New people
-
-- **Ixvern** is the keeper of the lamps. He is about seventy and thin as a ladder, smells of oil, and puts burnt matches back into the box. For thirty years he has climbed behind the light to see that each lamp lights the next. "How else would I know?" he says. So he has never seen the staircase lit from below, and to see it once is his wish. This autumn he turned round on the stairs to look, and fell. In Vietnamese he is "ông Ixvern".
-- The tile layer (7.2), the postmistress (7.3) and the ice cutter (7.6) have no names.
-- The mayor Grovexa (7.4) comes from Chapter 6. The builder Ponver (Chapter 3) is only spoken of.
-
-A search of the English Wikipedia and of Open Library on 2026-12-29 knows no Ixvern.
-
-## Things that must agree
-
-- The ground beside the rails is step 0, and there the first lamp stands. The professor and Ponver both begin to count with 0.
-- Each lamp has a small brass hand. When the lamp is warm, the hand stretches and turns the key of the lamp on the next step. All lamps are made from one drawing. No lamp knows its number.
-- Sunday is a rehearsal. Ixvern turns the tap at the foot, and all lamps go out. On Saturday it counts.
-- The chalk line of this chapter is "Write p as twice r", on the front of step 41, under the wreath of 6.7. Alice copies it in 7.1. It was there when Ixvern came. Nobody explains it.
-- The tin tag 40 from the bridge of 3.6 is in Oliver's pocket. It is seen in 7.1.
-- The first landing is step 64, and it has 64 squares. A landing is a broad step and has one lamp.
-- Euclid went up on Saturday evening at the end of 6.7. He is seen in 7.4 as a shadow, in 7.6 on the ice, and in 7.7 beside the last lamp.
-- Nobody ever learns how many steps there are. "All of them," says Vernaxa in 7.7.
-- The words on the barrier: THIS LINE OPENS WHEN EACH STEP IS LIT.
-- From Sunday to Friday the train stands at the foot, with Vernaxa and Ixvern. Ixvern has a speaking tube that goes up the stairs. The travellers climb, and they sleep in the houses beside the stairs.
-- The clerk of the small window appears in 7.7 only. The clerk says yes or no and nothing else, in Vietnamese *Có* and *Không*. The window opens at eight and closes at six.
+| 7.1 | Many good cases say nothing about the next one | Forty cases are enough | Oliver shuts his book at lamp 40, and lamp 41 is dark. A rule gives a prime forty times and then 41 times 41 |
+| 7.1 | The step is one reason for all lamps, with the word "if" in it | One must test each arm | The arm can be read from one drawing that has no step number on it |
+| 7.1 | The step without the first lamp gives nothing | If each one lights the next, all burn | Supper in the dark |
+| 7.1 | The first lamp with one bad arm gives only a part | One exception does no harm | Euclid sits on the arm of lamp 9 |
+| 7.1 | The hypothesis is about one lamp, and it is not the claim | One assumes what one wants to show | The doubling proof, with the word "if" shown |
+| 7.1 | One can start at a later number | The start is always 0 | A claim that fails at 1 and 2 and holds from 3 on |
+| 7.1 | Induction rests on a property of the whole numbers: each one is reached from 0 | It is a law of nature | A second staircase with half steps that the light does not reach |
+| 7.2 | A picture of two equal staircases gives the sum 1 to n | One must add | Two staircases of blocks make a rectangle |
+| 7.2 | In the step one adds only the new part and uses the old result | One proves the new case from the start | One more column of blocks |
+| 7.2 | A proof by induction has four lines | It is a trick | The recipe on the wall, used for three other sums |
+| 7.2 | A step must hold for each k, also for the smallest | A step that works for large numbers is good | All hats have the same colour |
+| 7.2 | A stronger claim can be easier, because its hypothesis is stronger | One should claim as little as possible | The floor of 8 by 8 with one free square, wherever it is |
+| 7.3 | A step can look back further than one | The step always uses the case before | Stamps of four and five |
+| 7.3 | If the step looks back four, one needs four starts | One start is enough | The staircase with one lamp in four |
+| 7.3 | In strong induction one may use all earlier cases | One must know in advance which one is used | Each number is a product of primes |
+| 7.3 | Strong induction is no new law | It proves more | The sentence "all lamps up to n burn" is passed on by ordinary arms |
+| 7.3 | A false proof breaks at the first step that looks back to an unproved case | It breaks nowhere | Oliver starts at 8 and falls at 11 |
+| 7.4 | Each set of whole numbers that is not empty has a smallest member | All sets of numbers have one | Table of sets with and without a smallest member |
+| 7.4 | A smallest counterexample cannot exist, so there is none | One must look at all steps | The letter about a dark step |
+| 7.4 | This is the same principle as induction, seen from the other side | It is a second law | From the lowest dark step one looks down one step |
+| 7.4 | From a smallest one makes a smaller one | Such a proof needs a clever number | The square root of 2, and the smallest divisor |
+| 7.4 | The proof fails where there need not be a smallest one | "Take the smallest" is always allowed | Oliver proves that there are no positive fractions |
+| 7.5 | A recursive definition has a start and a rule | A thing cannot be explained by itself | Letters that say "do what the letter below says" |
+| 7.5 | Each step has exactly one value, and induction shows it | The rule could be read in two ways | The chain of letters down to the ground |
+| 7.5 | From the rule one can guess a formula and prove it | The rule is enough for large numbers | 0, 1, 3, 7, 15 moves |
+| 7.5 | A rule can be bad: no start, not enough starts, or it looks upwards | Each rule defines something | Table of bad letters |
+| 7.5 | Sums, products, powers and factorials are such rules | The dots are exact | The signs for sum and product |
+| 7.5 | To follow the letters is one thing and to keep the last results is another | Both take the same time | 177 letters or nine additions |
+| 7.6 | The number of ways to a step is the sum of the two steps above | One must list the ways | Euclid goes down a triangle of steps |
+| 7.6 | The same number counts choices, so it opens a bracket | The square of a sum is the sum of the squares | From each bracket one takes a or b, as Euclid takes left or right |
+| 7.6 | Induction proves it for each row | The pattern is enough | Each number of a row goes to two places in the next row |
+| 7.6 | A short formula gives one number without the rows above | One must write all rows | Choose places in order, and divide by the orders |
+| 7.6 | Row sums and mirror symmetry have a reason in the walks | They are accidents | 16 walks in row 4 |
+| 7.7 | A machine cannot look at all cases, and it need not | More cases make a better proof | The clerk says no to a roll with 300 lamps |
+| 7.7 | The whole numbers of the machine are made with two rules | The machine knows the numbers from outside | Zero and the next one |
+| 7.7 | Because of that, a proof needs two parts | Induction is a special trick of the machine | The two slips |
+| 7.7 | Each line of the proof does one plain thing | The machine finds the proof | rfl, rw, ring |
+| 7.7 | The clerk checks the proof and not the meaning of the statement | Yes means that all is well | A definition with n in the place of n + 1 |

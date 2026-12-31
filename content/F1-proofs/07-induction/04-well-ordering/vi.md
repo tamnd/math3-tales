@@ -1,228 +1,171 @@
 ---
 title: Thủ phạm nhỏ nhất
+form: 2
+quote: "Thủ phạm thường là người đang đứng ở đó. Nếu chẳng có ai đứng ở đó thì vụ án khó hơn."
+by: "Cẩm nang dành cho cảnh sát làng, trang 1"
 ---
 
-::: sofar
-**Chuyện đã qua.** Đến tối thứ Bảy, đèn nào trên cầu thang dài cũng phải sáng, khi ấy cửa thứ bảy mới mở. Ánh sáng đã leo qua chiếu nghỉ đầu tiên, và từ tối nay trước nhà nào cũng có đèn, vì ai cũng có thư. Nhưng ông Ixvern, người giữ đèn, vừa gọi qua ống nói từ dưới chân cầu thang. Bà thị trưởng đã nhìn qua ống nhòm, và có một bậc tối.
+Oliver dựng cổ áo lên và lấy chiếc kính lúp trong ngăn kéo bếp ra, vì bây giờ đã có một vụ án. Lá thư không ghi người gửi, mà lời buộc tội thì nặng: *Có một ngọn đèn của ông không bao giờ cháy.* Cậu muốn bắt đầu từ chân vách đá và hỏi cung từng ngọn đèn một.
+
+Ông giữ đèn đã làm đúng việc ấy suốt ba mươi năm. Ông biết người ta đi được bao xa.
+
+Alice vẫn ngồi bên bàn. "Giả sử lá thư nói đúng đi," cô bé nói. Vậy thì có những ngọn đèn không bao giờ cháy, có thể là một ngọn, có thể là một nghìn ngọn, có thể là tất cả kể từ một bậc nào đó trở lên. Trong số ấy có một ngọn đứng thấp hơn các ngọn kia. Ta biết gì về ngọn thấp nhất này?
+
+*Bạn hãy dừng một lát và tự mình làm thám tử.* Có ba điều tìm ra được mà không cần rời khỏi ghế.
+
+Ngọn ấy không phải đèn số $0$, vì đèn này do chính tay Oliver thắp. Vậy bên dưới còn một bậc. Ngọn đèn ở bậc dưới không phải thủ phạm, vì thủ phạm của ta là ngọn *thấp nhất*. Vậy ngọn dưới có ngày sẽ cháy, và ba phút sau cánh tay đồng của ngọn dưới thắp ngọn kế. Mà ngọn kế chính là thủ phạm, ngọn đèn không bao giờ cháy.
+
+![Hình 1. Thủ phạm thấp nhất, nếu có. Ngọn đèn ngay bên dưới có ngày sẽ cháy, và cánh tay của ngọn ấy vẫn tốt.](figs/01-vi.svg)
+
+Vậy thủ phạm không bao giờ cháy, mà thủ phạm lại được thắp. Hai điều ấy không thể cùng đúng, nên không có thủ phạm thấp nhất. Mà không có thủ phạm thấp nhất thì cũng không có thủ phạm nào. Lá thư nói sai, và không ai phải đứng dậy khỏi bàn.
+
+::: {.verse}
+**Kẻ thấp nhất**
+
+| Giả như có kẻ tối hoài,
+| Kẻ nào thấp nhất, ra ngoài khai ngay!
+| Đèn kề dưới cháy có ngày,
+| Cánh tay vươn tới, lửa bay sang liền.
+| Kẻ không cháy hóa cháy lên:
+| Làm gì có kẻ ấy trên đời này!
 :::
 
-Trong ống có tiếng lạch cạch, rồi một quả chuông nhỏ kêu leng keng.
+## Có phải lúc nào cũng có ngọn thấp nhất?
 
-"Ai cũng có chỗ của mình," giọng bà thị trưởng nói. "Có ghi trong danh sách. Tôi đã cho ghi mọi ngọn đèn từ mặt đất lên đến đám mây, và có một ngọn tối."
+Oliver không chịu cất kính. Cậu nghi ngờ hai chữ "thấp nhất". Đèn thì nhiều vô hạn, làm sao Alice biết là có một ngọn thấp nhất?
 
-"Cháu chào bà Grovexa," Alice nói. "Ngọn nào ạ?"
+Đó là một câu hỏi hay. Alice đã dùng ở đây một tính chất của các số tự nhiên, và tính chất ấy có tên, **nguyên lý sắp thứ tự tốt**: tập hợp số tự nhiên nào có ít nhất một số thì cũng có số nhỏ nhất.
 
-"Tôi rời mắt khỏi ống nhòm để ghi lại. Lúc nhìn lên lần nữa thì không tìm thấy nó đâu."
+*Bạn hãy lấy tay che cột cuối của bảng. Ở những dòng nào không có số nhỏ nhất?*
 
-"Nó có ở cao không ạ?"
+| Tập hợp | Số nhỏ nhất |
+|---|---|
+| $14$, $9$, $3$, $10$, $6$, $5$ | $3$ |
+| các số tự nhiên $n$ có $n\cdot n$ lớn hơn $50$ | $8$, vì $49$ còn nhỏ quá mà $64$ thì không |
+| các số chẵn $0,2,4,6,\dots$ | $0$ |
+| các ngọn đèn không bao giờ cháy | không có, vì tập hợp này rỗng |
+| các phân số $\frac12,\frac13,\frac14,\frac15,\dots$ | không có, sau mỗi số lại có một số nhỏ hơn |
+| các số âm $-1,-2,-3,\dots$ | không có, lúc nào cũng xuống thấp hơn được |
 
-"Cao hơn mấy ngọn này, thấp hơn mấy ngọn kia," bà Grovexa nói. "Tôi muốn nó sáng. Thứ Bảy tôi đến xem, mà tôi không đến để xem gần đủ đèn." Chuông lại kêu, và câu chuyện đến đó là hết.
+Hai dòng cuối có số trong đó mà vẫn không có số nhỏ nhất. Nhưng hai tập hợp ấy không gồm toàn số tự nhiên. Số tự nhiên chỉ có $0,1,2,3,\dots$, còn số âm thì không phải số tự nhiên. Các phân số cứ nhỏ dần mà vẫn nằm trên $0$, còn các số âm thì chẳng có đáy. Số tự nhiên thì có đáy, là phiến đá phẳng mang số $0$.
 
-![Hình 1. Tám giờ tối thứ Tư. Bà thị trưởng vừa nhìn thấy một thứ.](figs/1-telescope.svg)
+Vì sao điều đó giúp được ta? Giả sử có người mang đến một tập hợp số tự nhiên, và ta chỉ biết là trong đó có số $14$. Ta đi lên từ phiến đá, đến bậc nào cũng hỏi số của bậc ấy có trong tập hợp không. Có số $0$ không? Có số $1$ không? Chậm nhất là đến bậc $14$ thì câu trả lời là "có". Câu "có" đầu tiên cho ta số nhỏ nhất của tập hợp, vì mọi bậc bên dưới đã nói "không". Làm vậy chỉ tốn nhiều nhất $15$ câu hỏi, dù tập hợp có vô hạn số đi nữa.
 
-Oliver đã tỉnh dậy, trên trán dính một con cá trích. "Thế thì phải đi xem," cậu nói. "Xem hết."
+![Hình 2. Những câu hỏi từ bậc 0 đi lên, với tập hợp 14, 9, 3, 10, 6, 5. Số màu cam là số có trong tập hợp, và câu "có" đầu tiên ở bậc 3.](figs/02-vi.svg)
 
-"Hết là bao nhiêu ngọn?" Alice hỏi.
+## Cùng một điều, nhìn từ trên và từ dưới
 
-"Lên đến đó thì biết." Cậu đã quàng khăn vào cổ. "Tớ bắt đầu từ trên ngôi nhà cuối cùng rồi lên tới đám mây. Ngọn nào tớ cũng nhìn thẳng từ phía trước."
+Ở mục 7.1 ta đã đi lên: ngọn đầu cháy, ngọn nào cũng thắp ngọn kế, vậy tất cả đều cháy. Bây giờ ta đã nhìn xuống: nếu không phải tất cả đều cháy thì có một ngọn tối thấp nhất, và ngọn ngay bên dưới sẽ thắp ngọn ấy. Để làm vậy ta có cần thêm điều gì mới không?
 
-"Nếu cậu không tìm thấy thì sao?"
+Alice đặt hai chứng minh cạnh nhau. Trong cả hai chỉ có ngọn đèn đầu và cánh tay. Cần ngọn đèn đầu để bên dưới thủ phạm còn có một bậc. Cần cánh tay để thủ phạm không thể làm thủ phạm mãi.
 
-"Thì tớ quay lại nhìn cho kỹ hơn," Oliver nói. Cậu cầm lấy cái đèn xách, thêm một cây chổi, phòng khi nó là con gì có chân, rồi đi mất.
+![Hình 3. Một cầu thang và hai cách nhìn. Nhìn từ dưới, ánh sáng đi từ ngọn này sang ngọn kia. Nhìn từ trên, ta hỏi ngọn tối thấp nhất ở đâu.](figs/03-vi.svg)
 
-## Ngọn lửa nhỏ nhất
+Vậy chứng minh quy nạp nào cũng kể lại được thành truyện trinh thám. Lấy số nhỏ nhất mà khẳng định sai. Số ấy không phải số đầu tiên, vì ở đó ta đã thử rồi. Với số ngay trước đó thì khẳng định đúng, vì nếu không, chính số trước ấy mới là số nhỏ nhất. Khi đó bước quy nạp làm cho khẳng định đúng cả với số của ta, và thủ phạm biến mất.
 
-Cô bưu tá đã trải chỗ ngủ cho họ giữa đống bưu kiện. Trên tường treo một ngọn đèn dầu nhỏ.
+Theo chiều ngược lại cũng được. Giả sử ta chỉ tin vào quy nạp, và có người mang đến một tập hợp số tự nhiên rồi bảo là nó không có số nhỏ nhất. Vậy số $0$ không nằm trong đó, vì nếu có thì $0$ là số nhỏ nhất. Số $1$ cũng không nằm trong đó, vì bây giờ nếu có thì $1$ là số nhỏ nhất. Cứ thế, nếu không số nào trong $0,1,\dots,n$ nằm trong tập hợp thì $n+1$ cũng không. Theo quy nạp mạnh, chẳng có số nào nằm trong đó, và tập hợp ấy rỗng. Vậy tập hợp nào có ít nhất một số thì có số nhỏ nhất. Từ nguyên lý này suy ra được nguyên lý kia, và ngược lại.
 
-"Ông tắt nhé?" giáo sư hỏi.
+## Hai cái sàn làm thành một
 
-"Thế thì Oliver không tìm được cửa mất," Alice nói. "Ông vặn nhỏ lại đi ạ. Nhỏ hết mức, nhưng đừng tắt."
+Vậy cần gì đến hai cách kể? Vì có lúc ta chỉ nghĩ ra được một trong hai.
 
-Giáo sư vặn bấc cho đến khi ngọn lửa chỉ còn cao một nửa. "Thế này à?"
+Ông giữ đèn có hai cái sàn vuông to bằng nhau, lát bằng những viên gạch vuông nhỏ. Ông muốn gỡ hết gạch lên rồi lát lại thành *một* cái sàn vuông lớn, không thừa viên nào và không thiếu viên nào. Hai cái sàn ấy phải to bao nhiêu? Oliver bắt đầu thử. Phần lớn đều lệch xa. Hai cái sàn cạnh $3$ có $18$ viên, thừa hai viên so với sàn $4$ nhân $4$, mà thiếu bảy viên so với sàn $5$ nhân $5$. Cậu chỉ ghi lại những lần suýt được.
 
-"Nhỏ nữa ạ."
+| Cạnh mỗi sàn nhỏ | Số gạch của cả hai | Cạnh sàn lớn | Số gạch sàn lớn cần | Kết quả |
+|---:|---:|---:|---:|---|
+| $1$ | $2$ | $1$ | $1$ | thừa một viên |
+| $2$ | $8$ | $3$ | $9$ | thiếu một viên |
+| $5$ | $50$ | $7$ | $49$ | thừa một viên |
+| $12$ | $288$ | $17$ | $289$ | thiếu một viên |
+| $29$ | $1682$ | $41$ | $1681$ | thừa một viên |
 
-Ông vặn xuống một nửa của một nửa ấy. "Giờ thì sao?"
+"Chỉ một viên! Lần sau thế nào cũng được," Oliver nói, rồi lại cắm cúi tính.
 
-"Vẫn chưa phải nhỏ nhất ạ."
+Alice đặt hai cái sàn $5$ nhân $5$ *vào trong* sàn lớn, ở hai góc đối nhau. Chúng chồng lên nhau ở giữa, còn ở hai góc kia thì nền để trống.
 
-Ông lại vặn xuống một nửa nữa. Chỉ còn thấy một đốm. "Nó đang cháy đấy," ông nói. "Mà cái này ông cũng lấy được một nửa. Giá mà ngón tay ông đủ khéo." Ông nhìn Alice qua phía trên cặp kính. "Cháu vừa đặt ông món gì ấy nhỉ?"
+![Hình 4. Hai cái sàn 5 nhân 5 nằm trong sàn 7 nhân 7. Hình vuông đậm được phủ hai lần, hai hình vuông trắng còn trống.](figs/04-vi.svg)
 
-"Ngọn lửa nhỏ nhất mà chưa tắt," Alice nói chậm rãi. "Nhưng làm gì có. Ông đưa cháu ngọn nào thì một nửa của nó cũng nhỏ hơn. Mà vẫn chưa tắt."
+Phần chồng nhau có cạnh $5+5-7=3$, vậy có $9$ ô được phủ hai lần. Mỗi góc trống có cạnh $7-5=2$, và cả hai góc là $8$ ô. Nếu gỡ lớp gạch trên ở giữa rồi đem lấp hai góc thì thừa một viên. Đó chính là viên thừa trong bảng.
 
-"Thế thì ông dừng ở đây," giáo sư nói, "vì ông buồn ngủ rồi." Ông nằm xuống sau một gói bưu kiện, và lát sau gói bưu kiện bắt đầu ngáy.
+Bây giờ giả sử ở đâu đó có những cái sàn mà làm như vậy thì vừa khít. Hãy lấy bộ sàn *nhỏ nhất* trong số ấy. Khi đó số gạch nằm chồng phải lấp vừa khít hai góc trống. Nhưng như thế nghĩa là hai hình vuông nhỏ ghép lại thành một hình vuông lớn hơn, không thừa và không thiếu. Đó là những cái sàn thật, không phải sàn rỗng: sàn lớn to hơn sàn nhỏ, nên mỗi góc trống có cạnh ít nhất là $1$. Vậy có bộ sàn còn nhỏ hơn mà cũng vừa khít, trong khi ta đã lấy bộ nhỏ nhất.
 
-Alice nằm ngửa, nghĩ đến Oliver. Cậu đang xem hết ngọn này đến ngọn khác. Xui thì cậu xem một trăm ngọn, ngọn nào cũng sáng, và cậu vẫn chẳng biết gì về ngọn kế tiếp. Giá mà biết trước phải nhìn vào đâu.
+![Hình 5. Nếu hình lớn vừa khít thì hình vuông ở giữa phải to bằng hai hình vuông ở góc cộng lại. Đó vẫn là bài toán cũ với những cái sàn nhỏ hơn.](figs/05-vi.svg)
 
-Cứ cho là từ đây lên đến đám mây có những bậc tối. Một bậc, năm bậc hay cả đống, và không ai nói cho bạn biết là những bậc nào. Bạn chỉ được xem một bậc trong số đó, và bạn được chọn: không phải bằng số, mà bằng lời. Bạn muốn xem bậc nào? Và trước khi đi đến đó, bạn đã biết gì về bậc nằm ngay dưới nó?
+Thủ phạm lại bị bắt: từ bộ nhỏ nhất, ta làm ra một bộ nhỏ hơn. Vậy không có những cái sàn như thế, và Oliver được nghỉ. Cậu mừng lắm, vì cậu đã tính đến $169$.
 
-## Bậc tối thấp nhất
+Mấy cái sàn thì liên quan gì đến phân số? Gọi cạnh sàn nhỏ là $b$ và cạnh sàn lớn là $a$. Vừa khít nghĩa là $a\cdot a=2\cdot b\cdot b$. Chia cả hai vế cho $b\cdot b$, ta được $\frac ab\cdot\frac ab=2$. Với hai cạnh $5$ và $7$ thì $\frac75\cdot\frac75=\frac{49}{25}$, gần bằng $2$. Vì không bao giờ có sàn vừa khít nên không có phân số nào nhân với chính nó mà được $2$. Số dương làm được điều đó gọi là $\sqrt2$. Vậy $\sqrt2$ không viết được thành phân số, và người ta nói nó không phải *số hữu tỉ*. Máy tính bỏ túi hiện $1{,}41421356$. Đó là một phân số, nên chỉ có thể gần đúng.
 
-Alice ngồi bật dậy.
+::: {.verse}
+**Hai cái sàn**
 
-"Cháu không muốn xem *một* bậc tối," cô nói vào bóng đêm. "Cháu muốn xem bậc thấp nhất."
+| Hai sàn đặt lọt sàn to,
+| Còn hai góc trống, đem so chỗ chồng.
+| Nếu mà vừa khít như mong,
+| Lại ra sàn nhỏ nằm trong đó rồi.
+| Nhỏ thêm, nhỏ nữa, một hồi
+| Số nào cũng đến đáy thôi, hết đường.
+:::
 
-"Sao lại thế?" cô bưu tá nói từ giường mình. Hai que đan vẫn lách cách. Cô đan được mà không cần đèn.
+## Oliver xóa sổ các phân số
 
-"Vì về nó thì cháu biết một điều mà về mấy bậc kia cháu không biết. Dưới bậc tối thấp nhất thì không còn bậc tối nào nữa. Tức là bên dưới sáng hết." Cô ngừng lại. "Nếu như có bậc thấp nhất."
+Oliver thích cách chứng minh này đến mức đem dùng ngay cho một chuyện khác. *Không có phân số dương nào cả. Vì nếu có thì ta lấy được phân số dương nhỏ nhất. Một nửa của số ấy vẫn là phân số dương, mà lại nhỏ hơn. Mâu thuẫn, vậy không có phân số dương nào.*
 
-"Sao lại không có?"
+Lúc nói câu ấy, trên tay cậu là nửa quả táo. Dòng nào sai?
 
-"Ngọn lửa ban nãy cũng có cái nào nhỏ nhất đâu ạ."
+![Hình 6. Cứ chia đôi mãi, và không bao giờ đến được số 0.](figs/06-vi.svg)
 
-Hai que đan cũng im. Rồi cô bưu tá bật cười. "Cháu ơi," cô nói, "ngày nào cô chẳng đi xuống cầu thang này. Cô chưa bao giờ đi xuống mãi mãi cả. Cháu đứng ở một bậc tối. Nếu phía dưới còn bậc tối khác thì cháu xuống bậc ấy. Rồi lại xuống nữa. Nhưng thế nào cũng đến mặt đất."
+Đó là dòng "ta lấy được phân số dương nhỏ nhất". Với số tự nhiên, hễ trong tập hợp có một số nào đó thì được nói như vậy. Với phân số thì không ai hứa điều ấy. Điều Oliver đã chứng tỏ là không có phân số dương *nhỏ nhất*, và điều này đúng. Từ "không có số nhỏ nhất" chỉ đi được đến "không có số nào" ở nơi mà mỗi tập hợp không rỗng đều có số nhỏ nhất. Vậy trước khi lấy cái nhỏ nhất, phải hỏi: nhỏ nhất trong những gì?
 
-"Ngọn lửa thì chia đôi được mãi," Alice nói, "còn bậc thang thì không. Từ bậc chín mươi, xuống nhiều nhất cũng chỉ chín mươi lần." Cô quấn chăn quanh vai, đi đi lại lại giữa đống bưu kiện. "Vậy là nếu có bậc tối thì có một bậc tối thấp nhất. Cháu không biết nó ở đâu. Cũng không cần biết. Cháu cứ gọi nó là thủ phạm."
+## Con đường đã đi
 
-"Thế nó đã làm gì?"
+![Hình 7. Cái gì dựa vào cái gì. Chứng minh bằng thủ phạm nhỏ nhất đứng trên đúng ba điều như ở mục 7.1.](figs/07-vi.svg)
 
-"Khoan ạ. Nó có ở dưới đất không? Không, dưới đó là đèn của ông Ixvern, ông ngồi ngay bên cạnh. Nó có ở trước nhà ai không?"
+Còn một chuyện phải làm cho rõ. Ai lại viết một lá thư như thế, và vì sao? Đến tối, họ xuống thung lũng rồi ngoái nhìn lại. Các ngọn đèn xếp thành hàng trên vách đá, và có một chỗ khuyết, rõ như một chiếc răng rụng, ở đèn số $9$.
 
-"Mấy nhà ấy đang đọc thư cả," cô bưu tá nói. "Cô đánh dấu đủ rồi."
+Họ leo lên đến nơi. Đèn số $9$ đang cháy. Ngồi trước đèn, quay lưng về phía thung lũng, là Euclid, con mèo đen thích những chỗ ấm. Người viết thư đã thấy một điều có thật, hết tối này đến tối khác, rồi rút ra từ đó một kết luận sai.
 
-"Vậy thì ngay dưới nó có một bậc, và đèn ở đó có bàn tay." Alice nói mỗi lúc một chậm. "Mà ngọn ấy đang sáng. Nó *phải* sáng, chứ không thì chính nó mới là bậc tối thấp nhất. Mà đèn đã sáng thì nóng lên, bàn tay duỗi ra và vặn chốt của ngọn kế tiếp. Mà ngọn kế tiếp là..."
-
-Im phăng phắc. Cả gói bưu kiện cũng thôi ngáy.
-
-"Là nó," Alice nói. "Vậy là nó sáng."
-
-"Một ngọn tối mà sáng," cô bưu tá nói.
-
-"Làm gì có thứ ấy. Vậy là không có bậc tối thấp nhất." Cô đứng giữa phòng, hai tay dang rộng, cái chăn nằm dưới sàn. "Mà nếu có bậc tối nào thì đã phải có một bậc thấp nhất! Vậy là không có bậc tối nào! *Không* bậc nào hết! Sáng cả, lên đến tận đám mây, mà cháu còn chưa bước ra khỏi cửa!"
-
-![Hình 2. Cứ cho là có mấy bậc tối. Dưới bậc tối thấp nhất có một người hàng xóm, và ngọn ấy đang sáng.](figs/2-culprit.svg)
-
-"Viết ra giấy cho ông," giọng giáo sư vọng ra từ sau gói bưu kiện. "Kẻo sáng mai ông lại tưởng mình nằm mơ."
-
-## Nhưng tôi đã nhìn thấy
-
-Alice thổi còi vào ống nói. Một lúc sau thì chuông kêu.
-
-"Không có bậc tối nào ạ," Alice nói. "Cháu chứng minh được."
-
-"Tôi đã nhìn thấy nó," bà Grovexa nói.
-
-Alice mở miệng rồi lại ngậm vào. Cô lần lại từ đầu, ngón tay di trên tường. Đèn của ông Ixvern. Mấy ngôi nhà. Mấy bàn tay. Bậc thấp nhất. Vẫn đúng.
-
-"Nó trông thế nào ạ?" cô bèn hỏi.
-
-"Tối," bà thị trưởng nói. "Bậc tối thì trông như thế. Tôi chẳng thấy đèn đâu, chỉ thấy một cái gì đen đen. Trên đầu có hai cái chóp."
-
-"Hai cái chóp ạ?"
-
-"Rồi nó liếm lông," bà Grovexa nói. "Tôi cũng thấy lạ. Cái đó không có trong danh sách."
-
-Gần nửa đêm cửa mở, Oliver bước vào cùng với cả đống tuyết. "Một trăm tám mươi mốt," cậu nói qua lớp khăn. "Rồi đến mây. Ngọn nào cũng sáng. Tớ nhìn thẳng từng ngọn một." Cậu dựng cây chổi vào tường. "Chắc tớ bỏ sót rồi. Để tớ quay lại."
-
-"Oliver," Alice nói. "Có ngọn nào phía trước có gì không?"
-
-"Không. Tuyết thôi." Cậu nghĩ. "Có một ngọn thì không có tuyết. Có một khoảng tròn khô ráo, ngay trước mặt kính. To chừng này." Cậu giơ hai tay ra như đang bê một cái bánh. Rồi cậu nhìn hai tay mình. "*Không thể nào*," cậu nói.
-
-![Hình 3. Thứ mà bà thị trưởng đã thấy trong ống nhòm.](figs/3-euclid.svg)
-
-"Chỗ ấy ấm," giáo sư nói.
+Oliver cất kính lúp vào ngăn kéo. Ở đó, dưới đống tem, cậu tìm thấy một xấp giấy cũ, tờ nào cũng có đánh số. Tờ số $8$ viết: *Trước hết làm theo tờ số $7$. Rồi chuyển cái lớn nhất. Rồi làm theo tờ số $7$ một lần nữa.* Làm sao tuân theo được một tờ giấy chỉ biết bảo ta đi xem tờ giấy khác?
 
 ## Bí mật toán học
 
-Các số tự nhiên là $0,1,2,3,\dots$ Quy tắc Alice đã dùng tên là **nguyên lý thứ tự tốt**:
+> **Nguyên lý sắp thứ tự tốt.** Mỗi tập hợp số tự nhiên không rỗng đều có phần tử nhỏ nhất.
+>
+> **Chứng minh bằng phản ví dụ nhỏ nhất.** Với mỗi số tự nhiên $n\ge m$, cho $P(n)$ là một mệnh đề. Giả sử không phải tất cả đều đúng. Khi đó có số $k\ge m$ nhỏ nhất mà $P(k)$ sai. Nếu từ đó suy ra mâu thuẫn thì $P(n)$ đúng với mọi $n\ge m$.
+>
+> **Căn bậc hai của hai.** Không có hai số tự nhiên $a$ và $b$ nào với $b\ge1$ và $a^2=2b^2$. Vậy $\sqrt2$ không phải số hữu tỉ.
+>
+> **Vì sao.** Gọi $b$ là số nhỏ nhất mà có một số $a$ như thế. Khi đó $b<a<2b$, nên $a-b$ ít nhất là $1$ và nhỏ hơn $b$. Nhưng
+> $$(2b-a)^2-2(a-b)^2=2b^2-a^2=0,$$
+> nên $a-b$ là một số còn nhỏ hơn mà cũng như thế.
 
-$$\text{mỗi tập khác rỗng các số tự nhiên đều có phần tử nhỏ nhất.}$$
+"$b<a<2b$" đúng vì $2b^2$ nằm giữa $b^2$ và $(2b)^2=4b^2$. Trong dòng cuối, $2b-a$ là cạnh của hình vuông được phủ hai lần, còn $a-b$ là cạnh của một góc trống. Bạn có thể kiểm tra phép tính bằng cách mở ngoặc: $4b^2-4ab+a^2-2a^2+4ab-2b^2$.
 
-Trong đó có hai chỗ không bỏ được. *Khác rỗng*, vì nếu chẳng có gì tối thì cũng chẳng có bậc tối thấp nhất. Và *số tự nhiên*, vì các phân số lớn hơn $0$ không có phân số nhỏ nhất. Nếu $q$ là một phân số như thế thì $\tfrac q2$ nhỏ hơn mà vẫn lớn hơn $0$. Các số nguyên, kể cả số âm, cũng không có số nhỏ nhất. Ở đó cầu thang cứ xuống mãi, không gặp mặt đất.
+## Sổ tay của Alice
 
-![Hình 4. Từ bậc tám, xuống tám bậc là đến đất. Còn với những ngọn lửa thì lúc nào cũng còn một ngọn nữa.](figs/4-down.svg)
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Thủ phạm nhỏ nhất | Ngọn đèn thấp nhất không bao giờ cháy | Mọi khẳng định có chữ "với mỗi số tự nhiên" |
+| Có số nhỏ nhất | Câu "có" đầu tiên trên đường đi lên từ $0$ | Nhờ đó ta được phép lấy số ấy |
+| Đi lên và đi xuống | Một cầu thang, hai cách nhìn | Quy nạp và thủ phạm nhỏ nhất là cùng một nguyên lý |
+| Từ cái nhỏ nhất làm ra cái nhỏ hơn | Hai cái sàn nằm trong một cái sàn lớn | Chứng minh rằng một thứ không tồn tại |
+| Hỏi: trong những gì | Nửa quả táo | Với phân số, có khi không có số nhỏ nhất |
 
-Vì sao nguyên lý này đúng? Giả sử một tập $S$ các số tự nhiên không có phần tử nhỏ nhất. Khi đó $0$ không nằm trong $S$, vì nếu có thì nó là nhỏ nhất. Và nếu không số nào trong $0,1,\dots,k$ nằm trong $S$ thì $k+1$ cũng không, vì nếu có thì nó là nhỏ nhất. Theo quy nạp mạnh, quy tắc của truyện 7.3, không số nào nằm trong $S$ cả. Vậy chỉ có tập rỗng là không có phần tử nhỏ nhất.
+## Thử nghĩ xem
 
-Còn đây là chứng minh của Alice, theo cách người ta viết. Cho $P(0)$ đúng, và với mỗi $k$, từ $P(k)$ suy ra $P(k+1)$. *Giả sử* $P(n)$ sai với một số $n$ nào đó. Khi đó trong những số như thế có số nhỏ nhất, gọi là $m$. Nó không phải là $0$, vì $P(0)$ đúng. Vậy $m=k+1$, mà $k$ nhỏ hơn $m$, nên $P(k)$ đúng. Nhưng thế thì $P(k+1)$ đúng, tức là $P(m)$ đúng. Không thể như vậy được. Vậy $P(n)$ đúng với mọi $n$.
+1. Lấy một số tự nhiên $n\ge2$ và ước nhỏ nhất lớn hơn $1$ của $n$. Với $91$, ước ấy là $7$. Vì sao ước ấy lúc nào cũng là số nguyên tố?
+2. Những cái sàn cạnh $12$ và cạnh $17$ thiếu một viên. Hãy đặt vào nhau như ở Hình 4. Phần chồng nhau và các góc trống có cạnh bao nhiêu?
+3. Hãy kể chứng minh của $1+2+\dots+n=\frac{n(n+1)}2$ với $n\ge1$ thành một truyện trinh thám.
 
-Thế là từ nguyên lý ta có quy nạp, còn trước đó từ quy nạp ta có nguyên lý. Vẫn một cầu thang ấy, lúc thì nhìn từ dưới lên, lúc thì nhìn từ trên xuống. Nên dùng cái nào? Nếu bạn thấy ánh sáng đi tiếp ra sao thì dùng quy nạp. Nếu không thấy, hãy dùng **phản ví dụ nhỏ nhất**: cứ cho là có chỗ hỏng, nhìn vào số nhỏ nhất bị hỏng, rồi dùng điều này: dưới nó mọi thứ đều ổn.
-
-::: {.play #how-low}
-![](figs/play-still.svg)
-
-**Ai nhỏ nhất?** Ở đây có năm túi số. Với mỗi túi, hãy chỉ ra số nhỏ nhất trong đó, hoặc nói là không có. Cẩn thận nhé, ai sai sẽ được cho xem một số nhỏ hơn. Có một túi mà cứ tìm từ trên xuống thì sẽ bị lạc. Trên giấy, hãy lấy các tập hợp trong câu đố đầu tiên, rồi để người khác thử tìm số nhỏ hơn số bạn nêu.
+::: {.answers}
+**Lời giải.** 1. Giả sử ước ấy lại có một ước lớn hơn $1$ và nhỏ hơn chính ước ấy. Ước mới này cũng là ước của $n$, mà lại nhỏ hơn ước nhỏ nhất. Vậy không có ước mới nào, và ước ban đầu là số nguyên tố. 2. Phần chồng nhau có cạnh $12+12-17=7$, mỗi góc trống có cạnh $17-12=5$. Vậy $49$ ô được phủ hai lần, $50$ ô còn trống, và thiếu một viên. Đó chính là dòng ngay trước trong bảng. 3. Gọi $k$ là số nhỏ nhất mà khẳng định sai. Số ấy không phải $1$, vì $1=\frac{1\cdot2}2$. Với $k-1$ thì khẳng định đúng, nên $1+\dots+(k-1)=\frac{(k-1)k}2$. Cộng thêm $k$, ta được $\frac{k(k+1)}2$. Vậy rốt cuộc khẳng định đúng cả với $k$.
 :::
 
-## Thử tại nhà: hạt dẻ và hạt đậu
+## Ghi chú lịch sử
 
-Bỏ ba hạt dẻ và bốn hạt đậu vào một cái bát. Hai người chơi lần lượt. Mỗi lượt, hoặc lấy ra một hạt đậu, hoặc lấy ra một hạt dẻ rồi bỏ thêm vào bao nhiêu hạt đậu cũng được, mười hạt, một trăm hạt hay cả gói. Ai lấy hạt cuối cùng thì thắng.
+**Tổng của hai số chính phương.** Năm 1659, Pierre de Fermat, một luật sư ở Toulouse, gửi cho Christiaan Huygens một bản kể về những điều ông đã tìm ra về các số. Trong đó ông mô tả một phương pháp mà ông gọi là lùi vô hạn. Nếu một điều nào đó xảy ra được thì từ đó ông làm ra cũng điều ấy với những số tự nhiên nhỏ hơn, rồi nhỏ hơn nữa, mà như vậy thì không thể kéo dài mãi. Ông nói rằng nhờ đó ông còn chứng tỏ được một số loại số nguyên tố lúc nào cũng là tổng của hai số chính phương. Ông không viết những số nhỏ hơn ấy tìm ra bằng cách nào. Về sau Leonhard Euler phải tự làm phần này. Hai cái sàn của ông giữ đèn cũng đi xuống theo lối ấy.
 
-Nếu cả hai đều muốn thì có chơi được mãi mãi không? Thử xem. Có thể kéo dài ván chơi hơn bất cứ buổi chiều nào, và trước khi bắt đầu không ai nói được nó sẽ dài bao lâu. Nhưng lần nào nó cũng hết. Số hạt dẻ không bao giờ tăng. Vậy hãy nhìn vào số hạt dẻ *ít nhất* từng có trong bát. Từ lúc đó không ai lấy hạt dẻ nữa, nên cũng không ai bỏ thêm đậu. Khi ấy mỗi lượt lấy đi một hạt đậu, mà đậu thì chỉ có chừng ấy hạt. Cầu thang của Alice có mặt đất, và cầu thang này cũng có, tuy nó khúc khuỷu hơn nhiều.
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Pierre de Fermat", MacTutor History of Mathematics Archive.*
 
-## Câu đố
+**Không có số nào tẻ nhạt.** Có một chuyện đùa dùng cách chứng minh này, Martin Gardner đã cho in năm 1958. Giả sử có những số tự nhiên không thú vị. Vậy có số nhỏ nhất trong những số không thú vị. Nhưng làm số nhỏ nhất trong những số không thú vị thì thú vị quá đi chứ! Vậy không có số nào không thú vị. Chứng minh này cùng một dạng với chứng minh về các ngọn đèn. Chỗ yếu nằm ở nơi khác: với ngọn đèn nào thì chữ "cháy" cũng có nghĩa rõ ràng, còn chữ "thú vị" thì chưa ai nói chính xác là gì, mà thiếu điều đó thì không có tập hợp nào để lấy ra số nhỏ nhất.
 
-1. Những tập nào sau đây có phần tử nhỏ nhất, và đó là số nào? (a) các số tự nhiên $n$ với $n^2>200$; (b) các phân số lớn hơn $1$; (c) các số nguyên từ $-5$ trở lên; (d) các số tự nhiên lớn hơn $7$ và nhỏ hơn $8$.
-2. Oliver có một chứng minh rằng không có phân số nào lớn hơn $0$. "Giả sử có. Tớ lấy phân số nhỏ nhất, gọi là $q$. Thế thì $\tfrac q2$ nhỏ hơn mà vẫn lớn hơn $0$. Vô lý, vậy là không có." Sai ở đâu?
-3. Giả sử viết được $\sqrt2$ thành phân số. Khi đó có những số tự nhiên $b\ge 1$ mà $b\sqrt2$ cũng là số tự nhiên. Lấy số nhỏ nhất trong đó và đặt $a=b\sqrt2$. Bây giờ hãy nhìn $a-b$. Hãy chỉ ra rằng nó nhỏ hơn $b$, và $(a-b)\sqrt2$ là một số tự nhiên. Chuyện gì đã xảy ra?
-
-::: answers
-**1.** (a) $15$, vì $14^2=196$ và $15^2=225$. (b) Không có: nếu có $q$ thì số nằm chính giữa $1$ và $q$ cũng có, mà nó nhỏ hơn. (c) $-5$. Các số này không phải đều là số tự nhiên, nhưng cầu thang có mặt đất. (d) Không có, vì tập này rỗng. **2.** Ở mấy chữ "phân số nhỏ nhất". Có phần tử nhỏ nhất là điều đúng với các tập số tự nhiên. Với phân số thì chưa ai hứa như thế. Chứng minh ấy chỉ cho thấy không có phân số *nhỏ nhất* lớn hơn $0$, và điều này thì đúng. **3.** Từ $1<\sqrt2<2$ ta có $b<a<2b$, nên $0<a-b<b$. Và $(a-b)\sqrt2=a\sqrt2-b\sqrt2=2b-a$, vì $a\sqrt2=b\cdot 2$. Đó là số tự nhiên. Vậy $a-b$ là một số nhỏ hơn cùng loại, trong khi $b$ đã là số nhỏ nhất. Vậy không có số $b$ nào như thế, và $\sqrt2$ không phải là phân số.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Chứng minh của Alice chỉ chắc bằng câu nói về những bàn tay: *đèn đã sáng thì thắp ngọn kế tiếp*. Cô chưa kiểm tra câu ấy với từng bàn tay. Cô biết nó vì mọi bàn tay đều làm theo một bản vẽ, và vì bên dưới đám mây trời không lạnh hơn thường ngày. Đèn thật còn có thể hết dầu. Chứng minh không giữ cho đèn cháy. Nó nói điều gì xảy ra nếu các bàn tay làm việc, và khi vẫn có chỗ tối, nó nói phải nhìn vào đâu: vào bậc ngay dưới bậc tối thấp nhất.
-
-## Trên bến tàu
-
-Ông Ixvern phải ghi chứng minh ấy vào danh sách của bà thị trưởng, nhưng ông chỉ rảnh một tay, tay kia còn cầm ống. "Làm sao cho ông nhớ được ấy," ông nói. Thế là họ làm cho ông nhớ được.
-
-::: verse
-| Nếu còn bậc tối ngoài kia,
-| cứ lần cho hết, chớ lìa giữa chừng.
-| Bậc đen thấp nhất, xin đừng
-| ngờ cho bậc nhất, lửa bừng đã lâu.
-| Ngay bên dưới nó, đêm thâu,
-| một đèn đang sáng bắc cầu thắp lên.
-| Thắp rồi, sao gọi là đen?
-| Thế thì chẳng có bậc đen dưới cùng.
-:::
-
-"Tôi đã ghi: không có," bà Grovexa nói. "Thế là chẵn." Nghe giọng thì biết bà hài lòng.
-
-Sáng thứ Năm họ leo lên dọc theo những ngọn đèn đang sáng. Ở ngọn thứ một trăm mười hai phía trên mấy ngôi nhà có một khoảng tròn khô ráo trước mặt kính, và từ đó một hàng dấu chân mèo đi tiếp lên trên, thẳng tắp. Rồi họ vào trong mây. Cứ như đi xuyên qua một cái khăn ướt. Ra đến phía bên kia thì trời xanh ngắt, và lạnh đến nỗi cái khăn của Oliver cứng đơ, chìa ra như tấm ván.
-
-Lên thêm mười một bậc thì tối.
-
-"Nó kia rồi," Alice nói. "Bậc tối thấp nhất."
-
-"Nhưng làm gì *có*!" Oliver kêu lên. "Cậu chứng minh rồi mà!"
-
-"Đến đám mây thôi," Alice nói. Cô không hề nhìn ngọn đèn tối. Cô nhìn ngọn ngay bên dưới. Nó đang cháy, nó ấm, còn bàn tay đồng của nó thì buông xuống, cứng đờ và trắng xóa sương giá. Nó đã cố duỗi hết sức. Giữa bàn tay và cái chốt kế tiếp còn một khe hở bằng một ngón tay.
-
-"Lạnh quá, đồng không chịu nổi," giáo sư nói.
-
-Chắc đã có người biết trước chuyện này. Trên ngọn đèn tối không có chốt cho bàn tay nào vặn. Ở đó có một bộ dây cót với tay quay, và phía trên, sau một tấm kính, treo một lá thư. Ngọn kế tiếp cũng có, ngọn kế nữa cũng có, tất cả là mười ngọn.
-
-Oliver chùi lớp sương trên lá thư thứ hai rồi đọc. Cậu đọc lại lần nữa. "Nó dặn phải lên dây mấy vòng," cậu nói. "Nhưng nó không nói là mấy vòng."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Người ấy là ai? · Ông luật gia đi xuống**
-
-Pierre de Fermat là luật gia ở Toulouse vào thế kỷ 17, và ông làm toán ngoài giờ. Năm 1659 ông nhờ chuyển cho Christiaan Huygens một lá thư, trong đó ông tả phép "xuống vô hạn" của mình. Giả sử một số nguyên tố dạng $4k+1$ không phải là tổng của hai số chính phương. Khi ấy, ông nói, có một số nhỏ hơn cùng loại, rồi lại một số nhỏ hơn nữa, mà không thể xuống mãi như thế được. Tìm số nhỏ hơn ấy bằng cách nào thì trong thư ông không giải thích. Về sau chính Leonhard Euler đã lấp chỗ trống đó.
-
-*Nguồn: MacTutor History of Mathematics, Pierre de Fermat.*
-:::
-
-::: card
-**Có người đã nhầm · Con số nhạt nhẽo đầu tiên**
-
-Có chia được các số thành số thú vị và số nhạt nhẽo không? Cứ cho là có số nhạt nhẽo. Khi ấy trong đó có một số nhỏ nhất. Nhưng số nhạt nhẽo nhỏ nhất trên đời thì hẳn là đặc biệt, vậy nó thú vị. Vậy không có số nhạt nhẽo nào. Năm 1958 Martin Gardner đã viết về câu đùa này. Nguyên lý thứ tự tốt được dùng đúng. Chỗ nhầm nằm ở nơi khác: chưa ai nói rõ "thú vị" nghĩa là gì, và trong lúc ta đọc, chữ ấy đã đổi nghĩa.
-
-*Nguồn: Wolfram MathWorld, Interesting Number Paradox, có dẫn Martin Gardner, Scientific American 198, 1958, trang 96.*
-:::
-
-::: links
-**Truyện sau:** 7.5, *Quy tắc tự gọi tên mình*. Mười lá thư, lá nào cũng nói về một lá khác. Oliver nghĩ như thế là bị cấm.
-
-**Quay lại:** 7.3, *Con tem bốn xu và con tem năm xu*. Ở đó, một chứng minh được phép hỏi mọi người ở dưới. Dưới bậc tối thấp nhất thì đèn nào cũng sáng, và đó cũng chính là sự cho phép ấy.
-
-**Bưu thiếp từ ga S10** (Số nguyên và số hữu tỉ): *"Alice thân mến, cháu đã đặt phân số nhỏ nhất lớn hơn không. Thứ Hai chúng tôi gửi một phần hai, thứ Ba gửi một nửa của nó, và từ đó đến nay chưa nghỉ ngày nào. Khi nào nhận được, xin viết cho chúng tôi. Edmund & Sons."*
-
-**Trong Math3 Handbook:** F1, mục 7.4, định lý `thm:well-ordering`, mệnh đề `prop:well-ordering-gives-induction`, các ví dụ `ex:ind-sqrt-two` và `ex:ind-prime-divisor`, chỗ dễ sai `pit:ind-not-well-ordered` và hình `fig:least-element`.
-:::
+*Nguồn: Eric W. Weisstein, "Interesting Number Paradox", MathWorld.*
