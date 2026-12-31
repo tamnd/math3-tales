@@ -1,248 +1,168 @@
 ---
 title: The Twin Who Was Forgotten
+form: 2
+quote: "They greet me every morning. I should like it better if they meant me."
+by: "The other baker"
 ---
 
-::: sofar
-**The story so far.** The iron bar at the grille takes the hands of 240 people, and the Book has 239. The man who is missing is Gavonn. To put him into a guild, one must know the rule by which people belong together, and nobody remembers it. A good rule passes three questions. *Are you together with yourself? And the other way round? And does it pass on?* In the night a small bell rang twice, and thirty-six windows turned yellow.
+Every evening the smoke of a thirteenth chimney rose above a street of twelve houses. Nobody mentioned it. People see what stands in their lists, and in all the lists of this town there were twelve houses and twelve people.
+
+On Wednesday morning the mayor was in high spirits. He had four banners in the cupboard of the town hall, and now he had a rule for four guilds. The day before, the town had made three questions for such rules: does each one belong with himself, does it hold both ways, and does it pass on? This rule had not even been afraid of them. It was as old as the lane, and the children used it for a game:
+
+*Two people belong together if one can walk from the door of the one to the door of the other in steps of four houses.*
+
+## Steps of four houses
+
+Alice and Oliver tried it out with Professor Abel, up and down the lane. One may walk in both directions, and one may also take no step at all.
+
+| From | To | Walk | Difference of the numbers |
+| --- | --- | --- | --- |
+| 1 | 9 | two steps forward | $8=4\cdot2$ |
+| 9 | 5 | one step back | $-4=4\cdot(-1)$ |
+| 7 | 7 | no step | $0=4\cdot0$ |
+| 1 | 5 | one step forward | $4=4\cdot1$ |
+| 2 | 5 | impossible | $3$ is not a multiple of $4$ |
+
+Then they put the three questions, and each got its answer with the feet. Does each one belong with himself? Yes, he takes no step and is already there. Does it hold both ways? Yes, whoever can walk there can walk back. Does it pass on? If a walk leads from $1$ to $9$ and another from $9$ to $5$, one can put them together, and the whole walk leads from $1$ to $5$.
+
+![Figure 1. The three yes answers. No step, the way back, and two walks that are joined to one.](figs/01-en.svg)
+
+Feet show what one should write down. $a$ belongs with $b$ if the difference $b-a$ is $4$ times a whole number. That number may be $0$ or below $0$. For $a$ and $a$ the difference is $4\cdot0$. If $b-a=4k$, then the way back is $a-b=4\cdot(-k)$. And if $b-a=4k$ and $c-b=4m$, then
+
+$$c-a=(b-a)+(c-b)=4k+4m=4(k+m).$$
+
+This holds for all whole numbers, also for houses that have not been built. A relation that is reflexive, symmetric and transitive is called an **equivalence relation**, and one often writes it with a wave, $a\sim b$. This one is so useful that it has a name of its own: $a$ and $b$ are **congruent modulo** $4$. With steps of $3$ or of $7$ houses it works in the same way.
+
+::: {.verse}
+**Steps of Four**
+
+| I stood quite still and met a friend.
+|     The friend I met was me.
+| I went to yours, and in the end
+|     Back home in time for tea.
+|
+| You went from yours to number eight.
+|     I came to yours before.
+| I join the walks, go through your gate,
+|     And knock at that one's door.
 :::
 
-"I heard my bell," said Gavonn. "Then I got up."
+## The class of a person
 
-It was ten minutes past two on Wednesday morning, and he was standing in the cellar with both arms in the dough. Alice sat on a sack. Oliver sat on the next one and tried to keep his eyes open. Euclid already had his saucer.
+Now take one person and collect everybody who belongs with him. This collection is called his **class**, and for the person $a$ one writes $[a]$. The baker in number $1$ gets number $5$ and number $9$, and himself, because he can reach himself with no step:
 
-"Which is your bell?" asked Alice.
+$$[1]=\{1,5,9\}.$$
 
-"The one that rings twice," said Gavonn. "There are five up there. I've never asked about the others. By the time they ring I'm awake."
+The mayor had bought a book for each of the twelve houses. On the cover of the first it said *The Guild of Number 1*, on the second *The Guild of Number 2*, and so on, and in each book he had written the class of that house. It took the whole of Tuesday evening. By Wednesday noon there was a line of angry people in the hall. The goose woman from number $11$ was in the guild of number $3$, in the guild of number $7$ and in her own, and all three had sent her a bill for the banner.
 
-Alice looked at Oliver, and Oliver opened his eyes. A bell is something that a whole town can hear. But it does not get a whole town out of bed.
+Oliver would have liked to look into this at once. But Alice stood at the window and counted chimneys.
 
-"How many windows were there?" he asked.
+## The house before the first
 
-"Thirty-six, with this one."
+"There are thirteen," she said.
 
-"And how many people are in the Oven?"
+At the lower end of the lane, before number $1$, there was one more house. It had no number, because the town had begun to count at the next. In it lived the baker's twin brother. He baked at night, and in the morning he carried the bread round and was greeted by everybody, always with his brother's name. He had grown used to it. He had not been invited to the feast, and he had never been in a list.
 
-They did not know. So they went and woke Short Sleeves, who was not even angry. He came down in his coat, with the list under his arm, and sat down between them on the edge of the well.
+![Figure 2. The lane in the evening, with the steps of four houses. Thirteen chimneys smoke, but only twelve houses have a number. The house on the left is number 0.](figs/02-en.svg)
 
-## Five bells
+One house before number $1$ is number $0$. Can the rule do something with him, although nobody thought of him when it was made? It can. From $0$ it is one step to $4$, two steps to $8$ and three steps to $12$. So he belongs with the watchman, the miller and the mayor:
 
-They counted until the sun was up. The night watchman lent them his lantern, and explained which window belonged to whom. At four o'clock a deeper bell rang, and windows turned yellow by the brook. At five it was the street of the smiths. At six the scribe put down his pencil and said, "Oh, that's mine," and went home to get up properly. At seven everybody else woke who sells something. Alice wrote the number of the windows on the left, and on the right the number of names in the list.
+$$[0]=\{0,4,8,12\}.$$
 
-![Figure 1. Wednesday, ten past two. The windows whose people have been woken by the first bell.](figs/1-night.svg)
+And this is not luck. The rule says yes to the first question, so *each* element is in its own class. No class is empty, and nobody is left over. A list can forget a man. A relation that is reflexive on the whole town cannot, as soon as the town admits that he lives there.
 
-| Bell | Windows | Guild | Names in the list |
-| --- | --- | --- | --- |
-| two o'clock | 36 | Oven | 36 |
-| four o'clock | 30 | Mill | 30 |
-| five o'clock | 48 | Forge | 48 |
-| six o'clock | 54 | Wheel | 54 |
-| seven o'clock | 72 | Counter | 71 |
+## Two books want the same man
 
-"*The same bell gets both of you out of bed*," said Oliver. "That's what she said under her breath."
+He had hardly been found when two people wanted to have him. The watchman came with his book, *The Guild of Number 4*, and said that the twin was in it. The mayor took his own, *The Guild of Number 12*, and said that he was in this one. Each held him by a sleeve. A person cannot be in two guilds, said the watchman, and the mayor agreed, and they were not far from blows.
 
-"But at the bottom it's wrong by one," said Alice. "One more window than names."
+![Figure 3. Two books that both want the twin. When they are open side by side, they have the same four names.](figs/03-en.svg)
 
-"At the top it's wrong too," said Short Sleeves, who had come back with his hair combed. He had not counted the windows. He had read out the names. "Thirty-six and thirty-six. But one of my names was dark at two o'clock, and one of your windows isn't on my list."
+Alice took both books and opened them side by side. In the one stood $0$, $4$, $8$ and $12$. In the other stood $0$, $4$, $8$ and $12$. There were not two guilds. There was one guild, and it had two names.
 
-The name was the baker's. The window was the one in the cellar.
+Was this an accident? Suppose that some person $x$ is in the book of $a$ and also in the book of $b$. Then $a$ can walk to $x$, and $x$ can walk to $b$. So $a$ can walk to $b$, by way of $x$. Now take anybody else, $y$, from the book of $a$. He can walk to $a$, and from there to $b$. So he is in the book of $b$ as well. In the same way everybody from the book of $b$ is in the book of $a$. The two books are the same.
 
-And up in the shop, at one minute past seven, somebody yawned, put on a white cap, and called down the stairs that it smelled wonderful.
+![Figure 4. If the classes of a and b have one common person x, there is a walk from a to b. Then everybody in the one class can reach the other.](figs/04-en.svg)
 
-## The door opens
+So two classes either have the same people in them, or they have nobody in common. A little overlap does not exist. And $[a]=[b]$ holds exactly when $a$ belongs with $b$, that is, when $a\sim b$.
 
-At nine they brought the rule to the guildhall. The doorkeeper asked his first question, and the crowd held its breath. Everybody is got out of bed by the same bell as himself. The other way round? It was the same bell for both. Does it pass on? If the bell that wakes you wakes the doctor, and the bell that wakes the doctor wakes the miller, then it is one bell and it wakes all three.
+This is not so with every relation. Take instead the rule "at most one house apart", which does not pass on. Around number $1$ it collects $0$, $1$ and $2$, and around number $2$ it collects $1$, $2$ and $3$. The two groups overlap, and they are not the same.
 
-"I'm awake at two as well," said the old gentleman of ninety-one. "And at four. At my age one is."
+![Figure 5. On the left, the rule of the four steps: books that overlap are the same book. On the right, "at most one house apart": two groups that overlap and are different.](figs/05-en.svg)
 
-"Does it get you out of bed?" asked the doorkeeper.
+The mayor had now thirteen books, one for the twin included. He laid equal ones on one another.
 
-"No," said the old gentleman. "The one at seven does. I lie there and wait for it."
+| On the cover | In the book |
+| --- | --- |
+| guild of 0, of 4, of 8, of 12 | 0, 4, 8, 12 |
+| guild of 1, of 5, of 9 | 1, 5, 9 |
+| guild of 2, of 6, of 10 | 2, 6, 10 |
+| guild of 3, of 7, of 11 | 3, 7, 11 |
 
-"So why are you not all inside?" asked the doorkeeper, and he pushed the door open, as far as it would go.
+Thirteen names, and four guilds. A person whose name one uses for the guild is called a **representative**, and each member will do. The goose woman got two of her three payments back. It is the same with fractions: $\frac12$, $\frac24$ and $\frac36$ are three names, and one pays for one half only once.
 
-Inside was a hall with five long tables. People went to their tables as if they had never done anything else. The room buzzed like a beehive, and in the middle of it, with his cap in his hands, stood Gavonn, and did not know where to go.
+## The road so far
 
-"Here!" called the master of the Oven. She was a broad woman with a pretzel on a ribbon. "He's up at two. He's ours."
+![Figure 6. What lies on what. The first property makes sure that nobody is left out. The other two make sure that no two guilds overlap. Together: each person is in exactly one guild.](figs/06-en.svg)
 
-"Here!" called the master of the Wheel. He was long and thin, and he measured everything twice. "I have seen the man with my own eyes. At six, when *our* bell rings, he's out in the street with a cart. A cart has wheels. He is ours."
+::: {.verse}
+**Two Books**
 
-Both of them wrote him down.
+| Two masters pulled him by the sleeve,
+|     And each one had a book.
+| "He's ours!" they cried. You'd not believe
+|     How late they came to look.
+|
+| For when they laid them side by side,
+|     Each name was in both lists.
+| One guild with two names, and they'd tried
+|     To settle it with fists.
+:::
 
-The mayor rang her little bell on the stick. "That makes 240 people and 241 entries," she said. "Everybody is in exactly one guild. It's on the sign. He'll have to be in the Oven until noon and in the Wheel after it."
+In the evening the painter climbed up to the sign of the station, painted out the $12$ and wrote *13 inhabitants*. The twin stood below and read it several times. He asked if he might have the old rule in writing, and the mayor copied it for him on a sheet of thin paper, the only copy in the town, since the children knew it by heart and nobody else had ever needed it.
 
-Most people thought that this was fair. Gavonn went red under the flour. "I wouldn't mind," he said softly. "I could do both. I've never been wanted twice."
-
-So nobody liked to say anything against it, and Oliver liked it least of all. But something was wrong, and it was not about Gavonn.
-
-What would you say? Suppose that he belongs to both of them, and that the three questions still hold. Do not look at Gavonn, for he is happy. Look at the two masters. What becomes of *them*?
-
-## Oliver's rope
-
-There was a rope on the cart. Oliver fetched it, and gave one end to the master of the Oven.
-
-"Whoever belongs together holds one rope," he said. "Are you together with Gavonn?"
-
-"I am."
-
-Gavonn took the rope. Oliver fetched a second one, and gave its end to the master of the Wheel. "And is Gavonn together with you?"
-
-"He is," said the master of the Wheel. "I have it in writing."
-
-Gavonn took that one too. Now he stood between the tables with a rope in each hand, and he smiled at both sides.
-
-"And now it passes on," said Oliver. He took the two ends out of Gavonn's hands and tied them together, with a good knot, and pulled.
-
-The master of the Oven and the master of the Wheel came towards each other rather fast. They stopped nose to nose.
-
-"What do I have to do with *him*?" asked the master of the Oven.
-
-"You're with Gavonn, and Gavonn is with him," said Oliver. "So you're with him. That's the third question. And everybody at your table is with you, and everybody at his table is with him." He looked from one table to the other, and counted. "Thirty-five and one and fifty-four. That's one guild with ninety people in it."
-
-"But she gets up at two!" said the master of the Wheel.
-
-"And he gets up at *six*," said the master of the Oven, as if it were a disease.
-
-![Figure 2. Two ropes and one knot. Whoever holds both ropes ties two guilds together.](figs/2-ropes.svg)
-
-"Then half of him would be enough to ruin it," said the mayor slowly.
-
-"One single person is enough," said Oliver. "Two guilds that share somebody are the same guild. They can share everybody or nobody. There's nothing in between."
-
-"But these two are *not* the same," said Alice. "They don't get up at the same bell. So one of the two ropes must be a mistake."
-
-Everybody looked at Gavonn.
-
-"Which bell gets you out of bed?" asked the doorkeeper from the door. It was a very small question, and nobody had asked it.
-
-Gavonn looked at the rope of the Wheel. "I do hear the one at six," he said. "I'm fond of it. When it rings, the rolls are cool enough to stack. But I've been up for four hours by then." He put the rope down on the floor, carefully, as one puts down something that belongs to somebody else.
-
-Then he went and sat down at the first table. The thirty-five others moved up. A woman with floury elbows looked at him for a long time. "So you're the light in the cellar," she said. "I've seen it from my window for twenty years. I thought that somebody had forgotten a candle." She held out her hand. "Good morning, Gavonn."
-
-It was ten o'clock, and for him it was nearly bedtime. But he had to blow his nose before he could answer.
-
-## A guild wants a name
-
-"There's still the other one," said Long Sleeves. "The baker. Number eleven in the Oven."
-
-"Naturally," said the baker, who had just come in, pink and cheerful. "I'm a *baker*."
-
-"You come down at seven," said Gavonn.
-
-"At one minute past," said the baker. Then he saw where all the others from seven o'clock were sitting. He looked at the table of the Oven, and at the table of the Counter, and at his brother. "But then we don't belong together!"
-
-"We're brothers," said Gavonn. "That's another rule."
-
-The baker thought about it. Then he sat down with the Counter, next to the doctor, and in five minutes he had sold him a cake.
-
-So Short Sleeves began a new list with five sheets, and at the first sheet he stopped. "What do I write at the top?"
-
-"The Oven," said the mayor.
-
-"That's a word. Anybody could think that it means people who own an oven." He looked along the first table. He did not want to make a mistake again, not in this list. So he put the name of one man at the top, with a bracket on each side, like two hands.
-
-*[Gavonn]*
-
-"Everybody who gets up with Gavonn," he read out. "I write one of them, and I mean all of them."
-
-"Why him?" asked the woman with the floury elbows. "He's only just come! Why not me?"
-
-"By all means," said Short Sleeves. He took a new sheet, wrote her name between two brackets, and copied below it everybody who gets up with her. When he was finished he laid the two sheets next to each other, and he laughed out loud. Long Sleeves had not heard him laugh in nineteen years.
-
-"It's the same sheet," he said. "I could have taken any of them."
+Four guilds, each person in one of them, and a rule on a sheet of paper. And if the sheet were lost, and one had only the four groups? Could one find a rule again?
 
 ## The mathematical secret
 
-A relation $\sim$ on a set $A$ that is reflexive, symmetric and transitive is an **equivalence relation**. The rule of the bell is one. "Has the same number of legs" is one, and "lies on the same shelf" is one. In general, whenever a rule says that two things have *the same something*, and each thing has exactly one such something, it passes the three questions.
+> **Equivalence relation.** A relation $\sim$ on a set $A$ that is reflexive, symmetric and transitive.
+>
+> **Class.** For $a\in A$ the class of $a$ is $[a]=\{x\in A : x\sim a\}$. Each element of a class is a representative of it.
+>
+> **Nobody is left out.** $a\in[a]$ for each $a\in A$, so no class is empty. This uses "reflexive".
+>
+> **Same or separate.** $[a]=[b]$ exactly when $a\sim b$. If $[a]$ and $[b]$ have a common element, then $[a]=[b]$. This uses "symmetric" and "transitive".
+>
+> **Congruence.** Let $n$ be a whole number with $n\geq1$. For whole numbers, $a\equiv b\pmod n$ means that $n$ divides $b-a$. This is an equivalence relation.
 
-The **equivalence class** of $a$ is the set of all that are equivalent to $a$:
+Read $a\sim b$ as "$a$ is equivalent to $b$", $[a]$ as "the class of $a$", and $a\equiv b\pmod n$ as "$a$ is congruent to $b$ modulo $n$".
 
-$$[a]=\{x\in A : x\sim a\}.$$
+## Alice's notebook
 
-These are the brackets of Short Sleeves. The element $a$ is called a **representative** of its class. And this is what the day has shown.
+| Idea | Picture to remember | What it is for |
+| --- | --- | --- |
+| Equivalence relation | No step, the way back, two walks joined | To say "the same in this way" |
+| Class $[a]$ | The book with one name on the cover and all the names inside | To make one thing out of many |
+| No class is empty | The twin finds his guild | Nobody is forgotten |
+| Same or separate | The watchman and the mayor with equal books | No person in two guilds |
+| Representative | Any name on the cover | To speak about a class |
+| Congruence modulo $n$ | Steps of $n$ houses | To calculate with remainders, as on a clock |
 
-1. $a\in[a]$. Nobody is without a guild.
-2. $[a]=[b]$ exactly if $a\sim b$. Each member can give the class its name.
-3. If $[a]$ and $[b]$ have one element in common, then $[a]=[b]$.
+## Think about it
 
-The rope is the proof of the third one. Let $c$ be in both classes. Then $c\sim a$ and $c\sim b$. Turn the first one round, and you have $a\sim c$ and $c\sim b$. Pass it on, and you have $a\sim b$. So by the second line $[a]=[b]$. The first line needs only the first question. The rope needs the other two.
+1. The lane gets four new houses, $13$ to $16$. In which guilds are they? Does a fifth guild come into being?
+2. Take a school class and the rule "born in the same month". What is your class? Can there be fewer than twelve classes? Can one of them be empty?
+3. Write fractions as pairs, for example $(1,2)$ for $\frac12$. Two pairs $(a,b)$ and $(c,d)$, with $b$ and $d$ not $0$, are equivalent if $a\cdot d=b\cdot c$. Which of the pairs $(1,2)$, $(2,4)$, $(2,3)$, $(3,6)$, $(4,6)$ are in one class?
 
-Here is the same with numbers. Let $a\sim b$ mean that $a-b$ is a multiple of 4. Then the numbers from 1 to 12 fall into four classes, and $[1]$, $[5]$ and $[9]$ are three names for one of them.
-
-![Figure 3. The numbers from 1 to 12 in four guilds. Two numbers belong together if their difference is a multiple of 4.](figs/3-classes.svg)
-
-::: {.play #fewest-questions}
-![](figs/play-still.svg)
-
-**As few questions as possible.** Eight people, and nobody knows who is in one guild with whom. Tap two of them, and the doorkeeper says yes or no. With a yes they get one colour. You could ask 28 times. But some answers you know already, because it passes on, and then the doorkeeper will tell you so. How many questions do you need? On paper, somebody deals eight cards secretly into guilds, and you ask.
+::: {.answers}
+**Answers.** 1. $13$ goes with $1$, $14$ with $2$, $15$ with $3$ and $16$ with $4$, because one step of four leads back. There are still four guilds. With each four neighbouring houses each guild gets one. 2. Everybody who was born in your month, and you are one of them. There can be fewer, if there is a month in which nobody of the school class was born. That month then has no class at all. A class is always the class of somebody, so it is never empty. 3. $(1,2)$, $(2,4)$ and $(3,6)$ are in one class, because $1\cdot4=2\cdot2$ and $1\cdot6=2\cdot3$. The pairs $(2,3)$ and $(4,6)$ are in another, because $2\cdot6=3\cdot4$.
 :::
 
-## Try it at home: the drawer of the corkscrew
+## History notes
 
-Open the kitchen drawers and take out about twelve things. Everybody agrees on one rule of the kind *has the same* ..., such as the same material or the same place. Lay the things that belong together in heaps. Now call the heaps only by one of their members, "the heap of the corkscrew", and let the others find it. Then let somebody else choose the names. How many different names does the biggest heap have? And is there a thing that could go into two heaps? Then have another look at your rule.
+**The word "congruent".** Carl Friedrich Gauss put the idea at the beginning of his book on whole numbers, which came out in 1801. A journal in London described it in 1808 in these words: "If a number *a* divides the difference of *b* and *c*, then *b* and *c* are said to be congruous according to *a*, which is called the modulus." The four steps of the lane are the case in which *a* is 4.
 
-## Puzzles
+*Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (C)", MacTutor History of Mathematics Archive.*
 
-1. In Figure 3, which numbers are in $[7]$? How many names of the form $[a]$ does this class have, with $a$ from 1 to 12?
-2. Take the numbers from $-3$ to $3$. Two of them belong together if they are equally far from zero. What are the classes? Which one is the smallest?
-3. The three questions hold. Anna belongs with Bea, and Carla does not belong with Bea. Can Carla belong with Anna? Prove it with a rope.
+**One knot with two names.** Two knots count as the same if one can be moved into the other without cutting the string. In the nineteenth century Charles Little made a table of knots, and in it stood two pictures with ten crossings as two different knots. They stayed two for about 75 years. In 1973 Kenneth Perko, who is now a lawyer, saw that they are the same. He says that he did it with diagrams on a yellow pad. They are now called the Perko pair: two names, and one class.
 
-::: answers
-**1.** 3, 7 and 11, so it has the three names $[3]$, $[7]$ and $[11]$. **2.** There are four: $\{-3,3\}$, $\{-2,2\}$, $\{-1,1\}$ and $\{0\}$. The smallest one is $[0]$, and it has one element. A class may be small, but it is never empty. **3.** No. If Carla were with Anna, there would be a rope from Carla to Anna and one from Anna to Bea. Tied together, they would put Carla with Bea.
-:::
-
-## Where the story is not quite true
-
-In a real town some people are woken by a child, by the cat or by nothing at all, and some have two alarm clocks. Then "the same bell" has no clear meaning for them, and the doorkeeper would have to shut the door again. A rule of the kind "has the same something" is safe only if each person has exactly one something. And brackets are short, which is their advantage and their danger. $[5]$ does not say which rule is meant. With "difference a multiple of 4" it is another set than with "difference a multiple of 7". One has to say it once, before one begins.
-
-## On the landing
-
-In the evening the painter climbed up at the station and changed one number. *240 PEOPLE. EVERYBODY IN EXACTLY ONE GUILD.*
-
-Alice carried the first sheet over to the guild house of the Oven. When she looked for a nail to hang it on, there was already something on the wall, small and slanting, in chalk.
-
-*Then p is even too. This is easy.*
-
-Below it was a row of dots, one after another, as if somebody had stood there for a while and waited for the applause. Alice read it twice, and copied it into her notebook. The professor looked at the wall for some time. Then he looked for his hat, though he had it on.
-
-In the cellar they were busy. Gavonn had baked a cake for the whole town, as broad as a cart, with 240 little people made of sugar. The five masters came to cut it that same night, one piece for each guild, so that there would be no pushing on Thursday.
-
-::: verse
-| One rope in each hand, and he smiled at them both,
-| till a knot pulled the one and the other in line.
-| Two guilds that share one share them all, by my oath.
-| So call it by his name, or hers, or by mine.
-:::
-
-At two o'clock Alice was awake, for by now she knew the bell. It rang once. Then there was a sound as if a pan had fallen off a table.
-
-She waited. No window turned yellow.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · What is the number two?**
-
-In 1919 Bertrand Russell explained to his readers what a number is. Two collections are "similar" if one can pair them off, one with one, and nothing is left over. All collections that are similar to each other go into one bundle. And then he took the bundle itself: "The number of a class is the class of all those classes that are similar to it. Thus the number of a couple will be the class of all couples." So for Russell the number 2 is a guild, and each pair of shoes is one of its members. He admitted that this is a little odd at first.
-
-*Source: B. Russell, Introduction to Mathematical Philosophy, 1919, Chapter 2.*
-:::
-
-::: card
-**Somebody was wrong · One knot with two names**
-
-Since the nineteenth century people have made tables of knots. Two drawings count as the same knot if the one can be turned into the other without cutting. In the tables with ten crossings two drawings stood side by side as two different knots, for about 75 years. In 1973 Kenneth Perko saw that they are one and the same. He had studied knots at Princeton, and later he worked as a lawyer. It is often told that he did it with ropes on the floor. He did not. "I did it with diagrams on a yellow legal pad", he wrote.
-
-*Source: R. Elwes, "The revenge of the Perko pair", 2013, with a letter from K. Perko.*
-:::
-
-::: links
-**Next tale:** 6.4, *The Cake with Clean Cuts*. The bell has a crack, the town sleeps until noon, and the only thing that still knows the rule is a cake.
-
-**Look back:** In front of 6.1, *The Book of Who Knows Whom*, there is a riddle in four lines. By now you know who is speaking.
-
-**A postcard from the station G18** (Low-Dimensional Topology): *"Dear Alice, we are returning your two knots. After some pulling they turned out to be one knot. We have charged you for one. The pulling is extra. Edmund & Sons, Ropes and Cords."*
-
-**In the Math3 Handbook:** F1, section 6.3, definitions `def:equivalence-relation` and `def:equivalence-class`, the examples `ex:rel-equivalence-examples` and `ex:rel-classes-mod-3`, and the proposition `prop:class-equal-or-disjoint`.
-:::
+*Source: R. Elwes, "The revenge of the Perko pair", 2013, with comments by K. Perko.*

@@ -1,84 +1,220 @@
-"""The pictures of F1 6.3: the town at two in the morning, the two ropes, the four classes of the numbers 1 to 12."""
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, cat, person, save, text
+"""The six pictures of F1 6.3, drawn from the classes that sums.py finds."""
+from math import cos, hypot, radians, sin
 
-STONE, STONE2, WOOD, WALL, LIT, DARK = '#cfc6b4', '#b9ae98', '#8a5a33', '#eadfc8', '#ffd45c', '#27344a'
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import GUILDS, HOUSES, near, same
 
-
-def scribe(x, y, s=1.0, look=1, arm=None, long=True):
-    """One of the two scribes: a grey gown, a quill behind the ear, long or short sleeves."""
-    g = person(('bernard', dict(h=126, coat='#5c6a78' if long else '#8a7a55', hair='#cfcabd' if long else '#b9834a')), x, y, s, look, arm)
-    return g+f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M-6 -112 Q-22 -128 -30 -146 Q-16 -138 -4 -116 Z" fill="#fff" stroke="{INK}" stroke-width="1.1"/></g>'
-
-
-
-
-def gavonn(x, y, s=1.0, look=1, arm=None, candle=False):
-    """Gavonn: a long nightshirt, bare feet, flour in the eyebrows, a cap."""
-    g = person(('bernard', dict(h=126, coat='#e9e4d6', hair='#8a5a2b', legs='#e8c9a8')), x, y, s, look, arm)
-    d = f'<path d="M-13 -86 Q-20 -40 -24 -12 Q0 -6 26 -12 Q20 -44 15 -86 Z" fill="#f1efe8" stroke="{INK}" stroke-width="1.8"/><path d="M1 -84 V-52" stroke="{INK}" stroke-width="1"/><circle cx="1" cy="-74" r="1.6" fill="{INK}"/><circle cx="1" cy="-62" r="1.6" fill="{INK}"/>'
-    if candle: d += f'<rect x="30" y="-84" width="6" height="18" fill="#fff" stroke="{INK}"/><path d="M33 -98 q6 8 0 13 q-6 -5 0 -13 Z" fill="{GOLD}" stroke="{INK}" stroke-width="1"/>'
-    return g+f'<g transform="translate({x} {y}) scale({s*look} {s})">{d}</g>'
-
-
-def master(k, x, y, s=1.0, look=1, arm=None):
-    """The master of the Oven, broad, with a pretzel on a ribbon, or the master of the Wheel, long and thin, with a small wheel."""
-    if k == 'oven':
-        g = person(('clara', dict(h=112, coat='#c98f3a', hair='#6b4a2e')), x, y, s*1.14, look, arm)
-        d = '<path d="M-10 -84 Q1 -66 12 -84" fill="none" stroke="#a5502f" stroke-width="3"/><path d="M1 -64 C-13 -78 -16 -56 1 -52 C18 -56 15 -78 1 -64 M-7 -53 L6 -66 M9 -53 L-4 -66" fill="none" stroke="#7a4a1f" stroke-width="3.6" stroke-linecap="round"/>'
-        return g+f'<g transform="translate({x} {y}) scale({s*look} {s})">{d}</g>'
-    g = person(('bernard', dict(h=150, coat='#5b7a4a', hair='#3a3530')), x, y, s, look, arm)
-    d = f'<path d="M-10 -104 Q2 -84 14 -104" fill="none" stroke="{GOLD}" stroke-width="2.6"/><circle cx="2" cy="-82" r="9" fill="{PAPER}" stroke="{INK}" stroke-width="2.4"/><path d="M-7 -82 H11 M2 -91 V-73 M-4 -88 L8 -76 M8 -88 L-4 -76" stroke="{INK}" stroke-width="1.3"/>'
-    return g+f'<g transform="translate({x} {y}) scale({s*look} {s})">{d}</g>'
-
-
-def bell(x, y, s=1.0, c=GOLD): return f'<g transform="translate({x} {y}) scale({s})"><path d="M-11 8 Q-7 4 -7 -4 Q-7 -13 0 -13 Q7 -13 7 -4 Q7 4 11 8 Z" fill="{c}" stroke="{INK}" stroke-width="1.6"/><circle cx="0" cy="11" r="3" fill="{INK}"/></g>'
-
-
-def rope(d, w=7): return f'<path d="{d}" fill="none" stroke="#7a5a30" stroke-width="{w}" stroke-linecap="round"/><path d="{d}" fill="none" stroke="#d9b36c" stroke-width="{w-3}" stroke-linecap="round"/><path d="{d}" fill="none" stroke="#a07a3f" stroke-width="{w-3}" stroke-dasharray="2 6"/>'
+COLOURS = {0: ORANGE, 1: BLUE, 2: '#4d7c5a', 3: '#7a4a72'}
+MAYOR = ('magnus', dict(h=136, coat='#7a3b2e', hair='#8a8078'))
+WATCHMAN = ('edmund', dict(coat='#26365e', hair='#8a8a8a'))
+TWIN = ('dealer', dict(h=128, coat='#f3ecd9', hair='#b08a5b'))
+TEXT = {
+    'en': dict(
+        three=['no step', 'the way back', 'two walks joined'], names=['reflexive', 'symmetric', 'transitive'], count='thirteen chimneys', new='number 0', step='one arc is one step of four houses',
+        book='The Guild of', of='Number', a='class of a', b='class of b', any='anybody in the class of a', left='steps of four houses', right='at most one house apart', same='the same book', other='not the same',
+        first='reflexive', second='symmetric', third='transitive', out='Each one is in his own class.', lap='Classes with a common', lap2='element are equal.', all='Each person is in exactly one guild.',
+        titles=['Three walks in the lane: standing still, there and back, and two walks joined to one',
+                'A lane with thirteen houses and thirteen smoking chimneys, and arcs that join houses four apart',
+                'The watchman and the mayor pull a man by the sleeves, and below him two open books show the same names',
+                'Two overlapping clouds around a and b with the common person x, and arrows from y to a, to x and to b',
+                'Two equal books on the left, two overlapping groups on the right',
+                'Reflexive leads to nobody left out, symmetric and transitive lead to no overlap, and both lead to one guild each']),
+    'vi': dict(
+        three=['đứng yên', 'đi rồi về', 'nối hai chặng'], names=['phản xạ', 'đối xứng', 'bắc cầu'], count='mười ba ống khói', new='nhà số 0', step='mỗi vòng cung là một bước bốn nhà',
+        book='Phường của', of='số', a='lớp của a', b='lớp của b', any='một người bất kỳ trong lớp của a', left='những bước dài bốn nhà', right='cách nhau nhiều nhất một nhà', same='cùng một cuốn sổ', other='không bằng nhau',
+        first='phản xạ', second='đối xứng', third='bắc cầu', out='Ai cũng ở trong lớp của mình.', lap='Hai lớp có phần tử chung', lap2='thì bằng nhau.', all='Mỗi người ở trong đúng một phường.',
+        titles=['Ba lối đi trong ngõ: đứng yên, đi rồi về, và hai chặng nối thành một',
+                'Con ngõ mười ba nhà với mười ba ống khói bốc khói, và những vòng cung nối các nhà cách nhau bốn nhà',
+                'Bác gác đêm và ông thị trưởng kéo tay áo một người, bên dưới là hai cuốn sổ mở ra có những tên giống nhau',
+                'Hai đám mây chồng lên nhau quanh a và b có chung người x, và những mũi tên từ y đến a, đến x và đến b',
+                'Bên trái là hai cuốn sổ bằng nhau, bên phải là hai nhóm chồng lên nhau',
+                'Phản xạ dẫn đến không ai bị bỏ lại, đối xứng và bắc cầu dẫn đến không chung người, gộp lại thì mỗi người một phường']),
+}
 
 
-if __name__ == '__main__':
-    # ---- 1: ten past two. Exactly 36 windows are lit, one of them in a cellar
-    b = ['<rect width="760" height="470" fill="#1b2740"/><circle cx="672" cy="58" r="24" fill="#f3ecd0"/><circle cx="662" cy="51" r="21" fill="#1b2740"/>']
-    b += [f'<circle cx="{x}" cy="{y}" r="1.5" fill="#fff"/>' for x, y in ((40, 40), (96, 90), (150, 30), (230, 66), (300, 24), (470, 40), (560, 84), (610, 26), (730, 110), (520, 20))]
-    n, W = 0, ['#3b4a66', '#46546c', '#40506a', '#364560']
-    houses = [(8, 210, 100, 3, '100101010101'), (112, 176, 92, 3, '110010101101'), (208, 222, 88, 3, '101011010'), (402, 190, 96, 3, '011010100101'), (502, 226, 104, 3, '101001010'), (610, 184, 142, 4, '1010010100100101')]
-    for i, (x, y, w, m, lit) in enumerate(houses):
-        b.append(f'<rect x="{x}" y="{y}" width="{w}" height="{372-y}" fill="{W[i%4]}" stroke="#0e1626" stroke-width="2"/><path d="M{x-7} {y} L{x+w/2} {y-44} L{x+w+7} {y} Z" fill="#54323a" stroke="#0e1626" stroke-width="2" stroke-linejoin="round"/>')
-        g = (w-m*17)/(m+1)
-        for j, on in enumerate(lit):
-            on = on == '1'; n += on
-            b.append(f'<rect x="{x+g+(j%m)*(17+g):.1f}" y="{y+14+(j//m)*36}" width="17" height="22" fill="{LIT if on else DARK}" stroke="#0e1626" stroke-width="1.5"/>')
-    b += ['<rect x="312" y="92" width="76" height="280" fill="#4a5872" stroke="#0e1626" stroke-width="2"/><path d="M302 94 L350 34 L398 94 Z" fill="#54323a" stroke="#0e1626" stroke-width="2"/><rect x="320" y="104" width="60" height="70" fill="#141d30" stroke="#0e1626"/>']
-    b += [bell(336, 124, .8), *(bell(x, y, .66, '#7a7f8c') for x, y in ((364, 122), (332, 154), (350, 154), (369, 154))), '<path d="M318 112 q-9 10 0 22 M311 106 q-15 17 0 34" fill="none" stroke="#ffd45c" stroke-width="2.4" stroke-linecap="round"/>']
-    b += ['<path d="M0 372 H760 V470 H0 Z" fill="#59616b"/>', '<path d="M414 372 h72 v26 h-72 Z" fill="#141d30" stroke="#0e1626" stroke-width="2"/><rect x="432" y="376" width="36" height="17" fill="#ffd45c" stroke="#0e1626" stroke-width="1.6"/><path d="M450 376 v17" stroke="#0e1626" stroke-width="1.6"/>']; n += 1
-    b += [f'<ellipse cx="190" cy="452" rx="150" ry="14" fill="#4b525c"/><path d="M96 402 V446 Q190 470 284 446 V402 Z" fill="#8b8f96" stroke="{INK}" stroke-width="2"/><ellipse cx="190" cy="402" rx="94" ry="13" fill="#a4a8ae" stroke="{INK}" stroke-width="2"/><ellipse cx="190" cy="401" rx="70" ry="7" fill="#1b2740"/>']
-    b += [person('alice', 80, 458, 1.0, 1, 96), scribe(320, 458, 1.0, -1, 30, long=False), person('oliver', 372, 462, 1.0, -1, 8), cat(560, 452, .8, look=-1), f'<path d="M184 392 q8 -15 16 0" fill="none" stroke="{INK}" stroke-width="2.4"/><rect x="182" y="378" width="20" height="24" rx="3" fill="#ffd76a" stroke="{INK}" stroke-width="2"/><circle cx="192" cy="390" r="34" fill="#ffd76a" fill-opacity=".2"/>']
-    assert n == 36, n
-    save('1-night.svg', 760, 470, b, 'A town at night. In a tower hang five bells, and the smallest one is ringing. Thirty-six windows are yellow, one of them in a cellar. Alice, Oliver and a scribe stand at a well with a lantern and count')
+def head(s, x, y, dx, dy, colour, size=10):
+    n = hypot(dx, dy)
+    c, d, w = dx / n, dy / n, size * .45
+    s.poly([(x, y), (x - size * c - w * d, y - size * d + w * c), (x - size * c + w * d, y - size * d - w * c)], fill=colour)
 
-    # ---- 2: the two ropes and the knot
-    b = [f'<rect width="760" height="420" fill="{WALL}"/><path d="M0 330 H760 V420 H0 Z" fill="{STONE}"/>']
-    heads = lambda xs, y, cs: [f'<g transform="translate({x} {y})"><path d="M-15 34 Q-15 10 0 10 Q15 10 15 34 Z" fill="{cs[i%len(cs)]}" stroke="{INK}" stroke-width="1.6"/><circle cx="0" cy="0" r="11" fill="#f2d3b3" stroke="{INK}" stroke-width="1.6"/><path d="M-11 -2 Q-10 -13 0 -13 Q10 -13 11 -2 Q4 -7 -11 -2 Z" fill="{("#6b4a2e", "#cfcabd", "#3a3530", "#b9834a")[(i*3+y)%4]}" stroke="{INK}"/></g>' for i, x in enumerate(xs)]
-    b += heads((36, 76, 116, 156, 196), 226, ('#d8a65a', '#c98f3a', '#b87f33'))+[f'<rect x="10" y="256" width="214" height="16" fill="{WOOD}" stroke="{INK}" stroke-width="2"/><path d="M28 272 V346 M206 272 V346" stroke="{WOOD}" stroke-width="9"/>', bell(40, 40, 1.5), *(text(74+k, 52, s, 30) for k, s in ((0, '2'),))]
-    b += heads((562, 602, 642, 682, 722), 226, ('#7c9b69', '#5b7a4a', '#4d6a3e'))+[f'<rect x="536" y="256" width="214" height="16" fill="{WOOD}" stroke="{INK}" stroke-width="2"/><path d="M554 272 V346 M732 272 V346" stroke="{WOOD}" stroke-width="9"/>', bell(690, 40, 1.5), text(724, 52, '6', 30)]
-    b += [gavonn(430, 340, 1.05, -1, 24), master('oven', 236, 392, 1.06, 1, 6), master('wheel', 532, 392, 1.06, -1, 0), person('oliver', 352, 408, 1.06, 1, 12)]
-    b += [rope('M298 302 Q340 330 384 334'), rope('M396 334 Q440 334 480 279'), '<path d="M378 328 q12 -12 22 2 q8 12 -8 14 q-18 0 -14 -16 Z M374 340 l-10 14 M408 340 l12 12" fill="#d9b36c" stroke="#7a5a30" stroke-width="2.4"/>']
-    b += [f'<path d="M108 178 Q108 70 372 88" fill="none" stroke="{BLUE}" stroke-width="3" stroke-dasharray="8 6"/><path d="M642 178 Q642 70 388 88" fill="none" stroke="{GREEN}" stroke-width="3" stroke-dasharray="8 6"/>', f'<circle cx="380" cy="88" r="20" fill="{PAPER}" stroke="{RED}" stroke-width="3"/>', text(380, 98, '?', 28, RED)]
-    save('2-ropes.svg', 760, 420, b, 'Two tables full of people, one with the bell of two o\'clock, one with the bell of six o\'clock. Between them stand the two masters, each with a rope, and Oliver has tied both ropes together. Behind the knot stands Gavonn in his nightshirt')
 
-    # ---- 3: the numbers 1 to 12, difference a multiple of 4
-    b = [f'<rect width="760" height="360" fill="{PAPER}"/>']
-    C, X = ('#f0cf8a', '#bcd3dd', '#e2b19f', '#c0d4b0'), [104, 288, 472, 656]
-    for i, (x, c) in enumerate(zip(X, C, strict=True)):
-        b += [f'<rect x="{x-76}" y="18" width="152" height="262" rx="26" fill="{c}" fill-opacity=".55" stroke="{INK}" stroke-width="2"/>', rope(f'M{x} 62 V236', 8)]
-        b += [f'<circle cx="{x}" cy="{62+j*87}" r="29" fill="{PAPER}" stroke="{INK}" stroke-width="2.4"/>'+text(x, 73+j*87, str(i+1+4*j), 31) for j in range(3)]
-        b.append(text(x, 324, f'[{i+1}] = [{i+5}] = [{i+9}]', 22))
-    b += [text((X[0]+X[1])/2, 24+13, '', 10)]
-    save('3-classes.svg', 760, 360, b[:-1], 'Four groups, each with three numbers on a rope: 1, 5, 9; then 2, 6, 10; then 3, 7, 11; then 4, 8, 12. Below each group stand its three names in brackets')
+def link(s, p, q, colour=INK, r=22, bend=0, width=2, size=10):
+    """An arrow from the dot p to the dot q. It keeps the distance r from both, and bend makes it a curve."""
+    n = hypot(q[0] - p[0], q[1] - p[1])
+    cx, cy = (p[0] + q[0]) / 2 - (q[1] - p[1]) / n * bend, (p[1] + q[1]) / 2 + (q[0] - p[0]) / n * bend
+    ends = []
+    for x, y in (p, q):
+        m = hypot(cx - x, cy - y)
+        ends.append((x + (cx - x) / m * r, y + (cy - y) / m * r, (x - cx) / m, (y - cy) / m))
+    (x1, y1, _, _), (x2, y2, dx, dy) = ends
+    s.path(f'M{x1:.1f} {y1:.1f}Q{cx:.1f} {cy:.1f} {x2 - dx * size * .7:.1f} {y2 - dy * size * .7:.1f}', stroke=colour, width=width)
+    head(s, x2, y2, dx, dy, colour, size)
 
-    # ---- the play, standing still: eight people in a ring, some of them already coloured
-    P = [(210, 38), (296, 60), (338, 118), (296, 176), (210, 198), (124, 176), (82, 118), (124, 60)]
-    b = [f'<rect width="420" height="236" fill="{STONE}"/>', rope('M210 38 L338 118 L210 198'), rope('M296 60 L82 118'), f'<path d="M210 38 L124 60" stroke="{RED}" stroke-width="3" stroke-dasharray="6 6"/>']
-    b += [f'<circle cx="{x}" cy="{y}" r="22" fill="{c}" stroke="{INK}" stroke-width="2"/>'+text(x, y+8, k, 23) for (x, y), k, c in zip(P, 'ABCDEFGH', ('#f0cf8a', '#bcd3dd', '#f0cf8a', PAPER, '#f0cf8a', PAPER, '#bcd3dd', PAPER), strict=True)]
-    save('play-still.svg', 420, 236, b, 'Eight people A to H in a ring. A, C and E are on one rope, B and G on another')
+
+def loop(s, p, angle, colour=INK, r=22, reach=52, width=2, size=10):
+    """A loop at the dot p. The angle says to which side it hangs, in degrees against the clock from the right."""
+    a, b = radians(angle + 32), radians(angle - 32)
+    (x1, y1), (x2, y2) = ((p[0] + r * cos(t), p[1] - r * sin(t)) for t in (a, b))
+    (u1, v1), (u2, v2) = ((p[0] + reach * 1.25 * cos(t), p[1] - reach * 1.25 * sin(t)) for t in (a, b))
+    m = hypot(x2 - u2, y2 - v2)
+    dx, dy = (x2 - u2) / m, (y2 - v2) / m
+    s.path(f'M{x1:.1f} {y1:.1f}C{u1:.1f} {v1:.1f} {u2:.1f} {v2:.1f} {x2 - dx * size * .7:.1f} {y2 - dy * size * .7:.1f}', stroke=colour, width=width)
+    head(s, x2, y2, dx, dy, colour, size)
+
+
+def hut(s, x, y, colour, k=1.0, smoke=True):
+    """A small house. (x, y) is the middle of its base."""
+    s.rect(x + 7 * k, y - 50 * k, 6 * k, 18 * k, '#8a5a44', INK, 1)
+    s.rect(x - 16 * k, y - 28 * k, 32 * k, 28 * k, '#fffaf0', INK, 1.4)
+    s.poly([(x - 20 * k, y - 28 * k), (x, y - 46 * k), (x + 20 * k, y - 28 * k)], fill=colour, stroke=INK, width=1.4)
+    s.rect(x - 4 * k, y - 15 * k, 9 * k, 15 * k, '#a67c52', INK, 1)
+    if smoke:
+        s.path(f'M{x + 10 * k:.1f} {y - 54 * k:.1f}q{-9 * k:.1f} {-9 * k:.1f} 0 {-18 * k:.1f}t0 {-18 * k:.1f}', stroke='#a9a9a9', width=3)
+
+
+def book(s, x, y, w, h, title, names, colour, size=17):
+    s.rect(x - w / 2, y, w, h, '#fffdf7', INK, 1.8, r=5)
+    s.rect(x - w / 2, y, w, 26 if isinstance(title, str) else 48, colour, INK, 1.8, r=5, opacity=.35)
+    for i, words in enumerate([title] if isinstance(title, str) else title):
+        s.text(x, y + 18 + 21 * i, words, size=15, bold=True)
+    top = y + (26 if isinstance(title, str) else 48)
+    for i, name in enumerate(names):
+        s.text(x, top + 24 + 24 * i, name, size=size, bold=name == 0)
+        s.line(x - w / 2 + 14, top + 30 + 24 * i, x + w / 2 - 14, top + 30 + 24 * i, PALE, 1)
+
+
+def walks(t, num):
+    s = Sheet(700, 310)
+    rows = [(74, [(9, 9)]), (164, [(1, 9), (9, 1)]), (264, [(1, 9), (9, 5), (1, 5)])]
+    for k, (y, arrows) in enumerate(rows):
+        s.text(14, y - 8, t['three'][k], at='start', bold=True)
+        s.text(14, y + 14, t['names'][k], '#555', at='start', size=15, italic=True)
+        x = {n: 190 + 40 * n for n in range(13)}
+        s.line(x[0], y, x[12], y, GREY, 1.5)
+        for n in range(13):
+            s.dot(x[n], y, '#d8d2c2', 5)
+        for a, b in arrows:
+            if a == b:
+                loop(s, (x[a], y), 90, ORANGE, 14, 42)
+            elif (a, b) == (1, 5):
+                link(s, (x[a], y), (x[b], y), ORANGE, 15, 46, 2.4)
+            else:
+                link(s, (x[a], y), (x[b], y), BLUE, 15, -70 if (a, b) == (1, 9) else (-62 if b == 1 else 46), 2)
+        for n in sorted({n for p in arrows for n in p}):
+            s.dot(x[n], y, INK, 12)
+            s.text(x[n], y + 5, n, '#fff', size=14, bold=True)
+    s.line(14, 100, 686, 100, PALE, 1.5)
+    s.line(14, 208, 686, 208, PALE, 1.5)
+    return s
+
+
+def lane(t, num):
+    s = Sheet(700, 320)
+    s.rect(0, 0, 700, 178, '#e9e3ee', None)
+    s.poly([(0, 60), (90, 34), (210, 52), (330, 26), (470, 48), (600, 22), (700, 44), (700, 178), (0, 178)], fill='#d6cfc6')
+    s.rect(0, 176, 700, 12, '#c9b79a', None)
+    x = {n: 44 + 51 * n for n in HOUSES}
+    s.text(350, 20, t['count'], size=15)
+    for n in HOUSES:
+        hut(s, x[n], 176, COLOURS[n % 4], 1.05)
+        s.dot(x[n], 208, COLOURS[n % 4], 13)
+        s.text(x[n], 213, n, '#fff', size=15, bold=True)
+    for a in HOUSES:
+        if a + 4 in x:
+            s.path(f'M{x[a]} 224C{x[a] + 30} {262 + 8 * (a % 4)} {x[a + 4] - 30} {262 + 8 * (a % 4)} {x[a + 4]} 224', stroke=COLOURS[a % 4], width=2.4)
+    s.text(12, 274, t['new'], ORANGE, at='start', bold=True, size=15)
+    s.text(350, 306, t['step'], size=15)
+    return s
+
+
+def tug(t, num):
+    s = Sheet(700, 370)
+    s.add(kit.person(WATCHMAN, 262, 172, 1.1, 1, 0), kit.person(MAYOR, 438, 172, 1.05, -1, 0), kit.person(TWIN, 350, 172, 1.08, 1, 8))
+    s.path('M424 82Q438 104 452 82', stroke='#d9dde2', width=4)
+    s.line(338, 82, 312, 86, '#f3ecd9', 9)
+    s.line(120, 173, 580, 173, GREY, 1.5)
+    names = sorted(GUILDS[0])
+    for x, n in ((236, 4), (464, 12)):
+        book(s, x, 190, 190, 160, (t['book'], f"{t['of']} {n}"), names, ORANGE)
+    for i in range(4):
+        s.text(350, 262 + 24 * i, '=', size=18, bold=True)
+    return s
+
+
+def common(t, num):
+    s = Sheet(700, 330)
+    s.ring(250, 160, 200, 124, BLUE, 2)
+    s.ring(450, 160, 200, 124, ORANGE, 2)
+    s.text(150, 28, t['a'], BLUE, bold=True)
+    s.text(550, 28, t['b'], ORANGE, bold=True)
+    p = dict(a=(200, 110), x=(350, 170), b=(500, 110), y=(120, 200))
+    link(s, p['y'], p['a'], INK, 20)
+    link(s, p['a'], p['x'], INK, 20)
+    link(s, p['x'], p['b'], INK, 20)
+    link(s, p['a'], p['b'], ORANGE, 20, -34, 2.6)
+    link(s, p['y'], p['b'], ORANGE, 20, 170, 2.6)
+    for name, q in p.items():
+        s.dot(*q, BLUE if name in 'ay' else (ORANGE if name == 'b' else '#4d7c5a'), 17)
+        s.text(q[0], q[1] + 5, name, '#fff', size=18, bold=True, italic=True)
+    s.text(16, 318, f"y: {t['any']}", at='start', size=15)
+    return s
+
+
+def books(t, num):
+    s = Sheet(700, 320)
+    for x, words in ((175, t['left']), (525, t['right'])):
+        s.text(x, 30, words, size=17, bold=True)
+    s.line(350, 14, 350, 306, PALE, 2)
+    assert same(4, 12)
+    for x, n in ((94, 4), (256, 12)):
+        book(s, x, 62, 116, 136, str(n), sorted(GUILDS[0]), ORANGE)
+    s.text(175, 140, '=', size=26, bold=True)
+    s.text(175, 246, t['same'])
+    p = {n: (430 + 63 * n, 126) for n in range(4)}
+    for n, colour, dy in ((1, BLUE, 0), (2, ORANGE, 0)):
+        xs = [p[m][0] for m in near(n)]
+        s.ring(sum(xs) / 3, 126 + dy, 96, 58 if n == 1 else 48, colour, 2.4)
+        s.text(xs[0] if n == 1 else max(xs), 210, n, colour, bold=True, size=18)
+        s.line(xs[0] + 8 if n == 1 else max(xs) - 8, 196, sum(xs) / 3 - (34 if n == 1 else -34), 182 if n == 1 else 173, colour, 1.5)
+    for n, q in p.items():
+        s.dot(*q, INK, 15)
+        s.text(q[0], q[1] + 5, n, '#fff', size=15, bold=True)
+    s.text(525, 246, t['other'])
+    s.text(175, 276, '{0, 4, 8, 12}' if num(.5) == '0.5' else '{0; 4; 8; 12}', size=16)
+    s.text(525, 276, '{0, 1, 2}  ≠  {1, 2, 3}' if num(.5) == '0.5' else '{0; 1; 2}  ≠  {1; 2; 3}', size=16)
+    return s
+
+
+def fork(t, num):
+    s = Sheet(700, 320)
+
+    def box(x, y, w, h, words, colour, bold=False):
+        s.rect(x - w / 2, y, w, h, colour, INK, 1.6, r=9, opacity=.2)
+        for i, line in enumerate(words):
+            s.text(x, y + h / 2 + 6 + 22 * (i - (len(words) - 1) / 2), line, bold=bold)
+
+    box(150, 16, 160, 44, [t['first']], BLUE, True)
+    box(410, 16, 150, 44, [t['second']], ORANGE, True)
+    box(590, 16, 150, 44, [t['third']], ORANGE, True)
+    s.arrow(150, 62, 150, 106)
+    s.arrow(420, 62, 470, 106)
+    s.arrow(580, 62, 530, 106)
+    box(150, 112, 270, 64, [t['out']], BLUE)
+    box(500, 112, 270, 64, [t['lap'], t['lap2']], ORANGE)
+    s.arrow(170, 180, 280, 238)
+    s.arrow(480, 180, 400, 238)
+    box(350, 244, 420, 56, [t['all']], SAND, True)
+    s.rect(140, 244, 420, 56, 'none', INK, 2.4, r=9)
+    return s
+
+
+PICTURES = (walks, lane, tug, common, books, fork)
+
+
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip(PICTURES, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)

@@ -1,248 +1,162 @@
 ---
 title: Người anh em song sinh bị bỏ quên
+form: 2
+quote: "Sáng nào họ cũng chào tôi. Giá mà họ chào đúng tôi thì vui hơn."
+by: "Người thợ bánh kia"
 ---
 
-::: sofar
-**Chuyện đã qua.** Cái then ở hàng song sắt cần bàn tay của 240 người, mà trong Sổ chỉ có 239. Người còn thiếu là bác Gavonn. Muốn xếp bác vào một phường thì phải biết quy tắc nào cho người ta ở cùng nhau, mà không ai còn nhớ. Một quy tắc tốt phải qua được ba câu hỏi. *Có ở cùng với chính mình không? Thế ngược lại thì sao? Thế nó có truyền tiếp không?* Trong đêm có một cái chuông nhỏ điểm hai tiếng, và ba mươi sáu ô cửa sổ sáng vàng lên.
+Chiều nào trên con ngõ mười hai nóc nhà cũng có mười ba ống khói bốc khói. Chẳng ai nhắc đến chuyện ấy. Người ta chỉ thấy những gì có trong danh sách của mình, mà ở thị trấn này danh sách nào cũng ghi mười hai nhà, mười hai người.
+
+Sáng thứ Tư, ông thị trưởng vui lắm. Trong tủ tòa thị chính đã có sẵn bốn lá cờ, và bây giờ ông có thêm một quy tắc chia người thành bốn phường. Hôm trước cả thị trấn đã nghĩ ra ba câu để hỏi những quy tắc như thế: mỗi người có đi với chính mình không, có đúng cả hai chiều không, có bắc cầu không. Quy tắc này chẳng sợ câu nào. Nó có từ ngày có con ngõ, và trẻ con vẫn dùng nó để chơi:
+
+*Hai người đi với nhau nếu từ cửa nhà người này đến được cửa nhà người kia bằng những bước dài bốn nhà.*
+
+## Những bước dài bốn nhà
+
+Cô bé Alice và cậu bé Oliver cùng giáo sư Abel đi thử dọc con ngõ. Bước tới cũng được, bước lùi cũng được, và không bước bước nào cũng được.
+
+| Từ nhà | Đến nhà | Cách đi | Hiệu hai số nhà |
+| --- | --- | --- | --- |
+| 1 | 9 | hai bước tới | $8=4\cdot2$ |
+| 9 | 5 | một bước lùi | $-4=4\cdot(-1)$ |
+| 7 | 7 | đứng yên | $0=4\cdot0$ |
+| 1 | 5 | một bước tới | $4=4\cdot1$ |
+| 2 | 5 | không đến được | $3$ không phải bội của $4$ |
+
+Rồi hai bạn đem ba câu ra hỏi, và câu nào cũng trả lời được bằng chân. Mỗi người có đi với chính mình không? Có, cứ đứng yên là đã đến nơi. Có đúng cả hai chiều không? Có, đi được thì về được. Có bắc cầu không? Nếu có đường đi từ nhà $1$ đến nhà $9$, lại có đường đi từ nhà $9$ đến nhà $5$, thì nối hai đường lại, ta có đường đi từ nhà $1$ đến nhà $5$.
+
+![Hình 1. Ba lần trả lời "có". Đứng yên, đi về, và hai chặng nối thành một.](figs/01-vi.svg)
+
+Chân đã đi được thì tay cũng viết được. Người $a$ đi với người $b$ nếu hiệu $b-a$ bằng $4$ nhân với một số nguyên. Số nguyên ấy có thể là số $0$, cũng có thể là số âm. Với $a$ và $a$ thì hiệu là $4\cdot0$. Nếu $b-a=4k$ thì chiều về là $a-b=4\cdot(-k)$. Còn nếu $b-a=4k$ và $c-b=4m$ thì
+
+$$c-a=(b-a)+(c-b)=4k+4m=4(k+m).$$
+
+Điều này đúng với mọi số nguyên, kể cả số của những ngôi nhà chưa xây. Một quan hệ vừa phản xạ, vừa đối xứng, vừa bắc cầu gọi là **quan hệ tương đương**, và người ta hay viết nó bằng một dấu ngã, $a\sim b$. Riêng quan hệ này được dùng nhiều đến nỗi có tên riêng: $a$ và $b$ **đồng dư modulo** $4$. Bước dài $3$ nhà hay $7$ nhà thì cũng làm được y như vậy.
+
+::: {.verse}
+**Bước bốn nhà**
+
+| Đứng yên gặp được một người,
+| Hỏi ra mới biết: tôi rồi, còn ai?
+| Sang nhà bác, bước khoan thai,
+| Bước lùi từng ấy, về ngay cửa nhà.
+| Bác sang bà ấy rồi à?
+| Nối hai chặng lại, thế là tôi sang.
 :::
 
-"Bác nghe thấy chuông của bác," bác Gavonn nói. "Thế là bác dậy."
+## Lớp của một người
 
-Lúc ấy là hai giờ mười phút sáng thứ Tư, và bác đứng dưới hầm, hai cánh tay ngập trong bột. Alice ngồi trên một bao bột. Oliver ngồi trên bao bên cạnh và cố mở mắt. Euclid thì đã có cái đĩa của nó.
+Bây giờ hãy chọn một người và gom tất cả những ai đi với người ấy. Nhóm gom được gọi là **lớp tương đương** của người ấy, và lớp của người $a$ viết là $[a]$. Người thợ bánh ở nhà số $1$ gom được nhà số $5$, nhà số $9$, và cả chính mình, vì đứng yên thì cũng là đến được:
 
-"Chuông nào là chuông của bác ạ?" Alice hỏi.
+$$[1]=\{1;\ 5;\ 9\}.$$
 
-"Cái điểm hai tiếng," bác Gavonn nói. "Trên ấy có năm cái. Bác chưa bao giờ hỏi về mấy cái kia. Lúc chúng nó kêu thì bác dậy rồi."
+Ông thị trưởng đã mua cho mỗi nhà trong mười hai nhà một cuốn sổ. Bìa cuốn đầu đề *Phường của số 1*, bìa cuốn sau đề *Phường của số 2*, cứ thế mà đi, và trong mỗi cuốn ông chép lớp của nhà ấy. Ông chép hết cả buổi tối thứ Ba. Đến trưa thứ Tư, giữa sảnh tòa thị chính đã có một hàng người đứng bực bội. Bà chăn ngỗng ở nhà số $11$ có tên trong phường của số $3$, trong phường của số $7$ và trong phường của chính bà, và cả ba phường đều đòi bà tiền may cờ.
 
-Alice nhìn Oliver, và Oliver mở mắt ra. Một cái chuông thì cả thị trấn nghe thấy được. Nhưng nó không lôi cả thị trấn ra khỏi giường.
+Oliver muốn xem cho ra chuyện ngay. Nhưng Alice đang đứng bên cửa sổ đếm ống khói.
 
-"Có bao nhiêu ô cửa sổ?" cậu hỏi.
+## Ngôi nhà đứng trước nhà số 1
 
-"Ba mươi sáu, tính cả ô này."
+"Có mười ba cái," cô nói.
 
-"Thế phường Lò Bánh có bao nhiêu người?"
+Ở đầu dưới con ngõ, phía trước nhà số $1$, còn một ngôi nhà nữa. Nó không có số, vì ngày xưa thị trấn bắt đầu đánh số từ nhà bên cạnh. Trong nhà ấy có người anh em song sinh của người thợ bánh. Đêm ông nướng bánh, sáng ông đi giao, ai gặp cũng chào, và lần nào cũng chào bằng tên người anh em kia. Ông quen rồi. Không ai mời ông dự hội, và ông chưa từng có tên trong danh sách nào.
 
-Cả hai không biết. Thế là hai anh em đi gọi thầy ký tay ngắn dậy, và thầy cũng chẳng cáu. Thầy khoác áo đi xuống, cắp bản danh sách dưới nách, rồi ngồi vào giữa hai đứa trên thành giếng.
+![Hình 2. Con ngõ buổi chiều và những bước dài bốn nhà. Mười ba ống khói bốc khói, mà chỉ mười hai nhà có số. Ngôi nhà ngoài cùng bên trái là nhà số 0.](figs/02-vi.svg)
 
-## Năm cái chuông
+Đứng ngay trước số $1$ là số $0$. Lúc đặt ra quy tắc chẳng ai nghĩ đến ông, vậy quy tắc có biết xếp ông vào đâu không? Có chứ. Từ nhà số $0$, một bước là đến nhà số $4$, hai bước đến nhà số $8$, ba bước đến nhà số $12$. Vậy ông đi với bác gác đêm, với ông chủ cối xay và với ông thị trưởng:
 
-Họ đếm cho đến khi mặt trời mọc. Bác gác đêm cho mượn đèn, và chỉ cho họ ô cửa nào là của ai. Bốn giờ, một cái chuông trầm hơn kêu lên, và các ô cửa dọc con suối sáng vàng. Năm giờ thì đến phố thợ rèn. Sáu giờ, thầy ký đặt bút chì xuống, nói: "Ô, chuông của tôi đấy," rồi về nhà để dậy cho đàng hoàng. Bảy giờ, tất cả những ai buôn bán đều thức giấc. Alice ghi số ô cửa sáng đèn ở bên trái, và ghi số tên trong danh sách ở bên phải.
+$$[0]=\{0;\ 4;\ 8;\ 12\}.$$
 
-![Hình 1. Thứ Tư, hai giờ mười phút sáng. Những ô cửa sổ có người vừa được cái chuông thứ nhất gọi dậy.](figs/1-night.svg)
+Đây không phải chuyện may rủi. Quy tắc đã trả lời "có" cho câu thứ nhất, nên phần tử *nào* cũng nằm trong lớp của chính mình. Không lớp nào rỗng, không ai bị bỏ lại. Danh sách thì có thể quên một người. Một quan hệ phản xạ trên cả thị trấn thì không quên được, miễn là thị trấn chịu nhận rằng ông ấy có sống ở đây.
 
-| Chuông | Ô cửa sáng | Phường | Tên trong danh sách |
-| --- | --- | --- | --- |
-| hai giờ | 36 | Lò Bánh | 36 |
-| bốn giờ | 30 | Cối Xay | 30 |
-| năm giờ | 48 | Lò Rèn | 48 |
-| sáu giờ | 54 | Bánh Xe | 54 |
-| bảy giờ | 72 | Quầy Hàng | 71 |
+## Hai cuốn sổ cùng đòi một người
 
-"*Cùng một cái chuông lôi cả hai ra khỏi giường*," Oliver nói. "Bà cụ lầm bầm trong miệng chính là câu ấy."
+Vừa tìm ra ông thì đã có hai người đến đòi. Bác gác đêm cầm cuốn *Phường của số 4* đến, bảo trong sổ này có tên ông. Ông thị trưởng lấy cuốn *Phường của số 12* của mình ra, bảo tên ông ở trong sổ này cơ. Mỗi người nắm lấy một tay áo. Bác gác đêm nói một người không thể ở hai phường, ông thị trưởng cũng nói đúng như thế, và chỉ chút nữa là hai bên đánh nhau.
 
-"Nhưng dòng cuối bị lệch mất một," Alice nói. "Thừa một ô cửa so với số tên."
+![Hình 3. Hai cuốn sổ cùng đòi người thợ bánh kia. Mở ra đặt cạnh nhau thì cả hai có đúng bốn cái tên như nhau.](figs/03-vi.svg)
 
-"Dòng đầu cũng sai," thầy ký tay ngắn nói. Thầy đã quay lại, đầu chải gọn gàng. Thầy không đếm ô cửa. Thầy đọc từng cái tên. "Ba mươi sáu với ba mươi sáu. Nhưng có một cái tên của tôi mà hai giờ sáng nhà vẫn tối om, và có một ô cửa của các cháu không có trong danh sách."
+Alice cầm cả hai cuốn, mở ra và đặt cạnh nhau. Cuốn này ghi $0$, $4$, $8$, $12$. Cuốn kia cũng ghi $0$, $4$, $8$, $12$. Làm gì có hai phường. Có một phường thôi, mà phường ấy có hai cái tên.
 
-Cái tên ấy là tên ông hàng bánh. Ô cửa ấy là ô dưới hầm.
+Có phải tình cờ không? Cứ cho là một người $x$ nào đó vừa có tên trong sổ của $a$, vừa có tên trong sổ của $b$. Thế thì $a$ đi được đến $x$, và $x$ đi được đến $b$. Vậy $a$ đi được đến $b$, qua ngả nhà $x$. Giờ lấy một người $y$ bất kỳ trong sổ của $a$. Người ấy đi được đến $a$, rồi từ đó đến $b$, nên cũng có tên trong sổ của $b$. Làm ngược lại cũng thế, ai có tên trong sổ của $b$ thì có tên trong sổ của $a$. Hai cuốn sổ là một.
 
-Còn trên cửa hàng, lúc bảy giờ một phút, có người ngáp một cái, đội mũ trắng lên, rồi gọi vọng xuống cầu thang rằng mùi thơm quá.
+![Hình 4. Nếu lớp của a và lớp của b có chung một người x thì có đường đi từ a đến b. Khi ấy ai ở lớp này cũng đến được với lớp kia.](figs/04-vi.svg)
 
-## Cửa mở
+Vậy hai lớp hoặc có đúng những người như nhau, hoặc không có chung một ai. Chuyện chung nhau một ít thì không có. Và $[a]=[b]$ khi và chỉ khi $a$ đi với $b$, tức là $a\sim b$.
 
-Chín giờ, họ mang quy tắc đến nhà hội các phường. Bác gác cửa hỏi câu thứ nhất, và cả đám đông nín thở. Ai chẳng được gọi dậy bởi đúng cái chuông gọi mình dậy. Ngược lại ư? Vẫn là một cái chuông ấy cho cả hai. Truyền tiếp ư? Nếu chuông gọi bạn cũng gọi ông bác sĩ, và chuông gọi ông bác sĩ cũng gọi ông chủ cối xay, thì chỉ có một cái chuông, và nó gọi cả ba.
+Không phải quan hệ nào cũng được như thế. Thử lấy quy tắc "cách nhau nhiều nhất một nhà", là quy tắc không bắc cầu. Quanh nhà số $1$ nó gom được $0$, $1$, $2$. Quanh nhà số $2$ nó gom được $1$, $2$, $3$. Hai nhóm này có người chung mà lại không bằng nhau.
 
-"Hai giờ sáng tôi cũng thức," ông cụ chín mươi mốt tuổi nói. "Đến tuổi tôi thì thế cả."
+![Hình 5. Bên trái là quy tắc bước bốn nhà: hai cuốn sổ có người chung thì là một. Bên phải là quy tắc cách nhau nhiều nhất một nhà: hai nhóm có người chung mà vẫn khác nhau.](figs/05-vi.svg)
 
-"Nó có lôi cụ ra khỏi giường không?" bác gác cửa hỏi.
+Ông thị trưởng bây giờ có mười ba cuốn sổ, kể cả cuốn của người vừa tìm được. Ông xếp những cuốn giống nhau thành chồng.
 
-"Không," ông cụ nói. "Cái bảy giờ mới lôi. Tôi nằm đợi nó."
+| Trên bìa | Trong sổ |
+| --- | --- |
+| phường của 0, của 4, của 8, của 12 | 0; 4; 8; 12 |
+| phường của 1, của 5, của 9 | 1; 5; 9 |
+| phường của 2, của 6, của 10 | 2; 6; 10 |
+| phường của 3, của 7, của 11 | 3; 7; 11 |
 
-"Vậy sao các vị còn đứng cả ngoài này?" bác gác cửa hỏi, và đẩy cửa ra, mở hết cỡ.
+Mười ba cái tên, bốn phường. Người được lấy tên để gọi cả phường là một **phần tử đại diện**, và lấy ai trong phường cũng được. Bà chăn ngỗng đóng ba lần tiền thì được trả lại hai. Phân số cũng vậy: $\frac12$, $\frac24$ và $\frac36$ là ba cái tên, mà mua nửa cân đường thì chỉ trả tiền nửa cân một lần.
 
-Bên trong là một gian phòng lớn có năm dãy bàn dài. Mọi người đi về bàn của mình, cứ như cả đời họ vẫn làm thế. Căn phòng ong ong như một tổ ong, và ở chính giữa, hai tay cầm cái mũ, bác Gavonn đứng đó, chẳng biết đi về đâu.
+## Con đường đã đi
 
-"Đằng này!" bà trưởng phường Lò Bánh gọi. Bà người to ngang, đeo trên cổ một cái bánh quy xoắn buộc dải lụa. "Bác ấy dậy lúc hai giờ. Bác ấy là người của chúng tôi."
+![Hình 6. Cái gì dựa vào cái gì. Tính chất thứ nhất lo cho không ai bị bỏ lại. Hai tính chất kia lo cho không hai phường nào chung người. Gộp lại: mỗi người ở trong đúng một phường.](figs/06-vi.svg)
 
-"Đằng này!" ông trưởng phường Bánh Xe gọi. Ông cao và gầy, cái gì cũng đo hai lần. "Chính mắt tôi trông thấy bác ấy. Sáu giờ, chuông của *chúng tôi* kêu, thì bác ấy đang ngoài phố với một cái xe đẩy. Xe thì có bánh xe. Bác ấy là người của chúng tôi."
+::: {.verse}
+**Hai cuốn sổ**
 
-Cả hai cùng ghi tên bác.
+| Hai ông, hai sổ, một người,
+| Bên lôi tay áo, bên mời vào trong.
+| Đặt kề hai sổ mà trông,
+| Từng dòng đều khớp, uổng công cãi rồi.
+| Một phường hai cái tên thôi,
+| Gọi tên nào cũng là người phường ta.
+:::
 
-Bà thị trưởng rung cái chuông con gắn trên que. "Thế này là 240 người mà 241 cái tên," bà nói. "Ai cũng thuộc đúng một phường. Biển đã ghi rồi. Vậy đành để bác ấy ở phường Lò Bánh đến trưa, từ trưa trở đi thì ở phường Bánh Xe."
+Chiều hôm ấy, bác thợ sơn trèo lên tấm biển ở nhà ga, xóa số $12$ đi và viết lại: *13 người dân*. Người thợ bánh kia đứng dưới đọc đi đọc lại mấy lần. Ông hỏi có thể cho ông xin quy tắc cũ viết ra giấy được không, và ông thị trưởng chép cho ông vào một tờ giấy mỏng. Đó là bản duy nhất trong thị trấn, vì trẻ con đã thuộc lòng, còn người khác thì xưa nay chưa ai cần đến.
 
-Phần đông thấy thế là công bằng. Dưới lớp bột, mặt bác Gavonn đỏ lên. "Tôi thì sao cũng được," bác nói khẽ. "Tôi làm được cả hai. Trước nay chưa bao giờ có hai nơi cùng cần tôi."
-
-Nghe thế thì chẳng ai nỡ nói gì, và Oliver là người không nỡ nhất. Nhưng có cái gì đó không ổn, mà cái không ổn ấy không nằm ở bác Gavonn.
-
-Bạn thì nói sao? Cứ cho là bác thuộc cả hai phường, và ba câu hỏi vẫn đúng. Đừng nhìn bác Gavonn, bác đang vui mà. Hãy nhìn hai vị trưởng phường. Chuyện gì xảy ra với *họ*?
-
-## Sợi thừng của Oliver
-
-Trên cái xe đẩy có một sợi thừng. Oliver chạy ra lấy, rồi đưa một đầu cho bà trưởng phường Lò Bánh.
-
-"Ai ở cùng nhau thì cùng cầm một sợi thừng," cậu nói. "Bà có ở cùng bác Gavonn không ạ?"
-
-"Có."
-
-Bác Gavonn cầm lấy sợi thừng. Oliver lấy thêm một sợi nữa và đưa một đầu cho ông trưởng phường Bánh Xe. "Còn bác Gavonn có ở cùng ông không ạ?"
-
-"Có," ông trưởng phường Bánh Xe nói. "Tôi có giấy trắng mực đen."
-
-Bác Gavonn cầm nốt sợi ấy. Giờ bác đứng giữa các dãy bàn, mỗi tay một sợi thừng, cười với cả hai bên.
-
-"Còn bây giờ thì nó truyền tiếp," Oliver nói. Cậu gỡ hai đầu thừng khỏi tay bác Gavonn, buộc chúng vào nhau bằng một cái nút thật chặt, rồi kéo.
-
-Bà trưởng phường Lò Bánh và ông trưởng phường Bánh Xe lao về phía nhau khá nhanh. Họ dừng lại khi mũi sắp chạm mũi.
-
-"Tôi thì có liên quan gì đến *ông này*?" bà trưởng phường Lò Bánh hỏi.
-
-"Bà ở cùng bác Gavonn, bác Gavonn ở cùng ông ấy," Oliver nói. "Vậy bà ở cùng ông ấy. Đó là câu hỏi thứ ba. Mà ai ở bàn bà cũng ở cùng bà, ai ở bàn ông ấy cũng ở cùng ông ấy." Cậu nhìn từ bàn này sang bàn kia và đếm. "Ba mươi lăm, thêm một, thêm năm mươi tư. Thành một phường chín mươi người."
-
-"Nhưng bà ấy dậy lúc hai giờ!" ông trưởng phường Bánh Xe nói.
-
-"Còn ông ấy dậy lúc *sáu* giờ," bà trưởng phường Lò Bánh nói, như thể đó là một thứ bệnh.
-
-![Hình 2. Hai sợi thừng và một cái nút. Ai cầm cả hai sợi thì buộc hai phường vào nhau.](figs/2-ropes.svg)
-
-"Vậy chỉ nửa người bác ấy cũng đủ làm hỏng hết," bà thị trưởng nói chậm rãi.
-
-"Một người là đủ ạ," Oliver nói. "Hai phường mà có chung một người thì là một phường. Hoặc chung nhau tất cả, hoặc chẳng chung ai. Không có kiểu ở giữa."
-
-"Nhưng hai phường này *đâu phải* là một," Alice nói. "Họ có dậy theo cùng một cái chuông đâu. Vậy trong hai sợi thừng phải có một sợi nhầm."
-
-Mọi người nhìn bác Gavonn.
-
-"Chuông nào lôi bác ra khỏi giường?" bác gác cửa đứng ngoài cửa hỏi. Câu hỏi ấy bé tí, mà chưa ai hỏi cả.
-
-Bác Gavonn nhìn sợi thừng của phường Bánh Xe. "Cái sáu giờ thì tôi có nghe," bác nói. "Tôi thích nó lắm. Nó kêu là bánh đã nguội, xếp chồng lên được. Nhưng lúc ấy tôi đã dậy được bốn tiếng rồi." Bác đặt sợi thừng xuống sàn, nhẹ tay, như người ta đặt một vật của người khác.
-
-Rồi bác đến ngồi vào dãy bàn thứ nhất. Ba mươi lăm người kia ngồi xích lại. Một bà khuỷu tay dính đầy bột nhìn bác rất lâu. "Thì ra bác là cái đèn dưới hầm," bà nói. "Hai mươi năm nay tôi thấy nó từ cửa sổ nhà tôi. Tôi cứ tưởng ai để quên cây nến." Bà chìa tay ra. "Chào buổi sáng, bác Gavonn."
-
-Lúc ấy là mười giờ, với bác thì đã gần đến giờ đi ngủ. Nhưng bác phải hỉ mũi rồi mới trả lời được.
-
-## Phường nào cũng cần một cái tên
-
-"Vẫn còn một người nữa," thầy ký tay dài nói. "Ông hàng bánh. Số mười một phường Lò Bánh."
-
-"Dĩ nhiên rồi," ông hàng bánh nói. Ông vừa bước vào, hồng hào và vui vẻ. "Tôi là *hàng bánh* mà."
-
-"Chú xuống nhà lúc bảy giờ," bác Gavonn nói.
-
-"Bảy giờ một phút," ông hàng bánh nói. Rồi ông thấy những người bảy giờ khác đang ngồi ở đâu. Ông nhìn dãy bàn Lò Bánh, nhìn dãy bàn Quầy Hàng, rồi nhìn anh mình. "Thế thì anh em mình không ở cùng nhau à!"
-
-"Mình là anh em ruột," bác Gavonn nói. "Đấy là một quy tắc khác."
-
-Ông hàng bánh ngẫm nghĩ. Rồi ông sang ngồi với phường Quầy Hàng, cạnh ông bác sĩ, và năm phút sau ông đã bán được cho ông ấy một cái bánh ngọt.
-
-Thế là thầy ký tay ngắn bắt đầu một bản danh sách mới gồm năm tờ, và ngay tờ đầu thầy đã dừng lại. "Trên cùng thì tôi ghi gì?"
-
-"Lò Bánh," bà thị trưởng nói.
-
-"Đó là một chữ thôi. Ai cũng có thể hiểu là những người có cái lò." Thầy nhìn dọc dãy bàn thứ nhất. Thầy không muốn nhầm thêm lần nào nữa, nhất là trong bản danh sách này. Thế là thầy ghi lên trên cùng tên của một người, mỗi bên một cái ngoặc, như hai bàn tay.
-
-*[Gavonn]*
-
-"Tất cả những ai dậy cùng bác Gavonn," thầy đọc to. "Tôi ghi một người, và ý tôi là cả phường."
-
-"Sao lại là bác ấy?" bà khuỷu tay dính bột hỏi. "Bác ấy vừa mới đến mà! Sao không phải là tôi?"
-
-"Được chứ, xin mời," thầy ký tay ngắn nói. Thầy lấy một tờ mới, ghi tên bà vào giữa hai cái ngoặc, rồi chép xuống dưới tất cả những ai dậy cùng bà. Chép xong, thầy đặt hai tờ cạnh nhau, và thầy cười phá lên. Mười chín năm nay thầy ký tay dài chưa nghe thầy cười bao giờ.
-
-"Vẫn là một tờ," thầy nói. "Lấy ai trong số họ thì cũng thế thôi."
+Bốn phường, mỗi người ở một phường, và một quy tắc trên tờ giấy. Nhỡ mất tờ giấy, trong tay chỉ còn bốn nhóm người thì sao? Từ bốn nhóm ấy có tìm lại được một quy tắc không?
 
 ## Bí mật toán học
 
-Một quan hệ $\sim$ trên tập $A$ mà vừa phản xạ, vừa đối xứng, vừa bắc cầu thì gọi là một **quan hệ tương đương**. Quy tắc cái chuông là một quan hệ như thế. "Có cùng số chân" cũng vậy, "nằm trên cùng một ngăn kệ" cũng vậy. Nói chung, hễ quy tắc bảo rằng hai vật có *cùng một cái gì đó*, và mỗi vật có đúng một cái ấy, thì nó qua được cả ba câu hỏi.
+> **Quan hệ tương đương.** Một quan hệ $\sim$ trên tập hợp $A$ vừa phản xạ, vừa đối xứng, vừa bắc cầu.
+>
+> **Lớp tương đương.** Với $a\in A$, lớp của $a$ là $[a]=\{x\in A : x\sim a\}$. Mỗi phần tử của một lớp là một phần tử đại diện của lớp ấy.
+>
+> **Không ai bị bỏ lại.** $a\in[a]$ với mỗi $a\in A$, nên không lớp nào rỗng. Điều này dùng tính phản xạ.
+>
+> **Hoặc là một, hoặc rời nhau.** $[a]=[b]$ khi và chỉ khi $a\sim b$. Nếu $[a]$ và $[b]$ có phần tử chung thì $[a]=[b]$. Điều này dùng tính đối xứng và tính bắc cầu.
+>
+> **Đồng dư.** Cho $n$ là số nguyên với $n\geq1$. Với các số nguyên, $a\equiv b\pmod n$ nghĩa là $n$ chia hết $b-a$. Đây là một quan hệ tương đương.
 
-**Lớp tương đương** của $a$ là tập hợp tất cả những phần tử tương đương với $a$:
+Đọc $a\sim b$ là "$a$ tương đương với $b$", $[a]$ là "lớp của $a$", và $a\equiv b\pmod n$ là "$a$ đồng dư với $b$ modulo $n$".
 
-$$[a]=\{x\in A : x\sim a\}.$$
+## Sổ tay của Alice
 
-Đó chính là hai cái ngoặc của thầy ký tay ngắn. Phần tử $a$ gọi là một **đại diện** của lớp. Và đây là những gì ngày hôm nay đã cho thấy.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+| --- | --- | --- |
+| Quan hệ tương đương | Đứng yên, đi về, nối hai chặng | Nói rằng hai thứ giống nhau về một mặt nào đó |
+| Lớp $[a]$ | Cuốn sổ ngoài bìa một tên, trong ruột đủ mọi tên | Gộp nhiều thứ thành một |
+| Không lớp nào rỗng | Người bị bỏ quên tìm thấy phường mình | Không sót ai |
+| Hoặc là một, hoặc rời nhau | Bác gác đêm và ông thị trưởng cầm hai cuốn sổ giống hệt | Không ai ở hai phường |
+| Phần tử đại diện | Một cái tên bất kỳ trên bìa | Để gọi tên một lớp |
+| Đồng dư modulo $n$ | Những bước dài $n$ nhà | Tính với số dư, như trên mặt đồng hồ |
 
-1. $a\in[a]$. Không ai không có phường.
-2. $[a]=[b]$ khi và chỉ khi $a\sim b$. Lấy tên ai trong lớp để gọi cả lớp cũng được.
-3. Nếu $[a]$ và $[b]$ có chung một phần tử thì $[a]=[b]$.
+## Thử nghĩ xem
 
-Sợi thừng chính là chứng minh của điều thứ ba. Cho $c$ nằm trong cả hai lớp. Khi đó $c\sim a$ và $c\sim b$. Lật ngược cái thứ nhất, ta có $a\sim c$ và $c\sim b$. Cho truyền tiếp, ta được $a\sim b$. Vậy theo điều thứ hai thì $[a]=[b]$. Điều thứ nhất chỉ cần câu hỏi thứ nhất. Sợi thừng thì cần hai câu còn lại.
+1. Con ngõ có thêm bốn nhà mới, từ số $13$ đến số $16$. Mỗi nhà vào phường nào? Có thêm phường thứ năm không?
+2. Lấy một lớp học ở trường và quy tắc "sinh cùng tháng". Lớp tương đương của bạn gồm những ai? Có thể có ít hơn mười hai lớp tương đương không? Có lớp nào rỗng được không?
+3. Viết phân số thành cặp, chẳng hạn $(1;\ 2)$ là $\frac12$. Hai cặp $(a,b)$ và $(c,d)$, với $b$ và $d$ khác $0$, tương đương với nhau nếu $a\cdot d=b\cdot c$. Trong các cặp $(1;\ 2)$, $(2;\ 4)$, $(2;\ 3)$, $(3;\ 6)$, $(4;\ 6)$, những cặp nào ở cùng một lớp?
 
-Bây giờ làm y như thế với các số. Cho $a\sim b$ nghĩa là $a-b$ là bội của 4. Khi đó các số từ 1 đến 12 chia thành bốn lớp, và $[1]$, $[5]$, $[9]$ là ba cái tên của cùng một lớp.
-
-![Hình 3. Các số từ 1 đến 12 trong bốn phường. Hai số ở cùng nhau nếu hiệu của chúng là bội của 4.](figs/3-classes.svg)
-
-::: {.play #fewest-questions}
-![](figs/play-still.svg)
-
-**Hỏi càng ít càng tốt.** Có tám người, và không ai biết ai cùng phường với ai. Chạm vào hai người, bác gác cửa sẽ nói có hoặc không. Nếu có thì hai người mang cùng một màu. Bạn có thể hỏi 28 lần. Nhưng có những câu bạn đã biết sẵn câu trả lời, vì nó truyền tiếp, và khi ấy bác gác cửa sẽ nhắc bạn. Bạn cần bao nhiêu câu hỏi? Trên giấy thì một người giấu bạn chia tám quân bài thành các phường, còn bạn hỏi.
+::: {.answers}
+**Lời giải.** 1. Số $13$ đi với $1$, số $14$ với $2$, số $15$ với $3$, số $16$ với $4$, vì lùi một bước bốn nhà là tới. Vẫn chỉ có bốn phường. Cứ bốn nhà liền nhau thì mỗi phường được một nhà. 2. Tất cả những bạn sinh cùng tháng với bạn, kể cả chính bạn. Có thể có ít hơn mười hai, nếu có tháng mà cả lớp học không ai sinh. Tháng ấy khi đó không có lớp tương đương nào cả. Lớp tương đương bao giờ cũng là lớp của một người nào đó, nên không bao giờ rỗng. 3. $(1;\ 2)$, $(2;\ 4)$ và $(3;\ 6)$ cùng một lớp, vì $1\cdot4=2\cdot2$ và $1\cdot6=2\cdot3$. Hai cặp $(2;\ 3)$ và $(4;\ 6)$ ở một lớp khác, vì $2\cdot6=3\cdot4$.
 :::
 
-## Thử tại nhà: phường của cái mở nút chai
+## Ghi chú lịch sử
 
-Mở ngăn kéo bếp và lấy ra chừng mười hai món. Mọi người thống nhất một quy tắc kiểu *có cùng* ..., chẳng hạn cùng chất liệu hay cùng chỗ cất. Món nào ở cùng nhau thì xếp thành một đống. Bây giờ chỉ được gọi mỗi đống bằng tên một món trong đó, "đống của cái mở nút chai" chẳng hạn, và để người khác đi tìm. Rồi đổi người đặt tên. Đống lớn nhất có bao nhiêu cái tên khác nhau? Và có món nào xếp vào hai đống đều được không?
+**Chữ "đồng dư".** Carl Friedrich Gauss đặt ý này ngay ở đầu cuốn sách về số nguyên của ông, in năm 1801. Năm 1808, một tờ tạp chí ở London thuật lại như sau: nếu số *a* chia hết hiệu của *b* và *c* thì *b* và *c* được gọi là đồng dư theo *a*, còn *a* gọi là modulus. Những bước dài bốn nhà trong con ngõ là trường hợp *a* bằng 4.
 
-## Câu đố
+*Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (C)", MacTutor History of Mathematics Archive.*
 
-1. Trong Hình 3, những số nào nằm trong $[7]$? Lớp này có bao nhiêu cái tên dạng $[a]$, với $a$ từ 1 đến 12?
-2. Lấy các số từ $-3$ đến $3$. Hai số ở cùng nhau nếu chúng cách số 0 xa bằng nhau. Có những lớp nào? Lớp nào nhỏ nhất?
-3. Ba câu hỏi đều đúng. Anna ở cùng Bea, còn Carla không ở cùng Bea. Carla có thể ở cùng Anna không? Hãy chứng minh bằng một sợi thừng.
+**Một nút thắt mang hai tên.** Hai nút thắt được coi là một nếu có thể gỡ dần nút này thành nút kia mà không phải cắt dây. Vào thế kỷ 19, Charles Little lập một bảng các nút thắt. Trong bảng có hai hình, mỗi hình mười chỗ dây bắt chéo, được ghi là hai nút khác nhau. Chúng là hai nút suốt khoảng 75 năm. Năm 1973, Kenneth Perko, nay là luật sư, nhận ra hai nút ấy là một. Ông kể rằng mình làm việc ấy bằng những hình vẽ trên một tập giấy vàng. Ngày nay chúng được gọi là cặp Perko: hai cái tên, một lớp tương đương.
 
-::: answers
-**1.** Là 3, 7 và 11, nên lớp này có ba cái tên $[3]$, $[7]$ và $[11]$. **2.** Có bốn lớp: $\{-3,3\}$, $\{-2,2\}$, $\{-1,1\}$ và $\{0\}$. Nhỏ nhất là $[0]$, chỉ có một phần tử. Một lớp có thể rất nhỏ, nhưng không bao giờ rỗng. **3.** Không. Nếu Carla ở cùng Anna thì có một sợi thừng từ Carla đến Anna và một sợi từ Anna đến Bea. Buộc hai sợi vào nhau thì Carla lại ở cùng Bea.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Ở một thị trấn thật, có người bị con nhỏ gọi dậy, có người bị con mèo gọi, có người chẳng cần ai gọi, lại có người dùng hai cái đồng hồ báo thức. Với họ thì "cùng một cái chuông" không rõ nghĩa là gì, và bác gác cửa lại phải đóng cửa. Quy tắc kiểu "có cùng một cái gì đó" chỉ chắc chắn khi mỗi người có đúng một cái ấy. Còn hai cái ngoặc thì ngắn gọn, tiện ở chỗ ấy mà nguy hiểm cũng ở chỗ ấy. $[5]$ không cho biết đang dùng quy tắc nào. Với "hiệu là bội của 4" thì nó là một tập, với "hiệu là bội của 7" thì nó là một tập khác. Phải nói rõ một lần, trước khi bắt đầu.
-
-## Trên bến tàu
-
-Chiều tối, bác thợ sơn trèo lên tấm biển ở nhà ga và sửa một con số. *240 NGƯỜI. AI CŨNG THUỘC ĐÚNG MỘT PHƯỜNG.*
-
-Alice mang tờ thứ nhất sang nhà phường Lò Bánh. Khi cô tìm một cái đinh để treo thì trên tường đã có sẵn một dòng phấn, chữ nhỏ và nghiêng.
-
-*Vậy p cũng chẵn. Chỗ này dễ thôi.*
-
-Bên dưới là một hàng dấu chấm, chấm này nối chấm kia, như thể có người đã đứng đó một lúc để đợi tiếng vỗ tay. Alice đọc hai lần rồi chép vào vở. Giáo sư nhìn bức tường một hồi lâu. Rồi ông đi tìm cái mũ, dù nó đang ở trên đầu ông.
-
-Dưới hầm thì mọi người đang bận. Bác Gavonn đã nướng một cái bánh ngọt cho cả thị trấn, to bằng cái xe đẩy, bên trên có 240 người tí hon bằng đường. Năm vị trưởng phường đến cắt bánh ngay đêm ấy, mỗi phường một miếng, để thứ Năm khỏi ai chen ai.
-
-::: verse
-| Mỗi tay cầm một sợi thừng,
-| cười bên này, lại ngó chừng bên kia.
-| Nút vừa buộc, hết đường chia:
-| chung nhau một kẻ, khó lìa nhau ra.
-:::
-
-Hai giờ sáng, Alice thức, vì bây giờ cô đã quen cái chuông ấy. Nó kêu một tiếng. Rồi nghe như có cái chảo rơi từ trên bàn xuống.
-
-Cô đợi. Không ô cửa nào sáng lên.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Lời của chính họ · Số hai là gì?**
-
-Năm 1919, Bertrand Russell giải thích cho bạn đọc số là gì. Hai tập hợp gọi là "đồng dạng" nếu ghép được từng phần tử của chúng thành đôi mà không thừa ra phần tử nào. Tất cả những tập hợp đồng dạng với nhau được gom vào một bó. Rồi ông lấy luôn cái bó ấy: "Số của một lớp là lớp của tất cả những lớp đồng dạng với nó. Như vậy số của một đôi là lớp của tất cả các đôi." Vậy là với Russell, số 2 là một phường, và mỗi đôi giày là một thành viên. Ông cũng nhận rằng thoạt đầu điều ấy hơi kỳ.
-
-*Nguồn: B. Russell, Introduction to Mathematical Philosophy, 1919, chương 2.*
-:::
-
-::: card
-**Có người đã nhầm · Một cái nút có hai tên**
-
-Từ thế kỷ mười chín người ta đã lập các bảng nút thắt. Hai hình vẽ được coi là cùng một nút nếu biến được hình này thành hình kia mà không phải cắt dây. Trong bảng các nút có mười chỗ giao nhau, có hai hình đứng cạnh nhau như hai nút khác nhau, suốt khoảng 75 năm. Năm 1973, Kenneth Perko nhận ra chúng chỉ là một. Ông từng học về nút thắt ở Princeton, sau này làm nghề luật. Người ta hay kể rằng ông đã trải dây thừng ra sàn mà thử. Không phải. "Tôi làm bằng hình vẽ trên một tập giấy vàng", ông viết.
-
-*Nguồn: R. Elwes, "The revenge of the Perko pair", 2013, có trích thư của K. Perko.*
-:::
-
-::: links
-**Truyện sau:** 6.4, *Chiếc bánh cắt không thừa một mẩu*. Cái chuông bị nứt, thị trấn ngủ đến trưa, và thứ duy nhất còn nhớ quy tắc là một cái bánh.
-
-**Quay lại:** Trước truyện 6.1, *Cuốn sổ ai quen ai*, có một câu đố bốn dòng. Đến đây thì bạn đã biết ai đang nói.
-
-**Bưu thiếp từ ga G18** (Tôpô chiều thấp): *"Alice thân mến, chúng tôi gửi trả cô hai cái nút. Kéo một hồi thì hóa ra chúng là một nút. Chúng tôi chỉ tính tiền một cái. Công kéo tính riêng. Edmund & Sons, chi nhánh Dây thừng."*
-
-**Trong Math3 Handbook:** F1, mục 6.3, các định nghĩa `def:equivalence-relation` và `def:equivalence-class`, các ví dụ `ex:rel-equivalence-examples` và `ex:rel-classes-mod-3`, và mệnh đề `prop:class-equal-or-disjoint`.
-:::
+*Nguồn: R. Elwes, "The revenge of the Perko pair", 2013, kèm bình luận của K. Perko.*
