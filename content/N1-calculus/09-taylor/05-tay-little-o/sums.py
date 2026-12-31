@@ -1,56 +1,72 @@
-"""The sums of N1 9.5: rust against splinters, the bet with the judge, the snow of a hole, two centimetres, and the puzzles."""
+"""The numbers of tale 9.5: what is small beside h, and copies that need no derivative. The drawings import them."""
 from fractions import Fraction as F
-from math import sin, sqrt
+from math import exp, sqrt
+
+PIECES = {'tenth': lambda h: h / 10, 'square': lambda h: h * h, 'hundred': lambda h: 100 * h * h}
+STEPS = [F(1, 10), F(1, 100), F(1, 1000), F(1, 10**4), F(1, 10**5)]
 
 
-def rust(x):
-    return F(1, 1000)*x**2
+def wall(name, h):
+    """How long a piece is on the wall, in centimetres, if the drawing is enlarged until h is one metre."""
+    return PIECES[name](F(h)) / F(h) * 100
 
 
-def splinters(x):
-    return 1000*x**3
+def miss(m, h):
+    """What the line 1 + m h leaves of the horn at the distance h."""
+    return exp(h) - 1 - m * h
 
 
-def times(p, q, n=2):                           # two copies multiplied, and only the lines up to n are kept
-    return [sum(p[j]*q[k-j] for j in range(k+1) if j < len(p) and k-j < len(q)) for k in range(n+1)]
+def times(p, q):
+    """The product of two polynomials, lists of coefficients from the constant one on."""
+    out = [F(0)] * (len(p) + len(q) - 1)
+    for i, a in enumerate(p):
+        for j, b in enumerate(q):
+            out[i + j] += a * b
+    return out
 
 
-# the table: each step ten times nearer, two noughts and three noughts
-places = [F(1, 10**k) for k in range(4)]
-assert [rust(x) for x in places] == [F(1, 10**k) for k in (3, 5, 7, 9)]
-assert [splinters(x) for x in places] == [1000, 1, F(1, 1000), F(1, 10**6)]
-assert all(splinters(x) > rust(x) for x in places)
-tiny = F(1, 10**6)
-assert rust(tiny) == splinters(tiny) and all(rust(tiny/k) > splinters(tiny/k) for k in (2, 10, 10**9))
-assert 40*1000/10**6 == .04                     # a millionth of a rope of forty metres, in millimetres
+ROOT = [F(1), F(1, 2), F(-1, 8)]
+SLIDE = [F(1), F(1), F(1)]
 
-# the bet: stay nearer than a thousandth of the number of the judge
-for eps in (F(1, 100), F(1, 10**6), F(3, 7), F(1, 10**30)):
-    delta = eps/1000
-    assert all(splinters(delta*t)/(delta*t)**2 < eps for t in (F(999, 1000), F(1, 2), F(1, 10**9)))
-assert F(1, 100)/1000 == F(1, 10**5) and F(1, 10**6)/1000 == F(1, 10**9)
-assert all(rust(F(1, 10**k))/F(1, 10**k)**2 > F(1, 2000) for k in range(40))
-assert float(rust(F(1, 10))*1000) == .01        # the rust of the first pole, in grams
 
-# the snow: depth times heaviness, in hundreds of kilos
-depth, heavy = [F(3, 2), -1, 0], [1, 1, 1]
-snow = times(depth, heavy)
-assert snow == [F(3, 2), F(1, 2), F(1, 2)] and 2*snow[2] == 1
-assert 100*snow[0] == 150 and float(100*sum(c*F(1, 10)**k for k, c in enumerate(snow))) == 155.5
-for x in (1e-2, 1e-3, 1e-4):                    # with one heaviness that has the corner 1, 1, 2
-    assert abs((1.5-sin(x))/(1-x)-(1.5+x/2+x*x/2))/x**2 < 2*x
+def bell(x):
+    return 1 / (1 + x * x)
 
-# two centimetres at the fifth pole, a sixth of a millimetre at the first one
-assert round(100*(.5-sin(.5))) == 2 and round(100*(1.5-sin(.5))) == 102
-assert abs(1000*(.1-sin(.1))-1/6) < 1e-3
-assert [round((x-sin(x))/x**3, d) for x, d in ((1, 4), (.5, 4), (.1, 5))] == [.1585, .1646, .16658]
 
-# the secret and the puzzles
-assert times([1, F(1, 2), F(-1, 8)], [1, 1, 1]) == [1, F(3, 2), F(11, 8)]
-assert abs((sqrt(1.001)-1-.0005)/1e-6+1/8) < 1e-3
-assert times([1, 2, 1], [1, 1, 1]) == [1, 3, 4]
-assert F(1, 10)**3*10 == F(1, 10)**2            # one over x pieces of the cube are the square
+def bell_copy(x):
+    return 1 - x**2 + x**4
 
-# post and poles
-assert 47+13 == 60 and 27.7 < 24+12-8.25 < 28
-print('sums ok')
+
+if __name__ == '__main__':
+    assert [wall('tenth', h) for h in STEPS] == [10] * 5
+    assert [wall('square', h) for h in STEPS[:3]] == [10, 1, F(1, 10)]
+    assert [wall('hundred', h) for h in STEPS] == [1000, 100, 10, 1, F(1, 10)]
+    # the bet: 100h^2 is at most q h for h up to q/100, and h^2 for h up to q
+    for q in (F(1, 10), F(1, 100), F(1, 1000)):
+        assert all(100 * h * h <= q * h for h in (q / 100, q / 200)) and 100 * (q / 99)**2 > q * q / 99
+        assert q * q <= q * q and (2 * q)**2 > q * 2 * q
+    # the horn with its ramp and with a wrong ramp, share of h
+    assert [round(miss(1, h) / h, 4) for h in (.1, .01, .001)] == [.0517, .005, .0005]
+    assert [round(miss(1.1, h) / h, 4) for h in (.1, .01, .001)] == [-.0483, -.095, -.0995]
+    # the bell
+    for i in range(-300, 301):
+        x = i / 100
+        assert abs(bell(x) - bell_copy(x) + x**6 / (1 + x * x)) < 1e-9
+    assert bell_copy(.5) == .8125 and bell(.5) == .8 and round(bell(.1) - bell_copy(.1), 9) == -9.9e-7
+    fourth = lambda x: 24 * (5 * x**4 - 10 * x**2 + 1) / (1 + x * x)**5
+    h = 1e-2
+    around = sum(c * bell(k * h) for k, c in zip((-2, -1, 0, 1, 2), (1, -4, 6, -4, 1), strict=True)) / h**4
+    assert abs(around - fourth(0)) < .1 and fourth(0) == 24
+    # the product
+    whole = times(ROOT, SLIDE)
+    assert whole == [1, F(3, 2), F(11, 8), F(3, 8), F(-1, 8)]
+    g = lambda x: sqrt(1 + x) / (1 - x)
+    assert abs((g(1e-3) - 1 - 1.5e-3) / 1e-6 - 11 / 8) < .01
+    assert round(g(.1), 4) == 1.1653 and round(1 + .15 + .01375, 5) == 1.16375
+    # the limit, and a calculator with ten places after the point
+    x = 1e-5
+    assert round(sqrt(1 + x), 10) == 1.000005 and round((sqrt(1.01) - 1 - .005) / 1e-4, 3) == -.124
+    assert F(1, 8) * F(1, 10**10) == F(125, 10**13)
+    # the questions
+    assert times([1, 2, 1], SLIDE)[:3] == [1, 3, 4]
+    print('ok')

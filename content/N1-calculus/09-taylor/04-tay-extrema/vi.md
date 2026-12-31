@@ -1,216 +1,165 @@
 ---
 title: Chỗ trũng và ngọn đồi
+form: 2
+quote: "Tôi có lạc đâu. Tôi chỉ xuống dốc trước mọi người thôi."
+by: "Tảng pho mát tròn, nói với đoàn người đi tìm"
 ---
 
-::: sofar
-**Chuyện đã qua.** Trưa thứ Bảy chị bưu tá từ trên núi xuống, và trước lúc ấy phải có sáu mươi cái cọc cắm trong tuyết cho chị. Bác Kolumm, người coi âu, có sáu mươi cái, và bác đổi chúng lấy mười chữ số của con số của bác. Hôm nay cọc lên tới nơi, chở bằng xe trượt. Người đánh xe chỉ hỏi một điều: để xe ở đâu được? "Chỗ nào phẳng ạ," Oliver đã đáp trong lúc gà gật.
+Trong sổ của Hội Đi Bộ, thành viên đầu tiên xuống tới thung lũng là một tảng pho mát. Tảng ấy tròn. Hôm đó cả hội dừng chân ăn trưa, đặt nó xuống một chỗ mà bản đồ ghi là bằng phẳng, và nó đi hết mười một phút. Nay hội viết thư cho cửa hiệu sau chợ. *Nhờ bà chép lại con đường cũ, những chỗ có thể ngồi ăn trưa. Chỉ bằng phẳng thôi thì không được. Bằng phẳng chúng tôi thử rồi.*
+
+Lũ chuột đã ghé cả ngăn kéo đựng các con đường. Còn lại năm mẩu giấy, mỗi mẩu nằm dưới một cây đinh, mỗi mẩu thuộc một khúc đường khác nhau. Trên mẩu nào độ cao cũng tính từ cây đinh, nên bằng $0$, và độ dốc cũng bằng $0$. Người sao chép xếp chúng thành một hàng. Cả năm chỗ đều bằng phẳng, mà ở chỗ bằng phẳng thì đã từng mất một tảng pho mát.
+
+Phải biết thêm điều gì về một chỗ bằng phẳng rồi mới dám đặt pho mát lên?
+
+## Ba kiểu bằng phẳng
+
+![Hình 1. Ba chỗ trên cùng một con đường. Ở chỗ nào độ dốc cũng bằng 0. Chỉ trong chỗ trũng, tảng pho mát mới quay về khi có ai lỡ chạm vào.](figs/01-vi.svg)
+
+Đường có thể bằng ở đáy một chỗ trũng, trên đỉnh một ngọn đồi, hoặc ở một bậc thềm, nơi nó nghỉ một chút rồi lại đi tiếp theo hướng cũ. Vạch dốc trong truyện đầu, tức tiếp tuyến, ở cả ba chỗ đều là cùng một vạch nằm ngang. Vậy độ dốc không phân biệt được chúng. Alice tìm con số tiếp theo trên các mẩu giấy, là độ uốn. Ở hai mẩu đầu, số này khác $0$:
+
+| Mẩu | Độ cao | Độ dốc | Độ uốn | Bản chép |
+|---|---:|---:|---:|---|
+| A | 0 | 0 | 2 | $x^2$ |
+| B | 0 | 0 | −2 | $-x^2$ |
+
+Trong các bản vẽ này, một đơn vị là mười mét, cả dọc đường lẫn chiều cao. Vậy cách cây đinh một mét là $x=0{,}1$, và ở đó bản chép của A cao $0{,}1^2=0{,}01$, tức là hơn cây đinh mười xentimét. Bản chép của B thì thấp hơn cây đinh mười xentimét.
+
+## Độ uốn làm gì với độ dốc
+
+Oliver bảo đấy mới là bản chép. Biết đâu con đường thật lại khác. Vậy phải hiểu vì sao độ uốn quyết định được cả con đường, chứ không riêng gì nét vẽ.
+
+Độ uốn là độ dốc của độ dốc. Nó cho biết độ dốc thay đổi thế nào khi ta bước đi. Ở cây đinh A độ dốc bằng $0$, còn độ uốn $2$ nói rằng độ dốc đang tăng, cứ mỗi mét thêm khoảng $0{,}2$. Vậy sang phải một mét, độ dốc khoảng $0{,}2$, đường đi lên. Lùi sang trái một mét, độ dốc khoảng $-0{,}2$: ai đi từ bên trái tới thì vẫn đang xuống dốc. Xuống, rồi bằng, rồi lên. Đó là một chỗ trũng. Ở cây đinh B thì ngược lại hết: lên, rồi bằng, rồi xuống. Đó là một ngọn đồi.
+
+| Cách cây đinh | −2 m | −1 m | 0 | 1 m | 2 m |
+|---|---:|---:|---:|---:|---:|
+| Độ dốc ở A | −0,4 | −0,2 | 0 | 0,2 | 0,4 |
+| Độ dốc ở B | 0,4 | 0,2 | 0 | −0,2 | −0,4 |
+
+![Hình 2. Hai chỗ A và B với những vạch dốc ngắn. Ở A, các vạch chuyển từ xuống sang lên. Ở B, từ lên sang xuống. Chiều cao được vẽ to gấp đôi chiều ngang.](figs/02-vi.svg)
+
+Bảng này nói về hai bản chép. Nhưng lý lẽ thì chỉ cần độ uốn ở cây đinh. Ở cây đinh, độ dốc bắt đầu từ $0$. Vậy độ dốc tại $x$ chính là toàn bộ phần đã thêm được dọc đường, và đem chia cho quãng đường $x$ thì biết mỗi đơn vị thêm được bao nhiêu. Càng lại gần cây đinh, phân số ấy càng tiến dần tới độ uốn. Nếu độ uốn là $2$ thì đủ gần cây đinh, phân số lớn hơn $1$, vậy là dương. Phân số dương thì tử và mẫu cùng dấu. Vậy bên trái cây đinh độ dốc âm, bên phải độ dốc dương, mà Chương 8 đã chỉ ra rằng đường đi xuống ở nơi độ dốc âm và đi lên ở nơi độ dốc dương. Độ uốn dương nào cũng cho kết luận ấy, dù chỉ là $0{,}001$, và với độ uốn âm thì cũng lý lẽ ấy, đổi dấu.
+
+Đây là **dấu hiệu đạo hàm cấp hai**. Chỗ bằng phẳng có độ uốn dương là chỗ trũng, có độ uốn âm là ngọn đồi. Trong toán học, hai chỗ ấy gọi là cực tiểu địa phương và cực đại địa phương.
+
+Người ta dùng dấu hiệu này khi muốn một thứ lớn nhất hoặc nhỏ nhất. Lấy bốn mươi mét hàng rào quây một mảnh vườn chữ nhật. Nếu một cạnh dài $x$ mét thì cạnh kia dài $20-x$ mét, và diện tích là $x(20-x)$. Đường cong này có độ dốc $20-2x$, nên chỉ nằm ngang ở một chỗ, là $x=10$. Độ uốn là $-2$, vậy đó là ngọn đồi. Còn ở hai đầu, $x=0$ và $x=20$, thì chẳng còn chút diện tích nào. Vậy mảnh vườn vuông là mảnh rộng nhất.
+
+::: {.verse}
+**Pho mát tự chọn**
+
+| Chỗ này phẳng lắm, đặt lên,
+| Tưởng đâu pho mát nằm yên cả ngày.
+| Hai bên đất dốc, ai hay,
+| Buông tay một cái, lăn ngay xuống đồi.
+| Phẳng thôi chưa giữ được tôi,
+| Hai bên đất phải cao, rồi hãy buông.
 :::
 
-Con ngựa cái rẽ qua góc phố trước. Nó vừa to vừa tròn, và không nhìn ai cả. Sau nó là những cái cọc, dài mãi không hết. Ngồi trên cùng, tấm lông thú phủ đầu gối, là cụ Jothsev.
+## Chỉ hơn hàng xóm
 
-"Sáu mươi," cụ nói. "Ta đếm hai lần rồi. Còn cái này là của người coi âu gửi."
+Chữ "gần" trong lý lẽ trên rất quan trọng. Hội Đi Bộ còn giữ được trọn vẹn một khúc đường, vẽ trên một tờ riêng: $x^3-3x$. Ở tờ này, $x$ tính bằng trăm mét dọc đường, còn độ cao tính bằng mét. Độ dốc của nó là $3x^2-3$, bằng $0$ tại $x=-1$ và $x=1$. Độ uốn là $6x$. Vậy tại $-1$ độ uốn là $-6$, ở đó có một ngọn đồi cao hai mét. Tại $1$ độ uốn là $6$, ở đó có một chỗ trũng sâu hai mét.
 
-Đó là một mẩu giấy, nét bút chì ấn rất mạnh. *Tôi ngủ được rồi. Thế sau số bốn là số gì? K.*
+Oliver đặt ngón tay vào chỗ trũng và bảo đây là chỗ thấp nhất của con đường. Rồi cậu cho ngón tay đi sang trái, vượt đồi, xuống sườn bên kia. Tại $x=-2$ ngón tay lại ở độ sâu hai mét, và tại $x=-3$ thì đã xuống mười tám mét.
 
-"Ôi thôi," Oliver nói.
+![Hình 3. Con đường có đồi tại âm 1 và chỗ trũng tại 1. Chỗ trũng thấp hơn quanh nó, nhưng đầu bên trái con đường còn thấp hơn nữa.](figs/03-vi.svg)
 
-"Mười giờ con ngựa phải về toà," cụ Jothsev nói. "Từ lúc ấy xe đứng một mình, cho đến khi các cháu cưa cọc xong. Tức là một ngày một đêm." Cụ nhìn xuống con phố của Sắp Đến. Nó dốc, và nhẵn bóng như cái đĩa. "Có lần ta để xe ở một chỗ rồi nằm ngủ. Sáng ra ta ở chỗ khác, và mất mười một năm mới nói cho rõ được chuyện ấy. Lần này ta muốn biết trước."
+Chỗ trũng thấp hơn những chỗ quanh nó, và dấu hiệu kia chỉ dám hứa đến thế. Muốn tìm chỗ thấp nhất của cả một quãng, phải so mọi chỗ trũng trong quãng với nhau, và so với cả hai đầu quãng.
 
-"Cụ cần một cái nêm chèn dưới càng xe," ông Edmund nói. Ông đang đứng tựa cột đèn, và có mang sẵn một cái. "Gỗ sồi. Nửa giờ một cu-ron."
+## Khi độ uốn không nói gì
 
-Alice chẳng buồn lấy túi tiền ra.
+Ba mẩu còn lại thì khó hơn. Độ dốc bằng $0$, mà độ uốn cũng bằng $0$.
 
-## Bốn chỗ và một khay nước
+| Mẩu | Độ dốc | Độ uốn | Số thứ ba | Số thứ tư | Sang trái một mét | Sang phải một mét |
+|---|---:|---:|---:|---:|---:|---:|
+| C | 0 | 0 | 6 | 0 | −1 cm | +1 cm |
+| D | 0 | 0 | 0 | 24 | +1 mm | +1 mm |
+| E | 0 | 0 | 0 | −24 | −1 mm | −1 mm |
 
-Người sao chép có một cái hộp nhỏ dành cho những việc như thế, trên nắp đề CHỖ ĐỂ XE. Trong hộp có bốn góc giấy. "Chẳng ai cần cả đường cong của một chỗ để xe," bà Quilsev nói. "Người ta chỉ muốn biết đúng cái chỗ xe đứng thì thế nào. Chiều ngang tính bằng dây, như trên đường lên núi. Chiều cao tính bằng mét."
+Các bản chép là $x^3$, $x^4$ và $-x^4$. C là một bậc thềm. D là chỗ trũng, E là ngọn đồi, cả hai phẳng tới mức mắt thường không nhìn ra. Độ uốn ở cả ba chỗ đều bằng $0$, nên thấy độ uốn bằng $0$ thì ta chưa biết thêm được gì.
 
-| Chỗ để xe | Độ cao | Độ dốc | Độ cong | Tầng 3 | Tầng 4 |
-|---|---|---|---|---|---|
-| cạnh cái giếng | 0 | 0 | −2 | 0 | 0 |
-| trên tiệm bánh | 0 | 0 | 0 | 6 | 0 |
-| sau nhà thờ | 0 | 0 | 0 | 0 | −24 |
-| cạnh trường học | 0 | 0 | 0 | 0 | 24 |
+![Hình 4. Ba chỗ có độ uốn bằng 0, vẽ từ năm mét bên trái đến năm mét bên phải. C đi tiếp theo hướng cũ, D là chỗ trũng, E là ngọn đồi. Ở hai đầu hình, C cách vạch ngang 1,25 mét, D và E cách 62,5 xentimét.](figs/04-vi.svg)
 
-"Chỗ nào cũng phẳng cả," Alice nói.
+Vậy cái gì quyết định? Alice đọc tiếp cho tới khi gặp một số khác $0$. Số đầu tiên như thế cho mảnh đầu tiên của bản chép, và gần cây đinh thì mảnh này mạnh nhất. Các mảnh sau có thêm thừa số $x$, mà ở đó $x$ thì nhỏ.
 
-Họ đi một vòng, và đúng thế thật. Ông thợ bánh cho mượn cái khay, trong khay có một lớp nước cao bằng đốt ngón tay. Ở cả bốn chỗ, họ đặt khay lên mặt băng, và lần nào nước cũng đứng yên, bên trái cao bằng bên phải. Phía trước và phía sau đều là tuyết. Không ai nhìn thấy đất ở đó ra sao.
+Gần là gần đến đâu? Lấy $x^2-10x^3$. Sang phải cây đinh một mét, mảnh đầu là mười xentimét, và mảnh thứ hai lấy đi mất cả mười. Cách cây đinh mười xentimét, mảnh đầu là một milimét, còn mảnh thứ hai chỉ bằng một phần mười của nó. Gần thêm mười lần nữa thì còn một phần trăm. Theo sau là những số khác thì cũng vậy, các số ấy chỉ quyết định mảnh đầu thắng sớm hay muộn. Vì sao điều này đúng cho cả con đường thật, chứ không riêng cho bản chép, thì phần bí mật toán học ở cuối truyện sẽ nói.
 
-"Nhưng chúng cong không giống nhau," Oliver nói. "Cạnh giếng là trừ hai. Thế là cái cầu, hai bên đều đi xuống. Xe mà đứng trên đỉnh đồi thì thôi rồi." Cậu gạch cái giếng đi. "Ba chỗ còn lại có độ cong bằng không. Không dốc, không cong. Phẳng như mặt bàn! Lấy chỗ gần nhất đi."
+Giờ chỉ còn tính đến mảnh đầu, là một lũy thừa của $x$ nhân với một số. Lũy thừa chẵn không phân biệt bên nào: $(-0{,}1)^4$ bằng $0{,}1^4$. Vậy với lũy thừa chẵn, đường lên ở cả hai bên hoặc xuống ở cả hai bên, và dấu của con số cho biết là lên hay xuống. Lũy thừa lẻ thì cùng dấu với $x$. Đường lên ở một bên và xuống ở bên kia, đó là bậc thềm.
 
-"Có số sáu kìa anh," Alice nói.
+> **Quy tắc số đầu tiên.** Ở một chỗ nằm ngang, hãy tìm số đầu tiên khác $0$ đứng sau độ dốc. Nếu đó là số thứ hai, thứ tư, thứ sáu và cứ thế tiếp, thì dấu cộng cho chỗ trũng, dấu trừ cho ngọn đồi. Nếu đó là số thứ ba, thứ năm và cứ thế tiếp, thì chỗ ấy không trũng cũng không phải đồi.
 
-"Số ấy ở dưới độ cong. Đấy là *tầng hầm* rồi." Cậu gấp tờ giấy lại. "Ai lại để xe dưới tầng hầm."
+Thế nếu đọc bao nhiêu số cũng chỉ thấy $0$ thì sao? Câu hỏi này sẽ trở lại ở truyện cuối của chương.
 
-Thế là con ngựa kéo sáu mươi cái cọc đến chỗ trên tiệm bánh, và cụ Jothsev tháo ngựa ra. Mọi người buông tay. Xe đứng yên.
+## Hai đường đi sát nhau tới đâu
 
-Nó đứng yên trong lúc cụ Jothsev đếm đến một trăm, và vẫn đứng yên lúc cụ dắt ngựa đi. Người sao chép ghi giờ. Ông Edmund cất cái nêm vào túi, vẻ mặt tủi thân.
+C trông phẳng hơn A, và D phẳng hơn C. Điều này có tên gọi. Hai đường cong **tiếp xúc bậc $n$** tại một điểm nếu ở đó chúng bằng nhau về độ cao, về độ dốc, cứ thế cho tới đạo hàm cấp $n$, còn đạo hàm kế tiếp thì khác nhau. Một đường cong và tiếp tuyến của nó luôn bằng nhau về độ cao và độ dốc. Vậy $x^2$ tiếp xúc bậc $1$ với tiếp tuyến nằm ngang của nó, $x^3$ tiếp xúc bậc $2$, còn $x^4$ bậc $3$.
 
-Rồi Euclid nhảy lên đống cọc, vì bây giờ đó là chỗ cao nhất phố.
+Tiếp tuyến có thể cắt ngang đường cong. Bậc thềm C ở bên trái thì nằm dưới tiếp tuyến, sang bên phải lại nằm trên. Ở đây mảnh kế tiếp quyết định. Nếu bậc tiếp xúc là số chẵn, như $x^3$, thì lũy thừa kế tiếp là lẻ, và đường cong đi xuyên qua. Nếu bậc tiếp xúc là số lẻ, đường cong nằm hẳn về một phía, ít ra là gần điểm ấy.
 
-## Bốn mươi mét
+Đường ray cho thấy bậc tiếp xúc dùng để làm gì. Hãy nối một đoạn ray thẳng với một cung tròn bán kính $500$ mét, sao cho độ cao và độ dốc bằng nhau. Đó là tiếp xúc bậc $1$, và mắt nhìn thì mối nối không chê vào đâu được. Nhưng độ uốn ở đó nhảy từ $0$ lên $\frac1{500}$. Sức đẩy sang ngang bằng tốc độ nhân tốc độ nhân độ uốn. Tàu chạy $20$ mét một giây thì được $\frac{400}{500}=0{,}8$, còn trọng lượng, cũng đo theo cách ấy, là $9{,}8$. Vậy mọi người trên tàu đột nhiên bị xô một lực bằng khoảng một phần mười hai trọng lượng của mình. Vì thế giữa hai đoạn người ta đặt thêm một khúc ray có độ uốn tăng đều từ $0$ lên $\frac1{500}$. Khúc ấy dài $100$ mét thì không ai bị sánh canh ra bàn.
 
-Xe nhích ít đến nỗi Oliver tưởng là con phố nhích. "Nó ngồi lại cho vững ấy mà," cậu nói.
+![Hình 5. Độ uốn dọc theo đường ray. Phía trên: ray thẳng nối liền với cung tròn. Phía dưới: có thêm một khúc ray với độ uốn tăng đều.](figs/05-vi.svg)
 
-Nó ngồi lại thêm một đốt ngón tay. Rồi thêm một gang. Alice giữ lấy một cái cọc, bà Quilsev giữ lấy Alice, và có một lúc tưởng như thế là đủ. Rồi tuyết trước càng xe nhăn lại như cái khăn trải bàn, và chỉ còn đúng một hướng để đi.
+Người sao chép khuyên hội ăn trưa ở A. D cũng là chỗ trũng, nhưng một milimét thì khó gọi là bờ chắn. Hội gửi thư cảm ơn. Tảng pho mát nằm đúng chỗ đã đặt. Còn ổ bánh mì, thứ mà chẳng ai hỏi trước, hóa ra cũng tròn.
 
-Dưới kia, cách bốn mươi mét, là cửa sau của tiệm bánh. Cửa mở, như mọi ngày, vì trong ấy nóng.
+## Con đường đã đi
 
-"CỬA!" Oliver hét lên.
+![Hình 6. Đường đi của truyện này. Khi độ dốc bằng 0, ta đọc tiếp cho tới khi một con số lên tiếng, và từ đó có ba ngả.](figs/06-vi.svg)
 
-Không ai rõ ông thợ bánh có nghe thấy không. Chỉ rõ là ông đã bước một bước sang trái. "Nhiều nhất một bước," sau này ông bảo thế. Đi qua trước mặt ông là một con mèo, sáu mươi cái cọc và một chiếc xe trượt. Chúng đi qua lò, đi qua các khay bánh, và dừng lại ở thùng đường.
+::: {.verse}
+**Số đầu tiên lên tiếng**
 
-Đó là một thùng đầy, đã đứng ở đấy ba mươi năm. Một lúc lâu chỉ thấy một đám mây trắng, và nghe trong mây có cái gì chảy rì rì. Khi mây tan, Euclid ngồi trên cái cọc cao nhất, và nó là một con mèo trắng. Nó bắt đầu liếm từ chân trước bên trái.
-
-Ông thợ bánh nhìn vào thùng, rồi nhìn xuống sàn.
-
-"Còn nhiều nhất nửa ki-lô-gam," ông nói.
-
-![Hình 1. Chín rưỡi sáng thứ Năm. Chỗ để xe trên tiệm bánh phẳng như mặt bàn. Chỉ có điều xe không ở lại đó được.](figs/1-sugar.svg)
-
-## Tầng hầm cũng được nói
-
-Đến hai giờ chiều mới kéo được xe lên lại. Con ngựa đã về, nên cả thị trấn phải kéo, và cứ vài bước lại có người nói còn bao xa nữa, và nhiều nhất là xa thêm bao nhiêu. Không ai giận Oliver. Thế lại càng khổ.
-
-Cậu ngồi trên bậc giếng, tấm thẻ để trên đầu gối. "Dốc không," cậu nói. "Cong không. Nước *đứng yên* cơ mà."
-
-"Nước chỉ biết đúng cái chỗ nó đứng thôi," Alice nói. Tóc cô dính đầy đường. "Mình làm với chỗ này như đã làm với con đường đi. Lấy góc giấy, rồi vẽ bản sao." Cô viết lên tuyết. "Không, không, không. Rồi đến số sáu. Trên đường đi lên có ba nhân hai rơi ra, cũng là sáu. Vậy chỉ còn lại..."
-
-$$\frac{6}{3!}\,x^3=x\cdot x\cdot x$$
-
-"Cái khối vuông của anh," Oliver nói, giọng rầu rĩ.
-
-"Lên phố một dây thì nó cao một mét. Còn *xuống* phố một dây? Là trừ một. Trừ nhân trừ nhân trừ."
-
-"Ra trừ." Cậu ngẩng đầu lên. "Vậy một bên thì đi lên, một bên thì đi xuống. Không phải chỗ trũng. Cũng không phải đồi. Nó là một bậc thềm trên sườn dốc. Euclid có đẩy xe *lên* phố thì nó cũng quay lại, rồi trôi thẳng qua mặt mình." Cậu nghĩ thêm, và chẳng vui hơn chút nào. "Con mèo làm gì thì cuối cùng cũng vào thùng đường."
-
-"Nhưng nó rất phẳng," Alice nói. "Chỗ ấy thì anh đúng. Cách chỗ giữa một phần mười dây, tức là bốn mét, thì cạnh giếng đất đã tụt cả một xăng-ti-mét. Trên tiệm bánh mới tụt có một mi-li-mét."
-
-"Cái xe có hỏi tụt *bao nhiêu* đâu," Oliver nói chậm rãi. "Nó chỉ hỏi *bên nào là xuống*."
-
-Cậu lại nhìn tấm thẻ, và lần này cậu đọc kiểu khác. Cậu đặt ngón tay lên số đầu tiên, rồi kéo sang phải, qua hết số không này đến số không khác, cho đến lúc ngón tay vấp phải một cái gì.
-
-"Số không thì chẳng nói gì cả," cậu nói. "Nó chỉ bảo: đi mà hỏi số sau. Rồi số đầu tiên khác không, chính nó quyết định."
-
-"Thế còn những số đứng sau nó?" bà Quilsev hỏi. "Một tấm thẻ có thể có cả trăm tầng."
-
-"Những số ấy phải nhân thêm một lần $x$ nữa. Ở gần thì nhân vào là bé đi. Cứ cho chúng nói, nhưng chúng nói khẽ quá."
-
-"Gần là *bao nhiêu*?" bốn người cùng hỏi một lúc. Đây là Sắp Đến mà.
-
-Oliver tính. "Cứ cho là không tầng nào quá 24. Thế thì số hạng tiếp theo nhiều nhất là $x\cdot x\cdot x\cdot x$. Phải ra xa cả một dây nó mới nói to bằng số hạng của tiệm bánh. Gần hơn thì khẽ hơn. Ở nửa dây nó to bằng một nửa, ở một phần mười dây thì bằng một phần mười." Mặt cậu đã hồng trở lại. "Vậy cứ đủ gần thì chỉ có số đầu tiên là đáng kể. Thẻ nào cũng thế. Chỉ cần lại đủ gần."
-
-Còn lại nhà thờ và trường học. Trên cả hai tấm thẻ là bốn số không liền nhau, rồi cuối cùng cũng có một con số: sau nhà thờ là −24, cạnh trường học là 24. Khay nước đứng yên ở cả hai chỗ. Một trong hai chỗ giữ được sáu mươi cái cọc suốt một ngày một đêm. Chỗ nào, và vì sao bạn biết? Trước khi đọc tiếp, bạn thử bước một bước sang trái, rồi một bước sang phải.
-
-## Một cái bánh đi, một cái bánh về
-
-"Bốn lần," Alice nói. "Trừ nhân trừ nhân trừ nhân trừ. Ra cộng!" Cô vẽ lên tuyết. "Vậy bên trái với bên phải *giống nhau*. Tầng chẵn thì hai bên cùng làm một kiểu, kiểu nào cũng được. Thế thì chỉ còn phải xem dấu. Cạnh trường học thì hai bên đều đi lên. Đấy là chỗ trũng. Sau nhà thờ thì hai bên đều đi xuống."
-
-"Còn tầng lẻ thì hai bên lúc nào cũng cãi nhau," Oliver nói. Cậu đứng dậy. "Nhưng anh vẫn muốn nhìn tận mắt. Bằng cái gì bé hơn sáu mươi cái cọc ấy."
-
-Ông thợ bánh cho cậu một cái bánh sữa từ hôm kia, tròn như quả bóng, và cũng cứng gần bằng.
-
-Sau nhà thờ, cái bánh nằm yên, vì chỗ ấy còn phẳng hơn cả chỗ trên tiệm bánh. Oliver đứng bên phải thổi một hơi. Cái bánh nghĩ ngợi một lát, rồi lăn sang trái và mất hút sau một ngôi mộ. Họ đi nhặt về. Cậu đứng bên trái thổi, nó lăn sang phải và nhảy lóc cóc xuống bậc thềm ra phố. Ở đấy nó gặp con ngựa cái, vừa từ toà quay lại với một lá thư. Con ngựa ăn luôn cái bánh, và trong lúc ăn nó không nhìn ai cả.
-
-Cạnh trường học thì phải lấy cái bánh thứ hai. Cậu thổi. Nó lăn ra, chậm dần, rồi dừng. Rất lâu nó chẳng làm gì. Rồi nó quay về, không vội vàng, đi quá chỗ giữa một chút và dừng ở bên kia.
-
-"Anh thổi càng nhẹ thì càng lâu," Oliver nói, sau khi đã nằm bò trên băng mười phút. "Đường càng *ngắn* thì đi càng *lâu*!"
-
-"Ở đấy phẳng quá mà," Alice nói. "Nó phải nghĩ mãi mới ra bên nào là xuống."
-
-"Nhưng nó nghĩ ra," Oliver nói.
-
-Ba giờ thì chiếc xe đứng cạnh trường học. Cả lớp ùa ra, và ai cũng được đẩy. Nó nhường một mét, đứng lại, rồi quay về như một con chó già.
-
-![Hình 2. Bốn chỗ để xe khi không có tuyết. Chỗ nào ở giữa cũng phẳng. Hai bên đất đi lên hay đi xuống là do con số đầu tiên khác không.](figs/2-four.svg)
-
-::: {.play #let-it-go}
-![](figs/play-still.svg)
-
-**Bạn có dám buông dây không?** Bạn nhận tấm thẻ của một chỗ để xe, và nói xem đó là gì: chỗ trũng, ngọn đồi, bậc thềm, hay là không phẳng. Rồi tuyết được quét đi, và bạn thấy xe trôi về đâu khi có người va vào. Có hai lượt trên thẻ ghi nhiều hơn mức bạn cần. Chơi trên giấy thì bạn viết tấm thẻ 0, 0, 0, 0, 0, −120. Xe sẽ trôi về bên nào?
+| Toàn số 0? Đọc tiếp
+|     Tới số khác mới thôi.
+| Thứ tự chẵn: nhìn dấu,
+|     Biết ngay trũng hay đồi.
+|
+| Thứ tự lẻ: cẩn thận,
+|     Một bên dốc xuống rồi.
+| Đặt pho mát ở đấy,
+|     Nó xuống làng dạo chơi.
 :::
+
+Oliver vẫn nghĩ mãi về một milimét của D. Theo cậu, nhỏ thế thì cứ bỏ đi cho rồi. Người sao chép nhìn xuống sàn nhà, chỗ dưới gầm bàn có hai cái sọt giấy vụn. Một thứ phải nhỏ tới mức nào thì ta mới được vứt nó đi?
 
 ## Bí mật toán học
 
-> **Con số đầu tiên khác không.** Giả sử $f'(c)=f''(c)=\dots=f^{(n-1)}(c)=0$ và $f^{(n)}(c)\ne0$, với $n\ge2$.
+> **Dấu hiệu đạo hàm cấp hai.** Cho $f$ khả vi gần $c$, $f'(c)=0$, và $f''(c)$ tồn tại. Nếu $f''(c)>0$ thì $f$ có cực tiểu địa phương tại $c$. Nếu $f''(c)<0$ thì $f$ có cực đại địa phương tại $c$. Nếu $f''(c)=0$ thì dấu hiệu này không cho kết luận.
 >
-> Nếu $n$ chẵn và $f^{(n)}(c)>0$ thì $f$ có cực tiểu địa phương chặt tại $c$, tức là chỗ trũng. Nếu $n$ chẵn và $f^{(n)}(c)<0$ thì $f$ có cực đại địa phương chặt, tức là ngọn đồi. Nếu $n$ lẻ thì tại $c$ không có cực trị nào.
+> **Số đầu tiên khác 0.** Cho $f'(c)=\dots=f^{(n-1)}(c)=0$, $f^{(n)}(c)\ne0$, và $f^{(n)}$ liên tục gần $c$. Nếu $n$ chẵn thì $c$ là cực tiểu địa phương khi $f^{(n)}(c)>0$, là cực đại địa phương khi $f^{(n)}(c)<0$. Nếu $n$ lẻ thì $c$ không phải cực trị.
+>
+> **Tiếp xúc.** $f$ và $g$ tiếp xúc bậc $n$ tại $a$ nếu $f^{(k)}(a)=g^{(k)}(a)$ với $k=0,\dots,n$ và $f^{(n+1)}(a)\ne g^{(n+1)}(a)$. Nếu $f^{(n+1)}$ liên tục gần $a$ và $n\ge1$ là bậc tiếp xúc với tiếp tuyến, thì gần $a$ đường cong đi xuyên qua tiếp tuyến khi $n$ chẵn, và nằm hẳn về một phía khi $n$ lẻ.
 
-Với $n=2$, điều này gọi là **tiêu chuẩn đạo hàm cấp hai**, và với phần lớn các chỗ trũng và ngọn đồi thì thế là đủ. Khi độ cong bằng không, tiêu chuẩn ấy không nói gì. Nó không bảo "phẳng", cũng không bảo "chẳng trũng chẳng đồi". Nó im lặng, và ta phải đi hỏi tầng dưới.
+Điều thứ hai suy ra từ công thức Lagrange trong truyện thứ hai. Mọi mảnh ở giữa đều bằng $0$, nên
 
-Gần $c$, bản sao là $f(c)+\frac{f^{(n)}(c)}{n!}(x-c)^n$, vì mọi số ở giữa đều bằng không. Theo truyện 9.2, hiệu $f(x)-f(c)$ là đúng một số hạng như thế, nhưng con số của nó đọc ở đâu đó ở giữa. Nếu $f^{(n)}$ liên tục thì con số ấy cùng dấu với con số tại $c$, miễn là ta ở đủ gần.
+$$f(x)-f(c)=\frac{f^{(n)}(p)}{n!}(x-c)^n$$
 
-Một đường cong áp sát tiếp tuyến của nó đến mức nào? Nếu hai đường giống nhau về độ cao, độ dốc và cứ thế xuống đến tầng $n$, mà tầng tiếp theo thì khác, ta nói chúng **tiếp xúc bậc $n$**. Với đường nằm ngang tại 0 thì $x^2$ tiếp xúc bậc 1, $x^3$ bậc 2, còn $x^4$ bậc 3. Bậc cho biết chỗ ấy phẳng đến đâu. Nó không cho biết chỗ ấy có giữ được xe không.
+với một $p$ nào đó giữa $c$ và $x$. Gần $c$, số $f^{(n)}(p)$ cùng dấu với $f^{(n)}(c)$, vì đạo hàm này liên tục. Phần còn lại là dấu của lũy thừa. Điểm mà ở đó đường cong chuyển từ uốn xuống sang uốn lên, hoặc ngược lại, gọi là điểm uốn. Sách giáo khoa cũng nói đường cong đổi giữa lồi và lõm. Nếu $f''(a)=0$ và $f'''(a)\ne0$ thì $a$ là một điểm uốn.
 
-![Hình 3. Từ chỗ giữa ra đến một dây: bình phương, lập phương và luỹ thừa bốn. Ở nửa dây chúng cao 25, 12,5 và 6,25 xăng-ti-mét. Bậc càng cao thì đường cong nằm sát đất càng lâu.](figs/3-order.svg)
+## Sổ tay của Alice
 
-## Câu đố
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Nằm ngang thì chưa đủ | Tảng pho mát xuống thung lũng trước nhất | Xem độ uốn ở mỗi chỗ nằm ngang |
+| Dấu của độ uốn | Xuống, bằng, lên: chỗ trũng | Biết đó là chỗ lớn nhất hay nhỏ nhất |
+| Địa phương | Chỗ trũng tại $1$ và đầu trái sâu thẳm | Không hứa đó là chỗ thấp nhất của cả đường |
+| Số đầu tiên khác $0$ | Bậc thềm C, chỗ trũng D, ngọn đồi E | Đọc tiếp khi độ uốn không nói gì |
+| Bậc tiếp xúc | Đường ray không xô người | Nói rõ hai đường đi sát nhau tới đâu |
 
-1. Đường cong $x^4-2x^2$ có ba chỗ phẳng. Chỗ nào trũng, chỗ nào là đồi?
-2. Tại 0, $\cos x$ tiếp xúc bậc mấy với đường nằm ngang ở độ cao 1?
-3. Một chỗ để xe có tấm thẻ 7, 0, 0, 0, 0, −120, 720. Bạn có buông dây không?
+## Thử nghĩ xem
 
-::: answers
-**1.** Độ dốc $4x^3-4x$ bằng không ở −1, 0 và 1, còn độ cong là $12x^2-4$. Ở 0 nó là −4, vậy có một ngọn đồi cao 0. Ở −1 và 1 nó là 8, vậy có hai chỗ trũng, cả hai ở độ cao −1. **2.** Bậc 1. Độ cao và độ dốc giống nhau, nhưng cô-sin có độ cong −1 mà đường thẳng thì không cong. **3.** Không. Số 7 chỉ là độ cao. Con số đầu tiên đáng kể là −120 ở tầng 5, mà 5 là số lẻ. Vậy có một bên đi xuống, ở đây là bên phải: gần chỗ giữa, mặt đất là $7-x^5+x^6$. Số 720 đến quá muộn.
+1. Con đường $x^4-2x^2$ nằm ngang tại $-1$, $0$ và $1$. Bạn sẽ đặt pho mát ở chỗ nào trong ba chỗ ấy?
+2. Hàm cosin có độ cao $1$ tại $0$, với tiếp tuyến nằm ngang $y=1$. Bậc tiếp xúc là bao nhiêu? Ở đó đường cong có đi xuyên qua tiếp tuyến không?
+3. Có người nói: "Độ uốn bằng $0$, vậy ở đó đường cong thẳng." Mẩu giấy nào cho thấy câu này sai?
+
+::: {.answers}
+**Lời giải.** 1. Tại $-1$ hoặc $1$. Độ uốn là $12x^2-4$. Tại $\pm1$ nó bằng $8$, vậy đó là hai chỗ trũng. Tại $0$ nó bằng $-4$, vậy đó là ngọn đồi. 2. Độ dốc bằng nhau, nhưng độ uốn là $-1$ chứ không phải $0$. Vậy bậc tiếp xúc là $1$, số lẻ, và đường cong nằm dưới tiếp tuyến. 3. Cả C, D và E. Độ uốn chỉ bằng $0$ ngay tại cây đinh, còn hai bên thì con đường đều rời khỏi tiếp tuyến.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Càng xe thật thì hơi dính vào băng. Giả sử nó còn giữ được cho đến khi mặt đất tụt một mét trên một trăm mét. Thế thì trên ngọn đồi cạnh giếng, xe vẫn đứng vững trong vòng tám mét quanh chỗ giữa, còn trên bậc thềm thì đến gần mười lăm mét. Euclid phải nhảy mạnh hơn nhiều. Và không ai đo được số không. Ai đo độ cong của một chỗ để xe thì được số không, sai nhiều nhất chừng này chừng này, và một độ cong bé tí nấp trong đó sẽ được nói trước tiên.
-
-## Trên bến tàu
-
-Buổi tối, cả Sắp Đến cưa cọc. Bốn mươi bảy cái cưa theo danh sách, mỗi cái dài một kiểu. Mười ba cái cuối thì dễ, vì cái nào cũng như nhau. Ba mét, tờ giấy vàng trong ngăn kéo bảo thế, vì chỗ ấy phẳng.
-
-::: verse
-| Dốc không, cong không, tầng sau cũng không,
-| đọc tiếp đi, chớ vội dừng.
-| Tầng lẻ lên tiếng: xe trôi một bên.
-| Tầng chẵn thì hãy khoan mừng.
-|
-| Dấu cộng thì xe nằm yên tại chỗ,
-| dấu trừ thì tránh cho xa.
-| Còn nếu tìm mãi toàn không là không?
-| Hỏi rồi, chẳng ai nói ra.
-:::
-
-"Ta nói được," người sao chép bảo. Mạt cưa bám đầy ống tay áo của bà. "Nếu tất cả là không thì chỗ ấy phẳng. Có gì phải tìm nữa đâu. Ta có một tờ như thế, tờ giấy vàng ấy. Ta vẽ nó mất đúng một phút." Bà thổi mạt trên lưỡi cưa. "Sai: không."
-
-Alice mở miệng. Rồi cô lại ngậm vào, vì chính cô cũng không rõ mình định nói gì.
-
-Cạnh trường học là chiếc xe trượt không, và trong xe, dưới ba tấm lông thú, là cụ Jothsev. "Bây giờ ta ngủ," cụ nói. "Sáu giờ sáng ta muốn vẫn ở đây."
-
-"Lệch nhiều nhất một gang, sang trái hoặc sang phải ạ," Oliver nói.
-
-"Thế thì ta chịu được," cụ Jothsev nói, và kéo tấm lông thú lên đến râu.
-
-Rồi phố yên hẳn. Trong tiệm bánh vẫn có người quét, và nghe thấy tiếng đường rơi vào cái hót rác, đầu tiên là cục, rồi đến hạt, rồi chỉ còn bụi. Có hai người vác xẻng đang đi từ dưới phố lên, một người cao, một người thấp. Nghe thấy tiếng họ rất lâu rồi mới nhìn thấy họ, vì họ đang cãi nhau xem nửa nào của cái hố thì khó đào hơn.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Người ấy là ai? · Vị giáo sư trên tường thành**
-
-Colin Maclaurin vào đại học Glasgow năm mười một tuổi. Mười chín tuổi ông là giáo sư ở Aberdeen, sau một kỳ thi kéo dài mười ngày. Năm 1742 ông in một bộ sách 763 trang về phép tính của Newton, trong đó có bàn về cực đại và cực tiểu. Rồi tháng 9 năm 1745, một đạo quân tiến về Edinburgh, và ông được giao lo việc tường thành. "Người ta hứa cho tôi hàng trăm người, mà tôi khó lắm mới có được vài chục," ông viết. Cổng thành mở, Maclaurin phải trốn đi. Ở York ông làm khách của vị tổng giám mục. Tháng 11 ông quay về trên những con đường giá lạnh, đổ bệnh, và mất vào năm sau.
+**Câu trả lời dài 763 trang.** Triết gia Berkeley từng viết rằng môn giải tích mới dựa trên những lập luận sai. Colin Maclaurin nghĩ có lẽ một người giỏi như thế chỉ vì đọc phải lời giải thích quá ngắn, nên ông viết một bản đầy đủ hơn. Bộ *Treatise of Fluxions* của ông ra năm 1742, gồm hai tập, $763$ trang. Trong đó có những kết quả quan trọng về cực đại và cực tiểu, và có cả trường hợp riêng của chuỗi Taylor với cây đinh ở $0$. Ngày nay trường hợp ấy mang tên ông, dù chính ông đã ghi công Taylor.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Colin Maclaurin", MacTutor.*
-:::
 
-::: card
-**Chuyện xảy ra thế nào? · Hai nghìn viên sỏi**
+**Hai nghìn viên sỏi.** Có vật nào không lõm, làm bằng một chất đồng đều, mà chỉ có đúng một tư thế nằm vững, và đúng một tư thế đứng chông chênh như cây bút chì dựng trên đầu nhọn? Nhà toán học Vladimir Arnold cho là có thể có. Trong một kỳ nghỉ trên một hòn đảo Hy Lạp, Gábor Domokos cùng vợ lật xem $2000$ viên sỏi mà không gặp viên nào. Về sau ông và Péter Várkonyi chứng minh được là có vật như thế, và làm ra nó: chiếc Gömböc. Có loài rùa mai cao gần giống nó, nên khi bị lật ngửa thì tự lật sấp lại được.
 
-Có vật nào chỉ có đúng một chỗ để nằm yên và đúng một chỗ để đứng chênh vênh không? Vật ấy phải đặc, bên trong chỗ nào cũng như nhau, và không có chỗ lõm. Suốt một thời gian dài, Gábor Domokos tìm cách chứng minh là không có. Rồi nhà toán học Vladimir Arnold bảo ông rằng biết đâu lại có. Trong một kỳ nghỉ trên một hòn đảo Hy Lạp, ông và vợ xem 2.000 viên sỏi trên bãi biển, hết viên này đến viên khác. Không viên nào làm được. Cuối cùng ông và Péter Várkonyi tính ra được vật ấy, và gọi nó là Gömböc. Đá nhẹ nó một cái thì nó lại quay về.
-
-*Nguồn: Marianne Freiberger, "The story of the Gömböc", Plus Magazine, 2009.*
-:::
-
-::: links
-**Truyện sau:** 9.5, *Nhỏ hơn cả nhỏ*. Hai người vác xẻng, một cái hố, và một bà thẩm phán.
-
-**Quay lại:** 8.8, *Chân dung một đường cong*, nơi có đủ đồi và chỗ trũng. Và 8.4, *Người đánh xe không hề nhúc nhích*, nơi cụ Jothsev nằm ngủ trong xe.
-
-**Bưu thiếp từ ga N2** (Dãy núi đổi thay): *"Oliver thân mến, ở đây cùng một chỗ mà nhìn sang trái sang phải thì là chỗ trũng, nhìn ra trước ra sau thì lại là đồi. Chúng tôi gọi nó là cái yên ngựa. Đã cho thuê bốn cái, và đang đi tìm khách thuê. Edmund & Sons, Ban Miền Núi."*
-
-**Trong Math3 Handbook:** N1, mục 9.4, định lý `thm:second-derivative-test`, ví dụ `ex:tay-second-test` và `ex:tay-order-contact`.
-:::
+*Nguồn: "The story of the Gömböc", Plus Magazine.*
