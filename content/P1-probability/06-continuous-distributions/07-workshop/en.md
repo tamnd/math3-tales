@@ -23,7 +23,7 @@ You need $60$ cubes of sugar, a pencil, a tray and a cloth to throw them on. (Di
 
 Before you start, guess two numbers. How many of the $60$ are left after four rounds? And of the cubes that are left then, which share lives through four *more* rounds?
 
-A cube has six sides, so in each round it has an accident with the chance $\frac16$. We assume that the cubes do not disturb each other. Then five sixths are left after each round, on average.
+A cube has six sides, so in each round it has an accident with the chance $\frac16$. We assume that the cubes are fair, although Oliver sawed them, and that they do not disturb each other. Then five sixths are left after each round, on average.
 
 | Round | 0 | 1 | 2 | 3 | 4 | 8 | 12 |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -51,9 +51,9 @@ The lamp over the door burns for $10$ months on average and forgets its age. The
 A rule names an age. When the lamp or the candle reaches it, it is changed, even if it still burns. *Find for each of the two the age at which light is cheapest: 100 hours of the candle and 100 months of the lamp.* Guess both ages and write them down. If you read this on a screen, set an age and press the button. If you read it on paper, the lines under the picture tell you how to make the bill.
 
 ::: {.play #early-change}
-![Figure 2. Candles one after another for 100 hours, each changed at the age of 10 hours if it still burned. Below are the two sheets for the bills, with the first point on each.](figs/02-en.svg)
+![Figure 2. Candles one after another for 100 hours, each changed at the age of 10 hours if it still burned. The last one is only cut off by the end of the picture. Below are the two sheets for the bills, with the first point on each.](figs/02-en.svg)
 
-On paper: take $1000$ candles and the age of $10$ hours. All of them are bought, for $1000$ coins. Half of them go out before, between $8$ and $10$ hours, and cost $4\cdot500=2000$ coins more. They give $9$ hours of light on average, and the other half gives $10$, together $9500$ hours. So $100$ hours cost $\frac{3000}{95}\approx31.6$ coins. Do the same for the ages $4$, $8$ and $12$. With $1000$ lamps the light is easier to count: Tale 6.2 found $10$ months of light for each accident, and that also holds if one changes early. Before the age of $10$ months $632$ lamps go out. That makes $6320$ months, $1000+4\cdot632=3528$ coins, and $55.8$ coins for $100$ months. Do the same for $3$, $20$ and $30$ months with the table of Tale 6.2, and for a lamp that is never changed early. Draw the points in the two sheets.
+On paper: take $1000$ candles and the age of $10$ hours. All of them are bought, for $1000$ coins. Half of them go out before, between $8$ and $10$ hours, and cost $4\cdot500=2000$ coins more. They give $9$ hours of light on average, and the other half gives $10$, together $9500$ hours. So $100$ hours cost $\frac{3000}{95}\approx31.6$ coins. Do the same for the ages $4$, $8$ and $12$. With $1000$ lamps the light is easier to count: Tale 6.2 found $10$ months of light for each accident. That also holds if one changes early, because each month of light has the same danger, whatever the age of the lamp. Before the age of $10$ months $632$ lamps go out. That makes $632\cdot10=6320$ months of light, $1000+4\cdot632=3528$ coins, and $55.8$ coins for $100$ months. Do the same for $3$, $20$ and $30$ months with the table of Tale 6.2, and for a lamp that is never changed early. Draw the points in the two sheets.
 :::
 
 ### Second experiment: a hand that wants 10 centimetres
@@ -71,7 +71,7 @@ Alice did it. (Here too a computer lent her the hand, with the start number 9.) 
 
 ![Figure 3. Alice's 30 lines in classes of 5 millimetres, and the hill with the mean 95 and the standard deviation 5.5. The dashed line is what she wanted.](figs/03-en.svg)
 
-The hill fits well, for so few lines. But it does not stand over $100$. So her hand makes two kinds of error. One is the spread, and it changes from line to line. The other is a habit: she draws $5$ millimetres too short on average. If one squares all $30$ errors as the inspector does, the average square is $55.5$. Of this, $5^2=25$ belongs to the habit and $30.5$ to the spread, which is the variance. The habit she can cure by aiming at $105$. Against the spread this does not help.
+For so few lines the hill fits not badly, although it expects only about $4$ lines between $85$ and $90$, and there are $7$. But it does not stand over $100$. So her hand makes two kinds of error. One is the spread, and it changes from line to line. The other is a habit: she draws $5$ millimetres too short on average. If one squares all $30$ errors as the inspector does, the average square is $55.5$. Of this, $5^2=25$ belongs to the habit and $30.5$ to the spread, which is the variance. The habit she can cure by aiming at $105$. Against the spread this does not help.
 
 ### Third experiment: a pencil that will not settle down
 
@@ -88,7 +88,7 @@ Spin $20$ times. After $5$, $10$, $15$ and $20$ spins write down the average so 
 
 ![Figure 4. The average and the median after each of the 20 spins. The sixteenth spin moves one of them and hardly touches the other.](figs/04-en.svg)
 
-Now a bet. You name a number of drops: $1$, $10$, $100$ or $1000$. So many drops fall on the flower of Tale 6.5, and the average of their steepness is calculated. You win if this average lies between $-1$ and $1$. *With which number do you win at least 90 bets of 100?* The same bet is made beside it with the error forwards, which has a hill. Guess for both.
+Now a bet. You name a number of drops: $1$, $10$, $100$ or $1000$. So many drops fall on the flower of Tale 6.5, and the average of their steepness is calculated. You win if this average lies between $-1$ and $1$. *With which number do you win at least 90 bets of 100?* Beside it the same bet is made with the errors forwards, and their curve is a hill. Guess for both.
 
 ::: {.play #steep-average}
 ![Figure 5. Two bets side by side. How long do the eight bars become?](figs/05-en.svg)
@@ -98,7 +98,7 @@ On paper: take your $20$ spins. How many of the $20$ numbers lie between $-1$ an
 
 ## Puzzles
 
-1. The soup is ready at some moment between six o'clock and half past six, all moments alike. At ten past six it is not ready. What is the chance that it is ready by a quarter past six? And how thick is the density, counted in hours, at six and at ten past six?
+1. The soup is ready at some moment between six o'clock and half past six, all moments alike. At ten past six it is not ready. What is the chance that it is ready by a quarter past six? And how large is the density at six, and how large at ten past six, if one counts the time in hours?
 2. Teapots in this house break only by accident, and an old teapot is as good as a new one. Of $1000$ teapots $800$ are whole after a year. How many are whole after two years, and how many after half a year? In which year is the number of whole teapots halved?
 3. Buns are meant to weigh $80$ grams. Their weights have a hill with the mean $80$ and the standard deviation $5$. How many of $1000$ buns weigh between $75$ and $90$ grams?
 4. The baker opens his shop when the third customer stands at the door. Customers come one by one and by chance, one in $4$ minutes on average. How long does he wait on average, and with which standard deviation? What is the chance that the shop is still shut after $8$ minutes?
@@ -132,26 +132,26 @@ Towards four in the morning Alice made one table of the whole chapter. She gave 
 
 | Law | What it describes | What it remembers | What it forgets | Take care |
 |---|---|---|---|---|
-| Uniform | A moment between two fixed ends | The end: each silent minute brings the gong nearer | It prefers no moment | The square of it is not uniform |
+| Uniform | A moment between two fixed ends | The end: each silent minute brings the gong nearer | The start: all moments that are left are alike | The square of it is not uniform |
 | Exponential | The wait for an accident | Nothing | Its age | $\lambda$ is the rate, and the mean is $\frac1\lambda$ |
 | Normal | Errors around an aim | The aim $\mu$ and the spread $\sigma$ | Everything else about the hand | Look at the list first, there can be two hills |
 | Gamma | The wait for guest number $r$ | How many chairs are taken | When those guests came | The variances add, not the standard deviations |
 | Beta | Places in an order, and shares | How many come before and after | Which of the guests they were | Two numbers give many shapes |
-| Chi-squared | The sum of $k$ squared errors | The size of the errors | Their sign | The errors must be independent |
+| Chi-squared | The sum of $k$ squared errors | Only the sum of the squares | Each single error, and its sign | The errors must be independent |
 | Cauchy | One error divided by another | The direction of the drop | The distance | It has no mean, but it has a median |
-| Log-normal | Sizes made by multiplying | Each blow, as a factor | The order of the blows | The mean is larger than the median |
+| Log-normal | Sizes made by multiplying | Only the product of all blows | Each single blow, and their order | The mean is larger than the median |
 
-Below it she wrote down the way from one law to all the others. Take a uniform number $U$, go across to the curve $F$ and down to $T=F^{-1}(U)$. The numbers made in this way know the curve and nothing else.
+Below it she wrote down the way from one law to all the others. Take a uniform number $U$, go across to the curve $F$ and down to $T=F^{-1}(U)$. The numbers made in this way follow the curve.
 
 ::: {.verse}
 **Four in the Morning**
 
-| The kettle listens for the gong
-|     That sounds at nine for all.
-| The lamp has burned, for short or long,
-|     And knows no age at all.
+| The kettle has one hour to sing
+|     And must be done by nine.
+| The lamp remembers not a thing,
+|     And, old or new, will shine.
 |
-| Five chairs keep count of who has come,
+| Five chairs just count the guests who come,
 |     The hill keeps width and place.
 | The fine keeps nothing but a sum,
 |     And of the signs no trace.
@@ -170,8 +170,8 @@ The inspector had woken up. He read the two bills twice, and then he sat for a w
 
 When the doors were opened, Alice and Oliver walked home along the river. Over the roofs, where the fog was thin, stood a single kite. One could not see who held it.
 
-"How high is it?" asked Oliver, and with this he was on firm ground, because for a height there are curves enough. But the string was tight and hummed. So there was a second number as well: how hard the wind pulled. One could fill a list with a thousand heights and find its curve, and fill another list with a thousand pulls and find the curve of that.
+"How high is it?" asked Oliver, and that was the easy question, because for a height there are curves enough. But the string was tight and hummed. So there was a second number as well: how hard the wind pulled. One could fill a list with a thousand heights and find its curve, and fill another list with a thousand pulls and find the curve of that.
 
 ![Figure 6. One kite, one string and two numbers: its height and its pull.](figs/06-en.svg)
 
-Alice went on looking at the string. Both numbers came from the same wind, and both hung on the same kite. If somebody tells you that it is very high today, do you still know as little about the pull as before? One number at a time is easy. What does one do with two of them on one string?
+Alice went on looking at the string. Both numbers came from the same wind, and both hung on the same kite. If somebody tells you that it is very high today, do you still know as little about the pull as before? To answer this one has to look at both numbers at once, and this chapter has no curve for that.

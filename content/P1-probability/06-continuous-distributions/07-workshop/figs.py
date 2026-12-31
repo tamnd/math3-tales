@@ -14,7 +14,7 @@ TEXT = {
         hours='hours', early='changed in time', late='went out by itself', coins='coins for 100 {}',
         things=['candle, changed at the age of ... hours', 'lamp, changed at the age of ... months'], units=['hours', 'months'],
         wish='what she wanted', mm='millimetres', lines='lines', spins='spins', two=['average', 'median'],
-        bets=['errors forwards', 'steepness of the line'], drops='drops', won='bets won, of 100', height='height', pull='pull',
+        bets=['errors forwards', 'steepness of the line'], drops='drops', won='bets won, of 100', steep='steepness', height='height', pull='pull',
         titles=['Three trays with places for sixty cubes of sugar. The first is full, on the second 29 cubes are left, on the third 15',
                 'A row of candles over 100 hours, some of them went out by themselves. Below are two empty charts, one for the candle and one for the lamp, with one point each',
                 'Five bars between 80 and 105 millimetres and a hill with its top at 95. A dashed line stands at 100',
@@ -25,8 +25,8 @@ TEXT = {
         rounds=['lúc đầu: {} ngọn đèn', 'sau 4 lượt: {}', 'sau 8 lượt: {}'],
         hours='giờ', early='thay kịp', late='tự tắt', coins='xu cho 100 {}',
         things=['nến, thay lúc cháy được ... giờ', 'đèn, thay lúc cháy được ... tháng'], units=['giờ', 'tháng'],
-        wish='điều cô muốn', mm='milimét', lines='đường', spins='lần quay', two=['trung bình', 'trung vị'],
-        bets=['sai số dọc', 'độ dốc của đường thẳng'], drops='số giọt', won='số ván thắng trong 100', height='độ cao', pull='sức kéo',
+        wish='điều cô muốn', mm='milimét', lines='số đường đã vẽ', spins='lần quay', two=['trung bình', 'trung vị'],
+        bets=['sai số dọc', 'độ dốc của đường thẳng'], drops='số giọt', won='số ván thắng trong 100', steep='độ dốc', height='độ cao', pull='sức kéo',
         titles=['Ba chiếc khay, mỗi khay có chỗ cho sáu mươi viên đường. Khay đầu đầy, khay thứ hai còn 29 viên, khay thứ ba còn 15',
                 'Một dãy nến nối nhau trong 100 giờ, có cây tự tắt. Phía dưới là hai biểu đồ còn trống, một cho nến và một cho đèn, mỗi biểu đồ có một điểm',
                 'Năm cột từ 80 đến 105 milimét và một ngọn đồi có đỉnh ở 95. Đường nét đứt đứng ở 100',
@@ -82,7 +82,7 @@ def bills(t, num):
         s.text(left - 26, 176, t['coins'].format(unit), at='start', size=15, bold=True)
         s.text(left + 132, 442, name, colour, size=15, bold=True)
         s.dot(px(10), py(bill(thing, 10)), colour, 6)
-        s.text(px(10) + 10, py(bill(thing, 10)) - 10, num(bill(thing, 10), 1), colour, 'start', 15, True)
+        s.text(px(10) + 10, py(bill(thing, 10)) + 20, num(bill(thing, 10), 1), colour, 'start', 15, True)
     return s
 
 
@@ -120,9 +120,10 @@ def spins(t, num):
     s.text(x(20), y(0) + 56, t['spins'], at='end', size=14)
     for f, colour in ((median, GREEN), (fmean, ORANGE)):
         points = [(x(k), y(f(STEEP[:k]))) for k in range(1, 21)]
-        s.curve(points, colour, 3)
+        s.curve(points, colour, 6 if f is median else 2.5)
         for p in points:
-            s.dot(*p, colour, 4)
+            s.dot(*p, colour, 6.5 if f is median else 3.5)
+    s.text(x(0) - 26, 26, t['steep'], at='start', size=15, bold=True)
     s.text(x(16) - 14, y(3.9), t['two'][0], ORANGE, 'end', 16, True)
     s.text(x(17.4), y(.9), t['two'][1], GREEN, 'start', 16, True)
     return s
@@ -163,7 +164,7 @@ def kite(t, num):
     s.poly([(cx, cy - 46), (cx + 34, cy), (cx, cy + 46), (cx - 34, cy)], ORANGE, INK, 2)
     s.line(cx, cy - 46, cx, cy + 46, INK, 1.5)
     s.line(cx - 34, cy, cx + 34, cy, INK, 1.5)
-    s.curve([(cx - 34 - 9 * k, cy + 8 + 5 * k + (7 if k % 2 else -7)) for k in range(9)], BLUE, 2.5)
+    s.curve([(cx - 34 - 6 * k, cy + 8 + 5 * k + (7 if k % 2 else -7)) for k in range(9)], BLUE, 2.5)
     s.arrow(176, 326, 176, cy, INK, 2)
     s.line(166, cy, 236, cy, GREY, 1.5, '5 5')
     s.text(166, 206, t['height'], at='end', size=17, bold=True)

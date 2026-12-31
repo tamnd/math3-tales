@@ -102,6 +102,9 @@ if __name__ == '__main__':
     # Second experiment.
     assert MIDDLE == 95 and len(LINES) == 30 and (min(LINES), max(LINES)) == (82, 105)
     near(SPREAD, 5.5, 1)
+    under = lambda v: (1 + erf((v - 95) / SPREAD / sqrt(2))) / 2
+    near(30 * (under(90) - under(85)), 4.4, 1)
+    assert sum(85 < v <= 90 for v in LINES) == 7
     assert sum(abs(v - 95) <= SPREAD for v in LINES) == 20 and sum(abs(v - 95) <= 2 * SPREAD for v in LINES) == 29
     near(30 * (2 * phi(1) - 1), 20.5, 1), near(30 * (2 * phi(2) - 1), 28.6, 1)
     near(sum((v - 100)**2 for v in LINES) / 30, 55.5, 1), near(SPREAD**2, 30.5, 1)
