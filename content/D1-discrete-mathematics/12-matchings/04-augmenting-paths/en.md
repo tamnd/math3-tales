@@ -26,24 +26,24 @@ The clerk did not like to wake people. "Can we not simply say that he came too l
 
 Alice knelt down beside bed 1 with the candle. The eldest aunt could also sleep in bed 3. There lay the youngest aunt, who could also sleep in bed 4. There lay the trombonist, and he could sleep in the draught, because he was used to wind. And bed 6 was free.
 
-So she woke three people. The trombonist moved to bed 6. The youngest aunt moved to the bed that had been his, the eldest aunt moved to the bed of the youngest, and the miller lay down in bed 1, which was still warm. Nobody left the hall, everybody had moved over by one, and there was one sleeper more than before.
+So she woke three people. The trombonist moved to bed 6. The youngest aunt moved to the bed that had been his, the eldest aunt moved to the bed of the youngest, and the miller lay down in bed 1, which was still warm. Nobody left the hall, each of the three had moved over by one, and there was one sleeper more than before.
 
-![Figure 2. The chain from the miller to the free bed. Above it before midnight, below it afterwards.](figs/02-en.svg)
+![Figure 2. The chain from the miller to the free bed: before midnight at the top, and after midnight below.](figs/02-en.svg)
 
 How can one gain a bed only by moving people? The reason is in the ends of the chain. It begins at a guest without a bed, and it ends at a bed without a guest. Along it, two kinds of lines take turns. The first line is one that *could* be used, the next one *is* used, and so on, and the last one again could be used. So the chain has one line more of the kind that is not used. Here there are four of them and three used ones. If one swaps the two kinds, three pairs become four. The people in between lose a bed and get a bed. Only the two ends gain something, and they had nothing to lose.
 
 ::: {.verse}
 **Midnight in the Hall**
 
-| "Move over," said the candlelight,
-|     "Move over, just by one."
-| The aunt who had the warmest bed
-|     Got up and wished for none.
+| The miller's beds were one and two,
+|     And both of them were taken.
+| "Move over, please, and you, and you,"
+|     And three were gently shaken.
 |
-| She took the bed of number three,
-|     And three went on to four,
-| And four went off into the draught,
-|     And six was free no more.
+| The eldest aunt took number three,
+|     The youngest went to four.
+| The trombonist took six, for he
+|     Had slept in draughts before.
 :::
 
 ## Lanterns in rounds
@@ -61,9 +61,9 @@ The clerk had a row of small lanterns, and Oliver put them down in rounds. In th
 
 Bed 3 would have suited both the eldest and the second aunt, but it got only one lantern. One more would have told him nothing new. On each lantern he wrote the name of the guest who had led him there. When a lantern stands beside a free bed, one reads these names backwards and has the chain.
 
-![Figure 3. The lanterns in four rounds. The arrows show who led Oliver to which bed. The thin line was not needed.](figs/03-en.svg)
+![Figure 3. The lanterns in four rounds. An arrow from a bed means that the guest in it led Oliver to the next bed. The thin line was not needed.](figs/03-en.svg)
 
-In such a search each guest is asked only once, and each line of the graph is looked at only once. Each search that succeeds gives one more guest a bed. For $20$ guests there are at most $20$ searches. If there are $100$ lines between guests and beds, one search takes about $20+100$ steps, one for each guest and one for each line. All together that is at most about
+In such a search each guest is asked only once, and each line of the graph is looked at only once. And each guest needs only one search, as the next knock will show. So for $20$ guests there are at most $20$ searches. If there are $100$ lines between guests and beds, one search takes about $20+100$ steps, one for each guest and one for each line. All together that is at most about
 
 $$20\cdot(20+100)=2400$$
 
@@ -81,9 +81,11 @@ But Alice was counting the lanterns. There were three, and in each of these beds
 
 ![Figure 4. The second search stops. Four guests are found, and only three beds suit them.](figs/04-en.svg)
 
-This is no accident either. When a search stops without a free bed, there is a guest in each bed that has been found, and in addition there is the guest with whom one began. So there is always one guest too many, and none of them can go outside. The search gives either a chain or a reason. Nobody has to look for the short group, for it stands there in the light of the lanterns. If one begins at all guests without a bed at the same time, the same count works, and one finds the worst group of Wednesday and the places for the guards.
+It is always so. When a search stops without a free bed, there is a guest in each bed that has been found, and in addition there is the guest with whom one began. So there is always one guest too many, and none of them can go outside. The search gives either a chain or a reason. And one need not search for the harpist again later. A later chain that came to one of the three beds could never get away from them, because their guests fit nowhere else. So it would not reach a free bed, and this group stays as it is.
 
-The clerk wrote the line under his second stamp. Then he looked for a while at his own bed. The harpist slept on the sofa of the three aunts, and the harp got bed 7. He himself sat down on a chair.
+One can also begin at all guests without a bed at the same time. The same count works. The guests in the light are then the worst group of Wednesday, and they show the places for the guards.
+
+The clerk wrote the line under his second stamp. The harpist slept on the sofa of the three aunts, and the harp got bed 7. He himself sat down on a chair.
 
 ## Could another plan be better?
 
@@ -97,9 +99,11 @@ She meant this. Take any two plans, the old one from the book and a new one that
 
 A ring has as many blue lines as orange ones, because the colours take turns all the way round. A chain has equal numbers too, or one more of one colour. But all together there are more orange lines than blue ones. So at least one piece must have more orange than blue. It is not a ring. It is a chain that begins and ends with orange, and at both ends stands somebody who has nothing in the old plan. That is just the chain that one looks for at midnight.
 
-So if there is any better plan at all, however different, then there is also a chain in the old one. And if there is no chain, nothing better exists. On Monday Oliver had been stuck without being at the end. With this way of searching one is stuck only at the end.
+So if there is any better plan at all, however different, then there is also a chain in the old one. And if there is no chain, nothing better exists. On Monday Oliver had been stuck although there was a better plan. Whoever searches with lanterns is stuck only when his plan is the best.
 
-Nowhere in this picture did they need two sides. Berge's theorem, as this is called, holds for each graph. But the lanterns need the sides. In a graph with a ring of three or five they can pass a chain and miss it, because a dot in the ring can be reached in two ways. Jack Edmonds found out in 1965 how one repairs this, and here we take his method on trust.
+Nowhere in this picture did they need two sides. Berge's theorem, as this is called, holds for each graph. But the lanterns need the sides. Think of five children in a ring, R, A, B, C and D, and of a sixth child F beside A. A holds hands with B, and C with D. A lantern search from R puts lights at A and D, and then at their partners B and C. Now all five have a light, and the search stops. But there is a chain, namely R, D, C, B, A, F. The lantern at A was put there by the short way, straight from R, and the chain comes to A the long way round.
+
+Jack Edmonds found out in 1965 how one repairs this for all odd rings, and here we take his method on trust.
 
 ## The road so far
 
@@ -127,7 +131,7 @@ With $n$ dots on the one side and $m$ lines, one needs at most $n$ searches that
 
 | Idea | Picture to remember | What it is for |
 | --- | --- | --- |
-| Augmenting path | Four people move over by one | To get one pair more without taking a place from anybody |
+| Augmenting path | Three move over, and a fourth gets a bed | To get one pair more without taking a place from anybody |
 | Search in rounds | A lantern beside each bed, never two | To find the chain in a few steps |
 | The search that fails | Four guests for three beds | A failure that brings its own reason |
 | Two plans on one sheet | Blue and orange take turns | To see that without a chain nothing is better |

@@ -89,4 +89,16 @@ if __name__ == '__main__':
             all_m = [m for i in range(3) for m in combinations(lines, i) if is_matching(m)]
             top = max(map(len, all_m))
             assert all((len(m) < top) == better(lines, m) for m in all_m)
+    # the odd ring R, A, B, C, D with F beside A: there is a chain, but the lanterns stop after R, A, D and the partners B, C
+    ring, hands = ['RA', 'AB', 'BC', 'CD', 'DR', 'AF'], ['AB', 'CD']
+    assert better([tuple(x) for x in ring], [tuple(x) for x in hands])
+    way = 'RDCBAF'
+    assert [any(set(way[i:i + 2]) == set(x) for x in ring) for i in range(5)] == [True] * 5
+    assert [any(set(way[i:i + 2]) == set(x) for x in hands) for i in range(5)] == [False, True, False, True, False]
+    lit, now = {'R'}, ['R']
+    while now:
+        new = sorted({c for a in now for x in ring if a in x and x not in hands for c in x} - lit)
+        now = [c for a in new for x in hands if a in x for c in x if c != a and c not in lit]
+        lit |= set(new) | set(now)
+    assert lit == set('RABCD')
     print('ok')

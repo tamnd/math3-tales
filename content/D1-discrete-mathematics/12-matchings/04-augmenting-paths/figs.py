@@ -17,16 +17,16 @@ TEXT = {
                 'Three pieces made of two kinds of lines: a ring, a chain with equal numbers, and a chain with one new line more',
                 'Six steps: a late guest, a chain, lanterns, the harp, two plans, Berge']),
     'vi': dict(
-        names=dict(eldest='bà cô cả', second='bà cô hai', youngest='bà cô út', trombone='chú thổi kèn', watch='thợ đồng hồ', miller='chủ cối xay', harp='nghệ sĩ đàn hạc'),
-        bed='giường', free='trống', before='trước nửa đêm', after='sau nửa đêm', round='vòng', three='ba cái giường', four='bốn người khách',
-        old='cách cũ', new='cách mới', guest='một người khách', a_bed='một cái giường', kinds=['một vòng', 'chuỗi, hai số bằng nhau', 'chuỗi, đường mới nhiều hơn một'],
+        names=dict(eldest='bà cô cả', second='bà cô hai', youngest='bà cô út', trombone='chú thổi kèn', watch='thợ đồng hồ', miller='thợ xay', harp='nghệ sĩ đàn hạc'),
+        bed='giường', free='trống', before='trước nửa đêm', after='sau nửa đêm', round='lượt', three='ba cái giường', four='bốn người khách',
+        old='cách cũ', new='cách mới', guest='một người khách', a_bed='một cái giường', kinds=['một vòng', 'chuỗi, hai số bằng nhau', 'chuỗi, dư một đường mới'],
         road=[('Khách đến muộn', 'giường trống không hợp'), ('Một chuỗi', 'hai đầu đều trống'), ('Đèn lồng', 'mỗi giường một lần'),
               ('Cây đàn hạc', 'hỏng mà có lý do'), ('Hai cách chồng nhau', 'vòng và chuỗi'), ('Berge', 'hết chuỗi là tốt nhất')],
-        titles=['Sáu người khách bên trái, sáu cái giường bên phải. Năm nét đậm cho biết ai nằm đâu. Ông chủ cối xay chưa có giường, giường 6 trống',
+        titles=['Sáu người khách bên trái, sáu cái giường bên phải. Năm nét đậm cho biết ai nằm đâu. Bác thợ xay chưa có giường, giường 6 trống',
                 'Chuỗi đi qua bốn người khách và bốn cái giường, vẽ hai lần. Lần đầu ba nét đậm, lần sau là bốn nét kia',
-                'Từ ông chủ cối xay mũi tên dẫn tới giường 1 và 2, rồi tới giường 3, giường 4 và giường 6 còn trống',
+                'Từ bác thợ xay mũi tên dẫn tới giường 1 và 2, rồi tới giường 3, giường 4 và giường 6 còn trống',
                 'Bốn người khách trong một khung, mọi đường của họ đều dẫn tới ba cái giường có đèn lồng',
-                'Ba mảnh gồm hai loại đường: một vòng, một chuỗi hai số bằng nhau, một chuỗi có đường mới nhiều hơn một',
+                'Ba mảnh gồm hai loại đường: một vòng, một chuỗi hai số bằng nhau, một chuỗi dư một đường mới',
                 'Sáu bước: khách đến muộn, một chuỗi, đèn lồng, cây đàn hạc, hai cách chồng nhau, Berge']),
 }
 THIN = '#a9a9a9'
