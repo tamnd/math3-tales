@@ -105,7 +105,7 @@ Vậy là có rất nhiều cái xúc xích mà mèo với tới được. Bà t
 
 | Dốc dương suốt cả đoạn,
 | Đường cong cứ leo lên.
-| Dốc bằng không cả đoạn,
+| Độ dốc 0 cả đoạn,
 | Đường cong cứ đứng yên.
 |
 | Dương sang âm: cái gò,

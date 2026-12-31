@@ -106,7 +106,7 @@ Nhờ hai đoạn ray ta còn thấy được nhiều hơn. Giả sử thời đ
 
 ![Hình 7. Từ ngọn đèn đến đạo hàm không biết nhảy.](figs/07-vi.svg)
 
-Vậy là một đồng curon cho đoạn từ cối xay đến cầu. Oliver đặt đồng tiền lên bàn. "Nhưng trước cửa tòa cháu đã dừng xe," bà thẩm phán nói. "Từ mười tám xuống số không thì lại qua mười hai một lần nữa." Cậu đặt thêm đồng thứ hai. Đến lượt bà lặng thinh. Sáng nay chính bà cũng đi xe trượt đến tòa, gần như suốt đường chạy mười bốn. Bà đặt hai đồng curon của mình cạnh hai đồng của cậu, rồi mới gạch bỏ điều luật. Đúng theo thứ tự ấy.
+Vậy là một đồng curon cho đoạn từ cối xay đến cầu. Oliver đặt đồng tiền lên bàn. "Nhưng trước cửa tòa cháu đã dừng xe," bà thẩm phán nói. "Từ mười tám xuống $0$ thì lại qua mười hai một lần nữa." Cậu đặt thêm đồng thứ hai. Đến lượt bà lặng thinh. Sáng nay chính bà cũng đi xe trượt đến tòa, gần như suốt đường chạy mười bốn. Bà đặt hai đồng curon của mình cạnh hai đồng của cậu, rồi mới gạch bỏ điều luật. Đúng theo thứ tự ấy.
 
 ::: {.verse}
 **Qua số mười hai**
@@ -139,7 +139,7 @@ Ký hiệu $x\to c^+$ nghĩa là $x$ dần đến $c$ từ bên phải, qua nh�
 | Trừ đi xe chạy đều, tìm chỗ chênh thấp nhất | Chiếc xe chỉ biết chạy mười hai | Chứng minh mà không cần vận tốc liên tục |
 | Đạo hàm có thể rung | Cái kim ở gần $0$ | Hiểu vì sao chứng minh không ngắn hơn được |
 | Giới hạn của độ dốc là độ dốc | Hai đoạn đường ray | Tìm đạo hàm ở chỗ nối |
-| Hàm có bậc không là đạo hàm | Ngọn đèn | Nhận ra những hàm số không là vận tốc của ai |
+| Hàm có chỗ nhảy bậc thì không phải là đạo hàm | Ngọn đèn | Nhận ra những hàm số không là vận tốc của ai |
 
 ## Thử nghĩ xem
 
