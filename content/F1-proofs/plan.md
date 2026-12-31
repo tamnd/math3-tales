@@ -10,7 +10,7 @@ The land is the Kingdom of Why. Its gates take no money. A gate opens only for a
 
 | Chapter | Title | Vietnamese title | Place and main objects | Guest | What the reader can explain afterwards |
 | --- | --- | --- | --- | --- | --- |
-| 1 | The Toll House of True and False | Trạm gác Đúng và Sai | A toll box that takes sentences, a board with two lamps, signs at a crossroads | Vernaxa, the guard of the train | What a statement is, how "not", "and", "or" and "if" decide its truth, and when a chain of reasons holds |
+| 1 | The Toll House of True and False | Trạm thu phí Đúng và Sai | A toll box that takes sentences, a board with two lamps, signs at a crossroads | Vernaxa, the guard of the train | What a statement is, how "not", "and", "or" and "if" decide its truth, and when a chain of reasons holds |
 | 2 | A Key for Every Door | Mỗi cánh cửa một chiếc chìa | A street of doors, a bag of keys, two signed papers | Kennax, the locksmith | What "every" and "some" promise, how to say the opposite, and why their order matters |
 | 3 | The Bridge of Because | Cây cầu Bởi Vì | A gorge, and a bridge in which each plank lies on others | Ponver, the bridge builder | What a proof is, five ways to build one, and how one bad case brings a claim down |
 | 4 | The House of Boxes | Ngôi nhà của những chiếc hộp | A house that moves out, boxes, two rope rings on the floor | Quonna, the packer | What a set is, how to calculate with sets, and why not each description makes a set |
@@ -61,11 +61,11 @@ The workshop of a chapter opens the next chapter with this question.
 
 The titles and the scenes are proposals. The writer of a chapter may change them, and the plan of the chapter says the rest. A tale stands alone: if it uses an object of another tale, it says in one sentence what the object is.
 
-### Chapter 1: The Toll House of True and False | Trạm gác Đúng và Sai
+### Chapter 1: The Toll House of True and False | Trạm thu phí Đúng và Sai
 
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
-| 1.1 | The Toll House That Took No Coins | Trạm gác không nhận tiền | Oliver pays with a question, then with an order, then with "This sentence is false", and the box jams |
+| 1.1 | The Toll House That Took No Coins | Trạm thu phí không nhận tiền | Oliver pays with a question, then with an order, then with "This sentence is false", and the box jams |
 | 1.2 | The Board with Two Lamps | Tấm bảng có hai ngọn đèn | Two lamps and the words not, and, or. Oliver is offered tea or cake, takes both, and is right |
 | 1.3 | The Signpost That Did Not Lie | Tấm biển chỉ đường không nói dối | "If it rains, the left road is flooded." The sun shines and the left road is flooded. The sign has kept its word |
 | 1.4 | Two Signs with One Meaning | Hai tấm biển, một ý nghĩa | One sign fell into the mud, and Alice writes it again from its twin, turned round and with two nots |
@@ -91,7 +91,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 3.2 | Two Odd Piles | Hai chồng ván lẻ | Two piles with one plank left over each, and together nothing is left over. This holds for all piles |
 | 3.3 | The Bridge from the Other Side | Cây cầu bắc từ bờ bên kia | They cannot get a hold on this side, so they build from the "not" on the other side |
 | 3.4 | The Fraction That Could Not Stay | Phân số không thể ở lại | The brace of the bridge is the diagonal of a square. They let the fraction in politely, and it throws itself out |
-| 3.5 | The Fork without a Third Road | Ngã ba không có lối thứ ba | Either the number is even or it is odd. Two short bridges do the work of one long one |
+| 3.5 | The Fork without a Third Road | Ngã rẽ không có lối thứ ba | Either the number is even or it is odd. Two short bridges do the work of one long one |
 | 3.6 | Forty Good Planks | Bốn mươi tấm ván tốt | A rule gives a prime forty times, from 0 to 39. Oliver steps on number 40 |
 | 3.7 | The Missing Nail | Chiếc đinh còn thiếu | The clerk says "no" to a proof which all of them believe, and Alice finds the step that nobody wrote |
 
@@ -104,7 +104,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 4.3 | The Two Rings on the Floor | Hai chiếc vòng trên sàn | Two rope rings overlap: things of silver, and things for tea. Where does the silver teapot stand? |
 | 4.4 | Neither Broken nor Blue | Không vỡ mà cũng không xanh | The list says "not (broken or blue)", and two helpers sort by two sentences and get the same pile |
 | 4.5 | The Shelf without an End | Cái kệ không có điểm cuối | Boxes numbered 1, 2, 3 and so on, each smaller than the last, and nothing lies in all of them |
-| 4.6 | Every Way to Pack Three Hats | Mọi cách xếp ba chiếc mũ | Three hats give eight boxes, if one counts the empty one. Oliver forgets it |
+| 4.6 | Every Way to Pack Three Hats | Mang theo những chiếc mũ nào? | Three hats give eight boxes, if one counts the empty one. Oliver forgets it |
 | 4.7 | The List That Could Not Be Finished | Bản danh sách không thể viết xong | Shall the list of all lists that do not name themselves name itself? |
 
 ### Chapter 5: The Cloakroom of the Opera | Phòng gửi áo của nhà hát

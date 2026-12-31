@@ -1,295 +1,182 @@
 ---
 title: The Signpost That Did Not Lie
+form: 2
+quote: "Nobody reads me with dry feet."
+by: "The signpost at the crossroads"
 ---
 
-::: sofar
-**The story so far.** On Saturday at midnight the train leaves from one of three platforms, and nobody can say from which one. The box that ought to know it has been ticking since Monday. So Oliver and Alice read the signs at the crossroads, and the toll keeper has promised that they are all true. The first one said "or", and that was not enough for them. The second one said: *If it rains, the left road is flooded.* In the evening there was a star in the sky.
+Oliver took the left road because the sun was shining, and after eleven steps the water ran into his shoes.
+
+He came back to the crossroads, emptied the shoes over the grass and looked at the signpost. *If it rains, the left road is flooded,* it said. Oliver looked at the blue sky. He looked at the road, on which a duck was swimming. Then he took a piece of chalk and wrote below the words, in large letters: THIS SIGN LIES.
+
+"Why?" asked Vernaxa.
+
+There was no rain, and there was a flood. Oliver thought that this was enough. Vernaxa thought that it was a reason to be cross, but not yet a reason to call anyone a liar. Up at the canal somebody had forgotten to close a gate, she said, and so the road was under water. The sign had spoken of days with rain. This was a day without rain, and about such a day the sign had not said one word.
+
+![Figure 1. The crossroads at noon. The sun is shining, and the left road is flooded.](figs/01-en.svg)
+
+## When does one break one's word?
+
+Say that Alice promises, "If it rains, I will bring you an umbrella." On which day has she broken her word? If it rains and she comes with the umbrella, all is well. If it rains and she comes without it, Oliver may complain. If it does not rain, she may bring the umbrella or leave it at home, and he has nothing to complain about.
+
+The same four kinds of day exist for the signpost.
+
+| It rains | The left road is flooded | Has the sign broken its word? |
+|:---:|:---:|---|
+| yes | yes | no |
+| yes | no | **yes** |
+| no | yes | no, and this is today |
+| no | no | no |
+
+Three kinds of day do no harm to the sign. Only one could make it a liar: a day with rain and a dry road. Whoever wants to scold the sign must bring such a day.
+
+A sentence of the form "if $p$, then $q$" is called an **implication**. It is false in one case only, when $p$ is true and $q$ is false. In the other three cases it is true. One writes $p\Rightarrow q$ and reads "if p, then q" or "p implies q". The part $p$ behind the "if" is the **hypothesis**, and the part $q$ behind the "then" is the **conclusion**.
+
+For one day, then, the sign is one implication $p\Rightarrow q$, and that day decides if $p$ and $q$ are true. The sign itself says more. It says $p\Rightarrow q$ for each day, and one bad day is enough to make it false.
+
+![Figure 2. The four kinds of day. The sign breaks its word on one of them.](figs/02-en.svg)
+
+::: {.verse}
+**The Signpost Speaks**
+
+| I told you what the rain would do.
+|     I never spoke of sun.
+| Today the water's in your shoe,
+|     And rain? There has been none.
+|
+| So show me first a rainy day
+|     On which the road was dry.
+| Then take your piece of chalk and say
+|     In capitals: A LIE.
+|
+| Till then I stand here, rain or shine,
+|     And ask one thing instead:
+| Before you scold a word of mine,
+|     Look twice at what I said.
 :::
 
-The sun was shining, the sky was blue as far as one could see, and Oliver was standing up to his knees in the left road.
+## Why "true", and not "no idea"?
 
-"It's flooded," he said.
+Oliver put his shoes on again. He admitted that the sign had not lied. But it had not been tested today either, so why should one call its sentence true? Perhaps on a dry day it has no value at all.
 
-"Yes," said Alice, from the edge.
+Look at a sentence about numbers: *For each integer $n$: if $n>2$, then $n^2>4$.* The integers are the whole numbers with their negatives, and everybody agrees with this sentence. It is true for a good reason. If $n$ is greater than 2, then $n\cdot n$ is greater than $2\cdot n$, and $2\cdot n$ is greater than $2\cdot2=4$. But "each integer" means each one, so the part behind the colon must also be true for the numbers that are not greater than 2. Alice tried three. For the last one, remember that $(-3)\cdot(-3)=9$.
 
-"But it isn't raining!"
+| $n$ | $n>2$ | $n^2>4$ | If $n>2$, then $n^2>4$ |
+|---:|:---:|:---:|:---:|
+| 3 | T | T, $9>4$ | T |
+| 1 | F | F, $1>4$ fails | T |
+| $-3$ | F | T, $9>4$ | T |
 
-"No," said Alice.
+The number 1 is a day without rain and without a flood, and $-3$ is a day like today, with a flood and no rain. If one of these rows had an F in the last column, then the whole sentence would be false, although no number breaks it. That is why people agreed on three T and only one F. With this agreement an "if" can speak about all numbers at once, and the numbers that it does not mean do no harm.
 
-Oliver looked at the water. It was brown and it was cold, and it went on round the next bend. Three ducks came out of the bend, and they looked at Oliver as one looks at somebody who is standing in the wrong room. The road to platform 1 went on underneath them.
+![Figure 3. The integers from -5 to 5. No number has an upper mark without a lower mark, and that is all the sentence promises.](figs/03-en.svg)
 
-He had marched ahead. All the way from the crossroads he had explained to the others how one uses a sign. If it rains, the road is under water. It is not raining. So the road is dry. He had been explaining it with both hands when the road went downhill.
+One thing sounds odd at first. An implication does not say that one thing is the cause of the other. *If 7 is an even number, then the moon is made of soup* is true, because 7 is not even. Nobody will ever need this sentence, but the bell on the board looks only at the lamps. On this road, too, the water came from the canal and not from the clouds.
 
-"I did open my mouth," said Vernaxa.
+## One ring in another
 
-"Why is there water here?" asked Oliver. He asked it slowly, with a pause after each word.
+Vernaxa keeps a book in which she writes each day whether it rained and whether the road was flooded. One can draw such a book. All days with rain lie in one ring, and all days with a flood lie in another. The sign says that no day of rain lies outside the ring of the floods. So the ring of the rain lies completely inside the ring of the floods.
 
-"Because the sluice is shut."
+![Figure 4. The sign as a picture. Today lies in the large ring, but not in the small one.](figs/04-en.svg)
 
-"And why is the sluice shut?"
+In her book there is no day of rain with a dry road. That speaks well for the sign, but a book of old days is no proof for the days to come. For numbers one can do better, as we have just seen, because there a reason covers all of them.
 
-"Because of the ducks," said Vernaxa.
+Now you can also find the mistake that made Oliver's shoes wet. This was his thought:
 
-![Figure 1. The left road on Wednesday, in the best of weather.](figs/1-ducks.svg)
+1. If it rains, the left road is flooded.
+2. It is not raining.
+3. So the left road is not flooded.
 
-## Four words in violet
+Lines 1 and 2 were true. Line 3 does not follow from them. A point outside the small ring can still lie inside the large one, and in this place Oliver stood with both feet.
 
-Oliver did not say one word on the way back, and his shoes said something at every step. At the crossroads he stopped in front of the sign. In his pocket there was still the pencil from the toll house. He licked the point. Then he wrote on the board, right under the words, so hard that the wood creaked:
+## The sentence read backwards
 
-*This sign tells lies.*
+Professor Abel now came along, saw the water, and put up his umbrella. "The road is flooded," he said, "so it has rained."
 
-"Oliver!" said Alice.
+He had read the sign backwards: if there is a flood, there is rain. This is a new sentence, $q\Rightarrow p$, and it is called the **converse** of $p\Rightarrow q$. The sign does not promise it, and with the values of today it is false. With numbers one sees the difference in one line. *If a number is divisible by 4, it is even* is true, because $4\cdot k=2\cdot(2\cdot k)$. The converse is *If a number is even, it is divisible by 4*, and the number 6 breaks it. For a sentence about all numbers one such number is enough.
 
-"It said that it was true! And I'm wet!"
+The words "only if" are a famous trap here. At the station hangs the rule *You may enter the train only if you have a ticket.* It means that whoever enters has a ticket: enter $\Rightarrow$ ticket. It does not mean that each person with a ticket may enter, for the ticket may be from last year. "If" stands in front of the hypothesis, and "only if" stands in front of the conclusion.
 
-Now it was an ink pencil. That is the sort of pencil that writes in grey, and as soon as water gets to it, it turns violet and never comes off again. Oliver's fingers were wet. The four words began to shine. They were violet, and one could have read them from the toll house, and somebody did read them from the toll house, because the door flew open and Dovenn came running in his socks.
+Three more words belong here. The ticket is **necessary** for entering, because without it nobody enters. It is not **sufficient**, because the ticket alone may not be enough. To be divisible by 4 is sufficient for being even, because nothing more is needed. And "unless" means "if not". *We eat outside unless it rains* says: if it does not rain, we eat outside. It leaves open what we do in the rain.
 
-He stood in front of the board for a long time.
+![Figure 5. The numbers from 0 to 12 in two rings. The number 6 is even and is not divisible by 4.](figs/05-en.svg)
 
-"I can wipe it off," said Oliver, a little more quietly.
+Sometimes both directions are true. The last digit of a whole number is 0 if the number is divisible by 10, and also only if it is divisible by 10. For $730=73\cdot10$ one sees both: a factor 10 puts a 0 at the end, and a 0 at the end lets you take a factor 10 out. Then one says "$p$ **if and only if** $q$" and writes $p\Leftrightarrow q$.
 
-"Nothing is wiped out here," said Dovenn.
+| $p$ | $q$ | $p\Rightarrow q$ | $q\Rightarrow p$ | $p\Leftrightarrow q$ |
+|:---:|:---:|:---:|:---:|:---:|
+| T | T | T | T | T |
+| T | F | F | T | F |
+| F | T | T | F | F |
+| F | F | T | T | T |
 
-"Well, then it stays there."
+The sentence and its converse differ in the two middle rows. The double arrow is true where $p$ and $q$ have the same value. It needs two reasons, one for each direction, and it is easy to forget the second one. "$x^2=1$ if and only if $x=1$" looks harmless, until somebody puts $-1$ for $x$, because $(-1)\cdot(-1)=1$.
 
-"Then it stays there," said Dovenn. "And each traveller will read it. And on Saturday I have to sit beside the small window, and when you put in your paper, somebody asks me: *Are the signs true?* For twenty-six years I have said, *Yes, each one.*" He straightened the board, although it was straight. "Either this sign is lying. Then I must say no. Or it isn't lying. Then there are four words here that aren't so. And then I must say no as well."
+Oliver had just wiped his chalk off the sign when the first drops fell. It rained hard for ten minutes. Professor Abel stood dry under his umbrella and was very content with his bad thought.
 
-It became very quiet. One heard only the ticking from the house.
+## The road so far
 
-"And what if you say no?" asked Alice.
+![Figure 6. One arrow, its converse, and the double arrow that is made of both. "p only if q" is another way to say the first arrow.](figs/06-en.svg)
 
-"Then the window doesn't read any further," said Dovenn.
+::: {.verse}
+**Which Way the Arrow Flies**
 
-## When is it a lie?
-
-Alice sat down on the grass, and she opened her notebook on her knees. "First we have to know whether it did lie," she said.
-
-"I'm *standing* here!" said Oliver. "Look at my trousers!"
-
-"I'm looking at the sign. What does it say about today?"
-
-"That the road is flooded if it rains."
-
-"And does it rain today?"
-
-"No."
-
-"Then what does it say about today?"
-
-Oliver opened his mouth, and he read the sign once more, from the front to the back. "It ought to say *something,*" he said.
-
-"Suppose I promise you: if it snows tomorrow, I'll pull you to school on the sledge," said Alice. "And then it doesn't snow. And I pull you to school all the same, on a handcart, because I'm so nice. Did I break my promise?"
-
-"No. But I'd ask what you want from me."
-
-"And if it doesn't snow, and I don't pull you?"
-
-"Then neither. There wasn't any snow." He thought about it. "Then you haven't kept it, though. You just haven't done anything."
-
-"Did I say something false?"
-
-"No."
-
-"There's no third drawer," said Alice.
-
-Dovenn nodded, in his socks. One could see that this did him good.
-
-The professor had been listening the whole time, but from a distance, because he was sitting on the bank a little way up the left road with his trousers rolled up. He had put Dovenn's slippers on the water. They floated very well. "What sort of day," he called, "would you have to show to a judge?"
-
-They looked at each other. Then Alice drew a large square in the dust of the road, and she drew two lines through it, so that there were four fields. "There are only four sorts," she said. "It rains or it doesn't. The road is under water or it isn't." She put a wet leaf and a dry leaf at the edge, and Oliver, who could not help himself, fetched four stones for the fields.
-
-"One of them was today," he said. "Sun and water."
-
-On which of the four fields does the sign break its word? Choose, before you read on.
-
-::: {.play #promise-days}
-![](figs/play-still.svg)
-
-**A week at the left road.** There is a sign, and there are seven days. Mark each day on which the sign has broken its word. There may be none. On paper two of you need a coin for the weather and a coin for the road. Throw both of them seven times and write down the days. One player defends the sign, and the other one accuses it. Then change the sign: *If the left road is flooded, it rains.*
+| The arrow flies from "if" to "then".
+| It need not fly back home again.
+| It breaks on just one kind of day:
+| When "if" comes true and "then" won't play.
+|
+| And where the "if" has not come true,
+| There's nothing that it has to do.
+| For both ways round you need a pair,
+| One arrow here, one arrow there.
 :::
 
-They took away the stones one by one.
-
-"Rain and water," said Alice. "It said so, and it was so. Kept."
-
-"No rain and no water. It hasn't said anything about that," said Oliver, and he took the stone away himself. For the next one he needed a little longer. "No rain," he said, "and water." He looked down at his trousers. "It hasn't said anything about that either."
-
-He put the stone into his pocket. One stone was still lying in the dust, and it lay on *rain* and *dry road.*
-
-"There," said Alice. "That's the only one. It would have to rain, and one would have to walk along the left road with dry feet."
-
-"I read it as if there was something else on it," said Oliver after a while. "*If it rains, and otherwise not.*"
-
-"That one exists," said Dovenn. "*The left road is flooded if and only if it rains.* Mr Edmund offered it to me, and I took a long time over it. It says much more. If it rains, there's water, and if there's water, it rains. It's as good as two signs."
-
-"Why didn't you buy it?"
-
-"Because then I would have had to talk to the ducks," said Dovenn.
-
-![Figure 2. Four sorts of days, and one stone that is left.](figs/2-days.svg)
-
-## The hunt for the dry rain
-
-But Oliver did not give up so quickly. "So far it hasn't lied," he said. "That doesn't mean that it can't. Somebody only has to look when it rains. And I bet that nobody has ever looked, because when it rains, people stay at home."
-
-That was true. Even Dovenn had to admit it.
-
-And so all of them waited for rain, for the first time in the history of the toll house. At noon the sky was blue. At four there was tea and cake. At seven Dovenn put on his hat and went out, and the voice in the fog said its three words. When he came back, his hat was wet.
-
-"It's raining!" shouted Oliver, and he was already out of the door.
-
-It was not a shower. It came down as if somebody up there had shut no sluice at all. They ran up the left road with the lantern, and Oliver held it close to the ground and looked for one dry spot, one single one, as other people look for a coin. There was water between the stones. There was water in the ruts. At the bend it came towards them, and it was wide, and the ducks were sitting on it and slept.
-
-They went right along the edge as far as one could go. They looked under the bridge. Oliver even climbed on the milestone, but the milestone was not the road.
-
-"Rain," said Alice, "and water."
-
-"It keeps its word," said Oliver. The rain ran down his neck. He was silent for quite a time, and that is something one does not often see in him. "And it kept it this morning as well. It's *my* sentence that isn't so."
-
-![Figure 3. The hunt for one dry spot. The ducks are asleep.](figs/3-rain.svg)
-
-They stood in front of the board again, and the rain did what it does with ink pencil. The four words were as violet as they could be.
-
-"Can't we write *or not* at the end?" asked Alice. "It worked on the bill."
-
-Oliver lifted the lantern. After *lies* there came the edge of the board, and after the edge came the night. "There's no room," he said. "I wrote it too far to the right. I was angry." But on the left there was a gap, almost as long as his arm.
-
-"*In front* there's room," said Alice.
-
-"I may not take anything away," said Oliver slowly. "But I may put something in front of it." He looked at the sign above it. It had stood there for years, in sun and in rain, on wet days and on dry ones, and it had got through all of them with one small word at the beginning. He licked the pencil.
-
-What would you write into the gap?
-
-He wrote for a long time, and Dovenn held his hat over the pencil, and nobody was allowed to look. Then he stepped back. Now there was in violet, in one line:
-
-*If Oliver is never wrong, this sign tells lies.*
-
-Dovenn read it. He read it once more, with his finger. "When would that be false?" he asked, and he asked it like somebody who hopes very much.
-
-"I'd have to be never wrong," said Oliver, "and the sign would have to be honest all the same."
-
-"And is it so? That you're never wrong?"
-
-Everybody looked at Oliver's trousers.
-
-"No," said Oliver.
-
-"Then it holds," said Dovenn. "Then it's so. It stands there and it's *true.*" He shook hands with Oliver, and with Alice, and by mistake also with Vernaxa. "Each one," he said. "On Saturday I can say: each one."
-
-## The other post
-
-That was at nine o'clock. If they had gone in then, this would be a cheerful chapter.
-
-But beyond the crossroads, where the rails divide, there are two more posts, and Oliver wanted to read what was on them. "While we're wet anyway," he said. The wind had got up. It took the lantern and swung it about, and it came round the shed in one piece, like somebody with a cupboard on his back. Alice held on to the professor. The professor held on to his hat. Oliver took hold of the thing that was nearest, and it was the second post.
-
-It cracked. It was not a loud crack.
-
-He was still standing there with both his arms round it, but the post was no longer standing. It went over quite slowly, with the board in front, and lay down on its face in the mud.
-
-Nobody said a word.
-
-They lifted it up together. The board had been painted a long time ago, and the paint had only been waiting for this. One half stuck to the ground, and the rain washed the other half out of the grain of the wood, and it ran over Dovenn's hands and was gone.
-
-"Nothing is wiped out here," said Dovenn. He did not say it like a law. He said it like somebody who calls a dog that does not come.
-
-"What did it say?" asked Alice.
-
-"I've read it every day," said Dovenn. "Every day for twenty-six years." He moved his lips. "I don't know. It was the twin of the other one. They came as a pair."
-
-Oliver had not moved. Then he held up the lantern to the first post, the one that was still standing, and his hand was not quite steady.
-
-*If the points are stuck, the red lamp burns.*
-
-![Figure 4. Nine o'clock. A pair of signs was standing here.](figs/4-fallen.svg)
+Behind the crossroads the ground had turned to mud, and in the mud lay another sign with its face down. Its words were washed off. Beside it a second sign was still standing, and Vernaxa said that the two had always said the same thing in different words. "The same" is easily said. How do you turn an "if" round and keep all that it says?
 
 ## The mathematical secret
 
-Take two statements $p$ and $q$. The sentence "if $p$, then $q$" is written $p\Rightarrow q$. The first half, $p$, is called the **hypothesis**, and the second half, $q$, is the **conclusion**. The sentence is false in one case only: $p$ is true, and $q$ is false all the same. In the other three cases it is true.
+> **Definition.** The **implication** $p\Rightarrow q$ is false when $p$ is true and $q$ is false. In the other three cases it is true.
+>
+> **Definition.** The **converse** of $p\Rightarrow q$ is $q\Rightarrow p$. The two are different statements.
+>
+> **Definition.** The **biconditional** $p\Leftrightarrow q$ is true when $p$ and $q$ have the same value. It says the same as $(p\Rightarrow q)\land(q\Rightarrow p)$.
+>
+> **Other words for $p\Rightarrow q$.** $p$ only if $q$. $q$ whenever $p$. $p$ is **sufficient** for $q$. $q$ is **necessary** for $p$.
+>
+> **Unless.** "$p$ unless $q$" means "if not $q$, then $p$", so $\lnot q\Rightarrow p$.
+>
+> **Custom.** In a definition, "if" means "if and only if".
 
-Here $p$ is "it rains", and $q$ is "the left road is flooded".
+The double arrow is read "if and only if". A word on the custom: "a number is called even if it is divisible by 2" also says that no other number is called even.
 
-| $p$ | $q$ | $p\Rightarrow q$ | $p\Leftrightarrow q$ | The day |
-|---|---|---|---|---|
-| T | T | T | T | Wednesday night |
-| T | F | F | F | The day that Oliver was looking for |
-| F | T | T | F | Wednesday morning, with ducks |
-| F | F | T | T | An ordinary Sunday |
+## Alice's notebook
 
-An "if" with a false first half is true, whatever comes after it. Many people do not like that at first. But look at a sentence that everybody would sign: "If a number is greater than 2, then its square is greater than 4." It must hold for every whole number, so also for 1 and for $-3$.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Implication, $p\Rightarrow q$ | A promise about rainy days | To say something about all cases with $p$, and only about them |
+| False in one case | Rain and a dry road | To know which case one must look for |
+| Truth of an "if" about all | The small ring in the large ring | To see hypothesis and conclusion as places |
+| Converse, $q\Rightarrow p$ | The professor's umbrella | A warning: it needs its own reason |
+| Only if | The ticket at the train | To find the end of the arrow |
+| If and only if, $p\Leftrightarrow q$ | One arrow in each direction | For definitions, and for replacing one condition by another |
 
-$$3>2\ \Rightarrow\ 9>4,\qquad 1>2\ \Rightarrow\ 1>4,\qquad -3>2\ \Rightarrow\ 9>4$$
+## Think about it
 
-In the second case both halves are false. In the third case the first half is false, and the second one is true. If the bell did not ring for both of them, the sentence would no longer hold for every number, and nobody could sign it. An "if" is only responsible for the cases that it names.
+1. On the kitchen door stands, "If the light is on, the cook is at home." Which of the four cases makes this sentence false? The light is off. What do you know about the cook?
+2. Is "If a number is divisible by 6, it is divisible by 3" true? Write the converse. Is it true?
+3. Write as "if, then": (a) "You get cake only if you have washed your hands." (b) "The train leaves at midnight unless the lamp is red."
 
-The sign that Dovenn did not buy is "$p$ **if and only if** $q$", written $p\Leftrightarrow q$. It is true when $p$ and $q$ are both true or both false. It holds two sentences in one, $p\Rightarrow q$ and $q\Rightarrow p$. The second one of them is the first one read backwards. It has its own name, and tomorrow somebody will need it.
-
-## Try it at home: promises that cost nothing
-
-Write five promises that you can give to anybody without any danger. All of them must begin with *if*. For example: *If the moon falls into the soup, I'll wash up for a whole year.* You will never have to break your word, and all the same you have not lied.
-
-Then swap the sheets. The other player looks for a day on which the promise would be expensive, and says exactly what would have to happen on that day. There is always only one sort of day. If nobody can think of such a day, your promise is worth nothing, and it is perfectly true.
-
-And one more, for the evening. Which of the promises that somebody has given *you* are of this kind?
-
-## Puzzles
-
-1. The keeper of an inn has two rules. *If somebody rings at night, I open.* And: *I open at night only if somebody rings.* On Monday somebody rings, and the door stays shut. On Tuesday nobody rings, and the door is open. Which rule is broken on which night?
-2. True or false? *If two and two is five, then Euclid is a professor.* And: *If two and two is four, then two and two is five.* And: *If Euclid is a professor, then two and two is four.*
-3. Oliver could have written into the gap: *If it never rains here, this sign tells lies.* Would that have been good enough for Dovenn? And what about: *If ducks can swim, this sign tells lies?*
-
-::: answers
-**1.** On Monday the first rule is broken: somebody rings, and he does not open. The second rule is kept, because he has not opened at all. On Tuesday it is the other way round. The first rule says nothing about nights on which nobody rings. The second one says "if I open, then somebody has rung", and that is broken now. "Only if" turns the sentence round. **2.** True, false, true. In the first one the first half is false, so nothing can go wrong. In the second one the first half is true and the second half is false, and that is the one bad case. In the third one the second half is true. **3.** The first one is good enough, because the first half is false. It was raining while he wrote. The second one is not. Ducks can swim, the sign does not lie, and so a true first half would have a false second half behind it. That is the only way to spoil an "if".
+::: {.answers}
+**Answers.** 1. The light is on and the cook is away. If the light is off, you know nothing about the cook, for he may be sitting in the dark. 2. It is true, because $6\cdot k=3\cdot(2\cdot k)$. The converse is "If a number is divisible by 3, it is divisible by 6", and 9 breaks it. 3. (a) If you get cake, then you have washed your hands. (b) If the lamp is not red, then the train leaves at midnight.
 :::
 
-## Where the story is not quite true
+## History notes
 
-When we say "if" at home, we mostly mean that the one thing has something to do with the other. The "if" of mathematics does not ask about that. "If ducks can swim, then 7 is a prime number" is true, and nobody would ever say it. It only asks whether the bad case has happened. Some people who study language say that our "if" is more than this table, and they have been arguing about it for more than two thousand years. And the sign at the left road does not speak about one day. It speaks about all days at once, also about the ones to come. For that one needs one more word, and it is waiting behind the next gate.
+**An old quarrel about "if".** The Greek logicians already argued about the word "if". Philo taught that such a sentence is false in one case only, when it begins with something true and ends with something false, and that is the table of this tale. Diodorus Cronus wanted more: the sentence must never be able to begin true and end false. For Philo, "if it is day, it is night" is true during the night, because then it begins with something false. For Diodorus it is not true, because it fails when the day comes. An "if" about all numbers at once asks for no exception, much as Diodorus did.
 
-## On the landing
+*Source: "Dialectical School", Stanford Encyclopedia of Philosophy.*
 
-The fallen board was leaning beside the stove, and there was a puddle under it. All five pairs of socks hung in a row above it. Nobody talked much. Oliver had asked for Alice's notebook, and now he gave it back.
+**The Hatter knew the converse.** In "Alice's Adventures in Wonderland" by Lewis Carroll, that other Alice says that "I mean what I say" is the same thing as "I say what I mean". The Hatter answers that one might just as well say that "I see what I eat" is the same thing as "I eat what I see". The two sentences are an implication and its converse. If I eat it, I see it. If I see it, I eat it.
 
-"So that I don't shout at it again," he said.
-
-::: verse
-| It promised water for the rain.
-| It said no word about the sun.
-| Of four sorts of days, look again,
-| it could be caught on only one.
-:::
-
-Alice read it, and she did not say anything about the rhymes. She knelt down in front of the board with a candle and turned her head to one side, and then to the other. In the grain of the wood one could still see something, if one knew that it was there. It was one single word, the first one.
-
-"What does it say?" asked Oliver.
-
-"*If,*" said Alice.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Somebody was wrong · Even the crows**
-
-When is an "if" true? In Alexandria the poet Callimachus joked that even the crows on the roof-tops were cawing about it. The philosopher Philo gave a short answer: an "if" is true when it does not begin with a truth and end with a falsehood. That is the table of this tale. Diodorus, who had taught him, wanted more, and a third man, Chrysippus, wanted something else again. Cicero complained about it later: "Diodorus has one opinion, Philo another, Chrysippus a third." Who was wrong? Mathematics has kept the answer of Philo. For everyday language the crows are still at it.
-
-*Source: "Diodorus Cronus", Stanford Encyclopedia of Philosophy; K. von Fintel, "Conditionals", 2011.*
-:::
-
-::: card
-**Where the word comes from · iff**
-
-In English books on mathematics one often finds the word "iff", with two f. It is not a mistake. It is short for "if and only if". In print the Oxford English Dictionary has it first from John L. Kelley's *General Topology*, in 1955, and Kelley said that he had it from Paul Halmos. Halmos wrote later: "My most nearly immortal contributions are an abbreviation and a typographical symbol." The abbreviation is "iff". But he added that he could never believe that he was really its first inventor.
-
-*Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", letter I, with a quotation from P. R. Halmos, I Want to Be a Mathematician, 1985.*
-:::
-
-::: links
-**Next tale:** 1.4, *Two Signs with One Meaning*, where Oliver and Alice each paint a new sign, and for the first time in their lives they agree at once.
-
-**Look back:** In 1.2, *The Board with Two Lamps*, somebody bought signs in pairs, in case one of them falls down.
-
-**A postcard from the station S13** (Data and Chance): *"Dear Oliver, our board says: if the swallows fly low, it will rain. This week they flew high, and it rained all the same. The board has not lied. We are sold out of umbrellas. Edmund & Sons, Weather Porch."*
-
-**In the Math3 Handbook:** F1, section 1.3, definitions `def:implication` and `def:stmt-biconditional`, and pitfalls `pit:stmt-converse` and `pit:stmt-only-if`.
-:::
+*Source: Lewis Carroll, "Alice's Adventures in Wonderland", Chapter VII, Project Gutenberg.*
