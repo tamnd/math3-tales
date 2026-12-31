@@ -44,10 +44,14 @@ if __name__ == '__main__':
     for k, ln, root in ((1, 2.3, 1.02), (100, 230.3, 10), (281, 647, 645.7), (300, 690.8, 1000)):
         assert round(k * log(10), 1) == ln and round(10**(k / 100), 2 if k == 1 else 1) == root
     assert round(LAST / log(10), 1) == 281.1
+    assert 10**2.81 < 281 * log(10)            # at 281 zeros the root is still behind
+    assert round(log(10), 1) == 2.3 and round(100 / 2.3) == 43 and round(100 * log10(e)) == 43            # what one more digit is worth
+    assert 0.5 < (FIRST - 1) * 60 < 0.75
     # near zero
     for x, product, power in ((.1, -.230, .794), (.01, -.046, .955), (.001, -.007, .993)):
         assert round(x * log(x), 3) == product and round(x**x, 3) == power
     assert all(abs(x**(1 / log(x)) - e) < 1e-12 for x in (.5, .1, .01, .001))
+    assert round(1 / log(.01), 3) == -.217 and round(log(.01), 3) == -4.605 and round(1 / log(.0001), 3) == -.109
     # the questions and the box
     assert round(.99**100, 6) == .366032 and round(1 / e, 6) == .367879 and round(1.01**100, 4) == 2.7048
     slow = meet(1e4, 1e6, lambda x: x * log(1.01) - 100 * log(x))

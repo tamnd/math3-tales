@@ -12,7 +12,7 @@ TEXT = {
         titles=['Pairs of bars for the minutes 10, 100, 500, 720 and 1000. The runner has 101, 201, 270, 286 and 301 digits, the tap 5, 44, 218, 313 and 435',
                 'A straight line for the tap and a bent curve for the runner. The gap is largest at minute 100, and they meet at minute 647.28',
                 'The curves of x cubed and of the tap from minute 0 to 6. The cube is higher between 1.86 and 4.54',
-                'Over the number of zeros of x, the logarithm is a straight line and the hundredth root a curve. The curve passes the line at about 281',
+                'Over the number of zeros of x, the logarithm is a straight line and the hundredth root a curve. The curve passes the line just after 281',
                 'The curve of x to the power x from 0 to 1. It starts near 1, sinks to 0.69 and rises to 1',
                 'A map: the race leads to the logarithms and to the pipe with one more. The logarithms give the hour. The pipe leads to the mirror race and from there to the limits near 0']),
     'vi': dict(
@@ -22,7 +22,7 @@ TEXT = {
         titles=['Từng cặp cột ở các phút 10, 100, 500, 720 và 1000. Tay đua có 101, 201, 270, 286 và 301 chữ số, vòi có 5, 44, 218, 313 và 435',
                 'Vòi là đường thẳng, tay đua là đường cong. Khoảng cách lớn nhất ở phút 100, hai đường gặp nhau ở phút 647,28',
                 'Đường cong x mũ ba và đường cong của vòi từ phút 0 đến phút 6. Mũ ba cao hơn trong khoảng từ 1,86 đến 4,54',
-                'Theo số chữ số 0 của x, logarit là đường thẳng, căn bậc một trăm là đường cong. Đường cong vượt đường thẳng ở khoảng 281',
+                'Theo số chữ số 0 của x, logarit là đường thẳng, căn bậc một trăm là đường cong. Đường cong vượt đường thẳng ngay sau 281',
                 'Đường cong x mũ x từ 0 đến 1. Đường này bắt đầu gần 1, xuống 0,69 rồi lên lại 1',
                 'Sơ đồ: cuộc đua dẫn đến logarit và đến ống hơn một bậc. Logarit cho biết giờ vượt. Cái ống dẫn đến cuộc đua trong gương, rồi đến các giới hạn gần 0']),
 }
@@ -113,11 +113,11 @@ def small(t, num):
 def mirror(t, num):
     s = Sheet(700, 400)
     at = frame(s, (70, 40, 470, 290), (0, 50, 100, 150, 200, 250, 300), (0, 250, 500, 750, 1000), t['zeros'], t['value'], num)
-    s.line(*at(0, 0), *at(300, 300 * log(10)), ORANGE, 3.5)
-    s.curve([at(k, 10**(k / 100)) for k in range(301)], BLUE, 3.5)
+    s.line(*at(0, 0), *at(300, 300 * log(10)), BLUE, 3.5)
+    s.curve([at(k, 10**(k / 100)) for k in range(301)], ORANGE, 3.5)
     k = LAST / log(10)
     s.dot(*at(k, LAST), INK, 7)
-    s.text(at(k, 0)[0] - 12, at(0, LAST)[1] - 10, num(k, 0), at='end', bold=True)
+    s.text(at(k, 0)[0] - 12, at(0, LAST)[1] - 10, num(k, 1), at='end', bold=True)
     s.text(at(300, 0)[0] + 10, at(0, 690)[1] + 6, t['log'], at='start', bold=True)
     s.text(at(300, 0)[0] + 10, at(0, 1000)[1] + 6, t['root'], at='start', bold=True, size=15)
     return s
