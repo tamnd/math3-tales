@@ -7,7 +7,7 @@ The question of the chapter: what is left of a map if one keeps only who is join
 ## What the tales share
 
 - The old town has the four parts and the seven bridges of the plan of the volume. The letters are M (Market Isle), G (Garden Isle), U (Upper Bank), L (Lower Bank).
-- The five outer islands are Allisk, Borrisk, Cattisk, Dunnisk and Emmisk, with the letters A to E. Their lines are AB, AC, BC, CD, DE. Tales 9.2, 9.5 and 9.7 use this map. Each tale prints the list again.
+- The five outer islands are Allisk, Borrisk, Cattisk, Dunnisk and Emmisk, with the small letters a to e, because E is the set of the lines in 9.2 and A is the table in 9.7. Their lines are ab, ac, bc, cd, de. Tales 9.2, 9.5 and 9.7 use this map. Each tale prints the list again.
 - Each tale says in one sentence that a graph is dots and lines and that the drawing does not matter.
 - "Row" and "hàng" are for tables only. "Bậc" is the degree and never a stair. "Side" is for the two sides of a bipartite graph.
 
