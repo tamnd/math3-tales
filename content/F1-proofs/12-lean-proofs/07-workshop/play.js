@@ -1,25 +1,25 @@
-// One play: six pages with a fault in each. Find the first line that does not follow, and name the fault.
+// One play: six pages with a fault in each. Find the earliest line that does not follow from the lines above it, and name the fault.
 Tales.start('broken-line', (box, lang) => {
   const { el } = Tales, vi = lang === 'vi', INK = '#3b3a36', GOOD = '#398d76', RED = '#b5382c', GREY = '#a8a49a';
   const FAULTS = vi ? ['mệnh đề đảo', 'lấy ví dụ thay cho "mọi"', 'vòng tròn', 'bỏ sót trường hợp', 'đổi thứ tự', 'chia cho 0']
     : ['the converse', 'examples for "all"', 'the circle', 'a missing case', 'the swapped order', 'a division by 0'];
   // a page: name, claim, lines, the first bad line, the fault, the reasons of the lines before it, what is said at the end
   const PAGES = vi ? [
-    ['Bốn bằng hai', '4 = 2.', ['Gọi x là số 2. Khi đó x² = 2x.', 'Bớt 4 ở cả hai vế: x² − 4 = 2x − 4.', 'Vế trái là (x + 2)(x − 2).', 'Vậy (x + 2)(x − 2) = 2(x − 2).', 'Vậy x + 2 = 2.', 'Với x = 2, ta được 4 = 2.'], 5, 5,
-      ['x² là 4, mà 2x cũng là 4', 'hai vế cùng bớt một số', 'nhân ra thì lại được x² − 4', 'dòng 2 và dòng 3, còn 2x − 4 là 2(x − 2)'], 'Dòng 5 chia cho x − 2, mà x − 2 bằng 0.'],
+    ['Bốn bằng hai', '4 = 2.', ['Gọi x là số 2. Khi đó x² = 2x.', 'Bớt 4 ở cả hai vế: x² − 4 = 2x − 4.', 'Vế trái là (x + 2)(x − 2), còn vế phải là 2(x − 2).', 'Vậy (x + 2)(x − 2) = 2(x − 2).', 'Vậy x + 2 = 2.', 'Với x = 2, ta được 4 = 2.'], 5, 5,
+      ['x² là 4, mà 2x cũng là 4', 'hai vế cùng bớt một số', 'nhân cả hai ra thì lại được x² − 4 và 2x − 4', 'dòng 2 và dòng 3'], 'Dòng 5 chia cho x − 2, mà x − 2 bằng 0.'],
     ['Số lẻ', 'Số lẻ nào lớn hơn 1 cũng là số nguyên tố.', ['Số nguyên tố là số lớn hơn 1, chỉ có hai ước: 1 và chính số đó.', '3, 5 và 7 là số lẻ và lớn hơn 1.', '3, 5 và 7 là số nguyên tố.', 'Vậy số lẻ nào lớn hơn 1 cũng là số nguyên tố.'], 4, 1,
       ['đây là định nghĩa', 'đó là 1, 2 và 3 đôi, cộng thêm một', 'thử các số nhỏ hơn thì không có ước nào khác 1'], 'Ba ví dụ chưa phải là mọi số. Số 9 lẻ, và 9 = 3 · 3.'],
     ['Âm ba', '−3 = 3.', ['(−3)² = 9.', '3² = 9.', 'Vậy (−3)² = 3².', 'Hai số bằng nhau thì có bình phương bằng nhau.', 'Vậy −3 = 3.'], 5, 0,
       ['âm nhân âm là dương', '3 · 3 là 9', 'dòng 1 và dòng 2', 'nhân cùng một số với chính nó thì ra cùng một kết quả'], 'Dòng 4 đi từ số tới bình phương. Dòng 5 đi ngược lại.'],
     ['Bình phương lớn hơn', 'Với mọi số tự nhiên n, n² lớn hơn n.', ['Gọi n là một số tự nhiên.', 'Nếu n từ 2 trở lên thì n · n ≥ 2 · n.', 'Khi ấy 2 · n > n, nên n² > n.', 'Vậy n² > n với mọi số tự nhiên n.'], 4, 3,
       ['dòng này giới thiệu chữ n', 'thay một thừa số bằng số 2 không lớn hơn thừa số ấy', 'n lớn hơn 0, nên hai lần n lớn hơn n'], 'Còn số 0 và số 1 thì sao? 0 · 0 = 0 và 1 · 1 = 1.'],
-    ['Cục tẩy', 'Có một số m mà n + m = 0 với mọi số n.', ['Gọi n là một số bất kỳ.', 'Khi đó −n cũng là số, và n + (−n) = 0.', 'Vậy với mỗi số n có một số m để n + m = 0.', 'Vậy có một số m để n + m = 0 với mọi số n.'], 4, 4,
+    ['Cục tẩy', 'Có một số m sao cho n + m = 0 với mọi số n.', ['Gọi n là một số bất kỳ.', 'Khi đó −n cũng là số, và n + (−n) = 0.', 'Vậy với mỗi số n có một số m sao cho n + m = 0.', 'Vậy có một số m sao cho n + m = 0 với mọi số n.'], 4, 4,
       ['dòng này giới thiệu chữ n', 'một số cộng với số đối của mình thì ra 0', 'lấy m là −n'], 'Mỗi số n có một m riêng: với 1 là −1, với 2 là −2.'],
-    ['Bình phương lẻ', 'Số lẻ nào cũng có bình phương lẻ.', ['Gọi n là một số lẻ.', 'n² lẻ, vì bình phương của số lẻ là số lẻ.', 'Vậy có số tự nhiên k để n² = 2k + 1.', 'Vậy số lẻ nào cũng có bình phương lẻ.'], 2, 2,
-      ['dòng này giới thiệu chữ n'], 'Sau chữ "vì" chính là khẳng định. Nhưng khẳng định này thì đúng! Trang giấy hỏng, bờ bên kia vẫn có.']
+    ['Bình phương lẻ', 'Số lẻ nào cũng có bình phương lẻ.', ['Gọi n là một số lẻ.', 'n² lẻ, vì bình phương của số lẻ là số lẻ.', 'Vậy có số tự nhiên k sao cho n² = 2k + 1.', 'Vậy số lẻ nào cũng có bình phương lẻ.'], 2, 2,
+      ['dòng này giới thiệu chữ n'], 'Sau chữ "vì" chính là khẳng định. Nhưng khẳng định này thì đúng! Trang giấy hỏng, còn bờ bên kia vẫn ở đó.']
   ] : [
-    ['Four is two', '4 = 2.', ['Let x be the number 2. Then x² = 2x.', 'Take 4 from both sides: x² − 4 = 2x − 4.', 'The left side is (x + 2)(x − 2).', 'So (x + 2)(x − 2) = 2(x − 2).', 'So x + 2 = 2.', 'With x = 2 this says 4 = 2.'], 5, 5,
-      ['x² is 4, and 2x is 4 too', 'the same number is taken from both sides', 'multiply it out, and you get x² − 4 again', 'lines 2 and 3, and 2x − 4 is 2(x − 2)'], 'Line 5 divides by x − 2, and x − 2 is 0.'],
+    ['Four is two', '4 = 2.', ['Let x be the number 2. Then x² = 2x.', 'Take 4 from both sides: x² − 4 = 2x − 4.', 'The left side is (x + 2)(x − 2), and the right side is 2(x − 2).', 'So (x + 2)(x − 2) = 2(x − 2).', 'So x + 2 = 2.', 'With x = 2 this says 4 = 2.'], 5, 5,
+      ['x² is 4, and 2x is 4 too', 'the same number is taken from both sides', 'multiply both out, and you get x² − 4 and 2x − 4 again', 'lines 2 and 3'], 'Line 5 divides by x − 2, and x − 2 is 0.'],
     ['Odd numbers', 'Each odd number larger than 1 is prime.', ['A prime is a number larger than 1 whose only divisors are 1 and itself.', '3, 5 and 7 are odd and larger than 1.', '3, 5 and 7 are primes.', 'So each odd number larger than 1 is prime.'], 4, 1,
       ['it is the definition', 'they are 1, 2 and 3 pairs and one more', 'try the smaller numbers: only 1 divides them'], 'Three examples are not all numbers. 9 is odd, and 9 = 3 · 3.'],
     ['Minus three', '−3 = 3.', ['(−3)² = 9.', '3² = 9.', 'So (−3)² = 3².', 'Equal numbers have equal squares.', 'So −3 = 3.'], 5, 0,
@@ -48,7 +48,7 @@ Tales.start('broken-line', (box, lang) => {
       note = vi ? `Trước dòng ${k} đã có dòng gãy rồi. Hãy tìm ở phía trên.` : `Something breaks before line ${k} already. Look further up.`;
     } else {
       found[p] = 1;
-      note = vi ? `Đúng, dòng ${k} là dòng đầu tiên không suy ra được. Đây là lỗi nào? Hãy chọn ở dưới.` : `Yes, line ${k} is the first that does not follow. Which fault is it? Choose below.`;
+      note = vi ? `Đúng, dòng ${k} là dòng sớm nhất không suy ra được từ các dòng trên. Đây là lỗi nào? Hãy chọn ở dưới.` : `Yes, line ${k} is the earliest that does not follow from the lines above it. Which fault is it? Choose below.`;
     }
     show(k);
   }
@@ -96,7 +96,7 @@ Tales.start('broken-line', (box, lang) => {
   }
   const go = d => () => {
     p = (p + d + 6) % 6;
-    note = found[p] === 2 ? (vi ? 'Trang này bạn đã đọc xong.' : 'You have done this page.') : found[p] ? (vi ? 'Đây là lỗi nào? Hãy chọn ở dưới.' : 'Which fault is it? Choose below.') : (vi ? 'Hãy bấm vào dòng đầu tiên không suy ra được.' : 'Press the first line that does not follow.');
+    note = found[p] === 2 ? (vi ? 'Trang này bạn đã đọc xong.' : 'You have done this page.') : found[p] ? (vi ? 'Đây là lỗi nào? Hãy chọn ở dưới.' : 'Which fault is it? Choose below.') : (vi ? 'Hãy bấm vào dòng sớm nhất không suy ra được từ các dòng trên.' : 'Press the earliest line that does not follow from the lines above it.');
     show();
   };
   box.append(head, lines, svg, say, faults, el('div', { class: 'row' },

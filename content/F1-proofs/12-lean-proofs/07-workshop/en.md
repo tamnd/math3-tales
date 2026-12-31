@@ -15,12 +15,12 @@ It was the night after the second day. Behind them stood the gate with its empty
 
 ### First experiment: six pages from the ditch
 
-In the lining of the eleven lost hats the keeper had found some pages, and he had kept six of them. Each page proves its claim in a few lines. In each of them there is a first line that does not follow from the lines above it. Your task: *find this line, and then say which of the six faults it is.*
+In the lining of the eleven lost hats the keeper had found some pages, and he had kept six of them. Each page proves its claim in a few lines. Read one from the top, and sooner or later you come to a line that does not follow from the lines above it. Your task: *find the earliest line of this kind, and then say which of the six faults it is.*
 
-The six faults are the ones from the footbridge: the converse, examples for "all", the circle, a missing case, the swapped order of "for each" and "there is", and a division by $0$. Each of them comes once. Go slowly, and ask each line "why?". A line is not guilty because the end is nonsense. It is guilty if the lines above it do not carry it.
+The six faults are the ones from the footbridge: the converse, examples for "all", the circle, a missing case, the swapped order of "for each" and "there is", and a division by $0$. Each of them comes once. Go slowly, and ask each line "why?". A silly last line only tells you that something above it has broken. The guilty line is the one that the lines above it do not carry.
 
 ::: {.play #broken-line}
-![Figure 2. The six pages. In each of them, one line is the first that does not follow.](figs/02-en.svg)
+![Figure 2. The six pages. Look in each for the earliest line that does not follow from the lines above it.](figs/02-en.svg)
 
 On paper: cover the answers further down. Put your finger on line 1 of a page and go down line by line. At each line write the reason beside it, or leave the box empty. The first empty box is your guess. Then choose the fault. Two people can play: one of them says only "why?".
 :::
@@ -51,15 +51,17 @@ Try it, and count how many times you must write the slip again. Then ask yoursel
 You need a few sheets of paper of the size A4, the usual one in most printers, and a ruler. The sides are $297$ and $210$ millimetres.
 
 1. Fold the sheet in half, so that the long side is halved. Lay the half on a whole sheet, corner on corner and long side along long side. The two sheets have the same shape. A line from this corner to the far corner of the large sheet also goes through the far corner of the small one.
-2. Take another sheet and fold one corner down, so that the short side comes to lie on the long side. The crease is the diagonal of a square with the side $210$. Now lay the long side of a third sheet along the crease. They are equally long, as well as one can see.
+2. Lay another sheet in front of you with a long side at the bottom. Take the top left corner and fold it down to the bottom edge, until the whole left side lies on this edge. Press the crease flat. It is the diagonal of a square with the side $210$. Now lay the long side of a third sheet along the crease. They are equally long, as far as an eye can tell.
 
-![Figure 4. On the left the half on the whole: the same shape. On the right the crease of a square, as long as the long side.](figs/04-en.svg)
+![Figure 4. On the left the half on the whole: the same shape. On the right the corner is folded down, and the crease is as long as the long side.](figs/04-en.svg)
 
-Both experiments say the same thing. Let the long side be $a$ and the short side $b$. The half has the long side $b$ and the short side $\frac a2$. If the shape is to stay the same, then long by short must stay the same:
+Let the long side be $a$ and the short side $b$, and begin with the crease. It is the diagonal of a square with the side $b$, so by Pythagoras its square is $b^2+b^2=2b^2$. With our numbers this is $2\cdot210^2=88200$. If the long side is as long as the crease, then $a^2=2b^2$.
+
+The half sheet tells us the same. It has the long side $b$ and the short side $\frac a2$. If the shape is to stay the same, then long by short must stay the same:
 
 $$\frac ab=\frac b{a/2}=\frac{2b}a$$
 
-Take both sides times $a$ and times $b$, and you have $a^2=2b^2$. You know this line. It is line 4 on the gate.
+Take both sides times $a$ and times $b$, and again you have $a^2=2b^2$. You know this line. It is line 4 on the gate.
 
 So the paper *wants* that $\frac ab$ has the square $2$. And its sides are printed on the packet in whole millimetres. Before you look into the table, say what the gate has to say about it.
 
@@ -69,7 +71,7 @@ So the paper *wants* that $\frac ab$ has the square $2$. And its sides are print
 | A4 | 297 | 210 | 88209 | 88200 | 9 |
 | A5 | 210 | 148 | 44100 | 43808 | 292 |
 
-None of them hits. It was no use to be more careful in the paper mill. No sheet with whole millimetres will ever do it, nor one with whole hundredths of a millimetre, because then $\frac ab$ would be a fraction with the square $2$. We have not measured this, and no ruler could show it. We know it from ten lines of chalk, with a lemma.
+None of them hits. A5 misses by the most, because it is one half of A4: the half of $297$ is $148.5$, and the mill leaves off the half millimetre. With $148.5$ it would miss by $4.5$. More care in the mill does not help. No sheet with whole millimetres will ever do it, nor one with whole hundredths of a millimetre, because then $\frac ab$ would be a fraction with the square $2$. We have not measured this, and no ruler could show it. We know it from ten lines of chalk, with a lemma.
 
 ## Puzzles
 
@@ -102,7 +104,7 @@ None of them hits. It was no use to be more careful in the paper mill. No sheet 
 - *Odd numbers:* line 4, examples for "all". The number $9$ is odd, and $9=3\cdot3$.
 - *Minus three:* line 5, the converse. Line 4 goes from equal numbers to equal squares, and line 5 goes back.
 - *Larger squares:* line 4, a missing case. Nobody looked at $0$ and $1$, and $0\cdot0=0$ and $1\cdot1=1$.
-- *The eraser:* line 4, the swapped order. Each number $n$ has its own $m$. For $1$ it is $-1$, for $2$ it is $-2$, and no $m$ can be both.
+- *The eraser:* line 4, the swapped order. Each number $n$ has its own $m$. For $1$ it is $-1$, for $2$ it is $-2$, and no $m$ can be both. The eraser in the title would be one number that wipes out every number.
 - *Odd squares:* line 2, the circle. The reason is the claim itself.
 
 The last page is of another kind, because its claim is true. Tale 12.2 has a proof of it. A broken page does not show that its claim is false.
@@ -114,18 +116,18 @@ By the light of the lantern Alice put the two days on one page.
 
 | Tale | The question | What one does | Take care |
 |---|---|---|---|
-| 12.1 | What stands on the gate? | Read the claim, the plan, the steps, and test it | A gap is not a false line. It is a line without a reason |
-| 12.2 | How does a reason stay in the line? | Find it backwards, write it forwards, introduce each letter | "Easy" is not a reason |
-| 12.3 | What is wrong with my own page? | Look for the six faults, one after the other | A bad proof does not make the claim false |
-| 12.4 | How does one say it to a machine? | Look at what one has and what one owes, line by line | A "No" is about the line, not about the claim |
+| 12.1 | What stands on the gate? | Read the claim, the plan, the steps, and test it | A line can be true and still lack its reason |
+| 12.2 | How does a reason stay in the line? | Find it backwards, write it forwards, introduce each letter | Where you want to write "easy", write the reason |
+| 12.3 | What is wrong with my own page? | Look for the six faults, one after the other | Throw out the bad page, and keep the claim for another try |
+| 12.4 | How does one say it to a machine? | Look at what one has and what one owes, line by line | A "No" speaks of one line. The claim may still be true |
 | 12.5 | Has somebody shown it before? | Guess the name from the claim, or ask | Pay the conditions of the lemma |
-| 12.6 | What has been shown? | Read the claim word by word, and sign | A yes is about what is written, not about what was meant |
+| 12.6 | What has been shown? | Read the claim word by word, and sign | A "Yes" belongs to the words on the plate. Compare them with what you meant |
 
-Under it she wrote: *The machine checks the steps. The reader checks the claim. Somebody has to want it first.*
+Oliver read it through and added a seventh line, about dry socks.
 
 ## The next door
 
-It was late, and the jam was nearly finished. From the grass one could look back through the gate and see the road by which they had come. There was a lamp at each of its twelve gates.
+It was late at night, and the jam was nearly finished. From the grass one could look back through the gate and see the road by which they had come. There was a lamp at each of its twelve gates.
 
 ![Figure 5. The road through the Kingdom of Why, with its twelve gates.](figs/05-en.svg)
 
@@ -138,23 +140,21 @@ It was late, and the jam was nearly finished. From the grass one could look back
 | 5. The Cloakroom of the Opera | What does a function lose? | When one can read it backwards |
 | 6. The Town That Sorted Everybody | When are two things the same? | Classes, and an order in which two things need not be comparable |
 | 7. The Lamp That Lights the Next | How does one reach all whole numbers? | A first lamp, and a rule from each to the next |
-| 8. The Two Jugs | Which amounts can be measured? | The longest common measure |
-| 9. The Lock That Everyone May Shut | What are the numbers built of? | Primes, remainders, and a lock that can be public |
+| 8. The Two Jugs | Which amounts can be measured? | The longest common measure, which is the greatest common divisor |
+| 9. The Lock That Everyone May Shut | What are the numbers built of? | Primes, remainders, and a lock that everyone can shut and only one can open |
 | 10. The List of All Drums | Are all endless collections equally large? | A drum that is on no list |
 | 11. The City Built from Nothing | What do the numbers themselves stand on? | A few rules, and what fractions still miss |
 | 12. The Gate That Said No | Who checks a proof? | Each reader, line by line, and a clerk for the steps |
 
-At the first of these gates, somebody could have asked how one can be so sure of a thing that no later day can change it. It is a large question for a toll house. After twelve gates the answer has become quite small. One says exactly what one claims. One says on what it stands, down to the floor. And then one lets anybody ask "why?", at any line, on any day. A reason of this kind does not know what day it is. That is why Aristotle could already use the proof on our gate as an example, and why it holds tonight.
-
-What can still change is what we ask, and that is as it should be.
+At the first of these gates, somebody could have asked how one can be so sure of a thing that no later day can change it. It is a large question for a toll house. After twelve gates the answer fits on a slip of paper: say what you claim, say what it stands on, down to the floor, and let anybody ask "why?" at any line. A reason of this kind does not know what day it is. More than two thousand years ago Aristotle wrote half a sentence about the diagonal of a square and about odd and even numbers. We can still check today what it says.
 
 ::: {.verse}
 **The Back of the Gate**
 
 | They asked us "why?" at every gate,
-|     And would not take our gold.
-| A reason opened each of them,
-|     And reasons don't grow old.
+|     And "easy" would not pass.
+| A reason led us through them all
+|     And out upon the grass.
 |
 | The planks of all the road we came
 |     Lie firm on those before,
@@ -169,10 +169,8 @@ What can still change is what we ask, and that is as it should be.
 
 In front of them the road went on through the grass and parted. One branch went to a country where arrows are added, one to a country of shapes, and one to the numbers that nobody has counted to the end. At the beginning of each branch there was a gate, and if the wind was right, one could hear somebody there asking "why?".
 
-Oliver had taken the chalk out of its groove. He weighed it in his hand and looked for a long time at the black wood. Then he drew a small $1$ at the top, with a stop after it, as the stranger had done on the other side, and put the chalk back.
+Oliver had taken the chalk out of its groove. He weighed it in his hand and looked for a long time at the black wood. Then he drew a small $1$, as high as his arm would go, with a stop after it, as the stranger had done on the other side, and put the chalk back.
+
+![Figure 6. The back of the open gate, that night.](figs/06-en.svg)
 
 "That line isn't mine," he said.
-
-![Figure 6. The back of the gate, that night.](figs/06-en.svg)
-
-The keeper of the last gate has moved his chair to the grass. He has a new pencil behind each ear, and he does not mind waiting. The gate is open. What do you want to be sure of?

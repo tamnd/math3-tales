@@ -61,6 +61,8 @@ The gap is line 6. The missing reason is that an odd number has an odd square: (
 | 12.6 What the clerk checks | The clerk checks each step down to the rules and the axioms. He does not read the title | A machine has checked it, so it is what I meant | The second bolt has no lock, only a line for a signature |
 | 12.6 | Four ways to be right about the wrong thing: too little, conditions that nothing satisfies, signs with another meaning, words with another definition | A right proof has a right title | Plates on the wall of the gatehouse |
 | 12.6 | A person reads the claim word by word, tests it on small cases, and asks for the debts | A second look is for bad proofs only | The keeper cannot sign, because he has no name |
+| 12.6 | The page in chalk speaks of two whole numbers and says no word about a minus sign. Alice's margin gave the step for it, and the brass has it too | A small gap in the words of a page does no harm | Oliver asks about the fractions with a minus |
+| Workshop | The earliest line that does not follow from the lines above it is the guilty one | The line with the silly result is the guilty one | Six pages from the ditch |
 
 ## Ways in, odd events, endings
 
@@ -78,4 +80,10 @@ The gap is line 6. The missing reason is that an odd number has an odd square: (
 
 - The rules of fractions, and that each fraction has a form in lowest terms (Chapter 8).
 - That each prime which divides a square divides the number (Chapter 9). Tale 12.2 gives a full reason for the prime 2.
-- What the program Lean does. No tale runs it. The code is copied without a change from the same section of the handbook.
+- What the program Lean does. No tale runs it. The code is copied from the same section of the handbook. One name is changed: the example in 12.6 is called `no_such_n`.
+
+## Rules that hold in all tales of the chapter
+
+- The clerk reads plates and nothing else. He says "Yes" or "No". If a plate asks for it, he also shows a card or gives the value of a small sum. Whether the claim is the one that was meant, nobody asks him.
+- Alice and Oliver cast the ten lines of the gate themselves in 12.4, with `sorry` for the missing reason. In 12.5 the card takes the place of `sorry`. The tale shows the list of the lines and not the whole plate, because it is too long.
+- The minus sign: line 2 speaks of whole numbers $a$ and $b$. Alice writes the reason into the margin in 12.1, the fair copy of 12.2 has it, and 12.6 comes back to it.

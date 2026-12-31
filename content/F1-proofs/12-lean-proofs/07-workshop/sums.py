@@ -22,6 +22,7 @@ if __name__ == '__main__':
     assert (-3) ** 2 == 3 ** 2 == 9 and [n for n in range(100) if not n * n > n] == [0, 1] and all(n * n >= 2 * n > n for n in range(2, 99))
     assert MISS == [('A3', 176400, 176418, -18), ('A4', 88209, 88200, 9), ('A5', 44100, 43808, 292)]
     assert Fraction(297, 210) == Fraction(99, 70) and 99 ** 2 == 9801 == 2 * 70 ** 2 + 1
+    assert Fraction(297, 2) == Fraction(1485, 10) and 210 ** 2 - 2 * 148.5 ** 2 == -4.5
     assert abs(210 * sqrt(2) - 296.98) < 0.01 and 210 ** 2 + 210 ** 2 == 88200
     assert not [a for b in range(1, 5000) for a in (isqrt(2 * b * b), isqrt(3 * b * b)) if a * a in (2 * b * b, 3 * b * b)]
     assert CHAIN == [(3, 2), (7, 5), (17, 12), (41, 29), (99, 70)]
