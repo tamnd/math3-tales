@@ -38,7 +38,7 @@ This page is for writers. It has one line for each idea that a reader can explai
 | 10.4 | A hundred countable collections together are countable | A hundred times as many are more | A hundred hotels. The last two digits of a room are the old hotel |
 | 10.4 | Countably many countable collections are countable, if a list for each is given | One gives keys to hotel 0 and comes to hotel 1 later | One hotel for each number, and one walk |
 | 10.4 | Pairs, triples and all finite lists are countable, with codes made of primes | Lists of each length are too many | The key number 600 can be taken apart into the row 2, 0, 1 |
-| 10.4 | All finite texts are countable | There are more books than numbers | A shelf with all texts. The word CAB on the side of a cab |
+| 10.4 | All finite texts are countable | There are more books than numbers | A shelf with all texts. The word CAB on the side of a wagon |
 | 10.4 | Endless lists do not fit into this method | The same trick will work again | The drummer at the door: his patterns have no end |
 | 10.5 | For each list of endless patterns there is a pattern that is not on it | The list is only not finished | Alice asks page $k$ for beat $k$ and writes the opposite |
 | 10.5 | To add the new pattern does not help | One more line repairs the list | The porter moves all patterns one page down |
