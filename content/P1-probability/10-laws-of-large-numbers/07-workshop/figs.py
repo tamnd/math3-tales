@@ -6,7 +6,7 @@ import kit
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
 from sums import MORNINGS, evening, notch, outside, rice
 
-ARTHUR = ('dealer', dict(coat='#4f6d5a', hair='#6b4a2f', legs='#3b3a36'))
+MASTER = ('edmund', dict(coat='#6d5a43', hair='#4a4038', h=134))
 RED = '#c2410c'
 
 TEXT = {
@@ -15,7 +15,7 @@ TEXT = {
                 'A strip around one half that becomes narrower; the share of heads leaves it at tip 11',
                 'A square between four books with a circle that touches its sides, and 25 grains of rice',
                 'A line that falls from 1 to 0 at one half and rises to 1 again',
-                'Strokes above the numbers 0 to 10, most of them near 5; beside them Arthur at a board with pins and a covered row of boxes'],
+                'Strokes above the numbers 0 to 10, most of them near 5; beside them the market master, with a piece of chalk behind his ear, at a board with pins and a covered row of boxes'],
         jetty='jetty', share='share of heads', heads='heads', tails='tails', tips='tips of ten coins', stop='tip 11',
         books='books', strokes='heads in one tip', market='the board in the market'),
     'vi': dict(
@@ -23,7 +23,7 @@ TEXT = {
                 'Dải quanh một phần hai hẹp dần; tỉ lệ ngửa ra khỏi dải ở lượt 11',
                 'Hình vuông nằm giữa bốn quyển sách, có đường tròn chạm bốn cạnh và 25 hạt gạo',
                 'Đường gấp khúc hạ từ 1 xuống 0 ở một phần hai rồi lại lên 1',
-                'Các vạch phía trên những số từ 0 đến 10, phần lớn ở gần 5; bên cạnh là ông Arthur đứng cạnh tấm bảng đinh có hàng ô phủ khăn'],
+                'Các vạch phía trên những số từ 0 đến 10, phần lớn ở gần 5; bên cạnh là ông quản chợ, tai giắt viên phấn, đứng cạnh tấm bảng đinh có hàng ô phủ khăn'],
         jetty='bến', share='tỉ lệ ngửa', heads='ngửa', tails='sấp', tips='số lượt, mỗi lượt mười đồng xu', stop='lượt 11',
         books='sách', strokes='số lần ngửa trong một lượt', market='tấm bảng đinh ở chợ'),
 }
@@ -34,6 +34,12 @@ def button(s, x, y, r=17):
     s.dot(x, y, '#8a6242', r - 4)
     for a, b in ((-4, -4), (4, -4), (-4, 4), (4, 4)):
         s.dot(x + a, y + b, '#f7efe4', 2)
+
+
+def master(x, y, s, look, arm):
+    """The market master, with the chalk behind his ear, as in the next chapter."""
+    chalk = ''.join(f'<line x1="-15" y1="-120" x2="0" y2="-128" stroke="{c}" stroke-width="{w}" stroke-linecap="round"/>' for c, w in (('#8a8a8a', 5), ('#fff', 3)))
+    return kit.person(MASTER, x, y, s, look, arm) + f'<g transform="translate({x} {y}) scale({s * look} {s})">{chalk}</g>'
 
 
 def table(t, num):
@@ -140,7 +146,7 @@ def door(t, num):
     s.path(f'M{a - 8} 200 H{b + 8} V262 q-14 14 -28 0 t-28 0 t-28 0 t-28 0 t-28 0 t-28 0 t-28 0 t-30 0Z', '#b9544a', INK, 1.4)
     s.text((a + b) / 2, 238, '?', colour='#fff', size=26, bold=True)
     s.text((a + b) / 2, y0 + 50, t['market'], size=15)
-    s.add(kit.person(ARTHUR, 660, 272, 1.25, -1, 30))
+    s.add(master(660, 272, 1.25, -1, 30))
     return s
 
 

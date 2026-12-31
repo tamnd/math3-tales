@@ -26,18 +26,22 @@ You need ten equal coins, a cup, a button, a pencil and squared paper.
 
 Before the second tip, write down three guesses. Will the button be farther from the middle after 20 tips than it was after 5? How likely is it that it ends exactly on 0? And how far from one half will the share be?
 
-Now take the bottle top. It can land on its back or on its rim, and nobody on earth knows the chance of its lying on its back. You are going to find it out, in the way that the harbour clerk likes. First write down the number of throws, 200. Then use Hoeffding's promise to work out how near your share will be, except once in twenty counts. Throw only after that. (Five equal tops are quicker than one.) What do you write into the register?
+Now take the bottle top. It can land on its back or on its rim, and you do not know the chance of its lying on its back. You are going to find it out, in the way that the harbour clerk likes. First write down the number of throws, 200. Then use Hoeffding's promise to work out how near your share will be, except once in twenty counts. For $n$ throws the distance is less than
+
+$$d=\sqrt{\frac{\ln40}{2n}},\qquad \ln40\approx3.69$$
+
+Throw only after that. (Five equal tops are quicker than one.) What do you write into the register?
 
 ### Second experiment: the patient cheat
 
 A fair coin is to look crooked. Take the usual stray of the share, $\frac1{2\sqrt n}$ after $n$ throws, and lay a strip of two usual strays to each side of one half. Many reports use a strip of this kind. Whoever fixes 1000 throws in advance and looks only once, after the last one, finds a fair coin outside in fewer than one of twenty counts.
 
-But you look after each tip. You may stop when you like, and you have a hundred tips. *Get the share out of the strip.* Then guess: of a hundred people who are as patient as you, how many succeed? On a screen the machine will send them for you.
+But you look after each tip. You may stop when you like, and you have a hundred tips. *Get the share out of the strip.* Then guess: of a hundred people who are as patient as you, how many succeed? (On a screen a machine can send a hundred such people. On paper you are the cheat yourself.)
 
 ::: {.play #patient-cheat}
 ![Figure 2. A count with a fair coin. The strip becomes narrower with each tip. After tip 11 the share is outside, and here a cheat stops.](figs/02-en.svg)
 
-On paper: use the cup and the button. The share is outside the strip when the button is more than $2\sqrt n$ squares away from 0. That is at least 8 squares after the first tip, 10 after the second, 12 after the third, 14 after the fourth and 16 after the fifth. After ten tips it is 22 and after twenty 30. Do ten counts, each with at most ten tips. In how many of them could you have stopped and called the coin crooked?
+On paper: use the cup and the button. The strip ends where the share is $\frac1{\sqrt n}$ away from one half. For $n$ throws that is a surplus of $\sqrt n$ heads. The button stands at heads minus tails, and this is twice the surplus. So the share is outside when the button is more than $2\sqrt n$ squares away from 0. That is at least 8 squares after the first tip, 10 after the second, 12 after the third, 14 after the fourth and 16 after the fifth. After ten tips it is 22 and after twenty 30. Do ten counts, each with at most ten tips. In how many of them could you have stopped and called the coin crooked?
 :::
 
 ### Third experiment: rice instead of rain
@@ -64,14 +68,14 @@ Then do it badly on purpose. Pour the rice in the middle and do not shake. Guess
 5. Two clerks write about the share of heads. One writes: "On evening 10,000 it is almost certainly within a hundredth of one half." The other writes: "Almost surely there is an evening after which it stays within a hundredth of one half for ever." Which is the weak law, and which is the strong one? Can the second clerk say when that evening comes?
 6. A big leaf lies on a sheet of 20 by 30 centimetres. Of 500 even drops 210 fall on the leaf. How large is it, and by how much may you be wrong, except once in twenty?
 7. A line falls straight from height 1 at $x=0$ to height 0 at $x=\frac12$ and then rises straight to height 1 at $x=1$. What does the coin with 2 throws make of it? What height does the curve have at $\frac12$ for 2 throws, and for 4?
-8. True or false? (a) After six tails in a row heads is more likely. (b) With four times as many cases the usual stray is half as large. (c) The number of heads comes closer and closer to half the number of throws. (d) A million answers from one club are better than a thousand drawn by lot.
+8. True or false? (a) After six tails in a row heads is more likely. (b) With four times as many cases the usual stray of the average is half as large. (c) The number of heads comes closer and closer to half the number of throws. (d) A million answers from one club are better than a thousand drawn by lot.
 
 ![Figure 4. The line of puzzle 7.](figs/04-en.svg)
 
 ::: {.answers}
 **Answers.**
 
-1. In probability yes, since the chance of a guest is $\frac1n$. Almost surely no. The chance that nobody comes from night $m$ to night $N$ is $\frac{m-1}m\cdot\frac m{m+1}\cdots\frac{N-1}N=\frac{m-1}N$, and this goes to $0$ when $N$ grows. So after each night, almost surely, another guest comes.
+1. In probability yes, since the chance of a guest is $\frac1n$. Almost surely no. The chance that nobody comes from night $m$ to night $N$ is $\frac{m-1}m\cdot\frac m{m+1}\cdots\frac{N-1}N=\frac{m-1}N$. Each bottom cancels with the next top, and only the first top and the last bottom are left. This goes to $0$ when $N$ grows. So after each night, almost surely, another guest comes.
 2. $26+30=56$. The surplus is 6 heads and stays 6 on average. The share goes from $0.65$ to $0.56$.
 3. The stray must become 40 times smaller, so one needs $40\cdot40=1600$ parcels.
 4. $\sqrt{\frac{\ln40}{1600}}\approx0.048$. Nothing changes. The promise asks for the number of cases, not for the size of the town.
@@ -90,11 +94,11 @@ Then do it badly on purpose. Pour the rice in the middle and do not shake. Guess
 | 15 | 80 | 10 | 0.533 |
 | 20 | 105 | 10 | 0.525 |
 
-From tip 10 to tip 20 the surplus did not move at all, and the share came nearer all the same. Ten evenings with different starts ended at −30, 0, −10, −4, 34, −24, 0, 6, 10 and 0. None of them was left out.
+At the tips 10, 15 and 20 the button stood on the same square, and still the share came nearer to one half. Ten evenings with different starts ended at −30, 0, −10, −4, 34, −24, 0, 6, 10 and 0. None of them was left out.
 
 For the bottle top the distance is $\sqrt{\frac{\ln40}{400}}\approx0.096$. The computer's top lay on its back in 78 of 200 throws. The entry is: between $0.294$ and $0.486$. The computer had been told the chance $0.38$. Nobody can tell you the number of your top.
 
-**The second experiment.** Whoever looks only once, after the last tip, finds a fair coin outside with the chance $0.046$. For a patient cheat the chance is $0.16$ within ten tips, $0.28$ within fifty and $0.33$ within a hundred. One in three succeeds. Ten cheats of a computer found their moment at the tips 4, 11, 75 and 3, and the six others found none. After the last tip all ten shares were inside the strip.
+**The second experiment.** Whoever looks only once, after the last tip, finds a fair coin outside with the chance $0.046$. For a patient cheat the chance is $0.16$ within ten tips, $0.28$ within fifty and $0.33$ within a hundred. One in three succeeds. On paper, with ten counts of at most ten tips, you can expect one or two that let you stop. Ten cheats of a computer found their moment at the tips 4, 11, 75 and 3, and the six others found none. After the last tip all ten shares were inside the strip.
 
 **The third experiment.** The circle is $\frac\pi4\approx0.785$ of the square, so the number settles down at $\pi$. With 100 grains Hoeffding promises $0.54$ to each side, and with 500 grains $0.24$. A grain in the middle of the heap is in the circle for sure, so poured rice gives too much, and more rice does not help:
 
@@ -112,20 +116,20 @@ While the rice was being cooked, Alice wrote the six tales on one page.
 
 | Tale | The question | What one writes down | What becomes of it | Take care |
 |---|---|---|---|---|
-| The lamp | Does it go out? | A row, a column or a list | Almost surely, in probability, in distribution | Only from the first to the last, not back |
+| The lamp | Does it go out? | A row, a column or a list of chances | Almost surely, in probability, in distribution | Only from the first to the last, not back |
 | The logbook | Is tails due? | The average of $n$ cases | Near the mean at a late moment | The surplus is thinned, not paid back |
 | The red pens | How many are enough? | $2\,e^{-2nd^2}$ | Sure is cheap, near is dear | Fix $n$ before you begin |
 | The bell | Does it stay near? | The sum of all chances to be off | A finite sum, a last ring | Almost surely is not always |
-| The rain | How large is it? | The wanted number as a mean | A number and a band | Uneven rain is exactly wrong |
-| The map | Can powers draw any shore? | The mean height at the share | $B_nf$ comes near $f$ everywhere | The line must not jump |
+| The rain | How large is it? | The wanted number as a mean | A number and a band | The rain must fall evenly |
+| The map | Can powers draw any shore? | For each place a coin with that chance, and the mean of the heights at its share | $B_nf$ comes near $f$ everywhere | The line must not jump |
 
 ::: {.verse}
 **What the Button Knew**
 
 | The button went to left and right,
-|     It never found a home.
-| The more they threw by candlelight,
-|     The farther it could roam.
+|     It never learned to stay.
+| The more they threw, the more it might
+|     Be very far away.
 |
 | The share was pushed at every throw,
 |     And yet it settled down.
@@ -134,11 +138,11 @@ While the rice was being cooked, Alice wrote the six tales on one page.
 |
 | So ask for shares and not for sums,
 |     And name the last throw first,
-| And shake your rice! A heap becomes
-|     Of all the rains the worst.
+| And shake your rice! A true count comes
+|     From grains that lie dispersed.
 :::
 
-The coin was asked who should do the washing-up, and it said Arthur. He asked it again, a hundred times, and wrote down how often it said so. After the eleventh time he wanted to stop. "How many throws did you name before you began?" asked Alice, and handed him the plate.
+The coin was asked who should do the washing-up, and it said Arthur. He meant to ask it again a hundred times and to write down how often it said so. After the eleventh time he wanted to stop. "How many throws did you name before you began?" asked Alice, and handed him the plate.
 
 ## The next door
 

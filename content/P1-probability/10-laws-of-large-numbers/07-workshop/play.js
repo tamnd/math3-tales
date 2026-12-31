@@ -47,7 +47,7 @@ Tales.start('patient-cheat', (box, lang) => {
       if (seen) patient++;
       if (crooked(k, 10 * TIPS)) honest++;
     }
-    sent = vi ? `Bạn đoán ${guess}. Trong 100 người kiên nhẫn, có ${patient} người gặp được một lượt để dừng. Nếu chỉ nhìn một lần sau lượt cuối thì con số ấy là ${honest}.` : `Your guess was ${guess}. Of 100 patient cheats, ${patient} found a tip at which they could stop. If they had looked only once, after the last tip, it would have been ${honest}.`;
+    sent = vi ? `Bạn đoán ${guess}. Trong 100 người kiên nhẫn, có ${patient} người có dịp để dừng. Nếu chỉ nhìn một lần sau lượt cuối thì con số ấy là ${honest}.` : `Your guess was ${guess}. Of 100 patient cheats, ${patient} found a tip at which they could stop. If they had looked only once, after the last tip, it would have been ${honest}.`;
     told.textContent = sent;
   }
   const out = el('span', {}, String(guess));

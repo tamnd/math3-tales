@@ -127,6 +127,9 @@ if __name__ == '__main__':
     c = cheats()
     assert [a for a, _ in c] == [None, None, None, None, 4, None, None, 11, 75, 3] and not any(b for _, b in c)
     assert [next(d for d in range(0, 99, 2) if outside((n + d) // 2, n)) for n in (10, 20, 30, 40, 50, 100, 200)] == [8, 10, 12, 14, 16, 22, 30]
+    # the button is outside when it stands more than 2 sqrt(n) squares from 0, and ten counts on paper
+    assert all(outside(k, n) == (abs(2 * k - n) > 2 * sqrt(n)) for n in (10, 50, 200) for k in range(n + 1))
+    assert 1.5 < 10 * r[9] < 1.7
     # third experiment
     g, p = rice(500), rice(500, poured=True)
     assert [inside(g[:n]) for n in (50, 100, 200, 500)] == [34, 77, 151, 386]
