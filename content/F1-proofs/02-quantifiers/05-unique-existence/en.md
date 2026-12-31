@@ -33,10 +33,10 @@ First Alice looked at what a lock can do. A key has three teeth, and each has a 
 
 The first promise was kept in a moment. Kennax put $3$-$1$-$4$ into the lock of door $7$, and it turned.
 
-For the second one Oliver had a plan. He took all the other keys of the shop from their nails, $20$ of them, each with a different cut, and carried them to door $7$ in a cake tin. He tried one after another. None turned. By ten o'clock he had written his proof on the back of the promise.
+For the second one Oliver had a plan. He went through all the other keys of the shop, kept one of each cut, which made $20$ keys, and carried them to door $7$ in a cake tin. He tried one after another. None turned. By ten o'clock he had written his proof on the back of the promise.
 
 1. *Key 3-1-4 opens door 7.*
-2. *I have tried the 20 other keys of the shop. None of them opens it.*
+2. *I have tried the 20 other cuts that the shop has. None of them opens it.*
 3. *So no other key opens it.*
 
 It is a tidy proof, and the first two lines are true. Which line fails? Alice said nothing. She took a blank key and a file from the workbench and laid them beside the paper. Line $3$ speaks about *every* other key, and line $2$ only about those that happened to hang in the shop. The key that the gentleman fears hangs in somebody else's kitchen. Perhaps it will only be cut tomorrow.

@@ -33,10 +33,10 @@ Trước hết Alice xem ổ khóa làm được những gì. Chìa có ba răng
 
 Lời thứ nhất xong ngay. Bà Kennax cắm chiếc $3$-$1$-$4$ vào ổ khóa cửa số $7$, và nó xoay.
 
-Với lời thứ hai, Oliver đã có kế hoạch. Cậu gỡ hết những chiếc chìa còn lại trong tiệm xuống, $20$ chiếc, mỗi chiếc một kiểu răng, xếp vào hộp bánh rồi bê sang cửa số $7$. Cậu thử lần lượt từng chiếc. Không chiếc nào xoay. Đến mười giờ cậu đã viết xong chứng minh ở mặt sau tờ giấy hứa.
+Với lời thứ hai, Oliver đã có kế hoạch. Cậu lục hết chìa còn lại trong tiệm, mỗi kiểu răng giữ một chiếc, được $20$ chiếc, xếp vào hộp bánh rồi bê sang cửa số $7$. Cậu thử lần lượt từng chiếc. Không chiếc nào xoay. Đến mười giờ cậu đã viết xong chứng minh ở mặt sau tờ giấy hứa.
 
 1. *Chìa 3-1-4 mở được cửa số 7.*
-2. *Tôi đã thử 20 chiếc chìa còn lại của tiệm. Không chiếc nào mở được.*
+2. *Tôi đã thử 20 kiểu răng khác có trong tiệm. Không kiểu nào mở được.*
 3. *Vậy không chiếc chìa nào khác mở được.*
 
 Chứng minh gọn gàng, hai dòng đầu lại đúng. Thế dòng nào hỏng? Alice không nói gì. Cô lấy trên bàn thợ một phôi chìa chưa giũa và một chiếc giũa, rồi đặt cả hai cạnh tờ giấy. Dòng $3$ nói về *mọi* chiếc chìa khác, còn dòng $2$ chỉ nói về những chiếc tình cờ treo trong tiệm. Chiếc chìa mà ông khách sợ thì đang treo trong bếp nhà ai đó. Có khi mai người ta mới giũa nó.
