@@ -1,20 +1,20 @@
 ---
 title: Mười hai ngăn kéo
 form: 2
-quote: "Tôi hỏi một câu ngắn và nhận được bốn bức điện. Tôi cất cả bốn vào mũ, vì bây giờ chỉ có mũ là chắc chắn."
+quote: "Tôi hỏi một câu ngắn và nhận được bốn bức điện. Tôi cất cả bốn vào mũ, vì đến giờ chỉ mỗi chuyện mũ là đã ngã ngũ."
 by: "Thị trưởng, trên sân ga"
 ---
 
 Buổi sáng sau bữa tiệc, cờ nằm trong giỏ quần áo giặt, vì ông Fendrisk cần chiếc tủ cho một việc lớn hơn. Mỗi loại câu hỏi phải có một ngăn kéo riêng, cả thảy mười hai ngăn, và ông đã cắt sẵn nhãn. Chỉ có điều ông chưa biết viết gì lên nhãn. Đúng lúc ấy có thư của thị trưởng.
 
-Thị trưởng sắp đi xa. "Tôi có ba chiếc mũ và hai hộp đựng mũ," ông viết. "Có bao nhiêu cách xếp? Xin trả lời bằng một chữ." Mọi người trong tháp đều ngồi tính, cả giáo sư Abel cũng tính, dù ông chỉ lên mượn cái kính viễn vọng. Thị trưởng nhận được bốn bức điện. Ông Fendrisk đánh điện "TÁM", cô bé Alice "bốn", cậu bạn Oliver cũng "bốn", còn giáo sư thì "hai".
+Thị trưởng sắp đi xa. "Tôi có ba chiếc mũ và hai hộp đựng mũ," ông viết. "Có bao nhiêu cách xếp? Xin trả lời bằng một chữ." Mọi người trong tháp đều ngồi tính, cả giáo sư Abel cũng tính, dù ông chỉ lên mượn cái kính viễn vọng. Thị trưởng nhận được bốn bức điện. Ông Fendrisk đánh điện "TÁM", Alice "bốn", Oliver cũng "bốn", còn giáo sư thì "hai".
 
 ![Hình 1. Bốn câu trả lời cho một câu hỏi. Mỗi hình nhỏ là một cách xếp.](figs/01-vi.svg)
 
 ::: {.verse}
 **Ba chiếc mũ**
 
-| Mũ ba, hộp chỉ có hai,
+| Mũ thì ba, hộp thì hai,
 | Bốn người cùng đếm, chẳng ai đếm nhầm.
 | Hỏi sao để khỏi hiểu lầm,
 | Giống hay khác phải để tâm từ đầu.
@@ -22,7 +22,7 @@ Thị trưởng sắp đi xa. "Tôi có ba chiếc mũ và hai hộp đựng mũ
 
 ## Bốn người cùng đúng
 
-Không ai tính sai cả. Chỉ là mỗi người đã tự quyết định khi nào hai cách xếp được coi là một, mà không nói ra.
+Không ai tính sai cả. Chỉ là mỗi người ngầm hiểu một kiểu, khi nào thì hai cách xếp được coi là một.
 
 Với ông Fendrisk, mỗi chiếc mũ là một chiếc riêng, còn hộp thì có tên, "trái" và "phải". Chiếc mũ thứ nhất có hai hộp để vào, chiếc thứ hai cũng vậy, chiếc thứ ba cũng vậy, nên có $2\cdot2\cdot2=8$ cách.
 
@@ -38,7 +38,7 @@ Như vậy có hai điều phải hỏi trước: các mũ khác nhau hay giốn
 
 Thị trưởng lại viết thư. Ông bảo mũ của ông sẽ bẹp nếu hai chiếc phải chung một hộp. Mà xách một hộp rỗng ra sân ga thì trông cũng kỳ. Ông Fendrisk nhận ra ngay đây là câu hỏi thứ ba: mỗi hộp được đựng mấy chiếc mũ? Có ba câu trả lời hay gặp nhất. Hoặc bao nhiêu cũng được, hoặc nhiều nhất một, hoặc ít nhất một.
 
-Hai câu trả lời, hai câu trả lời và ba câu trả lời cho $2\cdot2\cdot3=12$ trường hợp. Vừa đúng mỗi ngăn kéo một trường hợp.
+Câu đầu có hai đáp án, câu sau cũng hai, câu thứ ba có ba, vậy là $2\cdot2\cdot3=12$ trường hợp. Vừa đúng mỗi ngăn kéo một trường hợp.
 
 | Mũ | Hộp | Bao nhiêu cũng được | Nhiều nhất một | Ít nhất một |
 |---|---|---|---|---|
@@ -55,19 +55,19 @@ Với hai mũ và ba hộp thì cột giữa trông khá hơn. Nếu mũ khác n
 
 ## Cái gì là mũ, cái gì là hộp?
 
-Bây giờ ông Fendrisk lấy các câu hỏi của những ngày qua ra, lần lượt từng câu, và tìm ngăn kéo cho chúng. Muốn vậy phải biết cái gì đóng vai mũ và cái gì đóng vai hộp. Gọi $k$ là số đồ vật và $n$ là số hộp. Câu đầu tiên hỏi có bao nhiêu tín hiệu ba lá cờ, nếu mỗi loại trong sáu loại cờ được dùng lại bao nhiêu lần cũng được.
+Bây giờ ông Fendrisk lấy các câu hỏi của những ngày qua ra, lần lượt từng câu, và tìm ngăn kéo cho chúng. Muốn vậy phải biết cái gì đóng vai mũ và cái gì đóng vai hộp. Gọi $k$ là số đồ vật và $n$ là số hộp. Hôm đầu tiên Oliver đã cho mỗi loại trong sáu loại cờ được dùng lại bao nhiêu lần cũng được, và hỏi có bao nhiêu tín hiệu ba lá.
 
-Lá cờ được treo vào một chỗ, Oliver nghĩ, vậy cờ là đồ vật, chỗ treo là hộp. Như thế ra $3^6=729$. Đó là phép đếm đúng, nhưng đếm một thứ khác: ở đó lá nào trong sáu lá cờ cũng được một chỗ, và nhiều lá có thể treo chung một chỗ. Trong khi một tín hiệu ba lá cờ đâu có treo đủ cả sáu loại. Phải làm ngược lại mới đúng. Mỗi chỗ trong ba chỗ trên cột nhận đúng một lá cờ, còn một loại cờ có thể dùng cho nhiều chỗ. Vậy chỗ treo là đồ vật, loại cờ là hộp, và có $6^3=216$ tín hiệu.
+Lá cờ được treo vào một chỗ, Oliver nghĩ, vậy cờ là đồ vật, chỗ treo là hộp. Như thế ra $3^6=729$. Nhưng đếm như thế thì cả sáu lá đều phải lên cột, có lá phải treo chung chỗ, trong khi một tín hiệu chỉ có ba lá. Phải làm ngược lại mới đúng. Mỗi chỗ trong ba chỗ trên cột nhận đúng một lá cờ, còn một loại cờ có thể dùng cho nhiều chỗ. Vậy chỗ treo là đồ vật, loại cờ là hộp, và có $6^3=216$ tín hiệu.
 
 ![Hình 3. Bên trái, mỗi chỗ chọn một lá cờ, và đó là một tín hiệu. Bên phải, mỗi lá cờ chọn một chỗ, và đó là chuyện khác.](figs/03-vi.svg)
 
-Có một cách để thử: **mỗi đồ vật vào đúng một hộp**, còn hộp thì có thể rỗng hoặc đựng nhiều đồ vật. Nhờ cách thử ấy, Oliver xếp đầy hết ngăn này đến ngăn khác.
+Có một cách để thử: **mỗi đồ vật vào đúng một hộp**, còn hộp thì có thể rỗng hoặc đựng nhiều đồ vật. Với đội chèo, đồ vật là bốn chỗ ngồi trên thuyền. Mỗi chỗ ngồi có đúng một người, còn mỗi người ngồi nhiều nhất một chỗ. Các chỗ ngồi coi như giống nhau, vì với một đội chèo thì không ai hỏi người nào ngồi đâu. Nhờ cách thử ấy, Oliver xếp đầy hết ngăn này đến ngăn khác.
 
 | Câu hỏi | Đồ vật | Hộp | Trong mỗi hộp | Số cách |
 |---|---|---|---|---|
 | Tín hiệu, cờ được dùng lại (2.1) | 3 chỗ, khác nhau | 6 loại cờ | bao nhiêu cũng được | $n^k=6^3=216$ |
 | Tín hiệu, mỗi lá một lần (2.1) | 3 chỗ, khác nhau | 6 lá cờ | nhiều nhất một | $n(n-1)(n-2)=120$ |
-| Đội chèo (2.2) | 4 ghế, giống nhau | 10 người | nhiều nhất một | $\binom nk=\binom{10}4=210$ |
+| Đội chèo (2.2) | 4 chỗ ngồi, giống nhau | 10 người | nhiều nhất một | $\binom nk=\binom{10}4=210$ |
 | Bảy viên kẹo (2.3) | 7 viên kẹo, giống nhau | 3 đứa trẻ | bao nhiêu cũng được | $\binom{n+k-1}k=\binom97=36$ |
 | Bảy viên kẹo, đứa nào cũng có (2.3) | 7 viên kẹo, giống nhau | 3 đứa trẻ | ít nhất một | $\binom{k-1}{n-1}=\binom62=15$ |
 
@@ -77,17 +77,17 @@ Thế là đủ bảy ngăn. Từ BANANA và vòng đèn thì không tìm đư�
 
 ## Năm mảnh giấy
 
-Còn lại năm ngăn. Với những số nhỏ, ta có thể vẽ ra hết mà đếm, như đã làm với ba chiếc mũ. Nhưng chương này không có công thức cho năm ngăn ấy, và nói thẳng ra như vậy thì hơn là bỏ bừa một thứ gì vào. Ông Fendrisk đặt vào mỗi ngăn một mảnh giấy.
+Còn lại năm ngăn. Với những số nhỏ, ta có thể vẽ ra hết mà đếm, như đã làm với ba chiếc mũ. Nhưng chương này không có công thức cho năm ngăn ấy, nên ông Fendrisk đặt vào mỗi ngăn một mảnh giấy.
 
-Có một điều đã thấy được ngay. Nếu mũ khác nhau và không hộp nào rỗng, thì có 6 cách khi hộp có tên và 3 cách khi hộp không tên. Đây lại là quy tắc chia: hai tên "trái" và "phải" gắn vào hai hộp có mũ theo $2!=2$ cách, và hai cách ấy khác nhau, vì trong hai hộp là những chiếc mũ khác nhau. Tương tự, với $n$ hộp thì mỗi chồng có $n!$ cách. Vì vậy ai tìm được công thức cho một trong hai ngăn này thì cũng có luôn công thức cho ngăn kia. Chương 5 sẽ làm việc đó.
+Có một điều đã thấy được ngay. Nếu mũ khác nhau và không hộp nào rỗng, thì có 6 cách khi hộp có tên và 3 cách khi hộp không tên. Đây lại là quy tắc chia: hai tên "trái" và "phải" gắn vào hai hộp có mũ theo $2!=2$ cách, và hai cách ấy khác nhau, vì trong hai hộp là những chiếc mũ khác nhau. Tương tự, với $n$ hộp thì mỗi chồng có $n!$ cách. Vì vậy ai tìm được công thức cho một trong hai ngăn này thì cũng có luôn công thức cho ngăn kia. Chương 5 sẽ lo ngăn hộp có tên, còn Chương 8 sẽ bỏ tên đi.
 
-Giá lúc nào cũng bỏ tên đi được bằng cách chia như thế thì hay. Ta thử với hai mũ khác nhau và ba hộp, mỗi hộp bao nhiêu mũ cũng được. Khi hộp có tên, có $3\cdot3=9$ cách. Ba cái tên gắn được theo $3!=6$ cách, mà $\frac96$ thì không thể là số cách của cái gì cả.
+Giá lúc nào cũng chỉ cần chia là bỏ được tên thì hay biết mấy. Ta thử với hai mũ khác nhau và ba hộp, mỗi hộp bao nhiêu mũ cũng được. Khi hộp có tên, có $3\cdot3=9$ cách. Ba cái tên gắn được theo $3!=6$ cách, mà làm gì có chuyện $\frac96$ cách.
 
 ![Hình 4. Hai mũ khác nhau trong ba hộp có tên. Những cách chỉ khác nhau ở tên hộp nằm chung một chồng.](figs/04-vi.svg)
 
-Các chồng không bằng nhau. Nếu hai mũ nằm riêng thì ba hộp khác hẳn nhau, một hộp có mũ thứ nhất, một hộp có mũ thứ hai, một hộp rỗng, và có 6 cách. Nếu hai mũ ở chung thì có hai hộp rỗng, trông y như nhau, và chỉ có 3 cách. Vậy có hai chồng, nghĩa là khi hộp không tên thì có 2 cách. Mũ giống nhau cũng gây rắc rối kiểu ấy, vì hai hộp mà mỗi hộp một chiếc thì không phân biệt được.
+Các chồng không bằng nhau. Nếu hai mũ nằm riêng thì ba hộp khác hẳn nhau, một hộp có mũ thứ nhất, một hộp có mũ thứ hai, một hộp rỗng, và có 6 cách. Nếu hai mũ ở chung thì có hai hộp rỗng, trông y như nhau, và chỉ có 3 cách. Vậy có hai chồng, nghĩa là khi hộp không tên thì có 2 cách. Mũ giống nhau cũng gây rắc rối kiểu ấy. Nếu hai chiếc mũ giống nhau nằm riêng trong ba hộp, ta chỉ thấy được hộp nào rỗng, nên khi hộp có tên cũng chỉ có 3 cách chứ không phải 6.
 
-Bốn ngăn dành cho hộp không tên, với bao nhiêu cũng được hoặc ít nhất một, thuộc về Chương 8. Giữa chúng cũng có một mối liên hệ. Nếu mỗi hộp đựng bao nhiêu cũng được, thì số hộp dùng đến là một, hoặc hai, cứ thế cho tới $n$, và hộp nào dùng đến cũng có ít nhất một đồ vật. Vậy chỉ việc cộng lại. Với ba mũ khác nhau và hai hộp, ta được $1+3=4$, đúng là câu trả lời của Oliver.
+Ba ngăn còn lại cũng thuộc về Chương 8. Như vậy cả bốn ngăn hộp không tên còn để ngỏ đều chờ ở đó, hai ngăn cho bao nhiêu cũng được và hai ngăn cho ít nhất một. Giữa chúng cũng có một mối liên hệ. Nếu mỗi hộp đựng bao nhiêu cũng được, thì số hộp dùng đến là một, hoặc hai, cứ thế cho tới $n$, và hộp nào dùng đến cũng có ít nhất một đồ vật. Vậy chỉ việc cộng lại. Với ba mũ khác nhau và hai hộp, ta được $1+3=4$, đúng là câu trả lời của Oliver.
 
 ![Hình 5. Chiếc tủ với mười hai nhãn. Bảy ngăn đã có quy tắc, năm ngăn còn lại có mảnh giấy ghi chương sẽ lấp đầy nó.](figs/05-vi.svg)
 
@@ -123,7 +123,7 @@ Buổi tối, ông xem lại các nhãn một lần nữa. Đội chèo, kẹo, 
 | Ba câu hỏi | Mũ, hộp mũ, và mỗi hộp mấy chiếc | Tìm đúng trường hợp trong mười hai trường hợp |
 | Đồ vật hay hộp | Mỗi chỗ trên cột nhận một lá cờ | Chọn giữa $6^3$ và $3^6$ |
 | Bỏ tên hộp | Hai hộp rỗng trông y như nhau | Chỉ chia cho $n!$ được khi các chồng bằng nhau |
-| Ngăn kéo còn để ngỏ | Năm mảnh giấy | Biết rõ điều mình chưa biết |
+| Ngăn kéo còn để ngỏ | Năm mảnh giấy | Đánh dấu điều còn phải tìm |
 
 ## Thử nghĩ xem
 

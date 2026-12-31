@@ -14,10 +14,10 @@ The mayor was going on a journey. "I have three hats and two hatboxes," he wrote
 ::: {.verse}
 **Three Hats**
 
-| Three hats for two boxes: the answer is eight.
-| The second says four, and she counted them straight.
-| The third one says four, and the last one says two,
-| And each of the numbers they send him is true.
+| Three hats for two boxes. The first man counts eight:
+| He names every hat, and he names every crate.
+| If one kind of name goes, then four ways will do,
+| And if both of them go, there are no more than two.
 :::
 
 ## Four people who are right
@@ -55,13 +55,13 @@ The middle column looks better with two hats and three boxes. If the hats are di
 
 ## What is a hat, and what is a box?
 
-Now Fendrisk took the questions of the last days, one after the other, and looked for the drawer. For this one has to know what plays the part of the hats and what plays the part of the boxes. Let there be $k$ things and $n$ boxes. The first question was how many signals with three flags there are, if each of the six kinds may be used again.
+Now Fendrisk took the questions of the last days, one after the other, and looked for the drawer. For this one has to know what plays the part of the hats and what plays the part of the boxes. Let there be $k$ things and $n$ boxes. On the first day Oliver had let each of the six kinds of flags be used again and again, and had asked for the signals with three flags.
 
-A flag goes to a place, thought Oliver, so the flags are the things and the places are the boxes. That gives $3^6=729$. This is a correct count of something else: in it each of the six flags gets a place, and several can hang at the same place. But a signal with three flags does not hang up all six kinds. The right way is the other one. Each of the three places on the mast gets exactly one flag, and a flag may be used at several places. So the places are the things, and the flags are the boxes, and there are $6^3=216$ signals.
+A flag goes to a place, thought Oliver, so the flags are the things and the places are the boxes. That gives $3^6=729$. But then all six flags must go up the mast, and some of them share a place, while a signal has only three flags. The right way is the other one. Each of the three places on the mast gets exactly one flag, and a flag may be used at several places. So the places are the things, and the flags are the boxes, and there are $6^3=216$ signals.
 
 ![Figure 3. On the left each place chooses a flag, and this is a signal. On the right each flag chooses a place, and this is something else.](figs/03-en.svg)
 
-There is a test for it: **each thing goes into exactly one box**, while a box can stay empty or hold several things. With this test Oliver filled one drawer after the other.
+There is a test for it: **each thing goes into exactly one box**, while a box can stay empty or hold several things. For the crew the four seats in the boat are the things. Each seat gets exactly one person, and a person gets at most one seat. The seats are alike, because in a crew nobody asks who sits where. With this test Oliver filled one drawer after the other.
 
 | The question | Things | Boxes | In each box | Number |
 |---|---|---|---|---|
@@ -77,17 +77,17 @@ That makes seven drawers. The word BANANA and the ring of lamps found no drawer,
 
 ## Five slips of paper
 
-Five drawers were left. For small numbers one can fill them by drawing everything, as we did with the three hats. But this chapter has no formula for them, and it is better to say so than to put something in. Fendrisk put a slip of paper into each.
+Five drawers were left. For small numbers one can fill them by drawing everything, as we did with the three hats. But this chapter has no formula for them, so Fendrisk put a slip of paper into each.
 
-One thing can be seen already. If the hats are different and no box is empty, there are 6 ways with names and 3 without. The division rule is at work here: the names "left" and "right" can be put on two full boxes in $2!=2$ ways, and these two ways are different, because different hats lie in the boxes. In the same way $n$ boxes give piles of $n!$. Whoever fills one of these two drawers has therefore filled the other as well. Chapter 5 will do it.
+One thing can be seen already. If the hats are different and no box is empty, there are 6 ways with names and 3 without. The division rule is at work here: the names "left" and "right" can be put on two full boxes in $2!=2$ ways, and these two ways are different, because different hats lie in the boxes. In the same way $n$ boxes give piles of $n!$. Whoever fills one of these two drawers has therefore filled the other as well. Chapter 5 will fill the one with names, and Chapter 8 will take the names away.
 
-It would be nice if all names could be got rid of like this. Let us try two different hats in three boxes, with any number in a box. With names there are $3\cdot3=9$ ways. The three names can be given in $3!=6$ ways, and $\frac96$ is no number of ways at all.
+It would be nice if a division always took the names away. Let us try two different hats in three boxes, with any number in a box. With names there are $3\cdot3=9$ ways. The three names can be given in $3!=6$ ways, and $\frac96$ is no number of ways at all.
 
 ![Figure 4. Two different hats in three boxes with names. The ways that differ only in the names lie in one pile.](figs/04-en.svg)
 
-The piles are not equal. If the two hats are apart, the three boxes are all different, one with the first hat, one with the second, one empty, and there are 6 ways. If the hats are together, two boxes are empty and look the same, and there are only 3. So there are two piles, and without names there are 2 ways. Like hats make trouble in the same way, for two boxes with one hat each cannot be told apart.
+The piles are not equal. If the two hats are apart, the three boxes are all different, one with the first hat, one with the second, one empty, and there are 6 ways. If the hats are together, two boxes are empty and look the same, and there are only 3. So there are two piles, and without names there are 2 ways. Like hats make trouble in the same way. If two like hats lie apart in three boxes, one only sees which box is empty, and that gives 3 ways with names, not 6.
 
-The four drawers for boxes without names, with any number or with at least one, belong to Chapter 8. There is a link between them too. If any number is allowed, then one box is used, or two, or up to $n$, and the used ones have at least one thing each. So one only has to add. For the three different hats in two boxes this is $1+3=4$, which was Oliver's answer.
+The other three drawers belong to Chapter 8 as well. So all four that are still open for boxes without names wait there, two for any number and two for at least one. There is a link between them too. If any number is allowed, then one box is used, or two, or up to $n$, and the used ones have at least one thing each. So one only has to add. For the three different hats in two boxes this is $1+3=4$, which was Oliver's answer.
 
 ![Figure 5. The cabinet with its twelve labels. Seven drawers have a rule, and in five there is a slip with the chapter that will fill it.](figs/05-en.svg)
 
@@ -123,7 +123,7 @@ In the evening he looked at his labels once more. The crews, the sweets, and the
 | Three questions | Hats, hatboxes, and how many in a box | To find the right one of twelve cases |
 | Thing or box | Each place on the mast gets one flag | To decide between $6^3$ and $3^6$ |
 | To take away the names | Two empty boxes look the same | Dividing by $n!$ works only if all piles are equal |
-| An open drawer | Five slips of paper | To know what one does not know yet |
+| An open drawer | Five slips of paper | To mark what is still to be found |
 
 ## Think about it
 
@@ -137,6 +137,6 @@ In the evening he looked at his labels once more. The crews, the sweets, and the
 
 ## History notes
 
-**The twelvefold way.** In the 1960s the mathematician Gian-Carlo Rota put the counting problems of this kind, with their answers, into one table with four rows and three columns. Joel Spencer proposed a name for it, "The Twelvefold Way". He had taken the idea from the Eightfold Way of Buddhism. Rota's student Richard Stanley made the table well known. Later others found that more drawers were needed. Kenneth Bogart added two rows, and two columns came from Chapel Hill, so that in 2007 Robert Proctor could show a table with six rows and five columns. That makes thirty cases.
+**The twelvefold way.** In the 1960s the mathematician Gian-Carlo Rota put the counting problems of this kind, with their answers, into one table with four rows and three columns. Joel Spencer proposed a name for it, "The Twelvefold Way", after the Eightfold Way of Buddhism. Rota's student Richard Stanley made the table well known. Later others found that more drawers were needed. Kenneth Bogart added two rows, and two columns came from Chapel Hill, so that in 2007 Robert Proctor could show a table with six rows and five columns. That makes thirty cases.
 
 *Source: Robert A. Proctor, Let's Expand Rota's Twelvefold Way for Counting Partitions!, 2007, arXiv math/0606404.*

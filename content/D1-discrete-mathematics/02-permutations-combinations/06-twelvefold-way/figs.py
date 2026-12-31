@@ -26,7 +26,7 @@ TEXT = {
         rows=[('khác nhau', 'có tên'), ('giống nhau', 'có tên'), ('khác nhau', 'không tên'), ('giống nhau', 'không tên')],
         rules=['bao nhiêu cũng được', 'nhiều nhất một', 'ít nhất một'], chapter='Chương', one=['1, hoặc 0', 'nếu quá nhiều đồ vật'], heads=['chỗ chọn cờ', 'cờ chọn chỗ'], place='chỗ',
         piles=['hai mũ ở chung: 3', 'hai mũ nằm riêng: 6'],
-        road=[('Một câu hỏi', 'đáp số 8, 4, 4, 2'), ('Ba câu hỏi', '2 · 2 · 3 = 12 trường hợp'), ('Đồ vật hay hộp', '6 · 6 · 6 = 216'), ('Bảy ngăn kéo', 'quy tắc của chương này'), ('Bỏ tên hộp', '9 cách, 2 chồng lệch'), ('Năm mảnh giấy', 'Chương 5 và 8')],
+        road=[('Một câu hỏi', 'đáp số 8, 4, 4, 2'), ('Ba câu hỏi', '2 · 2 · 3 = 12 trường hợp'), ('Đồ vật hay hộp', '6 · 6 · 6 = 216'), ('Bảy ngăn kéo', 'quy tắc của chương này'), ('Bỏ tên hộp', '9 cách, chồng 3 và chồng 6'), ('Năm mảnh giấy', 'Chương 5 và 8')],
         titles=['Bốn khung với các cách xếp ba mũ vào hai hộp: tám cách của ông Fendrisk, bốn của Alice, bốn của Oliver, hai của giáo sư Abel',
                 'Bốn khung với các cách xếp hai mũ vào ba hộp, mỗi hộp nhiều nhất một chiếc: sáu, ba, một và một',
                 'Bên trái, mỗi chỗ trong ba chỗ có mũi tên đến một trong sáu lá cờ. Bên phải, mỗi lá trong sáu lá cờ có mũi tên đến một trong ba chỗ',
