@@ -24,7 +24,7 @@ A form needs weights, and weights need a reason. Alice wrote it down first: *a g
 | at throw 3 | TTH | 1 | 1/8 |
 | not yet | TTT | 1 | 1/8 |
 
-With each further throw the last row is cut in two, and one half of it becomes a new line of the form. So the line $n$ has the weight $\tfrac1{2^n}$. Whoever wants to know this for the line $41$ halves one more time than for the line $40$, and there is no need to fetch any paper.
+With each further throw the part *not yet* is cut in two, and one half of it becomes a new line of the form. So the line $n$ has the weight $\tfrac1{2^n}$. Whoever wants to know this for the line $41$ halves one more time than for the line $40$, and there is no need to fetch any paper.
 
 Oliver was worried all the same. Endlessly many lines, and on each line a weight that is more than $0$. Must they not weigh endlessly much together?
 
@@ -46,9 +46,9 @@ The officer liked to bet, as we know, and there were still saucers to wash. If t
 
 ![Figure 2. The odd lines are blue, the even lines are orange.](figs/02-en.svg)
 
-Alice looked at the strip and coloured it. Beside each blue piece lies an orange one that is half as long. So all the orange together is half as long as all the blue together, and blue and orange fill the strip. This leaves $\tfrac13$ for the even throws and $\tfrac23$ for the odd ones. Oliver put the towel back on its hook.
+Alice looked at the strip and coloured it. Beside each blue piece lies an orange one that is half as long. So it looks as if the orange together is half as long as the blue together. Blue and orange fill the strip, and this would leave $\tfrac13$ for the even throws and $\tfrac23$ for the odd ones. For the moment this was only a guess from a picture, because she had put endlessly many pieces together without asking if one may. Oliver put the towel back on its hook all the same.
 
-Then she tried to do it in another way, by adding the orange pieces one after another.
+Then she added the orange pieces one after another.
 
 | Even throws up to | Sum of the weights | Below 1/3 by |
 |---|---:|---:|
@@ -57,17 +57,17 @@ Then she tried to do it in another way, by adding the orange pieces one after an
 | 6 | 21/64 | 1/192 |
 | 8 | 85/256 | 1/768 |
 
-It fits. But here she stopped, with her pencil in the air. In the customs house she had learned that the chances of disjoint events may be added. She had learned it for *two* events. With three it goes too, because one can take the first two together and then add the third. With four, with a thousand, with any number at which one can arrive, it goes in the same way.
+The numbers come as near to $\tfrac13$ as one likes. But here she stopped, with her pencil in the air. In the customs house she had learned that the chances of disjoint events may be added. She had learned it for *two* events. With three it goes too, because one can take the first two together and then add the third. With four, with a thousand, with any number at which one can arrive, it goes in the same way.
 
-The event "an even throw" is made of endlessly many pieces. Whoever adds them two by two is never finished, and nobody can promise from the rule for two what holds when there is no last piece. The strip of paper made her sure. The old rule did not.
+The event "an even throw" is made of endlessly many pieces. Whoever adds them two by two is never finished, and nobody can promise from the rule for two what holds when there is no last piece. So the old rule does not make her guess certain.
 
-So a new rule had to be written down: if events are disjoint and stand in an endless list, the chance that one of them happens is the endless sum of their chances. Alice wrote it on the back of the form. She put a question mark beside it, because a rule that one needs is not yet a rule that one may have.
+A new rule had to be written down: if events are disjoint and stand in an endless list, the chance that one of them happens is the endless sum of their chances. Alice wrote it on the back of the form. She put a question mark beside it, because she needed this rule and did not know yet if she was allowed to use it.
 
 ## The book of all evenings
 
-At this point the door opened, and a tall man came in with a sad face and a very thick book. It was Bodmur, keeper of the hotel, who has more rooms than anyone. He had come to see what had become of his guests. When he had heard about the coin he was pleased, as far as this could be seen.
+At this point the door opened, and a tall man came in with a sad face and a very thick book. It was Bodmur, keeper of the hotel, which has endlessly many rooms, numbered $1$, $2$, $3$ and so on. He had come to see what had become of his guests. When he had heard about the coin he was pleased, as far as this could be seen.
 
-For Bodmur had thought about his porter for years. Suppose the man does not stop at the first head. Suppose he throws on and on, an evening without an end. Then the whole evening is one outcome: an endless row of heads and tails. Bodmur wanted to have all possible evenings in one book, one on each line, and the book had endlessly many lines. He had made room for everything.
+For Bodmur had thought about his porter for years. Suppose the man does not stop at the first head. Suppose he throws on and on, an evening without an end. Then the whole evening is one outcome: an endless row of heads and tails. Bodmur wanted to have all possible evenings in one book, one on each line, and the book had endlessly many lines.
 
 Alice asked to see the first six lines.
 
@@ -79,41 +79,41 @@ Is this evening in the book? It is not on line $1$, for it differs from line $1$
 
 Bodmur nodded slowly and wrote the missing evening at the top of the first page. Everything else moved down by one line. Then he looked at Alice, and Alice looked at the slanted line of the new book.
 
-This did not depend on the order of Bodmur, or on his care. Whatever endless list anybody makes, there is an evening that is not on it. So there are two kinds of endless. The lines of the porter can be counted off, first, second, third, and each has its turn. The evenings cannot.
+This did not depend on the order of Bodmur, or on his care. Whatever endless list anybody makes, there is an evening that is not on it. So there are at least two kinds of endless. The lines of the porter can be counted off, first, second, third, and each has its turn. The evenings cannot.
 
 ## What a single evening weighs
 
-Then the weights cannot be written beside the lines. But one can still ask what one evening weighs, for example the one that Alice had found.
+If no list holds all the evenings, one cannot write a weight beside each of them. But one can still ask what one evening weighs, for example the one that Alice had found.
 
-In ten throws there are $2^{10}=1024$ rows, all equally heavy. Her evening begins with one of them, so it weighs at most $\tfrac1{1024}$. In twenty throws it weighs at most a millionth. And so it goes on, as with the line *never*. Its chance is $0$. The same holds for each evening that anybody can name.
+In ten throws there are $2^{10}=1024$ rows, all equally heavy. Her evening begins with one of them, so it weighs at most $\tfrac1{1024}$. In twenty throws it weighs at most a millionth. And so it goes on, as with the line *never*. Its chance is $0$. The same holds for every other evening.
 
-![Figure 4. All evenings with the same beginning as Alice's. Each further throw keeps one half of them, and her evening lies in all the boxes.](figs/04-en.svg)
+![Figure 4. All evenings with the same beginning as Alice's. Each further throw keeps one half of them, and her evening lies in all the blue boxes. In each box the left half belongs to a head and the right half to a tail.](figs/04-en.svg)
 
 Oliver protested. Some evening will come! And then a thing has happened that had the chance $0$.
 
-Yes, and nothing is wrong with that. In the drawer of the officer lies the impossible event, the one without any outcome. It has the chance $0$ as well. An evening, however, is one outcome, and it can come. **Chance $0$ and impossible are two different things.** The impossible always has the chance $0$. What has the chance $0$ may still happen, when there are so many outcomes that the weight $1$ leaves nothing for a single one.
+Yes, and nothing is wrong with that. **Chance $0$ and impossible are two different things.** An impossible event has no outcome at all, so it cannot come, and its chance is $0$. But an event with the chance $0$ may have an outcome. Each single evening is one. The line *never* is another: a coin may show tails and nothing but tails, this row is as possible as any other, and it weighs $0$ too. Chance $0$ says only this much: the event weighs less than every scrap of the strip that one can cut.
 
 ::: {.verse}
 **The Evening That Came**
 
 | Each evening weighs precisely nought,
-|     The next one and the last.
-| And yet, before the clock strikes one,
-|     An evening will have passed.
+|     Whichever one you name.
+| The scales stood still for all of them,
+|     And yet an evening came.
 |
-| It had no chance, it came along,
-|     It sat down on a chair.
-| "I know," it said, "I'm only one
-|     Of all the ones that were."
+| It hung its coat beside the door
+|     And sat down by the fire.
+| "My chance was nought," it said, "but then
+|     No other chance was higher."
 :::
 
 And where is the weight, if no evening has any? In the great sets. "The first throw is a head" holds for a whole half of all evenings, and it weighs $\tfrac12$, although each of its evenings weighs nothing.
 
-The officer had a picture for this, or rather a tray. It was square, one foot long and one foot wide, and in the middle stood a round plate with a radius of $0.3$ feet. A crumb of cake falls on the tray, on no place rather than another. How likely does it land on the plate? Nobody lists the points of a tray. One compares areas: the tray has the area $1$, the plate has $\pi\cdot0.3^2\approx0.283$, and that is the chance.
+The officer showed the same with his tea tray. It was square, one foot long and one foot wide, and in the middle stood a round plate with a radius of $0.3$ feet. A crumb of cake falls on the tray, and no place is more likely than another. How likely does it land on the plate? One compares areas: the tray has the area $1$, the plate has $\pi\cdot0.3^2\approx0.283$, and that is the chance.
 
-![Figure 5. A computer let 400 crumbs fall (random numbers with seed 7). On the plate lie 105. By the area one expects about 113.](figs/05-en.svg)
+![Figure 5. A computer let 400 crumbs fall. Its random numbers start from the number 7, so anybody can make the same ones again. On the plate lie 105. By the area one expects about 113.](figs/05-en.svg)
 
-And the exact point under a crumb? Around it one can draw a small square, then a smaller one. Its chance is less than the area of each of them, so it is $0$. The crumb lies there all the same.
+And the exact point under a crumb? Around it one can draw a small square, then a smaller one. The chance of the point is at most the area of each of them, so it is $0$.
 
 ## The road so far
 
@@ -150,7 +150,7 @@ How to read the signs: $\{n\}$ is the set whose only member is $n$. The sign $\i
 | An endless list with the sum 1 | A strip that gets full and never runs over | Give weights without a last line |
 | The rule for endless lists | Orange pieces that nobody can add to the end | Ask "at an even throw" and get an answer |
 | Not countable | The evening on the slanted line, turned over | Know when a list cannot work |
-| Chance 0 | The evening that sat down on a chair | Do not mix it up with the impossible |
+| Chance 0 | The evening that sat down by the fire | Do not mix it up with the impossible |
 | Weight of a set | Crumbs on a plate | Give chances where single points have none |
 
 ## Think about it

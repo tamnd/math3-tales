@@ -18,7 +18,7 @@ TEXT = {
         after='sau dòng {}', rest='còn {}', line='dòng', odd='lẻ: 2/3', even='chẵn: 1/3', letters={'H': 'N', 'T': 'S'},
         throw='lần tung', eve='đêm {}', new='không ở dòng nào', share='phần của mọi đêm', begin='mọi đêm bắt đầu bằng',
         plate='trên đĩa: {}', beside='ngoài đĩa: {}', area='diện tích đĩa: khoảng 0,283', all_='mọi đêm',
-        road=[('Các dòng', '1, 2, 3, ...'), ('Tổng vô hạn', 'dải giấy đầy dần'), ('Quy tắc mới', 'cho danh sách vô hạn'), ('Các đêm', 'không lập nổi danh sách'), ('Một đêm', 'xác suất 0 mà vẫn đến'), ('Tập hợp', 'nơi có các xác suất')],
+        road=[('Các dòng', '1, 2, 3, ...'), ('Tổng vô hạn', 'dải giấy đầy dần'), ('Quy tắc mới', 'cho danh sách vô hạn'), ('Các đêm', 'không lập nổi danh sách'), ('Một đêm', 'xác suất 0 mà vẫn đến'), ('Các tập hợp', 'mang xác suất')],
         titles=['Dải giấy dài 1 sau các dòng 1, 2, 3 và 4. Phần còn lại là một phần hai, một phần tư, một phần tám, một phần mười sáu',
                 'Cả dải giấy với dòng lẻ màu xanh, dòng chẵn màu cam, bên dưới là từng cặp mảnh, mảnh cam dài bằng nửa mảnh xanh',
                 'Sáu dãy mặt ngửa và mặt sấp, đường chéo được đánh dấu. Bên dưới là dãy các chữ đã lật ngược',
