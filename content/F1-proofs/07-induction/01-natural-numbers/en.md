@@ -131,7 +131,7 @@ It is not true of every collection of numbers. Suppose that a second staircase h
 
 ## The road so far
 
-![Figure 7. What lies on what. The light needs two things from us, and one from the numbers.](figs/07-en.svg)
+![Figure 7. What rests on what. The light needs two things from us, and one from the numbers.](figs/07-en.svg)
 
 The word "all" had frightened the keeper for thirty years. Now he knew how to keep his promise, with one match and one good drawing.
 

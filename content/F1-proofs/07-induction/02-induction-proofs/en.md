@@ -119,7 +119,7 @@ Alice had promised it for *every* place. So she could use it for a missing squar
 
 ## The road so far
 
-![Figure 8. What lies on what. Two of the ideas of this tale are about the step, and one is about the claim.](figs/08-en.svg)
+![Figure 8. What rests on what. Two of the ideas of this tale are about the step, and one is about the claim.](figs/08-en.svg)
 
 ::: {.verse}
 **Any Square**
