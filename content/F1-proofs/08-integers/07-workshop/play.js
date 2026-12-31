@@ -8,7 +8,12 @@ Tales.start('two-jugs', (box, lang) => {
   const line = (x1, y1, x2, y2, c, w) => el('line', { x1, y1, x2, y2, stroke: c, 'stroke-width': w, 'stroke-linecap': 'round' });
   const text = (x, y, s, size = 18, c = INK, a = 'middle') => el('text', { x, y, fill: c, 'font-size': size, 'text-anchor': a }, s);
   const X = n => 32 + n * 9.6, FLOOR = 262;
-  const jug = (x, n) => { const h = 40 + n * 7, w = 70; return [el('path', { d: `M${x - w / 2} ${FLOOR - h}V${FLOOR}H${x + w / 2}V${FLOOR - h}`, fill: 'none', stroke: INK, 'stroke-width': 3 }), el('path', { d: `M${x + w / 2} ${FLOOR - h + 10}q20 2 19 20t-19 20`, fill: 'none', stroke: INK, 'stroke-width': 4 }), text(x, FLOOR - 18, String(n), 26)]; };
+  const jug = (x, n) => {   // the same shape as in 8.5: belly, neck, lip and handle
+    const h = 40 + n * 7, w = 70, at = (u, v) => `${x + (u - .5) * w} ${FLOOR - v * h}`;
+    const handle = `M${at(.8, .92)}C${at(1.3, 1)} ${at(1.35, .5)} ${at(.95, .36)}`;
+    const body = `M${at(.2, 0)}C${at(-.12, .2)} ${at(-.08, .6)} ${at(.26, .74)}L${at(.24, .92)}L${at(.06, 1.04)}L${at(.8, 1.04)}L${at(.76, .74)}C${at(1.08, .6)} ${at(1.12, .2)} ${at(.8, 0)}Z`;
+    return [el('path', { d: handle, fill: 'none', stroke: INK, 'stroke-width': 5 }), el('path', { d: body, fill: '#e9dcc6', stroke: INK, 'stroke-width': 3 }), text(x, FLOOR - h * .3 + 8, String(n), 26)];
+  };
   function reset(p = pair) { pair = p; litres = 0; steps = 0; seen = new Set([0]); note = ''; draw(); }
   function move(change) {
     const next = litres + change;

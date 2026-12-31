@@ -17,17 +17,22 @@ TEXT = {
         titles=['Ba cặp bình, 4 và 7, 6 và 10, 9 và 14 lít, cùng một cái chậu cạn với câu hỏi: 1 lít?',
                 'Tờ giấy 27 nhân 21. Hình vuông cạnh 21 đã được vạch, bên cạnh là dải giấy 6 nhân 21 có dấu hỏi',
                 'Tờ giấy 27 nhân 21 cắt thành một hình vuông cạnh 21, ba hình cạnh 6 và hai hình cạnh 3',
-                'Năm cái cốc tính là 16, 8, 4, 2 và 1. Với số 11, các cốc 8, 2 và 1 đứng. Với số 12, các cốc 8 và 4 đứng. Ba cốc đã bị lật',
+                'Năm cái cốc tính là 16, 8, 4, 2 và 1. Với số 11, các cốc 8, 2 và 1 ngửa. Với số 12, các cốc 8 và 4 ngửa. Ba cốc đã bị lật',
                 'Các thước số 2 đến số 13. Các thước 4, 6, 8, 9, 10 và 12 được cưa thành khúc bằng nhau. Các thước 2, 3, 5, 7, 11 và 13 còn nguyên']),
 }
 
 
 def jug(s, x, y, litres):
-    """An empty jug without marks that stands with its middle at x. Its height grows with its litres."""
-    w, h = 42, 30 + litres * 6
-    s.path(f'M{x - w / 2} {y - h}L{x - w / 2} {y}H{x + w / 2}V{y - h}', stroke=INK, width=2.5)
-    s.path(f'M{x + w / 2} {y - h + 8}q15 2 14 16t-14 16', stroke=INK, width=3.5)
-    s.text(x, y - 12, litres, bold=True, size=20)
+    """An empty jug without marks that stands with its middle at x, in the shape of 8.5. Its height grows with its litres."""
+    w, h = 44, 34 + litres * 5.5
+
+    def at(u, v):
+        return f'{x - w / 2 + u * w:.1f} {y - v * h:.1f}'
+
+    s.path(f'M{at(.8, .92)}C{at(1.3, 1)} {at(1.35, .5)} {at(.95, .36)}', stroke=INK, width=4)
+    s.path(f'M{at(.2, 0)}C{at(-.12, .2)} {at(-.08, .6)} {at(.26, .74)}L{at(.24, .92)}L{at(.06, 1.04)}L{at(.8, 1.04)}L{at(.76, .74)}'
+           f'C{at(1.08, .6)} {at(1.12, .2)} {at(.8, 0)}Z', '#e9dcc6', INK, 2.2)
+    s.text(x, y - h * .3 + 5, litres, bold=True, size=20)
 
 
 def pairs(t, num):
