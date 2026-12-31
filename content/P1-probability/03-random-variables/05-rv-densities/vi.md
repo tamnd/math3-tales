@@ -1,252 +1,174 @@
 ---
-title: Không phải xác suất mà là độ dày
+title: Không phải cơ may mà là độ dày
+form: 2
+quote: Về con số một rưỡi, chúng tôi đã nhận được một lá đơn rưỡi. Nửa lá sau là để phàn nàn về con dấu.
+by: Văn phòng cảng
 ---
 
-::: sofar
-**Chuyện đã qua.** Để chờ con tàu hôm Chủ nhật, người lái đò đã có một sợi dây cho biết *muộn bao nhiêu* và một cái cầu thang cho biết *bao nhiêu người*. Bà cảng trưởng đã lấy thước đồng đo một bậc cầu thang và thấy nó sạch sẽ. Bây giờ ban quản lý cảng cũng muốn Oliver và Alice cho một con số. Hôm nay thuyền thư phải đến lúc bốn giờ mười. Xác suất để nó đến đúng bốn giờ mười là bao nhiêu? Con số ấy phải treo ở cổng lúc tám giờ sáng. Hôm nay là thứ Sáu.
+Oliver thay cổ áo sạch để ngồi viết đơn khiếu nại. Trong chòi có treo một tờ giấy, trên đó Alice đã tính giờ vào bến của tàu thư, và bên cạnh chỗ 4 giờ 10 ghi con số 1,5. Xác suất một rưỡi, Oliver viết, là trái mọi phép tắc. Xác suất lớn nhất cũng chỉ bằng 1. Cậu yêu cầu viên quản lý cảng cho gỡ tờ giấy xuống, hoặc phải giải thích.
+
+Lá đơn đi theo chuyến đò kế tiếp. Trong lúc chờ trả lời, mọi người có thời gian ngồi xem kĩ tờ giấy.
+
+## Bốn đống trong sổ của cảng
+
+Tàu thư phải vào bến lúc 4 giờ 10. Tàu thường sớm một chút hoặc muộn một chút, nhưng không bao giờ lệch quá nửa giờ. Về 320 chuyến tàu thư, sổ của cảng ghi:
+
+| Giờ vào bến | từ 3.40 | từ 3.55 | từ 4.10 | từ 4.25 |
+|---|---:|---:|---:|---:|
+| Số tàu trong mười lăm phút ấy | 50 | 110 | 110 | 50 |
+| Phần trong tất cả các tàu | 5/32 | 11/32 | 11/32 | 5/32 |
+
+Trông không giống chuyến đò trưa ở truyện 3.4. Ở đó xác suất đứng thành cột tại 0, 1, 2 và 3. Ở đây không thời điểm nào có cột. Nếu nhìn đồng hồ đủ kĩ thì trong cả cuốn sổ không có hai chuyến tàu nào vào đúng cùng một lúc. Đồng hồ càng tinh thì các đống càng vỡ ra thành những đống nhỏ hơn, rồi nhỏ hơn nữa.
+
+Vì thế Alice không hỏi có bao nhiêu xác suất nằm *tại* một thời điểm. Cô hỏi xác suất được *trải ra* thế nào.
+
+## Phết mứt lên ổ bánh dài một giờ
+
+Hãy hình dung một ổ bánh mì bắt đầu từ 3 giờ 40 và kết thúc lúc 4 giờ 40. Toàn bộ xác suất, tức là 1, là một hũ mứt. Phải phết hết hũ mứt ấy lên bánh. Không cần phết đều tay. Quanh 4 giờ 10 thì phết dày, càng ra hai đầu càng mỏng, sao cho khớp với cuốn sổ.
+
+Gọi $x$ là độ trễ tính bằng giờ: $x=0$ là 4 giờ 10, hai đầu bánh là $-\tfrac12$ và $\tfrac12$. Hình đơn giản nhất cao nhất ở giữa và hạ xuống 0 ở hai đầu là $c\left(\tfrac14-x^2\right)$, với một số $c$ nào đó. Mứt có đúng hình này hay không thì đó là một giả thiết, và Alice chọn vì hình ấy đơn giản.
+
+Nhưng $c$ thì không được chọn tùy ý, vì phải dùng vừa hết hũ mứt. Diện tích dưới một đường cong là thứ ta nhận được từ nhiều tấm ván hẹp dựng sát nhau, khi các tấm ván hẹp dần mãi. Đó là tích phân của tập N1. Với $\tfrac14-x^2$, từ đầu này đến đầu kia, tích phân cho $\tfrac14-\tfrac1{12}=\tfrac16$. Vậy $c$ phải bằng 6, và độ dày là
+
+$$f(x)=6\left(\tfrac14-x^2\right)=\tfrac32-6x^2$$
+
+![Hình 1. Mứt trên ổ bánh. Bốn hình chữ nhật là cuốn sổ của cảng, diện tích mỗi hình bằng phần của nó. Đường cong là mô hình của Alice. Cả hai đều có diện tích 1.](figs/01-vi.svg)
+
+Giữa hai thời điểm có bao nhiêu mứt? Đó chính là xác suất để tàu vào bến trong quãng ấy. Theo quy tắc của N1, diện tích từ 0 đến $x$ là $\tfrac32x-2x^3$. Với mười lăm phút ngay sau 4 giờ 10, tức là $x=\tfrac14$, ta được $\tfrac38-\tfrac1{32}=\tfrac{11}{32}$, khoảng 0,34. Trong sổ có 110 chuyến trên 320, cũng là $\tfrac{11}{32}$.
+
+Một hàm như $f$ gọi là **hàm mật độ**. Hàm này không bao giờ âm, và toàn bộ diện tích phía dưới bằng 1. **Xác suất của một khoảng là diện tích nằm trên khoảng ấy.**
+
+![Hình 2. Xác suất từ 4 giờ 10 đến 4 giờ 25 là phần diện tích đậm. Một thời điểm đơn lẻ là một vạch không có bề rộng, dưới vạch ấy không có diện tích nào.](figs/02-vi.svg)
+
+Còn riêng thời điểm 4 giờ 10? Đó là một mẩu vụn không có bề rộng. Mứt ở đó cao thật, nhưng bề rộng đã bằng 0 thì chẳng có chút mứt nào nằm lên được. Xác suất của thời điểm ấy bằng 0. Vì vậy tính cả hai đầu của một khoảng hay không thì kết quả vẫn thế.
+
+::: {.verse}
+**Một hũ mứt**
+
+| Hũ mứt phết một giờ,
+| Đầu mỏng, giữa thì cao.
+| Dày mỏng gì cộng lại
+| Vẫn một hũ, không hao.
+|
+| Cắt một lát, có mứt,
+| Cắt mỏng, mứt vơi dần.
+| Lát không có bề rộng
+| Thì chẳng được chia phần.
+|
+| Nhìn mứt cao mấy đốt
+| Chưa biết được bao nhiêu.
+| Nhân thêm bề ngang lát
+| Mới hay ít hay nhiều.
 :::
 
-Tám giờ kém mười lăm, Oliver viết số không lên bảng.
+## Lúc 4 giờ 10 mứt dày bao nhiêu?
 
-"Cũng như cái ấm trong bếp thôi," cậu nói. "Một phút thì có một ít. Một giây thì có một tí. Nhưng *đúng* bốn giờ mười là một điểm, mà một điểm thì chẳng có gì. Bà ấy muốn biết đúng cái đó."
+Vậy con số 1,5 nghĩa là gì? Hãy lấy một khúc bánh có 4 giờ 10 nằm chính giữa, xem trên đó có bao nhiêu mứt, rồi chia cho chiều dài của khúc bánh tính bằng giờ. Sau đó lấy khúc ngắn hơn.
 
-"Bà ấy sẽ bực đấy," Alice nói.
+| Chiều dài khúc bánh | Xác suất của khúc | Xác suất tính cho một giờ |
+|---:|---:|---:|
+| 60 phút | 1 | 1 |
+| 30 phút | 0,6875 | 1,375 |
+| 12 phút | 0,296 | 1,48 |
+| 6 phút | 0,1495 | 1,495 |
+| 2 phút | 0,04998 | 1,4994 |
 
-"Nhưng nó đúng mà."
+![Hình 3. Những khúc bánh quanh 4 giờ 10, càng lúc càng ngắn. Xác suất của khúc tiến về 0. Xác suất tính cho một giờ tiến tới 1,5.](figs/03-vi.svg)
 
-Tám giờ bà cảng trưởng đến, bước ngắn và đều. Bà đọc tấm bảng. Bà chẳng bực chút nào. Bà gật đầu, mở cái tủ cạnh cổng và lấy ra một tấm bảng khác. Tấm này cũ rồi, và trên đó cũng ghi số không.
+Cột giữa tiến về 0, đúng như phải thế. Cột bên phải tiến tới 1,5. Vậy 1,5 là một độ dày: **xác suất tính cho một giờ**. Giả sử suốt một giờ mứt đều dày như ở chỗ 4 giờ 10 thì phải cần một hũ rưỡi. Nhưng không đâu mứt dày như thế lâu đến vậy. Một người đạp xe có thể chạy 30 kilômét một giờ trong năm phút, và chẳng ai hỏi ông ta để 30 kilômét ấy ở đâu.
 
-"Cái này từ mùa xuân," bà nói. "Hồi ấy ban quản lý hỏi về năm giờ kém hai mươi." Bà treo nó cạnh tấm kia. "Năm giờ kém hai mươi thì thuyền thư chẳng bao giờ đến. Trên bến cũng chẳng bao giờ có ai. Còn bốn giờ mười thì cả thành phố đứng ở đấy." Bà nhìn từ tấm bảng này sang tấm bảng kia. "Hai số không này có phải là một không?"
+Quanh 4 giờ 10, độ dày giúp tính nhẩm rất tiện. Với một khúc ngắn, xác suất gần bằng độ dày nhân chiều dài. Hai phút là $\tfrac1{30}$ giờ, nên được $1{,}5\cdot\tfrac1{30}=0{,}05$, còn bảng ghi 0,04998. Với khúc dài thì không dùng được, vì dọc đường độ cao đã thay đổi.
 
-Oliver há miệng ra rồi lại ngậm vào.
+## Thư trả lời của viên quản lý cảng
 
-"Xin trả lời trước buổi trưa," bà cảng trưởng nói.
+Thư trả lời có đóng dấu. Ở cảng, thư viết, người ta xem đồng hồ theo phút. Đã có người kiểm tra lại con số, và tính cho mỗi phút thì được 0,025. Con số này không lớn hơn 1, nên không thấy lí do gì để khiếu nại. Bên dưới, bằng nét chữ thật nhỏ, ông viết thêm rằng tính cho mỗi ngày thì được 36, nhưng xin đừng đồn ra trong thị trấn.
 
-## Hai lần cùng một số không
+Ông chỉ đổi đơn vị. Một giờ có 60 phút, nên mỗi phút được một phần sáu mươi số mứt của một giờ: $1{,}5:60=0{,}025$. Một ngày có 24 giờ, và $1{,}5\cdot24=36$. Ổ bánh, mứt và mọi xác suất đều như nhau trong cả ba cách. Hai phút quanh 4 giờ 10 vẫn có xác suất $2\cdot0{,}025=0{,}05$.
 
-Trong văn phòng cảng có treo một đường cong. Đó là *muộn nhất là chừng này* của thuyền thư, vẽ bằng mực và bằng một cây thước rất tốt. Thuyền thư chèo bằng tay. Nó chui được dưới sợi xích, nên nó có thể đến sớm, nhưng không bao giờ sớm quá nửa giờ, và cũng không bao giờ muộn quá nửa giờ. Đường cong ấy không có bậc ở chỗ nào cả. Nó bắt đầu gần như nằm ngang, rồi dốc lên, rồi lại gần như nằm ngang, giống một cái cầu trượt cho những người cẩn thận.
+![Hình 4. Cùng một ổ bánh, vẽ ba lần. Số ghi trên trục đứng thay đổi theo đơn vị. Diện tích vẫn bằng 1.](figs/04-vi.svg)
 
-"Không có bậc, tức là không khoảnh khắc nào có cột," Oliver nói. "Cái bát nào cũng rỗng. Từng khoảnh khắc một. Thế mà thứ Sáu nào thuyền cũng đến."
+Xác suất không có đơn vị. Độ dày thì có, và nếu không nói đơn vị thì con số 1,5 chẳng cho biết điều gì.
 
-"Vậy thì không thể hỏi ở bốn giờ mười có bao nhiêu," Alice nói. "Ở đâu cũng là không. Trả lời thế thì chẳng ai dùng được."
+## Hai đường cong cho một con tàu
 
-"Nhưng ở bốn giờ mười rõ ràng *có* nhiều hơn ở năm giờ kém hai mươi. Ai chẳng biết. Cả thành phố đứng ở đấy cơ mà!"
+Ở truyện 3.3, mọi câu hỏi đều được hàm phân phối $F$ trả lời, đó là xác suất để *đến lúc ấy* tàu đã vào bến. Với tàu thư, $F(x)$ là tất cả số mứt nằm bên trái $x$. Đến 4 giờ 10 là nửa hũ, vì hai bên giống hệt nhau. Sau đó cộng thêm diện tích đã tính ở trên:
 
-"Nhiều hơn cái gì?"
+$$F(x)=\tfrac12+\tfrac32x-2x^3$$
 
-Cậu không biết. Hai anh em nhìn đường cong cho đến khi nó bắt đầu nhìn lại. Vừa lúc ấy ông đầu bếp thò đầu ra khỏi nhà ăn và hỏi hai đứa đã ăn sáng chưa.
+Đi thêm một quãng nhỏ, dài $h$ giờ, ta được thêm mứt của một lát mỏng, khoảng $f(x)\cdot h$. Vì thế chỗ nào mứt dày thì $F$ dốc, chỗ nào mứt mỏng thì $F$ hầu như không lên. Độ dày là độ dốc của $F$: $F'(x)=f(x)$, ở mọi chỗ mà $f$ không nhảy. Ở trường người ta gọi độ dốc ấy là đạo hàm.
 
-## Mỗi người một miếng
+![Hình 5. Phía trên là độ dày, phía dưới là số mứt đếm dồn từ bên trái. Chỗ nào mứt cao nhất thì đường phía dưới dốc nhất.](figs/05-vi.svg)
 
-Nhà ăn của cảng có một điều nội quy, treo phía trên quầy. *Mỗi người một miếng bơ.* Các miếng bơ đều như nhau. Bánh mì thì không. Ai đến sớm được lát cắt ở giữa ổ, dài bằng cánh tay. Ai đến muộn thì được cái đầu mẩu.
+Đi chiều nào cũng được. Từ độ dày, gom dần lại thì có $F$; từ $F$, lấy độ dốc thì có độ dày. Có lần cậu bé cọ ván cầu liếm mất mứt ở đúng chỗ 4 giờ 10, chỉ đúng cái vạch không có bề rộng ấy. Không diện tích nào thay đổi, và cũng không xác suất nào thay đổi. Vì vậy một biến ngẫu nhiên có thể có nhiều hàm mật độ: tại vài điểm đơn lẻ, hàm nhận giá trị nào cũng được.
 
-Bà Corlod đã đến sớm. Lát bánh của bà thò ra cả hai bên đĩa, và lớp bơ trên đó mỏng đến nỗi nhìn thấy cả lỗ trên bánh. Oliver được cái đầu mẩu, dài bằng nửa bàn tay. Cậu trét hết miếng bơ lên. Bơ nằm trên bánh như một tấm nệm.
+## Những ổ bánh khác
 
-"Cháu được nhiều hơn tôi," bà Corlod nói.
+Có vài ổ bánh ta sẽ còn gặp lại nhiều lần.
 
-"Một miếng ạ," Oliver nói, và lấy dao chỉ lên tờ nội quy.
+| Ổ bánh | Độ dày | Ở đâu |
+|---|---|---|
+| phân phối đều | $\dfrac1{b-a}$ | từ $a$ đến $b$, chỗ nào cũng như nhau |
+| hình của Alice | $\tfrac32-6x^2$ | từ $-\tfrac12$ đến $\tfrac12$ |
+| phân phối mũ | $\lambda e^{-\lambda x}$ | từ 0 trở đi, không có điểm cuối |
 
-Trước mặt Alice cũng có một lát, nhưng cô không ăn. Cô phết bơ vụng quá, ở giữa thì dày, còn hai đầu thì mỏng. Cô cầm dao dựng đứng rồi chọc xuống bánh, một lần ở giữa, một lần sát vỏ.
+Chẳng hạn tàu muối có thể vào bến lúc nào cũng được từ 3 giờ 10 đến 5 giờ 10, mọi thời điểm như nhau. Ổ bánh của tàu này dài hai giờ, nên chỗ nào mứt cũng dày $\tfrac12$ tính cho một giờ. Ổ bánh cuối cùng thì dài vô tận, vậy mà một hũ mứt vẫn đủ, vì mứt mỏng đi rất nhanh. Số $\lambda>0$ cho biết ở đầu bánh mứt dày bao nhiêu. Tính đến $x$ thì đã dùng $1-e^{-\lambda x}$ hũ mứt, và độ dốc của hàm này là $\lambda e^{-\lambda x}$. Ổ bánh ấy thuộc về chương 6.
 
-"Ở điểm này có bao nhiêu bơ?" cô hỏi.
+## Những gì không phết ra được
 
-"Không có," Oliver nói. "Nó là một điểm mà."
+Giờ quay lại tàu dầu đèn, nơi câu hỏi bắt đầu. Cứ bốn buổi chiều thì ba buổi tàu vào sau 4 giờ 10, và mọi thời điểm trong ba giờ kế tiếp đều như nhau. Vậy ba phần tư hũ mứt được phết đều ra ba giờ, mỗi giờ $\tfrac14$. Xác suất của các chuyến tàu muộn nằm ở đó, và vì thế không danh sách thời điểm nào bắt được chúng.
 
-"Còn ở điểm này?"
+Nhưng còn một buổi trong bốn buổi, tàu vào đúng 4 giờ 10. Ở đó một phần tư hũ mứt nằm trên một mẩu vụn không có bề rộng. Không độ dày nào làm được việc ấy, vì dù dày đến đâu thì một thời điểm đơn lẻ vẫn chỉ có xác suất 0. Vậy tàu dầu đèn không có hàm mật độ, và chuyến đò trưa với các cột của mình cũng không.
 
-"Cũng không. Alice, chuyện ấy mình nói rồi."
+![Hình 6. Tàu dầu đèn: một cục mứt bằng một phần tư hũ tại 4 giờ 10, phía sau là một lớp mỏng phết đều.](figs/06-vi.svg)
 
-"Nhưng ở đây thì *dày*," Alice nói, "còn ở kia thì mỏng."
+Nếu không có cục nào thì có phải lúc nào cũng có hàm mật độ không? Ai cũng muốn tin như vậy. Năm 1884, Georg Cantor mô tả một đường cong phá hỏng niềm tin ấy. Đường này đi từ 0 lên 1 mà không nhảy lần nào. Trên phần ba chính giữa, nó nằm ngang. Còn lại hai khúc, và trên phần ba chính giữa của mỗi khúc nó lại nằm ngang, cứ thế mãi không dừng. Các đoạn nằm ngang dài tổng cộng $\tfrac13+\tfrac29+\tfrac4{27}+\cdots$, và sau $n$ lượt chỉ còn $(\tfrac23)^n$ quãng đường. Vậy toàn bộ việc leo từ 0 lên 1 diễn ra trên một tập hợp có độ dài 0. Muốn có độ dày trên đó thì lại phải phết mứt lên một thứ không có bề rộng. Sách toán làm rõ điều này trong bài tập của mục 3.5, còn các chi tiết thì ta tạm tin.
 
-Chẳng ai nói gì. Ông đầu bếp ngước nhìn tờ nội quy, xem trong đó có viết gì về việc này không.
+![Hình 7. Đường cong của Cantor. Đường này không có bước nhảy và gần như chỗ nào cũng nằm ngang. Không có hàm mật độ nào ứng với nó.](figs/07-vi.svg)
 
-"Ở một điểm thì không có bơ," Alice nói, "nhưng có độ dày. Em cắt một mẩu quanh nó, muốn hẹp bao nhiêu cũng được, rồi xem trên đó có bao nhiêu bơ. Bơ thì càng lúc càng ít. Nhưng sau đó em chia cho bề rộng của mẩu bánh." Cô đặt dao xuống. "Bọn mình đâu có hỏi nhầm khoảnh khắc. Bọn mình hỏi nhầm thứ!"
+## Con đường đã đi
 
-Hai anh em cầm bánh theo, vì thời gian chẳng còn nhiều.
+![Hình 8. Từ các đống tới độ dày, rồi trở lại xác suất.](figs/08-vi.svg)
 
-![Hình 1. Mỗi người một miếng. Bánh càng ngắn thì bơ càng dày. Alice phết không đều, nên cô đo ở hai chỗ.](figs/5-butter.svg)
-
-Đường cong trong văn phòng biết hết mọi cửa sổ. Chỉ cần làm phép trừ. Hai anh em bắt đầu từ cửa sổ rộng nhất quanh bốn giờ mười, rồi thu hẹp dần, thu hẹp dần. Oliver đọc độ cao, còn Alice chia.
-
-Cả một giờ có xác suất một. Một chia cho một giờ là một. Nửa giờ quanh bốn giờ mười có mười một phần mười sáu, với nửa giờ thì thế là nhiều. Chia cho một nửa được 1,375.
-
-Bây giờ đến lượt bạn. Mười hai phút quanh bốn giờ mười, từ 4.04 đến 4.16, có xác suất 0,296. Mười hai phút là một phần năm giờ. Ở đó xác suất dày bao nhiêu, tính mỗi giờ?
-
-"Một phẩy bốn tám," Oliver nói. "Còn hai phút?" Hai phút thì gần như chẳng có gì, chưa đến năm phần trăm. Nhưng hai phút thì bản thân nó cũng gần như chẳng có gì. "Một phẩy bốn chín chín bốn."
-
-"Nó không về không," Alice nói. "Bơ thì về không. Còn độ dày thì về một rưỡi."
-
-Với năm giờ kém hai mươi hai anh em cũng làm y như vậy. Ở đó các con số nhỏ đi, rồi lại nhỏ đi nữa, và bên dưới chẳng có gì đỡ chúng lại. Độ dày bằng không.
-
-"Vậy hai số không ấy không phải là một," Oliver nói. Cậu lau sạch tấm bảng và viết lên đó một số *1½* thật to.
-
-## Nhiều hơn một
-
-Tấm bảng treo được bốn phút.
-
-"Xác suất để thuyền thư đến lúc bốn giờ mười," bà Corlod đọc to, "là một rưỡi." Bà cười đến nỗi phải vịn vào cổng. "Thế là nó chắc chắn đến, rồi sau đó một nửa của nó lại đến lần nữa! Nửa nào? Nửa có thư à?"
-
-Ông đưa thư cũng cười, nhưng cười khẽ, vì thư thì ông phải đi đưa. Bà cảng trưởng bước ra, gỡ tấm bảng khỏi đinh và kẹp vào nách.
-
-"Không có xác suất nào lớn hơn một," bà nói. "Bài đầu tiên ai cũng học thế." Rồi bà vào nhà và khép cửa, rất đều tay.
-
-Oliver đỏ đến tận mang tai. Cậu ngồi xuống cái cọc buộc thuyền và viết đơn khiếu nại. Đơn dài hai trang. Cậu viết rằng cậu không cẩu thả. Cậu viết rằng hai anh em đã cắt mười hai phút rồi hai phút, và Alice đã chia đúng. Cậu viết rằng cậu chứng minh được bằng bánh mì. Cuối cùng cậu viết: *Mà tại sao nó lại không được lớn hơn một?* Rồi cậu nhét đơn qua cửa sổ văn phòng cảng.
-
-Mãi đến hai giờ cửa sổ mới mở, và lá đơn quay về. Ở trang cuối có người viết câu trả lời, chữ rất nhỏ và thẳng đứng. Câu trả lời có hai chữ.
-
-*Mỗi gì?*
-
-"Bà ấy chẳng hiểu gì cả," Oliver nói.
-
-Alice đọc. Cô đọc tấm bảng từ mùa xuân, rồi đọc con số trong vở của mình. "Mỗi giờ," cô nói.
-
-"Mỗi giờ cái gì?"
-
-"Một rưỡi *mỗi giờ*. Bọn mình chia cho giờ mà." Cô đã đứng bật dậy. "Nếu bọn mình chia cho phút..."
-
-Oliver rút cây bút chì sau tai. Một giờ có sáu mươi phút. "0,025 mỗi phút," cậu nói. "Một phần bốn mươi. Còn mỗi ngày..." Cậu bật cười. "Ba mươi sáu mỗi ngày!"
-
-"Một rưỡi, một phần bốn mươi, và ba mươi sáu," Alice nói. "Mà vẫn là chỗ bơ ấy."
-
-"Nó không phải là xác suất. Xác suất thì không có *mỗi* gì cả. Phải nói cửa sổ rộng bao nhiêu thì nó mới thành xác suất. Một rưỡi mỗi giờ, nhân một phút, là hai phần trăm rưỡi. *Đấy* mới là xác suất, và nó nhỏ hơn một." Cậu nhìn lá đơn của mình. Cậu gập nó lại thật nhỏ. "Bà ấy hiểu rồi. *Anh* mới là người viết linh tinh. Anh quên hai chữ, rồi khiếu nại hai trang."
-
-Hai anh em treo ba tấm bảng cạnh nhau. *1½ mỗi giờ. 1/40 mỗi phút. 36 mỗi ngày.* Bà cảng trưởng cầm thước đi ra. Bà đọc cả ba tấm và tính nhẩm lại. Nhìn là biết, vì môi bà mấp máy.
-
-"Tôi lấy tấm ở giữa," bà nói. "Trông nó ngăn nắp hơn."
-
-![Hình 2. Ba tấm bảng, một ý nghĩa. Con số đổi theo chữ đứng sau nó.](figs/5-boards.svg)
-
-Bốn giờ mười cả thành phố đứng trên bến, và thuyền không đến. Nó đến lúc 4.23, thư từ ướt sũng.
-
-"Thế 4.23 có xác suất bao nhiêu?" bà Corlod hỏi. "Ý tôi là đúng 4.23."
-
-"Bằng không ạ," Oliver nói.
-
-"Thế mà nó vẫn xảy ra."
-
-"Khoảnh khắc nào cũng bằng không," Alice nói, "vậy mà thứ Sáu nào cũng có một khoảnh khắc xảy ra. Chỉ là không đặt mua trước được thôi ạ."
+Oliver đem bức thư có đóng dấu lồng vào khung. Và vì giờ đã biết cách làm việc với các văn phòng, cậu nhận luôn chuyện tàu muối, con tàu phải nộp phí cho cảng theo độ trễ. Phí bằng bình phương của độ trễ. Độ trễ nào cũng như nhau. Vậy thì phí nào cũng phải như nhau chứ?
 
 ## Bí mật toán học
 
-::: verse
-| Một miếng bơ, chẳng hai đâu,
-| bánh dài bánh ngắn trước sau một lần.
-| Điểm thì dính được mấy phân?
-| Có bề rộng mới có phần mà ăn.
+> Biến ngẫu nhiên $X$ có **hàm mật độ** $f$ nếu $f(x)\ge0$ với mọi $x$ và hàm phân phối của $X$ là
+>
+> $$F(x)=\int_{-\infty}^x f(t)\,dt\qquad\text{với mỗi }x.$$
+>
+> Khi đó:
+>
+> $$\begin{gathered}\int_{-\infty}^{\infty}f(t)\,dt=1,\\ \mathbb P(a<X\le b)=\int_a^b f(t)\,dt,\\ \mathbb P(X=x)=0,\\ F'(x)=f(x)\ \text{ tại nơi } f \text{ liên tục.}\end{gathered}$$
+>
+> Nếu $f$ liên tục tại $x$ và độ dài $h$ nhỏ thì xác suất $\mathbb P(x<X\le x+h)$ gần bằng $f(x)\cdot h$. Giá trị $f(x)$ không phải là xác suất. Đó là xác suất tính cho một đơn vị của $x$, và có thể lớn hơn 1.
 
-*Treo trong nhà ăn của cảng, ngay dưới điều nội quy về bơ. Ông đầu bếp bảo nó ở đấy từ xưa đến nay.*
+Cách đọc các kí hiệu: $\int_a^bf(t)\,dt$ là diện tích dưới đường cong $f$ từ $a$ đến $b$. Khi phía dưới ghi $-\infty$, ta bắt đầu từ chỗ càng lúc càng xa về bên trái, và diện tích tiến tới một số cố định, gần bao nhiêu cũng được. $F'(x)$ là độ dốc của $F$ tại $x$. "Liên tục" nghĩa là tại chỗ ấy đường cong $f$ không nhảy.
+
+## Sổ tay của Alice
+
+| Ý tưởng | Hình ảnh cần nhớ | Dùng để làm gì |
+|---|---|---|
+| Hàm mật độ | Mứt trên ổ bánh dài một giờ | Mô tả một con số có thể nằm bất kì đâu trong một khoảng |
+| Xác suất là diện tích | Khúc bánh từ 4 giờ 10 đến 4 giờ 25 | Tính xác suất của một khoảng |
+| Một thời điểm đơn lẻ | Mẩu vụn không có bề rộng | Thấy xác suất ở đó bằng 0 |
+| Độ dày | Những khúc bánh ngắn dần | Đọc $f(x)$ là xác suất tính cho một giờ |
+| Đơn vị | Bức thư có đóng dấu | Không sợ một con số lớn hơn 1 |
+| Độ dốc của $F$ | Hai đường cong của tàu thư | Đi từ đường này sang đường kia |
+| Không có mật độ | Cục mứt của tàu dầu đèn | Trước hết xem có giá trị nào đứng một mình mà vẫn có xác suất không |
+
+## Thử nghĩ xem
+
+1. Một con tàu có thể vào bến lúc nào cũng được trong hai mươi phút sau 12 giờ trưa, mọi thời điểm như nhau. Tính cho một giờ thì xác suất dày bao nhiêu? Tính cho một phút thì bao nhiêu?
+2. Một mũi phi tiêu cắm vào tấm bia tròn bán kính 1, những phần có diện tích bằng nhau thì có xác suất bằng nhau. Gọi $R$ là khoảng cách tới tâm. Hãy tìm $F(r)$ và hàm mật độ. Vì sao ở tâm mật độ bằng 0, trong khi cắm trúng tâm thì ai cũng thích?
+3. Cậu bé vẽ một hàm mật độ cao 1 từ 4 giờ 10 đến 5 giờ 40, còn ở chỗ khác thì bằng 0, đơn vị là giờ. Sai ở đâu, và sửa thế nào?
+
+::: {.answers}
+**Lời giải.** 1. Ổ bánh dài $\tfrac13$ giờ, nên độ dày là 3 tính cho một giờ và $\tfrac1{20}$ tính cho một phút. 2. Không quá $r$ nghĩa là rơi vào hình tròn nhỏ, chiếm $r^2$ diện tích tấm bia. Vậy $F(r)=r^2$, và hàm mật độ là độ dốc $2r$, với $r$ từ 0 đến 1. Những chỗ gần tâm không hề kém chỗ khác, chỉ là có ít chỗ như thế: vành tròn bán kính nhỏ thì diện tích nhỏ. 3. Một giờ rưỡi với độ cao 1 cho diện tích 1,5, mà diện tích phải bằng 1. Lấy độ cao $\tfrac23$ thì đúng.
 :::
 
-Biến ngẫu nhiên $X$ có **mật độ** $f$ nếu $f$ không âm ở đâu cả và
+## Ghi chú lịch sử
 
-$$F(x) = P(X \le x) = \int_{-\infty}^{x} f(t) \, dt$$
+**Đặt tên cho độ dày.** Các nhà toán học đã dùng những đường cong như thế từ lâu trước khi thống nhất được một cái tên. Trong cuốn sách về phép tính xác suất in năm 1912, A. A. Markov viết "Wahrscheinlichkeitsdichte", nghĩa là mật độ xác suất. Trong tiếng Anh, J. V. Uspensky năm 1937 nói một biến được phân phối với mật độ là một hàm nào đó, còn Harold Jeffreys dùng cụm từ "probability density" năm 1939. Tên dài hơn, "probability density function", có trong bản tiếng Anh năm 1946 của một cuốn sách của Harald Cramér. Các tên ấy đều mượn từ khối lượng riêng của một sợi dây hay một hòn đá, cũng là một lượng tính cho mỗi đơn vị chứ chưa phải là khối lượng.
 
-với mỗi số $x$. Khi đó xác suất của một cửa sổ là phần diện tích nằm phía trên nó:
-
-$$P(a < X \le b) = \int_a^b f(t) \, dt.$$
-
-Toàn bộ diện tích gộp lại bằng một. Đó chính là điều nội quy phía trên quầy: mỗi người một miếng.
-
-**Một điểm thì không có bơ.** Phía trên một điểm chẳng có diện tích nào, nên $P(X = x) = 0$ với mỗi $x$. Vì vậy ở đây hai đầu mút có thuộc cửa sổ hay không cũng chẳng sao. Viết $\le$ hay $<$ thì diện tích vẫn thế.
-
-**Từ đường cong đến độ dày.** Ở chỗ nào $f$ liên tục, mật độ là độ dốc của hàm phân phối:
-
-$$f(x) = F'(x) = \lim_{h \to 0} \frac{P(x < X \le x + h)}{h}.$$
-
-Đó là việc Alice đã làm với những cửa sổ càng lúc càng hẹp. Với thuyền thư, gọi $X$ là độ trễ tính bằng giờ, từ $-\frac12$ đến $\frac12$. Đường cong trong văn phòng và độ dốc của nó là
-
-$$F(x) = \frac12 + \frac32 x - 2x^3, \qquad f(x) = \frac32 - 6x^2.$$
-
-Lúc bốn giờ mười ta có $f(0) = \frac32$, còn lúc năm giờ kém hai mươi thì $f(\frac12) = 0$. Cả hai khoảnh khắc đều có xác suất không.
-
-| Cửa sổ quanh 4.10 | Xác suất | Xác suất mỗi giờ |
-| --- | --- | --- |
-| 1 giờ | 1 | 1 |
-| 30 phút | 0,6875 | 1,375 |
-| 12 phút | 0,296 | 1,48 |
-| 2 phút | 0,04998 | 1,4994 |
-| hẹp mãi, hẹp mãi | về 0 | về 1,5 |
-
-**Mật độ không phải là xác suất.** Nó có đơn vị: *mỗi giờ*, *mỗi phút*, *mỗi mét*. Ai đổi đơn vị là đổi con số. Vì thế nó hoàn toàn có thể lớn hơn một. Nếu độ trễ trải đều trên nửa giờ, thì mật độ ở đâu cũng là 2 mỗi giờ, vì $2 \cdot \frac12 = 1$. Phải nhân với một bề rộng thì nó mới thành xác suất. Với một cửa sổ ngắn có bề rộng $h$ thì
-
-$$P(x < X \le x + h) \approx f(x) \cdot h.$$
-
-**Không phải ai cũng có mật độ.** Con tàu chở đèn có một cái bậc ở 4.10. Một phần tư trọng lượng nằm ở đó, trên đúng một điểm, và chẳng độ dày nào dày cho đủ.
-
-![Hình 3. Mật độ của thuyền thư. Toàn bộ diện tích bằng một. Dải quanh 4.10 thì hẹp và ít diện tích, nhưng cao.](figs/5-density.svg)
-
-## Thử tại nhà: gạo trên giấy kẻ ô
-
-Trải một tờ giấy kẻ ô thật to lên bàn. Nắm hai trăm hạt gạo trong tay, giơ phía trên giữa tờ giấy rồi cho gạo chảy xuống từ từ. Bây giờ đánh dấu quanh tâm một hình vuông 16 nhân 16 ô và đếm số hạt trong đó. Rồi chỉ lấy 8 nhân 8 ô, rồi 4 nhân 4, rồi 2 nhân 2. Mỗi lần hãy chia số hạt cho số ô.
-
-Số hạt ít đi rất nhanh. Số hạt mỗi ô thì lúc đầu tăng lên, sau đó chỉ thay đổi chút ít. Đến cuối cùng, khi chỉ còn đúng một ô, nó bắt đầu nhảy lung tung, vì hạt gạo thì không cắt nhỏ ra được. Hãy làm lại như thế ở gần mép giấy. Trong hình vuông nhỏ nhất, số hạt có thể bằng không ở cả hai chỗ. Nhưng độ dày thì không giống nhau.
-
-::: {.play #butter-knife}
-![](figs/play-still.svg)
-
-**Một miếng thôi nhé.** Mỗi lát bánh được đúng một miếng bơ. Hãy chỉnh xem bơ phải dày bao nhiêu. Bánh được đo bằng giờ, vì ta đang ở cảng. Trên lát thứ tư đã có sẵn một ít bơ. Còn lát cuối cùng là trò đùa của ông đầu bếp. *Trên giấy: vẽ mỗi lát bánh thành một đoạn thẳng trên giấy kẻ ô, một giờ là 4 ô, rồi vẽ lên đó một hình chữ nhật có 16 ô vuông.*
-:::
-
-## Câu đố
-
-1. Một chiếc thuyền đến trong khoảng từ 6.00 đến 6.20, và mọi khoảnh khắc đều như nhau. Mật độ mỗi giờ là bao nhiêu, và mỗi phút là bao nhiêu?
-2. Xác suất để thuyền thư muộn hơn mười lăm phút là bao nhiêu? Hãy dùng đường cong $F$ ở trên.
-3. Con tàu chở đèn của truyện 3.3 có mật độ không, nếu chỉ tính những lần tàu đến sau 4.10? Dưới mật độ ấy có bao nhiêu diện tích?
-
-::: answers
-**1.** Một miếng bơ trên một phần ba giờ thì dày 3 mỗi giờ. Tính mỗi phút thì là $\frac{1}{20} = 0{,}05$. **2.** $1 - F(\frac14) = \frac{5}{32}$. Vì cùng một lẽ, xác suất đến sớm hơn mười lăm phút cũng là $\frac{5}{32}$, và còn lại $\frac{11}{16}$ cho nửa giờ ở giữa. **3.** Từ 4.10 đến 7.10 sợi dây lên $\frac14$ mỗi giờ. Diện tích là $\frac34$. Một phần tư còn thiếu là cái bậc, và nó đứng trên đúng một điểm. Vậy con tàu có một cái cột *và* có cả độ dày.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Một đường cong không có bậc chưa chắc đã có độ dày. Có những đường cong đi lên mà không có bậc nào, vậy mà hầu như chỗ nào cũng nằm ngang. Georg Cantor đã nêu ra một đường như thế năm 1884. Thứ bơ ấy thì không phết được. Nhưng ở bến cảng bạn sẽ không gặp nó.
-
-Người ta cũng hay nói "cái" mật độ, dù thật ra có rất nhiều. Nếu ai đó viết một con số khác ở đúng một điểm, thì chẳng diện tích nào thay đổi. Độ dày ở một điểm chỉ chắc chắn khi các điểm hàng xóm đồng ý với nhau. Vì thế Alice mới cắt một mẩu *quanh* nó.
-
-## Trên bến tàu
-
-Chiều thứ Sáu người lái đò trả tiền công. Ông đếm mười đồng xu lên ghế, từng đồng một, và mỗi lần đều đọc số thật to, như thể bên kia bờ có người muốn kiểm lại.
-
-"Đủ tiền cái đèn rồi!" Alice nói. Đúng bằng tiền cái đèn, không thừa không thiếu. Cô đếm lại lần nữa, chỉ vì thích quá.
-
-"Chủ nhật đưa cho ông ở Sở Đèn," Oliver nói, "thế là đèn của bọn mình."
-
-Bà cảng trưởng đến cùng sương chiều. Tay bà cầm một tờ giấy. "Trưa mai thuyền muối đến," bà bảo người lái đò. "Phải có người ký giấy lệ phí."
-
-"Lệ phí mỗi lần một khác," người lái đò giải thích cho hai đứa trẻ. "Có thể trả gọn bốn xu. Hoặc trả theo độ lệch giờ. Mười lần bình phương số giờ."
-
-"Lỗi nhỏ thì phải rẻ," bà cảng trưởng nói, "lỗi lớn thì phải đắt. Bình phương sinh ra để làm việc ấy."
-
-Người lái đò đặt thêm bốn xu lên ghế. "Tôi thì lần nào cũng trả bốn," ông nói. "Tôi không ưa bình phương. Nhưng nếu các cháu muốn ký, tôi đưa các cháu bốn xu này, rồi các cháu tự tính với bà ấy. Còn thừa thì là của các cháu."
-
-Oliver nhìn mười đồng xu, rồi nhìn bốn đồng xu. Cậu cầm tờ giấy lên.
-
-Giáo sư Abel ngồi ở mép cầu gỗ với một lát bánh mì. Ông đã ăn hết khúc giữa, và đang ngắm hai cái đầu. "Thường nó lệch bao nhiêu?" ông hỏi.
-
-"Nó trôi theo thủy triều," người lái đò nói. "Sớm một giờ, muộn một giờ, và tất cả những gì ở giữa. Nó chẳng ưa giờ nào hơn giờ nào."
-
-"Thế thì lệ phí cũng chẳng ưa số nào hơn số nào," Alice nói.
-
-Giáo sư hạ lát bánh xuống.
-
-## Một tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Từ này ở đâu ra? · Mật độ**
-
-Độ dày có trước cái tên của nó. Suốt một thời gian dài người ta vẫn viết ra những đường cong như thế và gọi chúng bằng nhiều tên, chẳng hạn *hàm xác suất*. Năm 1912 chữ *Wahrscheinlichkeitsdichte* xuất hiện trong bản tiếng Đức của cuốn giáo trình của A. A. Markov. Trong tiếng Đức, *dicht* nghĩa là *sát nhau*. Trong tiếng Anh, năm 1937 J. V. Uspensky viết rằng một đại lượng được "phân phối với mật độ" $f(t)$. Còn cụm từ tiếng Anh cho *mật độ xác suất* có trong cuốn "Theory of Probability" của Harold Jeffreys năm 1939. Vật lý cũng dùng đúng chữ ấy. Ở đó một sợi dây thép nặng chừng này gam mỗi xăng-ti-mét, và chẳng ai hỏi một điểm trên sợi dây nặng bao nhiêu.
-
-*Nguồn: Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics", chữ P, MacTutor, mathshistory.st-andrews.ac.uk.*
-:::
-
-::: links
-**Truyện sau:** 3.6, *Bình phương của độ lệch*, nơi trong giờ giấc thì cái gì cũng như nhau, mà trong lệ phí thì chẳng có gì như nhau.
-
-**Quay lại:** 1.7, *Một khoảnh khắc không nặng gì*. Ở đó một cái kim trúng cái ấm với xác suất không, còn con mèo thì được một phần ba.
-
-**Bưu thiếp từ ga C6** (Xử lý tín hiệu): *"Alice thân mến, chúng tôi cắt một giai điệu ra thành từng cao độ. Ở đúng một cao độ thì chẳng có gì. Nhưng chúng tôi nói được ở đó âm thanh dày bao nhiêu, tính mỗi héc. Ai quên chữ héc thì con số của chúng tôi cũng bị khiếu nại."*
-
-**Trong Math3 Handbook:** P1, mục 3.5, định nghĩa `def:density`, mệnh đề `prop:rv-density-facts`, ví dụ `ex:rv-density-examples` và `ex:rv-density-constant`, và cạm bẫy `pit:rv-density-value`.
-:::
+*Nguồn: Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics (P)", MacTutor, University of St Andrews, đọc ngày 31 tháng 12 năm 2026.*
