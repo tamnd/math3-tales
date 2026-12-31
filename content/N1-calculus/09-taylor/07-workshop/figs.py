@@ -77,7 +77,7 @@ def draw(lang, t, num):
     s.line(75, 30, 75, 290, GREY, 1.5)
     for i in range(1, 7):
         s.line(p(i, 0)[0], 156, p(i, 0)[0], 164, GREY, 1.5)
-        s.text(p(i, 0)[0] + 30 * (i == 5), 181, f'{i} cm', GREY, size=13)
+        s.text(p(i, 0)[0] + 13 * (i == 5), 149 if i == 5 else 181, f'{i} cm', GREY, size=13)
     for i in (-2, -1, 0, 1, 2):
         s.text(66, p(0, i)[1] + 5, num(i), GREY, at='end', size=13)
     s.curve(graph(p, lambda x: 2 * sin(x / 2), 0, 6.6, -3, 3), '#c79a72', 9)

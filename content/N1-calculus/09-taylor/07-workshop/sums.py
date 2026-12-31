@@ -88,6 +88,10 @@ if __name__ == '__main__':
     assert near(bell_copy(4, 1.2), 1.63, .005) and near(bell_copy(10, .5), .7998, .0001) and near(bell_copy(20, .5), .8, 1e-6)
     assert next(n for n in range(30) if abs(exp(1.2) - horn_copy(n, 1.2)) < .01) == 5
     assert next(n for n in range(30) if abs(exp(2) - horn_copy(n, 2)) < .01) == 7
+    # the copies of the bell from the second nail at 1: 1/(1+x²) is the imaginary part of 1/(x-i)
+    second = lambda n, x: sum(((-1) ** k * (x - 1) ** k / (1 - 1j) ** (k + 1)).imag for k in range(n + 1))
+    assert near(second(60, 2), bell(2), 1e-6) and near(second(200, 2.3), bell(2.3), 1e-3) and abs(second(200, 2.6) - bell(2.6)) > 100
+    assert abs(wave(3, 6) - sin(6)) > abs(wave(1, 6) - sin(6)) and near(wave(25, 6), sin(6), 1e-6)
     # puzzles
     p = lambda x: 1 - 3 * (x - 2) ** 2 + 2 * (x - 2) ** 3
     assert p(2) == 1 and p(4) == 5 and p(1.9) < 1 > p(2.1)
