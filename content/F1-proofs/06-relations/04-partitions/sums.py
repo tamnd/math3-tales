@@ -1,61 +1,58 @@
-"""The sums of F1 6.4: the five pieces of the cake, the sets of cuts, the gap and the overlap, the council of twelve."""
+"""The numbers of F1 6.4: the cuts of a cake with thirteen figures, the squares in the table, and the five cuts for three."""
 from itertools import combinations, product
 
-
-def partitions(S):
-    if not S: yield []; return
-    a, *r = S
-    for p in partitions(r):
-        yield [[a], *p]
-        for i in range(len(p)): yield [*p[:i], [a, *p[i]], *p[i+1:]]
+GUILDS = [(0, 4, 8, 12), (1, 5, 9), (2, 6, 10), (3, 7, 11)]
+RING = [n for g in GUILDS for n in g]  # the order of the figures round the cake
+CHOIR, BRIGADE = {1, 9, 5}, {5, 6, 2}
 
 
-def rel(blocks): return {(x, y) for b in blocks for x in b for y in b}
-def ref(R, S): return all((x, x) in R for x in S)
-def sym(R): return all((y, x) in R for x, y in R)
-def tra(R): return all((x, w) in R for x, y in R for z, w in R if y == z)
+def cuts(things):
+    """All partitions of a list."""
+    if not things:
+        yield []
+        return
+    first, rest = things[0], things[1:]
+    for p in cuts(rest):
+        yield [(first,)] + p
+        for i, piece in enumerate(p):
+            yield p[:i] + [(first,) + piece] + p[i + 1:]
 
 
-# the cake: five pieces with 240 figures
-size = {'Oven': 36, 'Mill': 30, 'Forge': 48, 'Wheel': 54, 'Counter': 72}
-assert sum(size.values()) == 240
-# the ways to cut a cake with n figures: 1, 2, 5, 15, 52, and with three figures the uncut cake is one of the five
-bell = [sum(1 for _ in partitions(list(range(n)))) for n in range(1, 6)]
-assert bell == [1, 2, 5, 15, 52]
-three = [sorted(map(len, p)) for p in partitions([1, 2, 3])]
-assert sorted(three) == [[1, 1, 1], [1, 2], [1, 2], [1, 2], [3]]
-# both ways round: the relations that pass the three questions are exactly "in the same piece", for 3 and for 4 people
-for n in (3, 4):
-    S = range(n); P = list(product(S, S)); good = set()
-    for bits in product((0, 1), repeat=n*n):
-        R = frozenset(p for p, b in zip(P, bits, strict=True) if b)
-        if ref(R, S) and sym(R) and tra(R): good.add(R)
-    assert good == {frozenset(rel(p)) for p in partitions(list(S))} and len(good) == bell[n-1]
-# a crumb: somebody lies in no piece, question 1 fails and the other two do not. An overlap: only question 3 fails
-S = 'abcde'
-gap, lap = rel(['ab', 'cd']), rel(['abc', 'cde'])
-assert not ref(gap, S) and sym(gap) and tra(gap) and ref(lap, S) and sym(lap) and not tra(lap)
-# puzzle 1: 34 pairs in the council of twelve
-council = [3, 2, 2, 4, 1]
-assert sum(council) == 12 and sum(k*k for k in council) == 34 == 9+4+4+16+1
-assert sum(k*k for k in (3, 2, 1)) == 14  # figure 4
+def pairs(cut):
+    return {(a, b) for piece in cut for a in piece for b in piece}
 
 
-# puzzle 2: the pieces of {1..6}
-def is_partition(bl, S): return all(bl) and sorted(x for b in bl for x in b) == sorted(S)
+def classes(relation, things):
+    return {frozenset(x for x in things if (a, x) in relation) for a in things}
 
 
-S6 = range(1, 7)
-assert is_partition([[1, 4], [2, 6], [3, 5]], S6) and not is_partition([[1, 2, 3], [3, 4], [5, 6]], S6) and not is_partition([[1, 6], [2, 5], [4]], S6)
-# puzzle 3: four figures. By sizes: 1 uncut, 4 with a single one and a three, 3 with two and two, 6 with a two and two single ones, 1 with four single ones
-four = [tuple(sorted(map(len, p))) for p in partitions([1, 2, 3, 4])]
-assert {k: four.count(k) for k in set(four)} == {(4,): 1, (1, 3): 4, (2, 2): 3, (1, 1, 2): 6, (1, 1, 1, 1): 1} and 1+4+3+6+1 == 15
-assert len(list(combinations(range(4), 2))) == 6
-# the number of ways to cut the cake of the town has 346 digits (the triangle of Bell numbers)
-r = [1]
-for _ in range(240):
-    q = [r[-1]]
-    for x in r: q.append(q[-1]+x)
-    r = q
-assert len(str(r[0])) == 346 and str(r[0]).startswith('22913')
-print('F1 6.4: all sums are right')
+def equivalence(r, things):
+    return all((a, a) in r for a in things) and all((b, a) in r for a, b in r) and all((a, d) in r for a, b in r for c, d in r if b == c)
+
+
+THREE = sorted((sorted(tuple(sorted(p)) for p in c) for c in cuts([1, 2, 3])), key=lambda c: (max(map(len, c)), c))
+BELL = [1]
+row = [1]
+for _ in range(13):
+    new = [row[-1]]
+    for v in row:
+        new.append(new[-1] + v)
+    row = new
+    BELL.append(row[0])
+
+if __name__ == '__main__':
+    town = range(13)
+    r = pairs(GUILDS)
+    assert len(r) == 4 * 4 + 3 * 3 + 3 * 3 + 3 * 3 == 43 and 13 * 13 == 169
+    assert equivalence(r, town) and classes(r, town) == {frozenset(g) for g in GUILDS}
+    assert r == {(a, b) for a in town for b in town if (a - b) % 4 == 0}
+    s = pairs([CHOIR, BRIGADE])
+    assert CHOIR & BRIGADE == {5} and (1, 5) in s and (5, 6) in s and (1, 6) not in s
+    cells = list(product((1, 2, 3), repeat=2))
+    good = [set(x) for k in range(10) for x in combinations(cells, k) if equivalence(set(x), (1, 2, 3))]
+    assert 2 ** len(cells) == 512 and len(good) == len(THREE) == 5 and all(pairs(c) in good for c in THREE)
+    assert [max(map(len, c)) for c in THREE] == [1, 2, 2, 2, 3]
+    assert [len(list(cuts(list(range(n))))) for n in range(1, 8)] == BELL[1:8] and BELL[1:6] == [1, 2, 5, 15, 52]
+    assert BELL[11] == 678570 and BELL[13] == 27644437
+    assert sorted(pairs([(1, 2), (3,)])) == [(1, 1), (1, 2), (2, 1), (2, 2), (3, 3)]
+    print('ok')
