@@ -112,7 +112,7 @@ Có khi câu hỏi này đưa về được câu hỏi khác. Chẳng hạn Oliv
 
 Điều tiếp theo thì ta đành tin mà chưa chứng minh, vì chứng minh ấy chiếm mấy chương của một cuốn sách sau. *Mọi* câu hỏi thuộc NP đều đưa về được câu hỏi vòng đi, kể cả câu hỏi ba màu. Nếu có ai tìm ra cách làm nhanh cho vòng đi thì tất cả những câu kia cũng có. Còn nếu chỉ một câu trong số ấy không có cách làm nhanh thì vòng đi cũng không có.
 
-"Vậy là tất cả nằm ở một câu hỏi," Alice nói. "Câu trả lời đã dễ kiểm thì có luôn tìm nhanh được không?"
+"Vậy là tất cả nằm ở một câu hỏi: câu trả lời đã dễ kiểm thì có luôn tìm nhanh được không?" Alice nói.
 
 Nói gọn lại: P và NP có là một không? Câu hỏi này đã để ngỏ hơn năm mươi năm nay. Phần lớn những người nghiên cứu nó tin rằng P và NP khác nhau, nhưng chưa ai có chứng minh.
 

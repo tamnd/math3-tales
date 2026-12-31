@@ -138,7 +138,7 @@ Không ai muốn đi ngủ. Oliver nhóm lò, Euclid nằm lên cả hai tấm h
 | 4 | Thiếu một ô chuồng | Mười con bồ câu trong chín ô: thế nào cũng có ô chứa hai con |
 | 5 | Thư lạc phong bì | Các nhóm chồng lên nhau thì bớt đi phần đếm hai lần, rồi trả lại phần đã bớt quá tay |
 | 6 | Chi nhánh lát đường | Một số có thể sinh ra từ những số đứng trước nó |
-| 7 | Dây phơi không có đầu cuối | Cả một dãy số vô tận cầm gọn được trong một tay |
+| 7 | Dây phơi dài vô tận | Cả một dãy số vô tận cầm gọn được trong một tay |
 | 8 | Ai đi chung thuyền | Nhóm, vòng và các phần của một số, mỗi thứ có một cách đếm riêng |
 | 9 | Tấm bản đồ không có khoảng cách | Chỉ cần chấm và đường nối, còn vẽ thế nào cũng được |
 | 10 | Con nước ròng nhất năm | Đi một vòng qua mỗi cầu một lần thì có phép thử nhanh. Qua mỗi đảo một lần thì chưa ai biết phép nào |
