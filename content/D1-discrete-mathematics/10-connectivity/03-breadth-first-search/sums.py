@@ -1,4 +1,4 @@
-"""The numbers of D1 10.3: the rumour goes in rings, the waiting list, and the run of Oliver."""
+"""The numbers of D1 10.3: the rumour goes in waves, the waiting list, and the run of Oliver."""
 BRIDGES = [('Boat', 'Net'), ('Net', 'Fish'), ('Fish', 'Salt'), ('Salt', 'Boat'), ('Fish', 'Bell'), ('Bell', 'Kite'), ('Kite', 'Fish'),
            ('Bell', 'Shell'), ('Kite', 'Moss'), ('Moss', 'Goat'), ('Goat', 'Mill'), ('Mill', 'Lamp'), ('Lamp', 'Moss')]
 ISLANDS = sorted({x for b in BRIDGES for x in b})
@@ -48,7 +48,7 @@ if __name__ == '__main__':
     assert ROWS[1] == ('Bell', ['Shell'], ['Kite', 'Net', 'Salt', 'Shell']) and ROWS[2] == ('Kite', ['Moss'], ['Net', 'Salt', 'Shell', 'Moss'])
     assert ROWS[3] == ('Net', ['Boat'], ['Salt', 'Shell', 'Moss', 'Boat']) and ROWS[6] == ('Moss', ['Goat', 'Lamp'], ['Boat', 'Goat', 'Lamp'])
     assert ROWS[8] == ('Goat', ['Mill'], ['Lamp', 'Mill']) and ROWS[10][2] == [] and all(not ROWS[i][1] for i in (4, 5, 7, 9, 10))
-    # at any time the list has at most two lengths, in order, and no bridge jumps over a ring
+    # at any time the list has at most two lengths, in order, and no bridge jumps over a wave
     for _u, _, q in ROWS:
         k = [FAR[v] for v in q]
         assert k == sorted(k) and (not k or k[-1] - k[0] <= 1)
@@ -70,6 +70,9 @@ if __name__ == '__main__':
     top = max(d[u][v] for u in d for v in d)
     assert top == 6 and {frozenset((u, v)) for u in d for v in d if d[u][v] == 6} == {frozenset(('Boat', 'Mill'))}
     assert d['Boat']['Lamp'] == 5 == d['Boat']['Fish'] + d['Fish']['Lamp'] and d['Bell']['Kite'] == 1 and d['Lamp']['Mill'] == 1
+    # the miller hears from two at once; and if Fish to Kite took five cups of tea, Kite would first hear by way of Bell
+    assert [u for u in NEAR['Mill'] if FAR[u] == FAR['Mill'] - 1] == ['Goat', 'Lamp'] and TOLD['Mill'] == 'Goat'
+    assert 'Bell' in NEAR['Fish'] and 'Bell' in NEAR['Kite'] and 1 + 1 < 5 and FAR['Kite'] == 1
     # question 1: the rumour begins on Lamp Isle
     assert d['Lamp'] == dict(Lamp=0, Moss=1, Mill=1, Goat=2, Kite=2, Fish=3, Bell=3, Net=4, Salt=4, Shell=4, Boat=5)
     # question 3: a new bridge from Salt to Moss changes no distance from Fish

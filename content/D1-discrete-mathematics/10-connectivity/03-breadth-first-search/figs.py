@@ -1,19 +1,19 @@
-"""The eight pictures of D1 10.3. The rings, the lists and the arrows come from the search in sums.py."""
+"""The eight pictures of D1 10.3. The waves, the lists and the arrows come from the search in sums.py."""
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
 from sums import BRIDGES, FAR, ORDER, ROWS, RUN, TOLD, back
 
 VI = dict(Boat='Thuyền', Net='Lưới', Fish='Cá', Salt='Muối', Bell='Chuông', Shell='Ốc', Kite='Diều', Moss='Rêu', Goat='Dê', Mill='Cối', Lamp='Đèn')
 TEXT = {
     'en': dict(name={x: x for x in VI}, feet=['nothing', '1 foot', '2 feet', '3 feet', '4 feet'], length='length', start='at the start', after='after {}', front='front', end='back',
-               ring='ring {}', free='costs nothing: 2 + 3 = 5', more='one more: 1 + 1 = 2, and not 1',
-               road=[('The rumour', 'one foot per bridge'), ('The rings', 'all with one distance'), ('The queue', 'first come, first served'), ('No bridge jumps', 'so nothing is shorter'), ('Told by whom', 'a shortest way back'), ('Between two islands', 'triangle, diameter, ∞')],
+               ring='wave {}', free='costs nothing: 2 + 3 = 5', more='one bridge more: 2 instead of 1',
+               road=[('The rumour', 'one foot per bridge'), ('The waves', '1, 4, 3, 2 and 1 islands'), ('The queue', 'first come, first served'), ('No bridge jumps', 'so Mill needs four'), ('Told by whom', 'ten names, one way back'), ('Between two islands', 'at most 6: Boat to Mill')],
                titles=['Fish, Kite, Moss, Goat and Mill in a row; the fish has the lengths 0, 1, 2, 3 and 4', 'The map in five columns: Fish; Net, Salt, Bell, Kite; Boat, Shell, Moss; Goat, Lamp; Mill',
                        'Four states of the waiting list: Fish; then Bell, Kite, Net, Salt; then Kite, Net, Salt, Shell; then Net, Salt, Shell, Moss', 'The five columns with the bridge from Bell to Kite inside one column, and a crossed-out dashed line from Net to Goat',
                        'Arrows from each island to the one that told it; the way Mill, Goat, Moss, Kite, Fish is thick', "The map with Oliver's numbers: Net 1, Boat 2, Salt 3, Bell 1, Kite 2, Shell 2, Moss 3, Goat 4, Mill 5, Lamp 6",
                        'Left: Boat, Fish and Lamp on one way with two and three bridges. Right: the triangle Bell, Fish, Kite', 'Six steps from the rumour to the rules of distance']),
     'vi': dict(name=VI, feet=['chưa có', '1 gang', '2 gang', '3 gang', '4 gang'], length='chiều dài', start='lúc đầu', after='sau {}', front='đầu', end='cuối',
-               ring='vòng {}', free='không mất thêm: 2 + 3 = 5', more='mất thêm một: 1 + 1 = 2, thay vì 1',
-               road=[('Tin đồn', 'mỗi cây cầu một gang'), ('Các vòng', 'cùng một khoảng cách'), ('Hàng đợi', 'đến trước, ra trước'), ('Không cầu nào nhảy', 'nên không ngắn hơn được'), ('Nghe từ ai', 'đường ngắn nhất để về'), ('Giữa hai đảo', 'tam giác, đường kính, ∞')],
+               ring='lớp {}', free='không mất thêm: 2 + 3 = 5', more='mất thêm một cây: 2 thay vì 1',
+               road=[('Tin đồn', 'mỗi cây cầu một gang'), ('Các lớp', '1, 4, 3, 2 và 1 đảo'), ('Hàng đợi', 'đến trước, ra trước'), ('Không nhảy qua lớp', 'nên đến Cối cần bốn cầu'), ('Nghe từ ai', 'mười tên, một lối về'), ('Giữa hai đảo', 'xa nhất 6: Thuyền, Cối')],
                titles=['Cá, Diều, Rêu, Dê và Cối xếp thành hàng; con cá có chiều dài 0, 1, 2, 3 và 4', 'Bản đồ xếp thành năm cột: Cá; Lưới, Muối, Chuông, Diều; Thuyền, Ốc, Rêu; Dê, Đèn; Cối',
                        'Bốn trạng thái của danh sách chờ: Cá; rồi Chuông, Diều, Lưới, Muối; rồi Diều, Lưới, Muối, Ốc; rồi Lưới, Muối, Ốc, Rêu', 'Năm cột, cây cầu Chuông Diều nằm trong một cột, và một nét đứt bị gạch chéo từ Lưới sang Dê',
                        'Mũi tên từ mỗi đảo đến đảo đã kể tin; lối Cối, Dê, Rêu, Diều, Cá vẽ đậm', 'Bản đồ với các số của Oliver: Lưới 1, Thuyền 2, Muối 3, Chuông 1, Diều 2, Ốc 2, Rêu 3, Dê 4, Cối 5, Đèn 6',

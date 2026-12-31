@@ -15,11 +15,11 @@ In the Archipelago each island keeps to an old custom. It believes the first ver
 
 In the morning Alice and Oliver went out to collect the versions. At the bakery on Moss Isle the fish was two feet long. On Goat Isle it was three. On Mill Isle the miller spread out his arms, found that they were too short for four feet, and called his wife to help. Oliver was indignant about so many lies. Alice was not. She had noticed that the lies were very well made. **The length of the fish says how many bridges the news has crossed.** So one may ask: what is the number on each island, and is it really the smallest possible one?
 
-## The news goes in rings
+## The news goes in waves
 
-If a stone falls into a pond, a ring runs outward from it, and the near reeds move before the far ones. The news from Fish Isle went in the same way. First it came to the islands that have a bridge to Fish: Net, Salt, Bell and Kite. All four heard "one foot". After the next cup of tea their neighbours had it, as far as they knew nothing yet, and so on.
+If a stone falls into a pond, a wave runs outward from it, and the near reeds move before the far ones. The news from Fish Isle went in the same way. First it came to the islands that have a bridge to Fish: Net, Salt, Bell and Kite. All four heard "one foot". After the next cup of tea their neighbours had it, as far as they knew nothing yet, and so on. Let us call the islands that hear the news at the same moment a **wave**.
 
-![Figure 2. The same map as in tale 10.1, drawn by the length of the fish. Each column is one ring.](figs/02-en.svg)
+![Figure 2. The same map as in tale 10.1, drawn by the length of the fish. Each column is one wave.](figs/02-en.svg)
 
 | Length of the fish | Islands |
 |---:|---|
@@ -29,15 +29,15 @@ If a stone falls into a pond, a ring runs outward from it, and the near reeds mo
 | 3 | Goat, Lamp |
 | 4 | Mill |
 
-The smallest number of bridges between two islands is called their **distance**. A distance in this sense does not ask about feet or miles, and a long bridge counts as much as a short one. From Fish to Mill it is four.
+The smallest number of bridges between two islands is called their **distance**. A long bridge counts as much as a short one. From Fish to Mill it is four.
 
-At Boat Isle the news arrived twice at the same moment, once from Net and once from Salt, and both times the fish was two feet long. So there was no quarrel. This is worth a second look, for it could have been otherwise. Could an island first hear a long fish and only later a shorter one? Then the first version would be wrong, and the custom of the islands would be a bad one.
+At Boat Isle the news arrived twice at the same moment, once from Net and once from Salt, and both times the fish was two feet long. So there was no quarrel. But could an island first hear a long fish and only later a shorter one? Then the first version would be wrong, and the custom would be a bad one.
 
 ## The waiting list
 
 Alice wished to find the numbers with a pencil, and with a pencil one can only do one thing at a time. So she made a waiting list. At the top stood Fish with the number $0$.
 
-The rule is this. **Take the first island off the list. Look at its neighbours. Each one that has no number yet gets the number of this island plus one, and goes to the end of the list.** If the list is empty, the work is done. When an island had several new neighbours, Alice wrote them down in the order of the alphabet.
+The rule is this. **Take the first island off the list. Look at its neighbours. Each one that has no number yet gets the number of this island plus one, and goes to the end of the list.** An empty list means that the work is done. Several new neighbours join in the order of the alphabet.
 
 | Taken off | New, with its number | Waiting afterwards |
 |---|---|---|
@@ -53,35 +53,37 @@ The rule is this. **Take the first island off the list. Look at its neighbours. 
 | Lamp | nobody | Mill |
 | Mill | nobody | empty |
 
-It is important that an island gets its number when it *joins* the list, and not only when its turn comes. In the fourth row Net puts Boat on the list. In the fifth row Salt also has a bridge to Boat, but Boat has a number already, so it does not join a second time. Each island is taken off the list once, and therefore eleven rows are enough.
+It is important that an island gets its number when it *joins* the list, and not only when its turn comes. In the fourth row Net puts Boat on the list. In the fifth row Salt also has a bridge to Boat, but Boat has a number already, so it does not join a second time. Each island is taken off once, so eleven rows are enough.
 
-![Figure 3. The waiting list after three rows. One leaves at the front, the new ones come in at the back.](figs/03-en.svg)
+![Figure 3. The waiting list at the start and after each of the first three rows. One leaves at the front, the new ones come in at the back.](figs/03-en.svg)
 
-This method is called **breadth-first search**: first it finishes everything near, and only then does it go further. The waiting list is a **queue**, as at the baker's. The first one to come is the first one to be served, and nobody pushes in.
+This method is called **breadth-first search**: first it finishes everything near, and then it goes further. The waiting list is a **queue**, as at the baker's: the first one to come is the first one to be served.
 
 ## Why the first version is the right one
 
-The list always looks a little boring, and that is its merit. The ones come first. While they are taken off, twos join at the back. When the last one is gone, only twos are left, and while these are taken off, threes join. So the numbers on the list stand in order at all times, and they never differ by more than one.
+On the list the islands with a 1 come first. While they are taken off, islands with a 2 join at the back. When the last island with a 1 is gone, only islands with a 2 are left, and while these are taken off, islands with a 3 join. So the numbers are given out in growing order, one wave after the other, just as the news travels. That is why the pencil finds the same numbers as the fish, although it can only do one island at a time.
 
-From this follows the sentence that carries everything: **no bridge jumps over a ring.** If an island with the number $k$ is taken off, then each neighbour without a number gets $k+1$. A neighbour that already has a number got it earlier, so it is at most $k+1$ as well. In no case does a neighbour have more.
+From this follows the most important sentence of this tale: **no bridge jumps over a wave.** If an island with the number $k$ is taken off, then each neighbour without a number gets $k+1$. A neighbour that already has a number got it earlier. The numbers never go down on the way, so it has at most $k+1$ as well.
 
-![Figure 4. Bridges lead to the next ring, to the ring before, or stay in their ring, like the one from Bell to Kite. The dashed bridge cannot exist: Goat would have been given a two.](figs/04-en.svg)
+![Figure 4. Bridges lead to the next wave, to the wave before, or stay in their wave, like the one from Bell to Kite. The dashed bridge cannot exist: Goat would have been given a 2.](figs/04-en.svg)
 
-Now take any walk from Fish to Mill, with as many clever shortcuts as you like. It starts at $0$ and has to come up to $4$, and with each bridge the number rises by at most one. So it needs at least four bridges. That is the reason why there is nothing shorter, and it works for each island and for each map. And that it can be done with four we know from the fish: it did it.
+Now take any walk from Fish to Mill. It starts at $0$ and has to come up to $4$, and with each bridge the number rises by at most one. So it needs at least four bridges. There is nothing shorter, and the same reason works for each island and each map. That four are enough we know from the fish.
+
+One thing was needed for all this: each bridge takes the same time. Suppose that the bridge from Fish to Kite took five cups of tea. Then Kite would hear the news first by way of Bell, after two cups, and with two feet. The first version would be wrong, because Kite is only one bridge away from Fish. For bridges of different lengths one needs another method.
 
 ## Who told you?
 
 Oliver was standing on Mill Isle and wanted to go to Fish Isle, where the sandwich was. He asked the miller for the shortest way. The miller did not know it. He only knew who had told him about the fish.
 
-This is enough. The miller had it from Goat. The keeper of Goat had it from Moss, Moss from Kite, and Kite from Fish. Each of them has a number that is smaller by one than the last, so this way has exactly four bridges, and we have just seen that nobody can do it with fewer.
+This is enough. Two people had told him at the same moment, the keepers of Goat and of Lamp, and he remembered Goat. The keeper of Goat had it from Moss, Moss from Kite, and Kite from Fish. The numbers go down by one each time, so this way has exactly four bridges, and nobody can do it with fewer.
 
-![Figure 5. Each island points to the one from which it heard the news first. The thick arrows are the way from Mill to Fish.](figs/05-en.svg)
+![Figure 5. Each island points to one from which it heard the news first. The thick arrows are the way from Mill to Fish.](figs/05-en.svg)
 
-So Alice needed no list of ways. She wrote one name beside each island, "told by whom", ten names in all, and with them she could send anybody to Fish Isle by a shortest way. Three of the thirteen bridges do not appear in it. For the way to Fish they are not needed, which is not to say that nobody would miss them.
+So Alice wrote one name beside each island, "told by whom", ten names in all. With them she could send anybody to Fish Isle by a shortest way. Three of the thirteen bridges do not appear in it, because the way to Fish does not need them.
 
 ## Oliver corrects the rumour
 
-Oliver now set out to tell everyone the truth. He ran from Fish to Net, from there on to Boat, and on to Salt, always to the next island where he had not been yet. Only when there was no new one did he turn back. In the evening he had been everywhere. He was proud of it, and he had counted the bridges on the way that he took to each island.
+Oliver now set out to tell everyone the truth. He ran from Fish to Net, from there on to Boat, and on to Salt, always to the next island where he had not been yet. Only when there was no new one did he turn back. In the evening he had been everywhere, and he had counted the bridges on the way that he took to each island.
 
 ![Figure 6. The run of Oliver. The numbers count his bridges from Fish. Salt has a bridge to Fish, and yet its number is three.](figs/06-en.svg)
 
@@ -90,21 +92,21 @@ Oliver now set out to tell everyone the truth. He ran from Fish to Net, from the
 | Distance | 1 | 1 | 1 | 1 | 2 | 2 | 2 | 3 | 3 | 4 |
 | Oliver | 1 | 2 | 1 | 3 | 2 | 3 | 2 | 4 | 6 | 5 |
 
-He too had found everybody. But six of his numbers are too large, and Lamp has a six where a three would do. Oliver always followed the newest island and not the oldest. In place of a queue he used a pile, where the last one to come is the first one to be served. To find *whether* one can get somewhere, both are good. To find *how far* it is, the order is everything.
+He too had found everybody. But six of his numbers are too large, and Lamp has a six where a three would do. Alice's list serves the island that has waited longest. Oliver always went on from the newest one. His islands lay on a **pile**, like plates: first Fish, on it Net, then Boat, then Salt. Salt had no new neighbour, so he took it off the pile, then Boat, then Net, and at Fish he found Bell. Both methods reach every island that can be reached. Only the queue gives the distances.
 
 ## Which island is furthest from which?
 
-Alice made the table once more for each of the eleven islands as the start. Three things turned out to be true every time. The distance is $0$ only from an island to itself. It is the same there and back. And a stop on the way never makes it shorter:
+Alice made the table once more for each of the eleven islands as the start. Three things turned out to be true every time. The distance is $0$ only from an island to itself. It is the same there and back. And a stop on the way never makes it shorter, for example:
 
 $$d(\text{Boat},\text{Lamp})\le d(\text{Boat},\text{Fish})+d(\text{Fish},\text{Lamp})=2+3=5$$
 
-Here $d$ stands for the distance. The reason is simple: the way by the stop is one of the ways, and the distance belongs to the best of all. In this case it is also exactly five, the five bridges that would have saved the cat two more herrings. From Bell to Kite by way of Fish one needs two, but there is a bridge, and the distance is one. This rule is called the **triangle inequality**.
+Here $d$ stands for the distance. The reason is simple: the way by the stop is one of the ways, and the distance is the length of the shortest of all. In this case it is exactly five. From Bell to Kite by way of Fish one needs two, but there is a bridge, and the distance is one. This rule is called the **triangle inequality**.
 
 ![Figure 7. A stop on the way never makes it shorter: on the left it costs nothing, on the right it costs one bridge.](figs/07-en.svg)
 
-The greatest distance on the map is six, from Boat to Mill. It is called the **diameter** of the map, although nothing here is round. A rumour that starts at a bad place needs six cups of tea to reach everyone.
+The greatest distance on the map is six, from Boat to Mill. It is called the **diameter** of the map. A rumour that starts at Boat or at Mill needs six cups of tea to reach everyone.
 
-And the ferry stops in the bay? They heard nothing about a fish, for no bridge leads out to them. There the news does not come late, it does not come at all. One writes $\infty$ for such a distance, and at stop J one is quite content with it.
+The ferry stops in the bay never heard about the fish, for no bridge leads out to them. One writes $\infty$ (infinity) for such a distance.
 
 ## The road so far
 
@@ -125,10 +127,10 @@ In the evening Alice wrote down the life of the fish:
 | A few more bridges, I confess,
 |     And it would be a whale.
 |
-| So when you hear how long it grew,
-|     You need not ask the way:
-| You know how many bridges you
-|     Are from the truth today.
+| Now count the bridges, count the feet:
+|     The number is the same.
+| So any liar in the street
+|     Can say how far it came.
 :::
 
 Brennisk had listened, but her eyes were on the map. The whole right side, Moss, Goat, Mill and Lamp, had heard the news over one single bridge, the one from Kite to Moss. "If that one breaks," she said, "nobody over there will hear anything any more." On which bridges does so much depend? And how does one find them where nobody has a map?
@@ -155,20 +157,20 @@ How to read the signs: $s$ is the island where the news starts, and $d(u,v)$ is 
 |---|---|---|
 | Distance | The length of the fish | To say how far apart two places are |
 | Queue | The line at the baker's | To finish what is near before what is far |
-| Ring | Waves around a stone | All places with the same distance |
+| Wave | Water around a stone | All places with the same distance |
 | No bridge jumps | One foot for each bridge | To know that there is nothing shorter |
-| Told by whom | The miller had it from Goat | To find a shortest way back |
-| Pile | Oliver runs on and on | It finds everybody, but not the distance |
+| Told by whom | The miller remembers Goat | To find a shortest way back |
+| Pile | Oliver goes on from the top plate | It finds everybody, but not the distance |
 | Diameter | Six cups of tea from Boat to Mill | The worst case for news |
 
 ## Think about it
 
 1. This time the rumour starts on Lamp Isle, because the cat did something there. Which islands hear "one foot", and how long is the fish on Boat Isle?
 2. Two islands have a bridge between them. One lies at distance $5$ from Fish. Which distances can the other one have?
-3. Somebody builds a new bridge from Salt to Moss. Which numbers in the table of the rings change?
+3. Somebody builds a new bridge from Salt to Moss. Which numbers in the table of the waves change?
 
 ::: {.answers}
-**Answers.** 1. Moss and Mill hear "one foot". Then Goat and Kite have two, Fish and Bell three, Net, Salt and Shell four, and Boat five. 2. Only $4$, $5$ or $6$, because no bridge jumps over a ring, in either direction. 3. None. Salt has a one and Moss has a two, so the bridge leads from one ring to the next. News that comes over it reaches Moss as "two feet" and at the same time as before.
+**Answers.** 1. Moss and Mill hear "one foot". Then Goat and Kite hear "two feet", Fish and Bell three, Net, Salt and Shell four, and Boat five. 2. Only $4$, $5$ or $6$, because no bridge jumps over a wave, in either direction. 3. None. Salt has a 1 and Moss has a 2, so the bridge leads from one wave to the next. News that comes over it reaches Moss as "two feet" and at the same time as before.
 :::
 
 ## History notes
