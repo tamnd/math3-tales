@@ -14,7 +14,7 @@ TEXT = {
                 'What lies on what in tale 9.2'],
         house='house {}', none='no stamp', steps='steps of {}', one='1 too near', big='house 30031', pages='the album with six pages', notin='not in the album',
         album='album: closed', letter=['To the house whose number', 'is the product of all', 'the stamps in your album,', 'plus one.'], n='{} pages', plus='1 more stamp',
-        ask='letter', boxes=[('Chapter 7', 'each number from 2 up', 'is a product of primes'), ('One step too near', 'the product plus one', 'leaves the rest 1'),
+        ask='letter', boxes=[('Chapter 7', 'each number from 2 up', 'is a product of primes'), ('One step too near', 'the product plus one', 'leaves remainder 1'),
                              ('A missing stamp', 'one prime at least', 'is not in the album'), ('Infinitely many', 'no finite list', 'is complete')]),
     'vi': dict(
         titles=['Tem trên ba lá thư', 'Bước chân của 2, 3 và 5 ở nhà số 31', 'Nhà số 30 031', 'Lá thư gửi cuốn album đóng kín', 'Vẫn lá thư ấy',

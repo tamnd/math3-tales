@@ -21,7 +21,7 @@ So the album stayed shut, and they had to think about albums instead of looking 
 
 There is house 7, but it was found by looking. Alice wanted a way to find such a house that would work for a thick album as well. She multiplied the three stamps and got 30. All three go into 30. Then she went one house further.
 
-| Stamp | goes into 30 | rest when it goes into 31 |
+| Stamp | goes into 30 | remainder when it goes into 31 |
 |---:|---|---:|
 | 2 | 15 times | 1 |
 | 3 | 10 times | 1 |
@@ -85,7 +85,7 @@ At noon the front of the envelope was full. She turned it over. In the afternoon
 
 ![Figure 4. The album is shut, and the letter is written all the same. The address speaks of the album without knowing it.](figs/04-en.svg)
 
-Meanwhile Alice drank her tea. She did not need the number. Whatever stamps are in the album, each of them goes into their product. So for each of them the next house is too near, by one, and leaves the rest 1. (No prime is 1, so a rest of 1 is a real rest for each stamp.) The house has a number of at least 2, so it has a recipe of primes. None of these primes is in the album.
+Meanwhile Alice drank her tea. She did not need the number. Whatever stamps are in the album, each of them goes into their product. So for each of them the next house is too near, by one, and leaves remainder 1. (No prime is 1, so a remainder of 1 is a real remainder for each stamp.) The house has a number of at least 2, so it has a recipe of primes. None of these primes is in the album.
 
 There is no such house, said the postmistress, not in the whole kingdom. That may be. But there is such a number, and it was the number that they had asked about.
 

@@ -117,7 +117,7 @@ Cái giá phải trả là trước hết ta phải có các con tem. Với 360 
 |     Số nhà đã lệch, đâu còn giống nhau.
 :::
 
-Tối đến, hai bạn xếp nốt mấy con tem, còn bà trưởng bưu điện lên dây chiếc đồng hồ treo trên cửa ra sân. Chiếc đồng hồ ấy lạ lắm. Mặt đồng hồ chỉ có bảy giờ, và nó không đo thời gian. Đồng hồ này đếm bưu kiện, đếm hết bảy kiện lại quay về đầu. Số lớn đến mấy đồng hồ cũng quên. Với một chiếc đồng hồ như thế, liệu còn tính toán được gì không?
+Tối đến, hai bạn xếp nốt mấy con tem, còn bà trưởng bưu điện lên dây chiếc đồng hồ treo trên cửa ra sân. Chiếc đồng hồ ấy lạ lắm. Mặt đồng hồ chỉ có bảy giờ, và không đo thời gian. Đồng hồ này đếm bưu kiện, đếm hết bảy kiện lại quay về đầu. Số lớn đến mấy đồng hồ cũng quên. Với một chiếc đồng hồ như thế, liệu còn tính toán được gì không?
 
 ## Bí mật toán học
 

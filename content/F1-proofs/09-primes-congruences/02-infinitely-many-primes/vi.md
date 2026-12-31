@@ -46,9 +46,9 @@ Oliver còn thấy nhiều hơn thế. Cứ nhân tất cả các số nguyên t
 
 Cậu mất cả một tiếng đồng hồ, vì muốn chắc về 2311 thì phải thử mọi số nguyên tố đến 47. Bốn lần đều phải. Cậu đã tính chuyện đặt đóng khung gỗ cho cỗ máy.
 
-Alice xin quay thêm một vòng. Album 2, 3, 5, 7, 11, 13 cho tích 30 030, cộng 1 là 30 031. Sáu con tem trong album thì khỏi thử, vì số nào chia cũng dư 1. Cô thử từ 17, rồi 19, rồi 23, và đến lần thứ mười một thì chia hết: $30\,031=59\cdot509$. Đó không phải số nguyên tố.
+Alice xin quay thêm một vòng. Album 2, 3, 5, 7, 11, 13 cho tích 30 030, cộng 1 là 30 031. Sáu con tem trong album thì khỏi thử, vì số nào chia cũng dư 1. Cô thử từ 17, rồi 19, rồi 23, và đến lần thứ mười một thì chia hết: $30\,031=59\cdot509$. Đó không phải số nguyên tố.
 
-![Hình 3. Nhà số 30 031 cần hai con tem, 59 và 509. Cả hai đều không có trong cuốn album sáu trang.](figs/03-vi.svg)
+![Hình 3. Nhà số 30 031 cần hai con tem, 59 và 509. Cả hai đều không có trong cuốn album sáu trang.](figs/03-vi.svg)
 
 Cỗ máy của Oliver hỏng rồi. Nhưng hãy nhìn hai con tem kia. Cả 59 lẫn 509 đều là số nguyên tố (với 509, ta thử đến 19 và lần nào cũng dư), và cả hai đều không có trong album. Chúng không thể có trong album, vì những con tem trong album chia đều dư 1. Vậy lá thư vẫn làm xong việc của mình. Lá thư không nói: "Tôi là một số nguyên tố mới." Lá thư nói: "Tôi cần một số nguyên tố mà bà chưa có."
 
@@ -130,7 +130,7 @@ Chứng minh dùng một sự thật của Chương 7: số tự nhiên nào t�
 |---|---|---|
 | Tích cộng 1 | Nhà số 31 gần quá, các tem 2, 3 và 5 chưa với tới | Một số không chia hết cho số nguyên tố nào trong danh sách |
 | Mỗi danh sách, một số nguyên tố mới | Lá thư gửi cuốn album đóng kín | Không danh sách hữu hạn nào đủ cả |
-| Tích cộng 1 có thể là hợp số | Nhà số 30 031 cần tem 59 và tem 509 | Đừng khẳng định nhiều hơn điều đã chứng minh |
+| Tích cộng 1 có thể là hợp số | Nhà số 30 031 cần tem 59 và tem 509 | Đừng khẳng định nhiều hơn điều đã chứng minh |
 | Số nguyên tố mới có thể nhỏ | Album 2, 7 thiếu 3 và 5 | "Mới" chỉ có nghĩa là "chưa có trong danh sách" |
 | Vô hạn | Cuốn album không có trang cuối | Một câu nói về mọi danh sách hữu hạn |
 
@@ -150,6 +150,6 @@ Chứng minh dùng một sự thật của Chương 7: số tự nhiên nào t�
 
 *Nguồn: Euclid, "Elements", quyển IX, mệnh đề 20, bản của D. E. Joyce, Đại học Clark.*
 
-**Một con tem rất lớn.** Không ai làm xong được cuốn album, nhưng vẫn có người đi tìm những trang thật lớn. Tháng 10 năm 2024, người ta công bố số nguyên tố lớn nhất được biết đến khi ấy. Hãy nhân 136 279 841 thừa số 2 với nhau rồi bớt đi 1. Kết quả có 41 024 320 chữ số. Luke Durant ở San Jose, California, tìm ra số ấy nhờ các bộ xử lý đồ họa của máy tính, trong một dự án có nhiều người tình nguyện cùng tìm kiếm. Theo chứng minh trong truyện này, vẫn còn số nguyên tố lớn hơn.
+**Một con tem rất lớn.** Không ai làm xong được cuốn album, nhưng vẫn có người đi tìm những trang thật lớn. Tháng 10 năm 2024, người ta công bố số nguyên tố lớn nhất được biết đến khi ấy. Hãy nhân 136 279 841 thừa số 2 với nhau rồi bớt đi 1. Kết quả có 41 024 320 chữ số. Luke Durant ở San Jose, California, tìm ra số ấy nhờ các bộ xử lý đồ họa của máy tính, trong một dự án có nhiều người tình nguyện cùng tìm kiếm. Theo chứng minh trong truyện này, vẫn còn số nguyên tố lớn hơn.
 
 *Nguồn: Great Internet Mersenne Prime Search, thông cáo ngày 21 tháng 10 năm 2024, mersenne.org.*

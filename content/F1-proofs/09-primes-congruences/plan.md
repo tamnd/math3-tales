@@ -14,7 +14,7 @@ The days: Monday 9.1, Tuesday 9.2, Wednesday 9.3, Thursday 9.4, Friday morning 9
 | 9.1 | A composite number can divide a product and none of the factors | If 6 divides a product, it divides a factor | 36 parcels in red bags, 4 streets, 9 houses |
 | 9.1 | Euclid's lemma, with its reason from Chapter 8 | "It cannot split" is already a proof | Two villages, take away seven streets |
 | 9.2 Infinitely many primes | A finite list of primes always misses one | A long list has all of them in the end | The closed album and the letter to the product plus one |
-| 9.2 | The product plus one leaves the rest 1 for each prime of the list | One must know the list | Alice never opens the album |
+| 9.2 | The product plus one leaves remainder 1 for each prime of the list | One must know the list | Alice never opens the album |
 | 9.2 | The new number itself need not be prime | Product plus one is prime | 30031 = 59 · 509 |
 | 9.2 | The new prime need not be larger than the old ones | One gets the next prime | The album 2, 7 gives 15 |
 | 9.2 | A direct construction, and not a proof by contradiction | One must suppose that the list is complete | She adds a page and Alice writes the next letter |

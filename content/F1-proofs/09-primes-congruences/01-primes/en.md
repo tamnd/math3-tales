@@ -58,7 +58,7 @@ One could try each number of rows from 2 to 22. That is a real proof, because th
 
 The four can be saved as well. Four rows are two double rows, so if two rows leave something over, four rows cannot come out even. There remain two tests: $23=2\cdot11+1$ and $23=3\cdot7+2$. Both fail, and now it is certain for all numbers of rows at once.
 
-A heap that can be laid only as a single row has a number with only two divisors, 1 and itself. (A divisor of a number goes into it without a rest, as in Chapter 8.) Such a number is called **prime**. A number that can be laid as a proper table is called **composite**.
+A heap that can be laid only as a single row has a number with only two divisors, 1 and itself. (A divisor of a number goes into it without a remainder, as in Chapter 8.) Such a number is called **prime**. A number that can be laid as a proper table is called **composite**.
 
 Which ones are prime? Oliver guessed that it must be the odd numbers, because the even ones fall into two rows. But 9 lies in three rows of three, and 15 in three rows of five. And 2 is even, and prime all the same: two parcels make no table with at least two in each row. No other even number is prime.
 
@@ -138,7 +138,7 @@ In the evening the postmistress stamped the last letters. She has a stamp with a
 >
 > **Euclid's lemma.** Let $p$ be a prime. If $p\mid ab$, then $p\mid a$ or $p\mid b$.
 
-The sign $p\mid a$ is read "$p$ divides $a$" and means that $p$ goes into $a$ without a rest.
+The sign $p\mid a$ is read "$p$ divides $a$" and means that $p$ goes into $a$ without a remainder.
 
 The second sentence is Alice's walk round the table. In $n=ab$ let $a$ be the smaller side, or equal to the other. Then $a\cdot a\le a\cdot b=n$. Each number from 2 up has a prime divisor (Chapter 7), so there is a prime $p$ that divides $a$. It divides $n$ too, and $p\cdot p\le a\cdot a\le n$.
 
