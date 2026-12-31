@@ -54,6 +54,7 @@ if __name__ == '__main__':
     assert sum(10 * k * c for k, c in enumerate(CROSSINGS)) == 550 and low(10) == F(550, 36) and round(float(low(10)), 2) == 15.28
     assert [round(float(low(h)), 2) for h in (5, 1, F(1, 10))] == [17.57, 19.5, 19.95]
     assert all(low(h) < 20 < low(h) + F(h) for h in (10, 5, 1, F(1, 10)))
+    assert all(low(h) == 20 - F(h) / 2 + F(h) ** 2 / 360 for h in (20, 10, 5, 2, 1, F(1, 10)))
     # the integral by its antiderivative and by thin strips
     assert F(30 * 60 ** 2 - F(60 ** 3, 3), 1800) == MEAN and abs(integral(lambda x: x * (60 - x) / 1800, 0, 60) - 20) < 1e-6
     # pulls to the two sides of 20, and of the middle 30
@@ -67,7 +68,7 @@ if __name__ == '__main__':
     assert [round(1 / beyond(10 ** k)) for k in (1, 2, 3)] == [32, 314, 3142] and abs(beyond(1) - .25) < 1e-12
     assert abs(integral(lambda x: x / (pi * (1 + x * x)), 0, 100, 200_000) - pull(0, 100)) < 1e-4
     assert abs(cut(1000, 1000)) < 1e-12 and round(cut(1000, 2000), 2) == .22 and round(cut(1000, 10_000), 2) == .73
-    assert round(cut(2000, 1000), 2) == -.22
+    assert round(cut(2000, 1000), 2) == -.22 and round(cut(100, 200), 2) == .22 and round(cut(100, 1000), 2) == .73
     # running means, 10,000 draws: an illustration
     a = running(delay, 10_000, 7)
     b = running(spot, 10_000, 7)

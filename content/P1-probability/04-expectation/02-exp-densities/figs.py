@@ -48,13 +48,13 @@ def finger(s, x, y):
 
 def log_and_wedge(t, num):
     s = Sheet(700, 330)
-    s.plane(80, 280, 9.3, (0, 60), (0, 1), grid=False, step=10, unit_y=1, numbers=False)
+    s.arrow(80, 280, 664, 280, GREY, 1.5, head=8)
     v = 7000
+    s.poly([(80, 280), (80, 280 - float(thick(0)) * v), (80 + 558, 280)], WOOD, DARK, 2.5, opacity=.3)
     for k, c in enumerate(CROSSINGS):
         h = c / 360 * v
-        s.rect(80 + 93 * k, 280 - h, 93, h, BLUE, '#fff', 1.5, opacity=.28)
+        s.rect(80 + 93 * k, 280 - h, 93, h, BLUE, '#fff', 1.5, opacity=.18)
         s.text(80 + 93 * k + 46, 268 if c > 1 else 236, t['of'].format(c), size=15, bold=True)
-    s.poly([(80, 280), (80, 280 - float(thick(0)) * v), (80 + 558, 280)], WOOD, DARK, 2.5, opacity=.35)
     for k in range(7):
         s.text(80 + 93 * k, 300, num(10 * k), GREY, size=14)
     s.line(74, 280 - v / 30, 80, 280 - v / 30, GREY, 1.5)

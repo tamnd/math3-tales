@@ -17,7 +17,7 @@ What Mr Edmund did have was the log of 36 crossings, in pieces of ten minutes:
 |---|---:|---:|---:|---:|---:|---:|
 | Crossings | 11 | 9 | 7 | 5 | 3 | 1 |
 
-Each number is smaller by 2 than the one before, and so we choose a simple model. The chance has a **thickness** which is greatest at 0 and falls in a straight line to nothing at 60. At $x$ minutes it is $\frac{60-x}{1800}$. The $1800$ makes everything together 1, for a triangle of the length $60$ and the height $\frac{60}{1800}=\frac1{30}$ has the area 1. A thickness is not a chance. A chance is an area: a delay between 0 and 10 has the chance $\frac{11}{36}$, which is the area of the first piece, just as in the log.
+Each number is smaller by 2 than the one before, and so we choose a simple model. The chance has a **thickness** which is greatest at 0 and falls in a straight line to nothing at 60. A thickness is not a chance. A chance is an area, and the whole area must be 1. A triangle with the length $60$ has the area 1 if its height is $\frac1{30}$, because half of $60\cdot\frac1{30}$ is 1. So the thickness is $\frac1{30}$ at 0, half of that at 30, and at $x$ minutes it is $\frac{60-x}{60}\cdot\frac1{30}=\frac{60-x}{1800}$. The area of the first piece, from 0 to 10, is then $\frac{11}{36}$, just as in the log.
 
 The carpenter made a model of it from wood, as long as an arm, thick at one end and running out to a sharp edge at the other. Such a thing is called a wedge. Now nothing hangs on hooks. The wood itself is the weight, and there is a little of it everywhere.
 
@@ -25,13 +25,13 @@ The carpenter made a model of it from wood, as long as an arm, thick at one end 
 
 Where must the finger stand? Oliver said 30, because the wedge goes from 0 to 60. It fell towards the thick end at once, for three quarters of the wood lie to the left of 30. Then he did something cleverer. He looked for the mark that has just half of the wood on each side, at about $17.6$ minutes, and put his finger there. The wedge fell again, this time towards the thin end.
 
-That surprised everybody. Two halves of the same weight, and yet no balance! But the halves do not lie at the same distance. The left half is short and lies close to the finger. The right half is long, and its last bits lie far away. A finger does not feel only how much wood there is. It feels how much, times how far.
+That surprised everybody. Two halves of the same weight, and yet no balance! But the halves do not lie at the same distance. The left half is short and lies close to the finger. The right half is long, and its last bits lie far away. What the finger feels is how much wood there is, times how far away it lies.
 
 ![Figure 2. Three places for the finger. Only at 20 is the wedge level.](figs/02-en.svg)
 
 ## Saw it into strips
 
-In 4.1 we knew what to do: value times weight, and add up. So Alice sawed. She cut the wedge at every ten minutes and got six pieces, with the weights $\frac{11}{36},\frac9{36},\frac7{36},\frac5{36},\frac3{36},\frac1{36}$. Then she hung each piece from a hook at its left edge, at 0, 10, 20 and so on. This means that she rounds each delay down to full tens. Now the rod had hooks, and she could calculate as before:
+In 4.1 we knew what to do: value times weight, and add up, with every pull measured from 0. So Alice sawed. She cut the wedge at every ten minutes and got six pieces, with the weights $\frac{11}{36},\frac9{36},\frac7{36},\frac5{36},\frac3{36},\frac1{36}$. Then she hung each piece from a hook at its left edge, at 0, 10, 20 and so on. This means that she rounds each delay down to full tens. Now the rod had hooks, and she could calculate as before:
 
 $$\frac{0\cdot11+10\cdot9+20\cdot7+30\cdot5+40\cdot3+50\cdot1}{36}=\frac{550}{36}\approx15.28$$
 
@@ -46,13 +46,13 @@ This price is too low, because she had shortened every delay. But she had shorte
 
 ![Figure 3. Strips of ten and of five minutes. Each strip hangs from its left edge, so the rod with thinner strips is a better copy of the wedge.](figs/03-en.svg)
 
-The prices climb, and the room that is left for the true price shrinks to nothing. Only one number fits into the room of every line, however thin the strips become. It is 20, a third of the way from the thick end to the thin one. (Take a wedge-shaped piece of cheese and try.)
+The prices climb, and the true price is caught in a gap that shrinks to nothing. But which number is it? For strips of $h$ minutes the price is always $20-\frac h2+\frac{h^2}{360}$. (We take this formula on trust, but you can test it: for $h=10$ it gives $20-5+0.28=15.28$.) When $h$ shrinks to nothing, only 20 is left. This is a third of the way from the thick end to the thin one, and a wedge-shaped piece of cheese will confirm it. (That $17.57$ lies so near to the half point $17.6$ is an accident.)
 
-Now look at one thin strip at the mark $x$. Its weight is thickness times width. Its pull is $x$ times thickness times width. The whole is the sum of all these pulls, for strips that become thinner and thinner. A sum of this sort is called an **integral**. It is an area made of thin boards, and N1 tells how to find it without sawing. If $f(x)$ is the thickness at $x$, one writes
+Now look at one thin strip at the mark $x$. Its weight is thickness times width. Its pull is $x$ times thickness times width. The whole is the sum of all these pulls, for strips that become thinner and thinner. A sum of this sort is called an **integral**. It is an area made of thin boards, and N1, the volume on calculus, tells how to find it without sawing. If $f(x)$ is the thickness at $x$, one writes
 
 $$\mathbb{E}[X]=\int_{-\infty}^{\infty}x\,f(x)\,dx$$
 
-The sign $\int$ is a stretched S, for "sum". The $dx$ is the width of a strip. The two ends say that we go over the whole line, and where there is no wood, $f$ is 0 and nothing is added. For the wedge we get $\int_0^{60}x\cdot\frac{60-x}{1800}\,dx=20$. The company pays 20 pennies, and Mr Edmund's rule from the rod is still in force: value times weight, all added up.
+The sign $\int$ is a stretched S, for "sum". The $dx$ is the width of a strip. The two ends say that we go over the whole line, and where there is no wood, $f$ is 0 and nothing is added. For the wedge we have just found $\int_0^{60}x\cdot\frac{60-x}{1800}\,dx=20$. The company pays 20 pennies, and the rule from the rod is still in force: value times weight, all added up.
 
 ::: {.verse}
 **The Wedge**
@@ -64,7 +64,7 @@ The sign $\int$ is a stretched S, for "sum". The $dx$ is the width of a strip. T
 |
 | I moved to the mark where the halves weigh the same.
 | It fell on the thin side, and I got the blame.
-| For wood at the end has the longer to sway,
+| For wood pulls the harder the farther away,
 | And level it lies at a third of the way.
 :::
 
@@ -74,7 +74,7 @@ So a board has three interesting places: where it is thickest, where half of the
 
 ![Figure 4. A flat board, the wedge, and a board with a long tail. The finger marks the mean, and the dashed line cuts the wood into two equal halves.](figs/04-en.svg)
 
-If a board is equally thick everywhere from 0 to 60, the half and the balance are both in the middle, at 30. The third board belongs to the post. A letter needs any number of days, and the thickness falls to half of its size in every $6.9$ days, without ever reaching 0. Half of the letters are there after $6.9$ days. But the mean is 10 days, because of the few that travel for a month. (This board is called **exponential**, and N1 has the tool for its integral.) If the postmaster says "half of our letters need less than a week", and Mr Edmund says "I wait ten days on average", then nobody is lying, and it is still a quarrel.
+If a board is equally thick everywhere from 0 to 60, the half and the balance are both in the middle, at 30. The third board belongs to the post. A letter needs any number of days, and the thickness falls to half of its size in every $6.9$ days, without ever reaching 0. Half of the letters are there after $6.9$ days. But the mean is 10 days, because some letters need two or three weeks, or more. (This board is called **exponential**. We take its two numbers on trust here, because the integral needs a tool from N1.) If the postmaster says "half of our letters need less than a week", and Mr Edmund says "I wait ten days on average", then both of them are right.
 
 ## The lamp and the long wall
 
@@ -82,23 +82,30 @@ The last customer of the day was the harbour master. On the quay stands a lamp t
 
 "That is free," said Oliver. "Left is like right. It must balance at 0."
 
-It sounded sensible. The carpenter began to make the board for it, thick in the middle and thinner on both sides, but a lamp that stands almost along the wall throws its spot far away, and so the board had no end on either side. At four o'clock it went out of the window. At half past five it reached the post office, where it knocked over a pile of express letters, and Mr Edmund did not send an apology.
+It sounded sensible. The carpenter began to make the board, thick in the middle and thinner on both sides. But a lamp that points almost along the wall throws its spot very far away, and so the board had no end on either side. He stopped when it stood out of both windows.
 
 ![Figure 5. The lamp and the wall, seen from above. Equal steps of the angle make longer and longer steps on the wall.](figs/05-en.svg)
 
-Meanwhile Alice asked for the pull of the right half alone. We measure in hundreds of paces. The thickness at $x$ is then $\frac1{\pi(1+x^2)}$, which is a result about angles that we take from the handbook. With it a machine can add up the strips from 0 to some mark:
+Meanwhile Alice asked for the pull of the right half alone. We measure in hundreds of paces. The thickness at $x$ is then $\frac1{\pi(1+x^2)}$, which is a result about angles that we take on trust. With it a machine can add up the strips from 0 to some mark:
 
 | Right half up to the mark | 10 | 100 | 1000 | 10,000 |
 |---|---:|---:|---:|---:|
 | Pull | 0.73 | 1.47 | 2.20 | 2.93 |
 
-Each new stretch is ten times as long as the last and adds the same amount again, about $0.73$. The reason is in the thickness. Ten times farther out, the wood is about a hundred times thinner. But the stretch is ten times as wide, and the wood on it is ten times as far from the finger, and that makes up for it. There are endlessly many such stretches, so the pull of the right half grows past every number. The left half does the same.
+Each new stretch is ten times as long as the last and adds the same amount again, about $0.73$. The reason is in the thickness. Ten times farther out, the wood is about a hundred times thinner. But the stretch is ten times as wide, and the wood on it is ten times as far from the middle, and that makes up for it. There are endlessly many such stretches, so the pull of the right half grows past every number. The left half does the same.
 
-And now Oliver's 0 does not hold. Saw the endless board off at the same distance left and right, and what is left balances at 0. But saw it off on the right at twice the distance, and the sum of the pulls is $0.22$, however far out you go. At ten times the distance it is $0.73$. The spot has not changed, only the saw. A number that depends on where somebody saws is not a property of the lamp. So this board has **no mean**, although its two sides look the same.
+And now Oliver's 0 does not hold. Let us saw the endless board off on both sides and add up the pulls that are left, to the right with a plus and to the left with a minus. On the right we can saw at the same distance as on the left, or farther out:
 
-![Figure 6. A machine drew 10,000 delays and 10,000 angles at random (start number 7) and took the average after each draw. The average delay settles near 20. The average place of the spot still jumps when a spot falls far out. This is an illustration and proves nothing.](figs/06-en.svg)
+| Sawn off on the left at | On the right at the same distance | At twice the distance | At ten times the distance |
+|---|---:|---:|---:|
+| 100 | 0 | 0.22 | 0.73 |
+| 1000 | 0 | 0.22 | 0.73 |
 
-This is why the condition from 4.1 returns. Make all pulls positive and add them up over the whole line. Only if this is finite does the board have a mean. The harbour master did not get a policy. He got a cup of tea, and the carpenter got the board back, or as much of it as the post office would release.
+You can check the last column with the table before: up to 1000 on the right the pull is $2.20$, up to 100 on the left it is $1.47$, and the difference is $0.73$. More wood does not help, for the three columns stay apart. A number that depends on where somebody saws is not a property of the lamp. So this board has **no mean**, although its two sides look the same.
+
+![Figure 6. A machine drew 10,000 delays and 10,000 angles at random and took the average after each draw. From one mark to the next there are ten times as many draws. The average delay settles near 20. The average place of the spot jumps whenever a spot falls far out. It ends near 0 here, but the next far spot can carry it away again. This is an illustration and proves nothing.](figs/06-en.svg)
+
+This is why the condition from 4.1 returns. Make all pulls positive and add them up over the whole line. Only if this is finite does the board have a mean. The harbour master did not get a policy. He got a cup of tea.
 
 ## The road so far
 
@@ -110,9 +117,9 @@ The next morning a lamp maker came in. "My lamps have oil for ten hours," he sai
 
 ## The mathematical secret
 
-> Let the chance number $X$ have the thickness (density) $f$. This means that $\mathbb{P}(a\le X\le b)$ is the area under $f$ from $a$ to $b$.
+> Let the random variable $X$ have the thickness (density) $f$. This means that $\mathbb{P}(a\le X\le b)$ is the area under $f$ from $a$ to $b$.
 >
-> **Mean:** if $\displaystyle\int_{-\infty}^{\infty}\lvert x\rvert\,f(x)\,dx$ is finite, then $\displaystyle\mathbb{E}[X]=\int_{-\infty}^{\infty}x\,f(x)\,dx$. If it is not finite, $X$ has no mean. For $X\ge0$ one then writes $\mathbb{E}[X]=\infty$.
+> **Mean:** if $\displaystyle\int_{-\infty}^{\infty}\lvert x\rvert\,f(x)\,dx$ is finite, then $\displaystyle\mathbb{E}[X]=\int_{-\infty}^{\infty}x\,f(x)\,dx$. If it is not finite, there is no such number. For $X\ge0$ one then writes $\mathbb{E}[X]=\infty$ and says that the mean is infinite. If both sides of 0 alone have an endless pull, $X$ has no mean at all, not even an infinite one.
 >
 > **Flat board from $a$ to $b$:** the thickness is $\dfrac1{b-a}$, and the mean is $\dfrac{a+b}2$.
 >
@@ -120,7 +127,7 @@ The next morning a lamp maker came in. "My lamps have oil for ten hours," he sai
 >
 > **The lamp (Cauchy):** the thickness is $\dfrac1{\pi(1+x^2)}$, and there is no mean.
 
-The letter $\lambda$, read "lambda", is a rate. The letters of the post have $\lambda=\frac1{10}$ for each day, and so their mean is 10 days. The number $e\approx2.718$ is the base of natural growth from N1.
+The letter $\lambda$, read "lambda", is called the rate. It is the thickness at 0, and the larger it is, the faster the board becomes thin. The letters of the post have $\lambda=\frac1{10}$, and so their mean is 10 days. The number $e\approx2.718$ is the base of the natural logarithm, known from N1.
 
 ## Alice's notebook
 
@@ -129,7 +136,7 @@ The letter $\lambda$, read "lambda", is a rate. The letters of the post have $\l
 | Mean of a thickness | A finger under a wedge | Find a fair price for a time or a length |
 | Strips | A saw that becomes finer | See that the integral is the old sum |
 | Half point and balance point | The wedge falls on the thin side | Do not mix up "half of them" and "on average" |
-| No mean | The board on its way to the post office | Test the pull of each side before you trust a symmetry |
+| No mean | The board that stands out of both windows | Test the pull of each side before you trust a symmetry |
 
 ## Think about it
 
@@ -138,7 +145,7 @@ The letter $\lambda$, read "lambda", is a rate. The letters of the post have $\l
 3. A board begins at 1 and has the thickness $\frac1{x^2}$ for all $x\ge1$. Its area is 1. Does it have a mean?
 
 ::: {.answers}
-**Answers.** 1. At 40. The wedge is the same, only seen in a mirror, so the finger is a third of the way from the thick end, 20 before 60. 2. From the left edge every price is too low, and from the right edge every price is too high, by at most one width. The truth is between them. Both ways lead to 20. 3. No finite one. The pull of a strip is $x\cdot\frac1{x^2}=\frac1x$ times its width. From 1 to 10, from 10 to 100 and so on, each stretch adds the same amount, as with the lamp. So the mean is infinite.
+**Answers.** 1. At 40. The wedge is the same, only seen in a mirror, so the finger is a third of the way from the thick end, 20 before 60. 2. From the left edge every price is too low, and from the right edge every price is too high, by at most one width. The truth is between them. Both ways lead to 20. 3. No finite one. The pull of a strip is $x\cdot\frac1{x^2}=\frac1x$ times its width. From 1 to 10, from 10 to 100 and so on, each stretch adds the same amount, as with the lamp. Here all the wood lies on one side of 0, so one says that the mean is infinite. For the lamp one cannot say even that, because there both sides pull without end.
 :::
 
 ## History notes
