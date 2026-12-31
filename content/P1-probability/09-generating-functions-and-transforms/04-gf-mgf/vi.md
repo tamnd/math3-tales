@@ -7,7 +7,7 @@ by: "Mảnh giấy dán cạnh chuông của kho lưu trữ"
 
 Trung bình cứ ba giờ thì chuông của kho lưu trữ reo một lần, và hình như chẳng bao giờ reo đúng lúc có người đợi. Chiều thứ Tư, ba người ngồi đợi. Cuốn gia phả nhà Quince đã gấp lại, nằm sẵn trên bàn với dải ruy băng của Oliver làm dấu trang, chỉ còn chờ người đến lấy.
 
-Ông giữ kho lạ gì kiểu chờ này. Thời gian chờ có cùng phân phối với tuổi thọ của chiếc đèn không biết già ở chương 6: dù đã đợi bao lâu, phần còn lại trung bình vẫn là ba giờ. Thế là ông mở gói bánh mì ra. Oliver thì không ngồi yên được. Cậu muốn treo thời gian chờ lên chiếc móc áo cuối cùng còn trống, để nhìn một lần là thấy cả kỳ vọng lẫn độ phân tán.
+Ông giữ kho lạ gì kiểu chờ này. Thời gian chờ có cùng phân phối với tuổi thọ của ngọn đèn không già đi ở chương 6: dù đã đợi bao lâu, phần còn lại trung bình vẫn là ba giờ. Thế là ông mở gói bánh mì ra. Oliver thì không ngồi yên được. Cậu muốn treo thời gian chờ lên chiếc móc áo cuối cùng còn trống, để nhìn một lần là thấy cả kỳ vọng lẫn độ phân tán.
 
 Nhưng các mấu trên móc áo mang số $0$, $1$, $2$, cứ thế tiếp. Còn người ta có thể đợi $2{,}5$ giờ, hay $2{,}51$ giờ. Những giá trị ấy treo vào đâu?
 
