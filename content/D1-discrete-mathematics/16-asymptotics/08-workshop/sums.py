@@ -70,6 +70,7 @@ if __name__ == '__main__':
     assert next(n for n in range(100, 300) if 2**(n / 10) > n * n) == 144
     T = lambda n, a: 1 if n == 1 else a * T(n // 2, a) + n
     print('T', [T(2**k, 3) for k in range(5)], [T(2**k, 2) for k in range(5)], T(1024, 3), T(1024, 2))
+    assert [16 * r**k for r in (1, 1.5) for k in range(5)] == [16] * 5 + [16, 24, 36, 54, 81] and (T(16, 2), T(16, 3)) == (80, 211)
     crates = [13, 22, 8, 31, 17, 26]
     print('crates', [c for k in range(7) for c in combinations(crates, k) if sum(c) == 64], 2**6)
     print('deepest', {v: widest(SOUP['WAYS'], 'H', v) for v in 'ABCDEF'})

@@ -49,7 +49,7 @@ Tales.start('settle-island', (box, lang) => {
     picks.forEach((b, i) => b.setAttribute('aria-pressed', String('ABCDEF'[i] in done)));
     const n = Object.keys(done).length - 1;
     const goal = vi ? `Đã chốt ${n} trong 6 đảo. Đảo nào tiếp theo?` : `Settled: ${n} of 6 islands. Which one is next?`;
-    const end = vi ? `Cả sáu đảo đã chốt, với ${misses} lần đoán sai. Các đường đậm là cây các đường ngắn nhất.` : `All six islands are settled, with ${misses} wrong ${misses === 1 ? 'guess' : 'guesses'}. The thick lines are the tree of shortest ways.`;
+    const end = vi ? `Cả sáu đảo đã chốt, với ${misses} lần đoán sai. Các đường đậm là cây đường đi ngắn nhất.` : `All six islands are settled, with ${misses} wrong ${misses === 1 ? 'guess' : 'guesses'}. The thick lines are the tree of shortest ways.`;
     say.textContent = note + (n < 6 ? goal : end);
   }
   box.append(svg, say, el('div', { class: 'row' }, ...picks), el('div', { class: 'row' }, again)); reset();

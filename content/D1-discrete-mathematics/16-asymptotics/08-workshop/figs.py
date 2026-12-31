@@ -16,7 +16,7 @@ TEXT = {
     'vi': dict(harbour='cảng', chart='hải đồ', below='cm',
                names=['đếm', 'cờ hiệu', 'bậc thang', 'bồ câu', 'thư', 'lát đường', 'dây phơi', 'đi thuyền', 'bản đồ', 'nước ròng', 'ánh sáng', 'việc làm', 'thợ sơn', 'sáu chỗ', 'trời mưa', 'một vòng'],
                titles=['Cảng H và các đảo từ A đến F với mười lối: H đến A 12, H đến C 2, H đến E 9, A đến C 6, C đến E 2, A đến D 5, B đến C 7, B đến D 3, D đến F 2, B đến F 8',
-                       'Tấm lưới dây treo từ nút H, sáu đoạn căng và năm đoạn chùng, kèm thước xen-ti-mét',
+                       'Tấm lưới dây treo từ nút H, sáu đoạn căng và năm đoạn chùng, kèm thước xăng-ti-mét',
                        'Hai hải đồ, mỗi tấm mười một đảo. Tấm thứ nhất có lối từ 1 đến 5, tấm thứ hai có lối từ 6 đến 7', 'Mười sáu hòn đảo đánh số thành vòng, đảo nào cũng nối với đảo kế tiếp, và 16 nối với 1']),
 }
 
@@ -63,8 +63,8 @@ def strings(t, num):
 def charts(t, num):
     s = Sheet(700, 340)
     for k, ways in enumerate((ONE, TWO)):
-        x0 = 178 + 344 * k
-        at = {v: (x0 + 78 * x, 185 - 68 * y) for v, (x, y) in ISLAND.items()}
+        x0 = 170 + 360 * k
+        at = {v: (x0 + 72 * x, 185 - 68 * y) for v, (x, y) in ISLAND.items()}
         for a, b in ways:
             s.line(*at[a], *at[b], GREY, 2)
         for v, (x, y) in at.items():
