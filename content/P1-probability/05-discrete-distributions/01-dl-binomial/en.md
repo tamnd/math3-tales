@@ -9,7 +9,7 @@ The crown of this town hangs on a hook in the lot house, between an umbrella and
 
 A king has only one duty, and he may pass it on. The street of the king bakes the crown cake for that day. It has three floors and has to feed the whole town.
 
-Alice and Oliver were staying in Lantern Street, where ten people live. The street therefore has ten lots in the urn, and it also has a very small larder. At the beginning of a month, which in the lot house always has 30 mornings, the street has to order its flour. To have none in the house on a crown day would be a disgrace. To order for thirty cakes would be madness. The ten had been arguing since breakfast.
+Alice and Oliver were staying in Lantern Street, where ten people live. The street therefore has ten lots in the urn, and it also has a very small larder. At the beginning of a month, which in the lot house always has 30 mornings, the street has to order its flour. If the crown comes and there is no flour, the street is ashamed. If it orders flour for thirty cakes, the mice will eat it. The ten had been arguing since breakfast.
 
 ![Figure 1. The 500 lots in the urn. The ten orange ones belong to Lantern Street.](figs/01-en.svg)
 
@@ -42,15 +42,15 @@ Take the first strip. A box with a crown can be filled in one way, by the lanter
 
 The chance of two crowns is $\frac{24}{81}$, which is about $0.296$. We can also find it without counting ways. A crown has the chance $\frac13$ and an empty box has $\frac23$. The lot goes back and the cup is stirred, so the trials are **independent**: what came before does not change the chances of the next draw. For independent trials we may multiply. One strip with two crowns has the chance $(\frac13)^2(\frac23)^2=\frac4{81}$, and there are six of them.
 
-This recipe works for each fixed number $n$ of independent trials with the same $p$. Mathematicians write $\binom nk$, read "$n$ choose $k$", for the number of strips of $n$ boxes with exactly $k$ crowns. If $X$ is the number of successes, then
+This recipe works for each fixed number $n$ of independent trials with the same $p$. Mathematicians write $\binom nk$, read "$n$ choose $k$", for the number of strips of $n$ boxes with exactly $k$ crowns. Let $X$ be the number of successes. We know its value only after the last draw, and such a number is a **random variable**, as in Chapter 3. We write $\mathbb{P}(X=k)$ for the chance that $X$ has the value $k$. Then
 
 $$\mathbb{P}(X=k)=\binom nk\,p^k(1-p)^{n-k}$$
 
-The complete list of the values of $X$ with their chances is its **distribution**, or law. Such a law gives no orders. It only says how likely each value is. A law of this form is the **binomial distribution** $\operatorname{Bin}(n,p)$. The chances add up to 1, because each way has some number of crowns and is counted in exactly one line.
+The complete list of the values of $X$ with their chances is its **distribution**, or law. A law of this form is the **binomial distribution** $\operatorname{Bin}(n,p)$. The chances add up to 1, because each way has some number of crowns and is counted in exactly one line.
 
 ## Sixty per cent of what?
 
-For Lantern Street $p=\frac{10}{500}=\frac1{50}$ and $n=30$. There is one strip without any crown, and it has the chance $(\frac{49}{50})^{30}\approx0.545$. The other lines come from the same formula. To see them as months, imagine 1000 months that are divided exactly as the chances say. No real calendar promises to be so tidy.
+For Lantern Street $p=\frac{10}{500}=\frac1{50}$ and $n=30$. There is one strip without any crown, and it has the chance $(\frac{49}{50})^{30}\approx0.545$. For two crowns we choose two of the 30 boxes. The first can be any of 30 and the second any of the 29 others, and each pair is found twice in this way. So there are $\binom{30}2=\frac{30\cdot29}2=435$ strips. Each has the chance $(\frac1{50})^2(\frac{49}{50})^{28}\approx0.000227$, and $435\cdot0.000227\approx0.099$. The other lines come from the same formula. To see them as months, imagine 1000 months that are divided as the chances say, rounded to whole months. No real calendar is so tidy.
 
 | Crowns in the month | Chance | Of 1000 months | Crowns in these months |
 |---:|---:|---:|---:|
@@ -64,7 +64,7 @@ For Lantern Street $p=\frac{10}{500}=\frac1{50}$ and $n=30$. There is one strip 
 
 So 455 months of 1000 have a crown, and not 600. In more than half of the months the street gets nothing at all.
 
-Where is Oliver's 60? Look at the last column. The thousand months have about 600 crowns, but some months take two or three of them, and what they take is missing elsewhere. Oliver had found $0.6$, and it is the **mean** number of crowns in a month. He took it for the chance of getting at least one. A second test shows the difference. In 100 mornings his method would give a chance of 200 per cent, while a mean of 2 crowns is perfectly healthy.
+Where is Oliver's 60? Look at the last column. The thousand months have 601 crowns (without rounding it would be 600), but some months take two or three of them, and what they take is missing elsewhere. Oliver had found $0.6$, and it is the **mean** number of crowns in a month. He took it for the chance of getting at least one. A second test shows the difference. In 100 mornings his method would give a chance of 200 per cent, while a mean of 2 crowns is perfectly healthy.
 
 ![Figure 4. The 601 crowns of the table fall into 455 months. The rest of the months stay empty.](figs/04-en.svg)
 
@@ -72,9 +72,9 @@ Where is Oliver's 60? Look at the last column. The thousand months have about 60
 **Six Tenths of a Crown**
 
 | They promised the street six tenths of a crown,
-|     So the baker got out his rule,
-| And he wondered which part of a crown would come down,
-|     The rim or the points or the jewel.
+|     And the baker began to fret,
+| For he wondered which part of a crown would come down,
+|     And which would be owing him yet.
 |
 | But a crown never comes to a street by the slice:
 |     It is whole, or it isn't there.
@@ -82,13 +82,13 @@ Where is Oliver's 60? Look at the last column. The thousand months have about 60
 |     And six tenths is the average share.
 :::
 
-The mean needs no table. A single morning brings 1 crown with the chance $\frac1{50}$ and 0 crowns otherwise, so its mean is $\frac1{50}$. The mean of a sum is the sum of the means, as in Chapter 4, and so 30 mornings have the mean $30\cdot\frac1{50}=0.6$. In general the mean is $np$. This step does not even need independence, which is a great comfort when one has forgotten to stir.
+The mean needs no table. A single morning brings 1 crown with the chance $\frac1{50}$ and 0 crowns otherwise, so its mean is $\frac1{50}$. The mean of a sum is the sum of the means, as in Chapter 4, and so 30 mornings have the mean $30\cdot\frac1{50}=0.6$. In general the mean is $np$. This step does not need independence. It needs only that each single morning has the chance $\frac1{50}$.
 
 ## Up the stairs and down again
 
 Why do the lines of the table shrink so fast? Go from no crown to one. The empty strip becomes 30 different strips, since the crown can stand in any box. But in each of them one factor $\frac{49}{50}$ has become $\frac1{50}$, so each has only $\frac1{49}$ of the old chance. Together that is the factor $\frac{30}{49}\approx0.61$, and $545\cdot0.61$ is about 334.
 
-From one crown to two there are 29 free boxes. But each strip with two crowns is made twice in this way, once from each of its crowns, so the factor is $\frac{29}{2}\cdot\frac1{49}\approx0.30$. After $k$ crowns there are $30-k$ free boxes and each new strip is made $k+1$ times. The factor of the step is
+From one crown to two there are 29 free boxes. But now each new strip is made twice. The strip with crowns in the boxes 3 and 8 comes from the strip with a crown in 3 and also from the strip with a crown in 8. So the factor is $\frac{29}{2}\cdot\frac1{49}\approx0.30$. After $k$ crowns there are $30-k$ free boxes, and a new strip has $k+1$ crowns, each of which may be the one that came last. So it is made $k+1$ times, and the factor of the step is
 
 $$\frac{30-k}{k+1}\cdot\frac1{49}$$
 
@@ -98,7 +98,7 @@ With each step the top gets smaller and the bottom gets larger, so the factor go
 
 ## How far from the mean?
 
-Chapter 4 measured how far a number usually lies from its mean by the variance and its root, the standard deviation. For one morning the variance is $p(1-p)$, and for independent mornings the variances add up to $np(1-p)$. For one month that is $30\cdot\frac1{50}\cdot\frac{49}{50}=0.588$, and the root is about $0.77$. With more mornings something curious happens:
+How far does a number usually lie from its mean? Chapter 4 takes the distance from the mean, squares it, and takes the mean of these squares. This is the variance, and its root is the standard deviation. For one morning the distance is $1-p$ with the chance $p$, and $p$ with the chance $1-p$. So the variance is $p(1-p)^2+(1-p)p^2=p(1-p)$, because $(1-p)+p=1$. For independent mornings the variances may be added, as Chapter 4 shows, and the sum is $np(1-p)$. For one month that is $30\cdot\frac1{50}\cdot\frac{49}{50}=0.588$, and the root is about $0.77$. With more mornings something curious happens:
 
 | Mornings | Mean number of crowns | Standard deviation of the number | Standard deviation of the share |
 |---:|---:|---:|---:|
@@ -106,7 +106,7 @@ Chapter 4 measured how far a number usually lies from its mean by the variance a
 | 120 | 2.4 | 1.53 | 0.0128 |
 | 3000 | 60 | 7.7 | 0.0026 |
 
-The share is the number of crowns divided by the number of mornings, and its mean is always $\frac1{50}=0.02$. A hundred times as many mornings make the spread of the number ten times as large, because the root of 100 is 10. The spread of the share is then ten times smaller. So the street knows less and less about the number of its crowns, and more and more about its share.
+The share is the number of crowns divided by the number of mornings, and its mean is always $\frac1{50}=0.02$. A hundred times as many mornings make the spread of the number ten times as large, because the root of 100 is 10. The spread of the share is then ten times smaller. So over a long time the street can guess the number of its crowns less exactly, and its share more exactly.
 
 ![Figure 6. The band of one standard deviation on both sides of the mean, on the left for the number and on the right for the share.](figs/06-en.svg)
 
@@ -122,7 +122,7 @@ The binomial law has asked for a fixed number of trials, the same chance each ti
 
 The urn of the lot house keeps all three promises. Lantern Street looked at the table once more. With flour for one cake it would be safe in $545+334=879$ of 1000 months, and with flour for two cakes in 978. It ordered for two.
 
-That month brought no crown at all. The flour was not a mistake, because the street had bought it against a chance and not against a certainty, and there were pancakes for weeks. Oliver washed up. He would have been wise not to bet even in a month with three crowns.
+That month brought no crown at all. There were pancakes for weeks, and nobody was sorry about the flour, since 455 of 1000 such months do have a crown. Oliver washed up. His 60 per cent were wrong, whether a crown came or not.
 
 ## The road so far
 
@@ -142,8 +142,8 @@ That month brought no crown at all. The flour was not a mistake, because the str
 |     Though every share is small.
 |
 | But put the lot back when it's read,
-|     And stir it, come what may,
-| Or else the strips have other weights,
+|     And stir them well each day,
+| Or other weights will come instead,
 |     And all of this goes astray.
 :::
 
@@ -165,7 +165,7 @@ Thirty mornings were fixed, and the crowns were counted. Oliver, with his arms i
 >
 > The law rises while this factor is above $1$ and falls when it is below $1$.
 
-How to read the signs: $\mathbb{P}(X=k)$ is the chance that the number $X$ has the value $k$. The number $\binom nk$ says in how many ways one can choose $k$ of $n$ boxes, and it is $\frac{n!}{k!\,(n-k)!}$ with $n!=1\cdot2\cdots n$ and $0!=1$. The letter $\mathbb E$ stands for the mean, which is also called the expected value. Nobody has to expect it, and a month never has $0.6$ crowns.
+How to read the signs: the number $\binom nk$ says in how many ways one can choose $k$ of $n$ boxes, and it is $\frac{n!}{k!\,(n-k)!}$ with $n!=1\cdot2\cdots n$ and $0!=1$. The letter $\mathbb E$ stands for the mean, which is also called the expected value, although no month ever has $0.6$ crowns. $\operatorname{Var}$ stands for the variance.
 
 ## Alice's notebook
 
@@ -174,8 +174,8 @@ How to read the signs: $\mathbb{P}(X=k)$ is the chance that the number $X$ has t
 | Bernoulli trial | One lot is drawn, crown or no crown | Take a count apart into small pieces |
 | Binomial law | Six strips, each with the same four ways | Count successes in a fixed number of trials |
 | Mean $np$ | 600 crowns in 1000 months | Know what comes on average |
-| Factor of a step | Stairs that go up once and down once | See where the most likely number is |
-| Spread | The number strays more, the share strays less | Judge whether a count is odd |
+| Factor of a step | Stairs that may climb first, and then only go down | See where the most likely number is |
+| Spread | The number strays more, the share strays less | Know how far from the mean a count usually lies |
 
 ## Think about it
 

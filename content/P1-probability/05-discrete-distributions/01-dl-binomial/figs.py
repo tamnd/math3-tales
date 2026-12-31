@@ -9,7 +9,7 @@ from sums import CUP, DAYS, SPREADS, THOUSAND, binomial
 TEXT = {
     'en': dict(
         lots='500 lots', ours='10 lots of Lantern Street', four='1 · 1 · 2 · 2 = 4 ways', other='4 ways', crowns='crowns',
-        months='1000 months', none='no crown', some='months with a crown', all='crowns in these months', street=['one fiftieth of the lots', 'one tenth of the lots', 'one half of the lots'],
+        months='1000 months', none='no crown', some='months with a crown', all='crowns in these months', street=['Lantern Street, one fiftieth of the lots', 'one tenth of the lots', 'one half of the lots'],
         number='number of crowns', share='share of the mornings', days='{} mornings',
         road=[('One draw', 'crown or no crown'), ('A strip', 'multiply along the boxes'), ('All strips', 'count them, then add'),
               ('The mean', '30 times one fiftieth'), ('The spread', 'grows only as a root'), ('Three promises', 'fixed, same p, independent')],
@@ -19,7 +19,7 @@ TEXT = {
     'vi': dict(
         lots='500 lá thăm', ours='10 lá của phố Đèn Lồng', four='1 · 1 · 2 · 2 = 4 cách', other='4 cách', crowns='vương miện',
         months='1000 tháng', none='không có vương miện', some='tháng có vương miện', all='vương miện của các tháng ấy',
-        street=['một phần năm mươi số thăm', 'một phần mười số thăm', 'một nửa số thăm'],
+        street=['phố Đèn Lồng, một phần năm mươi số thăm', 'một phần mười số thăm', 'một nửa số thăm'],
         number='số vương miện', share='tỉ lệ buổi sáng có vương miện', days='{} buổi sáng',
         road=[('Một lần rút', 'có vương miện hay không'), ('Một dải', 'nhân dọc theo các ô'), ('Mọi dải', 'đếm rồi cộng lại'),
               ('Trung bình', '30 lần một phần năm mươi'), ('Độ lệch chuẩn', 'chỉ tăng theo căn bậc hai'), ('Ba lời hứa', 'định trước, cùng p, độc lập')],
@@ -100,10 +100,15 @@ def shapes(t, num):
         base = 128 + i * 152
         s.text(676, base - 84, name, at='end', bold=True)
         s.line(34, base, 676, base, GREY, 1.5)
+        top = max(range(31), key=lambda k: binomial(DAYS, p, k))
         for k in range(31):
             v = float(binomial(DAYS, p, k))
             if v > .0005:
                 s.rect(40 + k * 20.5, base - v * 200, 15, v * 200, ORANGE, r=1)
+            if k == top and i:
+                s.text(47.5 + k * 20.5, base - v * 200 - 6, num(v, 3), size=14)
+            elif k == top:
+                s.text(60 + k * 20.5, base - v * 200 + 14, num(v, 3), at='start', size=14)
             if k % 5 == 0:
                 s.text(47.5 + k * 20.5, base + 18, num(k), size=14)
     s.text(676, 474, t['crowns'], at='end', size=14)
@@ -120,7 +125,8 @@ def spread(t, num):
             low = max(m - d, 0)
             s.line(left, y, left + 260, y, PALE, 2)
             s.rect(left + low * unit, y - 9, (m + d - low) * unit, 18, BLUE, r=4, opacity=.4)
-            s.dot(left + m * unit, y, ORANGE, 5)
+            s.line(left + m * unit, y - 9, left + m * unit, y + 9, ORANGE, 3)
+            s.text(left + 264, y - 17, f'± {num(d, 2 if key == "number" else 4)}', at='end', size=14)
             s.text(left, y - 17, t['days'].format(n), at='start', size=14)
         s.line(left, 236, left + 260, 236, GREY, 1.5)
         for v in ((0, 20, 40, 60) if key == 'number' else (0, .02, .04)):
