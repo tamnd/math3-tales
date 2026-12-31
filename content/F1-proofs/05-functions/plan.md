@@ -14,10 +14,10 @@ The guest is Loxenn. He is seventy-nine, has a white moustache and has kept the 
 | 5.2 | Image and preimage of a set. The preimage keeps "and", "or" and "not". The image keeps "or" only | One hook on both lists means one coat on both lists | Oliver waits for the man who sings and plays the trumpet at the same time |
 | 5.3 | Composition, its order, the brackets that do not matter, the identity | The order of two steps does not matter | Double and take one away, in the wrong order: each coat hangs under the wet umbrella of its neighbour |
 | 5.4 | Injective, surjective, bijective, how to show and how to disprove each, counting, the drawer principle, composites | "No hook shared" and "no hook empty" are one wish | Six guests, seven hooks, no hook shared and no hook empty. So one coat was brought by no guest |
-| 5.5 | Inverse function: both round trips, one inverse at most, bijective if and only if there is an inverse, the reverse order, one-sided inverses | Each rule can be read backwards if one is clever | Hats that share a shelf by size do not find their owners again |
-| 5.6 | Sequences, finite lists, families, how many functions there are | A row of numbers is the heap of its numbers | The builder gets a slip without "up to" and numbers hooks as far as the harbour bridge |
-| 5.7 | Functions in Lean, two names for one coat, the backwards proof | Many examples are a proof | The clerk at the small window says "no" to a hundred good examples |
-| Workshop | Two faults that come together | One can always have one fault without the other | Three coats on three hooks |
+| 5.5 | Inverse function: both round trips, one inverse at most, bijective if and only if there is an inverse, the reverse order, one-sided inverses | Each rule can be read backwards if one is clever | Hats that share a shelf by colour do not find their owners again |
+| 5.6 | Sequences, finite lists, families, how many functions there are | A row of numbers is the heap of its numbers | The builder gets a slip without the words "up to forty" and numbers hooks as far as the harbour bridge |
+| 5.7 | Functions in Lean, two names for one coat, the backwards proof | Many examples are a proof | The clerk at the small window says "no" to a hundred good tickets. One gentleman stands in a list under two names |
+| Workshop, An Evening behind the Counter | Two faults that come together, two orders of beans, the sum of two dice | One can always have one fault without the other | Three coats on three hooks |
 
 ## Ideas of each section
 
@@ -38,8 +38,9 @@ The guest is Loxenn. He is seventy-nine, has a white moustache and has kept the 
 | 5.3 | Oliver asks for a number before there is a number | Water runs into the pocket of the neighbour | Can two guests ever get the same hook? |
 | 5.4 | Loxenn makes two wishes in one breath | The seventh coat | Can one go from the hook back to the guest? |
 | 5.5 | The last song is a machine that produces guests | A small gentleman under a large hat | What if the row of hooks has no end? |
-| 5.6 | Two words are missing on a slip | The builder on the harbour bridge | How does one convince somebody who only says yes or no? |
-| 5.7 | A window that is as large as a hymn book | A hundred examples and a "no" | the workshop |
+| 5.6 | Three words are missing on a slip | The builder on the harbour bridge | How does one convince somebody who only says yes or no? |
+| 5.7 | A window that is as large as a hymn book | A gentleman who was in the list twice | Can there be one fault and no more? |
+| Workshop | An evening with nothing to do until the last song | Loxenn puts on the seventh coat, and the finished list gets its hook | What if one thing is joined to many, or to itself? |
 
 ## What must agree
 
