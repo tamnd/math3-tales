@@ -1,4 +1,4 @@
-// How many pipes: the reader opens the pipes of an endless sum and decides when the bucket is right to one hundredth.
+// How many pipes: the reader opens the pipes of an endless sum and decides when the answer is right to one hundredth.
 Tales.start('enough-pipes', (box, lang) => {
   const { el, num } = Tales, vi = lang === 'vi', INK = '#3b3a36', GREY = '#8a8a8a', ORANGE = '#d9730d', BLUE = '#2a6fbb';
   const NEAR = 0.01, MOST = 40, TAPS = { 1: [Math.exp, 0, 1], 3: [Math.cos, 0, 2], 4: [Math.sin, 1, 2] };
@@ -11,7 +11,7 @@ Tales.start('enough-pipes', (box, lang) => {
   };
   const level = n => { let s = 0; for (let i = 0; i < n; i++) s += pipe(i).v; return s; };
   const far = n => Math.abs(level(n) - TAPS[tap][0](minute));
-  const svg = el('svg', { viewBox: '0 0 640 350', role: 'img', 'aria-label': vi ? 'Mỗi cột là lượng nước của một ống. Cột đi xuống là nước bị lấy đi.' : 'Each bar is what one pipe brings. A bar that goes down is water that is taken away.' });
+  const svg = el('svg', { viewBox: '0 0 640 350', role: 'img', 'aria-label': vi ? 'Mỗi cột là phần của một ống. Cột đi xuống là nước bị lấy đi.' : 'Each bar is what one pipe brings. A bar that goes down is water that is taken away.' });
   const say = el('p', { class: 'say', 'aria-live': 'polite' });
   const text = (x, y, s, at, fill = INK, size = 16) => el('text', { x, y, 'text-anchor': at, 'font-size': size, fill }, s);
   function draw() {
@@ -24,17 +24,18 @@ Tales.start('enough-pipes', (box, lang) => {
       kids.push(el('rect', { x: X0 + i * step + step * 0.15, y: a, width: step * 0.7, height: Math.max(1.5, b - a), fill: p.v > 0 ? BLUE : ORANGE }));
       if (open <= 20 || i % 5 === 0) kids.push(text(X0 + (i + 0.5) * step, 325, String(p.k), 'middle', GREY, 14));
     });
-    kids.push(el('line', { x1: X0, x2: X1, y1: y(0), y2: y(0), stroke: INK, 'stroke-width': 1.5 }), text(X1, 345, vi ? 'số của ống' : 'number of the pipe', 'end', GREY, 14));
+    kids.push(el('line', { x1: X0, x2: X1, y1: y(0), y2: y(0), stroke: INK, 'stroke-width': 1.5 }), text(X1, 345, vi ? 'số thứ tự của ống' : 'number of the pipe', 'end', GREY, 14));
     svg.replaceChildren(...kids);
   }
   function tell() {
     const last = pipe(open - 1), at = num(level(open), 4), v = num(last.v, 4);
-    let s = vi ? `Đã mở đến ống số ${last.k}. Ống này mang vào ${v} lít. Trong xô: ${at}. ` : `Open up to pipe ${last.k}. This pipe brings ${v} litres. In the bucket: ${at}. `;
+    const unit = tap === 1 ? (vi ? 'lít' : 'litres') : (vi ? 'mét' : 'metres');
+    let s = vi ? `Đã mở đến ống số ${last.k}. Ống này mang vào ${v} ${unit}. Cộng lại: ${at}. ` : `Open up to pipe ${last.k}. This pipe brings ${v} ${unit}. Together: ${at}. `;
     if (stopped) {
       const d = far(open), off = num(d, d < 1 ? 4 : 1);
-      if (d >= NEAR) s += vi ? `Còn lệch ${off} lít. Chưa đạt, hãy mở tiếp.` : `It is still ${off} litres off. Not right yet, go on.`;
-      else if (open > 1 && far(open - 1) < NEAR) s += vi ? `Chỉ lệch ${off} lít, đạt rồi. Nhưng dừng sớm hơn cũng được.` : `It is only ${off} litres off, and that is right. But you could have stopped earlier.`;
-      else s += vi ? `Chỉ lệch ${off} lít, và bớt một ống thì chưa đạt. Không dừng sớm hơn được.` : `It is only ${off} litres off, and with one pipe less it was not right. Nobody can stop earlier.`;
+      if (d >= NEAR) s += vi ? `Còn lệch ${off} ${unit}. Chưa đạt, hãy mở tiếp.` : `It is still ${off} ${unit} off. Not right yet, go on.`;
+      else if (open > 1 && far(open - 1) < NEAR) s += vi ? `Chỉ lệch ${off} ${unit}, đạt rồi. Nhưng dừng sớm hơn cũng được.` : `It is only ${off} ${unit} off, and that is right. But you could have stopped earlier.`;
+      else s += vi ? `Chỉ lệch ${off} ${unit}, và bớt một ống thì chưa đạt. Không dừng sớm hơn được.` : `It is only ${off} ${unit} off, and with one pipe less it was not right. Nobody can stop earlier.`;
     }
     say.textContent = s;
   }

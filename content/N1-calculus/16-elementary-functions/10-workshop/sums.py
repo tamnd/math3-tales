@@ -55,6 +55,9 @@ if __name__ == '__main__':
     for (_, v), row in zip(pipes(3, 5, 18), table, strict=True):
         total += v
         assert (round(v, 4), round(total, 4)) == row
+    for x in (1, 2, 5, 10):
+        k = CASES[1, x] + 1
+        assert x / (k + 1) < 1 / 3 and exp(x) - sum(v for _, v in pipes(1, x, k - 1)) < 1.5 * x**k / factorial(k)
     assert round(exp(10)) == 22026 and round(cos(5), 2) == .28 and round(sin(10), 2) == -.54
     assert list(RULE.values()) == [0, 6.9, 11, 13.9, 16.1, 17.9, 19.5, 20.8, 22, 23]
     assert round(10 * sinh(2), 1) == 36.3 and [round(5 * (cosh(x / 5) - 1), 1) for x in (0, 2.5, 5, 7.5, 10)] == [0, .6, 2.7, 6.8, 13.8]
@@ -62,7 +65,7 @@ if __name__ == '__main__':
     for half, part in ((10, .197), (17, .244)):
         a = hang(half, 10 * sinh(2))
         assert round((cosh(half / 2 / a) - 1) / (cosh(half / a) - 1), 3) == part
-    assert round(log(1000) / log(2), 2) == 9.97 and [round(log(n), 3) for n in (2, 3, 4, 6, 8, 9)] == [.693, 1.099, 1.386, 1.792, 2.079, 2.197]
+    assert round(log(1000) / log(2), 2) == 9.97 and [round(log(n), 3) for n in (2, 3, 4, 6, 8, 9)] == [.693, 1.099, 1.386, 1.792, 2.079, 2.197] and round(2 * 1.099, 3) == 2.198
     assert round(10**3 / 6, 1) == 166.7 and round(10**10 / factorial(10)) == 2756 and round(exp(-10), 6) == .000045
     assert [round(pi / 4 + k * pi, 3) for k in range(4)] == [.785, 3.927, 7.069, 10.21]
     assert int(100 / (2 * pi)) == 15 and round(100 - 30 * pi, 2) == 5.75 and round(cos(100), 3) == .862 and round(sin(100), 3) == -.506

@@ -9,11 +9,11 @@ Hai bể nước sau bức tường đã cãi nhau sáu mươi năm nay, và cã
 
 Hai bể đứng cạnh nhau trong bóng tối, bể 3 sau vòi thứ ba, bể 4 sau vòi thứ tư, nối với nhau bằng một sợi xích và một cái ống cong queo. Trên mỗi bể có một vạch đỏ ở ngang lưng chừng. Bác thợ ống nước đo mọi thứ từ vạch ấy: mức 0,5 là cao hơn vạch nửa mét, mức −0,5 là thấp hơn vạch nửa mét. Rồi bác ghi lại luật cãi nhau.
 
-*Mức nước bể 3 bằng bao nhiêu thì mỗi phút bể 4 dâng lên bấy nhiêu mét. Mức nước bể 4 bằng bao nhiêu thì mỗi phút bể 3 tụt xuống bấy nhiêu mét.* Mức mà âm thì mọi thứ đảo lại: khi bể 3 ở dưới vạch thì bể 4 tụt, còn khi bể 4 ở dưới vạch thì bể 3 dâng.
+*Mực nước bể 3 bằng bao nhiêu thì mỗi phút bể 4 dâng lên bấy nhiêu mét. Mực nước bể 4 bằng bao nhiêu thì mỗi phút bể 3 tụt xuống bấy nhiêu mét.* Mức mà âm thì mọi thứ đảo lại: khi bể 3 ở dưới vạch thì bể 4 tụt, còn khi bể 4 ở dưới vạch thì bể 3 dâng.
 
-Vậy bể 3 nuôi bể 4, còn bể 4 lại rút nước của bể 3. Lúc đầu, bể 3 cao hơn vạch một mét, bể 4 ngang đúng vạch. Sau $x$ phút thì mức nước ở hai bể là bao nhiêu?
+Vậy bể 3 nuôi bể 4, còn bể 4 lại rút nước của bể 3. Lúc đầu, bể 3 cao hơn vạch một mét, bể 4 ngang đúng vạch. Sau $x$ phút thì mực nước ở hai bể là bao nhiêu?
 
-![Hình 1. Hai bể lúc đầu và một phút sau. Mũi tên cho biết mức nước đang thay đổi thế nào.](figs/01-vi.svg)
+![Hình 1. Hai bể lúc đầu và một phút sau. Mũi tên cho biết mực nước đang thay đổi thế nào.](figs/01-vi.svg)
 
 ## Ai trả cho ai
 
@@ -32,7 +32,7 @@ $$
 \end{aligned}
 $$
 
-Mức nước bể 3 gọi là **cosin** của $x$, mức nước bể 4 gọi là **sin** của $x$. Cả hai chuỗi đều có tổng với mọi $x$, vì nếu bỏ các dấu trừ thì đó là những phần của tổng ở vòi thứ nhất, mà tổng ấy là hữu hạn (Chương 4). Cả hai đều theo đúng luật cãi nhau, vì Chương 15 cho phép lấy đạo hàm từng số hạng:
+Mực nước bể 3 gọi là **cosin** của $x$, mực nước bể 4 gọi là **sin** của $x$. Cả hai chuỗi đều có tổng với mọi $x$, vì nếu bỏ các dấu trừ thì đó là những phần của tổng ở vòi thứ nhất, mà tổng ấy là hữu hạn (Chương 4). Cả hai đều theo đúng luật cãi nhau, vì Chương 15 cho phép lấy đạo hàm từng số hạng:
 
 $$
 \sin' x=\cos x,\qquad \cos' x=-\sin x .
@@ -92,7 +92,7 @@ Oliver có ngồi đó cả năm thì cũng thế. (Bác thợ ném cho cậu m�
 
 ## Phút thứ mười
 
-Hai bình phương cộng lại bằng 1, mà không bình phương nào âm. Vậy không bình phương nào lớn hơn 1, và mỗi mức nước luôn nằm giữa −1 và 1. Bây giờ hãy xem các ống đem gì đến bể 4 ở phút thứ 10:
+Hai bình phương cộng lại bằng 1, mà không bình phương nào âm. Vậy không bình phương nào lớn hơn 1, và mỗi mực nước luôn nằm giữa −1 và 1. Bây giờ hãy xem các ống đem gì đến bể 4 ở phút thứ 10:
 
 | Ống số | Đem về, tính bằng mét | Tổng đến lúc này |
 |---:|---:|---:|
@@ -108,17 +108,17 @@ Hai bình phương cộng lại bằng 1, mà không bình phương nào âm. V�
 | ... | ... | ... |
 | 29 | 0,01 | −0,54 |
 
-(Dấu chấm thay cho những ống không ghi ở đây, nhưng cột tổng vẫn tính cả chúng.) Riêng ống số 9 đem về hơn hai cây số rưỡi, riêng ống số 11 lấy đi hai cây số rưỡi. Ai mới thấy bảng này lần đầu cũng tưởng sắp có lụt. Nhưng sau ống số 9 các số hạng nhỏ dần, những cú nhảy lắng xuống, và đến ống số 29 thì mức nước là −0,54. Cuối cùng là −0,544.
+(Dấu chấm thay cho những ống không ghi ở đây, nhưng cột tổng vẫn tính cả chúng.) Riêng ống số 9 đem về hơn hai cây số rưỡi, riêng ống số 11 lấy đi hai cây số rưỡi. Ai mới thấy bảng này lần đầu cũng tưởng sắp có lụt. Nhưng sau ống số 9 các số hạng nhỏ dần, những cú nhảy lắng xuống, và đến ống số 29 thì mực nước là −0,54. Cuối cùng là −0,544.
 
 Chỉ nhìn bảng số thì không đoán được rằng các số lớn như thế lại triệt tiêu nhau khéo đến vậy. Ta biết được là nhờ bánh xà phòng, vì ở phút thứ 10 nó cũng phải nằm đâu đó trên cái vòng ấy. *Khi dấu thay đổi, số hạng lớn chưa nói lên điều gì về tổng.*
 
 ![Hình 4. Bể 4 ở phút thứ 10, cộng dần từng ống. Những cú nhảy cuối cùng dừng ở −0,544.](figs/04-vi.svg)
 
-![Hình 5. Hai mức nước từ phút 0 đến phút 10. Không mức nào ra khỏi dải từ −1 đến 1.](figs/05-vi.svg)
+![Hình 5. Hai mực nước từ phút 0 đến phút 10. Không mức nào ra khỏi dải từ −1 đến 1.](figs/05-vi.svg)
 
 ## Hai chặng nối nhau
 
-Alice đã biết hai mức nước ở phút 1. Có thể từ đó suy ra phút 2 mà không cần đến ống nào không? Thoạt đầu cô thử nhân đôi. Bể 4 thành 1,683, mà không mức nào cao hơn 1 được.
+Alice đã biết hai mực nước ở phút 1. Có thể từ đó suy ra phút 2 mà không cần đến ống nào không? Thoạt đầu cô thử nhân đôi. Bể 4 thành 1,683, mà không mức nào cao hơn 1 được.
 
 Bây giờ hãy nghĩ đến hai chỗ xuất phát. Nếu bánh xà phòng xuất phát bên phải, tại $(1;0)$, thì sau $x$ phút sẽ ở $(\cos x;\sin x)$. Nếu xuất phát ở trên cùng, tại $(0;1)$, thì sẽ ở $(-\sin x;\cos x)$. Hãy kiểm tra theo luật: đạo hàm của $-\sin x$ là $-\cos x$, tức là số đối của mức thứ hai, còn đạo hàm của $\cos x$ là $-\sin x$, tức là mức thứ nhất. Và tại $x=0$ thì đúng là $(0;1)$.
 
@@ -139,7 +139,7 @@ $$
 
 ![Hình 6. Vị trí ở phút y là pha trộn của hai chỗ xuất phát. Thêm x phút nữa thì vẫn cách pha ấy, nhưng từ hai đường bơi.](figs/06-vi.svg)
 
-Lập luận này còn một kẽ hở. Có hai cặp mức nước cùng theo một luật, cùng xuất phát một chỗ. Hai cặp ấy có chắc phải đi cùng nhau không? Chắc, và chính bánh xà phòng đã cho ta thấy lý do. Hiệu của các mức cũng theo đúng luật ấy, nên tổng bình phương của hai hiệu không bao giờ thay đổi, mà lúc đầu tổng ấy là 0. Vậy lúc nào cũng là 0. *Hai đường bơi theo cùng một luật, xuất phát cùng một chỗ, thì là một.*
+Lập luận này còn một kẽ hở. Có hai cặp mực nước cùng theo một luật, cùng xuất phát một chỗ. Hai cặp ấy có chắc phải đi cùng nhau không? Chắc, và chính bánh xà phòng đã cho ta thấy lý do. Hiệu của các mức cũng theo đúng luật ấy, nên tổng bình phương của hai hiệu không bao giờ thay đổi, mà lúc đầu tổng ấy là 0. Vậy lúc nào cũng là 0. *Hai đường bơi theo cùng một luật, xuất phát cùng một chỗ, thì là một.*
 
 Với phút 2, ta đặt $x=1$ và $y=1$. Ta được $2\cdot0{,}8415\cdot0{,}5403=0{,}9093$ cho bể 4 và $0{,}2919-0{,}7081=-0{,}4162$ cho bể 3. Trong bảng là −0,4161, vì ta tính bằng các số đã làm tròn. Từ phút 2, cũng bằng cách ấy với $x=y=2$, ta được phút 4, rồi phút 8. Từ thời cổ đại, các nhà thiên văn đã lập những bảng số dài nhờ các công thức kiểu này: tính vất vả vài giá trị đầu, rồi cộng dần mà suy ra các giá trị còn lại.
 
@@ -147,7 +147,7 @@ Với phút 2, ta đặt $x=1$ và $y=1$. Ta được $2\cdot0{,}8415\cdot0{,}54
 
 ![Hình 7. Từ luật cãi nhau có ba con đường đi ra.](figs/07-vi.svg)
 
-Ở phút thứ 6, bánh xà phòng gần về lại chỗ cũ, nhưng chưa đúng hẳn. Bao giờ thì xà phòng lại đi qua đúng chỗ ấy? Alice nhìn mức nước bể 3. Ở phút 1 là 0,54, ở phút 2 là −0,42. Vậy có một lúc nào đó ở giữa, bể 3 ngang đúng vạch, và trên bản vẽ thì bánh xà phòng nằm thẳng phía trên lỗ thoát nước. Cô hỏi bác thợ đó là lúc nào. Bác chỉ bảo đó là một con số có người bà con rất nổi tiếng. Con số nào vậy?
+Ở phút thứ 6, bánh xà phòng gần về lại chỗ cũ, nhưng chưa đúng hẳn. Bao giờ thì xà phòng lại đi qua đúng chỗ ấy? Alice nhìn mực nước bể 3. Ở phút 1 là 0,54, ở phút 2 là −0,42. Vậy có một lúc nào đó ở giữa, bể 3 ngang đúng vạch, và trên bản vẽ thì bánh xà phòng nằm thẳng phía trên lỗ thoát nước. Cô hỏi bác thợ đó là lúc nào. Bác chỉ bảo đó là một con số có người bà con rất nổi tiếng. Con số nào vậy?
 
 ## Bí mật toán học
 
@@ -196,7 +196,7 @@ Cosin chỉ có lũy thừa chẵn, nên $\cos(-x)=\cos x$. Sin chỉ có lũy t
 3. Oliver mắc nhầm sợi xích, thế là mức bể 4 bằng bao nhiêu thì bể 3 lại *dâng lên* bấy nhiêu. Nếu lúc đầu là 1 và 0 thì ra những chuỗi nào? Bánh xà phòng có còn giữ khoảng cách không?
 
 ::: {.answers}
-**Lời giải.** 1. $\frac12-\frac1{48}+\frac1{3840}=0{,}479427$. Ống tiếp theo sẽ lấy bớt $\frac{1}{128\cdot5040}$, chưa đến hai phần triệu, và sai số không lớn hơn số ấy. 2. Bình phương khoảng cách là $9+16=25$, mà theo luật thì không đổi. Vậy bánh xà phòng luôn cách lỗ thoát nước 5 mét. Cái hồ phải đủ rộng mới được. 3. Khi đó không còn gì bị lấy bớt nữa. Mọi dấu đều là cộng: bể 3 được $1+\frac{x^2}2+\frac{x^4}{24}+\cdots$, bể 4 được $x+\frac{x^3}6+\cdots$. Gộp lại chính là vòi thứ nhất. Mức nước tăng mãi không dừng, còn bánh xà phòng thì ra khỏi hồ. (Ba truyện nữa ta sẽ gặp lại hai chuỗi này.)
+**Lời giải.** 1. $\frac12-\frac1{48}+\frac1{3840}=0{,}479427$. Ống tiếp theo sẽ lấy bớt $\frac{1}{128\cdot5040}$, chưa đến hai phần triệu, và sai số không lớn hơn số ấy. 2. Bình phương khoảng cách là $9+16=25$, mà theo luật thì không đổi. Vậy bánh xà phòng luôn cách lỗ thoát nước 5 mét. Cái hồ phải đủ rộng mới được. 3. Khi đó không còn gì bị lấy bớt nữa. Mọi dấu đều là cộng: bể 3 được $1+\frac{x^2}2+\frac{x^4}{24}+\cdots$, bể 4 được $x+\frac{x^3}6+\cdots$. Gộp lại chính là vòi thứ nhất. Mực nước tăng mãi không dừng, còn bánh xà phòng thì ra khỏi hồ. (Ba truyện nữa ta sẽ gặp lại hai chuỗi này.)
 :::
 
 ## Ghi chú lịch sử

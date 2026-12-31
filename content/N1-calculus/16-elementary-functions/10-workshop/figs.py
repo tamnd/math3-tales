@@ -6,13 +6,13 @@ from sums import pipes
 
 TEXT = {
     'en': dict(
-        pipe='number of the pipe', litres='litres', upper='upper strip', lower='lower strip', middle='centimetres from the middle', high='centimetres above the lowest point', neck='necklace', para='parabola', minute='minutes', degrees='degrees', room='room',
+        pipe='number of the pipe', unit='metres', upper='upper strip', lower='lower strip', middle='centimetres from the middle', high='centimetres above the lowest point', neck='necklace', para='parabola', minute='minutes', degrees='degrees', room='room',
         titles=['Bars for the pipes 0, 2, 4 and so on to 16. They go up and down in turn, up to 26 and down to 21.7, and become very small at the end',
                 'Two strips with the marks 1 to 10, the lower one pushed to the right so that its 1 stands under the 2',
                 'A necklace between two nails and a dashed parabola above it. A ring marks the two heights at 5 centimetres',
                 'Three points at 90, 86.6 and 83.3 degrees, a dashed line for the room at 20 degrees, and a question mark on the right']),
     'vi': dict(
-        pipe='số của ống', litres='lít', upper='dải trên', lower='dải dưới', middle='cách điểm giữa, tính bằng xentimét', high='xentimét, tính từ điểm thấp nhất', neck='dây chuyền', para='parabol', minute='phút', degrees='độ', room='căn phòng',
+        pipe='số thứ tự của ống', unit='mét', upper='dải trên', lower='dải dưới', middle='cách điểm giữa, tính bằng xentimét', high='xentimét, tính từ điểm thấp nhất', neck='dây chuyền', para='parabol', minute='phút', degrees='độ', room='căn phòng',
         titles=['Các cột của ống 0, 2, 4 và cứ thế đến 16. Chúng lên xuống luân phiên, lên đến 26 và xuống đến 21,7, về cuối thì rất nhỏ',
                 'Hai dải giấy có các vạch từ 1 đến 10, dải dưới được đẩy sang phải để số 1 nằm dưới số 2',
                 'Sợi dây chuyền giữa hai cái đinh và parabol nét đứt ở phía trên. Một vòng tròn đánh dấu hai độ cao ở 5 xentimét',
@@ -55,7 +55,7 @@ def chart(s, boxes, places, links, w=212, h=64):
 
 def bars(t, num):
     s = Sheet(700, 380)
-    at = frame(s, (70, 40, 580, 270), (-1, 0, 2, 4, 6, 8, 10, 12, 14, 16, 17), (-30, -20, -10, 0, 10, 20, 30), '', t['litres'], lambda v: '' if v in (-1, 17) else num(v))
+    at = frame(s, (70, 40, 580, 270), (-1, 0, 2, 4, 6, 8, 10, 12, 14, 16, 17), (-30, -20, -10, 0, 10, 20, 30), '', t['unit'], lambda v: '' if v in (-1, 17) else num(v))
     for k, v in pipes(3, 5, 16):
         x, y = at(k, max(v, 0))
         tall = max(2, abs(at(0, 0)[1] - at(0, v)[1]))

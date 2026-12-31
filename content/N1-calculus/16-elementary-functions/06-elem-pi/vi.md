@@ -15,7 +15,7 @@ Giáo sư Abel là bạn già của hai cô cậu, hôm nay đến ăn trưa. Ô
 
 ## Giữa một và hai
 
-Sau $x$ phút, mức nước bể 3 là
+Sau $x$ phút, mực nước bể 3 là
 
 $$
 \cos x=1-\frac{x^2}{2}+\frac{x^4}{24}-\frac{x^6}{720}+\cdots
@@ -23,7 +23,7 @@ $$
 
 Ở phút 0 mức ấy là 1. Ở phút 2, ba ống đầu cho $1-2+\frac23=-\frac13$. Cho đến phút 2, từ số hạng thứ hai trở đi các số hạng nhỏ dần, còn dấu thì đổi luân phiên, nên mỗi tổng mới lại nằm về phía bên kia của tổng cả chuỗi (Chương 4). Sau ống số 4 thì tổng đang quá cao. Vậy $\cos2$ nhỏ hơn $-\frac13$.
 
-Lúc đầu ở trên vạch, về sau ở dưới vạch. Mức nước thay đổi liên tục, không nhảy bậc, nên theo định lý ở Chương 6, có một lúc nào đó ở giữa mà mức ấy bằng đúng 0.
+Lúc đầu ở trên vạch, về sau ở dưới vạch. Mực nước thay đổi liên tục, không nhảy bậc, nên theo định lý ở Chương 6, có một lúc nào đó ở giữa mà mức ấy bằng đúng 0.
 
 Có thể có nhiều lúc như thế không? Chừng nào bể 4 còn ở trên vạch thì bể 3 còn tụt, luật cãi nhau là vậy. Mà cho đến phút 2 bể 4 vẫn ở trên vạch, vì
 
@@ -33,7 +33,7 @@ $$
 
 Vậy từ phút 0 đến phút 2 bể 3 tụt suốt, mà đã tụt suốt thì chỉ qua số 0 một lần. Vậy có đúng một lúc như thế.
 
-![Hình 1. Mức nước bể 3 kẹp giữa hai tổng ngắn đầu tiên. Hai tổng ngắn bằng 0 tại 1,4142 và 1,5925. Nghiệm thật nằm ở giữa, tại 1,5708.](figs/01-vi.svg)
+![Hình 1. Mực nước bể 3 kẹp giữa hai tổng ngắn đầu tiên. Hai tổng ngắn bằng 0 tại 1,4142 và 1,5925. Nghiệm thật nằm ở giữa, tại 1,5708.](figs/01-vi.svg)
 
 Giờ thì có thể đi tìm lúc ấy, mỗi lần cộng đủ số ống cho những chữ số cần đến. Mức còn dương là ta đến sớm, mức đã âm là ta đến muộn.
 
@@ -120,7 +120,7 @@ và với số nhỏ này thì ba ống là đủ: $0{,}5752-0{,}0317+0{,}0005=0
 
 Thế còn mấy cái đĩa? Hãy xem bánh xà phòng bơi nhanh chậm thế nào. Sang phải với vận tốc $-\sin x$, lên trên với vận tốc $\cos x$. Theo Pythagoras, tốc độ là $\sqrt{\sin^2x+\cos^2x}=1$. Lúc nào cũng một mét mỗi phút. Một vòng mất $2\pi$ phút, vậy hẳn là dài $2\pi$ mét. Đường kính của vòng là 2 mét. Thế thì chu vi gấp $\pi$ lần đường kính, đúng như trường học vẫn nói.
 
-![Hình 5. Vận tốc của bánh xà phòng tại một lúc. Phần hướng lên là mức nước bể 3. Phần kia là mức nước bể 4 đổi dấu, nên ở đây hướng sang trái.](figs/05-vi.svg)
+![Hình 5. Vận tốc của bánh xà phòng tại một lúc. Phần hướng lên là mực nước bể 3. Phần kia là mực nước bể 4 đổi dấu, nên ở đây hướng sang trái.](figs/05-vi.svg)
 
 Đây chưa phải là chứng minh. Độ dài của đường cong là gì, và vì sao tính được từ tốc độ như thế, thì phải sang quyển sau của bộ truyện, quyển N2, Dãy núi đổi thay, mới chứng minh. Từ giờ đến lúc đó ta tạm tin: *số $x$ trong $\cos x$ cũng là độ dài cung mà bánh xà phòng đã bơi*, và người ta đo góc theo cách ấy. Khi đó con số của ta và con số trên mấy cái đĩa là một. Trước lúc ấy, ta sẽ không dùng điều này để chứng minh gì cả.
 
@@ -177,7 +177,7 @@ Bây giờ ta cũng biết mọi nghiệm. $\sin x=0$ đúng khi $x=k\pi$, còn 
 
 ## Thử nghĩ xem
 
-1. Sau $\frac{7\pi}{2}$ phút thì bánh xà phòng ở đâu, và hai mức nước là bao nhiêu?
+1. Sau $\frac{7\pi}{2}$ phút thì bánh xà phòng ở đâu, và hai mực nước là bao nhiêu?
 2. Lúc nào thì hai bể cao bằng nhau lần đầu tiên, và cao bao nhiêu?
 3. Oliver bảo: "$\cos x$ bằng 0 tại 1,5708, máy tính của tớ hiện thế mà." Sai ở chỗ nào?
 

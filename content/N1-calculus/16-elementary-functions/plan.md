@@ -50,7 +50,7 @@ The wall: tap 1 grows ($\exp$, litres after $x$ minutes). Tap 2 answers the oppo
 | 16.2 | A page of orders for baths | Two people go in by two doors and meet in one cupboard | Foam that doubles each hour |
 | 16.3 | A stopwatch and a spill of soap | Oliver tries to stop the watch at the minute $\sqrt2$ | A bet about a pudding |
 | 16.4 | A bet that is already lost | Oliver leads for 647 minutes and sleeps | Two taps that nobody can open one at a time |
-| 16.5 | A quarrel of two tanks | A cake of soap that nobody can catch keeps its distance | The question when tank 3 is empty |
+| 16.5 | A quarrel of two tanks | A cake of soap that nobody can catch keeps its distance | The question when tank 3 is down at its mark |
 | 16.6 | All round things must leave | The professor eats soup from a drawer | A debt |
 | 16.7 | Oliver owes the plumber $\pi$ coins | Change is given for an evening | A chain that has to be bent |
 | 16.8 | A parabola on a wall that waits for its chain | The chain does not follow it | A cabinet with an endless number of drawers |
