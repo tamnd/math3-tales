@@ -238,6 +238,16 @@ def check_maths(path, faults):
             faults.add(path, n, "this formula is probably too wide for the page of the PDF: split it with aligned or gathered")
 
 
+def check_code(path, faults):
+    """The code font of the PDF has some of the Vietnamese letters and not others, and one missing letter stops the book."""
+    code = False
+    for n, line in enumerate(path.read_text(encoding="utf-8").split("\n"), 1):
+        if line.startswith("```"):
+            code = not code
+        elif letters := "".join(sorted(set(re.findall("[\u0100-\u024f\u1e00-\u1eff]", line if code else "".join(re.findall(r"`[^`]+`", line)))))):
+            faults.add(path, n, f"the letters {letters} stand in code, and the code font of the PDF may not have them: write these words outside of the code")
+
+
 def heading_id(text):
     """The id that pandoc gives to a heading: its own {#id}, or its text in lower case with hyphens."""
     if own := re.search(r"\{[^}]*#([^\s}]+)[^}]*\}\s*$", text):
@@ -412,6 +422,7 @@ def check_tale(tale, level, first, faults):
             faults.add(path, 1, "the front matter has no title")
         check_text(path, lang, "tales", faults)
         check_maths(path, faults)
+        check_code(path, faults)
         shapes[lang] = shape(body)
         if len(re.findall(r"^:::+ *\S", body, re.M)) != len(re.findall(r"^:::+$", body, re.M)):
             faults.add(path, 1, "a block ':::' has no end, or an end too many")

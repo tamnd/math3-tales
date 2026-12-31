@@ -1,236 +1,174 @@
 ---
 title: Hai chồng ván lẻ
+form: 2
+quote: "Tôi chưa làm mất chiếc tất nào. Tôi chỉ làm lạc anh em của nó."
+by: "Người giặt đồ ở hẻm núi"
 ---
 
-::: sofar
-**Chuyện đã qua.** Đường ray hết ở mép một cái vực, và cánh cổng thứ ba là một cây cầu chưa có. Ông Ponver đang bắc nó. Ông có thời gian đến tối thứ Bảy, vì lúc ấy gió đến. Ở cái vực này, một tấm ván chỉ đứng vững khi nó nằm trên một cái gì đó, và cái nó nằm lên là một lý do. Trụ cầu đầu tiên đứng đó từ hôm thứ Hai. Hôm nay đến lượt mặt cầu: bên trái một tấm, bên phải một tấm, và không được thừa tấm nào.
+Sáng hôm sau Oliver nhất định không chịu cởi áo khoác. Cậu đi ngang bàn ăn sáng, người thẳng đơ như vừa nuốt một cây thước, và khi cậu ngồi xuống thì có cái gì gõ cộp vào ghế. Alice không cười, vì chính cô cũng không đứng dậy được. Cô đang ngồi đè lên tấm ván thừa của mình.
+
+Bác Ponver cần ván xếp thành đôi. Lối đi qua vực gồm hai hàng ván song song, một cho chân trái, một cho chân phải, chứ đặt một tấm trơ trọi thì một chân đi còn chân kia bơi. Oliver đã đếm chồng ván của mình, được ba đôi và một tấm không cặp với ai. Đếm lại, tấm ấy vẫn còn đó. Thế là cậu đem giấu. Alice thì có bốn đôi, cũng thừa một tấm, và cô cũng xấu hổ y như vậy. Ai cũng tưởng lỗi là ở mình.
+
+Bác Ponver chìa một tay sang trái, một tay sang phải. Đợi một lúc thì hai tấm ván cũng ló ra. Bác đặt chúng cạnh nhau xuống đất, và trên đất có một đôi.
+
+Vậy $7$ tấm với $9$ tấm là $16$ tấm, vừa đúng tám đôi, không thừa tấm nào. May mà được thế chăng? Hay hễ hai chồng cùng lẻ thì bao giờ cũng kết thúc như thế?
+
+::: {.verse}
+**Tấm ván thừa**
+
+| Tôi thừa một tấm ván,
+| Đem giấu ở sau lưng.
+| Bạn tôi cũng đứng thẳng,
+| Mặt đỏ, nói ngập ngừng.
+|
+| Một tấm thừa thì ngượng,
+| Đứng mãi chẳng dám đi.
+| Hai tấm thừa ghép lại,
+| Thành đôi, có thiếu gì!
 :::
 
-Hôm thứ Ba có hai người nói dối một câu nho nhỏ, và họ nói cùng một lúc.
+![Hình 1. Oliver có ba đôi và một tấm thừa. Alice có bốn đôi và một tấm thừa.](figs/01-vi.svg)
 
-Mọi chuyện bắt đầu từ việc đếm. Ông Ponver đã đẩy một đống ván về phía Oliver, một đống về phía Alice. "Xếp thành cặp nhé," ông dặn. "Một tấm bên trái, một tấm bên phải. Vừa hết thì gọi bác."
+## Lẻ là lẻ ở chỗ nào?
 
-Oliver xong trước. Cậu có mười một cặp, xếp cạnh nhau ngay ngắn như dao với nĩa. Và cậu có một tấm.
+Chừng nào chữ "lẻ" còn là một cảm giác về con số thì chưa dựng được gì bằng chữ ấy. Bác Ponver bèn ra chỗ tảng đá, nơi khắc các định nghĩa, để tra cho rõ.
 
-Cậu đếm lại. Mười một cặp, và một tấm.
+- Một số là **số chẵn** nếu bằng hai lần một số nguyên: $n=2k$.
+- Một số là **số lẻ** nếu bằng hai lần một số nguyên rồi thêm một: $n=2k+1$.
 
-Cậu liếc sang Alice. Cô đang đứng trước đống ván của mình và liếc sang cậu. Cô quay đi ngay, và cậu cũng thế.
+Số nguyên có thể là $0$, cũng có thể là số âm. Chữ cái $k$ chẳng qua là số đôi. Vậy ai bảo "bảy là số lẻ" thì phải đưa ra được một $k$. Ở đây $k$ là $3$, vì $7=2\cdot3+1$. Một con số đặt được lên bàn cho mọi người xem như thế gọi là **vật chứng**.
 
-"Có vừa hết không?" ông Ponver gọi từ trên trụ cầu.
+| Số | Viết theo đôi | Vật chứng $k$ | Tên gọi |
+|---:|---|---:|---|
+| 16 | $2\cdot8$ | 8 | chẵn |
+| 7 | $2\cdot3+1$ | 3 | lẻ |
+| 0 | $2\cdot0$ | 0 | chẵn |
+| $-3$ | $2\cdot(-2)+1$ | $-2$ | lẻ |
 
-"Có ạ!" Oliver đáp, rồi ngồi lên tấm ván.
+Trong bảng có hai hàng làm nhiều người ngạc nhiên. Một chồng rỗng là chẵn: ở đó không có đôi nào, nhưng cũng không có tấm nào thừa, mà định nghĩa chỉ đòi có thế. Còn $-3$, tức là chồng ván đang nợ ba tấm, thì lẻ, vì $-4+1=-3$. Một nửa thì không làm vật chứng được. Đúng là $7=2\cdot3\tfrac12$, nhưng $3\tfrac12$ không phải số nguyên, nên câu ấy chẳng nói gì về các đôi.
 
-"Có ạ," Alice đáp. Cô đang dựa vào cái gì đó, và cô cứ dựa như thế.
+![Hình 2. Số 6 có ba đôi. Số 7 có ba đôi và một tấm thừa. Số 0 không có đôi nào và cũng không có tấm thừa.](figs/02-vi.svg)
 
-## Lỗ hổng trên mặt cầu
+## Làm từ hai đầu
 
-Họ làm suốt buổi sáng. Lát mặt cầu mà cái gì cũng khớp thì thích thật. Một tấm bên trái, một tấm bên phải, hai chiếc đinh, rồi đến cặp sau. Giáo sư đưa đinh, chiếc nào ông cũng quay mũi về phía mình, như một người lịch thiệp. Mặt cầu bò từ trụ cầu ra trên màn sương, và phía trước, ngay giữa lòng vực, có một ngọn tháp bằng đá. Ông Ponver gọi nó là cây kim. Nó đứng đó như thể có người cắm vào rồi quên mất. Đỉnh của nó lẫn trong mây.
+Oliver thử vài phép cộng, và phép nào cũng ngoan ngoãn.
 
-"Sao trên ấy cũng có sương ạ?" Alice hỏi.
+| Hai số lẻ | Tổng | Số đôi trong tổng |
+|---|---:|---:|
+| 7 và 9 | 16 | 8 |
+| 3 và 5 | 8 | 4 |
+| 1 và 1 | 2 | 1 |
+| 21 và 13 | 34 | 17 |
 
-"Bởi vì dưới này hết chỗ rồi," cô Vernaxa nói.
+Đến lúc này thì cậu thừa biết bác Ponver sẽ hỏi gì, nên cậu tự hỏi trước. Câu ấy nằm trên cái gì? Không nằm trên bảng này được. Bảng có bốn hàng, mà điều cần khẳng định thì nói về mọi số lẻ: *nếu $m$ và $n$ là số lẻ thì $m+n$ là số chẵn.*
 
-Đến trưa, ông Ponver đứng ở đầu mặt cầu. Nó chưa chạm tới cây kim. Còn thiếu một bước chân. Lỗ hổng rộng đúng bằng một cặp ván, và nhìn qua đó thì thấy xuống sâu lắm.
+Alice nhìn sang bờ bên kia và không thấy làm sao mà đến được đó. Đứng ở mép vực thì có ai nhìn ra cả đường đi đâu. Vì thế lần nào bác Ponver cũng làm hai việc nhỏ trước đã.
 
-"Thiếu hai tấm," ông Ponver nói.
+**Ở bờ bên này, bác viết rõ điều đã cho.** Số $m$ là số lẻ. Theo định nghĩa, có một số nguyên $k$ sao cho $m=2k+1$. Số $n$ cũng là số lẻ, nên có một số nguyên $j$ sao cho $n=2j+1$.
 
-Không ai nói gì. Có những sự im lặng mà nghe là biết ngay của ai.
+**Ở bờ bên kia, bác viết rõ điều cần có.** Tổng $m+n$ phải là số chẵn. Theo định nghĩa, nghĩa là tổng ấy phải bằng hai lần một số nguyên nào đó. Vậy chỉ còn phải hỏi: số nguyên *nào*?
 
-"Cháu đang ngồi lên một tấm ạ," cuối cùng Oliver nói. Hai tai cậu đỏ bừng. "Cháu có mười một cặp, rồi còn tấm này. Cháu đếm bốn lần rồi. Cháu tưởng cháu làm sai cái gì."
+Xong hai việc ấy thì vực đã bớt rộng. Bên này có hai đẳng thức, bên kia có một chỗ trống đang đợi một số nguyên. Ở giữa chỉ còn số học ở trường:
 
-"Anh cũng thế à?" Alice nói. Cô bước sang bên. Sau lưng cô dựng một tấm ván. "Em có mười lăm cặp. Với cả nó."
+$$\begin{aligned}m+n&=(2k+1)+(2j+1)\\&=2k+2j+2\\&=2(k+j+1).\end{aligned}$$
 
-"Sao em không nói?"
+Số $k+j+1$ là số nguyên, vì $k$, $j$ và $1$ đều là số nguyên. Vật chứng đây rồi, vậy $m+n$ là số chẵn. Với hai chồng ván của hai bạn thì $k=3$ và $j=4$, và $3+4+1=8$ là số đôi trên mặt đất. Nhìn kỹ còn thấy số $1$ ấy từ đâu ra: đó là đôi ghép từ hai tấm ván thừa.
 
-"Tại anh bảo có rồi còn gì!"
+![Hình 3. Ghép hai chồng. Đôi nào vẫn nguyên đôi ấy, còn hai tấm thừa làm thêm một đôi.](figs/03-vi.svg)
 
-"Anh bảo có vì em cứ nhìn!"
+Cách làm này gọi là **chứng minh trực tiếp**. Ta xuất phát từ điều đã cho, đi từng bước, và đến được điều cần có. Khi viết ra thì viết từ bờ bên này. Còn khi *nghĩ* thì có thể nghĩ từ cả hai phía, và phần lớn mọi người vẫn làm thế.
 
-Cô Vernaxa mở sổ. "Hai tấm ván," cô ghi, "đến trễ. Lý do: lịch sự."
+![Hình 4. Trước hết viết rõ cả hai bờ. Sau đó chỉ còn thiếu đoạn giữa.](figs/04-vi.svg)
 
-![Hình 1. Sáng thứ Ba. Mười một cặp và mười lăm cặp. Hai tấm ván không được ai nhắc đến.](figs/1-hidden.svg)
+## Thiếu một chữ cái
 
-Hai anh em khiêng hai tấm ván ra đầu cầu. Oliver đặt tấm của mình bên trái, Alice đặt tấm của mình bên phải, ông Ponver đóng hai chiếc đinh. Rồi ông bước sang cây kim, bước trở lại, và không nói gì. Với ông, thế là nhiều lời lắm rồi.
+Oliver thích quá, bèn tự viết một chứng minh, mà lại còn tìm được cách ngắn hơn. Chỉ cần một chữ cái là đủ.
 
-"May thật đấy," Alice nói.
+> Hai số $m$ và $n$ đều là số lẻ. Vậy $m=2k+1$ và $n=2k+1$. Khi đó $m+n=4k+2=2(2k+1)$, và số này là số chẵn.
 
-"Không phải," Oliver nói.
+Câu cuối đúng, và đẳng thức nào kiểm tra lại cũng thấy ổn. Bác Ponver xếp bảy tấm ván lên đầu trái, bảy tấm lên đầu phải, và tấm ván của Oliver chịu được. Rồi bác xếp bảy tấm bên trái, chín tấm bên phải, và nó gãy đôi.
 
-Cậu vẫn quỳ trước hai tấm ván. "Khoan đã," cậu nói. "Không phải may đâu. Khoan."
+Bạn hãy đọc lại trước khi đi tiếp. Sai ở đâu?
 
-Đến đây bạn có thể khoan cùng cậu. Có hai chồng ván, chồng nào xếp cặp cũng thừa một tấm. Dồn hai chồng lại. Bây giờ có *chắc chắn* xếp vừa hết thành cặp không, dù hai chồng ấy thế nào? Và nếu ông Ponver hỏi nó nằm trên cái gì thì bạn nói sao?
+Sai ở câu thứ hai. Câu ấy viết $m$ là $2k+1$, rồi lại viết $n$ cũng là $2k+1$, vẫn chữ cái $k$ ấy. Thế tức là nói $m$ và $n$ bằng nhau, mà đề bài đâu có cho thế. Với $7$ thì $k$ là $3$, với $9$ thì $k$ là $4$, và một chữ cái không thể là cả hai số. Cái mà Oliver thật sự chứng minh được là một câu nhỏ hơn: một số lẻ cộng với *chính nó* thì ra số chẵn. Câu ấy đúng, nhưng không phải câu viết trên tấm ván.
 
-## Anh với em
+![Hình 5. Một chữ cái cho hai chồng ván. Nếu k là 3 thì đôi thứ tư của Alice không có mặt trong chứng minh.](figs/05-vi.svg)
 
-"Chẳng dính gì đến số mười một cả," Oliver nói. "Nhìn này. Cặp của anh là cặp rồi. Trước khi em đến chúng đã là cặp. Anh đặt chồng của em vào bên cạnh thì chúng vẫn cứ là cặp." Cậu đẩy hai mẩu gỗ vụn lại với nhau, rồi hai mẩu nữa. "Cặp của em cũng thế. Mười lăm cặp hay một nghìn cặp cũng được. Chẳng cần nhìn đến chúng. Vậy thì còn ai? Còn mấy tấm thừa thôi. Một tấm của anh." Cậu giơ ngón cái bên trái. "Một tấm của em." Cậu giơ ngón cái bên phải. "Mà *thế là một cặp*!"
+Vật chứng cho $m$ và vật chứng cho $n$ lấy từ hai chồng ván khác nhau, chẳng ai biết chúng có bằng nhau không. Vì thế mỗi vật chứng phải có một chữ cái riêng. Nếu tình cờ chúng bằng nhau thì cũng chẳng hỏng gì.
 
-"Vậy là nó vừa hết," Alice nói chầm chậm, "*vì* nó không vừa hết. Hai lần."
+## Khay bánh
 
-"Cặp của anh, cặp của em, và thêm một cặp nữa," Oliver nói. "Cặp thêm ấy là hai anh em mình."
+Buổi chiều có một khay bánh quy, $5$ hàng, mỗi hàng $7$ cái. Oliver bây giờ đã thận trọng hơn. Cộng hai số lẻ thì ra số chẵn, cậu nói, vậy chắc nhân cũng thế. Alice thì lấy ngón tay ghép bánh thành đôi.
 
-![Hình 2. Chồng nào cũng có những cặp của nó và một tấm lẻ loi. Dồn lại thì cặp vẫn là cặp, còn hai tấm lẻ loi thành cặp cuối cùng.](figs/2-pairs.svg)
+![Hình 6. Năm hàng, mỗi hàng bảy cái bánh. Cái nào cũng có bạn, trừ cái cuối cùng.](figs/06-vi.svg)
 
-"Nó nằm trên cái gì?" ông Ponver hỏi.
+Bốn hàng đầu là hai cặp hàng, ở đó cái bánh nào cũng có bạn ngay trên hoặc ngay dưới. Ở hàng thứ năm có ba đôi nằm cạnh nhau, rồi còn một cái trơ trọi. Hóa ra $35=2\cdot17+1$. Oliver đoán sai, nhưng cũng chính hình ấy cho biết điều gì mới đúng: *lẻ nhân lẻ ra lẻ.* Giờ lại làm hai việc cũ ở hai bờ. Đã cho $m=2k+1$ và $n=2j+1$. Cần tìm một số nguyên cho thấy $mn$ là số lẻ.
 
-Lần này hai anh em làm nhanh hơn hôm thứ Hai. Tấm ván thấp nhất là một chữ, và nó nằm trên đá. *Lẻ nghĩa là: mấy cặp, và thêm một.* "Nhưng *mấy cặp* thì viết thế nào, khi cháu không biết là mấy?" Oliver hỏi.
+Hai dấu ngoặc, mỗi dấu ngoặc có hai phần, thì cho bốn tích, vì mỗi phần bên này gặp từng phần bên kia. Trên khay bánh, $5\cdot7=(4+1)(6+1)$, và bốn tích là $4\cdot6=24$, $4\cdot1=4$, $1\cdot6=6$, $1\cdot1=1$, cộng lại bằng $35$. Viết bằng chữ cái thì bốn tích ấy là $4kj$, $2k$, $2j$ và $1$.
 
-"Cho nó một chữ cái," giáo sư nói. "Chữ nào đang rảnh cũng được."
+$$\begin{aligned}mn&=(2k+1)(2j+1)\\&=4kj+2k+2j+1\\&=2(2kj+k+j)+1.\end{aligned}$$
 
-Oliver cầm que sắt nung viết: *$k$ là số cặp. Chồng của tôi là $2k+1$.* Cậu đang vui, nên cậu viết luôn một mạch. *Chồng của Alice cũng là $2k+1$. Cộng lại là $4k+2$, tức là $2$ lần $2k+1$. Vừa hết.* Cậu tự tay đóng đinh.
+Vật chứng là $2kj+k+j$. Trên khay bánh thì $k=2$ và $j=3$, tính ra $12+2+3=17$ đôi và một cái bánh, cái ấy về phần con mèo. Nhờ thế ta biết $2003\cdot2005$ là số lẻ, khỏi cần nhân cũng biết. Và nếu hai số bằng nhau thì ta có một hệ quả mà ngày mai sẽ dùng đến: **bình phương của một số lẻ là số lẻ.**
 
-Ông Ponver đọc. Ông đọc hai lần và lấy bút chì gãi râu. Rồi ông ra lấy hai chồng ván tiếp theo của xưởng cưa. Một chồng bảy tấm, chồng kia cũng bảy tấm. Ông xếp cả mười bốn tấm lên tấm ván của Oliver, và nó chịu được.
+Khi nào nên chọn lối trực tiếp? Khi điều đã cho là thứ có thể đem ra tính, như $2k+1$ chẳng hạn. Còn khi điều đã cho không có chỗ nào để nắm thì nên tìm lối khác.
 
-"Bác thấy chưa ạ?" Oliver nói.
+## Con đường đã đi
 
-Mọi người ăn trưa ngay trên mặt cầu.
+![Hình 7. Điều cần chứng minh nằm trên cái gì. Định nghĩa "số lẻ" dùng ở bờ bên này, định nghĩa "số chẵn" dùng ở bờ bên kia.](figs/07-vi.svg)
 
-## Sau bữa trưa
+Chiều xuống, tám đôi ván đã nằm vắt qua vực, và Oliver đã cởi áo khoác. Bác Ponver đóng nốt cái đinh cuối, vừa gõ búa vừa đọc:
 
-Sau bữa trưa có thêm hai chồng nữa, một chồng bảy tấm, một chồng chín tấm. Cả hai đều lẻ. Ông Ponver xếp chúng lên tấm ván của Oliver, bảy tấm trước, rồi đến chín tấm, từng tấm một.
+::: {.verse}
+**Hai đầu cầu**
 
-Đến tấm thứ tám của chồng chín, nó kêu răng rắc.
+| Đề cho gì, viết cho ra,
+| Cần gì cũng viết cho ta dễ nhìn.
+| Hai đầu đã rõ như in,
+| Chỉ còn đoạn giữa, cứ tin mà làm.
+| Số nào chữ nấy, chớ tham,
+| Dùng chung một chữ thì cam chịu lầm.
+:::
 
-Đến tấm thứ chín thì nó gãy đôi. Ván trượt cả vào tấm lưới mà cô Vernaxa đã căng từ hôm thứ Hai, "bởi vì lưới thì phải căng *trước*". Chỉ có hai nửa tấm ván gãy là rơi. Suốt lúc dọn dẹp vẫn còn nghe tiếng chúng.
-
-"Nhưng nó đúng mà!" Oliver kêu lên. "Bảy cộng chín là mười sáu! Tám cặp! Vừa hết *thật* mà!"
-
-"Bác có bảo là không đúng đâu," ông Ponver nói. "Bác có nói gì đâu. Tấm ván nói đấy."
-
-Alice nằm sấp nhìn theo nó. "Trên ván ghi gì nhỉ?" cô hỏi. "Anh nói lại xem. Đúng từng chữ ấy."
-
-"Chồng của anh là $2k+1$, chồng của em là $2k+1$."
-
-"Thế $k$ là mấy?"
-
-"Là số cặp. Bảy tấm thì là ba."
-
-"Còn chín tấm?"
-
-"Bốn," Oliver nói. "Thế thì $k$ là..." Cậu ngừng lại. "Nó làm sao vừa là ba *vừa* là bốn được."
-
-"Anh gọi em là $k$," Alice nói. "Mà anh đã tên là $k$ rồi."
-
-Oliver nhắm mắt một lúc. "Thế là nãy giờ anh nói về hai chồng bằng nhau. Bảy với bảy thì nó đỡ được. Hai chồng sinh đôi thì ai chẳng làm được." Cậu nhìn hai ngón cái của mình, ngón trái và ngón phải. "Anh *biết* là anh với em. Thế mà anh lại viết là anh với anh."
-
-Cậu nung một tấm ván mới. Lần này lâu hơn, vì chữ nào cậu cũng đọc to lên trước rồi mới viết.
-
-*Chồng của tôi là $2k+1$. Chồng của Alice là $2m+1$. Không ai bảo $k$ và $m$ bằng nhau. Cũng không ai bảo chúng khác nhau.*
-
-*Cộng lại là $2k+2m+2$.*
-
-*Đó là hai lần $k+m+1$. Cặp của tôi, cặp của em ấy, và hai anh em tôi.*
-
-"Mà $k+m+1$ là số nguyên," Alice nói. "Không thì làm sao là số cặp được."
-
-"Ai mà hỏi chuyện ấy?" Oliver nói.
-
-"Bác ấy hỏi," Alice nói và chỉ ông Ponver. Ông Ponver gật đầu, và cô được một tấm ván nhỏ của riêng mình cho câu ấy.
-
-Tấm ván chịu được bảy và chín. Nó chịu được mười một cặp với mười lăm cặp và hai tấm kia. Cuối cùng cô Vernaxa lái chiếc xe goòng chất đầy than chạy qua, bởi vì đã bốn giờ kém hai mươi.
+Rồi có một đơn hàng mới, trông rất hiền lành. Người ta cần một mặt sàn hình vuông, dài bao nhiêu tấm lát thì rộng bấy nhiêu tấm, và cả sàn chia được thành từng đôi tấm lát, không thừa tấm nào. Thợ muốn biết số tấm ở một cạnh có chẵn không. Oliver viết rõ bờ bên này: $n^2=2k$. Cậu cần $n$, tức là cần số có bình phương bằng $2k$, và thế là cậu đứng đó với căn bậc hai $\sqrt{2k}$ trong tay. Trên một thứ như vậy thì dựng được cái gì?
 
 ## Bí mật toán học
 
-Chữ *chẵn* và chữ *lẻ* là những tấm ván nằm trên đá. Đó là những **định nghĩa**:
+> **Định nghĩa.** Số nguyên $n$ là **số chẵn** nếu có một số nguyên $k$ sao cho $n=2k$. Số nguyên $n$ là **số lẻ** nếu có một số nguyên $k$ sao cho $n=2k+1$.
+>
+> **Định lý.** Cho $m$ và $n$ là hai số nguyên lẻ. Khi đó $m+n$ là số chẵn và $mn$ là số lẻ. Do đó $n^2$ cũng là số lẻ.
+>
+> **Chứng minh trực tiếp "nếu P thì Q".** Giả sử P. Viết rõ P nghĩa là gì. Đi tiếp bằng những bước được phép, cho đến khi gặp Q.
 
-$$\begin{gathered}n\text{ chẵn: } n=2k\text{ với một số nguyên }k\\n\text{ lẻ: } n=2k+1\text{ với một số nguyên }k\end{gathered}$$
+Cách đọc: "có một số nguyên $k$" nghĩa là có ít nhất một số như vậy, và số mà ta đưa ra là vật chứng. "Giả sử P" nghĩa là trong lúc dựng cầu ta coi P là điều đã cho. Ta không khẳng định P đúng với mọi số. Nếu một số không lẻ thì định lý không nói gì về số ấy.
 
-Ai muốn chứng tỏ một số là chẵn thì phải nói được có bao nhiêu cặp. Chỉ cần thế, và không thể cần ít hơn thế.
+Có phải số nguyên nào cũng hoặc chẵn hoặc lẻ, và không bao giờ vừa chẵn vừa lẻ? Ai cũng nghĩ vậy, nhưng các định nghĩa không hề nói thế. Rằng không số nào vừa chẵn vừa lẻ, truyện 3.4 sẽ chứng minh. Rằng không có loại thứ ba, Chương 8 sẽ chứng minh, ở chỗ người ta chia có dư.
 
-Cái mà cuối cùng Oliver làm được gọi là **chứng minh trực tiếp**. Ta viết ra điều đã cho, bằng lời của định nghĩa. Ta viết ra điều muốn có, cũng bằng lời của định nghĩa. Rồi ta tìm đường đi từ điều thứ nhất đến điều thứ hai. Với phép cộng thì thế này: cho $a$ và $b$ là hai số lẻ. Khi đó có những số nguyên $k$ và $m$ để $a=2k+1$ và $b=2m+1$, và
+## Sổ tay của Alice
 
-$$a+b=2k+1+2m+1=2(k+m+1).$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Chẵn và lẻ | Toàn đôi, hoặc toàn đôi và một tấm thừa | Có một đẳng thức để đem ra tính |
+| Vật chứng | Con số đặt được lên bàn | Chỉ ra rằng "có một số như thế" |
+| Chứng minh trực tiếp | Viết rõ hai bờ, rồi làm đoạn giữa | Khi điều đã cho đem ra tính được |
+| Hai chữ cái khác nhau | Hai chồng ván, hai số đôi | Khỏi lỡ lời bảo hai số bằng nhau |
+| Lẻ cộng lẻ, lẻ nhân lẻ | Hai tấm thừa trên đất, một cái bánh trên khay | Biết có thừa hay không mà chẳng cần đếm |
 
-Mấu chốt là hai chữ cái. Định nghĩa chỉ nói rằng $a$ có *một* số cặp nào đó, và $b$ có *một* số cặp nào đó. Không ai hứa rằng đó là cùng một số. Có thứ mới thì phải có chữ mới. Viết hai lần cùng một chữ thì bạn mới chứng minh được một điều về những cặp sinh đôi.
+## Thử nghĩ xem
 
-Nếu không cộng mà nhân thì sao? Lấy một khay bánh có năm hàng, mỗi hàng bảy cái. Trong mỗi hàng có ba cặp và một cái lẻ loi. Năm cái lẻ loi đứng cả ở cột cuối, ở đó chúng thành hai cặp, và còn một cái. Số hàng là số lẻ nào cũng được, số bánh mỗi hàng là số lẻ nào cũng được, lúc nào cũng thế:
+1. Dùng chữ cái để chứng minh rằng một số chẵn cộng một số lẻ thì được số lẻ. Bạn cần mấy chữ cái?
+2. Có người viết: "Cho $m$ chẵn và $n$ lẻ, vậy $m=2k$ và $n=2k+1$. Khi đó $m+n=4k+1$. Tổng luôn bằng một bội của $4$ cộng thêm $1$." Hãy thử với $2$ và $3$, rồi với $2$ và $5$. Câu nào sai?
+3. Bảy số lẻ cộng lại có thể bằng $100$ không?
 
-$$(2k+1)(2m+1)=2(2km+k+m)+1.$$
-
-**Số lẻ nhân với số lẻ thì ra số lẻ.** Hãy cất tấm ván này sang một bên. Mai sẽ cần đến nó.
-
-![Hình 3. Năm hàng, mỗi hàng bảy cái bánh. Xếp cặp theo hàng thì còn một cột, xếp cặp theo cột thì còn một cái.](figs/3-tray.svg)
-
-Làm sao *tìm ra* được dòng ở trên? Hiếm khi người ta viết từ trên xuống dưới. Trên giấy nháp ta được phép bắt đầu từ cuối, viết "mình muốn có hai lần cái gì đó, cộng một", rồi nhân ra, gạch đi, và mò từ cả hai đầu lại. Còn bản chép sạch thì chỉ đi một chiều, từ điều đã cho đến điều muốn có. Giấy nháp thì cho vào lò sưởi. Khi gặp một chứng minh trông như được viết ra một mạch thì bạn đừng sợ. Bạn chưa nhìn thấy cái lò sưởi thôi.
-
-::: {.play #two-piles}
-![](figs/play-still.svg)
-
-**Hai chồng ván.** Bạn chọn mỗi chồng có bao nhiêu tấm, dồn lại, rồi xem còn thừa gì. Tấm ván buổi sáng có một chữ cái, tấm ván buổi chiều có hai. Tấm thứ nhất đỡ được những chồng nào? Bấm nút kia thì hai chồng biến thành hàng và cột của một cái khay. Trên giấy thì lấy hai nắm đồng xu, xếp riêng từng nắm thành cặp, xong rồi mới dồn lại.
+::: {.answers}
+**Lời giải.** 1. Hai chữ cái: $m=2k$ và $n=2j+1$. Khi đó $m+n=2(k+j)+1$, và $k+j$ là số nguyên. 2. Với $2$ và $3$, tổng là $5=4+1$, khớp. Với $2$ và $5$, tổng là $7$, không khớp. Câu đầu tiên sai, vì dùng cùng một chữ cái $k$ cho cả hai số, nên chỉ nói về một số chẵn và số đứng ngay sau nó. 3. Không. Lấy sáu số, chia làm ba nhóm hai số. Nhóm nào cũng có tổng chẵn, nên sáu số ấy cộng lại là số chẵn. Số thứ bảy lẻ, và theo câu 1 thì cả tổng là số lẻ. Mà $100$ là số chẵn.
 :::
 
-## Thử tại nhà: những chiếc tất
+## Ghi chú lịch sử
 
-Ai trong nhà cũng đi tìm những chiếc tất lẻ loi của mình. Không cần nói có bao nhiêu đôi, chuyện ấy không quan trọng. Nếu hai người mỗi người có một chiếc tất lẻ loi thì tất của cả hai dồn lại sẽ vừa hết từng hai chiếc một. Nếu hai chiếc ấy không cùng màu thì chứng minh cũng không sai. Nó chỉ nói về số chiếc, chưa bao giờ nói câu nào về màu.
+**Số lẻ đem lại may mắn?** Trong vở kịch "The Merry Wives of Windsor" của Shakespeare, ngài hiệp sĩ béo Falstaff đã một lần bị quẳng xuống sông và một lần ăn đòn. Đến hồi thứ năm, ông ta nhận lời hẹn lần thứ ba và tự an ủi bằng số học: mong rằng vận may nằm ở những số lẻ. Người ta bảo, ông ta nói thêm, số lẻ có gì đó thiêng liêng, dù là trong chuyện sinh nở, chuyện may rủi hay chuyện chết chóc. Lần hẹn thứ ba cũng hỏng nốt. Trong rừng, ông ta bị lũ trẻ hóa trang thành tiên xúm vào cấu véo.
 
-## Câu đố
+*Nguồn: William Shakespeare, "The Merry Wives of Windsor", hồi 5, Project Gutenberg, sách số 1517.*
 
-1. Có ba chồng ván, chồng nào cũng lẻ. Dồn cả lại. Có xếp vừa hết thành cặp không: luôn luôn, hay không bao giờ? Còn một trăm chồng lẻ thì sao?
-2. Có người khẳng định: *tổng của hai số chẵn luôn chia hết cho 4*. Lý do: "Số thứ nhất là $2k$, số thứ hai là $2k$. Cộng lại là $4k$." Hãy tìm hai số làm tấm ván này gãy. Rồi tìm chỗ nó nứt ra trong lý do ấy.
-3. Hai số lẻ đứng cạnh nhau, như 7 và 9. Hãy chứng tỏ tổng của chúng luôn chia hết cho 4. Lần này một chữ cái là đủ. Vì sao ở đây lại được phép?
+**Ghép những đơn vị thừa.** Quyển thứ chín của bộ *Cơ sở* có một dãy định lý nhỏ về số chẵn và số lẻ. Mệnh đề 22 nói: cộng bao nhiêu số lẻ tùy ý, miễn là có một số chẵn các số ấy, thì tổng là số chẵn. Euclid làm giống hệt bác Ponver. Ông bớt ở mỗi số lẻ một đơn vị, để chỉ còn lại toàn số chẵn. Những đơn vị vừa bớt ra lại có một số chẵn cái, nên cả tổng là số chẵn. Ông không dùng chữ nào để chỉ số đôi, vì ông vẽ các số thành đoạn thẳng.
 
-::: answers
-**1.** Không bao giờ. Hai chồng dồn lại thì vừa hết thành cặp, rồi còn chồng thứ ba, và chồng ấy thừa một tấm. Một trăm chồng thì vừa hết: những tấm lẻ loi làm thành năm mươi cặp. **2.** $2+4=6$, và 6 không chia hết cho 4. Nó nứt ra ở chữ $2k$ thứ hai. Đó là chữ cái của số thứ nhất, số thứ hai chưa hề đồng ý dùng chung. Với $2k$ và $2m$ thì được $2(k+m)$, tức là một số chẵn, thế thôi. **3.** Số thứ nhất là $2k+1$. Số thứ hai không phải là một số lẻ tùy ý. Nó là số lẻ *liền sau*, nên nó là $2k+3$, và ta biết điều đó vì đề bài cho. Tổng là $4k+4=4(k+1)$. Được dùng một chữ cái khi biết số này thì biết luôn số kia.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Ván thật không để ý trên mình viết chữ gì. Tấm này là một tấm ván hơi chăm chú. Trong sách, khi có người dùng một chữ cái cho hai thứ thì chẳng ai nghe tiếng răng rắc. Kết quả thậm chí có thể đúng, như ở đây, và chính vì thế mà lỗi ấy khó tìm. Ngoài ra, không người thợ nào lát cầu mà lại không để dư vài tấm ván, và khi hai đứa trẻ tai đỏ bừng cùng đáp "có ạ" thì người ta phải hỏi lại. Ông Ponver bảo ông cũng định hỏi lại đấy. Ông muốn xem mất bao lâu.
-
-## Trên bến tàu
-
-Đến tối, mặt cầu đã sang tới cây kim. Có thể đặt bàn tay lên đá. Đá lạnh, ướt hơi mây, và dựng đứng.
-
-::: verse
-| Anh thừa một, chẳng nói ra,
-| em thừa một nữa, cứ là lặng thinh.
-| Nửa ngày ai cũng giấu quanh,
-| hóa ra một cặp để dành đấy thôi.
-:::
-
-"Thừa một tấm thì em không ngại," Alice nói. Cô ngồi trên bậc toa tàu, cằm tì lên đầu gối. "Em chỉ ngại là có mỗi mình em thừa."
-
-"Có hai người mà," Oliver nói. "Thế mới rắc rối."
-
-Ở bờ bên kia vực, đốm đèn nhỏ lại đi dọc mép đá. Nó đến muộn hơn hôm qua và đi chậm hơn, như thể phải chở nặng hơn. Nó dừng. Nó tắt.
-
-Đúng lúc ấy đám mây trên đỉnh cây kim hé ra, chỉ vừa đủ lâu để kịp nói rằng nó hé ra. Ai cũng nhìn thấy cái đỉnh. Đỉnh bằng phẳng. Trên đó là một sàn đá màu nhạt, hình vuông, ngay ngắn như bàn cờ, và ở phía bên kia, vách đá lại đi xuống.
-
-"Ai làm cái *ấy* thế ạ?" Oliver kêu lên.
-
-"Một người thợ đá," ông Ponver nói. "Trước thời bác. Hóa đơn vẫn còn đây." Ông lần trong tạp dề rồi mở ra một tờ giấy đã ướt rồi khô không biết bao nhiêu lần. "*Một sàn hình vuông,*" ông đọc. "*Có bao nhiêu hàng thì mỗi hàng có bấy nhiêu viên đá. Đá giao theo từng cặp. Không thừa viên nào.* Đường ray phải chạy qua chính giữa."
-
-"Thế có bao nhiêu hàng ạ?" Alice hỏi.
-
-Ông Ponver giơ tờ giấy lên trước ngọn đèn. Chỗ ngày trước ghi con số, bây giờ là một cái lỗ.
-
-![Hình 4. Tối thứ Ba. Mặt cầu đã sang tới cây kim, và trong một thoáng người ta thấy cái gì nằm trên đỉnh.](figs/4-needle.svg)
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Từ này ở đâu ra? · Odd, số lẻ**
-
-Tiếng Anh gọi số lẻ là *odd*, và chữ ấy đến từ phương bắc. Trong tiếng Iceland cổ, *oddi* là một mũi đất nhô ra, và cũng là hình tam giác. Một chữ họ hàng gần, *oddr*, là mũi nhọn của vũ khí. Tam giác có hai góc đứng cạnh nhau dưới đất, rồi có góc thứ ba nhô lên một mình. Một cuốn từ điển cũ giải thích rằng vì thế *oddi* chỉ cái thứ ba, cái không có bạn, rồi chỉ mọi số thừa ra một. Một chiếc giày *odd* là chiếc giày mất chiếc kia. Khoảng năm 1430, một cuốn sách tiếng Anh dạy đếm đã bảo người đọc xem một số là "ode or even", lẻ hay chẵn.
-
-*Nguồn: Webster's Revised Unabridged Dictionary, 1913, mục "Odd"; J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (O)", MacTutor.*
-:::
-
-::: card
-**Lời của chính họ · Con số may mắn**
-
-Trong vở *Những bà vợ vui vẻ ở Windsor* của William Shakespeare, ông hiệp sĩ béo John Falstaff đi gặp một bà lần thứ ba. Lần đầu ông bị đổ xuống sông cùng với quần áo bẩn. Lần thứ hai ông bị đánh đòn. Nhưng ông bảo đây là lần thứ ba, và ông mong vận may nằm ở những con số lẻ. Rồi ông nói thêm: "Người ta bảo trong số lẻ có điều thần thánh, dù là chuyện sinh ra, chuyện may rủi hay chuyện chết." Điều ấy chẳng giúp gì cho ông. Đêm ấy trong rừng, ông bị một đám người giả làm tiên véo cho tím người. Số ba là số lẻ, điều này có chứng minh. Số ba may mắn thì chẳng nằm trên cái gì.
-
-*Nguồn: William Shakespeare, "The Merry Wives of Windsor", hồi 5, cảnh 1, Project Gutenberg.*
-:::
-
-::: links
-**Truyện sau:** 3.3, *Cây cầu bắc từ bờ bên kia*. Cái sàn vuông nằm tít trong mây, và ở phía bên này chẳng có chỗ nào mà bám.
-
-**Quay lại:** 2.5, *Có một và chỉ một*. Ở đó Oliver chìa hai bàn tay không, gọi hai thứ trong tay là chiếc trái và chiếc phải, và không hề nói rằng chúng khác nhau. Hôm nay cậu quên mất.
-
-**Bưu thiếp từ ga S2** (Cộng và trừ): *"Oliver thân mến, ở đây táo đi từ rổ này sang rổ kia, và lúc nào cũng vẫn bấy nhiêu quả. Tối nào cũng thừa một quả. Chúng tôi ăn nó và gọi đó là làm tròn. Edmund & Sons, chi nhánh Hai Cái Rổ."*
-
-**Trong Math3 Handbook:** F1, mục 3.2, định nghĩa `def:even` và `def:odd`, mệnh đề `prop:sum-of-odds-even` và `prop:pf-odd-product`, và lời cảnh báo `pit:pf-same-letter`.
-:::
+*Nguồn: David E. Joyce, "Euclid's Elements", quyển IX, mệnh đề 22, Đại học Clark.*

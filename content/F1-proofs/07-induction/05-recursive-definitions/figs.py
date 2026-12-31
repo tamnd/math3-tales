@@ -1,90 +1,119 @@
-"""The pictures of F1 7.5."""
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, line, person, save, text
+"""The pictures of tale 7.5."""
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import MOVES, moves, opened
 
-ROCK, ROCK2, LIT, SKY, SNOW = '#6d6577', '#544d60', '#ffd36b', '#cfe3f1', '#f4f8fb'
-
-
-def stairs(x, y, w, h, n, depth, c=ROCK, c2=ROCK2):
-    """n steps that go up to the right from the foot (x, y); each step is w wide and h high."""
-    d = f'M{x} {y}'+''.join(f' V{y-(k+1)*h:.1f} H{x+(k+1)*w:.1f}' for k in range(n))
-    return f'<path d="{d} V{y+depth} H{x} Z" fill="{c}" stroke="{INK}" stroke-width="1.6"/>'+''.join(line(x+k*w, y-k*h, x+k*w, y-(k+1)*h, c2, 3) for k in range(n))
-
-
-def cloud(x, y, s=1.0, c='#8d95a8', o=.95): return f'<path transform="translate({x} {y}) scale({s})" d="M-90 20 Q-112 -10 -74 -18 Q-66 -48 -30 -38 Q-8 -64 24 -40 Q62 -52 70 -20 Q106 -14 90 20 Z" fill="{c}" opacity="{o}"/>'
-
-
-def clock(x, y, s=1.0, on=False, ice=False, num=None):
-    """A lamp above the cloud; its foot is at (x, y). Under the glass hangs a letter, below it are the clockwork and the crank."""
-    g = f'<circle cx="0" cy="-78" r="26" fill="{LIT}" opacity=".45"/>' if on else ''
-    g += f'<path d="M0 0 V-60 M-9 0 H9" stroke="{INK}" stroke-width="4" stroke-linecap="round"/><path d="M-9 -66 L-11 -88 H11 L9 -66 Z" fill="{LIT if on else "#8b8a86"}" stroke="{INK}" stroke-width="1.8"/><path d="M-14 -88 L0 -99 L14 -88 Z" fill="{INK}"/>'
-    if on: g += '<path d="M0 -68 C-6 -73 -1 -77 0 -83 C2 -77 6 -73 0 -68 Z" fill="#e8762c"/>'
-    g += f'<rect x="-13" y="-61" width="26" height="24" rx="2" fill="{PAPER}" stroke="{GOLD}" stroke-width="2.6"/>'
-    g += text(0, -43, str(num), 17 if num < 100 else 13) if num is not None else ''.join(line(-8, v, 8 if v < -44 else 2, v, INK, 1.4) for v in (-54, -49, -44))
-    g += f'<rect x="-10" y="-33" width="20" height="16" rx="3" fill="{GOLD}" stroke="{INK}" stroke-width="1.6"/><path d="M10 -25 H18 V-16 H24" stroke="{INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/>'
-    if ice: g += '<path d="M-19 -66 Q-25 -48 -17 -33 Q0 -26 17 -32 Q26 -48 19 -65 Q0 -74 -19 -66 Z" fill="#a9d6ea" stroke="#4d8fb0" stroke-width="2" opacity=".93"/><path d="M-10 -58 l7 -5 M-12 -48 l14 -11 M4 -38 l8 -7" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>'
-    return f'<g transform="translate({x:.1f} {y:.1f}) scale({s})">{g}</g>'
+TEXT = {
+    'en': dict(left='left', mid='middle', right='right', a='note 2', b='the largest', c='note 2 again', move=('1 move', '3 moves'), own1='one move each', none='does nothing', note='note', step='step', one='one step', two='two steps', count='15 notes opened',
+               g='A ground', g1='Note 0 needs no other note.', d='A way down', d1='Each note asks smaller ones.', e='Induction', e1='It climbs along the same way.', r='One value on each note', r1='2 to the n, sums, products, Fibonacci',
+               t1='Eight lampshades on the left one of three posts', t2='The move of three shades in three parts', t3='A tree of notes: note 3, two notes 2, four notes 1 and eight notes 0', t4='Steps 8, 9 and 10 with an arrow from step 9 to step 10 and one from step 8', t5='A tree of notes from 5 down to 1 and 0', t6='Boxes that carry the result'),
+    'vi': dict(left='trái', mid='giữa', right='phải', a='tờ số 2', b='cái lớn nhất', c='lại tờ số 2', move=('1 lần chuyển', '3 lần chuyển'), own1='mỗi tờ 1 lần chuyển', none='không làm gì', note='tờ', step='bậc', one='một bậc', two='hai bậc', count='15 lượt giở giấy',
+               g='Có đáy', g1='Tờ số 0 không cần tờ nào khác.', d='Có đường đi xuống', d1='Tờ nào cũng hỏi tờ nhỏ hơn.', e='Quy nạp', e1='Đi lên theo chính đường ấy.', r='Mỗi tờ có một giá trị', r1='2 mũ n, tổng, tích, số Fibonacci',
+               t1='Tám cái chụp đèn trên cọc bên trái trong ba cây cọc', t2='Việc chuyển ba cái chụp đèn chia làm ba phần', t3='Cây các tờ giấy: một tờ số 3, hai tờ số 2, bốn tờ số 1 và tám tờ số 0', t4='Các bậc 8, 9 và 10, một mũi tên từ bậc 9 và một mũi tên từ bậc 8 lên bậc 10', t5='Cây các tờ giấy từ số 5 xuống số 1 và số 0', t6='Các ô đỡ lấy kết luận'),
+}
 
 
-def flight(x, y, w, h, n, depth):
-    """Stairs with snow on each step."""
-    return stairs(x, y, w, h, n, depth)+''.join(f'<path d="M{x+k*w} {y-(k+1)*h} q{w/2} -6 {w} 0 v3 h{-w} Z" fill="{SNOW}" stroke="#b9cbd8" stroke-width="1"/>' for k in range(n))
+def posts(s, x, base, stacks, u, h, gap, top, n):
+    """Three posts with stacks of shades. A shade k is drawn as a bell, wide at the bottom."""
+    s.line(x, base, x + 3 * gap, base, INK, 4)
+    for i, stack in enumerate(stacks):
+        c = x + (i + .5) * gap
+        s.line(c, base, c, top, '#8a5a2b', 5)
+        for j, k in enumerate(stack):
+            y, w = base - 2 - j * h, 9 + k * u
+            s.path(f'M{c - w:.1f} {y:.1f}Q{c - w * .8:.1f} {y - h + 3:.1f} {c - w * .45:.1f} {y - h + 2:.1f}H{c + w * .45:.1f}Q{c + w * .8:.1f} {y - h + 3:.1f} {c + w:.1f} {y:.1f}z',
+                   fill=ORANGE if k == n else BLUE, stroke='#fff', width=1.4, opacity=.9)
 
 
-# ---- 1: ten letters
-W, H, w, h = 760, 450, 62, 24
-b = [f'<rect width="{W}" height="{H}" fill="{SKY}"/>', '<circle cx="86" cy="74" r="26" fill="#fff6d8"/>', flight(120, 420, w, h, 10, 60), f'<path d="M740 180 H{W} V{H} H740 Z" fill="{ROCK}"/>']
-b += [clock(120+k*w+40, 420-(k+1)*h, .92, False, k == 0) for k in range(10)]
-b += [person('abel', 46, 430, .92, 1), person('alice', 110, 414, .84, 1, 40), person('oliver', 260, 348, .84, -1, 60)]
-b += [cloud(60, 446, 1.35, '#ffffff', 1), cloud(210, 462, 1.3, '#ffffff', 1), cloud(360, 470, 1.3, '#ffffff', 1), cloud(560, 474, 1.5, '#ffffff', 1), cloud(720, 470, 1.2, '#ffffff', 1)]
-save('1-letters.svg', W, H, b, 'Above the cloud, under a cold blue sky: a snowy staircase with ten lamps, each with a letter behind glass, a clockwork and a crank; the lowest letter is under a lump of ice; Alice, Oliver and Professor Abel stand at the bottom')
+def draw(lang, t, num):
+    s = Sheet(700, 270)
+    posts(s, 50, 226, [range(8, 0, -1), [], []], 9.5, 22, 200, 34, 8)
+    for i, k in enumerate(('left', 'mid', 'right')):
+        s.text(150 + 200 * i, 254, t[k], bold=True)
+    s.save('01', lang, t['t1'])
 
-# ---- 2: three bad letters
-W, H = 760, 300
-b = [f'<rect width="{W}" height="{H}" fill="#fffdf7"/>']
+    s = Sheet(700, 372)
+    held = {'A': [3, 2, 1], 'B': [], 'C': []}
+    steps = moves(3)
+    for row, (words, cut) in enumerate(((None, 0), ('a', 3), ('b', 4), ('c', 7))):
+        done = {p: list(v) for p, v in held.items()}
+        for _, a, b in steps[:cut]:
+            done[b].append(done[a].pop())
+        posts(s, 250, 82 + 90 * row, [done['A'], done['C'], done['B']], 12, 20, 140, 12 + 90 * row, 3)
+        if words:
+            s.arrow(212, 90 * row - 14, 212, 90 * row + 46, INK, 2, head=9)
+            s.text(196, 90 * row + 14, t[words], at='end', bold=True)
+            s.text(196, 90 * row + 34, t['move'][words != 'b'], at='end', size=15)
+    s.save('02', lang, t['t2'])
+
+    s = Sheet(700, 330)
+    left, right = 10, 556
+    for d in range(4):
+        n, gap, y = 3 - d, (right - left) / 2 ** d, 14 + 82 * d
+        w = 82 if n > 1 else 60 if n else 52
+        for i in range(2 ** d):
+            x = left + (i + .5) * gap
+            if n:
+                for k in (-1, 1):
+                    s.line(x + k * w / 4, y + 48, x + k * gap / 4, y + 82, GREY, 2)
+            s.rect(x - w / 2, y, w, 48, '#fbfaf5', INK, 1.6, r=4)
+            s.text(x, y + 20, f"{t['note']} {n}", bold=True, size=15)
+            s.text(x, y + 40, MOVES[n], ORANGE, bold=True, size=15)
+        s.text(right + 14, y + 20, f"{2 ** d} ×", at='start', bold=True, size=15)
+        s.text(right + 14, y + 40, t['own1'] if n else t['none'], at='start', size=14)
+    s.save('03', lang, t['t3'])
+
+    s = Sheet(700, 330)
+    w, h, x0, y0 = 200, 48, 50, 250
+    pts = [(x0, 294)]
+    for i in range(3):
+        pts += [(x0 + i * w, y0 - i * h), (x0 + (i + 1) * w, y0 - i * h)]
+    s.poly(pts + [(x0 + 3 * w, 294)], SAND, INK, 1.8)
+    for i in range(3):
+        s.text(x0 + (i + .5) * w, y0 - i * h + 28, f"{t['step']} {8 + i}", bold=i == 2)
+    end = (x0 + 2 * w + 40, y0 - 2 * h - 4)
+    for i, c, up, back in ((0, ORANGE, 150, 60), (1, BLUE, 76, 34)):
+        X, Y = x0 + (i + .5) * w, y0 - i * h - 6
+        s.dot(X, Y + 1, c, 6)
+        ex = end[0] + (24 if i == 0 else 0)
+        s.path(f'M{X} {Y - 6}C{X} {Y - up} {ex - back} {end[1] - 74 + 30 * i} {ex - 4} {end[1] - 12}', stroke=c, width=2.8)
+        s.poly([(ex, end[1]), (ex - 11, end[1] - 11), (ex + 1, end[1] - 15)], c)
+    s.text(x0 + 1.0 * w - 30, y0 - 128, t['two'], ORANGE, at='end', bold=True)
+    s.text(x0 + 1.5 * w + 16, y0 - h - 22, t['one'], BLUE, at='start', bold=True)
+    s.add(kit.person(('bernard', dict(coat='#4b6b4a')), x0 + 2.62 * w, y0 - 2 * h, 1.0, -1))
+    s.save('04', lang, t['t4'])
+
+    s = Sheet(700, 330)
+    places = []
+
+    def tree(n, left, right, depth):
+        a, b = (left + right) / 2, 34 + 66 * depth
+        if n > 1:
+            cut = left + (right - left) * opened(n - 1) / (opened(n) - 1)
+            for m, l, r in ((n - 1, left, cut), (n - 2, cut, right)):
+                s.line(a, b, (l + r) / 2, b + 66, GREY, 2)
+                tree(m, l, r, depth + 1)
+        places.append((a, b, n))
+
+    tree(5, 10, 690, 0)
+    for a, b, n in places:
+        s.rect(a - 17, b - 17, 34, 34, ORANGE if n == 2 else '#fbfaf5', INK, 1.6, r=4)
+        s.text(a, b + 6, n, '#fff' if n == 2 else INK, bold=True)
+    assert len(places) == 15 and sum(n == 2 for _, _, n in places) == 3
+    s.text(20, 40, t['count'], at='start', bold=True)
+    s.save('05', lang, t['t5'])
+
+    s = Sheet(700, 256)
+    for i, k in enumerate('gde'):
+        x = 8 + 230 * i
+        s.rect(x, 168, 224, 72, SAND, INK, r=9)
+        s.text(x + 112, 198, t[k], bold=True)
+        s.text(x + 112, 222, t[k + '1'], size=14)
+        s.arrow(x + 112, 164, 260 + 90 * i, 98, INK, 2)
+    s.rect(170, 16, 360, 78, '#fff', ORANGE, 2.5, r=9)
+    s.text(350, 48, t['r'], bold=True, size=18)
+    s.text(350, 74, t['r1'], size=15)
+    s.save('06', lang, t['t6'])
 
 
-def envelope(x, y, n):
-    return f'<g transform="translate({x} {y})"><rect x="-74" y="-46" width="148" height="92" rx="4" fill="#f3e3bd" stroke="{INK}" stroke-width="2.2"/><path d="M-74 -44 L0 8 L74 -44" fill="none" stroke="#b79a5c" stroke-width="2"/></g>'+f'<circle cx="{x}" cy="{y+18}" r="19" fill="{PAPER}" stroke="{INK}" stroke-width="2"/>'+text(x, y+26, n, 24)
-
-
-b += [envelope(130, 205, 'n'), f'<path d="M96 154 C70 60 190 60 166 150" fill="none" stroke="{RED}" stroke-width="4"/><path d="M158 140 l8 13 l10 -11" fill="none" stroke="{RED}" stroke-width="4" stroke-linecap="round"/>', text(131, 70, '+ 1', 28, RED)]
-b += [envelope(380, 205, 'n'), f'<path d="M346 154 C320 60 440 60 416 150" fill="none" stroke="{BLUE}" stroke-width="4"/><path d="M408 140 l8 13 l10 -11" fill="none" stroke="{BLUE}" stroke-width="4" stroke-linecap="round"/>', text(381, 70, '=', 32, BLUE)]
-for k in range(4):
-    x, y, s = 592+k*36, 226-k*52, 1-.17*k
-    b += [f'<g transform="translate({x} {y}) scale({s})"><rect x="-46" y="-28" width="92" height="56" rx="4" fill="#f3e3bd" stroke="{INK}" stroke-width="2.2"/><path d="M-46 -26 L0 6 L46 -26" fill="none" stroke="#b79a5c" stroke-width="2"/></g>', f'<path d="M{x-40*s} {y-30*s} q-14 -18 6 -30" fill="none" stroke="{GREEN}" stroke-width="3.4"/><path d="M{x-40*s-3} {y-30*s-24} l10 -6 l1 12" fill="none" stroke="{GREEN}" stroke-width="3.4" stroke-linecap="round"/>']
-b += [text(706, 28, '. . .', 26, GREEN)]
-save('2-bad.svg', W, H, b, 'Three envelopes: the first has an arrow back to itself with plus 1, the second has an arrow back to itself with an equals sign, and from the third an arrow leads up to the next envelope, and from there to the next, without an end')
-
-# ---- 3: two ways
-W, H, w, h = 760, 400, 58, 40
-b = [f'<rect width="{W}" height="{H}" fill="{SKY}"/>']
-w2 = 50
-b += [flight(14, 372, w, h, 6, 60), f'<path d="M692 132 H748 V400 H692 Z" fill="{ROCK}" stroke="{INK}" stroke-width="1.6"/><path d="M690 146 V390" stroke="{ROCK}" stroke-width="6"/>', flight(394, 372, w2, h, 6, 60), f'<path d="M692 132 q28 -6 56 0 v3 h-56 Z" fill="{SNOW}"/>']
-b += [clock(14+k*w+30, 372-(k+1)*h, .8) for k in range(6)]+[clock(394+k*w2+15, 372-(k+1)*h, .8)+text(394+k*w2+37, 372-(k+1)*h-30, str(2**k), 20, RED) for k in range(6)]
-for t, c in ((5, RED), (4, BLUE), (3, GREEN)):
-    b += [f'<path d="M{14+j*w+30} {372-(j+1)*h-88-(t-3)*9} q-4 -20 -26 {-14} q-24 4 {-w+26} {h+14}" fill="none" stroke="{c}" stroke-width="3"/>' for j in range(1, t+1)]
-b += [person('oliver', 62, 332, .74, 1, 30), person('alice', 724, 132, .74, -1), line(380, 0, 380, H, '#fff', 5), f'<rect x="0" y="372" width="{W}" height="28" fill="{ROCK2}"/>']
-b += [f'<path d="M{394+j*w2+18} {372-(j+1)*h-86} q10 -34 {w2-12} {-h+6}" fill="none" stroke="{INK}" stroke-width="3"/><path d="M{394+(j+1)*w2-4} {372-(j+2)*h-89} l12 7 l-10 8" fill="none" stroke="{INK}" stroke-width="3" stroke-linecap="round"/>' for j in range(5)]
-save('3-two-ways.svg', W, H, b, 'Two staircases: on the left Oliver, and three coloured paths that each go down from an upper lamp to the lowest one; on the right Alice at the top, and one path up, with the numbers 1, 2, 4, 8, 16, 32 written beside the lamps')
-
-# ---- 4: one more than all of them
-W, H, u = 560, 330, 19
-b = [f'<rect width="{W}" height="{H}" fill="#fffdf7"/>']
-col = ('#e8762c', '#e2b13c', '#7fa650', '#5b8db8', '#8d6bb0')
-for r in range(4):
-    y, x = 34+r*76, 40
-    for k in range(r+1):
-        b += [f'<rect x="{x+j*u}" y="{y}" width="{u}" height="24" fill="{col[k]}" stroke="{INK}" stroke-width="1.3"/>' for j in range(2**k)]
-        x += 2**k*u
-    b += [f'<rect x="{x}" y="{y}" width="{u}" height="24" fill="none" stroke="{RED}" stroke-width="2.6" stroke-dasharray="4 3"/>', text(x+u+14, y+20, str(2**(r+1)-1), 22, INK, 'start')]
-    b += [f'<rect x="{40+j*u}" y="{y+27}" width="{u}" height="24" fill="{col[r+1]}" stroke="{INK}" stroke-width="1.3"/>' for j in range(2**(r+1))]+[text(40+2**(r+1)*u+14, y+47, str(2**(r+1)), 22, INK, 'start')]
-b += [clock(486, 236, 1.7, True)]
-save('4-one-more.svg', W, H, b, 'Four pairs of bars: 1 and 2, 1 plus 2 and 4, 1 plus 2 plus 4 and 8, 1 plus 2 plus 4 plus 8 and 16; the upper bar is always one square shorter, and the missing square is dashed in red')
-
-# ---- the play, standing still
-b = ['<rect width="420" height="260" fill="#fffdf7"/>']
-at = {(5, 0): (210, 34), (4, 0): (130, 92), (3, 0): (290, 92), (3, 1): (80, 150), (2, 0): (180, 150), (2, 1): (260, 150), (1, 0): (330, 150), (2, 2): (50, 210), (1, 1): (114, 210)}
-for p, q in (((5, 0), (4, 0)), ((5, 0), (3, 0)), ((4, 0), (3, 1)), ((4, 0), (2, 0)), ((3, 0), (2, 1)), ((3, 0), (1, 0)), ((3, 1), (2, 2)), ((3, 1), (1, 1))): b += [line(*at[p], *at[q], INK, 2)]
-for (n, _), (x, y) in at.items(): b += [f'<rect x="{x-20}" y="{y-16}" width="40" height="32" rx="3" fill="{col[5-n]}" stroke="{INK}" stroke-width="1.8"/>', text(x, y+8, str(n), 22, '#fff' if n != 4 else INK)]
-b += [text(330, 226, '?', 46, RED)]
-save('play-still.svg', 420, 260, b, 'A tree of letters: 5 asks 4 and 3, 4 asks 3 and 2, 3 asks 2 and 1; nine letters in all')
+both(draw, TEXT)
