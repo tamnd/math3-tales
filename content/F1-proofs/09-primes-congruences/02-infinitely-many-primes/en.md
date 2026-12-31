@@ -85,7 +85,7 @@ At noon the front of the envelope was full. She turned it over. In the afternoon
 
 ![Figure 4. The album is shut, and the letter is written all the same. The address speaks of the album without knowing it.](figs/04-en.svg)
 
-Meanwhile Alice drank her tea. She did not need the number. Whatever stamps are in the album, each of them goes into their product. So for each of them the next house is too near, by one, and leaves the rest 1. (There is no stamp with a 1, and that is why a rest of 1 is always a real rest.) The house has a number of at least 2, so it has a recipe of primes. None of these primes is in the album.
+Meanwhile Alice drank her tea. She did not need the number. Whatever stamps are in the album, each of them goes into their product. So for each of them the next house is too near, by one, and leaves the rest 1. (No prime is 1, so a rest of 1 is a real rest for each stamp.) The house has a number of at least 2, so it has a recipe of primes. None of these primes is in the album.
 
 There is no such house, said the postmistress, not in the whole kingdom. That may be. But there is such a number, and it was the number that they had asked about.
 

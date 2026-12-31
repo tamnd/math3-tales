@@ -80,7 +80,7 @@ Bà trưởng bưu điện đọc hai lượt. Rồi bà mang album ra sau quầ
 
 ![Hình 4. Album vẫn đóng mà thư vẫn viết được. Địa chỉ nói về cuốn album mà không cần biết bên trong có gì.](figs/04-vi.svg)
 
-Trong khi ấy Alice ngồi uống trà. Cô không cần đến con số. Trong album có những con tem nào cũng mặc, tích của chúng chia hết cho từng con một. Vậy với từng con, căn nhà kế tiếp lại gần quá, chỉ hơn có 1, nên chia thì dư 1. (Không có con tem nào mang số 1, vì thế dư 1 bao giờ cũng là còn dư thật.) Số nhà ấy ít nhất là 2, nên là tích của các số nguyên tố. Trong các số nguyên tố này, không số nào có trong album.
+Trong khi ấy Alice ngồi uống trà. Cô không cần đến con số. Trong album có những con tem nào cũng mặc, tích của chúng chia hết cho từng con một. Vậy với từng con, căn nhà kế tiếp lại gần quá, chỉ hơn có 1, nên chia thì dư 1. (Số 1 không phải số nguyên tố, nên với con tem nào thì dư 1 cũng là còn dư thật.) Số nhà ấy ít nhất là 2, nên là tích của các số nguyên tố. Trong các số nguyên tố này, không số nào có trong album.
 
 Bà trưởng bưu điện bảo cả vương quốc làm gì có căn nhà nào như thế. Có lẽ vậy. Nhưng con số thì có, mà câu hỏi là về con số.
 
