@@ -7,7 +7,7 @@ by: "Notice beside the small window in the station"
 
 Oliver came to the station with a suitcase full of even numbers.
 
-He had written all night. The form for the journey had half a page of room for things that one takes along, and he wanted to take along something endless. In the suitcase lay a hundred pages with fifty numbers on each, beginning with 0. Above them he had written: *These are all even numbers.* The last one was 9,998, and after it Oliver had fallen asleep.
+He had written all night. The form for the journey had half a page of room for things that one takes along, and he wanted to take along something endless. In the suitcase lay a hundred pages with fifty numbers on each, beginning with 0. Above them he had written: *This is a list of all the even numbers.* The last one was 9,998, and after it Oliver had fallen asleep.
 
 At the end of the platform was a small window with a grille. Behind it burned a lamp, and under the lamp lay two hands in grey sleeves. That was the clerk. One pushed a claim through the slot, together with its proof, and he checked it line by line. If each step was right, he said yes, and otherwise no. Oliver pushed the first page through the slot, then all the others.
 

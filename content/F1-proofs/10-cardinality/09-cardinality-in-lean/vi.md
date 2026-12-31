@@ -7,7 +7,7 @@ by: "Bảng thông báo cạnh ô cửa nhỏ ở nhà ga"
 
 Oliver ra ga với một va li đầy số chẵn.
 
-Cậu đã viết suốt đêm. Trên tờ khai đi đường có nửa trang giấy để ghi những thứ mang theo, và cậu muốn mang theo một thứ vô tận. Trong va li có một trăm trang, mỗi trang năm mươi số, bắt đầu từ số 0. Trên cùng cậu đã ghi: *Đây là mọi số chẵn.* Số cuối cùng là 9 998, và viết xong số ấy thì Oliver ngủ thiếp đi.
+Cậu đã viết suốt đêm. Trên tờ khai đi đường có nửa trang giấy để ghi những thứ mang theo, và cậu muốn mang theo một thứ vô tận. Trong va li có một trăm trang, mỗi trang năm mươi số, bắt đầu từ số 0. Trên cùng cậu đã ghi: *Đây là danh sách đủ mọi số chẵn.* Số cuối cùng là 9 998, và viết xong số ấy thì Oliver ngủ thiếp đi.
 
 Cuối sân ga có một ô cửa nhỏ có song sắt. Bên trong thắp một ngọn đèn, dưới đèn là hai bàn tay thò ra từ ống tay áo xám. Đó là người thư ký. Khách đẩy qua khe một mệnh đề, tức một điều mình khẳng định, kèm theo chứng minh, và người ấy kiểm tra từng dòng một. Nếu bước nào cũng đúng, người ấy nói "được", nếu không thì nói "không được". Oliver đẩy qua khe trang thứ nhất, rồi mọi trang còn lại.
 
