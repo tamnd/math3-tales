@@ -11,7 +11,7 @@ TEXT = {
         road=[('Pairs', 'no numbers needed'), ('Tickets 1 to n', 'pairs with numbers'), ('Swap tickets', 'one number for a set'),
               ('Planks a to b', 'b − a + 1'), ('Gaps and posts', 'one post is left')],
         titles=['Eight hooks in a row. Seven of them have a lamp and the last one is empty',
-                'Seven lamps, and under each one a ticket with a number from 1 to 7',
+                'Seven lamps, and under each one a ticket with a number from 1 to 7. The eighth hook is empty',
                 'Two rows of seven lamps. In the first row one lamp has the tickets 1 and 8. In the second row the numbers go from 4 to 6',
                 'Four rows of four tickets. In each step two tickets change places, and at the end the order is 1, 2, 3, 4',
                 'Planks with the numbers 15, 16, 17 and so on to 40, and below them the numbers 1, 2, 3 and so on to 26',
@@ -24,7 +24,7 @@ TEXT = {
         road=[('Ghép đôi', 'chưa cần đến số'), ('Thẻ từ 1 đến n', 'ghép với các số'), ('Đổi chỗ thẻ', 'mỗi tập hợp một số'),
               ('Ván a đến ván b', 'b − a + 1'), ('Khoảng và cọc', 'thừa một cây cọc')],
         titles=['Tám cái móc thành một dãy. Bảy móc có đèn, móc cuối trống',
-                'Bảy ngọn đèn, dưới mỗi ngọn là một thẻ mang số từ 1 đến 7',
+                'Bảy ngọn đèn, dưới mỗi ngọn là một thẻ mang số từ 1 đến 7. Móc thứ tám trống',
                 'Hai dãy bảy ngọn đèn. Ở dãy đầu, một ngọn mang cả thẻ 1 và thẻ 8. Ở dãy sau, số đi từ 4 sang 6',
                 'Bốn dãy, mỗi dãy bốn thẻ. Mỗi bước có hai thẻ đổi chỗ, cuối cùng thứ tự là 1, 2, 3, 4',
                 'Những tấm ván mang số 15, 16, 17 cho đến 40, bên dưới là các số 1, 2, 3 cho đến 26',
@@ -55,9 +55,8 @@ def ticket(s, x, y, words, colour=BLUE, w=30):
 def wall(t, tickets):
     s = Sheet(700, 190 if tickets else 170)
     s.rect(30, 22, 640, 14, WOOD, r=3)
-    n = LAMPS if tickets else HOOKS
-    for i in range(n):
-        x = 82 + i * (640 - 104) / (n - 1)
+    for i in range(HOOKS):
+        x = 82 + i * (640 - 104) / (HOOKS - 1)
         hook(s, x, 52)
         if i < LAMPS:
             lamp(s, x, 48, 1.15)

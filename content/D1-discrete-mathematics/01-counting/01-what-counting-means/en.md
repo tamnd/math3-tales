@@ -7,7 +7,7 @@ by: "Oliver, on the last day of October"
 
 The store of the bridge office had two locks on its door, because the town believed that whatever is done only once is only half done. Behind that door, on the last day of October, everything was counted. One person went round and counted it, then another person went round and counted it again, and both numbers went to the town hall in an envelope. Nobody could remember how the rule had begun. People simply called it the Day of the Two Counts, and they put on old clothes for it.
 
-This year Brennisk wanted help. Brennisk was the bridge master, a broad woman in a yellow-green oilskin coat, who knocked on each plank of a bridge before she trusted it, and who had been seen to do the same to a loaf of bread. She had seven bridges to look after, one hammer, and no patience at all with lists. So Alice and Oliver had come, and Professor Abel had come too, since he had heard that there would be soup.
+This year Brennisk wanted help. Brennisk was the bridge master, a broad woman in a yellow-green oilskin coat, who knocked on each plank of a bridge before she trusted it, and who had been seen to do the same to a loaf of bread. She had seven bridges to look after, one hammer, and no patience at all with lists. So two children had come to help. Alice liked to write things down, and Oliver liked to say the answer first. Professor Abel, the old mathematician, had come too, since he had heard that there would be soup.
 
 "Lamps first," said Brennisk. She pointed at the wall, where there were eight empty hooks in a row, and then at the floor, where a crowd of lamps stood about like guests who have not been introduced.
 
@@ -27,7 +27,7 @@ Oliver thought that this finished the job. But the form from the town hall did n
 
 Alice cut some tickets out of paper and wrote $1$, $2$, $3$ and so on on them. Then she walked along the wall and tied one ticket to each lamp. She began with $1$, took the tickets in their order, and left none out. When every lamp had a ticket, the last ticket was number $7$.
 
-![Figure 2. To count the lamps is to pair them with the numbers from 1 to 7.](figs/02-en.svg)
+![Figure 2. To count the lamps is to pair them with the numbers from 1 to 7. The eighth hook is still empty and needs no ticket.](figs/02-en.svg)
 
 This was the game with the hooks once more, only now the hooks were made of numbers. To count things is to pair them with the numbers $1$, $2$, $3$ up to some last number $n$. These numbers together have a short name: $[n]$ is the set of the whole numbers from $1$ to $n$, so $[7]=\{1,2,3,4,5,6,7\}$. A **set** is a collection in which each thing is there once, in no special order.
 
@@ -68,6 +68,8 @@ So the last number is not always the answer. The pairing must be a true pairing,
 | A lamp gets no number | 6 | It stood behind the door |
 | Two lamps get the same number | 6 | They hung close together in the dark |
 
+Two mistakes can also hide each other. If you skip one number and forget one lamp, you end with $7$ again, and it was still not a correct count.
+
 ![Figure 3. The two counts that gave 8. Above, one lamp has two tickets. Below, a ticket is missing.](figs/03-en.svg)
 
 ## Does it matter where you begin?
@@ -80,13 +82,17 @@ She tried it with four lamps. Her own tickets hung in the order $1$, $2$, $3$, $
 
 ![Figure 4. Oliver's tickets change places, two at a time, until they hang like Alice's. No ticket is added and none is taken away.](figs/04-en.svg)
 
-When two tickets change places, no new ticket comes in and none goes out. After the last swap each lamp has the same number from both of them. So they are the same tickets, and they have the same last number. It works for seven lamps and for seven thousand. And could Oliver have had one ticket more than Alice, with everything done correctly? His tickets $1$ to $7$ would go one after another to the lamps where hers hang. Then every lamp is taken, and his number $8$ has nowhere to hang. If she had one more than he, the same reason works with their names exchanged.
+When two tickets change places, no new ticket comes in and none goes out. So a swap never changes the last number.
+
+Now suppose that somebody counts the seven lamps, makes no mistake, and still ends with $8$. Swap his tickets in the same way, until his $1$ hangs where Alice has her $1$, his $2$ hangs where she has her $2$, and so on up to $7$. Now each of the seven lamps has one of these tickets. His number $8$ must hang on a lamp too, but no lamp is left for it. So he cannot have counted correctly.
+
+And if somebody ends with $6$? Then swap Alice's tickets, until her first six hang where his six hang. This time it is her number $7$ that finds no lamp. With seven thousand lamps there are more swaps, but the reason is the same.
 
 So a set has one number, whoever counts it and wherever they start.
 
 ## From plank 15 to plank 40
 
-Brennisk had not listened. She had been outside, knocking. "The planks of the long bridge have numbers," she said, "and they sound rotten from number $15$ to number $40$. How many new ones do I need?"
+Brennisk had not listened. She had been outside, knocking. "The planks of the long bridge have numbers," she said, "and every fifth one is white, so that I can tell in the dark how far I have come. From number $15$ to number $40$ they sound rotten. How many new ones do I need?"
 
 "Forty minus fifteen," said Oliver. "Twenty-five."
 
@@ -98,9 +104,9 @@ So Brennisk needs $26$ planks. In general, if $a$ is not larger than $b$, the wh
 
 $$b-a+1$$
 
-many. Oliver's $25$ was not nonsense. It is the number of steps that you take from plank $15$ to plank $40$. He had counted the steps, and he had been asked for the planks.
+many. Oliver's $25$ is the number of steps that you take from plank $15$ to plank $40$. There is one plank more than there are steps, because you stand on a plank before the first step.
 
-Every fifth plank of the bridge is painted white, so that people can find the edge at night. Those planks are $15$, $20$, $25$, $30$, $35$ and $40$. Divide each number by $5$, and they are paired with the numbers from $3$ to $8$. That makes $8-3+1=6$ white planks among the rotten ones.
+And how many of them are white? Those are $15$, $20$, $25$, $30$, $35$ and $40$. Divide each number by $5$, and they are paired with the numbers from $3$ to $8$. That makes $8-3+1=6$ white planks.
 
 ## The post at the end
 
@@ -115,7 +121,7 @@ The division counts the gaps. Give each gap the post on its left as a partner. T
 
 ![Figure 6. Each gap is paired with the post on its left. One post is left, so 10 gaps need 11 posts.](figs/06-en.svg)
 
-It was the wall with the hooks again: pairs all along, and one left at the end. For $30$ metres that is $10$ gaps and $11$ posts.
+It was the wall with the hooks again: pairs all along, and one left at the end.
 
 ## The road so far
 
@@ -131,13 +137,13 @@ Two numbers stood in the box on the form now, a $7$ from Alice and a $7$ from Ol
 | Then start from left or start from right,
 |     The last one is the same each way.
 |
-| From plank fifteen to plank two score
-|     Take fourteen off and start at one.
-| And give each gap the post before:
-|     A post is left when gaps are done.
+| If planks begin with plank fifteen,
+|     Take fourteen off, and start at one.
+| Pair posts with gaps that lie between:
+|     One post is left when gaps are done.
 :::
 
-"Ropes," said Brennisk, and she put the lamp down between two shelves. There were some ropes on the upper shelf and some on the lower one. Oliver counted the upper ones, Alice counted the lower ones, and Oliver was about to add. Then he saw one long rope that lay with half of itself above and half of itself below. To which shelf does it belong? The next tale begins with that rope.
+"Ropes," said Brennisk, and she pointed into the darkest corner, where there were two shelves. "You take the top and I take the bottom," said Oliver to Alice, "and then we add. What can go wrong with adding?"
 
 ## The mathematical secret
 
@@ -151,7 +157,7 @@ Two numbers stood in the box on the form now, a $7$ from Alice and a $7$ from Ol
 >
 > **Whole numbers in a row.** If $a\le b$, there are $b-a+1$ whole numbers $k$ with $a\le k\le b$.
 
-How to read the signs: $\{\ \}$ holds the elements of a set, $\varnothing$ is the empty set, and $|A|$ is the number of elements of $A$. The dots in $\{1,2,\dots,n\}$ mean "and so on up to $n$". A set is finite if one can count it with some $[n]$. The pairing principle holds in both directions. If two sets are paired, a count of the first becomes a count of the second, when each partner takes over the number. If both have $n$ elements, the two things with number $1$ are partners, the two with number $2$, and so on.
+How to read the signs: $\{\ \}$ holds the elements of a set, $\varnothing$ is the empty set, and $|A|$ is the number of elements of $A$. The dots in $\{1,2,\dots,n\}$ mean "and so on up to $n$". A set is finite if one can count it with some $[n]$. The words **if and only if** make two promises at once. A pairing gives equal numbers, and equal numbers give a pairing. For the first: if two sets are paired, a count of the first becomes a count of the second, when each partner takes over the number. For the second: if both have $n$ elements, the two things with number $1$ are partners, the two with number $2$, and so on.
 
 ## Alice's notebook
 
