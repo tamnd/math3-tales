@@ -34,10 +34,10 @@ A gentleman asked for a green raincoat. They looked through the list from top to
 | Its owner asked them for its hook
 | and got no answer there.
 
-| The red coat and the grey one hung
-| together on hook one,
-| and both of them were handed out
-| before the rest was done.
+| The red coat and the grey one shared
+| hook one, as good friends do,
+| and neither owner had to wait:
+| one hook was right for two.
 :::
 
 When the hall was empty, Oliver looked at the list with a severe face. He found three faults: the fur stood there twice, the raincoat was missing, and the red coat and the grey coat were both down for hook 1. He was a boy who mends things at once, so he crossed out the 1 beside the grey coat and wrote a 2.
@@ -80,9 +80,9 @@ This picture is the **graph** of the function. It is a set of pairs, and each pa
 
 ## The same test for rules with numbers
 
-By now Professor Abel had come for his hat, and he stayed, as he does when he sees a list. He put a card on the counter with four rules on it. In each rule the question is a number. "Which of them keep the two promises?" he asked, and he said no more.
+By now Professor Abel had come for his hat, and he stayed, as he does when he sees a list. He put a card on the counter with four rules on it. In each rule the question is a number. The natural numbers are $0,1,2,3$ and so on, and the real numbers are all numbers on the number line, also the negative ones and the fractions. "Which of them keep the two promises?" he asked, and he said no more.
 
-Oliver tried the first rule with 1, with 2 and with a million, and it always had an answer. That sounded good. But "each" is a large word, and good examples never fill it. One number without an answer is enough to break the promise, so they went to look for that one.
+Oliver tried the first rule with 1, with 2 and with a million, and it always had an answer. That sounded good. But there is no end of numbers, so nobody can try them all, and one number without an answer is enough to break the promise. They went to look for that one.
 
 | The rule | A number that tests it | A function? |
 |---|---|---|
@@ -91,13 +91,13 @@ Oliver tried the first rule with 1, with 2 and with a million, and it always had
 | To a number $x\ge0$ belongs a number whose square is $x$ | 4 gets 2, and it gets $-2$ too | no |
 | To a natural number $n$ belongs $n^2$ | none can be found | yes |
 
-The first rule forgets a coat. The second one sends a coat to a hook that is not in the building. The third one hangs a coat on two hooks, exactly as the fur had hung. Each of them can be repaired: one takes 0 out of the domain, or allows negative answers, or says "the square root that is not negative".
+The first rule forgets a coat. The second one sends a coat to a hook that is not in the building. The third one hangs a coat on two hooks, exactly as the fur had hung. Each of them can be repaired: one takes 0 out of the domain, or allows negative answers, or says which of the two roots is meant, for example "the one that is not negative".
 
-And why is the fourth rule safe? Not because they found no bad number in ten minutes. It is safe because $n^2$ means $n\cdot n$, and a multiplication of two natural numbers has always one result, which is again a natural number. This reason speaks about all $n$ at once, and the ten minutes did not.
+And why is the fourth rule safe? Ten minutes without a bad number are no reason. It is safe because $n^2$ means $n\cdot n$, and a multiplication of two natural numbers has always one result, which is again a natural number. This reason speaks about all $n$ at once.
 
 If the numbers fill a whole line, the dots of the graph can join into a curve, and the columns become vertical lines. A vertical line that is moved across the picture must always meet the curve exactly once.
 
-![Figure 5. Left: each vertical line meets the curve once, so to each x belongs one height. Right: the line at 3 meets the circle at 4 and at −4, so the circle is not the graph of a function of x.](figs/05-en.svg)
+![Figure 5. Left: the curve of x². Each vertical line meets it once, so to each x belongs one height. Right: the line at 3 meets the circle at 4 and at −4, so the circle is not the graph of a function of x.](figs/05-en.svg)
 
 ## Two sentences, one function
 
@@ -112,9 +112,9 @@ Before they locked up, Alice and Oliver each wrote down a rule for the numbers $
 
 ![Figure 6. A square with side n + 1 is a square with side n, two strips and one small square. So both rules always give the same number.](figs/06-en.svg)
 
-Four numbers do not speak for all of them, but Figure 6 does: $(n+1)^2=n^2+2n+1$ for each $n$. The sentences are different, and the answers are the same for each question. Then we say that it is one function. A function does not remember in which words it was explained to us. It consists of its domain, its codomain and its answers.
+Four numbers do not speak for all of them, but Figure 6 does: $(n+1)^2=n^2+2n+1$ for each $n$. The sentences are different, and the answers are the same for each question. Then we say that it is one function. A function does not remember in which words it was explained to us. It consists of its domain, its codomain and its answers. The codomain counts too, because it decides whether a hook stays empty.
 
-The five coats have gone home, but the test is used all day long. A hospital keeps a list that sends each patient to a blood group. Many patients share a group, and this is no fault. But a patient with two groups in the list, or with none, is a danger, so a good program refuses such a line before anybody can save it. The number of a parcel leads to one address, a barcode in the shop to one price, and a day to one date in the calendar. In each case somebody has to make sure that no question gets two answers and that no question gets none.
+The five coats have gone home, but the test is used all day long. A hospital keeps a list that sends each patient to a blood group. Many patients share a group, and this is no fault. But a patient with two groups in the list, or with none, is in danger, so a good program refuses such a line before anybody can save it. The number of a parcel leads to one address, and a barcode in the shop to one price. In each case somebody has to make sure that no question gets two answers and that no question gets none.
 
 ## The road so far
 
@@ -138,17 +138,17 @@ Loxenn read the new list twice and hung it on a nail. It answers each question t
 
 ## The mathematical secret
 
-> **Function.** A function $f$ from a set $A$ to a set $B$, written $f:A\to B$, gives to each element $a$ of $A$ exactly one element of $B$. This element is written $f(a)$ and is called the value of $f$ at $a$. The set $A$ is the domain, and $B$ is the codomain. The word "map" means the same.
+> **Function.** A function $f$ from a set $A$ to a set $B$, written $f:A\to B$, gives to each element $a$ of $A$ exactly one element of $B$. This element is written $f(a)$ and is called the value of $f$ at $a$. The set $A$ is the domain, and $B$ is the codomain. The word "map" means the same as "function".
 >
 > **Two promises.** Each $a\in A$ gets a value, and no $a\in A$ gets two different values. Nothing is promised about the elements of $B$: an element of $B$ can be the value at one element of $A$, at several or at none.
 >
-> **Graph.** The graph of $f$ is the set of all pairs $(a,f(a))$ with $a\in A$. A set $G$ of pairs $(a,b)$ with $a\in A$ and $b\in B$ is the graph of a function from $A$ to $B$ if and only if each $a\in A$ stands in the first place of exactly one pair of $G$.
+> **Graph.** The graph of $f$ is the set of all pairs $(a,f(a))$ with $a\in A$. A set $G$ of pairs $(a,b)$ with $a\in A$ and $b\in B$ is the graph of a function from $A$ to $B$ if and only if each $a\in A$ stands in the first place of exactly one pair of $G$. This is the test with the columns.
 >
 > **Range.** The range of $f$ is the set of all values $f(a)$. It is a subset of the codomain, and it can be smaller.
 >
 > **Equality.** Two functions are equal if and only if they have the same domain and the same codomain, and the same value at each element of the domain.
 
-The short arrow $\mapsto$ tells what happens to one element: $n\mapsto n^2$ is read "n goes to n squared". The arrow $\to$ stands between the two sets.
+The arrow with a foot, $\mapsto$, tells what happens to one element: $n\mapsto n^2$ is read "n goes to n squared". The arrow $\to$ stands between the two sets.
 
 ## Alice's notebook
 
@@ -176,6 +176,6 @@ The short arrow $\mapsto$ tells what happens to one element: $n\mapsto n^2$ is r
 
 *Source: J. J. O'Connor and E. F. Robertson, "The function concept", MacTutor History of Mathematics, 2005.*
 
-**A rule that nobody can draw.** Mathematicians argued for a long time about what may count as a function. D'Alembert wrote about a string that swings, and he wanted one single formula for its shape. Euler did not accept this limit, since a string can be pulled into other shapes. In 1837 Dirichlet gave a rule that no pencil can follow: the value is 0 if the number is rational, and 1 if it is irrational. Between any two numbers of one kind there are numbers of the other kind. But each number is rational or irrational, and never both. So the rule gives each number exactly one value, and it is a function.
+**A rule that nobody can draw.** Mathematicians argued for a long time about what may count as a function. D'Alembert wrote about a string that swings, and he wanted one single formula for its shape. Euler did not accept this limit, since a string can be pulled into other shapes. In 1829 Dirichlet gave a rule that no pencil can follow: the value is one fixed number if $x$ is rational, which means a fraction of whole numbers, and another fixed number if $x$ is irrational. Between any two numbers of one kind there are numbers of the other kind. But each number is rational or irrational, and never both. So the rule gives each number exactly one value, and it is a function.
 
-*Source: J. J. O'Connor and E. F. Robertson, "The function concept", MacTutor History of Mathematics, 2005.*
+*Sources: O'Connor and Robertson, "The function concept"; P. G. Lejeune Dirichlet, paper on trigonometric series in Crelle's Journal 4, 1829, transcribed as arXiv:0806.1294.*

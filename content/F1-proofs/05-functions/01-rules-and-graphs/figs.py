@@ -24,7 +24,7 @@ TEXT = {
                        'A square with side n plus 1 cut into a square with side n, two strips and a square with side 1',
                        'Six steps: three doubts, ask each coat, exactly one, two boxes, graph, equal functions']),
     'vi': dict(names=['đỏ', 'xám', 'lông', 'áo mưa', 'nâu'], shared='hai áo ở móc 1', wide='chiếm hai móc', chair='không ở móc nào',
-               ask='Áo treo ở đâu?', hook='móc', none='không trả lời', good='một câu trả lời', two='hai câu trả lời', coats='áo', hooks='móc',
+               ask='Áo treo ở đâu?', hook='móc', none='không có', good='một câu trả lời', two='hai câu trả lời', coats='áo', hooks='móc',
                domain='tập xác định', codomain='tập đích', once='gặp một lần', twice='gặp hai lần', side=['n', '1'], strip='dải n',
                road=[('Ba điều nghi ngờ', 'áo lông, áo mưa, móc chung'), ('Hỏi từng chiếc áo', 'đếm số câu trả lời'), ('Đúng một', 'ít nhất và nhiều nhất'),
                      ('Hai chiếc hộp', 'câu hỏi và câu trả lời'), ('Đồ thị', 'mỗi cột một chấm'), ('Hai hàm bằng nhau', 'cùng các câu trả lời')],
@@ -104,12 +104,14 @@ def grid(t):
 def lines(t, num):
     s = Sheet(700, 340)
     p = s.plane(170, 270, 34, (-3, 3), (0, 6), names=('x', ''), num=num)
-    s.curve([p(x / 20, (x / 20) ** 2 * .7) for x in range(-58, 59)])
+    s.curve([p(x / 40, (x / 40) ** 2) for x in range(-98, 99)])
     for x in (-2, 1, 2):
         s.line(*p(x, 0), *p(x, 6.2), ORANGE, 2, '7 5')
-        s.dot(*p(x, .7 * x * x), ORANGE, 6)
+        s.dot(*p(x, x * x), ORANGE, 6)
     s.text(170, 326, t['once'], bold=True)
     q = s.plane(510, 170, 24, (-5, 5), (-5, 5), names=('x', ''), numbers=False)
+    for v in (-5, 5):
+        s.text(q(v, 0)[0] + (12 if v > 0 else -12), 190, num(v), GREY, size=14)
     s.ring(510, 170, 120, colour=BLUE, width=2.5, dash='')
     s.line(*q(3, -5.4), *q(3, 5.4), ORANGE, 2, '7 5')
     for y in (4, -4):

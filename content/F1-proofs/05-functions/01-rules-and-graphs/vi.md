@@ -5,7 +5,7 @@ quote: "Người ta từng hỏi tôi một chiếc găng trái, hỏi mấy gi�
 by: "Ông Loxenn, sau năm mươi năm đứng quầy"
 ---
 
-Suốt năm mươi năm, cách sắp xếp của phòng gửi áo nhà hát chỉ được cất ở một nơi, và nơi ấy là cái đầu của ông Loxenn. Ông bảy mươi chín tuổi, có bộ ria bạc rộng đến nỗi mỗi lần đi giữa hai dãy kệ, ông phải hơi nghiêng người. Chủ nhật này ông nghỉ hưu, và cái đầu dĩ nhiên sẽ về theo ông. Vì thế hôm thứ Hai, nhà hát rất lễ phép xin ông viết lại tất cả ra giấy.
+Suốt năm mươi năm, cách sắp xếp của phòng gửi áo nhà hát chỉ nằm ở một chỗ duy nhất: trong đầu ông Loxenn. Ông bảy mươi chín tuổi, có bộ ria bạc rộng đến nỗi mỗi lần đi giữa hai dãy kệ, ông phải hơi nghiêng người. Chủ nhật này ông nghỉ hưu, và cái đầu dĩ nhiên sẽ về theo ông. Vì thế hôm thứ Hai, nhà hát rất lễ phép xin ông viết lại tất cả ra giấy.
 
 Ông Loxenn treo áo trong bóng tối cũng được, nhưng bút thì ông ngại. Ông nhờ cô bé Alice và cậu bạn Oliver viết giúp. Tối ấy vắng khách, chỉ có năm chiếc áo, treo trên thanh treo ngắn cạnh cửa, nơi có sáu cái móc bằng đồng. Oliver ghi từ đầu bên trái, Alice ghi từ đầu bên phải, và hai người gặp nhau ở giữa, trước một chiếc áo lông.
 
@@ -25,14 +25,14 @@ Một ông khách hỏi chiếc áo mưa xanh. Hai bạn dò danh sách từ tr�
 **Áo lông và áo mưa**
 
 | Áo lông ghi móc số ba,
-| lại ghi móc bốn, thế là phân vân.
-| Hai bên cùng kéo một lần,
-| người về phía cửa, người gần bếp than.
+| lại ghi móc bốn, thế là giằng co.
+| Bên này kéo lại bếp lò,
+| bên kia ra cửa, toạc cho một đường.
 
-| Áo mưa nằm ghế, thở than:
-| chủ tra sổ mãi, cả bàn lặng thinh.
-| Riêng đôi đỏ, xám chung tình,
-| chung luôn một móc, chủ mình lấy ngay.
+| Áo mưa nằm ghế, thấy thương:
+| chủ tra sổ mãi, không tường áo đâu.
+| Riêng đôi đỏ, xám bên nhau,
+| chung luôn một móc vẫn mau về nhà.
 :::
 
 Khi sảnh đã vắng, Oliver nghiêm mặt đọc lại danh sách. Cậu tìm ra ba lỗi: áo lông có mặt hai lần, áo mưa vắng mặt, còn áo đỏ và áo xám thì cùng ghi móc 1. Oliver là người thấy gì hỏng thì sửa ngay, nên cậu gạch số 1 bên cạnh áo xám và viết số 2.
@@ -50,7 +50,7 @@ Không hề. Áo xám ở móc 1, và danh sách ghi như thế. Áo đỏ cũng
 | Áo đỏ ở đâu? | móc 1 | 1 |
 | Áo xám ở đâu? | móc 1 | 1 |
 | Áo lông ở đâu? | móc 3, móc 4 | 2 |
-| Áo mưa ở đâu? | im lặng | 0 |
+| Áo mưa ở đâu? | không có | 0 |
 | Áo nâu ở đâu? | móc 6 | 1 |
 
 ![Hình 2. Cùng một câu hỏi cho từng chiếc áo. Danh sách tốt trả lời đúng một lần.](figs/02-vi.svg)
@@ -63,11 +63,11 @@ Hai bạn viết lại danh sách cho lần sau. Áo lông được móc 3 và �
 
 ![Hình 3. Danh sách đã sửa. Từ mỗi chiếc áo có đúng một mũi tên đi ra, còn ở một cái móc có thể có hai mũi tên, một mũi tên, hoặc chẳng có mũi tên nào đi tới.](figs/03-vi.svg)
 
-Tập hợp của những câu hỏi, ở đây là năm chiếc áo, gọi là **tập xác định**. Tập hợp mà từ đó ta lấy câu trả lời, ở đây là sáu cái móc, gọi là **tập đích**. Nếu đặt tên hàm là $f$ thì cái móc của áo đỏ được viết là $f(\text{đỏ})$, đọc là "f của đỏ". Vậy là $f(\text{đỏ})=1$ và $f(\text{lông})=3$. Câu trả lời ấy còn gọi là **giá trị** của $f$ tại áo đỏ.
+Tập hợp của những câu hỏi, ở đây là năm chiếc áo, gọi là **tập xác định**. Tập hợp chứa mọi câu trả lời được phép, ở đây là sáu cái móc, gọi là **tập đích**. Nếu đặt tên hàm là $f$ thì cái móc của áo đỏ được viết là $f(\text{đỏ})$, đọc là "f của đỏ". Vậy là $f(\text{đỏ})=1$ và $f(\text{lông})=3$. Câu trả lời ấy còn gọi là **giá trị** của $f$ tại áo đỏ.
 
-Danh sách mới không nhắc đến móc 2 và móc 4. Oliver muốn bỏ hai cái móc ấy khỏi hình vẽ, vì chẳng có mũi tên nào bay tới. Nhưng đâu phải cứ có khách ở nhà là thanh treo rụng mất một cái móc, và tối hôm sau thế nào cũng có người hỏi móc nào còn trống. Vì vậy cả sáu cái móc đều thuộc tập đích. Những móc được danh sách nhắc tới, ở đây là 1, 3, 5 và 6, làm thành một tập hợp nhỏ hơn, gọi là **tập giá trị**. Tập đích cho biết những câu trả lời nào được phép. Tập giá trị cho biết những câu trả lời nào có xuất hiện.
+Danh sách mới không nhắc đến móc 2 và móc 4. Oliver muốn bỏ hai cái móc ấy khỏi hình vẽ, vì chẳng có mũi tên nào bay tới. Nhưng một vị khách không đến thì thanh treo đâu có rụng mất cái móc nào, và tối hôm sau thế nào cũng có người hỏi móc nào còn trống. Vì vậy cả sáu cái móc đều thuộc tập đích. Những móc được danh sách nhắc tới, ở đây là 1, 3, 5 và 6, làm thành một tập hợp nhỏ hơn, gọi là **tập giá trị**. Tập đích cho biết những câu trả lời nào được phép. Tập giá trị cho biết những câu trả lời nào có xuất hiện.
 
-Cũng danh sách ấy có thể vẽ như một tấm bản đồ. Các chiếc áo đứng dọc cạnh dưới, các cái móc đứng dọc cạnh bên, và mỗi hàng của danh sách trở thành một chấm.
+Cũng danh sách ấy có thể vẽ như một tấm bản đồ. Áo xếp dọc cạnh dưới, móc xếp dọc cạnh bên, và mỗi hàng của danh sách trở thành một chấm.
 
 ![Hình 4. Đồ thị của danh sách. Trong cột của mỗi chiếc áo có đúng một chấm. Trong một hàng ngang có thể có hai chấm, hoặc chẳng có chấm nào.](figs/04-vi.svg)
 
@@ -75,24 +75,24 @@ Hình này là **đồ thị** của hàm. Đó là một tập hợp gồm các
 
 ## Cũng phép thử ấy, với những con số
 
-Lúc ấy giáo sư Abel ghé vào lấy mũ, rồi ở lại, như mọi lần ông trông thấy một bản danh sách. Ông đặt lên quầy một tấm thẻ có bốn quy tắc, trong đó mỗi câu hỏi là một con số. "Quy tắc nào giữ được cả hai lời hứa?" ông hỏi, rồi không nói gì thêm.
+Lúc ấy giáo sư Abel ghé vào lấy mũ, rồi ở lại, như mọi lần ông trông thấy một bản danh sách. Ông đặt lên quầy một tấm thẻ có bốn quy tắc, trong đó mỗi câu hỏi là một con số. Số tự nhiên là các số $0,1,2,3,\dots$, còn số thực là mọi số trên trục số, kể cả số âm và phân số. "Quy tắc nào giữ được cả hai lời hứa?" ông hỏi, rồi không nói gì thêm.
 
-Oliver thử quy tắc thứ nhất với 1, với 2, rồi với một triệu, lần nào cũng có câu trả lời. Nghe thật yên tâm. Nhưng hai chữ "với mọi" rộng lắm, bao nhiêu ví dụ đẹp cũng không lấp đầy được. Chỉ một con số không có câu trả lời là đủ làm hỏng lời hứa, nên hai bạn đi tìm chính con số ấy.
+Oliver thử quy tắc thứ nhất với 1, với 2, rồi với một triệu, lần nào cũng có câu trả lời. Nghe thật yên tâm. Nhưng số thì nhiều vô tận, chẳng ai thử hết được, mà chỉ một con số không có câu trả lời là đủ làm hỏng lời hứa. Hai bạn đi tìm chính con số ấy.
 
 | Quy tắc | Con số dùng để thử | Có phải hàm? |
 |---|---|---|
-| Ứng với một số thực là 1 chia cho số ấy | $0$ không có câu trả lời, vì chẳng ai chia được cho $0$ | không phải |
-| Ứng với số tự nhiên $n$ là số tự nhiên $n-5$ | 2 cho ra $-3$, và đây không phải số tự nhiên | không phải |
-| Ứng với số $x\ge0$ là một số có bình phương bằng $x$ | 4 cho ra 2, mà cũng cho ra $-2$ | không phải |
-| Ứng với số tự nhiên $n$ là $n^2$ | tìm mãi không thấy | phải |
+| Mỗi số thực ứng với 1 chia cho số ấy | $0$ không có câu trả lời, vì chẳng ai chia được cho $0$ | không phải |
+| Mỗi số tự nhiên $n$ ứng với số tự nhiên $n-5$ | 2 cho ra $-3$, và đây không phải số tự nhiên | không phải |
+| Mỗi số $x\ge0$ ứng với một số có bình phương bằng $x$ | 4 cho ra 2, mà cũng cho ra $-2$ | không phải |
+| Mỗi số tự nhiên $n$ ứng với $n^2$ | tìm mãi không thấy | phải |
 
-Quy tắc thứ nhất bỏ quên một chiếc áo. Quy tắc thứ hai gửi áo tới một cái móc không có trong nhà. Quy tắc thứ ba treo một chiếc áo lên hai móc, y như chiếc áo lông. Quy tắc nào cũng sửa được: ta bỏ số $0$ khỏi tập xác định, hoặc cho phép câu trả lời là số âm, hoặc nói rõ "căn bậc hai không âm".
+Quy tắc thứ nhất bỏ quên một chiếc áo. Quy tắc thứ hai gửi áo tới một cái móc không có trong nhà. Quy tắc thứ ba treo một chiếc áo lên hai móc, y như chiếc áo lông. Quy tắc nào cũng sửa được: ta bỏ số $0$ khỏi tập xác định, hoặc cho phép câu trả lời là số âm, hoặc nói rõ lấy căn nào trong hai căn, chẳng hạn "căn không âm".
 
-Còn vì sao quy tắc thứ tư thì yên tâm được? Mười phút tìm mà không thấy số nào hỏng thì chưa phải lý do. Lý do là: $n^2$ nghĩa là $n\cdot n$, và phép nhân hai số tự nhiên bao giờ cũng cho một kết quả duy nhất, lại là một số tự nhiên. Câu này nói về tất cả các số $n$ cùng một lúc, điều mà mười phút kia không làm được.
+Còn vì sao quy tắc thứ tư thì yên tâm được? Mười phút tìm mà không thấy số nào hỏng thì chưa phải lý do. Lý do là: $n^2$ nghĩa là $n\cdot n$, và phép nhân hai số tự nhiên bao giờ cũng cho một kết quả duy nhất, lại là một số tự nhiên. Lý do này nói về tất cả các số $n$ cùng một lúc.
 
 Nếu các con số lấp đầy cả một trục, những chấm của đồ thị có thể nối thành một đường cong, và các cột trở thành những đường thẳng đứng. Khi đưa một đường thẳng đứng quét ngang qua hình, ở chỗ nào nó cũng phải gặp đường cong đúng một lần.
 
-![Hình 5. Bên trái: mỗi đường thẳng đứng gặp đường cong một lần, nên ứng với mỗi x là một độ cao. Bên phải: đường thẳng đứng tại 3 gặp đường tròn ở 4 và ở −4, nên đường tròn không phải là đồ thị của một hàm theo x.](figs/05-vi.svg)
+![Hình 5. Bên trái: đường cong của x². Mỗi đường thẳng đứng gặp đường cong một lần, nên mỗi x ứng với một độ cao. Bên phải: đường thẳng đứng tại 3 gặp đường tròn ở 4 và ở −4, nên đường tròn không phải là đồ thị của một hàm theo x.](figs/05-vi.svg)
 
 ## Hai câu nói, một hàm
 
@@ -107,9 +107,9 @@ Trước khi khóa cửa, Alice và Oliver mỗi người viết ra một quy t�
 
 ![Hình 6. Hình vuông cạnh n + 1 gồm hình vuông cạnh n, hai dải dài và một ô vuông nhỏ. Vì thế hai quy tắc luôn cho cùng một số.](figs/06-vi.svg)
 
-Bốn con số không nói thay được cho tất cả, nhưng Hình 6 thì được: $(n+1)^2=n^2+2n+1$ với mọi $n$. Hai câu nói khác nhau, còn câu trả lời thì giống nhau ở mọi câu hỏi. Khi ấy ta nói rằng đó là cùng một hàm. Hàm không nhớ người ta đã giảng về mình bằng những lời nào. Hàm chỉ gồm tập xác định, tập đích và các câu trả lời.
+Bốn con số không nói thay được cho tất cả, nhưng Hình 6 thì được: $(n+1)^2=n^2+2n+1$ với mọi $n$. Hai câu nói khác nhau, còn câu trả lời thì giống nhau ở mọi câu hỏi. Khi ấy ta nói rằng đó là cùng một hàm. Hàm không nhớ người ta đã giảng về mình bằng những lời nào. Hàm chỉ gồm tập xác định, tập đích và các câu trả lời. Phải kể cả tập đích, vì có biết tập đích mới biết móc nào bị bỏ trống.
 
-Năm chiếc áo đã về nhà, nhưng phép thử ấy thì ngày nào cũng có người dùng. Bệnh viện có một danh sách ghi nhóm máu của từng bệnh nhân. Nhiều bệnh nhân chung một nhóm máu thì không sao. Nhưng một bệnh nhân bị ghi hai nhóm máu, hoặc bị bỏ trống, thì rất nguy hiểm, nên một chương trình tốt sẽ từ chối dòng ấy trước khi có ai kịp lưu lại. Mã của một gói hàng dẫn tới một địa chỉ, mã vạch trong cửa hàng dẫn tới một giá tiền, mỗi ngày dẫn tới một ngày tháng trên lịch. Ở đâu cũng vậy, phải có người lo để không câu hỏi nào có hai câu trả lời, và không câu hỏi nào bị bỏ trống.
+Năm chiếc áo đã về nhà, nhưng phép thử ấy thì ngày nào cũng có người dùng. Bệnh viện có một danh sách ghi nhóm máu của từng bệnh nhân. Nhiều bệnh nhân chung một nhóm máu thì không sao. Nhưng một bệnh nhân bị ghi hai nhóm máu, hoặc bị bỏ trống, thì rất nguy hiểm, nên một chương trình tốt sẽ từ chối dòng ấy trước khi có ai kịp lưu lại. Mã của một gói hàng dẫn tới một địa chỉ, mã vạch trong cửa hàng dẫn tới một giá tiền. Ở đâu cũng vậy, phải có người lo để không câu hỏi nào có hai câu trả lời, và không câu hỏi nào bị bỏ trống.
 
 ## Con đường đã đi
 
@@ -124,20 +124,20 @@ Năm chiếc áo đã về nhà, nhưng phép thử ấy thì ngày nào cũng c
 | chẳng áo nào bị quên.
 
 | Còn móc thì tùy móc:
-| một áo, hai áo, ba,
-| hay suốt đêm để trống,
-| danh sách vẫn đúng mà.
+| móc nhiều áo chen nhau,
+| móc suốt đêm để trống,
+| danh sách chẳng sai đâu.
 :::
 
 Ông Loxenn đọc bản danh sách mới hai lần rồi treo lên một cái đinh. Danh sách trả lời được mọi câu hỏi bắt đầu từ một chiếc áo. Đến lúc ấy Alice mới nghĩ tới đầu kia của những mũi tên. Nếu có người đặt ngón tay lên một cái móc và hỏi áo của ai treo ở đó, danh sách sẽ nói gì?
 
 ## Bí mật toán học
 
-> **Hàm.** Hàm $f$ từ tập hợp $A$ đến tập hợp $B$, viết là $f:A\to B$, cho ứng với mỗi phần tử $a$ của $A$ đúng một phần tử của $B$. Phần tử ấy viết là $f(a)$ và gọi là giá trị của $f$ tại $a$. Tập hợp $A$ là tập xác định, $B$ là tập đích. Từ "ánh xạ" cũng có nghĩa như vậy. Khi các giá trị là số, ta thường nói "hàm số".
+> **Hàm.** Hàm $f$ từ tập hợp $A$ đến tập hợp $B$, viết là $f:A\to B$, cho ứng với mỗi phần tử $a$ của $A$ đúng một phần tử của $B$. Phần tử ấy viết là $f(a)$ và gọi là giá trị của $f$ tại $a$. Tập hợp $A$ là tập xác định, $B$ là tập đích. Từ "ánh xạ" cũng có nghĩa như từ "hàm". Khi các giá trị là số, ta thường nói "hàm số".
 >
 > **Hai lời hứa.** Mỗi $a\in A$ đều có giá trị, và không $a\in A$ nào có hai giá trị khác nhau. Ta không hứa gì về các phần tử của $B$: một phần tử của $B$ có thể là giá trị tại một phần tử của $A$, tại nhiều phần tử, hoặc không là giá trị tại phần tử nào.
 >
-> **Đồ thị.** Đồ thị của $f$ là tập hợp mọi cặp $(a,f(a))$ với $a\in A$. Một tập hợp $G$ gồm các cặp $(a,b)$, với $a\in A$ và $b\in B$, là đồ thị của một hàm từ $A$ đến $B$ khi và chỉ khi mỗi $a\in A$ đứng ở vị trí thứ nhất của đúng một cặp trong $G$.
+> **Đồ thị.** Đồ thị của $f$ là tập hợp mọi cặp $(a,f(a))$ với $a\in A$. Một tập hợp $G$ gồm các cặp $(a,b)$, với $a\in A$ và $b\in B$, là đồ thị của một hàm từ $A$ đến $B$ khi và chỉ khi mỗi $a\in A$ đứng ở vị trí thứ nhất của đúng một cặp trong $G$. Đây chính là phép thử với các cột.
 >
 > **Tập giá trị.** Tập giá trị của $f$ là tập hợp mọi giá trị $f(a)$. Đó là một tập con của tập đích, và có thể nhỏ hơn tập đích.
 >
@@ -158,7 +158,7 @@ Mũi tên có gạch ở đuôi, $\mapsto$, kể chuyện của một phần t�
 ## Thử nghĩ xem
 
 1. Một danh sách ghi số ngày của mỗi tháng, trong một năm không nhuận. Danh sách ấy có phải là hàm không? Có những giá trị nào, và có những tháng nào chung một giá trị không?
-2. Có người lật ngược danh sách ấy và nói: "Ứng với một số ngày là tháng có chừng ấy ngày." Nếu các số ngày là 28, 29, 30 và 31 thì quy tắc này làm hỏng lời hứa nào?
+2. Có người lật ngược danh sách ấy và nói: "Mỗi số ngày ứng với tháng có chừng ấy ngày." Nếu các số ngày là 28, 29, 30 và 31 thì quy tắc này làm hỏng lời hứa nào?
 3. Oliver có một quy tắc cho giá trị $0$ tại $0$, tại 1 và tại 2. Cậu nói: "Vậy đây là quy tắc luôn cho giá trị $0$." Đó có phải là một lý do không?
 
 ::: {.answers}
@@ -167,10 +167,10 @@ Mũi tên có gạch ở đuôi, $\mapsto$, kể chuyện của một phần t�
 
 ## Ghi chú lịch sử
 
-**Một từ từng có nghĩa là công việc.** Tháng 8 năm 1673, Leibniz viết về những đường thẳng "làm một chức năng nào đó" trong một hình cho trước. Ở đó từ "function" vẫn mang nghĩa thường ngày: các đường ấy có việc phải làm. Năm 1698, Johann Bernoulli dùng từ này cho những đại lượng dựng nên từ độ cao của một đường cong, và Leibniz viết cho ông rằng mình vui vì Bernoulli dùng từ ấy theo nghĩa của mình. Năm 1748, Euler giải thích hàm là một "biểu thức giải tích", tức là một công thức. Năm 1755 ông đưa ra một định nghĩa rộng hơn, trong đó một đại lượng phụ thuộc vào những đại lượng khác. Định nghĩa ngày nay không đòi hỏi công thức nào, cũng như chiếc áo và cái móc của nó chẳng cần công thức.
+**Một từ từng có nghĩa là công việc.** Tháng 8 năm 1673, Leibniz viết về những đường thẳng "thực hiện một chức năng nào đó" trong một hình cho trước. Ở đó từ "function" vẫn mang nghĩa thường ngày: các đường ấy có việc phải làm. Năm 1698, Johann Bernoulli dùng từ này cho những đại lượng dựng nên từ độ cao của một đường cong, và Leibniz viết cho ông rằng mình vui vì Bernoulli dùng từ ấy theo nghĩa của mình. Năm 1748, Euler giải thích hàm là một "biểu thức giải tích", tức là một công thức. Năm 1755 ông đưa ra một định nghĩa rộng hơn, trong đó một đại lượng phụ thuộc vào những đại lượng khác. Định nghĩa ngày nay không đòi hỏi công thức nào, cũng như chiếc áo và cái móc của nó chẳng cần công thức.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "The function concept", MacTutor History of Mathematics, 2005.*
 
-**Một quy tắc không ai vẽ nổi.** Các nhà toán học đã tranh cãi rất lâu xem cái gì được coi là hàm. D'Alembert viết về một sợi dây đàn đang rung, và ông đòi hình dạng của dây phải cho bởi một công thức duy nhất. Euler không chấp nhận giới hạn ấy, vì người ta có thể kéo dây thành những hình khác. Năm 1837, Dirichlet nêu một quy tắc mà không cây bút chì nào vẽ theo được: giá trị là 0 nếu số đã cho là hữu tỉ, và là 1 nếu số ấy vô tỉ. Giữa hai số bất kỳ thuộc loại này luôn có những số thuộc loại kia. Nhưng mỗi số hoặc hữu tỉ hoặc vô tỉ, và không bao giờ là cả hai. Vì thế quy tắc cho mỗi số đúng một giá trị, và đó là một hàm.
+**Một quy tắc không ai vẽ nổi.** Các nhà toán học đã tranh cãi rất lâu xem cái gì được coi là hàm. D'Alembert viết về một sợi dây đàn đang rung, và ông đòi hình dạng của dây phải cho bởi một công thức duy nhất. Euler không chấp nhận giới hạn ấy, vì người ta có thể kéo dây thành những hình khác. Năm 1829, Dirichlet nêu một quy tắc mà không cây bút chì nào vẽ theo được: giá trị là một số cố định nếu $x$ hữu tỉ, tức là viết được thành phân số của hai số nguyên, và là một số cố định khác nếu $x$ vô tỉ. Giữa hai số bất kỳ thuộc loại này luôn có những số thuộc loại kia. Nhưng mỗi số hoặc hữu tỉ hoặc vô tỉ, và không bao giờ là cả hai. Vì thế quy tắc cho mỗi số đúng một giá trị, và đó là một hàm.
 
-*Nguồn: J. J. O'Connor và E. F. Robertson, "The function concept", MacTutor History of Mathematics, 2005.*
+*Nguồn: O'Connor và Robertson, "The function concept"; P. G. Lejeune Dirichlet, bài báo về chuỗi lượng giác trên tạp chí Crelle, tập 4, 1829, chép lại ở arXiv:0806.1294.*
