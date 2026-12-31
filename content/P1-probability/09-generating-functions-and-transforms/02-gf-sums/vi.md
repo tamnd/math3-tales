@@ -9,7 +9,7 @@ Trong thị trấn chưa ai từng nhìn thấy hai con xúc xắc. Chúng nằm
 
 Hôm thứ Ba, Alice muốn biết trong tủ có gì. Cô kéo, kim chỉ số $4$. Cô kéo lần nữa, kim chỉ số $9$. Ông giữ kho ghi cả hai tổng vào một cuốn sổ dày, như ông vẫn ghi mọi lần kéo từ bao năm nay.
 
-Mỗi tổng phải hiện ra thường xuyên đến mức nào? Từ tối hôm trước, ông giữ kho đã có móc áo cho một con xúc xắc. Bây giờ có phải lập một bảng mới cho tổng, dò từng tấm thẻ một, hay ta có thể làm ra móc áo của tổng từ móc áo của hai con xúc xắc?
+Mỗi tổng phải ra chừng bao nhiêu lần? Từ tối hôm trước, ông giữ kho đã có móc áo cho một con xúc xắc. Bây giờ có phải lập một bảng mới cho tổng, dò từng tấm thẻ một, hay ta có thể làm ra móc áo của tổng từ móc áo của hai con xúc xắc?
 
 ![Hình 1. Chiếc tủ sau lần kéo đầu tiên của Alice. Hai con xúc xắc ở sau tấm sắt, chỉ có tổng của chúng là nhìn thấy được.](figs/01-vi.svg)
 
@@ -21,7 +21,7 @@ $$D(s)=\tfrac16\left(s+s^2+s^3+s^4+s^5+s^6\right)$$
 
 Mặt đồng hồ cộng hai số, thế là Oliver cộng hai móc áo. Cậu lấy dây buộc chúng vào nhau, mấu nào khớp mấu ấy. Giờ đây trên mỗi mấu từ $1$ đến $6$ đều treo $\frac16+\frac16=\frac13$.
 
-Ông giữ kho đi quanh chiếc móc áo kép một vòng. Mọi tấm thẻ gộp lại thành $2$, tức là chắc chắn gấp đôi mức chắc chắn. Mà mấu số $7$ thì không có, nên chiếc tủ sẽ đóng im suốt đời. Oliver đã cộng các xác suất. Mặt đồng hồ thì cộng các số trên xúc xắc, và đó là chuyện khác.
+Ông giữ kho đi quanh chiếc móc áo kép một vòng. Mọi tấm thẻ gộp lại thành $2$, tức là chắc những hai trăm phần trăm. Mà mấu số $7$ thì không có, nên chiếc tủ sẽ đóng im suốt đời. Oliver đã cộng các xác suất. Mặt đồng hồ thì cộng các số trên xúc xắc, và đó là chuyện khác.
 
 ## Hai ngày bỏ quên ô
 
@@ -40,7 +40,7 @@ Có tất cả mười sáu cặp, và đây là đủ mặt:
 | **2** (0,1) | 0,02 | 0,04 | 0,01 | 0,03 |
 | **3** (0,3) | 0,06 | 0,12 | 0,03 | 0,09 |
 
-Các cặp có cùng tổng nằm trên một đường chéo. Ở chương 7 ta đã cộng hai ngọn gió theo lối này. Một bảng trượt dọc theo bảng kia, mỗi tổng một lần trượt, và ở mỗi chỗ dừng ta nhân rồi cộng. Công việc ấy có tên là **tích chập**. Cách làm đúng, có điều ở đây phải làm bảy lần, cho các tổng từ $0$ đến $6$.
+Các cặp có cùng tổng nằm trên một đường chéo. Ở chương 7 ta đã cộng hai ngọn gió theo lối này. Với mỗi đường chéo, ta nhân từng cặp rồi cộng lại. Công việc ấy có tên là **tích chập**. Cách làm đúng, có điều ở đây phải làm bảy lần, cho các tổng từ $0$ đến $6$.
 
 ![Hình 2. Mười sáu cặp. Mỗi đường chéo là một tổng, đường màu cam có tổng bằng 3.](figs/02-vi.svg)
 
@@ -50,35 +50,35 @@ Bây giờ hãy nhìn hai tấm thẻ cùng với mấu của chúng. Một chi�
 
 $$0{,}4\,s\cdot0{,}1\,s^2=0{,}04\,s^3$$
 
-Đứng trước là $0{,}04$, xác suất của cặp. Trên số mũ là $1+2=3$, tổng của cặp. Các con số thì nhân, các số mũ thì cộng, và ta cần đúng hai việc ấy.
+Đứng trước là $0{,}04$, xác suất của cặp. Trên số mũ là $1+2=3$, tổng của cặp. Xác suất thì nhân, số mũ thì cộng.
 
 Khi nhân cả hai móc áo, mỗi tấm thẻ của chiếc này gặp mỗi tấm thẻ của chiếc kia. Như vậy có mười sáu tích, mỗi tích ứng với một chỗ trong bảng. Các số hạng cùng số mũ được gộp lại, nên cặp nào cũng tự tìm đến mấu mang tổng của mình:
 
 $$\begin{aligned}G(s)\cdot G(s)&=0{,}04+0{,}16\,s+0{,}20\,s^2+0{,}20\,s^3\\&\quad+0{,}25\,s^4+0{,}06\,s^5+0{,}09\,s^6\end{aligned}$$
 
-Ở mấu $3$ treo đúng số $0{,}20$ của ta. Sáu tổng còn lại cũng ra theo, chẳng ai phải trượt gì cả.
+Ở mấu $3$ treo đúng số $0{,}20$ của ta, và sáu tổng còn lại cũng ra theo.
 
-Quy tắc của truyện này là đây. **Nếu hai số đếm độc lập thì hàm sinh xác suất của tổng bằng tích hai hàm sinh xác suất của chúng:**
+Quy tắc của truyện này là đây. **Nếu hai biến đếm độc lập thì hàm sinh xác suất của tổng bằng tích hai hàm sinh xác suất của chúng:**
 
 $$G_{X+Y}(s)=G_X(s)\cdot G_Y(s)$$
 
 ![Hình 3. Vào hai chiếc móc áo, ra một chiếc. Các tấm thẻ là xác suất của cả hai ngày gộp lại.](figs/03-vi.svg)
 
-Hai điều đọc được tại $s=1$ cũng khớp. Giá trị là $1\cdot1=1$. Độ dốc thì tính theo quy tắc đạo hàm của tích, tức độ dốc nhân giá trị cộng giá trị nhân độ dốc: $1{,}5\cdot1+1\cdot1{,}5=3$. Trung bình một ngày là $1{,}5$ chiếc, nên trung bình hai ngày phải là $3$, và đúng là $3$.
+Thử lại tại $s=1$ cũng khớp. Giá trị là $1\cdot1=1$. Độ dốc thì tính theo quy tắc đạo hàm của tích, tức độ dốc nhân giá trị cộng giá trị nhân độ dốc: $1{,}5\cdot1+1\cdot1{,}5=3$. Trung bình một ngày là $1{,}5$ chiếc, nên trung bình hai ngày phải là $3$, và đúng là $3$.
 
 ## Mặt đồng hồ phải chỉ thế nào
 
-Với mặt đồng hồ, ta cần $D(s)\cdot D(s)$, tức là $\frac1{36}$ nhân với bình phương của $s+s^2+\dots+s^6$. Alice mượn một chiếc máy tính bỏ túi. Cô cho $s=10$. Tổng trong ngoặc khi ấy là $1\,111\,110$. Cô bỏ chữ số $0$ ở cuối, vì chữ số ấy chỉ nói rằng mấu đầu tiên bỏ trống, rồi bình phương phần còn lại:
+Với mặt đồng hồ, ta cần $D(s)\cdot D(s)$, tức là $\frac1{36}$ nhân với bình phương của $s+s^2+\dots+s^6$. Alice mượn chiếc máy tính lớn của kho, loại hiện được mười hai chữ số. Cô cho $s=10$. Tổng trong ngoặc khi ấy là $1\,111\,110$. Các chữ số xếp từ mấu $6$ ở bên trái xuống mấu $0$ ở bên phải. Mấu $0$ bỏ trống, nên cô bỏ chữ số $0$ ở cuối rồi bình phương phần còn lại:
 
 $$111\,111^2=12\,345\,654\,321$$
 
-Số cách để ra từng tổng, từ $2$ đến $12$, hiện ra ở đó: một, hai, ba, lên đến sáu, rồi lại xuống một. Máy tính bỏ túi làm được việc này vì ở đây không số nào lớn hơn $9$, nên mỗi số nằm gọn trong một chữ số. Tổng $7$ có sáu cách trên $36$. Đó chính là xác suất $\frac16$ mà ở truyện 9.1 ta tạm tin lời ông giữ kho.
+Số cách để ra từng tổng, từ tổng $12$ ở bên trái xuống tổng $2$ ở bên phải, hiện ra ở đó: một, hai, ba, lên đến sáu, rồi lại xuống một. Làm được thế vì ở đây không số nào lớn hơn $9$, nên mỗi số nằm gọn trong một chữ số. Tổng $7$ có sáu cách trên $36$. Đó chính là xác suất $\frac16$ mà ở truyện 9.1 ta tạm tin lời ông giữ kho.
 
 ![Hình 4. Phân phối của tổng hai con xúc xắc thường, xếp bằng các khối vuông: mỗi khối là một trong 36 cặp.](figs/04-vi.svg)
 
 Rồi họ mở cuốn sổ. Trong đó có $3600$ lần kéo. So sánh rất nhanh, vì mỗi cách phải hiện ra chừng $100$ lần.
 
-| Tổng | Số cách trên 36 | Ta chờ đợi | Trong sổ |
+| Tổng | Số cách trên 36 | Dự tính | Trong sổ |
 |---:|---:|---:|---:|
 | 2 | 1 | 100 | 105 |
 | 3 | 2 | 200 | 211 |
@@ -92,17 +92,17 @@ Rồi họ mở cuốn sổ. Trong đó có $3600$ lần kéo. So sánh rất nh
 | 11 | 2 | 200 | 189 |
 | 12 | 1 | 100 | 100 |
 
-Chỗ lệch nhiều nhất là tổng $7$, thiếu $32$ lần. Thế có nhiều không? Số lần ra $7$ tuân theo phân phối nhị thức (chương 5), và độ lệch chuẩn của nó là căn bậc hai của $3600\cdot\frac16\cdot\frac56=500$, tức khoảng $22$. Lệch $32$ là chừng một lần rưỡi con số ấy, chuyện thường gặp. Vậy cuốn sổ khớp với hai con xúc xắc thường. Ông giữ kho ghi bên dưới: "Hai con xúc xắc thường. Đã chứng minh." Alice nhìn mấy chữ cuối hồi lâu, nhưng không nói gì.
+Chỗ lệch nhiều nhất là tổng $7$, thiếu $32$ lần. Thế có nhiều không? Số lần ra $7$ tuân theo phân phối nhị thức (chương 5), và độ lệch chuẩn của nó là căn bậc hai của $3600\cdot\frac16\cdot\frac56=500$, tức khoảng $22$. Lệch $32$ là chừng một lần rưỡi con số ấy. Với riêng một tổng, lệch như thế là chuyện thường, mà đây lại là chỗ lệch nhiều nhất trong mười một tổng. Vậy cuốn sổ khớp với hai con xúc xắc thường. Ông giữ kho ghi bên dưới: "Hai con xúc xắc thường. Đã chứng minh." Alice nhìn mấy chữ cuối hồi lâu, nhưng không nói gì.
 
 ::: {.verse}
 **Bác làm bánh nổi giận**
 
 | Bác làm bánh đến, giận sôi,
-| Đòi xem thư cũ, định ngồi mắng thêm.
-| Tám, mười, rồi chín, tay mềm,
-| Giận vơi một nửa, ra thềm nghỉ chân.
-| Kim lên đúng bảy, một lần,
-| Mở thư, bác đọc, tần ngần: "Ai đây?"
+| Đòi thư mình viết để ngồi mắng thêm.
+| Kim qua số chín, lòng êm,
+| Giận vơi một nửa, lại mềm như bông.
+| Bảy rồi, tủ mở. Bác trông:
+| "Chữ ai mà dữ như giông thế này?"
 :::
 
 ## Con xúc xắc thứ ba, và cả một tuần
@@ -111,17 +111,21 @@ Nếu có ba con xúc xắc thì sao? Ta nhân thêm một lần nữa. Lấy t�
 
 ![Hình 5. Ba con xúc xắc thường. Tổng 9 và tổng 10 trông như nhau, nhưng tổng 10 có nhiều hơn hai cách.](figs/05-vi.svg)
 
-Nếu $n$ số đếm độc lập có cùng một bảng thì các móc áo giống hệt nhau, và tích thành một lũy thừa, $G(s)^n$. Với những chiếc ô trong một tuần, đó là $G(s)^7$. Tại $s=0$ ta đọc được xác suất cả tuần không có chiếc ô nào: $0{,}2^7=0{,}0000128$. Một đồng xu ra mặt ngửa với xác suất $\frac14$ có móc áo $\frac34+\frac14s$, vì nó cho số mặt ngửa là $0$ hoặc $1$. Mười đồng như thế có $\left(\frac34+\frac14s\right)^{10}$, và cả bảng nhị thức của chương 5 nằm trong một dòng ấy.
+Nếu $n$ biến đếm độc lập có cùng một bảng thì các móc áo giống hệt nhau, và tích thành một lũy thừa, $G(s)^n$. Với những chiếc ô trong một tuần, đó là $G(s)^7$. Tại $s=0$ ta đọc được xác suất cả tuần không có chiếc ô nào: $0{,}2^7=0{,}0000128$. Một đồng xu ra mặt ngửa với xác suất $\frac14$ có móc áo $\frac34+\frac14s$, vì nó cho số mặt ngửa là $0$ hoặc $1$. Mười đồng như thế có $\left(\frac34+\frac14s\right)^{10}$, và cả bảng nhị thức của chương 5 nằm trong một dòng ấy.
 
-Bảng không có hàng cuối cũng dùng được. Kho nhận thư trong thị trấn, trung bình $2$ lá mỗi ngày, và thư từ bên kia biển, trung bình $3$ lá mỗi ngày. Giả sử cả hai số đều có phân phối Poisson, phân phối của những chuyện hiếm ở chương 5, và độc lập với nhau. Khi trung bình là $a$, tấm thẻ ở mấu $k$ là $e^{-a}\frac{a^k}{k!}$. Thừa số $s^k$ biến $a^k$ thành $(as)^k$, và chuỗi của hàm mũ cộng tất cả lại thành $e^{-a}\cdot e^{as}=e^{a(s-1)}$. Giờ thì nhân:
+Bảng không có hàng cuối cũng dùng được. Kho nhận thư trong thị trấn, trung bình $2$ lá mỗi ngày, và thư từ bên kia biển, trung bình $3$ lá mỗi ngày. Giả sử cả hai số đều có phân phối Poisson, phân phối của những chuyện hiếm ở chương 5, và độc lập với nhau. Với kỳ vọng $2$, các tấm thẻ ở mấu $0$, $1$, $2$ và $3$ là $e^{-2}$ nhân lần lượt với $1$, $2$, $\frac{2^2}{2!}$ và $\frac{2^3}{3!}$, rồi cứ thế tiếp. Kèm thừa số của từng mấu, móc áo là
+
+$$e^{-2}\left(1+2s+\frac{(2s)^2}{2!}+\frac{(2s)^3}{3!}+\cdots\right)$$
+
+Trong ngoặc là chuỗi của hàm mũ, $e^x=1+x+\frac{x^2}{2!}+\frac{x^3}{3!}+\cdots$, với $x=2s$. Vậy móc áo là $e^{-2}\cdot e^{2s}=e^{2(s-1)}$. Tương tự, kỳ vọng $3$ cho $e^{3(s-1)}$. Giờ thì nhân:
 
 $$e^{2(s-1)}\cdot e^{3(s-1)}=e^{5(s-1)}$$
 
-Đây là móc áo của phân phối Poisson với trung bình $5$. Cùng một hàm thì cùng một bảng (truyện 9.1). Vậy tổng số thư cũng có phân phối Poisson, và để biết điều đó chẳng ai phải cộng vô số tích.
+Đây là móc áo của phân phối Poisson với kỳ vọng $5$. Cùng một hàm thì cùng một bảng (truyện 9.1). Vậy tổng số thư cũng có phân phối Poisson.
 
-## Đêm không ai mang trả ô
+## Đêm những chiếc ô không về nhà
 
-Ta đã giả thiết một điều: hai ngày độc lập với nhau. Nhiều năm trước, có một tối thứ Hai ông giữ kho ngủ gục trên cuốn sổ, và không chiếc ô nào được mang trả. Hôm sau trời ráo, chẳng ai tới. Ông đếm những chiếc ô còn đứng đó, và ghi lại đúng con số hôm trước.
+Ta đã giả thiết một điều: hai ngày độc lập với nhau. Nhiều năm trước, có một tối thứ Hai ông giữ kho ngủ gục trên cuốn sổ, và không chiếc ô nào được đem trả tận nhà. Hôm sau trời ráo, chẳng ai tới. Ông đếm những chiếc ô còn đứng đó, và ghi lại đúng con số hôm trước.
 
 Xét riêng từng ngày thì bảng vẫn y như mọi khi. Nhưng tổng của hai lần ghi bây giờ là hai lần số ô hôm thứ Hai. Hai số nguyên bằng nhau thì không bao giờ cộng lại thành $3$.
 
@@ -130,9 +134,9 @@ Xét riêng từng ngày thì bảng vẫn y như mọi khi. Nhưng tổng của
 | Hai ngày độc lập | 0,04 | 0,20 | 0,20 | 0,09 |
 | Cùng những chiếc ô, đếm hai lần | 0,2 | 0,4 | 0 | 0,3 |
 
-Móc áo của tổng này là $0{,}2+0{,}4\,s^2+0{,}1\,s^4+0{,}3\,s^6$, khác với tích ở trên. Trung bình thì cả hai trường hợp đều là $3$, vì kỳ vọng vẫn cộng được khi không độc lập (chương 4). Còn tích thì dựa vào bước ta nhân hai xác suất của một cặp. Ở đâu không được làm bước ấy thì cũng không được nhân hai móc áo.
+Bảng trên chỉ kê bốn tổng. Móc áo đầy đủ của tổng này là $0{,}2+0{,}4\,s^2+0{,}1\,s^4+0{,}3\,s^6$, khác với tích ở trên. Kỳ vọng thì cả hai trường hợp đều là $3$, vì kỳ vọng vẫn cộng được khi không độc lập (chương 4). Còn tích thì dựa vào bước ta nhân hai xác suất của một cặp. Ở đâu không được làm bước ấy thì cũng không được nhân hai móc áo.
 
-![Hình 6. Màu xanh: hai ngày độc lập. Màu cam: cùng những chiếc ô, đếm hai lần. Cả hai đều có trung bình 3.](figs/06-vi.svg)
+![Hình 6. Màu xanh: hai ngày độc lập. Màu cam: cùng những chiếc ô, đếm hai lần. Cả hai đều có kỳ vọng 3.](figs/06-vi.svg)
 
 ## Con đường đã đi
 
@@ -146,13 +150,13 @@ Làm móc áo cho số con của một người nhà Quince thì ông biết. Nh
 
 > Cho $X$ và $Y$ là các biến ngẫu nhiên nhận giá trị $0,1,2,\dots$, và **độc lập** với nhau.
 >
-> **Quy tắc nhân:** $G_{X+Y}(s)=G_X(s)\,G_Y(s)$ với $|s|\le1$. Lý do gói trong một dòng: $s^{X+Y}=s^X\cdot s^Y$, và kỳ vọng của tích các thừa số độc lập bằng tích các kỳ vọng.
+> **Quy tắc nhân:** $G_{X+Y}(s)=G_X(s)\,G_Y(s)$ với $|s|\le1$, tức là $s$ nằm từ $-1$ đến $1$. Lý do gói trong một dòng: $s^{X+Y}=s^X\cdot s^Y$, và kỳ vọng của tích các thừa số độc lập bằng tích các kỳ vọng.
 >
 > **Nhiều số hạng:** nếu $X_1,\dots,X_n$ độc lập và đều có hàm sinh $G$ thì $X_1+\dots+X_n$ có hàm sinh $G(s)^n$.
 >
-> **Hai họ phân phối:** phân phối nhị thức với $n$ phép thử và xác suất $p$ có hàm sinh $\big(1-p+ps\big)^n$. Phân phối Poisson với trung bình $a$ có hàm sinh $e^{a(s-1)}$, và hai biến Poisson độc lập có trung bình $a$ và $b$ thì có tổng là Poisson với trung bình $a+b$.
+> **Hai họ phân phối:** phân phối nhị thức với $n$ phép thử và xác suất $p$ có hàm sinh $\big(1-p+ps\big)^n$. Phân phối Poisson với kỳ vọng $a$ có hàm sinh $e^{a(s-1)}$, và hai biến Poisson độc lập có kỳ vọng $a$ và $b$ thì có tổng là Poisson với kỳ vọng $a+b$.
 
-Cách đọc các ký hiệu: $X_1,\dots,X_n$ là $n$ số đếm được đánh số, chẳng hạn số ô từ ngày $1$ đến ngày $n$. Chữ nhỏ dưới $G$ cho biết đó là móc áo của ai. Với một tổng dài còn cần thêm một bước: tổng của các số hạng đầu độc lập với số hạng kế tiếp. Điều này đúng khi cả $n$ số đếm độc lập với nhau trong toàn thể (chương 7).
+Cách đọc các ký hiệu: $X_1,\dots,X_n$ là $n$ biến đếm được đánh số, chẳng hạn số ô từ ngày $1$ đến ngày $n$. Chữ nhỏ dưới $G$ cho biết đó là móc áo của ai. Với một tổng dài còn cần thêm một bước: tổng của các số hạng đầu độc lập với số hạng kế tiếp. Điều này đúng khi cả $n$ biến đếm độc lập với nhau trong toàn thể (chương 7).
 
 ## Sổ tay của Alice
 
@@ -161,9 +165,9 @@ Cách đọc các ký hiệu: $X_1,\dots,X_n$ là $n$ số đếm được đán
 | Quy tắc nhân | Vào hai chiếc móc áo, ra một chiếc | Tìm phân phối của một tổng |
 | Số mũ cộng lại | Cặp nào cũng tự đến mấu mang tổng của mình | Hiểu vì sao quy tắc đúng |
 | Tích chập | Các đường chéo trong hình vuông các cặp | Tính tay một tấm thẻ của tổng |
-| Lũy thừa $G^n$ | Những chiếc ô trong một tuần | Cộng nhiều số đếm độc lập, cùng một bảng |
+| Lũy thừa $G^n$ | Những chiếc ô trong một tuần | Cộng nhiều biến đếm độc lập, cùng một bảng |
 | Poisson cộng Poisson | Thư trong thị trấn và thư từ bên kia biển | Nhận ra phân phối qua hàm sinh |
-| Độc lập | Những chiếc ô không ai mang trả | Biết khi nào không được nhân |
+| Độc lập | Đêm những chiếc ô không về nhà | Biết khi nào không được nhân |
 
 ## Thử nghĩ xem
 
@@ -172,7 +176,7 @@ Cách đọc các ký hiệu: $X_1,\dots,X_n$ là $n$ số đếm được đán
 3. Có đúng một lá thư. Lá thư ấy từ bên kia biển tới với xác suất $\frac12$, còn không thì từ trong thị trấn. Oliver đếm số thư từ biển ($0$ hoặc $1$), đếm số thư trong thị trấn ($0$ hoặc $1$), rồi nhân hai móc áo. Tích ấy nói gì về trường hợp hai lá thư, và vì sao sai?
 
 ::: {.answers}
-**Lời giải.** 1. $\frac18+\frac38s+\frac38s^2+\frac18s^3$. Đây là móc áo cho số mặt ngửa của ba đồng xu cân đối. 2. Tổng $5$ có bốn cặp, vì con bốn mặt có thể ra $1$, $2$, $3$ hoặc $4$, và lần nào con kia cũng có số khớp với nó. Tổng $10$ có một cặp, $4+6$. 3. Tích là $\left(\frac12+\frac12s\right)^2$, nên nó cho hai lá thư xác suất $\frac14$. Nhưng chỉ có một lá, và tổng luôn bằng $1$. Hai số đếm không độc lập: số này là $1$ thì số kia là $0$.
+**Lời giải.** 1. $\frac18+\frac38s+\frac38s^2+\frac18s^3$. Đây là móc áo cho số mặt ngửa của ba đồng xu cân đối. 2. Tổng $5$ có bốn cặp, vì con bốn mặt có thể ra $1$, $2$, $3$ hoặc $4$, và lần nào con kia cũng có số khớp với nó. Tổng $10$ có một cặp, $4+6$. 3. Tích là $\left(\frac12+\frac12s\right)^2$, nên nó cho hai lá thư xác suất $\frac14$. Nhưng chỉ có một lá, và tổng luôn bằng $1$. Hai biến đếm không độc lập: biến này là $1$ thì biến kia là $0$.
 :::
 
 ## Ghi chú lịch sử

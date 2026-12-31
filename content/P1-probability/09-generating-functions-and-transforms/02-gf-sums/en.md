@@ -40,7 +40,7 @@ There are sixteen pairs of days, and here are all of them:
 | **2** (0.1) | 0.02 | 0.04 | 0.01 | 0.03 |
 | **3** (0.3) | 0.06 | 0.12 | 0.03 | 0.09 |
 
-The cells with the same sum lie on one slanted line. In chapter 7 we added two winds in this way. One table slides along the other, once for each sum, and at each stop one multiplies and adds. The name of this work is **convolution**. It is correct, and one has to do it seven times here, for the sums $0$ to $6$.
+The cells with the same sum lie on one slanted line. In chapter 7 we added two winds in this way. For each slanted line one multiplies pair by pair and then adds up. The name of this work is **convolution**. It is correct, and one has to do it seven times here, for the sums $0$ to $6$.
 
 ![Figure 2. The sixteen pairs. Each slanted line is one sum, and the orange line has the sum 3.](figs/02-en.svg)
 
@@ -50,13 +50,13 @@ Now look at two tickets with their pegs. One umbrella on Monday is $0.4\,s$. Two
 
 $$0.4\,s\cdot0.1\,s^2=0.04\,s^3$$
 
-In front stands $0.04$, the chance of the pair. In the exponent stands $1+2=3$, the sum of the pair. The numbers multiply, the exponents add, and these are the two things that we need.
+In front stands $0.04$, the chance of the pair. In the exponent stands $1+2=3$, the sum of the pair. The chances are multiplied, and the exponents are added.
 
 If we multiply two whole hangers, each ticket of the first one meets each ticket of the second one. That makes sixteen products, one for each cell of the table. Terms with the same power come together, so each pair goes by itself to the peg of its sum:
 
 $$\begin{aligned}G(s)\cdot G(s)&=0.04+0.16\,s+0.20\,s^2+0.20\,s^3\\&\quad+0.25\,s^4+0.06\,s^5+0.09\,s^6\end{aligned}$$
 
-At peg $3$ hangs our $0.20$. The other six sums came with it, and nobody slid anything.
+At peg $3$ hangs our $0.20$, and the other six sums came with it.
 
 This is the rule of the tale. **If two counts are independent, the generating function of their sum is the product of their generating functions:**
 
@@ -68,11 +68,11 @@ The two readings at $s=1$ agree with it. The value is $1\cdot1=1$. For the slope
 
 ## What the dial should show
 
-For the dial we need $D(s)\cdot D(s)$, that is, $\frac1{36}$ times the square of $s+s^2+\dots+s^6$. Alice asked for a calculator. She put $s=10$. The sum in the bracket was then $1{,}111{,}110$. She left out the $0$ at the end, because it only says that the first peg is empty, and squared the rest:
+For the dial we need $D(s)\cdot D(s)$, that is, $\frac1{36}$ times the square of $s+s^2+\dots+s^6$. Alice asked for the large calculator of the archive, which shows twelve digits. She put $s=10$. The sum in the bracket was then $1{,}111{,}110$. The digits run from peg $6$ on the left down to peg $0$ on the right. Peg $0$ is empty, so she left out the last $0$ and squared the rest:
 
 $$111{,}111^2=12{,}345{,}654{,}321$$
 
-There stand the numbers of ways, from the sum $2$ to the sum $12$: one, two, three, up to six, and down again to one. A calculator can do this because no count here is larger than $9$, so each one fits into its own digit. For the sum $7$ there are six ways of $36$. This is the chance $\frac16$ that we took from the archivist in tale 9.1.
+There stand the numbers of ways, from the sum $12$ on the left down to the sum $2$ on the right: one, two, three, up to six, and down again to one. This works because no count here is larger than $9$, so each one fits into its own digit. For the sum $7$ there are six ways of $36$. This is the chance $\frac16$ that we took from the archivist in tale 9.1.
 
 ![Figure 4. The law of the sum of two usual dice as blocks: one block for each of the 36 pairs.](figs/04-en.svg)
 
@@ -92,19 +92,19 @@ Then they opened the register. It had $3{,}600$ pulls, and this makes the compar
 | 11 | 2 | 200 | 189 |
 | 12 | 1 | 100 | 100 |
 
-The largest gap is at $7$, with $32$ too few. Is that much? The number of sevens is a binomial count (chapter 5), and its standard deviation is the square root of $3{,}600\cdot\frac16\cdot\frac56=500$, about $22$. A gap of $32$ is about one and a half times as large, and such gaps are common. So the register agrees with two usual dice. The archivist wrote under it: "Two usual dice. Proved." Alice looked at the last word for some time, but she said nothing.
+The largest gap is at $7$, with $32$ too few. Is that much? The number of sevens is a binomial count (chapter 5), and its standard deviation is the square root of $3{,}600\cdot\frac16\cdot\frac56=500$, about $22$. A gap of $32$ is about one and a half times as large. For one sum such a gap is common, and this is the largest of eleven gaps. So the register agrees with two usual dice. The archivist wrote under it: "Two usual dice. Proved." Alice looked at the last word for some time, but she said nothing.
 
 ::: {.verse}
 **The Angry Baker**
 
 | The baker came to fetch a note
 | And sharpen something that he wrote.
-| He pulled an eight, a ten, a nine.
-| By then he felt already fine.
-| And then a seven. Open wide,
-| The door showed what there was inside.
-| He read it once. He said, "How odd!",
-| And shut the door, and gave a nod.
+| He pulled an eight, a ten, a nine,
+| And by the nine his mood was fine.
+| A seven came. The door swung wide.
+| There lay the note he wrote, inside.
+| He read it twice. He shook his head:
+| "Who is this angry man?" he said.
 :::
 
 ## A third die, and a whole week
@@ -115,11 +115,15 @@ What if there were three dice? Then we multiply once more. Take the sum $10$. Th
 
 If $n$ independent counts have the same table, their hangers are equal, and the product is a power, $G(s)^n$. For a week of umbrellas it is $G(s)^7$. At $s=0$ we read the chance of a week without any umbrella: $0.2^7=0.0000128$. A coin with the chance $\frac14$ for heads has the hanger $\frac34+\frac14s$, since it gives no head or one. Ten such coins have $\left(\frac34+\frac14s\right)^{10}$, and this is the whole binomial table of chapter 5 in one line.
 
-It also works for tables without an end. The archive gets letters from the town, on average $2$ a day, and letters from across the sea, on average $3$ a day. Let both numbers be Poisson counts, the law of rare things from chapter 5, and independent. With the mean $a$, the ticket on peg $k$ is $e^{-a}\frac{a^k}{k!}$. The factor $s^k$ turns $a^k$ into $(as)^k$, and the series of the exponential function adds everything up to $e^{-a}\cdot e^{as}=e^{a(s-1)}$. Now multiply:
+It also works for tables without an end. The archive gets letters from the town, on average $2$ a day, and letters from across the sea, on average $3$ a day. Let both numbers be Poisson counts, the law of rare things from chapter 5, and independent. For the mean $2$, the tickets on the pegs $0$, $1$, $2$ and $3$ are $e^{-2}$ times $1$, $2$, $\frac{2^2}{2!}$ and $\frac{2^3}{3!}$, and so on. With the factors of the pegs the hanger is
+
+$$e^{-2}\left(1+2s+\frac{(2s)^2}{2!}+\frac{(2s)^3}{3!}+\cdots\right)$$
+
+The bracket is the series of the exponential function, $e^x=1+x+\frac{x^2}{2!}+\frac{x^3}{3!}+\cdots$, with $x=2s$. So the hanger is $e^{-2}\cdot e^{2s}=e^{2(s-1)}$. In the same way the mean $3$ gives $e^{3(s-1)}$. Now multiply:
 
 $$e^{2(s-1)}\cdot e^{3(s-1)}=e^{5(s-1)}$$
 
-This is the hanger of a Poisson count with the mean $5$. The same function has the same table (tale 9.1). So all letters together are again a Poisson count, and nobody added an endless number of products to learn it.
+This is the hanger of a Poisson count with the mean $5$. The same function has the same table (tale 9.1). So all letters together are again a Poisson count.
 
 ## The night when nobody sent the umbrellas home
 
@@ -132,7 +136,7 @@ Each day alone had the same table as always. But the sum of the two entries was 
 | Two independent days | 0.04 | 0.20 | 0.20 | 0.09 |
 | The same umbrellas twice | 0.2 | 0.4 | 0 | 0.3 |
 
-The hanger of this sum is $0.2+0.4\,s^2+0.1\,s^4+0.3\,s^6$, and it is not the product. The mean is $3$ in both cases, because means add up also without independence (chapter 4). The product, however, stands on the step where we multiplied the chances of a pair. Where one may not do that, one may not multiply the hangers.
+The table shows only four of the sums. The whole hanger of this sum is $0.2+0.4\,s^2+0.1\,s^4+0.3\,s^6$, and it is not the product. The mean is $3$ in both cases, because means add up also without independence (chapter 4). The product, however, stands on the step where we multiplied the chances of a pair. Where one may not do that, one may not multiply the hangers.
 
 ![Figure 6. Blue: two independent days. Orange: the same umbrellas counted twice. The mean is 3 both times.](figs/06-en.svg)
 
@@ -148,7 +152,7 @@ He knew how to make a hanger for the children of one Quince. But will there alwa
 
 > Let $X$ and $Y$ be random variables with values in $0,1,2,\dots$, and let them be **independent**.
 >
-> **Product rule:** $G_{X+Y}(s)=G_X(s)\,G_Y(s)$ for $|s|\le1$. The reason in one line is $s^{X+Y}=s^X\cdot s^Y$, and the mean of a product of independent factors is the product of the means.
+> **Product rule:** $G_{X+Y}(s)=G_X(s)\,G_Y(s)$ for $|s|\le1$, that is, from $-1$ to $1$. The reason in one line is $s^{X+Y}=s^X\cdot s^Y$, and the mean of a product of independent factors is the product of the means.
 >
 > **Many terms:** if $X_1,\dots,X_n$ are independent and all have the function $G$, then $X_1+\dots+X_n$ has the function $G(s)^n$.
 >
@@ -165,7 +169,7 @@ How to read the signs: $X_1,\dots,X_n$ are $n$ counts with a number each, such a
 | Convolution | Slanted lines in the square of pairs | Calculate one ticket of the sum by hand |
 | Power $G^n$ | A week of umbrellas | Add many equal and independent counts |
 | Poisson plus Poisson | Letters from the town and from the sea | Recognize a law by its function |
-| Independence | The umbrellas that nobody fetched | See when one must not multiply |
+| Independence | The umbrellas that nobody sent home | See when one must not multiply |
 
 ## Think about it
 
