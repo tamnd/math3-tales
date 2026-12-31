@@ -107,7 +107,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
 | 4.1 | Ten Pigeons, Nine Holes | Mười bồ câu, chín ô chuồng | They try for an evening to get around it. It is not the fault of the pigeons |
-| 4.2 | Somebody Is at Least Average | Có người ít nhất cũng bằng mức trung bình | A hundred pigeons and nine holes, and one hole has at least twelve in it. Nobody can say which |
+| 4.2 | Somebody Is at Least Average | Đâu thể ai cũng dưới mức trung bình | A hundred pigeons and nine holes, and one hole has at least twelve in it. Nobody can say which |
 | 4.3 | What the Hole Is | Cái gì là ô chuồng | Points on a stamp, sums of coins, days in a row. The trick is always to find the holes |
 | 4.4 | The Lighthouse That Came Back | Ngọn hải đăng quay về | The lamp turns by the same crooked angle each minute. Within ten minutes it points almost where it began, and the holes are pieces of the circle |
 | 4.5 | The Queue for the Ferry | Hàng người chờ phà | Ten people in a row. Four of them get taller or four of them get shorter, whatever the row is |
