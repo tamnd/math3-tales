@@ -15,6 +15,7 @@ def share(n):
 
 
 SHARES = {n: share(n) for n in TOSSES}
+MANY = {n: (float(share(n)), sum(comb(n, k) for k in range(2 * n // 5, 3 * n // 5 + 1)) / 2 ** n) for n in (10, 100, 1000)}
 _coin = Random(8)
 THROWS = [sum(_coin.randint(0, 1) for _ in range(10)) for _ in range(20)]
 TALLY = Counter(THROWS)
@@ -42,4 +43,6 @@ if __name__ == '__main__':
     assert comb(20, 10) == 184756 == 4 * 11 * 13 * 17 * 19 and 11 * 13 * 17 * 19 == 46189
     assert 1024 / 11 < 94 and comb(12, 6) == 924 and 924 / 4096 < .23
     assert dict(TALLY) == {2: 2, 3: 2, 4: 3, 5: 5, 6: 4, 7: 3, 8: 1}
+    assert [tuple(round(v, 3) for v in pair) for pair in MANY.values()] == [(.246, .656), (.08, .965), (.025, 1.0)] and .999 < MANY[1000][1] < 1
+    assert share(2) == Fraction(1, 2) and Fraction(30, 36) == Fraction(5, 6)
     print('ok', THROWS, dict(sorted(TALLY.items())), float(share(1000)))

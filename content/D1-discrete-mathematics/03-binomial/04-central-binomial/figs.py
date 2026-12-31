@@ -1,24 +1,22 @@
-"""The pictures of tale 3.4: twenty throws, the bars of step 10, the factors, two products, a hundred tosses, the road."""
+"""The pictures of tale 3.4: twenty throws, the bars of step 10, the factors, two products, a hundred tosses, exactly half and nearly half."""
 from math import comb
 
 from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
-from sums import STEP, TALLY
+from sums import MANY, STEP, TALLY
 
 TEXT = {
     'en': dict(
         titles=['Twenty throws of ten coins, sorted by the number of heads', 'The numbers of step 10 as bars', 'The factors from stone to stone on step 10',
-                'Two products that fit into each other', 'The chances for a hundred tosses, from 30 to 70 heads', 'The road: the best guess and what it is worth'],
+                'Two products that fit into each other', 'The chances for a hundred tosses, from 30 to 70 heads', 'The chance of exactly half heads and of 40 to 60 per cent heads for 10, 100 and 1000 tosses'],
         heads='number of heads', ways='252 of 1024', first='first product', second='second product', left='left over', larger='factor larger than 1', smaller='factor smaller than 1',
         fifty='exactly 50: about 8 of 100', wide='45 to 55: about 73 of 100',
-        road=[('A bet', 'half heads out of 100'), ('Step 10', '252 of 1024'), ('Factor', '10/1, 9/2, ..., 6/5, 5/6'), ('Two more coins', '1/2 · 3/4 · 5/6 · 7/8'),
-              ('A hundred coins', 'about 8 of 100')]),
+        tosses='tosses', half='exactly half', near='from 40% to 60%', over='more than 0.999'),
     'vi': dict(
         titles=['Hai mươi lượt tung mười đồng xu, xếp theo số mặt ngửa', 'Các số của bậc 10 vẽ thành cột', 'Các thừa số từ viên đá này sang viên đá kế tiếp ở bậc 10',
-                'Hai tích xen kẽ vào nhau', 'Xác suất khi tung một trăm lần, từ 30 đến 70 mặt ngửa', 'Con đường: con số đoán tốt nhất và giá trị của nó'],
+                'Hai tích xen kẽ vào nhau', 'Xác suất khi tung một trăm lần, từ 30 đến 70 mặt ngửa', 'Xác suất ra đúng một nửa và từ 40 đến 60 phần trăm mặt ngửa khi tung 10, 100 và 1000 lần'],
         heads='số mặt ngửa', ways='252 trong 1024', first='tích thứ nhất', second='tích thứ hai', left='còn lại', larger='thừa số lớn hơn 1', smaller='thừa số nhỏ hơn 1',
         fifty='đúng 50: khoảng 8 trong 100', wide='từ 45 đến 55: khoảng 73 trong 100',
-        road=[('Đánh cược', 'nửa ngửa trong 100 lần'), ('Bậc 10', '252 trong 1024'), ('Thừa số', '10/1, 9/2, ..., 6/5, 5/6'), ('Thêm hai đồng', '1/2 · 3/4 · 5/6 · 7/8'),
-              ('Một trăm lần', 'khoảng 8 trong 100')]),
+        tosses='lần tung', half='đúng một nửa', near='từ 40% đến 60%', over='hơn 0,999'),
 }
 
 
@@ -92,7 +90,10 @@ def products(t, num):
 
 
 def hundred(t, num):
-    s = Sheet(700, 292)
+    s = Sheet(740, 292)
+    for v in (2, 4, 6, 8):
+        s.line(14, 246 - v * 25, 686, 246 - v * 25, '#d5d2cb', 1)
+        s.text(692, 251 - v * 25, num(v / 100), at='start', size=14)
     for k in range(30, 71):
         x, h = 20 + 16 * (k - 30), comb(100, k) / 2 ** 100 * 2500
         near = 45 <= k <= 55
@@ -100,21 +101,31 @@ def hundred(t, num):
         if k % 5 == 0:
             s.text(x + 6.5, 266, k, size=15, bold=k == 50)
     s.line(14, 246, 686, 246, INK, 2)
-    s.text(24, 40, t['fifty'], ORANGE, at='start', size=15, bold=True)
-    s.arrow(260, 36, 334, 50, ORANGE, 2)
-    s.text(24, 96, t['wide'], BLUE, at='start', size=15, bold=True)
+    s.text(24, 24, t['fifty'], ORANGE, at='start', size=15, bold=True)
+    s.arrow(250, 20, 341, 42, ORANGE, 2)
+    for y, words in zip((68, 87), t['wide'].split(': '), strict=True):
+        s.text(24, y, words, BLUE, at='start', size=15, bold=True)
     s.text(350, 287, t['heads'], size=15)
     return s
 
 
-def road(t, num):
-    s = Sheet(700, 215)
-    s.road(t['road'])
+def nearly(t, num):
+    s = Sheet(700, 272)
+    for i, (n, (half, near)) in enumerate(MANY.items()):
+        y = 40 + 78 * i
+        s.text(110, y + 24, f"{n} {t['tosses']}", at='end', bold=True)
+        for dy, v, c, words in ((0, half, ORANGE, num(half, 3)), (28, near, BLUE, t['over'] if near > .999 else num(near, 3))):
+            s.rect(126, y + dy - 6, 430 * v, 22, c, r=2, opacity=.75)
+            s.text(134 + 430 * v, y + dy + 11, words, at='start', size=15)
+    s.line(126, 30, 126, 248, INK, 2)
+    for x, c, words in ((250, ORANGE, t['half']), (420, BLUE, t['near'])):
+        s.rect(x, 6, 18, 18, c, r=3, opacity=.75)
+        s.text(x + 26, 21, words, at='start', size=15)
     return s
 
 
 def draw(lang, t, num):
-    for n, picture in enumerate((tally, bars, factors, products, hundred, road), 1):
+    for n, picture in enumerate((tally, bars, factors, products, hundred, nearly), 1):
         picture(t, num).save(f'{n:02d}', lang, t['titles'][n - 1])
 
 
