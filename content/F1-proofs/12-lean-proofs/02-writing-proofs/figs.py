@@ -1,7 +1,7 @@
 """The six pictures of F1 12.2: the scales, 25 counters, one letter for two numbers, scrap and fair copy, three pages, what lies on what."""
 import kit
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-from sums import K, PARTS, SIDE
+from sums import PARTS, SIDE, K
 
 GOOD, WOOD = '#398d76', '#b9a27e'
 KEEPER = ('dealer', dict(coat='#5b6470', hair='#4a4038'))
