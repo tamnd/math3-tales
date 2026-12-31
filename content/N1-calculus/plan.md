@@ -263,7 +263,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
 | 17.1 | The Basin Full of Corks | Bồn nước đầy nút bấc | At each place a cork shows a direction. Lummane reads the whole basin and says where a new cork will go |
-| 17.2 | The Snow That Melts by Its Size | Tuyết tan theo độ lớn của nó | The change is told by the amount, and the same curve holds for snow, for tea and for an old piece of wood |
+| 17.2 | The Snow That Melts by Its Size | Đống càng to, tan càng nhanh | The change is told by the amount, and the same curve holds for snow, for tea and for an old piece of wood |
 | 17.3 | Sort the Two Sides | Xếp riêng hai bên | All of the snow to the left, all of the time to the right, and one curve goes up without a limit before the day is over |
 | 17.4 | Rain on the Snow | Mưa trên tuyết | Something is added from outside. They multiply by the right factor, and it is a slope again |
 | 17.5 | The Buoy That Bobs | Chiếc phao nhấp nhô | It is pulled back to the middle and always goes too far, and its curve is made of a sine and a cosine |
