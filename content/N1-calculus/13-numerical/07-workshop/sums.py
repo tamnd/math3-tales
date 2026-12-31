@@ -89,4 +89,6 @@ if __name__ == '__main__':
     assert abs(4.0125 - (4.05 - 4.0125) / 3 - 4) < 1e-12 and abs(1.15 + .05 - 1.2) < 1e-12
     print('models', {n: [round(model(n, x), 3) for x in (.5, .9, .99, 1)] for n in (1, 4, 16, 64)})
     assert [round(model(n, .9), 3) for n in (1, 4, 16, 64)] == [.9, .656, .185, .001] and [round(model(n, .99), 2) for n in (4, 16, 64)] == [.96, .85, .53]
-    assert [round(model(n, .5), 5) for n in (1, 4, 16)] == [.5, .0625, .00002]
+    assert [round(model(n, .5), 5) for n in (1, 4, 16)] == [.5, .0625, .00002] and 1e-20 < model(64, .5) < 1e-19
+    # two folds from a crease at x, and the slope of the cube root at 2
+    assert all(folds(x)[1:3] == [F(30 + x, 2), F(30 + x, 4)] for x in range(1, 30)) and abs((cbrt(2.0001) - cbrt(1.9999)) / .0002 - cbrt(2) / 6) < 1e-6

@@ -6,63 +6,77 @@ from sums import LANDS, folds, height, model
 
 TEXT = {
     'en': dict(
-        height='height of the curve', place='place (dm)', ball='the ball: 1.1341', good='comes to the ball', bad='does not',
+        height='height of the curve', place='place (dm)', ball='the ball: 1.1341', side='the first fold, seen from the side',
         rows=['the guess', 'right end to it', 'left end to it', 'right end to it', 'left end to it'], ends=['left end', 'right end'], six='6 sides', twelve='12 sides', plate='the plate', small='the gap, enlarged',
         water='water', meadow='meadow', model='model',
-        titles=['The curve with eight starts on it. Five of them, from 0.3 to 1.8, are blue and three, 0.1, 1.9 and 2, are orange. The ball stands at 1.1341',
-                'Five strips of paper, one below the other. The creases stand at 12, 21, 10.5, 20.25 and 10.125 and come nearer and nearer to 10 and 20',
+        titles=['The curve with the eight starts 0.1, 0.3, 0.5, 1, 1.5, 1.8, 1.9 and 2 on it, all of one colour. The ball stands at 1.1341, where the curve is 0',
+                'Above: the strip from the side, with its right end folded over to the crease at 12, so that the new crease is at 21. Below: five strips of paper, one below the other. The creases stand at 12, 21, 10.5, 20.25 and 10.125 and come nearer and nearer to 10 and 20',
                 'Left: a circle with a hexagon and a figure with twelve sides in it. Right: one sixth of it, enlarged. The two short sides lie between the long side and the arc',
                 'Four smooth curves from the water on the left to the meadow on the right. Each later one stays low for longer and rises more steeply at the end']),
     'vi': dict(
-        height='độ cao của đường cong', place='vị trí (dm)', ball='quả bóng: 1,1341', good='đến được quả bóng', bad='không đến được',
+        height='độ cao của đường cong', place='vị trí (dm)', ball='quả bóng: 1,1341', side='lần gấp đầu, nhìn từ cạnh',
         rows=['chỗ đoán', 'gấp đầu phải vào', 'gấp đầu trái vào', 'gấp đầu phải vào', 'gấp đầu trái vào'], ends=['đầu trái', 'đầu phải'], six='6 cạnh', twelve='12 cạnh', plate='cái đĩa', small='khe hở, phóng to',
         water='mặt nước', meadow='đồng cỏ', model='mô hình',
-        titles=['Đường cong với tám chỗ xuất phát. Năm chỗ, từ 0,3 đến 1,8, màu xanh, và ba chỗ 0,1, 1,9 và 2 màu cam. Quả bóng ở 1,1341',
-                'Năm băng giấy xếp từ trên xuống. Các nếp gấp ở 12, 21, 10,5, 20,25 và 10,125, càng lúc càng gần 10 và 20',
+        titles=['Đường cong với tám chỗ xuất phát 0,1; 0,3; 0,5; 1; 1,5; 1,8; 1,9 và 2, tất cả cùng một màu. Quả bóng ở 1,1341, nơi đường cong bằng 0',
+                'Phía trên: băng giấy nhìn từ cạnh, đầu phải gấp vào nếp ở 12, nên nếp mới ở 21. Phía dưới: năm băng giấy xếp từ trên xuống. Các nếp gấp ở 12, 21, 10,5, 20,25 và 10,125, càng lúc càng gần 10 và 20',
                 'Bên trái: hình tròn chứa một lục giác và một hình mười hai cạnh. Bên phải: một phần sáu của hình, phóng to. Hai cạnh ngắn nằm giữa cạnh dài và cung tròn',
-                'Bốn đường cong trơn đi từ mặt nước ở bên trái lên đồng cỏ ở bên phải. Đường nào về sau cũng nằm thấp lâu hơn và cuối cùng dốc lên gắt hơn']),
+                'Bốn đường cong trơn đi từ mặt nước ở bên trái lên đồng cỏ ở bên phải. Đường nào về sau cũng nằm thấp lâu hơn và cuối cùng dốc hơn hẳn']),
 }
 
 
 def starts(t, num):
-    s = Sheet(700, 360)
+    """One colour for all eight starts: the reader guesses first. The places go from -1.2 to 4.5, as in the play."""
+    s = Sheet(700, 370)
 
     def at(x, y):
-        return 70 + x * 270, 180 - y * 52
+        return 176 + x * 108, 180 - y * 52
     s.text(20, 24, t['height'], at='start', size=15)
-    for y in (-2, -1, 1, 2):
-        s.line(*at(0, y), *at(2.25, y), PALE, 1)
+    for y in (-3, -2, -1, 1, 2):
+        s.line(*at(-1.1, y), *at(4.5, y), PALE, 1)
     for y in (-2, 0, 2):
-        s.text(58, at(0, y)[1] + 5, num(y), '#555', at='end', size=14)
-    s.line(*at(0, 0), *at(2.28, 0), INK, 1.8)
-    s.line(*at(0, -2.6), *at(0, 2.4), GREY, 1.4)
-    s.curve([at(k / 100, height(k / 100)) for k in range(221)], INK, 3)
-    for x, places in LANDS.items():
-        good = bool(places) and abs(places[-1] - 1.1341) < .001
+        s.text(48, at(0, y)[1] + 5, num(y), '#555', at='end', size=14)
+    s.line(*at(-1.1, 0), *at(4.55, 0), INK, 1.8)
+    for x in (-1, 0, 1, 2, 3, 4):
+        s.line(at(x, 0)[0], 176, at(x, 0)[0], 184, INK, 1.4)
+        s.text(at(x, 0)[0] - (12 if x in (-1, 1) else 0), 202, num(x), '#555', size=14)
+    s.curve([at(k / 100, height(k / 100)) for k in range(-103, 311)], INK, 3)
+    names = {.1: (-22, 24), .3: (4, 26), .5: (22, 16), 1: (22, 12), 1.5: (-20, -8), 1.8: (-26, -20), 1.9: (0, -34), 2: (28, -22)}
+    for x in LANDS:
         px, py = at(x, height(x))
-        s.dot(px, py, BLUE if good else ORANGE, 7)
-        side = (0, -14) if x > 1.6 else (12, 18)
-        s.text(px + side[0], py + side[1], num(x), at='middle' if x > 1.6 else 'start', size=15, bold=True)
-    s.ring(*at(1.1341, 0), 8, 8, INK, 2.5)
-    s.text(at(1.1341, 0)[0] - 14, 168, t['ball'], at='end', size=15)
-    s.dot(470, 262, BLUE, 7)
-    s.text(486, 267, t['good'], at='start', size=15)
-    s.dot(470, 290, ORANGE, 7)
-    s.text(486, 295, t['bad'], at='start', size=15)
-    s.text(610, 206, t['place'], '#555', size=14)
+        dx, dy = names[x]
+        if x in (1.8, 1.9, 2):
+            s.line(px, py, px + dx * .7, py + dy + (5 if x == 1.9 else 3), GREY, 1.2)
+        s.dot(px, py, BLUE, 5)
+        s.text(px + dx, py + dy, num(x), size=15, bold=True)
+    s.ring(*at(1.1341, 0), 8, 8, INK, 2.5, dash='none')
+    s.line(at(1.1341, 0)[0] - 6, 173, 262, 142, GREY, 1.2)
+    s.text(266, 136, t['ball'], at='end', size=15)
+    s.text(at(4.5, 0)[0], 226, t['place'], '#555', at='end', size=14)
     return s
 
 
 def strip(t, num):
-    s = Sheet(700, 344)
+    s = Sheet(700, 474)
     x0, unit = 170, 16.4
+    # the first fold from the side: the part from 21 to 30 lies on the part from 12 to 21
+    a, b = x0 + 12 * unit, x0 + 21 * unit
+    s.text(20, 28, t['side'], at='start', size=15)
+    s.line(x0, 104, b, 104, INK, 3)
+    s.path(f'M{b:.1f} 104 A7 7 0 0 0 {b:.1f} 90 L{a:.1f} 90', 'none', ORANGE, 3)
+    s.line(a, 98, a, 114, INK, 2)
+    s.text(a, 132, num(12), size=15, bold=True)
+    s.text(b, 132, num(21), size=15, bold=True)
+    s.line(x0 + 30 * unit, 104, b + 14, 104, GREY, 1.5, '5 5')
+    s.path(f'M{x0 + 30 * unit:.1f} 96 C{x0 + 28 * unit:.1f} 40 {x0 + 17 * unit:.1f} 40 {a + 8:.1f} 78', 'none', GREY, 1.5)
+    s.arrow(a + 14, 71, a + 3, 83, GREY, 1.5)
+    s.text(x0 + 30 * unit, 128, t['ends'][1], '#555', at='end', size=14)
+    s.text(x0, 128, t['ends'][0], '#555', at='start', size=14)
+    top = 130
     for x in (10, 20):
-        s.line(x0 + x * unit, 34, x0 + x * unit, 322, GREY, 1.4, '5 5')
-        s.text(x0 + x * unit, 338, num(x), '#555', size=14)
-    for x, name in ((0, t['ends'][0]), (30, t['ends'][1])):
-        s.text(x0 + x * unit, 24, name, '#555', size=14, at='start' if x == 0 else 'end')
+        s.line(x0 + x * unit, top + 34, x0 + x * unit, top + 322, GREY, 1.4, '5 5')
+        s.text(x0 + x * unit, top + 338, num(x), '#555', size=14)
     for k, crease in enumerate(folds(12)):
-        y = 40 + 57 * k
+        y = top + 40 + 57 * k
         s.rect(x0, y, 30 * unit, 34, SAND, INK, 1.3, opacity=.9)
         px, true = x0 + float(crease) * unit, x0 + (10 if k % 2 == 0 else 20) * unit
         s.rect(true, y, px - true, 34, ORANGE, opacity=.35)

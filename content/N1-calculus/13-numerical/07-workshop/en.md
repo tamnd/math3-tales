@@ -18,7 +18,7 @@ On Thursday the keeper walked down the tangent to find the depth of the ball, 1.
 
 **From which starts does the slide come to the ball? Of those that miss it, which one lies nearest to 1.1341?** Write down your guess first. Then choose a start and press "one slide", as often as you like.
 
-On paper you need the drawing, a pencil and a ruler. Lay the ruler on the curve at your start so that it touches the curve and does not cut it there. Go along it to the line at height 0. From this place go straight up or down to the curve, and lay the ruler on again.
+On paper you need the drawing, a pencil and a ruler. Lay the ruler on the curve at your start so that it touches the curve and does not cut it there. Go along it to the line at height 0. From this place go straight up or down to the curve, and lay the ruler on again. If the curve has left the sheet there, stop. The table below tells how it goes on.
 :::
 
 Here is where the slides go. All places are in decimetres.
@@ -40,9 +40,9 @@ The nearest bad start is 1.9. It is 0.77 away from the ball. The start 0.3 is 0.
 
 You need a strip of baking paper, about 30 centimetres long and 3 wide. It shall get two creases that divide it into three equal parts. Do not measure. Guess where the first third ends, and make a small crease there. It will be wrong, and that does not matter.
 
-Now fold the right end to your crease and press. The new crease halves the part on the right, so it lies near two thirds. Open the strip, and fold the left end to the new crease. This gives a crease near one third. Then the right end to this one, and so on. After six folds, stop and compare the three parts.
+Now fold the right end to your crease and press. The new crease halves the part on the right, so it lies near two thirds. Open the strip, and fold the left end to the new crease. This gives a crease near one third. Then the right end to this one, and so on. After four folds, stop and compare the three parts.
 
-![Figure 1. A guess at 12 centimetres and four folds. The marks at 10 and 20 are the true thirds.](figs/02-en.svg)
+![Figure 1. Above, the first fold from the side: the right end lies on the crease at 12, and the new crease comes halfway between 12 and 30. Below, the guess at 12 centimetres and four folds. The marks at 10 and 20 are the true thirds.](figs/02-en.svg)
 
 Somebody whose guess was 12 centimetres on a strip of 30 gets this:
 
@@ -54,15 +54,15 @@ Somebody whose guess was 12 centimetres on a strip of 30 gets this:
 | right end to it | 20.25 | 20 | 0.25 |
 | left end to it | 10.125 | 10 | 0.125 |
 
-Each fold halves a part, and with the part it halves what was wrong with it. This is Wednesday's putting in again: from a crease at $x$, two folds make one at $\frac{30+x}4$, and any two guesses come four times nearer to each other. The only place that stays where it is, is 10. A better first guess saves you a fold or two. With a bad one you arrive as well. But the paper has a thickness, and after some folds nothing gets better any more. Monday's machine had the same trouble with its four windows.
+Each fold halves a part, and with the part it halves what was wrong with it. This is Wednesday's putting in again. From a crease at $x$ the first fold makes one at $\frac{30+x}2$, halfway between $x$ and 30. The second fold halves what lies to the left of it, and so comes to $\frac{30+x}4$. After these two folds any two guesses are four times nearer to each other. The only place that stays where it is, is 10. A better first guess saves you a fold or two. With a bad one you arrive as well. But the paper has a thickness, and after some folds nothing gets better any more. Monday's machine had the same trouble with its four windows.
 
 ### 3. The edge of a plate
 
 You need a round plate, paper, a pencil, a string and a ruler. How long is the edge of the plate? Do not lay the string around it yet. First you get a number out of two wrong ones.
 
-Draw around the plate, cut the circle out and fold it twice, so that you find its middle. Take the string as long as from the middle to the edge. With this length you can walk around the edge in exactly six steps. Mark the six points and join them by straight lines: this is the hexagon. Then mark the middle of each of the six arcs as well, and join all twelve points. To measure the way around, lay a strip of paper along one side after the other, mark them on it one behind the other, and measure the whole. If you measure one side and take it twelve times, a mistake of one millimetre becomes twelve.
+Draw around the plate, cut the circle out and fold it twice, so that you find its middle. Take the string as long as from the middle to the edge. Hold it straight, and walk with this length from point to point along the edge. It takes exactly six steps, because each step makes a triangle with three equal sides, and six of these fill the circle around the middle. Mark the six points and join them by straight lines: this is the hexagon. Then mark the middle of each of the six arcs as well, and join all twelve points. To measure the way around, lay a strip of paper along one side after the other, mark them on it one behind the other, and measure the whole. If you measure one side and take it twelve times, a mistake of one millimetre becomes twelve.
 
-![Figure 2. The plate with the hexagon and the twelve-sided figure. Both cut the corners, so both ways around are too short.](figs/03-en.svg)
+![Figure 2. The plate with the hexagon and the twelve-sided figure. Both go straight where the edge is round, so both ways around are too short.](figs/03-en.svg)
 
 Both ways are too short, because each straight line is shorter than its arc. With twelve sides the error is about a quarter as big as with six. We take this on trust. You know what to do with it. For a plate of 24 centimetres across, calculation gives:
 
@@ -73,7 +73,7 @@ Both ways are too short, because each straight line is shorter than its arc. Wit
 | four times the second, minus the first, divided by 3 | 75.39 cm |
 | around the plate itself | 75.40 cm |
 
-Now lay the string around the edge. Your numbers will be some millimetres away from these, because a pencil line has a width. That is also a limit for the trick: it takes away the error of the corners, and it leaves the errors of your hand as they are, or makes them a little larger.
+Now lay the string around the edge. Your numbers will be some millimetres away from these, because a pencil line has a width. That is also a limit for the trick: it takes away the error of the straight lines, and it leaves the errors of your hand as they are, or makes them a little larger.
 
 ## Puzzles
 
@@ -93,7 +93,7 @@ Now lay the string around the edge. Your numbers will be some millimetres away f
 2. The middles are $2.5$ and $2.25$ and $2.125$ and $2.1875$. Their cubes are above, above, below and above $10$, so the number is between $2.125$ and $2.1875$. Ten halvings, because $2^{10}=1024$, and $2^9=512$ is not enough.
 3. At $2$. It goes $1$, $1.5$, $1.75$, $1.875$, and the distance to $2$ is halved each time. The second rule doubles this distance: $1.8$, $1.6$, $1.2$, $0.4$, and further and further away.
 4. The new place is $x-\dfrac{x^2-2}{2x}=\dfrac12\Bigl(x+\dfrac2x\Bigr)$. From $1$ it goes to $\dfrac32$, $\dfrac{17}{12}$ and $\dfrac{577}{408}$. The last one is about $1.4142157$, and it is only about two millionths too large.
-5. The slope at $x$ is the height divided by $3x$. So one goes back by $3x$ and lands at $-2x$. From $1$ this gives $-2$, $4$, $-8$, and from $0.001$ it gives $-0.002$, $0.004$, $-0.008$. Each slide leads twice as far away, from however near one starts. At the zero the curve is vertical, so it has no slope there, and the theorem of Thursday does not speak about it.
+5. The curve is $x^{1/3}$, so its slope is $\frac13x^{-2/3}$, and this is the height $x^{1/3}$ divided by $3x$. So one goes back by $3x$ and lands at $-2x$. From $1$ this gives $-2$, $4$, $-8$, and from $0.001$ it gives $-0.002$, $0.004$, $-0.008$. Each slide leads twice as far away, from however near one starts. At the zero the curve is vertical and has no slope. The theorem of Thursday asks for a slope at every place around the zero, so it promises nothing here.
 6. $\dfrac{0+4\cdot314.16+0}{6}\cdot20\approx4189$ cubic centimetres, about $4.2$ litres. It is exact for a perfect ball. At the distance $x$ from the middle the cut has the area $\pi(10^2-x^2)$, this is a parabola, and the rule is right for parabolas.
 7. Right, right, left, left. From one fifth the right end gives a crease near three fifths, then near four fifths. The left end then gives two fifths and one fifth. Each fold halves the error, so four folds make it $16$ times smaller.
 8. Look at the steps first. In the first row they are $0.15$ and $0.0375$, and the second is a quarter of the first. So mix with 4: $4.0125-\frac{0.0375}3=4$. In the second row they are $0.1$ and $0.05$, the factor is $2$, and the mixture is $1.15+0.05=1.2$. Both answers are good only if the steps go on like this.
@@ -114,14 +114,14 @@ Now lay the string around the edge. Your numbers will be some millimetres away f
 **The Week**
 
 | On Monday a box with four windows could add,
-|     But only the largest would stay.
+|     And lost what was small on the way.
 | On Tuesday we halved the whole stretch that we had
 |     And each time threw one half away.
 |
 | On Wednesday we put what came out in again,
 |     On Thursday we slid down a hill.
-| On Friday we bent a thin lath, and just then
-|     It broke, and is lying there still.
+| On Friday we bent a thin lath, and since then
+|     It is broken, and lying there still.
 |
 | On Saturday two that were wrong made a third,
 |     And that one was nearly all right.
@@ -131,11 +131,11 @@ Now lay the string around the edge. Your numbers will be some millimetres away f
 
 ## The next door
 
-At noon the keeper rang the bell, because it was noon. Then he stood beside the wheel and did not know where to put his hands. Euclid sat down on the gauge. Nothing else happened, and the keeper said that he had never heard before how long the bell goes on.
+At noon the keeper rang the bell, because it was noon. Then he stood beside the wheel and did not know where to put his hands. The cat Euclid sat down on the gauge. Nothing else happened, and the keeper said that he had never heard before how long the bell goes on.
 
 In the afternoon he showed them a shelf. A model maker lives further down the valley, and each month he sends a small piece of the river bank in plaster. "It is always the same bank," said the keeper. "He says he is getting nearer to it."
 
-They stood the models in a row. Each one rises from the water, on the left, to the meadow on the right, and each one is as smooth as a spoon. Alice measured the heights at the same places, with the width and the height of a model as 1.
+They stood the models in a row. Each one rises from the water, on the left, to the meadow on the right, and none of them has a step or an edge on the way. Model 1 is a straight ramp. Alice measured the heights at the same places, with the width and the height of a model as 1.
 
 | Place | Model 1 | Model 4 | Model 16 | Model 64 |
 |---|---:|---:|---:|---:|
@@ -145,6 +145,8 @@ They stood the models in a row. Each one rises from the water, on the left, to t
 | 1 | 1 | 1 | 1 | 1 |
 
 ![Figure 3. Four of the models from the side. Each one is smooth. The later ones stay at the water longer and rise more steeply at the end.](figs/04-en.svg)
+
+The 0 of model 64 is rounded. The height there is not 0, but it begins with nineteen zeros after the point.
 
 "He writes that there will be a last one," said the keeper, "when all the others are finished."
 
