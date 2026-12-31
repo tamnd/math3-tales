@@ -1,243 +1,170 @@
 ---
 title: Viên cuối dài một hay dài hai
+form: 2
+quote: "Lối ra ga ấy à? Thưa bà, chính tay tôi lát, chỉ có điều lúc lát tôi đi giật lùi."
+by: "Ông thợ lát đường, nói với một bà đang vội"
 ---
 
-::: riddle
-| Ngoái trông hai cửa sau lưng,
-| đem hai con số cộng chung thành mình.
-| Cho hai số lúc khởi hành,
-| trăm năm sau nữa vẫn rành rẽ ra.
+Ông thợ lát đường của Thành phố Những Cây Cầu có trí nhớ rất kém, mà ông chẳng lấy thế làm phiền. Lát xong lối đi nào, ông chỉ nhớ đúng một viên đá của lối ấy, là viên cuối cùng. Phần nằm trước viên cuối, theo ông, chẳng qua là một lối đi ngắn hơn. Lối ấy ông đã lát xong từ trước, hà cớ gì còn phải nhớ.
 
-*Chương 6. Chi nhánh lát đường*
+Sân của ông có tên là Chi nhánh lát đường. Trong sân có hai đống đá. Viên ngắn dài một mét, viên dài dài hai mét, viên nào cũng rộng một mét. Ông dùng chúng để lát lối đi trong vườn. Lối đi cũng rộng một mét, bắt đầu từ cổng vườn và chạy thẳng, đến khi đủ chiều dài khách đặt thì thôi.
+
+Một sáng thứ hai, Tòa Thị chính gửi thư đến. Dạo này dân trong thành phố cứ đi nhầm vào vườn nhà khác, cho nên từ nay không được có hai lối đi giống hệt nhau. Thành phố cần những lối đi dài mười mét và muốn biết có tất cả bao nhiêu lối khác nhau. Lời đáp phải ghi vào một ô rất nhỏ. Alice, Oliver và giáo sư Abel chỉ định ghé vào hỏi thăm, thế mà đến tối cả ba vẫn còn ở đó.
+
+## Con số viết bằng mực
+
+Trước hết phải thống nhất xem mình đếm cái gì. Một lối đi được cho bằng các viên đá theo đúng thứ tự, đọc từ cổng cho đến hết. Hai lối đi khác nhau nếu khác viên hoặc khác thứ tự. Vậy ngắn rồi dài là một lối, dài rồi ngắn là lối khác, tuy cả hai đều gồm đúng hai viên ấy.
+
+![Hình 1. Hai loại đá, và hai lối đi khác nhau cùng dài ba mét. Nét đậm là cổng vườn.](figs/01-vi.svg)
+
+Oliver bắt đầu từ những khu vườn nhỏ. Dài một mét thì có một lối, chỉ gồm một viên ngắn. Hai mét thì có hai lối: hai viên ngắn, hoặc một viên dài. Ba mét thì có ba lối. Một, hai, ba! Thế là quá rõ. Cậu mượn bút của ông thợ và viết số 10 vào ô, bằng mực.
+
+Trong lúc ấy, Alice ngồi vẽ các lối dài bốn mét. Cô bé vẽ được năm lối.
+
+![Hình 2. Tất cả các lối đi dài một, hai, ba và bốn mét. Cổng ở bên trái.](figs/02-vi.svg)
+
+Oliver soi từng lối một, như thể có lối nào vừa trèo rào vào. Nhưng lối nào cũng đủ bốn mét, và chẳng có hai lối nào giống nhau. Ba số 1, 2, 3 nối nhau trông thật ngoan, vậy mà đến số thứ tư thì hỏng. Một dãy số trông thuận mắt chưa phải là một lý do.
+
+Cứ vẽ tiếp đến mười mét thì cũng được. Nhưng khi ấy phải có người dám chắc là không sót lối nào, mà nhìn vào một đống giấy vẽ thì khó lòng biết được. Họ bèn đi hỏi ông thợ.
+
+## Điều duy nhất ông nhớ
+
+Lối đi năm mét gần đây nhất của ông trông thế nào? Ông thợ nghĩ rất lâu. Viên cuối cùng, ông nói, hoặc là viên ngắn, hoặc là viên dài. Hơn nữa thì ông chịu.
+
+Nghe vậy là đủ. Hãy chia mọi lối đi năm mét thành hai nhóm theo viên cuối, rồi nhấc viên ấy lên.
+
+- Nếu viên cuối ngắn thì còn lại một lối đi bốn mét. Đó có thể là bất kỳ lối nào trong $5$ lối bốn mét, và cứ đặt thêm một viên ngắn vào cuối mỗi lối ấy thì được đúng một lối năm mét.
+- Nếu viên cuối dài thì còn lại một lối đi ba mét, và có $3$ lối như thế.
+
+Lối đi nào cũng kết thúc bằng một trong hai loại đá, nên không sót lối nào. Không lối nào kết thúc bằng cả hai, nên không lối nào bị đếm hai lần. Vậy có $5+3=8$ lối.
+
+![Hình 3. Tám lối đi năm mét, chia nhóm theo viên cuối. Bỏ viên cuối đi thì còn các lối bốn mét và các lối ba mét.](figs/03-vi.svg)
+
+Lập luận này không cần đến con số năm. Gọi $p_n$ là số lối đi dài $n$ mét. Với mọi chiều dài từ ba mét trở lên,
+
+$$p_n=p_{n-1}+p_{n-2}.$$
+
+Đọc thành lời: số lối của một chiều dài bằng tổng hai số đứng ngay trước. Quy tắc tính mỗi số của dãy từ những số đứng trước như thế gọi là một **hệ thức truy hồi**.
+
+Riêng quy tắc thì chưa biết con số nào cả. Phải có người cho biết bắt đầu từ đâu, và vì quy tắc nhìn lại hai số nên phải cho hai số: $p_1=1$ và $p_2=2$. Đó là các **giá trị ban đầu**. Đổi giá trị ban đầu thì vẫn quy tắc ấy cho ra dãy khác. Bắt đầu từ 1 và 3, dãy sẽ đi tiếp là 4, 7, 11.
+
+| Chiều dài (mét) | Viên cuối ngắn | Viên cuối dài | Tất cả |
+|---:|---:|---:|---:|
+| 5 | 5 | 3 | 8 |
+| 6 | 8 | 5 | 13 |
+| 7 | 13 | 8 | 21 |
+| 8 | 21 | 13 | 34 |
+| 9 | 34 | 21 | 55 |
+| 10 | 55 | 34 | 89 |
+
+Có tám mươi chín lối đi dài mười mét. Oliver chữa số 10 thành số 89, việc này làm được nếu ấn bút thật mạnh và không sợ xấu. Ông thợ hài lòng lắm. Ông bảo điều này ông vẫn biết từ lâu, chỉ trừ con số.
+
+::: {.verse}
+**Trí nhớ của ông thợ**
+
+| Lối này ông lát hôm qua,
+| Viên nào nằm trước, hỏi mà ông quên.
+| Chỉ còn viên cuối là viên
+| Dài hay ngắn vẫn còn nguyên trong đầu.
+| Nhấc viên cuối, có gì đâu:
+| Lối còn lại ngắn, từ lâu lát rồi.
+| Bao nhiêu lối ngắn, ông ơi?
+| Ông rằng đã chép ở nơi góc tường.
 :::
 
-::: sofar
-**Chuyện đã qua.** Lá thư nào cũng đã nằm đúng phong bì, và một lá trong số đó là thư phàn nàn. Hiệu giặt viết rằng lối đi của chi nhánh Lát Đường lối nào cũng giống lối nào, có người đã hai lần về nhầm nhà. Thế là lúc nửa đêm ông Edmund hứa hai điều. Trước thứ Bảy sau, hiệu giặt sẽ có một lối đi riêng. Và từ nay ông không bao giờ lát hai lần cùng một kiểu. "Thì có được mấy kiểu đâu mà lo?" ông hỏi. Bây giờ là sáng thứ Bảy.
+## Chiếc đĩa to nhất
+
+Ở góc sân có ba chiếc cọc, trên một cọc xếp năm phiến đá tròn có lỗ, phiến to nhất nằm dưới cùng. Đó là tòa tháp mà họ đã gặp ở Chương 7 của tập Nền móng: mỗi lần chỉ chuyển một đĩa, không bao giờ được đặt đĩa to lên đĩa nhỏ, và phải đưa cả tháp sang cọc khác. Lần ấy họ đã tìm được một cách. Đưa mọi đĩa, trừ đĩa to nhất, sang cọc phụ, chuyển đĩa to nhất, rồi đưa các đĩa kia về nằm lên trên. Gọi $T_n$ là số lần chuyển với $n$ đĩa thì cách này cần
+
+$$T_n=2T_{n-1}+1,\qquad T_1=1,$$
+
+tức là 1, 3, 7, 15, 31. Với năm đĩa là 31 lần. Nhưng Alice chưa yên tâm. Đến giờ họ mới biết là cách này làm được. Biết đâu có ai thật khéo lại cần ít lần chuyển hơn.
+
+Lần này cũng nên chỉ nhìn vào một mảnh thôi, và mảnh ấy là đĩa to nhất. Thế nào cũng có lúc đĩa này phải rời chỗ. Ngay trước lần rời chỗ đầu tiên, bên trên không được có đĩa nào, và cọc sắp sang cũng phải trống. Vậy tất cả các đĩa nhỏ đang đứng trên cọc thứ ba, xếp thành một tháp. Muốn đưa chúng tới đó, ít nhất cũng phải tốn bằng cách nhanh nhất cho $n-1$ đĩa. Sau lần chuyển cuối cùng của đĩa to nhất, các đĩa nhỏ lại đang ở cả trên một cọc khác và còn phải về nằm lên trên, nên lại tốn ít nhất chừng ấy nữa. Vậy không ai làm nhanh hơn hai lần con số tốt nhất của $n-1$ đĩa, cộng thêm một. Mà cách họ đã biết thì cần đúng chừng ấy.
+
+![Hình 4. Ngay trước lúc đĩa to nhất trong bốn đĩa rời chỗ lần đầu. Ba đĩa kia chỉ có thể ở một nơi.](figs/04-vi.svg)
+
+Dãy này còn có cả công thức. Cộng 1 vào mỗi số, ta được 2, 4, 8, 16, 32. Chuyện ấy không phải ngẫu nhiên: nếu $T_n=2T_{n-1}+1$ thì $T_n+1=2(T_{n-1}+1)$, nên số đã cộng thêm một cứ mỗi lần lại gấp đôi. Vì thế $T_n=2^n-1$.
+
+## Vạch phấn qua sân
+
+Lúc họ sắp về, ông thợ còn hỏi thêm một câu. Ông định kẻ những vạch phấn thẳng, vạch nào cũng chạy suốt sân. Không có hai vạch nào song song, không có ba vạch nào gặp nhau tại một điểm, và mọi chỗ cắt nhau đều nằm trong sân. Hỏi các vạch chia sân thành bao nhiêu mảnh?
+
+Chưa có vạch nào thì sân là một mảnh, rồi hai mảnh, rồi bốn. Lần này Oliver không nói là tám. Cậu kẻ vạch thứ ba, đếm, và được bảy.
+
+![Hình 5. Vạch thứ ba cắt hai vạch kia tại hai điểm. Vì thế vạch này gồm ba đoạn, và mỗi đoạn chia một mảnh sân làm hai.](figs/05-vi.svg)
+
+Hãy nhìn vạch kẻ sau cùng. Vạch thứ $n$ cắt $n-1$ vạch kia, mỗi vạch tại một điểm riêng. Các điểm ấy chia vạch mới thành $n$ đoạn. Mỗi đoạn chạy qua một mảnh sân và cắt mảnh ấy thành hai. Vậy vạch cuối làm sân thêm $n$ mảnh. Gọi $L_n$ là số mảnh khi có $n$ vạch thì
+
+$$L_n=L_{n-1}+n,\qquad L_0=1,$$
+
+và dãy số là 1, 2, 4, 7, 11. Hai điều kiện ở trên là cần thiết. Nếu vạch thứ ba đi qua đúng chỗ hai vạch đầu cắt nhau thì vạch ấy chỉ có hai đoạn, chỉ thêm hai mảnh, và sân chỉ có 6 mảnh.
+
+| Đếm cái gì | Mảnh cuối là | Quy tắc | Giá trị ban đầu | Dãy số |
+|---|---|---|---|---|
+| Lối đi dài $n$ mét | viên cuối | $p_n=p_{n-1}+p_{n-2}$ | $p_1=1,\ p_2=2$ | 1, 2, 3, 5, 8, 13 |
+| Lần chuyển với $n$ đĩa | đĩa to nhất | $T_n=2T_{n-1}+1$ | $T_1=1$ | 1, 3, 7, 15, 31 |
+| Mảnh sân với $n$ vạch | vạch cuối | $L_n=L_{n-1}+n$ | $L_0=1$ | 1, 2, 4, 7, 11 |
+
+Những lá thư lạc phong bì ở Chương 5 cũng thuộc loại này: con số của mười lá thư được tính từ con số của chín lá.
+
+## Con đường đã đi
+
+![Hình 6. Từ một lá thư đến ba quy tắc.](figs/06-vi.svg)
+
+::: {.verse}
+**Bớt đi một mảnh**
+
+| Tháp cao, lối thẳng, sân dài,
+| Nhìn nguyên cả khối, chẳng ai đếm liền.
+| Bỏ đi mảnh cuối, chớ quên
+| Phần còn lại vẫn y nguyên giống nòi.
+| Nhỏ hơn một chút mà thôi,
+| Số kia đã biết thì tôi tính dần.
+| Số đầu chớ có ngại ngần,
+| Viết ra cho rõ, rồi lần xuống sau.
+| Một, hai, ba đứng cạnh nhau,
+| Chớ cầm bút mực viết mau số mười.
 :::
 
-Ông Edmund hứa vào lúc đêm khuya, giữa chỗ bạn bè. Chuyện ấy chẳng sao. Chỉ khổ một nỗi là Fendrisk cũng ngồi trong phòng.
-
-Tám giờ, tàu thư nhổ neo. Fendrisk đã uống mật ong và có lại giọng, nên ông hô lời chào tiễn con tàu. Khi con tàu khuất sau ngọn hải đăng thì giọng của ông vẫn còn thừa một ít.
-
-"CHI NHÁNH LÁT ĐƯỜNG," Fendrisk hô qua các mái nhà, "KHÔNG BAO GIỜ LÁT HAI LẦN CÙNG MỘT KIỂU!"
-
-Chín giờ thì trước cửa hiệu đã có một hàng người. Một trăm người cả thảy, và ông Edmund quen hết. Nhà ai cũng có một lối đi do ông lát, từ cổng vườn đến cửa nhà, dài mười bước. Ngắn, dài, ngắn, dài, ngắn, dài, ngắn. Kiểu ấy đẹp. Ông đã lát nó một trăm lần.
-
-"Tôi muốn một kiểu mà nhà khác không có," người đứng đầu hàng nói.
-
-"Tôi cũng thế," chín mươi chín người kia nói.
-
-Rồi hàng người dạt sang một bên, vì có một cái giỏ đang đi tới. Đó là giỏ đồ giặt, khăn trải giường chất cao đến mức không ai thấy được người bê nó. Cái giỏ đi thẳng đến trước mặt ông Edmund thì dừng.
-
-"Tôi là người viết thư đây," cái giỏ nói.
-
-Đứng sau nó là bà Lommisk, người trông coi hiệu giặt. Bà bê những cái giỏ như thế đã ba mươi năm. Cả thế gian, bà chỉ nhìn thấy hai viên đá trước mũi giày. "Tôi có nhìn nhà bao giờ đâu," bà nói. "Nhìn sao được? Tôi nhìn xuống đất, thấy đúng đất nhà mình thì tôi vào. Khổ cái là chỗ nào cũng đúng đất nhà mình." Bà nghĩ một chút. "Món xúp ngon lắm. Nhưng ngày thường thì tôi vẫn muốn về đúng nhà tôi."
-
-Ông thư ký tòa thị chính cũng đến, tay kẹp một tờ khai. "Chuyện này có quy định," ông nói. "Ai hứa một việc không bao giờ xảy ra hai lần thì phải khai nó có thể xảy ra một lần theo bao nhiêu cách. Không thì ai mà chẳng hứa được. Một dòng, một con số, trưa thứ Bảy nộp."
-
-Ông Edmund bật cười, và ông cười to lắm. "Tôi có viên ngắn và viên dài!" ông nói. "Viên ngắn dài một bước, viên dài dài hai bước. Hết. Tôi đếm trên ngón tay cũng xong." Và ông giơ một bàn tay lên.
-
-![Hình 1. Chín giờ sáng thứ Bảy. Một trăm người muốn có lối đi mà nhà khác không có. Cái giỏ kia là bà Lommisk.](figs/1-queue.svg)
-
-## Kiểu số mười bảy
-
-Ông lát thử ngoài sân sau, kiểu này cạnh kiểu kia, kiểu nào cũng dài mười bước. Đến trưa ông có mười một kiểu, và ông vẫn còn huýt sáo. Đến tối ông có hai mươi sáu.
-
-Sáng Chủ nhật, ăn xong bữa sáng, ông có bốn mươi mốt kiểu, và ông đã thôi cười từ lâu rồi.
-
-"Hết chưa ông?" ông thư ký hỏi.
-
-"Tôi không nghĩ ra kiểu nào nữa," ông Edmund nói. Ông đứng nhìn cái sân một lúc. "Giờ thì nghĩ ra rồi," ông nói, và ông đi lấy đá.
-
-Alice đi đi lại lại trên các kiểu lát. Cô ôm trước ngực một cái xô, ôm sao cho chỉ còn thấy mấy viên đá ngay trước mũi giày. Cô muốn biết đi về nhà như thế thì ra sao. "Ngắn, ngắn, dài, dài, ngắn, dài, ngắn," cô đọc. Qua hai hàng nữa thì cô dừng. Cô quay lại đọc thêm lần nữa.
-
-"Đây là kiểu số mười bảy," cô nói. "Còn kia là kiểu số ba mươi ba. Hai kiểu giống hệt nhau."
-
-Ông Edmund ngồi phịch xuống một viên dài. Ông đã rất cẩn thận. Lần nào ông cũng nhìn lại hết các kiểu cũ, nhưng bây giờ chúng đông quá, và chúng nhìn lại ông.
-
-"Vậy là bốn mươi," ông thư ký nói. "Nếu không còn đôi nào như thế nữa. Mà làm sao ông biết là đã đủ?"
-
-Câu hỏi là ở chỗ ấy. Lần này ông Edmund không cười. Ông có thể lát đến tận Giáng sinh, thế rồi vẫn có người đi ngang qua mà bảo: *thế còn kiểu này?*
-
-## Những khu vườn bé
-
-"Mười bước thì dài quá," Oliver nói. "Mình lát cho những nhà có vườn thật bé đi."
-
-Vườn dài một bước thì có một viên ngắn, thế là hết. Hai bước thì có hai kiểu: hai viên ngắn, hoặc một viên dài. Ba bước thì có ba. Oliver và Alice lát hết ra, nhìn một cái là thấy đủ, chẳng ai phải nghĩ lâu. Bốn bước thì hai anh em tìm được năm.
-
-| số bước | 1 | 2 | 3 | 4 | 5 |
-| --- | --- | --- | --- | --- | --- |
-| số kiểu | 1 | 2 | 3 | 5 | ? |
-
-"Dãy này tôi biết!" ông Edmund nói. Ông đứng hẳn dậy. "Một, hai, ba, năm. Đấy là những số không ai chia được. Tôi có ông anh họ ở Đồi Chuông mở hẳn một cửa hiệu bán chúng. Số một thật ra không phải người trong nhà, nhưng họ vẫn cho nó đứng đằng trước. Sau năm là bảy. Rồi mười một, rồi mười ba."
-
-"Cháu cũng định nói bảy," Oliver nói. "Nhưng cháu đã bỏ cái tật cược trước bữa trưa rồi."
-
-"Thế thì tôi cược một mình," ông Edmund nói. "Nếu không phải bảy thì tôi tự dọn chuồng thỏ cả tuần."
-
-Trước khi đọc tiếp, bạn hãy lát hết các kiểu dài năm bước. Dùng que diêm nguyên và que diêm bẻ đôi. Bạn có ra bảy không? Và làm sao bạn biết mình không quên kiểu nào?
-
-"Tám ạ," Oliver nói.
-
-"Có một kiểu lát hai lần," ông Edmund nói ngay. Ông đi dọc hàng đá ba lượt, tay chỉ từng kiểu, so kiểu này với mọi kiểu kia. Rồi ông đi tìm cái chổi quét chuồng thỏ.
-
-## Bàn chân trên viên đá
-
-Alice lại ôm cái xô lên. Cô bước dọc tám lối đi ngắn, và lần nào đến cuối cô cũng dừng lại, một chân đặt trên viên cuối cùng.
-
-"Cháu thấy gì?" giáo sư Abel hỏi. Ông ngồi trên bờ tường cạnh con mèo, vừa ngồi vừa ăn táo.
-
-"Chỉ thấy viên cuối ạ. Viên này ngắn." Cô nhấc chân ra rồi lại đặt vào. "Cháu đứng lên nó thì không ai thấy nó nữa. Còn lại đây là một lối đi dài bốn bước. Nó là một trong năm kiểu lúc nãy." Cô sang lối bên cạnh. "Kiểu này kết thúc bằng viên dài. Cháu đứng lên thì chỉ còn ba bước. Nó là một trong ba kiểu kia!"
-
-Cô chạy hết hàng. Rồi cô chạy ngược lại và bắt đầu bê cả lối đi từ chỗ này sang chỗ khác, cho đến khi những kiểu có viên cuối ngắn nằm hết bên trái, những kiểu có viên cuối dài nằm hết bên phải. Bên trái có năm, bên phải có ba.
-
-![Hình 2. Tất cả các lối đi dài năm bước. Che viên cuối đi. Bên trái còn lại năm lối đi dài bốn bước, bên phải còn lại ba lối đi dài ba bước.](figs/1-foot.svg)
-
-"Năm với ba là tám," Oliver nói. "Nhưng có phải may không?"
-
-"Viên cuối hoặc ngắn hoặc dài," Alice nói. "Không thể vừa ngắn vừa dài được. Mà lối đi nào cũng có viên cuối. Vậy lối nào cũng nằm ở một bên, và không lối nào nằm ở cả hai bên. Còn nếu anh đưa em bất cứ lối đi bốn bước nào, em đặt thêm một viên ngắn vào cuối, thế là nó ở bên trái. Anh đưa em lối đi ba bước thì em thêm một viên dài, thế là nó ở bên phải. Không sót được đâu. Ở đây mà sót một kiểu thì ở kia đã phải sót từ trước rồi!"
-
-Ông thư ký tòa thị chính đã rút bút ra khỏi hộp. Với ông thì như thế gần như là vỗ tay.
-
-"Vậy thì mình không phải lát nữa," Oliver chậm rãi nói. "Sáu bước là lấy tám với năm. Mười ba. Rồi lại mười ba với tám."
-
-Cậu ngồi xuống đất và lấy phấn viết lên phiến đá đẹp nhất của ông Edmund. Viết xong mà giáo sư còn chưa ăn hết quả táo.
-
-$$1,\ \ 2,\ \ 3,\ \ 5,\ \ 8,\ \ 13,\ \ 21,\ \ 34,\ \ 55,\ \ 89$$
-
-"Mười bước," cậu nói. "Tám mươi chín ạ."
-
-Ông Edmund nhìn bốn mươi kiểu trên sân. Hóa ra ông chưa được một nửa. Rồi ông đếm cái gì đó trên ngón tay, mà không phải đếm kiểu lát. Ông đi xuyên qua cửa hiệu ra cửa trước và nhìn dọc hàng người. Người ta đã mang cả ghế đến. Ông nhìn đến tận cuối hàng. "Tám mươi chín lối đi," ông nói. "Một trăm người."
-
-Mười một người đứng cuối nhìn thấy mặt ông. Trong số ấy có người gác đêm. Ông mặc áo xanh đứng đó từ tối hôm trước, và bây giờ ông bỏ mũ xuống.
-
-"Sau tám mươi chín là bao nhiêu?" Alice hỏi.
-
-"Một trăm bốn mươi bốn," Oliver nói. "Nhưng đấy là cho mười một bước. Vườn thì chỉ có mười." Rồi cậu nhìn cái cổng của khu vườn bên cạnh. Đó là một cái cổng nhỏ màu xanh, đứng trên hai cái cọc, mà hai cái cọc thì đứng trên cỏ. "Một cái cổng nặng bao nhiêu ạ?" cậu hỏi.
-
-Thế là ngay trưa Chủ nhật ấy có quyết định: tất cả cổng vườn ở Thành phố Những Cây Cầu lùi ra ngoài ngõ một bước. Các ngõ hẹp đi một chút. Bà Brennisk đo lại và bảo rằng hai cái giỏ vẫn tránh nhau được, nếu cả hai cùng lịch sự.
-
-## Cánh cửa chuồng thỏ
-
-Ông Edmund phải đi dọn chuồng thỏ. Vì vừa thoát nạn nên ông dọn gần như vui vẻ, và hai anh em đi theo ông.
-
-Đàn thỏ sống sau cửa hiệu, sát hàng rào của hiệu giặt. Trên cửa chuồng có mấy chữ số viết phấn, số nọ dưới số kia.
-
-$$1,\ \ 1,\ \ 2,\ \ 3,\ \ 5,\ \ 8,\ \ 13,\ \ 21,\ \ 34,\ \ 55$$
-
-"Ai viết mấy con số của bọn cháu ở đây thế ạ?" Oliver hỏi.
-
-"Có phải số của các cháu đâu," ông Edmund nói. "Thỏ đấy. Mỗi tháng tôi đếm số đôi một lần, đúng cái ngày tôi được đôi đầu tiên. Hồi ấy là một đôi thỏ con, đựng trong hộp mũ." Ông tì tay lên cán chổi. "Tôi chẳng hiểu chúng ở đâu ra mà lắm thế. Chắc hàng rào có lỗ. Ban đêm, lúc không ai nhìn, thỏ nhà người ta chui vào."
-
-Alice nhìn cánh cửa rất lâu. Rồi cô nhìn đàn thỏ. "Chúng mấy tháng thì đẻ hả bác?"
-
-"Hai tháng. Từ đó mỗi tháng một đôi con. Nhưng đấy chỉ là thỏ của *tôi* thôi."
-
-"Vậy đôi nào tháng trước có thì tháng này vẫn còn," Alice nói. "Rồi thêm những đôi mới, mỗi đôi đủ tuổi thì đẻ một đôi. Mà đủ tuổi là những đôi đã có từ *hai* tháng trước. Lại là tháng trước cộng với tháng trước nữa. Cùng một quy tắc! Chỉ khác là ở cuối không phải viên dài. Ở cuối là thỏ mẹ."
-
-![Hình 3. Đàn thỏ trong sáu tháng đầu. Đôi sẫm màu đã lớn, đôi nhạt màu còn nhỏ. Tháng nào những đôi của tháng trước cũng còn nguyên, và mỗi đôi lớn có thêm một đôi nhỏ.](figs/1-rabbits.svg)
-
-"Bọn thỏ thì chúng cũng muốn cháu nghĩ thế," ông Edmund nói.
-
-"Bao giờ bác lại đếm ạ?"
-
-"Thứ Sáu này."
-
-"Thế thì sẽ có tám mươi chín đôi," Oliver nói. "Hơn bây giờ ba mươi tư đôi. Bác định cho chúng ở đâu?"
-
-Lần đầu tiên từ hôm thứ Bảy, ông Edmund lại cười. "Vớ vẩn," ông nói. "Tôi vá hàng rào rồi."
-
-"Một quy tắc ngoái lại phía sau thì gọi là hệ thức truy hồi," giáo sư Abel nói. Ông chìa một củ cà rốt qua hàng rào, và rất nhiều cái mũi kéo đến. "Nó cho ta biết đi tiếp thế nào. Nó không cho biết bắt đầu từ đâu. Muốn bắt đầu thì phải có hai số đầu tiên. Nhưng có rồi thì không ai cản được cháu nữa."
-
-Alice mượn viên phấn. Cô viết mấy dòng dưới những con số, vừa viết vừa đếm trên ngón tay.
-
-::: verse
-| Đá.
-| Đây.
-| Viên hai.
-| Muốn thêm nữa,
-| cộng hai số vừa qua.
-| Riêng lũ thỏ thì chẳng ai bảo cho.
-
-*Bài này viết trên cửa chuồng thỏ. Các dòng có một, một, hai, ba, năm và tám tiếng. Ông Edmund bảo câu cuối không đúng, vì chính ông đã nói cho chúng biết rồi.*
-:::
+Sáng hôm sau có lá thư thứ hai. Tòa Thị chính cảm ơn về con số 89, và giờ hỏi đến những lối đi dài một trăm mét. Oliver nhìn lại quy tắc. Cứ theo đó mà đi thì cũng đến nơi, nhưng phải trèo qua từng số một ở giữa. Tòa tháp thì có công thức, muốn đến số nào là nhảy thẳng tới số ấy. Các lối đi có công thức nào không, hay lúc nào cũng phải trèo?
 
 ## Bí mật toán học
 
-Gọi $t_n$ là số kiểu lát một lối đi dài $n$ bước bằng những viên dài một và dài hai. Chỉ nhìn viên cuối. Nếu nó ngắn thì trước nó là một lối đi dài $n-1$ bước. Nếu nó dài thì trước nó là một lối đi dài $n-2$ bước. Mỗi kiểu nằm trong đúng một trong hai nhóm ấy, nên
+> **Hệ thức truy hồi** là quy tắc tính mỗi số $a_n$ của một dãy từ một hay nhiều số đứng trước. **Giá trị ban đầu** là những số đầu tiên, những số mà quy tắc không tính được. Quy tắc cùng với đủ các giá trị ban đầu quyết định cả dãy.
+>
+> **Để tìm một hệ thức truy hồi:** bỏ mảnh cuối đi, chia mọi trường hợp thành nhóm theo mảnh ấy, rồi đếm phần còn lại. Nếu mỗi trường hợp nằm trong đúng một nhóm thì cộng các nhóm.
+>
+> $$\begin{gathered}p_n=p_{n-1}+p_{n-2}\\T_n=2T_{n-1}+1=2^n-1\\L_n=L_{n-1}+n\end{gathered}$$
 
-$$t_n = t_{n-1} + t_{n-2} \quad (n \ge 2), \qquad t_0 = 1, \quad t_1 = 1.$$
+Hãy đọc $p_{n-1}$ là "số lối đi khi ngắn đi một mét". Chữ nhỏ bên dưới cho biết đang nói đến số thứ mấy trong dãy. Đó không phải là phép nhân.
 
-Với $n = 0$ có một kiểu, là kiểu không có viên nào. Một quy tắc như vậy gọi là **hệ thức truy hồi**, còn $t_0$ và $t_1$ là các **giá trị ban đầu**. Chỉ có quy tắc thì chưa đủ. Nếu bắt đầu bằng 1 và 3 thì cũng quy tắc ấy cho ra 1, 3, 4, 7, 11, 18. Nhưng khi đã biết quy tắc và hai số đầu thì mọi số sau đều được định sẵn, số nọ tiếp số kia.
+## Sổ tay của Alice
 
-Đây là các **số Fibonacci** $F_n$. Người ta đếm chúng từ $F_1 = F_2 = 1$, nên $t_n = F_{n+1}$, còn đàn thỏ ở tháng thứ $n$ có $F_n$ đôi. Lối đi mười bước và đàn thỏ tháng thứ mười một cho cùng một con số, vì chúng có cùng quy tắc và cùng chỗ bắt đầu. Ngoài ra chúng chẳng cần giống nhau ở điểm nào.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Nói rõ mình đếm gì | Ngắn rồi dài khác với dài rồi ngắn | Trước khi đếm bất cứ thứ gì |
+| Hệ thức truy hồi | Viên cuối, và một lối đi ngắn hơn | Tính một số từ những số nhỏ hơn |
+| Giá trị ban đầu | Hai chiều dài đầu tiên, vẽ bằng tay | Thiếu chúng thì quy tắc không bắt đầu được |
+| Dãy đẹp chưa phải lý do | Số 10 viết mực phải chữa thành 89 | Để dè chừng sau 1, 2, 3 |
+| Không ai làm nhanh hơn | Đĩa to nhất cần một cọc trống | Chứng tỏ một cách là ngắn nhất |
 
-::: {.play #last-stone}
-![](figs/play-still.svg)
+## Thử nghĩ xem
 
-**Lát cho hết.** Hãy chọn độ dài và đoán xem có bao nhiêu kiểu. Rồi lát từng kiểu bằng viên ngắn và viên dài. Bảng chỉ nhận mỗi kiểu một lần, và xếp nó sang trái hay sang phải theo viên cuối. Khi nghĩ rằng đã đủ, hãy che các viên cuối đi. *Trên giấy: lấy que diêm nguyên và que diêm bẻ đôi mà lát cho năm bước, rồi tìm số kiểu của sáu bước mà không lát gì cả.*
+1. Ông thợ có thêm đống đá thứ ba, mỗi viên dài ba mét. Quy tắc thay đổi thế nào, và giờ cần mấy giá trị ban đầu?
+2. Có người khách không muốn hai viên dài nằm cạnh nhau. Khi ấy còn nói được "nếu viên cuối dài thì trước viên ấy là lối nào dài $n-2$ mét cũng được" không? Hãy tìm quy tắc đúng.
+3. Khi chứng tỏ không có cách nào ngắn hơn $2T_{n-1}+1$, vì sao phải xét cả lần chuyển đầu lẫn lần chuyển cuối của đĩa to nhất, mà không chỉ một trong hai?
+
+::: {.answers}
+**Lời giải.** 1. Viên cuối dài một, hai hoặc ba mét, nên $p_n=p_{n-1}+p_{n-2}+p_{n-3}$. Quy tắc nhìn lại ba số nên cần ba giá trị ban đầu: 1, 2 và 4. Với bốn mét, ta được $4+2+1=7$ lối. 2. Không, vì lối ấy có thể kết thúc bằng một viên dài. Ngay trước viên dài phải là một viên ngắn, còn trước ba mét ấy thì lối đi hợp lệ nào cũng được. Vậy số lối của $n$ mét bằng số của $n-1$ cộng số của $n-3$. Với bốn mét là $3+1=4$: trong năm lối chỉ có dài, dài là bị cấm. 3. Có thể ai đó chuyển đĩa to nhất nhiều lần. Trước lần đầu, các đĩa nhỏ phải được dựng thành tháp trên một cọc, và sau lần cuối, chúng phải được dựng lại trên một cọc khác. Hai phần việc ấy không chồng lên nhau, nên được tính cả hai, dù ở giữa có xảy ra chuyện gì.
 :::
 
-## Câu đố
+## Ghi chú lịch sử
 
-1. Bác thợ bánh muốn một lối đi mười một bước, mà viên cuối trước cửa phải là viên dài để bác đặt giỏ bánh. Trong 144 kiểu, bác được chọn bao nhiêu kiểu?
-2. Oliver lên năm bậc thềm của cửa hiệu. Mỗi lần cậu bước một, hai hoặc ba bậc. Cậu có bao nhiêu cách lên?
-3. Trước nhà bà hoa tiêu có một ống nước chạy ngang qua vườn, đúng giữa bước thứ năm và bước thứ sáu trong mười một bước. Ngay trên ống phải có khe giữa hai viên. Còn lại bao nhiêu kiểu?
+**Âm tiết cuối câu.** Ở Ấn Độ xưa, người ta từng hỏi có bao nhiêu cách xếp âm tiết ngắn và âm tiết dài thành một câu thơ, nếu đọc một âm tiết dài lâu bằng đọc hai âm tiết ngắn. Học giả Hemchandra trả lời câu hỏi này trong một cuốn sách viết khoảng năm 1150. Câu thơ kết thúc bằng một âm tiết ngắn hoặc một âm tiết dài, nên số cách của mỗi độ dài bằng tổng của hai số đứng trước. Đó chính là lập luận về viên đá cuối cùng, sớm hơn chừng năm mươi năm so với cuốn sách có bầy thỏ nổi tiếng của Fibonacci. Trước đó, khoảng năm 1135, Gopala đã nghiên cứu những số này, còn các dãy theo cùng quy tắc thì ở Ấn Độ người ta đã biết từ thế kỷ 7.
 
-::: answers
-**1.** 55 kiểu. Che viên dài ấy đi thì trước nó là một lối đi chín bước, kiểu nào cũng được. **2.** 13 cách. Bước cuối là một, hai hoặc ba bậc, nên phải cộng ba số cuối: 1, 2, 4, 7, 13. **3.** 104 kiểu. Một bên là lối đi năm bước bất kỳ, bên kia là lối đi sáu bước bất kỳ, vậy là 8 · 13. Trong 40 kiểu còn lại có một viên dài nằm vắt ngang ống nước.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Hemchandra", MacTutor History of Mathematics.*
 
-## Chỗ câu chuyện nói chưa thật
+**Tòa tháp của ông Claus.** Trò chơi Tháp Hà Nội ra mắt năm 1883, đề tên tác giả là M. Claus. Muốn tìm người nghĩ ra trò này thì chẳng phải đi đâu xa. Đảo các chữ cái trong tên Claus, ta được Lucas, và Édouard Lucas là một nhà toán học người Pháp. Ông còn viết bộ sách bốn tập về các trò chơi toán học. Ai muốn thấy một hệ thức truy hồi làm việc thì cứ chơi thử: trong cách chuyển năm đĩa có hai lần nguyên cách chuyển bốn đĩa, với một lần chuyển ở giữa.
 
-Thỏ của ông Edmund không chết, lúc nào cũng đi thành đôi, và mỗi đôi mỗi tháng có thêm đúng một đôi con. Thỏ thật chưa nghe nói đến quy định này. Quyển sách tính toán cổ nơi đàn thỏ ấy ra đời cần một quy tắc dễ kể, và nó không phải sách về loài vật.
-
-Mà một kiểu lát, nếu đi từ đầu kia lại, thì trông thành kiểu khác. Alice đếm đó là hai kiểu. Với bà Lommisk thì thế là đúng, vì bao giờ bà cũng đi từ cổng vào. Còn ai thích đi giật lùi về nhà thì sẽ thấy trước mắt mình lối đi của người khác.
-
-## Trên bến tàu
-
-Tối Chủ nhật, ông Edmund bê một viên ngắn, đúng một viên, chui qua hàng rào sang hiệu giặt. Lối đi bên ấy sẽ dài 32 bước, từ ngõ vào đến cửa sau. Ông đặt viên đá ở chính giữa, phủ lên nó một cái bao tải, và không chịu nói nửa lời về chuyện ấy.
-
-Trên tờ khai của tòa thị chính vẫn còn một dòng trống. *Số kiểu lát cho lối đi của hiệu giặt, 32 bước:* rồi chẳng có gì.
-
-"Thì chỉ là cộng thôi mà," Oliver nói. "Cộng hai số một, ba mươi hai lần. Cháu làm xong trước bữa sáng."
-
-"SÀ LAN CỦA MỎ ĐÁ!" Fendrisk hô từ ngoài đê chắn sóng.
-
-Đó là đá mới cho cả tuần, viên ngắn và viên dài. Người lái sà lan lật tấm bạt lên, và trong chút nắng cuối ngày mọi người thấy rất rõ những viên dài. Một nửa màu xám.
-
-Nửa kia màu đỏ.
-
-![Hình 4. Sà lan của mỏ đá, tối Chủ nhật. Viên dài có hai màu.](figs/1-barge.svg)
-
-"Viên đỏ đang bán rẻ," ông Edmund nói. Ông nhìn Oliver, nhìn Alice, rồi nhìn cây bút chì mà Oliver đang từ từ cài lại lên vành tai. "Sao cơ? Có ảnh hưởng gì à?"
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Hai mươi âm tiết**
-
-Tháng Tư năm 2006, Gregory K. Pincus đăng một bài thơ nhỏ lên trang blog của mình. Bài thơ có sáu dòng với 1, 1, 2, 3, 5 và 8 âm tiết, cả thảy hai mươi, và ông gọi nó là một Fib. Trong một buổi gặp mặt của các nhà văn, ông nghe nói rằng mỗi ngày có thể khởi động bằng một bài haiku, và ông muốn thứ gì đòi hỏi chính xác hơn. Trong 393 lời bình ở dưới, nhiều lời cũng là một Fib. Ông không nhận mình là người nghĩ ra thể thơ này. Ông viết rằng những dãy như thế đã có trong thơ từ trước thời Fibonacci.
-
-*Nguồn: Gregory K. Pincus, "The Fib", GottaBook, 1 tháng Tư 2006.*
-:::
-
-::: card
-**Chưa ai biết · Số nguyên tố chưa ai nhìn thấy**
-
-Hãy chỉ ghi chữ số cuối của từng số Fibonacci. Sau 60 số thì dãy lặp lại từ đầu. Với số dư khi chia cho số $m$ nào cũng vậy, và năm 1960 D. D. Wall khảo sát độ dài các vòng lặp ấy. Với số nguyên tố $p$, vòng của $p^2$ thường dài hơn vòng của $p$. Có khi nào hai vòng dài bằng nhau không? Wall đã hỏi như thế, và năm 1992 Zhi-Hong Sun và Zhi-Wei Sun chỉ ra rằng những số nguyên tố như vậy có liên quan đến định lý lớn Fermat. Đến tháng Mười 2026 chưa ai biết số nào, mà cũng chưa ai chứng minh được là không có.
-
-*Nguồn: Eric W. Weisstein, "Wall-Sun-Sun Prime", MathWorld.*
-:::
-
-::: links
-**Truyện sau:** 6.2, *Đoán một lũy thừa*, khi hai người thư ký cộng suốt một buổi sáng mà không ra cùng một số.
-
-**Quay lại:** 5.6, *Đủ dùng trước giờ tàu chạy*, nơi lời hứa được nói ra lúc nửa đêm. Và 1.2, cho quy tắc cộng hai nhóm khi không có gì nằm trong cả hai.
-
-**Bưu thiếp từ ga F1** (Vương quốc Vì Sao): *"Alice thân mến, chúng tôi xếp quân đô-mi-nô thành một hàng dài. Chúng tôi đã chứng minh rằng quân nào đổ cũng xô đổ quân sau. Bây giờ mọi người đang chờ. Chưa ai đẩy quân đầu tiên. Edmund & Sons, chi nhánh Lý Do."*
-
-**Trong Math3 Handbook:** D1, mục 6.1, mệnh đề `prop:rec-square-domino`. Đàn thỏ ở F1, chương 7, với định nghĩa `def:fibonacci`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Édouard Lucas", MacTutor History of Mathematics.*
