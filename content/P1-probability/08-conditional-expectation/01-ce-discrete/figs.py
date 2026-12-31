@@ -19,7 +19,7 @@ TEXT = {
                        'The road of the tale in six steps, from one word of the gardener to the mean of all']),
     'vi': dict(soil=dict(sand='đất cát', clay='đất sét', loam='đất thịt'), well='cái giếng', all='cả 20 cây', mean='trung bình {}', baskets='số giỏ của một cây', sum='số cây',
                before='dòng đất thịt trong bảng lớn', after='chia cho tổng của dòng, 1/4', known='thấy 4 giỏ: đất nào?', three='1 trong 3', two='2 trong 3', none='0 trong 3',
-               right='quả nặng 1/2, 1/4, 1/4', wrong='ba quả nặng bằng nhau', road=[('Một lời mách', 'cây mọc trên đất nào'), ('Giữ một dòng', 'các dòng khác bỏ đi'), ('Đem chia', 'cho tổng của dòng'), ('Cân lại', 'mỗi loại đất một số'), ('Cân các số ấy', 'nhiều cây thì nặng hơn'), ('Trung bình chung', 'bốn giỏ')],
+               right='quả nặng 1/2, 1/4, 1/4', wrong='ba quả nặng bằng nhau', road=[('Một lời mách', 'cây mọc trên đất nào'), ('Giữ một dòng', 'các dòng khác bỏ đi'), ('Đem chia', 'cho tổng của dòng'), ('Tìm điểm thăng bằng', 'mỗi loại đất một số'), ('Gộp theo trọng số', 'nhiều cây thì nặng hơn'), ('Trung bình chung', 'bốn giỏ')],
                titles=['Vườn táo có mười cây trên đất cát, năm cây trên đất sét và năm cây trên đất thịt. Mỗi tán cây ghi số giỏ. Cây bên giếng trên đất cát ghi số 4',
                        'Mỗi cây là một chấm đặt trên số giỏ của nó, mỗi loại đất một dòng. Các dòng thăng bằng ở 2, 5 và 7, cả hai mươi cây thăng bằng ở 4',
                        'Bảng ba dòng cho ba loại đất và chín cột cho số giỏ. Mỗi ô đếm số cây, tổng các dòng là 10, 5 và 5',

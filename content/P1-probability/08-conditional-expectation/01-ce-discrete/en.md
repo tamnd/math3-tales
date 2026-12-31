@@ -37,7 +37,7 @@ and the upright line is read "if we know that". For sand the number is $2$ and f
 
 ## A row becomes a chance
 
-The same thing can be read from the table of Chapter 7, which has a cell for each pair. Here the rows are the soils and the columns the baskets, and a cell counts the trees that have both.
+The same thing can be read from a table with a cell for each pair, as in Chapter 7. The rows are the soils and the columns the baskets. A cell counts the trees that have both, and this count divided by $20$ is the chance of the cell.
 
 ![Figure 3. The whole orchard in one table. The empty cells are pairs that no tree has.](figs/03-en.svg)
 
@@ -47,7 +47,7 @@ Whoever hears "loam" keeps one row and throws the rest away. The five trees of t
 
 These new chances are the **conditional distribution** of $Y$, and with them the mean is worked out as always, value times chance: $5\cdot\tfrac15+6\cdot\tfrac15+7\cdot\tfrac15+8\cdot\tfrac15+9\cdot\tfrac15=7$. For the sand it is $1\cdot\tfrac2{10}+2\cdot\tfrac7{10}+4\cdot\tfrac1{10}=2$.
 
-One has to divide by the sum of the row, and here is a trap with two doors. Oliver divided the cell of the loam at five baskets by $20$ and got $1/20$. That is the chance to draw a loam tree with five baskets, before anybody has said a word. The other door is the column. Suppose a note says only "four baskets". Then the possible trees are the three in the column of the four: one stands on sand, two on clay. The chance of sand is now $1/3$. But if the word was "sand", the chance of four baskets is $1/10$. The tree beside the well is counted both times, once among three trees and once among ten.
+Two mistakes are easy here, the wrong divisor and the wrong direction. Oliver took the $1$ in the cell of the loam at five baskets, divided it by $20$ and got $1/20$. That is the chance to draw a loam tree with five baskets, before anybody has said a word. The other mistake is to read the column instead of the row. Suppose a note says only "four baskets". Then the possible trees are the three in the column of the four: one stands on sand, two on clay. The chance of sand is now $1/3$. But if the word was "sand", the chance of four baskets is $1/10$. The tree beside the well is counted both times, once among three trees and once among ten.
 
 | What has been said | Trees still possible | What is asked | Chance |
 |---|---:|---|---:|
@@ -58,15 +58,15 @@ One has to divide by the sum of the row, and here is a trap with two doors. Oliv
 
 ![Figure 5. Somebody has seen four baskets and asks for the soil. Now the column is everything that is left.](figs/05-en.svg)
 
-There are rows that cannot be divided. The gardener has a corner with peat, and no tree stands on it. Its row has the sum $0$, and a guess for "a tree on the peat" does not exist. Nobody can draw such a tag, so nobody will miss it.
+There are rows that cannot be divided. The gardener has a corner with peat, and no tree stands on it. Its row has the sum $0$, and a guess for "a tree on the peat" does not exist. Nobody can draw such a tag.
 
 It can also happen that a word helps nothing. If the gardener says in which pocket the tag lies, the left or the right one, then all twenty trees are as likely as before, and so is each number of baskets. The best guess stays at $4$. In Chapter 2 we called two such things **independent**.
 
 ## From three means back to one
 
-Oliver now had three means and wanted to save work next year. Instead of adding up twenty trees he would take the mean of the three means, $(2+5+7)/3$. He got about $4.67$. The book says $4$. Where do the extra apples come from?
+Oliver now had three means and wanted to save work next year. Instead of adding up twenty trees he would take the mean of the three means, $(2+5+7)/3$. He got about $4.67$. The book says $4$. Where does the rest come from?
 
-They come from giving the five trees of the loam as much to say as the ten trees of the sand. Half of the tags in the hat lead to the sand. So the $2$ must weigh one half, and the other two numbers one quarter each:
+It comes from giving the five trees of the loam as much to say as the ten trees of the sand. Half of the tags in the hat lead to the sand. So the $2$ must weigh one half, and the other two numbers one quarter each:
 
 $$\tfrac12\cdot2+\tfrac14\cdot5+\tfrac14\cdot7=1+1.25+1.75=4$$
 
@@ -74,7 +74,7 @@ $$\tfrac12\cdot2+\tfrac14\cdot5+\tfrac14\cdot7=1+1.25+1.75=4$$
 
 This is always right, and one can see why without a new idea. The mean of a soil times the number of its trees gives back the baskets of that soil: $10\cdot2$, $5\cdot5$ and $5\cdot7$ are $20$, $25$ and $35$. Added up they are all $80$ baskets, and divided by $20$ they are the mean of all.
 
-Rules of this kind are in the newspaper every week. Suppose the gardener plants ten more trees on the sand, and each of them gives two baskets. The mean of all falls from $4$ to $100/30$, about $3.33$. Is the orchard getting worse? No tree gives less, and sand, clay and loam still have the means $2$, $5$ and $7$. Only the weights are different. It is the same with the mean wage of a country when many young people begin to work. It can fall in a year in which nobody earns less than before. So with a mean one should ask for two things, the mean in each group and the size of the groups.
+News of this kind is in the paper every week. Suppose the gardener plants ten more trees on the sand, and each of them gives two baskets. The mean of all falls from $4$ to $100/30$, about $3.33$. Is the orchard getting worse? No tree gives less, and sand, clay and loam still have the means $2$, $5$ and $7$. Only the weights are different. It is the same with the mean wage of a country when many young people begin to work. It can fall in a year in which nobody earns less than before. So with a mean one should ask for two things, the mean in each group and the size of the groups.
 
 ## The road so far
 
@@ -85,8 +85,8 @@ Rules of this kind are in the newspaper every week. Suppose the gardener plants 
 
 | The hat was full of twenty trees,
 | And four was fair for all of these.
-| He heard one word, and what it cost
-| Was fifteen trees that Oliver lost.
+| One whispered word, and out they went,
+| The fifteen that it had not meant.
 |
 | The five that stayed stood in a line,
 | From five the smallest up to nine.
@@ -96,10 +96,10 @@ Rules of this kind are in the newspaper every week. Suppose the gardener plants 
 | But if you mix the means again,
 | Remember that the sand has ten.
 | A little soil with trees so few
-| May not weigh more than it is due.
+| May weigh no more than is its due.
 :::
 
-The weaver wrote "seven" in her order book. Then she took a cluster of apple blossom from the grass and put it on her little scale. It weighed $3.2$ grams, and the tea house wanted to know how much of that was dew. The gardener opened another book, in which he had weighed four hundred clusters, wet and dry. Not one of them had weighed $3.2$ grams. So the row was empty. Was there no best guess?
+The weaver wrote "seven" in her order book. Then she took a cluster of apple blossom from the grass and put it on her little scale. It weighed exactly $3.2$ grams, and the tea house wanted to know how much of that was dew. The gardener opened another book, in which he had weighed four hundred clusters, wet and dry. Not one of them had weighed exactly $3.2$ grams. So the row was empty. Was there no best guess?
 
 ## The mathematical secret
 
@@ -114,7 +114,7 @@ The weaver wrote "seven" in her order book. Then she took a cluster of apple blo
 > $$E[Y]=\sum_x E[Y\mid X=x]\,p_X(x)$$
 > The sum goes over all $x$ with $p_X(x)>0$.
 
-In the orchard $p(\text{loam},5)=1/20$ and $p_X(\text{loam})=1/4$, so $p(5\mid\text{loam})=1/5$. The letter $g$ is a rule: one gives it a soil, and it gives back a number of baskets. The soil itself is a word, so $X$ need not be a number here. Only $Y$ must be one, because a mean is taken of it. The condition $E|Y|<\infty$ says that the mean of the sizes is finite. With twenty trees that holds by itself, and in long lists one has to look.
+In the orchard $p(\text{loam},5)=1/20$ and $p_X(\text{loam})=1/4$, so $p(5\mid\text{loam})=1/5$. The letter $g$ is a rule: one gives it a soil, and it gives back a number of baskets. The soil itself is a word, so $X$ need not be a number here. Only $Y$ must be one, because a mean is taken of it. The condition $E|Y|<\infty$ says that the mean of the sizes is finite. With twenty trees that holds by itself. In an endless list the sum can grow without end, and then there is no mean.
 
 ## Alice's notebook
 
@@ -139,6 +139,6 @@ In the orchard $p(\text{loam},5)=1/20$ and $p_X(\text{loam})=1/4$, so $p(5\mid\t
 
 ## History notes
 
-**A field with a long memory.** In autumn 1843 John Lawes and Joseph Gilbert began an experiment with winter wheat on the field Broadbalk at Rothamsted in England. The field is divided into strips. Each strip gets its own mixture of manure or mineral fertilizer, and one strip has had none since 1843. The first crop was harvested in summer 1844, and wheat still grows there every year. The question of the experiment is the question of this tale: how much wheat may one expect if one knows how the strip was fed? One mean for the whole field would be the answer to a question that no farmer asks.
+**A field with a long memory.** In autumn 1843 John Lawes and Joseph Gilbert began an experiment with winter wheat on the field Broadbalk at Rothamsted in England. The field is divided into strips. Each strip gets its own mixture of manure or mineral fertilizer, and one strip has had none since 1843. The first crop was harvested in summer 1844, and wheat still grows there every year. The question of the experiment is the question of this tale: how much wheat may a farmer expect if he knows how the strip was fed? One mean for the whole field would not tell him that.
 
 *Source: Rothamsted Research, e-RA, "Broadbalk", experiment R/BK/1.*
