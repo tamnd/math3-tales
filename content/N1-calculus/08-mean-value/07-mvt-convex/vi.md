@@ -1,228 +1,167 @@
 ---
 title: Sợi dây võng xuống
+form: 2
+quote: "Tôi căng thẳng được chứ. Chỉ là treo một mình trên ấy thì buồn."
+by: "Một sợi dây phơi, khi bị nhắc về dáng đứng"
 ---
 
-::: sofar
-**Chuyện đã qua.** Bà thẩm phán đã đóng dấu một tờ giấy: một chuyến chở bột mì, hôm nay. Đi lúc bốn giờ chiều, và cổng đóng lúc 17.27, cùng với mặt trời. Cụ Jothsev đi trước với con ngựa cái và xe cào tuyết, Oliver đi sau với con ngựa. Xuống cối xay là chín ki-lô-mét, lên lại cũng chín ki-lô-mét. Thị trấn còn bột đến trưa mai.
+Cái quần đang sạch cho đến lúc Oliver đem phơi. Cậu còn tính trước hẳn hoi. Kẹp cạp quần lên dây thì ống quần dài xuống một mét mười. Ngoài sân, cái móc bên trái cao một mét, cái móc bên phải cao một mét bảy mươi lăm, hai móc cách nhau ba mét. Vậy sợi dây lên đều đều bảy mươi lăm xentimét, và ở chỗ cách móc trái hai mét thì dây cao $1{,}5$ mét. Dưới ống quần còn hở bốn mươi xentimét. Tính xong, cậu buông tay. Mười xentimét cuối của cả hai ống quần nằm gọn trong bùn.
+
+Hai đầu dây cậu đều biết chính xác, thế thì sai ở đâu?
+
+![Hình 1. Ngoài sân. Đường đứt nét là phép tính của Oliver. Sợi dây thật nằm thấp hơn, và cái quần đã chạm đất.](figs/01-vi.svg)
+
+## Kéo căng nữa lên
+
+Oliver đổ cho cái nút buộc. Theo cậu, dây kéo đủ căng thì phải thẳng, và cậu kéo đến khi cái móc bên trái kêu cọt kẹt. Dây lên được chừng một gang tay, nhưng vẫn võng. Rồi nút buộc tuột, đâu lại vào đấy. Alice lấy một thanh gậy dài gác từ móc này sang móc kia, rồi đo độ cao của cả hai.
+
+| Cách móc trái (m) | 0 | 1 | 2 | 3 |
+|---|---:|---:|---:|---:|
+| Độ cao của thanh gậy (m) | 1 | 1,25 | 1,5 | 1,75 |
+| Độ cao của sợi dây (m) | 1 | 0,75 | 1 | 1,75 |
+
+Các độ cao này khớp với công thức $f(x)=\frac14x^2-\frac12x+1$, và ta sẽ dùng công thức ấy. (Dây thật theo một công thức khác, và cái quần ướt còn kéo dây xuống thêm một chút. Khi ấy các con số sẽ khác, nhưng các ý trong truyện này vẫn đúng.) Oliver đã tính độ cao của thanh gậy. Thanh gậy là dây cung nối hai đầu, còn sợi dây phơi thì nằm phía dưới.
+
+Tính độ cao của thanh gậy ở mét thứ hai bằng cách nào? Chỗ ấy cách móc phải một mét, cách móc trái hai mét. Vậy cái móc bên phải được tính nặng gấp đôi cái móc bên trái: hai phần ba so với một phần ba. Những phần như thế gọi là **trọng số**. Chúng cho ta vị trí, $\frac13\cdot0+\frac23\cdot3=2$, và cho ta độ cao của thanh gậy ở đó, $\frac13\cdot1+\frac23\cdot1{,}75=1{,}5$. Đây là **trung bình có trọng số**. Còn sợi dây ở đó chỉ cao $1$ mét.
+
+Chuyện này không riêng gì hai cái móc. Alice kẹp hai cái kẹp quần áo lên dây, ở hai chỗ tùy ý, rồi giơ một thanh gậy ngắn hơn từ kẹp này sang kẹp kia. Đoạn dây ở giữa lại nằm dưới gậy. Một hàm số mà đồ thị luôn nằm dưới hoặc chạm mọi dây cung thì gọi là **hàm lồi**. Viết bằng ký hiệu: với hai chỗ $x$, $y$ bất kỳ và trọng số $t$ bất kỳ từ $0$ đến $1$,
+
+$$f\big(tx+(1-t)y\big)\le t\,f(x)+(1-t)\,f(y).$$
+
+Chỗ $x$ có trọng số $t$, chỗ $y$ có phần còn lại là $1-t$. Vế trái là độ cao của sợi dây, vế phải là độ cao của thanh gậy ở ngay phía trên. Với $x=0$, $y=3$ và $t=\frac13$ thì công thức nói rằng $1\le1{,}5$, đúng như ta vừa thấy. Nếu đồ thị luôn nằm trên hoặc chạm mọi dây cung thì hàm số gọi là **hàm lõm**, chẳng hạn hình một nhịp cầu cong lên. Đường thẳng thì vừa lồi vừa lõm. Có sách ở trường gọi ngược lại, nên bạn đừng nhớ bằng chữ mà hãy nhớ bằng Hình 2: trong cuốn sách này, đường cong lồi nằm dưới dây cung.
+
+![Hình 2. Sợi dây và dây cung của nó. Ở mét thứ hai, móc trái có trọng số một phần ba, móc phải hai phần ba. Tại đó dây cung cao 1,5 còn sợi dây cao 1.](figs/02-vi.svg)
+
+::: {.verse}
+**Dây phơi**
+
+| Buộc dây hai móc hai đầu,
+| Kéo cho hết sức, dây đâu thẳng liền.
+| Gác cây gậy thẳng kề bên,
+| Đoạn dây ở giữa nằm trên bao giờ?
+| Cứ tin dây thẳng, ai ngờ
+| Ống quần nằm đó trơ trơ giữa bùn.
 :::
 
-"Xuống thì mười lăm," bà thẩm phán nói bên cửa sổ. "Luật là thế. Còn lên dốc, đằng trước có tuyết, đằng sau có bao bột, thì con ngựa cái của tôi đi mười. Không hơn, không kém. Và không ai được vượt."
+## Độ dốc chỉ có thể lớn lên
 
-"Mười với mười lăm," Oliver nói. "Trung bình là mười hai rưỡi." Cậu lấy phấn viết lên cửa chuồng ngựa, và viết rất nhanh. "Cả đi lẫn về là mười tám ki-lô-mét. Với mười hai rưỡi thì mất tám mươi sáu phút hai mươi tư giây. Vậy chúng cháu về đến đây lúc..."
+"Lồi" không có nghĩa là "đi lên". Từ bên trái sang, sợi dây đi xuống trước đã. Thế thì các đường cong võng xuống giống nhau ở điểm gì? Một con kiến bò trên dây từ trái sang phải, và Alice ghi hệ số góc của dây cung trên từng mét.
 
-Cậu gạch một đường ở dưới.
+| Đoạn | 0 đến 1 | 1 đến 2 | 2 đến 3 | 0 đến 3 |
+|---|---:|---:|---:|---:|
+| Hệ số góc của dây cung | $-0{,}25$ | $0{,}25$ | $0{,}75$ | $0{,}25$ |
 
-"17 giờ 26 phút 24 giây! Còn thừa hẳn ba mươi sáu giây!"
+Từ đoạn này sang đoạn sau, hệ số góc lớn dần, và không thể khác được. Thanh gậy có hệ số góc $0{,}25$. Ở mét thứ hai con kiến đang ở dưới gậy, vậy từ đầu đến đó kiến lên ít hơn gậy. Nó chỉ cao bằng lúc ở móc trái, tức là hệ số góc bằng $0$. Nhưng đến móc phải thì kiến và gậy phải gặp lại nhau. Vậy trong mét cuối kiến phải lên nhiều hơn gậy, với hệ số góc $0{,}75$. **Trên đường cong lồi, dây cung của đoạn sau ít nhất cũng dốc bằng dây cung của đoạn trước.** Dốc ở đây tính cả dấu, nên đi xuống là nhỏ hơn đi lên.
 
-"Có nhiều đâu," Alice nói.
+Lấy các đoạn ngắn dần lại thì dây cung trở thành tiếp tuyến, và đạo hàm cũng theo luật ấy: từ trái sang phải đạo hàm lớn lên, hoặc ít ra không giảm. Với sợi dây của chúng ta, $f'(x)=\frac12x-\frac12$, đi từ $-\frac12$ ở móc trái đến $1$ ở móc phải.
 
-"Đủ mà. Chỉ cần đủ thôi."
+Chiều ngược lại cũng đúng. Giả sử ta chỉ biết rằng $f'$ không giảm. Lấy một cái kẹp nằm giữa hai cái kẹp khác. Theo định lý giá trị trung bình, dây cung bên trái có hệ số góc $f'(c)$ tại một chỗ $c$ ở bên trái cái kẹp giữa, còn dây cung bên phải có hệ số góc $f'(d)$ tại một chỗ $d$ ở bên phải. Vì $c<d$ nên dây cung bên trái không dốc hơn dây cung bên phải. Bây giờ giả sử cái kẹp giữa nằm trên thanh gậy. Khi ấy đi đến kẹp phải leo dốc hơn thanh gậy, còn đi tiếp thì thoải hơn thanh gậy, tức là dây cung bên trái dốc hơn. Vậy cái kẹp giữa không nằm trên thanh gậy, và đường cong là lồi.
 
-Ông thợ bánh đứng bên cổng. Ông to lớn, lông mày trắng, và không rõ là trắng vì tuổi hay vì bột. Từ trưa đến giờ ông chưa nói câu nào. Bây giờ ông bỏ mũ ra chào con ngựa.
+Đạo hàm $f'$ có lớn dần hay không, câu ấy ta biết cách trả lời rồi. Đạo hàm tăng hoặc giữ nguyên khi và chỉ khi độ dốc của chính đạo hàm, tức $f''$, không chỗ nào dưới $0$. Thành ra **khi có đạo hàm cấp hai, lồi nghĩa là $f''\ge0$ ở khắp nơi, còn lõm nghĩa là $f''\le0$ ở khắp nơi.** Khi ấy chỉ cần một dòng tính, khỏi phải thử hết mọi cái kẹp.
 
-"Anh có chắc về số trung bình không?" Alice hỏi.
+| Hàm số | $f''$ | Đường cong |
+|---|---|---|
+| $x^2$ và $x^4$ | $2$ và $12x^2$, không bao giờ âm | lồi |
+| $\frac1x$ với $x>0$ | $\frac2{x^3}$, dương | lồi, tuy đi xuống |
+| $\sqrt x$ với $x>0$ | $-\frac1{4x\sqrt x}$, âm | lõm, tuy đi lên |
+| $x^3$ | $6x$, đổi dấu tại $0$ | bên trái lõm, bên phải lồi |
+| $\lvert x\rvert$ | không có tại $0$ | vẫn lồi |
 
-"Này nhé," Oliver nói. "Hôm *thứ Tư* số trung bình đủ tốt để phạt anh cơ mà."
+![Hình 3. Lồi, lõm, và lõm rồi lồi. Dây cung đứt nét nằm trên đường cong, nằm dưới, hoặc đổi bên.](figs/03-vi.svg)
 
-Cô không biết đáp thế nào. Thế nhưng có cái gì đó không ổn, cô thấy nó như người ta thấy một mẩu vụn bánh trong chăn. Đồng hồ điểm bốn giờ. Con ngựa cái đi, con ngựa đi theo, và sau khúc quanh đầu tiên càng xe hát một lần, ngắn và cao.
+Hàng cuối cho thấy vì sao định nghĩa lại nói về dây cung. Đồ thị của $\lvert x\rvert$ là hình chữ V, hai thanh gậy gặp nhau ở góc dưới cùng. Tại góc ấy không có độ dốc, nhưng đồ thị vẫn nằm dưới mọi dây cung. Lật ngược lại thành hình mái nhà thì là lõm.
 
-Bạn nghĩ sao? Xuống mười lăm, lên mười, và hai chiều dài bằng nhau. Đến 17.27 họ có về kịp không?
+## Cán chổi chống từ dưới
 
-## Bác thư ký bực mình
+Để cứu cái quần, Oliver lấy cán chổi đẩy sợi dây lên từ phía dưới. Tại chỗ chạm, cán chổi nằm dọc theo dây như một tiếp tuyến. Ở những chỗ khác, giữa hai bên có khoảng hở, và sợi dây ở phía trên. Đường cong lồi nằm phía trên mỗi tiếp tuyến của nó:
 
-"Phải cho họ nhìn thấy cổng chứ," bác thư ký nói. "Trời sắp tối rồi." Thế là bác dựng hai cây cột, mỗi bên sân một cây, và căng một sợi dây có treo đèn từ cột này sang cột kia. Cột bên trái cao sáu mét, cột bên phải cao bốn mét, vì bác không có cột nào khác. Ở chính giữa là ngọn đèn sáng nhất.
+$$f(x)\ge f(c)+f'(c)\,(x-c).$$
 
-Bác lùi lại một bước rồi nhăn mặt. "Nó võng," bác nói.
+Vì sao? Lấy $c=2$. Tại đó cả hai cùng cao $1$ và cùng dốc $\frac12$. Sang bên phải, độ dốc của đường cong ít nhất là $\frac12$. Vậy trong một mét đến móc phải, đường cong lên ít nhất nửa mét, còn tiếp tuyến lên đúng nửa mét: $1{,}75$ so với $1{,}5$. Giờ lùi sang bên trái. Ở đó độ dốc của đường cong nhiều nhất là $\frac12$. Vậy lùi một mét thì tiếp tuyến xuống nửa mét, còn đường cong không xuống nhiều hơn thế: $0{,}75$ so với $0{,}5$. Cả hai bên đường cong đều ở phía trên.
 
-Bác kéo dây căng hơn. Nó võng ít hơn, nhưng vẫn võng. Bác kéo đến khi hai cây cột kêu cót két. Rồi bác đi lấy một sợi chỉ và một cái thước, vì bác là người như thế. "Nếu dây thẳng thì ngọn đèn ở giữa phải treo ở năm mét," bác nói. "Nó lại treo ở bốn mét tám. Hai mươi xăng-ti-mét! Tôi phải ghi vào hồ sơ mới được."
+Điều này giúp được hai việc. Ai tính bằng tiếp tuyến thay cho một đường cong lồi thì biết mình sai về phía nào: kết quả không bao giờ quá lớn. Và chỗ nào tiếp tuyến nằm ngang thì cả đường cong ở phía trên tiếp tuyến ấy. **Vậy trên đường cong lồi, chỗ nằm ngang là chỗ thấp nhất của cả đường, chứ không riêng quanh đó.** Với sợi dây này, chỗ ấy là $x=1$. Không cần so với chỗ nào khác nữa.
 
-"Dây nào cũng võng," giáo sư nói. "Kéo khoẻ đến đâu cũng thế."
+![Hình 4. Sợi dây với ba tiếp tuyến của nó. Dây nằm phía trên cả ba.](figs/04-vi.svg)
 
-![Hình 1. Sân toà chiều thứ Sáu. Sợi dây đi từ cột cao sang cột thấp, và ở giữa nó võng xuống hai mươi xăng-ti-mét.](figs/1-yard.svg)
+## Hai cái bánh
 
-Gần năm giờ, mặt trời ngồi trên đỉnh đồi. Bác gác đêm đã rời chòi đi xuống, và bác bỏ cả ba cái mũ ra. Ông thợ bánh nín thở cho bác nghe.
+Làm lụng chán rồi thì có bánh. Có hai cái bánh vuông dày như nhau, một cái cạnh $20$ xentimét, một cái cạnh $40$ xentimét. Oliver đề nghị đổi cho công bằng: lấy hai cái đó, trả hai cái cạnh $30$ xentimét. Ba mươi là trung bình mà, cậu bảo, thì có khác gì đâu. Alice tính lại. Cái nhỏ và cái to cộng lại được $400+1600=2000$ xentimét vuông. Hai cái cỡ vừa được $900+900=1800$. Cô giữ bánh của mình.
 
-"Họ đang lên," bác gác đêm thì thầm. "Tôi nghe thấy tám cái móng."
+Đường cong $x^2$ là lồi, và lý do là ở đấy. Ở chính giữa $20$ và $40$, dây cung ở mức trung bình của các bình phương, là $1000$. Đường cong ở mức bình phương của trung bình, là $900$. Đường cong võng xuống dưới, như sợi dây phơi. Và số bánh không nhất thiết là hai. **Với hàm lồi, giá trị tại trung bình không vượt quá trung bình của các giá trị, dù lấy bao nhiêu chỗ.** Đó là **bất đẳng thức Jensen**. Với hàm lõm thì ngược lại.
 
-"Càng xe có hát không ạ?" Alice hỏi.
+Từ hai cái bánh sang ba cái thì làm thế nào? Lấy các cạnh $10$, $20$ và $60$, trung bình là $30$. Trước hết xét hai cái nhỏ: trung bình của chúng là $15$, và $15^2=225$ không vượt quá trung bình của $100$ và $400$, là $250$. Sau đó xét $15$ và $60$. Số $15$ thay mặt cho hai cái bánh nên có trọng số hai phần ba, số $60$ có trọng số một phần ba, và $\frac23\cdot15+\frac13\cdot60=30$. Vậy
 
-"Không. Suốt từ nãy đến giờ không hát."
+$$30^2=900\ \le\ \tfrac23\cdot225+\tfrac13\cdot3600=1350\ \le\ \tfrac23\cdot250+\tfrac13\cdot3600\approx1367.$$
 
-"Vậy là họ đi chậm hơn mười hai," Alice nói. "Họ đang đi mười. Suốt cả đường." Cô nhìn dòng phấn trên cửa chuồng ngựa. Ở đó ghi mười hai rưỡi, gạch chân hai lần. Nhưng họ có đi mười hai rưỡi đâu. Cả ngày hôm nay chẳng ai đi mười hai rưỡi cả, trừ đúng một thoáng. Họ đã xuống với vận tốc mười lăm, mỗi ki-lô-mét mất bốn phút, vậy là ba mươi sáu phút. Còn bây giờ họ lên với vận tốc mười. Mỗi ki-lô-mét mất sáu phút. Chín lần sáu.
+Số cuối cùng chính là trung bình của ba bình phương. Có cái bánh thứ tư thì lại thêm vào như cái thứ ba. Các trọng số cũng không cần bằng nhau, miễn là không số nào âm và cộng lại được $1$.
 
-Cô bấm đốt ngón tay, rồi cô bấm lại lần nữa, chậm hơn, vì cô không thích cái số vừa ra.
+![Hình 5. Đường cong của những cái bánh. Trung bình của hai diện tích là 1000. Diện tích ứng với cạnh trung bình chỉ là 900.](figs/05-vi.svg)
 
-"Năm mươi tư," cô nói. "Ba mươi sáu với năm mươi tư."
+## Con đường đã đi
 
-Bác thư ký nhìn cô. Ông thợ bánh nhìn cô. Cô không nói cái số ấy ra. Cô chỉ nhìn mặt trời, mà mặt trời thì chẳng còn mấy.
+![Hình 6. Từ cái quần ướt đến một quy tắc về trung bình.](figs/06-vi.svg)
 
-## 17.27
+Oliver giặt lại cái quần. Lần này cậu phơi cách móc phải nửa mét. Chỗ ấy dây cao $1{,}31$ mét, dưới ống quần còn hở hai mươi mốt xentimét. Mèo Euclid đi kiểm tra. Mèo ta nằm xuống bên dưới, đúng chỗ nước nhỏ giọt, rồi lườm Oliver.
 
-Năm giờ hai mươi, bác gác đêm nói: "Cây linh sam cong. Còn hơn một ki-lô-mét rưỡi." 17.25 bác nói: "Khúc quanh cuối. Tám trăm mét." Bây giờ đã nhìn thấy ngọn đèn, một chấm vàng trên sườn dốc tối. Nó đang chạy, nhưng từ đây nhìn thì như nó đứng yên.
+::: {.verse}
+**Hai cái bánh**
 
-"Nhanh lên!" Alice hét, mặc dù bác gác đêm giật nảy mình.
-
-Nhưng họ không nhanh hơn được. Đằng trước, con ngựa cái đang đẩy tuyết sang hai bên, và nó đi mười, không hơn, không kém, như xưa nay nó vẫn đi.
-
-17.27, cái tay quay trên cổng bắt đầu quay. Bà thẩm phán tự tay quay. Nghe là biết bà quay rất chậm. Hai cánh cổng tiến lại gần nhau, ở giữa còn một khe vừa một chiếc xe trượt, rồi vừa một con mèo, rồi không vừa gì nữa.
-
-"Tôi đã ký rồi," giọng nói phía trên bảo. Nghe nó nhỏ hơn mọi khi. "Tôi đã ký mà tôi không giữ thì còn ai giữ nữa?"
-
-17.30, con ngựa cái đứng trong sân, người bốc hơi. Đằng sau nó là con ngựa, và đằng sau con ngựa là Oliver, ngồi trên chín bao bột. Mặt cậu rạng rỡ, lông mày bám đầy tuyết. Rồi cậu nhìn thấy cái cổng.
-
-Không ai nói gì. Bác thư ký cầm tấm thẻ và giơ con dấu trên đó hồi lâu. *Xuống đến nơi 16.36. Lên đến nơi 17.30.*
-
-"Nhưng cháu tính rồi mà," Oliver nói.
-
-"Thế thì tôi vác bột trên lưng," ông thợ bánh nói, và đó là câu đầu tiên của ông. "Từng người một. Cửa nhỏ vẫn cho tôi qua."
-
-"Tờ giấy," bác thư ký khổ sở nói. Bác lật nó lại. Ở mặt sau có một dòng chữ nhỏ như hạt vừng: *Cái gì sau 17.27 còn ở bên ngoài thì thuộc về vụ án và bị niêm phong cùng chiếc xe.* Trước đó không ai lật tờ giấy cả.
-
-Bác nhỏ sáp lên. Bác đứng mà làm, và bác làm rất xấu.
-
-"Tôi còn nửa bao," ông thợ bánh nói. "Đủ làm bánh cho sáng mai. Chủ nhật thì hết." Ông đội mũ lên và vỗ vai Oliver, và cái vỗ vai ấy là khó chịu nhất.
-
-![Hình 2. Bên trên là điều Oliver tính: hai nửa bằng nhau. Bên dưới là điều đã xảy ra. Đường lên dài bằng đường xuống, nhưng nó mất nhiều thời gian hơn hẳn.](figs/2-bars.svg)
-
-## Trung bình của cái gì?
-
-Trời đã tối hẳn mà Oliver vẫn ngồi trên những bao bột niêm phong. Alice ngồi xuống bên cậu. Một lúc lâu cô không nói là từ năm giờ cô đã biết rồi. Rồi cô nói.
-
-"Nhưng số trung bình *đúng* mà," Oliver nói. "Mười với mười lăm là hai mươi lăm, chia đôi là mười hai rưỡi. Có gì mà sai được."
-
-"Cháu đi mười lăm trong bao lâu?" giáo sư hỏi. Ông mang súp ra.
-
-"Ba mươi sáu phút ạ."
-
-"Còn đi mười?"
-
-"Năm mươi tư ạ." Oliver đặt thìa xuống. "Ôi. Mười được nhiều thời gian hơn."
-
-"Anh lấy trung bình của các *vận tốc*," Alice nói. "Nhưng có ai ngồi chờ vận tốc đâu. Ông thợ bánh chờ từng phút."
-
-"Vậy là trung bình của các phút," Oliver nói. "Xuống dốc bốn phút một ki-lô-mét, lên dốc sáu phút một ki-lô-mét. Trung bình là năm. Mà mười tám ki-lô-mét, mỗi ki-lô-mét năm phút..." Cậu không nói hết. Bây giờ thì ai cũng biết rồi. "Còn anh thì lấy sáu mươi chia mười hai rưỡi. Là bốn phẩy tám. Hụt có hai phần mười phút! Tức là *mười hai giây*!"
-
-"Mỗi ki-lô-mét," Alice nói.
-
-Cậu ngẩng lên, vì cậu không muốn ai nhìn mặt mình. Trên ấy là sợi dây treo đèn. Bên trái nó buộc ở sáu mét, bên phải ở bốn mét. Ở chính giữa, chỗ mà đường thẳng sẽ ở năm mét, là ngọn đèn sáng nhất, và nó treo ở bốn mét tám.
-
-Mất một lúc. Rồi cậu đứng hẳn lên trên mấy bao bột.
-
-"Nó đấy," cậu nói. "Đúng *y như* nó. Dưới cột bên trái là đi mười, dưới cột bên phải là đi mười lăm. Và sợi dây treo cao bằng số phút đi hết một ki-lô-mét. Đằng kia sáu. Đằng này bốn. Anh đứng vào giữa, ở mười hai rưỡi, rồi ngẩng lên nhìn ngọn đèn và đọc được bốn phẩy tám." Cậu chỉ sợi chỉ của bác thư ký, nó vẫn còn căng phía trên sợi dây. "Nhưng đáng lẽ anh phải đọc ở *trên kia*. Bọn anh có đi ở giữa đâu. Bọn anh đi một nửa ở cột này và một nửa ở cột kia. Thế thì phải ở trên sợi chỉ!"
-
-![Hình 3. Đi dưới sợi dây là đi từ mười đến mười lăm. Sợi dây chỉ số phút cho một ki-lô-mét. Trung bình của hai cột nằm trên sợi chỉ, còn ngọn đèn treo thấp hơn.](figs/3-rope.svg)
-
-"Thế nếu sợi dây thẳng?" Alice hỏi.
-
-"Thì anh đã đúng."
-
-"Còn nếu nó cong lên như cái cầu?"
-
-"Thì bọn anh đã về sớm."
-
-Cô ngửa cổ đi dọc dưới sợi dây, từ cột này sang cột kia. Ở cột bên trái sợi dây dốc xuống rất mạnh. Rồi nó bớt dốc, rồi bớt nữa, và đến cột bên phải thì gần như nằm ngang. "Độ dốc chỉ đổi theo một chiều," cô nói. "Nó không bao giờ quay lại. Xuống một tầng thì chỉ có leo lên. Vì thế sợi dây *lúc nào* cũng ở bên dưới. Buộc sợi chỉ vào hai chỗ nào cũng vậy."
-
-"Thế xuống hai tầng?"
-
-"Ở đó nó nằm trên không. Suốt cả đường."
-
-"Mười hai giây," Oliver nói và lại ngồi xuống đống bột. "Anh bảo số trung bình là vận tốc của một ai đó. Nhưng anh không hỏi nó là trung bình *của cái gì*."
-
-::: {.play #lamp-rope}
-![](figs/play-still.svg)
-
-**Sợi chỉ và sợi dây.** Hãy kéo hai vận tốc và chọn xem bạn đi bao nhiêu đường với vận tốc thứ nhất. Sợi chỉ cho biết thật ra mất bao lâu. Ngọn đèn trên sợi dây cho biết Oliver sẽ tính ra bao nhiêu. Trước hết hãy để mỗi vận tốc một nửa đường. Nếu trung bình của hai vận tốc phải là mười hai rưỡi thì bạn có về đến cổng trong 87 phút được không? Với hai vận tốc nào thì Oliver tính đúng? Và với hai vận tốc nào thì cậu sai nhiều nhất? Trên giấy thì bạn vẽ đường cong $60/v$ từ năm đến ba mươi rồi đặt một cái thước cắt ngang qua nó.
+| Một nhỏ với một to,
+| Hay hai cái cỡ vừa?
+| Nhỏ to gộp cả lại
+| Nhiều bánh hơn. Đổi chưa?
+|
+| Lấy trung bình trước đã,
+| Bình phương sau là thua.
+| Đường cong nằm bên dưới,
+| Bánh ấy tôi không mua.
 :::
+
+Biết hai đầu chưa phải là biết sợi dây chạy thế nào ở giữa. Oliver nhớ bài học này theo kiểu của cậu: biết hai điểm thì chưa đủ, chứ biết ba điểm chắc chắn là biết cả đường cong. Trên cửa tòa án có một tờ giấy sắp cho cậu thấy là không phải. Trên giấy in một công thức, phía trên là hai chữ to: TRUY NÃ. Phải hỏi một công thức những gì thì mới vẽ được chân dung của nó?
 
 ## Bí mật toán học
 
-> **Hàm lồi.** Một hàm $f$ trên một khoảng là hàm **lồi** nếu đồ thị của nó nằm dưới mọi dây cung của nó hoặc chạm vào dây cung: $f\big(tx+(1-t)y\big)\le t\,f(x)+(1-t)\,f(y)$ với $0\le t\le1$. Nếu $f$ có đạo hàm cấp hai thì điều này đúng khi và chỉ khi $f''\ge0$ ở mọi chỗ.
+> **Hàm lồi.** Hàm số $f$ là lồi trên khoảng $I$ nếu $f\big(tx+(1-t)y\big)\le t\,f(x)+(1-t)\,f(y)$ với mọi $x$, $y$ thuộc $I$ và mọi $t$ thuộc $[0;1]$. Hàm số $f$ là lõm nếu $-f$ là lồi.
+>
+> **Ba dây cung.** Cho $f$ lồi, và gọi $s(x;y)$ là hệ số góc của dây cung từ $x$ đến $y$. Với $x<z<y$ ta có $s(x;z)\le s(x;y)\le s(z;y)$.
+>
+> **Dùng đạo hàm.** Cho $f$ khả vi trên khoảng mở $I$. Khi đó $f$ lồi khi và chỉ khi $f'$ tăng. Nếu $f$ khả vi hai lần thì $f$ lồi khi và chỉ khi $f''\ge0$ trên $I$.
+>
+> **Tiếp tuyến.** Nếu $f$ lồi và khả vi trên một khoảng mở thì $f(x)\ge f(c)+f'(c)(x-c)$ với mọi $x$ và $c$ trong khoảng ấy.
+>
+> **Bất đẳng thức Jensen.** Cho $f$ lồi trên $I$, các số $x_1,\dots,x_n$ thuộc $I$, và $t_1,\dots,t_n\ge0$ với $t_1+\dots+t_n=1$. Khi đó
+>
+> $$f(t_1x_1+\dots+t_nx_n)\le t_1f(x_1)+\dots+t_nf(x_n).$$
 
-Tên gọi nghe hơi ngược. Hàm "lồi" lại là hàm võng xuống như sợi dây. Người ta nhìn từ dưới lên, và từ dưới nhìn thì nó phình ra.
+Các số $t$ là những trọng số. Các số nhỏ ở dưới chỉ để đếm: $x_1$ là chỗ thứ nhất, $x_2$ là chỗ thứ hai, $x_n$ là chỗ cuối cùng. Khi mọi trọng số đều bằng $\frac1n$, ta được trung bình cộng quen thuộc. Chữ "tăng" ở đây cho phép $f'$ có lúc giữ nguyên.
 
-Vì sao độ dốc quyết định việc này? Lấy một chỗ $z$ giữa $x$ và $y$. Theo định lý giá trị trung bình, dây cung từ $x$ đến $z$ dốc bằng đường cong ở một chỗ nào đó bên trái $z$. Dây cung từ $z$ đến $y$ dốc bằng đường cong ở một chỗ nào đó bên phải $z$. Nếu độ dốc chỉ tăng thì dây cung thứ hai dốc ít nhất bằng dây cung thứ nhất. Vậy đi qua $z$ thì đường gãy lên ở $z$, tức là $z$ nằm dưới đường thẳng.
+## Sổ tay của Alice
 
-Sợi dây của bác thư ký là $f(v)=\dfrac{60}v$, với $f''(v)=\dfrac{120}{v^3}>0$. Có nhiều hơn hai cây cột thì cũng thế, và đó là
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Lồi: nằm dưới mỗi dây cung | Thanh gậy gác giữa hai cái kẹp | Biết đường cong ở phía nào của dây cung |
+| Độ dốc không giảm | Con kiến bò trên dây | Kiểm tra bằng $f''\ge0$ |
+| Nằm trên mỗi tiếp tuyến | Cán chổi chống từ dưới | Tính gần đúng và biết sai về phía nào |
+| Nằm ngang là thấp nhất | Chỗ võng nhất của sợi dây | Tìm ngay giá trị nhỏ nhất |
+| Bất đẳng thức Jensen | Hai cái bánh đổi hai cái bánh | Không nhầm hai loại trung bình |
 
-> **Bất đẳng thức Jensen.** Nếu $f$ lồi thì $f$ của trung bình không vượt quá trung bình của các $f$: $\;f\Big(\dfrac{x_1+\dots+x_n}n\Big)\le\dfrac{f(x_1)+\dots+f(x_n)}n$.
+## Thử nghĩ xem
 
-Với $f(x)=x^2$, nó nói rằng bình phương của trung bình không vượt quá trung bình của các bình phương. Với $f(x)=\frac1x$, nó nói rằng ai đi những đoạn đường bằng nhau với vận tốc khác nhau thì luôn chậm hơn trung bình của các vận tốc. Còn một cách nhìn nữa. Áp một thanh gỗ vào đường cong lồi ở chỗ nào thì đường cong cũng nằm phía trên thanh gỗ.
+1. Hàm số $x^4-x$ có lồi trên cả đường thẳng không?
+2. Hàm số $x^3-3x$ lồi ở đâu, lõm ở đâu?
+3. Chứng minh rằng $(a+b+c)^2\le3(a^2+b^2+c^2)$ với mọi số $a$, $b$, $c$.
+4. Oliver đi ba kilômét lên dốc với vận tốc $2$ kilômét một giờ, rồi đi về đúng đường ấy với vận tốc $6$. Cậu bảo trung bình là $4$ kilômét một giờ. Có đúng không?
 
-![Hình 4. Một đường cong võng xuống. Sợi chỉ nào căng giữa hai điểm của nó cũng nằm phía trên, và thanh gỗ nào áp vào nó cũng nằm phía dưới.](figs/4-between.svg)
-
-## Câu đố
-
-1. Muốn về sau đúng 86 phút 24 giây thì họ phải lên dốc nhanh bao nhiêu? Đường xuống đi với vận tốc mười lăm ki-lô-mét một giờ.
-2. Một người đạp xe sang làng bên với vận tốc 20 ki-lô-mét một giờ rồi đi bộ về với vận tốc 5. Vận tốc trung bình là bao nhiêu? Còn nếu bạn đi với vận tốc 20 thì lúc về phải nhanh bao nhiêu để vận tốc trung bình là 40?
-3. Ba tấm thảm vuông có tổng ba cạnh là 12 mét. Chúng che ít nhất bao nhiêu mét vuông sàn?
-4. Đường cong $x^3-3x$ võng xuống ở đâu, và cong lên như cái cầu ở đâu?
-
-::: answers
-**1.** Đường lên còn lại 50,4 phút. Vậy là $9:\frac{50{,}4}{60}$, khoảng 10,7 ki-lô-mét một giờ. **2.** Mỗi ki-lô-mét đi mất 3 phút, về mất 12 phút, vậy hai ki-lô-mét mất 15 phút, tức là 8 ki-lô-mét một giờ. Muốn trung bình là 40 thì cả hai chiều chỉ được mất đúng bằng thời gian mà chiều đi đã dùng hết. Vậy bạn phải về đến nơi ngay lập tức. **3.** Theo Jensen, $\big(\frac{a+b+c}3\big)^2\le\frac{a^2+b^2+c^2}3$. Vậy ít nhất là $3\cdot4^2=48$ mét vuông, và được đúng thế khi ba tấm bằng nhau. **4.** Đạo hàm cấp hai là $6x$. Vậy nó võng xuống khi $x\ge0$ và cong lên như cái cầu khi $x\le0$. Ở số không thì có chuyện gì, ngày mai bạn sẽ thấy.
+::: {.answers}
+**Lời giải.** 1. Có. Đạo hàm cấp hai là $12x^2$, không chỗ nào âm. 2. Đạo hàm cấp hai là $6x$. Vậy hàm số lõm khi $x\le0$ và lồi khi $x\ge0$. 3. Hàm số $x^2$ là lồi. Với ba trọng số đều bằng một phần ba, bất đẳng thức Jensen cho $\big(\frac{a+b+c}3\big)^2\le\frac{a^2+b^2+c^2}3$. Nhân hai vế với $9$. 4. Không. Lúc lên cậu mất một giờ rưỡi, lúc về nửa giờ. Sáu kilômét trong hai giờ là $3$ kilômét một giờ. Với vận tốc $x$, số giờ để đi một kilômét là $\frac1x$, mà $\frac1x$ là hàm lồi. Vì thế trung bình của số giờ là $\frac13$, nhiều hơn $\frac14$ giờ khi đi với vận tốc trung bình.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Một sợi dây treo tự do không có hình $\frac{60}v$. Nó có hình riêng của nó, và bên dưới có một tấm thẻ kể về hình ấy. Chắc bác thư ký phải treo rất nhiều đèn lên dây mới được hình này. Nhưng với câu chuyện thì chỉ cần cả hai đều võng là đủ. Với lại không ai chất chín bao bột lên xe mà không mất chút thời gian nào. Bác thợ xay đã để sẵn chúng trên một cái dốc gỗ, nhưng ngoài đời thì Oliver còn về muộn hơn nữa.
+**Đường cong không phải parabol.** Galileo cho rằng sợi dây xích treo hai đầu có hình parabol. Joachim Jungius chỉ ra rằng điều đó sai, và kết quả của ông được in năm 1669, khi ông đã mất. Đường cong đúng được tìm ra năm 1691, sau khi Jacob Bernoulli nêu bài toán làm lời thách đố. Leibniz, Huygens và Johann Bernoulli đều gửi lời giải. Huygens đã gọi đường này là "catenary", lấy từ một chữ Latinh nghĩa là dây xích. Hai đường cong này dễ lẫn với nhau, vì cả hai đều nằm dưới mọi dây cung.
 
-## Trên bến tàu
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Catenary", MacTutor, Famous Curves.*
 
-Cổng đã đóng, đèn đã tắt, còn sợi dây treo trong bóng tối và võng xuống. Lần này Oliver tự làm thơ. Đó là bài đầu tiên của cậu, và cậu đọc thật nhanh cho xong.
-
-::: verse
-| Tôi lấy mười, tôi lấy mười lăm,
-| tôi đứng vào ngay giữa, chăm chăm,
-| và nghĩ mình khôn ngoan biết mấy.
-| Cổng đã đóng rồi, mặt trời lặn.
-| Bột nằm ngoài sân, bánh thì vắng.
-| Tính cả đời chắc tôi chẳng thấy
-|
-| rằng đi chậm thì đi rất lâu.
-| Số thì đúng. *Của gì* mới đau.
-:::
-
-"Hay mà," Alice nói. "Ở giữa hơi bị hụt một tí."
-
-"Chỗ ấy là chỗ treo đèn," Oliver nói.
-
-Hai người im lặng một lúc. Bên dưới, con ngựa đang ăn, chậm rãi, hết miếng này đến miếng khác.
-
-"Chỉ khi vụ án khép lại thì cổng mới mở," Oliver nói. "Trưa mai bà ấy đóng sổ."
-
-"Em biết."
-
-"Anh biết bốn lần hát còn lại từ đâu ra." Cậu nói với cái trần nhà. "Anh biết từ đầu đến giờ."
-
-Alice ngồi bật dậy trên giường. Cô không hỏi. Cô là người cái gì cũng hỏi, nên việc ấy khó cho cô lắm.
-
-"Ngày mai," Oliver nói. "Em mang một tờ giấy thật to nhé."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Người ấy là ai? · Ông Jensen ở công ty điện thoại**
-
-Johan Ludwig Jensen sinh năm 1859 ở Nakskov, Đan Mạch. Ông chưa bao giờ giữ một chức nào ở trường đại học. Toán thì phần lớn ông tự học, còn để kiếm sống thì ông vào làm cho một công ty điện thoại ở Copenhagen. Ở đó ông giỏi đến nỗi năm 1890 ông thành trưởng phòng kỹ thuật, và ông làm đến tận năm 1924. Ông làm toán vào những lúc rảnh. Năm 1906 ông in một bài báo về hàm lồi. Trong đó có bất đẳng thức ngày nay mang tên ông, và rất nhiều bất đẳng thức cũ hoá ra chỉ là trường hợp riêng của nó.
+**Bất đẳng thức từ công ty điện thoại.** Johan Jensen chưa bao giờ giữ một chức vụ ở trường đại học. Ông làm ở công ty điện thoại Copenhagen đến năm 1924, từ năm 1890 là trưởng phòng kỹ thuật, và làm toán lúc rảnh. Năm 1906 ông công bố bất đẳng thức về hàm lồi mà ngày nay mang tên ông. Nhiều bất đẳng thức trước đó người ta chứng minh riêng lẻ, hóa ra đều là trường hợp đặc biệt của bất đẳng thức này. Bất đẳng thức về bình phương của trung bình, thứ Alice dùng để giữ bánh, thuộc loại đơn giản nhất trong số ấy.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Johan Ludwig William Valdemar Jensen", MacTutor.*
-:::
-
-::: card
-**Lời của chính họ · Sợi dây không ai kéo thẳng được**
-
-Năm 1638, Galileo cho ba người bạn nói chuyện về súng và dây. Một người nói về sợi dây căng ngang: "Sợi dây lúc nào cũng võng xuống và cong đi, không lực nào đủ sức kéo nó thẳng hoàn toàn." Người ấy nói đúng. Một người khác nói thêm rằng sợi dây như vậy có hình gần giống parabol, đường bay của hòn đá bị ném. Ở một ngày trước đó trong sách, nó còn đúng là parabol, không có chữ gần nào. Năm 1669, một cuốn sách của Joachim Jungius chỉ ra rằng không phải. Mãi đến năm 1691, Leibniz, Huygens và Johann Bernoulli mới tìm ra nó thật sự là đường gì. Huygens lấy chữ Latinh có nghĩa là dây xích để đặt tên cho nó. Trong tiếng Việt, nó là đường dây xích.
-
-*Nguồn: Galileo Galilei, Dialogues Concerning Two New Sciences, bản dịch của H. Crew và A. de Salvio, ngày thứ tư; MacTutor, "Catenary".*
-:::
-
-::: links
-**Truyện sau:** 8.8, *Chân dung một đường cong*. Một tờ giấy to, vài câu hỏi, và một người chịu trả lời.
-
-**Quay lại:** 8.3, *Khoản phạt không có nhân chứng*. Ở đó vận tốc trung bình là vận tốc của một ai đó. Ở đây thì lấy nhầm số trung bình.
-
-**Bưu thiếp từ ga S9** (Tỉ số và tỉ lệ): *"Oliver thân mến, chúng tôi bán xi-rô pha một phần với bốn phần nước, và loại một phần với chín phần nước. Đổ mỗi loại một bình vào nhau thì không ra loại một với sáu rưỡi. Chúng tôi biết điều này nhờ các đơn khiếu nại. Edmund & Sons, chi nhánh Pha Trộn."*
-
-**Trong Math3 Handbook:** N1, mục 8.7, định nghĩa `def:convex-function`, bổ đề `lem:mvt-three-chords`, mệnh đề `prop:convex-second-derivative` và `prop:jensen-finite`, ví dụ `ex:mvt-jensen`.
-:::

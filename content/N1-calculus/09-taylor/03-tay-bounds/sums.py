@@ -1,58 +1,97 @@
-"""Every number of N1 9.3: the bells, the stamp 3, two results with ten and thirteen digits, and the puzzles."""
-from decimal import Decimal, getcontext
-from math import factorial
+"""The numbers of tale 9.3: ten digits of e, the side of the brass plate, and the band around the wave. The drawings import them."""
+from fractions import Fraction as F
+from math import e, factorial, sin, sqrt
 
-getcontext().prec = 40
-E = Decimal(1).exp()
-
-
-def column(n, d):                               # each line is the last one divided by k and rounded, in units of the last place
-    t = [10**d]
-    for k in range(1, n+1):
-        t.append((2*t[-1]+k)//(2*k))
-    return t
+ONE = 10**12  # the column is calculated in whole units of the twelfth place
 
 
-assert 60-13 == 47 and 11+1+1 == 13
+def column(n=13):
+    """The pieces 1/k! with twelve places, each from the piece before by one division."""
+    pieces = [ONE, ONE]
+    for k in range(2, n + 1):
+        pieces.append((2 * pieces[-1] + k) // (2 * k))
+    return pieces
 
-# the bells: less than 3/n between the two rows, ten digits, one bell in an hour
-bells = 30_000*10**6
-assert Decimal(3)/bells == Decimal('1e-10') and 3.4e6 < bells/8766 < 3.45e6
 
-# what is missing at most
-assert .004 < 3/factorial(6) < .0043 and 3/factorial(11) < 1e-7
-assert factorial(14) == 87_178_291_200 and f'{3/factorial(14):.11f}' == '0.00000000003'
-s = [sum(Decimal(1)/factorial(k) for k in range(n+1)) for n in range(18)]
-assert all(Decimal(1)/factorial(n+1) < E-s[n] < Decimal(3)/factorial(n+1) for n in range(1, 18))
+COLUMN = column()
+SUM = sum(COLUMN)
+ROUND = 10          # units of the twelfth place, more than all rounding together
+REST = F(3 * ONE, factorial(14))
+LOW, HIGH = SUM - ROUND, SUM + ROUND + int(REST) + 1
 
-# first try: ten digits, eleven rounded lines
-ten = column(13, 10)
-assert ten[3] == 1666666667 and sum(ten) == 27182818286 and str(E)[:12] == '2.7182818284'
-true = [Decimal(10**10)/factorial(k) for k in range(14)]
-assert all(t == u for t, u in zip(ten[:3], true, strict=False)) and all(t != u and abs(t-u) < 1 for t, u in zip(ten[3:], true[3:], strict=True))
-assert len(ten[3:]) == 11 and len(range(sum(ten)-11, sum(ten)+12)) > 20
+EXACT_E = sum(F(1, factorial(k)) for k in range(40))
 
-# second try: thirteen digits
-col = column(13, 13)
-assert col[3:] == [1666666666667, 416666666667, 83333333333, 13888888889, 1984126984, 248015873, 27557319, 2755732, 250521, 20877, 1606]
-assert sum(col) == 27182818284468 and all(abs(t-Decimal(10**13)/factorial(k)) < 1 for k, t in enumerate(col))
-miss = -(-3*10**13//factorial(14))
-low, high = sum(col)-11, sum(col)+11+miss
-assert miss == 345 and (low, high) == (27182818284457, 27182818284824) and low//1000 == high//1000 == 27182818284
-assert low < E*10**13 < high
-last = [t % 10 for t in col]
-assert last[-1]+last[-2] == 13 and last[-3] == 1 and last[-4] == 2 and sum(last) == 58
-assert 0 < E*10**10-27182818284 < 1
 
-# the verse: count the letters
-assert ''.join(str(len(w)) for w in 'By evening a thousand or thirteen I answered by dividing down'.split()) == '27182818284'
+def promise(n):
+    return 3 / factorial(n + 1)
 
-# puzzles
-assert 3/factorial(15) > 1e-12 > 3/factorial(16) and round(3e12/factorial(15), 1) == 2.3 and round(3e13/factorial(16), 1) == 1.4
-r = Decimal('1.1').sqrt()
-assert Decimal(1)+Decimal('.05')-Decimal('.00125') == Decimal('1.04875') and round(.375*.1**3/6, 9) == .0000625
-assert str(r)[:8] == '1.048808' and round(r-Decimal('1.04875'), 5) == Decimal('.00006')
-four = column(5, 4)
-assert four[3:] == [1667, 417, 83] and sum(four) == 27167 and -(-3*10**4//factorial(6)) == 42 and 27167-3 == 27164 and 27167+3+42 == 27212
-assert 2**35 > 3e10
-print('sums ok')
+
+def missing(n):
+    """What Alice's sum with the last piece 1/n! still lacks."""
+    return EXACT_E - sum(F(1, factorial(k)) for k in range(n + 1))
+
+
+def zeros(v):
+    """The number of zeros after the point before the first other digit, for 0 < v < 1."""
+    k = 0
+    while v * 10 ** (k + 1) < 1:
+        k += 1
+    return k
+
+
+def parts(n):
+    """Oliver's way with n parts."""
+    return (1 + F(1, n)) ** n
+
+
+def root(n, x):
+    """The copy of sqrt(1+x), nail at 0, n up to 2."""
+    return sum(c * x**k for k, c in enumerate((1, .5, -.125)[:n + 1]))
+
+
+def band(x):
+    return x - x**3 / 6, abs(x)**5 / 120
+
+
+if __name__ == '__main__':
+    assert [zeros(missing(n)) for n in (3, 4, 12, 13, 14)] == [1, 2, 9, 10, 12]
+    assert [zeros(EXACT_E - parts(n)) for n in (1, 12, 13, 134, 135)] == [0, 0, 1, 1, 2]
+    for n, line in ((5, '.0042'), (8, '.0000083'), (10, '.000000076'), (12, '.00000000049'), (13, '.000000000035')):
+        assert F(3, factorial(n + 1)) < F(line)
+    print([f'{p / ONE:.12f}' for p in COLUMN], SUM, LOW, HIGH)
+    assert SUM == 2718281828447 and (LOW, HIGH) == (2718281828437, 2718281828492)
+    assert LOW < EXACT_E * ONE < HIGH and str(LOW)[:11] == str(HIGH)[:11] == '27182818284'
+    # the rounding of the whole column is below 10 units; each line is wrong by less than 0.7 of a unit
+    assert all(abs(p - F(ONE, factorial(k))) < F(7, 10) for k, p in enumerate(COLUMN)) and 11 * .7 < ROUND
+    # the promise, and that it is kept
+    assert [f'{promise(n):.1e}' for n in (5, 8, 10, 12, 13)] == ['4.2e-03', '8.3e-06', '7.5e-08', '4.8e-10', '3.4e-11']
+    for n in range(1, 25):
+        rest = EXACT_E - sum(F(1, factorial(k)) for k in range(n + 1))
+        assert F(1, factorial(n + 1)) < rest < F(3, factorial(n + 1)) or n > 24
+    # Oliver: mistake about 1.36/n
+    assert all(abs(float(EXACT_E - parts(n)) * n - 1.359) < .02 for n in (100, 1000))
+    need = e / 2 / 5e-11
+    assert 2.7e10 < need < 2.75e10 and 850 < need / 3600 / 24 / 365 < 870
+    assert round(float(parts(13)), 2) == 2.62
+    # the plate
+    assert root(2, .1) == 1.04875 and round(sqrt(1.1), 6) == 1.048809 and .1**3 / 16 - 6.25e-5 < 1e-15
+    assert 1.04875 < sqrt(1.1) < 1.04875 + 6.25e-5 and round(1e5 * (sqrt(1.1) - 1.04875), 1) == 5.9
+    assert root(1, .1) == 1.05 > sqrt(1.1)
+    for i in range(-99, 1000):
+        x = i / 100
+        assert sqrt(1 + x) <= root(1, x)
+        if x > 0:
+            assert 0 < sqrt(1 + x) - root(2, x) <= x**3 / 16
+    # the root of 2 from the nail 1.96
+    x = .04 / 1.96
+    assert round(1.4 * root(2, x), 6) == 1.414213 and 1.4 * x**3 / 16 < 8e-7 and abs(1.4 * sqrt(1 + x) - sqrt(2)) < 1e-12
+    assert root(2, 1) == 1.375 and round(sqrt(2) - 1.375, 3) == .039 and 1 / 16 == .0625
+    assert round(root(1, .02), 4) == 1.01 and .02**2 / 8 == 5e-5
+    # the band
+    for i in range(-1000, 1001):
+        m, w = band(i / 100)
+        assert abs(sin(i / 100) - m) <= w + 1e-12
+    m, w = band(1)
+    assert round(m, 4) == .8333 and round(w, 4) == .0083 and round(sin(1), 4) == .8415
+    assert round(band(10)[1]) == 833 and round(band(10)[0]) == -157
+    print('ok')

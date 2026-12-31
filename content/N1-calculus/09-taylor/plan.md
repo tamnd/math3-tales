@@ -1,84 +1,55 @@
 # Plan: The Copyist
 
-N1, Chapter 9, sections 9.1 to 9.6. This page is for writers. It tells the end.
+N1, Chapter 9, sections 9.1 to 9.6 and the workshop. This page is for writers. It tells the end.
 
-| Line | Answer |
-| --- | --- |
-| Trouble | The flour is in the town, and the baker's oven burns all night, because everybody is hungry. Over the oven the snow melts on the roof, and it drips on the old chart of the way to the spring. The chart falls apart like wet bread. One corner is left |
-| Clock | On Saturday at noon the post comes down the way for the first time this year. The snow lies flat over everything, and nobody can see the ground. By then a row of poles must show the way, and each pole must be cut to the right length |
-| Mystery | A copyist can draw a whole curve from what is known at one of its points. How far may one believe the copy? |
-| Low point | 9.6. The last thirteen poles stand too high. The copyist had signed that sheet with "mistake: nought", when she was young |
-| Rescue | The sheet had a stamp for one floor only. With that stamp and with thirteen measured places they get an honest signature |
-| Tool | The copy, and with it the largest mistake that it can have |
-| Door riddle | It is printed over 9.1. The answer is a copy of a curve |
-| Way out | On Saturday the chart is ready, with a band that says how wrong it can be. The post comes down along the poles and brings the second letter: "And how much has gone by?" This opens Chapter 10 |
+The place is a shop behind the market where people order curves. The guest is the copyist. She has no name. In one winter the mice ate all the drawings in her archive. Each drawing hung on one nail, and under each nail head a scrap of the paper is left. From the numbers on such a scrap the copyist draws the whole curve again. The tales share the shop and the scraps, and each has an order of its own. There is no plot across the tales.
 
-## The town
+The question of the chapter: how much of a curve is hidden in one of its points? The answer: for a polynomial, all of it. For the horn and the wave all of it too, because a cap on the later derivatives holds on the way. In general not: a curve can have only zeros at the nail and still rise.
 
-The town is called Nearly. It has one law: who says "nearly" must say how nearly. "Nearly a pound, at most half an ounce missing." The sign at the gate says "NEARLY, at most three houses missing". Nearly is not a mistake. Nearly without a number is one. On the wall of the inn, beside the coat hooks, Lummane has written *Nearly there.* It is six weeks old and has no number, and the innkeeper is upset about it. In 8.8 the children took it for an address. Here they are at the address, and it still says *nearly*. In Vietnamese the town is called *Sắp Đến*, as in 8.8.
+## The knowledge list
 
-## The way
-
-The way goes from the upper gate to the hut of the post, and it is 240 metres long. After that the wind keeps it free. One *rope* is 40 metres. Along the way one counts in ropes, and the height is counted in metres above the sill of the gate. The top of the snow is level, 1.5 metres above the sill. Poles stand every four metres, which is a tenth of a rope. All their tops are to be in one line, half a metre above the snow, and a rope goes along them. So a pole at a place with the height $h$ is $2-h$ metres long. It may be wrong by five centimetres at most.
-
-| Sheet | Poles | What the corner says | The truth |
+| Section | Idea | Wrong belief | Scene |
 | --- | --- | --- | --- |
-| One | 1 to 47, to 188 metres | 0, 1, 0, −1, 0, 1, 0, −1, and so on, and the stamp NO FLOOR OVER 1 | $\sin x$. A hill of one metre at 63 metres, the sill again at 126, and at 188.5 a hollow of one metre |
-| Two | 48 to 60, from the hollow on, 52 metres. It is called the pond | Only noughts, and the stamp FIRST FLOOR: NOT OVER 1 | $e^{-1/x^2}$ above the hollow, with $x$ in ropes from the hollow. At the last pole it is 55 centimetres |
-
-## How far a copy is good
-
-The copy with the corner of sheet one, and within five centimetres.
-
-| Lines in the copy | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Up to the power | 1 | 3 | 5 | 7 | 9 | 11 | 13 |
-| Good for so many metres, by the promise | 26 | 57 | 88 | 118 | 149 | 180 | 210 |
-
-Each further line buys about thirty metres. For 188 metres one needs seven lines, and then the promise is one centimetre: $4.7^{15}/15!=0.0092$.
-
-## The chain
-
-| Day | Tale | What happens | Then |
-| --- | --- | --- | --- |
-| Sunday | 9.1 A Whole Curve from One Point | The chart falls apart. Oliver tests the copyist with a secret curve, and she gets it back from four numbers. He forgets the two and the six. Then she copies the way: a line, a hill, a hollow | so there are three copies, and far out each of them says something else |
-| Monday | 9.2 How Wrong Can It Be? | Oliver takes the next line for the mistake. Alice goes up the stairs with a difference that begins with noughts, and the stamp is the last step | so the copyist can sign seven lines with one centimetre. They know how long each pole must be, and there are no poles |
-| Tuesday night | 9.3 Ten Digits by Lamplight | The lock keeper has sixty poles, and he gives them for ten digits of his number. There is one end of a candle. Oliver rings the bell of 3.2 and would need thirty thousand million strokes | so the digits go down with the mail at six |
-| Thursday | 9.4 The Hollow and the Hill | The poles come up on a sledge. It must stand on one of four level places. Oliver takes the shelf, and the sledge slides back into the bakery | so half a day is lost. The first number that is not nought decides. And if all are nought? |
-| Friday | 9.5 Smaller than Small | Two diggers quarrel over their pay before the judge. Oliver drops what is small, and he drops the wrong thing | so they have a word for what one may drop, and the first 47 poles stand |
-| Saturday | 9.6 The Curve That Fooled the Copyist | The last thirteen poles climb. The sheet has only noughts, and it is not level | so she signs again, and the post comes down |
-
-The batons are the corner (9.1), the stamp (9.2), the candle (9.3), the crumbs of the sugar barrel (9.4 and 9.5) and the second sheet (9.6).
-
-## Who finds what
-
-| Tale | Who finds the idea | Who is wrong |
-| --- | --- | --- |
-| 9.1 | Alice, who remembers the two of the cork | Oliver, who writes the numbers as they stand |
-| 9.2 | Alice the stairs, Oliver what each line buys | Oliver, who takes the next line for the mistake |
-| 9.3 | Alice, who asks for a corner with ones | Oliver, with the bell. And then both of them, who forget their own rounding |
-| 9.4 | Alice, who lets the first number speak | Oliver, who takes a nought for a table |
-| 9.5 | Oliver, after the judge has asked him "At which place?" | Oliver, who drops what is small and keeps what is large |
-| 9.6 | Alice, that the poles measure too. Oliver, that the old sheet had a true signature all the time | The copyist |
-
-## New people
-
-- **Quilsev**, the copyist, a woman of about fifty with sleeve protectors. She gives each statement with its largest mistake ("I'm fifty-one, at most half a year wrong"). The name is made from the quill and from *sev*, flow. On 2026-12-29 Bing showed no page with this name among its first results. The other search pages gave no answer, so the check is thin.
-- **The baker**, a big man with white eyebrows, comes from 8.7. He gets no name.
-- **The two diggers** of 9.5 have no names. One is long and one is short.
-- The judge Jolumm, the clerk, the sledge driver Jothsev and the lock keeper Kolumm come back. Edmund of this land rents out lamplight, a mistake of nought and shovels, by the half hour.
+| 9.1 | A small piece around the nail gives the height, the slope, the bend and all later derivatives | One point has only a height | The scrap of the horn drawing under a strong glass |
+| 9.1 | The power k gives a number at the nail only for the derivative k, and this number is k! | Bend 1 needs the full square | Oliver's copy is too high by almost as much as the tangent is too low |
+| 9.1 | The Taylor polynomial has the coefficients f^(k)(a)/k!. The next one is the old one plus one term | Each better copy begins again | The horn out of 2, 3, 4 and more numbers |
+| 9.1 | A polynomial of degree at most n is its own copy of degree n | A copy is always only near | Oliver's secret curve x³ with the nail at 1 |
+| 9.1 | A copy can have a degree below n | The copy n has the degree n | The wave, where each second number is 0 |
+| 9.1 | More numbers do not help at each place. The remainder decides | More terms are always better | 1/(1−x) at one half and at 2 |
+| 9.2 | One can say how wrong a copy is at most without knowing the true value | "I would have to know the right one first" | The frame over the desk with a red line through this sentence |
+| 9.2 | The difference starts with zeros, and a cap on the first derivative that can differ climbs down the stairs: M s, M s²/2, M s³/6 | The mistake is a matter of luck | The driver with a speed limit, then the stairs |
+| 9.2 | Lagrange: the remainder is the next term, with its derivative taken somewhere on the way | The mistake is the next term | The horn: next term 0.167, mistake 0.218 |
+| 9.2 | Two helpers: the power for near places, the factorial for many terms | Far away nothing helps | 3^k/k! rises, stands and falls |
+| 9.2 | If one cap holds for all derivatives, the copies go to the curve | It is always so | The wave and the horn, against 1/(1−x) |
+| 9.3 | A number is the height of a known curve. Choose a nail where the numbers are known | A number needs its own method | The order of the lock keeper: e with ten digits |
+| 9.3 | The promise says before the work how many terms are needed | One calculates until it looks settled | Thirteen divisions against 27 thousand million steps |
+| 9.3 | The rounding has its own mistake, and one adds it | Only the formula is wrong | The column with twelve places |
+| 9.3 | A digit is safe when both ends of the interval have it | A small mistake gives safe digits | 1.9999 and 2.0001 |
+| 9.3 | A near nail needs few terms. The sign of the next derivative tells the side of the mistake | The square root needs a machine | The square root of 1.1 |
+| 9.3 | One promise can cover a whole stretch, and it can be useless farther out | A good copy is good everywhere | The band around the wave from −1 to 1, and x = 10 |
+| 9.4 | Level is not enough. The bend decides: positive hollow, negative hill, and why | Level ground holds everything | A round cheese on level spots |
+| 9.4 | The word is local | The hollow is the lowest place | x³−3x |
+| 9.4 | Bend 0 is silent | Bend 0 means flat | x³, x⁴ and −x⁴ |
+| 9.4 | The first number that is not 0 decides: even order hollow or hill, odd order neither | The bend is the last judge | At one metre: 10 cm, 1 cm, 1 mm |
+| 9.4 | Contact of order n, and when a curve crosses its tangent | A tangent never crosses | Rails that go from straight to round |
+| 9.5 | Small has a meaning only beside something else | Everything below a millimetre is small | Oliver sweeps h/10 into the basket |
+| 9.5 | o(h) as a bet: first the fraction, then the distance | 100h² is large | The table with 100h² |
+| 9.5 | o is a kind of thing, and O is another kind | o(h) − o(h) = 0 | The two baskets |
+| 9.5 | The rules for adding and multiplying | One may divide too | The product of two copies |
+| 9.5 | The tangent is the only line with a mistake o(h), and T_n is the only polynomial of degree at most n with a mistake o(h^n) | A copy must come from derivatives | 1/(1+x²) without one derivative |
+| 9.5 | o makes no promise for a given h | o and the promise are the same | The basket has no number on it |
+| 9.6 | A curve can have only zeros at a point and still leave the level line | The numbers at the nail are the curve | The floor of the dance hall |
+| 9.6 | Why: e^(−1/x²) is below each power near 0 | There is a power that is the smallest | The table against x², x⁴ and x¹⁰ |
+| 9.6 | The caps grow so fast that the promise never gets small | The copyist calculated wrong | The honest signature |
+| 9.6 | A series can converge, and to the wrong curve. Only R_n → 0 decides | Converges means converges to f | 0 + 0 + 0 and so on |
+| 9.6 | Two curves can have the same numbers | One scrap, one curve | The horn with and without the floor |
+| 9.6 | Such curves are useful: seams that nobody feels | They are only a warning | The end of the floor |
 
 ## Things that must agree
 
-- The number 2.718 is the water in lock 2 (3.2). Kolumm has written it in ink, and behind it, in pencil and small, *and so on*. In 4.4 the bill of the yellow barge is $1+1+\frac12+\frac16+\dots$ In 16.1 the number comes back again.
-- A mark on the corner is a number for one floor: height, slope, bend, and so on down. The floors are those of 7.6.
-- No exact promise with ε and δ. In 9.5 the judge says "as small as you like", and that is a bet.
-- An endless copy is the business of Chapter 15. Here each copy has a last line. That the curve of 9.6 cannot be drawn by its own lamp is told in 15.4.
-- The purse of the children is empty since 8.8.
-- In 9.1 Alice asks when they will be there. Nobody answers.
-- The number of the stake is 256, and only the last scene of 9.6 says it.
-- Nobody is hurt, and nobody goes on the snow before the poles stand, except on a rope.
-- 10.1 begins on Monday in a meadow of the town. The clerk says so in 9.6.
-- The new signature of the pond is six centimetres: five for the two metres to the nearest pole, and one for the saw, because the copyist rounds up.
-- Below the second letter Alice has written: *We don't know yet. At least nothing, and at most all of it.* Chapter 10 may use it.
-- The stake 256 has stood beside the hut of the post since the autumn. She does not know who put it there.
+- One unit is ten centimetres on the horn (9.1), one metre on the sign (9.2), and ten metres along the path and the floor (9.4, 9.6). On the floor the height is in metres.
+- The nail is the point a. The number k at the nail is the derivative k. "Bend" is the second derivative, in Vietnamese "độ uốn".
+- The promise is the largest mistake that a copy can have. In 9.2 it is written into the corner of the sheet.
+- Taken on trust, and said so: the derivatives of e^x, sine and cosine (proved in Chapter 16), the word "strictly" in the theorem of Lagrange, the theorem of Borel.
+- In 3.2 it is said that fourteen numbers of the sum are enough for ten digits of e. 9.3 shows why.
+- The door to Chapter 10: a meadow with one crooked side.

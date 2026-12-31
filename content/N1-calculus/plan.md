@@ -156,9 +156,9 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 8.1 | Flat at the Top | Trên đỉnh thì phẳng | The best box from one sheet of tin, for Oliver's sandwiches. At the best size the curve is level |
 | 8.2 | Up and Back Again | Lên rồi lại xuống | A ball is caught where it was thrown, so at some instant it stood still |
 | 8.3 | The Fine without a Witness | Khoản phạt không có nhân chứng | Nine kilometres in half an hour. At some instant he drove exactly eighteen |
-| 8.4 | The Driver Who Never Moved | Người đánh xe không hề nhúc nhích | If the speed is zero the whole time, he is where he was. The judge wants a reason for this |
+| 8.4 | The Cat Who Never Moved | Con mèo không hề nhúc nhích | If the speed is zero the whole time, the cat is where it was. The judge wants a reason for this |
 | 8.5 | The Speed Leaves Out Nothing Either | Vận tốc cũng không bỏ sót gì | From five to eighteen he must have driven twelve, also if the speed has wild moments |
-| 8.6 | Zero against Zero | Không đấu với không | Two sledges leave the same post. In the first moment, which of them is ahead, and how much? |
+| 8.6 | Zero against Zero | Số 0 đấu với số 0 | Two sledges leave the same post. In the first moment, which of them is ahead, and how much? |
 | 8.7 | The Rope That Sags | Sợi dây võng xuống | A hanging rope lies below each straight line between two of its points, and one mean is below another one |
 | 8.8 | The Portrait of a Curve | Chân dung một đường cong | With a few questions, Alice draws the whole drive of Oliver for the court |
 
@@ -190,12 +190,12 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
-| 11.1 | What Has Gone By until Now | Đã trôi qua bao nhiêu tới giờ | The end of the strip moves, and the amount becomes a curve of its own |
+| 11.1 | What Has Gone By until Now | Đến giờ đã trôi qua bao nhiêu | The end of the strip moves, and the amount becomes a curve of its own |
 | 11.2 | The Last Drop | Giọt nước cuối cùng | How fast does the amount grow? As fast as the river flows at this instant |
 | 11.3 | Only Two Pages | Chỉ cần hai trang | For the whole of March the clerk needs the last page and the first one, and nothing between them |
-| 11.4 | The Trade between Two Clerks | Hai người thư ký đổi việc | One gives a part away and takes another one, and the corner is paid at the end |
-| 11.5 | The Clock with Another Hand | Chiếc đồng hồ thay kim | The book is kept in a stranger's hours. Who changes the hours must change the strips too |
-| 11.6 | The Meadow under One over x | Cánh đồng dưới đường một phần x | From 1 to 2, from 2 to 4, from 4 to 8: equal land. The clerk has met the logarithm |
+| 11.4 | Two Hats and One Map | Hai chiếc mũ, một tấm bản đồ | One gives a part away and takes another one, and the corner is paid at the end |
+| 11.5 | Tea from Three to Four | Tiệc trà từ ba giờ đến bốn giờ | The book is kept in a stranger's hours. Who changes the hours must change the strips too |
+| 11.6 | The Ferryman's Field | Thửa ruộng của người lái đò | From 1 to 2, from 2 to 4, from 4 to 8: equal land. The clerk has met the logarithm |
 
 ### Chapter 12: The Well Digger's Toolbox | Hộp đồ nghề của người đào giếng
 
@@ -263,7 +263,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
 | 17.1 | The Basin Full of Corks | Bồn nước đầy nút bấc | At each place a cork shows a direction. Lummane reads the whole basin and says where a new cork will go |
-| 17.2 | The Snow That Melts by Its Size | Tuyết tan theo độ lớn của nó | The change is told by the amount, and the same curve holds for snow, for tea and for an old piece of wood |
+| 17.2 | The Snow That Melts by Its Size | Đống càng to, tan càng nhanh | The change is told by the amount, and the same curve holds for snow, for tea and for an old piece of wood |
 | 17.3 | Sort the Two Sides | Xếp riêng hai bên | All of the snow to the left, all of the time to the right, and one curve goes up without a limit before the day is over |
 | 17.4 | Rain on the Snow | Mưa trên tuyết | Something is added from outside. They multiply by the right factor, and it is a slope again |
 | 17.5 | The Buoy That Bobs | Chiếc phao nhấp nhô | It is pulled back to the middle and always goes too far, and its curve is made of a sine and a cosine |

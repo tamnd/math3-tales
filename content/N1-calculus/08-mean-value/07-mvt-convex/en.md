@@ -1,226 +1,170 @@
 ---
 title: The Rope That Sags
+form: 2
+quote: "I can hang straight. I just don't want to be alone up there."
+by: "A washing line, when asked about its posture"
 ---
 
-::: sofar
-**The story so far.** The judge has sealed a paper: one drive with flour, today. Out at four o'clock, and the gate shuts at 17.27, when the sun does. Old Jothsev goes in front with the mare and the plough, and Oliver goes behind with the pony. It is nine kilometres down to the mill and nine kilometres up again. The town has flour until tomorrow at noon.
+The trousers had been clean until Oliver hung them up. He had even calculated first. With the waistband pegged to the line, they reach down one metre and ten centimetres. The left hook in the yard is one metre above the ground and the right one a metre and three quarters, and between the hooks it is three metres. So the line climbs evenly by three quarters of a metre, and two metres from the left hook it hangs at a height of $1.5$ metres. That leaves forty centimetres of air under the legs. Then he let go. The last ten centimetres of both legs lay in the mud.
+
+What went wrong, if he knew both ends exactly?
+
+![Figure 1. The yard. The dashed line is Oliver's calculation. The real line hangs lower, and the trousers have reached the ground.](figs/01-en.svg)
+
+## Pull harder
+
+Oliver blamed the knot. A rope that is tight enough is straight, he said, and pulled until the left hook groaned. The line came up by a hand, and it still hung. Then the knot slipped, and all was as before. Alice took a long stick, laid it from hook to hook and measured the height of both.
+
+| Metres from the left hook | 0 | 1 | 2 | 3 |
+|---|---:|---:|---:|---:|
+| Height of the stick (m) | 1 | 1.25 | 1.5 | 1.75 |
+| Height of the line (m) | 1 | 0.75 | 1 | 1.75 |
+
+These heights fit the formula $f(x)=\frac14x^2-\frac12x+1$, and we stay with it. (A real rope follows another formula, and wet trousers pull it down a little more. The numbers would be different, but the ideas of this tale stay true.) Oliver had calculated the stick. It is the chord from one end to the other, and the line lies below it.
+
+How does one get the height of the stick two metres along? The right hook is one metre away, and the left hook two. So the right hook should count twice as much as the left one: two thirds against one third. Such shares are called **weights**. They give the place, $\frac13\cdot0+\frac23\cdot3=2$, and they give the height of the stick there, $\frac13\cdot1+\frac23\cdot1.75=1.5$. This is a **weighted mean**. The line is at $1$ there.
+
+And it isn't only so from hook to hook. Alice put two clothes pegs on the line, anywhere, and held a shorter stick from peg to peg. The line between them was again below the stick. A function whose graph lies nowhere above any of its chords is called **convex**. In symbols: for any two places $x$ and $y$ and any weight $t$ from $0$ to $1$
+
+$$f\big(tx+(1-t)y\big)\le t\,f(x)+(1-t)\,f(y).$$
+
+The place $x$ has the weight $t$, and $y$ has the rest, $1-t$. On the left stands the height of the line, on the right the height of the stick above the same place. With $x=0$, $y=3$ and $t=\frac13$ this says $1\le1.5$, as we have just seen. If the graph lies nowhere below its chords, the function is **concave**. A bridge that is arched upwards is an example. A straight line is both.
+
+![Figure 2. The line and its chord. Two metres along, the left hook has the weight one third and the right hook two thirds. The chord is at 1.5 there and the line at 1.](figs/02-en.svg)
+
+::: {.verse}
+**The Washing Line**
+
+| I pulled the line from hook to hook
+| And tied it with a bow.
+| I laid a stick along to look:
+| The line still hung below.
+|
+| Between two pegs, wherever set,
+| It won't come up to meet
+| The stick. So that is how they met,
+| The mud and trouser feet.
 :::
 
-"Down at fifteen," said the judge at the window. "That's the law. And uphill, with the plough in front and the sacks behind, my mare goes at ten. Neither more nor less. Nobody overtakes."
+## The slope can only grow
 
-"Ten and fifteen," said Oliver. "The mean is twelve and a half." He wrote on the door of the stable with chalk, and he wrote very fast. "There and back are eighteen kilometres. At twelve and a half that takes eighty-six minutes and twenty-four seconds. So we're here again at..."
+"Convex" doesn't mean "going up". Coming from the left, the line first goes down. So what is it that all sagging curves do? An ant walked along the line from left to right, and Alice wrote down the slopes of the chords, metre by metre.
 
-He drew a line under it.
+| Piece | 0 to 1 | 1 to 2 | 2 to 3 | 0 to 3 |
+|---|---:|---:|---:|---:|
+| Slope of the chord | $-0.25$ | $0.25$ | $0.75$ | $0.25$ |
 
-"17.26 and twenty-four seconds! That's thirty-six seconds to spare!"
+The slope grows from piece to piece. It can't be otherwise. The stick has the slope $0.25$. At two metres the ant is below the stick, so up to there it has climbed less than the stick. It is just as high as at the left hook, and that is the slope $0$. But at the right hook ant and stick must meet again. So in the last metre the ant has to climb more than the stick, with the slope $0.75$. **On a convex curve the chord of a later piece is never less steep than the chord of an earlier one**, where "steep" counts with its sign, so that down is less than up.
 
-"That isn't much," said Alice.
+If the pieces are made shorter and shorter, the chords become tangents, and the same holds for the derivative: it grows from left to right, or at least it never falls. On our line it is $f'(x)=\frac12x-\frac12$, from $-\frac12$ at the left hook to $1$ at the right one.
 
-"It's enough. It only has to be enough."
+And it works backwards too. Suppose we know only that $f'$ never falls. Take a peg in the middle between two others. By the mean value theorem the left chord has the slope $f'(c)$ at some place $c$ to the left of the peg, and the right chord has the slope $f'(d)$ at some $d$ to the right of it. As $c<d$, the left chord isn't the steeper one. Now suppose that the middle peg were above the stick. Then one would climb to it more steeply than the stick and go on from it less steeply, and the left chord would be the steeper one. So the middle peg isn't above the stick, and the curve is convex.
 
-The baker was standing beside the gate. He was a big man with white eyebrows, and it was not clear if this was age or flour. He had not said a word since noon. Now he took off his cap to the pony.
+Whether $f'$ grows is a question that we know already. It grows or stays as it is exactly when its own slope, $f''$, is nowhere below $0$. So **if there is a second derivative, convex means $f''\ge0$ everywhere, and concave means $f''\le0$ everywhere.** Then one line of calculation is enough, and nobody has to try all the pegs.
 
-"Are you sure about the mean?" asked Alice.
+| Function | $f''$ | The curve |
+|---|---|---|
+| $x^2$ and $x^4$ | $2$ and $12x^2$, never negative | convex |
+| $\frac1x$ for $x>0$ | $\frac2{x^3}$, positive | convex, although it falls |
+| $\sqrt x$ for $x>0$ | $-\frac1{4x\sqrt x}$, negative | concave, although it climbs |
+| $x^3$ | $6x$, changes its sign at $0$ | concave on the left, convex on the right |
+| $\lvert x\rvert$ | none at $0$ | convex all the same |
 
-"I beg your pardon," said Oliver. "On *Wednesday* the mean was good enough to convict me."
+![Figure 3. Convex, concave, and one after the other. The dashed chord lies above the curve, below it, or changes sides.](figs/03-en.svg)
 
-She could think of nothing to say to that. And yet something was not right, and she felt it as one feels a crumb in one's bed. The clock struck four. The mare went, and the pony went, and behind the first bend the runner sang once, high and short.
+The last row shows why the definition speaks of chords. The graph of $\lvert x\rvert$ is a V, two sticks that meet in a corner at the bottom. It has no slope there, but it lies below all its chords. Turned over, like a roof, it is concave.
 
-What do you think? Fifteen down and ten up, and both ways are equally long. Will they be back at 17.27?
+## A broom from below
 
-## The clerk is annoyed
+Oliver wanted to save the trousers and pushed the line up with the handle of a broom. Where the handle touched the line, it lay along it like a tangent. Everywhere else there was air between them, and the line was above. A convex curve lies above each of its tangents:
 
-"They must be able to see the gate," said the clerk. "It'll be getting dark." So he put up two poles, one on each side of the yard, and he stretched a rope from the one to the other, with lamps on it. The left pole was six metres high and the right one four, because he had no other poles. In the middle hung the brightest lamp.
+$$f(x)\ge f(c)+f'(c)\,(x-c).$$
 
-He stepped back, and he frowned. "It sags," he said.
+Why? Take $c=2$. There both have the height $1$ and the slope $\frac12$. To the right the slope of the curve is at least $\frac12$. So in the metre up to the right hook it climbs at least half a metre, and the tangent climbs exactly half a metre: $1.75$ against $1.5$. Now walk to the left. There the slope of the curve is at most $\frac12$. So one metre back the tangent has come down by half a metre, and the curve by no more than that: $0.75$ against $0.5$. On both sides the curve stays above.
 
-He pulled the rope tighter. It sagged less, and yet it sagged. He pulled until the poles creaked. Then he fetched a string and a ruler, because he was that sort of person. "On a straight line the lamp in the middle would hang at five metres," he said. "It hangs at four metres eighty. Twenty centimetres! I'll have to put that in the file."
+That is good for two things. Whoever reckons with a tangent instead of a convex curve knows on which side the mistake lies: his result is never too big. And where the tangent is level, the whole curve lies above it. **So on a convex curve a level place is a lowest place, and not only near by.** For our line this is at $x=1$. No other place has to be compared.
 
-"Every rope sags," said the professor. "One can pull as hard as one likes."
+![Figure 4. The line with three of its tangents. It lies above all of them.](figs/04-en.svg)
 
-![Figure 1. The yard on Friday evening. The rope goes from the high pole to the low one, and in the middle it sags by twenty centimetres.](figs/1-yard.svg)
+## Two cakes
 
-By five the sun was sitting on the hill. The watchman had come down from his hut, and he had taken off all three caps. The baker held his breath, so as not to disturb him.
+After so much work there was cake. There were two square ones of the same height, one with sides of $20$ centimetres and one of $40$. Oliver offered Alice a fair exchange, two cakes of $30$. That was the mean, he said, so it was the same. Alice calculated. The small one and the large one have $400+1600=2000$ square centimetres. The two middle ones have $900+900=1800$. She kept hers.
 
-"They're coming up," whispered the watchman. "I hear eight hooves."
+The curve $x^2$ is convex, and that is the reason. Over the middle of $20$ and $40$ the chord is at the mean of the squares, $1000$. The curve is at the square of the mean, $900$. It hangs below, like the washing line. And it isn't about two cakes only. **For a convex function the value at the mean is at most the mean of the values, for any number of places.** This is **Jensen's inequality**. For a concave function it is the other way round.
 
-"And does the runner sing?" asked Alice.
+How does one get from two cakes to three? Take the sides $10$, $20$ and $60$, with the mean $30$. Begin with the two small ones. Their mean is $15$, and $15^2=225$ is at most the mean of $100$ and $400$, which is $250$. Then take the $15$ and the $60$. The $15$ stands for two cakes, so it has the weight two thirds and the $60$ one third, and $\frac23\cdot15+\frac13\cdot60=30$. So
 
-"No. The whole time it doesn't sing."
+$$30^2=900\ \le\ \tfrac23\cdot225+\tfrac13\cdot3600=1350\ \le\ \tfrac23\cdot250+\tfrac13\cdot3600\approx1367.$$
 
-"Then they're slower than twelve," said Alice. "They're at ten. The whole time." She looked at the chalk on the stable door. It said twelve and a half there, twice underlined. But they were not driving at twelve and a half. Nobody had driven at twelve and a half today except for one instant. They had gone down at fifteen, and that took four minutes for each kilometre, so thirty-six minutes. And now they were going up at ten. That took six minutes for each kilometre. Nine times six.
+At the end stands the mean of the three squares. A fourth cake would come in just like the third. The weights needn't be equal either, as long as none is negative and together they make $1$.
 
-She counted it on her fingers, and then she counted it once more, more slowly, because she did not like what came out.
+![Figure 5. The curve of the cakes. The mean of the two areas is 1000. The area for the mean side is only 900.](figs/05-en.svg)
 
-"Fifty-four," she said. "Thirty-six and fifty-four."
+## The road so far
 
-The clerk looked at her. The baker looked at her. She did not say the number. She only looked at the sun, and there was hardly any of it left.
+![Figure 6. From wet trousers to a rule about means.](figs/06-en.svg)
 
-## 17.27
+Oliver washed the trousers again. This time he hung them half a metre from the right hook. There the line is at $1.31$ metres, and under the legs there are twenty-one centimetres of air. Euclid checked this. He lay down underneath, exactly where it was dripping, and he blamed Oliver for it.
 
-At twenty past five the watchman said, "The crooked fir. A mile, or a little more." At 17.25 he said, "The last bend. Eight hundred metres." One could see the lamp now, a yellow dot on the dark slope. It was moving, and from here it looked as if it were not moving at all.
+::: {.verse}
+**Two Cakes**
 
-"Faster!" shouted Alice, although the watchman flinched.
-
-But they could not go faster. In front the mare was pushing the snow aside, and she went at ten, neither more nor less, as she had always done.
-
-At 17.27 the crank up in the gate began to turn. The judge turned it herself. One could hear that she was doing it slowly. The two wings came together, and between them there was a gap as wide as a sledge, then as wide as a cat, and then none.
-
-"I've signed it," said the voice from above. It sounded smaller than usual. "If I don't keep to what I sign, who's to keep to it then?"
-
-At 17.30 the mare stood in the yard and steamed. Behind her stood the pony, and behind the pony sat Oliver on nine sacks of flour. He was beaming, and there was snow on his eyebrows. Then he saw the gate.
-
-Nobody said anything. The clerk took the card, and he held the stamp over it for a long time. *Down 16.36. Up 17.30.*
-
-"But I worked it out," said Oliver.
-
-"Then I'll take the sacks on my back," said the baker, and they were his first words. "Man by man. The small door's open for me."
-
-"The paper," said the clerk unhappily. He turned it over. There was something on the back, in letters as small as lentils: *What stands outside after 17.27 belongs to the case, and it is sealed with the sledge.* Nobody had turned it over before.
-
-He dripped the wax on it. He did it standing up, and he did it badly.
-
-"I have half a sack," said the baker. "That makes bread for tomorrow morning. For Sunday I have none." He put his cap on, and he patted Oliver on the shoulder, and that was the worst of all.
-
-![Figure 2. Above, what Oliver reckoned: both halves equally long. Below, how it was. The way up is as long as the way down, but it takes much more time.](figs/2-bars.svg)
-
-## The mean of what?
-
-When it was quite dark, Oliver was still sitting on the sealed sacks. Alice sat down beside him. For a while she did not say that she had known it at five. Then she said it.
-
-"But the mean *is* right," said Oliver. "Ten and fifteen makes twenty-five, and half of that is twelve and a half. You can't do that wrong."
-
-"How long did you go at fifteen?" asked the professor. He had brought soup.
-
-"Thirty-six minutes."
-
-"And at ten?"
-
-"Fifty-four." Oliver put down the spoon. "Oh. The ten had more time."
-
-"You took the mean of the *speeds*," said Alice. "But nobody waits for a speed. The baker waited for minutes."
-
-"So the mean of the minutes," said Oliver. "Four for a kilometre downhill and six for a kilometre uphill. Makes five. And eighteen kilometres at five minutes..." He did not finish. Everybody knew it by now. "And with me it was sixty by twelve and a half. That's four point eight. Only two tenths of a minute! That's *twelve seconds*!"
-
-"For each kilometre," said Alice.
-
-He looked up, because he did not want anybody to look at his face. Up there hung the rope with the lamps. On the left it was tied at six metres and on the right at four. In the middle, where a straight line would be at five, hung the brightest lamp, and it hung at four metres eighty.
-
-It took a while. Then he stood up on the sacks.
-
-"That's it," he said. "That's *exactly* it. Under the left pole one drives at ten, and under the right one at fifteen. And the rope hangs as high as the minutes that a kilometre takes. Six there. Four there. I went to the middle, to twelve and a half, and I looked up at the lamp and read off four point eight." He pointed at the clerk's string, which was still stretched above the rope. "But I'd have had to read it off up *there*. We didn't drive in the middle. We drove one half at the one pole and one half at the other. And then one is on the string!"
-
-![Figure 3. Under the rope one walks from ten to fifteen. The rope shows the minutes for a kilometre. The mean of the two poles is on the string, and the lamp hangs lower.](figs/3-rope.svg)
-
-"And if the rope were straight?" asked Alice.
-
-"Then I'd have been right."
-
-"And if it bent upward, like a bridge?"
-
-"Then we'd have been too early."
-
-She went along below the rope, from pole to pole, with her head back. At the left pole the rope fell steeply. Then it fell less, and less again, and at the right pole it was nearly level. "The steepness always changes in the same direction," she said. "It never turns back. One floor down it only climbs. So the rope is *always* below. It doesn't matter which two places you tie the string to."
-
-"And two floors down?"
-
-"It's above nought there. The whole way."
-
-"Twelve seconds," said Oliver, and he sat down on the flour again. "I said that a mean was somebody's. But I didn't ask what it was a mean *of*."
-
-::: {.play #lamp-rope}
-![](figs/play-still.svg)
-
-**The string and the rope.** Push the two speeds, and choose how much of the way you drive at the first one. The string shows how long it really takes. The lamp on the rope shows what Oliver would have reckoned. First leave half of the way to each speed. Can you get to the gate in 87 minutes, if the mean of the two speeds has to be twelve and a half? For which two speeds is Oliver right? And with which two is he most wrong? On paper, draw the curve $60/v$ from five to thirty, and lay a ruler across it.
+| One little cake, one giant cake,
+| Or two of middle size:
+| The small one and the large one make
+| More cake, to your surprise.
+|
+| The curve of squares hangs down between
+| The cakes at either end.
+| So squares with sides that are the mean
+| Give less to you, my friend.
 :::
+
+Two ends don't tell where a line runs between them. Oliver took this to heart, in his own way. Whoever knows three points of a curve, he decided, surely knows the curve. On the door of the court hung a poster that would show him otherwise. On it there was a formula, and above it stood in big letters: WANTED. What must one ask a formula until one can draw its face?
 
 ## The mathematical secret
 
-> **Convex functions.** A function $f$ on an interval is **convex** if its graph lies below each of its chords or touches it: $f\big(tx+(1-t)y\big)\le t\,f(x)+(1-t)\,f(y)$ for $0\le t\le1$. If $f$ has two derivatives, then this holds exactly when $f''\ge0$ everywhere.
+> **Convex.** A function $f$ is convex on an interval $I$ if $f\big(tx+(1-t)y\big)\le t\,f(x)+(1-t)\,f(y)$ for all $x$ and $y$ in $I$ and all $t$ in $[0,1]$. It is concave if $-f$ is convex.
+>
+> **Three chords.** Let $f$ be convex, and let $s(x,y)$ be the slope of the chord from $x$ to $y$. For $x<z<y$ we have $s(x,z)\le s(x,y)\le s(z,y)$.
+>
+> **With derivatives.** Let $f$ be differentiable on an open interval $I$. Then $f$ is convex if and only if $f'$ is increasing. If $f$ is twice differentiable, it is convex if and only if $f''\ge0$ on $I$.
+>
+> **Tangents.** If $f$ is convex and differentiable on an open interval, then $f(x)\ge f(c)+f'(c)(x-c)$ for all $x$ and $c$ in it.
+>
+> **Jensen's inequality.** Let $f$ be convex on $I$, let $x_1,\dots,x_n$ be in $I$, and let $t_1,\dots,t_n\ge0$ with $t_1+\dots+t_n=1$. Then
+>
+> $$f(t_1x_1+\dots+t_nx_n)\le t_1f(x_1)+\dots+t_nf(x_n).$$
 
-Why does the slope decide it? Take a place $z$ between $x$ and $y$. By the mean value theorem the chord from $x$ to $z$ is as steep as the curve somewhere to the left of $z$. The chord from $z$ to $y$ is as steep as the curve somewhere to the right of it. If the slope only grows, the second chord is at least as steep as the first one. So the way over $z$ makes a bend upward at $z$, and this means that $z$ lies below the straight way.
+The numbers $t$ are the weights. The small numbers below only count: $x_1$ is the first place, $x_2$ the second, and $x_n$ the last. If all weights are $\frac1n$, one gets the usual mean. "Increasing" here allows that $f'$ stays the same for a while.
 
-The rope of the clerk is $f(v)=\dfrac{60}v$, with $f''(v)=\dfrac{120}{v^3}>0$. With more than two poles it is the same, and this is called
+## Alice's notebook
 
-> **Jensen's inequality.** If $f$ is convex, then $f$ of a mean is at most the mean of the $f$: $\;f\Big(\dfrac{x_1+\dots+x_n}n\Big)\le\dfrac{f(x_1)+\dots+f(x_n)}n$.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Convex: below each chord | The stick from peg to peg | Know on which side of a chord the curve runs |
+| The slope never falls | The ant on the line | Test it with $f''\ge0$ |
+| Above each tangent | The broom from below | Estimate and know the side of the mistake |
+| Level means lowest | The deepest place of the line | Find the smallest value of all at once |
+| Jensen's inequality | Two cakes against two cakes | Not mix up two kinds of mean |
 
-For $f(x)=x^2$ it says that the square of a mean is at most the mean of the squares. For $f(x)=\frac1x$ it says that whoever drives equal ways at different speeds is always slower than the mean of the speeds. And there is one more view of it. A convex curve lies above each lath that is laid against it.
+## Think about it
 
-![Figure 4. A curve that sags. Each string between two of its points lies above it, and each lath against it lies below.](figs/4-between.svg)
+1. Is $x^4-x$ convex on the whole line?
+2. Where is $x^3-3x$ convex, and where is it concave?
+3. Show that $(a+b+c)^2\le3(a^2+b^2+c^2)$ for all numbers $a$, $b$ and $c$.
+4. Oliver walks three kilometres uphill at $2$ kilometres an hour and the same way back at $6$. He says that this is $4$ an hour on the mean. Is he right?
 
-## Puzzles
-
-1. How fast would they have had to go uphill, to be back after 86 minutes and 24 seconds? The way down was fifteen kilometres an hour.
-2. Somebody rides to the next village at 20 kilometres an hour and walks back at 5. What is the mean speed? And if you ride there at 20, how fast must you come back to have a mean speed of 40?
-3. Three square carpets have sides that make 12 metres together. How much floor do they cover at the least?
-4. Where does the curve $x^3-3x$ sag, and where does it bend like a bridge?
-
-::: answers
-**1.** For the way up 50.4 minutes were left. That makes $9:\frac{50.4}{60}$, so about 10.7 kilometres an hour. **2.** For each kilometre there and back you need 3 and 12 minutes, so 15 minutes for two kilometres, and this is 8 kilometres an hour. For a mean of 40 you may need as much time for both ways as you have already used for the first one. So you would have to be back at once. **3.** By Jensen, $\big(\frac{a+b+c}3\big)^2\le\frac{a^2+b^2+c^2}3$. So the floor is at least $3\cdot4^2=48$ square metres, and it is so with three equal carpets. **4.** The second derivative is $6x$. So it sags for $x\ge0$, and for $x\le0$ it bends like a bridge. What happens at nought, you will see tomorrow.
+::: {.answers}
+**Answers.** 1. Yes. The second derivative is $12x^2$, and it is nowhere negative. 2. The second derivative is $6x$. So the function is concave for $x\le0$ and convex for $x\ge0$. 3. The function $x^2$ is convex. With three weights of one third Jensen's inequality says $\big(\frac{a+b+c}3\big)^2\le\frac{a^2+b^2+c^2}3$. Multiply both sides by $9$. 4. No. He needs one and a half hours up and half an hour down. That is six kilometres in two hours, at $3$ an hour. The hours for one kilometre are $\frac1x$ at the speed $x$, and $\frac1x$ is convex. So the mean of the hours, $\frac13$, is more than the $\frac14$ of an hour at the mean speed.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A rope that hangs freely does not have the shape $\frac{60}v$. It has a shape of its own, and there is a card about it below. The clerk must have hung many lamps on it to get this one. But for the story it is enough that both of them sag. And nobody loads nine sacks in no time at all. The miller had put them ready on a ramp, but in truth Oliver would have been even later.
+**The curve that isn't a parabola.** Galileo thought that a hanging chain forms a parabola. Joachim Jungius showed that this is wrong, and his result was printed in 1669, after his death. The true curve was found in 1691, when Jacob Bernoulli had set the problem as a challenge. Leibniz, Huygens and Johann Bernoulli each sent an answer. Huygens had called it "catenary", from the Latin word for a chain. The two curves are easy to confuse, for both of them lie below all their chords.
 
-## On the landing
+*Source: J. J. O'Connor and E. F. Robertson, "Catenary", MacTutor, Famous Curves.*
 
-The gate was shut, and the lamps were out, and the rope hung in the dark and sagged. Oliver had made the poem himself this time. It was the first one, and he read it very fast, to have it behind him.
-
-::: verse
-| I took the ten and the fifteen,
-| I took the middle in between,
-| and thought that I had been so clever.
-| The gate has shut. The sun has set.
-| There sits the flour. No bread yet.
-| I think I could reckon for ever
-|
-| and never see that slow is long.
-| The mean was right. The *what* was wrong.
-:::
-
-"That's good," said Alice. "It limps a bit in the middle."
-
-"That's where the lamp hangs," said Oliver.
-
-They were silent for a while. Below them the pony was eating, slowly, one mouthful after the other.
-
-"Only a closed case opens the gate," said Oliver. "Tomorrow at noon she shuts the book."
-
-"I know."
-
-"I know where the other four songs come from." He said it to the ceiling. "I've known it the whole time."
-
-Alice sat up in bed. She did not ask. She was a person who asked everything, and it cost her a great deal.
-
-"Tomorrow," said Oliver. "Bring a big sheet of paper."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was it? · Mr Jensen from the telephone company**
-
-Johan Ludwig Jensen was born in 1859 in Nakskov in Denmark. He never held a post at a university. In mathematics he mostly taught himself, and to earn his bread he went to a telephone company in Copenhagen. There he was so good that in 1890 he became head of the technical department, and he stayed until 1924. He did his mathematics in his spare time. In 1906 he published a paper on convex functions. In it is the inequality that carries his name today, and many old inequalities turned out to be special cases of it.
+**An inequality from the telephone company.** Johan Jensen never had a post at a university. He worked for the telephone company in Copenhagen until 1924, from 1890 as head of the technical department, and did mathematics in his free time. In 1906 he published the inequality for convex functions that is named after him. Many inequalities that had been proved one at a time turned out to be special cases of it. The one about the square of a mean, which Alice used for the cakes, is among the simplest of them.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Johan Ludwig William Valdemar Jensen", MacTutor.*
-:::
-
-::: card
-**In their own words · The rope that nobody can pull straight**
-
-In 1638 Galileo let three friends talk about guns and ropes. One of them says of a rope stretched level that "the cord always sags and bends and that no force is sufficient to stretch it perfectly straight". He was right. Another one adds that such a rope hangs almost like a parabola, the curve of a thrown stone. On an earlier day of the book it was even a parabola without any almost. In 1669 a book by Joachim Jungius showed that it is not one. Only in 1691 did Leibniz, Huygens and Johann Bernoulli find what it really is. Huygens gave it a name from the Latin word for chain: *catenary*.
-
-*Source: Galileo Galilei, Dialogues Concerning Two New Sciences, translated by H. Crew and A. de Salvio, fourth day; MacTutor, "Catenary".*
-:::
-
-::: links
-**Next tale:** 8.8, *The Portrait of a Curve*. A large sheet of paper, a few questions, and somebody who answers them.
-
-**Look back:** 8.3, *The Fine without a Witness*. There a mean speed was the speed of somebody. Here it was the wrong mean.
-
-**A postcard from the station S9** (Ratio and Rate): *"Dear Oliver, we sell syrup at one to four and at one to nine. If you pour one jug of each together, that does not make one to six and a half. We know this from the complaints. Edmund & Sons, Mixing Branch."*
-
-**In the Math3 Handbook:** N1, section 8.7, definition `def:convex-function`, lemma `lem:mvt-three-chords`, propositions `prop:convex-second-derivative` and `prop:jensen-finite`, example `ex:mvt-jensen`.
-:::
