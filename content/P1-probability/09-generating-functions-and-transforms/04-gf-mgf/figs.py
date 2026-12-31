@@ -11,11 +11,11 @@ ONE = runpy.run_path(str(Path(__file__).parent.with_name('01-gf-pgf') / 'figs.py
 TEXT = {
     'en': dict(
         bell='the bell', book='the family book', bread='the sandwich', wrong='wrong by (minutes)', factor='factor', chance='chance',
-        x='hours', thick='thickness', before='area 1', after='area 2', steps='slope 3 = the mean', wall='here the curve ends: t = 1/3', t='t', m='M(t)',
-        one='area 1', big='area about 1.65', move='moved by 1', days='days', tail='after the factor',
+        x='hours', thick='thickness', before='area under blue: 1', after='whole area under orange: 2', steps='slope 3 = the mean', wall='here the curve ends: t = 1/3', t='t', m='M(t)',
+        one='area 1', big='whole area under orange: about 1.65', move='moved by 1', days='days', tail='after the factor',
         road=[('A rail', 'any value, factor e to the tx'), ('Thickness', 'an integral adds the strips'), ('Slopes at 0', 'all means of the powers'),
               ('The series', 'the same without integrals'), ('Sums', 'the functions multiply'), ('A thick tail', 'infinite: nothing to read')],
-        titles=['The archivist with a sandwich, Alice and Oliver at a table with a tied book, and a bell on the wall beside the door',
+        titles=['The archivist with a sandwich, Alice and Oliver at a table with a closed book, and a bell on the wall beside the door',
                 'A coat hanger with a rail from minus 1 to 2. Tickets 0.3, 0.5 and 0.2 hang at minus 1, at one half and at 2',
                 'Two falling curves over the hours. The lower one has the area 1, the upper one falls half as fast and has the area 2',
                 'A curve that starts low on the left, passes through the height 1 at 0 with a slope of 3, and climbs beside a dashed line at one third',
@@ -24,11 +24,11 @@ TEXT = {
                 'Six boxes: a rail, thickness, slopes at 0, the series, sums, a thick tail']),
     'vi': dict(
         bell='chuông', book='cuốn gia phả', bread='bánh mì', wrong='sai số (phút)', factor='thừa số', chance='xác suất',
-        x='giờ', thick='độ dày', before='diện tích 1', after='diện tích 2', steps='độ dốc 3 = kỳ vọng', wall='đường cong dừng ở đây: t = 1/3', t='t', m='M(t)',
-        one='diện tích 1', big='diện tích khoảng 1,65', move='dời đi 1', days='ngày', tail='sau khi nhân thừa số',
-        road=[('Thanh trượt', 'mọi giá trị, thừa số e mũ tx'), ('Độ dày', 'tích phân cộng các dải'), ('Độ dốc tại 0', 'trung bình của mọi lũy thừa'),
+        x='giờ', thick='độ dày', before='diện tích dưới đường xanh: 1', after='toàn bộ diện tích dưới đường cam: 2', steps='độ dốc 3 = kỳ vọng', wall='đường cong dừng ở đây: t = 1/3', t='t', m='M(t)',
+        one='diện tích 1', big='toàn bộ dưới đường cam: khoảng 1,65', move='dời đi 1', days='ngày', tail='sau khi nhân thừa số',
+        road=[('Thanh trượt', 'mọi giá trị, thừa số e mũ tx'), ('Độ dày', 'tích phân cộng các dải'), ('Độ dốc tại 0', 'kỳ vọng của mọi lũy thừa'),
               ('Chuỗi', 'không cần tích phân nữa'), ('Tổng', 'nhân các hàm với nhau'), ('Đuôi dày', 'vô hạn, không đọc được')],
-        titles=['Ông giữ kho cầm bánh mì, Alice và Oliver bên bàn có cuốn sách buộc dây, chiếc chuông trên tường cạnh cửa',
+        titles=['Ông giữ kho cầm bánh mì, Alice và Oliver bên bàn có cuốn sách đã gấp lại, chiếc chuông trên tường cạnh cửa',
                 'Chiếc móc áo có thanh trượt từ âm 1 đến 2. Các thẻ 0,3; 0,5; 0,2 treo tại âm 1, tại một phần hai và tại 2',
                 'Hai đường cong đi xuống theo số giờ. Đường dưới có diện tích 1, đường trên giảm chậm bằng nửa và có diện tích 2',
                 'Đường cong bắt đầu thấp ở bên trái, qua độ cao 1 tại 0 với độ dốc 3, rồi leo dọc theo đường đứt nét tại một phần ba',
@@ -75,7 +75,7 @@ def draw(lang, t, num):
     s.rect(332, 218, 12, 52, '#8a6a42', INK, 2)
     s.rect(236, 178, 88, 28, '#7b4b5a', INK, 2, r=3)
     s.rect(240, 184, 84, 16, '#fff', INK, 1)
-    s.line(280, 178, 280, 206, '#c79a2b', 4)
+    s.path('M312 184v30l-5 -5l-5 5v-30', '#c79a2b', INK, 1)
     s.text(280, 168, t['book'], size=15)
     s.save('01', lang, next(names))
 
@@ -110,9 +110,10 @@ def draw(lang, t, num):
     area(s, q, lambda x: exp(x / 6) * bell(x), 0, 14, ORANGE, .25)
     area(s, q, bell, 0, 14, BLUE, .4)
     s.text(90, 36, t['thick'], size=15)
-    s.text(*q(1.9, .05), t['before'], bold=True)
-    s.arrow(400, 116, *q(5.4, .11), ORANGE, 1.5, head=8)
-    s.text(406, 112, t['after'], at='start', bold=True)
+    s.arrow(200, 84, *q(.9, .24), BLUE, 1.5, head=8)
+    s.text(206, 80, t['before'], at='start', bold=True)
+    s.arrow(300, 124, *q(4.2, .165), ORANGE, 1.5, head=8)
+    s.text(306, 120, t['after'], at='start', bold=True)
     s.save('03', lang, next(names))
 
     s = Sheet(700, 400)
@@ -141,11 +142,11 @@ def draw(lang, t, num):
     s.arrow(*q(0, .72), *q(1, .72), INK, 2)
     s.text(q(.5, 0)[0], q(0, .75)[1], t['move'], size=15)
     s.text(q(-1.3, 0)[0], q(0, .33)[1], t['one'], at='end', bold=True)
-    s.text(q(1.9, 0)[0], q(0, .52)[1], t['big'], at='start', bold=True)
+    s.text(q(1.75, 0)[0], q(0, .56)[1], t['big'], at='start', bold=True)
     s.save('05', lang, next(names))
 
     s = Sheet(700, 310)
-    q = axis(s, 110, 250, .24, 1.6, range(0, 2001, 500), 615, lambda v: f'{v:,}' if lang == 'en' else str(v))
+    q = axis(s, 110, 250, .24, 1.6, (1, *range(500, 2001, 500)), 615, lambda v: f'{v:,}' if lang == 'en' else str(v))
     for v in (50, 100):
         s.line(*q(0, v), *q(2000, v), PALE, 1)
         s.text(100, q(0, v)[1] + 5, v, GREY, at='end', size=14)

@@ -5,7 +5,7 @@ quote: "Please ring only once. We heard you the first time, and we are looking f
 by: "Notice beside the bell of the archive"
 ---
 
-The bell of the archive rang on average once in three hours, and as it seemed, never while anybody waited for it. On Wednesday afternoon three people waited for it. The family book of the Quinces lay on the table, tied and ready, and somebody was to fetch it.
+The bell of the archive rang on average once in three hours, and as it seemed, never while anybody waited for it. On Wednesday afternoon three people waited for it. The family book of the Quinces lay on the table, closed and ready, with Oliver's ribbon as a bookmark, and somebody was to fetch it.
 
 The archivist knew the waiting time well. It has the law of the lamp that does not get old (chapter 6): however long one has waited, the rest still takes three hours on average. So he unwrapped a sandwich. Oliver, who cannot sit still, wanted to hang the waiting time on the last free hanger. It would show the mean and the spread at once.
 
@@ -47,19 +47,19 @@ A waiting time has no steps, and each exact moment has the chance $0$. What it h
 
 $$M(t)=\int_0^\infty e^{tx}\cdot\tfrac13e^{-x/3}\,dx=\tfrac13\int_0^\infty e^{-\left(\frac13-t\right)x}\,dx$$
 
-The area under $e^{-cx}$ from $0$ on is $\frac1c$ for each positive $c$ (chapter 6). Here $c=\frac13-t$, and $\frac13$ divided by $\frac13-t$ is
+The area under $e^{-cx}$ from $0$ on is $\frac1c$ for each positive $c$ (chapter 6). Here $c=\frac13-t$, and the factor $\frac13$ still stands in front:
 
-$$M(t)=\frac1{1-3t}\qquad\text{for }t<\tfrac13$$
+$$M(t)=\frac{\frac13}{\frac13-t}=\frac1{1-3t}\qquad\text{for }t<\tfrac13$$
 
-For example, $M\left(\frac16\right)=2$. The factor $e^{x/6}$ makes the area twice as large.
+(In the last step, top and bottom are multiplied by $3$.) For example, $M\left(\frac16\right)=2$. The factor $e^{x/6}$ makes the area twice as large.
 
-![Figure 3. Blue: the thickness of the wait, with the area 1. Orange: the same after the factor for t = 1/6, with the area 2.](figs/03-en.svg)
+![Figure 3. Blue: the thickness of the wait. The area under it is 1. Orange: the same after the factor for t = 1/6. The whole area under the orange curve is 2.](figs/03-en.svg)
 
-For $t\ge\frac13$ the factor grows at least as fast as the thickness falls. The strips no longer get thin, and the area is infinite. So the curve ends at $\frac13$.
+For $t\ge\frac13$ the factor grows at least as fast as the thickness falls. The strips no longer get lower, and the area is infinite. So the curve ends at $\frac13$.
 
 ## Slopes, and a way without slopes
 
-The slopes of $\frac1{1-3t}$ are $\frac3{(1-3t)^2}$, then $\frac{18}{(1-3t)^3}$, then $\frac{162}{(1-3t)^4}$. At $t=0$ we read $3$, $18$ and $162$. The mean is $3$ hours, as it should be. The variance is the mean of the square minus the square of the mean, $18-9=9$, so the standard deviation is $3$ hours too.
+Write $\frac1{1-3t}$ as $(1-3t)^{-1}$. Each time one takes the slope, the exponent comes down as a factor, and so does the $-3$ that stands before $t$. The first time this gives $(-1)\cdot(-3)=3$, the second time $(-2)\cdot(-3)=6$, the third time $(-3)\cdot(-3)=9$. So the slopes are $\frac3{(1-3t)^2}$, then $\frac{18}{(1-3t)^3}$, then $\frac{162}{(1-3t)^4}$. At $t=0$ we read $3$, $18$ and $162$. The mean is $3$ hours, as it should be. The variance is the mean of the square minus the square of the mean, $18-9=9$, so the standard deviation is $3$ hours too.
 
 ![Figure 4. The curve of the bell. Its slope at 0 is the mean, and it climbs without end near 1/3.](figs/04-en.svg)
 
@@ -67,18 +67,18 @@ There is a still quicker way. The exponential function is a series, $e^{tX}=1+tX
 
 $$M(t)=1+t\cdot\mathbb E[X]+\frac{t^2}2\cdot\mathbb E[X^2]+\frac{t^3}6\cdot\mathbb E[X^3]+\dots$$
 
-Here $\mathbb E$ means "the mean of". That one may take the mean term by term in an endless series is not self-evident. It is allowed if $M(t)$ is finite in a piece around $0$, to the left and to the right. We take this on trust, and the proof is in the handbook, section 9.4.
+Here $\mathbb E$ means "the mean of". That one may take the mean term by term in an endless series is not self-evident. It is allowed if $M(t)$ is finite in a piece around $0$, to the left and to the right. We take this on trust. The proof is in the Math 3.0 handbook, the textbook behind these tales, in section 9.4.
 
 On the other side, $\frac1{1-3t}$ is a geometric series, $1+3t+9t^2+27t^3+81t^4+\dots$ Now compare, power by power:
 
-| Power of $t$ | The bell has | The series has | So the mean is |
+| Power of $t$ | In $\frac1{1-3t}$ | In the series of means | So the mean is |
 |---|---:|---:|---:|
 | $t$ | 3 | $\mathbb E[X]$ | 3 |
 | $t^2$ | 9 | $\frac12\mathbb E[X^2]$ | 18 |
 | $t^3$ | 27 | $\frac16\mathbb E[X^3]$ | 162 |
 | $t^4$ | 81 | $\frac1{24}\mathbb E[X^4]$ | 1,944 |
 
-One short fraction holds all these means, and nobody had to calculate one more integral.
+One short fraction holds all these means.
 
 ::: {.verse}
 **The Sandwich**
@@ -99,13 +99,13 @@ Does it work for the hill as well, the curve of small errors from chapter 6? Tak
 
 $$tx-\tfrac12x^2=\tfrac12t^2-\tfrac12(x-t)^2$$
 
-You can check it by multiplying out the square on the right. It says something that one can draw. After the factor $e^{tx}$ the hill has moved to the right by $t$, and it is higher by the factor $e^{t^2/2}$. The moved hill alone has the area $1$. So
+You can check it by multiplying out the square on the right. The part $-\frac12(x-t)^2$ is the old hill, moved to the right by $t$. A move does not change an area, so this part gives the area $1$. The part $\frac12t^2$ does not contain $x$. It makes each strip higher by the same factor $e^{t^2/2}$. So the area becomes
 
 $$M(t)=e^{t^2/2}=1+\frac{t^2}2+\frac{t^4}8+\dots$$
 
-![Figure 5. The hill before and after the factor for t = 1. It has moved by 1, and its area is now about 1.65.](figs/05-en.svg)
+![Figure 5. The hill before and after the factor for t = 1. It has moved by 1, and the whole area under it is now about 1.65.](figs/05-en.svg)
 
-There is no $t$ and no $t^3$, so the means of $X$ and $X^3$ are $0$. The mean of $X^2$ is $2\cdot\frac12=1$. And the mean of $X^4$ is $24\cdot\frac18=3$.
+There is no $t$ and no $t^3$, so the means of $X$ and $X^3$ are $0$. The mean of $X^2$ is $2\cdot\frac12=1$. And the mean of $X^4$ is $24\cdot\frac18=3$. The third moment is there to show whether a law leans to one side, and the fourth how heavy its tails are.
 
 ## Sums again, and a law that refuses
 
@@ -123,11 +123,11 @@ At first the tail falls, but then the exponential wins. The area is infinite, an
 
 ## The road so far
 
-![Figure 7. From pegs to a rail, and from one curve to all means.](figs/07-en.svg)
+![Figure 7. From pegs to a rail, and from one curve to the means of all powers.](figs/07-en.svg)
 
 At a quarter to six the bell rang. It was Clement Quince. He put the book under his arm, thanked everybody, and pushed the door of the cupboard shut with his foot. Something fell on the floor and rolled under the table. Alice picked it up. It was a screw.
 
-She turned it between her fingers and thought of the curves. From the hanger of the umbrellas one could take back every ticket. From the curve of the bell we have read means, and only means. If two things have the same curve, do they have the same law? And if they have the same law, are they the same things?
+She turned it between her fingers and thought of the curves. From the hanger of the umbrellas one could take back every ticket. From the curve of the bell we have so far read only means. If two things have the same curve, do they have the same law? And if they have the same law, are they the same things?
 
 ## The mathematical secret
 
@@ -137,7 +137,7 @@ She turned it between her fingers and thought of the curves. From the hanger of 
 >
 > $$M_X(t)=\sum_{j\ge0}\frac{\mathbb E[X^j]}{j!}\,t^j.$$
 >
-> So $M_X'(0)=\mathbb E[X]$, $M_X''(0)=\mathbb E[X^2]$, and the slope taken $j$ times at $0$ is $\mathbb E[X^j]$.
+> So $M_X'(0)=\mathbb E[X]$, $M_X''(0)=\mathbb E[X^2]$, and the $j$-th derivative at $0$ is $\mathbb E[X^j]$.
 >
 > **Sums:** if $X$ and $Y$ are independent, then $M_{X+Y}(t)=M_X(t)\,M_Y(t)$ where both are finite.
 >
