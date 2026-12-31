@@ -23,7 +23,8 @@ THREE = [float(pipe(n, 3)) for n in range(7)]
 FOUR = [float(s) for s in sums(-4, 16)]
 
 if __name__ == '__main__':
-    assert [round(exp(x), 2) for x in MINUTES[:5]] == [1, 2.72, 7.39, 20.09, 148.41] and round(exp(10)) == 22026 and round(exp(9)) == 8103 and round(exp(8)) == 2981
+    assert [round(exp(x), 2) for x in MINUTES[:5]] == [1, 2.72, 7.39, 20.09, 148.41] and round(exp(10)) == 22026
+    assert round(exp(9)) == 8103 and round(exp(8)) == 2981
     assert 485e6 < exp(20) < 486e6
     # the pipes at minutes 1 and 3
     one = [round(float(pipe(n, 1)), 4) for n in range(7)]
