@@ -5,9 +5,9 @@ quote: "Your boat is on the last page you will look at. It always is, because th
 by: "Rule on the wall of the harbour office"
 ---
 
-The harbour pilot had no name. She had never missed it, for whenever somebody on the quay shouted "Pilot!", she was the only one who turned round. Every evening she took her small boat from landing stage to landing stage, all through the harbour, to see that everything was tied up, and she had to be back before dark. This evening she could not start. On the quay stood a man who wanted to know whether boat 58 was in the harbour book, and he had time.
+The harbour pilot had no name. She had never missed it, for whenever somebody on the quay shouted "Pilot!", she was the only one who turned round. Every evening she took her small boat from landing stage to landing stage, all through the harbour, to see that everything was tied up, and she had to be back before dark. This evening she could not start. On the quay stood a man who had bought boat 58 that morning. He wanted to know whether it was in the harbour book, and he had time.
 
-The harbour book lists 1000 boats. Each boat has a number painted on its bow, and the book has one number on each line. The boats stand in it in the order in which they first came in, so boat 37 comes before boat 80, and boat 80 before boat 14. Many numbers are missing, because boats sink, or are sold, or become restaurants.
+The harbour book lists 1000 boats. Each boat has a number painted on its bow, and the book has one number on each line. The boats stand in it in the order in which they first came in, so boat 37 comes before boat 80, and boat 80 before boat 14. Many numbers are missing, because boats sink, or become restaurants.
 
 "How long will it take?" asked the man.
 
@@ -20,11 +20,11 @@ The pilot reads four numbers in a second. Oliver, who follows the lines with his
 | The pilot, four looks in a second | 1000 | 250 seconds, or 4 minutes 10 seconds |
 | Oliver, one look in a second | 1000 | 1000 seconds, or 16 minutes 40 seconds |
 
-The minutes tell us about the reader, and about her glasses, and about the lamp. The number in the middle belongs to the way of searching itself, and it is the same for both. So Alice wrote down looks instead of minutes. One look means: read one number and compare it with 58.
+The minutes depend on the reader, and also on her glasses and the lamp. The number in the middle belongs to the way of searching itself, and it is the same for both. So Alice wrote down looks instead of minutes. One look means: read one number and compare it with 58.
 
-![Figure 1. Two readers go through the same book. The looks are equal, the seconds are not.](figs/01-en.svg)
+![Figure 1. Two readers go through the same book. One look and one second are drawn with the same length. The looks are equal, the seconds are not.](figs/01-en.svg)
 
-A way of working that is written as a finite list of instructions, so that anybody could follow it, is called an **algorithm**. A **step** is one small act that takes a given worker about the same time whenever he does it, for example comparing two numbers. A computer has its steps as well: to add two numbers, to compare them, to read one place of its memory. If you know the steps, each worker can turn them into his own minutes with one multiplication.
+A way of working that is written as a finite list of instructions, so that anybody could follow it, is called an **algorithm**. A **step** is one small act that takes a given worker about the same time whenever he does it, for example comparing two numbers. A computer has its steps as well: to add two numbers, to compare them, to read one place of its memory. If all steps are of one kind, as the looks are here, each worker can turn them into his own minutes with one multiplication.
 
 ## The unlucky man
 
@@ -36,7 +36,7 @@ Oliver proposed the average. Suppose that the boat is in the book and that each 
 
 But a man on a quay does not want to hear what happens to the average man. He wants a promise. So one counts the worst that can happen. The number of lines, here $n=1000$, is called the **size** of the input. The **running time** of an algorithm is the largest number of steps that it takes on any input of size $n$, and it is written $T(n)$. For reading line by line we have $T(n)=n$ looks. That is a promise for each boat, whether it is there or not.
 
-Not every input has only one size. On her round, the pilot stops at each landing stage and looks along each way that begins there. In a harbour with $n$ stages and $m$ ways she makes $n$ stops, but $2m$ looks, because she sees each way twice, once from each end. The cost of such a round is at most some fixed number times $n+m$.
+Sometimes the size consists of two numbers. On her round, the pilot stops at each landing stage and looks along each way that begins there. In a harbour with $n$ stages and $m$ ways she makes $n$ stops, but $2m$ looks, because she sees each way twice, once from each end. If a stop costs her five steps and a look costs one, the round takes $5n+2m$ steps. This is never more than $5$ times $n+m$.
 
 ![Figure 3. A small harbour with 5 landing stages and 6 ways. An orange mark is one look along one way: 12 in all.](figs/03-en.svg)
 
@@ -46,7 +46,7 @@ In the bottom drawer Alice found a second book. It had the same 1000 boats, but 
 
 To let everybody see what she did, she copied fifteen boats on a strip of paper. The number in the middle was 42. Boat 58 has a larger number, and to the left of 42 there are only smaller ones. So the whole left part was done with, and 42 as well. Euclid the cat, who likes a place that nobody needs, sat down on it.
 
-![Figure 4. The search for 58 on the sorted strip. After each look, Euclid sits on the part that is no longer needed.](figs/04-en.svg)
+![Figure 4. The search for 58 on the sorted strip. The grey numbers are no longer needed, and Euclid sits on some of them.](figs/04-en.svg)
 
 | Look | Numbers that are left | The middle | What it says |
 |---|---|---:|---|
@@ -72,7 +72,7 @@ Oliver was delighted, and he did the same with the first book, because it lay on
 | A sorted book makes sure of that.
 
 | But if the numbers stand pell-mell,
-| What he is sitting on, who can tell?
+| What lies beneath him, who can tell?
 | The boat you want may well be there,
 | And he's asleep, and doesn't care.
 :::
@@ -85,15 +85,15 @@ A sentence that is true before the first round, and that each round keeps true, 
 
 ## Ten looks
 
-Now the promise. How many looks can the sorted book need at most? Take the middle number away from 15 numbers, and 7 are left on each side. Take it away from 16 numbers, and there are 8 on one side and 7 on the other. The larger part is never more than half of what we had.
+Now the promise. How many looks can the sorted book need at most? Take the middle number away from 15 numbers, and 7 are left on each side. In a row of 16 numbers two stand in the middle, and Alice always takes the right one of the two. Then 8 are left on the left side and 7 on the right. The larger part is never more than half of what we had.
 
 ![Figure 6. Take away the middle, and no part is longer than half: 15 gives 7 and 7, and 16 gives 8 and 7.](figs/06-en.svg)
 
-So after one look at most 500 of the 1000 boats are left, then 250, then 125. Half of 125 is no whole number, so at most 62, and then 31, 15, 7, 3, 1 and 0. These are ten looks. A boat with a smaller number than all others really needs the ten, because each time the longer part is the one that is left.
+So after one look at most 500 of the 1000 boats are left, then 250, then 125. Half of 125 is no whole number, so at most 62, and then 31, 15, 7, 3, 1 and 0. These are ten looks. A boat with a smaller number than all others really needs the ten: it goes to the left each time, and the left part is never the shorter one.
 
 ![Figure 7. The largest number of boats that can be left after each look. After ten looks there is none.](figs/07-en.svg)
 
-The question "how often can I halve $n$ until nothing is left?" has a short answer. The logarithm $\log_2n$ says to which power one must raise 2 to get $n$. As $2^9=512$ and $2^{10}=1024$, the number $\log_21000$ lies between 9 and 10. Round it down and add one:
+The question "how often can I halve $n$ until nothing is left?" has a short answer. The logarithm $\log_2n$ says to which power one must raise 2 to get $n$. As $2^9=512$ and $2^{10}=1024$, the number $\log_21000$ lies between 9 and 10. Rounded down, it is 9, and so 9 halvings bring 1000 boats down to a single one. In the row above these are the steps from 1000 to 1. But the single boat has to be looked at as well, and that is one look more:
 
 $$T(n)=\lfloor\log_2n\rfloor+1$$
 
@@ -122,7 +122,7 @@ The man got his answer, and the pilot got into her boat, though it was late and 
 | Is read the thousand entries through.
 
 | But sorted numbers, cut in two,
-| Leave one half, not the whole, to you.
+| Leave only half of them to you.
 | Five hundred, then two-fifty, then
 | You never have to look past ten.
 :::
@@ -131,7 +131,7 @@ On the way home Oliver had an idea. If the pilot found a reader who was three ti
 
 ## The mathematical secret
 
-> An **algorithm** is a finite list of instructions that turns an input into an output. Its **running time** $T(n)$ is the largest number of steps that it takes on an input of size $n$.
+> An **algorithm** is a finite list of instructions that leads from an input, for example a list and a number, to an answer. Its **running time** $T(n)$ is the largest number of steps that it takes on an input of size $n$.
 >
 > **Reading line by line** takes at most $n$ looks in a list of $n$ numbers. If the number is in the list, and each place is equally likely, the average is $\dfrac{n+1}2$.
 >

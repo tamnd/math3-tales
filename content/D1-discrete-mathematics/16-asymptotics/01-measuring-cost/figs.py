@@ -22,8 +22,8 @@ TEXT = {
     'vi': dict(
         looks='lần nhìn', seconds='giây', pilot='bác hoa tiêu', oliver='Oliver', first='hàng 1', last='hàng 1000', luck=['58 ở hàng đầu', '58 ở hàng cuối', '58 không có trong sổ'],
         look=['1 lần nhìn', '1000 lần nhìn', '1000 lần nhìn'], round='Lần', found='thấy rồi', stages='5 bến đậu', ways='6 lối nước, 12 lần nhìn', middle='số ở giữa',
-        left='số thuyền còn lại nhiều nhất', after='sau lần nhìn', start='lúc đầu', wrong='đã bỏ, mà 58 ở trong đó', nothing='không còn số nào',
-        road=[('Số phút', 'tùy người làm'), ('Số bước', 'của chính cách làm'), ('Trường hợp xấu nhất', 'lời hứa T(n)'),
+        left='còn nhiều nhất bao nhiêu thuyền', after='sau lần nhìn', start='lúc đầu', wrong='đã bỏ, mà 58 ở trong đó', nothing='không còn số nào',
+        road=[('Số phút', 'tùy người làm'), ('Số bước', 'tùy cách làm'), ('Trường hợp xấu nhất', 'lời hứa T(n)'),
               ('Sổ xếp thứ tự', 'nhìn vào giữa'), ('Bất biến', 'lời hứa của mèo'), ('Mười lần nhìn', 'cho 1000 thuyền')],
         titles=['Hai thanh số lần nhìn dài bằng nhau, 1000, và hai thanh số giây dài 250 và 1000',
                 'Một cuốn sổ 1000 hàng vẽ ba lần: 58 ở hàng 1, ở hàng 1000, và không có trong sổ',

@@ -65,4 +65,6 @@ if __name__ == '__main__':
     assert 10**6 / PILOT == 250_000 and round(250_000 / 3600) == 69
     points = {p for way in ROUND for p in way}
     assert len(points) == 5 and len(ROUND) == 6 and sum(p in way for p in points for way in ROUND) == 12
+    assert all(5 * n + 2 * m <= 5 * (n + m) for n in range(50) for m in range(50))
+    assert lengths(1000).index(1) == 9 == floor(log2(1000)) and 16 - 16 // 2 - 1 == 7  # the right one of the two middle numbers
     print('16.1: all sums agree')
