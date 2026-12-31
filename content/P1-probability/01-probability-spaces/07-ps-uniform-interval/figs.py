@@ -1,89 +1,158 @@
-"""The pictures of P1 1.7: the hour under two lenses, the kitchen with the strip, and the keys on the strip."""
-import math
+"""The six pictures of P1 1.7: a ribbon of an hour, four looks at a moment, the fractions, a needle, two areas."""
+from math import cos, pi, radians, sin
 
-from kit import GOLD, INK, PAPER, RED, SKIN, WOOD, line, person, save, text
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import VISITS, clock, fractions
 
-VIOLET, LIGHT, GREY, LAMP, COPPER = '#7c3aed', '#c9b7ee', '#8b8f98', '#f5cf5b', '#c77b45'
-
-
-def bodmur(x, y, s=1.0, look=1, arm=-60):
-    """The keeper of the hotel: tall, thin and sad, in a dark green tail coat, with his hair combed flat."""
-    a = math.radians(arm); ax, ay, k = 5 + 46 * math.cos(a), -128 - 46 * math.sin(a), '#24483c'
-    return (f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M-5 -52 V-3 H2 M5 -52 V-3 H12" fill="none" stroke="#26262b" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>'
-            f'<path d="M-8 -134 H7 L9 -62 H2 L-6 -34 L-15 -36 L-11 -70 Z" fill="{k}" stroke="{k}" stroke-width="5" stroke-linejoin="round"/><path d="M4 -136 H9 L7 -108 Z" fill="#fff"/><path d="M4 -133 l7 5 v-6 l-7 4 Z" fill="{RED}"/>'
-            f'<line x1="3" y1="-128" x2="{ax:.1f}" y2="{ay:.1f}" stroke="#fff" stroke-width="10" stroke-linecap="round"/><line x1="3" y1="-128" x2="{ax:.1f}" y2="{ay:.1f}" stroke="{k}" stroke-width="7.4" stroke-linecap="round"/><circle cx="{ax:.1f}" cy="{ay:.1f}" r="4.6" fill="{SKIN}"/>'
-            f'<ellipse cy="-156" rx="12.5" ry="18" fill="{SKIN}"/><path d="M-13 -150 C-16 -180 10 -182 12 -164 C4 -168 -4 -168 -8 -162 C-9 -156 -10 -152 -13 -150 Z" fill="#26211f"/>'
-            f'<circle cx="3" cy="-156" r="1.6" fill="{INK}"/><circle cx="9" cy="-156" r="1.6" fill="{INK}"/><path d="M0 -161 l5 -2 M8 -163 l4 2 M3 -145 q4 -4 8 0" fill="none" stroke="{INK}" stroke-width="1.4" stroke-linecap="round"/></g>')
-
-
-def lying(x0, x1, y):
-    """Euclid at his full length, from x0 to x1, on the line y."""
-    w, k = x1 - x0, '#3a3a36'
-    return (f'<g fill="{k}"><path d="M{x0+8} {y} C{x0-2} {y-10} {x0+4} {y-30} {x0+.3*w:.1f} {y-30} C{x0+.5*w:.1f} {y-36} {x1-34} {y-30} {x1-20} {y-14} L{x1} {y-5} V{y} Z"/><circle cx="{x1-24}" cy="{y-29}" r="13"/>'
-            f'<path d="M{x1-36} {y-34} l1 -17 l10 8 Z M{x1-22} {y-41} l9 -9 l3 15 Z"/></g><path d="M{x0+10} {y-5} C{x0-14} {y+2} {x0-6} {y+22} {x0+6} {y+18}" fill="none" stroke="{k}" stroke-width="6" stroke-linecap="round"/>'
-            f'<circle cx="{x1-18}" cy="{y-31}" r="1.8" fill="{GOLD}"/><path d="M{x1-31} {y-30} h5" stroke="{GOLD}" stroke-width="1.4"/>')
-
-
-def pin(x, y, c=RED, s=1.0):
-    return f'<path d="M{x} {y} V{y-13*s:.1f}" stroke="{INK}" stroke-width="1.4"/><circle cx="{x}" cy="{y-15*s:.1f}" r="{3.6*s:.1f}" fill="{c}"/>'
-
-
-# ---- 1: two lenses
-b = ['<rect width="720" height="330" fill="#faf8f3"/>']
-X, W = 40, 640
-rows = [(76, 12, ('8.00', '9.00'), 23 / 60, 1 / 60), (190, 12, ('8.23.00', '8.24.00'), 17 / 60, 1 / 60), (304, 10, ('8.23.17', '8.23.18'), None, None)]
-for k, (y, n, (l, r), p, w) in enumerate(rows):
-    b += [f'<rect x="{X}" y="{y-26}" width="{W}" height="26" fill="{PAPER}" stroke="{INK}" stroke-width="2"/>']
-    b += [line(X + W * i / n, y - (12 if i % (n // 2) else 26), X + W * i / n, y, GREY, 1.2) for i in range(1, n)]
-    b += [text(X, y - 34, l, 16, INK, 'start'), text(X + W, y - 34, r, 16, INK, 'end')]
-    if p is not None:
-        x0, x1, y1 = X + W * p, X + W * (p + w), rows[k + 1][0] - 26
-        b += [f'<path d="M{x0:.1f} {y} L{X} {y1} H{X+W} L{x1:.1f} {y} Z" fill="{LIGHT}" opacity=".3"/>', f'<rect x="{x0:.1f}" y="{y-26}" width="{x1-x0:.1f}" height="26" fill="{VIOLET}"/>']
-b += [pin(X + W * .39, 278, RED, 1.7), f'<path d="M{X+W*.39} 278 V304" stroke="{RED}" stroke-width="1.6"/>', text(X + W * 23.5 / 60, 42, '1/60', 20, VIOLET), text(X + W * 17.5 / 60, 156, '1/3600', 20, VIOLET), text(X + W * .39 + 20, 262, '0', 22, RED)]
-save('7-zoom.svg', 720, 330, b, 'A strip for the hour; one minute of it is drawn as long as the whole hour, and one second of that minute again; a pin stands in the second')
-
-# ---- 2: the kitchen
-b = ['<rect width="720" height="400" fill="#e9dcc3"/>', '<rect y="346" width="720" height="54" fill="#b9a383"/>']
-for k in range(64):
-    x, y = 40 + (k * 71 + 13) % 436, 30 + (k * 29) % 124
-    b += [f'<rect x="{x+3}" y="{y-2}" width="17" height="10" fill="{PAPER}" stroke="{GREY}" stroke-width=".8" transform="rotate({(k*7)%17-8} {x} {y})"/>', f'<circle cx="{x}" cy="{y}" r="2.8" fill="{[RED, VIOLET, GOLD][k%3]}"/>']
-b += [f'<rect x="560" y="236" width="128" height="122" fill="#4d5159" stroke="{INK}" stroke-width="2"/><path d="M660 236 V0 H686 V236" fill="#4d5159" stroke="{INK}" stroke-width="2"/><rect x="582" y="276" width="70" height="44" rx="4" fill="#2b2d31"/><path d="M596 316 q-4 -18 8 -26 q0 10 8 12 q0 -14 12 -20 q-2 14 8 18 q6 6 2 16 Z" fill="#f08a3c"/>']
-b += [f'<path d="M574 234 C560 176 586 160 608 160 C630 160 656 176 642 234 Z" fill="{COPPER}" stroke="{INK}" stroke-width="2"/><path d="M578 200 C556 196 556 178 546 172" fill="none" stroke="{COPPER}" stroke-width="10"/><path d="M582 168 C580 128 636 128 634 168" fill="none" stroke="{INK}" stroke-width="5"/><circle cx="608" cy="156" r="5" fill="{INK}"/>']
-b += [f'<path d="M608 151 C540 96 330 190 {60+440*.32:.1f} 262" fill="none" stroke="{INK}" stroke-width="1.1"/>']
-b += [person('oliver', 292, 356, 1.22, -1, 30), person('alice', 374, 356, 1.22, -1, 52), bodmur(456, 356, 1.16, -1, -40)]
-b += [f'<rect x="24" y="300" width="508" height="14" fill="{WOOD}" stroke="{INK}" stroke-width="2"/><path d="M44 314 V384 M512 314 V384" stroke="{WOOD}" stroke-width="13"/>', f'<rect x="60" y="291" width="440" height="9" fill="{PAPER}" stroke="{INK}" stroke-width="1.4"/>']
-b += [text(46, 298, '8', 19), text(514, 298, '9', 19), lying(60 + 440 * 5 / 60, 60 + 440 * 25 / 60, 293), f'<path d="M{60+440*.32:.1f} 254 V292" stroke="{RED}" stroke-width="3"/>', pin(60 + 440 * 23 / 60 + 26, 291), pin(60 + 440 * .7, 291, GOLD)]
-save('7-kitchen.svg', 720, 400, b, 'A kitchen with a copper kettle and a wall full of pins; on the long table lies a strip from eight to nine, and a black cat lies on a third of it')
-
-# ---- 3: the keys on the strip
-b = ['<rect width="720" height="352" fill="#faf8f3"/>']
-X, W, Y, H = 36, 648, 60, 56
+TEXT = {
+    'en': dict(
+        eight='8.00', nine='9.00', stop='.', part='{} minutes', moment='8.23',
+        looks=['an hour', '6 minutes', '36 seconds', '3.6 seconds'],
+        crack='crack', rim='a quarter of a rim', radius='radius 1', yes='crosses', no='does not cross', x='distance', cover='width covered',
+        alice='Alice: angles alike', oliver='Oliver: widths alike', dist='distance from the crack', cross='crosses',
+        angle='angle', width='width covered',
+        road=[('A ribbon', 'equal lengths alike'), ('Length', 'is the chance'), ('A moment', 'weighs 0'), ('A list', 'weighs 0 too'), ('An hour', 'fits on no list'), ('At random', 'say what is alike')],
+        titles=['A ribbon from 8.00 to 9.00 with three blue stretches of 12, 3 and 9 minutes',
+                'Four ribbons one below the other, each showing a tenth of the one above, with the same moment marked in all of them',
+                'Many lines on a ribbon, one for each fraction with a denominator up to 12. The half is the tallest, then come the thirds and the quarters',
+                'Floor planks with two needles. One lies across a crack, the other lies within a plank',
+                'A rectangle with a hill and a square with a triangle, the parts below the lines coloured. Beside them a quarter of a rim in nine pieces, with their widths on the radius',
+                'Six steps: a ribbon, length, a moment, a list, an hour, at random']),
+    'vi': dict(
+        eight='8:00', nine='9:00', stop=':', part='{} phút', moment='8:23',
+        looks=['một giờ', '6 phút', '36 giây', '3,6 giây'],
+        crack='khe', rim='một phần tư vành', radius='bán kính 1', yes='cắt khe', no='không cắt khe', x='khoảng cách', cover='bề ngang chiếm',
+        alice='Alice: các góc như nhau', oliver='Oliver: các bề ngang như nhau', dist='khoảng cách đến khe', cross='cắt khe',
+        angle='góc', width='bề ngang chiếm',
+        road=[('Dải ruy băng', 'dài bằng nhau thì như nhau'), ('Độ dài', 'chính là xác suất'), ('Một khoảnh khắc', 'nặng 0'), ('Một danh sách', 'cũng nặng 0'), ('Cả một giờ', 'danh sách nào chứa nổi'), ('Ngẫu nhiên', 'cái gì như nhau?')],
+        titles=['Dải ruy băng từ 8:00 đến 9:00 có ba quãng màu xanh dài 12, 3 và 9 phút',
+                'Bốn dải ruy băng xếp chồng, mỗi dải phóng to một phần mười dải bên trên, cùng một khoảnh khắc được đánh dấu trên cả bốn',
+                'Nhiều vạch trên dải ruy băng, mỗi vạch là một phân số có mẫu số đến 12. Vạch một nửa cao nhất, rồi đến các phần ba và phần tư',
+                'Sàn gỗ với hai cây kim. Một cây nằm vắt qua khe, cây kia nằm gọn trong tấm ván',
+                'Một hình chữ nhật có quả đồi và một hình vuông có hình tam giác, phần dưới các đường được tô màu. Bên cạnh là một phần tư vành đĩa cắt làm chín khúc, bề ngang của chúng nối nhau trên bán kính',
+                'Sáu bước: dải ruy băng, độ dài, một khoảnh khắc, một danh sách, cả một giờ, ngẫu nhiên']),
+}
 
 
-def keys(x, w, y, h, lo, hi, first, last, small):
-    """The stretches of the keys first to last, on a strip that shows the part lo to hi of the hour."""
-    r = [f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="#ece8df"/>']
-    for n in range(first, last + 1):
-        a, c = max(lo, 1 - 1 / n), min(hi, 1 - 1 / (n + 1))
-        if c <= a: continue
-        xa, xc = x + w * (a - lo) / (hi - lo), x + w * (c - lo) / (hi - lo)
-        r += [f'<rect x="{xa:.2f}" y="{y}" width="{xc-xa:.2f}" height="{h}" fill="{"#e0762e" if n == 12 else VIOLET if n % 2 else LIGHT}"/>']
-        if xc - xa > small: r += [text(xa + (xc - xa) * (.8 if n == 12 else .5), y + h / 2 + 7, n, 20 if xc - xa > 28 else 13, '#fff' if n % 2 or n == 12 else INK)]
-    return r + [f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="none" stroke="{INK}" stroke-width="2"/>']
+def hour(part, stop):
+    return f'8{stop}{round(clock(part)):02d}'
 
 
-b += keys(X, W, Y, H, 0, 1, 1, 90, 14)
-b += [text(X + W * p, Y - 12, s, 15, INK, a) for p, s, a in ((0, '8.00', 'start'), (.5, '8.30', 'middle'), (2 / 3, '8.40', 'middle'), (.75, '8.45', 'middle'), (1, '9.00', 'end'))]
-lo, hi, Y2 = 54 / 60, 57 / 60, 226
-b += [f'<path d="M{X+W*lo:.1f} {Y+H} L{X} {Y2} H{X+W} L{X+W*hi:.1f} {Y+H} Z" fill="{LIGHT}" opacity=".35"/>'] + keys(X, W, Y2, H, lo, hi, 9, 21, 16)
-u = X + W * ((55 + 14 / 60) / 60 - lo) / (hi - lo)
-b += [f'<path d="M{u:.1f} {Y2-34} V{Y2+H+8}" stroke="{INK}" stroke-width="4"/><circle cx="{u:.1f}" cy="{Y2-38}" r="7" fill="{GOLD}" stroke="{INK}" stroke-width="2"/>']
-b += [text(X + W * p, Y2 + H + 26, s, 15, INK, a) for p, s, a in ((0, '8.54', 'start'), (1 / 3, '8.55', 'middle'), (2 / 3, '8.56', 'middle'), (1, '8.57', 'end'))]
-save('7-keys.svg', 720, 352, b, 'The strip of the hour is cut into stretches for the keys 1, 2, 3 and so on; three minutes near the end are drawn larger, and a needle stands in the stretch of key 12')
+def ribbon(s, t, _):
+    x0, w = 40, 620
+    s.rect(x0, 50, w, 46, SAND, GREY)
+    for a, b in ((float(a), float(b)) for a, b in VISITS):
+        s.rect(x0 + w * a, 50, w * (b - a), 46, BLUE, opacity=.6)
+        s.text(x0 + w * (a + b) / 2, 38, t['part'].format(round(clock(b - a))), BLUE, bold=True, size=15)
+        for v in (a, b):
+            s.line(x0 + w * v, 96, x0 + w * v, 104, INK, 1.5)
+        if clock(b - a) > 5:
+            s.text(x0 + w * a, 122, hour(a, t['stop']), size=14)
+            s.text(x0 + w * b, 122, hour(b, t['stop']), size=14)
+        else:
+            s.text(x0 + w * a - 4, 122, hour(a, t['stop']), at='end', size=14)
+            s.text(x0 + w * b + 4, 122, hour(b, t['stop']), at='start', size=14)
+    s.text(x0, 144, t['eight'], GREY, size=14)
+    s.text(x0 + w, 144, t['nine'], GREY, size=14)
 
-# ---- the still picture of the play
-b = ['<rect width="640" height="250" fill="#faf8f3"/>']
-b += [f'<rect x="{40+560*k/12:.1f}" y="110" width="{560/12:.1f}" height="44" fill="{VIOLET if k in (1, 2, 8) else PAPER}" stroke="{INK}" stroke-width="1.4"/>' for k in range(12)]
-b += [f'<circle cx="{40+560*((k*.6180339+.21)%1):.1f}" cy="{168+(k%4)*8}" r="3" fill="{RED}"/>' for k in range(70)]
-b += [text(40, 100, '8', 20), text(600, 100, '9', 20), text(320, 70, '3/12 = 1/4', 28, VIOLET)]
-save('play-still.svg', 640, 250, b, 'A strip with twelve parts, three of them violet, and red dots below it where the kettle sang')
+
+def looks(s, t, _):
+    x0, w = 160, 500
+    here = 23 / 60
+    for k, name in enumerate(t['looks']):
+        y = 30 + 66 * k
+        s.text(x0 - 14, y + 20, name, at='end', size=15)
+        s.rect(x0, y, w, 30, SAND, GREY)
+        spot = x0 + w * here
+        if k < 3:
+            half = w / 20
+            s.rect(spot - half, y, 2 * half, 30, BLUE, opacity=.45)
+            below = (x0, x0 + w)
+            s.line(spot - half, y + 30, below[0], y + 66, GREY, 1, '4 4')
+            s.line(spot + half, y + 30, below[1], y + 66, GREY, 1, '4 4')
+        s.line(spot, y - 4, spot, y + 34, ORANGE, 2.5)
+        if not k:
+            s.text(spot, y - 10, t['moment'], ORANGE, bold=True, size=15)
+        here = .5
+
+
+def tall(q):
+    """The height of the line of a fraction with the denominator q."""
+    return 300 / q + 6 if q > 1 else 172
+
+
+def crowd(s, t, _):
+    x0, w, y0 = 40, 620, 200
+    for f in fractions(12):
+        x, q = x0 + w * float(f), f.denominator
+        s.line(x, y0, x, y0 - tall(q), BLUE if q < 5 else GREY, 2.5 if q < 5 else 1.5)
+    s.rect(x0, y0, w, 16, SAND, GREY)
+    for p, q in ((0, 1), (1, 1), (1, 2), (1, 3), (2, 3), (1, 4), (3, 4)):
+        s.text(x0 + w * p / q, y0 - tall(q) - 8, f'{p}/{q}' if q > 1 else str(p), BLUE, bold=True, size=15)
+    s.text(x0, y0 + 36, t['eight'], GREY, size=14)
+    s.text(x0 + w, y0 + 36, t['nine'], GREY, size=14)
+
+
+def needles(s, t, _):
+    unit = 92                                              # one inch, the length of the needle
+    ys = (34, 34 + 2 * unit)
+    s.rect(20, ys[0], 660, 2 * unit, SAND)
+    s.line(20, ys[0], 680, ys[0], INK, 3)
+    s.line(20, ys[1], 680, ys[1], INK, 3)
+    s.text(676, ys[0] - 10, t['crack'], at='end', size=15)
+    s.text(676, ys[1] + 22, t['crack'], at='end', size=15)
+    for x, d, deg, colour, word in ((150, .3, 60, ORANGE, t['yes']), (470, .72, 40, BLUE, t['no'])):
+        y = ys[0] + d * unit
+        dx, dy = unit / 2 * cos(radians(deg)), unit / 2 * sin(radians(deg))
+        s.line(x - dx, y + dy, x + dx, y - dy, colour, 5)
+        s.dot(x, y, INK, 4)
+        s.arrow(x, y, x, ys[0] + 2, GREY, 1.5)
+        s.line(x + unit * .95, y - dy, x + unit * .95, y + dy, colour, 2)
+        for v in (y - dy, y + dy):
+            s.line(x + unit * .95 - 5, v, x + unit * .95 + 5, v, colour, 2)
+        s.text(x + unit * .95 + 10, y + 5, t['cover'], colour, at='start', size=14)
+        s.text(x - 12, (y if d > .5 else y + 60) - (40 if d > .5 else 0) + 5, t['x'], GREY, at='end', size=14)
+        s.text(x, ys[1] - 22, word, colour, bold=True)
+
+
+def areas(s, t, num):
+    h, y0 = 130, 186
+    for x0, w, name, colour, ends, below in ((48, 204, t['alice'], ORANGE, ('0°', '90°'), t['angle']), (338, 130, t['oliver'], BLUE, ('0', '1'), t['width'])):
+        s.rect(x0, y0 - h, w, h, SAND, GREY)
+        if colour == ORANGE:
+            top = [(x0 + w * i / 60, y0 - h / 2 * sin(pi / 2 * i / 60)) for i in range(61)]
+        else:
+            top = [(x0, y0), (x0 + w, y0 - h / 2)]
+        s.poly([*top, (x0 + w, y0), (x0, y0)], colour, opacity=.45)
+        s.curve(top, colour, 3)
+        s.text(x0 + w / 2, y0 - h - 18, name, colour, bold=True, size=14)
+        s.text(x0 + w * .74, y0 - 16, '1/π' if colour == ORANGE else '1/4', bold=True)
+        s.text(x0, y0 + 20, ends[0], size=14)
+        s.text(x0 + w, y0 + 20, ends[1], size=14)
+        s.text(x0 + w / 2, y0 + 20, below, GREY, size=14)
+        for v in (0, .5, 1):
+            s.text(x0 - 8, y0 - h * v + (0 if not v else 5), num(v), at='end', size=14)
+        if colour == ORANGE:
+            s.text(x0 + 10, y0 - h + 22, t['dist'], GREY, at='start', size=14)
+    x0, n = 552, 9                                         # the rim in equal steps, and the height of each step on the radius
+    spots = [(x0 + h * sin(pi / 2 * i / n), y0 - h * cos(pi / 2 * i / n)) for i in range(n + 1)]
+    for i, ((xa, ya), (xb, yb)) in enumerate(zip(spots, spots[1:], strict=False)):
+        colour = BLUE if i % 2 else ORANGE
+        s.line(x0, yb, xb, yb, GREY, 1, '3 4')
+        s.line(xa, ya, xb, yb, colour, 4)
+        s.line(x0, ya, x0, yb, colour, 6)
+    s.text(x0 + h / 2, y0 - h - 18, t['rim'], bold=True, size=14)
+    s.text(x0 + h / 2, y0 + 20, t['radius'], GREY, size=14)
+
+
+def draw(lang, t, num):
+    for i, (make, height) in enumerate([(ribbon, 158), (looks, 270), (crowd, 248), (needles, 246), (areas, 220)]):
+        s = Sheet(700, height)
+        make(s, t, num)
+        s.save(f'0{i + 1}', lang, t['titles'][i])
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    s.save('06', lang, t['titles'][5])
+
+
+both(draw, TEXT)

@@ -179,6 +179,6 @@ Cách đọc các ký hiệu: $\lceil x\rceil$ là $x$ làm tròn lên thành s�
 
 ## Ghi chú lịch sử
 
-**Cách sắp xếp kèm một cái nháy mắt.** Nhiều danh sách trong máy tính đã gần đúng thứ tự từ trước khi có ai sắp xếp. Trong mã nguồn của ngôn ngữ Python có một bài viết của Tim Peters về cách tận dụng điều đó. Máy đi qua danh sách một lần, tìm những đoạn đã đúng thứ tự sẵn, đoạn nào ngắn quá thì chèn thêm cho dài, rồi trộn các đoạn lại. Danh sách $N$ thứ mà đã đúng thứ tự từ đầu thì chỉ cần $N-1$ lần so. Ông gọi đó là một cách sắp xếp trộn tự nhiên, ổn định (hai thứ bằng nhau vẫn giữ thứ tự cũ), biết thích nghi (tận dụng thứ tự có sẵn), và đặt cho nó một cái tên khiêm tốn: "timsort (hey, I earned it <wink>)", nghĩa là "sắp xếp kiểu Tim (này, công tôi đấy nhé, nháy mắt)".
+**Cách sắp xếp kèm một cái nháy mắt.** Nhiều danh sách trong máy tính đã gần đúng thứ tự từ trước khi có ai sắp xếp. Trong mã nguồn của ngôn ngữ Python có một bài viết của Tim Peters về cách tận dụng điều đó. Máy đi qua danh sách một lần, tìm những đoạn đã đúng thứ tự sẵn, đoạn nào ngắn quá thì chèn thêm cho dài, rồi trộn các đoạn lại. Danh sách $N$ thứ mà đã đúng thứ tự từ đầu thì chỉ cần $N-1$ lần so. Ông gọi đó là một cách sắp xếp trộn tự nhiên, ổn định (hai thứ bằng nhau vẫn giữ thứ tự cũ), biết thích nghi (tận dụng thứ tự có sẵn), và đặt cho nó một cái tên khiêm tốn: "timsort (hey, I earned it \<wink\>)", nghĩa là "sắp xếp kiểu Tim (này, công tôi đấy nhé, nháy mắt)".
 
 *Nguồn: T. Peters, listsort.txt, trong thư mục Objects của mã nguồn CPython.*
