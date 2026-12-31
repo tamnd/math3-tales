@@ -101,7 +101,7 @@ Với $n=1$, diện tích này là $4b$. Với $n=2$ là $24b^2-2a^2$. Cả hai 
 
 | $n$ | 1 | 2 | 10 | 30 | 40 | 45 |
 |---|---:|---:|---:|---:|---:|---:|
-| diện tích | 28 | 208,8 | 523 843 | 24 475 | 16,4 | 0,16 |
+| diện tích | 28 | 208,8 | 523 843 | 24 476 | 16,4 | 0,16 |
 
 Ngay số 208,8 đã tố cáo ngăn 7, vì số này không nguyên. Nhưng ta muốn khóa mọi ngăn, mà chẳng ai kiểm tra nổi các chữ số thập phân cho tất cả. Vậy hãy nhìn xa hơn về bên phải. Lúc đầu diện tích lớn lên đến phát hoảng. Đi từ một $n$ đến số tiếp theo, ta nhân với một số có trần rồi chia cho $n$, và rốt cuộc $n!$ thắng. Đến $n=45$ thì diện tích là 0,16. Một lần nữa phải có một số nguyên đứng giữa 0 và 1! Với ngăn khác thì có thể phải đi xa hơn, nhưng luôn có một $n$ mà ở đó diện tích đã tụt xuống dưới 1. Vậy *$\pi$ là số vô tỉ.*
 

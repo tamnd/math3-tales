@@ -101,7 +101,7 @@ For $n=1$ this area is $4b$. For $n=2$ it is $24b^2-2a^2$. Both are whole number
 
 | $n$ | 1 | 2 | 10 | 30 | 40 | 45 |
 |---|---:|---:|---:|---:|---:|---:|
-| area | 28 | 208.8 | 523,843 | 24,475 | 16.4 | 0.16 |
+| area | 28 | 208.8 | 523,843 | 24,476 | 16.4 | 0.16 |
 
 Already the 208.8 gives drawer 7 away, because it is not whole. But we want to close all drawers, and nobody can check the decimals for all of them. So look further to the right. The areas grow alarmingly at first. In going from one $n$ to the next we multiply by a number that has a ceiling and divide by $n$, and in the end $n!$ wins. At $n=45$ the area is 0.16. Once more a whole number would have to stand between 0 and 1! For another drawer one may have to go further, but there is always an $n$ at which the area has fallen below 1. So *$\pi$ is irrational.*
 
