@@ -10,18 +10,18 @@ FOUR = (ORANGE, GOLD, GREEN, BLUE)
 FEES = ('0', '1/4', '1/2', '3/4', '1')
 TEXT = {
     'en': dict(
-        upto='up to', bags='bags', time='arrival', fee='fee in sacks', delay='delay in hours', early='early', late='late', quarter='fee at most 1/4', hour='one hour', thick='chance for each sack', area='area 1/2',
+        upto='up to', over='over', h='.', bags='bags', time='arrival', fee='fee in sacks', delay='delay in hours', early='early', late='late', quarter='fee at most 1/4', hour='one hour', thick='chance for each sack', area='area 1/2',
         true='the true delay in hours', watch='the delay on the wet watch', jam='jam', zero='delay 0', ten='steps of 6 minutes', people='passengers', square='square of the mistake', add='added',
         road=[('Fee at most y?', 'the first question'), ('Which delays?', 'on both sides'), ('Their chance', 'gives F'), ('Slope', 'gives the density'), ('Short way', 'factor and all pieces'), ('Test', 'is the area 1?')],
-        titles=['Four boxes for 50 bags with 100, 41, 32 and 27 bags. The first one is buried under a heap', 'Two strips. The fees up to 1/4 come from the middle hour, the other three quarters from narrow pieces on both sides',
-                'The curve of the square from -1 to 1 with a line at the height 1/4 that meets it at -1/2 and 1/2', 'A curve that falls from a great height near 0 to 1/2 at 1. The area from 0 to 1/4 is dark',
+        titles=['Four boxes for 50 bags with 100, 41, 32 and 27 bags. The first one is buried under a heap', 'Above, a strip of time from 3.10 to 5.10. Below, the fees twice, to the left for early boats and to the right for late ones. Bands join each piece of fee to its piece of time. The fees up to 1/4 come from the middle hour, the others from narrow pieces',
+                'The curve of the square from -1 to 1 with a line at the height 1/4 that meets it at -1/2 and 1/2', 'A curve that falls from a great height near 0 to 1/2 at 1. The area from 0 to 1/4 is darker',
                 'A loaf from -1 to 1 with jam of the thickness 1/2 and a loaf from -1 to 3 with jam of the thickness 1/4', 'Eleven equal steps of delay from 0 to 1, and below their squares, which crowd together near 0',
                 'Four bars at 0, 1, 2, 3 passengers above, three bars at 0, 1, 4 below. The bar at 1 is built from two', 'Six steps: question, delays, chance, slope, short way, test']),
     'vi': dict(
-        upto='không quá', bags='túi', time='giờ vào bến', fee='phí tính bằng bao', delay='độ trễ tính bằng giờ', early='sớm', late='muộn', quarter='phí không quá 1/4', hour='một giờ', thick='xác suất tính cho một bao', area='diện tích 1/2',
+        upto='không quá', over='hơn', h='h', bags='túi', time='giờ vào bến', fee='phí tính bằng bao', delay='độ trễ tính bằng giờ', early='sớm', late='muộn', quarter='phí không quá 1/4', hour='một giờ', thick='xác suất trên mỗi bao', area='diện tích 1/2',
         true='độ trễ thật, tính bằng giờ', watch='độ trễ trên đồng hồ ngấm nước', jam='mứt', zero='độ trễ 0', ten='mỗi bước 6 phút', people='số khách', square='bình phương số đệm lệch', add='cộng lại',
-        road=[('Phí không quá y?', 'câu hỏi đầu tiên'), ('Độ trễ nào?', 'ở cả hai phía'), ('Xác suất', 'cho ta F'), ('Độ dốc', 'cho hàm mật độ'), ('Cách ngắn', 'hệ số, đủ mọi mảnh'), ('Phép thử', 'diện tích có là 1?')],
-        titles=['Bốn thùng, mỗi thùng chứa 50 túi, nhận 100, 41, 32 và 27 túi. Thùng đầu bị vùi dưới một đống', 'Hai dải. Phí không quá 1/4 đến từ một giờ ở giữa, ba phần tư còn lại đến từ những mảnh hẹp ở hai phía',
+        road=[('Phí không quá y?', 'câu hỏi đầu tiên'), ('Độ trễ nào?', 'ở cả hai phía'), ('Xác suất', 'cho ta F'), ('Độ dốc', 'cho hàm mật độ'), ('Cách ngắn', 'nhân hệ số, cộng mọi mảnh'), ('Phép thử', 'diện tích có bằng 1?')],
+        titles=['Bốn thùng, mỗi thùng chứa 50 túi, nhận 100, 41, 32 và 27 túi. Thùng đầu bị vùi dưới một đống', 'Phía trên là dải thời gian từ 3h10 đến 5h10. Phía dưới là phí, vẽ hai lần: bên trái cho tàu sớm, bên phải cho tàu muộn. Mỗi mảnh phí có dải màu nối với mảnh thời gian của nó. Phí không quá 1/4 đến từ một giờ ở giữa, các mức khác đến từ những mảnh hẹp',
                 'Đường cong của phép bình phương từ -1 đến 1, và đường ngang ở độ cao 1/4 cắt nó tại -1/2 và 1/2', 'Đường cong đi xuống từ rất cao gần số 0 đến 1/2 tại 1. Diện tích từ 0 đến 1/4 được tô đậm',
                 'Ổ bánh từ -1 đến 1 với mứt dày 1/2, và ổ bánh từ -1 đến 3 với mứt dày 1/4', 'Mười một độ trễ cách đều nhau từ 0 đến 1, và phía dưới là bình phương của chúng, chen chúc gần số 0',
                 'Phía trên là bốn cột ở 0, 1, 2, 3 khách, phía dưới là ba cột ở 0, 1, 4. Cột ở 1 được ghép từ hai cột', 'Sáu bước: câu hỏi, độ trễ, xác suất, độ dốc, cách ngắn, phép thử']),
@@ -33,7 +33,7 @@ def bag(s, x, y):
 
 
 def boxes(t, num):
-    s = Sheet(700, 316)
+    s = Sheet(700, 338)
     for i, n in enumerate(BAGS):
         x, y = 36 + i * 168, 236
         s.rect(x, y - 78, 124, 78, WOOD, opacity=.55)
@@ -45,29 +45,35 @@ def boxes(t, num):
                 for j in range(many):
                     bag(s, x + 62 - (many - 1) * 6 + j * 12, up - row * 13)
         s.path(f'M{x} {y - 78}V{y}H{x + 124}V{y - 78}', stroke=INK, width=2.6)
-        s.text(x + 62, y + 28, f"{t['upto']} {FEES[i + 1]}", size=17)
-        s.text(x + 62, y + 56, f"{n} {t['bags']}", size=17, bold=True)
+        if i:
+            s.text(x + 62, y + 28, f"{t['over']} {FEES[i]},", size=17)
+        s.text(x + 62, y + (50 if i else 28), f"{t['upto']} {FEES[i + 1]}", size=17)
+        s.text(x + 62, y + 80, f"{n} {t['bags']}", size=17, bold=True)
     s.add(kit.person('oliver', 420, 146, .82, -1))
     return s
 
 
 def strips(t, num):
-    s, c, u = Sheet(700, 300), 350, 300
+    s, c, u = Sheet(700, 326), 350, 300
     for k in range(4):
         a, b = EDGES[k] / 60 * u, EDGES[k + 1] / 60 * u
-        s.poly([(c + a, 106), (c + b, 106), (c + (k + 1) * 75, 200), (c + k * 75, 200)], FOUR[k], opacity=.25)
-        for x in (c + a, c - b):
-            s.rect(x, 62, b - a, 44, FOUR[k], INK, 1.3, opacity=.85)
-        s.rect(c + k * 75, 200, 75, 44, FOUR[k], INK, 1.3, opacity=.85)
-    s.line(c, 62, c, 106, FOUR[0], 3)
+        for side in (-1, 1):
+            s.poly([(c + side * a, 106), (c + side * b, 106), (c + side * (k + 1) * 75, 200), (c + side * k * 75, 200)], FOUR[k], opacity=.25)
+            s.rect(c + k * 75 if side > 0 else c - (k + 1) * 75, 200, 75, 44, FOUR[k], INK, 1.3, opacity=.85)
+            if k:
+                s.rect(c + a if side > 0 else c - b, 62, b - a, 44, FOUR[k], INK, 1.3, opacity=.85)
+    s.rect(c - u / 2, 62, u, 44, FOUR[0], INK, 1.3, opacity=.85)
     s.text(c, 90, t['hour'], bold=True)
+    s.line(c, 106, c, 200, INK, 1.2, '4 4')
     for x, w in ((-1, '3.10'), (-.5, '3.40'), (0, '4.10'), (.5, '4.40'), (1, '5.10')):
         s.line(c + x * u, 52, c + x * u, 62, INK, 1.3)
-        s.text(c + x * u, 44, w, size=16)
-    for k in range(5):
-        s.text(c + k * 75, 268, FEES[k], size=16)
-    s.text(50, 136, t['time'], at='start', size=15)
-    s.text(c - 14, 228, t['fee'], at='end', size=15)
+        s.text(c + x * u, 44, w.replace('.', t['h']), size=16)
+    for k in range(-4, 5):
+        s.text(c + k * 75, 268, FEES[abs(k)], size=16)
+    s.text(24, 20, t['time'], at='start', size=15)
+    s.text(c - 150, 294, t['early'], size=16, bold=True)
+    s.text(c + 150, 294, t['late'], size=16, bold=True)
+    s.text(c, 316, t['fee'], size=15)
     return s
 
 
@@ -88,6 +94,7 @@ def rule(t, num):
         s.dot(*p(x, .25), ORANGE, 6)
     s.text(p(0, 1)[0] - 10, p(0, 1)[1] + 5, '1', at='end', size=16)
     s.line(345, 70, 355, 70, GREY, 1.5)
+    s.text(p(0, 0)[0] - 10, p(0, .25)[1] - 8, '1/4', at='end', size=16)
     s.text(364, 40, t['fee'], at='start', size=15)
     s.text(676, 372, t['delay'], at='end', size=15)
     s.text(642, p(0, .25)[1] - 12, t['quarter'], at='end', size=16, bold=True)

@@ -1,6 +1,6 @@
 """The numbers of P1 3.6: the salt boat, whose fee in sacks is the square of its delay in hours."""
 from fractions import Fraction
-from math import exp, log, sqrt
+from math import sqrt
 from random import Random
 
 BAGS = [100, 41, 32, 27]  # fees of 200 salt boats in Oliver's four boxes
@@ -52,11 +52,7 @@ if __name__ == '__main__':
         assert abs(sum(x * x <= y for x in delays) / 40000 - sqrt(y)) < .01
     # the ferryman's mistake at noon: (x - 1)^2
     assert moved(NOON, lambda x: (x - 1) ** 2) == {0: Fraction(3, 8), 1: Fraction(4, 8), 4: Fraction(1, 8)}
-    # minus the logarithm of a fair number
-    fair = [1 - rng.random() for _ in range(40000)]
-    for y in (.5, 1, 2):
-        assert abs(sum(-log(u) <= y for u in fair) / 40000 - (1 - exp(-y))) < .01
-    assert round(1 - exp(-1), 2) == .63
+
     # Think about it
     assert [Fraction(k, 4) ** 2 for k in (1, 2, 3)] == [Fraction(1, 16), Fraction(1, 4), Fraction(9, 16)]
     assert all(abs(F(float(Fraction(k, 4) ** 2)) - k / 4) < 1e-12 for k in (1, 2, 3))
