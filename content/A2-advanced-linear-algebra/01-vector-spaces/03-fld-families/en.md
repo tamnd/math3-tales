@@ -1,249 +1,156 @@
 ---
 title: An Endless Shelf and a Small Basket
+form: 2
+quote: "I am nearly there. I have been nearly there since breakfast."
+by: "Oliver, somewhere along the shelf"
 ---
 
-::: sofar
-**The story so far.** By noon on Saturday the store of the Dark Works must be in order, or the oil carrier will drive on, and then nobody will see Number Eight again. Five shelves stand since yesterday, and two of the four questions on the form have an answer. The third one asks about the jars in front, and on the shelf with the recipes there are rather many of them. Alice has not slept well.
+The basket for the customers of the store is about as large as a hat for a horse. The shelf with the recipes has no end. Between these two facts stands Forsolk, or rather he sits, and on the handle of the basket he has tied a label: *Any jars. Any amounts. Finitely many.*
+
+For he does not keep finished recipes. Who could guess what people will order? On the shelf stand jars, one behind the other as far as the lamp reaches and further, and on them one reads $1$, $x$, $x^2$, $x^3$ and so on. A customer brings an order, takes from some jars what is needed, and mixes it at home. An order is a recipe as in tale 1.2, a polynomial: numbers times powers of $x$, added up. The numbers come from a field that is agreed on, here the fractions, and an amount may be negative.
+
+![Figure 1. The jars on the shelf, and the basket for the order 3 − x + 2x⁴. Of the first jar one takes 3, of the second −1 and of the fifth 2. All the others stay on the shelf.](figs/01-en.svg)
+
+The order $3-x+2x^4$ needs three jars. An order with a thousand terms needs a thousand, and that is a heavy basket, but it is a basket. So the shelf does its work: each recipe has a highest power, and beyond this power no jar is touched.
+
+Then somebody came with an order for the shelf next door, and it looked like the simplest one of the day. Would the basket do for that one too?
+
+## One of each
+
+On the shelf next door lay lists. They were not the short slips with two numbers, but lists that go on without end, one number after the other. The jars in front of it held the simplest of them, those with a single 1:
+
+$$\begin{gathered}e_1=(1,0,0,0,\dots)\\ e_2=(0,1,0,0,\dots)\\ e_3=(0,0,1,0,\dots)\end{gathered}$$
+
+The order was the list $(1,1,1,1,\dots)$, nothing but ones. "One of each," said Oliver, took the basket and went off along the shelf. They heard him for a while, a step and a clink, a step and a clink. Then they did not hear him any more, and the professor sat down with his newspaper.
+
+When Oliver came back, he had 23 jars and could not lift another one. Alice mixed them. The result was a list with 23 ones, and after them came zeros without end. He went again and came back with 43. The list had 43 ones, and after them came zeros without end.
+
+![Figure 2. The order and three baskets. Each basket has a last jar, and behind it there are only zeros.](figs/02-en.svg)
+
+::: {.verse}
+**One of Each**
+
+| He took the first, he took the next,
+|     And one of each came in.
+| At twenty-three his arm gave out,
+|     And there the noughts begin.
+|
+| "A little further, and I'm there!"
+|     He walked till half past ten.
+| The ones had grown by twenty more.
+|     The noughts began again.
 :::
 
-"One thousand, one hundred and ninety-nine," said Alice. "One thousand, two hundred."
+He was not nearly there. With 23 jars there were endlessly many wrong places, and with 43 there were just as many. The arm is not to blame. A basket holds finitely many jars, so one of them stands furthest back on the shelf, and behind its place the mixture has only zeros. What one can fetch from this shelf with these jars are exactly the lists that end in zeros.
 
-It was before breakfast, and she had taken the lamp, a piece of bread and nobody. The jars stood on the shelf a step apart. Each had a cork, a label and a very small spoon, and the label was always *x* with a little number.
+And those are old friends. Write down the amounts of a recipe one after the other, and there is such a list.
 
-She was not the first one here. Somebody had written on the wall with chalk, in a hand that she knew from the barrel. At jar 100 it said *Getting on well.* At jar 200 it said *Getting on well.* At jar 500 it said *Soup*, and at jar 1,000 *I have a cold.* After that it said nothing more.
+| Recipe | Amounts of $1,x,x^2,x^3,x^4,\dots$ |
+|---|---|
+| $3-x+2x^4$ | $(3,-1,0,0,2,0,0,\dots)$ |
+| $1+x$ | $(1,1,0,0,0,0,0,\dots)$ |
+| no recipe | $(1,1,1,1,1,1,1,\dots)$ |
 
-At 1,200 she stood still. To the right of 1,200 stood 1,201. She tried to think of the last jar. It was dusty, she thought, and it had a crooked cork, and she could see it quite well. But when she looked closely, there stood a jar to the right of it.
+Why not allow a basket with endlessly many jars? In other parts of mathematics one does add endlessly many things. But then one has to say what it means that a sum comes closer and closer to something, and for that one needs a ruler. The eight rules of tale 1.2 have no ruler. They know how to add two things, and so three, and so a thousand.
 
-"Have you found the end?" asked Oliver, when she came back.
+What a basket can do has a name. A **linear combination** of some vectors is a sum of finitely many of them, each times a number from the field. All that can be mixed from a family of jars is called its **span**.
 
-"No," said Alice. "And it isn't a long shelf, either. Long is something else."
+## Two bills for one thing
 
-"My uncle said the same," said Forsolk. "Only he used more words."
+Forsolk writes a bill for each basket, and it says how much of which jar. One day a helper had wanted to do people a favour. Beside the jars $1$ and $x$ he put a third one, already mixed: $1+x$. From then on there were quarrels at the door. Two customers had the same thing in the basket and different bills.
 
-## What is in the jars
+![Figure 3. The same mixture 1 + x with two bills. This happens because the third jar can be mixed from the two others.](figs/03-en.svg)
 
-It was a fine grey dust, and it did not look like much. But beside the door stood a glass plate with a line across the middle, and if one threw a spoonful of dust at it, the dust ran together and drew a line of its own. The first jar drew a flat one, the jar *x* a slope, and the jar *x*² a bowl. The jar *x*³ came from below, thought about it in the middle, and went up again.
+A family of vectors is **independent** if each thing that can be mixed from it has only one bill. One can test this on $\mathbf 0$ alone. If some thing has two different bills, take one away from the other. What is left is a bill with amounts that are not all 0, and its mixture is $\mathbf 0$. So a family is independent if and only if the empty basket is the only bill for $\mathbf 0$. For the helper's jars there is another one: one of $1$, one of $x$ and $-1$ of $1+x$. It also counts as a repetition if the same jar stands there twice, because then it does not matter from which of the two one takes.
 
-And if one mixed two spoonfuls, the plate added the heights, place by place.
+A family that is independent and whose span is the whole space is called a **basis**. Then each thing on the shelf can be packed, and in one way only. In A1 a basis had two or three members. Now it may have endlessly many, but each single order uses only a few of them.
 
-A recipe was a card with a row of numbers. The first number was for the first jar, the second for the second, and so on. Oliver took one from the box and read, "Three, minus one, nought, nought, two." So he put three spoons from the first jar into the basket and two from the jar *x*⁴. There was a spoon with a blue handle for taking away. It took out exactly what the other one put in. Nobody had ever explained how.
+| Jars for the recipes | Can each order be packed? | One bill only? | Basis? |
+|---|---|---|---|
+| $1,\ x,\ x^2,\ x^3,\dots$ | yes | yes | yes |
+| $1,\ x,\ 1+x$ | no, not $x^2$ | no | no |
+| $1,\ x^2,\ x^4,\ x^6,\dots$ | no, not $x$ | yes | no |
+| $1,\ x,\ x^2,\dots$ and also $1+x$ | yes | no | no |
+| $1,\ 1+x,\ 1+x+x^2,\dots$ | yes | yes | yes |
 
-![Figure 1. Three jars on the plate, and the recipe with the numbers 3, −1, 0, 0, 2. At each place the heights are added. The jars that have a nought on the card stay shut.](figs/3-plate.svg)
+The last line is a surprise. No jar there, except the first, is a pure power. But the third jar less the second one is $x^2$, and so each power comes out as one jar less the jar before it. And there is only one bill: the largest jar in the basket has a power that none of the others has, so nothing can cancel it.
 
-"The jars are the ones in front," said Alice. "And the recipes stand behind, because one can make them all from the jars. Question three. We've nearly finished!"
+![Figure 4. The jars 1, 1 + x, 1 + x + x² and so on, as rows of amounts. A row less the row above it leaves a single power.](figs/04-en.svg)
 
-Then there was a hiss in the wall, and out of a brass pipe fell a slip of paper. It was from the pump room, where they never have time.
+So a basis is a choice. This is not only a game. Many of the letters that you read in print are drawn from recipes with powers up to $x^3$. For these one could use the jars $1,x,x^2,x^3$. Programs prefer four others, whose amounts one can pull like the corners of a net.
 
-*One of each. Urgent.*
+![Figure 5. Four other jars for the recipes with powers up to x³: their values between x = 0 and x = 1. At each x the four values add up to 1.](figs/05-en.svg)
 
-"One of each *what?*" asked Alice.
+## Can one more jar help?
 
-"Of each jar, it seems," said Forsolk. "They have been told that one should keep a little of everything in the house."
+Could the shelf of the recipes do with finitely many jars? Suppose that somebody chooses some, a hundred perhaps. Among all the powers in them there is a highest one, say $x^{70}$. Then $x^{71}$ cannot be mixed. So the word "endless" stands on this door by right.
 
-"That's the simplest card there is," said Oliver. "One, one, one, one. I don't even need the lamp for it." He hung the basket over his arm. He took a spoonful from the first jar and one from the second, and he went off in high spirits, and they could hear him count. At forty they still heard each number. At a hundred they heard that there was a number. Then they heard the jug under the lift.
+And the other shelf, the one with all the endless lists? Oliver had a plan. If $(1,1,1,\dots)$ cannot be mixed, one puts it on the shelf as a jar of its own. Alice packed some baskets with it. Now the lists could end in fives or in halves, but behind some place they were all constant. The next customer ordered $(1,2,3,4,\dots)$, and there he stood.
 
-![Figure 2. Oliver goes off to fetch one of each. The light goes as far as the fourth power, and the shelf goes further.](figs/3-shelf.svg)
+![Figure 6. With a jar of ones, each mixture is constant from some place on. The list 1, 2, 3, 4, ... never is.](figs/06-en.svg)
 
-"I'll call when I'm at the end!" came a voice from very far away.
+One can put that list on the shelf too. Then one can ask for $(1,4,9,16,\dots)$. Is there an end to it, if we allow jars number 1, 2, 3 and so on, a whole endless row? With fractions as amounts we can say no. There are countably many jars, so there are countably many baskets: one can number them all. But the endless lists cannot be numbered, not even those with only 0 and 1 in them. Volume F1 shows this in the chapter on infinite sets: for each numbered row of lists one writes down a list that differs from the first one at the first place, from the second one at the second place, and so on, and it is missing in the row. So no row of jars, however cleverly chosen, serves this shelf.
 
-Euclid looked after him. Then he lay down in the place where the basket had stood, like somebody who can wait.
+## The road so far
 
-## What was in the drawer
+![Figure 7. The road of this tale. The two questions of a basis have different answers for different jars.](figs/07-en.svg)
 
-Alice had work to do. In Forsolk's drawer lay the orders of forty years, and someone had to see if they could all be made from the jars. She read, and she dipped, and the professor threw the dust at the plate and was delighted each time.
+::: {.verse}
+**The Rule of the Basket**
 
-There was one that said only *Seven*. One was a strip of paper as long as a scarf, from a gentleman who wanted something quite special, and he had used two hundred and twelve jars.
+| A basis has two jobs to do.
+|     The first: it must reach all.
+| The second: there are never two
+|     Good bills for one small haul.
+|
+| And though the jars may never end,
+|     Each order needs a few.
+| Count them and pay and go, my friend:
+|     The shelf will wait for you.
+:::
 
-It became noon, and there was soup. There were four bowls and three spoons in them.
-
-"He must be at two thousand by now," said Forsolk.
-
-"One, one, one," said Alice. She had taken an empty strip, to write the card for the pump room. "One, one, one, one." She wrote quite small. After an arm's length she put the pencil down. She pulled the long strip out of the drawer once more, the one from the gentleman, and looked at its end. Then she looked at the last numbers of all the others.
-
-"Professor Abel," she said, "they all stop."
-
-"What does?"
-
-"The orders. The jars don't stop, but each *order* does. Even this one. After that there's nothing but noughts, and nobody writes them down. That's why one can fill them at all. One goes along the shelf up to the last jar, and then one comes *back*." She held up her strip. "And this one doesn't stop. I can't finish writing it, and Oliver..."
-
-She ran to the shelf. It was one single plank, as far as anybody knew. She took the largest spoon that there was and struck the plank three times. The jars rang, the first ones loudly and the next ones more softly, and the ringing ran away along the shelf, and they could hear it run for a long time.
-
-Then they waited. It was past three when they heard steps. Then came the basket, and it was full to the brim, and behind it came Oliver.
-
-"Why did you *ring?*" he said. "I was nearly there!"
-
-"Which jar were you at?"
-
-"At three thousand and twelve."
-
-"And what stood next to it?"
-
-One could see that Oliver was going to say something. Then one could see that he was not. "Three thousand and thirteen," he said at last. He sat down on a crate.
-
-"It's a good order," said Alice. "It's *one of each up to three thousand and twelve*. It just isn't the one on the slip."
-
-"And if I'd gone on until tonight?"
-
-"Then it would be another good order. But not this one either. You can go as far as you like. You only can't come back with it."
-
-Oliver looked at his feet for a while. They had been right with every step. Then he began to laugh. "My poor basket," he said. "It's not even too small."
-
-He threw a pinch of it at the plate all the same. In the middle the line lay quite calm. At the places one and minus one it went up, like a cat that somebody has trodden on from both sides.
-
-## The river
-
-They sent the pump room a polite word. The answer came at once, and one could see from the writing that somebody was hurt.
-
-*If one of each is too much trouble, then only the river. As drawn.*
-
-On the slip was a drawing. The river under the valley runs along beside the middle pipe, once on the left of it and once on the right, in even bends. At the edge of the paper the drawing stopped, but the pump room had written on the edge, *and so on, for ever.*
-
-"That's *one* thing," said Oliver. "One river. That must be possible. We only need the right card."
-
-He tried. With the jar *x* he got a slope, and it went through the pipe and never came back. With *x*³ as the last jar he got the first bend. With two more jars he got the next one as well, and it was really beautiful. But each time the line followed the river for a while, and then it left the plate, up or down, and did not come back.
-
-"More jars," said Oliver.
-
-What do you think? Is there a card for the river, if one only takes enough jars? Before you read on, look at the old orders. Count how often each of them crosses the middle line, and look at the last jar that was used.
-
-![Figure 3. Four old orders on the plate. The last jar is x, x², x³ and x⁴, and the points show where the line meets the middle line.](figs/3-crossings.svg)
-
-Alice had the old orders in front of her, and the professor had thrown them all at the plate, so she had seen sixty lines that day. "When the last jar is *x*, it goes through the middle once," she said slowly. "With *x*² as the last one it's twice, or once, or not at all. With *x*³ three times at the most. It has to turn round in order to come back, and it seems that each turn costs one more jar." She went through the whole pile. The gentleman with the two hundred and twelve jars had got through the middle nine times, and he would have been allowed two hundred and eleven. "Never more often. Not one."
-
-"And the river goes through it for ever," said Oliver.
-
-"So say a number. Say a last jar, whatever you like."
-
-"Three thousand and twelve," said Oliver. It was a number that he knew personally.
-
-"Then your line can cross the pipe three thousand and twelve times. And at the next bend it has nothing left to turn with, and the river goes on without it." She put the slip down. "It *is* only one thing. But there's no last jar for it. So nobody can fetch it with a basket."
-
-Oliver took a clean slip and wrote, *How far do you pump?*
-
-It hissed. *To the second crossing*, wrote the pump room. *Why?*
-
-It took him until six. The professor knew a rule for the numbers, and for the last jar one could only hold the spoon near the cork. But it was a card with nine jars on it, and it had an end, and as far as the second crossing one could not tell its line from the river with the naked eye. After that it flew off. Nobody in the pump room ever noticed.
-
-![Figure 4. The river and four cards for it. The last jar is x, x³, x⁹ and x¹⁷. Each card follows the river for a while, and the longer card keeps to it longer. In the end each one leaves it.](figs/3-river.svg)
-
-## A word that has got bigger
-
-"In the summer you had a box with red velvet," said Professor Abel. "There were three keys in it. One could make every key of the valley from them, and each of them in one way only."
-
-"A *basis*," said Alice.
-
-"I should like to use the same word for these jars. I wanted to wait and see if you would miss it."
-
-"But that one had three," said Oliver. "One could carry it!"
-
-"Yes," said the professor. "This one, nobody can carry. But for each single order you need only a handful of it. It has turned out that this is enough."
-
-Forsolk had the form against his hat. Behind the third question he wrote *1, x, x², x³ and so on*, and he considered for a long time whether one may write *and so on* to an oil carrier. Behind the fourth one, which wants to know how many jars that is, he wrote *endless*. He wrote it rather small.
-
-"Is it true that you can fill each order in one way only?" asked Alice.
-
-"In forty years nobody has found a second one," said Forsolk.
-
-"That's not a reason," said Alice and Oliver together.
+Oliver put 43 jars back in their places, which took until supper. Forsolk took out a white card for the shelf of the endless lists. On such a card he writes the names of the jars. This time he held the pen in the air. A row that one can number was not enough. Does this shelf have a basis at all?
 
 ## The mathematical secret
 
-A family of vectors is a **basis** of a space if one can make every vector from it, and each in one way only. *Make* has a strict meaning here. One multiplies by numbers and adds, and one may use only **finitely many** vectors of the family at a time. The laws say how to add two things, and so also three thousand. They do not say what a sum without an end should be.
+> Let $V$ be a vector space over a field $F$, and let $(v_i)$ be a family of vectors in $V$, finite or infinite.
+>
+> **Linear combination:** a sum $a_1v_{i_1}+a_2v_{i_2}+\dots+a_nv_{i_n}$ of finitely many members with $a_1,\dots,a_n$ in $F$.
+>
+> **Span:** the set of all linear combinations of the family. It is a subspace of $V$.
+>
+> **Linearly independent:** if $a_1v_{i_1}+\dots+a_nv_{i_n}=\mathbf 0$ for different members of the family, then $a_1=\dots=a_n=0$.
+>
+> **Basis:** a linearly independent family whose span is $V$. A family is a basis if and only if each $v$ in $V$ is a linear combination of it in exactly one way.
+>
+> **Example:** the powers $1,x,x^2,\dots$ are a basis of $F[x]$, the space of the polynomials, and no finite family is one.
+>
+> **Example:** the span of $e_1,e_2,e_3,\dots$ in the space of all endless lists is the set of the lists that have only zeros from some place on.
 
-So a basis may be endless, but each order from it has an end. For the polynomials the basis is $1, x, x^2, x^3, \dots$ In it, $3 - x + 2x^4$ has the numbers
+How to read the signs: $v_{i_1}$ is the first member that one takes out of the family, whatever its number $i_1$ is on the shelf. The empty family counts as independent, and its span is $\{\mathbf 0\}$. "Exactly one way" means that the members which are used, with amounts that are not 0, are the same each time, and so are the amounts.
 
-$$3,\ -1,\ 0,\ 0,\ 2,\ 0,\ 0,\ 0,\ \dots$$
+## Alice's notebook
 
-and from some place on there are only noughts. The list $1, 1, 1, 1, \dots$ has no such place. It is not a polynomial.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Linear combination | A basket with finitely many jars | To say what "mixed from" means |
+| Span | Everything that can be carried home | Which orders are possible |
+| Independent | One bill for one thing | To compare two results by their amounts |
+| Basis | Both together | To turn a vector into numbers |
+| Lists that end in zeros | Oliver with 23 ones | The difference between "all" and "finitely many of them" |
 
-Now the river. If a polynomial $p$ is nought at the place $a$, one can split off a factor: $p(x) = (x - a) \cdot q(x)$, and the last jar of $q$ is one lower. With $n$ as the last jar one can do that at most $n$ times. So a polynomial that is not nought itself **meets the middle line at most as many times as its highest power says**. A line that crosses it for ever is not a polynomial.
+## Think about it
 
-The same sentence answers Alice's last question. Suppose that two different baskets draw the same line. Take one away from the other. Something is left in the basket, and it has a last jar. But its line lies on the middle line everywhere, and so it meets it endlessly often. That cannot be. So there is only one way.
+1. Pack $7+6x+4x^2$ with the jars $1$, $1+x$ and $1+x+x^2$.
+2. Are the three jars $1-x$, $x-x^2$ and $1-x^2$ independent?
+3. A shelf holds all endless lists that are constant from some place on. Find a basis for it.
 
-::: verse
-| The shelf has no end, but the order has one,
-| or else it's an errand that never gets done.
-| Walk on past a thousand, a thousand and two:
-| there's one more beside it, and that one is new.
-| So ask for a great deal, and never for more
-| than somebody's arm can bring back to the door.
-
-*Chalked on the wall at jar 1,000, under "I have a cold". It is in Alice's hand.*
+::: {.answers}
+**Answers.** 1. Only the third jar has $x^2$, so take 4 of it. That gives $4+4x+4x^2$, and $3+2x$ is missing. Take 2 of the second jar, which gives $2+2x$, and 1 of the first. The bill is 1, 2, 4. 2. No. The first and the second jar together are the third: $(1-x)+(x-x^2)=1-x^2$. 3. The jars $e_1,e_2,e_3,\dots$ and the list $(1,1,1,\dots)$. If a list is constantly $c$ from some place on, take $c$ of the list of ones. What is still missing is a list that ends in zeros, and for that finitely many jars $e_i$ are enough. There is one bill only: the number $c$ can be read off from the far end of the list, and then the rest is fixed.
 :::
 
-## Try it at home: two questions for a secret recipe
+## History notes
 
-Ask somebody to think of a recipe with whole numbers and without the blue spoon, for example $2 + 5x^2 + x^3$. It may have a hundred jars. You are going to guess it with only two questions.
+**Calculating with the unknown.** Al-Samawal grew up in Baghdad in the twelfth century, and he began with mathematics at about thirteen. In his book al-Bahir he worked with $x$, $x^2$, $x^3$ and further powers, and also with the powers of one divided by $x$. He added, subtracted, multiplied and divided such expressions. He wrote that one can work on unknowns with all the tools of arithmetic, in the same way as the arithmetician works on known numbers. He also calculated with 0 and with negative numbers. If one takes a positive amount away from an empty power, he said, the same amount is left, negative. This is Forsolk's shelf: one amount for each jar.
 
-First you ask, "What comes out if you put in 1 for *x*?" Here it is 2 + 5 + 1 = 8. This is less than 10, so your second question is, "And for 10?" Here it is 2 + 500 + 1,000 = 1,502. Read it from the back: 2, 0, 5, 1. That is the recipe.
-
-If the first answer has two digits, ask for 100 in place of 10, and read the second answer from the back in pairs of digits. It always works. The first answer tells you that no number in the recipe is larger than it, and so the numbers cannot get in each other's way.
-
-::: {.play #small-basket}
-![](figs/play-still.svg)
-
-**Fill the basket.** The dotted line is the order. Take spoons from the jars or take them away again until your line lies on the dotted one. There are five orders. For one of them the jars that you have are not enough, whatever you do. Say so when you know it, and look at the middle line for a reason. *On paper: make a table with the places −2, −1, 0, 1, 2 and add the rows of the jars.*
-:::
-
-## Puzzles
-
-1. A tidy person has mixed the jars in front. The first one holds 1, the second one 1 + *x*, the third one 1 + *x* + *x*², and so on, always one more. How do you get *x*² alone? How do you fill the order 3 − *x* + 2*x*⁴?
-2. Forsolk finds a second jar with *x*³ behind the first one and puts it in front as well. Now which part of the third question goes wrong?
-3. Think of an endless row of lamps with a switch at each. All are out. You may press as many switches as you like, but you must be back for supper. Can you reach a row in which every second lamp is lit?
-
-::: answers
-**1.** Take one of the third jar, and take away one of the second. For the order: *x*⁴ is the fifth jar less the fourth, and *x* is the second less the first. So 3 − *x* + 2*x*⁴ is 4 of the first, −1 of the second, −2 of the fourth and 2 of the fifth. **2.** Each order can still be filled, but not in one way only. One spoon of *x*³ can come from the left jar or from the right one, or two from the left with one taken away on the right, and so on. **3.** No. You would have to press every second switch, and before supper you can press only a finite number of them.
-:::
-
-## Where the story is not quite true
-
-There are places where one adds without end. If the first spoon is 1 and each one is half of the one before, the sum comes nearer and nearer to 2, and one can say what "nearer" means. For the river there is even a card without an end, and it is right at every place: $x - \frac{x^3}{6} + \frac{x^5}{120} - \dots$ You will find it in the calculus volume. But for this one needs more than the ten laws. One needs to know what *near* is, and the store knows nothing about it.
-
-And there is not enough wood in the world for the shelf. It only means that nobody will ever have to tell you, "Sorry, that power has run out."
-
-## On the landing
-
-The pump room sent a last slip. *River received. Fits well.* Oliver put it in his pocket, next to his plaster.
-
-"What do we do tomorrow, Mr Forsolk?" asked Alice.
-
-"The rods," said Forsolk. He took a sip of soup, and it was a very long one. "Nothing stands in front there. There ought to be some rods from which one can make all the others. But nobody has ever set them up."
-
-"Nobody has looked?"
-
-"My uncle began a list."
-
-
-"A list!" said Oliver. He stretched out his legs, and he moved his toes carefully. "This time I don't have to walk at all. I only have to sit there and write. I bet you I'll have it by supper."
-
-"What do you bet?" asked Alice.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · The organ that promised too much**
-
-In the 1930s Laurens Hammond sold an electric organ. A player mixes its tones from a few simple ones, with a small bar for each of them. The Federal Trade Commission in the United States complained in 1937: the firm said that it had an "infinite number" of tones. There was even a test in the chapel of the University of Chicago, against an organ with pipes that cost 75,000 dollars. The thirty listeners could not see which one was playing, and they were wrong ten times out of thirty. A year later the firm was allowed to go on saying "organ", but it had to give up "infinite". The instrument could make only 253 million tones.
-
-*Source: "The Hammond Story", Theatre Organ Home Page, theatreorgans.com.*
-:::
-
-::: card
-**Who was it? · Curves that nobody was to see**
-
-In 1959 Paul de Casteljau, a young mathematician at the car maker Citroën, wrote a report. In it he described the curves of a car by polynomials with only a few numbers, so that a machine could cut them. The firm kept it secret. At the rival firm Renault, Pierre Bézier found his own way to such curves, and from 1966 on he printed it. So today the curves have his name. The simple rule with which a computer can draw them has de Casteljau's.
-
-*Source: Andreas Müller, "A tour d'horizon of de Casteljau's work", Computer Aided Geometric Design 113, 2024.*
-:::
-
-::: links
-**Next tale:** 1.4, *The List That Nobody Can Read Out*, where Oliver sits down and writes.
-
-**Look back:** A1 5.3, *The Red Velvet Box*. There a basis has three keys, and one can carry it home.
-
-**A postcard from the station N7** (Functional Analysis): *"Dear Oliver, out here we do fill orders without an end. One only has to take smaller and smaller spoons. The sea is always nearly full, and we have learned to live with that. Edmund & Sons, Ocean Branch."*
-
-**In the Math3 Handbook:** A2, section 1.3, the definition `def:fld-basis-family`, the figure `fig:fld-polynomial-basis`, the proposition `prop:fld-sequences-no-countable-basis`, and the example `ex:fld-polynomials-as-sequences`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Ibn Yahya al-Maghribi Al-Samawal", MacTutor, University of St Andrews.*
