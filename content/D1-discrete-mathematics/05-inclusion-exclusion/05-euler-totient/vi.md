@@ -115,7 +115,7 @@ Vậy tỉ lệ chỉ phụ thuộc vào việc $n$ chia hết cho những số 
 
 ## Thêm một lá nữa
 
-$96$ nhãn dài đã viết xong. Mực trong lọ chỉ còn cao bằng một đốt ngón tay. Đúng lúc ấy nắp thùng thư kêu lạch cạch, và một lá nữa rơi vào.
+$96$ nhãn dài đã viết xong. Mực trong lọ chỉ còn cao bằng bề ngang một ngón tay. Đúng lúc ấy nắp thùng thư kêu lạch cạch, và một lá nữa rơi vào.
 
 Bây giờ có $361$ lá. Thêm một lá thì có là bao, Oliver nghĩ, một hai nhãn chứ mấy. Rồi cậu đi tìm các số nguyên tố là ước của $361$. Số này không chia hết cho $2$, cho $3$, cho $5$, cũng không chia hết cho $7$, $11$, $13$ hay $17$. Nhưng $361=19\cdot19$. Chỉ có mỗi số nguyên tố $19$, mà $19$ thì cứ mười chín số mới gạch được một:
 

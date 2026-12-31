@@ -87,7 +87,7 @@ def swing(t, num):
         s.line(56, y, 680, y, PALE, 1)
         s.text(48, y + 5, num(v, 1), GREY, 'end', 14)
     points = [at(n, float(share(n))) for n in range(1, 11)]
-    for n, (a, b) in enumerate(zip(points, points[1:]), 1):
+    for a, b in zip(points, points[1:], strict=False):
         s.line(*a, *b, BLUE if b[1] < a[1] else ORANGE, 3)
     for n, (x, y) in enumerate(points, 1):
         s.dot(x, y, INK, 6)

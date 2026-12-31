@@ -140,7 +140,7 @@ Khách về hết rồi, ngọn đèn vẫn còn ngẫm nghĩ:
 ::: {.verse}
 **Ngọn đèn làm tính**
 
-| Một rồi bớt một thành không,
+| Một trừ đi một, số không,
 | Cộng thêm một nửa, chớ mong đứng chờ.
 | Bớt đi phần sáu, bấy giờ
 | Lại thêm phần nữa, như tờ giấy thôi.

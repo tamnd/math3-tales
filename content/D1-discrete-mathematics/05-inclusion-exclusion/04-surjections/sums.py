@@ -18,7 +18,7 @@ def full(way, k=3):
 def parts(n):
     """All the divisions of the letters 1 to n into three parcels without names, none empty."""
     seen = {frozenset(frozenset(i + 1 for i in range(n) if w[i] == p) for p in range(3)) for w in product(range(3), repeat=n) if full(w)}
-    return sorted((sorted(sorted(b) for b in d) for d in seen))
+    return sorted(sorted(sorted(b) for b in d) for d in seen)
 
 
 def sizes(way):

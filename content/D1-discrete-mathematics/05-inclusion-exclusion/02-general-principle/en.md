@@ -82,8 +82,8 @@ That is the whole secret. Each damaged letter counts $0$ times and each sound le
 
 | The lists were dancing, two by two,
 |     Along the drying line.
-| "I have one fault the more than you,"
-|     Said one, "so your hand in mine.
+| "I carry one fault more than you,"
+|     Said one. "Your hand in mine!
 |
 | I am a minus, you a plus,
 |     And let us turn and bow,

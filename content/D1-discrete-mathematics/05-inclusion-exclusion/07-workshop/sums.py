@@ -51,7 +51,8 @@ if __name__ == '__main__':
     print('evening', EVENING)
     share = {n: Fraction(wrong(n), factorial(n)) for n in range(1, 11)}
     assert share[1] == 0 and share[2] == Fraction(1, 2) and max(share.values()) == share[2]
-    assert sorted(share, key=share.get, reverse=True)[:3] == [2, 4, 6] and [f'{float(share[n]):.3f}' for n in (3, 4, 5, 6, 10)] == ['0.333', '0.375', '0.367', '0.368', '0.368']
+    assert sorted(share, key=share.get, reverse=True)[:3] == [2, 4, 6]
+    assert [f'{float(share[n]):.3f}' for n in (3, 4, 5, 6, 10)] == ['0.333', '0.375', '0.367', '0.368', '0.368']
     # third experiment
     row = [m for m in WHITE if m <= 30]
     assert row == [1, 7, 11, 13, 17, 19, 23, 29] and len(WHITE) == 32 and all(30 - m in row for m in row)
@@ -59,7 +60,9 @@ if __name__ == '__main__':
     assert LAST == [7, 49, 77, 91, 119]
     left = [m for m in WHITE if m not in LAST]
     assert len(left) == 27 and [level(120, (2, 3, 5, 7), j) for j in (1, 2, 3, 4)] == [141, 56, 8, 0] and 120 - 141 + 56 - 8 == 27
-    assert [120 // d for d in (2, 3, 5, 7)] == [60, 40, 24, 17] and [120 // d for d in (6, 10, 14, 15, 21, 35)] == [20, 12, 8, 8, 5, 3] and [120 // d for d in (30, 42, 70, 105)] == [4, 2, 1, 1]
+    assert [120 // d for d in (2, 3, 5, 7)] == [60, 40, 24, 17]
+    assert [120 // d for d in (6, 10, 14, 15, 21, 35)] == [20, 12, 8, 8, 5, 3]
+    assert [120 // d for d in (30, 42, 70, 105)] == [4, 2, 1, 1]
     assert left[0] == 1 and all(prime(m) for m in left[1:]) and sum(map(prime, range(121))) == 26 + 4 == 30 and 11 * 11 == 121
     assert 30 * 4 == 120 and Fraction(8, 30) * 120 == 32
     # the puzzles

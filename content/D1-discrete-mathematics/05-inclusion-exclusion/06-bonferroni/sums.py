@@ -29,7 +29,8 @@ if __name__ == '__main__':
     for m in range(1, 30):
         for t in range(1, 30):
             assert counted(m, t) - 1 == (-1) ** (t + 1) * comb(m - 1, t)
-    assert [[counted(m, t) for t in range(1, 6)] for m in range(1, 6)] == [[1, 1, 1, 1, 1], [2, 1, 1, 1, 1], [3, 0, 1, 1, 1], [4, -2, 2, 1, 1], [5, -5, 5, 0, 1]]
+    table = [[counted(m, t) for t in range(1, 6)] for m in range(1, 6)]
+    assert table == [[1, 1, 1, 1, 1], [2, 1, 1, 1, 1], [3, 0, 1, 1, 1], [4, -2, 2, 1, 1], [5, -5, 5, 0, 1]]
     assert [comb(4, j) for j in range(5)] == [1, 4, 6, 4, 1] and [comb(3, j) for j in range(4)] == [1, 3, 3, 1]
     assert [1, 1 - 4, 1 - 4 + 6, 1 - 4 + 6 - 4, 1 - 4 + 6 - 4 + 1] == [1, -3, 3, -1, 0]
     # the errors, from the letters themselves

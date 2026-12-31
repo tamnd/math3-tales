@@ -2,7 +2,7 @@
 from itertools import permutations
 
 import kit
-from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
 from sums import WAYS, full, onto, parts
 
 SORTER = ('edmund', dict(coat='#3c4f63', hair='#8f8a82'))
