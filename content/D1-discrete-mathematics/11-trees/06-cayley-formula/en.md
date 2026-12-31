@@ -5,21 +5,21 @@ quote: "I have sent sad messages and messages of love, but never one that was al
 by: "The clerk of the telegraph office on Cal"
 ---
 
-At the telegraph office on Cal each number costs one crown, and the clerk counts with one pencil in his hand and another behind his ear, in case the first one makes a mistake. Oliver had to send a net. Dallisk was at home in her ropewalk on the other side of the bay, and she wanted to know which islands the cables join, for she writes down all her work in a book. To make it short, the islands had got numbers in the order of the alphabet: Arn is 1, Bor is 2, Cal 3, Dun 4, Eld 5, Fyr 6 and Gor 7.
+The telegraph on Cal has only seven keys, for the digits 1 to 7. Each digit costs one crown, and gaps cost nothing, because the machine does not send them. The clerk counts with one pencil in his hand and another behind his ear, in case the first one makes a mistake. Oliver had to send a net. Dallisk was at home in her ropewalk on the other side of the bay, and she wanted to know which islands the cables join, for she writes down all her work in a book. Because of the seven keys the islands had got numbers in the order of the alphabet: Arn is 1, Bor is 2, Cal 3, Dun 4, Eld 5, Fyr 6 and Gor 7.
 
-Oliver wrote *12 25 45 56 36 67*, that is, from 1 to 2, from 2 to 5, and so on. Twelve numbers, twelve crowns. He looked into his purse and asked whether it could be done for less.
+Oliver wrote *12 25 45 56 36 67*, that is, from 1 to 2, from 2 to 5, and so on. Six cables with two digits each make twelve digits, and twelve crowns. He looked into his purse and asked whether it could be done for less.
 
-This depends on how many nets there are. If there were only two, one number would be enough to say which one is meant. If there are very many, then a short telegram has no room for them.
+This depends on how many nets there are. If there were only two, one digit would be enough to say which one is meant. The more nets there are, the longer the telegram has to be.
 
 ## Sixteen nets
 
-So let us count, and first for four islands. Each two of them may be joined by a cable. A net is a graph, dots and lines, and the drawing does not matter: two nets are the same if they have the same list of cables, and if one cable is different, they are two nets. The islands have numbers and do not change places. And a net is a tree, so it has three cables and no ring.
+So let us count, and first for four islands. Each two of them may be joined by a cable. Two nets are the same if they have the same list of cables, and if one cable is different, they are two nets. The islands have numbers and do not change places. And a net is a tree, so it has three cables and no ring.
 
 ![Figure 1. All nets on four islands: four stars and twelve rows.](figs/01-en.svg)
 
-There are two forms. Either one island has a cable to each of the three others. This is a star, and there are four, one for each middle. Or the islands lie in a row, one behind the other. Four islands can be put in a row in $4\cdot 3\cdot 2\cdot 1=24$ ways, but each row can be read from both ends, so there are $12$. Another form is not possible, for either some island has three cables or none has more than two. Together that makes $16$ nets.
+There are two forms. Either one island has a cable to each of the three others. This is a star, and there are four, one for each middle. Or the islands lie in a row, one behind the other. Four islands can be put in a row in $4\cdot 3\cdot 2\cdot 1=24$ ways, but each row can be read from both ends, so there are $12$. Another form is not possible, for either some island has three cables, and then the net is a star, or none has more than two, and then one can only walk on from island to island. Together that makes $16$ nets.
 
-For two islands there is one net. For three there are three, since one can choose which island is in the middle. So the list begins with $1,3,16$. Whoever likes patterns sees $3=3^1$ and $16=4^2$, and expects $5^3=125$ for five islands. But three numbers are no reason. And why should it be powers? $4^2$ is the number of telegrams with two numbers, if each of them can be 1, 2, 3 or 4. That sounds as if each net on four islands had a telegram with two numbers of its own. Then one could count telegrams instead of nets. But how does a net with six numbers fit into two?
+For two islands there is one net. For three there are three, since one can choose which island is in the middle. So the list begins with $1,3,16$. Whoever likes patterns sees $3=3^1$ and $16=4^2$, and expects $5^3=125$ for five islands. But three numbers are no reason. And why should it be powers? $4^2$ is the number of telegrams with two digits, if each of them can be 1, 2, 3 or 4. Perhaps each net on four islands has a telegram with two digits of its own. But written in Oliver's way, a net of three cables needs six digits. How can two be enough?
 
 ## How to write a net
 
@@ -37,7 +37,7 @@ This is what it gives for the net of Oliver:
 | 4, 7 | 4 | **5** |
 | 5, 7 | 5 | **6** |
 
-![Figure 2. The five steps. The leaf that goes is white and its cable is orange. Below each map stands the telegram so far.](figs/02-en.svg)
+![Figure 2. The five steps, and in the last picture the two islands that are left. The leaf that goes is white and its cable is orange. Below each map stands the telegram so far.](figs/02-en.svg)
 
 Then 6 and 7 are left. They must be joined, so nobody has to write it. The telegram says *2 5 6 5 6* and costs five crowns. For $n$ islands it has $n-2$ numbers.
 
@@ -45,16 +45,16 @@ Then 6 and 7 are left. They must be joined, so nobody has to write it. The teleg
 **How to Write a Net**
 
 | The smallest leaf is taken down,
-|     Its neighbour's name you write.
-| When only two are left, you stop,
-|     And send it off tonight.
+|     Its neighbour's name you write,
+| And then the next, till two are left
+|     With one last cable tight.
 :::
 
 ## How to read it
 
-Oliver was not content. "You write where the leaf hung," he said, "but not which leaf it was!" He had put his finger on the point. Is the number of the leaf lost?
+Oliver was not content. "You write where the leaf hung," he said, "but not which leaf it was!" Is the number of the leaf lost?
 
-It is not. When is the number of an island written down? Each time when one of its neighbours is taken away while it stays itself. At the end it goes as a leaf, or it is one of the last two, and in both cases it has one neighbour left. So it is written once less than it has cables. *Eld* with three cables is written twice, *Bor* with two cables is written once, and a leaf is never written. **The leaves are the numbers that are missing in the telegram.**
+It is not. Look at Eld in the table. It has three cables. The leaf 2 hung on it and was taken away, so a 5 was written. The leaf 4 hung on it and was taken away, so another 5 was written. Then Eld itself was a leaf and went, and its last cable gave no 5. So it is with every island: each neighbour that goes before it gives its number once, and one neighbour is always left over, because the island goes as a leaf or is one of the last two. An island is written once less than it has cables. *Eld* with three cables is written twice, *Bor* with two cables is written once, and a leaf is never written. **The leaves are the numbers that are missing in the telegram.**
 
 Now Dallisk can read. She writes down 1 to 7 and holds *2 5 6 5 6* beside it. The numbers 1, 3, 4 and 7 are missing, and the smallest of them is 1. So 1 was the first leaf, and it hung on 2. She strikes out the 1 and the first number of the telegram, and what is left is the telegram of the smaller net. The same question comes again.
 
@@ -67,17 +67,28 @@ Now Dallisk can read. She writes down 1 to 7 and holds *2 5 6 5 6* beside it. Th
 | 6 | 5, 7 | 5 to 6 |
 | nothing | 6, 7 | 6 to 7 |
 
-Here are the six cables again. At no step did she have a choice, so no other net has this telegram.
+Here are the six cables again. At no step could she choose, so no other net has this telegram.
 
 ## The number of the baker
 
-In the evening something came over the wire that nobody had sent to her: *4 4 1 4 7*. It was the telephone number of the baker on Gor, and the clerk had pressed the wrong key. Dallisk did not know this. She sat down, read it, and drew a net. She put the islands round a circle, for the drawing does not matter.
+In the evening something came over the wire that nobody had sent to her: *4 4 1 4 7*. It was the telephone number of the baker on Gor, and the clerk had pressed the wrong key. Dallisk did not know this. She sat down, read it as before, and drew a net. Because she knew nothing about the places, she put the islands round a circle.
+
+| Rest of the telegram | Missing in it | Cable |
+|---|---|---|
+| 4 4 1 4 7 | 2, 3, 5, 6 | 2 to 4 |
+| 4 1 4 7 | 3, 5, 6 | 3 to 4 |
+| 1 4 7 | 5, 6 | 5 to 1 |
+| 4 7 | 1, 6 | 1 to 4 |
+| 7 | 4, 6 | 4 to 7 |
+| nothing | 6, 7 | 6 to 7 |
 
 ![Figure 3. The net from the telephone number 4 4 1 4 7, read in six steps. The new cable is orange. White islands have been struck out before.](figs/03-en.svg)
 
 Does this work with *every* five numbers from 1 to 7? Reading never gets stuck: there are always two more islands than numbers in the rest of the telegram, so some island is missing in it. At the end two islands are left, and they get the last cable. And what comes out is a net. To see this, look at it backwards. At first there are the two last islands with their cable. Then each earlier step hangs one new island on one that is there already. So the net grows by one leaf at a time, all hangs together, and there is never a ring.
 
-One question remains. If Alice writes a telegram for this net, will it be 4 4 1 4 7 again? In reading, each island gets one cable at the moment when it is struck out or is left at the end, and one more for each time its number stands in the telegram. So the leaves of the finished net are the missing numbers. Alice will take the smallest of them, the 2, and write down its neighbour, the 4. That is where the reading began too. For the rest of the net the same is true, step by step.
+One question remains. If Alice writes a telegram for this net, will it be 4 4 1 4 7 again? In reading, an island gets one cable for each time its number stands in the telegram. It gets one more when it is struck out or is left at the end. The 4 stands there three times, so Dun has four cables. The numbers 2, 3, 5 and 6 are missing, so these islands have one cable each: they are the leaves.
+
+Now Alice begins. She takes the smallest leaf, the 2, and writes its neighbour, the 4. This is the first digit. She takes the 2 away. What is left is just the net that Dallisk read from the rest *4 1 4 7* on the islands 1, 3, 4, 5, 6 and 7. So the same reason holds again: Alice takes the 3 and writes the second digit, 4. In this way she gets one digit after the other, up to the last.
 
 So each net has exactly one telegram, and each telegram belongs to exactly one net. There are as many nets as telegrams. On seven islands a telegram has five places, and in each place there can be one of seven numbers:
 
@@ -85,15 +96,15 @@ $$7\cdot 7\cdot 7\cdot 7\cdot 7=7^5=16\,807.$$
 
 For $n$ islands there are $n^{n-2}$ nets. This is **Cayley's formula**. Now the pattern $1,3,16$ has a reason, and $125$ and $1296$ for five and six islands follow without drawing.
 
-Oliver's question has an answer now as well. With only four numbers there would be $7^4=2401$ telegrams, far too few for 16 807 nets. If all telegrams are to have the same length, nobody can do it with fewer than five numbers.
+Oliver's question has an answer now as well. With four digits there are only $7^4=2401$ telegrams, far too few for 16 807 nets. If all telegrams are to have the same length, nobody can do it with fewer than five digits.
 
 ::: {.verse}
 **Net and Telegram**
 
 | Each net has its own telegram,
 |     Each telegram its net.
-| So count the telegrams, and not
-|     One net will you forget.
+| Count all of one kind, and you know
+|     How many nets you get.
 :::
 
 ## Two odd telegrams
@@ -102,21 +113,21 @@ Next day Oliver wanted to know what a telegram with equal numbers would give. Th
 
 ![Figure 4. The telegrams 5 5 5 5 5 and 2 3 4 5 6.](figs/04-en.svg)
 
-So the telegram shows at a glance how the net is built. A number that comes often is an island with many cables.
+In every telegram a number that comes often is an island with many cables.
 
 ## Nets and forms
 
-There is one more thing that we should not mix up. We have counted nets with numbers on the islands. If one rubs out the numbers, only the *form* is left, and then many nets look the same. On four islands there are sixteen nets and two forms. On six there are $1296$ nets and only six forms.
+We have counted nets with numbers on the islands. If one rubs out the numbers, only the *form* is left, and then many nets look the same. On four islands there are sixteen nets and two forms. On six there are $1296$ nets and only six forms.
 
 ![Figure 5. The six forms on six islands, and how many of the 1296 nets have each form.](figs/05-en.svg)
 
-Can one get the number of forms by dividing? Six numbers can be placed in $6\cdot 5\cdot 4\cdot 3\cdot 2\cdot 1=720$ ways. But $1296:720$ is not even a whole number. The reason is in the picture. The star has only six nets, for it matters only which number is in the middle. The row has $720:2=360$. A form with much symmetry has few nets, and one with little has many. For the number of forms nobody knows a formula as short as Cayley's.
+The numbers in the picture can be found one by one. For the star one only chooses the island in the middle, which gives $6$ nets. For the row one puts six numbers in order, in $6\cdot 5\cdot 4\cdot 3\cdot 2\cdot 1=720$ ways, and each row is counted twice, so there are $\frac{720}{2}=360$. The form with $120$ nets has one island with four cables. There are $6$ ways to choose this island, $5$ for the neighbour from which the net goes on, and $4$ for the last island behind it, and $6\cdot 5\cdot 4=120$. Since the forms have so different numbers of nets, one cannot get the number of forms from $1296$ by a division.
 
 ## The road so far
 
 ![Figure 6. The way of this tale.](figs/06-en.svg)
 
-Oliver had sent three telegrams, and the bill came to fifteen crowns. The clerk did not count the number of the baker, for that one was his own mistake. But then Oliver remembered the bridges. Between the seven islands a cable cannot hang wherever one likes, but only under eleven bridges. Most of the 16 807 nets need a bridge that does not exist. How many nets are left, and does one have to look at them one by one?
+Oliver had sent three telegrams, and the bill came to fifteen crowns. The clerk did not count the number of the baker, for that one was his own mistake. Then Oliver remembered the bridges. Between the seven islands a cable cannot hang wherever one likes, but only under eleven bridges. Most of the 16 807 nets need a bridge that does not exist. How many nets are left, and does one have to look at them one by one?
 
 ## The mathematical secret
 
@@ -142,8 +153,8 @@ Read $\deg v$ as "degree of $v$", the number of edges at $v$, and $n^{n-2}$ as "
 | The telegram | The smallest leaf goes, its neighbour is written | Stores a net in $n-2$ numbers |
 | Missing numbers | They are the leaves | Lets us read back |
 | Each list is a net | The telephone number of the baker | Makes the count exact |
-| Cayley's formula | Five places, seven numbers each | Counts trees without drawing |
-| Forms | A star has few nets, a row has many | One cannot count forms by dividing |
+| Cayley's formula | Five places, seven digits for each | Counts trees without drawing |
+| Forms | A star has few nets, a row has many | Another question than counting nets |
 
 ## Think about it
 

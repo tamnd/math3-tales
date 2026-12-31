@@ -18,13 +18,13 @@ TEXT = {
                 'The six forms of nets on six islands with the numbers 360, 360, 360, 120, 90 and 6',
                 'Six steps: nets with numbers, telegram, read back, every list, count, forms']),
     'vi': dict(
-        nets='{} tấm lưới', star='hình sao', row='hình dãy',
+        nets='{} tấm lưới', star='ngôi sao', row='dãy',
         road=[('Lưới có đánh số', 'mười sáu trên bốn đảo'), ('Bức điện', 'gỡ lá nhỏ nhất'), ('Đọc ngược lại', 'số vắng mặt là lá'), ('Dãy nào cũng được', 'cho ra một tấm lưới'),
               ('Đếm', 'bức điện thay cho lưới'), ('Dạng', 'là chuyện khác')],
         titles=['Mười sáu tấm lưới trên các đảo từ 1 đến 4. Trong bốn tấm, có một đảo nối với mọi đảo khác',
                 'Sáu bản đồ nhỏ của tấm lưới 12, 25, 45, 56, 36, 67. Mỗi bước gỡ lá nhỏ nhất, và bức điện dài thêm: 2 5 6 5 6',
                 'Sáu hình nhỏ có bảy đảo xếp quanh một đường tròn. Các sợi cáp 24, 34, 15, 14, 47, 67 lần lượt được mắc',
-                'Bên trái là hình sao có 5 ở giữa, bên phải là dãy từ 1 đến 7',
+                'Bên trái là ngôi sao có 5 ở giữa, bên phải là dãy từ 1 đến 7',
                 'Sáu dạng của các tấm lưới trên sáu đảo, với các số 360, 360, 360, 120, 90 và 6',
                 'Sáu bước: lưới có đánh số, bức điện, đọc ngược lại, dãy nào cũng được, đếm, dạng']),
 }
