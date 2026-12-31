@@ -8,35 +8,35 @@ TEXT = {
     'en': dict(
         sign=['ANY TIME BETWEEN', 'EIGHT AND NINE'], names=['Oliver', 'Alice', 'Professor Abel'], clock=['8:00', '8:10', '8:20', '8:30', '8:40', '8:50', '9:00'],
         balance='the mean of the list: 8:30', each='each weight is one evening',
-        big='the kettle, counted in minutes', small='the small kettle, counted in hours', thick=['thickness 1/60', 'thickness 4'], area=['60 × 1/60 = 1', '0.25 × 4 = 1'], quarter='a quarter: 15 minutes',
+        big='the copper kettle', small='the small kettle', thick=['thickness 1', 'thickness 4'], area=['1 × 1 = 1', '0.25 × 4 = 1'], hours='hours', quarter='a quarter: 15 minutes',
         has='chance that it has sung', ramp='1/4 at a quarter past eight',
         rows=['at eight: 600 evenings', 'at half past eight: 306 are left'], ten='103 in the next ten minutes', gone='it has sung already',
         side='side', unit='cm', quartercake='a quarter of the largest area',
-        road=[('The bet', 'equal length, equal chance'), ('The butter', 'height times length is 1'), ('The mean', 'the middle, not a favourite'),
+        road=[('The bet', 'equal length, equal chance'), ('The mean', 'the middle, not a favourite'), ('The butter', 'height times length is 1'),
               ('The wet guest', 'the rest is uniform again'), ('Stretch and move', 'one U for every slice'), ('Two limits', 'squares, and no end')],
         titles=['A kettle on a stove under a painted sign. Below it three lines from eight to nine. Oliver has one piece in the middle, Alice one near the start, the professor five short pieces',
                 'Six hundred small weights lie on a rod from eight to nine. A wedge holds the rod in the middle',
-                'A long flat rectangle for 60 minutes with the thickness 1/60, and a narrow high one for a quarter of an hour with the thickness 4',
+                'A long flat rectangle for one hour with the thickness 1, and a narrow one, a quarter as long and four times as high',
                 'A straight line that rises from 0 at eight to 1 at nine. At 8:15 it is at one quarter',
                 'Two rows of thin strokes over the hour. In the upper row all evenings, in the lower row only those after half past eight. The next ten minutes are coloured',
                 'Ten square cakes with sides from 1 to 10 centimetres. The first five have at most a quarter of the area of the largest',
-                'Six steps: bet, butter, mean, wet guest, stretch and move, two limits']),
+                'Six steps: bet, mean, butter, wet guest, stretch and move, two limits']),
     'vi': dict(
         sign=['LÚC NÀO CŨNG ĐƯỢC,', 'TỪ TÁM ĐẾN CHÍN'], names=['Oliver', 'Alice', 'Giáo sư Abel'], clock=['8:00', '8:10', '8:20', '8:30', '8:40', '8:50', '9:00'],
         balance='trung bình của sổ: 8:30', each='mỗi quả cân là một buổi tối',
-        big='ấm lớn, tính bằng phút', small='ấm con, tính bằng giờ', thick=['độ dày 1/60', 'độ dày 4'], area=['60 × 1/60 = 1', '0,25 × 4 = 1'], quarter='một phần tư: 15 phút',
+        big='chiếc ấm đồng', small='chiếc ấm con', thick=['độ dày 1', 'độ dày 4'], area=['1 × 1 = 1', '0,25 × 4 = 1'], hours='giờ', quarter='một phần tư: 15 phút',
         has='xác suất ấm đã reo', ramp='1/4 lúc 8 giờ 15',
         rows=['lúc tám giờ: 600 buổi tối', 'lúc tám rưỡi: còn lại 306 buổi'], ten='103 buổi trong mười phút tới', gone='ấm đã reo rồi',
         side='cạnh', unit='cm', quartercake='một phần tư diện tích lớn nhất',
-        road=[('Cuộc cá', 'cùng độ dài, cùng xác suất'), ('Lớp bơ', 'cao nhân dài bằng 1'), ('Trung bình', 'ở giữa, không hay gặp hơn'),
+        road=[('Cuộc cá', 'cùng độ dài, cùng xác suất'), ('Trung bình', 'ở giữa, không hay gặp hơn'), ('Lớp bơ', 'cao nhân dài bằng 1'),
               ('Vị khách ướt', 'phần còn lại vẫn đều'), ('Kéo giãn, dời chỗ', 'một số U cho mọi lát bánh'), ('Hai chỗ phải dừng', 'bình phương, trục vô tận')],
         titles=['Ấm nước trên bếp, dưới dòng chữ viết trên tường. Phía dưới là ba vạch từ tám đến chín giờ. Oliver có một đoạn ở giữa, Alice một đoạn gần đầu, giáo sư năm mẩu ngắn',
                 'Sáu trăm quả cân nhỏ nằm trên một thanh gỗ từ tám đến chín giờ. Một cái nêm đỡ thanh ở giữa',
-                'Một hình chữ nhật dài và thấp cho 60 phút, dày 1/60, và một hình hẹp mà cao cho mười lăm phút, dày 4',
+                'Một hình chữ nhật dài và thấp cho một giờ, dày 1, và một hình hẹp, ngắn bằng một phần tư mà cao gấp bốn',
                 'Một đường thẳng đi từ 0 lúc tám giờ lên 1 lúc chín giờ. Lúc 8 giờ 15 nó ở mức một phần tư',
                 'Hai hàng vạch mảnh trải trên một giờ. Hàng trên là mọi buổi tối, hàng dưới chỉ còn những buổi sau tám rưỡi. Mười phút tiếp theo được tô màu',
                 'Mười chiếc bánh vuông có cạnh từ 1 đến 10 xentimét. Năm chiếc đầu không quá một phần tư diện tích chiếc to nhất',
-                'Sáu bước: cuộc cá, lớp bơ, trung bình, vị khách ướt, kéo giãn và dời chỗ, hai chỗ phải dừng']),
+                'Sáu bước: cuộc cá, trung bình, lớp bơ, vị khách ướt, kéo giãn và dời chỗ, hai chỗ phải dừng']),
 }
 
 
@@ -99,21 +99,23 @@ def butter(t, num):
     s, y = Sheet(700, 300), 230
     s.rect(40, y, 400, 22, '#d9b382', INK, 1.5, 4)
     s.rect(40, y - 26, 400, 26, BUTTER, INK, 1.5)
-    s.rect(40 + 400 / 6, y - 26, 100, 26, ORANGE, INK, 1.5, opacity=.55)
-    s.text(116.7, y - 40, t['quarter'], size=15)
-    s.text(310, y - 9, t['thick'][0], size=15)
+    s.rect(40, y - 26, 100, 26, ORANGE, INK, 1.5, opacity=.55)
+    s.text(40, y - 40, t['quarter'], at='start', size=15)
+    s.text(290, y - 9, t['thick'][0], size=15)
     s.text(240, 30, t['big'], bold=True)
     s.text(240, 54, t['area'][0], size=15)
-    s.rect(540, y, 60, 22, '#d9b382', INK, 1.5, 4)
-    s.rect(540, y - 104, 60, 104, BUTTER, INK, 1.5)
-    s.size(616, y - 104, 616, y, num(4), 8)
-    s.text(568, 30, t['small'], bold=True, size=15)
-    s.text(568, 54, t['area'][1], size=15)
-    s.text(570, 108, t['thick'][1], size=15)
+    s.rect(530, y, 100, 22, '#d9b382', INK, 1.5, 4)
+    s.rect(530, y - 104, 100, 104, BUTTER, INK, 1.5)
+    s.size(646, y - 104, 646, y, num(4), 8)
+    s.text(580, 30, t['small'], bold=True)
+    s.text(580, 54, t['area'][1], size=15)
+    s.text(580, 116, t['thick'][1], size=15)
     s.text(40, y + 44, num(0), size=14)
-    s.text(440, y + 44, num(60), size=14)
-    s.text(540, y + 44, num(0), size=14)
-    s.text(602, y + 44, num(.25), size=14)
+    s.text(440, y + 44, num(1), size=14)
+    s.text(240, y + 44, t['hours'], size=14)
+    s.text(530, y + 44, num(0), size=14)
+    s.text(580, y + 44, t['hours'], size=14)
+    s.text(630, y + 44, num(.25), size=14)
     return s
 
 

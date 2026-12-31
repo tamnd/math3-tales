@@ -51,6 +51,7 @@ if __name__ == '__main__':
     assert F(30 ** 2, 3) == 300 == F(60 ** 2, 12) and round(sqrt(300), 1) == 17.3 and round(1 / sqrt(12), 2) == .29
     boards = sum(((k + .5) / 100 - 30) ** 2 for k in range(6000)) / 6000
     assert abs(boards - 300) < .01
+    assert sum((k + .5) ** 2 for k in range(10)) / 10 == 33.25
     # the wet guest
     assert [left(g)[0] for g in (0, 20, 30, 40, 50)] == [F(1, 6), F(1, 4), F(1, 3), F(1, 2), 1]
     assert [left(g)[1] for g in (0, 20, 30, 40, 50)] == [30, 20, 15, 10, 5]

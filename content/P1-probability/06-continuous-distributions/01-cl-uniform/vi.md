@@ -11,11 +11,11 @@ Tối hôm ấy có bốn mươi cái tách phải rửa, nên mọi người b�
 
 Oliver chọn năm phút trước và năm phút sau tám rưỡi. Tám rưỡi là chính giữa giờ, mà bà chủ quán còn bảo cậu đó cũng là trung bình của tất cả các buổi tối. Cô bé Alice chọn từ 8 giờ 05 đến 8 giờ 15. Giáo sư Abel lễ phép hỏi mười phút của ông có nhất thiết phải liền nhau không. Không nhất thiết, thế là ông lấy năm mẩu, mỗi mẩu hai phút, rắc khắp cả giờ như rắc nho khô.
 
-![Hình 1. Ba cách chọn mười phút trong khoảng từ tám đến chín giờ. Ai dễ thắng nhất?](figs/01-vi.svg)
+![Hình 1. Ba cách chọn mười phút từ tám đến chín giờ. Ai dễ thắng nhất?](figs/01-vi.svg)
 
 ## Sáu trăm buổi tối
 
-Tối nào ấm reo lúc mấy giờ, bà chủ quán đều ghi vào sổ. Nếu mọi lúc đều như nhau thì cuốn sổ ấy trông ra sao? Cắt một giờ thành sáu phần, mỗi phần mười phút. Chẳng phần nào được ưu tiên, nên trong 600 buổi tối, mỗi phần được chừng 100. Sổ thật thì không gọn gàng đến thế. (Ở trang này, một chiếc máy tính đã làm ra cuốn sổ bằng số ngẫu nhiên, bắt đầu từ số 3. Bắt đầu từ số khác sẽ ra cuốn sổ khác.)
+Tối nào ấm reo lúc mấy giờ, bà chủ quán đều ghi vào sổ. Nếu mọi lúc đều như nhau thì cuốn sổ ấy trông ra sao? Cắt một giờ thành sáu phần, mỗi phần mười phút. Chẳng phần nào được ưu tiên, nên trong 600 buổi tối, mỗi phần được chừng 100. Sổ thật thì không gọn gàng đến thế. (Ở trang này, một chiếc máy tính đã làm ra cuốn sổ bằng số ngẫu nhiên, số khởi đầu là 3. Số khởi đầu khác sẽ ra cuốn sổ khác.)
 
 | Mười phút kể từ | 8:00 | 8:10 | 8:20 | 8:30 | 8:40 | 8:50 |
 |---|---:|---:|---:|---:|---:|---:|
@@ -24,11 +24,11 @@ Tối nào ấm reo lúc mấy giờ, bà chủ quán đều ghi vào sổ. Nế
 
 Giờ hãy xem lại cuộc cá. Oliver có 10 trong 60 phút, Alice cũng thế. Còn giáo sư, mỗi mẩu của ông là 2 trong 60 phút. Các mẩu không chồng lên nhau nên cộng xác suất lại được, và năm lần $\frac2{60}$ cũng là $\frac{10}{60}$. Cả ba đều có xác suất $\frac16$, tức 100 trong 600 buổi tối. Dò trong sổ thì Oliver sẽ thắng 97 lần, Alice 96 lần, giáo sư 100 lần.
 
-Thế còn cái trung bình thì sao? Nó đúng, có điều nó trả lời một câu hỏi khác. Hãy coi 600 thời điểm là 600 quả cân nhỏ bằng nhau, đặt trên một thanh gỗ dài một giờ. Quả cân nằm rải khắp thanh, và thanh thăng bằng ở chính giữa. Chỗ ấy là trung bình, còn gọi là kỳ vọng. Nhưng chỗ một cái thanh thăng bằng không nhất thiết là chỗ có nhiều quả cân nhất.
+Thế còn trung bình thì dùng làm gì? Hãy coi 600 thời điểm là 600 quả cân nhỏ bằng nhau, đặt trên một thanh gỗ dài một giờ. Quả cân nằm rải khắp thanh, và thanh thăng bằng ở chính giữa. Chỗ ấy là trung bình, còn gọi là kỳ vọng. Nhưng chỗ một cái thanh thăng bằng không nhất thiết là chỗ có nhiều quả cân nhất.
 
-![Hình 2. Sáu trăm buổi tối trong sổ, xem như những quả cân đặt trên một thanh gỗ. Thanh thăng bằng ở gần chính giữa, và không đoạn nào dồn nhiều quả cân hơn hẳn đoạn khác.](figs/02-vi.svg)
+![Hình 2. Sáu trăm buổi tối trong sổ, xem như những quả cân đặt trên một thanh gỗ. Thanh thăng bằng ở gần chính giữa, và không quãng nào dồn nhiều quả cân hơn hẳn quãng khác.](figs/02-vi.svg)
 
-Điểm giữa có ích trong một trò khác. Giả sử phải nói đúng một thời điểm duy nhất, sai một phút thì mất một xu. Ai nói tám rưỡi thì sai từ 0 đến 30 phút, mức nào cũng như mức nào, trung bình sai 15 phút. Ai nói tám giờ thì sai từ 0 đến 60 phút, trung bình 30. Chơi trò này, chọn điểm giữa là khôn nhất.
+Điểm giữa có ích trong một trò khác. Giả sử phải nói đúng một thời điểm duy nhất, sai một phút thì mất một xu. Ai nói tám rưỡi thì sai từ 0 đến 30 phút, mức nào cũng như mức nào, trung bình sai 15 phút. Ai nói tám giờ thì sai từ 0 đến 60 phút, trung bình 30. Chơi trò này, chọn điểm giữa là khôn nhất. Ai dời điểm đoán khỏi chỗ giữa thì xa thêm hơn một nửa số thời điểm, mà chỉ gần lại chưa đến một nửa.
 
 ::: {.verse}
 **Lời ấm nước**
@@ -38,24 +38,24 @@ Thế còn cái trung bình thì sao? Nó đúng, có điều nó trả lời m�
 | "Giữa giờ chắc nhất, ai ơi,"
 | Cậu kia nói thế, ngồi chơi chờ trà.
 | Hôm qua tám rưỡi hát ca,
-| Hôm kia mới bảy phút là đã reo.
+| Hôm kia bảy phút thế mà đã reo.
 | Ấm rằng: "Phút chẳng giàu nghèo,
-| Phút nào cũng có thăm gieo vào bình."
+| Thăm chia mỗi phút, ta gieo một lần."
 :::
 
 ## Phết bơ lên một giờ
 
-Vẽ chuyện này thế nào đây? Không thể dựng một cái cột lên từng thời điểm. Một thời điểm không có chiều dài, nên xác suất để ấm reo đúng tám rưỡi, không lệch một li, là 0. Thời điểm nào cũng vậy, thế mà ấm vẫn reo vào một trong những thời điểm ấy.
+Vẽ chuyện này thế nào đây? Không thể dựng một cái cột lên từng thời điểm. Một thời điểm không có chiều dài, nên xác suất để ấm reo đúng tám rưỡi, không lệch một li, là 0. Thời điểm nào cũng vậy, thế mà ấm vẫn reo vào một trong những thời điểm ấy. Cứ nghĩ đến bánh mì phết bơ: một điểm trên lát bánh thì không có bơ, còn một quãng, dù ngắn, vẫn có. Vì thế ta hỏi xác suất của một quãng.
 
-Vì thế người ta lấy toàn bộ xác suất, tức là 1, đem phết đều lên cả giờ như phết bơ lên một lát bánh mì. Mọi lúc như nhau, nên chỗ nào bơ cũng dày bằng nhau. Dày bao nhiêu? Độ dày nhân với chiều dài phải bằng 1. Lát bánh dài 60 phút, vậy bơ dày $\frac1{60}$ trên mỗi phút. Độ dày này gọi là **mật độ**, và hàm cho biết mật độ ở từng chỗ là hàm mật độ. Xác suất của một quãng thời gian là lượng bơ nằm trên quãng ấy, tức một diện tích:
+Hãy lấy toàn bộ xác suất, tức là 1, đem phết đều lên cả giờ như phết bơ lên một lát bánh mì. Mọi lúc như nhau, nên chỗ nào bơ cũng dày bằng nhau. Dày bao nhiêu? Độ dày nhân với chiều dài phải bằng 1. Lát bánh dài 60 phút, vậy cứ mỗi phút bơ dày $\frac1{60}$. Độ dày này gọi là **mật độ**, và hàm cho biết mật độ ở từng chỗ là hàm mật độ. Xác suất của một quãng thời gian là lượng bơ nằm trên quãng ấy, tức một diện tích:
 
 $$\text{từ 8:10 đến 8:25}\qquad 15\cdot\frac1{60}=\frac14.$$
 
-Bà chủ quán còn một chiếc ấm con cho khách đi một mình. Ấm con reo vào một lúc nào đó trong mười lăm phút đầu, và ở đây cũng vậy, lúc nào cũng như lúc nào. Lần này hãy tính bằng giờ. Lát bánh chỉ dài $0{,}25$, nên muốn chứa hết chỗ bơ thì phải phết dày $4$, vì $4\cdot0{,}25=1$. Xác suất không bao giờ vượt quá 1. Độ dày thì được phép.
+Bà chủ quán còn một chiếc ấm con cho khách đi một mình. Ấm con reo vào một lúc nào đó trong mười lăm phút đầu, và ở đây cũng vậy, lúc nào cũng như lúc nào. Lần này hãy tính bằng giờ. Lát bánh của ấm đồng dài $1$ và dày $1$. Lát bánh nhỏ chỉ dài $0{,}25$, nên muốn chứa hết chỗ bơ thì phải phết dày $4$, vì $4\cdot0{,}25=1$. Vậy độ dày có thể vượt quá 1, còn xác suất thì không bao giờ.
 
-![Hình 3. Cùng một lượng bơ trên hai lát bánh. Chiều cao là độ dày, diện tích là xác suất. Hai diện tích đều bằng 1.](figs/03-vi.svg)
+![Hình 3. Cùng một lượng bơ trên hai lát bánh. Cả hai vẽ cùng một thang đo và tính bằng giờ. Chiều cao là độ dày, diện tích là xác suất. Hai diện tích đều bằng 1.](figs/03-vi.svg)
 
-Một biến ngẫu nhiên có mật độ phẳng như thế trên quãng từ $a$ đến $b$ được gọi là có **phân phối đều** trên quãng ấy. Ta viết $X\sim\mathrm{Unif}(a;\ b)$, đọc là "X có phân phối đều từ a đến b". Mật độ bằng $\frac1{b-a}$ ở giữa $a$ và $b$, bằng $0$ ở bên ngoài. Nếu $X$ là số phút tính từ tám giờ thì $X\sim\mathrm{Unif}(0;\ 60)$, và với mọi quãng từ $c$ đến $d$ nằm trong giờ ấy
+Một biến ngẫu nhiên có mật độ phẳng như thế trên quãng từ $a$ đến $b$ được gọi là có **phân phối đều** trên quãng ấy. Ta viết $X\sim\mathrm{Unif}(a;\ b)$, đọc là "X có phân phối đều từ a đến b". Mật độ bằng $\frac1{b-a}$ ở giữa $a$ và $b$, bằng $0$ ở bên ngoài. Nếu $X$ là số phút tính từ tám giờ thì $X\sim\mathrm{Unif}(0;\ 60)$, và với mọi quãng từ $c$ đến $d$ nằm trong giờ ấy thì
 
 $$\mathbb P(c\le X\le d)=\frac{d-c}{60}.$$
 
@@ -63,7 +63,7 @@ Cũng có thể hỏi: đến lúc này thì xác suất ấm đã reo là bao n
 
 ![Hình 4. Xác suất ấm đã reo rồi. Con dốc đi từ 0 lúc tám giờ lên 1 lúc chín giờ.](figs/04-vi.svg)
 
-Ấm thường reo cách điểm giữa bao xa? Chương 4 đo điều này bằng bình phương các khoảng cách. Khoảng cách đi từ 0 đến 30 phút, mức nào cũng như mức nào. Bình phương của chúng nằm dưới một parabol, mà diện tích dưới parabol, kể từ đáy trở ra, bằng một phần ba hình chữ nhật bao quanh. Vậy trung bình của các bình phương là $\frac13\cdot30^2=300$, và căn bậc hai của nó chừng $17{,}3$ phút. Đó là **độ lệch chuẩn**. Với phân phối đều nào, nó cũng vào khoảng $0{,}29$ của cả chiều dài.
+Ấm thường reo cách điểm giữa bao xa? Chương 4 đo điều này bằng bình phương các khoảng cách. Khoảng cách đi từ 0 đến 30 phút, mức nào cũng như mức nào. Trung bình của những bình phương như thế là bao nhiêu? Thử mười khoảng cách $0{,}5$, $1{,}5$, cứ thế đến $9{,}5$: trung bình các bình phương là $33{,}25$, gần bằng một phần ba của $10^2$. Chia càng mịn, kết quả càng sát một phần ba của bình phương lớn nhất. Vậy ở đây trung bình của các bình phương là $\frac13\cdot30^2=300$, và căn bậc hai của nó chừng $17{,}3$ phút. Đó là **độ lệch chuẩn**. Phân phối đều nào cũng có độ lệch chuẩn bằng chừng $0{,}29$ lần chiều dài.
 
 ## Vị khách ướt lúc tám rưỡi
 
@@ -83,11 +83,11 @@ Trong sổ, đến tám rưỡi còn lại 306 buổi tối, và trong số ấy
 
 ![Hình 5. Những buổi tối mà đến tám rưỡi ấm vẫn im. Chúng nằm nguyên chỗ cũ, chỉ là còn ít đi.](figs/05-vi.svg)
 
-Vậy là chiếc ấm này có nhớ, theo kiểu của nó. Phút im lặng nào cũng đáng kể, vì tiếng cồng chín giờ không chịu lùi lại.
+Vậy là chiếc ấm này có nhớ, theo kiểu của nó. Mỗi phút im lặng đều được tính, vì tiếng cồng chín giờ không chịu lùi lại.
 
 ## Kéo giãn, dời chỗ, bình phương
 
-Đồng hồ trong bếp chạy nhanh năm phút, còn một vị khách phương xa thì chỉ quen tính bằng giờ. Chẳng sao cả. Nếu dời mọi thời điểm đi cùng một khoảng, hoặc nhân tất cả với cùng một số, thì những quãng dài bằng nhau vẫn dài bằng nhau, và quãng nào cũng giữ xác suất của mình. Cho nên chỉ cần một số ngẫu nhiên $U$ phân phối đều từ 0 đến 1 là đủ cho mọi lát bánh: $a+(b-a)U$ phân phối đều từ $a$ đến $b$. Với ấm nước thì đó là $60\,U$.
+Nếu dời mọi thời điểm đi cùng một khoảng, hoặc nhân tất cả với cùng một số, thì những quãng dài bằng nhau vẫn dài bằng nhau, và quãng nào cũng giữ xác suất của mình. Cho nên chỉ cần một số ngẫu nhiên $U$ phân phối đều từ 0 đến 1 là đủ cho mọi lát bánh: $a+(b-a)U$ phân phối đều từ $a$ đến $b$. Với ấm nước thì đó là $60\,U$.
 
 Chiếc bánh mật ong lại khác. Bánh hình vuông, cạnh dài từ 0 đến 10 xentimét, độ dài nào cũng như độ dài nào, tùy hôm ấy mật nhiều hay ít. Vậy chiếc to nhất rộng 100 cm². Oliver suy ra rằng các diện tích từ 0 đến 100 cũng như nhau cả, và bốn lần mới có một lần cậu bị chiếc bánh dưới 25 cm².
 
@@ -104,7 +104,7 @@ Cạnh từ 1 lên 2 thì diện tích thêm 3, cạnh từ 9 lên 10 thì diệ
 
 ![Hình 6. Mười chiếc bánh có cạnh từ 1 đến 10 xentimét. Các cạnh cách đều nhau, các diện tích thì không.](figs/06-vi.svg)
 
-Lại có chỗ mà phân phối đều không sao ở được. "Thư của bạn sẽ đến vào một ngày nào đó, kể từ ngày mai, ngày nào cũng như ngày nào," người đưa thư có lần nói thế, và ông tưởng đấy chỉ là một giờ dài hơn mà thôi. Hãy cho mỗi ngày xác suất $\frac1{1000}$. Khi ấy riêng 1001 ngày đầu cộng lại đã quá 1. Lấy một số dương khác thì cộng đủ nhiều ngày cũng vướng như vậy. Còn cho mỗi ngày xác suất 0 thì tất cả các ngày cộng lại vẫn là 0, và thư chẳng bao giờ đến. Trên một đường thẳng không có điểm cuối, không thể phết đều được thứ gì.
+Trên một đường thẳng không có điểm cuối thì không thể có phân phối đều. "Thư của bạn sẽ đến vào một ngày nào đó, kể từ ngày mai, ngày nào cũng như ngày nào," người đưa thư có lần nói thế, và ông tưởng đấy chỉ là một giờ dài hơn mà thôi. Hãy cho mỗi ngày xác suất $\frac1{1000}$. Khi ấy riêng 1001 ngày đầu cộng lại đã quá 1. Lấy một số dương khác thì cộng đủ nhiều ngày cũng vướng như vậy. Còn cho mỗi ngày xác suất 0 thì tất cả các ngày cộng lại vẫn là 0, và thư chẳng bao giờ đến.
 
 ## Gặp ở đâu
 
@@ -129,9 +129,9 @@ Lại có chỗ mà phân phối đều không sao ở được. "Thư của b�
 | Dù gần hay dù xa.
 |
 | Tám rưỡi, ấm còn im.
-| Nửa giờ đầu ra về,
-| Phần mình để lại hết
-| Cho nửa giờ ngồi nghe.
+| Nửa đầu coi như bỏ.
+| Bơ phết lại cho dày
+| Trên nửa giờ còn đó.
 |
 | Kéo dài hay dời chỗ
 | Vẫn đều đặn như nhau.
@@ -153,7 +153,7 @@ Từ chỗ chậu rửa nhìn ra, thấy ngọn đèn treo trên cửa quán. Đ
 >
 > **Một số dùng cho tất cả:** nếu $U\sim\mathrm{Unif}(0;\ 1)$ thì $a+(b-a)U\sim\mathrm{Unif}(a;\ b)$. Nhưng $\mathbb P(U^2\le y)=\sqrt y$ với $0\le y\le1$, nên $U^2$ không có phân phối đều.
 
-Phương sai là trung bình của bình phương khoảng cách đến kỳ vọng. Khoảng cách lớn nhất bằng nửa chiều dài, nên phương sai là $\frac13\bigl(\frac{b-a}2\bigr)^2$, và số 12 trong khung từ đó mà ra. Hai đầu $a$ và $b$ có tính vào hay không cũng được, vì một điểm riêng lẻ có xác suất 0.
+Đọc $\mathbb E[X]$ là "kỳ vọng của X", $\operatorname{Var}(X)$ là "phương sai của X". Phương sai là trung bình của bình phương khoảng cách đến kỳ vọng. Khoảng cách lớn nhất bằng nửa chiều dài, nên phương sai là $\frac13\bigl(\frac{b-a}2\bigr)^2$, và số 12 trong khung từ đó mà ra. Hai đầu $a$ và $b$ có tính vào hay không cũng được, vì một điểm riêng lẻ có xác suất 0.
 
 ## Sổ tay của Alice
 
@@ -161,7 +161,7 @@ Phương sai là trung bình của bình phương khoảng cách đến kỳ v�
 |---|---|---|
 | Mọi lúc như nhau | Mười phút liền một mạch hay rắc như nho khô | Đo chiều dài là ra xác suất |
 | Mật độ | Bơ phết trên lát bánh mì | Phân biệt độ dày với xác suất |
-| Kỳ vọng | Thanh gỗ thăng bằng ở giữa | Chọn một phỏng đoán duy nhất, ngoài ra không hứa gì |
+| Kỳ vọng | Thanh gỗ thăng bằng ở giữa | Đoán một thời điểm sao cho sai ít |
 | Phần còn lại vẫn đều | Vị khách ướt lúc tám rưỡi | Tính lại khi đã đợi một lúc và biết giờ chót |
 | $a+(b-a)U$ | Một lát bánh kéo giãn rồi dời chỗ | Từ một số làm ra mọi số phân phối đều |
 | $U^2$ không còn đều | Những chiếc bánh mật ong nhỏ chen chúc | Cẩn thận với những phép biến đổi cong |

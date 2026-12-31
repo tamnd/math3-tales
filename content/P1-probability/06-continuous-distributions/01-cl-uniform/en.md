@@ -24,19 +24,19 @@ The tea mistress wrote down every evening when the kettle sang. What should such
 
 Now look at the bet. Oliver has 10 of the 60 minutes, and so has Alice. The professor has 2 minutes of 60 in each piece. His pieces do not overlap, so their chances add up, and five times $\frac2{60}$ is $\frac{10}{60}$ too. All three have the chance $\frac16$, which is 100 evenings of 600. In the list Oliver would have won 97 times, Alice 96 times and the professor 100 times.
 
-So where did the average go? It is right, and it answers another question. Imagine the 600 moments as small equal weights on a rod that is one hour long. They lie everywhere, and the rod balances in the middle. This is the average, or mean. But the place where a rod balances need not be the place where most of the weights are.
+So what is the average good for? Imagine the 600 moments as small equal weights on a rod that is one hour long. They lie everywhere, and the rod balances in the middle. This is the average, or mean. But the place where a rod balances need not be the place where most of the weights are.
 
 ![Figure 2. The 600 evenings of the list as weights on a rod. The rod balances near the middle, and no part of it is much fuller than the others.](figs/02-en.svg)
 
-The middle is good for something else. Suppose somebody must name one single moment and pays a penny for each minute by which it is wrong. If one names half past eight, the misses run from 0 to 30 minutes, all alike, and the average is 15. If one names eight o'clock, they run from 0 to 60, and the average is 30. For this game the middle is the best choice.
+The middle is good for something else. Suppose somebody must name one single moment and pays a penny for each minute by which it is wrong. If one names half past eight, the misses run from 0 to 30 minutes, all alike, and the average is 15. If one names eight o'clock, they run from 0 to 60, and the average is 30. For this game the middle is the best choice of all. Whoever moves the guess away from the middle goes farther from more than half of the moments, and comes nearer to fewer than half.
 
 ::: {.verse}
 **The Kettle's Answer**
 
 | The kettle sat upon the fire
 |     And let the people guess.
-| "The middle!" cried the boy. "It is
-|     The average, more or less."
+| "The middle!" cried the boy with pride.
+|     "The average is my guess."
 |
 | It sang at seven minutes past,
 |     It sang at ten to nine,
@@ -51,15 +51,15 @@ The middle is good for something else. Suppose somebody must name one single mom
 
 ## The butter on the hour
 
-How does one draw this? Not with a bar on each moment. A single moment has no length, so the kettle sings at exactly half past eight, to the last split second, with the chance 0. The same is true of each other moment, and all the same it sings at one of them.
+How does one draw this? Not with a bar on each moment. A single moment has no length, so the kettle sings at exactly half past eight, to the last split second, with the chance 0. The same is true of each other moment, and all the same it sings at one of them. This is like bread and butter: a single point of the slice carries no butter, and each piece carries some, even a short one. So one asks for the chance of a piece.
 
-So one takes the whole chance, which is 1, and spreads it over the hour like butter on a slice of bread. All moments are alike, so the butter is equally thick everywhere. How thick? Thickness times length must be 1. The slice is 60 minutes long, so the thickness is $\frac1{60}$ for each minute. This thickness is called the **density**, and the chance of a piece of time is the butter on it, an area:
+Take the whole chance, which is 1, and spread it over the hour like butter on a slice of bread. All moments are alike, so the butter is equally thick everywhere. How thick? Thickness times length must be 1. The slice is 60 minutes long, so the thickness is $\frac1{60}$ for each minute. This thickness is called the **density**, and the chance of a piece of time is the butter on it, an area:
 
 $$\text{from 8:10 to 8:25}\qquad 15\cdot\frac1{60}=\frac14.$$
 
-The tea mistress also had a small kettle for single guests. It was ready at some moment of the first quarter of an hour, and there too all moments were alike. Count in hours now. The slice is only $0.25$ long, and to carry all the butter it must be $4$ thick, because $4\cdot0.25=1$. A chance is never larger than 1. A thickness may be.
+The tea mistress also had a small kettle for single guests. It was ready at some moment of the first quarter of an hour, and there too all moments were alike. Count in hours now. The slice of the copper kettle is $1$ long and $1$ thick. The small slice is only $0.25$ long, and to carry all the butter it must be $4$ thick, because $4\cdot0.25=1$. So a thickness may be larger than 1, and a chance never.
 
-![Figure 3. The same butter on two slices. The height is a thickness, and the area is the chance. Both areas are 1.](figs/03-en.svg)
+![Figure 3. The same butter on two slices. Both are drawn with the same scale and counted in hours. The height is a thickness, and the area is the chance. Both areas are 1.](figs/03-en.svg)
 
 A chance number with such a flat density on the piece from $a$ to $b$ has the **uniform distribution** on it. One writes $X\sim\mathrm{Unif}(a,b)$ and reads "X is uniform from a to b". The density is $\frac1{b-a}$ between $a$ and $b$ and $0$ outside. If $X$ is the number of minutes after eight, then $X\sim\mathrm{Unif}(0,60)$, and for each piece from $c$ to $d$ inside the hour
 
@@ -69,7 +69,7 @@ One can also ask how likely it is that the kettle has sung by a certain time. At
 
 ![Figure 4. How likely it is that the kettle has already sung. The ramp climbs from 0 at eight to 1 at nine.](figs/04-en.svg)
 
-How far from the middle does the kettle sing? Chapter 4 measures this with the squares of the distances. The distances run from 0 to 30 minutes, all alike. Their squares lie under a parabola, and the area under a parabola that starts at its lowest point is a third of the box around it. So the mean of the squares is $\frac13\cdot30^2=300$, and the root of it is about $17.3$ minutes. This is the **standard deviation**, and for each uniform distribution it is about $0.29$ of the whole length.
+How far from the middle does the kettle sing? Chapter 4 measures this with the squares of the distances. The distances run from 0 to 30 minutes, all alike. What is the mean of such squares? Try ten distances, $0.5$, $1.5$ and so on up to $9.5$: the mean of their squares is $33.25$, nearly a third of $10^2$. With finer steps it comes as near as one likes to a third of the largest square. So here the mean of the squares is $\frac13\cdot30^2=300$, and the root of it is about $17.3$ minutes. This is the **standard deviation**, and for each uniform distribution it is about $0.29$ of the whole length.
 
 ## A wet guest at half past eight
 
@@ -93,7 +93,7 @@ So this kettle has a memory of a kind. Each silent minute counts, because the go
 
 ## Stretch, move, square
 
-The clock in the kitchen was five minutes fast, and a visitor from abroad counted in hours. It did no harm. If one moves all moments by the same time, or multiplies all of them by the same number, then pieces of equal length stay pieces of equal length, and all of them keep their chance. So one uniform number $U$ between 0 and 1 is enough for every slice: $a+(b-a)U$ is uniform from $a$ to $b$. For the kettle this is $60\,U$.
+If one moves all moments by the same time, or multiplies all of them by the same number, then pieces of equal length stay pieces of equal length, and all of them keep their chance. So one uniform number $U$ between 0 and 1 is enough for every slice: $a+(b-a)U$ is uniform from $a$ to $b$. For the kettle this is $60\,U$.
 
 With the honey cake it was different. It was square, and its side was anything from 0 to 10 centimetres, all lengths alike, as the honey allowed. So the largest cake had 100 square centimetres. Oliver concluded that all areas from 0 to 100 were alike too, and that he would get less than 25 only one time in four.
 
@@ -110,7 +110,7 @@ From side 1 to side 2 the area grows by 3, and from side 9 to side 10 by 19. So 
 
 ![Figure 6. Ten cakes with sides of 1 to 10 centimetres. The sides stand at equal steps, and their areas do not.](figs/06-en.svg)
 
-There is also a place where no such law can live at all. "Your letter will come on some day from tomorrow on, and all days are alike," the postman once said, and he thought that this was only a longer hour. Give each day the chance $\frac1{1000}$. Then the first 1001 days together have more than 1. Any other chance above 0 meets the same trouble after enough days. Give each day the chance 0, and all days together have 0, and the letter never comes. On a line without an end nothing can be spread evenly.
+On a line without an end there is no uniform distribution at all. "Your letter will come on some day from tomorrow on, and all days are alike," the postman once said, and he thought that this was only a longer hour. Give each day the chance $\frac1{1000}$. Then the first 1001 days together have more than 1. Any other chance above 0 meets the same trouble after enough days. Give each day the chance 0, and all days together have 0, and the letter never comes.
 
 ## Where one meets it
 
@@ -159,7 +159,7 @@ From the sink one could see the lamp over the front door. It had burned for a ye
 >
 > **One for all:** if $U\sim\mathrm{Unif}(0,1)$, then $a+(b-a)U\sim\mathrm{Unif}(a,b)$. But $\mathbb P(U^2\le y)=\sqrt y$ for $0\le y\le1$, so $U^2$ is not uniform.
 
-The variance is the mean of the squares of the distances from the mean. Half of the length is the largest distance, so it is $\frac13\bigl(\frac{b-a}2\bigr)^2$, and that is the 12 in the box. The ends $a$ and $b$ may belong to the interval or not, because a single point has the chance 0.
+Read $\mathbb E[X]$ as "the mean of X" and $\operatorname{Var}(X)$ as "the variance of X". The variance is the mean of the squares of the distances from the mean. Half of the length is the largest distance, so it is $\frac13\bigl(\frac{b-a}2\bigr)^2$, and that is the 12 in the box. The ends $a$ and $b$ may belong to the interval or not, because a single point has the chance 0.
 
 ## Alice's notebook
 
@@ -167,7 +167,7 @@ The variance is the mean of the squares of the distances from the mean. Half of 
 |---|---|---|
 | All moments alike | Ten minutes in one piece or like raisins | Find a chance by measuring a length |
 | Density | Butter on a slice of bread | Tell a thickness from a chance |
-| The mean | A rod that balances in the middle | Make the best single guess, and no more |
+| The mean | A rod that balances in the middle | Guess one moment and be wrong by little |
 | The rest is uniform again | A wet guest at half past eight | Update a wait that has an end |
 | $a+(b-a)U$ | One slice, stretched and moved | Make each uniform number from one |
 | $U^2$ is not uniform | Small honey cakes in a crowd | Be careful with curved changes |
