@@ -248,7 +248,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 16.2 | Up to a Factor | Sai khác một hệ số | Three times as fast is a present for today. Another power is a present for ever |
 | 16.3 | Who Wins in the Long Run | Về lâu dài ai thắng | They let the ways race against each other, and the one that led for a whole morning comes in last |
 | 16.4 | Two Piles in Order | Hai chồng đã xếp thứ tự | Two sorted piles become one in a single go. So they split the mountain until it is all small piles |
-| 16.5 | Half the Work, Twice | Nửa công việc, hai lần | Where does the time go: into the many small jobs, or into the one large one? |
+| 16.5 | Half the Work, Twice | Chia đôi mà vẫn nguyên | Where does the time go: into the many small jobs, or into the one large one? |
 | 16.6 | The Shortest Way to Each Island | Đường ngắn nhất tới từng đảo | They always settle the nearest island that is still open. The plan is not the one of the cables |
 | 16.7 | Hard to Find, Quick to Check | Khó tìm, dễ kiểm | A round trip to twenty islands, none twice. Whoever has one can show it in a minute, and nobody knows a fast way to find one |
 
