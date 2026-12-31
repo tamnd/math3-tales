@@ -5,13 +5,13 @@ quote: "The lock is very good. I have been standing outside since Tuesday."
 by: "A customer, in a letter to the locksmith"
 ---
 
-A postcard, for example. In the kingdom people write postcards, because a card costs half as much as a letter, and everybody through whose hands it passes reads it. For lazy writers the post office sells a little book with the hundred sentences that are used most, and one only writes the number. Number 1 is "The weather is fine". Number 65 is "The guards snore".
+What can one lock with two numbers that hang on the wall for everybody? One can lock a postcard. In the kingdom people write postcards, because a card costs half as much as a letter, and everybody through whose hands it passes reads it. For lazy writers the post office sells a little book with the hundred sentences that are used most, and one only writes the number. Number 1 is "The weather is fine". Number 65 is "The guards snore".
 
 On Saturday morning Alice wished to send the king exactly this sentence. She had slept under the attic. But 23 guards stood around the counter with nothing to do, and they read every card.
 
 ## A lock that needs no key to be shut
 
-The iron box had a padlock, and it hung open. The captain showed how it works. He pressed with his thumb, it clicked, and the box was shut. He had no key. The key lies in the castle, and the king has only the one.
+The iron box had a padlock, and it hung open. The captain showed how it works. He pressed with his thumb, it clicked, and the box was shut. He had no key. There is only one, and it lies in the castle with the king.
 
 ![Figure 1. To shut the padlock a thumb is enough. To open it one needs the key.](figs/01-en.svg)
 
@@ -40,35 +40,39 @@ She wrote 2790 on a card and laid it on the counter. The postmistress has read e
 | The guards came round it in a ring
 |     And held it to the light.
 |
-| They read it once, they read it twice,
-|     They read it upside down.
-| They learned by heart, and that was nice,
-|     A number for the crown.
+| They looked at it from front and back
+|     And read it upside down.
+| They saw four digits, small and black,
+|     And let it leave the town.
 :::
 
-The little book ends at 100. The guards knew the card, they knew the 3233 and the 17, and they knew the rule. Even so they did not know the message.
+The guards knew the card, the 3233, the 17 and the rule, and still they did not know the message. Then one of them had a thought. The little book has only a hundred sentences. If one shuts them all, one after the other, then the sentence that becomes 2790 is the message.
+
+It would have kept him busy until evening, but he was right. The captain told him that the card on the wall was only for practice. The real one will have a much longer number. With it one writes a long row of digits, drawn by lot, next to the number of the sentence, and the king strikes them out again when he reads. Then the same sentence gives a different card each time, and there are far too many rows of digits to try them all.
 
 ![Figure 2. What everybody on the road can read. How the king gets back to the 65 is the question.](figs/02-en.svg)
 
-## Not back, but on
+## Going on to get back
 
 And the king? If he cannot get back to the 65, the lock is only a way to lose messages.
 
-Oliver first wished to go backwards. Seventeen equal factors have given 2790, so one looks for the number whose 17th power this is. But $1^{17}$ is 1 and $2^{17}$ is already 131,072. No whole number has the 17th power 2790. The clock has forgotten its full rounds, and without them the way back cannot be found like this.
+Oliver first wished to go backwards. Seventeen equal factors have given 2790, so one looks for the number whose 17th power this is. But $1^{17}$ is 1 and $2^{17}$ is already 131,072. No whole number has the 17th power 2790. The clock shows only a remainder. It does not say how many full rounds the hand has made, and so one cannot take the root of what it shows.
 
 Then he remembered the bird. On Friday nobody had ever turned back. The hand had come home because one went on. If one knew after how many turns by 65 the large clock stands at 1 again, then one more turn would bring the 65.
 
 That was the right thought, and two things were missing. Must one know the 65 for it? And when does a hand come home on a clock with 3233 hours?
 
-The first is quickly settled. The king sets his crank to 2790. That is the hour after 17 turns by 65. So each of his turns is worth 17 turns by 65, whether he knows the 65 or not. If he turns $d$ times, that makes $17\cdot d$ turns by the unknown number.
+The first can be seen in a small case. Two turns by 3 lead to 9. Now set the crank to 9. One turn by 9 does the same as two turns by 3, for $9=3\cdot3$. Two turns by 9 do the same as four turns by 3, and three do the same as six. Now to the king. His card shows 2790, the hour after 17 turns by 65. So one turn by 2790 does the same as 17 turns by 65. If he turns $d$ times, that makes $17\cdot d$ turns by 65, and he need not know the 65 for it.
 
-For the second one has to know that $3233=61\cdot53$. These are two primes. And with Friday night's guards in mind, one looks at two small clocks in place of the large one. On the clock with 61 hours each number that is not at 0 is home after 60 turns, by Fermat's theorem (tale 9.5), and so after each multiple of 60. On the clock with 53 hours it takes 52. After $60\cdot52=3120$ turns both hands stand at 1. But if both small clocks stand at 1, then the large one stands at 1 too (tale 9.6).
+For the second one has to know that $3233=61\cdot53$. These are two primes. So one can look at two small clocks in place of the large one, as with the guards on Friday night.
 
-So after 3120 turns one is home, and also after twice, three times or fifteen times 3120. One turn more gives the message. The king therefore needs a $d$ for which $17\cdot d$ is one more than a multiple of 3120. Go through 3121, 6241, 9361 and so on, always 3120 further. The fifteenth of these numbers is the first that is a multiple of 17:
+Take the clock with 61 hours first. By Fermat's theorem (tale 9.5) the hand is home after 60 turns, if the number does not stand at 0. It is home again after 120 turns, after 180, and after each multiple of 60. On the clock with 53 hours it is home after each multiple of 52. Now $60\cdot52=3120$ is a multiple of both. After 3120 turns both small clocks stand at 1, and then the large one stands at 1 too (tale 9.6).
+
+It stands there again after twice 3120, three times 3120, and so on. One turn more gives the message. The king therefore needs a $d$ for which $17\cdot d$ is one more than a multiple of 3120. Go through 3121, 6241, 9361 and so on, always 3120 further. The fifteenth of these numbers is the first that is a multiple of 17:
 
 $$17\cdot2753=46801=15\cdot3120+1.$$
 
-![Figure 3. The king's 2753 turns are worth 46801. That is fifteen times home and one more step.](figs/03-en.svg)
+![Figure 3. The king's 2753 turns do the same as 46801 turns by the message. That is 15 times 3120 turns and one more.](figs/03-en.svg)
 
 The number 2753 stands on no wall. It is the king's key.
 
@@ -87,27 +91,27 @@ At the end the small clocks show 4 and 12, just as for the 65. Under 3233 there 
 
 ![Figure 4. The message 65 on the two small clocks. The card moves both hands, and the king's turns bring both back.](figs/04-en.svg)
 
-In this reason the 65 plays no part. But one condition does: Fermat's theorem speaks only of numbers that do not stand at 0. What if the message is 122, which is twice 61? On the clock with 61 hours it stands at 0. Now 0 times 0 is 0, so there it stays, at 17 turns and at 46801. It is home because it never went away. On the clock with 53 hours all goes as before. So the 122 comes back too, by way of the card 1830. **Each** number from 0 to 3232 comes back.
+With another message the reason is the same, as long as Fermat's theorem holds for it. The theorem speaks only of numbers that do not stand at 0. What if the message is 122, which is twice 61? On the clock with 61 hours it stands at 0. Now 0 times 0 is 0, so there it stays, at 17 turns and at 46801. It ends where it began. On the clock with 53 hours all goes as before. So the 122 comes back too, by way of the card 1830. **Each** number from 0 to 3232 comes back.
 
-One need not turn 2753 times. The king squares eleven times and multiplies four times, for $2753=2048+512+128+64+1$. We have let a machine do it, and it is 65.
+One need not turn 2753 times. The king squares eleven times and multiplies four times, for $2753=2048+512+128+64+1$. A machine has done it, and the result is 65.
 
 ## Who can find the key
 
 To calculate the 2753 one needs the 3120. From 17 and 3120 one gets it in a few lines with Euclid's algorithm. And the 3120 comes from 60 and 52, so from the two primes. On the wall there is only their product.
 
-![Figure 5. What everybody knows and what only the king knows. The way from left to right leads through the splitting of 3233.](figs/05-en.svg)
+![Figure 5. What everybody knows and what the king keeps secret. The way from left to right leads through the splitting of 3233.](figs/05-en.svg)
 
 Oliver looked at the 3233 for a while. Then he borrowed a pencil and divided by 2, by 3, by 5 and so on along the primes. The sixteenth was 53, and it went. Since a number has only one recipe (tale 9.3), no other pair of primes was to be feared. Before lunch he had 60, 52, 3120 and 2753, and could read every card to the king.
 
-He told the captain, as was proper. The captain was not alarmed. This card was for practice, he said. The real one will come when the wall has been made wider. For it the king has multiplied two primes of three hundred digits each. The product has about six hundred. Alice thought of the envelope that ran over the cloth and the curtain. There no pencil helps. With the machines that exist, all the known ways to split such a number would take longer than the world is old.
+He told the captain, as was proper. The captain was not alarmed. This was the card for practice. The real one will come when the wall has been made wider. For it the king has multiplied two primes of three hundred digits each. The product has about six hundred. Alice thought of the envelope that ran over the cloth and the curtain. There no pencil helps. With the machines that exist, all the known ways to split such a number would take longer than the world is old.
 
-But that is a sentence about the ways that are **known**. Nobody has proved that there is no quick way. Nobody has even proved that one must split the number in order to read the cards. What is proved is that the message comes back to the one who has the key. That the others cannot read it is an experience, though a long one.
+But that is a sentence about the ways that are **known**. Nobody has proved that there is no quick way. Nobody has even proved that one must split the number in order to read the cards. What is proved is that the message comes back to the one who has the key. That the others cannot read it has not been proved. With numbers as long as those of the king nobody is known to have done it.
 
-The professor told them that this is called a lock with a **public key**, and this one is named **RSA** after the three who thought of it. Outside the kingdom, locks which everybody may shut guard letters and payments that run over a wire.
+The professor told them that this is called a lock with a **public key**, and this one is named **RSA** after the three who thought of it. To shut a message in this way is called encrypting it, and to open it is called decrypting. Outside the kingdom, locks which everybody may shut guard letters and payments that are sent from one computer to another.
 
 ## The road so far
 
-![Figure 6. What lies on what. All the days of the week are needed for one lock.](figs/06-en.svg)
+![Figure 6. What lies on what. The lock needs three things of this week, and these three need two others.](figs/06-en.svg)
 
 ::: {.verse}
 **What Hangs on the Wall**
@@ -117,10 +121,10 @@ The professor told them that this is called a lock with a **public key**, and th
 | To shut it needs no key at all,
 |     And there is none to lose.
 |
-| To open, turn and turn again,
-|     For home lies further on.
-| It takes two primes to tell you when
-|     Your seventeen are gone.
+| To open, go on turning round.
+|     But when must turning end?
+| By two kept primes the king has found
+|     How many turns to spend.
 |
 | Perhaps there is a quicker way
 |     To split a printed one.
@@ -142,7 +146,7 @@ Oliver was still at his 2753. That is a great many turns for one card. Is it the
 
 The letter $e$ is the number of turns for shutting, $d$ the number for opening. In the story $p=61$, $q=53$, $n=3233$, $\varphi(n)=3120$, $e=17$ and $d=2753$.
 
-**Proof.** Since $ed\equiv1\pmod{\varphi(n)}$ and $ed\ge1$, we have $ed=1+k(p-1)(q-1)$ with a natural number $k$. Look at it modulo $p$. If $p\mid m$, both sides are congruent to $0$. If $p\nmid m$, Fermat's theorem gives
+**Proof.** Since $ed\equiv1\pmod{\varphi(n)}$ and $ed\ge1$, we have $ed=1+k(p-1)(q-1)$ with a natural number $k$. Look at it modulo $p$. If $p\mid m$, both sides are congruent to $0$. If $p\nmid m$, write $m^{ed}$ as a product of $ed$ factors $m$. One factor stands alone. The other $(p-1)\cdot k(q-1)$ factors form $k(q-1)$ groups with $p-1$ factors each. By Fermat's theorem each group is congruent to $1$, so
 
 $$m^{ed}=m\cdot(m^{p-1})^{k(q-1)}\equiv m\cdot1=m\pmod p.$$
 
@@ -154,14 +158,14 @@ $$1=9-8=2\cdot9-17=2\cdot3120-367\cdot17.$$
 
 So $-367\cdot17\equiv1\pmod{3120}$, and $d=3120-367=2753$.
 
-**What is proved and what is not.** It is proved that the lock opens with $d$. Whoever knows $p$ and $q$ can calculate $d$. It is not proved that $n$ is hard to split. The lock of the story is a toy also for another reason: the same message always gives the same card, so a guard could shut all hundred sentences of the little book and compare. Real locks mix something random into the message first.
+**What is proved and what is not.** It is proved that the lock opens with $d$. Whoever knows $p$ and $q$ can calculate $d$. It is not proved that $n$ is hard to split. The lock of the story is a toy also for the reason that the guard found: the same message always gives the same card. Real locks mix something random into the message first.
 
 ## Alice's notebook
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
 | Shutting and opening are different | The padlock and the thumb | A lock may be public |
-| Not back, but on | Fifteen times home and one more step | Undo a power |
+| Going on to get back | Fifteen times home and one more step | Undo a power |
 | Two small clocks | 65 is 4 and 12 | The reason why the message comes back |
 | The way through the two primes | Oliver's pencil, sixteen divisions | Who can find the key |
 | Known is not proved | The wall that must be made wider | What the safety rests on |

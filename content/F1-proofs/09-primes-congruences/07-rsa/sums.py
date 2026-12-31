@@ -22,6 +22,8 @@ if __name__ == '__main__':
     assert SHUT * OPEN == 46801 == 15 * HOME + 1 and 15 * HOME == 46800 == 780 * 60 == 900 * 52
     assert [k for k in range(1, 16) if (k * HOME + 1) % SHUT == 0] == [15]  # the first number of the list that 17 divides
     assert pow(SEALED, OPEN, N) == MESSAGE and all(pow(m, SHUT * OPEN, N) == m for m in range(N))
+    assert [9 ** k for k in (1, 2, 3)] == [3 ** k for k in (2, 4, 6)]  # one turn by 9 does the same as two by 3
+    assert [m for m in range(1, 101) if pow(m, SHUT, N) == SEALED] == [MESSAGE]  # the guard who shuts all hundred sentences
     assert [65 % P, 65 % Q, 2790 % P, 2790 % Q] == [4, 12, 45, 34]
     assert 122 == 2 * P and pow(122, SHUT, N) == 1830 == 30 * P and pow(1830, OPEN, N) == 122
     assert OPEN == 2048 + 512 + 128 + 64 + 1 and bin(OPEN) == '0b101011000001'  # eleven squarings, four multiplications

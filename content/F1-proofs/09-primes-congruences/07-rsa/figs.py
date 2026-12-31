@@ -13,14 +13,14 @@ TEXT = {
     'en': dict(
         titles=['Shut with a thumb, open with a key', 'The way of the postcard', 'Fifteen times home and one more step', 'The message on two small clocks', 'Who knows what', 'What lies on what in tale 9.7'],
         open='open', shut='shut', thumb='with a thumb', key='with the key', anyone='anybody', king='only the king', alice='Alice writes', rule='17 turns', all='everybody reads', wall='on the wall', back='the king',
-        lap='home', step='one more turn: the message', of='15 times 3120 turns', clocks=['61 hours', '53 hours'], msg='message 65', card='card 2790', all2='everybody knows', only='only the king knows', split='split',
-        find='2753 turns', boxes=[('Primes', 'Monday, Tuesday'), ('One recipe', 'Wednesday'), ('Hours', 'Thursday'), ('Home', 'Friday morning'), ('Two clocks', 'Friday night'), ('The lock', 'it opens for 2753')]),
+        lap='home', step='one more turn: the message', of='15 times 3120 turns', clocks=['61 hours', '53 hours'], msg='message 65', card='card 2790', all2='everybody knows', only='the king keeps secret', split='split',
+        find='2753 turns', boxes=[('Primes', 'Monday'), ('One recipe', 'Wednesday'), ('Clocks and remainders', 'Thursday'), ('Home', 'Friday morning'), ('Two clocks', 'Friday night'), ('The lock', 'it opens for 2753')]),
     'vi': dict(
         titles=['Đóng bằng ngón cái, mở bằng chìa', 'Đường đi của tấm bưu thiếp', 'Mười lăm lần về nhà, thêm một bước', 'Lời nhắn trên hai đồng hồ nhỏ', 'Ai biết điều gì', 'Điều gì dựa vào điều gì trong truyện 9.7'],
         open='mở', shut='đóng', thumb='ấn ngón cái', key='dùng chìa', anyone='ai cũng làm được', king='chỉ nhà vua', alice='Alice viết', rule='17 vòng quay', all='ai cũng đọc được', wall='trên tường',
-        back='nhà vua', lap='về nhà', step='thêm một vòng: lời nhắn', of='15 lần 3120 vòng', clocks=['61 giờ', '53 giờ'], msg='lời nhắn 65', card='bưu thiếp 2790', all2='ai cũng biết', only='chỉ vua biết',
+        back='nhà vua', lap='về nhà', step='thêm một vòng: lời nhắn', of='15 lần 3120 vòng', clocks=['61 giờ', '53 giờ'], msg='lời nhắn 65', card='bưu thiếp 2790', all2='ai cũng biết', only='nhà vua giữ kín',
         split='phân tích', find='2753 vòng quay',
-        boxes=[('Số nguyên tố', 'thứ Hai, thứ Ba'), ('Một công thức', 'thứ Tư'), ('Giờ', 'thứ Năm'), ('Về nhà', 'sáng thứ Sáu'), ('Hai đồng hồ', 'tối thứ Sáu'), ('Ổ khóa', 'mở được bằng 2753')]),
+        boxes=[('Số nguyên tố', 'thứ Hai'), ('Một công thức', 'thứ Tư'), ('Đồng hồ và số dư', 'thứ Năm'), ('Về nhà', 'sáng thứ Sáu'), ('Hai đồng hồ', 'tối thứ Sáu'), ('Ổ khóa', 'mở được bằng 2753')]),
 }
 
 
