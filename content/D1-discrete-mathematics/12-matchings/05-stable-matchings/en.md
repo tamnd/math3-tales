@@ -5,7 +5,7 @@ quote: "I was her third choice, and I have had it framed."
 by: "The drummer"
 ---
 
-The programme for Friday evening had been printed, and it was already wrong. The clerk had made three duets out of three singers and three players: Rosa and the harp, Clara and the flute, Bruno and the drum. Everybody had a partner, nobody was left over, and he had even thought of the stamp THIS IS DONE.
+The programme for Friday evening had been printed, and it was already wrong. The clerk had made three duets out of three singers and three players: Rosa and the harp, Clara and the flute, Bruno and the drum. Everybody had a partner, and nobody was left over.
 
 At noon he looked for Clara, and she was gone. The harpist was gone too. From behind the kitchen one could hear a harp, and somebody was singing to it, and it sounded very content.
 
@@ -38,7 +38,7 @@ With three singers and three players there are only $3\cdot2\cdot1=6$ possible p
 
 So it could be done. But next year there would be ten singers and ten players, and that makes $3\,628\,800$ programmes. And there was something worse. With other wishes, there might be a pair that runs away in *each* of the six. Who could say that there is always a stable plan?
 
-One could begin with some plan and put it right. If Clara and the harp run away, one lets them, and joins the two who are left. Then perhaps another pair runs away, and one lets those go too. But Oliver had once tried to put a tablecloth straight like that, and it had gone round in a circle.
+One could begin with some plan and put it right. If Clara and the harp run away, one lets them, and joins the two who are left. Then perhaps another pair runs away, and one lets those go too. But who knows whether that ever comes to an end?
 
 ## Perhaps
 
@@ -60,17 +60,17 @@ In the first round Bruno was pleased, for he had a perhaps from the flute. In th
 
 ## Why it always works
 
-Was that luck? The clerk had been lucky once before in his life, and he did not trust it. He wanted to know three things.
+Was that luck? The clerk wanted to know three things.
 
-*Does it come to an end?* No singer knocks twice at the same door, because a no is for ever. Three singers and three doors make at most $3\cdot3=9$ questions. For ten and ten it is at most $100$, and not three million.
+*Does it come to an end?* No singer knocks twice at the same door, because a no is for ever. Three singers and three doors make at most $3\cdot3=9$ questions. For ten and ten it is at most $100$.
 
 *Can somebody be left in the corridor for good?* A player who has once been asked always has somebody with a perhaps. The person may change, but the place is never empty again. Suppose that Bruno had heard a no at all three doors. Then all three players would have somebody else. But there are only two other singers. So this cannot happen.
 
 *Can a pair run away in the end?* Look at Rosa. She likes the harp better than the flute, which she got. But then she knocked at the harp *before* she went to the flute, and she got a no. Why did she get it? Because the harpist had somebody whom she liked better. And a player changes only when somebody better knocks. So at the end the harpist still has somebody whom she likes better than Rosa, and she will not run away with her.
 
-This was the reason, and it had nothing to do with these six people. The singers go down their lists, from the best wish to the next. The players go up theirs. If a singer would like to have another player, then the singer has been there, and that player has gone up since.
+This works for any people and any wishes. The singers go down their lists, from the best wish to the next. The players go up theirs. If a singer would like to have another player, then the singer has been there, and that player has gone up since.
 
-![Figure 4. The wishes after each round. The singers go down, and the players go up.](figs/04-en.svg)
+![Figure 4. The wishes after each round. The singers go down, and the players go up. Nobody asks the drummer before round 3, so there is only one dot for the drum.](figs/04-en.svg)
 
 ::: {.verse}
 **Perhaps**
@@ -110,7 +110,13 @@ It was a fair question, so they did it again the other way round. Now the player
 
 Each singer did better when the singers knocked, and each player did better when the players knocked. Both programmes are stable, and nobody runs away from either. But they are not the same for everybody. One would think that it is pleasant to sit in a room and to be asked. It is better to stand in the corridor and ask.
 
-This too is no accident. Call a player *possible* for a singer if they are together in at least one stable plan. The claim is that no singer ever hears a no from a possible player. Suppose that it did happen, and look at the very first time. The harpist, say, sends Rosa away because of Clara, although Rosa and the harp are together in some stable plan. In that plan Clara has another player, who is therefore possible for her. But Clara has not yet had a no from any possible player, because Rosa's no was the first of this kind. She has been going down her list, and now she is at the harp. So she likes the harp better than any other player who is possible for her. And the harpist likes Clara better than Rosa. So in that plan Clara and the harpist would run away together, and it was not stable. Therefore the first no of this kind never comes. Those who knock get the best that a stable plan can give them.
+Is that always so? Call a player *possible* for a singer if the two are together in at least one stable plan. The claim is that no singer ever hears a no from a possible player. Suppose that it did happen, and look at the very first time. Player P says no to singer S, because P likes singer T better.
+
+First, P is possible for S. So there is a stable plan in which S and P are together. In that plan T has another player, and this other one is possible for T.
+
+Second, T has not yet heard a no from any possible player, because the no to S was the first of this kind. T goes down the list and has come to P. So T likes P better than the other one.
+
+Third, P likes T better than S. So in that plan T and P would run away together, and it was not stable at all. Therefore the first no of this kind never comes. Those who knock get the best that a stable plan can give them.
 
 They tossed a coin, and the players won. So the programme had to be printed for the third time.
 
@@ -122,15 +128,15 @@ One of them has to share with the cousin. But each aunt is the first wish of ano
 
 ![Figure 6. The three aunts and the cousin. The arrow shows whom each aunt likes best. Whoever has the cousin is wanted by somebody else.](figs/06-en.svg)
 
-One cannot knock here, because nobody knows who should stand in the corridor. The proof needed two sides once more. The aunts moved back and forth between the rooms until half past ten, and then they all slept in one of them, and the cousin had the other.
+One cannot knock here, because nobody knows who should stand in the corridor. The proof needed two sides once more. In the end all three aunts slept in one room, and the cousin had the other.
 
 ## The road so far
 
 ![Figure 7. From two people behind the kitchen to a plan that nobody leaves.](figs/07-en.svg)
 
-The duets went well. The clerk did not even need his second stamp. He wrote *Rosa and the drum* into his book and, since she asked him to, a certificate for the drummer.
+The duets went well. Nobody ran away, and the drummer asked for a certificate.
 
-On Saturday, before the feast, the guests wanted to go out on the lake. There were rowing boats, each for two people. Nobody wanted to sit in a boat with a stranger, and this time there were neither singers nor players, neither people nor jobs. There were sixteen guests, and some of them knew each other. Alice thought of the ring of five and of the aunts, and she did not feel well about it. If there are no sides at all, is there still an obstacle that one can see?
+On Saturday, before the feast, the guests wanted to go out on the lake. There were rowing boats, each for two people. Nobody wanted to sit in a boat with a stranger, and this time there were neither singers nor players, neither people nor jobs. With the clerk they were sixteen, and some of them knew each other. Alice thought of the ring of five and of the aunts. If there are no sides at all, is there still an obstacle that one can see?
 
 ## The mathematical secret
 

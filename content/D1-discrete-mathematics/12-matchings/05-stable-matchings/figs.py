@@ -18,18 +18,18 @@ TEXT = {
                 'The three aunts in a ring of arrows, and the cousin apart from them',
                 'Six steps: a harp too few, pairs that block, no or perhaps, down and up, who knocks, the aunts']),
     'vi': dict(
-        names=dict(rosa='Rosa', clara='Clara', bruno='Bruno', harp='đàn hạc', flute='sáo', drum='trống'), round='vòng', stable='ổn định', runs='bỏ đi',
-        singers='các ca sĩ', players='những người đệm', wish='thứ', before='lúc đầu', sing='Ca sĩ gõ cửa', play='Người đệm gõ cửa',
+        names=dict(rosa='Rosa', clara='Clara', bruno='Bruno', harp='đàn hạc', flute='sáo', drum='trống'), round='lượt', stable='ổn định', runs='bỏ đi',
+        singers='các ca sĩ', players='những người đệm', wish='hạng', before='lúc đầu', sing='Ca sĩ gõ cửa', play='Người đệm gõ cửa',
         aunts=dict(eldest='bà cô cả', second='bà cô hai', youngest='bà cô út'), cousin='ông anh họ',
-        road=[('Thiếu một cây đàn', 'có người bỏ đi'), ('Cặp phá', 'phải có hai người'), ('Không hoặc có lẽ', 'ba cánh cửa'),
+        road=[('Thiếu một cây đàn', 'có người bỏ đi'), ('Cặp phá vỡ', 'phải có hai người'), ('Không hoặc có lẽ', 'ba cánh cửa'),
               ('Xuống và lên', 'không ai bỏ đi'), ('Ai gõ cửa?', 'người hỏi được lợi'), ('Ba bà cô', 'phải có hai bên')],
         titles=['Ba ca sĩ bên trái, ba người đệm bên phải, kèm danh sách. Ba nét đậm là kế hoạch, nét đứt nối Clara với đàn hạc',
                 'Sáu kế hoạch nhỏ. Bốn cái có nét đứt, hai cái được ghi là ổn định',
-                'Ba vòng. Ở mỗi vòng nét liền cho biết ai đang giữ ai, nét đứt cho biết ai bị từ chối',
-                'Hai khung. Thứ bậc của ca sĩ đi xuống sau từng vòng, của người đệm thì đi lên',
+                'Ba lượt. Ở mỗi lượt nét liền cho biết ai đang giữ ai, nét đứt cho biết ai bị từ chối',
+                'Hai khung. Thứ hạng của ca sĩ đi xuống sau từng lượt, của người đệm thì đi lên',
                 'Hai chương trình ổn định cạnh nhau, bên mỗi người có một con số',
                 'Ba bà cô trong một vòng mũi tên, và ông anh họ đứng riêng',
-                'Sáu bước: thiếu một cây đàn, cặp phá, không hoặc có lẽ, xuống và lên, ai gõ cửa, ba bà cô']),
+                'Sáu bước: thiếu một cây đàn, cặp phá vỡ, không hoặc có lẽ, xuống và lên, ai gõ cửa, ba bà cô']),
 }
 LEFT, RIGHT = list(SINGERS), list(PLAYERS)
 AUNTS = [dict(coat='#7a4f6d', hair='#9a9a9a'), dict(coat='#4f6d7a', hair='#c9c2b8'), dict(coat='#8a6a2f', hair='#777')]
@@ -104,21 +104,21 @@ def ranks(t, num):
         for p in LEFT:
             down[p].append(asked[p])
     up = {q: [PLAYERS[q].index(h[q]) if q in h else None for h in held] for q in RIGHT}
-    for left, word, lines in ((90, 'singers', down), (430, 'players', up)):
+    for left, word, lines in ((82, 'singers', down), (414, 'players', up)):
         s.text(left + 86, 28, t[word], size=16, bold=True)
         for i in range(3):
             s.line(left - 14, y[i], left + 186, y[i], '#d5d5d5', 1.2)
             s.text(left - 24, y[i] + 5, f'{t["wish"]} {i + 1}', GREY, at='end', size=14)
             s.text(left + x[i], 250, f'{t["round"]} {i + 1}', GREY, size=14)
         for k, (who, r) in enumerate(lines.items()):
-            shift, colour = 7 * (k - 1), (BLUE, ORANGE, INK)[k]
+            shift, colour = 12 * (k - 1), (BLUE, ORANGE, INK)[k]
             at = [(left + x[i], y[v] + shift) for i, v in enumerate(r) if v is not None]
             for a, b in zip(at, at[1:], strict=False):
                 s.line(*a, *b, colour, 3.5)
             for a in at:
-                s.dot(*a, colour, 5)
+                s.dot(*a, colour, 6)
             same = [w for w, v in lines.items() if v[-1] == r[-1]]
-            s.text(left + 196, y[r[-1]] + 5 + 20 * (same.index(who) - (len(same) - 1) / 2), t['names'][who], colour, at='start', size=15, bold=True)
+            s.text(left + 196, y[r[-1]] + 5 + 12 * (k - 1) + (0 if len(same) == 1 else 4 * (2 * same.index(who) - 1)), t['names'][who], colour, at='start', size=15, bold=True)
     return s
 
 
