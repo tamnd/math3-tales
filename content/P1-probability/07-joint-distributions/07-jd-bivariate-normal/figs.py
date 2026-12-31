@@ -11,7 +11,7 @@ TEXT = {
         slope='slope t', error='mean squared error', rules=['do not ask', 'best', "Oliver's rule"], low='bottom at 0.5: 0.75',
         far='furthest to the right', first='first kite X', second='second kite Y', same='the same', other='the opposite',
         road=[('A thousand pairs', 'a cloud like an egg'), ('A strip', 'father 14, son 7'), ('The best line', 'slope ρ'),
-              ('A recipe', 'two independent numbers'), ('Both directions', 'nobody dies out'), ('A coin', 'a cross, no egg')],
+              ('A recipe', 'two independent numbers'), ('Both directions', 'the tall do not die out'), ('A coin', 'a cross, no egg')],
         titles=['A man stands at a door post with a pencil mark at 189 centimetres. The kite maker, Oliver and the cat stand in front of him, and an outline of a kite with a question mark hangs on the wall',
                 'A slanting cloud of a thousand points with an upright strip at 189. A dashed line is as steep as the diagonal, a solid line is half as steep and passes through the middle of the strip',
                 'A parabola of the mean squared error for slopes from minus 0.2 to 1.4, with the value 1 at 0 and at 1 and the lowest value 0.75 at 0.5',
@@ -19,14 +19,14 @@ TEXT = {
                 'Points on two crossing diagonals, dense in the middle and thin outside, with the names the same and the opposite',
                 'Six steps: a thousand pairs, a strip, the best line, a recipe, both directions, a coin']),
     'vi': dict(
-        cook='189 cm', father='cha X (cm)', son='con Y (cm)', oliver='cao bằng cha', best='đường tốt nhất', strip='187 đến 191',
-        slope='hệ số góc t', error='trung bình bình phương sai số', rules=['không hỏi', 'tốt nhất', 'quy tắc của Oliver'], low='đáy ở 0,5: 0,75',
+        cook='189 cm', father='chiều cao cha X (cm)', son='chiều cao con Y (cm)', oliver='cao bằng cha', best='đường tốt nhất', strip='187 đến 191',
+        slope='hệ số góc t', error='sai số bình phương trung bình', rules=['không hỏi', 'tốt nhất', 'quy tắc của Oliver'], low='đáy ở 0,5: 0,75',
         far='xa nhất về bên phải', first='diều thứ nhất X', second='diều thứ hai Y', same='giống hệt', other='ngược lại',
         road=[('Một nghìn cặp', 'đám mây như quả trứng'), ('Một dải', 'cha hơn 14, con hơn 7'), ('Đường tốt nhất', 'hệ số góc ρ'),
-              ('Một công thức', 'hai số độc lập'), ('Cả hai chiều', 'không ai hết dần'), ('Một đồng xu', 'dấu nhân, không có trứng')],
+              ('Một công thức', 'hai số độc lập'), ('Cả hai chiều', 'người cao không hết dần'), ('Một đồng xu', 'dấu nhân, không có trứng')],
         titles=['Một người đàn ông đứng bên khung cửa có vạch bút chì ở 189 xentimét. Bác thợ diều, Oliver và con mèo ở phía trước, trên tường treo hình viền một con diều có dấu hỏi',
-                'Đám mây nghiêng gồm một nghìn điểm và một dải thẳng đứng ở 189. Đường nét đứt dốc như đường chéo, đường liền dốc bằng một nửa và đi qua mức giữa của dải',
-                'Một parabol của trung bình bình phương sai số với hệ số góc từ âm 0,2 đến 1,4, bằng 1 ở 0 và ở 1, thấp nhất là 0,75 ở 0,5',
+                'Đám mây nghiêng gồm một nghìn điểm và một dải thẳng đứng ở 189. Đường nét đứt dốc như đường chéo, đường liền dốc bằng một nửa và đi qua trung bình của dải',
+                'Một parabol của sai số bình phương trung bình với hệ số góc từ âm 0,2 đến 1,4, bằng 1 ở 0 và ở 1, thấp nhất là 0,75 ở 0,5',
                 'Một elip nghiêng có trục dài vẽ nét đứt. Một đường liền ít dốc hơn đi qua các điểm xa nhất về bên phải và bên trái, nơi mép dựng đứng',
                 'Các điểm nằm trên hai đường chéo cắt nhau, dày ở giữa và thưa ở ngoài, với tên giống hệt và ngược lại',
                 'Sáu bước: một nghìn cặp, một dải, đường tốt nhất, một công thức, cả hai chiều, một đồng xu']),
@@ -72,8 +72,8 @@ def egg(t, num):
     s.line(*p(151, 151), *p(200, 200), INK, 2.5, '9 6')
     s.line(*p(149, 162), *p(202, 188.5), INK, 3)
     for y, c in ((189, '#fff'), (182, ORANGE)):
-        s.dot(*p(189, y), INK, 7)
-        s.dot(*p(189, y), c, 5)
+        s.dot(*p(189, y), INK, 5)
+        s.dot(*p(189, y), c, 3.5)
     s.text(p(200, 200)[0] + 8, p(200, 200)[1] + 6, t['oliver'], at='start', size=15)
     s.text(p(202, 188.5)[0] + 8, p(202, 188.5)[1] + 6, t['best'], at='start', size=15, bold=True)
     s.text(p(189, 0)[0], top - 8, t['strip'], size=14)
@@ -123,13 +123,13 @@ def ellipse(t, num):
     s.text(x0 + 2.4 * u + 8, y0 - 2.4 * RHO * u + 4, t['best'], at='start', size=15, bold=True)
     s.text(x0 + r * u + 10, y0 - r * RHO * u + 52, t['far'], at='start', size=15)
     s.text(x0 + 2.3 * u + 8, y0 + 5, 'x', at='start', size=16, italic=True)
-    s.text(x0 + 10, y0 + 2.15 * u, 'y', at='start', size=16, italic=True)
+    s.text(x0 - 10, y0 - 2.15 * u + 12, 'y', at='end', size=16, italic=True)
     return s
 
 
 def cross(t, num):
     s = Sheet(700, 330)
-    x0, y0, u = 350, 150, 44
+    x0, y0, u = 350, 176, 44
     s.line(x0 - 3.2 * u, y0, x0 + 3.2 * u, y0, GREY, 1.2)
     s.line(x0, y0 - 3.1 * u, x0, y0 + 3.1 * u, GREY, 1.2)
     for x, y in coin():
@@ -138,7 +138,7 @@ def cross(t, num):
     s.text(x0 + 2.4 * u + 12, y0 - 2.4 * u + 5, t['same'], at='start', size=16)
     s.text(x0 + 2.4 * u + 12, y0 + 2.4 * u + 5, t['other'], at='start', size=16)
     s.text(x0 + 3.2 * u + 8, y0 + 5, t['first'], at='start', size=15)
-    s.text(x0, y0 + 3.1 * u + 22, t['second'], size=15)
+    s.text(x0, y0 - 3.1 * u - 8, t['second'], size=15)
     return s
 
 

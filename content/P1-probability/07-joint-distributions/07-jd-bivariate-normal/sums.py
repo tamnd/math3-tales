@@ -76,6 +76,8 @@ if __name__ == '__main__':
     # the difference of son and father
     assert 49 + 49 - 2 * Q(1, 2) * 49 == 49 and round(1 - below(1), 2) == .16
     assert round(1 - below(7 / sqrt(36.75)), 2) == .12 and round(7 / sqrt(36.75), 2) == 1.15
+    # two winds with the standard deviations 3 and 4
+    assert 3 ** 2 + 4 ** 2 == 5 ** 2 and Q(3, 5) ** 2 + Q(4, 5) ** 2 == 1
     # the first question
     assert abs(1 + 2 * .6 + 1 - 3.2) < 1e-12 and round(2 / sqrt(3.2), 2) == 1.12 and round(1 - below(2 / sqrt(3.2)), 2) == .13
     # the coin

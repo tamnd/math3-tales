@@ -37,13 +37,13 @@ So the best line through this cloud goes through the point of the means, and it 
 
 ## Why not along the egg?
 
-Oliver had not guessed blindly. His line, son as tall as father, is the long axis of the egg, and it looks like the right one. But the question about the cook asks for an upright strip of the cloud. In the strip at 189, 31 of the 34 points lie below Oliver's line. The best line meets the egg where it reaches furthest to the right, and there its edge is upright.
+Oliver had not guessed blindly. His line, son as tall as father, is the long axis of the egg, and it looks like the right one. But the question about the cook asks for an upright strip of the cloud. In the strip at 189, 31 of the 34 points lie below Oliver's line. Each upright strip cuts a piece out of the egg, and the mean of the sons is in the middle of that piece. Further to the right the pieces get shorter. The last one is a single point, where the edge of the egg is upright, and so the best line has to go through it.
 
-One can also compute it. Count both heights from the mean, in units of the standard deviation: the cook has $x=2$. Now $X$ and $Y$ have the mean 0 and the variance 1, and their covariance is $\rho$. A rule says: guess $t$ times the number of the father. Oliver's rule is $t=1$, and whoever does not ask the father at all has $t=0$. The mean of the squared error is, as in the fifth tale,
+One can also compute it. Count both heights from the mean, in units of the standard deviation: the cook has $x=2$. Now $X$ and $Y$ have the mean 0 and the variance 1, and their covariance is $\rho$. Now compare all rules of this kind: take the father's number times $t$. Oliver's rule is $t=1$, and whoever does not ask the father at all has $t=0$. The mean of the squared error is, as in the fifth tale,
 
 $$\begin{aligned}E[(tX-Y)^2]&=t^2-2\rho t+1\\&=(t-\rho)^2+1-\rho^2.\end{aligned}$$
 
-A square is never negative. So the error is smallest for $t=\rho$, and this needs only the correlation, with or without an egg. Times 49 it is in square centimetres:
+A square is never negative. So the error is smallest for $t=\rho$, and one needs only the correlation for it. The cloud need not look like an egg. Times 49 it is in square centimetres:
 
 | Rule | For the cook's son | Mean squared error | Its root |
 |---|---:|---:|---:|
@@ -57,43 +57,49 @@ On this list Oliver's rule is no better than not asking the father at all.
 
 ## Where the egg comes from
 
-"Does the son get half of the father, then?" asked Alice. The list cannot say how people grow. But there is a recipe that makes such lists, and it has only two ingredients. Take two independent standard normal numbers $Z_1$ and $Z_2$. The first one is the father, $X=Z_1$, and the son is
+"Does the son get half of the father, then?" asked Alice. The list cannot say how people grow. But there is a recipe that makes such lists, whatever the true cause may be. Draw two independent standard normal numbers $Z_1$ and $Z_2$. Write $X=Z_1$ in the column of the fathers, and in the column of the sons
 
 $$Y=\rho\,Z_1+\sqrt{1-\rho^2}\,Z_2.$$
 
-One part asks the father, and the other part knows nothing of him. The variance is $\rho^2+(1-\rho^2)=1$, so the sons are spread as widely as the fathers. For the cook it gives $1+0.87\,Z_2$: in centimetres a hill round 182 with the standard deviation $6.1$.
+The first part comes from the number of the father, the second part is new. The variance is $\rho^2+(1-\rho^2)=1$, so the sons are spread as widely as the fathers. For the cook it gives $1+0.87\,Z_2$: in centimetres a hill round 182 with the standard deviation $6.1$.
 
-Now the factor of the last tale does its work. Write $s$ for $\sqrt{1-\rho^2}$. The step from $(z_1,z_2)$ to $x=z_1$, $y=\rho z_1+sz_2$ is made by a matrix with the determinant $s$. Areas become $s$ times as large, so the thickness is divided by $s$. The round cloud had the thickness $\frac1{2\pi}e^{-(z_1^2+z_2^2)/2}$. With $z_2=\frac{y-\rho x}s$ the sum of the squares becomes
+Now the factor of the last tale does its work. Write $s$ for $\sqrt{1-\rho^2}$. The recipe goes from $(z_1,z_2)$ to $x=z_1$, $y=\rho z_1+sz_2$. In each upright strip it presses the heights together to $s$ times their length, and then it moves the strip up or down, which changes no area. So all areas become $s$ times as large, and the thickness is divided by $s$. (The matrix of this step has the determinant $s$.) The round cloud had the thickness $\frac1{2\pi}e^{-(z_1^2+z_2^2)/2}$. With $z_2=\frac{y-\rho x}s$ the sum of the squares becomes
 
 $$x^2+\frac{(y-\rho x)^2}{s^2}=\frac{x^2-2\rho xy+y^2}{s^2},$$
 
 because $s^2x^2+\rho^2x^2=x^2$. The cloud with this thickness follows the **bivariate normal law**. Its lines of equal thickness are ellipses, and for $\rho>0$ their long axis is the line $y=x$.
 
-Two gifts fall out of the right side. First, $x$ and $y$ can change places in it. $X$ is normal, so $Y$ is normal as well. But $Y$ is a sum of two independent normal numbers with the variances $\rho^2$ and $s^2$. Any two variances $v$ and $w$ can be brought to this form: divide both numbers by $\sqrt{v+w}$, and the variances $\frac v{v+w}$ and $\frac w{v+w}$ add up to 1. With that the third line in the list of the fourth tale, taken on trust there, has its reason. Second, for $\rho=0$ the thickness is a product. In this law covariance 0 is enough for independence.
+For $\rho=0$ the thickness is a product of a part with $x$ and a part with $y$. So in this law covariance 0 is enough for independence.
 
 ![Figure 4. An ellipse of equal thickness. Oliver's line is its long axis, the best line goes through the points furthest to the right and to the left.](figs/04-en.svg)
+
+## A debt from the fourth tale
+
+There we took on trust that the sum of two independent normal numbers is normal again. The formula of the cloud shows it. One may change $x$ and $y$ in it, and it stays the same. So $Y$ has the same law as $X$, and $Y$ is normal.
+
+Take now two independent normal winds with the mean 0 and the standard deviations 3 and 4. Their sum has the variance $9+16=25$. Divided by 5 it is $0.6\,Z_1+0.8\,Z_2$, and this is the son in the recipe with $\rho=0.6$, because $0.6^2+0.8^2=1$. So the sum is 5 times a standard normal number. For other standard deviations one divides in the same way by the root of the sum of the variances.
 
 ## Read it from the sons
 
 "Then the tall families die out," said Alice, "and in a hundred years everybody is 175."
 
-The kite maker turned the list round. There were 35 sons between 187 and 191, and the mean height of their fathers was $182.4$. Tall sons have less tall fathers too. And above 189 there were 22 fathers and 21 sons. Nobody dies out. Of these 21 sons, 16 have a father who does not reach 189. Fathers of the middle heights seldom have such a son, but there are so many of them.
+The kite maker turned the list round. There were 35 sons between 187 and 191, and the mean height of their fathers was $182.4$. Tall sons have less tall fathers too. And above 189 there were 22 fathers and 21 sons. So the tall do not die out. Of these 21 sons, 16 have a father who does not reach 189. Fathers of the middle heights seldom have such a son, but there are so many of them.
 
 ::: {.verse}
 **The Door Post**
 
 | The father's mark is high, my son,
 |     And yours is lower down.
-| The next in line may pass us both
-|     And be the tallest in the town.
+| The next in line may pass us both,
+|     The tallest in the town.
 |
 | So cut the spar at half the way,
 |     It is the wisest guess.
-| Then let him come and stand up straight,
-|     And be it more or less.
+| Then let him stand against the post:
+|     It may be more, or less.
 :::
 
-How often is a son taller than his father? The difference $Y-X$ is made of $Z_1$ and $Z_2$ too, so it is normal, with the mean 0. The covariance is $0.5\cdot7\cdot7=24.5$, and the variance is $49+49-2\cdot24.5=49$. So the son is taller with the chance $\frac12$, and more than 7 centimetres taller with the chance $0.16$, because 7 is one standard deviation. In the list it is 494 and 161 of a thousand. The cook's son is another matter. To pass 189 he must lie 7 centimetres above 182, and that is $1.15$ of his standard deviations. The chance is $0.12$.
+How often is a son taller than his father? The difference $Y-X$ is made of $Z_1$ and $Z_2$ too, so it is normal, with the mean 0. The covariance is $0.5\cdot7\cdot7=24.5$, and the variance is $49+49-2\cdot24.5=49$. So the son is taller with the chance $\frac12$, and more than 7 centimetres taller with the chance $0.16$, because 7 is one standard deviation, and that much of the normal hill lies further out. In the list it is 494 and 161 of a thousand. The cook's son is another matter. To pass 189 he must lie 7 centimetres above 182, and that is $1.15$ of his standard deviations. A table of the normal law gives the chance $0.12$ for this.
 
 ## Two hills and no egg
 
@@ -147,6 +153,6 @@ We read $\exp(u)$ as "e to the power u". For other means and standard deviations
 
 ## History notes
 
-**Ellipses in a table.** In 1886 Francis Galton published the heights of 928 grown children and of their 205 pairs of parents. He multiplied the heights of the women by $1.08$. On the average the children were only two thirds as far from the mean as their parents, and in the other direction it was one third. When he added the counts of each four neighbouring cells, the lines of equal value were ellipses with one centre. He gave the problem, without any reference to heredity, to the mathematician J. Hamilton Dickson in Cambridge, whose calculation led to the same ellipses. Galton called the effect "regression towards mediocrity", and the first of these words stayed with the line.
+**Ellipses in a table.** In 1886 Francis Galton published the heights of 928 grown children and of their 205 pairs of parents. He multiplied the heights of the women by $1.08$. On the average the children were only two thirds as far from the middle height of all people as their parents, and in the other direction it was one third. When he added the counts of each four neighbouring cells, the lines of equal value were ellipses with one centre. He gave the problem, without any reference to heredity, to the mathematician J. Hamilton Dickson in Cambridge, whose calculation led to the same ellipses. Galton called the effect "regression towards mediocrity", and the first of these words stayed with the line.
 
 *Source: F. Galton, "Regression towards Mediocrity in Hereditary Stature", Journal of the Anthropological Institute 15, 1886, pages 246 to 263.*
