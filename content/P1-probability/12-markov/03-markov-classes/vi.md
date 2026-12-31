@@ -116,7 +116,7 @@ Thành phố của con cọp thì khác. Bảng cho hai đêm không có số 0,
 
 Vậy có hai lý do khiến một cuộc đi bỏ lỡ một nơi. Hoặc không có đường mũi tên nào dẫn đến đó, và nó không bao giờ đến. Hoặc các đường có độ dài không khớp, và nó đến vào ngày khác. Với con cọp thì không có lý do nào trong hai lý do ấy.
 
-Tối hôm đó Oliver vẽ thêm một mũi tên, từ ao về cổng. Cậu giải thích là để cho các em nhỏ.
+Tối hôm đó Oliver vẽ một bàn cờ thứ hai, trên đó có thêm một mũi tên từ ao về cổng. Cậu giải thích là để cho các em nhỏ.
 
 ::: {.verse}
 **Con cọp thiếc**
@@ -161,7 +161,7 @@ Với con cọp thì $N=2$. Trong trường hợp tổng quát, câu cuối cầ
 
 1. Con cọp thiếc xuất phát từ quán trà. Sau bao nhiêu buổi sáng thì nó có thể ở gác diều?
 2. Từ nhà ga, bác đánh xe đi một vòng 4 con phố hoặc một vòng 6 con phố, tùy ý thích, rồi lại chọn tiếp. Sau bao nhiêu con phố thì bác có thể đang ở nhà ga? Chu kỳ là bao nhiêu, và có phải là độ dài của đường về ngắn nhất không?
-3. Oliver vẽ thêm mũi tên từ ao về cổng. Bây giờ bàn cờ có những lớp nào, và lớp nào đóng?
+3. Trên bàn cờ thứ hai của Oliver có thêm mũi tên từ ao về cổng. Bây giờ có những lớp nào, và lớp nào đóng?
 
 ::: {.answers}
 **Lời giải.** 1. Sau 1, 3, 5 và mọi số lẻ tiếp theo. Sau một số chẵn thì nó ở quán trà hoặc vườn quả. 2. Sau 4, 6, 8, 10 và mọi số chẵn tiếp theo, vì ta có thể cộng thêm 4 vào 4 và vào 6 bao nhiêu lần tùy ý. Chu kỳ là 2, còn đường về ngắn nhất là 4. 3. Từ ao giờ đã về được cổng, rồi từ cổng lên cầu thang. Vậy cổng, cầu thang, ao và thuyền làm thành một lớp. Lớp này không đóng, vì có mũi tên đi ra chỗ cái bánh. Cái bánh vẫn là một lớp đóng. Từ khắp nơi giờ đều tới được bánh.

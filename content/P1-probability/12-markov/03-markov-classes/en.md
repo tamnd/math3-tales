@@ -116,7 +116,7 @@ The town of the tiger looks different. The table for two nights had no zero, so 
 
 So there are two reasons why a walk can miss a place. Either no path of arrows leads there, and then it never comes. Or the paths have the wrong lengths, and then it comes on other days. Neither of the two holds for the tiger.
 
-Oliver painted one more arrow that evening, from the pond to the gate. It was, he explained, for the small children.
+That evening Oliver painted a second board, on which one more arrow leads from the pond to the gate. It was, he explained, for the small children.
 
 ::: {.verse}
 **The Tin Tiger**
@@ -163,7 +163,7 @@ For the tiger, $N=2$. In general the last statement needs a fact about whole num
 
 1. The tin tiger starts at the tea house. After how many mornings can it be at the kite loft?
 2. The carter drives from the station either a round of 4 streets or a round of 6 streets, as he likes, and then he chooses again. After how many streets can he be back at the station? What is the period, and is it the length of the shortest way back?
-3. On the board Oliver adds his arrow from the pond to the gate. Which classes are there now, and which of them are closed?
+3. On Oliver's second board there is also an arrow from the pond to the gate. Which classes are there now, and which of them are closed?
 
 ::: {.answers}
 **Answers.** 1. After 1, 3, 5 and each further odd number. With an even number it is at the tea house or at the orchard. 2. After 4, 6, 8, 10 and each further even number, because one can add 4 to 4 and to 6 as often as one likes. The period is 2, and the shortest way back is 4. 3. From the pond one now gets to the gate, and from there to the stairs. So gate, stairs, pond and boat form one class. It is not closed, since the arrow to the cake leads out. The cake is still a closed class. From everywhere one can now get to it.
