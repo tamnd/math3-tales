@@ -67,9 +67,9 @@ if __name__ == '__main__':
     assert [3 * n / 2 for n in (4, 5, 6, 7, 8)] == [6, 7.5, 9, 10.5, 12]
     # heaps of coins
     assert heaps([2, 2, 1, 1]) == ([[2, 2, 1, 1], [1, 1, 0], [0, 0]], True) and heaps([2, 2, 1, 1], False) == ([[2, 2, 1, 1], [2, 0, 0]], False)
-    assert heaps([3, 3, 2, 2, 2])[0] == [[3, 3, 2, 2, 2], [2, 2, 1, 1], [1, 1, 0], [0, 0]]
-    assert heaps([4, 4, 4, 1, 1]) == ([[4, 4, 4, 1, 1], [3, 3, 0, 0]], False)
-    assert heaps([3] * 7)[0][-1] == [1, 0, 0] and not heaps([3] * 7)[1] and heaps([3] * 6)[1]
+    assert heaps([4, 3, 3, 3, 3])[0] == [[4, 3, 3, 3, 3], [2, 2, 2, 2], [2, 1, 1], [0, 0]]
+    assert heaps([5, 5, 3, 2, 2, 1]) == ([[5, 5, 3, 2, 2, 1], [4, 2, 1, 1, 0]], False)
+    assert heaps([3] * 5) == ([[3] * 5, [3, 2, 2, 2], [1, 1, 1], [1, 0]], False)
     real = {tuple(sorted(degrees(5, g), reverse=True)) for g in graphs(5)}
     assert all(heaps(c)[1] == (tuple(sorted(c, reverse=True)) in real) for c in product(range(5), repeat=5))
     # puzzle 1: the letters, with a dot at each end and at each place where strokes meet or turn

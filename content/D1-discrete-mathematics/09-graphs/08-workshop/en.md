@@ -76,11 +76,11 @@ Try these as well:
 
 | Heaps | How it ends | What that means |
 |---|---|---|
-| $3,3,2,2,2$ | all coins gone | there is such a map |
-| $4,4,4,1,1$ | stuck at $3,3,0,0$ | there is none |
-| $3,3,3,3,3,3,3$ | one coin is left | there is none, as with the seven grapes |
+| $4,3,3,3,3$ | all coins gone | there is such a map |
+| $5,5,3,2,2,1$ | stuck at $4,2,1,1,0$ | there is none |
+| $3,3,3,3,3$ | one coin is left | there is none, as with the five grapes |
 
-The second row can be seen without a game. Among five islands, one with four bridges is joined to all the others. There are three such islands, so each small one has at least three bridges and not one.
+The second row can be seen without a game. Among six islands, one with five bridges is joined to all the others. There are two such islands, so each of the other four has at least two bridges, and none can have one.
 
 ## Puzzles
 

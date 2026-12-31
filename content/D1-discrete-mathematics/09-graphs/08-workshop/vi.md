@@ -76,11 +76,11 @@ Hãy thử thêm mấy bộ này:
 
 | Các chồng xu | Kết cục | Điều đó có nghĩa là |
 |---|---|---|
-| $3,3,2,2,2$ | hết sạch xu | có bản đồ như thế |
-| $4,4,4,1,1$ | tắc ở $3,3,0,0$ | không có |
-| $3,3,3,3,3,3,3$ | còn lại một đồng | không có, giống như bảy quả nho |
+| $4,3,3,3,3$ | hết sạch xu | có bản đồ như thế |
+| $5,5,3,2,2,1$ | tắc ở $4,2,1,1,0$ | không có |
+| $3,3,3,3,3$ | còn lại một đồng | không có, giống như năm quả nho |
 
-Hàng thứ hai thì không cần chơi cũng thấy. Trong năm hòn đảo, đảo có bốn cây cầu được nối với tất cả các đảo khác. Có ba đảo như thế, nên mỗi đảo nhỏ phải có ít nhất ba cây cầu chứ không thể có một.
+Hàng thứ hai thì không cần chơi cũng thấy. Trong sáu hòn đảo, đảo có năm cây cầu được nối với tất cả các đảo khác. Có hai đảo như thế, nên mỗi đảo trong bốn đảo còn lại có ít nhất hai cây cầu, không thể có đảo nào chỉ có một.
 
 ## Câu đố
 
