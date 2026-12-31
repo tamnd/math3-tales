@@ -154,7 +154,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 8.1 | The New One Sits Down, or Takes a New Boat | Người mới ngồi ghép, hay lấy thuyền mới | One person more, and only two things can happen. So the next number comes from the last ones |
 | 8.2 | The Song with Four Lines | Bài hát bốn câu | Which lines rhyme with which? There are fifteen ways, as many as for four friends in boats |
 | 8.3 | Round Dances on the Pier | Những vòng múa trên cầu tàu | Everybody takes one hand, and the pier falls into rings. They count the ways by the number of rings |
-| 8.4 | Turn the Heap on Its Side | Lật nghiêng đống hàng | Crates in rows, the longest below. Seen from the side it is another heap, with as many crates |
+| 8.4 | Turn the Heap on Its Side | Lật nghiêng đống thùng | Crates in rows, the longest below. Seen from the side it is another heap, with as many crates |
 | 8.5 | The Last Drawers | Những ngăn kéo cuối cùng | Balls and boxes, alike or not: a chest with twelve drawers, one for each case, is full at last |
 
 ### Chapter 9: The Map without Distances | Tấm bản đồ không có khoảng cách
