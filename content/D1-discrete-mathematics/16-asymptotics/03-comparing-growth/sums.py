@@ -69,6 +69,11 @@ if __name__ == '__main__':
         assert 1 + F(k, 2) <= tired(2**k) and tired(2**(k + 1) - 1) <= k + 1
     assert F(1, 3) + F(1, 4) == F(7, 12) > F(1, 2) and all(log(n + 1) <= tired(n) <= 1 + log(n) for n in range(1, 400))
     assert tired(1000) > 1 + F(9, 2) and round(float(tired(1000)), 2) == 7.49
+    assert all(tired(n) < snail(n) for n in range(5, 400)) and tired(4) > snail(4)  # the prize goes to Tired
+    assert [2**m for m in (3, 4, 8, 20)] == [8, 16, 256, 1048576] and 20**3 == 8000
+    assert round(float(sum(F(1, k) for k in range(5, 9))), 3) == .635 and 3 <= tired(16) <= 5 and fall(1) == 8
+    assert all(snail(n) / 2 <= tired(n) <= snail(n) + 1 for n in range(1, 2000))
+    assert 1000 / 100001 < .01 <= 1000 / 100000
     # factorials
     for n in range(2, 200):
         assert (F(n, 2)) ** (n // 2 + n % 2) <= factorial(n) <= n**n and F(factorial(n), n**n) <= F(1, n)

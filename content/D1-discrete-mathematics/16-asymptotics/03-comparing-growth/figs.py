@@ -8,7 +8,7 @@ from sums import KINDS, NOON, digits, doubler, fall, square, steady
 TEXT = {
     'en': dict(
         steady='Steady', square='Square', doubler='Doubler', km='km', noon='noon', hours=['8', '9', '10', '11', '12', '1'], clock="o'clock",
-        always='doubling: always 2', cube='the cube', minute='from minute n to the next', gain='the gap is the gain', digits='digits', digit='digit', quay='quay', after='after minute',
+        always='doubling: always 2', cube='the cube', minute='from minute n to the next', digits='digits', digit='digit', quay='quay', after='after minute',
         one='1 metre', half='half a metre',
         road=[('A long morning', 'Steady leads'), ('One more minute', '2 against 1.331'), ('Doubling', 'beats each power'),
               ('Factorial', 'beats each doubling'), ('Logarithm', 'hardly moves'), ('The prize', 'for the least work')],
@@ -20,7 +20,7 @@ TEXT = {
                 'Six steps: morning, one more minute, doubling, factorial, logarithm, prize']),
     'vi': dict(
         steady='Bền Bỉ', square='Bình Phương', doubler='Gấp Đôi', km='km', noon='giữa trưa', hours=['8', '9', '10', '11', '12', '13'], clock='giờ',
-        always='gấp đôi: luôn là 2', cube='lập phương', minute='từ phút n sang phút sau', gain='khoảng hở là phần lợi', digits='chữ số', digit='chữ số', quay='bến', after='sau phút',
+        always='gấp đôi: luôn là 2', cube='lập phương', minute='từ phút n sang phút sau', digits='chữ số', digit='chữ số', quay='bến', after='sau phút',
         one='1 mét', half='nửa mét',
         road=[('Buổi sáng dài', 'Bền Bỉ dẫn đầu'), ('Thêm một phút', '2 so với 1,331'), ('Gấp đôi', 'thắng mọi lũy thừa'),
               ('Giai thừa', 'thắng mọi phép gấp đôi'), ('Logarit', 'gần như đứng yên'), ('Giải thưởng', 'cho kẻ ít việc nhất')],
@@ -35,7 +35,7 @@ TEXT = {
 
 def morning(t, num):
     s = Sheet(700, 370)
-    p = s.plane(80, 320, 2.05, (0, 260), (0, 80), unit_y=3.4, step=300, grid=False, names=(t['clock'], t['km']), numbers=False)
+    p = s.plane(80, 320, 1.9, (0, 260), (0, 80), unit_y=3.4, step=300, grid=False, names=(t['clock'], t['km']), numbers=False)
     for v in (20, 40, 60, 80):
         s.line(*p(0, v), *p(260, v), PALE, 1)
         s.text(70, p(0, v)[1] + 5, v, GREY, at='end', size=14)
@@ -45,9 +45,9 @@ def morning(t, num):
     s.curve([p(n, steady(n) / 1000) for n in (0, 260)], INK, 2.5)
     s.curve([p(n, square(n) / 1000) for n in range(0, 261, 4)], BLUE, 3)
     s.curve([p(n, doubler(n) / 1000) for n in range(0, 245)], ORANGE, 3)
-    s.text(*p(118, 34), t['steady'], at='end', bold=True)
-    s.text(*p(112, 4.5), t['square'], at='start', bold=True)
-    s.text(p(203, 0)[0], p(0, 17)[1], t['doubler'], at='end', bold=True)
+    for n, f, word, colour, dy in ((260, steady, 'steady', INK, 10), (260, square, 'square', BLUE, 2), (244, doubler, 'doubler', ORANGE, 8)):
+        x, y = p(n, f(n) / 1000)
+        s.text(x + 8, y + dy, t[word], colour, at='start', bold=True)
     s.text(p(NOON, 0)[0] - 8, p(0, 76)[1], t['noon'], at='end', size=15)
     return s
 
@@ -79,8 +79,8 @@ def factor(t, num):
         s.dot(*p(n, fall(n)), ORANGE, 6)
     s.text(p(6, 0)[0], p(0, 2.16)[1], t['always'], at='start', bold=True)
     s.text(p(2, 0)[0] + 14, p(0, fall(2))[1] + 4, t['cube'], at='start', bold=True)
-    s.text(p(10, 0)[0], p(0, .68)[1], num(fall(10), 3), size=15, bold=True)
-    s.text(p(12, 0)[0], p(0, .68)[1], t['gain'], at='start', size=15)
+    s.line(p(10, 0)[0], p(0, fall(10))[1] + 8, p(10, 0)[0], p(0, .78)[1], ORANGE, 1.5)
+    s.text(p(10, 0)[0], p(0, .45)[1], f'2 : {num(fall(10), 3)} > {num(1.5, 1)}', size=15, bold=True)
     s.text(p(2, 0)[0] + 14, p(0, 4.7)[1], t['minute'], at='start', size=15)
     return s
 

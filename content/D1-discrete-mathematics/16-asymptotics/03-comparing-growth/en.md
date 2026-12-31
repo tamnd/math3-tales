@@ -11,7 +11,7 @@ At eight o'clock in the morning the pilot fired the gun, missed the gull, and th
 |---|---|---|
 | Steady | 240 metres in each minute | $240n$ |
 | Square | the number of minutes, times itself | $n^2$ |
-| Doubler | starts one metre before the line and doubles its distance in each quarter of an hour | $2^{n/15}$ |
+| Doubler | is one metre past the line at the start, and doubles its distance in each quarter of an hour | $2^{n/15}$ |
 | Snail | one metre more whenever the number of minutes has doubled | $\log_2n$ |
 | Tired | one metre in the first minute, half a metre in the second, a third in the third, and so on | $1+\frac12+\frac13+\dots+\frac1n$ |
 
@@ -42,9 +42,9 @@ At a quarter past three Doubler was more than 536 000 kilometres away, which is 
 ::: {.verse}
 **Steady**
 
-| At nine o'clock he led by miles,
-| At ten he led by miles again.
-| At noon there was an end of smiles,
+| At nine o'clock he led the race,
+| At ten he led the race again.
+| At noon he fell to second place,
 | And Steady has not led since then.
 
 | But he who adds the same each time
@@ -63,11 +63,11 @@ $$\left(\frac{n+1}n\right)^3=\left(1+\frac1n\right)^3$$
 
 From minute 3 to minute 4 this factor is about 2.37. From minute 10 to minute 11 it is $1.1^3=1.331$, and it sinks further, because $\frac1n$ becomes smaller. So from the tenth minute on, the doubling gains on the cube with each minute, and by a factor of at least $2:1.331$, which is more than 1.5. Whoever multiplies his lead by 1.5 again and again gets a lead as large as you like.
 
-![Figure 3. The factor of one more minute. For the doubling it is always 2, and for the cube it sinks towards 1.](figs/03-en.svg)
+![Figure 3. The factor of one more minute. For the doubling it is always 2, and for the cube it sinks towards 1. At $n=1$ the cube has the factor 8, which lies above the picture.](figs/03-en.svg)
 
 The reason did not need the number 3. The tenth power $n^{10}$ leads against $2^n$ for a long time, but its factor $\left(1+\frac1n\right)^{10}$ sinks towards 1 as well. As soon as it is below 2, the lead begins to melt, and at $n=59$ it is gone. The number 2 is not needed either. A boat that grows by one hundredth in each minute has the factor 1.01, and in the long run it beats each power.
 
-If the quotient of $f(n)$ and $g(n)$ sinks below each positive number, however small, and stays below it from some place on, then we say that $g$ **grows faster** than $f$. A bigger factor in front of $f$ delays the defeat and does not prevent it.
+How can one say this for any two accounts? Take $f(n)=1000n$ and $g(n)=n^2$. Their quotient is $\frac{1000}n$. Name a positive number, for example $0.01$: as soon as $n$ is more than 100 000, the quotient is below it and stays there. If this happens for each positive number, however small, then we say that $g$ **grows faster** than $f$. A bigger factor in front of $f$ only makes it happen later.
 
 ## Who is faster still?
 
@@ -89,25 +89,27 @@ With ten things all of them are done before you have blinked. With a hundred thi
 
 ## The two that hardly move
 
-In the evening the Snail was still in the harbour. After 240 minutes it had gone 7.9 metres, and it would reach 8 metres after 256. If you read its log book backwards, you find the race of the morning again. When the minutes are $n=2^m$, the Snail has gone $m$ metres. So minutes against metres is a doubling against a plain $m$, and we know who wins. The same holds if you take a power of the Snail: $m^k$ is beaten by $2^m$, so $(\log_2n)^k$ grows more slowly than $n$, for each $k$.
+At noon the Snail was still in the harbour. After 240 minutes it had gone 7.9 metres. It needs 8 minutes for 3 metres, 16 minutes for 4 and 256 minutes for 8, because each further metre doubles the minutes. So $m$ metres take $2^m$ minutes, and for 20 metres it needs more than a million. This is the race of the morning again, the doubling $2^m$ against $m$, and we know who wins: $\log_2n$ grows more slowly than $n$. Even the cube of 20 is only 8000, far below that million. In the same way $m^k$ is beaten by $2^m$, and so each power $(\log_2n)^k$ grows more slowly than $n$.
 
 ![Figure 5. The Snail goes one metre further each time the minutes double.](figs/05-en.svg)
 
 If the Snail went one metre each time the minutes become ten times as many, it would be a logarithm to the base 10. To make something ten times as large takes about 3.32 doublings, always. So the two snails differ by the factor 3.32 and by nothing else, and in $O(\log n)$ one leaves out the base.
 
-And Tired? Its steps become as small as you like, and Oliver was sure that it would stop somewhere. Alice put its metres into bundles.
+And Tired? Its steps become as small as you like, and Oliver was sure that it would stop somewhere. Alice put them into bundles of 1, 2, 4, 8 parts and so on.
 
-$$1+\frac12+\underbrace{\frac13+\frac14}_{2\text{ parts}}+\underbrace{\frac15+\frac16+\frac17+\frac18}_{4\text{ parts}}+\dots$$
+$$1+\underbrace{\frac12}_{1\text{ part}}+\underbrace{\frac13+\frac14}_{2\text{ parts}}+\underbrace{\frac15+\frac16+\frac17+\frac18}_{4\text{ parts}}+\dots$$
 
-In the first bundle each part is at least $\frac14$, and there are 2 of them. In the second each is at least $\frac18$, and there are 4. So each bundle brings at least half a metre, and one bundle is full whenever the minutes have doubled. Tired never stops. But no such bundle brings more than one metre either, since its 4 parts are each at most $\frac14$, and so on. So Tired has gone at least half as far as the Snail, and never more than one metre further. It is $\Theta(\log n)$.
+Look at the bundle with 4 parts. Each part is at least $\frac18$, so together they bring at least $\frac48$, half a metre. And each part is less than $\frac14$, so together they bring less than one metre. In fact it is about 0.635. The next bundle has 8 parts, from $\frac19$ to $\frac1{16}$: at least $\frac8{16}$ and less than $\frac88$, and so it goes on. Each time the minutes double, one more bundle is full, and so Tired never stops.
 
-![Figure 6. Bundles of the steps of Tired. Each one brings at least half a metre and at most one.](figs/06-en.svg)
+After 16 minutes there are 4 bundles. So Tired has gone at least $1+4\cdot\frac12=3$ metres and at most $1+4=5$, while the Snail is at 4. In general Tired has gone at least half as far as the Snail, and never more than one metre further. It is $\Theta(\log n)$.
+
+![Figure 6. The bundles with 1, 2 and 4 parts. Each one brings at least half a metre and at most one.](figs/06-en.svg)
 
 ## The prize
 
-Oliver had already polished the cup for Doubler. The pilot took it out of his hand and rowed four strokes with it, to the Snail. Had nobody read the first page of the rules? A metre was a step of work. Whoever is far away at noon has much to do.
+Oliver had already polished the cup for Doubler. The pilot took it out of his hand. Had nobody read the first page of the rules? A metre was a step of work, so the boat that is furthest away is the most expensive one, and the cup is for the fewest metres. At noon the Snail had gone 7.9 metres and Tired 6.1. She rowed three strokes and put the cup on Tired.
 
-So the winner of the regatta had hardly left the quay. Tired got a silver medal, because up to a factor it was just as good.
+So the winner of the regatta had hardly left the quay. The Snail got the silver medal, and up to a factor it is just as good.
 
 ## The road so far
 
@@ -116,10 +118,10 @@ So the winner of the regatta had hardly left the quay. Tired got a silver medal,
 ::: {.verse}
 **In Order of Arrival**
 
-| The logarithm hardly goes.
-| Then comes plain $n$, and then
-| The square, the cube, and after those
-| Each further power of $n$.
+| The logarithm is the last.
+| It sees plain $n$, and then
+| The square, the cube go sailing past,
+| And each new power of $n$.
 
 | But anything that doubles will
 | Leave all of them behind.
@@ -131,7 +133,7 @@ On the way home Alice thought of the second book in the bottom drawer. With it, 
 
 ## The mathematical secret
 
-> $g$ **grows faster** than $f$ if $\dfrac{f(n)}{g(n)}$ comes as close to 0 as you like and stays there for all large $n$. Then $f(n)=O(g(n))$, but $g(n)$ is not $O(f(n))$.
+> $g$ **grows faster** than $f$ if the quotient $\dfrac{f(n)}{g(n)}$ tends to 0: for each positive number, however small, the quotient is below it from some place on. Then $f(n)=O(g(n))$, but $g(n)$ is not $O(f(n))$.
 >
 > **The order:** each one grows faster than the one before it:
 > $$\log_2n,\quad n,\quad n\log_2n,\quad n^2,\quad n^3,\quad2^n,\quad3^n,\quad n!,\quad n^n$$
@@ -144,7 +146,7 @@ On the way home Alice thought of the second book in the bottom drawer. With it, 
 >
 > **Factorials:** $\log_2n!=\Theta(n\log n)$.
 
-How to read the signs: $n!$ is "n factorial", the product of all whole numbers from 1 to $n$. The last line has a short reason. A logarithm turns the product $n!$ into a sum of $n$ parts, and none is larger than $\log_2n$, so $n\log_2n$ is a lid. At least $\frac n2$ of the factors are at least $\frac n2$, so $\frac n2\log_2\frac n2$ is a floor. For $H_n$ calculus gives sharper bounds, which we take on trust here: $H_n$ lies between $\ln(n+1)$ and $1+\ln n$, where $\ln$ is the logarithm to the base $e\approx2.718$.
+How to read the signs: $n!$ is "n factorial", the product of all whole numbers from 1 to $n$. In the order, $n\log_2n$ stands between $n$ and $n^2$, because $\log_2n$ passes each number but grows more slowly than $n$. And $3^n$ is $1.5^n$ times as large as $2^n$. The last line has a short reason too. A logarithm turns the product $n!$ into a sum of $n$ parts, and none is larger than $\log_2n$, so $n\log_2n$ is a lid. At least $\frac n2$ of the factors are at least $\frac n2$, so $\frac n2\log_2\frac n2$ is a floor. For $H_n$ calculus gives sharper bounds, which we take on trust here: $H_n$ lies between $\ln(n+1)$ and $1+\ln n$, where $\ln$ is the logarithm to the base $e\approx2.718$.
 
 ## Alice's notebook
 
@@ -152,7 +154,7 @@ How to read the signs: $n!$ is "n factorial", the product of all whole numbers f
 |---|---|---|
 | Growing faster | Steady at one o'clock | To judge ways of working for large $n$ |
 | The factor of one more minute | 2 against 1.331 | To prove who wins |
-| Logarithm | The Snail and the doubled minutes | The cheapest kind of growth here |
+| Logarithm | The Snail and the doubled minutes | The cheapest growth in the order above |
 | Harmonic number | Tired, who never stops | For work that is divided by 1, 2, 3 and so on |
 | Factorial | One factor more each minute | To know when to stop trying all orders |
 
