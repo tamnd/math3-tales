@@ -9,7 +9,7 @@ The reeds for Alice's baskets had to go into the water that night, and the weave
 
 Without the note the best guess is $4$, the mean of all twenty trees. With the note it will be another number. The weaver wanted to write down that other number now, before the note was opened. What can she write?
 
-![Figure 1. One word is in the note. Ten of the twenty trees stand on sand, five on clay and five on loam. The cat has come to sniff at the paper, and nobody tells Alice.](figs/01-en.svg)
+![Figure 1. One word is in the note. Ten of the twenty trees stand on sand, five on clay and five on loam. The cat has climbed on a box to sniff at the paper, and nobody tells Alice.](figs/01-en.svg)
 
 ## A card instead of a number
 
@@ -49,11 +49,11 @@ One can see it on the trees. Let the gardener share out the baskets among the tr
 
 No basket was added and none was taken away. There are $80$ before and $80$ after, twenty trees each time, so the mean is $4$ twice. This is the **tower rule**: the mean of the conditional expectation is the mean itself.
 
-It holds for two notes as well. Suppose the first note is rough and only says "sand" or "not sand". Ten trees do not stand on sand, and they gave $25+35=60$ baskets, so the guess is $2$ or $6$. Later a second note names the soil. From $6$ the guess then goes to $5$ or to $7$, each with the chance $1/2$, and $\tfrac12\cdot5+\tfrac12\cdot7$ is $6$ again.
+The name comes from several notes that stand on each other like floors. Take two. Suppose the first note is rough and only says "sand" or "not sand". Ten trees do not stand on sand, and they gave $25+35=60$ baskets, so the guess is $2$ or $6$. Later a second note names the soil. From $6$ the guess then goes to $5$ or to $7$, each with the chance $1/2$, and $\tfrac12\cdot5+\tfrac12\cdot7$ is $6$ again.
 
 ![Figure 4. At each circle the number is the mean of the numbers to which its arrows lead.](figs/04-en.svg)
 
-If one makes the baskets level in the small groups first and then in the large ones, one gets the same as with the large ones at once.
+With level trees it looks like this. After the second note five trees off the sand have $5$ baskets each and five have $7$. Make these ten level, and each has $6$. The other ten, on the sand, have $2$ each. Make all twenty level, and each has $4$. Whoever makes all twenty level at once also gets $4$.
 
 ## Coins for a whole tree
 
@@ -73,7 +73,7 @@ $$E[h(X)\,Y\mid X]=h(X)\,E[Y\mid X]$$
 
 ## Three gates in the fog
 
-In the evening Oliver carried the empty baskets into the shed in the middle of the orchard, and when he came out, he saw his own shoes and after that only fog. The shed has three gates. One path leads to the hotel in $2$ minutes. The second goes round the duck pond and in $3$ minutes back to the shed, and the third round the bean field and back in $5$. In the fog all gates look the same. Whoever comes back does not even know which one he took. So each time Oliver chooses anew, and each gate has the chance $1/3$. How long will he walk on average?
+In the evening Oliver carried the empty baskets into the shed behind the orchard, and when he came out, he saw his own shoes and after that only fog. The shed has three gates. One path leads to the hotel in $2$ minutes. The second goes round the duck pond and in $3$ minutes back to the shed, and the third round the bean field and back in $5$. In the fog all gates look the same. Whoever comes back has heard ducks or smelled beans, but at the shed he cannot tell which of the three gates led there. So this does not help him, each time he chooses anew, and each gate has the chance $1/3$. How long will he walk on average?
 
 ![Figure 5. One path leads home, two lead back to the shed. Before you read on, guess the mean time.](figs/05-en.svg)
 
@@ -85,7 +85,7 @@ $$m=\tfrac13\cdot2+\tfrac13(3+m)+\tfrac13(5+m)$$
 
 On the right stands $\tfrac{10}3+\tfrac23m$. So $\tfrac13m=\tfrac{10}3$ and $m=10$ minutes, three times as long as Oliver thought.
 
-One thing had to be right before the first line was written. There had to be a finite mean $m$. Here it exists. Oliver finds the right gate on average at the third try, as we know from the waiting times of Chapter 6, and no try is longer than $5$ minutes, so the mean is at most $15$. How badly it can go otherwise is shown by a gardener who locks the gate to the hotel. Then the same rule gives $m=\tfrac12(3+m)+\tfrac12(5+m)$, that is $m=4+m$. No number does that. Oliver would walk until the fog lifts.
+One thing had to be right before the first line was written. There had to be a finite mean $m$. Here it exists. With the chance $1/3$ at each try, Oliver needs three tries on average (these are the waiting times of Chapter 6). No try is longer than $5$ minutes. So on each evening the walk is at most $5$ times the number of tries, and its mean is at most $5\cdot3=15$. This time multiplying is allowed, because the $5$ is a fixed number. How badly it can go otherwise is shown by a gardener who locks the gate to the hotel. Then the same rule gives $m=\tfrac12(3+m)+\tfrac12(5+m)$, that is $m=4+m$. No number does that. Oliver would walk until the fog lifts.
 
 Machines that send messages reckon like this. Suppose a message arrives after $1$ second with the chance $4/5$. If it is lost, the machine waits $5$ seconds and begins again. Then $m=\tfrac45\cdot1+\tfrac15(5+m)$, and one gets $m=2.25$ seconds.
 
@@ -106,8 +106,8 @@ It is not. Whoever hears "right row" knows that there will not be three baskets.
 
 | The note is shut. What will it say?
 | It may be sand, it may be clay.
-| I cannot give one number yet,
-| But three are on the card I set.
+| No single number can I write,
+| So three stand ready, black on white.
 |
 | The word may lift, the word may press,
 | It may be more, it may be less.
@@ -136,7 +136,7 @@ Alice came back with the cat under her arm and opened the note. It said "sand". 
 >
 > **Independence.** If $X$ and $Y$ are independent, then $E[Y\mid X]=E[Y]$. The reverse is false.
 
-The letter $k$ is the rule that makes the rough note from the fine one, here "sand or not". For a table the tower rule is one line. In $\sum_x g(x)\,p_X(x)$ one puts $g(x)=\sum_y y\,p(x,y)/p_X(x)$. The row sums $p_X(x)$ cancel, and what is left is $\sum_x\sum_y y\,p(x,y)=E[Y]$. For densities integrals stand in the place of the sums. The rule for the gates is the tower rule with $X$ as the first step, and it needs a finite mean.
+The letter $k$ is the rule that makes the rough note from the fine one, here "sand or not". For "not sand" the second formula is the sum from above: the mean of $5$ and $7$ is the guess $6$. For a table the tower rule is one line. In $\sum_x g(x)\,p_X(x)$ one puts $g(x)=\sum_y y\,p(x,y)/p_X(x)$. The row sums $p_X(x)$ cancel, and what is left is $\sum_x\sum_y y\,p(x,y)=E[Y]$. For densities integrals stand in the place of the sums. The rule for the gates is the tower rule with $X$ as the first step, and it needs a finite mean.
 
 ## Alice's notebook
 
@@ -156,7 +156,7 @@ The letter $k$ is the rule that makes the rough note from the fine one, here "sa
 3. The hotel gate stays open, but the path round the duck pond is now so muddy that it takes $9$ minutes. What does the equation for $m$ say?
 
 ::: {.answers}
-**Answers.** 1. It is the random variable with the values $1$ and $4$, each with the chance $1/2$. Its mean is $2.5$ hours, and that is also the mean of all sleep. 2. One throw is always made. With the chance $5/6$ one begins again: $n=1+\tfrac56n$, so $n=6$. 3. $m=\tfrac13\bigl(2+(9+m)+(5+m)\bigr)=\tfrac{16}3+\tfrac23m$, so $m=16$ minutes. The six more minutes for the pond cost six more minutes on average, because Oliver goes round the pond once on average.
+**Answers.** 1. It is the random variable with the values $1$ and $4$, each with the chance $1/2$. Its mean is $2.5$ hours, and that is also the mean length of one sleep. 2. One throw is always made. With the chance $5/6$ one begins again: $n=1+\tfrac56n$, so $n=6$. 3. $m=\tfrac13\bigl(2+(9+m)+(5+m)\bigr)=\tfrac{16}3+\tfrac23m$, so $m=16$ minutes. The six more minutes for the pond cost six more minutes on average, because Oliver goes round the pond once on average. Of his three tries the last one leads to the hotel, and the other two are shared evenly by the pond and the beans.
 :::
 
 ## History notes

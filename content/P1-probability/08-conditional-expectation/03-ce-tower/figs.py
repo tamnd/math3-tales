@@ -20,13 +20,13 @@ TEXT = {
                        'The road of the tale in six steps, from an unread note to an equation in the fog']),
     'vi': dict(soil=dict(sand='đất cát', clay='đất sét', loam='đất thịt'), note='gửi Alice', inside='Bên trong có thể là:', chance='xác suất {}', y='số giỏ của cây', g='phỏng đoán tốt nhất sau khi đọc', mean='trung bình 4',
                before='mỗi cây giữ số giỏ của mình', after='san bằng trong từng loại đất', total='80 giỏ, trung bình 4', nothing='chưa có giấy', rough='"cát hay không"', fine='loại đất', other='không phải cát',
-               shed='nhà kho', hotel='khách sạn', pond='ao vịt', beans='luống đậu', minutes='{} phút', back='rồi lại về nhà kho', third='1/3', left='dãy trái', right='dãy phải', pears='số giỏ lê', card='thẻ ghi: {}',
-               road=[('Mảnh giấy chưa mở', 'tấm thẻ có ba dòng'), ('Tấm thẻ may rủi', '2, 5 hay 7'), ('Trung bình của thẻ', 'lại là số 4 cũ'), ('Hai mảnh giấy', 'thô trước, kỹ sau'), ('Điều đã biết', 'được đứng ra ngoài'), ('Tính theo bước đầu', 'phương trình trong sương')],
-               titles=['Bà đan giỏ cầm mảnh giấy gấp gửi cho Alice. Bên trong là một trong ba lời: đất cát với xác suất một phần hai, đất sét và đất thịt mỗi loại một phần tư',
+               shed='nhà kho', hotel='khách sạn', pond='ao vịt', beans='ruộng đậu', minutes='{} phút', back='rồi lại về nhà kho', third='1/3', left='dãy trái', right='dãy phải', pears='số giỏ lê', card='thẻ ghi: {}',
+               road=[('Mảnh giấy chưa mở', 'tấm thẻ có ba dòng'), ('Tấm thẻ may rủi', '2, 5 hay 7'), ('Trung bình của thẻ', 'lại là số 4 cũ'), ('Hai mảnh giấy', 'ghi sơ rồi ghi rõ'), ('Điều đã biết', 'được đứng ra ngoài'), ('Tính theo bước đầu', 'phương trình trong sương')],
+               titles=['Bà đan giỏ cầm mảnh giấy gấp gửi cho Alice. Bên trong là một trong ba loại đất: đất cát với xác suất một phần hai, đất sét và đất thịt mỗi loại một phần tư',
                        'Hai dãy cột. Số giỏ của một cây trải từ 1 đến 9. Phỏng đoán tốt nhất sau khi đọc giấy là 2, 5 hay 7. Cả hai thăng bằng ở 4',
                        'Hai mươi cột cho hai mươi cây, ở trên mỗi cột một độ cao, ở dưới san bằng thành 2, 5 và 7 trong từng loại đất. Cả hai lần đều có 80 giỏ',
-                       'Phỏng đoán tốt nhất đi từ 4 đến 2 hay 6 sau mảnh giấy thô, rồi từ 6 đến 5 hay 7 sau mảnh giấy kỹ',
-                       'Nhà kho có ba cổng. Một lối đến khách sạn trong 2 phút, một lối vòng ao vịt rồi quay về trong 3 phút, một lối vòng luống đậu rồi quay về trong 5 phút',
+                       'Phỏng đoán tốt nhất đi từ 4 đến 2 hay 6 sau mảnh giấy ghi sơ, rồi từ 6 đến 5 hay 7 sau mảnh giấy ghi rõ',
+                       'Nhà kho có ba cổng. Một lối đến khách sạn trong 2 phút, một lối vòng ao vịt rồi quay về trong 3 phút, một lối vòng ruộng đậu rồi quay về trong 5 phút',
                        'Hai dãy cây lê. Bên trái cây nào cũng 3 giỏ, bên phải mỗi cây 0 hay 6 giỏ. Tấm thẻ ghi 3 cho cả hai dãy',
                        'Sáu bước của câu chuyện, từ mảnh giấy chưa mở đến phương trình trong sương']),
 }
@@ -34,7 +34,9 @@ TEXT = {
 
 def note(t, num):
     s = Sheet(700, 270)
-    s.add(kit.person(WEAVER, 110, 250, 1.15, 1, 12), kit.cat(44, 252, .6))
+    s.add(kit.person(WEAVER, 110, 250, 1.15, 1, 12), kit.cat(226, 212, .62))
+    s.rect(196, 212, 64, 40, '#d9b98a', INK, 1.4)
+    s.line(196, 232, 260, 232, INK, 1.2)
     s.poly([(168, 116), (268, 104), (274, 160), (174, 172)], '#fffdf5', INK, 1.6)
     s.line(171, 144, 271, 132, GREY, 1.2)
     s.text(222, 131, t['note'], size=15)
@@ -60,6 +62,7 @@ def spread(t, num):
         for v, p in chances.items():
             if p:
                 s.rect(x0 + v * u - 17, y0 - p * 240, 34, p * 240, colour, INK, 1.2, opacity=.75)
+                s.text(x0 + v * u, y0 - p * 240 - 6, num(p).rstrip('0'), size=14)
         s.poly([(x0 + 4 * u, y0 + 25), (x0 + 4 * u - 10, y0 + 40), (x0 + 4 * u + 10, y0 + 40)], INK)
         s.text(x0 + 4 * u + 18, y0 + 41, t['mean'], at='start', size=15, bold=True)
     return s
@@ -126,7 +129,10 @@ def gates(t, num):
     s.line(388, 294, 316, 272, ORANGE, 1.2)
     s.text(398, 318, t['back'], size=14, at='start')
     s.text(398, 64, t['back'], size=14, at='start')
-    s.add(kit.person('oliver', 452, 262, .55))
+    for x, y in ((420, 180), (312, 84), (330, 236)):
+        s.rect(x - 19, y - 14, 38, 28, '#fffdf5', BARK, 3, r=3)
+        s.text(x, y + 5, t['third'], size=15, bold=True)
+    s.add(kit.person('oliver', 396, 276, .5))
     return s
 
 
