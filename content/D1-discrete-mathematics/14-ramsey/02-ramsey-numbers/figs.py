@@ -8,8 +8,8 @@ from sums import RED8, RED17, RING, bounds
 RED = '#c2362b'
 TEXT = {
     'en': dict(
-        rooms=['red room', 'blue room'], who=['he knows them all', 'he knows nobody here'], admiral='the admiral', need=['needs a red pair', 'or four strangers:', '4 guests'],
-        need2=['needs a red trio', 'or three strangers:', '6 guests'], more='red group', side='blue group', nine='nine guests, 3 red ends each', eight='a plan for eight',
+        rooms=['red room', 'blue room'], who=['he knows them all', 'he knows nobody here'], admiral='the admiral', ninth='the ninth guest', need=['a red pair or', 'four strangers: sure', 'with 4 guests'],
+        need2=['a red or a', 'blue trio: sure', 'with 6 guests'], more='friends', side='strangers', nine='nine guests, 3 red ends each', eight='a plan for eight',
         ends='27 ends: one is left over', chair='the red lines of chair 0', allred='all red lines', ring='chairs 1, 2, 4, 8, 9, 13, 15, 16',
         road=[('Split at one guest', 'a red and a blue room'), ('Add two numbers', 'R(4,4) is at most 20'), ('Count line ends', 'now at most 18'),
               ('Draw one plan', '17 chairs in a circle'), ('No four alike', 'so more than 17'), ('Both halves', 'R(4,4) = 18')],
@@ -18,8 +18,8 @@ TEXT = {
                 'Seventeen chairs in a circle: the eight red lines of chair 0, and all 68 red lines',
                 'Eight chairs in a ring with four cross lines', 'Six steps to the number 18']),
     'vi': dict(
-        rooms=['phòng đỏ', 'phòng xanh'], who=['ông quen tất cả', 'ông không quen ai'], admiral='ông đô đốc', need=['cần một cặp quen nhau', 'hoặc bốn người lạ:', '4 khách'],
-        need2=['cần ba người quen nhau', 'hoặc ba người lạ:', '6 khách'], more='nhóm đỏ', side='nhóm xanh', nine='chín người, mỗi người 3 đầu nét đỏ', eight='sơ đồ cho tám người',
+        rooms=['phòng đỏ', 'phòng xanh'], who=['ông quen tất cả', 'ông không quen ai'], admiral='ông đô đốc', ninth='vị khách thứ chín', need=['một cặp quen nhau hoặc', 'bốn người lạ: chắc chắn', 'khi có 4 khách'],
+        need2=['bộ ba đỏ hoặc', 'bộ ba xanh: chắc chắn', 'khi có 6 khách'], more='người quen', side='người lạ', nine='chín người, mỗi người 3 đầu nét đỏ', eight='sơ đồ cho tám người',
         ends='27 đầu nét: lẻ ra một', chair='các nét đỏ của ghế 0', allred='tất cả các nét đỏ', ring='ghế 1, 2, 4, 8, 9, 13, 15, 16',
         road=[('Chia theo một người', 'phòng đỏ, phòng xanh'), ('Cộng hai số', 'R(4,4) không quá 20'), ('Đếm đầu nét', 'giờ không quá 18'),
               ('Vẽ một sơ đồ', '17 ghế quanh bàn'), ('Không có nhóm bốn', 'nên phải hơn 17'), ('Đủ hai nửa', 'R(4,4) = 18')],
@@ -51,6 +51,8 @@ def rooms(t):
         s.dot(x, y, GREY, 9)
     s.dot(*a, INK, 15, 'A')
     s.text(350, 192, t['admiral'], bold=True)
+    s.dot(350, 250, GREY, 12, '9')
+    s.text(350, 284, t['ninth'], size=15)
     return s
 
 

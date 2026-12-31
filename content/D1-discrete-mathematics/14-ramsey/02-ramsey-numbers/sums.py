@@ -38,7 +38,12 @@ if __name__ == '__main__':
     # nine guests: 3 red and 5 blue lines at each guest would give 27 line ends
     assert 3 + 5 == 8 and 9 * 3 % 2 == 1
     assert not groups(8, RED8, 3, True) and not groups(8, RED8, 4, False)
+    # why the plan for eight is good: the friends of chair 0 are 2 or 3 chairs apart, and four gaps of 2 chairs put two guests opposite
+    assert sorted(min(d, 8 - d) for d in (4 - 1, 7 - 4, 7 - 1)) == [2, 3, 3] and {min(d, 8 - d) for d in set(range(1, 8)) - RED8} == {2, 3}
+    assert [g for g in product((2, 3), repeat=4) if sum(g) == 8] == [(2, 2, 2, 2)] and 4 in RED8
     # seventeen chairs
+    assert [min(3 * d % 17, 17 - 3 * d % 17) for d in (1, 2, 4, 8, 3, 5, 6, 7)] == [3, 6, 5, 7, 8, 2, 1, 4]
+    assert min(13 - 4, 17 - 9) == 8 and 3 * 6 % 17 == 1
     assert RED17 == {d % 17 for x in (1, 2, 4, 8) for d in (x, -x)}
     assert not groups(17, RED17, 4, True) and not groups(17, RED17, 4, False)
     inner = [(p, q) for p, q in combinations(RING, 2) if (q - p) % 17 in RED17]
