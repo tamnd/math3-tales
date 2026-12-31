@@ -5,9 +5,9 @@ quote: "Trong nhà này có chữ gì tôi cũng đọc rồi, chỉ có điều
 by: "Tờ giấy thấm"
 ---
 
-Euclid ngủ một giấc rất ngon. Con mèo đen tuyền, nên nhìn lông không ai biết đã nằm lên cái gì. Nhìn tờ giấy thì biết. Ở giữa cái bảng của bác thợ diều, chỗ hôm qua có chín con số, bây giờ là một đám mây xám có hai cái tai.
+Euclid ngủ một giấc rất ngon. Con mèo đen tuyền, nên nhìn lông không ai biết mèo ta vừa nằm lên cái gì. Nhìn tờ giấy thì biết. Ở giữa cái bảng của bác thợ diều, chỗ hôm qua có chín con số, bây giờ là một đám mây xám có hai cái tai.
 
-Các tổng ở mép bảng vẫn còn. Bác đã chép chúng từ hai cuốn sổ ngay hôm đầu, nên mực khô lâu rồi. Chỉ chín ô ở giữa là còn ướt.
+Các tổng ở mép bảng vẫn còn. Bác chép chúng từ buổi sáng nên mực đã khô. Chỉ chín ô ở giữa là còn ướt. Giá còn bảng "nhiều nhất" thì quy tắc bốn góc sẽ trả lại đủ chín số. Nhưng bảng ấy đã vào lò cùng tờ giấy cũ.
 
 "Ba ngày thả diều đấy," bác thợ diều nói, rồi nhìn ra cửa sổ xem gió. Cậu Oliver cầm lấy bút chì. Cậu bảo số ở mép là do các số bên trong cộng lại, vậy chỉ cần đi ngược đường cũ là xong. Nhưng có đường ngược không?
 
@@ -21,7 +21,7 @@ Bây giờ nhắm mắt lấy một trong một trăm con diều, như ở câu 
 
 $$P(X=3)=0{,}21+0{,}13+0{,}02=0{,}36.$$
 
-Đó là quy tắc chung cho mọi cặp số có bảng. Muốn có phân phối của riêng độ cao, ta giữ một độ cao và cộng theo mọi sức kéo. Muốn có phân phối của riêng sức kéo, ta giữ một sức kéo và cộng theo mọi độ cao. Vì các tổng ấy viết ở lề, ở biên của trang giấy, mỗi phân phối này gọi là một **phân phối biên**.
+Đó là quy tắc chung cho mọi cặp số có bảng. Muốn có phân phối của riêng độ cao, ta giữ một độ cao và cộng theo mọi sức kéo. Muốn có phân phối của riêng sức kéo, ta giữ một sức kéo và cộng theo mọi độ cao. Vì các tổng ấy viết ở mép, tức là ở biên của bảng, mỗi phân phối này gọi là một **phân phối biên** (có sách gọi là phân phối lề).
 
 Nửa giờ sau, Oliver có một bảng đầy đủ. Cậu chọn cho ô đầu một số vừa vặn, rồi cứ thế điền tiếp.
 
@@ -42,7 +42,7 @@ Lấy một bảng vừa với mép. Chọn hai hàng và hai cột. Chúng gặ
 
 ![Hình 2. Một lần đổi ở bốn góc của bảng thật. Bốn ô thay đổi, còn mép thì không.](figs/02-vi.svg)
 
-Miễn là không ô nào xuống dưới 0, bảng mới cũng tốt như bảng cũ, nếu chỉ hỏi mép bảng. Có nhiều cách đổi như thế, và có thể đổi hết lần này đến lần khác. Một chương trình nhỏ thử mọi số nguyên và tìm được 129 440 bảng có cùng mép này. Trong đó có một bảng thật.
+Miễn là không ô nào xuống dưới 0, cứ nhìn mép thì không phân biệt được bảng mới với bảng cũ. Có nhiều cách đổi như thế, và có thể đổi hết lần này đến lần khác. Một chương trình nhỏ thử mọi số nguyên và tìm được 129 440 bảng có cùng mép này. Trong đó có một bảng thật.
 
 ::: {.verse}
 **Mép bảng biết gì**
@@ -52,7 +52,7 @@ Miễn là không ô nào xuống dưới 0, bảng mới cũng tốt như bản
 | Bốn con diều đổi chỗ ngang,
 | Tổng hàng, tổng cột vẫn mang số này.
 | Mép nhìn chẳng thấy đổi thay,
-| Bên trong bốn số sáng nay không còn.
+| Bên trong bốn số từ nay sai rồi.
 :::
 
 Dù vậy, mép bảng vẫn có giá trị. Trên tấm bảng đen cạnh cửa còn ghi đơn hàng cho ban công hôm thứ ba, cao nhiều nhất 2 và kéo nhiều nhất 2: $17+6+9+23=55$. Đó là một khối gồm hai hàng và hai cột. Có bốn số ấy và có mép bảng, bác thợ diều tìm các số khác bằng phép trừ. Ở cột đầu, ô trên cùng là $27-17-9=1$, ở cột thứ hai là $37-6-23=8$. Hàng dưới cùng thiếu $25-17-6=2$, hàng giữa thiếu $45-9-23=13$. Ô cuối cùng là $30-1-8=21$. Thế là bác không phải thả lại một trăm con diều. Không có tấm bảng đen thì đành phải thả.
@@ -70,7 +70,7 @@ $$\begin{gathered}\tfrac1{100}\bigl(3\cdot1+6\cdot8+9\cdot21\\{}+2\cdot9+4\cdot2
 | Cách thứ nhất, $x+y$ | 4,14 | 4,14 |
 | Cách thứ hai, $x\cdot y$ | 4,63 | 4,29 |
 
-Với cách thứ nhất, bảng của Oliver dùng được. Hãy tưởng tượng cả một trăm con diều bày trên quầy. Ta có thể trả hết tiền độ cao trước, rồi mới trả tiền sức kéo. Độ cao cộng lại là $27+2\cdot37+3\cdot36=209$ xu, sức kéo cộng lại là $25+2\cdot45+3\cdot30=205$ xu. Vậy trung bình là $2{,}09+2{,}05=4{,}14$, và chỉ cần đến mép bảng. Vì thế kỳ vọng của một tổng luôn bằng tổng các kỳ vọng, dù hai con số có dính dáng gì đến nhau.
+Với cách thứ nhất, bảng của Oliver dùng được. Hãy tưởng tượng cả một trăm con diều bày trên quầy. Ta có thể trả hết tiền độ cao trước, rồi mới trả tiền sức kéo. Độ cao cộng lại là $27+2\cdot37+3\cdot36=209$ xu, sức kéo cộng lại là $25+2\cdot45+3\cdot30=205$ xu. Vậy trung bình là $2{,}09+2{,}05=4{,}14$, và chỉ cần đến mép bảng. Vì thế kỳ vọng của một tổng luôn bằng tổng các kỳ vọng, dù hai con số có dính dáng đến nhau hay không.
 
 Cách thứ hai không trả làm hai đợt được. Nó hỏi độ cao nào gặp sức kéo nào, mà điều ấy viết ở bên trong. Trong bảng thật, diều bay cao thì kéo khỏe, số lớn gặp số lớn, nên giá trung bình cao hơn.
 
@@ -78,9 +78,9 @@ Cách thứ hai không trả làm hai đợt được. Nó hỏi độ cao nào 
 
 ## Hai dải ruy băng trên một sợi dây
 
-Diều thì phải có đuôi. Bác thợ diều lấy một sợi dây dài một mét, buộc hai dải ruy băng vào đó, mỗi dải ở một chỗ tùy may rủi: đoạn nào trên dây cũng như đoạn nào, và dải thứ hai không để ý gì đến dải thứ nhất. Gọi chỗ của dải bên trái là $X$, chỗ của dải bên phải là $Y$, đo bằng mét từ đầu trái. Nói được gì về cặp này?
+Diều thì phải có đuôi. Bác thợ diều lấy một sợi dây dài một mét, buộc hai dải ruy băng vào đó, mỗi dải ở một chỗ tùy may rủi, phân phối đều trên cả sợi dây, và hai chỗ độc lập với nhau. Gọi chỗ của dải bên trái là $X$, chỗ của dải bên phải là $Y$, đo bằng mét từ đầu trái. Nói được gì về cặp này?
 
-Ở đây không có ô nào, vì mỗi điểm riêng lẻ có xác suất 0. Vậy hãy vẽ mặt phẳng. Dải buộc trước ở chỗ $u$, dải buộc sau ở chỗ $v$, cho một điểm trong hình vuông cạnh 1, và ở đó xác suất là diện tích. Nhưng nhìn sợi dây thì không biết dải nào buộc trước. Hai lần buộc $(u;\ v)$ và $(v;\ u)$ cho cùng một sợi dây. Quên thứ tự đi cũng giống như gấp hình vuông lại theo đường chéo. Khi ấy tất cả nằm trên hình tam giác có $x<y$, và nằm thành hai lớp.
+Ở đây không có ô nào, vì mỗi điểm riêng lẻ có xác suất 0. Vậy hãy vẽ mặt phẳng. Dải buộc trước ở chỗ $u$, dải buộc sau ở chỗ $v$, cho một điểm trong hình vuông cạnh 1, và ở đó xác suất là diện tích. Nhưng nhìn sợi dây thì không biết dải nào buộc trước. Nếu dải đầu ở $0{,}3$ và dải sau ở $0{,}8$ thì sợi dây trông y như khi dải đầu ở $0{,}8$ và dải sau ở $0{,}3$. Cả hai lần đều có $X=0{,}3$ và $Y=0{,}8$. Vậy hai điểm $(0{,}3;\ 0{,}8)$ và $(0{,}8;\ 0{,}3)$ của hình vuông nhập làm một, đúng như khi gấp hình vuông theo đường chéo. Khi ấy tất cả nằm trên hình tam giác có $x<y$, thành hai lớp.
 
 ![Hình 4. Hình vuông được gấp lại. Trên hình tam giác, xác suất dày 2.](figs/04-vi.svg)
 
@@ -88,11 +88,13 @@ Diều thì phải có đuôi. Bác thợ diều lấy một sợi dây dài m�
 
 Hãy hỏi thử một câu. Xác suất để hai dải ruy băng cách nhau hơn nửa mét là bao nhiêu? Đó là vùng $y>x+\frac12$, một tam giác nhỏ hơn có hai cạnh $\frac12$, diện tích $\frac18$. Vậy xác suất là $2\cdot\frac18=\frac14$.
 
-Nếu độ dày không đều thì ta cắt khối ấy thành lát, như cắt bánh mì. Tích phân là tổng của nhiều tấm ván mỏng (N1), nên ta cộng dọc từng lát trước, rồi cộng các lát lại. Đổi thứ tự hai lần cộng mà kết quả vẫn thế, điều này ta tạm tin, lý do nằm ở N2.
+Nếu độ dày không đều thì ta cắt khối ấy thành lát, cộng dọc từng lát, rồi cộng các lát lại. Tích phân chính là phép cộng rất nhiều phần mỏng như thế, đã gặp trong tập giải tích (N1). Đổi thứ tự hai lần cộng mà kết quả vẫn thế, điều này ta tạm tin, lý do nằm ở tập giải tích nhiều biến (N2).
 
 Còn mép bảng ở đâu? Giữ $x$ đứng yên. Lát ở đó đi từ $y=x$ lên đến $y=1$. Lát dài $1-x$, dày 2, nên có diện tích
 
-$$f_X(x)=\int_x^12\,dy=2(1-x).$$
+$$f_X(x)=\int_x^{1}2\;dy=2\cdot(1-x).$$
+
+Tích phân này đọc là: cộng độ dày 2 lại, từ $y=x$ đến $y=1$.
 
 Đây là **hàm mật độ biên** của riêng dải bên trái, chữ $X$ nhỏ cho biết của ai. Nó chính là tổng ở mép bảng, chỉ khác là một lát thay cho một cột. Dải bên trái hay nằm gần đầu trái nhất, chỗ các lát dài. Xác suất để nó nằm ở nửa đầu của sợi dây là diện tích dưới đường này từ 0 đến $\frac12$, một hình thang có hai đáy 2 và 1, nên bằng $\frac{2+1}2\cdot\frac12=\frac34$.
 
@@ -110,17 +112,17 @@ Cặp này vẫn có phân phối đồng thời, vì với mỗi vùng ta vẫn
 
 ![Hình 7. Từ các ô đến mép, và vì sao không có đường về.](figs/07-vi.svg)
 
-Mép bảng do bên trong cộng lại mà thành. Muốn đi ngược thì chỉ có mép là chưa đủ. Oliver hỏi thế có phải không bao giờ được điền bảng từ mép không. Bác thợ diều không nghĩ vậy. Bác biết hai thứ chẳng dính dáng gì đến nhau, và với hai thứ ấy thì cứ yên tâm mà điền.
+Mép bảng do bên trong cộng lại mà thành. Muốn đi ngược thì chỉ có mép là chưa đủ. Oliver hỏi thế có phải không bao giờ được điền bảng từ mép không. Bác thợ diều không nghĩ vậy. Bác biết hai ngọn gió, một từ biển, một từ đồi, mà theo bác thấy thì chẳng dính dáng gì đến nhau. Với một cặp như thế, chỉ cần mép bảng là đủ.
 
-Hai thứ ấy là gì, và phải viết số nào vào các ô?
+Vậy phải viết số nào vào các ô?
 
 ## Bí mật toán học
 
-> **Khi có các ô:** nếu $X$ và $Y$ nhận những giá trị riêng lẻ với xác suất $p(x;\ y)=P(X=x,\,Y=y)$ thì các phân phối biên là
+> **Cặp rời rạc (có các ô):** nếu $X$ và $Y$ nhận những giá trị riêng lẻ với xác suất $p(x;\ y)=P(X=x,\,Y=y)$ thì các phân phối biên là
 >
 > $$P(X=x)=\sum_yp(x;\,y),\qquad P(Y=y)=\sum_xp(x;\,y).$$
 >
-> **Khi có độ dày:** $(X;\ Y)$ có hàm mật độ đồng thời $f\ge0$ nếu xác suất của mỗi vùng $B$ là thể tích trên $B$,
+> **Cặp liên tục (có độ dày):** $(X;\ Y)$ có hàm mật độ đồng thời $f\ge0$ nếu xác suất của mỗi vùng $B$ là thể tích trên $B$,
 >
 > $$P((X;\,Y)\in B)=\iint_Bf(x;\,y)\,dx\,dy.$$
 >
@@ -132,7 +134,7 @@ Hai thứ ấy là gì, và phải viết số nào vào các ô?
 >
 > **Không có đường về:** các phân phối biên không xác định được phân phối đồng thời.
 
-Dấu $\sum_y$ nghĩa là cộng theo mọi giá trị của $y$. Hai dấu $\iint$ nghĩa là cộng những tấm ván mỏng theo hai chiều, trên vùng $B$. Tích phân không ghi cận ở đây chạy trên cả đường thẳng, và ở ngoài tam giác thì chỉ cộng thêm những số 0.
+Dấu $\sum_y$ nghĩa là cộng theo mọi giá trị của $y$. Hai dấu $\iint$ nghĩa là cộng những tấm ván mỏng theo hai chiều, trên vùng $B$. Tích phân không ghi cận ở đây chạy trên cả đường thẳng, và ở ngoài tam giác thì chỉ cộng thêm những số 0. Điều kiện với $\lvert g\rvert$ nghĩa là: bỏ hết dấu trừ đi thì tổng vẫn hữu hạn. Với một bảng chín ô thì lúc nào cũng vậy.
 
 ## Sổ tay của Alice
 
@@ -141,7 +143,7 @@ Dấu $\sum_y$ nghĩa là cộng theo mọi giá trị của $y$. Hai dấu $\ii
 | Phân phối biên | Mép giấy đã khô | Từ bảng của cả hai tìm phân phối của một số |
 | Đổi ở bốn góc | Hai góc thêm, hai góc bớt | Thấy rằng mép không quyết định bên trong |
 | Kỳ vọng của tổng | Trả tiền độ cao trước, sức kéo sau | Chỉ cần dùng mép |
-| Kỳ vọng của tích | Số lớn gặp số lớn | Biết khi nào phải nhìn vào bên trong |
+| Kỳ vọng của tích | Diều bay cao thì kéo khỏe | Biết khi nào phải nhìn vào bên trong |
 | Hàm mật độ đồng thời | Hình vuông gấp lại, dày 2 | Biến xác suất thành thể tích |
 | Hàm mật độ biên | Một lát cộng lại | Từ độ dày tìm ra một số riêng |
 | Không có mật độ | Một nút cho hai dải ruy băng | Nhớ rằng đường thẳng không có diện tích |
@@ -158,6 +160,6 @@ Dấu $\sum_y$ nghĩa là cộng theo mọi giá trị của $y$. Hai dấu $\ii
 
 ## Ghi chú lịch sử
 
-**Cái cào của cục điều tra dân số.** Năm 1940, cuộc điều tra dân số Hoa Kỳ chỉ hỏi một số câu với một phần người dân. Với phần ấy, người ta có những bảng đủ mọi ô. Với toàn dân, có những thứ chỉ biết tổng ở mép. Hai bên không khớp nhau hoàn toàn. Trong một bài báo năm 1940, W. Edwards Deming và Frederick Stephan chỉ ra cách sửa nhẹ bảng của phần được hỏi để nó có đúng các mép. Một dạng làm nhanh của cách này chỉnh cho đúng các hàng, rồi đúng các cột, rồi lại các hàng, và tiếp tục như thế. Ở cục điều tra, người ta gọi việc ấy là "cào" (raking). Lúc bắt đầu phải có phần ruột của bảng mẫu, vì riêng các mép không chứa nó.
+**Cái cào của cục điều tra dân số.** Năm 1940, cuộc điều tra dân số Hoa Kỳ chỉ hỏi một số câu với một phần người dân. Phần dân được hỏi ấy gọi là mẫu, và từ mẫu người ta lập được những bảng đủ mọi ô. Với toàn dân, có những thứ chỉ biết tổng ở mép. Hai bên không hoàn toàn khớp nhau. Trong một bài báo năm 1940, W. Edwards Deming và Frederick Stephan chỉ ra cách sửa nhẹ bảng lập từ mẫu để các mép đúng như của toàn dân. Một dạng làm nhanh của cách này chỉnh cho đúng các hàng, rồi đúng các cột, rồi lại các hàng, và tiếp tục như thế. Ở cục điều tra, người ta gọi việc ấy là "cào" (raking). Lúc bắt đầu phải có các ô bên trong của bảng lập từ mẫu, vì chỉ từ các mép thì không tìm ra chúng.
 
 *Nguồn: S. E. Fienberg, "W. Edwards Deming", trong Statisticians of the Centuries, Springer, in lại trong Encyclopedia of Mathematics.*

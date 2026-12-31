@@ -7,7 +7,7 @@ by: "A sheet of blotting paper"
 
 Euclid had slept very well. He is a black cat, so nobody could see on him what he had slept on. One could see it on the paper. In the middle of the kite maker's sheet, where nine numbers had been, there was now a grey cloud with two ears.
 
-The sums at the edge were still there. The kite maker had copied them from her two books on the first day, and they had been dry for a long time. Only the ink of the nine cells had been wet.
+The sums at the edge were still there. The kite maker had copied them in the morning, and they had been dry for hours. Only the ink of the nine cells had still been wet. The "at most" table would have given back all nine with the corner rule. But it had gone into the stove with the old sheet.
 
 "Three days of flying," said the kite maker, and she looked out of the window at the wind. Oliver took a pencil. A number that stands at the edge has been made from the numbers inside, he said. So one had only to go back the same way. Is there a way back?
 
@@ -15,7 +15,7 @@ The sums at the edge were still there. The kite maker had copied them from her t
 
 ## Adding goes one way
 
-First look at the way there. The top row was 1, 8 and 21, and these are all the kites with pull 3. A kite cannot have two heights at once, so nobody was counted twice, and at the edge stands $1+8+21=30$. In the same way each column adds up to the number of kites with one height.
+First look at the way there. The top row was 1, 8 and 21, and these are all the kites with pull 3. A kite cannot have two heights at once, so no kite was counted twice, and at the edge stands $1+8+21=30$. In the same way each column adds up to the number of kites with one height.
 
 Now draw one of the hundred kites blind, as in the last tale, with the fifteen for the pier still among them. Its height is $X$ and its pull is $Y$. A cell is then the chance of a pair, for example $P(X=3,\,Y=2)=0.13$. The table of these chances is the joint distribution, and one can add in it too:
 
@@ -55,7 +55,7 @@ As long as no cell falls below 0, the new table is as good as the old one, as fa
 | Four kites changed places in the night,
 |     The edges never knew.
 | Each row was right, each column right,
-|     And four cells were not true.
+|     And four cells were untrue.
 :::
 
 Yet the edges are worth something. On the slate by the door stood Tuesday's order for the balcony, with height at most 2 and pull at most 2: $17+6+9+23=55$. That is a block of two rows and two columns. With these four numbers and the edges the kite maker found the others by taking away. The first column needs $27-17-9=1$ at the top, the second $37-6-23=8$. The bottom row needs $25-17-6=2$, the middle one $45-9-23=13$. For the last cell $30-1-8=21$ remain. So she did not have to fly the kites again. Without the slate she would have had to.
@@ -73,17 +73,17 @@ $$\begin{gathered}\tfrac1{100}\bigl(3\cdot1+6\cdot8+9\cdot21\\{}+2\cdot9+4\cdot2
 | First list, $x+y$ | 4.14 | 4.14 |
 | Second list, $x\cdot y$ | 4.63 | 4.29 |
 
-For the first list Oliver's table is good enough. Think of the hundred kites on the counter. One can pay all the coins for the heights first, and those for the pulls afterwards. The heights together are $27+2\cdot37+3\cdot36=209$ coins, the pulls together $25+2\cdot45+3\cdot30=205$. So the mean is $2.09+2.05=4.14$, and only the edges were needed. This is why the mean of a sum is always the sum of the means, whatever the two numbers have to do with each other.
+For the first list Oliver's table is good enough. Think of the hundred kites on the counter. One can pay all the coins for the heights first, and those for the pulls afterwards. The heights together are $27+2\cdot37+3\cdot36=209$ coins, the pulls together $25+2\cdot45+3\cdot30=205$. So the mean is $2.09+2.05=4.14$, and only the edges were needed. This is why the mean of a sum is always the sum of the means, whether the two numbers have to do with each other or not.
 
 The second list cannot be paid in two parts. It asks which height meets which pull, and that is written inside. In the true table high kites pull hard, so large numbers meet large ones, and the mean price is higher.
 
-![Figure 3. The same edges, two insides. A sum feels no difference. A product does.](figs/03-en.svg)
+![Figure 3. The same edges, two insides. The mean of the sum is the same, that of the product is not.](figs/03-en.svg)
 
 ## Two ribbons on a cord
 
 A kite needs a tail. The kite maker takes a cord of one metre and ties two ribbons to it, each at a place that she does not choose: every part of the cord is as good as every other, and the second ribbon does not care about the first. Call the place of the left ribbon $X$ and that of the right one $Y$, measured from the left end in metres. What can one say about this pair?
 
-There are no cells, for each single place has the chance 0. So draw the plane. The first ribbon tied at $u$ and the second at $v$ give a point of the square with the side 1, and there a chance is an area. But the cord does not show which ribbon was the first. The throws $(u,v)$ and $(v,u)$ give the same cord. To forget the order means to fold the square along its diagonal. Then all of it lies on the triangle where $x<y$, and it lies there twice.
+There are no cells, for each single place has the chance 0. So draw the plane. The first ribbon tied at $u$ and the second at $v$ give a point of the square with the side 1, and there a chance is an area. But the cord does not show which ribbon was the first. If the first comes to $0.3$ and the second to $0.8$, the cord looks the same as with $0.8$ first and $0.3$ second. In both cases $X=0.3$ and $Y=0.8$. So the two points $(0.3,\,0.8)$ and $(0.8,\,0.3)$ of the square become one point, and this happens if one folds the square along its diagonal. Then all of it lies on the triangle where $x<y$, in two layers.
 
 ![Figure 4. The square is folded. On the triangle the chance has the thickness 2.](figs/04-en.svg)
 
@@ -91,11 +91,13 @@ In Chapter 3 a density was a thickness over a line, and a chance was an area. No
 
 Let us ask it something. What is the chance that the ribbons are more than half a metre apart? This is the region $y>x+\frac12$, a smaller triangle with two sides of $\frac12$ and the area $\frac18$. The chance is $2\cdot\frac18=\frac14$.
 
-If the thickness is not the same everywhere, one cuts the block into slices, as one cuts a loaf. An integral is a sum of many thin boards (N1), so one adds along each slice first and then over all slices. That the order of the two sums makes no difference is taken on trust from N2.
+If the thickness is not the same everywhere, one cuts the block into slices, adds along each slice, and then adds the slices. An integral does such a sum of very many thin parts, as in the volume on calculus (N1). That the order of the two sums makes no difference is taken on trust from the volume on calculus with several variables (N2).
 
 And where is the edge? Hold $x$ fast. The slice there goes from $y=x$ up to $y=1$. It is $1-x$ long and 2 thick, and its area is
 
-$$f_X(x)=\int_x^12\,dy=2(1-x).$$
+$$f_X(x)=\int_x^{1}2\;dy=2\cdot(1-x).$$
+
+The integral is read like this: add up the thickness 2, from $y=x$ to $y=1$.
 
 This is the **marginal density** of the left ribbon alone, with a small $X$ to show whose it is. It is the sum at the edge again, with a slice in the place of a column. The left ribbon is most often near the left end, where the slices are long. The chance that it is in the first half of the cord is the area under this line from 0 to $\frac12$, a trapezium with the heights 2 and 1, so $\frac{2+1}2\cdot\frac12=\frac34$.
 
@@ -113,17 +115,17 @@ The pair still has a joint distribution, for one can say of each region how much
 
 ![Figure 7. From the cells to the edge, and why there is no way back.](figs/07-en.svg)
 
-The edge is made from the inside, by adding. To go back one needs more than the edge. Oliver asked if it was then forbidden to fill in a table from its edges. The kite maker did not think so. She knew two things that have nothing to do with each other, she said, and there one could do it with a clear conscience.
+The edge is made from the inside, by adding. To go back one needs more than the edge. Oliver asked if it was then forbidden to fill in a table from its edges. The kite maker did not think so. She knew two winds, she said, one from the sea and one from the hill, and as far as she could tell they have nothing to do with each other. For such a pair the edges would be enough.
 
-Which two things are these, and what does one write into the cells?
+What does one write into the cells then?
 
 ## The mathematical secret
 
-> **With cells:** if $X$ and $Y$ take single values with the chances $p(x,y)=P(X=x,\,Y=y)$, then the marginal distributions are
+> **Discrete pair, with cells:** if $X$ and $Y$ take single values with the chances $p(x,y)=P(X=x,\,Y=y)$, then the marginal distributions are
 >
 > $$P(X=x)=\sum_yp(x,y),\qquad P(Y=y)=\sum_xp(x,y).$$
 >
-> **With a thickness:** $(X,Y)$ has the joint density $f\ge0$ if the chance of each region $B$ is the volume over $B$,
+> **Continuous pair, with a thickness:** $(X,Y)$ has the joint density $f\ge0$ if the chance of each region $B$ is the volume over $B$,
 >
 > $$P((X,Y)\in B)=\iint_Bf(x,y)\,dx\,dy.$$
 >
@@ -135,7 +137,7 @@ Which two things are these, and what does one write into the cells?
 >
 > **No way back:** the marginal distributions do not fix the joint one.
 
-The sign $\sum_y$ means: add over all values of $y$. Two signs $\iint$ mean that one adds thin boards in two directions, over the region $B$. An integral without limits runs here over the whole line, and outside of the triangle it adds only zeros.
+The sign $\sum_y$ means: add over all values of $y$. Two signs $\iint$ mean that one adds thin boards in two directions, over the region $B$. An integral without limits runs here over the whole line, and outside of the triangle it adds only zeros. The condition with $\lvert g\rvert$ means: also when one leaves out all minus signs, the sum stays finite. In a table with nine cells this is always so.
 
 ## Alice's notebook
 
@@ -144,7 +146,7 @@ The sign $\sum_y$ means: add over all values of $y$. Two signs $\iint$ mean that
 | Marginal distribution | The dry edge of the sheet | Get the law of one number from the table of both |
 | Trade of four | Two up, two down, at four corners | See that the edge does not fix the inside |
 | Mean of a sum | Pay the heights first, then the pulls | Use only the edges |
-| Mean of a product | Large meets large | Know when the inside is needed |
+| Mean of a product | High kites pull hard | Know when the inside is needed |
 | Joint density | A folded square, 2 thick | Turn a chance into a volume |
 | Marginal density | A slice, added up | Get one number from a thickness |
 | No density | One knot for two ribbons | Remember that a line has no area |
