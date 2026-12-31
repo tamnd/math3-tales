@@ -13,7 +13,7 @@ RED, ROAD = '#c62828', '#e6d3ad'
 TEXT = {
     'en': dict(
         even='EVEN', odd='ODD', door='n(n + 1) is even', rows4='4 rows of 5: 10 bundles', rows5='5 rows of 6: 15 bundles', last='last digit of n', lastsq='last digit of n²',
-        neg='n negative', pos='n positive', arrive='n² is positive', zero='and I?', one='1 tile', plat='2 · 3 = 6 tiles', sum='25 = 4 · 6 + 1 = 8 · 3 + 1',
+        neg='n negative', pos='n positive', arrive='n² is positive', zero='and I?', one='1 tile', plat='3 bundles = 6 tiles', sum='25 = 4 · 3 · 2 + 1 = 8 · 3 + 1',
         stack=[('n(n + 1) is even', 'for each integer n'), ('Even road', 'n = 2k'), ('No third sort', 'each integer is even or odd'), ('Odd road', 'n = 2k + 1'), ('Even and odd', 'definitions of 3.2'), ('Division by 2', 'on trust, Chapter 8')],
         titles=['A road divides at a sign with the arms even and odd. The two roads meet again at one door. Oliver sits on a chair and the cat beside him',
                 'Four rows of five planks with bundles that stand across two rows, and five rows of six planks with bundles inside the rows',
@@ -23,13 +23,13 @@ TEXT = {
                 'The theorem lies on the even road, on the odd road, and on the plank that there is no third sort']),
     'vi': dict(
         even='CHẴN', odd='LẺ', door='n(n + 1) chẵn', rows4='4 hàng, mỗi hàng 5: 10 bó', rows5='5 hàng, mỗi hàng 6: 15 bó', last='chữ số tận cùng của n', lastsq='chữ số tận cùng của n²',
-        neg='n âm', pos='n dương', arrive='n² dương', zero='còn tôi?', one='1 viên', plat='2 · 3 = 6 viên', sum='25 = 4 · 6 + 1 = 8 · 3 + 1',
+        neg='n âm', pos='n dương', arrive='n² dương', zero='còn tôi?', one='1 tấm', plat='3 bó = 6 tấm', sum='25 = 4 · 3 · 2 + 1 = 8 · 3 + 1',
         stack=[('n(n + 1) chẵn', 'với mỗi số nguyên n'), ('Đường chẵn', 'n = 2k'), ('Không có loại thứ ba', 'số nguyên nào cũng chẵn hoặc lẻ'), ('Đường lẻ', 'n = 2k + 1'), ('Chẵn và lẻ', 'định nghĩa ở 3.2'), ('Chia cho 2', 'tạm tin, Chương 8')],
         titles=['Đường chia đôi ở tấm biển có hai cánh chẵn và lẻ. Hai con đường gặp lại nhau ở một cửa. Oliver ngồi ghế, bên cạnh là con mèo',
                 'Bốn hàng năm tấm với các bó vắt qua hai hàng, và năm hàng sáu tấm với các bó nằm trong hàng',
                 'Mũi tên từ mười chữ số đến chữ số tận cùng của bình phương. Không có gì đến 2, 3, 7 và 8',
                 'Đường cho số âm và đường cho số dương cùng đến một cửa. Ở giữa là số 0, không có đường',
-                'Hình vuông năm nhân năm viên gạch quanh một viên ở giữa, chia thành bốn đoạn hai nhân ba, mỗi đoạn ba bó',
+                'Hình vuông năm nhân năm tấm lát quanh một tấm ở giữa, chia thành bốn đoạn hai nhân ba, mỗi đoạn ba bó',
                 'Định lý nằm trên đường chẵn, trên đường lẻ, và trên tấm ván nói không có loại thứ ba']),
 }
 
@@ -49,17 +49,21 @@ def fork(s, t, num):
     way(s, 'M20 170 L250 170 C330 170 340 70 430 70 C520 70 530 162 600 166')
     way(s, 'M250 170 C330 170 340 262 430 262 C520 262 530 172 600 168')
     door(s, 622, 200, t['door'])
-    s.line(262, 176, 262, 52, EDGE, 9)
-    s.poly([(262, 48), (356, 48), (372, 65), (356, 82), (262, 82)], PLANK, EDGE, 2.5)
-    s.text(310, 71, t['even'], bold=True, size=17)
-    s.poly([(262, 94), (346, 94), (362, 111), (346, 128), (262, 128)], PLANK, EDGE, 2.5)
-    s.text(306, 117, t['odd'], bold=True, size=17)
+    s.line(352, 222, 352, 126, EDGE, 9)
+    for y, turn, words in ((150, -20, t['even']), (184, 20, t['odd'])):
+        s.add(f'<g transform="translate(352 {y}) rotate({turn})">')
+        s.poly([(-8, -15), (88, -15), (103, 0), (88, 15), (-8, 15)], PLANK, EDGE, 2.5)
+        s.text(42, 6, words, bold=True, size=17)
+        s.add('</g>')
     s.add(person('oliver', 130, 252, 1.05, 1, -30))
     for a in ((106, 214, 152, 214), (110, 214, 146, 258), (146, 214, 110, 258), (106, 214, 100, 170)):
         s.line(*a, colour='#6a6f7a', width=4)
     s.add(cat(206, 254, .8, 1))
-    s.dot(470, 76, RED, 7)
-    s.dot(470, 76, INK, 2.5)
+    s.dot(486, 81, INK, 5.5)
+    s.dot(474, 76, RED, 10)
+    s.line(465, 72, 483, 80, INK, 2)
+    for x, y in ((476, 70), (469, 79), (479, 83)):
+        s.dot(x, y, INK, 2.2)
     s.text(440, 44, 'n = 2k', bold=True, italic=True)
     s.text(440, 296, 'n = 2k + 1', bold=True, italic=True)
 

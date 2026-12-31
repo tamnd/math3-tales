@@ -9,7 +9,7 @@ Where the path divides stood a signpost with two arms, EVEN and ODD, and Oliver 
 
 It was about the platform with $n$ rows and $n+1$ planks in each row. The planks come in bundles of two, and no bundle may be opened. So the number $n(n+1)$ must be even, and the slip of paper with $n$ on it had blown into the river.
 
-If $n$ was even, Alice could lay it with her eyes shut. If $n$ was odd, Oliver could do it. But the order did not say which. And what are two half answers worth, if one is asked one whole question?
+If $n$ was even, Alice could lay it with her eyes shut. If $n$ was odd, Oliver could do it. But the order did not say which.
 
 ::: {.verse}
 **The Third Road**
@@ -20,9 +20,9 @@ If $n$ was even, Alice could lay it with her eyes shut. If $n$ was odd, Oliver c
 |     "But surely there is more."
 |
 | A beetle took the left-hand road,
-|     The cat went right to dine,
-| And at the baker's door they met,
-|     And both were there by nine.
+|     That morning, just at nine,
+| The cat went right, and both sat down
+|     At the same door to dine.
 :::
 
 ![Figure 1. The two roads part at the sign, and both end at the same door.](figs/01-en.svg)
@@ -40,7 +40,7 @@ They tried small platforms first, to see what one might hope for.
 | 5 | 30 | 15 |
 | 6 | 42 | 21 |
 
-Never a plank too many. But by now nobody at the gorge trusted a table with six rows. So Alice told how she would do it, and then Oliver told how he would.
+Never a plank too many. But nobody at the gorge trusted a table with six rows any more. So Alice told how she would do it, and then Oliver told how he would.
 
 **The even road.** Suppose that $n$ is even, $n=2k$. Then the number of rows is even, and one can lay each bundle over two rows. In numbers: $n(n+1)=2k(2k+1)=2\cdot k(2k+1)$, and $k(2k+1)$ is an integer. So $n(n+1)$ is even.
 
@@ -48,11 +48,11 @@ Never a plank too many. But by now nobody at the gorge trusted a table with six 
 
 ![Figure 2. Four rows of five, and five rows of six. On the left the bundles stand across two rows, on the right they lie inside the rows.](figs/02-en.svg)
 
-Oliver was not satisfied. Alice had used that $n$ is even, and nobody had given her that. He had used that $n$ is odd, and nobody had given him that either. So neither of them had proved what was ordered, he said, and two failures side by side are not a success.
+Oliver was not satisfied. Alice had used that $n$ is even, and nobody had given her that. He had used that $n$ is odd, and nobody had given him that either. So neither of them had proved what was ordered, he said.
 
-They are, if one more thing is true: *each integer is even or odd, and there is no third sort.* Then a person with a number in his hand may be as ignorant as he likes. He is standing at the fork. One of the two roads is his, and whichever it is, it ends at "$n(n+1)$ is even". He need not know which one he took. He only has to know that he will arrive.
+But together they have, if one more thing is true: *each integer is even or odd, and there is no third sort.* Then it does no harm if somebody does not know whether his number is even or odd. One of the two roads is his, and whichever it is, it ends at "$n(n+1)$ is even".
 
-This is called **proof by cases**. One divides all possibilities into a few kinds, proves the claim for each kind, and makes sure that the kinds together leave nobody out. Each case brings a present that the order did not contain, a small extra "suppose", and that makes the way easy.
+This is called **proof by cases**. One divides all possibilities into a few kinds, proves the claim for each kind, and makes sure that the kinds together leave nobody out. Each case gives something that the order did not contain, a small extra "suppose", and that makes the way easy.
 
 The sentence that there is no third sort carries the whole fork. It is easy to believe, and we take it on trust today. The reason comes in Chapter 8, where one divides by $2$ and looks at what can remain: $0$ or $1$, and nothing else.
 
@@ -60,7 +60,7 @@ The sentence that there is no third sort carries the whole fork. It is easy to b
 
 A man came past with a number that he wanted to sell for a square platform: $4\,444\,447$ tiles. Is it a square number? One could look for the root. One can also look only at the last digit.
 
-Write any natural number as tens and ones, $n=10a+b$, where $b$ is one of the ten digits. The theorem of 3.1 gives the square:
+Write any natural number as tens and ones, $n=10a+b$, where $b$ is one of the ten digits. The theorem of 3.1, with $10a$ in the place of $a$, gives the square:
 
 $$\begin{aligned}n^2&=100a^2+20ab+b^2\\&=10(10a^2+2ab)+b^2.\end{aligned}$$
 
@@ -73,9 +73,9 @@ The first part is a multiple of $10$ and ends in $0$. So the last digit of $n^2$
 
 No square ends in $2$, $3$, $7$ or $8$. The man took his number away again.
 
-Here Oliver protested, and he had good reason. On the first day they had been told that examples carry nothing, and now ten examples carry everything? The difference is this. On the first day the list had no end, and four rows were only its beginning. Here the list has ten places, *and there is no eleventh*. Someone who has looked at all cases has not tested the claim. He has proved it.
+Here Oliver protested, and he had good reason. On the first day they had been told that examples carry nothing, and now ten examples carry everything? On the first day the list had no end, and four rows were only its beginning. Here the list has ten places, *and there is no eleventh*. To look at all the cases is no test any more. It is a proof.
 
-![Figure 3. Ten digits go in, and six come out. Nothing arrives at 2, 3, 7 and 8.](figs/03-en.svg)
+![Figure 3. From the last digit of a number to the last digit of its square. The digits 6 to 9 (orange) only arrive where others have been before, and nothing arrives at 2, 3, 7 and 8.](figs/03-en.svg)
 
 ## The one who made no noise
 
@@ -83,19 +83,19 @@ Encouraged by all this, Oliver wrote a proof by cases of his own.
 
 > *For each integer $n$, $n^2>0$.* If $n$ is positive, then $n\cdot n$ is a positive number times a positive number, so it is positive. If $n$ is negative, then $n\cdot n$ is a negative number times a negative number, so it is positive too. Both roads arrive. So $n^2$ is always positive.
 
-Look at it line by line. There is nothing wrong with the first case. There is nothing wrong with the second. Where is the fault?
+There is nothing wrong with the first case, and nothing wrong with the second. Where is the fault?
 
-This time it is in no line at all. It is in the line that is not there. Between the negative and the positive numbers sits $0$, and nobody had invited it. $0^2=0$, and that is not positive. The claim is false, although two correct proofs stand under it. With the third case it becomes a true one: $n^2$ is never negative, $n^2\ge0$.
+A case is missing. Between the negative and the positive numbers sits $0$, and nobody had invited it. $0^2=0$, and that is not positive. The claim is false, although two correct proofs stand under it. With the third case it becomes a true one: $n^2$ is never negative, $n^2\ge0$.
 
 ![Figure 4. Two good roads, and between them somebody whom nobody asked.](figs/04-en.svg)
 
-So a proof by cases has one plank more than one sees: the plank that says "these are all". Ponver looks at it first. It does no harm if two kinds overlap, for then some numbers simply have two roads. It does harm if there is a gap.
+So a proof by cases has one plank more than one sees: the plank that says "these are all". Ponver looks at it first. If two kinds overlap, some numbers have two roads, and that does no harm. A gap does.
 
 ## What it is good for
 
 One takes cases when the things fall into a few kinds and each kind helps in its own way. It is a poor choice when the kinds have no end, or when all kinds do the same work: then one road would do for all.
 
-And what has been won at a fork can be used on a straight road. The odd squares have a strange habit.
+And what has been proved at a fork can be used on a straight road. The man with the square platform came back, now with $2021$ tiles. This number ends in $1$, so the last digit says nothing. But there is a second test, for odd squares.
 
 | Odd $n$ | $n^2-1$ | Eights in it |
 |---:|---:|---:|
@@ -104,15 +104,17 @@ And what has been won at a fork can be used on a straight road. The odd squares 
 | 7 | 48 | 6 |
 | 9 | 80 | 10 |
 
-If $n=2k+1$, then $n^2-1=4k^2+4k=4\cdot k(k+1)$. That is four times a platform with $k$ rows and $k+1$ planks in each. But such a platform always has an even number of planks. So $k(k+1)=2m$ for some integer $m$, and $n^2-1=8m$. *The square of an odd number is one more than a multiple of $8$.* The fork is not visible any more. It lies inside, under one plank.
+Take $n=7=2\cdot3+1$. Then $7^2-1=48=4\cdot3\cdot4$, and $3\cdot4$ is even, so there are eights in it. In the same way, if $n=2k+1$, then $n^2-1=4k^2+4k=4\cdot k(k+1)$. The number $k(k+1)$ is a platform with $k$ rows, and such a platform always has an even number of planks. So $k(k+1)=2m$ for some integer $m$, and $n^2-1=4\cdot2m=8m$. *The square of an odd number is one more than a multiple of $8$.*
 
-![Figure 5. A square of 5 by 5 is one tile and four platforms of 2 by 3. Each platform is made of bundles, so there are 8 times 3 tiles and one.](figs/05-en.svg)
+Now $2021$: here $2020=8\cdot252+4$ is not a multiple of $8$, so $2021$ is not a square. The fork is not visible in this proof any more. It lies inside, under the plank "$k(k+1)$ is even".
+
+![Figure 5. A square of 5 by 5 is four platforms of 2 by 3 and one tile. Each platform has three bundles of two tiles, so four platforms have 4 · 3 · 2 = 8 · 3 tiles.](figs/05-en.svg)
 
 ## The road so far
 
 ![Figure 6. What the theorem lies on. Take away the plank on the right, and the two roads carry nobody.](figs/06-en.svg)
 
-At four o'clock Oliver folded up his chair and took one of the two roads. He did not look which one, and he arrived in good time for cake. That night there was chalk on the signpost:
+At four o'clock Oliver folded up his chair and took one of the two roads. He arrived in good time for cake. That night there was chalk on the signpost:
 
 ::: {.verse}
 **Nobody Left Out**
@@ -121,13 +123,13 @@ At four o'clock Oliver folded up his chair and took one of the two roads. He did
 | Go round and count the kinds again.
 | To every kind a road is due
 | That leads from here the whole way through.
-| And is there one who got no road?
-| He makes no noise, he bears no load,
+| And is there one who's left outside?
+| He does not knock, he has not cried,
 | He looks as if he were not here:
 | It is the zero, standing near.
 :::
 
-Behind the baker's house they found a treasure: forty planks, numbered from $0$ to $39$. Somebody had tested each of them, and all forty were good. On the last one there was a label, and it said that the planks after it are good too, because by now this is certain. Ponver read the label and looked for his pencil. How many good planks does one need before one can trust the next?
+Behind the baker's house the bridge went on, and there they found a treasure: forty planks, already laid and numbered from $0$ to $39$. Somebody had tested each of them, and all forty were good. On the last one there was a label, and it said that the planks after it are good too, because by now this is certain. Ponver read the label and looked for his pencil. How many good planks does one need before one can trust the next?
 
 ## The mathematical secret
 
@@ -148,7 +150,7 @@ For the last digits we took a natural number $n$. A negative number has the same
 | Proof by cases | Two roads that end at one door | When each kind helps in its own way |
 | The cases are all | A sign with no third arm | The plank that carries the fork |
 | Proof by exhaustion | Ten digits, and no eleventh | When there are only finitely many things |
-| The forgotten case | The quiet zero between two roads | To find a fault that stands in no line |
+| The forgotten case | The quiet zero between two roads | To find a fault that no written line shows |
 | Neighbours: $n(n+1)$ | Rows filled with bundles | To know that a product is even |
 
 ## Think about it
@@ -163,7 +165,7 @@ For the last digits we took a natural number $n$. A negative number has the same
 
 ## History notes
 
-**Someone who did find a third kind.** Philolaus was a follower of Pythagoras, and he wrote about 425 BC. He said that numbers are of two special kinds, odd and even, with a third one, the even-odd, that comes from a mixture of the two. So Oliver was not the first to wait for a third road. With the definitions of 3.2 it cannot come: a number that is two times an integer and also one more than two times an integer would give two integers with the difference $\tfrac12$.
+**Someone who did find a third kind.** Philolaus was a follower of Pythagoras, and he wrote about 425 BC. He said that numbers are of two special kinds, odd and even, with a third one, the even-odd, that comes from a mixture of the two. So Oliver was not the first to wait for a third road. With the definitions of 3.2 a mixture cannot come: no integer is both even and odd, as we saw in 3.4. That no integer is neither, we still take on trust.
 
 *Source: Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics", entry "Odd number", MacTutor, University of St Andrews.*
 

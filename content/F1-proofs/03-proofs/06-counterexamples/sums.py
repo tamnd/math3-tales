@@ -24,6 +24,7 @@ if __name__ == '__main__':
     assert all(value(r) % p for p in SMALL for r in range(p))
     assert [value(r) % 3 for r in range(3)] == [2, 1, 2] and 41 % 3 == 2
     assert all(value(n) < 41*41 for n in range(40))
+    assert 4*5 % 3 == 2 and value(4) == 61 and 61 % 3 == 1 and value(43) == 1933 and prime(1933)
     # the broken claims
     half = Fraction(1, 2)
     assert half*half == Fraction(1, 4) < half

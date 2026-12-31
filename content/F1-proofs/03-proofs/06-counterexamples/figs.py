@@ -14,24 +14,24 @@ TEXT = {
     'en': dict(
         banner=['FORTY GOOD PLANKS', 'AND THE REST AS GOOD'], square=['40 rows of 40', 'one more column of 40', 'one more row of 41', '41 · 41 = 1681'], odd='odd', even='not odd', prime='prime', comp='not prime',
         room=['keeps the promise', 'breaks it', 'was promised nothing', 'was promised nothing'], line='41 · 41 = 1681', plank='number n of the plank', val='n² + n + 41', no='no prime divisor below 41',
-        sus=['−3', '0', '½', '3 and 4'], says=['5 + (−3) > 5 ?', '2 · 0 > 0 ?', '½ · ½ ≥ ½ ?', '5 = 3 + 4 ?'], good='good for 1, 2, 3',
+        says=['5 + (−3) > 5', '2 · 0 > 0', '½ · ½ ≥ ½', '√(3² + 4²) = 3 + 4', '2 and 3 are both even'],
         stack=[('Not all are prime', 'the big claim is refuted'), ('0 to 39: all prime', 'the smaller claim'), ('Plank 40', '1681 = 41 · 41'), ('No prime up to 37', 'divides n² + n + 41'), ('Below 41 · 41', 'one factor is below 41')],
         titles=['Four planks with the numbers 37 to 40. The one with 40 hangs open, and Oliver hangs on a rope below it with his banner',
                 'A square of 40 by 40 with one more column of 40 and one more row of 41 makes a square of 41 by 41',
                 'Four rooms: 7 is odd and prime, 9 is odd and not prime, 2 and 4 are not odd. Only the room with 9 is red',
                 'The values of n squared plus n plus 41 rise and reach the line 1681 exactly at n equal to 40',
-                'A number line with minus 3, zero, one half, and 3 and 4. Each has a claim that it brings down',
+                'A number line with minus 3, zero, one half, 2 with 3, and 3 with 4. In the box of each stands a false claim about it',
                 'The refutation lies on plank 40. Beside it the smaller claim lies on two reasons']),
     'vi': dict(
         banner=['BỐN MƯƠI TẤM VÁN TỐT', 'CÁC TẤM SAU CŨNG TỐT'], square=['40 hàng, mỗi hàng 40', 'thêm một cột 40', 'thêm một hàng 41', '41 · 41 = 1681'], odd='lẻ', even='không lẻ', prime='nguyên tố', comp='không nguyên tố',
-        room=['giữ lời hứa', 'làm vỡ lời hứa', 'không được hứa gì', 'không được hứa gì'], line='41 · 41 = 1681', plank='số n của tấm ván', val='n² + n + 41', no='không có ước nguyên tố dưới 41',
-        sus=['−3', '0', '½', '3 và 4'], says=['5 + (−3) > 5 ?', '2 · 0 > 0 ?', '½ · ½ ≥ ½ ?', '5 = 3 + 4 ?'], good='ổn với 1, 2, 3',
-        stack=[('Có số không nguyên tố', 'câu lớn đã bị bác bỏ'), ('0 đến 39: đều nguyên tố', 'câu nhỏ hơn'), ('Tấm số 40', '1681 = 41 · 41'), ('Số nguyên tố đến 37', 'không là ước của số nào'), ('Dưới 41 · 41', 'một thừa số dưới 41')],
+        room=['giữ lời hứa', 'phá lời hứa', 'không được hứa gì', 'không được hứa gì'], line='41 · 41 = 1681', plank='số n của tấm ván', val='n² + n + 41', no='không có ước nguyên tố dưới 41',
+        says=['5 + (−3) > 5', '2 · 0 > 0', '½ · ½ ≥ ½', '√(3² + 4²) = 3 + 4', '2 và 3 đều chẵn'],
+        stack=[('Có số không nguyên tố', 'câu lớn đã bị bác bỏ'), ('0 đến 39: đều nguyên tố', 'câu nhỏ hơn'), ('Tấm số 40', '1681 = 41 · 41'), ('Số nguyên tố đến 37', 'không là ước của n² + n + 41'), ('Dưới 41 · 41', 'một thừa số dưới 41')],
         titles=['Bốn tấm ván số 37 đến 40. Tấm 40 mở ra, và Oliver treo trên dây ở bên dưới cùng tấm biểu ngữ',
                 'Hình vuông 40 nhân 40 thêm một cột 40 và một hàng 41 thành hình vuông 41 nhân 41',
                 'Bốn căn phòng: 7 lẻ và nguyên tố, 9 lẻ và không nguyên tố, 2 và 4 không lẻ. Chỉ phòng có số 9 màu đỏ',
                 'Các giá trị n bình cộng n cộng 41 tăng dần và chạm vạch 1681 đúng ở n bằng 40',
-                'Trục số với âm 3, số 0, một nửa, và 3 với 4. Mỗi chỗ có một câu bị nó làm đổ',
+                'Trục số với âm 3, số 0, một nửa, 2 với 3, và 3 với 4. Trong ô của mỗi chỗ là một câu sai về nó',
                 'Câu bác bỏ nằm trên tấm 40. Bên cạnh, câu nhỏ hơn nằm trên hai lý do']),
 }
 
@@ -47,7 +47,9 @@ def fall(s, t, num):
     s.text(476, 118, 'n = 40', bold=True, at='start', colour=RED)
     s.text(476, 138, '1681', at='start', colour=RED, size=15)
     s.line(300, 24, 300, 74, EDGE, 8)
-    s.path('M300 28 C420 14 560 24 594 60 L594 214', stroke='#8a6a3d', width=4)
+    s.line(300, 26, 600, 26, EDGE, 8)
+    s.line(300, 62, 340, 26, EDGE, 6)
+    s.line(594, 30, 594, 214, '#8a6a3d', 4)
     s.add(person('oliver', 594, 318, 1.05, -1, 35))
     s.rect(362, 216, 196, 58, '#fff', ORANGE, 3, r=4)
     size = 13.5
@@ -115,26 +117,20 @@ def suspects(s, t, num):
     for v in range(-3, 6):
         if at(v) < 680:
             s.line(at(v), 161, at(v), 175, INK, 2)
-    for v in (1, 2, 5):
+    for v in (1, 5):
         s.text(at(v), 196, str(v), colour=GREY)
-    for v, words, claim, up in ((-3, t['sus'][0], t['says'][0], 1), (0, t['sus'][1], t['says'][1], 0), (.5, t['sus'][2], t['says'][2], 1), (3.5, t['sus'][3], t['says'][3], 0)):
-        x = at(v)
-        cx = max(100, x)
-        if up:
-            s.line(x, 160, x, 88, RED, 2.5)
-            s.rect(cx-84, 48, 168, 40, '#fbe3e0', RED, 2, r=6)
-            s.text(cx, 74, claim, bold=True)
-        else:
-            s.line(x, 208, x, 240, RED, 2.5)
-            s.rect(cx-84, 240, 168, 40, '#fbe3e0', RED, 2, r=6)
-            s.text(cx, 266, claim, bold=True)
-        for w in ((3, 4) if v == 3.5 else (v,)):
-            s.dot(at(w), 168, RED, 7)
-            if w in (3, 4):
-                s.text(at(w), 196, str(w), bold=True)
-        if v != 3.5:
-            s.text(x+(8 if v == .5 else 0), 200 if v != .5 else 150, words, bold=True, at='start' if v == .5 else 'middle', size=17)
+    for x, cx, half, claim, up in ((at(-3), 84, 72, 0, 1), (at(0), at(0), 72, 1, 0), (at(.5), 280, 66, 2, 1), (at(3.5), at(3.5), 96, 3, 0), (at(2.5), 470, 104, 4, 1)):
+        y = 48 if up else 240
+        s.line(x, 88 if up else 240, x, (128 if claim == 4 else 160) if up else 222 if claim == 3 else 208, RED, 2.5)
+        s.rect(cx-half, y, 2*half, 40, '#fbe3e0', RED, 2, r=6)
+        s.text(cx, y+26, t['says'][claim], bold=True)
     s.path(f'M{at(3)} 206 L{at(3.5)} 222 L{at(4)} 206', stroke=RED, width=2.5)
+    s.path(f'M{at(2)} 156 L{at(2.5)} 128 L{at(3)} 156', stroke=RED, width=2.5)
+    for v, words in ((-3, '−3'), (0, '0'), (2, '2'), (3, '3'), (4, '4')):
+        s.dot(at(v), 168, RED, 7)
+        s.text(at(v), 196, words, bold=True, size=17)
+    s.dot(at(.5), 168, RED, 7)
+    s.text(at(.5)+8, 150, '½', bold=True, at='start', size=17)
 
 
 def lies(s, t, num):

@@ -15,7 +15,9 @@ if __name__ == '__main__':
     assert all(n*n != 4444447 for n in range(2200)) and 37**2 == 1369 and 10*(10*9+2*3*7)+49 == 1369
     assert ODD_SQUARES == [(3, 8, 1), (5, 24, 3), (7, 48, 6), (9, 80, 10)]
     assert all((2*k+1)**2-1 == 4*k*(k+1) and ((2*k+1)**2-1) % 8 == 0 for k in range(-200, 201))
-    assert 2003**2 % 8 == 1
+    assert 7**2-1 == 48 == 4*3*4 and 2020 == 8*252+4 and all(n*n != 2021 for n in range(46))
+    assert 25 == 4*3*2+1 == 8*3+1
+    assert {b*b % 10 for b in (6, 7, 8, 9)} <= {b*b % 10 for b in range(6)}  # the orange arrows
     # think about it
     assert all((n*n+3*n) % 2 == 0 for n in range(-100, 101))
     assert all((3*k+2)**2 == 3*(3*k*k+4*k+1)+1 and (3*k+1)**2 == 3*(3*k*k+2*k)+1 for k in range(-100, 101)) and 5 == 3+2
