@@ -7,27 +7,27 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from meadow import BLUE, DARK, GRASS, GREY, INK, ORANGE, RUST, WATER, Field, big, depth, flow, key
 from sheet import Sheet, both
-from sums import AREA, FOUR, ROWS
+from sums import FOUR, ROWS
 
 TEXT = {
     'en': dict(titles=['The meadow between the road and the river, 20 metres deep at the gate and 120 at the far end', 'Four strips with a board and a sheet in each',
-                       'The bars between boards and sheets for 4, 10 and 100 strips, with their middles', 'The depths of the boards and of the sheets side by side',
-                       'The meadow cut into a straight strip and a crooked corner in a square', 'A cube of two blocks with three plates, and a cube of three blocks',
+                       'The bars between boards and sheets for 4, 10, 100 and 1000 strips, with their middles', 'The depths of the boards and of the sheets side by side',
+                       'The meadow cut into a straight strip and a crooked corner in a square', 'A cube of two blocks with three plates of four, a cube of three blocks, and a cube of two blocks with three plates of nine',
                        'A river that comes and goes, with four strips of different widths', 'The road of the tale: boards and sheets lead to one number'],
-               road='road, metres from the gate', river='the Long River', meadow='the meadow', board='board', sheet='sheet', strips='{} strips', area='the area',
+               road='road, metres from the gate', river='the Long River', meadow='the meadow', board='board', sheet='sheet', strips='{} strips',
                boards='boards', sheets='sheets', none='no partner', strip='straight strip: 2000 m²', corner='crooked corner', square='square, 10,000 m²',
-               plates='8 blocks and three plates of 4', cube='three blocks each way: 27',
+               plates='less: 8 and three of 4', cube='8 and the skin of 19', more='more: 8 and three of 9', parts='slices: 14 and 30 of 64',
                flow=[('Boards inside', 'never too large'), ('Sheets outside', 'never too small'), ('The area', 'lies between them'),
                      ('The doubt', 'as small as you like'), ('The cubes', 'one third always fits'), ('Only one number', '5333 and a third')]),
     'vi': dict(titles=['Cánh đồng nằm giữa con đường và dòng sông, ở cổng sâu 20 mét, ở đầu kia sâu 120 mét', 'Bốn dải đất, mỗi dải có một tấm ván và một tấm vải',
-                       'Khúc nằm giữa ván và vải khi có 4, 10 và 100 dải, cùng với điểm chính giữa', 'Độ sâu của các tấm ván và của các tấm vải đặt cạnh nhau',
-                       'Cánh đồng chia thành một dải thẳng và một góc cong nằm trong hình vuông', 'Khối lập phương cạnh hai có ghép thêm ba tấm, và khối lập phương cạnh ba',
+                       'Khúc nằm giữa ván và vải khi có 4, 10, 100 và 1000 dải, cùng với điểm chính giữa', 'Độ sâu của các tấm ván và của các tấm vải đặt cạnh nhau',
+                       'Cánh đồng chia thành một dải thẳng và một góc cong nằm trong hình vuông', 'Khối lập phương cạnh hai thêm ba tấm bốn viên, khối lập phương cạnh ba, và khối cạnh hai thêm ba tấm chín viên',
                        'Con sông lúc xa lúc gần, và bốn dải rộng hẹp khác nhau', 'Đường đi của câu chuyện: ván và vải cùng dẫn đến một số'],
-               road='đường cái, số mét tính từ cổng', river='sông Dài', meadow='cánh đồng', board='tấm ván', sheet='tấm vải', strips='{} dải', area='diện tích',
+               road='con đường, số mét tính từ cổng', river='sông Dài', meadow='cánh đồng', board='tấm ván', sheet='tấm vải', strips='{} dải',
                boards='ván', sheets='vải', none='không có cặp', strip='dải thẳng: 2000 m²', corner='góc cong', square='hình vuông, 10\u2009000 m²',
-               plates='8 viên và ba tấm 4 viên', cube='mỗi chiều ba viên: 27',
+               plates='ít hơn: 8 và ba tấm 4', cube='8 và lớp vỏ 19 viên', more='nhiều hơn: 8 và ba tấm 9', parts='số lát: 14 và 30, trong 64',
                flow=[('Ván ở trong', 'không bao giờ quá lớn'), ('Vải ở ngoài', 'không bao giờ quá bé'), ('Diện tích', 'nằm giữa hai bên'),
-                     ('Phần còn ngờ', 'bé bao nhiêu cũng được'), ('Các khối vuông', 'một phần ba luôn lọt'), ('Chỉ một số', '5333 và một phần ba')]),
+                     ('Phần còn ngờ', 'bé bao nhiêu cũng được'), ('Khối lập phương', 'một phần ba luôn lọt'), ('Chỉ một số', '5333 và một phần ba')]),
 }
 
 
@@ -62,10 +62,8 @@ def pair(s, lang, t, num):
 
 def middle(s, lang, t, num):
     x = lambda v: 165 + (float(v) - 4000) * .16
-    s.line(x(AREA), 36, x(AREA), 206, INK, 2, '6 5')
-    s.text(x(AREA), 26, t['area'], bold=True, size=17)
-    for i, n in enumerate((4, 10, 100)):
-        y, (low, high) = 62 + 56 * i, ROWS[n]
+    for i, n in enumerate((4, 10, 100, 1000)):
+        y, (low, high) = 32 + 52 * i, ROWS[n]
         s.text(100, y + 6, t['strips'].format(n), at='end', size=16, bold=True)
         s.rect(x(low), y - 9, x(high) - x(low), 18, GREY, opacity=.28)
         s.rect(x(low) - 5, y - 13, 5, 26, ORANGE)
@@ -75,11 +73,11 @@ def middle(s, lang, t, num):
         mid = x((low + high) / 2)
         for d in (-1, 1):
             s.line(mid - 6, y - 6 * d, mid + 6, y + 6 * d, INK, 3)
-    s.line(x(4000), 214, x(7000), 214, GREY, 1.5)
+    s.line(x(4000), 224, x(7000), 224, GREY, 1.5)
     for v in range(4000, 7001, 500):
-        s.line(x(v), 209, x(v), 219, GREY, 1.5)
-        s.text(x(v), 238, v, GREY, size=14)
-    s.text(x(7000) + 14, 219, 'm²', GREY, at='start', size=15)
+        s.line(x(v), 219, x(v), 229, GREY, 1.5)
+        s.text(x(v), 248, v, GREY, size=14)
+    s.text(x(7000) + 14, 229, 'm²', GREY, at='start', size=15)
 
 
 def partners(s, lang, t, num):
@@ -93,11 +91,11 @@ def partners(s, lang, t, num):
             s.rect(left, y0 - h, w - 10, h, BLUE if row else ORANGE, (DARK if row else RUST), 3 if alone else 1.2, opacity=.2 if row else .42)
             s.text(left + (w - 10) / 2, y0 - h - 8, num(float(depth(x))), size=16, bold=alone)
             if alone:
-                s.text(left + (w - 10) / 2, y0 + 22, t['none'], size=15, bold=True)
+                s.text(left + (w - 10) / 2 + (8 if row == 0 else 0), y0 + 48, t['none'], size=15, bold=True)
             else:
                 s.dot(left + (w - 10) / 2, y0 + 17, INK, 12, 'abc'[i - 1 + first])
         s.line(x0 - 8, y0, x0 + 4 * w, y0, INK, 3)
-        s.text(x0 + 2 * w - 5, y0 + 56, name, bold=True, size=18)
+        s.text(x0 + 2 * w - 5, y0 + 78, name, bold=True, size=18)
 
 
 def corner(s, lang, t, num):
@@ -120,14 +118,16 @@ def corner(s, lang, t, num):
     s.rect(x1, y1 - u, u, u, WATER)
     s.poly([(x1, y1), *[(x1 + u * i / 60, y1 - u * (i / 60) ** 2) for i in range(61)], (x1 + u, y1)], fill=GRASS)
     s.curve([(x1 + u * i / 60, y1 - u * (i / 60) ** 2) for i in range(61)], DARK, 2.5)
+    for k in range(1, 16):
+        s.line(x1, y1 - u * k / 16, x1 + u, y1 - u * k / 16, '#c9d2d9', .7)
     for i in range(4):
         low, high = u * i * i / 16, u * (i + 1) ** 2 / 16
         s.rect(x1 + i * u / 4, y1 - low, u / 4, low, ORANGE, RUST, 1.5, opacity=.42)
         s.path(f'M{x1 + i * u / 4} {y1}V{y1 - high}h{u / 4}V{y1}', stroke=BLUE, width=2, extra='stroke-dasharray="6 4"', fill=BLUE, opacity=.1)
-        s.text(x1 + (i + .5) * u / 4, y1 - max(low, 0) + (18 if i > 1 else -4), i * i, RUST, bold=True, size=17)
+        s.text(x1 + (i + .5) * u / 4, y1 - low + (18 if i != 1 else -1), i * i, RUST, bold=True, size=17)
         s.text(x1 + (i + .5) * u / 4, y1 - high - 8, (i + 1) ** 2, DARK, bold=True, size=17)
     s.rect(x1, y1 - u, u, u, 'none', RUST, 2.5)
-    s.text(x1 + u / 2, y1 + 26, '14 < 64 : 3 < 30'.replace('.', ',') if lang == 'vi' else '14 < 64 : 3 < 30', size=17, bold=True)
+    s.text(x1 + u / 2, y1 + 44, t['parts'], size=17, bold=True)
 
 
 def block(s, x, y, a, tone):
@@ -150,18 +150,20 @@ WOOD, SKIN = ('#f0dfc0', '#d9bd8b', '#c7a669'), ('#cfe0f2', '#9dbfe3', '#7ba6d4'
 
 
 def cubes(s, lang, t, num):
-    a, two = 38, range(2)
-    x, y = 190, 226
-    g = .55
-    stack(s, x, y, a, [(i, j, k) for i in two for j in two for k in two], WOOD)
-    stack(s, x, y, a, [(i, j, 2 + g) for i in two for j in two], SKIN)
-    stack(s, x, y, a, [(i, -1 - g, k) for i in two for k in two], SKIN)
-    stack(s, x, y, a, [(-1 - g, j, k) for j in two for k in two], SKIN)
-    three = range(3)
-    stack(s, 515, 236, a, [(i, j, k) for i in three for j in three for k in three], SKIN)
-    s.text(x, 298, t['plates'], bold=True, size=16)
-    s.text(515, 298, t['cube'], bold=True, size=16)
-    s.arrow(338, 150, 396, 150, INK, 2.5)
+    a, two = 27, range(2)
+    for x, side, g, words in ((116, two, .55, t['plates']), (584, range(-1, 2), .75, t['more'])):
+        y = 200
+        stack(s, x, y, a, [(i, j, k) for i in two for j in two for k in two], WOOD)
+        up = [k + (side[0] < 0) for k in side]
+        stack(s, x, y, a, [(i, j, 2 + g) for i in side for j in side], SKIN)
+        stack(s, x, y, a, [(i, -1 - g, k) for i in side for k in up], SKIN)
+        stack(s, x, y, a, [(-1 - g, j, k) for j in side for k in up], SKIN)
+        s.text(x, 292, words, bold=True, size=16)
+    three = range(-1, 2)
+    stack(s, 350, 200, a, [(i, j, k + 1) for i in three for j in three for k in three], SKIN)
+    s.text(350, 292, t['cube'], bold=True, size=16)
+    for x in (232, 464):
+        s.text(x, 162, '<', bold=True, size=30)
 
 
 def shore(x):
@@ -188,7 +190,7 @@ def road(s, lang, t, num):
 
 
 def draw(lang, t, num):
-    for i, (picture, h) in enumerate(((meadow, 350), (pair, 350), (middle, 250), (partners, 304), (corner, 412), (cubes, 316), (bent, 340), (road, 400))):
+    for i, (picture, h) in enumerate(((meadow, 350), (pair, 350), (middle, 260), (partners, 326), (corner, 412), (cubes, 310), (bent, 340), (road, 400))):
         s = Sheet(700, h)
         picture(s, lang, t, num)
         s.save(f'{i + 1:02d}', lang, t['titles'][i])

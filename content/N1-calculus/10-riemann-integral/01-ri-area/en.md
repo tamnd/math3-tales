@@ -7,11 +7,11 @@ by: "Mrs Rood, surveyor, with her back to the river"
 
 The meadow was for sale by the square metre, and nobody could say how many square metres there were. Three of its sides gave no trouble. The road ran along the front, dead straight, for $100$ metres. At the gate a fence stood at a right angle to the road, $20$ metres long, and at the far end stood another, $120$ metres long. The fourth side was the Long River, and nobody had ever asked the river to run straight. How large is a meadow, if one of its sides is crooked?
 
-Professor Abel wanted it for thinking out of doors. The price was $3$ crowns for $100$ square metres. The surveyor, Mrs Rood, was selling it for the Road Office. She unfolded a table and laid a sheet of paper on it with the words "Size" and "Price". Then she looked at the river for a while and put the cap back on her pen.
+Professor Abel wanted it for thinking out of doors, and he had brought his friends Alice and Oliver to help him measure. The price was $3$ crowns for $100$ square metres. The surveyor, Mrs Rood, was selling it for the Road Office. She unfolded a table and laid a sheet of paper on it with the words "Size" and "Price". Then she looked at the river for a while and put the cap back on her pen.
 
 ## What one can measure
 
-A square metre is a tile with sides of one metre. A rectangle that is $100$ metres long and $20$ metres deep holds $2000$ such tiles. A triangle is half of a rectangle, and whatever has only straight sides can be cut into triangles. But no triangle has a side that bends. However small one cuts them, along the river a crumb is always left over.
+A square metre is a tile with sides of one metre. A rectangle that is $100$ metres long and $20$ metres deep holds $2000$ such tiles. Whatever has only straight sides can be cut into triangles, and a triangle is half of a rectangle. But no triangle has a side that bends, and along the river a crumb is always left over.
 
 Mrs Rood could at least measure the **depth**. This is the way from the road to the river, at a right angle to the road. She stretched a rope at every quarter of the road, and Oliver read off the metres.
 
@@ -29,7 +29,7 @@ Mrs Rood was measuring for the seller, and she took bed sheets. She used the sam
 
 ![Figure 2. The same four strips measured twice. A board is as deep as its strip is at the left post, a sheet as deep as it is at the right post.](figs/02-en.svg)
 
-The board of the first strip is $20$ metres deep and its sheet $26.25$. In the last strip the board is $76.25$ metres deep and the sheet $120$. All together the boards cover
+The board of the first strip is $20$ metres deep and its sheet $26.25$. In the last strip it is $76.25$ and $120$. All together the boards cover
 
 $$25\cdot(20+26.25+45+76.25)=4187.5$$
 
@@ -49,7 +49,7 @@ and nobody has measured anything crooked. That a crooked meadow has such a numbe
 
 Oliver settled the matter by taking the middle. Halfway between the two lies $5437.5$. It was fair to both sides, and he wrote it on the paper under "Size".
 
-Then the boards were sawn and the sheets were cut, and now there were ten strips, each $10$ metres wide. The boards came to $4850$ and the sheets to $5850$. The middle of these is $5350$. The meadow had not moved in the meantime, but the middle had. With a hundred strips it moved again.
+Then the boards and the sheets were cut for ten strips, each $10$ metres wide. The boards came to $4850$ and the sheets to $5850$. The middle of these is $5350$. The meadow had not moved, but the middle had, and with a hundred strips it moved again.
 
 | Strips | Boards | Sheets | Middle | Sheets minus boards |
 |---:|---:|---:|---:|---:|
@@ -74,36 +74,31 @@ So the middle is a guess, and between the boards and the sheets there are many o
 | The river kept its bed,
 | The boards crept up, the sheets came down,
 | The middle moved instead.
-|
-| He took it off, he wrote it new,
-| He wrote it now in chalk.
-| A middle is an easy guess,
-| And guesses like to walk.
 :::
 
 ## The doubt can be made small
 
-The last column shows how much is still in doubt. With each new row the doubt shrinks, and one can see why without adding anything up. Look at Figure 2 once more. The sheet of the first strip is exactly as deep as the board of the second. The sheet of the second is as deep as the board of the third, and so on. So in the subtraction, sheets minus boards, everything goes away except the last sheet and the first board. These differ by $120-20=100$ metres, and both have the width of one strip.
+The last column shows how much is still in doubt. Figure 2 shows why it shrinks. The sheet of the first strip is exactly as deep as the board of the second. The sheet of the second is as deep as the board of the third, and so on. So in the subtraction, sheets minus boards, everything goes away except the last sheet and the first board. These differ by $120-20=100$ metres, and both have the width of one strip.
 
 ![Figure 4. Each sheet is as deep as the next board. Only the last sheet and the first board have no partner.](figs/04-en.svg)
 
-With $n$ strips of equal width, a strip is $\frac{100}n$ metres wide. So the doubt is $100\cdot\frac{100}n=\frac{10{,}000}n$ square metres. With ten strips that is $1000$, as in the table. With more than $10{,}000$ strips it is less than one square metre, and it gets below whatever you name.
+With $n$ strips of equal width, a strip is $\frac{100}n$ metres wide. So the doubt is $100\cdot\frac{100}n=\frac{10{,}000}n$ square metres. With more than $10{,}000$ strips it is less than one square metre, and it gets below whatever you name.
 
 From this follows something that Oliver liked better than his middle. Suppose that two different numbers could both be the area. They would be some distance apart, half a square metre, say. But with $20{,}001$ strips the doubt is less than half a square metre, and then the two do not both fit between the boards and the sheets. One of them is thrown out. This happens to each pair, however close they are. **At most one number lies between all the boards and all the sheets.**
 
 ## Which number it is
 
-Is there one at all, and which? Alice took away the easy part first. A straight strip $20$ metres deep runs along the whole road. It has $2000$ square metres. What is left is a crooked corner that is $0$ metres deep at the gate and $100$ at the far end. It lies in a square of $100$ by $100$ metres, and its depth $x$ metres from the gate is $\frac{x^2}{100}$. Mrs Rood tried this at the other ropes, and it fitted. At $50$ metres, for example, it is $25$, and with the strip that makes $45$. She takes it that the river keeps to this rule between the ropes too.
+Is there one at all, and which? Alice took away the easy part first. A straight strip $20$ metres deep runs along the whole road. It has $2000$ square metres. What is left is a crooked corner that is $0$ metres deep at the gate and $100$ at the far end. It lies in a square of $100$ by $100$ metres, and its depth $x$ metres from the gate is $\frac{x^2}{100}$. This fits at all the ropes. At $50$ metres, for example, it is $25$, and with the strip $45$. Mrs Rood takes it that the river keeps to this rule between the ropes too.
 
 ![Figure 5. The meadow is a straight strip and a crooked corner. The corner lies in a square with sides of 100 metres. Which part of the square does it fill?](figs/05-en.svg)
 
-Cut the corner into four strips again. At the posts it fills $\frac0{16},\frac1{16},\frac4{16},\frac9{16},\frac{16}{16}$ of the depth of the square, and each strip is a quarter of the width. So the boards are $0,1,4,9$ parts and the sheets are $1,4,9,16$ parts, if the whole square has $4\cdot16=64$ parts. The boards make $14$, the sheets make $30$. These are square numbers. There is a trick for adding square numbers, and it uses cubes.
+Cut the square into four strips again. At the five posts the corner is $0$, $6.25$, $25$, $56.25$ and $100$ metres deep. Now cut each strip of the square into $16$ equal slices, one above the other. A slice is $100:16=6.25$ metres deep. So at the posts the corner is $0,1,4,9$ and $16$ slices deep, and these are the square numbers. The boards have $0+1+4+9=14$ slices together, the sheets $1+4+9+16=30$, and the whole square has $4\cdot16=64$. There is a trick for adding square numbers, and it uses cubes.
 
-Take a cube of small blocks, two blocks long each way. What must one add so that it becomes three long each way? A skin on three of its sides. Three plates of $2\cdot2$ blocks fit into this skin, and a few blocks are still missing at the edges. Three plates of $3\cdot3$ would be more than enough, because at the edges they overlap. So the skin lies between $3\cdot4$ and $3\cdot9$. In fact it has $27-8=19$ blocks.
+Take a cube of small blocks, two blocks long each way. What must one add so that it becomes three long each way? A skin on three of its sides. Three plates of $2\cdot2$ blocks fit into this skin, and a few blocks are still missing at the edges. Three plates of $3\cdot3$ are too much, because at the edges they overlap. So the skin has more than $3\cdot4$ blocks and fewer than $3\cdot9$. In fact it has $27-8=19$.
 
-![Figure 6. A cube grows from two blocks to three. The skin has 19 blocks. That is more than three plates of 4 and less than three plates of 9.](figs/06-en.svg)
+![Figure 6. A cube grows from two blocks to three. The skin has 19 blocks. That is more than three plates of 4 (left) and less than three plates of 9 (right).](figs/06-en.svg)
 
-It is the game of boards and sheets again, and it works for each skin.
+Now put the third strip beside this skin. Its board has $4=2\cdot2$ slices and its sheet $9=3\cdot3$. So three times the board is less than the skin, and three times the sheet is more. Each strip has its own skin in this way: the first strip has the first block, and the fourth strip has the skin from three to four.
 
 | Strip | Three times the board | Skin of the cube | Three times the sheet |
 |---:|---:|---:|---:|
@@ -113,7 +108,7 @@ It is the game of boards and sheets again, and it works for each skin.
 | 4 | 27 | 37 | 48 |
 | together | 42 | 64 | 90 |
 
-The skins, one on top of the other, make the whole cube, and it has $4\cdot4\cdot4=64$ blocks. That is just the number of parts in the square. So three times the boards is less than the square, and three times the sheets is more. In other words, the boards fill less than a third of the square and the sheets more than a third. With $n$ strips the square has $n\cdot n^2$ parts and the cube has $n^3$ blocks, and that is the same number again. So the third lies between the boards and the sheets for each $n$, and there is room for only one number there. The corner fills exactly one third of the square.
+The skins, one on top of the other, make the whole cube, and it has $4\cdot4\cdot4=64$ blocks. That is just the number of slices in the square. So the boards fill less than a third of the square and the sheets more than a third. With $n$ strips, cut each strip into $n^2$ slices. Then the corner is again $0,1,4,9$ slices deep at the posts, and so on up to $n^2$. The square has $n\cdot n^2$ slices and the cube has $n^3$ blocks, which is the same number. So the third lies between the boards and the sheets for each $n$, and there is room for only one number there. The corner fills exactly one third of the square.
 
 $$A=2000+\frac{10{,}000}3=5333\tfrac13.$$
 
@@ -121,11 +116,11 @@ Mrs Rood took the cap off her pen. At $3$ crowns for a hundred square metres, th
 
 ## Where else this works
 
-The river does not have to run away from the road all the time. If it comes near and goes away again, a board must stop at the shallowest place of its strip, and a sheet must reach the deepest one, and these may lie anywhere in the strip. The strips need not be equally wide either. The boards still lie inside and the sheets still cover everything.
+If the river comes near and goes away again, a board must stop at the shallowest place of its strip, and a sheet must reach the deepest one, and these may lie anywhere in the strip. The strips need not be equally wide either.
 
 ![Figure 7. A river that goes away and comes back, and strips of different widths. The board stops at the shallowest place of its strip and the sheet reaches the deepest.](figs/07-en.svg)
 
-And it need not be a meadow. Suppose that a train starts and gets faster and faster, and somebody writes down its speed every ten seconds. In each ten seconds it has gone at least as far as with the speed at the beginning, and at most as far as with the speed at the end. These are boards and sheets again. The road is now the time, the depth is the speed, and the area is the way that the train has gone.
+And it need not be a meadow. A train gets faster and faster, and somebody writes down its speed every ten seconds. In each ten seconds it goes at least as far as with the speed at the beginning, and at most as far as with the speed at the end. Now the road is the time, the depth is the speed, and the area is the way that the train has gone.
 
 ## The road so far
 
@@ -140,14 +135,14 @@ And it need not be a meadow. Suppose that a train starts and gets faster and fas
 | There is no more. We cut again.
 |
 | With thinner strips the doubt gets small,
-| As small as you would like at all.
+| For one thin strip can hold it all.
 | Two numbers cannot both stay in.
 | The room between them is too thin.
 |
 | However fine the strips may run,
-| One number stays, and only one.
-| We never sawed along the bend,
-| And still we know it in the end.
+| There is no room for more than one.
+| We never sawed along the bend.
+| The cubes have told us in the end.
 :::
 
 The professor had already got out his purse when a man from the Road Office came by, picked up the posts and put them back in other places, because he found them tidier there. Now some strips were wide and some were narrow, and Alice's boards were laid along one row of posts and Mrs Rood's sheets along another. Can it now happen that the boards come out larger than the sheets?
@@ -162,11 +157,11 @@ The professor had already got out his purse when a man from the Road Office came
 >
 > **The example.** For $f(x)=x^2$ on $[0,1]$ and $n$ equal pieces, the inner sum $L_n$ and the outer sum $U_n$ are
 >
-> $$\begin{gathered}L_n=\tfrac{(n-1)\,n\,(2n-1)}{6n^3},\qquad U_n=\tfrac{n\,(n+1)(2n+1)}{6n^3},\\ U_n-L_n=\tfrac1n.\end{gathered}$$
+> $$\begin{gathered}L_n=\frac{0^2+1^2+\cdots+(n-1)^2}{n^3},\qquad U_n=\frac{1^2+2^2+\cdots+n^2}{n^3},\\ U_n-L_n=\frac1n.\end{gathered}$$
 >
 > For each $n$, $L_n\le\frac13\le U_n$, and $\frac13$ is the only number with this property. So the area is $\frac13$.
 
-How to read the signs: $[a,b]$ is the piece of the line from $a$ to $b$, with both ends. $f(x)$ is the height of the graph above the place $x$. $L_n$ and $U_n$ come from "lower" and "upper", and the small $n$ is the number of pieces.
+How to read the signs: $[a,b]$ is the piece of the line from $a$ to $b$, with both ends. A function $f$ gives a number $f(x)$ for each place $x$. Its graph is the line of all points that are $f(x)$ high above the place $x$. In the tale the axis is the road and the graph is the bank of the river. In $\cdots$ the sum goes on in the same way. $L_n$ and $U_n$ come from "lower" and "upper", and the small $n$ is the number of pieces.
 
 Why only one number? If $|A-\frac13|$ were positive, there would be an $n$ with $\frac1n<|A-\frac13|$. But $A$ and $\frac13$ both lie between $L_n$ and $U_n$, so their distance is at most $\frac1n$. The crooked corner of the meadow is this example, drawn $100$ times as wide and $100$ times as high.
 

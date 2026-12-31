@@ -104,7 +104,7 @@ def key(s, x, y, board, sheet):
     """What the two colours mean."""
     s.rect(x, y, 26, 16, ORANGE, RUST, 1.5, opacity=.42)
     s.text(x + 34, y + 14, board, at='start', size=15)
-    s.path(f'M{x} {y + 44}V{y + 28}H{x + 26}V{y + 44}', stroke=BLUE, width=2, extra='stroke-dasharray="6 4"', fill=BLUE, opacity=.13)
+    s.path(f'M{x} {y + 44}V{y + 28}H{x + 26}V{y + 44}Z', stroke=BLUE, width=2, extra='stroke-dasharray="6 4"', fill=BLUE, opacity=.13)
     s.text(x + 34, y + 42, sheet, at='start', size=15)
 
 
