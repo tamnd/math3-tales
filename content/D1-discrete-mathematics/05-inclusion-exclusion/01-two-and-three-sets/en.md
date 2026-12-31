@@ -5,9 +5,9 @@ quote: "Of the one hundred and seventy-five letters, one hundred and ninety are 
 by: "The night sorter, in his report on the storm"
 ---
 
-The night sorter of the post knew everybody in the city, and he had never seen one of them. He came to work when the streets were empty and went home before they filled. But for thirty years he had read every envelope. He knew who pressed too hard with the pen, who had moved house in a hurry, and who had owed a certain aunt an answer since the spring. He spoke of them all with affection, as other people speak of the persons in a novel.
+The night sorter of the post knew everybody in the city, and he had never seen one of them. He came to work when the streets were empty and went home before they filled. But for thirty years he had read every envelope. He knew who pressed too hard with the pen, who had moved house in a hurry, and who had owed a certain aunt an answer since the spring. He spoke of them with affection, as other people speak of the persons in a novel.
 
-Then came the night of the storm. The sea walked in under the door of the sorting room, the wind climbed in through the window, and the two of them went through the post together without asking anybody. The night sorter saved every letter. He numbered them, dried them on a string above the stove, wrote down on one list the numbers of those that were wet and on another the numbers of those that were torn, and sent them all off with the morning post. After that he wrote a report to the head office.
+Then came the night of the storm. The sea walked in under the door of the sorting room, the wind climbed in through the window, and the two of them went through the post together. The night sorter saved every letter. He numbered them, dried them on a string above the stove, wrote down on one list the numbers of those that were wet and on another the numbers of those that were torn, and sent them all off with the morning post. After that he wrote a report to the head office.
 
 | Letters of that night | Number |
 |---|---:|
@@ -26,7 +26,7 @@ When Alice and Oliver came by, he was lying on the floor with a lamp and looking
 
 ## A small storm
 
-The letters themselves could not be asked, for they were in people's pockets by now, all over the city. So Alice asked for twelve old envelopes and a watering can. Twelve envelopes have one great advantage over a hundred and seventy-five: you can see all of them at once.
+The letters themselves could not be asked, for they were in people's pockets by now, all over the city. So Alice asked for twelve old envelopes and a watering can. Twelve envelopes you can see all at once.
 
 They numbered the envelopes and laid them out on the floor. Oliver was the rain. Unfortunately Euclid was already asleep on the envelopes, and when the rain began he left, in a straight line, with all his claws. The storm was over sooner than planned, and they counted. Seven envelopes were wet. Six were torn. That made thirteen damaged envelopes out of twelve.
 
@@ -67,9 +67,9 @@ Now the thirteen can be repaired:
 
 $$\lvert A\cup B\rvert=\lvert A\rvert+\lvert B\rvert-\lvert A\cap B\rvert=7+6-3=10$$
 
-Why is this right for any two sets, and not only for these twelve envelopes? Follow one envelope through the sum. If it is only wet, it is counted once with $A$ and never again. If it is only torn, it is counted once with $B$. If it is both, it is counted twice and taken away once, and that leaves once. And an envelope that is neither does not appear at all. In the end each damaged envelope counts exactly once, and that is all we ever mean by counting.
+Why is this right for any two sets, and not only for these twelve envelopes? Follow one envelope through the sum. If it is only wet, it is counted once with $A$ and never again. If it is only torn, it is counted once with $B$. If it is both, it is counted twice and taken away once, and that leaves once. And an envelope that is neither does not appear at all. In the end each damaged envelope counts exactly once.
 
-![Figure 3. Seven wet and six torn, put end to end, make thirteen. Pushed over each other, they cover ten envelopes.](figs/03-en.svg)
+![Figure 3. Seven wet and six torn, put end to end, take thirteen places, and 5, 6 and 7 stand there twice. Pushed over each other, they cover ten.](figs/03-en.svg)
 
 This is the smallest case of the **principle of inclusion and exclusion**: we include too much, and then we exclude what came in too often.
 
@@ -79,9 +79,9 @@ $$102+88-60=130$$
 
 letters were damaged, and $175-130=45$ were sound.
 
-The night sorter was relieved, but he was also a precise man. If $60$ letters had been counted twice, why were there only $15$ too many? Because his report had not said a word about the sound letters. The $45$ of them had quietly filled up most of the hole, and only $60-45=15$ still stuck out.
+The night sorter was relieved, but he was also a precise man. If $60$ letters had been counted twice, why were there only $15$ too many? Because his report had compared the $190$ with all the letters, and $45$ of these were sound. The number $190$ is $60$ more than the $130$ damaged letters, but only $60-45=15$ more than all $175$.
 
-One thing should be noticed. The number $60$ did not come out of $102$ and $88$ by any calculation. Somebody had to compare the lists.
+The number $60$ did not come out of $102$ and $88$ by any calculation. Somebody had to compare the lists.
 
 ## Every fourth and every sixth
 
@@ -91,7 +91,7 @@ Every fourth hole is wet, so there are $100/4=25$ of them. For every sixth we di
 
 The night sorter put his hand into hole $12$. It was wet, and it had no door, and it is not a multiple of $24$.
 
-A hole has both faults when its number is a multiple of $4$ and also of $6$. The first such number is $12$, for $4$ and $6$ already share a factor $2$. And after $12$ they come at every twelfth step, and nowhere between. For if we divide such a number by $12$, the remainder is again a multiple of $4$ and of $6$, and it is smaller than $12$, so it can only be $0$. Up to $100$ there are $8$ multiples of $12$:
+A hole has both faults when its number is a multiple of $4$ and also of $6$. The first such number is not $4\cdot6=24$. The two numbers share a factor $2$, so half of $24$ is enough, and that is $12$. After $12$ they come at every twelfth step, and nowhere between. For if we divide such a number by $12$, we only take away twelves, and $12$ is itself a multiple of $4$ and of $6$. So the remainder is again a multiple of both. It is smaller than $12$, and therefore it can only be $0$. Up to $100$ there are $8$ multiples of $12$:
 
 $$25+16-8=33$$
 
@@ -114,7 +114,7 @@ A good deal was known about them. On the night of the storm Euclid had disapprov
 
 By now Oliver knew how it was done. Add up the lists, and take away what is on two of them: $102+88+50=240$, and $240-120=120$. He wrote down $120$ and underlined it.
 
-Alice looked at the line for some time. Wet or torn had been $130$ letters. A cat had walked over the post, and that had repaired ten of them.
+Alice looked at the line for some time. Wet or torn had been $130$ letters, and here stood $120$. A cat had walked over the post, and that had repaired ten of them.
 
 It is impossible, of course. With one more kind of damage there can be more damaged letters, or just as many, but never fewer. So back to the twelve envelopes, and Euclid, whose paws were still wet, was kind enough to walk across once more. He stepped on numbers 4, 7, 10 and 11. Now $7+6+4=17$, and the pairs of rings share $3$, $2$ and $2$ envelopes, which makes $7$. Then $17-7=10$, and yet $11$ of the envelopes lie in a ring. Which one has been lost?
 
@@ -140,7 +140,7 @@ Alice wanted to see it with her own eyes. She drew the three rings and filled th
 
 ![Figure 7. The 175 letters. Each stands in exactly one part, and the seven parts inside the rings add up to 140.](figs/07-en.svg)
 
-Seven numbers, no letter in two places, and the sum is $140$. The night sorter wrote his third report. It began with the sound letters this time. Then he looked under the stove once more, out of habit, and found Euclid.
+The night sorter wrote his third report. It began with the sound letters this time. Then he looked under the stove once more, out of habit, and found Euclid.
 
 ## The road so far
 
@@ -154,14 +154,14 @@ The kettle on the stove had something to say about it, and it took a long breath
 | Three lists there are. We add them all,
 | And get a sum that is too tall.
 | For every pair we take away
-| What stands on both. And now, we say,
-| It must be right! But hurt the most
-| Are those now missing from the post.
-| So give them back, and you will see
-| Each spoilt one once, not two or three.
+| What stands on both. "And now," we say,
+| "It must be right!" It is not so:
+| The ones on all three lists now go
+| As often as they first came in.
+| So fetch them, once, out of the bin.
 :::
 
-The head office was satisfied for a whole day. Then it wrote that according to the regulations a letter without a stamp is damaged too, and the storm had floated off a good many stamps. That makes a fourth list. Two lists needed one step back, and three needed a step back and a step forward. How long does this go on?
+The head office was satisfied for a whole day. Then it wrote that according to the regulations a letter without a stamp is damaged too, and the storm had floated off a good many stamps. The night sorter had noted those letters too, as he noted everything, and that makes a fourth list. Two lists needed one step back, and three needed a step back and a step forward. How long does this go on?
 
 ## The mathematical secret
 

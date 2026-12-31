@@ -7,7 +7,7 @@ by: "Bác phân thư ca đêm, báo cáo về trận bão"
 
 Bác phân thư ca đêm ở bưu điện quen hết mọi người trong thành phố mà chưa từng gặp một ai. Bác đi làm khi đường đã vắng và về nhà khi đường chưa đông. Nhưng ba mươi năm nay phong bì nào cũng qua tay bác. Bác biết ai viết ấn bút quá mạnh, ai vừa dọn nhà vội vàng, ai còn nợ bà cô một lá thư trả lời từ mùa xuân. Bác nhắc đến họ bằng giọng trìu mến, như người ta nhắc đến các nhân vật trong một cuốn tiểu thuyết.
 
-Rồi đến đêm bão. Biển lách qua khe cửa vào phòng phân thư, gió trèo qua cửa sổ, và cả hai cùng nhau lục hết chồng thư mà chẳng hỏi ai một tiếng. Bác phân thư cứu được tất cả. Bác đánh số từng lá, phơi trên sợi dây phía trên bếp lò, ghi số của những lá bị ướt vào một danh sách, số của những lá bị rách vào một danh sách khác, rồi gửi hết đi theo chuyến thư sáng. Xong đâu đấy, bác viết báo cáo cho bưu điện trung tâm.
+Rồi đến đêm bão. Biển lách qua khe cửa vào phòng phân thư, gió trèo qua cửa sổ, và cả hai cùng nhau lục hết chồng thư. Bác phân thư cứu được tất cả. Bác đánh số từng lá, phơi trên sợi dây phía trên bếp lò, ghi số của những lá bị ướt vào một danh sách, số của những lá bị rách vào một danh sách khác, rồi gửi hết đi theo chuyến thư sáng. Xong đâu đấy, bác viết báo cáo cho bưu điện trung tâm.
 
 | Thư của đêm hôm ấy | Số lá |
 |---|---:|
@@ -26,9 +26,9 @@ Lúc Alice và Oliver ghé vào, bác đang nằm trên sàn, tay cầm đèn, s
 
 ## Một trận bão nhỏ
 
-Hỏi chính những lá thư thì không được nữa, vì giờ này chúng đã nằm trong túi áo người ta ở khắp thành phố. Alice bèn xin mười hai chiếc phong bì cũ và một bình tưới. Mười hai chiếc phong bì hơn một trăm bảy mươi lăm lá thư ở một điểm: liếc một cái là thấy hết.
+Hỏi chính những lá thư thì không được nữa, vì giờ này chúng đã nằm trong túi áo người ta ở khắp thành phố. Alice bèn xin mười hai chiếc phong bì cũ và một bình tưới. Mười hai chiếc thì liếc một cái là thấy hết.
 
-Hai bạn đánh số phong bì rồi bày ra sàn. Oliver làm mưa. Chẳng may Euclid đang ngủ trên đống phong bì, và khi mưa bắt đầu rơi thì chú mèo bỏ đi, theo đường thẳng, giương đủ mọi móng vuốt. Trận bão kết thúc sớm hơn dự định, và hai bạn ngồi đếm. Bảy phong bì bị ướt. Sáu phong bì bị rách. Vị chi mười ba phong bì hỏng trong số mười hai chiếc.
+Hai bạn đánh số phong bì rồi bày ra sàn. Oliver làm mưa. Chẳng may Euclid đang ngủ trên đống phong bì, và khi mưa bắt đầu rơi thì chú mèo giương hết móng vuốt, phóng thẳng một mạch ra ngoài. Trận bão kết thúc sớm hơn dự định, và hai bạn ngồi đếm. Bảy phong bì bị ướt. Sáu phong bì bị rách. Vị chi mười ba phong bì hỏng trong số mười hai chiếc.
 
 Vẫn chuyện lạ ấy, nhưng lần này đủ bé để nhìn cho kỹ. Trước khi đọc tiếp, bạn thử đoán xem: chiếc phong bì thứ mười ba ở đâu?
 
@@ -51,10 +51,10 @@ Chẳng có chiếc thứ mười ba nào cả. Các phong bì số 5, 6 và 7 v
 | Hỏi mèo, mèo chỉ ngáp,
 | Chẳng nói nhỏ nói to.
 |
-| Thì ra ba chiếc nọ
-| Đã ướt lại rách thêm,
-| Gọi "Ướt!", thưa: "Em ạ!"
-| Gọi "Rách!", lại thưa: "Em!"
+| Thì ra có ba chiếc
+| Vừa rách vừa ướt đó:
+| Gọi "Ướt!", thưa: "Có em!"
+| Gọi "Rách!", lại thưa: "Có!"
 :::
 
 ## Mỗi chiếc một lần
@@ -67,11 +67,11 @@ Bây giờ thì sửa được con số mười ba:
 
 $$\lvert A\cup B\rvert=\lvert A\rvert+\lvert B\rvert-\lvert A\cap B\rvert=7+6-3=10$$
 
-Vì sao công thức này dùng được cho hai tập hợp bất kỳ, chứ đâu chỉ cho mười hai phong bì đây? Ta đi theo một phong bì qua cả phép tính. Phong bì chỉ ướt được đếm một lần cùng với $A$, rồi thôi. Phong bì chỉ rách được đếm một lần cùng với $B$. Phong bì vừa ướt vừa rách được đếm hai lần và bị bớt một lần, còn lại một. Phong bì lành lặn thì không có mặt ở đâu hết. Rốt cuộc mỗi phong bì hỏng được đếm đúng một lần, mà đếm thì chỉ cần có thế.
+Vì sao công thức này dùng được cho hai tập hợp bất kỳ, chứ đâu chỉ cho mười hai phong bì đây? Ta đi theo một phong bì qua cả phép tính. Phong bì chỉ ướt được đếm một lần cùng với $A$, rồi thôi. Phong bì chỉ rách được đếm một lần cùng với $B$. Phong bì vừa ướt vừa rách được đếm hai lần và bị bớt một lần, còn lại một. Phong bì lành lặn thì không có mặt ở đâu hết. Rốt cuộc mỗi phong bì hỏng được đếm đúng một lần.
 
-![Hình 3. Bảy phong bì ướt xếp nối với sáu phong bì rách thành mười ba. Đẩy cho chồng lên nhau thì chỉ còn mười.](figs/03-vi.svg)
+![Hình 3. Bảy phong bì ướt xếp nối với sáu phong bì rách thì chiếm mười ba chỗ, trong đó 5, 6 và 7 có mặt hai lần. Đẩy cho chồng lên nhau thì chỉ còn mười.](figs/03-vi.svg)
 
-Đây là trường hợp nhỏ nhất của **nguyên lý bao hàm và loại trừ**: trước hết ta gom vào quá tay, sau đó loại ra phần đã gom thừa.
+Đây là trường hợp nhỏ nhất của **nguyên lý bao hàm và loại trừ**: trước hết ta gom vào quá tay, sau đó loại ra phần đã gom thừa. Sách ở ta hay gọi gọn là **nguyên lý bù trừ**.
 
 Bác phân thư mang hai danh sách thật ra. Bác đọc từng số ở danh sách ướt, Alice dò trong danh sách rách, và cứ mỗi lần dò thấy thì Oliver gạch một gạch. Có tất cả $60$ gạch. Vậy số thư bị hỏng là
 
@@ -79,19 +79,19 @@ $$102+88-60=130$$
 
 và số thư lành lặn là $175-130=45$.
 
-Bác phân thư nhẹ cả người, nhưng bác cũng là người kỹ tính. Nếu $60$ lá bị đếm hai lần, sao lại chỉ thừa có $15$? Ấy là vì bản báo cáo không nhắc gì đến những lá lành lặn. $45$ lá ấy đã lặng lẽ lấp gần kín chỗ hổng, chỉ còn $60-45=15$ lòi ra ngoài.
+Bác phân thư nhẹ cả người, nhưng bác cũng là người kỹ tính. Nếu $60$ lá bị đếm hai lần, sao lại chỉ thừa có $15$? Ấy là vì bản báo cáo đem $190$ so với tất cả thư trong phòng, mà trong đó có $45$ lá lành lặn. Số $190$ nhiều hơn $130$ lá hỏng tới $60$, nhưng chỉ nhiều hơn $175$ lá thư có $60-45=15$.
 
-Có một điều nên để ý. Con số $60$ không tính ra được từ $102$ và $88$. Phải có người ngồi so hai danh sách với nhau.
+Con số $60$ không tính ra được từ $102$ và $88$. Phải có người ngồi so hai danh sách với nhau.
 
 ## Cứ bốn ô, cứ sáu ô
 
 Đôi khi có thể biết phần "cả hai" mà không cần danh sách nào, nếu chịu nghĩ xem "cả hai" nghĩa là gì. Trong phòng phân thư có một bức tường $100$ ô đựng thư, đánh số từ $1$ đến $100$. Trận bão qua đây lại ngăn nắp lạ lùng: cứ bốn ô thì có một ô đọng nước, cứ sáu ô thì có một ô bật mất cánh cửa. Bác thợ mộc phải ghé bao nhiêu ô?
 
-Các ô đọng nước mang số chia hết cho $4$, nên có $100/4=25$ ô. Với số $6$, ta chia $100$ cho $6$ rồi bỏ phần dư, vì sau ô $96$ không còn đủ sáu ô nữa. Được $16$ ô. Còn "cả hai" thì Oliver đáp ngay không cần nghĩ: vừa cứ bốn ô vừa cứ sáu ô, tức là cứ hai mươi tư ô. Đó là các ô $24$, $48$, $72$ và $96$, và bác thợ mộc phải ghé $25+16-4=37$ ô.
+Các ô đọng nước mang số chia hết cho $4$, nên có $100/4=25$ ô. Với số $6$, ta chia $100$ cho $6$ rồi bỏ phần dư, vì sau ô $96$ không còn đủ sáu ô nữa. Được $16$ ô. Còn "cả hai" thì Oliver đáp ngay không cần nghĩ: bốn nhân sáu là hai mươi tư, vậy cứ hai mươi tư ô lại có một ô bị cả hai. Đó là các ô $24$, $48$, $72$ và $96$, và bác thợ mộc phải ghé $25+16-4=37$ ô.
 
 Bác phân thư thò tay vào ô số $12$. Trong ô có nước, cửa cũng không còn, mà $12$ đâu có chia hết cho $24$.
 
-Một ô bị cả hai lỗi khi số của ô vừa chia hết cho $4$ vừa chia hết cho $6$. Số đầu tiên như thế là $12$, vì $4$ và $6$ vốn đã có chung thừa số $2$. Sau $12$, cứ mười hai ô lại gặp một ô, ở giữa thì không có ô nào. Thật vậy, đem một số như thế chia cho $12$ thì phần dư cũng chia hết cho $4$ và cho $6$, mà phần dư lại nhỏ hơn $12$, nên chỉ có thể là $0$. Từ $1$ đến $100$ có $8$ số chia hết cho $12$:
+Một ô bị cả hai lỗi khi số của ô vừa chia hết cho $4$ vừa chia hết cho $6$. Số đầu tiên như thế không phải là $4\cdot6=24$. Hai số này có chung thừa số $2$, nên chỉ cần một nửa của $24$ là đủ, tức là $12$. Sau $12$, cứ mười hai ô lại gặp một ô, ở giữa thì không có ô nào. Thật vậy, đem một số như thế chia cho $12$ thì ta chỉ bớt đi từng mười hai một, mà $12$ cũng chia hết cho $4$ và cho $6$. Vậy phần dư vẫn chia hết cho cả hai. Phần dư lại nhỏ hơn $12$, nên chỉ có thể là $0$. Từ $1$ đến $100$ có $8$ số chia hết cho $12$:
 
 $$25+16-8=33$$
 
@@ -103,7 +103,7 @@ Bác thợ mộc ghé $33$ ô, còn $67$ ô vẫn tốt.
 
 Bản báo cáo thứ hai gửi đi, rồi cũng quay về. Bưu điện trung tâm muốn biết những dấu chân mèo là thế nào.
 
-Chuyện ấy thì trong phòng ai cũng rõ. Đêm bão, Euclid không ưa cái sàn ướt, nên đã đi ngang phòng bằng cách bước trên thư. Bác phân thư cũng có danh sách những lá in dấu chân, tất cả $50$ lá, chỉ là bác ngại không muốn nhắc. Bây giờ có ba tập hợp: $A$ là thư ướt, $B$ là thư rách, $C$ là thư có dấu chân. Cả ba ngồi so từng cặp danh sách.
+Chuyện ấy thì trong phòng ai cũng rõ. Đêm bão, Euclid không ưa cái sàn ướt, nên đã giẫm lên thư mà đi qua phòng. Bác phân thư cũng có danh sách những lá in dấu chân, tất cả $50$ lá, chỉ là bác ngại không muốn nhắc. Bây giờ có ba tập hợp: $A$ là thư ướt, $B$ là thư rách, $C$ là thư có dấu chân. Cả ba ngồi so từng cặp danh sách.
 
 | Có trong cả hai danh sách | Số lá |
 |---|---:|
@@ -114,7 +114,7 @@ Chuyện ấy thì trong phòng ai cũng rõ. Đêm bão, Euclid không ưa cái
 
 Đến lúc này thì Oliver đã thạo. Cộng các danh sách lại, rồi bớt phần nằm trong hai danh sách: $102+88+50=240$, và $240-120=120$. Cậu viết số $120$ rồi gạch chân.
 
-Alice nhìn dòng ấy một lúc. Ướt hoặc rách là $130$ lá. Một con mèo vừa đi qua đống thư, thế mà mười lá bỗng lành trở lại.
+Alice nhìn dòng ấy một lúc. Ướt hoặc rách đã là $130$ lá, vậy mà ở đây chỉ còn $120$. Một con mèo đi qua đống thư, thế là mười lá bỗng lành trở lại.
 
 Dĩ nhiên là vô lý. Thêm một kiểu hỏng thì số thư hỏng có thể tăng, có thể giữ nguyên, chứ không thể giảm. Đành quay về với mười hai phong bì. Chân Euclid vẫn còn ướt, và chú mèo vui lòng đi qua thêm một lượt. Chú giẫm lên các số 4, 7, 10 và 11. Bây giờ $7+6+4=17$, còn các cặp vòng dây có chung $3$, $2$ và $2$ phong bì, cộng lại là $7$. Thế thì $17-7=10$, vậy mà có tới $11$ phong bì nằm trong vòng dây. Chiếc nào đã bị bỏ quên?
 
@@ -140,7 +140,7 @@ Alice muốn nhìn tận mắt. Cô vẽ ba vòng tròn rồi điền số từ 
 
 ![Hình 7. 175 lá thư. Mỗi lá nằm trong đúng một phần, và bảy phần bên trong các vòng tròn cộng lại được 140.](figs/07-vi.svg)
 
-Bảy con số, không lá nào ở hai chỗ, và tổng là $140$. Bác phân thư viết bản báo cáo thứ ba. Lần này bác kể những lá lành lặn trước. Rồi theo thói quen, bác soi xuống gầm bếp lò thêm một lần nữa, và tìm thấy Euclid.
+Bác phân thư viết bản báo cáo thứ ba. Lần này bác kể những lá lành lặn trước. Rồi theo thói quen, bác soi xuống gầm bếp lò thêm một lần nữa, và tìm thấy Euclid.
 
 ## Con đường đã đi
 
@@ -155,13 +155,13 @@ Bảy con số, không lá nào ở hai chỗ, và tổng là $140$. Bác phân 
 | Số thành lớn quá, bớt mau phần thừa.
 | Từng đôi danh sách, nhớ chưa,
 | Chung bao nhiêu lá, bớt vừa bấy nhiêu.
-| Lá nào thiệt đủ ba điều,
-| Bớt đi ba lượt, hóa tiêu mất rồi.
-| Trả về đúng một lần thôi,
-| Thư nào hỏng cũng được ngồi một nơi.
+| Lá ba lỗi thiệt thòi nhiều:
+| Ba lần cộng, lại trừ liều cả ba.
+| Mở thùng rác nhặt chúng ra,
+| Trả về một lượt, thế là vừa xong.
 :::
 
-Bưu điện trung tâm hài lòng được trọn một ngày. Rồi họ viết rằng theo quy định, thư không có tem cũng là thư hỏng, mà trận bão thì đã làm trôi mất khối tem. Thế là có danh sách thứ tư. Hai danh sách cần một bước lùi, ba danh sách cần một bước lùi và một bước tiến. Cứ thế này thì đến bao giờ mới xong?
+Bưu điện trung tâm hài lòng được trọn một ngày. Rồi họ viết rằng theo quy định, thư không có tem cũng là thư hỏng, mà trận bão thì đã làm trôi mất bao nhiêu là tem. Những lá ấy bác phân thư cũng đã ghi lại, vì chuyện gì bác cũng ghi, và thế là có danh sách thứ tư. Hai danh sách cần một bước lùi, ba danh sách cần một bước lùi và một bước tiến. Cứ thế này thì đến bao giờ mới xong?
 
 ## Bí mật toán học
 
@@ -171,9 +171,9 @@ Bưu điện trung tâm hài lòng được trọn một ngày. Rồi họ viế
 >
 > **Hai tập hợp:** $\lvert A\cup B\rvert=\lvert A\rvert+\lvert B\rvert-\lvert A\cap B\rvert$.
 >
-> **Ba tập hợp:** cộng số phần tử của ba tập hợp, bớt số phần tử của ba giao hai tập hợp, rồi cộng số phần tử của $A\cap B\cap C$.
+> **Ba tập hợp:** cộng số phần tử của ba tập hợp, bớt số phần tử của ba giao của từng cặp tập hợp, rồi cộng số phần tử của $A\cap B\cap C$.
 >
-> **Phần nằm ngoài:** nếu có tất cả $N$ thứ thì $N-\lvert A\cup B\rvert$ thứ không nằm trong tập hợp nào trong hai tập hợp.
+> **Phần nằm ngoài:** nếu có tất cả $N$ thứ thì $N-\lvert A\cup B\rvert$ thứ nằm ngoài cả hai tập hợp.
 >
 > **Các bội:** muốn đếm các bội của $d$ từ $1$ đến $N$, ta chia $N$ cho $d$ rồi bỏ phần dư.
 
@@ -184,7 +184,7 @@ Cách đọc các ký hiệu: $\lvert A\rvert$ đọc là "số phần tử củ
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | "Hoặc" nghĩa là ít nhất một | Hai vòng dây chờm lên nhau | Biết mình đang đếm cái gì |
-| Bớt phần chung một lần | Ba phong bì thưa "Em!" hai lượt | Gộp hai danh sách |
+| Bớt phần chung một lần | Ba phong bì thưa "Có!" hai lượt | Gộp hai danh sách |
 | Trả lại phần chính giữa | Phong bì số 7, đếm ba lần, bớt ba lần | Gộp ba danh sách |
 | Bội chung | Ô số 12, vừa đọng nước vừa mất cửa | Tìm phần "cả hai" mà không cần danh sách |
 | Điền từ trong ra ngoài | Số 20 trước, rồi số 40 bên cạnh | Kiểm tra lại bằng cách khác |
