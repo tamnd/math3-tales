@@ -126,7 +126,7 @@ Tối thứ sáu, dân đảo Gor sang. Trong lưới chỉ còn mình Fyr, và 
 | Cầm riêng một chiếc: lá ngồi cuối dây.
 :::
 
-Suốt mùa đông, người ta xây mười một cây cầu giữa các đảo. Sang xuân, cáp sẽ được treo dưới gầm cầu, băng không với tới. Bảy đảo thì sáu sợi cáp là đủ. Vậy sẽ có năm cây cầu không có cáp. Đó có thể là năm cây cầu nào?
+Suốt mùa đông, người ta xây mười một chiếc cầu giữa các đảo. Sang xuân, cáp sẽ được treo dưới gầm cầu, băng không với tới. Bảy đảo thì sáu sợi cáp là đủ. Vậy sẽ có năm chiếc cầu không có cáp. Đó có thể là năm chiếc cầu nào?
 
 ## Bí mật toán học
 
