@@ -85,9 +85,9 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
 | 2.1 | Red over Blue Is Not Blue over Red | Đỏ trên xanh khác xanh trên đỏ | Three flags on a mast out of six in the drawer, and the order says who is coming |
-| 2.2 | The Crew Has No Order | Thủy thủ đoàn không có thứ tự | Four rowers out of ten. Whoever counts them in order has counted each crew twenty-four times |
+| 2.2 | The Crew Has No Order | Đội chèo không kể thứ tự | Four rowers out of ten. Whoever counts them in order has counted each crew twenty-four times |
 | 2.3 | Sweets, and Matchsticks between Them | Kẹo và những que diêm ngăn giữa | Seven sweets for three children, and two matchsticks tell the whole story |
-| 2.4 | The Flag Word with Double Letters | Lá cờ có chữ lặp lại | Four flags of one kind and four of another. If they change places, nobody on the shore sees it |
+| 2.4 | The Flag Word with Double Letters | Tên thuyền có chữ lặp lại | Four flags of one kind and four of another. If they change places, nobody on the shore sees it |
 | 2.5 | Where Does a Round Table Begin? | Bàn tròn bắt đầu từ đâu? | They all move one chair on, and it is the same dinner |
 | 2.6 | Twelve Drawers | Mười hai ngăn kéo | Are the balls alike, are the boxes alike, may one stay empty? The officer has a drawer for each case, and some are still empty |
 
