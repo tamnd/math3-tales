@@ -1,237 +1,179 @@
 ---
 title: Cuốn sổ ai quen ai
+form: 2
+quote: "Cả thị trấn này tôi quen hết. Giá mà có hôm nào ai đó hỏi tôi một câu thì vui."
+by: "Bác gác đêm, trên đường về nhà đi ngủ"
 ---
 
-::: riddle
-| Gọi ai trong đám chúng tôi
-| thì tôi cũng dạ, một lời trước sau.
-| Hai tôi mà dính vào nhau,
-| chỉ chung một kẻ: từ đầu một thôi.
+Ở thị trấn này có một cuốn sổ ghi ai quen ai. Chẳng ai thấy thế là lạ. Cả thị trấn chỉ có một con ngõ với mười hai nóc nhà, sau lưng là vách đá, trước mặt là đường tàu, tối đến cũng chẳng còn chuyện gì khác để ghi.
 
-*Chương 6. Thị trấn thích xếp loại*
+Cuốn Sổ nằm trên bàn ông thị trưởng. Ông người tròn, đeo dây chuyền bạc, và hễ thấy hai thứ gì là lại tự hỏi thứ nào đi với thứ nào. Thìa trong nhà ông đã xếp theo tuổi, vũng nước ngoài quảng trường ông đã xếp theo độ sâu. Chủ nhật này thị trấn mở hội, và ông định đến hôm ấy phải xếp loại xong cả người. Xếp thế nào thì ông chưa biết. Nhưng giấy mời đã viết rồi. Sáng thứ Hai, ông đưa năm tấm đầu tiên cho cô bé Alice và cậu bé Oliver. Hai bạn đang ở lại thị trấn cùng giáo sư Abel, và lúc ăn sáng đã lỡ nói rằng mình thích được giúp một tay.
+
+Năm tấm giấy mời gửi đến năm nhà đầu ngõ: thợ bánh ở nhà số 1, bác sĩ ở nhà số 2, thợ may ở nhà số 3, bác gác đêm ở nhà số 4, thợ rèn ở nhà số 5. Cửa nhà nào cũng treo một tấm biển nhỏ giống hệt nhau: *Tôi chỉ mở cửa cho người tôi quen mặt.*
+
+Ở đây không ai quen mặt Alice và Oliver. Vậy phải nhờ một người mà người trong nhà quen mặt mang giúp. Muốn biết đó là ai, Alice mở cuốn Sổ.
+
+## Mỗi dòng có bên trái và bên phải
+
+Trang ghi năm nhà ấy có mười dòng, mỗi dòng một tên bên trái, một tên bên phải. Người bên trái quen mặt người bên phải. Alice gom những dòng có cùng tên bên trái lại với nhau:
+
+| Bên trái | quen mặt, bên phải |
+| --- | --- |
+| 1, thợ bánh | thợ bánh, bác sĩ |
+| 2, bác sĩ | thợ bánh |
+| 3, thợ may | bác sĩ |
+| 4, bác gác đêm | thợ bánh, bác sĩ, thợ may, thợ rèn |
+| 5, thợ rèn | bác sĩ, thợ may |
+
+Trong đó có dòng *thợ may, bác sĩ*. Lúc ấy người thợ may đang ở tòa thị chính để nới chiếc áo lễ cho ông thị trưởng, nên Alice nhờ anh mang giấy mời sang nhà bác sĩ. Anh gõ cửa nhà số 2. Một ô nhỏ trên cánh cửa mở ra, một con mắt nhìn anh hồi lâu, rồi cái ô đóng lại.
+
+![Hình 1. Một trang trong cuốn Sổ và cánh cửa nhà số 2. Sổ có dòng thợ may quen mặt bác sĩ, không có dòng ngược lại.](figs/01-vi.svg)
+
+Bác sĩ không hề bất lịch sự. Người thợ may quen mặt bác sĩ, như ta vẫn nhớ mặt người từng soi đèn vào họng mình. Còn bác sĩ thì đã soi quá nhiều cái họng, và chỉ nhớ được mỗi một khuôn mặt, là người thợ bánh sáng nào cũng ghé qua. Khi nói *hai người ấy quen nhau*, ta nghe như có một chuyện. Trong cuốn Sổ thì đó là hai chuyện, *thợ may, bác sĩ* và *bác sĩ, thợ may*, và chuyện này đúng mà chuyện kia vẫn có thể sai. Vì vậy cuốn Sổ dùng chữ *quen mặt*, chứ không viết *quen nhau*.
+
+Thế nên mỗi dòng trong Sổ là một **cặp có thứ tự**. Chương 4 đã viết những cặp như thế bằng dấu ngoặc tròn. Dùng số nhà cho gọn thì cặp $(3;\ 2)$ có trong Sổ, còn cặp $(2;\ 3)$ thì không. Viết bằng ngoặc nhọn thì khác hẳn: $\{3;\ 2\}$ và $\{2;\ 3\}$ là cùng một tập hợp, có thợ may và bác sĩ đứng cạnh nhau, chẳng ai trước ai sau.
+
+Hai chỗ trong một cặp cũng có thể là cùng một người. Cặp $(1;\ 1)$ có trong Sổ, vì người thợ bánh hay nói chuyện với chính mình lúc nhào bột, và lần nào cũng được trả lời đâu ra đấy. Bốn người kia chưa ai khai một chuyện như thế.
+
+## Trang nào cũng được
+
+"Nhưng ở đây thế nào thì gọi là quen mặt ạ?" Alice hỏi. "Phải nói chuyện với nhau rồi, hay gật đầu một cái cũng tính?"
+
+"Có trong Sổ thì là quen mặt," ông thị trưởng đáp.
+
+Nghe như câu nói cho xong, nhưng đó đúng là định nghĩa. Một **quan hệ** trên một tập hợp là một tập hợp những cặp có thứ tự gồm các phần tử của nó. Không cần lý do, cũng không cần quy tắc. Nếu chẳng ai quen mặt ai và trang giấy bỏ trắng, đó cũng là một quan hệ. Nếu dòng nào có thể ghi đều được ghi, đó lại là một quan hệ nữa.
+
+Có thể có bao nhiêu trang như thế? Hãy lấy hai người thôi. Bên trái có hai cách chọn, bên phải có hai cách chọn, vậy có $2\cdot2=4$ dòng có thể ghi. Mỗi dòng hoặc có, hoặc không, nên có $2\cdot2\cdot2\cdot2=16$ trang khác nhau. Với năm nhà thì có $5\cdot5=25$ dòng có thể ghi, và $2^{25}=33\,554\,432$ trang. Ông thị trưởng có trong tay một trang. Ông xin một cốc nước.
+
+![Hình 2. Tất cả mười sáu quan hệ trên hai người. Mũi tên đi từ người quen mặt đến người được quen mặt. Hình đầu là trang trắng, hình cuối có đủ mọi dòng.](figs/02-vi.svg)
+
+## Một cái bảng và một nắm mũi tên
+
+Danh sách thì dễ ghi mà tra thì lâu. Muốn biết ai được gõ cửa nhà số 2, phải lần ngón tay hết cả trang. Oliver bèn kẻ một cái bảng. Người bên trái của mỗi dòng cho biết hàng, người bên phải cho biết cột. Số $1$ nghĩa là dòng ấy có trong Sổ, số $0$ nghĩa là không có.
+
+![Hình 3. Trang sổ viết thành bảng. Hàng của một người cho biết người ấy quen mặt những ai. Cột cho biết những ai quen mặt người ấy. Hàng của bác gác đêm gần kín, còn cột của bác thì trống.](figs/03-vi.svg)
+
+Giờ thì mỗi người có thể đọc theo hai chiều. Hàng của bác gác đêm có bốn số $1$. Đêm nào bác cũng xách đèn đi một vòng, và nhìn ánh sáng bên cửa sổ mà quen mặt thợ bánh, bác sĩ, thợ may, thợ rèn. Còn cột của bác không có lấy một số $1$. Ban ngày, lúc mọi người có thể gặp bác, thì bác ngủ.
+
+Alice vẽ mười dòng ấy thành mũi tên. Mỗi nhà là một chấm, mỗi cặp là một mũi tên đi từ người thứ nhất đến người thứ hai. Cặp $(1;\ 1)$ đi từ thợ bánh về lại thợ bánh, nên nó thành một cái vòng.
+
+![Hình 4. Vẫn mười cặp ấy, vẽ thành mười mũi tên. Bốn mũi tên rời nhà bác gác đêm, không mũi tên nào đi tới. Cặp thợ bánh với chính mình là một cái vòng.](figs/04-vi.svg)
+
+Danh sách, bảng và hình vẽ cùng giữ mười điều ấy, có một thì làm ra được hai cái kia. Bảng tiện để tra. Còn nhìn hình thì biết ngay ai được nhiều người nhớ mặt.
+
+## Chiếc ghế bên kia bàn
+
+Ông thị trưởng ngồi đối diện Alice, cô đọc thì ông cũng đọc. Chiếc ghế êm có nệm xưa nay vẫn kê ở phía ấy. Hai mươi năm rồi ông đọc cuốn Sổ từ bên đó, và đã tập được cách đọc những chữ lộn đầu xuống đất.
+
+"*Bác sĩ, thợ may*," ông đọc to.
+
+"*Thợ may, bác sĩ*," Alice nói, ngón tay đặt dưới đúng dòng ấy.
+
+Cả hai đều đúng. Cái gì ở bên phải Alice thì ở bên trái ông thị trưởng, nên ông gặp hai cái tên theo thứ tự ngược lại. Câu hợp với chiếc ghế của ông không phải là *quen mặt*, mà là *được quen mặt bởi*: bác sĩ được thợ may quen mặt. Lấy một quan hệ rồi đảo từng cặp, ta lại được một tập hợp các cặp, tức là lại được một quan hệ. Nó gọi là **quan hệ ngược**.
+
+![Hình 5. Một dòng chữ, hai chiếc ghế. Alice đọc "thợ may quen mặt bác sĩ". Ông thị trưởng đọc "bác sĩ được thợ may quen mặt".](figs/05-vi.svg)
+
+::: {.verse}
+**Hai bên bàn**
+
+| Một trang sách, một ngọn đèn,
+| Cậu ngồi bên đó, tớ bèn bên đây.
+| Cậu xem: ông nọ quen thầy,
+| Tớ xem: thầy có ông này nhớ tên.
+| Một dòng mực, đọc hai bên,
+| Bên nào cũng đúng, chớ quên chỗ ngồi.
 :::
 
-::: sofar
-**Chuyện đã qua.** Oliver, Alice, giáo sư Abel và con mèo Euclid muốn đến dòng sông không bao giờ dừng, mà đường tàu duy nhất tới đó chạy xuyên qua Vương quốc Vì Sao. Trong mười hai cánh cổng, năm cánh đã ở sau lưng họ. Đêm thứ Bảy, những chiếc áo của nhà hát theo chủ về nhà dưới mưa, còn đoàn tàu lăn bánh qua cánh cửa sắt sau sân khấu. Đi cùng họ có một chiếc áo nâu nhỏ mà không ai đến nhận.
+Mà để đưa giấy mời thì lại cần đọc từ phía ông thị trưởng. Cửa chỉ mở nếu người trong nhà quen mặt người gõ. Vậy ai cũng chỉ gõ được những cửa mà ở đó *có người quen mặt mình*. Bác sĩ được thợ bánh, thợ may, bác gác đêm và thợ rèn quen mặt. Ông gõ được bốn cửa, tuy chính ông chỉ mở cửa cho một người. Còn thợ bánh thì được chính mình, bác sĩ và bác gác đêm quen mặt.
+
+![Hình 6. Quan hệ ngược. Mũi tên nào cũng quay đầu, còn trong bảng thì hàng và cột đổi chỗ cho nhau. Giờ đây hàng của một người cho biết người ấy gõ được những cửa nào.](figs/06-vi.svg)
+
+Thế là chỉ cần hai người đưa thư. Một người là thợ bánh, vì chín giờ sáng nào ông cũng mang bánh đến tòa thị chính.
+
+| Giấy mời cho | Người mang | Nhờ dòng |
+| --- | --- | --- |
+| bác sĩ | thợ bánh | bác sĩ, thợ bánh |
+| thợ may | bác sĩ | thợ may, bác sĩ |
+| bác gác đêm | bác sĩ | bác gác đêm, bác sĩ |
+| thợ rèn | bác sĩ | thợ rèn, bác sĩ |
+| thợ bánh | thợ bánh | thợ bánh, thợ bánh |
+
+Luật là luật, nên người thợ bánh gõ cửa nhà mình trước rồi mới mở, và rất mừng khi thấy người đứng đó là ai.
+
+## Cặp gồm hai thứ khác nhau
+
+Quan hệ không nhất thiết phải nối người với người. Để chuẩn bị phần âm nhạc hôm Chủ nhật, ông thị trưởng có một danh sách ai chơi được gì: thợ bánh chơi được kèn và trống, bác sĩ chơi trống, bác gác đêm và thợ rèn gõ kẻng tam giác, còn thợ may chẳng chơi được gì. Ở đây bên trái lấy từ tập hợp những con người, bên phải lấy từ tập hợp các nhạc cụ. Đó là một quan hệ *từ* tập này *đến* tập kia.
+
+Nó hơi giống một hàm, thứ mà Chương 5 đã kể. Nhưng hàm phải cho mỗi phần tử của tập thứ nhất đúng một bạn ghép. Từ thợ bánh có hai mũi tên đi ra, từ thợ may không có mũi tên nào, nên quan hệ này không phải là hàm. Sau đó ông thị trưởng phân công cho hôm Chủ nhật, giao cho mỗi người trong năm người một nhạc cụ. Bây giờ mỗi người có đúng một mũi tên đi ra, và bản phân công là một hàm.
+
+![Hình 7. Bên trái: ai chơi được gì. Bên phải: bản phân công hôm Chủ nhật, mỗi người có đúng một mũi tên đi ra, nên đó là một hàm.](figs/07-vi.svg)
+
+Quay đầu các mũi tên của bản phân công, ta thấy từ chiếc kẻng tam giác có hai mũi tên đi ra, một đến thợ may, một đến bác gác đêm. Vậy hàm nào cũng có quan hệ ngược, nhưng quan hệ ngược ấy chưa chắc đã là hàm.
+
+Các con số cũng có quan hệ với nhau. Giáo sư Abel ghi một quan hệ lên mặt sau phong bì: *a* chia hết *b*, với các số từ $1$ đến $6$. Nghĩa là lấy $b$ chia cho $a$ thì vừa hết. Số $1$ chia hết cả sáu số. Số $2$ chia hết $2$, $4$ và $6$, số $3$ chia hết $3$ và $6$, còn $4$, $5$, $6$ ở đây chỉ chia hết chính mình. Tất cả là $6+3+2+1+1+1=14$ cặp. Đọc từ chiếc ghế bên kia thì quan hệ ấy là *bội của*. Ngay cả dấu bằng cũng là một quan hệ. Các cặp của nó là $(1;\ 1)$, $(2;\ 2)$ và cứ thế, trong bảng chúng nằm trên đường chéo.
+
+![Hình 8. Bảng của quan hệ chia hết với các số từ 1 đến 6: số ở hàng chia hết số ở cột. Bảng có 14 số 1. Riêng đường chéo được đánh dấu là quan hệ bằng nhau.](figs/08-vi.svg)
+
+## Con đường đã đi
+
+![Hình 9. Một tập hợp các cặp và những việc làm được với nó: ghi thành danh sách, thành bảng, thành mũi tên, đảo ngược lại, và hỏi xem nó có phải là hàm không.](figs/09-vi.svg)
+
+::: {.verse}
+**Người gác đêm**
+
+| Đêm nào cũng xách đèn soi,
+| Bốn nhà bác biết, chẳng đòi ai quen.
+| Cột kia để trống một bên,
+| Hàng kia bốn mũi tên liền chạy ra.
+| Quay bàn đọc lại, thế là
+| Tên đi hóa đến, hàng ra cột rồi.
 :::
 
-Sáng thứ Hai, trên sân ga có một người đàn ông được mười một người chào, và cả mười một người đều tưởng ông là người khác.
+Đến trưa thì cả năm tấm giấy mời đã tới nơi, và ông thị trưởng bắt đầu xếp loại. Cứ mỗi người, ông gom vào cùng nhóm tất cả những ai người ấy quen mặt. Thợ bánh thì kèm bác sĩ, thợ may cũng kèm bác sĩ. Thợ rèn thì kèm bác sĩ và thợ may. Bác gác đêm thì kèm tất cả những người còn lại. Xếp xong, bác sĩ đứng trong cả năm nhóm, còn bác gác đêm thì vắng mặt ở bốn nhóm.
 
-Lông mày ông dính bột mì. Ông đẩy một chiếc xe chở bánh mì nóng dọc theo đoàn tàu. "Chào bác hàng bánh!" người ta gọi. "Bác hàng bánh ơi, bánh ngon lắm!" Người đàn ông gật đầu. Ông cho Oliver một cái bánh, cho Alice một cái bánh, và cho Euclid một mẩu xúc xích. "Cảm ơn," lần nào ông cũng nói, khi người ta đã đi qua. "Để tôi nhắn lại." Nhưng ông nói khẽ đến nỗi chỉ có con mèo nghe thấy.
-
-Trên đầu ông là tấm biển của thị trấn. Biển vừa sơn lại, và trông là biết có người hãnh diện về nó lắm.
-
-*239 NGƯỜI. AI CŨNG THUỘC ĐÚNG MỘT PHƯỜNG.*
-
-## Cái then cho rất nhiều bàn tay
-
-Đường ray chạy ngang quảng trường rồi dừng lại dưới chân một vách đá. Ở đó nó chui vào sau một hàng song sắt, và chắn trước hàng song là một cái then dài bằng cả đoàn tàu. Đó là cánh cổng thứ sáu.
-
-"Ai mở nó ạ?" Alice hỏi.
-
-"Cả thị trấn," cô Vernaxa nói. "Tất cả cùng mở. Mỗi năm một lần họ rước nhau ra đây, và mỗi người đặt hai bàn tay lên then. Năm nay là thứ Bảy này."
-
-"Sao phải cần tất cả mọi người ạ?"
-
-"Vì cái then nặng vừa bằng sức nâng của 240 người," cô Vernaxa nói. Lý do ấy đúng, như mọi lần.
-
-Oliver ngoái lại nhìn tấm biển. "Nhưng họ chỉ có 239 người."
-
-"Phải," cô Vernaxa nói và lau cái còi. "Nó chưa nhấc lên lần nào cả."
-
-Trong tòa thị chính, bà thị trưởng đang đợi họ. Bà tên là Grovexa, người cao, đeo một sợi dây chuyền bạc, tay cầm một quả chuông nhỏ gắn trên que để rung khi có ai nói leo. "Mọi người đến đủ thì then sẽ lên," bà nói. "Năm ngoái có bốn người không được mời cho phải phép. Bao giờ cũng hỏng ở khâu giấy mời! Tôi đã viết 239 lá, và có năm lá bị trả về. Nếu các cháu đưa được năm lá thư đến năm cánh cửa thì tôi cho tàu qua cổng."
-
-"Việc ấy có khó không ạ?" Oliver hỏi.
-
-"Các cháu là người lạ," bà thị trưởng nói. "Ở thị trấn này không ai mở cửa cho người lạ. Thư thì phải do một người mà mình quen mang đến. Ai cũng có chỗ của mình, và ai cũng có người để quen. Trong Sổ có đủ."
-
-## Bác thông ống khói và ông bác sĩ
-
-Cuốn Sổ nằm trên chiếc bàn giữa phòng, dày như một tấm đệm. Có hai thầy ký ngồi đó. Thầy ký tay dài ngồi phía trước cuốn Sổ. Thầy ký tay ngắn ngồi phía sau, tức là phía sai, nhìn sang thì chữ nào cũng lộn đầu xuống đất.
-
-"Chúng tôi dùng chung," thầy ký tay dài nói. "Có mỗi một cuốn. Người bên trái quen người bên phải."
-
-"Người bên trái *được* người bên phải *quen*," thầy ký tay ngắn nói từ phía sau.
-
-"Mười chín năm nay thầy ấy nói sai," thầy ký tay dài bảo. "Các cháu tự xem đi."
-
-Alice tự xem, từ phía trước. Cả năm lá thư đều gửi đến cái ngõ sau xưởng thuộc da, nơi các cánh cửa được đánh dấu bằng chữ cái. Bác thợ thông ống khói ở cửa A, ông bác sĩ ở cửa B, cô con gái ông chủ cối xay ở cửa C. Cửa D là một bà nuôi ngỗng, cửa E là bác gác đêm. Cái ngõ ấy chiếm nửa trang, có mười một dòng.
-
-*A B. A C. A D. A E. B D. C A. C B. D B. D E. E B. E E.*
-
-"Người bên trái quen người bên phải," Alice nói, vì đầu trang ghi như thế. "Lá đầu tiên gửi ông bác sĩ. Đây rồi: A B. Bác thông ống khói quen ông bác sĩ. Thế thì bác ấy mang thư đến cho ông ấy được."
-
-Bác thông ống khói vui vẻ nhận lời. Họ nghe tiếng bác gõ cửa. Họ nghe tiếng cửa sổ mở. Rồi họ nghe tiếng ông bác sĩ, và giọng ông thì rất khỏe.
-
-"Ai đấy? Tôi chưa thấy người này bao giờ! Đen từ đầu đến chân! Đi ngay, không tôi gọi gác đêm bây giờ!"
-
-Bác thông ống khói quay về, lá thư vẫn còn, cái mũ thì ướt. "Bác thông ống khói nhà ông ấy hai mươi năm rồi," bác nói. "Lần nào ông ấy cũng đi vắng."
-
-"Nhưng trong Sổ có ghi mà," Alice nói. "Bác quen ông ấy!"
-
-"Quen chứ," bác thông ống khói nói. "Ông ấy tốt lắm. Chỉ có điều ông ấy không quen bác."
-
-![Hình 1. Thứ Hai, mười giờ. Bác thông ống khói quen ông bác sĩ.](figs/1-door.svg)
-
-## Những mũi tên trong ngõ
-
-Alice ngồi xuống vỉa hè trong ngõ và lấy phấn ra. Cô bé không giận bác thông ống khói. Cô giận cái dòng A B.
-
-"Dòng ấy nói gì?" giáo sư hỏi. Ông bị mời ra khỏi phòng, vì ông định phủi bụi cho cuốn Sổ.
-
-"Nói là bác thông ống khói quen ông bác sĩ ạ."
-
-"Thế cháu muốn biết điều gì?"
-
-"Là ông bác sĩ có quen ..." Alice ngừng lại. "Ôi. Đó là một dòng khác. Mà dòng ấy thì không có."
-
-Cứ mỗi dòng trong trang sổ, cô vẽ lên mặt đá một mũi tên. Từ A một mũi tên đến B, từ A một mũi tên đến C, cứ thế, được mười mũi tên từ cửa này đến cửa kia. Dòng thứ mười một là E E, và cô phải nghĩ một lúc.
-
-"Bác gác đêm quen chính mình ạ?" cô hỏi.
-
-"Có gặp rồi," bác gác đêm nói từ trong cửa sổ. "Ban đêm, trong kính cửa hàng. Người ấy cũng được."
-
-Thế là mũi tên thứ mười một ra khỏi cửa E, đi dạo một vòng nhỏ, rồi về lại cửa E.
-
-![Hình 2. Cái ngõ, mỗi dòng một mũi tên. Mũi tên đi từ người quen đến người được quen. Ai đưa được thư cho ông bác sĩ?](figs/2-lane.svg)
-
-Lá thư đầu tiên bạn tự đưa được đấy. Nó gửi đến ông bác sĩ ở cửa B. Ông chỉ mở cho người mà *ông* quen. Hãy nhìn các mũi tên và tìm xem ai phải mang thư đi. Chỉ có đúng một người.
-
-"Ai cũng quen ông bác sĩ," Alice nói. "Có bốn mũi tên đi vào đấy. Ai cũng muốn đưa thư cho ông ấy, mà chẳng được tích sự gì." Cô đặt ngón tay lên phiến đá trước cửa B. "Em phải nhìn cái đi *ra*. Có một mũi tên, và nó đi đến chỗ mấy con ngỗng."
-
-Bà nuôi ngỗng cầm thư và gõ cửa. "À, bà đấy à," ông bác sĩ nói và mở cửa ngay. Hồi mùa xuân ông bị một con ngỗng của bà mổ, mà đã thế thì khó quên nhau lắm.
-
-## Phía sai của cái bàn
-
-Được một lá. Đến lá thứ hai, Alice lại nhìn các mũi tên, lại bắt đầu từ đầu sai, và lại phải quay về. "Cứ như là việc gì em cũng phải đọc ngược ấy," cô nói.
-
-Oliver thì ở lại trong phòng. Cậu định chép ra cho từng cánh cửa những ai được phép gõ. Nhưng thầy ký tay dài đã chống hai khuỷu tay chiếm hết phía trước bàn, và chiếc ghế trống duy nhất nằm ở phía sau, cạnh thầy ký tay ngắn. Thế là Oliver ngồi xuống phía sai, và thấy cuốn Sổ lộn ngược.
-
-Phải một lúc cậu mới quen. Dòng đầu bây giờ thành dòng cuối, chữ thì lộn đầu xuống. Và cái gì đang ở bên trái thì sang bên phải.
-
-"Chỗ này thầy đọc là gì ạ?" cậu hỏi và chỉ tay.
-
-"B A," thầy ký tay ngắn nói. "Bác sĩ, thông ống khói."
-
-"Ở đấy ghi là *thông ống khói, bác sĩ*," thầy ký tay dài nói, không ngẩng lên. "Mười chín năm nay vẫn ghi thế."
-
-"Thế nhìn từ phía thầy thì nó nghĩa là gì ạ?" Oliver hỏi.
-
-Thầy ký tay ngắn không quen được ai hỏi. "Từ phía tôi," thầy nói chậm rãi, "thì người bên trái được người bên phải quen. Ông bác sĩ được bác thông ống khói quen. Lần nào tôi cũng nói thế. Rồi lần nào thầy ấy cũng bảo là tôi sai."
-
-"Được bác thông ống khói quen," Oliver nói. "Thế thì ông bác sĩ mang thư đến cho bác thông ống khói được. Bác ấy sẽ mở. Bác ấy quen ông ấy mà." Cậu kéo trang sổ về phía mình, được đến đâu hay đến đấy. "Ngồi phía thầy thì người bên trái được gõ cửa nhà người bên phải. Có sẵn cả rồi! Chẳng phải lật ngược cái gì hết. Cuốn sổ để đưa thư là cuốn *của thầy*."
-
-Hai thầy ký nhìn nhau. Bao nhiêu năm nay mới có một lần.
-
-"Vẫn là mực ấy thôi," cuối cùng thầy ký tay dài nói.
-
-"Nhưng không phải cuốn sổ ấy," thầy ký tay ngắn nói, và ngồi thẳng lưng lên.
-
-![Hình 3. Một trang sổ, hai người đọc. Nhìn từ phía trước, người bên trái quen người bên phải. Nhìn từ phía sau, người bên trái được gõ cửa nhà người bên phải.](figs/3-table.svg)
-
-Sau đó thì nhanh. Thầy ký tay ngắn đọc to, còn Oliver chạy ra cửa sổ gọi xuống ngõ. Bác thông ống khói chỉ gõ được một cửa, cửa nhà cô con gái ông chủ cối xay, vì mùa hè cô hay ngồi trên mái nhà và đã nói chuyện với bác. Cô thì đưa được thư cho bác. Ông bác sĩ gõ được tất cả các cửa khác trong ngõ, vì ai cũng quen ông, và ông mang một lá đến cho bà nuôi ngỗng. Lá cuối cùng gửi bác gác đêm. "Ai được gõ cửa nhà bác ấy?" Alice gọi lên. "Ông bác sĩ, hoặc bác gác đêm!" Oliver gọi xuống.
-
-Thế là bác gác đêm nhận lá thư từ tay Alice, đi ra ngoài, gõ cửa nhà mình, vòng qua vườn vào trong, mở cửa, và chào mình một câu "chào buổi tối", dù mới mười một giờ trưa.
+Ông thị trưởng đi vòng sang phía bên kia bàn mà nhìn lại cuốn Sổ. Vẫn chẳng ăn thua. Phải hỏi một quan hệ những gì, trước khi dám dùng nó để xếp loại cả thị trấn?
 
 ## Bí mật toán học
 
-Thứ nằm trong cuốn Sổ là một **quan hệ**. Một quan hệ trên tập $A$ là một tập $R$ gồm những cặp có thứ tự lấy từ các phần tử của $A$. Chỉ có thế. Nếu cặp $(a,b)$ nằm trong $R$, ta viết $a\mathrel{R}b$ và nói $a$ có quan hệ với $b$. Không ai phải nêu lý do. Trang sổ của cái ngõ là quan hệ
+> **Quan hệ.** Cho hai tập hợp $A$ và $B$. Một quan hệ từ $A$ đến $B$ là một tập hợp $R$ gồm những cặp có thứ tự $(a,b)$ với $a\in A$ và $b\in B$. Viết bằng ký hiệu: $R\subseteq A\times B$. Nếu $(a,b)\in R$, ta viết $a\mathrel R b$. Khi $A=B$, ta nói $R$ là quan hệ trên $A$.
+>
+> **Tập cặp nào cũng được.** Tập rỗng là một quan hệ, và cả $A\times B$ cũng vậy. Trên tập hợp có $n$ phần tử có $n^2$ cặp, nên có $2^{n^2}$ quan hệ.
+>
+> **Quan hệ ngược.** $R^{-1}=\{(b,a) : (a,b)\in R\}$. Quan hệ nào cũng có quan hệ ngược.
+>
+> **Hàm.** Một hàm từ $A$ đến $B$ là một quan hệ từ $A$ đến $B$, trong đó mỗi $a\in A$ có đúng một $b\in B$ sao cho $a\mathrel R b$.
+>
+> **Bằng nhau.** Trên $A$, đó là quan hệ $\{(a,a) : a\in A\}$, tức là đường chéo của bảng.
 
-$$R=\{(A,B),(A,C),\dots,(E,E)\}$$
+Đọc $a\mathrel R b$ là "$a$ có quan hệ $R$ với $b$", hoặc thay $R$ bằng lời của chính quan hệ ấy: "$a$ quen mặt $b$", "$a$ chia hết $b$". Tích Descartes $A\times B$ là tập hợp mọi cặp có thứ tự, phần tử đầu lấy từ $A$, phần tử sau lấy từ $B$.
 
-gồm 11 cặp. *Có thứ tự* nghĩa là $(A,B)$ và $(B,A)$ là hai cặp khác nhau. Cặp này có thể ở trong $R$ mà cặp kia thì không, và khi ấy bác thông ống khói bị ướt mũ.
+## Sổ tay của Alice
 
-Có ba cách ghi cùng một quan hệ: một danh sách các cặp, một cái bảng có mỗi hàng cho một người quen và mỗi cột cho một người được quen, và một hình vẽ có mũi tên. Đọc ngược mọi cặp thì được **quan hệ ngược**:
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+| --- | --- | --- |
+| Cặp có thứ tự | Thợ may đứng trước cửa nhà bác sĩ | Nói rõ ai đứng trước, ai đứng sau |
+| Quan hệ | Một trang đầy những dòng, trang nào cũng được | Ghi "quen mặt", "chia hết", "nhỏ hơn" theo cùng một cách |
+| Bảng | Hàng và cột của một người | Tra ngay được từng cặp |
+| Mũi tên, có cả vòng | Bốn mũi tên rời nhà bác gác đêm | Nhìn ra hình dạng chung |
+| Quan hệ ngược | Vẫn trang ấy, đọc từ chiếc ghế bên kia | Trả lời câu hỏi theo chiều ngược lại |
+| Hàm | Mỗi phần tử có đúng một mũi tên đi ra | Biết khi nào quan hệ cho một câu trả lời duy nhất |
 
-$$R^{-1}=\{(b,a) : (a,b)\in R\}.$$
+## Thử nghĩ xem
 
-Nó cũng là một quan hệ, và lúc nào cũng có. Trên hình vẽ, mũi tên nào cũng quay đầu lại. Trong bảng, hàng và cột đổi chỗ cho nhau.
+1. Bác gác đêm muốn hỏi vay ít đường. Trong năm cánh cửa, bác gõ được những cửa nào? Còn những ai gõ được cửa nhà bác? Phần nào của bảng trong Hình 3 cho bạn biết?
+2. Trên tập hợp $\{1;\ 2;\ 3\}$, cho $a\mathrel R b$ nghĩa là $a$ nhỏ hơn $b$. Hãy viết hết các cặp. Quan hệ ngược gồm những cặp nào, và nói bằng lời thường ngày thì đó là gì?
+3. Oliver nói: "Mỗi cặp trong Sổ là một chuyện giữa hai người. Vậy chỉ cần biết những *tập hợp* hai người $\{a,b\}$ nào ứng với các dòng là tớ biết cả cuốn Sổ." Cậu sai ở đâu?
 
-![Hình 4. Hai phía của cuốn Sổ, viết thành bảng. Bên trái, hàng quen cột. Bên phải, hàng được gõ cửa nhà cột. Bảng này là ảnh trong gương của bảng kia.](figs/4-tables.svg)
-
-Ở Chương 5, mỗi chiếc áo có đúng một cái móc. Đó cũng là một quan hệ, đi từ áo đến móc, và là một quan hệ ngăn nắp: từ mỗi chiếc áo có đúng một mũi tên đi ra. Bác thông ống khói thì có bốn mũi tên, ông bác sĩ có một. Vậy chuyện quen nhau là một quan hệ, nhưng không phải một hàm số.
-
-::: {.play #letter-round}
-![](figs/play-still.svg)
-
-**Năm lá thư.** Chạm vào một lá thư, rồi chạm vào người sẽ mang nó đi. Cửa chỉ mở khi người ở trong quen người ở ngoài. Mỗi người trong năm người đưa một lá. Đưa hết rồi thì bạn sang ngõ thứ hai, và ở đó có một lá thư không ai đưa được. Lá nào? Trên giấy thì bạn chép lại Hình 2 và lấy năm đồng xu làm thư.
+::: {.answers}
+**Lời giải.** 1. Bác không gõ được cửa nào, vì cột của bác trống: chẳng ai quen mặt bác. Hàng của bác cho biết bác mở cửa cho ai: thợ bánh, bác sĩ, thợ may và thợ rèn. 2. Các cặp là $(1;\ 2)$, $(1;\ 3)$ và $(2;\ 3)$. Đảo lại thì được $(2;\ 1)$, $(3;\ 1)$ và $(3;\ 2)$, tức là "lớn hơn". 3. Tập hợp $\{2;\ 3\}$ không nói ai quen mặt ai. Dù trong Sổ có cặp $(3;\ 2)$, có cặp $(2;\ 3)$, hay có cả hai, tập hợp ấy vẫn thế. Mà đó là ba cuốn sổ khác nhau.
 :::
 
-## Thử tại nhà: cuốn sổ trong bếp
+## Ghi chú lịch sử
 
-Hãy viết tên mọi người trong nhà lên đầu một cái bảng, rồi viết một lần nữa dọc theo cạnh bảng. Trong mỗi ô, đánh dấu nếu người ở cạnh bảng *gọi điện được cho người ở đầu bảng mà không cần tra số*. Rồi mỗi người nhìn hàng và nhìn cột có tên mình. Nếu mất cả chìa khóa lẫn điện thoại thì bạn cần đến cái nào trong hai cái ấy?
+**Ai là bạn của bạn?** Năm 2016, bốn nhà nghiên cứu công bố một cuộc khảo sát với 84 sinh viên của cùng một lớp đại học. Mỗi sinh viên cho từng người khác một điểm, từ 0 là "tôi không biết người này" đến 5 là "một trong những người bạn thân nhất", và từ 3 trở lên thì tính là bạn. Hầu hết đều tin rằng người kia cũng coi mình là bạn. Trong 775 tình bạn được kể ra, chỉ có 413 tình bạn được cả hai phía xác nhận, tức là 53 phần trăm. Gần một nửa còn lại thì người này gọi người kia là bạn, mà người kia không gọi lại như thế.
 
-## Câu đố
+*Nguồn: A. Almaatouq, L. Radaelli, A. Pentland và E. Shmueli, "Are You Your Friends' Friend? Poor Perception of Friendship Ties Limits the Ability to Promote Behavioral Change", PLoS ONE, 2016.*
 
-1. Trong ngõ, ai đưa được thư cho bác thông ống khói? Bà nuôi ngỗng đưa được thư cho ai?
-2. Lấy các số từ 1 đến 6, và cho $a\mathrel{R}b$ nghĩa là $a$ chia hết $b$, tức là $b$ là bội của $a$. Có bao nhiêu cặp? Những mũi tên nào đi ra từ 2, những mũi tên nào đi vào 6?
-3. Với hai người thì viết được bao nhiêu trang sổ khác nhau? Còn với năm người trong ngõ?
+**Những chữ cái cho người yêu và người hầu.** Năm 1870, nhà logic học người Mỹ Charles Sanders Peirce công bố một bài viết về cách ghi các quan hệ bằng ký hiệu, nối tiếp công trình của Augustus De Morgan. Ông dùng chữ cái thay cho những từ như "người yêu", "người hầu", rồi tính toán với chúng như ta tính với các con số. Nếu *l* là "người yêu" và *s* là "người hầu" thì *l* + *s* nghĩa là "người yêu hoặc người hầu". Nhìn theo tập hợp các cặp, đó là gộp hai cuốn sổ lại: một cặp có mặt khi nó có trong ít nhất một cuốn.
 
-::: answers
-**1.** Mọi người, trừ chính bác: bác quen tất cả những người khác, nhưng cặp $(A,A)$ không có trong trang. Bà nuôi ngỗng đưa được cho bác thông ống khói và ông bác sĩ, vì hai người ấy quen bà. **2.** Có 14 cặp. Từ 2, các mũi tên đi đến 2, 4 và 6. Vào 6 có các mũi tên từ 1, 2, 3 và 6. **3.** Với hai người thì có 4 cặp, mỗi cặp có mặt trong trang hoặc không: $2^4=16$ trang. Với năm người thì có 25 cặp và $2^{25}=33\,554\,432$ trang.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Người trong thị trấn này có lý do để quen nhau: một cái ống khói, một con ngỗng, một mái nhà mùa hè. Quan hệ thì không có lý do nào cả. Nó chỉ là tập các cặp của nó, và hai quan hệ có cùng các cặp thì là một, dù cái này nói chuyện đưa thư còn cái kia nói chuyện ngỗng. Một cuốn Sổ thật thì cũng chẳng bao giờ viết xong. Ngày nào cũng có người mới quen nhau, và trang sổ sáng nay là một tập khác với trang sổ tối nay.
-
-## Trên bến tàu
-
-Năm giờ chiều, cả 239 giấy mời đã đến nơi, và tiệm bánh thơm mùi của ngày mai. Alice vào mua đồ ăn tối. Ông hàng bánh đứng sau quầy, hồng hào, tươi tỉnh, đội mũ trắng. "Cả thị trấn này ai cũng quen bác," ông bảo cô. "Cháu tra Sổ mà xem! Hẳn một trang!"
-
-Nhưng Euclid đã đi qua quầy và xuống cầu thang tầng hầm. Alice đi theo nó. Bên lò nướng có một người đàn ông mặc áo ngủ, tay cầm cây nến, lông mày dính bột mì.
-
-"Bác đang ở trên kia mà," Alice nói.
-
-"Đó là em trai bác," người đàn ông nói khẽ. "Chú ấy bán bánh. Bác nướng, ban đêm. Bác đang định đi ngủ." Ông đặt một cái đĩa xuống sàn cho con mèo. "Bác là Gavonn."
-
-Alice chạy về tòa thị chính. Hai thầy ký đang mặc áo khoác ra về, nhưng vẫn mở cuốn Sổ thêm lần nữa, mỗi thầy một phía.
-
-"Bên trái không có Gavonn nào," thầy ký tay dài nói.
-
-"Bên phải không có Gavonn nào," thầy ký tay ngắn nói.
-
-::: verse
-| Trái quen phải, sổ ghi rồi,
-| lật ngang trang sổ, chắc người quen ta?
-| Muốn đưa thư đến cửa nhà,
-| tìm tên người ấy, xem ra tên mình.
-:::
-
-"Em trai bác ấy phải quen bác ấy chứ," Oliver nói.
-
-"Chúng tôi hỏi ông em rồi," thầy ký tay dài nói. "Ông ấy kể ra cả thị trấn. Chẳng ai nhớ đến cái mũi của chính mình." Thầy gập cuốn Sổ, và bụi bay ra. "Ai cũng thuộc đúng một phường. Người này không thuộc phường nào thì không phải là ai cả. Tôi rất tiếc. Biển ghi thế."
-
-"Hai trăm ba mươi chín," Alice nói.
-
-"Thêm một," Oliver nói. Cả hai cùng nhìn qua cửa sổ, về phía cái then sắt.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có người đã nhầm · Bạn của bạn có coi bạn là bạn không?**
-
-Tám mươi tư sinh viên cùng một lớp được hỏi họ quen từng người khác đến mức nào, từ 0 là "tôi không biết người này" đến 5 là "một trong những người bạn thân nhất". Từ 3 trở lên là bạn. Mỗi người còn phải đoán xem người kia sẽ trả lời thế nào. Kết quả là 775 mũi tên tình bạn. Hầu như ai cũng đoán rằng tình bạn của mình đi được cả hai chiều. Nhưng chỉ có 413 mũi tên, tức 53 trên 100, có một mũi tên đi ngược lại. Bốn nhà nghiên cứu tìm thấy những con số tương tự trong các cuộc khảo sát khác, và viết rằng người ta nhìn chiều của tình bạn rất kém.
-
-*Nguồn: A. Almaatouq, L. Radaelli, A. Pentland, E. Shmueli, "Are You Your Friends' Friend?", PLoS ONE, 2016.*
-:::
-
-::: card
-**Hôm nay vẫn dùng · Một kho lớn toàn những cặp**
-
-Năm 1970, Edgar F. Codd làm việc ở một phòng thí nghiệm của IBM. Ông viết rằng người dùng một kho dữ liệu lớn không đáng phải biết dữ liệu được sắp xếp thế nào trong máy. Ông đề nghị coi dữ liệu là những quan hệ, đúng theo nghĩa của toán học: những tập gồm các cặp, các bộ ba, hoặc các hàng dài hơn. Khi ấy thứ tự các hàng không quan trọng, vì tập hợp không có thứ tự. Người dùng cũng không phải nhớ cột nào đứng trước, tốt hơn là đặt cho mỗi cột một cái tên. Những cơ sở dữ liệu thông thường ngày nay vẫn được gọi là cơ sở dữ liệu quan hệ.
-
-*Nguồn: E. F. Codd, "A Relational Model of Data for Large Shared Data Banks", Communications of the ACM 13, 1970.*
-:::
-
-::: links
-**Truyện sau:** 6.2, *Ba câu hỏi trước cửa*. Muốn xếp một người vào phường thì phải biết phường là cái gì đã.
-
-**Quay lại:** 5.1, *Mỗi chiếc áo một cái móc*. Ở đó mỗi chiếc áo có một mũi tên, và cả câu chuyện nằm ở chỗ ấy.
-
-**Bưu thiếp từ ga D7** (Tổ hợp cực trị): *"Alice thân mến, chúng tôi nhận tổ chức tiệc. Nếu có sáu khách thì thế nào cũng có ba người đôi một quen nhau, hoặc ba người đôi một không quen nhau. Chúng tôi bảo đảm. Nhưng chỉ với khách nào quen nhau cả hai chiều. Bác sĩ với thợ thông ống khói thì chúng tôi không dám bảo đảm. Edmund & Sons, chi nhánh Giấy mời."*
-
-**Trong Math3 Handbook:** F1, mục 6.1, định nghĩa `def:relation` và các ví dụ `ex:rel-divides`, `ex:rel-everyday` và `ex:rel-inverse`.
-:::
+*Nguồn: Stanford Encyclopedia of Philosophy, mục "Peirce's Deductive Logic".*
