@@ -9,7 +9,7 @@ At the gate of the mason's yard hangs a board with eight lines of chalk. Everyth
 
 One slip said: *Please send a stone that is longer than nothing and shorter than one finger. In whole fingers, as always.*
 
-Oliver took a ruler and went to look for it. He looked behind the shed, under the cart and in the mason's lunch. An hour later he came back with dust in his hair and said that he was nearly sure that there was no such stone. "Nearly," said the mason. "The board is quite sure."
+Oliver took a ruler and went to look for it. He looked behind the shed, under the cart and in the mason's lunch. An hour later he came back with dust in his hair and said that he was nearly sure that there was no such stone. "Nearly," said the mason. "The board is sure."
 
 How can eight lines be sure of something that they do not even mention?
 
@@ -26,9 +26,11 @@ Stones in this yard are measured by the width of the mason's finger, and always 
 | 5 | For each number $a$ there is a number $-a$, so that the two add up to $0$. | $3+(-3)=0$ |
 | 6 | The sum and the product of two positive numbers are positive. | $2+5$, $\ 2\cdot5$ |
 | 7 | Each number is exactly one of these: positive, or $0$, or the opposite of a positive number. | $4$, $\ 0$, $\ -4$ |
-| 8 | If you have at least one number, and none is below $0$, then one of them is the smallest. | $9,5,8$: the $5$ |
+| 8 | If a collection of numbers is not empty and has no number below $0$, then one of its numbers is the smallest. | $9,5,8$: the $5$ |
 
 ![Figure 1. The board at the gate. Oliver has already brought the chalk for the missing lines.](figs/01-en.svg)
+
+Rule 8 holds for endless collections too. The even numbers above $0$ never stop, and still one of them is the smallest, the $2$.
 
 We take these eight lines as given. Chapter 11 builds the integers from simpler things and then proves the lines too. Today the question is another one. What else is true, if they are?
 
@@ -44,11 +46,11 @@ Whatever $5\cdot0$ may be, two of them are as much as one of them. Now take one 
 
 ![Figure 2. Two boxes weigh as much as one. Take one box from each side, and the last box has to be empty.](figs/02-en.svg)
 
-The $5$ did no work of its own in this. Put any integer $a$ in its place, and each step still stands. So it was not one case that we tried, but a reason that fits all of them.
+The $5$ did no work of its own in this. Put any integer $a$ in its place, and each step still stands. So $a\cdot0=0$ for all of them.
 
 ## Two debts are crossed out
 
-In his first two days in the yard Oliver broke three stones, and then three more. In the mason's book each accident is a line that says $-3$. On the third day the mason crossed out both lines, because he likes people who measure his lunch.
+In his first two days in the yard Oliver broke three stones, and then three more. In the mason's book each accident is a line that says $-3$. On the third day the mason crossed out both lines. The stones had been cracked before, he said.
 
 ::: {.verse}
 **Two Lines in the Book**
@@ -56,7 +58,7 @@ In his first two days in the yard Oliver broke three stones, and then three more
 | I owed him three stones, and I owed him three more.
 | He crossed out both lines in the book by the door.
 | He gave me no stone, not a chip, not a crumb,
-| And yet I am six to the good. That's the sum.
+| But I'm richer by six than I was. That's the sum.
 :::
 
 To take away two debts of three stones is a gain of six stones. This makes $(-2)\cdot(-3)=6$ pleasant to believe. But it is a story, and a story is not on the board. Perhaps people just agreed on it one day, and could have agreed on $-6$?
@@ -67,11 +69,11 @@ Now do the same once more, with a sum of $3$ and $-3$.
 
 $$0=(-2)\cdot(3+(-3))=\underbrace{(-2)\cdot3}_{-6}+(-2)\cdot(-3)$$
 
-Something is added to $-6$ and the result is $0$. That something is $6$. Whoever wants a different answer has to wipe out one of Rules 1 to 5, and Rule 3, the sharing out, is the one that does the work.
+Something is added to $-6$ and the result is $0$. That something is $6$. Whoever wants a different answer has to wipe out one of Rules 1 to 5. Rule 3, the sharing out, was used in both steps.
 
-![Figure 3. The number −2 times 3, 2, 1, 0. Each step to the right adds 2. If Rule 3 is to hold, the steps cannot change their size behind the 0.](figs/03-en.svg)
+![Figure 3. The number −2 times 3, 2, 1, 0, −1, −2, −3. Each step to the right adds 2. By Rule 3 the steps keep their size when the factor goes below 0.](figs/03-en.svg)
 
-The same steps with $a$ and $b$ in place of $2$ and $3$ give $(-a)(-b)=ab$ for all integers.
+The same steps with $a$ and $b$ in place of $2$ and $3$ give $(-a)\,b=-(ab)$ and $(-a)(-b)=ab$ for all integers. With $1$ in place of $a$ the first one says $(-1)\cdot b=-b$. And since $-a$ and $a$ add up to $0$, the opposite of $-a$ is $a$ again.
 
 ## What turns round in a mirror
 
@@ -79,7 +81,9 @@ Rules 6 and 7 speak about "positive". From them one gets "less than": $a<b$ mean
 
 ![Figure 4. Multiplying by −1 is a mirror that stands at 0. The order turns round.](figs/04-en.svg)
 
-It is the same with each negative number. If you multiply an inequality by a positive number, it stays. If you multiply it by a negative number, it turns round. If you do not know the sign of your number, you do not know which of the two you have.
+Why does this happen? Look at the difference. In $2<5$ it is $5-2=3$. Multiply by $4$, and the new difference is $4\cdot5-4\cdot2=4\cdot3$. That is positive by Rule 6, so $8<20$, and the order stays. In the same way $cb-ca=c\,(b-a)$ is positive whenever $a<b$ and $c$ is positive, so $ca<cb$.
+
+If $c$ is negative, $-c$ is positive. Then $(-c)(b-a)=ca-cb$ is positive, and that means $cb<ca$. **A positive factor keeps the order, and a negative factor turns it round.** If you do not know the sign of your factor, you do not know which of the two you have.
 
 This is where Oliver went wrong. He wanted to show that each number whose square is larger than itself is larger than $1$.
 
@@ -91,7 +95,7 @@ This is where Oliver went wrong. He wanted to show that each number whose square
 
 Can you find the line that fails? Try $x=-3$. Its square is $9$, and $9>-3$, but $-3$ is not larger than $1$. It is line 3. To leave out a factor on both sides is allowed in an inequality only if the factor is positive, and nobody has said that $x$ is.
 
-In an equation the sign of the factor does no harm, but the factor must not be $0$. From $0\cdot2=0\cdot5$ nobody should learn that $2=5$. If $a$ is not $0$, however, $ab=ac$ does give $b=c$. For then $a(b-c)=0$, and by Rules 6 and 7 a product of two numbers that are not $0$ is never $0$. It is a positive number or the opposite of one.
+In an equation the sign of the factor does no harm, but the factor must not be $0$. From $0\cdot2=0\cdot5$ nobody should learn that $2=5$. If $a$ is not $0$, however, $ab=ac$ does give $b=c$. For then $a(b-c)=0$, and by Rules 6 and 7 a product is $0$ only if one of its factors is $0$.
 
 One more thing falls out of the mirror. The square of an integer that is not $0$ is positive. If $a$ is positive, Rule 6 says so. If not, $-a$ is positive, and $(-a)(-a)$ is the same as $a\cdot a$. So $1$ is positive, since it is $1\cdot1$ and not $0$.
 
@@ -101,9 +105,9 @@ Now for the order. Suppose that there are integers between $0$ and $1$. Then Rul
 
 $$0<s<1.$$
 
-Multiply all three by $s$. It is positive, so nothing turns round: $0<s\cdot s<s$. But look at $s\cdot s$. It is an integer, it is larger than $0$, and it is smaller than $s$. So it lies between $0$ and $1$ as well, and $s$ was not the smallest. This cannot be. **There is no integer between $0$ and $1$.**
+Multiply all three by $s$. It is positive, so nothing turns round: $0<s\cdot s<s$. But look at $s\cdot s$. We multiply numbers here, so this is a number again, and a stone can have that length. It is an integer, it is larger than $0$, and it is smaller than $s$. So it lies between $0$ and $1$ as well, and $s$ was not the smallest. This cannot be. **There is no integer between $0$ and $1$.**
 
-![Figure 5. Between 0 and 1, drawn very large. If s were the shortest stone there, s times s would be a shorter one.](figs/05-en.svg)
+![Figure 5. Between 0 and 1, drawn very large. If s were the shortest length there, the number s times s would be a shorter length.](figs/05-en.svg)
 
 Is Rule 8 needed for this? Think of a yard next door in which fractions are allowed. There Rules 1 to 7 hold too. But there $\frac12$ lies between $0$ and $1$, and so do $\frac14$, $\frac18$ and $\frac1{16}$, each half as long as the one before. In this row there is no shortest stone. So from Rules 1 to 7 alone nobody can ever prove that the gap is empty, because in the yard next door it is not. The last line of the board is the one that keeps the integers apart from the fractions.
 
@@ -122,15 +126,15 @@ The board does not mention everything that is true. It is a place from which one
 ::: {.verse}
 **Not in Stock**
 
-| "Please send," he wrote, "a stone less long
-| Than one, and more than none."
-| If whole-length stones like that exist,
-| The least is soon outdone.
+| "Please send a stone," the order read,
+| "Less than one, more than none."
+| If stones like that lay in the shed,
+| We'd pick the shortest one.
 
-| Its length times its own length is short,
-| Still shorter than before,
-| Yet more than none. The least was not
-| The least. We look no more.
+| But multiply it by itself:
+| It's shorter than before,
+| Yet more than none. So on that shelf
+| There's nothing. Look no more.
 :::
 
 There is no whole number between $2$ and $3$ either. So a rod of five fingers can be laid along a stone of twelve fingers twice, but not three times, and two fingers are left over. Along a stone of fifteen it fits without a rest. Can one see what fits into a stone without laying it down each time?
@@ -149,7 +153,7 @@ There is no whole number between $2$ and $3$ either. So a rod of five fingers ca
 >
 > **Absolute value.** $\lvert a\rvert$ is $a$ if $a\ge0$, and $-a$ if $a<0$. It is the distance from $0$, and $\lvert ab\rvert=\lvert a\rvert\,\lvert b\rvert$.
 
-How to read the signs: $\mathbb Z$ is the set of all integers. The minus in $-a$ says "the opposite of $a$", which is a positive number if $a$ is negative: $-(-3)=3$. $\lvert -3\rvert=3$ is read "the absolute value of minus three". It keeps the size and forgets the side. Rule 8 is called the well-ordering principle, and Chapter 7 has shown that it does the same work as induction.
+How to read the signs: $\mathbb Z$ is the set of all integers. The minus in $-a$ says "the opposite of $a$", which is a positive number if $a$ is negative: $-(-3)=3$. $\lvert -3\rvert=3$ is read "the absolute value of minus three is three". A sign changes only the side of $0$, so $\lvert(-2)\cdot3\rvert=6=2\cdot3$. Rules 1, 2 and 3 are called the commutative, the associative and the distributive law. Rule 8 is called the well-ordering principle, and Chapter 7 has shown that it does the same work as induction.
 
 ## Alice's notebook
 
@@ -173,10 +177,10 @@ How to read the signs: $\mathbb Z$ is the set of all integers. The minus in $-a$
 
 ## History notes
 
-**Fortunes and debts.** In the year 628 the Indian mathematician Brahmagupta finished a book with rules for zero and for numbers below it. He called a positive number a fortune and a negative number a debt. Among his rules are these: a debt minus zero is a debt, a debt taken from zero is a fortune, and the product of two debts is a fortune. He also said what comes out when a debt or a fortune is multiplied by zero, namely zero. He tried to divide by zero as well, and wrote that zero divided by zero is zero. Today this case is left without a value. The other rules are the ones that Oliver got from the board.
+**Fortunes and debts.** In the year 628 the Indian mathematician Brahmagupta finished a book with rules for zero and for numbers below it. He called a positive number a fortune and a negative number a debt. Among his rules are these: a debt minus zero is a debt, a debt taken from zero is a fortune, and the product of two debts is a fortune. He also said what comes out when a debt or a fortune is multiplied by zero, namely zero. He tried to divide by zero as well, and wrote that zero divided by zero is zero. Today this case is left without a value. The other rules in this list follow from the board.
 
 *Source: MacTutor, University of St Andrews, "Brahmagupta".*
 
-**A number that is untouched.** An integer is a number that is untouched, and for a long time there were several words for that. *Integer* and the Italian *intero* were already used, but they had company. Leonardo of Pisa, called Fibonacci, wrote *numerus sanus*, a healthy number. The Italian writers Piero della Francesca and Luca Pacioli used *numero sano* in the same sense, and so did Pietro Cataneo in 1567. The healthy name was therefore in use for at least 350 years. In English, "whole number" stands in the title of a book of arithmetic that was printed in St Albans in 1537. A healthy number is one with nothing broken off, as in the mason's yard.
+**A number that is untouched.** The Latin word *integer* means untouched, and for a long time it was one of several words for a number without a fraction. Leonardo of Pisa, called Fibonacci, wrote *numerus sanus*, a healthy number. The Italian writers Piero della Francesca and Luca Pacioli used *numero sano* in the same sense, and so did Pietro Cataneo in 1567. Counted from Fibonacci, writes Heinz Lüneburg, the healthy name was in use for at least 350 years. In English, "whole number" stands in the title of a book of arithmetic that was printed in St Albans in 1537. A healthy number is one with nothing broken off, as in the mason's yard.
 
 *Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", letter I, MacTutor.*

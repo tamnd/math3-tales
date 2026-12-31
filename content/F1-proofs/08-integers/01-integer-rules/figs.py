@@ -23,7 +23,7 @@ TEXT = {
                 'A map with arrows from the rules of the board to the facts of the tale']),
     'vi': dict(
         head='NỘI QUY BÃI ĐÁ',
-        rules=['1  thứ tự không quan trọng', '2  đặt ngoặc ở đâu cũng được', '3  nhân với tổng thì chia ra', '4  số 0 và số 1 để yên ai',
+        rules=['1  thứ tự không quan trọng', '2  đặt ngoặc ở đâu cũng được', '3  nhân tổng: nhân từng số hạng', '4  cộng 0, nhân 1: giữ nguyên',
                '5  số nào cũng có số đối', '6  dương gặp dương', '7  đúng một trong ba loại', '8  có một số nhỏ nhất'],
         equal='=', take='bớt ở mỗi bên một hộp', times=['nhân 3', 'nhân 2', 'nhân 1', 'nhân 0', 'nhân −1', 'nhân −2', 'nhân −3'],
         step='+2', mirror='gương', before='2 ở bên trái 5', after='−5 ở bên trái −2', by='nhân −1',
@@ -147,7 +147,7 @@ def lies_on(t, num):
     box(243, 198, 214, b[5])
     box(243, 290, 214, b[6])
     box(400, 106, 288, b[7], '#fbe3cf', True)
-    for x1, y1, x2, y2 in ((119, 60, 119, 103), (119, 152, 119, 195), (228, 220, 240, 220), (320, 60, 320, 195), (350, 244, 350, 287), (428, 60, 428, 103), (581, 60, 581, 103)):
+    for x1, y1, x2, y2 in ((210, 60, 397, 122), (119, 60, 119, 103), (119, 152, 119, 195), (228, 220, 240, 220), (320, 60, 320, 195), (350, 244, 350, 287), (428, 60, 428, 103), (581, 60, 581, 103)):
         s.arrow(x1, y1, x2, y2, INK, 2, head=9)
     return s
 
