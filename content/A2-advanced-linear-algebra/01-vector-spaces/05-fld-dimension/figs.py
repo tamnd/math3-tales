@@ -1,120 +1,160 @@
-"""The pictures of A2 1.5. A panel is a row of three switches, and yellow is on."""
+"""The seven pictures of A2 1.5: lamps and cords, what two sets of cords reach, the exchange, seven dots, seven cards, the road."""
 from math import cos, radians, sin
 
-from kit import GREEN, INK, RED, SKIN, SOFT, arrow, cat, line, person, save, text
+from kit import cat, person
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import ALICE, DOTS, OLIVER, SETTINGS, planes, pulls
 
-NIGHT = '#24262e'
-GLOW = '#f6dd9a'
-CREAM = '#f3ead6'
-
-
-def dark(w, h, lights, ident='g'):
-    """A room without windows: night everywhere, and a circle of light (x, y, radius) for each lamp."""
-    g = ''.join(f'<radialGradient id="{ident}{i}" gradientUnits="userSpaceOnUse" cx="{x}" cy="{y}" r="{r}"><stop offset="0" stop-color="{GLOW}"/><stop offset=".55" stop-color="#b9a06a"/><stop offset=".82" stop-color="#5a5348"/><stop offset="1" stop-color="{NIGHT}"/></radialGradient>' for i, (x, y, r) in enumerate(lights))
-    b = f'<defs>{g}</defs><rect width="{w}" height="{h}" fill="{NIGHT}"/>'
-    return b + ''.join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="url(#{ident}{i})"/>' for i, (x, y, r) in enumerate(lights))
-
-
-def lamp(x, y, s=1.0, lit=True):
-    """The one lamp, standing on its base or held at its ring; (x, y) is the middle of the base."""
-    glass = GLOW if lit else '#6b7280'
-    g = f'<path d="M-12 0 H12 L9 -9 H-9 Z M-8 -36 H8 L5 -45 H-5 Z" fill="#6b4a2a" stroke="{INK}" stroke-width="1.2"/><rect x="-9" y="-36" width="18" height="27" rx="4" fill="{glass}" stroke="{INK}" stroke-width="1.4"/>'
-    if lit: g += '<path d="M0 -12 C-7 -18 -2 -23 0 -31 C3 -23 7 -18 0 -12 Z" fill="#e8762c"/>'
-    g += f'<path d="M-6 -45 C-9 -62 9 -62 6 -45" fill="none" stroke="{INK}" stroke-width="2"/>'
-    return f'<g transform="translate({x} {y}) scale({s})">{g}</g>'
-
-
-def dunmirra(x, y, s=1.0, look=1, arm=None):
-    """The forewoman: tall, bent a little, a leather apron with chalk in the pocket, and shut eyes."""
-    g = person(('clara', dict(h=154, coat='#44566b', hair='#6a4a35', legs='#2f2c2a')), 0, 0, 1, 1, arm)
-    g += '<rect x="2" y="-66" width="9" height="11" fill="none" stroke="#7a552c" stroke-width="1.3"/><rect x="5" y="-72" width="3.4" height="10" rx="1" fill="#fff" stroke="#999" stroke-width=".5"/>'
-    g += f'<path d="M1 -141 H7 V-135 H1 Z M9 -141 H14 V-135 H9 Z" fill="{SKIN}"/><path d="M1.5 -138 q2.5 2.4 5 0 M9 -138 q2.4 2.4 4.6 0" fill="none" stroke="{INK}" stroke-width="1.3" stroke-linecap="round"/>'
-    return f'<g transform="translate({x} {y}) scale({s*look} {s}) rotate(5)">{g}</g>'
-
-
-def dial(x, y, r, a=0.0, dim=False):
-    """A dial of Number Eight; its hand stands at the angle a, measured from the top."""
-    face, rim, ink = ('#4a4844', '#4f463a', '#6a675f') if dim else (CREAM, '#8a6a2a', INK)
-    t = radians(a-90)
-    g = f'<circle cx="{x}" cy="{y}" r="{r}" fill="{face}" stroke="{rim}" stroke-width="{r*.13:.1f}"/>'
-    g += ''.join(line(x+r*.7*cos(radians(k)), y+r*.7*sin(radians(k)), x+r*.82*cos(radians(k)), y+r*.82*sin(radians(k)), ink, 1.3) for k in range(0, 360, 30))
-    return g + line(x-r*.18*cos(t), y-r*.18*sin(t), x+r*.62*cos(t), y+r*.62*sin(t), ink if dim else '#9a6b10', r*.08) + f'<circle cx="{x}" cy="{y}" r="{r*.09:.1f}" fill="{ink}"/>'
+LIT, DARK = '#f2b632', '#ffffff'
+PLACE = {(1, 0, 0): (350, 34), (0, 1, 0): (160, 344), (0, 0, 1): (540, 344),
+         (1, 1, 0): (255, 189), (1, 0, 1): (445, 189), (0, 1, 1): (350, 344), (1, 1, 1): (350, 240.7)}
+TEXT = {
+    'en': dict(
+        cords='the cords', reached='{} of 8 settings', old='old jars', new='new jars',
+        road=[('Lamps and cords', 'two pulls are none'), ('Oliver', 'only 4 settings'), ('Alice', 'all 8, in one way'),
+              ('The number', '2 · 2 · 2 = 8, so three'), ('Exchange', 'over each field'), ('Seven and seven', 'lines and planes')],
+        titles=['Three lamps in a dark passage with three cords. Lamps 1 and 2 are lit. The cat hangs on the first cord, Oliver looks up with a newspaper',
+                'Three cords, tied to lamps 1 and 2, 2 and 3, 1 and 3. Of the eight settings four are marked: 000, 110, 011, 101',
+                'Three cords, tied to lamp 1, to lamps 1 and 2, and to all three. All eight settings are marked',
+                'Four rows of three jars. In each row one more old jar a has been replaced by a new jar b',
+                'A triangle with seven dots: 100, 010 and 001 at the corners, 110, 101 and 011 in the middle of the sides, 111 in the centre. Six straight strokes and a circle',
+                'Seven round cards with three of the seven signs each', 'Six steps: lamps and cords, Oliver, Alice, the number, exchange, seven and seven']),
+    'vi': dict(
+        cords='các dây', reached='{} trong 8 trạng thái', old='lọ cũ', new='lọ mới',
+        road=[('Đèn và dây', 'kéo hai lần là không'), ('Oliver', 'chỉ 4 trạng thái'), ('Alice', 'cả 8, một cách'),
+              ('Con số', '2 · 2 · 2 = 8, vậy là ba'), ('Đổi chỗ', 'trên trường nào cũng được'), ('Bảy và bảy', 'đường và mặt phẳng')],
+        titles=['Ba ngọn đèn ở lối đi tối, có ba sợi dây. Đèn 1 và 2 đang sáng. Con mèo níu sợi dây thứ nhất, Oliver cầm tờ báo ngước nhìn',
+                'Ba sợi dây, buộc vào đèn 1 và 2, đèn 2 và 3, đèn 1 và 3. Trong tám trạng thái có bốn trạng thái được đánh dấu: 000, 110, 011, 101',
+                'Ba sợi dây, buộc vào đèn 1, vào đèn 1 và 2, và vào cả ba đèn. Cả tám trạng thái đều được đánh dấu',
+                'Bốn hàng, mỗi hàng ba lọ. Mỗi hàng có thêm một lọ cũ a được thay bằng lọ mới b',
+                'Tam giác có bảy chấm: 100, 010 và 001 ở các đỉnh, 110, 101 và 011 ở giữa các cạnh, 111 ở tâm. Có sáu nét thẳng và một vòng tròn',
+                'Bảy thẻ tròn, mỗi thẻ có ba trong bảy hình', 'Sáu bước: đèn và dây, Oliver, Alice, con số, đổi chỗ, bảy và bảy']),
+}
 
 
-ON, OFF, PLATE = '#f2b632', '#3d4049', '#c9d0d6'
-BAD = [('100', '110', '010'), ('010', '011', '001'), ('001', '101', '100'), ('100', '111', '011'), ('010', '111', '101'), ('001', '111', '110')]
+def lamp(s, x, y, on, r=16, label=None):
+    s.add(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{LIT if on else DARK}" stroke="{INK}" stroke-width="1.8"/>')
+    if label:
+        s.text(x, y + 5.5, label, bold=True)
 
 
-def panel(x, y, s, w=126, rim=INK, label=True):
-    """A panel with its middle at (x, y); s is a word like 101."""
-    h = w*.42
-    g = f'<rect x="{x-w/2:.1f}" y="{y-h/2:.1f}" width="{w}" height="{h:.1f}" rx="{w*.06:.1f}" fill="{PLATE}" stroke="{rim}" stroke-width="{w*.022:.1f}"/>'
-    g += ''.join(f'<circle cx="{x+(k-1)*w*.3:.1f}" cy="{y}" r="{w*.115:.1f}" fill="{ON if c == "1" else OFF}" stroke="{INK}" stroke-width="{w*.016:.1f}"/>' for k, c in enumerate(s))
-    return g + (text(x, y+h/2+w*.22, s, w*.19) if label else '')
+def passage(t, num):
+    s = Sheet(700, 330)
+    s.rect(0, 0, 700, 330, '#2f3040')
+    s.rect(0, 296, 700, 34, '#4a4438')
+    for x in (150, 350):
+        s.path(f'M{x} 60L{x - 98} 296H{x + 98}Z', fill='#fdf6de', opacity=.85)
+    s.rect(30, 16, 640, 8, '#6b4a2c')
+    for k, x in enumerate((150, 350, 550)):
+        s.line(x, 24, x, 48, GREY, 3)
+        lamp(s, x, 66, k < 2, 20, k + 1)
+    for (a, b), x, y in (((150, 350), 250, 224), ((350, 550), 450, 170), ((150, 550), 610, 170)):
+        s.line(a + 14, 82, x, 112, ORANGE, 2.5)
+        s.line(b + (-14 if b > x else 14), 82, x, 112, ORANGE, 2.5)
+        s.line(x, 112, x, y, ORANGE, 2.5)
+        s.dot(x, y + 4, ORANGE, 7)
+    s.add(cat(250, 300, .8, INK, 1), person('oliver', 380, 312, 1.0, -1, 60), person('alice', 520, 312, 1.0, -1))
+    s.rect(394, 246, 30, 40, '#fff', INK, 1.5, 2)
+    for k in range(4):
+        s.line(399, 254 + 8 * k, 419, 254 + 8 * k, GREY, 1.5)
+    return s
 
 
-def panels():
-    W, H = 780, 400
-    b = [f'<rect width="{W}" height="{H}" fill="#efe6d2"/>']
-    b += [panel(110+187*(k % 4), 46+104*(k//4), f'{k:03b}', 134) for k in range(8)]
-    b += [line(20, 226, 760, 226, '#b9ab8a', 2)]
-    b += [panel(130, 300, '110', 168), text(260, 312, '+', 44), panel(390, 300, '101', 168), text(520, 312, '=', 44), panel(650, 300, '011', 168)]
-    save('5-panels.svg', W, H, b, 'Eight panels with three switches each, in all settings from 000 to 111. Below, 110 and 101 pressed together make 011')
+def reach(cords):
+    def picture(t, num):
+        s = Sheet(700, 270)
+        ways = pulls(cords)
+        s.text(150, 26, t['cords'], bold=True)
+        for k, c in enumerate(cords):
+            y = 70 + 72 * k
+            s.text(48, y + 6, ''.join(map(str, c)), size=18, bold=True)
+            for j, a in enumerate(c):
+                x = 116 + 62 * j
+                if a:
+                    s.dot(x, y, ORANGE, 23)
+                lamp(s, x, y, False, 16, j + 1)
+        s.line(290, 16, 290, 254, GREY, 1.2)
+        s.text(496, 26, t['reached'].format(len(ways)), bold=True)
+        for k, v in enumerate(SETTINGS):
+            x, y = 312 + 190 * (k // 4), 46 + 54 * (k % 4)
+            ok = v in ways
+            s.rect(x, y, 176, 44, BLUE if ok else '#fff', None if ok else GREY, 1.2, 6, .16 if ok else 1)
+            s.text(x + 34, y + 28, ''.join(map(str, v)), INK if ok else GREY, bold=ok)
+            for j, a in enumerate(v):
+                lamp(s, x + 82 + 34 * j, y + 22, a, 12)
+        return s
+    return picture
 
 
-def made(front):
-    out = [0]
-    for p in front: out += [x ^ p for x in out]
-    return out
+def exchange(t, num):
+    s = Sheet(700, 160)
+    rows = (('a₁', 'a₂', 'a₃'), ('b₁', 'a₂', 'a₃'), ('b₁', 'a₂', 'b₂'), ('b₁', 'b₃', 'b₂'))
+    for i, row in enumerate(rows):
+        x = 16 + 176 * i
+        s.rect(x, 16, 138, 86, SAND, INK, 1.8, 8)
+        for j, name in enumerate(row):
+            new = name[0] == 'b'
+            s.dot(x + 27 + 42 * j, 59, ORANGE if new else BLUE, 18)
+            s.text(x + 27 + 42 * j, 65, name, '#fff', bold=True)
+        if i:
+            s.arrow(x - 34, 59, x - 6, 59, INK, 2.5)
+    s.text(85, 134, t['old'], bold=True)
+    s.text(613, 134, t['new'], bold=True)
+    return s
 
 
-def orders():
-    W, H = 780, 372
-    b = [f'<rect width="{W}" height="{H}" fill="#efe6d2"/>']
-    for r, front in enumerate(([4, 2], [4, 2, 1], [4, 2, 1, 7])):
-        y = 20+118*r; m = made(front); c = (RED, GREEN, RED)[r]
-        b += [text(36, y+64, len(front), 46), arrow(66, y+48, 100, y+48, INK, 3, 11), text(140, y+63, len(m), 42, c)]
-        for k in range(8):
-            x, n = 190+72*k, m.count(k)
-            b += [f'<rect x="{x}" y="{y+6}" width="64" height="62" rx="5" fill="{"#fffdf6" if n else "#cfc5ad"}" stroke="{INK}" stroke-width="1.6"/>', text(x+32, y+92, f'{k:03b}', 21, INK if n else '#7d745f')]
-            b += [f'<circle cx="{x+32+(i-(n-1)/2)*28}" cy="{y+37}" r="11" fill="{c}"/>' for i in range(n)]
-    save('5-orders.svg', W, H, b, 'Three rows with eight boxes. With two panels four boxes are empty, with three there is one dot in each box, and with four there are two dots in each box')
+def dots(t, num):
+    s = Sheet(700, 384)
+    a, b, c = PLACE[1, 0, 0], PLACE[0, 1, 0], PLACE[0, 0, 1]
+    s.poly([a, b, c], stroke=BLUE, width=4)
+    for top, foot in ((a, (0, 1, 1)), (b, (1, 0, 1)), (c, (1, 1, 0))):
+        s.line(*top, *PLACE[foot], BLUE, 4)
+    s.ring(350, 240.7, 105, colour=ORANGE, width=4, dash='')
+    for v, (x, y) in PLACE.items():
+        s.dot(x, y, ORANGE if v in OLIVER else INK, 24)
+        s.text(x, y + 6, ''.join(map(str, v)), '#fff', bold=True)
+    return s
 
 
-def plane():
-    W, H = 780, 520
-    cx, cy, R = 390, 316, 262
-    A = {s: (cx+R*cos(radians(t)), cy+R*sin(radians(t))) for s, t in (('100', -90), ('010', 150), ('001', 30))}
-    mid = lambda a, b: ((A[a][0]+A[b][0])/2, (A[a][1]+A[b][1])/2)  # noqa: E731
-    P = {**A, '110': mid('100', '010'), '011': mid('010', '001'), '101': mid('100', '001'), '111': (cx, cy)}
-    b = [f'<rect width="{W}" height="{H}" fill="#4a4844"/>', f'<circle cx="{cx}" cy="{cy}" r="{R/2}" fill="none" stroke="{GLOW}" stroke-width="5"/>']
-    b += [line(*P[a], *P[c], CREAM, 5) for a, _, c in BAD]
-    b += [panel(*P[s], s, 116, '#17181d', False) for s in P]
-    save('5-plane.svg', W, H, b, 'A chalk drawing: a triangle, its three middle lines and a circle. On each line lie three of the seven panels')
+def sign(s, k, x, y, r=13):
+    """The sign of the dot number k."""
+    ring = lambda n, turn=90, q=1.0: [(x + (r if i % 2 == 0 else r * q) * cos(radians(turn + 360 * i / n)), y - (r if i % 2 == 0 else r * q) * sin(radians(turn + 360 * i / n))) for i in range(n)]  # noqa: E731
+    if k == 0:
+        s.dot(x, y, LIT, r)
+    elif k == 1:
+        s.poly(ring(3), '#2f7d4f')
+    elif k == 2:
+        s.poly(ring(4, 45), BLUE)
+    elif k == 3:
+        s.poly(ring(10, 90, .45), ORANGE)
+    elif k == 4:
+        s.path(f'M{x - 4} {y - r}h8v{r - 4}h{r - 4}v8h{4 - r}v{r - 4}h-8v{4 - r}h{4 - r}v-8h{r - 4}z', '#b03a48')
+    elif k == 5:
+        s.ring(x, y, r - 3, colour='#7a4fa3', width=5, dash='')
+    else:
+        s.path(f'M{x} {y + r}C{x - 2 * r} {y - 2} {x - r} {y - 1.4 * r} {x} {y - .45 * r}C{x + r} {y - 1.4 * r} {x + 2 * r} {y - 2} {x} {y + r}Z', INK)
 
 
-def name():
-    W, H = 780, 350
-    b = [dark(W, H, [(400, 170, 250)], 'n')]
-    for k in range(8):
-        x = 62+94*k; b += [dial(x, 78, 38, 200+47*k, not 3 <= k <= 5)]
-    b += [f'<rect x="0" y="128" width="{W}" height="6" fill="#3b3a3c"/>']
-    b += [dunmirra(470, 336, 1.12, -1, -30), lamp(412, 336, 1.2), cat(344, 336, 1.05, '#121318'), person('oliver', 268, 336, 1.12, 1, 62), person('alice', 556, 336, 1.12, -1, 10)]
-    b += [f'<g transform="translate(506 240) rotate(-8)"><rect x="-27" y="-20" width="54" height="36" rx="3" fill="#fffdf6" stroke="{INK}" stroke-width="1.5"/>' + line(-19, -9, 12, -9, RED, 3) + line(-19, 1, 19, 1, SOFT, 2) + '</g>']
-    save('5-name.svg', W, H, b, 'Eight dials in a row, and only the middle ones are in the light. Oliver points at them, Dunmirra stands beside the lamp, Alice holds a card, and the cat sits below the fourth dial')
+def cards(t, num):
+    s = Sheet(700, 290)
+    for i, plane in enumerate(planes()):
+        x, y = (90 + 173 * i, 76) if i < 4 else (177 + 173 * (i - 4), 214)
+        s.add(f'<circle cx="{x}" cy="{y}" r="64" fill="{SAND}" stroke="{INK}" stroke-width="2"/>')
+        for j, v in enumerate(plane):
+            w = radians(90 + 120 * j + 25 * i)
+            sign(s, DOTS.index(v), x + 34 * cos(w), y - 34 * sin(w), 15)
+    return s
 
 
-def still():
-    W, H = 420, 250
-    b = [f'<rect width="{W}" height="{H}" fill="{NIGHT}"/>']
-    b += [panel(80+130*k, 74, s, 112, ON, False) for k, s in enumerate(('110', '101', '011'))]
-    for k in range(8):
-        hit = k in (0, 3, 5, 6); b += [f'<rect x="{14+50*k}" y="156" width="42" height="50" rx="5" fill="{GLOW if hit else "#3d4049"}"/>', text(35+50*k, 188, f'{k:03b}', 18, INK if hit else '#9a958a')]
-    save('play-still.svg', W, H, b, 'Three panels in front, and only four of the eight settings are lit')
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
 
 
-panels()
-orders()
-plane()
-name()
-still()
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip((passage, reach(OLIVER), reach(ALICE), exchange, dots, cards, road), t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)
