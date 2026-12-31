@@ -7,7 +7,7 @@ Tales.start('finger-rod', (box, lang) => {
   const say = el('p', { class: 'say', 'aria-live': 'polite' }), out = el('output');
   const line = (x1, y1, x2, y2, stroke, width, more = {}) => el('line', { x1, y1, x2, y2, stroke, 'stroke-width': width, 'stroke-linecap': 'round', ...more });
   const text = (x, y, s, fill = INK, size = 17, anchor = 'middle') => el('text', { x, y, fill, 'font-size': size, 'text-anchor': anchor }, s);
-  const slide = el('input', { type: 'range', name: 'guess', min: 0, max: 30, step: 1, value: guess, 'aria-label': T('Your guess for the balance point', 'Vạch bạn đoán là điểm giữ thăng bằng'), oninput: () => { guess = +slide.value; draw(); } });
+  const slide = el('input', { type: 'range', name: 'guess', min: 0, max: 30, step: 1, value: guess, 'aria-label': T('Your guess for the balance point', 'Vạch bạn đoán là điểm thăng bằng'), oninput: () => { guess = +slide.value; draw(); } });
   const go = el('button', { type: 'button', onclick: () => {
     if (met()) return;
     const m = point();

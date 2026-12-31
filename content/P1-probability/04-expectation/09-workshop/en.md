@@ -7,7 +7,7 @@ by: "A note in the tea tin"
 
 Mr Edmund had left on the evening ferry, and on the door of his office hung a card: *Open from nine o'clock, on average.* Alice and Oliver carried the brass rod into the kitchen of the tea house. There one has a large table, and nobody minds if something falls down.
 
-So there are three experiments, eight puzzles, and one page for the whole chapter. Guess first each time, and write the guess on paper, for a guess in the head likes to change afterwards. The results of the experiments stand behind the puzzles.
+So there are four experiments, eight puzzles, and one page for the whole chapter. Guess first each time, and write the guess on paper, for a guess in the head likes to change afterwards. The results of the experiments stand behind the puzzles.
 
 ## The laboratory
 
@@ -18,7 +18,7 @@ Take a ruler of 30 centimetres. Stretch out your two forefingers and lay the rul
 What do you think will happen? Try it before you read on.
 
 ::: {.play #finger-rod}
-![Figure 1. A rod under a napkin. The fingers are at the marks 2 and 28, and you see how much of the weight each of them carries.](figs/01-en.svg)
+![Figure 1. A rod under a napkin. The fingers are at the marks 2 and 28. The numbers say how much of the weight each of them carries, and below we see what they are good for.](figs/01-en.svg)
 
 **The covered rod.** Perhaps something lies on the ruler, but a napkin covers it. Where does the rod balance? Choose a mark, and then let the fingers slide until they meet. *On paper:* this is a game for two. One player tapes some coins to a ruler and lays a napkin over it. The other one names a mark, shuts the eyes and slides the fingers together.
 :::
@@ -29,9 +29,9 @@ How do they do this? Take a rod that balances at the mark 12, with the fingers a
 
 $$\text{load on the left}\cdot10=\text{load on the right}\cdot5$$
 
-So the right finger, which is nearer, carries twice as much: two thirds of the rod, and the left finger one third. A finger that carries much is pressed hard and sticks. A finger that carries little can slide. So the far finger moves. It slides until it is a little nearer than the other one, and then it sticks and the other one begins.
+So the right finger, which is nearer, carries twice as much: two thirds of the rod, and the left finger one third. A finger that carries much is pressed hard and sticks. A finger that carries little can slide. So the far finger moves. A finger that is already sliding is held a little less than a finger that rests. For this reason it does not stop at the same distance as the other one, but only when it is a little nearer. Then it sticks, and the other one begins.
 
-Can a finger slide past the balance point? If it stood exactly there, it would carry the whole rod and the other finger nothing. So long before that, it is the other one that slides. The balance point stays between the fingers the whole time, and when they meet, they have caught it. All this holds for two fingers that are equally smooth, and only if you do not hurry.
+Can a finger slide past the balance point? If it stood exactly there, it would carry the whole rod and the other finger nothing. So long before that, it is the turn of the other one to slide. The balance point stays between the fingers the whole time, and when they meet, they have caught it. All this holds for two fingers that are equally smooth, and only if you do not hurry.
 
 ### How heavy is the ruler?
 
@@ -84,7 +84,7 @@ If you have found the best number, two more questions wait. How many slips can b
 2. "Of my hundred umbrellas, 99 cost me less than the average," says a customer. Can this be true? Can it be true for all hundred?
 3. Five couples sit down at a round table with ten chairs, and all ways of sitting have the same weight. How many of the couples sit side by side, on average?
 4. A damage always lies between 0 and 12 pennies. How large can the spread be at most? How large is it if the damage is spread evenly from 0 to 12?
-5. "With me one waits 5 minutes on average," says the baker. "Every second customer waits 12 minutes or longer," says his neighbour. Can both be right?
+5. "With me one waits 5 minutes on average," says the baker. "No, every second customer in your shop waits 12 minutes or longer," says his neighbour. Can both be right?
 6. A garden has 20 square flower beds. Their sides have the mean 3 metres and the spread 1 metre. One bag of seed is enough for one square metre. How many bags does the gardener need?
 7. In each packet of tea lies one of four pictures. All four have the same chance, whatever was in the other packets. How many packets must one open on average until one has all four?
 8. The gentleman at breakfast throws his coin until the first head, but after the third throw he stops in any case, because the tea gets cold. How many throws does he make on average? And does he see more heads or more tails, on average?
@@ -92,21 +92,27 @@ If you have found the best number, two more questions wait. How many slips can b
 ![Figure 5. The table of puzzle 3. The five couples have five colours. In this order two couples sit side by side.](figs/05-en.svg)
 
 ::: {.answers}
-**The experiments.** *The covered rods.* In the play the three rods balance at 15, 10 and 18. The one in Figure 1 is the third: a ruler that weighs 6 coins, with 2 coins on the mark 3 and 4 coins on the mark 30. The pulls about 0 are $2\cdot3+6\cdot15+4\cdot30=216$, and $216:12=18$. You could also have found it before the fingers moved. In Figure 1 the fingers carry $\frac5{13}$ and $\frac8{13}$ of the weight, about 38 and 62 per cent. The two fingers push up what the weights push down, with the same balance point: $\frac5{13}\cdot2+\frac8{13}\cdot28=18$.
+**The experiments.** *The covered rods.* In each case the ruler weighs 6 coins. Rod 1 is the ruler alone and balances at 15. Rod 2 has 3 coins on the mark 0 and balances at 10. Rod 3 is the one in Figure 1. It has 2 coins on the mark 3 and 4 coins on the mark 30. The pulls about 0 are $2\cdot3+6\cdot15+4\cdot30=216$, and $216:12=18$.
+
+You could also have found it before the fingers moved. In Figure 1 the fingers carry $\frac5{13}$ and $\frac8{13}$ of the weight, about 38 and 62 per cent. The two fingers push up what the weights push down, with the same balance point: $\frac5{13}\cdot2+\frac8{13}\cdot28=18$.
 
 *Nine coins.* The fingers meet at 6. The coins pull with $9\cdot6=54$ and the ruler with $6\cdot9=54$.
 
-*The cards.* A match has the chance $\frac1{10}$ at each place, so the price is $10\cdot\frac1{10}=1$ penny. The highest of the first seven cards is equally likely at each of the seven places, so the seventh place has a record with the chance $\frac17$. The price of all records is $1+\frac12+\frac13+\cdots+\frac1{10}\approx2.93$ pennies. With more cards the first price stays, and the second one grows slowly. A computer shuffled twenty rounds for us, with the fixed start number 4. It found 13 matches and 57 records, which is $0.65$ and $2.85$ for each round. This is near the prices and proves nothing. In ten of the twenty rounds there was no match at all.
+*The cards.* A match has the chance $\frac1{10}$ at each place, so the price is $10\cdot\frac1{10}=1$ penny. The highest of the first seven cards is equally likely at each of the seven places, so the seventh place has a record with the chance $\frac17$. The price of all records is $1+\frac12+\frac13+\cdots+\frac1{10}\approx2.93$ pennies. With more cards the first price stays, and the second one grows slowly.
+
+A computer shuffled twenty rounds for us, with the fixed start number 4. It found 13 matches and 57 records, which is $0.65$ and $2.85$ for each round. This is near the prices and proves nothing. In ten of the twenty rounds there was no match at all.
 
 *The slips.* Two slips can be far: 0, 40, and six times 20. A far slip uses at least 400 of the 800, so there is no room for three. This is the promise of Chebyshev, $\frac14$ of eight. All eight slips can be 10 pennies away: four on 10 and four on 30. For one spread the promise says nothing, and here you see why. No slip can lie on 50, because it would need 900 all alone.
+:::
 
+::: {.answers}
 **The puzzles.** 1. The mean is $\frac{60+3\cdot8}{40}=2.1$ pennies. With all tickets he pays 84 pennies and gets things worth 84 pennies. For him there is no chance left, only a cake and three cups of cocoa.
 
 2. Yes. If 99 umbrellas cost nothing and one costs 100 pennies, the average is 1 penny, and 99 lie below it. For all hundred it is impossible: if all weights hang to the left of the finger, the rod tilts.
 
 3. Ask one couple. When one of the two has a chair, 9 chairs are left for the other one, and 2 of them are beside it. The chance is $\frac29$, and five couples give $\frac{10}9\approx1.1$. The couples depend on each other, but the mean does not mind.
 
-4. At most 6. The damage is never more than 6 away from the mark 6, so the mean of $(X-6)^2$ is at most 36. By the short way of 4.5 this mean is the variance plus the square of $\mathbb{E}[X]-6$. So the variance is at most 36 too. The table with 0 and 12, each with $\frac12$, reaches it. Spread evenly, the variance is $\frac{12^2}{12}=12$, and the spread is about $3.5$.
+4. At most 6. The damage is never more than 6 away from the mark 6, so the mean of $(X-6)^2$ is at most 36. Taking 6 away from every value moves the whole rod and does not change the variance. And by the short way of 4.5 a variance is a mean of squares minus a square, so here it is at most 36. The table with 0 and 12, each with $\frac12$, reaches it. Spread evenly, the variance is $\frac{12^2}{12}=12$, and the spread is about $3.5$.
 
 5. No. Waiting times are not below 0, so by Markov the chance of 12 minutes or longer is at most $\frac5{12}$, and this is less than one half.
 
@@ -114,23 +120,23 @@ If you have found the best number, two more questions wait. How many slips can b
 
 7. The first packet always brings a new picture. After that a new one comes with the chance $\frac34$, then $\frac24$, then $\frac14$. The waiting times are $1,\frac43,2,4$, and the means add up to $\frac{25}3\approx8.3$ packets.
 
-8. He always makes the first throw, the second one with the chance $\frac12$ and the third one with the chance $\frac14$. Together this is $1.75$ throws. He sees one head unless all three throws are tails, so the mean of the heads is $1-\frac18=\frac78$. For the tails there remain $1.75-0.875=\frac78$, the same number! At each throw that he makes, a head and a tail have the same chance. So the two means are equal for every rule that ends the game after a fixed number of throws at the latest.
+8. He always makes the first throw, the second one with the chance $\frac12$ and the third one with the chance $\frac14$. Together this is $1.75$ throws. He sees one head unless all three throws are tails, so the mean of the heads is $1-\frac18=\frac78$. For the tails there remain $1.75-0.875=\frac78$, the same number! At each throw that he makes, a head and a tail have the same chance. So the two means are equal for every rule that decides only from the throws already made whether to go on, and that ends the game after a fixed number of throws at the latest.
 :::
 
 ## The notebook of the chapter
 
-| Tale | The question | The answer | Where it stops |
+| Tale | The question | The answer | What to watch |
 |---|---|---|---|
-| 4.1 | What is a fair price? | The point where the weights balance: add value times chance | Without a table there is no price |
+| 4.1 | What is a fair price? | The point where the weights balance: add value times chance | If the hooks have no end, the sum of all pulls, each with a plus, must be finite |
 | 4.2 | What if there are no hooks? | The balance point of a board, by an integral | Some boards have no balance point |
 | 4.3 | What if a number is of both kinds? | Round down to finer and finer marks | Gains and losses must both be finite |
-| 4.4 | Must one know the whole table? | No, means can be added, even if the things depend on each other | It holds for sums, not for squares |
-| 4.5 | How far are the values from the middle? | The spread, the root of the mean squared distance | Two different tables can have the same mean and spread |
+| 4.4 | Must one know the whole table? | Not for a sum: means can be added, even if the things depend on each other | Means may be multiplied only if the things are independent |
+| 4.5 | How far are the values from the mean? | The spread, the root of the mean squared distance | Two different tables can have the same mean and spread |
 | 4.6 | What do two numbers promise? | At a distance of $k$ spreads or more lies at most $\frac1{k^2}$ of the weight | For one table the true chance is often much smaller |
 | 4.7 | May one take the mean first? | For a bowl the result is then too small, or equal | A curve that is bowl and hill has no fixed direction |
 | 4.8 | Can one count a waiting time in another way? | Add the chances that one is still waiting | Only for values that are not below 0 |
 
-Below it stood a poem. The handwriting was Alice's, and the tea stain was Oliver's.
+Below it stood a poem in Alice's handwriting.
 
 ::: {.verse}
 **What Is It Worth?**
@@ -155,9 +161,9 @@ Below it stood a poem. The handwriting was Alice's, and the tea stain was Oliver
 
 In the afternoon all the tables of the chapter lay on the kitchen floor: the umbrellas, the hats, the flowerpots, the letters. "Each question had a table of its own," said Oliver, "and I had to copy every one of them."
 
-Alice had stopped at two of them. Both belonged to the gentleman at breakfast: in one he waits for the first head, and in the other for the first six. Each chance in them is a fixed part of the one before, $\frac12$ in the first table and $\frac56$ in the second. It was one table, written with two numbers.
+Alice had stopped at two of them. Both belonged to the gentleman at breakfast: in one he waits for the first head, and in the other for the first six. Each chance in them is a fixed part of the one before, $\frac12$ in the first table and $\frac56$ in the second. It was the same table, written with two different numbers.
 
-Outside somebody was hammering. At the lot house they were putting up a hook, and on the hook they hung a crown. A clerk carried a large urn through the door, very carefully, with 500 names in it. Every morning one name was to be drawn and put back again, and whoever it belonged to would be king for a day. Oliver's name was in there too.
+Outside somebody was hammering. A crown was being hung up at the lot house, for a new game. In a large urn there are 500 names. Every morning a clerk draws one of them and puts it back, and this person is king for a day. Oliver's name was in the urn too.
 
 ![Figure 6. The crown on its hook, and the clerk with the urn.](figs/06-en.svg)
 

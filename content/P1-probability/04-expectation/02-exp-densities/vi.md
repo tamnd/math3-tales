@@ -69,7 +69,7 @@ Dấu $\int$ là chữ S kéo dài, chữ đầu của "summa", tiếng Latinh n
 
 ## Ba chỗ không giống nhau
 
-Vậy một tấm ván có ba chỗ đáng để ý: chỗ dày nhất, chỗ chia đôi số gỗ, và chỗ giữ thăng bằng. Khi nói "thường thì", người ta hay lẫn chỗ nọ với chỗ kia. Với cái nêm, ba chỗ ấy là 0; $17{,}6$ và 20.
+Vậy một tấm ván có ba chỗ đáng để ý: chỗ dày nhất, chỗ chia đôi số gỗ, và điểm thăng bằng. Khi nói "thường thì", người ta hay lẫn chỗ nọ với chỗ kia. Với cái nêm, ba chỗ ấy là 0; $17{,}6$ và 20.
 
 ![Hình 4. Tấm ván phẳng, cái nêm, và tấm ván có đuôi dài. Ngón tay chỉ trung bình, đường gạch đứt chia số gỗ thành hai nửa bằng nhau.](figs/04-vi.svg)
 

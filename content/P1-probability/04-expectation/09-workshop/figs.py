@@ -25,7 +25,7 @@ TEXT = {
         coins='3 đồng xu', ruler='cây thước: 6 đồng xu', dist=['10 vạch', '5 vạch'], sums='3 · 10 = 6 · 5',
         place='chỗ', match='đúng chỗ', record='kỷ lục', far='xa', urn='500 cái tên', house='Nhà rút thăm', king='làm vua một ngày',
         titles=['Cây thước phủ khăn nằm trên hai ngón tay ở vạch 2 và vạch 28, mang 38 và 62 phần trăm trọng lượng',
-                'Bên trên, thước không nằm trên một ngón tay ở vạch 15. Bên dưới, có 3 đồng xu ở vạch 0, ngón tay ở vạch 10',
+                'Bên trên, cây thước chưa dán gì nằm trên một ngón tay ở vạch 15. Bên dưới, có 3 đồng xu ở vạch 0, ngón tay ở vạch 10',
                 'Các lá bài 3, 2, 7, 1, 5, 9, 4, 8, 10, 6 xếp một hàng. Đúng chỗ: 2, 5, 8. Kỷ lục: 3, 7, 9, 10',
                 'Các mảnh giấy xếp chồng: ba mảnh ở 10, hai mảnh ở 20, ba mảnh ở 30, không có mảnh nào ở 0, 40 và 50',
                 'Bàn tròn mười ghế với năm màu. Có hai cặp cùng màu ngồi cạnh nhau',

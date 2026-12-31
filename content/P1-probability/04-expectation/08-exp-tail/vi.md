@@ -114,7 +114,7 @@ Cái bảng lúc nãy ghi cả những số tiền mà không cái hòm nào tr�
 
 Người lạ không chịu bán trò chơi của mình với giá 11 xu. Ông Edmund xếp giấy tờ vào cặp. Chuyến phà của ông phải cập bến lúc chín giờ, tức là trung bình thì chín giờ hai mươi nó sẽ tới.
 
-Ông để lại thanh đồng cho Alice và Oliver. Các vạch trên đó đã bị móc cọ mòn hết, không có bảng nào kèm theo, và một đầu nặng hơn đầu kia. Oliver nhắm mắt, đặt nó lên hai ngón tay, chỗ nào cũng được. Không nhìn và không tính, các ngón tay của bạn có tìm ra điểm giữ thăng bằng của một thanh như thế không?
+Ông để lại thanh đồng cho Alice và Oliver. Các vạch trên đó đã bị móc cọ mòn hết, không có bảng nào kèm theo, và một đầu nặng hơn đầu kia. Oliver nhắm mắt, đặt nó lên hai ngón tay, chỗ nào cũng được. Không nhìn và không tính, các ngón tay của bạn có tìm ra điểm thăng bằng của một thanh như thế không?
 
 ## Bí mật toán học
 

@@ -1,5 +1,5 @@
 ---
-title: Điểm giữ thăng bằng
+title: Điểm thăng bằng
 form: 2
 quote: "Cái gì cũng phải cân hai lần. Nếu hai lần ra như nhau thì có một lần thừa, chỉ là không ai biết lần nào."
 by: "Ông Edmund, dặn người thư ký mới"
@@ -112,7 +112,7 @@ Ta cũng có thể cộng theo từng chiếc ô: một trăm dòng, mỗi dòng
 
 Vị khách tiếp theo là một ông sáng nào cũng tung đồng xu trong bữa điểm tâm cho đến khi gặp mặt ngửa đầu tiên, và cứ mỗi lần tung thì mất 1 xu. Ông muốn mua bảo hiểm cho những xu ấy. Ông tung đúng một lần với xác suất $\frac12$. Muốn tung đúng hai lần thì lần đầu phải sấp, lần sau phải ngửa, tức là một nửa của một nửa, $\frac14$. Đúng ba lần thì $\frac18$, và cứ như vậy, không có số lần nào là cuối cùng. Thanh đồng cho ông khách này có móc ở mọi số nguyên từ 1 trở đi, và nó xuyên qua tường sang phòng kế toán.
 
-Một thanh dài vô tận liệu có điểm giữ thăng bằng không? Ở Hình 3, ta đo sức kéo từ chỗ ngón tay. Bây giờ chưa biết ngón tay phải đặt ở đâu, nên ta đo từ vạch 0: vị trí nhân trọng lượng. Các xác suất cộng lại là 1, nên theo quy tắc trên, tổng các sức kéo này chính là trung bình. Cái móc ở vạch $k$ góp $k$ nhân $\frac1{2^k}$. Ta thử cộng những cái móc đầu tiên:
+Một thanh dài vô tận liệu có điểm thăng bằng không? Ở Hình 3, ta đo sức kéo từ chỗ ngón tay. Bây giờ chưa biết ngón tay phải đặt ở đâu, nên ta đo từ vạch 0: vị trí nhân trọng lượng. Các xác suất cộng lại là 1, nên theo quy tắc trên, tổng các sức kéo này chính là trung bình. Cái móc ở vạch $k$ góp $k$ nhân $\frac1{2^k}$. Ta thử cộng những cái móc đầu tiên:
 
 | Số móc đã cộng | 1 | 2 | 3 | 5 | 10 |
 |---|---:|---:|---:|---:|---:|
@@ -135,7 +135,7 @@ Ngoặc nào cũng lớn hơn $\frac12$, vì trong ngoặc không số nào nh�
 
 Nếu trên thanh có cả phần được lẫn phần mất thì còn rắc rối hơn. Giả sử số tiếng nấc là số lẻ thì cụ được trả mỗi tiếng 1 xu, còn là số chẵn thì cụ phải trả mỗi tiếng 1 xu. Khi ấy các mảnh là $+\frac12$, $-\frac13$, $+\frac14$, $-\frac15$, và cứ thế tiếp. Máy tính cộng theo đúng thứ tự ấy thì được khoảng $0{,}31$. Rồi nó cứ lấy hai khoản được mới đến một khoản mất, không bỏ sót khoản nào, và được khoảng $0{,}65$. Một cái giá thì không thể tùy vào thứ tự cộng.
 
-Vì thế có một điều kiện, ông Edmund đóng khung treo hẳn lên tường. Hãy đổi mọi dấu trừ thành dấu cộng, rồi cộng các sức kéo ở cả hai phía của số 0. Tổng ấy phải hữu hạn. Khi ấy cộng theo thứ tự nào cũng như nhau, và có đúng một điểm giữ thăng bằng. Câu vừa rồi ta tạm tin, chưa chứng minh. Đó là một định lý về những tổng vô hạn. Chứng minh thuộc về giải tích, môn có một tập riêng trong bộ truyện này, tên tắt là N1. Bảng chỉ có hữu hạn cái móc thì không phải lo, vì tổng hữu hạn cộng theo thứ tự nào cũng vậy.
+Vì thế có một điều kiện, ông Edmund đóng khung treo hẳn lên tường. Hãy đổi mọi dấu trừ thành dấu cộng, rồi cộng các sức kéo ở cả hai phía của số 0. Tổng ấy phải hữu hạn. Khi ấy cộng theo thứ tự nào cũng như nhau, và có đúng một điểm thăng bằng. Câu vừa rồi ta tạm tin, chưa chứng minh. Đó là một định lý về những tổng vô hạn. Chứng minh thuộc về giải tích, môn có một tập riêng trong bộ truyện này, tên tắt là N1. Bảng chỉ có hữu hạn cái móc thì không phải lo, vì tổng hữu hạn cộng theo thứ tự nào cũng vậy.
 
 ## Con đường đã đi
 
