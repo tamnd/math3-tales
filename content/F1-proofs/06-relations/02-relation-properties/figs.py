@@ -22,7 +22,7 @@ TEXT = {
         names=['phản xạ', 'đối xứng', 'bắc cầu'], notes=['chấm nào cũng có vòng', 'có đi có về', 'có cả mũi tên thẳng'], hat='mũ nào cũng cỡ 52', cm='cm', of=['60', '12', '3'],
         row=['60 = 5 thanh 12', '12 = 4 thanh 3', 'vậy 60 = 5 · 4 thanh 3'], table='bàn', watch='bác gác đêm xách đèn', out='không bàn, không mũi tên',
         sym='đối xứng', nsym='không đối xứng', anti='phản đối xứng', nanti='không phản đối xứng', ex=['"bằng"', '"chia hết"', '"sinh cùng tháng"', '"quen mặt", thứ Hai'],
-        q='câu hỏi về mọi phần tử', no='"không"', yes='"có"', one='một trường hợp trái ngược', reason='một lý do đúng cho tất cả', more=['Nghìn trường hợp thuận', 'cũng chưa chứng minh gì.'], given=['Lấy phần tử bất kỳ, chỉ dùng', 'điều mà chữ "nếu" cho.'],
+        q='câu hỏi về mọi phần tử', no='"không"', yes='"có"', one='một phản ví dụ', reason='một lý do đúng cho tất cả', more=['Nghìn trường hợp thuận', 'chưa chứng minh được gì.'], given=['Lấy phần tử bất kỳ, chỉ dùng', 'điều mà chữ "nếu" cho.'],
         titles=['Ba hình vẽ bằng chấm và mũi tên: những cái vòng, những mũi tên đi và về, một chuỗi có mũi tên đi thẳng',
                 'Chín người ngồi trên ghế băng, đầu to dần, ai cũng đội mũ cùng một cỡ',
                 'Một thanh dài 60, bên dưới là năm thanh 12, dưới nữa là hai mươi thanh 3',
