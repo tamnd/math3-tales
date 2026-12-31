@@ -1,268 +1,168 @@
 ---
 title: Sàn nhà thiếu một viên gạch
+form: 2
+quote: "Tôi đã quyết định cột đèn đứng ở đâu. Tôi đã quyết định việc này mười một lần."
+by: "Ông giữ đèn"
 ---
 
-::: sofar
-**Chuyện đã qua.** Tuyến tàu leo lên một vách đá, bên cạnh một cầu thang dài, và thanh chắn chỉ mở khi bậc nào cũng sáng đèn. Ngọn đèn nào cũng có một bàn tay nhỏ bằng đồng để thắp ngọn kế tiếp. Tối Chủ nhật, ánh sáng đã tự leo từ mặt đất lên đến bậc 63 rồi dừng lại. Bậc tiếp theo là một chiếu nghỉ, và ngọn đèn ở đó chưa có chỗ đứng. Oliver, Alice và giáo sư Abel lên xem sao.
+Oliver đã đếm số khối đá của cầu thang ba lần, và được ba đáp số. Ở bậc $1$ có một khối, ở bậc $2$ có hai khối, ở bậc $3$ có ba khối, cứ thế cho đến bậc $100$. Lần nào cũng vậy, đếm đến một chỗ nào đó là cậu hắt hơi. "Thế thì phải đếm lại," cậu nói, rồi ngước nhìn vách đá, mặt không vui.
+
+Alice thì ngồi lại trong bếp ông giữ đèn với một bát đường viên. Cô bé xếp một cầu thang nhỏ từ bậc $1$ đến bậc $5$, rồi xếp thêm một cái y như thế. Cô lật ngược cái thứ hai và đẩy sát vào cái thứ nhất.
+
+![Hình 1. Hai cầu thang, mỗi cái đến bậc 5. Ghép lại thì thành một bức tường không có khe hở.](figs/01-vi.svg)
+
+Hai cái khớp nhau. Chỗ nào cầu thang thứ nhất có một viên thì cầu thang thứ hai có năm, chỗ nào cái thứ nhất có hai thì cái thứ hai có bốn, nên cột nào cũng cao sáu viên. Bức tường rộng $5$, cao $6$, tức là $30$ viên, và một cầu thang là một nửa, $15$ viên. Với cầu thang trong vách đá, bức tường rộng $100$ và cao $101$. Vậy cầu thang có $100\cdot101/2=5050$ khối đá, và chẳng ai phải hắt hơi.
+
+::: {.verse}
+**Cầu thang lộn ngược**
+
+| Một cầu thang, mép răng cưa,
+| Đếm đi đếm lại vẫn chưa rõ gì.
+| Lấy cầu thang nữa, giống y,
+| Quay đầu xuống đất, ghép thì vừa nhau.
+| Ngang nhân với dọc, rồi sau
+| Chia đôi là được, cần đâu đếm từng.
 :::
 
-"Đừng giẫm lên cát," có tiếng người nói. "Mép cũng đừng. Và đừng dựa vào ngọn đèn."
+Với cầu thang lên đến bậc $n$, bức tường rộng $n$ và cao $n+1$. Khẳng định khi ấy là $1+2+\dots+n=\frac{n(n+1)}2$.
 
-Thế là cả ba dừng ở bậc sáu mươi ba, chen nhau trên một bậc, như gà đậu trên sào.
+## Chỉ phần mới thêm vào
 
-Chiếu nghỉ rộng bằng một căn phòng. Phía trong là vách đá, phía ngoài là lan can, còn ở chỗ đáng lẽ là nền nhà thì chỉ có một lớp cát ướt phẳng lì. Bác thợ lát nền đang quỳ trên cát. Bác buộc hai miếng da ở đầu gối và giắt bút chì ở cả hai tai. Bác đã căng dây kẻ vạch, tám hàng dọc, tám hàng ngang, thành sáu mươi tư ô, và ô nào cũng trống. Chỉ có một hàng dấu chân mèo đi ngang qua, thẳng một mạch từ bên này sang bên kia.
+Không phải lúc nào ta cũng có sẵn một bức tranh hay như thế. Nhưng còn một cách khác để biết chắc. Trên cầu thang trong vách đá, bậc nào cũng có một ngọn đèn, và khi đèn đã nóng thì cánh tay đồng của đèn thắp ngọn kế. Vậy cả dãy sẽ cháy nếu chắc chắn được hai điều: ngọn đầu cháy, và *nếu* một ngọn cháy thì ngọn kế cũng cháy. Chứng minh kiểu này là chứng minh bằng **quy nạp**.
 
-"Cậu kia cũng chẳng hỏi bác câu nào," bác nói.
+Ta treo ở bậc $n$ khẳng định về cầu thang lên đến bậc $n$. Đến bậc $1$ thì có một khối đá, và $\frac{1\cdot2}2=1$. Ngọn đèn đầu cháy.
 
-Ngọn đèn dựa vào vách đá. Nó cao hơn những ngọn khác, và cái chốt lẫn bàn tay của nó đều gắn trên những thanh đồng dài kéo ra được, vì chiếu nghỉ thì rộng.
+Về cánh tay, giả sử khẳng định đúng cho cầu thang đến bậc $5$, tức là có $15$ khối. Có phải đếm lại từ đầu cầu thang đến bậc $6$ không? Không, chỉ có một cột mới gồm sáu khối, và $15+6=21$. Khẳng định cũng hứa $\frac{6\cdot7}2=21$.
 
-"Sao bác chưa lát ạ?" Oliver hỏi.
+![Hình 2. Từ bậc 5 sang bậc 6. Những khối nhạt màu đã đếm rồi, chỉ cộng thêm cột mới.](figs/02-vi.svg)
 
-Bác thợ rút cây bút chì ở tai trái, chỉ vào ngọn đèn. "Tại nó. Chân nó phải bắt vít xuống đá. Mất đúng một ô, và ô ấy không đặt gạch được. Cứ bảo bác ô nào thì bác lát. Bác hỏi từ thứ Năm đến giờ."
+Từ bậc $k$ nào cũng làm được như thế. *Nếu* cầu thang đến bậc $k$ có $\frac{k(k+1)}2$ khối thì cột mới mang thêm $k+1$ khối, và
 
-"Bác hỏi ai ạ?"
+$$\frac{k(k+1)}2+(k+1)=\frac{k(k+1)+2(k+1)}2=\frac{(k+1)(k+2)}2.$$
 
-Bác chỉ lên vách. Ở đó thò ra một cái phễu đồng, trong phễu cắm một cái còi. Đó là ống nói, và nó chạy dọc cầu thang xuống tận ghế của ông Ixvern.
+Đó là điều khẳng định nói về bậc $k+1$. Vậy cánh tay hoạt động ở mọi bậc, và mọi ngọn đèn đều cháy. Trong phép cộng ấy, ta không phải động đến phần cũ. Giả thiết quy nạp, tức là phần "nếu", đã lo xong, và ta chỉ phải làm với phần mới thêm vào.
 
-Oliver rút còi ra rồi thổi vào ống. Tít dưới xa có tiếng còi kêu. Rồi có người ho, nghe gần đến nỗi Alice phải ngó ra sau ngọn đèn.
+Giáo sư Abel viết cái khuôn ấy lên tường bếp thành bốn dòng.
 
-"Ngọn ở chiếu nghỉ à?" giọng ông Ixvern nói. "Ở trong góc. Phía trong, bên trái, cho khỏi ai va vào."
+1. Nói ra khẳng định cho số $n$, và nói rõ kể từ số nào.
+2. Thử ở số đầu tiên.
+3. Viết ra điều được dùng, là khẳng định cho $k$, và điều phải có, là khẳng định cho $k+1$.
+4. Đi từ điều nọ đến điều kia, và nói rõ đã dùng khẳng định cho $k$ ở chỗ nào.
 
-"Có thế thôi mà," Oliver nói.
+Nếu dòng 4 không hề dùng đến khẳng định cho $k$ thì hoặc không cần quy nạp, hoặc có chỗ nào đó sai. Theo khuôn này, họ làm thêm ba khẳng định nữa. Lần nào câu hỏi cũng là một: đi từ $k$ sang $k+1$ thì có gì mới?
 
-## Hai mươi mốt viên thước thợ
+| Khẳng định | Ngọn đèn đầu | Phần mới | Vì sao khớp |
+|---|---|---|---|
+| Tổng $n$ số lẻ đầu tiên là $n^2$ | $1=1^2$ | số lẻ $2k+1$ | $k^2+2k+1=(k+1)^2$ |
+| $1+2+4+\dots+2^n$ bằng $2^{n+1}-1$ | $1=2-1$ | số $2^{k+1}$ | hai lần $2^{k+1}$ là $2^{k+2}$, còn $-1$ thì giữ nguyên |
+| $4^n-1$ chia hết cho $3$ | $4^0-1=0$ | ba lần $4^k$ | $4^{k+1}-1=3\cdot4^k+(4^k-1)$, và cả hai phần đều chia hết cho $3$ |
 
-Gạch xếp bên cầu thang, bảy chồng, mỗi chồng ba viên. Mỗi viên to bằng ba ô, và gập góc ở giữa, y như cái thước vuông của thợ mộc.
+Khẳng định đầu tiên còn nhìn thấy được. Một số lẻ những ô vuông nhỏ xếp thành một chữ L, ôm vừa quanh một hình vuông và biến hình vuông ấy thành hình vuông kế tiếp.
 
-"Gạch thước thợ," bác thợ nói.
+![Hình 3. Năm số lẻ đầu tiên xếp thành những chữ L: 1, 3, 5, 7 và 9 ô vuông nhỏ làm nên hình vuông 5 nhân 5.](figs/03-vi.svg)
 
-"Viên nào cũng thế ạ?" Alice hỏi.
+## Mọi chiếc mũ đều cùng màu
 
-"Loại này rẻ. Có ai khác mua đâu."
+Đến lượt Oliver muốn chứng minh một điều của riêng mình. *Trong bất cứ chồng mũ nào, tất cả các mũ đều cùng màu.* Với chồng một chiếc thì đúng, vậy ngọn đèn đầu cháy. Giả sử điều ấy đúng với các chồng $k$ chiếc, và lấy một chồng $k+1$ chiếc. Để chiếc đầu sang một bên. Còn lại $k$ chiếc, nên chúng cùng màu. Trả chiếc đầu về chỗ, rồi để chiếc cuối sang một bên. Lại có $k$ chiếc cùng màu. Những chiếc ở giữa có mặt cả hai lần, nên chiếc đầu và chiếc cuối cùng màu với những chiếc ở giữa, và tất cả đều giống nhau.
 
-Oliver đang tính. "Sáu mươi tư ô, một ô cho đèn. Còn sáu mươi ba. Hai mươi mốt viên, mỗi viên ba ô, là sáu mươi ba. Vừa khít!"
+Trên móc đang treo chiếc mũ nâu của ông giữ đèn, và ngay cạnh đó là chiếc mũ xanh của Oliver. Vậy một trong những dòng ở trên phải sai. Dòng nào?
 
-"Vừa trên giấy," bác thợ nói. "Cái nền lần trước của bác cũng vừa trên giấy. Bây giờ ếch ở trong đó." Nhưng bác đã quỳ từ thứ Năm, nên bác cho cậu mượn hai miếng da buộc gối.
+Những dòng ấy nhắc đến các chiếc mũ ở giữa. Trong chồng ba chiếc thì có một chiếc như thế, và lý lẽ ổn. Trong chồng hai chiếc thì không có chiếc nào. Bỏ chiếc đầu thì chỉ còn chiếc cuối, bỏ chiếc cuối thì chỉ còn chiếc đầu, và không có gì nối hai chiếc ấy với nhau.
 
-Chín giờ, Oliver còn thừa một ô ở giữa, mà chẳng viên nào chỉ có một ô. Cậu nhấc hết lên. Mười giờ, cậu thừa hai ô, hai ô ấy lại còn không nằm cạnh nhau. Đến trưa thì cậu ngồi thẳng dậy. Hai mươi mốt viên gạch nằm trên cát, không hở một khe, và phía trong, bên trái, còn trống đúng một ô. Cả hai tai cậu đều có cát.
+![Hình 4. Ba chiếc mũ thì có một chiếc ở giữa, nối hai nhóm lại. Hai chiếc mũ thì không chiếc nào nằm trong cả hai nhóm.](figs/04-vi.svg)
 
-"Hừm," bác thợ nói. Với bác, thế là khen nhiều lắm rồi.
+Vậy cánh tay từ đèn số $1$ sang đèn số $2$ bị gãy, còn mọi cánh tay sau đó vẫn tốt. Chỉ thế thôi cũng đủ để từ số $2$ trở đi tất cả tối om. Bước quy nạp phải thực hiện được với mọi $k$ kể từ ngọn đèn đầu, và $k$ nhỏ nhất chính là số nên thử.
 
-Rồi cái còi kêu.
+## Cái sàn không lần nào giống lần nào
 
-"Ông vừa nghĩ lại," ông Ixvern nói. "Trong góc là ngọn đèn cũ. Ngọn này đứng cạnh lan can. Ô thứ ba từ bên trái sang. Ông vẫn treo áo lên nó mà."
+Trên cao, cầu thang có một chiếu nghỉ với cái sàn $8$ nhân $8$ ô vuông. Một cột đèn sẽ đứng trên một trong các ô ấy. Còn $63$ ô kia phải lát gạch, mà ông giữ đèn chỉ có một loại: gạch chữ L, mỗi viên gồm ba ô vuông. Ông có $21$ viên, và $3\cdot21=63$.
 
-Oliver nhìn ô thứ ba từ bên trái sang. Trên đó có một viên gạch. Cậu nhấc nó lên, và bây giờ có ba ô trống. Một ô cho đèn. Còn thừa hai ô, và ô thứ ba mà chúng cần thì nằm tít ở đầu kia chiếu nghỉ.
+Ông cũng đã quyết định cột đèn đứng ở đâu. Đến tối ông quyết định lại, và đó là một ô khác.
 
-![Hình 1. Nền nhà của Oliver đúng cho ô trong góc. Bây giờ ngọn đèn lại muốn đứng cạnh lan can.](figs/1-landing.svg)
+Số viên vừa đủ không có nghĩa là xếp được. Oliver thử với cột đèn đứng ở một chỗ. Cuối cùng còn ba ô chưa lát, mỗi ô ở một góc sàn, còn cậu thì cầm một viên gạch không biết đặt vào đâu. Vừa lúc đó ông giữ đèn bước vào, và ông đã đổi ý.
 
-"Có đẩy nó sang đây được không ạ?" cậu hỏi.
+![Hình 5. Chiếu nghỉ, cột đèn, và một viên gạch chữ L. Cột đèn có thể đứng ở ô bất kỳ trong 64 ô.](figs/05-vi.svg)
 
-"Chưa thấy thước thợ nào duỗi được đến thế," bác thợ nói.
+Cứ thử mãi thì không xong, vì có đến $64$ chỗ cho cột đèn. Alice bắt đầu với một cái sàn nhỏ đến mức chẳng thể hỏng được. Sàn $2$ nhân $2$ có cột đèn thì còn ba ô, và ba ô ấy làm thành một chữ L. Một viên gạch là xong, cột đèn đứng ở đâu cũng vậy.
 
-Thế là Oliver nhấc cả hai mươi mốt viên lên và làm lại từ đầu.
+Tiếp theo là sàn $4$ nhân $4$. Cô cắt sàn làm bốn phần, mỗi phần $2$ nhân $2$. Cột đèn đứng trong một phần, nên phần ấy đã là một cái sàn nhỏ thiếu một ô. Ba phần kia còn nguyên. Làm sao để mỗi phần ấy cũng thiếu một ô? *Bạn hãy nghĩ một lát trước khi xem hình.*
 
-## Alice làm cho nó nhỏ đi
+![Hình 6. Một viên gạch chữ L đặt quanh tâm lấy của mỗi phần còn nguyên một ô. Bây giờ cả bốn phần đều thiếu một ô.](figs/06-vi.svg)
 
-Khá lâu rồi Alice không nói gì. Cô đã xin một viên gạch. Ở bậc sáu mươi ba, cô dùng đầu cùn của cây bút chì vẽ lên tuyết bốn ô, hai nhân hai.
+Ta đặt một viên gạch quanh tâm, sao cho viên ấy phủ một ô của mỗi phần còn nguyên. Khi đó có bốn cái sàn $2$ nhân $2$, cái nào cũng thiếu một ô, mà những cái như thế thì ta biết làm rồi. Tất cả là $1+4\cdot1=5$ viên.
 
-"Đèn đứng ở đâu ạ?" cô hỏi giáo sư.
+Sàn $8$ nhân $8$ cũng được cắt như vậy thành bốn phần $4$ nhân $4$. Một viên đặt quanh tâm, và mỗi phần là một cái sàn ta làm được với $5$ viên. Cộng lại là $1+4\cdot5=21$. Đó là cánh tay: *nếu* làm được mọi cái sàn có cạnh $2^k$, với ô thiếu nằm ở bất cứ đâu, thì làm được mọi cái sàn có cạnh dài gấp đôi.
 
-Ông đặt ngón tay vào một trong bốn ô. Cô đặt viên gạch lên ba ô còn lại.
+| Cạnh của sàn | Số ô phải lát | Số viên gạch |
+|---:|---:|---:|
+| $2$ | $4-1=3$ | $1$ |
+| $4$ | $16-1=15$ | $1+4\cdot1=5$ |
+| $8$ | $64-1=63$ | $1+4\cdot5=21$ |
+| $16$ | $256-1=255$ | $1+4\cdot21=85$ |
 
-"Bây giờ thì sao ạ?"
+![Hình 7. Cả chiếu nghỉ với 21 viên gạch, lát theo quy tắc trên. Viên đậm màu nhất được đặt đầu tiên.](figs/07-vi.svg)
 
-Ông chọn ô khác. Cô xoay viên gạch. Ông thử cả bốn ô, lần nào cũng chỉ một viên, xoay một cái, là xong.
+## Hứa nhiều hơn
 
-"Chẳng có gì cả," Alice nói, gần như thất vọng.
+Lúc đầu Oliver chỉ muốn hứa ít thôi. Cậu định nói là làm được nếu cột đèn đứng ở giữa, tức là ở một trong bốn ô quanh tâm. Nghe có vẻ dễ hơn. Nhưng hãy nhìn các phần sau lần cắt đầu tiên. Trong phần nào ô thiếu cũng nằm ở góc, mà lời hứa của cậu không nói gì về góc, nên cậu chẳng có gì để dùng.
 
-"Thế thì vẽ cái to hơn đi," giáo sư nói.
+Alice đã hứa cho *mọi* vị trí. Cô phải chứng tỏ nhiều hơn, nhưng trong bước quy nạp cô cũng được dùng nhiều hơn. Khi làm quy nạp, khẳng định rộng hơn có khi lại dễ hơn, vì khẳng định cho $k$ chính là thứ ta có trong tay để làm việc.
 
-Cô vẽ mười sáu ô, bốn nhân bốn, rồi lấy thêm bốn viên gạch. Giáo sư giật một chiếc cúc áo khoác đặt lên một ô. Một lúc lâu Alice chỉ nhìn. Rồi cô kẻ một vạch dọc và một vạch ngang chính giữa, thế là thành bốn miền nhỏ, miền nào cũng hai nhân hai.
+## Con đường đã đi
 
-"Miền này thì cháu làm được," cô nói và chỉ vào miền có chiếc cúc. "Nó thiếu một ô nên đặt vừa một viên. Nhưng ba miền kia đầy quá. Có bốn ô, mà bốn thì không chia hết cho ba."
+![Hình 8. Cái gì nằm trên cái gì. Hai ý của câu chuyện này nói về bước quy nạp, và một ý nói về khẳng định.](figs/08-vi.svg)
 
-"Cháu muốn ở đó có gì?" giáo sư hỏi.
+::: {.verse}
+**Ô nào cũng được**
 
-"Mỗi miền một chiếc cúc ạ. Bớt đi một ô, ô nào cũng được. Thế thì cháu làm được hết."
+| Ông ưng chỗ nọ, chỗ kia,
+| Sàn đem cắt bốn, cứ chia dần dần.
+| Viên đầu đặt giữa, một lần
+| Cắn ba phần vẹn, mỗi phần một nơi.
+| Phần nào cũng thiếu ô rồi,
+| Lại đem cắt bốn, lại ngồi lát thêm.
+:::
 
-"Ông cũng muốn giúp lắm," giáo sư nói, "nhưng mấy chiếc cúc còn lại thì ông đang cần."
-
-Bạn giúp cô được đấy. Hãy vẽ mười sáu ô, đặt một đồng xu lên một ô, rồi kẻ hai vạch. Có ba miền thừa một ô, và bớt ô nào cũng được. Không còn đồng xu nào nữa. Nhưng Alice vẫn còn đủ gạch, chưa đặt viên nào. Bạn sẽ đặt viên đầu tiên ở đâu?
-
-Phía sau họ, Oliver rên lên. "Thừa một ô! *Lại* thừa một ô!"
-
-Alice nhìn chỗ hai vạch cắt nhau. Cả bốn miền gặp nhau ở đó. Một viên gạch có ba ô, và có đúng ba miền. Cô đặt viên gạch vào chính giữa, góc của nó nằm ngay chỗ hai vạch cắt nhau, để nó lấy của mỗi miền không có cúc một ô.
-
-"Bây giờ miền nào cũng mất một ô rồi," cô nói.
-
-Rồi cô đặt bốn viên còn lại, cạch, cạch, cạch, cạch, gần như không cần nhìn.
-
-"Oliver," cô gọi. "Cậu đang làm cho ô nào thế?"
-
-"Ô thứ ba từ bên trái, cạnh lan can!"
-
-"Thế thì ít quá. Làm cho tất cả các ô đi."
-
-## Một ô thì ít quá
-
-Oliver buông viên gạch xuống. "*Một* ô tớ còn chưa làm nổi," cậu nói, "mà cậu đòi cả sáu mươi tư?"
-
-"Vì chỉ có một nên cậu mới kẹt. Cậu làm được ô trong góc thì cậu có ô trong góc, hết. Còn nếu ô *nào* cậu cũng làm được, thì thiếu ô nào cậu cũng dùng được nó. Xem này." Cô nhấc năm viên gạch lên. "Cậu muốn đặt cúc ở đâu cũng được."
-
-Cậu đặt nó sát mép, vẻ rất ranh mãnh. Cô đặt viên đầu tiên vào chính giữa, chỗ khuyết quay về phía chiếc cúc. Cậu nhìn bốn viên kia lần lượt vào chỗ. Rồi cậu nhìn qua đầu cô, về phía chiếu nghỉ, tám hàng dọc, tám hàng ngang, và ai cũng thấy là cậu đang cắt nó làm tư.
-
-"Cái kia là bốn cái của cậu," cậu nói. "Một miền có đèn. Nếu tớ đặt viên đầu tiên vào chính giữa thì ba miền kia mỗi miền mất một ô. Miền nào cũng là bốn nhân bốn thiếu một ô. Mà cái đó thì cậu làm được. Thiếu ở đâu cũng được!"
-
-"Thiếu ở đâu cũng được."
-
-"Mà mười sáu nhân mười sáu là bốn cái *của tớ*!" Cậu nói mỗi lúc một to. "Rồi lại bốn cái như thế! Lại là mấy ngọn đèn rồi! Cỡ này được thì cỡ kế tiếp cũng được!" Bỗng cậu im bặt và nhìn xuống chân mình. "Còn cái đầu tiên," cậu nói, "là hai nhân hai. Một viên. Que diêm đấy. Tớ có quên đâu."
-
-"Tớ đã nói gì đâu," Alice nói.
-
-Cái còi kêu.
-
-"Chuyện ngọn đèn ấy mà," ông Ixvern nói. "Hồi trước trên đó có một cái ghế dài. Đèn đứng cạnh ghế. Ông hỏi cô Vernaxa rồi, cô ấy nhớ cái ghế. Hàng thứ ba từ trong ra, ô thứ sáu từ bên trái sang."
-
-Lần này Oliver chẳng buồn thở dài. Cậu nhấc hết những viên đã đặt. "Phía trong, bên phải," cậu nói, rồi lội vào cát, đặt một viên ngay giữa chiếu nghỉ trống trơn, chỗ khuyết quay về miền ấy. Trông nó hơi bơ vơ.
-
-"Bắt đầu thế đấy à?" bác thợ nói. "Từ *giữa* ra?"
-
-"Bây giờ là bốn cái nền ạ," Oliver nói. "Nền nào cũng bị lấy mất một ô. Rồi lại đặt vào giữa."
-
-Bác nghiêng đầu sang bên này nhìn, rồi nghiêng sang bên kia. Rồi bác chìa tay đòi lại hai miếng da. Bác đặt bốn viên tiếp theo vào giữa bốn miền. Từ đó bác không ngẩng lên nữa, vì bây giờ chỉ còn toàn những khối bốn ô, khối nào cũng khuyết một ô, và mỗi khối vừa một viên. Ấm nước chưa kịp sôi thì bên cầu thang đã hết sạch gạch.
-
-![Hình 2. Đầu tiên một viên vào chính giữa, rồi mỗi miền một viên vào giữa, rồi mười sáu viên cho các khối nhỏ. Ô trắng dành cho đèn.](figs/2-order.svg)
-
-Cả bốn người phải cùng khiêng ngọn đèn. Chân đèn vừa ở ngay trên cái lỗ thì còi kêu.
-
-Không ai muốn ra nghe. Cuối cùng bác thợ đi, vì bác gan nhất. Bác nghe xong rồi cắm còi lại.
-
-"Ông ấy bảo dịch sang trái một ô."
-
-Chiếu nghỉ lặng như tờ. Oliver đặt góc đèn của mình xuống. Cậu cúi xuống, nhấc lên đúng một viên gạch. Cậu xoay nó rồi đặt lại. Bây giờ cái lỗ đã dịch sang trái một ô.
-
-"Đấy ạ," cậu nói.
-
-"Thế mấy viên kia?" bác thợ hỏi.
-
-"Chúng nó chẳng biết gì đâu ạ."
-
-Bác quay lại ống nói. "Xong rồi," bác nói vào ống. Một lúc không nghe thấy gì.
-
-"Sao, đã xong rồi à?" cái ống nói.
+Rốt cuộc gạch vẫn không đủ, vì Oliver đã ngồi lên một viên. Ông giữ đèn viết thư cho thợ làm gạch. Tiền tem là $23$ xu, mà trong ngăn kéo của ông có cả đống tem, chỉ có loại bốn xu và loại năm xu, ngoài ra không có gì khác. Dùng những con tem ấy có trả được $23$ xu không? Và những số tiền nào thì không bao giờ trả được?
 
 ## Bí mật toán học
 
-Đây là câu $P(n)$. Trong câu này có một chữ gánh hết công việc:
+> **Cách viết một chứng minh quy nạp.** Nói ra $P(n)$ và số đầu tiên $m$. Chứng tỏ $P(m)$. Rồi lấy một số $k\ge m$ bất kỳ, giả sử $P(k)$, và từ đó suy ra $P(k+1)$. Khi ấy $P(n)$ đúng với mọi $n\ge m$.
+>
+> **Ba tổng.** Với mỗi số tự nhiên $n\ge1$
+> $$\begin{gathered}1+2+3+\dots+n=\frac{n(n+1)}2,\\ 1+3+5+\dots+(2n-1)=n^2,\\ 1+2+4+\dots+2^n=2^{n+1}-1.\end{gathered}$$
+>
+> **Cái sàn.** Với mỗi $n\ge1$, một cái sàn $2^n$ nhân $2^n$ ô vuông, bỏ đi một ô tùy ý, có thể lát kín bằng gạch chữ L gồm ba ô. Cần $\frac{4^n-1}3$ viên.
 
-*Một nền nhà $2^n$ nhân $2^n$ ô, bỏ trống một ô **bất kỳ**, thì lát kín được bằng gạch thước thợ.*
+Dấu ba chấm nghĩa là "cứ thế tiếp tục". $2n-1$ là số lẻ mang số thứ tự $n$: với $n=1$ đó là $1$, với $n=5$ đó là $9$. $4^n$ là số ô của cả cái sàn, vì $2^n\cdot2^n=4^n$.
 
-**Que diêm.** Với $n=1$, nền nhà có bốn ô. Một ô trống, ba ô còn lại đúng là một viên gạch. Vậy $P(1)$ đúng.
+## Sổ tay của Alice
 
-**Bàn tay.** Giả sử $n$ là một số mà $P(n)$ đúng. Lấy một nền nhà $2^{n+1}$ nhân $2^{n+1}$ ô có một ô trống, rồi cắt nó làm bốn miền. Mỗi miền là $2^n$ nhân $2^n$. Một miền có ô trống. Đặt một viên gạch vào chính giữa, sao cho nó lấy của mỗi miền kia một ô. Bây giờ mỗi miền là một nền nhà có đúng một ô trống hoặc đã bị lấy, và $P(n)$ nói rằng phần còn lại lát được. Vậy $P(n+1)$ đúng.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Hai cầu thang | Bức tường $n$ nhân $n+1$ | Tính tổng các số từ $1$ đến $n$ |
+| Chỉ phần mới thêm vào | Thêm một cột khối đá | Bước quy nạp dùng kết quả cũ, không làm lại |
+| Bốn dòng | Cái khuôn trên tường bếp | Một chứng minh mà người khác kiểm tra được |
+| Thử bước nhỏ nhất | Hai chiếc mũ không có chiếc ở giữa | Tìm ra cánh tay bị gãy |
+| Một viên quanh tâm | Bốn phần, phần nào cũng thiếu một ô | Một bài toán lớn thành bốn bài nhỏ cùng loại |
+| Hứa nhiều hơn | Cột đèn ở ô bất kỳ | Khẳng định mạnh hơn cho giả thiết mạnh hơn |
 
-![Hình 3. Bên trái là que diêm: bốn chỗ trống, một viên gạch. Bên phải là bàn tay: một viên gạch biến một nền thành bốn nền, nền nào cũng khuyết một ô.](figs/3-step.svg)
+## Thử nghĩ xem
 
-Hãy đếm xem $P(n)$ đã được dùng mấy lần: bốn lần, cho bốn ô khác nhau. Giả sử ta khiêm tốn, chỉ khẳng định cho ô trống nằm trong góc thôi. Khi ấy miền có đèn sẽ chẳng được giúp gì, vì ở đó ô trống nằm đâu cũng có thể. Khẳng định lớn hơn không khó chứng minh hơn. Nó mới là câu chứng minh được, vì bàn tay có nhiều thứ hơn để nắm.
+1. Sàn $32$ nhân $32$ thiếu một ô cần bao nhiêu viên gạch chữ L? Hãy dùng dòng cuối của bảng.
+2. Hãy chứng tỏ bằng quy nạp rằng $(1+x)^n$ ít nhất bằng $1+nx$, nếu $x$ là một số có $1+x\ge0$. Bạn cần $1+x\ge0$ ở chỗ nào?
+3. Với mỗi $n\ge1$, giả sử khẳng định là $1+2+\dots+n=\frac{n(n+1)}2+7$. Hãy thử cánh tay và ngọn đèn đầu. Bạn nhận ra điều gì?
 
-Trong nền nhà còn có một phép tính nhỏ. Gọi $a_n$ là số viên gạch. Một nền là bốn nền nhỏ hơn cộng với viên ở chính giữa, nên
-
-$$a_1=1,\qquad a_{n+1}=4a_n+1.$$
-
-Ta được $1,5,21,85$ và cứ thế. Mỗi viên có ba ô, nên $3a_n=4^n-1$. Vậy $4^n-1$ luôn chia hết cho $3$, với mọi $n$, và ta thấy được vì sao mà không phải làm phép chia nào. Nó vừa trên giấy là vì nó vừa trên nền nhà. Còn chiều ngược lại thì đừng tin: ba ô thẳng hàng cũng là ba ô, mà chẳng viên thước thợ nào nằm vừa.
-
-Khi tự viết một chứng minh như thế, bạn hãy nói đủ bốn điều: $P(n)$ là câu gì, vì sao câu đầu tiên đúng, "giả sử $n$ là một số mà $P(n)$ đúng", và chỗ bạn dùng đến điều giả sử ấy. Nếu không tìm ra chỗ đó thì có gì đó không ổn rồi.
-
-::: {.play #moving-lamp}
-![](figs/play-still.svg)
-
-**Ngọn đèn hay đổi chỗ.** Hãy lát nền nhà bằng gạch thước thợ, chừa lại ô của ngọn đèn. Rồi để ông Ixvern đổi ý. Bao nhiêu viên của bạn được nằm yên tại chỗ? Trên giấy, hãy kẻ tám nhân tám ô, đặt một đồng xu lên một ô, rồi cắt gạch từ giấy kẻ ô, mỗi viên ba ô. Bạn cần hai mươi mốt viên.
+::: {.answers}
+**Lời giải.** 1. Cắt thành bốn sàn $16$ nhân $16$, và đặt một viên quanh tâm: $1+4\cdot85=341$. 2. Với $n=0$ thì cả hai vế đều là $1$. Trong bước quy nạp ta nhân với $1+x$, và quan hệ "ít nhất bằng" được giữ nguyên vì $1+x$ không âm. Vậy $(1+x)^{k+1}$ ít nhất bằng $(1+kx)(1+x)=1+(k+1)x+kx^2$, mà $kx^2$ không âm. Với $x=-3$ và $n=5$ thì khẳng định sai: $-32$ nhỏ hơn $-14$. 3. Cánh tay hoạt động: cả hai vế đều cộng thêm $k+1$, còn số $7$ giữ nguyên. Nhưng ngọn đèn đầu tối, vì $1$ không bằng $8$. Chỉ có cánh tay tốt thì chưa chứng minh được gì.
 :::
 
-## Thử tại nhà: để người khác chọn
+## Ghi chú lịch sử
 
-Cắt hai mươi mốt viên thước thợ từ giấy kẻ ô dày, rồi kẻ một nền nhà tám nhân tám ô vừa với chúng. Đầu tiên hãy thử theo kiểu của Oliver: đặt đồng xu lên một ô rồi lát từ bên này sang bên kia. Sau đó bảo một người khác: "Muốn đặt đồng xu ở đâu cũng được. Cứ đặt đi, tớ không nhìn đâu." Rồi bạn bắt đầu từ chính giữa. Trông như làm trò ảo thuật, mà giải thích xong nó vẫn chạy.
+**Vị tu sĩ và các số lẻ.** Francesco Maurolico là nhà toán học ở Sicily. Năm 1557 ông viết hai quyển về số học, về sau mới được in, và trong quyển thứ nhất ông đi từ mệnh đề có đánh số này sang mệnh đề kế tiếp. Mệnh đề XIII nói rằng một số chính phương cộng với số lẻ đi liền sau thì thành số chính phương kế tiếp. Mệnh đề XV nói rằng tổng $n$ số lẻ đầu tiên là số chính phương mang số thứ tự $n$. Ông thử vài trường hợp, rồi dùng mệnh đề XIII để đi từ mỗi trường hợp sang trường hợp kế. Có người gọi đó là chứng minh quy nạp thật sự đầu tiên. Thứ ông thêm vào ở mỗi bước là một chữ L gồm những ô vuông nhỏ.
 
-## Câu đố
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Francesco Maurolico", MacTutor History of Mathematics Archive.*
 
-1. Bác thợ còn một chiếu nghỉ thứ hai, mười sáu nhân mười sáu ô. Bác cần bao nhiêu viên, và bao nhiêu viên trong số đó nằm ở chính giữa một nền nào đó?
-2. Một nền nhà hình vuông lớn dần lên. Lúc đầu có một viên gạch vuông. Đặt thêm ba viên quanh nó thì được hai nhân hai. Thêm năm viên nữa thì được ba nhân ba. Hãy dùng que diêm và bàn tay để chứng minh rằng $n$ số lẻ đầu tiên cộng lại được $n^2$.
-3. "Trong toa nào thì mọi người cũng đội mũ giống nhau," một người khách nói. "Toa có một người thì đúng rồi. Giả sử điều ấy đúng với $n$ người, và lấy một toa có $n+1$ người. Mời người cuối ra ngoài: những người còn lại đội mũ giống nhau. Mời người ấy vào, rồi mời người đầu ra: những người này cũng đội mũ giống nhau. Vậy tất cả đều đội mũ giống nhau." Có hai người đội hai kiểu mũ khác nhau bước lên tàu. Bàn tay trượt ở chỗ nào?
+**Chăm nom và cho ăn.** Solomon Golomb thích câu đố, và có một câu nói về những quân đô-mi-nô xếp trên bàn cờ. Mỗi quân đô-mi-nô phủ hai ô. Nếu một miếng phủ ba ô, bốn ô, năm ô thì sao? Ông gọi những miếng ấy là polyomino. Tháng 11 năm 1953 ông nói về chúng ở Câu lạc bộ Toán học Harvard, rồi viết về chúng bài nghiên cứu đầu tiên của mình. Sau này ông kể rằng ông thấy mình "bị buộc phải chăm nom và cho chúng ăn, không rút lui được nữa". Những miếng gồm bốn ô đã gợi ý cho trò chơi Tetris. Viên gạch chữ L của ông giữ đèn là một trong những miếng gồm ba ô.
 
-::: answers
-**1.** $85=4\cdot 21+1$, vì $16\cdot 16-1=255=3\cdot 85$. Một viên nằm chính giữa cả nền, bốn viên ở giữa bốn miền, mười sáu viên ở giữa các nền bốn nhân bốn. Cộng lại là $21$. Còn $64$ viên kia lấp các khối bốn ô. **2.** Que diêm: $1=1^2$. Bàn tay: giả sử $1+3+\dots+(2n-1)=n^2$. Số lẻ tiếp theo là $2n+1$, và $n^2+2n+1=(n+1)^2$. Trên nền nhà, đó là $n$ viên ở một cạnh, $n$ viên ở cạnh kia và một viên ở góc. **3.** Ở ngay bước đầu tiên, từ một người sang hai người. Chứng minh ấy cần một người có mặt trong cả hai nhóm để mang kiểu mũ từ nhóm này sang nhóm kia. Từ ba người trở lên thì có người như vậy. Với hai người thì hai nhóm là "chỉ người đầu" và "chỉ người cuối", chẳng ai ở cả hai. Mọi bàn tay về sau đều tốt, chỉ bàn tay từ $1$ sang $2$ là hỏng.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Bác thợ lát trên cát ướt nên xoay lại một viên gạch được. Nếu là vữa thì ông Ixvern đã nhận được câu trả lời khác. Bác cũng gặp may với chiếu nghỉ của mình. Tám chia đôi được, rồi chia đôi nữa, rồi lại chia đôi nữa. Nếu mỗi cạnh có bảy ô thì cách này còn chưa bắt đầu được. Như thế không có nghĩa là không có cách nào. Nó chỉ có nghĩa là chứng minh này không nói gì về nền ấy. Với cùng một ngọn đèn cũng còn những cách lát khác. Chứng minh tìm ra một cách, và một cách là đủ.
-
-## Trên bến tàu
-
-Chân đèn lọt vào lỗ. Họ kéo thanh đồng dài có cái chốt ra tận mép chiếu nghỉ. Ở đó, từ tối hôm qua, một bàn tay đồng nhỏ vẫn đang vươn ra hết cỡ mà đợi.
-
-*Tách.*
-
-"Được," cả bốn người cùng nói.
-
-Ánh đèn này lớn hơn những ngọn trên cầu thang, và nó trải lên nền nhà mới, lên hai mươi mốt viên gạch. Bác thợ nhìn chúng một lúc. Rồi bác rút cây bút chì thứ hai ở tai phải.
-
-"Sang xuân bác phải lát cái chiếu nghỉ lớn ở trên kia," bác bảo Alice. "Mười sáu nhân mười sáu. Cháu viết cho bác cách làm. Ngắn thôi nhé. Bác quỳ mà đọc đấy."
-
-Alice viết vào mặt sau tờ phiếu giao gạch.
-
-::: verse
-| Chỗ đèn đã có người truyền,
-| ra ngay chính giữa, đặt liền một viên.
-| Viên này lấy của ba miền
-| một ô mỗi góc, chừa nguyên miền đèn.
-| Giờ đâu cũng khuyết, việc quen:
-| cứ như lúc nãy mà chen từng miền.
-| Bốn ô khuyết một? Đừng phiền,
-| một viên là kín, đứng lên ra về.
-:::
-
-"Ở đây không thấy ghi nền rộng bao nhiêu," bác thợ nói.
-
-"Vâng," Alice nói. "Không cần ghi ạ."
-
-*Tách*, phía trên có tiếng kêu, rồi *tách*. Ánh sáng đã rời chiếu nghỉ và đang leo lên giữa những ngôi nhà đầu tiên, vì từ đây trở lên có người sống bên cầu thang. Trên tuyết ở bậc kế tiếp lại có dấu chân mèo. Mọi người chạy theo, Oliver chạy trước. Nhưng khi họ rẽ qua góc ngôi nhà đầu tiên thì ánh sáng đứng im.
-
-Ngọn đèn kế tiếp ở ngay đó. Nó tối om, và bên lồng kính, chỗ đáng lẽ có bàn tay đồng, chỉ có hai lỗ đinh vít nhỏ.
-
-![Hình 4. Chiếu nghỉ đã sáng, và ánh sáng đi tiếp đến ngôi nhà đầu tiên.](figs/4-houses.svg)
-
-Một ông đi dép lê ngồi bên cánh cửa mở, bao diêm đặt trên đùi.
-
-"Ngọn này thì bác tự thắp," ông ấy nói. "Khi nào có thư." Ông nhìn hai bàn tay không của Oliver. "Có thư không cháu?"
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Người ấy là ai? · Người chơi với những ô vuông**
-
-Solomon Golomb sinh năm 1932 ở Baltimore. Ông thích câu đố, và có một câu đố về quân domino trên bàn cờ. Quân domino là hai ô vuông nằm cạnh nhau. Nếu lấy ba, bốn hay năm ô thì sao? Ông đặt cho những mảnh ấy một cái tên chung là polyomino, và tháng 11 năm 1953 ông nói chuyện về chúng ở Câu lạc bộ Toán của Harvard. Về sau ông kể rằng từ đó ông "không sao dứt ra được khỏi việc chăm sóc và nuôi nấng chúng". Những mảnh bốn ô đã gợi ý cho trò chơi máy tính Tetris. Công việc chính của ông là các dãy số 0 và 1, và nhờ chúng, người ta dùng ra-đa đo được khoảng cách đến sao Kim.
-
-*Nguồn: Stephen Wolfram, Solomon Golomb, 1932 đến 2016, 25 tháng 5 năm 2016, writings.stephenwolfram.com.*
-:::
-
-::: card
-**Lời của chính họ · Kế hoạch lớn hơn**
-
-George Pólya viết một cuốn sách về chuyện người ta tìm ra chứng minh như thế nào. Ông phải hỏi bốn nhà xuất bản mới có một nơi chịu in bản tiếng Anh, rồi sách bán được hơn một triệu cuốn. Trong *Giải một bài toán như thế nào*, ông đặt tên cho điều Alice đã làm: nghịch lý của người phát minh. "Kế hoạch tham vọng hơn có thể có nhiều cơ hội thành công hơn," ông viết, và thêm một điều kiện: "miễn là nó không chỉ dựa vào sự phô trương, mà dựa vào một cái nhìn nào đó về những điều nằm xa hơn cái ở ngay trước mắt". Vậy khẳng định cho to thì chẳng ích gì, nếu chỉ vì nghe cho oai. Ta phải thấy được khẳng định lớn hơn ấy giúp mình việc gì.
-
-*Nguồn: G. Pólya, Giải một bài toán như thế nào, theo Alexander Bogomolny, Nghịch lý của người phát minh, cut-the-knot.org; chuyện nhà xuất bản và số sách: MacTutor, George Pólya.*
-:::
-
-::: links
-**Truyện sau:** 7.3, *Con tem bốn xu và con tem năm xu*. Những ngọn đèn tiếp theo không có tay. Người ta tự thắp, nhưng chỉ thắp khi có thư, mà gửi thư thì tốn tiền.
-
-**Quay lại:** 7.1, *Ngọn đèn đầu và ngọn đèn kế*, chuyện que diêm và bàn tay. Lần này các ngọn đèn là những nền nhà, và nền sau rộng gấp bốn nền trước.
-
-**Bưu thiếp từ ga D12** (Thuật toán): *"Alice thân mến, đơn hàng lớn nào chúng tôi cũng cắt làm bốn đơn nhỏ rồi làm chúng trước. Chạy tốt lắm. Chỉ có con út nhà tôi đem cả đơn nhỏ nhất ra cắt làm bốn, và đến giờ nó vẫn đang cắt. Edmund & Sons, chi nhánh Chia Nhánh."*
-
-**Trong Math3 Handbook:** F1, mục 7.2, mệnh đề `prop:ind-tromino`, hình `fig:tromino-tiling`, các ví dụ `ex:ind-divisibility` và `ex:ind-odd-sum`, và chỗ dễ sai `pit:ind-horses`. Ở đó còn có tổng $1+2+\dots+n$, `prop:gauss-sum`.
-:::
+*Nguồn: Stephen Wolfram, "Solomon Golomb (1932-2016)", ngày 25 tháng 5 năm 2016, writings.stephenwolfram.com.*

@@ -1,51 +1,61 @@
-"""Every number and every claim of F1 7.2 that a reader can check. Squares are (column, row), counted from 0 at the wall on the left."""
+"""The numbers of tale 7.2. The names are for figs.py; run this file to test all of them."""
+
+LOW, HIGH = 5, 100            # the small staircase and the one in the cliff
+HOLE = (5, 2)                 # column and row of the lamp post in the pictures, counted from 0 at the top left
 
 
-def lay(n, hole, x=0, y=0):
-    """Alice's way: the elbows of a floor of 2**n by 2**n squares without the square hole, each one a set of three squares."""
-    if n == 0: return []
-    h = 2**(n-1)
-    mid = [(x+h-1+i, y+h-1+j) for j in (0, 1) for i in (0, 1)]                      # the four squares around the middle
-    quarter = lambda s: ((s[0]-x) >= h, (s[1]-y) >= h)
-    out = [frozenset(s for s in mid if quarter(s) != quarter(hole))]
-    for s in mid:
-        a, b = quarter(s)
-        out += lay(n-1, hole if (a, b) == quarter(hole) else s, x+a*h, y+b*h)
-    return out
+def blocks(n):
+    return sum(range(1, n + 1))
 
 
-def elbow(p):
-    c, r = zip(*p, strict=True)
-    return len(p) == 3 and max(c)-min(c) == max(r)-min(r) == 1
+def tile(n, hole, x=0, y=0):
+    """Lay the floor of 2^n by 2^n squares with one hole. Each piece is a list of three squares, and the first pieces are the largest cuts."""
+    if n == 0:
+        return []
+    half = 2 ** (n - 1)
+    mid, pieces, rest = [], [], []
+    for dx in (0, 1):
+        for dy in (0, 1):
+            a, b = x + dx * half, y + dy * half
+            if a <= hole[0] < a + half and b <= hole[1] < b + half:
+                rest.append((hole, a, b))
+            else:
+                near = (x + half - 1 + dx, y + half - 1 + dy)
+                mid.append(near)
+                rest.append((near, a, b))
+    pieces.append(mid)
+    for h, a, b in rest:
+        pieces += tile(n - 1, h, a, b)
+    return pieces
 
 
-def whole(n, hole): return sorted(s for p in lay(n, hole) for s in p) == sorted((c, r) for c in range(2**n) for r in range(2**n) if (c, r) != hole)
+def good(n, hole):
+    pieces = tile(n, hole)
+    squares = [q for p in pieces for q in p] + [hole]
+    corner = all(len({q[0] for q in p}) == 2 and len({q[1] for q in p}) == 2 and len(set(p)) == 3 and max(q[0] for q in p) - min(q[0] for q in p) == 1 == max(q[1] for q in p) - min(q[1] for q in p) for p in pieces)
+    return corner and sorted(squares) == [(i, j) for i in range(2 ** n) for j in range(2 ** n)]
 
 
-def moved(n, a, b): return len(set(lay(n, a))-set(lay(n, b)))
+PIECES = [(4 ** n - 1) // 3 for n in range(5)]
 
-
-FIRST, SECOND, THIRD, FOURTH = (0, 0), (2, 7), (5, 2), (4, 2)                         # the four places of the keeper
 if __name__ == '__main__':
-    for n in range(1, 5):
-        every = [(c, r) for c in range(2**n) for r in range(2**n)]
-        assert all(whole(n, s) and all(map(elbow, lay(n, s))) for s in every)            # for each square
-        assert {len(lay(n, s)) for s in every} == {(4**n-1)//3}
-    assert [(4**n-1)//3 for n in range(6)] == [0, 1, 5, 21, 85, 341] and 8*8-1 == 63 == 3*21 and 21 == 7*3
-    assert all((4**(n+1)-1)//3 == 4*((4**n-1)//3)+1 and (4**n-1) % 3 == 0 for n in range(60))
-    assert 1+4*5 == 21 and 1+4*1 == 5
-    # the keeper's last wish: one elbow is turned, and the other twenty stay
-    assert THIRD[1] == FOURTH[1] and THIRD[0]-1 == FOURTH[0] and moved(3, THIRD, FOURTH) == 1
-    assert (moved(3, FIRST, SECOND), moved(3, SECOND, THIRD)) == (7, 5)
-    assert max(moved(3, (a, b), (c, d)) for a in range(8) for b in range(8) for c in range(8) for d in range(8)) == 7 == 1+2+4
-    # the elbow that Oliver takes out leaves two squares for one elbow
-    assert sum(SECOND in p for p in lay(3, FIRST)) == 1
-    # three squares in a row come out in the numbers, and no elbow lies on them
-    assert not elbow([(0, 0), (1, 0), (2, 0)]) and elbow([(0, 0), (1, 0), (1, 1)])
-    # puzzles: the big landing, and the odd numbers
-    assert (16*16-1)//3 == 85 == 4*21+1 and 1+4+16 == 21
-    assert all(sum(range(1, 2*n, 2)) == n*n and n*n+2*n+1 == (n+1)**2 for n in range(1, 200)) and 1+3+5+7+9 == 25
-    # the hats: for n >= 2 somebody is in both groups, for n = 1 nobody is
-    assert all(set(range(n)) & set(range(1, n+1)) for n in range(2, 30)) and not set(range(1)) & set(range(1, 2))
-    # the play: at most 1, 3 and 7 elbows are new when the lamp moves
-    assert [max(moved(n, (a, b), (c, d)) for a in range(2**n) for b in range(2**n) for c in range(2**n) for d in range(2**n)) for n in (1, 2, 3)] == [1, 3, 7]
+    assert blocks(LOW) == 15 == LOW * (LOW + 1) // 2 and blocks(6) == 21 == 15 + 6 == 6 * 7 // 2 and blocks(HIGH) == 5050 == 100 * 101 // 2
+    assert PIECES == [0, 1, 5, 21, 85] and 5 == 4 * 1 + 1 and 21 == 4 * 5 + 1 and 63 == 3 * 21
+    for n in range(200):
+        assert 2 * blocks(n) == n * (n + 1)
+        assert sum(2 * j - 1 for j in range(1, n + 1)) == n * n
+        assert sum(2 ** j for j in range(n + 1)) == 2 ** (n + 1) - 1
+        assert (4 ** n - 1) % 3 == 0 and 4 ** (n + 1) - 1 == 3 * 4 ** n + (4 ** n - 1)
+        for x in (-1, -.5, 0, .5, 1, 2):
+            assert (1 + x) ** n >= 1 + n * x - 1e-9
+    assert (1 - 3) ** 5 == -32 and 1 + 5 * -3 == -14
+    for n in range(6):
+        for i in range(2 ** n):
+            for j in range(2 ** n):
+                assert good(n, (i, j)), (n, i, j)
+    assert len(tile(3, HOLE)) == 21
+    # the claim about hats: with two hats the two heaps of one hat have no hat in common, with more they have
+    for n in range(2, 9):
+        hats = set(range(n))
+        assert (len((hats - {0}) & (hats - {n - 1})) > 0) == (n > 2)
+    print('ok')
