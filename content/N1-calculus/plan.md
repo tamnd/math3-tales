@@ -156,9 +156,9 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 8.1 | Flat at the Top | Trên đỉnh thì phẳng | The best box from one sheet of tin, for Oliver's sandwiches. At the best size the curve is level |
 | 8.2 | Up and Back Again | Lên rồi lại xuống | A ball is caught where it was thrown, so at some instant it stood still |
 | 8.3 | The Fine without a Witness | Khoản phạt không có nhân chứng | Nine kilometres in half an hour. At some instant he drove exactly eighteen |
-| 8.4 | The Driver Who Never Moved | Người đánh xe không hề nhúc nhích | If the speed is zero the whole time, he is where he was. The judge wants a reason for this |
+| 8.4 | The Cat Who Never Moved | Con mèo không hề nhúc nhích | If the speed is zero the whole time, the cat is where it was. The judge wants a reason for this |
 | 8.5 | The Speed Leaves Out Nothing Either | Vận tốc cũng không bỏ sót gì | From five to eighteen he must have driven twelve, also if the speed has wild moments |
-| 8.6 | Zero against Zero | Không đấu với không | Two sledges leave the same post. In the first moment, which of them is ahead, and how much? |
+| 8.6 | Zero against Zero | Số 0 đấu với số 0 | Two sledges leave the same post. In the first moment, which of them is ahead, and how much? |
 | 8.7 | The Rope That Sags | Sợi dây võng xuống | A hanging rope lies below each straight line between two of its points, and one mean is below another one |
 | 8.8 | The Portrait of a Curve | Chân dung một đường cong | With a few questions, Alice draws the whole drive of Oliver for the court |
 
