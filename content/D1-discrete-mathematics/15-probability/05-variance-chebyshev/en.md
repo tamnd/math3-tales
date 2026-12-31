@@ -38,13 +38,13 @@ What number should have been in the letters too?
 
 ## The minus eats the plus
 
-The letters should have said how far the days lie from their middle. Alice wrote down the **deviation** of each day: its value minus the mean. On Pell it is $-1$ or $+1$, on Dray $-2$ or $+18$. Then she took the mean of the deviations, and on both islands it was zero.
+The letters should have said how far the days lie from their mean. Alice wrote down the **deviation** of each day: its value minus the mean. On Pell it is $-1$ or $+1$, on Dray $-2$ or $+18$. Then she took the mean of the deviations, and on both islands it was zero.
 
 $$-2\cdot0.9+18\cdot0.1=0$$
 
 It always is. The mean is the place where the beam is level, so what pulls on the left is as strong as what pulls on the right. Minus and plus eat each other up.
 
-So the minus has to go. A square has no minus: $(-2)\cdot(-2)=4$. Take the squares of the deviations, and *then* their mean. That is the **variance**. In everyday life "at variance" is said of people who don't agree. Here it is a number, and it says how much the days disagree with their mean.
+"Then I'd just strike out the minus," said the postman. One can do that. The mean of the distances is $1$ on Pell and $2\cdot0.9+18\cdot0.1=3.6$ on Dray, and nothing is wrong with these numbers. But there is a second way to lose the minus: a square has none, $(-2)\cdot(-2)=4$. Take the squares of the deviations, and *then* their mean. That is the **variance**. It looks like the longer way, and it will pay as soon as we add days.
 
 $$4\cdot0.9+324\cdot0.1=36$$
 
@@ -57,13 +57,13 @@ For Dray it is $36$, for Pell $1$. But $36$ what? Millimetres times millimetres,
 
 ![Figure 2. The squares of the deviations, drawn to scale. For Dray there are nine small ones and one huge one, and the mean square has the side 6.](figs/02-en.svg)
 
-There it is, the difference between a coat and bathing trunks: $1$ and $6$. These numbers are exact, if the islands are as the letters say.
+So the difference between a coat and bathing trunks is $1$ and $6$. These numbers are exact, if the islands are as the letters say.
 
 ## How often can it be so bad?
 
 Most letters are shorter. Suppose that an island writes only "two millimetres on average", and not another word. How often can it have a day of $20$ millimetres or more?
 
-One is inclined to say that nobody can know. But try one day in five. These days alone would bring at least $20\cdot\frac15=4$ millimetres to the mean, and the mean is only $2$. The other days can't make it smaller again, because there is no negative rain. So one in five is too often. The weight of such days times $20$ must fit into the $2$:
+One is inclined to say that nobody can know. But suppose that it is one day in five. These days alone would bring at least $20\cdot\frac15=4$ millimetres to the mean, and the mean is only $2$. The other days can't make it smaller again, because there is no negative rain. So one in five is too often. The weight of such days times $20$ must fit into the $2$:
 
 $$\text{weight}\cdot20\le2,\qquad\text{weight}\le\frac1{10}$$
 
@@ -71,11 +71,15 @@ At most one day in ten, whatever the island is like. Dray does exactly that, so 
 
 ![Figure 3. Each island with the mean 2 has an area of 2 to spend. A block of height 20 can be one tenth wide at most.](figs/03-en.svg)
 
-If you know the standard deviation too, you can play the same trick once more, with the squares of the deviations. They are never negative either. On Dray their mean is $36$. How often can a day be $18$ millimetres or more away from the mean? That is three standard deviations. Its square is $324$ or more, so
+If you know the standard deviation too, you can use the same idea once more, with the squares of the deviations. They are never negative either. On Dray their mean is $36$. How often can a day be $18$ millimetres or more away from the mean? That is three standard deviations. Its square is $324$ or more, so
 
 $$\text{weight}\cdot324\le36,\qquad\text{weight}\le\frac{36}{324}=\frac19$$
 
-The true weight is $\frac1{10}$. For $k$ standard deviations the square is at least $k^2\cdot36$, the $36$ goes out of the fraction, and $\frac1{k^2}$ is left. So it does not matter which island it is:
+The true weight is $\frac1{10}$. Now take $k$ standard deviations instead of three, that is $6k$ millimetres. The square is at least $k^2\cdot36$, and
+
+$$\text{weight}\le\frac{36}{k^2\cdot36}=\frac1{k^2}$$
+
+The $36$ has cancelled. Any other variance would cancel too, so it does not matter which island it is:
 
 | At least so far from the mean | At most this weight | Pell | Dray |
 |---|---:|---:|---:|
@@ -83,15 +87,13 @@ The true weight is $\frac1{10}$. For $k$ standard deviations the square is at le
 | 3 standard deviations | 1/9 | 0 | 1/10 |
 | 10 standard deviations | 1/100 | 0 | 0 |
 
-This bound holds for every island, every die and every hat stand, and that is why it is so careful. For one that you know better, the truth can be far below it. But it cannot be above.
+This bound holds for every distribution. If you know more about an island, the true weight can turn out far smaller.
 
-![Figure 4. The bound for all distributions, and the true weights on Pell and on Dray. No point lies above the curve.](figs/04-en.svg)
+![Figure 4. The bound for all distributions, and the true weights on Pell and on Dray. No point lies above the curve. At 3 Dray is only just below it: 0.100 and 0.111.](figs/04-en.svg)
 
-## How good is one in ten?
+## When days are added
 
-There was still a question open from yesterday. The keeper has $100$ rainy mornings in her $1000$, and she tells the mayor "one in ten". How far can such a share wander off from the true chance, by mere accident?
-
-For that one has to add days. Take two days on Pell that are strangers to each other.
+There was still a question open from the first evening. The keeper has $100$ rainy mornings in her $1000$, and she tells the mayor "one in ten". How far can such a share wander off from the true chance, by mere accident? A share is a sum divided by a number of days, so first we need the variance of a sum. Take two independent days on Pell.
 
 | First day | Second day | Sum | Deviation from 4 | Its square |
 |---:|---:|---:|---:|---:|
@@ -100,19 +102,23 @@ For that one has to add days. Take two days on Pell that are strangers to each o
 | 3 | 1 | 4 | 0 | 0 |
 | 3 | 3 | 6 | +2 | 4 |
 
-Four rows of equal weight, and the mean of the squares is $\frac84=2$. That is $1+1$. **For independent random variables, the variances add.** In two of the four rows a wet day meets a dry one, and they cancel. If the second day only copied the first one, the sum would be $2$ or $6$, never $4$, and the variance would be $4$. Here the strangers are necessary again. And the squares are now seen to be worth their trouble, because the standard deviations do *not* add: $\sqrt2$ is about $1.41$, not $2$.
+Four rows of equal weight, and the mean of the squares is $\frac84=2$. That is $1+1$. **For independent random variables, the variances add.** In two of the four rows a day of $3$ meets a day of $1$, and their deviations cancel. If the second day only copied the first one, the sum would be $2$ or $6$, never $4$, and the variance would be $4$. So independence is necessary here.
 
-So the sum of a hundred independent days on Dray has the variance $100\cdot36=3600$ and the standard deviation $60$. Their average is the sum divided by $100$, and all deviations are divided by $100$ with it. It has the standard deviation $0.6$. One day on Dray has $6$, a hundred days together have a tenth of that, and not a hundredth: a tenth, because the root of $100$ is $10$.
+And this is why the squares are worth their trouble. The mean distance is $1$ for one day and $\frac{2+0+0+2}4=1$ for the sum of two, so the distances don't add. The standard deviations don't add either: $\sqrt2$ is about $1.41$, not $2$. Only the variances do.
+
+So the sum of a hundred independent days on Dray has the variance $100\cdot36=3600$ and the standard deviation $\sqrt{3600}=60$. The average is this sum divided by $100$, and each deviation is divided by $100$ with it. So its standard deviation is $\frac{60}{100}=0.6$. For one day it was $6$. A hundred days have made it ten times smaller, because the root of $100$ is $10$.
 
 ![Figure 5. The standard deviation of the average of 1, 4, 16 and 64 independent days on Dray. Four times the days make it half as large.](figs/05-en.svg)
 
 Whoever wants to be twice as exact needs four times as many days. The postman, who had sworn to count one more summer, sat down.
 
-And the keeper? Give each morning a $1$ for rain and a $0$ for no rain. Suppose that the true chance is $0.1$. Then the variance of one morning is
+## How good is one in ten?
+
+Now the keeper's share. Give each morning a $1$ for rain and a $0$ for no rain. Suppose that the true chance is $0.1$. Then the variance of one morning is
 
 $$0.9^2\cdot0.1+(-0.1)^2\cdot0.9=0.09$$
 
-and its standard deviation is $0.3$. For the share in $1000$ independent mornings, divide by $\sqrt{1000}$. That makes about $0.0095$, not quite one part in a hundred. Three times that is about $0.03$. So the share lies between $0.07$ and $0.13$ with a chance of at least $\frac89$. That is what her book can do, if the mornings are strangers. Real mornings are not, a wet one likes company, and then the share can wander further. So "one in ten" is a good estimate, and there is no third decimal in it.
+and its standard deviation is $0.3$. For the share in $1000$ independent mornings, divide by $\sqrt{1000}$. That makes about $0.0095$. Three times that is a little less than $0.03$. By the bound, a share that is three standard deviations or more away has at most the weight $\frac19$. So the share lies between $0.07$ and $0.13$ with a chance of at least $1-\frac19=\frac89$. This holds if the mornings are independent. Real mornings are not, because a wet one is often followed by another, and then the share can wander further. So "one in ten" is a good estimate, but even its second decimal is not safe.
 
 ## The road so far
 
@@ -133,10 +139,10 @@ The keeper wrote the second card again. "A boat, one day in ten," it now said, a
 | One hundredth, at the most, can hide
 |     Beyond that, out of sight.
 |
-| If days are strangers, take some more:
-|     The mean will wander less.
-| But multiply the days by four
-|     To halve its waywardness.
+| If days are strangers, count some more,
+|     And closer comes your mean.
+| But you must take the days times four
+|     To halve the gap between.
 :::
 
 At the door he turned round once more. He had nearly forgotten the list for the kitchen: the birthdays of the twenty-three guests at the head table. The mayor wanted each of them to get a cake on his or her day, and the baker had one cake tin. Twenty-three days in a year of three hundred and sixty-five, thought Alice, that leaves plenty of room. Does it? How many guests can there be before two of them are likely to want the tin on the same day?
@@ -162,7 +168,7 @@ How to read the signs: $\mu$ (say "mu") is the mean and $\sigma$ ("sigma") the s
 | Idea | Picture to remember | What it is for |
 |---|---|---|
 | Deviation | −2 and +18 | How far a value lies from the mean |
-| Variance | One huge square and nine small ones | To stop the minus from eating the plus |
+| Variance | One huge square and nine small ones | A measure that adds, if the days are independent |
 | Standard deviation | Coat 1, bathing trunks 6 | The same thing in millimetres |
 | Markov | A block of height 20 in an area of 2 | A bound from the mean alone, if nothing is negative |
 | Chebyshev | No point above the curve | A bound for all, from the standard deviation |
@@ -175,7 +181,7 @@ How to read the signs: $\mu$ (say "mu") is the mean and $\sigma$ ("sigma") the s
 3. Oliver throws a fair coin $100$ times and writes down the share of heads. The standard deviation of one throw is $0.5$. What is it for the share? How many throws does he need to halve it?
 
 ::: {.answers}
-**Answers.** 1. The mean is $8\cdot\frac14=2$, once more. The variance is $4\cdot\frac34+36\cdot\frac14=12$, and the standard deviation about $3.46$ millimetres, between Pell and Dray. A coat for one day in four. 2. The weight times $10$ is at most $2$, so at most one day in five. It is reached by $10$ millimetres on one day of five and nothing on the others. 3. $0.5/\sqrt{100}=0.05$. For $0.025$ he needs $400$ throws, because half as far costs four times as much.
+**Answers.** 1. The mean is $8\cdot\frac14=2$, once more. The variance is $4\cdot\frac34+36\cdot\frac14=12$, and the standard deviation about $3.46$ millimetres, between Pell and Dray. On the card one could write: a coat, one day in four. 2. The weight times $10$ is at most $2$, so at most one day in five. It is reached by $10$ millimetres on one day of five and nothing on the others. 3. $0.5/\sqrt{100}=0.05$. For $0.025$ he needs $400$ throws, four times as many.
 :::
 
 ## History notes

@@ -6,27 +6,27 @@ from sums import COPY, DAYS, DRAY, PELL, SPREAD, TWO, far
 
 TEXT = {
     'en': dict(held='held at 2', mm='mm of rain on one day', side='side', dev=['deviations −1, +1', 'deviations −2 (nine days), +18 (one day)'], mean='mean square',
-               weight='weight', share=['the weight of the rainy days', 'mm'], area='area 2', often=['1/10 wide: fits', '1/5 wide: area 4, too much'],
+               weight='weight', share=['the weight of the rainy days', 'mm'], area='area 2', often=['1/10 wide: fits', '1/5 wide: too much'],
                bound='bound', k='distance from the mean in standard deviations', first='strangers', second='copy', sum='sum of two days in mm', var=['variance 2', 'variance 4'],
-               days=['1 day', '4 days', '16 days', '64 days'], sd='standard deviation of the average, in mm', two='mean 2',
+               days=['1 day', '4 days', '16 days', '64 days'], sd='standard deviation, in mm', two='distance of the average from the mean, in mm',
                road=[('Two averages', 'both are 2'), ('Variance', 'the mean of the squares'), ('Standard deviation', '1 mm and 6 mm'),
                      ('Two bounds', 'from one or two numbers'), ('Independent sums', 'the variances add'), ('n days', 'divide by the root of n')],
                titles=['Two level beams held at 2: Pell with half the weight at 1 and half at 3, Dray with nine tenths at 0 and one tenth at 20',
                        'Squares with the sides 1 and 1 for Pell; nine squares with side 2 and one with side 18 for Dray; mean squares with the sides 1 and 6',
                        'A block of height 20 and width one tenth has the area 2; a block of width one fifth has the area 4',
                        'The curve 1 divided by k squared, with the true weights of Pell and Dray on or below it',
-                       'Bars from 2 minus sd to 2 plus sd for 1, 4, 16 and 64 days: 6, 3, 1.5 and 0.75', 'Six boxes with arrows: two averages, variance, standard deviation, two bounds, independent sums, n days']),
+                       'Bars from minus sd to plus sd around the mean, for 1, 4, 16 and 64 days: 6, 3, 1.5 and 0.75', 'Six boxes with arrows: two averages, variance, standard deviation, two bounds, independent sums, n days']),
     'vi': dict(held='đỡ ở 2', mm='mi-li-mét mưa trong một ngày', side='cạnh', dev=['độ lệch −1; +1', 'độ lệch −2 (chín ngày); +18 (một ngày)'], mean='bình phương trung bình',
-               weight='trọng lượng', share=['trọng lượng của những ngày mưa', 'mm'], area='diện tích 2', often=['rộng 1/10: vừa', 'rộng 1/5: diện tích 4, quá nhiều'],
-               bound='mức chặn', k='khoảng cách đến trung bình, tính bằng độ lệch chuẩn', first='người dưng', second='chép lại', sum='tổng hai ngày, mm', var=['phương sai 2', 'phương sai 4'],
-               days=['1 ngày', '4 ngày', '16 ngày', '64 ngày'], sd='độ lệch chuẩn của trung bình, tính bằng mm', two='trung bình 2',
+               weight='trọng lượng', share=['trọng lượng của những ngày mưa', 'mm'], area='diện tích 2', often=['rộng 1/10: vừa', 'rộng 1/5: quá nhiều'],
+               bound='chặn trên', k='khoảng cách đến trung bình, tính bằng độ lệch chuẩn', first='người dưng', second='chép lại', sum='tổng hai ngày, mm', var=['phương sai 2', 'phương sai 4'],
+               days=['1 ngày', '4 ngày', '16 ngày', '64 ngày'], sd='độ lệch chuẩn, tính bằng mm', two='giá trị tính được lệch khỏi 2 bao nhiêu mm',
                road=[('Hai số trung bình', 'cả hai đều là 2'), ('Phương sai', 'trung bình các bình phương'), ('Độ lệch chuẩn', '1 mm và 6 mm'),
-                     ('Hai mức chặn', 'chỉ từ một, hai con số'), ('Tổng độc lập', 'phương sai cộng được'), ('n ngày', 'chia cho căn của n')],
+                     ('Hai chặn trên', 'chỉ từ một, hai con số'), ('Tổng độc lập', 'phương sai cộng được'), ('n ngày', 'chia cho căn của n')],
                titles=['Hai thanh đòn nằm ngang, đỡ ở 2: Pell có nửa trọng lượng ở 1 và nửa ở 3, Dray có chín phần mười ở 0 và một phần mười ở 20',
                        'Hình vuông cạnh 1 và 1 cho Pell; chín hình cạnh 2 và một hình cạnh 18 cho Dray; hình vuông trung bình có cạnh 1 và 6',
                        'Khối cao 20 rộng một phần mười có diện tích 2; khối rộng một phần năm có diện tích 4',
                        'Đường cong 1 chia cho k bình phương, trọng lượng thật của Pell và Dray nằm trên đường hoặc phía dưới',
-                       'Các thanh từ 2 trừ độ lệch chuẩn đến 2 cộng độ lệch chuẩn cho 1, 4, 16 và 64 ngày: 6; 3; 1,5 và 0,75', 'Sáu ô nối bằng mũi tên: hai số trung bình, phương sai, độ lệch chuẩn, hai mức chặn, tổng độc lập, n ngày']),
+                       'Các thanh từ trừ độ lệch chuẩn đến cộng độ lệch chuẩn quanh trung bình, cho 1, 4, 16 và 64 ngày: 6; 3; 1,5 và 0,75', 'Sáu ô nối bằng mũi tên: hai số trung bình, phương sai, độ lệch chuẩn, hai chặn trên, tổng độc lập, n ngày']),
 }
 
 
@@ -108,13 +108,12 @@ def bound(t, num):
         s.text(60, Y(p) + 5, w, at='end', size=15)
     s.curve([(X(1 + i / 25), Y(1 / (1 + i / 25) ** 2)) for i in range(102)], ORANGE, 3)
     s.text(X(1.62), Y(.5), t['bound'] + ' 1/k²', at='start', bold=True)
-    for k in (1.5, 2, 2.5, 3, 4, 5):
-        s.dot(X(k), Y(float(far(DRAY, k))), BLUE, 6)
-        s.ring(X(k), Y(float(far(PELL, k))), 6, 6, INK, 2)
-    s.ring(X(1), Y(1), 6, 6, INK, 2)
-    s.dot(490, 62, BLUE, 6)
+    for k in (1, 1.5, 2, 2.5, 3, 4, 5):
+        s.dot(X(k), Y(float(far(DRAY, k))), BLUE, 4)
+        s.ring(X(k), Y(float(far(PELL, k))), 7, 7, INK, 2)
+    s.dot(490, 62, BLUE, 4)
     s.text(505, 67, 'Dray', at='start')
-    s.ring(570, 62, 6, 6, INK, 2)
+    s.ring(570, 62, 7, 7, INK, 2)
     s.text(585, 67, 'Pell', at='start')
     s.text(360, 324, t['k'], size=15)
     return s
@@ -122,19 +121,19 @@ def bound(t, num):
 
 def many(t, num):
     s = Sheet(700, 320)
-    x = lambda v: 330 + (v - 2) * 34
-    s.line(x(2), 24, x(2), 250, GREY, 1.5, dash='5 5')
+    x = lambda v: 350 + v * 34
+    s.line(x(0), 24, x(0), 250, GREY, 1.5, dash='5 5')
     for i, (n, w) in enumerate(zip(t['days'], SPREAD, strict=True)):
         y = 38 + i * 54
         s.text(20, y + 20, n, at='start', bold=True)
-        s.rect(x(2 - w), y, 2 * w * 34, 28, BLUE, INK, 1.2, r=3, opacity=.4)
+        s.rect(x(-w), y, 2 * w * 34, 28, BLUE, INK, 1.2, r=3, opacity=.4)
         s.text(680, y + 20, num(w), at='end', bold=True)
-    s.line(x(-4), 256, x(8), 256, INK, 1.5)
-    for v in range(-4, 9, 2):
+    s.line(x(-6), 256, x(6), 256, INK, 1.5)
+    for v in range(-6, 7, 2):
         s.line(x(v), 256, x(v), 261, INK, 1.2)
         s.text(x(v), 279, num(v, 0) if v >= 0 else '−' + num(-v, 0), size=15)
-    s.text(20, 308, t['two'] + ' mm', at='start', size=15)
-    s.text(680, 308, t['sd'], at='end', size=15)
+    s.text(x(0), 308, t['two'], size=15)
+    s.text(680, 20, t['sd'], at='end', size=15)
     return s
 
 

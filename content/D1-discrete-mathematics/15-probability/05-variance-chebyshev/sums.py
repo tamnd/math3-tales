@@ -59,6 +59,10 @@ if __name__ == '__main__':
     # two days
     assert TWO == {2: F(1, 4), 4: F(1, 2), 6: F(1, 4)} and variance(TWO) == 2 and variance(COPY) == 4
     assert round(sqrt(2), 2) == 1.41
+
+    def distance(d):
+        return sum(abs(x - mean(d)) * p for x, p in d.items())
+    assert distance(PELL) == 1 == distance(TWO) and distance(DRAY) == F(18, 5)
     for n in range(1, 9):
         assert variance(total(DRAY, n)) == 36 * n
         assert variance({F(s, n): p for s, p in total(DRAY, n).items()}) == F(36, n)
