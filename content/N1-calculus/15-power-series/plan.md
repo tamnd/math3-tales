@@ -14,9 +14,9 @@ One picture carries the chapter. In an old rope walk hangs a lamp with endlessly
 | 15.2 | Uniform convergence on a smaller interval, the sum is continuous | If each mark can be read, one number of wicks is enough for all | A bet about the number of wicks, and a rope |
 | 15.3 | Derivative and integral term by term, one series for one function | What is true for finite sums is true for all endless sums | Each wick is asked for its own slope and area |
 | 15.4 | Taylor series, a function that is not the sum of its series | A series that converges gives back the function | Orders for lamps, and a flat valley |
-| 15.5 | Binomial series, roots | Powers exist only for whole exponents | A square cloth whose area is 1 + x |
+| 15.5 | Binomial series, roots | Powers exist only for whole exponents | A square carpet whose area is 1 + x |
 | 15.6 | Abel's theorem, and the wrong direction | If the light goes to a number, the sum at the edge has it | Alice walks to the edge, Oliver sits on it |
-| 15.7 | Product by slanted lines, reciprocal, Fibonacci | One multiplies share by share | Two lamps on one wall |
+| 15.7 | Product by slanted lines, reciprocal, Fibonacci | One multiplies share by share | A shop window whose area is wanted |
 
 ## The scenes and the endings
 
@@ -26,9 +26,9 @@ One picture carries the chapter. In an old rope walk hangs a lamp with endlessly
 | 15.2 | A can with oil for a hundred wicks | Oliver wins a bet by one step, again and again | How steep is the curve, and may one ask each wick alone? |
 | 15.3 | A lath on the wall that must touch the light | The wicks answer one by one | Can one make the lamp for a given curve? |
 | 15.4 | Three orders on a sheet of paper | A lamp with all labels 0 for a valley that is not flat | Which lamp has a power that is not whole? |
-| 15.5 | A piece of cloth with area 1 + x | The corner is counted twice, and its corner too | What happens on the edge itself? |
-| 15.6 | Two chairs, one on the edge | The point hops, and the light behind it stands still | What do two lamps make together? |
-| 15.7 | Two lamps on one wall | A fraction counts rabbits | The workshop |
+| 15.5 | A carpet weaver who must know the side for the area 1 + x | A corner is missing, and then its corner too | What happens on the edge itself? |
+| 15.6 | Two chairs, one on the edge | The point hops for ever, and the walk still ends at one half | What do two lamps make together? |
+| 15.7 | A glazier needs width times height | A fraction counts rabbits | The keeper takes a key: what is in the room behind the lamp? (The workshop) |
 
 ## Decisions
 
@@ -36,3 +36,4 @@ One picture carries the chapter. In an old rope walk hangs a lamp with endlessly
 - The names ln and arctan belong to Chapter 16. Here the series are areas under 1/(1 + t) and 1/(1 + t²), and the names are taken on trust.
 - The flat function was calculated in Chapter 9. Tale 15.4 uses its derivatives on trust and shows with numbers how flat it is.
 - The binomial theorem is proved for the exponent 1/2 in the story. For other exponents the tale shows the step and says what it leaves out.
+- The workshop counts rows of biscuits with powers of a small lamp, calculates π one step inside the edge (the rule of Machin is on trust until Chapter 16), and has a lamp with three handles as its play. Its last page shows four taps with the labels of the exponential series and leads to Chapter 16.
