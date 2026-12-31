@@ -55,7 +55,7 @@ Ask your drawing the four questions of Tuesday:
 3. Is there no pair of different buttons with arrows both ways? (*Antisymmetric.*)
 4. Wherever one arrow leads on to another, is the direct arrow there too? (*Transitive.*)
 
-The fourth is the one that people get wrong. If there is an arrow from $1$ to $2$ and one back, then they lead from $1$ to $1$, and the loop at $1$ must be there.
+Take care with the fourth. If there is an arrow from $1$ to $2$ and one back, then they lead from $1$ to $1$, and the loop at $1$ must be there.
 
 The mayor had four wishes. Can you draw them?
 
@@ -84,7 +84,7 @@ How many of the $512$ drawings are of each kind? Some of the numbers one can fin
 | partial order | 19 | counted one by one |
 | total order | 6 | as many as ways to put three things in a row |
 
-Most drawings are none of this. A relation that one can sort by is a rare thing: $5$ in $512$. The mayor had this line framed.
+There are $204$ drawings that say no to all four questions. And a relation that one can sort by is a rare thing: $5$ in $512$. The mayor had this line framed.
 
 ### Third experiment: getting dressed
 
@@ -104,7 +104,7 @@ In the evening each arrow turns round, and what came last goes first. That is th
 
 ## Puzzles
 
-1. Which of these rules sort a school into classes? *Was born in the same month. Sits next to. Speaks a common language.*
+1. Which of these rules sort a school into classes? *Has the same number of brothers and sisters. Sits next to. Speaks a common language.*
 2. Four different beans lie on a table. In how many ways can one cut them into classes?
 3. The fourth wish of the mayor has only one drawing. How is it with a hundred buttons? Which relations are an equivalence relation and a partial order at the same time?
 4. Order the numbers from $1$ to $8$ by "divides". Which of them are maximal? Is there a least one, and a greatest? What are the least upper bounds of $2$ and $3$, and of $3$ and $4$, among these eight numbers?

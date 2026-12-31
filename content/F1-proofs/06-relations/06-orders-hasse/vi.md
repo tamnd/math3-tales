@@ -136,12 +136,12 @@ Mười một rưỡi, người thợ bánh kia đặt giỏ xuống, vuốt l�
 
 ## Thử nghĩ xem
 
-1. Vẽ biểu đồ Hasse của các ước của $18$, xếp thứ tự theo quan hệ "chia hết". Có bao nhiêu đoạn nối, và hai cặp nào không so sánh được?
+1. Vẽ biểu đồ Hasse của các ước của $18$, xếp thứ tự theo quan hệ "chia hết". Có bao nhiêu đoạn nối, và những cặp nào không so sánh được?
 2. Trong tám bộ huy hiệu, những bộ nào so sánh được với $\{\text{chìa khóa}\}$, kể cả chính nó?
 3. Trên các số nguyên, cho $a$ đi trước $b$ nếu $a=b$ hoặc $a<b-1$. Đây có phải thứ tự bộ phận không? Có phải thứ tự toàn phần không?
 
 ::: {.answers}
-**Lời giải.** 1. Các ước là $1;\ 2;\ 3;\ 6;\ 9;\ 18$. Các đoạn nối đi từ $1$ lên $2$ và $3$, từ $2$ lên $6$, từ $3$ lên $6$ và $9$, từ $6$ và $9$ lên $18$: bảy đoạn. Không so sánh được là $2$ với $9$, và $6$ với $9$. 2. Năm bộ: bộ rỗng, chính $\{\text{chìa khóa}\}$, chìa khóa và ngọn đèn, chìa khóa và cái chổi, và bộ đủ ba thứ. 3. Đây là một thứ tự bộ phận. Để thấy nó bắc cầu, cho $a<b-1$ và $b<c-1$. Khi đó $a<b-1<c-2$, nên $a<c-1$. Nếu $a=b$ hoặc $b=c$ thì không phải làm gì. Hai số khác nhau mà đúng cả hai chiều thì $a<b$ và $b<a$, không thể có. Nó không toàn phần: $0$ và $1$ không so sánh được, vì $0<0$ là sai.
+**Lời giải.** 1. Các ước là $1;\ 2;\ 3;\ 6;\ 9;\ 18$. Các đoạn nối đi từ $1$ lên $2$ và $3$, từ $2$ lên $6$, từ $3$ lên $6$ và $9$, từ $6$ và $9$ lên $18$: bảy đoạn. Không so sánh được là $2$ với $3$, $2$ với $9$, và $6$ với $9$. 2. Năm bộ: bộ rỗng, chính $\{\text{chìa khóa}\}$, chìa khóa và ngọn đèn, chìa khóa và cái chổi, và bộ đủ ba thứ. 3. Đây là một thứ tự bộ phận. Để thấy nó bắc cầu, cho $a<b-1$ và $b<c-1$. Khi đó $a<b-1<c-2$, nên $a<c-1$. Nếu $a=b$ hoặc $b=c$ thì không phải làm gì. Hai số khác nhau mà đúng cả hai chiều thì $a<b$ và $b<a$, không thể có. Nó không toàn phần: $0$ và $1$ không so sánh được, vì $0<0$ là sai.
 :::
 
 ## Ghi chú lịch sử

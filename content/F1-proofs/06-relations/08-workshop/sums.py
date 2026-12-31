@@ -59,7 +59,7 @@ if __name__ == '__main__':
     low = [r for r in first if any(all((a, b) in r for b in THREE) for a in THREE)]
     print('orders with one below two others that are not comparable:', len(low))
     none = [r for r in every if not any(answers(r))]
-    print('four times no:', len(none), sorted(map(sorted, none), key=len)[:3])
+    assert len(none) == 204
     good = sum(all(p.index(a) < p.index(b) for a, b in FIRST) for p in permutations(CLOTHES))
     legs = CLOTHES[:5]
     small = sum(all(p.index(a) < p.index(b) for a, b in FIRST[:4]) for p in permutations(legs))

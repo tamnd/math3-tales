@@ -52,10 +52,10 @@ Hãy hỏi hình vẽ của bạn bốn câu của hôm thứ Ba:
 
 1. Chiếc cúc nào cũng có vòng phải không? (*Phản xạ.*)
 2. Mũi tên nào cũng có mũi tên đi ngược lại phải không? (*Đối xứng.*)
-3. Có đúng là không hai chiếc cúc khác nhau nào có mũi tên cả đi lẫn về không? (*Phản đối xứng.*)
+3. Có đúng là giữa hai chiếc cúc khác nhau không bao giờ có mũi tên cả đi lẫn về không? (*Phản đối xứng.*)
 4. Hễ mũi tên này nối tiếp mũi tên kia thì có mũi tên đi thẳng phải không? (*Bắc cầu.*)
 
-Câu thứ tư là câu nhiều người trả lời sai nhất. Nếu có mũi tên từ $1$ sang $2$ và một mũi tên từ $2$ về $1$, thì đi hết hai mũi tên ta từ $1$ lại về $1$, nên phải có cái vòng ở $1$.
+Hãy cẩn thận với câu thứ tư. Nếu có mũi tên từ $1$ sang $2$ và một mũi tên từ $2$ về $1$, thì đi hết hai mũi tên ta từ $1$ lại về $1$, nên phải có cái vòng ở $1$.
 
 Ông thị trưởng có bốn điều ước. Bạn vẽ được không?
 
@@ -84,7 +84,7 @@ Trong $512$ hình vẽ, mỗi loại có bao nhiêu? Có những số chỉ cầ
 | thứ tự bộ phận | 19 | đếm từng hình |
 | thứ tự toàn phần | 6 | bằng số cách xếp ba vật thành một hàng |
 
-Phần lớn hình vẽ chẳng thuộc loại nào trong số này. Quan hệ dùng để xếp loại được là của hiếm: $512$ hình mới có $5$. Ông thị trưởng xin chép câu ấy đem về treo.
+Có $204$ hình vẽ trả lời *không* cho cả bốn câu hỏi. Còn quan hệ dùng để xếp loại được là của hiếm: $512$ hình mới có $5$. Ông thị trưởng xin chép câu ấy đem về treo.
 
 ### Thí nghiệm thứ ba: mặc quần áo buổi sáng
 
@@ -104,7 +104,7 @@ Vậy suốt mười một tháng, sáng nào ta cũng có thể mặc quần á
 
 ## Câu đố
 
-1. Quy tắc nào dưới đây chia được một trường học thành các lớp tương đương? *Sinh cùng tháng. Ngồi cạnh nhau. Có một thứ tiếng mà cả hai cùng nói được.*
+1. Quy tắc nào dưới đây chia được một trường học thành các lớp tương đương? *Có số anh chị em bằng nhau. Ngồi cạnh nhau. Có một thứ tiếng mà cả hai cùng nói được.*
 2. Trên bàn có bốn hạt đậu khác nhau. Có bao nhiêu cách chia chúng thành các lớp?
 3. Điều ước thứ tư của ông thị trưởng chỉ có một hình vẽ. Với một trăm chiếc cúc thì sao? Những quan hệ nào vừa là quan hệ tương đương vừa là thứ tự bộ phận?
 4. Xếp thứ tự các số từ $1$ đến $8$ theo quan hệ *chia hết*. Những số nào là cực đại? Có phần tử bé nhất không, có phần tử lớn nhất không? Trong tám số này, cận trên đúng của $2$ và $3$ là số nào, của $3$ và $4$ là số nào?

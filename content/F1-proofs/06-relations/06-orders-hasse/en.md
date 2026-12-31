@@ -142,12 +142,12 @@ Read $a\preceq b$ as "$a$ comes before $b$, or it is $b$", and $a\prec b$ as "$a
 
 ## Think about it
 
-1. Draw the Hasse diagram of the divisors of $18$, ordered by "divides". How many lines does it have, and which two pairs are not comparable?
+1. Draw the Hasse diagram of the divisors of $18$, ordered by "divides". How many lines does it have, and which pairs are not comparable?
 2. Which of the eight collections of badges are comparable with $\{\text{key}\}$, itself included?
 3. On the whole numbers let $a$ come before $b$ if $a=b$ or $a<b-1$. Is this a partial order? Is it total?
 
 ::: {.answers}
-**Answers.** 1. The divisors are $1,2,3,6,9,18$. The lines go from $1$ to $2$ and $3$, from $2$ to $6$, from $3$ to $6$ and $9$, and from $6$ and $9$ to $18$: seven lines. Not comparable are $2$ and $9$, and $6$ and $9$. 2. Five: the empty one, $\{\text{key}\}$ itself, key and lamp, key and broom, and all three. 3. It is a partial order. For transitivity take $a<b-1$ and $b<c-1$. Then $a<b-1<c-2$, so $a<c-1$. If $a=b$ or $b=c$, there is nothing to do. Both directions for different numbers would mean $a<b$ and $b<a$, which cannot be. It is not total: $0$ and $1$ are not comparable, because $0<0$ is false.
+**Answers.** 1. The divisors are $1,2,3,6,9,18$. The lines go from $1$ to $2$ and $3$, from $2$ to $6$, from $3$ to $6$ and $9$, and from $6$ and $9$ to $18$: seven lines. Not comparable are $2$ and $3$, $2$ and $9$, and $6$ and $9$. 2. Five: the empty one, $\{\text{key}\}$ itself, key and lamp, key and broom, and all three. 3. It is a partial order. For transitivity take $a<b-1$ and $b<c-1$. Then $a<b-1<c-2$, so $a<c-1$. If $a=b$ or $b=c$, there is nothing to do. Both directions for different numbers would mean $a<b$ and $b<a$, which cannot be. It is not total: $0$ and $1$ are not comparable, because $0<0$ is false.
 :::
 
 ## History notes
