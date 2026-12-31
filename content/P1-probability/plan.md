@@ -120,7 +120,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
-| 5.1 | How Often in Thirty Mornings? | Ba mươi sáng được mấy lần? | A street has ten names in the urn. They count how likely each number of crowns in one month is |
+| 5.1 | How Often in Thirty Mornings? | Ba mươi buổi sáng, được mấy lần? | A street has ten names in the urn. They count how likely each number of crowns in one month is |
 | 5.2 | Waiting for the Crown | Đợi vương miện | How long until Oliver is king? The urn does not remember how long he has waited |
 | 5.3 | The Lots Do Not Go Back | Thăm rút rồi không trả lại | For the seven crown bearers they draw seven lots at once. Now one lot changes the next one, and the mean does not mind |
 | 5.4 | The Law of the Rare | Quy luật của những điều hiếm | Many names, a tiny chance for each. They need only one number, the mean, and the whole table is there |
