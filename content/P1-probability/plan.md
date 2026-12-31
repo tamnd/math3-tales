@@ -107,14 +107,14 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
-| 4.1 | The Point Where It Balances | Điểm giữ thăng bằng | Edmund puts the weights on a rod. The fair price is the place where the rod stays level, even if nobody ever gets exactly that |
+| 4.1 | The Point Where It Balances | Điểm thăng bằng | Edmund puts the weights on a rod. The fair price is the place where the rod stays level, even if nobody ever gets exactly that |
 | 4.2 | A Rod without Gaps | Thanh cân không kẽ hở | The delays have a thickness and no bars. They balance a board, and one board cannot be balanced |
 | 4.3 | One Definition for Both | Một định nghĩa cho cả hai | A lamp fails at once with some chance, or later. It is neither the one kind nor the other, and they fit it in from below |
 | 4.4 | Fifty Hats | Năm mươi chiếc mũ | All hats come back in a wrong order. On average one person has the right one, with ten guests and with fifty. They only had to add |
-| 4.5 | How Far from the Middle? | Cách điểm giữa bao xa? | Two insurances have the same fair price. With the one Edmund sleeps, and with the other one he does not |
+| 4.5 | How Far from the Balance Point? | Cách điểm thăng bằng bao xa? | Two insurances have the same fair price. With the one Edmund sleeps, and with the other one he does not |
 | 4.6 | A Promise from Two Numbers | Lời hứa từ hai con số | They know only the mean and the spread. That is enough to promise that the largest damage is rare |
 | 4.7 | The Mean of the Squares | Trung bình của bình phương | First the mean and then the square, or first the square and then the mean? For a curve like a bowl the order has a winner |
-| 4.8 | Count the Days That Are Left | Đếm những ngày còn lại | The mean of a waiting time is the sum of the chances that one is still waiting. Edmund had multiplied for an hour |
+| 4.8 | Count the Letters That Are Left | Đếm những lá thư còn lại | The mean of a waiting time is the sum of the chances that one is still waiting. Edmund had multiplied for an hour |
 
 ### Chapter 5: King for a Day | Làm vua một ngày
 
