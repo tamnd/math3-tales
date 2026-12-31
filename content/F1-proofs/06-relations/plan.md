@@ -1,64 +1,68 @@
 # Plan: The Town That Sorted Everybody
 
-F1, Chapter 6, sections 6.1 to 6.7. This page is for writers. It tells the end.
+F1, Chapter 6, sections 6.1 to 6.7 and the workshop. This page is for writers. The place is a small town at the foot of a cliff. It has one lane with the houses 1 to 12, and a house 0 that the town forgot. The guest is the mayor, who has no name and who sorts everything.
 
-| Line | Answer |
-| --- | --- |
-| Trouble | At the foot of a cliff the rails end at a grille. The grille has a long iron bar, and it takes the hands of the whole town to lift it. The town has 239 people in its book. It takes 240 |
-| Clock | The procession to the grille is on Saturday. The town goes there by guilds, once a year. Somebody must walk first, and nobody can say who |
-| Mystery | Who bakes the bread? The baker is seen in his shop all day, and the bread is made at night. The answer comes at the end of 6.1. What the bell has to do with it comes in 6.3 |
-| Low point | 6.4. On Thursday the bell cracks, and the rule of the guilds was the bell. The mayor wants to sort everybody anew |
-| Rescue | 6.6. The guilds do not walk in one line. They walk in five streets, and each guild waits only for those whom it needs |
-| Tool | Three questions for a rule. Is everybody together with themselves? Does it hold both ways? Does it pass on? |
-| Door riddle | It is printed over 6.1. The answer is a guild, that is, a class. Each of its members can give it a name |
-| Way out | The wreath hangs on the lowest step that is above all the guilds. The bar goes up. Behind the grille the staircase goes on, and nobody in town has seen its top. This opens Chapter 7 |
+The question of the chapter: when does "the same in this way" sort a set, and what happens when a relation puts things in an order? The answer: three properties cut a set into classes without a gap and without an overlap, and each such cut comes from such a relation. A rule for a whole class must give the same answer for each member. An order can leave two things without a comparison.
 
-## The chain
+## The knowledge list
 
-| Day | Tale | What happens | Then |
+| Section | Idea | Wrong belief | Scene |
 | --- | --- | --- | --- |
-| Monday | 6.1 The Book of Who Knows Whom | An invitation must be brought by somebody whom you know. Alice sends the sweep to the doctor, for he knows the doctor, and the doctor does not open. Two scribes read the same book from two sides of one table | the scribe on the wrong side has the right book. All letters are out, and one man stands neither on the left nor on the right |
-| Tuesday | 6.2 Three Questions at the Door | To put Gavonn into a guild, one must know the rule of the guilds, and nobody remembers it. The people bring rules to the guildhall, and the doorkeeper asks each of them three questions. A scribe believes that two are enough | they are not enough for a man who sits at no table. At night Gavonn hears a bell |
-| Wednesday | 6.3 The Twin Who Was Forgotten | The rule is the bell that gets you out of bed. Now two guilds want Gavonn. If he were in both, both would be one | he is in the guild of the Oven and in no other, and his brother is in the guild of the Counter. The scribe needs a name for a guild and takes his |
-| Thursday | 6.4 The Cake with Clean Cuts | The bell cracks. The town sleeps until noon, and the mayor says that without a rule there are no guilds. But the cake has been cut the night before | who lies in one piece belongs together. The cut has kept the rule |
-| Friday | 6.5 One Speaker for the Guild | The mayor asks one member of each guild what is to be painted on the banner. The Oven gets the banner WE ARE 61 YEARS OLD | a question to a guild is allowed only if each member gives the same answer. The cloth is gone, and the Oven will walk with an empty banner |
-| Saturday morning | 6.6 The Procession Nobody Could Begin | Two ladies say that they are the first, and both have a list. Alice draws who needs whom, and leaves out each arrow that follows from others | the net has two beginnings. The town walks through its streets, and not in a line |
-| Saturday evening | 6.7 The Lowest of the High Steps | Many steps are above all the banners. The wreath belongs on the lowest of them. Then Euclid begins to climb | it is step 41, though Euclid never gets there. The bar goes up, and Vernaxa punches the sixth hole |
+| 6.1 Relations | A relation is a set of ordered pairs, and any set of pairs will do | A relation needs a reason or a formula | The Book of the first five houses has ten lines |
+| 6.1 | The order in a pair matters | If the tailor knows the doctor, the doctor knows the tailor | The doctor does not open the door to the tailor |
+| 6.1 | A list, a table of 0 and 1, and a drawing with arrows say the same | They are three subjects | Row and column of the watchman |
+| 6.1 | The inverse relation always exists. Arrows turn, and rows and columns change places | The page upside down is nonsense | The mayor reads the Book from the other side of the table |
+| 6.1 | A relation can join two different sets. A function is a relation with exactly one arrow from each element | Each relation is a function | The players and their instruments |
+| 6.1 | "Divides" and "is equal to" are relations. On n things there are $2^{n^2}$ relations | A relation is only for people | The numbers 1 to 6, and the 16 books for two people |
+| 6.2 Properties | Reflexive, symmetric and transitive are statements about all elements | One good example is enough | Three questions at the door of the town hall |
+| 6.2 | One counterexample says no. A yes needs a reason for any elements | A table of examples is a proof | "Divides" passes on, first with 3, 12 and 60 |
+| 6.2 | "Nearly the same" does not pass on | Small differences do not matter | One hat size goes along a bench of nine people |
+| 6.2 | Symmetric and transitive do not give reflexive | The first question can be saved | The watchman sits at no table |
+| 6.2 | Antisymmetric: both ways only for one and the same thing. It is not the opposite of symmetric | A rule is either symmetric or antisymmetric | The question at the back door |
+| 6.2 | "If" with a premise that is never true gives a true statement | "Smaller than" fails the fourth question | The rule "smaller than" |
+| 6.3 Equivalence | An equivalence relation has all three properties. The class $[a]$ is the set of all that are related to $a$ | A class needs a chief | Walks of four houses in the lane |
+| 6.3 | Congruence modulo $n$: the difference is a multiple of $n$, also for 0 and for negative numbers | The lane begins at house 1 | House 0 with the baker's twin |
+| 6.3 | Each element is in its own class, so no class is empty | One can be forgotten by a rule | The twin finds his guild |
+| 6.3 | $[a]=[b]$ exactly when $a\sim b$. Two classes with a common element are equal | A person can be in two classes | Two guild books that both want the twin |
+| 6.3 | A class can have many names, and each member can give one | Two names mean two classes | Twelve books in the cupboard, four guilds |
+| 6.4 Partitions | A partition: no empty piece, no overlap, no gap | Any heap of clubs is a partition | Four ways to spoil a cake |
+| 6.4 | The classes of an equivalence relation are a partition | One must look at each case | The walks of the last day |
+| 6.4 | Each partition gives an equivalence relation: "in the same piece" | Without a rule in words there is no relation | The rule has been eaten, and the cut remains |
+| 6.4 | The two ways undo each other. On the table a partition gives squares | They are two subjects | The table of the thirteen people |
+| 6.4 | Three things have 5 partitions, so they have 5 equivalence relations among 512 relations | One must test all relations | Three sugar figures |
+| 6.5 Quotient sets | The quotient set has the classes as its elements. The quotient map sends each element to its class | The quotient set is a smaller set of people | The town seen from the hill: four lights |
+| 6.5 | A rule for classes is well defined exactly when related members give the same answer | A formula is always a function | The banner "WE LIVE AT HOUSE 7" |
+| 6.5 | The remainder by 2 is a question for these guilds. The remainder by 3 is not | A clever question is a good question | A table of questions |
+| 6.5 | Adding and multiplying classes does not depend on the members | One may calculate with any names without a proof | Walks after walks |
+| 6.5 | Whole numbers from pairs of natural numbers: $(a,b)\sim(c,d)$ when $a+d=b+c$ | A debt is no number | The cash book with two columns |
+| 6.6 Orders | A partial order is reflexive, antisymmetric and transitive. Two elements need not be comparable | Everything can be put in a line by its rank | Eight people with sets of badges |
+| 6.6 | An order on badges is no order on people: two people can have the same badges | The people are ordered | The two lamp badges |
+| 6.6 | A Hasse diagram leaves out loops and arrows that follow from others | Each arrow must be drawn | 27 pairs become 12 lines |
+| 6.6 | Many total orders agree with one partial order | There is one right line | The procession goes over a narrow bridge |
+| 6.6 | "Divides" orders the divisors of 12 | Orders are only for size | 4 and 6 |
+| 6.7 Bounds | Greatest: above all others. Maximal: nothing is above it | They are one thing | The rehearsal without the mayor has three last people |
+| 6.7 | An upper bound can lie outside the set. The least upper bound is the lowest of them, and there is at most one | A bound belongs to the set | A wreath above all banners |
+| 6.7 | A set can have a least upper bound and no greatest element | The largest number below 1 exists | The snail that goes half of the way |
+| 6.7 | Some sets have no upper bound, and some have upper bounds but no least one | There is always a least one | A net with two roofs, and the fractions whose square is below 2 |
+| 6.7 | In the order by inclusion the least upper bound is the union, for "divides" it is the least common multiple | Least upper bounds are for heights only | Badges, and 4 and 6 |
 
-The batons are a man who is not in the book, a bell in the night, a name for a guild, a cake, an empty banner, a net of streets, and a staircase without a top.
+## The scenes and the endings
 
-## Who finds what
-
-| Tale | Who finds the idea | Who is wrong |
-| --- | --- | --- |
-| 6.1 | Oliver, because there is no other chair | Alice, who reads a pair in the wrong direction |
-| 6.2 | Alice | The scribe with the short sleeves, who wants to save a question |
-| 6.3 | Oliver, with a rope | The two masters, who both write him down |
-| 6.4 | Gavonn finds the way back to the rule. Alice sees why it works | The mayor, who believes that a rule holds only as long as somebody can say it |
-| 6.5 | Oliver | The mayor, who asks one person and paints at once |
-| 6.6 | Alice | Everybody who wants a line. Both ladies are right |
-| 6.7 | Both, with Euclid | The master of the Wheel, who hangs the wreath too high to be on the safe side |
-
-## New people
-
-- **Gavonn** is the twin of the baker. He bakes all the bread of the town, at night, and sleeps when the others are up. So nobody has seen the two brothers together, and everybody takes him for the baker. He speaks softly, as one does at two in the morning. His wish is that somebody says good morning to him and means him. In Vietnamese he is "bác Gavonn".
-- **Grovexa** is the mayor. She is tall and has a chain and a small bell on a stick, and she likes things that come out even. She says: "Everybody has a place. It is on the list." Her wish is a procession in which nobody asks where to go. In Vietnamese she is "bà Grovexa".
-- The two scribes sit at one table, the one in front of the Book and the other behind it. One has long sleeves and one has short sleeves. They stay without names. In Vietnamese they are "thầy ký tay dài" and "thầy ký tay ngắn".
-- The doorkeeper of the guildhall speaks only in questions. The doctor, the sweep, the lady of the Mill and the lady of the Forge have one or two scenes each and no names.
-
-A search of the English Wikipedia and of Open Library on 2026-12-29 knows no Gavonn and no Grovexa.
+| Tale | Day | Way in | Odd event | Last question |
+| --- | --- | --- | --- | --- |
+| 6.1 | Monday | A book about who knows whom | The mayor has read the Book upside down for twenty years | What must one ask a relation before one may sort a town by it? |
+| 6.2 | Tuesday | A stamp that says SORTED | Nine people get one hat size | If a rule says yes three times, what does the sorted town look like? |
+| 6.3 | Wednesday | A thirteenth chimney that smokes | Two guild books want the same man | Can one find the rule again, if one has only the groups? |
+| 6.4 | Thursday | The rule of the guilds has been eaten | The mayor cuts a cake in four wrong ways | A guild has many members. Which of them may speak for it? |
+| 6.5 | Friday | A guild cannot speak all at once | A banner that is wrong for two thirds of its guild | What if a rule does not make people equal, but puts one before the other? |
+| 6.6 | Saturday | Everybody says "after you" | The man without a badge is the only one who can begin | Who is the last, and what is above all of them? |
+| 6.7 | Sunday | A wreath that is hung too high | A snail never reaches the step that stops it | Can one do all this with a drawer of buttons? |
 
 ## Things that must agree
 
-- The sign at the station says: 239 PEOPLE. EVERYBODY IN EXACTLY ONE GUILD. On Wednesday evening the number is changed to 240.
-- There are five guilds: the Oven 36, the Mill 30, the Forge 48, the Wheel 54 and the Counter 72. That is 240. Before Wednesday the baker was counted in the Oven. Now Gavonn is there in his place, and the baker is one of the 72 of the Counter.
-- The bells: two o'clock for the Oven, four for the Mill, five for the Forge, six for the Wheel, seven for the Counter. The rule is: the same bell gets both of you out of bed. Being awake at that time is not enough.
-- The page of the lane in 6.1: the sweep lives at A, the doctor at B, the miller's daughter at C, the lady with the geese at D, the night watchman at E. The eleven lines are A B, A C, A D, A E, B D, C A, C B, D B, D E, E B and E E. The left one knows the right one.
-- The three questions are always asked in the same order: yourself, both ways, passing on. The back door of the guildhall has another second question. It is for rules that put people in a row.
-- The cake of 6.4 has 240 sugar figures. The pieces are cut on Wednesday night, before the bell cracks. The council has twelve members: Oven 3, Mill 2, Forge 2, Wheel 4, Counter 1.
-- The Oven's banner is empty since 6.5, and Gavonn carries it on Saturday.
-- Who needs whom: the Oven needs the Mill. The Wheel needs the Mill (for grease) and the Forge. The Counter needs the Oven and the Wheel. The net has five lines, and it has the same shape as the numbers 2, 3, 4, 6 and 12 with "divides". There are five lines of march that would be right, and that is one reason for not taking any.
-- The two ladies were in the queue of the opera at the end of 5.7. The lady of the Mill is the older one, the lady of the Forge has lived longer in the town.
-- The chalk line of this chapter is "Then p is even too. This is easy", on the wall of the guild house of the Oven, in 6.3. Under it is a line of dots, as if the writer had waited for applause. Alice copies it into her notebook. Nobody explains it, and the professor says nothing about it.
-- The staircase begins behind the grille, and its lowest part can be reached from the square. In 6.7 the poles of the banners reach to the steps 23, 31, 28, 40 and 37. The wreath hangs on step 41. Nobody looks at the front of that step, for there Chapter 7 has its line.
-- There is no small window in this chapter.
+- The houses: 0 the baker's twin, 1 the baker, 2 the doctor, 3 the tailor, 4 the night watchman, 5 the smith, 6 the teacher, 7 the chimney sweep, 8 the miller, 9 the clockmaker, 10 the gardener, 11 the goose woman, 12 the mayor. In Vietnamese: người anh em song sinh, thợ bánh, bác sĩ, thợ may, bác gác đêm, thợ rèn, cô giáo, người quét ống khói, chủ cối xay, thợ đồng hồ, người làm vườn, bà chăn ngỗng, thị trưởng.
+- The Book of 6.1 has the houses 1 to 5. The ten pairs: baker and baker, baker and doctor, doctor and baker, tailor and doctor, watchman and baker, watchman and doctor, watchman and tailor, watchman and smith, smith and doctor, smith and tailor. The first one knows the second one.
+- The guilds of 6.3 to 6.5: houses 1, 5, 9. Houses 2, 6, 10. Houses 3, 7, 11. Houses 0, 4, 8, 12.
+- The badges of 6.6: the twin none, the doctor the key, the smith the lamp, the sweep the broom, the teacher key and lamp, the gardener key and broom, the watchman lamp and broom, the mayor all three.
+- The banners of 6.7 reach to the steps 12, 9, 15 and 11, so the wreath belongs on step 15.
+- The staircase in the cliff is the place of Chapter 7.

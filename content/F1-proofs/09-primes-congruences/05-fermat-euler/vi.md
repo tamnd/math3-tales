@@ -1,250 +1,193 @@
 ---
 title: Bước chân quay về nhà
+form: 2
+quote: "Cứ gặp góc phố là tôi rẽ trái, thế mà tôi về đến nơi vừa kịp bữa sáng của chính mình."
+by: "Một người khách của vương quốc, trong tấm bưu thiếp gửi cho mình"
 ---
 
-::: sofar
-**Chuyện đã qua.** Cổng thứ chín chỉ mở cho lá thư ai cũng được đọc mà chỉ một người hiểu. Người giữ cổng mười từng gửi đến một cái hộp sắt để làm việc ấy, trên nắp ghi 3233. Thứ Năm, bọn trẻ phát hiện ra rằng cái nắp là một chiếc đồng hồ. Oliver muốn có một cái nhỏ hơn đã.
+Tay quay đặt ở số 3, kim đứng ở số 1. Cứ quay mãi thì kim có trở về số 1 không? Có. Sáng thứ Sáu, khi chưa có bưu kiện nào, Oliver quay tay quay sáu vòng. Đến vòng thứ sáu, một cánh cửa nhỏ phía trên mặt số bật mở, một con chim gỗ thò ra, kêu "Cúc cu!" rồi thụt vào.
+
+Bà trưởng bưu điện liền bắc ấm nước lên bếp. Trong nhà này có một lệ còn cũ hơn cả chiếc tay quay: chim kêu thì pha trà. Mà cứ khi nào kim đến số 1 là chim kêu. Bà gọi đó là lúc kim "về nhà".
+
+Từ nãy đến giờ kim đã đi những đâu? Mỗi vòng tay quay nhân số đang có với 3, rồi chỉ giữ lại số giờ trên mặt đồng hồ. Vậy 1 thành 3. Tiếp theo là 9, trên đồng hồ này là 2, rồi 6, rồi 18 tức là 4, rồi 12 tức là 5, cuối cùng là 15, tức là 1.
+
+![Hình 1. Tay quay đặt ở số 3. Các số nhỏ đếm vòng quay. Kim ghé qua mọi giờ từ 1 đến 6 và về nhà sau sáu vòng quay.](figs/01-vi.svg)
+
+Oliver bảo tất nhiên phải là sáu, vì đồng hồ có bảy giờ mà chẳng bao giờ kim rơi vào 0. Đoán thế là khá hay. Nhưng tay quay còn đặt được ở những số khác, và cô bé Alice thử nốt.
+
+| Tay quay | Lúc đầu | 1 | 2 | 3 | 4 | 5 | 6 |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 1 | 1 | 1 | 1 | 1 | 1 | **1** |
+| 2 | 1 | 2 | 4 | 1 | 2 | 4 | **1** |
+| 3 | 1 | 3 | 2 | 6 | 4 | 5 | **1** |
+| 4 | 1 | 4 | 2 | 1 | 4 | 2 | **1** |
+| 5 | 1 | 5 | 4 | 6 | 2 | 3 | **1** |
+| 6 | 1 | 6 | 1 | 6 | 1 | 6 | **1** |
+
+Có dòng về sớm hơn rồi đi lại đúng lối cũ. Nhưng sau sáu vòng thì dòng nào cũng đã về số 1. Trong bảng chỉ thiếu số 0. Tay quay đặt ở 0 thì vừa quay một vòng, kim đã rơi vào 0 và ở đó mãi mãi.
+
+Trong sáu dòng ấy, chim kêu mười lăm lần. Bà trưởng bưu điện là người giữ lệ. Bà đang uống chén thứ mười lăm. Thương bà, Alice lắp vào đồng hồ một mặt số khác để bà nghỉ một lát.
+
+## Con chim không ra
+
+Đó là mặt số mười giờ. Oliver chờ chim kêu sau chín vòng quay. Cậu đặt tay quay ở số 2.
+
+Kim đi từ 1 sang 2, sang 4, sang 8, sang 6 rồi về 2. Từ đó kim cứ đi vòng quanh bốn giờ ấy, mà trong bốn giờ ấy không có số 1. Oliver quay đến một trăm vòng. Người đánh xe vào xin chén trà và ra về tay trắng.
+
+::: {.verse}
+**Hôm nay không có trà**
+
+| Lắp mặt số mười giờ,
+| Tay quay đặt số hai.
+| Hai, bốn, tám rồi sáu,
+| Lại hai, cứ thế hoài.
+|
+| Ấm nằm im trên bếp,
+| Chén xếp thành một hàng.
+| Chim đợi kim về một,
+| Kim chẳng chịu rẽ ngang.
+|
+| Bác đánh xe ghé cửa,
+| Chén khô, chẳng thấy chim.
+| Trà hôm nay không có,
+| Xin bác hỏi cây kim.
 :::
 
-Thứ Sáu, mặt trong cửa sổ đóng băng, và ông Edmund có tấm biển mới.
+![Hình 2. Mặt số mười giờ, tay quay đặt ở số 2. Kim rời số 1 rồi rơi vào một vòng không có số 1.](figs/02-vi.svg)
 
-NHÌN THẺ CỦA CHÚNG TÔI, KHÔNG AI BIẾT BẠN ĐÃ CHỌN SỐ NÀO.
+Vậy quy tắc "số vòng quay kém số giờ 1 đơn vị" của Oliver không đúng cho mọi đồng hồ. Số bảy có gì mà số mười không có? Bảy là số nguyên tố. Nhưng điều ấy thì liên quan gì đến tay quay? Sáu dòng của một cái bảng chẳng nói gì về mặt số 61 giờ, và không ai muốn quay sáu mươi vòng với lần lượt từng số.
 
-Dưới biển là một dãy hộp trà bằng thiếc. Hộp nào cũng có khóa với một bánh xe số, và một dòng chữ nhỏ trên nắp. *11. Nhân mười lần. Giữ phần dư. Ghi lên thẻ.*
+## Sáu lá thư đổi chỗ
 
-"Hộp của mình đấy!" Oliver nói. "Chỉ có điều nó nhỏ!"
+Trên tường cạnh đồng hồ là các ngăn thư. Alice lấy các ngăn từ 1 đến 6, đặt vào mỗi ngăn một lá thư. Rồi cô ra một lệnh chung cho tất cả: số của ngăn được nhân với 3, tính theo mặt số bảy giờ. Lá thư ở ngăn 1 sang ngăn 3, vì $3\cdot1=3$. Lá thư ở ngăn 2 sang ngăn 6, vì $3\cdot2=6$. Lá thư ở ngăn 3 sang ngăn 2, vì $3\cdot3=9$ đứng ở 2, cứ thế mà làm.
 
-"Chúng tôi làm cho nó gọn tay hơn," ông Edmund nói. "Người ta thấy cái lớn ở trong sảnh, rồi người ta suy nghĩ. Hai xu."
+![Hình 3. Sáu lá thư, mỗi lá sang ngăn có số gấp 3, tính trên đồng hồ. Sau đó mỗi ngăn lại có một lá.](figs/03-vi.svg)
 
-Oliver trả tiền rồi bê cái hộp ra bàn, Alice và cậu bé chân dài theo sau. Cậu nghĩ đến số 4 và không nói với ai. Cậu vặn bánh xe đến số ấy rồi đóng nắp. Sau đó cậu nhân, trên đồng hồ mười một giờ. Bốn nhân bốn là mười sáu, tức là 5. Nhân bốn là hai mươi, tức là 9. Rồi đến 3, rồi 1, rồi lại 4. Khi đã có mười con số bốn, cậu đứng ở số 1. Cậu ghi số 1 lên thẻ.
+Sáu lá thư đến các ngăn 3, 6, 2, 5, 1 và 4. Không ngăn nào trống, không ngăn nào có hai lá. Có hai lý do.
 
-"Một," Alice đọc. "Đến chị." Cô nghĩ đến số 7. Cô đi qua 5, 2, 3, 10, 4, 6, 9 và 8, vòng khắp cả sảnh, và khi đã có mười con số bảy, cô đứng ở số 1.
+Thứ nhất, không lá nào rơi vào 0. Muốn rơi vào 0 thì 3 nhân với số của ngăn phải chia hết cho 7. Theo bổ đề Euclid (truyện 9.1), khi ấy 3 hoặc một số từ 1 đến 6 phải chia hết cho 7, mà cả hai đều không. Thứ hai, không có hai lá nào gặp nhau. Nếu 3 nhân ngăn này và 3 nhân ngăn kia đứng cùng một giờ thì ta giản ước được số 3, vì đồng hồ có số giờ nguyên tố cho phép làm thế (truyện 9.4). Vậy hai ngăn ấy vốn là một. Sáu lá thư, không lá nào ở 0, không hai lá nào chung chỗ: sáu ngăn lại đầy đủ như trước.
 
-"Tớ chọn mười," cậu bé nói. "Nó cứ nhảy lò cò. Mười, một, mười, một. Cuối cùng tớ cũng ra một."
+Bây giờ ta nhân. Trước khi chuyển, tích các số của những ngăn có thư là $1\cdot2\cdot3\cdot4\cdot5\cdot6=720$. Sau khi chuyển, vẫn sáu ngăn ấy có thư, nên tích các số của ngăn vẫn là 720. Ta cũng có thể tính theo từng lá thư, và lá nào cũng mang theo một số 3:
 
-Họ nhìn ba cái thẻ. Rồi họ thử nốt các số còn lại, từ 1 đến 10. Lần nào cũng là 1.
+$$(3\cdot1)\cdot(3\cdot2)\cdot(3\cdot3)\cdot(3\cdot4)\cdot(3\cdot5)\cdot(3\cdot6)=3^6\cdot720.$$
 
-Oliver bê cái hộp trả về quầy. "Thẻ nào cũng giống nhau!"
+Số này lớn hơn 720 nhiều, vì $3\cdot4$ là 12 chứ không phải 5. Nhưng trên đồng hồ, 12 và 5 là cùng một giờ, và ta được phép lấy số dư trước khi nhân. Vậy $3^6\cdot720$ và $720$ đứng cùng một giờ. Các thừa số của 720 đều là số từ 1 đến 6, nên 720 không chia hết cho 7, và ta giản ước được 720. Còn lại
 
-"Thì trên biển ghi thế mà," ông Edmund nói. "Không ai biết được."
+$$3^6\equiv1\pmod7.$$
 
-"Nhưng người nhận hộp cũng có biết được đâu ạ!"
+Vậy sáu vòng quay với số 3 đưa kim từ 1 về 1. Tính thử cũng thấy khớp: $3^6=729=104\cdot7+1$.
 
-"Không," ông Edmund nói. "Cái đó tính luôn trong giá."
+Có thay được số 3 và số 7 bằng những số khác không? Về số 3, ta chỉ dùng đến việc 3 không chia hết cho 7. Về số 7, ta chỉ dùng đến việc 7 là số nguyên tố, để có bổ đề Euclid và để giản ước. Vậy vẫn những lá thư ấy chứng minh được cho mọi đồng hồ có số giờ nguyên tố. Nếu số giờ là số nguyên tố $p$, và $a$ không chia hết cho $p$, thì sau $p-1$ vòng quay với số $a$, kim về nhà. Giáo sư Abel đến vì trà rồi ở lại vì mấy lá thư. Ông bảo đó là **định lý Fermat nhỏ**.
 
-## Đến mười thì ai cũng về nhà
+Trên mặt số mười giờ, chứng minh ấy gãy ở đúng một chỗ, và ta chỉ được ra chỗ ấy. Khi tay quay đặt ở số 2, lá thư ở ngăn 1 và lá thư ở ngăn 6 cùng đến ngăn 2, còn lá thư ở ngăn 5 rơi vào 0. Các ngăn lẻ thì chẳng nhận được lá nào. Câu "vẫn là những ngăn ấy" ở đây là câu sai.
 
-Oliver tức vì mất hai xu. Alice thì không. Cô đã viết cả mười chuyến đi thành hàng, dòng nọ dưới dòng kia, và quên cả rét.
+![Hình 4. Vẫn lệnh ấy, với mặt số mười giờ và tay quay ở số 2. Ở các ngăn 2, 4, 6, 8 đều có hai lá gặp nhau, và một lá rơi vào 0.](figs/04-vi.svg)
 
-"Nhìn này," cô nói. "Số mười đi hai bước là về đến nhà, rồi lại lên đường. Số bốn thì năm bước. Số bảy cần đủ mười bước. Mỗi số đi một đường khác hẳn, có số còn đi mấy vòng. Nhưng đến bước thứ mười thì *tất cả* đều ở nhà."
+## Quay thêm để gỡ lại
 
-"Ở nhà là sao ạ?"
+Hãy nhìn bước cuối trước khi về nhà. Quay với số 3, kim đã đến 5, và thêm một vòng nữa thì về 1. Vậy $5\cdot3\equiv1$. Ai quay một vòng với số 3 rồi một vòng với số 5 thì đã nhân với 15, mà trên đồng hồ này nhân với 15 cũng như nhân với 1. Số 3 làm gì, số 5 gỡ lại hết.
 
-"Là ở số 1. Nếu chị đứng ở số 1 mà nhân với bảy thì chị lại đứng ở số bảy, và mọi thứ bắt đầu lại từ đầu."
+Hai số như thế là **nghịch đảo** của nhau. Trên đồng hồ bảy giờ, trừ số 0, giờ nào cũng có nghịch đảo. Đó là giờ mà kim đứng ngay trước khi về nhà.
 
-![Hình 1. Mỗi số tự nhân với mình trên đồng hồ mười một giờ. Có số về đến 1 sớm. Đến bước thứ mười thì tất cả đều đã về.](figs/1-walks.svg)
+Với mặt số mười giờ thì phải nhìn kỹ hơn. Ở đó $3\cdot7=21$ đứng ở 1, $9\cdot9=81$ cũng thế, và $1\cdot1$ thì khỏi nói. Số 2 không có nghịch đảo, vì bội của 2 là số chẵn, chẳng bao giờ đứng ở 1. Số 5 cũng vậy, vì bội của 5 chỉ đứng ở 0 hoặc 5. Còn 1, 3, 7 và 9 thì ngoài số 1 không có ước chung nào với 10, nên giản ước được (truyện 9.4). Hãy đặt vào mỗi ngăn trong mười ngăn một lá thư, và đặt tay quay ở một trong bốn số ấy. Không hai lá nào gặp nhau, nên cả mười ngăn lại đầy. Vậy có một lá đến ngăn 1, và lá ấy đi từ ngăn mang số nghịch đảo.
 
-"Mười một giờ thì mười bước," Oliver nói. "Bảy giờ có thế không nhỉ?"
+![Hình 5. Ai là nghịch đảo của ai. Trên mặt số bảy giờ, trừ số 0, giờ nào cũng có nghịch đảo. Trên mặt số mười giờ chỉ có 1, 3, 7 và 9.](figs/05-vi.svg)
 
-Họ thử. Với bảy giờ, tất cả về nhà sau sáu bước. Với mười ba giờ thì họ tính đến mười giờ sáng, và tất cả về nhà sau mười hai bước.
+Bây giờ ta chỉ đặt thư vào các ngăn 1, 3, 7, 9, và vẫn để tay quay ở một trong bốn số ấy. Bốn lá thư đổi chỗ cho nhau. Tại sao không lá nào ra khỏi bốn ngăn? Trong bốn số ấy, không số nào có thừa số 2 hay thừa số 5. Tích của hai số như thế cũng không có, nên lại đứng ở 1, 3, 7 hoặc 9. Hai lá cũng không gặp nhau, vì ta giản ước được. Vậy vẫn chứng minh ấy cho biết kim về nhà sau **bốn** vòng. Với số 3, kim đi 1, 3, 9, 7, 1, và người đánh xe có trà. Nói chung, số vòng quay bằng số những giờ có nghịch đảo. Đó là **định lý Euler**. Khi số giờ là số nguyên tố thì chỉ có số 0 không có nghịch đảo, và ta gặp lại định lý Fermat.
 
-"Lần nào cũng kém một," cậu bé nói.
+## Biết đường về để làm gì
 
-"Chị muốn có một chữ *vì*," Alice nói.
+Trên đồng hồ bảy giờ, sau một trăm vòng quay với số 3 thì kim ở đâu? Cứ sáu vòng là kim về nhà một lần. Một trăm vòng là mười sáu lần như thế, thêm bốn vòng lẻ ra, và sau bốn vòng kim đứng ở 4. Vậy $3^{100}$ chia cho 7 dư 4, mà chưa ai nhìn thấy số ấy, một số có 48 chữ số.
 
-## Mười lá thư đổi chỗ
+Ở đây có đến hai đồng hồ. Một chiếc chỉ giờ và có bảy giờ. Chiếc kia đếm vòng quay và chỉ có sáu chỗ.
 
-Chính Oliver bắt đầu bày thư ra sàn. Cậu vẽ một cái vòng mười một giờ, và đặt lên mỗi chỗ từ 1 đến 10 một lá thư. Số không thì để trống.
+![Hình 6. Các vòng quay có đồng hồ riêng, với sáu chỗ. Một trăm vòng dừng đúng chỗ của bốn vòng.](figs/06-vi.svg)
 
-"Hôm qua em đi mỗi bước bốn," cậu nói. "Trên đồng hồ của chị, em đến mỗi chỗ đúng một lần. Vậy bây giờ cho *tất cả* đi cùng một lúc. Thư ở số 1 sang số 4. Thư ở số 2 sang số 8. Thư ở số 3 sang mười hai, tức là số 1." Cậu bò quanh vòng và đẩy các lá thư. "Lá nào cũng đến chỗ gấp bốn chỗ của nó."
+Thế con chim có mách được số nào là số nguyên tố không? Hãy làm một đồng hồ $n$ giờ, đặt tay quay ở số 2 và quay $n-1$ vòng. Nếu $n$ là số lẻ mà vòng cuối chim không kêu thì chắc chắn $n$ không phải là số nguyên tố, vì nếu $n$ là số nguyên tố thì theo định lý Fermat, chim đã phải ra. Với $n=9$, ta có $2^8=256=28\cdot9+4$. Chim không kêu, vậy 9 là hợp số, và ta biết điều đó mà chưa cần tìm ra ước nào.
 
-"Nhưng tại sao mỗi chỗ chỉ có một lá?" Alice hỏi.
+Nhưng nếu chim kêu thì phải cẩn thận. Với 341 giờ, $2^{10}=1024=3\cdot341+1$, nên kim về nhà sau 10 vòng, và do đó sau 340 vòng cũng ở nhà. Chim kêu. Vậy mà $341=11\cdot31$.
 
-"Giả sử có hai lá đụng nhau. Lá này với lá kia. Thế thì bốn lần lá này và bốn lần lá kia ở cùng một chỗ. Vậy bốn lần *hiệu* của chúng chia hết cho mười một." Cậu ngồi bệt xuống gót chân. "Mà mười một là một cái bao xám. Nó không thể nhét một mẩu vào số bốn, còn mẩu kia vào chỗ khác. Nó phải vào trọn trong số bốn, hoặc trọn trong cái hiệu, không thì thôi. Mà cả hai đều nhỏ quá."
+| Số giờ | Số vòng quay với số 2 | Kim đứng ở | Con chim | Là số nguyên tố? |
+|---:|---:|---:|---|---|
+| 7 | 6 | 1 | kêu | phải |
+| 9 | 8 | 4 | im lặng | không, 3 · 3 |
+| 11 | 10 | 1 | kêu | phải |
+| 15 | 14 | 4 | im lặng | không, 3 · 5 |
+| 341 | 340 | 1 | kêu | không, 11 · 31 |
 
-"Còn mười thì làm được," Alice nói. "Mười chịu tách. Nó nhét số hai vào con bốn, còn số năm vào khoảng giữa ba và tám. Thế nên mới có hai giá mực!"
+Vậy chim kêu với mọi số nguyên tố lẻ, và thỉnh thoảng kêu cả với một số khác.
 
-"Vậy là vì số của chị là *số nguyên tố*."
+## Con đường đã đi
 
-Cả hai im một lúc, vì chuyện này đã làm họ bứt rứt từ hôm qua.
+![Hình 7. Điều gì dựa vào điều gì. Những lá thư cần phép giản ước. Hai định lý dựa vào những lá thư, và định lý Euler còn cần những giờ có nghịch đảo.](figs/07-vi.svg)
 
-Các lá thư nằm đó. Mỗi chỗ có một lá, y như trước. Đống thư chẳng khác gì, chỉ là các lá thư đã đổi chỗ cho nhau.
+::: {.verse}
+**Sáu lá thư**
 
-"Giờ em nhân chúng lại đi," Alice chậm rãi nói.
+| Sáu thư đổi chỗ cho nhau,
+|     Sáu ngăn lại đủ, trước sau vẫn đầy.
+| Số không ngồi đợi cả ngày,
+|     Chẳng thư nào ghé, đến nay vẫn chờ.
+|
+| Nhân ba sáu bận, nào ngờ
+|     Tích trên mặt số bây giờ vẫn nguyên.
+| Giản đi, số một hiện liền,
+|     Sáu vòng quay hết, kim yên chỗ rồi.
+|
+| Chỉ giờ nguyên tố mà thôi,
+|     Kẻo hai thư gặp, lại ngồi chung ngăn.
+:::
 
-"Nhân những lá nào ạ?"
-
-"Cả mười lá. Cả vòng. Lúc trước là một nhân hai nhân ba, cứ thế đến mười. Chị không biết nó bằng bao nhiêu, và chị cũng chẳng muốn biết. Chị gọi nó là cái đống. Còn bây giờ?"
-
-"Bây giờ vẫn là cái đống ấy."
-
-"Nhưng trong mỗi lá có thêm một con bốn. Em đã nhân từng lá với bốn. Có mười con số bốn trong đó mà lúc trước không có." Cô đứng bật dậy. "Mười con số bốn bước vào sảnh, mà cái đống chẳng thấy gì. Vậy mười con số bốn gộp lại *chẳng làm gì cả*."
-
-"Chúng là số một," Oliver nói.
-
-"Chúng là số một! Với số bảy cũng thế, với số nào không phải số không cũng thế. Đến mười là chúng *phải* về nhà. Muốn khác cũng không được."
-
-"Còn cái đống?" cậu bé hỏi. "Không cần biết nó bằng bao nhiêu à?"
-
-"Bỏ nó đi ở cả hai bên được mà. Trong nó không có số mười một nào. Nó chỉ gồm toàn những số nhỏ hơn."
-
-![Hình 2. Mỗi lá thư đến chỗ gấp bốn chỗ của nó trên đồng hồ mười một giờ. Mỗi chỗ lại có đúng một lá thư.](figs/2-letters.svg)
-
-## Chỉ được thử một lần
-
-"Thế thì chị biết cái hộp thiếc hỏng ở đâu rồi," Alice nói.
-
-Cô mượn cái giũa của bác thợ khắc, cạo chữ *mười* đi và viết đè lên chữ *ba*. "Giờ em ra chỗ khác đi," cô bảo cậu bé. "Bỏ cái gì đó vào, chọn một số để khóa lại, rồi ghi lên thẻ số em tính ra. Nhưng đừng lấy số không hay số một, hai số ấy lộ ngay."
-
-Cậu bé ra sau cây cột. Trong túi cậu có một miếng bánh gừng từ hôm thứ Hai, và ai cũng nghe thấy tiếng nó rơi vào hộp. Cậu quay lại và đặt cái hộp lên bàn. Trên thẻ ghi số 2.
-
-"Em thử lần lượt cũng được," Oliver nói. "Có mỗi mười một số."
-
-"Chỉ được thử *một* lần," cậu bé nói. "Bánh của tớ cơ mà."
-
-Bạn thấy sao? Cậu bé có một số bí mật. Cậu lấy nó ba lần, nhân lại, và ra 2. Chuyến đi của số nào cũng có mười bến, đến bến thứ mười là về nhà rồi bắt đầu lại. Số 2 nằm ở bến thứ mấy? Và nếu bạn nhân các số hai với nhau, mỗi lần thêm một con, thì bạn xuống ở những bến nào?
-
-"Số của em ấy có một chuyến đi," Alice nói, "mà chị không biết nó. Ở bến đầu là số của em ấy. Ở bến mười là số 1. Còn ở bến thứ ba là số 2, em ấy đã nói với mình thế. Nếu chị lấy hai con số hai thì chị có số của em ấy sáu lần. Đó là bến sáu. Ba con là bến chín."
-
-"Bốn con là bến mười hai."
-
-"Làm gì có bến mười hai. Đường đi vòng tròn mà. Mười hai là bến thứ hai." Cô vẽ mười vạch thành một vòng. "Cứ mỗi lần chị đi thêm ba bến. Ba, sáu, chín, hai, năm, tám, *một*."
-
-Cô dừng viên phấn ở bến đầu tiên.
-
-"Nhà cậu ấy ở đấy," Oliver nói.
-
-"Bảy lần! Chị lấy số hai bảy lần là chị đứng ở bến đầu, mà vẫn chẳng biết đường đến đó thế nào." Cô nhân. Hai, bốn, tám. Mười sáu, tức là 5. Mười. Hai mươi, tức là 9. Mười tám, tức là 7.
-
-Cô vặn bánh xe đến số 7. Cái nắp bật lên, đập vào lọ mực.
-
-Cậu bé nhìn miếng bánh gừng. "Tớ có nói với ai đâu," cậu ta nói.
-
-![Hình 3. Chuyến đi của số bí mật có mười bến. Tấm thẻ ở bến thứ ba. Mỗi lần đi ba bến, sau bảy tấm thẻ Alice đến bến đầu tiên.](figs/3-stops.svg)
-
-Họ chơi thêm bốn lần nữa. Cậu bé chọn 5, 8, 2 rồi 9, và lần nào Alice cũng tìm ra trước khi cậu ta kịp đút tay lại vào túi. Rồi Oliver cạo số 9 lên nắp một hộp khác, và hỏng. Số hai về nhà sau sáu bước chứ không phải tám. Số ba rơi vào số không và không bao giờ ra nữa.
-
-"Chín chịu tách," Oliver nói. "Trên nắp phải là số nguyên tố."
-
-"Số nguyên tố thì chị mở được," Alice nói. "Hộp nào cũng được, miễn trên nắp là số nguyên tố. Bớt đi một, đi vòng theo từng bước đều, rồi xem lúc nào thì đến số 1." Các ngón tay cô cóng cả, nên cô ngồi xuống cạnh lò sưởi của bà Đọc Thứ Nhất và viết tất cả vào vở, từ những lá thư trên sàn đến miếng bánh gừng, sao cho ai đọc cũng theo được. Cô chưa bao giờ viết sạch sẽ đến thế. Cô gạch một đường ở dưới cùng. Rồi Oliver gọi từ ngoài sảnh rằng số mười ba cũng được, và cô chạy ra.
-
-## Dòng cuối đọc trước
-
-Khi họ trở lại, bên lò sưởi ấm áp, và bà Rulvenna ngồi đó. Bà đeo cả hai cặp kính. Quyển vở nằm trên đùi bà.
-
-"*Vậy ai biết nhân cũng mở được mọi cái hộp có số nguyên tố trên nắp*," bà đọc. "Nó kết thúc như thế. Bao giờ ta cũng bắt đầu từ đó." Bà giở ngược lại mấy trang. "Rồi ta vẫn đọc nốt phần còn lại. Đoạn những lá thư trên sàn hay đấy. Cháu viết rõ ràng lắm. Chẳng chỗ nào bị lạc."
-
-Alice đứng ở cửa. Phấn dính đến tận khuỷu tay cô. "Đấy là vở của cháu," cô nói.
-
-"Nó là chữ viết, và nó ở trong nhà này." Giọng bà không hề ác ý. "Cái gì viết ra trong nhà này ta cũng đọc. Đó là phận sự của ta. Nếu bỏ qua cái nào thì ta phải biết là cái nào chứ."
-
-Bà đứng dậy, đến bên cái giá và đặt chiếc hộp sắt lên bàn. Nó nặng đến nỗi mấy cái cốc trà kêu lanh canh. 3233.
-
-"Nó có phải số nguyên tố không ạ?" cậu bé hỏi.
-
-Không ai nói gì.
-
-"Ta thử một lần rồi," bà Rulvenna nói. "Ba mươi năm trước, một tối mưa. Chia cho hai không hết, cho ba cũng không. Năm, bảy, mười một, mười ba. Ta thử đến bốn mươi bảy, thế là mười lăm số, và không số nào chia hết. Rồi thì hết nến." Bà đẩy cặp kính để đọc giữa hai dòng lên trán. "Ta biết nó kết thúc thế nào."
-
-"Bớt đi một," Oliver nói nhỏ. "3 232."
-
-"Rồi đi vòng, mỗi bước mười bảy. Trong này có hết." Bà gập quyển vở lại và trả cho Alice, bằng cả hai tay. "Sáng mai các cháu bỏ thư vào, đóng hộp như người giữ cổng muốn, rồi nói cho ta biết trên thẻ ghi gì. Trước khi chuyến thư cuối đi, ta sẽ đọc xong. Khi ấy có hai người hiểu được. Mà ta không tin cổng này mở cho hai người."
-
-"Bà có *muốn* thế không ạ?" Alice hỏi.
-
-Bà Rulvenna nghĩ. Trông bà như người vừa mở trang đầu đã bị mách ai là thủ phạm.
-
-"Chưa ai hỏi ta câu ấy bao giờ," bà nói, rồi đi cho thêm than vào lò.
-
-![Hình 4. Bà Đọc Thứ Nhất với quyển vở. Bao giờ bà cũng bắt đầu từ dòng cuối.](figs/4-reader.svg)
-
-Giáo sư đã vào uống trà. Ông đứng mà đọc trang vở, lần đầu đeo kính, lần sau bỏ kính. Oliver nhìn ông. Đôi khi ông tìm ra được chỗ sai.
-
-"Đúng cả," giáo sư nói.
-
-Những hôm khác, câu ấy nghe thật vui tai.
+Khi tay quay đã nằm lại trong ngăn kéo, một cậu bé mang tin từ lâu đài đến. Thứ Bảy này sẽ có một món đồ quý được chuyển tới bưu điện, và đêm hôm trước, nhà vua cho đội lính của mình đến canh. Bà trưởng bưu điện phải nấu súp và dọn giường. Có bao nhiêu lính thì cậu bé không biết. Cậu chỉ biết họ không chịu để ai đếm mình. Với những vị khách như thế thì dọn bàn ăn làm sao đây?
 
 ## Bí mật toán học
 
-Cho $n\ge2$. Số $x$ thỏa mãn $ax\equiv1\pmod n$ gọi là **nghịch đảo** của $a$ theo môđun $n$. Nó tồn tại đúng khi $a$ và $n$ không có ước chung nào ngoài 1. Có nghịch đảo thì giản ước được: từ $ab\equiv ac$ suy ra $b\equiv c$. Trên đồng hồ có số giờ là một số nguyên tố $p$, điều này đúng với mọi $a$ trừ các bội của $p$.
+Ở đây $p\nmid a$ nghĩa là $p$ không chia hết $a$, còn $\gcd(a,n)$ là ước chung lớn nhất của $a$ và $n$.
 
-> **Định lý nhỏ Fermat.** Cho $p$ là số nguyên tố không là ước của $a$. Khi đó $a^{p-1}\equiv1\pmod p$.
+> **Định lý Fermat nhỏ.** Cho $p$ là số nguyên tố và $a$ là số nguyên với $p\nmid a$. Khi đó $a^{p-1}\equiv1\pmod p$. Với mọi số nguyên $a$, kể cả bội của $p$, ta có $a^p\equiv a\pmod p$.
+>
+> **Nghịch đảo.** Cho $n\ge2$. Số nguyên $a$ có nghịch đảo modulo $n$, tức là có $b$ để $a\cdot b\equiv1\pmod n$, khi và chỉ khi $\gcd(a,n)=1$. Khi đó mọi nghịch đảo của $a$ đều đồng dư với nhau modulo $n$.
+>
+> **Định lý Euler.** Gọi $\varphi(n)$ là số các số nguyên từ $1$ đến $n$ nguyên tố cùng nhau với $n$. Nếu $\gcd(a,n)=1$ thì $a^{\varphi(n)}\equiv1\pmod n$.
 
-*Chứng minh.* Xét các số $a\cdot1,\ a\cdot2,\ \dots,\ a\cdot(p-1)$. Không số nào ở số 0. Không có hai số nào ở cùng một giờ, vì ta giản ước được $a$. Vậy chúng ở các giờ $1,2,\dots,p-1$, theo một thứ tự khác. Hai danh sách có cùng một tích: $$a^{p-1}\cdot(p-1)!\equiv(p-1)!\pmod p.$$ Số nguyên tố $p$ không là ước của $(p-1)!$, vì nó không là ước của thừa số nào. Giản ước đi, còn lại $a^{p-1}\equiv1$.
+Ký hiệu $\varphi(n)$ đọc là "phi của $n$". Chẳng hạn $\varphi(10)=4$ là đếm các số 1, 3, 7, 9, và với số nguyên tố thì $\varphi(p)=p-1$.
 
-*Cái hộp thiếc.* Tấm thẻ là $t\equiv x^3\pmod{11}$, và $3\cdot7=21=2\cdot10+1$. Vậy $$t^7\equiv x^{21}=(x^{10})^2\cdot x\equiv x.$$
+**Hai dạng của định lý Fermat.** Nếu $p$ không chia hết $a$, ta nhân hai vế của $a^{p-1}\equiv1$ với $a$ và được $a^p\equiv a$. Nếu $p$ chia hết $a$ thì $a^p$ và $a$ đều đứng ở $0$.
 
-*Nếu $n$ chịu tách,* ta chỉ lấy các số từ 1 đến $n$ không có ước chung với $n$. Có $\varphi(n)$ số như vậy, và đó là **hàm phi Euler**. Chúng đổi chỗ cho nhau y như trên. Vậy $a^{\varphi(n)}\equiv1\pmod n$ với mỗi số ấy, và đó là **định lý Euler**. Với số chín, còn lại 1, 2, 4, 5, 7 và 8. Vậy $\varphi(9)=6$, và số hai về nhà sau sáu bước.
+**Vì sao có nghịch đảo.** Nếu $\gcd(a,n)=1$ thì có các số nguyên $x$ và $y$ để $xa+yn=1$ (đẳng thức Bézout, Chương 8). Theo modulo $n$, điều này nói rằng $xa\equiv1$, vậy $x$ là nghịch đảo. Thuật toán Euclid tìm ra $x$. Với $a=17$ và $n=60$ ta được $53$, và $17\cdot53=901=15\cdot60+1$. Ngược lại, giả sử $ab-1$ là bội của $n$. Khi đó mọi ước chung của $a$ và $n$ cũng là ước của $1$.
 
-::: {.play #tin-tag}
-![](figs/play-still.svg)
+**Những lá thư, trường hợp chung.** Gọi $r_1,r_2,\dots,r_k$ là $k=\varphi(n)$ giờ có nghịch đảo. Không số nguyên tố nào chia hết cả $n$ và $a\cdot r_i$, vì theo bổ đề Euclid, số ấy sẽ chia hết $a$ hoặc $r_i$. Vậy mỗi số $a\cdot r_i$ lại đứng ở một trong những giờ ấy. Không hai số nào đứng cùng một giờ, vì ta giản ước được $a$. Vậy đó vẫn là $k$ giờ ấy theo thứ tự khác, và
 
-**Tấm thẻ trên hộp thiếc.** Bạn thấy dòng chữ trên nắp và con số trên thẻ. Mỗi lần bấm là nhân thêm một lần với số trên thẻ, và bạn đi thêm mấy bến trên vòng tròn. Lúc nào thì bạn cầm số bí mật trong tay? Mỗi hộp chỉ được thử một lần. Ở hộp thứ tư, cái vòng nói sai với bạn. Bạn vẫn mở được chứ? Trên giấy, hãy lấy nắp 7, *nhân năm lần*, và thẻ 5.
+$$a^k\cdot r_1r_2\cdots r_k\equiv r_1r_2\cdots r_k\pmod n,$$
+
+và tích $r_1r_2\cdots r_k$ cũng giản ước được.
+
+**Lũy thừa lớn.** Không cần quay một trăm vòng. Bình phương liên tiếp, ta được $3^2\equiv2$, $3^4\equiv4$, $3^8\equiv2$, $3^{16}\equiv4$, $3^{32}\equiv2$ và $3^{64}\equiv4$ modulo $7$. Mà $100=64+32+4$, nên $3^{100}\equiv4\cdot2\cdot4=32\equiv4$. Chỉ tám phép nhân thay cho 99 phép.
+
+**Một lời cảnh báo.** Mệnh đề đảo của định lý Fermat là sai. Ta có $2^{340}\equiv1\pmod{341}$, mà $341$ là hợp số.
+
+## Sổ tay của Alice
+
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Về nhà sau $p-1$ vòng | Con chim gọi pha trà | Tính lũy thừa lớn khi số giờ là số nguyên tố |
+| Vẫn những giờ ấy, thứ tự khác | Sáu lá thư đổi ngăn | Lý do của định lý |
+| Mặt số mười giờ, quay với số 2 thì không về | Ấm nước nằm im | Thấy chỗ nào trong chứng minh cần số nguyên tố |
+| Nghịch đảo | Số 3 làm gì, số 5 gỡ lại | Chia được trên đồng hồ |
+| Định lý Euler | Chỉ bốn lá thư, ở 1, 3, 7 và 9 | Cho những đồng hồ có số giờ là hợp số |
+
+## Thử nghĩ xem
+
+1. Tìm nghịch đảo của 4 trên mặt số chín giờ. Ở đó số 6 có nghịch đảo không?
+2. Chia $5^{100}$ cho 13 thì dư bao nhiêu?
+3. Trên mặt số mười hai giờ, các số 1, 5, 7, 11 có nghịch đảo. Vậy theo Euler, kim về nhà sau bốn vòng. Thật ra với 5, với 7, với 11 thì khi nào kim về nhà lần đầu?
+
+::: {.answers}
+**Lời giải.** 1. $4\cdot7=28=3\cdot9+1$, vậy nghịch đảo là 7. Số 6 không có nghịch đảo, vì cả 6 và 9 đều chia hết cho 3, nên bội của 6 không thể hơn bội của 9 đúng 1 đơn vị. 2. Sau 12 vòng thì kim về nhà. $100=8\cdot12+4$, nên chỉ cần $5^4$. $5^2=25$ đứng ở 12, kém 13 một bước, tức là ở $-1$. Vậy $5^4$ đứng ở $(-1)\cdot(-1)=1$. Số dư là 1. 3. Mới hai vòng đã về, vì $25$, $49$ và $121$ chia cho 12 đều dư 1. Định lý Euler cho biết một lúc mà kim chắc chắn ở nhà, chứ không nói đó là lần đầu.
 :::
 
-## Câu đố
+## Ghi chú lịch sử
 
-1. Trên một cái hộp ghi: *7. Nhân năm lần.* Thẻ là 4. Số bí mật là số nào? Phải lấy số trên thẻ mấy lần?
-2. $5^{100}$ chia cho 13 dư bao nhiêu?
-3. Ông Edmund còn bán một cái hộp ghi: *11. Nhân năm lần.* Có thể có những thẻ nào? Vì sao không ai mở được nó, dù có quyển vở tốt đến mấy?
+**Số 2, rồi số 3, rồi mọi số.** Định lý mang tên Fermat, nhưng chứng minh đầu tiên được in ra là của Leonhard Euler. Ông viết năm 1736, và bài in năm 1741. Ông không đi theo lối những lá thư. Trước hết ông chứng minh định lý cho các lũy thừa của 2, rồi cho các lũy thừa của 3, sau đó chỉ ra rằng định lý truyền từ mỗi số sang số kế tiếp. Như vậy ông leo lên bằng quy nạp, giống trong Chương 7.
 
-::: answers
-**1.** Có sáu bến, và $5\cdot5=25=4\cdot6+1$. Vậy lấy số trên thẻ năm lần: 4, 2, 1, 4, 2. Đó là số 2, và $2^5=32=4\cdot7+4$. **2.** Dư 1, vì $100=8\cdot12+4$ và $5^4=625=48\cdot13+1$. **3.** Chỉ có 1 và 10, và 0 cho số không. Có năm số cùng mang thẻ 1 là 1, 3, 4, 5 và 9, và chẳng thể biết đó là số nào. Mỗi bước năm bến thì chỉ đến được bến 5 và bến 10, không bao giờ đến bến đầu tiên.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Định lý này chỉ đọc được theo một chiều. Nếu có số không về nhà sau $n-1$ bước thì $n$ chịu tách. Ta biết thế mà không biết nó tách ra sao. Nhưng nếu một số về được nhà thì $n$ chưa chắc đã là số nguyên tố. Với $341=11\cdot31$, số hai về nhà sau 340 bước, dù 341 chịu tách. Với 561, tức là $3\cdot11\cdot17$, điều này còn đúng cho mọi số không có ước chung với 561. Alice viết "có số nguyên tố trên nắp", và may là cô viết như thế.
-
-## Trên bến tàu
-
-Còn nửa tiếng nữa mới đến bữa trưa. Họ ngồi trên bậc cửa mòn trước tấm nắp đồng. Cậu bé chân dài đã bẻ miếng bánh gừng làm ba, và cậu hát khe khẽ, vì cứ yên lặng quá là cậu hát.
-
-::: verse
-| Mười đi hai bước đã về,
-| Bốn đi năm bước, còn mê mải nhìn.
-| Bảy đi mười bước một mình,
-| Đến mười, đông đủ bên bình trà thơm.
-:::
-
-"Chị có thể tìm chỗ sai lần nữa," Alice nói.
-
-"Làm gì có chỗ nào sai," Oliver nói.
-
-"Chị biết."
-
-"Nếu nó sai thì chị có thích hơn không?"
-
-"Có," Alice nói. Cô nghĩ lại. "Không. Nhưng giá chị đừng viết rõ ràng đến thế."
-
-Euclid men theo chân tường đi đến. Nó nhìn ba đứa, rồi nằm lên quyển vở, thu cả bốn chân xuống dưới bụng, để không ai đọc được chữ nào. Nó làm việc ấy rất cẩn thận. Nó đến muộn một tiếng.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Gần một trăm năm không có chữ "vì"**
-
-Năm 1640, Pierre de Fermat viết về định lý của mình trong một lá thư, nhưng ông không gửi kèm chứng minh. Năm 1736, Leonhard Euler viết một bài báo có nhan đề tiếng Latinh nghĩa là "Chứng minh một số định lý về số nguyên tố". Bài được in năm 1741, và trong đó có chứng minh đầu tiên được công bố. Chứng minh ấy không dùng những lá thư đổi chỗ. Cách đổi chỗ đến sau. James Ivory tìm ra nó, rồi về sau Dirichlet và Binet mỗi người lại tự tìm ra lần nữa.
-
-*Nguồn: Euler Archive, E54, Theorematum quorundam ad numeros primos spectantium demonstratio. L. E. Dickson, History of the Theory of Numbers, tập 1, 1919, chương III.*
-:::
-
-::: card
-**Có người đã nhầm · Số 341**
-
-Số $2^{n-1}-1$ có chia hết cho $n$ không? Với mọi số nguyên tố lẻ thì có. Với các số nhỏ, đây trông như một phép thử số nguyên tố: 3, 5, 7, 11 và 13 đỗ, còn 9 và 15 trượt. Khoảng năm 1819, một người không ghi tên đã in một quy tắc kiểu ấy trong một tạp chí Pháp. Ở tập sau, F. Sarrus trả lời rằng quy tắc sai, vì $2^{340}-1$ chia hết cho 341, mà 341 là 11 nhân 31. Có thể thấy điều đó trên hai chiếc đồng hồ nhỏ. Với 11 giờ, số hai về nhà sau mười bước, còn với 31 giờ thì sau năm bước. Sau 340 bước, nó ở nhà trên cả hai.
-
-*Nguồn: L. E. Dickson, History of the Theory of Numbers, tập 1, 1919, chương III.*
-:::
-
-::: links
-**Truyện sau:** 9.6, *Đội lính không chịu để đếm*. Đêm nay phải có người canh cái hộp. Người đầu bếp muốn biết cần bao nhiêu bát súp, mà đội lính không chịu để ai đếm.
-
-**Quay lại:** Ở 9.4, các bước bốn đến được mọi chỗ trên chiếc đồng hồ này mà không đến được trên chiếc kia. Ở T1 1.7 ta học cách nhân đôi thay vì đi bộ, và T1 2.1 kể thêm về những số về nhà sớm.
-
-**Bưu thiếp từ ga T2** (Lý thuyết số đại số): *"Gửi Alice, trên đồng hồ bảy giờ của chúng tôi có một số bình phương lên thì bằng 2. Đó là số 3. Với năm giờ thì không có, chúng tôi đã tìm hai lần. Đừng hứa căn bậc hai với khách. Edmund & Sons, chi nhánh Căn Bậc Hai."*
-
-**Trong Math3 Handbook:** F1, mục 9.5, các định nghĩa `def:pc-inverse` và `def:euler-phi`, các mệnh đề `prop:inverse-mod-n` và `prop:euler-theorem`, hệ quả `cor:pc-cancel`, định lý `thm:fermat-little`, thuật toán `alg:modpow`, và lời cảnh báo `pit:pc-fermat-converse`.
-:::
+*Nguồn: The Euler Archive, "Theorematum quorundam ad numeros primos spectantium demonstratio" (E54).*
