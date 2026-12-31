@@ -5,16 +5,16 @@ from sums import plus, same, times
 
 GREEN = '#4d7c5a'
 TEXT = {
-    'en': dict(has='has', owes='owes', cat='the cat', loose='the loose page', painter='the painter', sum='together', more='more fish on the bill',
-               before='the page', bills='two bills torn up', after='the page now', like='the same as',
+    'en': dict(has='has', owes='owes', cat='the cat', loose='the loose page', painter='the painter', sum='together', more='more fish on credit', new='the new houses', old='the houses of Monday',
+               before='the page', bills='two debt slips torn up', after='the page now', like='the same as',
                planks=[[(60, 180, 'The opposite', 'to take away'), (260, 180, 'The sum', 'two pages in one'), (460, 180, 'The product', 'a page, many times')],
                        [(60, 580, 'The class', 'one number is a whole slanting row of pages')], [(60, 280, 'The cross sums', 'a + d = b + c'), (360, 280, 'Cancelling', 'tale 11.2')],
                        [(60, 580, 'The street and plus', 'tales 11.1 and 11.2')]],
                titles=['Two pages: 2 and 5 with seven more fish, 4 and 7 with five more fish. Both end with 9 and 12', 'The pages 2, 5 and 4, 7 with two crossing lines. Both sums are 9',
                        'Dots on squared paper, and three slanting lines through them. One of them is the account of the cat', 'Two sums of pages: 2, 5 plus 6, 2 gives 8, 7, and 0, 3 plus 4, 0 gives 4, 3. Both results lie on one slanting line',
-                       'A street from house minus 4 to house 4, with one page under each house. The cat sits at house minus 3', 'The page of the dog, has 4 and owes 9. Two bills of 3 are torn up, and then the page says has 4 and owes 3',
+                       'A street from house minus 4 to house 4, with one page under each house. The cat sits at house minus 3', 'The page of the dog, has 4 and owes 9. Two debt slips of 3 are torn up, and then the page says has 4 and owes 3',
                        'Planks: opposite, sum and product lie on the class, the class lies on the cross sums and on cancelling, and these on the street and plus']),
-    'vi': dict(has='có', owes='nợ', cat='chú mèo', loose='trang rời', painter='bác thợ sơn', sum='gộp lại', more='mua chịu thêm',
+    'vi': dict(has='có', owes='nợ', cat='chú mèo', loose='trang rời', painter='bác thợ sơn', sum='gộp lại', more='mua chịu thêm', new='những nhà mới', old='những nhà hôm thứ Hai',
                before='trang sổ', bills='xé hai tờ giấy nợ', after='trang sổ bây giờ', like='cũng như',
                planks=[[(60, 180, 'Số đối', 'để bớt đi'), (260, 180, 'Tổng', 'hai trang gộp làm một'), (460, 180, 'Tích', 'một trang, lấy nhiều lần')],
                        [(60, 580, 'Lớp', 'một con số là cả một hàng chấm nằm xiên')], [(60, 280, 'Hai tổng chéo', 'a + d = b + c'), (360, 280, 'Giản ước', 'truyện 11.2')],
@@ -22,7 +22,7 @@ TEXT = {
                titles=['Hai trang sổ: 2 và 5 thêm bảy con cá, 4 và 7 thêm năm con cá. Cả hai thành 9 và 12', 'Hai trang 2, 5 và 4, 7 với hai đường chéo. Cả hai tổng đều là 9',
                        'Các chấm trên giấy kẻ ô, và ba đường xiên đi qua chúng. Một trong ba đường là tài khoản của chú mèo', 'Hai phép cộng các trang: 2, 5 cộng 6, 2 được 8, 7, còn 0, 3 cộng 4, 0 được 4, 3. Hai kết quả nằm trên cùng một đường xiên',
                        'Con phố từ nhà âm 4 tới nhà 4, dưới mỗi nhà có một trang sổ. Chú mèo ngồi ở nhà âm 3', 'Trang sổ của con chó, có 4 và nợ 9. Hai tờ giấy nợ ba con bị xé, và trang sổ thành có 4, nợ 3',
-                       'Những tấm ván: số đối, tổng và tích nằm trên lớp, lớp nằm trên hai tổng chéo và việc giản ước, tất cả nằm trên con phố và phép cộng']),
+                       'Những tấm ván: số đối, tổng và tích dựa trên lớp, lớp dựa trên hai tổng chéo và việc giản ước, tất cả dựa trên con phố và phép cộng']),
 }
 
 
@@ -48,7 +48,8 @@ def same_debt(t, num):
             s.text(226 + (v + k) * u + 10, y + 24, f'{v} + {k} = {v + k}', colour, at='start', bold=True)
         s.line(14, y0 + 106, 686, y0 + 106, GREY, 1) if i == 0 else None
     s.rect(226, 296, 20, 20, ORANGE, ORANGE, 1.5, r=3, opacity=.22)
-    s.text(256, 312, t['more'], at='start', size=15)
+    s.rect(252, 296, 20, 20, BLUE, BLUE, 1.5, r=3, opacity=.22)
+    s.text(284, 312, t['more'], at='start', size=15)
     return s
 
 
@@ -109,7 +110,7 @@ def house(s, x, y, label, w=46, fill=SAND):
 
 
 def street(t, num):
-    s, gap = Sheet(700, 210), 74
+    s, gap = Sheet(700, 220), 74
     for k in range(-4, 5):
         x = 350 + k * gap
         house(s, x, 130, str(k).replace('-', '−'), 44, '#fbe3cf' if k < 0 else SAND)
@@ -119,8 +120,10 @@ def street(t, num):
     s.add(kit.cat(350 - 3 * gap, 77, .62))
     s.text(680, 118, '...', bold=True)
     s.text(16, 118, '...', bold=True)
-    s.line(64, 184, 276, 184, ORANGE, 3)
-    s.line(424, 184, 636, 184, INK, 3)
+    s.line(64, 180, 276, 180, ORANGE, 3)
+    s.line(350, 180, 636, 180, INK, 3)
+    s.text(170, 206, t['new'], ORANGE, size=15)
+    s.text(493, 206, t['old'], size=15)
     return s
 
 

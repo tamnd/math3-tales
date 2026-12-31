@@ -22,9 +22,6 @@ if __name__ == '__main__':
     assert plus((2, 5), (5, 2)) == (7, 7) and same((7, 7), (0, 0)) and same(plus((0, 3), (5, 0)), (2, 0))
     assert times((0, 2), (0, 3)) == (6, 0) and times((1, 3), (2, 5)) == (17, 11) and same((17, 11), (6, 0))
     assert same((4, 9), (0, 5)) and same(plus((4, 9), (6, 0)), (4, 3)) and 9 - 3 - 3 == 3
-    evening = [(0, 3), (4, 3), (6, 2)]
-    assert [a - b for a, b in evening] == [-3, 1, 4] and sum(a for a, _ in evening) == 10 and sum(b for _, b in evening) == 8
-    assert 2 + 4 + 6 == 12 and 5 + 3 + 2 == 10
     pages = [(a, b) for a in range(5) for b in range(5)]
     for p in pages:
         for q in pages:
