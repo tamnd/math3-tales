@@ -178,7 +178,7 @@ def jumps(t, num):
     for n, ((x, y), v) in enumerate(zip(points, exponential(-1, 8), strict=True)):
         s.dot(x, y, BLUE, 5.5)
         if n > 1:
-            s.text(x, y - 13 if n % 2 == 0 else y + 24, num(v) if n in (2, 4) else num(v, 5), size=14)
+            s.text(x, y - 13 if n % 2 == 0 else y + 24, num(v, {2: 1, 4: 3}.get(n, 5)), size=14)
     return s
 
 
