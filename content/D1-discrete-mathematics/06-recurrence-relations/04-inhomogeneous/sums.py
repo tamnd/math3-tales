@@ -36,6 +36,9 @@ if __name__ == '__main__':
     assert PIECES[:5] == [1, 2, 4, 7, 11] and all(PIECES[n] == 1 + n * (n + 1) // 2 for n in range(13))
     board = [Fraction(n, 4) * 2**n for n in range(1, 9)]
     assert all(board[i] == 2 * board[i - 1] + Fraction(2**(i + 1), 4) for i in range(1, 8))
+    # The way to them: the steps of the text, and the length that folding needs.
+    assert all(Fraction(n * n + n, 2) - Fraction((n - 1)**2 + n - 1, 2) == n for n in days) and PIECES[4] == 1 + 10 == 1 + 4 * 5 // 2
+    assert all((2**n + 4) * (2**n - 1) == 4**n + 3 * 2**n - 4 for n in days) and ONE[9] - 1000 == 23
     # Puzzles.
     assert pile(1, lambda n: 2, 8, 3) == [2 * 3**(n - 1) - 1 for n in range(1, 9)] and pile(1, lambda n: 2, 3, 3) == [1, 5, 17]
     assert pile(2, lambda n: 2**n, 8, 3) == [2 * 3**n - 2 * 2**n for n in range(1, 9)] and pile(2, lambda n: 2**n, 3, 3) == [2, 10, 38]
