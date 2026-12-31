@@ -4,7 +4,8 @@ from itertools import combinations, permutations
 from pathlib import Path
 
 ONE = runpy.run_path(str(Path(__file__).parent.with_name('01-vertex-colorings') / 'sums.py'))
-bucket, chart, spot, painter, least, greedy, degrees, good, ring = (ONE[k] for k in ('bucket', 'chart', 'spot', 'painter', 'least', 'greedy', 'degrees', 'good', 'ring'))
+bucket, chart, spot, painter = (ONE[k] for k in ('bucket', 'chart', 'spot', 'painter'))
+least, greedy, degrees, good, ring = (ONE[k] for k in ('least', 'greedy', 'degrees', 'good', 'ring'))
 
 ISLANDS = list(range(1, 9))
 NORTH, SOUTH = [1, 3, 5, 7], [2, 4, 6, 8]
