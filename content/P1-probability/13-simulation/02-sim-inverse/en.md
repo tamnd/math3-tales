@@ -7,7 +7,7 @@ by: "Notice in the hotel of Bodmur"
 
 For the second evening Bodmur had invited one hundred guests who did not exist. They were easy to look after. They asked for no towels, and nobody had to find a bed for them. He only wanted to know how long each of them would wait for the tea.
 
-For real guests he knew it well, because he had kept the times for years. The tea in his house forgets how long somebody has waited already: whoever still sits without a cup has the same prospects as a guest who has just come in. In Chapter 6 this was the mark of the exponential law. With a mean wait of $10$ minutes, the part of the guests who still wait after $t$ minutes is $e^{-t/10}$. The rest has been served.
+For real guests he knew it well, because he had kept the times for years. The tea in his house forgets how long somebody has waited already: whoever still sits without a cup will wait just as long, on the average, as a guest who has just come in. In Chapter 6 this was the mark of the exponential law. With a mean wait of $10$ minutes, the part of the guests who still wait after $t$ minutes is $e^{-t/10}$. The rest has been served.
 
 | Minutes since they came in | Still waiting, of 100 | Served, of 100 |
 |---:|---:|---:|
@@ -32,11 +32,19 @@ Alice tried it the other way round. She thought of the hundred guests on the sta
 
 ![Figure 2. Ten of the hundred guests on the stairs, each with the minutes that he waited. Further up the times grow faster.](figs/02-en.svg)
 
-The number $0.2294$ says: go up until $22.94$ out of $100$ guests are below you. How long did the guest wait who stands there? The curve knows it. It shows for each time how many have been served, and we only have to read it the other way. We go to the height $0.2294$, walk across until we meet the curve, and look down.
+The number $0.2294$ says: go up until $22.94$ out of $100$ guests are below you. How long did the guest wait who stands there? The curve of the served guests knows it. It is the same staircase, drawn for so many guests that one no longer sees the single steps. It shows for each time how many have been served, and we only have to read it the other way. We go to the height $0.2294$, walk across until we meet the curve, and look down.
 
 ![Figure 3. From the height 0.2294 across to the curve and down to 2.6 minutes. The number 0.7712 leads to 14.7 minutes.](figs/03-en.svg)
 
-There lie $2.6$ minutes. Here one can also calculate. The curve has the height $1-e^{-t/10}$, and this should be $u$. So $e^{-t/10}$ is $1-u$. The logarithm undoes the exponential function, and we find $t=-10\ln(1-u)$. For $u=0.2294$ this is $-10\ln 0.7706$, about $2.6$.
+There lie $2.6$ minutes. Here one can also calculate. The curve has the height $1-e^{-t/10}$, and this should be $0.2294$. So we look for the time $t$ with
+
+$$ e^{-t/10}=1-0.2294=0.7706. $$
+
+The logarithm answers the question which exponent of $e$ gives a number. For $0.7706$ the answer is $-0.2606$. So
+
+$$ -\frac{t}{10}=\ln 0.7706=-0.2606,\qquad t=2.606. $$
+
+With any other fair number $u$ the same two lines give $t=-10\ln(1-u)$.
 
 | Fair number | 0.0164 | 0.2294 | 0.7712 | 0.1653 |
 |---|---:|---:|---:|---:|
@@ -61,14 +69,14 @@ A fair number falls below $0.632$ with the chance $0.632$. So our guest is serve
 | Then cross until you meet the curve,
 |     And from the curve look down.
 | You find how long they took to serve
-|     The guest in dressing gown.
+|     A guest in a dressing gown.
 :::
 
 ## Where the guests crowd
 
 Now they let the machine work. After $1000$ turns there were $1000$ guests, and Alice drew a bar for each two minutes. The bars are high on the left and low on the right, although the fair numbers themselves prefer no part.
 
-![Figure 5. The waiting times of 1000 paper guests from the start 2100, in pieces of two minutes. The line shows how many the law expects.](figs/05-en.svg)
+![Figure 5. The waiting times of 1000 paper guests from the start 2100, in pieces of two minutes. The line shows how many the law expects. The axis ends at 40 minutes, and 13 guests who waited longer are not in the picture.](figs/05-en.svg)
 
 The curve arranges this. Where it is steep, many heights lead to nearly the same time. Where it is flat, few heights are spread over many minutes.
 
@@ -80,7 +88,7 @@ The curve arranges this. Where it is steep, many heights lead to nearly the same
 
 Each line of this table holds one tenth of the guests. In the first they squeeze into about one minute, in the last they have nearly seven.
 
-Of the $1000$ guests, $665$ had their tea within $10$ minutes. The law expects $632$, and a usual deviation for this count is about $15$, namely $\sqrt{1000\cdot0.632\cdot0.368}$. So they were off by twice the usual amount, and Oliver at once wanted another start. Alice pointed at the wall. Such a gap happens on about one evening in twenty, and whoever throws those evenings away makes himself a machine that is too polite. The first evening counts, with its gap.
+Of the $1000$ guests, $665$ had their tea within $10$ minutes. The law expects $632$, and Chapter 5 gives the standard deviation of such a count: $\sqrt{1000\cdot0.632\cdot0.368}$, about $15$. So they were $33$ guests off, a good two standard deviations, and Oliver at once wanted another start. Alice pointed at the wall. A gap of $33$ or more, up or down, happens on about one evening in thirty. Whoever throws such evenings away no longer sees what chance does. The first evening counts, with its gap.
 
 ## The pot that is ready
 
@@ -90,7 +98,7 @@ On Sundays there is one more thing to know. With the chance $\frac14$ a pot stan
 
 What should one do with $0.2294$, whose line meets no curve and only the jump? Think of the stairs: the lowest $25$ out of $100$ guests all waited for $0$ minutes, and this guest is one of them. In general the rule is: take the smallest time at which the curve has reached at least the height $u$. With this rule each jump becomes a single value, and its chance is as large as the jump is high. A die is six jumps of $\frac16$ and nothing between them, and the chairs of yesterday were eight jumps.
 
-Can one also go back, from the time to the height? For the weekday tea yes. Each time belongs to one height, and out of the times of the house come fair numbers again. For Sundays no, because $0$ minutes could have been any height up to $\frac14$. A coin gives only the two heights $\frac12$ and $1$. The way back is fair only for a curve without jumps, and we shall need it on the last evening.
+On the last evening we shall need the way back, from the time to the height. For the weekday tea it works: each time belongs to one height, and out of the waiting times come fair numbers again. For Sundays it does not, because $0$ minutes could have been any height up to $\frac14$. The curve must have no jump.
 
 ## The road so far
 
@@ -114,7 +122,7 @@ Let $F(x)$ be the chance that a random value is at most $x$. For $0<u<1$ let $F^
 >
 > **The way back:** if $F$ has no jump, then $F(X)$ is uniform on the interval from $0$ to $1$.
 
-Read $F^{-1}(u)$ as "go to the height $u$ and look down from the curve". It is not one divided by $F$. That the smallest $x$ exists follows from the fact that $F$ is continuous from the right. We have shown the reason for a rising curve. With jumps and flat pieces it stays true, and Chapter 3 calls it the switching rule. The last line we take on trust here. If a generator gives $u=0$, one takes the next number, because $0$ has no quantile here.
+Read $F^{-1}(u)$ as "go to the height $u$ and look down from the curve". It is not one divided by $F$. That the smallest $x$ exists follows from the fact that $F$ is continuous from the right. Above we have seen the reason for a curve that rises everywhere. Tale 3.7 proves it also for jumps and flat pieces, and it proves the way back as well. If a generator gives $u=0$, one takes the next number, because $0$ has no quantile here.
 
 A machine with finitely many states has no guests at the very top. The largest number of the professor's machine is $1-\frac1{2147483647}$, and it gives $215$ minutes. A paper guest never waits longer than that, and a real one could.
 
@@ -123,7 +131,7 @@ A machine with finitely many states has no guests at the very top. The largest n
 | Idea | Picture to remember | What it is for |
 |---|---|---|
 | Quantile | The guest on the stairs at height $u$ | To make each law out of a fair number |
-| Switching | Heights below the curve, times before the border | To see why the law is right |
+| Two questions that agree | Heights below the curve, times before the border | To see why the law is right |
 | Steep and flat | Many heights in one minute | To see where the values crowd |
 | Jump | The pot that is ready | A value that has a chance of its own |
 | Way back | From the time up to the height | To turn a test of any law without jumps into a test of fair numbers |

@@ -7,7 +7,7 @@ by: "Bảng thông báo trong khách sạn của ông Bodmur"
 
 Buổi tối thứ hai, ông Bodmur mời một trăm vị khách không có thật. Họ dễ tính vô cùng, chẳng đòi khăn tắm, cũng chẳng cần phòng ngủ. Ông chỉ muốn biết mỗi vị sẽ phải đợi trà bao lâu.
 
-Với khách thật thì ông biết rõ, vì đã ghi giờ giấc suốt nhiều năm. Trà ở nhà ông không nhớ ai đã đợi bao lâu: người ngồi đợi nãy giờ cũng có triển vọng y như người vừa bước vào. Ở Chương 6, đó là dấu hiệu của phân phối mũ. Khi thời gian đợi trung bình là $10$ phút, phần khách còn phải đợi sau $t$ phút là $e^{-t/10}$. Những người khác đã có trà.
+Với khách thật thì ông biết rõ, vì đã ghi giờ giấc suốt nhiều năm. Trà ở nhà ông không nhớ ai đã đợi bao lâu: người ngồi đợi nãy giờ, tính trung bình, còn phải đợi lâu y như người vừa bước vào. Ở Chương 6, đó là dấu hiệu của phân phối mũ. Khi thời gian đợi trung bình là $10$ phút, phần khách còn phải đợi sau $t$ phút là $e^{-t/10}$. Những người khác đã có trà.
 
 | Số phút kể từ khi vào | Còn đợi, trên 100 khách | Đã có trà, trên 100 khách |
 |---:|---:|---:|
@@ -28,15 +28,23 @@ Cô bé Alice đặt các khoảng đợi của cậu cạnh cái bảng. Trong 
 
 ## Hàng người trên cầu thang
 
-Alice làm ngược lại. Cô tưởng tượng một trăm vị khách đứng trên cầu thang, mỗi người một bậc, theo thứ tự ai được uống trà trước thì đứng thấp hơn. Người có trà đầu tiên đứng dưới cùng, người có trà sau chót đứng trên cùng. Bây giờ chẳng cần nghĩ ra khoảng thời gian nào. Chỉ cần chọn một vị khách, mà chọn khách thì ai cũng có cơ may như ai. Việc ấy số công bằng làm được.
+Alice làm ngược lại. Cô tưởng tượng một trăm vị khách đứng trên cầu thang, mỗi người một bậc, theo thứ tự ai được uống trà trước thì đứng thấp hơn. Người có trà đầu tiên đứng dưới cùng, người có trà sau chót đứng trên cùng. Bây giờ chẳng cần nghĩ ra khoảng thời gian nào. Chỉ cần chọn một vị khách, mà chọn khách thì ai cũng có khả năng được chọn như ai. Việc ấy số công bằng làm được.
 
 ![Hình 2. Mười trong số một trăm vị khách trên cầu thang, mỗi người mang số phút mình đã đợi. Càng lên cao, số phút càng tăng nhanh.](figs/02-vi.svg)
 
-Số $0{,}2294$ bảo rằng: hãy đi lên cho đến khi $22{,}94$ phần trăm khách ở phía dưới bạn. Người đứng ở đó đã đợi bao lâu? Đường cong biết. Với mỗi thời điểm, đường cong cho biết bao nhiêu khách đã có trà, và ta chỉ việc đọc ngược lại. Ta lên đến độ cao $0{,}2294$, đi ngang cho đến khi gặp đường cong, rồi nhìn xuống.
+Số $0{,}2294$ bảo rằng: hãy đi lên cho đến khi $22{,}94$ phần trăm khách ở phía dưới bạn. Người đứng ở đó đã đợi bao lâu? Đường cong của số khách đã có trà biết. Đó vẫn là cái cầu thang ấy, vẽ cho đông khách đến mức không còn thấy từng bậc. Với mỗi thời điểm, đường cong cho biết bao nhiêu khách đã có trà, và ta chỉ việc đọc ngược lại. Ta lên đến độ cao $0{,}2294$, đi ngang cho đến khi gặp đường cong, rồi nhìn xuống.
 
 ![Hình 3. Từ độ cao 0,2294 đi ngang đến đường cong rồi xuống 2,6 phút. Số 0,7712 dẫn đến 14,7 phút.](figs/03-vi.svg)
 
-Dưới ấy là $2{,}6$ phút. Ở đây ta còn tính được. Đường cong có độ cao $1-e^{-t/10}$, và độ cao ấy phải bằng $u$. Vậy $e^{-t/10}$ bằng $1-u$. Lôgarit tháo gỡ hàm mũ, và ta được $t=-10\ln(1-u)$. Với $u=0{,}2294$ thì đó là $-10\ln 0{,}7706$, khoảng $2{,}6$.
+Dưới ấy là $2{,}6$ phút. Ở đây ta còn tính được. Đường cong có độ cao $1-e^{-t/10}$, và độ cao ấy phải bằng $0{,}2294$. Vậy ta tìm thời điểm $t$ sao cho
+
+$$ e^{-t/10}=1-0{,}2294=0{,}7706. $$
+
+Lôgarit trả lời câu hỏi: $e$ mũ bao nhiêu thì ra số này? Với $0{,}7706$, câu trả lời là $-0{,}2606$. Vậy
+
+$$ -\frac{t}{10}=\ln 0{,}7706=-0{,}2606,\qquad t=2{,}606. $$
+
+Với số công bằng $u$ bất kỳ, hai dòng ấy cho $t=-10\ln(1-u)$.
 
 | Số công bằng | 0,0164 | 0,2294 | 0,7712 | 0,1653 |
 |---|---:|---:|---:|---:|
@@ -48,7 +56,7 @@ Một cách làm ra các con số chẳng có giá trị gì, chừng nào ta ch
 
 ![Hình 4. Các độ cao từ 0,632 trở xuống ứng với những khách đợi không quá 10 phút. Đoạn độ cao này dài đúng bằng độ cao của đường cong.](figs/04-vi.svg)
 
-Một số công bằng rơi vào phần dưới $0{,}632$ với xác suất $0{,}632$. Vậy vị khách của ta có trà trong vòng $10$ phút với xác suất $0{,}632$, y như ở khách sạn. Với mọi mốc khác cũng nói được như thế, mà biết xác suất cho mọi mốc là biết cả phân phối. Trong lý lẽ này chẳng có gì riêng của trà. Hễ có đường cong nào cho biết, với mỗi mốc, phần nằm từ mốc ấy trở xuống là bao nhiêu, thì ta đọc ngược được theo cách này.
+Một số công bằng rơi vào phần dưới $0{,}632$ với xác suất $0{,}632$. Vậy vị khách của ta có trà trong vòng $10$ phút với xác suất $0{,}632$, y như ở khách sạn. Với mọi mốc khác cũng nói được như thế, mà biết xác suất cho mọi mốc là biết cả phân phối. Lý lẽ này chẳng dính gì đến trà. Đường cong nào cho biết tại mỗi mốc đã có bao nhiêu phần nằm từ đó trở xuống thì cũng đọc ngược được như thế.
 
 ::: {.verse}
 **Người khách trên cầu thang**
@@ -56,18 +64,18 @@ Một số công bằng rơi vào phần dưới $0{,}632$ với xác suất $0{
 | Đừng đòi con số trả lời
 | Trà sôi mấy phút, khách ngồi bao lâu.
 | Hỏi xem khách đứng ở đâu,
-| Rồi leo đến bậc, quay đầu bước ngang.
+| Rồi leo đúng bậc, gật đầu bước ngang.
 | Đến đường cong, chớ vội vàng,
 | Cúi nhìn xuống trục, thấy hàng số ghi.
 | Bao nhiêu phút, cứ đọc đi:
-| Người trên bậc ấy đợi thì bấy nhiêu.
+| Người trên bậc ấy đợi y chừng này.
 :::
 
 ## Chỗ nào khách chen chúc
 
 Rồi họ cho máy chạy. Sau $1000$ vòng quay có $1000$ vị khách, và Alice vẽ cho mỗi hai phút một cột. Bên trái cột cao, bên phải cột thấp, tuy bản thân các số công bằng chẳng ưu ái chỗ nào.
 
-![Hình 5. Thời gian đợi của 1000 khách trên giấy với số khởi đầu 2100, chia thành từng khúc hai phút. Đường kẻ cho biết phân phối dự kiến bao nhiêu người.](figs/05-vi.svg)
+![Hình 5. Thời gian đợi của 1000 khách trên giấy với số khởi đầu 2100, chia thành từng khúc hai phút. Đường kẻ cho biết số người dự kiến theo phân phối. Trục dừng ở phút 40, nên 13 vị khách đợi lâu hơn không có trong hình.](figs/05-vi.svg)
 
 Đó là việc của đường cong. Chỗ nào đường cong dốc, nhiều độ cao dẫn đến gần như cùng một thời điểm. Chỗ nào đường cong thoải, ít độ cao bị rải ra trên nhiều phút.
 
@@ -79,7 +87,7 @@ Rồi họ cho máy chạy. Sau $1000$ vòng quay có $1000$ vị khách, và Al
 
 Mỗi hàng trong bảng này chứa một phần mười số khách. Ở hàng đầu họ chen nhau trong chừng một phút, ở hàng cuối họ có gần bảy phút.
 
-Trong $1000$ khách có $665$ người uống được trà trong vòng $10$ phút. Phân phối dự kiến $632$ người, và độ lệch thường gặp của số đếm này chừng $15$, tức là $\sqrt{1000\cdot0{,}632\cdot0{,}368}$. Vậy là lệch gấp hai lần mức thường, và Oliver đòi ngay một số khởi đầu khác. Alice chỉ tay lên tường. Độ lệch cỡ ấy chừng hai mươi buổi tối thì gặp một lần, và ai vứt những buổi tối như thế đi là đang tự làm cho mình một cái máy quá ngoan. Buổi tối đầu tiên được tính, cùng với chỗ lệch của nó.
+Trong $1000$ khách có $665$ người uống được trà trong vòng $10$ phút. Theo phân phối thì dự kiến có $632$ người, và Chương 5 cho biết độ lệch chuẩn của một số đếm như thế: $\sqrt{1000\cdot0{,}632\cdot0{,}368}$, chừng $15$. Vậy là họ lệch $33$ người, hơn hai lần độ lệch chuẩn, và Oliver đòi ngay một số khởi đầu khác. Alice chỉ tay lên tường. Lệch từ $33$ người trở lên, thừa hay thiếu cũng tính, thì chừng ba mươi buổi tối gặp một lần. Ai vứt những buổi tối như thế đi thì không còn thấy may rủi làm việc ra sao nữa. Buổi tối đầu tiên vẫn được tính, lệch bao nhiêu để nguyên bấy nhiêu.
 
 ## Ấm trà có sẵn
 
@@ -89,7 +97,7 @@ Chủ nhật thì còn phải biết thêm một điều. Với xác suất $\fr
 
 Vậy phải làm gì với $0{,}2294$, khi đường ngang của số này chỉ gặp bước nhảy? Hãy nghĩ đến cầu thang: $25$ phần trăm khách ở dưới cùng đều đợi $0$ phút, và vị khách này là một trong số họ. Nói chung thì quy tắc là: lấy thời điểm nhỏ nhất mà tại đó đường cong đã đạt ít nhất độ cao $u$. Theo quy tắc này, mỗi bước nhảy thành một giá trị duy nhất, và xác suất của giá trị ấy bằng chiều cao của bước nhảy. Con xúc xắc là sáu bước nhảy, mỗi bước $\frac16$, ở giữa không có gì, còn những chiếc ghế hôm qua là tám bước nhảy.
 
-Có đi ngược lại được không, từ thời gian về độ cao? Với trà ngày thường thì được. Mỗi khoảng đợi ứng với đúng một độ cao, và từ các khoảng đợi của khách sạn ta lại có những số công bằng. Với Chủ nhật thì không, vì $0$ phút có thể đến từ bất cứ độ cao nào tới $\frac14$. Một đồng xu thì chỉ cho hai độ cao là $\frac12$ và $1$. Đường về chỉ công bằng khi đường cong không có bước nhảy, và ta sẽ cần đến đường về ấy vào buổi tối cuối cùng.
+Đến buổi tối cuối cùng, ta sẽ cần cả đường về, từ thời gian ngược lên độ cao. Với trà ngày thường thì được: mỗi khoảng đợi ứng với đúng một độ cao, và từ các khoảng đợi ta lại có những số công bằng. Với Chủ nhật thì không, vì $0$ phút có thể đến từ bất cứ độ cao nào tới $\frac14$. Đường cong phải không có bước nhảy.
 
 ## Con đường đã đi
 
@@ -113,7 +121,7 @@ Gọi $F(x)$ là xác suất để một giá trị ngẫu nhiên không vượt
 >
 > **Đường về:** nếu $F$ không có bước nhảy thì $F(X)$ có phân phối đều trên khoảng từ $0$ đến $1$.
 
-Hãy đọc $F^{-1}(u)$ là "lên đến độ cao $u$ rồi từ đường cong nhìn xuống". Đó không phải là một chia cho $F$. Số $x$ nhỏ nhất tồn tại là vì $F$ liên tục bên phải. Ta đã thấy lý do cho một đường cong đi lên. Khi có bước nhảy và có đoạn nằm ngang thì điều ấy vẫn đúng, và đã được chứng minh ở Chương 3. Dòng cuối cùng thì ở đây ta đành tin. Nếu máy đưa ra $u=0$ thì ta bỏ và lấy số tiếp theo, vì ở đây $0$ không có phân vị.
+Hãy đọc $F^{-1}(u)$ là "lên đến độ cao $u$ rồi từ đường cong nhìn xuống". Ký hiệu này không có nghĩa là lấy $1$ chia cho $F$. Số $x$ nhỏ nhất tồn tại là vì $F$ liên tục phải. Lý do ở trên mới chỉ nói cho đường cong luôn đi lên. Truyện 3.7 chứng minh cả cho trường hợp có bước nhảy và có đoạn nằm ngang, và chứng minh luôn đường về. Nếu máy đưa ra $u=0$ thì ta bỏ và lấy số tiếp theo, vì ở đây $0$ không có phân vị.
 
 Một cái máy có hữu hạn trạng thái thì thiếu những vị khách ở tận trên cùng. Số lớn nhất mà máy của giáo sư đưa ra là $1-\frac1{2147483647}$, và số ấy cho $215$ phút. Khách trên giấy không bao giờ đợi lâu hơn thế, còn khách thật thì có thể.
 
@@ -122,7 +130,7 @@ Một cái máy có hữu hạn trạng thái thì thiếu những vị khách �
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | Phân vị | Vị khách trên cầu thang ở độ cao $u$ | Làm ra mọi phân phối từ một số công bằng |
-| Đổi chỗ hai câu hỏi | Độ cao dưới đường cong, thời gian trước mốc | Hiểu vì sao phân phối đúng |
+| Hai câu hỏi cùng một câu trả lời | Độ cao dưới đường cong, thời gian trước mốc | Hiểu vì sao phân phối đúng |
 | Dốc và thoải | Nhiều độ cao dồn vào một phút | Thấy các giá trị chen nhau ở đâu |
 | Bước nhảy | Ấm trà có sẵn | Một giá trị có xác suất của riêng mình |
 | Đường về | Từ thời gian lên độ cao | Kiểm tra một phân phối không có bước nhảy bằng cách kiểm tra số công bằng |
@@ -139,6 +147,6 @@ Một cái máy có hữu hạn trạng thái thì thiếu những vị khách �
 
 ## Ghi chú lịch sử
 
-**Ý tưởng của Stan.** Năm 1947, John von Neumann viết thư cho Stanislaw Ulam, người mà bạn bè gọi là Stan. Ông mô tả hai cách làm ra những phân phối khác từ các số ngẫu nhiên phân phối đều. Cách thứ nhất dùng hàm ngược, và chính Ulam đã đề nghị từ trước. Với phân phối mũ, cách ấy có nghĩa là lấy $-\ln x$ của một số phân phối đều $x$. Họ cần những con số như thế cho đường đi của các nơtron: quãng đường một nơtron bay trước khi va phải thứ gì đó có đúng phân phối này. Những vị khách đợi trà của ta là một trường hợp yên bình hơn của cùng công thức ấy.
+**Ý tưởng của Stan.** Năm 1947, John von Neumann viết thư cho Stanislaw Ulam, người mà bạn bè gọi là Stan. Ông mô tả hai cách làm ra những phân phối khác từ các số ngẫu nhiên phân phối đều. Cách thứ nhất dùng hàm ngược, và chính Ulam đã đề nghị từ trước. Với phân phối mũ, cách ấy có nghĩa là lấy $-\ln x$ của một số phân phối đều $x$. Họ cần những con số như thế cho đường đi của các neutron: quãng đường một neutron bay trước khi va phải thứ gì đó có đúng phân phối này. Những vị khách đợi trà của ta là một trường hợp yên bình hơn của cùng công thức ấy.
 
-*Nguồn: Roger Eckhardt, Stan Ulam, John von Neumann, and the Monte Carlo Method, Los Alamos Science, Special Issue 1987, trang 131 đến 137, mcnp.lanl.gov.*
+*Nguồn: Roger Eckhardt, Stan Ulam, John von Neumann, and the Monte Carlo Method, Los Alamos Science, số đặc biệt 1987, trang 131 đến 137, mcnp.lanl.gov.*

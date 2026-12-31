@@ -14,7 +14,7 @@ TEXT = {
                 'Bars of two minutes that fall from left to right, with the expected line on them',
                 'The curve for Sundays jumps to 0.25 at the time 0. A line at 0.2294 meets the jump, a line at 0.7712 meets the curve over 11.9 minutes',
                 'The road of the tale in six steps'],
-        road=[('One hundred guests', 'half an hour later: 95'), ('Stretch it', 'right mean, wrong law'), ('The stairs', 'choose a guest'),
+        road=[('One hundred guests', 'after 30 min: 95 served'), ('Stretch it', 'right mean, wrong law'), ('The stairs', 'choose a guest'),
               ('Look down', 'height becomes time'), ('One border', 'the chance is right'), ('A jump', 'one value, own chance')]),
     'vi': dict(
         minutes='phút', guests='đã có trà, trên 100', house='khách sạn', oliver='Oliver', height='độ cao', wait='phút',
@@ -26,7 +26,7 @@ TEXT = {
                 'Các cột rộng hai phút thấp dần từ trái sang phải, trên đó có đường dự kiến',
                 'Đường cong của Chủ nhật nhảy lên 0,25 tại phút 0. Đường ở 0,2294 gặp bước nhảy, đường ở 0,7712 gặp đường cong tại 11,9 phút',
                 'Con đường của truyện qua sáu bước'],
-        road=[('Một trăm khách', 'nửa giờ sau: 95 người'), ('Kéo giãn', 'chỉ đúng trung bình'), ('Cầu thang', 'chọn một vị khách'),
+        road=[('Một trăm khách', 'nửa giờ: 95 có trà'), ('Kéo giãn', 'chỉ đúng trung bình'), ('Cầu thang', 'chọn một vị khách'),
               ('Nhìn xuống', 'độ cao thành thời gian'), ('Một mốc', 'xác suất khớp'), ('Bước nhảy', 'một giá trị, một xác suất')]),
 }
 X0, Y0, UX, UY = 90, 330, 14, 2.7

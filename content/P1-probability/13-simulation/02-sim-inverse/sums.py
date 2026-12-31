@@ -1,5 +1,5 @@
 """The numbers of P1 13.2: waiting times for tea from fair numbers. The machine starts at 2100 and makes 1000 turns."""
-from math import exp, log, sqrt
+from math import exp, lgamma, log, sqrt
 
 BIG, TIMES, GONG = 2_147_483_647, 16_807, 2100
 MEAN = 10  # minutes
@@ -46,6 +46,12 @@ if __name__ == '__main__':
     print('counts', COUNTS, 'mean', sum(EVENING) / 1000, 'max', max(EVENING), 'over 20', 1000 - COUNTS[2])
     print('spread', [round(sqrt(1000 * served(b) * (1 - served(b))), 1) for b in BORDERS])
     print('tenths', [(round(a, 2), round(b, 2), round(b - a, 2)) for a, b in TENTHS])
+    assert sum(m > 40 for m in EVENING) == 13 and COUNTS[1] == 665 and abs(log(.7706) + .2606) < 5e-5
+    # a count that is 33 or more away from the mean 632.1: about 3.3 of 100 evenings
+    chance = served(MEAN)
+    tail = sum(exp(lgamma(1001) - lgamma(k + 1) - lgamma(1001 - k) + k * log(chance) + (1000 - k) * log(1 - chance))
+               for k in range(1001) if abs(k - 1000 * chance) >= 32.87)
+    assert .030 < tail < .036
     print('ready', [round(wait_ready(u), 2) for u in fair(GONG, 6)])
     print('longest', MEAN * log(BIG), wait(.9), wait(.5))
     # Oliver: 20u has the same mean
