@@ -42,6 +42,8 @@ if __name__ == '__main__':
     # the ladder
     assert isclose(area(lambda x: 1 / (1 + x * x) ** 2, 0, 1), pi / 8 + 1 / 4, rel_tol=1e-6) and round(pi / 8 + .25, 3) == .643
     # the pump
+    assert round(cosh(1), 3) == 1.543 and round(sinh(1), 3) == 1.175 and round(1.543 ** 2, 3) == 2.381 and round(1.175 ** 2, 3) == 1.381
+    assert isclose(area(lambda x: exp(x) * cos(x), 0, pi), -exp(pi) - 1 + area(pump, 0, pi), rel_tol=1e-6)
     assert isclose(area(pump, 0, pi), (exp(pi) + 1) / 2, rel_tol=1e-6) and round((exp(pi) + 1) / 2, 2) == 12.07 and round(exp(pi) + 1, 2) == 24.14
     # Think about it
     assert isclose(area(lambda t: sin(t) ** 3, 0, pi), 4 / 3, rel_tol=1e-6)

@@ -8,9 +8,9 @@ WOOD, HOLE = '#e0c49a', '#4a4a4a'
 TEXT = {
     'en': dict(square='square lid: falls', round='round lid: stays', side='side', corner='longer', quarter='a quarter of the lid', x='x', rim='√(1 − x²)', step='equal steps', wide='wide strip', thin='thin strip', t='t', top='height cos t', dist='x = sin t',
                cos='cos²t', sin='sin²t', half='area π/4', board='the board: π/2 long, 1 high', start='start, t = 0', end='t = π', right='t = π/2', plus='+ π/4', minus='− π/4', walk='the walk', strips='the strips, one after the other',
-               tri=[('1 − x²', 'x = sin t'), ('1 + x²', 'x = tan t'), ('x² − 1', 'x is the long side')],
+               tri=[('1 − x²', 'x = sin t'), ('1 + x²', 'x = tan t'), ('x² − 1', 'x = cosh t, root = sinh t')],
                road={'q': ('What stands on the slip?', ''), 'a': ('1 − x²', 'x = sin t'), 'b': ('1 + x²', 'x = tan t'), 'c': ('x² − 1', 'x = cosh t'), 'd': ('eˣ sin x', 'by parts, twice'),
-                     'w': ('powers of sine and cosine', 'is one of the powers odd?'), 'yes': ('yes', 'lend one factor out'), 'no': ('no', 'use cos 2t'), 'e': ('eᵗ and e⁻ᵗ', 'the top drawer'), 'back': ('I = ... − I', 'it comes back')},
+                     'w': ('powers of sine and cosine', 'is one of the powers odd?'), 'yes': ('yes', 'set one factor aside'), 'no': ('no', 'use cos 2t'), 'e': ('eᵗ and e⁻ᵗ', 'the top drawer'), 'back': ('I = ... − I', 'it comes back')},
                titles=['A square lid turned to its corner over a square hole, and a round lid over a round hole. Below, a quarter of a disk with the height √(1 − x²)',
                        'A quarter of a disk cut into six strips by equal steps along the rim. The strips are wide on the left and thin on the right',
                        'A board with two crossing curves, cos²t from 1 down to 0 and sin²t from 0 up to 1',
@@ -19,9 +19,9 @@ TEXT = {
                        'A choice of four slips. Two lead to powers of sine and cosine, which have two ways, the third to exponentials, and the fourth to an integral that comes back']),
     'vi': dict(square='nắp vuông: rơi', round='nắp tròn: ở lại', side='cạnh', corner='dài hơn', quarter='một phần tư cái nắp', x='x', rim='√(1 − x²)', step='các bước đều nhau', wide='dải rộng', thin='dải hẹp', t='t', top='độ cao cos t', dist='x = sin t',
                cos='cos²t', sin='sin²t', half='diện tích π/4', board='tấm ván: dài π/2, cao 1', start='xuất phát, t = 0', end='t = π', right='t = π/2', plus='+ π/4', minus='− π/4', walk='chuyến đi', strips='các dải, lần lượt từng dải',
-               tri=[('1 − x²', 'x = sin t'), ('1 + x²', 'x = tan t'), ('x² − 1', 'x là cạnh huyền')],
+               tri=[('1 − x²', 'x = sin t'), ('1 + x²', 'x = tan t'), ('x² − 1', 'x = cosh t, căn = sinh t')],
                road={'q': ('Trên phiếu có gì?', ''), 'a': ('1 − x²', 'x = sin t'), 'b': ('1 + x²', 'x = tan t'), 'c': ('x² − 1', 'x = cosh t'), 'd': ('eˣ sin x', 'từng phần, hai lượt'),
-                     'w': ('lũy thừa của sin và cosin', 'có số mũ nào lẻ không?'), 'yes': ('có', 'cho mượn một thừa số'), 'no': ('không', 'dùng cos 2t'), 'e': ('eᵗ và e⁻ᵗ', 'ngăn trên cùng'), 'back': ('I = ... − I', 'bài toán quay về')},
+                     'w': ('lũy thừa của sin và cosin', 'có số mũ nào lẻ không?'), 'yes': ('có', 'tách một thừa số'), 'no': ('không', 'dùng cos 2t'), 'e': ('eᵗ và e⁻ᵗ', 'ngăn trên cùng'), 'back': ('I = ... − I', 'bài toán quay về')},
                titles=['Nắp vuông xoay chéo góc trên lỗ vuông, và nắp tròn trên lỗ tròn. Bên dưới là một phần tư hình tròn có độ cao √(1 − x²)',
                        'Một phần tư hình tròn cắt thành sáu dải bằng những bước đều nhau dọc vành. Dải bên trái rộng, dải bên phải hẹp',
                        'Tấm ván với hai đường cong cắt nhau, cos²t từ 1 xuống 0 và sin²t từ 0 lên 1',
@@ -134,6 +134,7 @@ def past(t, num):
     s.text(x0 + w * .14, y0 - 28, t['plus'], bold=True)
     s.text(x0 + w * .86, y0 + 38, t['minus'], bold=True)
     s.text(x0 + w / 2, y0 + 24, 'π/2', at='end', size=15)
+    s.text(x0 + w * .3, y0 - h * .74, '|cos t| · cos t', at='start', size=17, bold=True)
     s.text(x0 + w, y0 - 10, 'π', size=15)
     s.text(x0 - 9, y0 - h + 6, '1', at='end', size=15)
     s.text(x0 - 9, y0 + h + 5, '−1', at='end', size=15)
