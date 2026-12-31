@@ -1,77 +1,150 @@
-"""The pictures of F1 9.1: parcels in rows, the belt with the bell, the steps of the bell, the still of the play."""
-from kit import BLUE, GOLD, INK, PAPER, RED, cat, line, person, save, text
+"""The 8 pictures of tale 9.1: three tables of 24, the cat in the gap, five rows of five, twelve heaps, the sieve, the split six, two villages, the map."""
+import os
+import sys
 
-RED2, GREY, PARCEL, FLOOR, WALL = '#b5483a', '#8d9196', '#d9b27c', '#c9bda6', '#e9e2d2'
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from kit import person
+from postoffice import BLUE, GREY, INK, ORANGE, SAND, SOFT, chart, lying_cat, parcel, rows
+from sheet import Sheet, both
+from sums import PRIMES, is_prime, shapes
+
+TEXT = {
+    'en': dict(
+        titles=['Three tables of 24 parcels', 'The cat in the last place', 'Five rows of five need 25 parcels', 'The heaps from 1 to 12', 'The sieve up to 100',
+                'The six in four times nine', 'Two villages less seven streets', 'What lies on what in tale 9.1'],
+        table='{} rows of {}', label='parcel no. 24', rows5='5 rows', wide5='at least 5 in each row', missing='23 parcels are here, 2 are missing',
+        prime='prime', other='not prime', four='4 streets', nine='9 houses', bag='a bag of 6', two='the 2 is here', three='the 3 is here',
+        street='street {}', first='first village', second='second village', away='7 equal streets:', away2='full bags of 7', left='1 street is left:', left2='full bags of 7',
+        boxes=[('Equal rows', 'at least 2 by 2'), ('Prime', 'only one single row'), ('The smaller side', 'its square is at most n'), ('Multiples 1 apart', 'from Chapter 8'),
+               ('A short test', 'and the sieve'), ("Euclid's lemma", 'p goes into a factor')]),
+    'vi': dict(
+        titles=['Ba cách xếp 24 bưu kiện', 'Chú mèo ở chỗ cuối cùng', 'Năm hàng năm cần 25 kiện', 'Các đống từ 1 đến 12 kiện', 'Cái sàng đến 100',
+                'Số sáu trong bốn nhân chín', 'Hai làng bớt bảy phố', 'Điều gì dựa vào điều gì trong truyện 9.1'],
+        table='{} hàng, mỗi hàng {}', label='kiện số 24', rows5='5 hàng', wide5='mỗi hàng ít nhất 5 kiện', missing='có 23 kiện, còn thiếu 2',
+        prime='số nguyên tố', other='không phải', four='4 phố', nine='9 nhà', bag='một bao 6 kiện', two='thừa số 2 ở đây', three='thừa số 3 ở đây',
+        street='phố {}', first='làng, xe thứ nhất', second='làng, xe thứ hai', away='7 phố bằng nhau:', away2='đầy các bao 7 kiện', left='còn lại 1 phố:', left2='đầy các bao 7 kiện',
+        boxes=[('Hàng bằng nhau', 'ít nhất 2 hàng, 2 cột'), ('Số nguyên tố', 'chỉ xếp được một hàng'), ('Cạnh nhỏ hơn', 'bình phương không quá n'),
+               ('Hai bội hơn kém 1', 'từ Chương 8'), ('Phép thử ngắn', 'và cái sàng'), ('Bổ đề Euclid', 'một thừa số chia hết cho p')]),
+}
 
 
-def parcel(x, y, w=26, h=20): return f'<g><rect x="{x}" y="{y}" width="{w}" height="{h}" rx="2" fill="{PARCEL}" stroke="{INK}" stroke-width="1.6"/><path d="M{x+w/2} {y} v{h} M{x} {y+h/2} h{w}" stroke="{RED2}" stroke-width="1.6"/></g>'
+def tables(t, num):
+    s, x = Sheet(700, 178), 14
+    for a, b in shapes(24):
+        size, gap = 20, 3
+        rows(s, x, 24, 24, b, size, gap)
+        s.text(x + (b * (size + gap) - gap) / 2, 24 + 4 * (size + gap) + 26, t['table'].format(a, b), size=17)
+        x += b * (size + gap) + 28
+    return s
 
 
-def bag(x, y, c, n, full=True):
-    """An open bag that hangs at (x, y), with the number that goes into it."""
-    d = 0 if full else 5
-    return f'<path d="M{x-22+d} {y} Q{x-30+2*d} {y+34} {x-22+d} {y+56} Q{x} {y+66} {x+22-d} {y+56} Q{x+30-2*d} {y+34} {x+22-d} {y} Z" fill="{c}" stroke="{INK}" stroke-width="2"/><ellipse cx="{x}" cy="{y}" rx="{22-d}" ry="5" fill="{INK}" fill-opacity=".45" stroke="{INK}" stroke-width="1.6"/>'+(text(x, y+42, n, 22, PAPER) if n else '')
+def cat(t, num):
+    s = Sheet(700, 268)
+    s.rect(196, 20, 316, 222, SAND, INK, r=8)
+    rows(s, 216, 36, 23, 6, 42, 6)
+    lying_cat(s, 216 + 5 * 48 + 21, 36 + 3 * 48 + 21)
+    s.add(person('oliver', 120, 252, 1.25))
+    s.add(person(('clara', dict(coat='#3f6b5a')), 590, 252, 1.2, -1))
+    s.text(526, 50, t['label'], at='start', size=16)
+    s.line(540, 58, 486, 184, SOFT, 1.2, '4 4')
+    return s
 
 
-def sorter(x, y, s=1.0, look=1, arm=None):
-    g = person(('clara', dict(h=118, coat='#7d8a93', hair='#6b5a4a')), x, y, s*1.05, look, arm)
-    return g+f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M-9 -78 H13 L18 -22 H-14 Z" fill="#c8c6bf" stroke="{INK}" stroke-width="1.4"/><path d="M2 -78 Q14 -62 8 -48" fill="none" stroke="{INK}" stroke-width="1"/><path d="M7 -50 l3 10" stroke="{GOLD}" stroke-width="3"/></g>'
+def five(t, num):
+    s = Sheet(700, 262)
+    x, y, c = 262, 46, 38
+    for k in range(25):
+        px, py = x + k % 5 * c, y + k // 5 * c
+        if k < 23:
+            parcel(s, px, py, 32)
+        else:
+            s.rect(px, py, 32, 32, 'none', ORANGE, 2, 3)
+            s.text(px + 16, py + 22, '?', ORANGE, size=18, bold=True)
+    s.text(x + 92, 28, t['wide5'], size=17)
+    s.text(x - 18, y + 100, t['rows5'], at='end', size=17)
+    s.text(x + 92, y + 5 * c + 20, t['missing'], size=16)
+    return s
 
 
-def bell(x, y, s=1.0, on=False):
-    g = f'<g transform="translate({x} {y}) scale({s})"><path d="M-15 12 Q-11 6 -10 -6 Q-8 -18 0 -18 Q8 -18 10 -6 Q11 6 15 12 Z" fill="{GOLD}" stroke="{INK}" stroke-width="2"/><circle cy="15" r="4.4" fill="{INK}"/>'
-    if on: g += f'<path d="M-24 -10 q-7 10 0 20 M24 -10 q7 10 0 20 M-33 -16 q-10 16 0 32 M33 -16 q10 16 0 32" fill="none" stroke="{RED}" stroke-width="2.4" stroke-linecap="round"/>'
-    return g+'</g>'
+def heaps(t, num):
+    s = Sheet(700, 290)
+    line = {n: (n > 6) + (n > 10) for n in range(1, 13)}
+    start = {1: 26, 2: 80, 3: 156, 4: 260, 5: 340, 6: 500, 7: 26, 8: 220, 9: 350, 10: 450, 11: 26, 12: 350}
+    for n in range(1, 13):
+        wide = shapes(n)[-1][1] if shapes(n) else n
+        x, y = start[n], 30 + (0, 74, 172)[line[n]]
+        rows(s, x, y, n, wide, 18, 3, ORANGE if is_prime(n) else GREY, .55 if is_prime(n) else .3)
+        s.text(x, y - 8, n, ORANGE if is_prime(n) else INK, 'start', 17, bold=is_prime(n))
+    parcel(s, 520, 222, 18, ORANGE, .55)
+    s.text(546, 237, t['prime'], at='start', size=16)
+    parcel(s, 520, 250, 18, GREY, .3)
+    s.text(546, 265, t['other'], at='start', size=16)
+    return s
 
 
-if __name__ == '__main__':
-    # ---- 1: parcels in rows
-    b = [f'<rect width="760" height="430" fill="{WALL}"/><rect y="196" width="760" height="234" fill="{FLOOR}"/>']
-    b += [parcel(40+i*30, 216) for i in range(6)]+[parcel(290+i % 3*30, 216+i//3*24) for i in range(6)]+[parcel(450+i % 2*30, 216+i//2*24) for i in range(6)]
-    for x, w, h in ((36, 184, 28), (286, 94, 52), (446, 64, 76)): b.append(f'<rect x="{x}" y="212" width="{w}" height="{h}" fill="none" stroke="{BLUE}" stroke-width="2" stroke-dasharray="6 5" rx="4"/>')
-    b += [text(128, 268, '1 · 6', 24, BLUE), text(333, 292, '2 · 3', 24, BLUE), text(478, 316, '3 · 2', 24, BLUE)]
-    b += [parcel(32+i*30, 378) for i in range(23)]+[f'<rect x="28" y="374" width="694" height="28" fill="none" stroke="{RED}" stroke-width="2.4" stroke-dasharray="6 5" rx="4"/>', text(375, 362, '1 · 23', 24, RED)]
-    b += [line(0, 40, 760, 40, INK, 3)]+[line(x, 40, x, 58, INK, 2) for x in (70, 130, 190)]+[bag(x, 58, RED2, '6') for x in (70, 130, 190)]
-    b += [line(300, 40, 300, 54, INK, 2), f'<path d="M286 54 Q278 90 288 118 Q298 140 288 164 Q284 184 300 186 Q316 184 312 164 Q322 140 312 118 Q302 90 314 54 Z" fill="{GREY}" stroke="{INK}" stroke-width="2"/>', text(303, 146, '23', 17, PAPER)]
-    b += [sorter(400, 204, 1.12, -1, 60), person('alice', 624, 340, 1.15, -1), person('oliver', 706, 346, 1.15, -1, -40), cat(570, 344, .95, 1)]
-    save('1-rows.svg', 760, 430, b, 'Six parcels lie in one row of six, in two rows of three and in three rows of two. Below them 23 parcels lie in one long row across the whole picture. Red bags for 6 and a long grey bag for 23 hang on the wall')
+def sieve(t, num):
+    s = Sheet(700, 352)
+    for n in range(1, 101):
+        x, y = 100 + (n - 1) % 10 * 50, 14 + (n - 1) // 10 * 32
+        s.rect(x, y, 46, 28, BLUE if n in PRIMES else '#fff', GREY, 1, 3)
+        s.text(x + 23, y + 20, n, '#fff' if n in PRIMES else SOFT, size=16, bold=n in PRIMES)
+    return s
 
-    # ---- 2: the belt and the bell
-    b = [f'<rect width="760" height="430" fill="{WALL}"/><rect y="372" width="760" height="58" fill="{FLOOR}"/>', line(0, 26, 760, 26, INK, 4)]
-    X = [20+i*35 for i in range(20)]
-    b += [f'<rect x="8" y="196" width="716" height="14" rx="7" fill="#6d6a63" stroke="{INK}" stroke-width="2"/>']+[f'<circle cx="{x}" cy="218" r="8" fill="#a8a49a" stroke="{INK}" stroke-width="1.8"/>' for x in range(24, 730, 86)]
-    n = 0
-    for i in range(20):
-        if i in (9, 19): b.append(f'<rect x="{X[i]+4}" y="164" width="20" height="32" rx="2" fill="{RED}" stroke="{INK}" stroke-width="1.8"/>'); continue
-        n += 1; b.append(parcel(X[i], 176, 28, 20))
-    b += [text(X[4]+14, 158, '9', 26, BLUE), text(X[14]+14, 158, '9', 26, BLUE)]
-    b += [f'<path d="M{X[a]} 168 v-5 h{X[c]-X[a]+28} v5" fill="none" stroke="{BLUE}" stroke-width="2"/>' for a, c in ((0, 8), (10, 18))]
-    ends = [(0, 5), (6, 12), (13, 18)]
-    for a, c in ends:
-        m = (X[a]+X[c]+28)/2; b += [f'<path d="M{X[a]} 236 v7 h{X[c]-X[a]+28} v-7" fill="none" stroke="{RED2}" stroke-width="2"/>', line(m, 243, m, 262, INK, 1.8), bag(m, 262, RED2, '6')]
-    b += [line(X[9]+14, 26, X[9]+14, 54, INK, 2), bell(X[9]+14, 76, 1.0), line(X[19]+14, 26, X[19]+14, 54, INK, 2), bell(X[19]+14, 76, 1.0, True)]
-    b += [person('oliver', 250, 414, 1.0, 1, 50), person('alice', 440, 414, 1.0, 1), cat(500, 412, .9, 1)]
-    save('2-bell.svg', 760, 430, b, 'A belt with parcels. Nine parcels, a red card, nine parcels, a red card. Below, brackets of six show the bags. The first card stands in the middle of the second bag, and the bell above it is still. At the second card the third bag is just full, and the bell rings')
 
-    # ---- 3: the steps
-    b = [f'<rect width="760" height="330" fill="{PAPER}"/>']
-    P = lambda k: 40+k*27
-    for y, c, st in ((120, BLUE, 1), (250, RED2, 23)):
-        b.append(line(P(0)-14, y, P(25)+14, y, INK, 2.4))
-        b += [line(P(k), y-6, P(k), y+6, INK, 1.8) for k in range(26)]
-        for k in range(0, 26-st+1 if st == 1 else 23, st):
-            a, z = P(k), P(k+st); hh = 26 if st == 1 else 100
-            if k+st <= 25: b.append(f'<path d="M{a} {y-8} Q{(a+z)/2} {y-8-hh} {z} {y-8}" fill="none" stroke="{c}" stroke-width="2.6"/>')
-        b += [text(P(k), y+30, str(k), 22, INK) for k in (0, 23, 25)]
-    b += [bell(P(23), 72, .72, False), bell(P(25), 72, .72, False), bell(P(23), 202, .72, False)]
-    b += [f'<path d="M{P(25)-9} 206 l18 18 M{P(25)+9} 206 l-18 18" stroke="{RED}" stroke-width="4" stroke-linecap="round"/>', text(60, 60, '1', 30, BLUE), text(60, 190, '23', 30, RED2)]
-    save('3-steps.svg', 760, 330, b, 'Two lines with the numbers 0 to 25. On the upper one, steps of one lead to 23 and to 25, and a bell stands above both. On the lower one, a single step of 23 leads to 23, where a bell stands. At 25 there is a cross')
+def split(t, num):
+    s = Sheet(700, 250)
+    for x, n, per, colour, name in ((60, 4, 2, BLUE, 'four'), (400, 9, 3, ORANGE, 'nine')):
+        w = 240
+        s.rect(x, 26, w, 84, 'none', GREY, 1.5, 8)
+        step = w / n
+        for k in range(n):
+            group = k // per
+            s.dot(x + step * (k + .5), 58, colour if group == 0 else GREY, 7)
+        s.rect(x + 3, 42, step * per - 6, 32, 'none', colour, 2.5, 12)
+        s.text(x + w / 2, 100, t[name], size=16)
+    s.text(350, 74, '×', size=30)
+    for k in range(6):
+        s.rect(308 + k % 3 * 30, 176 + k // 3 * 26, 26, 22, SAND, INK, 1.2, 3)
+    s.text(350, 246, t['bag'], size=16)
+    s.arrow(296, 196, 124, 122, BLUE, 2.5)
+    s.arrow(404, 196, 444, 122, ORANGE, 2.5)
+    s.text(180, 186, t['two'], BLUE, 'end', 16)
+    s.text(446, 172, t['three'], ORANGE, 'start', 16)
+    return s
 
-    # ---- the still of the play: bag 6, nine houses, four streets
-    b = [f'<rect width="420" height="236" fill="{WALL}"/>']
-    for s in range(4):
-        y = 40+s*46; b.append(line(20, y+20, 330, y+20, INK, 2))
-        for h in range(9):
-            k = s*9+h; b.append(f'<rect x="{24+h*32}" y="{y}" width="26" height="18" rx="2" fill="{(PARCEL, "#a9c8e8")[k//6 % 2]}" stroke="{INK}" stroke-width="1.4"/>')
-        b += [f'<rect x="318" y="{y-4}" width="9" height="24" fill="{RED}" stroke="{INK}" stroke-width="1"/>', bell(366, y+8, .7, s % 2 == 1)]
-    save('play-still.svg', 420, 236, b, 'Four streets with nine parcels each. The parcels are coloured in sixes, by turns. After the second and the fourth street a bag is just full, and the bell rings')
+
+def villages(t, num):
+    s = Sheet(700, 316)
+    for k in range(8):
+        last = k == 7
+        y = 20 + 34 * k + (10 if k > 3 else 0) + (6 if last else 0)
+        s.rect(150, y, 230, 26, ORANGE if last else BLUE, ORANGE if last else BLUE, 1.5, 4, .35 if last else .2)
+        for j in (0, 1, 2, 7):
+            parcel(s, 160 + 27 * j, y + 4, 18, ORANGE if last else BLUE, .4)
+        s.text(292, y + 18, '.  .  .  ?  .  .  .', size=16)
+        s.text(138, y + 19, t['street'].format(k % 4 + 1), at='end', size=15)
+    s.line(394, 20, 394, 20 + 34 * 6 + 36, BLUE, 3)
+    s.text(410, 132, t['away'], BLUE, 'start', 17, bold=True)
+    s.text(410, 156, t['away2'], INK, 'start', 17)
+    s.line(394, 274, 394, 300, ORANGE, 3)
+    s.text(410, 282, t['left'], ORANGE, 'start', 17, bold=True)
+    s.text(410, 304, t['left2'], INK, 'start', 17)
+    return s
+
+
+def chain(t, num):
+    s, b = Sheet(700, 300), t['boxes']
+    spots = {'rows': (252, 12), 'prime': (252, 116), 'side': (18, 116), 'one': (486, 116), 'test': (18, 224), 'lemma': (372, 224)}
+    colour = {'one': BLUE, 'lemma': ORANGE, 'test': ORANGE}
+    chart(s, {k: (*spots[k], *b[i], colour.get(k)) for i, k in enumerate(('rows', 'prime', 'side', 'one', 'test', 'lemma'))},
+          [('rows', 'prime'), ('rows', 'side'), ('side', 'test'), ('prime', 'test'), ('prime', 'lemma'), ('one', 'lemma')])
+    return s
+
+
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip((tables, cat, five, heaps, sieve, split, villages, chain), t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)

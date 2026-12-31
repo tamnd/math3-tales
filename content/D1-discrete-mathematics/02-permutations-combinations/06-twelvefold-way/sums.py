@@ -1,49 +1,82 @@
-"""The numbers of D1 2.6: twelve kinds of handing out, each one counted by trying everything."""
-from itertools import product
+"""The numbers of D1 2.6: things in boxes, twelve cases, each tried out for small numbers."""
+from itertools import permutations, product
 from math import comb, factorial, perm
 
+RULES = ('any', 'most', 'least')
+KINDS = ((True, True), (False, True), (True, False), (False, False))  # (are the things different, do the boxes have names)
 
-def ways(k, n, thing_alike, place_alike, rule):
-    """Hand out k things to n places; rule 0 is anything, 1 is at most one for each, 2 is at least one for each."""
-    seen = set()
+
+def allowed(sizes, rule):
+    return rule == 'any' or (rule == 'most' and max(sizes) <= 1) or (rule == 'least' and min(sizes) >= 1)
+
+
+def packings(k, n, different, names, rule='any'):
+    """All ways to put k things into n boxes, as a sorted list. The things are numbers from 1, and like things are written as 0."""
+    out = set()
     for f in product(range(n), repeat=k):
-        got = [tuple(i for i in range(k) if f[i] == p) for p in range(n)]
-        if (rule == 1 and any(len(g) > 1 for g in got)) or (rule == 2 and not all(got)):
+        boxes = [tuple(i + 1 for i in range(k) if f[i] == b) for b in range(n)]
+        if not allowed([len(b) for b in boxes], rule):
             continue
-        got = [len(g) if thing_alike else g for g in got]
-        seen.add(tuple(sorted(got) if place_alike else got))
-    return len(seen)
+        if not different:
+            boxes = [(0,) * len(b) for b in boxes]
+        if not names:
+            boxes = sorted(boxes, key=lambda b: (-len(b), b))
+        out.add(tuple(boxes))
+    return sorted(out, key=lambda p: ([-len(b) for b in p], p))
 
 
-# The three questions make twelve drawers. Seven have a rule, and five have none yet.
-assert 2*2*3 == 12 and 12-7 == 5
-for k, n in product(range(1, 6), range(1, 5)):
-    one = int(k <= n)
-    assert [ways(k, n, 0, 0, r) for r in (0, 1)] == [n**k, perm(n, k)]
-    assert [ways(k, n, 1, 0, r) for r in (0, 1, 2)] == [comb(n+k-1, k), comb(n, k), comb(k-1, n-1)]
-    assert ways(k, n, 0, 1, 1) == ways(k, n, 1, 1, 1) == one
+def table(k, n):
+    return [[len(packings(k, n, d, b, rule)) for rule in RULES] for d, b in KINDS]
 
-# The slips of the queue: umbrellas and buns, ladders, the rope, the sweets of the small child, the bags.
-assert ways(7, 3, 1, 0, 0) == 36 and ways(7, 3, 1, 0, 2) == 15 and ways(4, 10, 1, 0, 1) == 210
-assert ways(3, 6, 0, 0, 1) == 120 and ways(3, 6, 0, 0, 0) == 216 == 6*6*6
-assert ways(6, 6, 0, 1, 1) == 1 and ways(6, 5, 0, 1, 1) == 0
-assert 3**7 == 2187 and ways(7, 3, 0, 0, 2) < 2187
 
-# The crews, the stairs and the letters.
-assert 4+4 == 8 and 10-8 == 2 and 140-1 == 139 and 119+1 == 120
+HATS = table(3, 2)
+SPARE = table(2, 3)
+QUESTIONS = [(3, 6, 0, 'any', 216), (3, 6, 0, 'most', 120), (4, 10, 1, 'most', 210), (7, 3, 1, 'any', 36), (7, 3, 1, 'least', 15)]
+WRONG = 3**6
 
-# The experiment and the puzzles.
-assert [ways(3, 2, a, b, 0) for a, b in ((0, 0), (1, 0), (0, 1), (1, 1))] == [8, 4, 4, 2]
-assert ways(8, 3, 1, 0, 0) == 45 == comb(10, 2)
-assert ways(3, 2, 0, 0, 2) == 6 and ways(3, 2, 0, 1, 2) == 3 and 6 == 2*3
-assert ways(6, 2, 1, 0, 2) == 5 and ways(6, 2, 1, 1, 2) == 3 and 5 % 2 == 1
-# The table of the handbook for three balls and two boxes.
-assert ways(3, 2, 1, 0, 2) == 2 and ways(3, 2, 1, 1, 2) == 1
 
-# The play: things, places, things alike, places alike, rule, number.
-SLIPS = [(5, 2, 1, 0, 0, 6), (2, 4, 1, 0, 1, 6), (5, 2, 1, 0, 2, 4), (4, 3, 0, 0, 0, 81), (3, 5, 0, 0, 1, 60), (4, 4, 0, 1, 1, 1),
-         (3, 4, 1, 1, 1, 1), (4, 2, 0, 0, 2, 14), (4, 2, 0, 1, 2, 7), (5, 2, 0, 1, 0, 16), (6, 3, 1, 1, 0, 7), (6, 2, 1, 1, 2, 3)]
-assert all(ways(k, n, a, b, r) == m for k, n, a, b, r, m in SLIPS) and len({s[2:5] for s in SLIPS}) == 12
+def pairs():
+    """The six packings of three different hats in two boxes with names and no empty box, in piles that differ only in the names."""
+    piles = {}
+    for p in packings(3, 2, True, True, 'least'):
+        piles.setdefault(tuple(sorted(p, key=lambda b: (-len(b), b))), []).append(p)
+    return piles
 
-# The card: seven cookies for four kids, and the table with six rows and five columns.
-assert ways(7, 4, 1, 0, 0) == 120 and factorial(5) == 120 and 6*5 == 30 and 4*3 == 12
+
+def spare():
+    """The nine packings of two different hats in three boxes with names, in piles that differ only in the names."""
+    piles = {}
+    for p in packings(2, 3, True, True):
+        piles.setdefault(tuple(sorted(p, key=lambda b: (-len(b), b))), []).append(p)
+    return piles
+
+
+if __name__ == '__main__':
+    assert HATS == [[8, 0, 6], [4, 0, 2], [4, 0, 3], [2, 0, 1]]
+    assert [row[1] for row in SPARE] == [6, 3, 1, 1]
+    assert SPARE[0][0] == 9 and SPARE[2][0] == 2
+    assert sorted(len(p) for p in spare().values()) == [3, 6]
+    assert [len(p) for p in pairs().values()] == [2, 2, 2]
+    for k in range(1, 6):
+        for n in range(1, 5):
+            t = table(k, n)
+            assert t[0][:2] == [n**k, perm(n, k)]
+            assert t[1] == [comb(n + k - 1, k), comb(n, k), comb(k - 1, n - 1)]
+            assert t[2][1] == t[3][1] == (1 if k <= n else 0)
+            assert t[0][2] == factorial(n) * t[2][2]
+            for row, (d, b) in zip(t[2:], KINDS[2:], strict=True):
+                assert row[0] == sum(len(packings(k, j, d, b, 'least')) for j in range(1, n + 1))
+    for k, n, kind, rule, number in QUESTIONS:
+        if n**k <= 10000:
+            assert len(packings(k, n, *KINDS[kind], rule)) == number
+    assert 6**3 == 216 and 6 * 5 * 4 == 120 and comb(10, 4) == 210 and comb(9, 7) == 36 and comb(6, 2) == 15
+    assert WRONG == 729
+    assert len(set(permutations('123'))) == 6
+    # like hats in boxes without names: the piles are not equal even if no box is empty
+    assert (len(packings(4, 2, False, True, 'least')), len(packings(4, 2, False, False, 'least'))) == (3, 2)
+    # the questions
+    assert len(packings(8, 3, False, True)) == comb(10, 2) == 45
+    assert len(packings(4, 3, True, True, 'least')) == 36
+    assert len(packings(3, 3, True, False)) == 5
+    assert len(packings(6, 3, False, True)) == comb(8, 2) == 28
+    print('ok')
