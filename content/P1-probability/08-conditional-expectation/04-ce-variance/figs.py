@@ -8,7 +8,7 @@ GROUND = {'sand': '#ecd9a0', 'clay': '#d9a587', 'loam': '#b79b7c'}
 MAN = ('edmund', dict(coat='#55753a', hair='#8d8a86'))
 TEXT = {
     'en': dict(soil=dict(sand='sand', clay='clay', loam='loam'), rake='The rake: mix the soils', saw='The saw: treat the trees', all='mean of all: 4', own='mean of the loam: 7', tree='this tree: 9',
-               one='to the soil: 3', two='to the tree: 2', whole='altogether: 5', inside='inside', between='between', from4='distances from the mean of the loam', zero='sum of the steps: 0', squares='sum of the squares',
+               one='to the soil: 3', two='to the tree: 2', whole='altogether: 5', inside='inside', between='between', mixed='mixed', from4='steps from the mean of the loam', zero='sum of the steps: 0', squares='sum of the squares',
                now='now: 5.5', raked='all soils alike: 1', sawn='all trees of a soil alike: 4.5', young='18 young trees', old='2 old trees', v='variance {}',
                road=[('Uneven trees', 'variance 5.5'), ('Two steps', 'to the soil, to the tree'), ('Squares', 'the cross products go'), ('Between', '4.5'), ('Inside', '1 on average'), ('What a word brings', 'less spread on average')],
                titles=['The gardener between a rake and a saw. Behind the rake three soils flow into one, behind the saw two trees get the same height',
@@ -19,13 +19,13 @@ TEXT = {
                        'Eighteen young trees with 5 baskets each and two old trees with 0 and 10. The variance of the young ones is 0, that of the old ones 25',
                        'The road of the tale in six steps, from uneven trees to what a word brings on average']),
     'vi': dict(soil=dict(sand='đất cát', clay='đất sét', loam='đất thịt'), rake='Cái cào: trộn các loại đất', saw='Cái cưa: sửa từng cây', all='trung bình chung: 4', own='trung bình đất thịt: 7', tree='cây này: 9',
-               one='đến loại đất: 3', two='đến cây: 2', whole='cả quãng: 5', inside='bên trong', between='giữa các loại', from4='khoảng cách đến trung bình đất thịt', zero='tổng các bước: 0', squares='tổng các bình phương',
+               one='đến loại đất: 3', two='đến cây: 2', whole='cả quãng: 5', inside='trong từng nhóm', between='giữa các nhóm', mixed='đã trộn', from4='các bước tính từ trung bình đất thịt', zero='tổng các bước: 0', squares='tổng các bình phương',
                now='bây giờ: 5,5', raked='các loại đất như nhau: 1', sawn='các cây cùng đất như nhau: 4,5', young='18 cây non', old='2 cây già', v='phương sai {}',
-               road=[('Cây không đều', 'phương sai 5,5'), ('Đi hai bước', 'đến đất, rồi đến cây'), ('Bình phương', 'các tích chéo mất đi'), ('Giữa các loại đất', '4,5'), ('Bên trong', 'trung bình là 1'), ('Lời mách đáng giá', 'trung bình 4,5')],
+               road=[('Cây không đều', 'phương sai 5,5'), ('Đi hai bước', 'đến đất, rồi đến cây'), ('Bình phương', 'các tích chéo mất đi'), ('Giữa các nhóm', '4,5'), ('Trong từng nhóm', 'trung bình là 1'), ('Lời mách đáng giá', 'trung bình 4,5')],
                titles=['Bác làm vườn đứng giữa cái cào và cái cưa. Phía cái cào, ba loại đất trộn làm một. Phía cái cưa, hai cây được sửa cho bằng nhau',
                        'Một trục số. Từ 4 đến trung bình đất thịt ở 7 là 3 bước, thêm 2 bước nữa đến cây có 9 giỏ',
                        'Năm cây đất thịt thấp hơn trung bình 7 là 2, thấp hơn 1, bằng đúng, cao hơn 1 và cao hơn 2. Các bước cộng lại bằng 0',
-                       'Ba cột cho tổng các bình phương. Đất cát có 40 ở giữa và 6 bên trong, đất sét 5 và 4, đất thịt 45 và 10',
+                       'Ba cột cho tổng các bình phương. Đất cát có 40 giữa các nhóm và 6 trong nhóm, đất sét 5 và 4, đất thịt 45 và 10',
                        'Các chấm là cây trong ba khu vườn: như bây giờ, khi các loại đất như nhau, và khi các cây cùng đất như nhau. Phương sai là 5,5, 1 và 4,5',
                        'Mười tám cây non mỗi cây 5 giỏ và hai cây già có 0 và 10 giỏ. Phương sai của cây non là 0, của cây già là 25',
                        'Sáu bước của câu chuyện, từ những cây không đều đến giá trị trung bình của một lời mách']),
@@ -45,7 +45,9 @@ def tools(t, num):
     s.text(548, 32, t['saw'], bold=True)
     for i, soil in enumerate(SOILS):
         s.rect(24 + 60 * i, 196, 60, 44, GROUND[soil], INK, 1.2)
+        s.text(54 + 60 * i, 232, t['soil'][soil], size=14)
     s.poly([(204, 196), (264, 196), (264, 240), (204, 240)], '#c4a878', INK, 1.2)
+    s.text(234, 232, t['mixed'], size=14)
     s.line(98, 190, 170, 80, BARK, 6)                               # the rake
     s.line(76, 178, 120, 206, INK, 6)
     for k in range(5):

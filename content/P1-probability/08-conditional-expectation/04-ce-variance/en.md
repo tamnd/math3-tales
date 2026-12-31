@@ -13,13 +13,13 @@ A tree on the sand gives $1$ basket and another one on the loam gives $9$. Is it
 
 ## One number for "uneven"
 
-In Chapter 4 the variance measured how far a random number lies from its mean. One takes the distances, squares them, and takes the mean of the squares. For the twenty trees with the mean $4$ the squares add up to $110$, and $110/20=5.5$. This is the variance of the baskets of a drawn tree.
+In Chapter 4 the variance measured how far a random number lies from its mean. One takes the distances, squares them, and takes the mean of the squares. For the twenty trees with the mean $4$ the squares add up to $110$ (a table below shows them for each soil), and $110/20=5.5$. This is the variance of the baskets of a drawn tree.
 
 Look at one tree, the best on the loam, with $9$ baskets. It lies $5$ above the mean of all. This way can be walked in two steps. From $4$ one goes to the mean of the loam, $7$, and from there to the tree. So $5=3+2$.
 
 ![Figure 2. The way to the tree with nine baskets. The first step belongs to the soil, the second to the tree itself.](figs/02-en.svg)
 
-The first step is the same for all trees on the loam. The rake would take it away. The second step is the tree's own, and there the saw would help. For distances the two steps simply add up. Oliver now wanted to do the same with the squares, and that went wrong at once: $5^2=25$, but $3^2+2^2=13$. A piece of $12$ is missing.
+The first step is the same for all trees on the loam. The rake would take it away. The second step is the tree's own, and there the saw would help. Steps simply add up, if a step up counts plus and a step down counts minus. For the tree with $4$ baskets on the sand the steps are $-2$ and $+2$, and together they are $0$. Oliver now wanted to do the same with the squares, and that went wrong at once: $5^2=25$, but $3^2+2^2=13$. A piece of $12$ is missing.
 
 ## Where the missing piece goes
 
@@ -27,7 +27,7 @@ From school we know $(3+2)^2=3^2+2^2+2\cdot3\cdot2$. The missing piece is the cr
 
 ![Figure 3. Inside the loam two trees lie below the mean and two above. The steps cancel.](figs/03-en.svg)
 
-The cross products are $-12$, $-6$, $0$, $6$ and $12$, and their sum is $0$. That is no luck. The mean of the loam is the number round which the steps of its trees cancel, and the first step is a fixed factor before all of them. So it happens on each soil. For the single tree with nine baskets the squares did not add up. For the whole soil they do.
+The cross products are $-12$, $-6$, $0$, $6$ and $12$, and their sum is $0$. That is no luck. The mean is the balance point, so the second steps of the five trees add up to $0$. Each of them is multiplied by the same number, $2\cdot3$, and so the products add up to $0$ too. It happens on each soil. For the single tree with nine baskets the squares did not add up. For the whole soil they do.
 
 | Soil | Squares from the mean of all, 4 | Between: trees times (first step)² | Inside: squares from the soil's own mean |
 |---|---:|---:|---:|
@@ -52,7 +52,7 @@ The first part is the variance **between** the groups, the second the mean of th
 
 Now the tools can be compared. If all three soils had the mean $4$ and the trees kept only their own steps, the variance would fall from $5.5$ to $1$. If the saw made all trees of the same soil alike and the soils stayed as they are, it would fall to $4.5$. The gardener leaned the saw against the shed.
 
-![Figure 5. The orchard now, after the rake, and after the saw. The numbers beside the rows are the variances.](figs/05-en.svg)
+![Figure 5. The orchard now, after the rake, and after the saw. Each dot is a tree, yellow on sand, red on clay and brown on loam. The numbers beside the rows are the variances.](figs/05-en.svg)
 
 It is a pretty calculation, and it holds only as far as the rake does what we have assumed. Of the variance, $4.5/5.5$ or about $82$ percent lies between the soils. That is a statement about groups. It does not say that the earth is the reason. The loam lies along the wall, and the wall keeps the wind away. If the trees there owe their apples to the wall, the gardener may push his wheelbarrow for a month and change nothing.
 
@@ -76,7 +76,7 @@ So one might think that each word makes a guess more certain. In the orchard nex
 
 The word "old" has made the variance ten times as large. Whoever hears it knows more and is less sure of the number. The rule has not been broken. The mean of the last two lines, with the chances $18/20$ and $2/20$, is $0+2.5=2.5$, and the part between is $0$. Since a variance is never below $0$, the rule promises that on average the spread is not larger after the word. About a single word it says nothing.
 
-The same division is used when one compares schools. Suppose the marks in a country have the variance $100$, and of this $10$ lies between the schools and $90$ inside them. (The numbers are invented.) Then the standard deviation of a child's mark is $10$ if one knows nothing, and in a typical school it is still about $9.5$, the root of $90$. Two children from the same school may differ nearly as much as two children from anywhere. For a father who looks for the best school for months this is worth knowing.
+The same division is used when one compares schools. Suppose the marks in a country have the variance $100$, and of this $10$ lies between the schools and $90$ inside them. (The numbers are invented.) Then the standard deviation of a child's mark is $10$ if one knows nothing. If all schools have about the same spread, it is still about $9.5$ inside each of them, the root of $90$. Two children from the same school may differ nearly as much as two children from anywhere. The schools may well be different, but the name of the school says little about a single child.
 
 ## The road so far
 
@@ -85,20 +85,20 @@ The same division is used when one compares schools. Suppose the marks in a coun
 ::: {.verse}
 **Rake or Saw**
 
-| The first step leads you to the soil,
-| The second to the tree.
-| One ends beneath the rake's long toil,
-| One with the saw, maybe.
+| From four to nine, the way is five:
+| Go three, and at the soil arrive.
+| Go two, and there the tree will stand
+| With nine full baskets close at hand.
 |
-| A single tree, when squares are laid,
-| Will seldom come out right.
-| But call its neighbours to its aid:
-| The crosses take to flight.
+| But square the steps, and you will find
+| That twelve has somehow stayed behind.
+| Ask all five trees upon the loam,
+| And plus and minus send it home.
 |
-| Between the soils, inside the row,
-| Two parts, and nothing more.
-| Add up the squares, and then you know
-| What rake and saw are for.
+| The rake wipes out the soil's own share,
+| The saw the steps of each tree there.
+| Add up the squares, then take the root.
+| The other way will bear no fruit.
 :::
 
 The gardener was still looking for his wheelbarrow when a man in a hat stopped at the gate. He bought fruit in the whole valley and wanted to know now what each tree would give in autumn. He would pay for the forecast, he said, but he would take something off for each mistake, and for a large one much more than for a small one. He had already seen the weaver's card. "Why should I believe that there is no better one?"
@@ -112,7 +112,7 @@ The gardener was still looking for his wheelbarrow when a man in a hat stopped a
 > $$\operatorname{Var}(Y)=\operatorname{Var}(E[Y\mid X])+E[\operatorname{Var}(Y\mid X)]$$
 > So $E[\operatorname{Var}(Y\mid X)]\le\operatorname{Var}(Y)$. For a single value $x$ the number $\operatorname{Var}(Y\mid X=x)$ can be larger than $\operatorname{Var}(Y)$.
 
-Like the best guess, the conditional variance is a random variable, with the values $0.6$, $0.8$ and $2$ in our orchard. The reason for the law is the one of the text. Let $\mu=E[Y]$. One writes $Y-\mu=(g(X)-\mu)+(Y-g(X))$ and squares. In each group $g(X)-\mu$ is a known number and may be taken out, and the mean of $Y-g(X)$ is $0$ there. So the cross product has the mean $0$. This needs only that $Y^2$ has a finite mean, and it holds for densities too.
+The right side of the first formula says: in each group take the mean of the squares round the group's own mean. Like the best guess, the conditional variance is a random variable, with the values $0.6$, $0.8$ and $2$ in our orchard. The reason for the law is the one of the text. Let $\mu=E[Y]$. One writes $Y-\mu=(g(X)-\mu)+(Y-g(X))$ and squares. In each group $g(X)-\mu$ is a known number and may be taken out, and the mean of $Y-g(X)$ is $0$ there. So the cross product has the mean $0$. This needs only that $Y^2$ has a finite mean, and it holds for densities too.
 
 ## Alice's notebook
 
