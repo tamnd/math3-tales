@@ -7,35 +7,35 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from kit import person  # noqa: E402
 from sheet import GREY, INK, ORANGE, SAND, Sheet, both  # noqa: E402
 from sums import CUPS  # noqa: E402
-from things import EDGE, at, block, carton, cup, lens, paper  # noqa: E402
+from things import EDGE, at, block, carton, cup, lens, paper, signs  # noqa: E402
 
-SKY, MARK = '#6fa8dc', '#9fc3e6'
+SKY, MARK, FIR = '#6fa8dc', '#8fc1f0', '#1f6b52'
 
 TEXT = {
     'en': dict(
         kinds=['broken and blue: 1', 'broken and white: 2', 'whole and blue: 4', 'whole and white: 5'],
         note=['Not (broken or blue),', 'please.'], away='away: broken or blue', left='left: 5', ask=['Whole?', 'Not blue?'], yes='yes both times: 5',
-        label='not broken or not blue', inn='11 cups', stay='1 cup stays', says=['not (A or B)', 'not (A and B)'],
+        label='not broken or not blue', inn='11 cups', stay='1 cup stays', says=['not (A or B)', 'not A and not B', 'not (A and B)', 'not A or not B'],
         steps=['A: the broken cups, 3', 'the blue ones come: 7', 'the blue ones go: 2'],
         road=[('or, and, not', 'the laws of Chapter 1'), ('∪, ∩, complement', 'the signs of 4.3'), ('De Morgan', '"not" turns the word over'), ('Distributive laws', 'eight kinds, eight places'), ('First laws', 'order, brackets, ∅'), ('Not a law', '(A ∪ B) \\ B = A')],
         titles=['Twelve cups in four groups: one broken blue, two broken white, four whole blue, five whole white. Four cups have a gold rim',
                 'On the left Alice with seven cups pushed away and five left. On the right Oliver with two questions and the same five cups',
                 'A crate with eleven cups under a label, and one broken blue cup beside it',
-                'Two pictures of two rings in a rectangle. On the left all outside the rings is coloured, on the right all but the common part',
-                'Two pictures of three rings. On the left the part of A that is in B or C, on the right all of A and the common part of B and C',
+                'Four pictures of two rings in a rectangle, two for each law of De Morgan. In both pictures of a law the same part is blue',
+                'Four pictures of three rings, two for each distributive law. In both pictures of a law the same part is blue',
                 'A tray three times: three broken cups, seven cups, two cups',
                 'Three words at the bottom, the signs above them, and the laws on top. One false law stands aside']),
     'vi': dict(
         kinds=['vỡ và xanh: 1', 'vỡ và trắng: 2', 'lành và xanh: 4', 'lành và trắng: 5'],
-        note=['Xin lấy tách', 'không (vỡ hoặc xanh).'], away='bỏ ra: vỡ hoặc xanh', left='còn lại: 5', ask=['Lành không?', 'Không xanh?'], yes='hai lần có: 5',
-        label='không vỡ hoặc không xanh', inn='11 cái tách', stay='1 cái ở lại', says=['không (A hoặc B)', 'không (A và B)'],
+        note=['Xin lấy tách', 'không (vỡ hoặc xanh).'], away='bỏ ra: vỡ hoặc xanh', left='còn lại: 5', ask=['Lành không?', 'Không xanh?'], yes='cả hai lần đáp có: 5',
+        label='không vỡ hoặc không xanh', inn='11 cái tách', stay='1 cái ở lại', says=['không (A hoặc B)', 'không A và không B', 'không (A và B)', 'không A hoặc không B'],
         steps=['A: các tách vỡ, 3 cái', 'tách xanh đến: 7 cái', 'tách xanh đi: 2 cái'],
         road=[('hoặc, và, không', 'các luật của Chương 1'), ('∪, ∩, phần bù', 'các dấu của 4.3'), ('De Morgan', '"không" lật chữ ở giữa'), ('Luật phân phối', 'tám loại, tám chỗ'), ('Các luật đầu tiên', 'thứ tự, dấu ngoặc, ∅'), ('Không phải luật', '(A ∪ B) \\ B = A')],
         titles=['Mười hai cái tách chia bốn nhóm: một vỡ xanh, hai vỡ trắng, bốn lành xanh, năm lành trắng. Bốn cái có viền vàng',
                 'Bên trái Alice đẩy bảy cái tách ra, còn năm cái. Bên phải Oliver hỏi hai câu và được đúng năm cái ấy',
                 'Chiếc thùng dán nhãn có mười một cái tách, bên cạnh là một cái tách xanh bị vỡ',
-                'Hai hình vẽ hai vòng trong hình chữ nhật. Bên trái tô mọi chỗ ngoài các vòng, bên phải tô mọi chỗ trừ phần chung',
-                'Hai hình vẽ ba vòng. Bên trái tô phần của A thuộc B hoặc C, bên phải tô cả A và phần chung của B và C',
+                'Bốn hình vẽ hai vòng trong hình chữ nhật, mỗi luật De Morgan hai hình. Hai hình của một luật có cùng một phần màu xanh',
+                'Bốn hình vẽ ba vòng, mỗi luật phân phối hai hình. Hai hình của một luật có cùng một phần màu xanh',
                 'Chiếc khay ba lần: ba cái tách vỡ, bảy cái tách, hai cái tách',
                 'Ba chữ ở dưới cùng, các dấu ở trên, trên nữa là các luật. Một luật sai đứng riêng']),
 }
@@ -49,6 +49,30 @@ def one(s, c, x, y, k=.85):
     elif c[2]:
         body += '<path d="M4 -27 H14" stroke="#d99a16" stroke-width="4" fill="none"/>'
     s.add(at(x, y, body, k))
+
+
+def stripes(s, box, inside, way, colour, gap=16):
+    """Stripes at 45 degrees in the part of the box where inside(x, y) is true. way = 1 rises, way = -1 falls."""
+    x0, y0, w, h = box
+    out = []
+    for k in range(gap // 2, w + h, gap):
+        start = None
+        for i in range(2 * w + 1):
+            x = x0 + i / 2
+            y = y0 + k - i / 2 if way == 1 else y0 + h - k + i / 2
+            on = i < 2 * w and y0 < y < y0 + h and inside(x, y)
+            if on and start is None:
+                start = (x, y)
+            elif not on and start is not None:
+                out.append(f'M{start[0]:g} {start[1]:g}L{x:g} {y:g}')
+                start = None
+    s.path(' '.join(out), 'none', colour, 1.4)
+
+
+def tag(s, x, y, name):
+    """The name of a set on a small white disc, so that no stripe goes through the letter."""
+    s.add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="12" fill="#fff"/>')
+    s.text(x, y + 6.5, name, bold=True, size=18)
 
 
 def draw(lang, t, num):
@@ -104,41 +128,65 @@ def draw(lang, t, num):
     s.text(600, 240, t['stay'], bold=True, size=18)
     s.save('03', lang, t['titles'][2])
 
-    s = Sheet(700, 290)
-    for i in range(2):
-        x0, y, r = 14 + 346 * i, 122, 76
-        a, b = x0 + 120, x0 + 206
-        s.rect(x0, 12, 326, 220, MARK, INK, 2, r=4)
-        if i:
+    s = Sheet(700, 470)
+    for i, (row, col) in enumerate(((0, 0), (0, 1), (1, 0), (1, 1))):
+        x0, y0, r = 14 + 372 * col, 8 + 236 * row, 66
+        y, a, b, w, h = y0 + 88, x0 + 108, x0 + 178, 300, 176
+        ins = [lambda x, z, c=c: (x - c) ** 2 + (z - y) ** 2 < r * r for c in (a, b)]
+        s.rect(x0, y0, w, h, MARK, INK, 2, r=4)
+        if row:
             s.path(lens(a, b, y, r), '#fff')
         else:
             for c in (a, b):
                 s.add(f'<circle cx="{c}" cy="{y}" r="{r}" fill="#fff"/>')
-        for c in (a, b):
+        box = (x0, y0, w, h)
+        if col:
+            stripes(s, box, lambda x, z: not ins[0](x, z), 1, ORANGE)
+            stripes(s, box, lambda x, z: not ins[1](x, z), -1, FIR)
+        elif row:
+            stripes(s, box, lambda x, z: ins[0](x, z) and ins[1](x, z), 1, INK)
+        else:
+            stripes(s, box, lambda x, z: ins[0](x, z) or ins[1](x, z), 1, INK)
+        for c, name, u in ((a, 'A', -34), (b, 'B', 34)):
             s.ring(c, y, r, None, INK, 2, '')
-        s.text(a - 34, y + 7, 'A', bold=True, size=20)
-        s.text(b + 34, y + 7, 'B', bold=True, size=20)
-        s.text(x0 + 308, 36, 'U', bold=True, size=18)
-        s.text(x0 + 163, 260, ('(A ∪ B)ᶜ = Aᶜ ∩ Bᶜ', '(A ∩ B)ᶜ = Aᶜ ∪ Bᶜ')[i], bold=True, size=18)
-        s.text(x0 + 163, 282, t['says'][i], size=15)
+            tag(s, c + u, y, name)
+        tag(s, x0 + w - 20, y0 + 20, 'U')
+        s.text(x0 + w / 2, y0 + h + 24, ('(A ∪ B)ᶜ', 'Aᶜ ∩ Bᶜ', '(A ∩ B)ᶜ', 'Aᶜ ∪ Bᶜ')[i], bold=True, size=18)
+        s.text(x0 + w / 2, y0 + h + 44, t['says'][i], size=15)
+        if col:
+            s.text(350, y + 10, '=', bold=True, size=30)
+    signs(s)
     s.save('04', lang, t['titles'][3])
 
-    s = Sheet(700, 330)
-    for i in range(2):
-        cx, cy, r, d = 176 + 348 * i, 146, 82, 52
+    s = Sheet(700, 530)
+    for i, (row, col) in enumerate(((0, 0), (0, 1), (1, 0), (1, 1))):
+        x0, y0, r, d, w, h = 14 + 372 * col, 8 + 262 * row, 66, 42, 300, 222
+        cx, cy = x0 + w / 2, y0 + 101
         mid = [(cx + d * cos(v), cy - d * sin(v)) for v in (5 * pi / 6, pi / 6, -pi / 2)]
         disc = [f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}"' for x, y in mid]
-        s.rect(cx - 162, 12, 324, 278, '#fff', INK, 2, r=4)
+        s.rect(x0, y0, w, h, '#fff', INK, 2, r=4)
         clips = ''.join(f'<clipPath id="k{i}{j}">{disc[j]}/></clipPath>' for j in range(3))
         s.add(f'<defs>{clips}</defs>')
-        if i == 0:
+        if row == 0:
             s.add(f'<g clip-path="url(#k{i}0)">{disc[1]} fill="{MARK}"/>{disc[2]} fill="{MARK}"/></g>')
         else:
             s.add(f'{disc[0]} fill="{MARK}"/><g clip-path="url(#k{i}1)">{disc[2]} fill="{MARK}"/></g>')
-        for (x, y), name, (u, v) in zip(mid, 'ABC', ((-46, -14), (46, -14), (0, 52)), strict=True):
+        ia, ib, ic = (lambda x, z, c=c: (x - c[0]) ** 2 + (z - c[1]) ** 2 < r * r for c in mid)
+        one_, two = (
+            (ia, lambda x, z: ib(x, z) or ic(x, z)),
+            (lambda x, z: ia(x, z) and ib(x, z), lambda x, z: ia(x, z) and ic(x, z)),
+            (ia, lambda x, z: ib(x, z) and ic(x, z)),
+            (lambda x, z: ia(x, z) or ib(x, z), lambda x, z: ia(x, z) or ic(x, z)),
+        )[i]
+        stripes(s, (x0, y0, w, h), one_, 1, ORANGE)
+        stripes(s, (x0, y0, w, h), two, -1, FIR)
+        for (x, y), name, (u, v) in zip(mid, 'ABC', ((-40, -14), (40, -14), (0, 44)), strict=True):
             s.ring(x, y, r, None, INK, 2, '')
-            s.text(x + u, y + v, name, bold=True, size=20)
-        s.text(cx, 314, ('A ∩ (B ∪ C)', 'A ∪ (B ∩ C)')[i], bold=True, size=19)
+            tag(s, x + u, y + v, name)
+        s.text(cx, y0 + h + 26, ('A ∩ (B ∪ C)', '(A ∩ B) ∪ (A ∩ C)', 'A ∪ (B ∩ C)', '(A ∪ B) ∩ (A ∪ C)')[i], bold=True, size=18)
+        if col:
+            s.text(350, cy + 10, '=', bold=True, size=30)
+    signs(s)
     s.save('05', lang, t['titles'][4])
 
     s = Sheet(700, 230)
@@ -166,6 +214,7 @@ def draw(lang, t, num):
     s.text(350, 42, q[5][0], ORANGE, bold=True)
     s.text(350, 63, q[5][1], ORANGE, size=15)
     s.line(262, 58, 438, 58, ORANGE, 2)
+    signs(s)
     s.save('07', lang, t['titles'][6])
 
 

@@ -11,17 +11,17 @@ On the table in the dining room stood twelve cups. Alice and Oliver wanted to fi
 
 "You are doing it the wrong way round," said both of them.
 
-One note, two people, and two quite different ways to work. Will the right cups be in the crate at the end?
+They had read the same note. Will the right cups be in the crate at the end?
 
 ## Two people, one pile
 
-There are four kinds of cup on the table. One is broken and blue. Two are broken and white. Four are whole and blue. Five are whole and white.
+There are four kinds of cup on the table. (A crack or a missing piece counts as broken here.) One is broken and blue. Two are broken and white. Four are whole and blue. Five are whole and white.
 
 ![Figure 1. The twelve cups. Four of them have a gold rim, which nobody has asked about yet.](figs/01-en.svg)
 
 Alice begins with the bracket. First she looks for everything that is "broken or blue", and she pushes it to the wall. These are $1+2+4=7$ cups. What the note wants is the rest: $12-7=5$.
 
-Oliver does not make a pile that he does not want. He takes one cup after the other in his hand and asks it two questions. Are you whole? Are you not blue? Only a cup that says yes both times goes into the crate. He also gets five cups.
+Oliver does not make a pile that he does not want. He takes one cup after the other in his hand and asks it two questions. *Are you whole? Are you not blue?* Only a cup that says yes both times goes into the crate. He also gets five cups.
 
 They compare, cup by cup. The five are the same five.
 
@@ -37,7 +37,7 @@ Look at the little sign in the middle. On the left there is an "or", on the righ
 
 Oliver was pleased, and he wrote a label for the crate, so that the errand boy could check it. "Not (broken or blue)" had a bracket in it, and Oliver does not like brackets on labels. He wrote: *not broken or not blue*. It sounded the same to him.
 
-The errand boy was a careful person. He read the label, looked at the crate, and saw that it was far too empty. He took a white cup with a crack. Is it not broken, or not blue? It is not blue. In it went. He took a whole blue cup. It is not broken. In it went. When he drove off, there were eleven cups in the crate, and one was left on the table. It was the only cup that is broken *and* blue.
+The errand boy was a careful person. He read the label, looked at the crate, and saw that it was far too empty. He took a broken white cup. Is it not broken, or not blue? It is not blue. In it went. He took a whole blue cup. It is not broken. In it went. When he drove off, there were eleven cups in the crate, and one was left on the table. It was the only cup that is broken *and* blue.
 
 ![Figure 3. What the label lets into the crate: eleven cups. Only the cup that is broken and also blue stays at home.](figs/03-en.svg)
 
@@ -49,7 +49,7 @@ The errand boy was a careful person. He read the label, looked at the crate, and
 | They wrapped it up, they sent it out,
 |     They filled it up with tea.
 |
-| It held the tea for one short word,
+| It held the tea a little while,
 |     And then it let it go.
 | The guest looked up, the guest looked down,
 |     His shoes were first to know.
@@ -70,9 +70,9 @@ So both laws have the same rule. The "not" goes into the bracket and sticks to e
 
 ## Twelve cups are not a proof
 
-The crate came back, and this time the right five cups went. Professor Abel had read the note, the label and the letter of complaint, and he had one question. The laws had fitted twelve cups. Next week there will be other cups in another house. How do we know that the laws will fit those?
+The café sent the crate back, with a letter of complaint, and this time the right five cups went. Professor Abel read the note, the label and the letter, and he had one question. The laws had fitted twelve cups. Next week there will be other cups in another house. How do we know that the laws will fit those?
 
-Alice wanted to try with more cups. Oliver said no, and he had the better idea. A new cup can bring a new pattern, a new owner and a new crack, but the two notes do not ask about that. They ask only whether it is broken and whether it is blue. And for two questions there are four pairs of answers, in this house and in any other.
+Alice wanted to try with more cups. Oliver said no, and he had the better idea. A new cup can have a new pattern or a new crack, but the note and the label do not ask about that. They ask only whether it is broken and whether it is blue. And for two questions there are four pairs of answers, in this house and in any other.
 
 | The cup is | in $A\cup B$? | in $(A\cup B)^c$? | in $A^c$? | in $B^c$? | in $A^c\cap B^c$? |
 |---|---|---|---|---|---|
@@ -83,7 +83,7 @@ Alice wanted to try with more cups. Oliver said no, and he had the better idea. 
 
 The third column and the last one are equal in all four rows. Every cup in the world belongs to one of these rows, and so the law holds for every cup. That *is* a proof. The twelve cups were only a test. And if some kind does not occur at all, nothing is lost, for then there is no cup in that row that could cause trouble.
 
-![Figure 4. The same thing with rings. On the left the complement of the union is coloured, on the right the complement of the intersection.](figs/04-en.svg)
+![Figure 4. Each law in two ways, and blue is the answer. On the left the stripes show the bracket, and blue is all the rest. On the right $A^c$ and $B^c$ have stripes of their own: for "and" blue needs both, for "or" one is enough.](figs/04-en.svg)
 
 One can write the same proof for a thing $x$ in $U$, without a table, as a chain of "exactly when":
 
@@ -95,7 +95,7 @@ x\in(A\cup B)^c&\iff\text{not }(x\in A\text{ or }x\in B)\\
 \end{aligned}
 $$
 
-The first and the last step only say what the signs mean. The step in the middle is a law about statements, and you know it from Chapter 1. So it is with all laws of sets: behind $\cup$ stands "or", behind $\cap$ stands "and", behind the complement stands "not", and each law of these three words gives a law of sets for nothing.
+The first and the last step only say what the signs mean. The step in the middle is a law about statements, and you know it from Chapter 1. So it is with all laws of sets: behind $\cup$ stands "or", behind $\cap$ stands "and", behind the complement stands "not", and each law of these three words gives a law of sets for nothing. For example, "$P$ and $Q$" says the same as "$Q$ and $P$", and so $A\cap B=B\cap A$.
 
 Lifts know this law too. A lift must not move if the door is open or the load is too heavy. When may it move? When the door is shut *and* the load is not too heavy. A builder who puts an "or" there gets a lift that moves with an open door, as long as few people are in it.
 
@@ -109,11 +109,13 @@ That looks like $2\cdot(3+4)=2\cdot3+2\cdot4$, and for this reason it is called 
 
 $$A\cup(B\cap C)=(A\cup B)\cap(A\cup C)$$
 
-Try that with numbers: $2+3\cdot4=14$, but $(2+3)\cdot(2+4)=30$.
+Test it with the cups. On the left are the three broken cups, and with them the one blue cup that has a gold rim: four cups. On the right there are two lists. Seven cups are broken or blue, and six are broken or have a gold rim. Which cups are in both lists? Every broken cup is. A whole cup must be blue for the first list and have a gold rim for the second. So these are the same four cups.
 
-![Figure 5. Both distributive laws. Each of the eight places is either coloured on both ways or white on both ways.](figs/05-en.svg)
+Now try the law with numbers: $2+3\cdot4=14$, but $(2+3)\cdot(2+4)=30$.
 
-Three questions give eight kinds, and three rings show all eight. So here a picture is a proof as well, if one looks at each of the eight places. With four sets this ends. There are $16$ kinds, and four circles never make more than $14$ places: the fourth circle meets each of the other three in at most two points, so these at most six points cut it into at most six arcs, and each arc cuts one place into two. That makes at most $8+6=14$. The chain of "exactly when" does not care how many rings there are.
+![Figure 5. Both distributive laws, each in two ways. The two parts of a formula have stripes of their own. For ∩ blue needs both stripes, for ∪ one is enough. The blue shape on the left is the same as on the right.](figs/05-en.svg)
+
+Three questions give eight kinds, and three rings show all eight. So here a picture is a proof as well, if one looks at each of the eight places: it is blue on both sides or on neither. With four sets there are $16$ kinds, and four *round* rings cannot show them all. The workshop will come back to that. A table with $16$ rows still works, and so does the chain of "exactly when".
 
 ## A law that is not one
 
@@ -123,7 +125,7 @@ On the tray lay two cups.
 
 ![Figure 6. Three broken cups, then the blue ones come, then the blue ones go. One cup went that had been there from the beginning.](figs/06-en.svg)
 
-The broken blue cup had been there from the beginning, and it left with the other blue ones. A tray does not remember who came first. So $(A\cup B)\setminus B=A$ is *not* a law, and one tray is enough to show it. An even smaller one is $A=B=\{1\}$: on the left nothing is left, and on the right there is the $1$. What does hold is $(A\cup B)\setminus B=A\setminus B$. The false law comes true in one case only, when no broken cup is blue, or in signs: when $A\cap B=\varnothing$.
+The broken blue cup had been there from the beginning, and it left with the other blue ones. So $(A\cup B)\setminus B=A$ is *not* a law, and one tray is enough to show it. An even smaller one is $A=B=\{1\}$: on the left nothing is left, and on the right there is the $1$. What does hold is $(A\cup B)\setminus B=A\setminus B$. The false law comes true in one case only, when no broken cup is blue, or in signs: when $A\cap B=\varnothing$.
 
 ## The road so far
 
@@ -138,12 +140,12 @@ The broken blue cup had been there from the beginning, and it left with the othe
 |     The other sat on "blue".
 |
 | The little word that stood between
-|     Was told to change its name:
-| As "or" it went to bed that night,
-|     As "and" to work it came.
+|     Was told to turn about:
+| It was an "or" when it went in,
+|     An "and" when it came out.
 |
 | And if an "and" was there at first,
-|     It leaves us as an "or".
+|     It comes out as an "or".
 | So read the word between the two
 |     Before you shut the door.
 :::
@@ -162,7 +164,9 @@ The woman with the broken china also took the label, because she liked the colou
 >
 > **Inclusion as an equation:** $A\subseteq B$ exactly when $A\cap B=A$.
 
-The first laws say that order and brackets do not matter as long as all signs are the same. When $\cup$ and $\cap$ stand in one line, the bracket is needed. The last law says it in cups: "every broken cup is blue" is true exactly when going through the broken cups and keeping the blue ones loses none.
+The first laws say that order and brackets do not matter as long as all signs are the same. $A\cup A=A$ means that nothing counts twice: the broken cups together with the broken cups are still three cups. When $\cup$ and $\cap$ stand in one line, the bracket is needed.
+
+The last law in cups: go through the broken cups and keep only the blue ones. That is $A\cap B$. If every broken cup is blue, you keep them all, and $A\cap B=A$. If one broken cup is white, you lose it, and $A\cap B$ is not $A$.
 
 ## Alice's notebook
 
@@ -172,7 +176,7 @@ The first laws say that order and brackets do not matter as long as all signs ar
 | $(A\cap B)^c=A^c\cup B^c$ | Eleven cups, one stays at home | What the short label really says |
 | Table of the kinds | Four rows for all cups in the world | A proof with a finite number of cases |
 | Chain of "exactly when" | The word turns over in the middle | A proof for sets of any size |
-| $(A\cup B)\setminus B=A\setminus B$ | The tray does not remember | Beware of rules from adding |
+| $(A\cup B)\setminus B=A\setminus B$ | Three cups on the tray, then two | Beware of rules from adding |
 
 ## Think about it
 

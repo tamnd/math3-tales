@@ -39,8 +39,7 @@ if __name__ == '__main__':
         for c in subsets(u):
             assert a & (b | c) == (a & b) | (a & c) and a | (b & c) == (a | b) & (a | c)
             assert c - (a | b) == (c - a) & (c - b)
-    # a fourth circle: at most 6 cuts, 6 arcs, 6 new places
-    assert 8 + 2 * 3 == 14 < 2 ** 4 == 16
+    assert 2 ** 3 == 8 and 2 ** 4 == 16
     # question 3
     a = {1}
     assert a - (a - a) == {1} and (a - a) - a == set()
