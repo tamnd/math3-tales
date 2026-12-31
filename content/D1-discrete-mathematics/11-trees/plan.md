@@ -42,7 +42,7 @@ A tale tells again what it needs from this table.
 | 11.4 | The reason: across each border the cheapest line may be in a cheapest net | It worked in this case, so it works | A swap across the border of a group |
 | 11.4 | Prim: one group grows. The same net in another order | Another method gives another price | Alice starts on Arn |
 | 11.4 | Equal prices can give several cheapest nets. Different prices give one | There is always one winner | Two cables for the same price |
-| 11.4 | The cheapest net does not give the shortest ways | Cheap net, short way | A letter from Arn to Dun |
+| 11.4 | The cheapest net does not give the shortest ways | Cheap net, short way | A walk from Cal to Bor |
 | 11.4 | Labels tell quickly if a cable closes a ring, and a label changes few times | One must search for the ring each time | Flags on the islands |
 | 11.5 | A root gives each dot a parent, a depth and children | A tree has its own top | One net held up at two islands |
 | 11.5 | The list of parents is enough to store the tree | One needs a drawing | The list on the wall of the light works |
@@ -83,7 +83,7 @@ A tale tells again what it needs from this table.
 | part, "mảng" | A connected component |
 | ring, "vòng" | A cycle |
 | leaf, "lá" | A dot of degree 1. The Vietnamese tale of the codes has telegrams ("bức điện") and no letters ("lá thư"), so that "lá" has one meaning |
-| cable, "sợi cáp" | A line of the net. A bridge of the town is "cây cầu", and "cây" alone is always a tree |
+| cable, "sợi cáp" | A line of the net. A bridge between islands is "chiếc cầu", and "cây" alone is always a tree |
 
 The title of 11.6 differs from the plan of the volume: "A Telegram for Each Tree" and "Mỗi cây một bức điện". A letter can be sent by post or stand in a word, and "lá thư" has the word for leaf in it.
 
