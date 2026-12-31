@@ -119,9 +119,9 @@ Thế là một người có thể suốt đời giữ đúng quy tắc ngắn m
 
 ![Hình 6. Trước hết là câu hỏi, rồi đến con số, rồi đến luật cho cả hai.](figs/06-vi.svg)
 
-Chín giờ, tiếng cồng vang lên, đầu bếp mở nắp vung, và đó là cá hun khói. Oliver đã cho món này $\tfrac18$. Cậu ăn hai con.
+Tám giờ, đầu bếp mở nắp vung, và đó là cá hun khói. Oliver đã cho món này $\tfrac18$. Cậu ăn hai con.
 
-Ăn sáng xong, khách khứa đi dạo. Phía sau khách sạn, lối đi trong vườn tách thành năm ngả, ngả nào cũng có một cánh cổng, và cổng nào cũng treo một tấm biển. Cả năm tấm viết cùng một câu: "Con cọp có lẽ không ở đây." Ông Bodmur cam đoan rằng sáng nào người ta cũng đem ba điều luật ra kiểm tra các tấm biển, và cả năm tấm đều đúng.
+Ăn sáng xong, khách khứa đi dạo. Phía sau khách sạn, con đường tách thành năm ngả: một ngả ra khu vườn, một ngả đến quán trà, một ngả lên gác diều, một ngả vào vườn quả, một ngả xuống bến phà. Cuối mỗi ngả có một cánh cổng, cổng nào cũng treo biển, và cả năm tấm biển viết cùng một câu: "Con cọp có lẽ không ở đây." Ông Bodmur cam đoan rằng sáng nào người ta cũng đem ba điều luật ra kiểm tra các tấm biển, và cả năm tấm đều đúng.
 
 Alice nhìn hết cổng này đến cổng khác. Con cọp luôn ở sau một trong năm cánh cổng ấy, cả thị trấn ai cũng biết. Làm sao cả năm tấm biển cùng đúng được?
 

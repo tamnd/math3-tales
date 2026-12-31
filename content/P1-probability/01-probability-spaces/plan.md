@@ -2,7 +2,7 @@
 
 This page is for writers. It has one line for each idea that a reader can explain after a tale. The place is the town in the fog: the customs house, the hotel of Bodmur and the five gates. The people are Alice, Oliver, Professor Abel and Bodmur, keeper of the hotel. The customs officer and the porter have no name.
 
-Facts that all tales share: Bodmur has endlessly many rooms and keys, and he is sad and friendly. The porter of the hotel carries a suitcase as soon as his coin shows a head. The three rules hang on the wall of the hotel hall. The tiger leaves one paw print each morning, in one of five places. The gong sounds at nine. The kettle of the hotel sings between eight and nine. A lost bet costs washing-up.
+Facts that all tales share: Bodmur has endlessly many rooms and keys, and he is sad and friendly. The porter of the hotel carries a suitcase as soon as his coin shows a head. The three rules hang on the wall of the hotel hall. The tiger leaves one paw print each morning, in one of five places. The gong sounds at nine in the evening, and all doors close. The kettle of the hotel sings between eight and nine in the evening, before the gong. A lost bet costs washing-up.
 
 | Section | Idea | Wrong belief | Scene |
 | --- | --- | --- | --- |

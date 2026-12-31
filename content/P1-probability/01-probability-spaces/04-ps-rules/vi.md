@@ -1,245 +1,165 @@
 ---
 title: Năm tấm biển
+form: 2
+quote: "Thuê tôi viết gì tôi viết nấy. Muốn viết sự thật thì trả thêm."
+by: "Bà thợ kẻ biển của thị trấn sương mù"
 ---
 
-::: sofar
-**Chuyện đã qua.** Trạm hải quan có ba điều luật: không trọng lượng nào nhỏ hơn không, tất cả gộp lại bằng một, và những nhúm không có dòng chung thì được cộng với nhau. Oliver có một tờ khai giữ đúng cả ba điều, và tờ khai ấy sai. Ở bến phà cậu ghi số không, mà ba tuần trước trên cầu phà đã có một dấu chân cọp. Hôm nay là thứ Năm, ngày phiên chợ. Cho đến sáu giờ, họ được vào thành phố mà không cần đóng dấu để xem mấy cái cổng.
+Hội đồng thị trấn vừa quyết định tiết kiệm sơn. Có năm cánh cổng, cổng nào cũng treo một tấm biển nói rằng con cọp có lẽ không ở đây. Năm tấm biển viết cùng một câu thì tốn gấp năm lần một tấm. Thế là hội đồng đặt làm một tấm thật to treo giữa quảng trường, với dòng chữ: "Con cọp có lẽ không ở nơi nào trong năm nơi."
+
+Bà thợ kẻ biển mang mấy hộp sơn và một tấm ván trống đến khách sạn. Bà nhỏ người, ăn công theo từng chữ, nên bà chẳng có gì phải chê những câu dài. Nhưng cả năm tấm biển cũ đều do tay bà viết, và tấm thứ sáu này có điều gì đó làm cây cọ của bà khựng lại.
+
+"Năm lần nói thật," cậu Oliver bảo, "gộp lại chẳng lẽ không thật được một lần."
+
+Cô bé Alice xin mượn tấm ván. Cô chỉ muốn vẽ lên mặt sau.
+
+## Một tấm biển hứa điều gì
+
+Cô vẽ một dải dài đúng $1$ và cắt thành năm mảnh, mỗi mảnh cho một nơi mà đêm nay con cọp có thể đến. Các mảnh thật ra dài bao nhiêu? Chưa ai hỏi con cọp cả. Thị trấn chỉ biết có thế này: các mảnh lấp đầy dải, và không mảnh nào dài tới một nửa.
+
+![Hình 1. Dải của con cọp. Độ dài các mảnh là do ta bịa ra, và chỉ có hai điều đáng kể: chúng lấp đầy dải, và mảnh nào cũng ngắn hơn một nửa.](figs/01-vi.svg)
+
+Tấm biển ở khu vườn nói về biến cố đối, tức là phần dải còn lại khi bỏ mảnh đầu tiên. Con cọp ở trong vườn hoặc không ở trong vườn, và không bao giờ cả hai. Vậy hai xác suất ấy có tổng bằng $1$, và tấm biển giữ phần còn lại:
+
+$$\mathbb P(\text{không ở vườn})=1-\mathbb P(\text{ở vườn})>\tfrac12 .$$
+
+Với tấm biển nào cũng vậy. Không ai nói gian, và chữ *có lẽ* đặt đúng chỗ ở cả năm cánh cổng. Các điều luật trên tường không hề nhắc đến biến cố đối, thế mà ta vẫn suy ra được, chỉ cần cộng hai mảnh xung khắc.
+
+Còn suy ra được nữa. Giả sử con cọp ở trong vườn. Khi ấy con cọp cũng *ở trong vườn hoặc ở quán trà*. Biến cố sau gồm biến cố trước và thêm một mảnh, mà theo điều luật thứ nhất thì không mảnh nào nhẹ hơn $0$. Vậy biến cố lớn hơn có xác suất ít nhất bằng biến cố nhỏ hơn. Ai cũng đoán được như thế. Cái thú là từ nay không cần đoán nữa.
+
+## Gộp các tấm biển lại
+
+"Giờ thử hai tấm xem," bà thợ kẻ biển nói. "Vườn *và* quán trà. Có lẽ con cọp không ở cả hai chỗ chăng?"
+
+Phải bỏ cả hai mảnh đi rồi nhìn phần còn lại. Với những độ dài vừa bịa thì tính được ngay.
+
+| Các tấm biển phải cùng đúng | Bỏ đi | Còn lại | *Có lẽ*? |
+|---|---:|---:|---|
+| vườn | 0,30 | 0,70 | được |
+| vườn, quán trà | 0,55 | 0,45 | không |
+| vườn, quán trà, gác diều | 0,75 | 0,25 | không |
+| bốn tấm đầu | 0,90 | 0,10 | không |
+| cả năm tấm | 1,00 | 0,00 | không bao giờ |
+
+Hỏi riêng thì tấm nào cũng giữ lời. Hỏi chung thì mỗi tấm lấy đi mảnh của mình, đến tấm thứ năm là hết sạch. Thật ra sáng nào cũng vậy, trong năm câu *con cọp không ở đây* có bốn câu đúng và một câu sai.
+
+Nếu các độ dài khác đi thì những con số ở giữa bảng cũng khác. Dòng cuối thì không. Cả năm tấm cùng đúng có xác suất $0$, vì con cọp phải ở một nơi nào đó. Còn bốn tấm? Bốn tấm chỉ cùng đúng khi con cọp ở nơi thứ năm, mà điều này có xác suất dưới một nửa. Vậy con cọp thích chỗ nào thì thích, một tấm biển nói về bốn nơi cũng không được phép viết chữ *có lẽ*.
+
+![Hình 2. Mỗi tấm biển thêm vào lại lấy đi mảnh của mình. Phần còn lại ngắn hơn một nửa thì không được nói *có lẽ* nữa.](figs/02-vi.svg)
+
+Bà thợ kẻ biển đậy nắp hộp sơn dành cho chữ *không nơi nào*.
+
+## Mặt sáu chắc chắn phải ra
+
+Nhưng cá cược thì bà vẫn cá. Ở thị trấn này ai mà chẳng cá. Trên bàn ông Bodmur có sáu con xúc xắc trong một cái cốc, và bà hỏi Oliver có dám không: bà gieo cả sáu con, nếu có ít nhất một mặt 6 thì cậu rửa cọ cho bà.
+
+Oliver giấu tay dưới gầm bàn để tính. Một con ra mặt 6 với xác suất $\tfrac16$. Sáu con, sáu lần $\tfrac16$, vậy là $1$. Thế nào cũng có mặt 6! Cậu sắp từ chối. Rồi cậu chợt nghĩ, bảy con thì sao?
+
+| Số xúc xắc | Oliver cộng được | Xác suất đúng của ít nhất một mặt 6 |
+|---:|---:|---:|
+| 1 | 0,167 | 0,167 |
+| 2 | 0,333 | 0,306 |
+| 4 | 0,667 | 0,518 |
+| 6 | 1,000 | 0,665 |
+| 7 | 1,167 | 0,721 |
+
+Bảy con thì hơn cả chắc chắn, mà bức tường ở sảnh không cho phép điều đó. Thật ra với hai con đã sai rồi. *Con thứ nhất ra mặt 6* và *con thứ hai ra mặt 6* không xung khắc. Khi cả hai cùng ra 6, ô $(6,6)$ bị đếm hai lần, và chuyện này ta đã một lần trả giá ở trạm hải quan. Phải bớt đi một lần: $\tfrac16+\tfrac16-\tfrac1{36}=\tfrac{11}{36}\approx0{,}306$.
+
+![Hình 3. Hai con xúc xắc. Hàng và cột có một ô chung, nên gộp lại có 11 ô chứ không phải 12.](figs/03-vi.svg)
+
+Với sáu con thì có rất nhiều phần chung như vậy, chung của hai con, của ba con, cho đến trường hợp cả sáu con cùng ra 6. Cứ cộng vào bớt ra thì đến tối cũng chưa xong. Alice đi cửa sau. Biến cố đối của *ít nhất một mặt 6* là *không có mặt 6 nào*, và đó là một biến cố dễ tính. Mỗi con trượt với xác suất $\tfrac56$. Nếu không con nào nghe ngóng con nào thì cả sáu cùng trượt với xác suất $\left(\tfrac56\right)^6\approx0{,}335$. Vậy có ít nhất một mặt 6 với xác suất
+
+$$1-\left(\tfrac56\right)^6\approx0{,}665 .$$
+
+Còn lâu mới chắc chắn, nhưng vẫn lợi cho bà thợ. Oliver lễ phép xin thôi.
+
+## Năm mươi ngọn đèn
+
+Vậy phép cộng của Oliver có vô dụng không? Ông Bodmur chắp tay sau lưng nghe nãy giờ. Ông cũng có một mối lo. Dọc con đường ra năm cánh cổng có năm mươi ngọn đèn, và trung bình một nghìn đêm thì mỗi ngọn tắt một đêm: xác suất $0{,}001$. Xác suất để đêm nay có ít nhất một ngọn tắt là bao nhiêu? Ông muốn làm như Alice, nhân năm mươi xác suất đèn sáng với nhau. Nhưng ông không biết các ngọn đèn của mình có nghe ngóng nhau không. Có mấy ngọn mắc chung một đường dây.
+
+Chính lúc này phép cộng của Oliver lại quý. Năm mươi lần $0{,}001$ là $0{,}05$, và xác suất ấy **không thể lớn hơn $0{,}05$**, dù dây mắc kiểu gì.
+
+Vì sao? Hãy đi dọc con đường và dừng lại ở ngọn đèn tắt đầu tiên. *Ngọn tắt đầu tiên là ngọn số $1$*, *là ngọn số $2$*, vân vân: các biến cố này xung khắc từng đôi, vì mỗi đêm chỉ có một ngọn tắt đầu tiên. Gộp chúng lại thì được *có ít nhất một ngọn tắt*. Vậy ở đây được phép cộng. Mà mỗi mảnh không dễ xảy ra hơn *ngọn số $k$ tắt*, vì còn đòi thêm mấy ngọn phía trước phải sáng. Do đó xác suất đúng không vượt quá tổng của cả năm mươi xác suất.
+
+![Hình 4. Năm đêm và sáu ngọn đèn, ngọn tắt được tô kín. Mỗi đêm chỉ tính ngọn tắt đầu tiên, nên không đêm nào bị tính hai lần.](figs/04-vi.svg)
+
+| Đèn mắc thế nào | Xác suất có ít nhất một ngọn tắt |
+|---|---:|
+| Chung một dây, tắt thì tắt cả loạt | 0,001 |
+| Ngọn nào biết ngọn nấy, không phụ thuộc nhau | khoảng 0,0488 |
+| Không đêm nào có hai ngọn cùng tắt | 0,05 |
+
+Ba kiểu mắc dây cho ba con số khác nhau, và cả ba đều không vượt quá cùng một mức. Tổng các xác suất là mức cao nhất mà phép *hoặc* có thể đạt tới. Phép *hoặc* đạt đúng mức ấy khi các biến cố xung khắc từng đôi. Còn nếu tổng bằng $1$ hoặc hơn, như với sáu con xúc xắc của Oliver, thì ta chẳng biết thêm được gì.
+
+Xoay ngược lại thì ta có một quy tắc cho các tấm biển. Có hai tấm biển, tấm này đúng với xác suất $0{,}9$, tấm kia với xác suất $0{,}8$. Ít nhất một tấm sai với xác suất không quá $0{,}1+0{,}2=0{,}3$, vậy cả hai cùng đúng với xác suất ít nhất $0{,}7$. Hai lời hứa tốt gộp lại vẫn thành một lời hứa, nhưng yếu hơn. Gom cho thật nhiều vào thì có khi chẳng còn lại gì để mà tin.
+
+![Hình 5. Tổng của Oliver xuyên thẳng qua trần nhà. Xác suất đúng thì uốn cong bên dưới.](figs/05-vi.svg)
+
+::: {.verse}
+**Hội đồng tiết kiệm sơn**
+
+| Hội đồng tiếc mấy hộp sơn,
+| Gộp năm tấm biển cho đơn giản nhà.
+| Bà thợ kẻ biển kêu: "Khà!
+| Từng câu thì đúng, gộp ra sai liền."
+| Bà ngồi kẻ một dòng trên:
+| "Cọp trong năm chốn, nhớ then cổng vào."
 :::
 
-Tấm biển đầu tiên đóng trên cổng khu vườn. Gỗ đã cũ, nhưng năm nào cũng có người sơn lại.
+## Con đường đã đi
 
-> *Con cọp có lẽ không ở đây.*
+![Hình 6. Ba điều luật trên tường và những gì hôm nay rơi ra từ đó.](figs/06-vi.svg)
 
-"Tốt," Oliver nói và gạch khu vườn đi.
+Hội đồng cũng có tấm biển lớn của mình. Tấm biển treo giữa quảng trường, viết rằng: *Con cọp đang ở một trong năm nơi.* Câu ấy có xác suất $1$ và rẻ hơn năm tấm biển cộng lại. Đọc xong chẳng ai thấy yên tâm hơn.
 
-Trước cửa quán trà đã có người xếp hàng, dù mới mười giờ và sương vừa tan. Một cô bé bưng khay đang lấy khăn lau tấm biển. *Con cọp có lẽ không ở đây.*
-
-"Có đúng thế không?" Oliver hỏi.
-
-"Đúng chứ ạ," cô bé nói, hơi phật ý. "Quán em kỹ chuyện tấm biển này lắm."
-
-Oliver gạch quán trà đi.
-
-Gác diều là một cái nhà kho cao, treo lủng lẳng đủ thứ xanh đỏ. Biển ở đây buộc bằng dây, cứ xoay theo gió, và mặt sau cũng viết y như mặt trước. Trong vườn quả có một ông cụ đứng trên thang, thề rằng cả đời chưa thấy tấm biển nào thật thà hơn. Oliver gạch gác diều, gạch vườn quả, rồi rảo chân nhanh hơn. Chỉ còn một nơi. Chính cậu đã ghi số không cạnh nơi ấy, thế mà bây giờ nó lại phải là bến phà.
-
-Bến phà có một cái lán nhỏ mái tôn, một cầu phà và một cái chuông. Trên cánh cổng phía trước có treo biển. Muối đã ăn mất nhiều sơn, phải lại gần mới đọc được.
-
-*Con cọp có lẽ không ở đây.*
-
-![Hình 1. Năm cánh cổng. Cổng nào cũng treo cùng một câu.](figs/4-gates.svg)
-
-## Một lời khiếu nại
-
-"Có một tấm nói dối," Oliver bảo.
-
-Họ ngồi trên thành đài phun nước giữa chợ. Cậu đã đi hết một vòng thành phố, và trên tờ giấy của cậu cả năm nơi đều bị gạch.
-
-"Không ở khu vườn," cậu đếm. "Không ở quán trà. Không ở gác diều, không ở vườn quả, không ở bến phà. Không ở nơi nào trong năm nơi thì là chẳng ở đâu cả. Mà nó *có* ở đâu đó chứ. Sáng nào người ta chẳng tìm thấy một dấu chân! Vậy phải có một tấm biển sai, và anh sẽ đi khiếu nại."
-
-"Khiếu nại với ai?" Alice hỏi.
-
-"Với hội đồng. Anh cược một chậu bát là có ít nhất một tấm sai."
-
-"Tấm nào?"
-
-"Tấm nào thì anh không biết. Nhưng là một trong năm tấm!"
-
-Cạnh đài phun nước có một bà bán tách. Bà đã nghe được một lúc, vì từ tám giờ đến giờ bà mới bán được hai cái. "Cậu đây cược về tách à?" bà hỏi.
-
-"Về biển ạ," Oliver nói.
-
-"Thì cũng thế," bà nói. Bà úp năm cái tách thành một hàng trên quầy. "Các cháu quay đi cho bà nhờ."
-
-Họ quay đi. Họ nghe tiếng tách trượt trên gỗ. Khi được quay lại thì trước mặt là năm cái tách giống hệt nhau, và dưới một cái có hạt dẻ. Euclid thì không quay đi. Nó ngồi cạnh cái tách thứ tư và liếm chân.
-
-"Cái thứ nhất," bà bán tách nói. "Hạt dẻ có ở đó không?"
-
-"Làm sao cháu biết được ạ?"
-
-"Nếu cháu phải sơn cho nó một tấm biển."
-
-Oliver nghĩ. Còn bốn cái tách khác. "Có lẽ không ạ," cậu nói.
-
-"Cái thứ hai?"
-
-"Cũng có lẽ không ạ." Cậu nhìn cái thứ ba, rồi thứ tư, rồi thứ năm. Cậu nói chậm dần. "Cái nào cũng thế. Cháu sẽ phải sơn 'có lẽ không' lên *từng* cái một."
-
-"Thế trong mấy tấm biển của anh, tấm nào sai?" Alice hỏi.
-
-Cậu há miệng. Hạt dẻ có ở đó, ai đẩy quầy một cái là nghe nó lăn. Nó nằm dưới một trong năm cái tách. Vậy mà chẳng có cái nào để cậu nói thật lòng một câu khác.
-
-![Hình 2. Năm cái tách và một hạt dẻ. Bạn sẽ sơn biển gì cho cái tách thứ ba?](figs/4-cups.svg)
-
-## Lời thì không cộng được
-
-"Nếu biển viết 'con cọp *không* ở đây'," Alice nói chậm rãi, "thì anh đúng. Khi ấy đêm nào cũng có đúng một tấm sai, mà mỗi đêm có khi một tấm khác. Nhưng biển viết là 'có lẽ'."
-
-"Chữ ấy người ta thêm vào cho lịch sự thôi mà."
-
-"Không đâu. Nó là một trọng lượng." Cô lấy bút chì của cậu vẽ một dải dài, giống dải trên tờ báo của cậu hôm trước. "Cả dải là một. Con cọp ở khu vườn, đó là một khúc. Nó không ở khu vườn, đó là tất cả phần còn lại. Hai phần gộp lại là một, vì ngoài hai chuyện ấy nó chẳng còn cách nào khác. Vậy hễ biết 'ở đây' là em biết 'không ở đây'. Lấy một trừ đi là xong."
-
-"Rồi sao?"
-
-"Rồi 'có lẽ không ở đây' chỉ nói là khúc này ngắn hơn phần còn lại. Tức là ngắn hơn một nửa. Tấm biển chỉ đòi có thế. Năm khúc có thể đều ngắn hơn một nửa mà gộp lại vẫn bằng một được không?"
-
-Cô gấp dải giấy thành năm phần bằng nhau. Mỗi phần là một phần năm. Trên cổng nào cô cũng viết được *ở đây: một phần năm, không ở đây: bốn phần năm*, mà bốn phần năm thì là một chữ "có lẽ không" đàng hoàng, thật thà.
-
-"Anh đã đem cộng những chữ *không ở đây*," cô nói. "Bốn phần năm, năm lần, ra một thứ chẳng là gì cả. Đó là bốn con cọp vắng mặt. Phải cộng những chữ *ở đây* kia. Một phần năm với một phần năm với một phần năm với một phần năm với một phần năm."
-
-"Là một," Oliver nói.
-
-"Là chắc chắn," Alice nói. "Làm bằng năm lần 'em nghĩ là không'."
-
-![Hình 3. Mỗi cổng một dải, màu tím là "ở đây", màu xám là "không ở đây". Năm khúc tím ghép lại vừa đúng bằng một.](figs/4-strips.svg)
-
-Oliver co chân lên thành đài phun nước. "Thì ra mấy tấm biển chẳng cãi nhau tí nào," cậu nói. Cậu im một lúc, và nhìn là biết cậu đang tìm lối thoát. "Nhưng đâu phải bao nhiêu cổng cũng làm thế được. Nếu chỉ có hai cổng thôi thì sao?"
-
-Giờ đến lượt bạn. Một thành phố có vài nơi, và đêm nào con cọp cũng ở đúng một trong các nơi ấy. Cổng nào cũng treo biển "có lẽ không ở đây", và tấm nào cũng đúng. Phải có ít nhất bao nhiêu nơi?
-
-Alice giơ hai ngón tay. "Khu vườn và quán trà. Khu vườn dưới một nửa. Vậy phần còn lại hơn một nửa, mà phần còn lại *chính là* quán trà. Biển của quán trà sai. Ba nơi thì được, mỗi nơi một phần ba." Cô nghĩ thêm. "Lật ngược lại cũng thế. 'Con cọp có lẽ ở đây' thì cả thành phố chỉ treo được một tấm. Treo hai tấm thì hai nơi ấy gộp lại đã hơn một rồi."
-
-"Bà từng bán tách cho một ông treo biển ấy ở nhà," bà bán tách nói. "Ở cả hai cửa."
-
-Bà nhấc cái tách thứ tư lên, và hạt dẻ nằm đó. Euclid cũng vừa liếm chân xong. Rồi bà đẩy sang cho Oliver một cái xô và một cái bàn chải, vì đã cược là phải giữ lời. Bà có một trăm hai mươi cái tách, và buổi sáng hôm ấy nhiều bụi.
-
-## Có mái, hoặc có nước
-
-"Nếu anh ngồi rình," Oliver nói, tay ngập trong xô đến khuỷu, "thì anh muốn có mái che. Ở đây hay mưa. Có mái là quán trà, gác diều và bến phà. Ba phần năm."
-
-"Còn nếu muốn nó đến uống nước?" Alice hỏi. "Nó già rồi. Khu vườn có cái ao, rồi còn bến phà."
-
-"Hai phần năm. Ba phần năm với hai phần năm," và cậu đặt cái tách xuống mạnh đến nỗi bà bán tách ngoảnh lại, "là một! Vậy chắc chắn nó ở một nơi có mái hoặc có nước!"
-
-"Thế vườn quả?" Alice hỏi. "Có mái không?"
-
-"Không."
-
-"Có ao không?"
-
-Oliver cầm cái tách lên lại, dù nó đã sạch. "Bến phà," một lát sau cậu nói. "Nó vừa có mái *vừa* có nước. Anh tính nó hai lần. Lại là cái ô ở góc, có va li của giáo sư. Ba phần năm với hai phần năm, bớt đi nơi có mặt ở cả hai." Cậu đếm trên mấy ngón tay ướt. "Bốn phần năm. Còn một phần năm cuối cùng thì ở trên cây."
-
-"Không có gì chung thì mới được cộng," Alice nói. "Trên tường có viết mà."
-
-"Anh biết trên tường viết gì. Chỉ là lần nào anh cũng nhớ ra sau."
-
-![Hình 4. Ba nơi có mái, hai nơi có nước. Bến phà có cả hai, vườn quả chẳng có gì.](figs/4-roof.svg)
+Tối hôm ấy, cốc xúc xắc vẫn còn trước mặt Oliver. Bốn con thì có mặt 6 với xác suất $0{,}518$, sáu con thì $0{,}665$, bảy con thì $0{,}721$. Thêm con nào cũng tăng, mà không bao giờ tới $1$. Nhưng nếu có người cứ gieo mãi không nghỉ thì thế nào rồi cũng ra mặt 6, ai chẳng nói vậy. Điều đó có chắc chắn không? Và nếu không lần gieo nào đưa ta tới $1$, thì phần cuối cùng ở đâu ra?
 
 ## Bí mật toán học
 
-Trên tường chỉ có ba điều luật. Mọi thứ khác hai anh em cần hôm nay đều suy ra từ điều thứ ba, vì lúc nào ta cũng có thể cắt một nhúm thành những mảnh không có gì chung.
+> Cho các biến cố $A,B,A_1,A_2,\dots$ Từ ba điều luật suy ra:
+>
+> **Biến cố đối.** $\mathbb P(A^{\mathsf c})=1-\mathbb P(A)$.
+>
+> **Biến cố lớn hơn.** Nếu $A\subseteq B$ thì $\mathbb P(A)\le\mathbb P(B)$ và $\mathbb P(B\setminus A)=\mathbb P(B)-\mathbb P(A)$. Vậy không xác suất nào vượt quá $1$.
+>
+> **Phép hoặc.** $\mathbb P(A\cup B)=\mathbb P(A)+\mathbb P(B)-\mathbb P(A\cap B)$.
+>
+> Với ba biến cố thì cộng ba xác suất, trừ ba phần chung của từng đôi, rồi cộng lại phần chung của cả ba.
+>
+> **Bất đẳng thức cộng.** $\mathbb P(A_1\cup A_2\cup\cdots)\le\mathbb P(A_1)+\mathbb P(A_2)+\cdots$, cho hữu hạn biến cố và cho cả danh sách vô hạn.
+>
+> **Phép và.** $\mathbb P(A\cap B)\ge\mathbb P(A)+\mathbb P(B)-1$.
+>
+> *Vì sao có bất đẳng thức cộng:* gọi $B_k$ là biến cố *$A_k$ xảy ra và không biến cố nào trong $A_1,\dots,A_{k-1}$ xảy ra*. Các $B_k$ xung khắc từng đôi, có cùng hợp với các $A_k$, và $\mathbb P(B_k)\le\mathbb P(A_k)$.
 
-**Điều ngược lại.** $A$ và $A^c$ không có gì chung, gộp lại thì thành $\Omega$. Vậy $P(A) + P(A^c) = 1$, tức là
+Cách đọc các ký hiệu: $A\subseteq B$ nghĩa là *hễ $A$ xảy ra thì $B$ cũng xảy ra*. $B\setminus A$ là phần có trong $B$ mà không có trong $A$. Công thức cho phép *hoặc* với phần chung bị trừ đi gọi là nguyên lý bù trừ. Bất đẳng thức cộng không hỏi các biến cố có phụ thuộc nhau hay không. Con số $1-\left(\tfrac56\right)^6$ thì có: ta đã giả định rằng không con xúc xắc nào nghe ngóng con khác.
 
-$$P(A^c) = 1 - P(A).$$
+## Sổ tay của Alice
 
-**Phần nằm trong.** Nếu $A$ nằm trong $B$ thì $B$ gồm $A$ và một phần dư, mà không phần dư nào nặng dưới không. Vậy $P(A) \leq P(B)$.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Biến cố đối | Dải giấy bị bỏ một mảnh | Đi cửa sau tới *ít nhất một* |
+| Biến cố lớn hơn | Vườn, và vườn hoặc quán trà | So hai xác suất mà không cần biết số |
+| Nguyên lý bù trừ | Ô (6,6) bị đếm hai lần | Cộng những biến cố có phần chung |
+| Bất đẳng thức cộng | Ngọn đèn tắt đầu tiên trên đường | Có mức trần mà không cần xem dây mắc |
+| Phép và của nhiều lời hứa | Các tấm biển lần lượt gộp lại | Thấy chữ *có lẽ* hao dần |
 
-**Cái này hoặc cái kia.** Nhúm $A \cup B$ gồm $A$ và phần của $B$ không thuộc $A$. Phần ấy nặng $P(B) - P(A \cap B)$. Vậy
+## Thử nghĩ xem
 
-$$P(A \cup B) = P(A) + P(B) - P(A \cap B).$$
+1. Trong các số từ $1$ đến $30$, có bao nhiêu số chia hết cho $2$, cho $3$ hoặc cho $5$? Hãy cộng, trừ, rồi đếm phần chung của cả ba.
+2. Một danh sách có một trăm câu, câu nào cũng đúng với xác suất $0{,}99$. Bất đẳng thức cộng nói gì về xác suất để cả trăm câu cùng đúng?
+3. Trong một trăm vị khách có bảy mươi người uống trà và sáu mươi người uống cà phê. Ít nhất bao nhiêu người uống cả hai? Nhiều nhất là bao nhiêu?
 
-Với mái che và nước, ta được $\frac35 + \frac25 - \frac15 = \frac45$.
-
-**Không bao giờ thiếu.** Ai quên bớt phần bị tính hai lần thì được một số quá to, chứ không bao giờ quá nhỏ. Mười biến cố cũng thế, vô hạn biến cố cũng thế:
-
-$$P(A_1 \cup A_2 \cup A_3 \cup \cdots) \leq P(A_1) + P(A_2) + P(A_3) + \cdots$$
-
-Đây gọi là **bất đẳng thức Boole**, hay chặn hợp. Trông nó như phép cộng của người lười, thế mà nó là một trong những dòng được dùng nhiều nhất của cả môn này, vì ta không cần biết các biến cố dính dáng với nhau ra sao.
-
-Giờ đến những tấm biển. Gọi $A_1, \ldots, A_5$ là "con cọp ở đây" của năm cổng. Mỗi tấm biển nói $P(A_i) < \frac12$. Còn câu Oliver nghe ra là "không ở nơi nào trong năm nơi", và theo luật về điều ngược lại thì
-
-$$P(\text{không nơi nào}) = 1 - P(A_1 \cup \cdots \cup A_5) = 1 - \left(\tfrac15 + \tfrac15 + \tfrac15 + \tfrac15 + \tfrac15\right) = 0.$$
-
-Năm câu, câu nào cũng đúng với $\frac45$. Nối chúng bằng chữ "và" thì chẳng còn lại gì. Mỗi chữ "và" có thể lấy đi một ít, và nhìn vào lời nói thì không ai thấy điều đó.
-
-::: verse
-| "Hầu như", "hiếm lắm", "chắc không",
-| đem ba tiếng ấy cộng chung được nào?
-| Lời thì ấm áp ngọt ngào,
-| cộng vào chẳng biết ra bao nhiêu phần.
-|
-| Đưa tôi năm mảnh, tôi cân,
-| xếp dài một dải sát chân tường này.
-| Năm lần "có lẽ" mỏng thay,
-| đem cân lên đủ, thành ngay chắc rồi.
-
-*Bài này viết bằng phấn sau quầy bán tách. Bà bán tách bảo lúc bà nhận chỗ thì nó đã ở đó.*
+::: {.answers}
+**Lời giải.** 1. Có $15$, $10$ và $6$ số. Các phần chung của từng đôi có $5$, $3$ và $2$ số, và số $30$ có mặt ở cả ba. Vậy $15+10+6-5-3-2+1=22$. 2. Mỗi câu sai với xác suất $0{,}01$, một trăm số như thế có tổng $1$. Vậy bất đẳng thức chỉ nói rằng xác suất có ít nhất một câu sai không quá $1$, mà điều đó ta biết sẵn rồi. Nếu các câu không phụ thuộc nhau thì tất cả cùng đúng với xác suất $0{,}99^{100}\approx0{,}366$. 3. Ít nhất $70+60-100=30$ người, vì chỉ có một trăm vị khách. Nhiều nhất $60$ người, khi ai uống cà phê cũng uống cả trà.
 :::
 
-## Thử tại nhà: mấy cái tách và một hạt lạc
+## Ghi chú lịch sử
 
-Úp ba cái tách lên bàn. Một người giấu hạt lạc dưới một cái, người kia quay đi. Trước mỗi cái tách, bạn nói to: hạt lạc có lẽ ở đây, hay có lẽ không. Rồi làm lại với hai cái tách. Với hai cái thì bạn sẽ bí, vì "có lẽ không" không hợp với cả hai. Khi ấy bạn nói được câu gì?
+**Ông Pepys hỏi ông Newton.** Tháng 11 năm 1693, Samuel Pepys hỏi Isaac Newton xem trong ba việc sau việc nào dễ nhất: được ít nhất một mặt 6 với sáu con xúc xắc, ít nhất hai mặt 6 với mười hai con, hay ít nhất ba mặt 6 với mười tám con. Pepys vốn nghĩ là việc thứ ba. Qua ba lá thư, Newton trả lời rằng đó là việc thứ nhất. Phép đếm chính xác của ông cho hai việc đầu là đúng, và ngày nay ta viết ba xác suất là $0{,}665$, $0{,}619$ và $0{,}597$. Ông còn đưa ra một lý lẽ ngắn không cần đếm, và lý lẽ ấy sai, như Stephen Stigler chỉ ra năm 2006. Lý lẽ ấy áp dụng cả cho một số loại xúc xắc lệch, mà với chúng câu trả lời lại khác.
 
-Sau đó lấy năm cái tách và giấu *hai* hạt lạc ở hai cái khác nhau. Giờ với mỗi cái, bạn chắc đến đâu? Năm con số của bạn có tổng bằng bao nhiêu, và vì sao không phải là một?
+*Nguồn: Stephen M. Stigler, "Isaac Newton as a Probabilist", Statistical Science 21 (2006), 400-403, arXiv math/0701089.*
 
-::: {.play #painted-gates}
-![](figs/play-still.svg)
+**Một khả năng nghiêm trọng.** Tháng 3 năm 1951, một báo cáo gửi chính phủ Hoa Kỳ viết rằng việc Nam Tư bị tấn công trong năm ấy "phải được coi là một khả năng nghiêm trọng". Sherman Kent là một trong những người soạn báo cáo. Khi có người hỏi câu ấy là mấy phần mấy, ông đáp chừng $65$ ăn $35$. Người đọc thì đã hiểu là thấp hơn nhiều. Kent bèn hỏi các đồng nghiệp, những người đều đã tán thành câu văn. Người thấp nhất nghĩ đến khoảng $20$ ăn $80$, người cao nhất nghĩ đến $80$ ăn $20$. Thị trấn sương mù ghi một con số bên cạnh chữ *có lẽ*, và câu chuyện này cho thấy con số ấy dùng để làm gì.
 
-**Người sơn biển.** Hãy cho mỗi cổng một trọng lượng, tính bằng phần hai mươi. Tất cả gộp lại phải đủ hai mươi. Hội đồng sẽ ra lệnh treo những tấm biển nào, và tấm nào cũng phải đúng. Có một lệnh không thể làm được. *Trên giấy: chia hai mươi que diêm vào năm chỗ. Chỗ nào có ít hơn mười que thì được viết "có lẽ không ở đây".*
-:::
-
-## Câu đố
-
-1. Món súp ở trạm hải quan quá mặn với 0,6 và quá nguội với 0,5. Với 0,8 thì nó mắc ít nhất một trong hai lỗi. Nó mắc cả hai lỗi với bao nhiêu? Và chỉ quá mặn thôi với bao nhiêu?
-2. Cầu phà có năm mươi tấm ván. Với mỗi tấm, khả năng hôm nay nó gãy là một phần nghìn. Không ai biết các tấm ván có liên quan gì với nhau không. Ta có thể chắc đến đâu rằng không tấm nào gãy?
-3. Oliver gieo xúc xắc bốn lần. "Mỗi lần một phần sáu," cậu nói, "gieo bốn lần, nên được ít nhất một mặt sáu là bốn phần sáu." Con số đúng là bao nhiêu?
-
-::: answers
-**1.** Cả hai lỗi: 0,6 + 0,5 − 0,8 = 0,3. Chỉ quá mặn: 0,6 − 0,3 = 0,3. Súp ngon lành với 0,2. **2.** Khả năng có tấm nào đó gãy nhiều nhất là 50 · 0,001 = 0,05, nên ta chắc ít nhất 0,95. Trong trường hợp nào điều này cũng đúng, kể cả khi mấy tấm ván đã bàn trước với nhau. **3.** Không có mặt sáu nào thì được 625/1296, vì mỗi lần gieo còn năm mặt khác. Vậy đáp số là 1 − 625/1296 = 671/1296, khoảng 0,518. Con số bốn phần sáu đã tính hai lần những lượt gieo có hai mặt sáu.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Với mấy cái tách thì một phần năm là đúng, vì bà bán tách đã xáo chúng và không ai thấy cái nào khác cái nào. Với con cọp thì chưa ai chứng tỏ được điều đó. Có thể nó thích nơi này hơn nơi kia. Năm tấm biển vẫn đúng với rất nhiều bộ số khác, miễn là số nào cũng dưới một nửa. Vậy các tấm biển không cho ta biết trọng lượng. Chúng chỉ cấm một số trọng lượng thôi.
-
-Mà người ta nói "có lẽ" không phải lúc nào cũng là "hơn một nửa". Trong một lá thư, nó có thể nghĩa là "tôi mong thế". Ở vương quốc này thì hội đồng đã quy định hẳn hoi.
-
-## Trên bến tàu
-
-Sáu giờ kém mười lăm, sương từ bến cảng dâng lên. Họ chạy về, và hai bàn tay Oliver sạch chưa từng thấy.
-
-Alice đã viết tờ khai ngay trên thành đài phun nước. *Khu vườn, một phần năm. Quán trà, một phần năm. Gác diều, một phần năm. Vườn quả, một phần năm. Bến phà, một phần năm.* Cô hải quan cộng lại rồi tìm một chỗ để phê. Không tìm được, và cây bút chì về lại trên vành tai.
-
-"Vậy là con cọp đi lần lượt từng nơi," cô nói. "Với nó, cả năm nơi đều như nhau?"
-
-"Em không nói thế," Alice nói.
-
-"Ở đây viết thế mà."
-
-Alice nhìn năm phần năm của mình. Chúng ngay ngắn, tròn trịa, ngoan ngoãn. Cô chợt thấy chúng trông y như một điều người ta đã tìm ra. Thế là cô cầm bút chì, viết thêm một dòng bên dưới, chữ nhỏ xíu:
-
-*Đây là điều chúng tôi biết, chứ không phải điều con cọp làm.*
-
-Cô hải quan đọc dòng ấy hai lần. Cô cầm con dấu lớn lên, giữ nó trong tay, rồi lại đặt xuống cạnh tờ khai. So với mọi hôm, nó nằm gần tờ giấy hơn một chút.
-
-"Tôi trông trạm này mười chín năm rồi," cô nói, "mà chưa ai viết câu ấy lên tờ khai. Tôi sẽ đem lồng khung." Cô hắng giọng. "Còn thiếu một điều. Các em muốn thấy nó. Các em đã cho tôi biết mình chắc đến đâu cho *một* đêm. Nhưng hôm thứ Ba các em nói sẽ ở lại đến khi nào thấy nó mới thôi." Cô giở tờ danh sách có chữ "không bao giờ" ở cuối. "Vậy các em phải rình bao lâu thì mới chắc?"
-
-Sau lớp sương, tiếng cồng vang lên. Giáo sư đặt tờ báo xuống. Alice nhìn lên trần nhà, như mọi khi cô muốn tính một thứ mà không có giấy.
-
-Nhưng Oliver nhanh hơn. Cậu đã rửa một trăm hai mươi cái tách, và suốt lúc ấy cậu nghĩ đến chuyện này.
-
-"Mỗi đêm một phần năm," cậu nói. "Vậy là năm đêm. Năm phần năm. Thế là chắc chắn."
-
-Cậu nói quả quyết đến nỗi cô hải quan ghi luôn vào sổ.
-
-## Một tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Lời của chính họ · Ông Pepys có một vụ cược**
-
-Tháng 11 năm 1693, Samuel Pepys, người ngày nay nổi tiếng nhờ cuốn nhật ký, viết thư hỏi Isaac Newton về xúc xắc. Cách nào dễ trúng nhất: ít nhất một mặt sáu với sáu con, ít nhất hai mặt sáu với mười hai con, hay ít nhất ba với mười tám con? Pepys nghĩ là cách thứ ba. Ngày 26 tháng 11 Newton trả lời: "việc của A là dễ nhất". A là cách thứ nhất. Ông đếm chính xác, được 0,665 so với 0,619. Pepys hỏi đi hỏi lại đến khi chịu tin. Rồi ông viết rằng ông sẽ không trả một vụ cược mình đã đặt. Năm 2006, Stephen Stigler, giáo sư thống kê, đọc lại những lá thư ấy. Các con số của Newton đúng. Nhưng lời giải thích ngắn ông viết kèm thì sai, và Stigler không tìm thấy ai từng nói ra điều đó trong hơn 250 năm.
-
-*Nguồn: Stephen M. Stigler, "Isaac Newton as a Probabilist", Statistical Science 21 (2006), arXiv math/0701089.*
-:::
-
-::: links
-**Truyện sau:** 1.5, *Mỗi đêm thêm một chút*, nơi năm phần năm vẫn chưa đủ, và họ được đóng dấu mà không được giường.
-
-**Quay lại:** F1 4.4, *Không vỡ mà cũng không xanh*. Ở đó "không cái này và không cái kia" là một nhúm đồ vật. Ở đây năm chữ "không" nối bằng chữ "và" là một nhúm chẳng có gì bên trong.
-
-**Bưu thiếp từ ga P2** (Thống kê): *"Alice thân mến, ở đây chúng tôi có hai mươi kết quả, kết quả nào cũng đúng với 95 phần trăm. Vậy có lẽ có một cái sai. Cả hai mươi cái đều bảo là một trong những cái kia."*
-
-**Trong Math3 Handbook:** P1, mục 1.4, các định lý `thm:probability-properties` và `thm:union-bound`, cùng cạm bẫy `pit:ps-union-bound-equality`.
-:::
+*Nguồn: Sherman Kent, "Words of Estimative Probability", Studies in Intelligence, trên cia.gov.*

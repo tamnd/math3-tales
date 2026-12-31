@@ -125,9 +125,9 @@ He took it well. He put the slipper question back on his bedside table and remar
 
 ![Figure 6. First the questions, then the numbers, then the rules for both.](figs/06-en.svg)
 
-At nine the gong sounded, the cook lifted the lid, and it was kippers. Oliver had given them $\tfrac18$. He ate two.
+At eight the cook lifted the lid, and it was kippers. Oliver had given them $\tfrac18$. He ate two.
 
-After breakfast the guests went for a walk. Behind the hotel the garden path divides into five, each path has a gate, and at each gate stands a sign. On all five it says the same: "The tiger is probably not here." Bodmur assured them that the signs are checked every morning by the three rules, and that all five are right.
+After breakfast the guests went for a walk. Behind the hotel the road divides into five. One way leads to the garden, one to the tea house, one to the kite loft, one to the orchard and one to the ferry. At the end of each stands a gate with a sign, and on all five it says the same: "The tiger is probably not here." Bodmur assured them that the signs are checked every morning by the three rules, and that all five are right.
 
 Alice looked from one gate to the next. The tiger is always behind one of the five, everybody in the town knows that. How can five signs be right?
 

@@ -1,245 +1,173 @@
 ---
 title: Five Signs
+form: 2
+quote: "I paint what I am told. For the truth there is a surcharge."
+by: "The sign painter of the town in the fog"
 ---
 
-::: sofar
-**The story so far.** The customs house has three rules: no weight below nought, everything together is one, and heaps without a common line are added. Oliver has a form that keeps all three, and it is wrong. It has a nought at the ferry, and three weeks ago there was a paw print on the landing stage. Now it is Thursday and market day. Until six o'clock they are allowed to go into the town without a stamp and look at the gates.
+The town council had decided to save paint. There were five gates, and on each of them hung a sign which said that the tiger is probably not here. Now, five signs with the same sentence cost five times as much as one. So the council ordered a single large sign for the square, with the words: "The tiger is probably in none of the five places."
+
+The sign painter had come to the hotel with her pots and an empty board. She was a small woman who was paid by the letter, and she had nothing against long sentences. But she had painted all five signs herself, and something about the sixth made her brush stop.
+
+"Five times the truth," said Oliver, "should be true at least once."
+
+Alice asked for the board. She only wanted to draw on the back of it.
+
+## What a sign promises
+
+She drew a strip that was $1$ long and cut it into five pieces, one for each place where the tiger may be tonight. How long are they really? Nobody has asked the tiger. The town knows only this much: the pieces fill the strip, and none of them is as long as a half.
+
+![Figure 1. The strip of the tiger. The lengths are invented, and only two things about them count: they fill the strip, and each is below a half.](figs/01-en.svg)
+
+The sign at the garden speaks of the opposite, of the strip without the first piece. The tiger is in the garden or it is not, and never both. So the two chances have the sum $1$, and the sign has the chance of what is left:
+
+$$\mathbb P(\text{not in the garden})=1-\mathbb P(\text{in the garden})>\tfrac12 .$$
+
+This goes for each of the five. Nobody has cheated, and *probably* is the right word on every gate. The rules on the wall do not even mention an opposite, and yet they give it away, if one adds two disjoint pieces.
+
+They give away more. Suppose the tiger is in the garden. Then it is also *in the garden or in the tea house*. The second event contains the first one and one more piece, and by the first rule no piece weighs less than $0$. So the larger event has at least the chance of the smaller. That is what one would have expected. The pleasure is that one does not have to expect it any more.
+
+## Taking signs together
+
+"And now two of them," said the painter. "Garden *and* tea house. Is it probably in neither?"
+
+One takes both pieces away and looks at what is left. With the invented lengths this could be done on the spot.
+
+| Signs that shall be true together | Taken away | Left | *Probably*? |
+|---|---:|---:|---|
+| garden | 0.30 | 0.70 | yes |
+| garden, tea house | 0.55 | 0.45 | no |
+| garden, tea house, kite loft | 0.75 | 0.25 | no |
+| the first four | 0.90 | 0.10 | no |
+| all five | 1.00 | 0.00 | never |
+
+Each sign keeps its promise when it is asked alone. Asked together, each takes its own piece away, and after the fifth nothing is left. In fact on every single morning four of the five sentences *it is not here* are true and one is false.
+
+With other lengths the numbers in the middle would change. The end would not. All five together have the chance $0$, because the tiger is somewhere. And four together? They are true only if the tiger is at the fifth place, and this has a chance below a half. So no sign for four places may say *probably* either, whatever the tiger prefers.
+
+![Figure 2. Each further sign takes its piece away. Beyond the middle line one may no longer say *probably*.](figs/02-en.svg)
+
+The painter put the lid on the pot with the word *none* in it.
+
+## The six that had to come
+
+She did bet, however. All people do in this town. Six dice stood in a cup on Bodmur's desk, and she asked Oliver what he thought of this: she throws all six, and if there is at least one six among them, he cleans her brushes.
+
+Oliver reckoned under the desk, where nobody could see his fingers. One die shows a six with the chance $\tfrac16$. Six dice, six times $\tfrac16$, that makes $1$. A six is certain! He was about to refuse. But then he wondered what happens with seven dice.
+
+| Dice | Oliver adds | Exact chance of at least one six |
+|---:|---:|---:|
+| 1 | 0.167 | 0.167 |
+| 2 | 0.333 | 0.306 |
+| 4 | 0.667 | 0.518 |
+| 6 | 1.000 | 0.665 |
+| 7 | 1.167 | 0.721 |
+
+Seven dice would be more than certain, and the wall in the hall does not allow that. The mistake is there with two dice already. *The first shows a six* and *the second shows a six* are not disjoint. If both do, the cell $(6,6)$ is counted twice, and we have paid for this once before, at the customs house. It must be taken away once: $\tfrac16+\tfrac16-\tfrac1{36}=\tfrac{11}{36}\approx0.306$.
+
+![Figure 3. Two dice. The row and the column share a cell, so together they have 11 cells and not 12.](figs/03-en.svg)
+
+With six dice there are many such overlaps, between two dice, between three, and so on up to the case that all of them show a six. One can add and take away until it is dark. Alice took the back door instead. The opposite of *at least one six* is *no six at all*, and this is one plain event. Each die misses with the chance $\tfrac56$. If no die listens to the others, all six miss with the chance $\left(\tfrac56\right)^6\approx0.335$. So at least one six comes with the chance
+
+$$1-\left(\tfrac56\right)^6\approx0.665 .$$
+
+This is far from certain, and still good for the painter. Oliver declined politely.
+
+## Fifty lamps
+
+So was his sum good for nothing? Bodmur had listened with his hands behind his back. He had a worry of his own. Fifty lamps stand along the road to the five gates, and each is out in one night of a thousand on average: chance $0.001$. How likely is it that tonight at least one is out? He would have liked to do as Alice did and multiply the fifty chances to burn. But he did not know if his lamps listen to each other. Some of them hang on one wire.
+
+Here Oliver's sum is worth a lot. Fifty times $0.001$ is $0.05$, and **more than $0.05$ it cannot be**, whatever the wires do.
+
+Why not? One walks along the road and stops at the first dark lamp. *The first dark lamp is lamp $1$*, *it is lamp $2$*, and so on: these events are disjoint, for a night has only one first dark lamp. Together they say that at least one is out. So here one may add. And each piece is not more likely than *lamp $k$ is out*, because it asks for this and for some lamps in front of it to burn as well. Hence the exact chance is at most the sum of all fifty.
+
+![Figure 4. Five nights and six lamps, dark ones are filled. In each night only the first dark lamp is counted, so no night is counted twice.](figs/04-en.svg)
+
+| How the lamps hang | Chance that at least one is out |
+|---|---:|
+| All on one wire, they go out together | 0.001 |
+| Each on its own, no lamp cares for the others | about 0.0488 |
+| Never two dark in the same night | 0.05 |
+
+Three hotels, three different truths, and the same bound for all of them. A sum of chances is an upper bound for *or*. It is exact only for disjoint events. And if the sum is $1$ or more, as with Oliver's six dice, it says nothing that we did not know.
+
+One can turn this around, and then it is a rule for signs. A sign is wrong with a small chance. Take two signs, one right with the chance $0.9$ and the other with $0.8$. At least one is wrong with a chance of at most $0.1+0.2=0.3$, so both are right with a chance of at least $0.7$. Two good promises make one promise, but it is a weaker one. And if one collects enough of them, there may be nothing left to stand on.
+
+![Figure 5. The sum runs straight through the ceiling. The exact chance bends below it.](figs/05-en.svg)
+
+::: {.verse}
+**The Council Orders Paint**
+
+| "The truth hangs five times in the fog,
+|     And paint is dear," they said.
+| "So let us have one sign for all
+|     And save on blue and red."
+|
+| "Each sign, when asked alone, is right
+|     More often than it's not.
+| But ask them all at once," she said,
+|     "And nothing's in the pot."
+|
+| She took the board, she took her brush,
+|     She had one line in mind.
+| She wrote: "It is in one of five."
+|     It was the honest kind.
 :::
 
-The first sign was nailed to the garden gate. It was made of old wood, and somebody painted it again each year.
+## The road so far
 
-> *The tiger is probably not here.*
+![Figure 6. Three rules on the wall, and what fell out of them today.](figs/06-en.svg)
 
-"Good," said Oliver, and crossed out the garden.
+The council got its large sign. It hangs in the square and says: *The tiger is in one of the five places.* It has the chance $1$, and it cost less than five signs. Nobody feels better for it.
 
-At the tea house there was a queue in front of the door, although it was only ten and the fog had just gone. A girl with a tray was rubbing the sign with a cloth. *The tiger is probably not here.*
-
-"Is that true?" Oliver asked her.
-
-"Certainly," said the girl. She was a little hurt. "We're very exact about that sign."
-
-Oliver crossed out the tea house.
-
-The kite loft was a high barn from which all sorts of coloured things hung. Its sign hung on a string and turned round in the wind, and it said the same on the back. In the orchard an old man stood on a ladder and swore that he had never known a sign that was more honest. Oliver crossed out the loft and the orchard, and then he walked faster. There was only one place left, and he had put a nought beside it himself, and now it had to be the ferry.
-
-The ferry had a small hut with a tin roof, a landing stage and a bell. On the gate in front of it hung a sign, and the salt had eaten the paint, so that one had to come near.
-
-*The tiger is probably not here.*
-
-![Figure 1. The five gates. The same sentence hangs on each of them.](figs/4-gates.svg)
-
-## A complaint
-
-"One of them is lying," said Oliver.
-
-They were sitting on the edge of the fountain in the market square. He had walked round the whole town, and on his paper all five places were crossed out.
-
-"Not in the garden," he counted. "Not at the tea house. Not in the loft, not in the orchard, not at the ferry. If it isn't at any of them, it's nowhere. But it *is* somewhere. She has a print each morning! So one of these signs is wrong, and I'm going to complain."
-
-"To whom?" asked Alice.
-
-"To the council. I bet you the washing-up that at least one sign is wrong."
-
-"Which one?"
-
-"I don't know that. But one of the five!"
-
-Beside the fountain a woman was selling cups. She had listened for some time, because she had only sold two cups since eight o'clock. "The gentleman bets on cups?" she said.
-
-"On signs," said Oliver.
-
-"It's the same thing," said the woman. She put five cups upside down in a row on her board. "Look away, please."
-
-They looked away. They heard cups being pushed over wood. When they were allowed to look again, there were five cups that were all alike, and under one of them was a hazelnut. Euclid had not looked away. He was sitting beside the fourth cup and was washing a paw.
-
-"The first one," said the woman. "Is the nut there?"
-
-"How should I know?"
-
-"If you had to paint a sign on it."
-
-Oliver thought. There were four other cups. "Probably not," he said.
-
-"And on the second one?"
-
-"Also probably not." He looked at the third one, and the fourth, and the fifth. He became slower. "On each of them. I'd have to paint 'probably not' on *each* of them."
-
-"And which one of your signs is wrong?" asked Alice.
-
-He opened his mouth. The nut was there, one could hear it when somebody pushed the board. It was under one of the five. And there was not one cup of which he could honestly have said anything else.
-
-![Figure 2. Five cups and one nut. What sign would you paint on the third cup?](figs/4-cups.svg)
-
-## One cannot add words
-
-"If they said 'the tiger is *not* here'," said Alice slowly, "then you would be right. Then exactly one of them would be wrong, each night, and each night perhaps a different one. But they say 'probably'."
-
-"That's only a word that you put in to be polite."
-
-"No. It's a weight." She took his pencil and drew a strip as in Oliver's newspaper. "The whole strip is one. The tiger is in the garden, that is one piece of it. It is not in the garden, that is all the rest. Together the two are one, because there is nothing else that it can do. So if I know 'here', I know 'not here'. It's one minus it."
-
-"And?"
-
-"And 'probably not here' only says that the piece is shorter than the rest. It's shorter than a half. That's all that the sign wants. Can five pieces be shorter than a half, and together they're one?"
-
-She folded the strip into five equal parts. Each of them was a fifth. On each of the five gates she could write *here: a fifth, not here: four fifths*, and four fifths is a good and honest "probably not".
-
-"You've added up the *not heres*," she said. "They are four fifths, five times, and that isn't a thing at all. That's four tigers that are absent. You have to add up the heres. A fifth and a fifth and a fifth and a fifth and a fifth."
-
-"One," said Oliver.
-
-"Certainty," said Alice. "Made of five times 'I don't think so'."
-
-![Figure 3. For each gate a strip, violet for "here" and grey for "not here". The five violet pieces are together exactly one.](figs/4-strips.svg)
-
-Oliver pulled up his feet on the edge of the fountain. "So the signs don't quarrel at all," he said. He was silent for a moment, and one could see that he was looking for a way out. "But you can't do this with every number of gates. If there were only two of them?"
-
-Now it is your turn, too. In a town there are some places, and each night the tiger is at exactly one of them. On all the gates hangs "probably not here", and all the signs are right. How many places must there be at least?
-
-Alice held up two fingers. "Garden and tea house. The garden is less than a half. Then the rest is more than a half, and the rest *is* the tea house. So its sign is wrong. With three it's all right, with a third each." She thought again. "And it's the same if I turn it round. 'The tiger is probably here' can hang on one gate in the whole town. If it were on two, they would together be more than one."
-
-"I sold a cup to a man who had that sign on his house," said the woman. "On both doors."
-
-She lifted the fourth cup, and there was the nut. Euclid had finished with his paw. Then she pushed a bucket and a brush over to Oliver, for a bet is a bet. She had a hundred and twenty cups, and it had been a dusty morning.
-
-## With a roof, or by the water
-
-"If I watch," said Oliver, up to his elbows in the bucket, "I want a roof. It rains here. A roof is at the tea house, the loft and the ferry. That's three fifths."
-
-"And if one wants it to come for a drink?" asked Alice. "It's old. There's a pond in the garden, and there's the ferry."
-
-"Two fifths. Three fifths and two fifths," and he put down a cup so hard that the woman looked round, "is one! So it's quite sure to be in a place with a roof or with water!"
-
-"And the orchard?" said Alice. "Has it got a roof?"
-
-"No."
-
-"A pond?"
-
-Oliver took the cup up again, although it was clean. "The ferry," he said after a while. "It has a roof *and* water. I've taken it twice. It's the square in the corner again, with the professor's suitcase. Three fifths and two fifths, and take away the one that's in both." He counted on wet fingers. "Four fifths. And the last fifth is up a tree."
-
-"You may only add up if nothing is in both," said Alice. "It's on the wall."
-
-"I know what's on the wall. I just always see it afterwards."
-
-![Figure 4. Three places have a roof, and two have water. The ferry has both, and the orchard has neither.](figs/4-roof.svg)
+In the evening Oliver still had the cup of dice before him. With four dice the chance of a six is $0.518$, with six $0.665$, with seven $0.721$. With each further die it gets better, and it never gets to $1$. But suppose somebody throws without end. Then a six comes at some time, everybody says so. Is that certain? And who gave the last bit to it, if no throw ever did?
 
 ## The mathematical secret
 
-There were only three rules on the wall. All the rest that the two needed today follows from the third one, because one can always cut a heap into pieces that have nothing in common.
+> Let $A,B,A_1,A_2,\dots$ be events. From the three rules follows:
+>
+> **Opposite.** $\mathbb P(A^{\mathsf c})=1-\mathbb P(A)$.
+>
+> **Larger event.** If $A\subseteq B$, then $\mathbb P(A)\le\mathbb P(B)$ and $\mathbb P(B\setminus A)=\mathbb P(B)-\mathbb P(A)$. So no chance is above $1$.
+>
+> **Or.** $\mathbb P(A\cup B)=\mathbb P(A)+\mathbb P(B)-\mathbb P(A\cap B)$.
+>
+> For three events one adds the three chances, takes away the three overlaps of two, and adds the overlap of all three again.
+>
+> **Union bound.** $\mathbb P(A_1\cup A_2\cup\cdots)\le\mathbb P(A_1)+\mathbb P(A_2)+\cdots$, for finitely many events and for endless lists.
+>
+> **And.** $\mathbb P(A\cap B)\ge\mathbb P(A)+\mathbb P(B)-1$.
+>
+> *Why the bound holds:* let $B_k$ be the event that $A_k$ happens and none of $A_1,\dots,A_{k-1}$. The events $B_k$ are disjoint, they have the same union as the $A_k$, and $\mathbb P(B_k)\le\mathbb P(A_k)$.
 
-**The opposite.** $A$ and $A^c$ have nothing in common, and together they are $\Omega$. So $P(A) + P(A^c) = 1$, and
+How to read the signs: $A\subseteq B$ says *whenever $A$ happens, $B$ happens too*. $B\setminus A$ is what is in $B$ and not in $A$. The bound for *or* does not ask if the events depend on each other. The number $1-\left(\tfrac56\right)^6$ does: it assumes that no die listens to the others.
 
-$$P(A^c) = 1 - P(A).$$
+## Alice's notebook
 
-**The part.** If $A$ lies inside $B$, then $B$ is $A$ and a remainder, and no remainder weighs less than nought. So $P(A) \leq P(B)$.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Opposite | A strip without one piece | Reach *at least one* through the back door |
+| Larger event | Garden, or garden and tea house | Compare chances without knowing them |
+| Inclusion and exclusion | The cell (6,6) paid twice | Add events that overlap |
+| Union bound | The first dark lamp on the road | A safe upper bound without knowing the wires |
+| And of good promises | The signs, one after another | See how *probably* gets used up |
 
-**One or the other.** The heap $A \cup B$ is $A$ and that part of $B$ which is not in $A$. This part weighs $P(B) - P(A \cap B)$. So
+## Think about it
 
-$$P(A \cup B) = P(A) + P(B) - P(A \cap B).$$
+1. Among the numbers from $1$ to $30$, how many can be divided by $2$, by $3$ or by $5$? Add and take away, and count the overlap of all three.
+2. On a list of a hundred statements each is right with the chance $0.99$. What does the bound say about the chance that all are right?
+3. Of a hundred guests seventy take tea and sixty take coffee. How many at least take both? How many at most?
 
-With the roof and the water this is $\frac35 + \frac25 - \frac15 = \frac45$.
-
-**Never too little.** Whoever forgets to take away what is counted twice gets too much, and never too little. This is true for ten events and even for endlessly many:
-
-$$P(A_1 \cup A_2 \cup A_3 \cup \cdots) \leq P(A_1) + P(A_2) + P(A_3) + \cdots$$
-
-This is called the **union bound**. It looks like a sum for lazy people, and it is one of the most useful lines of the whole subject, because one need not know how the events hang together.
-
-Now the signs. Let $A_1, \ldots, A_5$ be "the tiger is here" for the five gates. Each sign says $P(A_i) < \frac12$. What Oliver heard is the sentence "at none of the five", and by the rule of the opposite
-
-$$P(\text{none}) = 1 - P(A_1 \cup \cdots \cup A_5) = 1 - \left(\tfrac15 + \tfrac15 + \tfrac15 + \tfrac15 + \tfrac15\right) = 0.$$
-
-Five sentences, and each of them is right with $\frac45$. If one joins them with "and", nothing is left. Each "and" may cost something, and nobody sees this in the words.
-
-::: verse
-| You cannot add a "hardly ever"
-| to a "scarcely" and a "no".
-| Words are warm and words are clever,
-| but they do not sum up so.
-|
-| Give me fifths, and I will lay them
-| end to end along the wall.
-| Five small maybes, if you weigh them,
-| make a certainty in all.
-
-*It is written in chalk on the back of the stall with the cups. The woman says that it was there when she took the place.*
+::: {.answers}
+**Answers.** 1. There are $15$, $10$ and $6$. In pairs they share $5$, $3$ and $2$, and the number $30$ is in all three. So $15+10+6-5-3-2+1=22$. 2. Each statement is wrong with the chance $0.01$, and a hundred of these have the sum $1$. So the bound says only that at least one is wrong with a chance of at most $1$, and this we knew. If the statements do not depend on each other, all are right with the chance $0.99^{100}pprox0.366$. 3. At least $70+60-100=30$, because only a hundred guests are there. At most $60$, if all who take coffee take tea as well.
 :::
 
-## Try it at home: cups and a nut
+## History notes
 
-Put three cups upside down on the table. One person hides a nut under one of them, and the other one looks away. Before each cup you say aloud if the nut is probably there or probably not. Then do the same with two cups. With two cups you will get stuck, because "probably not" does not fit both. What can you say instead?
+**Mr. Pepys asks Mr. Newton.** In November 1693 Samuel Pepys asked Isaac Newton which of three things is the easiest: at least one six with six dice, at least two with twelve, or at least three with eighteen. Pepys had thought it was the third. Newton answered in three letters that it is the first. His exact count for the first two was right, and today one writes the three chances as $0.665$, $0.619$ and $0.597$. He also gave a short reason without a count, and this reason was wrong, as Stephen Stigler showed in 2006. It would also fit some loaded dice for which the answer is another one.
 
-Then use five cups and hide *two* nuts under two different cups. How sure are you now for each cup? What is the sum of your five numbers, and why is it not one?
+*Source: Stephen M. Stigler, "Isaac Newton as a Probabilist", Statistical Science 21 (2006), 400-403, arXiv math/0701089.*
 
-::: {.play #painted-gates}
-![](figs/play-still.svg)
+**A serious possibility.** In March 1951 a report for the government of the United States said that an attack on Yugoslavia in that year "should be considered a serious possibility". Sherman Kent had worked on it. When somebody asked him what odds this meant, he said about $65$ to $35$. The reader had taken it for much less. Then Kent asked his colleagues, who had all agreed to the sentence. The lowest had thought of about $20$ to $80$ and the highest of $80$ to $20$. The town in the fog puts a number beside the word *probably*, and this story shows what for.
 
-**The sign painter.** Give each gate a weight, in twentieths. All of them together must be twenty. Then the council tells you which signs shall hang there, and all of them have to be right. One order of the council cannot be done. *On paper: lay twenty matches on five places. At each place with less than ten matches you may write "probably not here".*
-:::
-
-## Puzzles
-
-1. The soup in the customs house is too salty with 0.6 and too cold with 0.5. With 0.8 it is at least one of the two. How often is it both? And how often is it only too salty?
-2. The ferry has fifty planks. For each of them the chance is one thousandth that it breaks today. Nobody knows if the planks have anything to do with each other. How sure can one be that none breaks?
-3. Oliver throws a die four times. "One six in six," he says, "and I throw four times, so it is four sixths that I get at least one." What is the right number?
-
-::: answers
-**1.** Both is 0.6 + 0.5 − 0.8 = 0.3. Only too salty is 0.6 − 0.3 = 0.3. The soup is right with 0.2. **2.** The chance that some plank breaks is at most 50 · 0.001 = 0.05, so one can be sure with at least 0.95. That is true in each case, even if the planks have arranged something. **3.** No six at all has the chance 625/1296, because each throw has five other faces. So the answer is 1 − 625/1296 = 671/1296, and that is about 0.518. Four sixths counts each throw with two sixes twice.
-:::
-
-## Where the story is not quite true
-
-Under the cups one fifth is right, because the woman had pushed them about and nobody could see a difference. For the tiger nobody has shown this. It could be fond of one place and not of another. The five signs would all be right for a lot of other numbers too, as long as each is below a half. So the signs do not tell us the weights. They only forbid some.
-
-And "probably" does not always mean "more than a half" when people say it. In a letter it can mean "I hope so". In this kingdom the council has laid it down.
-
-## On the landing
-
-At a quarter to six the fog came up from the harbour. They ran back, and Oliver had very clean hands.
-
-Alice had written the form on the edge of the fountain. *Garden, one fifth. Tea house, one fifth. Kite loft, one fifth. Orchard, one fifth. Ferry, one fifth.* The officer added it up and looked for a remark. She did not find one, and the pencil went back to its ear.
-
-"So the tiger takes them in turn," she said. "All five are the same to it?"
-
-"I didn't say that," said Alice.
-
-"It stands here."
-
-Alice looked at her five fifths. They were neat and round and good. She saw that they looked exactly like something that one has found out. Then she took the pencil and wrote a line below them, quite small:
-
-*This is what we know, and not what the tiger does.*
-
-The officer read this line twice. She took the big stamp in her hand, and held it, and put it down again beside the form. It was a little nearer to the paper than on the other days.
-
-"I've had this house for nineteen years," she said, "and nobody has ever written that on a form. I'll have it framed." She cleared her throat. "One thing is still missing. You want to see it. You've told me how sure you are for *one* night. But on Tuesday you told me that you will stay until you've seen it." She turned to the list with "never" at the end. "So how long do you have to watch until you are sure?"
-
-Behind the fog the gong sounded. The professor laid down his newspaper. Alice looked at the ceiling, as she always did when she wanted to count something without paper.
-
-But Oliver was quicker. He had washed a hundred and twenty cups, and he had thought about it the whole time.
-
-"One fifth each night," he said. "So five nights. Five fifths. Then it's certain."
-
-He said it so firmly that the officer wrote it down.
-
-## A card from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · Mr Pepys has a bet**
-
-In November 1693 Samuel Pepys, who is famous today for his diary, wrote a letter to Isaac Newton about dice. What is best: at least one six with six dice, at least two sixes with twelve dice, or at least three with eighteen? Pepys thought that it was the third. Newton answered on 26 November: "the task of A is the easiest". A is the first one. He counted exactly, and had 0.665 against 0.619. Pepys asked again and again until he believed it. Then he wrote that he would not pay a bet that he had made. In 2006 Stephen Stigler, a professor of statistics, looked at the letters again. Newton's numbers are right. But the short reason that he gave with them is wrong, and Stigler found nobody who had said so in more than 250 years.
-
-*Source: Stephen M. Stigler, "Isaac Newton as a Probabilist", Statistical Science 21 (2006), arXiv math/0701089.*
-:::
-
-::: links
-**Next tale:** 1.5, *A Little More Each Night*, where five fifths are not enough, and they get a stamp and no bed.
-
-**Look back:** F1 4.4, *Neither Broken nor Blue*. There "not this and not that" was one heap of things. Here five times "not" with an "and" between them is a heap with nothing in it.
-
-**A postcard from the station P2** (Statistics): *"Dear Alice, we have twenty results here, and each of them is right with 95 per cent. So probably one is wrong. All twenty of them say that it is one of the others."*
-
-**In the Math3 Handbook:** P1, section 1.4, theorems `thm:probability-properties` and `thm:union-bound`, and the pitfall `pit:ps-union-bound-equality`.
-:::
+*Source: Sherman Kent, "Words of Estimative Probability", Studies in Intelligence, on cia.gov.*
