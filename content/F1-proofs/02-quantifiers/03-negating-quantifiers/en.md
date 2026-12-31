@@ -1,222 +1,146 @@
 ---
 title: How to Catch a Boaster
+form: 2
+quote: "This key was bent when I bought it, or shortly afterwards, by sardines."
+by: "Oliver, in the book of complaints"
 ---
 
-::: sofar
-**The story so far.** The locksmith Kennax is in court with the mayor of the town of doors. She has promised a key for every door, and on Monday Oliver turned 60 keys in 60 doors to show that she has kept her word. Now it is evening. A man with a large bag has stopped in front of the mayor's house, and what he takes out of the velvet is one single key.
+On Wednesday morning there was one word too many on the shop sign of Kennax. The sign says *All my keys turn*, in gold letters, and for thirty years nobody had objected. Now somebody had written under it in pencil, small and polite: *All?*
+
+Kennax blamed the postman. She polished the gold, but the pencil she could not rub out, because it was a fair question. A key turns, she explained, if it opens the lock for which it was cut. And all of hers did. Then Oliver came up from the cellar, where he had been sent to look for a broom, and he was carrying a bag. On the bag was written *Do not show to customers*, and inside there were $23$ keys. Not one of them turned.
+
+He pushed the cups aside and began to lay the keys on the counter in a straight line, each one with a little label. He meant to be thorough. How many of them did he need?
+
+## The bent one
+
+The first key had been used by somebody to open a tin of sardines. It was bent like a question mark, it smelled, and it turned in no lock at all. With this key on the counter, the sign was false. It says that *all* keys turn, and here was one that did not. The other $22$ could have stayed in the bag.
+
+![Figure 1. One bent key is enough against the word "all". The next 22 make the row longer, but the sentence was false before.](figs/01-en.svg)
+
+An element that shows a sentence with "all" to be false is called a **counterexample**. It does not matter how many good keys there are. Kennax fetched a box of keys that turned beautifully, a hundred of them, and set it beside the sardine key. The sign stayed false.
+
+It is unfair, if you like. Whoever says "all" has to answer for each single one, and whoever doubts it needs only one. Yesterday Oliver was on the wrong side of this. Today he enjoyed it.
+
+## The wrong opposite
+
+Kennax is honest, although she has cellars. If the sign was false, then the opposite must be true, and she would paint the opposite. Oliver wrote it down for her: *None of my keys turn.*
+
+She read it and grew red. That very morning she had opened her own shop with a key of her own. So this sentence was false as well!
+
+Alice took three keys, hung them on a hook, and counted out what can happen. All three of them turn, or two, or one, or none.
+
+| Keys on the hook that turn | *All turn* | *None turns* | *At least one does not turn* |
+|---:|---|---|---|
+| 3 | true | false | false |
+| 2 | false | false | true |
+| 1 | false | false | true |
+| 0 | false | true | true |
+
+The opposite of a sentence must be true whenever the sentence is false, and false whenever it is true. Go down the table with your finger. In the two middle lines "all" and "none" are false together, so neither is the opposite of the other. But the last column says the other thing each time. The opposite of *all turn* is ***at least one does not turn***.
+
+![Figure 2. Four hooks with three keys. "None turns" fits the last hook only. "At least one does not turn" fits each hook on which "all turn" fails.](figs/02-en.svg)
+
+In daily life this gets lost quickly. If the teacher says "not all of you have done your homework", then the whole class looks guilty. But she has only spoken of one, or perhaps of more.
+
+## Planks in a row, planks side by side
+
+Why must it be like this? With three keys one can write out the word "all". *All turn* means: the first turns **and** the second turns **and** the third turns. That is like a path over three planks that lie one behind the other. If a single plank breaks, nobody gets across.
+
+*There is one that turns* means: the first turns **or** the second turns **or** the third turns. That is like three planks side by side over the same stream. Now one broken plank does not help the enemy at all. He has to break all three.
+
+![Figure 3. "And" is a path of planks in a row, and one gap stops it. "Or" is planks side by side, and only gaps in all of them stop it.](figs/03-en.svg)
+
+These are the two rules of De Morgan from Chapter 1, with three parts in place of two. "All" is a long "and". "There is" is a long "or". The rule does not mind the length, and it still holds when the row has no end and nobody can write it out.
+
+::: {.verse}
+**One Is Enough**
+
+| The sign was large, the sign was proud.
+| "All keys will turn," it said out loud.
+| One crooked key that hung its head
+| Has taken back the thing it said.
+|
+| But if I say, "One key will do,"
+| Then do not stop at one or two.
+| To prove me wrong you must go on
+| Until the last untried is gone.
 :::
 
-"It opens every door in this town," said the pedlar.
+## The lady from door 5
 
-The mayor came down the steps, leaning to the right as always, and looked at the key as one looks at a warm bath. One key! No pocket down to the knee any more. No crooked back. "What does it cost?" asked the mayor.
+While they were still looking at the hook, the lady from door $5$ came in. She had lost her key. Kennax, who wanted to be right about something on that day, pointed at the bag. "One of those will open your door," she said.
 
-"What have you got?" asked the pedlar.
+The lady took a key out, tried it, came back and said that it was not true. Was she right? She had tried *one* key. That is enough against "all". But against *there is a key in this bag that opens door 5* it is almost nothing, for the good one may still be in the bag. She had to try the second, and the third. It took a minute for each key, and after $23$ minutes she had tried them all. Not one opened the door. Only now had she shown that the sentence is false.
 
-There was still the money that was meant for Kennax, if she should win on Saturday. The mayor said that it might be used for this, as she would then hardly be needed. Kennax was standing across the street with her buckets, and she said nothing at all.
+![Figure 4. Against "there is a key in the bag" all 23 have to fail. After 22 failures there is still hope for the last one.](figs/04-en.svg)
 
-Oliver had only one shoe on. He had stood in front of sixty doors since the morning, and all sixty had wanted a different key, or so it seemed to his feet.
+So the opposite of *there is one that opens* is *for every one: it does not open*. Two different sentences, two different amounts of work:
 
-"That's nonsense!" he cried. "It doesn't open a single one!"
+| Sentence | To show that it is true | To show that it is false |
+|---|---|---|
+| All keys turn. | look at every key | one key that does not turn |
+| There is a key that opens. | one key that opens | look at every key |
 
-The pedlar turned round. He had a kind face, and he was not in the least angry. "Not one, young man? Shall we bet? If it opens none, the key is yours. If it opens one, you carry my bag until tomorrow evening."
+The table is worth a second look: the second line is the first one turned round. This is why somebody who finds a fault in a computer program sends in a single example. The makers had promised "it works for every input", and they cannot argue with one input for which it fails.
 
-"Done," said Oliver.
+With an endless row, "look at every one" is again work for an arbitrary element, as on Tuesday. *There is a largest natural number.* To show that this is false, one must deal with every number that might claim to be it. Take any natural number $m$. Then $m+1$ is a natural number too, and it is larger. So $m$ is not the largest. Nothing was used about $m$, so no number at all is the largest.
 
-"Oliver," said Alice. But it was too late.
+## Only on Mondays
 
-The pedlar walked across to door 7 and put the key in. It turned like a spoon in honey.
+Kennax had an idea. On Mondays she is well rested. So she would write *All keys that I cut on a Monday turn.* Oliver held the sardine key under her nose. She looked at the small stamp on it, and it said *Thursday*. The key was bent, but it had nothing to do with the new sentence.
 
-![Figure 1. Monday evening in front of the mayor's house. The key lies on velvet, and Oliver is just about to say one word too many.](figs/1-pedlar.svg)
+What does one need against it? A key that was cut on a Monday **and** does not turn. The condition stays as it is, and only the end is turned round.
 
-## Nineteen doors
+![Figure 5. Four kinds of keys. Only a key that was cut on a Monday and does not turn is a counterexample.](figs/05-en.svg)
 
-The bag was heavier than the man who had carried it before. All through the next morning Oliver went two steps behind the pedlar, and the strap cut into his shoulder, and half the town went behind him.
+With numbers it is the same. *Every prime number is odd.* Is $9$ against it? No, because $9$ is odd, and besides it is not a prime. Is $4$ against it? It is even, but it is not a prime, so nobody has said anything about it. The number $2$ is a prime **and** even. One number, and the sentence is gone.
 
-"Door 9," called the pedlar. Click. "Door 11." Click. "Observe the ease, ladies and gentlemen! Door 13."
+Oliver looked through the bag for the stamp *Monday* and found it on four keys.
 
-People clapped. Somebody lifted a child up so that it could see. The mayor went along on the crooked side and had the money in a stocking.
+## The road so far
 
-"He's left out number 12," said Alice.
+![Figure 6. The word "not" moves to the right. When it passes "for all", that becomes "there is". When it passes "there is", that becomes "for all".](figs/06-en.svg)
 
-"That side is in the shade," the pedlar explained. "One can't see the key so well there." And he was already at number 15.
+![Figure 7. What lies on what. Both rules for "not" stand on the meaning of "all" and "there is".](figs/07-en.svg)
 
-After 26 the church clock struck one, and the pedlar wiped his forehead. "Nineteen doors," he said. "Nineteen of nineteen! Would the town like to see more, or shall we go in to lunch?"
-
-The town wanted lunch. At six o'clock, said the mayor, the money would be on the table in the market square, and then the key was bought.
-
-![Figure 2. The walk of the pedlar. The bright doors are the ones that he opened. He passed the dark ones without a word.](figs/2-walk.svg)
-
-"You've hardly said anything," said Alice to Oliver, when they were sitting on the kerb. He had not taken off the bag, because he did not think that he would get it on again.
-
-"What should I say? I said none. It opened one, and then it opened eighteen more."
-
-"Is he lying?"
-
-Oliver thought of the kind face. "No. I asked him if he's ever tried the others. He said that there were a few at the beginning that had been unpleasant, and one doesn't like to go back to places like that. He only remembers the good ones. He really believes it."
-
-"But it isn't true," said Alice. "It *can't* be. You had sixty keys in your hand."
-
-"I know it isn't. But I've already said that, haven't I? I said the opposite, and I lost."
-
-The professor sat down beside them. He had bought a pretzel, and he broke it into three pieces. "One question," he said. "What would you have had to say yesterday evening to win your bet?"
-
-Try it before Oliver does. The pedlar says that his key opens every door. You are sure that he is wrong. What exactly are you sure of?
-
-## The one he needs
-
-Oliver chewed. "Not none," he said. "I don't know that it opens none. I couldn't have known that at all. I'd have had to go to all sixty again."
-
-"But?"
-
-"But there's one that it doesn't open."
-
-"Which one?"
-
-"I don't know. That's just it! I needn't know it to *say* it." He sat up, as far as the bag let him. "He says *every*, and I shouted *none*. And how did he catch my *none*? With one door. He only had to find *one* that opened. Then I can catch his *every* in the same way! I only need *one* that stays shut. It doesn't matter if it opens fifty-nine others. It doesn't matter if they clap."
-
-"Then nineteen are no use to him at all," said Alice.
-
-"They were very pretty," said the professor.
-
-"But *you* need one that you can show," said Alice. "And he won't go to it by himself."
-
-Now Oliver shut his eyes, and he went through his Monday once more, one door after another. It had not been a nice day. But he had held each of those keys between his fingers. "The first tooth on his key is short," he murmured. "It's a two. Door 7 had a short one in front as well. Door 8, that was a three. Door 9..." He stopped. "The one with the rabbit tooth! In front it was as long as it can be. It got caught in my sleeve."
-
-"A five," said a voice above them. Kennax had put down her buckets. "I wondered whether you would remember it."
-
-"You knew it all the time?" cried Alice. "Why didn't you say so?"
-
-"Who would have believed me?" said the locksmith. "I'm the other side."
-
-![Figure 3. Above, the key of the pedlar in lock 7, which asks for nothing but a two in front. Below, the same key in lock 12, which asks for a five in front.](figs/3-teeth.svg)
-
-## Six o'clock
-
-The table stood in the market square, and the stocking lay on the table. Everybody had come. The pedlar bowed to all four sides.
-
-"One last door, to celebrate," he called. "I suggest number 19, with the pretty knocker."
-
-"You choose all the time," said Oliver. "Now I'd like to."
-
-It was not said loudly. But he had carried the bag for a night and a day, and everybody had seen it, and they thought that this was only fair.
-
-"By all means," said the pedlar. "Every door is every door."
-
-"Then number 12."
-
-It was only thirty steps away. The pedlar put in the key, and it did not turn. He smiled and pulled it out, breathed on it, rubbed it on his sleeve, and put it in again. It did not turn. It became so quiet that one could hear the wood.
-
-"The damp," said the pedlar.
-
-"It hasn't rained since Friday," said Alice.
-
-He tried it a third time, and he was no longer smiling. He looked at the key as if it had said something to him. "But I've opened nineteen," he said softly.
-
-"They're all still true," said Oliver. "Every one of the nineteen. Only *every* isn't."
-
-"Then it opens every door except number 12!" cried the pedlar.
-
-"That's a new sentence," said Alice. "Do you want to bet on it?"
-
-He looked down the shady side of the street, at 6 and 8 and 10 and 14, and he did not want to bet.
-
-The mayor took the stocking off the table and put it back into the pocket, on top of the keys, and leaned a little more than before.
-
-All through Wednesday they saw the pedlar go from door to door with a piece of paper. Nobody had asked him to. He tried all sixty, the pleasant ones and the unpleasant ones, and when he came to the train in the evening to fetch his bag, he had written a new sign for his tray. *Opens 45 of 60*, it said. *Guaranteed.*
-
-"It's still a very good key," said Oliver, and he meant it. "Kennax says that there isn't one that opens more."
-
-"It sounds like less," said the pedlar. He swung the bag on his back, and it did not seem to be as heavy for him as it had been. "But I sleep better on it, I think."
+Kennax had to climb the ladder a second time. She scraped off the gold, letter by letter, and thought for a long time about what she could stand by. Then she painted: *For each door in this street I have a key.* She came down, rather pleased, and went to put the kettle on. Alice read the new sign once, and then once more from the other side of the street. How many keys had she promised now?
 
 ## The mathematical secret
 
-What is the opposite of a sentence? In mathematics it is the sentence that is true exactly when the first one is false. It is made with the sign $\neg$, which is read *not*. When the *not* moves in behind a *for all*, the word turns over:
+> **Not all.** $\lnot\,\forall x\,P(x)$ and $\exists x\,\lnot P(x)$ have the same truth value. For "all" fails exactly when $P(a)$ is false for at least one $a$ in the domain. Such an $a$ is a counterexample.
+>
+> **There is none.** $\lnot\,\exists x\,P(x)$ and $\forall x\,\lnot P(x)$ have the same truth value. For "there is" fails exactly when $P(a)$ is false for each $a$ in the domain.
+>
+> **The condition stays.** The opposite of $\forall x\,(B(x)\Rightarrow P(x))$ is $\exists x\,(B(x)\land\lnot P(x))$. The opposite of $\exists x\,(B(x)\land P(x))$ is $\forall x\,(B(x)\Rightarrow\lnot P(x))$.
 
-$$\neg\,\forall x\; P(x)\quad\text{says the same as}\quad \exists x\; \neg P(x)$$
+The sign $\lnot$ is read "not". If it passes a quantifier, it turns it over, and it stops in front of the predicate. With numbers this looks as follows: the opposite of $\forall x\ (x^2>x)$ is $\exists x\ (x^2\le x)$, because "not larger" means "smaller or equal". The opposite of a sentence is also called its negation.
 
-Not every door opens: there is a door that does not open. And the other way round:
+## Alice's notebook
 
-$$\neg\,\exists x\; P(x)\quad\text{says the same as}\quad \forall x\; \neg P(x)$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Counterexample | The key from the sardine tin | Settle "all" with one example |
+| All and none are not opposites | The two hooks in the middle | Not accuse a whole class |
+| Opposite of "all" | A path with one broken plank | Know what to look for |
+| Opposite of "there is" | A bag that must be emptied | Know that one failure is not enough |
+| The condition stays | The stamp *Thursday* | Look for the counterexample in the right place |
 
-There is no door that opens: every door does not open, or simply, none does.
+## Think about it
 
-Oliver's first answer was *none*. This is not the opposite of *every*, but something much stronger. Between the two there is room for a key that opens 45 doors, and there both of them are false.
+1. Say the opposite of each sentence, without "not all" and "it is not true that": *Every cat in this street is grey.* *There is a door without a number.* *Every natural number $n$ has $n^2>0$.* Which of the third sentence and its opposite is true?
+2. The domain is $\{1,2,3,4\}$. Somebody says: *there is an $x$ with $x^2=2x+1$*. How many numbers must you try to show that this is false? Do it.
+3. *Every sheep in this field is white.* Somebody brings a black sheep from the field next door, and somebody else brings a white one from this field. What has each of them shown?
 
-![Figure 4. How many of 60 doors does a key open? "Every" is right only at the far right, and "none" only at the far left. "There is one that stays shut" covers all the rest beside "every".](figs/4-between.svg)
-
-With numbers it goes in the same way. Somebody tells you that every odd number from 3 on is a prime number, and calls out $3$, $5$, $7$, $11$, $13$, and people clap. You need not say that no odd number is prime. You only say $9$, which is $3\cdot 3$. One such thing is called a **counterexample**. It is a witness for the opposite.
-
-::: {.play #two-lamps}
-![](figs/play-still.svg)
-
-**Two lamps.** The left lamp burns when the boast is true. Choose a sentence for the right lamp, so that always exactly one of the two is burning. Turn the five locks and test it. If you are sure, press the button, and the page tries to catch you. On paper, lay five coins in a row. Heads means that the door opens. One player reads out the boast and the other one the answer, and a third player turns the coins and looks for a row in which both are right or both are wrong.
+::: {.answers}
+**Answers.** 1. *There is a cat in this street that is not grey. Every door has a number. There is a natural number $n$ with $n^2\le0$.* The last one is true, and its witness is $0$. So the third sentence is false. 2. All four. The left sides are $1,4,9,16$, and the right sides are $3,5,7,9$. In no pair are they equal. 3. The black sheep shows nothing, because it does not come from this field. The white one shows only that this one sheep is white. It is not enough for "every", and it is no counterexample either.
 :::
 
-## Try it at home: never and always
+## History notes
 
-In every family somebody says "You always leave the light on" and somebody else answers "I never leave the light on". Collect such pairs for a day. Then look for the sentence that would really have been the answer to the first one. It is usually shorter than a quarrel, and there is one evening in it.
+**The lock in the window.** In 1790 Joseph Bramah put a padlock in the window of his shop in London. A sign offered $200$ guineas to the artist "who can make an Instrument that will pick or Open this Lock". The claim behind it was one about all: nobody can do it. For sixty-one years nobody did. Then Alfred Charles Hobbs, a locksmith from America, came to the Great Exhibition in 1851. It took him $51$ hours, spread over $16$ days, and he had many small tools made for this one lock. He opened it, and he was paid the $200$ guineas.
 
-## Puzzles
+*Source: W. B. Ashworth, "Joseph Bramah" and "Alfred Charles Hobbs", Linda Hall Library.*
 
-1. "All that glisters is not gold" is written on a scroll in Shakespeare's *The Merchant of Venice*. What do the words say if you take them exactly as they stand? And what is meant?
-2. Say the opposite, without beginning with "It is not true that". *Every evening I have washed up. Some child in this class has a parrot. Every red sock has a hole.*
-3. Somebody does not know the locks and wants to catch the pedlar. His key opens 45 of the 60 doors. How many doors must one try to be sure, however unlucky one is?
+**Somebody called Nobody.** In *Through the Looking-Glass* by Lewis Carroll the White King waits for his messengers. "I see nobody on the road," says Alice. The King is full of envy. He wishes that he had such eyes, "to be able to see Nobody! And at that distance too!" He hears a name where Alice has spoken about every person: for each one, she does not see him. "Nobody" is a sentence with "all" and "not", folded up into one word.
 
-::: answers
-**1.** Taken exactly, the words say of everything that glisters: it is not gold. Then a gold ring could not glister. What is meant is: not everything that glisters is gold, so there is something that glisters and is not gold. The *not* stands in the wrong place, and everybody understands it all the same. **2.** There was an evening when I did not wash up. No child in this class has a parrot. There is a red sock without a hole. The last one still talks about red socks, and the blue ones do not come into it. **3.** 46. If one is very unlucky, one begins with all the 45 that open. The next one must stay shut.
-:::
-
-## Where the story is not quite true
-
-A door that stays shut once may only be stuck. For this reason the pedlar was right to breathe on his key and to try again, and in science people do the same. If one measurement does not fit, they first look at the instrument. With numbers there is no damp. $9$ is $3\cdot3$ on wet days as well. And the town is a little unfair. Forty-five of sixty is a very good key, and one would like to have it, if one lived there and had the right neighbours.
-
-## On the landing
-
-Oliver lay on his back on the floor of the last coach, because his shoulders wished it.
-
-"I'm going to give up *every* and *none*," he said to the ceiling.
-
-"Every time?" asked Alice.
-
-::: verse
-| "It opens them all!" Then don't answer him "None!"
-| Go round with the list until you find one.
-| A door that stays shut, be it ever so small,
-| is all that you need to be rid of his *all*.
-:::
-
-There was a knock. It was the mayor, holding the lantern in the left hand, and so, for once, standing nearly straight.
-
-"I have been thinking since yesterday," said the mayor. "That man can't do it. Good. But I don't need that man. I've *bought* such a key. A year ago. It says so on my paper, and her name is under it. *There is a key for every door.*" The mayor held the paper to the light. "She shall simply make it. She has until Saturday."
-
-The professor let his cup sink. Out in the dark one heard two buckets ringing on their way home, and they stopped, just as if they had been listening.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**It really happened · Two hundred guineas in a shop window**
-
-The London locksmith Joseph Bramah put a lock of the year 1790 into his window. With it was a sign. The artist who could make an instrument that would "pick or Open this Lock" was to have 200 guineas "the Moment it is produced". That is a boast with *every* in it, because it says that every attempt will fail. It held for a long time. In August 1851 the American locksmith Alfred Charles Hobbs was in London for the Great Exhibition. He worked on the lock for 51 hours, spread over 16 days, and then it was open. One visitor had been enough.
-
-*Source: "Scientist of the Day: Joseph Bramah" and "Alfred Charles Hobbs", Linda Hall Library.*
-:::
-
-::: card
-**Somebody was wrong · A bird that is not there**
-
-About 1,900 years ago the Roman poet Juvenal wanted to name something that hardly exists. He wrote of "a rare bird on earth, and most like a black swan". Every swan that anybody in Europe had seen was white. On 11 January 1697 a Dutch expedition under Willem de Vlamingh was on the west coast of Australia, and there the men saw nine or ten black swans on a river. Three were brought alive to Batavia, but they died soon after. It did not matter how many white swans there had been before that.
-
-*Source: Juvenal, Satire 6, line 165; R. H. Major (ed.), "Early Voyages to Terra Australis", 1859.*
-:::
-
-::: links
-**Next tale:** 2.4, *The Promise with Two Ends*, where the two papers lie side by side at last.
-
-**Look back:** 2.2, *Every Door and Some Door*. There one door was enough for *some*. Here one door is enough against *every*, and that is the same thing twice.
-
-**A postcard from the station T1** (Elementary Number Theory): *"Dear Oliver, every even number from 4 on is a sum of two primes, they say. We have tried it up to twenty thousand. If it is false, one number will do. We are leaving the shop open. Edmund & Sons, Bell Branch."*
-
-**In the Math3 Handbook:** F1, section 2.3, propositions `prop:negate-forall` and `prop:negate-exists`.
-:::
+*Source: L. Carroll, "Through the Looking-Glass", Chapter VII, Wikisource.*
