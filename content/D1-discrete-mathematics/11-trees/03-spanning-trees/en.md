@@ -9,7 +9,7 @@ All eleven bridges were opened on the same morning. Each had its own ribbon, but
 
 These are the bridges between the seven islands: Arn to Bor, Arn to Dun, Bor to Cal, Bor to Dun, Bor to Eld, Cal to Eld, Cal to Fyr, Cal to Gor, Dun to Eld, Eld to Fyr and Fyr to Gor. From now on the cables that carry the light are to hang under the bridges, where no ice can reach them. No cable goes through the open sea any more. A cable may hang only where a bridge is.
 
-Alice drew the map, a dot for each island and a line for each bridge. It is a graph: only the list of the lines counts, and the drawing does not matter. The light works are on Fyr, as before. And as before, six cables are enough for seven islands if they form a tree, a net in one part and without a ring.
+Alice drew the map, a dot for each island and a line for each bridge. (In Chapter 10 the word *bridge* had another meaning: a line without which the graph falls apart. Here a bridge is simply something that one walks over.) The light works are on Fyr, as before. And as before, six cables are enough for seven islands if they form a tree, a net in one part and without a ring.
 
 ![Figure 1. The seven islands and the eleven bridges.](figs/01-en.svg)
 
@@ -21,9 +21,9 @@ Oliver did it by subtraction. Eleven bridges, six cables: so five bridges get no
 
 ![Figure 2. Six cables under the bridges that were left. Gor is dark, and C, E, F form a ring.](figs/02-en.svg)
 
-Six cables were hung, and Gor remained dark. Both bridges of Gor had been in the hat. And since six cables were hanging and joined only six islands, one of them had to be a spare one: Cal, Eld and Fyr formed a ring.
+Six cables were hung, and Gor remained dark. Both bridges of Gor had been in the hat. Five cables would have been enough for the six other islands. So one of the six had to be a spare one: Cal, Eld and Fyr formed a ring.
 
-The number was right and the choice was wrong. There are $462$ ways to choose five bridges out of eleven, and in $318$ of them somebody stays dark. (Both numbers come from a machine that tried all of them. For the time being you must believe it. In tale 11.7 we shall find a way to get them with a pencil.) So one cannot leave it to a hat. One needs a rule that says which bridge can do without.
+So the right number of cables is not enough. There are $462$ ways to choose five bridges out of eleven, and in $318$ of them somebody stays dark. (Both numbers come from a machine that tried all of them. For the time being you must believe it. In tale 11.7 we shall find a way to get them with a pencil.) A hat is no good here. One needs a rule that says which bridge can do without.
 
 ## First way: open the rings
 
@@ -59,7 +59,7 @@ There cannot be a sixth step. Each step takes away a cable, so at some time it m
 
 ## Second way: let it grow
 
-For the first way one must see rings, and for this one needs the map. Alice wanted to try it without a map, simply by walking. She started on Fyr with the cables on a cart, and she made only one rule: *hang a cable under a bridge if it leads to an island that has no light yet.*
+For the first way one must see rings, and for this one needs the map. Alice looked for a way that needs no map. She started on Fyr with the cables on a cart, and she made only one rule: *hang a cable under a bridge if it leads to an island that has no light yet.*
 
 With this rule each cable brings exactly one new island. After six cables all seven islands are bright. A ring can never arise, because the last cable of a ring would lead to an island that already has light. And she cannot get stuck too early: as long as some island is dark, there is a bridge from a bright island to a dark one, since the bridges join all islands together.
 
@@ -68,17 +68,17 @@ In which order she walks is not laid down. In Chapter 10 we met two orders for l
 | Order | The cables, one after the other |
 |---|---|
 | All neighbours first | F to C, F to E, F to G, C to B, E to D, B to A |
-| As far as possible first | F to C, C to B, B to A, A to D, D to E, back to C, C to G |
+| As far as possible first | F to C, C to B, B to A, A to D, D to E, then back over A and B to C, and C to G |
 
 ![Figure 4. Two nets that grew from F. Left, all neighbours first. Right, as far as possible first. The numbers show the order.](figs/04-en.svg)
 
-Both are spanning trees, and they are different ones. In the left net no island is more than three cables away from the wheel. In the right one the light for Eld goes all round by Cal, Bor, Arn and Dun, although Eld lies next door to Fyr. The rule promises a net. It does not promise short ways.
+Both are spanning trees, and they are different ones. In the left net each island is as few cables away from the wheel as the bridges allow, and this is so on every map: if all neighbours come first, the near islands are reached before the far ones. The right net gives no such promise. There the light for Eld goes all round by Cal, Bor, Arn and Dun, although Eld lies next door to Fyr.
 
-So we have an answer to the question of the winter, and we even have it twice: **if a graph hangs together, it has a spanning tree.** The other way round is easy. If it has one, then one can get from each dot to each other dot in the tree, so the graph hangs together. If there were an eighth island without a bridge, there would be no net for all eight. Then each part of the graph has its own tree, and together these trees are a **spanning forest**.
+So the question of the winter has an answer, and there are two ways to it: **if a graph hangs together, it has a spanning tree.** The other way round is easy. If it has one, then one can get from each dot to each other dot in the tree, so the graph hangs together. If there were an eighth island without a bridge, there would be no net for all eight. Then each part of the graph has its own tree, and together these trees are a **spanning forest**.
 
 ## Change one for one
 
-In April, Dallisk hung the old net again: Arn to Bor, Bor to Eld, Dun to Eld, Eld to Fyr, Cal to Fyr, Fyr to Gor. In May the mast of a ship caught the cable under the bridge from Bor to Eld and carried it off to a country where nobody had asked for it. Arn and Bor were dark.
+In April, Dallisk hung the old net again: Arn to Bor, Bor to Eld, Dun to Eld, Eld to Fyr, Cal to Fyr, Fyr to Gor. In May the mast of a ship caught the cable under the bridge from Bor to Eld and carried it off. Arn and Bor were dark.
 
 Must there be a new cable under the very same bridge? Without this cable the net is in two parts, Arn and Bor on one side and the five others on the other. Every cable that leads across from one side to the other joins them again. Four bridges lead across: Bor to Eld, but also Arn to Dun, Bor to Dun and Bor to Cal. Dallisk went at night and took the bridge that was nearest to her bed.
 
@@ -94,11 +94,11 @@ This is the **exchange**: one more, one ring, and one less from this ring. The r
 
 How many spanning trees a graph has is a question of its own. We count two of them as different if a bridge has a cable in one and none in the other.
 
-If the graph is a tree, there is one, the graph itself. If it is one ring with $n$ islands, exactly one cable must be missing, and that can be any of the $n$. So there are $n$. Now take only the four islands Arn, Bor, Dun and Eld with the five bridges between them. A net needs three cables, and there are $\binom{5}{3}=10$ ways to choose three bridges out of five. Three cables on four islands fail only if they close a ring, and with three cables this can only be a ring of three islands. There are two such rings: Arn, Bor, Dun and Bor, Dun, Eld. So there are $10-2=8$ nets.
+If the graph is a tree, there is one, the graph itself. If it is one ring with $n$ islands, exactly one cable must be missing, and that can be any of the $n$. So there are $n$. Now take only the four islands Arn, Bor, Dun and Eld with the five bridges between them. A net needs three cables. The number of ways to choose three things out of five is written $\binom{5}{3}$. One can choose a first, a second and a third bridge in $5\cdot4\cdot3=60$ ways, but each choice of three bridges is then counted in $6$ orders, so $\binom{5}{3}=\frac{60}{6}=10$. (The $462$ from the beginning is a number of the same kind, $\binom{11}{5}$.) Three cables on four islands fail only if they close a ring, and with three cables this can only be a ring of three islands. There are two such rings: Arn, Bor, Dun and Bor, Dun, Eld. So there are $10-2=8$ nets.
 
 ![Figure 7. All ten choices of three bridges out of five. Two of them are rings, and they leave an island dark.](figs/07-en.svg)
 
-The net inside the net also lives in the walls of offices. Many computers hang together there through boxes that are called switches. People lay more cables between the switches than are needed, so that one may break. But a message to all would run round and round in a ring of cables and never come to rest. So the switches agree with each other on a spanning tree. They use only its cables, and the others wait. If a cable breaks, one of those that wait comes in. That is Dallisk's repair at night, and nobody has to get up for it.
+There is a net inside a net in the walls of many offices too. Computers hang together there through boxes that are called switches. People lay more cables between the switches than are needed, so that one may break. But a message to all would run round and round in a ring of cables and never come to rest. So the switches agree with each other on a spanning tree. They use only its cables, and the others wait. If a cable breaks, one of those that wait comes in. That is Dallisk's repair at night, and nobody has to get up for it.
 
 ## The road so far
 
@@ -108,9 +108,9 @@ The net inside the net also lives in the walls of offices. Many computers hang t
 **The Exchange**
 
 | Hang one more cable in the net:
-|     One ring is there to see.
+|     One ring is what you see.
 | Take any cable off that ring,
-|     And what you have is tree.
+|     And once more there's a tree.
 :::
 
 The mayors had listened to all this with patience. Then the mayor of Dun put his hand up and asked what it would cost, for under a long bridge there hangs a long cable. All these nets give light. Which one is the cheapest?
@@ -135,7 +135,7 @@ Read $T+e-f$ as "$T$ with the edge $e$ and without the edge $f$". The sign $\tau
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
-| Spanning tree | A net of cables under a net of bridges | The least that joins all dots of a given graph |
+| Spanning tree | A net of cables under a net of bridges | Joins all dots of a given graph with as few lines as possible |
 | Open a ring | Five cables go, and nobody is dark | Finds a spanning tree when one has the map |
 | Let it grow | The cart with the cables, starting on Fyr | Finds one without a map |
 | Repair across the gap | The mast in May, and four bridges | Any line between the two parts will do |
@@ -153,7 +153,7 @@ Read $T+e-f$ as "$T$ with the edge $e$ and without the edge $f$". The sign $\tau
 
 1. Each tree on ten dots has nine lines. So $14-9=5$ lines go, whichever they are.
 2. In each triangle exactly one line must be missing: if none is missing there is a ring, and if two are missing, a dot is cut off. The choice in one triangle does not disturb the other. So there are $3\cdot 3=9$ spanning trees.
-3. Without this bridge there would be no net at all, so without it the islands would not hang together any more. The bridge lies on no ring. In Chapter 10 such a line had the name bridge as well. It is a coincidence that suits us.
+3. Without this bridge there would be no net at all, so without it the islands would not hang together any more. The bridge lies on no ring. Such a line is just what was called a bridge in Chapter 10.
 :::
 
 ## History notes

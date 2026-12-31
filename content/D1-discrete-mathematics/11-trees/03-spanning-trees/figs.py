@@ -8,7 +8,7 @@ TEXT = {
     'en': dict(
         cables='{} cables', wide='all neighbours first', deep='as far as possible first', bridge='bridge', cable='cable', new='new cable', lost='lost', ring='ring',
         road=[('Spanning tree', 'a net inside the net'), ('Open the rings', 'take one cable from each'), ('Let it grow', 'only to dark islands'), ('It exists', 'if all hangs together'),
-              ('Exchange', 'one more, one less'), ('Count', 'choices minus rings')],
+              ('Exchange', 'one more, one less'), ('Count', '4 islands: 10 - 2 = 8')],
         titles=['A map of seven islands A to G and eleven bridges',
                 'Six cables under the bridges AB, BE, CE, CF, DE and EF. G is dark, and C, E, F are a ring',
                 'Six small maps with 11, 10, 9, 8, 7 and 6 cables. The next cable to go is orange',
@@ -20,7 +20,7 @@ TEXT = {
     'vi': dict(
         cables='{} sợi cáp', wide='hết láng giềng rồi mới đi xa', deep='đi xa hết mức', bridge='cầu', cable='cáp', new='sợi mới', lost='đã mất', ring='vòng',
         road=[('Cây khung', 'lưới trong lưới'), ('Mở các vòng', 'mỗi vòng gỡ một sợi'), ('Để lưới lớn dần', 'chỉ sang đảo tối'), ('Khi nào có', 'khi đồ thị liên thông'),
-              ('Đổi cạnh', 'thêm một, bớt một'), ('Đếm', 'số cách chọn trừ số vòng')],
+              ('Đổi cạnh', 'thêm một, bớt một'), ('Đếm', '4 đảo: 10 - 2 = 8')],
         titles=['Bản đồ bảy đảo từ A đến G và mười một chiếc cầu',
                 'Sáu sợi cáp dưới các cầu AB, BE, CE, CF, DE và EF. G tối, và C, E, F là một vòng',
                 'Sáu bản đồ nhỏ với 11, 10, 9, 8, 7 và 6 sợi cáp. Sợi sắp gỡ có màu cam',
