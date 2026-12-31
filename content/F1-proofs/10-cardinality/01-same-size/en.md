@@ -13,11 +13,11 @@ Behind the desk stood the night porter. He wore a red coat and felt slippers, an
 
 "Quite full," he said. "Every single room. Would you like one with three beds?"
 
-The annex had one corridor. On the left the doors were numbered 0, 1, 2, 3 and so on. The corridor did not end, not even far away in the dark, and for each number there was a door. The porter bent over a brass speaking tube, which ran along the wall past every door, and asked each guest to be so kind as to take their suitcase and move to the room with the next number.
+The annex had one corridor. On the left the doors were numbered 0, 1, 2, 3 and so on. The corridor did not end, not even far away in the dark, and for each number there was a door. The porter bent over a brass speaking tube, which ran along the wall past every door, and asked each guest to be so kind as to take their suitcase and, when the gong rang, to move to the room with the next number.
 
-There was a great shuffling of slippers and a great closing of doors. Then it was quiet, and room 0, just opposite the desk, stood open with its lamp on.
+The gong rang, and all of them stepped out at the same moment. There was a great shuffling of slippers and a great closing of doors. Then it was quiet, and room 0, just opposite the desk, stood open with its lamp on.
 
-![Figure 1. The first door of the annex, a moment after the call. The corridor goes on, and so do the guests.](figs/01-en.svg)
+![Figure 1. The first door of the annex, a moment after the call. The corridor goes on to the right.](figs/01-en.svg)
 
 ## Who has no bed?
 
@@ -25,7 +25,7 @@ Oliver knew how such stories end. If everybody on a bench moves up to make room,
 
 "Which guest were you worried about?" asked the porter.
 
-That was a better question than it sounds. A guest without a bed would be some particular guest, and each guest came out of a room with a number. Take the guest from room 57. She went to room 58, and its old guest had just left for room 59. The same reason works for each number:
+That was a better question than it sounds. A guest without a bed would be some particular guest, and each guest came out of a room with a number. Take the guest from room 57. She went to room 58, and in the same moment its old guest went to room 59. The same reason works for each number:
 
 | The guest from room | goes to room | which was free, because its guest went to room |
 |---:|---:|---:|
@@ -42,17 +42,17 @@ On a bench there is a last person, and the last person falls off. In this corrid
 
 While they waited for soup, the porter brought a tray. Alice noticed that a cup stood on each saucer. No saucer was empty, no saucer held two cups, and no cup was left on the bare tray. So there were as many cups as saucers, and she knew this without knowing how many.
 
-This is the whole idea of the evening. To compare two collections you need no number. You need a **pairing**, in which each thing on one side has exactly one partner on the other side, and nobody is left over. If there is such a pairing, the two collections have the **same size**. Chapter 5 calls such a rule a bijection: no partner is shared, and no partner is forgotten.
+This is the whole idea of the evening. To compare two collections you need no number. You need a **pairing**, in which each thing on one side has exactly one partner on the other side, and nobody is left over. If there is such a pairing, the two collections have the **same size**. Chapter 5 calls such a rule a bijection. An attempt in which a partner is shared, or in which somebody is left over, is not a pairing.
 
-![Figure 3. Two pairings. In the first one each thing has exactly one partner. In the second one a saucer is shared and a saucer is empty.](figs/03-en.svg)
+![Figure 3. A pairing and an attempt. On the left each thing has exactly one partner. On the right one saucer holds two cups and another is empty, so this is not a pairing.](figs/03-en.svg)
 
-Counting is a special case. If you count seven spoons, you pair the spoons with the numbers 1 to 7. But a pairing also works where counting would never finish, and the porter was in need of one. He took an unpaid bill out of a drawer, where it had been for thirty years. The builder of the annex had written: *For making the annex larger than the main house by one room. One extra room, 40 crowns.* The main house also has a room for each of the numbers 0, 1, 2, 3 and so on. The porter had been looking for the extra room ever since, because he did not like to pay for something that he could not dust.
+Counting is a special case. If you count seven spoons, you pair the spoons with the numbers 1 to 7. But a pairing also works where counting would never finish, and the porter was in need of one. He took an unpaid bill out of a drawer, where it had been for thirty years. The builder of the annex had written: *For making the annex larger than the main house by one room. One extra room, 40 crowns.* The main house also has a room for each of the numbers 0, 1, 2, 3 and so on. The porter had been looking for the extra room ever since.
 
-The builder had added a proof. He paired room 0 of the main house with room 1 of the annex, room 1 with room 2, and so on. All rooms of the main house have a partner, and room 0 of the annex has none. So the annex, he wrote, is larger by one.
+The builder had added a proof. He joined room 0 of the main house with room 1 of the annex, room 1 with room 2, and so on. All rooms of the main house have a partner, and room 0 of the annex has none. So the annex, he wrote, is larger by one.
 
-Is he right? Look at the pairing before you read on.
+Is he right? Look at his attempt before you read on.
 
-Alice tried other pairings, and the bill fell to pieces.
+Alice joined the rooms in other ways, and the bill fell to pieces.
 
 | Main house | Annex | Without a partner |
 |---|---|---|
@@ -60,17 +60,17 @@ Alice tried other pairings, and the bill fell to pieces.
 | room $n$ | room $n$ | nobody |
 | room $n+1$ | room $n$ | room 0 of the main house |
 
-By the first line the annex is larger. By the third line the main house is larger, by the very same argument. In an endless house, a pairing that leaves something over proves nothing about the size. The question is whether there is *any* pairing that leaves nothing over. The second line is one, and one is enough. The two houses have the same size, and the porter wrote across the bill, in very neat letters, *Same size. Not payable.*
+By the first line the annex is larger. By the third line the main house is larger, by the very same argument. So in an endless house, an attempt that leaves a room over does not prove that the sizes differ. It shows that one house fits into the other, and no more. The question is whether *some* attempt leaves nothing over, for this is a pairing. The second line is one, and one is enough. The two houses have the same size, and the porter wrote across the bill, in very neat letters, *Same size. Not payable.*
 
-With cups this trap does not exist. If one cup is left over today, one cup is left over tomorrow, whichever way you put them down. That needs a reason too, and tale 10.2 will give it.
+With cups this trap does not exist. If one cup is left over today, one cup is left over tomorrow, whichever way you put them down. That needs a reason too, and Tale 10.2 will give it.
 
-So the rooms 1, 2, 3 and so on are only a part of the rooms 0, 1, 2, 3 and so on, and yet the part has the same size as the whole. Room 0 is missing from the part, and still the pairing of $n$ with $n+1$ leaves nobody over. We have been told since we were small that a part is smaller than the whole. But we learned it from cakes, and every cake has an end.
+So the rooms 1, 2, 3 and so on are only a part of the rooms 0, 1, 2, 3 and so on, and yet the part has the same size as the whole. We have been told since we were small that a part is smaller than the whole. We learned that from cakes, which are finite.
 
 ## A bus with a seat for each number
 
 At ten a bus stopped in the yard. It had a seat for each of the numbers 0, 1, 2, 3 and so on, and on each seat sat a passenger who wanted a room.
 
-Oliver was ready at the tube. Everybody moves one room on, one passenger goes to bed, and then everybody moves again! The porter shook his head. Each guest would have to move once for each passenger, and would drag a suitcase along the corridor for ever. A good rule sends each person only once, to a room with a number that you can name.
+Oliver was ready at the tube. Everybody moves one room on, one passenger goes to bed, and then everybody moves again! The porter shook his head. Each guest would have to move once for each passenger, and would drag a suitcase along the corridor for ever. A good rule sends each person only once.
 
 So he asked the guest of each room $n$ to move to room $2n$. Guest 3 went to room 6, and guest 500 went to room 1000. Two different guests never meet, because their doubles are different too. Now all the guests were in rooms with an even number, and each room with an odd number was free. Passenger $n$ got room $2n+1$, and the bus was empty before the soup was cold.
 
@@ -86,18 +86,18 @@ So the even numbers are as many as all the numbers 0, 1, 2, 3 and so on. The rul
 | Look up at your door and then double its number,
 | And there you may put out your slippers again.
 |
-| Three, off to six! And the guest there is leaving,
-| For six is in twelve now, and well on his way.
+| Three, off to six! And the guest there is leaving
+| For twelve with his suitcase, and well on his way.
 | No guest finds another asleep on his pillow,
-| No matter how endless the corridor may
+| And nobody asks you to move twice today.
 |
-| Appear to the guest with the heaviest luggage.
-| The odd rooms are free now. The beds have been made.
-| Good night to you all, and to nought in particular,
-| Who doubled his number, and yawned, and just stayed.
+| The odd rooms are free for the guests from the station.
+| The lamps have been lit, and the beds have been made.
+| Good night, too, to nought, where they doubled the number,
+| And looked at the door, and have yawned, and have stayed.
 :::
 
-## The cellar, a ribbon and a lamp
+## The cellar and the lamp
 
 Later the porter made his round. The annex also has a cellar, and its rooms are numbered −1, −2, −3 and so on, because the stairs go down. If he walked along the upper corridor first, he would never come to the cellar. So he went to and fro:
 
@@ -107,15 +107,13 @@ Later the porter made his round. The annex also has a cellar, and its rooms are 
 
 Room 57 is stop 114, which is two times 57. Room −57 is the stop just before that, number 113. Each room has its stop, and each stop has its room. So the whole numbers with their minus signs, which are called the integers, are no more numerous than 0, 1, 2, 3 and so on.
 
-Does this also work with things that do not stand in a row? Imagine a piece of rubber, 1 centimetre long, that is pulled evenly until it is 100 centimetres long. The point at $0{.}25$ centimetres goes to $25$, and each point $x$ goes to $100x$. No two points become one, and each point of the long piece comes from a point of the short one. So the short line has as many points as the long one.
+Does this also work with things that do not stand in a row, such as the points of a line? Professor Abel had said nothing yet. He picked up a round glass bowl, held it a finger above the floor boards and hung the porter's lantern in the middle of it. In the drawing the bowl is a half circle that stands on a straight line, and the lamp is at its centre. Each ray goes through one point of the half circle and meets the line in one point. And no point of the line is left over: draw the straight line from it to the lamp, and it crosses the half circle once.
 
-Professor Abel had said nothing yet. He picked up a round glass bowl, held it a finger above the floor boards and hung the porter's lantern in the middle of it. In the drawing the bowl is a half circle that stands on a straight line, and the lamp is at its centre. Each ray goes through one point of the half circle and meets the line in one point.
-
-![Figure 5. The lamp pairs the points of the half circle with the points of the whole line. The two ends of the rim do not belong to it, because their rays never come down.](figs/05-en.svg)
+![Figure 5. The lamp pairs the points of the half circle with the points of the whole line. The two ends of the rim do not belong to it, because their rays never come down. The dashed ray meets the line outside the picture.](figs/05-en.svg)
 
 So a half circle without its two ends has as many points as a line that never ends. And a straight strip, as long as your arm, can be bent into a half circle. That makes two pairings, first strip to bowl and then bowl to floor. One after the other they make a single pairing, so the strip without its ends has as many points as the whole line.
 
-We have used some small rules here, and each has a reason that you can see. Each collection has the same size as itself, because each thing can be its own partner. A pairing can be read from the other side: if the cups match the saucers, the saucers match the cups. And two pairings, one after the other, make a pairing. In the words of Chapter 6, "the same size" is an equivalence relation, and it sorts collections into classes. The main house, the annex, the even numbers and the integers all sit in one class.
+We have used three small rules here. Each collection has the same size as itself, because each thing can be its own partner. A pairing can be read from the other side: if the cups match the saucers, the saucers match the cups. And two pairings, one after the other, make a pairing: if each cup has its own saucer and each saucer its own spoon, then each cup has its own spoon. In Chapter 6 a relation with these three rules is called an equivalence relation, and it sorts things into classes. The main house, the annex, the even numbers and the integers all sit in one class.
 
 ## The road so far
 
@@ -128,8 +126,8 @@ The porter wrote the names of his new guests in the book, blew out the lantern a
 
 | Nobody counted the cups or the plates.
 | Each had a partner, and that was enough.
-| Two of the pairings left somebody out.
-| One of them worked, and it called the man's bluff.
+| Two of the tries had left somebody out.
+| One came out even, and called the man's bluff.
 |
 | Everyone moved, and yet nobody fell.
 | Nobody stands with his bag on the stair.
@@ -143,7 +141,7 @@ Beside the front door stood an umbrella stand with twelve holes, and there was a
 
 > **Same size.** Two collections $A$ and $B$ have the same size if there is a **bijection** from $A$ to $B$: each member of $A$ has exactly one partner in $B$, and each member of $B$ is the partner of exactly one member of $A$. We write $A\approx B$.
 >
-> **One pairing is enough.** If one pairing leaves something over, this proves nothing. Another one can still work.
+> **One pairing is enough.** If one attempt leaves something over, this does not prove that the sizes differ. Another attempt can still be a pairing.
 >
 > **An endless collection can have the size of a part of itself.** The rules $n\mapsto n+1$ and $n\mapsto2n$ show it for the numbers $0,1,2,3,\dots$
 >
@@ -153,15 +151,15 @@ The sign $\approx$ is read here "has the same size as". Between two numbers it m
 
 $$z(n)=\begin{cases}\dfrac n2&\text{if }n\text{ is even}\\[4pt]-\dfrac{n+1}2&\text{if }n\text{ is odd}\end{cases}$$
 
-And the way back shows that each integer has one stop and only one: a room $k\ge0$ is stop $2k$, and a room $k<0$ is stop $-2k-1$. For the points of a line there is also a formula without a lamp. The rule $t\mapsto t/(1+|t|)$ sends the whole line into the short piece between $-1$ and $1$.
+And the way back shows that each integer has one stop and only one: a room $k\ge0$ is stop $2k$, and a room $k<0$ is stop $-2k-1$. For the points of a line there is also a formula without a lamp. The rule $t\mapsto t/(1+|t|)$ sends the whole line into the short piece between $-1$ and $1$. Here $|t|$ is $t$ without its minus sign, so $3$ goes to $\frac34$ and $-3$ goes to $-\frac34$. The way back is $s\mapsto s/(1-|s|)$.
 
 ## Alice's notebook
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
 | Pairing | A cup on each saucer | To compare without counting |
-| Same size | There is a pairing that leaves nothing over | One word for finite and endless collections |
-| A pairing that fails | The builder's bill | It proves nothing by itself |
+| Same size | There is a pairing | One word for finite and endless collections |
+| An attempt that leaves something over | The builder's bill | It does not prove that the sizes differ |
 | Part and whole | One guest more in a full house | A warning: rules from finite things can fail here |
 | Equivalence relation | Strip to bowl, bowl to floor | To build new pairings from old ones |
 
@@ -174,7 +172,7 @@ And the way back shows that each integer has one stop and only one: a room $k\ge
 5. Oliver pairs $n$ with $3n$, for $n=0,1,2,\dots$ Many numbers are left over. Has he proved that there are more numbers than numbers?
 
 ::: {.answers}
-**Answers.** 1. "Please move 5 rooms on." The guest of room $n$ goes to room $n+5$, and the rooms 0 to 4 are free. 2. Pair $n$ with $2n+1$. Different numbers have different partners, and the odd number $m$ is the partner of $(m-1)/2$. 3. Room −10 is stop $2\cdot10-1=19$. Stop 20 is room 10. 4. For example $x\mapsto2x+3$. The way back is $y\mapsto(y-3)/2$. 5. No. He has shown that one pairing leaves something over. The pairing of $n$ with $n$ leaves nothing over.
+**Answers.** 1. "Please move 5 rooms on." The guest of room $n$ goes to room $n+5$, and the rooms 0 to 4 are free. 2. Pair $n$ with $2n+1$. Different numbers have different partners, and the odd number $m$ is the partner of $(m-1)/2$. 3. Room −10 is stop $2\cdot10-1=19$. Stop 20 is room 10. 4. For example $x\mapsto2x+3$. The way back is $y\mapsto(y-3)/2$. 5. No. He has shown that one attempt leaves something over. Join $n$ with $n$, and nothing is left over.
 :::
 
 ## History notes

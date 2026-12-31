@@ -20,8 +20,8 @@ TEXT = {
                 'A half circle on a line with a lamp at its centre. Rays go through points of the half circle to points of the line',
                 'Boxes: the pairing at the bottom, same size on it, then three examples and the three rules, and the lamp on the rules']),
     'vi': dict(
-        sign='KHU NHÀ PHỤ', small='LUÔN CÒN MỘT PHÒNG', full='KÍN PHÒNG', tube='ống nói', bench='ghế băng năm chỗ', off='bị rơi', hall='hành lang không có điểm cuối', new='khách mới', free='trống',
-        good='ghép cặp được', bad='không phải ghép cặp', shared='hai tách', empty='trống', cups='tách', saucers='đĩa', before='khách cũ, phòng cũ', after='phòng mới', bus='khách đi xe, số ghế',
+        sign='KHU NHÀ PHỤ', small='LUÔN CÒN MỘT PHÒNG', full='HẾT PHÒNG', tube='ống nói', bench='ghế băng năm chỗ', off='bị rơi', hall='hành lang không có điểm cuối', new='khách mới', free='trống',
+        good='phép ghép cặp', bad='chưa phải phép ghép cặp', shared='hai tách', empty='trống', cups='tách', saucers='đĩa', before='khách cũ, phòng cũ', after='phòng mới', bus='khách đi xe, số ghế',
         lamp='đèn', bowl='nửa đường tròn', floor='đường thẳng kéo dài mãi về hai phía', one='một tia, hai bạn cặp',
         a=('Phép ghép cặp', 'ai cũng có đúng một bạn, không ai thừa'), b=('Ba quy tắc', ['chính mình, đọc ngược,', 'làm liền nhau']),
         e=('Cùng cỡ', 'có một phép ghép cặp, một là đủ'), f=('n với n + 1', 'nhà phụ và nhà chính'), g=('n với 2n', 'khách và chiếc xe'), h=('Đi qua đi lại', 'các số nguyên'), i=('Ngọn đèn', 'thanh và đường thẳng'),

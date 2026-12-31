@@ -12,26 +12,26 @@ box, door, sheets, DARK = H['box'], H['door'], H['sheets'], H['DARK']
 
 TEXT = {
     'en': dict(
-        claim='what he says', swap='umbrella 2 and umbrella 5 change places', close='take 5 out, close hole 4', hole='hole', others='?: the other umbrellas',
+        claim='what he says', swap='umbrella B and umbrella E change places', close='take E out, close hole 4', hole='hole', others='?: the other umbrellas',
         top='13 umbrellas, 12 holes', bottom='2 umbrellas, 1 hole: impossible', step='one umbrella less, one hole less', wall='10 cm', corner='14.1 cm',
         ways=['all in one hole', 'one hole with two', 'some crowded, some empty'], stand='stand: 12 holes', hall='corridor: no last door', back='back to hole 1',
-        a=('2 things do not fit into 1 place', 'one can see it'), b=('Closing one hole', 'n + 1 in n gives n in n − 1'), c=('n + 1 things never fit into n places', 'two of them share a place'),
+        a=('2 things do not fit into 1 place', 'one can see it'), b=('Closing one hole', 'one thing less, one place less'), c=('n + 1 things never fit into n places', 'two of them share a place'),
         d=('The count', 'one heap, one number'), e=('Pigeonholes', 'socks and remainders'), f=('Full means full', 'a part is smaller'), g=('The rooms', 'are infinite'),
-        titles=['Three steps with four holes: umbrella 2 is in the last hole, it changes places with umbrella 5, and the last hole is closed',
+        titles=['Three steps with four holes: umbrella B is in the last hole, it changes places with umbrella E, and the last hole is closed',
                 'A staircase that goes down from 13 umbrellas and 12 holes to 2 umbrellas and 1 hole',
                 'A square tray cut into four squares, with five muffins. Two of them are in the same square',
                 'Three rows of twelve holes with the number of umbrellas in each hole',
                 'Left a ring of twelve holes, where the last arrow comes back to hole 1. Right a corridor whose arrows go on',
                 'Boxes: two facts at the bottom carry the claim, and the claim carries four results']),
     'vi': dict(
-        claim='điều ông ấy nói', swap='ô 2 và ô 5 đổi chỗ', close='rút ô 5 ra, đậy lỗ 4', hole='lỗ', others='?: những chiếc ô khác',
+        claim='điều ông ấy nói', swap='ô B và ô E đổi chỗ', close='rút ô E ra, đậy lỗ 4', hole='lỗ', others='?: những chiếc ô khác',
         top='13 chiếc ô, 12 lỗ', bottom='2 chiếc ô, 1 lỗ: không thể', step='bớt một chiếc ô, bớt một lỗ', wall='10 cm', corner='14,1 cm',
         ways=['tất cả trong một lỗ', 'một lỗ có hai chiếc', 'lỗ thì chen, lỗ thì trống'], stand='giá ô: 12 lỗ', hall='hành lang: không có cửa cuối', back='quay về lỗ 1',
-        a=('2 vật không vừa 1 chỗ', 'nhìn là thấy'), b=('Đậy một lỗ', 'từ n + 1 vào n ra n vào n − 1'), c=('n + 1 vật không bao giờ vừa n chỗ', 'có hai vật phải chung chỗ'),
+        a=('2 vật không vừa 1 chỗ', 'nhìn là thấy'), b=('Đậy một lỗ', 'bớt một vật và bớt một chỗ'), c=('n + 1 vật không bao giờ vừa n chỗ', 'có hai vật phải chung chỗ'),
         d=('Phép đếm', 'một nhóm, một số'), e=('Nguyên lý Dirichlet', 'tất, số dư, bánh'), f=('Kín là kín', 'phần thì nhỏ hơn'), g=('Các phòng', 'là vô hạn'),
-        titles=['Ba bước với bốn lỗ: ô 2 ở lỗ cuối, nó đổi chỗ với ô 5, rồi lỗ cuối bị đậy lại',
+        titles=['Ba bước với bốn lỗ: ô B ở lỗ cuối, nó đổi chỗ với ô E, rồi lỗ cuối bị đậy lại',
                 'Cầu thang đi xuống từ 13 chiếc ô và 12 lỗ đến 2 chiếc ô và 1 lỗ',
-                'Khay vuông chia thành bốn ô vuông, trên khay có năm chiếc bánh. Hai chiếc nằm trong cùng một ô',
+                'Khay vuông chia thành bốn mảnh vuông, trên khay có năm chiếc bánh. Hai chiếc nằm trong cùng một mảnh',
                 'Ba hàng mười hai lỗ, trong mỗi lỗ ghi số ô',
                 'Bên trái là vòng tròn mười hai lỗ, mũi tên cuối quay về lỗ 1. Bên phải là hành lang có các mũi tên đi tiếp mãi',
                 'Các ô: dưới cùng là hai điều đỡ mệnh đề chính, và mệnh đề ấy đỡ bốn kết quả']),
@@ -48,7 +48,7 @@ def umbrella(s, x, y, words, colour=BLUE):
 
 def closing(t, num):
     s = Sheet(700, 250)
-    states = [('?', '5', '?', '2'), ('?', '2', '?', '5'), ('?', '2', '?', None)]
+    states = [('?', 'E', '?', 'B'), ('?', 'B', '?', 'E'), ('?', 'B', '?', None)]
     for k, (state, title) in enumerate(zip(states, (t['claim'], t['swap'], t['close']), strict=True)):
         x0 = 16 + k * 236
         words = title.split(' ')
@@ -64,7 +64,7 @@ def closing(t, num):
             if u is None:
                 s.path(f'M{x - 22} 153h44c-6 9 -38 9 -44 0z', '#fff', INK, 1.6)
             else:
-                umbrella(s, x, 172, u, ORANGE if u == '5' else BLUE if u == '2' else GREY)
+                umbrella(s, x, 172, u, ORANGE if u == 'E' else BLUE if u == 'B' else GREY)
         s.rect(x0, 162, 198, 30, '#cbb08a', DARK, 1.6, r=5)
         for i in range(4):
             s.text(x0 + 24 + i * 50, 183, i + 1, size=15, bold=True)
