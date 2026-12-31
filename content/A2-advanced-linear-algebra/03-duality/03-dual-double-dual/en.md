@@ -1,212 +1,158 @@
 ---
 title: Who Reads Whom?
+form: 2
+quote: "The gauge says it has read the push. The push says the same about the gauge. Overtime was paid to both."
+by: "Wage slip at the Dark Works"
 ---
 
-::: sofar
-**The story so far.** The gauges of the pump have labels, and two of them count how often somebody has pulled a lever. This cost a night and a lot of oil. On Friday at noon the inspector should come and read the wall. It is Thursday, half past five in the morning, and he stands in the door and asks for number 19.
+The book of the meter reader weighs as much as a paving stone, and it has fallen from the ladder only once. That was on the third evening. It turned over twice in the air and came down flat on Oliver's sandwich.
+
+Oliver pulled it off and began to wipe the butter from the page. He held the book on its side, for the sandwich was still sticking to one corner, and so he read the page on its side too. "Here it says that a push went along the wall and looked at the gauges," he said.
+
+"The gauges look at the pushes," said the meter reader from above. He has done this work for thirty years.
+
+But it was written there, and the numbers were all in their places. Who had read whom?
+
+## The page on its side
+
+This is the page as the meter reader wrote it. Each row belongs to a gauge, and each column to a push that somebody made on that day.
+
+| Gauge | $(1,1)$ | $(3,1)$ | $(2,-1)$ |
+|---|---:|---:|---:|
+| $x+2y$ | 3 | 5 | 0 |
+| $x-y$ | 0 | 2 | 3 |
+| $x$ | 1 | 3 | 2 |
+
+Read a row, and a gauge stands still while the pushes pass by. That is the work of a gauge. But now read a column, for example the one in the middle. There the push $(3,1)$ stands still, and the gauges pass by: 5, 2, 3. For each gauge there is one number.
+
+![Figure 1. The same nine numbers. Left, a row belongs to a gauge. Right, the page lies on its side, and a row belongs to a push.](figs/01-en.svg)
+
+Think of an inspector who goes along the wall with one push in his pocket. At each gauge he makes his push, writes down the number, and goes on. Then *he* is an instrument. One puts in a gauge, and a number comes out. The inspector with the push $v$ is called the **evaluation** at $v$, and one writes
+
+$$\operatorname{ev}_v(\varphi)=\varphi(v)$$
+
+It is the same number on both sides. The left side says that the push reads the gauge, and the right side says that the gauge reads the push.
+
+Is the inspector also fair to sums? In the first tale two gauges were wired to one dial. From $x+2y$ and $x-y$ comes $2x+y$. For his push $(3,1)$ the inspector finds $6+1=7$ there, and this is $5+2$. It had to be so, because the wired dial shows the sum by its construction. In the same way he finds three times the number at a gauge that is geared up three times. So an inspector is a linear functional too. He only doesn't live on the space of the pushes. He lives on the space of the gauges.
+
+The functionals on $V$ form the dual space $V^{*}$. This is a vector space like any other, so it has a dual space again. It is called the **double dual** and written $V^{**}$. The inspectors live there.
+
+One can draw an inspector exactly as we drew a gauge. We need a plane in which each *point* is a gauge: the gauge $ax+by$ stands at the point $(a,b)$. The inspector with the push $(3,1)$ finds the number $3a+b$ there. So he is a stack of parallel lines, and this time the gauges lie on them.
+
+![Figure 2. In this plane each point is a gauge. The push (3, 1) has become a stack of lines: gauge x + 2y lies on line 5, gauge x − y on line 2 and gauge x on line 3.](figs/02-en.svg)
+
+::: {.verse}
+**Two in a Mirror**
+
+| The gauge said, "I have measured you."
+| The push said, "I have measured *you*."
+| They put their numbers in a row,
+| And both had written down a two.
 :::
 
-"She is," said Isolka, and she pointed with her cloth. "I'm only the ladder."
+## Does an inspector ever lose his push?
 
-Number 19 hung in the lowest row, between a gauge that nobody ever noticed and a pipe. It had a thin black rim. Its label said *1, −2*, and Alice had scratched that in herself. It showed nought.
+Two different pushes make two different inspectors. For our machine this is quickly seen. If two pushes give the same number at every gauge, then also at the gauges $x$ and $y$, and those show the two handles themselves. In any other space one can argue like this. Let $u$ and $v$ be different. Then $u-v$ is not the vector 0, so one can take it as the first vector of a basis. The first gauge of the dual basis shows 1 for it. This gauge tells $u$ and $v$ apart, because its two readings differ by 1.
 
-Irmirk, Inspector of Gauges, put his black case on the floor, looked for a dry place for his hat, and kept it on. He blew his nose. Then he took a book out of the case, grey, thin, and very clean.
+The other question is harder. Is there perhaps an inspector who carries no push at all and still gives fair answers? Suppose that a stranger comes along the wall. We can ask him about each gauge, but we can't look into his pocket. We ask about $x$, and he says 5. We ask about $y$, and he says 1. Then we know the rest, because he is fair: about $ax+by$ he must say $5a+b$. But that is exactly what the push $(5,1)$ says. So this is the push in his pocket.
 
-"The Office's *Book of Right Readings*," he said. "Here stands for each gauge of this pump what it has to show. Twenty-three numbers. For number 19 it is three. Last December it showed two. This I could not forget all year."
+It works like this in every space of finite dimension. There, $V$ and $V^{*}$ have the same dimension, and so have $V^{*}$ and $V^{**}$. The inspectors need no more room than the pushes, different pushes make different inspectors, and so no inspector is left over. Each one is a push. One therefore stops making a difference and writes $V^{**}=V$.
 
-"One too little," said Isolka. "She's never harmed anybody."
+## Two clerks in the office
 
-"It shows nought now," said Oliver, who was sitting on the lowest step with one shoe on.
+Oliver was pleased, and he went one step further. "The gauges have the same dimension as the pushes," he said, "so the gauges are just pushes too."
 
-"Even worse," said Irmirk. He took a red slip out of his waistcoat and stuck it on number 19. Then he looked at the gauge beside it, and into the book, and he became quite still. He looked at the next one.
+He had said that before, with a piece of chalk. Now the professor sent him to the office, where two clerks sit back to back. The first one has a list of rods, and the second one has another. The task was the same for both: "Please write down the gauge that belongs to the push $(1,0)$."
 
-"But they *all* show nought," he said.
+The first clerk uses the plain rods $(1,0)$ and $(0,1)$. Their dual basis is $x$ and $y$. Our push is his first rod, so he wrote the first gauge: $x$.
 
-"The pump's off," said Dunmirra.
+The second clerk uses the rods $b_1=(2,1)$ and $b_2=(1,1)$ with the gauges $\varphi_1=x-y$ and $\varphi_2=-x+2y$. For him the push is $b_1-b_2$. So he wrote $\varphi_1-\varphi_2=(x-y)-(-x+2y)=2x-3y$.
 
-"That is not in the book." He sneezed. "In the book stand the right readings. It says nothing about pumps. Whatever does not read right comes down. That is new, since this year." And he began to stick on red slips, one after another, neatly and quite straight. One could see that he did not enjoy it. After the sixteenth slip Isolka stood still in front of the ladder, so that he could not push it on.
+![Figure 3. Two clerks, one push, two answers. Each one worked without a mistake.](figs/03-en.svg)
 
-![Figure 1. Thursday, half past five. The book has a right reading for each gauge, and all the gauges show nought.](figs/1-inspector.svg)
+The clerks compared their papers and turned pale. They asked for the right answer. But there isn't one. Each choice of a basis gives a match between $V$ and $V^{*}$ that loses nothing, and each choice gives another match. Nobody can say which gauge belongs to a push as long as nobody says which basis is meant.
 
-## Last December
+Then the professor gave them the second task: "Write down the inspector who belongs to the push $(1,0)$." Both wrote the same line: he says $a$ for the gauge $ax+by$. For the inspector is made by the rule "take the reading at this push", and in this rule no rod occurs.
 
-"What was it like last year?" asked Alice.
+| From | To | Same dimension? | Does one need a basis for the match? |
+|---|---|---|---|
+| pushes $V$ | gauges $V^{*}$ | yes | yes, and each basis gives another match |
+| pushes $V$ | inspectors $V^{**}$ | yes | no, the rule is $\operatorname{ev}_v(\varphi)=\varphi(v)$ |
 
-"Last year it was excellent," said Irmirk. "All of them were right, except number 19. I praised this wall in my report. In the years before, I must say, hardly anything was right. Some years one gauge, some years two. I wrote it down each time. The Office never answered."
+Mathematicians call a match of the second kind **natural**. The word means that it is made by the thing itself and not by somebody's choice.
 
-"And what did you do differently last December?" Alice asked Isolka.
+![Figure 4. The road from V to its dual space needs a basis, and so does the next one. The road at the bottom goes straight to the double dual and needs none.](figs/04-en.svg)
 
-Isolka thought. "Nothing. I wiped." She wiped. "Only the pump was stuck. For a whole week. The oil was so thick with the cold that neither lever moved."
+## A film and a spectator
 
-"And where did it stand?"
+The same table on its side stands behind many recommendations. Describe a film by two numbers, for example 3 good jokes and 1 chase. Describe a spectator by two numbers too: he gives 2 points for each joke and 1 for each chase. Then this film gets $2\cdot3+1\cdot1=7$ points from him.
 
-"I don't look at dials," said Isolka. "I look at gauges."
+Who has judged whom? For the cinema the spectators are gauges, and the films pass by. For the maker of the film it is the other way round. His film is the inspector, and he sends it past the spectators to learn who would like it. Programs that suggest films work with such lists, only longer ones. They guess the numbers from old votes. The table of all points can be read by rows and by columns, and no reading is the more correct one.
 
-Oliver put on his second shoe, but on the wrong foot, because he was looking at the book. *Red rim*, it said there. *Three. Green rim. Minus two. Number 7. Six.*
+## An inspector without a push
 
-"May I?" he asked, and he did not wait. "This isn't what they *have* to show. This is what they showed." He turned the page. "Somebody has stood here with a pencil, forty years ago or so, and has written the whole row down. On one morning. And on that morning the pump stood somewhere."
+On the endless shelf the story has another end. Here $V$ is the space of all polynomials. In the last tale we met its coefficient gauges, one for each power, and the gauge $\sigma$ that shows the sum of all coefficients. No mixture of the others makes $\sigma$. So the coefficient gauges and $\sigma$ together are independent, and they are part of a basis of $V^{*}$. This last step we take on trust. It is the promise from Chapter 1 that each independent family can be extended to a basis.
 
-"The book does not say where," said Irmirk.
+Now one may choose the answers of an inspector freely on such a basis. Let $\theta$ (say "theta") say 0 for each coefficient gauge, 1 for $\sigma$, and 0 for all the rest. Which polynomial does he have in his pocket? All its coefficients must be 0, because he says so. So it is the polynomial 0. But then the sum of the coefficients is 0 too, and he says 1.
 
-"No," said Oliver. "It thinks that this doesn't matter."
+![Figure 5. The inspector says 0 for each single coefficient and 1 for their sum. No polynomial can do that.](figs/05-en.svg)
 
-The book holds twenty-three numbers, but no word about the pump. Can one find out from it where the two dials stood? And how many of the numbers does one need for that? The play has six gauges and three books. Try it before you read on.
+So his pocket is empty. On an endless shelf the vectors are still inspectors, and different ones are different, but there are more inspectors than vectors. The same happens in each space of infinite dimension. Nobody can write down $\theta$ completely, by the way. We know that he exists only because of the promise about bases.
 
-::: {.play #right-readings}
-![](figs/play-still.svg)
+## The road so far
 
-**The pump inside the book.** Under each gauge stands the number that the book gives it. Turn the two dials until the gauges agree with the book. In the first two books one number is a misprint, so five gauges are enough. The third book is a strange one, and perhaps there is no pump in it at all. On paper: red is left take away right, and the book says 3. The gauge *3, 0* is three times left, and the book says 12. Where do the dials stand?
+![Figure 6. From a book on its side to an inspector with an empty pocket.](figs/06-en.svg)
+
+The professor paid for a new sandwich. The meter reader took his book back, looked for a long time at the turned page, and then drew a small arrow in each of its two margins.
+
+::: {.verse}
+**Overtime**
+
+| The rows were paid for looking down,
+| The columns looked across.
+| They did the very same nine sums
+| And split them, without loss.
 :::
 
-Oliver did it with the levers, because he now trusted the red gauge and the green one more than anybody else. "Red three, green minus two," he said. "That's three times red, and green back twice." Dunmirra put a bucket under the pump, just in case, and he pulled. Two and one, four and two, six and three. Then he pushed. The dials went to five and two, and then to four and one.
-
-"Four and one," said Alice at the same moment. She had not looked at the pump. She was sitting on the inspector's case with a strip of tin. "I did it without levers. Red and green together, that's nought of the left one and one of the right one. So the right dial is three take away two. One. And red says that the left one is three more."
-
-"That's the same," said Oliver.
-
-"It has to be. It's the same morning," said Alice.
-
-Isolka went along the row and read, and Irmirk held the book very close to his eyes. "Number 7, six," she read. "Six," said Irmirk. "Number 12, twelve." "Twelve." "Number 16, eleven." "Eleven." After each one he took off a slip, folded it, and put it back into his waistcoat. His hands had become quicker.
-
-"Number 19," read Isolka. "Two."
-
-"Three," said Irmirk.
-
-![Figure 2. The pump stands on 4 and 1. Six gauges, and under them the numbers of the book. Five agree.](figs/2-book.svg)
-
-## You are a pump
-
-"It is as I said," said Irmirk. He was a little sorry about it. "Twenty-two right ones, and number 19."
-
-Oliver looked at him from the side, and then he looked at the book, and then at him again.
-
-"You go along the wall," he said slowly, "and for each gauge you've got a number. Seven, six. Red, three."
-
-"That is my profession."
-
-"The pump does just that. It stands there, and each gauge gets its number from it." He was talking faster now. "I always thought that the gauges read the pump. But one can say it the other way round too. The pump reads the gauges! One hangs up a gauge, any gauge, even one that hasn't been built yet, and the pump says a number to it." He drew a breath. "With your book you do the same as a pump. You *are* a pump. You're a pump at four and one."
-
-Nobody had ever said that to Irmirk. He looked down at his waistcoat.
-
-"At four and one," he said.
-
-"And the red one and the green one are quite equal for that," said Alice. "I took them because they're so handy. With number 7 and number 12 you'd be at four and one as well."
-
-"You needn't have any levers at all," said Oliver. "Last night I changed one lever, and at once two gauges were wrong. But nobody can make the inspector wrong. You just put the pump there and read."
-
-Professor Abel had been drawing on the floor for some time, on the last dry patch. It was a table. On the left stood the gauges, one below the other. On top stood the settings, one beside the other.
-
-![Figure 3. Each line is a gauge, and each column is a setting. The yellow column is the inspector.](figs/3-table.svg)
-
-"If you go along a line, one gauge reads all the settings," he said. "If you go down a column, one setting reads all the gauges. Where they cross there's a number, and one can't see on it who has read whom."
-
-"Then neither of them is the boss," said Alice.
-
-"That will be a blow for the Office," said the professor.
-
-## Number 19
-
-"All the same, there stands a three," said Irmirk. "I cannot simply agree with a gauge. A book is a book."
-
-"Could you read green once more?" said Isolka. She had said nothing for a while. She held one finger on the glass of number 19 and one on the glass of the green one, quite lightly, as one feels a pulse. "And you, please, turn at something. No matter what."
-
-Oliver turned. The two hands moved. When the green one went a bit to the left, number 19 went just as much to the right. He turned back, and they swapped.
-
-"They've done this for thirty years," she said. "When one of them trembles that way, the other one trembles this way. I always thought that they had quarrelled."
-
-Alice held the two labels next to each other. *−1, 2* and *1, −2*.
-
-"She's the green one, turned round," she said. "Whatever green says, she says the opposite. For every setting." Then she looked at the inspector. "What does your book say about green?"
-
-"Minus two," read Irmirk. And after a long time: "Oh."
-
-"There's no setting where green shows minus two and she shows three," said Oliver. "The pump can stand wherever it likes. If somebody reads like that, he isn't a pump. He isn't anywhere."
-
-"Except if it is a two," said Irmirk.
-
-"Then he's at four and one, together with everybody else."
-
-Irmirk took a pencil out of his waistcoat, a very short one. He held it over the book, and it trembled like the hand of a gauge. In forty years nobody had ever written into the Book of Right Readings. He crossed out the three. He wrote a two beside it, and the date, and a small *I*.
-
-"Thirty-nine reports," he said. "And nearly everything that I complained about was right." He took the slip off the glass himself, and because something of the glue had stayed there, he breathed on it and wiped it with his handkerchief.
-
-"Other cloth," said Isolka, but she let him.
+One page of the book has almost nothing but zeros. Oliver wanted to tear it out, since it says nothing. "Leave it," said the meter reader. "That one describes a place where I have never been." What can one learn from gauges that show nothing at all?
 
 ## The mathematical secret
 
-A gauge $f$ takes a setting $\mathbf v$ and makes the number $f(\mathbf v)$ out of it. If one holds the setting still and lets the gauges walk past, then it is the setting that takes a gauge and makes a number:
+> **Double dual.** Let $V$ be a vector space over a field $F$. Its double dual is $V^{**}=(V^{*})^{*}$, the space of the linear functionals on $V^{*}$.
+>
+> **Evaluation.** For $v$ in $V$, the map $\operatorname{ev}_v:V^{*}\to F$, $\operatorname{ev}_v(\varphi)=\varphi(v)$, is linear, so it lies in $V^{**}$. The map $E:V\to V^{**}$, $E(v)=\operatorname{ev}_v$, is linear too.
+>
+> **One to one.** For each $V$ the map $E$ is one to one: for each $v\neq0$ there is a $\varphi$ in $V^{*}$ with $\varphi(v)\neq0$.
+>
+> **Finite dimension.** If $V$ has finite dimension, then $E$ is an isomorphism. It is defined without a basis, and one writes $V^{**}=V$.
+>
+> **Infinite dimension.** If $V$ has infinite dimension, then $E$ is not onto.
 
-$$\hat{\mathbf v}(f)=f(\mathbf v)$$
+The two stars in $V^{**}$ say: take the dual space, and then the dual space of that. $\operatorname{ev}_v(\varphi)$ is read "evaluation at $v$, applied to phi".
 
-This reader $\hat{\mathbf v}$ is fair too. For two gauges together it says the sum of what it says for each of them, $\hat{\mathbf v}(f+g)=\hat{\mathbf v}(f)+\hat{\mathbf v}(g)$, because that is how gauges are added. So it is a linear functional on the space $V^*$, a gauge for gauges. All such readers together are the **double dual** $V^{**}$.
+## Alice's notebook
 
-There are two things to say about it. Two different settings are two different readers, for there is always a gauge that tells them apart. And if the machine has finitely many dials, then **every fair reader is a setting**. For $V^*$ has as many dimensions as $V$, and $V^{**}$ has as many as $V^*$. So there is no room for other readers. That is why Oliver could find the pump in the book, and why a book that is not fair has no pump in it.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Evaluation at $v$ | An inspector with one push in his pocket | To turn a vector into a functional |
+| Double dual | The book on its side | To exchange the parts of gauge and push |
+| One to one | Some gauge always sees the difference | To test whether two vectors are equal |
+| $V^{**}=V$ | The pocket is never empty | To read a theorem again with $V$ and $V^{*}$ exchanged |
+| $V$ and $V^{*}$ | Two clerks with two answers | Not to match them without naming a basis |
+| Endless shelf | The inspector with an empty pocket | To know where the equality ends |
 
-And one needs no levers. A setting has no gauge of its own as long as nobody has chosen levers. With the plain levers $(1,0)$ and $(0,1)$ one would give $(4,1)$ the gauge with the label $4,1$. With the red lever and the green one, $(4,1)$ is three red and two green back, and one would give it three red gauges and two green ones back:
+## Think about it
 
-$$3\cdot(1,-1)-2\cdot(-1,2)=(5,-7)$$
+1. The inspector with the push $(1,2)$ comes to the gauge $3x-y$. What does he write? Name another gauge for which he writes the same.
+2. A stranger says 4 about the gauge $x+y$ and 2 about the gauge $x-y$. Which push does he carry?
+3. A third clerk uses the rods $(1,0)$ and $(0,-1)$. Which gauge does he write for $(1,0)$, and which one for $(0,1)$? With which clerk does he agree?
 
-That is another gauge. But the reader of $(4,1)$ is the same in both cases, because one only puts the pump there and reads. Mathematicians call such a thing **natural**, and they mean just that: nobody has chosen anything.
-
-## Puzzles
-
-1. In the book of another works, red shows 1 and green shows 2. Where does the pump stand? What must the book say for number 7 and for number 19?
-2. A page has got wet. One can still read that the gauge *3, 0* has 12 and that the gauge *3, −1* has 11. Is that enough to find the pump?
-3. Isolka says: "Once all twenty-three gauges showed nought, and the pump did not stand on nought and nought." Can that be?
-
-::: answers
-**1.** Red and green together are the right dial, so it stands on 3. Red says that the left one is one more, that is 4. Number 7 has $4+2\cdot3=10$, and number 19 has $-2$. **2.** Yes. The left dial is on $12:3=4$, and the right one on $12-11=1$. **3.** No. The gauge *3, 0* shows nought only if the left dial stands on nought. And then red shows nought only if the right one does so too. For each setting except this one there is a gauge that notices it.
+::: {.answers}
+**Answers.** 1. He writes $3\cdot1-2=1$. The gauge $x$ also gives him 1, and so does each gauge $ax+by$ with $a+2b=1$. 2. The two gauges add up to $2x$, so $2x=6$ and $x=3$. Their difference is $2y=2$, so $y=1$. He carries $(3,1)$. 3. His dual basis is $x$ and $-y$. For $(1,0)$ he writes $x$. The push $(0,1)$ is $-1$ times his second rod, so he writes $-1\cdot(-y)=y$. He agrees with the first clerk on all pushes, although his rods are different. So different bases may give the same match, but they need not.
 :::
 
-## Where the story is not quite true
+## History notes
 
-An office that hangs its gauges by a book without a setting would have noticed it after one year, one hopes. And a real gauge never reads quite right, so a real inspector asks how large the error may be. What Oliver says about the pump is exactly true. But it is true only because the pump has two dials, or eight, or a thousand. If a machine had endlessly many dials, then there would be fair readers that are no setting at all.
+**The professor of the art trade.** People could see that a construction does not depend on a choice long before they had a word for it. In 1942 Samuel Eilenberg and Saunders Mac Lane gave a meaning to "natural isomorphism", and in 1945 they published the general theory of categories. MacTutor reports that Eilenberg had a second life as a collector and dealer of art from South and Southeast Asia, and that people in that trade knew him as "Professor". In 1987 he gave a large part of his collection to the Metropolitan Museum in New York. The museum in turn gave money for a visiting professorship in mathematics at Columbia University.
 
-## On the landing
-
-They drank tea on the stairs, because it was dry there. Irmirk drank his standing. On the inside cover of the grey book there was a small verse, in the same thin writing as the numbers. He had always taken it for a joke of the bookbinder.
-
-::: verse
-| The row said, "I am reading you."
-| The column said, "I, you."
-| One number stood where both lines crossed,
-| and it was read by two.
-:::
-
-"Whoever wrote that knew that he'd left out the setting," said Alice.
-
-"Or he wanted to see how long we would need," said Irmirk. He counted on his fingers. Then he put down the cup, opened the case, and took out a second sheet.
-
-"Now to the room," he said. "Sixteen gauges, and nobody has ever been inside. In my notes it says that five of them have shown nought. Always. For forty years." He was an exact man, and he did not like what he had to say next. "Those are dead."
-
-Behind the wall something hummed, and five hands did not move.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was it? · The professor with two collections**
-
-Samuel Eilenberg was known in New York twice over. Among mathematicians Eilenberg was famous for a new language. In 1942 Eilenberg and Saunders Mac Lane introduced the terms *functor* and *natural isomorphism*, and in 1945 they added *category* and *natural transformation*. So "natural", in the sense of Alice and the inspector, has had an exact meaning since then. Art collectors knew nothing of this. Among them Eilenberg was called "Professor", and what counted was one of the most important collections of Southeast Asian art in the world. In 1987 a large part of it went to the Metropolitan Museum as a gift. The museum then gave a good deal of money for a visiting professorship in mathematics.
-
-*Source: MacTutor History of Mathematics, "Samuel Eilenberg", with a quotation from Hyman Bass.*
-:::
-
-::: card
-**How it happened · A ducat for each mistake**
-
-Before there were computers, one looked up a logarithm in a book, and one misprint could spoil a whole calculation. Jurij Vega came from a village in Slovenia and taught mathematics to the artillery in Vienna. In 1783 Vega published a first book of tables, which should be cheap and very exact. The soldiers of the school had helped to calculate them. Vega was so sure of the numbers that there was a reward: a gold ducat for every mistake that somebody found. The main table had the logarithms of all numbers from 1 to 100,000, to seven places. Two hundred years later Slovenia put a picture of Vega on a bank note, the one of 50 tolars.
-
-*Source: MacTutor History of Mathematics, "Jurij Vega".*
-:::
-
-::: links
-**Next tale:** 3.4, *A Room Described from Outside*, where five gauges say nothing, and Alice listens to them.
-
-**Look back:** 3.2, *One for Its Own, Nought for the Rest*, where one lever makes two gauges wrong. And A1 5.5, *The Postman with Two Maps*, where the numbers of a house depend on the map and the house does not.
-
-**A postcard from the station N7** (Functional Analysis): *"Dear Oliver, our machine has endlessly many dials, and we have fair readers that are no setting. Where each one is a setting, we call the machine reflexive and charge more. Edmund & Sons, Endless Branch."*
-
-**In the Math3 Handbook:** A2, section 3.3, definition `def:dual-evaluation-map`, proposition `prop:dual-evaluation-injective`, theorem `thm:dual-double-dual`, example `ex:dual-iso-depends`, proposition `prop:dual-double-dual-infinite`.
-:::
+*Source: MacTutor History of Mathematics Archive, "Samuel Eilenberg".*
