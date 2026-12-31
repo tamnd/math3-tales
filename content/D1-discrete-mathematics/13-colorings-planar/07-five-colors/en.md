@@ -32,21 +32,21 @@ Then the pebbles came back in the opposite order. The last one in was K, so K ca
 
 ![Figure 2. On the left all islands but K are in the pocket. In the middle four are back. On the right A comes back last and gets yellow.](figs/02-en.svg)
 
-This works with each map. An island goes into the pocket only when it has at most five bridges, and when it comes back it has the same ones. So at most five buckets are blocked. **With six buckets one of them is always free, and so six are enough for each map without crossings**, with a thousand islands or a million.
+This works with each map. An island goes into the pocket only when it has at most five bridges, and when it comes back it has the same ones. So at most five buckets are blocked. **With six buckets one of them is always free, and so six are enough for each map without crossings.**
 
-"So he buys the violet one," said Oliver. The woman nodded. She liked this boy.
+"So he buys the violet one," said Oliver. The woman nodded.
 
 ## Five neighbours, five colours
 
-But Alice had not finished. When does an island that comes out of the pocket need the sixth bucket? Not if it has four bridges or fewer. Not if two of its neighbours have the same colour either, because then they block only four buckets together. There is a single bad case: exactly five neighbours, and all five buckets among them.
+But Alice had not finished. When does an island that comes out of the pocket need the sixth bucket? If it has four bridges or fewer, at most four buckets are blocked, and one of the five is free. If it has five neighbours and two of them have the same colour, again only four buckets are blocked. So there is a single bad case: five neighbours in five different colours.
 
 She drew one. Island N is in the pocket. Around the empty place lie A, C, E, F and G, in this order, in red, white, blue, yellow and pink. North of them are four more islands K, L, M and S. Nine islands are painted, and N finds nothing free.
 
 ![Figure 3. The bad case. N comes out of the pocket, and all five buckets are blocked.](figs/03-en.svg)
 
-If only A were not red! So she wanted to paint A blue. Then K, which is blue, would have to become red. Then L, which is red, would have to become blue. She put her finger on each of these islands, and after L it was over, because no blue island hung on L. The other islands do not care. They are white, yellow or pink, and nothing changes for them when red and blue change places.
+If only A were not red! So she wanted to paint A blue. Then K, which is blue, would have to become red. Then L, which is red, would have to become blue. She put her finger on each of these islands, and after L it was over, because no blue island hung on L. Nothing happens to the other islands. They are white, yellow or pink, and nothing changes for them when red and blue change places.
 
-An island and all others that one can reach from it while one steps only on red and blue islands form a **chain** of red and blue. **On a whole chain one can swap the two colours, and the painting stays correct.** Within the chain red and blue still take turns. And a neighbour of the chain that does not belong to it is neither red nor blue, or else it would belong to it.
+Start at an island and step only on red and blue islands. All the islands that one can reach in this way form a **chain** of red and blue, together with the one where one started. **On a whole chain one can swap the two colours, and the painting stays correct.** Within the chain red and blue still take turns. And a neighbour of the chain that does not belong to it is neither red nor blue, or else it would belong to it.
 
 After the swap A is blue. E is blue too, but it was so already. So nobody next to N is red any more, and N gets red.
 
@@ -58,7 +58,7 @@ The woman looked at the drawing for a while. Then she took the pencil and drew a
 
 That was not nice of her, but it was allowed. No bridge crosses another one. Now the chain from A goes on from L to E. If one swaps it, A becomes blue, but E becomes red, and N has a red neighbour as before. The trick is broken.
 
-Oliver was on the side of violet until he saw what the chain looked like. It goes from A over K and L to E, and from there one can walk over N back to A. That is a ring. "She has built a fence," he said. "And C is inside."
+Oliver was on the side of violet until he saw what the chain looked like. It goes from A over K and L to E, and from there one can walk over N back to A. That is a ring. "You have built a fence," he said to her. "And C is inside."
 
 C is white, F is yellow, and the fence stands between them, because on the way around N the island C lies on one side between A and E, and F on the other. Take the chain of white and yellow that starts at C. It has C, M and S. Can it ever reach F? It would have to get past the fence. It cannot step on an island of the fence, because those are red and blue, and N is not painted yet. It cannot go over a bridge of the fence either, because no bridge crosses another one. So it stays inside. Now one swaps white and yellow on this chain, F keeps its yellow, and white is free for N.
 
@@ -72,9 +72,12 @@ C is white, F is yellow, and the fence stands between them, because on the way a
 
 ![Figure 5. The fence A, K, L, E, N is closed. The chain from C is locked in, and one can swap white and yellow there.](figs/05-en.svg)
 
-It does not matter how large the map is and what the chains look like. Either the red and blue chain from A does not reach E. Then one swaps it, and red is free. Or it does reach E. Then it is a fence between C and F, one swaps the white and yellow chain from C, and white is free. There is no third case.
+Does that work on each map? Whenever an island comes back and finds all five buckets blocked, we can call it N, and its neighbours in their order A, C, E, F, G. Then we ask one question: does the red and blue chain from A reach the island E?
 
-So the pocket works with five buckets as well. Each island that comes back finds a bucket, sometimes after a swap. **Five buckets are enough for each map that can be drawn without crossings.** At ten minutes to six the woman picked up her violet bucket again. She was not angry. There are also people who paint garden chairs.
+- **It does not.** Then we swap this chain. A becomes blue, E stays blue, and red is free for N.
+- **It does.** Then this chain and N make a fence, with C on one side and F on the other. So the white and yellow chain from C does not reach F. We swap that chain. C becomes yellow, F stays yellow, and white is free for N.
+
+So the pocket works with five buckets as well. Each island that comes back finds a bucket, sometimes after a swap. **Five buckets are enough for each map that can be drawn without crossings.** At ten minutes to six the woman picked up her violet bucket again and went back to the shop.
 
 ::: {.verse}
 **The Island in the Pocket**
@@ -86,8 +89,8 @@ So the pocket works with five buckets as well. Each island that comes back finds
 |
 | And if the chain closes, it stands like a wall,
 | And yellow and white cannot cross it at all.
-| They swap on the one side, and nobody minds,
-| And white is the bucket the last island finds.
+| Inside, where was white, there is yellow to see,
+| And white for the last of the islands is free.
 :::
 
 ## Countries have the same trouble
@@ -96,13 +99,13 @@ In a school atlas countries are painted, and two countries with a common border 
 
 ![Figure 6. A map with six countries, and the dots and lines that belong to it. The letters are the colours.](figs/06-en.svg)
 
-Can one save the pink bucket as well? Three are not enough for all maps, because four islands that are all joined need four. With four buckets the bad case looks different, and sometimes one has to swap two chains one after the other. The first swap can tear a hole in the fence on which the second relies. Four are enough too, but all known proofs use a computer.
+Can one save the pink bucket as well? Three are not enough for all maps, because four islands that are all joined need four. Four are enough too, but all known proofs use a computer. Our way does not give it. With four buckets one sometimes has to swap two chains, one after the other. The first swap can give a new colour to an island of the fence that keeps the second chain in. Then the fence has a hole, and the second swap can spoil the painting.
 
 ## The road so far
 
 ![Figure 7. From the island in the pocket to five buckets.](figs/07-en.svg)
 
-In the evening fog came up from the sea, so thick that the painter had to feel for his own shed. On such evenings the colours of the islands are of no use to anybody, because one sees only the bridge under one's feet. The postman once walked to the lighthouse in his slippers. So the town would like to have painted bridges, and nobody may find two bridges of the same colour where he stands. On the market island seven bridges begin. Will seven colours do for the whole town?
+In the evening fog came up from the sea, so thick that the painter had to feel for his own shed. On such evenings the colours of the islands are of no use to anybody, because one sees only the bridge under one's feet. The postman, who has to go over the outer islands to the lighthouse, would like to have painted bridges, and nowhere may two bridges of the same colour meet. On the island with the fish market seven bridges begin. Will seven colours do for all the outer islands?
 
 ## The mathematical secret
 
@@ -112,7 +115,7 @@ In the evening fog came up from the sea, so thick that the painter had to feel f
 >
 > **Chain:** in a coloured graph, a dot of colour $a$ or $b$ together with all dots that one can reach from it through dots of the colours $a$ and $b$. One may swap $a$ and $b$ on a whole chain. It is called a **Kempe chain**.
 >
-> **Five colours:** suppose that the dot $w$ comes back and has neighbours $v_1,v_2,v_3,v_4,v_5$ in this order around it, with the colours $1,2,3,4,5$. Look at the chain of the colours $1$ and $3$ that contains $v_1$.
+> **Five colours:** suppose that the dot $w$, our N, comes back and has neighbours $v_1,v_2,v_3,v_4,v_5$ in this order around it, our A, C, E, F, G, with the colours $1,2,3,4,5$, our red, white, blue, yellow, pink. Look at the chain of the colours $1$ and $3$ that contains $v_1$.
 >
 > - If $v_3$ is not in it, swap the chain, and $w$ gets colour $1$.
 > - If $v_3$ is in it, the chain and $w$ contain a ring that separates $v_2$ from $v_4$. Swap the chain of the colours $2$ and $4$ that contains $v_2$, and $w$ gets colour $2$.
@@ -130,7 +133,7 @@ Here one draws the map first without crossings and then keeps the drawing, also 
 | Chain of two colours | A finger on red and blue islands | Change a painting without spoiling it |
 | Closed chain | A fence with C inside | Show that the other chain cannot get out |
 | Dots in countries | A dot and a line across the border | Colour an atlas like islands |
-| Four colours | A computer that counts for weeks | Know it, but not from us |
+| Four colours | A computer that counts for weeks | True, but not proved here |
 
 ## Think about it
 
@@ -139,12 +142,12 @@ Here one draws the map first without crossings and then keeps the drawing, also 
 3. In an atlas a country may have a second piece somewhere else, and both pieces have to get the same colour. Are five colours still always enough?
 
 ::: {.answers}
-**Answers.** 1. No. The ring A, C, E, F, G has five islands, an odd number, so it needs three colours by 13.3. K is joined to all of them and needs a fourth. 2. No neighbour of A is yellow, so the chain is only A itself. A becomes yellow and N gets red, with a single stroke of the brush. In this map that is shorter. In another map the red and yellow chain from A could reach F, and the swap would not help. The proof needs a way that works each time. 3. No. Draw a small triangle of three countries inside a large triangle of three others so that each country has a border with four of the five others. Three pairs without a border are left. In each of these pairs give one country a second piece in the middle of the other. Now each of the six countries has a border with each other one, and one needs six colours.
+**Answers.** 1. No. The ring A, C, E, F, G has five islands, an odd number, so it needs three colours by 13.3. K is joined to all of them and needs a fourth. 2. No neighbour of A is yellow, so the chain is only A itself. A becomes yellow and N gets red, with a single stroke of the brush. In this map that is shorter. In another map the red and yellow chain from A could reach F, and the swap would not help. The proof needs a way that works each time. 3. No. Draw a round map like a cake. The middle is cut into three countries 1, 2, 3, and around it lies a ring that is cut into three countries 4, 5, 6. Turn the ring so that 4 touches 1 and 2, 5 touches 2 and 3, and 6 touches 3 and 1. The three in the middle touch one another, and so do the three in the ring. Only the pairs 4 and 3, 5 and 1, 6 and 2 have no border. So give 3 a second piece in the middle of 4, 1 a second piece in the middle of 5, and 2 a second piece in the middle of 6. Now each of the six countries has a border with each other one, and one needs six colours.
 :::
 
 ## History notes
 
-**A question from a younger brother.** Francis Guthrie noticed that four colours were always enough for his maps, and he could not say why. His brother Frederick took the question to his professor, Augustus De Morgan. On 23 October 1852 De Morgan passed it on to William Rowan Hamilton in Dublin, who was famous for his quaternions. Three days later the answer came that he was not likely to attempt "your quaternion of colour very soon". Guthrie became a professor in South Africa and collected plants, and a heather is named after him. The answer to his question came in 1976 from Kenneth Appel and Wolfgang Haken, with about 1,500 cases and 1,200 hours of computer time.
+**A question from a younger brother.** Francis Guthrie noticed that four colours were always enough for his maps, and he could not say why. His brother Frederick took the question to his professor, Augustus De Morgan. On 23 October 1852 De Morgan passed it on to William Rowan Hamilton in Dublin, who was famous for his quaternions. These are numbers with four parts, and so his answer, three days later, was a joke about the four colours: he was not likely to attempt "your quaternion of colour very soon". Guthrie became a professor in South Africa and collected plants, and a heather is named after him. The answer to his question came in 1976 from Kenneth Appel and Wolfgang Haken, with about 1,500 cases and 1,200 hours of computer time.
 
 *Source: J. J. O'Connor and E. F. Robertson, "The four colour theorem", MacTutor.*
 

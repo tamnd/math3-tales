@@ -72,5 +72,6 @@ if __name__ == '__main__':
     at = dict(a=(100, 190), b=(200, 190), c=(150, 100), x=(150, 270), y=(290, 80), z=(10, 80))
     eight = [*ring('abc'), *ring('xyz'), ('a', 'x'), ('b', 'x'), ('b', 'y'), ('c', 'y'), ('c', 'z'), ('a', 'z')]
     assert not crossing(at, eight) and len(eight) == 12 == 3 * 6 - 6 and 12 + 3 == 6 * 5 // 2
+    # the same map as a cake: a, b, c in the middle, x, y, z in the ring
     assert all(len(neighbours(d, eight)) == 4 for d in at) and not {('a', 'y'), ('b', 'z'), ('c', 'x')} & set(eight)
     print('ok')
