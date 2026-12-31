@@ -37,7 +37,7 @@ N1, Chapter 12, sections 12.1 to 12.7 and the workshop. This page is for writers
 | 12.6 | Each other bell by stretching, and the root of 2π | | The rope that is measured many times |
 | 12.7 Gamma | The integral of t^n e^(-t) is n!, by parts, and it has a value for n = 1/2 | Between two factorials there is nothing | The form with a box that must be filled |
 | 12.7 | The value at one half is half the root of π, from the bell | π belongs to circles | The same |
-| 12.7 | Wallis: the same number from products alone | | Half a step far out |
+| 12.7 | Wallis: the same number from products alone | | Half a step far out, only in question 3 of "Think about it" |
 | 12.7 | Stirling: a hump that looks like a bell | A large factorial must be multiplied out | The hump at t = n |
 
 ## The scenes and the endings
@@ -51,7 +51,7 @@ N1, Chapter 12, sections 12.1 to 12.7 and the workshop. This page is for writers
 | 12.5 | A bet on a slide | The cat takes the corners | What does one do when the drawer is empty? |
 | 12.6 | An empty drawer | The professor is a part of the hill | Can one half have a factorial? |
 | 12.7 | A form that must be filled in | The clerk who wants a number for a half | What if no formula exists, and the number is needed before noon? |
-| Workshop | The box is packed again | Trapping a sum with 32 steps | The same question, at a railway office |
+| Workshop | The box is turned over on the kitchen table | Trapping a sum with 32 steps | The same question, at a railway office |
 
 ## Things that must agree
 
@@ -65,5 +65,6 @@ N1, Chapter 12, sections 12.1 to 12.7 and the workshop. This page is for writers
 
 - 12.1 has no table of all formulas in the story. The box has the ones that the handbook has.
 - 12.3 has only the first use of $x^2-1$, in one line. The products $\sin mx\sin nx$ stand in "Think about it" and come back in Chapter 17.
-- 12.7 shows Stirling's formula by the hump (method of Laplace) and not by the areas under the logarithm, as the handbook does. Both are correct. The product of Wallis comes from half a step of the factorial.
-- The workshop has a play in which a sum is caught between two slides.
+- 12.7 shows Stirling's formula by the hump (method of Laplace) and not by the areas under the logarithm, as the handbook does. Both are correct. The product of Wallis is not in the story. Question 3 of 12.7 gets it from half a step of the factorial, with a full answer.
+- The border case $\frac1{k\ln k}$ stands in question 2 of 12.5, not in the story.
+- The workshop has three experiments: a wave cut out of a candle (the area under $\sin^2$), $\pi$ out of ten coins (Stirling), and a sum caught between two marks. The third one is a play.
