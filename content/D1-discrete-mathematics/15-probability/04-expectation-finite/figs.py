@@ -15,7 +15,7 @@ TEXT = {
                        'Three bars of the same length, cut into 3 parts, 10 parts and a million parts', 'Bars of the chances for the number of right hats among ten: 0.368, 0.368, 0.184, 0.061, 0.015',
                        'The marks of Ash and Birch in six rows, with their sum and their product, and the means below', 'Six boxes with arrows: random variable, expectation, two directions, sums, ten hats, products']),
     'vi': dict(mean='đỡ ở 1', weight='trọng lượng', value='số mũ đúng', names=['Ash', 'Birch', 'Cole'], across='ngang', down='dọc', hats='mũ được lấy', total='6 dấu',
-               n=['3 mũ', '10 mũ', '1 000 000 mũ'], each=['mỗi đầu 1/3', 'mỗi đầu 1/10', 'mỗi đầu 1/1 000 000'], chance='xác suất', number='số mũ đúng đầu',
+               n=['3 mũ', '10 mũ', '1 000 000 mũ'], each=['xác suất mỗi ông: 1/3', 'xác suất mỗi ông: 1/10', 'xác suất mỗi người: 1/1 000 000'], chance='xác suất', number='số mũ đúng đầu',
                sum='tổng', product='tích', meanrow='trung bình', yes='2/3 = 1/3 + 1/3',
                road=[('Biến ngẫu nhiên', 'mỗi dòng một con số'), ('Kỳ vọng', 'giá trị nhân trọng lượng'), ('Hai chiều', 'ngang hay dọc như nhau'),
                      ('Tổng', 'không cần điều kiện'), ('Mười chiếc mũ', '10 nhân 1/10 bằng 1'), ('Tích', 'chỉ khi độc lập')],

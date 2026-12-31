@@ -1,15 +1,15 @@
 ---
 title: Có thể trông đợi bao nhiêu
 form: 2
-quote: "Trung bình mỗi ngày tôi nằm đúng đầu một lần. Hôm nay tôi chẳng nằm trên đầu ai."
+quote: "Trung bình mỗi tối, trong chúng tôi có một chiếc về đúng đầu. Tối nay không phải tôi."
 by: "Một trong mười chiếc mũ đen"
 ---
 
-Cái giá mũ của trạm thời tiết đứng ngay cạnh cửa sổ, và đó là một sai lầm đã kéo dài sáu mươi năm. Tối thứ Tư, sai lầm ấy bỗng thành ra mười cái một lúc. Cơn gió đã thổi tắt đèn và hất mười chiếc mũ đen xuống sàn, còn bao diêm thì nằm trong vũng nước trà.
+Cái giá mũ của trạm thời tiết đứng ngay cạnh cửa sổ, và đó là một sai lầm đã kéo dài sáu mươi năm. Tối thứ Tư, sai lầm ấy được nhân lên mười. Một cơn gió thổi tắt đèn và hất mười chiếc mũ đen xuống sàn, còn bao diêm thì nằm trong vũng nước trà.
 
-Thế là mười ông ủy viên, mỗi ông nhặt một chiếc mũ trong bóng tối, đội lên, rồi xuống đồi với vẻ trang nghiêm mà chiếc mũ cho phép. Mười chiếc cùng một kiểu, tên chủ ghi ở mặt trong. Đến ngọn đèn đường đầu cầu, các ông mới giở ra xem. Trước đó, chín ông đã nhận thấy cái đầu mình đổi cỡ. Ông cao nhất đội mũ như đậy vung, còn một ông khác phải có người dắt khuỷu tay, vì mũ sụp xuống tận cằm.
+Thế là mười ông ủy viên, mỗi ông nhặt một chiếc mũ trong bóng tối, đội lên, rồi đi xuống đồi, cố giữ vẻ trang nghiêm được chừng nào hay chừng ấy. Mười chiếc cùng một kiểu, tên chủ ghi ở mặt trong. Đến ngọn đèn đường đầu cầu, các ông mới giở ra xem. Trước đó, chín ông đã nhận thấy cái đầu mình đổi cỡ. Ông cao nhất đội mũ như đậy vung, còn một ông khác phải có người dắt tay, vì mũ sụp xuống tận cằm.
 
-Oliver, người đi theo để dắt cái khuỷu tay ấy, trở về với kết quả: mười chiếc thì một chiếc đúng đầu. Thế là may hay rủi? Alice muốn biết một buổi tối như vậy thì có thể trông đợi bao nhiêu chiếc mũ đúng.
+Oliver, người đi theo để dắt ông, trở về với kết quả: mười chiếc thì một chiếc đúng đầu. Thế là may hay rủi? Alice muốn biết một buổi tối như vậy thì có thể trông đợi bao nhiêu chiếc mũ đúng.
 
 "Còn tùy ai lấy mũ của ai chứ," Oliver nói. "Nếu ông Ash cầm mũ ông Birch thì ông Birch không thể có mũ mình. Thế là ông ấy lại lấy mũ người khác, rồi cứ thế." Cậu đã bắt đầu vẽ mũi tên giữa mười cái tên, và sau tên thứ tư thì không còn trông thấy tờ giấy đâu nữa.
 
@@ -26,19 +26,19 @@ Alice bèn làm cho nhỏ lại. Ba ông ủy viên Ash, Birch, Cole, và ba chi
 | C, A, B | 0 | 0 | 0 | **0** |
 | C, B, A | 0 | 1 | 0 | **1** |
 
-Cột cuối cho mỗi kết quả một con số. Một quy tắc như thế gọi là **biến ngẫu nhiên**. Cái tên hứa hẹn nhiều quá: khi bạn nhìn vào thì chẳng có gì trong đó biến đổi, sự ngẫu nhiên chỉ nằm ở chỗ bạn rơi vào dòng nào. Bây giờ hãy nhân mỗi giá trị với trọng lượng của nó rồi cộng lại:
+Cột cuối cho mỗi kết quả một con số. Một quy tắc như thế gọi là **biến ngẫu nhiên**. Cái tên nghe có vẻ hay đổi thay, nhưng các con số vẫn đứng yên trong cột, ngẫu nhiên chỉ quyết định bạn rơi vào dòng nào. Bây giờ hãy nhân mỗi giá trị với trọng lượng của nó rồi cộng lại:
 
 $$3\cdot\frac16+1\cdot\frac36+0\cdot\frac26=1$$
 
-Đó là **kỳ vọng** của biến ngẫu nhiên, cũng gọi là giá trị trung bình: giá trị nhân trọng lượng, rồi lấy tổng. Nếu các ông ủy viên đánh rơi mũ trong rất nhiều buổi tối thì tính ra mỗi tối khoảng một chiếc về đúng đầu.
+Đó là **kỳ vọng** của biến ngẫu nhiên, cũng gọi là giá trị trung bình: giá trị nhân trọng lượng, rồi lấy tổng. Nếu các ông ủy viên đánh rơi mũ trong rất nhiều buổi tối thì tính ra mỗi tối khoảng một chiếc về đúng đầu. (Vì sao tin được điều này, và tin đến mức nào, là chuyện của 15.5.)
 
 ![Hình 1. Các giá trị 0, 1 và 3 đặt trên một thanh đòn cùng với trọng lượng của chúng. Đỡ thanh ở kỳ vọng 1 thì nó nằm ngang.](figs/01-vi.svg)
 
-Đừng ngồi chờ kỳ vọng xảy ra. Với ba chiếc mũ, không bao giờ có đúng $2$ chiếc đúng, vì hai ông đã có mũ của mình thì chiếc thứ ba cũng đúng chủ. Còn con xúc xắc có kỳ vọng $(1+2+3+4+5+6)/6=3{,}5$, dù chưa ai gieo được ba rưỡi. Con số ấy chỉ cho biết điểm giữa của mọi trọng lượng nằm ở đâu, thế thôi.
+Đừng ngồi chờ kỳ vọng xảy ra. Với ba chiếc mũ, không bao giờ có đúng $2$ chiếc đúng, vì hai ông đã có mũ của mình thì chiếc thứ ba cũng đúng chủ. Còn con xúc xắc có kỳ vọng $(1+2+3+4+5+6)/6=3{,}5$, dù chưa ai gieo được ba rưỡi. Kỳ vọng chỉ là điểm cân bằng của thanh đòn, thế thôi.
 
 ## Cộng dọc thay cho cộng ngang
 
-Với mười chiếc mũ thì bảng phải có $3\,628\,800$ dòng. Tờ giấy của Oliver thì đã kín rồi. Nhưng hãy nhìn lại các dấu trong bảng nhỏ. Có sáu dấu. Alice đã cộng ngang, hết dòng này đến dòng khác. Nếu cộng dọc thì sao?
+Với mười chiếc mũ, ông đầu tiên có thể lấy chiếc nào cũng được trong mười chiếc, ông thứ hai một trong chín chiếc còn lại, rồi cứ thế. Vậy bảng phải có $10\cdot9\cdot8\cdots2\cdot1=3\,628\,800$ dòng, mà tờ giấy của Oliver thì đã kín rồi. Nhưng hãy nhìn lại các dấu trong bảng nhỏ. Có sáu dấu. Alice đã cộng ngang, hết dòng này đến dòng khác. Nếu cộng dọc thì sao?
 
 ![Hình 2. Vẫn sáu dấu ấy, cộng ngang rồi cộng dọc. Không dấu nào mất đi, cũng không có thêm dấu nào.](figs/02-vi.svg)
 
@@ -46,9 +46,9 @@ Trong cột của Ash có hai dấu. Hai dòng trên sáu: đó là xác suất 
 
 $$\frac13+\frac13+\frac13=1$$
 
-Vẫn là số $1$ ấy, và nó phải thế, vì vẫn là sáu dấu ấy. Một đống dấu chẳng bận tâm bạn đếm nó theo chiều nào.
+Vẫn là số $1$ ấy, vì vẫn là sáu dấu ấy.
 
-Giờ hãy để ý những điều bạn *không* cần đến. Trong cột của Ash, bạn chưa lần nào hỏi Birch đội gì. Ai lấy mũ của ai, ai xô ai, ai vướng đường ai: tất cả đều có trong bảng, ở cách các dấu nằm rải ra trên các dòng. Cột của Ash không nhìn thấy chuyện đó. Nó chỉ đếm xem Ash đúng bao nhiêu lần. Vậy nên với phép cộng, các ông có dính dáng gì đến nhau hay không thì kết quả vẫn thế.
+Giờ hãy để ý những điều bạn *không* cần đến. Trong cột của Ash, bạn chưa lần nào hỏi Birch đội gì. Ai lấy mũ của ai, điều đó quyết định các dấu nằm ở những dòng nào. Còn cột của Ash chỉ đếm xem Ash đúng bao nhiêu lần. Vậy nên với phép cộng, các ông có dính dáng gì đến nhau hay không thì kết quả vẫn thế.
 
 Nếu các dòng nặng khác nhau thì điều ấy có còn đúng không? Cứ cho rằng có chút ánh trăng lọt qua cửa sổ, nên cách chia đúng hết có trọng lượng $\frac12$, còn năm cách kia mỗi cách $\frac1{10}$. Khi đó mỗi dấu được tính theo trọng lượng của dòng chứa nó.
 
@@ -66,19 +66,19 @@ Cộng ngang được $1{,}8$, còn cộng dọc được $0{,}6+0{,}6+0{,}6=1{,
 
 $$E(X+Y)=E(X)+E(Y)$$
 
-Ở đây $E$ là kỳ vọng. Nói bằng lời: **kỳ vọng của một tổng bằng tổng các kỳ vọng**, và không kèm điều kiện nào.
+Ở đây $E$ là kỳ vọng. Nói bằng lời: **kỳ vọng của một tổng bằng tổng các kỳ vọng**, và không kèm điều kiện nào. Nếu mọi giá trị cùng được nhân với một số, chẳng hạn $40$, thì kỳ vọng cũng nhân lên $40$ lần, vì thừa số ấy có mặt trong từng tích của tổng.
 
 ::: {.verse}
 **Mười chiếc mũ đen**
 
 | Mười ông, mười mũ, một cơn
 | Gió lùa, đèn tắt, chập chờn bóng đêm.
-| Vớ bừa, chụp vội mà đem
-| Về nhà, chiếc chật, chiếc mềm, chiếc to.
-| Đầu ông nào cũng tự lo:
-| Một phần mười trúng mũ cho chính mình.
-| Mười phần cộng lại thình lình
-| Vừa tròn là một: trung bình một ông.
+| Vớ bừa, nào có ai xem:
+| Kẻ mang mũ chật, người đem thùng thình.
+| Mỗi ông trúng được mũ mình,
+| Mười phần có một; trung bình mười ông,
+| Gộp mười phần nhỏ vào chung,
+| Vừa tròn một mũ về cùng chủ xưa.
 :::
 
 ## Mười chiếc mũ, và một triệu chiếc
@@ -87,11 +87,11 @@ Giờ thì mười ông ủy viên chỉ tốn một dòng. Hãy nhìn riêng m�
 
 $$10\cdot\frac1{10}=1$$
 
-Vậy buổi tối ấy không may cũng không rủi, nó ở mức trung bình. Còn một triệu người với một triệu chiếc mũ? Mỗi người có xác suất một phần triệu, và có một triệu người. Một. Cả một thành phố tung mũ lên trời, và trung bình chỉ một chiếc về đúng đầu.
+Vậy buổi tối ấy không may cũng không rủi, nó đúng là một buổi tối trung bình. Còn một triệu người với một triệu chiếc mũ? Mỗi người có xác suất một phần triệu, và có một triệu người. Đáp số lại là $1$. Cả một thành phố tung mũ lên trời, và trung bình chỉ một chiếc về đúng đầu.
 
 ![Hình 3. Với 3, 10 hay một triệu chiếc mũ: xác suất cho mỗi đầu nhỏ đi, số đầu nhiều lên. Các phần ghép lại vẫn là 1.](figs/03-vi.svg)
 
-Đừng đọc ra nhiều hơn những gì có trong đó. Số một ấy là giá trị trung bình, còn từng buổi tối thì muốn sao cũng được. Với mười chiếc mũ, xác suất không chiếc nào đúng đầu là $\frac{1334961}{3628800}$, khoảng $0{,}368$. (Cách đếm $1334961$ trường hợp ấy được kể ở Chương 5.) Cứ ba buổi tối thì có hơn một buổi cả mười ông xuống đồi dưới những chiếc mũ sai, mà định lý vẫn chẳng sao cả.
+Đừng suy diễn quá con số ấy. Nó là giá trị trung bình, còn từng buổi tối thì có thể lệch xa. Với mười chiếc mũ, xác suất không chiếc nào đúng đầu là $\frac{1334961}{3628800}$, khoảng $0{,}368$. (Cách đếm $1334961$ trường hợp ấy được kể ở Chương 5.) Cứ ba buổi tối thì có hơn một buổi cả mười ông xuống đồi dưới những chiếc mũ sai.
 
 ![Hình 4. Mười chiếc mũ: xác suất có 0, 1, 2 chiếc đúng hoặc nhiều hơn, đã làm tròn. Không chiếc nào và đúng một chiếc gần như ngang nhau, còn trung bình là 1.](figs/04-vi.svg)
 
@@ -99,27 +99,27 @@ Vậy buổi tối ấy không may cũng không rủi, nó ở mức trung bình
 
 Oliver đã đặt bút chì xuống. Phép cộng dễ tính như thế thì phép nhân có dễ tính không?
 
-Hãy nhân dấu của Ash với dấu của Birch. Tích chỉ bằng $1$ khi cả hai cùng đúng. Trong sáu dòng chỉ có dòng đầu là như vậy, nên kỳ vọng của tích là $\frac16$. Nhưng tích của hai kỳ vọng lại là $\frac13\cdot\frac13=\frac19$. Hai số ấy khác nhau. Khi Ash đã có mũ của mình, Birch bớt được một người tranh, và phép nhân để ý những chuyện như thế.
+Hãy nhân dấu của Ash với dấu của Birch. Tích chỉ bằng $1$ khi cả hai cùng đúng. Trong sáu dòng chỉ có dòng đầu là như vậy, nên kỳ vọng của tích là $\frac16$. Nhưng tích của hai kỳ vọng lại là $\frac13\cdot\frac13=\frac19$. Hai số ấy khác nhau. Khi Ash đã có mũ của mình thì chỉ còn hai chiếc cho Birch, và xác suất của ông tăng từ $\frac13$ lên $\frac12$. Phép nhân để ý những chuyện như thế.
 
-Với các biến ngẫu nhiên độc lập thì nhân được, và đó chính là quy tắc nhân hồi sáng, mặc thêm chiếc áo mới. Với hai con xúc xắc, kỳ vọng của số đỏ nhân số xanh là $3{,}5\cdot3{,}5=12{,}25$. Vậy cộng thì lúc nào cũng được, còn nhân thì chỉ với người dưng.
+Với các biến ngẫu nhiên độc lập thì nhân được. Hãy lấy một con xúc xắc đỏ và một con xanh. Nếu con đỏ ra $1$ thì trung bình của tích là $1\cdot3{,}5$, nếu ra $2$ thì là $2\cdot3{,}5$, rồi cứ thế, vì con xanh chẳng cần biết con đỏ ra mấy. Lấy trung bình theo sáu số của con đỏ, ta được $3{,}5\cdot3{,}5=12{,}25$.
 
 ![Hình 5. Trung bình của tổng bằng tổng các trung bình. Trung bình của tích thì không bằng tích các trung bình.](figs/05-vi.svg)
 
-Bác giữ trạm thích phép cộng nhất. Hễ sáng nào mưa, bác lại cho anh đưa sữa và bác đưa thư mượn bốn mươi chiếc khăn khô. Từ thứ Hai đến thứ Sáu, bác nên trông đợi bao nhiêu buổi sáng mưa? Những ngày cạnh nhau không phải là người dưng, như ngọn gió đã cho thấy. Nhưng bác chẳng cần bận tâm. Mỗi ngày có xác suất $0{,}1$, vậy bác trông đợi $5\cdot0{,}1=0{,}5$ buổi mưa, tức là $40\cdot0{,}5=20$ chiếc khăn. Chưa ai từng thấy nửa buổi sáng mưa. Còn trung bình hai mươi chiếc khăn mỗi tuần, tính cả năm, thì là con số có thể đem ra hiệu giặt. Nó cũng chỉ đáng tin ngang với con số một phần mười của bác, không hơn.
+Bác giữ trạm thích phép cộng nhất. Hễ sáng nào mưa, bác lại cho mượn bốn mươi chiếc khăn khô, mỗi người chạy vào trú mưa một chiếc. Từ thứ Hai đến thứ Sáu, bác nên trông đợi bao nhiêu buổi sáng mưa? Những ngày cạnh nhau không phải là người dưng, như ngọn gió đã cho thấy, nhưng với phép cộng thì điều ấy không quan trọng. Mỗi ngày có xác suất $0{,}1$, vậy bác trông đợi $5\cdot0{,}1=0{,}5$ buổi mưa, tức là $40\cdot0{,}5=20$ chiếc khăn. Hai mươi chiếc mỗi tuần là con số có thể đem ra hiệu giặt. Nó cũng chỉ đáng tin ngang với con số một phần mười của bác, không hơn.
 
 ## Con đường đã đi
 
 ![Hình 6. Từ một bảng mũ đến quy tắc cho mọi phép cộng.](figs/06-vi.svg)
 
-Dưới đầu cầu, mũ đã đổi lại xong từ lâu, và ông ủy viên cao nhất lại có thể cúi chào mà không phải giữ cái gì. Alice gấp tờ giấy đầy mũi tên của Oliver thành chiếc mũ nhỏ cho con mèo, là kẻ chẳng trông đợi gì. Bên trong mũ, cô viết:
+Dưới đầu cầu, mũ đã đổi lại xong từ lâu, và ông ủy viên cao nhất lại có thể cúi chào mà không phải giữ cái gì. Alice gấp tờ giấy đầy mũi tên của Oliver thành chiếc mũ nhỏ cho con mèo, là kẻ chẳng trông đợi gì. Bên trong mũ, cô bé viết:
 
 ::: {.verse}
 **Ngang và dọc**
 
-| Bảng có bao nhiêu dấu,
-| Cộng ngang hay dọc thì
-| Vẫn chừng ấy dấu đó,
-| Chẳng mất dấu nào đi.
+| Bảng có sáu dấu nhỏ,
+| Cộng ngang rồi cộng dọc,
+| Vẫn đủ sáu, chẳng thừa,
+| Chẳng dấu nào trốn góc.
 |
 | Mỗi cột nhìn một người,
 | Không hỏi ai quen ai.
@@ -128,8 +128,8 @@ Dưới đầu cầu, mũ đã đổi lại xong từ lâu, và ông ủy viên 
 |
 | Còn nhân thì phải hỏi
 | Hai bên có quen nhau.
-| Người dưng, nhân thoải mái;
-| Quen rồi, coi chừng đau.
+| Người dưng, nhân thoải mái,
+| Người quen, tính lại mau!
 :::
 
 "Trung bình là một," giáo sư Abel nói và giơ cao ngọn đèn, vì đến lúc này mọi người đã tìm được que diêm khô. "Giả sử ở một thành phố nọ, tối nào cũng có đúng một chiếc mũ về đúng đầu. Còn ở thành phố kia, một tối cả mười chiếc đều đúng, rồi suốt chín tối sau không chiếc nào. Trung bình của họ cũng bằng trung bình của ta." Alice thử hình dung ba thành phố ấy. Một con số trung bình giấu đi những gì?
@@ -157,7 +157,7 @@ Cách đọc các ký hiệu: $\Omega$ là tập mọi kết quả, $p(\omega)$ 
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | Biến ngẫu nhiên | Con số ở cuối dòng | Đếm một thứ gì đó trong mỗi kết quả |
-| Kỳ vọng | Thanh đòn nằm ngang khi đỡ ở 1 | Một con số cho điểm giữa |
+| Kỳ vọng | Thanh đòn nằm ngang khi đỡ ở 1 | Một con số thay cho cả bảng |
 | Không nhất thiết xảy ra | Chẳng ai gieo được 3,5 | Để khỏi ngồi chờ nó |
 | Quy tắc cộng | Cùng những dấu ấy, ngang và dọc | Tìm trung bình mà khỏi cần biết ai quen ai |
 | Dấu 0 và 1 | Đúng mũ của mình hay không | Tách một phép đếm khó thành những xác suất nhỏ |
