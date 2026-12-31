@@ -27,7 +27,7 @@ In the evening, after the gong, when all doors of the town are shut and one has 
 | 7 | 36 | 4 | 4 |
 | 4 | 21 | 2 | 5 |
 
-At breakfast nobody had seen through this, because the row $1,6,7,4,5,2,3,0$ has no order that jumps to the eye. But the eighth guest leaves the dial on $0$, and on the next morning everything begins again from $0$. The machine did not dislike Oliver. It did the same as yesterday.
+At breakfast nobody had seen through this. The row $1,6,7,4,5,2,3,0$ does have a trace of order, for odd and even numbers take turns in it, but who looks at a list of chairs in that way? And the eighth guest leaves the dial on $0$, so on the next morning everything begins again from $0$. The machine had nothing against Oliver.
 
 The number that the machine keeps is called its **state**. The number with which one starts it is the **seed**, or the start. A rule that makes a long row out of a start, a row that looks like chance, is called a **pseudorandom number generator**. *Pseudo* is Greek and means that something only pretends.
 
@@ -59,17 +59,17 @@ This holds for every machine that has only finitely many states and moves by a f
 | It has eight numbers and no more,
 |     So somewhere down the line
 | It shows a number shown before,
-|     At latest on turn nine.
+|     At latest number nine.
 |
-| From there it goes the road again,
+| From there it takes the road it took,
 |     The same from stop to stop.
-| It looks like chance to gentlemen
-|     Who never lift the top.
+| It passes for chance with all who look
+|     At nothing but the top.
 :::
 
 ## A number between 0 and 1
 
-So the professor put in a larger wheel. It had $2\,147\,483\,647$ teeth, which one does not count but believes, and the new rule was: times $16\,807$, plus nothing, and drop the full turns of the wheel. With this wheel one never starts on $0$, because $0$ would stay $0$ for ever. From every other start the machine visits all the other states, $2\,147\,483\,646$ of them, before it comes back. We take this on trust here. It was calculated elsewhere, and the last page says more about this wheel. With one turn in each second the ring lasts for $68$ years.
+So the professor put in a larger wheel. It had $2\,147\,483\,647$ teeth, which nobody counted, and the new rule was: times $16\,807$, plus nothing, and drop the full turns of the wheel. With this wheel one never starts on $0$, because $0$ would stay $0$ for ever. From every other start the machine visits all the other states, $2\,147\,483\,646$ of them, before it comes back. We do not prove this here. A computer has checked it, and the last page says more about this wheel. With one turn in each second the ring lasts for $68$ years.
 
 A guest needs no chair with the number $492\,536\,328$. For that reason one divides the state by the number of teeth, and the result always lies between $0$ and $1$. The professor chose the start $2100$, because the gong strikes at nine in the evening, at 21:00.
 
@@ -97,9 +97,9 @@ One can see why. The numbers of the first machine begin like this:
 |---|---:|---:|---:|---:|
 | Divided by 1021 | 0.03624 | 0.36239 | 0.62390 | 0.23898 |
 
-To multiply by ten means to move the decimal point, and to drop full turns means to throw away the digit in front of it. So each number tells the next one nearly all its digits. If you see $0.03624$, then you know that $0.3624$ comes next. For chance numbers this must not happen: the second number of a pair should not care about the first. In the picture the next number is ten times this number minus $0$, or minus $1$, up to minus $9$, and these are ten lines.
+To multiply by ten means to move the decimal point, and to drop full turns means to throw away the digit in front of it. So each number tells the next one nearly all its digits. If you see $0.03624$, then you know that $0.3624$ comes next. For chance numbers this must not happen: the second number of a pair should not care about the first. In the picture the next number is ten times this number, minus $0$, or minus $1$, up to minus $9$. As long as the same whole number is taken away, each small step to the right goes with a step up that is ten times as large, and such dots lie on one straight line. So there are ten lines.
 
-The second machine makes lines too, $65$ of them. They are steep and lie so near to each other that one hardly sees them, and we find only a neat pattern. The large machine has $16\,807$ such lines, and no pencil is thin enough to draw them apart. A good rule still has a pattern. It is only too fine for the question that we ask.
+The second machine makes lines too, $65$ of them. They are very steep, $65$ steps up for each step to the right, and they lie so near to each other that the eye does not find them. The slanted rows that one does see on the right of Figure 4 are other rows: their dots belong to many different lines. The large machine has $16\,807$ such lines, and no pencil is thin enough to draw them apart. A good rule still has a pattern. It is only too fine for the question that we ask.
 
 ## The same evening twice
 
@@ -107,7 +107,7 @@ Oliver saw that the small machine for the chairs could be started on another num
 
 If the start decides everything, then whoever tries many starts and keeps the one that pleases him has not asked chance any more. So a rule was painted on the wall above the pheasant: *First the start is written down, then the crank is turned.* The start of the evening was to be $2100$.
 
-![Figure 5. The first eight numbers from the start 2100, once more from 2100, and from the start 2101.](figs/05-en.svg)
+![Figure 5. The first eight numbers from the start 2100, once more from 2100, and from the start 2101. Where two dots would cover each other, one stands higher; the height means nothing.](figs/05-en.svg)
 
 With this rule the thing that had annoyed Oliver becomes useful. From the same start comes the same row, number for number. If somebody finds a mistake in the sums, one can play the evening again and see whether the mistake is gone. And if Bodmur wishes to compare two ways to serve the tea, he can give both of them the same luck. But one evening stays one evening, also when it is played twice. Whoever wants to know what usually happens needs more turns, or other starts, and he reports all of them.
 
@@ -133,7 +133,7 @@ A machine has a finite set of states. A fixed rule $f$ takes the state $x$ to th
 >
 > **An assumption, not a theorem:** we calculate as if $u_1,u_2,\dots$ were independent and uniform on the interval from $0$ to $1$.
 
-Read $x_k$ as "the state after $k$ turns", and $\bmod\,m$ as "keep what is left over when all full $m$ are taken away". *Uniform* means that each piece of the interval has a chance as large as its length. The number $u$ can never be $1$, since a remainder is always smaller than $m$. A rule with $c>0$ can give the number $0$, and later formulas must be able to bear that. One should also use far fewer numbers than the period, because after it the same ones come again.
+Read $x_k$ as "the state after $k$ turns", and $\bmod\,m$ as "keep what is left over when all full $m$ are taken away". *Uniform* means that each piece of the interval has a chance as large as its length, and *independent* means that no number tells anything about the others. The number $u$ can never be $1$, since a remainder is always smaller than $m$. A rule with $c>0$ can give the number $0$, and a formula that takes the logarithm of $u$ must then skip this number. One should also use far fewer numbers than the period, because after it the same ones come again.
 
 ## Alice's notebook
 
