@@ -7,7 +7,7 @@ by: "Oliver, đi dọn sau lưng bà Rood"
 
 Oliver không chịu được cảnh đồ thừa vương vãi. Hễ bà Rood trải một tấm vải trùm lên một tấm ván của Alice là lại có một mẩu vải thừa ra ngoài ván, và cuối ngày những mẩu ấy nằm rải khắp cánh đồng. Cậu mang theo một cái thùng để đựng. Hóa ra trên xe chẳng có món nào được việc bằng cái thùng ấy.
 
-Cánh đồng thứ hai trong danh sách của Sở Đường Bộ tên là Đồng Bậc Thang. Mặt đường dài $60$ mét, còn phía sông thì đất bị nước gặm thành ba bậc. Trong $20$ mét đầu, đất sâu $10$ mét. Tiếp theo đất sâu $25$ mét, và từ mét thứ $45$ trở đi thì sâu $40$ mét. Ngay tại chỗ gãy bậc ta lấy chiều sâu lớn hơn. Cô bé Alice đặt ván ở trong, bà Rood trải vải ở ngoài, và muốn ký giấy thì phải thắng cuộc cược: giáo sư Abel nói ra độ chênh nào cũng phải có một hàng cọc để vải chỉ hơn ván ít hơn thế. Thắng được thì có đúng một diện tích nằm giữa mọi tấm ván và mọi tấm vải, gọi là tích phân. Mà ở các bậc thì mép đất nhảy vọt. Cược ở đây liệu có thắng được không?
+Cánh đồng thứ hai trong danh sách của Sở Đường Bộ tên là Đồng Bậc Thang. Mặt đường dài $60$ mét, còn phía sông thì đất bị nước gặm thành ba bậc. Trong $20$ mét đầu, đất sâu $10$ mét. Tiếp theo đất sâu $25$ mét, và từ mét thứ $45$ trở đi thì sâu $40$ mét. Ngay tại chỗ gãy bậc ta lấy chiều sâu lớn hơn. Alice đặt ván ở trong, bà Rood trải vải ở ngoài, và muốn ký giấy thì phải thắng cuộc cược: giáo sư Abel đưa ra độ chênh nào cũng phải có một hàng cọc mà vải nhiều hơn ván chưa tới chừng ấy. Thắng được thì có đúng một diện tích nằm giữa mọi tấm ván và mọi tấm vải, gọi là tích phân. Mà ở các bậc thì mép đất nhảy vọt. Cược ở đây liệu có thắng được không?
 
 ## Cái thùng
 
@@ -21,7 +21,7 @@ Họ cắm mười mét một cọc, rồi Oliver đi nhặt những mẩu thừ
 | 40 đến 50 | 25 | 40 | 15 |
 | 50 đến 60 | 40 | 40 | 0 |
 
-Mẩu nào cũng rộng bằng một dải, tức là $10$ mét. Oliver đẩy ngang chúng vào thùng, không nhấc lên hạ xuống gì cả, thế mà chúng nằm chồng khít lên nhau. Vì mẩu thứ nhất đi từ mức $10$ mét đến mức $25$ mét, còn mẩu thứ hai bắt đầu đúng từ đó. Thùng đầy thì rộng $10$ mét, cao $30$ mét. Vậy phần còn ngờ là $300$ mét vuông.
+Mẩu nào cũng rộng bằng một dải, tức là $10$ mét. Oliver đẩy ngang chúng vào thùng, không nhấc lên hạ xuống gì cả, thế mà chúng nằm chồng khít lên nhau, vì mẩu thứ nhất đi từ mức $10$ mét đến mức $25$ mét, còn mẩu thứ hai bắt đầu đúng từ đó. Thùng đầy thì rộng $10$ mét, cao $30$ mét. Vậy phần còn ngờ là $300$ mét vuông.
 
 ![Hình 1. Những mẩu thừa ở Đồng Bậc Thang được đẩy ngang vào thùng. Thùng rộng bằng một dải, cao bằng quãng từ chiều sâu đầu tiên đến chiều sâu cuối cùng.](figs/01-vi.svg)
 
@@ -43,33 +43,39 @@ Mấy chỗ gãy bậc chẳng gây hại gì. Có vô số bậc cũng vẫn đ
 
 ## Ngọn đồi
 
-Mảnh đất thứ ba là một ngọn đồi, ít ra thì đứng từ dưới sông nhìn lên là thế. Đó là khu vườn bên kia đường, dài $60$ mét, sâu $\frac{x(60-x)}{100}$ mét. Chiều sâu tăng từ $0$ lên $9$ mét rồi lại giảm về $0$. Chia sáu dải thì các mẩu thừa cao $5,3,1,1,3$ và $5$ mét.
+Chỗ thứ ba trong danh sách là khu vườn bên kia đường. Vườn dài $60$ mét, và ở chỗ cách đầu bên trái $x$ mét thì sâu $\frac{x(60-x)}{100}$ mét. Trên bản vẽ, mép vườn trông như một ngọn đồi: chiều sâu tăng từ $0$ lên $9$ mét rồi lại giảm về $0$. Chia sáu dải thì các mẩu thừa cao $5,3,1,1,3$ và $5$ mét.
 
-Một thùng không đủ nữa, vì trên đường đi xuống các mẩu sẽ nằm đè lên chỗ của những mẩu cũ. Oliver lấy thêm thùng thứ hai, một thùng cho lúc lên, một thùng cho lúc xuống. Thùng nào cũng cao $9$ mét. Mép đất đổi chiều hai lần thì cần ba thùng, đổi chiều mười lần thì cần mười một thùng. Miễn là số lần đổi chiều hữu hạn thì thắng cược.
+Một thùng không đủ nữa, vì trên đường đi xuống các mẩu sẽ nằm đè lên chỗ của những mẩu cũ. Oliver lấy thêm thùng thứ hai, một thùng cho lúc lên, một thùng cho lúc xuống. Thùng nào cũng cao $9$ mét.
+
+Chia sáu dải thì có một cọc đứng đúng chỗ đổi chiều. Chia năm dải thì không: dải thứ ba đi từ mét $24$ đến mét $36$, và chỗ đổi chiều ở mét $30$ nằm bên trong. Hai đầu dải này đất sâu $8{,}64$ mét, ở giữa sâu $9$ mét. Vậy thùng cho lúc lên còn trống một khe $0{,}36$ mét, thùng cho lúc xuống cũng thế. Mẩu thừa cao $0{,}36$ mét, chỉ cần một trong hai khe ấy. Nếu hai khe không bằng nhau thì mẩu thừa cao bằng khe lớn hơn, và nằm vừa ở đó. Vậy chỗ đổi chiều nằm trong một dải cũng chẳng hại gì. Mép đất đổi chiều hai lần thì cần ba thùng, đổi chiều mười lần thì cần mười một thùng, và miễn là số lần đổi chiều hữu hạn thì thắng cược.
 
 ![Hình 4. Khu vườn chia sáu dải thì cần hai thùng, một cho phía đi lên, một cho phía đi xuống. Thùng nào cũng cao 9 mét.](figs/04-vi.svg)
 
-Nhưng nước thì hay gợn sóng. Bạn hình dung một mép đất cứ lên rồi xuống, gợn sau ngắn hơn và thấp hơn gợn trước, và trong mét cuối cùng trước khi tới cổng có vô số gợn như thế. Thùng trên đời này không đủ để đựng. Với mép đất như vậy ta cần một lý do khác, một lý do không đếm thùng mà xem từng mẩu một.
+Nhưng nước thì hay gợn sóng. Bạn hình dung một mép đất cứ lên rồi xuống, gợn sau ngắn hơn và thấp hơn gợn trước, và trong mét cuối cùng trước khi tới cổng có vô số gợn như thế. Giả sử các gợn cao $\frac12$, $\frac13$, $\frac14$ mét và cứ thế. Gợn thứ hai và gợn thứ ba cộng lại đã cao hơn nửa mét, bốn gợn tiếp theo cũng thế, tám gợn sau đó cũng thế, và không bao giờ hết. Thùng dành cho chúng mà chồng lên nhau thì cao hơn mọi ngọn tháp. Những cái thùng như thế không cho ta biết phần còn ngờ có bé hay không, nên ta cần một lý do khác. Lý do này xem từng mẩu một.
 
-![Hình 5. Mép đất có vô số gợn sóng ở gần cổng. Bao nhiêu thùng cũng không đủ, nhưng càng gần cổng thì gợn càng thấp.](figs/05-vi.svg)
+![Hình 5. Mép đất có vô số gợn sóng ở gần cổng. Thùng dành cho chúng mà chồng lên nhau thì cao mãi không hết, nhưng càng gần cổng thì gợn càng thấp.](figs/05-vi.svg)
 
 ## Mẩu nào cũng thấp
 
-Ta trở lại khu vườn và xem mép vườn dốc đến đâu. Dốc nhất là ở hai đầu. Ở đó cứ đi một mét đường thì chiều sâu đổi $60$ xentimét, những chỗ khác đều đổi ít hơn. Vậy trong một dải rộng một mét, vải chỉ sâu hơn ván nhiều nhất $0{,}6$ mét, và trong một dải rộng $w$ mét thì nhiều nhất $0{,}6\,w$.
+Ta trở lại khu vườn và xem mép vườn dốc đến đâu. Chiều sâu ở hai chỗ $x$ và $y$ chênh nhau
+
+$$\frac{y(60-y)}{100}-\frac{x(60-x)}{100}=(y-x)\cdot\frac{60-x-y}{100}.$$
+
+Ở đây $x+y$ nằm giữa $0$ và $120$, nên phân số ấy nằm giữa $0{,}6$ và $-0{,}6$. Đi một mét đường thì chiều sâu đổi nhiều nhất $60$ xentimét. Vậy trong một dải rộng $w$ mét, vải sâu hơn ván nhiều nhất $0{,}6\,w$ mét.
 
 Giáo sư nói một mét vuông. Alice nghĩ: các dải cộng lại rộng $60$ mét. Nếu mẩu thừa nào cũng thấp hơn $\frac1{60}$ mét thì tất cả cộng lại chưa tới $60\cdot\frac1{60}=1$ mét vuông. Vậy cô chia các dải hẹp hơn $\frac1{36}$ mét, vì $0{,}6\cdot\frac1{36}=\frac1{60}$. Như thế phải có hơn $2160$ dải.
 
 ![Hình 6. Các mẩu thừa của khu vườn khi chia mười hai dải. Mẩu nào cũng thấp hơn cái thanh bên phải, nên cộng lại chưa tới chiều cao của thanh nhân với 60 mét.](figs/06-vi.svg)
 
-Nếu dùng hai cái thùng thì chỉ cần hơn $1080$ dải, vì hai cái thùng biết rằng các mẩu nằm chồng lên nhau. Cách mới thì tốn hơn, nhưng chẳng cần biết lên hay xuống. Cách ấy chỉ cần một điều: với chiều cao nào được nói ra cũng có **một bề rộng dùng chung cho cả cánh đồng**, để không mẩu thừa nào cao hơn thế.
+Với hai cái thùng cao $9$ mét, phần còn ngờ nhiều nhất là $2\cdot9\cdot\frac{60}n=\frac{1080}n$, nên chỉ cần hơn $1080$ dải, vì xếp vào thùng thì tận dụng được chuyện các mẩu chồng khít lên nhau. Cách mới tốn dải gấp đôi, nhưng chẳng cần biết mép đất lên hay xuống. Cách ấy chỉ cần một điều: cho trước chiều cao nào cũng có **một bề rộng dùng chung cho cả cánh đồng**, để không mẩu thừa nào cao hơn thế.
 
-Khi nào thì có một bề rộng như vậy? Mép đất phải liên tục, nghĩa là không có chỗ nhảy: ở từng chỗ một, nếu chỉ đi một quãng ngắn thì chiều sâu đổi ít bao nhiêu cũng được. Nhưng ngắn bao nhiêu thì mỗi chỗ một khác. Chỗ dốc đòi dải hẹp, chỗ thoai thoải thì dải rộng cũng được. Ta cần một bề rộng tốt cho mọi chỗ cùng một lúc. Một chương trước có định lý nói về việc này. Nếu mép đất liên tục tại mọi chỗ của con đường, **kể cả hai đầu**, thì với mỗi chiều cao có một bề rộng dùng được khắp nơi. Đó gọi là liên tục đều. Ở đây ta tin định lý ấy và không chứng minh lại.
+Khi nào thì có một bề rộng như vậy? Mép đất phải liên tục, nghĩa là không có chỗ nhảy: ở từng chỗ một, nếu chỉ đi một quãng ngắn thì chiều sâu đổi ít bao nhiêu cũng được. Nhưng ngắn bao nhiêu thì mỗi chỗ một khác. Chỗ dốc đòi dải hẹp, chỗ thoai thoải thì dải rộng cũng được. Ta cần một bề rộng tốt cho mọi chỗ cùng một lúc. Chương 6 có định lý nói về việc này. Nếu mép đất liên tục tại mọi chỗ của con đường, **kể cả hai đầu**, thì với mỗi chiều cao có một bề rộng dùng được khắp nơi. Đó gọi là liên tục đều. Ở đây ta tin định lý ấy và không chứng minh lại.
 
-![Hình 7. Cùng một chiều cao, nói ra ở chỗ dốc và ở chỗ thoai thoải. Chỗ dốc cần dải hẹp, và dải hẹp ấy ở chỗ thoai thoải cũng dùng được.](figs/07-vi.svg)
+![Hình 7. Cùng một chiều cao cho trước, ở chỗ dốc và ở chỗ thoai thoải. Chỗ dốc cần dải hẹp, và dải hẹp ấy ở chỗ thoai thoải cũng dùng được.](figs/07-vi.svg)
 
-Vậy với mép đất liên tục nào ta cũng thắng cược, có gợn sóng hay không. Giáo sư nói ra độ chênh. Alice lấy độ chênh chia cho chiều dài con đường. Được một chiều cao, định lý cho cô một bề rộng, và cô chia dải theo bề rộng ấy hoặc hẹp hơn một chút. Mẩu nào cũng thấp hơn chiều cao kia, nên cộng lại chưa tới độ chênh mà ông đã nói.
+Vậy với mép đất liên tục nào ta cũng thắng cược, có gợn sóng hay không. Giáo sư đưa ra độ chênh. Alice lấy độ chênh chia cho chiều dài con đường. Được một chiều cao, định lý cho cô một bề rộng, và cô chia dải theo bề rộng ấy hoặc hẹp hơn một chút. Mẩu nào cũng thấp hơn chiều cao kia, nên cộng lại chưa tới độ chênh của ông.
 
-Còn nếu thiếu mất một đầu thì sao? Chỗ cuối cùng trong danh sách chỉ là một con mương. Mương bắt đầu từ cổng, ở chỗ cách cổng $x$ mét thì sâu $\frac1x$ mét: ở mét thứ $1$ sâu một mét, ở $0{,}1$ sâu mười mét, ở $0{,}01$ sâu một trăm mét. Qua khỏi cổng thì chỗ nào mép mương cũng liên tục. Nhưng ngay tại cổng thì $\frac1x$ không có giá trị, và gần cổng thì không bề rộng nào dùng được. Dải đầu tiên hẹp đến mấy cũng không có chỗ sâu nhất, nên chẳng tấm vải nào đủ dài. Bà Rood ghi bên cạnh: "không bán".
+Còn nếu thiếu mất một đầu thì sao? Chỗ thứ tư trong danh sách là một bãi lầy. Ở chỗ cách cổng $x$ mét, từ đường ra đến mép nước là $\frac1x$ mét: ở mét thứ $1$ là một mét, ở $0{,}1$ là mười mét, ở $0{,}01$ là một trăm mét. Qua khỏi cổng thì chỗ nào mép bãi cũng liên tục. Nhưng ngay tại cổng thì $\frac1x$ không có giá trị, và gần cổng thì không bề rộng nào dùng được. Dải đầu tiên hẹp đến mấy cũng không có chiều sâu lớn nhất, nên chẳng tấm vải nào đủ dài. Bà Rood ghi bên cạnh: "không bán".
 
 ::: {.verse}
 **Cái thùng của Oliver**
@@ -79,22 +85,22 @@ Còn nếu thiếu mất một đầu thì sao? Chỗ cuối cùng trong danh s�
 | Mẩu này vừa hết ở đâu
 | là nơi mẩu kế bắt đầu nằm lên.
 |
-| Chia đôi từng dải bao lần,
-| thùng cao vẫn vậy, hẹp dần bề ngang.
-| Bậc kia có nhảy rõ ràng
-| cũng nằm gọn đáy, chẳng màng thùng thêm.
+| Chia thêm nhiều dải kề bên,
+| chiều cao thùng vẫn giữ nguyên, hẹp dần.
+| Bậc kia có nhảy mấy lần
+| cũng nằm gọn cả, chẳng cần thùng thêm.
 |
-| Đồi lên rồi lại xuống mềm,
-| thêm thùng thứ nữa đặt bên cho vừa.
-| Gợn nhiều như thể hạt mưa
-| thì đo từng mẩu: mẩu thừa nào cao?
+| Đồi lên rồi xuống êm đềm,
+| lên cần một chiếc, xuống thêm một thùng.
+| Gợn nhiều vô số, trập trùng,
+| thì đo từng mẩu, cao chừng bao nhiêu.
 :::
 
 ## Con đường đã đi
 
-![Hình 8. Hai lý do không cần đến nhau. Một lý do nhìn cả mép đất, một lý do xem từng mẩu, và cả hai đều thắng cược.](figs/08-vi.svg)
+![Hình 8. Hai lý do độc lập với nhau, có một là đủ. Bên trái xếp mọi mẩu vào một thùng, bên phải đo riêng từng mẩu.](figs/08-vi.svg)
 
-Danh sách đã xong, trên bàn có ba tờ hợp đồng. Vừa lúc ấy ông thợ làm bánh đi tới. Ông không muốn mua cả một cánh đồng, ông chỉ muốn ba mươi mét đầu trong cánh đồng của giáo sư Abel. Theo sau ông là ông chủ cối xay với một tờ giấy cũ. Giấy viết rằng ai làm chủ cánh đồng ấy thì nợ ông khu vườn bên kia đường. Nếu cánh đồng bị cắt ra đem bán thì diện tích các mảnh cộng lại có bằng diện tích cả cánh đồng không? Và mảnh đất còn nợ thì tính thế nào?
+Trang đầu của danh sách đã xong. Vừa lúc ấy ông thợ làm bánh đi tới. Ông không muốn mua cả một cánh đồng, ông chỉ muốn ba mươi mét đầu trong cánh đồng của giáo sư Abel. Theo sau ông là ông chủ cối xay với một tờ giấy. Trong giấy, giáo sư đã hứa cho ông khu vườn bên kia đường, mà giáo sư thì chưa mua khu vườn ấy. Nếu cánh đồng bị cắt ra đem bán thì diện tích các mảnh cộng lại có bằng diện tích cả cánh đồng không? Và mảnh đất còn nợ thì tính thế nào?
 
 ## Bí mật toán học
 
@@ -112,7 +118,7 @@ Danh sách đã xong, trên bàn có ba tờ hợp đồng. Vừa lúc ấy ông
 
 Cách đọc các ký hiệu: $P_n$ là phân hoạch thành $n$ đoạn bằng nhau, $L$ và $U$ là tổng dưới và tổng trên của phân hoạch ấy. $m_k$ và $M_k$ là cận dưới đúng và cận trên đúng của $f$ trên đoạn thứ $k$. $\varepsilon$ là độ chênh cho trước, $\delta$ là bề rộng để trả lời.
 
-Phần thứ hai dựa vào hai định lý của các chương trước, và ở đây ta tin chúng: hàm số liên tục trên một đoạn thì đạt giá trị nhỏ nhất và giá trị lớn nhất trên mỗi đoạn con, và hàm số ấy liên tục đều (định lý Heine và Cantor). Trường hợp đơn điệu không cần đến định lý nào trong hai định lý ấy.
+Phần thứ hai dựa vào hai định lý của Chương 6, và ở đây ta tin chúng: hàm số liên tục trên một đoạn thì đạt giá trị nhỏ nhất và giá trị lớn nhất trên mỗi đoạn con, và hàm số ấy liên tục đều (định lý Heine và Cantor). Trường hợp đơn điệu không cần đến định lý nào trong hai định lý ấy.
 
 Còn nhiều hàm số khả tích khác nữa. Nếu $f$ bị chặn, chỉ có bước nhảy ở hữu hạn chỗ và liên tục ở những chỗ còn lại, ta cắm một cọc ở mỗi bên của từng bước nhảy, sát nhau đến mức mấy dải ấy hầu như không có diện tích. Ở phần còn lại thì $f$ liên tục. Vậy $f$ khả tích.
 
@@ -124,16 +130,16 @@ Còn nhiều hàm số khả tích khác nữa. Nếu $f$ bị chặn, chỉ có
 | Bước nhảy có thể vô hại | Cầu thang không có bậc đầu tiên | Gặp bước nhảy không phải sợ |
 | Đổi chiều hữu hạn lần | Mỗi lần lên hay xuống một thùng | Phần lớn các đường cong ta gặp |
 | Hàm số liên tục thì khả tích | Mẩu nào cũng thấp hơn một thanh | Đường cong có bao nhiêu gợn sóng cũng được |
-| Đoạn có cả hai đầu | Con mương không đáy ở cổng | Biết định lý dừng ở đâu |
+| Đoạn có cả hai đầu | Bãi lầy không có chiều sâu lớn nhất ở cổng | Biết định lý dừng ở đâu |
 
 ## Thử nghĩ xem
 
 1. Chiều sâu là $\sqrt x$ với $x$ từ $0$ đến $4$. Bao nhiêu dải bằng nhau thì phần còn ngờ bé hơn một phần nghìn?
 2. Một mép đất tăng, giảm rồi lại tăng, mỗi lần $5$ mét. Các thùng chồng lên nhau cao bao nhiêu, và với các dải rộng $w$ thì phần còn ngờ nhiều nhất là bao nhiêu?
-3. Con mương $\frac1x$ được cắt bỏ đoạn đầu và chỉ bán từ $0{,}01$ đến $1$. Bây giờ có thắng cược không?
+3. Bãi lầy $\frac1x$ được cắt bỏ đoạn đầu và chỉ bán từ $0{,}01$ đến $1$. Bây giờ có thắng cược không?
 
 ::: {.answers}
-**Lời giải.** 1. Chiều sâu tăng từ $0$ đến $2$, nên thùng có diện tích $2\cdot\frac4n=\frac8n$. Số này bé hơn $\frac1{1000}$ khi có hơn $8000$ dải. 2. Ba thùng cao $5$ mét thì được $15$ mét, và phần còn ngờ nhiều nhất là $15\,w$. Nếu một dải chứa chỗ đổi chiều thì mẩu thừa ở đó không cao hơn phần của dải ấy trong cả hai thùng cộng lại. 3. Có, và có đến hai lý do. Từ $0{,}01$ đến $1$ chiều sâu chỉ giảm, từ $100$ mét xuống $1$ mét. Và ở đó chiều sâu liên tục, kể cả tại hai đầu.
+**Lời giải.** 1. Chiều sâu tăng từ $0$ đến $2$, nên thùng có diện tích $2\cdot\frac4n=\frac8n$. Số này bé hơn $\frac1{1000}$ khi có hơn $8000$ dải. 2. Ba thùng cao $5$ mét thì được $15$ mét, và phần còn ngờ nhiều nhất là $15\,w$. Nếu một dải chứa chỗ đổi chiều thì mẩu thừa ở đó nằm vừa một trong các khe mà dải ấy còn trống trong các thùng, nên không cao hơn tổng hai phần nó chiếm trong hai thùng. 3. Có, và có đến hai lý do. Từ $0{,}01$ đến $1$ chiều sâu chỉ giảm, từ $100$ mét xuống $1$ mét. Và ở đó chiều sâu liên tục, kể cả tại hai đầu.
 :::
 
 ## Ghi chú lịch sử

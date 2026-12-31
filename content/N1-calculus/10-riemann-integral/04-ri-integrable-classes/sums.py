@@ -44,6 +44,9 @@ if __name__ == '__main__':
     assert sum(boxes(6)) * 10 == 180 and max(boxes(6)) == 5 and boxes(6) == [5, 3, 1, 1, 3, 5]
     pts = [F(k, 3) for k in range(181)]
     assert all(abs(garden(x) - garden(y)) <= F(6, 10) * abs(x - y) for x in pts[::4] for y in pts)
+    # a turn inside a strip: five strips
+    assert garden(24) == garden(36) == F(864, 100) and 9 - garden(24) == F(36, 100) and boxes(5)[2] == F(36, 100)
+    assert all(garden(y) - garden(x) == (y - x) * F(60 - x - y, 100) for x in range(61) for y in range(61))
     # the questions
     assert F(4 * 2, 8000) == F(1, 1000) and 5 * 3 == 15
     print('ok')

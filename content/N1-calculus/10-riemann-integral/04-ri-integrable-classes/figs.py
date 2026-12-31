@@ -14,7 +14,7 @@ TEXT = {
                        'A staircase from 0 to 1 whose steps get lower and narrower towards 0', 'The garden with six strips and two crates beside it', 'An edge with ripples that get shorter and lower towards the gate',
                        'The garden with twelve strips and a bar that is higher than each leftover piece', 'A steep place with a wide and a narrow strip, and a flat place with the same narrow strip',
                        'The road of the tale: two reasons that lead to the same end'],
-               crate='the crate', road='metres from the gate', strips='{} strips', area='{} m²', more='more and more steps', up='up', down='down', gate='gate', ripples='infinitely many ripples', bar='named height',
+               crate='the crate', road='metres from the gate', left='metres from the left end', strips='{} strips', area='{} m²', more='more and more steps', up='up', down='down', gate='gate', ripples='infinitely many ripples', bar='named height',
                steep='steep: too wide', steep2='steep: narrow', flat='flat: narrow serves too',
                flow=[('Never falls', 'or never rises'), ('No jump', 'with both ends'), ('One crate', 'as wide as a strip'), ('One width', 'serves everywhere'), ('All pieces low', 'height times length'),
                      ('The bet is won', 'the land is integrable')], trust='on trust'),
@@ -22,8 +22,8 @@ TEXT = {
                        'Cầu thang từ 0 đến 1, càng gần 0 bậc càng thấp và càng hẹp', 'Khu vườn chia sáu dải và hai cái thùng bên cạnh', 'Mép đất có những gợn sóng càng gần cổng càng ngắn và thấp',
                        'Khu vườn chia mười hai dải và một thanh cao hơn mọi mẩu thừa', 'Chỗ dốc với dải rộng và dải hẹp, chỗ thoai thoải với cùng dải hẹp ấy',
                        'Đường đi của câu chuyện: hai lý do dẫn đến cùng một chỗ'],
-               crate='cái thùng', road='số mét tính từ cổng', strips='{} dải', area='{} m²', more='còn nhiều bậc nữa', up='đi lên', down='đi xuống', gate='cổng', ripples='vô số gợn sóng', bar='chiều cao đã nói',
-               steep='chỗ dốc: quá rộng', steep2='chỗ dốc: dải hẹp', flat='chỗ thoải: dải hẹp cũng được',
+               crate='cái thùng', road='số mét tính từ cổng', left='số mét tính từ đầu bên trái', strips='{} dải', area='{} m²', more='còn nhiều bậc nữa', up='đi lên', down='đi xuống', gate='cổng', ripples='vô số gợn sóng', bar='chiều cao cho trước',
+               steep='chỗ dốc: quá rộng', steep2='chỗ dốc: dải hẹp', flat='chỗ thoai thoải: cũng được',
                flow=[('Không lúc nào giảm', 'hoặc không lúc nào tăng'), ('Không có chỗ nhảy', 'kể cả hai đầu'), ('Một cái thùng', 'rộng bằng một dải'), ('Một bề rộng', 'dùng được khắp nơi'), ('Mẩu nào cũng thấp', 'cao nhân với dài'),
                      ('Thắng cược', 'mảnh đất khả tích')], trust='tin định lý'),
 }
@@ -114,7 +114,8 @@ def hill(s, lang, t, num):
         lo, hi = sorted((garden(a), garden(b)))
         y, h = m.at(0, hi)[1], float(hi - lo) * 20
         s.rect(m.at(a, 0)[0], m.at(0, lo)[1], w, float(lo) * 20, ORANGE, RUST, 1.2, opacity=.35)
-        piece(s, m.at(a, 0)[0], y, w, h, num(float(hi - lo)))
+        piece(s, m.at(a, 0)[0], y, w, h)
+        s.text(m.at(a, 0)[0] + (12 if i < 3 else w - 12), y + (16 if hi - lo > 1 else -6), num(float(hi - lo)), bold=True, size=15)
         piece(s, 450 if i < 3 else 560, y, w, h, num(float(hi - lo)))
     m.edge()
     m.road()
@@ -124,7 +125,7 @@ def hill(s, lang, t, num):
         s.text(x + 30, 48, name, bold=True)
         s.text(x + 30, 276, '10', size=15)
     s.size(634, 70, 634, 250, '9 m')
-    s.text(220, 298, t['road'], size=15)
+    s.text(220, 298, t['left'], size=15)
 
 
 def ripple(x):
@@ -153,9 +154,9 @@ def low(s, lang, t, num):
     m.edge()
     m.road()
     m.marks([0, 10, 20, 30, 40, 50, 60])
-    s.rect(612, 250 - 3 * 20, 16, 3 * 20, ORANGE, RUST, 1.5, opacity=.8)
-    s.text(620, 178, t['bar'], bold=True, size=15)
-    s.text(310, 298, t['road'], size=15)
+    s.rect(600, 250 - 3 * 20, 16, 3 * 20, ORANGE, RUST, 1.5, opacity=.8)
+    s.text(608, 178, t['bar'], bold=True, size=15)
+    s.text(310, 298, t['left'], size=15)
 
 
 def width(s, lang, t, num):
@@ -167,9 +168,11 @@ def width(s, lang, t, num):
         lo, hi = f(a), f(b)
         piece(s, x0 + a * ux, y0 - hi * uy, (b - a) * ux, (hi - lo) * uy)
         s.curve(pts, DARK, 2.5)
-        s.line(x0, y0, x0 + 10 * ux, y0, INK, 4)
         mid = (lo + hi) / 2
-        bx = x0 + b * ux + 12 if a < 5 else x0 + a * ux - 24
+        for v in (a, b):
+            s.line(x0 + v * ux, y0, x0 + v * ux, y0 - (mid + .8) * uy, INK, 1.2, '4 4')
+        s.line(x0, y0, x0 + 10 * ux, y0, INK, 4)
+        bx = x0 + b * ux + 4 if a < 5 else x0 + a * ux - 14
         s.rect(bx, y0 - (mid + .8) * uy, 10, 1.6 * uy, ORANGE, RUST, 1.5, opacity=.8)
         s.text(x0 + 95, 240, name, bold=True, size=15)
     s.rect(262, 262, 10, 1.6 * 17, ORANGE, RUST, 1.5, opacity=.8)
