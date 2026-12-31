@@ -29,7 +29,7 @@ Vậy cứ khoảng bốn lượt thì có một lượt được đúng nửa n
 
 Nhìn hình vẽ của bậc $10$ thì thấy ngay. Nhưng hình của một bậc chẳng nói gì về bậc sau, nên Alice muốn có lý do.
 
-Hãy đi dọc bậc này từ trái sang phải và ở mỗi viên đá hỏi xem viên kế tiếp sinh ra từ nó như thế nào. Ở vị trí $4$ là số $210$, số đội bốn người. Mỗi đội ấy có thể nhận thêm một người trong $6$ người còn trên bến. Vậy có $210\cdot6=1260$ cặp gồm một đội và một người mới. Mỗi đội năm người xuất hiện ở đó mấy lần? Ai trong $5$ người cũng có thể là người đến sau cùng, nên đội ấy xuất hiện $5$ lần. Và đúng là $1260:5=252$. Từ $210$ sang $252$, ta nhân với $\frac65$.
+Hãy đi dọc bậc này từ trái sang phải và ở mỗi viên đá hỏi xem viên kế tiếp sinh ra từ đó như thế nào. Ở vị trí $4$ là số $210$, số đội bốn người. Mỗi đội ấy có thể nhận thêm một người trong $6$ người còn trên bến. Vậy có $210\cdot6=1260$ cặp gồm một đội và một người mới. Mỗi đội năm người xuất hiện ở đó mấy lần? Ai trong $5$ người cũng có thể là người đến sau cùng, nên đội ấy xuất hiện $5$ lần. Và đúng là $1260:5=252$. Từ $210$ sang $252$, ta nhân với $\frac65$.
 
 Ở vị trí nào cũng đếm được như thế. Tử số là số người còn trên bến, mẫu số là số người của đội mới.
 
@@ -148,7 +148,7 @@ Nhưng Oliver đã ghi lại một lượt tung, từng đồng một theo thứ
 3. Vì sao số lớn nhất trong mười một số ở bậc $10$ ít nhất cũng bằng $1024:11$, dù ta chẳng biết gì về bậc ấy ngoài tổng của nó?
 
 ::: {.answers}
-**Lời giải.** 1. Không. Có $16$ dãy có khả năng như nhau. Hai gái hai trai chiếm $6$ dãy. Ba gái một trai chiếm $4$ dãy, ba trai một gái cũng $4$ dãy, cộng lại là $8$. Viên đá ở giữa là lớn nhất, nhưng ở đây nó phải đọ với hai viên khác gộp lại. 2. Dùng công thức của chương 2: tử số là $20\cdot19\cdots11$, mẫu số là $10\cdot9\cdots1$. Các số nguyên tố $11$, $13$, $17$ và $19$ nằm trên tử. Dưới mẫu chỉ có các số đến $10$, không số nào khử được những số nguyên tố ấy. Vì thế chúng ở lại trong kết quả. 3. Nếu cả mười một số đều nhỏ hơn $1024:11$ thì tổng của chúng nhỏ hơn $1024$. Vậy ít nhất một số phải bằng hoặc lớn hơn trung bình cộng, vào khoảng $93$. Con số thật là $252$.
+**Lời giải.** 1. Không. Có $16$ dãy có khả năng như nhau. Hai gái hai trai chiếm $6$ dãy. Ba gái một trai chiếm $4$ dãy, ba trai một gái cũng $4$ dãy, cộng lại là $8$. Viên đá ở giữa là lớn nhất, nhưng ở đây phải đọ với hai viên khác gộp lại. 2. Dùng công thức của chương 2: tử số là $20\cdot19\cdots11$, mẫu số là $10\cdot9\cdots1$. Các số nguyên tố $11$, $13$, $17$ và $19$ nằm trên tử. Dưới mẫu chỉ có các số đến $10$, không số nào khử được những số nguyên tố ấy. Vì thế chúng ở lại trong kết quả. 3. Nếu cả mười một số đều nhỏ hơn $1024:11$ thì tổng của chúng nhỏ hơn $1024$. Vậy ít nhất một số phải bằng hoặc lớn hơn trung bình cộng, vào khoảng $93$. Con số thật là $252$.
 :::
 
 ## Ghi chú lịch sử
