@@ -7,13 +7,13 @@ TEXT = {
     'en': dict(first='the first', second='the second, upside down', wide='5 wide', high='6 high', old='counted already: 15', new='new: 6', s5='step 5', s6='step 6',
                three='three hats', two='two hats', a='without the last', b='without the first', mid='in both heaps', none='no hat is in both', post='the lamp post', tile='one L-tile', from_='21 of these',
                cut='cut into four', lay='one tile round the middle', whole='whole',
-               r2='The step', r2b='Work only on what is new', r3='The step holds always', r3b='Also from 1 to 2', r4='A claim worth having', r4b='Any square, not only the middle', res='A proof by induction', resb='The floor of 8 by 8 with 21 tiles',
+               r2='The step', r2b='Work only on what is new', r3='Each step must hold', r3b='Also from 1 to 2', r4='A claim worth having', r4b='Any square, not only the middle', res='A proof by induction', resb='The floor of 8 by 8 with 21 tiles',
                t1='A staircase of cubes and the same staircase upside down make a wall', t2='A staircase up to step 5 and the new column of step 6', t3='A square of 5 by 5 made of five L shapes', t4='Three hats and two hats, each with two heaps marked',
                t5='A floor of 8 by 8 squares with a lamp post, and one L-tile beside it', t6='A floor of 4 by 4: cut into quarters, then with one tile round the middle', t7='The floor of 8 by 8 covered with 21 L-tiles', t8='Boxes that carry the result'),
     'vi': dict(first='cái thứ nhất', second='cái thứ hai, lật ngược', wide='rộng 5', high='cao 6', old='đã đếm rồi: 15', new='mới: 6', s5='bậc 5', s6='bậc 6',
                three='ba chiếc mũ', two='hai chiếc mũ', a='bỏ chiếc cuối', b='bỏ chiếc đầu', mid='có trong cả hai nhóm', none='không chiếc nào có trong cả hai', post='cột đèn', tile='một viên chữ L', from_='có 21 viên như vậy',
                cut='cắt làm bốn phần', lay='một viên quanh tâm', whole='nguyên',
-               r2='Bước quy nạp', r2b='Chỉ làm với phần mới thêm', r3='Bước nào cũng được', r3b='Kể cả từ 1 sang 2', r4='Khẳng định đủ rộng', r4b='Ô bất kỳ, không riêng ô giữa', res='Một chứng minh bằng quy nạp', resb='Sàn 8 nhân 8 với 21 viên gạch',
+               r2='Bước quy nạp', r2b='Chỉ làm với phần mới thêm', r3='Bước nào cũng phải đúng', r3b='Kể cả từ 1 sang 2', r4='Khẳng định đủ rộng', r4b='Ô bất kỳ, không riêng ô giữa', res='Một chứng minh bằng quy nạp', resb='Sàn 8 nhân 8 với 21 viên gạch',
                t1='Một cầu thang bằng khối vuông và một cái y như thế lật ngược ghép thành bức tường', t2='Cầu thang đến bậc 5 và cột mới của bậc 6', t3='Hình vuông 5 nhân 5 gồm năm chữ L', t4='Ba chiếc mũ và hai chiếc mũ, mỗi hàng có hai nhóm được khoanh',
                t5='Cái sàn 8 nhân 8 ô có một cột đèn, bên cạnh là một viên gạch chữ L', t6='Sàn 4 nhân 4: cắt làm bốn phần, rồi đặt một viên quanh tâm', t7='Sàn 8 nhân 8 lát kín bằng 21 viên gạch chữ L', t8='Các ô đỡ lấy kết luận'),
 }
@@ -115,7 +115,7 @@ def draw(lang, t, num):
         s.text(x + 125, 28, words, bold=True)
         x0 = x + 35 + (3 - k) * step / 2
         for i in range(k):
-            hat(s, x0 + i * step, 128, BROWN if i < k - 1 else BLUE)
+            hat(s, x0 + i * step, 128, BLUE if (k, i) == (2, 1) else BROWN)
         w = (k - 2) * step
         s.rect(x0 - 38, 88, w + 76, 58, stroke=INK, width=2, r=26)
         s.rect(x0 + step - 38, 80, w + 76, 74, stroke=ORANGE, width=2.5, r=30)

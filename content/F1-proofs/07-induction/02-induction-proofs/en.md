@@ -21,10 +21,10 @@ The two fit. Where the first staircase has one cube, the second has five, where 
 | So take a second, just the same,
 |     And turn it upside down.
 |
-| Together they are one smooth wall.
-|     You need not count a stone.
-| Take long times high and cut in half:
-|     One staircase on its own.
+| The jagged edges make a wall
+|     With neither gap nor crack.
+| Take wide times high and cut in half:
+|     You have one staircase back.
 :::
 
 With a staircase up to step $n$ the wall is $n$ wide and $n+1$ high. The claim is then $1+2+\dots+n=\frac{n(n+1)}2$.
@@ -52,13 +52,19 @@ Professor Abel wrote the pattern on the kitchen wall, in four lines.
 3. Write down what you may use, the claim for $k$, and what you need, the claim for $k+1$.
 4. Get from the one to the other, and say where you have used the claim for $k$.
 
-If line 4 never uses the claim for $k$, either induction was not needed, or something is wrong. With this pattern they went through three more claims. The question was each time the same: what is new on the way from $k$ to $k+1$?
+If line 4 never uses the claim for $k$, either induction was not needed, or something is wrong. They tried the pattern on a sum of doublings.
 
-| Claim | First lamp | What is new | Why it fits |
+1. From $n=0$ on, $1+2+4+\dots+2^n=2^{n+1}-1$.
+2. At $n=0$ the sum is only $1$, and $2^1-1=1$.
+3. We may use $1+2+\dots+2^k=2^{k+1}-1$. We need $2^{k+2}-1$ for the sum that goes one number further.
+4. What is new is the number $2^{k+1}$. So the longer sum is $(2^{k+1}-1)+2^{k+1}$. Two times $2^{k+1}$ is $2^{k+2}$, and that leaves $2^{k+2}-1$.
+
+With numbers: $1+2+4+8=15$, the new number is $16$, and $15+16=31=32-1$. Two more claims go the same way.
+
+| Claim, and from where on | First lamp | What is new | Why it fits |
 |---|---|---|---|
-| The first $n$ odd numbers add up to $n^2$ | $1=1^2$ | the odd number $2k+1$ | $k^2+2k+1=(k+1)^2$ |
-| $1+2+4+\dots+2^n$ is $2^{n+1}-1$ | $1=2-1$ | the number $2^{k+1}$ | two times $2^{k+1}$ is $2^{k+2}$, and the $-1$ stays |
-| $4^n-1$ can be divided by $3$ | $4^0-1=0$ | three times $4^k$ | $4^{k+1}-1=3\cdot4^k+(4^k-1)$, and $3$ divides both parts |
+| From $n=1$ on, the first $n$ odd numbers add up to $n^2$ | $1=1^2$ | the next odd number; after $2k-1$ this is $2k+1$ | $k^2+2k+1=(k+1)^2$ |
+| From $n=0$ on, $4^n-1$ is a multiple of $3$ | $4^0-1=1-1=0=3\cdot0$ | $4^{k+1}$ is $4^k$ and $3\cdot4^k$ more | $4^{k+1}-1=(4^k-1)+3\cdot4^k$, and both parts are multiples of $3$ |
 
 The first of them can also be seen. An odd number of small squares makes an L that fits round a square and turns it into the next one.
 
@@ -72,7 +78,7 @@ On the hook hung the keeper's brown hat, and beside it Oliver's blue one. One of
 
 The lines speak of the hats in the middle. In a heap of three there is one, and the reason is good. In a heap of two hats there is none. Without the first hat only the last is left, without the last only the first, and nothing joins the two.
 
-![Figure 4. Three hats have a middle one, and it joins the two heaps. With two hats no hat is in both heaps.](figs/04-en.svg)
+![Figure 4. By the supposition each marked heap has one colour. With three hats the middle one is in both heaps, so all have its colour. With two hats no hat is in both heaps, and they can be brown and blue.](figs/04-en.svg)
 
 So the arm from lamp $1$ to lamp $2$ is broken, and all the arms after it are in order. This is enough to leave everything dark from $2$ on. The step must hold for every $k$ from the first lamp on, and it is the smallest $k$ that one should try.
 
@@ -94,7 +100,7 @@ Next, a floor of $4$ by $4$. She cut it into four quarters of $2$ by $2$. In one
 
 One tile is laid round the middle, so that it covers one square of each whole quarter. Then there are four floors of $2$ by $2$, each with one square missing, and we know how to do those. This makes $1+4\cdot1=5$ tiles.
 
-The floor of $8$ by $8$ is cut in the same way into four quarters of $4$ by $4$. One tile goes round the middle, and each quarter is a floor that we can do with $5$ tiles. Together that is $1+4\cdot5=21$. This is the arm: *if* one can do each floor whose side is $2^k$, with the missing square anywhere, then one can do each floor with twice this side.
+The floor of $8$ by $8$ is cut in the same way into four quarters of $4$ by $4$. One tile goes round the middle, and each quarter is a floor that we can do with $5$ tiles. Together that is $1+4\cdot5=21$. This is the arm: *if* one can do each floor whose side is $2^k$, with the missing square anywhere, then one can do each floor with twice this side. The sides are $2$, $4$, $8$, $16$ and so on, the powers of $2$, because we always double, starting with $2$. About a floor with side $6$ or $10$ this proof says nothing.
 
 | Side of the floor | Squares to cover | Tiles |
 |---:|---:|---:|
@@ -109,7 +115,7 @@ The floor of $8$ by $8$ is cut in the same way into four quarters of $4$ by $4$.
 
 At the beginning Oliver had wanted to promise less. He would only say that it works if the post stands in the middle, on one of the four squares there. That sounds easier. But look at the quarters after the first cut. In each of them the missing square is in a corner, and about corners his promise says nothing, so he would have nothing to use.
 
-Alice had promised it for *every* place. She had more to show, but in the step she was also allowed to use more. In induction a larger claim can be the easier one, because the claim for $k$ is what one works with.
+Alice had promised it for *every* place. So she could use it for a missing square in a corner too. In induction a larger claim can be the easier one, because the claim for $k$ is what one works with.
 
 ## The road so far
 
@@ -124,7 +130,7 @@ Alice had promised it for *every* place. She had more to show, but in the step s
 |     And leave him any square.
 |
 | One tile laid at the crossing point
-|     Bites three of them, and then
+|     Takes one from three, and then
 | Each quarter has its own free square,
 |     And we begin again.
 :::
@@ -165,7 +171,7 @@ The dots mean "and so on in the same way". $2n-1$ is the odd number with the num
 
 ## History notes
 
-**The monk and the odd numbers.** Francesco Maurolico was a mathematician in Sicily. In 1557 he wrote two books on arithmetic, which were printed later, and in the first of them he goes from one numbered statement to the next. Number XIII says that a square number plus the odd number that comes after it makes the next square. Number XV says that the first $n$ odd numbers together make the square number of $n$. He tests a few cases, and then he uses number XIII to go from each case to the next. This has been called the first real proof by induction. What he added in each step was one L of small squares.
+**The monk and the odd numbers.** Francesco Maurolico was a mathematician in Sicily and, from 1550 on, a Benedictine. In 1557 he wrote two books on arithmetic, which were printed later, and in the first of them he goes from one numbered statement to the next. Number XIII says that a square number plus the odd number that comes after it makes the next square. Number XV says that the first $n$ odd numbers together make the square number of $n$. He tests a few cases, and then he uses number XIII to go from each case to the next. This has been called the first real proof by induction. The odd number that he adds in each step is one of our L shapes.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Francesco Maurolico", MacTutor History of Mathematics Archive.*
 
