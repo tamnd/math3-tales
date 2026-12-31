@@ -1,59 +1,151 @@
-"""The pictures of N1 7.2: the lath on the door, the nail under three glasses, and the paddle in the water."""
-from math import cos, radians, sin
+"""The pictures of N1 7.2: the weevil's curve, three glasses, two errors, the root, the corner, the threads from a pin."""
+import os
+import sys
+from math import hypot, sqrt
 
-from kit import BLUE, INK, RED, SOFT, WOOD, line, person, save, text
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import pin, sieve, way
 
-WATER, WALL, BRASS = '#8fb3cf', '#efe6d3', '#c79a2b'
-MILLER, WRIGHT = ('clara', dict(coat='#efe9dc', hair='#8a7f74')), ('bernard', dict(coat='#7a6a52', hair='#e8e4da'))
+TEXT = {
+    'en': dict(titles=['The curve of the cork with the tangent at 10', 'One place under three glasses', 'The errors divided by the step', 'The root and its tangent at 4', 'The graph of the distance from 0 under glasses', 'Threads from a pin and their slopes', 'The steps of the tale'],
+               way='distance (m)', time='time (s)', tangent='tangent', cork='cork', view=['5 seconds', '1 second', '1 tenth of a second'], view0='to each side:',
+               err='error divided by h', h='h (s)', ruler="Oliver's ruler", gap='0.25 too high', root='root', area='area', side='side', at0='at 0', at0s='at 0, stronger', at1='beside the 0',
+               pin='pin', thread='slope of the thread', road=[
+                   ('A line', 'in place of the curve'), ('Its error', 'small, but is that enough?'), ('Divided by h', 'what the glass shows'), ('Only one line', 'with error/h going to 0'),
+                   ('Same as f′', 'both or neither'), ('Thread', 'a slope without a jump')]),
+    'vi': dict(titles=['Đồ thị quãng đường của nút bấc và tiếp tuyến tại 10', 'Một điểm dưới ba tấm kính', 'Các sai số chia cho bước đi', 'Căn bậc hai và tiếp tuyến tại 4', 'Đồ thị của khoảng cách đến 0 dưới kính', 'Các sợi chỉ từ cái đinh và độ dốc của chúng', 'Các bước của câu chuyện'],
+               way='quãng đường (m)', time='thời gian (s)', tangent='tiếp tuyến', cork='nút bấc', view=['5 giây', '1 giây', '1 phần mười giây'], view0='mỗi phía:',
+               err='sai số chia cho h', h='h (s)', ruler='thước của Oliver', gap='cao hơn 0,25', root='căn bậc hai', area='diện tích', side='cạnh', at0='tại 0', at0s='tại 0, kính mạnh hơn', at1='bên cạnh số 0',
+               pin='đinh', thread='độ dốc của sợi chỉ', road=[
+                   ('Đường thẳng', 'thay cho đường cong'), ('Sai số', 'nhỏ, nhưng đã đủ chưa?'), ('Chia cho h', 'phần thấy được trong kính'), ('Chỉ một đường', 'sai số chia h tiến về 0'),
+                   ('Cũng là f′', 'cùng có hoặc cùng không'), ('Sợi chỉ', 'độ dốc không nhảy')]),
+}
 
 
-def curve(pts, c=BLUE, w=2.4, extra=''):
-    return f'<path d="M{" L".join(f"{x:.1f} {y:.1f}" for x, y in pts)}" fill="none" stroke="{c}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round" {extra}/>'
+def weevil(s, x, y, k=1.0, turn=0):
+    """A weevil that walks to the right, with its feet at (x, y)."""
+    legs = ''.join(f'<path d="M{d} -5L{d - 3} 0" stroke="#5a4632" stroke-width="1.6"/>' for d in (-5, 0, 5))
+    s.add(f'<g transform="translate({x:.1f} {y:.1f}) rotate({turn}) scale({k})">{legs}<ellipse cx="0" cy="-8" rx="10" ry="6" fill="#7a5a3c"/>'
+          '<circle cx="11" cy="-8" r="4.5" fill="#5a4632"/><path d="M14 -7Q21 -6 22 0" stroke="#5a4632" stroke-width="2" fill="none"/><circle cx="12" cy="-9" r="1.2" fill="#fff"/></g>')
 
 
-def glass(x, y, r, a=60):
-    ux, uy = cos(radians(a)), sin(radians(a))
-    return [line(x+r*ux, y+r*uy, x+2.1*r*ux, y+2.1*r*uy, WOOD, r*.24), f'<circle cx="{x}" cy="{y}" r="{r}" fill="#fff" fill-opacity=".55" stroke="{BRASS}" stroke-width="{r*.16:.1f}"/>']
+def glass(s, cx, cy, r, lines):
+    """A magnifying glass. Each line has points in units of the radius, a colour, a width and a dash. Only the part inside is drawn."""
+    s.line(cx + r * .72, cy + r * .72, cx + r * 1.12, cy + r * 1.12, '#7a5a3c', 11)
+    s.add(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{SAND}"/>')
+    for points, colour, width, dash in lines:
+        kept = [(cx + r * u, cy - r * v) for u, v in points if hypot(u, v) < .985]
+        at = ' '.join(f'{x:.1f},{y:.1f}' for x, y in kept)
+        s.add(f'<polyline points="{at}" fill="none" stroke="{colour}" stroke-width="{width}"' + (f' stroke-dasharray="{dash}"' if dash else '') + '/>')
+    s.add(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{INK}" stroke-width="5"/>')
 
 
-if __name__ == '__main__':
-    # 1: the door, 22 pixels for a hand
-    W, H = 640, 400
-    ox, oy, u = 44, 372, 23
-    b = [f'<rect width="{W}" height="{H}" fill="{WALL}"/>', f'<rect x="22" y="10" width="330" height="378" fill="#cfae83" stroke="{INK}" stroke-width="2"/>']+[line(22+55*k, 10, 22+55*k, 388, '#a98759', 1.4) for k in range(1, 6)]
-    P = lambda t, y: (ox+u*t, oy-u*y)          # noqa: E731
-    b += [curve([P(t/10, t*t/1000) for t in range(121)], '#fff', 9), curve([P(t/10, t*t/1000) for t in range(121)], BLUE, 5)]
-    b += [curve([P(6.6, 10-2*3.4), P(12.3, 10+2*2.3)], INK, 3.4), curve([P(6.6, 10-1.8*3.4), P(12.3, 10+1.8*2.3)], RED, 3.4, 'stroke-dasharray="11 6"')]
-    b += [f'<circle cx="{P(t, 0)[0]:.1f}" cy="{P(0, t*t/10)[1]:.1f}" r="{6 if t == 10 else 3.4}" fill="{INK}" stroke="#fff" stroke-width="1.2"/>' for t in range(13)]
-    b += [text(P(10, 0)[0]-14, P(0, 10)[1]-12, '10', 22, INK, 'end')]
-    b += [person('alice', 420, 380, 1.45, -1, 62), person('oliver', 498, 380, 1.5, -1, 40), person(WRIGHT, 592, 380, 1.65, -1, -45)]
-    save('1-door.svg', W, H, b, 'A lath bends round nails on a door. Two straight sticks go through the nail at ten, one drawn solid and one dashed. Alice, Oliver and the wheelwright look at it')
+def curve(s, lang, t, num):
+    p = s.plane(70, 330, 42, (0, 13), (0, 15), step=5, unit_y=19)
+    s.text(400, 366, t['time'], size=15)
+    s.text(84, 24, t['way'], at='start', size=15)
+    s.line(*p(5.2, .4), *p(12.6, 15.2), ORANGE, 3)
+    s.curve([p(i / 10, way(i / 10)) for i in range(124)])
+    s.dot(*p(10, 10), ORANGE, 7)
+    weevil(s, *(a + b for a, b in zip(p(8.4, way(8.4)), (0, -1), strict=True)), 1.5, -36)
+    s.line(110, 90, 140, 90, BLUE, 3)
+    s.text(150, 95, t['cork'], at='start')
+    s.line(110, 118, 140, 118, ORANGE, 3)
+    s.text(150, 123, t['tangent'], at='start')
 
-    # 2: from the nail to the right edge of the sheet
-    W, H = 640, 330
-    b = []
-    for k, (n, h) in enumerate((('1 s', 1), ('0.1 s', .1), ('0.01 s', .01))):
-        x, y, w, t = 22+206*k, 296, 176, 100
-        b += [f'<rect x="{x}" y="46" width="{w}" height="{y-46}" fill="#fff" stroke="{INK}" stroke-width="1.6"/>', line(x, y, x+w, y-1.8*t, RED, 4, 'stroke-dasharray="11 6"')]
-        b += [line(x, y, x+w, y-2*t, INK, 3.2), curve([(x+w*q/40, y-t*(2*q/40+h*(q/40)**2/10)) for q in range(41)], BLUE, 5+k, 'opacity=".75"' if k else '')]
-        b += [f'<circle cx="{x}" cy="{y}" r="6.5" fill="{INK}"/>', text(x+w, 322, n, 20, INK, 'end')]
-        b += glass(x+22, 74, 9+4*k)
-    save('2-glasses.svg', W, H, b, 'Three sheets with the same nail in the lower left corner. The blue water line bends less and less and covers the solid stick, and the dashed stick stays below it')
 
-    # 3: rim and water
-    W, H = 640, 330
-    b, x, q = [], 30, 2.6
-    for y, s, m in ((36, 1/3, 2), (136, 1/3, 1.8), (236, 1, 2)):
-        water, rim = 200*s+10*s*s, 100*m*s
-        b += [f'<rect x="{x}" y="{y}" width="{q*water:.1f}" height="28" fill="{WATER}" stroke="{INK}" stroke-width="1.4"/>', f'<rect x="{x}" y="{y+32}" width="{q*rim:.1f}" height="20" fill="{WOOD}" stroke="{INK}" stroke-width="1.4"/>']
-        b += [f'<rect x="{x+q*rim:.1f}" y="{y+32}" width="{q*(water-rim):.1f}" height="20" fill="{RED}" opacity=".75"/>', line(x+q*water, y-6, x+q*water, y+60, RED, 1.8)]
-        b += [text(x+q*water+14, y+34, f'{water-rim:.1f} cm', 22, RED, 'start') if s < 1 else text(x+q*water-16, y+78, '10 cm', 22, RED), text(x+14, y+21, '1/3 s' if s < 1 else '1 s', 18, INK, 'start'), text(x+14, y+48, str(m), 17, '#fff', 'start')]
-    save('3-paddle.svg', W, H, b, 'Three pairs of bars. After a third of a second the rim for 2 is 1.1 centimetres behind the water and the rim for 1.8 is 7.8 behind. After a whole second the rim for 2 is ten centimetres behind')
+def glasses(s, lang, t, num):
+    us = [i / 200 for i in range(-200, 201)]
+    for k, w in enumerate((5, 1, .1)):
+        cx = 120 + 225 * k
+        bent = [(u, .5 * (2 * u + w * u * u / 10)) for u in us]
+        glass(s, cx, 118, 92, [(bent, BLUE, 4.5, ''), ([(u, u) for u in us], ORANGE, 2.5, '9 7')])
+        s.dot(cx, 118, ORANGE, 5)
+        s.text(cx - 8, 252, t['view0'], size=15)
+        s.text(cx - 8, 274, t['view'][k], bold=True)
 
-    # the play on paper: a curve, a stick and a glass
-    W, H = 620, 220
-    b = [f'<rect x="130" y="12" width="360" height="184" fill="#fff" stroke="{INK}" stroke-width="1.6"/>', curve([(146+k*4.1, 184-160*(k/80)**2) for k in range(81)], BLUE, 5)]
-    px, py = 146+50*4.1, 184-160*(50/80)**2
-    b += [line(px-72, py+60, px+120, py-100, RED, 3.6, 'stroke-dasharray="11 6"')]+glass(px, py, 34, 40)+[line(px-23, py+21, px+23, py-21, BLUE, 6), line(px-24, py+17, px+24, py-17, RED, 3.4, 'stroke-dasharray="7 5"'), f'<circle cx="{px}" cy="{py:.1f}" r="5" fill="{INK}"/>']
-    b += [person('oliver', 66, 206, 1.05, 1, 34), person(MILLER, 556, 206, 1.12, -1, 20), line(14, 207, 606, 207, SOFT, 2)]
-    save('play-still.svg', W, H, b, 'A drawn curve with a dashed stick through one point, and a magnifying glass over the point')
+
+def errors(s, lang, t, num):
+    x, y = lambda h: 120 + 440 * h, lambda e: 260 - 2000 * e
+    s.arrow(120, 260, 600, 260, GREY, 1.5, head=8)
+    s.arrow(120, 260, 120, 34, GREY, 1.5, head=8)
+    for e in (.05, .1):
+        s.line(120, y(e), 580, y(e), '#e6e6e6', 1)
+        s.text(108, y(e) + 5, num(e), GREY, at='end', size=14)
+    for h in (0, .1, .5, 1):
+        s.line(x(h), 260, x(h), 265, GREY, 1.5)
+        s.text(x(h), 283, num(h), GREY, size=14)
+    s.line(x(0), y(0), x(1), y(.1), ORANGE, 3)
+    s.line(x(0), y(.1), x(1), y(0), INK, 3, '8 6')
+    for h in (.1, .5, 1):
+        s.dot(x(h), y(h / 10), ORANGE)
+        s.dot(x(h), y((1 - h) / 10), INK, 5)
+    s.text(136, 42, t['err'], at='start')
+    s.text(620, 265, t['h'], at='start')
+    s.text(x(.8) - 8, y(.08) - 14, t['tangent'], at='end', bold=True)
+    s.text(x(.23) + 10, y(.077) - 12, t['ruler'], at='start', bold=True)
+
+
+def root(s, lang, t, num):
+    p = s.plane(80, 250, 54, (0, 10), (0, 3), unit_y=62, num=num)
+    s.line(*p(0, 1), *p(10, 3.5), ORANGE, 3)
+    s.curve([p(i / 100, sqrt(i / 100)) for i in range(101)] + [p(i / 10, sqrt(i / 10)) for i in range(10, 101)])
+    s.dot(*p(4, 2), ORANGE, 7)
+    s.line(*p(9, 3), *p(9, sieve(9)), INK, 3)
+    s.text(p(9, 3.25)[0] - 8, p(9, 3.25)[1] - 14, t['gap'], at='end')
+    s.text(p(6.4, 2.6)[0], p(0, 1.95)[1], t['root'], at='start')
+    s.text(p(1.4, 1.6)[0], p(0, 1.75)[1], t['tangent'])
+    s.text(94, 34, t['side'], at='start')
+    s.text(350, 292, t['area'])
+
+
+def corner(s, lang, t, num):
+    us = [i / 200 for i in range(-200, 201)]
+    v = [(u, abs(u) - .25) for u in us]
+    for cx, words in ((120, t['at0']), (345, t['at0s'])):
+        glass(s, cx, 118, 92, [(v, BLUE, 4.5, '')])
+        s.text(cx - 8, 254, words, bold=True)
+    weevil(s, 118, 131, 1)
+    weevil(s, 341, 122, 2.2)
+    glass(s, 570, 118, 92, [([(u, u) for u in us], BLUE, 4.5, '')])
+    weevil(s, 566, 121, 1.8, -45)
+    s.text(562, 254, t['at1'], bold=True)
+
+
+def threads(s, lang, t, num):
+    p = s.plane(60, 250, 20, (0, 14), (0, 15), step=5, unit_y=13)
+    s.text(70, 28, t['way'], at='start', size=15)
+    s.curve([p(i / 10, way(i / 10)) for i in range(141)])
+    for a in (0, 4, 7, 13):
+        s.line(*p(10, 10), *p(a, way(a)), INK, 1.8)
+        s.dot(*p(a, way(a)), INK, 4)
+    s.dot(*p(10, 10), ORANGE, 7)
+    s.text(p(10, 10)[0] + 14, p(10, 10)[1] + 14, t['pin'], at='start', bold=True)
+    s.text(200, 292, t['time'], size=15)
+    q = s.plane(410, 250, 17, (0, 14), (0, 3), step=5, unit_y=66, grid=False, numbers=False)
+    for i in (5, 10):
+        s.text(q(i, 0)[0], 270, i, GREY, size=14)
+    for j in (1, 2):
+        s.text(400, q(0, j)[1] + 5, j, GREY, at='end', size=14)
+    s.line(*q(0, pin(0)), *q(14, pin(14)), BLUE, 2.5)
+    for a in (0, 4, 7, 13):
+        s.dot(*q(a, pin(a)), INK, 4)
+    s.line(*q(10, 0), *q(10, 2), GREY, 1.5, '5 5')
+    s.dot(*q(10, 2), ORANGE, 7)
+    s.text(420, 28, t['thread'], at='start', size=15)
+    s.text(530, 292, t['time'], size=15)
+
+
+def road(s, lang, t, num):
+    s.road(t['road'])
+
+
+def draw(lang, t, num):
+    for i, (picture, h) in enumerate(((curve, 380), (glasses, 285), (errors, 300), (root, 305), (corner, 270), (threads, 305), (road, 215))):
+        s = Sheet(700, h)
+        picture(s, lang, t, num)
+        s.save(f'{i + 1:02d}', lang, t['titles'][i])
+
+
+both(draw, TEXT)

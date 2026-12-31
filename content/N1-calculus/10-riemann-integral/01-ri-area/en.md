@@ -1,223 +1,194 @@
 ---
 title: From Inside and from Outside
+form: 2
+quote: "I can measure anything that keeps still and has corners."
+by: "Mrs Rood, surveyor, with her back to the river"
 ---
 
-::: riddle
-| You cannot pick me up, although
-| you mow me, paint me, sweep me.
-| Lay two of me together, so
-| there's one, and you may keep me.
+The meadow was for sale by the square metre, and nobody could say how many square metres there were. Three of its sides gave no trouble. The road ran along the front, dead straight, for $100$ metres. At the gate a fence stood at a right angle to the road, $20$ metres long, and at the far end stood another, $120$ metres long. The fourth side was the Long River, and nobody had ever asked the river to run straight. How large is a meadow, if one of its sides is crooked?
 
-*Chapter 10. The Meadow with One Crooked Side*
-:::
+Professor Abel wanted it for thinking out of doors, and he had brought his friends Alice and Oliver to help him measure. The price was $3$ crowns for $100$ square metres. The surveyor, Mrs Rood, was selling it for the Road Office. She unfolded a table and laid a sheet of paper on it with the words "Size" and "Price". Then she looked at the river for a while and put the cap back on her pen.
 
-::: sofar
-**The story so far.** The post has come down from the hut, along sixty new poles, and she has brought the second letter. There is one sentence in it: *And how much has gone by?* The children do not know what it means. The town of Nearly has eaten its last flour, and it asks something that sounds almost the same. How much is there?
-:::
+## What one can measure
 
-On Monday morning the barley had little white noses.
+A square metre is a tile with sides of one metre. A rectangle that is $100$ metres long and $20$ metres deep holds $2000$ such tiles. Whatever has only straight sides can be cut into triangles, and a triangle is half of a rectangle. But no triangle has a side that bends, and along the river a crumb is always left over.
 
-It lay in a wet sack in the bakery, and the whole town stood round it. It had been dry until Sunday evening. Then the watchman had come by and had thought that it looked thirsty.
+Mrs Rood could at least measure the **depth**. This is the way from the road to the river, at a right angle to the road. She stretched a rope at every quarter of the road, and Oliver read off the metres.
 
-"I meant it kindly," said the watchman. He had taken off both caps.
+| Metres from the gate | 0 | 25 | 50 | 75 | 100 |
+|---|---:|---:|---:|---:|---:|
+| Depth in metres | 20 | 26.25 | 45 | 76.25 | 120 |
 
-"In six days they're this long," said the baker, and he showed a fingernail. It was a big one. "On Saturday at noon it has to be in the ground. After that they break when you touch them, and then it's soup." He looked into the sack. "It's the bread for next winter. There isn't any other."
+![Figure 1. The meadow, with the road below and the river above. At the gate it is 20 metres deep and at the far end 120, and all the way it only gets deeper.](figs/01-en.svg)
 
-"How much is it?" asked Alice.
+## Boards and sheets
 
-Nobody knew. So Professor Abel took the flowers out of the five-litre jug from the steamer, and Oliver counted. The jug went in empty and came out full, twenty-seven times.
+Alice was measuring for the buyer. She cut the meadow into four strips, each $25$ metres wide, and laid one board into each strip. A board is a rectangle, so she knew its size. It began at the road and reached as far as it could without hanging over the water. The professor was ready to pay for boards, because under each board there is certainly meadow.
 
-"One jug does for two hundred square metres," said the baker.
+Mrs Rood was measuring for the seller, and she took bed sheets. She used the same four strips. But each of her sheets reached to the farthest blade of grass in its strip, and so its corner hung in the river. Under the sheets lay the whole meadow, and some water too.
 
-"Then it's enough for five thousand four hundred," said Oliver. "And how big is the field?"
+![Figure 2. The same four strips measured twice. A board is as deep as its strip is at the left post, a sheet as deep as it is at the right post.](figs/02-en.svg)
 
-It was the wrong question. One could tell by the way in which everybody looked out of the window.
+The board of the first strip is $20$ metres deep and its sheet $26.25$. In the last strip it is $76.25$ and $120$. All together the boards cover
 
-## Two papers
+$$25\cdot(20+26.25+45+76.25)=4187.5$$
 
-All over Nearly the snow still lay as high as a table. There was only one place without snow, and that was the meadow behind the bakery. The baker had thrown his ashes there all winter, because it was near. Dark snow melts first. Now the grass stood in the sun, and a goat stood in the grass.
+square metres, and the sheets cover
 
-The meadow had three straight sides. The road ran along the bottom, exactly a hundred metres. At the gate a fence went from the road to the river, twenty metres long. At the other end there was a second fence, and that one was a hundred and twenty metres long, because the river did not run along beside the road. It swung away from it, slowly at first and then more and more. The river was the fourth side.
+$$25\cdot(26.25+45+76.25+120)=6687.5.$$
 
-"It's for sale," said the old woman to whom the goat belonged. Her name was Ulsemm. "I've sown it forty times, and now my knees don't want to. Three crowns for a hundred square metres. But I'll have no seed in it before it's paid for."
+At $3$ crowns for a hundred, Alice offers about $126$ crowns and Mrs Rood asks for about $201$. Which of them is wrong?
 
-"The town is buying it," said the clerk of the court. He had a pencil behind each ear. "The town has wanted to buy it since yesterday evening. The difficulty is only this." And he held up two papers.
+Neither. They have only used three things that everybody expects of a size. A rectangle has its length times its width. A piece that lies inside another one is not larger than that one. And if you cut something into pieces, the sizes of the pieces add up to the size of the whole. The size of a flat piece of land is called its **area**, and we write $A$ for the area of this meadow. The boards lie inside it, and it lies inside the sheets. So
 
-On one of them stood *4,187.5*. On the other stood *6,687.5*.
+$$4187.5\le A\le6687.5,$$
 
-"This one's mine," said the clerk. "I've put three posts by the road, that makes four strips, each twenty-five metres wide. In each strip I lay a board. It begins at the road, and it stops before the water. The town doesn't pay for water."
-
-"And that one's mine," said Ulsemm. "The same strips. But I use cloth, and my cloth goes to the furthest blade of grass. I'm not giving anything away."
-
-They were both still lying there. The clerk's boards were lying in the grass, and behind each of them there was some meadow left over. Ulsemm's sheets hung down into the river, each with one wet corner.
-
-![Figure 1. Monday morning behind the bakery. The boards of the clerk stay in the meadow, and the cloths of Ulsemm cover all of it. The goat eats at both.](figs/1-meadow.svg)
-
-"She wants two hundred crowns," said the clerk.
-
-"He wants to give me a hundred and twenty-six," said Ulsemm. "*Thief* is a hard word. I'm only thinking it."
+and nobody has measured anything crooked. That a crooked meadow has such a number $A$ at all, both of them took on trust.
 
 ## The middle
 
-"But that's quite simple," said Oliver. "You take the middle! Half of the two together. Five thousand four hundred and thirty-seven and a half." He was pleased with it, because it was fair. Then he thought of the sack, and he was less pleased. "Then the seed isn't enough. It's thirty-seven and a half too little."
+Oliver settled the matter by taking the middle. Halfway between the two lies $5437.5$. It was fair to both sides, and he wrote it on the paper under "Size".
 
-"Is that the size?" asked Ulsemm.
+Then the boards and the sheets were cut for ten strips, each $10$ metres wide. The boards came to $4850$ and the sheets to $5850$. The middle of these is $5350$. The meadow had not moved, but the middle had, and with a hundred strips it moved again.
 
-"Nearly," said Oliver.
+| Strips | Boards | Sheets | Middle | Sheets minus boards |
+|---:|---:|---:|---:|---:|
+| 4 | 4187.5 | 6687.5 | 5437.5 | 2500 |
+| 10 | 4850 | 5850 | 5350 | 1000 |
+| 100 | 5283.5 | 5383.5 | 5333.5 | 100 |
+| 1000 | 5328.335 | 5338.335 | 5333.335 | 10 |
 
-It became very quiet in the meadow. Even the goat stopped.
+![Figure 3. For each number of strips, the area lies somewhere on the bar between the boards and the sheets. The middle, marked with a small cross, moves from row to row.](figs/03-en.svg)
 
-"Nearly," said the clerk gently. "And how nearly, young man? You're *in* Nearly."
+So the middle is a guess, and between the boards and the sheets there are many others just as good. What one can trust in the table is the two ends of each bar.
 
-Oliver opened his mouth and shut it again. Who says *nearly* here must say how nearly, and that is the only law of the town. He did not know. He had taken the middle because he did not know anything better, and it had felt like knowing something.
+::: {.verse}
+**Oliver's Middle**
 
-"A thousand two hundred and fifty wrong," he said at last. "At most. It could be all the way down there, or all the way up there."
-
-"I wouldn't buy a loaf like that," said the clerk.
-
-Alice had not listened. She was walking up and down the road with her hands behind her back, along the boards and the cloths, and back again. "Which of them is wrong?" she asked.
-
-"He is!" said Ulsemm.
-
-"She is," said the clerk.
-
-"Neither," said Alice. "All the boards are lying in the meadow. So there's at least *that* much meadow. And there's no meadow sticking out from under the cloths. So there can't be *more* than that. I don't know how big it is. But I know where it is. It's between the two." She stopped at the last strip. "It's only that there's so much room in between. Look here. At the gate the board and the cloth are nearly the same. And here I could put a house on the grass that he's left out."
-
-At the gate the meadow is 20 metres deep, and one strip further on it is 26.25. That is a narrow piece of grass between the board and the edge of the cloth. In the last strip it is 76.25 metres at one side and 120 at the other.
-
-What do you think? Suppose that you saw such a strip in two, from the road to the river, and lay each half anew, as deep as it can go. What can happen to the boards, and what to the cloths? Can a board get shorter? Must the middle stay where it is?
-
-## Ten strips
-
-"We saw them," said Alice.
-
-They needed all morning. Oliver went along the road and put in a post every ten metres, and at each post he and the professor stretched a rope from the road to the river. The clerk wrote down the metres. Then the boards were sawn, and the sheets were cut, and the goat got the first strip that fell off.
-
-| Metres from the gate | 0 | 10 | 20 | 30 | 40 | 50 | 60 | 70 | 80 | 90 | 100 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Metres to the river | 20 | 21 | 24 | 29 | 36 | 45 | 56 | 69 | 84 | 101 | 120 |
-
-"The near half of the strip stays as it was," said Alice. "But the far half has more room. So its board gets longer. No board gets shorter, ever! And with the cloth it's the other way round. The far half needs it all, but the near half hangs in the water for nothing, and one can cut that off."
-
-The clerk added up his boards, from 20 to 101. That made 485, times ten. "Four thousand eight hundred and fifty," he said, and he counted once more, because the town had just become poorer.
-
-Ulsemm added up her cloths, from 21 to 120. "Five hundred and eighty-five. Five thousand eight hundred and fifty." She looked at the wet corners, which were much smaller now. "That's eight hundred less than this morning," she said. "All right. That was water. I don't sell water."
-
-"And nobody has cheated anybody," said Alice. "You've both come closer."
-
-![Figure 2. The same meadow with four strips and with ten. The green part is certainly meadow, and outside the blue part there is certainly none. The doubt is what is only blue.](figs/2-strips.svg)
-
-Oliver looked for his middle. It was gone. The middle of these two was five thousand three hundred and fifty, and not five thousand four hundred and thirty-seven and a half. "It's moved," he said, a little hurt. "The meadow has stayed where it was, and my middle has moved."
-
-"Then it wasn't the size of the meadow," said Alice.
-
-"And is it now?"
-
-She thought about it honestly. "I don't know. I only know that the size is between the two. This morning I knew that too, but I knew it worse."
-
-"At five thousand three hundred and fifty the seed would be enough," said Oliver. "But five thousand five hundred is between the two as well, and there it isn't." He turned the jug upside down and sat on it. "And look at the numbers in the table. Always from one to the next. One more, then three more, then five more, then seven..."
-
-"Tomorrow," said the clerk. "I've got no thumbs left."
-
-::: {.play #boards-and-cloths}
-![](figs/play-still.svg)
-
-**Lay it out yourself.** There are five strips. First lay the boards as deep as they can go without touching the water. Then spread the cloths so that no grass looks out. Tap on a strip, and then pull or use the slider. With five strips the doubt cannot get below 2,000 square metres. Then saw all the strips in two, and look at what has changed, and what has not. On paper, draw the meadow with the numbers of the table and colour the boxes.
+| The boards said "less," the sheets said "more,"
+| And Oliver said "Fair!
+| I'll pin the middle to the gate,
+| And you will find it there."
+|
+| They cut the strips. The grass lay still,
+| The river kept its bed,
+| The boards crept up, the sheets came down,
+| The middle moved instead.
 :::
+
+## The doubt can be made small
+
+The last column shows how much is still in doubt. Figure 2 shows why it shrinks. The sheet of the first strip is exactly as deep as the board of the second. The sheet of the second is as deep as the board of the third, and so on. So in the subtraction, sheets minus boards, everything goes away except the last sheet and the first board. These differ by $120-20=100$ metres, and both have the width of one strip.
+
+![Figure 4. Each sheet is as deep as the next board. Only the last sheet and the first board have no partner.](figs/04-en.svg)
+
+With $n$ strips of equal width, a strip is $\frac{100}n$ metres wide. So the doubt is $100\cdot\frac{100}n=\frac{10{,}000}n$ square metres. With more than $10{,}000$ strips it is less than one square metre, and it gets below whatever you name.
+
+From this follows something that Oliver liked better than his middle. Suppose that two different numbers could both be the area. They would be some distance apart, half a square metre, say. But with $20{,}001$ strips the doubt is less than half a square metre, and then the two do not both fit between the boards and the sheets. One of them is thrown out. This happens to each pair, however close they are. **At most one number lies between all the boards and all the sheets.**
+
+## Which number it is
+
+Is there one at all, and which? Alice took away the easy part first. A straight strip $20$ metres deep runs along the whole road. It has $2000$ square metres. What is left is a crooked corner that is $0$ metres deep at the gate and $100$ at the far end. It lies in a square of $100$ by $100$ metres, and its depth $x$ metres from the gate is $\frac{x^2}{100}$. This fits at all the ropes. At $50$ metres, for example, it is $25$, and with the strip $45$. Mrs Rood takes it that the river keeps to this rule between the ropes too.
+
+![Figure 5. The meadow is a straight strip and a crooked corner. The corner lies in a square with sides of 100 metres. Which part of the square does it fill?](figs/05-en.svg)
+
+Cut the square into four strips again. At the five posts the corner is $0$, $6.25$, $25$, $56.25$ and $100$ metres deep. Now cut each strip of the square into $16$ equal slices, one above the other. A slice is $100:16=6.25$ metres deep. So at the posts the corner is $0,1,4,9$ and $16$ slices deep, and these are the square numbers. The boards have $0+1+4+9=14$ slices together, the sheets $1+4+9+16=30$, and the whole square has $4\cdot16=64$. There is a trick for adding square numbers, and it uses cubes.
+
+Take a cube of small blocks, two blocks long each way. What must one add so that it becomes three long each way? A skin on three of its sides. Three plates of $2\cdot2$ blocks fit into this skin, and a few blocks are still missing at the edges. Three plates of $3\cdot3$ are too much, because at the edges they overlap. So the skin has more than $3\cdot4$ blocks and fewer than $3\cdot9$. In fact it has $27-8=19$.
+
+![Figure 6. A cube grows from two blocks to three. The skin has 19 blocks. That is more than three plates of 4 (left) and less than three plates of 9 (right).](figs/06-en.svg)
+
+Now put the third strip beside this skin. Its board has $4=2\cdot2$ slices and its sheet $9=3\cdot3$. So three times the board is less than the skin, and three times the sheet is more. Each strip has its own skin in this way: the first strip has the first block, and the fourth strip has the skin from three to four.
+
+| Strip | Three times the board | Skin of the cube | Three times the sheet |
+|---:|---:|---:|---:|
+| 1 | 0 | 1 | 3 |
+| 2 | 3 | 7 | 12 |
+| 3 | 12 | 19 | 27 |
+| 4 | 27 | 37 | 48 |
+| together | 42 | 64 | 90 |
+
+The skins, one on top of the other, make the whole cube, and it has $4\cdot4\cdot4=64$ blocks. That is just the number of slices in the square. So the boards fill less than a third of the square and the sheets more than a third. With $n$ strips, cut each strip into $n^2$ slices. Then the corner is again $0,1,4,9$ slices deep at the posts, and so on up to $n^2$. The square has $n\cdot n^2$ slices and the cube has $n^3$ blocks, which is the same number. So the third lies between the boards and the sheets for each $n$, and there is room for only one number there. The corner fills exactly one third of the square.
+
+$$A=2000+\frac{10{,}000}3=5333\tfrac13.$$
+
+Mrs Rood took the cap off her pen. At $3$ crowns for a hundred square metres, the meadow costs $160$ crowns.
+
+## Where else this works
+
+If the river comes near and goes away again, a board must stop at the shallowest place of its strip, and a sheet must reach the deepest one, and these may lie anywhere in the strip. The strips need not be equally wide either.
+
+![Figure 7. A river that goes away and comes back, and strips of different widths. The board stops at the shallowest place of its strip and the sheet reaches the deepest.](figs/07-en.svg)
+
+And it need not be a meadow. A train gets faster and faster, and somebody writes down its speed every ten seconds. In each ten seconds it goes at least as far as with the speed at the beginning, and at most as far as with the speed at the end. Now the road is the time, the depth is the speed, and the area is the way that the train has gone.
+
+## The road so far
+
+![Figure 8. Two measures that are both right, and what they do together.](figs/08-en.svg)
+
+::: {.verse}
+**What We Know**
+
+| The boards lie on the grass, and so
+| There is at least that much below.
+| The sheets hide all the grass, and then
+| There is no more. We cut again.
+|
+| With thinner strips the doubt gets small,
+| For one thin strip can hold it all.
+| Two numbers cannot both stay in.
+| The room between them is too thin.
+|
+| However fine the strips may run,
+| There is no room for more than one.
+| We never sawed along the bend.
+| The cubes have told us in the end.
+:::
+
+The professor had already got out his purse when a man from the Road Office came by, picked up the posts and put them back in other places, because he found them tidier there. Now some strips were wide and some were narrow, and Alice's boards were laid along one row of posts and Mrs Rood's sheets along another. Can it now happen that the boards come out larger than the sheets?
 
 ## The mathematical secret
 
-We know the size of a rectangle. It is the width times the depth. For a thing with a crooked side we have no such rule, and one must first say what its size is to mean. But whatever it is, it has to obey three rules. A rectangle has its usual size. What lies inside something is not bigger than that. And if you cut a thing in two, the sizes of the pieces add up to the old size.
-
-That is enough to catch it. All boards together lie inside, and all cloths together cover it.
-
-> **Squeezed between two sums.** Let $f(x)\ge0$ be the depth at the place $x$. For a strip from $a$ to $b$ take the smallest depth in it times $b-a$, and the largest depth times $b-a$. Add up all strips. Then
+> **Area under a curve.** Let $f$ be a function on $[a,b]$ with $f(x)\ge0$, and let $A$ be the area between its graph and the $x$-axis. Cut $[a,b]$ into pieces. On each piece take a rectangle that lies below the graph and one that covers it. If area has the three properties below, then
 >
-> $$\text{sum with the smallest}\;\le\;\text{area}\;\le\;\text{sum with the largest}.$$
+> $$\text{sum of the inner rectangles}\le A\le\text{sum of the outer rectangles}.$$
+>
+> **Three properties of area.** A rectangle of width $w$ and height $h$ has the area $wh$. A region that lies inside another one has no larger area. If a region is cut into pieces, the areas of the pieces add up.
+>
+> **The example.** For $f(x)=x^2$ on $[0,1]$ and $n$ equal pieces, the inner sum $L_n$ and the outer sum $U_n$ are
+>
+> $$\begin{gathered}L_n=\frac{0^2+1^2+\cdots+(n-1)^2}{n^3},\qquad U_n=\frac{1^2+2^2+\cdots+n^2}{n^3},\\ U_n-L_n=\frac1n.\end{gathered}$$
+>
+> For each $n$, $L_n\le\frac13\le U_n$, and $\frac13$ is the only number with this property. So the area is $\frac13$.
 
-For Alice's table the two sums are $10\cdot485=4850$ and $10\cdot585=5850$. In our meadow the depth is $20+\frac{x^2}{100}$. The 20 is a rectangle beside the road, and nobody quarrels about that. The crooked part is $x^2$. Mathematicians like to shrink it, so that the road goes from 0 to 1. With $n$ equal strips the two sums for $x^2$ are
+How to read the signs: $[a,b]$ is the piece of the line from $a$ to $b$, with both ends. A function $f$ gives a number $f(x)$ for each place $x$. Its graph is the line of all points that are $f(x)$ high above the place $x$. In the tale the axis is the road and the graph is the bank of the river. In $\cdots$ the sum goes on in the same way. $L_n$ and $U_n$ come from "lower" and "upper", and the small $n$ is the number of pieces.
 
-$$
-\begin{aligned}
-\frac{0^2+1^2+\dots+(n-1)^2}{n^3}&=\frac13-\frac1{2n}+\frac1{6n^2},\\
-\frac{1^2+2^2+\dots+n^2}{n^3}&=\frac13+\frac1{2n}+\frac1{6n^2}.
-\end{aligned}
-$$
+Why only one number? If $|A-\frac13|$ were positive, there would be an $n$ with $\frac1n<|A-\frac13|$. But $A$ and $\frac13$ both lie between $L_n$ and $U_n$, so their distance is at most $\frac1n$. The crooked corner of the meadow is this example, drawn $100$ times as wide and $100$ times as high.
 
-For $n=4$ these are 0.21875 and 0.46875, and for $n=10$ they are 0.285 and 0.385. The more strips you take, the closer both of them come to one and the same number. You can see it in the formula already. Alice does not know the formula yet, and so she has to work until Wednesday.
+There is still a gap in the argument. We have shown: *if* the meadow has an area with these three properties, then it is $5333\frac13$. That each crooked thing has an area was taken for granted. Mathematics goes the other way round. It *defines* the area under the graph as the one number between all inner and all outer sums, whenever there is only one. And if $f(x)<0$ somewhere, the rectangles below the axis are counted with a minus sign.
 
-## Puzzles
+## Alice's notebook
 
-1. Do it with five strips. What does the clerk get, and what does Ulsemm? How large is the doubt between them?
-2. Another meadow also has 20 metres at the gate and 120 at the end, but its fourth side is quite straight. What do the clerk and Ulsemm get with four strips? What is the size, and why is the middle right this time?
-3. Somebody puts eleven posts into the first ten metres and none anywhere else. Will the two papers become much better?
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Inner rectangles | Boards that stay out of the water | A number that is certainly not too large |
+| Outer rectangles | Sheets that hide all the grass | A number that is certainly not too small |
+| The doubt | The last sheet and the first board | See how good a measure is |
+| One number in between | Two guesses, and no room for both | Say what the area of a crooked thing is |
+| Area under a speed | A train on the road of time | Get the way from the speed |
 
-::: answers
-**1.** The strips are 20 metres wide, and at the posts the depth is 20, 24, 36, 56, 84 and 120. So the clerk has $20\cdot220=4400$ and Ulsemm has $20\cdot320=6400$. The doubt is 2,000. **2.** They get $25\cdot230=5750$ and $25\cdot330=8250$, and the middle is 7,000. That is exactly the size, because in each strip the slanted side cuts the box between board and cloth into two equal halves. The river does not do that. It sags. **3.** Hardly. By the gate there was hardly any doubt. The large pieces of doubt lie at the far end, and there nothing has changed.
+## Think about it
+
+1. Alice adds one more post, in the middle of the third of her four strips. Can her boards now cover less than before?
+2. The middle for $1000$ strips is $5333.335$. How far from the true area is it? And could one have known the true area from the table alone?
+3. The river has a cousin whose depth is $20$ metres at the gate and falls to $5$ metres at the far end, always getting smaller. Which sheet and which board are left over now, when you subtract?
+
+::: {.answers}
+**Answers.** 1. No. In the left half of the strip the board stays as it is, and in the right half the depth is nowhere less than before, so the board there may be longer. 2. It is too large by $\frac1{600}$ of a square metre. From the table alone one only knows that the area is at least $5328.335$ and at most $5338.335$. That it is $5333\frac13$ needs a reason that holds for each number of strips, and this was the trick with the cubes. 3. Now a sheet is as deep as its strip at the left post, and a board as at the right post. The first sheet and the last board have no partner. The doubt is $15$ metres times the width of one strip.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A real river has no line at which it begins. There is grass, and then wet grass, and then mud, and tomorrow the water stands one hand higher. We have drawn a sharp line, and the question what the size of a meadow with a sharp line is, is hard enough. Boards of a hundred metres do not exist either. The clerk had many short ones, and he laid them end to end. And real barley is not as strict about Saturday as the baker is.
+**Triangles in a curve.** Around 225 BC Archimedes measured a piece that a straight line cuts off from a parabola. The crooked corner of our meadow is bounded by such a curve. He put a triangle into the piece, then smaller triangles into the gaps that were left, and so on without an end. He showed that the piece has $\frac43$ of the area of the triangle with the same base and the same highest point. The Greek method of filling a shape from inside is called the method of exhaustion, because the straight pieces use up more and more of the area. It was given its scientific form by Eudoxus around 370 BC.
 
-## On the landing
-
-In the evening a sign hung at the gate of the meadow, because in Nearly everything has a sign.
-
-*MEADOW FOR SALE. Nearly 5,350 square metres, at most 500 wrong.*
-
-"One could live with that," said the clerk.
-
-"Five hundred square metres are fifteen crowns," said Ulsemm. "That's a stable roof. *You* could live with that." She called the goat, which had half a sheet in its mouth. "Come back when there's one number on the paper. Not two."
-
-On the way home she sang. One could hear it as far as the bakery, and the goat joined in at the ends of the lines.
-
-::: verse
-| A board lay down beside the brook
-| and said, "There's more than me."
-| A sheet lay down, and undertook
-| to say, "Not more than me."
-|
-| They sawed the board, they snipped the sheet,
-| they laid them down again.
-| The board grew long, the sheet grew neat,
-| the goat was full by ten.
-:::
-
-The sack stood in the coldest corner of the bakery, and Oliver had laid his hand on it, to tell it to wait. The white noses were a little longer than in the morning.
-
-"Alice," he said. "Is there one number at all? What if there's always room between them?"
-
-She did not answer at once. She was standing at the back window. Out in the meadow it was already dark, and somebody was going along beside the road with a lantern and a measuring rod. He stopped, and he pushed something into the ground. Then he went on. His steps were not all equally long.
-
-"We've put all our posts in," said Alice. "Haven't we?"
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · When the river takes a piece**
-
-About 2,400 years ago Herodotus travelled in Egypt, and he wrote down what people told him there. A king, they said, had once given each man a square piece of land, all of the same size, and each man paid a tax for it every year. If the river took away a part of somebody's land, he could go to the king and say so. Then the king sent men who measured how much smaller the piece had become, and from then on the owner paid less. Herodotus thought that geometry had been invented in this way. Nobody can check that today. But the question is a good one.
-
-*Source: Herodotus, The Histories, book 2, chapter 109, translated by G. C. Macaulay, Project Gutenberg.*
-:::
-
-::: card
-**At work today, or nearly · Scissors and a balance**
-
-Many machines in a laboratory draw a curve with peaks, and the area under a peak says how much there is of something. Today a computer works out the area. In 1981 two scientists in New York still did it differently, and they say so in their paper. They made copies of the curve on a photocopier, cut out the peaks with scissors, and weighed them. That is quite a good idea. Good paper weighs the same everywhere, so twice the weight is twice the area, however crooked the side is. One only needs a steady hand and a fine balance.
-
-*Source: C. Wood and E. A. Kabat, "Immunochemical studies of conjugates of isomaltosyl oligosaccharides to lipid, I", Journal of Experimental Medicine, 1981.*
-:::
-
-::: links
-**Next tale:** 10.2, *The Fence Posts*. In the morning there are more posts in the ground than in the evening.
-
-**Look back:** 1.6, *The Boxes That Close In*. There a number was caught for the first time between a left end and a right end.
-
-**A postcard from the station S7** (Shapes, Area and Volume): *"Dear Oliver, we sell carpets by the square metre. A customer has a round room, and he only wants to pay for a round carpet. We cut it round for him and charge him for what we cut off. Edmund & Sons, Carpet Branch."*
-
-**In the Math3 Handbook:** N1, section 10.1, example `ex:ri-squares` and remark `rem:ri-why-define`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "The rise of calculus", MacTutor History of Mathematics Archive.*

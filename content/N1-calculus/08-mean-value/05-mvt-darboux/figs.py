@@ -1,74 +1,252 @@
-"""The pictures of N1 8.5: the watchman's page, the distance to a grey sledge at twelve, level or pointed, and the trembling curve."""
-from kit import BLUE, GOLD, INK, PAPER, RED, SOFT, WOOD, line, person, save, text
-from sums import BACK, FAST, LOW, STROKES, gap, wild
+import os
+import sys
+from math import pi
 
-GREY = '#8d8a86'
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), *['..'] * 4, 'figs'))
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, Plane, Sheet, both
+from sums import TWELVE, dale, dale_slope, gap, shake, shake_slope, speed
+
+RUST, SNOW, LAKE = '#a8492e', '#eef3f5', '#bcd7e4'
+
+TEXT = {
+    'en': dict(
+        mill='the mill', bridge='the bridge', board=['exactly 12 km/h:', '1 crown'], minutes='6 minutes', speed='speed (km/h)', ahead='metres ahead of the even sledge',
+        minute='minutes', knock=['The speed', 'The distance'], jump='jumps from 5 to 18', corner='a corner, no slope', time='time', way=['The distance', 'The slope'],
+        between='between x² and −x²', first='x² and 2x − 1', second='x² and 2x', third='x² and x', joints=['slope 2', 'a step', 'a corner'],
+        down='slope −1', up='slope 3', level='level, slope 0',
+        steps=[('Like a lamp?', 'from 5 to 18, without 12'), ('The even sledge', 'at 12 all the time'), ('The lowest gap', 'inside: the same speed'),
+               ('The needle', 'a slope without a limit'), ('Two rails', 'the limit is the slope'), ('No jumps', 'a lamp is no speed')],
+        titles=['A sledge on the lake road between a mill and a bridge, with a board that asks one crown for exactly twelve kilometres an hour',
+                'Oliver\'s speed climbs from 5 to 18 and passes 12 at the minute at which the gap to the even sledge is lowest',
+                'On the left a speed that jumps from 5 to 18, on the right the distance that belongs to it, with a corner',
+                'The distance x squared times the sine of 1 over x between two parabolas, and its slope, which swings between about minus 1 and 1',
+                'Three joints at the place 1: a smooth one, one with a step and one with a corner',
+                'A path that goes down at the start and up at the end, with a level place between, where a marble lies',
+                'The steps of the tale in six boxes']),
+    'vi': dict(
+        mill='cối xay', bridge='cầu', board=['đúng 12 km/h:', '1 curon'], minutes='6 phút', speed='vận tốc (km/h)', ahead='ở trước xe chạy đều (mét)',
+        minute='phút', knock=['Vận tốc', 'Quãng đường'], jump='nhảy từ 5 lên 18', corner='gãy góc, không có độ dốc', time='thời gian', way=['Quãng đường', 'Độ dốc'],
+        between='giữa x² và −x²', first='x² và 2x − 1', second='x² và 2x', third='x² và x', joints=['độ dốc 2', 'có bậc', 'gãy góc'],
+        down='độ dốc −1', up='độ dốc 3', level='nằm ngang, độ dốc 0',
+        steps=[('Như ngọn đèn?', 'từ 5 lên 18, bỏ qua 12'), ('Chiếc xe chạy đều', 'suốt đường chạy 12'), ('Độ chênh thấp nhất', 'ở trong: cùng vận tốc'),
+               ('Cái kim', 'độ dốc không có giới hạn'), ('Hai đoạn ray', 'giới hạn là độ dốc'), ('Không nhảy', 'đèn không là vận tốc')],
+        titles=['Xe trượt trên đường ven hồ giữa cối xay và cầu, có tấm biển đòi một đồng curon cho đúng mười hai kilômét một giờ',
+                'Vận tốc của Oliver tăng từ 5 lên 18 và bằng 12 đúng vào phút mà độ chênh với xe chạy đều thấp nhất',
+                'Bên trái là vận tốc nhảy từ 5 lên 18, bên phải là quãng đường tương ứng, bị gãy góc',
+                'Quãng đường x bình phương nhân sin của 1 phần x nằm giữa hai parabol, và độ dốc đu giữa khoảng trừ 1 và 1',
+                'Ba mối nối tại chỗ 1: một mối trơn, một mối có bậc, một mối gãy góc',
+                'Lối đi lúc đầu xuống, lúc cuối lên, ở giữa có chỗ nằm ngang và một hòn bi nằm yên ở đó',
+                'Sáu ô ghi lại các bước của câu chuyện']),
+}
 
 
-def sledge(x, y, s=1.0, seal=True, c='#8f3d2c', edge=INK, dash=''):
-    """The sledge of the miller; (x, y) is the ground below its middle."""
-    g = f'<g transform="translate({x} {y}) scale({s})"><path d="M-62 -4 H44 C62 -4 66 -18 56 -26" fill="none" stroke="{edge}" stroke-width="5" stroke-linecap="round"/>'
-    g += line(-44, -4, -44, -24, edge, 4)+line(28, -4, 28, -24, edge, 4)+f'<path d="M-62 -24 H46 L40 -46 H-58 Z" fill="{c}" stroke="{edge}" {dash} stroke-width="2"/><path d="M-58 -46 L-66 -72 L-52 -72 L-44 -46 Z" fill="{c}" stroke="{edge}" {dash} stroke-width="2"/>'
-    if seal: g += f'<circle cx="-8" cy="-6" r="9" fill="{RED}" stroke="{INK}" stroke-width="1.4"/><circle cx="-8" cy="-6" r="4.6" fill="none" stroke="{PAPER}" stroke-width="1.4"/>'
-    return g+'</g>'
+def sledge(s, x, y, k=1.0):
+    """A sledge with Oliver; (x, y) is the middle of its runner."""
+    s.path(f'M{x - 34 * k} {y - 9 * k}V{y}H{x + 30 * k}Q{x + 44 * k} {y} {x + 44 * k} {y - 14 * k}', stroke=INK, width=2.5)
+    s.rect(x - 38 * k, y - 16 * k, 72 * k, 7 * k, '#b08a5b', INK, 1.2)
+    s.add(kit.person('oliver', x, y - 16 * k, .5 * k, arm=10))
 
 
-def curve(f, a, b, X, Y, n=80):
-    return 'M'+' L'.join(f'{X(a+(b-a)*i/n):.1f} {Y(f(a+(b-a)*i/n)):.1f}' for i in range(n+1))
+def pony(s, x, y, k=1.0):
+    """A small horse that looks to the right; (x, y) is the ground under it."""
+    coat = '#7a5a3a'
+    for dx in (-24, -15, 15, 24):
+        s.line(x + dx * k, y - 26 * k, x + (dx + (3 if dx > 0 else -2)) * k, y, coat, 5.5 * k)
+    s.add(f'<ellipse cx="{x}" cy="{y - 34 * k:.1f}" rx="{31 * k:.1f}" ry="{14 * k:.1f}" fill="{coat}"/>')
+    s.poly([(x + 14 * k, y - 38 * k), (x + 31 * k, y - 66 * k), (x + 41 * k, y - 60 * k), (x + 30 * k, y - 30 * k)], coat, coat, 3)
+    s.poly([(x + 30 * k, y - 67 * k), (x + 37 * k, y - 68 * k), (x + 55 * k, y - 54 * k), (x + 50 * k, y - 48 * k), (x + 36 * k, y - 53 * k)], coat, coat, 3)
+    s.poly([(x + 31 * k, y - 68 * k), (x + 33 * k, y - 77 * k), (x + 37 * k, y - 68 * k)], coat)
+    s.path(f'M{x + 27 * k} {y - 68 * k}Q{x + 12 * k} {y - 62 * k} {x + 10 * k} {y - 44 * k}', stroke=INK, width=4 * k)
+    s.path(f'M{x - 30 * k} {y - 38 * k}Q{x - 44 * k} {y - 30 * k} {x - 40 * k} {y - 14 * k}', stroke=INK, width=4 * k)
+    s.dot(x + 40 * k, y - 60 * k, '#fff', 1.6)
 
 
-def bell(x, y, s=1.0):
-    return f'<g transform="translate({x} {y}) scale({s})"><path d="M-14 0 C-10 -6 -11 -22 0 -26 C11 -22 10 -6 14 0 Z" fill="{GOLD}" stroke="{INK}" stroke-width="2"/><circle cx="0" cy="4" r="4" fill="{INK}"/></g>'
+def hollow(s, x, y, colour):
+    """An end that doesn't belong to the piece."""
+    s.dot(x, y, '#fff', 6)
+    s.ring(x, y, 6, colour=colour, width=2.5, dash='')
 
 
-def stamp(x, y, s=1.0):
-    return f'<g transform="translate({x} {y}) scale({s})"><path d="M-14 0 V-8 H-5 V-16 C-12 -24 -6 -34 0 -34 C6 -34 12 -24 5 -16 V-8 H14 V0 Z" fill="{WOOD}" stroke="{INK}" stroke-width="2"/></g>'
+def lake_road(t, num):
+    s = Sheet(700, 300)
+    s.rect(0, 120, 700, 180, SNOW)
+    s.path('M0 274Q180 262 350 270T700 268V300H0Z', LAKE)
+    s.path('M512 200Q520 240 500 272H690Q664 240 672 200Z', LAKE)
+    s.line(20, 196, 500, 196, GREY, 9)
+    s.path('M500 196Q590 170 690 196', stroke='#7a5a3a', width=9)
+    for x in (530, 590, 650):
+        s.line(x, 188, x, 226, '#7a5a3a', 5)
+    s.poly([(56, 192), (64, 108), (106, 108), (114, 192)], '#e8d3b5', INK, 1.5)
+    s.poly([(58, 108), (85, 82), (112, 108)], RUST, INK, 1.5)
+    for dx, dy in ((38, 24), (24, -38), (-38, -24), (-24, 38)):
+        s.line(85, 116, 85 + dx, 116 + dy, INK, 5)
+    s.line(350, 192, 350, 108, '#7a5a3a', 6)
+    s.rect(264, 44, 172, 66, '#fff', INK, 2, 5)
+    s.text(350, 72, t['board'][0], bold=True)
+    s.text(350, 98, t['board'][1], bold=True)
+    sledge(s, 172, 192, .95)
+    pony(s, 268, 192, .74)
+    s.line(208, 172, 246, 168, INK, 1.5)
+    s.text(85, 30, t['mill'], bold=True)
+    s.text(85, 58, '5 km/h', RUST, bold=True)
+    s.text(595, 104, t['bridge'], bold=True)
+    s.text(595, 132, '18 km/h', RUST, bold=True)
+    s.size(85, 238, 590, 238, '', gap=2)
+    s.text(338, 260, t['minutes'], size=16)
+    return s
 
 
-# 1: the page
-W, H = 640, 330
-X = lambda t: 190+t*13.2                                                       # noqa: E731
-body = [f'<path d="M136 40 H616 V214 H136 Z" fill="{PAPER}" stroke="{INK}" stroke-width="2"/><path d="M136 40 q-12 6 -12 18 V232 q0 -14 12 -18" fill="#e6d9b0" stroke="{INK}" stroke-width="2"/><path d="M124 232 H606 L616 214 H136 Z" fill="#7a4b2f" stroke="{INK}" stroke-width="2"/>']
-body += [line(150, y, 604, y, '#d9d2bf', 1.4) for y in (70, 100, 160, 190)]+[line(158, 138, 604, 138, INK, 2.6), bell(166, 128), stamp(X(30)+8, 134)]
-body += [line(X(t)+d, 116, X(t)+d, 138, GREY, 2.8) if t in BACK else line(X(t), 104, X(t), 138, BLUE, 5) for t in STROKES for d in (4 if t == BACK[-1] else -3,)]
-body += [person(('bernard', dict(coat='#4f5b48', hair='#6b5a4a')), 66, 318, .98, 1, 40)]
-body += [f'<path d="M{66-w} {y} q{w} {-h} {2*w} 0 Z" fill="{c}" stroke="{INK}" stroke-width="1.8"/>' for w, y, h, c in ((23, 206, 30, '#5b6f8f'), (20, 193, 28, '#8f3d2c'), (16, 181, 28, '#6b8f5b'))]
-save('1-book.svg', W, H, body, 'A page with one long line. On the left is a bell, on the right a stamp, and between them stand six strokes: one alone, then one, then two close together both of them thin, then one, and far away the last one')
+def even(t, num):
+    s = Sheet(700, 470)
+    p, q = Plane(90, 206, 90, 9), Plane(90, 280, 90, .72)
+    m = float(TWELVE)
+    s.line(*p(m, 12), *q(m, float(gap(TWELVE))), ORANGE, 1.5, '4 5')
+    s.line(*p(0, 12), *p(6.1, 12), INK, 1.5, '7 5')
+    s.arrow(90, 206, 672, 206, GREY, 1.5, head=8)
+    s.arrow(90, 206, 90, 24, GREY, 1.5, head=8)
+    s.text(100, 28, t['speed'], at='start', size=15)
+    for v in (0, 5, 12, 18):
+        s.text(78, p(0, v)[1] + 5, num(v), INK if v == 12 else GREY, at='end', size=14, bold=v == 12)
+        s.line(85, p(0, v)[1], 90, p(0, v)[1], GREY, 1.5)
+    s.line(*p(0, 5), *p(6, 18), BLUE, 3.5)
+    s.arrow(90, 280, 672, 280, GREY, 1.5, head=8)
+    s.arrow(90, 440, 90, 246, GREY, 1.5, head=8)
+    s.text(100, 250, t['ahead'], at='start', size=15)
+    for g in (0, -100, -200):
+        s.text(78, q(0, g)[1] + 5, num(g), GREY, at='end', size=14)
+        s.line(85, q(0, g)[1], 90, q(0, g)[1], GREY, 1.5)
+    s.curve([q(k / 20, float(gap(k / 20))) for k in range(121)], BLUE, 3.5)
+    low = q(m, float(gap(TWELVE)))
+    s.line(low[0] - 60, low[1], low[0] + 60, low[1], ORANGE, 3)
+    for at in (p(m, 12), low):
+        s.dot(*at, ORANGE, 7)
+    for at in (p(0, 5), p(6, 18), q(0, 0), q(6, -50)):
+        s.dot(*at, INK, 6)
+    for k in range(7):
+        s.line(p(k, 0)[0], 440, p(k, 0)[0], 445, GREY, 1.5)
+        s.text(p(k, 0)[0], 462, num(k), GREY, size=14)
+    s.line(90, 440, 650, 440, GREY, 1.5)
+    s.text(692, 432, t['minute'], at='end', size=15)
+    assert abs(float(speed(TWELVE)) - 12) < 1e-9
+    return s
 
-# 2: the distance to the grey sledge
-W, H = 640, 350
-X, Y = lambda t: 60+t*70, lambda g: 74-g*250                                   # noqa: E731
+
+def leap(t, num):
+    s = Sheet(700, 290)
+    s.text(180, 28, t['knock'][0], bold=True, size=17)
+    s.text(530, 28, t['knock'][1], bold=True, size=17)
+    p, q = Plane(60, 230, 120, 9), Plane(400, 230, 120, 8.4)
+    for x in (60, 400):
+        s.arrow(x, 230, x + 270, 230, GREY, 1.5, head=8)
+        s.arrow(x, 230, x, 46, GREY, 1.5, head=8)
+        s.text(x + 270, 250, t['time'], at='end', size=15)
+    s.line(*p(0, 5), *p(1, 5), BLUE, 4)
+    s.line(*p(1, 18), *p(2, 18), BLUE, 4)
+    s.line(*p(1, 5), *p(1, 18), GREY, 1.5, '4 5')
+    for y in (5, 18):
+        s.text(50, p(0, y)[1] + 5, num(y), GREY, at='end', size=14)
+    hollow(s, *p(1, 5), BLUE)
+    hollow(s, *p(1, 18), BLUE)
+    s.text(180, 278, t['jump'], size=16)
+    s.line(*q(0, 0), *q(1, 5), BLUE, 4)
+    s.line(*q(1, 5), *q(1.75, 18.5), BLUE, 4)
+    s.dot(*q(1, 5), RUST, 7)
+    s.text(530, 278, t['corner'], size=16)
+    return s
 
 
-body = [line(60, 74, 620, 74, GREY, 5), line(60, 20, 60, 320, INK, 2), sledge(560, 70, .5, False, '#d8d5cc', GREY)]
-body += [line(X(LOW)-74, Y(gap(LOW)), X(LOW)+74, Y(gap(LOW)), WOOD, 10), f'<path d="{curve(gap, 0, FAST, X, Y)}" fill="none" stroke="{BLUE}" stroke-width="5"/>', f'<circle cx="{X(LOW):.1f}" cy="{Y(gap(LOW)):.1f}" r="8" fill="{RED}" stroke="{PAPER}" stroke-width="2"/>', f'<circle cx="60" cy="74" r="7" fill="{INK}"/>']
-body += [line(X(t), 80, X(t), Y(gap(t))-8, SOFT, 2, 'stroke-dasharray="5 5"') for t in (2, 4, LOW)]
-body += [sledge(X(2.6)+22, Y(gap(2.6))-10, .44, False), text(X(1.5)-24, Y(gap(1.5))+44, '&lt; 12', 24, BLUE), text(X(LOW), Y(gap(LOW))+38, '12', 26, RED), text(X(FAST)-2, Y(gap(FAST))+44, '18', 24, BLUE)]
-body += [f'<circle cx="{X(FAST):.1f}" cy="{Y(gap(FAST)):.1f}" r="7" fill="{BLUE}" stroke="{PAPER}" stroke-width="2"/>']
-save('2-below.svg', W, H, body, 'A grey level line, and below it a curve that starts on the line, falls away, is level at its lowest place and climbs again. At the lowest place stands the number 12')
+def needle(t, num):
+    s = Sheet(700, 350)
+    s.text(180, 28, t['way'][0] + ' x² sin(1/x)', bold=True, size=16)
+    s.text(520, 28, t['way'][1], bold=True, size=16)
+    top = .25
+    p, q = Plane(180, 170, 145 / top, 118 / top ** 2), Plane(520, 170, 145 / top, 86)
+    for x in (180, 520):
+        s.arrow(x - 155, 170, x + 160, 170, GREY, 1.5, head=8)
+        s.arrow(x, 300, x, 42, GREY, 1.5, head=8)
+        s.line(x - 145, 300, x + 145, 300, GREY, 1.5)
+        for v in (-.2, -.1, 0, .1, .2):
+            s.line(x + v * 145 / top, 300, x + v * 145 / top, 305, GREY, 1.5)
+            s.text(x + v * 145 / top, 321, num(v), GREY, size=14)
+    for sign in (1, -1):
+        s.curve([p(k / 100 * top, sign * (k / 100 * top) ** 2) for k in range(-100, 101)], ORANGE, 2.5)
+    near = 1 / (40 * pi)
+    xs = [near]
+    while xs[-1] < top:
+        xs.append(xs[-1] + min(xs[-1] ** 2 / 6, .002))  # a step that is short against one wave
+    xs[-1] = top
+    for sign in (1, -1):
+        s.curve([p(sign * x, shake(sign * x)) for x in xs], BLUE, 2)
+        s.curve([q(sign * x, shake_slope(sign * x)) for x in xs], BLUE, 1.4)
+    s.line(*p(-near, 0), *p(near, 0), BLUE, 3)
+    s.rect(q(-near, 0)[0], q(0, 1)[1], 2 * near * 145 / top, 172, BLUE, opacity=.55)
+    for y in (-1, 1):
+        s.line(*q(-top, y), *q(top, y), INK, 1.5, '7 5')
+        s.text(q(top, 0)[0] + 10, q(0, y)[1] + 5, num(y), at='start', size=14)
+    s.dot(*p(0, 0), INK, 5)
+    s.dot(*q(0, 0), INK, 5)
+    s.text(180, 344, t['between'], size=16)
+    return s
 
-# 3: level or pointed
-W, H = 640, 250
-body = [line(320, 20, 320, 232, SOFT, 1.6, 'stroke-dasharray="4 7"')]
-body += [line(92, 192, 232, 192, WOOD, 11), '<path d="M40 40 C70 160 110 186 162 186 C214 186 254 160 284 40" fill="none" stroke="'+BLUE+'" stroke-width="5"/>', f'<circle cx="162" cy="186" r="7" fill="{RED}" stroke="{PAPER}" stroke-width="2"/>']
-body += [f'<g transform="rotate({a} 478 190)" opacity="{o}">{line(408, 196, 548, 196, WOOD, 11)}</g>' for a, o in ((-24, .4), (24, .4), (0, 1))]
-body += ['<path d="M356 40 L478 188 L600 40" fill="none" stroke="'+BLUE+'" stroke-width="5" stroke-linejoin="round"/>', f'<circle cx="478" cy="187" r="7" fill="{PAPER}" stroke="{RED}" stroke-width="3"/>', text(478, 140, '?', 28, RED)]
-save('3-corner.svg', W, H, body, 'On the left a curve with a round bottom, and a lath lies level under it. On the right two straight lines meet in a point, and a lath rocks there')
 
-# 4: the trembling curve
-W, H = 640, 340
-R = .32
-X, Y = lambda x: 320+x*290/R, lambda y: 170-y*150/R**2                         # noqa: E731
-xs = sorted({s*R*(i/3000)**1.6 for i in range(3001) for s in (-1, 1)})
-body = [line(20, 170, 620, 170, INK, 1.6), line(320, 14, 320, 326, INK, 1.6)]
-body += [f'<path d="{curve(lambda x, s=s: s*x*x, -R, R, X, Y)}" fill="none" stroke="{GOLD}" stroke-width="2.6" stroke-dasharray="8 6"/>' for s in (-1, 1)]
-body += ['<path d="M'+' L'.join(f'{X(x):.1f} {Y(wild(x)):.1f}' for x in xs)+f'" fill="none" stroke="{BLUE}" stroke-width="2.6"/>', f'<circle cx="320" cy="170" r="7" fill="{RED}" stroke="{PAPER}" stroke-width="2"/>', text(304, 200, '0', 22, RED)]
-save('4-wild.svg', W, H, body, 'A curve that runs up and down between two bowls, faster and faster towards the middle, where the bowls touch')
+def joints(t, num):
+    s = Sheet(700, 300)
+    seconds = [(t['first'], lambda x: 2 * x - 1), (t['second'], lambda x: 2 * x), (t['third'], lambda x: x)]
+    for k, (name, right) in enumerate(seconds):
+        x0 = 24 + 228 * k
+        p = Plane(x0, 250, 92, 52)
+        s.text(x0 + 92, 28, name, bold=True)
+        s.arrow(x0, 250, x0 + 206, 250, GREY, 1.5, head=8)
+        s.line(*p(1, 0), *p(1, 1), GREY, 1.5, '4 5')
+        s.text(p(1, 0)[0], 270, num(1), GREY, size=14)
+        s.curve([p(u / 40, (u / 40) ** 2) for u in range(41)], BLUE, 4)
+        end = 2 if k != 1 else 1.95
+        s.line(*p(1, right(1)), *p(end, right(end)), ORANGE, 4)
+        if k == 1:
+            s.line(*p(1, 1), *p(1, 2), RUST, 1.5, '4 5')
+            hollow(s, *p(1, 2), ORANGE)
+        s.dot(*p(1, 1), INK, 6)
+        s.text(x0 + 92, 292, t['joints'][k], size=16)
+    return s
 
-# the play without a program
-W, H = 420, 236
-X, Y = lambda t: 34+t*12, lambda v: 150-v*4.4                                  # noqa: E731
-body = [line(34, Y(0), 394, Y(0), INK, 1.6), line(34, Y(12), 394, Y(12), RED, 2, 'stroke-dasharray="6 5"'), text(26, Y(12)+5, '12', 16, RED, 'end'), text(26, Y(0)+5, '0', 16, INK, 'end')]
-body += [f'<circle cx="{X(t)}" cy="{Y(v):.1f}" r="8" fill="{GOLD}" stroke="{INK}" stroke-width="1.8"/>' for t, v in ((5, 20), (10, 6), (15, 24), (20, 16), (25, 27))]+[f'<circle cx="{X(t)}" cy="{Y(0)}" r="6" fill="{INK}"/>' for t in (0, 30)]
-body += [line(34, 214, 394, 214, INK, 2.4), text(214, 204, '? ? ?', 20, BLUE)]
-save('play-still.svg', W, H, body, 'Seven points for the speed at different times, a dashed line at twelve, and an empty line of the book below')
+
+def dip(t, num):
+    s = Sheet(700, 310)
+    p = Plane(270, 222, 88, 88)
+    low = min((abs(dale_slope(k / 1000)), k / 1000) for k in range(200, 1000))[1]
+    pts = [p(k / 60, dale(k / 60)) for k in range(-6, 124)]
+    s.poly([(pts[0][0], 284), *pts, (pts[-1][0], 284)], '#e7dcc4')
+    s.curve(pts, '#7a5a3a', 4)
+    for x, slope in ((0, -1), (2, 3)):
+        d = .28 if x == 0 else .12
+        s.line(*p(x - d, dale(x) - slope * d), *p(x + d, dale(x) + slope * d), ORANGE, 3)
+        s.dot(*p(x, dale(x)), INK, 6)
+    y = p(0, dale(low))[1]
+    s.line(p(low, 0)[0] - 70, y, p(low, 0)[0] + 70, y, ORANGE, 3)
+    s.dot(p(low, 0)[0], y - 12, RUST, 10)
+    s.text(p(0, 0)[0] - 34, 200, t['down'], at='end', size=16)
+    s.text(p(2, 0)[0] - 34, 62, t['up'], at='end', size=16)
+    s.text(p(low, 0)[0] + 12, y + 28, t['level'], size=16)
+    s.text(p(0, 0)[0], 304, num(0), GREY, size=14)
+    s.text(p(2, 0)[0], 304, num(2), GREY, size=14)
+    s.line(p(0, 0)[0], 284, p(0, 0)[0], 290, GREY, 1.5)
+    s.line(p(2, 0)[0], 284, p(2, 0)[0], 290, GREY, 1.5)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 214)
+    s.road(t['steps'], w=206)
+    return s
+
+
+PICTURES = [lake_road, even, leap, needle, joints, dip, road]
+
+
+def draw(lang, t, num):
+    for n, picture in enumerate(PICTURES, 1):
+        picture(t, num).save(f'{n:02d}', lang, t['titles'][n - 1])
+
+
+both(draw, TEXT)
