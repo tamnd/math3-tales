@@ -6,15 +6,15 @@ from sums import JUG, pours
 
 STEEL, WATER, GOLD, PAPER, RED = '#c9d1da', '#8fb8d8', '#e3bd62', '#fbf5e4', '#b8442f'
 TEXT = {
-    'en': dict(sure='How sure are you?', tin=['wrong', 'guesses'], first='first glass', helper='helper', left='left', right='right', pour=['pour 1', 'pour 2'], cm='cm',
-               across='lies across a line', free='lies free', keys='Add, hook by hook', ribbon='Measure the length', tray='Measure the area', box=['Some sets on the', 'round corridor'], ways=['a list', 'a ribbon', 'a tray', 'no number'],
+    'en': dict(sure='How sure are you?', tin=['wrong', 'guesses'], first='first', helper='helper', left='left', right='right', pour=['halved', 'pour 1', 'pour 2'], cm='cm',
+               across='lies across a line', free='lies free', keys='Add, key by key', ribbon='Measure the length', tray='Measure the area', box=['Some sets on the', 'round corridor'], ways=['a list', 'a ribbon', 'a tray', 'no number'],
                eyes='It is an even one.', titles=['A table with two coins, a die, a needle, a roll of paper, a tin and six slips, and a scale from 0 to 1 with a question mark',
-                       'Four glasses after the first pour and after the second. The first pour stands in the left glass, the second in the right one', 'Two needles on paper with lines as far apart as the needle is long',
+                       'Four glasses three times. First the first glass and the helper stand equally high, then the first pour stands in the left glass, then the second in the right one', 'Two needles on paper with lines as far apart as the needle is long',
                        'Keys with weights, a ribbon, a square tray with a plate, and an empty box', 'A die under a tin that stands upside down, and a man who has looked under its edge']),
-    'vi': dict(sure='Bạn chắc đến đâu?', tin=['đoán', 'sai'], first='cốc thứ nhất', helper='cốc đong', left='trái', right='phải', pour=['lần rót 1', 'lần rót 2'], cm='cm',
-               across='vắt qua đường kẻ', free='không chạm', keys='Cộng từng móc', ribbon='Đo độ dài', tray='Đo diện tích', box=['Vài tập hợp trên', 'hành lang tròn'], ways=['danh sách', 'dải ruy băng', 'khay trà', 'không có số'],
+    'vi': dict(sure='Bạn chắc đến đâu?', tin=['đoán', 'sai'], first='thứ nhất', helper='cốc phụ', left='trái', right='phải', pour=['chia đôi', 'lần rót 1', 'lần rót 2'], cm='cm',
+               across='vắt qua đường kẻ', free='không chạm', keys='Cộng từng chìa', ribbon='Đo độ dài', tray='Đo diện tích', box=['Vài tập hợp trên', 'hành lang tròn'], ways=['danh sách', 'dải ruy băng', 'khay trà', 'không có số'],
                eyes='Là số chẵn.', titles=['Chiếc bàn có hai đồng xu, con xúc xắc, cây kim, cuộn giấy, hộp thiếc và sáu mẩu giấy, bên dưới là thước từ 0 đến 1 có dấu hỏi',
-                       'Bốn cái cốc sau lần rót thứ nhất và sau lần rót thứ hai. Lần thứ nhất nằm trong cốc trái, lần thứ hai trong cốc phải', 'Hai cây kim trên giấy kẻ, khoảng cách giữa hai đường bằng chiều dài cây kim',
+                       'Bốn cái cốc vẽ ba lần. Trước hết cốc thứ nhất và cốc phụ cao bằng nhau, rồi lần rót thứ nhất nằm trong cốc trái, rồi lần thứ hai nằm trong cốc phải', 'Hai cây kim trên giấy kẻ, khoảng cách giữa hai đường bằng chiều dài cây kim',
                        'Những chìa khóa có phần nặng, dải ruy băng, khay vuông có cái đĩa, và một cái ô trống', 'Con xúc xắc dưới cái hộp thiếc úp ngược, và người đã nhìn vào dưới mép hộp']),
 }
 
@@ -65,7 +65,7 @@ def table(t, num):
 
 
 def glass(s, x, base, height, fill, k):
-    w = 58
+    w = 44
     if height:
         s.rect(x, base - k * height, w, k * height, fill, None, 0, 0)
     s.line(x, base - 13.4 * k, x, base, INK, 2)
@@ -76,15 +76,16 @@ def glass(s, x, base, height, fill, k):
 def glasses(t, num):
     s, k, base = Sheet(700, 270), 11, 190
     (one, two), left, right, rest = pours(2)
-    for block, (x0, levels) in enumerate(((25, (JUG / 2, 0, one, 0)), (380, (rest, 0, left, right)))):
-        s.text(x0 + 147, 24, t['pour'][block], INK, size=17, bold=True)
+    for block, (x0, levels) in enumerate(((14, (JUG / 2, JUG / 2, 0, 0)), (248, (JUG / 2, 0, one, 0)), (482, (rest, 0, left, right)))):
+        s.text(x0 + 100, 24, t['pour'][block], INK, size=17, bold=True)
         for i, (level, name) in enumerate(zip(levels, (t['first'], t['helper'], t['left'], t['right']), strict=True)):
-            x = x0 + 78 * i
+            x = x0 + 52 * i
             glass(s, x, base, float(level), (WATER, WATER, BLUE, ORANGE)[i], k)
-            s.text(x + 29, base + (22 if i != 1 else 42), name, (INK, INK, BLUE, ORANGE)[i], size=14)
+            s.text(x + 22, base + (22 if i != 1 else 42), name, (INK, INK, BLUE, ORANGE)[i], size=14)
             if level:
-                s.text(x + 29, base - k * float(level) - 7, f"{num(float(level))} {t['cm']}", INK, size=14)
-    s.line(355, 40, 355, 240, GREY, 1)
+                s.text(x + 22, base - k * float(level) - 7, f"{num(float(level))} {t['cm']}", INK, size=14)
+    for x in (231, 465):
+        s.line(x, 40, x, 240, GREY, 1)
     assert two == right
     return s
 
@@ -132,7 +133,7 @@ def witness(t, num):
     s = Sheet(700, 270)
     s.line(30, 232, 670, 232, INK, 3)
     tin(s, 120, 86, 150, 142, (), upside=True)
-    die(s, 166, 146, 58, (), '?')
+    die(s, 166, 171, 58, (), '?')
     # The witness: a hat, a head, a coat, and an arrow to the tin.
     s.rect(436, 110, 60, 14, INK, None, 0, 3)
     s.rect(446, 78, 40, 34, INK, None, 0, 4)

@@ -47,6 +47,12 @@ def count(k):
     return sum(trial(k, r) for _ in range(TRIALS))
 
 
+def thousands():
+    """The count of slip 2, a thousand times."""
+    r = Random(SEED)
+    return sorted(sum(trial(1, r) for _ in range(TRIALS)) for _ in range(TRIALS))
+
+
 def hundreds():
     r = Random(SEED)
     return sorted(crossings(r) for _ in range(TRIALS))
@@ -61,6 +67,8 @@ if __name__ == '__main__':
     assert SLIPS[3] == even and F(1, 4) * F(4, 5) == even  # in each pair of rounds the parts are as 4 to 1
     assert SLIPS[4] == F(sum(len(set(d)) < 4 for d in product(dice, repeat=4)), 6 ** 4) == F(13, 18)
     assert all(abs(c / TRIALS - p) < .04 for c, p in zip(counts, SLIPS, strict=False))
+    many = thousands()
+    assert (many[25], many[-26]) == (469, 531), (many[25], many[-26])
     assert float(F(5, 6) ** 60) < 2e-5
     each, left, right, rest = pours(6)
     assert [float(x) for x in each] == [6, 3, 1.5, .75, .375, .1875] and (float(left), float(right), float(rest)) == (7.875, 3.9375, .1875)

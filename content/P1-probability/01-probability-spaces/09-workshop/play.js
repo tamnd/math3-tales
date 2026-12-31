@@ -8,14 +8,14 @@ Tales.start('wrong-tin', (box, lang) => {
       why: T('Four cells, and only tails with tails has no head. That makes 3 of 4.', 'Có bốn ô, chỉ ô sấp và sấp là không có mặt ngửa. Vậy là 3 trong 4.') },
     { p: 1 / 2, ask: T(['You cut a strip of paper in two.', 'One piece is at least three', 'times as long as the other.'], ['Bạn cắt một dải giấy làm hai.', 'Một mảnh dài ít nhất', 'gấp ba mảnh kia.']), run: () => { const c = Math.random(); return Math.max(c, 1 - c) >= 3 * Math.min(c, 1 - c); },
       why: T('The cut may lie in the first quarter or in the last quarter. Two quarters are a half.', 'Nhát kéo có thể rơi vào một phần tư đầu, cũng có thể vào một phần tư cuối. Hai phần tư là một nửa.') },
-    { p: 1 - (5 / 6) ** 6, ask: T(['You throw the die six times.', 'There is a six among the throws.'], ['Bạn tung con xúc xắc sáu lần.', 'Trong các lần ấy có mặt 6.']), run: () => throws(6).includes(6),
+    { p: 1 - (5 / 6) ** 6, ask: T(['You throw the die six times.', 'There is a six among the throws.'], ['Bạn gieo con xúc xắc sáu lần.', 'Trong các lần ấy có mặt 6.']), run: () => throws(6).includes(6),
       why: T('No six in six throws has the chance (5/6)⁶, about 0.335. The rest is left for at least one six.', 'Sáu lần không lần nào ra 6 có xác suất (5/6)⁶, chừng 0,335. Phần còn lại là của ít nhất một mặt 6.') },
     { p: 1 / 5, ask: T(['You throw both coins until at least', 'one shows heads. This happens', 'in an even round.'], ['Bạn tung hai đồng xu đến khi có', 'ít nhất một mặt ngửa. Việc ấy', 'xảy ra ở một lượt chẵn.']), run: () => { let n = 1; while (!(toss() | toss())) n++; return n % 2 === 0; },
       why: T('Round 1 weighs 3/4 and round 2 weighs 3/16. That is 4 to 1, and it stays so in every later pair of rounds.', 'Lượt 1 nặng 3/4, lượt 2 nặng 3/16. Đó là 4 so với 1, và mọi cặp lượt sau cũng vậy.') },
-    { p: 13 / 18, ask: T(['You throw the die four times.', 'Some number comes more than once.'], ['Bạn tung con xúc xắc bốn lần.', 'Có một số ra nhiều hơn một lần.']), run: () => new Set(throws(4)).size < 4,
+    { p: 13 / 18, ask: T(['You throw the die four times.', 'Some number comes more than once.'], ['Bạn gieo con xúc xắc bốn lần.', 'Có một số ra nhiều hơn một lần.']), run: () => new Set(throws(4)).size < 4,
       why: T('All four different: 6 · 5 · 4 · 3 of 1296 cells, that is 5/18. The rest is 13/18.', 'Bốn số khác nhau hết: 6 · 5 · 4 · 3 trong 1296 ô, tức là 5/18. Phần còn lại là 13/18.') },
-    { p: 0, ask: T(['You throw the die for ever.', 'A six never comes.'], ['Bạn tung con xúc xắc mãi mãi.', 'Không bao giờ ra mặt 6.']), run: null,
-      why: T('It is at most (5/6)ⁿ for every n, and this runs to 0.', 'Với mọi n, nó không quá (5/6)ⁿ, mà số này chạy về 0.') }];
+    { p: 0, ask: T(['You throw the die for ever.', 'A six never comes.'], ['Bạn gieo con xúc xắc mãi mãi.', 'Không bao giờ ra mặt 6.']), run: null,
+      why: T('It is at most (5/6)ⁿ for every n, and this runs to 0.', 'Với mọi n, nó không quá (5/6)ⁿ, mà số này chạy tới 0.') }];
   const short = (x, d) => { const w = num(x, d); return /[.,]/.test(w) ? w.replace(/[.,]?0+$/, '') : w; };
   let k = 0, moved = false, sure = .5, open = false, wrong = [], count = 0;
   const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': T('A slip of paper, a tin for wrong guesses, and a scale from 0 to 1', 'Một mẩu giấy, cái hộp thiếc đựng lần đoán sai, và một cái thước từ 0 đến 1') });
@@ -53,13 +53,13 @@ Tales.start('wrong-tin', (box, lang) => {
       say.textContent = T(`The computer tried it ${TRIALS} times. It happened ${count} times. The chance speaks for about ${Math.round(s.p * TRIALS)}. Press again, and it will be another count.`, `Máy tính đã thử ${TRIALS} lần. Việc ấy xảy ra ${count} lần, còn tính theo xác suất thì chừng ${Math.round(s.p * TRIALS)} lần. Bấm lần nữa thì số đếm lại khác.`);
     } else {
       let long = 0; for (let i = 0; i < TRIALS; i++) { let n = 1; while (die() !== 6) n++; long = Math.max(long, n); }
-      say.textContent = T(`Nobody can throw for ever. The computer waited for a six ${TRIALS} times, and it came each time. The longest wait was ${long} throws.`, `Không ai tung mãi mãi được. Máy tính đã ngồi đợi ${TRIALS} lần, và lần nào rồi mặt 6 cũng ra. Lần đợi lâu nhất là ${long} lần tung.`);
+      say.textContent = T(`Nobody can throw for ever. The computer waited for a six ${TRIALS} times, and it came each time. The longest wait was ${long} throws.`, `Không ai gieo mãi mãi được. Máy tính đã ngồi đợi ${TRIALS} lần, và lần nào rồi mặt 6 cũng ra. Lần đợi lâu nhất là ${long} lần gieo.`);
     }
   } }, T('Try it 1000 times', 'Thử 1000 lần'));
   const next = el('button', { type: 'button', onclick: () => { k = (k + 1) % slips.length; if (!k) wrong = []; start(); } }, T('Next slip', 'Mẩu tiếp theo'));
   function start() {
     open = moved = false; sure = .5; slider.value = .5; draw();
-    say.textContent = T('How sure are you that this happens? Move the mark, and then look.', 'Bạn chắc đến đâu rằng việc này xảy ra? Hãy kéo cái mốc trên thước, rồi mới xem.');
+    say.textContent = T('How sure are you that this happens? Move the mark, and then look.', 'Việc này xảy ra: bạn chắc đến đâu? Hãy kéo cái mốc trên thước, rồi mới xem.');
   }
   box.append(svg, say, el('div', { class: 'row' }, slider), el('div', { class: 'row' }, look, trial, next));
   start();
