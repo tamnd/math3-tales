@@ -16,7 +16,7 @@ TEXT = {
                 'Two clouds. On the left the dots crowd in the middle and end at 3, on the right they lie on a spiral',
                 'Two clouds of 500 dots. The left one is round, the right one is slanting upwards',
                 'The road of the tale in six steps'],
-        road=[('Two errors', 'multiply the hills'), ('Round cloud', 'only the distance counts'), ('Equal rings', 'each 0.607 of the last'),
+        road=[('Two errors', 'multiply the hills'), ('Round cloud', 'only the distance counts'), ('Rings of one area', 'each 0.607 of the last'),
               ('Tea again', 'read it backwards'), ('One turn', 'read right and ahead'), ('Mix them', 'each correlation')]),
     'vi': dict(
         right='sang phải', ahead='về trước', middle='tâm', ring='trong 1000', rest='bên ngoài', distance='khoảng cách', turn='góc', even='khoảng cách trải đều',
@@ -29,7 +29,7 @@ TEXT = {
                 'Hai đám mây. Bên trái các chấm chen chúc ở giữa và dừng ở 3, bên phải chúng nằm trên một đường xoắn ốc',
                 'Hai đám mây, mỗi đám 500 chấm. Đám bên trái tròn, đám bên phải nằm xiên đi lên',
                 'Con đường của truyện qua sáu bước'],
-        road=[('Hai độ lệch', 'nhân hai ngọn đồi'), ('Đám mây tròn', 'chỉ còn khoảng cách'), ('Vành bằng nhau', 'mỗi vành 0,607 vành trước'),
+        road=[('Hai độ lệch', 'nhân hai ngọn đồi'), ('Đám mây tròn', 'chỉ còn khoảng cách'), ('Vành cùng diện tích', '0,607 vành trước'),
               ('Lại là trà', 'đọc ngược được'), ('Một vòng xoay', 'đọc ngang và dọc'), ('Pha trộn', 'mọi hệ số tương quan')]),
 }
 

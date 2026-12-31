@@ -54,6 +54,9 @@ RINGS = [exp(-k / 2) - exp(-(k + 1) / 2) for k in range(4)] + [exp(-2)]
 if __name__ == '__main__':
     # the rings of equal area: half the squared distance is a waiting time with the mean 1
     assert [round(1000 * r) for r in RINGS] == [393, 239, 145, 88, 135]
+    assert [round(1000 * exp(-k / 2)) for k in (1, 2, 3, 4)] == [607, 368, 223, 135]
+    assert [round(f(2 * pi * .1653), 3) for f in (cos, sin)] == [.507, .862]
+    assert round(1.72 * .507, 2) == .87 and round(1.72 * .862, 2) == 1.48 and round(360 * .1653, 1) == 59.5
     assert [round(sqrt(k), 3) for k in range(5)] == [0, 1, 1.414, 1.732, 2] and round(exp(-.5), 3) == .607
     n = 400  # a second way: the thickness over small squares
     step = 8 / n
