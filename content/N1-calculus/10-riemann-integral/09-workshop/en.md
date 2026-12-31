@@ -21,20 +21,20 @@ Guess before you count: if the squares are half as wide, does the doubt become h
 | 1 cm | 276 | 68 | 276 | 344 | 68 |
 | half a cm | 1176 | 148 | 294 | 331 | 37 |
 
-![Figure 1. The same plate on squares of two centimetres and of one centimetre. The orange squares lie inside, and the edge runs through the blue ones.](figs/01-en.svg)
+![Figure 1. The same plate on squares of two centimetres and of one centimetre. The orange squares lie inside, and the edge runs through the blue ones. The 17 darker squares belong to the quarter that the text counts, and the two dots are the corners through which the edge goes. The third size is not drawn.](figs/01-en.svg)
 
-The doubt gets about half as large. A square with half the side has a quarter of the area, but the edge meets about twice as many of them. Here is the reason. Look at a quarter of the circle, from the top to the right, on squares of one centimetre. On its way the edge only falls. It crosses $9$ upright lines of the paper and $9$ level ones, and each time it comes into a new square. With the first square that makes at most $19$. If it goes exactly through a corner, it crosses two lines at once and saves a square. This happens twice here, and so there are $17$, four times $17$ is $68$. On squares of half a centimetre there are twice as many lines, and so about twice as many squares on the edge.
+The doubt gets about half as large. A square with half the side has a quarter of the area, but the edge meets about twice as many of them. Here is the reason. Look at a quarter of the circle, from the top to the right, on squares of one centimetre. On its way the edge only falls. It crosses $9$ upright lines of the paper and $9$ level ones, and each time it comes into a new square. With the first square that makes at most $19$. If it goes exactly through a corner, it crosses two lines at once and saves a square. This happens twice here, at the corners that lie $6$ and $8$ squares from the two lines through the middle, because $6^2+8^2=10^2$. So there are $17$, and four times $17$ is $68$. On squares of half a centimetre there are twice as many lines, and so about twice as many squares on the edge.
 
-The school formula gives $100\pi$, about $314.2$ square centimetres. It lies between the two numbers in each row. But the squares don't need a formula. They work just as well for a leaf, or for a pancake that went wrong.
+The school formula gives $100\pi$, about $314.2$ square centimetres. It lies between the two numbers in each row. But the squares don't need a formula, and they work for a leaf too. A piece of edge that is no longer than the side of a square lies in at most four squares. So if the edge of the leaf is $60$ centimetres long, it meets at most $240$ squares of one centimetre, and at most $480$ squares of half a centimetre. These have only half as much area together. The smaller the squares, the smaller the doubt.
 
 ### 2. Four posts
 
-This is the old meadow again, $100$ metres along the road, with the depth $20+\frac{x^2}{100}$. You have four posts, and that makes five strips. If you put them every twenty metres, the boards have $4400$ square metres, the sheets $6400$, and the doubt is $2000$.
+This is the old meadow again, $100$ metres along the road, with the depth $20+\frac{x^2}{100}$. You have four posts, and that makes five strips. If you put them every twenty metres, the boards have $4400$ square metres, the sheets $6400$, and the doubt is $2000$. The next picture shows this row.
 
 ::: {.play #post-bet}
 ![](figs/02-en.svg)
 
-**Can you make the doubt smaller than 2000 with the same four posts?** There are three tasks. First get below $2000$. Then get below $1850$. At last find the worst places, with a doubt of more than $9000$. Say first where you would put the posts, and why.
+**Can you make the doubt smaller than 2000 with the same four posts?** There are three tasks. First get below $2000$. Then get below $1850$. At last do the opposite and look for the worst places, with a doubt of more than $9000$. Say first where you would put the posts, and why.
 
 On paper, write the five strips in a table: left post, right post, width, depth at the left, depth at the right. The doubt of a strip is its width times the difference of the two depths. Four matches laid on the picture help you to choose. For two players: each puts up four posts, and the smaller doubt wins.
 :::
@@ -48,9 +48,9 @@ Here are some cases with their answers. Cover them until you have tried.
 | 1, 2, 3, 4 | 2015.5 | 11,600.3 | 9584.8 |
 | 96, 97, 98, 99 | 2380.3 | 11,235.5 | 8855.2 |
 
-Near the gate the edge is almost flat, and a wide strip does little harm there. At the far end it is steep, so the strips should be narrow. The second row is the best that one can do with posts at whole metres. A computer has tried all the cases for us. The surprise is how little it helps: all this care saves about $178$ square metres. With one post more and six *equal* strips the doubt is about $1667$, and nobody has to think.
+Near the gate the edge is almost flat, and a wide strip adds little doubt there. At the far end it is steep, so the strips should be narrow. The second row is the best that one can do with posts at whole metres. A computer has tried all the cases for us. The surprise is how little it helps: all this care saves about $178$ square metres. One post more, with six *equal* strips, brings the doubt down to about $1667$.
 
-The third row is the worst, as long as no two posts share a hole. Four posts near the gate leave a strip of $96$ metres, and it carries almost the whole difference in depth.
+The third row is the worst if each post stands at a whole metre of its own. Four posts near the gate leave a strip of $96$ metres, and it carries almost the whole difference in depth.
 
 ### 3. Rice in the loaf tin
 
@@ -62,19 +62,21 @@ You need a loaf tin about $30$ centimetres long and $10$ wide, half a kilo of ri
 
 Lean one card against the long side and pour in the rice until its surface follows the edge of the card. How high will the rice be when you have shaken it level? Mark your guess on the tin. Then stick a toothpick where you think that the height will stay as it is. Take the card out and shake.
 
+Loose rice can't stand upright like a wall. So for the step put one more piece of card across the tin, between the two halves. Pull it out only when you begin to shake.
+
 | Shape | Lowest and highest (cm) | Level height (cm) | Where the height stays |
 |---|---:|---:|---|
 | slope | 0 and 3 | 1.5 | in the middle, at 15 cm |
 | river bank | 0 and 3 | 1 | at about 17.3 cm |
 | step | 1 and 2 | 1.5 | nowhere |
 
-![Figure 2. The three cards with the level of the rice. On the step no place has this height from the start.](figs/03-en.svg)
+![Figure 2. The three cards with the level of the rice. On the step a card stands across the tin, and no place has this height from the start.](figs/03-en.svg)
 
 The level height is the area of the card divided by its length. The slope and the river bank begin and end at the same heights, and still their levels differ, because the river bank is low for a long way. Its area is a third of the rectangle that is $30$ centimetres long and $3$ high. That is $30$ square centimetres, and $30:30=1$. On squared paper you can check it by counting. The step has a jump, and it jumps over just the height that it would need. If your rice ends a millimetre lower, it is no mistake in the integral. Shaken rice packs closer.
 
 ## Puzzles
 
-The first three are quick. The last two are the reason why there is still some tea in the pot.
+The first two are quick. Puzzle 3 needs the count of the first experiment again, and the last two take the longest, so there is still some tea in the pot.
 
 1. The function $x^2$ on $[0,3]$ gets posts at $0,1,2$ and $3$. Find the lower and the upper sum. Then put in one more post at $2.5$. What are they now?
 2. Two friends measure the same land. The one gets $57$ square metres from inside with his posts, the other one $55$ from outside with hers. What do you say to them?
@@ -105,7 +107,7 @@ The first three are quick. The last two are the reason why there is still some t
 | Question | Answer of the chapter | When to take care |
 |---|---|---|
 | How large is a meadow with a crooked side? | Boards from inside, sheets from outside, and the number between them | It must be the same number for both |
-| Do more posts help? | A new post never makes the doubt larger | A thousand posts in one corner hardly help |
+| Do more posts help? | One post added to a row never makes the doubt larger | A thousand posts in one corner hardly help |
 | When has $f$ an integral? | For each difference there are posts that beat it | First the difference, then the posts |
 | Which functions have one? | All monotone and all continuous ones on $[a,b]$ | The interval has both its ends |
 | How does one calculate with it? | Pieces add up, sums and multiples go through | Land below the axis counts as a debt |
@@ -117,7 +119,7 @@ The first three are quick. The last two are the reason why there is still some t
 **An Account for the Road Office**
 
 | Item one is a pancake. We counted it twice,
-| Once inside, once outside. Item two: there is rice.
+| Once inside, once outside. Item two is the rice:
 | It was low on the left, it was high on the right,
 | And we shook it till both had the very same height.
 |
@@ -137,4 +139,4 @@ Alice drew it, and they all knew the picture. The road is now the time, and the 
 
 ![Figure 3. The meadow as a picture of flowing water. Each strip is ten minutes wide here, and its area is the water of these ten minutes.](figs/04-en.svg)
 
-"And for the whole month of March?" asked the man. March has $44{,}640$ minutes, and in none of them did the water keep to such a neat rule. Oliver looked at his cushion. They could measure a strip for each minute, and the sum would come out right. But next came April. Is there a way to know how much has gone by without adding up all the strips?
+"And for the whole month of March?" asked the man. March has $44{,}640$ minutes, and in none of them did the water keep to such a neat rule. Oliver looked at his cushion. They could measure a strip for each minute, and the sum would be nearly right. But after March comes April. Is there a way to know how much has gone by without adding up all the strips?

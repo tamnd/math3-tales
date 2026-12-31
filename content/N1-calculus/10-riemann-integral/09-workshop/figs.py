@@ -13,11 +13,11 @@ TEXT = {
     'en': dict(titles=['A circle on large squares and on small squares, with the inner squares and the squares on the edge in two colours', 'The meadow with four posts at 20, 40, 60 and 80 metres, boards and sheets', 'Three cards for the rice: a slope, a river bank and a step, each with the level after shaking',
                        'The curve of the meadow over the time, in strips of ten minutes'],
                side='squares of {} cm', full='{} inside', edge='{} on the edge', board='board', sheet='sheet', road='metres from the gate', cards=['slope', 'river bank', 'step'], cm='{} cm', nowhere='nowhere', level='level',
-               minutes='minutes', rate='cubic metres a minute', least='at least', most='at most'),
+               minutes='minutes', rate='cubic metres a minute', least='board: at least', most='sheet: at most'),
     'vi': dict(titles=['Một đường tròn trên ô lớn và trên ô nhỏ, ô bên trong và ô ở mép tô hai màu', 'Cánh đồng với bốn cọc ở 20, 40, 60 và 80 mét, ván và vải', 'Ba miếng bìa để đổ gạo: con dốc, bờ sông và bậc thềm, có mức gạo sau khi lắc',
                        'Đường cong của cánh đồng vẽ theo thời gian, chia thành các dải mười phút'],
                side='ô {} cm', full='{} ô bên trong', edge='{} ô ở mép', board='ván', sheet='vải', road='số mét tính từ cổng', cards=['con dốc', 'bờ sông', 'bậc thềm'], cm='{} cm', nowhere='không có chỗ nào', level='mức gạo',
-               minutes='phút', rate='mét khối mỗi phút', least='ít nhất', most='nhiều nhất'),
+               minutes='phút', rate='mét khối mỗi phút', least='ván: ít nhất', most='vải: nhiều nhất'),
 }
 
 
@@ -29,9 +29,12 @@ def plate(s, lang, t, num):
             for b in range(-n, n):
                 far, near = max(-a, a + 1) ** 2 + max(-b, b + 1) ** 2, min(abs(a), abs(a + 1)) ** 2 + min(abs(b), abs(b + 1)) ** 2
                 if near < n * n:
-                    s.rect(cx + a * side, cy + b * side, side, side, ORANGE if far <= n * n else BLUE, GREY, 1, opacity=.42 if far <= n * n else .3)
+                    mine = n == 10 and a >= 0 > b
+                    s.rect(cx + a * side, cy + b * side, side, side, ORANGE if far <= n * n else BLUE, GREY, 1, opacity=.42 if far <= n * n else .75 if mine else .3)
         s.path(f'M{cx - r} {cy}A{r} {r} 0 1 1 {cx + r} {cy}A{r} {r} 0 1 1 {cx - r} {cy}', stroke=INK, width=3)
         s.dot(cx, cy, INK, 4)
+        for a, b in ((6, 8), (8, 6)) if n == 10 else ():
+            s.dot(cx + a * side, cy - b * side, RUST, 5.5)
         s.text(cx, 32, t['side'].format((2, 1)[i]), bold=True)
         s.text(cx - 8, 358, t['full'].format((60, 276)[i]), RUST, at='end', bold=True)
         s.text(cx + 8, 358, t['edge'].format((28, 68)[i]), DARK, at='start', bold=True)
@@ -58,6 +61,8 @@ def rice(s, lang, t, num):
         at = lambda x, y, x0=x0, y0=y0, u=u, v=v: (x0 + x * u, y0 - y * v)
         s.poly([at(0, 0), *[at(*p) for p in shape], at(30, 0)], fill=RICE)
         s.curve([at(*p) for p in shape], INK, 3)
+        if stay is None:
+            s.line(*at(15, 0), *at(15, 2.6), BLUE, 5)
         s.line(*at(0, level), *at(30, level), RUST, 3, '8 5')
         s.path(f'M{x0 - 3} 60V213H{x0 + 192}V60', stroke=GREY, width=4)
         s.text(x0 + 94, 36, t['cards'][i], bold=True)

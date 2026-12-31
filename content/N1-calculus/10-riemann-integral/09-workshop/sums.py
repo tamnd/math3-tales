@@ -31,6 +31,8 @@ if __name__ == '__main__':
         assert edge <= 4 * (2 * n - 1)
     assert round(100 * pi, 1) == 314.2 and 352 - 240 == 112 and 344 - 276 == 68 and 331 - 294 == 37
     assert [(a, b) for a in range(1, 10) for b in range(1, 10) if a * a + b * b == 100] == [(6, 8), (8, 6)] and 19 - 2 == 17 == 68 // 4
+    # the edge of a leaf, 60 cm long: at most four squares for each piece as long as a side
+    assert 60 * 4 == 240 and 120 * 4 == 480 and 480 * F(1, 4) == F(240, 2)
     # four posts
     for p, low, high in (([0, 20, 40, 60, 80, 100], 4400, 6400), (BEST, 4512, 6333.9), (GATE, 2015.5, 11600.3), (FAR, 2380.3, 11235.5)):
         assert (round(float(inside(p)), 1), round(float(outside(p)), 1)) == (low, high), (float(inside(p)), float(outside(p)))
