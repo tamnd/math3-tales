@@ -41,6 +41,9 @@ if __name__ == '__main__':
         left = [k for k in left if k % p]
         seen.append(len(left))
     assert seen == [360, 180, 120, 96] and 120 - 60 == 60 and 72 - 36 - 24 + 12 == 24
+    # in the other order, 5 first and 2 last, each still takes its own share
+    assert 360 // 5 == 72 and 288 // 3 == 96 and 192 // 2 == 96 and 360 - 72 == 288 and 288 - 96 == 192 and 192 - 96 == 96
+    assert 360 - 180 - 120 - 72 + 60 + 36 + 24 - 12 == 96
     # the pattern comes back after 30
     assert stays(30) == [1, 7, 11, 13, 17, 19, 23, 29] and phi(30) == 8 and 12 * 8 == 96
     assert stays(360) == [30 * r + c for r in range(12) for c in stays(30)]

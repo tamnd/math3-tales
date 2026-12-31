@@ -11,7 +11,7 @@ There were $360$ letters that evening. Each of them was to have a label, from "l
 
 Then Oliver had his idea. Letter $90$ of $360$ is a fraction, and fractions can be shortened. "Letter 1 of 4" says the same and needs hardly any ink. Letter $75$ becomes $5$ of $24$. And no two letters can get the same label by this, because two different fractions of $360$ never have the same value.
 
-For the short labels a pencil would do. But some would not be shortened. Letter $7$ of $360$ stays as it is, and so does letter $89$. Everything now depended on how many such stubborn labels there are.
+For the short labels a pencil would do. The ink was only for the long ones, those that cannot be shortened and must still say "of 360". Letter $7$ of $360$ is one of them, and so is letter $89$. Everything now depended on how many such stubborn labels there are.
 
 ![Figure 1. Oliver, 360 labels, and not much ink.](figs/01-en.svg)
 
@@ -19,7 +19,7 @@ Will the bottle last? Guess first. How many of the $360$ labels cannot be shorte
 
 ## A dozen labels
 
-Oliver tried it with twelve letters. Letter $2$ of $12$ becomes $1$ of $6$, letter $3$ becomes $1$ of $4$, and letter $12$ of $12$ becomes, with some pride, $1$ of $1$.
+Oliver tried it with twelve letters. Letter $2$ of $12$ becomes $1$ of $6$, letter $3$ becomes $1$ of $4$, and letter $12$ of $12$ becomes $1$ of $1$.
 
 ![Figure 2. Twelve labels before and after. Four of them have to stay as they are.](figs/02-en.svg)
 
@@ -39,13 +39,13 @@ Now for a rule. The divisors of $12$, apart from $1$, are $2$, $3$, $4$, $6$ and
 | 6 | 6, 12 | 2 |
 | 12 | 12 | 1 |
 
-These are $16$ labels struck out of $12$. "Then the bottle will last for ever," said Oliver, who was not a boy to be discouraged by a number.
+These are $16$ labels struck out of $12$. "Then the bottle will last for ever," said Oliver.
 
-Alice picked up label $12$. It had been struck out five times, once for each divisor. We know this kind of trouble, and we know a rule for it. But there is something to be saved first. Whoever is a multiple of $4$ is already a multiple of $2$. The divisors $4$, $6$ and $12$ strike out nothing that $2$ and $3$ have not struck out before.
+Alice picked up label $12$. It had been struck out five times, once for each divisor. We know this kind of trouble, and we know a rule for it. But we can save some work first. Every multiple of $4$ is already a multiple of $2$, and every multiple of $6$ or $12$ is too. The divisors $4$, $6$ and $12$ strike out nothing that $2$ and $3$ have not struck out before.
 
 ![Figure 3. The strokes of the five divisors. The rows of 4, 6 and 12 bring nothing new.](figs/03-en.svg)
 
-This is always so. If a number greater than $1$ divides both $k$ and $n$, then one of its prime factors divides both of them too. So only the **primes** that divide $n$ matter. For $12$ these are $2$ and $3$. Let us call it a fault of $k$ if $2$ divides it, and another fault if $3$ divides it. Of the numbers up to $12$, $6$ have the first fault, $4$ the second, and the multiples of $6$ have both, which are $2$. The numbers without a fault are
+This is always so. A **prime** is a number greater than $1$ that only $1$ and the number itself divide, such as $2$, $3$, $5$, $7$ and $11$. Every number greater than $1$ is a multiple of at least one prime. So if some number greater than $1$ divides both $k$ and $n$, a prime does so too. When $6$ divides both, for example, $2$ also divides both. Therefore only the primes that divide $n$ matter. For $12$ these are $2$ and $3$. Let us call it a fault of $k$ if $2$ divides it, and another fault if $3$ divides it. Of the numbers up to $12$, $6$ have the first fault, $4$ the second, and the multiples of $6$ have both, which are $2$. The numbers without a fault are
 
 $$12-6-4+2=4$$
 
@@ -53,7 +53,7 @@ One small thing makes the counting easy. If $d$ divides $n$, there are exactly $
 
 ## Three hundred and sixty labels
 
-The primes of $360$ are $2$, $3$ and $5$, for $360=2\cdot2\cdot2\cdot3\cdot3\cdot5$. A number that two different primes divide is also a multiple of their product. We take this on trust from the volume T1. It is not true of any two numbers: $12$ is a multiple of $4$ and of $6$, and not of $24$.
+The primes of $360$, that is, the primes that divide it, are $2$, $3$ and $5$, for $360=2\cdot2\cdot2\cdot3\cdot3\cdot5$. A number that is a multiple of $2$ and of $3$ is also a multiple of $6$, and if $5$ divides it too, it is a multiple of $30$. In the same way every number that several different primes divide is a multiple of their product. We take this on trust from the volume T1. For numbers that are not primes it can be false: $12$ is a multiple of $4$ and of $6$, and not of $24$.
 
 | Divided by | How many up to 360 | Together |
 |---|---|---:|
@@ -65,7 +65,7 @@ With the rule of 5.2 we get
 
 $$\varphi(360)=360-372+120-12=96$$
 
-There are $96$ stubborn labels, and the ink is enough for $100$. Oliver dipped his pen with the calm of a person who has four labels to spare.
+There are $96$ stubborn labels, and the ink is enough for $100$. Oliver dipped his pen. There would even be enough for four mistakes.
 
 ## Each prime takes its share
 
@@ -73,11 +73,15 @@ Let us look at $96$ once more. Of the $360$ numbers, $2$ strikes out a half, and
 
 ![Figure 4. Two takes a half, three takes a third of the rest, five takes a fifth of what is still there.](figs/04-en.svg)
 
-Each prime takes exactly its own share, as if it had never heard of the others. This is no accident of $360$. We only have to multiply out:
+Each prime takes exactly its own share of what it finds. The order does not matter. If $5$ comes first, it takes $72$ of the $360$, then $3$ takes $96$ of the $288$, then $2$ takes $96$ of the $192$, and again $96$ stay. To see why, we multiply out two brackets:
 
 $$\left(1-\frac12\right)\left(1-\frac13\right)=1-\frac12-\frac13+\frac16$$
 
-On the right stands the rule of 5.2: take away the halves and the thirds, and give back the sixths. A third bracket $\left(1-\frac15\right)$ brings the other lists with $5$, each with its right sign. So the long sum with its plus and minus is a short product:
+On the right stands the rule of 5.2: take away the halves and the thirds, and give back the sixths. Now comes a third bracket. Each of the four terms is taken once times $1$ and once times $-\frac15$, and this makes eight:
+
+$$\left(1-\frac12\right)\left(1-\frac13\right)\left(1-\frac15\right)=1-\frac12-\frac13-\frac15+\frac16+\frac1{10}+\frac1{15}-\frac1{30}$$
+
+Multiply this by $360$, and you get $360-180-120-72+60+36+24-12$. These are the numbers of our table, each with its right sign. So the long sum is a short product:
 
 $$\varphi(360)=360\cdot\frac12\cdot\frac23\cdot\frac45=96$$
 
@@ -96,7 +100,7 @@ For every $n$ it goes in the same way, with one bracket for each prime that divi
 | And one of four is still alive
 |     Worth all I was before.
 |
-| My neighbour's number eighty-nine.
+| Next door is number eighty-nine.
 |     No scissors cut him through.
 | He takes up all the label's line
 |     And half the next one too.
@@ -106,7 +110,7 @@ For every $n$ it goes in the same way, with one bracket for each prime that divi
 
 Oliver laid the finished labels on the floor to dry, thirty in a row and twelve rows, one below the other. He had left the ink bottle open. Euclid put one paw into it, thought it over, and walked away straight across the labels, from the first row to the last. He made twelve paw prints. When Oliver looked, he had stepped on $7$, $37$, $67$, and so on down to $337$, and each of these was a label that cannot be shortened.
 
-"He knows the way," said Oliver. But Alice found the reason. Whoever goes down one row adds $30$. The number $30$ is a multiple of $2$, of $3$ and of $5$, so adding it changes nothing about the faults. In each column either all twelve are stubborn or none is. The first row has $\varphi(30)=8$ stubborn numbers, and $12\cdot8=96$.
+"He knows the way," said Oliver. But Alice found the reason. One row down means $30$ more. The number $30$ is a multiple of $2$, of $3$ and of $5$, so adding it changes nothing about the faults. In each column either all twelve are stubborn or none is. The first row has $\varphi(30)=8$ stubborn numbers, and $12\cdot8=96$.
 
 ![Figure 5. The 360 labels in twelve rows of thirty. The 96 stubborn ones stand in eight columns, and somebody has walked down one of them.](figs/05-en.svg)
 
@@ -140,14 +144,20 @@ Oliver washed his cuffs, and while he did so he made up a rhyme, so that he woul
 ::: {.verse}
 **What the Primes Take**
 
-| Two came first and took one half.
-| Three came second, with a laugh:
-| One third of the rest it took.
-| Five looked in the order book,
-| Took one fifth of what remained.
-| No one lost and no one gained
-| When they came another way:
-| Ninety-six were left that day.
+| Two came first and took a half
+|     Of all the labels there.
+| Three came next and took a third
+|     Of what was left to share.
+|
+| Five came last and took a fifth
+|     Of all that still remained.
+| Had five come first and two come last,
+|     No label had been gained.
+|
+| So ninety-six were left to write,
+|     With ink for just four more,
+| And Euclid signed a dozen, too,
+|     While walking to the door.
 :::
 
 The next post was a sack of a thousand letters, and by mistake it had been put on the boat before anybody had looked at it. The night sorter could still ask questions across the water by lamp. But each answer took its time, and the boat left at six. A sum of taking away and giving back that nobody can finish, is it worth anything at all?
@@ -181,7 +191,7 @@ How to read the signs: $\varphi(n)$ is read "phi of $n$". There is only one brac
 3. Someone says: "Up to $50$ one third of the numbers are multiples of $3$, so $50\cdot\frac12\cdot\frac23$ numbers are neither even nor multiples of $3$." How many are there in truth, and where is the mistake?
 
 ::: {.answers}
-**Answers.** 1. $210\cdot\frac12\cdot\frac23\cdot\frac45\cdot\frac67=48$. 2. For the primes. If $n$ is a prime, no number from $1$ to $n-1$ shares a divisor with it, so $\varphi(n)=n-1$. If $n$ is greater than $1$ and not a prime, then a divisor between $1$ and $n$ can be shortened too. 3. There are $25$ even numbers, $16$ multiples of $3$ and $8$ multiples of $6$, so $50-25-16+8=17$ numbers stay. The product is about $16.67$, which cannot be a number of labels. The mistake is that $3$ does not divide $50$, so the multiples of $3$ are not exactly one third.
+**Answers.** 1. $210\cdot\frac12\cdot\frac23\cdot\frac45\cdot\frac67=48$. 2. For the primes. If $n$ is a prime, no number from $1$ to $n-1$ shares a divisor with it, so $\varphi(n)=n-1$. If $n$ is greater than $1$ and not a prime, then it has a divisor between $1$ and $n$, and the label with that number can be shortened too. 3. There are $25$ even numbers, $16$ multiples of $3$ and $8$ multiples of $6$, so $50-25-16+8=17$ numbers stay. The product is about $16.67$, which cannot be a number of labels. The mistake is that $3$ does not divide $50$, so the multiples of $3$ are not exactly one third.
 :::
 
 ## History notes

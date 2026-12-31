@@ -11,12 +11,12 @@ SKY = '#cfe0f2'
 TEXT = {
     'en': dict(
         titles=['Oliver writes labels', 'Twelve labels, before and after', 'The strokes of five divisors', 'Each prime takes its share of the rest', 'The cat in column seven', '361 labels and one narrow column', 'The road from twelve to 361'],
-        of='of', by='multiples of', strokes='strokes', rest='left', takes=('2 takes one half', '3 takes one third', '5 takes one fifth'), full='must be written in full', short='can be shortened',
+        of='of', by='multiples of', strokes='strokes', rest='left', takes=('2 takes one half', '3 takes one third', '5 takes one fifth'), full='must be written in full', short='can be shortened', seven='column seven',
         letters='letters', ink='ink for 100', road=[('Twelve labels', '1, 5, 7, 11'), ('Too many strokes', '16 out of 12'), ('Only the primes', '12 − 6 − 4 + 2 = 4'), ('The rule of 5.2', '360 − 372 + 120 − 12 = 96'), ('A product', '360 · 1/2 · 2/3 · 4/5'), ('One letter more', '361 · 18/19 = 342')]),
     'vi': dict(
         titles=['Oliver viết nhãn', 'Mười hai nhãn, trước và sau', 'Những nét gạch của năm ước', 'Mỗi số nguyên tố lấy phần của mình', 'Chú mèo ở cột số bảy', '361 nhãn và một cột hẹp', 'Con đường từ 12 đến 361'],
-        of='trong', by='bội của', strokes='số nét gạch', rest='còn lại', takes=('2 lấy một nửa', '3 lấy một phần ba', '5 lấy một phần năm'), full='phải viết đủ', short='rút gọn được',
-        letters='lá thư', ink='mực cho 100 nhãn', road=[('Mười hai nhãn', '1, 5, 7, 11'), ('Gạch quá tay', '12 nhãn, 16 nét gạch'), ('Chỉ số nguyên tố', '12 − 6 − 4 + 2 = 4'), ('Quy tắc mục 5.2', '360 − 372 + 120 − 12 = 96'), ('Một tích', '360 · 1/2 · 2/3 · 4/5'), ('Thêm một lá nữa', '361 · 18/19 = 342')]),
+        of='trong', by='bội của', strokes='số nét gạch', rest='còn lại', takes=('2 lấy một nửa', '3 lấy một phần ba', '5 lấy một phần năm'), full='phải viết đủ', short='rút gọn được', seven='cột số bảy',
+        letters='lá thư', ink='mực cho 100 nhãn', road=[('Mười hai nhãn', '1, 5, 7, 11'), ('Gạch quá tay', '12 nhãn, 16 nét gạch'), ('Chỉ ước nguyên tố', '12 − 6 − 4 + 2 = 4'), ('Quy tắc mục 5.2', '360 − 372 + 120 − 12 = 96'), ('Một tích', '360 · 1/2 · 2/3 · 4/5'), ('Thêm một lá nữa', '361 · 18/19 = 342')]),
 }
 
 
@@ -116,8 +116,11 @@ def cat_walk(t, num):
         s.add(kit.paw(50 + 6 * w + w / 2 - .7 + (-3 if r % 2 else 3), 26 + r * h + h / 2, .95))
     s.rect(50, 302, 16, 16, BLUE)
     s.text(74, 315, t['full'] + ': 96', at='start', size=15)
-    s.rect(330, 302, 16, 16, '#f1ede3', GREY, 1)
-    s.text(354, 315, t['short'] + ': 264', at='start', size=15)
+    s.rect(296, 302, 16, 16, '#f1ede3', GREY, 1)
+    s.text(320, 315, t['short'] + ': 264', at='start', size=15)
+    s.rect(530, 299, 21, 21, BLUE, opacity=.45)
+    s.add(kit.paw(540.5, 309.5, .95))
+    s.text(560, 315, t['seven'], at='start', size=15)
     return s
 
 
