@@ -102,7 +102,7 @@ Sơn đã khô mà Oliver vẫn còn ấm ức. Trước là khách khứa, mờ
 
 ## Bí mật toán học
 
-> **Định nghĩa.** Một tập các số nguyên dương gọi là **không chứa tổng** nếu nó không bao giờ chứa đồng thời $a$, $b$ và $a+b$. Ở đây $a=b$ là được phép.
+> **Định nghĩa.** Một tập các số nguyên dương gọi là **không chứa tổng** nếu không bao giờ chứa đồng thời $a$, $b$ và $a+b$. Ở đây $a=b$ là được phép.
 >
 > **Định lý (Schur).** Cho $r$ màu, và giả sử $N+1$ vị khách là đủ để buộc phải có một bộ ba cùng màu với $r$ màu. Nếu tô các số $1,\dots,N$ bằng $r$ màu thì trong đó có $a$, $b$ và $a+b$ cùng một màu.
 >

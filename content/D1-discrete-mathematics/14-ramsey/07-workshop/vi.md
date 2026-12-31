@@ -58,7 +58,7 @@ Mấy câu đầu thì dễ. Đến ba câu cuối, bạn nên ngồi xuống gh
 
 1. Cả ba nét phải đỏ. Nếu một nét trong đó màu xanh thì hai người ở hai đầu cùng với ông đô đốc làm thành một bộ ba màu xanh. Nhưng khi đó B, C và D lại là một bộ ba màu đỏ. Vậy không thể tránh được bộ ba cùng màu.
 2. Sơ đồ của sáu vị khách luôn có một bộ ba cùng màu. Có người đã vẽ nét cuối của bộ ba ấy bằng màu của mình, và người đó thua. Trên năm chấm thì có thể. Mỗi người vẽ năm nét, một người được cái vòng, người kia được ngôi sao.
-3. Một vị khách chia những người còn lại. Trong phòng của những người quen, 5 người là đủ, còn trong phòng của những người lạ thì 9 người là đủ. Vậy $5+9=14$ vị khách chắc chắn là đủ. Theo bản tổng quan năm 2026 thì 13 còn thiếu, điều này ta tạm tin.
+3. Một vị khách chia những người còn lại. Trong phòng của những người quen, 5 người là đủ, còn trong phòng của những người lạ thì 9 người là đủ. Vậy $5+9=14$ vị khách chắc chắn là đủ. Theo bản tổng kết năm 2026 thì 13 còn thiếu, điều này ta tạm tin.
 4. Có $16-5-5=6$ người lạ với ông. Nếu trong sáu người này có hai người lạ nhau thì họ cùng với ông làm thành một bộ ba. Nếu không, các nét giữa họ chỉ có hai màu, bạn và họ hàng, mà sáu vị khách với hai màu thì luôn có một bộ ba cùng màu.
 5. Có 10 nét, nên có $2^{10}=1024$ sơ đồ. Có 10 nhóm ba người. Mỗi nhóm cùng một màu trên $2\cdot2^7=256$ sơ đồ, vậy có tất cả 2560 con dấu. Số ấy lớn hơn số sơ đồ, nên phép đếm không cho biết gì. Dù vậy vẫn có một sơ đồ tốt: cái vòng ở truyện đầu. Một chương trình xét hết 1024 sơ đồ thì thấy 12 sơ đồ không có con dấu nào.
 6. Vị khách có $r$ nét đỏ thì có $r(6-r)$ góc lẫn màu, nhiều nhất là $3\cdot3=9$. Cả bảy người không thể cùng có 9, vì khi ấy các nét đỏ có $7\cdot3=21$ đầu, mà số đầu nét phải là số chẵn. Vậy có một người có nhiều nhất $2\cdot4=8$ góc, và tất cả có nhiều nhất $6\cdot9+8=62$ góc. Mỗi nhóm vô hại dùng hết hai góc, nên có nhiều nhất 31 nhóm vô hại. Bảy vị khách làm thành 35 nhóm ba người, và $35-31=4$.
@@ -76,7 +76,7 @@ Mấy câu đầu thì dễ. Đến ba câu cuối, bạn nên ngồi xuống gh
 | Câu hỏi | Câu trả lời của chương | Khi nào phải cẩn thận |
 |---|---|---|
 | Khi nào chắc chắn có ba người cùng một kiểu? | Từ 6 vị khách trở lên, vì trong năm nét ở một vị khách có ba nét cùng màu | Cái vòng tốt cho 5 người không dùng được cho 6 người |
-| Còn nhóm đông hơn? | $R(s,t)\le R(s-1,t)+R(s,t-1)$, nên luôn có một con số đủ lớn | Đây là chặn trên. $R(4,4)$ bằng 18, còn $R(5,5)$ thì chưa ai biết |
+| Còn nhóm đông hơn? | $R(s,t)\le R(s-1,t)+R(s,t-1)$, nên luôn có một con số đủ lớn | Đây là giới hạn trên. $R(4,4)$ bằng 18, còn $R(5,5)$ thì chưa ai biết |
 | Còn nhiều màu hơn? | Nhìn qua cặp kính làm hai màu trông như một, hoặc chia theo một vị khách: ba màu thì 17 người | Các con số lớn lên rất nhanh |
 | Làm sao biết có một sơ đồ tốt? | Đếm các con dấu. Nếu con dấu ít hơn sơ đồ thì có một sơ đồ sạch | Nếu con dấu nhiều hơn sơ đồ thì phép đếm không cho biết gì |
 | Các con số thì liên quan gì đến khách? | Khoảng cách giữa hai vị khách là một chiếc đĩa, và bộ ba cùng màu là một cái bẫy cộng | Các vị khách đòi 16 đĩa, còn con số thật là 14 |

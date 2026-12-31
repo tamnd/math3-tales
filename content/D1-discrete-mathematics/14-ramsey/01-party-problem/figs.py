@@ -86,8 +86,8 @@ def six(t):
                 for p, q in combinations(g, 2):
                     link(s, at[p], at[q], 0)
         else:
-            for e in RING6:
-                p, q = sorted(e)
+            for e in sorted(map(sorted, RING6)):
+                p, q = e
                 link(s, at[p], at[q], 1)
         guests(s, at)
         s.text(cx, 272, word, bold=True)

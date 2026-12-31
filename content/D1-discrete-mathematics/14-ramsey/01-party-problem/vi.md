@@ -11,7 +11,7 @@ Nỗi sợ thứ nhất là ba vị khách quen nhau cả ba. "Còn nhớ con d�
 
 Vì vậy thứ Năm nào bà cũng chỉ mời năm người, chọn lựa rất kỹ, còn chiếc ghế thứ sáu thì đứng sát tường để vắt áo. Rồi hôm thứ Hai có thư của giáo sư Abel. Thứ Năm này ông ghé qua thành phố, ông sẽ đến ăn tối, và xin đừng ai bày vẽ gì, vì món nào ông cũng ăn.
 
-Thế là sáu người. Bà chủ nhà mở sổ địa chỉ, cuốn sổ dày như ổ bánh mì, và bắt đầu thử hết nhóm khách này đến nhóm khách khác. Khi Alice và Oliver tới giúp bà lau dao nĩa, sàn nhà đã trắng những danh sách bị gạch chéo. Danh sách nào cũng có ba người cùng một kiểu. Bà đã lập bốn mươi danh sách. Bà vụng tính cả bốn mươi lần, hay vốn dĩ không có danh sách nào ổn?
+Thế là sáu người. Bà chủ nhà mở sổ địa chỉ, cuốn sổ dày như ổ bánh mì, và bắt đầu thử hết nhóm khách này đến nhóm khách khác. Khi Alice và Oliver tới giúp bà lau dao dĩa, sàn nhà đã trắng những danh sách bị gạch chéo. Danh sách nào cũng có ba người cùng một kiểu. Bà đã lập bốn mươi danh sách. Bà vụng tính cả bốn mươi lần, hay vốn dĩ không có danh sách nào ổn?
 
 ## Mỗi vị khách một dấu chấm
 
@@ -59,7 +59,7 @@ sơ đồ. Cứ mười giây xem một sơ đồ thì cũng mất hơn chín m�
 
 Bà chủ nhà đành thôi, mời lại đúng năm người tuần trước, thêm giáo sư. Ông đến sớm, treo mũ lên chiếc ghế thứ sáu rồi đi một vòng chào mọi người. Ông chỉ có hai câu chào. Gặp người quen, ông nói: "Lại là anh à!" Gặp người lạ, ông nói: "Hân hạnh."
 
-Alice đứng sững, tay còn cầm chiếc nĩa. Có năm người để chào mà chỉ có hai câu. Nếu mỗi câu dùng nhiều nhất hai lần thì chào được nhiều nhất bốn người. Vậy có một câu được dùng ít nhất ba lần. Đó chính là nguyên lý Dirichlet, hay nguyên lý chuồng bồ câu, ở Chương 4, chỉ khác là hai câu chào thay cho hai cái chuồng.
+Alice đứng sững, tay còn cầm chiếc dĩa. Có năm người để chào mà chỉ có hai câu. Nếu mỗi câu dùng nhiều nhất hai lần thì chào được nhiều nhất bốn người. Vậy có một câu được dùng ít nhất ba lần. Đó chính là nguyên lý Dirichlet, hay nguyên lý chuồng bồ câu, ở Chương 4, chỉ khác là hai câu chào thay cho hai cái chuồng.
 
 | Số người giáo sư quen | 0 | 1 | 2 | 3 | 4 | 5 |
 |---|---|---|---|---|---|---|
@@ -78,7 +78,7 @@ Nếu không có nét đỏ nào thì cả ba nét đều xanh. Đó là một b
 
 Không có trường hợp thứ ba. Còn nếu ba nét cùng màu ở chỗ giáo sư là nét xanh, ta đọc lại đúng hai câu trên và đổi "đỏ" với "xanh" cho nhau.
 
-Hãy để ý lý lẽ này đã không cần tới những gì. Nó không cần tên khách, không cần cái vòng, cũng không cần biết gì về giáo sư, ngoài việc quanh bàn còn năm người khác. Vì thế nó đúng cho cả 32 768 sơ đồ. Bà chủ nhà không hề vụng tính. Vốn dĩ không có danh sách nào ổn. Mời đông hơn cũng vậy thôi, vì cứ lấy sáu người bất kỳ trong số khách là đã có một bộ ba cùng màu rồi.
+Hãy để ý lý lẽ này đã không cần tới những gì. Không cần tên khách, không cần cái vòng, cũng không cần biết gì về giáo sư, ngoài việc quanh bàn còn năm người khác. Vì thế lý lẽ này đúng cho cả 32 768 sơ đồ. Bà chủ nhà không hề vụng tính. Vốn dĩ không có danh sách nào ổn. Mời đông hơn cũng vậy thôi, vì cứ lấy sáu người bất kỳ trong số khách là đã có một bộ ba cùng màu rồi.
 
 Alice chép lại chuyện ấy ra sau một tấm thiếp ghi tên khách:
 
@@ -94,7 +94,7 @@ Alice chép lại chuyện ấy ra sau một tấm thiếp ghi tên khách:
 | Hai bên, chỗ thấp chỗ cao,
 | Bên nhiều ít nhất thế nào cũng ba.
 | Cặp nào giống khách kia, ta
-| Ghép thêm chính khách, thành ba một màu.
+| Ghép thêm khách ấy, thành ba một màu.
 | Ba đôi chẳng giống khách đâu,
 | Thì ba người ấy với nhau một lòng.
 :::

@@ -45,7 +45,7 @@ Tales.start('table-plan', (box, lang) => {
     svg.replaceChildren(...kids);
     sizes.forEach((b, i) => b.setAttribute('aria-pressed', String(i + 5 === n)));
     const l = name(lines[now]); chosen.textContent = `${l}: ${word[colour[l] || '']}`;
-    const list = some.map(([t, k]) => `${t.map(i => NAMES[i]).join('')} (${word[k]})`).join(', ');
+    const list = some.slice(0, 6).map(([t, k]) => `${t.map(i => NAMES[i]).join('')} (${word[k]})`).join(', ') + (some.length > 6 ? (vi ? ' và nhiều bộ ba khác' : ' and more') : '');
     const count = vi ? `Bộ ba cùng màu: ${some.length}${some.length ? ', là ' + list : ''}.` : `Trios: ${some.length}${some.length ? ', namely ' + list : ''}.`;
     if (done < lines.length) { say.textContent = (vi ? `Đã tô ${done} trong ${lines.length} nét. ` : `${done} of ${lines.length} lines have a colour. `) + count; return; }
     best[n] = Math.min(best[n] ?? 99, some.length);

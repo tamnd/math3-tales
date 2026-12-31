@@ -13,7 +13,7 @@ Trong số ấy có tấm thẻ nào tốt không, tức là một tấm không 
 
 ## Con dấu
 
-Bà chủ nhà có một con dấu cao su khắc hình chiếc dĩa gãy. Oliver đề nghị lấy nó đóng lên những tấm thẻ hỏng, hết nhóm khách này đến nhóm khách khác.
+Bà chủ nhà có một con dấu cao su khắc hình chiếc dĩa gãy. Oliver đề nghị lấy con dấu ấy đóng lên những tấm thẻ hỏng, hết nhóm khách này đến nhóm khách khác.
 
 Lấy nhóm A, B, C, D. Nhóm này có sáu nét. Trên bao nhiêu tấm thẻ thì cả sáu nét ấy đều đỏ? Sáu nét đã định, còn chín nét kia đỏ hay xanh tùy ý. Vậy có $2^9=512$ tấm. Trên 512 tấm khác, cả sáu nét đều xanh. Vậy nhóm này cùng một màu trên $512+512=1024$ tấm thẻ, và mỗi tấm trong đó được đóng một dấu.
 
@@ -33,7 +33,7 @@ tấm thẻ không có dấu nào. Trên một tấm như thế, không nhóm b�
 
 Đây vẫn là nguyên lý Dirichlet, chỉ có điều đọc ngược lại. Nếu số chuồng nhiều hơn số bồ câu thì phải có chuồng bỏ trống.
 
-Một tấm thẻ có thể mang nhiều dấu. Tấm thẻ toàn nét đỏ mang đủ mười lăm dấu. Vì vậy số thẻ hỏng ít hơn số dấu. Với ví dụ này, một chương trình nhỏ đã phá quy định của bà chủ nhà mà xem hết mọi tấm thẻ, và nó đếm được 10 284 tấm hỏng. Lý lẽ của ta không cần đến con số ấy. Khi đếm dấu, có tấm thẻ bị đếm hai lần hoặc nhiều hơn, thế mà dấu vẫn quá ít.
+Một tấm thẻ có thể mang nhiều dấu. Tấm thẻ toàn nét đỏ mang đủ mười lăm dấu. Vì vậy số thẻ hỏng ít hơn số dấu. Với ví dụ này, một chương trình nhỏ đã phá quy định của bà chủ nhà mà xem hết mọi tấm thẻ, và đếm được 10 284 tấm hỏng. Lý lẽ của ta không cần đến con số ấy. Khi đếm dấu, có tấm thẻ bị đếm hai lần hoặc nhiều hơn, thế mà dấu vẫn quá ít.
 
 ![Hình 3. Ba tấm trong số các thẻ: một tấm không có dấu, một tấm có đúng một dấu của nhóm A, B, C, D, và tấm có mười lăm dấu.](figs/03-vi.svg)
 
@@ -77,7 +77,7 @@ Bây giờ ta cộng các phần lại, tức là nhân hai số với nhau:
 
 $$\frac{2^{800}}{40!}\cdot\frac1{2^{779}}=\frac{2^{21}}{40!}$$
 
-Trên tử là $2^{21}=2\,097\,152$. Dưới mẫu là một tích, mà riêng mười thừa số đầu đã cho 3 628 800. Vậy tổng nhỏ hơn 1. Thật ra nó nhỏ hơn rất xa, vì $40!$ có tới 48 chữ số. So với số thẻ, số dấu ít đến mức gần như mọi sơ đồ đều tốt.
+Trên tử là $2^{21}=2\,097\,152$. Dưới mẫu là một tích, mà riêng mười thừa số đầu đã cho 3 628 800. Vậy tổng nhỏ hơn 1. Thật ra còn nhỏ hơn rất xa, vì $40!$ có tới 48 chữ số. So với số thẻ, số dấu ít đến mức gần như mọi sơ đồ đều tốt.
 
 ![Hình 4. Phép đếm cho vũ hội. Hai lũy thừa khổng lồ của 2 triệt tiêu nhau gần hết, và số 40! ở mẫu quyết định kết quả.](figs/04-vi.svg)
 
@@ -95,7 +95,7 @@ Alice thử vẽ một sơ đồ. Sơ đồ tốt nhất mà cô nói gọn đư
 
 ![Hình 5. Ba câu lạc bộ, mỗi câu lạc bộ ba người. Trong chín vị khách không có bốn người quen nhau, cũng không có bốn người lạ nhau.](figs/05-vi.svg)
 
-Nói chung, $k-1$ câu lạc bộ, mỗi câu lạc bộ $k-1$ hội viên, cho ta một sơ đồ tốt với $(k-1)^2$ khách, và ai nhìn cũng thấy là nó tốt. Với những số nhỏ, cách này còn hơn phép đếm. (Với nhóm bốn, cách cộng các phần cho 6 khách, còn công thức ngắn $2^{k/2}$ chỉ cho 4.) Nhưng ta hãy xem về sau thì thế nào.
+Nói chung, $k-1$ câu lạc bộ, mỗi câu lạc bộ $k-1$ hội viên, cho ta một sơ đồ tốt với $(k-1)^2$ khách, và ai nhìn cũng thấy là tốt. Với những số nhỏ, cách này còn hơn phép đếm. (Với nhóm bốn, cách cộng các phần cho 6 khách, còn công thức ngắn $2^{k/2}$ chỉ cho 4.) Nhưng ta hãy xem về sau thì thế nào.
 
 | Điều ta sợ | Câu lạc bộ: sơ đồ đưa ra được | Phép đếm: có sơ đồ tốt cho |
 |---|---:|---:|
@@ -122,7 +122,7 @@ Có những quy tắc tốt hơn các câu lạc bộ. Nhưng đến nay chưa a
 > $$\binom nk\cdot\frac2{2^m}<1\quad\text{với}\quad m=\binom k2.$$
 > Khi ấy có thể tô các cạnh của $K_n$ bằng hai màu đỏ và xanh sao cho không có $k$ điểm nào mà mọi cạnh nối chúng cùng một màu. Vậy $R(k,k)>n$.
 >
-> **Chứng minh.** Gọi $N$ là số tất cả các cách tô màu. Một nhóm $k$ điểm có $m$ cạnh, nên nó cùng một màu trong $N\cdot2/2^m$ cách tô. Mỗi cách tô hỏng được đếm ở ít nhất một nhóm. Vậy có nhiều nhất $\binom nk\cdot N\cdot2/2^m$ cách tô hỏng, và số này nhỏ hơn $N$. Vậy có ít nhất một cách tô không hỏng.
+> **Chứng minh.** Gọi $N$ là số tất cả các cách tô màu. Một nhóm $k$ điểm có $m$ cạnh, nên nhóm ấy cùng một màu trong $N\cdot2/2^m$ cách tô. Mỗi cách tô hỏng được đếm ở ít nhất một nhóm. Vậy có nhiều nhất $\binom nk\cdot N\cdot2/2^m$ cách tô hỏng, và số này nhỏ hơn $N$. Vậy có ít nhất một cách tô không hỏng.
 >
 > **Hệ quả.** Với $k\ge3$ ta có $R(k,k)>2^{k/2}$, vì khi $n\le2^{k/2}$ thì
 > $$\binom nk\cdot\frac2{2^m}\le\frac{n^k}{k!}\cdot\frac2{2^m}\le\frac{2^{1+k/2}}{k!}<1.$$
@@ -139,7 +139,7 @@ Cách đọc các ký hiệu: $\binom nk$ là số tổ hợp chập $k$ của $
 | Đếm thừa cũng được | Tấm thẻ mang mười lăm dấu | Chỉ cần một phép đếm đơn giản |
 | Phần của một nhóm | 2 trong 64 cách tô sáu nét | Tính mà không cần in thẻ |
 | Phép đếm cho mọi $k$ | Một triệu khách và nhóm bốn mươi người | Thấy số Ramsey lớn nhanh đến đâu |
-| Có mà không cần ví dụ | Lá thư gửi tòa thị chính | Biết một vật tồn tại trước khi có nó trong tay |
+| Có mà không cần ví dụ | Lá thư gửi tòa thị chính | Biết một vật tồn tại trước khi có trong tay |
 | Câu lạc bộ | Ba câu lạc bộ, mỗi câu lạc bộ ba người | Có một sơ đồ đưa ra được |
 
 ## Thử nghĩ xem

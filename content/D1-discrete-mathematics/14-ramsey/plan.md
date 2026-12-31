@@ -36,11 +36,11 @@ D1, Chapter 14, sections 14.1 to 14.6 and the workshop. This page is for writers
 | 14.4 | Nobody knows a rule that writes such plans down for all $k$ with a proof | Unknown means impossible | A coin for each line, and a plan that nobody can test |
 | 14.5 | Colour the numbers. A sum trap is $a$, $b$ and $a+b$ in one colour, and $a=b$ is allowed | Only different numbers count | Plates with red and blue rims, and a second helping |
 | 14.5 | Two colours last up to 4 and fail at 5 | With luck 5 can be done | The plates force each other |
-| 14.5 | Differences turn plates into guests: a trio of the guests is a sum trap of the plates (theorem of Schur) | Numbers and guests have nothing in common | The guests stand at the marks of a long ruler |
+| 14.5 | Differences turn plates into guests: a trio of the guests is a sum trap of the plates (theorem of Schur) | Numbers and guests have nothing in common | The guests stand under the coat hooks in the hall |
 | 14.5 | The guests give 5 and 16. The true number for three colours is 14 | The proof gives the best number | Three rims |
 | 14.6 | Three candles at equal distances: 8 can avoid it, 9 cannot | A careful order of colours avoids it for any length | Oliver tries to make perfect disorder |
 | 14.6 | With an endless row of guests there is an endless group of a kind | At infinity the order can get lost | The guest list 1, 2, 3 and so on |
-| 14.6 | The order of heights is a special case: an endless rising or falling line | This is a different theorem | Guests in a queue |
+| 14.6 | Groups of any size are not yet an endless group. The theorem of van der Waerden is on trust | Any size means endless | Clubs that grow by one guest each time |
 | 14.6 | Three theorems have one form: what is coloured, what must appear, how large is large enough | Complete disorder is possible | The last page of the guest book |
 
-The workshop has a play (colour the lines of five or six guests), an experiment with forks and spoons, and an experiment with number cards.
+The workshop has a play (colour the lines of five, six or seven guests), an experiment with forks on a tea towel, an experiment with a coin that makes the plan, and nine puzzles.

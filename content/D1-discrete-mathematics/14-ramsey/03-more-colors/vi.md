@@ -11,7 +11,7 @@ by: "Bà chủ nhà, lúc đếm lại thìa"
 
 ![Hình 1. Ba loại nét. Vị khách ở giữa có một người họ bên nội và một người họ bên ngoại, mà hai người này chưa gặp nhau bao giờ.](figs/01-vi.svg)
 
-Nỗi sợ giờ thành ba: ba người bạn, ba người lạ, hoặc ba người họ hàng, vì ba người ấy sẽ bàn chuyện bộ đồ bạc của bà ngoại cho đến nửa đêm. Có con số nào mà đến ngần ấy khách thì chắc chắn có một bộ ba như vậy, dù sơ đồ ra sao không? Oliver nghĩ có ba màu thì biết đâu lúc nào cũng thoát. Cậu có lý do. Ở truyện đầu, mỗi người trong sáu vị khách có năm nét, mà chỉ có hai màu nên trong năm nét phải có ba nét cùng màu. Có ba màu thì năm nét có thể là hai đỏ, hai xanh và một tím. Vậy với sáu khách, lý lẽ cũ gãy mất, và chưa ai hứa rằng về sau nó lại dùng được.
+Nỗi sợ giờ thành ba: ba người bạn, ba người lạ, hoặc ba người họ hàng, vì ba người ấy sẽ bàn chuyện bộ đồ bạc của bà ngoại cho đến nửa đêm. Có con số nào mà đến ngần ấy khách thì chắc chắn có một bộ ba như vậy, dù sơ đồ ra sao không? Oliver nghĩ có ba màu thì biết đâu lúc nào cũng thoát. Cậu có lý do. Ở truyện đầu, mỗi người trong sáu vị khách có năm nét, mà chỉ có hai màu nên trong năm nét phải có ba nét cùng màu. Có ba màu thì năm nét có thể là hai đỏ, hai xanh và một tím. Vậy với sáu khách, lý lẽ cũ gãy mất, và chưa ai hứa rằng về sau lại dùng được.
 
 Nếu có con số như thế, ta gọi số nhỏ nhất là $R(3,3,3)$, mỗi màu một số 3.
 
@@ -19,7 +19,7 @@ Nếu có con số như thế, ta gọi số nhỏ nhất là $R(3,3,3)$, mỗi 
 
 Bà cô già đeo một cặp kính râm, và nhìn qua kính thì xanh với tím giống hệt nhau. Còn nét đứt với nét chấm thì bà cho là tại mực xấu. Khi bà chủ nhà đưa sơ đồ ra, bà cô thấy một hình vẽ có hai loại nét: nét đỏ và nét khác.
 
-Hình có hai loại nét thì ta đã hiểu rõ. Ở truyện trước ta đã biết số $R(s,t)$ nào cũng tồn tại. Lần này ta hỏi về ba người mà giữa họ chỉ có nét đỏ, hoặc sáu người mà giữa họ chỉ có nét khác. Đó là $R(3,6)$. Trong bảng của truyện trước, nó là ô đứng ngay sau số 15, nên nhiều nhất là $6+15=21$.
+Hình có hai loại nét thì ta đã hiểu rõ. Ở truyện trước ta đã biết số $R(s,t)$ nào cũng tồn tại. Lần này ta hỏi về ba người mà giữa họ chỉ có nét đỏ, hoặc sáu người mà giữa họ chỉ có nét khác. Đó là $R(3,6)$. Trong bảng của truyện trước, đó là ô đứng ngay sau số 15, nên nhiều nhất là $6+15=21$.
 
 Bây giờ mời 21 vị khách, sơ đồ ba màu thế nào cũng được, rồi đưa cho bà cô xem.
 
@@ -80,9 +80,9 @@ Vì sao không có bộ ba nào? Ta xem ba vị khách X, Y và Z. Giả sử X 
 
 ![Hình 4. Ba tấm thẻ tên. Vị trí nào đổi dấu hai lần thì trở về như lúc đầu.](figs/04-vi.svg)
 
-Vậy muốn có bộ ba thì phải có hai mẫu trong cùng một danh sách, ghép lại thành một mẫu thứ ba cũng nằm trong danh sách đó. Ở danh sách đỏ thì không thể. Hai vị trí lẻ ghép thành một mẫu có hai vị trí, còn 1234 ghép với một vị trí lẻ thì cho mẫu có ba vị trí. Danh sách đỏ không có hai loại mẫu này. Danh sách xanh có mười cặp, danh sách tím cũng vậy. Hình 5 cho thấy các cặp ấy ghép thành gì, và không kết quả nào nằm trong danh sách của chính nó.
+Vậy muốn có bộ ba thì phải có hai mẫu trong cùng một danh sách, ghép lại thành một mẫu thứ ba cũng nằm trong danh sách đó. Ở danh sách đỏ thì không thể. Hai vị trí lẻ ghép thành một mẫu có hai vị trí, còn 1234 ghép với một vị trí lẻ thì cho mẫu có ba vị trí. Danh sách đỏ không có hai loại mẫu này. Danh sách xanh có mười cặp, danh sách tím cũng vậy. Hình 5 cho thấy các cặp ấy ghép thành gì, và không kết quả nào nằm trong danh sách của cặp ấy.
 
-![Hình 5. Tất cả các cặp của danh sách xanh và của danh sách tím. Không cặp nào ghép thành một mẫu trong danh sách của chính nó.](figs/05-vi.svg)
+![Hình 5. Tất cả các cặp của danh sách xanh và của danh sách tím. Không cặp nào ghép thành một mẫu cùng danh sách với mình.](figs/05-vi.svg)
 
 Vậy có một sơ đồ cho 16 khách mà không có bộ ba nào, nên 16 khách thì chưa đủ. Còn 17 khách thì đủ, như ta đã thấy ở chân cầu thang. Thế là có cả hai nửa:
 
@@ -101,19 +101,19 @@ Bà cô già còn biết một loại cặp thứ tư: hai người đang nợ t
 | 3 | $16=3\cdot5+1$ | 17 | 17 |
 | 4 | $65=4\cdot16+1$ | 66 | từ 51 đến 62 (bản tổng kết năm 2026) |
 
-Ở mỗi dòng, số nét vừa đủ lớn để một màu phải kéo theo trọn một bữa tiệc của dòng trên. Ô cuối cùng ta lại tạm tin, và nó cho thấy cách chia này không phải lúc nào cũng ra đúng con số thật.
+Ở mỗi dòng, số nét vừa đủ lớn để một màu phải kéo theo trọn một bữa tiệc của dòng trên. Ô cuối cùng ta lại tạm tin, và ô ấy cho thấy cách chia này không phải lúc nào cũng ra đúng con số thật.
 
 ## Con đường đã đi
 
 ![Hình 7. Từ ba màu về hai màu, rồi trở lại.](figs/07-vi.svg)
 
-Mười một giờ đêm họ hàng mới về hết, và để lại thừa một chiếc ô. Trên bàn có một lá thư của tòa thị chính. Vũ hội thành phố năm tới cần một sơ đồ mới, chỉ có người quen và người lạ thôi, nhưng cho số khách đông đến mức không phòng ăn nào chứa nổi. Sơ đồ cỡ ấy thì chẳng ai có đủ giấy mà vẽ. Liệu có thể biết chắc rằng có một sơ đồ tốt, dù chưa ai nhìn thấy nó bao giờ? Đó là câu chuyện tiếp theo.
+Mười một giờ đêm họ hàng mới về hết, và để lại thừa một chiếc ô. Trên bàn có một lá thư của tòa thị chính. Vũ hội thành phố năm tới cần một sơ đồ mới, chỉ có người quen và người lạ thôi, nhưng cho số khách đông đến mức không phòng ăn nào chứa nổi. Sơ đồ cỡ ấy thì chẳng ai có đủ giấy mà vẽ. Liệu có thể biết chắc rằng có một sơ đồ tốt, dù chưa ai nhìn thấy bao giờ? Đó là câu chuyện tiếp theo.
 
 ## Bí mật toán học
 
 > **Định nghĩa.** Với $r$ màu, $R(k_1,\dots,k_r)$ là số $n$ nhỏ nhất sao cho với mọi cách tô màu các cạnh của $K_n$ bằng $r$ màu ấy, luôn có một màu $i$ và $k_i$ điểm mà mọi cạnh nối chúng đều có màu $i$.
 >
-> **Định lý.** Số này tồn tại với mọi $r$ và mọi $k_1,\dots,k_r$. Với $r\ge3$, nó không vượt quá
+> **Định lý.** Số này tồn tại với mọi $r$ và mọi $k_1,\dots,k_r$. Với $r\ge3$, số này không vượt quá
 > $$R(k_1,\dots,k_{r-2},m)\quad\text{với}\quad m=R(k_{r-1},k_r).$$
 >
 > **Chứng minh.** Coi hai màu cuối như một màu, ta còn $r-1$ màu. Khi ấy hoặc có đủ nhóm ở một trong các màu đầu, hoặc có $m$ điểm mà giữa chúng chỉ có hai màu cuối. Theo ý nghĩa của $m$, trong $m$ điểm này có đủ nhóm ở một trong hai màu ấy.

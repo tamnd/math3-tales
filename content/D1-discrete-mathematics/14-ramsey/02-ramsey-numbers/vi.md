@@ -13,9 +13,9 @@ Hôm ấy là thứ Năm tuần thứ hai, và bà chủ nhà đã ngồi nhìn 
 
 ## Đặt tên cho con số
 
-Trước khi đi tìm một con số, ta đặt tên cho nó đã. Giả sử ta sợ $s$ người quen nhau cả, hoặc $t$ người lạ nhau cả. **Số Ramsey** $R(s,t)$ là số khách nhỏ nhất mà với bất kỳ sơ đồ nào, một trong hai điều ấy cũng chắc chắn xảy ra. Chữ $s$ dành cho nhóm đỏ, chữ $t$ dành cho nhóm xanh. Ở truyện trước ta đã tìm được $R(3,3)=6$, còn hôm nay ta cần $R(4,4)$.
+Trước khi đi tìm một con số, ta hãy đặt tên đã. Giả sử ta sợ $s$ người quen nhau cả, hoặc $t$ người lạ nhau cả. **Số Ramsey** $R(s,t)$ là số khách nhỏ nhất mà với bất kỳ sơ đồ nào, một trong hai điều ấy cũng chắc chắn xảy ra. Chữ $s$ dành cho nhóm đỏ, chữ $t$ dành cho nhóm xanh. Ở truyện trước ta đã tìm được $R(3,3)=6$, còn hôm nay ta cần $R(4,4)$.
 
-Con số nào loại này cũng có hai nửa, và mỗi nửa chứng minh một cách. "Sáu người là đủ" nói về mọi sơ đồ, nên phải có một lý lẽ. "Năm người chưa đủ" thì chỉ cần một sơ đồ tốt, như cái vòng và ngôi sao. Và khi một bữa tiệc đã đủ lớn, mọi bữa tiệc lớn hơn cũng đủ lớn, vì nó chứa bữa tiệc nhỏ kia bên trong.
+Con số nào loại này cũng có hai nửa, và mỗi nửa chứng minh một cách. "Sáu người là đủ" nói về mọi sơ đồ, nên phải có một lý lẽ. "Năm người chưa đủ" thì chỉ cần một sơ đồ tốt, như cái vòng và ngôi sao. Và khi một bữa tiệc đã đủ lớn, mọi bữa tiệc lớn hơn cũng đủ lớn, vì bên trong đã có bữa tiệc nhỏ kia.
 
 Có những số rất dễ. Với $R(2,4)$, ta sợ hai người quen nhau, hoặc bốn người lạ. Mời bốn vị khách. Hoặc trong đó có hai người quen nhau, hoặc chẳng ai quen ai, và khi ấy cả bốn đều là người lạ. Vậy bốn người là đủ. Ba người lạ nhau cho thấy ba người thì chưa. Cũng như thế, $R(2,t)=t$. Còn nếu đổi hai màu cho nhau thì chỉ có tên gọi thay đổi, nên $R(3,4)=R(4,3)$.
 
