@@ -145,11 +145,11 @@ Từ chỗ chậu rửa nhìn ra, thấy ngọn đèn treo trên cửa quán. Đ
 
 ## Bí mật toán học
 
-> **Phân phối đều:** $X\sim\mathrm{Unif}(a;\ b)$ với $a<b$ có mật độ bằng $\frac1{b-a}$ từ $a$ đến $b$ và bằng $0$ ở bên ngoài. Với $a\le c\le d\le b$ thì $\mathbb P(c\le X\le d)=\frac{d-c}{b-a}$.
+> **Phân phối đều:** $X\sim\mathrm{Unif}(a;\ b)$ với $a < b$ có mật độ bằng $\frac1{b-a}$ từ $a$ đến $b$ và bằng $0$ ở bên ngoài. Với $a\le c\le d\le b$ thì $\mathbb P(c\le X\le d)=\frac{d-c}{b-a}$.
 >
 > **Kỳ vọng và phương sai:** $\mathbb E[X]=\frac{a+b}2$ và $\operatorname{Var}(X)=\frac{(b-a)^2}{12}$. Độ lệch chuẩn là $\frac{b-a}{\sqrt{12}}\approx0{,}29\,(b-a)$.
 >
-> **Nếu trước $c$ chưa có gì xảy ra:** biết rằng $X>c$, với $a\le c<b$, thì $X$ có phân phối đều từ $c$ đến $b$.
+> **Nếu trước $c$ chưa có gì xảy ra:** biết rằng $X>c$, với $a\le c < b$, thì $X$ có phân phối đều từ $c$ đến $b$.
 >
 > **Một số dùng cho tất cả:** nếu $U\sim\mathrm{Unif}(0;\ 1)$ thì $a+(b-a)U\sim\mathrm{Unif}(a;\ b)$. Nhưng $\mathbb P(U^2\le y)=\sqrt y$ với $0\le y\le1$, nên $U^2$ không có phân phối đều.
 

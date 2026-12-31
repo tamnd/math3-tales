@@ -138,7 +138,7 @@ There would be a fine. It would not grow with the error, but with the square of 
 
 > **Gamma distribution:** for $r>0$ and the rate $\lambda>0$ the law $\mathrm{Gamma}(r,\lambda)$ has the density $\frac{\lambda^r}{\Gamma(r)}\,t^{r-1}e^{-\lambda t}$ for $t>0$. Its mean is $\frac r\lambda$ and its variance $\frac r{\lambda^2}$. For a whole number $r$ it is the law of the sum of $r$ independent waits $\mathrm{Exp}(\lambda)$.
 >
-> **Beta distribution:** for $a,b>0$ the law $\mathrm{Beta}(a,b)$ has the density $\frac{\Gamma(a+b)}{\Gamma(a)\Gamma(b)}\,x^{a-1}(1-x)^{b-1}$ for $0<x<1$. Its mean is $\frac a{a+b}$.
+> **Beta distribution:** for $a,b>0$ the law $\mathrm{Beta}(a,b)$ has the density $\frac{\Gamma(a+b)}{\Gamma(a)\Gamma(b)}\,x^{a-1}(1-x)^{b-1}$ for $0 < x < 1$. Its mean is $\frac a{a+b}$.
 >
 > **Order of the guests:** of $n$ independent uniform numbers between 0 and 1, the $k$-th smallest has the law $\mathrm{Beta}(k,\ n+1-k)$.
 >

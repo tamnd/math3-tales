@@ -135,7 +135,7 @@ Sẽ có tiền phạt. Tiền phạt không tăng theo sai số mà tăng theo 
 
 > **Phân phối gamma:** với $r>0$ và tốc độ $\lambda>0$, phân phối $\mathrm{Gamma}(r;\ \lambda)$ có mật độ $\frac{\lambda^r}{\Gamma(r)}\,t^{r-1}e^{-\lambda t}$ khi $t>0$. Kỳ vọng là $\frac r\lambda$ và phương sai là $\frac r{\lambda^2}$. Khi $r$ là số nguyên, đó là phân phối của tổng $r$ thời gian đợi độc lập, cùng phân phối $\mathrm{Exp}(\lambda)$.
 >
-> **Phân phối beta:** với $a,b>0$, phân phối $\mathrm{Beta}(a;\ b)$ có mật độ $\frac{\Gamma(a+b)}{\Gamma(a)\Gamma(b)}\,x^{a-1}(1-x)^{b-1}$ khi $0<x<1$. Kỳ vọng là $\frac a{a+b}$.
+> **Phân phối beta:** với $a,b>0$, phân phối $\mathrm{Beta}(a;\ b)$ có mật độ $\frac{\Gamma(a+b)}{\Gamma(a)\Gamma(b)}\,x^{a-1}(1-x)^{b-1}$ khi $0 < x < 1$. Kỳ vọng là $\frac a{a+b}$.
 >
 > **Thứ tự của khách:** trong $n$ số độc lập, phân phối đều từ 0 đến 1, số nhỏ thứ $k$ có phân phối $\mathrm{Beta}(k;\ n+1-k)$.
 >

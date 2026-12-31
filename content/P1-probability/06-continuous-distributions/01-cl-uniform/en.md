@@ -151,11 +151,11 @@ From the sink one could see the lamp over the front door. It had burned for a ye
 
 ## The mathematical secret
 
-> **Uniform distribution:** $X\sim\mathrm{Unif}(a,b)$ with $a<b$ has the density $\frac1{b-a}$ on the interval from $a$ to $b$ and $0$ outside. For $a\le c\le d\le b$ the chance is $\mathbb P(c\le X\le d)=\frac{d-c}{b-a}$.
+> **Uniform distribution:** $X\sim\mathrm{Unif}(a,b)$ with $a < b$ has the density $\frac1{b-a}$ on the interval from $a$ to $b$ and $0$ outside. For $a\le c\le d\le b$ the chance is $\mathbb P(c\le X\le d)=\frac{d-c}{b-a}$.
 >
 > **Mean and variance:** $\mathbb E[X]=\frac{a+b}2$, and $\operatorname{Var}(X)=\frac{(b-a)^2}{12}$. The standard deviation is $\frac{b-a}{\sqrt{12}}\approx0.29\,(b-a)$.
 >
-> **If nothing has happened before $c$:** given $X>c$, with $a\le c<b$, the number $X$ is uniform from $c$ to $b$.
+> **If nothing has happened before $c$:** given $X>c$, with $a\le c < b$, the number $X$ is uniform from $c$ to $b$.
 >
 > **One for all:** if $U\sim\mathrm{Unif}(0,1)$, then $a+(b-a)U\sim\mathrm{Unif}(a,b)$. But $\mathbb P(U^2\le y)=\sqrt y$ for $0\le y\le1$, so $U^2$ is not uniform.
 
