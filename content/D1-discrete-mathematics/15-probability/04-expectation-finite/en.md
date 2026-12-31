@@ -181,6 +181,6 @@ How to read the signs: $\Omega$ is the set of all outcomes, $p(\omega)$ is the w
 
 ## History notes
 
-**Three shillings and seven.** In 1657 the Dutch scientist Christiaan Huygens published a small book on games of chance, the first printed work on the subject. He begins with two hands. In one there are $3$ shillings and in the other $7$, you do not know which, and you may choose. That, he says, is worth as much to you as $5$ shillings. In an English translation of 1714 the rule reads: "If I expect a or b, and have an equal chance of gaining either of them, my Expectation is worth" the half of $a+b$. In neither hand are there five shillings.
+**Three shillings and seven.** In 1657 the Dutch scientist Christiaan Huygens published a small book on games of chance. He begins with two hands. In one there are $3$ shillings and in the other $7$, you do not know which, and you may choose. That, he says, is worth as much to you as $5$ shillings. In an English translation of 1714 the rule reads: "If I expect a or b, and have an equal chance of gaining either of them, my Expectation is worth" the half of $a+b$. In neither hand are there five shillings.
 
 *Source: Christiaan Huygens, "The Value of all Chances in Games of Fortune", London 1714, reprint on the pages of Dartmouth College.*

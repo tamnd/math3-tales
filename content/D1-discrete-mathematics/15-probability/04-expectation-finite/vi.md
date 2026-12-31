@@ -175,6 +175,6 @@ Cách đọc các ký hiệu: $\Omega$ là tập mọi kết quả, $p(\omega)$ 
 
 ## Ghi chú lịch sử
 
-**Ba shilling và bảy shilling.** Năm 1657, nhà khoa học Hà Lan Christiaan Huygens cho in một cuốn sách nhỏ về các trò may rủi, tác phẩm in đầu tiên về đề tài này. Ông mở đầu bằng hai bàn tay. Một tay có $3$ shilling, tay kia có $7$, bạn không biết tay nào, và bạn được chọn. Ông bảo với bạn điều đó đáng giá đúng $5$ shilling. Bản tiếng Anh năm 1714 phát biểu quy tắc rằng nếu tôi trông đợi $a$ hoặc $b$, và khả năng được mỗi thứ ngang nhau, thì kỳ vọng của tôi đáng giá một nửa của $a+b$. Chẳng có bàn tay nào cầm năm shilling cả.
+**Ba shilling và bảy shilling.** Năm 1657, nhà khoa học Hà Lan Christiaan Huygens cho in một cuốn sách nhỏ về các trò may rủi. Ông mở đầu bằng hai bàn tay. Một tay có $3$ shilling, tay kia có $7$, bạn không biết tay nào, và bạn được chọn. Ông bảo với bạn điều đó đáng giá đúng $5$ shilling. Bản tiếng Anh năm 1714 phát biểu quy tắc rằng nếu tôi trông đợi $a$ hoặc $b$, và khả năng được mỗi thứ ngang nhau, thì kỳ vọng của tôi đáng giá một nửa của $a+b$. Chẳng có bàn tay nào cầm năm shilling cả.
 
 *Nguồn: Christiaan Huygens, "The Value of all Chances in Games of Fortune", London 1714, bản in lại trên trang của Đại học Dartmouth.*
