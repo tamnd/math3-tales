@@ -6,18 +6,26 @@ from sums import TRAY, WISHES, N, margins
 
 TEXT = {
     'en': dict(
-        row='row', column='column', move=['spoon in', 'cork in', 'spoon out'],
-        titles=['Nine cups in a ring, upside down, with the numbers 1 to 9. A dashed ring stands round the cups 1 and 4',
+        row='row', column='column', down='upside down', up='standing up', move=['spoon in', 'cork in', 'spoon out'],
+        titles=['Nine cups in a ring, upside down, with the numbers 1 to 9. Dashed circles stand round the cups 1 and 4. On the right a cup upside down and a cup standing up',
                 'A tray with four rows and five columns of beans. The row sums are 9, 11, 10, 11 and the column sums 8, 8, 9, 7, 9',
                 'Four trays: empty, with a spoon, with a spoon and a cork, with a cork. Arrows lead from one to the next',
                 'Sixteen boxes with all handfuls of spoon, cork, walnut and button, sorted by their number of things']),
     'vi': dict(
-        row='hàng', column='cột', move=['thìa vào', 'nút bần vào', 'thìa ra'],
-        titles=['Chín cái cốc úp thành vòng tròn, mang số từ 1 đến 9. Quanh cốc 1 và cốc 4 có khuyên nét đứt',
+        row='hàng', column='cột', down='úp', up='ngửa', move=['thìa vào', 'nút bần vào', 'thìa ra'],
+        titles=['Chín cái cốc úp thành vòng tròn, mang số từ 1 đến 9. Quanh cốc 1 và cốc 4 có vòng nét đứt. Bên phải là một cái cốc úp và một cái cốc ngửa',
                 'Khay đậu có bốn hàng và năm cột. Tổng các hàng là 9, 11, 10, 11, tổng các cột là 8, 8, 9, 7, 9',
                 'Bốn cái khay: trống, có thìa, có thìa và nút bần, có nút bần. Mũi tên đi từ khay này sang khay kế tiếp',
                 'Mười sáu ô với mọi nắm của thìa, nút bần, quả óc chó và cúc áo, xếp theo số thứ có trong nắm']),
 }
+
+
+def cup(s, x, y, up=False):
+    """A cup upside down, or standing up with its opening above."""
+    top, low = (17, 12) if up else (12, 17)
+    s.add(f'<path d="M{x - low:.1f} {y + 17:.1f} L{x - top:.1f} {y - 17:.1f} H{x + top:.1f} L{x + low:.1f} {y + 17:.1f} Z" fill="#fff" stroke="{INK}" stroke-width="2" stroke-linejoin="round"/>')
+    if up:
+        s.add(f'<ellipse cx="{x:.1f}" cy="{y - 17:.1f}" rx="17" ry="5" fill="#8a4b20" stroke="{INK}" stroke-width="2"/>')
 
 
 def ring(t):
@@ -28,8 +36,12 @@ def ring(t):
         x, y = 350 + 195 * sin(a), 178 - 106 * cos(a)
         if k in WISHES[0]:
             s.ring(x, y, 34, 32, ORANGE, 3.5)
-        s.add(f'<path d="M{x - 17:.1f} {y + 17:.1f} L{x - 12:.1f} {y - 17:.1f} H{x + 12:.1f} L{x + 17:.1f} {y + 17:.1f} Z" fill="#fff" stroke="{INK}" stroke-width="2" stroke-linejoin="round"/>')
+        cup(s, x, y)
         s.text(x, y + 9, str(k), bold=True, size=18)
+    cup(s, 640, 34)
+    s.text(640, 72, t['down'], size=15, bold=True)
+    cup(s, 640, 300, True)
+    s.text(640, 338, t['up'], size=15, bold=True)
     return s
 
 

@@ -33,6 +33,8 @@ def changed(tray, box, by):
 if __name__ == '__main__':
     assert [[len(p) for p in ways(w)] for w in WISHES] == [[3, 6], [4, 5], [], [4, 5], [3, 6]]
     assert [ways(w)[:1] for w in WISHES] == [[(1, 2, 3)], [(6, 7, 8, 9)], [], [(1, 2, 6, 7)], [(1, 4, 7)]]
+    # the first wish step by step: 'no' for the pair 9 and 1 gives three handshakes, 'yes' gives the other six
+    assert ways({1, 4}) == [(1, 2, 3), (4, 5, 6, 7, 8, 9)] and cups((2, 3, 4)) == {2, 5}
     even = [set(c) for k in range(0, N + 1, 2) for c in combinations(range(1, N + 1), k)]
     assert len(even) == 256 and {frozenset(cups(p)) for k in range(N + 1) for p in combinations(range(1, N + 1), k)} == set(map(frozenset, even))
     assert all(len(ways(w)) == 2 and sum(map(len, ways(w))) == 9 for w in even)     # so the shortest way has at most 4
