@@ -42,6 +42,8 @@ if __name__ == '__main__':
     assert sorted(map(tuple, ways(4))) == sorted([(1, 1, 1, 1), (2, 1, 1), (1, 2, 1), (1, 1, 2), (2, 2)])
     assert [factorial(n) for n in range(7)] == [1, 1, 2, 6, 24, 120, 720]
     assert 1 + 4 + 9 + 16 == 30
+    assert sum(2 ** i for i in range(8)) == 255 and 2 ** 7 == 128 and [sum(k == n for k, _, _ in moves(8)) for n in range(8, 0, -1)] == [2 ** i for i in range(8)]
+    assert CLIMB[1:5] == [1, 2, 3, 5] and CLIMB[13] == 377        # the rabbits: month 0 is CLIMB[1], month 12 is CLIMB[13]
     # the bad rule x(n) = x(2n) - n fits many rows: n, n + 1, n + 2 ...
     for c in range(5):
         assert all(n + c == (2 * n + c) - n for n in range(100))

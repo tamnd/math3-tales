@@ -4,12 +4,12 @@ from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
 from sums import MOVES, moves, opened
 
 TEXT = {
-    'en': dict(left='left', mid='middle', right='right', a='note 2', b='the largest', c='note 2 again', call='calls', note='note', none='Do nothing.', back='gives back', step='step', one='one', two='two', count='15 notes opened',
+    'en': dict(left='left', mid='middle', right='right', a='note 2', b='the largest', c='note 2 again', move=('1 move', '3 moves'), own1='one move each', none='does nothing', note='note', step='step', one='one step', two='two steps', count='15 notes opened',
                g='A ground', g1='Note 0 needs no other note.', d='A way down', d1='Each note asks smaller ones.', e='Induction', e1='It climbs along the same way.', r='One value on each note', r1='2 to the n, sums, products, Fibonacci',
-               t1='Eight lampshades on the left one of three posts', t2='The move of three shades in three parts', t3='A chain of notes from 3 down to 0 and the results back up', t4='Four steps with an arrow from the step below and one from two steps below', t5='A tree of notes from 5 down to 1 and 0', t6='Boxes that carry the result'),
-    'vi': dict(left='trái', mid='giữa', right='phải', a='tờ số 2', b='cái lớn nhất', c='lại tờ số 2', call='gọi', note='tờ số', none='Không làm gì cả.', back='trả lại', step='bậc', one='một', two='hai', count='15 lượt giở giấy',
+               t1='Eight lampshades on the left one of three posts', t2='The move of three shades in three parts', t3='A tree of notes: note 3, two notes 2, four notes 1 and eight notes 0', t4='Steps 8, 9 and 10 with an arrow from step 9 to step 10 and one from step 8', t5='A tree of notes from 5 down to 1 and 0', t6='Boxes that carry the result'),
+    'vi': dict(left='trái', mid='giữa', right='phải', a='tờ số 2', b='cái lớn nhất', c='lại tờ số 2', move=('1 lần chuyển', '3 lần chuyển'), own1='mỗi tờ 1 lần chuyển', none='không làm gì', note='tờ', step='bậc', one='một bậc', two='hai bậc', count='15 lượt giở giấy',
                g='Có đáy', g1='Tờ số 0 không cần tờ nào khác.', d='Có đường đi xuống', d1='Tờ nào cũng hỏi tờ nhỏ hơn.', e='Quy nạp', e1='Đi lên theo chính đường ấy.', r='Mỗi tờ có một giá trị', r1='2 mũ n, tổng, tích, số Fibonacci',
-               t1='Tám cái chụp đèn trên cọc bên trái trong ba cây cọc', t2='Việc chuyển ba cái chụp đèn chia làm ba phần', t3='Chuỗi các tờ giấy từ số 3 xuống số 0 và kết quả đi ngược lên', t4='Bốn bậc thang, mũi tên từ bậc ngay dưới và từ dưới hai bậc', t5='Cây các tờ giấy từ số 5 xuống số 1 và số 0', t6='Các ô đỡ lấy kết luận'),
+               t1='Tám cái chụp đèn trên cọc bên trái trong ba cây cọc', t2='Việc chuyển ba cái chụp đèn chia làm ba phần', t3='Cây các tờ giấy: một tờ số 3, hai tờ số 2, bốn tờ số 1 và tám tờ số 0', t4='Các bậc 8, 9 và 10, một mũi tên từ bậc 9 và một mũi tên từ bậc 8 lên bậc 10', t5='Cây các tờ giấy từ số 5 xuống số 1 và số 0', t6='Các ô đỡ lấy kết luận'),
 }
 
 
@@ -23,14 +23,6 @@ def posts(s, x, base, stacks, u, h, gap, top, n):
             y, w = base - 2 - j * h, 9 + k * u
             s.path(f'M{c - w:.1f} {y:.1f}Q{c - w * .8:.1f} {y - h + 3:.1f} {c - w * .45:.1f} {y - h + 2:.1f}H{c + w * .45:.1f}Q{c + w * .8:.1f} {y - h + 3:.1f} {c + w:.1f} {y:.1f}z',
                    fill=ORANGE if k == n else BLUE, stroke='#fff', width=1.4, opacity=.9)
-
-
-def paper(s, x, y, w, h, title, words=''):
-    s.poly([(x, y), (x + w - 14, y), (x + w, y + 14), (x + w, y + h), (x, y + h)], '#fbfaf5', INK, 1.6)
-    s.path(f'M{x + w - 14} {y}v14h14', stroke=INK, width=1.6)
-    s.text(x + w / 2, y + 27, title, bold=True)
-    if words:
-        s.text(x + w / 2, y + 48, words, size=14)
 
 
 def draw(lang, t, num):
@@ -51,43 +43,44 @@ def draw(lang, t, num):
         if words:
             s.arrow(212, 90 * row - 14, 212, 90 * row + 46, INK, 2, head=9)
             s.text(196, 90 * row + 14, t[words], at='end', bold=True)
-            s.text(196, 90 * row + 34, '3' if words != 'b' else '1', at='end', size=15)
+            s.text(196, 90 * row + 34, t['move'][words != 'b'], at='end', size=15)
     s.save('02', lang, t['t2'])
 
-    s = Sheet(700, 250)
-    for i, n in enumerate((3, 2, 1, 0)):
-        x = 16 + 176 * i
-        paper(s, x, 90, 140, 66, f"{t['note']} {n}", t['none'] if n == 0 else '')
-        if n:
-            s.path(f'M{x + 74} 84Q{x + 158} 20 {x + 236} 80', stroke=INK, width=2)
-            s.poly([(x + 242, 85), (x + 230, 81), (x + 238, 73)], INK)
-            s.text(x + 158, 42, t['call'], size=15)
-            s.path(f'M{x + 242} 164Q{x + 158} 226 {x + 80} 168', stroke=ORANGE, width=2.4)
-            s.poly([(x + 73, 162), (x + 85, 165), (x + 78, 175)], ORANGE)
-            s.text(x + 158, 222, f"{t['back']} {MOVES[n - 1]}", ORANGE, bold=True, size=15)
-    s.arrow(60, 160, 60, 206, ORANGE, 2.4)
-    s.text(60, 226, MOVES[3], ORANGE, bold=True, size=18)
+    s = Sheet(700, 330)
+    left, right = 10, 556
+    for d in range(4):
+        n, gap, y = 3 - d, (right - left) / 2 ** d, 14 + 82 * d
+        w = 82 if n > 1 else 60 if n else 52
+        for i in range(2 ** d):
+            x = left + (i + .5) * gap
+            if n:
+                for k in (-1, 1):
+                    s.line(x + k * w / 4, y + 48, x + k * gap / 4, y + 82, GREY, 2)
+            s.rect(x - w / 2, y, w, 48, '#fbfaf5', INK, 1.6, r=4)
+            s.text(x, y + 20, f"{t['note']} {n}", bold=True, size=15)
+            s.text(x, y + 40, MOVES[n], ORANGE, bold=True, size=15)
+        s.text(right + 14, y + 20, f"{2 ** d} ×", at='start', bold=True, size=15)
+        s.text(right + 14, y + 40, t['own1'] if n else t['none'], at='start', size=14)
     s.save('03', lang, t['t3'])
 
-    s = Sheet(700, 300)
-    w, h, x0, y0 = 150, 48, 50, 236
-    pts = [(x0, 276)]
-    for i in range(4):
+    s = Sheet(700, 330)
+    w, h, x0, y0 = 200, 48, 50, 250
+    pts = [(x0, 294)]
+    for i in range(3):
         pts += [(x0 + i * w, y0 - i * h), (x0 + (i + 1) * w, y0 - i * h)]
-    s.poly(pts + [(x0 + 4 * w, 276)], SAND, INK, 1.8)
-    for i, name in enumerate(('n - 1', 'n', 'n + 1', 'n + 2')):
-        s.text(x0 + (i + .5) * w, y0 - i * h + 26, f"{t['step']} {name}", bold=i == 3)
-        s.dot(x0 + (i + .5) * w, y0 - i * h - 7, INK if i < 3 else ORANGE, 7)
-    x = lambda i: x0 + (i + .5) * w
-    y = lambda i: y0 - i * h - 12
-    for a, c, up in ((1, ORANGE, 118), (2, BLUE, 22)):
-        X, Y, X2, Y2 = x(a), y(a) - 4, x(3) - 10, y(3) - 2
-        s.path(f'M{X} {Y}C{X} {Y - up} {X2 - 60} {Y2 - 26} {X2 - 8} {Y2 - 5}' if a == 1 else f'M{X} {Y}C{X} {Y - 40} {X2 - 40} {Y2 + 2} {X2 - 8} {Y2 + 4}', stroke=c, width=2.8)
-    s.poly([(x(3) - 9, y(3) - 4), (x(3) - 22, y(3) - 14), (x(3) - 26, y(3) - 3)], ORANGE)
-    s.poly([(x(3) - 9, y(3) + 3), (x(3) - 24, y(3) - 1), (x(3) - 22, y(3) + 11)], BLUE)
-    s.text(x(1) + 8, y(3) - 12, t['two'], ORANGE, bold=True)
-    s.text(x(2) + 44, y(2) - 18, t['one'], BLUE, bold=True)
-    s.add(kit.cat(x(0) - 40, y0, .55))
+    s.poly(pts + [(x0 + 3 * w, 294)], SAND, INK, 1.8)
+    for i in range(3):
+        s.text(x0 + (i + .5) * w, y0 - i * h + 28, f"{t['step']} {8 + i}", bold=i == 2)
+    end = (x0 + 2 * w + 40, y0 - 2 * h - 4)
+    for i, c, up, back in ((0, ORANGE, 150, 60), (1, BLUE, 76, 34)):
+        X, Y = x0 + (i + .5) * w, y0 - i * h - 6
+        s.dot(X, Y + 1, c, 6)
+        ex = end[0] + (24 if i == 0 else 0)
+        s.path(f'M{X} {Y - 6}C{X} {Y - up} {ex - back} {end[1] - 74 + 30 * i} {ex - 4} {end[1] - 12}', stroke=c, width=2.8)
+        s.poly([(ex, end[1]), (ex - 11, end[1] - 11), (ex + 1, end[1] - 15)], c)
+    s.text(x0 + 1.0 * w - 30, y0 - 128, t['two'], ORANGE, at='end', bold=True)
+    s.text(x0 + 1.5 * w + 16, y0 - h - 22, t['one'], BLUE, at='start', bold=True)
+    s.add(kit.person(('bernard', dict(coat='#4b6b4a')), x0 + 2.62 * w, y0 - 2 * h, 1.0, -1))
     s.save('04', lang, t['t4'])
 
     s = Sheet(700, 330)

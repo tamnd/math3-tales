@@ -5,7 +5,7 @@ quote: "Pancakes: make the batter from yesterday, but fresh. For yesterday's bat
 by: "Kitchen notebook of the keeper's aunt"
 ---
 
-Note number $8$ was a cheek. It did not know how the work was done. It only knew somebody who knew. *First do what note $7$ says. Then move the largest one. Then do again what note $7$ says.*
+Note number $8$ was a cheek. On how to do the work it said nothing, and it sent the reader away twice. *First do what note $7$ says. Then move the largest one. Then do again what note $7$ says.*
 
 The work was about lampshades. In the keeper's shed stand three posts, and on the left one were eight glass shades, one on top of the other, the largest at the bottom. They belong on the right post. One can carry only one at a time, and no shade may stand on a smaller one, or the smaller one breaks. The keeper's grandfather had written nine notes about it, with the numbers $0$ to $8$. Each says how one carries that many shades from one post to another.
 
@@ -15,13 +15,13 @@ Oliver took out note $7$. *First do what note $6$ says. Then move the largest on
 
 But at the very bottom lay note $0$, and there stood: *Do nothing.*
 
-A rule that is given in this way, with a start and with a way from each number to the next, is a **recursive definition**. It explains a thing by the same thing, only one size smaller. And because the sizes are whole numbers, this ends at $0$ after eight times.
+A rule that is given in this way, with a start and with a way from each number to the next, is a **recursive definition**. It explains a thing by the same thing, only one size smaller. And because the sizes are whole numbers, one arrives at $0$ after eight steps down.
 
 ## What the note knows
 
 Is it a good rule, or only a cheeky one? Take the largest shade. It can be moved only when nothing stands on it, and only to an empty post. So the seven others must all be on the third post at that moment. To bring them there is a task for seven shades. Then the largest one moves, once. Then the seven must come back onto it, and that is again a task for seven.
 
-![Figure 2. Note 3, in three parts. The two small shades go aside, the largest one moves, and the two come back on top.](figs/02-en.svg)
+![Figure 2. Note 3, in three parts. The two small shades go aside, the largest one moves, and the two come back on top. The parts need 3 moves, 1 move and 3 moves.](figs/02-en.svg)
 
 So the note says all that there is to say, and it leaves the rest to its neighbour. Whoever calls a note says from which post to which. The largest shade does not disturb the seven: it lies at the bottom, and each of them may stand on it.
 
@@ -35,7 +35,7 @@ $$a_0=0,\qquad a_{n+1}=2a_n+1.$$
 
 *Add one to each number in the lower row, and you will see something that you know.*
 
-The numbers become $1,2,4,8,16$ and so on. Each is twice the one before, and there is a reason: $a_{n+1}+1=2a_n+2=2(a_n+1)$. The first one is $1$, so $a_n+1=2^n$, and $a_n=2^n-1$. A rule that goes from number to number and a proof that goes from number to number fit each other like key and lock.
+The numbers become $1,2,4,8,16$ and so on. Each is twice the one before, and there is a reason: $a_{n+1}+1=2a_n+2=2(a_n+1)$. The first one is $1$, so $a_n+1=2^n$, and $a_n=2^n-1$. The rule goes from each number to the next, and so does the proof.
 
 ::: {.verse}
 **Eight Asks Seven**
@@ -43,7 +43,7 @@ The numbers become $1,2,4,8,16$ and so on. Each is twice the one before, and the
 | "I do not know the work," says Eight,
 |     "But Seven knows it well."
 | And Seven says the same of Six,
-|     And down and down they tell.
+|     And Six has less to tell.
 |
 | At Nought there lies a little note
 |     With nothing left to do.
@@ -57,9 +57,9 @@ Oliver did not want to be sent around any more. He wanted *one* list, with each 
 
 He counted what was still to come: line $128$ for the largest shade, and then $127$ lines more. "The nine notes say the same thing," said the keeper, who would have liked to have his tablecloth back.
 
-A list becomes twice as long with each shade. The notes become one note more. This is what one gains by letting a rule call itself, and it is also the reason why Oliver could not believe it at first. One looks for the work in the note, and it is not there. It is in the going down and coming up.
+With one more shade the list becomes twice as long, and the pile of notes grows by one note. But where is the work, if each note is so short? It is in the calls. Note $3$ moves one shade itself and calls note $2$ twice. Each of these calls moves one shade and calls note $1$ twice. So there are $1+2+4=7$ moves. For note $8$ it goes on to $1+2+4+\dots+128=255$.
 
-![Figure 3. Going down, each note calls the next smaller one. Coming up, each one gives back a number of moves.](figs/03-en.svg)
+![Figure 3. Note 3 with all its calls. The number under each note says how many moves it needs with all its helpers.](figs/03-en.svg)
 
 ## Notes that are worth nothing
 
@@ -70,13 +70,13 @@ Can one write anything on such notes? Alice tried a few in which each note gives
 | twice the number of the note before, plus $1$ | note $0$ says $0$ | $0,1,3,7$, all is well |
 | the note before, plus $2$ | none | it goes down to note $0$, and there is nothing |
 | the two notes before, added | note $0$ says $0$ | note $1$ asks note $-1$, which does not exist |
-| the note with twice my number, minus my number | note $0$ says $0$ | it asks $6$, then $12$, then $24$, and never comes to an end |
+| on note $n$: take the number from note $2n$ and subtract $n$ | note $0$ says $0$ | it needs the number from note $6$, minus $3$. Note $6$ needs the number from note $12$, minus $6$. Then comes note $24$, and there is no end |
 
 In the second rule there is no ground. In the third one ground note is not enough, because the rule looks two steps back, and so two are needed. It is the same as with the four matches in 7.3. The fourth looks upwards, where there is no ground.
 
 With a good rule each note has exactly one value. Let two people follow it separately. At note $0$ they have the same number, and if they agree at some note, they agree at the next, because they do the same with the same number. So they agree everywhere. This too is induction. That all the values together really make one endless row, we shall take on trust here. Chapter 11 builds it.
 
-Many old friends are such rules, and one had only not seen it because of the dots.
+You know some rules of this kind already. In 7.2 we wrote $1+2+\dots+n$, and the three dots only said "go on like this". A recursive rule says exactly how.
 
 | Name | At the bottom | From $n$ to $n+1$ | The first values |
 |---|---|---|---|
@@ -92,7 +92,7 @@ The keeper climbs the stairs one step at a time or two at a time, just as he lik
 
 For step $10$ he did not want to write them all down, and Alice asked for a note. *From where does the keeper come when he arrives at step $10$?* From step $9$ or from step $8$, there is no other place. So the number of ways to $10$ is the number of ways to $9$ plus the number of ways to $8$.
 
-![Figure 4. The last stride. To each step there leads one stride from the step below, and one from two steps below.](figs/04-en.svg)
+![Figure 4. The last stride to step 10. It comes from step 9 or from step 8.](figs/04-en.svg)
 
 This rule looks two steps back, so it needs two ground notes. To step $0$ there is one way, to stay where you are, and to step $1$ there is also one. Then it goes on with $1,1,2,3,5,8,13,21,34,55,89$. Each number is the sum of the two before it. They are called the Fibonacci numbers, and there are $89$ ways to step $10$.
 
@@ -106,9 +106,9 @@ Alice had written on the wall $1$ and $1$, then always the sum of the last two. 
 **The Last Two**
 
 | To climb to ten, ask nine and eight,
-|     And each of them asks two.
-| They ask and ask the same old things
-|     And run the whole night through.
+|     And each asks two notes more.
+| And most of what they want to know
+|     Was answered long before.
 |
 | But write two numbers on the wall
 |     And add them, and go on:
@@ -118,9 +118,9 @@ Alice had written on the wall $1$ and $1$, then always the sum of the last two. 
 
 ## The road so far
 
-![Figure 6. What lies on what. A good rule needs a ground and a way down, and then induction can use it.](figs/06-en.svg)
+![Figure 6. What rests on what. A good rule needs a ground and a way down, and then induction can use it.](figs/06-en.svg)
 
-In the afternoon the eight shades stood on the right post. It had taken $255$ moves, a minute for each, four hours and a quarter, and not one shade was broken. The keeper looked at them happily. Then he remembered that the *left* post was the right one.
+In the afternoon the eight shades stood on the right post. It had taken $255$ moves, a minute for each, four hours and a quarter, and not one shade was broken. The keeper looked at them happily. Then he remembered that he had wanted to dust them on the way.
 
 Oliver went up to the large landing to have some peace. There the mason has laid stones in the shape of a triangle, one in the first row, two in the second, three in the third. Euclid came down over them, from stone to stone, each time to the left or to the right, and every evening he took another way. How many ways are there to each stone?
 
@@ -135,7 +135,7 @@ Oliver went up to the large landing to have some peace. There the mason has laid
 >
 > **Fibonacci numbers.** $F_0=0$, $F_1=1$ and $F_{n+2}=F_{n+1}+F_n$.
 
-Read $\sum_{i=1}^{n}a_i$ as "the sum of the $a_i$ for $i$ from $1$ to $n$". The letter $i$ only counts, and any other letter would do. For example $\sum_{i=1}^{4}i^2=1+4+9+16=30$. The sign $\prod$ does the same for a product. The usual row of Fibonacci numbers begins one place earlier than ours, with $0$. So the number of ways up to step $n$ is $F_{n+1}$.
+Read $\sum_{i=1}^{n}a_i$ as "the sum of the $a_i$ for $i$ from $1$ to $n$". The letter $i$ only counts, and any other letter would do. For example $\sum_{i=1}^{4}i^2=1+4+9+16=30$. In $\sum_{i=1}^{0}a_i$ there is no number from $1$ up to $0$, so nothing is added, and the sum is $0$. The sign $\prod$ does the same for a product. The usual row of Fibonacci numbers begins one place earlier than ours, with $0$. So the number of ways up to step $n$ is $F_{n+1}$.
 
 ## Alice's notebook
 
@@ -160,10 +160,10 @@ Read $\sum_{i=1}^{n}a_i$ as "the sum of the $a_i$ for $i$ from $1$ to $n$". The 
 
 ## History notes
 
-**The gentleman from Siam.** In 1883 a puzzle with discs on three pegs came out in Paris. Its author was given as a certain N. Claus of Siam, of the college of Li-Sou-Stian. The letters of Claus, put into another order, make Lucas, and the French mathematician Édouard Lucas was the man behind it. A story came with the puzzle: in a temple priests move $64$ golden discs by the same rules. This takes them at least $2^{64}-1$ moves. It is the same rule as for the lampshades, called sixty-four times.
+**The gentleman from Siam.** In 1883 a puzzle with discs on three pegs came out in Paris. Its author was given as a certain N. Claus of Siam, of the college of Li-Sou-Stian. The letters of Claus, put into another order, make Lucas, and the French mathematician Édouard Lucas was the man behind it. A story came with the puzzle: in a temple priests move $64$ golden discs by the same rules. This takes them at least $2^{64}-1$ moves. It is the rule of the lampshades with $64$ levels. On each level a note calls the one below it twice, and this makes the number so large.
 
 *Source: "The Towers of Hanoi", MacTutor History of Mathematics Archive.*
 
-**Rabbits behind a wall.** Leonardo of Pisa, whom we call Fibonacci, put a question into his book of calculation, the *Liber abaci*. A man puts a pair of rabbits in a place with a wall on all sides. Each pair brings another pair into the world every month, beginning with its second month. How many pairs are there after a year? In each month one has the pairs of the month before, and in addition a young pair for each pair that was there two months before. These are the two ground notes and the last stride of the keeper, only with ears.
+**Rabbits behind a wall.** In 1202 Leonardo of Pisa, whom we call Fibonacci, put a question into his book of calculation, the *Liber abaci*. A man puts a pair of rabbits in a place with a wall on all sides. Each pair brings another pair into the world every month, beginning with its second month. How many pairs are there after a year? In each month one has the pairs of the month before, and in addition a young pair for each pair that was there two months before. This is the rule of the keeper's stairs. The row in his book begins with $1,2,3,5$, and after twelve months there are $377$ pairs.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Leonardo Pisano Fibonacci", MacTutor History of Mathematics Archive.*
