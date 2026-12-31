@@ -86,7 +86,7 @@ Trong vụ cược thứ nhất còn giấu vụ cược thứ hai. Hai tay ch�
 | $10^{281}$ | 647,0 | 645,7 |
 | $10^{300}$ | 690,8 | 1000 |
 
-Lại có một bên dẫn trước lâu đến vô lí rồi thua. Mà con số 647 cũng lại xuất hiện. Không phải tình cờ đâu. Viết $x=e^t$. Khi đó $\ln x$ là $t$, còn căn bậc một trăm của $x$ là $e^{t/100}$. Vậy ta đang so $t$ với $e^{t/100}$. Nâng cả hai lên mũ một trăm thì bên lớn hơn vẫn lớn hơn, và lúc này hai bên là $t^{100}$ và $e^t$. Đó là cuộc đua của Oliver, nhìn trong gương. Vì thế ta biết ai thắng. *Logarit thua mọi lũy thừa có số mũ dương, dù số mũ nhỏ đến đâu:*
+Lại có một bên dẫn trước lâu đến vô lý rồi thua. Mà con số 647 cũng lại xuất hiện. Không phải tình cờ đâu. Viết $x=e^t$. Khi đó $\ln x$ là $t$, còn căn bậc một trăm của $x$ là $e^{t/100}$. Vậy ta đang so $t$ với $e^{t/100}$. Nâng cả hai lên mũ một trăm thì bên lớn hơn vẫn lớn hơn, và lúc này hai bên là $t^{100}$ và $e^t$. Đó là cuộc đua của Oliver, nhìn trong gương. Vì thế ta biết ai thắng. *Logarit thua mọi lũy thừa có số mũ dương, dù số mũ nhỏ đến đâu:*
 
 $$
 \lim_{x\to\infty}\frac{\ln x}{x^a}=0\qquad\text{với mỗi } a>0 .

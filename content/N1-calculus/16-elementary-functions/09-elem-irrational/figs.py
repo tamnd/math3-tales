@@ -6,9 +6,9 @@ from sums import niven
 
 TEXT = {
     'en': dict(
-        long='too long', short='too short', more='and so on', whole='whole numbers', rest='R would stand here', inside='six inside, six outside', twelve='twelve inside, twelve outside', height='height', area='area', n='n', one='1', closed='closed',
+        long='too large by', short='too small by', gap=',', more='and so on', whole='whole numbers', rest='R would stand here', inside='six inside, six outside', twelve='twelve inside, twelve outside', height='height', area='area', n='n', one='1', closed='closed',
         boxes=dict(e=('If e = p/q', 'times q!: a rest R'), pi=('If π = a/b', 'an area for each n'), small=('Small rest', '0 < R < 1/q'), wins=('n! wins', '0 < area < 1'), none=('Whole, but', 'between 0 and 1'), both=('No drawer', 'e and π irrational'), ring=('The ring', 'n sin, n tan'),
-                   bounds=('Bounds for π', '3.1410 and 3.1428')),
+                   bounds=('Bounds for π', '3.1410 and 3.1427')),
         titles=['A cabinet with drawers 1 to 12 and beyond. Below, for the drawers 7, 32 and 71, the best piece for e and its error',
                 'A line from 0 to 1 with whole numbers only at the ends. A small orange piece goes from 0 to one sixth',
                 'Two circles of radius 1. The first lies between two hexagons, the second between two polygons with twelve sides',
@@ -16,15 +16,15 @@ TEXT = {
                 'The areas for n from 1 to 48. They climb to more than a million near n = 16 and then fall below 1 at n = 44',
                 'A map with two ways that meet: e with a small rest, and pi with a small area, both to a whole number between 0 and 1. The ring stands apart and leads to bounds']),
     'vi': dict(
-        long='dài', short='ngắn', more='cứ thế mãi', whole='số nguyên', rest='R phải đứng ở đây', inside='sáu thanh trong, sáu thanh ngoài', twelve='mười hai trong, mười hai ngoài', height='độ cao', area='diện tích', n='n', one='1', closed='bị khóa',
-        boxes=dict(e=('Nếu e = p/q', 'nhân q!: còn lại R'), pi=('Nếu π = a/b', 'mỗi n một diện tích'), small=('Phần còn lại nhỏ', '0 < R < 1/q'), wins=('n! thắng', '0 < diện tích < 1'), none=('Nguyên, mà lại', 'ở giữa 0 và 1'), both=('Không ngăn nào', 'e và π vô tỉ'),
-                   ring=('Chiếc vòng', 'n sin, n tan'), bounds=('Các chặn của π', '3,1410 và 3,1428')),
-        titles=['Cái tủ có các ngăn từ 1 đến 12 và còn nữa. Bên dưới là ống gần e nhất của các ngăn 7, 32 và 71 cùng sai số',
+        long='dư', short='hụt', gap='\u2009', more='cứ thế mãi', whole='số nguyên', rest='R phải đứng ở đây', inside='sáu thanh trong, sáu thanh ngoài', twelve='mười hai trong, mười hai ngoài', height='độ cao', area='diện tích', n='n', one='1', closed='bị khóa',
+        boxes=dict(e=('Nếu e = p/q', 'nhân q!: phần dư R'), pi=('Nếu π = a/b', 'mỗi n một diện tích'), small=('Phần dư nhỏ', '0 < R < 1/q'), wins=('n! thắng', '0 < diện tích < 1'), none=('Nguyên, mà lại', 'ở giữa 0 và 1'), both=('Không ngăn nào', 'e và π vô tỉ'),
+                   ring=('Chiếc vòng', 'n sin, n tan'), bounds=('Các chặn của π', '3,1410 và 3,1427')),
+        titles=['Cái tủ có các ngăn từ 1 đến 12 và còn nữa. Bên dưới là khớp nối gần e nhất của các ngăn 7, 32 và 71 cùng sai số',
                 'Đoạn thẳng từ 0 đến 1, chỉ hai đầu là số nguyên. Một mẩu màu cam đi từ 0 đến một phần sáu',
                 'Hai đường tròn bán kính 1. Đường thứ nhất nằm giữa hai hình sáu cạnh, đường thứ hai nằm giữa hai hình mười hai cạnh',
                 'Bốn đường cong trên đoạn từ 0 đến pi, đỉnh ở chính giữa, cao 2,47; 3,04; 1,54 và 0,31',
                 'Các diện tích với n từ 1 đến 48. Chúng leo lên hơn một triệu quanh n = 16 rồi tụt xuống dưới 1 tại n = 44',
-                'Sơ đồ có hai đường gặp nhau: e với phần còn lại nhỏ và pi với diện tích nhỏ, cùng dẫn đến một số nguyên ở giữa 0 và 1. Chiếc vòng đứng riêng và dẫn đến các chặn']),
+                'Sơ đồ có hai đường gặp nhau: e với phần dư nhỏ và pi với diện tích nhỏ, cùng dẫn đến một số nguyên ở giữa 0 và 1. Chiếc vòng đứng riêng và dẫn đến các chặn']),
 }
 
 
@@ -76,7 +76,7 @@ def cabinet(t, num):
         s.rect(x, 262, 200, 112, '#fff', INK, 2, r=6)
         s.text(x + 26, 286, str(q), GREY, bold=True)
         s.text(x + 100, 316, p, bold=True, size=22)
-        s.text(x + 100, 348, f'{num(off, (4, 4, 5)[k])} {t[way]}' if t['long'] != 'dài' else f'{t[way]} {num(off, (4, 4, 5)[k])}', ORANGE, size=15)
+        s.text(x + 100, 348, f'{t[way]} {num(off, (4, 4, 5)[k])}', ORANGE, size=15)
     return s
 
 
@@ -128,7 +128,7 @@ def areas(t, num):
 
     def at(n, v):
         return left + n / 50 * w, top + (9 - log10(v)) / 12 * h
-    for k, words in ((9, num(10**9)), (6, num(10**6)), (3, num(1000)), (0, '1'), (-3, num(.001, 3))):
+    for k, words in ((9, f'{10**9:,}'.replace(',', t['gap'])), (6, f'{10**6:,}'.replace(',', t['gap'])), (3, num(1000)), (0, '1'), (-3, num(.001, 3))):
         s.line(left, at(0, 10.0**k)[1], left + w, at(0, 10.0**k)[1], ORANGE if k == 0 else PALE, 2 if k == 0 else 1)
         s.text(left - 9, at(0, 10.0**k)[1] + 5, words, '#666', at='end', size=14)
     s.line(left, top + h, left + w, top + h, GREY, 1.5)

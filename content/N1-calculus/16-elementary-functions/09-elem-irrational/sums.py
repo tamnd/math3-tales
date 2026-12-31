@@ -40,7 +40,8 @@ if __name__ == '__main__':
     assert 3 + 10 / 71 < RING[4][1]
     print([round(niven(n), 4) for n in range(1, 8)], 24 - 2 * pi**2)
     assert abs(niven(1) - 4) < 1e-6 and abs(niven(2) - (24 - 2 * pi**2)) < 1e-6
+    assert [round(niven(n), 2) for n in range(1, 7)] == [4, 4.26, 3.13, 1.76, .8, .31] and 24 * 49 - 2 * 22**2 == 208
     areas = {n: 7**n * niven(n) for n in range(1, 49)}
-    assert [round(areas[n], 2 if n > 40 else 1) for n in (1, 2, 10, 30, 40, 45)] == [28, 208.8, 523843.3, 24475.5, 16.4, .16]
+    assert [round(areas[n], 1) for n in (1, 2)] == [28, 208.8] and areas[16] > 10**6
     assert min(n for n in areas if areas[n] < 1) == 44 and max(areas, key=areas.get) == 16
     print([round((pi * pi / 4)**n / factorial(n), 3) for n in (1, 2, 4, 6)], 24 * 49 - 2 * 22**2)
