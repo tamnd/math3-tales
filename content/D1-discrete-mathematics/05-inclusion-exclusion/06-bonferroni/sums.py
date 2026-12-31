@@ -37,7 +37,8 @@ if __name__ == '__main__':
     assert [p - DAMAGED for p in PARTIAL] == [218, -89, 24, -3, 0]
     assert [sum(n * comb(m - 1, t) for m, n in enumerate(BY_NUMBER) if m) for t in range(1, 6)] == [218, 89, 24, 3, 0]
     assert 12 * 1 + 3 * 4 == 24 and 35 * 1 + 12 * 3 + 3 * 6 == 89
-    assert 500 >= 414 > 400 and 301 > 300 and 500 - 390 == 110
+    assert 500 >= 414 > 400 and 301 > 300 and 500 - 390 == 110 and 600 < 608 < 700 and 414 - 27 == 387
+    assert sum(BY_NUMBER[4:]) == 15 and comb(3, 2) == 3 == 1 - counted(4, 2) and [counted(4, t) - 1 for t in range(1, 5)] == [3, -3, 1, 0]
     # ten letters with five faults each: nearer is not promised
     assert unlucky(10, 5, 5) == [50, -50, 50, 0, 10]
     # the share of 5.3, first with two and three parts, then with four and five

@@ -14,9 +14,9 @@ TEXT = {
         have='has a sign', no='has no sign', all_of='all of these faults', one_of='at least one fault', after='after step', most='at most', least='at least', true='the true number: 390', ten='only ten letters are there', row='the row of 4', left='what is left', boxes='boxes of a hundred envelopes',
         road=[('The lamp', '31 questions, 30 minutes'), ('Cut off', '608, 301, 414'), ('One letter', '3, 0, 1'), ('The row above', '1, −3, 3, −1, 0'), ('Two boots', 'from 301 to 414'), ('The hailstorm', '50, −50, 50, 0, 10')]),
     'vi': dict(
-        titles=['Ngọn đèn trên bến và con tàu ngoài vũng', 'Ba kết quả trước sáu giờ', 'Tách các số thành hàng phía trên', 'Đôi ủng trên vạch phấn', 'Cả năm kết quả và số thật', 'Mười lá thư qua trận mưa đá', 'Con đường từ sổ tín hiệu đến đôi ủng'],
-        have='có tín hiệu', no='không có tín hiệu', all_of='mắc tất cả các lỗi', one_of='mắc ít nhất một lỗi', after='sau bước', most='nhiều nhất', least='ít nhất', true='số thật: 390', ten='chỉ có mười lá thư', row='hàng của số 4', left='còn lại', boxes='hộp một trăm phong bì',
-        road=[('Ngọn đèn', '31 câu hỏi, 30 phút'), ('Bị cắt ngang', '608, 301, 414'), ('Một lá thư', '3, 0, 1'), ('Hàng phía trên', '1, −3, 3, −1, 0'), ('Đôi ủng', 'từ 301 đến 414'), ('Trận mưa đá', '50, −50, 50, 0, 10')]),
+        titles=['Ngọn đèn trên bến và con tàu ngoài cảng', 'Ba kết quả trước sáu giờ', 'Tách các số thành hàng phía trên', 'Đôi ủng trên vạch phấn', 'Cả năm kết quả và số thật', 'Mười lá thư qua trận mưa đá', 'Con đường từ sổ tín hiệu đến đôi ủng'],
+        have='có tín hiệu', no='không có tín hiệu', all_of='mắc tất cả các lỗi này', one_of='mắc ít nhất một lỗi', after='sau bước', most='nhiều nhất', least='ít nhất', true='số thật: 390', ten='chỉ có mười lá thư', row='hàng của số 4', left='còn lại', boxes='hộp một trăm phong bì',
+        road=[('Ngọn đèn', '31 câu hỏi, 30 phút'), ('Dừng giữa chừng', '608, 301, 414'), ('Một lá thư', '3, 0, 1'), ('Hàng phía trên', '1, −3, 3, −1, 0'), ('Đôi ủng', 'từ 301 đến 414'), ('Trận mưa đá', '50, −50, 50, 0, 10')]),
 }
 
 
@@ -109,8 +109,10 @@ def above(t, num):
 
 
 def boot(s, x, y, flip=1):
-    s.path(f'M{x - 11 * flip} {y - 74} h{22 * flip} v44 q{4 * flip} 10 {20 * flip} 14 q{8 * flip} 4 {6 * flip} 16 h{-48 * flip} z', '#3b3a36', INK, 1.6)
-    s.rect(min(x - 11 * flip, x + 11 * flip) - 2, y - 80, 26, 10, '#5d5a52', INK, 1.2)
+    """A boot with its heel exactly on x and its toes away from the truth."""
+    s.path(f'M{x} {y - 74} h{20 * flip} v46 q{4 * flip} 10 {16 * flip} 13 q{7 * flip} 4 {5 * flip} 15 h{-41 * flip} z', '#3b3a36', INK, 1.6)
+    s.rect(min(x, x + 20 * flip) - 2, y - 80, 24, 10, '#5d5a52', INK, 1.2)
+    s.line(x, y - 8, x, y + 14, ORANGE, 4)
 
 
 def asleep(s, x, y):
