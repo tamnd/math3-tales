@@ -5,7 +5,7 @@ quote: "Tôi đã đọc hết bốn mươi trang. Không trang nào nhắc đ�
 by: "Người đưa thư"
 ---
 
-Ai cũng bảo Oliver vứt con số của cậu đi, mà cậu nhất định không vứt. Bữa sáng thứ bảy, cậu đặt nó cạnh đĩa của mình: 708,33 thùng, lần này ghi hai chữ số sau dấu phẩy. Phía bên kia bàn là số của Alice, 697,02. Cả hai đều gác ván lên cùng một hàng đinh, cậu hai tấm, cô bốn tấm. Trưa nay Sở Thủy lợi phải có lượng nước của khoảng từ một giờ đến hai giờ chủ nhật trước, đo bằng thước thẳng, sai không quá một phần mười thùng.
+Ai cũng bảo Oliver vứt con số của cậu đi, mà cậu nhất định không vứt. Bữa sáng thứ bảy, cậu đặt con số ấy cạnh đĩa của mình: 708,33 thùng, lần này ghi hai chữ số sau dấu phẩy. Phía bên kia bàn là số của Alice, 697,02. Cả hai đều gác ván lên cùng một hàng đinh, cậu hai tấm, cô bốn tấm. Trưa nay Sở Thủy lợi phải có lượng nước của khoảng từ một giờ đến hai giờ chủ nhật trước, đo bằng thước thẳng, sai không quá một phần mười thùng.
 
 "Số của tớ gần hơn," Alice nói. "Số của cậu thì để nhóm bếp."
 
@@ -50,11 +50,11 @@ Chuyện này vẽ ra cũng được. Sai số thay đổi gần như theo bình
 
 ![Hình 3. Các số tính bằng ván, vẽ theo bình phương bề rộng. Đường thẳng qua hai số trong đó đến chỗ 0 ở độ cao 693,25. Số của một tấm ván duy nhất, 750, nằm hơi lệch khỏi đường.](figs/03-vi.svg)
 
-Số của một tấm ván cũng có trong hình, và nó không nằm hẳn trên đường thẳng. Quy luật bình phương không chính xác tuyệt đối. Còn một phần dư, và phần dư này giảm nhanh hơn bình phương. Quy luật ấy đúng cho mọi đường cong đủ trơn đến tận hai đầu mút. Đó là một định lý của Euler và Maclaurin, và ở đây ta tin mà không chứng minh.
+Số của một tấm ván cũng có trong hình, nhưng không nằm hẳn trên đường thẳng. Quy luật bình phương không chính xác tuyệt đối. Còn một phần dư, và phần dư này giảm nhanh hơn bình phương. Quy luật ấy đúng cho mọi đường cong đủ trơn đến tận hai đầu mút. Đó là một định lý của Euler và Maclaurin, và ở đây ta tin mà không chứng minh.
 
 ## Cây thước bị cấm
 
-Alice vẫn nhìn con số 693,25. Cô đã gặp nó rồi. Nó nằm trên bức tường ngoài sân, viết bằng phấn của bác giữ cống, ngay dưới chỗ thanh nan hôm qua. Đó là con số của cây thước cong.
+Alice vẫn nhìn con số 693,25. Cô đã gặp số này rồi, trên bức tường ngoài sân, viết bằng phấn của bác giữ cống, ngay dưới chỗ thanh nan hôm qua. Đó là con số của cây thước cong.
 
 Có phải tình cờ không? Lấy ba cái đinh có chiều cao trái, giữa, phải, rồi xem mỗi cái được tính bao nhiêu.
 
