@@ -1,80 +1,179 @@
-"""The pictures of N1 9.4: the sledge in the sugar, the four lay-bys without snow, and three curves on their tangent."""
-from kit import BLUE, GREEN, INK, RED, SOFT, WOOD, cat, line, person, save, text
+"""The six pictures of tale 9.4. The numbers come from sums.py."""
+import os
+import sys
 
-SNOW, WALL, STONE, PAPER, GOLDEN = '#f6f8fa', '#efe6d3', '#b9b6ad', '#fffdf6', '#8a6510'
-JOTHSEV = ('magnus', dict(coat='#7a5a3c', hair='#eadfb8', legs='#4b4a45'))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), *['..'] * 4, 'figs'))
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import LONG, R, path, slope_a, spot
 
-
-def curve(pts, c=BLUE, w=2.4, extra=''):
-    return f'<path d="M{" L".join(f"{x:.1f} {y:.1f}" for x, y in pts)}" fill="none" stroke="{c}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round" {extra}/>'
-
-
-def baker(x, y, s=1.0, look=1, arm=None):       # a big man with white eyebrows and a white cap
-    b = person(('magnus', dict(coat='#dfe5e8', hair='#ffffff', legs='#6b6a63')), x, y, s, look, arm)
-    return b+f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M-17 -156 C-30 -176 -14 -186 -4 -180 C4 -190 22 -184 18 -172 C22 -164 16 -158 15 -154 Z" fill="#fff" stroke="{INK}" stroke-width="1.6"/><path d="M0 -151 l7 -2 M9 -153 l7 2" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></g>'
-
-
-def load(x, y, s=1.0, turn=0.0):                # a sledge with poles, x its middle and y the ground
-    b = f'<g transform="translate({x:.1f} {y:.1f}) rotate({turn:.1f}) scale({s})"><path d="M-56 0 H44 Q64 0 60 -18 M-38 0 V-18 M34 0 V-18" fill="none" stroke="{INK}" stroke-width="4.5" stroke-linecap="round"/><rect x="-54" y="-25" width="106" height="8" rx="2" fill="{WOOD}" stroke="{INK}" stroke-width="1.6"/>'
-    for r, n in enumerate((5, 4, 3)):
-        b += f'<rect x="{-72+4*r}" y="{-34-9*r}" width="{136-8*r}" height="9" rx="4" fill="#c9a26b" stroke="{INK}" stroke-width="1.4"/><circle cx="{-68+4*r}" cy="{-29.5-9*r}" r="{2.2+n*0}" fill="{WOOD}"/>'
-    return b+'<path d="M-30 -52 V-18 M26 -52 V-18" stroke="#6f5236" stroke-width="3"/></g>'
-
-
-def lay(f, x0, w, top, h, c=BLUE):              # a piece of ground seen from the side, from -1 to 1
-    X, Y = (lambda x: x0+w/2+(w/2-4)*x), (lambda y: top+h*.55-h*.36*y)
-    pts = [(X(j/30-1), Y(f(j/30-1))) for j in range(61)]
-    return X, Y, [f'<path d="M{" L".join(f"{x:.1f} {y:.1f}" for x, y in pts)} V{top+h} H{pts[0][0]:.1f} Z" fill="#dfe9f1"/>', curve(pts, c, 4)]
+TEXT = {
+    'en': dict(hill='hill', hollow='hollow', shelf='shelf', title1='A path with a hill, a hollow and a shelf. A cheese rolls away from the hill and from the shelf, and stays in the hollow',
+               a='A, bend 2', b='B, bend −2', falls='falls', rises='rises', level='level', title2='The curves x squared and minus x squared with five short tangents each',
+               deep='18 m deep here', same='as deep as the hollow', title3='The curve x cubed minus 3x from minus 3 to 2.5, with a hill at minus 1 and a hollow at 1',
+               title4='Three small drawings of x cubed, x to the fourth and minus x to the fourth', left='5 m', bend='bend', straight='straight', circle='circle', easy='bend grows evenly', jump='shove', title5='Two step diagrams of the bend along the rails. The first jumps, the second climbs over 100 metres',
+               road=[('Slope 0', ('the spot is level,', 'more is not known')), ('Read on', ('bend, third number,', 'fourth, and so on')), ('First not zero', ('its place and its', 'sign decide')),
+                     ('Even, plus', ('a hollow: the cheese', 'comes back')), ('Even, minus', ('a hill: it rolls', 'away')), ('Odd', ('a shelf: the curve', 'crosses its tangent'))],
+               title6='From slope zero one reads on to the first number that is not zero, and there the way has three ends'),
+    'vi': dict(hill='ngọn đồi', hollow='chỗ trũng', shelf='bậc thềm', title1='Con đường có một ngọn đồi, một chỗ trũng và một bậc thềm. Pho mát lăn khỏi đồi và khỏi bậc thềm, và nằm yên trong chỗ trũng',
+               a='A, độ uốn 2', b='B, độ uốn −2', falls='xuống', rises='lên', level='bằng', title2='Hai đường x bình phương và âm x bình phương, mỗi đường có năm đoạn tiếp tuyến ngắn',
+               deep='ở đây sâu 18 m', same='sâu bằng chỗ trũng', title3='Đường x mũ ba trừ 3x từ âm 3 đến 2,5, có đồi tại âm 1 và chỗ trũng tại 1',
+               title4='Ba hình nhỏ vẽ x mũ ba, x mũ bốn và âm x mũ bốn', left='5 m', bend='độ uốn', straight='ray thẳng', circle='cung tròn', easy='độ uốn tăng đều', jump='bị xô', title5='Hai biểu đồ độ uốn dọc đường ray. Biểu đồ đầu nhảy vọt, biểu đồ sau tăng dần trong 100 mét',
+               road=[('Độ dốc 0', ('chỗ ấy nằm ngang,', 'chưa biết gì hơn')), ('Đọc tiếp', ('độ uốn, số thứ ba,', 'số thứ tư, và tiếp nữa')), ('Số đầu tiên khác 0', ('thứ tự và dấu của nó', 'sẽ quyết định')),
+                     ('Chẵn, dấu cộng', ('chỗ trũng: pho mát', 'quay về')), ('Chẵn, dấu trừ', ('ngọn đồi: pho mát', 'lăn đi')), ('Lẻ', ('bậc thềm: đường cong', 'xuyên qua tiếp tuyến'))],
+               title6='Từ độ dốc 0, đọc tiếp tới số đầu tiên khác 0, và từ đó có ba ngả'),
+}
+GROUND = '#dfe6d3'
 
 
-if __name__ == '__main__':
-    # 1: the sledge in the bakery
-    W, H = 640, 350
-    b = [f'<rect width="{W}" height="{H}" fill="{WALL}"/>', '<path d="M0 0 H206 V318 H0 Z" fill="#cfdbe4"/>', f'<path d="M0 214 C70 236 130 300 206 318 V350 H0 Z" fill="{SNOW}"/>']
-    b += ['<path d="M0 40 L150 0 H0 Z" fill="#dce6ee"/>', f'<rect x="196" y="0" width="16" height="92" fill="{STONE}" stroke="{INK}" stroke-width="1.6"/>', f'<path d="M212 92 L252 106 V322 L212 318 Z" fill="{WOOD}" stroke="{INK}" stroke-width="2"/>', f'<rect x="196" y="88" width="20" height="9" fill="{INK}"/>']
-    b += [curve([(6, 222), (70, 240), (130, 288), (206, 316)], '#a9bccb', 3), curve([(0, 236), (62, 254), (122, 302), (200, 326)], '#a9bccb', 3)]
-    b += ['<path d="M0 330 H640 V350 H0 Z" fill="#c9b48e"/>', line(206, 330, 640, 330, INK, 2)]
-    b += ['<path d="M470 318 C420 300 414 252 452 240 C440 196 490 170 520 190 C548 160 606 176 602 214 C640 226 640 290 604 306 C606 330 500 336 470 318 Z" fill="#fff" stroke="#d8d2c4" stroke-width="2"/>']
-    b += [f'<g transform="rotate(14 520 300)"><path d="M486 248 Q478 288 486 328 H556 Q564 288 556 248 Z" fill="{WOOD}" stroke="{INK}" stroke-width="2"/>'+line(483, 268, 559, 268, INK, 4)+line(483, 310, 559, 310, INK, 4)+f'<ellipse cx="521" cy="248" rx="35" ry="8" fill="#fff" stroke="{INK}" stroke-width="2"/></g>']
-    b += ['<path d="M444 330 q30 -30 66 -20 q40 -16 70 0 q24 4 34 20 Z" fill="#fff" stroke="#d8d2c4" stroke-width="2"/>']+[f'<circle cx="{x}" cy="{y}" r="{r}" fill="#fff" stroke="#c9c2b2" stroke-width="1"/>' for x, y, r in ((436, 210, 5), (462, 176, 4), (560, 150, 4), (616, 180, 5), (420, 270, 4), (500, 150, 3), (590, 142, 3))]
-    b += [load(392, 330, 1.02), cat(378, 277, .72, '#fbfaf6', 1), baker(292, 330, .98, 1, 40)]
-    b += ['<g transform="translate(36 224)">'+person('oliver', 0, 0, .5, 1, 60)+'</g>', person('alice', 72, 240, .5, 1, 40)]
-    save('1-sugar.svg', W, H, b, 'A sledge with a high load of poles has come in through the back door of a bakery and stands in a white cloud beside a burst barrel. On the topmost pole sits a white cat. The baker has taken a step to the side. Up on the slope outside stand Oliver and Alice')
+def graph(p, f, a, b, low, high, steps=400):
+    """The points of the graph of f from a to b that lie between low and high."""
+    xs = [a + (b - a) * i / steps for i in range(steps + 1)]
+    return [p(x, f(x)) for x in xs if low <= f(x) <= high]
 
-    # 2: four lay-bys
-    W, H = 640, 430
-    b = []
-    for k, (card, f, at, c) in enumerate(((('0', '0', '−2'), lambda x: -x*x, (-.62, .62), RED), (('0', '0', '0', '6'), lambda x: x**3, (-.72,), RED), (('0', '0', '0', '0', '−24'), lambda x: -x**4, (-.8, .8), RED), (('0', '0', '0', '0', '24'), lambda x: x**4, (), GREEN))):
-        x0, y0 = 10+314*(k % 2), 8+212*(k//2)
-        X, Y, g = lay(f, x0, 306, y0+44, 158)
-        b += [f'<rect x="{x0}" y="{y0}" width="306" height="202" fill="#fff"/>']+g+[f'<rect x="{x0}" y="{y0}" width="306" height="202" fill="none" stroke="{INK}" stroke-width="1.4"/>']
-        n = len(card)
-        for j, s in enumerate(card):
-            on = j == n-1
-            b += [f'<rect x="{x0+10+42*j}" y="{y0+10}" width="38" height="30" fill="{"#f3dcae" if on else PAPER}" stroke="{INK}" stroke-width="{2 if on else 1.1}"/>', text(x0+29+42*j, y0+32, s, 20, c if on else INK)]
-        b += [load(X(0), Y(0)-2, .5)]
-        for t in at:
-            s = 1 if t > 0 else -1
-            b += [curve([(X(t*(.45+.55*j/12)), Y(f(t*(.45+.55*j/12)))-22) for j in range(13)], RED, 4), f'<path d="M{X(t)+s*12:.1f} {Y(f(t))-16+abs(f(t))*8:.1f} l{-s*15} -13 l{-s*1} 17 Z" fill="{RED}"/>']
-        if not at:
-            for s in (-1, 1):
-                b += [curve([(X(s*(.9-.42*j/12)), Y(f(s*(.9-.42*j/12)))-20) for j in range(13)], GREEN, 4), f'<path d="M{X(s*.44):.1f} {Y(f(.44))-20:.1f} l{s*15} -9 l0 17 Z" fill="{GREEN}"/>']
-    save('2-four.svg', W, H, b, 'Four pieces of ground, each with a sledge in the level middle and a card. On the first and on the third the ground falls on both sides. On the second it falls only on the left. On the fourth it rises on both sides, and there the arrows point back to the sledge')
 
-    # 3: order of contact
-    W, H = 640, 350
-    X, Y = (lambda x: 70+470*x), (lambda y: 306-280*y)
-    b = [line(X(-.06), Y(0), X(1.1), Y(0), INK, 2.4)]
-    for n, c in ((2, BLUE), (3, GOLDEN), (4, RED)):
-        b += [curve([(X(j/60), Y((j/60)**n)) for j in range(61)], c, 4.2), f'<circle cx="{X(.5)}" cy="{Y(.5**n):.1f}" r="6" fill="{c}" stroke="#fff" stroke-width="1.5"/>']
-    b += [line(X(.5), Y(0), X(.5), Y(.32), SOFT, 1.8, 'stroke-dasharray="4 5"')]
-    b += [text(X(.5)-14, Y(.25)-6, '25 cm', 20, BLUE, 'end'), text(X(.62), Y(.62**2)-50, 'x²', 26, BLUE), text(X(.752), Y(.487)+7, 'x³', 20, GOLDEN), text(X(.86), Y(.86**4)+22, 'x⁴', 26, RED, 'start')]
-    b += [text(X(0), Y(0)+30, '0', 19), text(X(.5), Y(0)+30, '20 m', 19), text(X(1), Y(0)+30, '40 m', 19), text(X(1)+12, Y(1)+8, '1 m', 19, INK, 'start'), f'<circle cx="{X(1)}" cy="{Y(1)}" r="5" fill="{INK}"/>']
-    save('3-order.svg', W, H, b, 'Three curves leave the level line at 0 and meet again at 40 metres, one metre high. In the middle the blue one is 25 centimetres high, the golden one half as high and the red one a quarter as high')
+def boxes(s, items, joins, w=196, h=88):
+    """Boxes with a title and two lines at the places of items, and an arrow for each pair in joins."""
+    for x, y, title, lines in items:
+        s.rect(x, y, w, h, SAND, INK, r=9)
+        s.text(x + w / 2, y + 27, title, bold=True)
+        for i, line in enumerate(lines):
+            s.text(x + w / 2, y + 49 + 20 * i, line, size=14)
+    for i, j in joins:
+        (x, y), (u, v) = items[i][:2], items[j][:2]
+        if y == v:
+            s.arrow(x + w + 4, y + h / 2, u - 4, v + h / 2, INK, 2)
+        else:
+            s.arrow(x + w / 2, y + h + 4, u + w / 2, v - 4, INK, 2)
 
-    # the play on paper
-    W, H = 620, 220
-    b = [f'<path d="M150 150 C210 120 250 168 310 150 C370 132 420 176 482 144 V206 H150 Z" fill="{SNOW}" stroke="#b9c9d6" stroke-width="2"/>', load(314, 150, .86)]
-    b += [f'<rect x="{204+43*j}" y="24" width="39" height="38" fill="{"#f3dcae" if j == 4 else PAPER}" stroke="{INK}" stroke-width="{2 if j == 4 else 1.2}"/>' for j in range(5)]+[text(223.5+43*j, 51, '?' if j == 4 else '0', 23, RED if j == 4 else INK) for j in range(5)]
-    b += [person('oliver', 96, 206, 1.1, 1, 26), person('alice', 530, 206, 1.1, -1, 30), cat(300, 109, .62, INK, 1), line(14, 207, 606, 207, SOFT, 2)]
-    save('play-still.svg', W, H, b, 'A sledge with poles on a level spot in deep snow, and a cat on top. Above it a card with four noughts and a question mark. Oliver and Alice stand beside it')
+
+def hills():
+    """Points of a path with slope 0 at 1 (hill), 3 (hollow) and 5 (shelf), added up from its slope."""
+    slope = lambda x: (x - 1) * (x - 3) * (x - 5) ** 2 / (1 + (x - 5) ** 2)
+    x, y, out = .15, 0., []
+    while x < 5.75:
+        out.append((x, y))
+        y += slope(x + .005) * .01
+        x += .01
+    return out
+
+
+def cheese(s, x, y):
+    s.dot(x, y - 11, '#f2c14e', 10)
+    s.ring(x, y - 11, 10, '#a58a3f', 2)
+    s.dot(x - 3, y - 14, '#a58a3f', 1.8)
+    s.dot(x + 4, y - 8, '#a58a3f', 1.8)
+
+
+def draw(lang, t, num):
+    # 1. three level spots
+    s = Sheet(700, 300)
+    pts = hills()
+    p = lambda x, y: (10 + 118 * x, 205 - 46 * y)
+    line = [p(x, y) for x, y in pts]
+    s.poly([*line, (line[-1][0], 290), (line[0][0], 290)], GROUND)
+    s.curve(line, '#7d8c62', 4)
+    for x, name in ((1, 'hill'), (3, 'hollow'), (5, 'shelf')):
+        u, v = min(line, key=lambda q: abs(q[0] - p(x, 0)[0]))
+        s.line(u - 48, v, u + 48, v, INK, 2)
+        cheese(s, u, v - 2)
+        s.text(u, v + 28, t[name], bold=True)
+    u, v = min(line, key=lambda q: abs(q[0] - p(1, 0)[0]))
+    s.arrow(u + 18, v - 18, u + 58, v - 6, ORANGE, 2.5)
+    s.arrow(u - 18, v - 18, u - 58, v - 6, ORANGE, 2.5)
+    u, v = min(line, key=lambda q: abs(q[0] - p(5, 0)[0]))
+    s.arrow(u - 18, v - 18, u - 58, v - 2, ORANGE, 2.5)
+    s.save('01', lang, t['title1'])
+
+    # 2. A and B with ramps
+    s = Sheet(700, 300)
+    for x0, sign, name in ((180, 1, 'A'), (520, -1, 'B')):
+        y0 = 190 if sign > 0 else 80
+        p = lambda x, y, x0=x0, y0=y0: (x0 + 480 * x, y0 - 960 * y)
+        s.line(x0 - 150, y0, x0 + 150, y0, PALE, 2)
+        s.curve(graph(p, lambda x, name=name: spot(name, x), -.29, .29, -1, 1), '#c4c4c4', 9)
+        for x in (-.2, -.1, 0, .1, .2):
+            m = sign * slope_a(x)
+            y = spot(name, x)
+            s.line(*p(x - .045, y - .045 * m), *p(x + .045, y + .045 * m), INK, 2.5)
+        s.dot(x0, y0, ORANGE, 6)
+        s.text(x0, 285, t['a'] if sign > 0 else t['b'], bold=True)
+        one, two = (t['falls'], t['rises']) if sign > 0 else (t['rises'], t['falls'])
+        far = y0 + 34 if sign > 0 else y0 - 24
+        s.text(x0 - 105, far, one, size=15)
+        s.text(x0, far, t['level'], size=15)
+        s.text(x0 + 105, far, two, size=15)
+        for x in (-2, -1, 0, 1, 2):
+            s.text(x0 + 48 * x, 254, f'{num(x)} m' if x else num(0), GREY, size=13)
+    s.save('02', lang, t['title2'])
+
+    # 3. the path in one piece
+    s = Sheet(700, 400)
+    p = s.plane(360, 110, 95, xs=(-3, 3), ys=(-18, 4), step=1, unit_y=14, grid=False, num=num, names=('', 'm'), numbers=False)
+    for k in (-3, -2, 1, 2):
+        s.line(p(k, 0)[0], 106, p(k, 0)[0], 114, GREY, 1.5)
+        s.text(p(k, 0)[0], 100, num(k), GREY, size=14)
+    s.text(p(-1, 0)[0], 130, num(-1), GREY, size=14)
+    s.text(p(3, 0)[0] - 10, 134, 'x (100 m)', size=15)
+    for k in (-18, -10, -2, 2):
+        s.line(356, p(0, k)[1], 364, p(0, k)[1], GREY, 1.5)
+        s.text(350 if k < 0 else 372, p(0, k)[1] + (5 if k != -2 else 20), num(k), GREY, at='end' if k < 0 else 'start', size=14)
+    s.line(*p(-3, -2), *p(2.3, -2), ORANGE, 1.5, '6 5')
+    s.curve(graph(p, path, -3, 2.3, -18.1, 4.6), INK, 3)
+    s.dot(*p(-1, 2), BLUE, 6)
+    s.dot(*p(1, -2), BLUE, 6)
+    s.dot(*p(-2, -2), ORANGE, 6)
+    s.dot(*p(-3, -18), ORANGE, 6)
+    s.text(p(-1, 2)[0], p(0, 2)[1] - 14, t['hill'], bold=True)
+    s.text(p(1, -2)[0], p(0, -2)[1] + 26, t['hollow'], bold=True)
+    s.text(p(-2, -2)[0] + 12, p(0, -2)[1] + 24, t['same'], at='start', size=15)
+    s.text(p(-3, -18)[0] + 14, p(0, -18)[1] + 5, t['deep'], at='start', size=15)
+    s.save('03', lang, t['title3'])
+
+    # 4. C, D, E
+    s = Sheet(700, 270)
+    for x0, name, words in ((125, 'C', 'x³'), (350, 'D', 'x⁴'), (575, 'E', '−x⁴')):
+        p = lambda x, y, x0=x0: (x0 + 180 * x, 122 - 640 * y)
+        s.line(x0 - 100, 122, x0 + 100, 122, INK, 1.5)
+        s.curve(graph(p, lambda x, name=name: spot(name, x), -.5, .5, -1, 1), BLUE, 3.5)
+        s.dot(x0, 122, ORANGE, 6)
+        s.text(x0, 28, f'{name}: {words}', bold=True)
+        kind = {'C': 'shelf', 'D': 'hollow', 'E': 'hill'}[name]
+        s.text(x0, 258, t[kind])
+        s.text(x0 - 90, 142 if name != 'E' else 112, '−' + t['left'], GREY, size=13)
+        s.text(x0 + 90, 142 if name != 'E' else 112, t['left'], GREY, size=13)
+    s.save('04', lang, t['title4'])
+
+    # 5. rails
+    s = Sheet(700, 370)
+    x0, unit = 90, 1.75
+    for y0, soft in ((150, 0), (325, 1)):
+        s.arrow(x0, y0, 670, y0, GREY, 1.5, head=8)
+        s.arrow(x0, y0, x0, y0 - 115, GREY, 1.5, head=8)
+        s.text(x0 + 8, y0 - 116, t['bend'], at='start', size=15)
+        top = y0 - 75
+        s.text(x0 - 10, top + 5, f'1/{R}', GREY, at='end', size=14)
+        s.text(x0 - 10, y0 + 5, num(0), GREY, at='end', size=14)
+        s.line(x0, top, 650, top, PALE, 1.5)
+        a = 290
+        b = a + LONG * unit * soft
+        s.line(x0, y0, a, y0, BLUE, 5)
+        s.line(a, y0, b, top, ORANGE, 4)
+        s.line(b, top, 645, top, BLUE, 5)
+        s.text((x0 + a) / 2, y0 - 14, t['straight'], size=15)
+        s.text((b + 645) / 2, top - 14, t['circle'], size=15)
+        if soft:
+            s.text((a + b) / 2 + 26, y0 - 18, t['easy'], at='start', size=15)
+            s.size(a, y0 + 24, b, y0 + 24, '')
+            s.text(b + 12, y0 + 29, f'{LONG} m', at='start', size=15)
+        else:
+            s.text(a + 12, y0 - 32, t['jump'], at='start', size=15)
+    s.save('05', lang, t['title5'])
+
+    # 6. the road
+    s = Sheet(700, 260)
+    r = t['road']
+    boxes(s, [(12 + 240 * (i % 3), 12 + 146 * (i // 3), *r[i]) for i in range(6)], [(0, 1), (1, 2), (2, 3), (2, 4), (2, 5)])
+    s.save('06', lang, t['title6'])
+
+
+both(draw, TEXT)

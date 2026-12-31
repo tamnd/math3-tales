@@ -1,317 +1,186 @@
 ---
 title: Nhỏ hơn cả nhỏ
+form: 2
+quote: "Chưa ai dám chê tôi bé trước mặt tôi. Họ có tìm ra mặt tôi đâu."
+by: "Một con bọ chét, khi được hỏi về đường công danh"
 ---
 
-::: sofar
-**Chuyện đã qua.** Trưa mai chị bưu tá từ trên núi xuống. Sáu mươi cái cọc đã cưa xong, chiếc xe chở chúng đứng cạnh trường học và không nhúc nhích. Bây giờ phải đào sáu mươi cái hố trong tuyết, cái nào cũng phải chạm đất. Việc ấy có hai người vác xẻng đến Sắp Đến để làm. Một người cao, một người thấp, và họ đang cãi nhau.
+Từ tám giờ sáng Oliver đã sốt sắng giúp việc. Dưới bàn người sao chép có hai cái sọt giấy vụn, cả hai gần đầy, và cậu dọn luôn cả mặt bàn. Trên một bản vẽ nhỏ của nhà ga, cậu phủi đi mọi thứ mỏng hơn một milimét. Mười giờ, bác thợ vẽ tường từ nhà ga quay về. Như mọi lần, bác phóng bản vẽ lên một nghìn lần, rồi vẽ lên tường khúc tay vịn còn thiếu của cầu thang. Giờ thì tay vịn vẽ thấp hơn tay vịn thật cả một bề ngang bàn tay. Một cụ ông đã vịn vào đó, và sau đó cụ quay ra trách bức tường.
+
+Bản vẽ ấy chỉ rộng một milimét, tính từ cây đinh ra mép. Ở mép, Oliver đã bỏ đi một mảnh bằng một phần mười milimét. Lên tường, một milimét thành một mét, và một phần mười ấy thành mười xentimét.
+
+Thế nhưng ngày nào người sao chép cũng vứt đi vài mảnh mà có ai kêu ca gì. Một thứ phải nhỏ tới mức nào thì mới bỏ đi được?
+
+## Nhỏ so với cái gì?
+
+So với bàn tay, một phần mười milimét là nhỏ. So với một milimét thì nó là một phần mười, và phóng to bao nhiêu nó vẫn cứ là một phần mười. Vậy nhìn riêng một mảnh thì không biết được nó có nhỏ hay không. Phải nói rõ là so với cái gì. Với một bản chép, thứ đem ra so là khoảng cách tới cây đinh. Gọi khoảng cách ấy là $h$, tính bằng mét.
+
+Người sao chép đem ba mảnh ra thử. Mảnh thứ nhất là của Oliver, bằng một phần mười $h$. Mảnh thứ hai là $h^2$. Mảnh thứ ba là $100h^2$, trông đáng ngại hơn cả. Bà tiến lại cây đinh mỗi lúc một gần, và lần nào cũng phóng bản vẽ lên cho tới khi $h$ dài đúng một mét trên tường. Lúc ấy mỗi mảnh dài bao nhiêu?
+
+| Khoảng cách $h$ | $h/10$ trên tường | $h^2$ trên tường | $100h^2$ trên tường |
+|---|---:|---:|---:|
+| 0,1 | 10 cm | 10 cm | 10 m |
+| 0,01 | 10 cm | 1 cm | 1 m |
+| 0,001 | 10 cm | 1 mm | 10 cm |
+| 0,0001 | 10 cm | 0,1 mm | 1 cm |
+| 0,00001 | 10 cm | 0,01 mm | 1 mm |
+
+Oliver tưởng mảnh thứ ba sẽ làm hỏng mọi bức tường. Lúc đầu thì đúng thế, nó vươn qua cả mái nhà ga. Nhưng lại gần mười lần thì nó ngắn đi mười lần, và cứ vậy mãi. Còn một phần mười của cậu thì vẫn y nguyên.
+
+![Hình 1. Ba mảnh trên tường, ở năm khoảng cách. Mỗi nấc của thang đo là mười lần. Hai mảnh nhỏ dần mãi, còn mảnh một phần mười đứng yên.](figs/01-vi.svg)
+
+## Hai cái sọt
+
+Vậy điều cần hỏi là chuyện xảy ra trên đường tới cây đinh, chứ không phải ở riêng một khoảng cách nào. Đây là một ván cược, giống các ván cược ở Chương 3. Một người nêu ra một phần của $h$, bé đến đâu cũng được. Người kia phải đáp lại bằng một khoảng cách, và từ đó vào tới cây đinh, mảnh không được vượt quá phần đã nêu.
+
+Oliver nêu một phần trăm. Với $h^2$, người sao chép đáp $h=0{,}01$, vì từ đó trở vào, $h\cdot h$ nhiều nhất là một phần trăm của $h$. Với $100h^2$, bà đáp $h=0{,}0001$. Cậu nêu một phần nghìn, bà lại gần thêm mười lần. Cậu nêu phần nào bà cũng có lời đáp. Nhưng với $h/10$ thì mới tới một phần hai mươi bà đã thua. Một phần mười lớn hơn một phần hai mươi, ở khoảng cách nào cũng thế.
+
+| Phần Oliver nêu | Lời đáp cho $h^2$ | Lời đáp cho $100h^2$ | Lời đáp cho $h/10$ |
+|---|---:|---:|---|
+| một phần mười | 0,1 | 0,001 | khoảng cách nào cũng được |
+| một phần trăm | 0,01 | 0,0001 | không có |
+| một phần nghìn | 0,001 | 0,00001 | không có |
+
+Thứ tự ở đây rất quan trọng. Phải nêu phần trước, rồi mới đáp khoảng cách. Nếu người sao chép phải đi trước thì cả $h^2$ cũng thua, vì khoảng cách đã cố định thì thể nào cũng có một phần quá nhỏ đối với nó.
+
+Mảnh nào giúp người sao chép thắng mọi ván cược như thế thì gọi là **o nhỏ của $h$**, viết là $o(h)$. Nó vào sọt bên trái, và khi vẽ vạch dốc ta được phép bỏ những gì nằm trong sọt này. Sọt bên phải đựng những mảnh mà ở gần cây đinh không vượt quá một số cố định nhân với $h$. Đó là **O lớn của $h$**, viết là $O(h)$. Một mảnh như $h/10$, hay như $7h$, thuộc về sọt này. Chúng cũng nhỏ, nhưng chỉ nhỏ như chính $h$, và ta còn cần tới chúng. (Thứ gì được vào sọt trái thì cũng có quyền vào sọt phải. Người sao chép phân loại kỹ nên không để lẫn.)
+
+Oliver đã bỏ mảnh một phần mười của mình vào nhầm sọt.
+
+![Hình 2. Hai cái sọt. Bên trái là những mảnh mà trên đường tới cây đinh sẽ nhỏ hơn mọi phần của h. Bên phải là những mảnh luôn giữ một phần của h.](figs/02-vi.svg)
+
+::: {.verse}
+**Đứng cạnh con bò**
+
+| Bọ chét nhỏ hơn mèo,
+|     Mèo lại nhỏ hơn bò.
+| Đứng một mình, ai biết
+|     Là nhỏ hay là to?
+|
+| Dắt cả hai cùng bước
+|     Tới cây đinh, so mãi.
+| Kẻ teo dần thì vứt,
+|     Kẻ không teo, giữ lại.
 :::
 
-Tám giờ sáng thứ Sáu, cạnh cổng trên có một cái hố, mà mới được nửa cái.
+## Tên một loại, không phải một số
 
-Bên trái hố là người cao, bên phải là người thấp. Cả hai đứng khoanh tay.
+Nhãn trên sọt ghi $o(h)$, và người ta dễ muốn tính với nó như với một con số. Oliver thử viết $o(h)-o(h)=0$. Người sao chép lấy trong sọt ra $h^2$, rồi $h^3$, và bảo cậu trừ đi. Còn lại $h^2-h^3$, đâu phải số $0$.
 
-"Nửa trên khó hơn," người cao nói. "Tôi phải cúi gập cả người."
+Ký hiệu $o(h)$ là tên của một loại, giống như "một cái mũ". Viết "cái này là $o(h)$" nghĩa là: cái này thuộc loại ấy. Hai mảnh trong sọt có thể khác nhau, nhưng hiệu của chúng lại rơi vào chính sọt đó. Có mấy quy tắc, và mỗi quy tắc là một ván cược đã thắng:
 
-"Nửa dưới khó hơn," người thấp nói. "Tôi phải hất tuyết qua đầu."
+- **Cộng.** Nếu mỗi mảnh không vượt quá một nửa phần đã nêu thì cả hai gộp lại không vượt quá phần ấy. Vậy $o(h)+o(h)$ vẫn là $o(h)$, và phép trừ cũng thế.
+- **Nhân với một số cố định.** $100h^2$ đã cho thấy điều này. Chỉ cần lại gần hơn.
+- **Nhân với nhau.** Một mảnh nhỏ hơn mọi phần của $h$, đem nhân với $h$, thì nhỏ hơn mọi phần của $h^2$. Vậy $h^2$ cũng có một cái sọt riêng, gọi là $o(h^2)$, $h^3$ cũng có, và cứ thế tiếp. $h^3$ nằm trong sọt $o(h^2)$, còn chính $h^2$ thì không.
+- **Chia.** Không được chia mảnh nọ trong sọt cho mảnh kia. $h^2$ và $h^3$ đều ở trong sọt đầu tiên, nhưng $\frac{h^2}{h^3}=\frac1h$ lại lớn vô hạn khi tới gần cây đinh. Còn chia cho một lũy thừa đã biết thì được. Một mảnh trong sọt $o(h^2)$, đem chia cho $h^2$, sẽ về $0$ khi tới gần cây đinh, vì ván cược nói đúng điều ấy.
 
-"Sao mỗi bác không đào cả cái hố ạ?" Alice hỏi. "Một bác đào cái thứ nhất, bác kia đào cái thứ hai, rồi cứ thế."
+## Vạch dốc để sót lại gì
 
-Họ nhìn cô rất kính nể. Trong năm phút chỉ thấy tuyết bay. Rồi lại yên.
+Đến đây chữ "tiếp tuyến" có một nghĩa rất rõ. Chiếc loa kèn $e^h$ với cây đinh tại $0$ có vạch dốc $1+h$. Bên cạnh đó Alice kẻ một đường thẳng khác qua cây đinh, đường $1+1{,}1h$, trông cũng khéo không kém. Cô xem cái mà mỗi đường để sót lại bằng mấy phần của $h$.
 
-"Hố của anh ta nông hơn," người cao nói. "Mặt tuyết thì phẳng, còn đất thì đi lên. Vậy hố sau bao giờ cũng nông hơn hố trước. Mà tôi toàn phải đào hố dưới."
+| $h$ | $e^h-(1+h)$ | bằng mấy phần của $h$ | với đường $1+1{,}1h$ |
+|---|---:|---:|---:|
+| 0,1 | 0,00517 | 0,0517 | −0,0483 |
+| 0,01 | 0,0000502 | 0,0050 | −0,0950 |
+| 0,001 | 0,0000005 | 0,0005 | −0,0995 |
 
-"Nhưng tuyết trên ấy nặng hơn," người thấp nói. "Gió nén nó lại. Mà tôi toàn phải đào hố trên." Bác đặt xẻng xuống. "Tiền công thì như nhau."
+Tại $h=0{,}1$, đường kẻ sai còn sát hơn một chút. Nhưng phần sót của nó cứ ở quanh một phần mười mãi, còn phần sót của vạch dốc thì teo đi. Một đường cong có đạo hàm ở cây đinh đúng khi có một đường thẳng qua cây đinh chỉ để sót $o(h)$. Đường thẳng như thế không bao giờ có quá một, và nó chính là tiếp tuyến.
 
-Người cao cũng đặt xẻng xuống.
+![Hình 3. Cái mà hai đường thẳng để sót lại, so với h. Tại 0,1 đường kẻ sai còn sát hơn. Đến cây đinh thì chỉ có vạch dốc về tới số 0.](figs/03-vi.svg)
 
-"Thế thì đây là một vụ án," bác thư ký nói. Bác chỉ ra xem thôi, thế mà đã tìm tờ khai. "Chưa có phán quyết thì không ai được đào."
+Các bản chép tốt hơn thì để sót ít hơn. Truyện thứ hai của chương đã tìm ra rằng $T_2$ sai nhiều nhất $\frac{Mh^3}{6}$, với $M$ là một cái trần của đạo hàm cấp ba. So với $h^2$, đó là nhiều nhất $\frac{Mh}6$ phần, và số này dần về $0$. Vậy $T_2$ để sót $o(h^2)$, và cũng theo cách ấy $T_n$ để sót $o(h^n)$. Điều này còn đúng cả khi không có cái trần nào, miễn là các con số dưới cây đinh tồn tại. Phần bí mật ở cuối truyện có phác qua lý do.
 
-Lúc ấy là tám giờ mười lăm. Chưa đầy hai mươi tám tiếng nữa, chị bưu tá sẽ bước ra khỏi lều.
+Đừng lẫn chuyện này với lời hứa. Lời hứa nói: ở chỗ này, sai nhiều nhất ngần này. Còn cái sọt thì không ghi con số nào. Nó nói về điều xảy ra trên đường tới cây đinh, còn ở một khoảng cách cho trước thì nó không nói gì. Bác thợ vẽ tường cần lời hứa. Còn người sao chép dùng cái sọt để tìm bản chép mà đỡ tốn công, như ngay buổi chiều hôm đó.
 
-## Câu hỏi trong hộp
+## Cái chuông
 
-Cửa sổ của thẩm phán Jolumm nằm trên vòm cổng dưới, và dưới vòm ấy lúc nào cũng có gió lùa. Vì thế ông thợ bánh đứng ở đấy. Ông đã quét chỗ đường đổ lại, và bây giờ ông đổ nó qua ba cái rây treo cái nọ dưới cái kia. Cái thứ nhất giữ lại những cục, cái tiếp theo giữ lại những hạt. Cái gì lọt qua cả ba là bụi, và gió cuốn nó đi.
+Hai giờ chiều, bác thợ đúc chuông đến đặt hàng. Đường viền của cái chuông mới là $\frac1{1+x^2}$, cây đinh ở đỉnh chuông. Bác cần các con số dưới cây đinh, tới số thứ tư, và cần trước giờ uống trà. Alice bắt tay tính đạo hàm. Các đạo hàm cứ dài thêm mãi, và đạo hàm cấp bốn là
 
-Cái hộp thiếc thả xuống trên sợi dây. Trong hộp có một mẩu giấy.
+$$\frac{24\,(5x^4-10x^2+1)}{(1+x^2)^5},$$
 
-> *Hố của ai khó đào hơn, hố dưới hay hố trên? Không được đào thử. Tôi muốn một lý lẽ. J.*
+ngốn của cô hết một tờ giấy và gần hết lòng kiên nhẫn.
 
-"Phải tính chỗ tuyết xúc ra," Alice nói. "Hố sâu bao nhiêu, nhân với tuyết nặng bao nhiêu."
+Người sao chép chỉ cần một dòng. Cầu trượt trong truyện đầu có một bản chép mà bà đã thuộc, $\frac1{1-u}=1+u+u^2+\frac{u^3}{1-u}$. Bà đặt $-x^2$ vào chỗ của $u$:
 
-Người sao chép đã mang theo hai góc giấy. "Độ sâu thì dễ. Mặt tuyết cao hơn ngưỡng cổng một mét rưỡi, còn đất là con đường. Lấy một số hạng thì được một rưỡi trừ $x$. Còn đây là độ nặng. Tính bằng trăm ki-lô-gam, cho mỗi mét hố."
+$$\frac1{1+x^2}=1-x^2+x^4-\frac{x^6}{1+x^2}.$$
 
-Trên góc giấy thứ hai ghi 1, 1, 2.
+Mảnh cuối nhiều nhất là $x^6$. So với $x^4$, nó nhiều nhất là $x^2$ phần, vậy nó vào sọt $o(x^4)$. Còn lại $1-x^2+x^4$, một đa thức bậc bốn. Nó chỉ lệch cái chuông một mảnh nằm trong sọt $o(x^4)$.
 
-"Một, với $x$, với $x\cdot x$," Oliver nói. Bây giờ thì số hai tự rơi ra, cậu không cần nghĩ. Cậu lật góc giấy lại. "Không có con dấu."
+Nhưng đó có phải là bản chép $T_4$ không? Biết đâu còn một đa thức nữa cũng tốt như thế mà mang những con số khác. Không có đâu, và lý do thì ngắn. Giả sử hai đa thức bậc không quá hai cùng lệch một đường cong có $o(h^2)$. Khi đó hiệu của chúng, $a+bh+ch^2$, cũng nằm trong sọt $o(h^2)$. Lại gần cây đinh, hiệu này tiến dần tới $a$, vậy $a$ phải bằng $0$. Phần còn lại, đem chia cho $h^2$, là $\frac bh+c$. Nếu $b$ khác $0$ thì số ấy lớn lên mãi, vậy $b=0$. Lúc này số ấy bằng $c$ ở mọi khoảng cách, nên $c=0$ nốt. Hai đa thức là một. Với bậc bốn, ta chỉ cần làm thêm hai bước như vậy.
 
-"Không có. Bác gác đêm cân tuyết ở cổng, rồi không đi xa hơn, vì bác ấy đi dép trong nhà. Tầng ba thì chưa ai hứa gì cả." Bà Quilsev có vẻ không vui. "Tờ này ta không ký được."
+Vậy tìm ra bản chép bằng cách nào cũng được. Nếu nó có bậc không quá $n$ và chỉ để sót $o(x^n)$ thì nó là $T_n$. Con số thứ $k$ ở cây đinh bằng $k!$ nhân với hệ số của lũy thừa $k$, nên dưới cây đinh của cái chuông có $1,\,0,\,-2,\,0,\,24$. Alice đặt $x=0$ vào phân số dài của mình và cũng được $24$.
 
-"Mình đâu cần đúng hẳn ạ," Oliver nói. "Mình chỉ muốn biết lúc bắt đầu đi thì nó tăng hay giảm. Vậy cứ tính ở gần cổng, và cái gì nhỏ thì vứt đi."
+![Hình 4. Cái chuông màu xám và bản chép của nó, tìm ra mà không cần một đạo hàm nào.](figs/04-vi.svg)
 
-Trên đầu họ, một cánh cửa sổ mở ra.
+Cũng theo cách ấy, ta nhân được hai bản chép với nhau. Muốn chép $\frac{\sqrt{1+x}}{1-x}$ tới $x^2$, lấy bản chép của đường căn và bản chép của cầu trượt, nhân từng mảnh bên này với từng mảnh bên kia, rồi bỏ mọi thứ có $x^3$ hoặc lũy thừa cao hơn.
 
-"Thế nào là nhỏ?" bà thẩm phán hỏi.
+![Hình 5. Tích của hai bản chép. Các ô màu xám vào sọt. Các ô có màu cho 1, rồi ba phần hai x, rồi mười một phần tám x bình phương.](figs/05-vi.svg)
 
-## Gỉ sắt và dằm gỗ
+$$\frac{\sqrt{1+x}}{1-x}=1+\frac32x+\frac{11}8x^2+o(x^2).$$
 
-Người giúp họ lại là ông Edmund, và ông không cố ý. Mấy cái xẻng là của ông. Ông cho thuê theo từng nửa giờ, và vừa nộp hoá đơn. Cuối hoá đơn còn hai khoản, tính bằng ki-lô-gam, cho cái hố ở chỗ $x$.
+Cái sọt còn giúp được cả khi máy tính bỏ cuộc. Gần $0$, phân số $\frac{\sqrt{1+x}-1-\frac x2}{x^2}$ đi về đâu? Tại $x=0{,}00001$, máy tính có mười chữ số sau dấu phẩy trả lời $0$, vì tử số chỉ cỡ $-0{,}0000000000125$ và đã rơi khỏi màn hình. Bản chép của đường căn thì cho biết tử số là $-\frac{x^2}8+o(x^2)$. Giờ ta chia cho $x^2$, một lũy thừa đã biết. Phần đầu cho $-\frac18$, phần trong sọt về $0$, vậy phân số tiến dần tới $-\frac18$.
 
-> *Gỉ sắt:* $\frac{1}{1000}\,x^2$
->
-> *Dằm gỗ:* $1000\,x^3$
+Nước còn chưa sôi, bác thợ đúc chuông đã có đủ năm con số. Tối đến, người sao chép nhóm lò bằng giấy trong sọt bên trái. Lần này trong sọt chẳng có gì khiến ai phải tiếc.
 
-"Đúng thứ tôi cần," bà thẩm phán nói. "Ở gần cổng, một trong hai khoản nhỏ đến mức không ai phải nhắc tới, kể cả khi đặt nó cạnh $x^2$. Gạch khoản ấy đi. Khoản kia thì trả tiền."
+## Con đường đã đi
 
-Oliver đã gạch chỗ gỉ sắt rồi. "Có một *phần nghìn*," cậu nói. "Còn khoản kia là một *nghìn* cơ mà."
+![Hình 6. Đường đi của truyện này. Từ ván cược sinh ra hai cái sọt, và sọt bên trái có ba cách dùng.](figs/06-vi.svg)
 
-"Ở chỗ nào?" bà thẩm phán hỏi.
+::: {.verse}
+**Hai cái mũ**
 
-"Ở..." Oliver nói. Cậu ngừng lại. "Ở chỗ cách một dây ạ. Ở đấy gỉ là một phần nghìn, dằm là một nghìn."
-
-"Tôi bảo là gần cổng."
-
-Cậu đi lại gần hơn, trên mặt sau tờ hoá đơn.
-
-| Chỗ | Gỉ sắt | Dằm gỗ |
-|---|---|---|
-| 1 | 0,001 | 1.000 |
-| 0,1 | 0,00001 | 1 |
-| 0,01 | 0,0000001 | 0,001 |
-| 0,001 | 0,000000001 | 0,000001 |
-
-"Dằm vẫn nhiều hơn," cậu nói. "Chỗ nào cũng thế."
-
-"Nhưng anh xem nó tụt kìa," Alice nói. "Cứ lại gần gấp mười thì gỉ mất hai số không. Còn dằm mất *ba*."
-
-Ông thợ bánh cũng ngừng tay. Có lúc nào một phần nghìn lại nhiều hơn một nghìn không? Nếu có thì ở chỗ nào? Bạn viết tiếp cái bảng rồi hẵng đọc tiếp.
-
-## Bà nói trước, rồi đến cháu
-
-"Ở một phần triệu," Oliver nói. Tai cậu đỏ lên. "Ở đấy thì bằng nhau. Một phần triệu của một dây. Mảnh hơn cả sợi tóc."
-
-"Gần hơn nữa thì sao?"
-
-"Gần hơn nữa thì gỉ nhiều hơn ạ." Cậu viết ra, và đúng thế thật. "Rồi cứ thế mãi, vào đến tận trong cùng. Dằm không bao giờ đuổi kịp nữa." Cậu nhìn con số một nghìn như thể nó vừa nói dối cậu. "Số đứng trước to bao nhiêu cũng mặc! Cứ lại đủ gần là nó thua. Cái đáng kể là có bao nhiêu chữ $x$. Cháu gạch nhầm rồi."
-
-"Vậy cháu nói lại cho tôi ghi được vào sổ," bà thẩm phán bảo.
-
-Oliver nghĩ rất lâu.
-
-"Ở trong ấy thì cái gì cũng nhỏ," cuối cùng cậu nói. "Nên cháu không hỏi dằm nhỏ bao nhiêu. Cháu hỏi nó nhỏ bao nhiêu *khi đặt cạnh* $x^2$. Tức là cháu chia."
-
-$$\frac{1000\,x^3}{x^2}=1000\,x\qquad\qquad\frac{\frac{1}{1000}\,x^2}{x^2}=\frac{1}{1000}$$
-
-"Dằm thì về không, kể cả khi đặt cạnh $x^2$. Gỉ thì không về. Lúc nào nó cũng là một phần nghìn, cháu lại gần mấy cũng vậy."
-
-"Về không," bà thẩm phán nói. "Sát số không đến đâu? Tôi muốn nó dưới một phần trăm của $x^2$."
-
-"Vậy bà đứng gần hơn một phần trăm nghìn dây ạ."
-
-"Dưới một phần triệu."
-
-"Gần hơn một phần nghìn triệu."
-
-Cái hộp thả xuống. Trong hộp có một mẩu giấy, và trên giấy không có số nào, chỉ có một chữ cong cong.
-
-*ε*
-
-"Đây là số mấy ạ?" Oliver hỏi.
-
-"Là số mà tuần sau tôi mới nghĩ ra," bà thẩm phán nói. "Nó lớn hơn không. Ngoài ra tôi không nói gì thêm."
-
-Oliver bắt đầu cười.
-
-"Vậy bà đứng gần hơn *một phần nghìn của nó*," cậu nói. "Bà nói trước, rồi đến cháu. Bà nói số nào cháu cũng có chỗ."
-
-"Còn với gỉ sắt?"
-
-"Thì cháu thua. Bà chỉ cần nói nửa phần nghìn, là cháu lại gần mấy cũng vô ích."
-
-"Chấp nhận," bà thẩm phán nói, giọng gần như vui. "Dằm gỗ thì gạch. Gỉ sắt thì trả tiền."
-
-Với cái hố ở cọc thứ nhất, đó là một phần trăm gam. Bác thư ký cân nó bằng cái cân thư, và ông Edmund ký nhận.
-
-![Hình 1. Sáng thứ Sáu dưới vòm cổng. Bên trên là ô cửa sổ, bên trái là vụ án, bên phải là chỗ đường. Cái gì ở lại trên rây là còn tuỳ cái rây.](figs/1-court.svg)
-
-## Cái gì lọt qua
-
-"Chỗ tôi cũng thế," ông thợ bánh nói, và gõ vào cái rây giữa. "Cái gì nằm lại trên rây là bánh. Cái gì lọt qua là vụn."
-
-"Đúng rồi!" Oliver nói. "Cái rây có lỗ rộng $x^2$. Gỉ thì nằm lại. Nó bé tí, nhưng nó nằm lại. Còn dằm thì lọt."
-
-"Có điều cái rây này càng lại gần thì càng mau," Alice nói. "Cái gì cũng co lại, lỗ rây cũng thế. Vụn là thứ co *nhanh hơn lỗ rây*."
-
-Thế là họ có một từ. Cái gì đặt cạnh $x^2$ mà vẫn về không thì họ gọi là *vụn của* $x^2$.
-
-"Hai hạt vụn gộp lại vẫn là vụn," Oliver nói. "Bà thẩm phán nói một số, thì cháu chia đôi, mỗi hạt một nửa."
-
-"Mười hạt cũng thế," ông thợ bánh nói. Việc này thì ông rành.
-
-"Còn vụn nhân với một cái không lớn mãi lên thì cũng là vụn. Tuyết nặng nhiều nhất gấp đôi thì cháu lại lấy một nửa số ấy." Cậu xoa hai tay. "Giờ cháu nhân đây."
-
-$$\begin{gathered}\text{độ sâu}=\tfrac32-x+\text{vụn}\\ \text{độ nặng}=1+x+x^2+\text{vụn}\end{gathered}$$
-
-Mỗi miếng ở trên phải nhân với từng miếng ở dưới. Nhưng miếng nào dính tới vụn thì lọt hết, và $x\cdot x^2$ cũng lọt. Trên rây còn lại:
-
-$$\text{tuyết}=\tfrac32+\tfrac12\,x+\tfrac12\,x^2+\text{vụn}$$
-
-"Nó tăng," Alice nói. "Hố trên lúc nào cũng nặng hơn. Ở cổng là một trăm năm mươi ki-lô-gam, ở cọc thứ nhất là một trăm năm mươi lăm rưỡi."
-
-Người thấp cao lên được một chút.
-
-Người sao chép đã cầm bút chì. "Một rưỡi, một nửa, và độ cong là một," bà lẩm bẩm. "Cháu vừa làm cho ta một góc giấy mới, của một đường cong chưa ai vẽ bao giờ. Mà không phải xuống cầu thang lần nào. Thế sai nhiều nhất bao nhiêu?"
-
-"Không có số ấy ạ," Oliver nói.
-
-Dưới vòm cổng, mấy người hít vào một hơi.
-
-"Ý cháu là cháu không *nói* ra được. Không có con dấu mà. Cháu biết là có một chỗ, từ đó trở vào thì đúng. Nhưng cháu không biết là chỗ nào."
-
-"Thế thì đâu phải chữ ký," bà Quilsev nói.
-
-"Vâng," Oliver nói. "Nó chỉ đúng thôi ạ."
-
-"Nó cho tôi biết cuối cùng ai thắng," bà thẩm phán nói. "Nó không cho tôi biết một cái cọc phải dài bao nhiêu. Hai thứ ấy tôi sẽ cất vào hai ngăn khác nhau. Ở gần cổng thì hố trên khó hơn. Chấp nhận. Còn *gần* là đến đâu thì ở đây không ai nói được, vậy từ giờ trở đi trả công theo cân. Trong tiệm bánh có cân."
-
-Người cao và người thấp nhìn nhau. Rồi họ chạy.
-
-![Hình 2. Gỉ sắt và dằm gỗ. Mỗi bước sang trái là lại gần cổng gấp mười lần, mỗi bước xuống là nhỏ đi một nghìn lần. Ở một phần triệu, hai thứ bằng nhau. Sau đó thì con số một nghìn đã thua.](figs/2-cross.svg)
-
-## Hai xăng-ti-mét
-
-Mười một giờ, người thấp quay lại. Người bác bốc hơi.
-
-"Hoá đơn ghi là một rưỡi trừ $x$," bác nói. "Ở cọc thứ năm thì là một mét. Tôi đào đến đất, thì được một mét hai xăng-ti-mét. Tôi muốn lấy công cả hai xăng-ti-mét ấy. Các hố khác cũng thế, mỗi hố thừa bao nhiêu thì tính bấy nhiêu."
-
-"Đấy là phần chênh giữa $x$ và con đường," Oliver nói. "Con đường là $x$ với một ít vụn của $x^2$. Vậy $x$ trừ con đường là $x$ trừ $x$, là không, với một ít vụn. Mà vụn thì vứt. Vậy là không có gì ạ."
-
-"Cái lưng tôi nói khác," người thấp bảo.
-
-Oliver nhìn con số không của mình. Nó chẳng sai chỗ nào, và cũng chẳng dùng được vào việc gì.
-
-Alice thì nhìn lên ba cái rây. Cái thứ nhất đã trống. Trên cái tiếp theo có một đống trắng.
-
-"Anh lấy cái rây thưa rồi," cô nói. "Nó trống, đúng thế. Nhưng đâu phải vì thế mà không có đường." Cô kéo cái rây bên dưới ra. "Bác ấy muốn biết trên cái *này* có gì. Vậy cái gì đáng lẽ nằm lại ở đây thì anh chưa được vứt. Phải lấy thêm một số hạng."
-
-Thêm một số hạng thì trong ngăn kéo của bà Quilsev có sẵn, vì hôm thứ Hai họ đã viết những bảy.
-
-$$x-\text{con đường}=\tfrac16\,x^3+\text{vụn của }x^3$$
-
-"Một phần sáu!" Oliver nói. "Lỗ rộng $x^2$ thì chẳng thấy gì. Lỗ rộng $x^3$ thì còn lại một phần sáu, lúc nào cũng một phần sáu." Cậu chưa tin hẳn, nên cậu chia thử.
-
-| Chỗ | $(x-\text{con đường}):x^3$ |
-|---|---|
-| 1 | 0,1585 |
-| 0,5 | 0,1646 |
-| 0,1 | 0,16658 |
-
-"Ở cọc thứ năm là hai xăng-ti-mét," cậu bảo người thấp. "Còn ở cọc thứ nhất là một phần sáu mi-li-mét."
-
-"Chỗ ấy tôi biếu," người thấp nói.
-
-"Hỏi xem sẽ chia cho cái gì đã," Oliver viết lên mu bàn tay. "*Rồi* mới vứt."
-
-::: {.play #through-the-sieve}
-![](figs/play-still.svg)
-
-**Vụn hay bánh?** Bạn nhận một thứ bé tí và một cái rây. Bạn đi lại gần cổng, mỗi bước gần hơn mười lần. Lỗ rây nhỏ đi, và thứ kia cũng nhỏ đi. Cuối cùng nó có lọt qua không, hay lúc nào cũng còn lại một ít? Chơi trên giấy thì bạn lấy $x^3+\frac{1}{100}x^2$ và lỗ rây $x^2$, rồi chia ở các chỗ 1; 0,1; 0,01 và 0,001.
+| Mũ trừ mũ hẳn là không,
+| Oliver tính trong lòng chắc ăn.
+| Mũ kia bằng nỉ có vằn,
+| Mũ này bằng cói, chẳng ăn nhập gì.
+| Nhỏ mà trừ nhỏ, có khi
+| Vẫn còn chút nhỏ, nhớ ghi điều này:
+| Cộng, trừ, nhân, cứ thẳng tay,
+| Chia nhau thì chớ, có ngày to ra.
 :::
+
+Dưới đáy sọt còn sót một mẩu giấy, và Oliver kịp giơ nó lên soi trước khi nó vào lò. Độ cao bằng 0, độ dốc bằng 0, độ uốn bằng 0, cứ thế cho tới mép giấy. Vứt nó đi thì có vẻ chẳng mất gì. Nhưng một mẩu giấy toàn số 0 liệu có thể thuộc về một đường cong không hề phẳng?
 
 ## Bí mật toán học
 
-> **O nhỏ.** Khi $x\to a$, ta viết $f(x)=o\big((x-a)^n\big)$ và đọc là "$f$ là o nhỏ của $(x-a)^n$", nếu $\frac{f(x)}{(x-a)^n}$ tiến tới 0. Viết đầy đủ: với mỗi $\varepsilon>0$ có một $\delta>0$ sao cho $|f(x)|\le\varepsilon\,|x-a|^n$ với mọi $x$ mà $0<|x-a|<\delta$.
-
-Đó chính là cuộc đánh cược dưới ô cửa sổ. Bà thẩm phán nói $\varepsilon$, và Oliver đáp bằng $\delta$. Nếu thương ấy chỉ không vượt quá một con số cố định, ta viết chữ O lớn. Vậy gỉ sắt là $O(x^2)$ nhưng không phải $o(x^2)$. Dằm gỗ thì là cả hai.
-
-> **Định lý Taylor với phần dư Peano.** Giả sử $f$ khả vi $n-1$ lần ở gần $a$, và $f^{(n)}(a)$ tồn tại. Khi đó $f(x)=T_n(x)+o\big((x-a)^n\big)$ khi $x\to a$.
+> **o nhỏ.** $f(x)=o(g(x))$ khi $x\to a$ nghĩa là: với mỗi $\varepsilon>0$ có một $\delta>0$ sao cho $|f(x)|\le\varepsilon|g(x)|$ hễ $0<|x-a|<\delta$.
 >
-> Và $T_n$ là đa thức duy nhất bậc không quá $n$ làm được điều ấy.
+> **O lớn.** $f(x)=O(g(x))$ khi $x\to a$ nghĩa là: có $C>0$ và $\delta>0$ sao cho $|f(x)|\le C|g(x)|$ hễ $0<|x-a|<\delta$.
+>
+> **Định lý Taylor với phần dư Peano.** Cho $n\ge1$, $f$ có đạo hàm đến cấp $n-1$ trên một khoảng mở chứa $a$, và $f^{(n)}(a)$ tồn tại. Khi đó $f(x)=T_n(x)+o\big((x-a)^n\big)$ khi $x\to a$.
+>
+> **Chỉ có một.** Nếu thêm vào đó $p$ là đa thức bậc không quá $n$ và $f(x)=p(x)+o\big((x-a)^n\big)$ thì $p=T_n$.
 
-Muốn có chữ ký như trong truyện 9.2 thì phải có con dấu, và ta được một con số. Ở đây chỉ cần góc giấy, và ta chỉ được một ít vụn.
+Sách giáo khoa cũng gọi $o(g)$ là vô cùng bé bậc cao hơn $g$. Nói bằng lời: $\varepsilon$ là phần mà Oliver nêu, còn $\delta$ là khoảng cách mà người sao chép đáp. Dấu $=$ ở đây chỉ đọc từ trái sang phải, nghĩa là "thuộc loại".
 
-Nếu hai bản sao chỉ chênh nhau một ít vụn thì chúng là một, vì nếu khác thật thì hiệu của chúng có một số hạng đầu tiên, và số hạng ấy sẽ nằm lại trên rây. Vậy ta được phép nhân các bản sao với nhau, vứt vụn đi, và kết quả đúng là *bản sao* cần tìm. Cứ thế, từ $\sqrt{1+x}=1+\frac12x-\frac18x^2+o(x^2)$ và $\frac1{1-x}=1+x+x^2+o(x^2)$, không phải tính thêm đạo hàm nào, ta được:
+Ý của định lý Peano với $n=2$: gọi phần sai là $R=f-T_2$. Độ dốc $R'$ của nó chính là phần mà vạch dốc của $f'$ để sót lại, vậy nó là $o(h)$. Do đó trên quãng ngắn tới cây đinh, $|R'|$ nhiều nhất là $\varepsilon|h|$, và theo định lý giá trị trung bình, $|R|$ nhiều nhất là $\varepsilon|h|\cdot|h|$. Cũng theo cách ấy ta leo từ mỗi $n$ lên số kế tiếp.
 
-$$\frac{\sqrt{1+x}}{1-x}=1+\tfrac32\,x+\tfrac{11}{8}\,x^2+o(x^2)$$
+## Sổ tay của Alice
 
-## Câu đố
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Nhỏ là nhỏ so với một thứ khác | Tay vịn trên tường nhà ga | Hỏi nó chiếm phần nào rồi hãy vứt |
+| $o(h)$ là ván cược cho mọi phần | $100h^2$ vượt mái nhà, rồi chỉ còn một milimét | Biết gần cây đinh được bỏ gì |
+| $o$ là tên một loại | Mũ trừ mũ | Cộng và nhân, nhưng không chia mảnh nọ cho mảnh kia |
+| Vạch dốc chỉ để sót $o(h)$ | Phần sót teo dần | Nhận ra tiếp tuyến giữa mọi đường thẳng |
+| Chỉ có một bản chép | Cái chuông trước giờ uống trà | Tìm $T_n$ mà không cần đạo hàm |
 
-1. $x^2\sin\frac1x$ có phải là vụn của $x$ không? Có phải là vụn của $x^2$ không?
-2. Khi $x\to0$ thì $\dfrac{\sqrt{1+x}-1-\frac x2}{x^2}$ tiến tới đâu?
-3. Viết góc giấy (độ cao, độ dốc, độ cong) của $\dfrac{(1+x)^2}{1-x}$ tại 0 mà không tính đạo hàm nào.
+## Thử nghĩ xem
 
-::: answers
-**1.** Của $x$ thì phải: chia cho $x$ được $x\sin\frac1x$, nhiều nhất là $|x|$. Của $x^2$ thì không: khi ấy còn lại $\sin\frac1x$, và nó cứ lên xuống mãi giữa −1 và 1. Nhưng nó là $O(x^2)$. **2.** Tới $-\frac18$. Ở trên chỉ có $-\frac18x^2$ với một ít vụn của $x^2$. **3.** $(1+2x+x^2)(1+x+x^2+\text{vụn})=1+3x+4x^2+\text{vụn}$. Vậy độ cao là 1, độ dốc là 3, độ cong là $2\cdot4=8$.
+1. $5h^2+h^3$ thuộc về sọt nào, và $3h+h^2$ thuộc về sọt nào?
+2. Tìm $T_2$ của $\frac{(1+x)^2}{1-x}$ với cây đinh tại $0$ mà không tính đạo hàm.
+3. Oliver bảo: "Phần sai là $o(h)$, mà $h$ là một phần mười, vậy phần sai nhỏ hơn một phần trăm." Cậu sai ở đâu?
+
+::: {.answers}
+**Lời giải.** 1. $5h^2+h^3$ vào sọt $o(h)$, vì đem chia cho $h$ thì được $5h+h^2$, và số này dần về $0$. $3h+h^2$ luôn giữ một phần gần bằng $3$, nên thuộc về $O(h)$. 2. $(1+2x+x^2)(1+x+x^2)=1+3x+4x^2+o(x^2)$, vậy $T_2=1+3x+4x^2$. 3. Ký hiệu $o(h)$ không cho con số nào tại một khoảng cách riêng lẻ. Tại $h=0{,}1$, mảnh $100h^2$ bằng $1$, mà nó cũng là $o(h)$. Muốn có con số, cậu cần một lời hứa.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Trong tuyết thì một chỗ gần hơn sợi tóc chẳng có nghĩa gì. Cuộc đánh cược là về những con số, không phải về xẻng. Ông thợ bánh nói đúng về mười hạt vụn, và về một nghìn hạt cũng đúng, nếu đếm trước từ đầu. Nhưng nếu càng lại gần thì số hạt càng nhiều lên, chúng có thể thành một ổ bánh: $x^3$ là vụn của $x^2$, mà gộp $\frac1x$ miếng như thế thì được $x^2$. Và dấu $=$ ở đây dùng hơi dễ dãi. $x^3=o(x^2)$ và $x^4=o(x^2)$ đều đúng, thế mà $x^3$ đâu phải là $x^4$. Nên đọc dấu ấy là "thuộc loại".
+**Một ký hiệu nhặt được, một ký hiệu thêm vào.** Năm 1909, trong cuốn sách tra cứu về số nguyên tố, Edmund Landau viết rằng ông gặp ký hiệu $O$ lần đầu ở Paul Bachmann. Còn ký hiệu $o$ thì ông tự thêm vào. Trước đó ông dùng dấu ngoặc nhọn để chỉ cùng điều ấy. Ngày nay người ta thường gọi cả hai là ký hiệu Landau, và khoa học máy tính dùng chúng để nói thời gian chạy của một chương trình tăng nhanh tới đâu.
 
-## Trên bến tàu
+*Nguồn: E. Landau, "Handbuch der Lehre von der Verteilung der Primzahlen", tập 2, 1909; P. E. Black, "little-o notation", NIST Dictionary of Algorithms and Data Structures.*
 
-Họ buộc dây vào người mà đào, nửa thị trấn cùng đào, và xẻng tuyết nào cũng đi qua cái cân của tiệm bánh. Khi đèn thắp lên, bốn mươi bảy cái cọc đã đứng trong tuyết. Bên trên, các đầu cọc nằm trên một đường thẳng, như có người kẻ. Bên dưới, mỗi cái đứng ở một độ sâu khác nhau, và chẳng ai còn thấy điều ấy nữa.
-
-"Mười ba cái cuối thì sáng mai làm trước bữa sáng," người cao nói. "Cái nào cũng như nhau mà."
-
-Oliver ngồi dưới vòm cổng, vẽ những cái ghế lên mặt sau tờ hoá đơn.
-
-::: verse
-| Bạn bảo nhỏ, tôi hỏi nhỏ chừng nào.
-| Bạn nói ra con số.
-| Tôi nhấc ghế xích lại gần một chút
-| rồi ngồi xuống bên cửa sổ.
-|
-| Bạn bảo bằng sợi tóc. Tôi xích ghế.
-| Bạn bảo bằng hạt bụi bay.
-| Tôi lại xích. Và lúc nào cũng thế,
-| vẫn còn một chỗ ngồi đây.
-|
-| Bạn cứ nói, tôi còn ngồi được mãi,
-| trà còn nóng, ghế còn êm.
-| Chỉ xin đừng nói *không*. Vì nhà ấy
-| khoá cửa rồi, tôi đứng thềm.
-:::
-
-Ông thợ bánh tháo mấy cái rây xuống, cái thưa trước, rồi cái giữa, rồi cái mau nhất. Alice đỡ cho ông.
-
-"Có thứ gì lọt qua *tất cả* không ạ?" cô hỏi. "Không phải chỉ ba cái này. Mà cái rây nào cũng lọt."
-
-"Bụi," ông thợ bánh nói.
-
-"Thế bụi thì được bao nhiêu ạ?"
-
-"Chẳng được bao nhiêu cả," người sao chép nói, tay đang cuộn mấy góc giấy. "Cái gì lọt qua mọi cái rây thì là số không. Còn là gì được nữa?"
-
-Nghe đúng quá. Alice gật đầu, và đưa cho ông cái rây cuối cùng.
-
-Rồi Euclid đi qua vòm cổng, từ phía ông thợ bánh đứng rây suốt cả ngày. Nó đi ngang phiến đá sẫm màu, quay một vòng, rồi ngồi xuống. Sau lưng nó, từ chân tường này sang chân tường kia, là một hàng dấu chân nhỏ màu trắng.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Từ này ở đâu ra? · Hai chữ cái cho điều chưa biết**
-
-Chữ O lớn có trong một cuốn sách về các con số của Paul Bachmann, năm 1894. Người ta cho rằng nó là chữ đầu của *Ordnung*, tiếng Đức nghĩa là bậc. Chữ nhỏ ra đời mười lăm năm sau. Trong bộ sách về số nguyên tố, năm 1909, Edmund Landau viết: "Ký hiệu O(g(x)) tôi gặp lần đầu ở ông Bachmann. Ký hiệu o(g(x)) thêm vào đây ứng với cái mà trước kia trong các bài báo tôi vẫn viết là {g(x)}." Ngày nay người viết chương trình cũng dùng chữ O lớn, để nói một chương trình chạy mất bao lâu.
-
-*Nguồn: E. Landau, "Handbuch der Lehre von der Verteilung der Primzahlen", tập 2, 1909, chúng tôi dịch, và Dictionary of Algorithms and Data Structures của NIST.*
-:::
-
-::: card
-**Chuyện xảy ra thế nào? · Một người nghe**
-
-Göttingen, ngày 2 tháng 11 năm 1933, khoảng mười một giờ mười lăm. Edmund Landau, người đã cho chữ o nhỏ một chỗ đứng, đi đến buổi giảng đầu tiên của mùa đông. Ông là người Do Thái, và từ tháng 4 đã có một đạo luật để đuổi các thầy giáo Do Thái khỏi đại học. Ngoài sảnh có 80 đến 100 sinh viên, và họ để ông đi qua. Trong giảng đường có đúng một người. Ở cửa có người canh, không cho những ai muốn học bước vào. Ông kể lại việc ấy trong một lá thư, lời lẽ bình thản, và xin nghỉ hưu. Tháng 2 năm 1934 ông bị cho nghỉ. Từ đó ông chỉ còn giảng bài ở ngoài nước Đức.
+**Một người nghe.** Landau là giáo sư ở Göttingen, sinh trong một gia đình Do Thái. Ngày 2 tháng 11 năm 1933, ông đến giờ lên lớp. Ngoài sảnh có chừng 80 đến 100 sinh viên, họ để ông đi qua. Trong giảng đường chỉ có một người ngồi. Những người khác đã bị những người gác cửa giữ lại bên ngoài. Ngày 7 tháng 2 năm 1934, ông phải nghỉ hưu, và từ đó ông chỉ còn giảng bài ở ngoài nước Đức.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Edmund Landau", MacTutor.*
-:::
-
-::: links
-**Truyện sau:** 9.6, *Đường cong đánh lừa người sao chép*. Mười ba cái cọc cuối cùng, và cái lọt qua mọi cái rây.
-
-**Quay lại:** 9.2, *Có thể sai tới đâu?*, nơi một bản sao có được chữ ký. Và 8.6, *Không đấu với không*, nơi lần đầu tiên hai số không chia cho nhau.
-
-**Bưu thiếp từ ga D11** (Phố Thách Đố): *"Oliver thân mến, ở đây ai cũng phải nói rõ việc nhiều lên thì công nhiều lên thế nào. Người ta viết một chữ O lớn, còn con số đứng trước thì được phép bỏ. Khách của chúng tôi giờ cũng làm thế với hoá đơn. Edmund & Sons, Ban Trò Chơi."*
-
-**Trong Math3 Handbook:** N1, mục 9.5, định nghĩa `def:little-o-at-point`, mệnh đề `prop:tay-o-rules`, định lý `thm:taylor-peano`, mệnh đề `prop:taylor-uniqueness`, ví dụ `ex:tay-uniqueness` và `ex:tay-limit`.
-:::

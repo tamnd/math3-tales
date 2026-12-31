@@ -144,10 +144,10 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | --- | --- | --- | --- |
 | 7.1 | The Cork and the Stopwatch | Nút bấc và chiếc đồng hồ bấm giờ | Ten metres, one metre, a hand's breadth. In one instant the cork goes nowhere, and still it has a speed |
 | 7.2 | Under the Strong Glass | Dưới tấm kính lúp mạnh | The nearer they look, the straighter the river line gets |
-| 7.3 | The Corner on the Wheel | Chỗ gãy trên bánh xe | A smooth line has no break, but a line without a break can have a corner |
+| 7.3 | The Corner on the Wheel | Cú giật của bánh xe | A smooth line has no break, but a line without a break can have a corner |
 | 7.4 | The Wheels That Drive Wheels | Bánh xe kéo bánh xe | If the first wheel turns the second and the second the third, the speeds multiply |
-| 7.5 | The Miller Reads It Backwards | Người thợ xay đọc ngược | How much time for one more sack? The slope is turned over, and at one place this is not possible |
-| 7.6 | How Fast the Fast Gets Faster | Nhanh lên nhanh đến mức nào | The speed has a speed too. |
+| 7.5 | The Miller Reads It Backwards | Bà thợ xay đọc ngược | How much time for one more sack? The slope is turned over, and at one place this is not possible |
+| 7.6 | How Fast the Fast Gets Faster | Tốc độ của tốc độ | The speed has a speed too. |
 
 ### Chapter 8: The Fine without a Witness | Khoản phạt không có nhân chứng
 
@@ -156,9 +156,9 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 8.1 | Flat at the Top | Trên đỉnh thì phẳng | The best box from one sheet of tin, for Oliver's sandwiches. At the best size the curve is level |
 | 8.2 | Up and Back Again | Lên rồi lại xuống | A ball is caught where it was thrown, so at some instant it stood still |
 | 8.3 | The Fine without a Witness | Khoản phạt không có nhân chứng | Nine kilometres in half an hour. At some instant he drove exactly eighteen |
-| 8.4 | The Driver Who Never Moved | Người đánh xe không hề nhúc nhích | If the speed is zero the whole time, he is where he was. The judge wants a reason for this |
+| 8.4 | The Cat Who Never Moved | Con mèo không hề nhúc nhích | If the speed is zero the whole time, the cat is where it was. The judge wants a reason for this |
 | 8.5 | The Speed Leaves Out Nothing Either | Vận tốc cũng không bỏ sót gì | From five to eighteen he must have driven twelve, also if the speed has wild moments |
-| 8.6 | Zero against Zero | Không đấu với không | Two sledges leave the same post. In the first moment, which of them is ahead, and how much? |
+| 8.6 | Zero against Zero | Số 0 đấu với số 0 | Two sledges leave the same post. In the first moment, which of them is ahead, and how much? |
 | 8.7 | The Rope That Sags | Sợi dây võng xuống | A hanging rope lies below each straight line between two of its points, and one mean is below another one |
 | 8.8 | The Portrait of a Curve | Chân dung một đường cong | With a few questions, Alice draws the whole drive of Oliver for the court |
 

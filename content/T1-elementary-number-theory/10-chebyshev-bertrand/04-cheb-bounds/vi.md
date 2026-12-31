@@ -147,7 +147,7 @@ Nhà buôn hài lòng. Nhưng dầu chưa phải là thứ duy nhất bà Tullak
 >
 > $$\frac{\log2}2\cdot\frac n{\log n}\le\pi(n)<4\cdot\frac n{\log n}.$$
 >
-> Từ đó suy ra $\pi(n)/n\to0$. Không suy ra được rằng $\pi(n)\big/\dfrac n{\log n}$ có giới hạn.
+> Từ đó suy ra $\pi(n)/n\to0$. Không suy ra được rằng $\frac{\pi(n)}{n/\log n}$ có giới hạn.
 
 Cách đọc các ký hiệu: $\pi(n)$ là số các số nguyên tố không vượt quá $n$, còn $\theta(n)$ là tổng logarit của chúng, như ở truyện 10.1. Hai vế là một cận dưới và một cận trên. Hằng số trong khung rộng rãi hơn trong truyện, đổi lại không có phần cộng trừ. Ở phía trên, $\sqrt n$ nhỏ hơn $0{,}74\cdot\frac n{\log n}$ với mọi $n\ge2$, và $2\log4+0{,}74$ nhỏ hơn 4. Ở phía dưới, một nửa số hạng chính đã đủ bù cho $-1$ khi $n$ từ 8 trở lên, còn các trường hợp nhỏ hơn thì thử bằng tay. Với $n$ lẻ, ta lấy số chẵn đứng ngay trước.
 
