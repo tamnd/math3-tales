@@ -24,7 +24,7 @@ Tám câu lạc bộ mà chỉ có ba phòng! Con số tám không phải là ng
 |---|---:|---:|---:|---:|---:|---:|
 | Số câu lạc bộ | 1 | 2 | 4 | 8 | 16 | 1024 |
 
-Ngay cả ngôi nhà trống cũng có Câu lạc bộ Không Ai Cả: một câu lạc bộ, mà chẳng có phòng nào. Vậy ở nhà nào có hữu hạn phòng, số câu lạc bộ cũng nhiều hơn số phòng.
+Ngay cả ngôi nhà trống cũng có Câu lạc bộ Không Ai Cả: một câu lạc bộ, mà chẳng có phòng nào. Mỗi vị khách mới đem đến thêm một phòng và ít nhất một câu lạc bộ. Vậy ở nhà nào có hữu hạn phòng, số câu lạc bộ cũng lớn hơn số phòng.
 
 Rõ rồi, bác trực đêm nói, nhưng rõ là nhờ đếm. Khách sạn thì không đếm được như thế, và với khách sạn ta đã phải nhờ đến quyển sổ của người đánh trống. Còn một ngôi nhà có mỗi điệu trống một phòng thì sao? Phòng ở đó không đếm hết được, mà cũng không ghi được thành danh sách. Chẳng lẽ mỗi kiểu nhà mới lại phải tìm một lý lẽ mới? Bác e là vậy.
 
@@ -72,7 +72,7 @@ Nếu khách 7 đáp không, thì câu lạc bộ trong phòng 7 là của ngư�
 
 ![Hình 3. Câu hỏi dành cho khách 7. Đáp có thì ra không, đáp không thì ra có, nên câu lạc bộ ấy không thể ở phòng 7.](figs/03-vi.svg)
 
-Không thể có vị khách nào như thế, vậy câu lạc bộ ấy không ở phòng 7. Con số 7 ở đây chẳng làm gì ngoài việc gọi tên một căn phòng. Nói y như vậy cũng đúng với phòng 0, với phòng 1000, và với một căn phòng mang tên một điệu trống. Không ai phải đếm, cũng không ai phải lập danh sách.
+Không thể có vị khách nào như thế, vậy câu lạc bộ ấy không ở phòng 7. Số 7 ở đây chỉ là tên một căn phòng. Nói y như vậy cũng đúng với phòng 0, với phòng 1000, và với một căn phòng mang tên một điệu trống. Không cần đếm, cũng không cần danh sách.
 
 Nếu mọi khách đều ngủ ngon thì sao? Bác trực đêm cũng thử rồi. Bác cho câu lạc bộ chỉ có khách 0 họp ở phòng 0, câu lạc bộ của khách 0 và khách 1 ở phòng 1, câu lạc bộ của các khách từ 0 đến 2 ở phòng 2, và các phòng sau cũng theo cách ấy. Ai cũng được ngồi với câu lạc bộ của mình. Khi đó không ai mất ngủ, và Câu lạc bộ Mất Ngủ chính là Câu lạc bộ Không Ai Cả. Thế câu lạc bộ này họp ở đâu? Chẳng ở đâu cả, vì phòng nào cũng đang có một câu lạc bộ với ít nhất một hội viên.
 
@@ -96,17 +96,17 @@ Cô bé tô một chấm cho mỗi hội viên, rồi đóng khung những chỗ
 
 Các nhà toán học gọi mỗi câu lạc bộ là một **tập con** của tập hợp các vị khách, và tập hợp gồm mọi câu lạc bộ là **tập lũy thừa**. Không bản xếp phòng nào cho mỗi câu lạc bộ một phòng: đó là **định lý Cantor**.
 
-Người không có khách sạn cũng dùng được định lý này. Lấy một câu hỏi mà với mỗi số tự nhiên có câu trả lời là có hoặc không, chẳng hạn "Số này có phải là số nguyên tố không?" Những số được trả lời là có làm thành một câu lạc bộ, nên có bao nhiêu câu lạc bộ thì có bấy nhiêu câu hỏi như thế. Nhưng mỗi chương trình máy tính là một văn bản, mà mọi văn bản gộp lại là đếm được, như Truyện 10.4 đã cho thấy. Nếu mỗi chương trình trả lời một câu hỏi thì câu hỏi là câu lạc bộ, còn chương trình là phòng. Vậy có những câu hỏi về các số tự nhiên mà không chương trình nào trả lời được cho mọi số, và máy tính có tốt lên thì điều ấy cũng không đổi.
+Người không có khách sạn cũng dùng được định lý này. Lấy một câu hỏi mà với mỗi số tự nhiên có câu trả lời là có hoặc không, chẳng hạn "Số này có phải là số nguyên tố không?" Những số được trả lời là có làm thành một câu lạc bộ, nên có bao nhiêu câu lạc bộ thì có bấy nhiêu câu hỏi như thế. Nhưng mỗi chương trình máy tính là một văn bản, mà mọi văn bản gộp lại là đếm được, như Truyện 10.4 đã cho thấy. Mỗi chương trình trả lời được cho mọi số nhiều nhất là một câu hỏi như thế. Vậy chương trình là phòng, câu hỏi là câu lạc bộ, và có những câu hỏi về các số tự nhiên mà không chương trình nào trả lời được cho mọi số. Máy tính có tốt lên thì điều ấy cũng không đổi.
 
 ## Lúc nào cũng còn thứ lớn hơn
 
-Lần này Oliver muốn cẩn thận. Đêm đầu tiên cũng có thừa ra đấy, cậu nói, thế mà hai bên vẫn cùng cỡ. Vậy thừa ra một câu lạc bộ thì chưa chứng tỏ được gì!
+Lần này Oliver muốn cẩn thận. Đêm đầu tiên cũng thừa ra một vị khách đấy, cậu nói, thế mà hai bên vẫn cùng cỡ. Vậy thừa ra một câu lạc bộ thì chưa chứng tỏ là hai bên khác cỡ!
 
 Cậu nói đúng, và vì thế ta phải nói rõ "lớn hơn" nghĩa là gì. Trước hết, các câu lạc bộ ít nhất cũng nhiều bằng các vị khách, vì mỗi vị khách $n$ có thể lập một câu lạc bộ chỉ có riêng $n$, và các câu lạc bộ ấy khác nhau. Đó là nửa thứ nhất. Nửa còn lại: *không* cách nào ghép cặp được các câu lạc bộ với các phòng. Đêm đầu tiên, một cách ghép hỏng nhưng một cách khác lại được. Ở đây cách nào cũng hỏng. Chỉ khi có đủ cả hai nửa ta mới nói tập hợp các câu lạc bộ **lớn hơn** tập hợp các vị khách.
 
-Bây giờ cho chính các câu lạc bộ họp lại với nhau. Một liên đoàn có các câu lạc bộ làm thành viên, cũng như một câu lạc bộ có các vị khách làm hội viên. Hai vị khách lập được 4 câu lạc bộ, và 4 câu lạc bộ lập được $2\cdot2\cdot2\cdot2=16$ liên đoàn. Còn ở khách sạn? Hãy tưởng tượng một ngôi nhà có mỗi câu lạc bộ một phòng, và khách trọ chính là câu lạc bộ. Lý lẽ kia đúng với mọi ngôi nhà, nên cũng đúng với nhà này: tập hợp các liên đoàn lớn hơn tập hợp các câu lạc bộ. Rồi đến các tổng hội gồm những liên đoàn, lại lớn hơn nữa.
+Bây giờ cho chính các câu lạc bộ họp lại với nhau. Một liên đoàn có các câu lạc bộ làm thành viên, cũng như một câu lạc bộ có các vị khách làm hội viên. Hai vị khách lập được 4 câu lạc bộ, và 4 câu lạc bộ lập được $2\cdot2\cdot2\cdot2=16$ liên đoàn. Còn ở khách sạn? Hãy tưởng tượng một ngôi nhà có mỗi câu lạc bộ một phòng, và khách trọ chính là câu lạc bộ. Với hai vị khách thì nhà ấy có bốn phòng, một phòng dành cho Câu lạc bộ Không Ai Cả. Ở nhà ấy ta cũng gõ cửa hỏi được, nên tập hợp các liên đoàn lớn hơn tập hợp các câu lạc bộ. Tập hợp các câu lạc bộ của liên đoàn lại lớn hơn nữa.
 
-![Hình 5. Hai vị khách, bốn câu lạc bộ, mười sáu liên đoàn. Tầng nào cũng lớn hơn tầng ngay bên dưới, và ở khách sạn cũng vậy.](figs/05-vi.svg)
+![Hình 5. Hai vị khách, bốn câu lạc bộ, mười sáu liên đoàn. Mỗi chấm trong một liên đoàn là một trong bốn câu lạc bộ. Tầng nào cũng lớn hơn tầng ngay bên dưới.](figs/05-vi.svg)
 
 Vậy không có cỡ nào là lớn nhất. Bạn có tập hợp nào đi nữa, các câu lạc bộ của nó cũng làm thành một tập hợp lớn hơn.
 
@@ -114,15 +114,15 @@ Vậy không có cỡ nào là lớn nhất. Bạn có tập hợp nào đi nữ
 
 Bác trực đêm còn một hy vọng cuối cùng. Nếu có một Câu lạc bộ Vạn Vật, gồm mọi vị khách, mọi câu lạc bộ và mọi thứ khác trên đời, thì sao? Còn gì lớn hơn thế được nữa.
 
-Nhưng ở trang cuối quyển sổ ghi các câu lạc bộ, ai đó đã dán một mẩu giấy. *Ở đây ghi tên mọi câu lạc bộ không phải là hội viên của chính nó.* Phần lớn các câu lạc bộ thuộc loại này, vì hội cờ vua thì đâu có biết chơi cờ. Câu lạc bộ Vạn Vật thì lại là hội viên của chính nó. Bây giờ hãy hỏi về câu lạc bộ ghi trên mẩu giấy: nó có là hội viên của chính nó không? Nếu có, thì nó không thuộc loại được ghi ở đây. Nếu không, thì nó đúng là loại ấy, và phải ghi tên nó vào đây.
+Nhưng ở trang cuối quyển sổ ghi các câu lạc bộ, ai đó đã dán một mẩu giấy. *Câu lạc bộ này gồm mọi câu lạc bộ không phải là hội viên của chính nó.* Câu lạc bộ Không Ai Cả được vào: nó không có hội viên nào, nên cũng không phải là hội viên của chính nó. Câu lạc bộ Vạn Vật thì không được vào, vì nó gồm mọi thứ, kể cả chính nó. Còn câu lạc bộ trên mẩu giấy? Nó có là hội viên của chính nó không? Nếu có thì nó không được vào. Nếu không thì nó phải vào.
 
-Vẫn là câu hỏi dành cho khách 7, nhưng kết cục thì khác. Câu lạc bộ Mất Ngủ là một câu lạc bộ có thật, vì hội viên được chọn ra từ một ngôi nhà có sẵn. Nó chỉ không có phòng thôi. Với mẩu giấy thì chẳng có căn phòng nào để mà lấy lại. Chính câu lạc bộ ấy không thể tồn tại. Vì vậy toán học đặt ra một quy định: chỉ được chọn hội viên từ một tập hợp đã có. Mà nếu có Câu lạc bộ Vạn Vật thì ta chọn được từ đó ra câu lạc bộ trên mẩu giấy. Vậy tập hợp gồm mọi thứ trên đời cũng không tồn tại.
+Vẫn là câu hỏi dành cho khách 7, nhưng kết cục thì khác. Câu lạc bộ Mất Ngủ là một câu lạc bộ có thật, vì hội viên được chọn ra từ khách của một ngôi nhà, và nó chỉ không có phòng thôi. Câu lạc bộ trên mẩu giấy thì hoàn toàn không thể tồn tại. Vì vậy toán học đặt ra một quy định: chỉ được chọn hội viên từ một tập hợp đã có. Mà nếu có Câu lạc bộ Vạn Vật thì ta chọn được từ đó ra câu lạc bộ trên mẩu giấy. Vậy tập hợp gồm mọi thứ trên đời cũng không tồn tại.
 
 ## Con đường đã đi
 
 ![Hình 6. Cái gì dựa trên cái gì. Câu hỏi về phòng của chính mình đỡ cho tất cả: nhà nhỏ, khách sạn, và mọi ngôi nhà lớn hơn nữa.](figs/06-vi.svg)
 
-Đến trưa, Câu lạc bộ Mất Ngủ họp buổi đầu tiên ngoài hành lang, ai cũng đi dép lê. Hành lang thì không phải là phòng.
+Đến trưa, Câu lạc bộ Mất Ngủ họp buổi đầu tiên ngoài hành lang, ai cũng đi dép lê, vì bác trực đêm vẫn chưa có phòng cho họ.
 
 ::: {.verse}
 **Phòng mười**
@@ -132,15 +132,15 @@ Vẫn là câu hỏi dành cho khách 7, nhưng kết cục thì khác. Câu l�
 | Khách phòng mười ngẫm nghĩ:
 | "Tôi vào hội hay không?
 |
-| Nếu vào, hội họp đấy
-| Là hội của chính tôi.
+| Nếu vào thì hội ấy
+| Đang họp ở phòng tôi.
 | Tôi ngồi chung với họ,
 | Đâu mất ngủ nữa rồi.
 |
 | Nếu không, hội người lạ
 | Kéo đến chiếm phòng mình.
 | Thế là tôi mất ngủ,
-| Phải vào hội. Linh tinh!"
+| Phải vào hội. Rối tinh!"
 |
 | Mười chỉ là tên gọi,
 | Phòng nào cũng thế thôi.
@@ -152,7 +152,7 @@ Sau nhà gác cổng là một khu vườn, có bức tường chia vườn làm
 
 ## Bí mật toán học
 
-> **Tập con và tập lũy thừa.** Tập hợp $S$ là một **tập con** của $A$ nếu mỗi phần tử của $S$ là một phần tử của $A$. **Tập lũy thừa** $\mathcal P(A)$ là tập hợp gồm mọi tập con của $A$. Nếu $A$ có $n$ phần tử thì $\mathcal P(A)$ có $2^n$ phần tử.
+> **Tập con và tập lũy thừa.** Tập hợp $S$ là một **tập con** của $A$ nếu mỗi phần tử của $S$ là một phần tử của $A$. **Tập lũy thừa** $\mathcal P(A)$ là tập hợp gồm mọi tập con của $A$. Nếu $A$ có $n$ phần tử thì $\mathcal P(A)$ có $2^n$ phần tử, vì ta bắt đầu từ 1 và nhân đôi đúng $n$ lần.
 >
 > **Định lý Cantor.** Giả sử $f$ cho ứng mỗi phần tử $a$ của $A$ với một tập con $f(a)$ của $A$. Khi đó tập con
 > $$D=\{a\in A : a\notin f(a)\}$$
@@ -163,7 +163,7 @@ Sau nhà gác cổng là một khu vườn, có bức tường chia vườn làm
 
 Đọc $a\notin f(a)$ là "$a$ không thuộc $f$ của $a$", tức là vị khách không thuộc câu lạc bộ trong phòng mình. Chứng minh chỉ dài một dòng. Nếu $D=f(d)$ với một $d$ nào đó, thì $d$ thuộc $D$ khi và chỉ khi $d$ không thuộc $f(d)=D$, và điều này không thể xảy ra.
 
-Đơn ánh là hàm đưa hai phần tử khác nhau đến hai chỗ khác nhau. Toàn ánh là hàm mà không tập con nào bị bỏ sót. Phép ghép cặp phải là toàn ánh, nên ở đây không có phép ghép cặp. Hàm đưa $a$ đến tập con $\{a\}$ là đơn ánh, và từ đó có $A\preceq\mathcal P(A)$. Còn việc mỗi bậc của chiếc thang $\mathbb N\prec\mathcal P(\mathbb N)\prec\mathcal P(\mathcal P(\mathbb N))$ cũng lớn hơn mọi bậc ở xa bên dưới thì phải nhờ đến định lý của truyện sau.
+Đơn ánh là hàm đưa hai phần tử khác nhau đến hai chỗ khác nhau. Toàn ánh là hàm không bỏ sót phần tử nào của tập đích, ở đây là không bỏ sót tập con nào. Phép ghép cặp phải là toàn ánh, nên ở đây không có phép ghép cặp. Hàm đưa $a$ đến tập con $\{a\}$ là đơn ánh, và từ đó có $A\preceq\mathcal P(A)$. Trên chiếc thang $\mathbb N\prec\mathcal P(\mathbb N)\prec\mathcal P(\mathcal P(\mathbb N))$, bậc nào cũng lớn hơn bậc ngay dưới nó. Nó còn lớn hơn mọi bậc thấp hơn nữa, và định lý của truyện sau giúp ta chứng minh điều ấy.
 
 ## Sổ tay của Alice
 
@@ -173,7 +173,7 @@ Sau nhà gác cổng là một khu vườn, có bức tường chia vườn làm
 | Tập lũy thừa | Tám câu lạc bộ cho ba vị khách | Từ một tập hợp làm ra một tập hợp lớn hơn |
 | Tập con $D$ | Những người mất ngủ đi xin phòng | Bác bỏ mọi bản xếp phòng bằng một câu hỏi |
 | Lớn hơn | Xếp vừa vào trong, mà không ghép cặp được | So sánh cỡ không cần con số |
-| Không có tập hợp của mọi thứ | Mẩu giấy ở trang cuối | Biết được phép chọn phần tử từ đâu |
+| Không có tập hợp của mọi thứ | Mẩu giấy ở trang cuối | Biết ta được chọn phần tử từ đâu |
 
 ## Thử nghĩ xem
 
@@ -184,7 +184,7 @@ Sau nhà gác cổng là một khu vườn, có bức tường chia vườn làm
 5. Bây giờ làm ngược lại. Mỗi câu lạc bộ chọn một vị khách trong nhà làm người bảo trợ. Có cách chọn nào để vị khách nào cũng bảo trợ ít nhất một câu lạc bộ không?
 
 ::: {.answers}
-**Lời giải.** 1. Khách 1 và khách 3. 2. Có 32 câu lạc bộ, và 16 câu lạc bộ có vị khách ấy, vì mỗi câu lạc bộ không có ông ghép cặp với một câu lạc bộ có thêm ông. 3. Không số $n$ nào nhỏ hơn chính nó, nên ai cũng mất ngủ. Câu lạc bộ gồm mọi vị khách không có phòng. 4. Một cách xếp hỏng thì chưa chứng tỏ được gì. Ở Truyện 10.1 cũng thừa ra một phòng mà hai bên vẫn cùng cỡ. Phải chỉ ra rằng cách nào cũng hỏng. 5. Có, miễn là nhà có khách. Câu lạc bộ chỉ có riêng $n$ chọn $n$, mọi câu lạc bộ khác chọn khách 0. Vậy có toàn ánh từ tập hợp các câu lạc bộ đến tập hợp các vị khách, nhưng theo chiều ngược lại thì không.
+**Lời giải.** 1. Khách 1 và khách 3. 2. Có 32 câu lạc bộ, và 16 câu lạc bộ có vị khách ấy, vì mỗi câu lạc bộ không có ông ghép cặp với một câu lạc bộ có thêm ông. 3. Không số $n$ nào nhỏ hơn chính nó, nên ai cũng mất ngủ. Câu lạc bộ gồm mọi vị khách không có phòng. 4. Một cách xếp còn thừa ra chưa chứng tỏ là hai bên khác cỡ. Ở Truyện 10.1 cũng thừa ra một phòng mà hai bên vẫn cùng cỡ. Phải chỉ ra rằng cách nào cũng hỏng. 5. Có, miễn là nhà có khách. Câu lạc bộ chỉ có riêng $n$ chọn $n$, mọi câu lạc bộ khác chọn khách 0. Vậy có toàn ánh từ tập hợp các câu lạc bộ đến tập hợp các vị khách, nhưng theo chiều ngược lại thì không.
 :::
 
 ## Ghi chú lịch sử

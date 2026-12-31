@@ -12,7 +12,7 @@ box, sheets = H['box'], H['sheets']
 TEXT = {
     'en': dict(
         room='room', guest='guest', mine='the sleepless', guests='guests', clubs='clubs', leagues='leagues',
-        sizes=['nobody', 'one', 'two', 'all three'], yes='yes', no='no', ask=('Guest 7:', 'are you sleepless?'),
+        sizes=['nobody', 'one', 'two', 'all three'], yes='yes', no='no', ask=('Guest 7: are you a', 'member of the sleepless?'),
         y1=('in the club', 'that meets in room 7'), y2=('at home in this room', 'so not sleepless'), n1=('not in the club', 'that meets in room 7'), n2=('strangers in this room', 'so sleepless'),
         a=('One club for each room', 'any house, any plan'), b=('The question at the door', 'are you a member here?'), c=('The sleepless', 'are in no room'), d=('Clubs are larger', 'than the guests'),
         f=('No largest size', 'clubs of clubs'), g=('The label', 'this club cannot exist'),
@@ -24,9 +24,9 @@ TEXT = {
                 'Boxes: any plan and the question at the door give the club without a room, then larger sizes, and the label beside it']),
     'vi': dict(
         room='phòng', guest='khách', mine='mất ngủ', guests='khách', clubs='câu lạc bộ', leagues='liên đoàn',
-        sizes=['không ai', 'một', 'hai', 'cả ba'], yes='có', no='không', ask=('Khách 7:', 'ông có mất ngủ không?'),
-        y1=('thuộc câu lạc bộ', 'họp ở phòng 7'), y2=('ngồi với hội của mình', 'nên không mất ngủ'), n1=('ngoài câu lạc bộ', 'họp ở phòng 7'), n2=('người lạ trong phòng', 'nên mất ngủ'),
-        a=('Mỗi phòng một câu lạc bộ', 'nhà nào, xếp kiểu nào cũng được'), b=('Hỏi về phòng của mình', 'có là hội viên ở đây không?'), c=('Hội Mất Ngủ', 'không ở phòng nào'), d=('Số câu lạc bộ', 'lớn hơn số khách'),
+        sizes=['không ai', 'một', 'hai', 'cả ba'], yes='có', no='không', ask=('Khách 7: ông có thuộc', 'Câu lạc bộ Mất Ngủ không?'),
+        y1=('thuộc câu lạc bộ', 'họp ở phòng 7'), y2=('ngồi với hội viên khác', 'nên không mất ngủ'), n1=('ngoài câu lạc bộ', 'họp ở phòng 7'), n2=('người lạ trong phòng', 'nên mất ngủ'),
+        a=('Mỗi phòng một câu lạc bộ', 'nhà nào, xếp kiểu nào cũng được'), b=('Hỏi về phòng của mình', 'có là hội viên ở đây không?'), c=('Câu lạc bộ Mất Ngủ', 'không ở phòng nào'), d=('Các câu lạc bộ', 'có cỡ lớn hơn các vị khách'),
         f=('Không có cỡ lớn nhất', 'câu lạc bộ của câu lạc bộ'), g=('Mẩu giấy', 'câu lạc bộ không thể tồn tại'),
         titles=['Tám tấm thẻ, mỗi tấm một câu lạc bộ của ba vị khách, xếp thành các hàng một, ba, ba và một',
                 'Ba căn phòng. Ở phòng 0, khách 0 ngồi bên bàn. Ở phòng 1 và phòng 2, khách nằm trên giường còn người khác ngồi bên bàn',

@@ -22,7 +22,7 @@ TEXT = {
                 'A tree of fractions with four full rows and one fraction in the fifth row',
                 'Boxes: the walk carries the pairs, the pairs carry the fractions, and with two more steps all fractions are countable']),
     'vi': dict(
-        top='tử số', bottom='mẫu số', place='số thứ tự trên đường đi', queue='chỗ trong hàng', met='đã gặp rồi', new='mới gặp',
+        top='tử số', bottom='mẫu số', place='số thứ tự khi đi', queue='chỗ trong hàng', met='đã gặp rồi', new='mới gặp',
         a=('Lối đi chéo', 'hàng chéo nào cũng có cuối'), b=('Các cặp số', 'cặp nào cũng có số thứ tự'), c=('Phân số dương', 'tử và mẫu là một cặp'),
         d=('Gạch chỗ lặp', 'danh sách được phép lặp'), e=('Dấu trừ và số 0', 'ai cũng dắt theo người sinh đôi'), f=('Mọi phân số', 'là đếm được'), g=('Cây gia phả', 'danh sách thứ hai, không lặp'),
         titles=['Ba mẩu của trục số kể từ một phần hai sang phải. Mỗi lần lại có một phân số khác nằm giữa một phần hai và người bên cạnh',

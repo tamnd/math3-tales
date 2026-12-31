@@ -24,7 +24,7 @@ Eight clubs and three rooms! The number eight is no accident. When one more gues
 |---|---:|---:|---:|---:|---:|---:|
 | Clubs | 1 | 2 | 4 | 8 | 16 | 1024 |
 
-Even the empty house has the Club of Nobody, one club for no rooms at all. So in a house with finitely many rooms there are always more clubs than rooms.
+Even the empty house has the Club of Nobody, one club for no rooms at all. Each new guest brings one more room and at least one more club. So in a house with finitely many rooms there are always more clubs than rooms.
 
 That was clear, said the porter, but it was clear by counting. The hotel cannot be counted, and for the hotel one needed the drummer's list. And what about a house with one room for each drum pattern? Its rooms can neither be counted nor put on a list. Must one look for a new reason for each new kind of house? He was afraid so.
 
@@ -72,7 +72,7 @@ If guest 7 says no, then the club in room 7 is a club of others. That is exactly
 
 ![Figure 3. The question to guest 7. The answer yes leads to no, and the answer no leads to yes, so the club cannot be in room 7.](figs/03-en.svg)
 
-There can be no such guest, and so the club is not in room 7. The number 7 has done nothing here except to be the name of a room. The same words are true for room 0, for room 1000, and for a room that is named after a drum pattern. Nobody has counted, and nobody has made a list.
+There can be no such guest, and so the club is not in room 7. The number 7 is only the name of a room here. The same words are true for room 0, for room 1000, and for a room that is named after a drum pattern. No counting is needed, and no list.
 
 What if all guests sleep well? The porter tried this too. He gave room 0 the club of guest 0, room 1 the club of the guests 0 and 1, room 2 the club of the guests 0 to 2, and so on. Everybody was at home in his own club. Then the sleepless are nobody, and theirs is the Club of Nobody. And where does it meet? Nowhere, because in each room there is a club with at least one member.
 
@@ -96,17 +96,17 @@ She put a stroke for each member and drew a frame around the places where a gues
 
 Mathematicians call a club a **subset** of the guests, and the collection of all clubs is the **power set**. That no plan gives each club a room is **Cantor's theorem**.
 
-It has a use for people without a hotel. Take a question that has a yes or a no for each whole number, such as "Is it prime?" The numbers with a yes form a club, so there are as many such questions as clubs. But each computer program is a text, and all texts together are countable, as Tale 10.4 has shown. If each program answers one question, then the questions are the clubs and the programs are the rooms. So there are questions about whole numbers that no program answers for all numbers, and this will not change when the computers get better.
+It has a use for people without a hotel. Take a question that has a yes or a no for each whole number, such as "Is it prime?" The numbers with a yes form a club, so there are as many such questions as clubs. But each computer program is a text, and all texts together are countable, as Tale 10.4 has shown. A program can answer at most one such question for all numbers. So the programs are the rooms, the questions are the clubs, and there are questions about whole numbers that no program answers for all numbers. Better computers will not change this.
 
 ## Always something larger
 
-Oliver wanted to be careful for once. On the first night a guest was left over, he said, and still the sizes were the same. So a club that is left over proves nothing!
+Oliver wanted to be careful for once. On the first night a guest was left over, he said, and still the sizes were the same. So a club that is left over does not prove that the sizes differ!
 
 He was right, and so one has to say what "larger" means. The clubs are at least as many as the guests, because each guest $n$ can found the club with $n$ alone, and these clubs are all different. That is the first half. The second half is that *no* plan at all pairs the clubs with the rooms. On the first night one attempt failed and another one worked. Here every attempt fails. Only when both halves are true do we say that the clubs are **larger** in size than the guests.
 
-Now let the clubs themselves join together. A league has clubs as its members, as a guest is a member of a club. Two guests have 4 clubs, and 4 clubs have $2\cdot2\cdot2\cdot2=16$ leagues. And in the hotel? Think of a house with one room for each club, with the club as the guest. The reason holds for all houses, so it holds for this one: its leagues are larger in size than its clubs. Then come the unions of leagues, which are larger again.
+Now let the clubs themselves join together. A league has clubs as its members, as a guest is a member of a club. Two guests have 4 clubs, and 4 clubs have $2\cdot2\cdot2\cdot2=16$ leagues. And in the hotel? Think of a house with one room for each club, and let the club itself live there. For two guests this house has four rooms, and in one of them lives the Club of Nobody. The question at the door can be asked in such a house too, so the leagues are larger in size than the clubs. The clubs of leagues are larger again.
 
-![Figure 5. Two guests, four clubs, sixteen leagues. Each floor is larger in size than the one below it, and in the hotel it is the same.](figs/05-en.svg)
+![Figure 5. Two guests, four clubs, sixteen leagues. Each dot in a league stands for one of the four clubs. Each floor is larger in size than the one below it.](figs/05-en.svg)
 
 So there is no largest size. Whatever collection you have, its clubs are a larger one.
 
@@ -114,15 +114,15 @@ So there is no largest size. Whatever collection you have, its clubs are a large
 
 The porter had a last hope. What about a Club of Everything, with all guests, all clubs and all other things as members? Nothing could be larger than that.
 
-But on the last page of his club book somebody had stuck a label. *Here belong all clubs that are not members of themselves.* Most clubs are of this kind, for the chess club does not play chess. The Club of Everything would be a member of itself. Now ask about the club on the label: is it a member of itself? If yes, then it is not one of those that belong here. If no, then it is one of them, and it belongs here.
+But on the last page of his club book somebody had stuck a label. *The members of this club are all clubs that are not members of themselves.* The Club of Nobody may come in, for it has no members, and so it is not a member of itself. The Club of Everything may not, for it has all things as members, itself too. And the club on the label? If it is a member of itself, it may not come in. If it is not, it must come in.
 
-This is the question to guest 7 once more, but the end is different. The sleepless are a real club, for they were picked out of a house that was already there. They only have no room. On the label there is no room that we could take away. The club itself cannot exist. So mathematics has made a rule: members may be picked only out of a collection that one already has. And if there were a Club of Everything, one could pick the club of the label out of it. So a collection of all things does not exist either.
+This is the question to guest 7 once more, but the end is different. The sleepless are a real club, for they were picked out of the guests of a house, and they only have no room. The club on the label cannot exist at all. So mathematics has made a rule: members may be picked only out of a collection that one already has. And if there were a Club of Everything, one could pick the club of the label out of it. So a collection of all things does not exist either.
 
 ## The road so far
 
 ![Figure 6. What rests on what. The question at the door carries everything, for the small house, for the hotel and for all larger ones.](figs/06-en.svg)
 
-At noon the sleepless held their first meeting in the corridor, in slippers. A corridor is not a room.
+At noon the sleepless held their first meeting in the corridor, in slippers, because the porter still had no room for them.
 
 ::: {.verse}
 **Room Number Ten**
@@ -147,7 +147,7 @@ Behind the gatehouse there is a garden, and a wall cuts it into two halves. Each
 
 ## The mathematical secret
 
-> **Subset and power set.** A collection $S$ is a **subset** of $A$ if each member of $S$ is a member of $A$. The **power set** $\mathcal P(A)$ is the collection of all subsets of $A$. If $A$ has $n$ members, then $\mathcal P(A)$ has $2^n$.
+> **Subset and power set.** A collection $S$ is a **subset** of $A$ if each member of $S$ is a member of $A$. The **power set** $\mathcal P(A)$ is the collection of all subsets of $A$. If $A$ has $n$ members, then $\mathcal P(A)$ has $2^n$, for we double 1 exactly $n$ times.
 >
 > **Cantor's theorem.** Let $f$ give each member $a$ of $A$ a subset $f(a)$ of $A$. Then the subset
 > $$D=\{a\in A : a\notin f(a)\}$$
@@ -158,7 +158,7 @@ Behind the gatehouse there is a garden, and a wall cuts it into two halves. Each
 
 Read $a\notin f(a)$ as "$a$ is not a member of $f$ of $a$", that is, guest $a$ is not in the club that meets in room $a$. The proof is one line. If $D=f(d)$ for some $d$, then $d$ is in $D$ exactly when $d$ is not in $f(d)=D$, and this is impossible.
 
-The word "onto" means that each subset is reached. A pairing would be onto, so there is none. The map that sends $a$ to the subset $\{a\}$ is one-to-one, and this gives $A\preceq\mathcal P(A)$. That each floor of the ladder $\mathbb N\prec\mathcal P(\mathbb N)\prec\mathcal P(\mathcal P(\mathbb N))$ is also larger than all the floors far below needs the theorem of the next tale.
+The word "onto" means that each subset is reached. A pairing would be onto, so there is none. The map that sends $a$ to the subset $\{a\}$ is one-to-one, and this gives $A\preceq\mathcal P(A)$. On the ladder $\mathbb N\prec\mathcal P(\mathbb N)\prec\mathcal P(\mathcal P(\mathbb N))$ each floor is larger than the one below it. It is larger than all the floors farther down too, and the theorem of the next tale helps to show this.
 
 ## Alice's notebook
 
@@ -179,7 +179,7 @@ The word "onto" means that each subset is reached. A pairing would be onto, so t
 5. Turn the task around. Each club chooses one guest of the house as its patron. Can this be done so that each guest is the patron of at least one club?
 
 ::: {.answers}
-**Answers.** 1. The guests 1 and 3. 2. 32, and in 16 of them, for each club without the first guest has a partner with this guest. 3. No guest $n$ is smaller than $n$, so all are sleepless. The club of all guests has no room. 4. One plan that fails proves nothing. In Tale 10.1 a room was left over, and the sizes were the same. One must show that all plans fail. 5. Yes, if the house has a guest at all. The club with $n$ alone chooses $n$, and all other clubs choose guest 0. So there is a map from the clubs onto the guests, but none from the guests onto the clubs.
+**Answers.** 1. The guests 1 and 3. 2. 32, and in 16 of them, for each club without the first guest has a partner with this guest. 3. No guest $n$ is smaller than $n$, so all are sleepless. The club of all guests has no room. 4. An attempt that leaves something over does not prove that the sizes differ. In Tale 10.1 a room was left over, and the sizes were the same. One must show that all plans fail. 5. Yes, if the house has a guest at all. The club with $n$ alone chooses $n$, and all other clubs choose guest 0. So there is a map from the clubs onto the guests, but none from the guests onto the clubs.
 :::
 
 ## History notes

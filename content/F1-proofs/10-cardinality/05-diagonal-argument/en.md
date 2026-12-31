@@ -38,9 +38,9 @@ He played some of them. Page 1 he played for a whole minute, with great feeling,
 | And I'd notice a gap, with my skill, at my age.
 :::
 
-Oliver tried to catch him. He named a pattern that strikes at the squares, and it was on page 61. He named one that begins like a waltz and changes its mind after a hundred beats. The drummer licked his thumb and turned to page 3044. After the ninth attempt Oliver's hat belonged to the drummer. So the man must be right, said Oliver, and he said it with respect.
+Oliver bet his hat that he could name one that was missing. He named a pattern that strikes at the squares, and it was on page 61. He named one that begins like a waltz and changes its mind after a hundred beats. The drummer licked his thumb and turned to page 3044. After the ninth attempt the hat belonged to the drummer. So the man must be right, said Oliver, and he said it with respect.
 
-But nine patterns are only nine patterns. If one names a pattern and it is there, that shows nothing about the ones that nobody has named. And a missing one is hard to find by guessing. Alice had another plan. She would not guess a missing pattern. She would *make* one.
+But if one names a pattern and it is there, that shows nothing about the ones that nobody has named. And a missing one is hard to find by guessing. Alice had another plan. She would *make* a pattern that was missing.
 
 ## One beat from each page
 
@@ -69,13 +69,13 @@ The drummer closed the book and gave Oliver his hat back.
 
 The porter felt sorry for him and knew a remedy. In his house there is always room for one more. All patterns move one page down, and the new one gets page 0.
 
-This works, and it helps for as long as it takes to sharpen a pencil. For now it is a new book, and Alice reads its diagonal. Page 0 is now her own pattern, page 1 is the old page 0, and so on. She writes the opposite of each beat and gets 1 0 1 1 1 0 1 0 for the first eight. This pattern is not in the new book. One can add it too, or a hundred others, or one for each number, and mix them as in Tale 10.4. The result is again a book with a page for each number. And for each such book there is a pattern that it lacks.
+This helps for as long as it takes to sharpen a pencil. For now it is a new book, and Alice reads its diagonal. Page 0 is now her own pattern, page 1 is the old page 0, and so on. She writes the opposite of each beat and gets 1 0 1 1 1 0 1 0 for the first eight. This pattern is not in the new book. One can add it too, or a hundred others, or one for each number, and mix them as in Tale 10.4. The result is again a book with a page for each number. And for each such book there is a pattern that it lacks.
 
 ![Figure 4. The repaired book. The new pattern stands on page 0, the others have moved down by one, and the new diagonal gives another missing pattern.](figs/04-en.svg)
 
-Look at what Alice has used. She did not use the rules on the pages, and it did not matter how clever the drummer was. She used only that page $k$ has a beat $k$. So the reason holds for every book, also for one that nobody has written yet. There is no list of all drum patterns. A collection that is not countable is called **uncountable**, and this way to show it is called the **diagonal argument**.
+Look at what Alice has used. She did not need the rules on the pages. She used only that page $k$ has a beat $k$. So the reason holds for every book, also for one that nobody has written yet. There is no list of all drum patterns. A collection that is not countable is called **uncountable**, and this way to show it is called the **diagonal argument**.
 
-There is endless and endless, then. The whole numbers, the fractions and all the texts of the world fit into the hotel. The drum patterns do not fit, and no moving of guests will help. For the first time the porter looked at his corridor as if it were short.
+So endless collections do not all have one size. The whole numbers, the fractions and all the texts of the world fit into the hotel. The drum patterns do not fit, and no moving of guests will help. For the first time the porter looked at his corridor as if it were short.
 
 ## Why the fractions are safe
 
@@ -98,26 +98,26 @@ It is a number, certainly. But is it a fraction? The list has only promised all 
 
 A fraction can be known by its digits. Divide 1 by 7 on paper. The remainders are 1, 3, 2, 6, 4, 5, and then 1 comes again, so the digits 142857 come again too, and so for ever. When you divide by 7 there are only seven possible remainders, so one of them must come back. This is the reason with the umbrellas from Tale 10.2. So the digits of each fraction repeat from some place on.
 
-And the new number? It looks as if it would go on with fives for ever. Then it would be the fraction $\frac{41}{90}=0.4555\dots$ But $\frac{41}{90}$ is itself on the list. A program has counted: it stands in line 2601. Digit 2601 of it is a 5, so Oliver's rule writes a 4 there, and the run of fives is broken. (It is broken much earlier, at digit 29.) The same happens to each other fraction. The new number differs from all of them, so it is not a fraction, and its digits never settle down. It is missing from the list with full right, like a cow that is missing from a list of all horses.
+And the new number? It looks as if it would go on with fives for ever. Then it would be the fraction $\frac{41}{90}=0.4555\dots$ But $\frac{41}{90}$ is itself on the list, in line 2601, as a program has counted. Digit 2601 of it is a 5, so Oliver's rule writes a 4 there. The run of fives breaks at that place at the latest. The same happens to each other fraction. The new number differs from all of them, so it is not a fraction, and from no place on do its digits repeat. It is missing from the list with full right, like a cow that is missing from a list of all horses.
 
 ![Figure 5. Oliver's table. The new digits make a number that is not on the list. It does not have to be there, for it is no fraction.](figs/05-en.svg)
 
-That is the last step of the diagonal argument, and one forgets it easily. You make a thing that is not on the list. Then you must ask if it *belongs* on the list.
+That is the last step of the diagonal argument, and one forgets it easily. You make a thing that is not on the list. Then you must ask if it *belongs* on the list. In each line of the table, suppose that the list has all that it promises.
 
 | The list promises | The new thing | Does it belong there? |
 |---|---|---|
 | all drum patterns | an endless row of strikes and rests | yes, so the list is not complete |
-| all fractions from 0 to 1 | a decimal that never settles down | no, so the list may be complete |
-| all patterns that rest for ever from some beat on | a row that strikes again and again | no, so the list may be complete |
+| all fractions from 0 to 1 | a decimal that differs from every fraction | no, it is no fraction, and the list may be complete |
+| all patterns that rest for ever from some beat on | a row that strikes endlessly often, for it differs from every such pattern | no, and the list may be complete |
 | all numbers from 0 to 1 | a decimal | yes, so the list is not complete |
 
 ## Numbers without names
 
 The last line of the table is a great result, and Oliver had found it by accident. Suppose that somebody has a list of *all* the numbers between 0 and 1, as decimals. Oliver's rule makes a number between 0 and 1 that differs from line $k$ at digit $k$. So the list is not complete. The numbers of the line are uncountable.
 
-One small trap is there. Some numbers can be written in two ways: $0.1999\dots$ and $0.2000\dots$ are the same number, for no number has room between them. So two rows of digits can be different and still mean one number. But this happens only with endless nines and endless zeros. Oliver's number has only fours and fives, so it can be written in one way only, and it is really new.
+One small trap is there. Some numbers can be written in two ways: $0.1999\dots$ and $0.2000\dots$ are the same number, for no number fits between them. But this happens only with endless nines and endless zeros. Oliver's number has only fours and fives, so it can be written in one way only, and it is really new.
 
-Now remember the endless shelf from Tale 10.4. All texts are countable. A name, a formula, a recipe for finding the digits: each is a text. So only countably many numbers can ever have a name or a description. The others are uncountably many, for two countable collections together would be countable. Most numbers of the line will never be mentioned by anybody, and they lie there all the same.
+Now remember the endless shelf from Tale 10.4. All texts in one language are countable. A name, a formula, a recipe for finding the digits: each is a text. So the numbers with a name or a description in our language are countable. And the others? If they were countable too, then by Tale 10.4 both collections together would be countable. But together they are all the numbers of the line. So the numbers without a name are uncountable, and they lie on the line all the same.
 
 ## The road so far
 
@@ -151,7 +151,7 @@ The porter was reading the book once more, with his finger on page 4. The strike
 >
 > **The line.** The collection $\mathbb R$ of all numbers of the line is uncountable, and so are the numbers between 0 and 1. The fractions are countable, so uncountably many numbers are not fractions.
 
-Read $f(k)_k$ as "in row $k$, the entry at place $k$". The sum $1-x$ turns 1 into 0 and 0 into 1. Alice's rule is all that stands in the display.
+Read $f(k)_k$ as "in row $k$, the entry at place $k$". The difference $1-x$ turns 1 into 0 and 0 into 1. The formula says no more than Alice's rule.
 
 The numbers between 0 and 1 follow from Oliver's rule with 4 and 5. That each row of digits belongs to a number of the line is taken on trust here. It is a property of the line, and volume N1 speaks about it in Chapter 1. A part of a countable collection is countable, so the whole line cannot be countable either.
 
@@ -174,7 +174,7 @@ The numbers between 0 and 1 follow from Oliver's rule with 4 and 5. That each ro
 5. The numbers between 0 and 1 are uncountable. Why does it follow that some of them are not fractions?
 
 ::: {.answers}
-**Answers.** 1. The diagonal is 1, 0, 1, 0, so the new pattern begins 0 1 0 1. 2. "Compare beat 12. There I did the opposite of page 12." 3. In the last step. The new row can have endlessly many digits that are not zero, and then it is no whole number, so it does not belong on the list. 4. Yes. Such a pattern is known if one knows the finite row up to its last strike, and all finite rows are countable by Tale 10.4. 5. If all of them were fractions, they would be a part of the fractions and so countable.
+**Answers.** 1. The diagonal is 1, 0, 1, 0, so the new pattern begins 0 1 0 1. 2. "Compare beat 12. There I did the opposite of page 12." 3. In the last step. The new row can have endlessly many digits that are not zero, and then it is no whole number, so it does not belong on the list. 4. Yes. One knows such a pattern if one knows the finite row up to its last strike, and all finite rows together are countable by Tale 10.4. 5. If all of them were fractions, they would be a part of the fractions and so countable.
 :::
 
 ## History notes

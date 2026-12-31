@@ -22,7 +22,7 @@ TEXT = {
                 'Boxes: the beat k of page k and the opposite give a new row. The question if it belongs there has two ways out']),
     'vi': dict(
         page='trang', beat='nhịp', strike='gõ', rest='nghỉ', new='mới', mine='điệu mới', differ='khác nhau ở đây', line='hàng', number='số mới',
-        a=('Trang k có nhịp k', 'chỉ dùng đến điều này'), b=('Làm ngược lại', 'khác với từng trang'), c=('Dãy mới', 'không ở trang nào'), d=('Có thuộc về đó không?', 'câu hỏi cuối cùng'),
+        a=('Trang k có nhịp k', 'chỉ dùng đến điều này'), b=('Làm ngược lại', 'khác với từng trang'), c=('Điệu mới', 'không ở trang nào'), d=('Có thuộc về đó không?', 'câu hỏi cuối cùng'),
         e=('Điệu trống: có', 'không danh sách nào đủ'), f=('Phân số: không', 'danh sách có thể đủ'),
         titles=['Bảng tám trang, tám nhịp, chấm đặc là gõ và vòng rỗng là nghỉ',
                 'Cũng bảng ấy với đường chéo màu cam, bên dưới là điệu mới, ngược với đường chéo',
