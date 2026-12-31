@@ -17,7 +17,7 @@ WRONG = [1, 6, 7, 16, 20, 19, 13, 12, 11, 18, 17, 9, 8, 2, 3, 4, 5, 14, 15, 6]  
 
 def check(trip):
     """The faults of a list: islands that are missing, and steps for which there is no way."""
-    steps = list(zip(trip, trip[1:] + trip[:1]))
+    steps = list(zip(trip, trip[1:] + trip[:1], strict=True))
     return set(NEXT) - set(trip), [s for s in steps if s[1] not in NEXT[s[0]]]
 
 

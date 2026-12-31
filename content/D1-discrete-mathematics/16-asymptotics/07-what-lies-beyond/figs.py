@@ -41,7 +41,7 @@ def chart(t, trip=(), closed=False, left=()):
     for a, b in WAYS:
         s.line(*place(a), *place(b), GREY, 2)
     stops = [*trip, trip[0]] if closed else trip
-    for a, b in zip(stops, stops[1:]):
+    for a, b in zip(stops, stops[1:], strict=False):
         s.line(*place(a), *place(b), ORANGE, 6)
     for v in range(1, 21):
         x, y = place(v)
@@ -86,7 +86,7 @@ def questions(t, num):
     ends = {}
     for p in permutations((1, 2, 3)):
         a, b, c = p
-        ends[tuple(p['abc'.index(q[0])] < p['abc'.index(q[1])] for q in looks(p))] = ' '.join(x for _, x in sorted(zip((a, b, c), 'abc')))
+        ends[tuple(p['abc'.index(q[0])] < p['abc'.index(q[1])] for q in looks(p))] = ' '.join(x for _, x in sorted(zip((a, b, c), 'abc', strict=True)))
     at = {(): (350, 40), (True,): (190, 120), (False,): (510, 120), (True, True): (80, 200), (True, False): (260, 200), (False, True): (440, 200),
           (False, False): (620, 200), (True, False, True): (200, 285), (True, False, False): (320, 285), (False, False, True): (545, 285), (False, False, False): (650, 285)}
     ask = {(): 'a < b', (True,): 'b < c', (False,): 'a < c', (True, False): 'a < c', (False, False): 'b < c'}

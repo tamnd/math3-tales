@@ -30,7 +30,7 @@ def brute(ways, places, v):
     for k in range(len(others) + 1):
         for middle in permutations(others, k):
             row = (places[0], *middle, v)
-            best = min(best, sum(length(ways, a, b) for a, b in zip(row, row[1:])))
+            best = min(best, sum(length(ways, a, b) for a, b in zip(row, row[1:], strict=False)))
     return best
 
 
@@ -58,7 +58,7 @@ if __name__ == '__main__':
     # many small charts with lengths from 0 to 3, so that ties and zeros are tried too
     names = ['HA', 'HB', 'HC', 'AB', 'AC', 'BC']
     for w in product(range(4), repeat=6):
-        ways = dict(zip(names, w))
+        ways = dict(zip(names, w, strict=True))
         assert all(brute(ways, 'HABC', v) == rounds(ways, 'HABC')[1][v] for v in 'ABC')
     assert SOUP == {'HB', 'AB', 'BC', 'CD', 'CE', 'EF'} and sum(WAYS[e] for e in SOUP) == 20
     assert NET == {'AB', 'EF', 'HB', 'CD', 'AC', 'DE'} and sum(WAYS[e] for e in NET) == 18 and len(NET & SOUP) == 4

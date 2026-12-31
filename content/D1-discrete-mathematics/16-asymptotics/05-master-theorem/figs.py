@@ -1,6 +1,6 @@
 """The six pictures of D1 16.5, drawn from the storeys of sums.py."""
 from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
-from sums import N, RULES, floors
+from sums import RULES, N, floors
 
 TEXT = {
     'en': dict(
@@ -46,7 +46,7 @@ def house(t, num):
 
 def loads(t, num):
     s = Sheet(700, 310)
-    for c, (rule, word) in enumerate(zip(RULES, t['rules'])):
+    for c, (rule, word) in enumerate(zip(RULES, t['rules'], strict=True)):
         x, row = 122 + c * 226, floors(N, *rule)
         for k, v in enumerate(row):
             half = v / max(row) * 80

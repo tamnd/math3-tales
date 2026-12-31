@@ -1,22 +1,10 @@
 """The numbers of the workshop of D1 Chapter 16: two charts to play with, a net of strings and nine puzzles."""
-import sys
 from itertools import combinations
 from math import ceil, log2
 from pathlib import Path
+from runpy import run_path
 
-HERE = Path(__file__).resolve().parent.parent
-
-
-def other(folder):
-    """The names of the sums.py of another tale."""
-    sys.path.insert(0, str(HERE / folder))
-    space = {'__name__': folder}
-    exec(compile((HERE / folder / 'sums.py').read_text(), folder, 'exec'), space)
-    sys.path.pop(0)
-    return space
-
-
-SOUP = other('06-shortest-paths')
+SOUP = run_path(str(Path(__file__).resolve().parent.parent / '06-shortest-paths' / 'sums.py'))
 CHART = {'HA': 12, 'HC': 2, 'HE': 9, 'AC': 6, 'CE': 2, 'AD': 5, 'BC': 7, 'BD': 3, 'DF': 2, 'BF': 8}
 
 # Two charts of eleven islands. The second one has the way 6-7 instead of the way 1-5.

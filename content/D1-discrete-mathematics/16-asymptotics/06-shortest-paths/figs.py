@@ -42,9 +42,9 @@ def groove(e):
 
 def part(points, share):
     """The first part of a line of points, share from 0 to 1 of its length."""
-    lengths = [hypot(b[0] - a[0], b[1] - a[1]) for a, b in zip(points, points[1:])]
+    lengths = [hypot(b[0] - a[0], b[1] - a[1]) for a, b in zip(points, points[1:], strict=False)]
     left, out = share * sum(lengths), [points[0]]
-    for a, b, d in zip(points, points[1:], lengths):
+    for a, b, d in zip(points, points[1:], lengths, strict=False):
         if left <= d:
             return [*out, (a[0] + (b[0] - a[0]) * left / d, a[1] + (b[1] - a[1]) * left / d)]
         out.append(b)

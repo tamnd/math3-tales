@@ -15,7 +15,7 @@ Section 16.1 fixes the words "look" and "step", and all later sections use them.
 | 16.2 | To compare each with each costs n(n − 1)/2 comparisons | It costs n times n | The machine whistles forty times |
 | 16.2 | A faster machine moves the meeting point and cannot remove it | A machine that is fast enough beats each method | The reading machine against Oliver's board with hooks |
 | 16.2 | Big O means: some fixed lid fits from some place on | One must find the best factor | The account of the machine and the lid 4n² |
-| 16.2 | No lid C times n fits over n² | With a very large C it fits | The square lifts three lids |
+| 16.2 | No lid C times n fits over n² | If C is large enough, it fits | The square lifts three lids |
 | 16.2 | The sign = is read from left to right, and a lid says only "not more than" | O(n²) means that the time is about n² | A cat is an animal and a pilot is an animal |
 | 16.2 | A floor and a lid together give Theta | The lid is enough | The points between 3 and 4 |
 | 16.2 | In a sum of rounds the dearer half gives the floor | One needs the exact formula | Ten rounds and a dark square |
