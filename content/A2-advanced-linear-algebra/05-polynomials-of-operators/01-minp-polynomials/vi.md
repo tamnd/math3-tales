@@ -1,221 +1,174 @@
 ---
 title: Đem chia một công thức
+form: 2
+quote: "Ai tháo rời một tấm thẻ thì phải xếp các mảnh lại đúng thứ tự. Không có thứ tự nào đúng. Nhưng vẫn phải xếp lại."
+by: "Tờ thông báo dán trong ngăn kéo"
 ---
 
-::: riddle
-| Dù ai khởi sự từ đâu,
-| gặp tôi cũng chỉ còn câu số không.
-| Ngắn hơn thì chẳng ai xong,
-| ai xong cứ lấy tôi đong, chẳng thừa.
+Ngăn kéo của phòng vẽ dài mười một mét, còn phòng vẽ dài có bảy mét. Ai cần một tấm thẻ ở tận cuối thì phải ra khỏi cửa, băng qua hành lang rồi vào phòng nồi hơi, vì đuôi ngăn kéo thò qua tường sang bên ấy. Bác thợ lò vẫn phơi tất trên đó.
 
-*Chương 5. Đường ngắn nhất tới im lặng*
+Ngồi ở đầu này là bà họa viên của Xưởng Tối. Bà gài mỗi bên tai một cây bút chì, tay cầm cây thứ ba, và vẽ bản vẽ cho những cỗ máy không ai được phép mở ra.
+
+Alice hỏi bà bằng giọng khe khẽ, vì dưới này ai cũng nói nhỏ. Ở chương 4, cô bé đã thấy một cỗ máy có thể có nhiều phòng, và thứ gì ở phòng nào thì ở yên trong phòng ấy. Nhưng giờ cô không có bản vẽ, chỉ có một cái nút, bấm một lần thì máy chạy một nhịp. Chỉ bấm nút thôi thì có tìm ra các phòng không?
+
+"Tìm được," bà họa viên đáp, "nhưng trước hết phải học cách cắt một công thức."
+
+Công thức dặn ta phải làm gì với các nhịp máy. Chẳng hạn, lấy 3 lần cú đẩy ban đầu, 2 lần số trên mặt số sau một nhịp, 1 lần số trên mặt số sau hai nhịp, rồi cộng hết lại. Ghi lên thẻ thì thành $3+2x+x^2$. Số mũ của $x$ đếm số nhịp.
+
+![Hình 1. Một tấm thẻ và công thức ghi trên đó. Mỗi lũy thừa của x ứng với một số nhịp, con số đứng trước cho biết phải lấy bao nhiêu lần.](figs/01-vi.svg)
+
+Sách toán gọi một công thức như thế là **đa thức** của $x$. Các con số đứng trước là **hệ số**, lấy trong một trường, tức là một tập hợp số mà ở đó ta cộng, trừ, nhân, chia được (trừ chia cho 0), chẳng hạn các phân số, hoặc các giờ của chiếc đồng hồ năm giờ ở chương 1. Số mũ lớn nhất thật sự có mặt gọi là **bậc**, và hệ số đi cùng số mũ ấy là hệ số cao nhất. Công thức trên thẻ vừa rồi có bậc 2.
+
+## Tấm thẻ chẳng nói gì
+
+Oliver được giao việc dọn dẹp. Cậu bắt đầu từ xấp thẻ dành cho chiếc đồng hồ hai giờ. Đồng hồ này chỉ biết 0 và 1, và ở đó $1+1$ bằng 0. Có một tấm ghi $x^2+x$. Cậu thử giờ 0, được $0+0=0$. Cậu thử giờ 1, được $1+1=0$.
+
+"Hỏi gì tấm này cũng đáp số 0," Oliver nói, rồi ném luôn vào sọt giấy. Tấm thẻ rơi trúng con mèo Euclid, vì con mèo sống trong cái sọt ấy.
+
+Bà họa viên nhặt tấm thẻ lên, phủi sạch lông mèo. Oliver mới hỏi tấm thẻ về hai giờ của chiếc đồng hồ, bà bảo, mà ở phòng vẽ này sắp có thứ khác được đem thế vào chỗ $x$.
+
+Vậy công thức chính là danh sách các hệ số của mình. Hai công thức bằng nhau khi và chỉ khi hai danh sách giống hệt nhau. Thẻ $x^2+x$ có danh sách $0,1,1$, còn công thức 0 thì hệ số nào cũng bằng 0. Trên đồng hồ hai giờ, hai tấm cho cùng giá trị ở cả hai giờ, thế mà vẫn là hai tấm thẻ khác nhau.
+
+![Hình 2. Hai tấm thẻ dành cho đồng hồ hai giờ. Giá trị ở cả hai giờ đều như nhau, nhưng danh sách hệ số thì khác.](figs/02-vi.svg)
+
+## Mười bảy chia năm
+
+Trên bàn có hai tấm thẻ, $x^3-1$ và $x^2-1$. Những thẻ có chung một mảnh phải được xếp sau cùng một miếng bìa ngăn. Mảnh ở đây là một **nhân tử** có bậc từ 1 trở lên. Chẳng hạn $x+1$ là một mảnh của $x^2-1$, vì $x^2-1=(x+1)(x-1)$. Oliver chồng hai tấm lên nhau, giơ trước ngọn đèn mà soi, và thấy rõ nhất là ngọn đèn.
+
+"Cháu chia 17 cho 5 thế nào?" giáo sư Abel hỏi. Từ bữa sáng đến giờ ông vẫn gọt mãi một cây bút chì, và giờ thì cây bút ấy đã nhọn đến mức chính xác.
+
+Ta bớt 5 đi ba lần thì còn 2. Đến đó phải dừng, vì 2 nhỏ hơn 5. Với công thức, nhỏ hơn nghĩa là có bậc thấp hơn, mọi thứ khác giữ nguyên. Ta bớt đi $x$ lần $x^2-1$, cốt cho lũy thừa cao nhất mất đi:
+
+$$(x^3-1)-x\,(x^2-1)=x^3-1-x^3+x=x-1$$
+
+Bậc của $x-1$ là 1, bậc của $x^2-1$ là 2. Thế là dừng được rồi.
+
+| Đem chia | cho | Được | Còn dư |
+| --- | --- | --- | --- |
+| $17$ | $5$ | $3$ lần | $2$ |
+| $x^3-1$ | $x^2-1$ | $x$ lần | $x-1$ |
+| $x^2-1$ | $x-1$ | $x+1$ lần | $0$ |
+
+![Hình 3. Phép chia thứ nhất, mỗi lũy thừa một cột. Lũy thừa cao nhất mất đi, phần còn lại có bậc thấp hơn công thức chia.](figs/03-vi.svg)
+
+Nếu công thức chia bắt đầu bằng $2x^2$ thì ta phải chia cho 2, và trong một trường thì chia được. Ngoài hệ số cao nhất ấy ra, không phải chia cho số nào khác. Vì thế cách này dùng được trên mọi trường, và bao giờ cũng có lúc xong, vì sau mỗi bước bậc lại giảm.
+
+Cũng hai tấm thẻ ấy, Oliver có thể ra một kết quả khác không? Giả sử $a=qb+r$ mà cũng có $a=q'b+r'$. Khi đó $(q-q')\,b=r'-r$. Nếu $q$ khác $q'$ thì vế trái có bậc ít nhất bằng bậc của $b$, trong khi vế phải có bậc thấp hơn. Vậy $q=q'$, kéo theo $r=r'$.
+
+## Phần chung của hai tấm thẻ
+
+Hãy nhìn lại phép chia thứ nhất từ phía một mảnh. Mảnh nào có trong cả $x^3-1$ lẫn $x^2-1$ thì cũng có trong $x-1$, vì $x-1$ được ghép từ chính hai công thức ấy. Ngược lại, mảnh nào có trong $x^2-1$ và $x-1$ thì có trong $x^3-1=x\,(x^2-1)+(x-1)$. Thế nên cặp trên và cặp dưới có chung đúng những mảnh như nhau, mà cặp dưới thì nhỏ hơn.
+
+Phép chia thứ hai có số dư 0. Mảnh chung lớn nhất của hai tấm thẻ do đó là $x-1$. Đây là **ước chung lớn nhất** của chúng: nhân tử chung có bậc cao nhất, với hệ số cao nhất bằng 1.
+
+"Phép này mang tên Euclid," giáo sư nói. Con mèo ngẩng đầu lên, rồi lại gục xuống ngủ.
+
+![Hình 4. Ba cặp có chung đúng những mảnh như nhau. Phần dư của mỗi phép chia bước sang cặp sau, cho đến khi còn 0.](figs/04-vi.svg)
+
+::: {.verse}
+**Mười bảy chia năm**
+
+| Chia năm, mười bảy còn hai,
+| Số hai bé quá, để ngoài con dao.
+| Bậc cao đem cắt trước nào,
+| Đến khi bậc thấp hơn dao thì dừng.
+| Phần dư sạch hết thì mừng:
+| Dao là một mảnh vốn từng nằm trong.
 :::
 
-::: sofar
-**Chuyện đã qua.** Các cửa chống cháy đã đóng, và sau một cánh cửa có bốn mặt số của Số Tám cứ ba nhịp là im. Bốn mặt kia thì không bao giờ im. Bây giờ Xưởng Tối nghỉ mười đêm. Alice giữ cái ống nghe, Oliver nợ mọi người phần rửa bát, và chưa ai biết cỗ máy để làm gì.
+Phép chia thứ nhất còn cho một dòng mà Alice định tẩy đi, vì tưởng chỉ là nháp:
+
+$$x-1=1\cdot(x^3-1)+(-x)\cdot(x^2-1)$$
+
+"Để lại đấy," bà họa viên nói, và chép dòng ấy lên cổ tay áo. Dòng này cho thấy ước chung lớn nhất pha được từ chính hai tấm thẻ. Nếu hai tấm không có mảnh nào chung thì số 1 cũng pha được như vậy. Đến mục 5.5, bà sẽ dùng điều này để cắt một cỗ máy.
+
+## Thế một con số là đủ
+
+Muốn tìm số dư khi chia cho $x-2$ thì gần như chẳng phải chia. Lại lấy $x^3-1$:
+
+$$x^3-1=(x^2+2x+4)(x-2)+7$$
+
+Bây giờ cho $x$ bằng 2. Ngoặc $x-2$ bằng 0, nên cả tích bằng 0, chỉ còn lại 7. Mà $2^3-1$ đúng là 7. Cũng theo cách ấy, số dư khi chia cho $x-c$ luôn là giá trị tại $c$. Vậy $x-c$ là một nhân tử khi và chỉ khi giá trị tại $c$ bằng 0, và khi đó $c$ gọi là một **nghiệm**. Tại 1 giá trị là $1-1=0$, và ta gặp lại mảnh $x-1$.
+
+![Hình 5. Đường cong của x³ − 1. Độ cao tại 2 chính là số dư khi chia cho x − 2, còn tại 1 thì đường cong chạm trục ngang.](figs/05-vi.svg)
+
+## Tấm thẻ ghi bút đỏ
+
+Tấm tiếp theo ghi $x^2+1$. Oliver muốn cắt tấm này trên trường các phân số. Công thức bậc 2 chỉ có thể tách thành hai nhân tử bậc 1, mà mỗi nhân tử bậc 1 kéo theo một nghiệm. Nhưng bình phương của một phân số không bao giờ âm, nên $c^2+1$ ít nhất cũng bằng 1, không thể bằng 0. Không có nghiệm thì không cắt được. Một công thức có bậc từ 1 trở lên mà không viết được thành tích của hai công thức bậc thấp hơn thì gọi là **bất khả quy**. "KHÔNG CẮT ĐƯỢC", Oliver ghi lên thẻ bằng bút chì đỏ.
+
+Rồi Alice cầm tấm thẻ sang kệ của chiếc đồng hồ năm giờ.
+
+| Giờ $c$ | $0$ | $1$ | $2$ | $3$ | $4$ |
+| --- | --- | --- | --- | --- | --- |
+| $c^2$ | $0$ | $1$ | $4$ | $4$ | $1$ |
+| $c^2+1$ | $1$ | $2$ | $0$ | $0$ | $2$ |
+
+![Hình 6. Chiếc đồng hồ năm giờ. Bên ngoài mỗi giờ ghi giá trị của x² + 1 tại giờ ấy, và có hai giờ cho số 0.](figs/06-vi.svg)
+
+Giờ 2 và giờ 3 là hai nghiệm. Vậy $x-2$ và $x-3$ là hai nhân tử, mà trên đồng hồ này thì đó chính là $x+3$ và $x+2$. Thử lại: $(x+2)(x+3)=x^2+5x+6$, ở đây 5 là 0 còn 6 là 1. Tấm thẻ rời ra làm hai ngay trong tay Alice. Oliver cầm bút đỏ viết thêm "Ở ĐẰNG KIA" bên dưới dòng chữ của mình, kèm một mũi tên chỉ về phía kệ phân số.
+
+Nói "bất khả quy" tức là nói về một công thức cùng với một trường. Tấm thẻ $x^4-1$ cũng cho thấy như vậy. Trên các phân số, tấm này có ba mảnh. Trên đồng hồ năm giờ thì có bốn, vì mảnh $x^2+1$ lại tách đôi.
+
+![Hình 7. Công thức x⁴ − 1 được cắt đến cùng, trên các phân số và trên đồng hồ năm giờ.](figs/07-vi.svg)
+
+Có một chỗ phải cẩn thận. Thẻ không có nghiệm thì không cắt được, điều ấy chỉ đúng với bậc 2 và bậc 3, vì khi ấy cắt kiểu gì cũng ra một nhân tử bậc 1. Tấm $x^4+2x^2+1$ không có nghiệm nào trong các phân số, vậy mà vẫn bằng $(x^2+1)(x^2+1)$.
+
+Ngăn kéo được sắp theo cách này. Mỗi công thức bậc từ 1 trở lên là một con số nhân với những mảnh bất khả quy có hệ số cao nhất bằng 1. Ai cắt thì cũng ra đúng những mảnh ấy, chỉ có thứ tự là có thể khác. Điều này ta tạm tin. Chứng minh nằm ở mục 5.1 của sách toán, và phải dùng đến dòng chữ trên cổ tay áo.
+
+## Con đường đã đi
+
+![Hình 8. Từ danh sách trên tấm thẻ đến những mảnh cuối cùng.](figs/08-vi.svg)
+
+Công thức chia được như số, vì mỗi bước lại bỏ được lũy thừa cao nhất. Từ đó ta có mảnh chung lớn nhất, có lối tắt nhờ nghiệm, và có những mảnh cuối cùng của mỗi tấm thẻ.
+
+::: {.verse}
+**Bút chì đỏ**
+
+| "Không sao cắt được", cậu ghi,
+| Thẻ sang tủ khác tức thì tách đôi.
+| Hai lần hai, một nữa thôi,
+| Kim về đúng số 0 ngồi nghỉ ngơi.
+| Cắt hay không cắt, bạn ơi,
+| Phải xem trường số ở nơi ta làm.
 :::
 
-Hôm ngày ngắn nhất trong năm, ai cũng lên trên.
-
-Thang máy phải chạy bốn chuyến. Gilmirk đi với cái va li kêu lọc xọc, Gerdisk đi với cuốn sổ, còn Forsolk đi áp chót, vì ông đứng đếm người vào thang. Isolka đã gỡ cái đồng hồ mặt kính nứt trên tường xuống và treo nó cạnh Số Tám. "Để cô ấy khỏi phải ở một mình," bà nói. Bà không nói cô ấy là cô nào. Bà Gessolk đặt một nồi súp lên bếp, dựa vào nồi một mảnh giấy. *Nhớ khuấy. Đừng để sôi.* Rồi bà phải cúi xuống mới qua được cửa thang, tại cái mũ.
-
-Sau đó chỉ còn nghe tiếng nước.
-
-"Mười đêm," Dunmirra nói. Bà ở lại. Phải có người giữ phanh, với lại xưa nay bà chẳng thích trên kia. "Từ giờ đến lúc ca thợ về, các cháu được quay máy bằng tay, miễn là có tôi. Nhưng hôm nay thì chưa. Hôm nay có việc." Và bà đưa cho Alice một tấm bìa.
-
-Nó xuống theo chuyến thang cuối. Đó là thư của bác thợ bánh ở Làng Mái Đỏ, còn dính bột.
-
-*Bánh cho Xưởng. Một khối vuông, to bằng cái khuôn. Ở góc thiếu một khối nhỏ, vì tôi phải nếm thử. Kèm một tấm hạnh nhân, dài rộng bằng khuôn, dày một đốt tay. Tấm này cũng thiếu một khối nhỏ. Cả hai phải cắt thành thanh, dày một đốt, dài bằng nhau hết, không thừa mẩu nào. Nửa tiếng nữa bánh xuống. Cắt lúc còn ấm, không thì thôi.*
-
-"Hộp đựng thanh bánh là phần tôi," Dunmirra nói. Cạnh bà có một chồng sắt tây và một cái kéo. "Tôi cần nửa tiếng để làm. Nên phải biết ngay bây giờ một thanh dài bao nhiêu. Càng dài càng tốt. Hộp ngắn thì phí nắp."
-
-"Khuôn to chừng nào ạ?" Oliver hỏi.
-
-"Cái nào sạch thì ông ấy dùng."
-
-## Bốn cỡ khuôn
-
-Ở mặt sau, bác thợ bánh viết lại một lần nữa cho người đang vội. Cạnh khuôn bác gọi là *x*.
-
-$$\text{bánh}=x^3-1,\qquad\text{tấm hạnh nhân}=x^2-1$$
-
-"Đây là công thức mà," Oliver nói. "Một thìa lấy từ lọ *x*³, rồi bớt đi một thìa số một." Cậu biết chúng từ hồi ở kho của Forsolk.
-
-"Nhưng lần này *x* là một thứ có thật," Alice nói. "Nó là cái khuôn."
-
-![Hình 1. Cái bánh và tấm hạnh nhân, ở đây vẽ cho khuôn bốn đốt. Mỗi thứ mất một khối nhỏ.](figs/1-cake.svg)
-
-"Vậy thì mình thử," Oliver nói. "Cứ cho là bốn đốt. Bánh có sáu mươi tư khối nhỏ bớt một, là sáu mươi ba. Tấm kia mười sáu bớt một, là mười lăm. Nếu mỗi thanh dài ba đốt thì được hai mươi mốt thanh bánh và năm thanh hạnh nhân. Không thừa mẩu nào. Mà cũng chẳng có số nào lớn hơn chia hết được cả hai." Cậu quay sang Dunmirra. "Ba đốt ạ."
-
-Dunmirra đặt kéo vào tấm sắt tây.
-
-"Thế nhỡ cái khuôn sạch là cái năm đốt?" Alice hỏi.
-
-Oliver tính. Một trăm hai mươi tư và hai mươi tư. Ba không chia hết một trăm hai mươi tư. "Bốn," cậu nói. "Thế thì phải bốn đốt. Khoan đã ạ." Dunmirra lại nhấc kéo ra. "Khuôn bảy thì là ba trăm bốn mươi hai và bốn mươi tám. Sáu! Lần nào cũng kém khuôn một đốt. Kém một! Bác cứ làm ngắn hơn khuôn một đốt, khuôn nào cũng thế ạ."
-
-"Cháu biết chắc," Dunmirra hỏi, "hay mới thấy ba lần?"
-
-"Ba lần là nhiều rồi ạ," Oliver nói.
-
-Alice lại lật tấm bìa. Tận dưới cùng, viết chéo qua góc, còn có mấy dòng nữa. "Bác ấy còn gửi cả bánh gừng," cô nói. "Một tấm to bằng khuôn, có thêm một khối nhỏ đặt *lên trên*, cho mèo. Và một thanh dài hơn khuôn một đốt. Cũng cắt thành thanh dài bằng nhau hết." Cô viết lên sàn: *x*² + 1 và *x* + 1.
-
-"Khuôn ba, mười và bốn. Hai thì được," Oliver nói. Bây giờ cậu tính nhanh lắm. "Khuôn năm, hai mươi sáu và sáu. Hai. Khuôn bảy, năm mươi và tám. Hai! Lúc nào cũng là hai."
-
-Dunmirra gấp một cái hộp hai đốt. Bà làm sắt tây rất nhanh. Cái hộp nằm đó, có cả nắp, và là một cái hộp tốt.
-
-"Còn khuôn bốn?" Alice hỏi.
-
-"Mười bảy và năm," Oliver nói, rồi một lúc cậu không nói gì. Mười bảy và năm thì chỉ có một chia hết.
-
-"Ba lần," Dunmirra nói. Bà lấy cái hộp đựng diêm.
-
-## Không cần cái khuôn
-
-"Lần nào anh cũng hỏi nó to bao nhiêu," Oliver nói. "Nên lần nào anh cũng chỉ được câu trả lời cho một cái khuôn."
-
-"Thì đừng hỏi nữa," Alice nói. "Mình chia luôn hai *công thức*. Với số thì mình vẫn chia được mà có cần biết đang đếm cái gì đâu. Tấm hạnh nhân vào cái bánh được mấy lần?"
-
-"Tấm này? Vào cái bánh?" Cậu nhìn hai hình vẽ. "Thì xếp chồng lên. Khuôn cao *x*, mỗi tấm dày một đốt. Vậy là *x* lần."
-
-"Còn dư gì?"
-
-Câu này khó hơn. Họ sang bếp của bà Gessolk lấy đường viên, sáu mươi ba viên, rồi mấy lần mười lăm viên. Bốn tấm chồng lên nhau thành một cái tháp có khe ở góc, vì tấm nào cũng thiếu một viên ở đúng chỗ ấy. Còn cái bánh thì chỉ thiếu viên trên cùng. Vậy phần dư nằm trong khe. Nó cao bằng cái tháp bớt một.
-
-$$x^3-1=x\cdot(x^2-1)+(x-1)$$
-
-"Dư *x* trừ một," Alice nói.
-
-![Hình 2. Cái bánh là một chồng tấm hạnh nhân cộng thêm một thanh. Thanh ấy vừa cái khe ở góc, và ngắn hơn khuôn một đốt.](figs/2-divide.svg)
-
-"Kém khuôn một đốt!" Oliver nói. "Nó đây rồi! Nhưng ai bảo phần dư là đáp số?"
-
-Euclid đã ngồi xuống giữa cái tháp đường và cái hộp diêm. Nó nhìn thứ này rồi nhìn thứ kia.
-
-"Cái gì vào được cả hai," Alice nói chậm rãi, "thì vào được cái bánh, và vào được *x* tấm hạnh nhân. Thế thì nó phải vào được phần còn lại. Không tránh được. Không thanh nào dài hơn phần dư được đâu."
-
-"Nhưng ngắn hơn thì biết đâu đấy. Giờ còn phải xem phần dư có vào được tấm hạnh nhân không." Oliver đã bắt tay vào làm. "*x* trừ một vào *x*² trừ một. Lấy *x* lần thì được *x*² trừ *x*. Còn lại *x* trừ một. Vậy thêm một lần nữa. *x* cộng một lần, hết sạch!" Cậu ngẩng lên. "Mà vào được một tấm thì vào được mọi tấm, vào được cả chính nó, gộp lại là cái bánh. Mình có hỏi gì đến cái khuôn đâu."
-
-$$x^2-1=(x+1)(x-1)$$
-
-"Kém khuôn một đốt ạ," Alice nói với Dunmirra. "Giờ thì chúng cháu biết chắc."
-
-Thế còn bánh gừng? Bạn làm được trước cả Oliver đấy. Hãy chia *x*² + 1 cho *x* + 1. Cho thanh ấy vào được bao nhiêu lần thì cho, đầu tiên là *x* lần, rồi xem đang còn gì. Cuối cùng dư bao nhiêu, và sao lần nào Oliver cũng thấy số hai?
-
-::: {.play #recipe-division}
-![](figs/play-still.svg)
-
-**Vào được mấy lần?** Bạn bớt dần từng phần của số chia, cho đến khi phần dư ngắn hơn số chia. Chọn sai thì phần dư lại dài ra. Ở phần thứ ba, bạn đi tìm phần chung lớn nhất của hai công thức. Làm trên giấy thì viết các lọ thành cột, và lần nào cũng khử lọ cao nhất trước.
-:::
-
-"*x* lần," Oliver nói. "Được *x*² cộng *x*. Thế là thừa một *x*, anh lại lấy bớt ra một thanh. Còn hai." Cậu nhăn mặt. "Thế này đã là phần dư chưa nhỉ? Nếu khuôn có một đốt thì hai bằng đúng cái thanh rồi."
-
-"Anh lại hỏi cái khuôn," Alice nói. "Công thức làm gì có to với nhỏ. Nó chỉ có *dài* với *ngắn* thôi. Cứ xem lọ cao nhất. Ở cái thanh thì là lọ *x*. Ở số hai thì chỉ có lọ 1. Ngắn hơn rồi, nên mình dừng."
-
-"Vậy cái gì vào được cả bánh gừng lẫn thanh kia thì vào được số hai," Oliver nói. "Số hai! Trong đó làm gì có *x* nào. Hai thứ ấy chẳng có gì chung ngoài một con số." Cậu vỗ trán. "Mà anh toàn lấy khuôn lẻ. Khuôn lẻ thì cả hai đều chẵn, có thế thôi. Chẳng liên quan gì đến bánh gừng."
-
-Cậu nhìn cái hộp diêm. "Hóa ra là tình cờ," cậu nói, "mà lại có cả nắp."
-
-## Cái khuôn sáu đốt
-
-Chuông kêu, và thang máy xuống. Mùi bơ và mùi cam bay ra tận chỗ máy bơm.
-
-Cái khuôn sạch là cái sáu đốt. Chẳng ai nghĩ đến sáu. Dunmirra đã cắt sẵn năm mươi dải sắt tây, chỉ còn nếp gấp cuối. Bây giờ bà ướm chúng vào cạnh khuôn, bớt một đốt rồi gấp. Thành năm. Bà căng một sợi dây thép lên khung, còn Alice với Oliver đẩy.
-
-Trước tiên họ cắt bỏ một đốt ở mặt bên. Phần lớn rộng năm đốt, chia được ba mươi sáu thanh. Rồi họ cắt một đốt khỏi lát mỏng còn lại, được sáu thanh. Còn cái dải sót lại cuối cùng thì vốn đã mất một khối nhỏ cho bác thợ bánh. Nó sẵn là một thanh rồi.
-
-"Ba mươi sáu, sáu và một," Alice nói. "*x*², *x* và một." Cô không có giấy nên viết lên tay áo: *x*² + *x* + 1. Cô thích nhìn nó. Nó giống cái cầu thang cho một người bé xíu.
-
-![Hình 3. Bốn mươi ba thanh bánh chia ba nhóm, và bảy thanh hạnh nhân. Cuốn lịch trên bàn thì vẫn treo ở đó như mọi khi.](figs/3-table.svg)
-
-Bốn mươi ba thanh bánh và bảy thanh hạnh nhân. Không thừa một mẩu nào, hay ít ra không có mẩu nào dính dáng đến phép chia. Những mẩu khác thì Euclid lo.
-
-"Đây là phần chung lớn nhất," giáo sư nói. Giáo sư cầm một tay thanh bánh, một tay thanh hạnh nhân, đặt cạnh nhau. Chúng dài bằng nhau. "Lạ ở chỗ này. Ta đi tìm thứ lớn nhất vào được cả hai. Vậy mà tìm ra nó bằng cách lấy thứ này bớt đi mấy lần thứ kia. Một cái bánh, bớt *x* tấm. Chẳng ai phải đi dò ước số nào."
-
-"Bố tôi làm thế với dây thừng," Dunmirra nói. Bà ăn chậm rãi, như người ta ăn một thứ mà chính mình đã làm hộp cho nó.
-
-Họ ngồi dưới cuốn lịch. Lịch ghi tháng Mười Một.
+Bà họa viên đẩy ngăn kéo vào, và bên phòng nồi hơi có thứ gì rơi xuống đánh phịch một tiếng nhẹ. Rồi bà đặt lên bàn một cỗ máy nhỏ có hai mặt số, trước máy để một tấm thẻ có chữ $x$. Từ nãy đến giờ ta mới chỉ thế các con số vào chỗ $x$. Nếu thả cả cỗ máy vào đó thì sao?
 
 ## Bí mật toán học
 
-Một công thức pha từ các lọ $1,x,x^2,\dots$ gọi là **đa thức**. Số của lọ cao nhất gọi là **bậc**. Đa thức chia được cho nhau như số nguyên, và cũng có phần dư. Cho $a$ và $b$ tùy ý, miễn $b$ khác không, thì có đúng một cặp $q$, $r$ để
+> **Phép chia có dư.** Cho trường $F$ và hai đa thức $a$, $b$ trên $F$, với $b\neq0$. Có đúng một cặp $q$, $r$ sao cho $a=qb+r$, trong đó $r=0$ hoặc $\deg r<\deg b$.
+>
+> **Nghiệm.** Số dư khi chia $a$ cho $x-c$ là $a(c)$. Vậy $x-c$ là ước của $a$ khi và chỉ khi $a(c)=0$.
+>
+> **Ước chung lớn nhất.** Nếu $a$ và $b$ không cùng bằng 0 thì cứ chia liên tiếp sẽ ra ước chung lớn nhất $d$ của chúng, và có hai đa thức $s$, $t$ sao cho $d=sa+tb$. Khi $d=1$, ta nói $a$ và $b$ nguyên tố cùng nhau.
+>
+> **Nhân tử bất khả quy.** Trên một trường, mỗi đa thức bậc ít nhất 1 là tích của một số với những nhân tử bất khả quy có hệ số cao nhất bằng 1. Các nhân tử ấy là duy nhất, không kể thứ tự.
 
-$$a=qb+r,\qquad\deg r<\deg b$$
+Ký hiệu $\deg r$ là bậc của $r$. Một đa thức là ước của $a$ nếu đem chia $a$ cho đa thức ấy thì không còn dư. Đa thức 0 không có bậc, nên trong khung phải nhắc riêng.
 
-Với số nguyên thì phần dư phải *nhỏ* hơn. Ở đây nó phải *ngắn* hơn. Trong khi chia ta chỉ phải chia cho hệ số đứng đầu của $b$, nên cách này làm được trên mọi trường.
+## Sổ tay của Alice
 
-Đặt phần dư vào chỗ của đa thức dài hơn rồi chia tiếp. Đó là thuật toán Euclid, và nó tìm ra **ước chung lớn nhất** $g$. Mỗi bước bậc lại giảm, nên sớm muộn cũng xong. $g$ chỉ xác định sai khác một con số nhân vào, và ta chọn đa thức có hệ số đứng đầu bằng 1. Đi ngược lại các dòng thì được câu của Bézout: có $s$ và $t$ để
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+| --- | --- | --- |
+| Đa thức | Tấm thẻ với danh sách hệ số, không phải các giá trị | Thế được cả những thứ không phải là số |
+| Số dư | 17 còn dư 2, $x^3-1$ còn dư $x-1$ | Đưa một câu hỏi về câu hỏi nhỏ hơn |
+| Nghiệm | Đường cong chạm trục ngang | Tìm nhân tử mà không cần chia |
+| Ước chung lớn nhất | Những cặp thẻ nhỏ dần | Biết hai công thức có gì chung |
+| Cách pha $sa+tb$ | Dòng chữ trên cổ tay áo | Cắt một cỗ máy ở mục 5.5 |
+| Bất khả quy | Tấm thẻ ghi bút đỏ, kèm tên trường | Biết lúc nào không cắt thêm được nữa |
 
-$$sa+tb=g$$
+## Thử nghĩ xem
 
-Với cái bánh thì chỉ một dòng: $1\cdot(x^3-1)-x\cdot(x^2-1)=x-1$. Nếu $g=1$ thì ta nói hai đa thức **nguyên tố cùng nhau**. Tấm bánh gừng và cái thanh là như thế, dù *giá trị* của chúng nhiều khi cùng chẵn.
+1. Chia $x^5-3x^3+x+2$ cho $x^2-1$.
+2. Trên đồng hồ hai giờ, $x^3+x+1$ có bất khả quy không?
+3. Trên đồng hồ hai giờ, $x^2+1$ là tích của hai nhân tử bậc 1. Đó là những nhân tử nào?
 
-Có những công thức không ghép được từ các công thức ngắn hơn. Chúng gọi là **bất khả quy**, và chúng đóng vai các số nguyên tố. Đa thức nào có chứa $x$ thì cũng tách được thành chúng theo đúng một cách, không kể thứ tự và các con số nhân vào. Cái nào bất khả quy là tùy trường: $x^2+1$ bất khả quy trên các số thường, còn có số quay thì nó tách thành $(x-i)(x+i)$. Chẳng mấy nữa ta sẽ cần đến điều này.
-
-## Câu đố
-
-1. Chia $x^4+1$ cho $x^2+x+1$. Phần dư là gì?
-2. Bác thợ bánh gửi một thanh có bốn cạnh, $x^4-1$, và chẳng ai biết đó là cái gì. Nó phải được cắt cùng với cái bánh $x^3-1$ thành những thanh dài bằng nhau. Thanh dài nhất là bao nhiêu? Còn với $x^6-1$ và $x^4-1$ thì sao?
-3. Chia $x^3-3x+5$ cho $x-2$. Rồi thay $x$ bằng 2 trong $x^3-3x+5$. Bạn thấy gì, và vì sao lại thế?
-
-::: answers
-**1.** $x^4+1=(x^2-x)(x^2+x+1)+(x+1)$, vậy phần dư là $x+1$. **2.** $x^4-1=x(x^3-1)+(x-1)$, mà $x-1$ vào được cái bánh. Vậy lại là kém khuôn một đốt. Với cặp kia thì là $x^2-1$: phần dư đầu tiên là $x^2-1$, và nó chia hết $x^4-1$. Hai số mũ 6 và 4 có ước chung là 2, và đó không phải chuyện tình cờ. **3.** Phần dư là 7, giá trị cũng là 7. Trong $a=q\cdot(x-2)+r$ thì phần dư không chứa lọ $x$, nên nó là một con số. Thay $x$ bằng 2 thì phần đầu mất.
+::: {.answers}
+**Lời giải.** 1. Bớt đi $x^3$ lần $x^2-1$ thì còn $-2x^3+x+2$. Bớt đi $-2x$ lần $x^2-1$ thì còn $-x+2$, bậc là 1. Vậy thương là $x^3-2x$, số dư là $-x+2$. 2. Có. Tại 0 giá trị là 1, tại 1 giá trị là $1+1+1=3$, tức là 1 trên đồng hồ này. Không có nghiệm, và với bậc 3 thì thế là đủ. 3. Tại 1 giá trị là $1+1=0$, nên $x-1$ là một nhân tử, mà ở đây $-1$ cũng là 1. Tích là $(x+1)(x+1)=x^2+2x+1=x^2+1$, vì 2 là 0.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Bánh thật thì rụng vụn, và sợi dây thép cũng có bề dày. Cạnh khuôn thì đúng một số nguyên đốt tay, vì chỉ khi ấy mới đếm được khối nhỏ. Riêng phép chia công thức thì chẳng cần gì những thứ ấy.
+**Lấy đi từ chỗ trống, năm mười chín tuổi.** Al-Samawal lớn lên ở Baghdad và bắt đầu học toán nghiêm túc khi khoảng mười ba tuổi. Mười tám tuổi, ông đã đọc gần hết sách toán tìm được thời ấy, và mười chín tuổi thì viết một cuốn sách về đại số, nhan đề *al-Bahir fi'l-jabr*. Trong sách ông chỉ cách cộng, trừ, nhân và chia các đa thức, kể cả với những lũy thừa như $x^{-1}$. Khi chia, có lúc phải bớt nhiều hơn số đang có. Quy tắc của ông nói rằng lấy một số dương từ một lũy thừa còn trống thì được chính số ấy, nhưng âm. Ông còn là thầy thuốc, và có mấy vị vua chúa từng là người bệnh của ông. Ngày nay, hễ phép chia đa thức gặp một lũy thừa còn thiếu thì ta vẫn làm đúng theo quy tắc này.
 
-Alice bảo ta chia công thức chứ không chia số. Đó không chỉ là mẹo. Trên cái đồng hồ hai giờ, $x^2+x$ luôn bằng không, thay $x$ bằng gì cũng thế. Vậy mà nó vẫn không phải là công thức rỗng. Hai đa thức bằng nhau khi các lọ của chúng khớp nhau, chứ giá trị khớp nhau thì chưa đủ.
-
-## Trên bến tàu
-
-Rửa bát thì vẫn là Oliver. Giữa cái đĩa thứ tư và cái đĩa thứ năm cậu hát, vì căn phòng vắng đến nỗi nó hát lại.
-
-::: verse
-| Bớt đi đến lúc không vào,
-| phần dư ngắn lại thì trao việc này:
-| lấy dư mà chia tiếp ngay,
-| số chia sau chót cầm tay, đúng rồi.
-:::
-
-Trên đường đi ngủ, Dunmirra dẫn họ qua chỗ Số Tám. Cái tay quay lớn treo trên tường, trên hai cái móc. Nó dài bằng Oliver. Trên cần phanh có những vạch phấn, mười vạch một hàng, và có ba mươi hàng.
-
-"Ba trăm vòng," Dunmirra nói. "Hai cháu một đầu, giáo sư một đầu. Tôi đã tính theo sức ăn của các cháu. Quá số ấy thì hết hơi."
-
-Oliver đếm số hàng. Rồi cậu nhìn các mặt số, rồi nhìn thanh bánh cậu để dành ăn đêm.
-
-"Sáng nay *x* là một chữ trên giấy," cậu nói. "Rồi nó là cái khuôn. Nó có nhất thiết phải là một *con số* không?"
-
-"Chứ còn là gì được?" Alice hỏi.
-
-Cậu lấy thanh bánh mà chỉ.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có thật đấy · Cái bánh cho hai người**
-
-Ngày 20 tháng 12 năm 1906, tờ *Nature* in một lá thư nhan đề "Cắt bánh tròn theo nguyên tắc khoa học". Thư ký tắt F. G., đó là Francis Galton, khi ấy 84 tuổi. Ông viết rằng Giáng sinh làm ông nghĩ đến bánh. Hai người ăn vừa phải thì ăn một cái bánh tròn nhỏ trong ba ngày. Cắt hình nan quạt thì mặt cắt bị khô, và ông chê cách ấy là "rất dở". Ông cắt một lát phẳng xuyên qua giữa bánh, rồi ép hai nửa lại với nhau, buộc bằng một vòng dây chun. Hôm sau thì cắt ngang. Thế là gần như chẳng chỗ nào bị khô.
-
-*Nguồn: F. G., "Cutting a Round Cake on Scientific Principles", Nature, 20 tháng 12 năm 1906, trang 173.*
-:::
-
-::: card
-**Từ này ở đâu ra? · Một từ ghép vụng**
-
-Trong tiếng Anh, đa thức là *polynomial*. *Poly* là tiếng Hy Lạp, nghĩa là "nhiều". Còn *nomial* thì cắt ra từ chữ *binomial*, mà chữ này gốc Latinh. Vậy là từ ấy có cái đầu Hy Lạp và cái đuôi Latinh, và những người yêu chữ nghĩa chưa bao giờ tha thứ cho nó. Nhà từ nguyên học Walter Skeat gọi nó là "một từ đặt sai cách" và là từ lai. Trong một cuốn sách năm 1674, Samuel Jeake giải thích cho độc giả Anh: "Multinomial, hay Polynomial, nghĩa là nhiều tên". Từ thứ nhất thì Latinh từ đầu đến cuối. Từ thứ hai lại thắng.
-
-*Nguồn: Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics", chữ P.*
-:::
-
-::: links
-**Truyện sau:** 5.2, *Thả cỗ máy vào công thức*, ở đó cái tay quay lớn được gỡ khỏi móc, và người ta trừ đi một việc chưa ai làm.
-
-**Quay lại:** 1.2, *Mười điều luật trong bóng tối*, ở đó các công thức nằm trên kệ mà chưa ai đem chia. Và 1.1, *Chiếc đồng hồ năm giờ*, để nhớ đến cái đồng hồ mà một cộng một bằng không.
-
-**Bưu thiếp từ ga P2** (Thống kê): *"Oliver thân mến, chúng tôi thấy ba lần liền nên đã đem in. Hôm nay trời mưa. Nhờ cháu gửi cho một cái hộp có nắp. Edmund & Sons, chi nhánh Dự Báo."*
-
-**Trong Math3 Handbook:** A2, mục 5.1, mệnh đề `prop:minp-division` và `prop:minp-bezout`, định nghĩa `def:minp-gcd`, ví dụ `ex:minp-gcd`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Ibn Yahya al-Maghribi Al-Samawal", MacTutor History of Mathematics Archive.*
