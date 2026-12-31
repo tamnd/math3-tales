@@ -162,8 +162,8 @@ def road(t, num):
     for x, words in zip((8, 182, 356, 530), t["small"], strict=True):
         s.rect(x, 100, 162, 86, BLUE, INK, 1.5, r=10, opacity=.18)
         s.arrow(max(130, min(570, x + 81)), 64, x + 81, 97, INK, 2)
-        for i, words in enumerate(words.split("|")):
-            s.text(x + 81, 126 + i * 22, words, size=15, bold=True)
+        for i, line in enumerate(words.split("|")):
+            s.text(x + 81, 126 + i * 22, line, size=15, bold=True)
     s.arrow(437, 188, 480, 212, INK, 2)
     s.arrow(611, 188, 570, 212, INK, 2)
     s.rect(400, 214, 250, 40, "#fff", INK, 2, r=10)
