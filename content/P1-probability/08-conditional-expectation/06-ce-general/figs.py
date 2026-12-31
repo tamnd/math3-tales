@@ -3,30 +3,30 @@ import kit
 from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
 from sums import QUESTIONS, baskets
 
-WATER, WOOD, GLASS = '#9cc3d8', '#c79a62', '#e9f1f2'
+WATER, WOOD, DARK = '#9cc3d8', '#c79a62', '#7d5f3e'
 GROUND = ('#ecd9a0', '#d9a587', '#b79b7c')
 TEXT = {
     'en': dict(third='third morning', fourth='fourth morning', read='80 cm', empty='? cm', level='water in the barrel (cm)', written='number in the list (cm)', oliver="Oliver's 50", more='too much', less='too little',
-               soils=['sand', 'clay', 'loam'], sum='{} baskets', seen='what may be seen', g='rule g', h='rule h', where='here g is above h', even='equally wide', wedge='from the corner', half='1/2', two='2/3', left='distance from the left side (m)',
-               hill='on the mountain', sea='by the sea', tomorrow='tomorrow', sees=['clouds in the west', 'wind on the water'],
+               soils=['sand', 'clay', 'loam'], sum='{} baskets', seen='water level in the window (cm)', town='the town', g='rule g', h='rule h', where='here g is above h', even='equally wide', wedge='from the corner', half='1/2', two='2/3', left='distance from the left side (m)',
+               hill='on the mountain', sea='by the sea', tomorrow='for the town', sees=['clouds in the west', 'wind on the water'],
                road=[('An empty pane', 'news as well'), ('25 for the list', 'the mean of the lower half'), ('Totals', 'question by question'), ('Eight questions', 'the old card passes'), ('Only one rule', 'up to chance 0'), ('The string', 'two ways to shrink')],
-               titles=['Two rain barrels with a window in the upper half. In the first the water stands at 80 centimetres. In the second the window shows no water, and the level is a question mark',
+               titles=['Two rain barrels with a window in the upper half. In the first the water stands at 80 centimetres. In the second the window shows only dark wood, and the level is a question mark',
                        'The number in the list over the level of the water. Up to 50 the list says 25, above it the list and the level agree. The part that is too much and the part that is too little are two equal triangles',
                        'Eight cards, one for each question about the soil. The coloured soils have the answer yes. The totals are 0, 20, 25, 35, 45, 55, 60 and 80 baskets',
-                       'Two rules over what may be seen. Between them, where the first is above the second, a surface is coloured',
+                       'Two rules over the level in the window, from 50 to 100 centimetres. Between them, where the first is above the second, a surface is coloured',
                        'The square bed twice, with a string along the diagonal. On the left a strip of the same width everywhere, its mean at one half. On the right a wedge that opens from the corner, its mean at two thirds',
-                       'Two weather stations. The one on the mountain sees clouds and says 14 degrees, the one by the sea sees the wind on the water and says 17 degrees',
+                       'Two weather stations and a small town between them. The one on the mountain sees clouds and says 14 degrees for the town, the one by the sea sees the wind on the water and says 17 degrees for the town',
                        'The road of the tale in six steps, from an empty pane to two ways to shrink to a string']),
     'vi': dict(third='sáng thứ ba', fourth='sáng thứ tư', read='80 cm', empty='? cm', level='nước trong thùng (cm)', written='số ghi trong sổ (cm)', oliver='số 50 của Oliver', more='dư', less='thiếu',
-               soils=['đất cát', 'đất sét', 'đất thịt'], sum='{} giỏ', seen='điều được thấy', g='quy tắc g', h='quy tắc h', where='ở đây g cao hơn h', even='rộng đều nhau', wedge='mở ra từ góc', half='1/2', two='2/3', left='khoảng cách tới cạnh trái (m)',
-               hill='trên núi', sea='bên biển', tomorrow='ngày mai', sees=['mây ở phía tây', 'gió trên mặt nước'],
+               soils=['đất cát', 'đất sét', 'đất thịt'], sum='{} giỏ', seen='mực nước trong ô kính (cm)', town='thị trấn', g='quy tắc g', h='quy tắc h', where='ở đây g cao hơn h', even='rộng đều nhau', wedge='mở ra từ góc', half='1/2', two='2/3', left='khoảng cách tới cạnh trái (m)',
+               hill='trên núi', sea='bên biển', tomorrow='cho thị trấn', sees=['mây ở phía tây', 'gió trên mặt nước'],
                road=[('Ô kính trống', 'cũng là một tin'), ('Ghi số 25', 'trung bình nửa dưới'), ('So các tổng', 'từng câu hỏi một'), ('Tám câu hỏi', 'tấm thẻ cũ vẫn đúng'), ('Chỉ một quy tắc', 'trừ chỗ xác suất 0'), ('Sợi dây', 'hai cách thu hẹp')],
-               titles=['Hai thùng nước mưa có ô kính ở nửa trên. Ở thùng thứ nhất nước cao 80 xăng-ti-mét. Ở thùng thứ hai ô kính không thấy nước, mực nước là một dấu hỏi',
+               titles=['Hai thùng nước mưa có ô kính ở nửa trên. Ở thùng thứ nhất nước cao 80 xăng-ti-mét. Ở thùng thứ hai ô kính chỉ thấy gỗ sẫm, mực nước là một dấu hỏi',
                        'Số ghi trong sổ theo mực nước. Cho đến 50 sổ ghi 25, trên đó sổ trùng với mực nước. Phần dư và phần thiếu là hai tam giác bằng nhau',
                        'Tám tấm, mỗi câu hỏi về loại đất một tấm. Loại đất được tô màu có câu trả lời là có. Các tổng là 0, 20, 25, 35, 45, 55, 60 và 80 giỏ',
-                       'Hai quy tắc theo điều được thấy. Ở chỗ quy tắc thứ nhất cao hơn quy tắc thứ hai, phần nằm giữa được tô màu',
+                       'Hai quy tắc theo mực nước trong ô kính, từ 50 đến 100 xăng-ti-mét. Ở chỗ quy tắc thứ nhất cao hơn quy tắc thứ hai, phần nằm giữa được tô màu',
                        'Luống đất vuông vẽ hai lần, có sợi dây căng theo đường chéo. Bên trái là dải rộng đều, trung bình ở một phần hai. Bên phải là dải mở ra từ góc, trung bình ở hai phần ba',
-                       'Hai trạm thời tiết. Trạm trên núi thấy mây và báo 14 độ, trạm bên biển thấy gió trên mặt nước và báo 17 độ',
+                       'Hai trạm thời tiết và một thị trấn nhỏ ở giữa. Trạm trên núi thấy mây và báo 14 độ cho thị trấn, trạm bên biển thấy gió trên mặt nước và báo 17 độ cho thị trấn',
                        'Sáu bước của câu chuyện, từ ô kính trống đến hai cách thu hẹp về một sợi dây']),
 }
 
@@ -43,7 +43,9 @@ def barrels(t, num):
         for y in (top + 92, top + 148):
             s.rect(x, y, w, 8, '#6b6258', INK, 1)
         s.rect(x - 6, top + h, w + 12, floor - top - h, '#a8a59c', INK, 1.6)
-        s.rect(x + 40, top + 4, 70, h / 2 - 4, GLASS, INK, 2)
+        s.rect(x + 40, top + 4, 70, h / 2 - 4, DARK, INK, 2)             # the wood of the far side, seen through the pane
+        for plank in (63, 87):
+            s.line(x + plank, top + 5, x + plank, top + h / 2 - 1, '#5d4529', 1.5)
         if level:
             y = top + h * (1 - level / 100)
             s.rect(x + 41, y, 68, top + h / 2 - y - 1, WATER)
@@ -119,7 +121,10 @@ def rules(t, num):
     s.text(588, g(580) + 13, t['g'], BLUE, at='start', size=15)
     s.text(588, h(580) - 2, t['h'], at='start', size=15)
     s.text((root[0] + root[-1]) / 2 - 20, 186, t['where'], '#9a4d05', bold=True, size=15)
-    s.text(355, 274, t['seen'])
+    for x, mark in ((70, 50), (580, 100)):
+        s.line(x, 236, x, 248, INK, 1.5)
+        s.text(x, 268, mark, size=15)
+    s.text(325, 276, t['seen'])
     return s
 
 
@@ -157,7 +162,12 @@ def stations(t, num):
         s.poly([(x - 30, y - 40), (x, y - 62), (x + 30, y - 40)], '#b8501e', INK, 1.6)
         s.text(x + 44, y - 34, f'{t["tomorrow"]}: {deg} °C', at='start', bold=True)
         s.text(x + 44, y - 12, sees, GREY, at='start', size=15)
-    s.text(185, 254, t['hill'])
+    for x, wall in ((270, '#f3e3c2'), (300, '#e6cfa6'), (330, '#f3e3c2')):
+        s.rect(x - 13, 220, 26, 24, wall, INK, 1.4)
+        s.poly([(x - 17, 220), (x, 204), (x + 17, 220)], '#b8501e', INK, 1.4)
+        s.rect(x - 4, 231, 8, 13, '#8f6a3d', INK, 1)
+    s.text(300, 266, t['town'], bold=True)
+    s.text(120, 254, t['hill'])
     s.text(520, 268, t['sea'])
     return s
 
