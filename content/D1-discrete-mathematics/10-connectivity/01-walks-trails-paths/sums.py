@@ -8,11 +8,11 @@ EDGES = {frozenset(b) for b in BRIDGES}
 
 
 def is_walk(w):
-    return all(frozenset(p) in EDGES for p in zip(w, w[1:]))
+    return all(frozenset(p) in EDGES for p in zip(w, w[1:], strict=False))
 
 
 def is_trail(w):
-    steps = [frozenset(p) for p in zip(w, w[1:])]
+    steps = [frozenset(p) for p in zip(w, w[1:], strict=False)]
     return is_walk(w) and len(set(steps)) == len(steps)
 
 

@@ -89,7 +89,7 @@ def draw(lang, t, num):
 
     # 4 the map
     s = Sheet(700, 290)
-    way = {frozenset(p) for p in zip(ALICE, ALICE[1:])}
+    way = {frozenset(p) for p in zip(ALICE, ALICE[1:], strict=False)}
     for a, b in BRIDGES:
         e = frozenset((a, b))
         s.line(*PLACE[a], *PLACE[b], BLUE if e in way else (ORANGE if e == {'Moss', 'Lamp'} else PLAIN), 6 if e in way else 3.5, '8 6' if e == {'Moss', 'Lamp'} else '')
@@ -105,11 +105,11 @@ def draw(lang, t, num):
         ox, oy = 8 + 350 * (k % 2), 30 + 238 * (k // 2)
         at = {n: (ox + 40 + (PLACE[n][0] - 50) * .74, oy + 18 + (PLACE[n][1] - 40) * .86) for n in part}
         s.text(ox + 165, oy - 6, t['words'][k], bold=True)
-        used = [frozenset(p) for p in zip(w, w[1:])]
+        used = [frozenset(p) for p in zip(w, w[1:], strict=False)]
         for a, b in BRIDGES:
             if a in at and b in at:
                 s.line(*at[a], *at[b], BLUE if frozenset((a, b)) in used else PLAIN, 5 if frozenset((a, b)) in used else 2.5)
-        for i, (a, b) in enumerate(zip(w, w[1:])):
+        for i, (a, b) in enumerate(zip(w, w[1:], strict=False)):
             (x1, y1), (x2, y2) = at[a], at[b]
             twice = used.count(used[i]) == 2
             r = .36 if twice else .5
@@ -122,7 +122,7 @@ def draw(lang, t, num):
 
     # 6 the pieces
     s = Sheet(700, 250)
-    for i, (a, b) in enumerate(zip(ALICE, ALICE[1:])):
+    for i in range(len(ALICE) - 1):
         s.line(46 + 87 * i, 60, 46 + 87 * (i + 1), 60, BLUE, 6)
     for i, n in enumerate(ALICE):
         island(s, t, n, 46 + 87 * i, 60)
@@ -130,7 +130,7 @@ def draw(lang, t, num):
     tri = [(275, 200), (350, 122), (425, 200)]
     for i in range(3):
         s.line(*tri[i], *tri[(i + 1) % 3], ORANGE, 5)
-    for n, p in zip(('Fish', 'Bell', 'Kite'), tri):
+    for n, p in zip(('Fish', 'Bell', 'Kite'), tri, strict=False):
         island(s, t, n, *p)
     s.text(350, 240, t['ring'], bold=True)
     for x, a, b in ((52, 'Bell', 'Shell'), (528, 'Fish', 'Salt')):

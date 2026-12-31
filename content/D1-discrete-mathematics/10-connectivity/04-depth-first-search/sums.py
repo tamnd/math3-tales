@@ -66,7 +66,8 @@ if __name__ == '__main__':
         while w != v:
             w = BEFORE[w]
     # the inner islands: two graph bridges
-    inner = ['Boat Net', 'Net Fish', 'Fish Salt', 'Salt Boat', 'Fish Bell', 'Bell Kite', 'Kite Fish', 'Bell Shell', 'Kite Moss', 'Moss Goat', 'Goat Mill', 'Mill Lamp', 'Lamp Moss']
+    inner = ['Boat Net', 'Net Fish', 'Fish Salt', 'Salt Boat', 'Fish Bell', 'Bell Kite', 'Kite Fish',
+             'Bell Shell', 'Kite Moss', 'Moss Goat', 'Goat Mill', 'Mill Lamp', 'Lamp Moss']
     inner = [tuple(b.split()) for b in inner]
     pts = sorted({x for b in inner for x in b})
     assert [e for e in inner if len(pieces(pts, [f for f in inner if f != e])) == 2] == [('Bell', 'Shell'), ('Kite', 'Moss')]

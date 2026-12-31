@@ -60,21 +60,21 @@ def draw(lang, t, num):
         s.line(x, 105, x + 80, 105, PLAIN, 5)
     s.arrow(280, 74, 422, 74, BLUE, 3)
     s.arrow(422, 136, 280, 136, BLUE, 3)
-    for n, x in zip('ABC', (270, 350, 430)):
+    for n, x in zip('ABC', (270, 350, 430), strict=False):
         stop(s, n, x, 105)
     s.text(350, 192, t['back'], bold=True)
     for x in (510, 590):
         s.line(x, 105, x + 72, 105, PLAIN, 5)
     s.arrow(516, 80, 578, 80, BLUE, 3)
     s.arrow(600, 80, 662, 80, BLUE, 3)
-    for n, x in zip('EFG', (510, 588, 666)):
+    for n, x in zip('EFG', (510, 588, 666), strict=False):
         stop(s, n, x, 105)
     s.text(588, 192, t['third'], bold=True)
     s.save('02', lang, t['titles'][1])
 
     s = Sheet(700, 310)
     shapes = [(136, 122, 118, 106), (347, 142, 90, 106), (545, 94, 86, 68), (530, 215, 44, 40)]
-    for (cx, cy, rx, ry), g in zip(shapes, groups(STOPS, BRIDGES)):
+    for (cx, cy, rx, ry), g in zip(shapes, groups(STOPS, BRIDGES), strict=False):
         s.add(f'<ellipse cx="{cx}" cy="{cy}" rx="{rx}" ry="{ry}" fill="{PALE}" stroke="{BLUE}" stroke-width="2" stroke-dasharray="7 5"/>')
         s.text(cx, 290, t['loaves'].format(len(g))) if cx < 400 else s.text(636, 176 if ry > 50 else 222, t['loaves'].format(len(g)))
     net(s, PLACE, BRIDGES)

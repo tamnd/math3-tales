@@ -118,13 +118,13 @@ def draw(lang, t, num):
     at = places(*FIRST)
     xs = [110 + 108 * i for i in range(6)]
     ring = [(xs[0], 150), (xs[0] - 58, 60), (xs[0] + 58, 60)]
-    for (a, b), n, (lx, ly) in zip(((0, 1), (1, 2), (2, 0)), RING[1], ((62, 118), (110, 50), (160, 118))):
+    for (a, b), n, (lx, ly) in zip(((0, 1), (1, 2), (2, 0)), RING[1], ((62, 118), (110, 50), (160, 118)), strict=False):
         s.line(*ring[a], *ring[b], ORANGE, 5)
         s.text(lx, ly, n, bold=True)
     bead(s, *ring[1], t['short']['U'], 32)
     bead(s, *ring[2], t['short']['L'], 32)
     s.text(110, 26, t['ring'], bold=True)
-    for i, q in enumerate(at):
+    for i in range(len(at)):
         if i:
             s.line(xs[i - 1], 150, xs[i], 150, BLUE, 5)
             s.text((xs[i - 1] + xs[i]) / 2, 140, FIRST[1][i - 1], bold=True)

@@ -59,7 +59,7 @@ def draw(lang, t, num):
     s = Sheet(700, 190)
     way = back('Mill')[::-1]
     xs = [48, 150, 278, 428, 600]
-    for i, n in enumerate(way):
+    for i in range(len(way)):
         if i:
             s.line(xs[i - 1], 140, xs[i], 140, PLAIN, 6)
     for i, n in enumerate(way):
@@ -129,7 +129,7 @@ def draw(lang, t, num):
     s = Sheet(700, 230)
     row = ['Boat', 'Net', 'Fish', 'Kite', 'Moss', 'Lamp']
     at = {n: (42 + 76 * i, 120 + (26 if i % 2 else -26)) for i, n in enumerate(row)}
-    for a, b in zip(row, row[1:]):
+    for a, b in zip(row, row[1:], strict=False):
         s.line(*at[a], *at[b], BLUE if a in ('Boat', 'Net') else ORANGE, 5)
     for n in row:
         island(s, t, n, *at[n], hot=n == 'Fish')

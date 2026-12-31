@@ -22,7 +22,8 @@ FAR, TOLD, ROWS = spread('Fish')
 RINGS = [[v for v in FAR if FAR[v] == k] for k in range(5)]
 # Oliver always runs on to a new island, and goes back only if there is none
 RUN = {'Fish': 0}
-ORDER = {'Fish': ['Net', 'Bell'], 'Net': ['Boat'], 'Boat': ['Salt'], 'Bell': ['Kite', 'Shell'], 'Kite': ['Moss'], 'Moss': ['Goat'], 'Goat': ['Mill'], 'Mill': ['Lamp']}
+ORDER = {'Fish': ['Net', 'Bell'], 'Net': ['Boat'], 'Boat': ['Salt'], 'Bell': ['Kite', 'Shell'],
+         'Kite': ['Moss'], 'Moss': ['Goat'], 'Goat': ['Mill'], 'Mill': ['Lamp']}
 
 
 def run(u):
@@ -48,7 +49,7 @@ if __name__ == '__main__':
     assert ROWS[3] == ('Net', ['Boat'], ['Salt', 'Shell', 'Moss', 'Boat']) and ROWS[6] == ('Moss', ['Goat', 'Lamp'], ['Boat', 'Goat', 'Lamp'])
     assert ROWS[8] == ('Goat', ['Mill'], ['Lamp', 'Mill']) and ROWS[10][2] == [] and all(not ROWS[i][1] for i in (4, 5, 7, 9, 10))
     # at any time the list has at most two lengths, in order, and no bridge jumps over a ring
-    for u, _, q in ROWS:
+    for _u, _, q in ROWS:
         k = [FAR[v] for v in q]
         assert k == sorted(k) and (not k or k[-1] - k[0] <= 1)
     assert all(abs(FAR[a] - FAR[b]) <= 1 for a, b in BRIDGES)

@@ -1,6 +1,6 @@
 """The six pictures of D1 10.4. The thread, the side bridges and the second numbers come from the walk in sums.py."""
 import kit
-from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sheet import GREY, INK, ORANGE, SAND, Sheet, both
 from sums import BEFORE, BRIDGES, LOW, NUM, ONLY, SIDE, THREAD
 
 TEXT = {
