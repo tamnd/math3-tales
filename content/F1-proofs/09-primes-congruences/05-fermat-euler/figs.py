@@ -11,16 +11,16 @@ from sums import partner, path
 TEXT = {
     'en': dict(
         titles=['Six turns by 3', 'Ten hours and no way home', 'Six letters change places', 'Two letters in one hole', 'Who is inverse to whom', 'A hundred turns by 3', 'What lies on what in tale 9.5'],
-        turn='turn', hour='hour', crank='crank: {}', before='before', after='after', times='each goes to 3 times its number', twice='each goes to 2 times its number', empty='empty', self='its own inverse',
+        turn='turn', hour='hour', crank='crank: {}', before='before', after='after', times='each goes to 3 times its number, on the clock', twice='each goes to 2 times its number, on the clock', empty='empty', self='its own inverse',
         none='no inverse', hours=['7 hours', '10 hours'], turns='turns', full='100 turns = 16 full rounds + 4 turns', stand='hour {}',
-        boxes=[('One may cancel', 'if a and n are coprime'), ('The letters', 'the same hours again'), ('Fermat', 'n prime: n - 1 turns'), ('Euler', 'hours with an inverse'),
+        boxes=[('One may cancel', 'if a and n are coprime'), ('The letters', 'the same hours again'), ('Fermat', 'n prime: n - 1 turns'), ('Euler', 'only hours with an inverse'),
                ('The inverse', 'one step before home')]),
     'vi': dict(
-        titles=['Sáu vòng quay với số 3', 'Mười giờ và không có đường về', 'Sáu lá thư đổi chỗ', 'Hai lá thư chung một ngăn', 'Ai là nghịch đảo của ai', 'Một trăm vòng quay với số 3',
+        titles=['Sáu vòng quay với số 3', 'Mặt số mười giờ và không có đường về', 'Sáu lá thư đổi chỗ', 'Hai lá thư chung một ngăn', 'Ai là nghịch đảo của ai', 'Một trăm vòng quay với số 3',
                 'Điều gì dựa vào điều gì trong truyện 9.5'],
-        turn='vòng quay', hour='giờ', crank='tay quay: {}', before='trước', after='sau', times='mỗi lá đến ngăn 3 nhân số cũ', twice='mỗi lá đến ngăn 2 nhân số cũ', empty='trống', self='tự nghịch đảo',
-        none='không có nghịch đảo', hours=['7 giờ', '10 giờ'], turns='vòng quay', full='100 vòng = 16 lần về nhà + 4 vòng', stand='giờ {}',
-        boxes=[('Giản ước được', 'khi a, n nguyên tố cùng nhau'), ('Những lá thư', 'vẫn những giờ ấy'), ('Fermat', 'n nguyên tố: n - 1 vòng'), ('Euler', 'số giờ có nghịch đảo'),
+        turn='vòng quay', hour='giờ', crank='tay quay: {}', before='trước', after='sau', times='mỗi lá sang ngăn có số gấp 3, tính trên đồng hồ', twice='mỗi lá sang ngăn có số gấp 2, tính trên đồng hồ', empty='trống', self='là nghịch đảo của chính mình',
+        none='không có nghịch đảo', hours=['mặt số 7 giờ', 'mặt số 10 giờ'], turns='vòng quay', full='100 vòng = 16 lần về nhà + 4 vòng', stand='giờ {}',
+        boxes=[('Giản ước được', 'khi a, n nguyên tố cùng nhau'), ('Những lá thư', 'vẫn những giờ ấy'), ('Fermat', 'n nguyên tố: n - 1 vòng'), ('Euler', 'chỉ các giờ có nghịch đảo'),
                ('Nghịch đảo', 'cách nhà một bước')]),
 }
 
@@ -38,9 +38,15 @@ def strip(s, x, y, hours, t, w=44, mark=(1,)):
 def rounds(t, num, n, a, hours, mark):
     s = Sheet(700, 262)
     clock(s, 140, 130, 116, n, None, mark, size=18)
-    for i, j in zip(hours, hours[1:], strict=False):
+    steps = list(zip(hours, hours[1:], strict=False))
+    for i, j in steps:
         hop(s, 140, 130, 78, n, i, j, ORANGE if j in mark or i in mark else BLUE)
-    s.dot(140, 130, BRASS, 5)
+    for k, (i, j) in enumerate(steps, 1):
+        (x1, y1), (x2, y2) = place(140, 130, 78, n, i), place(140, 130, 78, n, j)
+        x, y = .66 * x1 + .28 * x2 + .06 * 140, .66 * y1 + .28 * y2 + .06 * 130
+        s.dot(x, y, '#fff', 9)
+        s.ring(x, y, 9, 9, GREY, 1.2, None)
+        s.text(x, y + 4.5, k, size=13, bold=True)
     s.text(370, 62, t['crank'].format(a), at='start', size=18, bold=True)
     return s
 
@@ -101,15 +107,16 @@ def friends(t, num):
             b = partner(a, n)
             x, y = place(cx, 160, 95, n, a)
             if b is None:
-                s.line(x - 11, y + 11, x + 11, y - 11, GREY, 3)
+                s.dot(x, y, '#d4d4d4', 14)
+                s.text(x, y + 6, a, SOFT, size=18)
             elif b == a:
                 s.ring(x, y, 14, 14, ORANGE, 2.5, None)
             elif a < b:
                 (x1, y1), (x2, y2) = place(cx, 160, 78, n, a), place(cx, 160, 78, n, b)
                 s.line(x1, y1, x2, y2, BLUE, 4)
-    s.ring(230, 306, 9, 9, ORANGE, 2.5, None)
-    s.text(246, 311, t['self'], at='start', size=16)
-    s.line(392, 313, 408, 299, GREY, 3)
+    s.ring(100, 306, 9, 9, ORANGE, 2.5, None)
+    s.text(116, 311, t['self'], at='start', size=16)
+    s.dot(400, 306, '#d4d4d4', 9)
     s.text(416, 311, t['none'], at='start', size=16)
     return s
 
@@ -132,10 +139,10 @@ def turns(t, num):
 
 def chain(t, num):
     s = Sheet(700, 276)
-    spots = {'cancel': (245, 12), 'letters': (245, 108), 'fermat': (12, 204), 'euler': (245, 204), 'inverse': (478, 204)}
+    spots = {'cancel': (245, 12), 'letters': (245, 108), 'fermat': (478, 204), 'euler': (245, 204), 'inverse': (12, 204)}
     colour = {'letters': BLUE, 'fermat': ORANGE, 'euler': ORANGE}
     chart(s, {k: (*spots[k], *box, colour.get(k)) for k, box in zip(spots, t['boxes'], strict=True)},
-          [('cancel', 'letters'), ('letters', 'fermat'), ('letters', 'euler'), ('euler', 'inverse', 'side')], w=210)
+          [('cancel', 'letters'), ('letters', 'fermat'), ('letters', 'euler'), ('inverse', 'euler', 'side')], w=210)
     return s
 
 
