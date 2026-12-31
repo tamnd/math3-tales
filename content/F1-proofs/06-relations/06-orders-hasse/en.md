@@ -1,234 +1,161 @@
 ---
 title: The Procession Nobody Could Begin
+form: 2
+quote: "I blew the first four bars thirty times. Each time they only bowed to one another."
+by: "The baker, who had the trumpet"
 ---
 
-::: sofar
-**The story so far.** Behind the grille the railway goes on, and only 240 people together can lift the bar. The town has 240 people, five guilds, four banners and one pole without a cloth. Today is Saturday, the day of the procession. The mayor has asked each guild *Whose work must be done before yours can begin?*, and in each guild they all gave the same answer. Now she only has to put them in order.
+At ten o'clock the procession was to begin, and at half past ten everybody was still saying "after you".
+
+It was only the rehearsal, on Saturday, in the square. Eight people should walk, the others stood at the edge and gave advice. The mayor had thought of everything. To avoid a quarrel about who walks in front, he had made a rule out of the badges. This town has three of them. One gets a *key* for service in the town hall, a *lamp* for work at night, and a *broom* for sweeping the square. The rule was: *If somebody wears all your badges, you walk before him.* So the people with the most honours would come last, as in every good procession.
+
+The doctor stood in front. He looked round, saw that something was not right, and bowed. The baker at the edge blew the first four bars again.
+
+![Figure 1. The rehearsal on Saturday morning. Everybody has a reason to wait, except for one who does not know that he is in it.](figs/01-en.svg)
+
+## Who wears what
+
+Oliver went from one to the next and wrote it down. The baker's twin wore nothing. The town had remembered him only on Wednesday, and nobody had thought of a badge for him so far.
+
+| Person | Badges | Must wait for |
+| --- | --- | --- |
+| twin | none | nobody |
+| doctor | key | twin |
+| smith | lamp | twin |
+| sweep | broom | twin |
+| teacher | key, lamp | twin, doctor, smith |
+| gardener | key, broom | twin, doctor, sweep |
+| watchman | lamp, broom | twin, smith, sweep |
+| mayor | key, lamp, broom | all the others |
+
+Now one could see it. The doctor had to wait for the twin. The twin stood by the fountain with a basket of rolls and wanted to watch. He thought that somebody without a badge was not in the procession at all. But the rule says something else. All the badges of the twin are worn by everybody, because there are none that could be missing. **So he comes before each of the others, and he was the only one in the square who could begin.**
+
+## An order with holes
+
+We write $a\preceq b$ if $b$ wears each badge that $a$ wears. For $a\preceq b$ say "$a$ comes before $b$". Of the four questions on the doors of the town hall, this relation passes three. Everybody wears his own badges, so $a\preceq a$: it is reflexive. If $b$ has all badges of $a$, and $c$ has all badges of $b$, then $c$ has all badges of $a$: it is transitive. And if two collections of badges each contain the other, they are the same collection: it is antisymmetric. A relation with these three properties is called a **partial order**.
+
+Compare it with the rule of the guilds. There the second property was "symmetric", and people stood next to one another. Here it is "antisymmetric", and they stand one before the other. One word is different, and out of a guild comes a procession.
+
+But why *partial*? Take the doctor with his key and the smith with his lamp. The mayor wanted to help them. "The doctor does not come before the smith," he said, "so the smith comes before the doctor." Where is the mistake? It is in the word "so". The smith does not wear the key either, thus neither of them has all the badges of the other. The rule says nothing about these two, in no direction. They are *not comparable*. It does not help that both have exactly one badge. That makes the numbers of the badges equal, and the rule never asked for numbers.
+
+![Figure 2. The teacher has all the badges of the doctor, so the doctor comes before her. The doctor and the smith are not comparable: each has something that the other lacks.](figs/02-en.svg)
+
+An order in which any two things are comparable is called a **total order**. Numbers by size are of this kind, and words in the dictionary too. Many orders are not:
+
+| Order | $a$ comes before $b$ if | Two things that are not comparable |
+| --- | --- | --- |
+| Numbers by size | $a\leq b$ | none: a total order |
+| Words in the dictionary | $a$ is found earlier, or $a=b$ | none: a total order |
+| Family tree | $a$ is an ancestor of $b$, or $a=b$ | two cousins |
+| Collections | $a$ is contained in $b$ | $\{\text{key}\}$ and $\{\text{lamp}\}$ |
+| Numbers from $1$ on by "divides" | $a$ divides $b$ | $4$ and $6$ |
+
+::: {.verse}
+**After You**
+
+| "After you!" the doctor said.
+|     The smith said: "No, sir, you!"
+| So neither of them went ahead,
+|     And no more did the queue.
+|
+| One had a lamp, one had a key,
+|     And so no rule could say
+| Which one of them it had to be.
+|     They might have stood all day.
 :::
 
-The procession was to begin at nine. At ten everybody was still standing where they had been standing at eight.
+## Two lamps
 
-It was a fine morning for it. The night watchman had knocked at every door, and nobody had overslept. The banners hung over the square, WE GET UP AT 4, and THERE ARE 48 OF US, and in the middle Gavonn held his pole with the four rings, as straight as a candle. There were cakes on sticks. There was a drum. There was only nobody at the front.
+Then the miller came running. He had found a lamp badge in a drawer, and so he was in it too. Now the smith wore exactly the lamp, and the miller wore exactly the lamp. By the rule the smith came before the miller, and the miller before the smith. They bowed, and they would be bowing still. Two different people, and both directions: that is what antisymmetry forbids.
 
-"I am before you," said an old lady with a little silver mill wheel on her collar.
+So the rule is no partial order of *these nine people*. It is one of the *collections of badges*. Professor Abel remarked that the two belong together, as in a guild: "wears the same badges" is an equivalence relation, and the rule asks only for badges, so it is well defined for its classes. Smith and miller are one class with one place in the order. Who of them goes first there, they settled with a coin. It fell for the smith.
 
-"*I* am before you," said an old lady with a little silver anvil.
+## Ropes
 
-"Oh no," said Oliver. He knew them. They had stood like that before, in the foyer of the opera, in front of an open door.
+For the remaining difficulties the mayor had a remedy. A rope was to be stretched from each person to everybody who comes after him, so that nobody could make a mistake. By "after" he meant what the rule says, so everybody got a rope to himself as well. There are $27$ pairs, and he took $27$ ropes. After that nobody could move.
 
-"I am eighty-one," said the lady of the Mill. "She is seventy-nine."
+![Figure 3. All the pairs of the rule as arrows, 27 in number. Eight of them are loops, because everybody comes "before" himself.](figs/03-en.svg)
 
-"I came to this town when I was two," said the lady of the Forge. "She came when she was thirty, to get married."
+"Which ones tell us something new?" asked Alice. She took away the eight loops first, because they are there in each partial order anyway. Then the rope from the twin to the mayor. One knows it already from others: from the twin to the doctor, on to the teacher, on to the mayor. If there is somebody in between, the rope is a shortcut, and transitivity makes it again whenever one needs it. She found seven such shortcuts. $27-8-7=12$ ropes were left.
 
-Both of these things were still true.
+Of these none can go. Nobody stands between the twin and the doctor, so if one unties this rope, one can no longer tell. We say that $b$ **covers** $a$ if $b$ comes after $a$, and nothing third lies between them. The picture in which only these lines are drawn, with the later one always higher up, is called a **Hasse diagram**. It needs no arrows, since the direction is up.
 
-## Two lists and one sheet
+![Figure 4. The same rule with 12 lines. One comes before the other exactly when a path leads from one to the other that only goes up. One of the six paths from the twin to the mayor is coloured.](figs/04-en.svg)
 
-"This isn't about the two of you," said the mayor. "It's about guilds. It's all here." She held up the sheet that she had filled last night, going from door to door.
+Can one read off everything here? Yes. If there is a path that goes up, transitivity joins its lines. And if $a$ comes before $b$, but there is no line, somebody stands in between. Put him in and ask again for both gaps. With eight collections this comes to an end, and then one has a path of lines.
 
-| Guild | Whose work must be done before yours can begin? |
-| --- | --- |
-| the Oven | "The Mill. Without flour we have a warm room." |
-| the Wheel | "The Forge, for the iron. And the Mill, for the grease." |
-| the Counter | "The Oven and the Wheel. What else should we sell?" |
-| the Mill | "Nobody." |
-| the Forge | "Nobody. What a question." |
+## The narrow bridge
 
-"Whoever is needed goes in front of whoever needs them," said the mayor. "So on top I have to write ..." Her pencil had been in the air since seven o'clock. It was a very good pencil, with a silver cap.
+The way of the procession goes over the footbridge at the station, and there only one can walk at a time. So the order with holes had to become a line. Is that possible, without breaking the rule?
 
-"The Mill," said the lady of the Mill, and pulled a list out of her sleeve. "First the Mill. Then the Oven, right behind us, as long as the flour is fresh. Then the Forge, the Wheel and the Counter."
+One always lets somebody go who is not waiting for anybody still in the square. There is always one. Ask any person. If he is waiting for somebody, ask that one instead, and so on. The one you ask next has fewer badges each time, so you soon come to an end. First goes the twin. Then there are three who may go, the doctor, the smith and the sweep, and one can choose. **Where the rule is silent, one may decide, and each decision gives a total order that agrees with the rule.**
 
-The mayor went through it with her finger. The Oven walked behind the Mill. The Wheel walked behind both that it needed. The Counter walked behind everybody. "That's right," she said, and one could hear how relieved she was.
+![Figure 5. A line for the bridge. Each of the 12 ropes, drawn as an arc, leads to the right. The miller goes directly behind the smith.](figs/05-en.svg)
 
-"The Forge," said the lady of the Forge, and pulled a list out of her glove. "First the Forge, then the Mill. Then the Wheel, the Oven and the Counter."
+How many such lines are there? The twin is first and the mayor last. Among the six in the middle, the three with one badge have $3\cdot2\cdot1=6$ orders. Say that it is the doctor, the smith, the sweep. The teacher waits for the first two of them only. If she goes before the sweep, the sweep comes next, and then there are $2$ orders for the last two. If she goes after the sweep, all three with two badges are at the end, in $6$ orders. That makes $2+6=8$, and in all $6\cdot8=48$ lines. The mayor had been looking for the right one.
 
-The mayor's finger started again at the top, and it got slower and slower. "That's right too," she said.
+## The road so far
 
-![Figure 1. Saturday, ten o'clock. Two lists, and both are right.](figs/1-lists.svg)
+The clockmaker drew the last picture. On his wheels only numbers count that divide $12$, and "divides" orders them as well. Here $6$ is larger than $4$ and does not come after it, because $4$ does not divide $6$.
 
-## What everybody proposed
+![Figure 6. The six divisors of 12, ordered by "divides". From 3 a path leads up to 12. Between 4 and 6 there is none that only goes up.](figs/06-en.svg)
 
-When something does not move, everybody knows what to do.
+![Figure 7. What lies on what. Three properties make a partial order. Because it is transitive and finite, 12 lines are enough. And because it never goes round in a circle, one can always make a line of it.](figs/07-en.svg)
 
-"In the order of the bells," said Long Sleeves. "Whoever gets up first goes first." That would have been the Oven, before the Mill. "With what flour?" asked the master of the Oven.
+::: {.verse}
+**Up Is Enough**
 
-"By age," said the old gentleman of ninety-one, and he began to walk, all alone. He was in the Counter. They fetched him back.
+| Untie the rope from you to you,
+|     You know you're where you are.
+| The shortcut may be taken too,
+|     Two short ropes reach as far.
+|
+| What's left is free of loop and knot.
+|     Now climb, and you will see:
+| A path goes up, or it does not,
+|     From where you stand to me.
+:::
 
-"Side by side," said the miller's daughter. But the high street is just wide enough for one cart, and the two ladies would not have fitted through it with their hats.
-
-"Heads or tails," said the master of the Wheel, who had already tossed the coin twice.
-
-"And what do I say to the one who loses?" asked the mayor. "Your list was right, but it doesn't count?"
-
-In the end they went to the back door of the guildhall, since that is the door for rules that put people in a row. The doorkeeper asked his three questions. *Are you before yourself, or the same?* The lady of the Mill had no objection to that. *If each of two is before the other, is it then one and the same person?* It was. *And does it pass on?* It did. The door opened, and she walked in. Then came the lady of the Forge, with the same three answers, and she walked in as well, right behind her.
-
-"Both of them?" cried the mayor. "But which of the two is the right order?"
-
-"Did I ever say that there was only one?" asked the doorkeeper.
-
-## Alice draws arrows
-
-Alice had been sitting on the edge of the well for some time, with the mayor's sheet on her knees. She did not look at the lists. She looked at what the guilds had said themselves. Then she jumped down, took the chalk, and drew five circles on the pavement, and from each guild an arrow to each guild that has to wait for it.
-
-"The Mill to the Oven. The Mill to the Wheel. The Forge to the Wheel. The Oven to the Counter. The Wheel to the Counter."
-
-"And the Mill to the Counter," said Oliver. "If there's no flour, there's no bread, and then the shop's empty. And the Forge to the Counter, because of the Wheel."
-
-She drew these as well. Now there were seven, and one of them ran right across another one. It looked like a ball of wool that somebody had dropped.
-
-"Which of them would you miss?" asked Professor Abel. He was standing behind her with a cake on a stick.
-
-Alice did not understand at once. Now it is your turn, for you can see the same seven arrows. Which ones could the rain wash away, and one could still read from the rest who has to wait for whom? And is there one that must not be touched?
-
-"This one," said Alice, and she put her foot on the arrow from the Mill to the Counter. "I don't need it. If I walk from the Mill to the Oven, and from the Oven to the Counter, I'm there. It tells me nothing new." She rubbed it out with her heel. Then she rubbed out the one from the Forge to the Counter. "The Wheel tells me that."
-
-"And the Mill to the Wheel?" asked Oliver.
-
-Alice looked for another way from the Mill to the Wheel. There was none. "If I rub that out, it's gone," she said. "Nobody would know about the grease any more."
-
-So five were left, and none of them crossed another.
-
-![Figure 2. Left the seven arrows. Right the same without the two that follow from the others. If a circle is further up, one does not even need the heads.](figs/2-arrows.svg)
-
-"But it still doesn't say who goes first," said the mayor. She walked round the drawing and tilted her head. She was looking for the top. "It has two beginnings!"
-
-"Yes," said Alice. "Because there *are* two. Nobody needs to be before the Mill, and nobody needs to be before the Forge. And between those two there's no arrow. I didn't forget it. There isn't one."
-
-"But a procession is a *line!*"
-
-"There are five lines that would be right," said Long Sleeves, who had been writing in the meantime. "The Mill can go first in three of them, and the Forge in two. I can recommend each of them."
-
-"Then somebody will ask why it wasn't one of the other four," said Oliver.
-
-"Everybody will," said the mayor, who knew her town.
-
-## The town walks
-
-It was then that Alice noticed where she had been drawing. The well was in front of her. To the left behind it went the lane of the bakers, and to the right the lane of the cartwrights. She turned round once. She looked at the roofs, and then at her chalk lines, and then at the roofs again.
-
-"Where's the mill?" she asked.
-
-"Down at the brook," said the miller's daughter.
-
-"And from there one gets up here ..."
-
-"Past the ovens. Or over the little bridge, past the cartwrights."
-
-"And the smiths?"
-
-"On the other side," said the smith. "Because of the noise. We've only got one road, and it goes past the cartwrights too."
-
-"And the ovens and the cartwrights both come out at the market," said Alice. "By the counters. In front of the grille." She was speaking faster and faster. "You don't need a line! You've *got* it already! You've been living in it the whole time! Everybody goes home. And then the Mill sets out, and the Forge sets out, both at once, when the clock strikes. And everybody else waits at their own door until all of those have come by whom they need."
-
-It was quiet for a moment. Then 240 people ran home.
-
-![Figure 3. The town from above. Each guild waits at its own door until everybody has come by whom it needs.](figs/3-town.svg)
-
-At eleven the clock struck. Down at the brook the lady of the Mill lifted her chin and set off, with nobody in front of her. Beyond the last house the lady of the Forge lifted her chin and set off, with nobody in front of her. At the ovens the thirty-six stood in the doorway and heard the drum come nearer, and when the last miller had gone by, Gavonn stepped out with his pole, and the others behind him. The Wheel had to wait a little longer. Its people had heard the Mill go past, but not yet the Forge, and the master of the Wheel counted the smiths twice.
-
-At the corner by the cartwrights, where the two roads meet, something happened for which there had been no plan. The two ladies arrived there at the same moment.
-
-They stood still. Everybody behind them stood still. One could hear the four rings tinkle, two lanes away.
-
-"After you," said the lady of the Mill.
-
-"I wouldn't dream of it," said the lady of the Forge. "After *you*."
-
-It took them some time. Then they went arm in arm. The lane was just wide enough for that, if one took off the hats.
+At half past eleven the twin put down his basket, straightened his apron and went ahead. The trumpet began, and behind him the whole procession set off as if it had never been difficult. At the front one saw a man who was not sure that he was meant. At the back came the mayor with all three badges, and he was already looking up at the cliff, where a wreath should hang on Sunday. Who is the last, and what is above all of them?
 
 ## The mathematical secret
 
-A **partial order** on a set $A$ is a relation $\preceq$ that is reflexive, antisymmetric and transitive:
+> **Partial order.** A relation $\preceq$ on a set $A$ is a partial order if it is reflexive, antisymmetric and transitive.
+>
+> **Comparable, total.** Two elements $a$ and $b$ are comparable if $a\preceq b$ or $b\preceq a$. If any two elements of $A$ are comparable, $\preceq$ is a total order.
+>
+> **Hasse diagram.** Let $A$ be finite, and let $a\prec b$ mean $a\preceq b$ and $a\neq b$. Then $b$ covers $a$ if $a\prec b$ and there is no $c$ with $a\prec c\prec b$. One draws $b$ higher than $a$ whenever $a\prec b$, and a line only if $b$ covers $a$. Then $a\preceq b$ holds exactly when a path goes up from $a$ to $b$. The path may have length $0$.
+>
+> **A line that agrees.** For each partial order on a finite set there is a total order $\leq$ on it, such that $a\leq b$ whenever $a\preceq b$.
 
-1. $a\preceq a$,
-2. if $a\preceq b$ and $b\preceq a$, then $a=b$,
-3. if $a\preceq b$ and $b\preceq c$, then $a\preceq c$.
+Read $a\preceq b$ as "$a$ comes before $b$, or it is $b$", and $a\prec b$ as "$a$ comes strictly before $b$".
 
-These are the three questions at the back door. For the guilds, $a\preceq b$ means that $a$ is $b$, or that $b$ has to wait for $a$, directly or through others.
+## Alice's notebook
 
-What it does *not* say is that any two elements can be compared. If that holds as well, so that always $a\preceq b$ or $b\preceq a$, the order is a **total order**. The numbers with $\le$ are one, and so is each queue at a counter. The Mill and the Forge are not comparable. That is not a gap in the list. It is part of the order.
+| Idea | Picture to remember | What it is for |
+| --- | --- | --- |
+| Partial order | Whoever wears all my badges comes after me | To put things one before the other, with holes |
+| Not comparable | A key and a lamp | Not to conclude "so the other way round" |
+| Two with the same badges | Smith and miller, bowing | To see what is ordered: badges, not people |
+| Hasse diagram | 12 ropes instead of 27 | To draw an order so that one can read it |
+| Total order that agrees | The line on the narrow bridge | To do tasks one after the other |
 
-For the picture one leaves out all that can be read from the rest. One says that $b$ **covers** $a$ if $a\prec b$ and nothing lies strictly between them. The **Hasse diagram** has a dot for each element, the greater one always further up, and a line only where one covers the other. Then $a\preceq b$ holds exactly if one can get from $a$ to $b$ by going up along lines.
+## Think about it
 
-Numbers do the same. Let $a\preceq b$ mean that $a$ divides $b$. The numbers 2 and 3 do not divide each other, both divide 6, and all divide 12. The picture of 2, 3, 4, 6 and 12 is the plan of the town, once more. For sets one takes "is contained in", and the subsets of three things give a cube that stands on one corner.
+1. Draw the Hasse diagram of the divisors of $18$, ordered by "divides". How many lines does it have, and which two pairs are not comparable?
+2. Which of the eight collections of badges are comparable with $\{\text{key}\}$, itself included?
+3. On the whole numbers let $a$ come before $b$ if $a=b$ or $a<b-1$. Is this a partial order? Is it total?
 
-![Figure 4. Three orders. The numbers 2, 3, 4, 6 and 12 with "divides", then 1, 2, 4 and 8 with "divides", which make a line, and the eight subsets of three things.](figs/4-hasse.svg)
-
-A line of march is a total order that respects all lines of the diagram. For a finite partial order there is always at least one. One looks for somebody for whom nobody is missing in front, sends them off, and starts again. Mostly there are several, and the order itself does not prefer any.
-
-::: {.play #right-lines}
-![](figs/play-still.svg)
-
-**All the right lines.** Send the guilds off one after another. Nobody goes before those whom they need. When all have gone, your line is written down. Find all five lines for the town, and then the lines of the two other nets. One button sends off at once everybody who can go. On paper, copy the net, cross out a dot below which nothing is left, write it down, and go on until all are gone.
+::: {.answers}
+**Answers.** 1. The divisors are $1,2,3,6,9,18$. The lines go from $1$ to $2$ and $3$, from $2$ to $6$, from $3$ to $6$ and $9$, and from $6$ and $9$ to $18$: seven lines. Not comparable are $2$ and $9$, and $6$ and $9$. 2. Five: the empty one, $\{\text{key}\}$ itself, key and lamp, key and broom, and all three. 3. It is a partial order. For transitivity take $a<b-1$ and $b<c-1$. Then $a<b-1<c-2$, so $a<c-1$. If $a=b$ or $b=c$, there is nothing to do. Both directions for different numbers would mean $a<b$ and $b<a$, which cannot be. It is not total: $0$ and $1$ are not comparable, because $0<0$ is false.
 :::
 
-## Try it at home: the net of the morning
+## History notes
 
-Write on small pieces of paper what you do in the morning until you leave the house. Socks, shoes, shirt, kettle, breakfast, teeth, bag. Lay an arrow between two of them only if the one really has to be done before the other. Then take away each arrow that follows from others. How many beginnings are there? Two people who help each other can do at once what is not joined by a way. How much earlier could you leave?
+**Iron harness.** On 30 September 1661 a Swedish ambassador entered London, and the coaches of the Spanish and the French ambassador fought for the place behind him. Samuel Pepys noted in his diary that the Spaniards had lined their harness with chains of iron, so that it could not be cut. They won, and several men and three French coach-horses were killed. Today there is a rule. By Article 16 of the Vienna Convention of 1961, heads of mission in the same class take precedence in the order of the date and time of taking up their functions.
 
-## Puzzles
+*Source: The Diary of Samuel Pepys, 30 September 1661, pepysdiary.com. Vienna Convention on Diplomatic Relations, 1961, Article 16.*
 
-1. The divisors of 18 are 1, 2, 3, 6, 9 and 18. Draw the Hasse diagram of "divides". How many lines does it have? Which pairs are not comparable?
-2. How many ways go up from the empty set to the whole set in the cube of Figure 4? What does each way tell?
-3. Take the lists of the two ladies, Mill, Oven, Forge, Wheel, Counter and Forge, Mill, Wheel, Oven, Counter. Write down all pairs in which both lists have the same one in front. Do you know the result?
+**Counting orders.** In how many ways can one order $n$ different things partially? For one thing there is $1$ way, for two there are $3$, for three $19$, for four $219$ and for five already $4231$. The next ones are found by long counting with a computer. In June 2026 Rafael Ayala posted a paper with the number for $n=19$. In the Encyclopedia of Integer Sequences, where these numbers have the name A001035, the list now goes up to $n=21$.
 
-::: answers
-**1.** Seven lines: 1 to 2, 1 to 3, 2 to 6, 3 to 6, 3 to 9, 6 to 18, 9 to 18. The pairs 2 and 3, 2 and 9, and 6 and 9 are not comparable. **2.** Six. Each way puts the three things in one after another, so it is one of the $3!=6$ orders of three things. **3.** Mill before Oven, Wheel and Counter, Forge before Wheel and Counter, Oven before Counter, Wheel before Counter. These are exactly the seven arrows of Alice. What the ladies agree on is the order of the town. All the rest is only the two ladies.
-:::
-
-## Where the story is not quite true
-
-The town was lucky with its streets. It was built in such a way that nobody has to walk through anybody's living room. There are orders whose diagram cannot be drawn on a flat sheet without lines that cross, and with the lanes of a town that would need a bridge. Real work is not always so kind either. If the smiths need bread to work, and they do, then the Forge needs the Oven, the Oven needs the Mill, and it only takes a mill wheel with an iron nail to close the ring. Then the second question is broken, and nobody can begin at all.
-
-## On the landing
-
-A little before noon they came together at the market, from two sides, and all of them stood in front of the grille. Behind the bars one could see stairs. They went up, and one could not see where they ended. On the lowest step sat Euclid, who fits between any two bars, and washed a paw.
-
-"And who was first now?" asked the old gentleman.
-
-Everybody looked at Euclid, and then quickly somewhere else. Whoever had stood at the ovens had seen the Mill come first. Whoever had stood on the smiths' road had seen the Forge. And whoever had walked had seen the back of somebody else.
-
-"Where did *you* walk?" Oliver asked the mayor.
-
-"With the Counter," said Grovexa, and she looked surprised. "I looked it up. I'm on the fifth sheet, between the doctor and the man with the umbrellas. In all these years I've never walked *in* it. One can't see a thing. It was wonderful."
-
-::: verse
-| "I'm first!" said the Mill, and "I'm first!" said the Forge,
-| and both had a list, and in both it was so.
-| Then rub out each arrow that others can tell,
-| and leave them two doors, and then let them all go.
-:::
-
-Vernaxa stood at the bar and wiped her whistle. "Two hands each," she said. "All 240."
-
-They came nearer. They stretched out their hands. Then the smallest apprentice asked something very sensible. "And who holds the banners in the meantime?"
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · The chains in the harness**
-
-On 30 September 1661 a new ambassador from Sweden entered London. The ambassadors of Spain and of France both wanted their coach to go in front. The King ordered that no Englishman should meddle, and there were soldiers in arms all day. Samuel Pepys heard about it in the morning over a drink and in the afternoon ran after the coaches "through all the dirt and the streets full of people". The Spanish had won. Among other things they had lined their harness with iron chains, so that nobody could cut it. Three horses and several men were dead. Since 1961 a treaty says that heads of mission are ranked by the date and time at which they took up their work.
-
-*Source: The Diary of Samuel Pepys, 30 September 1661. Vienna Convention on Diplomatic Relations, 1961, Article 16.*
-:::
-
-::: card
-**Nobody knows yet · How many orders are there?**
-
-In how many ways can one put a partial order on some people with names? For one person there is 1 way, for two people there are 3, for three there are 19, then 219 and 4231. With five people one has already passed four thousand. Nobody knows a short formula. One has to count very cleverly, with computers. The number for 19 people was found by Rafael Ayala, who published it in June 2026. On the list that mathematicians keep for such numbers, there was nothing for 23 people at the end of 2026.
-
-*Source: The On-Line Encyclopedia of Integer Sequences, A001035.*
-:::
-
-::: links
-**Next tale:** 6.7, *The Lowest of the High Steps*. Five poles lean against a staircase. A wreath must hang above all of them, but not one step too high.
-
-**Look back:** 5.7, *The Clerk Reads the Tickets*. There the two ladies stood in front of a door for the first time. And 6.2, *Three Questions at the Door*, where the back door opened and nobody went in.
-
-**A postcard from the station D13** (Posets, Lattices and Matroids): *"Dear Madams, we make hats that say FIRST. Each one is made to order, and we have never been asked for only one. Edmund & Sons, Hats."*
-
-**In the Math3 Handbook:** F1, section 6.6, the definitions `def:partial-order`, `def:total-order` and `def:hasse-diagram`, and the examples `ex:rel-hasse-divisors` and `ex:rel-hasse-subsets`.
-:::
+*Source: The On-Line Encyclopedia of Integer Sequences, A001035. Rafael Ayala, arXiv 2606.31526.*
