@@ -45,7 +45,7 @@ def squares(t, num):
     s = Sheet(700, 344)
     w = 250
     for x0, book, name in ((70, SUMMER, t['summer']), (400, WINTER, t['winter'])):
-        s.text(x0 + w / 2, 28, name, bold=True)
+        s.text(x0 + w * .65, 28, name, bold=True)
         a = w * float(cat(book))
         for x, wide, c in ((x0, a, 1), (x0 + a, w - a, 0)):
             h = w * float(lamp_if(book, c))

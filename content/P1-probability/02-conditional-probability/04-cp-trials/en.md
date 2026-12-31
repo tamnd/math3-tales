@@ -1,199 +1,180 @@
 ---
 title: How Long Has the Player Enough?
+form: 2
+quote: "We were thrown. We fell. We have never promised anybody a six."
+by: "The two dice, in a written statement"
 ---
 
-::: sofar
-**The story so far.** In the fog somebody has broken the lamp of the hotel. The court of small matters has two witnesses, but they wear the same spectacles, and so it has only one. It still comes to four ninths, which is not "probably", and nobody knows how the case shall ever end. Corlod is tired of it. She wants to pay for the lamp, although nobody can say that it was a cab of hers. The lamp costs ten coins, and she has four. Down at the harbour there is a house with a green door.
+The accuser on Tuesday was the judge himself. He got down from the high chair, went round the table, sat on the low chair and swore to himself that he would tell the truth. The matter was called "The Judge against Two Dice", and with one hand he held his robe together, for it had no button left.
+
+It had happened at the hotel. There is a game there in the evening, and it costs buttons, because one knows how much a button is worth when one has to sew it on. For each throw of two dice the player pays one button. If both dice show a six, he gets all his buttons back, and a breakfast as well. If his buttons run out, he does the washing-up.
+
+The judge had not gone in blindly. He had made a calculation. With one die, he said, it is known that four throws are enough to have a better than even chance of a six. A double six is six times as rare, since it is one case of $36$ and not one of $6$. So one needs six times as many throws, that is $24$. And his robe had exactly twenty-four buttons.
+
+He threw $24$ times. The dice showed everything that dice can show, but never a double six. "After twenty throws it was due," he told the court, "and I threw the last four buttons with full confidence." He wanted the dice to be punished for breaking a promise.
+
+Was it bad luck, or were the dice false? Or was there a mistake in the calculation?
+
+## A coin that remembers nothing
+
+First to the thing that was due. Alice asked for a coin, because a coin has only two sides. She threw it three times. There are eight rows that can come out.
+
+What must one assume? That each throw has the same chances, and that no throw knows anything of the others. Such throws are called **independent trials**. The coin has no memory and no plan, so this is a reasonable assumption. Then we may multiply, and with $\frac12$ for each side each row has the weight $\frac12\cdot\frac12\cdot\frac12=\frac18$. Three tails are not less likely than tails, heads, tails. The second row only looks more like chance.
+
+With a bent coin the weights are not equal. Let heads have the chance $\frac13$ and tails $\frac23$. One still multiplies, throw by throw.
+
+| Row | Good coin | Bent coin | How many such rows |
+|---|---:|---:|---:|
+| three heads | 1/8 | 1/27 | 1 |
+| two heads, one tail | 1/8 | 2/27 | 3 |
+| one head, two tails | 1/8 | 4/27 | 3 |
+| three tails | 1/8 | 8/27 | 1 |
+
+In both columns the eight rows together weigh $1$. If heads have the chance $p$ and a row of $n$ throws contains $k$ heads, then it weighs $p^k(1-p)^{n-k}$.
+
+![Figure 1. The eight rows of three throws. The bars are their weights, on the left with a good coin, on the right with a bent one.](figs/01-en.svg)
+
+And now to "due". Four throws of the good coin have shown tails, all four. How likely is a head now? There are two rows of five that begin like this. One ends with a head and one with a tail. Both weigh $\frac1{32}$. The ruler crosses out all other rows, and of the two that are left each has the chance
+
+$$\frac{1/32}{1/32+1/32}=\frac12.$$
+
+![Figure 2. Four tails are behind us. Two rows are left, and they weigh the same.](figs/02-en.svg)
+
+So nothing is due. One feels that a head must come because a row of five tails is rare. It is rare: one of $32$. But four of the five are already paid for. Before the first throw one could be surprised by five tails. After the fourth there is only one throw left to be surprised by. It is the same with the bent coin and with dice, because the weight of the past stands in all the rows that are left, and the division takes it away.
+
+::: {.verse}
+**The Fifth Throw**
+
+| The coin fell tails, and tails again,
+|     And tails, and tails once more.
+| It lies there on the judge's desk
+|     And has not counted four.
+|
+| It keeps no book, it makes no vow,
+|     It owes no debt to you.
+| The next throw has, like every throw,
+|     Two sides, and only two.
 :::
 
-"You may look," said the woman with the green door. "Children look, grown-ups play. And who has nothing left gets a biscuit."
+After twenty throws without a double six the judge had for the next one the chance $\frac1{36}$. He had had the same chance at the beginning, only with more buttons.
 
-It was Wednesday, half past six in the evening, and the fog stood in front of the windows like a wet sheet. Inside it was warm. There was a round table with a cloth of green felt, and behind it a staircase went up to a little gallery. The game was easily explained. Corlod puts down one coin, and the house puts down one coin. The woman throws a third one. Heads, and Corlod gets both. Tails, and the house gets both.
+## Waiting for the first time
 
-"And that's fair?" asked Alice.
+If a player never runs out of buttons, when does his first success come? It comes at throw $3$, for example, if the first two fail and the third succeeds. So one multiplies two failures and one success. In general, if the success has the chance $p$,
 
-"It's the most honest thing in this town," said the woman. "The coin is from the porter. He has let me have it for the evening." The porter, who sat in the corner, nodded.
+$$\mathbb P(\text{first success at throw }n)=(1-p)^{n-1}\,p.$$
 
-Corlod counted her four coins on the felt. "I play until I have ten," she said. "Then I stop. And if I've got none left, then I stop as well."
+| First success at throw | 1 | 2 | 3 | 4 |
+|---|---:|---:|---:|---:|
+| Heads, p = 1/2 | 1/2 | 1/4 | 1/8 | 1/16 |
+| Double six, p = 1/36 | 0.0278 | 0.0270 | 0.0263 | 0.0255 |
 
-"How many has the house?" asked Oliver.
+Each number is a little smaller than the one before. So for the first double six the likeliest single throw is the very first one, although this has only the chance $\frac1{36}$.
 
-"Ninety-six," said the woman. "I counted them at noon."
+Can it happen that success never comes? One can write down a row of nothing but tails. But "never" is less likely than "not in the first ten throws", and that is $\frac1{1024}$. It is less likely than "not in the first hundred", and so on. The chances $(1-p)^n$ fall below every number that you can name, so only $0$ is left for "never". The chance $0$ does not mean that a row of nothing but tails cannot be thought of. Chapter 1 has met such events. It means that no positive weight, however small, is left for it.
 
-Oliver looked from the four coins to the ninety-six and did not like it at all. "Wait a moment," he said to Corlod. "How sure is it that you'll get to ten?"
+![Figure 3. The chance 1 is handed out. The first throw takes a half, the second a quarter, and what is left melts away.](figs/03-en.svg)
 
-"Either I get there or I don't," said Corlod. "So it's a half."
+One thing here we take on trust. We speak of rows without an end, and there is no list of equal cases for them. That there really is one table of chances which gives every beginning the right weight is proved in the volume N6.
 
-"With the tiger that doesn't work either," said Alice. "Either it's in the garden or it isn't."
+## Twenty-four buttons
 
-## A tree with no top
+Now to the calculation of the judge. At least one double six in $24$ throws can happen in very many ways: at the first throw, at the seventh, twice, three times. Nobody wants to add them up. But the opposite can happen in one way only, namely that all $24$ throws fail. A throw fails with $\frac{35}{36}$, and the trials are independent:
 
-"Then I'll work it out," said Oliver. "It'll take a minute."
+$$1-\left(\frac{35}{36}\right)^{24}\approx1-0.509=0.491.$$
 
-He drew a tree. After the first throw she has three coins or five. After the second one two, four or six. After four throws there were sixteen branches, and only on a single one of them was the game over, because there it had been tails four times. On all the others it went on. He turned the sheet round, and then he took a second one.
+A little less than one half! The same sum for one die and four throws gives $1-\left(\frac56\right)^4=\frac{671}{1296}\approx0.518$. This part the judge had known correctly.
 
-"Does it ever stop?" asked Alice.
+| Buttons | At least one double six | None |
+|---:|---:|---:|
+| 6 | 0.156 | 0.844 |
+| 24 | 0.491 | 0.509 |
+| 25 | 0.506 | 0.494 |
+| 36 | 0.637 | 0.363 |
+| 100 | 0.940 | 0.060 |
 
-"The game does," said Oliver. "My tree doesn't."
+With $25$ buttons he would have had the better half of the chances. His robe was short of one button before the evening began.
 
-Since the grown-ups needed the table, the two of them sat down on the stairs. Euclid was there already. He had the fourth step for himself, and he did not look as if he would give up any of it.
+![Figure 4. The chance of at least one double six grows with each button. It passes the half between 24 and 25.](figs/04-en.svg)
 
-Oliver counted, because one always counts stairs. From the floor to the gallery there were ten.
+But why is "six times as rare, so six times as many throws" wrong? Compare one throw of one die with six throws of two dice. The one die shows a six with the chance $\frac16\approx0.167$. The six throws have $\frac1{36}$ each, and six times $\frac1{36}$ is $\frac16$ as well. But chances may only be added if the events exclude each other, and here a double six can come twice in the same six throws. Such an evening would be counted double. The true chance is only $1-\left(\frac{35}{36}\right)^6\approx0.156$. For each group of six throws a little is missing, and four such groups fall below the half.
 
-"Alice," he said. "That's *her*." He pointed at the cat. "That's Corlod. She stands on the fourth step. If it's heads, she goes one up. If it's tails, she goes one down. When she comes to the gallery, she's got her ten coins. When she comes to the floor, she gets a biscuit."
+::: {.verse}
+**Count the Losers**
 
-"That's nice," said Alice, "but you still don't know what comes out."
+| To win one time, or two, or four
+|     Is much too much to add.
+| So multiply, and nothing more,
+|     The throws that all go bad.
+|
+| Take that from one. What stays behind
+|     Is what you want to know:
+| The chance that somewhere you will find
+|     A winner in the row.
+:::
 
-"No. But I needn't know what happens *in between*." He had gone quite red. "I'll write on each step how sure it is that somebody who stands there gets up to the gallery. On the floor I write a nought, he doesn't get there any more. On the gallery I write a one, he's there already. On the fourth step I don't know it yet. But the next throw takes him to the fifth step or to the third one, and each of them comes in half of the cases. And after that it's as if he had always stood *there*. The coin doesn't know where he's come from."
+Here is also the answer to a hope that many players have. Thirty-six throws, one chance in thirty-six, so it must come once? In $36$ throws there is no double six with the chance $0.363$, more than one time in three. No number of buttons makes it certain.
 
-"So the number of the fourth step is half the fifth and half the third," said Alice slowly. "That's just the middle between the two."
+## Were the dice false?
 
-"And it's like that with every step! Each one is the middle of its two neighbours. All but the lowest and the highest."
+There was still the accusation. Now the court could ask a proper question: how surprising is it that good dice show no double six in $24$ throws? It happens with the chance $0.509$. More than half of all judges would go home without buttons. That is no evidence against anybody.
 
-![Figure 1. Euclid is on the fourth step, and Corlod is at the table. They are in the same place.](figs/4-stairs.svg)
+| Throws without a double six | Chance with good dice | What one should think |
+|---:|---:|---|
+| 24 | 0.509 | an ordinary evening |
+| 100 | 0.060 | a bad week |
+| 200 | 0.0036 | let me see the dice |
 
-Now it is your turn, too. The floor has the number nought, the gallery has the number one, and each step between them lies exactly in the middle between the one above it and the one below it. Which number has the fourth?
+![Figure 5. How often good dice fail so long. After 200 failures it is time to look at the dice and not at the sky.](figs/05-en.svg)
 
-"If there were a bend somewhere," said Alice, "then the step at the bend would be too high or too low for the middle. So there's no bend."
+After $200$ failures the calculation is still correct, but one can doubt what we put into it. The $\frac1{36}$ was an assumption. Perhaps one die has two fives and no six. And see what follows from that. If the dice are good, the next throw has $\frac1{36}$ as always. If they are false, it has probably less. In neither case is a double six due. A long row of failures is a reason to look at the dice, and never a reason to bet more.
 
-"And stairs with no bend go up by the same bit each time," said Oliver. "Ten steps from nought to one. That's a tenth for each." He wrote it on with chalk, one after another. He had to write the number of the fourth step beside the cat. "*Four tenths.*"
+## The road so far
 
-![Figure 2. Left some stairs with a bend, which are wrong at the bend. Right the only ones where each step is the middle of its neighbours.](figs/4-mean.svg)
+![Figure 6. From three throws of a coin to a robe without buttons.](figs/06-en.svg)
 
-There was no tree, and nothing had been waited for. Professor Abel, who had been given the armchair beside the stove, had been listening with his eyes shut. "One doesn't need to know how it goes on," he said. "One only needs to know that it goes on from the next step just as it would from there in any case. This has saved people a great deal of paper."
+The judge went back to the high chair and considered what the accuser had said. The two dice were let off. The accuser was sentenced to wash up, and he accepted the sentence, although he found the judge a little strict. The hotel gave him back his buttons against twenty-four clean pots, and the tailor sewed on a twenty-fifth one, on the inside, where nobody sees it.
 
-"Four tenths," Oliver called down to the table. "That's less than a half. So probably you won't get there."
-
-"And if she wants to have *all* the coins, with the ninety-six?" asked Alice.
-
-"Then the stairs have a hundred steps, and she's on the fourth one."
-
-"Oh dear," said the porter.
-
-"But if you stopped at *five*," said Oliver, "then it's four fifths! That's very good."
-
-"A lamp doesn't cost five," said Corlod. She put the first coin on the felt. "Four tenths is more than I had this morning."
-
-## The coin is thrown
-
-The woman threw. Heads. She threw again. Heads. Then it was tails, and then heads three times, one after another, and there were eight coins in front of Corlod, in two small towers.
-
-"Eight tenths!" Oliver whispered on the stairs. He had put his cap on the eighth step.
-
-"That's *probably*," said Corlod, and she winked up to him. She straightened her scarf. "Two more."
-
-Tails. Tails. The towers became smaller. Tails. Euclid went down a step, because somebody wanted to get past, and the children looked at each other. Tails, and tails once more. There were three coins left.
-
-"Five times tails," said Corlod. She rubbed her hands. "Now heads is due."
-
-"No," said Oliver. "The coin doesn't know what it has just done."
-
-"It has to come at some time!"
-
-"It will. But it isn't in debt to you. It's a half, the same as before."
-
-The woman threw, and it was heads.
-
-"There you are!" cried Corlod.
-
-"That *could* have been," said Oliver unhappily, for how can one explain such a thing at the moment when it has just been heads?
-
-After that came tails, and tails, and tails. The last coin lay alone in the middle of the green cloth, and it looked very small there. The woman threw it all the same, since these were the rules.
-
-Tails.
-
-![Figure 3. The evening of Corlod. She started with four coins, she had eight, and after sixteen throws she had none.](figs/4-path.svg)
-
-It was quite quiet. The porter had turned his face to the wall. Then the woman with the green door went to a tin box and took out a biscuit. It was a large one, with sugar.
-
-"Well," said Corlod, and she broke it into three. "Oliver has told me four tenths. He has never told me *yes*."
+The clerk held the file and did not know where to put it. A closed matter goes to the cellar. But the judge had looked at the dice so thoughtfully. Would he play again? And how could one ever know about a thing that it will not happen again, in all the evenings that are still to come?
 
 ## The mathematical secret
 
-::: verse
-| The floor is nought, the top is one.
-| How high is number four?
-| As far above the step below
-| as under one step more.
+> **Independent trials:** one trial is repeated, each time with the same chances, and all the throws are independent. If the success has the chance $p$, then a given row of $n$ throws with $k$ successes has the chance $p^k(1-p)^{n-k}$.
+>
+> **No memory:** whatever the first $n$ throws have shown, the next one succeeds with the chance $p$.
+>
+> **The first success** comes at throw $n$ with the chance $(1-p)^{n-1}p$. If $p>0$, all these chances have the sum $1$, and "never" has the chance $0$.
+>
+> **At least one success** in $n$ throws has the chance $1-(1-p)^n$.
 
-*Oliver wrote it on the wall of the stairs, with chalk and with permission.*
+Read $p^k$ as "$k$ factors $p$, one for each success", and $(1-p)^{n-k}$ in the same way for the failures. The rules belong to the assumption. If the throws influence each other, or if $p$ changes on the way, one may not use them.
+
+## Alice's notebook
+
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Weight of a row | Eight rows of coins | Rows of independent trials |
+| No memory | Four tails, and two rows are left | Bet no more because something is "due" |
+| First success | A cake of which each throw eats a part | How long one waits |
+| At least one | Count the losers and take them from 1 | The robe with 24 buttons |
+| Doubt the dice | 200 failures | When a model is no longer to be believed |
+
+## Think about it
+
+1. A good coin is thrown. With what chance does the first head come exactly at throw $4$? Which row is it?
+2. One die is thrown until a six comes. With what chance does one need more than six throws?
+3. Alice and Oliver throw a good coin in turn, Alice first. Whoever has a head first wins. Is that fair?
+
+::: {.answers}
+**Answers.** 1. Only the row tails, tails, tails, heads. It weighs $\left(\frac12\right)^4=\frac1{16}$. 2. More than six throws means that the first six fail: $\left(\frac56\right)^6\approx0.335$, so about one time in three. 3. No. Alice wins if the first head comes at throw $1$, $3$, $5$ and so on, with $\frac12+\frac18+\frac1{32}+\cdots$. Oliver wins with $\frac14+\frac1{16}+\frac1{64}+\cdots$. Each part of this sum is half of Alice's part, so his chance is half of hers. Together they have $1$, so Alice has $\frac23$ and Oliver $\frac13$.
 :::
 
-Let $h(k)$ be the chance that a player with $k$ coins comes to $N$ coins before the coins are gone. The next throw splits this into two cases, as in tale 2.2, and because the throws are independent, the game begins anew after it with one coin more or one coin less:
+## History notes
 
-$$h(k) = \tfrac12\,h(k+1) + \tfrac12\,h(k-1), \qquad h(0) = 0,\quad h(N) = 1.$$
+**A great scandal.** The mistake of the judge was made by a clever player long before him. In the summer of 1654 Blaise Pascal wrote to Pierre de Fermat about a certain M. de Méré. He had found that with one die it is an advantage to undertake a six in four throws, "as 671 is to 625". Yet to undertake a double six in 24 throws is a disadvantage, although $24$ is to $36$ as $4$ is to $6$. "This is what was his great scandal", Pascal writes. The man said that the theorems were not consistent, and that arithmetic was "demented". Fermat, Pascal added, would easily see the reason.
 
-So the way from $h(k-1)$ to $h(k)$ is as long as the way from $h(k)$ to $h(k+1)$. All $N$ steps are equal, and together they are one. This leaves only $h(k) = \frac kN$.
+*Source: "Fermat and Pascal on Probability", the letters in English, University of York, Department of Mathematics.*
 
-| Four coins, and the goal is | Chance |
-| --- | --- |
-| 5 | 4/5 |
-| 8 | 1/2 |
-| 10 | 4/10 |
-| 100 | 4/100 |
+**Do coins remember where they started?** František Bartoš and many helpers threw coins of $46$ currencies $350{,}757$ times by hand and wrote down each result. Heads came in $0.500$ of all throws. But the coin landed a little more often on the side that had been up before the throw, in $0.508$ of the cases. A physical model of the wobble in the air had predicted something like this. If one does not look before the throw which side is up, one notices nothing.
 
-**Does the game stop?** Yes, with chance one. Whoever throws ten heads in a row is up in any case, wherever they began. In each block of ten throws this has the chance $\frac1{1024}$. It is small, but it is the same each time, and so the chance that it *never* happens is nought.
-
-**Endlessly many throws.** For this one needs a model in which an outcome is an endless list of heads and tails. A given beginning of $n$ throws has the chance $\frac1{2^n}$, whatever is in it. So after five tails, a sixth one is exactly as likely as heads: the list with the sixth and the list with heads begin alike, and both have the chance $\frac1{64}$.
-
-## Try it at home: five steps
-
-Draw five steps on a sheet, with a floor below and "home" on the fifth. Put a button on step two and throw a coin: heads is one up, tails is one down. Play until the button is on the floor or at home. One game takes six throws on average, some take twenty.
-
-Play twenty games and make a mark for each that ends at home. Step two of five is two fifths, so there should be about eight. Then let somebody guess beforehand who has not read the tale.
-
-::: {.play #mean-stairs}
-![](figs/play-still.svg)
-
-**The stairs with the green door.** You build the stairs, so that no step has a bend, and then you let a hundred people play at once. In the later orders you choose where a player stops and with how many coins they start. *On paper: draw a straight line from nought to one over ten squares and read it at four.*
-:::
-
-## Puzzles
-
-1. You have three coins and need twelve. How sure is it, in the fair game? And how sure is it for the *house*, which has the other nine, that it gets yours?
-2. Alice and Oliver throw a coin in turns, and whoever has heads first need not wash up. "You may begin," says Alice, "it's a fair coin." How sure is it that Oliver need not wash up?
-3. Somebody throws two dice again and again and waits for a double six. After how many throws is it for the first time *probable* that there has been one?
-
-::: answers
-**1.** For you it is $\frac{3}{12} = \frac14$, and for the house it is $\frac{9}{12} = \frac34$. Together that is one, because the game stops. **2.** Two thirds. Oliver has heads at once with chance $\frac12$. If both have had tails, which has the chance $\frac14$, everything is as at the beginning. So $x = \frac12 + \frac14 x$, and $x = \frac23$. It is an advantage to begin, and Alice was very kind. **3.** After 25. The chance that there has been none in $n$ throws is $\left(\frac{35}{36}\right)^n$. For 24 throws this is still about 0.509, and for 25 it is about 0.494.
-:::
-
-## Where the story is not quite true
-
-A house with a fair coin and free biscuits soon has no more biscuits. Real houses take a little for themselves. If the coin shows heads in 49 of 100 cases, then the stairs have a bend in them: from four coins to ten it is then about 0.35 in place of 0.4. That does not look bad. But from four to a hundred it is no longer one in twenty-five. It is less than one in three hundred. So the small difference eats up precisely those who play for a long time.
-
-## On the landing
-
-They walked up to the hotel, because Corlod had pedalled enough for one evening. She did not seem sad. "I've been without coins before," she said. "In a week I'll have four again."
-
-At the foot of the steps stood the man from the lamp office with a sheet of paper and a pot of paste. He was sticking up a notice.
-
-"I'm sorry," he said. "A case that is three days old and has no end doesn't stay in court. It goes into the drum. That is rule nine." He smoothed out the paper. "It isn't bad at all. Each day they draw one ball. If it's the red one, your case is called again, and if it isn't, you have a quiet day."
-
-"How many balls are there?" asked Alice.
-
-"On the first day there's one, and that's the red one. On the second day there are two. On the third day three. Each day they put in a white one." He looked almost proud. "So it gets rarer and rarer. It goes to nought. And what goes to nought," said the man from the lamp office, "that stops at some time."
-
-Oliver opened his mouth. But at this moment the gong sounded, and they had to run.
-
-## A card from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · 350,757 throws**
-
-Persi Diaconis, Susan Holmes and Richard Montgomery studied in 2007 how a coin flies that a person throws by hand. Their model said that it comes down a little more often on the side that was up at the start. František Bartoš and a large group of people then tried it out. 48 of them threw coins of 44 kinds, 350,757 times in all. In 50.8 percent of the cases the coin showed the same side as before. But heads came exactly as often as one would think, in 50.0 percent, because the side at the start was left to chance too. So a coin is fair if nobody knows which side is up before the throw.
-
-*Source: F. Bartoš and others, Fair coins tend to land on the same side they started, arXiv:2310.04153, version 4 (2025).*
-:::
-
-::: links
-**Next tale:** 2.5, *Some Time or Never Again*, where a drum has one ball more each day, and a small chance does not go away.
-
-**Look back:** 2.3, *Two Things That Know Nothing of Each Other*. A coin knows nothing of its last throw, just as the lamp knows nothing of the cat.
-
-**A postcard from the station D12** (Algorithms): *"Dear Oliver, we send a walker with a coin through our streets and ask at which gate he comes out. If each corner is the middle of its neighbours, he can stay at home. He was very pleased to hear it."*
-
-**In the Math3 Handbook:** P1, section 2.4, theorem `thm:cp-coin-tossing`, and examples `ex:cp-taking-turns` and `ex:cp-first-double-six`. The stairs use total probability from section 2.2.
-:::
+*Source: F. Bartoš and others, "Fair coins tend to land on the same side they started: Evidence from 350,757 flips", arXiv:2310.04153.*

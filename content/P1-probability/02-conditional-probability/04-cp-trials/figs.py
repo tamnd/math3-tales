@@ -1,74 +1,127 @@
-"""The pictures of P1 2.4: the house with the green door, the stairs with and without a bend, the evening of Corlod, and the play."""
-from kit import GOLD, GREEN, INK, RED, WOOD, cat, line, person, save, text
+"""The pictures of P1 2.4: eight rows of coins, a cake for the first head, and the twenty-four buttons. All numbers come from sums.py."""
+from fractions import Fraction as F
 
-GREY, LAMP, YELLOW, FELT, VIOLET = '#8b8f98', '#f5cf5b', '#f2c230', '#4d7c5a', '#7c3aed'
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import DOUBLE, WORDS, first, none, some, weight
 
-
-def corlod(x, y, s=1.0, look=1, arm=None):
-    return person(('sorrel', dict(coat='#b3563c', hair='#6a4a2c')), x, y, s, look, arm) + f'<path d="M-14 -88 Q0 -78 13 -88 L14 -78 Q0 -70 -4 -72 L-8 -40 H-18 L-14 -76 Z" fill="{YELLOW}" stroke="{INK}" stroke-width="1.4" transform="translate({x} {y}) scale({s*look} {s})"/>'
-
-
-def pile(x, y, n, dy=5):
-    return ''.join(f'<ellipse cx="{x}" cy="{y-dy*i}" rx="12" ry="5" fill="{GOLD}" stroke="{INK}" stroke-width="1.3"/>' for i in range(n))
-
-
-def coin(x, y, heads, r=17):
-    """A coin: a crown for heads, a wave for tails."""
-    m = f'<path d="M-8 5 L-9 -6 L-4 -1 L0 -8 L4 -1 L9 -6 L8 5 Z" fill="{INK}"/>' if heads else f'<path d="M-10 -2 q5 -6 10 0 t10 0 M-10 5 q5 -6 10 0 t10 0" fill="none" stroke="{INK}" stroke-width="2"/>'
-    return f'<g transform="translate({x} {y})"><circle r="{r}" fill="{GOLD if heads else "#c9ccd2"}" stroke="{INK}" stroke-width="2"/>{m}</g>'
-
-
-def lantern(x, y, s=1.0):
-    """The lamp that has to be paid."""
-    return f'<g transform="translate({x} {y}) scale({s})"><circle r="24" fill="{LAMP}" opacity=".35"/><circle r="13" fill="{LAMP}" stroke="{INK}" stroke-width="2"/><path d="M-8 -13 H8 L4 -20 H-4 Z M-7 13 H7 V18 H-7 Z" fill="{INK}"/></g>'
-
-
-def biscuit(x, y, s=1.0):
-    return f'<g transform="translate({x} {y}) scale({s})"><circle r="14" fill="#e2b877" stroke="{INK}" stroke-width="1.8"/>' + ''.join(f'<circle cx="{u}" cy="{v}" r="1.7" fill="#fff"/>' for u, v in ((-6, -5), (3, -8), (7, 0), (-2, 1), (-8, 4), (2, 8))) + '</g>'
+TAIL = '#767676'
+TEXT = {
+    'en': dict(
+        h='H', t='T', good='good coin', bent='bent coin, heads 1/3', key='H: heads, T: tails', past='four tails are behind us', next='the fifth throw', w='weight 1/32', c='chance 1/2',
+        first='first head at throw', rest='nothing yet: 1/64 is left', buttons='buttons', chance='at least one double six', half='one half', b24='24 buttons: 0.491', b25='25 buttons: 0.506', fails='{} throws, none',
+        look='look at the dice',
+        road=[('A row of trials', 'multiply its chances'), ('Four tails', 'the next one: 1/2'), ('The first time', 'fail, fail, succeed'), ('At least one', '1 minus none'), ('24 buttons', 'one too few'), ('A long bad row', 'doubt the model')],
+        titles=['The eight rows of three throws with bars. With the good coin all bars are equal. With the bent coin three tails have the longest bar', 'Four tails, and then two ways: a head or a tail, both with the weight 1/32',
+                'A strip of length 1 that is cut into a half, a quarter, an eighth and so on', 'The chance of at least one double six against the number of buttons, from 0 to 100. It passes one half between 24 and 25',
+                'Three bars for the chance that good dice fail 24, 100 and 200 times: 0.509, 0.060 and 0.0036', 'Six steps: a row of trials, four tails, the first time, at least one, 24 buttons, a long bad row']),
+    'vi': dict(
+        h='N', t='S', good='đồng xu tốt', bent='đồng xu méo, ngửa 1/3', key='N: ngửa, S: sấp', past='bốn lần sấp đã qua', next='lần tung thứ năm', w='nặng 1/32', c='xác suất 1/2',
+        first='ngửa lần đầu ở lần thứ', rest='chưa ngửa: còn 1/64', buttons='số cúc', chance='ít nhất một lần sáu đôi', half='một nửa', b24='24 cúc: 0,491', b25='25 cúc: 0,506', fails='{} lần đều trượt',
+        look='xem lại xúc xắc',
+        road=[('Một dãy phép thử', 'nhân các xác suất'), ('Bốn lần sấp', 'lần sau vẫn 1/2'), ('Lần đầu tiên', 'trượt, trượt, trúng'), ('Ít nhất một lần', '1 trừ không lần nào'), ('24 chiếc cúc', 'thiếu mất một'), ('Trượt quá lâu', 'xem lại giả thiết')],
+        titles=['Tám dãy của ba lần tung kèm các thanh. Với đồng xu tốt mọi thanh bằng nhau. Với đồng xu méo, ba lần sấp có thanh dài nhất', 'Bốn lần sấp, rồi hai khả năng: ngửa hoặc sấp, cả hai nặng 1/32',
+                'Một dải dài 1 được cắt thành một nửa, một phần tư, một phần tám và cứ thế', 'Xác suất có ít nhất một lần sáu đôi theo số cúc, từ 0 đến 100. Nó vượt một nửa giữa 24 và 25',
+                'Ba thanh cho xác suất xúc xắc tốt trượt 24, 100 và 200 lần: 0,509, 0,060 và 0,0036', 'Sáu bước: một dãy phép thử, bốn lần sấp, lần đầu tiên, ít nhất một lần, 24 chiếc cúc, trượt quá lâu']),
+}
 
 
-# ---- 1: in the house with the green door
-b = ['<rect width="720" height="390" fill="#f1e2c6"/>', '<rect y="330" width="720" height="60" fill="#c9a77a"/>', line(0, 330, 720, 330, INK, 1.8)]
-b += [f'<rect x="16" y="150" width="78" height="180" fill="{GREEN}" stroke="{INK}" stroke-width="2.4"/><rect x="28" y="164" width="54" height="66" fill="none" stroke="{INK}" stroke-width="1.6"/><circle cx="82" cy="250" r="4" fill="{GOLD}"/>']
-b += [f'<rect x="132" y="82" width="96" height="84" fill="#d3d6dc" stroke="{WOOD}" stroke-width="6"/>', line(180, 82, 180, 166, WOOD, 4), line(132, 124, 228, 124, WOOD, 4)]
-for i in range(10): b += [f'<rect x="{356+31*i}" y="{330-22*(i+1)}" width="{720-356-31*i}" height="22" fill="{WOOD if i % 2 else "#bd9a6c"}" stroke="{INK}" stroke-width="1.6"/>']
-b += [line(635, 30, 720, 30, INK, 4), *[line(x, 30, x, 110, INK, 2) for x in (637, 660, 683, 706)], text(652, 132, '1', 20, '#fff'), text(362, 352, '0', 20, '#fff')]
-b += [cat(468, 242, .6), person('alice', 383, 308, .86, 1), person('oliver', 322, 366, 1.02, 1, 30)]
-b += [person(('nell', dict(coat='#4b5a78', hair='#b9b4a8')), 128, 352, 1.05, 1, 12), corlod(262, 356, 1.06, -1, 6)]
-b += [f'<path d="M190 300 V366 M170 372 H210" stroke="{INK}" stroke-width="7"/><ellipse cx="190" cy="298" rx="58" ry="15" fill="{FELT}" stroke="{INK}" stroke-width="2.4"/>', pile(214, 296, 4), pile(156, 298, 9), pile(178, 301, 7), f'<circle cx="196" cy="232" r="9" fill="{GOLD}" stroke="{INK}" stroke-width="1.6"/><path d="M182 246 q6 -4 8 -10 M208 246 q-6 -4 -6 -8" stroke="{INK}" stroke-width="1.3" fill="none"/>']
-save('4-stairs.svg', 720, 390, b, 'A room with a green door, a round table with coins, and a staircase of ten steps; a black cat sits on the fourth step')
+def coin(s, t, x, y, side, r=13):
+    s.dot(x, y, BLUE if side == 'H' else TAIL, r, t['h' if side == 'H' else 't'])
 
-# ---- 2: stairs with a bend and stairs without one
-b = ['<rect width="720" height="330" fill="#faf8f3"/>']
-U, H, B = 28, 230, 280
-bent = [0, .03, .06, .09, .12, .15, .18, .35, .55, .78, 1]
-for X, h in ((44, bent), (382, [k / 10 for k in range(11)])):
-    for k in range(11):
-        c = '#e6d6b8' if k != 4 or X < 100 else GOLD
-        y = B - H * h[k]
-        b += [f'<rect x="{X+U*k-U/2+4:.1f}" y="{y:.1f}" width="{U-2}" height="{max(B-y,1.5):.1f}" fill="{c}" stroke="{INK}" stroke-width="1.2"/>']
-    b += [line(X - 16, B, X + U * 10 + 20, B, INK, 2), text(X + 3, B + 24, '0', 17), text(X + U * 10 + 3, B - H - 12, '1', 17)]
-x, y1, y2, m = 44 + U * 6 + 3, B - H * .15, B - H * .35, B - H * .25
-b += [line(x - U, y1, x + U, y2, RED, 2.6), f'<circle cx="{x-U}" cy="{y1:.1f}" r="4.5" fill="{RED}"/><circle cx="{x+U}" cy="{y2:.1f}" r="4.5" fill="{RED}"/><circle cx="{x}" cy="{m:.1f}" r="5" fill="#fff" stroke="{RED}" stroke-width="2.4"/>']
-x = 382 + 3
-b += [line(x, B, x + U * 10, B - H, RED, 2.6), cat(x + U * 4, B - H * .4 - 1, .42), text(x + U * 4, B + 24, '4', 18), text(x + U * 4 - 40, B - H * .4 - 28, '4/10', 18, RED)]
-save('4-mean.svg', 720, 330, b, 'Two rows of ten columns; in the left one a step lies below the middle of its neighbours, in the right one all steps are equal and the cat is on the fourth')
 
-# ---- 3: the evening of Corlod
-b, X, D, B, V = ['<rect width="720" height="360" fill="#faf8f3"/>'], 74, 37, 300, 26
-for k in range(11): b += [line(X, B - V * k, X + D * 16 + 8, B - V * k, INK if k in (0, 10) else '#dcd7cb', 2 if k in (0, 10) else 1)] + ([text(X - 14, B - V * k + 6, str(k), 16, INK, 'end')] if k in (0, 4, 8, 10) else [])
-k, pts, marks = 4, [(X, B - V * 4)], []
-for i, c in enumerate('HHTHHHTTTTTHTTTT'):
-    k += 1 if c == 'H' else -1; pts.append((X + D * (i + 1), B - V * k))
-    marks.append(coin(X + D * i + D / 2, B + 26, c == 'H', 13))
-b += [f'<path d="M{" L".join(f"{x} {y}" for x, y in pts)}" fill="none" stroke="{RED}" stroke-width="3.2" stroke-linejoin="round"/>'] + [f'<circle cx="{x}" cy="{y}" r="4.4" fill="{YELLOW}" stroke="{INK}" stroke-width="1.4"/>' for x, y in pts] + marks
-b += [lantern(X + D * 16 - 14, B - V * 10 + 34, 1), biscuit(X + D * 16 + 28, B - 22, 1.05), pile(X + D * 6 - 16, B - V * 8 - 6, 4), pile(X + D * 6 + 14, B - V * 8 - 6, 4)]
-save('4-path.svg', 720, 360, b, 'A zigzag line that begins at four, climbs to eight and then falls to nought')
+def rows(t, num):
+    s = Sheet(700, 356)
+    s.text(150, 28, t['good'], at='start', bold=True)
+    s.text(420, 28, t['bent'], at='start', bold=True)
+    for i, w in enumerate(WORDS):
+        y = 42 + 35 * i
+        for j, side in enumerate(w):
+            coin(s, t, 38 + 32 * j, y + 14, side)
+        for x, p in ((150, F(1, 2)), (420, F(1, 3))):
+            v = weight(w, p)
+            s.bar(x, y + 4, 600 * v, 20, ORANGE)
+            n = 27 * v if p == F(1, 3) else 1
+            s.text(x + 600 * float(v) + 8, y + 20, f'{n}/{27 if p == F(1, 3) else 8}', at='start', size=15)
+    s.text(38, 342, t['key'], at='start', size=15)
+    return s
 
-# ---- the still picture of the play
-b = ['<rect width="640" height="290" fill="#faf8f3"/>']
-for k in range(11):
-    y = 250 - 20 * k
-    b += [f'<rect x="{70+44*k}" y="{y}" width="42" height="{max(250-y, 2)}" fill="{GOLD if k == 4 else "#e6d6b8"}" stroke="{INK}" stroke-width="1.3"/>']
-b += [line(50, 250, 575, 250, INK, 2), cat(267, 169, .6), lantern(531, 24, .7), biscuit(91, 232, .9), text(267, 276, '4', 18), text(200, 130, '4/10', 26, VIOLET)]
-save('play-still.svg', 640, 290, b, 'Stairs of ten equal steps with a cat on the fourth, a lamp at the top and a biscuit at the bottom')
+
+def after(t, num):
+    s = Sheet(700, 210)
+    for j in range(4):
+        coin(s, t, 50 + 52 * j, 104, 'T', 20)
+    s.text(128, 152, t['past'], size=15)
+    s.text(340, 26, t['next'], bold=True)
+    for y, side in ((64, 'H'), (144, 'T')):
+        s.arrow(236, 104, 310, y, INK, 2)
+        coin(s, t, 338, y, side, 20)
+        s.rect(384, y - 22, 290, 44, SAND, GREY, 1.2, 8)
+        s.text(400, y + 6, t['w'], at='start')
+        s.text(660, y + 6, t['c'], at='end', bold=True)
+    s.text(338, 200, t['key'], size=15)
+    return s
+
+
+def cake(t, num):
+    s = Sheet(700, 180)
+    x, w = 30, 640
+    s.text(x, 28, t['first'], at='start', bold=True)
+    for n in range(1, 7):
+        v = w * float(first(F(1, 2), n))
+        s.rect(x, 64, v, 52, ORANGE, INK, 1.5, opacity=.92 - .13 * n)
+        if n < 6:
+            s.text(x + v / 2, 54, n, bold=True, size=15)
+        if n < 5:
+            s.text(x + v / 2, 96, f'1/{2**n}', bold=n < 4, size=16 if n < 4 else 14)
+        x += v
+    s.rect(x, 64, 30 + w - x, 52, INK)
+    s.text(670, 158, t['rest'], at='end', size=15)
+    s.arrow(664, 142, 665, 121, INK, 1.5, head=8)
+    return s
+
+
+def curve(t, num):
+    s = Sheet(700, 356)
+    x0, y0, u, v = 70, 300, 5.8, 250
+    for k in range(6):
+        s.line(x0, y0 - v * k / 5, x0 + 600, y0 - v * k / 5, PALE if k else GREY, 1.5)
+        s.text(x0 - 10, y0 - v * k / 5 + 5, num(k / 5, 1), at='end', size=14)
+    for n in range(0, 101, 20):
+        s.text(x0 + u * n, y0 + 20, n, size=14)
+    s.line(x0, y0 - v / 2, x0 + 600, y0 - v / 2, INK, 1.5, '6 5')
+    s.text(x0 + 600, y0 - v / 2 + 20, t['half'], at='end', size=15)
+    for n in range(1, 101):
+        s.dot(x0 + u * n, y0 - v * float(some(DOUBLE, n)), '#e3a266' if n not in (24, 25) else ORANGE, 2.4 if n not in (24, 25) else 5)
+    s.text(x0 + 4, 34, t['chance'], at='start', bold=True)
+    s.text(x0 + 600, y0 + 44, t['buttons'], at='end', bold=True)
+    s.arrow(x0 + u * 24 - 38, y0 - v * .66, x0 + u * 24 - 4, y0 - v * .491 - 7, INK, 1.5, head=8)
+    s.text(x0 + 10, y0 - v * .69, t['b25'], at='start', bold=True, size=15)
+    s.arrow(x0 + u * 24 + 44, y0 - v * .33, x0 + u * 24 + 4, y0 - v * .491 + 8, INK, 1.5, head=8)
+    s.text(x0 + u * 24 + 30, y0 - v * .27, t['b24'], at='start', bold=True, size=15)
+    return s
+
+
+def doubt(t, num):
+    s = Sheet(700, 190)
+    x0, w = 200, 700
+    s.line(x0, 16, x0, 172, GREY, 1.5)
+    for i, (n, d) in enumerate(((24, 3), (100, 3), (200, 4))):
+        y = 24 + 50 * i
+        v = float(none(DOUBLE, n))
+        s.text(188, y + 24, t['fails'].format(n), at='end', bold=True, size=15)
+        s.bar(x0, y, w * v, 36, BLUE if n < 200 else ORANGE)
+        s.text(x0 + max(w * v, 3) + 12, y + 24, num(v, d), at='start', bold=True)
+        if n == 200:
+            s.text(x0 + 90, y + 24, t['look'], at='start')
+    return s
+
+
+def draw(lang, t, num):
+    made = [f(t, num) for f in (rows, after, cake, curve, doubt)]
+    s = Sheet(700, 204)
+    s.road(t['road'])
+    for n, (page, title) in enumerate(zip([*made, s], t['titles'], strict=True), 1):
+        page.save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)
