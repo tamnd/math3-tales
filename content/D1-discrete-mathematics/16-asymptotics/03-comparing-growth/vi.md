@@ -19,7 +19,7 @@ by: "Trọng tài cuộc đua thuyền ở cảng, miệng vẫn còn đầy bá
 
 ## Một buổi sáng dài
 
-Cậu nói thế cũng có lý. Lúc chín giờ, Bền Bỉ đã đi hơn 14 kilômét, còn Bình Phương chưa được 4. Gấp Đôi mới đi 16 mét. Ốc Sên và Mệt Lử thì đứng trên bến lấy mái chèo với vẫn tới.
+Cậu nói thế cũng có lý. Lúc chín giờ, Bền Bỉ đã đi hơn 14 ki-lô-mét, còn Bình Phương chưa được 4. Gấp Đôi mới đi 16 mét. Ốc Sên và Mệt Lử thì đứng trên bến lấy mái chèo với vẫn tới.
 
 | Giờ | Bền Bỉ | Bình Phương | Gấp Đôi |
 |---|---:|---:|---:|
@@ -37,7 +37,7 @@ Bền Bỉ dẫn đầu suốt cả buổi sáng. Mười hai giờ kém ba phú
 
 ![Hình 2. Vẫn ba chiếc ấy lúc một giờ chiều, vẽ đúng tỉ lệ.](figs/02-vi.svg)
 
-Ba giờ mười lăm phút chiều, Gấp Đôi đã cách bến hơn 536 000 kilômét, xa hơn cả Mặt Trăng. Bác hoa tiêu ghi vào sổ cảng ba chữ "khuất tầm mắt", và nhất định không chịu đi kéo thuyền về.
+Ba giờ mười lăm phút chiều, Gấp Đôi đã cách bến hơn 536 000 ki-lô-mét, xa hơn cả Mặt Trăng. Bác hoa tiêu ghi vào sổ cảng ba chữ "khuất tầm mắt", và nhất định không chịu đi kéo thuyền về.
 
 ::: {.verse}
 **Bền Bỉ**

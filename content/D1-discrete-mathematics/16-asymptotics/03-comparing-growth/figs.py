@@ -25,7 +25,7 @@ TEXT = {
         road=[('Buổi sáng dài', 'Bền Bỉ dẫn đầu'), ('Thêm một phút', '2 so với 1,331'), ('Gấp đôi', 'thắng mọi lũy thừa'),
               ('Giai thừa', 'thắng mọi phép gấp đôi'), ('Logarit', 'gần như đứng yên'), ('Giải thưởng', 'cho kẻ ít việc nhất')],
         titles=['Ba đường từ 8 giờ đến quá 12 giờ: Bền Bỉ dẫn đầu đến gần trưa, rồi Gấp Đôi vọt lên',
-                'Ba thanh lúc một giờ chiều: 72, 90 và 1049 kilômét',
+                'Ba thanh lúc một giờ chiều: 72, 90 và 1049 ki-lô-mét',
                 'Các điểm là hệ số của lập phương, từ n = 4 trở đi nằm dưới đường ngang ở 2',
                 'Chín thanh cho số chữ số khi n = 100, từ 1 đến 201', 'Cây thước từ 0 đến 8 mét. Ở mỗi mét ghi số phút: 1, 2, 4, 8 cho đến 256',
                 'Những bó 1, 2 và 4 phần, xếp thành hàng, nằm giữa nửa mét và một mét',
