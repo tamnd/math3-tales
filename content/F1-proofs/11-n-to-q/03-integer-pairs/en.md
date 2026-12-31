@@ -22,7 +22,7 @@ On that Wednesday, the page of the cat went through the following numbers.
 | five more fish, on the bill | 8 | 11 |
 | Euclid pays with eight fish | 0 | 3 |
 
-A fish on the bill makes the plate fuller and the debt larger. It makes the cat neither richer nor poorer. If he brings the fish back, nothing is changed either. So all four lines are one and the same account, written in four ways.
+A fish on the bill makes the dish fuller and the debt larger. It makes the cat neither richer nor poorer. If he brings the fish back, nothing is changed either. So all four lines are one and the same account, written in four ways.
 
 Then a loose page fell out of the book. It said *has 4, owes 7*, and no name stood on it. Was it the same account? Oliver wanted to take away $2$ from $5$ and $4$ from $7$. But on this plain nobody had built "take away" yet. There was only plus.
 
@@ -47,7 +47,7 @@ He had looked at one half of the page. Put both on the same debt again, with 9 m
 | The cat | has 2, owes 5 | has $2+9=11$, owes $14$ |
 | The dog | has 4, owes 9 | has $4+5=9$, owes $14$ |
 
-With the same debt, the cat has two fish more. He is better off, although his plate is the smaller one. The order looks at the cross sums too: $(a,b)$ is at most $(c,d)$ if $a+d\le b+c$.
+With the same debt, the cat has two fish more. He is better off, although his dish holds less. The order looks at the cross sums too: $(a,b)$ is at most $(c,d)$ if $a+d\le b+c$.
 
 ## The number is the whole row of dots
 
@@ -97,7 +97,7 @@ And the step into the air is allowed. Which account becomes $2$ when it gets $5$
 |
 | He took five more: now eight, eleven,
 |     And still was three behind.
-| A plate with eight is nearly heaven
+| A dish with eight is nearly heaven
 |     For cats of every kind.
 |
 | He paid with every fish he had,

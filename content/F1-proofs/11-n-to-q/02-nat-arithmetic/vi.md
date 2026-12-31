@@ -38,7 +38,7 @@ Oliver hài lòng vì $3+2$ và $2+3$ ra cùng một số. Cậu biết điều 
 
 Bà đốc công hỏi cậu đọc điều ấy ở đâu. Hai chuyến đi trong Hình 1 là hai chuyến khác nhau. Một chuyến bắt đầu ở nhà $3$ và ngắn, chuyến kia bắt đầu ở nhà $2$ và dài. Cái bảng cho thấy chúng gặp nhau ở một vài cặp. Về $58+71$ thì bảng không nói gì, và có những cặp số mà sẽ chẳng bao giờ có ai thử.
 
-Giáo sư Abel ngồi trên một cái xô úp ngược, nãy giờ vẫn nghe. Ông không phản đối câu nào. Ông chỉ nhờ Alice sửa một chữ trong dòng thứ hai: *mỗi khi bước thêm một bước thì đi qua **hai** cửa.* Cô vẽ một vòng tròn nhỏ làm dấu cho phép tính mới này:
+Giáo sư Abel ngồi trên một cái xô úp ngược, nãy giờ vẫn nghe. Ông không phản đối câu nào. Ông chỉ nhờ Alice sửa một chữ trong dòng thứ hai: *mỗi khi bước thêm một bước thì đi qua **hai** cửa.* Cô vẽ một khoanh nhỏ làm dấu cho phép tính mới này:
 
 $$\begin{aligned}m\circ0&=m\\ m\circ s(n)&=s(s(m\circ n))\end{aligned}$$
 
@@ -46,7 +46,7 @@ Hai dòng này cũng tử tế như hai dòng cũ. Cặp số nào cũng nhận 
 
 ![Hình 3. Quy tắc bước đôi. Từ nhà 3, hai bước đôi dẫn tới nhà 7. Từ nhà 2, ba bước đôi dẫn tới nhà 8.](figs/03-vi.svg)
 
-| | Với dấu cộng | Với vòng tròn nhỏ |
+| | Với dấu cộng | Với dấu $\circ$ |
 |---|---:|---:|
 | 3 rồi 2 | $3+2=5$ | $3\circ2=3+2+2=7$ |
 | 2 rồi 3 | $2+3=5$ | $2\circ3=2+2+2+2=8$ |

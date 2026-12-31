@@ -38,7 +38,7 @@ Oliver was pleased that $3+2$ and $2+3$ gave the same. He had known it since he 
 
 The clerk of the works asked him where he had read that. The two walks in Figure 1 are different walks. One starts at $3$ and is short, the other starts at $2$ and is long. The table shows that they meet for a few pairs. It is silent about $58+71$, and there are pairs that nobody will ever try.
 
-Professor Abel had listened from an upturned bucket. He said nothing against it. He only asked Alice to change one word in the second line: *for one step more, go **two** doors on.* She wrote a small ring for this new sum:
+Professor Abel had listened from an upturned bucket. He said nothing against it. He only asked Alice to change one word in the second line: *for one step more, go **two** doors on.* She wrote a small circle for this new sum:
 
 $$\begin{aligned}m\circ0&=m\\ m\circ s(n)&=s(s(m\circ n))\end{aligned}$$
 
@@ -46,7 +46,7 @@ These two lines are as good as the old ones. They give each pair of numbers a re
 
 ![Figure 3. The rule with double steps. From house 3 two double steps lead to 7, and from house 2 three double steps lead to 8.](figs/03-en.svg)
 
-| | With plus | With the ring |
+| | With plus | With $\circ$ |
 |---|---:|---:|
 | 3, then 2 | $3+2=5$ | $3\circ2=3+2+2=7$ |
 | 2, then 3 | $2+3=5$ | $2\circ3=2+2+2+2=8$ |
@@ -117,7 +117,7 @@ And **is at most** needs no lines at all. We say $m\le n$ if some walk leads fro
 
 Oliver got his slip back with a stamp on it. He was still thinking of the walks. Forward one could go from each house as far as one wanted. He stood at house $2$ and tried to go five steps back, and after two steps he stood at house $0$ with one foot in the air.
 
-Behind him the cat Euclid was sitting in front of the fish shop. He had two fish on his plate. On the door hung a bill that said that he owed five. Which house number has a cat like that?
+Behind him the cat Euclid was sitting in front of the fish shop. He had two fish in his dish. On the door hung a bill that said that he owed five. Which house number has a cat like that?
 
 ## The mathematical secret
 

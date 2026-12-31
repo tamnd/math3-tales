@@ -17,9 +17,9 @@ Trên một đường mà giữa hai chỗ nào cũng luôn còn một chỗ n�
 
 ## Chỗ bánh xe kêu
 
-Alice đặt một hình vuông cạnh thanh ray, có một cạnh kéo từ $0$ đến $1$. Cô căng một sợi dây theo đường chéo, giữ một đầu ở $0$, rồi quay đầu kia xuống thanh ray. Đầu dây chạm ray đúng chỗ bánh xe vừa kêu.
+Alice đặt một hình vuông cạnh thanh ray, có một cạnh kéo từ $0$ đến $1$. Cô căng một sợi chỉ theo đường chéo, giữ một đầu ở $0$, rồi quay đầu kia xuống thanh ray. Đầu chỉ chạm ray đúng chỗ bánh xe vừa kêu.
 
-Sợi dây dài bao nhiêu? Hãy ghép bốn hình vuông như thế lại, rồi kẻ trong mỗi hình một đường chéo, sao cho bốn đường chéo làm thành một hình vuông mới. Hình vuông mới chứa bốn nửa hình vuông, tức là có diện tích $2$. Vậy bình phương của sợi dây là $2$: độ dài của nó nhân với chính độ dài ấy thì được $2$.
+Sợi chỉ dài bao nhiêu? Hãy ghép bốn hình vuông như thế lại, rồi kẻ trong mỗi hình một đường chéo, sao cho bốn đường chéo làm thành một hình vuông mới. Hình vuông mới chứa bốn nửa hình vuông, tức là có diện tích $2$. Vậy bình phương của sợi chỉ là $2$: độ dài của nó nhân với chính độ dài ấy thì được $2$.
 
 ![Hình 2. Đường chéo quay xuống thanh ray. Bên phải, bốn nửa hình vuông ghép thành một hình vuông có diện tích 2.](figs/02-vi.svg)
 
@@ -116,7 +116,7 @@ Bà không trách người đặt ray. Mọi thứ được giao, ông đều đ
 
 ## Bí mật toán học
 
-> Một **cận trên** của tập $A$ gồm các số hữu tỉ là một số $b$ sao cho $q\le b$ với mọi $q$ trong $A$. Nếu trong các cận trên có một số nhỏ nhất, số ấy là **cận trên đúng** của $A$.
+> Một **cận trên** của tập $A$ gồm các số hữu tỉ là một số $b$ sao cho $q\le b$ với mọi $q$ trong $A$. Nếu trong các cận trên có một số nhỏ nhất, số ấy là **cận trên nhỏ nhất** của $A$, còn gọi là **cận trên đúng**.
 >
 > **Định lý.** Cho $A=\lbrace q\in\mathbb Q : q^2<2\rbrace$. Khi đó
 >
@@ -124,7 +124,7 @@ Bà không trách người đặt ray. Mọi thứ được giao, ông đều đ
 > 2. $A$ không có phần tử lớn nhất,
 > 3. trong các cận trên của $A$ thuộc $\mathbb Q$ không có số nhỏ nhất.
 >
-> Vậy $A$ không có cận trên đúng trong $\mathbb Q$.
+> Vậy $A$ không có cận trên nhỏ nhất trong $\mathbb Q$.
 >
 > **Phép lăn.** Với số hữu tỉ $b>0$, đặt $N(b)=\frac12\left(b+\frac2b\right)$. Khi đó
 >
@@ -142,7 +142,7 @@ Hai công thức trên làm nên chứng minh. Nếu $b$ là một cận trên t
 | Phép lăn | Điểm chính giữa $b$ và $\frac2b$ | Tới gần thật nhanh, từ cả hai phía |
 | Không có số đầu, không có số cuối | Tấm sắt không cắt được | Thấy rằng khe hở không có mép |
 | Cận trên | Số mà không ai trong đống vượt quá | Nói về phía bên kia của một đống |
-| Cận trên đúng | Bến ở số $1$ | Phân biệt cái mép với khe hở |
+| Cận trên nhỏ nhất | Bến ở số $1$ | Phân biệt cái mép với khe hở |
 
 ## Thử nghĩ xem
 
@@ -151,7 +151,7 @@ Hai công thức trên làm nên chứng minh. Nếu $b$ là một cận trên t
 3. Ở mép của đống gồm mọi phân số có bình phương nhỏ hơn $\frac94$, bánh xe có kêu không?
 
 ::: {.answers}
-**Lời giải.** 1. Số đi cặp với $1$ là $2$, và điểm chính giữa là $\frac32$. Đó là bên phải chỗ kêu, vì $\frac94>2$. Xuất phát từ đâu thì bình phương của điểm chính giữa cũng lớn hơn $2$, trừ khi xuất phát từ chính chỗ kêu. 2. Lần lăn đầu cho $\frac12\left(2+\frac32\right)=\frac74$, lần thứ hai cho $\frac12\left(\frac74+\frac{12}7\right)=\frac{97}{56}$. Bình phương của số này là $\frac{9409}{3136}$, còn $3=\frac{9408}{3136}$. Hai số cách nhau $\frac1{3136}$. 3. Không. Cận trên đúng là $\frac32$, vì $\frac32\cdot\frac32=\frac94$. Ở đó có một thanh tà vẹt.
+**Lời giải.** 1. Số đi cặp với $1$ là $2$, và điểm chính giữa là $\frac32$. Đó là bên phải chỗ kêu, vì $\frac94>2$. Xuất phát từ đâu thì bình phương của điểm chính giữa cũng lớn hơn $2$, trừ khi xuất phát từ chính chỗ kêu. 2. Lần lăn đầu cho $\frac12\left(2+\frac32\right)=\frac74$, lần thứ hai cho $\frac12\left(\frac74+\frac{12}7\right)=\frac{97}{56}$. Bình phương của số này là $\frac{9409}{3136}$, còn $3=\frac{9408}{3136}$. Hai số cách nhau $\frac1{3136}$. 3. Không. Cận trên nhỏ nhất là $\frac32$, vì $\frac32\cdot\frac32=\frac94$. Ở đó có một thanh tà vẹt.
 :::
 
 ## Ghi chú lịch sử

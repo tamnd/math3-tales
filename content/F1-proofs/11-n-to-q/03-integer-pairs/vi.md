@@ -137,7 +137,7 @@ Cô chỉ phải so *có* với *nợ* đúng một lần, ở dòng cuối. C�
 
 ![Hình 7. Cái gì nằm trên cái gì. Những con số mới nằm trên các cặp số cũ, trên hai tổng chéo và trên việc giản ước của truyện 11.2.](figs/07-vi.svg)
 
-Bác thợ sơn làm một tấm biển ghi $-3$, và ngay tối hôm đó Euclid dọn vào ở. Chú xoay ba vòng trên tấm thảm chùi chân, và nhìn thì có vẻ chú hài lòng với một ngôi nhà ở phía bên kia của số không.
+Bác thợ sơn làm một tấm biển ghi $-3$, và ngay tối hôm đó Euclid dọn vào ở. Chú xoay ba vòng trên tấm thảm chùi chân, và nhìn thì có vẻ chú hài lòng với một ngôi nhà ở phía bên kia của số $0$.
 
 Cuối phố, mấy người thợ đang đặt ray cho xe điện. Ở đó đã dựng sẵn một tấm biển: *Một chuyến, một đồng. Trẻ em nửa vé.* Oliver nhìn đồng xu trong tay, rồi nhìn dọc con phố, trước hết sang phải, rồi sang trái. Nhà nào là một nửa của $1$?
 
@@ -182,6 +182,6 @@ Vì sao hai trang của cùng một tài khoản chỉ khác nhau ở mấy con 
 
 ## Ghi chú lịch sử
 
-**Vô nghĩa hoặc tiếng lóng.** Francis Maseres, sinh năm 1731, là luật sư ở London, có mấy năm làm Tổng chưởng lý ở Quebec. Ông đi lại với chiếc mũ ba góc, bộ tóc giả và tay áo diềm đăng ten, và ông không chịu nhận con số nào ở dưới số không. Năm 1758 ông cho in một cuốn sách bàn về cách dùng dấu trừ trong đại số. Ông viết rằng nếu ai nói tích của $-5$ với $-5$ bằng $+25$, thì hoặc câu ấy chỉ muốn nói $5\cdot5=25$, hoặc nó chỉ là lời vô nghĩa, một thứ tiếng lóng không ai hiểu nổi. Sách của ông có ảnh hưởng tới việc dạy đại số ở Anh trong mấy chục năm.
+**Vô nghĩa hoặc tiếng lóng.** Francis Maseres, sinh năm 1731, là luật sư ở London, có mấy năm làm Tổng chưởng lý ở Quebec. Ông đi lại với chiếc mũ ba góc, bộ tóc giả và tay áo diềm đăng ten, và ông không chịu nhận con số nào nhỏ hơn số $0$. Năm 1758 ông cho in một cuốn sách bàn về cách dùng dấu trừ trong đại số. Ông viết rằng nếu ai nói tích của $-5$ với $-5$ bằng $+25$, thì hoặc câu ấy chỉ muốn nói $5\cdot5=25$, hoặc nó chỉ là lời vô nghĩa, một thứ tiếng lóng không ai hiểu nổi. Sách của ông có ảnh hưởng tới việc dạy đại số ở Anh trong mấy chục năm.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Francis Maseres", MacTutor History of Mathematics, Đại học St Andrews.*

@@ -49,3 +49,9 @@ What the reader can explain afterwards: how the whole numbers come from a first 
 | 11.7 | The induction of the machine is the walk of the lamps | The machine tries all numbers | The proof of 0 + n = n |
 | 11.7 | One pair in lowest terms can speak for the class | There is one right way to build a number | 6 of 8 goes in, 3 and 4 come out |
 | 11.7 | A "yes" is a yes to what was typed | A yes says that the plan is good | What the clerk does not say |
+| 11.7 | A rule that the clerk accepts can still be the wrong rule | Whatever is accepted is what one meant | Oliver's plus with one word missing |
+| Workshop | The digits of a fraction stop or go round | They go on without any order | The remainders walk through 7 houses |
+| Workshop | Each account has one shortest page | A class has no member that one can pick | The cup with black and white beans |
+| Workshop | A sheet of A4 paper fills the gap only for the eye | 297 : 210 is the diagonal of the square | The crease and the long edge |
+
+One word for each thing: a class is a set of pairs, so the school of 11.4 is never called a class. A partner is only the number 2/b of 11.5. A ring is only the wrong street of 11.1. In Vietnamese: lớp, số đi cặp, phố vòng tròn, đống, khe hở, cận trên nhỏ nhất, sợi dây (only the rope of 11.6).

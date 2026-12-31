@@ -26,7 +26,7 @@ inductive MyNat where
   deriving Repr
 ```
 
-`MyNat` chỉ là một cái tên, viết tắt của "số tự nhiên của tôi" trong tiếng Anh. Hai dòng có vạch đứng ở đầu là hai cách để có một số như thế. Dòng thứ nhất nói: `zero`, tức là không, là một số. Dòng thứ hai nói: nếu đã có một số, ta gọi là `n`, thì `succ n` cũng là một số. Đó là "cái kế tiếp" của hôm thứ Hai, và `succ` viết tắt cho từ tiếng Anh nghĩa là "số liền sau". Dòng cuối chỉ nhờ Lean in các số này ra khi có người muốn xem.
+`MyNat` chỉ là một cái tên, viết tắt của "số tự nhiên của tôi" trong tiếng Anh. Hai dòng có vạch đứng ở đầu là hai cách để có một số như thế. Dòng thứ nhất nói: `zero`, tức là số $0$, là một số. Dòng thứ hai nói: nếu đã có một số, ta gọi là `n`, thì `succ n` cũng là một số. Đó là "cái kế tiếp" của hôm thứ Hai, và `succ` viết tắt cho từ tiếng Anh nghĩa là "số liền sau". Dòng cuối chỉ nhờ Lean in các số này ra khi có người muốn xem.
 
 Vậy mỗi số mang theo một tờ biên lai ghi rõ số ấy được làm ra thế nào. Biên lai của số $2$ là `succ (succ zero)`: cái kế tiếp của cái kế tiếp của cái đầu tiên.
 

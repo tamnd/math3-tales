@@ -131,7 +131,7 @@ Rồi bà ra ngoài nhìn thành phố: con phố, cuốn sổ nợ, những gi�
 >
 > 1. $\mathbb R$ là một **trường**: các quy tắc quen thuộc cho tổng và tích đều đúng, và chia được cho mọi số khác $0$,
 > 2. $\mathbb R$ là một **trường có thứ tự**: thứ tự là toàn phần, từ $x<y$ suy ra $x+z<y+z$, và từ $x<y$ cùng với $z>0$ suy ra $xz<yz$,
-> 3. $\mathbb R$ **đầy đủ**: mỗi tập con khác rỗng của $\mathbb R$ có cận trên thì có cận trên đúng trong $\mathbb R$.
+> 3. $\mathbb R$ **đầy đủ**: mỗi tập con khác rỗng của $\mathbb R$ có cận trên thì có cận trên nhỏ nhất trong $\mathbb R$.
 >
 > $\mathbb Q$ có tính chất 1 và 2, và không có tính chất 3.
 >

@@ -15,11 +15,11 @@ Had they found the half after all, without cutting anything?
 
 ## One coin for two, three coins for six
 
-Behind them stood a class from the village, six children with three coins. They got a ticket with *3 coins for 6 children*, and at once there was a quarrel. A boy said that $3$ and $6$ are larger than $1$ and $2$, and so the class had paid more.
+Behind them stood the whole village school, six children with three coins. They got a ticket with *3 coins for 6 children*, and at once there was a quarrel. A boy said that $3$ and $6$ are larger than $1$ and $2$, and so the school had paid more.
 
 ![Figure 1. Two tickets. One coin belongs to each two children, in both groups.](figs/01-en.svg)
 
-As a group they had. But the board speaks of the fare for one child. Three groups of two children, each with one coin, are six children with three coins. So each child of the class pays just what Oliver and Alice pay. All these tickets have one and the same fare:
+As a group they had. But the board speaks of the fare for one child. Three groups of two children, each with one coin, are six children with three coins. So each child of the school pays just what Oliver and Alice pay. All these tickets have one and the same fare:
 
 | Children | 2 | 4 | 6 | 8 | 10 |
 |---|---:|---:|---:|---:|---:|
@@ -72,7 +72,7 @@ The first tram went as far as the pond. A second one went on from there to the s
 
 Oliver added in the way that lay nearest: $1+1$ coins for $2+3$ children, and so $\frac25$. Alice asked him to put it on the board beside the fare to the pond. Two coins for five is cheaper than one for two, as we have seen. The whole trip would cost less than the first half of it.
 
-There was something else. The class of the village had another ticket for the first tram, say $(2,4)$. With this ticket, the way of Oliver gives $2+1$ coins for $4+3$ children.
+There was something else. The village school had another ticket for the first tram, say $(2,4)$. With this ticket, the way of Oliver gives $2+1$ coins for $4+3$ children.
 
 | Ticket to the pond | Ticket to the station | Oliver's way |
 |---|---|---|
@@ -97,7 +97,7 @@ The product comes from two prices, one after the other. The fish shop gives $2$ 
 
 $$\frac23\cdot\frac12=\frac{2\cdot1}{3\cdot2}=\frac26$$
 
-And now turn Oliver's ticket round. *2 children for 1 coin* says how many children one coin takes. Then $\frac12\cdot\frac21=\frac22$, and that is $1$, since two coins for two children is one coin for each. So each fraction $\frac ab$ other than $0$ has a partner $\frac ba$ with the product $1$. The free ride has none. Turned round, it would have a $0$ below.
+And now turn Oliver's ticket round. *2 children for 1 coin* says how many children one coin takes. Then $\frac12\cdot\frac21=\frac22$, and that is $1$, since two coins for two children is one coin for each. So each fraction $\frac ab$ other than $0$ has a turned ticket $\frac ba$, and the product is $1$. The free ride has none. Turned round, it would have a $0$ below.
 
 That is what the street of whole numbers could not give. The whole numbers have not been lost, as $3$ is now the fare $\frac31$. And the question of the morning has an answer: twice $\frac12$ is $\frac21\cdot\frac12=\frac22=1$. The half of $1$ is a class of tickets.
 

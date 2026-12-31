@@ -1,7 +1,7 @@
 ---
 title: Nửa giá vé
 form: 2
-quote: "Vé không đồng cho không người à? Tôi tra sổ rồi. Chưa bán tấm nào như thế."
+quote: "Vé 0 đồng cho 0 người à? Tôi tra sổ rồi. Chưa bán tấm nào như thế."
 by: "Ông soát vé của chuyến xe điện mới"
 ---
 
@@ -15,11 +15,11 @@ Vậy là hai bạn đã tìm ra một nửa mà không phải cắt thứ gì, 
 
 ## Một đồng cho hai người, ba đồng cho sáu người
 
-Đứng sau hai bạn là một lớp học trong làng, sáu bạn nhỏ với ba đồng xu. Lớp nhận một tấm vé ghi *3 đồng cho 6 trẻ em*, và cãi nhau nổ ra ngay lập tức. Một cậu bé bảo rằng $3$ và $6$ lớn hơn $1$ và $2$, nên lớp cậu đã phải trả nhiều hơn.
+Đứng sau hai bạn là cả ngôi trường làng, sáu bạn nhỏ với ba đồng xu. Trường nhận một tấm vé ghi *3 đồng cho 6 trẻ em*, và cãi nhau nổ ra ngay lập tức. Một cậu bé bảo rằng $3$ và $6$ lớn hơn $1$ và $2$, nên trường cậu đã phải trả nhiều hơn.
 
 ![Hình 1. Hai tấm vé. Ở nhóm nào cũng vậy, cứ hai bạn nhỏ là một đồng xu.](figs/01-vi.svg)
 
-Tính cả nhóm thì đúng là thế. Nhưng tấm biển nói về giá vé của một bạn nhỏ. Ba nhóm, mỗi nhóm hai bạn cầm một đồng, gộp lại là sáu bạn với ba đồng. Vậy mỗi bạn trong lớp trả đúng bằng Oliver và Alice. Tất cả những tấm vé sau có chung một giá:
+Tính cả nhóm thì đúng là thế. Nhưng tấm biển nói về giá vé của một bạn nhỏ. Ba nhóm, mỗi nhóm hai bạn cầm một đồng, gộp lại là sáu bạn với ba đồng. Vậy mỗi bạn trong trường trả đúng bằng Oliver và Alice. Tất cả những tấm vé sau có chung một giá:
 
 | Số trẻ em | 2 | 4 | 6 | 8 | 10 |
 |---|---:|---:|---:|---:|---:|
@@ -67,7 +67,7 @@ Chuyến xe đầu chỉ chạy tới bờ ao. Từ đó có chuyến thứ hai 
 
 Oliver cộng theo cách gần tay nhất: $1+1$ đồng cho $2+3$ trẻ em, vậy là $\frac25$. Alice nhờ cậu ghi số ấy lên bảng, bên cạnh giá vé tới bờ ao. Hai đồng cho năm người thì rẻ hơn một đồng cho hai người, ta vừa thấy đấy thôi. Đi cả hai chặng mà lại rẻ hơn đi chặng đầu.
 
-Còn một chuyện nữa. Cho chặng đầu, lớp học trong làng có một tấm vé khác, chẳng hạn $(2,4)$. Với tấm ấy, cách của Oliver cho $2+1$ đồng cho $4+3$ trẻ em.
+Còn một chuyện nữa. Cho chặng đầu, trường làng có một tấm vé khác, chẳng hạn $(2,4)$. Với tấm ấy, cách của Oliver cho $2+1$ đồng cho $4+3$ trẻ em.
 
 | Vé tới bờ ao | Vé ra ga | Cách của Oliver |
 |---|---|---|
@@ -92,9 +92,9 @@ Tích đến từ hai giá nối tiếp nhau. Tiệm cá bán $2$ con cá lấy 
 
 $$\frac23\cdot\frac12=\frac{2\cdot1}{3\cdot2}=\frac26$$
 
-Bây giờ hãy lật ngược tấm vé của Oliver. *2 trẻ em cho 1 đồng* cho biết một đồng xu chở được mấy bạn. Khi đó $\frac12\cdot\frac21=\frac22$, và đó là $1$, vì hai đồng cho hai trẻ em là mỗi bạn một đồng. Vậy mỗi phân số $\frac ab$ khác $0$ có một bạn đồng hành $\frac ba$ sao cho tích là $1$. Chuyến đi miễn phí thì không có. Lật ngược lại, số ở dưới sẽ là $0$.
+Bây giờ hãy lật ngược tấm vé của Oliver. *2 trẻ em cho 1 đồng* cho biết một đồng xu chở được mấy bạn. Khi đó $\frac12\cdot\frac21=\frac22$, và đó là $1$, vì hai đồng cho hai trẻ em là mỗi bạn một đồng. Vậy mỗi phân số $\frac ab$ khác $0$ có một tấm vé lật ngược $\frac ba$, và tích của hai số là $1$. Chuyến đi miễn phí thì không có. Lật ngược lại, số ở dưới sẽ là $0$.
 
-Đó là điều mà con phố của những số nguyên không cho được. Các số nguyên vẫn còn nguyên, vì $3$ bây giờ là giá vé $\frac31$. Và câu hỏi buổi sáng đã có câu trả lời: hai lần $\frac12$ là $\frac21\cdot\frac12=\frac22=1$. Một nửa của $1$ là một lớp những tấm vé.
+Đó là điều mà con phố của những số nguyên không cho được. Các số nguyên vẫn còn đủ, vì $3$ bây giờ là giá vé $\frac31$. Và câu hỏi buổi sáng đã có câu trả lời: hai lần $\frac12$ là $\frac21\cdot\frac12=\frac22=1$. Một nửa của $1$ là một lớp những tấm vé.
 
 ## Tấm vé ở giữa
 
@@ -112,7 +112,7 @@ Vậy không có phân số nào đứng ngay sau $\frac12$. Cũng không có ph
 
 Cả ngày hôm ấy Euclid ngồi trên nóc xe mà không có vé. Đến bến cuối, ông soát vé đưa cho chú một tấm, *0 đồng cho 1 con mèo*, rồi bấm lỗ.
 
-Ở đó có một người đang đo đất cho tuyến đường sắt mới. Người ấy bảo sẽ đặt một thanh tà vẹt dưới mỗi phân số, ngoài ra không đặt ở đâu nữa. Oliver nhìn dọc theo hàng cọc. Giữa hai cọc nào cũng còn một cọc khác, và cậu không thấy một kẽ hở nào. Đặt một thanh ray lên đó thì có vững không?
+Ở đó có một người đang đo đất cho tuyến đường sắt mới. Người ấy bảo sẽ đặt một thanh tà vẹt dưới mỗi phân số, ngoài ra không đặt ở đâu nữa. Oliver nhìn dọc theo hàng cọc. Giữa hai cọc nào cũng còn một cọc khác, và cậu không thấy một khe hở nào. Đặt một thanh ray lên đó thì có vững không?
 
 ## Bí mật toán học
 

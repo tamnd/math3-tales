@@ -27,7 +27,7 @@ And this is a number that Alice and Oliver had met before. In Chapter 3 a fracti
 
 ## How wide is the gap?
 
-The man who laid the rail was not worried. Gaps are his trade. He wanted to take the last sleeper before the gap and the first one behind it, and to lay a plate across. He only asked for the two numbers.
+The man who laid the rail was not worried. Gaps are his trade. He wanted to take the last sleeper before the gap and the first one behind it, and to lay an iron strip across. He only asked for the two numbers.
 
 Oliver went to look for them. The number $2$ is behind the click, because $2\cdot2$ is more than $2$. Now he used a trick with the rectangle. If $b$ is too large, then $\frac2b$ is too small, because the two together make a rectangle with the area $2$: $b\cdot\frac2b=2$. So the click lies between them. Then the middle of the two is a better place than $b$. He rolled the car there, and he did the same again:
 
@@ -66,7 +66,7 @@ So for *each* fraction behind the click there is one that is nearer. **Behind th
 
 ![Figure 5. Two rows close in on the click. The lower line shows the part from 1.39 to 1.43 of the upper one, much larger.](figs/05-en.svg)
 
-The man who laid the rail got no numbers for his plate.
+The man who laid the rail got no numbers for his strip.
 
 ::: {.verse}
 **No Last, No First**
@@ -142,7 +142,7 @@ The two formulas are the proof. If $b$ is an upper bound, then $b\ge1$, because 
 |---|---|---|
 | The place with the square $2$ | The diagonal swings down to the rail | Show where a fraction is missing |
 | The rolling | The middle of $b$ and $\frac2b$ | Come near quickly, from both sides |
-| No first and no last | The plate that cannot be cut | See that the gap has no edges |
+| No first and no last | The iron strip that cannot be cut | See that the gap has no edges |
 | Upper bound | A number that no member exceeds | Speak about the far side of a heap |
 | Least upper bound | The stop at $1$ | Tell an edge from a gap |
 
