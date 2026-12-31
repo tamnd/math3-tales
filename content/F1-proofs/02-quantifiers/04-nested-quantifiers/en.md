@@ -129,7 +129,7 @@ One reads the signs from the left, one at a time. $\forall x\,\exists y\ (x<y)$ 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
 | For each door a key | A mark in every column | Promise a solution for each case |
-| One key for each door | One full row | Promise one solution for all cases |
+| One key for all doors | One full row | Promise one solution for all cases |
 | The order of the moves | Who has seen what? | Read a long sentence from the left |
 | Strong gives weak | A full row touches each column | Get the second paper free |
 | Opposite of both | An empty column, and a gap in every row | Say what is missing |

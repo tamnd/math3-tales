@@ -79,7 +79,7 @@ $$\{2,5,6,9,11\}$$
 
 ![Hình 3. Phố Mười Hai Cửa trưa thứ Hai. Năm cửa đang khóa là tập đúng của câu "cửa x đang khóa".](figs/03-vi.svg)
 
-Tập đúng có thể rỗng, như của $2x=1$ khi chỉ được điền số nhà. Tập đúng cũng có thể là cả miền, như của phiếu *cửa $x$ làm bằng một thứ gì đó*. Cả hai đều là câu trả lời đàng hoàng.
+Tập đúng có thể rỗng, như của $2x=1$ khi chỉ được phép điền số nhà. Tập đúng cũng có thể là cả miền, như của phiếu *cửa $x$ làm bằng một thứ gì đó*. Cả hai đều là câu trả lời đàng hoàng.
 
 Bây giờ đến lượt những từ nối của Chương 1. Lấy thêm tờ phiếu thứ hai $Q(x)$: *số của cửa $x$ lớn hơn $8$*. Hai phiếu có thể nối bằng "và" hoặc "hoặc", và trước một phiếu có thể đặt chữ "không". Chẳng cần luật nào mới. Ta lấy từng cánh cửa, điền vào cả hai chỗ trống cùng lúc, rồi làm như đã làm với các mệnh đề. Trong bảng, $\land$ đọc là "và", $\lor$ đọc là "hoặc".
 
