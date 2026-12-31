@@ -59,6 +59,12 @@ if __name__ == '__main__':
     for n, row in enumerate(t, 1):
         for i, v in enumerate(row):
             assert v == sum(all(w[j] != w[-1] for j in range(i, n - 1)) for w in songs(n))
+    # the step from 7 to 10: strike out line 2 and name the sounds afresh
+    seven = [w for w in FIFTEEN if w[3] not in w[1:3]]
+    new = [w for w in FIFTEEN if w[3] == w[1] != w[2]]
+    short = [''.join('abc'[sorted(set(v), key=v.index).index(c)] for c in v) for v in (w[0] + w[2:] for w in new)]
+    assert seven == ['aaab', 'aabc', 'abac', 'abba', 'abbc', 'abca', 'abcd'] and new == ['aaba', 'abab', 'abcb'] and short == ['aba', 'aab', 'abc']
+    assert sorted(short) == [w for w in songs(3) if w[2] != w[1]]
     # the sizes
     assert [bell(n) for n in range(11)] == [1, 1, 2, 5, 15, 52, 203, 877, 4140, 21147, 115975] and all(len(songs(n)) == bell(n) for n in range(9))
     assert bell(14) == 190899322 and 362 < bell(14) / 60 / 24 / 365.25 < 364

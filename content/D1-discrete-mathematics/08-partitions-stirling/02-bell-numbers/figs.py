@@ -14,8 +14,8 @@ TEXT = {
         good=['bến', 'xa', 'đến', 'ta'], bad=['thôi', 'ngồi', 'đôi'], yes='có', no='không?', sung='Hát được.', stuck='Thuyền xoay tròn.',
         sounds=['1 vần: 1 cách', '2 vần: 7 cách', '3 vần: 6 cách', '4 vần: 1 cách'],
         line='câu', last='câu cuối', apart='hai câu này không vần với câu 5', choose='6 cách chọn hai câu', own='2 kiểu của riêng chúng', either='hoặc',
-        rows=['ba câu', 'bốn câu'], may='Câu 4 được phép vần với:', who=['không câu nào', '1', '1, 2', '1, 2, 3'], lines='số câu', numbers='số Bell',
-        steps=[('64 câu trả lời', 'sáu cặp, có hoặc không'), ('Vần được chuyền', 'ba quy tắc'), ('15 kiểu', '1 + 7 + 6 + 1'), ('Hỏi câu cuối', '1 + 4 + 12 + 20 + 15'), ('Bảng tam giác', '7 + 3 = 10'), ('Nhiều câu', '190 899 322 bài sonnet')],
+        rows=['ba câu', 'bốn câu'], may='Câu 4 được phép vần với:', who=['không câu nào', '1', '1, 2', '1, 2, 3'], lines='số câu', numbers='Số Bell',
+        steps=[('64 phương án', 'sáu cặp, có hoặc không'), ('Vần được chuyền', 'ba quy tắc'), ('15 kiểu', '1 + 7 + 6 + 1'), ('Hỏi câu cuối', '1 + 4 + 12 + 20 + 15'), ('Bảng tam giác', '7 + 3 = 10'), ('Nhiều câu', '190 899 322 bài sonnet')],
         titles=['Một khổ hát được và một khổ không hát được', 'Mười lăm kiểu gieo vần của bốn câu', 'Câu 2 và câu 4 không vần với câu 5', 'Từ hàng của ba câu đến hàng của bốn câu', 'Các số Bell từ một đến tám', 'Con đường của câu chuyện']),
 }
 COLOURS = [BLUE, ORANGE, INK, GREY]
@@ -52,7 +52,7 @@ def two(t, num):
     bow(s, 572, 36, 124, ORANGE, 2.5, '6 5', .84)
     s.text(593, 63, t['yes'], BLUE, 'start', 15)
     s.text(593, 107, t['yes'], BLUE, 'start', 15)
-    s.text(666, 85, t['no'], ORANGE, 'middle', 15)
+    s.text(662, 85, t['no'], ORANGE, 'middle', 15)
     s.text(150, 208, t['sung'], INK, bold=True)
     s.text(520, 208, t['stuck'], ORANGE, bold=True)
     return s

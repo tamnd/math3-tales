@@ -7,14 +7,14 @@ from sums import DANCE, FOURS, TABLE, rings, shuffle
 TEXT = {
     'en': dict(
         names=['baker', 'tailor', 'gardener', 'postwoman', 'clockmaker', 'piano teacher', 'Alice', 'Oliver'], left='left hands', shoulder='shoulders', tail='a tail',
-        come='The new dancer comes behind', people='dancers', rings='rings', start='at the start', after=['after 1 shuffle', 'after 2 shuffles', 'after 3 shuffles'],
+        come='The new dancer comes in after', people='dancers', rings='rings', start='at the start', after=['after 1 shuffle', 'after 2 shuffles', 'after 3 shuffles'],
         steps=[('The dance', 'one left hand each'), ('Rings', '(1 4 3)(2 7)(5 8)(6)'), ('24, not 15', 'who holds whom'), ('The late dancer', '3 · 3 + 2 = 11'), ('Ribbons', 'products, powers'), ('The drum', 'home after 6 beats')],
-        titles=['Eight dancers in four rings', 'Rings with left hands, and a tail with shoulders', 'The six rings of four dancers', 'The new dancer steps in behind somebody', 'The triangle of Stirling numbers of the first kind', 'Eight cards and three perfect shuffles', 'The road of the tale']),
+        titles=['Eight dancers in four rings', 'Rings with left hands, and a tail with shoulders', 'The six rings of four dancers', 'The new dancer comes in after somebody', 'The triangle of Stirling numbers of the first kind', 'Eight cards and three perfect shuffles', 'The road of the tale']),
     'vi': dict(
-        names=['bác thợ bánh', 'bác thợ may', 'bác làm vườn', 'cô đưa thư', 'thợ đồng hồ', 'cô dạy đàn', 'Alice', 'Oliver'], left='tay trái', shoulder='bả vai', tail='cái đuôi',
-        come='Người mới vào sau lưng', people='số người', rings='số vòng', start='lúc đầu', after=['tráo 1 lần', 'tráo 2 lần', 'tráo 3 lần'],
+        names=['bác thợ bánh', 'bác thợ may', 'bác làm vườn', 'cô đưa thư', 'bác thợ đồng hồ', 'cô giáo dạy đàn', 'Alice', 'Oliver'], left='nắm tay trái', shoulder='đặt tay lên vai', tail='cái đuôi',
+        come='Người mới vào ngay sau', people='số người', rings='số vòng', start='lúc đầu', after=['tráo 1 lần', 'tráo 2 lần', 'tráo 3 lần'],
         steps=[('Điệu múa', 'mỗi người một tay trái'), ('Các vòng', '(1 4 3)(2 7)(5 8)(6)'), ('24, không phải 15', 'ai nắm tay ai'), ('Người đến muộn', '3 · 3 + 2 = 11'), ('Dải lụa', 'tích và lũy thừa'), ('Tiếng trống', 'về chỗ sau 6 tiếng')],
-        titles=['Tám người múa trong bốn vòng', 'Nắm tay trái thì có vòng, đặt tay lên vai thì có đuôi', 'Sáu vòng của bốn người múa', 'Người mới bước vào sau lưng một người', 'Bảng tam giác các số Stirling loại một', 'Tám lá bài và ba lần tráo thật đều', 'Con đường của câu chuyện']),
+        titles=['Tám người múa trong bốn vòng', 'Nắm tay trái thì có vòng, đặt tay lên vai thì có đuôi', 'Sáu vòng của bốn người múa', 'Người mới vào ngay sau một người', 'Bảng tam giác các số Stirling loại một', 'Tám lá bài và ba lần tráo thật đều', 'Con đường của câu chuyện']),
 }
 
 

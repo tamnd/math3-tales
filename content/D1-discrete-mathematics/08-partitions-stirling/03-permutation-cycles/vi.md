@@ -5,11 +5,11 @@ quote: "Tôi không bao giờ múa. Tôi nằm vào giữa, thế là tất cả
 by: "Euclid, con mèo thông thạo mọi cầu tàu"
 ---
 
-Điệu múa của dân bến thuyền chỉ có một luật. Khi nhạc nổi lên, mỗi người đưa tay phải nắm lấy một bàn tay trái, tay trái của ai cũng được miễn là chưa bị ai nắm, rồi giữ cho đến khi nhạc dừng. Chẳng ai sắp đặt gì. Vậy mà nửa phút sau, trên cầu tàu đã có những vòng tròn. Bác thợ bánh nắm tay cô đưa thư, cô nắm tay bác làm vườn, còn bác làm vườn nắm tay bác thợ bánh. Bác thợ may và Alice nắm tay nhau, bác thợ đồng hồ và Oliver cũng thế. Cô giáo dạy đàn tìm mãi chỉ còn bàn tay trái của chính mình. Cô nắm lấy nó, và trông cô rất hài lòng với bạn múa của mình.
+Điệu múa của dân bến thuyền chỉ có một luật. Khi nhạc nổi lên, mỗi người đưa tay phải nắm lấy một bàn tay trái, tay trái của ai cũng được miễn là chưa có ai nắm, rồi giữ cho đến khi nhạc dừng. Chẳng ai sắp đặt gì. Vậy mà nửa phút sau, trên cầu tàu đã có những vòng tròn. Bác thợ bánh nắm tay cô đưa thư, cô nắm tay bác làm vườn, còn bác làm vườn nắm tay bác thợ bánh. Bác thợ may và Alice nắm tay nhau, bác thợ đồng hồ và Oliver cũng thế. Cô giáo dạy đàn tìm mãi chỉ còn bàn tay trái của chính mình. Cô nắm lấy nó, và trông cô rất hài lòng với bạn múa của mình.
 
-Oliver muốn được dẫn đầu điệu múa. Lúc nghỉ, cậu nhờ vòng của bác thợ bánh đứng yên rồi đi lần theo các bàn tay để xem ai đứng đầu. Cậu bắt đầu từ bác thợ bánh, đi qua cô đưa thư, qua bác làm vườn, và gặp một bác thợ bánh. Cậu đi tiếp, lại thấy một cô đưa thư. Gặp đến bác thợ bánh thứ bảy thì cậu phải ngồi xuống.
+Oliver muốn được dẫn đầu điệu múa. Lúc nghỉ, cậu nhờ vòng của bác thợ bánh cứ nắm tay thêm một lát rồi đi lần theo các bàn tay để xem ai đứng đầu. Cậu bắt đầu từ bác thợ bánh, đi qua cô đưa thư, qua bác làm vườn, và lại gặp một bác thợ bánh. Cậu đi tiếp, rồi lại một cô đưa thư. Gặp đến bác thợ bánh thứ bảy thì cậu phải ngồi xuống.
 
-Những bàn tay như thế có luôn khép lại thành vòng không? Và có thể có bao nhiêu điệu múa?
+Những bàn tay như thế có luôn khép lại thành vòng không? Và nếu mỗi cách nắm tay của cả nhóm kể là một điệu múa thì có bao nhiêu điệu?
 
 ## Vì sao không ai bị bỏ ra ngoài
 
@@ -23,25 +23,25 @@ Người múa mang số trên áo phao. Bác thợ bánh số $1$, bác thợ ma
 
 ![Hình 1. Điệu múa vẽ bằng mũi tên. Mỗi mũi tên đi từ một người đến người có bàn tay trái được nắm.](figs/01-vi.svg)
 
-Bây giờ hãy đứng ở một người bất kỳ và đi theo các mũi tên. Chỉ có tám người, nên sẽ có lúc bạn gặp ai đó lần thứ hai. Người đầu tiên bị gặp lại là ai? Giả sử đó là một người ở giữa đường. Khi ấy có hai mũi tên cùng đến người này: mũi tên đưa bạn đến lần đầu và mũi tên đưa bạn đến lần này. Nhưng không ai có hai bàn tay trái. Vậy người đầu tiên bạn gặp lại chính là người bạn xuất phát, và đường đi là một vòng kín. Những người ngoài vòng này cũng nắm tay nhau như thế, nên cả cầu tàu chia thành những vòng.
+Bây giờ hãy đứng ở một người bất kỳ và đi theo các mũi tên. Chỉ có tám người, nên sẽ có lúc bạn gặp ai đó lần thứ hai. Ai là người đầu tiên bạn gặp lại? Giả sử đó là một người ở giữa đường. Khi ấy có hai mũi tên cùng đến người này: mũi tên đưa bạn đến lần đầu và mũi tên đưa bạn đến lần này. Nhưng không ai có hai bàn tay trái. Vậy người đầu tiên bạn gặp lại chính là người bạn xuất phát, và đường đi là một vòng kín. Những người ngoài vòng này cũng nắm tay nhau như thế, nên cả cầu tàu chia thành những vòng.
 
-Lý lẽ này cần đến bàn tay trái. Giả sử mỗi người đặt tay lên vai một người khác. Hai người có thể đặt tay lên cùng một vai, và khi ấy vòng tròn mọc thêm cái đuôi.
+Tất cả dựa vào một điều: mỗi bàn tay trái chỉ có một người nắm được. Giả sử thay vì nắm tay, mỗi người đặt tay lên vai một người khác. Hai người có thể đặt tay lên cùng một vai, và khi ấy vòng tròn mọc thêm cái đuôi.
 
 ![Hình 2. Nắm tay trái thì chỉ có vòng. Đặt tay lên vai thì có thể xuất phát từ bên ngoài và không trở về chỗ cũ nữa.](figs/02-vi.svg)
 
-Trong toán học, một vòng như vậy gọi là một **chu trình** của hoán vị. Người ta viết những người trong vòng theo thứ tự gặp được, đặt trong ngoặc: điệu múa của chúng ta là $(1\;4\;3)(2\;7)(5\;8)(6)$. Số cuối trong ngoặc nối trở về số đầu. Vì thế $(1\;4\;3)$, $(4\;3\;1)$ và $(3\;1\;4)$ là cùng một vòng, chỉ khác chỗ bắt đầu. Cho nên Oliver không tìm ra ai đứng đầu. Nhưng $(1\;3\;4)$ là một vòng khác, vì ở đó bác thợ bánh nắm tay bác làm vườn. Cô giáo dạy đàn là một vòng có một người. Cô là một **điểm cố định** của hoán vị.
+Trong toán học, một vòng như vậy gọi là một **chu trình** của hoán vị. Người ta viết những người trong vòng theo thứ tự gặp được, đặt trong ngoặc: điệu múa của chúng ta là $(1\;4\;3)(2\;7)(5\;8)(6)$. Số cuối trong ngoặc nối trở về số đầu. Vì thế $(1\;4\;3)$, $(4\;3\;1)$ và $(3\;1\;4)$ là cùng một vòng, chỉ khác chỗ bắt đầu. Cho nên Oliver không tìm ra ai đứng đầu. Nhưng $(1\;3\;4)$ là một vòng khác, vì ở đó bác thợ bánh nắm tay bác làm vườn. Cô giáo dạy đàn là một vòng có một người. Cô là một **điểm cố định** của hoán vị, có sách gọi là điểm bất động.
 
 ::: {.verse}
 **Ai đứng đầu?**
 
 | Lần theo tay nắm bàn tay,
 | Cậu tìm xem thử ai đây đứng đầu.
-| Vừa chào bác bánh, đi mau,
-| Một vòng ba bước, trước sau lại chào.
+| Chào người làm bánh, đi mau,
+| Qua hai người nữa, gặp nhau lại chào.
 | Hỏi đầu, hỏi cuối xôn xao,
-| Vòng tròn chẳng có người nào đứng trên.
-| Muốn làm người dẫn đầu tiên,
-| Cậu ngồi xuống nghỉ ngay bên vòng người.
+| Vòng tròn chẳng có người nào đi sau.
+| Bảy vòng mỏi cẳng, lắc đầu,
+| Cậu ngồi xuống nghỉ, ngó lâu vòng người.
 :::
 
 ## Mười lăm, hay nhiều hơn?
@@ -64,15 +64,15 @@ Thuyền chỉ hỏi có những ai. Vòng múa còn hỏi ai nắm tay ai. Hai 
 
 Có bao nhiêu điệu múa của bốn người gồm đúng hai vòng? Theo bảng là $8+3=11$. Alice muốn tìm quy luật đằng sau con số ấy, và cô để người cuối cùng đến muộn, như cô đã làm với những chiếc thuyền.
 
-Người mới có thể bước vào một vòng đang múa. Cô đứng sau lưng một người, cầm lấy bàn tay mà người này đang nắm, còn người này chuyển sang nắm tay trái của cô. Sau lưng mỗi người có một chỗ như thế, nên với ba người thì có ba chỗ. Hoặc cô múa riêng và tự làm thành một vòng mới.
+Người mới có thể bước vào một vòng đang múa. Người ấy chen vào giữa một người và người mà người này đang nắm tay. Nếu người số $1$ đang nắm tay người số $2$ thì bây giờ số $1$ nắm tay người mới, còn người mới nắm tay số $2$. Đi theo mũi tên, ta gặp người mới ngay sau số $1$, nên ta nói người mới vào **ngay sau** số $1$. Ngay sau mỗi người có một chỗ như thế, nên với ba người thì có ba chỗ. Hoặc người mới múa riêng và tự làm thành một vòng.
 
-![Hình 4. Ba người múa thành hai vòng. Người mới có thể vào sau lưng người số 1, số 2 hoặc số 3.](figs/04-vi.svg)
+![Hình 4. Ba người múa thành các vòng (1 2)(3). Người mới mang số 4 có thể vào ngay sau người số 1, số 2 hoặc số 3. Khi ấy có mũi tên đi từ người này đến người mới.](figs/04-vi.svg)
 
-Ba người có $3$ điệu múa gồm hai vòng và $2$ điệu múa gồm một vòng. Vậy với bốn người và hai vòng, ta có $3\cdot3+2=11$ điệu. Số hoán vị của $n$ thứ có đúng $k$ chu trình được viết là $c(n,k)$ và gọi là **số Stirling loại một**. Nếu người đến muộn rời đi và chỗ hở được nối lại, ta thấy ngay cô đã vào điệu múa nào và đứng ở đâu, nên không sót điệu nào và không điệu nào bị đếm hai lần. Từ đó có
+Ba người có $3$ điệu múa gồm hai vòng và $2$ điệu múa gồm một vòng. Vậy với bốn người và hai vòng, ta có $3\cdot3+2=11$ điệu. Số hoán vị của $n$ thứ có đúng $k$ chu trình được viết là $c(n,k)$ và gọi là **số Stirling loại một**. Nếu người đến muộn rời đi và chỗ hở được nối lại, ta biết ngay trước đó là điệu nào và người ấy đứng ở đâu, nên không sót điệu nào và không điệu nào bị đếm hai lần. Từ đó có
 
 $$c(n,k)=(n-1)\cdot c(n-1,k)+c(n-1,k-1).$$
 
-Hãy so với chuyện đi thuyền. Ở đó người mới chọn một trong $k$ thuyền. Ở đây cô chọn một trong $n-1$ chỗ, vì đứng sau lưng ai là điều quan trọng.
+Hãy so với chuyện đi thuyền. Ở đó người mới chọn một trong $k$ thuyền. Ở đây người mới chọn một trong $n-1$ chỗ, vì ai nắm tay mình là điều quan trọng.
 
 | Số người | 1 vòng | 2 vòng | 3 vòng | 4 vòng | 5 vòng | Mọi điệu múa |
 |---:|---:|---:|---:|---:|---:|---:|
@@ -88,11 +88,15 @@ Cộng mỗi hàng lại, ta được $n!=1\cdot2\cdots n$, vì đó là số t�
 
 ## Dải lụa cho các vòng
 
-Ngày hội, mỗi vòng được phát một dải lụa, và có $x$ màu để chọn. Hai vòng có thể cùng màu. Bốn người có bao nhiêu cách múa với dải lụa? Hãy để họ đến lần lượt. Người thứ nhất mở một vòng và có $x$ lựa chọn. Người thứ hai có $x$ màu cho một vòng mới, hoặc $1$ chỗ sau lưng người thứ nhất, tất cả là $x+1$. Người thứ ba có $x+2$, người thứ tư có $x+3$. Mặt khác, một điệu múa có $k$ vòng thì có $x^k$ cách chọn dải lụa. Vậy
+Có thể gói cả một hàng của bảng vào một tích ngắn. Những người múa làm việc ấy bằng dải lụa. Ngày hội, mỗi vòng được phát một dải, có $x$ màu để chọn, và hai vòng có thể cùng màu. Bốn người có bao nhiêu cách múa với dải lụa? Hãy để họ đến lần lượt. Người thứ nhất mở một vòng và có $x$ lựa chọn. Người thứ hai có $x$ màu cho một vòng mới, hoặc $1$ chỗ ngay sau người thứ nhất, tất cả là $x+1$. Người thứ ba có $x+2$, người thứ tư có $x+3$. Mặt khác, một điệu múa có $k$ vòng thì có $x^k$ cách chọn dải lụa. Vậy
 
 $$x(x+1)(x+2)(x+3)=6x+11x^2+6x^3+x^4.$$
 
-Các số của bảng đứng ở vế phải. Với hai màu, vế trái là $2\cdot3\cdot4\cdot5=120$ và vế phải là $12+44+48+16=120$. Quy tắc đúng với mọi số nguyên $x\ge1$, nên theo điều về đa thức mà ta đã tạm tin ở 8.1, nó đúng với mọi số. Nếu thay $x$ bằng $-x$ thì dấu cộng và dấu trừ đứng xen kẽ: $x(x-1)(x-2)=x^3-3x^2+2x$. Ở 8.1, các số loại hai tách lũy thừa ra thành những giai thừa giảm. Các số loại một đưa ta trở về.
+Hàng của bốn người đứng ở vế phải. Với hai màu, vế trái là $2\cdot3\cdot4\cdot5=120$ và vế phải là $12+44+48+16=120$. Nhờ tính chất của đa thức mà ta tạm tin ở 8.1, đẳng thức đúng với mọi số $x$, kể cả số âm. Với ba người, nó là $x(x+1)(x+2)=2x+3x^2+x^3$. Hãy thay $x$ bằng $-x$. Vế trái thành $-x(x-1)(x-2)$, vế phải thành $-2x+3x^2-x^3$. Bây giờ đổi dấu tất cả:
+
+$$x(x-1)(x-2)=2x-3x^2+x^3.$$
+
+Vậy các số loại một, với dấu cộng và dấu trừ xen kẽ, viết một giai thừa giảm thành tổng của những lũy thừa. Ở 8.1, các số loại hai làm việc ngược lại.
 
 ## Bao giờ mọi người về chỗ cũ?
 
@@ -103,9 +107,15 @@ Mỗi tiếng trống, mọi người cùng bước đến chỗ của người 
 | Bác thợ bánh đứng ở chỗ | 4 | 3 | **1** | 4 | 3 | **1** |
 | Bác thợ may đứng ở chỗ | 7 | **2** | 7 | **2** | 7 | **2** |
 
-Vòng ba người về chỗ sau $3,6,9,\dots$ tiếng trống, vòng hai người sau $2,4,6,\dots$ Số đầu tiên hợp với mọi vòng là $6$, bội chung nhỏ nhất của $3$, $2$, $2$ và $1$.
+Vòng ba người về chỗ sau $3,6,9,\dots$ tiếng trống, vòng hai người sau $2,4,6,\dots$ Số đầu tiên hợp với mọi vòng là $6$. Đó là bội chung nhỏ nhất của $3$, $2$, $2$ và $1$, tức là số nhỏ nhất chia hết cho cả bốn số ấy.
 
-Người chơi bài dùng được điều này. Hãy chia tám lá bài thành hai nửa rồi cho hai nửa xen vào nhau, một lá bên trái, một lá bên phải. Sau ba lần tráo như thế, các lá bài nằm lại như cũ, vì các vòng có độ dài $1,3,3,1$. Với $52$ lá bài thì có hai vòng một lá, một vòng hai lá và sáu vòng tám lá. Vậy sau tám lần tráo thật đều tay, cỗ bài y như chưa ai động đến.
+Người chơi bài dùng được điều này. Tám lá bài nằm thành một hàng. Hãy chia hàng ấy thành nửa trái và nửa phải, rồi xếp một hàng mới: một lá của nửa trái, một lá của nửa phải, và cứ thế, nửa trái đi trước. Đó là một điệu múa của tám lá bài.
+
+| Chỗ trước khi tráo | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Chỗ sau khi tráo | 1 | 3 | 5 | 7 | 2 | 4 | 6 | 8 |
+
+Các vòng của nó là $(1)(2\;3\;5)(4\;7\;6)(8)$, nên sau ba lần tráo, các lá bài nằm lại như cũ. Với $52$ lá thì có thể nhờ máy tính lập bảng. Bảng ấy có hai vòng một lá, một vòng hai lá và sáu vòng tám lá. Vậy sau tám lần tráo thật đều tay, cỗ bài y như chưa ai động đến.
 
 ![Hình 6. Tám lá bài được tráo thật đều ba lần. Lá số 2 màu cam đi hết vòng của nó rồi về chỗ.](figs/06-vi.svg)
 
@@ -113,20 +123,19 @@ Người chơi bài dùng được điều này. Hãy chia tám lá bài thành 
 
 ![Hình 7. Từ một bàn tay trái còn trống đến cỗ bài.](figs/07-vi.svg)
 
-Thuyền hỏi có những ai, còn vòng múa hỏi thêm ai nắm tay ai.
 
 ::: {.verse}
 **Người đến muộn**
 
 | Một người vừa đến muộn,
 | Vòng múa dừng đôi giây.
-| Sau lưng ai cũng được,
-| Mấy người, mấy chỗ này.
+| Chen vào đâu cũng được,
+| Mấy người, bấy chỗ đây.
 |
 | Hoặc một mình một vòng,
 | Tay này cầm tay ấy.
 | Cộng hai điều lại nhé,
-| Hàng dưới là số đấy.
+| Hàng dưới hiện ra đấy.
 :::
 
 Rồi tiếng trống im, vì một sà lan chở thùng gỗ vừa cập bến và bà lái đò cần chỗ trên cầu tàu. Trong sổ, bà ghi điệu múa là $3+2+2+1$. Bà không ghi ai đã múa với ai. Oliver nhìn sang những chiếc thùng: chúng giống hệt nhau, và cũng phải xếp thành từng hàng. Có bao nhiêu cách xếp tám chiếc thùng, nếu chỉ kể độ dài của các hàng?
@@ -143,7 +152,7 @@ Rồi tiếng trống im, vì một sà lan chở thùng gỗ vừa cập bến 
 >
 > **Trở về.** Nếu lặp lại một hoán vị, thì lần đầu tiên mọi phần tử về chỗ cũ là sau một số bước bằng bội chung nhỏ nhất của độ dài các chu trình.
 
-Hãy đọc hệ thức thành lời: phần tử cuối cùng bước vào sau lưng một trong $n-1$ phần tử kia, hoặc tự nó là một chu trình. $c(0,0)=1$ là cầu tàu không có ai múa. Cần có số ấy thì hàng đầu mới ra đúng.
+Hãy đọc hệ thức thành lời: phần tử cuối cùng vào ngay sau một trong $n-1$ phần tử kia, hoặc tự nó là một chu trình. $c(0,0)=1$ là cầu tàu không có ai múa. Cần có số ấy thì hàng đầu mới ra đúng.
 
 ## Sổ tay của Alice
 
@@ -152,7 +161,7 @@ Hãy đọc hệ thức thành lời: phần tử cuối cùng bước vào sau 
 | Chu trình | Lần theo các bàn tay đến khi về chỗ cũ | Thấy một hoán vị làm gì |
 | Điểm cố định | Cô giáo dạy đàn nắm tay của chính mình | Vòng một người cũng là vòng |
 | $(1\;4\;3)=(4\;3\;1)$ | Vòng tròn không có đầu | Đếm mỗi vòng một lần |
-| Hệ thức cho $c(n,k)$ | Sau lưng mỗi người một chỗ, hoặc một vòng mới | Lập mỗi hàng từ hàng trên |
+| Hệ thức cho $c(n,k)$ | Ngay sau mỗi người một chỗ, hoặc một vòng mới | Lập mỗi hàng từ hàng trên |
 | Dải lụa | Mỗi vòng có $x$ màu | Đi từ tích sang lũy thừa |
 | Bội chung nhỏ nhất | Trống đánh đến khi mọi người về chỗ | Biết khi nào cỗ bài trở lại như cũ |
 
@@ -172,6 +181,6 @@ Hãy đọc hệ thức thành lời: phần tử cuối cùng bước vào sau 
 
 *Nguồn: "Cauchy on Permutations and the Origin of Group Theory", Ex Libris, nonagon.org.*
 
-**Có trước cái tên.** Các số loại một mang tên James Stirling, tác giả một cuốn sách in năm 1730. Nhưng chúng lâu đời hơn. Ở Bảo tàng Anh, Donald Knuth tìm thấy những trang giấy của Thomas Harriot, một người Anh, viết vào khoảng năm 1600 và chưa từng được in. Trong đó có các số này cho đến bảy thứ. Không cần đến điệu múa người ta cũng gặp chúng: chúng tự hiện ra khi khai triển những tích như $x(x+1)(x+2)$.
+**Có trước cái tên.** Các số loại một mang tên James Stirling, tác giả một cuốn sách in năm 1730. Nhưng chúng lâu đời hơn. Ở Bảo tàng Anh, Donald Knuth tìm thấy những trang giấy của Thomas Harriot, một người Anh, viết vào khoảng năm 1600 và chưa từng được in. Trong đó có các số này cho đến bảy thứ. Chẳng cần múa cũng gặp các số ấy: cứ khai triển những tích như $x(x+1)(x+2)$ là thấy.
 
 *Nguồn: Donald E. Knuth, "Two notes on notation", American Mathematical Monthly 99, 1992, arXiv:math/9205211.*

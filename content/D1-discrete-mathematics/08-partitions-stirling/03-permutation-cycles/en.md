@@ -5,9 +5,9 @@ quote: "I never dance. I lie in the middle, and then all of them dance round me.
 by: "Euclid, a cat with experience of piers"
 ---
 
-The dance of the ferry people has one rule. When the music starts, everybody takes one left hand with the right hand, any left hand that is still free, and holds it until the music stops. Nobody plans anything. All the same, half a minute later there were rings on the pier. The baker held the postwoman, she held the gardener, and the gardener held the baker. The tailor and Alice held each other, and so did the clockmaker and Oliver. The piano teacher had found no free left hand but her own. She had taken that one, and she looked content with her partner.
+The dance of the ferry people has one rule. When the music starts, everybody takes one left hand with the right hand, any left hand that is still free, and holds it until the music stops. Nobody plans anything, and half a minute later there were rings on the pier. The baker held the postwoman, she held the gardener, and the gardener held the baker. The tailor and Alice held each other, and so did the clockmaker and Oliver. The piano teacher had found no free left hand but her own. She had taken that one, and she looked content with her partner.
 
-Oliver would have liked to lead the dance. So in the next pause he let the ring of the baker stand still and walked along the hands to find out who was at the front. He began at the baker, passed the postwoman and the gardener, and came to a baker. He went on, and there was a postwoman again. After the seventh baker he had to sit down.
+Oliver would have liked to lead the dance. So in the next pause he asked the ring of the baker to keep hold of the hands a little longer, and walked along them to find out who was at the front. He began at the baker, passed the postwoman and the gardener, and came to a baker. He went on, and there was a postwoman again. After the seventh baker he had to sit down.
 
 Do such hands always close into rings? And in how many ways can the dance fall out?
 
@@ -25,7 +25,7 @@ In the second row each number stands once, because each left hand is held once. 
 
 Now walk from any dancer along the arrows. There are only eight people, so at some time you meet somebody for the second time. Who is the first to be met twice? Suppose it were somebody in the middle of your way. Then two arrows would end at this person: the one on which you came the first time, and the one on which you come now. But nobody has two left hands. So the first one whom you meet again is the one with whom you began, and the way is a ring. All people outside this ring hold each other in the same manner, and so the whole pier falls into rings.
 
-The left hand is needed for this reason. Suppose that everybody put a hand on somebody's shoulder. Two people can hold the same shoulder, and then a tail hangs on the ring.
+All this rests on one thing: a left hand can be held by only one person. Suppose that everybody put a hand on somebody's shoulder instead. Two people can hold the same shoulder, and then a tail hangs on the ring.
 
 ![Figure 2. With left hands there are rings only. With shoulders, a walk can begin outside and never return to its start.](figs/02-en.svg)
 
@@ -36,13 +36,13 @@ In mathematics such a ring is called a **cycle** of the permutation. One writes 
 
 | He followed hands to find the one
 | Who walks in front and leads the rest.
-| He soon was back where he'd begun
-| And thought it was a kind of test.
+| He soon was back where he'd begun,
+| And not one dancer had confessed.
 |
 | He passed the baker once again,
-| The postwoman, the gardener's hat.
+| The postwoman, the gardener too.
 | He asked for first, for last, and then
-| The ring went round, and that was that.
+| The ring went round, as rings will do.
 :::
 
 ## Fifteen, or more?
@@ -65,15 +65,15 @@ The boats ask only who is there. A ring also asks who holds whom. Two dancers ca
 
 How many dances of four people have exactly two rings? In the table these are $8+3=11$. Alice looked for the rule behind it and let the last dancer come late, as she had done with the boats.
 
-The new dancer can step into a ring that is already dancing. She goes behind one of the dancers, takes over the hand that this dancer was holding, and lets her own left hand be held instead. There is one such place behind each dancer, so with three dancers there are three places. Or she dances by herself and is a new ring.
+The new dancer can step into a ring that is already dancing. She goes between a dancer and the one whom this dancer holds. If dancer $1$ held dancer $2$, now $1$ holds her, and she holds $2$. Walking along the arrows, one meets her directly after dancer $1$, so we say that she comes in **after** dancer $1$. There is one such place after each dancer, so with three dancers there are three places. Or she dances by herself and is a new ring.
 
-![Figure 4. Three dancers in two rings. The new one can step in behind dancer 1, 2 or 3.](figs/04-en.svg)
+![Figure 4. Three dancers in the rings (1 2)(3). The new one, number 4, can come in after dancer 1, 2 or 3. An arrow then goes from this dancer to her.](figs/04-en.svg)
 
 Three dancers have $3$ dances with two rings and $2$ dances with one ring. So for four dancers and two rings there are $3\cdot3+2=11$. The number of permutations of $n$ things with exactly $k$ cycles is written $c(n,k)$ and called a **Stirling number of the first kind**. If the last dancer leaves and the gap is closed, one sees which dance she came into and where she stood, so none is missing and none counted twice. That gives
 
 $$c(n,k)=(n-1)\cdot c(n-1,k)+c(n-1,k-1).$$
 
-Compare it with the ferry. There, the new one chose among $k$ boats. Here she chooses among $n-1$ places, because it matters behind whom she stands.
+Compare it with the ferry. There, the new one chose among $k$ boats. Here she chooses among $n-1$ places, because it matters who holds her hand.
 
 | Dancers | 1 ring | 2 rings | 3 rings | 4 rings | 5 rings | All dances |
 |---:|---:|---:|---:|---:|---:|---:|
@@ -89,11 +89,15 @@ Each row adds up to $n!=1\cdot2\cdots n$, for that is the number of all permutat
 
 ## Ribbons for the rings
 
-On feast days each ring gets a ribbon, and there are $x$ colours to choose from. Two rings may have the same colour. In how many ways can four people dance with ribbons? Let them come one after the other. The first starts a ring and has $x$ choices. The second has $x$ colours for a new ring, or the $1$ place behind the first, together $x+1$. The third has $x+2$, the fourth $x+3$. On the other hand, a dance with $k$ rings has $x^k$ choices of ribbons. So
+A whole row of the table can be packed into one short product. The dancers do it with ribbons. On feast days each ring gets one, there are $x$ colours to choose from, and two rings may have the same colour. In how many ways can four people dance? Let them come one after the other. The first starts a ring and has $x$ choices. The second has $x$ colours for a new ring, or the $1$ place after the first, together $x+1$. The third has $x+2$, the fourth $x+3$. On the other hand, a dance with $k$ rings has $x^k$ choices of ribbons. So
 
 $$x(x+1)(x+2)(x+3)=6x+11x^2+6x^3+x^4.$$
 
-The numbers of the table stand on the right. With two colours it is $2\cdot3\cdot4\cdot5=120$ on the left and $12+44+48+16=120$ on the right. The rule is true for each whole number $x\ge1$, and so, by the fact about polynomials that we took on trust in 8.1, for all numbers. If one puts $-x$ in the place of $x$, plus and minus take turns: $x(x-1)(x-2)=x^3-3x^2+2x$. In 8.1 the numbers of the second kind took powers apart into falling factorials. The numbers of the first kind bring us back.
+The row of four dancers stands on the right. With two colours it is $2\cdot3\cdot4\cdot5=120$ on the left and $12+44+48+16=120$ on the right. By the fact about polynomials that we took on trust in 8.1, the equation holds for all numbers $x$, also for negative ones. For three dancers it is $x(x+1)(x+2)=2x+3x^2+x^3$. Put $-x$ in the place of $x$. The left side becomes $-x(x-1)(x-2)$, and the right side $-2x+3x^2-x^3$. Now change all signs:
+
+$$x(x-1)(x-2)=2x-3x^2+x^3.$$
+
+So the numbers of the first kind, with plus and minus in turn, write a falling factorial as a sum of powers. In 8.1 the numbers of the second kind did the opposite.
 
 ## When is everybody at home?
 
@@ -104,9 +108,15 @@ At each beat of the drum all dancers move on to the place of the one whose hand 
 | Baker stands at place | 4 | 3 | **1** | 4 | 3 | **1** |
 | Tailor stands at place | 7 | **2** | 7 | **2** | 7 | **2** |
 
-A ring of three is home after $3,6,9,\dots$ beats, a ring of two after $2,4,6,\dots$ The first number that suits all rings is $6$, the least common multiple of $3$, $2$, $2$ and $1$.
+A ring of three is home after $3,6,9,\dots$ beats, a ring of two after $2,4,6,\dots$ The first number that suits all rings is $6$. It is the least common multiple of $3$, $2$, $2$ and $1$, the smallest number that can be divided by all of them.
 
-Card players use this. Cut eight cards in the middle and let the two halves fall together, one card from the left, one from the right. After three such shuffles all cards lie as before, for the rings have the lengths $1,3,3,1$. With $52$ cards there are two rings of one, a ring of two and six rings of eight. So eight perfect shuffles leave the pack as if nobody had touched it.
+Card players use this. Eight cards lie in a row. Divide the row into a left and a right half, and make a new row: one card from the left half, one from the right, and so on. The left half begins. This is a dance of eight cards.
+
+| Place before | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Place after | 1 | 3 | 5 | 7 | 2 | 4 | 6 | 8 |
+
+Its rings are $(1)(2\;3\;5)(4\;7\;6)(8)$, so after three such shuffles all cards lie as before. For $52$ cards a computer can write the table. It has two rings of one, a ring of two and six rings of eight. So eight perfect shuffles leave the pack as if nobody had touched it.
 
 ![Figure 6. Eight cards, shuffled three times in the perfect way. The orange card 2 goes round its ring and comes home.](figs/06-en.svg)
 
@@ -114,15 +124,14 @@ Card players use this. Cut eight cards in the middle and let the two halves fall
 
 ![Figure 7. From a free left hand to the pack of cards.](figs/07-en.svg)
 
-Boats ask who is there, rings ask also who holds whom.
 
 ::: {.verse}
 **The Late Dancer**
 
-| A dancer comes. The rings stand still.
-| She can step in where'er she will:
-| Behind each dancer there's a place,
-| As many as there is a face.
+| A dancer comes, the last tonight.
+| Between each left hand and the right
+| That holds it she may take her stand,
+| One place for every captured hand.
 |
 | Or she can be a ring alone,
 | One hand, the other, both her own.
@@ -144,7 +153,7 @@ Then the drum was silent, because a barge with crates came in, and the ferrywoma
 >
 > **Return.** If one repeats a permutation, all elements are at home for the first time after as many steps as the least common multiple of the lengths of the cycles.
 
-Read the rule aloud: the last element steps in behind one of the $n-1$ others, or it is a cycle by itself. $c(0,0)=1$ stands for the pier without dancers. It is needed so that the first row comes out.
+Read the rule aloud: the last element comes in after one of the $n-1$ others, or it is a cycle by itself. $c(0,0)=1$ stands for the pier without dancers. It is needed so that the first row comes out.
 
 ## Alice's notebook
 
@@ -153,7 +162,7 @@ Read the rule aloud: the last element steps in behind one of the $n-1$ others, o
 | Cycle | Walk along the hands until you are back | See what a permutation does |
 | Fixed point | The piano teacher holds her own hand | A ring of one is a ring too |
 | $(1\;4\;3)=(4\;3\;1)$ | A ring has no front | Count each ring once |
-| The rule for $c(n,k)$ | One place behind each dancer, or a new ring | Make each row from the row above |
+| The rule for $c(n,k)$ | One place after each dancer, or a new ring | Make each row from the row above |
 | Ribbons | $x$ colours for each ring | Go from products to powers |
 | Least common multiple | The drum beats until all are home | Know when a shuffle is undone |
 

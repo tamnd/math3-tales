@@ -70,7 +70,7 @@ if __name__ == '__main__':
     eight = list(range(1, 9))
     assert shuffle(eight) == [1, 5, 2, 6, 3, 7, 4, 8] and shuffle(shuffle(eight)) == [1, 3, 5, 7, 2, 4, 6, 8] and shuffle(shuffle(shuffle(eight))) == eight
     where = {c: shuffle(eight).index(c) + 1 for c in eight}
-    assert rings(where) == [[1], [2, 3, 5], [4, 7, 6], [8]]
+    assert list(where.values()) == [1, 3, 5, 7, 2, 4, 6, 8] and rings(where) == [[1], [2, 3, 5], [4, 7, 6], [8]]
     deck = list(range(1, 53))
     lengths = sorted(map(len, rings({c: shuffle(deck).index(c) + 1 for c in deck})))
     assert lengths == [1, 1, 2] + [8] * 6 and lcm(*lengths) == 8 and 1 + 1 + 2 + 6 * 8 == 52
