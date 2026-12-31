@@ -79,7 +79,7 @@ Không đếm ta cũng thấy được điều này. Lấy tất cả các hàng
 
 ## Trung bình không bận tâm
 
-Trung bình phố Đèn Lồng góp được bao nhiêu người khiêng kiệu? Mỗi tay cầm về phố với xác suất $\frac1{50}$, nên trung bình của nó là $\frac1{50}$, và bảy tay cầm cộng lại là $\frac7{50}=0{,}14$. Nhưng các tay cầm không độc lập. Vậy có được phép cộng không? Được. Trung bình của một tổng bằng tổng các trung bình, dù các phần có ảnh hưởng đến nhau hay không. Thử lại với chén trà: hai chỗ, mỗi chỗ $\frac38$, cộng lại là $\frac34$. Còn theo bảng đầu tiên, 28 nắm thăm có $15\cdot1+3\cdot2=21$ chiếc đèn, chia ra mỗi nắm cũng $\frac34$.
+Trung bình phố Đèn Lồng góp được bao nhiêu người khiêng kiệu? Mỗi tay cầm về phố với xác suất $\frac1{50}$, nên mỗi tay cầm góp trung bình $\frac1{50}$, và bảy tay cầm cộng lại là $\frac7{50}=0{,}14$. Nhưng các tay cầm không độc lập. Vậy có được phép cộng không? Được. Trung bình của một tổng bằng tổng các trung bình, dù các phần có ảnh hưởng đến nhau hay không. Thử lại với chén trà: hai chỗ, mỗi chỗ $\frac38$, cộng lại là $\frac34$. Còn theo bảng đầu tiên, 28 nắm thăm có $15\cdot1+3\cdot2=21$ chiếc đèn, chia ra mỗi nắm cũng $\frac34$.
 
 Vậy trung bình là $n\frac KN$, y hệt như khi lá nào cũng được thả lại. Thế thì hai cách rút chẳng khác gì nhau sao? Hãy so chúng trên chiếc chén.
 
