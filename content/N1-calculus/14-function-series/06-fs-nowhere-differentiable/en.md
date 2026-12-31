@@ -114,7 +114,7 @@ The term with number $k$ is the layer of evening $k+1$, and $\frac12$ is the hei
 | Idea | Picture to remember | What it is for |
 |---|---|---|
 | Continuous, nowhere differentiable | The hill of saw teeth | An answer to "it must be smooth somewhere" |
-| Ends that never move | The two ends of a straight piece | Measure the plan on a finished evening |
+| Ends that never move | The two ends of a straight piece | Measure the plan on a hill that is not finished |
 | $+1$ or $-1$ each evening | A walker who takes a step every time | See that the slopes cannot settle |
 | Detour over $P$ | A direct way and two parts | From lines across $x$ to the slope at $x$ |
 | A small copy inside | The quarter from $\frac14$ to $\frac12$ | Understand why no glass makes it straight |
