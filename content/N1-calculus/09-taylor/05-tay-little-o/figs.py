@@ -16,7 +16,7 @@ TEXT = {
                title6='From the comparison with h comes the bet, from the bet the basket, and the basket has three uses'),
     'vi': dict(scale=('0,01 mm', '0,1 mm', '1 mm', '1 cm', '10 cm', '1 m', '10 m'), dist='khoảng cách h tới cây đinh', title1='Độ dài của h chia 10, h bình phương và 100 h bình phương trên tường ở năm khoảng cách. Mảnh đầu giữ nguyên 10 cm, hai mảnh kia giảm dần',
                left='o(h): bỏ được', right='O(h): giữ lại', title2='Hai cái sọt. Sọt trái đựng h bình phương, 100 h bình phương và h mũ ba, sọt phải đựng h chia 10, 7h và 3h cộng h bình phương',
-               ramp='vạch dốc 1 + h', other='đường 1 + 1,1h', share='phần của h', title3='Phần của h mà vạch dốc và một đường thẳng khác để sót lại, với h từ 0 đến 0,12', bell='chuông', title4='Đường cong 1 chia cho 1 cộng x bình phương và bản chép bậc bốn của nó', basket='sọt', title5='Bảng chín tích. Sáu tích giữ lại, ba tích vào sọt',
+               ramp='vạch dốc 1 + h', other='đường 1 + 1,1h', share='bằng mấy phần của h', title3='Phần của h mà vạch dốc và một đường thẳng khác để sót lại, với h từ 0 đến 0,12', bell='chuông', title4='Đường cong 1 chia cho 1 cộng x bình phương và bản chép bậc bốn của nó', basket='sọt', title5='Bảng chín tích. Sáu tích giữ lại, ba tích vào sọt',
                road=[('Nhỏ so với h', ('đem một mảnh so', 'với khoảng cách')), ('Ván cược', ('nêu phần trước,', 'đáp khoảng cách sau')), ('Sọt o', ('nhỏ hơn mọi phần của h,', 'nên bỏ được')),
                      ('Tiếp tuyến', ('đường thẳng duy nhất', 'chỉ để sót o(h)')), ('Bản chép', ('tìm cách nào cũng được,', 'vì chỉ có một')), ('Giới hạn', ('xem còn lại gì', 'khi gần cây đinh'))],
                title6='Từ phép so với h có ván cược, từ ván cược có cái sọt, và cái sọt có ba cách dùng'),
@@ -59,7 +59,7 @@ def draw(lang, t, num):
     p = lambda i, cm: (130 + 105 * i, 222 - 38 * (log10(cm) + 1))
     for k, words in enumerate(t['scale'], -3):
         y = 222 - 38 * (k + 1)
-        s.line(90, y, 580, y, PALE, 1.5)
+        s.line(90, y, 552, y, PALE, 1.5)
         s.text(82, y + 5, words, GREY, at='end', size=14)
     s.arrow(90, 316, 90, 16, GREY, 1.5, head=8)
     for name, colour, words in (('hundred', ORANGE, '100h²'), ('square', BLUE, 'h²'), ('tenth', INK, 'h/10')):

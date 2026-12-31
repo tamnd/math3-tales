@@ -25,13 +25,13 @@ The copyist put three pieces to the test. The first was Oliver's, a tenth of $h$
 | 0.0001 | 10 cm | 0.1 mm | 1 cm |
 | 0.00001 | 10 cm | 0.01 mm | 1 mm |
 
-Oliver had expected the third piece to be the one that ruins every wall. At first it was. It reached over the roof of the station. But ten times nearer it was ten times shorter, and it went on in this way. His own tenth never moved.
+Oliver had expected the third piece to ruin every wall. At first it did, and reached over the roof of the station. But ten times nearer it was ten times shorter, and it went on in this way. His own tenth stayed as it was.
 
 ![Figure 1. The three pieces on the wall, for five distances. The scale goes in steps of ten. Two of them shrink for good, the tenth stays.](figs/01-en.svg)
 
 ## The two baskets
 
-So the question is about the way to the nail, not about one distance. It is a bet, like the bets of Chapter 3. One person names a share of $h$, as mean as he likes. The other must then name a distance, and from there up to the nail the piece must stay below this share.
+So the question is about the way to the nail, not about one distance. It is a bet, like the bets of Chapter 3. One person names a share of $h$, as small as he likes. The other must then name a distance, and from there up to the nail the piece must be at most this share.
 
 Oliver named a hundredth. For $h^2$ the copyist answered $h=0.01$, because from there on $h\cdot h$ is at most a hundredth of $h$. For $100h^2$ she answered $h=0.0001$. He named a thousandth, and she moved ten times nearer. She has an answer to each share. But for $h/10$ she loses already at a twentieth. A tenth is more than a twentieth at every distance.
 
@@ -41,9 +41,9 @@ Oliver named a hundredth. For $h^2$ the copyist answered $h=0.01$, because from 
 | a hundredth | 0.01 | 0.0001 | none |
 | a thousandth | 0.001 | 0.00001 | none |
 
-The order matters. First the share, then the distance. If the copyist had to begin, $h^2$ would lose as well, for at each fixed distance there is a share that is too small.
+The order matters. The share comes before the distance. If the copyist had to begin, $h^2$ would lose as well, for at each fixed distance there is a share that is too small.
 
-A piece with which the copyist wins every such bet is called **little o of $h$**, and one writes $o(h)$. It goes into the left basket, and what lies there may be left out of a ramp. In the right basket are the pieces that stay below some fixed number times $h$, near the nail. This is **big O of $h$**, written $O(h)$. A piece like $h/10$, or like $7h$, belongs there. Those pieces are small, but they are as small as $h$ itself, and they are needed. (Whatever is allowed in the left basket would be allowed in the right one too. The copyist sorts strictly.)
+A piece with which the copyist wins every such bet is called **little o of $h$**, and one writes $o(h)$. It goes into the left basket, and what lies there may be left out of a ramp. In the right basket are the pieces that are at most some fixed number times $h$, near the nail. This is **big O of $h$**, written $O(h)$. A piece like $h/10$, or like $7h$, belongs there. Those pieces are small, but they are as small as $h$ itself, and they are needed. (Whatever is allowed in the left basket would be allowed in the right one too. The copyist sorts strictly.)
 
 Oliver had put his tenth into the wrong basket.
 
@@ -69,10 +69,10 @@ On the basket one reads $o(h)$, and it is tempting to calculate with it as if it
 
 The sign $o(h)$ is the name of a kind, as "a hat" is. "This is $o(h)$" means: this is one of those. Two pieces from the basket may be different, but their difference falls into the same basket again. For this there are rules, and each one is a bet won:
 
-- **Adding.** If each of two pieces stays below half of the share, both together stay below the share. So $o(h)+o(h)$ is $o(h)$ again, and the same with minus.
+- **Adding.** If each of two pieces is at most half of the share, both together are at most the share. So $o(h)+o(h)$ is $o(h)$ again, and the same with minus.
 - **Multiplying by a fixed number.** $100h^2$ has shown it. One only has to go nearer.
 - **Multiplying.** A piece that is smaller than each share of $h$, times $h$, is smaller than each share of $h^2$. So there is a basket for $h^2$ too, called $o(h^2)$, one for $h^3$ and so on. $h^3$ lies in the basket $o(h^2)$, and $h^2$ itself does not.
-- **Dividing** one by another is forbidden. $h^2$ and $h^3$ are both in the first basket, but $\frac{h^2}{h^3}=\frac1h$ grows beyond all bounds near the nail.
+- **Dividing.** One piece of the basket must not be divided by another. $h^2$ and $h^3$ are both in the first basket, but $\frac{h^2}{h^3}=\frac1h$ grows beyond all bounds near the nail. Dividing by a known power is allowed. A piece from the basket $o(h^2)$, divided by $h^2$, goes to $0$ near the nail, for this is just what the bet says.
 
 ## What a ramp leaves behind
 
@@ -88,13 +88,13 @@ At $h=0.1$ the wrong line is even a little better. But its share stays near a te
 
 ![Figure 3. What the two lines leave of the horn, as a share of h. At 0.1 the wrong line is ahead. At the nail only the ramp comes down to zero.](figs/03-en.svg)
 
-The better copies do better. The second tale of the chapter found for $T_2$ a mistake of at most $\frac{Mh^3}{6}$, where $M$ is a cap on the third derivative. Its share of $h^2$ is at most $\frac{Mh}6$, and that goes to zero. So $T_2$ leaves $o(h^2)$, and $T_n$ leaves $o(h^n)$ in the same way. This is even true without any cap, as long as the numbers under the nail exist. For this the tale gives no reason, and the box at the end sketches one.
+The better copies do better. The second tale of the chapter found for $T_2$ a mistake of at most $\frac{Mh^3}{6}$, where $M$ is a cap on the third derivative. Its share of $h^2$ is at most $\frac{Mh}6$, and that goes to zero. So $T_2$ leaves $o(h^2)$, and $T_n$ leaves $o(h^n)$ in the same way. This is even true without any cap, as long as the numbers under the nail exist. The secret at the end sketches the reason.
 
-One must not confuse this with the promise. The promise says: at this place, wrong by at most so much. The basket has no number on it. It says what happens on the way to the nail, and at a given distance it says nothing. The painter needs the promise. What the copyist needs the basket for, that was seen in the afternoon.
+One must not confuse this with the promise. The promise says: at this place, wrong by at most so much. The basket has no number on it. It says what happens on the way to the nail, and at a given distance it says nothing. The painter needs the promise. The copyist uses the basket to find a copy with little work, as she did that afternoon.
 
 ## The bell
 
-At two a bell-founder came with an order. The outline of his new bell was $\frac1{1+x^2}$, with the nail at the top. He wanted the numbers under the nail up to the fourth, and he wanted them before tea. Alice began with the derivatives. The first was short, the second was not, and the fourth was
+At two a bell-founder came with an order. The outline of his new bell was $\frac1{1+x^2}$, with the nail at the top. He wanted the numbers under the nail up to the fourth, and he wanted them before tea. Alice began with the derivatives. They grew longer and longer, and the fourth was
 
 $$\frac{24\,(5x^4-10x^2+1)}{(1+x^2)^5},$$
 
@@ -104,9 +104,9 @@ The copyist needed one line. The slide from the first tale has a copy that one k
 
 $$\frac1{1+x^2}=1-x^2+x^4-\frac{x^6}{1+x^2}.$$
 
-The last piece is at most $x^6$. Its share of $x^4$ is at most $x^2$, so it goes into the basket $o(x^4)$. What is left is a polynomial of degree four that misses the bell only by $o(x^4)$.
+The last piece is at most $x^6$. Its share of $x^4$ is at most $x^2$, so it goes into the basket $o(x^4)$. What is left is $1-x^2+x^4$, a polynomial of degree four. It differs from the bell only by a piece that lies in the basket $o(x^4)$.
 
-But is it the copy $T_4$? Nobody had taken a derivative. There could be a second polynomial, just as good and with other numbers. There is none, and the reason is short. Suppose two polynomials of degree at most two both miss the same curve by $o(h^2)$. Then their difference $a+bh+ch^2$ is in the basket $o(h^2)$ too. At the nail this difference settles at $a$, so $a$ has to be $0$. Of what is left, the share of $h^2$ is $\frac bh+c$. If $b$ were not $0$, this would grow without end, so $b=0$. Then the share is $c$ at every distance, so $c=0$ as well. The two polynomials are the same. With degree four one takes two more steps of this kind.
+But is it the copy $T_4$? Perhaps there is a second polynomial, just as good and with other numbers. There is none, and the reason is short. Suppose two polynomials of degree at most two both miss the same curve by $o(h^2)$. Then their difference $a+bh+ch^2$ is in the basket $o(h^2)$ too. At the nail this difference settles at $a$, so $a$ has to be $0$. Of what is left, the share of $h^2$ is $\frac bh+c$. If $b$ were not $0$, this would grow without end, so $b=0$. Then the share is $c$ at every distance, so $c=0$ as well. The two polynomials are the same. With degree four one takes two more steps of this kind.
 
 So it does not matter how a copy was found. If it has degree at most $n$ and leaves only $o(x^n)$, it is $T_n$. The number at the nail for the power $k$ is $k!$ times the coefficient, so under the nail of the bell stand $1,\,0,\,-2,\,0,\,24$. Alice put $x=0$ into her long fraction and got $24$.
 
@@ -118,9 +118,9 @@ In the same way one multiplies two copies. For $\frac{\sqrt{1+x}}{1-x}$ up to $x
 
 $$\frac{\sqrt{1+x}}{1-x}=1+\frac32x+\frac{11}8x^2+o(x^2).$$
 
-The basket also helps where a calculator gives up. What happens to $\frac{\sqrt{1+x}-1-\frac x2}{x^2}$ near $0$? At $x=0.00001$ a calculator with ten places after the point says $0$, because the top is only about a hundred-thousand-millionth and has fallen off the end of the display. The copy of the root says that the top is $-\frac{x^2}8+o(x^2)$. Divided by $x^2$, this settles at $-\frac18$.
+The basket also helps where a calculator gives up. What happens to $\frac{\sqrt{1+x}-1-\frac x2}{x^2}$ near $0$? At $x=0.00001$ a calculator with ten places after the point says $0$, because the top is only about $-0.0000000000125$ and has fallen off the end of the display. The copy of the root says that the top is $-\frac{x^2}8+o(x^2)$. Now we divide by the known power $x^2$. The first part gives $-\frac18$, the part from the basket goes to $0$, and so the fraction settles at $-\frac18$.
 
-The bell-founder had his five numbers before the water boiled. In the evening the copyist lit the stove with the left basket, the right one this time. It gave a little warmth, but beside the cold in the shop it was $o$ of it.
+The bell-founder had his five numbers before the water boiled. In the evening the copyist lit the stove with the paper from the left basket. This time there was nothing in it that anybody would miss.
 
 ## The road so far
 
@@ -135,9 +135,9 @@ The bell-founder had his five numbers before the water boiled. In the evening th
 |     For rain, on a thunderous day.
 |
 | So small less a small is not nothing at all,
-|     It's small of some size of its own.
-| You may add them and take them, the answer is small,
-|     But leave the dividing alone.
+|     A small thing is what will remain.
+| You may add and subtract, and the answer is small,
+|     But divide them, and nothing is plain.
 :::
 
 At the bottom of the basket lay one more scrap, and Oliver held it to the light before it could burn. The height was zero, the slope was zero, the bend was zero, and so on down to the edge of the paper. Nothing seemed to be missing if one threw it away. But can a scrap full of zeros belong to a curve that is not flat?
@@ -162,7 +162,7 @@ The idea for Peano's theorem with $n=2$: call the mistake $R=f-T_2$. Its slope $
 |---|---|---|
 | Small beside something | The banister on the station wall | Ask for the share before throwing away |
 | $o(h)$ is a bet on each share | $100h^2$ over the roof, and then a millimetre | Say what may be left out near the nail |
-| $o$ is a kind | A hat less a hat | Add and multiply, and never divide |
+| $o$ is a kind | A hat less a hat | Add and multiply, but do not divide one by another |
 | The ramp leaves only $o(h)$ | The share that dies away | Know the tangent among all lines |
 | Only one copy | The bell before tea | Find $T_n$ without derivatives |
 
