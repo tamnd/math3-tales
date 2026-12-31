@@ -19,7 +19,7 @@ The clerk of the works allowed a new box as soon as somebody could say exactly w
 
 ![Figure 1. Four boxes, made from nothing but boxes. Each next box holds copies of all the boxes before it.](figs/01-en.svg)
 
-| Box | What is in it | How many things are in it |
+| Box | What is in it | How many things, counted as at school |
 |---|---|---:|
 | $0$ | nothing | 0 |
 | $1$ | box $0$ | 1 |
@@ -35,7 +35,7 @@ Oliver took a sheet of paper and wrote the plan for the whole street: *There is 
 
 ![Figure 2. Three streets that obey Oliver's plan. In the third one, the row behind has no first house, and it goes on in both directions.](figs/02-en.svg)
 
-In the ring, Euclid was back at house $0$ after three steps. In the loop, he never saw house $0$ again, but he passed house $1$ a second time, and then a third time. And in the last plan, he walked along the front row and never came to the row behind, although a smell of mice came from it.
+In the ring, Euclid was back at house $0$ after three steps. In the loop, he never saw house $0$ again, but he passed house $1$ a second time, and then a third time. In the third street, he walked along the front row and never came to the row behind, although a smell of mice came from it.
 
 Each street breaks one thing that we silently expect of the numbers. So the clerk of the works wrote down three rules, one against each street.
 
@@ -45,7 +45,7 @@ Each street breaks one thing that we silently expect of the numbers. So the cler
 | 2 | House $0$ is not the next house of any house | the ring: house $2$ leads to $0$ |
 | 3 | A collection that holds house $0$, and with each house also the next one, holds every house | the row behind: the front row is such a collection, and it is not everything |
 
-Rule 3 sounds strange at first, but we know it from the staircase of Chapter 7. If the first lamp burns, and each burning lamp lights the next one, then all lamps burn. The rule says that there are no other houses than those that this fire reaches. It is the rule of **induction**.
+Rule 3 sounds strange at first, but we know it from Chapter 7, where lamps stood on a staircase. If the first lamp burns, and each burning lamp lights the next one, then all lamps burn. The rule says that there are no other houses than those that this fire reaches. It is the rule of **induction**.
 
 None of the three can be left out. The loop keeps rules 2 and 3, the ring keeps rules 1 and 3, and the street with the row behind keeps rules 1 and 2. While the others drew, Alice wrote on the back of the delivery note:
 
@@ -70,10 +70,10 @@ None of the three can be left out. The loop keeps rules 2 and 3, the ring keeps 
 | The good street starts, and does not end,
 |     And no door comes up twice.
 | No secret row is round the bend,
-|     And so there are no mice.
+|     And not a trace of mice.
 :::
 
-## Is there a street with an end?
+## Will four houses do?
 
 The order did not say how many houses the city needs. Oliver proposed four. Four houses, one arrow from each of them, and all three rules: can you draw the arrows? *Try to keep all three rules at the same time, and guess first whether it can be done.*
 
@@ -85,15 +85,15 @@ On paper: write one number after each house, the house where its arrow ends. The
 
 It cannot be done, and the reason is short. Four houses have four arrows. By rule 1, the four arrows end at four different houses. By rule 2, none of them ends at house $0$. So four arrows need four different places, and there are only three places left: $1$, $2$ and $3$.
 
-![Figure 4. Four arrows, and three places where they may end. This is the case of the umbrellas in Chapter 10.](figs/04-en.svg)
+![Figure 4. Four arrows, and three places where they may end. With more arrows than places, two arrows must share a place, like the thirteen umbrellas in twelve stands of Chapter 10.](figs/04-en.svg)
 
-Nothing in this reason needs the number four. With ten houses there are ten arrows and nine places. So a street that keeps rules 1 and 2 never has a last house. The clerk of the works had ordered as many houses as one could want, and she got them with three rules on half a page.
+Nothing in this reason needs the number four. With ten houses there are ten arrows and nine places. Whatever number Oliver proposes, the places are one short. So a street that keeps rules 1 and 2 never has a finite number of houses. We call it endless.
 
-One thing she could not get from the rules. They say how such a street behaves. They do not say that there is one, with all its houses at once. She wrote on the order: "One endless street, received on trust." In this book we do the same. The study of sets takes it as one of its first assumptions, and says so openly.
+One thing she could not get from the rules. They say how such a street behaves. They do not say that there is one, with all its houses at once. She wrote on the order: "One endless street, received on trust." In this book we do the same. Set theory also has it among its first assumptions.
 
 ## The plates may be changed
 
-A painter had put the wrong plates on the houses: $0$, $2$, $4$, $6$ and so on. Must the street be pulled down? The first house has the plate $0$, and "next" now means two more on the plate. All three rules still hold. A street that starts with the plate $1$ keeps them too.
+A painter had put the wrong plates on the houses: $0$, $2$, $4$, $6$ and so on. Must the street be pulled down? The first house has the plate $0$, and "next" now means two more on the plate. All three rules still hold. Even a street that starts with the plate $1$ keeps them, if we read "house $0$" in the rules as "the first house".
 
 ![Figure 5. One street with three sets of plates. Each house has a next one, and the rules see no difference.](figs/05-en.svg)
 
@@ -101,7 +101,7 @@ So the rules do not care about plates or about what is in the boxes. They descri
 
 ## Bread for an endless street
 
-The builders needed bread. House $0$ was to get one loaf, and each next house twice as many as the house before. (The loaves are counted with the numbers from school. On the plain nobody has built "twice" yet.) An endless street would need an endless list, but two lines are enough: *House 0 gets 1. The next house gets double.*
+The builders needed bread. House $0$ was to get one loaf, and each next house twice as many as the house before. (The loaves too are counted as at school. On the plain nobody has built "twice" yet.) An endless street would need an endless list, but two lines are enough: *House 0 gets 1. The next house gets double.*
 
 | House | 0 | 1 | 2 | 3 | 4 |
 |---|---:|---:|---:|---:|---:|
@@ -115,11 +115,11 @@ On the ring, house $2$ gets 4 loaves, so its next house gets 8. But this is hous
 
 ## The road so far
 
-![Figure 7. What lies on what. The street lies on the box, the first house and the step. The recursion lies on all three rules.](figs/07-en.svg)
+![Figure 7. What lies on what. The street lies on the box, on the word "next" and on trust. The three rules say how it behaves, and the recursion needs all three of them.](figs/07-en.svg)
 
 In the evening the clerk of the works counted her materials: one empty box, and the word "next". Oliver walked along the new street from house $3$, and he stopped two doors further on, at house $5$. He said that he had just done $3+2$.
 
-She turned the delivery note over and read both sides. There was a "next" on it. There was no "plus".
+She turned the delivery note over and read both sides, and she did not find a "plus" on it.
 
 ::: {.verse}
 **The Delivery Note**
@@ -146,9 +146,9 @@ What is plus made of?
 >
 > **Recursion theorem.** Let $X$ be a set, $a$ an element of $X$, and $g\colon X\to X$ a function. Then exactly one function $f\colon\mathbb N\to X$ has $f(0)=a$ and $f(s(n))=g(f(n))$ for each $n$.
 
-How to read the signs: $\mathbb N$ is the set of the natural numbers, and in this book $0$ is one of them. Read $s(n)$ as "the next one after $n$". The sign $S\subset P$ says that each member of $S$ is in $P$, and $S$ may be all of $P$. In the bread rule, $a$ is $1$ and $g$ is "take the double", so $f(3)=8$.
+How to read the signs: $\mathbb N$ is the set of the natural numbers, and in this book $0$ is one of them. The letter $s$ stands for "successor", and $s(n)$ is read as "the next one after $n$". The line $s\colon P\to P$ says that $s$ takes a member of $P$ and gives a member of $P$ back. The sign $S\subset P$ says that each member of $S$ is in $P$, and $S$ may be all of $P$. In the bread rule, $a$ is $1$, $g$ is "take the double", and $f(n)$ is the number of loaves of house $n$, so $f(3)=8$.
 
-The boxes of the tale are one way to have such a system: $0$ is the empty set, and $s(n)$ is the set $n$ with the set $n$ itself as one more element. Rule 3 has a first use at once: each number is $0$ or a successor. The collection "house $0$ and all houses that are next to some house before" holds $0$, and with each house the next one. So it holds every house.
+The boxes of the tale are one way to have such a system: $0$ is the empty set, and $s(n)$ is the set $n$ with the set $n$ itself as one more element. Rule 3 has a first use at once: each number is $0$ or a successor. Collect house $0$ and all houses at which an arrow ends. This collection holds house $0$, and with each house also the next one, because an arrow ends there. So by rule 3 it holds every house.
 
 ## Alice's notebook
 
@@ -157,14 +157,14 @@ The boxes of the tale are one way to have such a system: $0$ is the empty set, a
 | Zero | The empty box | Start with something that needs no material |
 | Successor | The arrow to the next house | Make all the other numbers |
 | Three rules | The loop, the ring, the row behind | Forbid each wrong street |
-| No last house | Four arrows, three places | Know that the street is endless |
+| Never a finite number of houses | Four arrows, three places | Know that the street is endless |
 | Peano system | One street, other plates | Prove a thing once for all such streets |
 | Recursion | Two lines for the bread | Tell an endless street what to do |
 
 ## Think about it
 
 1. A street has only one house, and its arrow leads back to it. Which of the three rules does it break?
-2. Take the houses with the plates $1,2,3$ and so on, and call house $1$ the start. Now somebody builds a house $0$ in front of it, with an arrow to $1$, but the start is still $1$. Which rule breaks now?
+2. Take the houses with the plates $1,2,3$ and so on, and call house $1$ the start. Now somebody builds a house $0$ in front of it, with an arrow to $1$, but the start is still $1$. Which rules break now?
 3. House $0$ gets 5 loaves, and each next house gets 3 more than the house before. How many loaves does house $4$ get?
 
 ::: {.answers}
@@ -173,6 +173,6 @@ The boxes of the tale are one way to have such a system: $0$ is the empty set, a
 
 ## History notes
 
-**A booklet in Latin.** In 1889 Giuseppe Peano, who was born at Cuneo in Italy, published his rules for the natural numbers in a small book with the title *Arithmetices principia, nova methodo exposita*. That means "The principles of arithmetic, set out by a new method". He wrote it in Latin, and nobody has found a good practical reason for that. One scholar calls it perhaps the only romantic act in his scientific career. Later Peano went further and proposed a language of his own, which was Latin without its grammar. The last edition of his great collection of formulas was printed in it, and few people used the book. The rules for the numbers are still in use, and they bear his name.
+**A booklet in Latin.** In 1889 Giuseppe Peano, who was born at Cuneo in Italy, published his rules for the natural numbers in a small book with the title *Arithmetices principia, nova methodo exposita*. That means "The principles of arithmetic, set out by a new method". He wrote it in Latin. The biography that we used says that nobody has found a good reason for this, and it quotes a scholar who calls it perhaps the only romantic act in his scientific career. Later Peano went further and proposed a language of his own, which was Latin without its grammar. The last edition of his great collection of formulas was printed in it, and few people used the book. The rules for the numbers are still in use, under his name.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Giuseppe Peano", MacTutor History of Mathematics, University of St Andrews.*

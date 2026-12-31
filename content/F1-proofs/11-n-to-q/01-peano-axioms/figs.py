@@ -7,7 +7,7 @@ TEXT = {
                starts='four arrows start here', ends='and end here', no='rule 2', where='where?', plates=['plates 0, 1, 2, 3 ...', 'plates 0, 2, 4, 6 ...', 'plates 1, 2, 3, 4 ...'], nxt='next',
                good='the good street', ring='the ring', loaves='loaves', also='and also 8',
                planks=[[(150, 400, 'Recursion', 'two lines, one answer for each house')], [(60, 180, 'Rule 1', 'no shared next house'), (260, 180, 'Rule 2', '0 comes after nothing'), (460, 180, 'Rule 3', 'no other houses')],
-                       [(60, 580, 'One endless street', 'a first house, and always a next one')],
+                       [(60, 580, 'The street', 'a first house, and always a next one')],
                        [(60, 180, 'The empty box', 'our zero'), (260, 180, '"Next"', 'one step'), (460, 180, 'On trust', 'all houses at once')]],
                titles=['Four boxes with the numbers 0, 1, 2 and 3. Each of them holds all the boxes before it', 'Three wrong streets: a ring of three houses, a loop that comes back to house 1, and a street with a second row behind it',
                        'Four houses with the plates 0, 1, 2 and 3, and an arrow with a question mark under each', 'Four arrows start at four houses, and only three houses are free as ends',
@@ -17,12 +17,12 @@ TEXT = {
                starts='bốn mũi tên đi từ đây', ends='và dừng ở đây', no='quy tắc 2', where='đi đâu?', plates=['biển 0, 1, 2, 3 ...', 'biển 0, 2, 4, 6 ...', 'biển 1, 2, 3, 4 ...'], nxt='kế tiếp',
                good='con phố tốt', ring='phố vòng tròn', loaves='ổ bánh', also='và cả 8',
                planks=[[(150, 400, 'Định nghĩa đệ quy', 'hai dòng, mỗi nhà một câu trả lời')], [(60, 180, 'Quy tắc 1', 'không chung nhà kế tiếp'), (260, 180, 'Quy tắc 2', '0 không đứng sau ai'), (460, 180, 'Quy tắc 3', 'không còn nhà nào khác')],
-                       [(60, 580, 'Một con phố vô tận', 'một nhà đầu, và luôn có nhà kế tiếp')],
-                       [(60, 180, 'Chiếc hộp rỗng', 'số 0 của ta'), (260, 180, '"Kế tiếp"', 'một bước'), (460, 180, 'Nhận trước', 'có đủ mọi nhà cùng lúc')]],
+                       [(60, 580, 'Con phố', 'một nhà đầu, và luôn có nhà kế tiếp')],
+                       [(60, 180, 'Chiếc hộp rỗng', 'số 0 của ta'), (260, 180, '"Kế tiếp"', 'một bước'), (460, 180, 'Tạm tin', 'có đủ mọi nhà cùng lúc')]],
                titles=['Bốn chiếc hộp mang số 0, 1, 2, 3. Hộp nào cũng chứa mọi hộp đứng trước', 'Ba con phố hỏng: phố vòng tròn ba nhà, phố thòng lọng quay về nhà 1, và phố có thêm một dãy phía sau',
                        'Bốn ngôi nhà mang biển 0, 1, 2, 3, dưới mỗi nhà là một mũi tên có dấu hỏi', 'Bốn mũi tên đi từ bốn nhà, mà chỉ có ba nhà được làm chỗ dừng',
                        'Cùng một con phố vẽ ba lần, với biển 0, 1, 2, 3, rồi 0, 2, 4, 6, rồi 1, 2, 3, 4', 'Chia bánh trên con phố tốt: 1, 2, 4, 8, 16. Trên phố vòng tròn, nhà 0 nhận 1 ổ và cả 8 ổ',
-                       'Những tấm ván nằm trên nhau: hộp rỗng và kế tiếp, con phố, ba quy tắc, và định nghĩa đệ quy ở trên cùng']),
+                       'Những tấm ván xếp chồng lên nhau: hộp rỗng và kế tiếp, con phố, ba quy tắc, và định nghĩa đệ quy ở trên cùng']),
 }
 HUES = ['#fff', SAND, '#cfe0ee', '#f3d3b8']
 

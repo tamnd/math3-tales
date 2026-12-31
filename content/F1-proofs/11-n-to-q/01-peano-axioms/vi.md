@@ -1,7 +1,7 @@
 ---
 title: Không có gì, và cái kế tiếp
 form: 2
-quote: "Tôi đã giao đúng hẹn một chiếc hộp không có gì bên trong, không sứt mẻ, và tôi cần một chữ ký."
+quote: "Tôi đã giao một món chẳng có gì, đúng hẹn, còn nguyên vẹn, và tôi cần một chữ ký."
 by: "Bác đánh xe, trước cổng của bãi đất trống"
 ---
 
@@ -19,7 +19,7 @@ Bà đốc công cho lấy thêm một hộp mới, miễn là có người nói
 
 ![Hình 1. Bốn chiếc hộp, làm toàn bằng hộp. Mỗi hộp kế tiếp chứa bản sao của mọi hộp đứng trước.](figs/01-vi.svg)
 
-| Hộp | Bên trong có gì | Có mấy thứ bên trong |
+| Hộp | Bên trong có gì | Có mấy thứ, đếm như ở trường |
 |---|---|---:|
 | $0$ | không có gì | 0 |
 | $1$ | hộp $0$ | 1 |
@@ -27,7 +27,7 @@ Bà đốc công cho lấy thêm một hộp mới, miễn là có người nói
 | $3$ | hộp $0$, hộp $1$, hộp $2$ | 3 |
 | $4$ | hộp $0$, hộp $1$, hộp $2$, hộp $3$ | 4 |
 
-Vậy đây là một con số $3$, và Alice nói được nó làm bằng gì. Họ xếp các hộp thành một hàng trên bãi đất, lợp cho mỗi hộp một mái, và gọi chúng là nhà. Từ mỗi nhà, họ vẽ một mũi tên sang nhà kế tiếp. Nhà ở đầu nhọn của mũi tên mang **số liền sau** của nhà ở gốc mũi tên.
+Vậy đây là một con số $3$, và Alice nói được nó làm bằng gì. Họ xếp các hộp thành một hàng trên bãi đất, lợp cho mỗi hộp một mái, và gọi chúng là nhà. Từ mỗi nhà, họ vẽ một mũi tên sang nhà kế tiếp. Nhà ở đầu nhọn của mũi tên mang **số liền sau** của nhà ở gốc mũi tên. "Liền sau" chỉ là cách nói trong sách của hai chữ "kế tiếp".
 
 ## Ba con phố hỏng
 
@@ -45,7 +45,7 @@ Mỗi con phố làm hỏng một điều mà ta vẫn ngầm trông đợi ở 
 | 2 | Nhà số $0$ không phải là nhà kế tiếp của nhà nào | vòng tròn: nhà $2$ dẫn về nhà $0$ |
 | 3 | Một nhóm nhà có nhà số $0$, và hễ có một nhà thì có cả nhà kế tiếp, là nhóm gồm mọi nhà | dãy phía sau: dãy trước là một nhóm như thế mà chưa gồm mọi nhà |
 
-Quy tắc 3 thoạt nghe hơi lạ, nhưng ta đã gặp nó ở cầu thang của Chương 7. Nếu ngọn đèn đầu tiên cháy, và ngọn đèn nào cháy cũng thắp ngọn kế tiếp, thì mọi ngọn đèn đều cháy. Quy tắc này nói rằng ngoài những nhà mà ngọn lửa ấy đi tới, không còn nhà nào khác. Đó là quy tắc **quy nạp**.
+Quy tắc 3 thoạt nghe hơi lạ, nhưng ta đã gặp nó ở Chương 7, chỗ những ngọn đèn đặt dọc cầu thang. Nếu ngọn đèn đầu tiên cháy, và ngọn đèn nào cháy cũng thắp ngọn kế tiếp, thì mọi ngọn đèn đều cháy. Quy tắc này nói rằng ngoài những nhà mà ngọn lửa ấy đi tới, không còn nhà nào khác. Đó là quy tắc **quy nạp**.
 
 Không bỏ được quy tắc nào trong ba quy tắc. Thòng lọng giữ được quy tắc 2 và 3, vòng tròn giữ được quy tắc 1 và 3, còn con phố có dãy phía sau giữ được quy tắc 1 và 2. Trong lúc mọi người vẽ, Alice viết vào mặt sau tờ giấy giao hàng:
 
@@ -54,26 +54,26 @@ Không bỏ được quy tắc nào trong ba quy tắc. Thòng lọng giữ đư
 
 | Phố đầu cong một vòng,
 | Ba bước về nhà cũ.
-| Mèo ngồi xuống giữa đường,
-| Đi thế thì đi ngủ.
+| Mèo ta thấy mất công,
+| Nằm lăn ra đường ngủ.
 |
-| Phố hai trông đàng hoàng,
-| Một, hai, ba, ba cửa,
-| Rồi lại một, hai, ba,
-| Chẳng thấy cửa mới nữa.
+| Phố hai trông thẳng hàng,
+| Mèo đi qua vài cửa,
+| Một, hai, ba, rõ ràng,
+| Rồi một, hai, ba nữa.
 |
-| Phố ba giấu một dãy
-| Có chuột ở rất đông.
-| Mèo đi hoài dãy trước,
-| Hỏi tới nơi? Thưa không.
+| Phố ba có hai dãy,
+| Dãy sau chuột rất đông.
+| Mèo đi hoài, đi mãi,
+| Mỏi chân đành về không.
 |
-| Phố tốt dài vô tận,
-| Chẳng cửa nào lặp lại,
-| Chẳng có dãy khuất nào,
-| Nên chẳng chuột. Buồn mãi.
+| Phố tốt dài hun hút,
+| Mỗi cửa gặp một lần.
+| Không dãy sau, không chuột,
+| Mèo ngồi liếm bàn chân.
 :::
 
-## Có con phố nào có nhà cuối không?
+## Bốn nhà có đủ không?
 
 Tờ lệnh không ghi thành phố cần bao nhiêu nhà. Oliver đề nghị bốn nhà. Bốn nhà, mỗi nhà một mũi tên đi ra, và đủ cả ba quy tắc: bạn có vẽ được các mũi tên không? *Hãy thử giữ cả ba quy tắc cùng một lúc, và đoán trước xem có làm được không.*
 
@@ -85,15 +85,15 @@ Trên giấy: sau mỗi nhà, hãy ghi số của nhà mà mũi tên dừng lạ
 
 Không làm được, và lý do rất ngắn. Bốn nhà có bốn mũi tên. Theo quy tắc 1, bốn mũi tên dừng ở bốn nhà khác nhau. Theo quy tắc 2, không mũi tên nào dừng ở nhà số $0$. Vậy bốn mũi tên cần bốn chỗ khác nhau, mà chỉ còn ba chỗ: $1$, $2$ và $3$.
 
-![Hình 4. Bốn mũi tên mà chỉ có ba chỗ được dừng. Đây chính là chuyện những chiếc ô ở Chương 10.](figs/04-vi.svg)
+![Hình 4. Bốn mũi tên mà chỉ có ba chỗ được dừng. Mũi tên nhiều hơn chỗ thì phải có hai mũi tên chung một chỗ, như mười ba chiếc ô cắm vào mười hai giá ở Chương 10.](figs/04-vi.svg)
 
-Lý do ấy không cần tới con số bốn. Với mười nhà thì có mười mũi tên và chín chỗ. Vậy con phố nào giữ quy tắc 1 và 2 cũng không có nhà cuối cùng. Bà đốc công đặt bao nhiêu nhà cũng được, và bà có đủ, chỉ nhờ ba quy tắc viết trên nửa trang giấy.
+Lý do ấy không cần tới con số bốn. Với mười nhà thì có mười mũi tên và chín chỗ. Oliver đề nghị bao nhiêu nhà thì cũng thiếu đúng một chỗ. Vậy con phố nào giữ quy tắc 1 và 2 cũng không bao giờ chỉ có hữu hạn nhà. Ta gọi đó là phố vô tận.
 
-Có một điều mà bà không lấy ra được từ ba quy tắc. Chúng nói một con phố như thế phải ra sao. Chúng không nói rằng có một con phố như thế, với tất cả các nhà cùng một lúc. Bà ghi vào tờ lệnh: "Một con phố vô tận, nhận trước, chưa có lý do." Trong cuốn sách này ta cũng làm như vậy. Môn học về tập hợp nhận điều ấy làm một trong những giả thiết đầu tiên, và nói rõ là mình nhận.
+Có một điều mà bà không lấy ra được từ ba quy tắc. Chúng nói một con phố như thế phải ra sao. Chúng không hứa rằng thật có một con phố như thế, đủ mọi nhà ngay từ đầu. Bà ghi vào tờ lệnh: "Một con phố vô tận, tạm tin." Trong cuốn sách này ta cũng làm như vậy. Lý thuyết tập hợp cũng lấy điều ấy làm một trong những giả thiết đầu tiên.
 
 ## Thay biển số cũng được
 
-Bác thợ sơn treo nhầm biển lên các nhà: $0$, $2$, $4$, $6$ và cứ thế. Có phải phá phố đi không? Nhà đầu tiên mang biển $0$, và "kế tiếp" bây giờ nghĩa là số trên biển thêm hai. Cả ba quy tắc vẫn giữ nguyên. Một con phố bắt đầu bằng biển $1$ cũng giữ được cả ba.
+Bác thợ sơn treo nhầm biển lên các nhà: $0$, $2$, $4$, $6$ và cứ thế. Có phải phá phố đi không? Nhà đầu tiên mang biển $0$, và "kế tiếp" bây giờ nghĩa là số trên biển thêm hai. Cả ba quy tắc vẫn giữ nguyên. Cả con phố bắt đầu bằng biển $1$ cũng giữ được cả ba, miễn là ta hiểu "nhà số $0$" trong các quy tắc là "nhà đầu tiên".
 
 ![Hình 5. Một con phố với ba bộ biển số. Nhà nào cũng có nhà kế tiếp, và ba quy tắc không thấy có gì khác.](figs/05-vi.svg)
 
@@ -101,7 +101,7 @@ Vậy ba quy tắc không để ý đến biển số, cũng không để ý tro
 
 ## Bánh mì cho con phố vô tận
 
-Thợ xây cần bánh mì. Nhà số $0$ được một ổ, và mỗi nhà kế tiếp được gấp đôi nhà ngay trước. (Bánh mì đếm bằng những con số ở trường. Trên bãi đất chưa ai dựng được phép "gấp đôi".) Phố vô tận thì tưởng phải có tờ danh sách vô tận, vậy mà chỉ cần hai dòng: *Nhà 0 được 1. Nhà kế tiếp được gấp đôi.*
+Thợ xây cần bánh mì. Nhà số $0$ được một ổ, và mỗi nhà kế tiếp được gấp đôi nhà ngay trước. (Số bánh thì cũng đếm bằng những con số đã học ở trường. Trên bãi đất chưa ai dựng được phép "gấp đôi".) Phố vô tận thì tưởng phải có tờ danh sách vô tận, vậy mà chỉ cần hai dòng: *Nhà 0 được 1. Nhà kế tiếp được gấp đôi.*
 
 | Nhà | 0 | 1 | 2 | 3 | 4 |
 |---|---:|---:|---:|---:|---:|
@@ -111,25 +111,27 @@ Một quy tắc kiểu này gọi là **định nghĩa đệ quy**: nó nói lú
 
 ![Hình 6. Cũng hai dòng ấy, trên con phố tốt và trên phố vòng tròn. Phố vòng tròn đòi nhà số 0 vừa nhận 1 ổ vừa nhận 8 ổ.](figs/06-vi.svg)
 
-Ở phố vòng tròn, nhà $2$ được 4 ổ, nên nhà kế tiếp của nó được 8 ổ. Nhưng đó lại là nhà $0$, vốn đã có 1 ổ. Ở phố thòng lọng, nhà $1$ được 2 ổ theo nhà $0$, và được 16 ổ theo nhà $3$, vì nhà $3$ có 8 ổ. Còn ở dãy phía sau thì chẳng nhà nào được báo mình có bao nhiêu. Vậy lại cần đủ cả ba quy tắc. Chứng minh đầy đủ rằng mỗi nhà có một câu trả lời, và chỉ một, dùng cả ba quy tắc và tốn một trang giấy kiên nhẫn. Nó nằm ở Mục 11.1 của cuốn cẩm nang, còn ở đây ta tạm tin.
+Ở phố vòng tròn, nhà $2$ được 4 ổ, nên nhà kế tiếp của nó được 8 ổ. Nhưng đó lại là nhà $0$, vốn đã có 1 ổ. Ở phố thòng lọng, nhà $1$ được 2 ổ theo nhà $0$, và được 16 ổ theo nhà $3$, vì nhà $3$ có 8 ổ. Còn ở dãy phía sau thì chẳng nhà nào được báo mình có bao nhiêu. Vậy lại cần đủ cả ba quy tắc. Chứng minh đầy đủ rằng mỗi nhà có một câu trả lời, và chỉ một, dùng cả ba quy tắc, và cần cả một trang giấy với chút kiên nhẫn. Nó nằm ở Mục 11.1 của cuốn cẩm nang, còn ở đây ta tạm tin.
 
 ## Con đường đã đi
 
-![Hình 7. Cái gì nằm trên cái gì. Con phố nằm trên chiếc hộp, nhà đầu tiên và bước kế tiếp. Định nghĩa đệ quy nằm trên cả ba quy tắc.](figs/07-vi.svg)
+![Hình 7. Cái gì dựa trên cái gì. Con phố dựa trên chiếc hộp, hai chữ "kế tiếp" và một điều tạm tin. Ba quy tắc nói con phố ấy phải ra sao, và định nghĩa đệ quy cần đến cả ba.](figs/07-vi.svg)
 
 Buổi tối, bà đốc công kiểm lại vật liệu: một chiếc hộp rỗng và hai chữ "kế tiếp". Oliver đi dọc con phố mới, bắt đầu từ nhà số $3$, qua hai cửa nữa thì dừng ở nhà số $5$. Cậu bảo mình vừa làm phép tính $3+2$.
 
-Bà đốc công lật tờ giấy giao hàng, đọc cả hai mặt. Trên đó có chữ "kế tiếp". Không có chữ "cộng".
+Bà đốc công lật tờ giấy giao hàng, đọc cả hai mặt, và không tìm thấy chữ "cộng" nào.
 
 ::: {.verse}
 **Tờ giấy giao hàng**
 
-| Hộp này rỗng, đã ký rồi,
-| Thêm hai chữ "kế tiếp" ngồi một bên.
-| Phố dài nhận trước, ghi tên.
-| Tìm hoài dấu cộng: không trên giấy này.
-| Ai cần cộng, hãy ra tay
-| Dựng từ những thứ đang bày quanh ta.
+| Hộp này rỗng, đã ký tên,
+| Kèm từ "kế tiếp" viết bên lề này.
+| Phố không có cuối: từ nay
+| Ta đành tin tạm, ghi ngay rõ ràng.
+| Lật hai mặt giấy, tìm sang,
+| Tìm về chẳng thấy một hàng "cộng" đâu.
+| Ai cần cộng, hãy cùng nhau
+| Dựng từ những thứ ban đầu đã giao.
 :::
 
 Vậy phép cộng làm bằng gì?
@@ -146,9 +148,9 @@ Vậy phép cộng làm bằng gì?
 >
 > **Định lý đệ quy.** Cho tập hợp $X$, phần tử $a$ của $X$ và hàm $g\colon X\to X$. Khi đó có đúng một hàm $f\colon\mathbb N\to X$ thỏa mãn $f(0)=a$ và $f(s(n))=g(f(n))$ với mọi $n$.
 
-Cách đọc các ký hiệu: $\mathbb N$ là tập hợp các số tự nhiên, và trong cuốn sách này $0$ cũng là số tự nhiên. Đọc $s(n)$ là "số liền sau của $n$". Dấu $S\subset P$ nghĩa là phần tử nào của $S$ cũng nằm trong $P$, và $S$ có thể là cả $P$. Trong chuyện bánh mì, $a$ là $1$ và $g$ là "lấy gấp đôi", nên $f(3)=8$.
+Cách đọc các ký hiệu: $\mathbb N$ là tập hợp các số tự nhiên, và trong cuốn sách này $0$ cũng là số tự nhiên. Chữ $s$ lấy từ "successor", trong tiếng Anh nghĩa là "số liền sau", và $s(n)$ đọc là "số liền sau của $n$". Dòng $s\colon P\to P$ nghĩa là $s$ nhận một phần tử của $P$ và trả lại một phần tử của $P$. Dấu $S\subset P$ nghĩa là phần tử nào của $S$ cũng nằm trong $P$, và $S$ có thể là cả $P$. Trong chuyện bánh mì, $a$ là $1$, $g$ là "lấy gấp đôi", còn $f(n)$ là số ổ bánh của nhà $n$, nên $f(3)=8$.
 
-Những chiếc hộp trong truyện là một cách để có một hệ như thế: $0$ là tập rỗng, còn $s(n)$ là tập hợp $n$ thêm chính tập hợp $n$ làm một phần tử nữa. Quy tắc 3 dùng được ngay: mỗi số hoặc là $0$, hoặc là số liền sau của một số nào đó. Nhóm gồm nhà số $0$ và mọi nhà là nhà kế tiếp của một nhà khác có chứa nhà số $0$, và hễ chứa một nhà thì chứa nhà kế tiếp. Vậy nhóm ấy gồm mọi nhà.
+Những chiếc hộp trong truyện là một cách để có một hệ như thế: $0$ là tập rỗng, còn $s(n)$ là tập hợp $n$ thêm chính tập hợp $n$ làm một phần tử nữa. Quy tắc 3 dùng được ngay: mỗi số hoặc là $0$, hoặc là số liền sau của một số nào đó. Hãy gom nhà số $0$ và mọi nhà là nhà kế tiếp của một nhà nào đó. Nhóm ấy có nhà số $0$, và hễ có một nhà thì có cả nhà kế tiếp của nó. Vậy theo quy tắc 3, nhóm ấy gồm mọi nhà.
 
 ## Sổ tay của Alice
 
@@ -157,14 +159,14 @@ Những chiếc hộp trong truyện là một cách để có một hệ như t
 | Số 0 | Chiếc hộp rỗng | Bắt đầu bằng thứ không cần vật liệu |
 | Số liền sau | Mũi tên sang nhà kế tiếp | Làm ra mọi số còn lại |
 | Ba quy tắc | Thòng lọng, vòng tròn, dãy phía sau | Chặn từng con phố hỏng |
-| Không có nhà cuối | Bốn mũi tên, ba chỗ | Biết con phố là vô tận |
+| Số nhà không bao giờ hữu hạn | Bốn mũi tên, ba chỗ | Biết con phố là vô tận |
 | Hệ Peano | Một con phố, nhiều bộ biển số | Chứng minh một lần cho mọi phố như thế |
 | Định nghĩa đệ quy | Hai dòng chia bánh mì | Dặn được cả con phố vô tận |
 
 ## Thử nghĩ xem
 
 1. Một con phố chỉ có một nhà, và mũi tên của nhà ấy quay về chính nó. Con phố này làm hỏng quy tắc nào trong ba quy tắc?
-2. Lấy những nhà mang biển $1,2,3$ và cứ thế, với nhà $1$ là nhà đầu. Bây giờ có người xây thêm nhà $0$ ở phía trước, có mũi tên tới nhà $1$, nhưng nhà đầu vẫn là nhà $1$. Lần này hỏng quy tắc nào?
+2. Lấy những nhà mang biển $1,2,3$ và cứ thế, với nhà $1$ là nhà đầu. Bây giờ có người xây thêm nhà $0$ ở phía trước, có mũi tên tới nhà $1$, nhưng nhà đầu vẫn là nhà $1$. Lần này hỏng những quy tắc nào?
 3. Nhà số $0$ được 5 ổ bánh, và mỗi nhà kế tiếp được hơn nhà ngay trước 3 ổ. Nhà số $4$ được mấy ổ?
 
 ::: {.answers}
@@ -173,6 +175,6 @@ Những chiếc hộp trong truyện là một cách để có một hệ như t
 
 ## Ghi chú lịch sử
 
-**Một tập sách mỏng bằng tiếng Latin.** Năm 1889, Giuseppe Peano, sinh ở Cuneo nước Ý, công bố các quy tắc của số tự nhiên trong một cuốn sách nhỏ có tên *Arithmetices principia, nova methodo exposita*, nghĩa là "Các nguyên lý của số học, trình bày theo một phương pháp mới". Ông viết bằng tiếng Latin, và chưa ai tìm được một lý do thực tế nào nghe xuôi tai cho việc đó. Một học giả gọi đó có lẽ là việc làm lãng mạn duy nhất trong cả sự nghiệp khoa học của ông. Về sau Peano còn đi xa hơn và đề nghị một ngôn ngữ riêng, là tiếng Latin bỏ hết ngữ pháp. Bản in cuối cùng của bộ công thức đồ sộ của ông viết bằng ngôn ngữ ấy, và ít người dùng. Còn các quy tắc về số thì đến nay vẫn được dùng, và mang tên ông.
+**Một tập sách mỏng bằng tiếng Latin.** Năm 1889, Giuseppe Peano, sinh ở Cuneo nước Ý, công bố các quy tắc của số tự nhiên trong một cuốn sách nhỏ có tên *Arithmetices principia, nova methodo exposita*, nghĩa là "Các nguyên lý của số học, trình bày theo một phương pháp mới". Ông viết bằng tiếng Latin, và theo tiểu sử mà chúng tôi dùng, chưa ai tìm được lý do nào thỏa đáng cho việc đó. Tiểu sử ấy dẫn lời một học giả: có lẽ đây là việc làm lãng mạn duy nhất trong cả sự nghiệp khoa học của ông. Về sau Peano còn đi xa hơn và đề nghị một ngôn ngữ riêng, là tiếng Latin bỏ hết ngữ pháp. Bản in cuối cùng của bộ công thức đồ sộ của ông viết bằng ngôn ngữ ấy, và ít người dùng. Còn các quy tắc về số thì đến nay vẫn được dùng, và mang tên ông.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Giuseppe Peano", MacTutor History of Mathematics, Đại học St Andrews.*
