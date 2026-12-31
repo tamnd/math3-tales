@@ -15,15 +15,15 @@ She got out on the far bank and picked up a plank. But what stands on the far ba
 
 ## What a dry deck knows
 
-She found the first part of the answer in Ponver's logbook, which hung there on a nail. Each morning he writes down whether it rained in the night, and he is asleep in the night. He only looks out of the window at the deck. There is no roof over it, so one thing is sure: *if it rains, the deck gets wet.* On Tuesday the deck was dry. So he wrote: no rain.
+She found the first part of the answer in Ponver's logbook, which hung there on a nail. Each morning he writes down whether it rained in the night, but in the night he is asleep. He only looks out of the window at the deck. There is no roof over it, and after rain it stays wet until the morning. So one thing is sure: *if it rains, the deck is wet.* One morning the deck was dry. So he wrote: no rain.
 
 ::: {.verse}
 **The Dry Deck**
 
 | All night I slept, and did not peep
 |     To see if rain came by.
-| I know it did not. In my sleep?
-|     No, now. The deck is dry.
+| No need to lie awake and keep
+|     A watch: the deck is dry.
 |
 | A wet deck would have told me less,
 |     A wet deck tells a tale
@@ -33,26 +33,26 @@ She found the first part of the answer in Ponver's logbook, which hung there on 
 
 He had taken his sentence and walked through it from the back: *if the deck is dry, it did not rain.* Is that the same sentence or a new one? One can find out by asking what each of them forbids. A night can go in four ways.
 
-| The night | "If it rains, the deck gets wet" | "If the deck is dry, it did not rain" | "If the deck is wet, it rained" |
+| The night | "If it rains, the deck is wet" | "If the deck is dry, it did not rain" | "If the deck is wet, it rained" |
 |---|---|---|---|
 | Rain, wet deck | possible | possible | possible |
 | Rain, dry deck | **forbidden** | **forbidden** | possible |
 | No rain, wet deck | possible | possible | **forbidden** |
 | No rain, dry deck | possible | possible | possible |
 
-The first two sentences forbid the same night and no other: the night in which it rains and the deck stays dry. They allow the same and they forbid the same. So whoever has proved one of them has proved the other, without another nail. The second one is called the **contrapositive** of the first. One puts "not" before both halves and lets them change places.
+The first two sentences forbid the same night and no other: the night in which it rains and the deck stays dry. So whoever has proved one of them has proved the other, without another nail. The second one is called the **contrapositive** of the first. One puts "not" before both halves and lets them change places.
 
-The last column is another matter. It forbids a night that comes each Saturday, when Ponver washes the deck with a pail. "If the deck is wet, it rained" is the **converse**. It has the same words in the other order and without "not", and it can be false while the first sentence is true.
+The last column is another matter. It forbids a night that comes each week, because on Saturday evening Ponver washes the deck with a pail. "If the deck is wet, it rained" is the **converse**. It has the same words in the other order and without "not", and it can be false while the first sentence is true.
 
-![Figure 2. Four nights. Both honest sentences cross out the same one. The converse crosses out another one, and that one really happens.](figs/02-en.svg)
+![Figure 2. Four nights. The first two sentences cross out the same one. The converse crosses out another one, and that one really happens.](figs/02-en.svg)
 
 ## Beginning with "not"
 
-Now Alice knew what stands on the far bank. The order was: *if $n^2$ is even, then $n$ is even.* The near bank is "$n^2$ is even". The far bank is "$n$ is even". She may begin on the far side if she takes the *not* of it into her hand, and she must arrive at the *not* of the near side:
+Now Alice knew what stands on the far bank. The order was: *if $n^2$ is even, then $n$ is even.* The near bank is "$n^2$ is even". The far bank is "$n$ is even". She may begin on the far side with the *not* of what is written there. Then she must arrive at the *not* of what is written on the near side:
 
 *If $n$ is not even, then $n^2$ is not even.*
 
-Oliver shouted across that this was no help, because now there were two things that one did not have, and before there had been only one. But look at what lies in the hand. A square that is even is a smooth ball. A number $n$ that is not even is something one can take hold of, because $n$ is odd, and so $n=2k+1$. One can square that. They had even done it already, over the biscuits in 3.2: the square of an odd number is odd.
+Oliver shouted across that this was no help, because now there were two things that one did not have, and before there had been only one. But look at what one can do with them. From "$n^2$ is even" he had got only his root, as smooth as a ball. But a number $n$ that is not even is odd, and so $n=2k+1$, and one can square that. They had even done it already, over the biscuits in 3.2: the square of an odd number is odd.
 
 | Side $n$ | Tiles $n^2$ | Is $n^2$ even? | Is $n$ even? |
 |---:|---:|---|---|
@@ -69,9 +69,9 @@ The table is only for the eyes. The bridge is this, and it has three planks:
 2. The square of an odd number is odd (3.2). So $n^2$ is odd.
 3. So $n^2$ is not even.
 
-That is "if not Q, then not P", and it is the same sentence as "if P, then Q". So an even square has an even side, and the platform can be built. Ponver came over in the basket, which groaned, and he went along the three planks with his pencil. At the first one he stopped, and his lips moved. Then the bell rang for soup, and he forgot what he had wanted to say.
+That is "if not Q, then not P", and it is as good as "if P, then Q". This way is called a **proof by contrapositive**. So an even square has an even side, and the platform can be built. Ponver came over in the basket, which groaned, and he went along the three planks with his pencil. At the first one he stopped, and his lips moved. Then the bell rang for soup, and he forgot what he had wanted to say.
 
-![Figure 3. From the near bank there is nothing to hold. From the far bank there are three short planks.](figs/03-en.svg)
+![Figure 3. On each bank the upper line is the order, and the lower line is its "not". Alice starts on the right, so the planks are read from right to left.](figs/03-en.svg)
 
 ## A good bridge to the wrong place
 
@@ -83,7 +83,7 @@ and so $n^2$ is even. Each step is right. Ponver walked over it and it did not e
 
 Oliver had proved: *if $n$ is even, then $n^2$ is even.* That is the converse of the order. The builder of the platform knows that $n^2$ is even, and he stands at the other end. For him this bridge begins in the wrong place, and it goes only one way.
 
-It was a pity about the converse, but no waste. Here it is true as well, and now both directions were there: from $n$ to $n^2$ by Oliver, from $n^2$ to $n$ by Alice. When one has both, one may say "$n$ is even **if and only if** $n^2$ is even". It is short, and it always costs two bridges.
+But his bridge was not wasted. Here the converse is true as well, and now both directions were there: from $n$ to $n^2$ by Oliver, from $n^2$ to $n$ by Alice. When one has both, one may say "$n$ is even **if and only if** $n^2$ is even". It always costs two bridges.
 
 And in general one cannot trust the way back. If a number is a multiple of $4$, then it is even. The way back is false: $6$ is even, and it is not a multiple of $4$.
 
@@ -93,13 +93,13 @@ And in general one cannot trust the way back. If a number is a multiple of $4$, 
 
 In the afternoon there was a gap of $2$ metres to be spanned with two ropes, tied end to end. (The knot is so small that nobody counts it.) If the ropes reach across, then at least one of them must be $1$ metre long or longer. Everybody nods at that. But what does it lie on? Call the lengths $x$ and $y$. Given is $x+y\ge2$. Wanted is "$x\ge1$ or $y\ge1$".
 
-From the front there is no good beginning, since one does not even know which of the two ropes will be the long one. So go to the other side. What is the *not* of "$x\ge1$ or $y\ge1$"? Oliver said at once: "One of them is shorter than $1$ metre." It sounds right. But then take ropes of $0.5$ and $1.6$ metres. One of them is shorter than $1$, and still the wanted sentence is true, because the other one is long. A sentence and its "not" can never be true together. So this was not the "not".
+From the front there is no good beginning, since one does not even know which of the two ropes will be the long one. So go to the other side. What is the *not* of "$x\ge1$ or $y\ge1$"? Oliver said at once: "One of them is shorter than $1$ metre." It sounds right. But then take ropes of $0.5$ and $1.6$ metres. One of them is shorter than $1$, and still the wanted sentence is true, because the other one is long. Of a sentence and its "not", exactly one is true, never both and never neither. So this was not the "not".
 
 "At least one is long" fails only if *neither* is long. Under the "not" the word "or" has turned into "and":
 
 *Not ($x\ge1$ or $y\ge1$)* is the same as *$x<1$ and $y<1$.*
 
-This is a present, for now there are two things to hold instead of one. Both ropes are shorter than $1$ metre. Then together they are shorter than $1+1=2$ metres, so $x+y\ge2$ is false, and they do not reach across. That is the whole proof.
+So now there are two things to use instead of one. Both ropes are shorter than $1$ metre. Then together they are shorter than $1+1=2$ metres, so $x+y\ge2$ is false, and they do not reach across.
 
 ![Figure 5. If both ropes are shorter than 1 metre, a hole stays open. So if there is no hole, one of them is 1 metre or longer.](figs/05-en.svg)
 
@@ -109,9 +109,9 @@ When does one take the basket? Ponver has painted a small table on its side.
 |---|---|
 | The given thing gives no hold, as "$n^2$ is even" | "$n$ is odd" is an equation that one can use |
 | The goal has an "or" in it | Under "not" it becomes "and", and that gives two things |
-| The goal says "not" | On the other side the "not" goes away |
+| The goal says "not", as "$n$ is not even" | On the other side stands "$n$ is even", and that is an equation |
 
-It fails as a plan if the *not* of the goal is just as smooth as what was given. And it is no proof at all if one forgets one of the two "nots", or forgets to let the halves change places.
+It does not help if the *not* of the goal is just as hard to use as what was given. And it is no proof at all if one forgets one of the two "nots", or forgets to let the halves change places.
 
 ## The road so far
 
@@ -136,7 +136,7 @@ Near the toll house stood a square frame that wobbled, and its sides were exactl
 
 ## The mathematical secret
 
-> The **contrapositive** of "if P, then Q" is "if not Q, then not P". The two are equivalent: when one is true, the other is true. To prove the first, one may prove the second.
+> The **contrapositive** of "if P, then Q" is "if not Q, then not P". The two are **equivalent**: they are true together or false together. To prove the first, one may prove the second.
 >
 > $$(P\Rightarrow Q)\iff(\lnot Q\Rightarrow\lnot P)$$
 >
@@ -152,7 +152,9 @@ Three sentences look like relatives of "if P, then Q", and one of them is really
 |---|---|---|
 | If not Q, then not P | contrapositive | yes, always |
 | If Q, then P | converse | no, it needs its own proof |
-| If not P, then not Q | the contrapositive of the converse | no, it stands and falls with the converse |
+| If not P, then not Q | inverse | no, it is true only when the converse is true |
+
+For the rain the last one says: "if it does not rain, the deck is not wet." The Saturday with the pail makes it false, and the same Saturday makes the converse false. That is no accident, because the last one is the contrapositive of the converse.
 
 ## Alice's notebook
 
@@ -180,6 +182,6 @@ Three sentences look like relatives of "if P, then Q", and one of them is really
 
 *Source: Arthur Conan Doyle, "The Memoirs of Sherlock Holmes", Project Gutenberg, eBook 834.*
 
-**A tunnel from both ends.** On the Greek island of Samos there is a water tunnel from the sixth century BC. It is $1036$ metres long and goes through a hill of limestone. Two teams dug it, one from each side, and they met in the middle with only a small error. No text tells how the builders kept the direction, and people have argued about it for a long time. A bridge from the far side is laid in the same trust: what counts is that the two ends fit.
+**A tunnel from both ends.** On the Greek island of Samos there is a water tunnel from the sixth century BC. It is $1036$ metres long and goes through a hill of limestone. Two teams dug it, one from each side, and they met in the middle with only a small error. No text tells how the builders kept the direction, and people have argued about it for a long time.
 
 *Source: Tom M. Apostol, "The Tunnel of Samos", Engineering and Science, no. 1, 2004, California Institute of Technology.*

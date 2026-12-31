@@ -10,8 +10,8 @@ Stack, cliff, grass, ponver, PLANK, EDGE = (B[k] for k in ('Stack', 'cliff', 'gr
 
 TEXT = {
     'en': dict(
-        given='GIVEN', wanted='WANTED', p='n² is even', q='n is even', np='n² is not even', nq='n is not even',
-        nights=['rain, wet', 'rain, dry', 'no rain, wet', 'no rain, dry'], first='Rain ⇒ wet.  Dry ⇒ no rain.', conv='Wet ⇒ rain.',
+        given='GIVEN', wanted='WANTED', p='n² is even', q='n is even', np='not: n² is not even', nq='not: n is not even',
+        nights=['rain, wet', 'rain, dry', 'no rain, wet', 'no rain, dry'], first='Red: forbidden by "if rain, then wet" and by "if dry, then no rain"', conv='Grey: forbidden by "if wet, then rain", but it happens',
         steps=['n is odd', 'n² is odd', 'n² is not even'], hold='no hold', oliver="Oliver's bridge: n = 2k", alice="Alice's bridge: from the other side",
         gap='hole', short='shorter than 1 m', long='1 m or longer', two='2 metres',
         stack=[('If n² is even, then n is even', 'the order'), ('If n is not even, then n² is not even', 'three planks'), ('Contrapositive', 'both sentences forbid the same'), ('Odd times odd is odd', 'proved in 3.2'), ('The four nights', 'logic, Chapter 1')],
@@ -22,8 +22,8 @@ TEXT = {
                 'Above: two ropes shorter than 1 metre leave a hole. Below: a short and a long rope reach across',
                 'The order lies on the three planks and on the rule of the contrapositive. These lie on 3.2 and on the four nights']),
     'vi': dict(
-        given='ĐÃ CHO', wanted='CẦN CÓ', p='n² chẵn', q='n chẵn', np='n² không chẵn', nq='n không chẵn',
-        nights=['mưa, ướt', 'mưa, khô', 'không mưa, ướt', 'không mưa, khô'], first='Mưa ⇒ ướt.  Khô ⇒ không mưa.', conv='Ướt ⇒ mưa.',
+        given='ĐÃ CHO', wanted='CẦN CÓ', p='n² chẵn', q='n chẵn', np='phủ định: n² không chẵn', nq='phủ định: n không chẵn',
+        nights=['mưa, ướt', 'mưa, khô', 'không mưa, ướt', 'không mưa, khô'], first='Đỏ: bị cấm bởi "nếu mưa thì ướt" và bởi "nếu khô thì không mưa"', conv='Xám: bị cấm bởi "nếu ướt thì mưa", nhưng vẫn xảy ra',
         steps=['n lẻ', 'n² lẻ', 'n² không chẵn'], hold='không có chỗ nắm', oliver='Cầu của Oliver: n = 2k', alice='Cầu của Alice: từ bờ bên kia',
         gap='hở', short='ngắn hơn 1 m', long='từ 1 m trở lên', two='2 mét',
         stack=[('Nếu n² chẵn thì n chẵn', 'đơn đặt hàng'), ('Nếu n không chẵn thì n² không chẵn', 'ba tấm ván'), ('Mệnh đề phản đảo', 'hai câu cùng cấm một điều'), ('Lẻ nhân lẻ ra lẻ', 'đã chứng minh ở 3.2'), ('Bốn kiểu đêm', 'logic, Chương 1')],
@@ -84,26 +84,26 @@ def nights(s, t, num):
             c = '#c62828' if i == 1 else GREY
             s.line(x+10, 20, x+148, 136, c, 5)
             s.line(x+148, 20, x+10, 136, c, 5)
-    s.text(264, 194, t['first'], colour='#c62828', bold=True)
-    s.text(435+20, 194, t['conv'], at='start', colour='#5f6670', bold=True)
+    s.text(350, 192, t['first'], colour='#c62828', bold=True)
+    s.text(350, 218, t['conv'], colour='#5f6670', bold=True)
 
 
 def three(s, t, num):
-    cliff(s, 10, 130, 150, 120)
-    cliff(s, 540, 130, 150, 120, -1)
-    grass(s, 10, 158, 129)
-    grass(s, 542, 690, 129)
+    cliff(s, 10, 130, 200, 120)
+    cliff(s, 490, 130, 200, 120, -1)
+    grass(s, 10, 208, 129)
+    grass(s, 492, 690, 129)
     ball(s, 60, 106)
     s.text(14, 74, t['hold'], at='start', size=15, colour='#5f6670')
-    s.text(80, 166, t['p'], bold=True)
-    s.text(80, 196, t['np'], size=15)
-    s.text(620, 166, t['q'], bold=True)
-    s.text(620, 196, t['nq'], size=15)
+    s.text(100, 166, t['p'], bold=True)
+    s.text(100, 196, t['np'], size=15)
+    s.text(600, 166, t['q'], bold=True)
+    s.text(600, 196, t['nq'], size=15)
     for i, words in enumerate(t['steps'][::-1]):
-        x = 146+136*i
-        s.rect(x, 112, 134, 24, PLANK, EDGE, 2, r=3)
-        s.text(x+67, 130, f'{3-i}.  {words}', bold=True, size=15)
-    s.arrow(500, 92, 210, 92, ORANGE, 4, head=14)
+        x, w = ((180, 138), (320, 96), (418, 96))[i]
+        s.rect(x, 112, w, 24, PLANK, EDGE, 2, r=3)
+        s.text(x+w/2, 129, f'{3-i}. {words}', bold=True, size=14)
+    s.arrow(490, 92, 224, 92, ORANGE, 4, head=14)
     s.add(person('alice', 596, 128, .85, -1, 0))
 
 
@@ -152,7 +152,7 @@ def lies(s, t, num):
     p.draw()
 
 
-PICTURES = [(ferry, 282), (nights, 212), (three, 262), (one_way, 232), (ropes, 212), (lies, 290)]
+PICTURES = [(ferry, 282), (nights, 234), (three, 262), (one_way, 232), (ropes, 212), (lies, 290)]
 
 
 def draw(lang, t, num):
