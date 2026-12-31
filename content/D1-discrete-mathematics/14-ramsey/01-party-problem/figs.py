@@ -2,7 +2,7 @@
 from itertools import combinations
 from math import cos, pi, sin
 
-from sheet import BLUE, GREY, INK, PALE, Sheet, both
+from sheet import BLUE, GREY, INK, Sheet, both
 from sums import FIVE, RING5, RING6
 
 RED = '#c2362b'
@@ -11,7 +11,7 @@ TEXT = {
         know='know each other', strange='strangers', fears=['three who know each other', 'three strangers', 'harmless'], ring='red: a ring', star='blue: a star',
         both='both together', six=['a red ring of six', 'and two blue trios'], prof='professor', counts='{} red, {} blue', three=['at least three alike'],
         cases=['X and Y know each other:', 'nobody of the three knows another:'], trio=['a red trio with the professor', 'X, Y, Z are a blue trio'],
-        mixed='mixed corner', road=[('Six guests', '15 lines, two colours'), ('One guest', 'five lines'), ('Three lines alike', '5 = 2 + 2 + 1'),
+        mixed='mixed corner', road=[('Six guests', '15 lines, two colours'), ('One guest', 'five lines'), ('Three lines alike', '2 + 2 is only 4'),
                                     ('Look at three ends', 'X, Y and Z'), ('One line alike?', 'yes: a trio with him'), ('If not', 'X, Y, Z are a trio')],
         titles=['Three triangles: one with three full red lines, one with three dashed blue lines, and one with two red lines and one blue line',
                 'Five guests: a red ring, a blue star, and both in one plan', 'Six guests in a red ring, and the two blue triangles A C E and B D F',
@@ -19,9 +19,9 @@ TEXT = {
                 'A group of three with two red lines and one blue line. Two corners are marked', 'Six steps from six guests to a trio']),
     'vi': dict(
         know='quen nhau', strange='người lạ', fears=['ba người quen nhau', 'ba người lạ', 'vô hại'], ring='nét đỏ: một vòng', star='nét xanh: ngôi sao',
-        both='cả hai cùng lúc', six=['vòng đỏ sáu người', 'và hai bộ ba xanh'], prof='giáo sư', counts='{} đỏ, {} xanh', three=['ít nhất ba nét cùng màu'],
+        both='gộp cả hai', six=['vòng đỏ sáu người', 'và hai bộ ba xanh'], prof='giáo sư', counts='{} đỏ, {} xanh', three=['ít nhất ba nét cùng màu'],
         cases=['X và Y quen nhau:', 'trong ba người, không ai quen ai:'], trio=['bộ ba đỏ, có giáo sư', 'X, Y, Z là bộ ba xanh'],
-        mixed='góc lẫn màu', road=[('Sáu vị khách', '15 nét, hai màu'), ('Một vị khách', 'năm nét đi ra'), ('Ba nét cùng màu', '5 = 2 + 2 + 1'),
+        mixed='góc lẫn màu', road=[('Sáu vị khách', '15 nét, hai màu'), ('Một vị khách', 'năm nét đi ra'), ('Ba nét cùng màu', 'vì 2 + 2 mới là 4'),
                                    ('Nhìn ba đầu kia', 'X, Y và Z'), ('Có nét cùng màu?', 'có: bộ ba với ông'), ('Nếu không', 'X, Y, Z là bộ ba')],
         titles=['Ba tam giác: một có ba nét đỏ liền, một có ba nét xanh đứt, một có hai nét đỏ và một nét xanh',
                 'Năm vị khách: vòng đỏ, ngôi sao xanh, và cả hai trong một sơ đồ', 'Sáu vị khách trong vòng đỏ, và hai tam giác xanh A C E và B D F',
@@ -123,7 +123,7 @@ def cases(t):
             link(s, x, z, 0)
         else:
             for p, q in ((y, z), (x, z)):
-                s.line(*p, *q, PALE, 3)
+                s.line(*p, *q, GREY, 2.5, '2 6')
         s.dot(*f, INK, 14, 'F')
         for p, c in ((x, 'X'), (y, 'Y'), (z, 'Z')):
             s.dot(*p, INK, 14, c)

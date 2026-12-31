@@ -76,24 +76,24 @@ If none of them is red, then all three are blue. That is a blue trio, made of X,
 
 ![Figure 5. The two cases. On the left one of the three lines is red. On the right none of them is red. The grey lines may have either colour.](figs/05-en.svg)
 
-There is no third case. And if the three equal lines at the professor are blue, say the same two sentences with "red" and "blue" exchanged.
+There is no third case. And if the three lines of one colour at the professor are blue, go through the two cases once more and exchange the words "red" and "blue".
 
-Look at what the reason did not use. It did not use the names, or the ring, or anything about the professor except that five other people were at the table. So it is true for each of the 32 768 plans. The hostess had not been clumsy. There was no good list to be found. A larger party is no better, because any six of its guests have a trio among them already.
+The reason did not use the names or the ring. All that it used about the professor was that five other people were at the table. So it is true for each of the 32 768 plans. The hostess had not been clumsy. There was no good list to be found. A larger party is no better, because any six of its guests have a trio among them already.
 
 Alice wrote it on the back of a place card, with the greetings:
 
 ::: {.verse}
 **The Sixth Chair**
 
-| Five guests sat down around the lamp.
-|     Each knew just two beside,
-| And no one found three of a kind,
-|     However hard they tried.
+| Five guests had dinner by the lamp,
+|     And each of them knew two.
+| No three of them were of a kind.
+|     We tested it. It's true.
 |
-| Then came a sixth with hat and stick,
-|     And greeted, one by one,
-| The five of them in just two ways,
-|     For other ways he'd none.
+| Then came a sixth with hat and stick
+|     And greeted everyone.
+| Two greetings were all that he had.
+|     He used them, and was done.
 |
 | "How do you do?" or "You again!"
 |     Now sort the five in two.
@@ -114,7 +114,7 @@ Count the harmless groups. A group of three that is not a trio has two lines of 
 
 ![Figure 6. A harmless group of three always has two mixed corners.](figs/06-en.svg)
 
-How many mixed corners can one guest have? He has five lines, and each mixed corner takes one red and one blue line. With 2 red and 3 blue lines there are $2\cdot3=6$ such pairs. With 1 and 4 there are 4, and with 0 and 5 there are none. So one guest has at most 6 mixed corners, and six guests have at most $6\cdot6=36$. Each harmless group uses up two of them, so there are at most $36:2=18$ harmless groups. But six guests form 20 groups of three. At least two of the 20 are left, and those are trios.
+How many mixed corners can one guest have? He has five lines, and each mixed corner takes one red and one blue line. Take a guest with 2 red and 3 blue lines. Each of the 2 red lines makes a pair with each of the 3 blue lines, so there are $2\cdot3=6$ mixed corners. With 3 red and 2 blue lines it is $3\cdot2$, the same number. With 1 line of one colour and 4 of the other there are 4, and with 0 and 5 there are none. So one guest has at most 6 mixed corners, and six guests have at most $6\cdot6=36$. Each harmless group uses up two of them, so there are at most $\dfrac{36}2=18$ harmless groups. But six guests form 20 groups of three. At least two of the 20 are left, and those are trios.
 
 During the cheese the professor and the botanist discovered that they both collected moss. From then on they knew each other. Alice made one blue line red and looked at her drawing again. The two blue trios were gone. In their place there were two red ones: F, A, B and F, B, C.
 
@@ -126,7 +126,7 @@ The hostess took it well. If three of a kind cannot be avoided, she said, one mu
 
 ## The mathematical secret
 
-> Take $n$ points and join each two of them by one line. This is the **complete graph** $K_n$. It has $\dfrac{n(n-1)}2$ lines. Give each line one of two colours.
+> Take $n$ points and join each two of them by one line. This is the **complete graph** $K_n$. Each point has $n-1$ lines, and $n(n-1)$ counts each line twice, so there are $\dfrac{n(n-1)}2$ lines. Give each line one of two colours.
 >
 > **Definition.** A set of points is **monochromatic** if all lines between them have the same colour.
 >
@@ -155,7 +155,7 @@ How to read the signs: $K_n$ is the name of the complete graph with $n$ points, 
 3. The botanist knows the admiral from the newspaper, but the admiral has never heard of the botanist. The hostess decides to draw a red line only when both know each other, and a blue line for all other pairs. Is there still a trio at each table for six?
 
 ::: {.answers}
-**Answers.** 1. Look at the other five. If two of them are strangers, they make a blue trio with the hermit, and if no two of them are strangers, any three of them are a red trio. 2. No. If a guest knows three others, the two sentences about X, Y and Z find a trio, and it is the same if he is a stranger to three others. So each guest knows two and is a stranger to two. Each dot has two red lines, so the red lines make rings. A ring of three would be a trio, and five dots are too few for two rings, so there is one red ring of five. Each good plan for five is the plan of Figure 2 with other names. 3. Yes. The reason needs only that each pair has one of two colours. But blue no longer means "strangers". It means "not both".
+**Answers.** 1. Look at the other five. If two of them are strangers, they make a blue trio with the hermit, and if no two of them are strangers, any three of them are a red trio. 2. No. If a guest knows three others, the two cases with X, Y and Z give a trio, and it is the same if he is a stranger to three others. So each guest knows two and is a stranger to two. Each dot has two red lines, so the red lines make rings. A ring of three would be a trio, and five dots are too few for two rings, so there is one red ring of five. Each good plan for five is the plan of Figure 2 with other names. 3. Yes. The reason needs only that each pair has one of two colours. But blue no longer means "strangers". It means "not both".
 :::
 
 ## History notes

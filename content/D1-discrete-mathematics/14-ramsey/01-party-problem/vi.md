@@ -7,21 +7,21 @@ by: "Bà chủ nhà, lúc gấp khăn ăn"
 
 Bà chủ nhà có một chiếc bàn tròn, sáu chiếc ghế và hai nỗi sợ.
 
-Nỗi sợ thứ nhất là ba vị khách quen nhau cả ba. "Còn nhớ con dê trên chuyến phà không?" một người cất tiếng, và từ lúc ấy cho đến món tráng miệng, những người còn lại quanh bàn chẳng khác gì đồ gỗ. Nỗi sợ thứ hai là ba vị khách hoàn toàn xa lạ với nhau. Sự im lặng của họ bắt đầu từ món súp rồi loang ra khăn trải bàn như nước đổ. Hai người quen nhau thì vô hại, hai người lạ cũng thế. Phải đủ ba người cùng một kiểu mới làm hỏng được một buổi tối.
+Nỗi sợ thứ nhất là ba vị khách quen nhau cả ba. "Còn nhớ con dê trên chuyến phà không?" một người cất tiếng, và từ lúc ấy cho đến món tráng miệng, những người còn lại quanh bàn chẳng khác gì đồ gỗ. Nỗi sợ thứ hai là ba vị khách hoàn toàn xa lạ với nhau. Họ nín thinh từ món súp, rồi cái im lặng ấy loang ra khăn trải bàn như nước đổ. Hai người quen nhau thì vô hại, hai người lạ cũng thế. Phải đủ ba người cùng một kiểu mới làm hỏng được một buổi tối.
 
 Vì vậy thứ Năm nào bà cũng chỉ mời năm người, chọn lựa rất kỹ, còn chiếc ghế thứ sáu thì đứng sát tường để vắt áo. Rồi hôm thứ Hai có thư của giáo sư Abel. Thứ Năm này ông ghé qua thành phố, ông sẽ đến ăn tối, và xin đừng ai bày vẽ gì, vì món nào ông cũng ăn.
 
-Thế là sáu người. Bà chủ nhà mở sổ địa chỉ, cuốn sổ dày như ổ bánh mì, và bắt đầu thử hết nhóm khách này đến nhóm khách khác. Khi Alice và Oliver tới giúp bà lau dao dĩa, sàn nhà đã trắng những danh sách bị gạch chéo. Danh sách nào cũng có ba người cùng một kiểu. Bà đã lập bốn mươi danh sách. Bà vụng tính cả bốn mươi lần, hay vốn dĩ không có danh sách nào ổn?
+Thế là sáu người. Bà chủ nhà mở sổ địa chỉ, cuốn sổ dày như ổ bánh mì, và bắt đầu thử hết nhóm khách này đến nhóm khách khác. Khi Alice và Oliver tới giúp bà lau dao nĩa, sàn nhà đã trắng những danh sách bị gạch chéo. Danh sách nào cũng có ba người cùng một kiểu. Bà đã lập bốn mươi danh sách. Bà vụng tính cả bốn mươi lần, hay vốn dĩ không có danh sách nào ổn?
 
 ## Mỗi vị khách một dấu chấm
 
-Đổi chỗ ngồi thì không ích gì. Cả hai nỗi sợ đều không hỏi ai ngồi cạnh ai, mà hỏi ai quen ai. Bởi vậy cô bé Alice không vẽ ghế. Cô chấm mỗi vị khách một dấu chấm, rồi nối hai dấu chấm bất kỳ bằng một nét: nét đỏ liền nếu hai người quen nhau, nét xanh đứt nếu họ là người lạ. Ở đây đã quen thì quen cả hai chiều. Ông đô đốc quen cô nhạc công thì cô nhạc công cũng quen ông đô đốc.
+Đổi chỗ ngồi thì không ích gì. Bà sợ là sợ chuyện ai quen ai, còn ai ngồi cạnh ai thì chẳng hề gì. Bởi vậy Alice không vẽ ghế. Cô chấm mỗi vị khách một dấu chấm, rồi nối hai dấu chấm bất kỳ bằng một nét: nét đỏ liền nếu hai người quen nhau, nét xanh đứt nếu họ là người lạ. Ở đây đã quen thì quen cả hai chiều. Ông đô đốc quen cô nhạc công thì cô nhạc công cũng quen ông đô đốc.
 
 ![Hình 1. Hai nỗi sợ của bà chủ nhà, và một nhóm ba người vô hại. Nét đỏ liền nối những người quen nhau, nét xanh đứt nối những người lạ.](figs/01-vi.svg)
 
 Những dấu chấm và những nét nối làm thành một đồ thị, như ở Chương 9. Trong đồ thị, chấm đặt ở đâu trên giấy cũng được. Nếu hai chấm nào cũng có nét nối, ta có một **đồ thị đầy đủ**. Với sáu vị khách, đồ thị này có 15 nét: mỗi người trong 6 người có 5 nét, mà $6\cdot5=30$ thì đếm mỗi nét hai lần, mỗi đầu một lần.
 
-Một cách chọn màu cho tất cả các nét gọi là một **sơ đồ**. Ở Chương 13, người thợ sơn không được dùng một màu hai lần tại cùng một chấm. Ở đây không có luật ấy, và một vị khách quen biết rộng có thể có năm nét đỏ. Ba vị khách mà ba nét nối họ có cùng một màu thì gọi là một **bộ ba cùng màu**, đỏ hoặc xanh. Bà chủ nhà đi tìm một sơ đồ không có bộ ba cùng màu nào.
+Một cách chọn màu cho tất cả các nét gọi là một **sơ đồ**. Ở Chương 13, người thợ sơn không được dùng một màu hai lần tại cùng một chấm. Ở đây không có luật ấy, và một vị khách quen biết rộng có thể có năm nét đỏ. Ba vị khách mà ba nét nối họ có cùng một màu thì gọi là một **bộ ba cùng màu**, đỏ hoặc xanh. Các nhà toán học nói gọn hơn: nhóm ấy **đơn sắc**, nghĩa là chỉ có một màu. Bà chủ nhà đi tìm một sơ đồ không có bộ ba cùng màu nào.
 
 ## Năm vị khách tuần trước
 
@@ -37,7 +37,7 @@ Tối thứ Năm tuần trước thật dễ chịu. Khách gồm ông đô đ�
 
 ![Hình 2. Sơ đồ tối thứ Năm tuần trước. Các nét đỏ khép thành một vòng, các nét xanh làm thành một ngôi sao.](figs/02-vi.svg)
 
-Hãy đi theo nét đỏ: A, B, C, D, E rồi về A. Một bộ ba đỏ phải là một vòng nhỏ gồm ba nét đỏ. Nhưng mỗi người chỉ có hai nét đỏ, nên từ A chỉ còn cách đi hết cả vòng lớn, và đi năm bước vòng ấy mới khép lại. Bây giờ đi theo nét xanh: A, C, E, B, D rồi về A. Hóa ra ngôi sao cũng là một vòng năm bước. Vậy không có bộ ba cùng màu nào, dù đỏ hay xanh, và chẳng ai phải kiểm tra từng nhóm ba người.
+Hãy đi theo nét đỏ: A, B, C, D, E rồi về A. Một bộ ba đỏ phải là một vòng nhỏ gồm ba nét đỏ. Nhưng mỗi người chỉ có hai nét đỏ, nên từ A chỉ còn cách đi hết cả vòng lớn, và đi năm bước vòng ấy mới khép lại. Bây giờ đi theo nét xanh: A, C, E, B, D rồi về A. Hóa ra ngôi sao cũng là một vòng năm bước. Thế là không có bộ ba cùng màu nào, dù đỏ hay xanh, và chẳng ai phải kiểm tra từng nhóm ba người.
 
 Với năm vị khách thì tránh được. Muốn chứng tỏ điều đó, một sơ đồ là đủ.
 
@@ -57,9 +57,9 @@ sơ đồ. Cứ mười giây xem một sơ đồ thì cũng mất hơn chín m�
 
 ## Một vị khách và năm nét
 
-Bà chủ nhà đành thôi, mời lại đúng năm người tuần trước, thêm giáo sư. Ông đến sớm, treo mũ lên chiếc ghế thứ sáu rồi đi một vòng chào mọi người. Ông chỉ có hai câu chào. Gặp người quen, ông nói: "Lại là anh à!" Gặp người lạ, ông nói: "Hân hạnh."
+Bà chủ nhà đành thôi, mời lại đúng năm người tuần trước, thêm giáo sư. Ông đến sớm, treo mũ lên chiếc ghế thứ sáu rồi đi một vòng chào mọi người. Ông chỉ có hai câu chào. Gặp người quen, ông nói: "Lại gặp nhau rồi!" Gặp người lạ, ông nói: "Hân hạnh."
 
-Alice đứng sững, tay còn cầm chiếc dĩa. Có năm người để chào mà chỉ có hai câu. Nếu mỗi câu dùng nhiều nhất hai lần thì chào được nhiều nhất bốn người. Vậy có một câu được dùng ít nhất ba lần. Đó chính là nguyên lý Dirichlet, hay nguyên lý chuồng bồ câu, ở Chương 4, chỉ khác là hai câu chào thay cho hai cái chuồng.
+Alice đứng sững, tay còn cầm chiếc nĩa. Có năm người để chào mà chỉ có hai câu. Nếu mỗi câu dùng nhiều nhất hai lần thì chào được nhiều nhất bốn người. Vì thế có một câu được dùng ít nhất ba lần. Đó chính là nguyên lý Dirichlet, hay nguyên lý chuồng bồ câu, ở Chương 4, chỉ khác là hai câu chào thay cho hai cái chuồng.
 
 | Số người giáo sư quen | 0 | 1 | 2 | 3 | 4 | 5 |
 |---|---|---|---|---|---|---|
@@ -76,9 +76,9 @@ Nếu không có nét đỏ nào thì cả ba nét đều xanh. Đó là một b
 
 ![Hình 5. Hai trường hợp. Bên trái, một trong ba nét là đỏ. Bên phải, không nét nào đỏ. Nét xám thì màu nào cũng được.](figs/05-vi.svg)
 
-Không có trường hợp thứ ba. Còn nếu ba nét cùng màu ở chỗ giáo sư là nét xanh, ta đọc lại đúng hai câu trên và đổi "đỏ" với "xanh" cho nhau.
+Không có trường hợp thứ ba. Còn nếu ba nét cùng màu ở chỗ giáo sư là nét xanh, ta đi lại đúng hai trường hợp trên và đổi "đỏ" với "xanh" cho nhau.
 
-Hãy để ý lý lẽ này đã không cần tới những gì. Không cần tên khách, không cần cái vòng, cũng không cần biết gì về giáo sư, ngoài việc quanh bàn còn năm người khác. Vì thế lý lẽ này đúng cho cả 32 768 sơ đồ. Bà chủ nhà không hề vụng tính. Vốn dĩ không có danh sách nào ổn. Mời đông hơn cũng vậy thôi, vì cứ lấy sáu người bất kỳ trong số khách là đã có một bộ ba cùng màu rồi.
+Lý lẽ này cần rất ít thứ. Không cần tên khách, không cần cái vòng, và về giáo sư thì chỉ cần biết quanh bàn còn năm người khác. Vì thế lý lẽ này đúng cho cả 32 768 sơ đồ. Bà chủ nhà không hề vụng tính. Vốn dĩ không có danh sách nào ổn. Mời đông hơn cũng vậy thôi, vì cứ lấy sáu người bất kỳ trong số khách là đã có một bộ ba cùng màu rồi.
 
 Alice chép lại chuyện ấy ra sau một tấm thiếp ghi tên khách:
 
@@ -86,28 +86,26 @@ Alice chép lại chuyện ấy ra sau một tấm thiếp ghi tên khách:
 **Chiếc ghế thứ sáu**
 
 | Năm người quây một ngọn đèn,
-| Quanh bàn, ai cũng chỉ quen hai người.
+|     Quanh bàn, ai cũng chỉ quen hai người.
 | Thêm người thứ sáu đến chơi,
-| Năm người chào đủ, chẳng rời một ai.
-| Gặp người quen, nói dông dài,
-| Gặp người lạ, chỉ đôi bài xã giao.
-| Hai bên, chỗ thấp chỗ cao,
-| Bên nhiều ít nhất thế nào cũng ba.
-| Cặp nào giống khách kia, ta
-| Ghép thêm khách ấy, thành ba một màu.
-| Ba đôi chẳng giống khách đâu,
-| Thì ba người ấy với nhau một lòng.
+|     Năm người chào đủ, chẳng rời một ai.
+| Lời chào vỏn vẹn có hai,
+|     Năm lần, ắt có một bài lặp ba.
+| Nếu trong ba, cặp nào mà
+|     Chào nhau cũng vậy, khách là thứ ba.
+| Bằng không, chẳng phải đi xa:
+|     Ba người ấy đã thành ba cùng màu.
 :::
 
 ## Có giấu được bộ ba ấy không?
 
 Oliver vẫn chưa chịu. Cậu nghĩ: đã phải có một bộ ba cùng màu thì cứ cho có một, rồi xếp cả ba ngồi cạnh cửa bếp. Nhưng tối hôm ấy lại có tới hai, vì hóa ra giáo sư chỉ quen ông đô đốc và cô nhạc công. Đó là xui xẻo, hay lúc nào cũng thế?
 
-Ta đếm những nhóm vô hại. Một nhóm ba người mà không cùng màu thì có hai nét màu này và một nét màu kia. Vì thế ở đúng hai trong ba người có hai nét khác màu gặp nhau. Mỗi chỗ gặp như vậy ta gọi là một **góc lẫn màu**.
+Ta đếm những nhóm vô hại. Một nhóm ba người mà không cùng màu thì có hai nét màu này và một nét màu kia. Vì thế trong ba người có đúng hai người mà hai nét của họ khác màu nhau. Chỗ hai nét khác màu gặp nhau như vậy ta gọi là một **góc lẫn màu**.
 
 ![Hình 6. Nhóm ba người vô hại nào cũng có đúng hai góc lẫn màu.](figs/06-vi.svg)
 
-Mỗi vị khách có được bao nhiêu góc lẫn màu? Người ấy có năm nét, và mỗi góc lẫn màu ghép một nét đỏ với một nét xanh. Có 2 nét đỏ và 3 nét xanh thì ghép được $2\cdot3=6$ cặp. Có 1 và 4 thì được 4 cặp, có 0 và 5 thì chẳng được cặp nào. Vậy mỗi người có nhiều nhất 6 góc, và sáu người có nhiều nhất $6\cdot6=36$ góc. Mỗi nhóm vô hại dùng hết hai góc, nên có nhiều nhất $36:2=18$ nhóm vô hại. Mà sáu người thì lập được 20 nhóm ba. Trong 20 nhóm ấy còn lại ít nhất hai, và đó là những bộ ba cùng màu.
+Mỗi vị khách có được bao nhiêu góc lẫn màu? Người ấy có năm nét, và mỗi góc lẫn màu ghép một nét đỏ với một nét xanh. Chẳng hạn người ấy có 2 nét đỏ và 3 nét xanh. Mỗi nét trong 2 nét đỏ ghép được với từng nét trong 3 nét xanh, nên có $2\cdot3=6$ góc. Có 3 nét đỏ và 2 nét xanh thì được $3\cdot2$, cũng là 6. Có 1 nét màu này và 4 nét màu kia thì được 4 góc, có 0 và 5 thì chẳng được góc nào. Như vậy mỗi người có nhiều nhất 6 góc, và sáu người có nhiều nhất $6\cdot6=36$ góc. Mỗi nhóm vô hại dùng hết hai góc, nên có nhiều nhất $\dfrac{36}2=18$ nhóm vô hại. Mà sáu người thì lập được 20 nhóm ba. Trong 20 nhóm ấy còn lại ít nhất hai, và đó là những bộ ba cùng màu.
 
 Đến món tráng miệng, giáo sư và nhà thực vật học phát hiện ra rằng cả hai cùng sưu tầm rêu. Từ lúc đó họ quen nhau. Alice đổi một nét xanh thành nét đỏ rồi nhìn lại hình vẽ. Hai bộ ba xanh đã biến mất. Thế chỗ chúng là hai bộ ba đỏ: F, A, B và F, B, C.
 
@@ -115,15 +113,15 @@ Mỗi vị khách có được bao nhiêu góc lẫn màu? Người ấy có nă
 
 ![Hình 7. Vì sao sáu vị khách là đủ.](figs/07-vi.svg)
 
-Bà chủ nhà đón nhận tin này khá bình thản. Đã không tránh được ba người cùng một kiểu, bà nói, thì phải tập sống chung với ba người. Bà nâng nỗi sợ của mình lên một bậc. Từ nay bà chỉ sợ bốn người quen nhau cả bốn, và bốn người hoàn toàn xa lạ với nhau. Vậy bà được mời đến bao nhiêu người, trước khi chuyện ấy cũng thành chắc chắn? Đó là câu chuyện tiếp theo.
+Bà chủ nhà đón nhận tin này khá bình thản. Đã không tránh được ba người cùng một kiểu, bà nói, thì phải tập sống chung với ba người. Từ nay bà chỉ còn sợ bốn người quen nhau cả bốn, hoặc bốn người hoàn toàn xa lạ với nhau. Bà được mời đến bao nhiêu người, trước khi chuyện ấy cũng thành chắc chắn? Đó là câu chuyện tiếp theo.
 
 ## Bí mật toán học
 
-> Lấy $n$ điểm và nối hai điểm bất kỳ bằng một cạnh. Đó là **đồ thị đầy đủ** $K_n$. Đồ thị này có $\dfrac{n(n-1)}2$ cạnh. Tô mỗi cạnh bằng một trong hai màu.
+> Lấy $n$ đỉnh và nối hai đỉnh bất kỳ bằng một cạnh. Đó là **đồ thị đầy đủ** $K_n$. Mỗi đỉnh có $n-1$ cạnh, mà $n(n-1)$ thì đếm mỗi cạnh hai lần, nên có $\dfrac{n(n-1)}2$ cạnh. Tô mỗi cạnh bằng một trong hai màu.
 >
-> **Định nghĩa.** Một tập hợp điểm gọi là **cùng một màu** nếu mọi cạnh nối các điểm ấy với nhau có cùng một màu.
+> **Định nghĩa.** Một tập hợp đỉnh gọi là **đơn sắc** nếu mọi cạnh nối các đỉnh ấy với nhau có cùng một màu.
 >
-> **Định lý.** Với mọi cách tô màu các cạnh của $K_6$ bằng hai màu, luôn có ba điểm cùng một màu. Với $K_5$ thì có một cách tô không có ba điểm như thế.
+> **Định lý.** Với mọi cách tô màu các cạnh của $K_6$ bằng hai màu, luôn có một nhóm ba đỉnh đơn sắc. Với $K_5$ thì có một cách tô không có nhóm nào như thế.
 >
 > **Chứng minh.** Từ một đỉnh $v$ của $K_6$ có 5 cạnh đi ra, và ít nhất 3 cạnh cùng màu, chẳng hạn màu đỏ. Gọi $x$, $y$, $z$ là các đầu kia. Nếu trong các cạnh nối $x$, $y$, $z$ có một cạnh đỏ thì hai đầu của cạnh ấy cùng với $v$ là một bộ ba đỏ. Nếu không, $x$, $y$, $z$ là một bộ ba xanh. Với $K_5$, ta tô đỏ một chu trình qua năm đỉnh và tô xanh các cạnh còn lại.
 >
@@ -148,7 +146,7 @@ Cách đọc các ký hiệu: $K_n$ là tên của đồ thị đầy đủ có 
 3. Nhà thực vật học biết ông đô đốc qua báo, còn ông đô đốc chưa từng nghe tên nhà thực vật học. Bà chủ nhà quyết định chỉ vẽ nét đỏ khi cả hai biết nhau, còn mọi cặp khác thì vẽ nét xanh. Bàn sáu người có còn luôn có bộ ba cùng màu không?
 
 ::: {.answers}
-**Lời giải.** 1. Nhìn vào năm người còn lại. Nếu trong đó có hai người lạ nhau thì họ và ông ẩn sĩ là một bộ ba xanh. Nếu không, năm người ấy quen nhau cả, và ba người bất kỳ trong họ là một bộ ba đỏ. 2. Không. Nếu một người quen ba người khác thì hai câu nói về X, Y, Z tìm ra ngay một bộ ba cùng màu, và nếu người ấy lạ với ba người khác thì cũng vậy. Vậy mỗi người quen đúng hai người và lạ đúng hai người. Mỗi chấm có hai nét đỏ, nên các nét đỏ khép thành vòng. Vòng ba nét là một bộ ba đỏ, còn năm chấm thì không đủ cho hai vòng, nên chỉ có một vòng đỏ gồm năm nét. Mọi sơ đồ tốt cho năm người đều là sơ đồ ở Hình 2 với tên khách đổi đi. 3. Vẫn luôn có. Lý lẽ chỉ cần mỗi cặp mang một trong hai màu. Nhưng nét xanh bây giờ không còn nghĩa là "người lạ", mà nghĩa là "không phải cả hai đều biết nhau".
+**Lời giải.** 1. Nhìn vào năm người còn lại. Nếu trong đó có hai người lạ nhau thì họ và ông ẩn sĩ là một bộ ba xanh. Nếu không, năm người ấy quen nhau cả, và ba người bất kỳ trong họ là một bộ ba đỏ. 2. Không. Nếu một người quen ba người khác thì hai trường hợp với X, Y, Z cho ngay một bộ ba cùng màu, và nếu người ấy lạ với ba người khác thì cũng vậy. Do đó mỗi người quen đúng hai người và lạ đúng hai người. Mỗi chấm có hai nét đỏ, nên các nét đỏ khép thành vòng. Vòng ba nét là một bộ ba đỏ, còn năm chấm thì không đủ cho hai vòng, nên chỉ có một vòng đỏ gồm năm nét. Mọi sơ đồ tốt cho năm người đều là sơ đồ ở Hình 2 với tên khách đổi đi. 3. Vẫn luôn có. Lý lẽ chỉ cần mỗi cặp mang một trong hai màu. Nhưng nét xanh bây giờ không còn nghĩa là "người lạ", mà nghĩa là "không phải cả hai đều biết nhau".
 :::
 
 ## Ghi chú lịch sử
