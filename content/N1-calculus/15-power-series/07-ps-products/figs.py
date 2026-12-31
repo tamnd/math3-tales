@@ -3,14 +3,14 @@ from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
 from sums import EDGE, RABBITS
 
 TEXT = {
-    'en': dict(spans='height, spans', first='wicks of the first lamp', second='wicks of the second lamp', line='line {}', wide='width 2', high='height 2', triangle='slanted lines 0 to N', rest='between them', upto='up to N', half='N/2',
+    'en': dict(spans='height, spans', first='wicks of the first lamp', second='wicks of the second lamp', line='line {}', wide='width 2', high='height 2', triangle='slanted lines 0 to N', rest='panes left over', upto='up to N', half='N/2',
                curve='the rabbit lamp', after='after wick {}', lamp='the lamp 1 − x', undo='the lamp 1/(1 − x)', product='their product',
                road=[('Pairs of wicks', 'an endless table'), ('Slanted lines', 'one power on each line'), ('The product', 'up to the smaller radius'), ('The fraction 1/g', 'line 0 gives 1, the others 0'), ('The rabbits', '1, 1, 2, 3, 5, 8, 13')],
                titles=['A square window cut into panes', 'A table of pairs with slanted lines', 'The square of the first wicks and the triangle in it', 'The curve 1/(1 − x − x²) and its first wicks', 'Two curves whose product is 1', 'From the table of pairs to products and fractions']),
-    'vi': dict(spans='độ cao, gang', first='các sợi của đèn thứ nhất', second='các sợi của đèn thứ hai', line='đường số {}', wide='rộng 2', high='cao 2', triangle='đường chéo 0 đến N', rest='phần ở giữa', upto='đến N', half='N/2',
+    'vi': dict(spans='độ cao, gang', first='các sợi của đèn thứ nhất', second='các sợi của đèn thứ hai', line='đường số {}', wide='rộng 2', high='cao 2', triangle='đường xiên 0 đến N', rest='phần dôi ra', upto='đến N', half='N/2',
                curve='đèn thỏ', after='sau sợi số {}', lamp='đèn 1 − x', undo='đèn 1/(1 − x)', product='tích của chúng',
-               road=[('Các cặp sợi bấc', 'một bảng vô hạn'), ('Các đường chéo', 'mỗi đường một lũy thừa'), ('Tích', 'đến bán kính nhỏ hơn'), ('Phân số 1/g', 'đường 0 cho 1, còn lại 0'), ('Đàn thỏ', '1, 1, 2, 3, 5, 8, 13')],
-               titles=['Cửa sổ vuông chia thành ô kính', 'Bảng các cặp và các đường chéo', 'Hình vuông của các sợi đầu và tam giác bên trong', 'Đường cong 1/(1 − x − x²) và vài sợi bấc đầu', 'Hai đường cong có tích bằng 1', 'Từ bảng các cặp đến tích và phân số']),
+               road=[('Các cặp sợi bấc', 'một bảng vô hạn'), ('Các đường xiên', 'mỗi đường một lũy thừa'), ('Tích', 'đến bán kính nhỏ hơn'), ('Phân số 1/g', 'đường 0 cho 1, còn lại 0'), ('Đàn thỏ', '1, 1, 2, 3, 5, 8, 13')],
+               titles=['Cửa sổ vuông chia thành ô kính', 'Bảng các cặp và các đường xiên', 'Hình vuông của các sợi đầu và tam giác bên trong', 'Đường cong 1/(1 − x − x²) và vài sợi bấc đầu', 'Hai đường cong có tích bằng 1', 'Từ bảng các cặp đến tích và phân số']),
 }
 SHADES = [(BLUE, .55), (ORANGE, .55), (GREY, .45), (BLUE, .25), (ORANGE, .25), (GREY, .2), (BLUE, .12), (ORANGE, .12), (GREY, .1)]
 NAMES = ['1', '1/2', '1/4', '1/8']
@@ -42,20 +42,23 @@ def slants(t, num):
     s = Sheet(700, 340)
     x0, y0, w, h = 130, 262, 84, 46
     for n in range(5):
-        s.line(x0 + (n + .32) * w, y0 + .3 * h, x0 - .32 * w, y0 - (n + .3) * h, PALE if n != 3 else ORANGE, 24)
+        ends = [(x0 + (n + .32) * w, y0 + .3 * h), (x0 - .32 * w, y0 - (n + .3) * h)]
+        s.poly([(x + dx, y + dy) for (x, y), side in zip(ends, (1, -1), strict=True) for dx, dy in ((8 * side, -15 * side), (-8 * side, 15 * side))], ORANGE if n == 3 else GREY, opacity=.3 if n == 3 else .13)
     for i in range(6):
         for j in range(5):
-            on = i + j == 3
-            s.text(x0 + i * w, y0 - j * h + 6, 'a' + '₀₁₂₃₄₅'[i] + 'b' + '₀₁₂₃₄₅'[j], INK if i + j <= 4 else GREY, size=16, bold=on)
+            on, colour = i + j == 3, INK if i + j <= 4 else GREY
+            for dx, dy, sign, size in ((-14, 6, 'a', 20), (-4, 11, i, 14), (7, 6, 'b', 20), (17, 11, j, 14)):
+                s.text(x0 + i * w + dx, y0 - j * h + dy, sign, colour, size=size, bold=on)
     for i in range(6):
         s.text(x0 + i * w, y0 + 40, i, size=14)
     for j in range(5):
         s.text(x0 - 58, y0 - j * h + 5, j, size=14)
     s.text(x0 + 2.5 * w, y0 + 64, t['first'], size=15)
     s.text(14, 28, t['second'], at='start', size=15)
-    s.text(x0 + 5.5 * w, y0 - 3 * h, '…', size=22)
-    s.text(x0 + 5.5 * w, y0 + 6, '…', size=22)
-    s.text(x0 + 5.5 * w - 6, y0 - 1.5 * h + 6, t['line'].format(3), ORANGE, 'start', 16, True)
+    s.text(x0 - 58 + 3.9 * w, 28, t['line'].format(3), ORANGE, 'start', 16, True)
+    for j in range(5):
+        for d in (-7, 0, 7):
+            s.dot(x0 + 5.55 * w + d, y0 - j * h, GREY, 1.8)
     return s
 
 
@@ -95,8 +98,8 @@ def rabbits(t, num):
         s.curve([(x0 + k / 200 * u, y0 - float(sum(RABBITS[n] * (k / 200) ** n for n in range(last + 1))) * h) for k in range(-118, 166) if sum(RABBITS[n] * (k / 200) ** n for n in range(last + 1)) < 6.2], ORANGE, 1.8)
     s.curve([(x0 + k / 200 * u, y0 - h / (1 - k / 200 - (k / 200) ** 2)) for k in range(-118, 107)], BLUE, 3.5)
     s.text(x0 + .43 * u, y0 - 5.4 * h, t['curve'], BLUE, 'end', 16, True)
-    s.text(x0 + .665 * u, y0 - 2.3 * h, t['after'].format(2), ORANGE, 'start', 14, True)
-    s.text(x0 + .665 * u, y0 - 4.6 * h, t['after'].format(5), ORANGE, 'start', 14, True)
+    s.text(x0 + .72 * u, y0 - 2.05 * h, t['after'].format(2), ORANGE, 'start', 14, True)
+    s.text(x0 + .72 * u, y0 - 5.1 * h, t['after'].format(5), ORANGE, 'start', 14, True)
     s.text(20, 24, t['spans'], at='start', size=15)
     return s
 

@@ -13,13 +13,13 @@ The product was for a glazier. He makes windows for shops, and the width and the
 
 Alice drew the window. Its width is a sum, $1+\frac12+\frac14+\cdots$, and so she cut it with upright lines into a pane of width $1$, one of width $\frac12$, one of width $\frac14$ and so on. She cut the height in the same way. Now each wick of the first lamp meets each wick of the second, and for each pair there is one small pane. Oliver had counted only the panes on the way from one corner to the other, wick $0$ with wick $0$, wick $1$ with wick $1$. All the others were missing.
 
-![Figure 1. The window at mark 0.5, 2 wide and 2 high. Each pane belongs to one pair of wicks. Panes with the same colour have the same power of x.](figs/01-en.svg)
+![Figure 1. The window at mark 0.5, 2 wide and 2 high. Each pane belongs to one pair of wicks. Panes with the same colour have the same power of x. The white strip belongs to the wicks after number 4, whose panes are too thin to draw.](figs/01-en.svg)
 
 How does one add a table that has no end to the right and no end upwards? A row is never finished. But the powers of $x$ show another way. Wick $k$ of the first lamp and wick $j$ of the second give a pane with the area
 
 $$a_kx^k\cdot b_jx^j=a_kb_j\,x^{k+j}.$$
 
-All pairs with the same sum $k+j=n$ have the same power $x^n$. In the table they stand on a slanted line, and each slanted line is short: line $n$ has $n+1$ panes. So the new lamp gets the label
+All pairs with the same sum $k+j=n$ have the same power $x^n$. In the table they stand on a slanted line, which crosses the way that Oliver had counted. Each slanted line is short: line $n$ has $n+1$ panes. So the new lamp gets the label
 
 $$d_n=a_0b_n+a_1b_{n-1}+\cdots+a_nb_0.$$
 
@@ -36,7 +36,7 @@ For two copies of the first lamp each product of labels is $1$, so $d_n$ is just
 | 4 | 5 | 5/16 | 3.5625 |
 | 5 | 6 | 3/16 | 3.75 |
 
-It goes to $4$, as the glazier needs it. And the labels $1,2,3,4,\ldots$ are old friends: they stand on the slope lamp of the first lamp. The slope of $\frac1{1-x}$ is $\frac1{(1-x)^2}$, and that is $\frac1{1-x}$ times itself. Two roads lead to the same lamp.
+It goes to $4$, as the glazier needs it. And the labels $1,2,3,4,\ldots$ are old friends: they stand on the slope lamp of the first lamp. The slope of $\frac1{1-x}$ is $\frac1{(1-x)^2}$, and that is $\frac1{1-x}$ times itself. In tale 3 we took slopes to get this lamp, and now we have multiplied.
 
 ::: {.verse}
 **On the Slant**
@@ -49,33 +49,41 @@ It goes to $4$, as the glazier needs it. And the labels $1,2,3,4,\ldots$ are old
 | One pane, and then two, and then three, and then four:
 |     One power for each line to hold.
 | The next line is longer by one and no more,
-|     And each pair of wicks will be told.
+|     And each pair of wicks is enrolled.
 :::
 
 ## Is nothing lost?
 
-One good example is not enough. The slanted lines and the window are two ways to walk through an endless table, and for endless sums the order can matter. So we look at what lies between them.
+"And if you forget a pane?" asked the glazier. One good example was not enough for him. The slanted lines and the window are two ways to walk through an endless table, and for endless sums the order can matter. So we look at the difference.
 
 Take the wicks up to number $N$ of both lamps. Their product is the area of a finite window, a square table with the rows and columns $0$ to $N$. The slanted lines $0$ to $N$ fill only a triangle in it. Which panes of the square are missing in the triangle? Those with $k+j>N$. In each such pair at least one of the two numbers is greater than $\frac N2$.
 
-Now let mark $x$ lie in both rings. There the sizes of the shares have a finite sum in each lamp, say $A$ for the first and $B$ for the second. The panes with $k>\frac N2$ have together at most the size (rest of the first lamp after wick $\frac N2$) times $B$. The panes with $j>\frac N2$ have at most $A$ times (rest of the second lamp). Both rests go to $0$ when $N$ grows. So the triangle and the square go to the same number, and this is the width times the height.
+Now let mark $x$ lie in both rings. There the sizes of the shares have a finite sum in each lamp, say $A$ for the first and $B$ for the second. The sizes after wick $\frac N2$ alone have a smaller sum. Call these rests $r$ for the first lamp and $s$ for the second. The panes with $k>\frac N2$ take only the rest of the first lamp, so together they are at most $r\cdot B$. The panes with $j>\frac N2$ are at most $A\cdot s$. When $N$ grows, $r$ and $s$ go to $0$, and $A$ and $B$ stay as they are. So the triangle and the square go to the same number, and this is the width times the height.
 
-![Figure 3. The square of the first wicks and the triangle of the slanted lines. The panes between them have one large number, so together they are small.](figs/03-en.svg)
+![Figure 3. The square of the first wicks and the triangle of the slanted lines. Each orange pane needs at least one wick with a number above N/2, and these wicks give little, so all the orange panes together are small.](figs/03-en.svg)
 
-So the new lamp can be read at each mark that lies in both rings, and it shows the product there. Its radius is at least the smaller of the two. It can also shine farther. Multiply the first lamp by the lamp with the two labels $1,-1$, which shows $1-x$. The slanted lines give $1,0,0,0,\ldots$, one wick with one span at each mark of the world, although the first lamp ends at mark $1$.
+So the new lamp can be read at each mark that lies in both rings, and it shows the product there. Its radius is at least the smaller of the two. It can also shine farther. Multiply the first lamp by the lamp with the two labels $1,-1$, which shows $1-x$. The slanted lines give $1,0,0,0,\ldots$, a single wick, which gives one span at every mark, although the first lamp ends at mark $1$.
 
 | First factor | Second factor | Labels of the product | What it makes |
 |---|---|---|---|
 | $1,1,1,1,\ldots$ | $1,1,1,1,\ldots$ | $1,2,3,4,\ldots$ | $\frac1{(1-x)^2}$ |
 | $1,1,1,1,\ldots$ | $1,-1,1,-1,\ldots$ | $1,0,1,0,\ldots$ | $\frac1{1-x^2}$ |
-| $1,1,1,1,\ldots$ | $0,1,\frac12,\frac13,\ldots$ | $0,1,\frac32,\frac{11}6,\ldots$ | totals of $1+\frac12+\frac13+\cdots$ |
+| $1,1,1,1,\ldots$ | $0,1,\frac12,\frac13,\ldots$ | $0,1,\frac32,\frac{11}6,\ldots$ | the area under $\frac1{1-x}$ from $0$ to $x$, divided by $1-x$ |
 | $1,1,1,1,\ldots$ | $1,-1,0,0,\ldots$ | $1,0,0,0,\ldots$ | the number $1$ |
 
-On the stroke itself the rule can break. The lamp with the labels $1,-\frac1{\sqrt2},\frac1{\sqrt3},-\frac1{\sqrt4},\ldots$ can be read at mark $1$, for its shares change sign and shrink to $0$. Multiply it by itself. On line $n$ all $n+1$ panes have the same sign. The numbers $k+1$ and $n-k+1$ under the two roots have the sum $n+2$, so their product is at most $\left(\frac{n+2}2\right)^2$, and no pane is smaller than $\frac2{n+2}$. So the line has at least the size $\frac{2n+2}{n+2}$, which is never less than $1$. The shares of the product do not go to $0$, and mark $1$ is dark. In the proof we needed that the *sizes* have a finite sum, and on the stroke this is not promised.
+The labels of the product are here always the totals of the second factor. In the third row they are the totals of $1+\frac12+\frac13+\cdots$.
+
+On the stroke itself the rule can break. The lamp with the labels $1,-\frac1{\sqrt2},\frac1{\sqrt3},-\frac1{\sqrt4},\ldots$ can be read at mark $1$, for its shares change sign and shrink to $0$. Multiply it by itself and look at line 3. Its four panes all have the minus sign, and their sizes are
+
+$$\frac1{\sqrt{1\cdot4}},\quad\frac1{\sqrt{2\cdot3}},\quad\frac1{\sqrt{3\cdot2}},\quad\frac1{\sqrt{4\cdot1}}.$$
+
+These are $0.5$, $0.408$, $0.408$ and $0.5$, together about $1.82$. The two numbers under a root always have the sum $5$. Such a product is largest when both numbers are equal, for $(2.5-t)(2.5+t)=2.5^2-t^2$. So no pane is smaller than $\frac1{2.5}=0.4$, and four of them make at least $1.6$.
+
+On line $n$ there are $n+1$ panes with the same sign, and the two numbers under a root have the sum $n+2$. So no pane is smaller than $\frac2{n+2}$, and the whole line has at least the size $\frac{2n+2}{n+2}$, which is never less than $1$. The shares of the product do not go to $0$, and mark $1$ is dark. In the proof we needed that the *sizes* have a finite sum, and on the stroke this is not promised.
 
 ## The lamp that undoes a lamp
 
-The glazier thanked them and left. But Alice kept looking at the last row of the table. There one lamp had undone another. "Can each lamp be undone?" she asked. If a lamp shows $g(x)$, she wanted one that shows $\frac1{g(x)}$. For a trial the keeper took three wicks and hung $1,-1,-1$ on them, the lamp for $1-x-x^2$.
+The glazier thanked them and left. But Alice kept looking at the last row of the table. There the product of two lamps was the plain number $1$. "Can each lamp be undone?" she asked. If a lamp shows $g(x)$, she wanted one that shows the reciprocal $\frac1{g(x)}$. For a trial the keeper took three wicks and hung $1,-1,-1$ on them, the lamp for $1-x-x^2$.
 
 Call the unknown labels $e_0,e_1,e_2,\ldots$. The product must be $1$, so line $0$ must give $1$, and each other line must give $0$. On line $n$ only three panes count, because there are only three wicks.
 
@@ -87,14 +95,15 @@ Call the unknown labels $e_0,e_1,e_2,\ldots$. The product must be $1$, so line $
 | 3 | $e_3-e_2-e_1=0$ | $e_3=3$ |
 | 4 | $e_4-e_3-e_2=0$ | $e_4=5$ |
 | 5 | $e_5-e_4-e_3=0$ | $e_5=8$ |
+| 6 | $e_6-e_5-e_4=0$ | $e_6=13$ |
 
-Oliver read the last column aloud, and at $13$ he put down his pencil. "Those are the rabbits!" Each label is the sum of the two before it, and the number of pairs in the old rabbit problem grows in the same way. Nobody had put them into the lamp. They sat in the fraction $\frac1{1-x-x^2}$ all the time.
+Oliver read the last column aloud, and at $13$ he put down his pencil. "Those are the rabbits!" In an old problem each pair of rabbits gets a new pair every month, and a new pair waits one month before it begins. So the pairs of this month are the pairs of last month and as many new ones as there were pairs the month before that. Each label, too, is the sum of the two before it.
 
-So far this is only a wish: *if* there is such a lamp, it has these labels. Now the test. Each label is at most twice the one before, so $e_n\le2^n$, and between the marks $-\frac12$ and $\frac12$ the lamp can be read. There we may multiply it by $1-x-x^2$ along the slanted lines, and this gives $1$, for so the labels were made. So for these marks
+So far this is only a wish: *if* there is such a lamp, it has these labels. Now the test. Each label is at most twice the one before, so $e_n\le2^n$, and between the marks $-\frac12$ and $\frac12$ the lamp can be read. There we may multiply it by $1-x-x^2$ along the slanted lines, and this gives $1$, because we chose the labels for that. So for these marks
 
 $$\frac1{1-x-x^2}=1+x+2x^2+3x^3+5x^4+8x^5+\cdots$$
 
-At mark $0.01$ this stands on the wall in plain figures. There $1-x-x^2$ is $0.9899$, and
+At mark $0.01$ one can read the rabbits on the wall. There $1-x-x^2$ is $0.9899$, and
 
 $$\frac1{0.9899}=1.01\,02\,03\,05\,08\,13\,21\,34\ldots$$
 
@@ -128,8 +137,8 @@ The sum for $d_n$ runs along one slanted line: $k$ goes up from $0$ to $n$, and 
 |---|---|---|
 | The product | A window of small panes | See why wick by wick is wrong |
 | Slanted lines | Short lines through an endless table | Collect all panes with the same power |
-| Triangle and square | The panes between them are small | Know that nothing is lost |
-| The smaller radius | Both lamps must be readable | Say where the product holds, at least |
+| Triangle and square | The panes left over are small together | Know that nothing is lost |
+| The smaller radius | The mark must lie in both rings | Say where the product holds, at least |
 | The lamp that undoes | Line $0$ gives $1$, all others $0$ | Find the series of a fraction |
 | The rabbits | $\frac1{0.9899}$ | Hide a whole sequence in one fraction |
 

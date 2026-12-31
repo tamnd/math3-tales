@@ -38,6 +38,8 @@ if __name__ == '__main__':
     assert f'{1 / .9899:.13f}' == '1.0102030508132' and f'{1 / .89:.7f}' == '1.1235955'
     assert [str(10 ** 20 // 9899)[:17]] == ['10102030508132134'], str(10 ** 20 // 9899)
     assert abs(1 - EDGE - EDGE ** 2) < 1e-15 and f'{EDGE:.3f}' == '0.618' and abs(float(RABBITS[38] / RABBITS[39]) - EDGE) < 1e-12
+    line = [1 / sqrt((k + 1) * (4 - k)) for k in range(4)]
+    assert [round(v, 3) for v in line] == [.5, .408, .408, .5] and f'{sum(line):.2f}' == '1.82' and min(line) >= .4
     # the lamp 1, -1/sqrt 2, 1/sqrt 3, ... at mark 1: a slanted line of its square is never smaller than 1
     for n in range(300):
         assert sum(1 / sqrt((k + 1) * (n - k + 1)) for k in range(n + 1)) >= 2 * (n + 1) / (n + 2) - 1e-12 >= 1 - 1e-9
