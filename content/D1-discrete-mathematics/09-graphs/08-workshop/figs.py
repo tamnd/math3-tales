@@ -86,7 +86,7 @@ def board(t, num):
     for v in range(1, 10):
         x, y = mid(v)
         s.rect(x - w / 2, y - w / 2, w, w, '#efe3cb' if v % 2 else '#d9c6a4', INK, 1.2, r=0)
-        s.text(x + (w / 2 - 12) * (1 if v == 8 else -1), y - w / 2 + 19, str(v), GREY, size=15)
+        s.text(x + (w / 2 - 12) * (1 if v in (6, 8) else -1), y - w / 2 + 19, str(v), GREY, size=15)
     for v in KNIGHTS[1]:
         (a, b), (c, d) = mid(1), mid(v)
         long = ((c - a) ** 2 + (d - b) ** 2) ** .5
