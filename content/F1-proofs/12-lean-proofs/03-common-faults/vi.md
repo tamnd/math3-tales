@@ -5,7 +5,7 @@ quote: "Nhặt được dưới mương: mười một chiếc mũ, chiếc nào
 by: "Sổ đồ thất lạc của người gác cổng"
 ---
 
-Ta lồng trang giấy của mình vào một cái khung gỗ ở đầu cầu bên này, và chiếc cầu tự dựng lên từ những gì ta đã viết. Mỗi dòng thành một tấm ván. Dòng nào đứng trên một cái gì đó thì tấm ván nằm chắc. Dòng nào không đứng trên cái gì cả thì tấm ván trông vẫn y như thế, cho tới lúc có người đặt chân lên. Người gác cổng giảng điều ấy vào buổi tối đầu tiên, ở phía sau nhà gác, trong khi Oliver đã cởi xong áo khoác.
+Người gác cổng bảo cứ lồng trang giấy của mình vào cái khung gỗ ở đầu cầu bên này, và chiếc cầu tự dựng lên từ những gì ta đã viết. Mỗi dòng thành một tấm ván. Dòng nào đứng trên một cái gì đó thì tấm ván nằm chắc. Dòng nào không đứng trên cái gì cả thì tấm ván trông vẫn y như thế, cho tới lúc có người đặt chân lên. Ông giảng điều ấy vào buổi tối đầu tiên, ở phía sau nhà gác, trong khi Oliver đang cởi áo khoác.
 
 Con mương không sâu, nhưng ướt. Bờ bên này tên là *điều đã cho*. Bờ bên kia tên là *khẳng định*. Một chứng minh ổn thỏa đưa ta từ bờ này sang bờ kia, và tối hôm ấy hai bờ thuộc về bổ đề: đã cho là $n^2$ chẵn, còn khẳng định là $n$ chẵn.
 
@@ -17,7 +17,7 @@ Trang giấy buổi chiều đang nằm trong túi Alice. Nhưng Oliver thấy c
 
 Trang thứ nhất viết: *Gọi n là số chẵn. Khi đó n = 2k, với k là một số tự nhiên. Vậy n² = 4k², và đây là số chẵn.*
 
-Dòng nào cũng đúng. Những tấm ván trông rất đẹp. Tới khi đặt chân lên tấm đầu tiên, cậu mới thấy chúng được đóng đinh vào bờ bên kia. Ai đứng bên ấy thì muốn đi ra bao xa cũng được. Còn ở bên này, tấm ván cuối cùng lơ lửng giữa không trung, và dưới chân cậu tấm ván bật ngửa lên như cái thìa. Thế là đi tong đôi tất khô thứ nhất trong ba đôi cậu có.
+Dòng nào cũng đúng. Những tấm ván trông rất đẹp. Tới khi đặt chân lên tấm đầu tiên, cậu mới thấy chúng được đóng đinh vào bờ bên kia. Ai đứng bên ấy thì muốn đi ra bao xa cũng được. Còn ở bên này, tấm ván cuối cùng lơ lửng giữa không trung, cậu vừa đặt chân là bật ngửa lên như cái thìa. Thế là đi tong đôi tất khô thứ nhất trong ba đôi cậu có.
 
 Hỏng ở đâu? Người ta hỏi cậu đường đi từ "$n^2$ chẵn" tới "$n$ chẵn". Cậu lại làm đường từ "$n$ chẵn" tới "$n^2$ chẵn". Đó là **mệnh đề đảo**, vẫn con đường ấy nhưng theo chiều ngược lại, và đó là một khẳng định khác. Alice đem trang của cậu ra thử với số $4$ thay cho số $2$. Nếu $n$ chia hết cho $4$ thì $n^2$ chia hết cho $4$: điều này đúng, và trang giấy chứng minh được chẳng khó khăn gì. Nhưng đường về thì bị chặn, vì $36$ chia hết cho $4$ mà $6$ không chia hết cho $4$.
 
@@ -27,7 +27,7 @@ Lỗi này có một người anh em họ. Người ta bắt đầu ngay từ kh
 
 Trang thứ hai dài hơn. Trang này nói rằng $4$, $16$, $36$ và $64$ là những bình phương chẵn, chúng là bình phương của $2$, $4$, $6$ và $8$, và mấy số này đều chẵn. Cứ thế suốt bốn mươi dòng. Bây giờ dưới mương không có ván mà có những hòn đá, hòn nào cũng vững. Oliver bước qua đủ bốn mươi hòn. Sau hòn cuối cùng là nước, và chẳng thấy bờ bên kia đâu, vì các số thì không hết.
 
-Lý do của chuyện này cậu đã biết từ buổi sáng, chỉ là cậu hy vọng bốn mươi thì khác mười. Người gác cổng kể cho cậu nghe về một hàng đá khác. Lấy $n^2+n+41$ rồi lần lượt thay $n$ bằng $0$, $1$, $2$ và tiếp nữa.
+Thử bốn mươi số thì chẳng nói được gì về số tiếp theo, điều ấy cậu đã nghe từ buổi sáng. Bây giờ cậu có thêm đôi tất ướt để nhớ. Người gác cổng kể cho cậu nghe về một hàng đá khác. Lấy $n^2+n+41$, lần lượt thay $n$ bằng $0$, $1$, $2$ và tiếp nữa, rồi mỗi lần lại hỏi có ra **số nguyên tố** không, tức là số lớn hơn $1$ và chỉ có hai ước là $1$ và chính nó.
 
 | $n$ | $n^2+n+41$ | Có phải số nguyên tố không? |
 |---:|---:|---|
@@ -38,13 +38,13 @@ Lý do của chuyện này cậu đã biết từ buổi sáng, chỉ là cậu 
 | tới 39 | 1601 | tất cả đều phải |
 | 40 | 1681 | không, $41\cdot41$ |
 
-Bốn mươi hòn đá đứng vững, hòn tiếp theo thì vỡ. Với $n=40$ ta có $40\cdot40+40+41$, tức là $40\cdot41+41$, cũng là $41\cdot41$. Ví dụ có thể xô đổ một khẳng định. Muốn dùng ví dụ để đỡ một khẳng định thì chỉ có một cách: số trường hợp phải hữu hạn, và ta đã thử không sót trường hợp nào.
+Bốn mươi hòn đá đứng vững, hòn tiếp theo thì vỡ. Với $n=40$ ta có $40\cdot40+40+41$, tức là $40\cdot41+41$, cũng là $41\cdot41$. Một ví dụ đủ xô đổ một khẳng định về mọi số. Muốn dùng ví dụ để đỡ một khẳng định như thế thì chỉ có một cách: số trường hợp phải hữu hạn, và ta đã thử không sót trường hợp nào. (Khẳng định rằng có một số nào đó thì khác. Ở đấy một ví dụ là đủ.)
 
-![Hình 3. Những hòn đá cho các số từ 0 đến 40. Mỗi ví dụ là một hòn đá, và bao nhiêu hòn đá cũng không thành bờ bên kia.](figs/03-vi.svg)
+![Hình 3. Hai hàng đá. Sau hòn cuối trong bốn mươi bình phương của Oliver là nước. Ở hàng của người gác cổng, bốn mươi hòn đứng vững, còn hòn mang số 40 thì vỡ.](figs/03-vi.svg)
 
 Trang thứ ba lại ngắn, và lần này Oliver chắc chắn lắm. *Nếu n² chẵn thì n chẵn, vì n nhân n chỉ chẵn khi n chẵn.*
 
-Lần này có hai tấm ván treo giữa mương, tấm nọ gác lên tấm kia. Không tấm nào chạm bờ. Khi không có ai thì chúng đỡ nhau rất ổn, và rồi Oliver bước lên. Sau chữ "vì" chính là khẳng định ban đầu, chỉ thay bộ quần áo khác. Nói rằng $n\cdot n$ chỉ chẵn khi $n$ chẵn cũng là nói rằng nếu $n^2$ chẵn thì $n$ chẵn. Đây là một **vòng tròn**. Vòng tròn ngắn thì dễ thấy. Ở vòng tròn dài, từ khẳng định tới chỗ gặp lại có khi cách nhau nhiều trang, nên phải lần theo từng chữ "vì" cho tới khi chạm được vào bờ.
+Lần này có hai tấm ván treo giữa mương, tấm nọ gác lên tấm kia. Không tấm nào chạm bờ. Khi không có ai thì chúng đỡ nhau rất ổn, và rồi Oliver bước lên. Sau chữ "vì" chính là khẳng định ban đầu, chỉ thay bộ quần áo khác. Nói rằng $n\cdot n$ chỉ chẵn khi $n$ chẵn cũng là nói rằng nếu $n^2$ chẵn thì $n$ chẵn. Đây là một **vòng tròn**, còn gọi là lập luận luẩn quẩn. Vòng tròn ngắn thì dễ thấy. Ở vòng tròn dài, từ khẳng định tới chỗ gặp lại có khi cách nhau nhiều trang, nên phải lần theo từng chữ "vì" cho tới khi chạm được vào bờ.
 
 ![Hình 4. Một vòng tròn. Tấm nọ gác lên tấm kia, và không tấm nào nằm trên bờ.](figs/04-vi.svg)
 
@@ -52,7 +52,7 @@ Lần này có hai tấm ván treo giữa mương, tấm nọ gác lên tấm ki
 
 Oliver ngồi trên bờ, chân xỏ đôi dép lê của người gác cổng. Người gác cổng bê ra chiếc hộp đựng mũ thất lạc. Trước đây đã có nhiều người qua lối này, và nhiều người cất trang giấy của mình ngay trong mũ.
 
-Trong chiếc mũ cao có câu: *Nếu x nhỏ hơn y thì x² nhỏ hơn y².* Với $2$ và $5$ thì đúng, với $0$ và $7$ cũng đúng. Với $-3$ và $1$ thì sai, vì $9$ lớn hơn $1$. Trang giấy ấy đã nhân $x<y$ với $x$ rồi với $y$, mà nhân với số âm thì dấu so sánh quay ngược lại: từ $-3<1$ ta được $9>-3$. Người chủ chiếc mũ có nghĩ tới các số, nhưng chỉ nghĩ tới những số ông ấy thích. Đó là lỗi **bỏ sót trường hợp**. Hầu như lần nào cũng chỉ có mấy gương mặt quen bị bỏ sót: số $0$, số $1$, số âm, số nguyên tố $2$, chiếc hộp rỗng.
+Trong chiếc mũ cao có câu: *Nếu x nhỏ hơn y thì x² nhỏ hơn y².* Với $2$ và $5$ thì đúng, với $0$ và $7$ cũng đúng. Với $-3$ và $1$ thì sai, vì $9$ lớn hơn $1$. Trang giấy ấy đã nhân hai vế của $x<y$ với $x$, cứ như dấu $<$ lúc nào cũng giữ nguyên. Nhưng nhân với số âm thì bất đẳng thức đổi chiều: nhân $-3<1$ với $-3$, ta được $9>-3$. Người chủ chiếc mũ có nghĩ tới các số, nhưng chỉ nghĩ tới những số ông ấy thích. Đó là lỗi **bỏ sót trường hợp**. Hầu như lần nào cũng chỉ có mấy gương mặt quen bị bỏ sót: số $0$, số $1$, số âm, số nguyên tố $2$, chiếc hộp chẳng có gì bên trong.
 
 ![Hình 5. Trường hợp bị bỏ sót. Bên phải số 0, thứ tự giữ nguyên. Số -3 thì rơi xuống quá chỗ của số 1.](figs/05-vi.svg)
 
@@ -60,9 +60,9 @@ Trong chiếc mũ thứ hai là một khẳng định đội vương miện: *C�
 
 ![Hình 6. Bốn cái đầu và bốn chiếc mũ. Đầu nào cũng có mũ của mình. Không chiếc mũ nào vừa mọi đầu.](figs/06-vi.svg)
 
-Chiếc mũ cuối cùng nhỏ xíu, và trang giấy bên trong chứng minh rằng $2=1$. *Cho a = b. Khi đó a² = ab. Bớt b² ở cả hai vế: (a + b)(a − b) = b(a − b). Giản ước a − b. Vậy a + b = b. Với b = 1, ta được 2 = 1.*
+Chiếc mũ cuối cùng nhỏ xíu, và trang giấy bên trong chứng minh rằng $2=1$. *Cho a = b. Khi đó a² = ab. Bớt b² ở cả hai vế: a² − b² = ab − b². Viết mỗi vế thành một tích: (a + b)(a − b) = b(a − b). Giản ước a − b. Vậy a + b = b. Với b = 1, ta được 2 = 1.*
 
-Alice dắt một ví dụ đi dọc trang giấy như ở truyện 12.1, và cô chọn $a=b=3$. Dòng ngay trước bước cuối nói $6\cdot0=3\cdot0$, đúng. Dòng tiếp theo nói $6=3$. Vậy tấm ván gãy ở chữ *giản ước*. Giản ước tức là chia, mà ở đây chia cho $a-b$, tức là chia cho $0$. Mấy chữ cái đã che số $0$ ấy rất khéo.
+Hai tích ấy viết đúng. Nhân $(a+b)(a-b)$ ra, ta được $a^2-ab+ab-b^2$, tức là $a^2-b^2$. Vậy nên Alice dắt một ví dụ đi dọc trang giấy như ở truyện 12.1, và cô chọn $a=b=3$. Dòng ngay trước bước cuối nói $6\cdot0=3\cdot0$, đúng. Dòng tiếp theo nói $6=3$. Vậy tấm ván gãy ở chữ *giản ước*. Giản ước tức là chia, mà ở đây chia cho $a-b$, tức là chia cho $0$. Mấy chữ cái đã che số $0$ ấy rất khéo.
 
 ![Hình 7. Bước bị gãy, với a = b = 3. Hai vế đều bằng 0, và từ đó chẳng suy ra được gì về 6 và 3.](figs/07-vi.svg)
 
@@ -70,17 +70,17 @@ Alice dắt một ví dụ đi dọc trang giấy như ở truyện 12.1, và c�
 **Chiếc hộp đựng mũ**
 
 | Người đi từ cuối lại,
-| Người thử vài số thôi,
+| Người thử vài số đầu,
 | Người dựa vào chính mình,
-| Chưa bước đã ngã rồi.
+| Cả ba chẳng qua cầu.
 |
-| Kẻ bỏ quên số âm,
-| Kẻ đổi chỗ đôi lời,
+| Kẻ quên mất số âm,
+| Kẻ đổi sau thành trước,
 | Kẻ đem chia cho 0,
-| Ùm! Chiếc mũ tập bơi.
+| Ùm! Mũ bơi trong nước.
 |
 | Đừng vội cười người ướt,
-| Mũ nào bạn cũng vừa.
+| Mũ ấy bạn đội vừa.
 | Muốn qua mương khô ráo,
 | Hỏi đủ sáu câu chưa?
 :::
@@ -98,9 +98,9 @@ Ba đôi tất của Oliver phơi thành hàng trên hàng rào. Cậu lập m�
 | Đổi thứ tự | Mỗi người có một cái, lại bảo là một cái cho mọi người | Thứ tôi chọn phụ thuộc vào cái gì? |
 | Chia cho $0$ | Giản ước một số có thể bằng $0$ | Vì sao số ấy khác $0$? |
 
-Phải nói đỡ cho những trang bị ướt một điều. Chứng minh có lỗi không có nghĩa là khẳng định sai. Cả ba trang của Oliver đều viết về bổ đề, mà bổ đề thì đúng. Cầu gãy cho ta biết mình chưa sang tới nơi. Cầu gãy không cho biết rằng không có bờ bên kia. Muốn chỉ ra một khẳng định là sai thì cần một trường hợp làm khẳng định ấy hỏng, như $-3$ và $1$ với chiếc mũ cao.
+Cũng phải nói đỡ cho mấy trang giấy ướt một câu. Chứng minh có lỗi không có nghĩa là khẳng định sai. Cả ba trang của Oliver đều viết về bổ đề, mà bổ đề thì đúng. Cầu gãy không có nghĩa là bên kia không có bờ. Muốn chỉ ra một khẳng định là sai thì cần một trường hợp làm khẳng định ấy hỏng, như $-3$ và $1$ với chiếc mũ cao.
 
-Rồi Alice lấy trang giấy buổi chiều trong túi ra, và trước hết hai bạn hỏi trang ấy đủ sáu câu. Trang giấy bắt đầu từ một phân số được giả sử là có bình phương bằng $2$, còn trong bổ đề thì bắt đầu từ một số $n$ lẻ. Trang giấy nói về bất kỳ số nào như thế. Bổ đề được chứng minh mà không nhờ tới khẳng định. Số tự nhiên nào cũng chẵn hoặc lẻ, không có loại thứ ba. Số $c$ được chọn sau $a$, và chỉ cho số $a$ ấy. Và trang giấy có nói rằng $b$ khác $0$.
+Rồi Alice lấy trang giấy buổi chiều trong túi ra, và trước hết hai bạn hỏi trang ấy đủ sáu câu. Trang giấy bắt đầu từ một phân số được giả sử là có bình phương bằng $2$, còn trong bổ đề thì bắt đầu từ một số $n$ lẻ. Trang giấy nói về bất kỳ số nào như thế. Bổ đề được chứng minh mà không nhờ tới khẳng định. Số tự nhiên nào cũng chẵn hoặc lẻ, không có loại thứ ba. Phân số thì có thể mang dấu trừ, và trang giấy có nói vì sao bỏ được dấu ấy. Số $c$ được chọn sau $a$, và chỉ cho số $a$ ấy. Và trang giấy có nói rằng $b$ khác $0$.
 
 Cô lồng trang giấy vào khung, và những tấm ván hiện ra. Cô đi trước, rồi tới con mèo, rồi tới Oliver xỏ dép lê.
 
@@ -110,7 +110,7 @@ Cô lồng trang giấy vào khung, và những tấm ván hiện ra. Cô đi tr
 
 Từ bên kia mương, hai bạn nhìn thấy bức tường sau của nhà gác, và trên tường có một ô cửa rất nhỏ, bên trong sáng đèn. Oliver hỏi bây giờ đã đem trang giấy cho cánh cổng xem được chưa.
 
-Người gác cổng bảo rằng cánh cổng không đọc giấy. Cổng có một người thư ký, ngồi sau ô cửa nhỏ. Người ta đã nói với người thư ký câu "đúng rồi" nhiều lần không ai đếm xuể, cả câu "dễ mà" cũng vậy, và người thư ký chưa bao giờ hiểu câu nào. Người ấy chỉ biết hai chữ: *có* và *không*. Làm sao nói chữ "vậy" với một người chỉ biết có và không? Đó là câu chuyện tiếp theo.
+Người gác cổng bảo rằng cánh cổng không tự đọc. Đọc giúp cổng là một người thư ký ngồi sau ô cửa nhỏ, và gặp phấn hay gặp giấy thì người thư ký đều nói không, vì chẳng biết những chữ người ta vẫn dùng. Câu "đúng rồi" người thư ký đã nghe nhiều lần không ai đếm xuể, cả câu "dễ mà" cũng vậy, mà chưa bao giờ hiểu câu nào. Làm sao nói chữ "vậy" với một người đọc như thế? Đó là câu chuyện tiếp theo.
 
 ## Bí mật toán học
 

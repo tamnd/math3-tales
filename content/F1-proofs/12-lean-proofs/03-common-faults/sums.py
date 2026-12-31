@@ -13,6 +13,7 @@ if __name__ == '__main__':
     assert all((4 * k) ** 2 % 4 == 0 for k in range(100)) and 6 * 6 % 4 == 0 and 6 % 4 == 2
     assert all((2 * k) ** 2 == 2 * (2 * k * k) for k in range(100)) and [n * n for n in (2, 4, 6, 8)] == [4, 16, 36, 64]
     assert (-1) ** 2 == 1**2
+    assert [(2 * k) ** 2 for k in range(1, 41)][-1] == 6400 and all((x + y) * (x - y) == x * x - y * y for x in range(-9, 9) for y in range(-9, 9))
     # forty good stones, and then one that breaks
     assert STONES == [(0, 41), (1, 43), (2, 47), (3, 53), (38, 1523), (39, 1601), (40, 1681)]
     assert all(is_prime(n * n + n + 41) for n in range(40)) and 1681 == 41 * 41 and not is_prime(1681)

@@ -6,19 +6,19 @@ from sums import HEADS
 GRASS, WATER, WOOD, GOOD = '#cfe3c4', '#d6e8f2', '#b9a27e', '#398d76'
 TEXT = {
     'en': dict(
-        given='given', claim='claim', g='n² is even', c='n is even', planks=['n² is even', 'n is not odd', 'n is even'], rev=['n = 2k', 'n² = 4k²', 'n² is even'], start='begun here', on='and on, and on', bad='41 · 41',
+        given='given', claim='claim', g='n² is even', c='n is even', planks=['n odd: n² odd', 'so n is not odd', 'so n is even'], rev=['n = 2k', 'n² = 4k²', 'n² is even'], start='begun here', row1='Oliver: squares', row2='n² + n + 41', bad='1681 = 41 · 41', cm='cm',
         p1='n² even, so n even', p2='n · n even only if n even', because='because', before='before', after='squared', hats='hats', heads='heads', left='6 · 0', right='3 · 0', cancel='cancel the 0?', no='6 is not 3',
         six=['converse', 'examples', 'circle', 'missing case', 'swapped order', 'division by 0'], each='for each: one', one='one for all?',
         titles=['A footbridge of three planks from the bank given to the bank claim, with Oliver, Alice and the cat', 'Planks that are fixed to the far bank and end in the air before Oliver',
-                'A row of stones with the numbers 0, 1, 2, 3 up to 39, a broken stone 40 and water behind it', 'Two planks in the middle of the ditch, each lying on the other, joined by two arrows',
+                'Two rows of stones: the squares 4, 16, 36, 64 up to 6400 with Oliver on the last one and water behind it, and the numbers 0, 1, 2, 3 up to 39 with a broken stone for 40', 'Two planks in the middle of the ditch, each lying on the other, joined by two arrows',
                 'Two number lines: 0, 1, 2 keep their order when squared, and -3 goes to 9, beyond 1', 'Four heads and four hats of the same sizes; three hats do not fit on the head 61',
                 'A pair of scales in balance with 6 times 0 and 3 times 0, and below it 6 and 3 out of balance', 'Six small bridges, each broken in its own way']),
     'vi': dict(
-        given='điều đã cho', claim='khẳng định', g='n² chẵn', c='n chẵn', planks=['n² chẵn', 'n không lẻ', 'n chẵn'], rev=['n = 2k', 'n² = 4k²', 'n² chẵn'], start='bắt đầu ở đây', on='còn nữa, còn nữa', bad='41 · 41',
+        given='điều đã cho', claim='khẳng định', g='n² chẵn', c='n chẵn', planks=['n lẻ thì n² lẻ', 'vậy n không lẻ', 'vậy n chẵn'], rev=['n = 2k', 'n² = 4k²', 'n² chẵn'], start='bắt đầu ở đây', row1='Oliver: bình phương', row2='n² + n + 41', bad='1681 = 41 · 41', cm='cm',
         p1='n² chẵn thì n chẵn', p2='n · n chỉ chẵn khi n chẵn', because='vì', before='trước', after='bình phương', hats='mũ', heads='đầu', left='6 · 0', right='3 · 0', cancel='giản ước số 0?', no='6 khác 3',
         six=['mệnh đề đảo', 'ví dụ', 'vòng tròn', 'sót trường hợp', 'đổi thứ tự', 'chia cho 0'], each='mỗi đầu một mũ', one='một mũ cho tất cả?',
         titles=['Chiếc cầu ba tấm ván từ bờ điều đã cho sang bờ khẳng định, có Oliver, Alice và con mèo', 'Những tấm ván đóng vào bờ bên kia và lơ lửng trước mặt Oliver',
-                'Một hàng đá mang số 0, 1, 2, 3 đến 39, hòn 40 bị vỡ và phía sau là nước', 'Hai tấm ván giữa mương gác lên nhau, nối bằng hai mũi tên',
+                'Hai hàng đá: các bình phương 4, 16, 36, 64 đến 6400, Oliver đứng trên hòn cuối và phía sau là nước; các số 0, 1, 2, 3 đến 39 và hòn 40 bị vỡ', 'Hai tấm ván giữa mương gác lên nhau, nối bằng hai mũi tên',
                 'Hai trục số: 0, 1, 2 giữ thứ tự khi bình phương, còn -3 đi tới 9, quá chỗ của 1', 'Bốn cái đầu và bốn chiếc mũ cùng cỡ; ba chiếc mũ không vừa cái đầu cỡ 61',
                 'Cái cân thăng bằng với 6 nhân 0 và 3 nhân 0, bên dưới là 6 và 3 lệch nhau', 'Sáu chiếc cầu nhỏ, mỗi chiếc gãy một kiểu']),
 }
@@ -34,8 +34,8 @@ def ditch(s, y, bottom, left=150, right=550):
 
 
 def plank(s, x1, y1, x2, y2, words, colour=WOOD, size=14):
-    s.line(x1, y1, x2, y2, INK, 19)
-    s.line(x1, y1, x2, y2, colour, 16)
+    s.line(x1, y1, x2, y2, INK, 26)
+    s.line(x1, y1, x2, y2, colour, 23)
     if words:
         s.text((x1 + x2) / 2, (y1 + y2) / 2 + 5, words, size=size, bold=True)
 
@@ -70,20 +70,24 @@ def wrong(t, num):
 
 
 def stones(t, num):
-    s = Sheet(700, 180)
-    s.rect(0, 84, 700, 86, WATER)
-    s.poly([(0, 70), (52, 70), (66, 170), (0, 170)], GRASS)
-    for x, words in zip((100, 164, 228, 292, 420), (0, 1, 2, 3, 39), strict=True):
-        s.add(f'<ellipse cx="{x}" cy="102" rx="27" ry="18" fill="#a9a59c" stroke="{INK}" stroke-width="1.5"/>')
-        s.text(x, 108, words, '#fff', bold=True)
-    for i in range(3):
-        s.dot(338 + i * 18, 102, GREY, 4)
+    s = Sheet(700, 344)
+    for y, words, row in ((76, t['row1'], (4, 16, 36, 64, 6400)), (236, t['row2'], (0, 1, 2, 3, 39))):
+        s.rect(0, y + 14, 700, 84, WATER)
+        s.poly([(0, y), (52, y), (66, y + 98), (0, y + 98)], GRASS)
+        s.text(12, y - 22, words, at='start', size=16, bold=True)
+        for x, number in zip((104, 172, 240, 308, 446), row, strict=True):
+            s.add(f'<ellipse cx="{x}" cy="{y + 32}" rx="30" ry="18" fill="#a9a59c" stroke="{INK}" stroke-width="1.5"/>')
+            s.text(x, y + 38, number, '#fff', bold=True)
+        for i in range(3):
+            s.dot(359 + i * 18, y + 32, GREY, 4)
+    s.text(590, 116, '?', ORANGE, bold=True, size=26)
+    s.add(kit.person('oliver', 446, 96, .68))
+    s.add('<g transform="translate(52 164)">')
     s.path('M460 104C458 84 478 82 486 88L480 100L488 110L480 122C468 122 460 116 460 104Z', '#a9a59c', INK, 1.5)
     s.path('M496 86C512 84 520 94 518 106C516 118 504 124 492 120L498 110L490 99Z', '#a9a59c', INK, 1.5)
-    s.text(489, 66, 40, ORANGE, bold=True, size=18)
-    s.text(489, 152, t['bad'], ORANGE, bold=True)
-    s.text(618, 108, t['on'], GREY, italic=True, size=15)
-    s.add(kit.person('oliver', 420, 92, .68))
+    s.add('</g>')
+    s.text(541, 232, 40, ORANGE, bold=True, size=18)
+    s.text(541, 318, t['bad'], ORANGE, bold=True)
     return s
 
 
@@ -136,14 +140,14 @@ def hats(t, num):
         s.path(f'M{x - r} {220 - r}a{r} {r} 0 1 1 {2 * r} 0a{r} {r} 0 1 1 {-2 * r} 0', '#f0d9c0', INK, 2)
         s.dot(x - 5, 218 - r, INK, 2)
         s.dot(x + 5, 218 - r, INK, 2)
-        s.text(x, 246, size, bold=True, size=16)
+        s.text(x, 246, f"{size} {t['cm']}", bold=True, size=16)
         hat(s, x, 100, r * 1.5, GOOD)
         s.arrow(x, 106, x, 216 - 2 * r, GOOD, 2.4)
         x = 396 + i * 86
         s.path(f'M{x - r} {220 - r}a{r} {r} 0 1 1 {2 * r} 0a{r} {r} 0 1 1 {-2 * r} 0', '#f0d9c0', INK, 2)
         s.dot(x - 5, 218 - r, INK, 2)
         s.dot(x + 5, 218 - r, INK, 2)
-        s.text(x, 246, size, bold=True, size=16)
+        s.text(x, 246, f"{size} {t['cm']}", bold=True, size=16)
         a, b = 525, 104
         s.line(a, b, x, 212 - 2 * r, GOOD if i == 1 else ORANGE, 2.4, '' if i == 1 else '6 5')
     hat(s, 525, 98, 27, ORANGE)
@@ -194,9 +198,9 @@ def gallery(t, num):
             s.path(f'M{x + 70} {y + 40}C{x + 90} {y + 20} {x + 118} {y + 20} {x + 138} {y + 40}', stroke=ORANGE, width=2.4)
             s.poly([(x + 142, y + 45), (x + 131, y + 41), (x + 139, y + 33)], ORANGE, ORANGE)
         elif n == 3:
-            s.line(x + 30, y + 58, x + 178, y + 58, c, w)
-            s.line(x + 30, y + 34, x + 92, y + 34, c, w)
-            s.text(x + 122, y + 41, '?', ORANGE, bold=True, size=20)
+            for i, sign in enumerate('+0−'):
+                s.text(x + 26, y + 24 + i * 20, sign, bold=True, size=16)
+                s.line(x + 40, y + 18 + i * 20, x + 172, y + 18 + i * 20, ORANGE if i == 2 else c, 3 if i == 2 else w, '7 6' if i == 2 else '')
         elif n == 4:
             for i in range(3):
                 hat(s, x + 66 + i * 38, y + 60, 13, ORANGE if i == 1 else c)

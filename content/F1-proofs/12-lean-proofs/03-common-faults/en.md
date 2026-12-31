@@ -27,7 +27,7 @@ A cousin of this fault starts from the claim itself, works on it until something
 
 The second page was longer. It said that $4$, $16$, $36$ and $64$ are even squares, that they belong to $2$, $4$, $6$ and $8$, and that these are even. It went on like this for forty lines. Now there were stones in the ditch in place of planks, and each stone was firm. Oliver walked over all forty. Behind the last one there was water, and no far bank in sight, because the numbers go on.
 
-He had learned the reason in the morning and had hoped that forty was different from ten. The keeper told him about another row of stones. Take $n^2+n+41$ and put in $0$, $1$, $2$ and so on.
+That forty numbers say nothing about the next one he had heard in the morning. Now he had the wet socks to go with it. The keeper told him about another row of stones. Take $n^2+n+41$, put in $0$, $1$, $2$ and so on, and ask each time if a **prime** comes out, that is, a number larger than $1$ that only $1$ and the number itself divide.
 
 | $n$ | $n^2+n+41$ | A prime number? |
 |---:|---:|---|
@@ -38,9 +38,9 @@ He had learned the reason in the morning and had hoped that forty was different 
 | up to 39 | 1601 | yes, all of them |
 | 40 | 1681 | no, $41\cdot41$ |
 
-Forty stones hold and the next one breaks. For $n=40$ the number is $40\cdot40+40+41$, that is $40\cdot41+41$, and so $41\cdot41$. Examples can knock a claim down. They can hold it up only if there are finitely many cases and you have tried every one of them.
+Forty stones hold and the next one breaks. For $n=40$ the number is $40\cdot40+40+41$, that is $40\cdot41+41$, and so $41\cdot41$. One example can knock down a claim about all numbers. Examples can hold such a claim up only if there are finitely many cases and you have tried every one of them. (It is different with a claim that there is some number of a kind. There one example is enough.)
 
-![Figure 3. Stones for the numbers 0 to 40. An example is a stone, and no number of stones is a far bank.](figs/03-en.svg)
+![Figure 3. Two rows of stones. Behind the last of Oliver's forty squares there is water. In the row of the keeper forty stones hold, and the stone for 40 breaks.](figs/03-en.svg)
 
 The third page was short again, and Oliver was sure of it. *If n² is even, then n is even, because n times n can be even only if n is even.*
 
@@ -52,17 +52,17 @@ This time two planks hung in the middle of the ditch, and each of them lay on th
 
 Oliver sat on the bank in the keeper's slippers. The keeper brought out the box of lost hats. People had come this way before, and many of them had kept their page in the hat.
 
-The tall hat said: *If x is smaller than y, then x² is smaller than y².* This holds for $2$ and $5$, and for $0$ and $7$. It fails for $-3$ and $1$, since $9$ is larger than $1$. The page had multiplied $x<y$ by $x$ and by $y$, and a negative number turns such a sign round: from $-3<1$ one gets $9>-3$. The owner had thought of numbers, and by numbers he meant the ones he liked. This is the **missing case**. It is nearly always the same few that are missing: $0$, $1$, a negative number, the prime $2$, an empty box.
+The tall hat said: *If x is smaller than y, then x² is smaller than y².* This holds for $2$ and $5$, and for $0$ and $7$. It fails for $-3$ and $1$, since $9$ is larger than $1$. The page had multiplied both sides of $x<y$ by $x$, as if the sign $<$ always stayed the same. But a negative number turns it round: multiply $-3<1$ by $-3$, and you get $9>-3$. The owner had thought of numbers, and by numbers he meant the ones he liked. This is the **missing case**. It is nearly always the same few that are missing: $0$, $1$, a negative number, the prime $2$, a box with nothing in it.
 
 ![Figure 5. The missing case. On the right of 0 the order stays. The number -3 lands beyond 1.](figs/05-en.svg)
 
-In the second hat there was a claim with a crown on it: *There is a number that is larger than every number.* And the proof: *Take any number n. Then n + 1 is larger.* That is correct, but it gives each number its own larger one. The claim wants a single number for all of them, and this number would have to be larger than itself. The keeper did not argue. He pointed at the box. For each head in the kingdom there is a hat that fits, and for all that there is no hat that fits each head. The words are the same, and their order is not. Chapter 2 was about this: "for each there is one" is a smaller promise than "there is one for each".
+In the second hat there was a claim with a crown on it: *There is a number that is larger than every number.* And the proof: *Take any number n. Then n + 1 is larger.* That is correct, but it gives each number its own larger one. The claim wants a single number for all of them, and this number would have to be larger than itself. The keeper did not argue. He pointed at the box. For each head in the kingdom there is a hat that fits, and for all that there is no hat that fits each head. Only the order of the words has changed. Chapter 2 was about this: "for each there is one" is a smaller promise than "there is one for each".
 
 ![Figure 6. Four heads and four hats. Each head has its hat. No hat is for all heads.](figs/06-en.svg)
 
-The last hat was a small one, and its page proved that $2=1$. *Let a = b. Then a² = ab. Take b² from both sides: (a + b)(a − b) = b(a − b). Cancel a − b. So a + b = b. With b = 1 this says 2 = 1.*
+The last hat was a small one, and its page proved that $2=1$. *Let a = b. Then a² = ab. Take b² from both sides: a² − b² = ab − b². Write each side as a product: (a + b)(a − b) = b(a − b). Cancel a − b. So a + b = b. With b = 1 this says 2 = 1.*
 
-Alice followed an example down the page, as in tale 12.1, and she took $a=b=3$. The line before the last step says $6\cdot0=3\cdot0$, which is right. The next line says $6=3$. So the plank breaks at the word *cancel*. To cancel is to divide, and here one divides by $a-b$, which is $0$. The letters had hidden it well.
+The products are right. Multiply out $(a+b)(a-b)$, and you get $a^2-ab+ab-b^2$, which is $a^2-b^2$. So Alice led an example down the page, as in tale 12.1, and she took $a=b=3$. The line before the last step says $6\cdot0=3\cdot0$, which is right. The next line says $6=3$. So the plank breaks at the word *cancel*. To cancel is to divide, and here one divides by $a-b$, which is $0$. The letters had hidden it well.
 
 ![Figure 7. The step that breaks, with a = b = 3. Both sides are 0, and nothing follows about 6 and 3.](figs/07-en.svg)
 
@@ -80,9 +80,9 @@ Alice followed an example down the page, as in tale 12.1, and she took $a=b=3$. 
 |     And splash was all they heard.
 |
 | So put six questions to your page
-|     Before you walk on it.
-| The ditch is cold, and in the box
-|     Each hat would be a fit.
+|     Before your hat gets wet.
+| The ditch is cold. The box is large,
+|     And is not filled up yet.
 :::
 
 ## Six questions
@@ -98,9 +98,9 @@ Oliver's socks hung on the fence in a row, and he made a list of what each pair 
 | Swapped order | Has one for each, and claims one for all | On what does my chosen thing depend? |
 | Division by $0$ | Cancels something that may be $0$ | Why is it not $0$? |
 
-One thing must be said for the wet pages. A fault in a proof does not make its claim false. All three pages of Oliver were about the lemma, and the lemma is true. A broken bridge tells you that you have not arrived. It does not tell you that there is no other side. If you want to show that a claim is false, you need a case in which it fails, as $-3$ and $1$ did for the tall hat.
+One thing must be said for the wet pages. A fault in a proof does not make its claim false. All three pages of Oliver were about the lemma, and the lemma is true. When a bridge breaks, there may still be a far bank. If you want to show that a claim is false, you need a case in which it fails, as $-3$ and $1$ did for the tall hat.
 
-Then Alice took the page of the afternoon out of her pocket, and they put the six questions to it first. It starts at a fraction that is supposed to have the square $2$, and at an odd $n$ in the lemma. It speaks of any such number. The lemma is proved without the claim. Each whole number is even or odd, and there is no third kind. The number $c$ is chosen after $a$ and only for this $a$. And the page says that $b$ is not $0$.
+Then Alice took the page of the afternoon out of her pocket, and they put the six questions to it first. It starts at a fraction that is supposed to have the square $2$, and at an odd $n$ in the lemma. It speaks of any such number. The lemma is proved without the claim. Each whole number is even or odd, and there is no third kind. A fraction may have a minus sign, and the page says why the sign can be dropped. The number $c$ is chosen after $a$ and only for this $a$. And the page says that $b$ is not $0$.
 
 She laid it into the frame, and the planks came. She went over first, then the cat, and then Oliver in the slippers.
 
@@ -110,7 +110,7 @@ She laid it into the frame, and the planks came. She went over first, then the c
 
 From the other side of the ditch they could see the back wall of the gatehouse, and in it a very small window with a light behind it. Oliver asked if they might now show the page to the gate.
 
-The gate does not read paper, said the keeper. It has a clerk, who sits behind the small window. People had told that clerk "it's right" more often than anybody could count, and "it's easy" too, and he had never understood either. He knows two words, yes and no. How does one say "so" to somebody who knows only yes and no? That is the next story.
+The gate does not read by itself, said the keeper. A clerk reads for it, who sits behind the small window, and to chalk and to paper he always says no, because he does not know the words that people use. They had told him "it's right" more often than anybody could count, and "it's easy" too, and he had never understood either. How does one say "so" to such a reader? That is the next story.
 
 ## The mathematical secret
 
