@@ -70,6 +70,7 @@ if __name__ == '__main__':
     assert COUNTS == {'rim': 97, 'radius': 155, 'lentil': 75}
     assert [round(BELOW[w](.5), 9) for w in WAYS] == [round(1 / 3, 9), .5, .25]
     assert abs(2 * sqrt(1 - .25) - sqrt(3)) < 1e-12
+    assert abs(asin(.5) - pi / 6) < 1e-12 and abs(2 / pi * asin(1) - 1) < 1e-12
     for w in WAYS:
         assert abs(count(w, 60_000, 9) / 60_000 - BELOW[w](.5)) < .008
         for d in (.2, .5, .8):

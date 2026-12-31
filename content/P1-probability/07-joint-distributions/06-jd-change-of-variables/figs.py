@@ -7,30 +7,30 @@ from sums import DENSITY, across, landings, peg
 TEXT = {
     'en': dict(
         long='long', short='short', side='side', who=['Oliver: 1/3', 'Alice: 1/2', 'the kite maker: 1/4'], first='first point',
-        inner='in: small', outer='out: large', step='step in r', turn='angle',
+        inner='the inner piece', outer='the outer piece', step='step in r', turn='angle',
         names=['Oliver', 'Alice', 'the kite maker'], area=['1/3', '1/2', '1/4'], axis='distance from the centre',
         peg='peg', one='1 step', two='2 steps', law='density of the distance', steps='steps from the peg', best='largest at 1',
         road=[('A long straw', 'distance below 1/2'), ('Three ways', '1/3, 1/2, 1/4'), ('Rings', 'density 2r on the table'),
-              ('The factor', 'r, or a determinant'), ('Round the peg', 'distance and direction'), ('An egg', 'fathers and sons')],
+              ('The factor', 'r: more room outside'), ('Round the peg', 'distance and direction'), ('The next cloud', 'fathers and sons')],
         titles=['A round table with a triangle of chalk whose corners lie on the edge. One straw passes near the centre and its piece on the table is longer than a side, another passes near the edge and its piece is shorter',
                 'Three round tables. On the first an arc of a third of the edge is marked, on the second the inner half of a ruler, on the third a disc with half the radius',
                 'A table with rings of equal width. One piece of a ring lies near the centre and one further out, both over the same angle, and the outer piece is larger',
                 'Three curves for the density of the distance from 0 to 1: one that climbs steeply at the end, a level one, and a straight line from 0 to 2. The areas from 0 to 1/2 are marked',
                 'On the left two hundred points round a peg with circles at 1 and 2 steps. On the right the curve of the density of the distance, 0 at the peg and largest at 1',
-                'Six steps: a long straw, three ways, rings, the factor, round the peg, an egg']),
+                'Six steps: a long straw, three ways, rings, the factor, round the peg, the next cloud']),
     'vi': dict(
         long='dài', short='ngắn', side='cạnh', who=['Oliver: 1/3', 'Alice: 1/2', 'bác thợ diều: 1/4'], first='điểm thứ nhất',
-        inner='trong: nhỏ', outer='ngoài: lớn', step='bước theo r', turn='góc',
+        inner='ô trong nhỏ', outer='ô ngoài lớn', step='bước theo r', turn='góc',
         names=['Oliver', 'Alice', 'bác thợ diều'], area=['1/3', '1/2', '1/4'], axis='khoảng cách đến tâm',
         peg='cọc', one='1 bước', two='2 bước', law='mật độ của khoảng cách', steps='số bước tính từ cọc', best='lớn nhất ở 1',
         road=[('Cọng rơm dài', 'khoảng cách dưới 1/2'), ('Ba cách', '1/3, 1/2, 1/4'), ('Những vành tròn', 'trên bàn, mật độ 2r'),
-              ('Hệ số', 'r, hay một định thức'), ('Quanh cái cọc', 'khoảng cách và hướng'), ('Quả trứng', 'những người cha và con')],
+              ('Hệ số diện tích', 'r: ở ngoài rộng hơn'), ('Quanh cái cọc', 'khoảng cách và hướng'), ('Đám mây kế tiếp', 'những người cha và con')],
         titles=['Một bàn tròn có tam giác phấn với ba đỉnh trên mép. Một cọng rơm đi gần tâm có đoạn trên bàn dài hơn cạnh, một cọng khác đi gần mép có đoạn ngắn hơn',
                 'Ba cái bàn tròn. Trên bàn thứ nhất tô một cung bằng một phần ba mép, trên bàn thứ hai là nửa trong của cây thước, trên bàn thứ ba là hình tròn có nửa bán kính',
                 'Một cái bàn với những vành rộng như nhau. Một mảnh vành ở gần tâm và một mảnh ở xa hơn, cùng chắn một góc, mảnh ngoài lớn hơn',
                 'Ba đường mật độ của khoảng cách từ 0 đến 1: một đường lên rất dốc ở cuối, một đường nằm ngang, và một đường thẳng từ 0 đến 2. Diện tích từ 0 đến 1/2 được tô',
                 'Bên trái là hai trăm điểm quanh một cái cọc với hai đường tròn ở 1 và 2 bước. Bên phải là đường mật độ của khoảng cách, bằng 0 ở cọc và lớn nhất ở 1',
-                'Sáu bước: cọng rơm dài, ba cách, những vành tròn, hệ số, quanh cái cọc, quả trứng']),
+                'Sáu bước: cọng rơm dài, ba cách, những vành tròn, hệ số diện tích, quanh cái cọc, đám mây kế tiếp']),
 }
 WOOD, STRAW = '#ecd9ba', '#a07400'
 
@@ -114,7 +114,7 @@ def rings(t, num):
     for a, words, colour in ((.25, t['inner'], '#fff8ec'), (.85, t['outer'], '#fff')):
         v = radians(end)
         px, py = x + r * a * cos(v), y - r * a * sin(v)
-        w = 104
+        w = 116
         s.line(px - 4, py, px - 40, py, INK, 1.2)
         s.rect(px - 40 - w, py - 14, w, 28, colour, GREY, 1, 6)
         s.text(px - 40 - w / 2, py + 5, words, size=15)
