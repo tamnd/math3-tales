@@ -97,7 +97,7 @@ def mirror(t, num):
 
 
 def two(t, num):
-    s = Sheet(700, 345)
+    s = Sheet(700, 356)
     base, unit, tall = 270, 25, 500
     s.text(180, 28, t['first'], bold=True, size=15)
     s.text(530, 28, t['second'], bold=True, size=15)
@@ -113,9 +113,9 @@ def two(t, num):
         h = abs(w) * tall
         s.rect(z - 17, mid - h if w > 0 else mid, 34, h, ORANGE, opacity=.85)
         s.text(z, mid - h - 8 if w > 0 else mid + h + 18, num(round(w, 3), 3), size=14)
-        s.text(z, 318, k, size=14)
+        s.text(z, 328, k, size=14)
     s.text(196, base + 44, t['peg'], size=14, italic=True)
-    s.text(530, 338, t['peg'], size=14, italic=True)
+    s.text(530, 348, t['peg'], size=14, italic=True)
     return s
 
 
