@@ -62,7 +62,7 @@ Có bốn mảnh: chỉ chuông cửa reo, chỉ chuông bếp reo, cả hai cù
 
 ![Hình 4. Mười sáu ngăn kéo. Trong mỗi ô vuông, hai mảnh trên là *chỉ chuông cửa* và *chỉ chuông bếp*, hai mảnh dưới là *cả hai* và *không chuông nào*. Mảnh được lấy có màu xanh.](figs/04-vi.svg)
 
-Một cái tủ như thế gọi là một **σ-đại số**, đọc là *xích-ma đại số*. Chữ σ là chữ s của tiếng Hy Lạp, nhắc đến chữ *tổng*, một tên gọi cũ của phép *hoặc*. Tập hợp nào nằm trong tủ thì được gọi là **biến cố**. Tập hợp không nằm trong tủ có thể cũng thú vị, nhưng không được cho con số nào. Với ba mươi sáu ô của hai con xúc xắc, ta có thể xếp mọi tập hợp vào tủ, và với bất kỳ danh sách kết quả nào cũng làm được như vậy. Với các đêm của người gác cổng hay các điểm trên cái khay thì phải cẩn thận hơn. Vì sao, đến cuối chương ta sẽ thấy, trong một hành lang tròn.
+Một cái tủ như thế gọi là một **σ-đại số**, đọc là *xích-ma đại số*. Chữ σ là chữ s của tiếng Hy Lạp, nhắc đến chữ *tổng*, một tên gọi cũ của phép *hoặc*. Tập hợp nào nằm trong tủ thì được gọi là **biến cố**. Tập hợp không nằm trong tủ có thể cũng thú vị, nhưng không được cho con số nào. Với ba mươi sáu ô của hai con xúc xắc, ta có thể xếp mọi tập hợp vào tủ, và với bất kỳ danh sách kết quả nào cũng làm được như vậy. Với các đêm của người khuân hành lý hay các điểm trên cái khay thì phải cẩn thận hơn. Vì sao, đến cuối chương ta sẽ thấy, trong một hành lang tròn.
 
 ## Điều luật dài
 

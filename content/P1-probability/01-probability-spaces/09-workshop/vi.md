@@ -78,7 +78,7 @@ Ba câu đầu làm nhanh được. Đến hai câu cuối thì cứ ngồi xu�
 | 5 | 0,722 | Bốn số khác nhau hết: $\frac{6\cdot5\cdot4\cdot3}{1296}=\frac5{18}$, phần còn lại là $\frac{13}{18}$ | 735 |
 | 6 | 0 | Với mọi $n$, nó không quá $\left(\frac56\right)^n$, mà số này chạy về $0$ | chẳng ai tung mãi mãi được |
 
-*Hai cái cốc.* Các lần rót cao $6$; $3$; $1{,}5$; $0{,}75$; $0{,}375$ và $0{,}1875$ xen-ti-mét. Sau lần thứ sáu, cốc thứ nhất còn $0{,}1875$ xen-ti-mét, chừng hai mi-li-mét. Mỗi lần rót sang trái cao gấp đôi lần rót sang phải ngay sau đó. Vậy cuối cùng cốc trái có gấp đôi cốc phải, và hai cốc có đủ $12$. Thế là $8$ và $4$ xen-ti-mét. Đây chính là đồng xu của người gác cổng, làm bằng nước: lần lẻ $\frac23$, lần chẵn $\frac13$. Còn chia đều cho vô số cốc thì không được. Nếu cốc nào cũng có một ít nước, ít đến mấy cũng vậy, thì chỉ hữu hạn cốc là đã hết $12$ xen-ti-mét. Nếu cốc nào cũng không có gì thì nước vẫn nằm yên trong cốc thứ nhất.
+*Hai cái cốc.* Các lần rót cao $6$; $3$; $1{,}5$; $0{,}75$; $0{,}375$ và $0{,}1875$ xen-ti-mét. Sau lần thứ sáu, cốc thứ nhất còn $0{,}1875$ xen-ti-mét, chừng hai mi-li-mét. Mỗi lần rót sang trái cao gấp đôi lần rót sang phải ngay sau đó. Vậy cuối cùng cốc trái có gấp đôi cốc phải, và hai cốc có đủ $12$. Thế là $8$ và $4$ xen-ti-mét. Đây chính là đồng xu của người khuân hành lý, làm bằng nước: lần lẻ $\frac23$, lần chẵn $\frac13$. Còn chia đều cho vô số cốc thì không được. Nếu cốc nào cũng có một ít nước, ít đến mấy cũng vậy, thì chỉ hữu hạn cốc là đã hết $12$ xen-ti-mét. Nếu cốc nào cũng không có gì thì nước vẫn nằm yên trong cốc thứ nhất.
 
 *Cây kim.* Trong công thức của cây kim, bây giờ chiều dài của kim bằng bề rộng của ván, nên xác suất là $\frac2\pi\approx0{,}637$. Máy tính đã thả một trăm lần, rồi làm lại như thế một nghìn lượt với hạt giống $9$. Cứ $100$ lượt thì có $95$ lượt kim chạm từ $54$ đến $73$ lần. Nếu bạn lệch xa hơn nhiều thì hãy xem lại cách thả của mình. Kim rơi vuông góc với đường kẻ mà không xoay thì lần nào cũng chạm, còn rơi dọc theo đường kẻ thì hầu như không chạm lần nào. Công thức chỉ đúng khi cả hướng và vị trí của kim đều có phân phối đều. Việc ấy các ngón tay của bạn phải lo.
 
@@ -129,7 +129,7 @@ Chín giờ kém mười lăm, cái hộp đã đầy và ông Bodmur phải đ�
 
 Bạn chắc đến đâu rằng nó ra mặt 6? Đến giờ thì ai ngồi quanh bàn cũng trả lời được. Tờ khai có sáu dòng, sáu dòng như nhau, mỗi dòng $\frac16$.
 
-Người gác cổng đi ngang, tay cầm đồng xu của mình. Ông cúi xuống, hé mép hộp ở phía ông, nhìn, rồi rất nhẹ nhàng đặt hộp xuống như cũ. "Tôi không nói là số mấy đâu," ông bảo. "Nhưng là số chẵn đấy."
+Người khuân hành lý đi ngang, tay cầm đồng xu của mình. Ông cúi xuống, hé mép hộp ở phía ông, nhìn, rồi rất nhẹ nhàng đặt hộp xuống như cũ. "Tôi không nói là số mấy đâu," ông bảo. "Nhưng là số chẵn đấy."
 
 Dưới cái hộp chẳng có gì xê dịch. Con xúc xắc vẫn nằm y như trước, và Alice vẫn không biết nó ra số mấy. Thế mà cô cầm bút chì lên, rồi lại dừng tay. Con số $\frac16$ còn đúng không? Nếu không thì được gạch những dòng nào, và phần nặng của các dòng ấy đi đâu?
 

@@ -9,7 +9,7 @@ Khách trọ thì đãng trí, còn chì thì không, cho nên chìa khóa nào 
 
 Những cục chì còn có việc thứ hai. Mỗi đêm có đúng một vị khách rung chuông xin một cốc sữa nóng. Trước khi chuông rung thì không ai biết đó là ai. Nhưng cục chì trên mỗi chìa cho biết tiếng chuông dễ đến từ phòng ấy tới đâu: nửa cân là xác suất $\tfrac12$, một phần tư cân là $\tfrac14$. Tất cả các chìa gộp lại nặng một cân, vì thế nào cũng có người rung chuông.
 
-Cậu Oliver nhìn dọc tấm bảng và thấy những chìa đầu thì nặng, những chìa sau thì nhẹ. Cậu thấy bất công quá. Khách ở phòng $700$ cũng biết khát chứ. Trong lúc người gác cổng còn đang vác cái rương leo cầu thang, Oliver tháo chì xuống và treo lại từ chìa số $1$, chìa nào cũng nặng như nhau.
+Cậu Oliver nhìn dọc tấm bảng và thấy những chìa đầu thì nặng, những chìa sau thì nhẹ. Cậu thấy bất công quá. Khách ở phòng $700$ cũng biết khát chứ. Trong lúc người khuân hành lý còn đang vác cái rương leo cầu thang, Oliver tháo chì xuống và treo lại từ chìa số $1$, chìa nào cũng nặng như nhau.
 
 ## Tấm bảng rơi
 
@@ -32,7 +32,7 @@ Không chia đều được thì chia thế nào? Cả đời ông Bodmur đã t
 | Mặt 6 đầu tiên của xúc xắc | 0,167 | 0,139 | 0,116; 0,096 | 0,482 |
 | Ông thẩm phán bị ho | 0 | 0 | 1; 0 | 0 |
 
-Tấm thứ nhất ta đã gặp ở đồng xu của người gác cổng. Tấm thứ ba làm theo cách ấy với một con xúc xắc: mặt 6 đầu tiên ra ở lần gieo $1$ với xác suất $\tfrac16$, ở lần $2$ với xác suất $\tfrac56\cdot\tfrac16$, vân vân. Ở tấm cuối cùng, phòng $3$ giữ trọn một cân, vì chắc chắn ông thẩm phán sẽ rung chuông. Tấm ấy cũng đúng luật, chỉ có điều hơi buồn tẻ.
+Tấm thứ nhất ta đã gặp ở đồng xu của người khuân hành lý. Tấm thứ ba làm theo cách ấy với một con xúc xắc: mặt 6 đầu tiên ra ở lần gieo $1$ với xác suất $\tfrac16$, ở lần $2$ với xác suất $\tfrac56\cdot\tfrac16$, vân vân. Ở tấm cuối cùng, phòng $3$ giữ trọn một cân, vì chắc chắn ông thẩm phán sẽ rung chuông. Tấm ấy cũng đúng luật, chỉ có điều hơi buồn tẻ.
 
 Bảng chậm treo $\tfrac1{n(n+1)}$ lên chìa số $n$. Vì sao gộp lại đúng một cân? Alice lại lấy dải giấy ra cắt, lần này cắt ở $\tfrac12$, ở $\tfrac23$, ở $\tfrac34$, ở $\tfrac45$. Từ $\tfrac12$ đến $\tfrac23$ dài $\tfrac16$, từ $\tfrac23$ đến $\tfrac34$ dài $\tfrac1{12}$. Đó chính là các quả cân. Sau chìa số $n$, dải giấy đã cắt đến $\tfrac n{n+1}$ và còn lại $\tfrac1{n+1}$. Phần còn lại rồi sẽ nhỏ hơn mọi mẩu giấy vụn, vậy tổng là $1$.
 
@@ -42,7 +42,7 @@ Hai tấm bảng đầu đều mở đầu bằng $\tfrac12$ và nhẹ dần t�
 
 ![Hình 3. Hai tấm bảng mở đầu giống nhau. Cột cuối gộp mọi phòng từ 10 trở đi.](figs/03-vi.svg)
 
-Còn cả một tập hợp phòng, chẳng hạn mọi phòng số chẵn, thì sao? Cứ cộng chì trên các chìa của chúng. Với bảng chia đôi ta được $\tfrac14+\tfrac1{16}+\cdots=\tfrac13$, như đã thấy trong ván cá của người gác cổng. Cứ hai phòng thì có một phòng chẵn, nhưng không phải vì thế mà xác suất phải là một nửa. Chì mới là thứ quyết định.
+Còn cả một tập hợp phòng, chẳng hạn mọi phòng số chẵn, thì sao? Cứ cộng chì trên các chìa của chúng. Với bảng chia đôi ta được $\tfrac14+\tfrac1{16}+\cdots=\tfrac13$, như đã thấy trong ván cá của người khuân hành lý. Cứ hai phòng thì có một phòng chẵn, nhưng không phải vì thế mà xác suất phải là một nửa. Chì mới là thứ quyết định.
 
 ## Chìa khóa trên sàn
 

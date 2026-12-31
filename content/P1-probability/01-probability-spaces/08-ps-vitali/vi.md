@@ -96,7 +96,7 @@ Phép tính không sai ở đâu cả. Vậy trong những điều ta muốn, c�
 
 | Điều ta muốn | Nếu bỏ đi |
 |---|---|
-| Điều luật thứ ba cho danh sách vô hạn | Đồng xu của người gác cổng và cái rương của ông thẩm phán lại thành chuyện bỏ ngỏ |
+| Điều luật thứ ba cho danh sách vô hạn | Đồng xu của người khuân hành lý và cái rương của ông thẩm phán lại thành chuyện bỏ ngỏ |
 | Xoay đi không làm thay đổi gì | Cùng một nhóm đinh, treo cạnh cửa sổ có khi nặng hơn treo cạnh cầu thang |
 | Mỗi họ chọn được một cái đinh | Bà khách không được sơn, và nhiều chứng minh ở nơi khác cũng đổ theo |
 | Tập hợp đinh *nào* cũng có một con số | Có những câu hỏi không được trả lời bằng số |

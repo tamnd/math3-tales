@@ -7,7 +7,7 @@ by: "Sign above the counter of the customs house"
 
 The customs officer of the town in the fog would let an elephant through, if it was written on the list. Two had gone through already, both very quiet. What he would not let through was a surprise, for in all his years at the counter nobody had ever managed to fill in the form for one.
 
-Alice, Oliver and Professor Abel stood before him with three suitcases. Behind the window lay the fog. On the wall hung the timetable: "The train arrives at 4.10, probably." Beside the last word stood a small number. In this town people put a number beside a doubt, as other people put a price beside a cheese. Nobody is offended by a doubt here. But anybody who is sure of a thing and cannot say why is asked to wait outside.
+Alice and Oliver stood before him with three suitcases. Behind the window lay the fog. On the wall hung the timetable: "The train arrives at 4.10, probably." Beside the last word stood a small number. In this town people put a number beside a doubt, as other people put a price beside a cheese. Nobody is offended by a doubt here. But anybody who is sure of a thing and cannot say why is asked to wait outside.
 
 In Oliver's pocket the officer found two dice, a red one and a white one. He rolled the red one over the counter, watched it stop, and frowned. Then he gave Oliver a form. Its first line asked: *What can happen when you throw this?* Oliver thought for a long time. Then he wrote *Something*, signed his name, and picked up his suitcase.
 
@@ -24,7 +24,7 @@ The officer had one test for such a list. The die is thrown and comes to rest. N
 | 1, 2, 3, 4, 5, 6, an even number | The die shows a 6, and two hands go up |
 | 1, 2, 3, 4, 5, 6 | One hand each time. Stamped |
 
-The second list was not dishonest. Oliver had simply never been lucky enough to think of the 6. But a thing that one has left off a list does not stay away for that reason.
+The second list was not dishonest. Oliver had simply never been lucky enough to think of the 6.
 
 ![Figure 1. The die shows a 6. On a good list exactly one line raises its hand.](figs/01-en.svg)
 
@@ -34,11 +34,11 @@ One throw is called an **experiment**, even if nobody wears a white coat for it.
 
 Then the officer wanted a form for both dice together. Oliver had learned his lesson. He would write down the sum of the two numbers, for that is what everybody looks at. The smallest sum is $2$ and the largest is $12$, so his list had eleven lines, and exactly one of them comes true at each throw. It got its stamp.
 
-Beside each line there was a box for a number. In this town all that can happen weighs $1$ together, and each line gets a share of this weight. The share is the chance of the line, or its **probability**. If a line has nearly the whole weight, one may lay the table for it. If it has very little, one should not send out invitations. Oliver had eleven lines, so he divided fairly and wrote $\tfrac1{11}$ in each box.
+Beside each line there was a box for a number. In this town all that can happen weighs $1$ together, and each line gets a share of this weight. The share is the chance of the line, or its **probability**. Oliver had eleven lines, so he divided fairly and wrote $\tfrac1{11}$ in each box.
 
 The officer looked at the boxes and offered him a bet. They would throw both dice until a sum of $2$ came or a sum of $7$. With a $2$ the officer would wash the cups of the customs house, and with a $7$ Oliver would do it. By Oliver's own numbers nothing could be fairer.
 
-Oliver washed the cups. There were fourteen. Now, one lost bet proves nothing, because in the fairest bet somebody has to stand at the sink. But Alice, who was drying, thought about the colours of the dice while she dried.
+Oliver washed the cups. There were fourteen. One lost bet proves nothing, because in the fairest bet somebody has to stand at the sink. But Alice, who was drying, thought about the colours of the dice.
 
 To make a $2$, the red die must show $1$ and the white die must show $1$. There is no other way. To make a $3$ there are two ways: red $1$ and white $2$, or red $2$ and white $1$. They look different on the table, and only the sum cannot tell them apart. When Oliver added the two numbers, he had thrown something away without noticing it.
 
@@ -56,7 +56,7 @@ Now it was easy to see who washes up. On the slanted line of the sevens lie six 
 
 ![Figure 4. The number of cells for each sum. Together they are 36.](figs/04-en.svg)
 
-Was Oliver's list wrong? The list was good, and it kept its stamp. The weights were wrong. Eleven lines with the weights $1,2,3,4,5,6,5,4,3,2,1$ thirty-sixths are a perfectly sound description of the same two dice. But a short list has forgotten things. Ask Oliver's list how often the red die shows a six, and it looks at the ceiling, because the colours went overboard on the first day. So the choice of the list belongs to the thinking. It must be fine enough for the questions that will come. And equal weights are never a gift of the list. They need a reason of their own.
+Was Oliver's list wrong? One hand goes up at each throw, so it kept its stamp. The weights were wrong. If he writes $\tfrac1{36}$ beside the $2$, $\tfrac2{36}$ beside the $3$ and so on, each time the number of cells in Figure 4, then his eleven lines describe the same two dice correctly. But a short list has forgotten things. Ask Oliver's list how often the red die shows a six, and it looks at the ceiling, because the colours went overboard on the first day. So the choice of the list belongs to the thinking. It must be fine enough for the questions that will come. Whoever makes the weights equal has to give a reason for that as well.
 
 While the cups dried, Alice hung a notice over the counter:
 
@@ -81,7 +81,7 @@ While the cups dried, Alice hung a notice over the counter:
 
 ## What one may ask
 
-The second page of the form was for questions. The officer collected them. He did not want to hear about luck, or about what the dice might feel. A question for this page had to be a sentence which is either true or false as soon as the dice lie still, for example "The sum is seven."
+The second page of the form was for questions. The officer collected them. A question for this page had to be a sentence which is either true or false as soon as the dice lie still, for example "The sum is seven."
 
 Take a pencil and go over the map with such a sentence. Wherever it is true, colour the cell. When you have finished, the coloured cells know everything that the sentence knows. You may throw the sentence away and keep the cells. Such a set of outcomes is an **event**, and it happens when the outcome of the throw is one of its cells. The weight of an event is the sum of the weights of its cells.
 
@@ -93,13 +93,13 @@ Take a pencil and go over the map with such a sentence. Wherever it is true, col
 | The sum is at least 2 | The whole map | 36 | 1 |
 | The sum is 1 | No cell at all | 0 | 0 |
 
-The last two are allowed as well. The whole map always happens, and it is the **sure event**. The set without any cell never happens, and it is the **impossible event**. The officer had a special drawer for it, which was very tidy.
+The last two are allowed as well. The whole map always happens, and it is the **sure event**. The set without any cell never happens, and it is the **impossible event**.
 
 Because all cells weigh the same here, one only has to count them and divide by $36$. On a map with unequal weights the counting is worth nothing, and one must add the weights themselves.
 
-And what does $\tfrac6{36}$ promise about the next throw? It gives the weight of the sentence before the dice fall, on this map and with these weights. It does not say that one of the next six throws will bring a seven.
+And what does a chance of $\tfrac6{36}$ say about real throws? If one throws the two dice very often, a seven comes in about one sixth of the throws, so about $1000$ times in $6000$. Why a long row keeps to the chance is the subject of Chapter 10, and until then we take it on trust. In a short row nothing is promised. The next six throws may bring no seven, or three.
 
-One more thing had to be put right. "The sum is two" has a single cell, and Oliver wanted to write that the outcome and the event were the same. But the cell $(1,1)$ is a way for the dice to lie, and the event is a set that holds this cell and no other. An egg in a box is not a box, even if there is only one egg.
+One more thing had to be put right. "The sum is two" has a single cell, and Oliver wanted to write that the outcome and the event were the same. But the cell $(1,1)$ is a way for the dice to lie, and the event is a set that holds this cell and no other, as a box with one egg in it is not an egg.
 
 ## And, or, not
 
@@ -115,7 +115,7 @@ The word *not* asks for the rest of the map. The sum is not seven in $36-6=30$ c
 
 ![Figure 6. And is the overlap, or is everything that has a colour, not is the rest. Two events without a common cell may simply be added.](figs/06-en.svg)
 
-Sometimes two events have no cell in common. A sum of $7$ and a sum of $4$ cannot both happen at one throw. Such events are **disjoint**, and only for them may one add without a second look: $6+3=9$ cells for "seven or four". And sometimes one event lies wholly inside another. Whenever the sum is twelve, red shows a six, so the cell of the first is a cell of the second. Then the smaller one can never have the greater chance.
+Sometimes two events have no cell in common. A sum of $7$ and a sum of $4$ cannot both happen at one throw. Such events are **disjoint**, and only for them may one add without a second look: $6+3=9$ cells for "seven or four". And sometimes one event lies wholly inside another. Whenever the sum is twelve, red shows a six, so the cell of the first is a cell of the second. The larger event has all the cells of the smaller one and some more, and no cell weighs less than $0$. So the smaller event never has the greater chance: here it is $\tfrac1{36}$ against $\tfrac6{36}$.
 
 ## The road so far
 
@@ -137,9 +137,9 @@ What can happen? The porter wrote $1$, for a head at the first throw. Under it h
 >
 > $$\mathbb P(A)=\sum_{\omega\in A}p_\omega .$$
 >
-> Only if all outcomes weigh the same, $\mathbb P(A)=\dfrac{|A|}{|\Omega|}$.
+> If all outcomes weigh the same, then $\mathbb P(A)=\dfrac{|A|}{|\Omega|}$.
 
-How to read the signs: $\Omega$ is a Greek letter, a large omega, and $\omega$ is the small one. The sign $\in$ says "is one of", and $\subseteq$ says "lies inside". One reads $\mathbb P(A)$ as "the chance of $A$". The sum under $\sum$ takes each outcome $\omega$ of $A$ once, and an empty sum is $0$. The bars in $|A|$ mean the number of outcomes in $A$. Here $\Omega$ was the map of $36$ cells, and one $\omega$ was a cell such as $(6,1)$.
+How to read the signs: $\Omega$ is a Greek letter, a large omega, and $\omega$ is the small one. The sign $\in$ says "is one of", and $\subseteq$ says "lies inside". One reads $\mathbb P(A)$ as "the chance of $A$". The sign $\sum$ says that one adds: here the weight $p_\omega$ of each outcome $\omega$ that lies in $A$. If $A$ is "the sum is three", its outcomes are $(1,2)$ and $(2,1)$, and $\mathbb P(A)=\tfrac1{36}+\tfrac1{36}$. A sum without any term is $0$. The bars in $|A|$ mean the number of outcomes in $A$. Here $\Omega$ was the map of $36$ cells, and one $\omega$ was a cell such as $(6,1)$.
 
 ## Alice's notebook
 

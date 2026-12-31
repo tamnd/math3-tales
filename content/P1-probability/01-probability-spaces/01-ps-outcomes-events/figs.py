@@ -140,10 +140,15 @@ def small(s, t):
         s.text(x0 + 76, 24, title, bold=True)
 
         def fill(p, k=k, chosen=chosen):
+            if k == 0 and p in SEVEN ^ RED6:
+                return (BLUE if p in SEVEN else ORANGE), .22
             if p not in chosen:
                 return PALE, .7
-            return (ORANGE if k == 3 and p in FOUR else BLUE), .6
+            return (ORANGE if (k == 3 and p in FOUR) or (k == 1 and p not in SEVEN) else BLUE), .6
         board(s, x0, 38, 23, 23, fill)
+        if k < 2:
+            s.rect(x0, 38 + 5 * 26, 23, 23, '#fff')
+            split(s, x0, 38 + 5 * 26, 23, 23)
         s.text(x0 + 76, 222, line, size=15)
 
 

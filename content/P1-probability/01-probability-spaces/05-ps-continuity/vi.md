@@ -5,11 +5,11 @@ quote: "Mặt này hướng lên trên. Không hôm nay thì hôm khác."
 by: "Nhãn dán trên cái rương của ông thẩm phán về hưu"
 ---
 
-Cái rương của ông thẩm phán về hưu đã đuổi theo chủ suốt mười một năm, và một buổi tối, ngay trước tiếng cồng, nó đến nơi. Khắp mặt rương dán đầy tem của các bến cảng. Bên trong là bốn mươi quyển luật. Người gác cổng đi vòng quanh cái rương hai lượt. Ông luồn một tay xuống dưới thử, rồi rút tay ra.
+Cái rương của ông thẩm phán về hưu đã đuổi theo chủ suốt mười một năm, và một buổi tối, ngay trước tiếng cồng, nó đến nơi. Khắp mặt rương dán đầy tem của các bến cảng. Bên trong là bốn mươi quyển luật. Người khuân hành lý đi vòng quanh cái rương hai lượt. Ông luồn một tay xuống dưới thử, rồi rút tay ra.
 
 Với va li thì ông tung đồng xu cho đến khi ra mặt ngửa. Còn cái rương cỡ này, ông giải thích, phải để qua đêm mà nghĩ. Vậy mỗi tối ông chỉ tung một lần, lúc tiếng cồng vang lên. Ra mặt ngửa thì ông vác rương lên phòng số $3$. Ra mặt sấp thì ai về giường nấy.
 
-Ông thẩm phán muốn có giấy trắng mực đen. Ông đặt lên quầy một tờ giấy: *Sẽ có một đêm cái rương được đưa lên.* Nhưng ở thị trấn này chẳng ai ký dưới một câu như thế mà không ghi con số bên cạnh, và người gác cổng ngồi cắn bút. Ông phải ghi số mấy?
+Ông thẩm phán muốn có giấy trắng mực đen. Ông đặt lên quầy một tờ giấy: *Sẽ có một đêm cái rương được đưa lên.* Nhưng ở thị trấn này chẳng ai ký dưới một câu như thế mà không ghi con số bên cạnh, và người khuân hành lý ngồi cắn bút. Ông phải ghi số mấy?
 
 ## Đêm này qua đêm khác
 
@@ -31,7 +31,7 @@ Mỗi đêm thêm một chút, mà không đêm nào được $1$.
 
 Nói về từng đêm thì ông đúng. Nhưng tờ giấy của ông đâu có ghi ngày. *Đến đêm thứ mười thì rương đã lên* là một biến cố, còn *có một đêm rương được đưa lên* là một biến cố khác, lớn hơn mọi biến cố có ghi ngày. Nếu đến đêm thứ ba rương đã lên, thì đến đêm thứ tư, thứ năm, thứ mười rương cũng đã lên. Các biến cố ấy lớn dần, biến cố trước nằm trong biến cố sau. Gộp tất cả lại thì được *có một đêm*.
 
-Vậy biến cố lớn có xác suất bao nhiêu? Nó chứa mọi biến cố kia, nên ít nhất là $\tfrac12$, ít nhất là $\tfrac78$, ít nhất là $\tfrac{1023}{1024}$. Có số nào nhỏ hơn $1$ mà không thua tất cả những số ấy không? Không có, vì phần còn ngờ cứ qua một đêm lại giảm một nửa, và rồi sẽ nhỏ hơn bất kỳ khe hở nào ta kể ra được. Mà xác suất thì không vượt quá $1$. Người gác cổng cứ việc ghi số $1$.
+Vậy biến cố lớn có xác suất bao nhiêu? Nó chứa mọi biến cố kia, nên ít nhất là $\tfrac12$, ít nhất là $\tfrac78$, ít nhất là $\tfrac{1023}{1024}$. Có số nào nhỏ hơn $1$ mà không thua tất cả những số ấy không? Không có, vì phần còn ngờ cứ qua một đêm lại giảm một nửa, và rồi sẽ nhỏ hơn bất kỳ khe hở nào ta kể ra được. Mà xác suất thì không vượt quá $1$. Người khuân hành lý cứ việc ghi số $1$.
 
 ## Có gì đến vào phút chót không?
 
@@ -106,7 +106,7 @@ Vậy số phòng nhảy từ vô hạn xuống $0$. Phép đếm phòng giữ �
 
 ![Hình 6. Từ những đêm có ghi ngày đến một đêm không ghi ngày.](figs/06-vi.svg)
 
-Người gác cổng ghi số $1$ bên cạnh câu văn rồi ký tên. Tiếng cồng vang lên, ông tung đồng xu. Mặt sấp, và ai về giường nấy. Tối thứ hai lại mặt sấp. Tối thứ ba ra mặt ngửa, ông thở dài, xoa hai bàn tay vào nhau và hỏi xin chìa khóa phòng số $3$.
+Người khuân hành lý ghi số $1$ bên cạnh câu văn rồi ký tên. Tiếng cồng vang lên, ông tung đồng xu. Mặt sấp, và ai về giường nấy. Tối thứ hai lại mặt sấp. Tối thứ ba ra mặt ngửa, ông thở dài, xoa hai bàn tay vào nhau và hỏi xin chìa khóa phòng số $3$.
 
 Ông Bodmur quay lại tấm bảng sau lưng. Trên đó treo vô số chìa khóa, mỗi chiếc đeo một quả cân nhỏ bằng chì. Cả tấm bảng chịu đúng một cân, không hơn không kém. Phải tay Oliver thì cậu làm mọi quả cân nặng bằng nhau cho công bằng. Có làm được không?
 

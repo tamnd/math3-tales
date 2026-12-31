@@ -40,7 +40,7 @@ Khoảnh khắc ấy nằm trong mọi quãng ở các hàng trên. Vậy xác s
 
 Ai tính ngăn nắp sẽ thấy nhẹ cả người. Tám giờ rưỡi thuộc nửa giờ đầu hay nửa giờ sau? Để bên nào cũng được. Hai đầu của một quãng chẳng nặng gì.
 
-Oliver đã gặp chuyện này rồi, hồi nói về những đêm tung đồng xu của người gác cổng. Xác suất $0$ không cấm điều gì xảy ra. Ấm *sẽ* reo, và lúc ấy có một việc xảy ra mà xác suất của nó là $0$. Nhưng cậu sực nhớ tới tấm bảng treo chìa khóa, và cậu nhíu mày. Tấm bảng mà chìa nào cũng nặng $0$ thì cả bảng nặng $0$. Vậy một giờ mà khoảnh khắc nào cũng nặng $0$, sao cả giờ lại không nặng $0$?
+Oliver đã gặp chuyện này rồi, hồi nói về những đêm tung đồng xu của người khuân hành lý. Xác suất $0$ không cấm điều gì xảy ra. Ấm *sẽ* reo, và lúc ấy có một việc xảy ra mà xác suất của nó là $0$. Nhưng cậu sực nhớ tới tấm bảng treo chìa khóa, và cậu nhíu mày. Tấm bảng mà chìa nào cũng nặng $0$ thì cả bảng nặng $0$. Vậy một giờ mà khoảnh khắc nào cũng nặng $0$, sao cả giờ lại không nặng $0$?
 
 "Vì có treo hết lên bảng được đâu," Alice nói chậm rãi. Điều luật thứ ba cộng dọc theo một *danh sách*. Giả sử có người ghi được mọi khoảnh khắc trong giờ ấy thành danh sách, thứ nhất, thứ nhì, thứ ba, thì điều luật sẽ nói đúng: $0+0+0+\cdots=0$, và cái ấm sẽ không reo. Nhưng ấm có reo. Vậy không có danh sách nào như thế cả. Các khoảnh khắc nhiều quá, giống như những đêm không xếp nổi vào cuốn sổ của ông Bodmur, và điều luật thứ ba không hứa gì về những tập hợp không xếp được thành danh sách.
 
