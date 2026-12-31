@@ -20,20 +20,20 @@ TEXT = {
                 'Two Hasse diagrams: seven people with three at the top, and eight people with the mayor alone at the top',
                 'A snail on the side of a step, with marks at one half, three quarters, seven eighths and so on',
                 'Two Hasse diagrams: key and lamp with the pair above them, and 4 and 6 with 12 above them',
-                'The doctor and the smith below, two people with three badges above, and a question mark between these two',
-                'A number line near 1.4 with three upper bounds on the right and a hole',
+                'The doctor and the smith below, two people with three badges above them with a question mark between, and the mayor with four badges on top',
+                'A number line near 1.4 with two upper bounds to the right of a hole',
                 'Two questions one after the other: which upper bounds are there, and is one of them the least']),
     'vi': dict(
         step='bậc', first='bậc 40: được phép, mà cao quá', least='bé nhất', ups='các cận trên', people={0: 'thợ bánh kia', 2: 'bác sĩ', 5: 'thợ rèn', 7: 'quét ống khói', 6: 'cô giáo', 10: 'làm vườn', 4: 'gác đêm', 12: 'thị trưởng'},
-        without='vắng ông thị trưởng', with_='có ông thị trưởng', max3='ba phần tử cực đại', max1='một phần tử lớn nhất', edge='mép bậc: độ cao 1', ground='mặt đất: độ cao 0', key='chìa khóa', lamp='ngọn đèn', pair='khóa và đèn', three='cả ba', next1='cô giáo', next2='gác đêm',
+        without='vắng ông thị trưởng', with_='có ông thị trưởng', max3='ba phần tử cực đại', max1='một phần tử lớn nhất', edge='mép bậc: độ cao 1', ground='mặt đất: độ cao 0', key='chìa khóa', lamp='ngọn đèn', pair='chìa khóa và đèn', three='cả ba', next1='cô giáo', next2='gác đêm',
         hole='cái lỗ: ở đây không có phân số', set='các phân số của tập hợp', q1='Những phần tử nào ở trên cả tập hợp?', a1='các cận trên', q2='Có cái nào ở dưới mọi cái còn lại không?', y='có', n='không', yes='cận trên đúng', one='chỉ có một, nhờ phản đối xứng', no='không có cận trên đúng',
         titles=['Vách đá có các bậc đánh số, bốn lá cờ có mép trên ở 9, 11, 12 và 15, và vòng hoa ở bậc 15',
                 'Trục số với bốn chấm và một tia màu cam bắt đầu từ 15',
                 'Hai biểu đồ Hasse: bảy người với ba người ở trên cùng, và tám người chỉ có thị trưởng ở trên cùng',
                 'Con ốc sên trên mặt bên của một bậc, có vạch ở một nửa, ba phần tư, bảy phần tám và tiếp nữa',
                 'Hai biểu đồ Hasse: chìa khóa và ngọn đèn với bộ đôi ở trên, 4 và 6 với 12 ở trên',
-                'Bác sĩ và thợ rèn ở dưới, hai người có ba huy hiệu ở trên, giữa hai người này là dấu hỏi',
-                'Trục số gần 1,4 với ba cận trên ở bên phải và một cái lỗ',
+                'Bác sĩ và thợ rèn ở dưới, hai người có ba huy hiệu ở trên, giữa hai người này là dấu hỏi, và thị trưởng có bốn huy hiệu ở trên cùng',
+                'Trục số gần 1,4 với hai cận trên ở bên phải một cái lỗ',
                 'Hai câu hỏi nối nhau: có những cận trên nào, và có cái nào bé nhất không']),
 }
 
@@ -61,9 +61,12 @@ def badge(s, x, y, what, k=1.0):
 
 def plate(s, x, y, b, words, colour=SAND, k=1.0):
     """The badges b in a frame, with some words below them."""
-    s.rect(x - 62 * k, y - 28 * k, 124 * k, 58 * k, colour, INK, 1.8, r=9)
+    w = 62 if len(b) < 4 else 74
+    s.rect(x - w * k, y - 28 * k, 2 * w * k, 58 * k, colour, INK, 1.8, r=9)
     for i, what in enumerate(b):
-        badge(s, x + 33 * k * (i - (len(b) - 1) / 2), y - 8 * k, what, .92 * k)
+        badge(s, x + 33 * k * (i - (len(b) - 1) / 2), y - 10 * k, what, .86 * k)
+    if not b:
+        s.ring(x, y - 9 * k, 13 * k, colour='#77716a', width=1.6, dash='4 3.5')
     s.text(x, y + 24 * k, words, size=14, bold=True)
 
 
@@ -162,6 +165,8 @@ def climb(t, num):
     for i, v in enumerate(SNAIL):
         s.line(292, up(v), 318, up(v), INK, 2)
         s.line(222, up(low), 222, up(v), COLOURS[i % 4], 9)
+        if i == 3:
+            s.line(318, up(v), 366, up(v), INK, 1.2)
         if i < 4:
             a, b = v.numerator, v.denominator
             s.text(330 + (44 if i == 3 else 0), up(v) + 6, f'{a}/{b}', at='start', size=18 if i < 3 else 15, bold=True)
@@ -191,16 +196,19 @@ def least_two(t, num):
 
 
 def roofs(t, num):
-    s = Sheet(700, 250)
-    at = {'doctor': (210, 192), 'smith': (490, 192), 'one': (210, 60), 'two': (490, 60)}
-    names = dict(doctor=t['people'][2], smith=t['people'][5], one=t['next1'], two=t['next2'])
+    s = Sheet(700, 360)
+    at = {'doctor': (210, 306), 'smith': (490, 306), 'one': (210, 178), 'two': (490, 178), 'mayor': (350, 52)}
+    names = dict(doctor=t['people'][2], smith=t['people'][5], one=t['next1'], two=t['next2'], mayor=t['people'][12])
+    for a in ('one', 'two'):
+        assert inside(NEXT[a], NEXT['mayor'])
+        s.line(*at[a], *at['mayor'], INK, 2.4)
     for a in ('doctor', 'smith'):
         for b in ('one', 'two'):
             assert inside(NEXT[a], NEXT[b])
             s.line(*at[a], *at[b], INK, 2.4)
     for who, (x, y) in at.items():
-        plate(s, x, y, NEXT[who], names[who], LIGHT[1] if y > 100 else '#fffdf7', 1.2)
-    s.text(350, 74, '?', ORANGE, size=34, bold=True)
+        plate(s, x, y, NEXT[who], names[who], LIGHT[1] if y > 200 else '#fffdf7', 1.2)
+    s.text(350, 188, '?', ORANGE, size=34, bold=True)
     return s
 
 
@@ -208,27 +216,26 @@ def gap(t, num):
     s = Sheet(700, 200)
 
     def at(v):
-        return 40 + (float(v) - 1.38) * 5000
+        return 40 + (float(v) - 1.405) * 31000
 
     y, hole = 110, at(2 ** .5)
     s.line(10, y, hole - 7, y, BLUE, 6)
     s.arrow(hole + 7, y, 694, y, GREY, 2, head=11)
     s.ring(hole, y, 7, colour=ORANGE, width=3, dash='')
-    for k in range(138, 152):
-        x = at(k / 100)
-        if 20 < x < 690:
-            s.line(x, y - 6, x, y + 6, GREY, 1.4)
-            if k % 2 == 0:
-                s.text(x, y + 30, num(k / 100, 2), '#666', size=14)
-    for v, h in ((ABOVE[1], 0), (ABOVE[2], 22), (ABOVE[3], 52)):
+    for k in range(1405, 1426):
+        x = at(k / 1000)
+        s.line(x, y - 5 - 2 * (k % 5 == 0), x, y + 5 + 2 * (k % 5 == 0), GREY, 1.4)
+        if k in (1405, 1410, 1420, 1425):
+            s.text(x, y + 30, num(k / 1000, 3), '#666', size=14)
+    for v, digits in ((ABOVE[2], 2), (ABOVE[3], 3)):
         x = at(v)
-        s.dot(x, y, INK, 5)
-        s.line(x, y - 8, x, y - 22 - h, INK, 1.4)
-        s.text(x + (0 if v == ABOVE[1] else 6), y - 28 - h, num(float(v), 1 if v == ABOVE[1] else (2 if v == ABOVE[2] else 3)), at='middle' if v == ABOVE[1] else 'start', bold=True)
+        s.dot(x, y, INK, 6)
+        s.line(x, y - 9, x, y - 22, INK, 1.4)
+        s.text(x, y - 28, num(float(v), digits), bold=True)
     s.arrow(hole, 176, hole, y + 14, ORANGE, 2.2)
     s.text(hole + 12, 182, t['hole'], ORANGE, at='start', size=15, bold=True)
-    s.text(14, 90, t['set'], BLUE, at='start', size=15, bold=True)
-    s.text(690, 60, t['ups'], at='end', size=15, bold=True)
+    s.text(14, 82, t['set'], BLUE, at='start', size=15, bold=True)
+    s.text(690, 46, t['ups'], at='end', size=15, bold=True)
     return s
 
 
