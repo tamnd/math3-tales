@@ -7,13 +7,13 @@ LIGHT = '#f2c14e'
 HOLE = (5, 2)                       # column and row of the lamp post, counted from 0 at the top left
 TEXT = {
     'en': dict(start='start', m3='after 3 moves', m7='after 7 moves', goal='goal', match='match', post='the lamp post', first='the first tile',
-               middle='goes round the middle', three='three', five='five',
+               middle='goes round the middle', three='three', five='five', down='three down', L='left', M='middle', R='right', odd='1, 3 or 5 coins', even='2 or 4 coins',
                t1='Three coins on three saucers at the start, after three moves and after seven moves', t2='Twenty lamps on steps, with matches at 0, 4 and 8. Lamps 1, 2 and 5 are dark',
-               t3='A floor of 8 by 8 squares with a lamp post and four question marks round the middle', t4='Six squares that fill a rectangle of 8 by 13', t5='Oliver on a staircase with an arc over three steps and an arc over five steps'),
+               t3='A floor of 8 by 8 squares with a lamp post and four question marks round the middle', t4='Six squares that fill a rectangle of 8 by 13', t5='Two rings of three saucers. The arrows go round in opposite directions', t6='Oliver on a staircase with arcs of three and of five steps up, and an arc of three steps down'),
     'vi': dict(start='lúc đầu', m3='sau 3 lần chuyển', m7='sau 7 lần chuyển', goal='đích', match='diêm', post='cột đèn', first='viên gạch đầu tiên',
-               middle='đặt quanh điểm giữa', three='ba bậc', five='năm bậc',
+               middle='đặt quanh tâm của sàn', three='ba bậc', five='năm bậc', down='xuống ba bậc', L='trái', M='giữa', R='phải', odd='1, 3 hay 5 đồng', even='2 hay 4 đồng',
                t1='Ba đồng xu trên ba cái đĩa: lúc đầu, sau ba lần chuyển và sau bảy lần chuyển', t2='Hai mươi ngọn đèn trên các bậc, có diêm ở 0, 4 và 8. Các đèn 1, 2 và 5 tối',
-               t3='Cái sàn 8 nhân 8 ô có cột đèn và bốn dấu hỏi quanh điểm giữa', t4='Sáu hình vuông lấp kín hình chữ nhật 8 nhân 13', t5='Oliver đứng trên cầu thang, có một cung qua ba bậc và một cung qua năm bậc'),
+               t3='Cái sàn 8 nhân 8 ô có cột đèn và bốn dấu hỏi quanh tâm', t4='Sáu hình vuông lấp kín hình chữ nhật 8 nhân 13', t5='Hai vòng ba cái đĩa. Mũi tên ở hai vòng chạy ngược chiều nhau', t6='Oliver đứng trên cầu thang, có cung đi lên ba bậc, cung đi lên năm bậc và cung đi xuống ba bậc'),
 }
 
 
@@ -127,6 +127,17 @@ def draw(lang, t, num):
         s.text(x + (a + side / 2) * u, y + (b + side / 2) * u + 6 + side * .7, side, bold=True, size=15 + side)
     s.save('04', lang, t['t4'])
 
+    s = Sheet(700, 268)
+    for x0, coins, words, c in ((70, 3, 'odd', ORANGE), (410, 4, 'even', BLUE)):
+        at = {'A': (x0 + 10, 186), 'B': (x0 + 110, 62), 'C': (x0 + 210, 186)}
+        for a, b in sorted({(a, b) for k, a, b in moves(coins) if k == 1}):
+            (p, q), (v, w) = at[a], at[b]
+            s.arrow(p + .3 * (v - p), q + .3 * (w - q), p + .7 * (v - p), q + .7 * (w - q), c, 3.4)
+        for (x, y), name in zip(at.values(), 'LMR', strict=True):
+            s.path(f'M{x - 40} {y - 7}h80q-7 13 -25 13h-30q-18 0 -25 -13z', fill='#fff', stroke=INK, width=1.8)
+            s.text(x, y - 20 if name == 'M' else y + 28, t[name], size=15)
+        s.text(x0 + 110, 254, t[words], bold=True)
+    s.save('05', lang, t['t5'])
     s = Sheet(700, 330)
     n, w, h, x0, y0 = 7, 74, 26, 90, 282
     stairs(s, x0, y0, n, w, h, 318)
@@ -140,7 +151,11 @@ def draw(lang, t, num):
     s.add(kit.person('oliver', x0 + 26, y0, .6, 1, 20))
     s.text(262, 194, t['three'], bold=True)
     s.text(296, 74, t['five'], bold=True)
-    s.save('05', lang, t['t5'])
+    (a, b), (p, q) = at[5], at[2]
+    s.path(f'M{a:.0f} {b + 30}Q{a - 10:.0f} {q + 62} {p + 16:.0f} {q + 40}', stroke=BLUE, width=3, extra='stroke-dasharray="7 5"')
+    s.poly([(p + 4, q + 37), (p + 19, q + 34), (p + 16, q + 48)], BLUE)
+    s.text(a - 4, q + 72, t['down'], bold=True)
+    s.save('06', lang, t['t6'])
 
 
 both(draw, TEXT)
