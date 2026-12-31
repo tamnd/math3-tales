@@ -22,10 +22,10 @@ TEXT = {
         titles=['Ba cách xếp 24 bưu kiện', 'Chú mèo ở chỗ cuối cùng', 'Năm hàng năm cần 25 kiện', 'Các đống từ 1 đến 12 kiện', 'Cái sàng đến 100',
                 'Số sáu trong bốn nhân chín', 'Hai làng bớt bảy phố', 'Điều gì dựa vào điều gì trong truyện 9.1'],
         table='{} hàng, mỗi hàng {}', label='kiện số 24', rows5='5 hàng', wide5='mỗi hàng ít nhất 5 kiện', missing='có 23 kiện, còn thiếu 2',
-        prime='số nguyên tố', other='không phải', four='4 phố', nine='9 nhà', bag='một bao 6 kiện', two='phần 2 ở đây', three='phần 3 ở đây',
+        prime='số nguyên tố', other='không phải', four='4 phố', nine='9 nhà', bag='một bao 6 kiện', two='thừa số 2 ở đây', three='thừa số 3 ở đây',
         street='phố {}', first='làng, xe thứ nhất', second='làng, xe thứ hai', away='7 phố bằng nhau:', away2='đầy các bao 7 kiện', left='còn lại 1 phố:', left2='đầy các bao 7 kiện',
-        boxes=[('Hàng bằng nhau', 'ít nhất 2 hàng, 2 kiện'), ('Số nguyên tố', 'chỉ xếp được một hàng'), ('Cạnh nhỏ hơn', 'bình phương không quá n'),
-               ('Hai bội hơn kém 1', 'từ Chương 8'), ('Phép thử ngắn', 'và cái sàng'), ('Bổ đề Euclid', 'p chia hết một thừa số')]),
+        boxes=[('Hàng bằng nhau', 'ít nhất 2 hàng, 2 cột'), ('Số nguyên tố', 'chỉ xếp được một hàng'), ('Cạnh nhỏ hơn', 'bình phương không quá n'),
+               ('Hai bội hơn kém 1', 'từ Chương 8'), ('Phép thử ngắn', 'và cái sàng'), ('Bổ đề Euclid', 'một thừa số chia hết cho p')]),
 }
 
 
@@ -100,8 +100,8 @@ def split(t, num):
         step = w / n
         for k in range(n):
             group = k // per
-            s.dot(x + step * (k + .5), 58, colour if group == 0 else GREY, 9)
-        s.ring(x + step * per / 2, 58, step * per / 2 - 1, 21, colour, 2.5)
+            s.dot(x + step * (k + .5), 58, colour if group == 0 else GREY, 7)
+        s.rect(x + 3, 42, step * per - 6, 32, 'none', colour, 2.5, 12)
         s.text(x + w / 2, 100, t[name], size=16)
     s.text(350, 74, '×', size=30)
     for k in range(6):
@@ -120,9 +120,9 @@ def villages(t, num):
         last = k == 7
         y = 20 + 34 * k + (10 if k > 3 else 0) + (6 if last else 0)
         s.rect(150, y, 230, 26, ORANGE if last else BLUE, ORANGE if last else BLUE, 1.5, 4, .35 if last else .2)
-        for j in range(5):
-            parcel(s, 160 + 26 * j, y + 4, 18, ORANGE if last else BLUE, .4)
-        s.text(330, y + 19, '. . . ?', size=16)
+        for j in (0, 1, 2, 7):
+            parcel(s, 160 + 27 * j, y + 4, 18, ORANGE if last else BLUE, .4)
+        s.text(292, y + 18, '.  .  .  ?  .  .  .', size=16)
         s.text(138, y + 19, t['street'].format(k % 4 + 1), at='end', size=15)
     s.line(394, 20, 394, 20 + 34 * 6 + 36, BLUE, 3)
     s.text(410, 132, t['away'], BLUE, 'start', 17, bold=True)

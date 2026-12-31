@@ -39,7 +39,7 @@ It was the neatest table of the day. The postmistress, who had her reading glass
 |
 | They weighed him and they wrote his weight,
 |     They stuck "This Side Up" on his fur.
-| He bore it all. He lay quite straight,
+| He shut his eyes and lay in state,
 |     And only spoilt it with his purr.
 |
 | But when the string came out, he rose
@@ -52,23 +52,23 @@ It was the neatest table of the day. The postmistress, who had her reading glass
 
 Oliver had five failures behind him. Do five failures prove that it cannot be done? Perhaps eleven rows would have worked, and nobody had thought of it.
 
-One could try each number of rows from 2 to 22. That is a real proof, because then no case is missing. But Alice had stopped at four, and she had a reason. Suppose that 23 parcels lie in a proper table. Walk round it until the number of rows is the smaller of the two numbers, or equal to the other. If there were 5 rows, there would be at least 5 parcels in each, and that makes 25. So many parcels are not there. The smaller number can only be 2, 3 or 4.
+One could try each number of rows from 2 to 22. That is a real proof, because then no case is missing. But Alice, who had watched him, said that he could have stopped after four rows, and she had a reason. Suppose that 23 parcels lie in a proper table. Walk round it until the number of rows is the smaller of the two numbers, or equal to the other. If there were 5 rows, there would be at least 5 parcels in each, and that makes 25. So many parcels are not there. The smaller number can only be 2, 3 or 4.
 
 ![Figure 3. Five rows of at least five need 25 parcels. So a table of 23 would have fewer than five rows.](figs/03-en.svg)
 
 The four can be saved as well. Four rows are two double rows, so if two rows leave something over, four rows cannot come out even. There remain two tests: $23=2\cdot11+1$ and $23=3\cdot7+2$. Both fail, and now it is certain for all numbers of rows at once.
 
-A heap that can be laid only as a single row has a number with only two divisors, 1 and itself. (A divisor of a number goes into it without a remainder, as in Chapter 8.) Such a number is called **prime**. A number that can be laid as a proper table is called **composite**.
+Take a heap of two or more parcels that can be laid only as a single row. Its number has only two divisors, 1 and itself. (A divisor of a number goes into it without a remainder, as in Chapter 8.) Such a number is called **prime**. A number that can be laid as a proper table is called **composite**.
 
 Which ones are prime? Oliver guessed that it must be the odd numbers, because the even ones fall into two rows. But 9 lies in three rows of three, and 15 in three rows of five. And 2 is even, and prime all the same: two parcels make no table with at least two in each row. No other even number is prime.
 
 ![Figure 4. The heaps from 1 to 12, each laid as nearly square as it will go. The orange ones are prime.](figs/04-en.svg)
 
-And 1? A single parcel makes no table either. But its two divisors, 1 and itself, are only one divisor, and 1 is counted neither among the primes nor among the composite numbers. This is a choice and no discovery. The reason for the choice will lie in a bowl of stamps in tale 9.3.
+And 1? A single parcel makes no table either. But its two divisors, 1 and itself, are only one divisor, and 1 is counted neither among the primes nor among the composite numbers. People have chosen it so, and in tale 9.3 a letter with sixty stamps shows why.
 
-For a larger number the test goes in the same way. Take 91. The next square is $10\cdot10=100$, so the smaller side is at most 9. And it is enough to try the primes 2, 3, 5 and 7: if some table has 4, 6, 8 or 9 rows, the rows can be taken together in equal groups, and there is a table with 2 or 3 thick rows too. With 7 it goes, $91=7\cdot13$, although 91 looks as if it had never done such a thing. For 97 all four fail, and 97 is prime.
+For a larger number the test goes in the same way. Take 91. The next square is $10\cdot10=100$, so the smaller side is at most 9. And it is enough to try the primes 2, 3, 5 and 7: if some table has 4, 6, 8 or 9 rows, the rows can be taken together in equal groups, and there is a table with 2 or 3 thick rows too. With 7 it goes: $91=7\cdot13$. For 97 all four fail, and 97 is prime.
 
-Whoever wants all the primes up to 100 can save the dividing. The post office has a wall with a hundred pigeonholes. Alice left hole 1 out, put a pea into each second hole after 2, into each third hole after 3, and did the same with 5 and with 7. A hole that still has no pea is prime, for it has a smaller side of more than 10 or no table at all, and the first cannot be with at most 100 parcels. There are 25 of them.
+Whoever wants all the primes up to 100 can save the dividing. The post office has a wall with a hundred pigeonholes. Alice left hole 1 out, put a pea into each second hole after 2, into each third hole after 3, and did the same with 5 and with 7. From 2 up, each hole that still has no pea is prime. To see why, take a composite number up to 100. The smaller side of its table is at most 10, because $11\cdot11$ is already 121. As with 91, there is then a table with 2, 3, 5 or 7 thick rows too. So this number has got a pea. The primes up to 100 are 25.
 
 ![Figure 5. The wall with a hundred holes. The dark holes got no pea: they are the 25 primes up to 100.](figs/05-en.svg)
 
@@ -76,11 +76,11 @@ This way of sorting is called the **sieve of Eratosthenes**.
 
 ## A slip with a blue stain
 
-In the afternoon it rained through the roof, and the drops fell on the delivery slips. On one of them stood: "4 streets, all with the same number of houses, namely", and then came a blue stain. One parcel was meant for each house. At the bottom one could still read: "All bags full." The village used red bags, and a red bag holds 6 parcels.
+In the afternoon it rained through the roof, and the drops fell on the delivery slips. On one of them stood: "4 streets, all with the same number of houses, namely", and then came a blue stain. One parcel was meant for each house. At the bottom one could still read: "All bags full." The village used red bags, and a red bag holds 6 parcels. The bags lay at the bottom of the cart, under the apples. One could have unloaded the whole cart in the rain and counted. Oliver said that thinking was drier.
 
 Oliver thought it through. The number of parcels is 4 times the stain, and 6 goes into it. But 6 does not go into 4. So 6 must go into the stain, and there are 6 houses in a street, or 12, or 18. He told the driver 12.
 
-The driver was back in an hour. There were 36 parcels, he had given 12 to each street, and in the fourth street a lady to whom nothing was left had thrown a slipper at him. She had time to aim. Each street had 9 houses.
+The driver was back in an hour. In the village he had found 36 parcels under the apples. He had given 12 to each street, and in the fourth street a lady to whom nothing was left had thrown a slipper at him. She had taken her time to aim. Each street had 9 houses.
 
 | | Four | times nine | makes 36 |
 |---|---|---|---|
@@ -92,9 +92,9 @@ The word at fault in Oliver's reasoning is "so". The bag of 6 had split up. Its 
 
 ![Figure 6. Six goes into four times nine, but into neither of them. The parts of the six are in different places.](figs/06-en.svg)
 
-The next slip had a stain in the same place. Again 4 streets, again one parcel for each house, again all bags full. But these were grey bags, and a grey bag holds 7.
+The next slip had a stain in the same place. Again 4 streets, again one parcel for each house, again all bags full, and again they lay under the apples. But these were grey bags, and a grey bag holds 7.
 
-Seven is prime. It cannot split up in this way. Does this mean that 7 goes into the stain? "Cannot split up" is only a manner of speaking, and it had better be a reason. Alice found it with two carts.
+Seven is prime. It cannot split up in this way. Does this prove that 7 goes into the stain? Alice looked for a reason, and she found one with two carts.
 
 Load the parcels of the whole village on a cart. They fill the bags. Load a second cart in the same way, and together there are 8 streets, and the bags are still all full. Now give away 7 of these 8 streets. The parcels of 7 equal streets fill bags as well, as many bags as there are houses in a street: from each house number take the 7 parcels, one from each street, and put them in one bag. Full bags are taken away from full bags, and so full bags are left. But what is left is one street.
 
@@ -102,17 +102,15 @@ Load the parcels of the whole village on a cart. They fill the bags. Load a seco
 
 So the houses of one street are 7, or 14, or 21. No street in that village has more than a dozen houses, and the driver was sent off with 7 parcels for each. This time he came back with no slipper, and with an apple.
 
-The trick needs only one thing: two times 4 is one more than 7. With 5 streets one would load three villages, since $3\cdot5=15$ is one more than $2\cdot7$, and give away 14 streets. Does it always work? In Chapter 8 we saw when it does. If two numbers have no common divisor except 1, then some multiple of the one is one more than some multiple of the other. Now 7 has only the divisors 1 and 7. If 7 does not go into the number of streets, only the 1 is left as a common divisor, and the trick can begin. The same is true of each prime in the place of the 7.
+The trick needs only one thing: two times 4 is one more than 7. With 5 streets one would load three villages, since $3\cdot5=15$ is one more than $2\cdot7$, and give away 14 streets. With 6 streets one would load six villages, since $6\cdot6=36$ is one more than $5\cdot7$, and give away 35 streets. Does one always find such a pair? In Chapter 8 we saw when. If two numbers have no common divisor except 1, then some multiple of the one is one more than some multiple of the other. Now 7 has only the divisors 1 and 7. If 7 does not go into the number of streets, only the 1 is left as a common divisor, and the trick can begin. The same is true of each prime in the place of the 7.
 
-With the red bags it cannot begin. The multiples of 4 are 4, 8, 12 and so on, those of 6 are 6, 12, 18 and so on, and all of them are even. They never differ by one.
+With the red bags the trick cannot begin. The multiples of 4 are 4, 8, 12 and so on, those of 6 are 6, 12, 18 and so on, and all of them are even. They never differ by one.
 
-So the rule is this. If a prime goes into a product, it goes into one of the two factors. It may go into both, as 7 does in $7\cdot14$. The "or" of this kingdom allows that. The rule is called **Euclid's lemma**. The cat, who was busy licking off his label, heard his name and looked up.
+So the rule is this. If a prime goes into a product, it goes into one of the two factors. It may go into both, as 7 does in $7\cdot14$. The rule is called **Euclid's lemma**. The cat, who was busy licking off his label, heard his name and looked up.
 
 ## The road so far
 
 ![Figure 8. What lies on what. The new property of the primes needs their definition and the trick with one more.](figs/08-en.svg)
-
-A composite number breaks the rule each time. If $n=a\cdot b$ is a proper table, then $n$ goes into $a\cdot b$, but it is too large to go into $a$ or into $b$. So the primes are the numbers from 2 up that keep the rule.
 
 ::: {.verse}
 **The Blot**
@@ -146,7 +144,9 @@ The third sentence is the two carts. If $p$ does not divide $a$, their only comm
 
 $$x\cdot ab-y\cdot p\cdot b=b.$$
 
-Now $p$ divides $ab$ and it divides $p\cdot b$. So it divides the difference, and that is $b$. For a product of three or more factors one uses the lemma again and again: if a prime divides a product, it divides one of the factors.
+Here $x\cdot ab$ are the full carts, $y\cdot p\cdot b$ are the streets that one gives away, and $b$ is the street that is left. With 4 streets it reads $2\cdot4b-1\cdot7b=b$. Now $p$ divides $ab$ and it divides $p\cdot b$. So it divides the difference, and that is $b$. For a product of three or more factors one uses the lemma again and again: if a prime divides a product, it divides one of the factors.
+
+A composite number breaks the rule each time. If $n=a\cdot b$ is a proper table, then $n$ goes into $a\cdot b$, but it is too large to go into $a$ or into $b$. So the primes are the numbers from 2 up that keep the rule.
 
 ## Alice's notebook
 

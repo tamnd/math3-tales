@@ -37,5 +37,6 @@ if __name__ == '__main__':
     assert all((4 * x - 6 * y) % 2 == 0 for x in range(50) for y in range(50))
     # think about it
     assert 51 == 3 * 17 and 57 == 3 * 19 and is_prime(53) and is_prime(59) and is_prime(199) and 13 * 13 < 199 < 17 * 17
+    assert 6 * 6 == 5 * 7 + 1 and 11 * 11 == 121
     assert 4 * 5 % 10 == 0 and 4 % 10 and 5 % 10 and 8 * 35 == 280 and 280 % 7 == 0
     print('ok')
