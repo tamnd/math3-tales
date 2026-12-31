@@ -1,0 +1,185 @@
+---
+title: Cho cây thước chui qua máy
+form: 2
+quote: "Lúc vào tôi dài một, lúc ra tôi vẫn dài một. Còn ở trong đó xảy ra chuyện gì thì đấy là việc riêng của tôi."
+by: "Một mũi tên, vừa tới Gian Số Ba"
+---
+
+*Kính gửi bác thợ làm thước, mũi tên bác gửi có độ dài 1 trên hóa đơn và độ dài $\sqrt2$ trên bàn chúng tôi. Chúng tôi không trả tiền cho phần gỗ không đặt mua. Gian Số Ba.*
+
+Bác thợ đọc lá thư hai lần, lần thứ hai đọc thành tiếng. Chính tay bác đã đo mũi tên ấy vào một buổi tối, dưới cả hai ngọn đèn. Nhưng từ bàn đo đến Gian Số Ba, mũi tên nào cũng phải chui qua một cỗ máy vận chuyển, và chưa ai từng nhìn tấm biển của nó. Alice đi chép lại. Bên cạnh có một cỗ máy mới còn bọc rơm, cô chép luôn cả tấm biển ấy:
+
+$$L=\begin{pmatrix}1&1\\0&1\end{pmatrix},\qquad U=\frac15\begin{pmatrix}3&4i\\4i&3\end{pmatrix}.$$
+
+Cỗ máy cũ $L$ trông rất hiền lành. Còn cỗ máy mới, nào là phần năm, nào là $4i$, trông như thể chẳng thứ gì đi vào mà trở ra còn nguyên vẹn.
+
+## Bốn mũi tên đi đường
+
+Alice cho bốn mũi tên chui qua cả hai cỗ máy. Với mũi tên $(2,i)$, máy mới cho ra
+
+$$U\begin{pmatrix}2\\i\end{pmatrix}=\frac15\begin{pmatrix}6-4\\8i+3i\end{pmatrix}=\frac15\begin{pmatrix}2\\11i\end{pmatrix},$$
+
+và bình phương độ dài của nó là $\frac{4+121}{25}=5$. Trước khi lên đường, số ấy cũng là $4+1=5$.
+
+| Mũi tên | Bình phương độ dài lúc đi | sau máy $L$ | sau máy $U$ |
+|---|---|---|---|
+| $(1,0)$ | $1$ | $1$ | $1$ |
+| $(0,1)$ | $1$ | $2$ | $1$ |
+| $(1,1)$ | $2$ | $5$ | $2$ |
+| $(2,i)$ | $5$ | $6$ | $5$ |
+
+Vậy thủ phạm kéo dài gỗ là cỗ máy cũ. Ai chỉ thử nó với $(1,0)$ thì chẳng thấy gì. Thế còn cỗ máy mới? Bốn mũi tên nguyên vẹn chưa phải là mọi mũi tên.
+
+![Hình 1. Bình phương độ dài của bốn mũi tên. Trong mỗi thanh có phần của mặt số thứ nhất và phần của mặt số thứ hai.](figs/01-vi.svg)
+
+## Chỉ cần nhìn tấm biển
+
+Mũi tên $(a,b)$ là $a$ lần thanh đo thứ nhất cộng $b$ lần thanh đo thứ hai. Máy đưa hai thanh đo thành hai cột $c_1$ và $c_2$ của tấm biển, nên $(a,b)$ biến thành $ac_1+bc_2$. Alice đem thước ra đo tổng này. Bình phương độ dài của $ac_1+bc_2$ là
+
+$$|a|^2\lVert c_1\rVert^2+2\operatorname{Re}\bigl(\bar a\,b\,\langle c_1,c_2\rangle\bigr)+|b|^2\lVert c_2\rVert^2,$$
+
+trong đó $\operatorname{Re}$ là phần thực của một số phức. Nếu hai cột đều dài $1$ và thước chỉ $0$ giữa chúng, thì chỉ còn lại $|a|^2+|b|^2$, đúng bằng bình phương độ dài lúc đi. Ba phép đo trên tấm biển là đủ cho mọi mũi tên trên đời!
+
+Hai cột của $U$ là $\frac15(3,4i)$ và $\frac15(4i,3)$. Độ dài của chúng là $1$, vì $9+16=25$. Giữa hai cột, thước chỉ
+
+$$\tfrac1{25}\bigl(3\cdot4i+\overline{4i}\cdot3\bigr)=\tfrac1{25}(12i-12i)=0.$$
+
+Muốn vậy thì trên tấm biển phải có chữ $i$. Oliver từng gợi ý làm một bản sao rẻ tiền hơn, có $3$ và $4$ nằm trên $4$ và $3$, không có chữ $i$ nào. Hai cột của nó vẫn dài $1$, nhưng giữa chúng thước chỉ $\frac{24}{25}$, và $(1,1)$ đi ra thành $\frac15(7,7)$. Bình phương độ dài tăng từ $2$ lên $\frac{98}{25}$.
+
+| Tấm biển | Độ dài của $c_1$ | Độ dài của $c_2$ | $\langle c_1,c_2\rangle$ | Giữ mọi độ dài? |
+|---|---|---|---|---|
+| máy cũ $L$ | $1$ | $\sqrt2$ | $1$ | không |
+| bản sao rẻ tiền | $1$ | $1$ | $\frac{24}{25}$ | không |
+| máy mới $U$ | $1$ | $1$ | $0$ | có |
+
+![Hình 2. Hai cột của máy mới vuông góc với nhau. Hai cột của bản sao rẻ tiền thì không, dù mỗi cột vẫn dài 1.](figs/02-vi.svg)
+
+Ba phép đo ấy cũng là bắt buộc. Nếu mọi độ dài đều giữ nguyên, thì $(1,0)$ và $(0,1)$ cho biết hai cột dài $1$. Mũi tên $(1,1)$ cho biết phần thực của $\langle c_1,c_2\rangle$ bằng $0$. Mũi tên $(1,i)$ cho biết phần thực của $i\langle c_1,c_2\rangle$ bằng $0$, nên phần ảo của $\langle c_1,c_2\rangle$ cũng bằng $0$.
+
+::: {.verse}
+**Trước khi gửi hàng**
+
+| Thử tên từng chiếc bao giờ
+| Mới xong, khi chúng xếp chờ mênh mông
+| Thôi thì bày cột ra trông
+| Cột này dài một phải không, cột này?
+|
+| Rồi đo giữa chúng một giây
+| Thước mà chỉ số không ngay là vuông
+| Ba lần thước gật luôn luôn
+| Bao nhiêu gỗ quý lên đường bình an
+:::
+
+## Cả cây thước cùng chui qua
+
+Một cỗ máy không làm đổi độ dài nào thì cũng không làm đổi bất cứ thứ gì khác mà cây thước chỉ. Ai biết mọi độ dài thì biết mọi câu trả lời của cây thước: ở câu chuyện 8.2, bốn độ dài là đủ để tính ra một số $\langle u,v\rangle$. Bốn độ dài đi qua nguyên vẹn thì con số ấy cũng nguyên vẹn:
+
+$$\langle Uu,Uv\rangle=\langle u,v\rangle\qquad\text{với mọi }u\text{ và }v.$$
+
+Góc vuông vẫn là góc vuông, và thanh đo đi ra vẫn là thanh đo. Cỗ máy như thế được gọi là **toán tử unita**. Nếu tấm biển chỉ có số thực thì ta đã quen nó từ tập A1: đó là các phép quay và các phép đối xứng gương.
+
+![Hình 3. Hai cỗ máy thực và đường tròn gồm mọi mũi tên dài 1. Phép quay một phần tư vòng giữ nguyên đường tròn, còn máy cũ L biến nó thành một hình elip.](figs/03-vi.svg)
+
+Đến đây máy bạn trong câu chuyện 8.4 giúp được ta. Nó chuyển chữ $U$ bên trái sang bên phải, và đẳng thức trở thành $\langle u,U^*Uv\rangle=\langle u,v\rangle$ với mọi $u$. Hai mũi tên cho cùng một số với mọi $u$ thì là một. Vậy $U^*Uv=v$, viết gọn là
+
+$$U^*U=I,$$
+
+trong đó $I$ là cỗ máy không làm gì cả. Câu hỏi hôm trước của Alice đã có lời đáp: máy bạn gỡ được hết những gì cỗ máy làm khi và chỉ khi cỗ máy giữ nguyên mọi độ dài. Muốn đi ngược trở lại, ta không phải giải phương trình nào. Chỉ cần lật tấm biển, soi gương, và máy bạn
+
+$$U^*=\frac15\begin{pmatrix}3&-4i\\-4i&3\end{pmatrix}$$
+
+đưa $\frac15(2,11i)$ về lại $(2,i)$.
+
+## Những con số của cỗ máy nằm ở đâu
+
+Có những mũi tên chui qua máy chỉ được nhân thêm một hệ số. Chúng là các vector riêng, và hệ số ấy là trị riêng. Với cỗ máy $U$ thì tìm ra chúng rất nhanh:
+
+$$U\begin{pmatrix}1\\1\end{pmatrix}=\frac{3+4i}5\begin{pmatrix}1\\1\end{pmatrix},\qquad U\begin{pmatrix}1\\-1\end{pmatrix}=\frac{3-4i}5\begin{pmatrix}1\\-1\end{pmatrix}.$$
+
+Nếu $Uv=\lambda v$ thì $v$ đi ra dài gấp $|\lambda|$ lần. Một cỗ máy unita không cho phép điều đó, nên $|\lambda|=1$: mọi trị riêng đều nằm trên đường tròn gồm các số có độ lớn $1$. Hệ số ấy chỉ có thể quay các kim, và quay tất cả cùng một góc. Phép quay mặt phẳng một phần tư vòng không có vector riêng nào với số thực. Trên những chiếc hộp của ta thì nó có hai: $(1,-i)$ được nhân với $i$, còn $(1,i)$ được nhân với $-i$.
+
+![Hình 4. Các trị riêng của U và của phép quay một phần tư vòng. Tất cả đều nằm trên đường tròn gồm các số có độ lớn 1.](figs/04-vi.svg)
+
+Hãy nhìn hai vector riêng: $(1,1)$ và $(1,-1)$ vuông góc với nhau. Đó không phải là tình cờ. Nếu $Uu=\lambda u$ và $Uv=\mu v$ với hai số khác nhau (hai chữ cái Hy Lạp này đọc là lam-đa và muy), thì cây thước chỉ
+
+$$\langle u,v\rangle=\langle Uu,Uv\rangle=\bar\lambda\mu\,\langle u,v\rangle.$$
+
+Vì $|\lambda|=1$ nên $\bar\lambda=\frac1\lambda$. Vậy $\bar\lambda\mu=\frac\mu\lambda$ khác $1$, và chỉ còn một khả năng là $\langle u,v\rangle=0$.
+
+## Hai mặt số biết quay về
+
+Cỗ máy mới đã qua kỳ kiểm tra và được bóc hết rơm. Oliver muốn làm một con dấu để đóng lên những cỗ máy tốt. Để thử, cậu lấy bốn mặt số của Số Tám, cỗ máy lớn có tám mặt số mà cứ mỗi nhịp lại đổi các con số theo một quy tắc tuyến tính cố định. Ở mỗi nhịp, mặt 5 và mặt 6 quay một phần tư vòng, $(a,b)$ thành $(-b,a)$. Ở mặt 7 và mặt 8, $(a,b)$ thành $(-b,\ a-b)$. Cặp đầu trở về chỗ cũ sau bốn nhịp, cặp sau chỉ cần ba nhịp.
+
+"Cái gì đi rồi lại về thì hẳn là tốt," Oliver nói. Alice bảo cậu thử đo dọc đường xem.
+
+![Hình 5. Bình phương độ dài, bắt đầu từ (1, 1). Mặt 5 và 6 giữ nguyên số 2, còn mặt 7 và 8 chỉ 2, 1, 1, 2.](figs/05-vi.svg)
+
+Cặp thứ hai đúng là trở về sau ba nhịp, nhưng dọc đường thì mũi tên bị ngắn đi. Tấm biển có cột $(-1,-1)$, mà cột này dài $\sqrt2$. Ngay cả các trị riêng của nó cũng nằm trên đường tròn, vì sau ba nhịp hệ số nào cũng phải bằng $1$. Với một cỗ máy unita, trị riêng nằm trên đường tròn là điều kiện cần. Nhưng chừng ấy chưa đủ.
+
+## Con đường đã đi
+
+![Hình 6. Từ một lá thư phàn nàn đến những mặt số biết quay về.](figs/06-vi.svg)
+
+Bác thợ làm thước viết thư trả lời Gian Số Ba. Bác bảo phần gỗ thừa là quà tặng, và từ nay mọi thứ sẽ đi qua cỗ máy có số $4i$.
+
+::: {.verse}
+**Cỗ máy vận chuyển**
+
+| Kim quay, số trộn liên hồi
+| Chẳng còn mặt số đứng ngồi yên đâu
+| Vậy mà thước đọc trước sau
+| Con nào con nấy như đầu không sai
+|
+| Muốn tên về lại hình hài
+| Thì nhờ máy bạn đi hoài lối xưa
+| Bên này quay mấy cho vừa
+| Bên kia quay ngược, chẳng thừa một ly
+:::
+
+Trong đống rơm còn sót lại một tấm biển, trên đó có chữ $i$. Alice lật nó, soi gương, và nó vẫn là tấm biển lúc đầu. Một cỗ máy là máy bạn của chính mình thì làm được những gì?
+
+## Bí mật toán học
+
+> **Toán tử unita.** Cho $U$ là một toán tử trên không gian tích trong phức $V$ có số chiều hữu hạn. Các khẳng định sau tương đương, và khi chúng đúng thì $U$ được gọi là toán tử unita:
+>
+> 1. $\langle Uu,Uv\rangle=\langle u,v\rangle$ với mọi $u,v$ thuộc $V$;
+> 2. $\lVert Uv\rVert=\lVert v\rVert$ với mọi $v$ thuộc $V$;
+> 3. $U^*U=I$, tức là $U^{-1}=U^*$;
+> 4. $U$ đưa mọi cơ sở trực chuẩn thành cơ sở trực chuẩn;
+> 5. trong một cơ sở trực chuẩn, các cột của ma trận của $U$ là một hệ trực chuẩn.
+>
+> **Trị riêng.** Mọi trị riêng của toán tử unita thỏa mãn $|\lambda|=1$, và các vector riêng ứng với hai trị riêng khác nhau thì trực giao.
+>
+> **Đổi trục.** Khi chuyển từ một cơ sở trực chuẩn sang một cơ sở trực chuẩn khác, ma trận $A$ của một toán tử trở thành $P^*AP$, với $P$ là một ma trận unita.
+
+Toán tử là ánh xạ tuyến tính từ một không gian vào chính nó. $I$ là ánh xạ đồng nhất, $U^{-1}$ là ánh xạ ngược. Ở mục 3, chỉ cần $U^*U=I$ là đủ, vì trong số chiều hữu hạn, một ánh xạ không làm mất vector nào thì đảo ngược được. Ở khẳng định cuối, các cột của $P$ là các vector của cơ sở mới, viết theo các trục cũ. Cho hai cỗ máy unita chạy nối nhau thì kết quả vẫn unita, vì ở cả hai chặng đường không độ dài nào thay đổi.
+
+## Sổ tay của Alice
+
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Toán tử unita | Trước và sau chuyến đi, cây thước chỉ như nhau | Những cỗ máy giữ nguyên độ dài và góc vuông |
+| Đo các cột | Ba phép đo trên tấm biển | Biết ngay cho mọi mũi tên |
+| $U^*U=I$ | Máy bạn đi lại đúng đường về | Có ánh xạ ngược mà không cần giải phương trình |
+| $\lvert\lambda\rvert=1$ | Hệ số chỉ quay các kim | Trị riêng có thể nằm ở đâu |
+| Mặt 7 và mặt 8 | Có trở về, nhưng dọc đường ngắn đi | Trở về được thì chưa đủ |
+
+## Thử nghĩ xem
+
+1. Một tấm biển có hai hàng $(1,i)$ và $(i,1)$. Phải chia nó cho số dương nào để được một ma trận unita?
+2. Với những số $c$ nào thì máy "nhân với $c$" là unita?
+3. Một cỗ máy nhân mặt số thứ nhất với $i$ và mặt số thứ hai với $-1$. Nó có unita không? Các trị riêng của nó là gì, và sau bao nhiêu nhịp thì mọi mũi tên đều trở về?
+
+::: {.answers}
+**Lời giải.** 1. Chia cho $\sqrt2$. Hai cột đều dài $\sqrt2$, và giữa chúng thước chỉ $1\cdot i+(-i)\cdot1=0$. 2. Với các số có $|c|=1$, vì độ dài của $cv$ bằng $|c|$ lần độ dài của $v$. 3. Có: hai cột là $(i,0)$ và $(0,-1)$, đều dài $1$ và trực giao với nhau. Các trị riêng là $i$ và $-1$. Sau bốn nhịp thì mọi mũi tên đều trở về, vì $i^4=1$ và $(-1)^4=1$, còn trước đó thì lũy thừa của $i$ chưa bằng $1$.
+:::
+
+## Ghi chú lịch sử
+
+**Tên gọi từ đâu ra.** Theo cuốn sách về ma trận của C. C. MacDuffee in năm 1933, người đưa ra thuật ngữ *unitary matrix* (ma trận unita) là Alfred Loewy. Ông dùng nó trong một bài báo năm 1900 về các họ dạng toàn phương thực và dạng Hermite, cũng là đề tài của câu chuyện tiếp theo.
+
+*Nguồn: Jeff Miller và các cộng tác viên, "Earliest Known Uses of Some of the Words of Mathematics (U)", MacTutor History of Mathematics Archive.*
+
+**Alfred Loewy (1873 đến 1935).** Ông dạy ở Đại học Freiburg từ năm 1897. Đến năm 1916 ông đã mất thị lực một mắt, và sau một ca mổ thất bại năm 1928 thì ông mù hẳn. Ông vẫn tiếp tục giảng dạy. Năm 1933 ông bị buộc nghỉ hưu, vì đạo luật công chức mới ở Đức loại các giảng viên người Do Thái khỏi trường đại học. Hai năm sau ông mất tại Freiburg.
+
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Alfred Loewy", MacTutor History of Mathematics Archive.*
