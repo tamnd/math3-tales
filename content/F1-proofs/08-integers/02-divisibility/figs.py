@@ -9,7 +9,7 @@ TEXT = {
         stone='stone of 12', rod='rod', zero='rod 0, laid down for the tenth time', zero_stone='stone', fingers='fingers', times='times', joint='joint',
         both='row', left='1 finger', gap='gap', needs='a rod that fits into both stops here in each stone', here='the rod has to fit in here too',
         boxes=['b = a · k', 'the rod a comes out at the end', '0 and signs', 'a rod 0 never moves', 'Size', '|a| ≤ |b| if b is not 0', 'Sum and difference', 'fits into both: fits into b + c, b − c',
-               'Neighbours', 'they share only rod 1', 'Not back again', 'from b + c nothing follows for b'],
+               'Neighbours', 'they share only rod 1', 'Not back again', 'fits into b + c: perhaps not into b'],
         titles=['A stone of 12 fingers and below it the rods 1, 2, 3, 4, 5, 6 and 12, laid end to end. Rod 5 leaves two fingers',
                 'Oliver stands at the beginning of a long stone. All his marks are at one place',
                 'Stones of 24 and 36 fingers in a row, and rod 6 laid ten times below them',
@@ -20,7 +20,7 @@ TEXT = {
         stone='viên đá 12 đốt', rod='thước', zero='thước số 0, đặt đến lần thứ mười', zero_stone='viên đá', fingers='đốt', times='lần', joint='chỗ nối',
         both='cả hàng', left='1 đốt', gap='hở', needs='thước vừa cả hai viên thì ở viên nào cũng dừng tại đây', here='thước cũng phải vừa với đoạn này',
         boxes=['b = a · k', 'đầu thước a trùng đầu viên đá', 'Số 0 và dấu', 'thước số 0 không đi đâu cả', 'Độ lớn', '|a| ≤ |b| nếu b khác 0', 'Tổng và hiệu', 'vừa cả hai: vừa b + c, b − c',
-               'Hai số liền nhau', 'chỉ có chung thước số 1', 'Không có lối về', 'biết b + c, chưa biết gì về b'],
+               'Hai số liền nhau', 'chỉ có chung thước số 1', 'Không có lối về', 'vừa b + c, chưa chắc vừa b'],
         titles=['Viên đá 12 đốt, bên dưới là các thước số 1, 2, 3, 4, 5, 6 và 12 đặt nối nhau. Thước số 5 để hở hai đốt',
                 'Oliver đứng ở đầu một viên đá dài. Mọi vết đánh dấu của cậu nằm ở cùng một chỗ',
                 'Hai viên đá 24 và 36 đốt nối nhau, bên dưới là thước số 6 đặt mười lần',
@@ -59,7 +59,7 @@ def rod_zero(t, num):
     s.rect(190, 164, 470, 58, STONE, INK, r=3)
     s.text(425, 200, t['zero_stone'], bold=True)
     s.add(kit.person('oliver', 130, 222, 1.35, 1, 0))
-    s.dot(190, 158, ORANGE, 5)
+    s.line(190, 146, 190, 164, ORANGE, 2.5)
     s.text(206, 146, t['zero'], at='start')
     return s
 

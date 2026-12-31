@@ -5,7 +5,7 @@ quote: "Rod 7 begs to say that it is not difficult. It is particular."
 by: "A label on the rack in the shed"
 ---
 
-The rods on the rack in the mason's shed have characters. Rod 1 gets on with everybody. Rod 2 is good company for every second stone. Rod 5 is choosy, and rod 7 has once been back on its hook for a whole summer. Each rod is as many fingers long as its number says, and it is used in one way only: it is laid along a stone, end to end, again and again. If it comes out exactly at the end of the stone, the mason nods. If not, he hangs it up.
+The rods on the rack in the mason's shed have characters. Rod 1 gets on with everybody. Rod 2 is good company for every second stone. Rod 5 is choosy, and rod 7 is choosier still. Each rod is as many fingers long as its number says, and it is used in one way only: it is laid along a stone, end to end, again and again. If it comes out exactly at the end of the stone, the mason nods. If not, he hangs it up.
 
 Alice had put a stone of $24$ fingers and a stone of $36$ fingers on the grass. In the evening the two were to lie in the wall as one row of $60$ fingers. She had tried eight rods on the first stone and eight on the second, and her knees were green. Now the same was waiting for her with the row.
 
@@ -38,13 +38,13 @@ Into which stones does rod 0 fit? $0\cdot k$ is $0$, whatever $k$ may be. So it 
 
 ![Figure 2. Rod 0 is laid down again and again and does not leave its place.](figs/02-en.svg)
 
-Rods with a minus fit too. One lays them down backwards: $12=(-3)\cdot(-4)$. If $3$ goes into a stone, so does $-3$, and nobody needs to look for it separately.
+A divisor may also be below $0$, though no rod has such a length. Here only the equation counts: $12=(-3)\cdot(-4)$, so $-3$ divides $12$. If $3$ divides a number, so does $-3$, and nobody needs to look for it separately.
 
 And rods that are too long can stay on the rack. If the stone is not of length $0$ and the rod fits, the rod goes in at least once. So it is not longer than the stone. For the stone of $12$ fingers it is therefore enough to test rods $1$ to $12$. Its positive divisors are $1,2,3,4,6$ and $12$, and there cannot be any others.
 
 ## Two stones in a row
 
-Back to the grass. This is what Alice had found on her knees, and then, because she wanted to be sure, she crawled along the row as well. In the last column stands what the long stone has more than the short one.
+Back to the grass. The columns for the two stones are what Alice had found on her knees. The last two columns were filled in later. The last one is for what the long stone has more than the short one.
 
 | Rod | Stone of $24$ | Stone of $36$ | Row of $60$ | Difference $12$ |
 |---:|:---:|:---:|:---:|:---:|
@@ -82,17 +82,17 @@ And rod 5? It fits into the row, but into neither of the stones. Oliver had a pr
 | 3 | So $24=5\cdot k$ and $36=5\cdot m$ with two whole numbers $k$ and $m$, and $k+m=12$. |
 | 4 | So $5$ divides $24$, and $5$ divides $36$. |
 
-The table says that line 4 is false, so somewhere the paper is torn. Lines 1 and 2 are right. It is line 3. It assumes that rod 5 comes to an end at the joint, and nobody has promised that. It ends at $20$ and at $25$, and it lies across the joint at $24$. The one stone is a finger short, the other makes up for it.
+The table says that line 4 is false, so there must be a hole above it. Lines 1 and 2 are right. It is line 3. It assumes that rod 5 comes to an end at the joint, and nobody has promised that. It ends at $20$ and at $25$, and it lies across the joint at $24$. Four of its fingers are in the short stone, and one is in the long stone.
 
 ![Figure 4. Rod 5 fits into the row of 60, but it lies across the joint. In neither stone does it come out at the end.](figs/04-en.svg)
 
 So the sentence may only be read in one direction. From the two stones you can go to the row, but not from the row to the stones.
 
-There is one case in which you can. Rod 8 fits into the short stone but not into the long one. Could it fit into the row all the same? If it did, it would fit into $60$ and into $24$, and so into their difference. But that is $36$, and there it does not fit. So **a rod that fits into one stone and not into the other never fits into the row**. In the column for the row, seven of the eight lines therefore follow from the two columns before it. Rod 5 fits into neither stone, and only for this rod did Alice have to crawl.
+The two stones can also tell you that a rod does **not** fit into the row. Rod 8 fits into the short stone but not into the long one. Could it fit into the row all the same? If it did, it would fit into $60$ and into $24$, and so into their difference. But that is $36$, and there it does not fit. So **a rod that fits into one stone and not into the other never fits into the row**. In the column for the row, seven of the eight lines therefore follow from the two columns before it. Rod 5 fits into neither stone. Then nothing follows for the row, and only for this rod did Alice have to crawl.
 
 ## What it saves
 
-Does $7$ go into $749$? Nobody has to crawl along $749$ fingers. $749$ is $700+49$, and $7$ goes into both. Does it go into $752$? That is $749+3$, where it fits into the first part and not into the second. So it does not. In this way one cuts a large number into parts that one already knows.
+Does $7$ go into $749$? Nobody has to crawl along $749$ fingers. $749$ is $700+49$, and $7$ goes into both. Does it go into $752$? That is $749+3$, where it fits into the first part and not into the second. So it does not. So from a large number one first takes away a multiple that one knows, like $700$, and looks only at the rest.
 
 The largest saving comes from two stones whose lengths differ by one finger, for example $24$ and $25$. Which rods fit into both? Such a rod also fits into the difference, and that is $1$. A rod that fits into $1$ is not longer than $1$. So it is rod 1, and it was not necessary to test a single one. This holds for $1000$ and $1001$ just as well, and for any two numbers that are neighbours.
 
@@ -115,7 +115,7 @@ Rods can also be measured by rods. Rod 3 goes into rod 6, and rod 6 goes into th
 | A fit for the rest, if you take one away.
 
 | But some fit the row that fit neither alone,
-| So never ask rows for the news of one stone.
+| So the row cannot tell you a thing of one stone.
 :::
 
 Most rods do not fit into most stones, and then something is left over. So far we have only said "no" and hung them up. But the piece that is left over is a number as well. What happens if one takes it seriously?
@@ -156,7 +156,7 @@ How to read the signs: $a\mid b$ is read "$a$ divides $b$". The divisor stands o
 
 ## History notes
 
-**A number that is a part.** In the seventh book of his *Elements*, Euclid explained what we call a divisor. He wrote that a number is a part of a number, the less of the greater, when it measures the greater, and that the greater is a multiple of the less when it is measured by the less. For him, numbers were lengths, and to measure meant to lay the short one along the long one again and again. So for Euclid $3$ was a part of $12$, but $5$ was not. For the numbers that do not measure he had another word, "parts". The mason would have understood him at once.
+**A number that is a part.** In the seventh book of his *Elements*, Euclid explained what we call a divisor. He wrote that a number is a part of a number, the less of the greater, when it measures the greater, and that the greater is a multiple of the less when it is measured by the less. He drew numbers as lengths, and to measure meant to lay the short one along the long one again and again. So for Euclid $3$ was a part of $12$, but $5$ was not. For the numbers that do not measure he had another word, "parts". The mason would have understood him at once.
 
 *Source: Euclid, "Elements", Book VII, Definitions 3 to 5, with the guide of D. E. Joyce, Clark University.*
 
