@@ -273,7 +273,7 @@ One thing has one name in the whole volume. The words for matrices, bases, eigen
 | generalized eigenvector, generalized eigenspace | vector riêng suy rộng, không gian riêng suy rộng | vector riêng mở rộng |
 | Jordan block, Jordan form | khối Jordan, dạng chuẩn Jordan | hộp Jordan |
 | similar matrices | ma trận đồng dạng | ma trận giống nhau |
-| cyclic subspace, companion matrix | không gian con xiclic, ma trận bạn đồng hành | không gian tuần hoàn, ma trận kèm |
+| cyclic subspace, companion matrix | không gian con xiclic, ma trận đồng hành | không gian tuần hoàn, ma trận kèm |
 | module | môđun | modun, mô-đun |
 | invariant factors, elementary divisors | nhân tử bất biến, ước sơ cấp | thừa số cố định |
 | Smith form, rational canonical form | dạng chuẩn Smith, dạng chuẩn hữu tỉ | dạng hợp lý |
