@@ -17,18 +17,18 @@ TEXT = {
                 'Two results. On the left a map with red and white dots, where each bridge is in order. On the right a line with two white ends that closes a ring with two equal ways to one dot',
                 'Six boxes: two buckets, even or odd distance, rings, a bad bridge, the number 2k plus 1, two answers']),
     'vi': dict(
-        cafe='quán cà phê', six='6 đảo: khép được', five='5 đảo: không khép được', meet='hai đường gặp nhau', new='cầu mới', yes='mọi cây cầu đều ổn', no='có một cây cầu hỏng',
+        cafe='quán cà phê', six='6 đảo: khép được', five='5 đảo: không khép được', meet='hai đường gặp nhau', new='cầu mới', yes='mọi cây cầu đều ổn', no='có một cây cầu phạm quy tắc',
         paint='tô được bằng hai màu', odd='có vòng lẻ', start='Sơn theo khoảng cách', check='Xem từng cây cầu',
-        road=[('Hai thùng sơn', 'bước nào cũng bắt buộc'), ('Chẵn hay lẻ', 'do khoảng cách'), ('Các vòng', 'chẵn thì được, lẻ thì không'), ('Cây cầu hỏng', 'hai đường về bằng nhau'), ('2k + 1', 'luôn là vòng lẻ'), ('Hai câu trả lời', 'đều kiểm tra được')],
+        road=[('Hai thùng sơn', 'bước nào cũng bắt buộc'), ('Chẵn hay lẻ', 'do khoảng cách'), ('Các vòng', 'chẵn thì được, lẻ thì không'), ('Cầu phạm quy tắc', 'hai đường về bằng nhau'), ('2k + 1', 'luôn là vòng lẻ'), ('Hai câu trả lời', 'đều kiểm tra được')],
         titles=['Bản đồ chín hòn đảo có mười cây cầu, mỗi đảo một chữ cái. Đảo A có quán cà phê. Bác thợ sơn đứng cạnh với một thùng đỏ và một thùng trắng',
                 'Chín hòn đảo có ghi số cây cầu tính từ A. A, F, G, N và M màu đỏ. C, E, K và L màu trắng',
                 'Một vòng sáu đảo, đỏ trắng xen nhau. Một vòng năm đảo, đảo cuối có dấu hỏi, đứng giữa một đảo trắng và một đảo đỏ',
                 'Bản đồ có thêm cầu mới từ K sang L. Đường ngắn nhất từ K và từ L đến E cùng cây cầu mới được kẻ đậm, làm thành một vòng năm đảo',
                 'Hai kết quả. Bên trái là bản đồ đỏ trắng, cây cầu nào cũng ổn. Bên phải là một cạnh có hai đầu cùng trắng, khép thành vòng với hai đường bằng nhau về một chấm',
-                'Sáu ô: hai thùng sơn, khoảng cách chẵn hay lẻ, các vòng, cây cầu hỏng, số 2k cộng 1, hai câu trả lời']),
+                'Sáu ô: hai thùng sơn, khoảng cách chẵn hay lẻ, các vòng, cây cầu phạm quy tắc, số 2k cộng 1, hai câu trả lời']),
 }
 
-PLACES = dict(A=(60, 150), C=(170, 60), E=(170, 240), F=(270, 150), N=(490, 48), G=(400, 250), K=(390, 150), L=(530, 150), M=(410, 98))
+PLACES = dict(A=(60, 150), C=(170, 60), E=(170, 240), F=(270, 150), N=(490, 48), G=(400, 250), K=(390, 150), L=(530, 150), M=(322, 202))
 
 
 
@@ -70,7 +70,7 @@ def draw(lang, t, num):
     chart(s, at, BRIDGES, lang, PAINT, 19)
     for d, (x, y) in at.items():
         low = d in 'EG'
-        side = {'K': (-2, 42), 'M': (0, -28), 'N': (44, 6), 'L': (44, 6)}.get(d, (0, 42 if low else -28))
+        side = {'K': (0, -28), 'M': (44, 6), 'N': (44, 6), 'L': (44, 6)}.get(d, (0, 42 if low else -28))
         s.text(x + side[0], y + side[1], f'{d}: {FAR[d]}', bold=True)
     s.save('02', lang, t['titles'][1])
 
@@ -95,7 +95,7 @@ def draw(lang, t, num):
     for d, (x, y) in at.items():
         spot(s, x, y, PAINT[d], lang, 19)
         low = d in 'EG'
-        side = {'K': (-4, 40), 'M': (0, -28), 'N': (44, 6), 'L': (44, 6)}.get(d, (0, 40 if low else -28))
+        side = {'K': (-6, -28), 'M': (44, 6), 'N': (44, 6), 'L': (44, 6)}.get(d, (0, 40 if low else -28))
         s.text(x + side[0], y + side[1], f'{d}: {FAR[d]}' if d in 'KLE' else d, bold=True)
     s.text((at['K'][0] + at['L'][0]) / 2 + 6, at['K'][1] - 14, t['new'], bold=True, size=15)
     s.text(at['E'][0] + 34, at['E'][1] + 40, t['meet'], at='start', size=15)
