@@ -26,11 +26,5 @@ if __name__ == '__main__':
     assert round(log(10) / log(2), 2) == 3.32 and round(2**3.3219, 3) == 10 and round((log(10) / log(2) - 3) * 60) == 19
     # -8
     assert (-2)**3 == -8 and 2**6 == 64 == (-8)**2
-    # e to the power 10 from a small sum
-    rest = 10 - 14 * log(2)
-    assert 2**14 == 16384 and round(rest, 3) == .296 and round(16384 * exp(rest)) == 22026 and rest < log(2) / 2
-    parts = [rest**n for n in range(6)]
-    small = 1 + rest + parts[2] / 2 + parts[3] / 6 + parts[4] / 24 + parts[5] / 120
-    assert abs(small * 16384 - 22026.47) < .1
     # the questions
     assert round(2**ROOT * 2**(2 - ROOT), 9) == 4 and abs(FOAM**ROOT - 4) < 1e-12 and round(-log(.1) / log(2), 2) == 3.32

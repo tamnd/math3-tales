@@ -6,7 +6,7 @@ from sums import ABOVE, BASES, BELOW, FOAM, ROOT
 
 TEXT = {
     'en': dict(
-        x='hours after noon', y='buckets', early='too early', late='too late', hours='hours of foam', minutes='minutes of the first tap', start='slope 0.693', end='slope 1.386', way='slope 1',
+        x='hours after noon', y='buckets', early='too early', late='too late', h='h', hours='hours of foam', minutes='minutes of the first tap', start='slope 0.693', end='slope 1.386', way='1 bucket per hour',
         halfbase='1/2', ways=[('−8', 'the power 1/3'), ('the third root', '1/3'), ('−2', ''), ('first squared: 64', '1/3 = 2/6'), ('the sixth root', 'of 64'), ('2', '')],
         boxes=dict(old=('Old powers', 'fractions of an hour'), gap=('A gap at √2', 'two rows close on it'), gear=('The gear ln a', 'x hours, x·ln a minutes'), power=('aˣ = exp(x·ln a)', 'agrees with the old ones'),
                    rules=('The old rules', 'for all real exponents'), slope=('Slope ln a · aˣ', 'the gear is the speed'), logs=('Logarithm, base a', 'ln y divided by ln a')),
@@ -18,15 +18,15 @@ TEXT = {
                 'From minus 8 two ways go out. Over the third root one comes to minus 2, over the square 64 and the sixth root one comes to 2',
                 'A map: old powers, a gap at root two, the gear, the new definition, and from it three arrows to the rules, the slope and the logarithm']),
     'vi': dict(
-        x='số giờ sau 12 giờ trưa', y='xô', early='bấm sớm', late='bấm muộn', hours='giờ của bọt', minutes='phút của vòi thứ nhất', start='độ dốc 0,693', end='độ dốc 1,386', way='độ dốc 1',
-        halfbase='1/2', ways=[('−8', 'lũy thừa 1/3'), ('căn bậc ba', '1/3'), ('−2', ''), ('bình phương trước: 64', '1/3 = 2/6'), ('căn bậc sáu', 'của 64'), ('2', '')],
+        x='số giờ sau 12 giờ trưa', y='xô', early='bấm sớm', late='bấm muộn', h='giờ', hours='giờ của bọt', minutes='phút của vòi thứ nhất', start='đạo hàm 0,693', end='đạo hàm 1,386', way='mỗi giờ 1 xô',
+        halfbase='1/2', ways=[('−8', 'mũ 1/3'), ('căn bậc ba', '1/3'), ('−2', ''), ('bình phương trước: 64', '1/3 = 2/6'), ('căn bậc sáu', 'của 64'), ('2', '')],
         boxes=dict(old=('Lũy thừa cũ', 'các phân số của giờ'), gap=('Chỗ trống ở √2', 'hai phía khép lại'), gear=('Bánh răng ln a', 'x giờ là x·ln a phút'), power=('aˣ = exp(x·ln a)', 'khớp với lũy thừa cũ'),
                    rules=('Các quy tắc cũ', 'với mọi số mũ thực'), slope=('Đạo hàm ln a · aˣ', 'bánh răng là tốc độ'), logs=('Logarit cơ số a', 'ln y chia cho ln a')),
         titles=['Các cột bọt: nửa xô ở −1, 1 xô ở 0, 2 xô ở 1, 2,83 xô ở 1,5, 4 xô ở 2 và 8 xô ở 3 giờ, cùng đường cong qua các đỉnh cột',
                 'Bốn hàng. Mỗi hàng có một thanh đi từ lượng bọt lúc bấm sớm đến lượng bọt lúc bấm muộn: 2,639 đến 2,828; 2,657 đến 2,676; 2,6647 đến 2,6666; 2,6651 đến 2,6653',
                 'Hai thang số đặt trên dưới. 1 giờ của bọt ứng với 0,693 phút, căn hai ứng với 0,980, 2 ứng với 1,386 và 3 ứng với 2,079',
                 'Năm đường cong cùng qua độ cao 1 tại thời điểm 0: lũy thừa cơ số 10, e, 2, 1 và một phần hai',
-                'Đường cong của bọt từ 1 xô đến 2 xô trong một giờ, nằm dưới đoạn thẳng. Độ dốc đầu là 0,693, độ dốc cuối là 1,386',
+                'Đường cong của bọt từ 1 xô đến 2 xô trong một giờ, nằm dưới đoạn thẳng. Đạo hàm lúc đầu là 0,693, lúc cuối là 1,386',
                 'Từ âm 8 có hai lối đi. Qua căn bậc ba thì đến âm 2, qua bình phương 64 rồi căn bậc sáu thì đến 2',
                 'Sơ đồ: lũy thừa cũ, chỗ trống ở căn hai, bánh răng, định nghĩa mới, rồi ba mũi tên đến các quy tắc, đạo hàm và logarit']),
 }
@@ -82,13 +82,13 @@ def rows(t, num):
 
     def place(v):
         return left + (v - a) / (b - a) * (right - left)
+    s.line(place(FOAM), 34, place(FOAM), 272, ORANGE, 2.5)
     for k, (lo, hi) in enumerate(zip(BELOW, ABOVE, strict=True)):
         y = 66 + 56 * k
         p, q = place(2**lo), place(2**hi)
-        s.rect(p, y - 9, max(q - p, 2), 18, BLUE, INK, 1, opacity=.4)
-        words = f"{num(lo, len(str(lo)) - 2)} | {num(hi, len(str(hi)) - 2)}"
+        s.rect((p + q) / 2 - max(q - p, 5) / 2, y - 12, max(q - p, 5), 24, BLUE, INK, 1, opacity=.4 if k < 2 else 1)
+        words = f"{num(lo, len(str(lo)) - 2)} {t['h']} | {num(hi, len(str(hi)) - 2)} {t['h']}"
         s.text(max(q + 14, place(2.68)), y + 6, words, at='start', bold=True) if k else s.text((p + q) / 2, y + 30, words, bold=True)
-    s.line(place(FOAM), 34, place(FOAM), 272, ORANGE, 2.5)
     s.text(place(FOAM) + 8, 26, num(FOAM, 4), at='start', bold=True)
     s.line(left, 272, right, 272, GREY, 1.5)
     for v in (2.65, 2.7, 2.75, 2.8):
