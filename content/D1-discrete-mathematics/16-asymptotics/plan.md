@@ -24,7 +24,7 @@ Section 16.1 fixes the words "look" and "step", and all later sections use them.
 | 16.3 | A larger factor in front delays the defeat | With a head start one stays in front | Steady at noon |
 | 16.3 | The base of a logarithm is only a factor | log₂ and log₁₀ grow in different ways | The Snail with two log books |
 | 16.3 | The sum 1 + 1/2 + 1/3 and so on grows like the logarithm and never stops | Steps that become small come to an end | Tired and its bundles |
-| 16.3 | For the work of a method the slowest growth is the best | The fastest boat gets the cup | The cup goes to the Snail |
+| 16.3 | For the work of a method the slowest growth is the best | The fastest boat gets the cup | The cup goes to Tired, and the Snail gets silver |
 | 16.4 | Insertion sort is right because the left part stays in order | A method is right if the result looks right | Eight slips in a row |
 | 16.4 | The moves of insertion sort are the inversions, and on average half of all pairs are wrong | The number of moves depends on luck only | Fourteen crossings |
 | 16.4 | Two piles in order are merged with at most p + q − 1 looks | One must look below the tops | The piles of the east quay and of the west quay |
