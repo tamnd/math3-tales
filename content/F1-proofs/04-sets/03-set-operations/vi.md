@@ -1,245 +1,184 @@
 ---
 title: Hai chiếc vòng trên sàn
+form: 2
+quote: "Sáng nay tôi qua lại sảnh nhà này mười một lượt, thế mà vẫn chưa ai rót lấy một chén."
+by: "Chiếc ấm trà bằng bạc"
 ---
 
-::: sofar
-**Chuyện đã qua.** Đến sáu giờ chiều thứ Bảy, ngôi nhà của ông Loxenn phải trống không, nếu không thì đoàn tàu sẽ là của chủ mới. Tầng 9 và tầng 8 đã dọn xong. Dưới sảnh, đoàn tàu đứng trước một quả núi đồ đạc, và sau quả núi là cánh cổng thứ tư. Một cái tráp bỏ vào hộp thì là một vật ở trong hộp, còn một cái tráp đổ ra thì là một phần của hộp. Tối thứ Ba có hai mảnh giấy luồn qua khe cửa. Bảo tàng xin tất cả đồ bạc, và quán cà phê ở nhà hát xin tất cả đồ uống trà.
+Oliver lo đồ bạc, Alice lo đồ pha trà. Chia việc thế là công bằng, và mọi chuyện êm đẹp cho đến lúc gặp chiếc ấm trà.
+
+Đó là một chiếc ấm trà bằng bạc. Oliver đặt nó vào vòng bên trái, nơi chân nến và chiếc chuông đã đứng sẵn. Cô bé Alice đi ngang, thấy bộ đồ trà thiếu ấm, liền đặt nó sang vòng bên phải, cạnh cái tách. Oliver quay lại và thấy mất ấm. Đến lượt thứ mười một thì nắp ấm kêu lập cập, còn hai bạn bắt đầu nói "làm ơn" bằng một giọng chẳng thân thiện chút nào.
+
+Trong sảnh có mười món đồ. Trên sàn có hai chiếc vòng bằng dây thừng, vòng trái cho mọi thứ làm bằng bạc, vòng phải cho mọi thứ dùng để pha trà. Một chiếc ấm không thể đứng ở hai nơi. Hay là có thể?
+
+## Chỗ hai vòng gối lên nhau
+
+Bà Quonna không đụng đến chiếc ấm. Bà lấy mũi giày hất sợi dây bên trái, kéo nó gối lên vòng bên phải một chút. Thế là có một mảnh sàn nằm trong cả hai vòng. Bà đặt ấm trà vào đó, và ấm vừa đứng trong vòng trái vừa đứng trong vòng phải mà không phải nhúc nhích. Cái kẹp gắp đường mới bị bưng qua bưng lại có bốn lần, cũng được cho vào đứng cùng.
+
+![Hình 1. Lúc trước: ấm trà đi đi về về. Lúc sau: hai vòng gối lên nhau, ấm trà đứng trong cả hai.](figs/01-vi.svg)
+
+Gọi $A$ là tập hợp các đồ bạc, $B$ là tập hợp các đồ pha trà. Mảnh sàn ở giữa là **giao** của $A$ và $B$, viết là $A\cap B$. Trong đó có những món thuộc $A$ *và* thuộc $B$. Toàn bộ phần sàn nằm trong các vòng dây là **hợp** của $A$ và $B$, viết là $A\cup B$. Trong đó có những món thuộc $A$ *hoặc* thuộc $B$.
+
+$$
+\begin{gathered}
+A\cap B=\{\text{ấm trà},\ \text{kẹp gắp đường}\}\\
+|A|=4,\qquad|B|=5,\qquad|A\cap B|=2
+\end{gathered}
+$$
+
+Phải cẩn thận với chữ "hoặc". Ở bàn trà, khi được mời "sữa hoặc chanh", ta hiểu là chọn một trong hai. Ai cho cả hai thì được một tách váng sữa. Trong toán học, "hoặc" nghĩa là ít nhất một, có cả hai cũng được. Nếu không thế thì ấm trà sẽ phải rời khỏi hợp, chỉ vì nó thuộc về nơi ấy những hai lần.
+
+![Hình 2. Cả mười món trong sảnh. Bảy món đứng trong vòng dây, ba món đứng ngoài.](figs/02-vi.svg)
+
+## Thừa hai tờ giấy gói
+
+Mỗi món trong vòng dây cần một tờ giấy gói. Oliver đếm được $4$ món bằng bạc và $5$ món pha trà, bèn đi lấy $4+5=9$ tờ. Gói xong tất cả thì còn thừa hai tờ. Cậu đếm lại, và các ngón tay của cậu không hề đếm sai.
+
+Chỗ sai nằm ở giữa. Ấm trà và kẹp gắp đường đã có trong bốn món kia, lại có cả trong năm món này, nên cậu đếm chúng hai lần. Phải bớt đi một lần:
+
+$$|A\cup B|=|A|+|B|-|A\cap B|=4+5-2=7$$
+
+Trong vòng dây có bảy món. Cách này không chỉ dùng cho ấm trà. Ai lấy số hội viên của hai câu lạc bộ cộng lại với nhau là đã đếm hai lần những người có mặt ở cả hai, rồi sẽ thuê thừa ghế.
+
+::: {.verse}
+**Ấm trà than thở**
+
+| Rằng tôi bằng bạc, đứng đây,
+|     Rằng tôi đựng nước, nhập bầy bên kia.
+| Nắp rung, quai mỏi, hồn lìa,
+|     Trà chưa ai rót, còn chia đôi bề.
+| Vòng này gối mép vòng kề,
+|     Giữa hai vòng, chỗ đề huề cho tôi.
+| Gắp đường cũng lại vào ngồi,
+|     Hai ta chung chỗ, hết trôi dạt rồi.
 :::
 
-Cái ấm trà bằng bạc đang đi ngang sảnh lần thứ chín, mà lúc ấy còn chưa đến mười giờ sáng.
+## Mang cho tôi đồ bạc và đồ trà
 
-"Đồ bạc," Oliver nói rồi đặt nó vào vòng bên trái.
+Từ cầu thang, bà Quonna gọi xuống: "Mang cho tôi đồ bạc và đồ trà!" Oliver nghe chữ "và", nghĩ ngay đến giao, rồi mang lên hai món: ấm trà và kẹp gắp đường. Bà đang chờ bảy món.
 
-"*Tất cả* đồ uống trà," ông Loxenn đọc trên mảnh giấy của mình, rồi bê nó sang vòng bên phải.
+Cậu thuộc kí hiệu rất kĩ mà vẫn mắc, vì trong lời nói hằng ngày chữ "và" làm hai việc. Nó có thể nối hai *đống đồ*, khi ấy phải mang tất cả. Nó cũng có thể nối hai *câu hỏi về cùng một món*, khi ấy chỉ những món đáp "có" cả hai lần mới được mang. Vì thế trước khi chạy đi, nên đổi lời dặn thành câu hỏi dành cho một món.
 
-"Thế thì bên này lại thiếu một món bạc," Oliver nói và bê nó về.
+| Bà Quonna gọi | Câu hỏi cho mỗi món | Kí hiệu | Món được mang lên |
+|---|---|---|---|
+| "Đồ bạc và đồ trà!" | Bằng bạc, hoặc để pha trà? | $A\cup B$ | 7 món |
+| "Đồ bạc nào dùng để pha trà!" | Bằng bạc, và để pha trà? | $A\cap B$ | ấm trà, kẹp gắp đường |
+| "Đồ bạc nào không dùng để pha trà!" | Bằng bạc, và không để pha trà? | $A\setminus B$ | chân nến, chuông |
+| "Đồ trà nào không bằng bạc!" | Để pha trà, và không bằng bạc? | $B\setminus A$ | tách, mũ ủ ấm, cái lọc trà |
 
-Hôm ấy là thứ Tư, và họ bắt đầu dọn quả núi. Trên đỉnh núi có một cái tủ chạn. Trong tủ là tất cả đồ bạc mà người ta từng gửi ở nhà này đến mai, và mọi thứ để uống trà. Dưới sảnh không có mảnh sàn nào để bày chúng ra. Nhưng cạnh đoàn tàu có một tấm thảm, dưới tấm thảm ấy lại có một tấm nữa, cứ thế mười bốn tấm chồng lên nhau, vì ông Loxenn không thích cuộn thảm lại. "Nhậy cắn," ông bảo. Trên tấm trên cùng, cô Quonna đã đặt hai vòng dây thừng cạnh nhau, mỗi vòng to bằng cái bàn tám người ngồi. Vòng trái cho bảo tàng, vòng phải cho quán cà phê.
+Hai hàng cuối có một dấu mới. $A\setminus B$ là **hiệu** của $A$ và $B$: lấy $A$ rồi bỏ ra những gì cũng có trong $B$. Thứ tự ở đây quan trọng. $A\setminus B$ có hai món, $B\setminus A$ có ba món, và không món nào thuộc cả hai. Hai tập hợp không có phần tử chung gọi là **rời nhau**, giao của chúng là $\varnothing$. Ba mảnh sàn trong vòng dây đôi một rời nhau, nên cứ yên tâm mà cộng: $2+2+3=7$.
 
-Giữa hai vòng là tấm biển của ngày hôm nay, vì chẳng còn chỗ nào khác. CÁI GÌ Ở ĐÂY THÌ KHÔNG Ở ĐÓ.
+![Hình 3. Vẫn hai vòng ấy, vẽ bốn lần. Phần tô màu lần lượt là hợp, giao và hai hiệu.](figs/03-vi.svg)
 
-"Sai đúng ở chỗ ấy đấy," Oliver nói, hơi hụt hơi. "Nó ở đây thì lại không ở đó."
+Với các khúc của trục số ta cũng làm như vậy, riêng các đầu mút thì hỏi từng điểm một. Lấy $I=[0;3]$ và $J=(2;5)$:
 
-"Chủ mới viết là biển nào của ông ấy cũng đúng," cô Quonna nói.
+$$
+\begin{gathered}
+I\cup J=[0;5)\qquad I\cap J=(2;3]\\
+I\setminus J=[0;2]\qquad J\setminus I=(3;5)
+\end{gathered}
+$$
 
-"Nhưng ông ấy không viết là đúng *ở đâu*," giáo sư nói từ trên ghế.
+Vì sao $3$ thuộc giao mà $2$ thì không? $3$ là số cuối cùng của $I$ và nằm ở bên trong $J$, nên $3$ đáp "có" hai lần. $2$ thuộc $I$, nhưng qua khỏi $2$ thì $J$ mới bắt đầu. Cũng vì thế mà $I\setminus J$ được giữ lại số $2$.
 
-Vậy là họ thử đặt vào giữa. Ông Loxenn để cái ấm xuống thảm, ở quãng giữa hai sợi dây, cho không ai phải giận ai. Cô Quonna nhìn vào vòng trái. "Ấm trà bằng bạc có ở trong này không? Không." Cô nhìn vào vòng phải. "Không. Hay lắm. Bây giờ thì *cả hai* đều sai."
+![Hình 4. Hai khúc của trục số và kết quả của bốn dấu.](figs/04-vi.svg)
 
-"Cưa đôi ra cũng được," người đánh xe nói, vì bác đã đợi khá lâu.
+## Mọi thứ không phải bằng bạc
 
-Ông Loxenn giơ cả hai tay che cái ấm. "Hôm nó đến trời mù đặc," ông nói. "Nguyên một đám cưới đứng trong sảnh này, vì họ không tìm thấy nhà thờ."
+Lời dặn tiếp theo là: "Cái gì không bằng bạc thì cho lên xe màu xanh lá." Oliver mang ra cái tách, mũ ủ ấm, cái lọc trà, chiếc ủng, cái ô và quả địa cầu. Rồi cậu nhìn qua cửa sổ. Cây táo không bằng bạc. Cổng vườn không bằng bạc. Con mèo Euclid đang ngủ trên cổng cũng không bằng bạc nốt, và Oliver đi tìm một chiếc hộp to.
 
-Alice im lặng một lúc rồi. Cô đang cầm cái bình sữa. Nó bằng bạc, và nó để uống trà, nên cô biết người phải chạy tiếp theo sẽ là mình. Nhưng cô không chạy. Cô nhìn sợi dây.
+Alice giữ chặt cửa. "Không bằng bạc" cho biết phải bỏ cái gì, nhưng không cho biết đang tìm ở đâu. Bà Quonna chỉ nói đến cái sảnh này. Tập hợp gồm mọi thứ đang được bàn đến gọi là **tập vũ trụ** $U$. Ở đây $U$ là tập hợp mười món trong sảnh. Có $U$ rồi thì "mọi thứ không thuộc $A$" mới là một tập hợp. Đó là **phần bù** của $A$, viết là $A^c$:
 
-![Hình 1. Mười giờ sáng. Hai vòng dây, hai mảnh giấy và một cái ấm.](figs/1-between.svg)
+$$A^c=U\setminus A$$
 
-Hãy làm Alice một lát rồi hẵng đọc tiếp. Đồ bạc nào cũng phải ở trong vòng này, đồ uống trà nào cũng phải ở trong vòng kia. Cái ấm thì nguyên một chiếc, và phải được nguyên một chiếc. Còn mấy sợi dây chỉ nằm đó thôi. Bạn sẽ làm gì?
+Phần bù này có $10-4=6$ món, đúng sáu món Oliver đã mang ra lúc đầu. Ở một cái sảnh khác, nó sẽ là một tập hợp khác. Phần bù của $\mathbb N$ trong $\mathbb Z$ chỉ có $-1,-2,-3$ và cứ thế tiếp tục. Trong $\mathbb R$ thì còn có cả $\tfrac12$ và $\sqrt2$.
 
-"Ai bảo hai cái vòng phải nằm cạnh nhau ạ?" Alice hỏi.
+Có hai quy tắc nhỏ bây giờ chẳng cần học thuộc. Món nào không nằm trong số những món không bằng bạc thì món ấy bằng bạc: $(A^c)^c=A$. Còn "bằng bạc và không để pha trà" cũng là "thuộc $A$ và thuộc phần bù của $B$": $A\setminus B=A\cap B^c$.
 
-"Chẳng ai cả," cô Quonna nói. "Cô tiện tay đặt thế thôi."
+![Hình 5. Phần bù của đồ bạc là những gì còn lại trong sảnh. Khu vườn không tính vào đó.](figs/05-vi.svg)
 
-Alice đưa bình sữa cho giáo sư. Cô nắm sợi dây bên phải bằng cả hai tay và kéo. Nó nhích từ từ, mang theo tất cả những gì ở trong, trườn qua mép vòng bên trái rồi trườn thêm nữa, cho đến khi vòng nọ lấn vào trong vòng kia. Ở chỗ hai vòng chồm lên nhau có một khoảng mới, nhọn hai đầu, như chiếc lá. Cô bê cái ấm đặt vào chiếc lá rồi lùi lại.
+## Chiếc vòng thứ ba
 
-"Anh đi quanh vòng của anh đi," cô bảo Oliver.
+Để tiện chất đồ lên xe, bà Quonna đặt thêm vòng thứ ba cho mọi thứ có tay cầm. Bây giờ trên sàn có bao nhiêu chỗ đứng khác nhau? Alice lấy ngón tay chỉ và đếm được bảy. Oliver không đếm gì cả. Cậu bảo mỗi món phải trả lời ba câu: có bằng bạc không, có để pha trà không, có tay cầm không? Câu đầu có hai cách trả lời. Với mỗi cách ấy, câu thứ hai lại có hai cách, rồi câu thứ ba cũng hai cách. Vậy có $2\cdot2\cdot2=8$ chỗ, và cậu nói đúng. Alice đã bỏ sót phần sàn ngoài các vòng dây, nơi chiếc ủng và quả địa cầu đứng đáp "không" cả ba lần.
 
-Oliver đi một vòng theo sợi dây bên trái. Đi đến đâu cái ấm cũng ở phía trong. "Nó ở trong," cậu nói.
+| Bằng bạc? | Để pha trà? | Có tay cầm? | Ai đứng ở đó |
+|---|---|---|---|
+| có | có | có | ấm trà |
+| có | có | không | kẹp gắp đường |
+| có | không | có | chuông |
+| có | không | không | chân nến |
+| không | có | có | tách, cái lọc trà |
+| không | có | không | mũ ủ ấm |
+| không | không | có | ô |
+| không | không | không | ủng, quả địa cầu |
 
-Ông Loxenn đi một vòng theo sợi dây bên phải. "Ở trong," ông nói.
+![Hình 6. Ba vòng và tám chỗ. Trong sảnh này không chỗ nào bỏ trống.](figs/06-vi.svg)
 
-Thế là không ai phải chạy nữa, và im đến mức nghe được cả tiếng tấm thảm.
+## Con đường đã đi
 
-## Bốn chỗ
+![Hình 7. Một câu hỏi về một món đồ, và mỗi chữ nhỏ biến câu hỏi ấy thành gì.](figs/07-vi.svg)
 
-Từ đó mọi việc nhanh hẳn. Bình sữa vào chiếc lá, cái gắp đường và cái lọc trà có cán cũng thế. Chiếc gương bạc sang bên trái, vì chẳng ai nghĩ ra cách uống trà bằng gương. Chiếc ấm xanh chỉ là sứ nên sang bên phải.
+::: {.verse}
+**Lời của những chiếc vòng**
 
-"Còn con vịt ạ?" Alice hỏi.
+| Hợp thì mời rộng lắm,
+| Một vòng nhận là vào.
+| Giao chỉ mời món được
+| Cả hai vòng cùng chào.
+|
+| Hiệu lấy vòng thứ nhất,
+| Bớt vòng kia mà ra.
+| Đổi chỗ hai vòng ấy,
+| Đồ còn lại khác xa.
+|
+| "Không" cần bốn bức vách,
+| Phải nói sảnh nào đây.
+| Kẻo phải gói cả phố,
+| Cả mèo lẫn cả cây.
+:::
 
-Ông Loxenn giấu một con vịt gỗ trong áo. Hôm thứ Hai nó đã đi trong chiếc hộp đầu tiên, và trong sảnh có bao nhiêu người đã thấy nó đi. "Đêm thứ Hai trời mưa," ông Loxenn nói. "Tôi chỉ ra bế nó vào thôi."
-
-"Nó có bằng bạc không ạ?"
-
-"Không."
-
-"Nó có để uống trà không ạ?"
-
-"Có lần nó ngã vào trà," ông nói, vẻ còn hy vọng. Nhưng rồi ông tự cúi xuống đặt con vịt lên thảm, ngoài cả hai sợi dây. Vì mọi người vẫn còn nhìn, ông tháo luôn đôi giày trượt đeo ở cổ, đặt cạnh con vịt. "Một lát thôi," ông nói. "Để các vị thấy là đâu ra đấy."
-
-"Bốn chỗ," Oliver nói. Cậu chỉ từng chỗ một. "Chỉ là đồ bạc. Chỉ để uống trà. Cả hai. Và không cái nào." Cậu tìm chỗ thứ năm, trước hết là trên thảm, rồi trên trần nhà. "Không còn chỗ nào khác. Lấy cái gì cũng thế, con gấu, cái bồn tắm hay Alice. Nó phải vào một trong bốn chỗ."
-
-"Em không để uống trà," Alice nói.
-
-"Ừ. Em đứng cạnh con vịt."
-
-Euclid đã chọn từ lâu. Nó nằm trong chiếc lá, sát bên cái ấm. Để uống trà thì nó đồng ý, miễn là trà có sữa. Về chuyện bạc thì nó không có ý kiến.
-
-![Hình 2. Mười một giờ. Hai sợi dây lấn lên nhau, và bây giờ có bốn chỗ.](figs/2-rings.svg)
-
-"Bây giờ cô đọc đúng như sẽ ghi trên hộp," cô Quonna nói. "Các cháu chỉ chỗ cho cô. *Bằng bạc và để uống trà.*"
-
-Cả hai cùng chỉ chiếc lá.
-
-"*Bằng bạc hoặc để uống trà.*"
-
-Oliver chỉ bên trái và bên phải. Alice chỉ bên trái, bên phải và cả chiếc lá.
-
-"Nhưng chiếc lá là *và* cơ mà," Oliver nói.
-
-"Anh nhớ quả chuông ở trạm gác không?" Alice nói. "Nó reo khi có trà hoặc bánh, và cả hai đèn cùng sáng thì nó cũng reo. Hôm ấy anh thích lắm còn gì."
-
-Oliver nhớ ra miếng bánh. Cậu đặt tay lên cả chiếc lá.
-
-"*Bằng bạc và không để uống trà.*" Đó là bên trái, bỏ chiếc lá ra. "*Không bằng bạc.*"
-
-Alice chỉ bên phải, bỏ chiếc lá ra, rồi chỉ con vịt. Rồi cô hạ tay xuống. "Mặt trăng có được tính không ạ?" cô hỏi. "Mặt trăng cũng không bằng bạc. Cả thứ Năm nữa?"
-
-"Ôi trời," cô Quonna nói, "cô làm gì có hộp cho thứ Năm." Cô viết một dòng nhỏ lên đầu tờ giấy. *Trong số những vật nằm trên tấm thảm này.* "Phải nói câu ấy trước đã. Không thì chữ *không* chẳng bao giờ hết."
-
-## Hai mươi tờ giấy
-
-Vật nào cũng phải gói bằng giấy lụa, mỗi vật một tờ. Cô Quonna hỏi cần bao nhiêu tờ, và Oliver đi quanh sợi dây bên trái, đếm những gì ở trong. Chín. Cậu đi quanh sợi dây bên phải và đếm. Mười một.
-
-"Hai mươi ạ," cậu nói, rồi đếm hai mươi tờ từ chồng giấy.
-
-Họ gói đến hơn hai giờ chiều. Khi vật cuối cùng đã thành một gói nhỏ màu trắng thì trên thảm còn lại bốn tờ giấy.
-
-Mặt ông Loxenn trắng như giấy. "Bốn cái," ông nói. "Mất bốn cái rồi. Năm mươi năm nay..."
-
-"Lại nữa à," cô Quonna nói, và ai cũng nhìn Oliver.
-
-Oliver nhìn bốn tờ giấy. Rồi cậu nhìn chiếc lá. Trong chiếc lá có một gói có vòi, một gói có quai, một gói dài, một gói tròn, và một con mèo.
-
-"Lúc cháu đi vòng này, cháu đếm chúng rồi," cậu nói chậm rãi. "Lúc cháu đi vòng kia, cháu lại đếm chúng lần nữa." Cậu đỏ đến tận mang tai. "Lại là cái thìa hôm thứ Hai. Chỉ có điều lần này là bốn cái thìa. Cháu báo với chồng giấy đến hai lần."
-
-"Vậy tất cả là bao nhiêu?" cô Quonna hỏi, bút chì đã sẵn sàng.
-
-"Chín với mười một. Rồi bớt đi bốn, vì bốn cái ấy lần nào cũng có mặt. Mười sáu ạ." Cậu lấy ngón tay đếm từng gói một, và chưa đến gói cuối cùng thì cậu còn chưa dám tin mình. Đúng mười sáu.
-
-"Không mất gì đâu ông," Alice nói với ông Loxenn. "Chỉ là có mấy thứ ở được cả hai nhà thôi ạ."
-
-## Tấm thảm thứ mười bốn
-
-Cô Quonna cần ba chiếc hộp. Chiếc thứ nhất cô xếp năm gói bằng bạc mà không để uống trà. Chiếc thứ hai cô xếp bảy gói để uống trà mà không bằng bạc. Bốn gói trong chiếc lá được một hộp riêng, và thế là rắc rối, vì mảnh giấy nào cũng ghi *tất cả*. Cô bèn viết một bức thư thành hai bản, nắn nót từng chữ. *Có bốn vật bằng bạc và để uống trà. Cả hai bên đều muốn lấy tất cả. Xin hai bên nói chuyện với nhau.*
-
-"Họ có nói chuyện với nhau đâu," người đánh xe nói. "Từ vụ cái bánh mận ấy. Mười một năm rồi." Nhưng bác vẫn cầm thư đi.
-
-Xe đi rồi, Oliver nhấc tấm biển vẫn đứng trên thảm lên và tìm chỗ để. Cậu dựng nó lên ba chiếc hộp còn chờ ở đó, rồi khựng lại, đọc thêm lần nữa. *Cái gì ở đây thì không ở đó.* Hộp thứ nhất không có gì chung với hộp thứ hai. Hộp thứ hai không có gì chung với hộp thứ ba.
-
-"Nó đúng từ đầu đến giờ," cậu nói. "Chỉ là treo nhầm chỗ thôi."
-
-Sáu giờ, xe quay lại lấy hộp và mang theo thư trả lời. Thư viết bằng hai màu mực, vì có hai người cùng viết, và trong phong bì có một vụn bánh. *Trà ở bảo tàng, bốn giờ chiều thứ Tư hằng tuần. Bảo tàng mang ấm. Quán mang bánh. Không phải bánh mận.*
-
-Còn mấy tấm thảm. Họ khiêng từng tấm một, mỗi đầu ba người, và dưới tấm nào cũng có tấm tiếp theo. Rồi họ nhấc tấm thứ mười bốn lên, và không ai nói gì.
-
-Có một mảnh sàn. Nó lát ô vuông đen trắng, rộng bằng một tấm thảm. Năm mươi năm rồi chưa ai nhìn thấy nó.
-
-Ông Loxenn ngồi xuống bậc lên tàu, cởi giày. Ông đi tất bước ra những ô vuông, ra đến tận giữa. Có một vết xước chạy ngang qua các ô đen và ô trắng. Nó dài và mảnh, lượn một đường cong rất đẹp từ ô này sang ô khác, rồi chui xuống dưới chân quả núi và mất hút.
-
-"Tôi đấy," ông nói. "Hồi ấy tôi chín tuổi. Vì nó mà tôi bị nhịn bữa tối." Ông đặt bàn chân nghiêng nghiêng lên vết xước và hơi khuỵu gối xuống. "Nó còn chạy tiếp trong kia. Nó chạy ra đến tận cửa."
-
-![Hình 3. Tối thứ Tư. Mảnh sàn đầu tiên, và một đường còn chạy tiếp dưới chân quả núi.](figs/3-floor.svg)
+Ấm trà là món vào hộp sau cùng, và lần đầu tiên từ bữa sáng nó chịu im. Trong phòng ăn còn mười hai cái tách đang chờ. Một quán cà phê bên kia sông muốn lấy một số tách, và họ gửi sang mảnh giấy chỉ có một dòng: "Xin lấy tách không (vỡ hoặc xanh)." Phải gửi những cái nào?
 
 ## Bí mật toán học
 
-Cho hai tập hợp $A$ và $B$. Muốn làm ra tập hợp mới từ chúng, với mỗi vật ta hỏi hai câu: nó có thuộc $A$ không, và nó có thuộc $B$ không?
+> Với hai tập hợp $A$, $B$ và với mỗi $x$:
+>
+> **Hợp:** $x\in A\cup B$ khi và chỉ khi $x\in A$ hoặc $x\in B$ (hoặc cả hai).
+>
+> **Giao:** $x\in A\cap B$ khi và chỉ khi $x\in A$ và $x\in B$. Nếu $A\cap B=\varnothing$ thì hai tập hợp rời nhau.
+>
+> **Hiệu:** $x\in A\setminus B$ khi và chỉ khi $x\in A$ và $x\notin B$.
+>
+> **Phần bù** trong tập vũ trụ $U$, với $A\subseteq U$: $A^c=U\setminus A$. Khi đó $(A^c)^c=A$, và $A\setminus B=A\cap B^c$ nếu cả $B\subseteq U$.
 
-- **Giao** $A\cap B$ gồm mọi thứ thuộc $A$ *và* thuộc $B$. Đó là chiếc lá.
-- **Hợp** $A\cup B$ gồm mọi thứ thuộc $A$ *hoặc* thuộc $B$. Đây là chữ *hoặc* ở trạm gác: cái gì thuộc cả hai thì cũng được tính.
-- **Hiệu** $A\setminus B$ gồm mọi thứ thuộc $A$ mà không thuộc $B$. Nói chung nó khác $B\setminus A$. Bảo tàng và quán cà phê nhận hai chiếc hộp khác nhau.
-- **Phần bù** $A^c$ gồm mọi thứ không thuộc $A$. Muốn nói thế thì trước hết phải nói trên thảm có những gì, tức là chọn một tập hợp $X$ mà mọi thứ đều lấy từ đó. Khi ấy $A^c=X\setminus A$.
+Dấu $\cup$ hở miệng như một cái nồi, thứ gì cũng ném vào được. Dấu $\cap$ là cái nồi ấy úp xuống, bên dưới chẳng còn mấy chỗ. Trong loại hình vẽ này, hình chữ nhật là $U$, mỗi vòng là một tập hợp. Người ta gọi đó là **biểu đồ Venn**. Quy tắc đếm $|A\cup B|=|A|+|B|-|A\cap B|$ dùng cho các tập hợp hữu hạn.
 
-Chẳng hạn, với $A=\{1,2,3,4\}$ và $B=\{3,4,5\}$ thì
+## Sổ tay của Alice
 
-$$A\cap B=\{3,4\},\quad A\cup B=\{1,2,3,4,5\},\quad A\setminus B=\{1,2\},\quad B\setminus A=\{5\}.$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| $A\cup B$ | Mọi thứ nằm trong vòng dây | Chữ "hoặc", có cả hai cũng được |
+| $A\cap B$ | Ấm trà ở chỗ hai vòng gối lên nhau | Chữ "và", khi hỏi về cùng một món |
+| $A\setminus B$ | Chân nến và chiếc chuông | Chữ "và không"; thứ tự quan trọng |
+| $A^c$ | Cái sảnh trừ đồ bạc, không kể khu vườn | Chữ "không", sau khi đã nói rõ $U$ |
+| $\lvert A\rvert+\lvert B\rvert-\lvert A\cap B\rvert$ | Hai tờ giấy gói bị thừa | Đếm mà không đếm trùng |
 
-Nếu $A\cap B=\varnothing$ thì hai tập hợp gọi là **rời nhau**. Đó là tấm biển: cái gì ở đây thì không ở đó.
+## Thử nghĩ xem
 
-Còn nếu đếm lần lượt hai tập hợp hữu hạn thì cái gì trong chiếc lá cũng bị đếm hai lần. Vậy phải bớt đi một lần:
+1. Cho $U=\{1,2,\ldots,10\}$, $A=\{1,2,3,4,5\}$ và $B=\{2,4,6,8,10\}$. Hãy tìm $A\cup B$, $A\cap B$, $A\setminus B$ và $A^c$.
+2. Ở một trường có $12$ bạn chơi cờ, $9$ bạn hát trong đội ca, trong đó $5$ bạn tham gia cả hai. Có bao nhiêu bạn tham gia ít nhất một thứ?
+3. Khi nào $A\setminus B=A$? Khi nào $A\setminus B=\varnothing$?
 
-$$|A\cup B|=|A|+|B|-|A\cap B|,\qquad 16=9+11-4.$$
-
-Ở đây $|A|$ là số phần tử của $A$.
-
-![Hình 4. Bốn từ của phần bí mật. Trong mỗi hình, phần tô màu là tập hợp mới.](figs/4-words.svg)
-
-::: {.play #rope-rings}
-![](figs/play-still.svg)
-
-**Hai sợi dây.** Có tám vật phải về đúng chỗ. Hãy chạm vào chỗ của từng vật trên tấm thảm. Khi mọi vật đã nằm yên, cô Quonna đọc các câu của cô, và bạn chọn tất cả những chỗ mà câu ấy nói tới, không thừa chỗ nào. Trên giấy thì vẽ hai vòng lấn lên nhau rồi xếp đồ trong cặp sách vào: *bằng giấy* ở bên trái, *màu vàng* ở bên phải. Sau đó một người đọc "bằng giấy hoặc màu vàng", "bằng giấy và không màu vàng", "không (bằng giấy hoặc màu vàng)", còn người kia tô những chỗ ấy.
+::: {.answers}
+**Lời giải.** 1. $A\cup B=\{1,2,3,4,5,6,8,10\}$, $A\cap B=\{2,4\}$, $A\setminus B=\{1,3,5\}$, $A^c=\{6,7,8,9,10\}$. 2. $12+9-5=16$. 3. Đẳng thức thứ nhất đúng khi không phải bỏ ra món nào, tức là khi và chỉ khi $A$ và $B$ rời nhau. Đẳng thức thứ hai đúng khi phải bỏ ra tất cả, tức là khi và chỉ khi mọi phần tử của $A$ đều thuộc $B$, hay $A\subseteq B$.
 :::
 
-## Thử tại nhà: hai cái thắt lưng trên bàn bếp
+## Ghi chú lịch sử
 
-Lấy hai cái thắt lưng hoặc hai sợi dây dài, đặt lên bàn bếp thành hai vòng lấn lên nhau. Vòng trái dành cho những thứ *có tay cầm*, vòng phải dành cho những thứ *bằng kim loại*. Mỗi người vào bếp lấy năm món, đặt từng món vào chỗ của nó, và những người khác được quyền phản đối. Thế nào cũng cãi nhau về cái chảo có cán gỗ. Khi đã xếp xong, hãy đếm vòng trái, đếm vòng phải, đếm chiếc lá. Nói trước xem trong hai cái thắt lưng có tất cả mấy món rồi mới đếm lại. Có chỗ nào bỏ trống không? Bỏ trống thì nó vẫn là một chỗ.
+**Vòng này với vòng kia.** John Venn dạy logic ở Cambridge. Tháng 7 năm 1880, ông giới thiệu các biểu đồ của mình trên tạp chí *Philosophical Magazine*. Trước ông, sách logic đã có những hình tròn, và cách vẽ quen thuộc nhất mang tên Leonhard Euler. Venn cho rằng cách ấy không dùng được cho một môn logic "thật sự tổng quát". Theo cách vẽ của ông, ba vòng chia toàn bộ thành tám miền, và từ tám miền ấy có thể ghép ra $256$ tập hợp khác nhau: mỗi miền hoặc lấy hoặc bỏ, và tám thừa số $2$ nhân với nhau được $256$.
 
-## Câu đố
+*Nguồn: Earliest Known Uses of Some of the Words of Mathematics (V) và tiểu sử John Venn, MacTutor, Đại học St Andrews.*
 
-1. Cho $A=\{1,2,3,4,5\}$ và $B=\{4,5,6\}$. Hãy viết ra $A\cap B$, $A\cup B$, $A\setminus B$ và $B\setminus A$.
-2. Một lớp có 28 bạn. Có 17 bạn thỉnh thoảng đi học bằng xe đạp, 13 bạn thỉnh thoảng đi bằng xe buýt, còn 4 bạn lúc nào cũng đi bộ. Có bao nhiêu bạn khi thì đi xe đạp, khi thì đi xe buýt?
-3. Ông Loxenn đặt thêm vòng thứ ba, dành cho mọi thứ người ta mang đến lúc trời mưa. Bây giờ có mấy chỗ, nếu tính cả chỗ bên ngoài? Bạn có vẽ được ba vòng sao cho không thiếu chỗ nào không?
+**Cỗ máy ném bóng cricket.** Venn còn thích chế tạo máy. Một cỗ máy của ông biết ném bóng cricket. Khi đội tuyển Úc đến thăm Cambridge năm 1909, cỗ máy ấy đã ném loại một trong những ngôi sao của đội đến bốn lần.
 
-::: answers
-**1.** $\{4,5\}$, $\{1,2,3,4,5,6\}$, $\{1,2,3\}$ và $\{6\}$. **2.** Có 24 bạn không phải lúc nào cũng đi bộ. Nhưng $17+13=30$, vậy có 6 bạn bị đếm hai lần. **3.** Tám: mỗi chỗ trong bốn chỗ cũ bị cắt thành một phần khô và một phần ướt. Với ba hình tròn thì vẽ được, nếu chúng xếp như ba lá của một nhánh cỏ và cùng chồm vào giữa. Với bốn hình tròn thì không được nữa. Cần 16 chỗ, mà bốn hình tròn chỉ tạo ra nhiều nhất là 14.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Tập hợp thì không nằm trên thảm, và sợi dây không phải là một phần của nó. Hai cái vòng chỉ cho thấy một vật trả lời "có" với câu hỏi nào, còn chỗ rộng hay hẹp thì chẳng nói gì về số vật nằm trong. Đồ trong bếp thật cũng không rạch ròi như tập hợp. Một cái thìa mạ một lớp bạc mỏng có phải là đồ bạc không? Phải quyết định trước khi đóng hộp, vì tập hợp chỉ biết *thuộc* và *không thuộc*. Còn bảo tàng thì, theo chỗ chúng tôi biết, không cho quán cà phê mượn ấm. Giá mà có thì hay.
-
-## Trên bến tàu
-
-Oliver không vứt bốn tờ giấy lụa đi. Cậu vuốt phẳng chúng trên đầu gối, viết lên mỗi tờ hai dòng rồi treo trong toa tàu, phía trên giường mình, để khỏi phải đỏ mặt lần thứ ba.
-
-::: verse
-| Vòng này đồ bạc: chín thôi.
-| Vòng kia mười một, để ngồi uống trà.
-| Cộng vào, hai chục hiện ra,
-| mà sao bốn tấm giấy ngà còn thừa?
-| Bốn anh đứng giữa, nhớ chưa:
-| vòng nào cũng đếm, cũng vừa có tên.
-| Cộng xong, chớ có vội quên
-| trừ đi bốn bạn đếm lên hai lần.
-:::
-
-"Bốn *anh* nào cơ?" Alice hỏi.
-
-"Cái ấm, cái bình sữa, cái gắp đường với cái lọc trà," Oliver nói. "Anh gọi thế cho chúng vui."
-
-Trên xe còn một mảnh giấy cuối cùng. Quán cà phê đã nhìn vào tủ của mình và thấy là không có tách. Cô Quonna đọc, còn ông Loxenn đọc ghé qua vai cô. *Xin gửi tách. Nhưng đừng gửi cái nào vỡ hoặc xanh.*
-
-"Rõ rồi," cô Quonna nói.
-
-"Rõ như ban ngày," ông Loxenn nói.
-
-Hai người gật đầu với nhau, và mỗi người nghĩ đến một cách làm khác nhau.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Lời của chính họ · Những vòng tròn cho một công chúa**
-
-Tháng Hai năm 1761, Leonhard Euler viết thư cho một công chúa Đức, kể xem suy luận thế nào cho đúng. Ông dùng những vòng tròn. Hãy nghĩ rằng mọi con người nằm trong một vòng, mọi thứ phải chết nằm trong một vòng khác, thế là thấy ngay vòng thứ nhất nằm trọn trong vòng thứ hai. Nếu chỉ một phần của $A$ nằm trong $B$ thì hai vòng cắt nhau. Mà cũng chẳng cần là vòng tròn, ông viết. Hình gì thì "không quan trọng". Ông thích chúng vì nhờ chúng mà "mọi thứ hiện ra trước mắt", kể cả những điều bí ẩn mà môn logic vẫn hay khoe. Những bức thư ấy được in, được dịch, và rất nhiều đời người đã đọc chúng.
-
-*Nguồn: Thư của Euler gửi một công chúa Đức, bản dịch từ tiếng Pháp của Henry Hunter, tập 1, thư CII và CIII.*
-:::
-
-::: card
-**Người ấy là ai? · Chiếc máy ném bóng**
-
-Hai hoặc ba vòng lấn lên nhau được gọi là biểu đồ Venn, theo tên John Venn (1834 đến 1923), người thành phố Hull, dạy học ở Cambridge. Ông vẽ chúng cho môn logic của George Boole. Ông cũng thích chế tạo máy móc. Một chiếc máy của ông biết ném bóng cricket. Năm 1909, khi đội tuyển Úc đến Cambridge, nó loại một trong những cầu thủ giỏi nhất của họ đến bốn lần. Cùng con trai, ông thu thập tiểu sử ngắn của những người từng học ở Cambridge, và riêng phần đầu đã có 76.000 cái tên. Con trai ông viết rằng suốt đời ông là người đi bộ giỏi và say mê cây cỏ.
-
-*Nguồn: bài "John Venn", MacTutor History of Mathematics, Đại học St Andrews.*
-:::
-
-::: links
-**Truyện sau:** 4.4, *Không vỡ mà cũng không xanh*. Hai người phân loại cùng một chồng tách theo hai câu khác nhau.
-
-**Quay lại:** 1.2, *Tấm bảng có hai ngọn đèn*. Ở đó quả chuông reo khi có *trà hoặc bánh*, và có cả hai thì nó cũng reo.
-
-**Bưu thiếp từ ga C5** (Phân tích dữ liệu): *"Oliver thân mến, chúng tôi đã hỏi mọi người thích trà hay cà phê. Chín người thích trà, mười một người thích cà phê. Vậy là hai mươi người, và chúng tôi đã gửi hóa đơn cho từng người. Có bốn người trả tiền hai lần. Edmund & Sons, chi nhánh Hỏi han."*
-
-**Trong Math3 Handbook:** F1, mục 4.3, các định nghĩa `def:union`, `def:intersection`, `def:set-difference`, `def:complement`, và lời cảnh báo `pit:sets-inclusive-or`.
-:::
+*Nguồn: tiểu sử John Venn, MacTutor, Đại học St Andrews.*

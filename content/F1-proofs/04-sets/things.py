@@ -1,5 +1,7 @@
 """The things of the house, drawn for the pictures of F1 4. Each one stands on the point (x, y) and is about 50 high."""
 # ruff: noqa: E501
+from math import sqrt
+
 from kit import person
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND
 
@@ -113,6 +115,24 @@ def piece(s, place, y, a, b, left=True, right=True, colour=BLUE, width=6):
             s.add(f'<circle cx="{place(v):.1f}" cy="{y}" r="7" fill="{colour if full else "#fff"}" stroke="{colour}" stroke-width="3"/>')
 
 
+def rope(s, x, y, r, colour=EDGE, ry=None):
+    s.ring(x, y, r, ry, colour, 5, '')
+    s.ring(x, y, r, ry, '#e8d3ab', 1.6, '7 6')
+
+
+def lens(x1, x2, y, r):
+    """The common part of two discs with the middles (x1, y) and (x2, y)."""
+    m, h = (x1 + x2) / 2, sqrt(r * r - ((x2 - x1) / 2) ** 2)
+    return f'M{m:.1f} {y - h:.1f} A{r} {r} 0 0 1 {m:.1f} {y + h:.1f} A{r} {r} 0 0 1 {m:.1f} {y - h:.1f} Z'
+
+
+def moon(x1, x2, y, r, left):
+    """The part of one disc that is outside the other one."""
+    m, h = (x1 + x2) / 2, sqrt(r * r - ((x2 - x1) / 2) ** 2)
+    a, b = (0, 1) if left else (1, 0)
+    return f'M{m:.1f} {y - h:.1f} A{r} {r} 0 1 {a} {m:.1f} {y + h:.1f} A{r} {r} 0 0 {b} {m:.1f} {y - h:.1f} Z'
+
+
 def quonna(x, y, s=1.0, look=1, arm=None):
     """The packer in a green coat, with a pencil behind each ear."""
     pencils = ''.join(f'<path d="M{a} {b} L{c} {d}" stroke="{colour}" stroke-width="4" stroke-linecap="round"/>' for a, b, c, d, colour in
@@ -121,4 +141,4 @@ def quonna(x, y, s=1.0, look=1, arm=None):
     return person(who, x, y, s, look, arm) + f'<g transform="translate({x} {y}) scale({s * look} {s})">{pencils}</g>'
 
 
-__all__ = ['BLUE', 'CARD', 'EDGE', 'GREEN', 'GREY', 'INK', 'ORANGE', 'PALE', 'RED', 'SAND', 'SILVER', 'TEA', 'WOOD', 'carton', 'cup', 'at', 'block', 'paper', 'piece', 'quonna', 'ruler', 'thing']
+__all__ = ['BLUE', 'CARD', 'EDGE', 'GREEN', 'GREY', 'INK', 'ORANGE', 'PALE', 'RED', 'SAND', 'SILVER', 'TEA', 'WOOD', 'carton', 'at', 'block', 'cup', 'lens', 'moon', 'paper', 'piece', 'quonna', 'rope', 'ruler', 'thing']
