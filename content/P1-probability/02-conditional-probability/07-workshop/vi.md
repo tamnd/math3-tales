@@ -21,17 +21,9 @@ Bác làm bánh và anh thắp đèn đều đã được đo. Bây giờ đến
 Không có máy thì làm trên giấy. Kẻ một bảng có một cột cho xe vàng, một cột cho xe xanh. Dòng đầu ghi số xe mỗi loại, dòng thứ hai ghi mỗi loại làm người ấy nói "vàng" thường xuyên đến đâu. Nhân từ trên xuống. Lấy tích bên trái chia cho tổng hai tích thì được câu trả lời. Thử với con số của bạn, rồi thử thêm một và bớt một.
 :::
 
-Đây là kết quả. Đoán xong hãy đọc.
+Rồi đo thêm hai người nữa. Người thứ nhất không bỏ sót chiếc xe vàng nào, nhưng cứ mười xe xanh lại gọi hai xe là vàng. Người thứ hai bỏ sót một nửa số xe vàng, nhưng không bao giờ gọi xe xanh là vàng. Khi nghe tiếng "vàng", bạn muốn tin ai hơn?
 
-| Trong mười xe xanh, gọi nhầm là vàng | 0 | 1 | 2 | 3 | 5 |
-|---|---:|---:|---:|---:|---:|
-| Số xe vàng được gọi là vàng | 9 | 9 | 9 | 9 | 9 |
-| Số xe xanh bị gọi là vàng | 0 | 9 | 18 | 27 | 45 |
-| Xe vàng, biết rằng nghe nói "vàng" | 1 | **1/2** | 1/3 | 1/4 | 1/6 |
-
-Mười xe xanh chỉ được nhầm đúng một. Giờ thử một nhân chứng không bỏ sót chiếc xe vàng nào, nhưng cứ mười xe xanh lại gọi hai xe là vàng. Người ấy chỉ đạt $\frac{10}{28}\approx0{,}36$. Còn một người bỏ sót một nửa số xe vàng, nhưng không bao giờ gọi xe xanh là vàng, thì lần nào nói cũng đáng tin. Với những thứ hiếm, nhân chứng nhận ra được bao nhiêu không quan trọng lắm. Quan trọng là người ấy ít khi nhìn ra chúng ở nơi không có.
-
-Hãy đổi cả thị trấn nữa. Nếu trong $100$ chiếc taxi có $30$ chiếc màu vàng thì vẫn nhân chứng ấy được phép nhầm ba trong mười xe xanh, vì khi đó là $27$ so với $21$. Nhầm bốn thì thành $27$ so với $28$, và tụt ngay dưới một nửa.
+Hãy đổi cả thị trấn nữa. Bây giờ trong $100$ chiếc taxi có $30$ chiếc màu vàng, và nhân chứng của bạn vẫn gọi đúng chín trong mười xe vàng. Lần này được phép gọi nhầm mấy trong mười xe xanh? Các con số nằm ở phần lời giải, sau các câu đố.
 
 ### 2. Ba cái cốc và một hạt nho khô
 
@@ -39,15 +31,7 @@ Cần ba cái cốc không nhìn xuyên qua được, một hạt nho khô và m
 
 Trong $30$ lượt đầu, chủ nhà nhìn xem hạt nho ở đâu và luôn nhấc một cốc trống. Nếu được chọn thì chủ nhà tung đồng xu. Trong $30$ lượt sau, một người khác giấu hạt nho, chủ nhà cũng không biết nó ở đâu, và lần nào cũng tung đồng xu để chọn một trong hai cốc còn lại. Nếu hạt nho lộ ra thì lượt ấy không tính. Trước khi chơi, hãy ghi ra giấy bạn đoán mỗi loạt được mấy vạch.
 
-![Hình 1. Ba mươi lượt với mỗi chủ nhà, chia theo đúng các xác suất.](figs/02-vi.svg)
-
-| Trung bình trong 30 lượt | Chủ nhà biết chỗ | Chủ nhà không biết |
-|---|---:|---:|
-| Hạt nho lộ ra trước | 0 | 10 |
-| Đổi thì được | 20 | 10 |
-| Đổi thì mất | 10 | 10 |
-
-Số vạch của bạn sẽ không khớp hẳn. Với chủ nhà biết chỗ, chừng bảy lần mới có một lần được đúng $20$ trên $30$, nhưng được từ $15$ đến $25$ lượt thì có xác suất $0{,}97$. Nếu bạn chỉ được $8$, hãy xem lại chủ nhà có giữ đúng luật chơi không. Xong việc thì được phép ăn tang vật.
+Gạch xong cả hai loạt, hãy so với phần lời giải sau các câu đố. Xong việc thì được phép ăn tang vật.
 
 ### 3. Dãy tung do người bịa ra
 
@@ -55,15 +39,9 @@ Lấy một tờ giấy và viết ra một dãy $50$ lần tung đồng xu, N l
 
 Đây là hai dãy như thế. Một dãy do người bịa, dãy kia do máy tính tung với một điểm xuất phát cố định.
 
-![Hình 2. Hai dãy, mỗi dãy 50 lần tung. Dãy nào là bịa?](figs/03-vi.svg)
+![Hình 1. Hai dãy, mỗi dãy 50 lần tung. Dãy nào là bịa?](figs/02-vi.svg)
 
-Nghĩ xong hãy đọc tiếp. Mẹo là tìm đoạn dài nhất gồm toàn những mặt giống nhau. Ở dãy trên, đoạn ấy dài $3$, ở dãy dưới dài $5$. Dãy trên là dãy bịa. Người ngồi bịa chẳng mấy chốc sẽ cảm thấy *đến lúc phải ra* mặt kia, còn đồng xu thì không cảm thấy gì hết.
-
-| Trong 50 lần tung có một đoạn liền nhau gồm | ít nhất 4 mặt giống nhau | ít nhất 5 | ít nhất 6 |
-|---|---:|---:|---:|
-| Xác suất với đồng xu tốt | 0,98 | 0,82 | 0,54 |
-
-Ba con số này do máy tính đếm, bằng cách gom mọi dãy $50$ lần tung thành từng nhóm. Vậy một dãy không có lấy bốn mặt liền nhau giống nhau mới là thứ đáng ngờ. Nhưng đó chưa phải bằng chứng, vì đồng xu thật cũng có khi như thế, khoảng hai lần trong một trăm dãy.
+Nếu chưa nghĩ ra mẹo gì, hãy nhìn dãy bạn vừa bịa và dãy bạn vừa tung. Đồng xu dám làm điều gì mà bạn không dám? Câu trả lời cũng ở phần lời giải.
 
 ## Câu đố
 
@@ -79,7 +57,39 @@ Mấy câu đầu có thể nghĩ trên ghế ngoài vườn. Mấy câu cuối 
 8. Bodmur chán tung đồng xu rồi. Ông biết bữa sáng ở đâu và luôn mở một cánh trống mà khách không chỉ. Nhưng hễ được chọn thì bây giờ ông luôn mở cửa $3$. Bạn chỉ cửa $1$. Nếu ông mở cửa $3$ thì đổi trúng với xác suất bao nhiêu? Nếu ông mở cửa $2$? Còn tính chung mọi buổi sáng?
 
 ::: {.answers}
-**Lời giải.**
+**Nhân chứng.** Trong $100$ chiếc taxi có $10$ chiếc màu vàng, và cứ mười xe vàng người ấy gọi đúng chín.
+
+| Trong mười xe xanh, gọi nhầm là vàng | 0 | 1 | 2 | 3 | 5 |
+|---|---:|---:|---:|---:|---:|
+| Số xe vàng được gọi là vàng | 9 | 9 | 9 | 9 | 9 |
+| Số xe xanh bị gọi là vàng | 0 | 9 | 18 | 27 | 45 |
+| Xe vàng, biết rằng nghe nói "vàng" | 1 | **1/2** | 1/3 | 1/4 | 1/6 |
+
+Mười xe xanh chỉ được nhầm đúng một. Nhân chứng không bỏ sót chiếc xe vàng nào, nhưng cứ mười xe xanh lại gọi hai xe là vàng, chỉ đạt $\frac{10}{28}\approx0{,}36$. Còn người bỏ sót một nửa số xe vàng, nhưng không bao giờ gọi xe xanh là vàng, thì lần nào nói "vàng" cũng đáng tin. Với những thứ hiếm, nhân chứng nhận ra được bao nhiêu không quan trọng lắm. Quan trọng là người ấy ít khi nhìn ra chúng ở nơi không có.
+
+Nếu trong $100$ chiếc taxi có $30$ chiếc màu vàng thì nhân chứng của bạn được phép nhầm ba trong mười xe xanh, vì khi đó là $27$ so với $21$. Nhầm bốn thì thành $27$ so với $28$, và tụt ngay dưới một nửa.
+
+**Ba cái cốc.** Với chủ nhà thứ nhất, trong $30$ lượt có $10$ lượt hạt nho nằm ngay dưới cốc bạn chỉ, còn $20$ lượt kia thì đổi là được. Chủ nhà thứ hai nhấc trúng chính hạt nho trong một nửa của $20$ lượt ấy.
+
+![Hình 2. Ba mươi lượt với mỗi chủ nhà, chia theo đúng các xác suất.](figs/03-vi.svg)
+
+| Trung bình trong 30 lượt | Chủ nhà biết chỗ | Chủ nhà không biết |
+|---|---:|---:|
+| Hạt nho lộ ra trước | 0 | 10 |
+| Đổi thì được | 20 | 10 |
+| Đổi thì mất | 10 | 10 |
+
+Số vạch của bạn sẽ không khớp hẳn. Với chủ nhà biết chỗ, chừng bảy lần mới có một lần được đúng $20$ trên $30$, nhưng được từ $15$ đến $25$ lượt thì có xác suất $0{,}97$. Nếu bạn chỉ được $8$, hãy xem lại chủ nhà có giữ đúng luật chơi không.
+
+**Dãy bịa.** Mẹo là tìm đoạn dài nhất gồm toàn những mặt giống nhau. Ở dãy trên, đoạn ấy dài $3$, ở dãy dưới dài $5$. Dãy trên là dãy bịa. Người ngồi bịa chẳng mấy chốc sẽ cảm thấy *đến lúc phải ra* mặt kia, còn đồng xu thì không cảm thấy gì hết.
+
+| Trong 50 lần tung có một đoạn liền nhau gồm | ít nhất 4 mặt giống nhau | ít nhất 5 | ít nhất 6 |
+|---|---:|---:|---:|
+| Xác suất với đồng xu tốt | 0,98 | 0,82 | 0,54 |
+
+Ba con số này do máy tính đếm, bằng cách gom mọi dãy $50$ lần tung thành từng nhóm. Vậy một dãy không có lấy bốn mặt liền nhau giống nhau mới là thứ đáng ngờ. Nhưng đó chưa phải bằng chứng, vì đồng xu thật cũng có khi như thế, khoảng hai lần trong một trăm dãy.
+
+**Các câu đố.**
 
 1. Đồng xu tốt nặng $\frac12\cdot\frac12=\frac14$, đồng xu giả nặng $\frac12\cdot1=\frac12$. Vậy đáp số là $\frac{1/2}{3/4}=\frac23$. Sau hai lần ngửa, đồng xu tốt chỉ còn $\frac12\cdot\frac14=\frac18$, và đáp số là $\frac{1/2}{5/8}=\frac45$.
 2. Trong $36$ trường hợp có $11$ trường hợp ra ít nhất một con sáu, trong đó một trường hợp ra cả hai, vậy là $\frac1{11}$. Nếu ông chỉ nhìn con màu đỏ thì còn $6$ trường hợp, và đáp số là $\frac16$. Lại là chuyện gia đình có hai con.

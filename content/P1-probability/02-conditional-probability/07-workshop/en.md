@@ -21,17 +21,9 @@ The baker and the lamplighter have been measured. Now you may make up a witness 
 On paper it goes like this. Make a table with a column for yellow and one for blue. In the first line write how many cabs there are, in the second how often each kind makes him say yellow. Multiply down the columns. The left product divided by the sum of both is the answer. Try it with your number, and then with one more and one less.
 :::
 
-This is what comes out. Read it after your guess.
+Then measure two more. The first never misses a yellow cab, but calls two of ten blue ones yellow. The second misses every second yellow cab, but never calls a blue one yellow. Which of the two would you rather believe when he calls "yellow"?
 
-| Of ten blue ones he calls yellow | 0 | 1 | 2 | 3 | 5 |
-|---|---:|---:|---:|---:|---:|
-| Yellow cabs called yellow | 9 | 9 | 9 | 9 | 9 |
-| Blue cabs called yellow | 0 | 9 | 18 | 27 | 45 |
-| Yellow, given his word | 1 | **1/2** | 1/3 | 1/4 | 1/6 |
-
-One single mistake in ten is all that he may make. Now take a witness who never misses a yellow cab, but calls two of ten blue ones yellow. He gets only to $\frac{10}{28}\approx0.36$. And one who misses every second yellow cab, but never calls a blue one yellow, can be believed every time. With rare things it does not matter so much how many of them a witness recognizes. It matters how seldom he sees one where there is none.
-
-Change the town too. If $30$ cabs of $100$ are yellow, the same witness may be mistaken about three blue ones of ten, because $27$ stands against $21$. With four it is $27$ against $28$, and he falls just below the half.
+Change the town too. Now $30$ cabs of $100$ are yellow, and your witness again calls nine of ten yellow ones yellow. How many blue ones of ten may he call yellow now? The numbers stand with the answers, behind the puzzles.
 
 ### 2. Three cups and a raisin
 
@@ -39,15 +31,7 @@ You need three cups that one cannot see through, a raisin and a second person. T
 
 In the first $30$ rounds the host looks where the raisin is, and always lifts an empty cup. If he has a choice, he throws a coin. In the next $30$ rounds somebody else hides the raisin, the host does not know the place either, and throws a coin each time between the two other cups. If the raisin appears, the round does not count. Before you begin, write down how many strokes you expect each time.
 
-![Figure 1. Thirty rounds with each host, shared out as the chances say.](figs/02-en.svg)
-
-| Of 30 rounds, on average | The host knows it | The host does not know it |
-|---|---:|---:|
-| Raisin appears too early | 0 | 10 |
-| Changing wins | 20 | 10 |
-| Changing loses | 10 | 10 |
-
-Your strokes will not come out exactly like that. With the host who knows, exactly $20$ wins of $30$ come only about once in seven times, but between $15$ and $25$ wins come with the chance $0.97$. If you have $8$, check whether the host has kept the rules. Afterwards you may eat the evidence.
+When both rows of strokes are finished, compare them with the answers behind the puzzles. Then you may eat the evidence.
 
 ### 3. A row that somebody has invented
 
@@ -55,15 +39,9 @@ Take a sheet of paper and write down a row of $50$ throws of a coin, H and T, wi
 
 Here are two such rows. One was invented, and the other was thrown by a computer with a fixed start.
 
-![Figure 2. Two rows of 50 throws. Which one is invented?](figs/03-en.svg)
+![Figure 1. Two rows of 50 throws. Which one is invented?](figs/02-en.svg)
 
-Think about it before you go on. The trick is to look for the longest stretch of equal sides. In the upper row it has the length $3$, in the lower one $5$. The upper one is invented. Whoever invents a row soon feels that now the other side is due, but the coin feels nothing of the kind.
-
-| Somewhere in 50 throws there are | at least 4 equal ones | at least 5 | at least 6 |
-|---|---:|---:|---:|
-| Chance with a good coin | 0.98 | 0.82 | 0.54 |
-
-These three numbers were counted by a computer, by going through all rows of $50$ throws in groups. So a row without four equal ones in succession is itself the suspicious thing. It is no proof, for it happens to a real coin too, about twice in a hundred rows.
+If you find no trick, look at your own invented row and at the one that you have thrown. What does the coin dare to do that you did not dare? This answer stands behind the puzzles too.
 
 ## Puzzles
 
@@ -79,7 +57,39 @@ The first ones are for the garden chair. For the last ones better sit at the tab
 8. Bodmur is tired of throwing coins. He knows where the breakfast is and always opens an empty door that the guest has not chosen. But if he has a choice, he now always takes door $3$. You point at door $1$. What is changing worth if he opens door $3$? If he opens door $2$? And over all mornings together?
 
 ::: {.answers}
-**Answers.**
+**The witness.** Yellow are $10$ of $100$ cabs, and he calls nine of ten yellow ones yellow.
+
+| Of ten blue ones he calls yellow | 0 | 1 | 2 | 3 | 5 |
+|---|---:|---:|---:|---:|---:|
+| Yellow cabs called yellow | 9 | 9 | 9 | 9 | 9 |
+| Blue cabs called yellow | 0 | 9 | 18 | 27 | 45 |
+| Yellow, given his word | 1 | **1/2** | 1/3 | 1/4 | 1/6 |
+
+One single mistake in ten is all that he may make. The witness who never misses a yellow cab, but calls two of ten blue ones yellow, gets only to $\frac{10}{28}\approx0.36$. The one who misses every second yellow cab, but never calls a blue one yellow, can be believed every time that he calls "yellow". With rare things it does not matter so much how many of them a witness recognizes. It matters how seldom he sees one where there is none.
+
+If $30$ cabs of $100$ are yellow, your witness may be mistaken about three blue ones of ten, because $27$ stands against $21$. With four it is $27$ against $28$, and he falls just below the half.
+
+**The three cups.** The first host leaves the raisin under your cup in $10$ rounds of $30$, and in the other $20$ changing wins. The second host lifts the raisin itself in half of these $20$ rounds.
+
+![Figure 2. Thirty rounds with each host, shared out as the chances say.](figs/03-en.svg)
+
+| Of 30 rounds, on average | The host knows it | The host does not know it |
+|---|---:|---:|
+| Raisin appears too early | 0 | 10 |
+| Changing wins | 20 | 10 |
+| Changing loses | 10 | 10 |
+
+Your strokes will not come out exactly like that. With the host who knows, exactly $20$ wins of $30$ come only about once in seven times, but between $15$ and $25$ wins come with the chance $0.97$. If you have $8$, check whether the host has kept the rules.
+
+**The invented row.** The trick is to look for the longest stretch of equal sides. In the upper row it has the length $3$, in the lower one $5$. The upper one is invented. Whoever invents a row soon feels that now the other side is due, but the coin feels nothing of the kind.
+
+| Somewhere in 50 throws there are | at least 4 equal ones | at least 5 | at least 6 |
+|---|---:|---:|---:|
+| Chance with a good coin | 0.98 | 0.82 | 0.54 |
+
+These three numbers were counted by a computer, by going through all rows of $50$ throws in groups. So a row without four equal ones in succession is itself the suspicious thing. It is no proof, for it happens to a real coin too, about twice in a hundred rows.
+
+**The puzzles.**
 
 1. The good coin has the weight $\frac12\cdot\frac12=\frac14$, the false one $\frac12\cdot1=\frac12$. So it is $\frac{1/2}{3/4}=\frac23$. After two heads the good one has only $\frac12\cdot\frac14=\frac18$, and it is $\frac{1/2}{5/8}=\frac45$.
 2. Of $36$ cases $11$ have at least one six, and one of them has two, so it is $\frac1{11}$. If he looks only at the red die, $6$ cases are left, and it is $\frac16$. It is the family with two children again.

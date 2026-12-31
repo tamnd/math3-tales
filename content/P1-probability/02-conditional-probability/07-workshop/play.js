@@ -11,7 +11,7 @@ Tales.start('another-witness', (box, lang) => {
     const name = () => { out.textContent = `${label}: ${get()}`; };
     input.addEventListener('input', () => { set(Number(input.value)); counted = false; name(); draw(); });
     name();
-    return el('label', {}, out, input);
+    return el('label', { style: 'display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px' }, out, input);
   };
   const button = el('button', { type: 'button', onclick: () => { counted = true; draw(); } }, vi ? 'Đếm' : 'Count');
   function draw() {
