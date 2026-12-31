@@ -8,26 +8,26 @@ GOLD, WOOD, SEA = '#f6c945', '#cfc4ae', '#2a6fbb'
 AT = dict(A=(60, 50), B=(230, 40), C=(420, 40), D=(90, 190), E=(270, 180), F=(410, 170), G=(580, 110))
 TEXT = {
     'en': dict(
-        three='3 coins', two='2 coins', price='price {}', border='border', first='the net for 36', then='with E to F: 33', walk='by the cables: 1800 m', direct='by the bridge: 1100 m',
+        three='3 coins', two='2 coins', price='price {}', border='border', first='the net for 36', ring='E to F as well: 45', then='without C to E: 33', walk='by the cables: 1800 m', direct='by the bridge: 1100 m',
         road=[('A greedy rule', 'fails with the bun'), ('Price list', 'the smallest sum'), ('Kruskal', 'cheapest without a ring'), ('The border', 'exchange proves it'),
               ('Prim', 'one net that grows'), ('No short ways', 'only a small sum')],
         titles=['Six as 4 + 1 + 1 with three coins, and as 3 + 3 with two coins',
                 'The map with the prices 2 to 12 on the eleven bridges',
                 'Six small maps with the purchases for 2, 3, 5, 6, 8 and 9 crowns',
-                'Two maps with a border round C, F and G. Left the net with C to E. Right E to F is hung, and C to E can go',
+                'Three maps with a border round C, F and G. First the net with C to E, then the ring E, F, C after E to F is hung, then the net without C to E',
                 'Six small maps: the net grows from A with the prices 8, 3, 2, 9, 5, 6',
                 'From C to B: by the bridge 1100 metres, by the cables over F and E 1800 metres',
                 'Six steps: greedy rule, price list, Kruskal, border, Prim, no short ways']),
     'vi': dict(
-        three='3 đồng tiền', two='2 đồng tiền', price='giá {}', border='đường biên', first='tấm lưới giá 36', then='thêm E đến F: 33', walk='theo cáp: 1800 m', direct='theo cầu: 1100 m',
+        three='3 chiếc xu', two='2 chiếc xu', price='giá {}', border='đường biên', first='tấm lưới giá 36', ring='thêm E đến F: 45', then='gỡ C đến E: 33', walk='theo cáp: 1800 m', direct='đi thẳng qua cầu: 1100 m',
         road=[('Quy tắc tham lam', 'hỏng với chiếc bánh'), ('Bảng giá', 'tổng nhỏ nhất'), ('Kruskal', 'rẻ nhất, tránh vòng'), ('Đường biên', 'đổi sợi để chứng minh'),
               ('Prim', 'một tấm lưới lớn dần'), ('Không phải lối ngắn', 'chỉ có tổng là nhỏ')],
-        titles=['Sáu bằng 4 + 1 + 1 với ba đồng tiền, và bằng 3 + 3 với hai đồng tiền',
+        titles=['Sáu bằng 4 + 1 + 1 với ba chiếc xu, và bằng 3 + 3 với hai chiếc xu',
                 'Bản đồ có ghi giá từ 2 đến 12 trên mười một chiếc cầu',
                 'Sáu bản đồ nhỏ với các lần mua giá 2, 3, 5, 6, 8 và 9',
-                'Hai bản đồ có đường biên quanh C, F và G. Trái: tấm lưới có sợi C đến E. Phải: treo sợi E đến F, và gỡ được sợi C đến E',
+                'Ba bản đồ có đường biên quanh C, F và G. Đầu tiên là tấm lưới có sợi C đến E, rồi vòng E, F, C khi treo thêm sợi E đến F, rồi tấm lưới không còn sợi C đến E',
                 'Sáu bản đồ nhỏ: tấm lưới lớn dần từ A với các giá 8, 3, 2, 9, 5, 6',
-                'Từ C đến B: theo cầu 1100 mét, theo cáp qua F và E 1800 mét',
+                'Từ C đến B: đi thẳng qua cầu 1100 mét, theo cáp qua F và E 1800 mét',
                 'Sáu bước: quy tắc tham lam, bảng giá, Kruskal, đường biên, Prim, không phải lối ngắn']),
 }
 
@@ -108,15 +108,16 @@ def border(s, p, k, words, at):
 
 
 def crossing(t, num):
-    s = Sheet(700, 290)
+    s = Sheet(700, 270)
     first = [c for c in NET if c != 'EF'] + ['CE']
-    for x, cables, hot, dashed, words in ((4, first, ['CE'], [], t['first']), (354, [*NET], ['EF'], ['CE'], t['then'])):
-        p = net(s, cables, x, 56, .56, 14, hot, dashed, 1.6, wide=7)
-        border(s, p, .56, t['border'], (p['C'][0] - 38, 258))
-        for c, dx, dy in (('EF', 0, 0), ('BC', -12, 0), ('CE', -8, 6)):
+    for x, cables, hot, words in ((8, first, [], t['first']), (240, [*NET, 'CE'], ['EF', 'CE', 'CF'], t['ring']), (472, [*NET], [], t['then'])):
+        s.rect(x, 8, 220, 254, SAND, r=9)
+        p = net(s, cables, x - 6, 60, .36, 12, hot, (), 2.2, wide=6)
+        border(s, p, .42, t['border'], (p['F'][0] - 34, 246))
+        for c, dx, dy in (('EF', 0, 16), ('BC', -8, 0), ('CE', -8, 2)):
             a, b = c
             tag(s, (p[a][0] + p[b][0]) / 2 + dx, (p[a][1] + p[b][1]) / 2 + dy, PRICE[c], 11)
-        s.text(x + 180, 28, words, bold=True)
+        s.text(x + 110, 34, words, bold=True)
     return s
 
 

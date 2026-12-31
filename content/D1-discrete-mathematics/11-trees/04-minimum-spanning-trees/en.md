@@ -21,11 +21,11 @@ A cable hangs under a bridge, and a longer bridge needs a longer cable. Each hun
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Crowns | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
 
-Islands and bridges are a graph with dots and lines, and the drawing does not matter. Only the list does, and now each line has a number too. What we look for is a net of cables in which every island has light: a tree that uses only these bridges and reaches all seven islands, in other words a spanning tree. For each such net one can add up its prices. A net with the smallest sum is called a **minimum spanning tree**.
+So each line of the graph now has a number too. What we look for is a net of cables in which every island has light: a tree that uses only these bridges and reaches all seven islands, in other words a spanning tree. For each such net one can add up its prices. A net with the smallest sum is called a **minimum spanning tree**.
 
 ![Figure 2. The seven islands and the eleven bridges, with the price of each cable in crowns.](figs/02-en.svg)
 
-There are $144$ different nets under these eleven bridges. (We shall count them in tale 11.7.) One could price them all, but for a few more islands that would already take a lifetime. Oliver knew only one rule for quick shopping, and he was still ashamed of it. He tried it all the same: *always the cheapest cable, unless it closes a ring.* A cable that closes a ring brings light to nobody, however cheap it is.
+There are $144$ different nets under these eleven bridges. (We shall count them in tale 11.7.) One could price them all by hand, but with a few more islands there would be thousands. Oliver knew only one rule for quick shopping, and he was still ashamed of it. He tried it all the same: *always the cheapest cable, unless it closes a ring.* A cable that closes a ring brings light to nobody, however cheap it is.
 
 | Crowns | Cable | Decision | Groups that hang together now |
 |---:|---|---|---|
@@ -40,7 +40,7 @@ There are $144$ different nets under these eleven bridges. (We shall count them 
 
 The bridges for 10, 11 and 12 crowns need no look any more, since all islands are in one group. Six cables were taken, and they cost $2+3+5+6+8+9=33$ crowns.
 
-![Figure 3. Oliver's six purchases. The new cable is orange, and a cable that he left is dashed.](figs/03-en.svg)
+![Figure 3. Oliver's six purchases. The new cable is orange. The cables that he left, for 4 and for 7 crowns, are dashed.](figs/03-en.svg)
 
 It is certain that this is a net. No ring can arise, for a cable that would close one is left. And two groups cannot remain at the end. The bridges join all islands, so some bridge would lead from one group out to another, and he would have taken it when its turn came.
 
@@ -48,32 +48,36 @@ But is it the *cheapest* net? With the bun his first step had been a mistake, an
 
 ## The border
 
-Alice did not look at the net. She looked at the sea. She drew a line on the map with some islands on one side of it and all others on the other, and she called this line a **border**. Whichever border one draws, *every* net has to cross it somewhere, for otherwise one side would be without light.
+Alice drew a line on the map with some islands on one side of it and all others on the other. She called this line a **border**. Whichever border one draws, *every* net has to cross it somewhere, for otherwise one side would be without light.
 
 Take the border round Cal, Fyr and Gor. Three bridges lead across it: Eld to Fyr for 9 crowns, Bor to Cal for 11 and Cal to Eld for 12. Suppose now that somebody comes with a net that does not use the cheapest of the three, but, say, the one from Cal to Eld. This is Oliver's net with C-E in the place of E-F, and it costs $33-9+12=36$. Now Alice hangs the cable from Eld to Fyr as well.
 
-![Figure 4. A border round C, F and G, and three bridges across it. The ring E, F, C crosses the border twice.](figs/04-en.svg)
+![Figure 4. The border round C, F and G. On the left the net for 36. In the middle E to F is hung as well, and the ring E, F, C crosses the border twice. On the right C to E is gone.](figs/04-en.svg)
 
 In a tree, one more cable always closes one ring, because there was already a way between its two ends. Here the ring is Eld, Fyr, Cal and back to Eld. Walk along it. At Eld to Fyr you go over the border, and since you come home in the end, you must go over it once more, by another bridge. That bridge is Cal to Eld. Its cable is on the ring, so it can be taken away without anybody losing the light. What remains is again a net, and it is cheaper by $12-9=3$ crowns.
 
 This works for every border and every net. A ring that crosses a border must cross back. If a net does without the cheapest bridge across a border, one can hang this cable and take away another one that also crosses the border and that costs at least as much. The net has not become dearer. So **for each border, a cheapest bridge across it belongs to some cheapest net**.
 
-And now Oliver's shopping. Let us look over his shoulder at each cable that he takes. Suppose that up to now all his cables belong to some cheapest net. (At the start this is true, because he has none.) The next cable leads out of a group, for example out of Bor, Dun and Eld. Draw the border round this group.
+And now Oliver's shopping. We take a cheapest net, whichever it is, lay it beside him and call it the **model net**. At the start he has no cables, so none of his is missing in the model net. We shall see that this can be kept up to the end: after each purchase there is a model net that has all his cables.
+
+Look at his last purchase as an example. He holds D-E, B-E, F-G, C-F and A-B, and all five are in the model net. Now he takes E to F. This cable leads out of the group Cal, Fyr and Gor, so we draw the border round this group, as in Figure 4.
 
 - None of his cables crosses this border, for otherwise the group would be larger.
 - No cheaper bridge crosses it either. He has looked at all cheaper ones: some he took, and the others had both ends in one group already.
 
-So his next cable is a cheapest one across this border. If our cheapest net does not have it, we exchange as before. In doing so we take away only a cable that crosses the border, so none of Oliver's. Again all his cables belong to some cheapest net, and one more than before. This goes on until he holds six cables. Then they *are* a cheapest net.
+So E to F is a cheapest cable across this border. If the model net has it, all is well. If the model net has, say, C to E in its place, we exchange as before: E to F goes in, and a cable across the border goes out. That one is not Oliver's, because none of his crosses the border. The model net has not become dearer, so it is still a cheapest net, and now it has all his cables again.
 
-With the bun there was no border and no exchange: one cannot take back a one and put a three in its place, for then the sum is wrong. A greedy rule needs a reason each time. Here it has one.
+Every other purchase goes in the same way. The border then runs round one of the two groups that the new cable joins. After the last purchase the model net has all six cables of Oliver. A net on seven islands has no more than six, so his net *is* the model net, a cheapest one.
+
+With the bun there was no border and no exchange: one cannot take back a one and put a three in its place, for then the sum is wrong. So the same greedy rule can fail in one place and be right in another, and one has to look for the reason each time.
 
 ::: {.verse}
 **Four, One, One**
 
 | A bun costs six. He takes the four,
-|     The largest one, with pride,
+|     The largest, and with pride,
 | And then a one, and then one more.
-|     Two threes lay just beside.
+|     Two threes he never tried.
 |
 | But cables are a different thing:
 |     The cheapest first is right,
@@ -81,7 +85,7 @@ With the bun there was no border and no exchange: one cannot take back a one and
 |     And all at last have light.
 :::
 
-To be on the safe side, a machine added up all 144 nets. The smallest sum was 33, it came only once, and the dearest net cost 57. That is no proof for other islands. The border is one.
+To be on the safe side, a machine added up all 144 nets. The smallest sum was 33, it came only once, and the dearest net cost 57. For other islands this sum says nothing, but the reason with the border holds there too.
 
 ## The same net from one island
 
@@ -102,11 +106,11 @@ The order is quite another one, but the reason is the same as before, and so is 
 
 Must it be the same net? Here yes. All prices are different, so an exchange across a border always makes a net *cheaper*, and a net without Oliver's cable was not a cheapest one. If two prices are equal, there may be several winners. If the cable from Cal to Gor cost 6 crowns like the one from Cal to Fyr, there would be two nets for 33.
 
-Oliver had one worry left. How does he know so quickly that two islands are already in one group? On seven islands one can see it. On a thousand he would let each island fly the flag of its group. If two islands fly the same flag, their cable would close a ring. When two groups are joined, the smaller one takes the flag of the larger one. That is less sewing than one would think: whenever an island changes its flag, its group becomes at least twice as large. From one island to a thousand one can double at most nine times, because $2^{10}$ is already $1024$. So no island needs more than nine new flags.
+Oliver had one worry left. How does he know so quickly that two islands are already in one group? On seven islands one can see it. On a thousand he would let each island fly the flag of its group. When two groups are joined, the smaller one takes the flag of the larger one. So an island that changes its flag comes into a group at least twice as large as its old one. This happens to it at most nine times, because ten doublings already give $2^{10}=1024$ islands.
 
 ## What the net does not promise
 
-A net for the smallest sum is good for whoever pays for *all* of it. That is why people who plan power lines and water pipes ask for it. It is not made for somebody who walks. From Cal to Bor there is a bridge of 1100 metres. If you walk only where cables hang, you go by Fyr and Eld, and that is $600+900+300=1800$ metres. Shortest ways are another question, with another method.
+A net for the smallest sum is good for whoever pays for *all* of it. That is why people who plan power lines and water pipes ask for it. For somebody who walks it can be a poor choice. From Cal to Bor there is a bridge of 1100 metres. If you walk only where cables hang, you go by Fyr and Eld, and that is $600+900+300=1800$ metres. Shortest ways are another question, with another method.
 
 ![Figure 6. From C to B. The cables lead a long way round, and the bridge is shorter.](figs/06-en.svg)
 
@@ -152,7 +156,7 @@ Read $w(e)$ as "the weight of $e$". In the tale the weight is the price, and the
 | Kruskal | A shopping list by price, without rings | Easy to do by hand |
 | Prim | One net that grows from Arn | Always one piece while you build |
 | The border | A ring that goes out must come home | Proves that both methods are right |
-| Flags | The smaller group sews | Tells quickly whether a cable closes a ring |
+| Flags | The smaller group changes its flag | Tells quickly whether a cable closes a ring |
 | Not the shortest ways | From Cal to Bor on foot | Keeps you from asking the wrong net |
 
 ## Think about it
