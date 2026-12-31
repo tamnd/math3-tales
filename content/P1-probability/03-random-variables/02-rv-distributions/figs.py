@@ -15,7 +15,7 @@ TEXT = {
         piece='more than 0.5 and at most 2.5: 6/8', x='noon', y='evening', same='equal: 20 of 64', people='passengers', empty='empty cushions', chance='chance', sum='together always 3',
         road=[('Stories', 'each has a weight'), ('Rule', 'count the people'), ('Distribution', 'sand on a shelf'), ('Tin', 'the shelf as tickets'), ('Rehearsal', 'draw and read')],
         titles=['Eight bags of sand move from eight story cards to the numbers 0, 1, 2 and 3 on a shelf', 'The shelf with 1, 3, 3 and 1 bags. A frame from 0.5 to 2.5 holds six bags',
-                'On the left the stories of noon with their shelf, on the right the cards of the baker with the same shelf', 'A square of 64 cells, noon across and evening upwards. The cells with equal numbers are dark, 20 of them',
+                'On the left the stories of noon with their shelf, on the right the cards of the baker with the same shelf', 'A square of 64 cells, noon across and evening upwards. The cells with equal numbers are blue, 20 of them',
                 'Four rows: 0 passengers and 3 empty cushions, 1 and 2, 2 and 1, 3 and 0, with their chances', 'The tin with eight tickets, and the shelf that comes from reading them',
                 'Five steps: stories, rule, distribution, tin, rehearsal']),
     'vi': dict(
@@ -23,7 +23,7 @@ TEXT = {
         piece='nhiều hơn 0,5 và không quá 2,5: 6/8', x='trưa', y='tối', same='bằng nhau: 20 trên 64 ô', people='hành khách', empty='đệm trống', chance='xác suất', sum='cộng lại luôn bằng 3',
         road=[('Câu chuyện', 'mỗi chuyện một túi cát'), ('Quy tắc', 'đếm hành khách'), ('Phân phối', 'cát nằm trên kệ'), ('Chiếc hộp', 'chiếc kệ thành vé'), ('Tập dượt', 'rút vé rồi đọc số')],
         titles=['Tám túi cát đi từ tám tấm thẻ câu chuyện tới các số 0, 1, 2 và 3 trên kệ', 'Chiếc kệ có 1, 3, 3 và 1 túi cát. Khung từ 0,5 đến 2,5 chứa sáu túi',
-                'Bên trái là các câu chuyện buổi trưa và chiếc kệ, bên phải là các lá bài của ông thợ bánh và chiếc kệ giống hệt', 'Hình vuông 64 ô, trưa theo chiều ngang, tối theo chiều dọc. Các ô có hai số bằng nhau được tô đậm, có 20 ô',
+                'Bên trái là các câu chuyện buổi trưa và chiếc kệ, bên phải là các lá bài của ông thợ bánh và chiếc kệ giống hệt', 'Hình vuông 64 ô, trưa theo chiều ngang, tối theo chiều dọc. Các ô có hai số bằng nhau được tô xanh, có 20 ô',
                 'Bốn dòng: 0 hành khách và 3 đệm trống, 1 và 2, 2 và 1, 3 và 0, kèm xác suất', 'Chiếc hộp có tám tờ vé và chiếc kệ có được khi đọc vé',
                 'Năm bước: câu chuyện, quy tắc, phân phối, chiếc hộp, tập dượt']),
 }
@@ -70,10 +70,10 @@ def moving(t, num):
     s.text(24, 24, t['before'], at='start')
     places = {n: 200 + 100 * n for n in LAW}
     for i, q in enumerate(STORIES):
-        x = 25 + i * 83
+        x, same = 25 + i * 83, [k for k, other in enumerate(STORIES) if len(other) == len(q)]
         sack(s, x + 34, 66)
         story(s, q, x + 7, 70, 54, 54, .72)
-        s.arrow(x + 34, 132, places[len(q)] + (i % 3 - 1) * 8 * (len(q) in (1, 2)), 226, GREY, 1.8, head=9)
+        s.arrow(x + 34, 132, places[len(q)] + 28 * (same.index(i) - (len(same) - 1) / 2), 228, GREY, 1.8, head=9)
     shelf(s, 200, 322, 100)
     s.text(596, 332, t['shelf'], at='start', bold=True)
     return s

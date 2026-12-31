@@ -19,9 +19,9 @@ Alice filled eight small bags with sand, all with the same weight, and laid one 
 
 ![Figure 1. Each bag of sand leaves its story and goes to the number of the story. In the end, one bag lies at 0, three at 1, three at 2 and one at 3.](figs/01-en.svg)
 
-When the last bag had moved, she did something bold. She put the cards into the stove.
+When the last bag had moved, she did something bold. She put the cards into the stove. Now the shelf had to answer alone.
 
-Nothing was missing on the shelf. "Exactly two passengers?" Three bags, $\tfrac38$. "At most one?" One bag and three bags, $\tfrac48$. "More than half a passenger and at most two and a half?" That was Oliver, who wanted to break the shelf. It holds six bags in this piece, and the answer is $\tfrac68$.
+Nothing was missing. "Exactly two passengers?" Three bags, $\tfrac38$. "At most one?" One bag and three bags, $\tfrac48$. "More than half a passenger and at most two and a half?" That was Oliver, who wanted to catch the shelf out. But between a half and two and a half lie six bags, and the answer is $\tfrac68$.
 
 ![Figure 2. Any piece of the shelf has a chance: the sand that lies in it.](figs/02-en.svg)
 
@@ -31,7 +31,7 @@ This shelf with its weights is called the **distribution** of the number of pass
 
 In the evening another ferry leaves, and no washerwoman takes it. The baker sends apprentices with bread to the other shore. How many he sends has nothing to do with bread. He cannot make up his mind, and so each evening he draws one of eight cards and does as it says: 0, 1, 1, 1, 2, 2, 2, 3.
 
-At noon three people decide for themselves. In the evening one man draws one card. Here are eight stories about three streets, there are eight stories about a pack of cards. Alice took eight new bags, one for each card of the baker, and carried them to a second shelf.
+So the evening has eight stories too, but no streets and no geese come into them, only a pack of cards. Alice took eight new bags, one for each card of the baker, and carried them to a second shelf.
 
 ![Figure 3. Two different kinds of stories, and two shelves that nobody can tell apart.](figs/03-en.svg)
 
@@ -53,11 +53,11 @@ One apprentice came. He was a well brought up boy and did not want to hurt anybo
 | Noon | 3 | 2 | 1 | 0 | 1 | 2 | 2 |
 | Evening | 1 | 2 | 2 | 1 | 1 | 0 | 1 |
 
-In this week the two numbers were equal on two days. How likely is it that they are equal? The table with the chances does not say it yet. One has to know what noon and evening have to do with each other. The ferryman assumes: nothing. The washerwoman does not know what the baker draws. Then the chances may be multiplied, and "0 and 0" has the chance $\tfrac18\cdot\tfrac18=\tfrac1{64}$, "1 and 1" has $\tfrac38\cdot\tfrac38=\tfrac9{64}$, and so on:
+In this week the two numbers were equal on two days. How likely is it that they are equal? The table with the chances does not say it yet. One has to know what noon and evening have to do with each other. The ferryman assumes: nothing. The washerwoman does not know what the baker draws. So nobody comes at noon on an eighth of the days, on average, and also on an eighth of *these* days nobody comes in the evening. That is why the chances of independent things are multiplied: "0 and 0" has the chance $\tfrac18\cdot\tfrac18=\tfrac1{64}$, "1 and 1" has $\tfrac38\cdot\tfrac38=\tfrac9{64}$, and so on:
 
 $$\tfrac1{64}+\tfrac9{64}+\tfrac9{64}+\tfrac1{64}=\tfrac{20}{64}=\tfrac5{16}$$
 
-![Figure 4. All 64 pairs of a noon story and an evening card. Only in the 20 dark cells are the two numbers equal.](figs/04-en.svg)
+![Figure 4. All 64 pairs of a noon story and an evening card. Only in the 20 blue cells are the two numbers equal.](figs/04-en.svg)
 
 So the same number at noon and in the evening has a chance of 5 in 16. Different numbers are more likely than equal ones, although the two tables agree in each place.
 
@@ -79,9 +79,11 @@ Now the tea tin. Take the eight tickets themselves as the stories, each with the
 
 ![Figure 6. The tin is a story too. One draws a ticket and reads it, and the shelf of the noon ferry comes out.](figs/06-en.svg)
 
-This always works. If somebody brings a finished shelf, with weights that are not negative and add up to 1, one can build a number that belongs to it: let chance draw a place on the shelf, with these weights, and read the place. So one may speak of a distribution without knowing any story for it. That is why there are famous distributions with names, which come back in chapters 5 and 6, and nobody asks at which ferry they were found.
+With equal tickets one can copy each shelf whose weights are fractions. For a weight such as $1/\sqrt2$ no number of tickets is right. But the trick works without tickets too. Take the places of the shelf themselves as the stories, each piece of the shelf with the weight that lies on it, and as the rule: read the place. The number that comes out has exactly this shelf as its distribution. How one really draws a place on a shelf without gaps is the question of tale 3.7.
 
-The tin did not know what would happen at noon, and Oliver was right about that. It draws a two, and at noon nobody comes. It only knows how the chance is spread, and for a rehearsal that is all it has to know.
+So one may speak of a distribution without knowing any story for it. Famous distributions have names of their own, and some of them come back in chapters 5 and 6.
+
+Oliver was right about one thing. The tin does not know what will happen at noon. It may give a two on a day on which nobody comes. It only gives each number with the right chance.
 
 ## The road so far
 
@@ -97,16 +99,16 @@ The tin did not know what would happen at noon, and Oliver was right about that.
 |
 | The tin said two. The tin will do:
 | At noon it may be truly two,
-| Or one, or three, or none. The tin
-| Has tickets for them all within.
+| Or one, or three, or none at all.
+| The tin has tickets for them all.
 |
-| He knows no name, he sees no face,
-| But each of them has got a place.
-| He lifts his hat, he shouts "GOOD DAY!"
-| To nobody, across the bay.
+| He does not know yet who will ride,
+| But lays the cushions side by side,
+| Then lifts his hat and shouts "GOOD DAY!"
+| To both of them, and sails away.
 :::
 
-For passengers, eight tickets are enough. But in the afternoon the ferryman waits for a ship, and a ship can come at any moment, at 4.31 or a breath later. How does one write a shelf that has no end of places?
+For passengers, eight tickets are enough. But in the afternoon the ferryman waits for a ship, and a ship can come at any moment, at 4.31 or a second later. How does one write a shelf that has no end of places?
 
 ## The mathematical secret
 
@@ -118,11 +120,11 @@ For passengers, eight tickets are enough. But in the afternoon the ferryman wait
 >
 > $X$ and $Y$ **have the same distribution** if $\mathbb P(X\in B)=\mathbb P(Y\in B)$ for each such $B$. This does not mean $X=Y$, and it does not say how $X$ and $Y$ belong together.
 >
-> Each probability on $\mathbb R$ is the distribution of a random variable: take $\Omega=\mathbb R$ with this probability, and $X(\omega)=\omega$.
+> Each probability on $\mathbb R$ is the distribution of a random variable: take $\Omega=\mathbb R$ with this probability, and $X(\omega)=\omega$, the rule "read the place".
 
 How to read the signs: $\mu$ is the Greek letter mu, and $\mu_X(B)$ is the sand that lies in the piece $B$ of the shelf. $\{X\in B\}$ is the bag of all stories whose number lies in $B$. The three rules are those of tale 1.3: no weight is below 0, all together have the weight 1, and pieces without a common part may be added, also endlessly many of them. They hold on the shelf because they held for the stories: separate pieces of the shelf come from separate bags of stories.
 
-"The sets that one can ask about" are all intervals, and all sets that one can build from them step by step. The handbook calls them the Borel sets.
+"The sets that one can ask about" are all intervals, and all sets that one gets from them by joining, by taking what is left over, and by doing this again, also with an endless list of sets. The handbook calls them the Borel sets.
 
 ## Alice's notebook
 
@@ -148,4 +150,4 @@ How to read the signs: $\mu$ is the Greek letter mu, and $\mu_X(B)$ is the sand 
 
 **A fair coin from a bent one.** In 1951 a short report by John von Neumann was printed about ways to make random digits. One of them needs only a coin that is not fair. Throw it twice. If both throws show the same side, throw them away and begin again. If heads comes first and then tails, count it as heads, and if tails comes first, count it as tails. With a coin that shows heads with the chance 0.7, and with independent throws, the first story has the chance $0.7\cdot0.3=0.21$ and the second has $0.3\cdot0.7=0.21$. The price is a number of wasted throws: von Neumann notes that the method is at most 25 percent as efficient as ordinary tossing. Two different stories have the same chance, and for a fair coin nothing more is needed.
 
-*Source: J. von Neumann, "Various Techniques Used in Connection With Random Digits", summary by G. E. Forsythe, Journal of Research of the National Bureau of Standards, Applied Mathematics Series 3, 1951, pages 36 to 38.*
+*Source: J. von Neumann, "Various Techniques Used in Connection With Random Digits", summary by G. E. Forsythe, National Bureau of Standards, Applied Mathematics Series 12, 1951, pages 36 to 38. We opened a reprint, which prints Series 3, on 31 December 2026.*
