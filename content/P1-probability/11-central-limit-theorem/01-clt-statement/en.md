@@ -15,7 +15,7 @@ Alice made a smaller board, with four rows, and followed a single grain with her
 
 ![Figure 1. A board with four rows. This grain went right, left, right, right. That is three times to the right, so it lies in box 3.](figs/01-en.svg)
 
-With four rows there are $2\cdot2\cdot2\cdot2=16$ ways down, and each of them has the same chance, 1/16. Here is the place where the slate went wrong. The ways are equal. The boxes are not, because they do not get the same number of ways.
+With four rows there are $2\cdot2\cdot2\cdot2=16$ ways down, and each of them has the same chance, 1/16. Here is the place where the slate went wrong. The ways are equal, but the boxes do not get the same number of ways.
 
 | Box | Ways that lead to it | How many |
 |---:|---|---:|
@@ -25,7 +25,7 @@ With four rows there are $2\cdot2\cdot2\cdot2=16$ ways down, and each of them ha
 | 3 | RRRL, RRLR, RLRR, LRRR | 4 |
 | 4 | RRRR | 1 |
 
-To reach box 4, a grain must never go to the left. To reach box 2 it may go wrong twice, and it can choose when. The large board has twelve rows and $2^{12}=4096$ ways. If we count them in the same manner, 924 lead to box 6 and a single one leads to box 12. Of 4096 grains about 924 will lie in the middle box, and the last box can expect one. The market master had thought of 315 for each.
+To reach box 4, a grain must never go to the left. To reach box 2 it must go to the left exactly twice, and it can choose when. The large board has twelve rows and $2^{12}=4096$ ways. If we count them in the same manner, 924 lead to box 6 and a single one leads to box 12. Of 4096 grains about 924 will lie in the middle box, and the last box can expect one. The market master had thought of 315 for each.
 
 ![Figure 2. How many of the 4096 ways lead to each box. The broken line is what the slate had promised.](figs/02-en.svg)
 
@@ -37,11 +37,11 @@ The market master blamed the pins. Left, right, left, right: from so much balanc
 
 On average a turn costs $(0+0+0+1+4)/5=1$ bun. This is the **mean**. But most turns are not near the mean. To say how far they usually are, we take the squares of the distances from 1, which are 1, 1, 1, 0 and 9, and their average is $12/5=2.4$. This is the variance. Its square root is about 1.55 buns, the **standard deviation**, and because it says how widely the numbers are scattered, we shall call it the spread.
 
-Now let many customers turn the wheel, and count all the buns together. Each picture below shows the chances of the total, with a bar for each number. They were calculated and not turned: for one more customer, a total comes from an old total and a new turn, so one adds the chances of all pairs that fit. A machine does this quickly.
+Now let many customers turn the wheel, and count all the buns together. Each picture below shows the chances of the total, with a bar for each number. They were calculated and not turned. A new total comes from an old total and one more turn. After two turns, for example, the total 1 comes from 0 and then 1, or from 1 and then 0, so its chance is $\frac35\cdot\frac15+\frac15\cdot\frac35=\frac6{25}$. A machine adds up such pairs quickly.
 
 ![Figure 3. The total number of buns after 1, 5, 20 and 100 turns of the wheel.](figs/03-en.svg)
 
-After one turn there are three bars and no hill anywhere. After five it looks like a mouth with missing teeth. After twenty it has a back, with a long tail on the right. And after a hundred turns it stood there, smooth and round, as if it had been poured through the funnel. There was not a pin in the whole of it.
+After one turn there are three bars and no hill anywhere. After five it looks like a mouth with missing teeth. After twenty it has a back, with a long tail on the right. And after a hundred turns it stands there, smooth and round, as if it had been poured through the funnel.
 
 ::: {.verse}
 **The Beetle in Box Twelve**
@@ -52,7 +52,7 @@ After one turn there are three bars and no hill anywhere. After five it looks li
 |     And there's a view, you know.
 |
 | "To visit me, a grain must turn
-|     To the right at every pin.
+|     Right, right, at every pin.
 | Four thousand grains may start above:
 |     About one tumbles in.
 |
@@ -77,17 +77,17 @@ For four times as many turns the middle goes four times as far, and the hill is 
 
 $$Z_n=\frac{S_n-n\mu}{\sigma\sqrt n}$$
 
-The letters are Greek, *mu* and *sigma*, and they mean nothing more than the 1 and the 1.55 of the wheel. Whatever we started with, $Z_n$ has the mean 0 and the spread 1. Now the hills can be laid on top of one another.
+The letters are Greek, *mu* and *sigma*, and they mean nothing more than the 1 and the 1.55 of the wheel. Whatever numbers we started with, $Z_n$ has the mean 0 and the spread 1. Now the hills can be laid on top of one another.
 
-![Figure 4. Three hills on the new ruler: a hundred rows of pins, a hundred turns of the wheel, and the sum of twenty dice. The area of the bars is 1 in each picture. The line is the same curve three times.](figs/04-en.svg)
+![Figure 4. Three hills on the new ruler: the board with twelve rows of pins, twenty-five turns of the wheel, and the sum of five dice. The area of the bars is 1 in each picture. The line is the same curve three times.](figs/04-en.svg)
 
-The curve over the three heaps is an old acquaintance from chapter 6, the **normal curve**. Its name is unlucky, because in daily life the opposite of normal is strange. The wheel is not strange. It has a law that is not this one, and that is all.
+The curve over the three heaps is an old acquaintance from chapter 6, the **normal curve**. Its name is unlucky, because in daily life the opposite of normal is strange. The wheel is not strange, it only has another law. In Figure 4 its bars still lean to the left of the curve at the top, and with more turns this becomes less and less.
 
 ## The same hill every time
 
 What Figure 4 shows for three heaps is true for very many. Take numbers that are independent and all have one and the same law, with a mean $\mu$ and a spread $\sigma$ that is a finite number and not 0. Then for each $x$ the chance that $Z_n$ is at most $x$ comes nearer and nearer to the area under the normal curve to the left of $x$, when $n$ grows. This is the **central limit theorem**. We take it on trust for a while. In 11.3 we shall see the reason for coins, and in 11.5 for the wheel.
 
-The theorem does not ask what the numbers look like. It wants to know only two things about them, the mean and the spread. So one table is enough for all of them:
+In the limit only two things about the numbers count, the mean and the spread. Their shape decides how fast the hill comes: a few dice are enough, and the lopsided wheel needs more turns. But then one table is enough for all of them:
 
 | Within | The normal curve | 100 turns of the wheel | 20 dice |
 |---|---:|---:|---:|
@@ -99,7 +99,7 @@ The theorem does not ask what the numbers look like. It wants to know only two t
 
 The market master listened to all this with the face of a man who has thirteen boxes of sand and one customer, a beetle. He wanted to know one thing. Each morning a hundred people turned the wheel. How many buns must the baker bring, so that they are nearly always enough?
 
-Oliver had the answer before the question was over: four hundred, because each of them can win four. This is quite true and quite useless. That all hundred win four has the chance $1/5$, multiplied by itself a hundred times, and no baker has been waiting that long.
+Oliver had the answer before the question was over: four hundred, because each of them can win four. That is always enough, but it is far too many. That all hundred win four has the chance $1/5$, multiplied by itself a hundred times, and nobody will ever see such a morning.
 
 Alice took two spreads. To the right of 2 the normal curve leaves an area of about 0.023, which is one morning in 44. Two spreads above the middle is $100+2\cdot15.5=131$ buns. When the chances of a hundred turns are added one by one, more than 131 buns are needed on one morning in 41. The hill had been nearly right, and it had needed only the numbers 1 and 1.55. The market master wrote on his slate: *131 buns.* After a moment he added: *Nearly always.*
 
@@ -109,7 +109,7 @@ The next morning only one bun was gone, although a hundred people had been there
 
 ![Figure 6. A hundred turns for a hundred customers, and one turn for all of them. The mean is 100 buns in both cases.](figs/06-en.svg)
 
-The mean is still 100 buns. But now the total can only be 0, 100 or 400, with the chances 3/5, 1/5 and 1/5. It has the shape of a single turn, a hundred times as large, and no crowd of customers will ever make a hill of it. The hundred numbers have the same law, but they are not independent. In a true sum, a large number is usually met by small ones that know nothing about it. Here nobody comes to meet it.
+The mean is still 100 buns. But now the total can only be 0, 100 or 400, with the chances 3/5, 1/5 and 1/5. It has the shape of a single turn, a hundred times as large, and no crowd of customers will ever make a hill of it. The hundred numbers have the same law, but they are not independent. In a sum of independent numbers, a large one is usually balanced by small ones. Here all hundred are large at the same time.
 
 "One bun was gone," Alice said. "And the total can't be 1." So all three looked at the beetle, and it looked at the view.
 
@@ -132,7 +132,7 @@ The mean is still 100 buns. But now the total can only be 0, 100 or 400, with th
 |
 | But turn only once for a hundred guests,
 |     And you wait for the hill in vain:
-| It is one single turn in a very large coat,
+| It is one turn in a very large coat,
 |     With its holes and its bumps again.
 :::
 

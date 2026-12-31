@@ -67,6 +67,7 @@ if __name__ == '__main__':
     assert sum((x - 1) ** 2 for x in FIELDS) == 12 and Fraction(12, 5) == Fraction(24, 10)
     assert round(spread(WHEEL), 2) == 1.55
     assert [round(sqrt(2.4 * n), 2) for n in (1, 25, 100, 400)] == [1.55, 7.75, 15.49, 30.98]
+    assert abs(total(WHEEL, 2)[1] - 6 / 25) < 1e-12
     # five turns by all 3125 cases
     five = [0] * 21
     for way in product(FIELDS, repeat=5):

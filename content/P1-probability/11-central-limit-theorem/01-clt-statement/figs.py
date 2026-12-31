@@ -7,7 +7,7 @@ from sums import COIN, DIE, WAYS, WHEEL, hill, mean, spread, total
 
 TEXT = {
     'en': dict(right='to the right', left='to the left', boxes='number of the box', hoped='315 for each box', turn='1 turn', turns='{} turns', buns='buns',
-               pins='100 rows of pins', wheel='100 turns of the wheel', dice='20 dice', steps='spreads from the middle', within=['68 of 100', '95 of 100', '99.7 of 100'],
+               pins='12 rows of pins', wheel='25 turns of the wheel', dice='5 dice', steps='spreads from the middle', within=['68 of 100', '95 of 100', '99.7 of 100'],
                each='each customer turns', once='one turn for all', mean='mean 100', three=['3/5', '1/5', '1/5'],
                road=[('16 equal ways', 'but unequal boxes'), ('4096 ways', '924 to the middle'), ('A wheel with 0 and 4', 'and still a hill'),
                      ('A new ruler', 'one step, one spread'), ('One curve', '68, 95, 99.7'), ('One turn for all', 'no hill comes')],
@@ -15,11 +15,11 @@ TEXT = {
                        'The chances of the total after 1, 5, 20 and 100 turns', 'Three sums on the ruler of spreads, each under the normal curve',
                        'Three bands under the normal curve', 'The total of a hundred turns beside the total of one turn for all', 'The road of this tale']),
     'vi': dict(right='rẽ phải', left='rẽ trái', boxes='số của ô', hoped='mỗi ô 315 hạt', turn='1 lượt', turns='{} lượt', buns='chiếc bánh',
-               pins='100 tầng đinh', wheel='100 lượt quay', dice='20 con xúc xắc', steps='số độ lệch chuẩn tính từ điểm giữa', within=['68 phần trăm', '95 phần trăm', '99,7 phần trăm'],
+               pins='12 tầng đinh', wheel='25 lượt quay', dice='5 con xúc xắc', steps='số độ lệch chuẩn tính từ điểm giữa', within=['68 phần trăm', '95 phần trăm', '99,7 phần trăm'],
                each='mỗi khách quay một lượt', once='một lượt cho tất cả', mean='trung bình 100', three=['3/5', '1/5', '1/5'],
                road=[('16 đường đều nhau', 'mà ô không đều'), ('4096 đường đi', '924 đường vào giữa'), ('Vòng quay có 0 và 4', 'vẫn ra ngọn đồi'),
                      ('Chiếc thước mới', 'nấc: độ lệch chuẩn'), ('Một đường cong', '68, 95, 99,7'), ('Một lượt cho tất cả', 'không có đồi')],
-               titles=['Bảng bốn tầng đinh và đường đi của một hạt cát tới ô số 3', 'Các cột cho biết số đường dẫn tới từng ô trong mười ba ô',
+               titles=['Bàn đinh bốn tầng và đường đi của một hạt cát tới ô số 3', 'Các cột cho biết số đường dẫn tới từng ô trong mười ba ô',
                        'Xác suất của tổng sau 1, 5, 20 và 100 lượt quay', 'Ba tổng trên chiếc thước độ lệch chuẩn, mỗi tổng nằm dưới đường cong chuẩn',
                        'Ba dải dưới đường cong chuẩn', 'Tổng của một trăm lượt quay bên cạnh tổng khi quay một lượt cho tất cả', 'Con đường của câu chuyện này']),
 }
@@ -62,6 +62,7 @@ def board(t, num):
     s.arrow(cx + 200, 180, cx + 280, 180, ORANGE, 2)
     s.text(cx + 240, 168, t['right'])
     s.add(master(80, 388, 1.1))
+    s.add(kit.person('alice', 622, 388, 1.1, -1, 20))
     return s
 
 
@@ -108,13 +109,14 @@ def growing(t, num):
 def three(t, num):
     s = Sheet(700, 270)
     y0, u, v = 212, 30, 400
-    for i, (law, n, name) in enumerate(((COIN, 100, 'pins'), (WHEEL, 100, 'wheel'), (DIE, 20, 'dice'))):
+    for i, (law, n, name) in enumerate(((COIN, 12, 'pins'), (WHEEL, 25, 'wheel'), (DIE, 5, 'dice'))):
         cx = 118 + i * 232
         m, sd = n * mean(law), spread(law) * sqrt(n)
         for k, p in enumerate(total(law, n)):
             z = float(k - m) / sd
             if abs(z) <= 3.2 and p:
-                s.rect(cx + (z - .5 / sd) * u, y0 - p * sd * v, u / sd + .2, p * sd * v, BLUE, opacity=.38)
+                s.rect(cx + (z - .5 / sd) * u, y0 - p * sd * v, u / sd + .2, p * sd * v, BLUE, opacity=.5)
+                s.line(cx + (z - .5 / sd) * u, y0, cx + (z - .5 / sd) * u, y0 - p * sd * v, '#fff', 1)
         s.curve([(cx + x / 20 * u, y0 - hill(x / 20) * v) for x in range(-66, 67)], ORANGE, 2.5)
         s.line(cx - 104, y0, cx + 104, y0, INK, 2)
         for x in range(-3, 4):
