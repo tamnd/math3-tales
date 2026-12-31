@@ -53,7 +53,8 @@ if __name__ == '__main__':
     assert F(a + b + c, 3) == 30 and F(a * a + b * b + c * c, 3) == F(4100, 3)
     assert 15 ** 2 == 225 < F(a * a + b * b, 2) == 250 and F(2, 3) * 15 + F(1, 3) * 60 == 30
     assert 900 < F(2, 3) * 225 + F(1, 3) * 3600 == 1350 < F(2, 3) * 250 + F(1, 3) * 3600 == F(4100, 3)
-    # the hill, 3 km up at 2 km/h and 3 km down at 6 km/h
+    assert rope(F(1)) == F(3, 4) and rope(F(2)) + rope_slope(F(2)) * -1 == F(1, 2)
+    # question 4: the hill, 3 km up at 2 km/h and 3 km down at 6 km/h
     assert F(3, 2) + F(3, 6) == 2 and F(6, 2) == 3 and (F(1, 2) + F(1, 6)) / 2 == F(1, 3) > F(1, 4)
     assert rope(F(5, 2)) == F(21, 16) and round(float(rope(F(5, 2)) - TROUSERS), 2) == .21
     # the questions
