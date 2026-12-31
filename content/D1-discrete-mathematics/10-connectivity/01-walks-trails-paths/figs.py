@@ -5,21 +5,21 @@ from sums import ALICE, BRIDGES, FIRST, ISLANDS, LOOP1, OFF, OLIVER, OLIVER1, ST
 
 VI = dict(Boat='Thuyền', Net='Lưới', Fish='Cá', Salt='Muối', Bell='Chuông', Shell='Ốc', Kite='Diều', Moss='Rêu', Goat='Dê', Mill='Cối', Lamp='Đèn')
 TEXT = {
-    'en': dict(name={x: x for x in ISLANDS}, seam='the seam', cut='cut', off='falls to the floor', alice='Alice', oliver='Oliver', first='first cut', second='second cut',
+    'en': dict(name={x: x for x in ISLANDS}, seam='the seam', cut='cut', off='falls to the floor', first="Oliver's first cut: from Kite to Kite", second='his second cut: from Bell to Bell', last='what is left: 8 bridges', other="Alice's strip: 7 bridges",
                words=['walk', 'trail', 'path', 'cycle'], way='the way home: 7', piece='there and back: 2', ring='a cycle: 3',
-               road=[('The strip', 'a walk, 14 bridges'), ('Two equal names', 'cut between them'), ('Glue', 'each step is old'), ('No name twice', 'a path is left'), ('On the floor', 'closed pieces'), ('An odd round', 'hides an odd cycle')],
+               road=[('The strip', '15 names, 14 bridges'), ('Two equal names', 'drop what lies between'), ('Glue', 'no new step appears'), ('No name twice', 'a path, 7 or 8 bridges'), ('On the floor', 'closed walks: 3, 2 and 2'), ('An odd closed walk', 'hides an odd cycle')],
                titles=['A cat beside a strip of fifteen names: Boat, Net, Fish, Bell, Shell, Bell, Kite, Fish, Salt, Fish, Kite, Moss, Goat, Mill, Lamp',
                        'The strip with the part between the first and the last Fish cut out, and below it the glued strip with eight names',
-                       "Alice's strip with eight names, and Oliver's strip after his first cut and after his second cut with nine names",
+                       "The strip of fifteen names with Oliver's first cut from Kite to Kite, the strip of eleven names with his second cut from Bell to Bell, his last strip with nine names, and Alice's strip with eight",
                        "The map of eleven islands and thirteen bridges. Alice's way is thick, and the bridge from Moss to Lamp is dashed",
                        'Four small maps with a walk, a trail, a path and a cycle', 'The way home with seven bridges, a triangle Fish, Bell, Kite, and two pieces there and back',
                        'Six steps from the strip to the path and to the pieces on the floor']),
-    'vi': dict(name=VI, seam='mối dán', cut='cắt', off='rơi xuống sàn', alice='Alice', oliver='Oliver', first='lần cắt 1', second='lần cắt 2',
-               words=['đường đi bất kỳ', 'không lặp cạnh', 'đường đi đơn', 'chu trình'], way='lối về nhà: 7', piece='sang rồi về: 2', ring='chu trình: 3',
-               road=[('Dải giấy', 'đi qua 14 cây cầu'), ('Hai tên giống nhau', 'cắt bỏ phần giữa'), ('Dán lại', 'bước nào cũng cũ'), ('Hết tên lặp lại', 'còn đường đi đơn'), ('Trên sàn', 'các mẩu khép kín'), ('Vòng có độ dài lẻ', 'chứa chu trình lẻ')],
+    'vi': dict(name=VI, seam='mối dán', cut='cắt', off='rơi xuống sàn', first='Oliver cắt lần thứ nhất: từ Diều đến Diều', second='lần thứ hai: từ Chuông đến Chuông', last='còn lại: 8 cây cầu', other='dải của Alice: 7 cây cầu',
+               words=['đường đi bất kỳ', 'đường đi không lặp cạnh', 'đường đi đơn', 'chu trình'], way='lối về nhà: 7', piece='sang rồi về: 2', ring='chu trình: 3',
+               road=[('Dải giấy', '15 cái tên, 14 cây cầu'), ('Hai tên giống nhau', 'cắt bỏ phần giữa'), ('Dán lại', 'không có bước nào mới'), ('Hết tên lặp lại', 'đường đi đơn: 7 hoặc 8'), ('Trên sàn', 'mẩu khép kín: 3, 2 và 2'), ('Đường khép kín lẻ', 'chứa chu trình lẻ')],
                titles=['Con mèo ngồi cạnh dải giấy có mười lăm cái tên: Thuyền, Lưới, Cá, Chuông, Ốc, Chuông, Diều, Cá, Muối, Cá, Diều, Rêu, Dê, Cối, Đèn',
                        'Dải giấy bị cắt đoạn giữa chữ Cá đầu và chữ Cá cuối, bên dưới là dải đã dán còn tám tên',
-                       'Dải của Alice có tám tên, dải của Oliver sau lần cắt thứ nhất và sau lần cắt thứ hai còn chín tên',
+                       'Dải mười lăm tên với lần cắt thứ nhất của Oliver từ Diều đến Diều, dải mười một tên với lần cắt thứ hai từ Chuông đến Chuông, dải cuối cùng còn chín tên, và dải của Alice có tám tên',
                        'Bản đồ mười một đảo và mười ba cây cầu. Lối của Alice vẽ đậm, cây cầu từ Rêu sang Đèn vẽ nét đứt',
                        'Bốn bản đồ nhỏ: đường đi bất kỳ, đường đi không lặp cạnh, đường đi đơn và chu trình', 'Lối về nhà qua bảy cây cầu, tam giác Cá, Chuông, Diều, và hai mẩu sang rồi về',
                        'Sáu bước từ dải giấy đến đường đi đơn và các mẩu trên sàn']),
@@ -33,6 +33,19 @@ def strip(s, t, names, x, y, w=62, h=34, gone=(), hot=()):
     for i, n in enumerate(names):
         s.rect(x + i * w, y, w, h, PALE if i in gone else SAND, GREY, 1.2)
         s.text(x + (i + .5) * w, y + h / 2 + 5, t['name'][n], GREY if i in gone else INK, size=14, bold=i in hot)
+
+
+def fitted(s, t, names, y, h=32, gone=(), hot=(), drop=0):
+    """A strip whose boxes fit the names. It returns the left edge of each box, and the right end."""
+    wide = [7.7 * len(t['name'][n]) for n in names]
+    pad = (684 - sum(7.7 * len(t['name'][n]) for n in STRIP)) / len(STRIP)
+    edge = [8.0]
+    for i, n in enumerate(names):
+        w, top = wide[i] + pad, y + (drop if i in gone else 0)
+        s.rect(round(edge[-1], 1), top, round(w, 1), h, PALE if i in gone else SAND, GREY, 1.2)
+        s.text(round(edge[-1] + w / 2, 1), top + h / 2 + 5, t['name'][n], GREY if i in gone else INK, size=14, bold=i in hot)
+        edge.append(round(edge[-1] + w, 1))
+    return edge
 
 
 def island(s, t, n, x, y, hot=False):
@@ -59,32 +72,25 @@ def draw(lang, t, num):
     s.save('01', lang, t['titles'][0])
 
     # 2 the cut
-    s, w = Sheet(700, 300), 45.5
-    small = {n: t['name'][n] for n in t['name']}
-    for i, n in enumerate(STRIP):
-        gone = 2 < i <= 9
-        y = 56 + (46 if gone else 0)
-        s.rect(9 + i * w, y, w, 32, PALE if gone else SAND, GREY, 1.2)
-        s.add(f'<text x="{9 + (i + .5) * w:.1f}" y="{y + 21}" fill="{GREY if gone else INK}" text-anchor="middle" font-size="{14 if len(small[n]) < 6 else 12.5}"{" font-weight=\'bold\'" if n == "Fish" else ""}>{small[n]}</text>')
+    s = Sheet(700, 292)
+    edge = fitted(s, t, STRIP, 48, gone=range(3, 10), hot=(2, 9), drop=46)
     for i in (3, 10):
-        s.line(9 + i * w, 36, 9 + i * w, 98, ORANGE, 2.5, '5 4')
-        s.text(9 + i * w, 28, t['cut'], size=15)
-    s.text(9 + 6.5 * w, 162, t['off'], INK, size=15)
-    s.arrow(350, 176, 350, 210, INK, 2)
-    strip(s, t, ALICE, 78, 220, 68, 38, hot=(2,))
-    s.line(78 + 3 * 68, 212, 78 + 3 * 68, 266, ORANGE, 2.5)
-    s.text(78 + 3 * 68, 286, t['seam'], size=15)
+        s.line(edge[i], 34, edge[i], 90, ORANGE, 2.5, '5 4')
+        s.text(edge[i], 26, t['cut'], size=15)
+    s.text((edge[3] + edge[10]) / 2, 152, t['off'], INK, size=15)
+    s.arrow(350, 166, 350, 200, INK, 2)
+    strip(s, t, ALICE, 78, 212, 68, 38, hot=(2,))
+    s.line(78 + 3 * 68, 204, 78 + 3 * 68, 258, ORANGE, 2.5)
+    s.text(78 + 3 * 68, 278, t['seam'], size=15)
     s.save('02', lang, t['titles'][1])
 
     # 3 two orders
-    s = Sheet(700, 270)
-    s.text(12, 26, t['alice'], at='start', bold=True)
-    strip(s, t, ALICE, 78, 38, 62, 34)
-    s.text(12, 112, t['oliver'], at='start', bold=True)
-    s.text(12, 136, t['first'], at='start', size=14)
-    s.text(12, 212, t['second'], at='start', size=14)
-    strip(s, t, OLIVER1, 12, 144, 61.4, 34, gone=(4, 5), hot=(3, 5))
-    strip(s, t, OLIVER, 12, 220, 62, 34)
+    s = Sheet(700, 344)
+    for y, names, gone, key in ((38, STRIP, range(7, 11), 'first'), (126, OLIVER1, (4, 5), 'second'), (214, OLIVER, (), 'last'), (296, ALICE, (), 'other')):
+        s.text(10, y - 12, t[key], at='start', size=15, bold=True)
+        edge = fitted(s, t, names, y, gone=gone)
+        for i in ([gone[0], gone[-1] + 1] if gone else []):
+            s.line(edge[i], y - 7, edge[i], y + 39, ORANGE, 3)
     s.save('03', lang, t['titles'][2])
 
     # 4 the map
