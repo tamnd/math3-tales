@@ -12,7 +12,7 @@ TEXT = {
                below1='all fractions below 1', below2='all with a square below 2', first='the least bound', none='no first bound', bounds='upper bounds', step='each lies nearer',
                planks=[[(60, 580, 'The gap', 'a heap with bounds, and none of them is the least')], [(60, 280, 'Bounds of a heap', 'and the stop at 1'), (360, 280, 'The rolling', 'always nearer, and never across')],
                        [(60, 280, 'Chapter 3', 'no fraction has the square 2'), (360, 280, 'Tale 11.4', 'the middle of two fractions')]],
-               titles=['A rail from 1 to 2 with sleepers at the fractions whose lower number is at most 6. Alice and Oliver stand on a handcar, and the wheel clicks at one place between 1 and 2',
+               titles=['A rail from 1 to 2 with sleepers at the fractions whose lower number is at most 4. Alice and Oliver stand on a handcar, and the wheel clicks at one place between 1 and 2',
                        'A square with the side from 0 to 1 beside the rail. Its diagonal swings down to the rail. On the right, four such squares, and their diagonals make a square with the area 2',
                        'The rail from 1 to 2. The car stands at 2 and the partner at 1', 'A rectangle with the sides 3 halves and 4 thirds, and a square with the side 17 twelfths, which is larger by a small corner square',
                        'Fractions on both sides of the click: 1, 4 thirds and 24 seventeenths on the left, 2, 3 halves and 17 twelfths on the right. Below, the part near the click is enlarged',
@@ -22,12 +22,12 @@ TEXT = {
                below1='mọi phân số nhỏ hơn 1', below2='mọi số có bình phương nhỏ hơn 2', first='cận trên nhỏ nhất', none='không có số đầu', bounds='các cận trên', step='càng lúc càng gần',
                planks=[[(60, 580, 'Khe hở', 'một đống có cận trên, nhưng không cận trên nào nhỏ nhất')], [(60, 280, 'Cận trên của một đống', 'và bến ở số 1'), (360, 280, 'Phép lăn', 'luôn gần hơn, không bao giờ vượt qua')],
                        [(60, 280, 'Chương 3', 'không phân số nào có bình phương 2'), (360, 280, 'Truyện 11.4', 'số chính giữa hai phân số')]],
-               titles=['Đường ray từ 1 đến 2, có tà vẹt ở các phân số có số ở dưới không vượt quá 6. Alice và Oliver đứng trên xe goòng, và bánh xe kêu ở một chỗ giữa 1 và 2',
+               titles=['Đường ray từ 1 đến 2, có tà vẹt ở các phân số có mẫu số không vượt quá 4. Alice và Oliver đứng trên xe goòng, và bánh xe kêu ở một chỗ giữa 1 và 2',
                        'Một hình vuông có cạnh từ 0 đến 1 bên thanh ray. Đường chéo quay xuống thanh ray. Bên phải, bốn hình vuông như thế, các đường chéo làm thành một hình vuông có diện tích 2',
                        'Đường ray từ 1 đến 2. Xe đứng ở 2, số đi cặp ở 1', 'Một hình chữ nhật có hai cạnh 3 phần 2 và 4 phần 3, và một hình vuông có cạnh 17 phần 12, lớn hơn một ô vuông nhỏ ở góc',
                        'Các phân số ở hai bên chỗ kêu: 1, 4 phần 3 và 24 phần 17 ở bên trái, 2, 3 phần 2 và 17 phần 12 ở bên phải. Bên dưới, đoạn gần chỗ kêu được phóng to',
                        'Hai đống trên đường ray. Với đống thứ nhất, các cận trên bắt đầu từ 1. Với đống thứ hai, ở chỗ đáng lẽ bắt đầu chỉ có một vòng tròn rỗng',
-                       'Những tấm ván: khe hở nằm trên cận trên của một đống và trên phép lăn. Hai tấm ấy nằm trên Chương 3 và truyện 11.4']),
+                       'Những tấm ván: khe hở dựa trên cận trên của một đống và trên phép lăn. Hai tấm ấy dựa trên Chương 3 và truyện 11.4']),
 }
 
 
@@ -59,10 +59,9 @@ def rail(t, num):
     s.add(kit.person('oliver', x + 24, 118, .74, -1, 50), kit.person('alice', x + 74, 118, .74, -1))
     wagon(s, x + 49, 152, 142)
     s.line(20, 154, 680, 154, INK, 5)
-    for q in sorted({F(a, b) for b in range(1, 7) for a in range(b, 2 * b + 1)}):
+    for q in sorted({F(a, b) for b in range(1, 5) for a in range(b, 2 * b + 1)}):
         s.rect(at(q) - 3, 158, 6, 20, '#b08a5b')
-        if q.denominator < 5:
-            fraction(s, at(q), 206, q)
+        fraction(s, at(q), 206, q)
     burst(s, x, 154)
     s.text(x - 34, 136, t['click'], RED, at='end', italic=True, size=20)
     return s
@@ -109,14 +108,17 @@ def middle(t, num):
     w, h, m = u * 3 / 2, u * 4 / 3, u * 17 / 12
     x0 = 80
     s.rect(x0, y0 - h, w, h, '#cfe0d4', INK, 2)
+    s.rect(x0 + m, y0 - h, w - m, h, '#8fb59c', INK, 1.5)
     s.text(x0 + w / 2, y0 - h / 2 + 6, t['rect'], bold=True)
+    fraction(s, x0 + w - 7, y0 - h - 26, F(1, 12), size=15)
     fraction(s, x0 + w / 2, y0 + 24, F(3, 2))
     fraction(s, x0 - 22, y0 - h / 2, F(4, 3))
     x1, c = 420, u / 12
     s.rect(x1, y0 - m, m, m, '#cfe0d4', INK, 2)
+    s.rect(x1, y0 - m, h, m - h, '#8fb59c', INK, 1.5)
     s.rect(x1 + m - c, y0 - m, c, c, ORANGE, INK, 1.5)
     s.text(x1 + m / 2, y0 - m / 2 + 6, t['square'], bold=True)
-    s.line(x1 + m / 2 + 40, y0 - m / 2 - 12, x1 + m - c - 4, y0 - m + c + 6, ORANGE, 1.6)
+    s.line(x1 + m / 2 + 40, y0 - m / 2 - 20, x1 + m - c - 4, y0 - m + c + 6, ORANGE, 1.6)
     fraction(s, x1 + m / 2, y0 + 24, F(17, 12))
     fraction(s, x1 - 24, y0 - m / 2, F(17, 12))
     fraction(s, x1 + m + 24, y0 - m + 8, F(1, 12), ORANGE)
@@ -142,12 +144,12 @@ def rows(t, num):
     for x, words in ((60, 1.39), (640, 1.43)):
         s.line(x, 238, x, 254, INK, 2)
         s.text(x, 276, num(words, 2), size=15)
-    for q, colour in ((run[2], BLUE), (2 / run[2], ORANGE), (F(7, 5), ORANGE)):
+    for q, colour in ((run[2], BLUE), (2 / run[2], ORANGE)):
         s.dot(zoom(q), 246, colour, 7)
         fraction(s, zoom(q), 284, q, colour)
     s.add(f'<circle cx="{zoom(ROOT):.1f}" cy="246" r="8" fill="#fffdf7" stroke="{RED}" stroke-width="2.6"/>')
-    s.arrow(zoom(run[2]) + 150, 336, zoom(run[2]) + 40, 336, BLUE, 2)
-    s.arrow(zoom(F(7, 5)) - 40, 336, zoom(F(7, 5)) + 70, 336, ORANGE, 2)
+    s.arrow(596, 336, 486, 336, BLUE, 2)
+    s.arrow(165, 336, 275, 336, ORANGE, 2)
     s.text(350, 341, t['step'], size=15)
     return s
 

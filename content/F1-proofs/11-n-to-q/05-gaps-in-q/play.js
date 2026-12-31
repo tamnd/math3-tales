@@ -33,7 +33,7 @@ Tales.start('rolling-wheel', (box, lang) => {
     if (guess === null) { say.textContent = vi ? 'Đoán trước đã. Xe đang đứng ở 2.' : 'Guess first. The car stands at 2.'; return; }
     const over = top * top - 2n * low * low;
     say.textContent = (vi ? `Số lần lăn: ${n}. Đoạn ray dài ${long()}. ` : `Rolls: ${n}. The stretch is ${long()} long. `)
-      + (n ? (vi ? `Số trên nhân với chính số ấy hơn hai lần bình phương số dưới ${over} đơn vị. Xe còn ở bên phải chỗ kêu.` : `The square of the upper number is twice the square of the lower number, and ${over} more. The car is still behind the click.`) : '')
+      + (n ? (vi ? `Bình phương của tử số hơn hai lần bình phương của mẫu số ${over} đơn vị. Xe còn ở bên phải chỗ kêu.` : `The square of the upper number is twice the square of the lower number, and ${over} more. The car is still behind the click.`) : '')
       + (n === 3 ? (vi ? (guess === 2 ? ' Bạn đoán đúng.' : ` Bạn đã đoán: ${names[guess]}. Đoạn này còn mảnh hơn sợi tóc.`) : guess === 2 ? ' Your guess was right.' : ` Your guess was: ${names[guess]}. It is thinner than a hair.`) : '');
   }
   box.append(svg, say, ask, row);

@@ -7,9 +7,9 @@ by: "The man who laid the rail"
 
 *Click.*
 
-It was a small sound, and Oliver was sorry for it at once. He and Alice were standing on a handcar on the new railway, and he had just explained to her why the line was perfect. The rail began at the gate with $0$. Five metres further on stood $1$, and after five more metres stood $2$. Under each fraction lay a sleeper as thin as a thought. Between any two sleepers lay another one, as Thursday had shown. So there was no gap anywhere, he had said, and then the wheel had clicked.
+It was a small sound, and Oliver was sorry for it at once. He and Alice were standing on a handcar on the new railway, and he had just explained to her why the line was perfect. The rail began at the gate with $0$. Five metres further on stood $1$, and after five more metres stood $2$. Under each fraction lay a sleeper, so thin that one could only think of it. Between any two sleepers lay another one, as Thursday had shown. So there was no gap anywhere, he had said, and then the wheel had clicked.
 
-They pushed the car back. *Click.* It was the same place, somewhere between $1$ and $2$. In the Kingdom of Why, a wheel clicks where a reason is missing.
+They pushed the car back. *Click.* It was the same place, somewhere between $1$ and $2$. In the Kingdom of Why, a wheel clicks where a question is waiting.
 
 What can be missing on a line where between any two there is always one more?
 
@@ -17,28 +17,30 @@ What can be missing on a line where between any two there is always one more?
 
 ## Where the wheel clicks
 
-Alice laid a square beside the rail, with the side from $0$ to $1$. She stretched a string along its diagonal, held one end at $0$ and swung the other end down to the rail. It touched the rail just where the wheel had clicked.
+Alice had a question that she had carried about since the morning: how long is the diagonal of a square? She marked out a square beside the rail, with the side from $0$ to $1$. She stretched a string along its diagonal, held one end at $0$ and swung the other end down to the rail. It touched the rail just where the wheel had clicked.
 
 How long is this string? Put four such squares together, and draw a diagonal in each one, so that the four diagonals make a new square. It holds four halves of a square, and that is $2$. So the string has the square $2$: its length times itself is $2$.
 
 ![Figure 2. The diagonal swings down to the rail. On the right, four halves make a square, and its area is 2.](figs/02-en.svg)
 
-And this is a number that Alice and Oliver had met before. In Chapter 3 a fraction with the square $2$ was let in politely, and then it threw itself out. If it is in lowest terms, the square of the upper number is twice the square of the lower number. So the upper number is even, and then the lower one has to be even too, and this is not lowest terms. No fraction has the square $2$. At the click there is no sleeper, and none can be brought.
+And this is a number that Alice and Oliver had met before. In Chapter 3 a fraction with the square $2$ was let in politely, and then it threw itself out. Let $\frac mn$ be in lowest terms, and let its square be $2$. Then $m\cdot m=2\cdot n\cdot n$. So $m\cdot m$ is even, and $m$ is even too, because odd times odd is odd. We write $m=2k$. Then $4\cdot k\cdot k=2\cdot n\cdot n$, so $n\cdot n=2\cdot k\cdot k$, and $n$ is even for the same reason. But then $\frac mn$ was not in lowest terms. No fraction has the square $2$. At the click there is no sleeper, and none can be brought.
+
+It is not the only such place. Fold the string once. It now ends between $0$ and $1$, and its square is $\frac12$. No sleeper lies there either, since twice a fraction is a fraction, and the whole string would have one. A third of the string, a quarter of it and so on give more places, without end. Then why did the wheel click only once? In the Kingdom it clicks for the question that somebody has brought along, and Alice had brought this one. For the other places nobody had asked yet.
 
 ## How wide is the gap?
 
-The man who laid the rail was not worried. Gaps are his trade. He wanted to take the last sleeper before the gap and the first one behind it, and to lay an iron strip across. He only asked for the two numbers.
+The man who laid the rail was not worried, since he had closed many gaps. He wanted to take the last sleeper before the gap and the first one behind it, and to lay an iron strip across. He only asked for the two numbers.
 
 Oliver went to look for them. The number $2$ is behind the click, because $2\cdot2$ is more than $2$. Now he used a trick with the rectangle. If $b$ is too large, then $\frac2b$ is too small, because the two together make a rectangle with the area $2$: $b\cdot\frac2b=2$. So the click lies between them. Then the middle of the two is a better place than $b$. He rolled the car there, and he did the same again:
 
-$$b\ \mapsto\ \text{the middle of } b \text{ and } \frac2b$$
+$$\text{the next place}=\frac12\cdot\left(b+\frac2b\right)$$
 
 From $2$, the partner is $1$, and the middle is $\frac32$. After this first roll the click lies between $\frac43$ and $\frac32$, and this stretch of the rail is 83 centimetres long. *Guess how long the stretch is after two more rolls: a step, a thumb, or thinner than a hair?*
 
 ::: {.play #rolling-wheel}
 ![Figure 3. The start. The car stands at 2, and the partner of 2 is 1. The click is somewhere in between.](figs/03-en.svg)
 
-On paper: the partner of $\frac32$ is $2:\frac32=\frac43$. The middle of $\frac32$ and $\frac43$ is $\frac12\cdot\frac{9+8}6$. Work it out, find its partner, and subtract the two. The rail from 0 to 1 is 5 metres long.
+On paper: the partner of $\frac32$ is $\frac43$, because $\frac32\cdot\frac43=2$. The middle of $\frac32$ and $\frac43$ is $\frac12\cdot\frac{9+8}6$. Work it out, find its partner, and subtract the two. The rail from 0 to 1 is 5 metres long.
 :::
 
 | Rolls | The car, at $b$ | The partner, $\frac2b$ | Length of the stretch between them |
@@ -60,9 +62,9 @@ $$2=\left(\frac{17}{12}+\frac1{12}\right)\cdot\left(\frac{17}{12}-\frac1{12}\rig
 
 The square of the middle is larger than $2$, by the square of the distance. Nothing here needs the special numbers. If $b$ is behind the click, then $\frac2b$ lies before it, the middle is nearer than $b$, and the middle still lies behind the click.
 
-![Figure 4. A rectangle with the area 2, and a square whose side is the middle of its two sides. The square is larger by a small corner square.](figs/04-en.svg)
+![Figure 4. On the left, a rectangle with the area 2. Cut off the dark strip, 1/12 wide, and lay it on top. The result is the square on the right without its small corner. So the square is larger than 2 by this corner.](figs/04-en.svg)
 
-So for *each* fraction behind the click there is one that is nearer. **Behind the gap there is no first fraction.** Before it, there is no last one either. Take a positive fraction $q$ before the click. Its partner $\frac2q$ is behind it. Roll once from there, to a nearer place $c$. Since $c$ is smaller than $\frac2q$, its partner $\frac2c$ is larger than $q$, and it lies before the click.
+So for *each* fraction behind the click there is one that is nearer. **Behind the gap there is no first fraction.** Before it, there is no last one either. Take $\frac43$ as an example. Its partner $\frac32$ is behind the click. One roll from there leads to $\frac{17}{12}$, still behind the click, and the partner of this place is $\frac{24}{17}$. It lies before the click again, and it is larger than $\frac43$. For each positive fraction $q$ before the click it goes in the same way: take the partner, roll once, take the partner again. The roll makes the number behind the click smaller, and a smaller number has a larger partner, because the product must stay $2$.
 
 ![Figure 5. Two rows close in on the click. The lower line shows the part from 1.39 to 1.43 of the upper one, much larger.](figs/05-en.svg)
 
@@ -72,9 +74,9 @@ The man who laid the rail got no numbers for his strip.
 **No Last, No First**
 
 | I asked one on the left: "My friend,
-|     Are you the last one here?"
-| "Not I," it said. "There is no end.
-|     I know one still more near."
+|     Are you the last?" It said:
+| "Not I. This row here has no end.
+|     There's always one ahead."
 |
 | I asked one on the other side:
 |     "Are you the first?" "Not I."
@@ -104,7 +106,7 @@ Now take the heap of all fractions $q$ with $q\cdot q$ below $2$. It has upper b
 
 ![Figure 6. Two heaps without a last member. The bounds of the first heap begin with 1. The bounds of the second heap do not begin.](figs/06-en.svg)
 
-That is what the wheel hears. A gap is a place where a heap of fractions has upper bounds, and none of them is the least. It has no edges and it is not wide. Between two fractions there is always a third one, and still the place of the diagonal is empty.
+Now we can say what a gap is. A heap of fractions that is not empty has upper bounds, and none of them is the least. Between two fractions there is always a third one, and still the place of the diagonal is empty.
 
 For a carpenter this is no trouble. With two rolls Oliver has a length for a brace that is right to a thumb, and with three it is right to a hair. For somebody who wants to give the diagonal *a number*, no roll is enough.
 
@@ -114,7 +116,7 @@ For a carpenter this is no trouble. With two rolls Oliver has a length for a bra
 
 In the evening the clerk of the works came along the line on foot. She sat down on the car, and they pushed her over the place, and she heard it. She let them push her back and heard it again.
 
-She did not scold the man who had laid the rail. Everything that he had been given was in its place. She took the pencil from behind her left ear and wrote: *One line, without gaps.* Then she looked at it for a long time and crossed out the last two words. For how can one order that a thing is missing nowhere, if nobody can show the edges of the place where it is missing?
+She did not scold the man who had laid the rail. Everything that he had been given was in its place. She took the pencil from behind her left ear and wrote: *One line, without gaps.* Then she looked at it for a long time and crossed out the last two words. How can one order a line without gaps, if nobody can say where a gap begins?
 
 ## The mathematical secret
 
@@ -153,7 +155,7 @@ The two formulas are the proof. If $b$ is an upper bound, then $b\ge1$, because 
 3. Does the wheel click at the edge of the heap of all fractions with a square below $\frac94$?
 
 ::: {.answers}
-**Answers.** 1. The partner of $1$ is $2$, and the middle is $\frac32$. This is behind the click, because $\frac94>2$. The square of the middle is above $2$ from each start but the click itself. 2. The first roll gives $\frac12\left(2+\frac32\right)=\frac74$, and the second gives $\frac12\left(\frac74+\frac{12}7\right)=\frac{97}{56}$. Its square is $\frac{9409}{3136}$, and $3=\frac{9408}{3136}$. It is off by $\frac1{3136}$. 3. No. The least upper bound is $\frac32$, because $\frac32\cdot\frac32=\frac94$. There is a sleeper.
+**Answers.** 1. The partner of $1$ is $2$, and the middle is $\frac32$. This is behind the click, because $\frac94>2$. The square of the middle is above $2$ from each positive fraction. 2. The first roll gives $\frac12\left(2+\frac32\right)=\frac74$, and the second gives $\frac12\left(\frac74+\frac{12}7\right)=\frac{97}{56}$. Its square is $\frac{9409}{3136}$, and $3=\frac{9408}{3136}$. It is off by $\frac1{3136}$. 3. No. The least upper bound is $\frac32$, because $\frac32\cdot\frac32=\frac94$. There is a sleeper.
 :::
 
 ## History notes

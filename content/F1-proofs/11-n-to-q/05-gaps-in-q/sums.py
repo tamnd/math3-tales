@@ -32,6 +32,7 @@ if __name__ == '__main__':
         else:
             c = 2 / roll(2 / q)
             assert c > q and c * c < 2
+    assert 2 / roll(2 / F(4, 3)) == F(24, 17) > F(4, 3) and F(3, 2) - F(4, 3) == 2 * F(1, 12) and F(17, 12) * F(4, 3) + F(1, 12) * F(4, 3) == 2
     assert roll(F(1)) == F(3, 2) and F(3, 2)**2 == F(9, 4) > 2
     three = [F(2), roll(F(2), 3), roll(roll(F(2), 3), 3)]
     assert three[1:] == [F(7, 4), F(97, 56)] and three[2]**2 == F(9409, 3136) and three[2]**2 - 3 == F(1, 3136)
