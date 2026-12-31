@@ -1,212 +1,185 @@
 ---
 title: Cây cầu bắc từ bờ bên kia
+form: 2
+quote: "Tôi đi đường tắt. Vì thế tôi đến muộn."
+by: "Bác lái đò, trong sổ lưu bút của khách"
 ---
 
-::: sofar
-**Chuyện đã qua.** Cánh cổng thứ ba là một cây cầu qua một cái vực sâu, và ông Ponver đang bắc nó. Cầu phải đứng vững trước khi gió đến vào tối thứ Bảy. Ở cái vực này, tấm ván nào cũng phải nằm trên một lý do thì mới chịu được. Từ hôm thứ Ba, mặt cầu đã sang tới cây kim, một ngọn tháp đá ở chính giữa. Trên đỉnh cây kim, trong mây, có một sàn đá hình vuông. Hóa đơn của người thợ đá ghi rằng đá được giao theo từng cặp, không thừa viên nào. Chỗ ghi số hàng thì là một cái lỗ.
+Đò qua hẻm núi là một cái giỏ treo trên dây, chở được một người hoặc hai con mèo. Sang ngày thứ ba ở hẻm núi, Alice trèo vào giỏ, vì cô hết chịu nổi cái căn bậc hai kia rồi. Oliver thì vẫn cầm nó trên tay. Người ta cho biết $n^2$ là số chẵn, tức là $n^2=2k$, và cậu muốn biết $n$ có chẵn không. Thế là cậu khai căn, được $n=\sqrt{2k}$. Cậu xoay nó sang bên này, lật nó sang bên kia. Chẳng phía nào có tay cầm.
+
+Nhìn từ trong giỏ, mọi thứ khác hẳn. Alice đung đưa trên mặt sông, sau lưng là bờ bên này, trước mặt là bờ bên kia, và có một ý nghĩ cứ bám lấy cô. Cây cầu nào cũng có hai đầu. Khi cầu đã xong, chẳng ai nhìn mà biết được người thợ bắt đầu từ đầu nào.
+
+Cô bước ra ở bờ bên kia và nhặt một tấm ván. Nhưng khi chưa chứng minh được gì thì ở bờ ấy có sẵn cái gì để mà đứng? Và nếu bắt đầu từ bên ấy thì có còn là cây cầu cũ không?
+
+![Hình 1. Alice ngồi giỏ sang bờ bên kia. Bên này là điều đã cho, bên kia là điều cần có.](figs/01-vi.svg)
+
+## Mặt cầu khô mách điều gì?
+
+Nửa đầu câu trả lời nằm trong cuốn sổ của bác Ponver, treo trên một cái đinh ở ngay đó. Sáng nào bác cũng ghi đêm qua trời có mưa hay không, mà ban đêm thì bác ngủ. Bác chỉ ngó qua cửa sổ xem mặt cầu. Cầu không có mái che, và đã mưa thì ván còn ướt đến sáng. Thế nên có một điều chắc chắn: *nếu trời mưa thì mặt cầu ướt.* Có một sáng mặt cầu khô. Bác bèn ghi: không mưa.
+
+::: {.verse}
+**Mặt cầu khô**
+
+| Cả đêm tôi ngủ kỹ,
+| Chẳng ra ngó trời mây.
+| Sáng dậy, cầu khô ráo:
+| Không mưa giọt nào đây!
+|
+| Cầu mà ướt thì chịu,
+| Lý do có tới hai:
+| Đêm qua mưa rơi xuống,
+| Hoặc xô nước của ai.
 :::
 
-"Thế thì một người lên đếm," Oliver nói.
+Bác đã cầm câu nói của mình và đi ngược từ cuối lên đầu: *nếu mặt cầu khô thì trời không mưa.* Đó vẫn là câu cũ hay đã là một câu mới? Muốn biết thì hỏi xem mỗi câu cấm điều gì. Một đêm chỉ có thể rơi vào một trong bốn kiểu.
 
-Hôm ấy là thứ Tư, và đó là kế hoạch ngắn nhất tuần. Trong đêm ông Ponver đã dựng một con dốc bằng gỗ lên tới mép sàn đá. Chỉ việc đi bộ vào trong mây.
+| Đêm ấy | "Nếu trời mưa thì mặt cầu ướt" | "Nếu mặt cầu khô thì trời không mưa" | "Nếu mặt cầu ướt thì trời mưa" |
+|---|---|---|---|
+| Mưa, cầu ướt | có thể | có thể | có thể |
+| Mưa, cầu khô | **bị cấm** | **bị cấm** | có thể |
+| Không mưa, cầu ướt | có thể | có thể | **bị cấm** |
+| Không mưa, cầu khô | có thể | có thể | có thể |
 
-Oliver đi bộ vào trong mây. Người ở dưới nghe tiếng cậu đếm. Cậu bò dọc theo mép sàn, lấy ngón tay dò từng khe giữa các viên đá, vì trên ấy giơ bàn tay lên cũng không thấy tay mình. Mãi sau cậu quay xuống, người ướt sũng, tóc đầy những giọt nước.
+Hai câu đầu cùng cấm một kiểu đêm và không cấm kiểu nào khác: đêm trời mưa mà mặt cầu vẫn khô. Bởi thế ai chứng minh được một câu là đã chứng minh được câu còn lại, không tốn thêm cái đinh nào. Câu thứ hai gọi là **mệnh đề phản đảo** của câu thứ nhất. Muốn có nó, ta đặt chữ "không" trước cả hai vế rồi cho hai vế đổi chỗ.
 
-"Mười bốn hàng," cậu nói. "Hoặc mười lăm. Lần đầu là mười bốn, lần thứ hai là mười lăm, lần thứ ba thì cháu đếm phải Euclid."
+Cột cuối thì lại là chuyện khác. Cột ấy cấm một kiểu đêm mà tuần nào cũng có, vì chiều tối thứ bảy bác Ponver xách nước cọ cầu. "Nếu mặt cầu ướt thì trời mưa" là **mệnh đề đảo**. Vẫn những từ ấy, xếp ngược lại, không có chữ "không", và nó có thể sai trong khi câu đầu vẫn đúng.
 
-"Nó nằm trên cái gì?" ông Ponver hỏi.
+![Hình 2. Bốn kiểu đêm. Hai câu đầu cùng gạch một kiểu. Mệnh đề đảo gạch một kiểu khác, mà kiểu ấy có thật.](figs/02-vi.svg)
 
-"Trên hai đầu gối cháu ạ," Oliver nói, rồi thôi không cãi nữa.
+## Bắt đầu từ chữ "không"
 
-Mà sao lại phải biết con số ấy? Vì đường ray. Đinh không đóng vào đá được. Đinh chỉ đóng được vào khe. Đường ray phải chạy qua chính giữa, nên ở chính giữa phải có một cái khe, bên trái bao nhiêu hàng thì bên phải bấy nhiêu hàng.
+Bây giờ thì Alice đã biết ở bờ bên kia có sẵn cái gì. Đơn đặt hàng là: *nếu $n^2$ chẵn thì $n$ chẵn.* Bờ bên này là "$n^2$ chẵn". Bờ bên kia là "$n$ chẵn". Cô được bắt đầu từ bờ kia, miễn là *phủ định* điều viết ở bờ ấy, rồi đi đến *phủ định* của điều viết ở bờ này:
 
-"Số hàng phải là số chẵn," Alice nói. "Mình có biết thế không nhỉ?"
+*Nếu $n$ không chẵn thì $n^2$ không chẵn.*
 
-"Bác biết cái ghi trên hóa đơn," ông Ponver nói. "*Số hàng nhân với số hàng* là chẵn. Xếp cặp thì vừa hết. Hơn nữa thì bác không biết." Ông đã ghi điều ấy lên một tấm ván và đóng nó vào cuối con dốc. *$n$ nhân $n$ là chẵn.* Phía bên kia, ở chính giữa sàn đá, ông muốn có một tấm nữa: *$n$ là chẵn.* Giữa hai tấm là một khoảng trống, dài bằng một tấm ván, còn sâu thì sâu như mọi thứ ở đây.
+Oliver gọi với sang rằng làm thế chẳng ích gì, vì trước chỉ có một điều chưa biết, bây giờ thành hai. Nhưng hãy xem dùng được chúng vào việc gì. Từ "$n^2$ chẵn", cậu chỉ rút ra được cái căn bậc hai, nhẵn thín như quả cầu. Còn một số $n$ không chẵn thì lẻ, tức là $n=2k+1$, mà cái ấy thì đem bình phương lên được. Mà việc đó hai bạn đã làm rồi, bên khay bánh ở 3.2: bình phương của một số lẻ là số lẻ.
 
-## Bên này không có chỗ bám
+| Cạnh $n$ | Số tấm lát $n^2$ | $n^2$ chẵn? | $n$ chẵn? |
+|---:|---:|---|---|
+| 3 | 9 | không | không |
+| 4 | 16 | có | có |
+| 5 | 25 | không | không |
+| 6 | 36 | có | có |
+| 11 | 121 | không | không |
+| 12 | 144 | có | có |
 
-Oliver không nản. Hôm thứ Ba cậu đã tìm ra một chứng minh, nên cậu biết phải làm thế nào. "Viết ra bằng lời của định nghĩa," cậu nói. "$n$ nhân $n$ là hai lần cái gì đó. Vậy có một số $k$, và $n\cdot n=2k$." Tấm ván chịu được. "Giờ thì đi tìm $n$."
+Bảng chỉ để ngắm cho quen mắt. Cây cầu thì đây, gồm ba tấm ván:
 
-Cậu tìm nó đến mười giờ. Cậu lật tấm ván. Cậu dựng nó lên. "$n$ là cái mình được khi mình... là cái số mà nhân với chính nó thì..." Đẩy tấm nào ra thì tấm ấy cũng trượt khỏi vách đá mà quay về, như thể đá đã xát xà phòng. Có hẳn hai chữ $n$, nhưng chúng dính chặt vào nhau, chẳng có kẽ nào mà lách móng tay vào.
+1. Cho $n$ là số nguyên không chẵn. Vậy $n$ lẻ.
+2. Bình phương của một số lẻ là số lẻ (3.2). Vậy $n^2$ lẻ.
+3. Vậy $n^2$ không chẵn.
 
-Rồi cậu nghĩ ra, và chạy ào tới. "Được rồi! Ngắn lắm! Nếu $n$ chẵn thì $n=2k$. Khi ấy $n\cdot n=2k\cdot 2k$, là hai lần $2k\cdot k$. Chẵn!" Cậu vung vẩy tấm ván. "Nó chịu được đấy ạ. Cháu nhảy lên thử rồi."
+Đó là "nếu không Q thì không P", và có nó thì cũng như có "nếu P thì Q". Cách làm này gọi là **chứng minh bằng phản đảo**. Thế là hình vuông có số ô chẵn thì cạnh cũng chẵn, và mặt sàn kia dựng được. Bác Ponver ngồi giỏ sang, cái giỏ rên lên, rồi bác cầm bút chì đi dọc ba tấm ván. Đến tấm đầu tiên bác dừng lại, môi mấp máy. Đúng lúc ấy chuông gọi ăn súp vang lên, và bác quên mất mình định nói gì.
 
-"Tốt," ông Ponver nói. "Nó bắt đầu ở đâu?"
+![Hình 3. Ở mỗi bờ, hàng trên là điều ghi trong đơn, hàng dưới là phủ định của nó. Alice bắt đầu từ bên phải, nên ba tấm ván đọc từ phải sang trái.](figs/03-vi.svg)
 
-"Ở *$n$ là chẵn* ạ."
+## Cầu tốt, sai bờ
 
-"Rồi nó đến đâu?"
+Oliver cũng không ngồi không. Trong lúc Alice ở bên kia, cậu dựng một cây cầu khác, và cậu hãnh diện vì chỉ tốn đúng một hàng. Cho $n$ chẵn, tức là $n=2k$. Khi đó
 
-"Đến *$n$ nhân $n$ là chẵn* ạ."
+$$n^2=4k^2=2(2k^2),$$
 
-Ông Ponver chỉ nhìn từ đầu này khoảng trống sang đầu kia. Với tấm ván của Oliver, từ giữa sàn đá đi xuống thì thoải mái lắm. Có điều phải ở sẵn trên ấy đã.
+vậy $n^2$ chẵn. Bước nào cũng đúng. Bác Ponver đi qua, ván không kêu một tiếng. Sang đến nơi bác nhìn quanh, rồi hỏi mặt sàn của người ta đâu.
 
-"Đấy là đường về," Alice nói.
+Oliver đã chứng minh: *nếu $n$ chẵn thì $n^2$ chẵn.* Đó là mệnh đề đảo của đơn đặt hàng. Người thợ lát sàn biết $n^2$ chẵn, và anh ta đang đứng ở đầu bên kia. Với anh ta, cây cầu này bắt đầu nhầm chỗ, mà lại chỉ đi được một chiều.
 
-"Một tấm vé khứ hồi," cô Vernaxa nói, "thiếu lượt đi."
+Nhưng cây cầu của cậu không phí. Ở đây mệnh đề đảo cũng đúng, thế là có đủ cả hai chiều: Oliver đi từ $n$ đến $n^2$, Alice đi từ $n^2$ về $n$. Khi đã có cả hai, ta được phép nói "$n$ chẵn **khi và chỉ khi** $n^2$ chẵn". Lần nào nói thế cũng phải trả bằng hai cây cầu.
 
-Oliver ngồi xuống tấm ván của mình. Ván tốt. Ngồi rất êm.
+Còn nói chung thì chớ tin vào đường về. Số nào là bội của $4$ thì chẵn. Đường về thì sai: $6$ chẵn mà không phải bội của $4$.
 
-![Hình 1. Mười giờ sáng thứ Tư. Phía dưới là cuối con dốc, phía trên, trong mây, là giữa sàn đá. Tấm ván của Oliver hợp với người nào đang đi xuống.](figs/1-gap.svg)
+![Hình 4. Cầu của Oliver và cầu của Alice. Mỗi cây đi một chiều, gộp lại mới đỡ được "khi và chỉ khi".](figs/04-vi.svg)
 
-## Viên đá không có ở đó
+## Hai sợi dây
 
-Alice đứng dưới rìa đám mây, tay cầm tờ hóa đơn. Cô đã đọc nó nhiều đến mức có thể hát lên được.
+Buổi chiều có một khoảng trống $2$ mét, phải chăng bằng hai sợi dây nối vào nhau. (Nút buộc nhỏ quá nên không ai tính.) Nếu dây đủ dài thì ít nhất một sợi phải dài từ $1$ mét trở lên. Nghe vậy ai cũng gật. Nhưng điều ấy nằm trên cái gì? Gọi hai độ dài là $x$ và $y$. Đã cho $x+y\ge2$. Cần có "$x\ge1$ hoặc $y\ge1$".
 
-"*Không thừa viên nào,*" cô nói. "Anh Oliver này, hôm qua ấy. Cái khay bánh. Khay bánh ấy thế nào nhỉ?"
+Đi từ bờ bên này thì không biết bắt đầu ra sao, vì có ai biết trước sợi nào trong hai sợi là sợi dài đâu. Vậy sang bờ bên kia. Câu *phủ định* của "$x\ge1$ hoặc $y\ge1$" là gì? Oliver đáp ngay: "Có một sợi ngắn hơn $1$ mét." Nghe rất phải. Nhưng thử lấy hai sợi $0{,}5$ mét và $1{,}6$ mét xem. Có một sợi ngắn hơn $1$ mét, vậy mà điều cần có vẫn đúng, vì sợi kia dài. Một câu và phủ định của nó thì luôn có đúng một câu đúng, không bao giờ cùng đúng, cũng không bao giờ cùng sai. Vậy câu của Oliver chưa phải là phủ định.
 
-"Năm hàng, mỗi hàng bảy cái. Thừa một cái."
+"Ít nhất một sợi dài" chỉ hỏng khi *không sợi nào* dài. Gặp chữ "không", chữ "hoặc" hóa thành chữ "và":
 
-"Vì năm với bảy là số lẻ. Mà hàng lẻ với cột lẻ thì *lúc nào* cũng thừa một cái."
+*Không phải ($x\ge1$ hoặc $y\ge1$)* chính là *$x<1$ và $y<1$.*
 
-"Ừ, nhưng có ai bảo số ấy lẻ đâu."
+Thế lại hóa hay: bây giờ trong tay có những hai thứ để dùng. Cả hai sợi đều ngắn hơn $1$ mét. Nối lại thì ngắn hơn $1+1=2$ mét, nên $x+y\ge2$ là sai, và dây không tới được bờ.
 
-"Không ai bảo," Alice nói. Bây giờ cô nói chầm chậm, như người đang đi trên băng và nghe thấy băng chịu được. "Nhưng giả sử có người bảo thế. Giả sử có người ngồi ở đằng kia, bên kia ấy, và nói: số này *không* chẵn. Thì hóa đơn của người ấy phải ghi gì?"
+![Hình 5. Nếu cả hai sợi đều ngắn hơn 1 mét thì còn một khoảng hở. Vậy khi không hở thì có một sợi dài từ 1 mét trở lên.](figs/05-vi.svg)
 
-Dừng ở đây là vừa. Bạn có tờ hóa đơn, và nó ghi là không thừa viên nào. Bạn muốn biết số hàng là chẵn, mà từ phía bên này thì chẳng có gì để bám. Nếu số hàng *không* chẵn thì trên hóa đơn phải ghi gì?
+Khi nào nên leo vào giỏ? Bác Ponver đã sơn một cái bảng nhỏ lên thành giỏ.
 
-"Thừa một viên," Oliver nói.
+| Bạn thấy gì | Vì sao sang bờ kia thì dễ hơn |
+|---|---|
+| Điều đã cho không có chỗ nắm, như "$n^2$ chẵn" | "$n$ lẻ" là một đẳng thức dùng được |
+| Điều cần có chứa chữ "hoặc" | Gặp chữ "không", nó hóa thành chữ "và", và cho ta hai thứ |
+| Điều cần có chứa chữ "không", như "$n$ không chẵn" | Ở bờ kia có "$n$ chẵn", mà đó là một đẳng thức |
 
-Cả hai nhìn tờ giấy. Trong gió nó khẽ động đậy.
+Cách này không giúp được gì nếu phủ định của điều cần có cũng khó dùng như điều đã cho. Và sẽ chẳng còn là chứng minh nữa nếu quên mất một trong hai chữ "không", hoặc quên cho hai vế đổi chỗ.
 
-"Sẽ có một viên thừa, và người thợ đá phải ghi nó vào," Alice nói. "Đến sợi dây buộc bác ấy còn ghi cơ mà. Không có viên thừa nào cả. Thế thì cái người bảo là không chẵn ấy, người ấy không thể ngồi đằng kia được." Cô quay lại. "Em không cần vượt khoảng trống từ đây. Em bắc từ *đằng kia* sang. Từ chữ *không*."
+## Con đường đã đi
 
-"Ở đằng kia thì có chỗ bám!" Oliver nhảy dựng lên. "Nếu nó lẻ thì em có $2k+1$!"
+![Hình 6. Đơn đặt hàng nằm trên cái gì. Chân trái là công việc, chân phải là quy tắc cho phép bắt đầu từ bờ bên kia.](figs/06-vi.svg)
 
-"Nó nằm trên cái gì?" ông Ponver hỏi, nhưng chân ông đã đi lấy cái giỏ.
+Alice đi bộ về trên ba tấm ván, và ai nhìn cô cũng không thể biết chúng được đặt từ đầu bên kia. Cái giỏ đung đưa trở về, chẳng chở ai, trên thành giỏ có mấy hàng chữ:
 
-## Trong giỏ
+::: {.verse}
+**Từ bờ bên kia**
 
-Đó là một cái giỏ đựng than. Nó treo ở một đầu dây, dây vắt qua một cây xà, và đầu kia là ông Ponver. Ông quấn dây quanh hai nắm tay, còn đoạn cuối thì cắn giữa hai hàm răng. Alice bước vào giỏ. Cô có bảy chiếc đinh, một cái búa và que sắt nung. Người ta thả cô xuống khoảng trống, rồi đưa cô sang ngang, dưới gầm sàn, đến tận mép bên kia.
+| Bờ này trơn nhẵn khó leo,
+| Thì sang bờ nọ, dựng theo đường về.
+| Nhớ câu phủ định hai bề,
+| Vẫn cây cầu ấy, chẳng hề khác đâu.
+| Chớ đem đảo ngược hai đầu,
+| Đảo ra là một cây cầu khác xa.
+:::
 
-Dưới gầm cầu yên tĩnh lắm. Gió từ dưới thổi lên, có mùi đá. Khi Alice ngẩng lên, cô thấy tất cả ván của họ từ phía bên kia, ván hôm thứ Hai, hôm thứ Ba, hôm thứ Tư, và cô thấy một điều mà cô chưa hề biết.
-
-Mặt dưới của ván cũng có chữ.
-
-Cô giơ ngọn đèn lên. Tấm trên đầu thì cô nhận ra, đó là một trong những tấm cô Vernaxa mang theo từ con đường bên trái. Mặt trên của nó ghi: *Nếu trời mưa thì con đường bên trái ngập nước.* Còn mặt dưới ghi: *Nếu con đường bên trái không ngập nước thì trời không mưa.*
-
-"Hai mặt ghi cùng một điều!" cô gọi lên. "Chỉ là bắt đầu từ đầu kia! Với hai chữ không!"
-
-Trên kia ông Ponver nói gì đó. Nghe như "Ưm".
-
-Sát vách đá có một tấm ván xám, cũ. Đó là tấm đã nằm vắt qua mép vực từ đêm thứ Bảy, trước khi ông Ponver đến. Ông đem nó lên dùng ở đây, vì gỗ nào chẳng là gỗ. Mặt trên chẳng có gì. Mặt dưới có một dòng phấn, chữ nhỏ và nghiêng, như thể ai đó đã viết trong lúc treo lơ lửng trong giỏ, và đang vội. *Nhân lên. Khi ấy p nhân p gấp đôi q nhân q.* Alice không hiểu. Nhưng cô thích những điều được viết ở chỗ không ai nhìn, nên cô chép nó vào sổ.
-
-![Hình 2. Dưới gầm cầu. Từ đây đọc được mặt dưới của các tấm ván, và có một tấm đã đợi từ lâu lắm.](figs/2-basket.svg)
-
-Rồi cô bắt đầu, từ bờ bên kia.
-
-"*$n$ không chẵn!*" cô gọi to, nung chữ lên ván rồi đóng nó vào đá. "Vậy nó lẻ! $n=2k+1$!" Tấm tiếp theo. "Thế thì $n$ nhân $n$ cũng lẻ! Cái này có từ hôm qua, từ khay bánh!" Tấm tiếp theo. "$n\cdot n=2(2k^2+2k)+1$! Thừa một viên! Vậy nó *không chẵn*!"
-
-"Ưm," ông Ponver nói, sợi dây giữa hai hàm răng.
-
-Đúng ở chữ ấy, tấm ván chạm vào cuối con dốc. Nó khít như đã đo trước. Alice đóng chiếc đinh cuối cùng từ bên dưới, người ta kéo cô lên, và cả nhóm đứng trước tấm ván mà nhìn từ trên xuống. Oliver đọc to. Vì đứng ở trên thì đọc được mặt bên kia.
-
-*Nếu $n$ nhân $n$ là chẵn thì $n$ là chẵn.*
-
-"Bắc thì bắc từ đằng ấy," cậu nói, "mà đi thì đi từ đằng này."
-
-![Hình 3. Bên trái là bảy hàng, mỗi hàng bảy viên đá: thừa một viên. Khi ấy người thợ đá phải ghi nó vào. Bên phải là sáu hàng, mỗi hàng sáu viên, và không thừa viên nào.](figs/3-corner.svg)
-
-"Loại ván này có tên đấy," giáo sư nói. Suốt từ nãy ông cầm đèn, và một bên tay áo ông ướt sũng. "Lúc bắc thì bắc *nếu không Q thì không P*, lúc đi thì đi *nếu P thì Q*. Đó là **chứng minh phản đảo**. Còn bây giờ thì ông muốn Alice uống một tách trà."
+Cạnh trạm thu phí có một cái khung hình vuông lung lay, mỗi cạnh dài đúng $1$ mét. Khung cần một thanh dầm nối từ góc này sang góc đối diện. Bác Ponver có cái cưa cắt được mọi độ dài viết được thành phân số, và bác bảo chưa đơn hàng nào làm khó được nó. Thanh dầm này phải có độ dài mà bình phương lên thì bằng $2$. Oliver thử $\tfrac75$, hụt một sợi tóc. Cậu thử $\tfrac{17}{12}$, thừa một sợi tóc. Cậu còn phải thử bao nhiêu phân số nữa?
 
 ## Bí mật toán học
 
-Bạn đã gặp câu này và câu sinh đôi của nó trên những tấm biển ở ngã ba. "Nếu $P$ thì $Q$" và "nếu không $Q$ thì không $P$" bị bắt lỗi ở đúng những trường hợp như nhau: khi $P$ đúng mà $Q$ sai. Vậy chúng cùng đúng hoặc cùng sai, và ai chứng minh được câu này là đã chứng minh được câu kia. Bắc từ bờ nào là tùy ta chọn.
+> **Mệnh đề phản đảo** của "nếu P thì Q" là "nếu không Q thì không P". Hai mệnh đề ấy **tương đương**: cùng đúng hoặc cùng sai. Muốn chứng minh câu thứ nhất, ta có thể chứng minh câu thứ hai.
+>
+> $$(P\Rightarrow Q)\iff(\lnot Q\Rightarrow\lnot P)$$
+>
+> **Định lý.** Cho $n$ là số nguyên. Nếu $n^2$ chẵn thì $n$ chẵn.
+>
+> **Quy tắc cho chữ "hoặc".** "Không phải (A hoặc B)" nghĩa là "không A, và không B".
 
-Đây là chứng minh của ngày thứ Tư. *Nếu $n^2$ chẵn thì $n$ chẵn.* Ta chỉ ra: nếu $n$ không chẵn thì $n^2$ không chẵn. Vậy cho $n$ không chẵn. Khi đó $n$ lẻ, và $n=2k+1$ với một số nguyên $k$. Suy ra
+Cách đọc: dấu $\Rightarrow$ đọc là "kéo theo", dấu $\lnot$ đọc là "không". Dấu $\iff$ đọc là "khi và chỉ khi". Cả ba đã có ở Chương 1. Lý do chính là bảng bốn kiểu đêm: cả hai câu chỉ sai khi P đúng mà Q sai.
 
-$$n^2=4k^2+4k+1=2(2k^2+2k)+1,$$
+Có ba câu trông như họ hàng của "nếu P thì Q", và chỉ một câu thật sự là nó.
 
-nên $n^2$ lẻ, tức là không chẵn.
+| Câu | Tên gọi | Có giống câu đầu không? |
+|---|---|---|
+| Nếu không Q thì không P | mệnh đề phản đảo | có, luôn luôn |
+| Nếu Q thì P | mệnh đề đảo | không, cần chứng minh riêng |
+| Nếu không P thì không Q | mệnh đề phản | không, chỉ đúng khi mệnh đề đảo đúng |
 
-Khi nào thì nên sang bờ bên kia? Khi chữ *không* cho ta nhiều chỗ bám hơn chính câu ấy. Từ "$n^2=2k$" thì không với tới $n$ được. Còn "$n$ lẻ" là một đẳng thức cho $n$, mà có đẳng thức thì tính được. Thêm một ví dụ: *nếu trong hai cái giỏ có từ 20 quả táo trở lên thì một trong hai giỏ có từ 10 quả trở lên.* Giỏ nào? Không biết, và vì thế cũng không biết bắt đầu từ đâu. Đi từ bờ bên kia thì xong ngay: nếu chẳng giỏ nào có đến 10 quả thì tất cả nhiều nhất là $9+9=18$ quả.
+Với chuyện mưa, câu cuối nói: "nếu trời không mưa thì mặt cầu không ướt." Hôm thứ bảy có xô nước làm nó sai, và cũng hôm ấy làm mệnh đề đảo sai. Chẳng phải tình cờ, vì mệnh đề phản chính là phản đảo của mệnh đề đảo.
 
-![Hình 4. Bốn tấm ván giữa hai bờ. Tấm đầu và tấm cuối là một tấm, nhìn từ trên và nhìn từ dưới. Hai tấm ở giữa thuộc về đường về.](figs/4-shores.svg)
+## Sổ tay của Alice
 
-Còn đây là lời cảnh báo. Tấm ván của Oliver là "nếu $n$ chẵn thì $n^2$ chẵn". Đó là **mệnh đề đảo**. Nó đúng, nó có một chứng minh tốt, và nó là một tấm ván khác. Ai sang bờ bên kia thì phải mang theo *cả hai* nửa câu, và đeo cho mỗi nửa một chữ *không*. Chỉ đổi chỗ thôi thì bạn đã bắc đường về. Chỉ đeo hai chữ không mà không đổi chỗ thì bạn cũng đã bắc đường về.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Mệnh đề phản đảo | Mặt cầu khô nghĩa là không mưa | Bắt đầu từ bờ bên kia |
+| Mệnh đề đảo | Mặt cầu ướt và xô nước của bác Ponver | Biết điều gì vẫn chưa được chứng minh |
+| Khi và chỉ khi | Hai cây cầu, mỗi cây một chiều | Đi được và về được |
+| Bình phương chẵn thì cạnh chẵn | Mặt sàn chia được thành từng đôi | Đi từ $n^2$ về $n$ |
+| "Không phải (A hoặc B)" | Không sợi dây nào dài | Có hai thứ để dùng |
 
-::: {.play #plank-undersides}
-![](figs/play-still.svg)
+## Thử nghĩ xem
 
-**Mặt dưới ghi gì?** Bạn thấy mặt trên của một tấm ván và bốn mẩu giấy. Một mẩu nói đúng điều ấy, từ phía bên kia. Hãy đóng nó vào, và trang này sẽ đi tìm một trường hợp mà tấm ván thì chịu được còn mẩu giấy của bạn thì gãy. Với ba tấm ván, nó tìm ra rất nhanh. Với một tấm, có những mẩu giấy không bao giờ gãy mà vẫn là mẩu sai. Trên giấy thì viết một câu có chữ *nếu* lên một mặt của băng giấy, câu sinh đôi lên mặt kia, rồi đố mọi người đoán mặt sau trước khi lật.
+1. Hãy nói mệnh đề phản đảo của "nếu có người trong giỏ thì dây căng". Rồi nói mệnh đề đảo. Nếu câu ban đầu đúng thì bạn tin câu nào trong hai câu ấy?
+2. "Nếu $n^2$ là bội của $4$ thì $n$ là bội của $4$." Câu này trông giống định lý của truyện. Nó có đúng không?
+3. Ba cái giỏ đựng tất cả $100$ quả táo. Hãy chứng minh rằng có một giỏ đựng ít nhất $34$ quả.
+
+::: {.answers}
+**Lời giải.** 1. Mệnh đề phản đảo: nếu dây không căng thì không có ai trong giỏ. Câu này chắc chắn ngang với câu ban đầu. Mệnh đề đảo: nếu dây căng thì có người trong giỏ. Câu này có thể sai, vì trong giỏ có khi toàn là ván. 2. Không. Với $n=2$ thì bình phương là $4$, một bội của $4$, còn $2$ thì không phải. Với $6$ và $36$ cũng vậy. 3. Đi từ bờ bên kia: giả sử không giỏ nào đựng từ $34$ quả trở lên. Khi đó mỗi giỏ có nhiều nhất $33$ quả, cả ba giỏ có nhiều nhất $99$ quả. Vậy không phải là $100$.
 :::
 
-## Thử tại nhà: cái bánh không rơi vụn
+## Ghi chú lịch sử
 
-Nếu có người ăn bánh quy trên giường thì trên giường có vụn bánh. Hãy đến xem. Không có vụn nào à? Thế là bạn biết được một điều về đêm qua, dù bạn chẳng nhìn thấy gì. Nhưng cẩn thận với đường về. Nếu *có* vụn thì cũng có thể là tại lát bánh mì nướng.
+**Con chó chẳng làm gì cả.** Trong truyện "Silver Blaze" của Arthur Conan Doyle, một con ngựa đua nổi tiếng bị dắt khỏi chuồng giữa đêm. Hai cậu giữ ngựa ngủ trên gác xép, và trong chuồng có một con chó. Sherlock Holmes nhắc đến chuyện lạ về con chó trong đêm ấy. Viên thanh tra đáp rằng đêm ấy con chó có làm gì đâu, và Holmes bảo chuyện lạ chính là ở đó. Có người vào chuồng dắt ngựa ra, mà chó không sủa đủ to để đánh thức hai cậu kia. Vậy người khách nửa đêm là người con chó quen rõ. Đây đúng là chuyện mặt cầu khô: nếu người lạ vào thì chó sủa. Chó không sủa, vậy không phải người lạ.
 
-## Câu đố
+*Nguồn: Arthur Conan Doyle, "The Memoirs of Sherlock Holmes", Project Gutenberg, sách số 834.*
 
-1. Trên tấm ván ghi: *nếu một số chia hết cho 4 thì nó chẵn*. Mặt dưới ghi gì? Và số nào làm gãy tấm ván "nếu nó chẵn thì nó chia hết cho 4"?
-2. Hãy chứng tỏ, đi từ bờ bên kia: *nếu $3n+2$ lẻ thì $n$ lẻ.*
-3. Nhân hai số với nhau thì được một số chẵn. Hãy chứng tỏ ít nhất một trong hai số là chẵn. Bắt đầu từ chữ *không*, và để ý xem mấy chữ "ít nhất một" biến thành gì.
+**Đường hầm đào từ hai đầu.** Trên đảo Samos của Hy Lạp có một đường hầm dẫn nước từ thế kỷ thứ sáu trước Công nguyên. Hầm dài $1036$ mét, xuyên qua một quả núi đá vôi. Hai đội thợ đào từ hai phía và gặp nhau ở giữa, chỉ lệch một chút. Không có văn bản nào kể người xưa giữ hướng bằng cách nào, và người ta đã tranh luận chuyện này từ lâu.
 
-::: answers
-**1.** *Nếu một số không chẵn thì nó không chia hết cho 4.* Tấm ván kia thì số 2 làm gãy, số 6 cũng thế, và số chẵn nào không phải bội của 4 cũng thế. **2.** Cho $n$ chẵn, $n=2k$. Khi đó $3n+2=6k+2=2(3k+1)$ là chẵn. Vậy nếu $3n+2$ lẻ thì $n$ không thể chẵn. **3.** Chữ *không* của "ít nhất một số chẵn" là "chẳng số nào chẵn". Vậy cả hai đều lẻ, mà lẻ nhân lẻ thì ra lẻ: đó là khay bánh hôm thứ Ba. Thế thì kết quả đã không chẵn.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Một tờ hóa đơn thủng một lỗ vẫn hơn không có hóa đơn, nhưng chẳng người thợ đá nào đếm đá theo cặp. Và khi đang treo trong giỏ mà nghĩ ra một điều hay thì người ta dễ đi nhanh hơn mức được phép. Từ hôm thứ Hai, đến tấm ván nào ông Ponver cũng hỏi câu của ông. Lần này ông vướng sợi dây giữa hai hàm răng. Mọi điều Alice gọi to lên đều đúng. Còn có phải chữ nào cũng đã được *nói ra* hay không thì là chuyện khác. Nếu bạn để ý thấy một chỗ mà bạn muốn hỏi "Nó nằm trên cái gì?", hãy ghi nó vào một mẩu giấy rồi cất trong túi đến thứ Bảy.
-
-## Trên bến tàu
-
-Buổi chiều, đường ray đã nằm trên sàn đá. Ông Ponver cắm chiếc đinh đầu tiên vào chính giữa và gõ một nhát, mắt nhắm lại. Nó đi vào ngọt như vào bơ. Cái khe ở đúng đó.
-
-::: verse
-| Nếu mà số ấy lẻ loi
-| thì còn thừa một viên rồi chẳng sai.
-| Viên thừa chẳng ở tay ai,
-| nên trong mây trắng, hàng dài chẵn đôi.
-:::
-
-Gần tối, đám mây nhấc lên một lúc. Oliver đi dọc theo mép sàn, lần này đứng thẳng. "Mười bốn!" cậu gọi. "Mười bốn hàng! Anh đếm đúng ngay từ lần đầu!"
-
-"Còn lần thứ hai anh đếm được mười lăm," Alice nói.
-
-"Ừ," cậu nói. "Thế sao em biết lần nào đúng, khi em có đếm đâu?"
-
-Cô nghĩ một lúc. "Em vẫn không biết trên ấy có gì," cô nói. "Em chỉ biết trên ấy *không* có gì thôi."
-
-Ngọn đèn ở bờ bên kia giờ đã gần hơn, vì họ đang ở giữa vực. Nó đến, và nó dừng lại. Lần này còn nghe được tiếng nữa. Nó thở phì một cái.
-
-"Có người bị cảm," cô Vernaxa nói.
-
-Rồi Euclid đi ra mặt cầu mới để xem cho rõ, và mặt cầu động đậy. Nó không rơi. Nó chỉ nghiêng sang một bên, từ từ, cả tấm một lượt, như cái khung tranh đã long các góc. Khi Euclid ngồi xuống, nó nghiêng trở lại.
-
-Ai cũng đứng im, kể cả ngọn đèn.
-
-"Phải có một thanh chống," ông Ponver nói mà gần như không mở miệng. "Từ góc này sang góc kia. Mai bác cưa." Ông lấy cái cưa ra. Trên sống cưa có những vạch nhỏ, và ở mỗi vạch có một con số.
-
-![Hình 5. Tối thứ Tư. Đường ray chạy qua chính giữa, mỗi bên bảy hàng. Mặt cầu phía trước muốn là một hình vuông, mà nó đang nghiêng.](figs/5-rails.svg)
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Đọc thêm · Con chó trong đêm**
-
-Một con ngựa đua biến mất khỏi chuồng giữa đêm. Viên thanh tra hỏi thám tử Sherlock Holmes có điều gì đáng để ý không. "Chuyện lạ của con chó trong đêm ấy," Holmes đáp. "Đêm ấy con chó có làm gì đâu." "Đó chính là chuyện lạ." Nếu là người lạ đến thì con chó đã sủa và hai cậu coi ngựa ngủ trên gác xép đã thức giấc. Nó không sủa đến mức làm ai thức. Vậy đó không phải người lạ. Holmes bắc cầu từ bờ bên kia, và ông dùng một việc đã không xảy ra. Truyện ấy tên là "Silver Blaze", tên của con ngựa. Đến cuối truyện nó vẫn khỏe mạnh.
-
-*Nguồn: Arthur Conan Doyle, "The Memoirs of Sherlock Holmes", Project Gutenberg.*
-:::
-
-::: card
-**Đến mà xem · Đào từ hai đầu**
-
-Trên đảo Samos của Hy Lạp có một đường hầm xuyên qua núi. Nó dài 1.036 mét, được đào vào thế kỷ thứ sáu trước Công nguyên để đưa nước vào thành phố. Người chỉ huy là kỹ sư Eupalinos, quê ở Megara. Hai đội thợ cầm búa và đục, đào cùng lúc, một đội từ phía bắc, một đội từ phía nam, và họ gặp nhau trong lòng núi. Hai mặt nền chỉ chênh nhau 60 xăng-ti-mét. Trong bóng tối họ giữ hướng bằng cách nào thì không ai biết chắc, vì chẳng ai ghi lại. Khoảng một trăm năm sau, Herodotus có viết về đường hầm này.
-
-*Nguồn: Tom M. Apostol, "The Tunnel of Samos", Engineering and Science, số 1, 2004.*
-:::
-
-::: links
-**Truyện sau:** 3.4, *Phân số không thể ở lại*. Thanh chống đi từ góc này sang góc kia, và lần nào Oliver cũng sai đúng một.
-
-**Quay lại:** 1.4, *Hai tấm biển, một ý nghĩa*. Ở đó câu sinh đôi là một tấm biển ở phía bên kia đường. Ở đây có người đi bộ qua nó.
-
-**Bưu thiếp từ ga S12** (Hình học và các phép biến hình): *"Alice thân mến, chúng tôi vừa lật một tấm bản đồ, và bây giờ biển nằm bên trái. Các con đường vẫn gặp nhau ở chỗ cũ. Chỉ có chữ viết là kêu ca. Edmund & Sons, chi nhánh Gác Xép."*
-
-**Trong Math3 Handbook:** F1, mục 3.3, mệnh đề `prop:square-even-iff`, ví dụ `ex:pf-contra-sum` và lời cảnh báo `pit:pf-converse`.
-:::
+*Nguồn: Tom M. Apostol, "The Tunnel of Samos", Engineering and Science, số 1, 2004, Viện Công nghệ California.*
