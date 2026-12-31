@@ -20,7 +20,7 @@ TEXT = {
                 'A table with five rows for the evenings. Three rows are written, and two are still empty',
                 'Six steps: a short bench, all groups, one to spare, exactly full, the theorem of Hall, equal ribbons']),
     'vi': dict(
-        names=dict(baker='thợ bánh', smith='thợ rèn', fiddler='nhạc công', gardener='làm vườn', sailor='thủy thủ', lamps='đèn', soup='súp', flags='cờ', chairs='ghế', gate='cổng'),
+        names=dict(baker='thợ bánh', smith='thợ rèn', fiddler='vĩ cầm', gardener='làm vườn', sailor='thủy thủ', lamps='đèn', soup='súp', flags='cờ', chairs='ghế', gate='cổng'),
         people='người', jobs='việc', rest='danh sách ngắn hơn', full='nhóm vừa khít', five='năm việc của nhóm', others='những người khác', left='những việc còn lại',
         gone='đã hết', eight='8 người', seven='7 việc', evening='tối',
         road=[('Ghế băng ngắn', 'ba người, hai việc'), ('Xem mọi nhóm', 'cả những nhóm ở giữa'), ('Dư một việc', 'cho đi cũng không sao'),
@@ -63,7 +63,7 @@ def bench(t, num):
 def stairs(t, num):
     s, y = Sheet(700, 300), [36 + 56 * i for i in range(5)]
     for i in range(5):
-        s.rect(100 - 14 * i, 14, 500 + 28 * i, 46 + 56 * i, None, '#cfc6b4', 1.6, r=8)
+        s.rect(100 - 14 * i, 14, 500 + 28 * i, 46 + 56 * i, None, '#9c8558', 2, r=8)
     for i, p in enumerate(STAIRS):
         for j in sorted(TUESDAY[p]):
             k = STEPS.index(j)

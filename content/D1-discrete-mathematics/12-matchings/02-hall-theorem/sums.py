@@ -44,6 +44,7 @@ if __name__ == '__main__':
     assert all(set(STAIRS[:k]) in map(set, full(TUESDAY)) for k in range(1, 6))
     assert all(known(TUESDAY, STAIRS[:k]) == set(STEPS[:k]) for k in range(1, 6))
     assert plans(TUESDAY) == [{'baker': 'soup', 'smith': 'flags', 'fiddler': 'gate', 'gardener': 'lamps', 'sailor': 'chairs'}]
+    assert (3 + 5, 2 + 5) == (8, 7) and (4 + 5, 3 + 5) == (9, 8)  # the others together with the full group
     # Hall's theorem for all lists of up to three people and four jobs
     some = [set(c) for k in range(5) for c in combinations('abcd', k)]
     for n in (1, 2, 3):
