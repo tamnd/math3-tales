@@ -1,268 +1,180 @@
 ---
 title: The Floor with One Tile Missing
+form: 2
+quote: "I have decided where the lamp is to stand. I have decided it eleven times."
+by: "The keeper of the lamps"
 ---
 
-::: sofar
-**The story so far.** The railway line goes up a cliff beside a long staircase, and its barrier opens only when each step is lit. Each lamp lights the next one with a small brass hand. On Sunday evening the light climbed by itself from the ground to step 63, and there it stopped. The next step is a landing, and its lamp has no place to stand. Oliver, Alice and Professor Abel have gone up to see about it.
+Oliver had counted the blocks of the staircase three times, and he had three answers. There is one block at step $1$, there are two at step $2$ and three at step $3$, and so on up to step $100$. At some point he always sneezed. "Then we must count again," he said, and looked up at the cliff without joy.
+
+Alice had stayed in the keeper's kitchen, with a bowl of sugar cubes. She built a small staircase from step $1$ to step $5$, and then a second one just like it. She turned the second one upside down and pushed it against the first.
+
+![Figure 1. Two staircases up to step 5. Together they are a wall without a gap.](figs/01-en.svg)
+
+The two fit. Where the first staircase has one cube, the second has five, where the first has two, the second has four, and each column is six cubes high. The wall is $5$ wide and $6$ high, which makes $30$ cubes, and one staircase is half of it, $15$. For the cliff the wall is $100$ wide and $101$ high. So the staircase has $100\cdot101/2=5050$ blocks, and nobody has to sneeze.
+
+::: {.verse}
+**The Staircase Upside Down**
+
+| One staircase has a jagged edge,
+|     And counting makes you frown.
+| So take a second, just the same,
+|     And turn it upside down.
+|
+| The jagged edges make a wall
+|     With neither gap nor crack.
+| Take wide times high and cut in half:
+|     You have one staircase back.
 :::
 
-"Not on the sand," said a voice. "Not on the edge either. And don't lean on the lamp."
+With a staircase up to step $n$ the wall is $n$ wide and $n+1$ high. The claim is then $1+2+\dots+n=\frac{n(n+1)}2$.
 
-So they stayed on step sixty-three, all three on one step, like hens on a perch.
+## Only what is new
 
-The landing was as big as a room. It had the rock at the back and a railing at the front, and where the floor ought to be lay a bed of smooth wet sand. In the sand knelt the tile layer. She had leather on her knees and a pencil behind each ear. With a string she had drawn lines, eight along and eight across, and so there were sixty-four squares, and all of them were empty. Only a row of paw prints went across them, straight from one side to the other.
+A picture as good as this one is not always at hand. But there is another way to be sure. The staircase in the cliff has a lamp on each step, and when a lamp is warm, its brass arm lights the next one. So the whole row burns if two things are certain: the first lamp burns, and *if* a lamp burns, so does the next. A proof of this kind is a proof by **induction**.
 
-"That one didn't ask me either," she said.
+On step $n$ we hang the claim for a staircase up to step $n$. Up to step $1$ there is one block, and $\frac{1\cdot2}2=1$. The first lamp burns.
 
-At the rock leaned the lamp. She was taller than the others, and she had her key and her hand on long brass rods that one could pull out, for a landing is wide.
+For the arm, let us suppose that the claim is right up to step $5$, with $15$ blocks. Must we count the staircase up to step $6$ from the start? No, there is just one new column, with six blocks, and $15+6=21$. The claim promises $\frac{6\cdot7}2=21$ too.
 
-"Why don't you begin?" asked Oliver.
+![Figure 2. From step 5 to step 6. The pale blocks are counted already, and only the new column is added.](figs/02-en.svg)
 
-The tile layer took a pencil from her left ear and pointed at the lamp. "Because of her. Her foot is bolted to the rock below. That takes one square, and no tile can go there. Tell me which square, and I'll lay the floor. I've been asking since Thursday."
+It goes like this from any step $k$. *If* the staircase up to $k$ has $\frac{k(k+1)}2$ blocks, then the new column brings $k+1$ more, and
 
-"Whom?"
+$$\frac{k(k+1)}2+(k+1)=\frac{k(k+1)+2(k+1)}2=\frac{(k+1)(k+2)}2.$$
 
-She pointed at the wall. A brass funnel stuck out of it, and in the funnel was a whistle. It was the speaking tube, and it ran down all the stairs to the stool of Ixvern.
+This is what the claim says for step $k+1$. So the arm works at every step, and all the lamps burn. In the sum the old part was not touched. The hypothesis, the "if" part, has taken care of it, and the work was only in what is new.
 
-Oliver took out the whistle and blew. Far below it whistled. Then somebody coughed, so near that Alice looked behind the lamp.
+Professor Abel wrote the pattern on the kitchen wall, in four lines.
 
-"The landing lamp?" said the voice of Ixvern. "In the corner. At the back, on the left, where nobody walks into her."
+1. Say the claim for a number $n$, and say from which number on.
+2. Test it at the first number.
+3. Write down what you may use, the claim for $k$, and what you need, the claim for $k+1$.
+4. Get from the one to the other, and say where you have used the claim for $k$.
 
-"There you are," said Oliver.
+If line 4 never uses the claim for $k$, either induction was not needed, or something is wrong. They tried the pattern on a sum of doublings.
 
-## Twenty-one elbows
+1. From $n=0$ on, $1+2+4+\dots+2^n=2^{n+1}-1$.
+2. At $n=0$ the sum is only $1$, and $2^1-1=1$.
+3. We may use $1+2+\dots+2^k=2^{k+1}-1$. We need $2^{k+2}-1$ for the sum that goes one number further.
+4. What is new is the number $2^{k+1}$. So the longer sum is $(2^{k+1}-1)+2^{k+1}$. Two times $2^{k+1}$ is $2^{k+2}$, and that leaves $2^{k+2}-1$.
 
-The tiles stood beside the stairs, in seven stacks of three. Each tile was made of three squares, and it had a bend in the middle.
+With numbers: $1+2+4+8=15$, the new number is $16$, and $15+16=31=32-1$. Two more claims go the same way.
 
-"Elbows," said the tile layer.
+| Claim, and from where on | First lamp | What is new | Why it fits |
+|---|---|---|---|
+| From $n=1$ on, the first $n$ odd numbers add up to $n^2$ | $1=1^2$ | the next odd number; after $2k-1$ this is $2k+1$ | $k^2+2k+1=(k+1)^2$ |
+| From $n=0$ on, $4^n-1$ is a multiple of $3$ | $4^0-1=1-1=0=3\cdot0$ | $4^{k+1}$ is $4^k$ and $3\cdot4^k$ more | $4^{k+1}-1=(4^k-1)+3\cdot4^k$, and both parts are multiples of $3$ |
 
-"Are they all like that?" asked Alice.
+The first of them can also be seen. An odd number of small squares makes an L that fits round a square and turns it into the next one.
 
-"They were cheaper. Nobody else wanted them."
+![Figure 3. The first five odd numbers as L shapes: 1, 3, 5, 7 and 9 small squares make a square of 5 by 5.](figs/03-en.svg)
 
-Oliver was calculating. "Sixty-four squares, and one is for the lamp. That leaves sixty-three. And twenty-one elbows of three squares each, that's sixty-three. It comes out!"
+## All hats have the same colour
 
-"In the numbers," said the tile layer. "My last floor came out in the numbers, too. There are frogs in it now." But she had been kneeling since Thursday, and she let him have the leather for his knees.
+Now Oliver wanted to prove something of his own. *In each heap of hats all the hats have the same colour.* In a heap of one hat this is true, so the first lamp burns. Suppose that it is true for heaps of $k$ hats, and take a heap of $k+1$. Put the first hat aside. The others are $k$ hats, so they have one colour. Put the first hat back and the last one aside. Again there are $k$ hats of one colour. The hats in the middle were there both times, so the first and the last hat have the colour of the middle ones, and all are the same.
 
-At nine o'clock Oliver had one square left over in the middle, and no elbow has only one square. He took everything out again. At ten he had two left over, and they were not even side by side. At noon he sat back on his heels. Twenty-one elbows lay in the sand, without a gap, and at the back on the left one square was free. He had sand in both ears.
+On the hook hung the keeper's brown hat, and beside it Oliver's blue one. One of the lines above must be false. Which one?
 
-"Hm," said the tile layer. It was a great deal, coming from her.
+The lines speak of the hats in the middle. In a heap of three there is one, and the reason is good. In a heap of two hats there is none. Without the first hat only the last is left, without the last only the first, and nothing joins the two.
 
-Then the tube whistled.
+![Figure 4. By the supposition each marked heap has one colour. With three hats the middle one is in both heaps, so all have its colour. With two hats no hat is in both heaps, and they can be brown and blue.](figs/04-en.svg)
 
-"I've been thinking," said Ixvern. "In the corner, that was the old lamp. This one stands at the railing. Third square from the left. I always hung my coat on her."
+So the arm from lamp $1$ to lamp $2$ is broken, and all the arms after it are in order. This is enough to leave everything dark from $2$ on. The step must hold for every $k$ from the first lamp on, and it is the smallest $k$ that one should try.
 
-Oliver looked at the third square from the left. There was an elbow on it. He lifted it out, and now three squares were free. One was for the lamp. Two were left over, and the third square, the one that they needed, was at the other end of the landing.
+## The floor that is never the same
 
-![Figure 1. Oliver's floor was right for the corner. Now the lamp wants to stand at the railing.](figs/1-landing.svg)
+High up in the staircase there is a landing with a floor of $8$ by $8$ squares. On one of the squares a lamp post shall stand. The other $63$ were to be covered with tiles, and the keeper had only one kind: L-tiles, each made of three squares. He had $21$ of them, and $3\cdot21=63$.
 
-"Can't one push it over somehow?" he asked.
+He had also decided where the lamp should stand. In the evening he decided it again, and it was another square.
 
-"No elbow bends that far," said the tile layer.
+That the number fits does not mean that the tiles fit. Oliver tried it with the lamp in one place. In the end three squares were left, each in a different corner of the floor, and he held a tile for which there was no room. After that the keeper came by and had changed his mind.
 
-So Oliver took out all twenty-one and began from the beginning.
+![Figure 5. The landing, the post, and one L-tile. The post may stand on any of the 64 squares.](figs/05-en.svg)
 
-## Alice makes it smaller
+Trying is no help: there are $64$ places for the post. Alice began with a floor so small that nothing can go wrong. On a floor of $2$ by $2$ with a post three squares are left, and they form an L. One tile, and it is done, wherever the post is.
 
-Alice had not said anything for quite some time. She had borrowed one elbow. On step sixty-three she had drawn four squares in the snow, two by two, with the wrong end of a pencil.
+Next, a floor of $4$ by $4$. She cut it into four quarters of $2$ by $2$. In one of them stands the post, so this quarter is already a small floor with one square missing. The other three are whole. How can one square be missing from each of them too? *Think for a moment before you look at the picture.*
 
-"Where does the lamp stand?" she asked the professor.
+![Figure 6. One L-tile round the middle takes one square from each of the three whole quarters. Now one square is missing in all four.](figs/06-en.svg)
 
-He put his finger on one of the four squares. She laid the elbow on the other three.
+One tile is laid round the middle, so that it covers one square of each whole quarter. Then there are four floors of $2$ by $2$, each with one square missing, and we know how to do those. This makes $1+4\cdot1=5$ tiles.
 
-"And now?"
+The floor of $8$ by $8$ is cut in the same way into four quarters of $4$ by $4$. One tile goes round the middle, and each quarter is a floor that we can do with $5$ tiles. Together that is $1+4\cdot5=21$. This is the arm: *if* one can do each floor whose side is $2^k$, with the missing square anywhere, then one can do each floor with twice this side. The sides are $2$, $4$, $8$, $16$ and so on, the powers of $2$, because we always double, starting with $2$. About a floor with side $6$ or $10$ this proof says nothing.
 
-He chose another one. She turned the elbow round. He tried all four, and each time there was one elbow, one turn, and it was done.
+| Side of the floor | Squares to cover | Tiles |
+|---:|---:|---:|
+| $2$ | $4-1=3$ | $1$ |
+| $4$ | $16-1=15$ | $1+4\cdot1=5$ |
+| $8$ | $64-1=63$ | $1+4\cdot5=21$ |
+| $16$ | $256-1=255$ | $1+4\cdot21=85$ |
 
-"There's nothing in it," said Alice. She was almost disappointed.
+![Figure 7. The whole landing with its 21 tiles, laid by the rule. The darkest tile was laid first.](figs/07-en.svg)
 
-"Then draw a bigger one," said the professor.
+## Promise more
 
-She drew sixteen squares, four by four, and got herself four more elbows. The professor twisted a button off his coat and put it down on one of the squares. For a while Alice only looked. Then she drew a line down the middle and a line across, and there were four small floors, and each one was two by two.
+At the beginning Oliver had wanted to promise less. He would only say that it works if the post stands in the middle, on one of the four squares there. That sounds easier. But look at the quarters after the first cut. In each of them the missing square is in a corner, and about corners his promise says nothing, so he would have nothing to use.
 
-"This one I can do," she said, and pointed at the quarter with the button. "One square's missing, so an elbow goes in. But the other three are full. Four squares, and four doesn't go into threes."
+Alice had promised it for *every* place. So she could use it for a missing square in a corner too. In induction a larger claim can be the easier one, because the claim for $k$ is what one works with.
 
-"What would you like to have there?" asked the professor.
+## The road so far
 
-"A button in each of them. One square less, no matter which. Then I could do them all."
+![Figure 8. What rests on what. Two of the ideas of this tale are about the step, and one is about the claim.](figs/08-en.svg)
 
-"I'd like to help," said the professor, "but I need the other buttons."
+::: {.verse}
+**Any Square**
 
-You could help. Draw the sixteen squares, put a coin on one of them, and draw the two lines. Three of the quarters have one square too many, and it doesn't matter which one you take away. No more coins. But Alice still has all her elbows, and she hasn't laid a single one. Where would you put the first?
-
-Behind them Oliver groaned. "One left over! *Again* one left over!"
-
-Alice looked at the place where the two lines crossed. All four quarters met there. An elbow had three squares, and there were three quarters. She laid the elbow across the middle, with its bend in the crossing, so that it took one square from each quarter that had no button.
-
-"Now every one of them has lost one," she said.
-
-Then she put in the other four, tap, tap, tap, tap, and hardly looked.
-
-"Oliver," she called. "Which square are you doing?"
-
-"Third from the left, at the railing!"
-
-"That's too few. Do them all."
-
-## One is too few
-
-Oliver let go of his elbow. "I can't do it for *one*," he said, "and you want sixty-four?"
-
-"With one you're stuck. If you can do the corner, you can do the corner, and that's all you have. But if you can do *each* square, you can use it for whatever's missing. Look." She took out her five elbows. "Put the button where you like."
-
-He put it down with great cunning, right at the edge. She laid the first elbow across the middle, with its open side to the button. He watched the other four go in. Then he looked over her head at the landing, eight along and eight across, and one could see him cutting it into quarters.
-
-"That's four of yours," he said. "One of them has the lamp. And if I lay the first one across the middle, the other three have lost a square each. They're all four by four with one square missing. And you can do those. Wherever it's missing!"
-
-"Wherever it's missing."
-
-"And sixteen by sixteen is four of *mine*!" He was speaking louder and louder. "And then four of those! It's the lamps again! If one size goes, the next size goes!" Suddenly he stopped, and looked down at his feet. "And the first one," he said, "is two by two. One elbow. That's the match. I haven't forgotten it."
-
-"I didn't say anything," said Alice.
-
-The tube whistled.
-
-"It's about the lamp," said Ixvern. "We used to have a bench up there. She stood beside the bench. I've asked Vernaxa, and Vernaxa remembers the bench. Third row from the back, sixth from the left."
-
-This time Oliver did not even sigh. He took out what he had laid. "At the back, on the right," he said, and he waded into the sand and laid one elbow in the middle of the empty landing, with its open side to that quarter. It looked a little lost there.
-
-"That's how you begin?" said the tile layer. "In the *middle*?"
-
-"Now there are four floors," said Oliver. "In each of them one square's taken. Then again in the middle."
-
-She looked at it, first with her head on one side and then with her head on the other. Then she held out her hand and wanted her leather back. She laid the next four in the middles of the quarters. After that she did not look up any more, for now there were only fours, and each four lacked one, and each time an elbow went in. The kettle had not boiled yet when there was nothing left beside the stairs.
-
-![Figure 2. First one elbow for the middle, then one for the middle of each quarter, then sixteen for the small blocks. The white square is for the lamp.](figs/2-order.svg)
-
-They needed all four of them to lift the lamp. They had her foot right above the hole when the tube whistled.
-
-Nobody wanted to go. In the end the tile layer went, since she had the strongest nerves. She listened, and she put the whistle back.
-
-"One further to the left, he says."
-
-It was very quiet on the landing. Oliver put down his corner of the lamp. He bent over and lifted out one single elbow. He turned it round, and he laid it in again. Now the hole was one further to the left.
-
-"There," he said.
-
-"And the others?" asked the tile layer.
-
-"They haven't noticed."
-
-She went back to the tube. "Done," she said into it. For a moment there was nothing to be heard.
-
-"What, already?" said the tube.
+| The keeper wants the lamp post here,
+|     And then he wants it there.
+| We cut the floor in four each time
+|     And leave him any square.
+|
+| One tile laid at the crossing point
+|     Takes one from three, and then
+| Each quarter has its own free square,
+|     And we begin again.
+:::
+
+There were not quite enough tiles after all, because Oliver had sat on one. The keeper wrote a letter to the tile maker. The postage was $23$ pence, and in his drawer lay a heap of stamps, of four pence and of five pence and of nothing else. Can one pay $23$ with those? And which amounts can one never pay?
 
 ## The mathematical secret
 
-Here is the sentence $P(n)$, and one word in it does the work:
+> **How to write a proof by induction.** Say $P(n)$ and the first number $m$. Show $P(m)$. Then take any $k\ge m$, suppose $P(k)$, and show $P(k+1)$ from it. Then $P(n)$ holds for all $n\ge m$.
+>
+> **Three sums.** For each whole number $n\ge1$
+> $$\begin{gathered}1+2+3+\dots+n=\frac{n(n+1)}2,\\ 1+3+5+\dots+(2n-1)=n^2,\\ 1+2+4+\dots+2^n=2^{n+1}-1.\end{gathered}$$
+>
+> **The floor.** For each $n\ge1$ a floor of $2^n$ by $2^n$ squares from which any one square is missing can be covered with L-tiles of three squares. It takes $\frac{4^n-1}3$ of them.
 
-*A floor of $2^n$ by $2^n$ squares, with **any** one square left free, can be laid with elbows.*
+The dots mean "and so on in the same way". $2n-1$ is the odd number with the number $n$: for $n=1$ it is $1$, for $n=5$ it is $9$. $4^n$ is the number of squares of the whole floor, because $2^n\cdot2^n=4^n$.
 
-**The match.** For $n=1$ the floor has four squares. One is free, and the other three are an elbow. So $P(1)$ is true.
+## Alice's notebook
 
-**The hand.** Let $n$ be a number for which $P(n)$ is true. Take a floor of $2^{n+1}$ by $2^{n+1}$ squares with one free square, and cut it into four quarters. Each quarter is $2^n$ by $2^n$. One of them has the free square. Lay an elbow across the middle, so that it takes one square from each of the other three. Now each quarter is a floor with one square that is free or taken, and $P(n)$ says that the rest of it can be laid. So $P(n+1)$ is true.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Two staircases | A wall of $n$ by $n+1$ | The sum of the numbers from $1$ to $n$ |
+| Only what is new | One more column of blocks | The step uses the old result and does not repeat it |
+| Four lines | The pattern on the kitchen wall | A proof that others can check |
+| Try the smallest step | Two hats without a middle one | It finds an arm that is broken |
+| One tile round the middle | Four quarters, each with one square missing | One large problem becomes four small ones of the same kind |
+| Promise more | The post on any square | A stronger claim gives a stronger hypothesis |
 
-![Figure 3. The match on the left: four places, one elbow. The hand on the right: one elbow makes four floors with one square missing.](figs/3-step.svg)
+## Think about it
 
-Look at how often $P(n)$ was used: four times, for four different squares. Suppose we had been modest and had only claimed it for a free square in the corner. Then the quarter with the lamp would have got no help, for there the free square can lie anywhere. The bigger claim is not harder to prove. It is the one that can be proved, because the hand has more to hold on to.
+1. How many tiles does a floor of $32$ by $32$ with one missing square need? Use the last line of the table.
+2. Show by induction that $(1+x)^n$ is at least $1+nx$, if $x$ is a number with $1+x\ge0$. Where do you need $1+x\ge0$?
+3. For each $n\ge1$, let the claim be $1+2+\dots+n=\frac{n(n+1)}2+7$. Test the arm and the first lamp. What do you notice?
 
-There is also a small sum in the floor. Let $a_n$ be the number of elbows. One floor is four smaller floors and the elbow in the middle, so
-
-$$a_1=1,\qquad a_{n+1}=4a_n+1.$$
-
-That gives $1,5,21,85$ and so on. The three squares of each elbow together make $3a_n=4^n-1$. So $4^n-1$ can always be divided by $3$, for each $n$, and one can see why without a single division. It "comes out in the numbers" because it comes out on the floor. The other way round one can't trust it: three squares in a row are also three squares, and no elbow lies on them.
-
-If you write such a proof yourself, say these four things: what $P(n)$ is, why the first one is true, "let $n$ be a number for which $P(n)$ is true", and the place where you use it. If you find no such place, something is wrong.
-
-::: {.play #moving-lamp}
-![](figs/play-still.svg)
-
-**The lamp that moves.** Lay the floor with elbows, and leave the square with the lamp free. Then let Ixvern change his mind. How many of your elbows can stay where they are? On paper, draw eight by eight squares, put a coin on one, and cut the elbows out of checked paper, three squares each. You need twenty-one.
+::: {.answers}
+**Answers.** 1. It is cut into four floors of $16$ by $16$, and one tile lies round the middle: $1+4\cdot85=341$. 2. For $n=0$ both sides are $1$. In the step one multiplies by $1+x$, and the "at least" stays, because $1+x$ is not negative. So $(1+x)^{k+1}$ is at least $(1+kx)(1+x)=1+(k+1)x+kx^2$, and $kx^2$ is not negative. For $x=-3$ and $n=5$ the claim is false: $-32$ is less than $-14$. 3. The arm works: on both sides $k+1$ is added, and the $7$ stays. But the first lamp is dark, because $1$ is not $8$. A good arm alone proves nothing.
 :::
 
-## Try it at home: let the others choose
+## History notes
 
-Cut twenty-one elbows out of thick checked paper and draw a floor of eight by eight squares that fits them. First try it as Oliver did: put a coin on a square and lay from one side to the other. Then say to somebody: "Put the coin where you like. I won't even look before you've done it." Begin in the middle. It looks like a trick, and it goes on working when you explain it.
+**The monk and the odd numbers.** Francesco Maurolico was a mathematician in Sicily and, from 1550 on, a Benedictine. In 1557 he wrote two books on arithmetic, which were printed later, and in the first of them he goes from one numbered statement to the next. Number XIII says that a square number plus the odd number that comes after it makes the next square. Number XV says that the first $n$ odd numbers together make the square number of $n$. He tests a few cases, and then he uses number XIII to go from each case to the next. This has been called the first real proof by induction. The odd number that he adds in each step is one of our L shapes.
 
-## Puzzles
+*Source: J. J. O'Connor and E. F. Robertson, "Francesco Maurolico", MacTutor History of Mathematics Archive.*
 
-1. The tile layer has a second landing, sixteen by sixteen squares. How many elbows does she need, and how many of them lie across the middle of something?
-2. A square floor grows. It begins with one tile. Then three tiles are laid round it, and it is two by two. Then come five, and it is three by three. Prove with a match and a hand that the first $n$ odd numbers together make $n^2$.
-3. "In each coach all the people wear the same hat," says a traveller. "With one person it's true. Now suppose it's true for $n$ people, and take $n+1$. Send out the last one: the others have the same hat. Bring him back and send out the first one: these have the same hat, too. So all of them have it." Two people with different hats get in. Where does the hand slip?
+**Their care and feeding.** Solomon Golomb liked puzzles, and one of them was about dominoes on a checkerboard. A domino covers two squares. What if a piece covers three squares, or four, or five? He called such pieces polyominoes. In November 1953 he gave a talk about them at the Harvard Mathematics Club, and then he wrote his first research paper on them. Later he said that he had found himself "irrevocably committed to their care and feeding". The pieces of four squares inspired the game Tetris. The keeper's L-tile is one of the pieces of three.
 
-::: answers
-**1.** $85=4\cdot 21+1$, because $16\cdot 16-1=255=3\cdot 85$. One lies across the middle of the whole floor, four across the middles of the quarters, and sixteen across the middles of the four by four floors. That is $21$. The other $64$ fill the small blocks of four squares. **2.** Match: $1=1^2$. Hand: suppose $1+3+\dots+(2n-1)=n^2$. The next odd number is $2n+1$, and $n^2+2n+1=(n+1)^2$. On the floor these are $n$ tiles on one side, $n$ on the other, and one for the corner. **3.** At the first step, from one person to two. The proof needs somebody who is in both groups and carries the hat across. With three or more people there is such a person. With two, the groups are "only the first" and "only the second", and nobody is in both. All the later hands work, but the one from $1$ to $2$ does not.
-:::
-
-## Where the story is not quite true
-
-The tile layer works in wet sand, and there one can turn an elbow round. With mortar Ixvern would have got a different answer. She was also lucky with her landing. Eight can be halved, and halved, and halved again. If the landing had seven squares on each side, this way would not even begin. That does not mean that there is no way. It only means that this proof says nothing about it. And there are other good floors for the same lamp. The proof finds one, and one is enough.
-
-## On the landing
-
-The foot of the lamp went into the hole. They pulled out the long rod with the key, right to the edge of the landing. There a small brass hand had been waiting since last night, stretched out as far as it would go.
-
-*Tack.*
-
-"Good," said all four of them.
-
-It was a bigger light than on the stairs, and it lay on the new floor, on twenty-one elbows. The tile layer looked at them for some time. Then she drew the second pencil out of her right ear.
-
-"In spring I've got the big landing, further up," she said to Alice. "Sixteen by sixteen. Write it down for me, how it goes. But short. I read on my knees."
-
-Alice wrote it on the back of the delivery note.
-
-::: verse
-| Somebody tells you the place for the light.
-| Go to the middle, an elbow held tight:
-| three of the quarters each give it a square,
-| not the one quarter whose lamp will be there.
-| Now there is one square gone from each of the four.
-| Do with each quarter what you did before.
-| Four squares with one gone? Then there's not much to say:
-| one elbow goes in, and you call it a day.
-:::
-
-"It doesn't say how big the floor is," said the tile layer.
-
-"No," said Alice. "It doesn't."
-
-*Tack*, it went above them, and *tack*. The light had left the landing and was going up between the first houses, for from here on people lived beside the stairs. On the snow of the next step there were paw prints again. They ran after it, Oliver in front. But when they came round the corner of the first house, the light stood still.
-
-There was the next lamp. She was dark, and beside her glass, where the brass hand should have been, were only two small holes for the screws.
-
-![Figure 4. The landing is lit, and the light goes on to the first house.](figs/4-houses.svg)
-
-A man in slippers sat in the open door with a matchbox on his knees.
-
-"I light her myself," he said. "When there's a letter." He looked at Oliver's empty hands. "Is there a letter?"
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was it? · The man with the squares**
-
-Solomon Golomb was born in Baltimore in 1932. He liked puzzles, and one of them was about dominoes on a checkerboard. A domino is two squares side by side. What if one takes three, or four, or five? He called such pieces polyominoes, and in November 1953 he gave a talk about them at the Harvard Mathematics Club. Later he said that from then on he was "irrevocably committed to their care and feeding". The pieces of four squares inspired the computer game Tetris. His main work was about sequences of zeros and ones, and with their help radar could measure the distance to Venus.
-
-*Source: Stephen Wolfram, Solomon Golomb, 1932 to 2016, 25 May 2016, writings.stephenwolfram.com.*
-:::
-
-::: card
-**In their own words · The bigger plan**
-
-George Pólya wrote a book about how one finds a proof. Four publishers were asked before one took it in English, and then more than a million copies were sold. In *How to Solve It* he gives a name to what Alice did: the inventor's paradox. "The more ambitious plan may have more chances of success", he writes, and he adds a condition, "provided it is not based on a mere pretension but on some vision of the things beyond those immediately present". So it does not help to claim more only because it sounds better. One must have seen what the bigger claim is good for.
-
-*Source: G. Pólya, How to Solve It, quoted by Alexander Bogomolny, Inventor's Paradox, cut-the-knot.org; the publishers and copies: MacTutor, George Pólya.*
-:::
-
-::: links
-**Next tale:** 7.3, *Stamps of Four and Five*. The next lamps have no hands. The people light them, but only when a letter comes, and a letter costs something.
-
-**Look back:** 7.1, *The First Lamp and the Next*, for the match and the hand. This time the lamps are floors, and each one is four times as big as the one before.
-
-**A postcard from the station D12** (Algorithms): *"Dear Alice, we cut each big order into four small ones and do those first. It works well. Only my youngest son cut the smallest order into four as well, and he is still cutting. Edmund & Sons, Branch Branch."*
-
-**In the Math3 Handbook:** F1, section 7.2, proposition `prop:ind-tromino`, figure `fig:tromino-tiling`, examples `ex:ind-divisibility` and `ex:ind-odd-sum`, and pitfall `pit:ind-horses`. There you also find the sum $1+2+\dots+n$, `prop:gauss-sum`.
-:::
+*Source: Stephen Wolfram, "Solomon Golomb (1932-2016)", 25 May 2016, writings.stephenwolfram.com.*
