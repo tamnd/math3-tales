@@ -1,47 +1,58 @@
-"""Every number and every claim of F1 7.3 that a reader can check."""
-from functools import cache
-from itertools import combinations
+"""The numbers of tale 7.3. The names are for figs.py; run this file to test all of them."""
 
 
-def ways(n, a=4, b=5): return [(x, (n-a*x)//b) for x in range(n//a+1) if (n-a*x) % b == 0]
+def pay(n):
+    """All ways (fours, fives) to pay n with stamps of four and of five."""
+    return [(a, (n - 4 * a) // 5) for a in range(n // 4 + 1) if (n - 4 * a) % 5 == 0]
 
 
-def lit(start, last, reach=4):
-    """The doors up to last that get a letter, if some doors have one and each letter goes on reach doors further."""
-    on = set(start)
-    for n in range(1, last+1):
-        if n in on: on.add(n+reach)
-    return sorted(n for n in on if n <= last)
+NEVER = [n for n in range(1, 100) if not pay(n)]
+START = 12
 
 
-@cache
-def breaks(w, h):
-    """The possible numbers of breaks for a bar of w by h squares."""
-    if w*h == 1: return {0}
-    parts = [((k, h), (w-k, h)) for k in range(1, w)]+[((w, k), (w, h-k)) for k in range(1, h)]
-    return {1+p+q for a, b in parts for p in breaks(*a) for q in breaks(*b)}
+def burn(lit, reach, last):
+    """The lamps that burn if those in lit are lit by hand and each arm lights the lamp `reach` steps on."""
+    on = set(lit)
+    for n in range(last + 1):
+        if n - reach in on:
+            on.add(n)
+    return sorted(x for x in on if x <= last)
+
+
+def prime(n):
+    return n > 1 and all(n % d for d in range(2, n))
+
+
+def swap(a, b):
+    """Oliver's step from k to k + 1."""
+    return (a - 1, b + 1) if a else (a + 4, b - 3)
 
 
 if __name__ == '__main__':
-    assert [n for n in range(1, 500) if not ways(n)] == [1, 2, 3, 6, 7, 11]                  # the doors that one has to shout to
-    assert [n for n in range(1, 12) if ways(n)] == [4, 5, 8, 9, 10]
-    assert [ways(n) for n in (12, 13, 14, 15, 16)] == [[(3, 0)], [(2, 1)], [(1, 2)], [(0, 3)], [(4, 0)]]
-    assert (8, 9, 10) == (4+4, 4+5, 5+5) and 11-4 == 7 and 11-5 == 6
-    # the evening of Oliver: every fourth door
-    assert lit([12], 27) == [12, 16, 20, 24] and lit([12, 13, 14, 15], 200) == list(range(12, 201))
-    # door 87 of the postmistress
-    assert 87-4*18 == 15 and 18+3 == 21 and 4*18+5*3 == 87
-    # the chocolate: 24 squares and always 23 breaks
-    assert breaks(6, 4) == {23} and all(breaks(w, h) == {w*h-1} for w in range(1, 7) for h in range(1, 7))
-    # puzzles
-    assert [n for n in range(1, 300) if not ways(n, 3, 5)] == [1, 2, 4, 7] and (8, 9, 10) == (3+5, 3*3, 5+5) and lit([8, 9, 10], 100, 3) == list(range(8, 101))
-    assert 4*4 == 5*3+1 and all(b >= 3 for n in range(12, 300) for a, b in ways(n) if a == 0)
-    assert 60 == 2*30 == 2*2*15 == 2*2*3*5
-    # the cards
-    assert max(n for n in range(1, 2000) if not ways(n, 5, 17)) == 63 == 5*17-5-17
-    nug = {6*a+9*b+20*c for a in range(40) for b in range(30) for c in range(14)}
-    assert max(n for n in range(1, 200) if n not in nug) == 43 and all(n in nug for n in range(44, 50))
-    # the play: four letters by hand are enough for each door that can be reached
-    reach = [n for n in range(1, 25) if ways(n)]
-    assert lit([4, 5, 10, 15], 24) == reach
-    assert not any(lit(c, 24) == reach for c in combinations(reach, 3))
+    assert NEVER == [1, 2, 3, 6, 7, 11]
+    assert pay(23) == [(2, 3)] and pay(12) == [(3, 0)] and pay(13) == [(2, 1)] and pay(14) == [(1, 2)]
+    assert pay(15) == [(0, 3)] and pay(16) == [(4, 0)] and pay(17) == [(3, 1)]
+    assert pay(4) == [(1, 0)] and pay(5) == [(0, 1)] and pay(8) == [(2, 0)] and pay(9) == [(1, 1)] and pay(10) == [(0, 2)]
+    assert pay(18) == [(2, 2)] and pay(19) == [(1, 3)] and pay(20) == [(0, 4), (5, 0)]
+    assert burn([12], 4, 30) == [12, 16, 20, 24, 28] and burn([12, 13, 14, 15], 4, 30) == list(range(12, 31))
+    assert burn([8, 9, 10], 4, 15) == [8, 9, 10, 12, 13, 14]
+    k = (3, 0)
+    for n in range(12, 1000):
+        assert 4 * k[0] + 5 * k[1] == n and min(k) >= 0
+        assert k[0] or k[1] >= 3
+        k = swap(*k)
+    x = 12
+    way = [(3, 0)]
+    for _ in range(4):
+        way.append(swap(*way[-1]))
+    assert way == [(3, 0), (2, 1), (1, 2), (0, 3), (4, 0)]
+    assert 90 == 9 * 10 == 6 * 15 == 3 * 3 * 2 * 5 and prime(89) and 91 == 7 * 13 and all(prime(p) for p in (2, 3, 5, 7, 13))
+    # the largest amount that one cannot pay is ab - a - b in the two cases of the text
+    assert max(n for n in range(1, 400) if all((n - 5 * a) < 0 or (n - 5 * a) % 17 for a in range(n // 5 + 1))) == 63 == 5 * 17 - 5 - 17
+    assert 4 * 5 - 4 - 5 == 11
+    # sums of different powers of two
+    assert 13 == 8 + 4 + 1 and 22 == 16 + 4 + 2 and 100 == 64 + 32 + 4
+    # stamps of 3 and 7, question 1
+    can = [n for n in range(1, 60) if any((n - 3 * a) >= 0 and (n - 3 * a) % 7 == 0 for a in range(n // 3 + 1))]
+    assert [n for n in range(1, 60) if n not in can] == [1, 2, 4, 5, 8, 11] and 12 == 3 * 4 and 13 == 3 * 2 + 7 and 14 == 2 * 7
+    print('ok')

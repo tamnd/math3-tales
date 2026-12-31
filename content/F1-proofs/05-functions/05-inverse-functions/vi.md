@@ -1,193 +1,164 @@
 ---
 title: Đường về của chiếc áo
+form: 2
+quote: "Tôi xin lại chiếc mũ, và được phát cho một căn phòng tối."
+by: "Một ông khách nhỏ người, bên quầy gửi áo"
 ---
 
-::: sofar
-**Chuyện đã qua.** Áo trong nhà hát treo theo quy tắc của người trông áo cũ. Từ chỗ ngồi tính ra cái móc: *Gấp đôi. Bên trái, bớt một.* Không móc nào chung, cũng không móc nào trống, vì chiếc áo nâu nhỏ không có chủ đang treo ở M24. Nhưng tối thứ Sáu có buổi tổng duyệt, và ông giám đốc vừa nảy ra một ý. Trong lúc bài hát cuối cùng vang lên, áo sẽ tự tìm về chỗ ngồi. "Các cháu chỉ việc đọc quy tắc từ đằng sau thôi," ông nói.
+Khi bài hát cuối cùng dứt, khách ùa xuống cầu thang cùng một lúc, ai cũng muốn lấy áo trước người khác. Ông Loxenn vẫn đón họ theo đúng một kiểu. Ông không đợi ai hỏi. Ông đi dọc thanh treo dài, gỡ lần lượt từng chiếc áo khỏi móc và gọi to số tấm vé của chủ áo.
+
+Tối thứ Sáu, Oliver đi theo sau lắng nghe. "Mười chín!" ông gọi ở móc 37, và một bà cầm vé 19 bước tới. Trong tay ông chẳng có danh sách nào. Quy tắc lúc treo áo là vé $n$ về móc $2n-1$: nhân đôi, rồi bớt một. Quy tắc ấy dẫn từ vé tới móc. Ông Loxenn thì đi ngược lại, mà đi nhanh.
+
+Có phải quy tắc nào cũng đi ngược được như thế không?
+
+## Bước cuối gỡ trước
+
+Oliver được phép thử. Cậu đứng trước móc 37 và nghĩ: lúc treo là "nhân đôi, rồi bớt một", vậy lúc lấy là "chia đôi, rồi thêm một". Nửa của 37 là 18,5, thêm một thành 19,5. Cậu dõng dạc gọi vé số mười chín rưỡi, và chẳng ai bước tới.
+
+Hai bước của cậu đều đúng, chỉ thứ tự là sai. Khi treo áo, bớt một là bước làm **sau cùng**. Bước ấy nằm trên cùng, nên phải gỡ ra trước. Thêm một: 38. Rồi chia đôi: 19.
+
+![Hình 1. Ở trên là đường đi, ở dưới là đường về. Bước cuối của đường đi là bước đầu của đường về.](figs/01-vi.svg)
+
+| Móc | Chia đôi, rồi thêm một | Thêm một, rồi chia đôi | Vé |
+|---:|---:|---:|---:|
+| 5 | 3,5 | $\frac62=3$ | 3 |
+| 37 | 19,5 | $\frac{38}2=19$ | 19 |
+| 239 | 120,5 | $\frac{240}2=120$ | 120 |
+
+Với giày và tất thì ai cũng biết điều này. Buổi sáng, tất xỏ trước giày. Buổi tối, giày cởi trước tất. Người nào từng thử giữ nguyên thứ tự buổi sáng thì hiểu ngay vì sao.
+
+Viết bằng ký hiệu, ta tìm số $n$ sao cho $2n-1=h$ và giải ra: $2n=h+1$, nên $n=\frac{h+1}2$. Một quy tắc dẫn về như vậy được gọi là **hàm ngược**. Muốn chắc chắn, ta đi thử cả hai vòng. Từ vé tới móc rồi trở về: $\frac{(2n-1)+1}2=n$. Từ móc tới vé rồi trở về: $2\cdot\frac{h+1}2-1=h$. Vòng nào cũng về đúng chỗ xuất phát, với mỗi vé từ 1 đến 120 và mỗi móc lẻ từ 1 đến 239. Ở đây ta chỉ tính móc lẻ, vì móc chẵn để treo ô.
+
+## Những chiếc mũ
+
+Trong lúc áo lần lượt ra về, Oliver tìm một việc cho riêng mình, và cậu thấy mấy chiếc mũ. Có năm chiếc để trên quầy. Muốn giúp một tay, cậu xếp mũ theo màu. Cậu có bốn ngăn kệ: đen, nâu, xám và trắng. Mỗi chiếc mũ được đúng một ngăn, nên đây là một hàm, và trông rất đẹp mắt.
+
+Rồi một ông khách nhỏ người đến xin lại mũ, chiếc mũ màu đen. Oliver ra ngăn đen, và đường về của cậu dừng ở đó, vì trong ngăn có ba chiếc. Cậu lấy chiếc đầu tiên. Chiếc mũ tụt qua tai, qua mắt, xuống tận cằm ông khách, và từ bên trong ông nhận xét rằng hôm nay trời tối sớm. Còn ông khách cao lớn đứng cạnh thì được trao chiếc nhỏ nhất trong ba chiếc.
+
+![Hình 2. Năm chiếc mũ trên bốn ngăn kệ. Ngăn đen có ba chiếc, còn ngăn trắng không có chiếc nào.](figs/02-vi.svg)
+
+::: {.verse}
+**Ông nhỏ và chiếc mũ to**
+
+| Có ông thấp bé đến xin:
+| "Mũ đen cháu nhé, cháu nhìn giúp cho!"
+| Ngăn đen ba mũ nhỏ to,
+| trao nhầm chiếc lớn, tối mò như đêm.
+
+| Ông cao, chiếc nhỏ nằm êm
+| như hòn sỏi đặt trên thềm nhà ai.
 :::
 
-Chiều thứ Sáu, người chơi vĩ cầm thứ hai đặt một chiếc áo xuống giữa hai cái ghế.
+Sai ở đâu vậy? Lần này thứ tự không có lỗi, vì chỉ có một bước. Ngăn kệ chỉ biết màu, không biết cỡ mũ, cũng không biết chủ mũ là ai. Những điều ấy đã mất ngay khi ba chiếc mũ được xếp chung một ngăn, và khéo đến mấy cũng không lấy lại được.
 
-Anh đặt rất cẩn thận. Chiếc áo vốn treo ở móc K21, còn bây giờ nó nằm ở hàng K bên trái, một nửa trên ghế 11, một nửa trên ghế 12. Nằm cạnh nó là chiếc áo ở móc K19, vắt qua khe giữa ghế 10 và ghế 11. Suốt cả hàng, chiếc áo nào cũng vắt qua một cái khe, như những người không biết nên chọn bên nào. Chiếc cuối cùng thì vắt lên tay ghế sát tường, vì sau ghế 12 chẳng còn gì nữa.
+Ngăn trắng thì hỏng kiểu khác. Nếu có người hỏi mũ nào thuộc ngăn ấy, ta chẳng có gì để trả lời.
 
-"Tính ra mười một rưỡi," người chơi vĩ cầm thứ hai nói. "Anh tính ba lần rồi."
+| Lỗi | Câu hỏi | Trả lời được gì | Quy tắc đã làm mất gì |
+|---|---|---|---|
+| ngăn chung | mũ ở đây của ai? | quá nhiều câu trả lời | chiếc nào trong ba chiếc |
+| ngăn trống | mũ ở đây của ai? | không có câu trả lời | không mất gì: ta đang hỏi một thứ chưa hề có |
 
-Anh đến giúp, vì trong bài hát cuối cùng bè vĩ cầm thứ hai không có việc gì. Bốn người lo ba trăm mười một chiếc áo: Oliver, Alice, người chơi vĩ cầm thứ hai, và cô Vernaxa, người đi rất nhanh. Bài hát cuối có mười bốn khổ, và cứ mỗi khổ người anh hùng lại chết thêm một chút. Khi anh ta chết hẳn thì áo phải có mặt đủ. Thế nên họ tập trước với một dãy móc.
+## Không móc nào chung, không móc nào trống
 
-![Hình 1. Hàng K bên trái, chiều thứ Sáu.](figs/1-gaps.svg)
+Alice đặt hai chuyện cạnh nhau: áo của ông Loxenn thì có đường về, còn mũ của Oliver thì không. Ở mục 5.4 có hai điều ước, không móc nào chung và không móc nào trống. Lúc ấy chúng chỉ là điều ước cho đẹp. Bây giờ mới thấy chúng dùng để làm gì.
 
-"Bên phải thì ổn," người chơi vĩ cầm thứ hai nói. "K14, một nửa là bảy, ghế phải số bảy. Chỉ có bên trái là không ưa anh thôi."
+Giả sử cả hai điều đều đúng. Khi đó mỗi cái móc có đúng một chiếc áo. Câu hỏi "áo nào treo ở đây?" có đúng một câu trả lời cho mỗi móc, và một hàm chỉ cần có thế. Hàm này dẫn về, và cả hai vòng đều kết thúc ở chỗ xuất phát.
 
-"Sao anh biết là bên nào?" Oliver hỏi.
+Bây giờ xét chiều ngược lại. Giả sử có người biết một đường về mà cả hai vòng đều đúng. Có thể có hai chiếc áo chung một móc không? Đường về bắt đầu từ cái móc và chỉ trả lại một chiếc áo. Cả hai chiếc khi về đều hóa thành chiếc ấy, nên với một trong hai chiếc thì vòng đi về đã sai. Có thể có móc trống không? Đường về đưa móc ấy tới một chiếc áo nào đó, và chiếc áo này phải dẫn trở lại đúng cái móc. Vậy là ở đó có áo treo.
 
-"Lẻ là trái, chẵn là phải. Anh đâu có ngốc." Anh chỉ lên tường. "Ở kia viết *gấp đôi*, rồi *bên trái, bớt một*. Anh phải đi ngược lại. Vậy thì *một nửa*, rồi *bên trái, thêm một*. Hai mươi mốt. Một nửa là mười rưỡi. Thêm một là mười một rưỡi."
+Thế nên một quy tắc đọc ngược được khi không móc nào chung và không móc nào trống, và chỉ khi đó mà thôi.
 
-Nghe thì đúng quá. Bà Fovenna làm việc gì, anh làm ngược lại việc ấy. Thế mà trên đời này không nhà hát nào có chiếc ghế số mười một rưỡi. Anh sai ở đâu nhỉ?
+![Hình 3. Nếu hai chiếc áo chung một móc thì một chiếc về nhà thành chiếc kia. Nếu một móc trống thì đường về của móc ấy kết thúc ở móc khác.](figs/03-vi.svg)
 
-## Khăn, hộp và dây
+Lại nữa, không bao giờ có hơn một đường về. Nếu hai người giữ áo đều biết đường về đúng, hãy đưa họ đến cùng một cái móc. Ở đó có đúng một chiếc áo, và cả hai đều phải gọi tên chiếc áo ấy.
 
-Alice cũng không tìm ra ngay. Cô bé ngồi ở ghế K trái 10, trên lòng là áo lông của ai đó, và nhìn mẩu giấy trong túi áo. *K trái 11.* Vậy ban đầu là mười một, mười một thành hai mươi hai, hai mươi hai thành hai mươi mốt. Và từ hai mươi mốt thì phải tìm đường về.
+## Một nửa đường về
 
-"Bây giờ anh phải đi chơi đàn đã," người chơi vĩ cầm thứ hai nói. "Chỉ khúc mở màn thôi. Anh quay lại ngay." Rồi anh đặt hộp đàn lên đùi và tháo dây.
+Ông Loxenn đã gỡ được chiếc mũ khỏi đầu ông khách. Ông bảo rằng quy tắc hỏng vẫn dùng được, miễn là ta biết vòng nào trong hai vòng đi về còn đúng.
 
-Anh tháo dây. Anh mở hộp. Anh lấy cây vĩ cầm ra và cởi tấm khăn bọc nó.
+Xét một thanh treo có móc trống mà không có móc chung. Ở đây vẫn cứu được đường về của áo. Mỗi móc có áo thì trả về chiếc áo ấy. Móc trống cũng phải trả lời, vì đường về là một hàm, mà hàm thì phải có câu trả lời cho mọi móc. Vậy cứ để móc ấy trả về một chiếc áo tùy ý, chẳng hạn chiếc màu đỏ. Câu trả lời ấy chẳng hại gì, vì không chiếc áo nào dẫn tới móc đó. Chỉ cần có ít nhất một chiếc áo, nếu không thì lấy gì mà trả.
 
-"Khoan đã!" Alice nói. "Lúc cất đàn anh làm thế nào ạ?"
+Bây giờ xét một cái kệ không có ngăn trống, nhưng có ngăn chứa nhiều mũ. Ở đây vẫn cứu được đường về của ngăn. Với mỗi ngăn, ta chọn một chiếc mũ, chọn một lần rồi giữ nguyên. Đi từ ngăn tới chiếc mũ được chọn rồi trở lại, ta về đúng ngăn cũ. Những chiếc mũ không được chọn thì không về được.
 
-"Thì như mọi người cất đàn thôi. Bọc khăn, bỏ vào hộp, buộc dây."
+| Lỗi của quy tắc | Cách cứu | Vòng đúng | Vòng sai |
+|---|---|---|---|
+| có móc trống, không có móc chung | cho móc trống trả về một chiếc áo tùy ý | áo, móc, áo | móc, áo, móc |
+| có ngăn chung, không có ngăn trống | chọn cho mỗi ngăn một chiếc mũ | ngăn, mũ, ngăn | mũ, ngăn, mũ |
 
-"Khăn trước, rồi hộp, rồi dây. Thế mà vừa rồi anh tháo dây trước."
+![Hình 4. Hai cách cứu. Bên trái, móc 3 trống trả về một chiếc áo tùy ý, ở đây là áo đỏ, và cả hai chiếc áo vẫn về được nhà. Bên phải, ta chọn một chiếc mũ cho ngăn.](figs/04-vi.svg)
 
-"Chứ sao nữa!" người chơi vĩ cầm thứ hai nói. "Anh làm sao cởi khăn xuyên qua nắp hộp được?" Anh cười. Rồi anh thôi cười, và anh nhìn chiếc áo đang nằm giữa hai cái ghế.
+"Chọn cho mỗi ngăn một chiếc mũ" nghe vô hại, và với bốn ngăn thì vô hại thật. Nhưng với vô số ngăn mà không có quy tắc chọn nào thì điều đó không suy ra được từ những quy tắc cơ bản khác về tập hợp. Người ta phải thêm vào thành một quy tắc riêng, gọi là **tiên đề chọn**. Ở đây ta tạm tin điều này.
 
-Việc nào làm sau cùng thì phải gỡ ra trước tiên. "Bớt một" là việc làm sau cùng. Vậy thêm một trước, rồi mới lấy một nửa. Hai mươi mốt, hai mươi hai, mười một.
+## Bình phương và căn bậc hai
 
-![Hình 2. Đường đi và đường về. Lúc về, bước cuối cùng lại đến trước.](figs/2-violin.svg)
+Giáo sư Abel viết $\sqrt{(-3)^2}$ vào mặt sau tấm vé và hỏi căn bậc hai có phải là đường về của phép bình phương không. Oliver tin là phải. Bình phương được 9, căn của 9 là 3. Âm ba đi vào mà ba đi ra.
 
-Họ thử với K5. Thêm một là sáu, một nửa là ba. Mẩu giấy trong túi ghi *K trái 3*. Họ thử với cả mười hai cái móc lẻ của dãy, và lần nào mẩu giấy cũng nói đúng như phép tính. "Chẳng cần phải tin nữa," Oliver nói. "Trong túi có viết sẵn rồi."
+Đến lúc này thì cậu hiểu vì sao. Hai số $-3$ và $3$ có chung giá trị 9. Trên mọi số thực, phép bình phương không đọc ngược được. Nếu ở cả hai phía ta chỉ nhận các số từ 0 trở lên thì không còn giá trị chung, cũng không còn giá trị nào bị bỏ sót, và căn bậc hai là hàm ngược.
 
-Ở hàng ghế sau lưng họ, có ai đó cắn hạt dẻ. Đó là giáo sư. Ông đã mua hẳn một túi, vì đây là nhà hát. "Từ ghế ra móc, rồi về đúng chiếc ghế ấy," ông nói. "Từ móc ra ghế, rồi về đúng cái móc ấy. Nếu cả hai đều đúng thì người ta gọi nó là *hàm ngược*. À mà có lần ông bỏ quên đôi găng tay trên tàu điện. Đấy cũng là một hàm số." Không ai biết nên trả lời thế nào.
+![Hình 5. Phép bình phương từ 0 trở lên và hàm ngược của nó, căn bậc hai. Mỗi điểm (a, b) của đường này ứng với điểm (b, a) của đường kia, ở phía bên kia nét đứt.](figs/05-vi.svg)
 
-## Mười bốn khổ hát
+Trên hình vẽ, đường về là một tấm gương. Nếu $a$ dẫn tới $b$ thì $b$ dẫn về $a$, nên điểm $(a,b)$ trở thành $(b,a)$. Hai số đổi chỗ cho nhau, và bức hình được gập theo đường thẳng $y=x$.
 
-Buổi tối, mọi việc đều trôi chảy.
+Người đọc nhiệt kế của nước khác cũng phải đi ngược. Từ độ C sang độ F, ta nhân với 1,8 rồi cộng 32. Vậy gặp 68 độ F thì trước hết bớt 32, còn 36, rồi chia cho 1,8. Được 20 độ C, một buổi tối dễ chịu. Còn bức ảnh bị thu nhỏ bằng cách bỏ bớt chi tiết thì giống ngăn kệ màu đen. Hai bức ảnh khác nhau một chút có thể cho cùng một tệp nhỏ, và khi ấy không chương trình nào biết ban đầu là bức nào.
 
-Trong khán phòng chỉ có ba mươi người, là gia đình của dàn hợp xướng. Họ vẫn mặc nguyên áo khoác, vì chẳng còn móc nào trống cho họ. Họ ngồi rải rác mỗi người một nơi. Khi bài hát cuối cùng cất lên, họ nghe có tiếng bước chân trong bóng tối, rồi một vật gì ấm ấm được đặt lên chiếc ghế bên cạnh, rồi lên chiếc ghế bên cạnh nữa. Hết ghế này đến ghế khác, áo ngồi vào chỗ. Có mùi len, và mùi của mùa đông năm ngoái. Đến khổ thứ chín, bà cô của một anh ca sĩ nhận được trên lòng một chiếc áo lông lạ, và bà giữ luôn ở đó. Đến khổ thứ mười bốn, người anh hùng chết hẳn, Oliver đặt chiếc áo cuối cùng xuống ghế A trái 1, và đèn bật sáng.
+## Con đường đã đi
 
-Ba trăm mười một chiếc áo ngồi trong nhà hát, chiếc nào ghế nấy.
+![Hình 6. Cách tìm đường về, và khi nào thì có đường về.](figs/06-vi.svg)
 
-Alice cầm đèn đi dọc các hàng ghế và so từng mẩu giấy. Cô bé không tìm thấy một mẩu nào sai. Trong phòng gửi áo chỉ còn lại đúng một chiếc, ở M24. Không ai mang nó đi đâu cả, và chẳng hiểu sao cũng không ai nói gì về chuyện ấy.
+::: {.verse}
+**Đường về**
 
-"Đấy! Các cháu thấy chưa!" ông giám đốc reo lên. "Cái gì cũng đọc ngược được!" Ông vui đến nỗi chiếc khăn quàng chui cả vào miệng. "Bây giờ thì lại đây xem mũ!"
+| Sáng ra tất trước giày sau,
+| tối về đảo lại: giày đầu, tất theo.
+| Móc nào đúng một áo treo,
+| đường về mở sẵn, vèo vèo là xong.
 
-## Mười một chiếc mũ
+| Móc chung hai áo thì không,
+| móc đâu còn nhớ áo ông nào rồi.
+:::
 
-Chuyện mũ là ý riêng của ông giám đốc.
-
-Trong khán phòng không ai được đội mũ, kẻo người ngồi sau không trông thấy gì. Vì vậy ba mươi người đã gửi mũ ở quầy. Móc thì không còn cái nào trống, thế là ông giám đốc tự tay đóng một cái giá có năm móc, và một trong năm cái ấy còn thẳng nữa. Ông cũng tự nghĩ ra quy tắc, và ông không hỏi ai cả. Quy tắc là cỡ mũ. Mũ cỡ 1 treo ở móc 1, mũ cỡ 2 treo ở móc 2, cứ thế cho đến 5.
-
-Đó là một quy tắc tốt. Không thể nào treo sai được. Đứa trẻ nào cũng có thể cầm một chiếc mũ lên, nhìn vào bên trong rồi treo đúng móc. Mà trông lại gọn gàng nữa.
-
-Bây giờ ba mươi người đứng trước quầy. Đã mười giờ rưỡi, và chuyến tàu điện cuối cùng chạy lúc mười giờ bốn mươi.
-
-"Cỡ mấy?" ông giám đốc hỏi.
-
-"Cỡ ba," một người phụ nữ nói.
-
-"Cỡ ba!" Ông giám đốc lấy một chiếc mũ ở móc 3 đưa cho người ấy. Chiếc mũ màu xám, và nó đội vừa. "Cỡ mấy? Bốn! Cỡ mấy? Ba! Các cháu thấy có nhanh không?" Ông phát mũ như phát bánh mì. Mọi người đội mũ lên rồi chạy, và ông vẫy tay theo.
-
-Alice nhìn cái giá. Lúc nãy có bốn chiếc mũ ở móc 1, bảy chiếc ở móc 2, mười một chiếc ở móc 3, sáu chiếc ở móc 4 và hai chiếc ở móc 5. Cô bé nghĩ đến số hai mươi mốt, và nghĩ rằng chỉ có đúng một chiếc ghế cho nó. Rồi cô bé nghĩ: móc 3. Cô bé nghĩ ngược từ đằng sau. "Dừng lại ạ," cô bé nói, nhưng nói không đủ to.
-
-![Hình 3. Cái giá của ông giám đốc, lúc mười giờ rưỡi.](figs/3-hats.svg)
-
-Có một ông cụ đứng trước quầy, tay cầm một chiếc mũ xám. Cụ xoay nó mãi.
-
-"Cái này không phải của tôi," cụ nói. "Mũ của tôi cũng màu xám. Nhưng trên dải băng có cài một chiếc lông chim giẻ cùi. Nhỏ thôi, màu xanh lam. Vợ tôi nhặt được, vào mùa hè cuối cùng mà chúng tôi..." Cụ lại nhìn vào trong mũ, như thể chiếc lông chim có thể đã tuột vào đó.
-
-"Nhưng nó đúng cỡ ba mà," ông giám đốc nói. Giọng ông bỗng nhỏ hẳn đi.
-
-Trên móc 3 còn treo ba chiếc mũ. Họ lấy cả xuống. Họ soi từng chiếc dưới đèn, và không chiếc nào có lông chim. Bảy người đã ra về với một chiếc mũ xám cỡ 3, và chuyến tàu điện đã chở họ đi rồi. Họ cũng sẽ chẳng nhận ra đâu, vì mũ đội vừa mà.
-
-"Không tính ra được à?" ông giám đốc hỏi. "Các cháu vừa tính cho ba trăm mười một chiếc áo cơ mà!"
-
-"Ở móc 21 chỉ có một chiếc áo," Alice nói. "Ở móc 3 có mười một chiếc mũ. Nếu biết cái móc, cháu chỉ biết đó là một trong mười một người. Phần còn lại không *nằm* trong đó nữa ạ." Cô bé nhìn xuống sàn. "Lẽ ra chúng cháu có thể bỏ vào mỗi chiếc mũ một mẩu giấy. Chỉ mất năm phút thôi."
-
-"Em có biết đâu," Oliver nói.
-
-"Em đã trông thấy cái giá rồi," Alice nói.
-
-Ông cụ đội chiếc mũ lạ lên đầu. "Vừa lắm," cụ nói với chúng bằng giọng hiền lành, và đó là điều buồn nhất trong cả buổi tối. Rồi cụ ra về, đi bộ.
-
-![Hình 4. Mười giờ bốn mươi.](figs/4-street.svg)
+Nửa đêm, áo đã về hết, và ông khách nhỏ người cũng có mũ, vì ông đã đội thử cả ba chiếc. Thanh treo dài trống trơn, 240 cái móc từ cửa ra vào đến bếp lò. Ông Loxenn cầm khăn lau dọc theo thanh, đến cái móc cuối cùng thì dừng. Ngày mai một bác thợ sẽ đến làm thanh treo mới cho tiền sảnh. Nếu một hàng móc không có cái cuối cùng thì sao nhỉ?
 
 ## Bí mật toán học
 
-Cho hàm số $f\colon A\to B$. Hàm số $g\colon B\to A$ là **hàm ngược** của $f$ nếu nó đưa ta trở về, dù ta xuất phát từ bên nào:
+Ký hiệu $f^{-1}$ có hai cách dùng, và ta phải nhìn xem đứng sau nó là gì. Với một tập hợp, $f^{-1}(T)$ là tạo ảnh ở mục 5.2, và hàm nào cũng có. Với một phần tử, $f^{-1}(b)$ là giá trị của hàm ngược, và chỉ có khi $f$ là song ánh. Đó không bao giờ là phân số $\frac1{f(b)}$. Hàm $\mathrm{id}_A$ là hàm đồng nhất ở mục 5.3, để mỗi phần tử của $A$ đứng yên tại chỗ.
 
-$$g(f(a))=a\ \text{ với mọi }a\in A,\qquad f(g(b))=b\ \text{ với mọi }b\in B.$$
+> **Hàm ngược.** Cho $f:A\to B$. Hàm $g:B\to A$ là hàm ngược của $f$ nếu $g\circ f=\mathrm{id}_A$ và $f\circ g=\mathrm{id}_B$. Nói bằng lời: $g(f(a))=a$ với mọi $a\in A$, và $f(g(b))=b$ với mọi $b\in B$. Có nhiều nhất một hàm ngược, ký hiệu là $f^{-1}$.
+>
+> **Khi nào tồn tại.** Hàm $f$ có hàm ngược khi và chỉ khi $f$ là song ánh. Khi đó $f^{-1}(b)$ là phần tử $a\in A$ duy nhất có $f(a)=b$.
+>
+> **Nhiều nhất một.** Nếu $g$ và $k$ đều là hàm ngược của $f$ thì với mọi $b\in B$ ta có $g(b)=g(f(k(b)))=k(b)$. Bước đầu dùng $b=f(k(b))$, bước sau dùng việc $g$ gỡ $f$.
+>
+> **Thứ tự đảo lại.** Nếu $f:A\to B$ và $g:B\to C$ là song ánh thì $(g\circ f)^{-1}=f^{-1}\circ g^{-1}$.
+>
+> **Chỉ một phía.** Nếu có $g:B\to A$ với $g\circ f=\mathrm{id}_A$ thì $f$ là đơn ánh. Nếu có $k:B\to A$ với $f\circ k=\mathrm{id}_B$ thì $f$ là toàn ánh. Ngược lại, nếu $f$ là đơn ánh và $A$ khác rỗng thì có một hàm $g$ như thế. Nếu $f$ là toàn ánh thì có một hàm $k$ như thế. Khi $B$ vô hạn, khẳng định cuối này cần đến tiên đề chọn.
 
-Người ta viết hàm ấy là $f^{-1}$. Với một dãy móc, đường đi và đường về là thế này:
+## Sổ tay của Alice
 
-| | bên trái | bên phải |
-| --- | --- | --- |
-| đi: từ ghế $k$ đến móc | $2k-1$ | $2k$ |
-| về: từ móc $h$ đến ghế | $h$ lẻ: $\dfrac{h+1}{2}$ | $h$ chẵn: $\dfrac h2$ |
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Hàm ngược | Ông Loxenn đứng ở móc mà gọi số vé | Để đọc ngược một quy tắc |
+| Gỡ bước cuối trước | Giày và tất | Để quay lại sau nhiều bước |
+| Móc chung | Ba chiếc mũ đen trong một ngăn | Để thấy quy tắc đã làm mất điều gì |
+| Móc trống | Ngăn kệ màu trắng | Để thấy chỗ nào chưa có gì được treo |
+| Hai vòng đi về | Vé, móc, vé, và móc, vé, móc | Để kiểm tra một đường về |
 
-Nếu có nhiều bước thì bước cuối cùng được gỡ ra trước tiên:
+## Thử nghĩ xem
 
-$$(g\circ f)^{-1}=f^{-1}\circ g^{-1}.$$
+1. Hãy tìm hàm ngược của $f(x)=5-2x$ trên tập số thực và kiểm tra cả hai vòng.
+2. Một danh sách cho biết mỗi ngày trong năm là thứ mấy. Danh sách ấy có đọc ngược được không? Điều gì bị mất?
+3. Áo A treo ở móc 1, áo B treo ở móc 3, móc 2 trống. Có bao nhiêu đường về mà áo nào cũng về được nhà?
 
-Không phải hàm số nào cũng có đường về. Nếu hai vật có chung một giá trị thì ta không thể biết đó là vật nào. Ấy là móc 3. Còn nếu có một giá trị chẳng thuộc về ai, thì từ đó đường về không biết đi đâu. Vậy nên **một hàm số có hàm ngược đúng khi nó là song ánh**, tức là không móc nào chung và không móc nào trống. Hai người đàn ông hôm thứ Năm đã định sẵn chuyện của hôm thứ Sáu.
-
-Ta cũng có thể đổi phòng, như ở mục 5.4. Từ $\mathbb{R}$ đến $\mathbb{R}$ thì $x\mapsto x^2$ không có đường về. Từ $[0,\infty)$ đến $[0,\infty)$ thì có, và đường về ấy tên là $\sqrt{\phantom{x}}$. Vì thế $\sqrt{(-3)^2}=3$ chứ không phải $-3$. Dấu căn chưa từng nghe nói đến dấu trừ.
-
-Quy tắc của những chiếc mũ không phải là một hàm số tồi. Chiếc mũ nào treo ở đâu, nó nói được hết. Có điều nó chỉ giữ lại cỡ mũ mà quên mất người đội, và điều gì một quy tắc đã quên thì đọc ngược thế nào cũng không lấy lại được. Có $39\,916\,800$ cách trả mười một chiếc mũ cho mười một người, và chỉ một cách là đúng.
-
-::: {.play #undo-it}
-![](figs/play-still.svg)
-
-**Gỡ ra.** Ở hàng trên, một con số đã chạy qua các máy, và bạn chỉ thấy cái đi ra. Ở hàng dưới, bạn dựng đường về, từ phải sang trái. Có ba việc. Hãy nhìn kỹ việc thứ ba. Chơi trên giấy: bạn nghĩ thầm một số, làm với nó ba bước, rồi cho người kia biết ba bước ấy và kết quả.
+::: {.answers}
+**Lời giải.** 1. Từ $b=5-2x$ suy ra $2x=5-b$, nên $f^{-1}(b)=\frac{5-b}2$. Đi rồi về: $\frac{5-(5-2x)}2=x$. Về rồi đi: $5-2\cdot\frac{5-b}2=b$. 2. Không. Trong năm có hơn năm mươi ngày thứ Hai, và chữ "thứ Hai" không cho biết đó là ngày nào. Thứ bị mất là ngày tháng. Không thứ nào trong tuần bị trống, nên ta có thể chọn cho mỗi thứ một ngày và được một nửa đường về. 3. Hai. Móc 1 phải trả về A, móc 3 phải trả về B. Móc 2 thì tự do, trả về A hay B đều được.
 :::
 
-## Thử tại nhà: tháo từng nút
+## Ghi chú lịch sử
 
-Hãy viết ra năm việc bạn làm trước khi ra khỏi nhà, đúng theo thứ tự: tất, giày, áo khoác, khăn, găng tay, hay bất cứ thứ gì ở nhà bạn. Rồi viết đường về, từng bước một, và lúc về đến nhà thì thử xem có đúng không. Sau đó hãy tìm trong bếp một việc không có đường về nào cả, dù theo thứ tự nào. Bắt đầu từ quả trứng thì hay đấy.
+**Buổi chiều mọi mật khẩu hiện ra.** Năm 1966, ở Viện Công nghệ Massachusetts, một người quản trị sửa hai tệp của một chiếc máy tính lớn dùng chung trong cùng một lúc, và hai tệp bị lẫn vào nhau. Từ lúc đó, ai đăng nhập cũng được chào bằng danh sách mọi mật khẩu. Khi ấy là năm giờ chiều thứ Sáu. Một người dùng nhận ra và cố ý làm cho máy ngừng chạy, rồi mọi mật khẩu phải thay hết. Về sau người ta lưu mật khẩu dưới dạng đã biến đổi, theo một quy tắc đi xuôi thì nhanh mà chưa ai biết cách đi ngược. Khi có người gõ mật khẩu, máy dùng lại quy tắc ấy rồi so sánh. Mật khẩu yếu thì vẫn chưa an toàn, vì kẻ khác cũng có thể đem quy tắc ấy thử với mọi từ thông dụng rồi so sánh.
 
-## Câu đố
+*Nguồn: T. Van Vleck, "The IBM 7094 and CTSS", multicians.org.*
 
-1. Bạn nghĩ một số. Nhân nó với 3 rồi cộng 2. Có người được 20. Số ban đầu là số nào? Hãy viết đường về thành công thức.
-2. Cho $f(x)=5-2x$ với mọi số thực $x$. Tìm $f^{-1}(y)$, rồi thử lại theo cả hai chiều.
-3. Trong một lớp, mỗi bạn nhận một tấm thẻ ghi tháng sinh của mình. Có thể trả thẻ về đúng người mà không cần hỏi không? Khi nào thì được?
+**Ba chữ cái cho một viên gạch.** Tế bào sống đọc bản thiết kế của mình theo từng nhóm ba chữ cái, gọi là bộ ba mã hóa. Có 64 bộ ba. Ba bộ là dấu dừng, còn 61 bộ gọi tên các axit amin, những viên gạch xây nên protein. Nhưng axit amin thì chỉ có 20 loại. Vậy đây là một hàm có nhiều móc chung: từ bộ ba luôn tìm được axit amin, còn từ axit amin thì nhiều khi không biết đã là bộ ba nào. Năm 1956, Francis Crick ghi trong sổ tay về protein và thông tin: "Một khi thông tin đã vào trong protein thì không ra lại được nữa."
 
-::: answers
-**1.** $6$. Đường về là $\dfrac{y-2}{3}$: bớt 2 trước, rồi mới chia cho 3. **2.** $f^{-1}(y)=\dfrac{5-y}{2}$. Vì $5-(5-2x)=2x$, và một nửa của nó là $x$. Theo chiều kia thì $5-2\cdot\dfrac{5-y}{2}=y$. **3.** Được đúng khi không có hai bạn nào sinh cùng tháng. Từ 13 bạn trở lên thì không bao giờ được.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Phòng gửi đồ thật làm đơn giản hơn: một con số trên mũ, và đúng con số ấy trong tay bạn. Đó chính là mẩu giấy của Alice, và nó biến quy tắc cỡ mũ thành một quy tắc đọc ngược được. Truyện còn bỏ qua một điều nữa. Với mỗi cái móc trong năm cái, ta có thể *chọn* lấy một chiếc mũ, và thế là có một đường về đúng với những cái móc, tuy không đúng với những con người. Khi có vô hạn móc thì việc có được chọn vô hạn lần hay không là một câu hỏi nghiêm túc. Các nhà toán học có hẳn một quy tắc riêng cho việc ấy, gọi là tiên đề chọn.
-
-## Trên bến tàu
-
-Trời mưa lất phất khi họ trở về tàu. Oliver kẹp dưới nách cái giá của ông giám đốc. Chính ông giám đốc đã gỡ nó khỏi tường. Ông định ném nó xuống cảng, rồi lại không ném nổi.
-
-::: verse
-| Khăn trong, hộp giữa, dây quanh,
-| muốn đàn phải tháo dây nhanh, hộp sau.
-| Còn mười một mũ giống nhau
-| theo mười một kẻ lạ đầu về đêm.
-:::
-
-"Biết đâu có người mang trả lại," Oliver nói. "Chiếc có lông chim ấy."
-
-"Ngày mai họ mang *ô* đến," ông giám đốc nói. Ông đứng dưới ngọn đèn cuối cùng và chìa bàn tay ra ngoài mưa. "Ba trăm mười hai cái ô! Tôi để ba trăm mười hai cái ô vào đâu bây giờ?" Không ai trả lời được. "Tôi cần thêm móc," ông nói. "Và cần số. Số cho ra số, hết cái này đến cái kia, không chữ cái, không trái phải gì cả. Tôi quen một bác thợ. Con gái bác ấy hát trong dàn hợp xướng. Người ta viết gì cho bác ấy, bác ấy làm đúng y như thế."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có thật đấy · Thứ Sáu, năm giờ chiều**
-
-Năm 1966, ở MIT bên Mỹ, nhiều người dùng chung một chiếc máy tính lớn. Mỗi người có một mật khẩu, và các mật khẩu nằm trong một tệp mà không ai được xem. Một chiều thứ Sáu, lúc năm giờ, có người làm nhầm, và hai tệp bị đổi chỗ cho nhau. Từ lúc ấy, ai đăng nhập cũng được xem mật khẩu của tất cả những người khác. Một đồng nghiệp nhận ra, và cố ý làm cho cả chiếc máy ngừng chạy. Tom Van Vleck mất mấy tiếng đồng hồ để đổi mật khẩu cho mọi người. Van Vleck viết rằng chính từ hôm ấy mà có ý tưởng chỉ cất mật khẩu ở một dạng không ai lật ngược lại được.
-
-*Nguồn: Tom Van Vleck, The IBM 7094 and CTSS, multicians.org.*
-:::
-
-::: card
-**Lời của chính họ · Vào được mà không ra được**
-
-Gen được viết bằng bốn chữ cái, và tế bào đọc mỗi lần ba chữ. Như vậy có 64 từ. Ba từ có nghĩa là "dừng lại", còn mỗi từ trong 61 từ kia chỉ một viên gạch để xây nên protein. Nhưng chỉ có 20 loại gạch, nên có những từ phải dùng chung một loại, như những chiếc mũ ở móc 3. Ai chỉ nhìn thấy protein đã xây xong thì không thể biết trong gen từng viết từ nào. Tháng 10 năm 1956, nhà sinh học Francis Crick ghi lại một quy tắc còn đi xa hơn thế: "Một khi thông tin đã vào trong protein thì nó không ra được nữa."
-
-*Nguồn: National Human Genome Research Institute, Talking Glossary, các mục "Codon" và "Amino Acids"; Matthew Cobb, PLOS Biology 15 (9), 2017, có trích ghi chép của Crick.*
-:::
-
-::: links
-**Truyện sau:** 5.6, *Hàng móc kéo dài mãi*. Một bác thợ nhận một mẩu giấy thiếu mất một chữ.
-
-**Quay lại:** 5.3, nơi thứ tự của hai bước bị sai lần đầu tiên, trên đường đi. Con mèo đã tha thứ cho tất cả mọi người.
-
-**Bưu thiếp từ ga S18** (Hàm mũ và lôgarit): *"Alice thân mến, ở đây có người hỏi suốt ngày: phải gấp đôi bao nhiêu lần thì được một nghìn? Đó là phép gấp đôi, đọc từ đằng sau. Chúng tôi có hẳn một quầy riêng cho việc ấy, và quầy không lúc nào vắng. Gần mười lần, nhân tiện xin nói luôn. Edmund & Sons, phòng Trả hàng."*
-
-**Trong Math3 Handbook:** F1, mục 5.5, các định nghĩa `def:inverse-function` và `def:left-inverse`, định lý `thm:bijective-iff-inverse`, ví dụ `ex:fun-inverse-root`, và các mệnh đề `prop:fun-inverse-composite` và `prop:left-inverse-injective`.
-:::
+*Nguồn: National Human Genome Research Institute, Talking Glossary, mục "Codon" và "Amino Acids"; M. Cobb, "60 years ago, Francis Crick changed the logic of biology", PLOS Biology, 2017.*

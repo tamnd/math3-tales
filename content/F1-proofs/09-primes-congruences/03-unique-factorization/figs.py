@@ -1,74 +1,131 @@
-"""The pictures of F1 9.3: door 1,260 taken apart twice, the two envelopes, the two letters to door 60, the still of the play."""
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, WOOD, arrow, cat, line, person, save, text
+"""The 6 pictures of tale 9.3: letters to house 12, two ways down from 360, two bowls, house 60 in Even Street, the stamps of 360 in two heaps, the map."""
+import os
+import sys
+from math import prod
 
-HUE = {2: '#b5483a', 3: '#2f6fb0', 5: '#3f7d4c', 7: '#c98f3a'}
-PINK = '#c9698a'
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from postoffice import BLUE, GREY, INK, ORANGE, SAND, chart, stamp
+from sheet import Sheet, both
+from sums import even_recipes, recipe
 
-
-def stamp(x, y, n, s=1.0, c=None, turn=0):
-    """A stamp with a jagged edge, its middle at (x, y)."""
-    w, h = 34, 42
-    dots = ''.join(f'<circle cx="{-w/2+i*w/6:.1f}" cy="{e*h/2}" r="2" fill="#d8cdb6"/>' for i in range(7) for e in (-1, 1))+''.join(f'<circle cx="{e*w/2}" cy="{-h/2+i*h/7:.1f}" r="2" fill="#d8cdb6"/>' for i in range(1, 7) for e in (-1, 1))
-    return f'<g transform="translate({x} {y}) rotate({turn}) scale({s})"><rect x="{-w/2}" y="{-h/2}" width="{w}" height="{h}" fill="{PAPER}" stroke="{INK}" stroke-width="1"/>{dots}<rect x="{-w/2+5}" y="{-h/2+5}" width="{w-10}" height="{h-10}" fill="{c or HUE.get(n, "#777")}"/>{text(0, 7, str(n), 20, PAPER)}</g>'
-
-
-def pink(x, y, n, s=1.0, turn=0):
-    """A stamp from the even side, with the oval and the head of a gentleman."""
-    return stamp(x, y, '', s, PINK, turn)+f'<g transform="translate({x} {y}) rotate({turn}) scale({s})"><ellipse cy="-5" rx="9" ry="9.5" fill="{PAPER}"/><circle cy="-7" r="4" fill="{INK}"/><path d="M-7 3 Q0 -6 7 3 Z" fill="{INK}"/><path d="M-5 -10 h10 M-3 -11 v-3 h6 v3" stroke="{INK}" stroke-width="2" fill="{INK}"/>{text(0, 15, str(n), 13, PAPER)}</g>'
-
-
-def tree(b, x, y, n, dx, kids, c, dy=66):
-    """A number at (x, y) and below it what it splits into. A leaf is a stamp."""
-    if not kids: b.append(stamp(x, y+4, n, .95)); return
-    for e, k in zip((-1, 1), kids, strict=True):
-        b.append(line(x, y+12, x+e*dx, y+dy-18, c, 2.4)); tree(b, x+e*dx, y+dy, k[0], k[1], k[2], c, dy)
-    w = 16+9*len(str(n)); b += [f'<rect x="{x-w}" y="{y-18}" width="{2*w}" height="34" rx="9" fill="{PAPER}" stroke="{c}" stroke-width="2.4"/>', text(x, y+8, str(n), 23, INK)]
+TEXT = {
+    'en': dict(
+        titles=['Three letters to house 12', 'Two ways down from 360', 'Two bowls with the same product', 'House 60 in Even Street', 'The stamps of 360 in two heaps', 'What lies on what in tale 9.3'],
+        house='house {}', street='Even Street', o='Oliver', a='Alice', same='the same six pieces', left='left bowl', right='right bowl', out='out together', stay='the products stay equal',
+        boxes=[("Euclid's lemma", 'from tale 9.1'), ('There is a recipe', 'from Chapter 7'), ('No second recipe', 'stamps leave in pairs'),
+               ('One recipe for each', 'number from 2 up'), ('Each divisor', 'is a choice of stamps')]),
+    'vi': dict(
+        titles=['Ba lá thư đến nhà số 12', 'Hai con đường từ 360 đi xuống', 'Hai chậu có tích bằng nhau', 'Nhà số 60 ở Phố Chẵn', 'Tem của 360 chia làm hai phần', 'Điều gì dựa vào điều gì trong truyện 9.3'],
+        house='nhà số {}', street='Phố Chẵn', o='Oliver', a='Alice', same='vẫn sáu mảnh ấy', left='chậu trái', right='chậu phải', out='cùng rời chậu', stay='hai tích vẫn bằng nhau',
+        boxes=[('Bổ đề Euclid', 'từ truyện 9.1'), ('Có công thức', 'từ Chương 7'), ('Không có công thức thứ hai', 'tem rời chậu từng đôi'),
+               ('Mỗi số từ 2 trở lên', 'có một công thức duy nhất'), ('Mỗi ước', 'là một cách chọn tem')]),
+}
 
 
-def envelope(x, y, w, h, c, turn=0):
-    return f'<g transform="rotate({turn} {x+w/2} {y+h/2})"><rect x="{x}" y="{y}" width="{w}" height="{h}" rx="4" fill="{PAPER}" stroke="{INK}" stroke-width="2.2"/><path d="M{x+18} {y+h-32} h{w*.42:.0f} M{x+18} {y+h-17} h{w*.34:.0f}" stroke="{c}" stroke-width="3" stroke-linecap="round"/></g>'
+def twelve(t, num):
+    s, x = Sheet(700, 178), 14
+    for ones in (0, 2, 10):
+        s.rect(x, 14, 216, 144, SAND, INK, r=6)
+        for i, p in enumerate(recipe(12)):
+            stamp(s, x + 30 + 54 * i, 24, p, 46, 40, ORANGE, size=18)
+        for k in range(ones):
+            stamp(s, x + 10 + 40 * (k % 5), 72 + 36 * (k // 5), 1, 34, 30, GREY, .2, 15)
+        if ones < 6:
+            s.text(x + 108, 142, t['house'].format(12), size=18, bold=True)
+        x += 228
+    return s
 
 
-if __name__ == '__main__':
-    # ---- 1: two trees
-    b = ['<rect width="760" height="430" fill="#e9e2d2"/><rect y="350" width="760" height="80" fill="#c9bda6"/>', f'<rect x="14" y="14" width="352" height="326" fill="#fffdf7" stroke="{BLUE}" stroke-width="2"/><rect x="394" y="14" width="352" height="326" fill="#fffdf7" stroke="{RED}" stroke-width="2"/>']
-    two, thr, fiv, sev = ((k, 0, ()) for k in (2, 3, 5, 7))
-    tree(b, 160, 46, 1260, 84, ((10, 34, (two, fiv)), (126, 44, (two, (63, 34, (sev, (9, 22, (thr, thr))))))), BLUE)
-    tree(b, 580, 46, 1260, 88, ((36, 46, ((6, 22, (two, thr)), (6, 22, (two, thr)))), (35, 34, (fiv, sev))), RED)
-    row = (2, 2, 3, 3, 5, 7)
-    b += [f'<rect x="250" y="362" width="260" height="58" rx="4" fill="{PAPER}" stroke="{INK}" stroke-width="2"/>']+[stamp(276+i*41.6, 391, p, 1.0) for i, p in enumerate(row)]
-    b += [arrow(186, 391, 240, 391, BLUE, 3.4), arrow(574, 391, 520, 391, RED, 3.4), person('oliver', 146, 424, .82, 1, 40), person('alice', 616, 424, .82, -1, 40)]
-    save('1-trees.svg', 760, 430, b, 'Two sheets of paper. On the left 1260 splits into 10 and 126, on the right into 36 and 35, and so on down to stamps that do not split. Both sheets lead to the same six stamps, 2, 2, 3, 3, 5 and 7')
+def ways(t, num):
+    s = Sheet(700, 330)
+    trees = {
+        't-o': (30, t['o'], [('36', 90), ('10', 240)], [('6', 40), ('6', 140), ('2', 210), ('5', 270)], [('2', 15, 0), ('3', 65, 0), ('2', 115, 1), ('3', 165, 1), ('2', 210, 2), ('5', 270, 3)]),
+        't-a': (370, t['a'], [('8', 65), ('45', 225)], [('2', 15), ('2', 65), ('2', 115), ('5', 165), ('9', 250)],
+                [('2', 15, 0), ('2', 65, 1), ('2', 115, 2), ('5', 165, 3), ('3', 225, 4), ('3', 275, 4)])}
+    for x0, name, one, two, three in trees.values():
+        s.text(x0 + 145, 22, name, size=17, bold=True)
+        s.text(x0 + 145, 58, 360, size=22, bold=True)
+        up = {0: 0, 1: 0, 2: 1, 3: 1} if name == t['o'] else {0: 0, 1: 0, 2: 0, 3: 1, 4: 1}
+        for words, x in one:
+            s.line(x0 + 145 + (x - 145) * .18, 66, x0 + x - (x - 145) * .1, 98, GREY, 2)
+            s.text(x0 + x, 118, words, size=20)
+        for i, (words, x) in enumerate(two):
+            px = one[up[i]][1]
+            s.line(x0 + px + (x - px) * .2, 126, x0 + x - (x - px) * .1, 162, GREY, 2)
+            s.text(x0 + x, 182, words, size=20)
+        for words, x, i in three:
+            px = two[i][1]
+            s.line(x0 + px + (x - px) * .2, 190, x0 + x, 222, GREY, 2)
+            s.rect(x0 + x - 18, 226, 36, 36, {'2': BLUE, '3': ORANGE, '5': SAND}[words], INK, 1.5, 4, .4)
+            s.text(x0 + x, 251, words, size=20, bold=True)
+    s.path('M30 276v12H670v-12', stroke=INK, width=1.5)
+    s.text(350, 316, t['same'], size=18, bold=True)
+    return s
 
-    # ---- 2: peel
-    b = [f'<rect width="760" height="400" fill="{PAPER}"/>']
-    for r, (a, c) in enumerate((((7, 3, 2), ('?', '?', '?')), ((3, 2), ('?', '?')), ((), ()))):
-        y = 26+r*124
-        for x, vals in ((60, a), (400, c)):
-            b.append(envelope(x, y, 210, 92, '#8d9196'))
-            for i, v in enumerate(vals):
-                hit = r < 2 and i == (0 if x == 60 else 1 if r == 0 else 0)
-                shown = v if x == 60 else (7 if r == 0 else 3) if hit else None
-                b.append(stamp(x+188-i*40, y+28, shown, .95) if shown else f'<rect x="{x+172-i*40}" y="{y+8}" width="32" height="40" fill="#e4dcc8" stroke="{INK}" stroke-width="1.4" stroke-dasharray="4 3"/>'+text(x+188-i*40, y+36, '?', 22, INK))
-                if hit: b.append(f'<circle cx="{x+188-i*40}" cy="{y+28}" r="29" fill="none" stroke="{RED}" stroke-width="3"/>')
-        b.append(text(335, y+58, '=', 34, INK))
-        if r < 2: b += [arrow(165, y+97, 165, y+120, INK, 2.6), arrow(505, y+97, 505, y+120, INK, 2.6), stamp(668, y+64, (7, 3)[r], .9, None, -10), stamp(700, y+70, (7, 3)[r], .9, None, 12)]
-    b += [text(335, 375, '1 = 1', 22, RED), cat(680, 384, 1.0, -1)]
-    save('2-peel.svg', 760, 400, b, 'Three pairs of envelopes, one below the other. In the first pair there is a 7 on the left and a 7 among the hidden stamps on the right, and both have a red ring. In the second pair the two sevens are gone, and there is a 3 on both. In the third pair both envelopes are bare')
 
-    # ---- 3: the even counter
-    b = ['<rect width="760" height="430" fill="#e9e2d2"/><rect y="352" width="760" height="78" fill="#c9bda6"/>']
-    b += [f'<rect x="30" y="230" width="230" height="140" fill="{WOOD}" stroke="{INK}" stroke-width="2.4"/><rect x="20" y="218" width="250" height="16" rx="3" fill="#8a5a33" stroke="{INK}" stroke-width="2.4"/>']
-    b += [pink(x, 300, n, 1.15) for x, n in ((66, 2), (112, 6), (158, 10), (204, 14))]
-    b += [person('edmund', 150, 218, 1.0, 1, 50), f'<path d="M36 74 l4 -8 h16 l4 8 l9 30 l-9 3 v34 h-24 v-34 l-9 -3 Z" fill="#7a5230" stroke="{INK}" stroke-width="2"/><circle cx="48" cy="62" r="3" fill="{INK}"/>']
-    b += [envelope(330, 54, 260, 128, GREEN, -3), envelope(330, 224, 260, 128, BLUE, 3)]
-    b += [text(400, 108, '60', 34, GREEN), text(400, 276, '60', 34, BLUE), pink(560, 86, 2, 1.25, -3), pink(508, 90, 30, 1.25, -3), pink(560, 264, 6, 1.25, 3), pink(508, 260, 10, 1.25, 3)]
-    b += [text(534, 150, '2 · 30', 23, INK), text(530, 326, '6 · 10', 23, INK), text(646, 214, '?', 60, RED), person('oliver', 636, 414, 1.0, -1), person('alice', 706, 414, 1.0, -1, 40), cat(300, 412, .95, 1)]
-    save('3-even.svg', 760, 430, b, 'At a counter with pink stamps for even numbers stands Mr Edmund, and a small brown coat hangs beside him. There are two letters to door 60. On one there are the stamps 2 and 30, on the other the stamps 6 and 10. Alice and Oliver look at them')
+def bowls(t, num):
+    s = Sheet(700, 270)
+    for x, name, rest in ((30, 'left', 2), (430, 'right', 3)):
+        s.path(f'M{x} 96C{x + 10} 236 {x + 230} 236 {x + 240} 96Z', SAND, INK, 2.5)
+        for i in range(rest):
+            stamp(s, x + 30 + 48 * i, 114, '?', 42, 38, BLUE)
+        s.text(x + 48 + 48 * rest, 140, '. . .', size=22, bold=True)
+        s.text(x + 120, 236, t[name], size=18, bold=True)
+    stamp(s, 214, 28, 7, 52, 42, ORANGE)
+    stamp(s, 434, 28, 7, 52, 42, ORANGE)
+    s.path('M190 108Q180 60 206 50', stroke=ORANGE, width=2.5)
+    s.arrow(202, 52, 212, 48, ORANGE, 2.5)
+    s.path('M510 108Q520 60 494 50', stroke=ORANGE, width=2.5)
+    s.arrow(498, 52, 488, 48, ORANGE, 2.5)
+    s.line(272, 49, 428, 49, ORANGE, 2.5, '6 4')
+    s.text(350, 38, t['out'], ORANGE, size=17, bold=True)
+    s.text(350, 160, '=', size=40, bold=True)
+    s.text(350, 262, t['stay'], size=17)
+    return s
 
-    # ---- the still of the play
-    b = [f'<rect width="420" height="236" fill="#e9e2d2"/><rect x="12" y="14" width="192" height="210" rx="4" fill="{PAPER}" stroke="{INK}" stroke-width="2.2"/><rect x="216" y="14" width="192" height="210" rx="4" fill="{PAPER}" stroke="{INK}" stroke-width="2.2"/>']
-    tree(b, 108, 46, 36, 46, ((4, 22, (two, two)), (9, 22, (thr, thr))), GREEN)
-    b += [line(312, 58, 272, 94, BLUE, 2.4), line(312, 58, 352, 94, BLUE, 2.4), line(352, 124, 326, 160, BLUE, 2.4), line(352, 124, 378, 160, BLUE, 2.4), stamp(272, 116, 2, .95), stamp(326, 182, 2, .95)]
-    for x, y, n in ((312, 46, 36), (352, 112, 18), (378, 178, 9)): b += [f'<rect x="{x-25}" y="{y-18}" width="50" height="34" rx="9" fill="{PAPER}" stroke="{BLUE if n > 9 else GOLD}" stroke-width="2.4"/>', text(x, y+8, str(n), 23, INK)]
-    save('play-still.svg', 420, 236, b, 'Two envelopes for door 36. On the left 36 splits into 4 and 9, and these into 2, 2, 3 and 3. On the right it splits into 2 and 18, and the 18 into 2 and 9, which still splits')
+
+def sixty(t, num):
+    s = Sheet(700, 200)
+    for x, stamps, colour in zip((20, 480), even_recipes(60), (BLUE, ORANGE), strict=True):
+        s.rect(x, 30, 200, 116, SAND, INK, r=6)
+        for i, p in enumerate(stamps):
+            stamp(s, x + 26 + 80 * i, 52, p, 68, 54, colour)
+    s.poly([(272, 74), (350, 26), (428, 74)], ORANGE, INK, 2, .35)
+    s.rect(284, 74, 132, 84, '#fff', INK, 2)
+    s.text(350, 124, 60, size=30, bold=True)
+    s.arrow(226, 100, 278, 116, BLUE, 2.5)
+    s.arrow(474, 100, 422, 116, ORANGE, 2.5)
+    s.text(350, 186, t['street'], size=18)
+    s.text(120, 134, '2 · 30 = 60', size=16)
+    s.text(580, 134, '6 · 10 = 60', size=16)
+    return s
+
+
+def share(t, num):
+    s = Sheet(700, 132)
+    for x, stamps, colour in ((10, (2, 2, 3), BLUE), (316, (2, 3, 5), ORANGE)):
+        s.rect(x, 12, 264, 108, SAND, INK, r=10)
+        for i, p in enumerate(stamps):
+            stamp(s, x + 26 + 76 * i, 24, p, 60, 46, colour)
+        s.text(x + 132, 106, prod(stamps), size=22, bold=True)
+    s.text(295, 76, '·', size=40, bold=True)
+    s.text(640, 76, '= 360', size=26, bold=True)
+    return s
+
+
+def chain(t, num):
+    s = Sheet(700, 372)
+    spots = {'lemma': (430, 12), 'recipe': (60, 108), 'second': (430, 108), 'one': (245, 204), 'use': (245, 300)}
+    colour = {'lemma': BLUE, 'recipe': BLUE, 'one': ORANGE}
+    chart(s, {k: (*spots[k], *box, colour.get(k)) for k, box in zip(spots, t['boxes'], strict=True)},
+          [('lemma', 'second'), ('recipe', 'one'), ('second', 'one'), ('one', 'use')], w=230)
+    return s
+
+
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip((twelve, ways, bowls, sixty, share, chain), t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)
