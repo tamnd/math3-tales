@@ -121,7 +121,7 @@ Với tàu dầu đèn thì hỏng. Tại mọi giờ vào bến, đường cong
 
 ![Hình 8. Từ bánh lái đến con tàu.](figs/08-vi.svg)
 
-Đến chủ nhật thì nửa thị trấn đã ra đẩy bánh lái. Riêng cậu bé cọ ván cầu không đủ kiên nhẫn. Cậu nghĩ trong đầu ra ba mươi con tàu, viết lên giấy, kẹp tờ giấy vào giữa những tờ khác, và chẳng ai nói gì. Rồi Alice đặt hai tờ cạnh nhau. Trông hai tờ muộn ngang nhau. Chỉ nhìn các con số, có thể biết con tàu nào là do nghĩ ra không?
+Đến chủ nhật thì nửa thị trấn đã ra đẩy bánh lái. Riêng cậu bé cọ ván cầu không đủ kiên nhẫn. Cậu nghĩ trong đầu ra ba mươi hai con tàu, viết lên giấy, kẹp tờ giấy vào giữa những tờ khác, và chẳng ai nói gì. Rồi Alice đặt hai tờ cạnh nhau. Trông hai tờ muộn ngang nhau. Chỉ nhìn các con số, có thể biết con tàu nào là do nghĩ ra không?
 
 ## Bí mật toán học
 

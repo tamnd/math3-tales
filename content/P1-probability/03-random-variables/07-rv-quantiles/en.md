@@ -121,7 +121,7 @@ With the lamp ship it fails. Its curve is at least $\tfrac14$ at each arrival, s
 
 ![Figure 8. From the wheel to the ship.](figs/08-en.svg)
 
-By Sunday half of the town was pushing the wheel. Only the boy with the scrubbing brush had no patience for it. He wrote down thirty ships out of his head and laid his sheet between the others, and nobody said a word. Then Alice put two of the sheets side by side. They looked equally late. Can one see from the numbers alone which ships were only thought up?
+By Sunday half of the town was pushing the wheel. Only the boy with the scrubbing brush had no patience for it. He wrote down thirty-two ships out of his head and laid his sheet between the others, and nobody said a word. Then Alice put two of the sheets side by side. They looked equally late. Can one see from the numbers alone which ships were only thought up?
 
 ## The mathematical secret
 
