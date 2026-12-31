@@ -138,7 +138,7 @@ Rồi bác pha trà, bày giấy bút lên chiếc bàn dài và mời mọi ng�
 >
 > **Chặn hợp:** chia $D\le S_1$ cho số tất cả các trường hợp, ta được: xác suất để ít nhất một trong nhiều biến cố xảy ra không lớn hơn tổng các xác suất của chúng.
 
-Cách đọc các ký hiệu: $D\le S_1$ nghĩa là $D$ nhiều nhất bằng $S_1$, còn $D\ge S_1-S_2$ nghĩa là $D$ ít nhất bằng $S_1-S_2$. $\binom{m-1}{t}$ là số cách chọn $t$ vật trong $m-1$ vật, và bằng $0$ nếu $t$ lớn hơn $m-1$. Biến cố là điều có thể xảy ra hoặc không, còn xác suất là phần mà biến cố ấy chiếm trong các trường hợp đồng khả năng.
+Cách đọc các ký hiệu: $D\le S_1$ nghĩa là $D$ nhiều nhất bằng $S_1$, còn $D\ge S_1-S_2$ nghĩa là $D$ ít nhất bằng $S_1-S_2$. $\binom{m-1}{t}$ là số cách chọn $t$ vật trong $m-1$ vật, và bằng $0$ nếu $t$ lớn hơn $m-1$. Biến cố là điều có thể xảy ra hoặc không, còn xác suất là phần mà biến cố ấy chiếm trong các trường hợp có khả năng như nhau.
 
 ## Sổ tay của Alice
 
@@ -154,7 +154,7 @@ Cách đọc các ký hiệu: $D\le S_1$ nghĩa là $D$ nhiều nhất bằng $S
 
 1. Một trăm lá thư có $S_1=45$ và $S_2=8$, ngoài ra không ai hỏi gì thêm. Bạn biết gì về số lá bị hỏng? Còn số lá lành lặn?
 2. Trong một bao thư, không lá nào mắc quá hai lỗi. Có thể dừng sau bước nào, và vì sao?
-3. Trong phòng có hai mươi ba người. Có $253$ cặp, và với mỗi cặp, xác suất trùng ngày sinh là $\frac1{365}$ nếu mọi ngày đều đồng khả năng. Chặn hợp nói gì về xác suất để có một cặp trùng ngày sinh?
+3. Trong phòng có hai mươi ba người. Có $253$ cặp, và với mỗi cặp, xác suất trùng ngày sinh là $\frac1{365}$ nếu mọi ngày đều có khả năng như nhau. Chặn hợp nói gì về xác suất để có một cặp trùng ngày sinh?
 
 ::: {.answers}
 **Lời giải.** 1. Có nhiều nhất $45$ và ít nhất $45-8=37$ lá bị hỏng. Vậy có ít nhất $55$ và nhiều nhất $63$ lá lành lặn. 2. Sau bước 2. Từ đó trở đi, lá mắc một hay hai lỗi đều được đếm đúng một lần, còn $S_3$ và các tổng sau đều bằng $0$. 3. Xác suất ấy nhiều nhất là $\frac{253}{365}$, khoảng $0{,}69$. Điều này đúng nhưng chưa sát. Xác suất chính xác vào khoảng $0{,}51$, và tập P1 sẽ tính. Chặn hợp không cho biết xác suất thật nhỏ hơn bao nhiêu.
