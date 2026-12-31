@@ -5,7 +5,7 @@ quote: "Bao năm nay tôi quát cái tủ ấy, nó thích mở lúc nào thì m
 by: "Chị cả trong ba chị em nhà Drizzle"
 ---
 
-Hôm thứ năm, cánh cửa tủ rơi ra. Cửa nằm ngửa trên sàn, tấm sắt bật tung, hai con xúc xắc lăn một vòng rồi nằm im dưới ngọn đèn. Lần đầu tiên trong lịch sử kho lưu trữ, người ta được nhìn thấy chúng.
+Hôm thứ Năm, cánh cửa tủ rơi ra. Cửa nằm ngửa trên sàn, tấm sắt bật tung, hai con xúc xắc lăn một vòng rồi nằm im dưới ngọn đèn. Lần đầu tiên trong lịch sử kho lưu trữ, người ta được nhìn thấy chúng.
 
 Oliver nhặt lên. Cậu xoay con thứ nhất, xoay con kia, rồi xoay lại cả hai lần nữa. Con thứ nhất có các mặt $1,2,2,3,3,4$. Con thứ hai có $1,3,4,5,6,8$.
 

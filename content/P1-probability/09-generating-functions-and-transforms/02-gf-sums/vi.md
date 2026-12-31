@@ -7,7 +7,7 @@ by: "Bác thợ làm bánh, trong sổ góp ý của kho lưu trữ"
 
 Trong thị trấn chưa ai từng nhìn thấy hai con xúc xắc. Chúng nằm bên trong cánh tủ, sau một tấm sắt, và người ta chỉ biết đến chúng qua mặt đồng hồ. Kéo tay nắm một cái, hai con xúc xắc lăn, kim chỉ vào tổng của chúng, và nếu tổng là $7$ thì tủ mở. Ai cũng cho rằng đó là hai con xúc xắc thường, có các số từ $1$ đến $6$.
 
-Hôm thứ ba, Alice muốn biết trong tủ có gì. Cô kéo, kim chỉ số $4$. Cô kéo lần nữa, kim chỉ số $9$. Ông giữ kho ghi cả hai tổng vào một cuốn sổ dày, như ông vẫn ghi mọi lần kéo từ bao năm nay.
+Hôm thứ Ba, Alice muốn biết trong tủ có gì. Cô kéo, kim chỉ số $4$. Cô kéo lần nữa, kim chỉ số $9$. Ông giữ kho ghi cả hai tổng vào một cuốn sổ dày, như ông vẫn ghi mọi lần kéo từ bao năm nay.
 
 Mỗi tổng phải hiện ra thường xuyên đến mức nào? Từ tối hôm trước, ông giữ kho đã có móc áo cho một con xúc xắc. Bây giờ có phải lập một bảng mới cho tổng, dò từng tấm thẻ một, hay ta có thể làm ra móc áo của tổng từ móc áo của hai con xúc xắc?
 
@@ -25,15 +25,15 @@ Mặt đồng hồ cộng hai số, thế là Oliver cộng hai móc áo. Cậu 
 
 ## Hai ngày bỏ quên ô
 
-Ta xét một trường hợp nhỏ hơn đã. Ông giữ kho đếm số ô người ta bỏ quên. Với một ngày, ta đã biết các xác suất: $0{,}2$ cho không chiếc nào, $0{,}4$ cho một chiếc, $0{,}1$ cho hai chiếc và $0{,}3$ cho ba chiếc. Tối nào ông cũng cho người mang ô trả về tận nhà. Gọi $X$ là số ô của thứ hai và $Y$ là số ô của thứ ba. Xác suất để hai ngày cộng lại được ba chiếc là bao nhiêu?
+Ta xét một trường hợp nhỏ hơn đã. Ông giữ kho đếm số ô người ta bỏ quên. Với một ngày, ta đã biết các xác suất: $0{,}2$ cho không chiếc nào, $0{,}4$ cho một chiếc, $0{,}1$ cho hai chiếc và $0{,}3$ cho ba chiếc. Tối nào ông cũng cho người mang ô trả về tận nhà. Gọi $X$ là số ô của thứ Hai và $Y$ là số ô của thứ Ba. Xác suất để hai ngày cộng lại được ba chiếc là bao nhiêu?
 
-Có bốn cách: $0+3$, $1+2$, $2+1$ và $3+0$. Ta giả thiết hai ngày độc lập với nhau: dù nghe tin gì về thứ hai, các xác suất của thứ ba vẫn y nguyên. Khi ấy xác suất của một cặp là tích của hai xác suất (chương 2), chẳng hạn cặp $0+3$ có $0{,}2\cdot0{,}3=0{,}06$. Cả bốn cặp gộp lại cho
+Có bốn cách: $0+3$, $1+2$, $2+1$ và $3+0$. Ta giả thiết hai ngày độc lập với nhau: dù nghe tin gì về thứ Hai, các xác suất của thứ Ba vẫn y nguyên. Khi ấy xác suất của một cặp là tích của hai xác suất (chương 2), chẳng hạn cặp $0+3$ có $0{,}2\cdot0{,}3=0{,}06$. Cả bốn cặp gộp lại cho
 
 $$0{,}06+0{,}04+0{,}04+0{,}06=0{,}20$$
 
 Có tất cả mười sáu cặp, và đây là đủ mặt:
 
-| Thứ hai, rồi thứ ba | 0 (0,2) | 1 (0,4) | 2 (0,1) | 3 (0,3) |
+| Thứ Hai, rồi thứ Ba | 0 (0,2) | 1 (0,4) | 2 (0,1) | 3 (0,3) |
 |---|---:|---:|---:|---:|
 | **0** (0,2) | 0,04 | 0,08 | 0,02 | 0,06 |
 | **1** (0,4) | 0,08 | 0,16 | 0,04 | 0,12 |
@@ -46,7 +46,7 @@ Các cặp có cùng tổng nằm trên một đường chéo. Ở chương 7 ta
 
 ## Mấu tự xếp chỗ cho ta
 
-Bây giờ hãy nhìn hai tấm thẻ cùng với mấu của chúng. Một chiếc ô hôm thứ hai là $0{,}4\,s$. Hai chiếc ô hôm thứ ba là $0{,}1\,s^2$. Nhân hai cái với nhau:
+Bây giờ hãy nhìn hai tấm thẻ cùng với mấu của chúng. Một chiếc ô hôm thứ Hai là $0{,}4\,s$. Hai chiếc ô hôm thứ Ba là $0{,}1\,s^2$. Nhân hai cái với nhau:
 
 $$0{,}4\,s\cdot0{,}1\,s^2=0{,}04\,s^3$$
 
@@ -121,9 +121,9 @@ $$e^{2(s-1)}\cdot e^{3(s-1)}=e^{5(s-1)}$$
 
 ## Đêm không ai mang trả ô
 
-Ta đã giả thiết một điều: hai ngày độc lập với nhau. Nhiều năm trước, có một tối thứ hai ông giữ kho ngủ gục trên cuốn sổ, và không chiếc ô nào được mang trả. Hôm sau trời ráo, chẳng ai tới. Ông đếm những chiếc ô còn đứng đó, và ghi lại đúng con số hôm trước.
+Ta đã giả thiết một điều: hai ngày độc lập với nhau. Nhiều năm trước, có một tối thứ Hai ông giữ kho ngủ gục trên cuốn sổ, và không chiếc ô nào được mang trả. Hôm sau trời ráo, chẳng ai tới. Ông đếm những chiếc ô còn đứng đó, và ghi lại đúng con số hôm trước.
 
-Xét riêng từng ngày thì bảng vẫn y như mọi khi. Nhưng tổng của hai lần ghi bây giờ là hai lần số ô hôm thứ hai. Hai số nguyên bằng nhau thì không bao giờ cộng lại thành $3$.
+Xét riêng từng ngày thì bảng vẫn y như mọi khi. Nhưng tổng của hai lần ghi bây giờ là hai lần số ô hôm thứ Hai. Hai số nguyên bằng nhau thì không bao giờ cộng lại thành $3$.
 
 | Tổng của hai lần ghi | 0 | 2 | 3 | 6 |
 |---|---:|---:|---:|---:|

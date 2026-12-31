@@ -7,13 +7,13 @@ by: "Ông giữ kho lưu trữ, trả lời một người đến hỏi hồ sơ
 
 Kho lưu trữ của thị trấn có bốn nghìn ngăn kéo và đúng một chiếc đinh còn trống. Trong ngăn kéo toàn là bảng. Ở thị trấn này, chẳng ai nói con gà mái sẽ đẻ mấy quả trứng. Người ta nói mình tin đến mức nào vào từng số trứng, thành ra một bảng, mà bảng thì phải có ngăn kéo để cất. Ngăn cuối cùng đã đầy từ mùa xuân. Từ đó đến nay, ông giữ kho, một người gầy gò có riêng cho mỗi ngày trong tuần một chùm chìa khóa, cứ trằn trọc mãi.
 
-Sáng thứ hai, hội đồng thị trấn lại gửi tới một bảng nữa. Bảng này cho biết mỗi ngày người ta bỏ quên mấy chiếc ô trong kho. Ông giữ kho nhìn hết bốn bức tường, rồi nhìn chiếc đinh cạnh cửa. Ông nhấc áo khoác của mình khỏi đinh, vắt lên cánh tay.
+Sáng thứ Hai, hội đồng thị trấn lại gửi tới một bảng nữa. Bảng này cho biết mỗi ngày người ta bỏ quên mấy chiếc ô trong kho. Ông giữ kho nhìn hết bốn bức tường, rồi nhìn chiếc đinh cạnh cửa. Ông nhấc áo khoác của mình khỏi đinh, vắt lên cánh tay.
 
 "Một chiếc đinh," ông bảo Alice và Oliver, hai người vừa từ ngoài sương bước vào. "Một cái bảng. Và không được để mất gì hết."
 
 Nhưng một chiếc đinh chỉ treo được một thứ, còn bảng thì có nhiều con số. Làm sao treo cả một cái bảng lên một chiếc đinh?
 
-![Hình 1. Kho lưu trữ sáng thứ hai. Chiếc tủ bên phải đang khóa, lát nữa ta sẽ cần đến nó.](figs/01-vi.svg)
+![Hình 1. Kho lưu trữ sáng thứ Hai. Chiếc tủ bên phải đang khóa, lát nữa ta sẽ cần đến nó.](figs/01-vi.svg)
 
 ## Bốn tấm thẻ
 

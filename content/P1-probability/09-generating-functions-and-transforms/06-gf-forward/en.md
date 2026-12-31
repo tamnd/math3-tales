@@ -96,7 +96,7 @@ The archivist then let his machine add the far terms after all. Here are the thr
 | 75 | 1 evening in 25 | 1 in 480,000 | 1 in 3,500,000 |
 | 90 | 1 evening in 64 | 1 in $9.7\cdot10^{15}$ | 1 in $6.5\cdot10^{16}$ |
 
-The promise counts both sides, too few heads and too many. Here the sides are equally likely, so one may halve it, and the first column becomes $8$, $50$ and $128$. Near the middle the new bound is then no better than the old promise. Far out it is another world. For $75$ it is about seven times too large, and the promise is more than a hundred thousand times too large.
+The promise counts both sides, too few heads and too many. Here the sides are equally likely, so one may halve it, and the column of the promise becomes $8$, $50$ and $128$. Near the middle the new bound is then no better than the old promise. Far out it is another world. For $75$ it is about seven times too large, and the promise is more than a hundred thousand times too large.
 
 ![Figure 5. The chance of a or more heads, and the two bounds. Each mark on the left is a hundred times lower than the one above it.](figs/05-en.svg)
 

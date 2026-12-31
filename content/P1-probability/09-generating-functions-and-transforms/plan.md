@@ -21,7 +21,7 @@ These facts of the story hold in all tales. The two dice are inside the door, so
 | 9.3 | The chance to be extinct by page r grows to a point where the curve meets the line | A mean above one saves the family for sure | The staircase between the curve and the line |
 | 9.3 | The point is the first meeting, and the value 1 is always a meeting | The meeting at 1 is the answer, because each page has a danger | Oliver ties the black ribbon too early |
 | 9.3 | With a mean of at most 1 the name dies out for sure, except if each member has exactly one child | With the mean 1 a family stays as it is | Three curves for three families |
-| 9.3 | With m members at the start the lines are independent, and the chances multiply | A family of three is three times as safe | Three sisters |
+| 9.3 | With m members at the start the lines are independent, and the chances multiply | A family of three is three times as safe | Three names on the last page |
 | 9.4 | A hanger can have pegs at each point of a rail, and s with the exponent x becomes e with the exponent tx | A hanger needs whole numbers | The clock that is wrong by half a minute |
 | 9.4 | A law without steps needs an integral with the thickness as weight | One hangs up the chance of each moment | Oliver hangs 180 tickets, and each has the chance 0 |
 | 9.4 | The slopes at t = 0 are the means of the powers | One curve gives one mean | The bell of the archive |

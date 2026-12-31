@@ -5,7 +5,7 @@ quote: "Xin quý khách bấm chuông một lần thôi. Chúng tôi nghe rồi,
 by: "Mảnh giấy dán cạnh chuông của kho lưu trữ"
 ---
 
-Trung bình cứ ba giờ thì chuông của kho lưu trữ reo một lần, và hình như chẳng bao giờ reo đúng lúc có người đợi. Chiều thứ tư, ba người ngồi đợi. Cuốn gia phả nhà Quince đã buộc dây cẩn thận, nằm sẵn trên bàn, chỉ còn chờ người đến lấy.
+Trung bình cứ ba giờ thì chuông của kho lưu trữ reo một lần, và hình như chẳng bao giờ reo đúng lúc có người đợi. Chiều thứ Tư, ba người ngồi đợi. Cuốn gia phả nhà Quince đã buộc dây cẩn thận, nằm sẵn trên bàn, chỉ còn chờ người đến lấy.
 
 Ông giữ kho lạ gì kiểu chờ này. Thời gian chờ có cùng phân phối với chiếc đèn không biết già ở chương 6: dù đã đợi bao lâu, phần còn lại trung bình vẫn là ba giờ. Thế là ông mở gói bánh mì ra. Oliver thì không ngồi yên được. Cậu muốn treo thời gian chờ lên chiếc móc áo cuối cùng còn trống, để nhìn một lần là thấy cả kỳ vọng lẫn độ rộng.
 

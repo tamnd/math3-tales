@@ -7,11 +7,11 @@ by: "Ada Quince, nói với người thợ vẽ chân dung"
 
 Trang đầu cuốn gia phả chỉ có một cái tên, Augustus Quince, và một vết mứt mận. Trang thứ hai ghi hai người con của ông, trang thứ ba ghi con của họ, cứ thế tiếp mãi. Mỗi trang là một đời: những ai sinh ra ở đời ấy và mang tiếp họ này. Trang cuối cùng để trắng, và gia đình muốn hỏi phải đóng thêm bao nhiêu trang nữa.
 
-Hôm thứ tư, ông giữ kho đặt cuốn sách lên bàn. Oliver nhìn trang giấy trắng rồi im lặng hẳn đi. Cậu có mang theo một dải ruy băng đen, phòng khi hôm ấy có một dòng họ kết thúc. Chẳng ai đau đớn gì vì chuyện này. Người của một dòng họ đã tắt vẫn sống tiếp dưới những họ khác, vẫn đến uống trà như trước. Nhưng một cuốn sách kết thúc thì cũng nên có một dải ruy băng.
+Hôm thứ Tư, ông giữ kho đặt cuốn sách lên bàn. Oliver nhìn trang giấy trắng rồi im lặng hẳn đi. Cậu có mang theo một dải ruy băng đen, phòng khi hôm ấy có một dòng họ kết thúc. Chẳng ai đau đớn gì vì chuyện này. Người của một dòng họ đã tắt vẫn sống tiếp dưới những họ khác, vẫn đến uống trà như trước. Nhưng một cuốn sách kết thúc thì cũng nên có một dải ruy băng.
 
 Liệu một ngày nào đó có một trang để trắng, và từ đó về sau không còn cái tên nào nữa? Khả năng ấy lớn đến đâu?
 
-![Hình 1. Cuốn gia phả hôm thứ tư. Oliver đã chuẩn bị sẵn dải ruy băng.](figs/01-vi.svg)
+![Hình 1. Cuốn gia phả hôm thứ Tư. Oliver đã chuẩn bị sẵn dải ruy băng.](figs/01-vi.svg)
 
 ## Một phần tư, một phần tư và một nửa
 

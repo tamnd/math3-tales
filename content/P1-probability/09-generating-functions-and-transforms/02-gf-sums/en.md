@@ -107,7 +107,7 @@ The largest gap is at $7$, with $32$ too few. Is that much? The number of sevens
 | And shut the door, and gave a nod.
 :::
 
-## A third die, and a whole year
+## A third die, and a whole week
 
 What if there were three dice? Then we multiply once more. Take the sum $10$. The third die shows a number from $1$ to $6$, so the first two must give $9$, $8$, $7$, $6$, $5$ or $4$. The table has the ways: $4+5+6+5+4+3=27$. For the sum $9$ the first two must give $8$ down to $3$, and we get $5+6+5+4+3+2=25$. Both are out of $6\cdot6\cdot6=216$. So $10$ comes a little more often than $9$. Players noticed this long before anybody had a hanger, and the note at the end of this tale tells how they asked for help.
 

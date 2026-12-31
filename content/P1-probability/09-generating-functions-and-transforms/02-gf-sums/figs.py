@@ -23,7 +23,7 @@ TEXT = {
                 'Bars for the sums 0 to 6. The copied count has bars at 0, 2, 4 and 6 only',
                 'Six boxes: two tickets, their pegs, two hangers, n equal terms, two Poisson counts, not independent']),
     'vi': dict(
-        plate='hai xúc xắc ở sau tấm sắt', first='lần kéo đầu: 4', book='cuốn sổ', monday='thứ hai', tuesday='thứ ba', sum='tổng',
+        plate='hai xúc xắc ở sau tấm sắt', first='lần kéo đầu: 4', book='cuốn sổ', monday='thứ Hai', tuesday='thứ Ba', sum='tổng',
         times='×', gives='ra', chance='xác suất', ways='số cách', dial='tổng trên mặt đồng hồ', three='tổng của ba con xúc xắc', of='trên 216',
         two='hai ngày độc lập', same='cùng những chiếc ô, đếm hai lần', total='tổng của hai lần ghi', total3='tổng 3', plane='G(s)',
         road=[('Hai tấm thẻ', 'nhân hai xác suất'), ('Hai chiếc mấu', 'cộng hai số mũ'), ('Hai móc áo', 'tích cho ta tổng'),
