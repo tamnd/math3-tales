@@ -6,7 +6,7 @@ from sums import COUNT, HEAVY, LIGHT, mixed, weight
 GREEN, BARK, REED, APPLE = '#5b8a3c', '#7a4a2b', '#d9b25a', '#c43b2f'
 TEXT = {
     'en': dict(q='? baskets, ? kg each', shelf='the shelf', n='number of baskets', kg='weight (kg)', mean='mean 80', only=['only the weights: always 4 baskets', 'only the number: each basket 20 kg', 'both'], sd='standard deviation {}',
-               rows=['Oliver at once', 'Alice, Oliver', 'Alice, Alice, Oliver', 'three times Alice'], end='stop', kilo='{} kg', chance='chance {}', first='1st basket', second='2nd basket', third='3rd basket', filled='is filled with the chance {}',
+               rows=['Oliver at once', 'Alice, Oliver', 'Alice, Alice, Oliver', 'three times Alice'], end='stop', kilo='{} kg', chance='chance {}', first='1st basket', second='2nd basket', third='3rd basket', filled='is filled with the chance {}', kind=['wicker, Alice, 17 kg', 'iron, Oliver, 23 kg'], share='chance',
                coin='coin first', stop='Oliver: stop', nobody='no basket', alice="Alice's tree", oliver="Oliver's tree", ordered='ordered: {}', gives='baskets of apples: {}',
                road=[('Number and weight', 'both by chance'), ('In the mean', '4 times 20'), ('Two spreads', '36 and 2200'), ('A rule for stopping', 'still 20 a basket'), ('Peeking', 'no longer 20'), ('The harvest', '4 and 5 baskets')],
                titles=['A shelf in the cellar with baskets of two sizes and a question mark. Oliver and Alice stand beside it',
@@ -17,7 +17,7 @@ TEXT = {
                        'Four baskets of apples for two ordered baskets at Alice, five for seven ordered baskets at Oliver',
                        'The road of the tale in six steps, from two unknown numbers to the harvest']),
     'vi': dict(q='? giỏ, mỗi giỏ ? kg', shelf='cái kệ', n='số giỏ', kg='cân nặng (kg)', mean='trung bình 80', only=['chỉ cân nặng đổi: luôn 4 giỏ', 'chỉ số giỏ đổi: giỏ nào cũng 20 kg', 'cả hai'], sd='độ lệch chuẩn {}',
-               rows=['Oliver ngay lần đầu', 'Alice, Oliver', 'Alice, Alice, Oliver', 'ba lần Alice'], end='nghỉ', kilo='{} kg', chance='xác suất {}', first='giỏ thứ nhất', second='giỏ thứ hai', third='giỏ thứ ba', filled='được xếp với xác suất {}',
+               rows=['Oliver ngay lần đầu', 'Alice, Oliver', 'Alice, Alice, Oliver', 'ba lần Alice'], end='nghỉ', kilo='{} kg', chance='xác suất {}', first='giỏ thứ nhất', second='giỏ thứ hai', third='giỏ thứ ba', filled='được xếp với xác suất {}', kind=['giỏ mây, Alice, 17 kg', 'giỏ đai sắt, Oliver, 23 kg'], share='xác suất',
                coin='tung trước', stop='Oliver: nghỉ', nobody='không giỏ nào', alice='cây của Alice', oliver='cây của Oliver', ordered='đã đặt: {}', gives='số giỏ táo: {}',
                road=[('Số giỏ và cân nặng', 'cả hai đều may rủi'), ('Tính trung bình', '4 lần 20'), ('Hai độ phân tán', '36 và 2200'), ('Quy tắc nghỉ', 'vẫn 20 mỗi giỏ'), ('Xem trước', 'không còn là 20'), ('Ngày hái táo', '4 giỏ và 5 giỏ')],
                titles=['Một cái kệ trong hầm với những giỏ hai cỡ và một dấu hỏi. Oliver và Alice đứng bên cạnh',
@@ -77,27 +77,36 @@ def means(t, num):
 
 def spreads(t, num):
     s = Sheet(700, 470)
-    x0, u, v = 40, 2.95, 230
+    x0, u = 52, 2.9
     rows = (weight(4), {20 * n: p for n, p in COUNT.items()}, mixed())
     s.line(x0 + 80 * u, 30, x0 + 80 * u, 428, ORANGE, 2, '6 5')
     for k, (chances, name, sd) in enumerate(zip(rows, t['only'], (6, 46.9, 47.3), strict=True)):
-        y = 134 + 146 * k
+        y, v = 134 + 146 * k, (230, 230, 500)[k]
         s.line(x0, y, x0 + 215 * u, y, INK, 1.8)
+        s.line(x0, y, x0, y - 104, INK, 1.5)
+        for p in ((.2, .4), (.2, .4), (.1, .2))[k]:
+            s.line(x0 - 5, y - p * v, x0, y - p * v, INK, 1.3)
+            s.text(x0 - 8, y - p * v + 5, num(p), at='end', size=14)
         for w, p in chances.items():
             s.line(x0 + w * u, y, x0 + w * u, y - float(p) * v, BLUE, 6 if k < 2 else 4)
         s.text(690, y - 96, name, at='end', bold=True)
         s.text(690, y - 74, t['sd'].format(num(sd)), at='end', size=15)
     for kg in range(0, 201, 40):
         s.text(x0 + kg * u, 446, kg, size=15)
-    s.text(x0 + 80 * u + 8, 26, t['mean'], ORANGE, at='start', bold=True, size=15)
+    s.text(x0 + 80 * u + 8, 20, t['mean'], ORANGE, at='start', bold=True, size=15)
+    s.text(12, 20, t['share'], at='start', size=15)
     s.text(x0 + 215 * u, 466, t['kg'], at='end')
     return s
 
 
 def rows(t, num):
-    s = Sheet(700, 370)
+    s = Sheet(700, 430)
+    for x, heavy, words in ((60, False, t['kind'][0]), (360, True, t['kind'][1])):
+        basket(s, x, 48, .75, heavy)
+        s.text(x + 34, 38, words, at='start', size=15)
+    s.line(10, 62, 690, 62, GREY, 1.5)
     for k, (row, name, p) in enumerate(zip('O AO AAO AAA'.split(), t['rows'], ('1/2', '1/4', '1/8', '1/8'), strict=True)):
-        y = 78 + 90 * k
+        y = 138 + 90 * k
         s.text(14, y - 20, name, at='start', bold=True)
         s.text(14, y + 2, t['chance'].format(p), at='start', size=15)
         for i, who in enumerate(row):

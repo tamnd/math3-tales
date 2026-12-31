@@ -5,7 +5,7 @@ quote: "They have calculated my strength for one apple tree, and she is already 
 by: "The shelf in the cook's cellar"
 ---
 
-The cook wanted a shelf with one board for each tree. Until the guests leave, the harvest of a drawn tree is to stand on its board. She had asked how strong a board must be, and nobody could tell her. How many baskets a tree gives depends on the tag. And in the cellar there are two kinds of baskets. A full one made of wicker weighs $17$ kilograms, a full one with iron hoops weighs $23$, although the same amount of apples goes in. Alice always takes wicker and Oliver always takes iron, because he thinks it looks more like work. Before each basket they toss a coin to see who fills it.
+The cook wanted a shelf with one board for each tree. Until the guests leave, the harvest of a drawn tree is to stand on its board. She had asked how strong a board must be, and nobody could tell her. How many baskets a tree gives depends on the tag. And the weight is uncertain too. The weaver's new baskets are only for picking. In the cellar the apples are poured into the cook's old ones, and of these there are two kinds. A full one made of wicker weighs $17$ kilograms, a full one with iron hoops weighs $23$, although the same amount of apples goes in. Alice always takes wicker and Oliver always takes iron, because he thinks it looks more like work. Before each basket they toss a coin to see who fills it.
 
 ![Figure 1. One board, an unknown number of baskets, and for each of them an unknown weight.](figs/01-en.svg)
 
@@ -13,7 +13,7 @@ So chance decides twice, about how many and about how heavy. What can one say ab
 
 ## Four times twenty
 
-A basket weighs $17$ or $23$ kilograms, each with the chance $1/2$, and its mean is $20$. A tree gives $4$ baskets on average. Oliver multiplies and gets $80$. But with the coins in the third tale this kind of multiplying went wrong. The mean price and the mean number gave $18$, and the right answer was $14.5$. There the trees with few baskets had the high price. The price was tied to the number.
+A basket weighs $17$ or $23$ kilograms, each with the chance $1/2$, and its mean is $20$. A tree gives $4$ baskets on average. Oliver multiplies and gets $80$. But when the apples were sold in the third tale, this kind of multiplying went wrong. The mean price and the mean number gave $18$, and the right answer was $14.5$. There the trees with few baskets had the high price. The price was tied to the number.
 
 Here a coin decides about each basket, and it knows nothing of the tree. If the number is known, say $6$, the mean weight is $6\cdot20=120$. The mean of a sum is the sum of the means, as we know from Chapter 4. Alice sorted the twenty trees by the number of their baskets.
 
@@ -46,15 +46,15 @@ The $5.5$ is the variance of the baskets of a drawn tree, which we know, and in 
 | only the number, each basket 20 kg | 2200 | 46.9 |
 | both | 2236 | 47.3 |
 
-![Figure 3. The weight on the board in three cases. The iron baskets change the picture only a little, the number of baskets changes it a lot.](figs/03-en.svg)
+![Figure 3. The weight on the board in three cases. The iron baskets change the picture only a little, the number of baskets changes it a lot. The scale of the last row is stretched.](figs/03-en.svg)
 
-The iron hoops hardly matter. The uncertainty comes from the tree. A board for $100$ kilograms would be enough for four baskets of any kind, but six of the twenty trees give six baskets or more, and six baskets already weigh at least $6\cdot17=102$. If the cook wants to be on the safe side with each tree of the book, she must count on nine iron baskets, $9\cdot23=207$ kilograms. She had the board made for that.
+For the spread the iron hoops hardly matter. The uncertainty comes from the tree. A board for $100$ kilograms would be enough for four baskets of any kind, but six of the twenty trees give six baskets or more, and six baskets already weigh at least $6\cdot17=102$. If the cook wants to be on the safe side with each tree of the book, she must count on nine baskets, and all of them may be iron. Here the hoops do count, for that makes $9\cdot23=207$ kilograms instead of $180$. She had the board made for that.
 
-An insurance company calculates in the same way. It knows neither how many claims will come next year nor how large each will be. If the number and the sizes are independent, two means are enough for the mean of the total, and for its variance one needs the two variances as well. After a big storm one has to be careful. Then there are many claims, and at the same time large ones.
+An insurance company calculates in the same way. It knows neither how many claims will come next year nor how large each will be. If nothing ties the sizes to the number, two means are enough for the mean of the total, and for its variance one needs the two variances as well. After a big storm that is no longer true. Then there are many claims, and at the same time large ones.
 
 ## When the baskets decide
 
-In the evening some more baskets were filled from the big heap in the yard, and now there was another rule. After an iron basket Oliver has to sit down. So they stop as soon as he has filled one, and in any case after three baskets.
+In the evening some more baskets were filled from the heap of windfalls in the yard, and now there was another rule. After an iron basket Oliver has to sit down. So they stop as soon as he has filled one, and in any case after three baskets.
 
 ![Figure 4. The four rows that are possible under this rule. The coin decides about each basket.](figs/04-en.svg)
 
@@ -70,16 +70,22 @@ It is exactly $20$ for each basket. The long rows have the iron one at their end
 
 On the second evening Oliver grew clever. He tossed the coin first, and if it was his turn, he was tired before the iron basket.
 
-![Figure 5. The rule that looks first. No iron basket is filled, and half of the evenings end before they begin.](figs/05-en.svg)
+![Figure 5. The rule that looks first. No iron basket is filled, and on half of the evenings no basket at all.](figs/05-en.svg)
 
 | Rule | Mean number | 20 times that | Mean weight |
 |---|---:|---:|---:|
 | stop after the first iron basket | 1.75 | 35 | 35 |
 | stop before the first iron basket | 0.875 | 17.5 | 14.875 |
 
-The second row comes from $\tfrac14\cdot17+\tfrac18\cdot34+\tfrac18\cdot51=14.875$. Now $20$ times the number is wrong, for each basket that is filled weighs $17$. The sixth tale has the words for the difference. "Will the third basket be filled?" must be a question that can be answered from the first two baskets. Whoever needs the third coin for it has peeked.
+The second row comes from $\tfrac14\cdot17+\tfrac18\cdot34+\tfrac18\cdot51=14.875$. Now $20$ times the number is wrong, for each basket that is filled weighs $17$.
 
-One more thing is needed. The mean number must be finite. Take the rule "go on until the weight is three kilograms above $20$ per basket". It never peeks. That it comes to an end with the chance $1$ we take on trust. Then at the end the weight is always $20N+3$, and that does not fit with $E[S]=20\cdot E[N]$. The way out is that for this rule the mean of $N$ is infinite. The cook would have needed patience.
+What is the difference between the two rules? Two wicker baskets are full. Will there be a third one? With the first rule the answer is already yes. With the second rule one must toss the third coin before one can answer, and that is peeking. In the words of the sixth tale, "Will the third basket be filled?" must be a question that can be answered from the first two baskets.
+
+## A rule that needs patience
+
+The next evening Alice wanted more than $20$ per basket, and without peeking. Her rule was to go on until the total is exactly three kilograms more than $20$ times the number of baskets. If the first basket is iron, the total is $23=20+3$, and she stops at once. If it is wicker, she has $17$ and needs luck. With two iron ones after it she comes to $17+23+23=63=3\cdot20+3$ and may stop.
+
+That she can stop some day, with the chance $1$, we take on trust. Then the total is always $20N+3$, and its mean is $20\cdot E[N]+3$. But counted basket by basket it ought to be $20\cdot E[N]$. For a finite number $E[N]$ both cannot be true. So for this rule the mean number of baskets is infinite. On most evenings she is done soon, but some evenings are so long that no finite mean is enough for them. So one more condition is needed for "20 per basket": the mean number must be finite.
 
 ## The road so far
 
@@ -105,7 +111,7 @@ On the day of the harvest the gardener read out the tags. Alice's tree was the o
 | And if you stop when one is done,
 | The mean stays twenty, one by one.
 | But if you peek before you fill,
-| The sum runs off, and runs downhill.
+| The twenty tumbles down the hill.
 :::
 
 The cook praised the board and then asked for something that nobody had ready. For picture 3 Alice had collected fifty different weights and the chance of each. "And if I hang up a second board?" asked the cook. "Is there no shorter way to get all the chances of a sum?"
@@ -117,7 +123,11 @@ The cook praised the board and then asked for something that nobody had ready. F
 >
 > **Wald's identity.** The first line also holds if $N$ depends on the $W_i$, as long as $E[N]<\infty$ and for each $i$ the question "$N\ge i$?" can be answered from $W_1,\dots,W_{i-1}$.
 
-Here $\mu$ and $\sigma^2$ are read mu and sigma squared. In the cellar $W_i$ is the weight of the basket with the number $i$, with $\mu=20$ and $\sigma^2=9$. If $N=0$, the sum is $0$. For the first part one takes the tower rule and the variance formula with $E[S\mid N]=\mu N$ and $\operatorname{Var}(S\mid N)=\sigma^2N$. For Wald's identity one writes $S$ as the sum of all $W_i$, each multiplied by $1$ if $N\ge i$ and otherwise by $0$. The factor is known before $W_i$ and is independent of it, so each term has the mean $\mu P(N\ge i)$. The chances $P(N\ge i)$ add up to $E[N]$ (Chapter 4). That one may add up infinitely many means here is the place where $E[N]<\infty$ is needed. The variance formula does not hold for such rules. For the rule with the iron basket the four rows give the variance $170.75$, and the formula would give $290.75$.
+Here $\mu$ and $\sigma^2$ are read mu and sigma squared. In the cellar $W_i$ is the weight of the basket with the number $i$, with $\mu=20$ and $\sigma^2=9$. If $N=0$, the sum is $0$. For the first part one takes the tower rule and the variance formula with $E[S\mid N]=\mu N$ and $\operatorname{Var}(S\mid N)=\sigma^2N$.
+
+For Wald's identity one counts basket by basket, as in the tale. "$N\ge i$" says that basket $i$ is filled. Take $W_i$ times $1$ if it is filled, and times $0$ if not. All these terms together make $S$. Whether basket $i$ is filled is known before its own coin is tossed. So the factor is independent of $W_i$, and the term has the mean $\mu P(N\ge i)$. The chances $P(N\ge1)$, $P(N\ge2)$ and so on add up to $E[N]$ (Chapter 4), as $1+\tfrac12+\tfrac14=1.75$ did above. There may be infinitely many terms, and their means may safely be added if $E[N]<\infty$.
+
+The variance formula does not hold for such rules. For the rule with the iron basket the four rows give the variance $170.75$, and the formula would give $290.75$.
 
 ## Alice's notebook
 
@@ -128,7 +138,7 @@ Here $\mu$ and $\sigma^2$ are read mu and sigma squared. In the cellar $W_i$ is 
 | Two spreads | 36 and 2200 | See where the uncertainty comes from |
 | Stop after iron | Four rows, 1.75 and 35 | The number may depend on what is already there |
 | Peeking | Tired before the iron basket | When $20$ per basket is wrong |
-| Finite mean | Always three kilograms ahead | A condition that one forgets easily |
+| Finite mean | Stop at $20N+3$ | A condition that one forgets easily |
 
 ## Think about it
 

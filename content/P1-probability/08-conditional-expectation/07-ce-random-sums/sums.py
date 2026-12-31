@@ -70,6 +70,8 @@ if __name__ == '__main__':
     # the rule that looks at the coin first
     assert sorted(PEEK.items()) == [((), F(1, 2)), ((17,), F(1, 4)), ((17, 17), F(1, 8)), ((17, 17, 17), F(1, 8))]
     assert of(PEEK, len) == F(7, 8) and of(PEEK, sum) == F(119, 8) and 20 * F(7, 8) == F(35, 2) and float(F(119, 8)) == 14.875
+    # stop when the total is 20 N + 3: the first basket iron, or wicker and then two iron ones
+    assert HEAVY == 20 + 3 and LIGHT + 2 * HEAVY == 63 == 3 * 20 + 3 and LIGHT + HEAVY != 2 * 20 + 3
     # an insurer: 100 claims in the mean with the variance 100, each 500 in the mean with the standard deviation 500
     assert isclose(sqrt(100 * 500**2 + 500**2 * 100), 7071, abs_tol=.2)
     # Think about it: a die, then so many dice
