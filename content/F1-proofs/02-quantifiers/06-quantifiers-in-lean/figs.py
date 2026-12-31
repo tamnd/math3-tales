@@ -14,7 +14,7 @@ TEXT = {
         steps=['¬ ∃ y, ∀ x, x + y = 0', '∀ y, ∃ x, x + y ≠ 0', '∃ x, x + y ≠ 0', '1 - y'],
         words=['no y works for all x', 'each y has an x that breaks it', 'y is here now: find the x', '(1 - y) + y = 1, not 0'], commands=['push Not', 'intro y', 'exact'],
         meant=('what was meant', 'nobody else gets in'), stated=('the statement', 'one cut opens it'), proved=('the proof', 'b = c'), clerk='Does the proof fit?', we='Did we mean that?', here='in front of the grille: we', there='behind the grille: the clerk',
-        planks=[[(20, 330, 'For each x there is a y', 'a mill that makes parcels'), (350, 330, 'There is a y for each x', 'a parcel with a mill in it')],
+        planks=[[(20, 330, 'For each x there is a y', 'a mill that makes parcels'), (350, 330, 'There is one y for all x', 'a parcel with a mill in it')],
                 [(20, 330, '"For all" is a function', 'the mill'), (350, 330, '"There is" is a pair', 'the parcel')],
                 [(20, 660, 'One uses only names that have been called', 'read from the left')]],
         titles=['Three parcels. With 7 and the reason 7 times 7 is 49: yes. With 8, whose square is 64: no. With 7 and no reason: no',
@@ -24,15 +24,15 @@ TEXT = {
                 'Three boxes: what was meant, the statement, the proof. The clerk behind the grille compares the last two, and we compare the first two',
                 'Planks: at the bottom only names that have been called, then the function and the pair, on top the two orders']),
     'vi': dict(
-        witness='vật chứng', reason='lý do', missing='thiếu', yes='đúng', no='không', wrong='7 · 7 = 49', eight='8 · 8 = 64', mill='cối xay', arbitrary='một x tùy ý', parcel='gói',
+        witness='vật chứng', reason='lý do', missing='thiếu', yes='được', no='không', wrong='7 · 7 = 49', eight='8 · 8 = 64', mill='cối xay', arbitrary='một x tùy ý', parcel='gói',
         first='1. x bước vào', then='2. buộc gói lại', tied='1. buộc gói lại', later='2. x bước vào', known='đã biết x', unknown='x nào? chưa ai gọi',
         steps=['¬ ∃ y, ∀ x, x + y = 0', '∀ y, ∃ x, x + y ≠ 0', '∃ x, x + y ≠ 0', '1 - y'],
         words=['không y nào dùng được cho mọi x', 'mỗi y có một x làm nó kẹt', 'y đã ở đây: hãy tìm x', '(1 - y) + y = 1, khác 0'], commands=['push Not', 'intro y', 'exact'],
         meant=('điều muốn nói', 'không ai khác vào được'), stated=('mệnh đề', 'một kiểu mở được'), proved=('chứng minh', 'b = c'), clerk='Chứng minh có khớp không?', we='Có phải ý mình không?', here='trước song sắt: chúng ta', there='sau song sắt: người thư ký',
-        planks=[[(20, 330, 'Với mỗi x, tồn tại y', 'cối xay làm ra những cái gói'), (350, 330, 'Tồn tại y cho mọi x', 'một gói, bên trong có cối xay')],
+        planks=[[(20, 330, 'Với mỗi x, tồn tại y', 'cối xay làm ra những cái gói'), (350, 330, 'Có một y dùng cho mọi x', 'một gói, bên trong có cối xay')],
                 [(20, 330, '"Với mọi" là một hàm', 'cái cối'), (350, 330, '"Tồn tại" là một cặp', 'cái gói')],
                 [(20, 660, 'Chỉ dùng những cái tên đã được gọi', 'đọc từ trái sang phải')]],
-        titles=['Ba cái gói. Có 7 và lý do 7 nhân 7 là 49: đúng. Có 8, bình phương là 64: không. Có 7 mà không có lý do: không',
+        titles=['Ba cái gói. Có 7 và lý do 7 nhân 7 là 49: được. Có 8, bình phương là 64: không. Có 7 mà không có lý do: không',
                 'Một cái cối xay. Các số 5, 0 và -3 đi vào ở trên, và rơi ra những gói có vật chứng -5, 0 và 3',
                 'Ở trên, x vào cối rồi mới có gói chứa -x. Ở dưới, gói chứa -x buộc trước, sau đó x mới tới',
                 'Bốn khung nối nhau từ trên xuống bằng các lệnh push Not, intro y và exact',
@@ -105,7 +105,9 @@ def orders(t):
     s.text(530, 226, t['later'], bold=True)
     parcel(s, 46, 262, 210, 62, '-x', '?')
     s.text(151, 350, t['unknown'], ORANGE, bold=True)
-    s.arrow(490, 294, 270, 294, GREY, 3, '7 6')
+    s.arrow(500, 294, 352, 294, GREY, 3, '7 6')
+    for k in (-1, 1):
+        s.line(310, 294 - 13 * k, 336, 294 + 13 * k, ORANGE, 4)
     s.dot(530, 294, BLUE, 19)
     s.text(530, 300, 'x', '#fff', italic=True, bold=True, size=18)
     return s
