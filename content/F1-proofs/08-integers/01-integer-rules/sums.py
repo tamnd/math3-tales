@@ -1,29 +1,30 @@
-"""Every number and every claim of F1 8.1 that a reader can check."""
-from fractions import Fraction as Q
+"""The numbers of F1 8.1. A test of many cases is not a proof. The proofs stand in the tale."""
+from fractions import Fraction
+from itertools import product
 
-A = Q(7, 10)                                                      # the length of the shortest of the short stones in the pictures
-COUNT, TOP, LONG = 11306, 60, 61                                  # stones that Jexver has measured, the longest heap, and the stone behind it
-
-
-def orders(a, n):
-    """a, then a times a, then that many times that, and so on."""
-    out = [a]
-    for _ in range(n): out.append(out[-1]*out[-1])
-    return out
-
+NEAR = range(-9, 10)
+STEPS = [(n, -2 * n) for n in (3, 2, 1, 0, -1, -2, -3)]  # n and (-2) times n
+HALVES = [Fraction(1, 2 ** k) for k in range(1, 6)]
 
 if __name__ == '__main__':
-    some = [Q(n, d) for d in range(1, 9) for n in range(-12, 13)]
-    # the fractions keep the rules 1 to 7
-    for a in some[::7]:
-        for b in some[::5]:
-            assert a+b == b+a and a*b == b*a and not (a > 0 and b > 0 and not (a+b > 0 and a*b > 0))
-            assert all((a+b)+c == a+(b+c) and (a*b)*c == a*(b*c) and a*(b+c) == a*b+a*c for c in some[::11])
-        assert a+0 == a == 1*a and a+(-a) == 0 and 0*a == 0 and [a > 0, a == 0, -a > 0].count(True) == 1
-    # but there is no shortest one between 0 and 1
-    assert all(0 < a*a < a < 1 for a in some if 0 < a < 1)
-    assert orders(Q(1, 2), 2) == [Q(1, 2), Q(1, 4), Q(1, 16)] and orders(Q(2, 3), 3) == [Q(2, 3), Q(4, 9), Q(16, 81), Q(256, 6561)]
-    assert [a for a in some if 0 <= a <= 1 and a*a == a and a.denominator == 1] and {a for a in some if a*a == a} == {0, 1}
-    assert not [n for n in range(-1000, 1000) if 0 < n < 1] and not [n for n in range(1000) if 5 < n < 6]
-    assert (-4)*(3+(-3)) == 0 == (-4)*3+(-4)*(-3) and (-4)*(-3) == 12
-    assert LONG == TOP+1 and COUNT < 30000 and 5+3 == 8
+    for a, b, c in product(NEAR, repeat=3):
+        assert a + b == b + a and a * b == b * a
+        assert (a + b) + c == a + (b + c) and (a * b) * c == a * (b * c)
+        assert a * (b + c) == a * b + a * c
+        if a < b:
+            assert (a * c < b * c) == (c > 0) and (a * c > b * c) == (c < 0)
+        if a and a * b == a * c:
+            assert b == c
+    for a, b in product(NEAR, repeat=2):
+        assert a * 0 == 0 and (-a) * (-b) == a * b and abs(a * b) == abs(a) * abs(b)
+        assert (a * b == 0) == (a == 0 or b == 0)
+        assert [a > 0, a == 0, -a > 0].count(True) == 1
+        assert not a or a * a > 0
+    assert [v for _, v in STEPS] == [-6, -4, -2, 0, 2, 4, 6]
+    assert (-2) * (3 + (-3)) == 0 == (-2) * 3 + (-2) * (-3)
+    assert 0 * 2 == 0 * 5
+    assert (-3) * (-3) == 9 > -3 and not -3 > 1
+    assert [x for x in range(-50, 51) if x * x > x and not x > 1] == list(range(-50, 0))
+    assert not [s for s in range(-50, 51) if 0 < s < 1]
+    assert all(b == a * a or a * a < a for a, b in zip(HALVES[:-1], HALVES[1:], strict=True))
+    assert all(0 < s * s < s for s in HALVES)
