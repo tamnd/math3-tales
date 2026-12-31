@@ -8,19 +8,19 @@ TEXT = {
         titles=["Two boards on two nights, with the lamps p and not p and a bell", "Three platforms with signs, smoke, a flag, and the travellers",
                 "One arrow and four ways to begin", "The third chain as boxes that lie on each other", "Two questions about an argument", "The map of tale 1.5"],
         night=["train from platform 1", "no train from platform 1"], boards=['"or"', '"and"'], p="p", n="not p", rings="rings", silent="silent",
-        signs=["If the train leaves|from platform 1,|smoke rises over|the station.", "The train leaves|from platform 2,|or the points|are stuck.", "If the wind blows|from the north, the|train does not leave|from platform 3."],
+        wind="wind from the south", signs=["If the train leaves|from platform 1,|smoke rises over|the station.", None, "If the wind blows|from the north, the|train does not leave|from platform 3."],
         p6="divisible by 6", even="even", ways=[("p", "so q", "modus ponens"), ("not q", "so not p", "modus tollens"), ("q", "so p?", "broken by 4"), ("not p", "so not q?", "broken by 4")], known="known",
         given=["If the points are stuck,|the red lamp burns.", "The lamp is dark.", "Platform 2,|or the points are stuck."], steps=["The points are not stuck.", "The train leaves from platform 2."], tollens="modus tollens", other="one part falls away",
-        ask=["Does the end follow?", "Are the premises true?"], how=["look at the rows", "go and look"], yes="yes", no="no", trust="The end is true.", noend="We know nothing|about the end.", seven="7 is even, so 49 is even",
+        ask=["Does the end follow?", "Are the premises true?"], how=["look at the rows", "go and look"], yes="yes", no="no", trust="The end is true.", noend="This argument tells us|nothing about the end.", seven="7 is even, so 49 is even",
         search="look for a bad row:|all premises true, end false", none="there is none", some="there is one", valid="valid argument", bad="not valid", forms="modus ponens|modus tollens|chain rule", falls="from q to p|from not p to not q", prem="premises are true", end="the end is true"),
     "vi": dict(
         titles=["Hai tấm bảng trong hai đêm, có đèn p, đèn không p và chuông", "Ba sân ga với ba tấm biển, khói, lá cờ và các hành khách",
-                "Một mũi tên và bốn cách bắt đầu", "Chuỗi thứ ba vẽ thành các ô dựa lên nhau", "Hai câu hỏi cho một lập luận", "Bản đồ của chuyện 1.5"],
+                "Một mũi tên và bốn cách bắt đầu", "Lập luận thứ ba vẽ thành các ô dựa lên nhau", "Hai câu hỏi cho một lập luận", "Bản đồ của chuyện 1.5"],
         night=["tàu chạy từ sân ga số 1", "tàu không chạy từ đó"], boards=['"hoặc"', '"và"'], p="p", n="không p", rings="reo", silent="im",
-        signs=["Nếu tàu chạy|từ sân ga số 1|thì có khói bay|trên nhà ga.", "Tàu chạy|từ sân ga số 2,|hoặc ghi kẹt.", "Nếu gió thổi từ|phía bắc thì tàu|không chạy từ|sân ga số 3."],
-        p6="chia hết cho 6", even="chẵn", ways=[("p", "vậy q", "modus ponens"), ("không q", "vậy không p", "modus tollens"), ("q", "vậy p?", "số 4 phá hỏng"), ("không p", "vậy không q?", "số 4 phá hỏng")], known="đã biết",
+        wind="gió từ phía nam", signs=["Nếu tàu chạy|từ sân ga số 1|thì có khói bay|trên nhà ga.", None, "Nếu gió thổi từ|phía bắc thì tàu|không chạy từ|sân ga số 3."],
+        p6="chia hết cho 6", even="chẵn", ways=[("p", "vậy q", "modus ponens"), ("không q", "vậy không p", "modus tollens"), ("q", "vậy p?", "sai với số 4"), ("không p", "vậy không q?", "sai với số 4")], known="đã biết",
         given=["Nếu ghi kẹt|thì đèn đỏ sáng.", "Đèn đang tắt.", "Sân ga số 2,|hoặc ghi kẹt."], steps=["Ghi không kẹt.", "Tàu chạy từ sân ga số 2."], tollens="modus tollens", other="một phần bị loại",
-        ask=["Kết luận có được suy ra?", "Các tiền đề có đúng?"], how=["xem các hàng của bảng", "phải đi xem"], yes="có", no="không", trust="Kết luận đúng.", noend="Chưa biết gì|về kết luận.", seven="7 chẵn, vậy 49 chẵn",
+        ask=["Kết luận có suy ra được không?", "Các tiền đề có đúng không?"], how=["xem các hàng của bảng", "phải đi xem"], yes="có", no="không", trust="Kết luận đúng.", noend="Lập luận này chưa cho biết|kết luận đúng hay sai.", seven="7 chẵn, vậy 49 chẵn",
         search="tìm hàng xấu: mọi tiền đề|đều đúng, kết luận sai", none="không có", some="có một hàng", valid="lập luận hợp lệ", bad="không hợp lệ", forms="modus ponens|modus tollens|quy tắc bắc cầu", falls="từ q sang p|từ không p sang không q", prem="các tiền đề đúng", end="kết luận đúng"),
 }
 GREEN, WOOD, DARK, GOLD = "#2f6b4a", "#c9a36b", "#8a6236", "#ffd34d"
@@ -85,6 +85,8 @@ def station(t, num):
         s.dot(x, y + 6, "#9a9a9a", r)
     s.line(400, 45, 400, 4, INK, 2.5)
     s.poly([(400, 6), (400, 26), (360, 20), (364, 12)], ORANGE, INK, 1.2)
+    s.arrow(620, 40, 500, 40, BLUE, 3)
+    s.text(560, 26, t["wind"], size=16, italic=True)
     s.rect(280, 84, 34, 28, "#cfe3f2", INK, 1.5)
     s.rect(386, 84, 34, 28, "#cfe3f2", INK, 1.5)
     s.rect(334, 80, 32, 48, "#7d5a3a", INK, 1.5)
@@ -96,9 +98,15 @@ def station(t, num):
         s.text(x + 192, 375, i + 1, bold=True)
         s.rect(x + 101, 240, 8, 116, DARK, INK, 1)
         s.rect(x + 14, 142, 184, 100, "#fff", INK, 2, r=4)
-        k = words.count("|") + 1
-        for j, part in enumerate(words.split("|")):
-            s.text(x + 106, 197 + (j - (k - 1) / 2) * 21, part, size=15)
+        parts = words.split("|") if words else []
+        for j, part in enumerate(parts):
+            s.text(x + 106, 197 + (j - (len(parts) - 1) / 2) * 21, part, size=15)
+        if not words:
+            for k in range(3):
+                s.line(x + 30, 170 + k * 22, x + 180, 170 + k * 22, "#8a8a8a", 2, dash="9 5")
+            for k in range(38):
+                fx, fy = x + 24 + k * 47 % 166, 152 + k * 31 % 82
+                s.add(f'<circle cx="{fx}" cy="{fy}" r="{9 + k % 4 * 2}" fill="#eaf4fb" stroke="#a9cbe0" stroke-width="1.2"/>')
         if i < 2:
             for dx in (216, 226):
                 s.line(x + dx, 392, x + dx, 360, "#59606a", 3)

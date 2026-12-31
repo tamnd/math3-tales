@@ -46,7 +46,7 @@ At platform 3 hung: *If the wind blows from the north, the train does not leave 
 
 They waved to each other over the rails. Then they stopped waving, because one train cannot leave from two platforms. At least one of them had made a mistake, although both had begun with true signs and had seen well.
 
-![Figure 2. The three platforms with their signs. Oliver stands at platform 1, Alice at platform 3.](figs/02-en.svg)
+![Figure 2. The three platforms. Oliver stands at platform 1, Alice at platform 3. The sign at platform 2 is still under the foam.](figs/02-en.svg)
 
 How does one break a chain of thoughts? It does not help to say that the end feels wrong. One must look for a night on which all the signs are true and the end is false.
 
@@ -56,7 +56,7 @@ Oliver answered with a night for Alice's chain. The wind blows from the south, a
 
 ## When a chain holds
 
-Now they knew what they wanted. The signs and the things that one has seen are the **premises** of an argument, and the end is its **conclusion**. The argument is **valid** when the conclusion is true in each row in which all the premises are true. One bad row is enough to break it. If there is no bad row, it holds for ever, whatever the letters say. With the word from the golden frame: the sentence *if all the premises, then the conclusion* is a tautology.
+Now they knew what they wanted. The signs and the things that one has seen are the **premises** of an argument, and the end is its **conclusion**. (An "if" has a conclusion as well, the part behind the "then". So in this tale we say "the end" when we speak of an argument.) Each night is one row of the truth table, because it decides which of the sentences are true. The argument is **valid** when the end is true in each row in which all the premises are true. One bad row is enough to break it. If there is no bad row, it holds for ever, whatever the letters say. In other words, *if all the premises are true, then the end is true* is a tautology, like the timetable in the golden frame.
 
 Both mistakes had the same shape. They had used an "if" in a way in which it cannot be used. There are four ways to begin, and a sentence about numbers shows them all: *if a number is divisible by 6, it is even.*
 
@@ -67,15 +67,15 @@ Both mistakes had the same shape. They had used an "if" in a way in which it can
 | It is even ($q$) | It is divisible by 6 ($p$) | no | look at 4 |
 | It is not divisible by 6 ($\lnot p$) | It is not even ($\lnot q$) | no | look at 4 |
 
-The first two rows are good for each "if" in the world, because only one case breaks an "if", and there $p$ is true and $q$ is false. The old Latin names are still in use: from $p$ to $q$ is **modus ponens**, the way that puts, and from $\lnot q$ to $\lnot p$ is **modus tollens**, the way that takes away. The third row is Oliver with his smoke, who read the sign as its converse. The fourth is Alice with her wind, who read it as its inverse. Both have a name too: *affirming the conclusion* and *denying the hypothesis*.
+The first two rows are good for each "if" in the world, because only one case breaks an "if", and there $p$ is true and $q$ is false. The old Latin names are still in use: from $p$ to $q$ is **modus ponens**, the way that affirms, and from $\lnot q$ to $\lnot p$ is **modus tollens**, the way that denies. The third row is Oliver with his smoke, who read the sign as its converse. The fourth is Alice with her wind, who read it as its inverse. Both have a name too: *affirming the conclusion* and *denying the hypothesis*. Here the two words mean the parts of the "if".
 
 ![Figure 3. One "if" and four ways to begin. Two of them reach the other end, and two of them do not.](figs/03-en.svg)
 
 ## The third chain
 
-At platform 2 hung a longer sign: *The train leaves from platform 2, or the points are stuck.* And they still knew the sign of the afternoon: *If the points are stuck, the red lamp burns.* From the platform one could see the lamp, and it was dark.
+At platform 2 Vernaxa had wiped off the foam, and under it was a longer sign: *The train leaves from platform 2, or the points are stuck.* And they still knew the sign of the afternoon: *If the points are stuck, the red lamp burns.* From the platform one could see the lamp, and it was dark.
 
-Let $t$ be *the train leaves from platform 2*, $p$ *the points are stuck* and $q$ *the red lamp burns*. The premises are $t\lor p$, $p\Rightarrow q$ and $\lnot q$. With three letters there are eight rows, and nobody can hide in a ninth.
+Let $t$ be *the train leaves from platform 2*, $p$ *the points are stuck* and $q$ *the red lamp burns*. The premises are $t\lor p$, $p\Rightarrow q$ and $\lnot q$. With three letters there are eight rows.
 
 | $t$ | $p$ | $q$ | $t\lor p$ | $p\Rightarrow q$ | $\lnot q$ |
 |:---:|:---:|:---:|:---:|:---:|:---:|
@@ -104,7 +104,7 @@ Oliver was already on the stairs with both bags when Alice put hers down again. 
 
 So there are always two questions. *Does the end follow?* The table can answer that. *Are the premises true?* That needs somebody who goes and looks. And the inspector's report had said that lamp and bell were not both in order. If the lamp was the broken one, it would stay dark over the worst of points.
 
-Alice walked along the rails to the lamp and pressed the button for the test. The lamp burned red. She let go, and it was dark. So the lamp was in order, and since not both were, she now knew something about the bell as well, without going near it.
+Alice walked along the rails to the lamp and pressed the button for the test. The lamp burned red. She let go, and it was dark. So the lamp was in order. It could burn, and it was dark because the points were not stuck. And since not both were in order, she now knew something about the bell as well, without going near it.
 
 ::: {.verse}
 **How to Break a Chain**
@@ -114,8 +114,8 @@ Alice walked along the rails to the lamp and pressed the button for the test. Th
 | A night when every sign is right
 | And still the end is wrong that night.
 |
-| If one such night is to be found,
-| The chain is broken. Look around!
+| If even one such night is found,
+| The chain lies broken on the ground.
 | If you can show that there is none,
 | The chain will hold, and you are done.
 :::
@@ -149,13 +149,13 @@ The small numbers in $A_1,\dots,A_n$ only count the premises: the first, and so 
 | Valid argument | No night has true signs and a false end | To trust a chain without knowing what its letters mean |
 | Modus ponens, modus tollens | An "if" used from its beginning, or from its denied end | The two steps of which most proofs are made |
 | The two false forms | Smoke from the soup, wind from the south | To find the weak link in a bad proof |
-| Valid and true | Alice's finger on the test button | To check the premises too, and not only the chain |
+| Valid and true | Alice's finger on the test button | To look at the premises too, and not only at the chain |
 
 ## Think about it
 
 1. Is $(p\Rightarrow q)\lor(q\Rightarrow p)$ a tautology, a contradiction or neither of the two?
 2. "There is tea or there is cake. There is no tea. So there is cake." And: "There is tea or there is cake. There is tea. So there is no cake." Which argument is valid? Find a bad row for the other one.
-3. "If the night train is full, Vernaxa is in a good mood. She is in a good mood. So the train is full." What is the name of this mistake? Which two second sentences would give a valid argument, and with which end?
+3. "If the night train is full, Vernaxa is in a good mood. She is in a good mood. So the train is full." What is the name of this mistake? There are two ways to change the second sentence so that the argument is valid. Find both, and say which end each of them has.
 
 ::: {.answers}
 **Answers.** 1. A tautology. The first part is false only when $p$ is true and $q$ is false, and there $q\Rightarrow p$ is true. 2. The first one is valid: if "tea" is false, the "or" needs "cake". The second one is not valid. In the row with tea and cake both premises are true, and the end is false. 3. It is affirming the conclusion. With "The train is full" one may conclude that she is in a good mood, by modus ponens. With "She is not in a good mood" one may conclude that the train is not full, by modus tollens.
