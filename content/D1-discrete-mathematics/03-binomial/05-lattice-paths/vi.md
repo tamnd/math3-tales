@@ -11,7 +11,7 @@ Vậy là đã biết kết quả. Nhưng theo một lệ cũ của bến cảng
 
 ## Cuộc bỏ phiếu đi xuống bậc thang
 
-Alice muốn nhìn thấy việc đọc phiếu, và cô dùng luôn bậc thang. Cô đứng cạnh chú mèo trên viên đá cao nhất. Mỗi phiếu thuận, cô nhảy xuống sang phải. Mỗi phiếu chống, cô nhảy xuống sang trái. Bà cụ đọc:
+Nước ròng thấp như mỗi năm chỉ có một lần, nên bậc thang khô xuống tận bậc $10$. Alice muốn nhìn thấy việc đọc phiếu, và cô dùng luôn bậc thang. Cô đứng cạnh chú mèo trên viên đá cao nhất. Mỗi phiếu thuận, cô nhảy xuống sang phải. Mỗi phiếu chống, cô nhảy xuống sang trái. Bà cụ đọc:
 
 $$\begin{aligned}&\text{thuận, thuận, chống, thuận, chống,}\\&\text{chống, thuận, chống, thuận, thuận.}\end{aligned}$$
 

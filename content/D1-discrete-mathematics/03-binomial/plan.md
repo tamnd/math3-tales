@@ -25,7 +25,7 @@ Words that stay the same in all tales: the top step is step 0, the first place f
 | 3.3 | A slate with a gap | One rower climbs in and out, and all crews are paired | If the sizes gather round the middle, how large is the middle stone? |
 | 3.4 | A bet | The best guess loses eleven times out of twelve | How often does one side lead all the time? |
 | 3.5 | An election | A paper is folded and a bad reading becomes a different reading | What is left if one keeps only odd and even? |
-| 3.6 | Paint is short | A triangle full of triangles looks up from the stair | What can one be sure of without counting? (the workshop has the door to Chapter 4) |
+| 3.6 | Paint is short | A triangle full of triangles looks up from the stair | Which question would you put to a stone next? (the workshop answers it and has the door to Chapter 4) |
 
 ## Taken on trust
 

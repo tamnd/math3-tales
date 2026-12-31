@@ -11,7 +11,7 @@ So the result was known. But an old rule of the harbour says that every slip mus
 
 ## The vote walks down the stair
 
-Alice wanted to see the reading, and she used the stair for it. She stood next to the cat on the top stone. At each yes she hopped down to the right, and at each no she hopped down to the left. The keeper read out:
+The tide was as low as it is only once a year, and the stair stood dry down to step $10$. Alice wanted to see the reading, so she used the stair for it. She stood next to the cat on the top stone. At each yes she hopped down to the right, and at each no she hopped down to the left. The keeper read out:
 
 $$\text{yes, yes, no, yes, no, no, yes, no, yes, yes.}$$
 
