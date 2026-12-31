@@ -23,8 +23,8 @@ TEXT = {
                    plates='đĩa', spoons='thìa', glasses='cốc', pots='nồi', bowls='bát', trays='khay', floor='sàn nhà',
                    praise='khen súp ngon', pudding='ăn nốt bánh'),
         pair='một cặp', guard='một lính gác', out='người ngoài nhóm', worst='nhóm thiếu nhiều nhất', known='những việc nhóm biết', other='những việc khác', none='không có dải nào',
-        road=[('Bảy người, bảy việc', 'bốn người chỉ biết hai'), ('Số thiếu', 'nhóm tệ nhất: hai'), ('Việc bằng giấy', 'thêm hai, rồi bớt hai'),
-              ('Lính gác', 'nhóm ấy chỉ chỗ'), ('Hai số bằng nhau', 'cứ có hai bên là được'), ('Ba bà cô', 'không hai bên thì hỏng')],
+        road=[('Bảy người, bảy việc', 'bốn người chỉ biết hai'), ('Số thiếu', 'nhóm thiếu nhiều nhất: hai'), ('Việc bằng giấy', 'thêm hai, rồi bớt hai'),
+              ('Lính gác', 'nhóm ấy chỉ chỗ'), ('Hai số bằng nhau', 'cứ có hai bên là được'), ('Ba bà cô', 'thiếu hai bên thì hỏng')],
         titles=['Bảy người và bảy việc với mười lăm dải ruy băng. Có khung quanh bốn người đầu và quanh đĩa với thìa',
                 'Vẫn tấm bảng ấy, thêm hai tấm thẻ ở dưới, ai cũng có dải tới đó. Bảy cặp nét đậm',
                 'Năm cặp nét đậm, và khiên ở thợ may, thợ dệt, thợ bánh, đĩa và thìa',
@@ -56,8 +56,12 @@ def board(s, t, jobs, pairs=(), marks=(), dy=44, y0=34):
     left, right = {p: y0 + i * dy for i, p in enumerate(PEOPLE)}, {j: y0 + i * dy for i, j in enumerate(jobs)}
     lines = LINES + [(p, j) for p in PEOPLE for j in jobs if j in PAPER]
     for p, j in lines:
-        if (p, j) not in pairs:
-            s.line(240, left[p], 440, right[j], '#cdb48f' if j in PAPER else THIN, 1.4 if j in PAPER else 1.8, dash='4 4' if j in PAPER else None)
+        if (p, j) not in pairs and j in PAPER:  # everybody knows a paper job: only the two ends are drawn
+            up = right[j] - left[p]
+            s.line(240, left[p], 266, left[p] + .13 * up, '#a8874f', 1.4, dash='4 3')
+            s.line(410, right[j] - .15 * up, 440, right[j], '#a8874f', 1.4, dash='4 3')
+        elif (p, j) not in pairs:
+            s.line(240, left[p], 440, right[j], THIN, 1.8)
     for p, j in pairs:
         s.line(240, left[p], 440, right[j], ORANGE if j in PAPER else BLUE, 6)
     ends = {e for pair in pairs for e in pair}

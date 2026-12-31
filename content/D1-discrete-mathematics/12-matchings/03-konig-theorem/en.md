@@ -15,7 +15,7 @@ The postman, the barber, the teacher and the innkeeper knew only the plates and 
 
 ## How much is missing?
 
-Oliver knew how to look at groups by now. Yesterday he had only said "short" or "not short". Today he wrote down *how many* jobs are missing, that is, the number of people in the group minus the number of jobs that they know together.
+Oliver knew how to look at groups by now. Yesterday he had only said "short" or "not short". Today he wrote down *how many* jobs are missing, that is, the number of people in the group minus the number of jobs that they know together. The baker alone knows four jobs, which gives $1-4=-3$. That means that he has three jobs to spare. A group without people is missing nothing, so the worst group is never below $0$.
 
 | Group | People | Jobs that they know together | Missing |
 | --- | --- | --- | --- |
@@ -35,11 +35,11 @@ Oliver was afraid that the troubles of different groups might add up. Alice thou
 
 There was no such job on the list, so she invented one. She wrote *praise the soup* on a card and pinned it to the right side. Everybody can praise soup. So she stretched a ribbon to this card from each of the seven people. Then she made a second card, *finish the pudding*, and used seven more ribbons.
 
-What had this done to Oliver's numbers? Each group now knew two jobs more than before. No group had been short by more than two. So now *no group was short at all*, neither the four in the frame nor any other. And about lists of that kind they had known everything since Tuesday: if no group is short, everybody gets a job.
+What had this done to Oliver's numbers? Each group now knew two jobs more than before. No group had been short by more than two. So now *no group was short at all*, neither the four in the frame nor any other. And about lists of that kind they had known everything since Tuesday: if no group is short, everybody gets a job. There were nine jobs for seven people now, but that only means that two jobs stay on the board.
 
 So there had to be a plan for all seven, and before long they had it on the board. The barber praised the soup, and the innkeeper finished the pudding.
 
-![Figure 2. Two invented jobs, which everybody can do. Now all seven people have a job.](figs/02-en.svg)
+![Figure 2. Two invented jobs, which everybody can do. The short dashed lines remind us of that. Now all seven people have a job.](figs/02-en.svg)
 
 Then Alice took the two paper jobs down again. With them went the barber and the innkeeper, since each job in a plan belongs to one person only. The other five pairs stayed where they were, and these were real ones, with real plates.
 
@@ -76,17 +76,17 @@ Is each ribbon watched? A ribbon begins either outside the frame or inside. If i
 | guards on people | everybody outside the worst group | 3 |
 | guards on jobs | the jobs that the worst group knows | 2 |
 
-It is no accident that both sums gave $5$. For the guards one starts with seven people and puts two jobs in the place of the four in the frame. That makes two fewer than seven. And for the pairs one takes away the two paper jobs. It is the same two both times, the number of jobs that the worst group is missing.
+Both ways of counting gave $5$. For the guards one starts with seven people, takes away the four in the frame and adds their two jobs, so $7-4+2=5$. For the pairs one takes away the two paper jobs, so $7-2=5$. Both times the seven became smaller by two, and two is the number of jobs that the worst group is missing.
 
 ![Figure 4. No ribbon runs from the worst group to a job that it does not know. So guards at two places are enough.](figs/04-en.svg)
 
 Professor Abel asked what would have happened with another list. They went through the whole day once more and put in other numbers. If no group is short at all, everybody gets a job, and one simply puts a guard on each person. Otherwise the worst group is short by some number. One invents that many paper jobs, everybody gets a job, and one takes the paper down. The worst group also gives the places for the guards, and there are exactly as many guards as pairs that are left.
 
-On Monday the rule had been that there are at most as many pairs as guards. That was a wall, and nobody knew whether one can always get right up to it. Now they knew. *If there are two sides, then the most pairs and the fewest guards are always the same number.* So if a plan is the best, one can also prove it, and the proof is a handful of guards.
+On Monday the rule had been that there are at most as many pairs as guards. But nobody knew whether the two numbers can always be made equal. Now they knew. *If there are two sides, then the most pairs and the fewest guards are always the same number.* So if a plan is the best, a handful of guards is enough to prove it.
 
-## The same thing without cats
+## The same thing in a table
 
-The clerk trusted tables more than ribbons. He made one with a row for each person and a column for each job, and he wrote $1$ where the person knew the job, and $0$ where not. The ribbons had turned into ones.
+The clerk trusted tables more than ribbons. He made one with a row for each person and a column for each job, and he wrote $1$ where the person knew the job, and $0$ where not.
 
 What is a pair in this table? A $1$. In a plan no two pairs share a person or a job, so no two of the chosen ones stand in the same row or in the same column. And what is a guard? He watches all ones in one row, or all ones in one column. The clerk never crosses anything out, so for each guard he laid a ruler over a row or over a column.
 
@@ -102,7 +102,7 @@ Among three aunts there is only one pair, and the third stands beside the sofa. 
 
 ![Figure 6. Three aunts. There is at most one pair, but it takes two guards.](figs/06-en.svg)
 
-Where does the proof stop working? Alice tried to invent something for the aunt who was left over. But an invented job needs a side on which one can pin it up, and here there was no other side. There were only aunts. The proof had used the two sides from the first card to the last. Without them the claim can be false, as with the five children on the stairs.
+Where does the proof stop working? Alice tried to invent something for the aunt who was left over. But an invented job needs a side on which one can pin it up, and here there was no other side. There were only aunts. The proof needs the side of the jobs, because that is where the paper cards go. Without two sides the claim can be false, as with the five children on the stairs.
 
 ## The road so far
 
@@ -110,7 +110,7 @@ Where does the proof stop working? Alice tried to invent something for the aunt 
 
 The clerk sent off his order. *Five aprons. Reason: three people and two jobs watch every ribbon.* Then he put on his coat, but he did not get as far as the door. More guests had arrived, with bags and boxes. The inn was full, and they were to sleep here in the hall, on camp beds. Each of them had something to say about it. One could sleep only by the wall, one only near the stove, and one never next to a trombone.
 
-How many of them could have a bed that suited them was now a question with an answer. But a number is not yet a bed. To look at all groups, one needs about a million steps for twenty guests, and even then one has only the number. How does one find the plan itself, at night, while everybody is already in a nightshirt?
+How many of them could have a bed that suited them was now a question with an answer. But to look at all groups, one needs about a million steps for twenty guests, and even then one has only the number. How does one find the plan itself, at night, while everybody is already in a nightshirt?
 
 ## The mathematical secret
 
@@ -151,6 +151,6 @@ For a table of zeros and ones this says: the largest number of ones, no two of t
 
 ## History notes
 
-**The Hungarian Method.** Kőnig published the theorem about pairs and guards in 1931. In the same year Jenő Egerváry in Budapest carried it further, to tables in which each cell has a price. That is the question of a clerk who wants a job for everybody and also has to pay as little as possible. Later Harold Kuhn used Egerváry's ideas for a fast method that answers it, and he called it the Hungarian Method. Under this name one still learns it today. Kőnig did not live to see that. He had helped colleagues who were persecuted, and he died in October 1944.
+**The Hungarian Method.** Kőnig published the theorem about pairs and guards in 1931. In the same year Jenő Egerváry in Budapest carried it further, to tables in which each cell has a price. That is the question of a clerk who wants a job for everybody and also has to pay as little as possible. Later Harold Kuhn used Egerváry's ideas for a fast method that answers it, and he called it the Hungarian Method. Under this name one still learns it today. Kőnig did not live to see that. He came from a Jewish family, and he had helped mathematicians who were persecuted. In October 1944 a new government in Budapest turned against the Jews of the city, and he was in danger himself. He took his own life on 19 October 1944.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Jenő Egerváry" and "Dénes Kőnig", MacTutor History of Mathematics.*

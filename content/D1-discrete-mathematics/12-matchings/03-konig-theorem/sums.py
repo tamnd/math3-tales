@@ -42,6 +42,7 @@ if __name__ == '__main__':
     assert len(LINES) == 15 and {j for _, j in LINES} == set(JOBS)
     assert worst(KNOWS) == (2, [tuple(BENCH)])
     assert [missing(KNOWS, g) for g in (PEOPLE[:1], PEOPLE[:3], PEOPLE[:4], PEOPLE[:5], PEOPLE)] == [0, 1, 2, 1, 0]
+    assert missing(KNOWS, ['baker']) == 1 - 4 == -3 and missing(KNOWS, ()) == 0 and 7 - 4 + 2 == 5
     more = {p: KNOWS[p] + PAPER for p in PEOPLE}
     assert worst(more)[0] == 0 and worst({p: KNOWS[p] + PAPER[:1] for p in PEOPLE})[0] == 1
     assert all(j in more[p] for p, j in PLAN) and len({j for _, j in PLAN}) == 7 and len(REAL) == 5
