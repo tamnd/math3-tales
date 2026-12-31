@@ -22,16 +22,16 @@ TEXT = {
                 'Six boxes: the model, ask the children, a machine, the staircase, first meeting, mean and 1']),
     'vi': dict(
         book='cuốn gia phả', ribbon='dải ruy băng đen', blank='để trắng', page=['trang 1', 'trang 2', 'trang 3', 'trang 4', 'trang 5'],
-        line='độ cao = s', curve='G(s)', first='chỗ gặp đầu tiên', second='chỗ gặp thứ hai', names=['Thưa dần, trung bình 0,75', 'Ngang bằng, trung bình 1', 'Quince, trung bình 1,25'],
+        line='độ cao = s', curve='G(s)', first='chỗ gặp đầu tiên', second='chỗ gặp thứ hai', names=['Thưa dần, kỳ vọng 0,75', 'Ngang bằng, kỳ vọng 1', 'Quince, kỳ vọng 1,25'],
         count='số tên ở trang cuối', chance='xác suất dòng họ tắt',
         road=[('Mô hình', '0, 1 hoặc 2 con'), ('Hỏi những đứa con', 'mỗi người con một nhánh'), ('Một cỗ máy', 'thêm một trang: G(q)'),
-              ('Cầu thang', 'đi lên từ số 0'), ('Chỗ gặp đầu tiên', 'xác suất dòng họ tắt'), ('Trung bình và số 1', 'không quá 1: chắc chắn tắt')],
+              ('Cầu thang', 'đi lên từ số 0'), ('Chỗ gặp đầu tiên', 'xác suất dòng họ tắt'), ('Kỳ vọng và số 1', 'không quá 1: chắc chắn tắt')],
         titles=['Ông giữ kho, Alice và Oliver bên bàn có cuốn sách mở. Oliver cầm một dải ruy băng đen',
                 'Cây gia đình trên bốn trang: Augustus, rồi Barnaby và Mary Lou, rồi Ada và Ben, rồi Clement, Dora và Ellis. Trang thứ năm để trắng',
                 'Đường cong của G và đường thẳng chéo. Cầu thang từ 0 leo lên giữa hai đường, tới chỗ gặp đầu tiên tại một phần hai. Chỗ gặp thứ hai tại 1',
                 'Ba đồ thị nhỏ. Hai đường cong đầu ở phía trên đường thẳng cho đến 1, đường thứ ba cắt đường thẳng tại một phần hai',
                 'Bốn cột cao một phần hai, một phần tư, một phần tám và một phần mười sáu',
-                'Sáu ô: mô hình, hỏi những đứa con, một cỗ máy, cầu thang, chỗ gặp đầu tiên, trung bình và số 1']),
+                'Sáu ô: mô hình, hỏi những đứa con, một cỗ máy, cầu thang, chỗ gặp đầu tiên, kỳ vọng và số 1']),
 }
 
 
@@ -83,25 +83,29 @@ def draw(lang, t, num):
         s.line(*q(v, 0), *q(v, 1), PALE, 1)
         s.line(*q(0, v), *q(1, v), PALE, 1)
         s.text(q(v, 0)[0], 490, num(v), GREY, size=14)
-        s.text(100, q(0, v)[1] + 5, num(v), GREY, at='end', size=14)
+        if v != .25:
+            s.text(100, q(0, v)[1] + 5, num(v), GREY, at='end', size=14)
     s.text(100, 490, '0', GREY, at='end', size=14)
     graph(s, q, QUINCE)
+    q1, q2, q3 = (float(v) for v in ended(QUINCE, 3))
+    s.text(100, q(0, q1)[1] + 5, f'q₁ = {num(.25)}', at='end', bold=True, size=15)
+    for a, b, word in ((q1, q2, 'q₂'), (q2, q3, 'q₃')):
+        s.line(*q(0, b), *q(a, b), INK, 1.2, '4 4')
+        s.text(100, q(0, b)[1] + 5, word, at='end', bold=True, size=15)
     x = y = 0.
-    for r, v in enumerate(ended(QUINCE, 14)):
-        v = float(v)
+    for v in map(float, ended(QUINCE, 14)):
         s.line(*q(x, y), *q(x, v), ORANGE, 2.5)
         s.line(*q(x, v), *q(v, v), ORANGE, 2.5)
-        if r < 3:
-            s.text(q(x, v)[0] - 8 if r else q(.09, 0)[0], q(x, v)[1] + (-9 if r else 21), f'q{"₁₂₃"[r]}', at='end' if r else 'middle', bold=True)
+
         x = y = v
     for v in (.5, 1):
         s.dot(*q(v, v), INK, 7)
     s.text(q(.5, 0)[0] + 16, q(0, .5)[1] + 22, t['first'], at='start', bold=True)
     s.text(q(1, 0)[0] + 14, q(0, 1)[1] + 6, t['second'], at='start', bold=True)
-    s.arrow(570, 250, q(.83, 0)[0] + 5, q(0, .83)[1] + 5, GREY, 1.5, head=8)
-    s.text(562, 268, t['line'], at='start', size=15)
-    s.arrow(570, 330, q(.7, 0)[0] + 6, q(0, float(value(QUINCE, .7)))[1] + 6, BLUE, 1.5, head=8)
-    s.text(576, 336, t['curve'], at='start', size=15)
+    s.arrow(330, 112, q(.76, 0)[0] - 2, q(0, .76)[1] - 1, GREY, 1.5, head=8)
+    s.text(322, 112, t['line'], at='end', size=15)
+    s.arrow(556, 250, q(.76, 0)[0] + 2, q(0, float(value(QUINCE, .76)))[1] + 2, BLUE, 1.5, head=8)
+    s.text(562, 260, t['curve'], at='start', size=15)
     s.save('03', lang, next(names))
 
     s = Sheet(700, 270)

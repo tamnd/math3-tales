@@ -38,8 +38,8 @@ Such a story, in which each member of a generation has a chance number of childr
 | Just a parrot and a ball.
 | Mary Lou had two again,
 | Ada first, and later Ben.
-| Three came next. And then, all white,
-| Lies the page we cannot write.
+| Three came next. Then, clean and white,
+| Comes a page we cannot write.
 :::
 
 ## Oliver ties the ribbon
@@ -74,13 +74,13 @@ Until now $s$ was only there to keep the tickets apart. Here a chance has taken 
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Chance that the name has ended | 0.250 | 0.344 | 0.395 | 0.427 | 0.448 | 0.489 | 0.499 |
 
-The machine can do more. If we put a whole hanger into it, we get $G(G(s))$, and this is the hanger for the number of names two pages after Augustus. The reason is the product rule of tale 9.2: with $k$ children the names of that page are a sum of $k$ independent counts, and this sum has the hanger $G(s)^k$. The mean of that page is $1.25\cdot1.25=1.5625$.
+
 
 ## The staircase
 
 Where does the row of numbers go? We draw the curve of $G$, and with it the slanted line on which the height is equal to $s$. Start at $0$. Go up to the curve: the height there is $q_1$. Go across to the line, and this height becomes the next $s$. Go up to the curve again: $q_2$. It is a staircase between the curve and the line.
 
-![Figure 3. The staircase. Up to the curve, across to the line. The steps get smaller towards the first meeting.](figs/03-en.svg)
+![Figure 3. The staircase. Up to the curve, across to the line. The steps get smaller towards the first meeting. The marks q₁, q₂ and q₃ show how high the first three steps reach.](figs/03-en.svg)
 
 The stairs lead to the place where the curve and the line meet. There $G(s)=s$, and the machine gives back what one puts in:
 
@@ -88,11 +88,15 @@ $$\tfrac12s^2-\tfrac34s+\tfrac14=0,\qquad\text{or}\qquad(2s-1)(s-1)=0$$
 
 So there are two meetings, at $s=\frac12$ and at $s=1$. Oliver pointed at the second one. "One! I said so." It is true that $1$ solves the equation. But it does so for each family in the world, because $G(1)$ is always $1$. The equation alone does not tell us which meeting is ours. The staircase does.
 
-It starts at $0$, below both meetings. The curve never goes down, as we saw in tale 9.1. So if $q_r$ is below $\frac12$, then $q_{r+1}=G(q_r)$ is below $G\left(\frac12\right)=\frac12$, or at most equal to it. No step gets past the first meeting. The numbers go up, they stay below $\frac12$, and so they settle down somewhere. The place where they settle is again a meeting, for a curve without jumps gives there just what one puts in. Below $\frac12$ there is none. So they settle at $\frac12$.
+It starts at $0$, below both meetings. The curve never goes down, as we saw in tale 9.1. So if $q_r$ is below $\frac12$, then $q_{r+1}=G(q_r)$ is at most $G\left(\frac12\right)=\frac12$. No step gets past the first meeting. And the numbers never fall: a family that has ended within $r$ pages has also ended within $r+1$ pages.
 
-The chance that the name of one Quince ends some day is $\frac12$. Neither the end nor the future of the name is sure.
+Numbers that only rise and never pass $\frac12$ come closer and closer to some height $h$. Which height is it? High up on the stairs, $q_r$ and the next number $q_{r+1}$ are both almost $h$. The curve has no jumps, so $G(q_r)$ is almost $G(h)$. But $G(q_r)$ is the next number, and that is almost $h$. So $G(h)=h$, and $h$ is a meeting. Below $\frac12$ there is none. The numbers go to $\frac12$.
+
+The chance that the name of one Quince ends some day is $\frac12$.
 
 Alice did not trust the stairs at once. She let the archivist's calculating machine invent $10{,}000$ families by our table, each with $100$ pages at most. When a page had $200$ names, she took this family as safe. In $5{,}015$ families the name ended. The chance $\frac12$ predicts $5{,}000$, and a number like this is usually wrong by about $50$. This proves nothing, but it would have shown a big mistake.
+
+The machine can do one thing more. If we put a whole hanger into it, we get $G(G(s))$, and this is the hanger for the number of names two pages after Augustus. With $k$ children this number is a sum of $k$ independent counts, and by tale 9.2 such a sum has the hanger $G(s)^k$.
 
 ## Three other families
 
@@ -104,13 +108,13 @@ Is it always a half? No, that comes from the table. And often there is no first 
 | Level | $\frac12$, $0$, $\frac12$ | 1 | $(s-1)^2=0$ | for sure |
 | Quince | $\frac14$, $\frac14$, $\frac12$ | 1.25 | $(2s-1)(s-1)=0$ | with the chance $\frac12$ |
 
-The mean decides, and one can see why at the right end of the curve. All curves arrive at the point $(1,1)$, where the line also arrives. The line has the slope $1$. The curve has the mean as its slope there (tale 9.1). If the mean is larger than $1$, the curve is steeper at the end, so it must come from below the line. At $s=0$ it is not below the line. So it has met the line before.
+The mean decides, and one can see why at the right end of the curve. All curves arrive at the point $(1,1)$, where the line also arrives. The line has the slope $1$. The curve has the mean as its slope there (tale 9.1). Let the mean be larger than $1$. Then the curve is steeper there than the line. Go back a small step from $(1,1)$: the curve falls more than the line, so it now lies below the line. But at $s=0$ the curve has the height $\frac14$, and the line has the height $0$. Between above and below there must be a crossing, and this is the first meeting.
 
 If the mean is at most $1$ and two or more children are possible, the curve gets steeper all the way and reaches its largest slope at the end. Before it, its slope is smaller than $1$, so it stays above the line until $1$. There is only one meeting, and the staircase climbs to $1$. If two or more children are not possible, the curve is a straight line, and it also stays above, as long as $0$ children have some chance.
 
 ![Figure 4. Three curves and the line. Only the last curve arrives from below, and it has met the line before.](figs/04-en.svg)
 
-The level family surprised everybody. On average one name is followed by one name, and still the name ends for sure. A mean of $1$ does not hold a family in its place. After $100$ pages about $98$ of $100$ such names have ended. The few that are left stand on pages with about $53$ names on average, and they alone keep the mean at $1$.
+The level family surprised everybody. On average one name is followed by one name, and still the name ends for sure. After $100$ pages about $98$ of $100$ such names have ended. The few that are left stand on pages with about $53$ names on average, and they alone keep the mean at $1$.
 
 One family with the mean $1$ is an exception: if each person has exactly one child with the name, nothing is left to chance. Then the curve is the line itself, and the name never ends.
 
@@ -167,6 +171,6 @@ How to read the signs: a small $r$ counts the generations after the first one, a
 
 ## History notes
 
-**The second meeting.** Francis Galton asked in the "Educational Times" how many family names die out in the course of time. He got one answer, and it was wrong. So the Reverend H. W. Watson took up the problem, and in the 1870s both published it together. Watson put the function into itself, page after page, as we did. In one of his examples the mean was $1.25$, and after ten generations his chance was $0.533$. He then took the solution $1$ and wrote that all surnames tend to extinction. His own numbers go to about $0.553$, as we calculated for this note. It is the smaller solution of his equation.
+**The second meeting.** Francis Galton asked in the "Educational Times" how many family names die out in the course of time. He got one answer, and it was wrong. So the Reverend H. W. Watson took up the problem, and in the 1870s both published it together. Watson put the function into itself, page after page, as we did. In one of his examples the mean was $1.25$, and after ten generations he printed the chance $0.533$. (We get $0.534$.) He then took the solution $1$ and wrote that all surnames tend to extinction. His own numbers go to about $0.553$, as we calculated for this note. It is the smaller solution of his equation.
 
 *Source: H. W. Watson and F. Galton, "On the Probability of the Extinction of Families", Journal of the Anthropological Institute 4 (1875), pages 138 to 144.*
