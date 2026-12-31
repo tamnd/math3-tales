@@ -5,7 +5,7 @@ quote: "I am told that I came up heads five times. I must have been looking the 
 by: "An honest coin"
 ---
 
-Monday and Friday have never been introduced to each other. There are three days between them, and by the time Friday comes in at one end of the week, Monday has long gone out at the other. All the same, the grandmother of the farmer had said all her life: west wind on Monday, west wind on Friday.
+Monday and Friday have never been introduced to each other. By the time Friday comes in at one end of the week, Monday has long gone out at the other. All the same, the grandmother of the farmer had said all her life: west wind on Monday, west wind on Friday.
 
 It was Wednesday morning, and the note of the farmer was still on the kitchen table. The keeper took down her book of winds. It had $120$ weeks in it, and each day had an arrow for its wind.
 
@@ -21,7 +21,7 @@ They crossed out $80$ weeks. Of the $40$ that were left, $10$ had a west wind on
 
 ## Strangers
 
-The grandmother had been right in one week out of four, and that is often enough to be remembered for. But the Monday had told her nothing. Two events are called **independent** if the news of one does not change the chance of the other. In everyday life an independent person asks nobody for advice. Here the word says less: it is about chances, and it always speaks of two events or more, never of one alone.
+After one west Monday out of four the grandmother had been right, and that is often enough to be remembered for. But the Monday had told her nothing. Two events are called **independent** if the news of one does not change the chance of the other. The word is about chances, and it always speaks of two events or more, never of one alone.
 
 ![Figure 1. The 120 weeks, twice. On the left the share of Fridays with west wind is the same in both columns. On the right it is not.](figs/01-en.svg)
 
@@ -33,21 +33,21 @@ $$\frac{10}{120}=\frac1{12}=\frac13\cdot\frac14$$
 
 For independent events you may multiply the plain chances. If the weight of "both" is this product, the events are independent, and if it is anything else, they are not.
 
-In a real book of winds the numbers hardly ever come out as exactly as here, even if the two days have nothing to do with each other. How far off they may be is a question for tomorrow.
+In a real book of winds the numbers hardly ever come out as exactly as here, even if the two days have nothing to do with each other. So a small difference alone proves nothing. Tale 15.5 will show how far a share may stray by chance.
 
-And neighbours? Thursday and Friday share a night. West wind blew on $36$ Thursdays, and on $24$ of these it still blew on Friday. After a west wind on Thursday, the chance for Friday is $\frac{24}{36}=\frac23$, and not $\frac14$. So Thursday does tell something about Friday.
+And neighbours? Thursday and Friday share a night. West wind blew on $36$ Thursdays, and on $24$ of these it still blew on Friday. After a west wind on Thursday, the chance for Friday is $\frac{24}{36}=\frac23$. After another wind on Thursday it is only $\frac{6}{84}=\frac1{14}$. So Thursday does tell something about Friday.
 
 ## Two who never meet
 
 Oliver had found an easier way to spot strangers. Sun and rain are never in the book on the same morning, he said. They never meet. So they must be independent.
 
-Try it with the news. The word of this morning is "sun". How large is the chance now that the word is "rain"? It was $0.1$, and it has just fallen to $0$. That is a very large effect. Two events that exclude each other know a great deal about each other, as two people do who take care never to be in one room. The product says the same: $0.4\cdot0.1$ is $0.04$, and "sun and rain together" weighs $0$.
+Try it with the news. The word of this morning is "sun". How large is the chance now that the word is "rain"? It was $0.1$, and it has just fallen to $0$. That is a very large effect. Two mutually exclusive events know a great deal about each other, as two people do who take care never to be in one room. The product says the same: $0.4\cdot0.1$ is $0.04$, and "sun and rain together" weighs $0$.
 
-![Figure 2. The news "sun" takes everything from rain. Two events that exclude each other are not independent.](figs/02-en.svg)
+![Figure 2. The news "sun" takes everything from rain. Two mutually exclusive events are not independent.](figs/02-en.svg)
 
 ## The sixth throw
 
-There were cups to be washed. Oliver took a coin and proposed that he would wash them on heads. It fell on heads five times in a row, and he washed five times. "Now it must be tails," he said, with his sleeves up.
+There were cups to be washed. Oliver took a blue coin and proposed that he would wash them on heads. It fell on heads five times in a row, and he washed five times. "Now it must be tails," he said, with his sleeves up.
 
 Must it? Take a fair coin, on which each row of six results weighs the same. There are $2^6=64$ such rows. The news is that the first five are heads. How many rows agree with that?
 
@@ -67,24 +67,24 @@ It was in the model from the beginning. Whoever gives all $64$ rows the same wei
 | But how is any coin to know
 |     How all the others fared?
 |
-| It has no notebook and no ear,
-|     It never looks behind.
-| Two rows are all that still are here,
-|     And they're of equal kind.
+| It has no notebook, pays no heed,
+|     It has not kept the score.
+| Two rows are left for us to read
+|     Of all the sixty-four.
 |
-| One row has tails, one heads, at last,
+| One ends in heads, and one in tails,
 |     And both weigh just the same.
-| The coin knows nothing of its past.
-|     It doesn't know its name.
+| The coin remembers no old tales,
+|     Not even its own name.
 :::
 
 ## What the keeper saw under the hat
 
-Oliver threw heads and washed the cups a sixth time. Then Alice took his coin, and a red one from her pocket, turned her back, and threw both on the windowsill. She put a hat over each of them. The keeper stood at the stove and could see only the hats.
+Oliver threw heads and washed the cups a sixth time. Then Alice took his blue coin, and a red one from her pocket, turned her back, and threw both on the windowsill. She put a hat over each of them. The keeper stood at the stove and could see only the hats.
 
 "I'll tell you one thing," said Alice. "They show the same." The keeper shrugged, because this told her nothing about the red coin. Then Alice lifted the hat of the blue coin, and it was a tail. "The red one is a tail too," said the keeper, and she had not taken one step from the stove.
 
-It is no magic, and it is odder than it looks. There are three facts, and Alice's pairs of coins have four cases of equal weight:
+It is no magic. There are three facts, and Alice's pairs of coins have four cases of equal weight:
 
 | Red coin | Blue coin | Red is heads | Blue is heads | Both the same |
 |---|---|---|---|---|
@@ -93,7 +93,7 @@ It is no magic, and it is odder than it looks. There are three facts, and Alice'
 | tails | heads | no | yes | no |
 | tails | tails | no | no | yes |
 
-Each fact has the chance $\frac12$. Take any two of them, and exactly one case in four has both. That is $\frac12\cdot\frac12$, so each two of the facts are independent. Now take all three. If they were strangers all together, the weight of "all three" would be $\frac12\cdot\frac12\cdot\frac12=\frac18$. But the first case has all three, and it weighs $\frac14$.
+Each fact has the chance $\frac12$. Take any two of them, and exactly one case in four has both. So the weight of "both" is $\frac14$, and this is $\frac12\cdot\frac12$. So any two of the facts are independent. Now take all three. If they were strangers all together, the weight of "all three" would be $\frac12\cdot\frac12\cdot\frac12=\frac18$. But the first case has all three, and it weighs $\frac14$.
 
 ![Figure 4. Three facts about two coins. One alone says nothing about another one, and two together give away the third.](figs/04-en.svg)
 
@@ -101,17 +101,17 @@ So it is not enough to test the pairs. Several events are **independent together
 
 ## Four stations and a storm
 
-Why does one want strangers at all? Because one can calculate with them. The telegraph line from the weather house to the sea has four stations, one after the other, and each of them works on $95$ days in $100$. That is an estimate of the post office. If the failures are independent, the line works with the chance
+Why does one want strangers at all? Because one can calculate with them. The telegraph line from the weather house to the sea has four stations, one after the other. A message must pass all of them, so the line works only if all four stations work. In each station stands one machine, and it works on $95$ days in $100$. That is an estimate of the post office. If the machines are independent, you may multiply the chances that they work, and also the chances that they fail. So all four work with the chance
 
 $$0.95^4\approx0.815$$
 
-which is a poor line, made from four good stations. Now put a second machine in each station. A station is silent only if both machines fail, with the chance $0.05\cdot0.05=0.0025$, and the line gets
+which is a poor line, made from four good machines. Now put a second machine in each station. A station is silent only if both of its machines fail, with the chance $0.05\cdot0.05=0.0025$. So it works with the chance $1-0.0025$, and the line with
 
 $$(1-0.0025)^4=0.9975^4\approx0.990$$
 
 ![Figure 5. Four stations in a row, first with one machine each and then with two.](figs/05-en.svg)
 
-It sounds like a gift, and it hangs on one little word. All eight machines stand under the same sky. When a storm takes down the poles, it asks no machine for permission, and the second fails with the first. For such a day the product means nothing. So multiply only if you have a reason to believe that the parts do not fail together, and say the reason aloud.
+All this was calculated for independent machines, and all eight stand under the same sky. When a storm takes down the poles, the second machine fails with the first, and the product means nothing. So multiply only if you have a reason to believe that the parts do not fail together, and say the reason aloud.
 
 ## The road so far
 
@@ -150,17 +150,17 @@ At five o'clock the ten councillors of the city came up the hill to complain abo
 >
 > If this holds only for each choice of two, they are **pairwise independent**. That is a weaker condition.
 >
-> **Exclusive is not independent:** if $A\cap B=\varnothing$ and both have a chance greater than $0$, then $P(A\cap B)=0\ne P(A)\,P(B)$.
+> **Mutually exclusive is not independent:** if $A\cap B=\varnothing$ and both have a chance greater than $0$, then $P(A\cap B)=0\ne P(A)\,P(B)$.
 
-How to read the signs: $P(A\mid B)=P(A)$ says that the news of $B$ leaves the chance of $A$ where it was. The numbers $i_1,\dots,i_k$ are the numbers of the chosen events. The definition uses the product, because it makes sense also for an event with the chance $0$.
+How to read the signs: $P(A\mid B)=P(A)$ says that the news of $B$ leaves the chance of $A$ where it was. The numbers $i_1,\dots,i_k$ are the numbers of the chosen events. If you choose the third and the fifth event, then $i_1=3$ and $i_2=5$, and the rule says $P(A_3\cap A_5)=P(A_3)\,P(A_5)$. The definition uses the product, because it makes sense also for an event with the chance $0$.
 
 ## Alice's notebook
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
 | Independent events | Monday and Friday | To know which news one may forget |
-| Product rule | A third of a quarter | The test, and the reward |
-| Exclusive events | Sun and rain | A warning: they are not strangers |
+| Product rule | A third of a quarter | To test two events, and to calculate with strangers |
+| Mutually exclusive events | Sun and rain | A warning: they are not strangers |
 | No memory | Two rows are left | Not to wait for a tail |
 | In pairs, or all together | Two coins under two hats | To share a secret between two messengers |
 | One common cause | A storm over four stations | To ask what could break everything at once |

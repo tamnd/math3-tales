@@ -66,9 +66,8 @@ def rows(t, num):
     for y, last in ((72, t['heads']), (136, t['tails'])):
         for k in range(6):
             s.cell(40 + k * 60, y, 48, 46, t['heads'] if k < 5 else last, SAND if k < 5 else (BLUE if last == t['heads'] else ORANGE), 1 if k < 5 else .35, bold=k == 5)
-        s.text(420, y + 29, '1/2', at='start', bold=True)
-    s.path('M462 78H478V176H462', stroke=GREY, width=2)
-    s.text(490, 132, t['half'], at='start', size=15)
+    s.path('M406 78H422V176H406', stroke=GREY, width=2)
+    s.text(434, 132, t['half'], at='start', size=15)
     return s
 
 
