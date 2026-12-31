@@ -18,7 +18,7 @@ TEXT = {
                 'The cable from B to E is broken. Without the cable A to D the islands A and B are dark, with it all are bright',
                 'Six steps: parts, a cable, a spare cable, tree, number of lines, one way']),
     'vi': dict(
-        days=['thứ Hai', 'thứ Ba', 'thứ Tư', 'thứ Năm', 'thứ Sáu', 'thứ Bảy'], parts='{} mảng', part='1 mảng', seventh='sợi cáp thứ bảy', ring='vòng',
+        days=['Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy'], parts='{} mảng', part='1 mảng', seventh='sợi cáp thứ bảy', ring='vòng',
         spare='sợi thừa', gone='thiếu ở đây', without='không có sợi thứ bảy', with_='có sợi thứ bảy', torn='đứt', one='một lối đi',
         road=[('Mảng', 'những đảo dính với nhau'), ('Một sợi cáp', 'giảm nhiều nhất một mảng'), ('Sợi thừa', 'khép một vòng'), ('Cây', 'một mảng, không vòng'),
               ('n chấm, n - 1 nét', 'ít nhất có thể'), ('Một lối đi', 'giữa hai chấm bất kỳ')],

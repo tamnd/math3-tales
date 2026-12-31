@@ -13,11 +13,11 @@ Each mayor signed for one cable. Oliver, who kept the order book, added up the s
 
 ## Six evenings
 
-Dallisk laid one cable each evening. Alice made a map for it, with one dot for each island and one line for each cable. She did not trouble about the shape of the coast or the length of the way. Such a map is called a **graph**: a graph is dots and lines, and only one thing counts, namely which dots are joined. If you push the dots about on the paper, it is still the same graph.
+Dallisk laid one cable each evening. Alice made a map for it, with one dot for each island and one line for each cable. She did not trouble about the shape of the coast or the length of the way. Two islands that had a cable never got a second one beside it, for Dallisk said that one storm would take them both. Such a map is called a **graph**: a graph is dots and lines, and only one thing counts, namely which dots are joined. If you push the dots about on the paper, it is still the same graph.
 
 ![Figure 1. The six evenings. A letter is the first letter of an island. Yellow islands have light, grey islands are dark.](figs/01-en.svg)
 
-On Monday the cable from Cal to Fyr went into the water, and Cal was bright. On Tuesday the mayor of Arn put on his good coat, for now it was his turn. The cable from Arn to Bor was laid, the mayor turned the switch, and nothing happened. "I have signed for it and I have got it," he said into the dark, "so where is it?" But an island with a cable is not yet an island with light. Arn now hung together with Bor, and Bor hung together with nothing else.
+On Monday the cable from Cal to Fyr went into the water, and Cal was bright. On Tuesday the mayor of Arn put on his good coat, for now it was his turn. The cable from Arn to Bor was laid, the mayor turned the switch, and nothing happened. "I have signed for it and I have got it," he said into the dark, "so where is it?" Arn now hung together with Bor, but Bor hung together with nothing else, and so there was no light for the cable to carry.
 
 Alice therefore wrote down another number each evening. She counted the **parts** of the map. Two islands belong to the same part if one can get from one to the other along cables. An island without a cable is a part by itself, so on Sunday there had been seven parts.
 
@@ -41,10 +41,10 @@ On Saturday, at ten in the evening, one cable lit four islands at one stroke. Th
 | On Wednesday Gor could read in bed,
 |     On Thursday, still not one.
 |
-| On Friday Arn sent angry mail.
+| On Friday Arn's proud mayor sulked.
 |     On Saturday, at ten,
 | One cable lit up four at once,
-|     And no one wrote again.
+|     And no one sulked again.
 :::
 
 ## Why six, and why not five
@@ -55,7 +55,7 @@ Look at the column with the parts. A cable has two ends. So it touches at most t
 
 Now for the box. Each of the seven mayors was sure that the cable in it was his. Oliver looked for a place where it would be of use, and he tried Arn and Dun on the map, because they lie side by side and have no cable between them. No new window would become bright, since there was no dark one left. But something else happened: one could now start on Arn, go to Bor, to Eld, to Dun, and come home to Arn, over four different cables and without visiting an island twice on the way. Such a round trip is called a **cycle**. We shall mostly say *ring*.
 
-![Figure 2. The seventh cable between Arn and Dun. It joins nothing that was apart. It closes a ring.](figs/02-en.svg)
+![Figure 2. The seventh cable between Arn and Dun closes a ring.](figs/02-en.svg)
 
 It would have been the same anywhere else. A cable that is laid inside one part finds a way already there between its two ends, and together with this way it makes a ring. Let us call it a *spare* cable. A cable between two parts lowers the number of parts by one, and a spare cable leaves it as it is. So for every map of islands and cables
 
@@ -79,13 +79,13 @@ Oliver was delighted and made a rule of his own. *Count the islands, count the c
 
 ![Figure 4. Seven islands, six cables, and four islands in the dark.](figs/04-en.svg)
 
-One of the six cables was a spare one. It had closed a ring on the left, and it was missing between Eld and Fyr. The rule says it too: $7-6+1=2$ parts. So the number alone proves nothing. But put three signs side by side: *one part*, *no ring*, *one cable less than islands*. As soon as you know two of them, the rule for the parts gives you the third.
+One of the six cables was a spare one. It had closed a ring on the left, and it was missing between Eld and Fyr. The rule says it too: $7-6+1=2$ parts. So the number alone proves nothing. But put three signs side by side: *one part*, *no ring*, *one cable less than islands*. As soon as you know two of them, the rule $c=n-m+\text{spare}$ gives you the third. In the last two lines of the table $m=n-1$ is known, and that is the same as $n-m=1$.
 
 | You know | The rule says | So you also have |
 |---|---|---|
-| One part, no ring | $1=n-m+0$ | $m=n-1$ |
-| One part, $m=n-1$ | $1=1+\text{spare}$ | no ring |
-| No ring, $m=n-1$ | $c=1+0$ | one part |
+| One part, no ring | $1=n-m+0$, so $n-m=1$ | $m=n-1$ |
+| One part, $m=n-1$ | $1=1+\text{spare}$, so $\text{spare}=0$ | no ring |
+| No ring, $m=n-1$ | $c=1+0$, so $c=1$ | one part |
 
 ## One way, and no other
 
@@ -95,17 +95,13 @@ There cannot be one in a tree. Suppose that there were two different ways from o
 
 ![Figure 5. Left: two ways that part at P and meet again at Q make a ring. Right: in the tree of Saturday there is one way from A to G.](figs/05-en.svg)
 
-This has two consequences, and for the mayors they were the important part. If you cut a cable of a tree, its two ends lose their only way to each other, and the tree falls into two parts. In this sense no cable is too many. And if you lay a cable between two islands that have none, you close a ring. So a tree stands just on the edge: it has as few cables as a net in one piece can have, and as many as a net without a ring can have.
+This has two consequences, and for the mayors they were the important part. If you cut a cable of a tree, its two ends lose their only way to each other, and the tree falls into two parts. And if you lay a cable between two islands that have none, you close a ring. So one cable less, and the tree falls apart. One cable more, and it is no longer without a ring.
 
-| | A cable is cut | A cable is added |
-|---|---|---|
-| Tree | Two parts | One ring |
-| Net in one part with a ring | Still one part, if the cable lay on a ring | More rings |
-| Forest with several parts | One part more | One part less, or a ring |
+Both signs also work backwards. If a net hangs together and falls apart with each cable that is cut, no cable lies on a ring, so there is no ring. And if there is no ring, but each new cable would close one, then every two islands hang together already, so there is only one part. In both cases the net is a tree.
 
 ![Figure 6. The cable from B to E breaks. Without the seventh cable, two islands are dark. With it, none.](figs/06-en.svg)
 
-"Then every storm that breaks a cable makes somebody dark," said the mayor of Bor, who thinks about storms even in June. He was right. On a tree there is no way round. If the seventh cable lay between Arn and Dun, the cables on its ring could break one at a time, and nobody would lose the light. The cheapest net and the safest net are two different nets, and mathematics does not say which one an island should want.
+"Then every storm that breaks a cable makes somebody dark," said the mayor of Bor, who thinks about storms even in June. He was right. On a tree there is no way round. If the seventh cable lay between Arn and Dun, any one cable of its ring could break, and nobody would lose the light. That is all it can do. If a second cable of the ring breaks before the first is mended, somebody is dark. If the cable from Eld to Fyr breaks, the ring is of no use, and four islands are dark. So the seventh cable makes the net dearer and a little safer, and mathematics does not say whether an island should want it.
 
 The mayors voted on it. Four were for the box and three were for the ring. So the seventh cable stayed in its box, and it was entered in the books as the property of all seven, who are to look after it by turns.
 
@@ -123,8 +119,8 @@ The mayors voted on it. Four were for the box and three were for the ring. So th
 |
 | So cut a line, and one part falls
 |     Away into the night.
-| Lay one line more, you get a ring
-|     And not one lamp more light.
+| Lay one line more, you get a ring,
+|     And no new lamp burns bright.
 :::
 
 In October the cables have to come out of the sea again, before the ice comes and crushes them. Dallisk does not cut them. She winds them up one by one, and the islands that are still in the net must keep their light to the end. Is there always an island where she can begin?
@@ -154,10 +150,10 @@ Read $m=n-c$ as "edges are vertices less parts". A vertex is an island, an edge 
 |---|---|---|
 | A cable joins at most two parts | Six evenings from seven to one | Shows that fewer than $n-1$ cables are never enough |
 | Parts = islands - cables + spare cables | The seventh cable in its box | Counts parts or rings without a map |
-| Tree | A net in one piece without a ring | The least that holds everything together |
-| Exactly one way | Two ways that part and meet make a ring | One address for each file in the folders of a computer |
+| Tree | A net in one piece without a ring | Holds everything together with as few cables as possible |
+| Exactly one way | Two ways that part and meet make a ring | Says which islands go dark when a cable breaks |
 | Two signs give the third | Oliver, who did not look | A quick test, and its trap |
-| Cheapest is not safest | The mayor who thinks of storms | Says when a ring is worth its price |
+| A ring guards its own cables, against one break | The mayor who thinks of storms | Says what the seventh cable is good for |
 
 ## Think about it
 
