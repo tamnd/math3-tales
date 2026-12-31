@@ -24,7 +24,7 @@ She counted the mornings in the garden, from the beginning of the book.
 
 ![Figure 1. The share of the garden in the book. The line comes near to 2/5, but it takes detours.](figs/01-en.svg)
 
-It does not get closer to $0.4$ with every step. But there is a reason why it cannot stay away for ever. From one garden print to the next there is a trip, and after each garden print everything begins anew. So the lengths of the trips are independent, and they all follow the same distribution, with the mean $\frac52$ (tale 12.6). By the strong law of large numbers from chapter 10, the mean of the first $k$ trips goes to $\frac52$, with chance $1$. One garden print comes with each trip, so in the long run there is one in $\frac52$ nights. That is the share $\frac25$.
+It does not get closer to $0.4$ with every step. But there is a reason why it cannot stay away for ever. From one garden print to the next there is a trip, and after each garden print everything begins anew. So the lengths of the trips are independent, and they all follow the same distribution, with the mean $\frac52$ (tale 12.6). By the strong law of large numbers from Chapter 10, the mean of the first $k$ trips goes to $\frac52$, with chance $1$. One garden print comes with each trip, so in the long run there is one in $\frac52$ nights. That is the share $\frac25$.
 
 The same works for each place. In one single endless walk the share of each place goes to its weight, with chance $1$. This is called the **ergodic theorem**. It even holds for the tin tiger with its rhythm, which is at each of its four doors for a quarter of the mornings.
 

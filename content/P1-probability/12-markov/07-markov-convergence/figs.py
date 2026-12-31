@@ -2,7 +2,6 @@
 from math import cos, pi, sin
 
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-
 from sums import APART, FROM_GARDEN, FROM_TEA, PLACES, RING, RUN, WEIGHTS, at, night
 
 PAPER = '#e8d9b8'
@@ -100,7 +99,7 @@ def ways(t, num):
     for path, c, o in ((RUN[0], ORANGE, -3), (RUN[1], BLUE, 3)):
         pts = [(x0 + w * n, y0 + h * PLACES.index(p) + o) for n, p in enumerate(path)]
         s.curve(pts, c, 3.5)
-        for n, p in enumerate(pts[:-1]):
+        for p in pts[:-1]:
             s.dot(*p, c, 8)
     x, y = x0 + 4 * w, y0 + h * PLACES.index(RUN[0][-1])
     s.dot(x - 6, y, ORANGE, 8)
@@ -168,7 +167,7 @@ def tin(s, x, y, colour, k=.8):
 
 def never(t, num):
     s = Sheet(700, 330)
-    for side, (cx, words, seats) in enumerate(((180, t['now'], (0, 1)), (520, t['then'], (1, 2)))):
+    for _side, (cx, words, seats) in enumerate(((180, t['now'], (0, 1)), (520, t['then'], (1, 2)))):
         cy, r = 180, 92
         s.text(cx, 24, words, bold=True)
         s.ring(cx, cy, r, colour=GREY, width=2, dash='6 5')

@@ -2,8 +2,7 @@
 from math import log10
 
 import kit
-from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-
+from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
 from sums import BACK, LISTS, STEPS, WALK, reach
 
 GREEN = '#398d76'

@@ -3,7 +3,6 @@ from collections import Counter
 
 import kit
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-
 from sums import BOOK, PLACES, PLANS, path, take
 
 MILK = '#fdfcf7'

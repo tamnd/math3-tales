@@ -71,8 +71,8 @@ Mỗi ô của $P^2$ là một tổng qua mọi nơi ghé ở giữa. Bình phư
 |
 | Tìm trong cồng, ngó gầm cao,
 | nhấc bình cà phê: chẳng vào bình đây.
-| Cọp đi vòng lối bên này,
-| ghé qua lối nọ, cháu ngay quên liền.
+| Cọp đi vòng cả đêm ngày,
+| bốn đường quanh ấy, cháu này bỏ quên.
 :::
 
 ## Bốn đêm là hai lần hai đêm

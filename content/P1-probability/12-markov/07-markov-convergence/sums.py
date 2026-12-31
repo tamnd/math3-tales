@@ -77,13 +77,13 @@ if __name__ == '__main__':
     for x, y in ((at('garden'), WEIGHTS), (tuesday, at('tea'))):      # the formula and all 32 bets
         assert lead(x, y) == max(abs(sum(x[p] - y[p] for p in b)) for k in range(6) for b in combinations(PLACES, k))
     assert FROM_GARDEN[:5] == [F(3, 5), F(1, 10), F(1, 60), F(1, 360), F(1, 2160)]
-    assert all(b == a / 6 for a, b in zip(FROM_GARDEN, FROM_GARDEN[1:]))
+    assert all(b == a / 6 for a, b in zip(FROM_GARDEN, FROM_GARDEN[1:], strict=False))
     assert meet('garden', 'tea') == F(1, 4) and meet('tea', 'kite') == F(1, 9) and meet('tea', 'orchard') == F(1, 3)
     assert min(meet(p, q) for p in PLACES for q in PLACES if p != q) == F(1, 9)
     assert all(FROM_GARDEN[n] <= APART[n] <= F(8, 9) ** n for n in range(N + 1))
     assert set(apart(at('tea', TIN), at('kite', TIN), 20, TIN)) == {1}
     assert RUN == (['garden', 'kite', 'tea', 'ferry', 'tea'], ['orchard', 'garden', 'orchard', 'kite', 'tea'])
-    assert all(RULE[p][q] for path in RUN for p, q in zip(path, path[1:]))
+    assert all(RULE[p][q] for path in RUN for p, q in zip(path, path[1:], strict=False))
     # a second way for the chance not to have met: many runs with a fixed start
     r, late = random.Random(3), 0
     for _ in range(20000):
@@ -94,5 +94,6 @@ if __name__ == '__main__':
         late += a != b
     assert abs(late / 20000 - float(APART[3])) < .01
     for n in (1, 2, 3, 6, 9):
-        print(n, 'garden', round(float(FROM_GARDEN[n]), 8), 'tea', round(float(FROM_TEA[n]), 4), 'apart', round(float(APART[n]), 4), '(8/9)^n', round((8 / 9) ** n, 4))
+        print(n, 'garden', round(float(FROM_GARDEN[n]), 8), 'tea', round(float(FROM_TEA[n]), 4),
+              'apart', round(float(APART[n]), 4), '(8/9)^n', round((8 / 9) ** n, 4))
     print('at the start', float(FROM_TEA[0]), float(APART[0]), '30 nights', round((8 / 9) ** 30, 4), ' ok')

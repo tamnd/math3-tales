@@ -2,8 +2,7 @@
 from math import cos, pi, sin
 
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-
-from sums import MEAN, MOVES, PLACES, STAYS, START, book
+from sums import MEAN, MOVES, PLACES, START, STAYS, book
 
 GREEN = '#398d76'
 SPOT = [(350, 190), (350, 44), (590, 190), (350, 336), (110, 190)]

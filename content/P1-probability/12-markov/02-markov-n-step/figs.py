@@ -2,8 +2,7 @@
 from fractions import Fraction as F
 
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-
-from sums import BOAT, P, P2, garden_after, times
+from sums import BOAT, P2, P, garden_after, times
 
 TEXT = {
     'en': dict(
@@ -37,7 +36,7 @@ def frac(x):
 def trellis(t, num):
     s = Sheet(700, 326)
     xs, ys = (90, 330, 560), [66 + 58 * i for i in range(5)]
-    for x, day in zip(xs, t['days']):
+    for x, day in zip(xs, t['days'], strict=False):
         s.text(x, 28, day, bold=True)
     for j in range(5):
         s.line(xs[0] + 50, ys[0], xs[1] - 50, ys[j], ORANGE, 2)

@@ -1,7 +1,6 @@
 """The pictures of tale 12.4, drawn from the numbers in sums.py."""
 import kit
-from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
 from sums import WAIT, solved
 
 GREEN = '#398d76'

@@ -5,7 +5,7 @@ quote: "Cả đời tôi chỉ nói có lẽ. Chưa một ai dừng lại hỏi 
 by: "Tấm biển ở cổng"
 ---
 
-Thứ hai nào bác bán sữa cũng đi ghi phiếu đặt sữa cho cả tuần, và bác ghi bằng mực. Vậy nên hôm sau ngày sương tan, bác đứng ở chiếu nghỉ dưới cái cồng, bút cầm sẵn, đợi mọi người bảo cho biết ba tối tới phải đặt bát sữa ở những đâu.
+Thứ Hai nào bác bán sữa cũng đi ghi phiếu đặt sữa cho cả tuần, và bác ghi bằng mực. Vậy nên hôm sau ngày sương tan, bác đứng ở chiếu nghỉ dưới cái cồng, bút cầm sẵn, đợi mọi người bảo cho biết ba tối tới phải đặt bát sữa ở những đâu.
 
 Lần này họ không còn mù mờ như trước. Chủ nhật có một dấu chân ở khu vườn, còn sáng nay bà Murloda nhìn qua ống nhòm thấy một dấu mới, ở quán trà. "Thế thì lại khu vườn, ba tối liền ạ," Alice nói. "Cách ấy tốt nhất mà." Nhưng càng về cuối câu cô bé nói càng chậm.
 
@@ -27,7 +27,7 @@ Trên màn hình, bạn chọn ba nơi rồi bấm nút thứ nhất. Nút thứ
 *Làm trên giấy:* tưởng tượng có 216 hạt đậu, đặt khu vườn, gác diều, bến phà mỗi nơi 72 hạt. Mỗi tối, bát sữa lấy đi những hạt nằm đúng chỗ của nó. Những hạt còn lại đi tiếp trong đêm. Từ khu vườn, một nửa ở lại, mỗi nơi khác nhận một phần tám. Từ một nơi bất kỳ trên vòng, một phần ba về khu vườn, một phần ba sang mỗi nơi kề bên. Nếu cả ba tối đều ở khu vườn thì bát sữa lấy được $72$, rồi $48$, rồi $32$ hạt, tổng cộng $152$ trong $216$ hạt, và $\frac{152}{216}=\frac{19}{27}\approx0{,}704$. Có cách tốt hơn. Bạn sẽ đổi tối nào?
 :::
 
-Nếu bạn thích nhìn tận mắt một con cọp đi, hãy lấy một cái cúc áo, một đồng xu và một con xúc xắc. Trên vòng thì xúc xắc quyết định: ra 1 hoặc 2, con cọp về khu vườn; ra 3 hoặc 4, sang nơi kề bên này; ra 5 hoặc 6, sang nơi kề bên kia. Ở khu vườn thì đồng xu quyết định: ngửa là ở lại. Nếu sấp, tung thêm hai lần nữa, vì hai lần tung có bốn kết quả, mỗi kết quả ứng với một nơi trên vòng. Cho hai mươi con cọp đi, mỗi con ba đêm, rồi đếm xem bao nhiêu con gặp bát sữa của bạn.
+Nếu bạn thích nhìn tận mắt một con cọp đi, hãy lấy một cái khuy áo, một đồng xu và một con xúc xắc. Trên vòng thì xúc xắc quyết định: ra 1 hoặc 2, con cọp về khu vườn; ra 3 hoặc 4, sang nơi kề bên này; ra 5 hoặc 6, sang nơi kề bên kia. Ở khu vườn thì đồng xu quyết định: ngửa là ở lại. Nếu sấp, tung thêm hai lần nữa, vì hai lần tung có bốn kết quả, mỗi kết quả ứng với một nơi trên vòng. Cho hai mươi con cọp đi, mỗi con ba đêm, rồi đếm xem bao nhiêu con gặp bát sữa của bạn.
 
 ### Thí nghiệm thứ hai: bộ bài hay quên
 
@@ -116,13 +116,13 @@ Dưới bảng, cô viết một câu chung cho cả tám truyện: nhìn chỗ 
 **Dấu chân nói gì**
 
 | Đêm qua cọp ở nơi nào,
-| Sáng nay dấu mới in vào sổ đây.
+| sáng nay dấu mới in vào sổ đây.
 | Đêm nay nhìn dấu hôm nay,
-| Chuyện xưa có kể, có thay đổi gì?
+| chuyện xưa có kể, có thay đổi gì?
 | Hai con gặp giữa lối đi,
-| Từ đây chung bước, hỏi chi chỗ đầu.
+| từ đây chung bước, hỏi chi chỗ đầu.
 | Năm phần đứng đó từ lâu,
-| Cọp thì vẫn dạo, đêm sâu một mình.
+| cọp thì vẫn dạo, đêm sâu một mình.
 :::
 
 Bác bán sữa ghi "gác diều, khu vườn, khu vườn" rồi thổi cho khô mực. Oliver từ bếp đi ra, hai ống tay áo ướt sũng. Cậu đã đòi chạy, và lần này chạy thì tốt hơn thật, hơn đúng $\frac1{27}$. Cậu hỏi chừng ấy có được trừ vào chậu bát không. Bà Murloda nhìn 27 cái chén còn trong chậu, và bớt cho cậu một cái.

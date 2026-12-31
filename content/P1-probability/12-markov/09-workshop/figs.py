@@ -1,7 +1,6 @@
 """The pictures of the workshop of chapter 12, drawn from the numbers in sums.py."""
 import kit
 from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
-
 from sums import FACE, ROW, STEPS, after, meets, twenty, walk
 
 RED, PAPER = '#b3372b', '#e9d3a8'

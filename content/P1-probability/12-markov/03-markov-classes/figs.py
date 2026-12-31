@@ -2,7 +2,6 @@
 from math import cos, pi, sin
 
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-
 from sums import DOORS, SEEN
 
 RING = ('tea', 'kite', 'orchard', 'ferry')
@@ -59,7 +58,7 @@ def clock(t, num):
     s.line(cx, cy, cx, cy - 56, INK, 3)
     s.dot(cx, cy, INK, 5)
     spots = [(350, 62), (512, 196), (350, 332), (188, 196)]
-    for i, (x, y) in enumerate(spots):
+    for x, y in spots:
         s.path(f'M{x - 27} {y + 30}V{y - 14}q27 -30 54 0V{y + 30}z', fill='#7a4a2b', stroke=INK, width=1.5)
         s.dot(x + 18, y + 8, '#c79a2b', 3)
     for i, (x, y, at) in enumerate([(430, 40, 'start'), (512, 158, 'middle'), (430, 360, 'start'), (188, 158, 'middle')]):

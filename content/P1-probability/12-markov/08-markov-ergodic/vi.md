@@ -24,7 +24,7 @@ Cô đếm những buổi sáng ở khu vườn, từ đầu cuốn sổ.
 
 ![Hình 1. Tỉ lệ của khu vườn trong cuốn sổ. Đường này đến gần 2/5, nhưng nó đi vòng vèo.](figs/01-vi.svg)
 
-Không phải bước nào nó cũng gần $0{,}4$ thêm. Nhưng có một lý do khiến nó không thể ở xa mãi. Từ dấu chân ở khu vườn này đến dấu chân ở khu vườn kế tiếp là một chuyến đi, và sau mỗi dấu chân ở khu vườn thì mọi việc bắt đầu lại từ đầu. Vì thế độ dài các chuyến đi là độc lập, và cùng có một phân phối với trung bình $\frac52$ (truyện 12.6). Theo luật mạnh của số lớn ở chương 10, trung bình của $k$ chuyến đầu tiên tiến tới $\frac52$, với xác suất $1$. Mỗi chuyến đi cho một dấu chân ở khu vườn, nên về lâu về dài cứ $\frac52$ đêm lại có một dấu. Đó chính là tỉ lệ $\frac25$.
+Không phải bước nào nó cũng gần $0{,}4$ thêm. Nhưng có một lý do khiến nó không thể ở xa mãi. Từ dấu chân ở khu vườn này đến dấu chân ở khu vườn kế tiếp là một chuyến đi, và sau mỗi dấu chân ở khu vườn thì mọi việc bắt đầu lại từ đầu. Vì thế độ dài các chuyến đi là độc lập, và cùng có một phân phối với trung bình $\frac52$ (truyện 12.6). Theo luật mạnh của số lớn ở Chương 10, trung bình của $k$ chuyến đầu tiên tiến tới $\frac52$, với xác suất $1$. Mỗi chuyến đi cho một dấu chân ở khu vườn, nên về lâu về dài cứ $\frac52$ đêm lại có một dấu. Đó chính là tỉ lệ $\frac25$.
 
 Với nơi nào cũng làm được như vậy. Trong một cuộc đi duy nhất kéo dài mãi mãi, tỉ lệ của mỗi nơi tiến tới trọng lượng của nó, với xác suất $1$. Đó là **định lý ergodic**. Nó đúng cả với con cọp thiếc có nhịp, con cọp ở trước mỗi cửa trong bốn cửa vào một phần tư số buổi sáng.
 

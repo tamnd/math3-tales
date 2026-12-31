@@ -119,8 +119,8 @@ def solve(rule, home):
         m[i] = [x / m[i][i] for x in m[i]]
         for j in range(len(m)):
             if j != i and m[j][i]:
-                m[j] = [x - m[j][i] * y for x, y in zip(m[j], m[i])]
-    return {p: r[-1] for p, r in zip(names, m)} | {home: F(0)}
+                m[j] = [x - m[j][i] * y for x, y in zip(m[j], m[i], strict=False)]
+    return {p: r[-1] for p, r in zip(names, m, strict=False)} | {home: F(0)}
 
 
 def back(rule, home):
@@ -147,9 +147,11 @@ if __name__ == '__main__':
     # the three bowls
     top, plans, chances = best('tea')
     ggg = ('garden',) * 3
-    assert top == F(20, 27) and set(plans) == {('garden', 'tea', 'garden'), ('garden', 'orchard', 'garden'), ('kite', 'garden', 'garden'), ('ferry', 'garden', 'garden')}
+    assert top == F(20, 27) and set(plans) == {('garden', 'tea', 'garden'), ('garden', 'orchard', 'garden'),
+                                              ('kite', 'garden', 'garden'), ('ferry', 'garden', 'garden')}
     assert meets(ggg, after('tea')) == [F(1, 3), F(2, 9), F(4, 27)] and chances[ggg] == F(19, 27) == F(152, 216) and min(chances.values()) == F(5, 48)
-    assert meets(('kite', 'garden', 'garden'), after('tea')) == [F(1, 3), F(5, 18), F(7, 54)] and meets(('garden', 'tea', 'garden'), after('tea')) == [F(1, 3), F(2, 9), F(5, 27)]
+    assert meets(('kite', 'garden', 'garden'), after('tea')) == [F(1, 3), F(5, 18), F(7, 54)]
+    assert meets(('garden', 'tea', 'garden'), after('tea')) == [F(1, 3), F(2, 9), F(5, 27)]
     assert best('garden')[:2] == (F(7, 9), [ggg]) and best(None)[:2] == (F(11, 15), [ggg])
     for place in ('tea', 'garden', None):                              # the second way: add all walks that meet a bowl
         row, chances = after(place), best(place)[2]
@@ -169,7 +171,7 @@ if __name__ == '__main__':
     # the coin
     print('patience', {n: round(float(patience(n)), 2) for n in (4, 16, 64, 256, 1024)}, float(out_still(64)), twenty(), sum(n for n, _ in twenty()) / 20)
     row, mean = {0: F(1)}, F(0)                                        # the second way: let the walk run, home takes away
-    for n in range(64):
+    for _ in range(64):
         mean += sum(row.values())
         new = {}
         for x, c in row.items():

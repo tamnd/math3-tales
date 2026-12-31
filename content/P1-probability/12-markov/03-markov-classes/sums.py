@@ -40,7 +40,7 @@ DOORS = [(DAYS[n % 7], reach(RING, 'tea', n)) for n in range(11)]   # from Monda
 
 
 if __name__ == '__main__':
-    assert all(b in RING[a] for a, b in zip(SEEN, SEEN[1:]))
+    assert all(b in RING[a] for a, b in zip(SEEN, SEEN[1:], strict=False))
     assert [d for d, doors in DOORS if 'orchard' in doors][:3] == ['Wed', 'Fri', 'Sun'] and DOORS[10] == ('Thu', {'tea', 'orchard'})
     assert DOORS[2][1] == {'tea', 'orchard'} and DOORS[9] == ('Wed', {'kite', 'ferry'}) and DOORS[3][1] == {'kite', 'ferry'}
     assert back(RING, 'tea')[:4] == [2, 4, 6, 8] and period(RING, 'tea') == 2

@@ -48,7 +48,7 @@ def best(gardens):
 def path(*places):
     """The chance of a path in the long run."""
     out = STAYS[places[0]] / 40
-    for a, b in zip(places, places[1:]):
+    for a, b in zip(places, places[1:], strict=False):
         out *= RULE[a][b]
     return out
 
@@ -79,9 +79,11 @@ if __name__ == '__main__':
     assert all(PLANS[p] == PLANS[p[::-1]] for p in PLANS) and all(path(*p) == path(*p[::-1]) for p in product(PLACES, repeat=4))
     assert path('garden', 'tea', 'kite') == path('kite', 'tea', 'garden') == F(1, 60)
     for p in PLANS:                                                 # the second way: add all paths that meet the bowl
-        assert PLANS[p] == sum(path(*w) for w in product(PLACES, repeat=3) if any(a == b for a, b in zip(p, w)))
-    print('worst', min(PLANS.values()), float(min(PLANS.values())), [p for p, x in PLANS.items() if x == min(PLANS.values())][:3], 'values', len(set(PLANS.values())))
-    print('tea, garden, kite', PLANS['tea', 'garden', 'kite'], 'garden, tea, kite', PLANS['garden', 'tea', 'kite'], 'garden kite orchard', PLANS['garden', 'kite', 'orchard'])
+        assert PLANS[p] == sum(path(*w) for w in product(PLACES, repeat=3) if any(a == b for a, b in zip(p, w, strict=False)))
+    print('worst', min(PLANS.values()), float(min(PLANS.values())),
+          [p for p, x in PLANS.items() if x == min(PLANS.values())][:3], 'values', len(set(PLANS.values())))
+    print('tea, garden, kite', PLANS['tea', 'garden', 'kite'], 'garden, tea, kite', PLANS['garden', 'tea', 'kite'],
+          'garden kite orchard', PLANS['garden', 'kite', 'orchard'])
     seen = night({p: F(p == 'garden') for p in PLACES})
     assert meets(g, seen) == F(7, 9) and max(meets(p, seen) for p in PLANS) == F(7, 9)
     assert 1 - F(3, 5) ** 3 == F(98, 125)

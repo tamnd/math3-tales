@@ -1,6 +1,5 @@
 """The pictures of tale 12.1, drawn from the counts in sums.py."""
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-
 from sums import BOOK, BORED, FOLLOW, PLACES
 
 GREEN = '#398d76'

@@ -67,7 +67,8 @@ if __name__ == '__main__':
         seen = [i for i, q in enumerate(w) if q == p]
         print(p, len(seen), len(seen) / 1201, 'mean return', round((seen[-1] - seen[0]) / (len(seen) - 1), 2))
     even = dict.fromkeys(RING, F(10))
-    assert night(even, TIN) == even and night({'tea': F(40), 'kite': F(0), 'orchard': F(0), 'ferry': F(0)}, TIN) == {'tea': 0, 'kite': 20, 'orchard': 0, 'ferry': 20}
+    assert night(even, TIN) == even
+    assert night({'tea': F(40), 'kite': F(0), 'orchard': F(0), 'ferry': F(0)}, TIN) == {'tea': 0, 'kite': 20, 'orchard': 0, 'ferry': 20}
     zero = dict.fromkeys(BOARD, F(0))
     for own in ({'cake': F(1)}, {'pond': F(1, 3), 'boat': F(2, 3)}, {'pond': F(1, 6), 'boat': F(1, 3), 'cake': F(1, 2)}):
         assert night(zero | own, BOARD) == zero | own

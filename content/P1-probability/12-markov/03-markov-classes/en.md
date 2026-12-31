@@ -56,7 +56,7 @@ Look at what this says and what it does not say. The shortest way back takes 2 n
 
 It is no accident that the garden and the tea house have the same period. When one can get from each of two places to the other, their periods are always equal. Say you want to go from the tea house to the garden and home again, and on the way you make a round at the garden. You may also leave out the round. Both trips are ways back to the tea house, so the period of the tea house divides the lengths of both, and then it divides the difference. The difference is the round. This works for each round at the garden, so the period of the tea house divides them all, and it cannot be larger than the period of the garden. Now exchange the two places, and it cannot be smaller either.
 
-Can the real tiger be everywhere, then? In the table for two nights that hangs on the wall since Monday, no cell is $0$. So after two nights each place is possible, from each start. After three nights too, for the first night leads somewhere, and from there two more nights lead everywhere. In this way it goes on for four nights, for five, and for all that follow.
+Can the real tiger be everywhere, then? In the table for two nights that has hung on the wall since Monday, no cell is $0$. So after two nights each place is possible, from each start. After three nights too, for the first night leads somewhere, and from there two more nights lead everywhere. In this way it goes on for four nights, for five, and for all that follow.
 
 ## The pond
 

@@ -22,9 +22,9 @@ def walk(seed, nights, start='garden'):
 
 BOOK = walk(24, 1200)  # 1201 mornings, so 1200 nights
 FOLLOW = {a: [0] * 5 for a in PLACES}  # FOLLOW[a][j]: how often place j came after place a
-for a, b in zip(BOOK, BOOK[1:]):
+for a, b in zip(BOOK, BOOK[1:], strict=False):
     FOLLOW[a][PLACES.index(b)] += 1
-THREE = Counter(zip(BOOK, BOOK[1:], BOOK[2:]))
+THREE = Counter(zip(BOOK, BOOK[1:], BOOK[2:], strict=False))
 
 
 def before(a, here):
@@ -38,14 +38,15 @@ FROM_TEA = [before(a, 'tea') for a in ('garden', 'kite', 'ferry')]
 
 def path(places):
     chance = F(1)
-    for a, b in zip(places, places[1:]):
+    for a, b in zip(places, places[1:], strict=False):
         chance *= RULE[a][b]
     return chance
 
 
 if __name__ == '__main__':
     assert len(BOOK) == 1201 and BOOK[-3:] == ['ferry', 'garden', 'garden']
-    assert FOLLOW == {'garden': [235, 60, 62, 47, 66], 'tea': [57, 0, 66, 0, 66], 'kite': [59, 64, 0, 56, 0], 'orchard': [55, 0, 51, 0, 62], 'ferry': [64, 65, 0, 65, 0]}
+    assert FOLLOW == {'garden': [235, 60, 62, 47, 66], 'tea': [57, 0, 66, 0, 66], 'kite': [59, 64, 0, 56, 0],
+                      'orchard': [55, 0, 51, 0, 62], 'ferry': [64, 65, 0, 65, 0]}
     assert [sum(FOLLOW[a]) for a in PLACES] == [470, 189, 179, 168, 194] and BOOK.count('garden') == 471
     assert BORED == [(234, 113), (57, 30), (59, 32), (55, 29), (64, 31)] and FROM_TEA == [(60, 15), (64, 25), (65, 17)]
     assert sum(n for n, _ in BORED[1:]) == 235 and sum(k for _, k in BORED[1:]) == 122
@@ -55,11 +56,11 @@ if __name__ == '__main__':
     assert sum(path(('garden',) + w) for w in product(PLACES, repeat=3)) == 1
     # the ferry goes town, middle, far bank, middle, town ... : after the middle the place before decides all
     ferry = ['town', 'middle', 'far', 'middle'] * 30
-    after = Counter((a, c) for a, b, c in zip(ferry, ferry[1:], ferry[2:]) if b == 'middle')
+    after = Counter((a, c) for a, b, c in zip(ferry, ferry[1:], ferry[2:], strict=False) if b == 'middle')
     assert set(after) == {('town', 'far'), ('far', 'town')}
     # a second look at the shares: a very long walk comes near the rule
     long = walk(1, 200000)
-    pairs = Counter(zip(long, long[1:]))
+    pairs = Counter(zip(long, long[1:], strict=False))
     for a in PLACES:
         n = sum(pairs[a, b] for b in PLACES)
         assert all(abs(pairs[a, b] / n - float(RULE[a][b])) < .01 for b in PLACES)
