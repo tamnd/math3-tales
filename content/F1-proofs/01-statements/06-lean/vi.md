@@ -121,7 +121,7 @@ Người thư ký sẽ viết `p` cho câu ấy, một chữ cái cho cả đoà
 
 > **Định nghĩa.** **Chứng minh hình thức** là một chứng minh viết bằng ngôn ngữ chính xác, trong đó một chương trình kiểm tra được từng bước theo các quy tắc cố định.
 >
-> **Một dòng Lean** có dạng `theorem tên (phần cho trước) : khẳng định := chứng minh`. Tiền đề nào cũng có tên. Lean chỉ nhận dòng ấy khi chứng minh đi từ các tiền đề tới đúng khẳng định này.
+> **Một dòng Lean** có dạng `theorem` *tên* `(`*phần cho trước*`)` `:` *khẳng định* `:=` *chứng minh*. Tiền đề nào cũng có tên. Lean chỉ nhận dòng ấy khi chứng minh đi từ các tiền đề tới đúng khẳng định này.
 >
 > **Chứng minh là gì.** Chứng minh của `p ∧ q` là một cặp. Chứng minh của `p → q` biến mỗi chứng minh của `p` thành một chứng minh của `q`. Chứng minh của `¬p` biến mỗi chứng minh của `p` thành một mâu thuẫn.
 >

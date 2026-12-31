@@ -1,29 +1,35 @@
-"""The sums of F1 4.3: the two rings, the sheets, the formulas, the puzzles and the calls of the play."""
+"""The ten things in the hall of F1 4.3, two rope rings, a third one, and two pieces of a ruler."""
+from fractions import Fraction as F
 from itertools import product
 
-# The sixteen things of the sideboard, and the two that nobody ordered: (silver, for tea).
-THINGS = {'mirror': (1, 0), 'candlestick': (1, 0), 'bell': (1, 0), 'frame': (1, 0), 'spoon': (1, 0),
-          'silver teapot': (1, 1), 'milk jug': (1, 1), 'sugar tongs': (1, 1), 'strainer': (1, 1),
-          'blue pot': (0, 1), 'white cup': (0, 1), 'red cup': (0, 1), 'caddy': (0, 1), 'kettle': (0, 1), 'sugar bowl': (0, 1), 'green cup': (0, 1),
-          'duck': (0, 0), 'roller skates': (0, 0)}
-S, T, X = {t for t, v in THINGS.items() if v[0]}, {t for t, v in THINGS.items() if v[1]}, set(THINGS)
-assert (len(S), len(T), len(S & T), len(S | T)) == (9, 11, 4, 16) and 9+11-4 == 16 and 9+11 == 20 and 20-16 == 4
-assert (len(S-T), len(T-S), len(X-(S | T))) == (5, 7, 2) and len(set(THINGS.values())) == 4
-assert not (S-T) & (T-S) and not (S-T) & (S & T) and not (T-S) & (S & T)   # the three boxes and the sign
-assert X-S == (T-S) | {'duck', 'roller skates'}
+HALL = ['teapot', 'tongs', 'stick', 'bell', 'cup', 'cosy', 'strainer', 'boot', 'umbrella', 'globe']
+U = set(HALL)
+SILVER = {'teapot', 'tongs', 'stick', 'bell'}
+TEA = {'teapot', 'tongs', 'cup', 'cosy', 'strainer'}
+HANDLE = {'teapot', 'bell', 'cup', 'strainer', 'umbrella'}
+BOTH, ANY = SILVER & TEA, SILVER | TEA
+PLACES = {p: sorted(x for x in HALL if (x in SILVER, x in TEA, x in HANDLE) == p) for p in product((True, False), repeat=3)}
 
-# The secret and the first puzzle.
-A, B = {1, 2, 3, 4}, {3, 4, 5}
-assert (A & B, A | B, A-B, B-A) == ({3, 4}, {1, 2, 3, 4, 5}, {1, 2}, {5})
-A, B = {1, 2, 3, 4, 5}, {4, 5, 6}
-assert (A & B, A | B, A-B, B-A) == ({4, 5}, {1, 2, 3, 4, 5, 6}, {1, 2, 3}, {6})
-
-# The class, and the number of places for three rings. Four circles make at most 2 + 2(1 + 2 + 3) places.
-assert 28-4 == 24 and 17+13 == 30 and 30-24 == 6
-assert len(list(product((0, 1), repeat=3))) == 8 and 2+2*(1+2) == 8 and 2+2*(1+2+3) == 14 < 2**4
-
-# The six calls of the play, as places: L only silver, M both, R only tea, O neither.
-PLACE = {'L': (1, 0), 'M': (1, 1), 'R': (0, 1), 'O': (0, 0)}
-CALLS = [('M', lambda s, t: s and t), ('LMR', lambda s, t: s or t), ('L', lambda s, t: s and not t), ('RO', lambda s, t: not s),
-         ('O', lambda s, t: not (s or t)), ('LR', lambda s, t: (s or t) and not (s and t))]
-assert all({p for p, v in PLACE.items() if rule(*v)} == set(places) for places, rule in CALLS)
+if __name__ == '__main__':
+    assert len(U) == 10 and len(SILVER) == 4 and len(TEA) == 5 and BOTH == {'teapot', 'tongs'} and len(ANY) == 7 == 4 + 5 - 2
+    assert SILVER - TEA == {'stick', 'bell'} and TEA - SILVER == {'cup', 'cosy', 'strainer'} and U - ANY == {'boot', 'umbrella', 'globe'}
+    assert not (SILVER - TEA) & TEA and len(SILVER - TEA) + len(BOTH) + len(TEA - SILVER) == 2 + 2 + 3 == 7
+    assert len(U - SILVER) == 6 == 10 - 4 and SILVER - TEA == SILVER & (U - TEA) and U - (U - SILVER) == SILVER
+    # a complement in two halls
+    assert F(1, 2) not in range(9)
+    # two pieces of the ruler, tested on quarters
+    line = [F(k, 4) for k in range(-8, 32)]
+    i, j = {x for x in line if 0 <= x <= 3}, {x for x in line if 2 < x < 5}
+    assert i | j == {x for x in line if 0 <= x < 5} and i & j == {x for x in line if 2 < x <= 3}
+    assert i - j == {x for x in line if 0 <= x <= 2} and j - i == {x for x in line if 3 < x < 5}
+    assert 11 % 2 == 1
+    # the third ring: all eight places have a thing
+    assert len(PLACES) == 8 == 2 * 2 * 2 and all(PLACES.values()) and sum(map(len, PLACES.values())) == 10
+    assert PLACES[True, True, True] == ['teapot'] and PLACES[True, True, False] == ['tongs'] and PLACES[True, False, True] == ['bell']
+    assert PLACES[True, False, False] == ['stick'] and PLACES[False, True, True] == ['cup', 'strainer'] and PLACES[False, True, False] == ['cosy']
+    assert PLACES[False, False, True] == ['umbrella'] and PLACES[False, False, False] == ['boot', 'globe']
+    # the questions at the end
+    a, b = {1, 2, 3, 4, 5}, {2, 4, 6, 8, 10}
+    assert a | b == {1, 2, 3, 4, 5, 6, 8, 10} and a & b == {2, 4} and a - b == {1, 3, 5} and b - a == {6, 8, 10}
+    assert set(range(1, 11)) - a == {6, 7, 8, 9, 10}
+    assert 12 + 9 - 5 == 16

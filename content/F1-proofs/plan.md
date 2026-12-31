@@ -91,7 +91,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 3.2 | Two Odd Piles | Hai chồng ván lẻ | Two piles with one plank left over each, and together nothing is left over. This holds for all piles |
 | 3.3 | The Bridge from the Other Side | Cây cầu bắc từ bờ bên kia | They cannot get a hold on this side, so they build from the "not" on the other side |
 | 3.4 | The Fraction That Could Not Stay | Phân số không thể ở lại | The brace of the bridge is the diagonal of a square. They let the fraction in politely, and it throws itself out |
-| 3.5 | The Fork without a Third Road | Ngã ba không có lối thứ ba | Either the number is even or it is odd. Two short bridges do the work of one long one |
+| 3.5 | The Fork without a Third Road | Ngã rẽ không có lối thứ ba | Either the number is even or it is odd. Two short bridges do the work of one long one |
 | 3.6 | Forty Good Planks | Bốn mươi tấm ván tốt | A rule gives a prime forty times, from 0 to 39. Oliver steps on number 40 |
 | 3.7 | The Missing Nail | Chiếc đinh còn thiếu | The clerk says "no" to a proof which all of them believe, and Alice finds the step that nobody wrote |
 
@@ -104,7 +104,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 4.3 | The Two Rings on the Floor | Hai chiếc vòng trên sàn | Two rope rings overlap: things of silver, and things for tea. Where does the silver teapot stand? |
 | 4.4 | Neither Broken nor Blue | Không vỡ mà cũng không xanh | The list says "not (broken or blue)", and two helpers sort by two sentences and get the same pile |
 | 4.5 | The Shelf without an End | Cái kệ không có điểm cuối | Boxes numbered 1, 2, 3 and so on, each smaller than the last, and nothing lies in all of them |
-| 4.6 | Every Way to Pack Three Hats | Mọi cách xếp ba chiếc mũ | Three hats give eight boxes, if one counts the empty one. Oliver forgets it |
+| 4.6 | Every Way to Pack Three Hats | Mang theo những chiếc mũ nào? | Three hats give eight boxes, if one counts the empty one. Oliver forgets it |
 | 4.7 | The List That Could Not Be Finished | Bản danh sách không thể viết xong | Shall the list of all lists that do not name themselves name itself? |
 
 ### Chapter 5: The Cloakroom of the Opera | Phòng gửi áo của nhà hát

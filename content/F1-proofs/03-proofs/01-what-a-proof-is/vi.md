@@ -1,250 +1,173 @@
 ---
 title: Tấm ván nằm trên hai tấm ván
+form: 2
+quote: "Ván thừa xin để lại đây. Ý kiến riêng xin mang về."
+by: "Biển báo bên bờ hẻm núi"
 ---
 
-::: riddle
-| Tôi nằm trên chỗ tựa tôi,
-| chỗ kia lại tựa một nơi thấp dần.
-| Rút đi một mảnh dưới chân
-| là bao mảnh nữa xa gần rơi theo.
+Không ai dặn Oliver rằng cây cầu này khó tính, nên cậu xắn tay vào giúp. Bên bờ hẻm núi có một đống ván, trên mỗi tấm ván có một câu khắc nung vào gỗ, nét chữ ngay ngắn. Cậu chọn tấm dài nhất. CẦU NÀY VỮNG, tấm ván viết thế. Oliver đọc, thấy phải, và đẩy tấm ván ra ngoài mép vực.
 
-*Chương 3. Cây cầu Bởi Vì*
+Tấm ván ngẫm nghĩ một lát. Rồi nó từ từ chúi đầu xuống, như người cúi chào, và mọi người nghe tiếng nó va vào vách trái, rồi vách phải, rồi lại vách trái, lâu thật lâu.
+
+Cầu là của bác Ponver, người thợ dựng cầu một mình. Bác to ngang như cánh cửa, đeo tạp dề bằng vải buồm, và cài một cây bút chì trong râu, chỗ mà người khác hay để dính vụn bánh. Bác không giận. Khách nào đến cũng bắt đầu bằng đúng tấm ván ấy, nên cứ thứ hai đầu tuần bác lại cưa sẵn một tấm mới. Bác chỉ hỏi câu mà bác vẫn hỏi mọi thứ trên đời, kể cả bát súp: "Thế nó nằm trên cái gì?"
+
+Chẳng nằm trên cái gì cả. Câu ấy ai cũng mong lúc xong cầu sẽ đúng, thế mà Oliver lại đặt trước tiên. Ở hẻm núi này, câu viết trên ván có lý do thì ván nằm yên, còn không có lý do thì đóng bao nhiêu đinh cũng rơi. Nhưng lý do là gì? Và bản thân lý do thì nằm trên cái gì?
+
+## Hai kiểu rơi
+
+Alice cẩn thận hơn. Cô bé lục trong đống ván, tìm được hai tấm rất hợp nhau. *Bác lái đò không bao giờ nói dối, vì chính bác ấy bảo thế.* Và: *Lời bác lái đò đáng tin, vì bác ấy không bao giờ nói dối.* Cô đẩy cả hai ra, dựng cho chúng tựa vào nhau như hai quân bài. Chúng đứng được! Bác Ponver nhìn tấm bên trái và hỏi câu của mình, Alice chỉ sang tấm bên phải. Bác nhìn tấm bên phải và lại hỏi. Cô vừa mở miệng định đáp thì hai tấm ván đã khoác tay nhau rơi xuống vực.
+
+::: {.verse}
+**Hai tấm ván**
+
+| Ván Một tựa Ván Hai,
+| Má kề má thật thân.
+| "Sao anh tin là đúng?"
+| "Ván Hai bảo mấy lần."
+|
+| "Còn Hai, sao anh biết?"
+| "Ván Một nói đâu sai!"
+| Dưới chân toàn là gió,
+| Thế là rơi cả hai.
 :::
 
-::: sofar
-**Chuyện đã qua.** Đoàn tàu nhỏ đang đi qua Vương quốc Vì Sao, nơi cổng nào cũng chỉ mở khi có một lý do. Tấm vé dài màu xanh đã có hai lỗ bấm. Tối thứ Bảy, tàu qua cánh cổng thứ hai, chạy được một củ cà rốt thì dừng, vì đường ray hết ở đó. Hai thanh ray thò ra khỏi một mép đá, bên dưới tối om. Oliver lấy mũi giày gạt một hòn sỏi xuống. Không ai nghe thấy nó chạm đáy, cả đêm hôm ấy lẫn ngày Chủ nhật.
+Lập luận như vậy gọi là **lập luận vòng quanh**, hay nói nôm na là vòng luẩn quẩn. Câu này lấy câu kia làm lý do, câu kia lại lấy câu này, thành ra chẳng có lý do nào đỡ cả hai. Bác lái đò có thể vẫn là người thật thà. Chỉ là ở đây chưa ai chỉ ra điều đó.
+
+![Hình 1. Ba cách bắt đầu. Tấm đầu không nằm trên cái gì, hai tấm giữa tựa vào nhau, hai tấm cuối nằm trên đá.](figs/01-vi.svg)
+
+Vậy một tấm ván phải nằm trên những tấm *khác*, đã được đặt từ trước. Nhưng những tấm ấy lại cần tấm khác đỡ bên dưới, rồi những tấm bên dưới cũng thế. Xem ra chẳng bao giờ bắt đầu nổi. Bác Ponver không giải thích gì. Bác bước sang bên một bước. Sau lưng bác, ở chỗ bờ vực sứt ra như ổ bánh mì bẻ dở, những tấm ván thấp nhất của cây cầu nằm trên đá.
+
+## Đá làm bằng gì?
+
+Câu trả lời nào cũng có thể bị hỏi tiếp "vì sao?", và một chuỗi lý do không có chỗ bắt đầu thì không đỡ được ai. Bởi thế trước khi dựng cầu, người ta ngồi lại với nhau và thống nhất xem sẽ bắt đầu từ đâu. Ở hẻm núi này có hai thứ được coi là đá.
+
+| Thứ được coi là đá | Ví dụ | Được dùng ra sao |
+|---|---|---|
+| **Tiên đề**: câu mà mọi người chấp nhận, không đòi chứng minh | $ba=ab$, với mọi số $a$ và $b$ | Hợp chỗ nào thì dùng chỗ ấy |
+| **Định nghĩa**: cho biết một từ hay một ký hiệu nghĩa là gì | Bình phương của $a$ là $a$ nhân với $a$, viết là $a^2$ | Thay cái này bằng cái kia, lúc nào cũng được |
+
+Tiên đề chưa ai chứng minh, và cũng không làm ra vẻ đã có chứng minh. Người ta bày nó ra giữa bàn cho mọi người cùng thấy, để ai muốn cãi nhau thì ít ra cũng biết mình đang cãi về cái gì. Đá của hôm nay là số học ở trường. Cộng và nhân theo thứ tự nào cũng được. Còn gặp dấu ngoặc thì nhân vào từng số hạng, dù dấu ngoặc đứng bên phải hay bên trái: $a(b+c)=ab+ac$ và $(a+b)c=ac+bc$. Điều sau cùng này gọi là **tính chất phân phối**. Định nghĩa thì khiêm tốn hơn tiên đề. Định nghĩa chẳng khẳng định điều gì về thế giới, chỉ hứa sẽ dùng một từ theo đúng một nghĩa. Tuy vậy vẫn có thể chọn định nghĩa dở, chẳng hạn khi chẳng có thứ gì hợp với nó.
+
+## Mặt sàn có hai lỗ hổng
+
+Xong chuyện ấy thì có việc để làm. Mặt sàn đầu tiên của cầu phải là hình vuông, mỗi cạnh gồm một thanh dầm $3$ mét và một thanh dầm $4$ mét nối vào nhau. Mỗi tấm lát là một hình vuông cạnh $1$ mét. Cần bao nhiêu tấm? Oliver lấy $3^2=9$ và $4^2=16$, cộng lại, rồi khuân $25$ tấm lát xuống dốc, đi năm chuyến. Lát xong, cậu buồn rầu nhận ra có hai chỗ nhìn xuyên được xuống vực.
+
+![Hình 2. Mặt sàn có 7 nhân 7 ô. 9 tấm và 16 tấm lấp kín hai góc, còn hai hình chữ nhật 12 ô thì để hở.](figs/02-vi.svg)
+
+Mặt sàn có $7^2=49$ ô, mà $24$ ô còn hở: hai hình chữ nhật, mỗi hình $3$ nhân $4$. Lỗi không phải tại hai con số ấy, vì những đơn đặt hàng tiếp theo cũng hụt y như vậy.
+
+| Hai thanh dầm | Cả mặt sàn | Hai hình vuông | Số ô hở |
+|---|---:|---:|---:|
+| 3 và 4 | 49 | 9 + 16 = 25 | 24 |
+| 1 và 2 | 9 | 1 + 4 = 5 | 4 |
+| 5 và 5 | 100 | 25 + 25 = 50 | 50 |
+| 10 và 1 | 121 | 100 + 1 = 101 | 20 |
+
+Alice nhìn cột cuối. Số nào ở đó cũng gấp đôi tích của hai thanh dầm: $2\cdot3\cdot4=24$, $2\cdot1\cdot2=4$, $2\cdot5\cdot5=50$, $2\cdot10\cdot1=20$. Thế là cô nung một câu mới vào ván: *với mọi số $a$ và $b$, $(a+b)^2=a^2+2ab+b^2$.* Tấm này nằm trên cái gì? Trên bốn hàng của bảng, cô đáp, và cô đặt tấm ván lên đó.
+
+Chừng nào khách còn đặt mua một trong bốn cỡ ấy thì tấm ván đứng vững. Đến khi bác Ponver đọc đơn thứ năm, dầm $6$ mét và $1$ mét, thì ván kêu cọt kẹt, vì chưa ai xem $6$ và $1$ ra sao. Bây giờ xem cũng được, và sẽ thấy khớp. Nhưng rồi sẽ có đơn thứ sáu, đơn thứ bảy, và danh sách đơn hàng thì không có trang cuối. Ví dụ rất đáng quý, không có ví dụ thì Alice chẳng biết *nên khẳng định điều gì*. Nhưng lời khẳng định nói "với mọi", còn các ví dụ mới nói được "bốn lần".
+
+## Năm tấm ván
+
+Không được tự chọn số thì phải dựng mà không cần biết số. Vậy cho $a$ và $b$ là hai số bất kỳ. Người ta chỉ cho có thế, và không ai được dùng thêm điều gì khác về chúng. Từ đó hai bạn dựng dần lên, hết hàng này đến hàng khác, và đến hàng nào bác Ponver cũng hỏi câu của mình. Bạn hãy đọc bảng từ trên xuống và hỏi cùng bác.
+
+| Tấm | Viết trên ván | Nằm trên |
+|---:|---|---|
+| 1 | $(a+b)^2=(a+b)(a+b)$ | nghĩa của "bình phương" |
+| 2 | $=a(a+b)+b(a+b)$ | tấm 1 và tính chất phân phối |
+| 3 | $=aa+ab+ba+bb$ | tấm 2 và tính chất phân phối, dùng hai lần |
+| 4 | $=a^2+ab+ab+b^2$ | tấm 3, $ba=ab$, và nghĩa của "bình phương" |
+| 5 | $=a^2+2ab+b^2$ | tấm 4 và nghĩa của "hai lần" |
+
+Với hai thanh dầm $3$ và $4$, năm vế phải lần lượt là $7\cdot7$, rồi $21+28$, rồi $9+12+12+16$, rồi vẫn tổng ấy, và $9+24+16$. Vế nào cũng bằng $49$. Hai lỗ hổng trên sàn chính là $ab$ và $ba$ trong tấm 3.
+
+![Hình 3. Cái gì nằm trên cái gì. Tấm 1 chỉ nằm trên đá. Mỗi tấm sau nằm trên tấm dưới nó và trên đá.](figs/03-vi.svg)
+
+Trong hình này có một điều mà đứng trên cầu không thấy được. Tấm 1 chỉ cần đá. Từ tấm 2 trở đi, tấm nào cũng tựa vào *hai* loại. Một là hàng đứng ngay trước. Hai là tảng đá cho phép bước từ hàng cũ sang hàng mới. Ai quên nói tảng đá ấy thì tấm ván chỉ được đỡ có một đầu.
+
+Oliver muốn biết mấy tảng đá nhỏ có ích gì không, vì đằng nào ai chẳng biết. Cậu rút $ba=ab$ ra. Một lúc không thấy gì. Rồi tấm 4 rơi xuống, và tấm 5 rơi trúng chân cậu. Ba tấm đầu vẫn nằm yên. Có những nơi trong toán học thiếu đúng tảng đá này. Ở cuốn Đại số tuyến tính, ta sẽ nhân cả những bảng số với nhau, gọi là ma trận. Với hai ma trận, $BA$ và $AB$ thường khác nhau, và khi ấy công thức có $2ab$ sai.
+
+![Hình 4. Tiên đề ba = ab đã bị rút đi. Tấm 4 và tấm 5 rơi, còn tấm 1, 2 và 3 ở lại.](figs/04-vi.svg)
+
+Thứ mà hai bạn vừa dựng gọi là **chứng minh**. Đó là một danh sách các câu, và danh sách ấy có chỗ kết thúc. Mỗi câu hoặc là điều đã cho, hoặc là đá, hoặc đã được chứng minh từ trước, hoặc suy ra từ những câu ở trên. Câu cuối cùng là câu ta muốn có. Sáng nay Oliver lại bắt đầu bằng chính câu ấy.
+
+Không ai phải tin bác Ponver vì bác to ngang, hay tin giáo sư Abel vì ông nhiều tuổi. Người đọc cầm bút chì, dừng ở từng hàng, và hỏi hàng ấy nằm trên cái gì. Ai thấy một hàng không có câu trả lời thì cứ việc nói, và vị giáo sư già nhất cũng phải đợi cho đến khi hàng ấy được sửa xong.
+
+## Mặt sau tấm ván
+
+Một câu đã có chứng minh thì gọi là **định lý**, và từ đó nó đỡ được những câu khác, chẳng khác gì đá. Không ai phải trèo xuống kiểm tra lại. Ở mặt sau mỗi tấm ván, bác Ponver viết thêm một từ. **Bổ đề** là tấm ván nhỏ, được đặt vì có một tấm lớn hơn cần đến. **Hệ quả** nằm ngay trên một định lý, gần như không tốn cái đinh nào. Thay $b$ bằng $1$ trong tấm 5 là có một hệ quả: $(a+1)^2=a^2+2a+1$. Thế là $21^2$ bằng $400+40+1=441$, và chẳng ai phải đặt bút nhân $21$ với $21$. Bổ đề cũng đúng như định lý. Mấy từ này chỉ cho biết tấm ván dùng để làm gì.
+
+![Hình 5. Hệ quả trên hình vuông 21 nhân 21: một hình vuông cạnh 20, hai dải 20 ô, và một ô lẻ.](figs/05-vi.svg)
+
+## Hai bờ
+
+Phần lớn khẳng định trong toán học có cùng một dáng: *nếu P thì Q*. Bờ bên này là P, tức **giả thiết**, nghĩa là điều đã cho. Bờ bên kia là Q, tức **kết luận**, nghĩa là nơi ta muốn đến. Hôm nay P là "$a$ và $b$ là hai số", còn Q là công thức. Ở đầu cầu bác Ponver treo một tấm bảng vẽ bốn lối sang. Bốn truyện tới sẽ lần lượt đi từng lối, còn bây giờ chỉ cần xem hình.
+
+![Hình 6. Bốn cách để chắc chắn rằng "nếu P thì Q".](figs/06-vi.svg)
+
+## Con đường đã đi
+
+![Hình 7. Công việc của cả ngày nằm trên cái gì: đá, điều đã cho, và quy tắc của logic dẫn từ hàng này sang hàng sau.](figs/07-vi.svg)
+
+Đến chiều, mặt sàn có đủ $49$ tấm lát, không còn lỗ nào, nhảy múa trên đó cũng được. Bác Ponver không biết múa, nhưng bác vừa cài lại bút chì vào râu vừa ngâm nga:
+
+::: {.verse}
+**Tựa vào đâu**
+
+| Đặt chân lên ván, hãy dừng,
+| Hỏi xem ván ấy đã từng tựa đâu.
+| Hỏi lần từng tấm xuống sâu,
+| Đến khi chạm đá, bắt đầu trèo lên.
+| Đá là lời hẹn đôi bên,
+| Từ nào nghĩa ấy, chẳng quên bao giờ.
+| Ai mà bụng vẫn còn ngờ,
+| Cứ dừng mà hỏi, đừng vờ đã tin.
 :::
 
-Sáng thứ Hai, đang giữa bữa ăn sáng thì hòn sỏi chạm đáy.
-
-Một tiếng rất nhỏ, tít dưới sâu, như tiếng thìa cà phê ở nhà bên cạnh. Mọi người cùng đặt cốc xuống bàn.
-
-"Ba mươi tư tiếng," cô Vernaxa nói. Cô đã ghi giờ khởi hành của nó.
-
-"Thế thì cũng hơi sâu đấy," Oliver nói, bằng giọng của một người thấy chuyện này hay hay.
-
-Rồi có tiếng búa.
-
-Bên mép vực có một người đàn ông mà hôm Chủ nhật chưa thấy. Ông to ngang bằng một cánh cửa, đeo tạp dề may bằng vải buồm, và trong bộ râu, giữa hai mẩu vỏ bào, có cài một cây bút chì. Cạnh ông là một đống ván cao hơn cả đoàn tàu. Cái vực trước mặt ông kéo từ trái sang phải đến hết tầm mắt, còn bờ bên kia thì xa đến nỗi cây cối bên ấy trông như rau mùi.
-
-"Chào bác ạ," Alice nói. "Bọn cháu đang tìm cánh cổng thứ ba."
-
-"Cháu đang đứng trước nó đấy," người đàn ông nói.
-
-Oliver nhìn. Cậu thấy đường ray, dài ba bước chân, rồi đến không khí. "Có cái gì ở đây đâu ạ!"
-
-"Thế nên nó mới đóng," người đàn ông nói.
-
-Ông tên là Ponver, và ông đang bắc cầu. Ông có thời gian đến tối thứ Bảy.
-
-"Sao lại chỉ đến lúc ấy ạ?" Alice hỏi.
-
-"Bởi vì lúc ấy gió đến," cô Vernaxa nói. "Mỗi mùa thu một lần, gió thổi dọc lòng vực lên, và cái gì không được cái gì giữ thì gió mang đi hết. Tàu hỏa cũng thế."
-
-## Tấm ván dài nhất
-
-Oliver không chịu được cảnh đứng không khi người ta đang xây cái gì đó. Cậu đi một vòng quanh đống ván rồi chọn tấm dài nhất. Trên ván có chữ, tấm nào cũng vậy, nét chữ ngay ngắn nung cháy vào gỗ. Cậu khiêng nó ra mép vực và đẩy ra ngoài không khí, xa hết mức có thể.
-
-Ông Ponver rút cây bút chì ra khỏi râu. "Nó nằm trên cái gì?" ông hỏi.
-
-"Chưa nằm trên cái gì ạ," Oliver nói. "Nhưng tấm này tốt lắm. Bác xem, nó ghi là *Cây cầu đứng vững*."
-
-Tấm ván ngẫm nghĩ câu ấy một lát. Rồi nó chúi về phía trước, chầm chậm, như người cúi chào, và mất hút.
-
-Tiếng rơi còn nghe thấy rất lâu. Nó va vào vách trái, rồi vách phải, rồi vách trái, mỗi lúc một khẽ. Cứ tưởng xong rồi thì nó lại va thêm một cái. Ông Ponver bỏ mũ ra. Im lặng tròn một phút ông mới đội lại.
-
-"Tấm ấy là tấm cuối cùng," ông nói. "Ai đến cũng lấy nó đầu tiên. Mùa thu này bác cưa lại nó mười bốn lần rồi."
-
-Alice đã xem rất kỹ. "Nó phải nằm lên một cái gì đó," cô nói. "Lên một tấm ván khác." Cô lục trong đống ván tìm hai tấm hợp nhau, và tìm được rất nhanh. *Tàu chạy đúng giờ, vì tàu khởi hành khi đồng hồ của trưởng tàu chỉ đến giờ ấy.* Và: *Đồng hồ của trưởng tàu chạy đúng, vì tàu khởi hành theo nó mà tàu thì đúng giờ.* Cô đẩy cả hai tấm ra ngoài và dựng chúng tựa vào nhau như hai quân bài.
-
-Chúng đứng được!
-
-"Tấm này nằm trên cái gì?" ông Ponver hỏi.
-
-"Trên tấm kia ạ."
-
-"Còn tấm kia?"
-
-"Trên tấm này," Alice nói, và chưa nói hết câu thì cô đã hiểu. Hai tấm ván khoác tay nhau đi xuống, và tiếng rơi lần này còn dài hơn nữa, vì có những hai tấm.
-
-"Đồng hồ của tôi chạy đúng *thật* mà," cô Vernaxa nói.
-
-"Bởi vì sao ạ?"
-
-"Bởi vì tàu đúng giờ." Cô nhìn đồng hồ, rồi áp nó lên tai nghe thử.
-
-![Hình 1. Sáng thứ Hai ở cánh cổng thứ ba. Tấm ván Oliver đặt đầu tiên đang trên đường xuống.](figs/1-edge.svg)
-
-"Nhưng thế thì chẳng bao giờ bắt đầu được!" Alice kêu lên. "Tấm nào cũng đòi một tấm khác ở dưới. Tấm ấy lại đòi một tấm nữa, cứ thế mãi xuống tận đáy, mà xuống đáy mất ba mươi tư tiếng!"
-
-Ông Ponver không trả lời. Ông chỉ bước sang bên một bước. Sau lưng ông, chỗ mép vực vỡ ra như mép ổ bánh mì, đã có ba tấm ván. Chúng không nằm trên ván nào khác. Chúng nằm trên đá.
-
-"À," Alice nói. "Thế đá nằm trên cái gì ạ?"
-
-"Bác chưa hỏi nó bao giờ," ông Ponver nói. "Nó ở đây trước bác."
-
-## Mười một tấm ván tốt
-
-Cầu sẽ đứng trên những cái trụ, và mỗi trụ có ba chân. Vách vực đi xuống theo bậc. Cho nên chân thứ hai luôn dài hơn chân thứ nhất một tấm ván, chân thứ ba lại dài hơn chân thứ hai một tấm. Còn chân thứ nhất phải xuống sâu bao nhiêu thì không ai biết. Dưới ấy đầy sương.
-
-"Ván ở xưởng cưa về từng bó ba tấm," ông Ponver nói. "Cuối cùng mà thừa ra một tấm thì nó nằm vạ vật. Cái gì nằm vạ vật là gió lấy. Nên bác chưa mở bó nào khi chưa biết chắc ba chân dùng vừa hết các bó. Sâu bao nhiêu cũng phải hết."
-
-"Cái đó thử được mà," Oliver nói. "Ví dụ chân đầu có một tấm. Hai chân kia có hai và ba tấm, tất cả là sáu. Đúng hai bó." Cậu đã cầm sẵn viên phấn. "Hai, ba, bốn là chín. Ba bó. Bốn, năm, sáu là mười lăm. Vừa hết!"
-
-Mỗi phép tính cậu viết lên một tấm ván, viết rất cẩn thận. Ông Ponver hỏi chúng nằm trên cái gì. "Trên việc đếm ạ," Oliver nói. Đếm thì là đá rồi, nên chúng đứng vững. Đến mười giờ cậu có mười một tấm. Chúng xếp hàng dọc mép vực, tấm nào cũng đỡ nổi một con ngựa.
-
-"Giờ thì cháu đi sang đi," ông Ponver nói.
-
-Oliver đứng lên tấm thứ nhất. Cậu nhìn tấm thứ hai. Nó không vươn ra xa hơn tấm thứ nhất chút nào. Tấm nào cũng thế. Đó là mười một tấm ván tốt, và cả mười một đều đứng ở bờ bên này.
-
-"Cháu làm thêm được nữa ạ," cậu nói.
-
-"Thêm bao nhiêu?" giáo sư hỏi. Ông vừa xách ấm trà đến. Ông hỏi thật, vì ông cần biết phải rót bao nhiêu cốc.
-
-"Có bao nhiêu độ sâu thì bấy nhiêu ạ," Oliver nói, rồi cậu ngồi xuống.
-
-Đến đây bạn có thể dừng một chút và tự thử. Có ba chồng ván. Chồng sau nhiều hơn chồng trước một tấm, còn chồng đầu có bao nhiêu thì bạn không được biết. Vì sao *lần nào* cũng chia hết thành những bó ba? Một bảng kê thì không ăn thua. Phải là một lý do không hỏi gì đến độ sâu.
-
-## Một tấm ván đi bộ
-
-Alice đang giữ lọ đường. Cô xếp ba cái chân ngay cạnh ấm trà, vì cô muốn nhìn thấy chúng: bốn viên, năm viên, sáu viên. Giáo sư lịch sự cầm cốc chờ.
-
-"Trông lệch quá," cô nói. "Em không thích." Cô nhấc viên trên cùng của tháp cao nhất đặt sang tháp thấp nhất.
-
-Rồi tay cô dừng lại giữa không trung.
-
-Năm, năm, năm.
-
-"Anh Oliver! Bằng nhau hết!" cô nói. "Mình lấy một tấm ở chân dài nhất đặt sang chân ngắn nhất. Chân kia thừa một, chân này thiếu một. Thế là cả ba đều bằng chân ở giữa!"
-
-"Đấy là với bốn, năm, sáu," Oliver nói. Từ mười giờ đến giờ cậu đã thành người thận trọng.
-
-"Em có xem nó có phải là bốn không đâu," Alice nói. "Lúc nào cũng thừa *một*. Lúc nào cũng thiếu *một*. Bậc đá nó thế mà. Chân muốn dài bao nhiêu thì dài." Cô khum tay che ba cái tháp lại, không cho ai nhìn. "Dưới tay em có bao nhiêu viên? Em không biết. Nhưng nó bằng ba lần cái ở giữa. Nên chia hết."
-
-Oliver nhìn bàn tay. Rồi cậu nhìn mười một tấm ván của mình. "Chẳng cần đến một con số nào," cậu nói.
-
-"Nó nằm trên cái gì?" ông Ponver hỏi.
-
-Và thế là mất cả buổi sáng. Che tay lên mấy viên đường là một chuyện. Nói ra sao cho một người như ông Ponver đóng đinh được lại là chuyện khác. Alice nói câu nào ông cũng hỏi đúng một câu ấy, và lại phải tìm thứ gì đó kê xuống dưới. Đến trưa thì có sáu tấm ván. Hai anh em đi từ trên xuống dưới, nhưng ông Ponver đánh số từ dưới lên trên, vì ông là người phải đứng lên đó.
-
-| Tấm | Trên ván ghi gì | Nó nằm trên cái gì |
-| --- | --- | --- |
-| 1 | Ba chân có $n$, $n+1$ và $n+2$ tấm. | đá: cái vực nó thế |
-| 2 | Một tấm ván đi từ chân này sang chân kia thì số ván vẫn thế. | đá: đi học ai cũng biết rồi |
-| 3 | Một tấm đi xong thì chân nào cũng có $n+1$ tấm. | 1 |
-| 4 | Tất cả là ba lần $n+1$ tấm. | 2 và 3 |
-| 5 | "Vừa hết những bó ba" nghĩa là: ba lần một số nguyên. | đá: chữ ấy có nghĩa như vậy |
-| 6 | Ba chân dùng vừa hết những bó ba tấm. | 4 và 5 |
-
-"Tấm số 6 chính là tấm cháu muốn có đầu tiên," Oliver nói.
-
-"Ai cũng muốn có tấm ấy đầu tiên," ông Ponver nói. Ông đóng một chiếc đinh qua tấm số 6 xuống tấm số 4, một chiếc nữa xuống tấm số 5, rồi nhảy cả hai chân lên.
-
-Nó chịu được.
-
-![Hình 2. Bên trái là đường của ngày thứ Hai: một viên đi bộ, và ba tháp bằng nhau. Bên phải là ba cái chân, đầu dưới chìm trong sương. Tấm ván đi bộ không để ý chúng dài bao nhiêu.](figs/2-legs.svg)
-
-"Cháu rút thử một tấm được không ạ?" Oliver hỏi. "Để xem thôi."
-
-Ông Ponver cho rằng muốn thế là phải. Oliver bèn rút tấm số 2, tấm trông chẳng có gì quan trọng. Tấm số 4 rơi, rồi tấm số 6 rơi trúng chân cậu. Các tấm 1, 3 và 5 vẫn nằm yên. Cậu lắp lại. Rồi cậu rút tấm số 5, và chỉ có tấm số 6 rơi.
-
-"Muốn biết một tấm ván để làm gì," cậu vừa xoa chân vừa nói, "thì cứ bỏ nó đi là biết."
-
-![Hình 3. Sáu tấm ván. Ba tấm nằm trên đá, mỗi tấm còn lại nằm trên những tấm mà đinh chỉ xuống. Nếu bạn rút tấm số 2 thì cái gì rơi?](figs/3-stack.svg)
-
-"Cái mà các cháu vừa dựng có tên đấy," giáo sư nói. "Người ta gọi nó là một **chứng minh**." Ông nhìn vào lọ đường. "Và ông vẫn muốn xin hai viên."
+Đoạn cầu tiếp theo cần ván xếp thành đôi, một tấm cho chân trái, một tấm cho chân phải. Bác đẩy cho Oliver một chồng, cho Alice một chồng, rồi bảo hai người đếm. Oliver đếm hai lượt, liếc sang Alice, và không nói gì. Alice đếm những ba lượt, và cũng không nói gì. Hai bạn đã thấy điều gì mà chẳng ai muốn nhắc đến?
 
 ## Bí mật toán học
 
-**Chứng minh** một mệnh đề là đưa ra một chuỗi hữu hạn các mệnh đề mà mệnh đề cuối cùng chính là nó. Mỗi mắt xích là một điều đã cho, hoặc một định nghĩa, hoặc một điều đã chứng minh từ trước, hoặc suy ra từ những mắt xích đứng trước nó. Ở mắt xích nào cũng phải hỏi được: *nó nằm trên cái gì?* Và phải có câu trả lời.
+> **Chứng minh** của một mệnh đề là một danh sách hữu hạn các mệnh đề, kết thúc bằng chính mệnh đề ấy. Mỗi mệnh đề trong danh sách
+>
+> - là một tiên đề, một định nghĩa, hoặc một định lý đã được chứng minh từ trước, hoặc
+> - là một giả thiết của mệnh đề cần chứng minh, hoặc
+> - suy ra từ những mệnh đề đứng trước trong danh sách theo một quy tắc của logic.
+>
+> **Định lý.** Với mọi số $a$ và $b$: $(a+b)^2=a^2+2ab+b^2$.
 
-Hôm nay bạn đã thấy ba lỗi. Tấm ván của Oliver không nằm trên cái gì cả: nó chính là điều cần chứng minh. Hai tấm ván của Alice nằm lên nhau: đó là vòng tròn. Còn mười một ví dụ thì đều đúng, nhưng không ví dụ nào nói gì về ví dụ thứ mười hai. Ví dụ cho ta thấy *điều gì* có lẽ đúng, và như thế đã đáng quý. Nó không cho ta thấy điều ấy đúng với *mọi* trường hợp.
+Cách đọc: "mệnh đề" là từ của logic, chỉ một câu hoặc đúng hoặc sai. Hai chữ $a$ và $b$ thay cho hai số bất kỳ, còn $ab$ là $a$ nhân với $b$. "Hữu hạn" nghĩa là danh sách có chỗ kết thúc. "Quy tắc của logic" là những bước như bước này ở Chương 1: có P, lại có "nếu P thì Q", thì có Q. Với tấm 4 thì P là tấm 3, còn tảng đá $ba=ab$ cho ta "nếu có tấm 3 thì có tấm 4".
 
-Đây là một chứng minh bạn đã học ở trường, lần này có đủ đinh. Với mọi số $a$ và $b$
+Công thức cũng đúng với số âm, dù chẳng thanh dầm nào dài âm mét. Với $5$ và $-2$, vế trái là $3^2=9$, vế phải là $25-20+4=9$. Hình vẽ mặt sàn chỉ biết có độ dài. Năm tấm ván thì chỉ dùng đá, mà đá thì đúng với mọi số.
 
-$$\begin{aligned}(a+b)^2&=(a+b)(a+b)&&\text{bình phương là số nhân với chính nó}\\&=a(a+b)+b(a+b)&&\text{nhân phá ngoặc}\\&=a^2+ab+ba+b^2&&\text{nhân phá ngoặc, hai lần}\\&=a^2+2ab+b^2&&\text{vì }ba=ab\end{aligned}$$
+## Sổ tay của Alice
 
-Hãy đọc nó với cây bút chì cài trong râu, hoặc ở chỗ nào bạn vẫn để bút. Che cột bên phải lại, và ở mỗi dấu bằng hãy hỏi vì sao nó được phép đứng đó.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Chứng minh | Tấm ván nào cũng nằm trên những tấm đặt trước | Biết chắc mà không phải tin lời ai |
+| Lập luận vòng quanh | Hai quân bài cùng rơi | Nhận ra một lý do lại cần đến chính nó |
+| Tiên đề | Đá | Có chỗ để bắt đầu, trước mặt mọi người |
+| Định nghĩa | Lời hứa dùng một từ theo một nghĩa | Thay một từ bằng nghĩa của nó |
+| Ví dụ | Bốn hàng của một danh sách không có trang cuối | Tìm ra điều nên khẳng định |
+| Định lý, bổ đề, hệ quả | Từ viết ở mặt sau tấm ván | Nói tấm ván để làm gì |
+| Giả thiết và kết luận | Bờ bên này và bờ bên kia | Biết đi từ đâu và phải đến đâu |
 
-Với tấm ván đi bộ, chứng minh của cả buổi sáng nằm gọn trong một dòng. Gọi chân ở giữa là $m$. Khi đó ba chân là $m-1$, $m$ và $m+1$, và
+## Thử nghĩ xem
 
-$$(m-1)+m+(m+1)=3m.$$
+1. Có người rút tấm 3 ra khỏi Hình 3. Những tấm nào rơi? Còn nếu bỏ nghĩa của "bình phương" đi thì sao?
+2. "Trong một tam giác vuông, hai góc còn lại cộng lại bằng $90$ độ." Giả thiết là gì, kết luận là gì? Trong câu ấy không hề có chữ "nếu".
+3. Một cuốn sách du lịch viết: (A) Quán trọ này tốt, vì đông khách. (B) Quán đông khách, vì có tên trong sách này. (C) Quán có tên trong sách, vì quán tốt. (D) Quán có bảy giường, vì chúng tôi đã đếm. (E) Quán tốt và có bảy giường, do câu A và câu D. Những tấm ván nào đứng được?
 
-::: {.play #plank-yard}
-![](figs/play-still.svg)
-
-**Bãi ván.** Ván nằm lộn xộn cả. Bạn hãy lấy một tấm và cho biết nó nằm trên cái gì: trên đá, hay trên những tấm nào. Khi tấm nào cũng có chỗ nằm rồi thì thả dây ra xem cái gì còn đứng. Có hai bãi. Ở bãi thứ hai có một tấm vừa đúng vừa chắc mà chẳng dùng được vào việc gì. Trên giấy thì viết mỗi câu lên một mẩu giấy, đặt mẩu này lên những mẩu mà nó cần, rồi để người khác rút một mẩu ra.
+::: {.answers}
+**Lời giải.** 1. Rút tấm 3 thì tấm 4 và tấm 5 rơi. Bỏ nghĩa của "bình phương" thì tấm 1 không còn gì đỡ, nên cả năm tấm đều rơi. 2. Giả thiết: tam giác ấy có một góc vuông. Kết luận: hai góc còn lại cộng lại bằng $90$ độ. Có thể nói lại là "nếu một tam giác có góc vuông thì ...". 3. Chỉ có D. Ba tấm A, B, C tựa vào nhau thành lập luận vòng quanh, còn E nằm trên A. Quán trọ có khi vẫn tốt, nhưng cuốn sách này chưa chứng minh được điều đó.
 :::
 
-## Thử tại nhà: xuống đến đá
+## Ghi chú lịch sử
 
-Một người nói một câu đúng, ví dụ hôm nay không còn bánh nữa đâu. Người kia chỉ được hỏi một câu: "Nó nằm trên cái gì?" Cứ thế cho đến khi cả hai cùng đồng ý rằng đây là đá rồi. "Vì mẹ bảo thế" không phải là đá. Ở phần lớn các nhà, hỏi bốn câu là đến đá, hỏi năm câu là phải đi ngủ.
+**"Không thể thế được!"** Triết gia Thomas Hobbes đã bốn mươi tuổi khi lần đầu ngó đến hình học. Người bạn John Aubrey kể lại chuyện ấy. Trong thư phòng của một nhà quyền quý, cuốn *Cơ sở* của Euclid để mở ở mệnh đề 47 của quyển thứ nhất, tức định lý Pythagoras. Hobbes đọc, buột miệng thề một tiếng rồi nói: "không thể thế được!" Ông bèn đọc phần chứng minh. Phần ấy dẫn ông về một mệnh đề trước đó, ông đọc mệnh đề ấy, rồi mệnh đề ấy lại dẫn ông về một mệnh đề trước nữa. Rốt cuộc ông bị thuyết phục. Aubrey viết rằng chuyện này khiến ông đem lòng yêu hình học.
 
-## Câu đố
+*Nguồn: John Aubrey, "Brief Lives", tập 1, Andrew Clark biên tập, Project Gutenberg, sách số 47787.*
 
-1. Một cái trụ bốn chân, có $n$, $n+1$, $n+2$ và $n+3$ tấm ván. Nó có dùng vừa hết những bó bốn tấm không? Hãy thử vài trường hợp, rồi tìm một lý do cho mọi độ sâu.
-2. Một cái trụ năm chân, từ $n$ đến $n+4$ tấm, và những bó năm tấm. Những tấm nào phải đi bộ?
-3. Một cuốn sách du lịch có năm câu. (A) Quán trọ này tốt, vì đông khách. (B) Quán đông khách, vì có tên trong sách này. (C) Quán có tên trong sách này, vì quán tốt. (D) Quán có bảy giường, chúng tôi đã đếm. (E) Quán vừa tốt vừa có bảy giường, theo A và D. Bạn thả dây ra. Cái gì còn đứng?
+**Một định lý không có ván đỡ.** Mùa đông năm 1896 sang 1897, một đoàn khảo cổ do B. P. Grenfell và A. S. Hunt dẫn đầu đào các đống rác của thành phố cổ Oxyrhynchus ở Ai Cập. Một mảnh giấy cói nhỏ tìm được ở đó chép một mệnh đề trong quyển thứ hai của bộ *Cơ sở* bằng tiếng Hy Lạp, kèm hình vẽ. Một học giả cho rằng mảnh giấy có từ khoảng năm 75 đến năm 125. Phần chứng minh thì không có chữ nào. Mệnh đề đứng ngay trước nó trong sách nói về bình phương của một tổng, giống như truyện này, và ở mép trên của mảnh giấy dường như còn một vết nhỏ của mệnh đề ấy. Hiện mảnh giấy ở Đại học Pennsylvania.
 
-::: answers
-**1.** Không bao giờ vừa hết. $1+2+3+4=10$, $2+3+4+5=14$, lần nào cũng thừa hai tấm. Lý do: $n+(n+1)+(n+2)+(n+3)=4n+6=4(n+1)+2$. Vậy là có $n+1$ bó và thừa hai tấm, dù sâu đến đâu. **2.** Chân thứ năm cho chân thứ nhất hai tấm, chân thứ tư cho chân thứ hai một tấm. Khi đó chân nào cũng có $n+2$ tấm, tất cả là $5(n+2)$. **3.** Chỉ còn D. Các câu A, B, C nằm lên nhau theo vòng tròn, còn E nằm trên A. Có thể quán ấy tốt thật. Chỉ là ở đây chưa ai chứng tỏ điều đó.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Không ai viết ra hết mọi tấm ván. Sách toán bỏ qua những tấm nhỏ, những tấm mà người đọc nào cũng tự đặt được, và nhỏ thế nào là nhỏ thì tùy người đọc. Vì vậy cùng một chứng minh mà sách này viết một trang, sách kia viết bốn trang. Có khi người viết tưởng tấm ván ấy nhỏ, mà thật ra nó không hề có ở đó. Rồi chúng ta sẽ gặp chuyện ấy. Và tảng đá cũng không già như ông Ponver nói. Con người đã chọn chỗ để bắt đầu, và đã cãi nhau về chỗ ấy hơn hai nghìn năm nay.
-
-## Trên bến tàu
-
-Đến tối, cái trụ đầu tiên đã đứng đó, và không ai nhìn thấy chân nó. Có lý do đến đâu thì ông Ponver xây đến đấy, và hôm nay được sáu cái.
-
-Mọi người ngồi trên bậc toa cuối, thả chân đung đưa. Euclid nhìn xuống vực một lúc rồi quyết định rằng đây không phải việc của nó.
-
-::: verse
-| "Nằm trên gì?" hỏi một lời.
-| Nằm trên điều ước, ván rơi mất rồi.
-| Tấm hay nhất hãy để thôi,
-| cứ tìm tấm có chỗ ngồi đặt lên.
-:::
-
-"Cái gì thế kia?" Alice nói.
-
-Ở bờ bên kia vực có một đốm sáng. Nó nhỏ như đầu que diêm. Nó đi chầm chậm dọc mép vực, dừng lại đúng chỗ đối diện, và đứng yên chừng uống hết nửa cốc trà. Rồi nó tắt.
-
-![Hình 4. Tối thứ Hai. Chân của cái trụ đầu tiên chìm trong sương. Ở bờ bên kia có ai đó cầm đèn.](figs/4-lamp.svg)
-
-"Ai ở bên ấy thế ạ?" Oliver hỏi.
-
-"Một người cầm đèn," cô Vernaxa nói.
-
-Ông Ponver không ngẩng lên. Ông đang đếm. "Mai đến mặt cầu," ông nói vào trong râu. "Bên trái một tấm, bên phải một tấm. Thế thì ván phải đi từng đôi, và không được thừa tấm nào." Rồi ông đẩy một đống về phía Oliver, một đống về phía Alice.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Lời của chính họ · "Không thể nào!"**
-
-Triết gia Thomas Hobbes đã bốn mươi tuổi khi lần đầu tiên nhìn vào một cuốn sách hình học. Cuốn sách mở sẵn trong thư viện của một nhà quý tộc, đúng trang có định lý Pythagoras trong quyển một của Euclid. Theo lời John Aubrey, bạn ông, ông văng một câu rồi nói: "Không thể nào!" Thế là ông đọc chứng minh. Nó bảo ông xem lại một định lý trước đó, và ông đọc định lý ấy. Định lý ấy lại bảo ông xem một định lý trước nữa. Cứ thế ngược về tận đầu sách, cho đến khi ông bị thuyết phục. Aubrey viết rằng chuyện này khiến ông đem lòng yêu hình học. Ở mỗi tấm ván Hobbes đều hỏi nó nằm trên cái gì, và ông bắt đầu từ trên cùng.
-
-*Nguồn: John Aubrey, "Brief Lives", Andrew Clark biên tập, 1898, tập 1, tr. 332.*
-:::
-
-::: card
-**Đến mà xem · Một định lý không kèm lý do**
-
-Mùa đông 1896 đến 1897, Bernard Grenfell và Arthur Hunt đào những đống rác của một thị trấn cổ bên sông Nile, tên là Oxyrhynchus. Giữa đống giấy tờ người xưa vứt đi có một mảnh nhỏ ghi một định lý của Euclid kèm hình vẽ. Đó là một trong những hình vẽ cổ nhất của bộ *Cơ sở* mà ta còn giữ được. Một học giả xếp nó vào khoảng năm 75 đến năm 125. Trên mảnh ấy có định lý, có hình vẽ. Còn chứng minh thì không có chữ nào. Mảnh giấy thuộc về một bảo tàng của Đại học Pennsylvania, và trên mạng có ảnh chụp.
-
-*Nguồn: Bill Casselman, "One of the oldest extant diagrams from Euclid", Đại học British Columbia.*
-:::
-
-::: links
-**Truyện sau:** 3.2, *Hai chồng ván lẻ*. Oliver và Alice đếm ván, và mỗi người giấu riêng một chuyện.
-
-**Quay lại:** 2.2, *Mọi cánh cửa và một cánh cửa*. Ở đó Oliver chạy đến sáu mươi cánh cửa, rồi người ta lắp thêm một cánh mới. Ở đây cậu có mười một tấm ván, và không ai nói được có bao nhiêu độ sâu.
-
-**Bưu thiếp từ ga F13** (Lý thuyết chứng minh): *"Alice thân mến, ở đây chúng tôi đo xem một chứng minh phải trèo cao bao nhiêu. Cái của chúng tôi đã lên tầng bốn và đang hỏi có mái không. Xin gửi dây thừng, đừng gửi lý do. Edmund & Sons, chi nhánh Thang."*
-
-**Trong Math3 Handbook:** F1, mục 3.1, định nghĩa `def:proof` và lời cảnh báo `pit:pf-examples-not-proof`.
-:::
+*Nguồn: Bill Casselman, "One of the oldest extant diagrams from Euclid", Đại học British Columbia; David E. Joyce, "Euclid's Elements", quyển II, mệnh đề 4, Đại học Clark.*
