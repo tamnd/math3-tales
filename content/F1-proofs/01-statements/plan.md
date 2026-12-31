@@ -1,78 +1,55 @@
 # Plan: The Toll House of True and False
 
-F1, Chapter 1, sections 1.1 to 1.6. This page is for writers. It tells the end.
+F1, Chapter 1, sections 1.1 to 1.6 and the workshop. This page is for writers. The place is the first station of the Kingdom of Why: a toll house with an oak box, a waiting room with a stove, a crossroads behind it, a pair of points with a red lamp, three platforms and a small window with a grille. The guest is Vernaxa, the guard of the train.
 
-| Line | Answer |
+The question of the chapter: when is a chain of sentences so strong that nobody can break it? The answer: first each sentence must be true or false, then the short words "not", "and", "or" and "if" decide what the whole says, and a chain holds when no case makes all its signs true and its end false.
+
+## Facts that all tales share
+
+| Fact | Value |
 | --- | --- |
-| Trouble | The train has gone on without its passengers. It leaves again from one of three platforms, and nobody can say from which one. The oak box of the toll house gives each traveller a card with the number. Oliver has jammed the box on Monday morning, so no card comes |
-| Clock | The train leaves on Saturday at midnight. The small window opens at ten and closes at eleven, and each platform is one hour on foot from the toll house |
-| Mystery | Each evening at seven a voice in the fog says "Yes. Yes. Yes." and nothing more. The toll keeper is always out at that time, and he comes back quiet |
-| Low point | 1.5. Saturday at sunset. Oliver has broken the chain of Alice, and Alice has broken the chain of Oliver. Nobody has a platform |
-| Rescue | 1.5. The red lamp at the points is dark. Nobody has looked at it, because a lamp that is out is no news. From the dark lamp two sound steps lead to platform 2 |
-| Tool | A sentence can be used only as it stands. An "if" does not run backwards, and it says nothing about the days on which its first half is false |
-| Door riddle | It is printed over 1.1. The answer is an "if". Alice finds it in 1.5, when two signs hook together |
-| Way out | The clerk says "yes" three times, and the guard punches the first hole. On Sunday morning they see a town in which each house has more doors than windows. This opens Chapter 2 |
+| The clock | One day. 1.1 morning, 1.2 the morning tea, 1.3 midday, 1.4 afternoon, 1.5 evening, 1.6 just before midnight, when the night train leaves |
+| The sign at the crossroads | If it rains, the left road is flooded |
+| The two signs at the points | If the points are stuck, the red lamp burns. If the red lamp does not burn, the points are not stuck |
+| The three signs at the platforms | Each one is true. 1.5 has their words |
+| The ticket | Vernaxa makes the first hole in 1.6. At the toll house of 1.1 one pays only with a sentence |
+| Who is wrong | 1.1 Oliver, and then he finds the sentence that the box cannot place. 1.2 Alice. 1.3 Oliver. 1.4 both. 1.5 both, and they break the chains of each other |
 
-## The quest of the volume
+## The knowledge list
 
-| Line | Answer |
-| --- | --- |
-| The wish on page one | To go to N1 and see how fast it flows at one instant |
-| The locked door | The gate in 1.1, and then eleven more gates |
-| What they carry | The ticket with room for twelve holes, and the notebook of Alice with one line of old chalk from each chapter |
-| Where the wish turns out to be another wish | In 12.2. They wanted to pass the gates. The professor needs the last one to open for a proof that he wrote as a student |
-| The way out | In 12.6 the gate opens for all three, and the ticket to N1 is good for January |
-
-## The chain
-
-| Day | Tale | What happens | Then |
+| Section | Idea | Wrong belief | Scene |
 | --- | --- | --- | --- |
-| Monday | 1.1 The Toll House That Took No Coins | The box takes no coins, no questions and no orders. It takes a false sentence as gladly as a true one, and also one of which nobody knows the drawer. Oliver bets that he can find a sentence that it cannot place. He wins, the box jams, and nobody gets a card | so they need the signs at the crossroads, and the wind has turned them all |
-| Tuesday | 1.2 The Board with Two Lamps | "Tea or cake" is on the card of the toll house. Alice takes one, Oliver takes both, and there is a bill to settle. The test board of Edmund decides: the bell rings for "or" in three rows of four. The first sign is an "or", and it is honest and hides what they want to know | but the other half of the sign speaks about the points, and only the signs with an "if" know more |
-| Wednesday | 1.3 The Signpost That Did Not Lie | "If it rains, the left road is flooded." The sun shines, and Oliver walks into the water. He writes "This sign lies" on the wall, where nothing is wiped out. Alice finds that only one kind of day can break the word of the sign. Oliver has to make his own sentence true by adding words | but in the storm at night he holds on to a signpost, and the post breaks and falls into the mud |
-| Thursday | 1.4 Two Signs with One Meaning | The fallen sign must be written again from its twin. Oliver changes the order, Alice puts in two nots, and both signs are wrong in the same way. Together the two half ideas are right | so the signs are complete, and each of them can now make a chain |
-| Friday and Saturday | 1.5 Three Roads to the Night Train | Oliver is sure of platform 1, because the chimney there smokes. Alice is sure of platform 3, because the wind is not in the north. Each breaks the chain of the other one with one night on which all signs are true and the end is false. Then they see the dark lamp | so they have a reason for platform 2, and they must write it down |
-| Saturday, ten to midnight | 1.6 The Small Window | The clerk says "no" to the first paper and does not say why. They write each step. Yes, yes, yes. The clerk does not look at the lamp, so Alice runs out and looks once more. The toll keeper hears why his own reason was valid and still not right. The first hole | so in the morning they are in front of the second gate |
+| 1.1 Truth values | A statement is a sentence that is true or false, and not both. A question and an order are not statements | The box wants the truth | A coin, a question and an order come back. "2 + 2 = 5" is accepted |
+| 1.1 | The truth value of a false statement is F, and a false statement is a statement | False means worthless | The gentleman with the hat box pays with 2 + 2 = 5 |
+| 1.1 | Unknown is a word about us and not about the sentence. Goldbach's sentence has a value that nobody knows. Many examples do not prove "all" | What nobody knows is neither true nor false | The professor's paper stays in the wire tray |
+| 1.1 | An open sentence has a hole. It gets a value when the letter gets one | x + 1 = 3 is true | The stamp WHO? |
+| 1.1 | Words must have a sharp meaning before the sentence has a value | Each clear English sentence is a statement | The stamp HOW LARGE? and the definition of a prime |
+| 1.1 | "This sentence is false" is not a statement. Each of the two values destroys itself. It has no secret value | It is only a hard case like Goldbach | The box jams |
+| 1.2 Not, and, or | A connective looks only at the truth values of its parts | One must know what the parts are about | A board with two lamps and a bell |
+| 1.2 | "Or" allows both. The other "or" can be built: at least one, and not both | "Tea or cake" forbids both | Oliver takes both |
+| 1.2 | "Not" turns the value. The opposite of "greater" is "not greater", and that includes equal | The opposite of greater is less | Two bags on the scales |
+| 1.2 | A truth table lists all cases. With n letters there are 2^n rows | One must guess the cases | Four breakfasts |
+| 1.2 | Brackets decide. "Not both" is not "neither" | The two say the same | A label on the trolley |
+| 1.3 If, then | "If p then q" is broken only by p true and q false | A sign about rain is wrong on a dry day with a flood | The sun shines and the left road is flooded |
+| 1.3 | When p is false, the sentence is true, because it has promised nothing. "If n > 2 then n² > 4" shows why this is the useful choice | With p false the sentence is false or has no value | n = 3, 1 and -3 |
+| 1.3 | As sets: all days of rain lie among the days of flood | "If" speaks about a cause | Two rings, one in the other |
+| 1.3 | The converse is another sentence. "Only if" gives the other end of the arrow | "If p then q" can be read backwards | The number 6 and a ticket |
+| 1.3 | "If and only if" is an arrow in each direction | One arrow is enough for a definition | Last digit 0 and division by 10 |
+| 1.4 Equivalence | Two formulas are equivalent when they agree in each row. Here a check of all rows is a proof, because there are no more rows | The same words make the same meaning | The fallen sign |
+| 1.4 | The contrapositive is equivalent. Converse and inverse are not, but they are equivalent to each other | Two people who agree are right | Oliver turns the sign round, Alice puts in two nots |
+| 1.4 | "If p then q" says "not p, or q". Its opposite is "p and not q", which is no "if" | The opposite of an "if" is another "if" | A chain of small changes |
+| 1.4 | The laws of De Morgan | "Not both in order" means that both are broken | The report of the inspector |
+| 1.4 | Laws let one change a sign without a new table. "And" and "or" can each be spread over the other | Logic calculates exactly as numbers do | A small table |
+| 1.5 Tautologies | A tautology is true in each row and tells nothing about the world. A contradiction is false in each row | What is always right is useful | The timetable that was never wrong |
+| 1.5 | An argument is valid when no row makes all premises true and the conclusion false | A chain is good when its end is true | Three stairs |
+| 1.5 | Modus ponens, modus tollens and the chain rule are valid | An "if" can be used from each end | Four ways to use one sign |
+| 1.5 | Two fallacies: from q back to p, and from not p to not q | Smoke shows a train | Platform 1 and platform 3 |
+| 1.5 | Valid is about the chain, true is about the signs. Both must be checked | A valid argument has a true end | Alice goes and knocks on the dark lamp |
+| 1.6 Lean | A formal proof has a claim and a proof, and a program compares the two | The clerk judges if a claim is interesting | The first papers are refused |
+| 1.6 | A line of Lean has a name, given things with names, a claim and a proof | Code cannot be read | A line cut into its parts |
+| 1.6 | A proof of "and" is a pair, a proof of "if" is a machine, and a proof of "not" is a machine that ends in a contradiction | A proof is a feeling of being sure | The dark lamp, letter by letter |
+| 1.6 | The clerk checks the typed statement. A person must see that it says what was meant, and that the given things are true | Yes from the clerk means that the train is there | The clerk does not look at the lamp |
 
-The batons are a place (the crossroads in 1.1), a change in the world (the turned signs, the lamp that burns on Thursday), a thing (the fallen sign), a question (the voice at seven) and a person who comes in with a problem (the toll keeper in 1.5).
+## The workshop
 
-## Who finds what
-
-| Tale | Who finds the idea | Who is wrong |
-| --- | --- | --- |
-| 1.1 | Oliver | The toll keeper, who says that the box can place each sentence that states something. Alice, whose "he" has no name |
-| 1.2 | Oliver | Alice, who thinks that a polite "or" is the only one |
-| 1.3 | Alice | Oliver, who calls the sign a liar |
-| 1.4 | Each has one half | Both, and they agree with each other, so they feel sure |
-| 1.5 | Each breaks the chain of the other one. Alice sees the lamp | Both |
-| 1.6 | Oliver writes the steps, Alice checks the first one | The toll keeper, for 26 years. The first line of his paper was false |
-
-## The three platforms
-
-All signs at the crossroads are true on each day. The wind has turned the arrows and not the words.
-
-| Sign | Where | Words |
-| --- | --- | --- |
-| The "or" | The board in the middle | The night train leaves from platform 2, or the points are stuck |
-| The flood | At the left road | If it rains, the left road is flooded |
-| The lamp | At the points | If the points are stuck, the red lamp burns |
-| The twin of the lamp | It has fallen into the mud in 1.3 | If the red lamp does not burn, the points are not stuck |
-| The stove | At the left road | If the train leaves from platform 1, the stove in the waiting room of platform 1 is lit |
-| The wind | At the right road | If the wind blows from the north, the train does not leave from platform 3 |
-
-On Saturday the wind blows from the west, the chimney of platform 1 smokes, and the lamp is dark. The points are free, and the train leaves from platform 2. The stove at platform 1 is lit because Vernaxa dries her stockings there.
-
-## Things that must agree
-
-- The gate stands across the rails. It lets the train through, because the train has a timetable. The beds, the suitcase and the slippers of the professor are in the last coach. The train waits in the engine shed and comes to its platform at five minutes before midnight.
-- The toll house lies beside the gate. The crossroads is a hundred steps behind it. The left road goes to platform 1, the middle road to platform 2, the right road to platform 3. Each road takes one hour. Nobody can change the platform at the last moment.
-- Nobody may board without the card of the box or the stamped paper of the small window.
-- The box is of oak and as large as a wardrobe. It has a brass funnel, a flap at the bottom and two locked drawers, one with a white knob for true and one with a black knob for false. Nobody opens the drawers. It is jammed from 1.1 to the end of the volume.
-- The line of chalk of this chapter is under the box: "Suppose that some fraction has the square 2". Alice copies it on the first page of her notebook. Oliver makes a guess. The professor does not comment on it, and the tale does not point at him.
-- Nothing is wiped out in the kingdom. One may only add.
-- The new person of this chapter is Dovenn, the toll keeper. He is tall and thin, has a grey coat with ink on the cuffs, and is proud of the box. A search of the web on 2026-12-29 found the name only as the surname of an author.
-- The sister of Dovenn has no name and is never on the stage. 26 years ago he told her the truth: the train leaves from platform 1 or from platform 3. She waited at 1, and it left from 3. She took another train and has kept the station at the end of that line ever since. She forgave him in the second week. She thinks that he is angry, because he has not written.
-- The paper of Dovenn has three lines. If my sister had forgiven me, she would have written. She has not written. So she has not forgiven me. The clerk says "yes" to it each evening. Vernaxa has known the truth for 26 years, and nobody has asked her.
-- Vernaxa cleans the glass of the red lamp on Thursday, and for that she lights it. Only on that day the hut with the lever of the points is open.
-- Edmund of this land sells signs by the word, in pairs. A pair says one thing in two ways. His test board has two lamps, a row of cards and a bell. The bell rings when the sentence is true.
-- The yellow lantern is a souvenir of A1 1.3.
+Experiments: four tickets with the weather on one side and the road on the other (the play `four-tickets`), a truth table made by folding paper, and a card with two sides that speak about each other. The last page opens Chapter 2: a sentence about one door is true or false. What about a sentence about all doors at once?

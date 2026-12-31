@@ -1,240 +1,152 @@
 ---
 title: Lời hứa có hai đầu
+form: 2
+quote: "Đọc kỹ rồi hãy ký. Rồi đọc lại một lần nữa, từ đầu bên kia."
+by: "Tờ yết thị phía trên quầy, có từ tối thứ Năm"
 ---
 
-::: sofar
-**Chuyện đã qua.** Trưa thứ Bảy, tòa sẽ xử vụ bà thợ khóa Kennax. Một năm trước, thị trưởng của thị trấn những cánh cửa đã mua của bà một thứ, và bảo rằng đó là một chiếc chìa duy nhất cho cả thị trấn. Bà Kennax thì bảo bà hứa mỗi cánh cửa có một chiếc chìa, và bà đã giữ lời. Mỗi bên có một tờ giấy, tờ nào cũng đủ chữ ký. Hôm nay là thứ Năm, và lần đầu tiên hai tờ giấy nằm trên cùng một mặt bàn.
+Bà Kennax ký luôn cả hai tờ giấy, vì bà tưởng tờ thứ hai là bản sao. Giấy do hội đồng phố gửi đến hôm thứ Năm. Họ đã đọc biển hiệu mới của tiệm và muốn có giấy trắng mực đen cho năm cánh cửa cuối phố, từ số $8$ đến số $12$. Tờ thứ nhất ghi *Cửa nào cũng có một chiếc chìa mở được.* Tờ thứ hai ghi *Có một chiếc chìa cửa nào cũng mở được.* Vẫn đúng chín chữ ấy, chỉ hơi xáo lên một chút, và dưới chân cả hai tờ hội đồng còn dặn: *Xin đọc đúng thứ tự các chữ.* Bà ký xuống dưới cả hai rồi đi đun nước.
+
+Bảy giờ tối, phải có người xách đèn ra cuối phố, xem sau năm cánh cửa ấy có yên ổn không. Oliver xin đi. Cậu đã đọc rất kỹ tờ thứ hai, nên chỉ đút vào túi đúng một chiếc chìa. Lúc ấy trời bắt đầu mưa.
+
+Hơn bảy rưỡi, cậu đứng trước cửa số $11$, nước nhỏ ròng ròng, mà chìa thì không xoay. Chẳng lẽ bà Kennax hứa với cậu điều khác?
+
+## Năm ổ khóa và năm chiếc chìa
+
+Chìa của bà Kennax có ba răng, mỗi răng được giũa đến một độ cao từ $1$ đến $4$. Ta viết ba độ cao nối tiếp nhau. Vậy chìa $2$-$3$-$4$ có răng thứ nhất cao $2$, răng thứ hai cao $3$, răng thứ ba cao $4$. Ổ khóa không xem hết mọi thứ. Nó chỉ kiểm tra vài răng thôi.
+
+| Cửa | Ổ khóa đòi |
+|---|---|
+| 8 | răng thứ nhất cao 2 |
+| 9 | răng thứ hai cao 3 |
+| 10 | răng thứ ba cao 1 |
+| 11 | răng thứ nhất cao 4 |
+| 12 | răng thứ hai cao 3 và răng thứ ba cao 1 |
+
+![Hình 1. Năm chiếc chìa của cuối phố. Răng tính từ phía tay cầm trở đi, độ cao ghi bên dưới.](figs/01-vi.svg)
+
+Trên cái đinh sau quầy treo năm chiếc chìa cho năm cửa ấy. Oliver đã lấy chìa E. Ở cửa $8$ răng thứ nhất vừa, ở cửa $9$ răng thứ hai vừa, ở cửa $10$ răng thứ ba vừa. Đến cửa $11$ thì răng thứ nhất phải cao $4$, mà nó chỉ cao $2$. Cậu đội mưa chạy về đổi lấy chìa B. Chìa B mở được các cửa $9$, $10$, $11$, $12$, và không mở được cửa $8$.
+
+## Hai tờ giấy, một cái bảng
+
+Alice thì vẫn khô ráo. Cô xếp năm chiếc chìa thành hàng, năm cánh cửa thành cột, và với mỗi cặp cô ghi xem chìa có mở được cửa không.
+
+| Chìa | 8 | 9 | 10 | 11 | 12 |
+|---|---|---|---|---|---|
+| A: 2-3-4 | có | có | không | không | không |
+| B: 4-3-1 | không | có | có | có | có |
+| C: 2-1-1 | có | không | có | không | không |
+| D: 4-2-2 | không | không | không | có | không |
+| E: 2-3-1 | có | có | có | không | có |
+
+Bây giờ thì mỗi tờ giấy đều nhìn thấy được. Tờ thứ nhất nói: *cửa nào cũng có một chiếc chìa mở được.* Ta chọn một cánh cửa, tức là một cột, rồi tìm trong cột ấy một chữ "có". Mỗi chữ "có" ta coi là một dấu. Cột $8$ có dấu ở hàng A. Cột $9$ cũng có dấu ở hàng A, cột $10$, cột $11$ và cột $12$ có dấu ở hàng B. Cột nào cũng có dấu, vậy tờ thứ nhất đúng.
+
+Tờ thứ hai nói: *có một chiếc chìa cửa nào cũng mở được.* Đọc theo thứ tự các chữ thì trước hết có một chiếc chìa, rồi chính chiếc ấy phải mở được mọi cửa. Vậy lần này phải hỏi về hàng. Có hàng nào toàn chữ "có" không? Hàng A thiếu ba chỗ, B thiếu một, C thiếu ba, D thiếu bốn, E thiếu một. Chẳng hàng nào đầy, vậy tờ thứ hai sai.
+
+![Hình 2. Cùng một cái bảng, vẽ hai lần. Tờ thứ nhất đòi mỗi cột có một dấu. Tờ thứ hai đòi một hàng đầy, mà ở đây hàng nào cũng có chỗ hở. Mỗi hàng chỉ đánh dấu một chỗ, vì một chỗ là đủ.](figs/02-vi.svg)
+
+Theo tờ thứ nhất, mỗi cửa được có chìa *riêng*. Theo tờ thứ hai, một chiếc chìa phải lo cho *tất cả* các cửa. Hai tờ chỉ khác nhau thứ tự.
+
+Cũng có thể hỏi rộng ra ngoài năm chiếc này. Liệu có chiếc chìa nào khác mở được hết không? Cửa $8$ đòi răng thứ nhất cao $2$, cửa $11$ đòi răng thứ nhất cao $4$. Một cái răng không thể vừa cao $2$ vừa cao $4$. Thế là bà Kennax đã ký vào một việc mà với mấy ổ khóa này chẳng chiếc chìa nào làm nổi.
+
+## Ai chọn trước?
+
+Vì sao thứ tự lại hệ trọng đến thế? Một trò chơi ngắn sẽ cho thấy. Alice gọi tên cửa, còn Oliver muốn thắng thì phải mở được cửa ấy.
+
+Ở ván thứ nhất, Alice đi trước. Cô nói "cửa $11$", cậu nghe xong, ngắm năm chiếc chìa rồi đặt B lên quầy. Cô nói "cửa $8$", cậu đặt A. Lần nào cậu cũng thắng, vì cậu được nhìn rồi mới chọn.
+
+Ở ván thứ hai, Oliver đi trước. Cậu phải đặt chìa xuống khi chưa biết là cửa nào. Cậu đặt E thì Alice nhìn chìa rồi nói "cửa $11$". Cậu đặt B thì cô nói "cửa $8$". Cậu làm cách nào cô cũng có câu đáp, vì lần này người được nhìn là *cô*.
+
+Hai ván chơi cho ta biết hai tờ giấy đúng hay sai. Oliver đi nước "có một chiếc chìa", Alice đi nước "cửa nào cũng". Một tờ giấy đúng khi Alice đi thế nào Oliver cũng thắng được, và chỉ khi ấy thôi. Ván thứ nhất là của tờ thứ nhất, cậu luôn thắng được. Ván thứ hai là của tờ thứ hai, cậu không thắng được.
+
+![Hình 3. Hai ván chơi. Ở trên, tên cửa được gọi trước, người chọn chìa đã biết mình mở cửa nào. Ở dưới, chìa phải nằm trên quầy trước khi có ai gọi tên cửa.](figs/03-vi.svg)
+
+Một câu như thế ta đọc từ trái sang phải, và mỗi lượng từ là một nước đi. Lượng từ nào đứng sau thì đi sau, và người đi nước ấy được biết nhiều hơn. Trong câu "cửa nào cũng có một chiếc chìa mở được", chìa được chọn sau. Trong câu "có một chiếc chìa cửa nào cũng mở được", chìa phải chọn trước.
+
+::: {.verse}
+**Hai tờ giấy**
+
+| Mỗi nhà một chiếc chìa riêng,
+| Năm nhà năm chiếc đeo nghiêng bên người.
+| Một chìa cho cả, nhẹ rồi,
+| Mà sao tới cửa lại ngồi ngoài mưa?
+| Đi sau, nghe cửa rồi thưa,
+| Đi đầu, chìa đặt khi chưa biết gì.
 :::
 
-Trời mưa. Ông chủ quán cà phê đến lấy chìa cho cánh cửa vàng mới của mình, rồi ở lại luôn, vì trong cửa hiệu ấm. Giáo sư ngồi trên một thùng đinh. Tối hôm trước thị trưởng để quên tờ giấy của thị trấn trên tàu, vì người ta chỉ có hai tay mà một tay đã xách đèn, và Oliver giấu nó trong áo mang đến đây.
+Tiếng nói hằng ngày cũng đổi nghĩa theo thứ tự. *Đêm nào cũng có một bác sĩ trực* là chuyện bình thường ở bệnh viện: mỗi đêm một người. Đổi chỗ mấy chữ, *có một bác sĩ đêm nào cũng trực*, thì đến tháng Ba chẳng ai muốn được ông bác sĩ ấy tiêm cho nữa.
 
-Cậu đặt nó lên quầy. Bà Kennax chùi tay vào tạp dề, lấy tờ giấy của mình ra khỏi một cái hộp bánh quy, rồi đặt xuống bên cạnh.
+## Các con số cũng chơi
 
-*Cho mọi cánh cửa, có một chiếc chìa*, tờ giấy của bà thợ khóa viết.
+Alice và Oliver chơi lại, lần này với số nguyên, kể cả số âm. Câu cần xét chỉ là *$x$ bé hơn $y$*. Alice nói $x$, Oliver nói $y$.
 
-*Có một chiếc chìa cho mọi cánh cửa*, tờ giấy của thị trấn viết.
+| Ai đi trước | Câu nói | Ai thắng |
+|---|---|---|
+| Alice với $x$ | Với mỗi $x$, tồn tại $y$ mà $x<y$. | Oliver: cậu nói $y=x+1$ |
+| Oliver với $y$ | Tồn tại $y$ sao cho với mọi $x$: $x<y$. | Alice: cô nói $x=y$ |
 
-Oliver lấy ngón tay đếm. "Tám chữ," cậu nói. "Còn đây cũng tám chữ. *Cho, mọi, cánh, cửa, có, một, chiếc, chìa.* Vẫn đúng tám chữ ấy! Chúng chỉ đổi chỗ ngồi thôi."
+Cô nói $17$ thì cậu nói $18$. Cô nói một triệu thì cậu nói một triệu lẻ một. Số $y$ của cậu phụ thuộc vào số $x$ của cô, và như thế là hợp lệ, vì cậu đi sau. Theo thứ tự kia thì cậu phải mở đầu. Cậu nói "một triệu", cô cũng nói "một triệu", mà một triệu thì không bé hơn một triệu. Cậu thua bởi chính con số mình vừa chọn.
 
-"Cả năm nay tôi vẫn bảo thế," ông chủ quán nói. "Vẫn bát xúp ấy, chỉ khác là cái thìa để bên kia."
+![Hình 4. Ở trên, mỗi số có một số lớn hơn của riêng nó. Ở dưới, một số phải lớn hơn tất cả, mà nó lại không lớn hơn chính nó.](figs/04-vi.svg)
 
-"Ai viết hai tờ này ạ?" Alice hỏi.
+Nếu hai nước đi cùng loại thì thứ tự không quan trọng. "Với mọi cửa và mọi chìa" nghĩa là cả $25$ ô của bảng, đọc theo hàng trước hay theo cột trước cũng thế. "Có một cửa và có một chìa" nghĩa là trong bảng có một dấu ở đâu đó, gọi cửa trước hay gọi chìa trước thì cũng là dấu ấy.
 
-"Thị trưởng và ta bắt tay nhau," bà Kennax kể. "Rồi mỗi người viết lại điều đã thỏa thuận. Đọc to lên, đọc tờ này rồi đọc tờ kia. Nghe y như nhau. Thế là cả hai cùng ký cả hai tờ."
+## Tờ giấy mạnh hơn
 
-"Nhưng nếu y như nhau," Alice nói chậm rãi, "thì kiện nhau vì cái gì ạ?"
+Bà Kennax bảo từ nay không ai phải chạy trong mưa nữa. Ngay đêm ấy bà tháo ổ khóa cửa số $11$ ra sửa, và bây giờ nó đòi răng thứ nhất cao $2$, giống cửa số $8$. Hãy nhìn lại chìa E, $2$-$3$-$1$. Nó mở được $8$, $9$, $10$, $11$ và $12$. Một hàng đầy!
 
-Không ai trả lời được câu ấy, và ông chủ quán nhìn vào trong cái mũ của mình.
+![Hình 5. Bảng sau khi sửa ổ khóa cửa 11. Hàng E đầy, và một hàng đầy thì đặt một dấu vào từng cột.](figs/05-vi.svg)
 
-## Cửa và chìa
+Bây giờ tờ thứ hai đúng. Còn tờ thứ nhất? Chẳng cần đếm lại. Một hàng đã đầy thì cột nào cũng có dấu ở hàng ấy. Vậy với mỗi cánh cửa đều có một chiếc chìa, lần nào cũng là E. Bảng nào có một hàng đầy cũng thế cả. Từ lời hứa mạnh, một chìa cho tất cả, ta suy ra lời hứa yếu, mỗi cửa một chìa.
 
-Chẳng ai nhìn chằm chằm mười sáu chữ suốt cả buổi sáng được. Oliver ngồi xuống sàn, cạnh cái xô. "Anh gọi một cánh cửa," cậu bảo Alice, "còn em tìm chìa cho nó."
+Chiều ngược lại thì không được. Cái bảng lúc chập tối có dấu ở mọi cột mà chẳng có hàng nào đầy. Riêng cái bảng ấy đã là phản ví dụ.
 
-"Thế có được phép không ạ?" Alice hỏi.
+Phủ định của mỗi tờ là gì? Hôm thứ Tư, chữ "không" lật ngược lượng từ nó đi qua, và ở đây nó lật cả hai, hết cái này đến cái kia. Tờ thứ nhất sai nghĩa là *có một cánh cửa không chiếc chìa nào mở được*. Trong bảng, đó là một cột trống. Tờ thứ hai sai nghĩa là *với mỗi chiếc chìa, có một cánh cửa mà nó không mở được*. Trong bảng, đó là hàng nào cũng có chỗ hở, như lúc chập tối hôm ấy.
 
-"Ta không được vặn chìa giúp ai cả," bà Kennax nói. "Nhưng chưa ai cấm ta có tai." Ổ khóa nào trong thị trấn đòi gì bà cũng nhớ, như người khác nhớ ngày giỗ trong họ. Bà ngồi lên cái ghế đẩu để làm trọng tài. Bà sẽ nói *mở*, hoặc nói *không*, ngoài ra không nói gì thêm.
+## Con đường đã đi
 
-"Cửa số 7," Oliver xướng.
+![Hình 6. Cái gì nằm trên cái gì. Thứ tự quyết định ai được nhìn thấy gì. Từ tờ mạnh có ván bắc sang tờ yếu, chiều ngược lại thì không.](figs/06-vi.svg)
 
-Alice lục trong xô rồi giơ lên một chiếc. "Không," bà Kennax nói. Alice giơ chiếc khác, răng đầu ngắn. "Mở."
-
-"Cửa số 12."
-
-Lần này mất năm chiếc. "Mở."
-
-"Cửa số 24!" Oliver nói, vì bà Kennax vừa bảo ổ ấy là một con quái vật. Alice tìm lâu đến nỗi mưa đã đổi hướng. "Mở."
-
-Sau mười cánh cửa, tỉ số là mười không, và Oliver chán lắm rồi. "Không công bằng," cậu nói. "Em nghe thấy cửa rồi mới lục, lục bao lâu cũng được. Em thua làm sao được! Giờ anh cũng muốn thắng. Lần này em đặt chìa xuống trước, *rồi* anh mới gọi cửa."
-
-"Được thôi," Alice nói, vì cô đã thắng suốt một tiếng. Cô chọn một chiếc thật tốt. Cô nhớ đến chiếc chìa của người bán rong, và trong xô có một chiếc giống hệt, 2-3-4, chiếc chìa giỏi nhất thị trấn. Cô đặt nó lên quầy.
-
-"Cửa số 12," Oliver nói.
-
-"Không," bà Kennax nói.
-
-Alice lấy một chiếc răng đầu cao năm.
-
-"Cửa số 7."
-
-"Không."
-
-Cô lấy một chiếc răng đầu là ba. "Cửa số 7." Một chiếc răng đầu là một. "Cửa số 7." Lại một chiếc răng đầu là hai, đẹp hơn chiếc trước. "Cửa số 12." Từ chiếc thứ sáu trở đi cậu không buồn ngẩng lên nữa. Cậu lấy ngón tay ướt vẽ một con mèo trên sàn, miệng nói "bảy" hoặc "mười hai", và lần nào cậu cũng thắng.
-
-![Hình 1. Một ngày thứ Năm ướt sũng trong cửa hiệu của bà thợ khóa. Trên quầy là hai tờ giấy cùng những chữ ấy, còn dưới sàn có người thắng mười ván liền.](figs/1-shop.svg)
-
-"Trò này hỏng rồi," Alice nói.
-
-"Lúc trước nó cũng hỏng," Oliver đáp. "Chỉ có điều lúc ấy em thích nó hơn."
-
-Giáo sư ngồi im đến nỗi mọi người quên mất ông. "Ai thắng?" ông hỏi.
-
-"Lúc đầu là Alice, sau là cháu."
-
-"Ông không hỏi tên."
-
-Hai anh em nghĩ một lúc. "Người đi sau ạ," Alice nói. "Lần nào cũng thế. Người được chờ xem người kia làm gì."
-
-Bây giờ đến lượt bạn, trước khi Alice bước tới quầy. Dưới sàn có hai trò chơi, trên quầy có hai tờ giấy. Trò nào là của tờ nào?
-
-## Đọc bằng ngón tay
-
-Alice đứng dậy. Cô đặt ngón tay lên tờ giấy thứ nhất và đưa đi thật chậm, như hồi mới học đánh vần.
-
-"*Cho mọi cánh cửa*," cô đọc. "Đấy là anh Oliver. Anh ấy gọi một cánh cửa, và muốn gọi cửa nào cũng được. *Có một chiếc chìa*. Đấy là cháu với cái xô. Cháu đã nghe thấy cửa nào rồi." Cô nhấc ngón tay lên và đặt xuống tờ giấy kia. "*Có một chiếc chìa*. Lại là cháu, nhưng giờ cháu đi trước. Cháu phải đặt nó xuống đây khi chưa ai nói gì cả. *Cho mọi cánh cửa*. Đến lúc này anh Oliver mới gọi, muốn gọi cửa nào cũng được, mà vẫn phải là chiếc chìa ấy."
-
-Im đến nỗi nghe được cả tiếng máng nước.
-
-"Thế thì không phải cùng một bát xúp," ông chủ quán nói.
-
-"Vẫn là những chữ ấy," Alice nói, "nhưng mỗi chữ là một nước đi. Đổi chỗ nước đi là thành trò khác."
-
-![Hình 2. Bên trái là tờ giấy của bà thợ khóa: có người gọi cửa trước, rồi chìa riêng của cửa ấy mới đến. Bên phải là tờ giấy của thị trấn: chìa nằm đó trước, rồi mới có người gọi cửa.](figs/2-games.svg)
-
-"Vậy là ta đã giữ lời," bà Kennax nói. "Oliver đã đến đủ sáu mươi cửa. Cửa nào cũng có chìa."
-
-"Bà đã giữ lời *của bà* ạ," Alice nói.
-
-Rồi mọi người cùng nhìn sang tờ giấy kia, và nhìn chữ ký bên dưới.
-
-"Biết đâu có một chiếc như thế thật," Oliver nói vội. "Mình mới thử chừng mười chiếc thôi! Có đến 125 chiếc cơ mà. Cứ đặt hết chiếc này đến chiếc khác..."
-
-"Lúc em đặt chiếc răng hai thì anh gọi gì?" Alice hỏi.
-
-"Mười hai."
-
-"Còn những chiếc khác?"
-
-"Bảy." Cậu dừng lại. "Anh chẳng phải nghĩ gì cả," cậu nói, và cậu không lấy thế làm hãnh diện. "Anh chỉ nhìn cái răng đầu. Cửa số 7 đòi răng hai ở đó. Cửa số 12 đòi răng năm. Đã là hai thì không phải là năm."
-
-"Mà một cái răng thì không thể vừa hai vừa năm," Alice nói. "Ai giũa nó cũng thế. Đã làm ra hay chưa cũng thế. Chiếc chìa ấy không phải bị mất, cũng không phải là khó làm. Nó không có."
-
-"Bảo là nó không có trong xô thì ta nói được từ lâu rồi," bà Kennax nói. Bà nhìn đôi tay đen của mình. "Nhưng ta chưa bao giờ tự hỏi liệu có thể có nó hay không. Người ta đến đây với một cánh cửa. Chỉ có một người từng đến với tất cả các cánh cửa, một năm trước, và ta đã không để ý."
-
-## Tờ nào lớn hơn
-
-"Còn chuyện này nữa, lạ lắm," Oliver nói, vì cậu muốn nói một điều gì dễ nghe. "Giả sử *có* một chiếc như thế, một chiếc cho tất cả, thì tờ giấy của bà cũng đúng luôn. Cửa nào cũng có chìa. Lần nào cũng là chiếc ấy, nhưng mà vẫn là có."
-
-"Vậy tờ giấy của thị trấn hứa nhiều hơn tờ của ta," bà Kennax nói.
-
-"Vâng," Oliver nói. "Từ tờ ấy suy ra tờ của bà. Nhưng không đi ngược lại được." Rồi cậu mới nghe ra mình vừa nói gì. Nó chẳng dễ nghe hơn chút nào.
-
-Cậu đã vẽ nó lên mặt sau tờ hóa đơn của ông chủ quán, năm cánh cửa xếp ngang, năm chiếc chìa xếp dọc, và chìa nào mở được cửa nào thì chấm một chấm. Dưới mỗi cánh cửa đều có một chấm ở đâu đó. Đấy là tờ giấy của bà thợ khóa. Nhưng không chiếc chìa nào có cả hàng đầy chấm.
-
-![Hình 3. Bên trái là năm cánh cửa và năm chiếc chìa của thị trấn. Cột nào cũng có chấm, nhưng không hàng nào đầy. Bên phải là một thị trấn có chiếc chìa mở được tất cả. Một hàng đầy, và thế là cột nào cũng tự nhiên có chấm.](figs/3-grid.svg)
-
-Chuông trên cửa hiệu kêu. Đó là thị trưởng, người ướt sũng, đến lấy lại tờ giấy.
-
-Phải giải thích đến hai lần. Lần thứ hai thị trưởng không nghe nữa, mà lấy chiếc chìa to nhất trong cái túi đầy ra và đặt lên quầy.
-
-"Cửa số 7 ạ," Oliver nói, hết sức nhẹ nhàng.
-
-"Không," bà Kennax nói.
-
-Thị trưởng lấy chiếc nữa, rồi chiếc nữa. Nước mưa từ tay áo chảy xuống mặt quầy. Sau chiếc thứ chín, thị trưởng ngồi xuống thùng đinh, và giáo sư nhích sang một bên.
-
-"Thế là tôi đã trả tiền cho một thứ không có trên đời," thị trưởng nói.
-
-Không ai cãi lại.
-
-"Và bà ấy đã bán nó cho tôi."
-
-Nhìn thì biết là thị trưởng không giận. Trông như một người đã vác đồ đi hết con phố dài, vì nghe nói cuối phố có cái ghế để ngồi. Rồi thị trưởng bỏ từng chiếc chìa vào túi, cầm tờ giấy lên, và nghiêng người bước ra ngoài mưa.
-
-"Bà cứ nói là bà không có ý như thế!" Oliver kêu lên.
-
-"Thư ký không hỏi ta có ý gì," bà Kennax nói. "Thư ký hỏi trên giấy viết gì." Và bà vào buồng sau lấy một cái thùng, bắt đầu xếp giũa vào.
+Oliver hong áo trên bếp lò rồi viết tờ yết thị treo phía trên quầy. Bỗng có tiếng gõ cửa. Ông khách ở nhà số $7$ nghe chuyện chìa E, và ông hoảng. Một chiếc mà mở được từng ấy cửa! Riêng cửa nhà ông thì ông chỉ muốn một chiếc, ông nói, có một và chỉ một, và không ai được bảo rằng còn chiếc khác. Bà Kennax hứa ngay, còn viết hẳn ra giấy, vì đã khuya. Muốn cho thấy có một chiếc thì cứ đưa chiếc chìa ra. Nhưng làm sao cho thấy là không có chiếc thứ hai?
 
 ## Bí mật toán học
 
-Gọi cánh cửa là $d$, chiếc chìa là $k$, và $P(k,d)$ nghĩa là chìa $k$ mở được cửa $d$. Khi ấy hai tờ giấy trông thế này:
+> **Hai thứ tự.** Cho vị từ $P(x,y)$. $\forall x\,\exists y\,P(x,y)$ nói: với mỗi $x$ có một $y$, và $y$ được phép phụ thuộc vào $x$. $\exists y\,\forall x\,P(x,y)$ nói: có một $y$ dùng được cho mọi $x$.
+>
+> **Mạnh suy ra yếu.** Nếu $\exists y\,\forall x\,P(x,y)$ đúng thì $\forall x\,\exists y\,P(x,y)$ đúng. Chứng minh: gọi $b$ là một $y$ như thế, và lấy $a$ là một $x$ tùy ý. Khi đó $P(a,b)$ đúng. Vậy $b$ là vật chứng cho $a$ này.
+>
+> **Không có chiều ngược lại.** Từ $\forall x\,\exists y\,P(x,y)$ không suy ra được câu kia. Trên các số nguyên, $x<y$ là một phản ví dụ.
+>
+> **Phủ định.** $\lnot\,\forall x\,\exists y\,P(x,y)$ tương đương với $\exists x\,\forall y\,\lnot P(x,y)$, và $\lnot\,\exists y\,\forall x\,P(x,y)$ tương đương với $\forall y\,\exists x\,\lnot P(x,y)$.
 
-$$\forall d\;\exists k\;\; P(k,d)\qquad\qquad \exists k\;\forall d\;\; P(k,d)$$
+Ta đọc các ký hiệu từ trái sang phải, từng cái một. $\forall x\,\exists y\ (x<y)$ đọc là "với mọi $x$, tồn tại $y$ sao cho $x$ bé hơn $y$". Hai lượng từ cùng loại thì đổi chỗ được: $\forall x\,\forall y$ cũng như $\forall y\,\forall x$, và $\exists x\,\exists y$ cũng như $\exists y\,\exists x$.
 
-Ta đọc từ trái sang phải, và mỗi ký hiệu là một nước đi. Gặp $\forall$ thì người khác chọn, và họ sẽ chọn thứ bất lợi nhất cho bạn. Gặp $\exists$ thì bạn tự chọn, và bạn biết hết những gì đã được chọn trước đó. Ở dòng bên trái, $k$ đi sau, nên nó được nhìn $d$ và mỗi lần có thể là một chiếc khác. Ở dòng bên phải, một chiếc $k$ phải đủ cho mọi $d$.
+## Sổ tay của Alice
 
-Với các con số thì chẳng cần chìa cũng thấy. *Cho mọi số nguyên, có một số lớn hơn nó.* Câu này đúng. Bạn nói $17$, tôi nói $18$, và lúc nào tôi cũng có câu trả lời. *Có một số nguyên lớn hơn mọi số nguyên.* Câu này sai. Tôi nói một triệu, bạn nói một triệu lẻ một.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Mỗi cửa một chìa | Cột nào cũng có dấu | Hứa một cách giải cho từng trường hợp |
+| Một chìa cho mọi cửa | Một hàng đầy | Hứa một cách giải cho mọi trường hợp |
+| Thứ tự các nước đi | Ai đã được nhìn thấy gì? | Đọc một câu dài từ trái sang phải |
+| Mạnh suy ra yếu | Hàng đầy chạm vào từng cột | Có tờ thứ hai thì được luôn tờ thứ nhất |
+| Phủ định của cả hai | Một cột trống, và hàng nào cũng có chỗ hở | Nói cho đúng còn thiếu cái gì |
 
-Có một chiều đi được. Nếu $\exists k\,\forall d$ đúng thì $\forall d\,\exists k$ cũng đúng: lần nào cũng lấy đúng chiếc $k$ ấy. Một hàng đầy thì cho mỗi cột một chấm. Chiều ngược lại thì không được suy ra, và lý do chính là cửa số 7 với cửa số 12.
+## Thử nghĩ xem
 
-Hai ký hiệu cùng loại thì đổi chỗ cho nhau được. "Mọi cánh cửa và mọi chiếc chìa" cũng là "mọi chiếc chìa và mọi cánh cửa". Chỉ khi $\forall$ đứng cạnh $\exists$ mới phải hỏi xem ai đi trước.
+1. Miền là các số tự nhiên $0,1,2,\dots$ Câu nào đúng? *Tồn tại $x$ sao cho với mọi $y$: $x\le y$.* *Với mỗi $y$, tồn tại $x$ mà $x<y$.*
+2. Che hàng B của cái bảng lúc chập tối. Tờ thứ nhất có còn đúng không? Nếu mỗi lần chỉ che một hàng, thì che những hàng nào tờ ấy vẫn đúng?
+3. Ngày thứ $n$, Oliver được $\frac1n$ chiếc bánh. *Với mỗi mẩu vụn, dù bé đến đâu, có một ngày mà từ đó trở đi miếng bánh nào cũng bé hơn mẩu vụn ấy.* Ở đây có ba nước đi: Alice chọn mẩu vụn, Oliver chọn ngày, rồi Alice chọn một ngày bất kỳ từ đó về sau. Giả sử mẩu vụn của cô là $\frac1{100}$. Oliver có thể chọn ngày nào? Cậu có thể chọn ngày trước khi biết mẩu vụn không?
 
-::: {.play #key-table}
-![](figs/play-still.svg)
-
-**Ai đi trước?** Ở trò thứ nhất, trang gọi một cánh cửa, còn bạn bấm vào chiếc chìa mở được nó. Ở trò thứ hai, bạn bấm chìa trước, rồi trang mới gọi cửa. Ở trò thứ ba, bạn tự làm lấy cái bảng. Hãy bật tắt các chấm cho đến khi hai ngọn đèn sáng đúng như đề bài. Trong bốn bài có một bài không làm được, và bạn hãy tìm xem vì sao. Trên giấy thì kẻ năm cột, năm hàng rồi đặt đồng xu lên. Một người cố lấp đầy một hàng, người kia mỗi lượt lấy đi một đồng.
+::: {.answers}
+**Lời giải.** 1. Câu đầu đúng, với $x=0$. Câu sau sai: với $y=0$ thì chẳng có số tự nhiên nào bé hơn. 2. Vẫn đúng. Không có B thì cột $8$ và cột $9$ còn A, cột $10$ còn C, cột $11$ còn D, cột $12$ còn E. Che hàng nào cũng được, miễn là chỉ một hàng, vì mỗi cửa có ít nhất hai chìa. 3. Cậu có thể chọn ngày $101$: hôm ấy và mọi ngày sau, miếng bánh nhiều nhất là $\frac1{101}$, bé hơn $\frac1{100}$. Chọn ngày trước thì không được. Cậu nói ngày nào thì miếng bánh hôm ấy cũng có một cỡ nào đó, và Alice chỉ việc chọn mẩu vụn đúng bằng cỡ ấy. Câu này có ba nước đi, và đó là cách các nhà toán học nói rằng $\frac1n$ dần tới $0$.
 :::
 
-## Thử tại nhà: ai rửa bát?
+## Ghi chú lịch sử
 
-Hãy viết hai mẩu giấy. *Tối nào cũng có một người rửa bát. Có một người tối nào cũng rửa bát.* Hỏi cả nhà xem ở nhà mình câu nào đúng. Với câu thứ nhất thì thường ai cũng hài lòng. Với câu thứ hai thì thường có một người đứng dậy và đi ra khỏi bếp.
+**Lừa được ai, lừa được lúc nào.** Có câu nói nổi tiếng rằng ta lừa được một số người mãi mãi, lừa được mọi người trong một lúc, nhưng không lừa được mọi người mãi mãi. Cái hay của câu ấy nằm cả ở thứ tự các chữ. Người ta hay gán nó cho Abraham Lincoln. Lincoln mất năm 1865, còn bản gần giống sớm nhất có tên ông mà người ta tìm được nằm trong một bức thư đề ngày 24 tháng 8 năm 1885 gửi một tờ báo ở New York. Trang Quote Investigator, chuyên lần theo những câu nói như thế, cho rằng có lẽ ông chưa từng nói. Tiền thân của nó cổ hơn nhiều: năm 1684, Jacques Abbadie đã viết bằng tiếng Pháp rằng người ta có thể lừa được vài người, hoặc lừa được mọi người ở một số nơi và vào một số lúc, nhưng không lừa được mọi người ở mọi nơi và mọi thời.
 
-## Câu đố
+*Nguồn: Quote Investigator, "You Cannot Fool All the People All the Time".*
 
-1. Một câu đúng, một câu sai. *Cho mọi người, có một ngày là sinh nhật của người ấy. Có một ngày là sinh nhật của mọi người.* Ở mỗi câu thì ai đi trước, và vì sao điều đó lại quan trọng?
-2. Các số ở đây là $1, 2, 3$ và cứ thế tiếp. Đúng hay sai? (a) Cho mọi $n$, có một $m$ mà $n < m$. (b) Có một $m$ sao cho với mọi $n$: $m \le n$. (c) Cho mọi $n$, có một $m$ mà $m < n$. (d) Có một $m$ sao cho với mọi $n$: $n < m$.
-3. Năm ổ khóa. Cửa số 4 đòi răng đầu là 2 và răng cuối là 4, cửa số 5 chỉ đòi răng cuối là 4, cửa số 7 chỉ đòi răng đầu là 2, cửa số 8 đòi răng đầu là 3 và răng cuối là 2, cửa số 12 chỉ đòi răng đầu là 5. Một chiếc chìa thì không đủ. Mấy chiếc mới đủ?
+**Một chữ còn thiếu.** Năm 1821, Augustin-Louis Cauchy công bố một định lý về những tổng kéo dài vô tận. Năm 1826, Niels Henrik Abel nhận xét rằng định lý ấy "có những ngoại lệ". Năm 1853, Cauchy trở lại với một điều kiện đã sửa, trong đó có chữ *toujours*, nghĩa là luôn luôn. Đó chính là câu hỏi của hai tờ giấy: được chọn riêng cho từng chỗ, hay phải chọn một lần dùng chung cho mọi chỗ? Câu văn năm 1853 có thể hiểu theo nhiều cách, và các học giả đã hiểu theo nhiều cách. Ngày nay người ta viết điều kiện ấy bằng hai lượng từ, và thứ tự của chúng nói rõ ý nào.
 
-::: answers
-**1.** Câu đầu đúng. Người được gọi tên trước, rồi ta mới tra ngày. Ở câu sau, ngày được gọi trước, và nó phải hợp với tất cả mọi người. Chỉ cần hai người khác ngày sinh là câu ấy đổ, giống như cửa số 7 và cửa số 12. **2.** (a) Đúng, lấy $m=n+1$. (b) Đúng, lấy $m=1$. (c) Sai, với $n=1$ thì chẳng còn gì nhỏ hơn. (d) Sai, với mỗi $m$ hãy lấy $n=m$. Ở câu (b) thì có một số hợp với tất cả thật. Chỉ nhìn thứ tự thì chưa biết được, phải xem tận nơi. **3.** Ba chiếc. Cửa số 7, số 8 và số 12 đòi răng đầu là 2, 3 và 5, nên ít nhất phải có ba. Và ba là đủ: 2-1-4 cho cửa số 4, số 5 và số 7, 3-1-2 cho cửa số 8, 5-1-1 cho cửa số 12.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Ngoài đời, phần lớn mọi người sẽ hiểu tờ giấy của thị trấn theo cách của bà thợ khóa. "Có một cái móc áo cho mỗi đứa trẻ" không có nghĩa là mọi cái áo cùng treo vào một móc. Tiếng nói hằng ngày rất rộng lượng với thứ tự của các chữ, ta cứ đoán ý nhau, và phần nhiều là đoán đúng. Toán học thì đã thôi không đoán nữa. Nó đọc từ trái sang, lần nào cũng thế. Với thị trưởng thì như vậy là khắt khe. Nhưng khi chưa ai biết kết quả sẽ ra sao, người ta mừng vì có một quy tắc không tùy vào người đọc là ai.
-
-## Trên bến tàu
-
-Đèn trong cửa hiệu sáng đến khuya. Từ trên tàu nhìn thấy được.
-
-"Em tìm ra," Alice nói. Cô ngồi bó gối. "Em đã muốn tìm ra. Thế mà bây giờ lại tệ hơn trước."
-
-"Trước đó nó đã thế rồi," Oliver nói. "Chỉ là chưa ai biết thôi."
-
-"Thì em nói chuyện ấy đấy."
-
-Giáo sư rót thêm trà cho cô, dù cốc vẫn còn một nửa.
-
-::: verse
-| Cửa nào gọi trước, chìa sau,
-| trong xô tìm mãi, lúc lâu cũng vừa.
-| Chìa mà đặt trước từ trưa,
-| thì luôn có cửa chẳng ưa chiếc chìa.
-:::
-
-![Hình 4. Tối thứ Năm. Mấy chiếc giũa đã nằm trong thùng. Còn một chiếc chìa bà chưa xếp vào.](figs/4-packing.svg)
-
-Gần mười giờ, cô Vernaxa xách đèn đi dọc toa. Tay cô cầm một tờ mẫu hơi ẩm. "Của ô cửa sổ nhỏ gửi," cô nói. "Trước thứ Bảy tòa còn một câu hỏi nữa. Nếu bà thợ khóa đi mất thì ai mở được cánh cổng?" Cô giơ tờ mẫu ra trước đèn và đọc. "*Phải chứng tỏ trước tối thứ Sáu: với ổ khóa của cánh cổng, có một chiếc chìa, và chỉ có một.*"
-
-"Chỉ có một," Alice nhắc lại. "Làm sao mà chứng tỏ *điều đó* được ạ?"
-
-"Cô không biết," cô Vernaxa nói. "Nhưng riêng con tàu của cô thì chỉ cần nửa đầu là mừng rồi."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có người đã nhầm · Lừa được mọi người, trong một lúc**
-
-"Bạn có thể lừa mọi người trong một lúc, và lừa một số người trong mọi lúc, nhưng không thể lừa mọi người trong mọi lúc." Câu này đùa với thứ tự của *mọi* và *một số*, và người ta hay bảo nó là của Abraham Lincoln. Ông mất năm 1865. Câu gần giống như thế sớm nhất mà người ta biết nằm trong một bức thư tháng Tám năm 1885, đăng trên tờ báo của những người Mỹ đòi cấm rượu, và chưa ai tìm thấy nó trong giấy tờ nào viết khi ông còn sống. Một cuốn sách tiếng Pháp của Jacques Abbadie đã nói điều tương tự từ năm 1684. Vậy là chính câu này đã lừa được nhiều người trong một thời gian dài.
-
-*Nguồn: "You Cannot Fool All the People All the Time", Quote Investigator, 2013, sửa năm 2026.*
-:::
-
-::: card
-**Chuyện xảy ra thế nào? · Một định lý có ngoại lệ**
-
-Năm 1821, Augustin-Louis Cauchy in một định lý trong sách giáo khoa của ông. Ông viết rằng nếu cộng vô hạn đường cong không có chỗ nhảy thì tổng cũng không có chỗ nhảy. Năm 1826, Niels Henrik Abel nhận xét rằng định lý ấy "có những ngoại lệ". Mãi đến năm 1853 Cauchy mới trở lại với nó, và thêm vào một chữ: *luôn luôn*. Sách giáo khoa ngày nay phân biệt hai trường hợp bằng thứ tự của các ký hiệu. Cho mỗi vị trí có một số lượng số hạng là đủ, hay có một số lượng đủ cho mọi vị trí? Chỉ điều thứ hai mới cứu được định lý. Còn chính Cauchy đã nghĩ gì thì các nhà sử học vẫn đang tranh cãi.
-
-*Nguồn: Mikhail G. Katz, "A two-track tour of Cauchy's Cours", 2021, arXiv 2107.00207.*
-:::
-
-::: links
-**Truyện sau:** 2.5, *Có một và chỉ một*, nơi bốn mươi chiếc chìa sai không phải là một lý do.
-
-**Quay lại:** 2.3, *Bắt bẻ người khoe khoang*. Ở đó một mình cửa số 12 đủ để chống lại một chiếc chìa. Ở đây nó phải nhờ cửa số 7, và hai cửa ấy đủ để chống lại mọi chiếc chìa có thể làm ra.
-
-**Bưu thiếp từ ga A3** (Nhóm): *"Alice thân mến, ở đây điệu nhảy nào cũng có một điệu gỡ nó ra, và mỗi điệu cần một điệu riêng. Nhưng có một điệu đi được với mọi điệu, trước hay sau đều được. Đó là đứng yên. Edmund & Sons, chi nhánh Phòng Khiêu Vũ."*
-
-**Trong Math3 Handbook:** F1, mục 2.4, mệnh đề `prop:exists-forall-implies-forall-exists`.
-:::
+*Nguồn: M. G. Katz, "A two-track tour of Cauchy's Cours", 2021, arXiv 2107.00207.*

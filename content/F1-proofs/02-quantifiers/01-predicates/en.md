@@ -1,267 +1,163 @@
 ---
 title: The Sentence with a Hole in It
+form: 2
+quote: "I have locked the piano, as you wished. It would like to know what it has done."
+by: "Kennax, on the back of a slip"
 ---
 
-::: riddle
-| One promise cuts each door a key,
-| one cuts one key for all.
-| The words are just the same in both.
-| Which promise is too tall?
+In the Kingdom of Why a gate opens for a good reason and for nothing else. Only in Twelve Door Street are the doors so old-fashioned that they want a key as well. The street has six doors on each side, numbered from $1$ to $12$, and at its corner stands the shop of Kennax the locksmith. Her hands are black up to the wrists. Behind her belt she carries three files, and when she thinks she scratches her head with the finest one.
 
-*Chapter 2. A Key for Every Door*
+Alice and Oliver had come to help her for a week. On Monday at noon she wanted to know which doors were locked, because the open ones had to be locked before the night. So she gave them a stack of printed slips. When she was young she had ordered twelve different slips, one for each door, and it had cost her a fortune. Then she saw that all twelve were the same from the third word on. Since that day she has had only one kind printed, and there is a hole at the front.
+
+Oliver held an empty slip up to the light, turned it over, and found nothing on the back.
+
+"But is it true?" he asked.
+
+Is what true?
+
+## A sentence that waits
+
+The slip said *is locked*, and before that there was a gap. It was not a true sentence. It was not a false one either, for nobody could have gone out and looked. A slip like this waits for something, and as soon as it gets it, it can be checked.
+
+![Figure 1. The same slip three times. With a door in the hole it is true or false. With the hole empty it is neither.](figs/01-en.svg)
+
+| In the hole | Now the slip says | On Monday at noon |
+|---|---|---|
+| door 1 | Door 1 is locked. | false |
+| door 2 | Door 2 is locked. | true |
+| door 5 | Door 5 is locked. | true |
+| door 12 | Door 12 is locked. | false |
+
+A sentence with a hole, which becomes true or false when something is put into the hole, is called a **predicate**. In Chapter 1 a sentence that is true or false was a statement. So a predicate is not yet a statement, but it makes one for each door.
+
+A hole is hard to read aloud, so one gives it a letter. The slip becomes *door $x$ is locked*, and for short $P(x)$, which is read "P of x". Now $P(2)$ is the statement that door $2$ is locked, and it is true. $P(1)$ is false. And $P(x)$ by itself is still the slip with the hole. The letter is only the name of the hole. With $y$ it would be the same slip, and once, when Kennax had run out of letters, a plum stain did just as well.
+
+## What may go into the hole
+
+Oliver had a sharp pencil and a large supply of slips. When the twelve doors were done he had not even begun to enjoy himself. So he took another slip, wrote *the piano* into the hole and a small *not* above the printed words. He did the same with the jam cupboard, the hen house, and so on through the whole neighbourhood. He tried each lid and each handle first, and it was all perfectly true. He finished with *Sunday is locked*, looked at it for a long time, and could not decide.
+
+Kennax had expected $12$ slips and she got $31$. She is a conscientious woman. She took her heavy bag, went into the house at number $4$ and locked the piano, although somebody was playing on it. She locked the jam cupboard with a spoon still inside. Then she came to Sunday, and with that one she stood for a while in front of the calendar.
+
+It was nobody's lie. A Sunday can be neither locked nor open, so this last slip was neither true nor false. It was no statement at all. Something had been left out: what may go into the hole. This must be agreed before the first slip is filled in. Everything that is allowed in the hole forms the **domain** of the predicate, and each thing in it is an **element** of the domain. For Kennax the domain has twelve elements, the doors of the street, and from now on we write down only their numbers:
+
+$$D=\{1,2,3,\dots,12\}$$
+
+The curly brackets hold a collection together, as a string holds a parcel. Beside door $12$, by the way, somebody has painted a thirteenth door on the wall, with a brass knob made of yellow paint. Is it a door? Oliver voted yes, and Kennax voted no. One could have agreed on either, as long as one agrees. Kennax pays for the paper, so the painted door stayed outside.
+
+![Figure 2. The domain is a fence round the hole. The twelve doors are inside. The painted door, the piano and Sunday stay outside.](figs/02-en.svg)
+
+How much does it matter? Look at another slip with a hole, *twice $x$ is $1$*. Which numbers make it true?
+
+| What may go in | $2x=1$ is true for | $x^2=4$ is true for |
+|---|---|---|
+| the numbers of the doors, $1$ to $12$ | nothing | $2$ |
+| all whole numbers, also below zero | nothing | $2$ and $-2$ |
+| all fractions as well | $\frac12$ | $2$ and $-2$ |
+
+Twice a whole number is even, and $1$ is not. So nobody in the street can help. But in the kitchen, where half a spoon is a perfectly good thing, there is an answer. In the last column the domain is just as important. Since $(-2)\cdot(-2)=4$, the number $-2$ makes the slip true too, but there is no door $-2$.
+
+Has a number been forgotten in the last column? Multiply out $(x-2)(x+2)$. You get $x^2+2x-2x-4$, and that is $x^2-4$. So if $x^2=4$, then $(x-2)(x+2)=4-4=0$. A product is $0$ only if one of its factors is $0$. The first factor is $0$ for $x=2$, the second for $x=-2$, and there is no third.
+
+::: {.verse}
+**The Slip**
+
+| A slip of paper, clean and thin,
+| Has left a hole where names go in.
+| "Is locked," it says, and says no more.
+| It cannot tell you of which door.
+|
+| You ask it, "Are you true or not?"
+| It waits to hear what door you've got.
+| Put in a number, five or three,
+| And true or false it has to be.
+|
+| Say first what things may fill the space,
+| Or Sunday comes and takes the place.
 :::
 
-::: sofar
-**The story so far.** Oliver, Alice, Professor Abel and Euclid the cat live in the last coach of a small train. They want to go to the river that never stops, and the only line to it runs through the Kingdom of Why. Twelve gates stand across the rails. The first one let them through on Saturday at midnight, and the guard punched a hole in their long green ticket. Now it is Sunday morning, and in this town every house has more doors than windows.
-:::
+## The doors that make it true
 
-"There is a key for every door," said the mayor. "Here. It is signed."
+An equation is a sentence with a hole. That explains something that puzzles many people at school. One reads $x^2=4$ and wonders: is it true, and what *is* $x$? It is neither true nor false, and $x$ is a hole. To **solve** an equation means to find everything in the domain that makes it true.
 
-"For every door there is a key," said the locksmith. "Here. It is signed too."
+The elements of the domain that make a predicate true form its **truth set**. On Monday at noon, Kennax had these doors:
 
-They stood in the middle of the street, each with a sheet of paper held up in front of the other's nose, and they were both red in the face.
+$$\{2,5,6,9,11\}$$
 
-Oliver looked from one paper to the other. He had been out of the train for less than a minute. "But then you agree," he said.
+![Figure 3. The street on Monday at noon. The five locked doors are the truth set of "door x is locked".](figs/03-en.svg)
 
-It became quiet in the street. The mayor looked at Oliver, and the locksmith looked at Oliver. It was the first thing in a year that they had done together.
+A truth set can be empty, like the one of $2x=1$ among the doors. It can also be the whole domain, as for the slip *door $x$ is made of something*. Both are proper answers.
 
-"Agree!" said the mayor. "With her! The town paid in advance, and she hasn't brought it."
+Now the words of Chapter 1 can go to work as well. Take a second slip $Q(x)$: *the number of door $x$ is larger than $8$*. One can join two slips with "and" or "or", or put "not" in front of one. There is no new rule for it. One takes one door after the other, puts it into both holes at once, and does what one did with statements. In the table, $\land$ is read "and" and $\lor$ is read "or".
 
-"I have brought *all* of them," said the locksmith.
+| Door $x$ | $P(x)$: locked | $Q(x)$: larger than 8 | $P(x)\land Q(x)$ | $P(x)\lor Q(x)$ |
+|---|---|---|---|---|
+| 1 | false | false | false | false |
+| 2 | true | false | false | true |
+| 9 | true | true | true | true |
+| 10 | false | true | false | true |
 
-Behind them the rails ran to the end of the street, and there stood a gate, as high as a house and shut.
+The four lines show the four things that can happen. The other eight doors repeat them. Kennax used this at once: for "locked and larger than $8$" she had to look at the far end only, and she found doors $9$ and $11$.
 
-"Why is it shut?" Oliver asked the guard.
+![Figure 4. Five slips, one line for each, with their truth sets. "And" keeps the doors that are in both upper lines, "or" those that are in at least one. "Not" turns the first line round.](figs/04-en.svg)
 
-Vernaxa took the whistle out of her mouth. She is short, and her green coat is long, and in the whole kingdom nobody has ever got a wrong answer from her. "Because it is locked," she said.
+A shop on a computer works in this way. *This shoe is red and costs less than thirty* is a sentence with a hole. The machine puts each shoe of its list into it, and what it shows you is the truth set.
 
-"And why doesn't somebody unlock it?"
+## Two holes and a cup of sugar
 
-"Because there is only one person who can, and until her case has been heard she may not cut a key or turn one for anybody. It is heard on Saturday at noon."
+On the counter lay a different block of slips. It did not belong to the lock business. In a street where the neighbours borrow from each other, somebody must keep the accounts:
 
-"And if she loses?"
+![Figure 5. A slip with two holes, and the sugar of the street. An arrow goes from the one who owes to the one who gets it. The arrow from 3 to 8 has two colours, because it answers both questions.](figs/05-en.svg)
 
-"Then the shop closes," said Vernaxa.
+*Door $x$ owes door $y$ a cup of sugar.* For short, $S(x,y)$. It takes a pair of doors, and the pair has an order. $S(3,8)$ is true. Alice read the slip in a hurry, filled it in backwards and delivered it, and the lady behind door $8$, who had never owed anything to anybody, did not speak to the shop until the evening. $S(8,3)$ is false.
 
-So that was that. The locksmith's name was Kennax. Her hands were black, there were three files behind her belt, and she was looking at the gate as one looks at a dog that one may not stroke.
+The same door may also stand in both holes. $S(5,5)$ says that door $5$ owes itself a cup of sugar. That is an odd statement, but it is a statement, and it is false.
 
-![Figure 1. Sunday morning in the town of doors. The mayor and the locksmith each hold up a paper.](figs/1-street.svg)
+What happens if only one hole is filled? Put door $3$ in the first one. *Door $3$ owes door $y$ a cup of sugar* still has a hole, so it is a predicate in its own right, and its truth set is $\{5,8\}$. If door $8$ goes into the second hole instead, the slip asks who owes sugar to door $8$. That is another question, with another truth set, $\{3,5\}$. Each letter that gets a value takes one hole away, and when the last hole is full, there is a statement.
 
-## A form with a hole
+## The road so far
 
-"All this could be over," said the mayor. "But the court wants to know what we are talking about. Every door, the paper says. Which doors? Which of them are locked? They have sent me a form."
+![Figure 6. What lies on what. The domain is at the bottom, because without it no hole can be filled.](figs/06-en.svg)
 
-It was a yellow form. On it stood:
-
-$$\underline{\hspace{4em}}\ \text{is locked.}$$
-
-Under that was printed: *Fill in. Enclose a list of everything that makes it true.*
-
-The mayor looked at the street with its hundred handles and sighed. One of the mayor's trouser pockets hung down almost to the knee, because all the keys of the town were in it, and for that reason the mayor always stood a little crooked, like a tree beside the sea.
-
-"Is it true or false?" asked Alice, who was still reading the form.
-
-"What?"
-
-"The sentence. Yesterday we had a toll box, and it would only take things that are true or false. It wouldn't have taken this one. You can't say *yes* to it, and you can't say *no* to it. It isn't finished."
-
-"You can if you put something in," said Oliver. "Put in the door of the bakery and shake it, and then you know. We'll do it. How long can it take?" He bet the professor a week of washing-up that his list would be ready first.
-
-Alice took the left side of each street and then the right side. Oliver took the town as it came. At noon they laid their two lists on the steps of the town hall.
-
-Alice had 23. Oliver had 32.
-
-"You've counted some of them twice," said Alice.
-
-"You've been asleep," said Oliver.
-
-They went round again together. It took them until three. Everything on Alice's list was locked. Everything on Oliver's list was locked as well, because he had shaken it in front of her. Not one thing stood on a list twice.
-
-Now you know as much as they do. One of them must have made a mistake. Or not?
-
-## Thirty-two things that are locked
-
-"Read out what you have and I haven't," said Alice.
-
-Oliver read. "The baker's oven. The hen house behind the school. The piano in the café. A diary, she was very angry about that. The cupboard with the jam. The cat flap in door 9. The case of a cello." He turned the page. "And the blue door at the side of the theatre."
-
-"That's eight," said the mayor, who had been counting on both hands.
-
-"There's one missing," said Alice. "Thirty-two take away twenty-three is nine. And a *piano* isn't a door."
-
-"It's locked, though," said Oliver. "Look at the form. Something is locked. Where does it say door?"
-
-She looked at the form, and it did not say door anywhere.
-
-"If that's how you do it," she said slowly, "then I can put anything into the hole. *Tuesday* is locked."
-
-"Is it?" asked the mayor, alarmed.
-
-"*The soup* is locked," said Oliver. He was beginning to enjoy himself. "My left foot is locked. Seven is locked."
-
-The professor had been sitting on the steps all this time with a paper bag of plums. "Seven," he said. "And which of the two lists does it belong on, the one of the locked things or the one of the things that are open?"
-
-Nobody could say. One could shake a door, and one could even shake a piano. One could not shake Tuesday.
-
-![Figure 2. What Alice put into the hole, what Oliver put into it, and three things that do not fit into it at all.](figs/2-lists.svg)
-
-"So first we must say what's allowed in," said Oliver. "Before we go round. Otherwise it isn't the counting that goes wrong. We've both counted right! We've filled the same hole from two different baskets."
-
-He took the pencil, and above the form he wrote: *Only doors go in here.*
-
-"And what is a door?" asked the locksmith.
-
-It was the first thing that she had said for some time. She had come up the steps very quietly, and she was looking at the last line on Oliver's list. She had gone as white as the paper.
-
-"The blue one at the theatre," she said. "Did you write that down? As a door?"
-
-"It's locked," said Oliver. "I pulled at it for five minutes."
-
-"You would have pulled until Christmas. It's painted on the wall. It has been there since the play about the burglar." She sat down. "My paper says *for every door there is a key*. If that is on the list of doors, then I need a key to a wall. There isn't one. I've lost, and it's only Sunday."
-
-![Figure 3. The blue door at the side of the theatre. The brush of the painter was good, and the handle even has a shadow.](figs/3-painted.svg)
-
-Oliver looked at the blue line in his own handwriting. The mayor had already put out a hand for the list.
-
-"Wait," said Oliver. "It isn't finished."
-
-## On hinges
-
-They argued about it until the lamps were lit. The mayor was for everything that has a handle. But then a saucepan was a door. The café owner was for everything that opens and shuts, and somebody pointed at his mouth.
-
-"It has to hang on hinges," said Oliver at last. "That gets rid of the paint."
-
-"The oven has hinges," said Alice. "And the piano, and the cello."
-
-"And a grown person must be able to go *through*."
-
-They tried this out, and the mayor was the grown person. The mayor went into the cello case, but not through it. In the hen house the mayor got as far as the shoulders. At the oven the baker folded her arms and asked them to take her word for it. Euclid walked through the cat flap in door 9 in both directions, and nobody counted him as a grown person, and you could see that he noted it.
-
-Eight things went off Oliver's list, one after the other. Twenty-four were left.
-
-"I've got twenty-three," said Alice.
-
-"Ha," said Oliver.
-
-She ran her finger down both lists, and there was the ninth one. "Number 60. At the end of Brick Lane. I left it out." She became a little pink. "It's a proper door with a proper number, and it's locked. But I looked at the house from the other side, and there's no room behind it. It doesn't go anywhere. I thought it wouldn't count."
-
-"Does it hang on hinges?" asked Oliver.
-
-"Yes."
-
-"And if it were open, could the mayor go through?"
-
-"Into a wall," said Alice. "But through the frame, yes."
-
-So it counted. You cannot throw out a door because you do not like what is behind it.
-
-Oliver wrote it all out neatly. There are 60 doors in the town, and here are their numbers. Into the hole goes a number from 1 to 60, and nothing else. *Door 7 is locked*: true. *Door 8 is locked*: false. *Door 9 is locked*: true. There were 60 sentences now, and each of them was finished. Twenty-four were true.
-
-The mayor signed it. The locksmith read it twice, down to the last number, and she signed it too. Then she looked for a while at the boy who had nearly ruined her at three o'clock.
-
-"Sixty," she said. "That is what I have promised. Not a piano more." And she wiped her hand on her apron and gave it to him.
+In the evening the $19$ surplus slips went into the stove. The twelve good ones lay on the counter, each true or false, and Kennax yawned and asked whether one could not say all this with less paper. Oliver took a clean sheet and wrote *Every door in this street has a bell that rings.* There was no hole in it anywhere. So it had to be true or false already, although it did not name one single door. How many doors must one try before one knows?
 
 ## The mathematical secret
 
-A sentence with a hole in it is not yet true or false. In mathematics the hole has a letter, so that one can talk about it:
+> **Predicate.** A predicate $P(x)$ on a domain $D$ is a sentence with a variable $x$. For each element $a$ of $D$, the sentence $P(a)$ is a statement, so it is true or false.
+>
+> **Truth set.** The truth set of $P$ is the set of all $a$ in $D$ for which $P(a)$ is true.
+>
+> **Two variables.** A predicate $P(x,y)$ takes a pair $(a,b)$, and the order in the pair counts. If $x$ gets a value and $y$ does not, then a predicate in $y$ is left.
+>
+> **Connectives.** $\lnot P(x)$, $P(x)\land Q(x)$, $P(x)\lor Q(x)$ and $P(x)\Rightarrow Q(x)$ are predicates on the same domain. For each $a$ one uses the truth tables of Chapter 1.
 
-$$P(x)\colon\ \text{"door } x \text{ is locked"}$$
+The signs are those of Chapter 1: $\lnot$ is "not", $\land$ is "and", $\lor$ is "or", and $\Rightarrow$ is "if ... then". The next tale has work for the last one. Two predicates on the same domain with the same truth set are called equivalent, as $x^2=4$ and $x=2$ are on the numbers of the doors. On all whole numbers they are not.
 
-This is called a **predicate**. Put something in, and it becomes a finished sentence. $P(7)$ is true, and $P(8)$ is false. What may go in is called the **domain**, and it is agreed first. The things in the domain that make the sentence true form the **truth set**. For the sixty doors it has 24 members.
+## Alice's notebook
 
-Oliver and Alice had one sentence, two domains and two truth sets. This happens with numbers too, and there nobody notices it, because nobody shakes them. Here are two short sentences with a hole.
-
-| What may go in | $2\cdot x=1$ | $x\cdot x=4$ |
+| Idea | Picture to remember | What it is for |
 |---|---|---|
-| $0,1,2,3,\ldots$ | nothing | $2$ |
-| $\ldots,-2,-1,0,1,2,\ldots$ | nothing | $-2$ and $2$ |
-| all fractions | $\tfrac12$ | $-2$ and $2$ |
+| Predicate | The slip with a hole | Ask the same thing about many things |
+| Domain | The fence, and Sunday outside it | Know what may go in |
+| Truth set | The locked doors of Figure 3 | Solve an equation, search in a list |
+| Two holes | An offended lady behind door 8 | Keep the order of a pair |
+| One hole filled | Whom does door 3 owe sugar? | Turn a big question into a smaller one |
 
-![Figure 4. Three streets of numbers and the sentence "2 times x is 1". Only in the third street is there a door that it lights up.](figs/4-numbers.svg)
+## Think about it
 
-"Solve the equation" means "find the truth set". And if somebody tells you that an equation has no solution, you may ask what the mayor should have asked. No solution among which numbers?
+1. Which of these are statements and which are predicates: *Door 7 is blue*; *$x+3=10$*; *$2+2=5$*?
+2. The domain is $\{0,1,2,3,4,5,6\}$. What is the truth set of *$x$ is even and $x>3$*, and what is that of *$x$ is even or $x>3$*?
+3. Find a domain on which $x^2=4$ and $x=-2$ have the same truth set.
 
-::: {.play #number-street}
-![](figs/play-still.svg)
-
-**The street of numbers.** Choose a sentence and choose who lives in the street. Before you knock, guess how many doors light up. The mayor has five wishes, and for each of them there is a sentence and a street. On paper you can play it with small slips. Write a number on each slip, lay them in a row, and turn over each one that makes your sentence true. Then add three new slips and see what it does to your answer.
+::: {.answers}
+**Answers.** 1. The first and the third are statements. The third is a false one, but false is enough. The second is a predicate, because one must first put in a number for $x$. 2. For "and" it is $\{4,6\}$. For "or" it is $\{0,2,4,5,6\}$. The number $0$ is even, because $0=2\cdot0$. 3. For example the negative whole numbers. There $-2$ is the only solution of both. Any domain without $2$ will do, even one that also lacks $-2$. Then both truth sets are empty.
 :::
 
-## Try it at home: the longest list
+## History notes
 
-Two players take one sentence with a hole, for instance "____ is open", and one room. Each has three minutes, and nobody shows the other what they write. Then compare. For each thing that stands on one list only, decide together whether it is false or whether it does not fit into the hole. You will find that a book can be open and so can a question, and that you have to agree on something before anybody can win.
-
-## Puzzles
-
-1. The sentence is "____ has four letters". Is it true for the door of the bakery? And for the word *door*? What has to be agreed here before you begin?
-2. The sentence is $x\cdot x=x$. Find its truth set if the numbers $0,1,2,3,\ldots$ may go in. Does it become larger if all fractions may go in?
-3. Find a street of numbers in which "$x\cdot x$ is at least as large as $x$" is true for everybody. Now let one single new number move in, so that it is no longer true for everybody.
-
-::: answers
-**1.** The door of the bakery is made of wood, and it has no letters at all. The word *door* has four. So you must agree whether things go into the hole or words for things. Here it should be words. **2.** The truth set is $0$ and $1$. With fractions it does not become larger. If $x$ is not $0$, you can divide both sides by $x$, and then $x=1$ is left. **3.** The whole numbers $0,1,2,3,\ldots$ will do, and the negative whole numbers may join them. Then let $\tfrac12$ move in. Half of a half is a quarter, and a quarter is less than a half.
-:::
-
-## Where the story is not quite true
-
-The doors were shaken between nine and twelve, and somebody may have turned a key in the meantime. "Door 7 is locked" can be true at ten and false at eleven. So time is a hidden second hole, and an honest form would have had room for the hour. The sentences of mathematics do not have this trouble. And "a grown person can go through" is not as sharp as Oliver believed, because it depends on the grown person. The town took the mayor, who is of middle size on both sides.
-
-## On the landing
-
-There is no landing in the town of doors. There are the three steps of the last coach, and that evening they all sat on them and ate the rest of the plums. Oliver had finished his list last, and so he was washing up.
-
-"I nearly lost her case for her," he said into the bucket. "With a list on which every line was true."
-
-"Every line was true of something," said the professor.
-
-::: verse
-| Leave a hole in what you say,
-| and the world comes trooping in,
-| hens and Tuesdays, jam and hay.
-| Draw the door, and then begin.
-:::
-
-Kennax went home past the train. She carried a bucket in each hand, and it rang with every step, as if she had stolen a clock.
-
-"What's in there?" called Alice.
-
-"Copies," said the locksmith. "I keep one of each key that I have ever cut. Somewhere in here. I only wish I could once see them all hanging in their places." She put the buckets down to change hands. "Tomorrow I have to show the court that every door on your list has a key. *Every* one. And I may not turn a key for anybody."
-
-"But we may," said Oliver.
-
-Alice looked down the street. It was getting dark, and there were sixty handles in it, and behind one of them, at the end of Brick Lane, there was nothing at all.
-
-"How long do you need for one door?" she asked.
-
-"With these buckets?" said Kennax. "Ten minutes."
-
-Oliver stopped washing up. One could see that he was multiplying.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was it? · The man who left the bracket empty**
-
-Gottlob Frege was born in Wismar in 1848 and taught mathematics at the University of Jena. The old logic cut a sentence into a subject and what is said of it. Frege cut it as one cuts a formula. He took a name out of a sentence and left an empty bracket, so that "( ) > 2" stands for being greater than 2. Put a number into the bracket, and out comes one of two values, the true or the false. He called such an unfinished thing a concept. His first book about it came out in 1879, and few people understood it. This whole chapter rests on it.
-
-*Source: "Gottlob Frege", Stanford Encyclopedia of Philosophy.*
-:::
-
-::: card
-**Where does the word come from? · A universe for one sentence**
-
-What may go into the hole needed a name. In 1849 Augustus De Morgan proposed "the universe of a proposition", and he said himself that he was "inventing a new technical name". His example is a small universe. Let it be *man*, he writes, and then *Briton* and *alien* are opposites. In a larger universe they would not be, because a teapot is neither. In 1881 John Venn, the man of the circles, wrote: "We must be supposed to know the nature and limits of the universe of discourse with which we are concerned." The handbook calls it the domain.
+**A universe for one sentence.** What may go into the hole needed a name. In a paper printed in 1849 Augustus De Morgan called it "the universe of a proposition", and he said himself that he was "inventing a new technical name". His example is a small universe. Let it be *man*, he writes, and then *Briton* and *alien* are simple opposites. In a larger universe, with a teapot of ours in it, there would be things that are neither. In 1881 John Venn wrote that "we must be supposed to know the nature and limits of the universe of discourse with which we are concerned". Kennax's fence has the same purpose.
 
 *Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", letter U, MacTutor.*
-:::
 
-::: links
-**Next tale:** 2.2, *Every Door and Some Door*, where one of them needs a minute and the other one needs all day.
+**Two holes with equal rights.** The old logic of Aristotle treated the front of a sentence in one way and the rest in another. From "John loves Mary" it reached "something loves Mary" by one rule and "John loves something" by a different one. Gottlob Frege saw a single thing with two open places, *... loves ...*, and John and Mary go into them as two numbers go into a sum. So one rule was enough for both places. That is the sugar slip, with love in place of sugar.
 
-**Look back:** 1.1, *The Toll House That Took No Coins*. The box took only sentences that are true or false. Here you make them yourself, by filling a hole.
-
-**A postcard from the station N1** (Calculus): *"Dear Oliver, we sell a machine that gives one over x. It works for every x, says the leaflet. Please do not put in nought. The leaflet has now been corrected. Edmund & Sons, River Branch."*
-
-**In the Math3 Handbook:** F1, section 2.1, definition `def:predicate`.
-:::
+*Source: E. N. Zalta, "Gottlob Frege", Stanford Encyclopedia of Philosophy.*
