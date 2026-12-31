@@ -60,6 +60,8 @@ if __name__ == '__main__':
     assert all(sum(range(1, 2 * d, 2)) == d * d for d in range(60))
     assert [round(float(share(d)), 4) for d in STEPS] == [.9980, .8189, .5996, .1291, .0067]
     assert [round(exp(-d * d / 500), 4) for d in STEPS] == [.9980, .8187, .5993, .1290, .0067]
+    # four coins: 6 rows with two heads, 12 turns, each row with three heads is reached 3 times
+    assert comb(4, 2) * 2 == 12 == comb(4, 3) * 3 and round(exp(-.01), 5) == .99005
     # far from the middle the walk is wrong
     assert 5 < exp(-200 * 200 / 500) / float(share(200)) < 12
     # 490 to 510

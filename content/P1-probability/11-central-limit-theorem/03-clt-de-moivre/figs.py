@@ -8,16 +8,16 @@ from sums import SPREAD, edges, heads, hill
 
 TEXT = {
     'en': dict(slate=['1000 coins', '500 heads:', 'one goose'], digits='{} digits', left='left over: 1/39.6', cancel='cancel each other', square=['1', '3', '5', '7'], sums=['1 = 1 · 1', '1 + 3 = 2 · 2', '1 + 3 + 5 = 3 · 3', '1 + 3 + 5 + 7 = 4 · 4'],
-               heads='number of heads', chance='chance', exact='bars: exact', curve='line: the hill', area='area 0.4933', edge='coins on their edge', nothing='nothing here', rare='8 or more',
+               heads='number of heads', chance='chance', exact='bars: exact', curve='line: the hill', area='area 0.4933', edge='coins on their edge', nothing='nothing here', rare='8 or more, 120 times as high',
                road=[('Exactly 500', 'one game in forty'), ("Stirling's formula", 'the giants cancel'), ('1, 3, 5, 7', 'they make a square'),
                      ('The hill', 'with x squared by 2'), ('Bars as boards', 'a sum is an area'), ('A coin on its edge', 'the wrong law')],
-               titles=['The market master, a slate, a heap of coins and three geese', 'Bars for the numbers of digits of the four giants', 'Squares made of corners with 1, 3, 5 and 7 cells',
+               titles=['The market master, a slate, a heap of coins and three geese', 'Bars for the numbers of digits of the three giants', 'Squares made of corners with 1, 3, 5 and 7 cells',
                        'The bars from 450 to 550 heads with the normal curve', 'The 21 boards from 490 to 510 under the normal curve', 'The law of the number of coins on their edge and the curve that does not fit', 'The road of this tale']),
     'vi': dict(slate=['1000 đồng xu', '500 mặt ngửa:', 'một con ngỗng'], digits='{} chữ số', left='còn lại: 1/39,6', cancel='triệt tiêu nhau', square=['1', '3', '5', '7'], sums=['1 = 1 · 1', '1 + 3 = 2 · 2', '1 + 3 + 5 = 3 · 3', '1 + 3 + 5 + 7 = 4 · 4'],
-               heads='số mặt ngửa', chance='xác suất', exact='cột: tính đúng', curve='nét liền: ngọn đồi', area='diện tích 0,4933', edge='số đồng xu đứng trên cạnh', nothing='ở đây trống không', rare='từ 8 trở lên',
-               road=[('Đúng 500 mặt', 'bốn mươi ván một lần'), ('Công thức Stirling', 'khổng lồ triệt tiêu'), ('1, 3, 5, 7', 'ghép thành hình vuông'),
+               heads='số mặt ngửa', chance='xác suất', exact='cột: tính đúng', curve='đường cong: ngọn đồi', area='diện tích 0,4933', edge='số đồng xu đứng trên cạnh', nothing='ở đây trống không', rare='từ 8 trở lên, cao gấp 120 lần',
+               road=[('Đúng 500 mặt ngửa', 'bốn mươi ván một lần'), ('Công thức Stirling', 'khổng lồ triệt tiêu'), ('1, 3, 5, 7', 'ghép thành hình vuông'),
                      ('Ngọn đồi', 'x bình phương chia 2'), ('Cột là tấm ván', 'tổng là diện tích'), ('Đứng trên cạnh', 'nhầm phân phối')],
-               titles=['Ông quản chợ, tấm bảng, đống đồng xu và ba con ngỗng', 'Các thanh cho biết số chữ số của bốn người khổng lồ', 'Hình vuông ghép từ các viền góc 1, 3, 5 và 7 ô',
+               titles=['Ông quản chợ, tấm bảng, đống đồng xu và ba con ngỗng', 'Các thanh cho biết số chữ số của ba gã khổng lồ', 'Hình vuông ghép từ các mảnh hình chữ L có 1, 3, 5 và 7 ô',
                        'Các cột từ 450 đến 550 mặt ngửa và đường cong chuẩn', '21 tấm ván từ 490 đến 510 dưới đường cong chuẩn', 'Phân phối của số đồng xu đứng trên cạnh và đường cong không khớp', 'Con đường của câu chuyện này']),
 }
 
@@ -130,7 +130,8 @@ def boards(t, num):
         x = x0 + (k - first) * px
         s.line(x, y0, x, 66, INK, 1.5, '6 5')
         s.text(x, 56, num(words), size=15, bold=True)
-    s.text(x0 + 22.5 * px, 200, t['area'], '#fff', bold=True, size=18)
+    s.rect(x0 + 22.5 * px - 88, 178, 176, 32, '#fff', INK, 1.2, r=6)
+    s.text(x0 + 22.5 * px, 200, t['area'], bold=True, size=18)
     return s
 
 
@@ -149,8 +150,16 @@ def edge(t, num):
     s.curve([(x0 + x / 20 * px, y0 - exp(-((x / 20 - 2) / sd) ** 2 / 2) / sd / 2.5066 * v) for x in range(-68, 185)], ORANGE, 2.5)
     s.text(110, 196, t['nothing'], size=15)
     s.arrow(120, 204, 158, 246, GREY, 2, head=8)
-    s.text(605, 206, t['rare'], size=15)
-    s.arrow(605, 214, 605, 252, GREY, 2, head=8)
+    xw, yw, w, up = 446, 176, 78, 120 * v
+    s.rect(xw - 6, 50, 3 * w + 12, yw - 22, '#fff', GREY, 1.5, r=5)
+    s.line(xw, yw, xw + 3 * w, yw, INK, 1.5)
+    for k in (8, 9, 10):
+        h = float(edges(k)) * up
+        s.rect(xw + (k - 8) * w + 7, yw - h, w - 14, h, BLUE, r=2, opacity=.6)
+        s.text(xw + (k - 7.5) * w, yw + 20, k, size=14)
+    s.curve([(xw + x / 20 * w, yw - exp(-((7.5 + x / 20 - 2) / sd) ** 2 / 2) / sd / 2.5066 * up) for x in range(61)], ORANGE, 2.5)
+    s.text(xw + 1.5 * w, 40, t['rare'], size=15, bold=True)
+    s.arrow(585, 208, 585, 250, GREY, 2, head=8)
     s.text(350, y0 + 50, t['edge'], size=15)
     return s
 

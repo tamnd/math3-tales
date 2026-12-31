@@ -5,9 +5,9 @@ quote: "I have been the first prize twice. Nobody could count that far, so I wen
 by: "A grey goose at the market"
 ---
 
-A thousand coins lay on the table, and beside them sat a goose. The market master had emptied his till, because he had thought of a game for the Great Fair, and the goose was the first prize. He had already written it on the slate: *Throw a thousand coins. Exactly five hundred heads win a goose.* It sounded generous and it sounded fair. But a slate must be true, and a goose must be fed, so he had to know beforehand how many geese to order. If forty people play each evening, how many of them will go home with a goose under one arm?
+A thousand coins lay on the table, and beside them sat a goose. The market master had emptied his till, because he had thought of a game for the Great Fair, and the goose was the first prize. He had already written it on the slate: *Throw a thousand coins. Exactly five hundred heads win a goose.* He had to know beforehand how many geese to order. If forty people play each evening, how many of them will go home with a goose under one arm?
 
-Each coin shows a head with the chance 1/2, and it does not look at the others. This is our model. Before you read on, make a guess yourself: how large is the chance of exactly 500 heads? Oliver said one half, for what else should happen with so many fair coins? Alice pointed out that there are 1001 possible numbers of heads, from 0 to 1000, and she said one in 1001. The goose said nothing and looked at the other geese.
+Our model: each coin shows a head with the chance 1/2, and the coins are independent. Before you read on, make a guess yourself: how large is the chance of exactly 500 heads? Oliver said one half, for what else should happen with so many fair coins? Alice pointed out that there are 1001 possible numbers of heads, from 0 to 1000, and she said one in 1001. The goose said nothing and looked at the other geese.
 
 ![Figure 1. The game for the Great Fair. Forty players each evening, a thousand coins for each player, and a prize that wants to stay.](figs/01-en.svg)
 
@@ -17,7 +17,7 @@ We know from the pin board how such a chance is found. All rows of a thousand he
 
 $$\frac{1000!}{500!\cdot500!}\cdot\frac1{2^{1000}}.$$
 
-The sign $1000!$ is the product of all whole numbers from 1 to 1000. The first fraction counts in how many ways one can choose the 500 coins that show heads. The market master fetched a roll of paper and began to multiply. $1000!$ has 2568 digits. The strip went round the cheese stall, came back at the other side and was eaten there. $500!$ still has 1135 digits, and $2^{1000}$ has 302. All of them are giants, and nobody has asked for giants. We want a small number between 0 and 1.
+The sign $1000!$ is the product of all whole numbers from 1 to 1000. The first fraction counts in how many ways one can choose the 500 coins that show heads. The market master fetched a roll of paper and began to multiply. $1000!$ has 2568 digits, and the strip went once round the cheese stall. $500!$ still has 1135 digits, and $2^{1000}$ has 302. All three are giants, but we want a small number between 0 and 1.
 
 Professor Abel, who had come for the cheese, pushed a slip over the table. It held the formula that bears the name of James Stirling. It tells how large a product $1\cdot2\cdots m$ is without multiplying it:
 
@@ -32,11 +32,11 @@ One can read it like this. The product is nearly as large as if each of the $m$ 
 | 5 | 120 | 118.0 | 98.3% |
 | 10 | 3 628 800 | 3 598 695.6 | 99.2% |
 
-In absolute numbers the last line is wrong by thirty thousand. But as a part of the whole the error becomes smaller and smaller, and we want to divide, so only the part matters. Now put the formula in at all three places. The power of the large product is $(1000/e)^{1000}=2^{1000}\cdot(500/e)^{1000}$. Below it, the two small products give $(500/e)^{500}$ twice, which is $(500/e)^{1000}$ too. They cancel. And the $2^{1000}$ cancels with the number of all rows. The giants have knocked each other out, and only the three roots are still standing:
+The last line is wrong by thirty thousand. But as a part of the whole the error becomes smaller and smaller, and we want to divide, so only the part matters. Now put the formula in at all three places. The large product gives $(1000/e)^{1000}=2^{1000}\cdot(500/e)^{1000}$. The two small products give $(500/e)^{500}$ twice, so this part cancels. The $2^{1000}$ cancels with the number of all rows. Only the three roots are left:
 
 $$\frac{\sqrt{2\pi\cdot1000}}{\sqrt{2\pi\cdot500}\cdot\sqrt{2\pi\cdot500}}=\frac1{\sqrt{500\pi}}\approx0.0252.$$
 
-![Figure 2. The numbers of digits of the giants. After the cancelling a number that is a little more than 1/40 is left.](figs/02-en.svg)
+![Figure 2. The numbers of digits of the giants. They tell only a rough size, so one cannot calculate with them. After the cancelling a number that is a little more than 1/40 is left.](figs/02-en.svg)
 
 This is one in 39.6. A machine that takes the trouble with all digits finds one in 39.6 as well. So 500 is the most probable number of heads, and nevertheless it comes only about once in forty games. One goose for each evening will do on average. Oliver had thought that the most probable thing is a probable thing. Alice had thought that a thousand and one possible numbers must have equal chances, and that was the old mistake with the thirteen boxes.
 
@@ -63,11 +63,15 @@ This is one in 39.6. A machine that takes the trouble with all digits finds one 
 
 What about 501 heads, or 510? We need no new giants for them. We go down from the middle step by step and ask how much of the chance each step takes away.
 
-Take a row with 500 heads and turn one of its 500 tails over. This gives a row with 501 heads. But each row with 501 heads can come from 501 different rows, one for each of its heads. So there are fewer such rows, by the factor $\frac{500}{501}$. For the next step the factor is $\frac{499}{502}$, then $\frac{498}{503}$, and so on. Let us write what each step takes away:
+Try it with four coins first. There are 6 rows with two heads, and in each of them we can turn over one of the two tails. These are $6\cdot2=12$ turns, and each leads to a row with three heads. But we reach each such row three times, once for each of its heads: HHHT comes from THHT, from HTHT and from HHTT. So there are only $12/3=4$ rows with three heads, and the factor is $\frac23$. With a thousand coins each row with 500 heads has 500 tails to turn over, and we reach each row with 501 heads 501 times. The factor is $\frac{500}{501}$. For the next step it is $\frac{499}{502}$, then $\frac{498}{503}$, and so on. Above the line one is lost each time, and below the line one is won, so the differences are 1, 3, 5 and 7:
 
 $$1-\frac1{501},\qquad1-\frac3{502},\qquad1-\frac5{503},\qquad1-\frac7{504}.$$
 
-There are the odd numbers, 1, 3, 5, 7, and they walk down the hill in a row. The numbers below them are all nearly 500, as long as we do not go far. And for a small number $u$ we know from calculus that $1-u$ is nearly $e^{-u}$. If one multiplies such powers, one adds the exponents. After $d$ steps we have added $1+3+5+\dots$ up to the $d$-th odd number, and this sum is always a square, $d\cdot d$.
+The numbers below the line are all nearly 500, as long as we do not go far. And for a small number $u$ we know from calculus that $1-u$ is nearly $e^{-u}$, where $e$ is the number $2.718\ldots$ For example, $1-0.01=0.99$, and $e^{-0.01}=0.99005$. If one multiplies such powers, one adds the exponents:
+
+$$e^{-1/500}\cdot e^{-3/500}\cdot e^{-5/500}\cdots=e^{-(1+3+5+\cdots)/500}.$$
+
+After $d$ steps the sum in the bracket goes up to the $d$-th odd number, and such a sum is always a square, $d\cdot d$.
 
 ![Figure 3. One, three, five, seven: each odd number is a corner that makes the square larger by one. So 1 + 3 + 5 + 7 = 16.](figs/03-en.svg)
 
@@ -81,23 +85,23 @@ So the bar that stands $d$ steps from the middle is about $e^{-d^2/500}$ times a
 | 532 | 32 | 0.1291 | 0.1290 |
 | 550 | 50 | 0.0067 | 0.0067 |
 
-Look at it now with the ruler of 11.1. The number of heads has the variance $1000\cdot\frac14=250$, because one coin has the variance 1/4, and so its spread is $\sqrt{250}\approx15.81$. A place $x$ spreads from the middle has $d^2=250x^2$, and $d^2/500$ becomes $x^2/2$. We have come to $e^{-x^2/2}$, and this is the hill. Nobody chose it because it looked nice. The square in it comes from the sum of the odd numbers, and the $\pi$ comes from Stirling's formula.
+Look at it now with the ruler of 11.1. The number of heads has the variance $1000\cdot\frac14=250$, because one coin has the variance 1/4, and so its spread is $\sqrt{250}\approx15.81$. A place $x$ spreads from the middle has $d^2=250x^2$, and $d^2/500$ becomes $x^2/2$. We have come to $e^{-x^2/2}$, and this is the hill. The square in it comes from the sum of the odd numbers, and the $\pi$ comes from Stirling's formula.
 
 ![Figure 4. The bars from 450 to 550 heads and the hill. The middle bar is 1/39.6 high.](figs/04-en.svg)
 
 ## From bars to boards
 
-The market master wanted to be kinder now. He asked what would happen if everybody with 490 to 510 heads got a goose. This is a sum of 21 bars. Each bar is one head wide, so it is a board, and its chance is the area of the board. The boards stand from 489.5 to 510.5, and that is $10.5/15.81=0.664$ spreads to each side. The area under the hill between $-0.664$ and $0.664$ is 0.4934. The exact sum of the bars is 0.4933. Nearly every second player would win, and the goose laid its head under its wing.
+The market master wanted to be kinder now. He asked what would happen if everybody with 490 to 510 heads got a goose. This is a sum of 21 bars. Each bar is one head wide, so it is a board, and its chance is the area of the board. The boards stand from 489.5 to 510.5, and that is $10.5/15.81=0.664$ spreads to each side. The area under the hill between $-0.664$ and $0.664$ is 0.4934. The exact sum of the bars is 0.4933. Nearly every second player would win.
 
 ![Figure 5. The boards from 490 to 510 heads. Together they are nearly the area under the hill between 489.5 and 510.5.](figs/05-en.svg)
 
-This is the reason that we owed for the coins. On the ruler of spreads the boards for $n$ coins are $1/\sqrt{n/4}$ wide. For more coins they become thinner, and a sum of many thin boards under a curve becomes the area under it. That is what an integral is. The bars far outside, where our formula fails, have so little chance together that they do not spoil anything. This follows from the rule of Chebyshev in chapter 10.
+In 11.1 we only claimed that coins lead to the hill. Here is the reason. On the ruler of spreads the boards for $n$ coins are $1/\sqrt{n/4}$ wide. For more coins they become thinner, and a sum of many thin boards under a curve becomes the area under it. That is what an integral is. The bars far outside, where our formula fails, have so little chance together that they do not spoil anything. This follows from the rule of Chebyshev in chapter 10.
 
 The coin need not even be fair. If it shows heads with the chance $p$ and tails with $q=1-p$, the middle is $np$ and the variance is $npq$, and the same calculation leads to the same hill. For $p=0.3$ and 100 throws no bar differs from the curve by more than 0.0018, and the largest bars are about 0.087 high.
 
 ## A coin on its edge
 
-Then the market master tried out his game, and one of the thousand coins remained standing on its edge. He was enchanted. *Eight coins on their edge win ten geese*, he wrote. Suppose that a coin does this with the chance 0.002, or twice in a thousand throws. Then the mean is $1000\cdot0.002=2$ and the spread is $\sqrt{1000\cdot0.002\cdot0.998}\approx1.41$. He asked the hill for the chance of eight or more, and the hill said: once in 20 000 games.
+Then the market master tried out his game, and one of the thousand coins remained standing on its edge. He was enchanted. *Eight coins on their edge win ten geese*, he wrote. Suppose that a coin does this with the chance 0.002, or twice in a thousand throws. Then the mean is $1000\cdot0.002=2$ and the spread is $\sqrt{1000\cdot0.002\cdot0.998}\approx1.41$. He asked the hill for the chance of eight or more, that is, for the area to the right of 7.5, where the board of the 8 begins. The hill said: once in 20 000 games.
 
 The true answer is once in about 930 games. It comes from the exact bars, and they have nothing of a hill.
 
@@ -105,9 +109,9 @@ The true answer is once in about 930 games. It comes from the exact bars, and th
 |---|---:|---:|---:|---:|
 | Chance | 0.135 | 0.271 | 0.271 | 0.323 |
 
-![Figure 6. The number of coins that stand on their edge. The curve with the same mean and spread promises something to the left of 0, and it promises too little on the right.](figs/06-en.svg)
+![Figure 6. The number of coins that stand on their edge. The curve with the same mean and spread has some area to the left of 0. In the window all heights are 120 times as large: there the curve is much too low.](figs/06-en.svg)
 
-The curve begins far to the left of 0, but there is no place for fewer than no coins. Although a thousand coins are thrown, only two of them count on average, and that is a poor sort of sum. For rare things there is another law, the law of Poisson from chapter 5. The hill needs a middle that is many spreads away from both ends, and a common rule says: use it if $npq$ is at least 10. Here $npq$ is less than 2. The slate was wiped clean, and ten geese breathed out.
+About 4% of the area under the curve lies to the left of $-0.5$, where no number of coins can be. A thousand coins are thrown, but on average only two of them add something to the sum. For rare things there is another law, the law of Poisson from chapter 5. The hill needs a middle that is many spreads away from both ends, and a common rule says: use it if $npq$ is at least 10. Here $npq$ is less than 2, and the market master wiped the slate clean.
 
 ## The road so far
 
@@ -121,10 +125,10 @@ The curve begins far to the left of 0, but there is no place for fewer than no c
 | By five and by seven, and so it runs on,
 |     As odd as a hill can be.
 |
-| Add one and three, and you get a four,
-|     And five more will make it nine.
-| The sums of the odd ones are squares, and no more,
-|     And that is the hill's design.
+| Put three round the one: it is two times two.
+|     Put five, and you have got nine.
+| Put seven, and four times four comes in view,
+|     And squares are the hill's design.
 |
 | The giants have gone, both the large and the small,
 |     That made such a noise in the till.
@@ -155,7 +159,7 @@ How to read the signs: $x_k$ is the place of the number $k$ on the ruler of spre
 | Idea | Picture to remember | What it is for |
 |---|---|---|
 | The most probable number has a small chance | One goose for forty players | Do not expect the middle exactly |
-| Stirling's formula | Giants that knock each other out | Calculate with numbers that no strip can hold |
+| Stirling's formula | Giants that cancel each other | Calculate with numbers that no strip can hold |
 | The steps down from the middle | 1, 3, 5, 7 make a square | See where the square in the hill comes from |
 | Bars are boards | 21 boards from 490 to 510 | Turn a long sum into an area |
 | npq at least 10 | A coin on its edge | Know when the hill is the wrong law |
@@ -172,6 +176,6 @@ How to read the signs: $x_k$ is the place of the number $k$ on the ruler of spre
 
 ## History notes
 
-**An inquiry and a friend.** Abraham de Moivre lived in London as a private tutor of mathematics and also taught in the coffee houses. The normal curve as a neighbour of the binomial chances appears in his Latin pamphlet of 13 November 1733. For the constant in the formula for factorials he gives credit to another: he had stopped, he writes, "till my worthy and learned friend Mr James Stirling, who had applied after me to that inquiry" found that it is the root of $2\pi$. Stirling had also written to him about errors in his table of the logarithms of factorials. Newton is said to have sent people who asked him about his Principia to de Moivre, with the words "he knows these things better than I do".
+**An inquiry and a friend.** Abraham de Moivre lived in London as a private tutor of mathematics and also taught in the coffee houses. The normal curve as a neighbour of the binomial chances appears in his Latin pamphlet of 1733, which the source below dates 13 November. For the constant in the formula for factorials he gives credit to another: he had stopped, he writes, "till my worthy and learned friend Mr James Stirling, who had applied after me to that inquiry" found that it is the root of $2\pi$. Stirling had also written to him about errors in his table of the logarithms of factorials. Newton is said to have sent people who asked him about his Principia to de Moivre, with the words "he knows these things better than I do".
 
 *Source: J. J. O'Connor and E. F. Robertson, Abraham de Moivre, and James Stirling, MacTutor, University of St Andrews.*
