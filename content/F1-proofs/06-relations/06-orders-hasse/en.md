@@ -32,9 +32,9 @@ Now one could see it. The doctor had to wait for the twin. The twin stood by the
 
 ## An order with holes
 
-We write $a\preceq b$ if $b$ wears each badge that $a$ wears. For $a\preceq b$ say "$a$ comes before $b$". Of the four questions on the doors of the town hall, this relation passes three. Everybody wears his own badges, so $a\preceq a$: it is reflexive. If $b$ has all badges of $a$, and $c$ has all badges of $b$, then $c$ has all badges of $a$: it is transitive. And if two collections of badges each contain the other, they are the same collection: it is antisymmetric. A relation with these three properties is called a **partial order**.
+We write $a\preceq b$ if $b$ wears each badge that $a$ wears. For $a\preceq b$ say "$a$ comes before $b$". In this chapter the word includes the thing itself, so each $a$ also comes before $a$. Of the four questions on the doors of the town hall, this relation passes three. Everybody wears his own badges, so $a\preceq a$: it is reflexive. If $b$ has all badges of $a$, and $c$ has all badges of $b$, then $c$ has all badges of $a$: it is transitive. And if two collections of badges each contain the other, they are the same collection: it is antisymmetric. A relation with these three properties is called a **partial order**.
 
-Compare it with the rule of the guilds. There the second property was "symmetric", and people stood next to one another. Here it is "antisymmetric", and they stand one before the other. One word is different, and out of a guild comes a procession.
+Compare it with the rule of the guilds. There the second property was "symmetric", and people stood next to one another. Here it is "antisymmetric", and they stand one before the other.
 
 But why *partial*? Take the doctor with his key and the smith with his lamp. The mayor wanted to help them. "The doctor does not come before the smith," he said, "so the smith comes before the doctor." Where is the mistake? It is in the word "so". The smith does not wear the key either, thus neither of them has all the badges of the other. The rule says nothing about these two, in no direction. They are *not comparable*. It does not help that both have exactly one badge. That makes the numbers of the badges equal, and the rule never asked for numbers.
 
@@ -68,13 +68,13 @@ An order in which any two things are comparable is called a **total order**. Num
 
 Then the miller came running. He had found a lamp badge in a drawer, and so he was in it too. Now the smith wore exactly the lamp, and the miller wore exactly the lamp. By the rule the smith came before the miller, and the miller before the smith. They bowed, and they would be bowing still. Two different people, and both directions: that is what antisymmetry forbids.
 
-So the rule is no partial order of *these nine people*. It is one of the *collections of badges*. Professor Abel remarked that the two belong together, as in a guild: "wears the same badges" is an equivalence relation, and the rule asks only for badges, so it is well defined for its classes. Smith and miller are one class with one place in the order. Who of them goes first there, they settled with a coin. It fell for the smith.
+So the rule does not order the nine *people*. It orders the *collections of badges*. "Wears the same badges" is an equivalence relation, and the smith and the miller are in one class. So they share one place in the order. Who of them goes first there, they settled with a coin. It fell for the smith.
 
 ## Ropes
 
-For the remaining difficulties the mayor had a remedy. A rope was to be stretched from each person to everybody who comes after him, so that nobody could make a mistake. By "after" he meant what the rule says, so everybody got a rope to himself as well. There are $27$ pairs, and he took $27$ ropes. After that nobody could move.
+For the remaining difficulties the mayor had a remedy. A rope was to be stretched from each person to everybody who comes after him, so that nobody could make a mistake. The miller got no ropes of his own. He shares the place of the smith, so he took hold of the smith's ropes. That left eight places, one for each collection of badges. By "after" the mayor meant what the rule says, so each place got a rope to itself as well. Between eight places there are $27$ pairs, and he took $27$ ropes. After that nobody could move.
 
-![Figure 3. All the pairs of the rule as arrows, 27 in number. Eight of them are loops, because everybody comes "before" himself.](figs/03-en.svg)
+![Figure 3. All the pairs of the rule as arrows, 27 in number. Eight of them are loops, because everybody comes "before" himself. The dashed ring means "no badge". The miller is not drawn, for he stands with the smith.](figs/03-en.svg)
 
 "Which ones tell us something new?" asked Alice. She took away the eight loops first, because they are there in each partial order anyway. Then the rope from the twin to the mayor. One knows it already from others: from the twin to the doctor, on to the teacher, on to the mayor. If there is somebody in between, the rope is a shortcut, and transitivity makes it again whenever one needs it. She found seven such shortcuts. $27-8-7=12$ ropes were left.
 
@@ -86,13 +86,15 @@ Can one read off everything here? Yes. If there is a path that goes up, transiti
 
 ## The narrow bridge
 
-The way of the procession goes over the footbridge at the station, and there only one can walk at a time. So the order with holes had to become a line. Is that possible, without breaking the rule?
+The way of the procession goes over the footbridge at the station, and there only one can walk at a time. So the order with holes had to become a line. Its holes are the pairs that are not comparable. Is that possible, without breaking the rule?
 
-One always lets somebody go who is not waiting for anybody still in the square. There is always one. Ask any person. If he is waiting for somebody, ask that one instead, and so on. The one you ask next has fewer badges each time, so you soon come to an end. First goes the twin. Then there are three who may go, the doctor, the smith and the sweep, and one can choose. **Where the rule is silent, one may decide, and each decision gives a total order that agrees with the rule.**
+One always lets somebody go who is not waiting for anybody still in the square. There is always one. Ask any person: "Are you waiting for somebody?" If he says yes, go to the one he is waiting for and ask again. That one has fewer badges, so this soon comes to an end. First goes the twin. Then there are three who may go, the doctor, the smith and the sweep, and one can choose. **Where the rule is silent, one may choose at each step, and at the end one has a total order that agrees with the rule.**
 
-![Figure 5. A line for the bridge. Each of the 12 ropes, drawn as an arc, leads to the right. The miller goes directly behind the smith.](figs/05-en.svg)
+But the choice must be made step by step. The mayor had settled the open pairs beforehand, each by itself: the doctor before the smith, the smith before the sweep, and the sweep before the doctor. That is a circle, and nobody in it can begin.
 
-How many such lines are there? The twin is first and the mayor last. Among the six in the middle, the three with one badge have $3\cdot2\cdot1=6$ orders. Say that it is the doctor, the smith, the sweep. The teacher waits for the first two of them only. If she goes before the sweep, the sweep comes next, and then there are $2$ orders for the last two. If she goes after the sweep, all three with two badges are at the end, in $6$ orders. That makes $2+6=8$, and in all $6\cdot8=48$ lines. The mayor had been looking for the right one.
+![Figure 5. A line for the bridge. Each of the 12 ropes, drawn as an arc, leads to the right. The miller goes directly behind the smith. He holds the smith's ropes and has no arc of his own.](figs/05-en.svg)
+
+There are $48$ such lines, and puzzle 4 counts them. The mayor had been looking for the right one.
 
 ## The road so far
 
@@ -106,9 +108,9 @@ The clockmaker drew the last picture. On his wheels only numbers count that divi
 **Up Is Enough**
 
 | Untie the rope from you to you,
-|     You know you're where you are.
-| The shortcut may be taken too,
-|     Two short ropes reach as far.
+|     For that was always clear.
+| Where two short ropes will take you through,
+|     No long one need be here.
 |
 | What's left is free of loop and knot.
 |     Now climb, and you will see:
@@ -128,7 +130,7 @@ At half past eleven the twin put down his basket, straightened his apron and wen
 >
 > **A line that agrees.** For each partial order on a finite set there is a total order $\leq$ on it, such that $a\leq b$ whenever $a\preceq b$.
 
-Read $a\preceq b$ as "$a$ comes before $b$, or it is $b$", and $a\prec b$ as "$a$ comes strictly before $b$".
+Read $a\preceq b$ as "$a$ comes before $b$, or it is $b$", and $a\prec b$ as "$a$ comes strictly before $b$". In the last part the sign $\leq$ stands for the new line, and not for the size of numbers.
 
 ## Alice's notebook
 
@@ -145,9 +147,10 @@ Read $a\preceq b$ as "$a$ comes before $b$, or it is $b$", and $a\prec b$ as "$a
 1. Draw the Hasse diagram of the divisors of $18$, ordered by "divides". How many lines does it have, and which pairs are not comparable?
 2. Which of the eight collections of badges are comparable with $\{\text{key}\}$, itself included?
 3. On the whole numbers let $a$ come before $b$ if $a=b$ or $a<b-1$. Is this a partial order? Is it total?
+4. In how many lines can the eight collections of badges go over the bridge? Begin with the three who have one badge.
 
 ::: {.answers}
-**Answers.** 1. The divisors are $1,2,3,6,9,18$. The lines go from $1$ to $2$ and $3$, from $2$ to $6$, from $3$ to $6$ and $9$, and from $6$ and $9$ to $18$: seven lines. Not comparable are $2$ and $3$, $2$ and $9$, and $6$ and $9$. 2. Five: the empty one, $\{\text{key}\}$ itself, key and lamp, key and broom, and all three. 3. It is a partial order. For transitivity take $a<b-1$ and $b<c-1$. Then $a<b-1<c-2$, so $a<c-1$. If $a=b$ or $b=c$, there is nothing to do. Both directions for different numbers would mean $a<b$ and $b<a$, which cannot be. It is not total: $0$ and $1$ are not comparable, because $0<0$ is false.
+**Answers.** 1. The divisors are $1,2,3,6,9,18$. The lines go from $1$ to $2$ and $3$, from $2$ to $6$, from $3$ to $6$ and $9$, and from $6$ and $9$ to $18$: seven lines. Not comparable are $2$ and $3$, $2$ and $9$, and $6$ and $9$. 2. Five: the empty one, $\{\text{key}\}$ itself, key and lamp, key and broom, and all three. 3. It is a partial order. For transitivity take $a<b-1$ and $b<c-1$. Then $a<b-1<c-2$, so $a<c-1$. If $a=b$ or $b=c$, there is nothing to do. Both directions for different numbers would mean $a<b$ and $b<a$, which cannot be. It is not total: $0$ and $1$ are not comparable, because $0<0$ is false. 4. The twin is first and the mayor last. The three with one badge can go in $3\cdot2\cdot1=6$ orders. Say that it is the doctor, the smith, the sweep. The teacher waits only for the doctor and the smith. If she goes before the sweep, the sweep comes next, and the last two have $2$ orders. If she goes after the sweep, all three with two badges are at the end, in $6$ orders. That makes $2+6=8$, and in all $6\cdot8=48$.
 :::
 
 ## History notes
@@ -156,6 +159,6 @@ Read $a\preceq b$ as "$a$ comes before $b$, or it is $b$", and $a\prec b$ as "$a
 
 *Source: The Diary of Samuel Pepys, 30 September 1661, pepysdiary.com. Vienna Convention on Diplomatic Relations, 1961, Article 16.*
 
-**Counting orders.** In how many ways can one order $n$ different things partially? For one thing there is $1$ way, for two there are $3$, for three $19$, for four $219$ and for five already $4231$. The next ones are found by long counting with a computer. In June 2026 Rafael Ayala posted a paper with the number for $n=19$. In the Encyclopedia of Integer Sequences, where these numbers have the name A001035, the list now goes up to $n=21$.
+**Counting orders.** In how many ways can one order $n$ different things partially? For one thing there is $1$ way, for two there are $3$, for three $19$, for four $219$ and for five already $4231$. The next ones are found by long counting with a computer. In June 2026 Rafael Ayala posted a paper with the number for $n=19$. Then he found the one for $n=20$, and Lim Li the one for $n=21$. In the Encyclopedia of Integer Sequences, where these numbers have the name A001035, the list ended there in December 2026.
 
 *Source: The On-Line Encyclopedia of Integer Sequences, A001035. Rafael Ayala, arXiv 2606.31526.*

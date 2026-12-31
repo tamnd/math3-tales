@@ -26,8 +26,8 @@ TEXT = {
                 'The Hasse diagram of the divisors of 12, with 1 at the bottom and 12 at the top',
                 'Three properties lead to a partial order, and from it to the diagram and to a line']),
     'vi': dict(
-        you='Mời ông đi trước!', no='Dạ, mời ông!', watch='chỉ đứng xem', people={0: 'thợ bánh kia', 2: 'bác sĩ', 5: 'thợ rèn', 7: 'quét ống khói', 6: 'cô giáo', 10: 'làm vườn', 4: 'gác đêm', 12: 'thị trưởng', 8: 'cối xay'},
-        yes='Bác sĩ đi trước.', none='Không ai trước, không ai sau.', short={0: 'bánh kia', 7: 'ống khói'}, all='27 mũi tên', up='đi sau thì ở cao hơn', bridge='qua cầu',
+        you='Mời ông đi trước!', no='Dạ, mời ông!', watch='chỉ đứng xem', people={0: 'thợ bánh kia', 2: 'bác sĩ', 5: 'thợ rèn', 7: 'quét ống khói', 6: 'cô giáo', 10: 'làm vườn', 4: 'gác đêm', 12: 'thị trưởng', 8: 'chủ cối xay'},
+        yes='Bác sĩ đi trước.', none='Không ai trước, không ai sau.', short={0: 'thợ bánh|kia', 7: 'quét ống|khói', 8: 'chủ|cối xay'}, all='27 mũi tên', up='đi sau thì ở cao hơn', bridge='qua cầu',
         three=['phản xạ', 'phản đối xứng', 'bắc cầu'], partial='thứ tự bộ phận: có những cặp còn bỏ ngỏ', draw='Bỏ vòng và bỏ lối tắt:', draw2='12 đoạn nối là đủ.', circle='Không có đường đi vòng tròn:', circle2='xếp được thành một hàng.',
         titles=['Ba người đeo huy hiệu cúi chào nhau, một người xách giỏ bánh không có huy hiệu đứng nhìn',
                 'Hai cặp người với huy hiệu của họ: bác sĩ và cô giáo so sánh được, bác sĩ và thợ rèn thì không',
@@ -93,7 +93,7 @@ def plate(s, x, y, who, t, colour=SAND, stroke=INK, k=1.0):
     for i, what in enumerate(b):
         badge(s, x + 33 * k * (i - (len(b) - 1) / 2), y - 8 * k, what, .92 * k)
     if not b:
-        s.text(x, y - 3, '–', GREY, size=18)
+        s.ring(x, y - 8 * k, 13 * k, colour='#77716a', width=1.6, dash='4 3.5')
     s.text(x, y + 24 * k, t['people'][who], size=14, bold=True)
 
 
@@ -192,7 +192,7 @@ LINE = (0, 7, 2, 10, 5, 8, 4, 6, 12)
 def bridge(t, num):
     s = Sheet(700, 330)
     x = {who: 46 + 76 * i for i, who in enumerate(LINE)}
-    y = 196
+    y = 178
     s.path('M0 330L0 250Q350 226 700 250L700 268Q350 244 0 268Z', '#a67c52', INK, 1.4)
     for i in range(12):
         s.line(30 + 58 * i, 266 - 22 * sin(radians(180 * (30 + 58 * i) / 700)), 30 + 58 * i, 300, '#a67c52', 3)
@@ -208,7 +208,8 @@ def bridge(t, num):
         for i, what in enumerate(b):
             dx, dy = {1: [(0, 0)], 2: [(-8, 0), (8, 0)], 3: [(-8, 5), (8, 5), (0, -8)]}[len(b)][i]
             badge(s, x[who] + dx, y - 10 + dy, what, .82 if len(b) == 1 else .5)
-        s.text(x[who], y + 27, t['short'].get(who, t['people'][who]), size=14, bold=True)
+        for i, words in enumerate(t['short'].get(who, t['people'][who]).split('|')):
+            s.text(x[who], y + 27 + 17 * i, words, size=14, bold=True)
     return s
 
 
