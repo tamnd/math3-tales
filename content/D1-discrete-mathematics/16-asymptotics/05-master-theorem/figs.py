@@ -45,7 +45,8 @@ def house(t, num):
 
 
 def loads(t, num):
-    s = Sheet(700, 310)    for c, (rule, word) in enumerate(zip(RULES, t['rules'])):
+    s = Sheet(700, 310)
+    for c, (rule, word) in enumerate(zip(RULES, t['rules'])):
         x, row = 122 + c * 226, floors(N, *rule)
         for k, v in enumerate(row):
             half = v / max(row) * 80
