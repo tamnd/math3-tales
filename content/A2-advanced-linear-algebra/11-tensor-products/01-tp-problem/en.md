@@ -122,7 +122,7 @@ For the last one, the product of two polynomials, the first card picks out $12$,
 
 Not every rule with two bags is of this kind. The post office charges a penny for each thing, no matter in which bag it lies. The two bags together cost $5+7=12$ pence, and with twice the bolts $10+7=17$. That is not twice as much. And if the iron bolts scratch the brass ones on the way, there are $2\cdot3=6$ scratches, and with twice the bolts $4\cdot6=24$. That is four times as many, although only one bag was doubled. A rule that lets a bag meet itself is not fair in our sense.
 
-![Figure 6. What happens to each rule if only the left bag is doubled. A bilinear rule must land on the line for twice as much.](figs/06-en.svg)
+![Figure 6. What happens to each rule if only the left bag is doubled. A bilinear rule must land on the dashed line. Each pair of bars has its own scale.](figs/06-en.svg)
 
 ## Two tickets on one nail
 

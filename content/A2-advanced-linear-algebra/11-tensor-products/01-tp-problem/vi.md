@@ -122,7 +122,7 @@ Nhiều người quen cũ hóa ra cũng là những tờ biểu đặt lên cùn
 
 Không phải quy tắc nào nhận hai túi cũng thuộc loại này. Bưu điện lấy mỗi món một xu, bất kể món ấy nằm trong túi nào. Hai túi hết $5+7=12$ xu, và khi gấp đôi bu lông thì hết $10+7=17$ xu. Như vậy chưa phải gấp đôi. Còn nếu dọc đường bu lông sắt cọ xước bu lông đồng, mỗi con sắt làm xước mỗi con đồng một vết, thì có $2\cdot3=6$ vết xước, và khi gấp đôi bu lông thì có $4\cdot6=24$ vết. Thế là gấp bốn, dù chỉ một túi được gấp đôi. Quy tắc để một túi tự gặp chính mình thì không công bằng theo nghĩa của chúng ta.
 
-![Hình 6. Kết quả của mỗi quy tắc khi chỉ túi trái được gấp đôi. Quy tắc song tuyến tính phải chạm đúng vạch gấp đôi.](figs/06-vi.svg)
+![Hình 6. Kết quả của mỗi quy tắc khi chỉ túi trái được gấp đôi. Quy tắc song tuyến tính phải chạm đúng vạch đứt nét. Mỗi cặp cột có tỉ lệ riêng.](figs/06-vi.svg)
 
 ## Hai tấm phiếu trên một chiếc đinh
 
