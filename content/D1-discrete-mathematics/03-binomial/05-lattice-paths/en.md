@@ -17,31 +17,31 @@ $$\text{yes, yes, no, yes, no, no, yes, no, yes, yes.}$$
 
 ![Figure 1. The reading as a way down the stair. The dashed line is the line of the ties.](figs/01-en.svg)
 
-From the top stone one can draw a line straight down through the middle of the stair. If Alice stands to the right of it, yes is ahead. If she stands on it, there is a tie. Yes was ahead at the start, but after the sixth slip Alice stood on the line, with three yes and three no. Oliver's button was gone.
+From the top stone one can draw a line straight down through the middle of the stair. If Alice stands to the right of it, yes is ahead. If she stands on it, there is a tie. Yes was ahead at the start, but after the sixth slip Alice stood on the line, with three yes and three no. After the eighth slip she stood there again. Oliver's button was gone.
 
 Was that bad luck again? Each way down with six hops to the right and four to the left is one order of reading, and there are $\binom{10}4=210$ of them. If the bucket is stirred well, all these orders are equally likely. A good order is one in which yes is ahead after every slip. How many of the $210$ are good? This is the **ballot problem**.
 
 ## Three against two
 
-The keeper swept a stone clean, and Alice drew a smaller vote on it with chalk, three yes and two no. There are only $\binom52=10$ orders of reading, and one can draw them all. R is a hop to the right for a yes, and L is a hop to the left for a no.
+The keeper swept a stone clean, and Alice drew a smaller vote on it with chalk, three yes and two no. There are only $\binom52=10$ orders of reading, and one can draw them all.
 
-![Figure 2. All ten orders for three yes and two no. In four orders no comes first, four begin with yes and still meet the line, and two are good.](figs/02-en.svg)
+![Figure 2. All ten orders for three yes and two no. The small arrows are the slips: to the right for yes, to the left for no. The lines between the rows join pairs. The next part explains them.](figs/02-en.svg)
 
-Only two orders are good, R R R L L and R R L R L. All others touch the line. Some do so because the first slip is a no: then yes is behind at once, and since yes wins in the end, Alice must come back over the line. There are $4$ of these. Others begin with a yes and are caught up later. There are $4$ of these too.
+Only two orders are good: yes, yes, yes, no, no and yes, yes, no, yes, no. All others touch the line. Some do so because the first slip is a no: then yes is behind at once, and since yes wins in the end, Alice must come back over the line. There are $4$ of these. Others begin with a yes and are caught up later. There are $4$ of these too.
 
 Four and four. Is this an accident? With six to four one would have to draw $210$ pictures to find out. The orders with a no at the start are easy to count: the other nine slips are six yes and three no, and that gives $\binom93=84$ orders. The orders which begin well and turn bad later are the difficult ones. No formula from the earlier chapters counts them directly.
 
 ## The fold
 
-Professor Abel had drawn the reading of the morning on thin paper. Now he folded the paper along the line of the ties, but only the upper part, down to the first stone on which Alice had met the line. Everything below stayed where it was.
+Professor Abel had drawn the reading of the morning on thin paper. Now he took the scissors. He cut from the right edge of the paper straight to the stone of the first tie, and there he stopped. The part above the cut was now a flap. He folded it over to the left, along the line of the ties. The paper was so thin that one could see the way through it. Everything below the cut stayed where it was.
 
-![Figure 3. The upper part, down to the first tie, is folded over the line. The way begins with a no now, and it ends at the same stone.](figs/03-en.svg)
+![Figure 3. On the left the cut goes from the edge to the first tie. On the right the flap is folded over the line. Now the way begins with a no, and it ends at the same stone.](figs/03-en.svg)
 
 On the paper there was a new way down. In the folded part every hop to the right had become a hop to the left, and every hop to the left had become a hop to the right. The way still held together, because the fold happened on a stone of the line, and such a stone stays in its place. And it still ended at the same stone, with six yes and four no. But now it began with a no.
 
-So a difficult order turns into an easy one. Can one go back? Take any order that begins with a no. At first yes is behind, and in the end it is ahead. The lead changes by just one with each slip, so it cannot jump over the tie. Somewhere the way must meet the line for the first time. Fold the part above this stone, and you get an order that begins with a yes and meets the line. The same fold leads there and back.
+So a difficult order turns into an easy one. Can one go back? Take any order that begins with a no. At first yes is behind, and in the end it is ahead. The lead changes by just one with each slip, so it cannot jump over the tie. Somewhere the way must meet the line for the first time. Up to there it lies on the left side. Cut from the left edge this time and fold the flap to the right, and you get an order that begins with a yes and meets the line.
 
-This makes pairs. Each order that begins with yes and meets the line has exactly one partner among the orders that begin with no, and nobody is left over on either side. So there are $84$ of the difficult orders too, and no one had to draw them. The trick is called the **reflection principle**, because the line works like a mirror.
+This makes pairs. Each order that begins with yes and meets the line has exactly one partner among the orders that begin with no, and none is left over on either side. So there are $84$ of the difficult orders too. The trick is called the **reflection principle**, because the line works like a mirror.
 
 $$210-84-84=42,\qquad \frac{42}{210}=\frac15.$$
 
@@ -66,7 +66,7 @@ Oliver would have won his button in one reading out of five.
 
 There is an even shorter way to say it. Among ten slips four are a no, and each slip has the same chance to be drawn first. So in $\frac4{10}$ of all orders no comes first. The fold gives just as many again. Bad are therefore $\frac8{10}$ of all orders, and good are $\frac2{10}$.
 
-Nothing in this depends on the ten. With sixty yes and forty no, no comes first in $\frac{40}{100}$ of the orders, $\frac{80}{100}$ are bad, and again $\frac15$ is left. A bigger town does not help the winner. Only the share of the votes counts.
+Nothing in this depends on the ten. With sixty yes and forty no, no comes first in $\frac{40}{100}$ of the orders, $\frac{80}{100}$ are bad, and again $\frac15$ is left. Only the share of the votes counts, and not how many people vote.
 
 | Yes to no | No comes first | Bad orders together | Always ahead |
 |---|---|---|---|
@@ -75,17 +75,21 @@ Nothing in this depends on the ten. With sixty yes and forty no, no comes first 
 | $60$ to $40$ | $\frac{40}{100}$ | $\frac{80}{100}$ | $\frac15$ |
 | $9$ to $1$ | $\frac1{10}$ | $\frac2{10}$ | $\frac45$ |
 
-In general it is the difference of the votes divided by the sum of the votes. Even with nine to one the winner fails in one reading out of five to be always ahead.
+So one takes the share of the no away from $1$, twice. With six to four this is $1-\frac4{10}-\frac4{10}=\frac{6+4-4-4}{10}=\frac{6-4}{10}$. In general, if yes wins,
+
+$$1-2\cdot\frac{\text{no}}{\text{all}}=\frac{\text{yes}-\text{no}}{\text{all}}.$$
+
+It is the difference of the votes divided by the sum of the votes. Even with nine to one the winner is not always ahead in one reading out of five.
 
 ## Never behind
 
 "And if a tie is not so bad?" asked Alice. Yes may then stand on the line, but never to the left of it. For three to three, with the tie also at the end, how many readings are there in which yes is never behind?
 
-One extra slip helps. Read out a yes before all the others. Then the lead is always one larger than before, and never behind becomes always ahead. The vote is now four to three, with $\binom73=35$ orders, and in the part $\frac{4-3}{4+3}=\frac17$ of them yes is always ahead. All of these begin with a yes, because otherwise yes would be behind at once. So one can take the first yes away again, and $35:7=5$ readings are left.
+One extra slip helps. Read out a yes before all the others. Then the lead is always one larger than before, and never behind becomes always ahead. The vote is now four to three, with $\binom73=35$ orders, and yes is always ahead in $\frac{4-3}{4+3}=\frac17$ of them. All of these begin with a yes, because otherwise yes would be behind at once. So one can take the first yes away again, and $35:7=5$ readings are left.
 
 ![Figure 5. The five readings of three to three in which yes is never behind, drawn on squared paper. A yes goes to the right, a no goes up, and no way crosses the line of the ties.](figs/05-en.svg)
 
-On squared paper the same picture stands on its side. A yes is one step to the right and a no is one step up. Mathematicians call this a **lattice path**. The line of the ties runs through the corners of the squares, and the fold swaps right and up. The numbers that arise from equal votes are called **Catalan numbers**.
+On squared paper the same picture stands on its side. A yes is one step to the right and a no is one step up. Mathematicians call this a **lattice path**. The line of the ties runs through the corners of the squares, and the fold swaps right and up. With equal votes, the number of readings in which yes is never behind is called a **Catalan number**.
 
 | Yes to no | All orders | Yes never behind |
 |---|---|---|
@@ -95,21 +99,21 @@ On squared paper the same picture stands on its side. A yes is one step to the r
 | $4$ to $4$ | $70$ | $14$ |
 | $5$ to $5$ | $252$ | $42$ |
 
-Each number on the left stands in the middle of an even step. Divide it by $2$, $3$, $4$, $5$ and $6$ from top to bottom, and you get the Catalan number. The extra slip gives this too, and the secret shows how.
+Each number in the middle column stands in the middle of an even step. Divide it by $2$, $3$, $4$, $5$ and $6$ from top to bottom, and you get the Catalan number. The secret shows that the extra slip leads to the same result.
 
 ## The road so far
 
-![Figure 6. A bet, a line and a fold.](figs/06-en.svg)
+![Figure 6. Four yes and one no. In three of the five orders yes is always ahead, and (4 − 1)/(4 + 1) is 3/5.](figs/06-en.svg)
 
-The professor smoothed the paper out again. The crease stayed. It is a small thing, a fold in a piece of paper, and it did what no drawing of $210$ ways could have done better: it showed that the ways one cannot count are as many as the ways one can count.
+The professor folded the flap back. The cut and the crease stayed in the paper. Alice tried the rule on one more vote, four yes and one no. There are only five orders, for the one no can come first, second, third, fourth or last.
 
-The cat was allowed to stay, by the way. In the meantime he had moved one stone down, out of the shade. Alice looked at the numbers of the day, $210$, $84$ and $42$, and all of them were even. On the edges of the stair stand nothing but ones, and these are odd. Which stones are odd, and which are even? Can one know this without knowing the number on the stone?
+The cat was allowed to stay. In the meantime he had moved one stone down, out of the shade. Alice looked at the numbers of the day, $210$, $84$ and $42$, and all of them were even. On the edges of the stair stand nothing but ones, and these are odd. Which stones are odd, and which are even? Can one know this without knowing the number on the stone?
 
 ## The mathematical secret
 
 > **Definition.** A **lattice path** goes along the lines of squared paper, and each step goes to the right or up. There are $\binom{a+b}b$ lattice paths with $a$ steps to the right and $b$ steps up.
 >
-> **Reflection principle.** Take the ways that start right of a line, end right of it and meet the line on the way. Fold the part up to the first meeting. This gives a bijection from these ways to all ways that start at the mirror point of the start and have the same end.
+> **Reflection principle.** Take the ways that start right of a line, end right of it and meet the line on the way. (In the vote the start is the stone after a first yes.) Fold the part up to the first meeting. This gives a bijection from these ways to all ways that start at the mirror point of the start and have the same end.
 >
 > **Ballot problem.** Let $a>b\ge0$. A vote has $a$ yes and $b$ no, and all orders of reading are equally likely. The chance that yes is ahead after every slip is
 >
@@ -123,14 +127,14 @@ The cat was allowed to stay, by the way. In the meantime he had moved one stone 
 >
 > $$C_n=\frac1{n+1}\binom{2n}n.$$
 >
-> In the ballot problem the start is the stone after the first yes, and its mirror point is the stone after a first no. A **bijection** is a matching in which nobody is left over on either side, as in Chapter 1. The two sides of the formula for never behind are equal because $\binom{a+1+b}b=\frac{a+1+b}{a+1}\binom{a+b}b$, and this follows from the formula of Chapter 2. For $a=b=3$ the left side is $\frac17\cdot35=5$ and the right side is $\frac14\cdot20=5$.
+> In the ballot problem the mirror point of the start is the stone after a first no. A **bijection** is a matching in which none is left over on either side, as in Chapter 1. The two sides of the formula for never behind are equal because $\binom{a+1+b}b=\frac{a+1+b}{a+1}\binom{a+b}b$, and this follows from the formula of Chapter 2. For $a=b=3$ the left side is $\frac17\cdot35=5$ and the right side is $\frac14\cdot20=5$.
 
 ## Alice's notebook
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
 | Order of reading as a way | A yes hops right, a no hops left | It turns a lead into a side of a line |
-| Reflection principle | Fold the paper down to the first tie | It counts ways that touch a line |
+| Reflection principle | Cut to the first tie and fold the flap over | It counts ways that touch a line |
 | Ballot problem | Four slips of ten can come first and spoil it, and the fold doubles this | It gives the chance to be always ahead |
 | Extra slip | Read a yes before all others | It turns never behind into always ahead |
 | Catalan numbers | $1$, $2$, $5$, $14$, $42$ | They count readings that end in a tie, with yes never behind |

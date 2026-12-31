@@ -36,6 +36,7 @@ def never(yes, no):
 GROUPS = {'no': [w for w in ways(3, 2) if w[0] == 'L'], 'tie': [w for w in ways(3, 2) if w[0] == 'R' and not ahead(w)],
           'good': [w for w in ways(3, 2) if ahead(w)]}
 FIVE = never(3, 3)
+FOUR_ONE = ways(4, 1)
 
 if __name__ == '__main__':
     assert {k: len(v) for k, v in GROUPS.items()} == {'no': 4, 'tie': 4, 'good': 2} and sorted(GROUPS['good']) == ['RRLRL', 'RRRLL']
@@ -50,6 +51,8 @@ if __name__ == '__main__':
         for b in range(a + 1):
             assert len(never(a, b)) == sum(map(ahead, ways(a + 1, b))) == Fraction(a - b + 1, a + 1) * comb(a + b, b)
             assert len(never(a, b)) == comb(a + b, b) - (comb(a + b, b - 1) if b else 0)
+    assert [ahead(w) for w in FOUR_ONE] == [False, False, True, True, True] and Fraction(4 - 1, 4 + 1) == Fraction(3, 5)
+    assert [n for n, lead in enumerate(leads(READING)) if n and lead == 0] == [6, 8]
     assert len(ways(6, 4)) == 210 and comb(9, 3) == 84 and sum(map(ahead, ways(6, 4))) == 42 == 210 - 84 - 84
     assert len(never(6, 4)) == 90 and Fraction(90, 210) == Fraction(3, 7)
     assert [len(never(n, n)) for n in range(1, 6)] == [1, 2, 5, 14, 42] and [comb(2 * n, n) for n in range(1, 6)] == [2, 6, 20, 70, 252]
