@@ -42,15 +42,17 @@ The way to the main result goes from the count in 13.5 to the three houses in 13
 | 13.6 | The limits work in one direction only | A map with few lines can always be drawn | Nine is less than twelve, and still it does not work |
 | 13.6 | Each map that cannot be drawn hides one of these two | There are endlessly many reasons | The theorem of Kuratowski, on trust |
 | 13.6 | Each map without crossings has an island with at most five bridges | In a large map each island can have many bridges | The average is less than six |
-| 13.7 | Take away an island with at most five bridges, paint the rest, and put it back: six colours are enough | One must see the whole map | The painter keeps one island in his pocket |
+| 13.7 | Take away an island with at most five bridges, paint the rest, and put it back: six colours are enough | One must see the whole map | Oliver keeps the islands as pebbles in his pocket |
 | 13.7 | A chain of two colours can be swapped, and the painting stays correct | A finished island can never change | Red and blue change places on a chain |
 | 13.7 | If one chain is closed, it is a fence, and the other chain cannot get through | One must try all swaps | Two chains would have to cross |
 | 13.7 | Five colours are enough for each map in the plane | The number grows with the map | The last island gets a colour |
 | 13.7 | Four colours are enough too. All known proofs use a computer | The proof for five gives four with a little more care | Two swaps at the same time can fail |
 | 13.7 | Countries with borders are the same problem | Colours of countries need another rule | A dot in each country |
-| 13.8 | In a colouring of the bridges two bridges at one landing have different colours | It is the same number as for the islands | A boy with fog in front of his nose follows the red bridge |
+| 13.8 | In a colouring of the bridges two bridges at one landing have different colours | It is the same number as for the islands | The postman in the fog follows the red bridge |
 | 13.8 | At least Δ colours are necessary, and Δ or Δ + 1 are enough | One needs almost twice as many | The theorem of Vizing, on trust |
 | 13.8 | A colour is a group of pairs that do not touch, so a day of races is a colour | A tournament is about strength | Eight teams, twenty-eight races |
-| 13.8 | A turning polygon gives a plan with n − 1 days for an even number of teams | One finds a plan by trying | Seven teams on a wheel and one in the middle |
+| 13.8 | A turning polygon gives a plan with n − 1 days for an even number of teams | One finds a plan by trying | Seven cups on the edge of a cake plate and the teapot in the middle |
 | 13.8 | With an odd number of teams one team rests each day, and n days are necessary | An odd number of teams needs fewer days | Five teams, ten races, two each day |
 | 13.8 | If the map has two sides, Δ colours are enough | The extra colour is always possible | Houses and wells again, on trust |
+
+The workshop has three experiments. The first is a play: the reader chooses an order of the islands in which the first free bucket opens four buckets, although two are enough. The second is a line that comes back to its start: its patches need two paints, and there are two more patches than crossings. The third builds the five regular solids from peas and toothpicks and paints the peas. The rule of 13.5 shows that there is no sixth solid.
