@@ -5,13 +5,9 @@ quote: "Đầu dây phía tôi chẳng có vấn đề gì. Chỉ có đầu bê
 by: "Oliver, từ dưới gầm kệ"
 ---
 
-Trong kho, chỉ có dây thừng là ở được hai nơi cùng một lúc. Đèn thì treo trên móc của đèn. Xô thì đứng đúng chỗ ta đã đặt xuống, thường là ngay giữa lối đi. Còn một sợi dây có thể vừa nằm ở kệ trên, vừa nằm ở kệ dưới, mà không thấy có gì sai trái.
+Trong kho, chẳng thứ gì khéo ở hai nơi cùng một lúc bằng dây thừng. Đèn thì treo trên móc của đèn. Xô thì đứng đúng chỗ ta đã đặt xuống, thường là ngay giữa lối đi. Còn một sợi dây có thể vừa nằm ở kệ trên, vừa nằm ở kệ dưới, mà không thấy có gì sai trái.
 
-Vẫn là Ngày đếm hai lần, ngày cuối tháng Mười, khi mọi thứ trong kho của sở cầu đều phải được đếm. Đèn đã xong. Bà Brennisk, người coi cầu, vốn phải gõ lên từng tấm ván rồi mới tin, cũng đã gõ vào hai cái kệ để dây và cho chúng đạt. Kệ trên có dây, kệ dưới cũng có dây. Riêng một sợi dài thì nằm trên cả hai: một đầu ở trên này, một đầu ở dưới kia, còn khúc giữa võng xuống, lười biếng.
-
-"Tạm để sợi ấy sang một bên," giáo sư Abel nói. "Ta làm chỗ dễ trước. Làm xong chỗ dễ, ta sẽ biết rõ hơn chỗ khó thì khó ở đâu."
-
-Thế là Alice đặt sợi dây dài lên bàn thợ.
+Vẫn là Ngày đếm hai lần, ngày cuối tháng Mười, khi mọi thứ trong kho của Sở Cầu được đếm một lượt, rồi lại đếm một lượt nữa. Đèn đã xong, giờ đến dây thừng. Dây nằm ở góc tối nhất, sợi ở kệ trên, sợi ở kệ dưới. Bà Brennisk, người coi cầu, chỉ tin những gì đã được bà gõ thử. Bà đã nện nắm tay lên cả hai cái kệ, rồi gật đầu cho qua.
 
 ## Trên bốn, dưới ba
 
@@ -25,19 +21,19 @@ Oliver đếm kệ trên, mỗi sợi dây một thẻ: $1$, $2$, $3$, $4$. Alic
 
 ![Hình 2. Alice cộng 4 vào mỗi thẻ của mình. Gộp hai kệ lại, mỗi số từ 1 đến 7 được dùng đúng một lần.](figs/02-vi.svg)
 
-Bây giờ mỗi sợi dây có một số, và các số chạy từ $1$ đến $7$. Đó là một lần đếm đúng cho tất cả các sợi dây, và cũng là lý do vì sao ta được phép cộng. Điều này gọi là **quy tắc cộng**. Nếu mỗi thứ nằm trong đúng một trong hai nhóm thì số tất cả các thứ bằng tổng hai số của hai nhóm. Gọi $U$ là tập hợp các sợi dây ở kệ trên, $D$ là tập hợp các sợi dây ở kệ dưới. Tập hợp gồm tất cả các sợi dây ấy viết là $U\cup D$. Dấu $\cup$ đọc là "hoặc", vì một sợi dây thuộc về đó nếu nằm ở kệ trên hoặc ở kệ dưới:
+Bây giờ mỗi sợi dây có một số, và các số chạy từ $1$ đến $7$. Đó là một lần đếm đúng cho tất cả các sợi dây, và cũng là lý do vì sao ta được phép cộng. Điều này gọi là **quy tắc cộng**. Nếu mỗi thứ nằm trong đúng một trong hai nhóm thì muốn biết có tất cả bao nhiêu thứ, chỉ cần cộng số của hai nhóm. Gọi $A$ là tập hợp các sợi dây ở kệ trên, $B$ là tập hợp các sợi dây ở kệ dưới. Tập hợp gồm tất cả các sợi dây ấy viết là $A\cup B$, đọc là "$A$ hợp $B$". Dấu $\cup$ nghĩa là "hoặc": một sợi dây thuộc về đó nếu nằm ở kệ trên hoặc ở kệ dưới.
 
-$$|U\cup D|=|U|+|D|=4+3=7$$
+$$|A\cup B|=|A|+|B|=4+3=7$$
 
-Quy tắc này có một điều kiện nhỏ, nằm trong ba chữ "đúng một nhóm". Hai nhóm không có thứ gì chung gọi là hai nhóm **rời nhau**. Oliver gật đầu với cái tên ấy như người ta gật đầu với một người lạ ngoài phố.
+Quy tắc này có một điều kiện nhỏ, nằm trong ba chữ "đúng một nhóm". Hai nhóm không có thứ gì chung gọi là hai nhóm **rời nhau**. Oliver chào cái tên ấy như chào một người lạ ngoài phố.
 
 ## Sợi dây biết kéo lại
 
-Rồi sợi dây dài trở về chỗ cũ, vắt qua cả hai kệ. Hai người đếm lại. Oliver thấy kệ trên có $5$ sợi. Alice thấy kệ dưới có $4$ sợi. "Chín," Oliver nói.
+Rồi mọi người nghỉ uống trà, và sau tuần trà là lần đếm thứ hai. Góc kho tối đến nỗi hai người phải lấy tay mà sờ từng sợi dây. Oliver thấy kệ trên có $5$ sợi. Alice thấy kệ dưới có $4$ sợi. "Chín," Oliver nói. "Hơn lúc nãy hai sợi." Ở Sở Cầu, dây mang đi mang về là chuyện thường, nên chẳng ai nghĩ ngợi gì thêm.
 
 "Tốt," bà Brennisk bảo. "Mang cả ra bàn thợ cho bà."
 
-Oliver mang bốn sợi đầu ra bàn, rồi quay lại lấy sợi thứ năm. Sợi ấy không chịu ra. Cậu kéo. Ở phía bên kia, Alice đang quỳ gối kéo sợi thứ tư của mình, và sợi ấy cũng không chịu ra. Hình như sợi dây còn biết kéo lại nữa, mà dây thừng thì chẳng mấy khi làm thế. Oliver bèn đạp một chân vào tường, Alice chống cả hai chân vào thanh gỗ dưới cùng, và hai người kéo hết sức mình. Bà Brennisk chỉ chấm cho cái kệ trên đạt ở mức dùng thường ngày. Cái kệ từ từ nghiêng đi rồi đổ, kéo theo mấy sợi dây cuối cùng, kéo theo cả Oliver, và một hộp hắc ín, may mà đậy kín.
+Oliver mang bốn sợi đầu ra bàn, rồi quay lại lấy sợi thứ năm. Sợi ấy không chịu ra. Cậu kéo. Ở phía bên kia, Alice đang quỳ gối kéo sợi thứ tư của mình, và sợi ấy cũng không chịu ra. Hình như sợi dây còn biết kéo lại nữa, mà dây thừng thì chẳng mấy khi làm thế. Oliver bèn đạp một chân vào tường, Alice chống cả hai chân vào thanh gỗ dưới cùng, và hai người kéo hết sức mình. Lúc gật đầu với cái kệ trên, bà Brennisk chỉ nghĩ đến việc dùng thường ngày thôi. Cái kệ từ từ nghiêng đi rồi đổ, kéo theo mấy sợi dây cuối cùng, kéo theo cả Oliver, và một hộp hắc ín, may mà đậy kín.
 
 ::: {.verse}
 **Sợi dây biết kéo lại**
@@ -45,7 +41,7 @@ Oliver mang bốn sợi đầu ra bàn, rồi quay lại lấy sợi thứ năm.
 | Cậu kéo từ phía trên,
 | Cô kéo từ phía dưới.
 | Hai đầu cùng ra sức,
-| Kéo mãi dây không tới.
+| Mà dây nào chịu tới.
 |
 | Rầm! Cái kệ đổ nghiêng,
 | Hai người nhìn ngơ ngác:
@@ -53,7 +49,7 @@ Oliver mang bốn sợi đầu ra bàn, rồi quay lại lấy sợi thứ năm.
 | Là một dây, không khác.
 :::
 
-Trên bàn thợ có tám sợi dây chứ không phải chín. Alice kẻ một cái bảng, ghi lại chuyện gì đã xảy ra với từng sợi.
+Trên bàn thợ chỉ có tám sợi dây. "À, sợi dài ấy mà," bà Brennisk nói. "Sáng nay bà mang ra cầu dùng. Lúc hai đứa uống trà, bà đã cất vào rồi." Bà đã gác một đầu lên kệ trên, một đầu lên kệ dưới, và chẳng bảo ai. Alice kẻ một cái bảng, ghi lại chuyện gì đã xảy ra với từng sợi.
 
 | Dây nằm ở đâu | Số dây | Được đếm ở kệ trên | Được đếm ở kệ dưới |
 |---|---:|---:|---:|
@@ -62,13 +58,13 @@ Trên bàn thợ có tám sợi dây chứ không phải chín. Alice kẻ một
 | Trên cả hai kệ | 1 | 1 | 1 |
 | **Tất cả** | **8** | **5** | **4** |
 
-Hai lần đếm ở hai kệ đều đúng. Có $5$ sợi nằm ở kệ trên và $4$ sợi nằm ở kệ dưới. Nhưng $5+4=9$ đã đếm sợi dây dài hai lần, mỗi kệ một lần, nên phải bớt đi một:
+Hai lần đếm ở hai kệ đều đúng. Có $5$ sợi nằm ở kệ trên và $4$ sợi nằm ở kệ dưới. Nhưng $5+4=9$ đã đếm sợi dây dài hai lần, mỗi kệ một lần. Đếm như thế gọi là **đếm trùng**, và phải bớt đi một:
 
 $$5+4-1=8$$
 
 ![Hình 3. Sợi dây dài nhận thẻ của cả hai kệ. Vì thế tổng của hai kệ thừa ra một.](figs/03-vi.svg)
 
-Nếu có năm sợi cùng vắt qua hai kệ thì sao? Khi ấy năm sợi bị đếm hai lần, và ta phải bớt đi $5$. Có nhiều hơn hai kệ thì câu chuyện dài hơn, phải bớt đi rồi lại trả về, và Chương 5 sẽ kể.
+Nếu có năm sợi cùng vắt qua hai kệ thì sao? Khi ấy năm sợi bị đếm trùng, và ta phải bớt đi $5$. Có nhiều hơn hai kệ thì câu chuyện dài hơn, phải bớt đi rồi lại trả về, và Chương 5 sẽ kể.
 
 Bà Brennisk có cách nhanh hơn. Bà dựng lại kệ, đóng thêm một cái thứ ba ở dưới hai cái kia, và dành cái ấy cho sợi dây dài. Bây giờ mỗi sợi dây nằm trên đúng một kệ: $4+3+1=8$. Với ba kệ, quy tắc cộng không cần lý do nào mới. Cứ coi hai kệ đầu là một kệ lớn có $7$ sợi, rồi cộng thêm kệ thứ ba. Bốn kệ hay bốn mươi kệ thì cũng chỉ làm lại việc ấy.
 
@@ -83,12 +79,12 @@ Nhưng giờ họ đã biết phải làm gì. Cần có những cái kệ, và 
 | Số ô trên một cạnh | Hình vuông có thể nằm ở đâu | Số hình |
 |---|---|---:|
 | 1 | Mỗi ô kính là một hình | 9 |
-| 2 | Ô trên cùng bên trái của hình ở hai hàng đầu và hai cột đầu | 4 |
+| 2 | Ở trên hoặc ở dưới, và mỗi chỗ ấy lại ở bên trái hoặc bên phải | 4 |
 | 3 | Chỉ có cả cửa sổ | 1 |
 
-![Hình 4. Mỗi kích thước một hình vuông. Một hình vuông chỉ có một kích thước, nên ba nhóm rời nhau.](figs/04-vi.svg)
+![Hình 4. Một trong chín hình vuông nhỏ, đủ bốn hình rộng 2 ô, và cả cửa sổ. Một hình vuông chỉ có một kích thước, nên ba nhóm rời nhau.](figs/04-vi.svg)
 
-Không hình vuông nào có hai kích thước, nên không có gì bị đếm hai lần. Số ô trên một cạnh chỉ có thể là $1$, $2$ hoặc $3$, nên cũng không bỏ sót gì. Vậy có $9+4+1=14$ hình, và bà Brennisk băng qua sân đi lấy bánh.
+Không hình vuông nào có hai kích thước, nên không có gì bị đếm trùng. Số ô trên một cạnh chỉ có thể là $1$, $2$ hoặc $3$, nên cũng không bỏ sót gì. Vậy có $9+4+1=14$ hình, và bà Brennisk băng qua sân đi lấy bánh.
 
 Bà quay về tay trắng. "Ông ấy bảo hai mươi," bà nói.
 
@@ -96,9 +92,11 @@ Bà quay về tay trắng. "Ông ấy bảo hai mươi," bà nói.
 
 ![Hình 5. Những hình vuông nằm nghiêng trên mười sáu cái đinh. Khung 2 nhân 2 ô chứa một hình, khung 3 nhân 3 ô chứa hai hình.](figs/05-vi.svg)
 
-Cả một cái kệ đã bị bỏ quên. Trên kệ ấy có bao nhiêu hình? Quanh mỗi hình vuông nghiêng, hãy vẽ một khung đứng thẳng, sao cho mỗi cạnh của khung chạm vào một góc của hình. Trong khung rộng hai ô, các góc chỉ có thể nằm ở chính giữa cạnh khung, nên có một hình. Trong khung rộng ba ô, mỗi góc có thể cách đầu cạnh khung một đinh hoặc hai đinh, luôn tính theo cùng một chiều quanh khung, nên có hai hình. Trong khung rộng một ô thì giữa hai đầu cạnh không có đinh nào. Có $4$ khung rộng hai ô và $1$ khung rộng ba ô. Vậy có $4\cdot1+1\cdot2=6$ hình vuông nghiêng, và $14+6=20$.
+Cả một cái kệ đã bị bỏ quên. Trên kệ ấy có bao nhiêu hình? Hãy nhìn Hình 5. Quanh mỗi hình vuông nghiêng có một cái khung đứng thẳng, và ở bốn góc khung có bốn hình tam giác. Bốn hình ấy là một hình tam giác duy nhất, mỗi lần quay đi một phần tư vòng. Vậy nếu đi một vòng quanh khung thì cạnh nào cũng bị chia thành hai đoạn như nhau, theo cùng một thứ tự.
 
-Con số $14$ của Alice là số đúng của những hình vuông ghép từ các ô kính nguyên. Ông thợ kính thì hỏi những hình vuông có góc nằm trên đinh. Trước khi cộng, phải kiểm tra hai điều: có thứ gì nằm trên hai kệ không, và có cái kệ nào ta chưa nhìn thấy không?
+Trong khung rộng hai ô, hai đoạn chỉ có thể là $1$ và $1$. Vậy có một hình. Trong khung rộng ba ô, có thể là $1$ trước $2$ sau, hoặc $2$ trước $1$ sau. Vậy có hai hình. Khung rộng một ô thì giữa cạnh không có cái đinh nào, nên không chứa hình nào. Có $4$ khung rộng hai ô và $1$ khung rộng ba ô. Vậy có $4\cdot1+1\cdot2=6$ hình vuông nghiêng, và $14+6=20$.
+
+Con số $14$ của Alice đúng cho những hình vuông ghép từ các ô kính nguyên, còn con số $20$ của ông thợ kính đúng cho những hình vuông có góc nằm trên đinh. Trước khi cộng, phải kiểm tra hai điều: có thứ gì nằm trên hai kệ không, và có cái kệ nào ta chưa nhìn thấy không?
 
 ## Những cái ròng rọc khô
 
@@ -114,19 +112,19 @@ $$100-20=80$$
 
 ## Con đường đã đi
 
-![Hình 7. Trước khi cộng, hãy hỏi có gì bị đếm hai lần không và có gì còn thiếu không.](figs/07-vi.svg)
+![Hình 7. Trước khi cộng, hãy hỏi có gì bị đếm trùng không và có gì còn thiếu không.](figs/07-vi.svg)
 
 Oliver ghi các con số vào tờ khai: $8$ sợi dây, $80$ ròng rọc khô, và $20$ hình vuông, dù chẳng ai hỏi. Còn Alice viết mấy dòng khác lên thành chiếc thùng rỗng:
 
 ::: {.verse}
 **Trước khi cộng**
 
-| Mỗi dây nằm một kệ thôi,
-| Cộng hai kệ lại, xong rồi chẳng sai.
-| Dây nào nằm vắt cả hai,
-| Nhớ trừ đi một cho ai khỏi lầm.
-| Kệ nào khuất, chớ quên thăm:
-| Hình vuông còn sáu, âm thầm đứng nghiêng.
+| Mỗi dây một kệ, rõ ràng,
+| Cộng hai kệ lại, dễ dàng biết bao.
+| Dây nằm hai kệ thì sao?
+| Đếm trùng một lượt, trừ vào là xong.
+| Kệ nào khuất bóng, nhớ trông:
+| Sáu hình vuông đứng ở trong, nghiêng nghiêng.
 :::
 
 Đến trưa thì có tiếng gõ ở cửa. Hóa ra chỉ là mưa, đến xem mái nhà có kín không. Nồi súp ở bên kia sân. Cạnh cửa treo ba chiếc áo khoác, phía trên là bốn chiếc mũ. "Ba với bốn," Oliver nói, vì sáng nay cậu đã học được rất nhiều về phép cộng. "Vậy có bảy cách ăn mặc để đi mưa." Có đúng thế không?
@@ -139,18 +137,18 @@ Oliver ghi các con số vào tờ khai: $8$ sợi dây, $80$ ròng rọc khô, 
 >
 > Nếu trong các tập hợp hữu hạn $A_1,A_2,\dots,A_k$ không có hai tập hợp nào có phần tử chung thì số phần tử của tất cả gộp lại là $|A_1|+|A_2|+\dots+|A_k|$.
 >
-> **Phần còn lại.** Nếu mọi phần tử của $A$ đều thuộc tập hợp hữu hạn $S$ thì số phần tử của $S$ không thuộc $A$ là $|S|-|A|$.
+> **Phần còn lại**, cũng gọi là **phần bù**. Nếu mọi phần tử của $A$ đều thuộc tập hợp hữu hạn $S$ thì số phần tử của $S$ không thuộc $A$ là $|S|-|A|$.
 >
 > **Khi hai tập hợp có phần chung:** $|A\cup B|=|A|+|B|-|A\cap B|$.
 
-Cách đọc các ký hiệu: $\cup$ đọc là "hoặc", $\cap$ đọc là "và". $\varnothing$ là tập hợp rỗng, còn $|A|$ là số phần tử của $A$. Các số nhỏ trong $A_1$, $A_2$ chỉ để đặt tên cho từng tập hợp. Công thức cuối cùng suy ra từ quy tắc cộng. Các phần tử chỉ thuộc $A$, chỉ thuộc $B$ và thuộc cả hai là ba nhóm rời nhau, mà $|A|+|B|$ đếm nhóm thứ ba hai lần. Trong xác suất, chữ **hoặc** cũng có nghĩa ấy: "cái này hoặc cái kia hoặc cả hai".
+Cách đọc các ký hiệu: $A\cup B$ đọc là "$A$ hợp $B$", và $\cup$ nghĩa là "hoặc". $A\cap B$ đọc là "$A$ giao $B$", và $\cap$ nghĩa là "và". $\varnothing$ là tập hợp rỗng, còn $|A|$ là số phần tử của $A$. Các số nhỏ trong $A_1$, $A_2$ chỉ để đặt tên cho từng tập hợp. Công thức cuối cùng suy ra từ quy tắc cộng. Các phần tử chỉ thuộc $A$, chỉ thuộc $B$ và thuộc cả hai là ba nhóm rời nhau, mà trong $|A|+|B|$ thì nhóm thứ ba bị đếm trùng. Trong xác suất, chữ **hoặc** cũng có nghĩa ấy: "cái này hoặc cái kia hoặc cả hai".
 
 ## Sổ tay của Alice
 
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | Quy tắc cộng | Thẻ của Alice bắt đầu sau thẻ của Oliver | Cộng những nhóm không có gì chung |
-| Đếm hai lần | Sợi dây biết kéo lại | Bớt đi phần chung của hai nhóm |
+| Đếm trùng | Sợi dây biết kéo lại | Bớt đi phần chung của hai nhóm |
 | Đếm theo từng trường hợp | Mỗi cỡ hình vuông một kệ | Chia một việc đếm khó thành nhiều việc dễ |
 | Trường hợp bị quên | Hình vuông đứng bằng một góc | Hỏi xem đã đủ trường hợp chưa |
 | Phần còn lại | Những cái ròng rọc khô | Đếm phần kia rồi trừ đi |
@@ -159,14 +157,14 @@ Cách đọc các ký hiệu: $\cup$ đọc là "hoặc", $\cap$ đọc là "và
 
 1. Trong các số từ $1$ đến $999$, có bao nhiêu số chỉ viết bằng một chữ số, như $7$, $44$ hay $222$?
 2. Một cửa sổ chỉ có hai hàng, mỗi hàng hai ô kính. Alice tìm được bao nhiêu hình vuông, và ông thợ kính tìm được bao nhiêu?
-3. Sở cầu có $30$ người thợ. $18$ người có búa, $15$ người có cưa, và $7$ người có cả hai. Bao nhiêu người không có thứ nào?
+3. Sở Cầu có $30$ người thợ. $18$ người có búa, $15$ người có cưa, và $7$ người có cả hai. Bao nhiêu người không có thứ nào?
 
 ::: {.answers}
-**Lời giải.** 1. Xếp các số ấy theo độ dài. Mỗi độ dài cho $9$ số, mỗi chữ số từ $1$ đến $9$ một số, và không số nào có hai độ dài. Vậy có $9+9+9=27$ số. 2. Alice tìm được $4+1=5$ hình. Ông thợ kính có $9$ cái đinh và tìm thêm được một hình, có bốn góc nằm ở giữa bốn cạnh, nên ông có $6$. 3. Tổng $18+15=33$ đếm bảy người có cả hai thứ hai lần. Vậy $33-7=26$ người có ít nhất một thứ, và $30-26=4$ người không có thứ nào.
+**Lời giải.** 1. Xếp các số ấy theo độ dài. Mỗi độ dài cho $9$ số, mỗi chữ số từ $1$ đến $9$ một số, và không số nào có hai độ dài. Vậy có $9+9+9=27$ số. 2. Alice tìm được $4+1=5$ hình. Ông thợ kính có $9$ cái đinh và tìm thêm được một hình, có bốn góc nằm ở giữa bốn cạnh, nên ông có $6$. 3. Trong tổng $18+15=33$, bảy người có cả búa lẫn cưa bị đếm trùng. Vậy $33-7=26$ người có ít nhất một thứ, và $30-26=4$ người không có thứ nào.
 :::
 
 ## Ghi chú lịch sử
 
-**Những người có hai ngôi nhà.** Khi tổng điều tra dân số, một nước cố gắng đếm mỗi người đúng một lần. Một bài phân tích về cuộc tổng điều tra năm 2020 của Hoa Kỳ cho biết vì sao việc ấy có thể hỏng. Nhóm từ $50$ tuổi trở lên bị đếm dư, và theo bài viết, một số người lớn tuổi có thể đã được đếm hai lần, vì họ có thêm một ngôi nhà nữa, chẳng hạn nhà nghỉ mát, và được đếm ở cả hai nơi. Sinh viên có thể vừa được đếm ở ký túc xá, vừa được đếm ở nhà. Lại có những người bị bỏ sót. Vậy là trong cùng một cuộc điều tra có người được đếm hai lần và có người không được đếm lần nào, và trong con số tổng, hai cái sai che lấp cho nhau.
+**Những người có hai ngôi nhà.** Khi tổng điều tra dân số, một nước cố gắng đếm mỗi người đúng một lần. Một bài phân tích về cuộc tổng điều tra năm 2020 của Hoa Kỳ cho biết vì sao việc ấy có thể hỏng. Nhóm từ $50$ tuổi trở lên bị đếm dư, và theo bài viết, một số người lớn tuổi có thể đã được đếm hai lần, vì họ có thêm một ngôi nhà nữa, chẳng hạn nhà nghỉ mát, và được đếm ở cả hai nơi. Sinh viên có thể vừa được đếm ở ký túc xá, vừa được đếm ở nhà. Lại có những người bị bỏ sót. Vậy là trong cùng một cuộc điều tra có người được đếm hai lần và có người không được đếm lần nào, và trong con số tổng, hai cái sai che bớt cho nhau.
 
 *Nguồn: Population Reference Bureau, "How Accurate Was the 2020 Census, and Why Should You Care?"*

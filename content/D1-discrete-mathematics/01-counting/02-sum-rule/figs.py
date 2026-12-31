@@ -13,7 +13,7 @@ TEXT = {
         titles=['An upper shelf with four coils of rope, numbers 1 to 4, and a lower shelf with three, numbers 1 to 3',
                 'Four tickets of Oliver and three tickets of Alice. Hers change from 1, 2, 3 to 5, 6, 7',
                 'The two shelves with a long rope that lies on both. It has the ticket 5 from above and the ticket 4 from below',
-                'Three windows with nine panes. A square of one, of four and of nine panes is coloured',
+                'Six windows with nine panes. In the first one pane is coloured, in the next four the squares of two by two panes, in the last all nine panes',
                 'Two boxes on nails. The box of two by two panes has one tilted square, and the box of three by three has two',
                 'Ten rows of ten pulleys. In columns 5 and 10 they are coloured',
                 'Five steps: two groups, add, look for what is counted twice, look for what is missing, the rest']),
@@ -21,15 +21,15 @@ TEXT = {
         up='kệ trên', down='kệ dưới', oliver='Oliver', alice='Alice', plus='+ 4', long='sợi dây dài', sum='5 + 4 = 9', true='nhưng chỉ có 8 sợi',
         size=['rộng 1 ô: 9 hình', 'rộng 2 ô: 4 hình', 'rộng 3 ô: 1 hình'], box=['khung rộng 2 ô: 1 hình', 'khung rộng 3 ô: 2 hình'],
         dry='80 cái khô', oil='20 cái có dầu',
-        road=[('Hai nhóm', 'không có gì chung'), ('Cộng', 'thẻ nối tiếp nhau'), ('Đếm hai lần?', 'bớt phần chung'),
+        road=[('Hai nhóm', 'không có gì chung'), ('Cộng', 'thẻ nối tiếp nhau'), ('Đếm trùng?', 'bớt phần chung'),
               ('Còn thiếu gì?', 'tìm thêm một kệ'), ('Phần còn lại', 'tất cả trừ phần kia')],
         titles=['Kệ trên có bốn cuộn dây mang số 1 đến 4, kệ dưới có ba cuộn mang số 1 đến 3',
                 'Bốn thẻ của Oliver và ba thẻ của Alice. Thẻ của Alice đổi từ 1, 2, 3 thành 5, 6, 7',
                 'Hai kệ và một sợi dây dài nằm trên cả hai. Sợi dây có thẻ 5 của kệ trên và thẻ 4 của kệ dưới',
-                'Ba cửa sổ chín ô kính. Lần lượt tô màu một hình vuông một ô, bốn ô và chín ô',
+                'Sáu cửa sổ chín ô kính. Cửa đầu tô một ô, bốn cửa tiếp theo tô các hình vuông hai nhân hai ô, cửa cuối tô cả chín ô',
                 'Hai khung đinh. Khung hai nhân hai ô có một hình vuông nghiêng, khung ba nhân ba ô có hai hình',
                 'Mười hàng, mỗi hàng mười cái ròng rọc. Cột 5 và cột 10 được tô màu',
-                'Năm bước: hai nhóm, cộng, tìm phần đếm hai lần, tìm phần còn thiếu, phần còn lại']),
+                'Năm bước: hai nhóm, cộng, tìm phần đếm trùng, tìm phần còn thiếu, phần còn lại']),
 }
 
 
@@ -64,8 +64,8 @@ def shelves(t, long):
         s.path(points, stroke=HEMP, width=10, extra='stroke-linecap="round"')
         ticket(s, 530, 112, str(UPPER + 1), BLUE)
         ticket(s, 510, 242, str(LOWER + 1), ORANGE)
-        s.text(450, 24, t['long'], at='start', bold=True)
-        s.arrow(510, 34, 548, 78, INK, 1.8)
+        s.text(590, 40, t['long'], at='start', bold=True)
+        s.arrow(618, 48, 584, 82, INK, 1.8)
         s.text(200, 24, f"{t['sum']}, {t['true']}", at='start', bold=True)
     return s
 
@@ -100,12 +100,13 @@ def window(s, x, y, n, cell, nails=False):
 
 
 def sizes(t):
-    s, cell = Sheet(700, 230), 54
-    for k, words in enumerate(t['size'], 1):
-        x = 40 + (k - 1) * 229
-        window(s, x, 18, PANES, cell)
-        s.rect(x, 18, k * cell, k * cell, ORANGE, ORANGE, 4, opacity=.28)
-        s.text(x + 1.5 * cell, 212, words, bold=True)
+    s, cell = Sheet(700, 170), 31
+    left = lambda n: 20 + n * 110 + (n > 0) * 9 + (n > 4) * 9
+    for n, (k, i, j) in enumerate(((1, 0, 0), (2, 0, 0), (2, 0, 1), (2, 1, 0), (2, 1, 1), (3, 0, 0))):
+        window(s, left(n), 18, PANES, cell)
+        s.rect(left(n) + j * cell, 18 + i * cell, k * cell, k * cell, ORANGE, ORANGE, 4, opacity=.28)
+    for (a, b), words in zip(((0, 0), (1, 4), (5, 5)), t['size'], strict=True):
+        s.text((left(a) + left(b) + 3 * cell) / 2, 146, words, bold=True, size=15)
     return s
 
 

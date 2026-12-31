@@ -5,13 +5,9 @@ quote: "My side of the rope is perfectly all right. It is the other side that is
 by: "Oliver, from under the lower shelf"
 ---
 
-A rope is the only thing in a store that can be in two places at once. A lamp hangs on its hook, and a bucket stands where you left it, usually in the way. But a rope can lie on a shelf and at the same time lie on the shelf below, and it sees nothing wrong in that.
+Of all the things in a store, a rope is the best at being in two places at once. A lamp hangs on its hook, and a bucket stands where you left it, usually in the way. But a rope can lie on a shelf and at the same time lie on the shelf below, and it sees nothing wrong in that.
 
-It was still the Day of the Two Counts, the last day of October, when everything in the store of the bridge office must be counted. The lamps were done. Brennisk, the bridge master, who knocks on each plank before she trusts it, had also knocked on both rope shelves, and they had passed. There were ropes on the upper shelf and ropes on the lower one. One long rope lay on both, with one end up here, the other end down there, and its middle hanging between them in a lazy bow.
-
-"Put that one aside for a moment," said Professor Abel. "First we shall do the easy thing. After that, we shall know better what is hard about the hard one."
-
-So Alice laid the long rope on the bench.
+It was still the Day of the Two Counts, the last day of October, when everything in the store of the bridge office is counted, and then counted again. The lamps were done. The ropes came next. They lay in the darkest corner, some on an upper shelf and some on a lower one. Brennisk, the bridge master, had already knocked on both shelves with her fist, because she trusts nothing that has not been knocked on, and she had nodded.
 
 ## Four above, three below
 
@@ -25,19 +21,19 @@ To count things means to give each of them a number, starting with $1$, with no 
 
 ![Figure 2. Alice adds 4 to each of her tickets. Together the two shelves now use each number from 1 to 7 once.](figs/02-en.svg)
 
-Now each rope has one number and the numbers run from $1$ to $7$. This is a correct count of all the ropes together, and it is the reason why one may add. It is called the **sum rule**. If each thing lies in exactly one of two groups, the number of all things is the sum of the two numbers. Let $U$ be the set of the ropes above and $D$ the set of the ropes below. The set of all of them together is written $U\cup D$, and the sign $\cup$ is read "or", because a rope belongs to it if it lies above or below:
+Now each rope has one number and the numbers run from $1$ to $7$. This is a correct count of all the ropes together, and it is the reason why one may add. It is called the **sum rule**. If each thing lies in exactly one of two groups, the number of all things is the sum of the two numbers. Let $A$ be the set of the ropes above and $B$ the set of the ropes below. The set of all of them together is written $A\cup B$. It is read "$A$ union $B$", and the sign $\cup$ means "or": a rope belongs to it if it lies above or below.
 
-$$|U\cup D|=|U|+|D|=4+3=7$$
+$$|A\cup B|=|A|+|B|=4+3=7$$
 
 There is a small condition in this rule. It says "in exactly one". Two groups that have no thing in common are called **disjoint**, and Oliver nodded at the word as one nods at a stranger in the street.
 
 ## The rope that pulled back
 
-Then the long rope went back to its old place, over both shelves. Each of them counted once more. Oliver found $5$ ropes above. Alice found $4$ below. "Nine," said Oliver.
+Then there was tea, and after the tea came the second count. It was so dark in the corner that they felt for the ropes with their hands. Oliver found $5$ ropes above. Alice found $4$ below. "Nine," said Oliver. "Two more than before." Ropes come and go in a bridge office, and neither of them thought about it any longer.
 
 "Good," said Brennisk. "I want them all on the bench. Fetch them."
 
-Oliver took his first four ropes to the bench and went back for the fifth. It would not come. He pulled. At the other end of the shelves, on her knees, Alice was pulling at her fourth rope, and it would not come either. It even seemed to pull back, which is not usual in a rope. So Oliver put a foot against the wall and Alice put both of hers against the lowest beam, and they pulled as hard as they could. The upper shelf had passed its examination by Brennisk only for ordinary use. It tipped over slowly, and it brought the last of the ropes down with it, and Oliver, and a tin of tar that was fortunately shut.
+Oliver took his first four ropes to the bench and went back for the fifth. It would not come. He pulled. At the other end of the shelves, on her knees, Alice was pulling at her fourth rope, and it would not come either. It even seemed to pull back, which is not usual in a rope. So Oliver put a foot against the wall and Alice put both of hers against the lowest beam, and they pulled as hard as they could. When Brennisk had nodded at the upper shelf, she had been thinking of ordinary use. It tipped over slowly, and it brought the last of the ropes down with it, and Oliver, and a tin of tar that was fortunately shut.
 
 ::: {.verse}
 **The Rope That Pulled Back**
@@ -53,7 +49,7 @@ Oliver took his first four ropes to the bench and went back for the fifth. It wo
 |     And brought one rope, not two, to light.
 :::
 
-On the bench there were eight ropes and not nine. Alice made a table of what had happened to each of them.
+On the bench there were eight ropes and not nine. "Oh, the long one," said Brennisk. "I had it out on the bridge this morning. I put it back while you were at your tea." She had laid one end on the upper shelf and the other end on the lower one, and told nobody. Alice made a table of what had happened to each of them.
 
 | Where the ropes lie | Ropes | Counted above | Counted below |
 |---|---:|---:|---:|
@@ -83,10 +79,10 @@ But now they knew what to do. They needed shelves, and each square had to lie on
 | Panes along one side | How the square can lie | Squares |
 |---|---|---:|
 | 1 | Each pane is one | 9 |
-| 2 | Its upper left pane is in the first two rows and in the first two columns | 4 |
+| 2 | At the top or at the bottom, and there on the left or on the right | 4 |
 | 3 | Only the whole window | 1 |
 
-![Figure 4. One square of each size. A square has only one size, so the three groups are disjoint.](figs/04-en.svg)
+![Figure 4. One of the nine small squares, all four squares of size 2, and the whole window. A square has only one size, so the three groups are disjoint.](figs/04-en.svg)
 
 A square cannot have two sizes, so nothing is counted twice. And the panes along one side can only be $1$, $2$ or $3$, so nothing is left out. That makes $9+4+1=14$, and Brennisk went across the yard to collect her pie.
 
@@ -96,9 +92,11 @@ The glazier had not looked at the panes. He had looked at the lead between them,
 
 ![Figure 5. Tilted squares on the sixteen nails. A box of 2 by 2 panes holds one of them, and the box of 3 by 3 panes holds two.](figs/05-en.svg)
 
-Here a whole shelf had been forgotten. How many squares lie on it? Draw an upright box around a tilted square, so that each side of the box touches one corner. In a box two panes wide, the corners can only be at the middles of the sides, and that makes one square. In the box three panes wide, each corner can be one nail or two nails from the end of its side, always counted in the same direction around the box, and that makes two squares. In a box one pane wide there is no nail between the ends. There are $4$ boxes of width two and $1$ of width three. So there are $4\cdot1+1\cdot2=6$ tilted squares, and $14+6=20$.
+Here a whole shelf had been forgotten. How many squares lie on it? Look at Figure 5. Around each tilted square there is an upright box, and in the corners of the box there are four triangles. They are four copies of one triangle, each turned by a quarter turn. So if you walk around the box, each side is cut into the same two pieces, in the same order.
 
-Alice's $14$ was the correct number of squares made of whole panes. The glazier had asked about squares with corners on nails. With a sum one must check two things: does anything lie on two shelves, and is there a shelf that one has not seen?
+In a box two panes wide, the pieces can only be $1$ and $1$. That is one square. In the box three panes wide, they can be first $1$ and then $2$, or first $2$ and then $1$. That is two squares. A box one pane wide has no nail inside its sides, so it holds none. There are $4$ boxes of width two and $1$ of width three. So there are $4\cdot1+1\cdot2=6$ tilted squares, and $14+6=20$.
+
+Alice's $14$ was correct for squares made of whole panes, and the glazier's $20$ is correct for squares with corners on nails. Before you add, you must check two things: does anything lie on two shelves, and is there a shelf that one has not seen?
 
 ## The dry pulleys
 
@@ -123,8 +121,8 @@ Oliver wrote the numbers into the form: $8$ ropes, $80$ dry pulleys, and, althou
 
 | One shelf for each, and none on two:
 | Then add the shelves, for that will do.
-| If one rope lies on both, then mind,
-| Take one away from what you find.
+| A rope on both gets counted twice.
+| Subtract it once: that is the price.
 | And ask, before you close the book,
 | If there's a shelf where none would look.
 | Six squares were standing on one toe,
@@ -145,7 +143,7 @@ At noon there was a knock at the door. It was only the rain, which had come to s
 >
 > **If the two sets overlap:** $|A\cup B|=|A|+|B|-|A\cap B|$.
 
-How to read the signs: $\cup$ is read "or" and $\cap$ is read "and". $\varnothing$ is the empty set, and $|A|$ is the number of elements of $A$. The small numbers in $A_1$, $A_2$ and so on only give each set a name. The last formula comes from the sum rule. The elements that are only in $A$, only in $B$ and in both are three disjoint groups, and $|A|+|B|$ counts the third group twice. In probability the word **or** has the same meaning: "one or the other or both".
+How to read the signs: $A\cup B$ is read "$A$ union $B$", and $\cup$ means "or". $A\cap B$ is read "$A$ intersection $B$", and $\cap$ means "and". $\varnothing$ is the empty set, and $|A|$ is the number of elements of $A$. The small numbers in $A_1$, $A_2$ and so on only give each set a name. The last formula comes from the sum rule. The elements that are only in $A$, only in $B$ and in both are three disjoint groups, and $|A|+|B|$ counts the third group twice. In probability the word **or** has the same meaning: "one or the other or both".
 
 ## Alice's notebook
 
@@ -169,6 +167,6 @@ How to read the signs: $\cup$ is read "or" and $\cap$ is read "and". $\varnothin
 
 ## History notes
 
-**People with two homes.** In a census a country tries to count each person once. A report on the 2020 census of the United States explains how this can fail. Too many people of $50$ years and older were counted, and the report says that some older adults may have been counted twice, because they had more than one home, such as a holiday house, and were counted in both places. Students could be counted both in their college rooms and at home. Other people were missed. So the same census can have people who are counted twice and people who are not counted at all, and in the total the two mistakes hide each other.
+**People with two homes.** In a census a country tries to count each person once. A report on the 2020 census of the United States explains how this can fail. Too many people of $50$ years and older were counted, and the report says that some older adults may have been counted twice, because they had more than one home, such as a holiday house, and were counted in both places. Students could be counted both in their college rooms and at home. Other people were missed. So the same census can have people who are counted twice and people who are not counted at all, and in the total the two mistakes partly hide each other.
 
 *Source: Population Reference Bureau, "How Accurate Was the 2020 Census, and Why Should You Care?"*
