@@ -1,204 +1,175 @@
 ---
-title: Taxi màu vàng, có lẽ thế
+title: Một chiếc taxi vàng, có lẽ thế
+form: 2
+quote: "Tôi có bảo là tôi đúng đâu. Tôi bảo là tôi chắc."
+by: "Bác làm bánh, nhân chứng, thưa với ông quan tòa"
 ---
 
-::: sofar
-**Chuyện đã qua.** Tối qua, năm phút trước tiếng cồng, một chiếc taxi đã tông vào cây đèn của khách sạn. Nếu *có lẽ* đó là xe vàng thì mọi taxi vàng đều mất giấy phép, mà xe vàng nào cũng là của bà Corlod. Đèn của chiếc xe ấy tròn, và xe ở ngoài đường. Thế là trong bảy mươi hai chiếc còn lại ba mươi, năm chiếc vàng và hai mươi lăm chiếc xanh, và Alice đã ghi vào giấy một phần sáu. Nhưng bây giờ có một nhân chứng. Từ cửa sổ, ông ấy thấy một thứ màu vàng, và năm lần thì ông ấy đúng bốn.
+Luống hoa trước cửa tòa vốn có bốn mươi mốt bông tulip, sau đêm qua còn ba mươi tám. Một vệt bánh xe chạy ngang luống hoa. Ông quan tòa việc nhỏ sáng nào cũng đếm tulip, nên ông lập hồ sơ ngay. Hình phạt thì đã định sẵn, như mọi thứ ở thị trấn này: hãng nào có xe cán hoa thì phải rửa hết bát đĩa sau bữa trưa mùa hè của tòa.
+
+Mà lại có nhân chứng. Lúc ấy bác làm bánh đứng ở góc phố, giữa sương dày, và thấy một chiếc taxi quay đầu trên luống hoa. "Xe vàng," bác nói, "tôi chắc chắn." Ông quan tòa xử lâu năm, biết rằng ai nói chắc chắn thì phải đem đo. Vậy là suốt một tuần ông thử bác, vẫn góc phố ấy, vẫn sương ấy, rồi so lời bác với cuốn sổ. Cứ năm xe vàng thì bác gọi đúng bốn xe là vàng, cứ năm xe xanh thì bác gọi đúng bốn xe là xanh. Xe màu nào cũng vậy, năm lần bác đúng bốn.
+
+Năm lần đúng bốn, Oliver nghĩ, thế thì xác suất xe vàng là $\frac45$. Cậu đã cầm bút viết giấy phạt gửi hãng Vàng. Có lẽ bạn cũng sẽ làm như cậu. Ông giám đốc hãng Vàng đã xắn tay áo lên rồi.
+
+## Một trăm buổi tối
+
+Alice hỏi: nếu xe màu xanh thì bác làm bánh có hay gọi là vàng không? "Năm lần có một lần," ông quan tòa đáp, "ta vừa nói xong." Vâng, Alice nói, nhưng xe xanh thì có bao nhiêu chiếc?
+
+Có chín mươi chiếc. Cả thị trấn có 100 taxi, 10 vàng và 90 xanh. Như ở truyện trước, ta giả thiết rằng xe nào cũng có khả năng chạy qua như nhau. Bây giờ hãy tưởng tượng buổi tối ấy diễn ra một trăm lần, mỗi lần một chiếc xe khác chạy qua. Bác làm bánh đứng ở góc phố và gọi màu.
+
+| Chiếc xe | Số xe | Bác nói vàng | Bác nói xanh |
+|---|---:|---:|---:|
+| Vàng | 10 | 8 | 2 |
+| Xanh | 90 | 18 | 72 |
+| Tất cả | 100 | 26 | 74 |
+
+Trong mười xe vàng, bác nhận ra bốn phần năm, tức là $8$ xe. Trong chín mươi xe xanh, bác gọi nhầm một phần năm thành vàng, tức là $18$ xe.
+
+![Hình 1. Một trăm buổi tối. Xe đóng khung màu cam là xe mà bác làm bánh gọi là vàng.](figs/01-vi.svg)
+
+Ta biết bác đã nói vàng. Vậy cây thước gạch hết những tối bác nói xanh, còn lại $26$ tối. Trong đó $8$ tối xe vàng thật, $18$ tối xe màu xanh. Biết rằng bác làm bánh nói vàng, xác suất để chiếc xe màu vàng là
+
+$$\frac8{26}=\frac4{13}\approx0{,}31.$$
+
+Nghĩa là nhiều khả năng hơn, đó vẫn là một chiếc xe xanh.
+
+![Hình 2. 26 tối mà bác nói vàng, và chiếc xe đã chạy qua trong mỗi tối.](figs/02-vi.svg)
+
+## Bốn phần năm đi đâu mất?
+
+Bác làm bánh nhìn kém đi chăng? Không. Trong một trăm tối, bác đúng $8+72=80$ tối, y như ông quan tòa đã đo. Có điều hai câu trả lời của bác không đáng tin như nhau. Khi nói xanh, bác đúng $72$ lần trên $74$. Khi nói vàng, bác đúng $8$ lần trên $26$. Xe vàng ở đây hiếm, nên bác có ít dịp gọi đúng. Xe xanh thì nhiều, nên bác có nhiều dịp gọi nhầm.
+
+Oliver đã đọc ngược một con số, như với tấm áp phích ở truyện trước. Số $\frac45$ là xác suất bác nói vàng, biết rằng xe màu vàng. Điều ông quan tòa cần là xác suất xe màu vàng, biết rằng bác nói vàng.
+
+::: {.verse}
+**Tiếng gọi ở góc phố**
+
+| Mười xe vàng đi trước,
+| Gọi trúng tám, trượt hai.
+| Chín mươi xanh theo bước,
+| Mười tám xe gọi sai.
+|
+| Bác có nhầm cũng ít,
+| Năm xe mới một xe.
+| Nhưng đám xanh đông nghịt,
+| “Xe vàng!” vang vỉa hè.
 :::
 
-Tòa việc nhỏ họp trong một căn phòng ngày xưa là phòng tắm. Gạch men vẫn còn nguyên trên tường. Bà thẩm phán đã già và rất nhỏ người, ngồi trên một chiếc ghế cao phải leo thang mới tới. Trước mặt bà là một chiếc búa bằng nỉ.
+Lời bác cũng không phải vô ích. Trước khi bác nói, xác suất xe vàng là $\frac1{10}$, bây giờ là khoảng $0{,}31$. Một người đứng trong sương đã làm nó tăng lên gấp ba. Chỉ là một số nhỏ đem nhân ba thì vẫn còn nhỏ.
 
-"Búa kêu to quá thì nghe chắc chắn quá," bà nói khi thấy Alice nhìn chiếc búa. Rồi bà gõ. Chẳng ai nghe thấy gì, vậy mà mọi người đều im lặng.
+## Đi dọc theo cành
 
-Nhân chứng là ông bán kính. Ông đeo một cặp trên mũi, một cặp trên trán, và một cặp nữa buộc dây lủng lẳng trước ngực. "Lúc ấy tôi đứng bên cửa sổ," ông kể. "Trời đầy sương. Có tiếng loảng xoảng. Rồi có cái gì chạy qua bên dưới, và nó màu vàng."
+Bảng trên làm việc với cả chiếc xe. Với xác suất ta cũng làm được như thế. Hãy vẽ một cái cây. Đầu tiên chiếc xe chạy tới, sau đó bác làm bánh gọi màu, và trên mỗi cành ta ghi xác suất của cành ấy. Các cành thứ hai mang xác suất có điều kiện: biết xe vàng, bác nói vàng với xác suất $\frac45$; biết xe xanh, với xác suất $\frac15$.
 
-"Trong sương ông nhìn rõ đến đâu?" bà thẩm phán hỏi.
+![Hình 3. Cái cây. Đi dọc theo cành thì nhân, gom các ngọn cành cần tìm thì cộng.](figs/03-vi.svg)
 
-"Việc ấy thử rồi ạ," ông ở Sở Đèn nói. Ông có mang theo tờ giấy. Sáng nay người ta đã dùng chiếc ấm lớn đun cho căn phòng nhỏ mù mịt hơi nước. Rồi họ cho nhân chứng nhìn qua hơi nước năm mươi tấm thẻ, hai mươi lăm vàng, hai mươi lăm xanh, trộn đều. Thẻ vàng ông nói đúng hai mươi tấm, thẻ xanh cũng đúng hai mươi tấm. "Bốn mươi trên năm mươi," ông ở Sở Đèn nói. "Là bốn phần năm. Ông ấy nói màu vàng. Vậy đó là xe vàng, với bốn phần năm. Thế là *có lẽ* rồi." Ông nhìn bà Corlod, rồi vội nhìn xuống giày mình. "Tôi rất tiếc," ông nói.
+Muốn đến ngọn cành thì ta nhân. Trong tất cả các buổi tối, $\frac1{10}$ là tối có xe vàng, và $\frac45$ của phần ấy là tối bác gọi vàng. Xác suất để cả hai cùng xảy ra là $\frac1{10}\cdot\frac45=\frac8{100}$. Đó là **quy tắc nhân**: $\mathbb P(A\cap B)=\mathbb P(A)\,\mathbb P(B\mid A)$. Nó chính là định nghĩa ở truyện trước, chỉ khác là mẫu số đã chuyển sang vế bên kia.
 
-![Hình 1. Tòa việc nhỏ. Chiếc búa làm bằng nỉ, còn bánh thì năm rưỡi mới đến.](figs/2-court.svg)
+Vậy nói chung bác có hay nói vàng không? Có hai cành dẫn tới đó, và hai cành này xung khắc, vì không xe nào vừa vàng vừa xanh. Vậy ta cộng:
 
-Bà Corlod không nói gì. Bà nắm chiếc khăn bằng cả hai tay.
+$$\frac1{10}\cdot\frac45+\frac9{10}\cdot\frac15=\frac8{100}+\frac{18}{100}=\frac{26}{100}.$$
 
-"Nhưng lúc trưa là một phần sáu mà!" Alice nói. "Con số ấy có mất đi đâu ạ. Cây đèn tròn thì vẫn tròn, nhà rửa xe thì vẫn khóa."
+Đó là **công thức xác suất toàn phần**: chia mọi khả năng thành các trường hợp xung khắc, không bỏ sót, tính xác suất trong từng trường hợp rồi cộng lại. Có thể có ba trường hợp, hai mươi trường hợp, hay cả một danh sách không có điểm dừng.
 
-"Vậy là tôi có hai con số," bà thẩm phán nói. "Một phần sáu và bốn phần năm. Số nào cũng tử tế cả. Tôi phải làm gì với chúng đây?"
+![Hình 4. Mọi buổi tối là một hình vuông cạnh 1. Chiều ngang là màu xe, chiều cao là lời bác nói. Hai phần tô màu có diện tích 0,08 và 0,18.](figs/04-vi.svg)
 
-"Có thể lấy khoảng giữa ạ," Alice nói.
+Bây giờ thì đảo ngược câu hỏi được rồi. Gọi $A$ là "xe màu vàng", $S$ là "bác nói vàng". Khi ấy
 
-Bà thẩm phán viết ra giấy và tính. Được hai mươi chín phần sáu mươi. "Chưa đến một nửa," bà nói, "chỉ thiếu một sợi tóc. Vì sao lại lấy khoảng giữa?"
+$$\mathbb P(A\mid S)=\frac{\mathbb P(A)\,\mathbb P(S\mid A)}{\mathbb P(S)}=\frac{0{,}1\cdot0{,}8}{0{,}26}=\frac4{13}.$$
 
-Alice mở miệng. Cô rất muốn nói một câu thông minh. "Vì cháu chẳng biết lấy chỗ nào khác ạ," cô nói.
+Đó là **công thức Bayes**. Vế phải chỉ có những số đo được trước khi có chuyện gì xảy ra: bao nhiêu xe vàng, và bác làm bánh gọi màu ra sao. Số $\frac1{10}$ gọi là xác suất tiên nghiệm, tức xác suất trước khi có chứng cứ. Số $\frac4{13}$ là xác suất hậu nghiệm, tức xác suất sau khi có chứng cứ.
 
-"Trả lời thật thà lắm," bà thẩm phán nói, "nhưng câu ấy tôi không ghi vào sổ được."
+## Ở một thị trấn khác, bác làm bánh đúng
 
-Đúng lúc ấy cửa mở, và cả phòng thơm mùi bơ. Ngày nào người thợ bánh cũng đến lúc năm rưỡi, vì việc nhỏ làm người ta đói. Ông bưng một khay bánh, chiếc nào cũng có đóng dấu hình một bàn chân thú. Bàn chân trông khá lắm, đủ bốn ngón. Oliver cầm một chiếc lên và ngắm lâu đến nỗi ông thợ bánh phải hỏi bánh có làm sao không.
+Ai trả lời $\frac45$ là đã quên con số $\frac1{10}$. Nhưng có khi nào đáp số đúng là $\frac45$ không? Hãy để vẫn bác làm bánh ấy đứng ở những thị trấn khác.
 
-"Không ạ," Oliver nói. "Mỗi ngày bác nướng bao nhiêu chiếc ạ?"
+| Số xe vàng trên 100 | Bác nói vàng, xe vàng thật | Bác nói vàng, xe lại xanh | Xác suất xe vàng, biết bác nói vàng |
+|---:|---:|---:|---:|
+| 1 | 0,8 | 19,8 | khoảng 0,04 |
+| 10 | 8 | 18 | khoảng 0,31 |
+| 20 | 16 | 16 | 1/2 |
+| 50 | 40 | 10 | 4/5 |
 
-"Ba mươi. Ngày nào cũng ba mươi chiếc như nhau."
+Ở thị trấn có xe vàng nhiều bằng xe xanh thì Oliver đúng. Cậu đã tính không sai một ly nào, cho một thị trấn mà cậu không ở.
 
-Oliver đặt chiếc bánh xuống. "Ngày nào cũng ba mươi như nhau," cậu nói chầm chậm. "Cho cháu mượn mấy tấm thẻ được không ạ?"
+![Hình 5. Một nhân chứng ở bốn thị trấn. Thanh mảnh là xác suất trước khi bác nói, thanh dày là xác suất sau khi bác nói.](figs/05-vi.svg)
 
-## Ba mươi buổi tối
+## Một nhân chứng khác
 
-Cậu xếp thẻ xuống sàn tòa án, trên nền gạch trắng, mỗi viên gạch một thẻ. Năm thẻ vàng và hai mươi lăm thẻ xanh. Rồi cậu vẫy nhân chứng lại.
+Thứ năm, người thắp đèn cũng đến tòa. Tối ấy anh đứng trên thang, và anh cũng bảo xe vàng. Ông quan tòa biết rõ mắt anh: cứ mười xe vàng thì anh gọi đúng chín, hơn bác làm bánh. Nhưng sương pha ánh đèn làm cái gì cũng hơi vàng, và cứ mười xe xanh thì anh gọi ba xe là vàng. Nếu chỉ có mình anh làm chứng thì lời anh đáng tin đến đâu? Bạn hãy cầm bút lên. Với nhân chứng nào cũng làm từng ấy bước.
 
-"Mình không biết là chiếc nào," Oliver nói. "Nên cứ để mỗi chiếc làm thủ phạm một lần. Ba mươi buổi tối. Buổi thứ nhất chiếc này tông vào đèn, buổi thứ hai đến chiếc kia. Còn tối nào bác cũng đeo kính đứng bên cửa sổ, tối nào cũng có sương, và bác nói xem mình thấy gì."
+| Bước | Câu hỏi | Vàng | Xanh |
+|---|---|---:|---:|
+| 1 | Trước khi có ai nói gì, mỗi màu có bao nhiêu xe? | 10 | 90 |
+| 2 | Gặp xe màu này, anh nói vàng với xác suất bao nhiêu? | 9/10 | 3/10 |
+| 3 | Nhân | 9 | 27 |
+| 4 | Chia cho tổng 9 + 27 = 36 | 9/36 = 1/4 | 27/36 = 3/4 |
 
-"Nhưng tôi chỉ đứng bên cửa sổ có một lần," nhân chứng nói.
+Anh nhận ra nhiều xe vàng hơn bác làm bánh, vậy mà lời anh lại nhẹ hơn: $\frac14$ chứ không phải $0{,}31$. Ở bước 2, số thứ hai cũng quan trọng như số thứ nhất. Người thấy cái gì cũng bảo vàng thì tiếng "vàng" của người ấy chẳng cho ta biết bao nhiêu.
 
-"Không sao đâu ạ. Bác làm việc ấy giỏi mà." Oliver bước đến chỗ thẻ vàng. "Có năm buổi là xe vàng. Năm lần thì bác đúng bốn. Vậy bác nói 'vàng' bốn lần, và một lần bác nói 'xanh'." Cậu đặt lên bốn thẻ vàng mỗi thẻ một chiếc bánh.
+![Hình 6. Tiếng "vàng" của hai nhân chứng đáng giá bao nhiêu. Mỗi con số đếm số tối trong một trăm tối.](figs/06-vi.svg)
 
-"Đúng thế," nhân chứng nói, có hơi tự hào.
+Bốn bước ấy được làm hằng ngày ở những nơi mà chuyện hệ trọng hơn mấy bông tulip. Một xét nghiệm tìm một căn bệnh hiếm. Trong 1000 người có 20 người mắc bệnh, và cứ một trăm người bệnh thì xét nghiệm báo được $95$. Cứ một trăm người khỏe thì nó báo nhầm $5$. Như vậy $19$ người bệnh nhận được giấy báo, và $49$ người khỏe cũng nhận được. Ai nhận giấy báo thì mắc bệnh với xác suất $\frac{19}{68}\approx0{,}28$. Đó là lý do để đi xét nghiệm lần nữa, chưa phải lý do để tuyệt vọng. Bản thân xét nghiệm thì tốt: trong $932$ người không nhận giấy báo, chỉ một người mắc bệnh.
 
-"Còn hai mươi lăm buổi là xe xanh," Oliver nói. Rồi cậu dừng lại, tay vẫn bưng khay, và nhìn cậu là thấy có cái gì đó vừa chạy qua đầu từ bên này sang bên kia.
+![Hình 7. Vẫn phép tính ấy, với 1000 người và một xét nghiệm.](figs/07-vi.svg)
 
-Bây giờ đến lượt bạn. Trước mặt ta là năm thẻ vàng và hai mươi lăm thẻ xanh, và nhân chứng cứ năm lần thì sai một, xe xanh cũng thế mà xe vàng cũng thế. Trong ba mươi buổi tối, ông nói "vàng" mấy lần? Và trong những lần ấy, mấy lần đúng là xe vàng?
+## Con đường đã đi
 
-"Một phần năm của hai mươi lăm," Oliver nói. "Là năm lần. Năm lần bác ấy nhìn thấy xe xanh, trời thì sương, và bác ấy nói 'vàng'." Cậu đặt năm chiếc bánh lên năm thẻ xanh. Rồi cậu lùi về sát tường và nhìn cả nền nhà.
+![Hình 8. Từ một nhân chứng đến một xác suất.](figs/08-vi.svg)
 
-Có chín chiếc bánh. Bốn chiếc nằm trên thẻ vàng, năm chiếc nằm trên thẻ xanh.
+Ông quan tòa cho chép bốn bước vào mặt trong nắp bàn, để lần nào mở bàn tìm búa ông cũng thấy:
 
-"Ta biết bác ấy đã nói 'vàng'," Alice nói. Cô đã đến đứng cạnh anh. "Vậy ta chỉ cần những thẻ có bánh! Các thẻ khác lật úp hết được."
+::: {.verse}
+**Dành cho mọi nhân chứng**
 
-"Chín buổi," Oliver nói, "và bốn buổi trong đó là xe vàng. *Bốn phần chín.*"
+| Nghe nhân chứng, chớ vội tin,
+| Hỏi ngay: trước lúc người nhìn, mấy xe?
+| Mỗi màu hỏi tiếp, lắng nghe:
+| Mười xe thì có mấy xe gọi vàng?
+| Nhân rồi cộng cả hai hàng,
+| Xem trong tổng ấy phần vàng là bao.
+:::
 
-Ông ở Sở Đèn đếm bánh. Rồi ông đếm lại lần nữa, lần này sờ tay vào từng chiếc. "Chưa đến một nửa," ông nói.
+Bản án được đọc hôm thứ sáu. Sau bữa trưa có $26$ cái đĩa, mỗi cái ứng với một tối mà bác làm bánh sẽ nói vàng. Hãng Xanh rửa $18$ cái, hãng Vàng rửa $8$ cái. Hai bên đều kêu ca, và ông quan tòa lấy đó làm bằng chứng rằng mình đã xử công bằng. Ai thật sự đã cán qua luống tulip thì không bao giờ có người biết.
 
-"Nhưng năm lần thì tôi đúng bốn cơ mà!" nhân chứng kêu lên. Cả ba cặp kính cùng rung.
-
-![Hình 2. Ba mươi buổi tối trên nền gạch. Chỗ nào nhân chứng nói "vàng" thì có một chiếc bánh.](figs/2-tiles.svg)
-
-## Nhân chứng không hề kém đi
-
-Không ai muốn làm nhân chứng buồn, nhất là Oliver, vì cậu biết cảm giác khi mình có một con số đẹp mà bị người ta lấy mất.
-
-"Bác *vẫn* đúng bốn lần trong năm lần," cậu nói. "Bác xem này. Đây là bốn thẻ vàng mà bác nói 'vàng', còn đây là hai mươi thẻ xanh mà bác nói 'xanh'. Hai mươi tư trên ba mươi. Bác có kém đi chút nào đâu."
-
-"Hai mươi tư phần ba mươi," nhân chứng nói. Ông đẩy kính lên. "Là bốn phần năm."
-
-"Nhưng khi bác sai thì gần như lần nào cũng là sai về xe xanh," Alice nói, "vì xe xanh nhiều quá. Nhiều đến nỗi chỉ vài lần nhầm với chúng cũng đã nhiều hơn tất cả xe vàng."
-
-"Thế nếu tôi nói 'xanh'?" nhân chứng hỏi.
-
-Họ nhìn những thẻ không có bánh. Có hai mươi mốt thẻ, và chỉ một thẻ màu vàng. "Khi ấy thì gần như chắc chắn ạ," Alice nói. "Hai mươi trên hai mươi mốt. Vẫn đôi mắt ấy thôi. Ở thành phố này nói đúng về xe xanh thì dễ hơn."
-
-"Vậy tôi đến đây chẳng được tích sự gì à?" ông hỏi. "Tôi đã phải đóng cửa hàng đấy."
-
-"Được việc lắm ạ," Oliver nói. "Trước đó là một phần sáu. Bây giờ là bốn phần chín. Bác đã đẩy nó đi một quãng rất xa. Chỉ là chưa đẩy được qua mốc một nửa."
-
-Bà thẩm phán đã leo thang xuống và đứng giữa những chiếc bánh. Bà chẳng cao hơn Alice bao nhiêu. "Tôi phải ghi vào sổ đúng một từ," bà nói. "*Có lẽ*, hoặc không. Bốn phần chín thì chưa phải là có lẽ." Bà gõ búa vào thành bồn tắm. Không ai nghe thấy gì, và ai cũng biết thế là xong.
-
-Bà Corlod ngồi bệt xuống sàn. Bà không cười, cũng không nói câu gì hay ho. Một lát sau bà cầm chiếc bánh ở tấm thẻ gần nhất, một tấm thẻ xanh, và ăn.
+Trong lúc mọi người rửa đĩa, bác làm bánh nhìn ra cửa sổ. Ngọn đèn của khách sạn đang sáng, và trên bức tường bên dưới có con mèo ngồi. "Hễ con mèo ngồi đó là đèn sáng," bác nói, "tôi chắc chắn." Hai việc ấy có liên quan gì đến nhau không, và làm sao mà biết được?
 
 ## Bí mật toán học
 
-::: verse
-| Trước tiên hãy đếm số xe,
-| sau rồi mới hỏi, mới nghe mắt người.
-| Chỉ nghe câu hỏi sau thôi
-| thì nghe đúng đấy, mà rồi vẫn sai.
+> **Quy tắc nhân:** nếu $\mathbb P(A)>0$ thì $\mathbb P(A\cap B)=\mathbb P(A)\,\mathbb P(B\mid A)$.
+>
+> **Công thức xác suất toàn phần:** cho $A_1,A_2,\dots$ là hữu hạn hoặc đếm được các biến cố đôi một xung khắc, gộp lại gồm mọi trường hợp, mỗi biến cố có xác suất lớn hơn $0$. Khi ấy $\mathbb P(B)=\mathbb P(A_1)\,\mathbb P(B\mid A_1)+\mathbb P(A_2)\,\mathbb P(B\mid A_2)+\cdots$ với mọi biến cố $B$.
+>
+> **Công thức Bayes:** nếu thêm $\mathbb P(B)>0$ thì $\mathbb P(A_i\mid B)=\dfrac{\mathbb P(A_i)\,\mathbb P(B\mid A_i)}{\mathbb P(B)}$ với mỗi trường hợp $A_i$.
 
-*Trên tường phòng xử, phía trên vòi nước. Bài thơ treo ở đó từ ngày thứ Hai ấy.*
+Hãy đọc công thức cuối từ phải sang trái. $\mathbb P(A_i)$ cho biết trước đó ta tin trường hợp ấy đến đâu, $\mathbb P(B\mid A_i)$ cho biết trường hợp ấy giải thích điều ta thấy tốt đến đâu, còn $\mathbb P(B)$ là tổng qua mọi trường hợp, lấy từ công thức đứng trước. "Đếm được" nghĩa là có thể đánh số $1,2,3$ và cứ tiếp như vậy, kể cả khi không có số cuối.
+
+## Sổ tay của Alice
+
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Quy tắc nhân | Đi dọc theo một cành cây | Xác suất để hai việc cùng xảy ra |
+| Xác suất toàn phần | Hai cành cùng dẫn đến tiếng "Xe vàng!" | Tính xác suất của việc có thể xảy ra theo nhiều đường |
+| Công thức Bayes | 8 cái đĩa cho xe vàng, 18 cái cho xe xanh | Đảo ngược câu hỏi |
+| Xác suất trước chứng cứ | Một bác làm bánh ở bốn thị trấn | Không quên rằng có những thứ rất hiếm |
+| Bốn bước | Mặt trong nắp bàn của ông quan tòa | Mọi nhân chứng, mọi xét nghiệm |
+
+## Thử nghĩ xem
+
+1. Chị đưa thư tối ấy cũng ở góc phố. Cứ mười xe vàng thì chị gọi bảy xe là vàng, cứ mười xe xanh thì chị gọi một xe là vàng. Chị nói xe màu vàng. Nếu chỉ có mình chị làm chứng thì xác suất xe vàng là bao nhiêu? Lời chị có đáng tin hơn lời người thắp đèn không?
+2. Khi bác làm bánh nói xanh, bác gần như luôn đúng. Vì sao đó chưa phải là lời khen cho đôi mắt của bác?
+3. Ở một thị trấn không có xe vàng nào, lời "xe vàng" của bác làm bánh đáng giá bao nhiêu? Công thức nói gì, còn bạn nói gì?
+
+::: {.answers}
+**Lời giải.** 1. Có 10 xe vàng và 90 xe xanh. Bảy xe vàng và chín xe xanh làm chị nói vàng, nên xác suất là $\frac7{16}\approx0{,}44$. Lời chị đáng tin hơn, dù chị bỏ sót nhiều xe vàng hơn anh, vì chị ít khi gọi xe xanh là vàng. 2. Trong một trăm xe có chín mươi xe xanh. Ai nhắm mắt mà lúc nào cũng nói xanh thì mười lần cũng đúng chín. Lời bác làm bánh nâng con số ấy lên $\frac{72}{74}\approx0{,}97$. 3. Bước 1 cho số $0$, mà $0$ nhân với số nào cũng bằng $0$. Bác có nói gì thì xác suất vẫn là $0$. Nếu ở đó nhiều nhân chứng giỏi đều nói vàng, ta nên ngờ rằng số $0$ ban đầu đã sai. Riêng công thức thì không bao giờ ngờ số ấy.
 :::
 
-Gọi $Y$ là biến cố "đó là xe vàng", và $S$ là biến cố "nhân chứng nói vàng". Oliver đã dùng ba quy tắc, cái này nối tiếp cái kia.
+## Ghi chú lịch sử
 
-**Quy tắc nhân.** Xác suất để cả hai cùng xảy ra bằng xác suất của biến cố thứ nhất, nhân với xác suất của biến cố thứ hai khi đã biết biến cố thứ nhất: $P(Y \cap S) = P(Y)\,P(S \mid Y)$. Đó là công thức của truyện trước, đọc từ phía bên kia. Ở đây là $\frac16 \cdot \frac45 = \frac4{30}$.
+**Tập giấy để lại.** Thomas Bayes là mục sư ở Tunbridge Wells, nước Anh, mất năm 1761. Công thức mang tên ông chưa được in khi ông còn sống. Một người bạn là Richard Price tìm thấy một bài luận "trong giấy tờ của ông Bayes, người bạn đã khuất của chúng ta" và gửi đến Hội Hoàng gia, vì theo ông bài ấy "rất có giá trị". Bài luận hỏi: biết một biến cố đã xảy ra bao nhiêu lần và không xảy ra bao nhiêu lần, làm sao đánh giá được xác suất của nó? Bài được in năm 1764.
 
-**Xác suất toàn phần.** Chiếc taxi hoặc vàng hoặc không vàng. Vậy "ông ấy nói vàng" gồm hai phần, và ta cộng chúng lại:
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Thomas Bayes", MacTutor.*
 
-$$P(S) = P(Y)\,P(S \mid Y) + P(Y^c)\,P(S \mid Y^c) = \frac16\cdot\frac45 + \frac56\cdot\frac15 = \frac9{30}.$$
+**Chiếc taxi trong phòng thí nghiệm.** Các nhà tâm lý học đã đưa một câu hỏi về taxi cho hàng trăm người. Trong câu hỏi ấy, cứ một trăm taxi thì $85$ chiếc màu xanh lá và $15$ chiếc màu xanh lam, và một nhân chứng cứ một trăm lần thì đúng $80$ nói rằng xe màu xanh lam. Đáp số là $\frac{12}{12+17}\approx0{,}41$. Trong một nghiên cứu năm 1981, sinh viên được yêu cầu vừa nghĩ vừa nói ra thành lời. Một người thấy hai con số ấy là hai thứ "không thể nào ghép lại với nhau". Một người khác bắt đầu từ con số $80$ phần trăm rồi đi đến "chừng ba phần tư".
 
-Có ba phần hay một nghìn phần cũng làm như vậy, miễn là chúng không chồng lên nhau và gộp lại thì được tất cả.
-
-**Quy tắc Bayes.** Ta biết khi đã rõ chiếc xe thì nhân chứng đúng đến đâu. Ta lại muốn biết khi đã nghe nhân chứng thì chiếc xe chắc đến đâu. Muốn vậy, lấy phần cần tìm chia cho tổng tất cả các phần:
-
-$$P(Y \mid S) = \frac{P(Y)\,P(S \mid Y)}{P(S)} = \frac{4/30}{9/30} = \frac49.$$
-
-Ông ở Sở Đèn có con số bốn phần năm, và đó là $P(S \mid Y)$. Ông tưởng nó là $P(Y \mid S)$. Trên giấy tờ của tòa, hai thứ ấy chỉ khác nhau ở chỗ chữ nào đứng trước vạch.
-
-![Hình 3. Mọi buổi tối vẽ thành một hình vuông. Phần rộng là xe xanh. Chỗ ông nói "vàng" thì đậm, và bên phần rộng có nhiều chỗ đậm hơn.](figs/2-square.svg)
-
-| 30 buổi tối | "vàng" | "xanh" | Tổng |
-| --- | --- | --- | --- |
-| xe vàng | 4 | 1 | 5 |
-| xe xanh | 5 | 20 | 25 |
-| Tổng | 9 | 21 | 30 |
-
-## Thử tại nhà: nhân chứng nhắm một mắt
-
-Bạn cần ba mươi lá bài, năm lá đỏ và hai mươi lăm lá đen, cùng một con xúc xắc. Một người rút một lá và gieo xúc xắc, cả hai đều giấu kín. Nếu xúc xắc ra mặt sáu thì người ấy phải nói sai màu, còn không thì nói đúng. Đó là một nhân chứng sáu lần thì đúng năm. Mỗi khi nhân chứng nói "đỏ", những người khác đoán xem lá bài có đỏ thật không.
-
-Hãy chơi ba mươi lần hoặc hơn, và mỗi lần nhớ trả lá bài lại. Với năm lá đỏ, trong ba mươi lần sẽ có chừng tám lần nghe nói "đỏ", và chỉ khoảng một nửa là đỏ thật. Rồi lấy mười lăm lá đỏ và mười lăm lá đen, và vẫn người ấy bỗng thành một nhân chứng rất giỏi.
-
-::: {.play #window-witness}
-![](figs/play-still.svg)
-
-**Nhân chứng bên cửa sổ.** Có ba mươi chiếc taxi, mỗi chiếc chạy qua trong mười buổi tối. Bạn chọn xem bao nhiêu chiếc màu vàng và nhân chứng giỏi đến đâu, còn tòa thì mỗi lần muốn một câu trả lời khác nhau. *Trên giấy: vẽ một hình chữ nhật ba mươi ô nhân mười ô, rồi tô những buổi tối mà nhân chứng nói "vàng".*
-:::
-
-## Câu đố
-
-1. Bác đầu bếp ở trạm hải quan nghe tiếng bước chân mà đoán khách muốn uống trà hay cà phê. Cứ bốn khách thì một người muốn cà phê. Bác đoán mười lần đúng chín, với khách nào cũng thế. Bác nói: "Cà phê!" Chắc đến đâu?
-2. Ở cảng có một cái chuông, hễ tàu vào thì reo. Chuông tốt lắm, một trăm con tàu chỉ bỏ sót một. Những tối không có tàu, một trăm tối nó chỉ reo một lần, vì một con mòng biển. Nhưng một trăm tối mới có một tối tàu vào. Bây giờ chuông reo. Bạn có xỏ giày chạy ra không?
-3. Một thành phố khác cũng có ba mươi chiếc taxi, và mười lăm chiếc màu vàng. Vẫn nhân chứng ấy đứng bên cửa sổ ở đó và nói "vàng". Tòa ghi gì vào sổ?
-
-::: answers
-**1.** Hãy nghĩ đến bốn mươi người khách. Mười người muốn cà phê, và bác nói "cà phê" với chín người trong số đó. Ba mươi người muốn trà, và bác nói "cà phê" với ba người. Chín trên mười hai là ba phần tư, vậy có lẽ bác đúng. **2.** Hãy nghĩ đến mười nghìn buổi tối. Tàu vào một trăm tối, và chuông reo 99 tối. Trong 9 900 tối kia, chuông cũng reo 99 tối. Vậy là đúng một nửa, và bạn cứ đi dép hay xỏ giày tùy thích. **3.** Mười hai lần ông đúng về xe vàng, ba lần ông nhầm xe xanh. Là mười hai trên mười lăm, tức bốn phần năm, và như thế *đúng là* có lẽ. Khi xe vàng nhiều bằng xe xanh thì ông ở Sở Đèn nói đúng, và sẽ chẳng ai nhận ra ông đã nhầm ở đâu.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Nhân chứng của ta cứ năm lần thì sai đúng một, xe vàng cũng thế mà xe xanh cũng thế. Mắt người thật không như vậy. Dưới ánh đèn vàng, xe xanh trông lại khác, và ai vừa cãi nhau với bà Corlod thì nhìn đâu cũng thấy nhiều màu vàng hơn người khác. Gặp trường hợp ấy, ta cần hai con số, một cho xe vàng và một cho xe xanh, và quy tắc dùng được cả hai.
-
-Với lại, chẳng ai bắt được một buổi tối xảy ra ba mươi lần. Nền gạch chỉ là một cách để đếm. Khi các con số không tròn trịa như ở đây, ta sẽ gặp nửa chiếc bánh, và lúc ấy dùng công thức thì tiện hơn.
-
-## Trên bến tàu
-
-Bên ngoài đèn đã lên, và quanh mỗi ngọn đèn là một quả cầu sương màu vàng. Ông ở Sở Đèn đứng trên bậc cửa tòa án, gấp tờ hóa đơn lại. "Vậy có lẽ là một chiếc xanh," ông nói. "Xe xanh là của thành phố. Tôi cũng là người của thành phố." Ông nghĩ một lúc. "Thế thì tôi phải gửi hóa đơn cho chính tôi."
-
-"Điều lệ không nói gì về xe xanh," bà thẩm phán nói. Bà đã khoác một chiếc áo dài chấm đất. "Cây đèn vẫn vỡ, và vụ này vẫn để ngỏ. Nhưng giấy phép thì vẫn còn, tạm thời là thế."
-
-"Tạm thời ạ?" bà Corlod hỏi.
-
-"Xin lỗi," một giọng nói cất lên từ phía sau.
-
-Đó là một người phụ nữ đội chiếc mũ cao, mỗi tay còn cầm thêm một chiếc nữa. Bà là chủ tiệm mũ ngay cạnh tiệm kính. Bà không đến sớm hơn được, vì vừa phải tiếp một người khách có cái đầu rất khó đo.
-
-"Tôi cũng đứng bên cửa sổ," bà nói. "Cửa sổ của tôi sát bên cửa sổ ông ấy. Tôi cũng thấy. Nó màu vàng."
-
-Bà thẩm phán nhìn đồng hồ, rồi nhìn vào chỗ chiếc thang đã khóa cất đi. "Để mai," bà nói.
-
-Oliver vẫn cầm nửa chiếc bánh với nửa bàn chân thú. "Hai nhân chứng," cậu nói khẽ. "Vậy thì mình cần thêm bánh."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Người ấy là ai? · Ông mục sư và người bạn**
-
-Thomas Bayes là mục sư ở Tunbridge Wells, nước Anh. Khi mất năm 1761, ông để lại giữa đống giấy tờ một bài luận về xác suất mà ông chưa hề công bố. Bạn ông là Richard Price tìm thấy và gửi cho Hội Hoàng gia ở London. "Nay tôi gửi ông một bài luận tôi tìm thấy trong giấy tờ của ông Bayes, người bạn đã khuất của chúng ta," Price viết, "và theo ý tôi thì nó rất có giá trị." Nhờ thế bài luận được in. Trong đó Bayes hỏi làm sao đánh giá một xác suất khi ta chỉ thấy sự việc đã xảy ra bao nhiêu lần. Ngày nay quy tắc trong truyện của ta mang tên ông, mà ông không hề biết.
-
-*Nguồn: J. J. O'Connor và E. F. Robertson, Thomas Bayes, MacTutor History of Mathematics, mathshistory.st-andrews.ac.uk.*
-:::
-
-::: card
-**Có thật đấy · Câu hỏi về những chiếc taxi**
-
-Các nhà tâm lý học đã đem một câu hỏi như trong truyện đến hỏi hàng trăm người. Ở một thành phố, 85 phần trăm taxi màu xanh lá và 15 phần trăm màu xanh dương. Ban đêm, một nhân chứng thấy một chiếc xanh dương, và ông đúng trong 80 phần trăm trường hợp. Chắc đến đâu rằng chiếc xe màu xanh dương? Theo quy tắc Bayes là 0,41, chưa đến một nửa. Năm 1981, ba nhà nghiên cứu ở Massachusetts ghi lại cách các sinh viên nghĩ thành lời. Một người nói: "Năm mươi, năm mươi." Một người tính ra ba phần tư. Còn một người bảo đây là "hai thứ không thật sự ghép vào nhau được". Câu ấy tả rất đúng Alice lúc năm giờ chiều.
-
-*Nguồn: A. D. Well, A. W. Pollatsek và C. E. Konold, Probability Estimation and the Use and Neglect of Base-Rate Information, University of Massachusetts, 1981, ERIC ED286759.*
-:::
-
-::: links
-**Truyện sau:** 2.3, *Hai việc chẳng biết gì nhau*, nơi hai nhân chứng không phải lúc nào cũng bằng hai lần một nhân chứng.
-
-**Quay lại:** 2.1, *Giờ bạn đã biết một chút*. Ở đó, một điều chắc chắn gạch hẳn các tấm thẻ đi. Ở đây, một lời nói chỉ gần như chắc chắn, nên nó gạch đi vài buổi tối của mỗi tấm thẻ.
-
-**Bưu thiếp từ ga P2** (Thống kê): *"Oliver thân mến, ở đây chúng tôi cũng có ba mươi viên gạch của em, nhưng không ai cho biết bao nhiêu viên màu vàng. Chúng tôi cãi nhau chuyện ấy cả sáng, trưa lẫn tối. Nhớ mang bánh theo nhé."*
-
-**Trong Math3 Handbook:** P1, mục 2.2, mệnh đề `prop:cp-multiplication-rule` và các định lý `thm:total-probability`, `thm:bayes`.
-:::
+*Nguồn: A. D. Well và các cộng sự, "Probability Estimation and the Use and Neglect of Base-Rate Information", báo cáo kỹ thuật, 1981, ERIC ED286759.*

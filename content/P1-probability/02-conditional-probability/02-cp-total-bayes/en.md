@@ -1,204 +1,178 @@
 ---
 title: A Yellow Cab, Probably
+form: 2
+quote: "I never said that I was right. I said that I was sure."
+by: "The baker, a witness, to the judge"
 ---
 
-::: sofar
-**The story so far.** Last night, five minutes before the gong, a cab drove into the lamp of the hotel. If it was *probably* a yellow one, all yellow cabs lose their licence, and they all belong to Corlod. The lamp was round, and the cab was outside. So thirty of the seventy-two cabs are left, five yellow ones and twenty-five blue ones, and Alice has written down one sixth. But now there is a witness. He saw something yellow from his window, and he is right four times of five.
+There had been forty-one tulips in the flower bed in front of the court, and since last night there were thirty-eight. Across the bed ran the track of a wheel. The judge of small matters, who counts his tulips every morning, opened a file at once. The penalty was fixed, as it is for everything in this town: the company whose cab had done it must wash the plates after the summer lunch of the court.
+
+And there was a witness. The baker had stood at the corner in the thick fog and had seen a cab turn round in the tulips. "It was yellow," he said, "I am sure." The judge knew from experience that people who are sure must be measured. So he had tested the baker for a week, at the same corner and in the same fog, and had compared his answers with the register. Of five yellow cabs he had called four yellow, of five blue ones he had called four blue, and so it went on. The baker is right four times of five, with either colour.
+
+Four times of five, thought Oliver, so it was a yellow cab with the chance $\frac45$. He was already writing the bill to the Yellow Company. Perhaps you would have done the same. Its director had rolled up his sleeves.
+
+## A hundred evenings
+
+Alice asked how often the baker says yellow when the cab is blue. "One time in five," said the judge, "I have just told you." Yes, said Alice, but how many blue cabs are there?
+
+There are ninety. The town has 100 cabs, 10 yellow and 90 blue, and as in the last tale we assume that each of them was equally likely to come by. Now imagine this evening a hundred times, each time with another cab. The baker stands at his corner and calls.
+
+| The cab | How many | He says yellow | He says blue |
+|---|---:|---:|---:|
+| Yellow | 10 | 8 | 2 |
+| Blue | 90 | 18 | 72 |
+| Together | 100 | 26 | 74 |
+
+Of the ten yellow cabs he knows four fifths, that is $8$. Of the ninety blue ones he calls one fifth yellow, and that is $18$.
+
+![Figure 1. A hundred evenings. A cab in an orange frame is one that the baker calls yellow.](figs/01-en.svg)
+
+We know that he said yellow. So the ruler goes through all evenings on which he said blue, and $26$ are left. On $8$ of them the cab was yellow, on $18$ it was blue. Given that the baker says yellow, the cab is yellow with the chance
+
+$$\frac8{26}=\frac4{13}\approx0.31.$$
+
+It was probably a blue one all the same.
+
+![Figure 2. The 26 evenings on which he says yellow, and what drove by.](figs/02-en.svg)
+
+## Where did the four fifths go?
+
+Has the baker become worse? No. He is right on $8+72=80$ evenings of a hundred, exactly as the judge has measured. But the two answers are not equally good. When he says blue, he is right $72$ times of $74$. When he says yellow, he is right $8$ times of $26$. Yellow cabs are rare here, so there are few that he can call rightly, and there are many blue ones about which he can be mistaken.
+
+Oliver had read a number backwards, like the poster in the last tale. The $\frac45$ is the chance that he says yellow, given that the cab is yellow. What the judge wants is the chance that the cab is yellow, given that he says so.
+
+::: {.verse}
+**The Call at the Corner**
+
+| Ten yellow cabs roll through the grey,
+|     And eight he calls by name.
+| Then ninety blue ones come that way,
+|     And some he calls the same.
+|
+| One time in five he gets it wrong,
+|     And ninety make a crowd,
+| So eighteen blue ones roll along
+|     And hear his "Yellow!" loud.
 :::
 
-The court of small matters met in a room that had once been a bathroom. It still had the tiles. The judge was old and very small, and she sat on a high chair with a ladder. In front of her lay a hammer made of felt.
+And the baker was not useless either. Before he spoke, the chance of yellow was $\frac1{10}$, and now it is about $0.31$. One man in the fog has made it three times as large. It is only that three times a small number is still small.
 
-"A loud one sounds too sure," she said, when she saw how Alice looked at it. Then she struck, and one heard nothing, and everybody became quiet.
+## Along the branches
 
-The witness sold spectacles. He wore one pair on his nose and one on his forehead, and a third one hung round his neck on a string. "I was standing at my window," he said. "There was fog. There was a clink. And then something drove past below me, and it was yellow."
+What the table does with whole cabs, one can also do with chances. Draw a tree. First the cab comes, then the baker calls, and on each branch stands its chance. On the second branches these are chances with a condition: given yellow he says yellow with $\frac45$, given blue with $\frac15$.
 
-"How well do you see in the fog?" asked the judge.
+![Figure 3. The tree. Multiply along a branch, and add the ends that you want.](figs/03-en.svg)
 
-"That has been tested," said the man from the lamp office. He had the paper with him. This morning they had filled the small hall with steam, with the big kettle. Then they had shown the witness fifty cards through the steam, twenty-five yellow ones and twenty-five blue ones, well mixed. Of the yellow ones he had got twenty right, and of the blue ones twenty as well. "Forty of fifty," said the man. "That's four fifths. He says yellow. So it was a yellow one, with four fifths. And that's *probably*." He looked at Corlod and then quickly at his shoes. "I'm sorry," he said.
+To get to the end of a branch, one multiplies. Of all evenings $\frac1{10}$ have a yellow cab, and of these he calls $\frac45$ yellow, so both together have the chance $\frac1{10}\cdot\frac45=\frac8{100}$. This is the **multiplication rule**: $\mathbb P(A\cap B)=\mathbb P(A)\,\mathbb P(B\mid A)$. It is the definition of the last tale with the line under the fraction taken away.
 
-![Figure 1. The court of small matters. The hammer is made of felt, and the buns come at half past five.](figs/2-court.svg)
+How often does he say yellow at all? Two branches lead there, and they do not overlap, because no cab is yellow and blue. So one adds:
 
-Corlod said nothing. She held on to her scarf with both hands.
+$$\frac1{10}\cdot\frac45+\frac9{10}\cdot\frac15=\frac8{100}+\frac{18}{100}=\frac{26}{100}.$$
 
-"But we had a sixth!" said Alice. "It hasn't gone away. The round lamp is still round, and the shed was locked."
+This is the **rule of total probability**: divide everything into cases that do not overlap and leave nothing out, find the chance in each case, and add. There may be three cases or twenty, and even an endless list.
 
-"So I have two numbers," said the judge. "One sixth and four fifths. They are both good numbers. What shall I do with them?"
+![Figure 4. All evenings as a square with the side 1. The width is the colour, the height is what he says. The coloured areas are 0.08 and 0.18.](figs/04-en.svg)
 
-"One could take the middle," said Alice.
+And now the question can be turned round. If $A$ is "the cab is yellow" and $S$ is "he says yellow", then
 
-The judge wrote it down and did the sum. It came to twenty-nine sixtieths. "That's less than a half," she said, "by the width of a hair. Why the middle?"
+$$\mathbb P(A\mid S)=\frac{\mathbb P(A)\,\mathbb P(S\mid A)}{\mathbb P(S)}=\frac{0.1\cdot0.8}{0.26}=\frac4{13}.$$
 
-Alice opened her mouth. She would have liked to say something clever. "Because I don't know where else," she said.
+This is the **rule of Bayes**. On its right side stand only numbers that one can measure before anything happens: how many cabs are yellow, and how the baker calls. The $\frac1{10}$ is called the prior probability, the chance before the evidence. The $\frac4{13}$ is the posterior probability, the chance after it.
 
-"That's an honest answer," said the judge, "but I can't put it into the book."
+## In another town the baker is right
 
-At this moment the door opened, and it smelled of butter. The baker came each day at half past five, because small matters make people hungry. He had a tray of buns, and on every bun there was a stamp in the form of a paw. It was quite a good paw, with four toes. Oliver took one, and he looked at it for so long that the baker asked whether there was something wrong with it.
+Whoever answers $\frac45$ has forgotten the $\frac1{10}$. But is $\frac45$ never the answer? Let the same baker stand in other towns.
 
-"No," said Oliver. "How many of these do you bake?"
+| Yellow cabs of 100 | He says yellow, and it is | He says yellow, and it is blue | Chance of yellow, given his word |
+|---:|---:|---:|---:|
+| 1 | 0.8 | 19.8 | about 0.04 |
+| 10 | 8 | 18 | about 0.31 |
+| 20 | 16 | 16 | 1/2 |
+| 50 | 40 | 10 | 4/5 |
 
-"Thirty. Every day the same thirty."
+In a town with as many yellow cabs as blue ones Oliver would be right. He had calculated without a fault, for a town that he was not in.
 
-Oliver put his bun down. "Every day the same thirty," he said slowly. "May I have the cards?"
+![Figure 5. One witness in four towns. The thin bar is the chance before he speaks, the thick one the chance after.](figs/05-en.svg)
 
-## Thirty evenings
+## Another witness
 
-He laid them out on the floor of the court, on the white tiles, one card on each tile. Five were yellow and twenty-five were blue. Then he waved to the witness.
+On Thursday the lamplighter came too. He had stood on his ladder and also says yellow. The judge knows him well: of ten yellow cabs he calls nine yellow. That is better than the baker. But fog and lamplight make everything a little yellow, and of ten blue cabs he calls three yellow. What is his word worth, if he were the only witness? Take a pencil. The steps are the same for every witness.
 
-"We don't know which one it was," said Oliver. "So we let it be each of them once. Thirty evenings. On the first evening it's this one that drives into the lamp, on the second it's that one. And every evening you stand at your window with your spectacles, and there's fog, and you say what you have seen."
+| Step | Question | Yellow | Blue |
+|---|---|---:|---:|
+| 1 | How many are there, before anybody speaks? | 10 | 90 |
+| 2 | How often does this kind make him say yellow? | 9/10 | 3/10 |
+| 3 | Multiply | 9 | 27 |
+| 4 | Divide by the sum, 9 + 27 = 36 | 9/36 = 1/4 | 27/36 = 3/4 |
 
-"But I was at my window only once," said the witness.
+He knows more yellow cabs than the baker, and yet his word counts for less, $\frac14$ and not $0.31$. The second number in step 2 matters as much as the first: a man who says yellow to many things does not tell us much when he says yellow.
 
-"It's all right. You're good at it." Oliver went to the yellow cards. "On five evenings it's a yellow one. You're right four times of five. So you say 'yellow' four times, and once you say 'blue'." He put a bun on each of four yellow cards.
+![Figure 6. What the word "yellow" is worth from the two witnesses. Each number is one evening of a hundred.](figs/06-en.svg)
 
-"That's correct," said the witness, and he was a little proud.
+The same four steps are done every day in places where more is at stake than tulips. A test looks for a rare illness. Of 1,000 people 20 have it, and the test finds $95$ of a hundred of these. Of the healthy ones it reports $5$ of a hundred by mistake. Then $19$ ill people get a report, and $49$ healthy ones do. Whoever gets a report is ill with the chance $\frac{19}{68}\approx0.28$. It is a reason for a second test, and no reason to despair. The test itself is good: of the $932$ people without a report only one is ill.
 
-"And on twenty-five evenings it's a blue one," said Oliver. Then he stopped, with the tray in his hand, and one could see how something went through his head from one side to the other.
+![Figure 7. The same sum with 1,000 people and a test.](figs/07-en.svg)
 
-Now it is your turn, too. Here lie five yellow cards and twenty-five blue ones, and the witness is wrong once in five times, for blue ones just as for yellow ones. On how many of the thirty evenings does he say "yellow"? And how many of these evenings really had a yellow cab?
+## The road so far
 
-"One fifth of twenty-five," said Oliver. "That's five times. Five times he sees a blue one, and it's foggy, and he says 'yellow'." He put five buns on five blue cards. Then he went back to the wall and looked at the whole floor.
+![Figure 8. From a witness to a chance.](figs/08-en.svg)
 
-There were nine buns. Four of them lay on yellow, and five on blue.
+The judge had the four steps written on the inside of the lid of his desk, where he sees them whenever he looks for his hammer:
 
-"We know that he said 'yellow'," said Alice. She had come to stand beside him. "So we only need the cards with a bun! All the others we may turn round."
+::: {.verse}
+**For Every Witness**
 
-"Nine evenings," said Oliver, "and on four of them it was a yellow cab. *Four ninths.*"
+| First ask how many cabs there are
+|     Of each, before he came.
+| Then ask how often such a car
+|     Would make him say the same.
+|
+| Then multiply, and add the two,
+|     For both can make him speak.
+| The yellow share of both will do:
+|     That is the chance you seek.
+:::
 
-The man from the lamp office counted the buns. Then he counted them again, and this time he touched them. "That's less than a half," he said.
+The judgement was read out on Friday. After the lunch there were $26$ plates, one for each evening on which the baker would say yellow. The Blue Company washed $18$ and the Yellow Company $8$, and both complained, from which the judge concluded that he had been just. Who had really driven through the tulips nobody ever learnt.
 
-"But I'm right four times of five!" cried the witness. All his spectacles were shaking.
-
-![Figure 2. Thirty evenings on the tiles. A bun lies where the witness says "yellow".](figs/2-tiles.svg)
-
-## The witness is not worse than before
-
-Nobody wanted to hurt the witness, and Oliver least of all, because he knew how it is when one has a good number and somebody takes it away.
-
-"You *are* right four times of five," he said. "Look. Here are four yellow ones where you say 'yellow', and there are twenty blue ones where you say 'blue'. That's twenty-four of thirty. You haven't become any worse."
-
-"Twenty-four thirtieths," said the witness. He pushed up his spectacles. "Four fifths."
-
-"But when you're wrong, then you are nearly always wrong about a blue one," said Alice, "because there are so many of them. There are so many blue cabs that even the few mistakes with them are more than all the yellow cabs."
-
-"And if I had said 'blue'?" asked the witness.
-
-They looked at the cards without a bun. There were twenty-one, and only one of them was yellow. "Then we'd be almost sure," said Alice. "Twenty of twenty-one. It's the same eyes. It's just easier to be right about blue in this town."
-
-"So was it no use at all?" he asked. "That I got up and came here?"
-
-"It was a lot of use," said Oliver. "Before, it was a sixth. Now it's four ninths. You've pushed it a very long way. You just haven't pushed it over the half."
-
-The judge had come down her ladder and stood among the buns. She was not much taller than Alice. "I have to write one word into the book," she said. "*Probably* or not. Four ninths isn't probably." She struck with her hammer against the edge of the bath, and nobody heard it, and everybody knew that it had been done.
-
-Corlod sat down on the floor. She did not laugh, and she did not say anything clever. After a while she took the bun from the next card, and it was a blue one, and she ate it.
+During the washing-up the baker looked out of the window. The lamp of the hotel was on, and on the wall below it sat the cat. "Whenever the cat sits there, the lamp is on," he said, "I am sure." Has the one anything to do with the other, and how would one find out?
 
 ## The mathematical secret
 
-::: verse
-| Ask first how many cabs there were,
-| and then how well he sees.
-| Who only asks the second, sir,
-| gets answers such as these.
+> **Multiplication rule:** if $\mathbb P(A)>0$, then $\mathbb P(A\cap B)=\mathbb P(A)\,\mathbb P(B\mid A)$.
+>
+> **Total probability:** let $A_1,A_2,\dots$ be finitely many or countably many events that do not overlap and together contain all cases, each with a chance larger than $0$. Then $\mathbb P(B)=\mathbb P(A_1)\,\mathbb P(B\mid A_1)+\mathbb P(A_2)\,\mathbb P(B\mid A_2)+\cdots$ for each event $B$.
+>
+> **Rule of Bayes:** if also $\mathbb P(B)>0$, then $\mathbb P(A_i\mid B)=\dfrac{\mathbb P(A_i)\,\mathbb P(B\mid A_i)}{\mathbb P(B)}$ for each of the cases $A_i$.
 
-*On the wall of the court, above the taps. It has hung there since that Monday.*
+Read the last rule from right to left. $\mathbb P(A_i)$ is how sure one was before, $\mathbb P(B\mid A_i)$ how well this case explains what one has seen, and $\mathbb P(B)$ is the sum over all cases from the rule before. "Countably many" means that one can number them, $1,2,3$ and so on, also without an end.
+
+## Alice's notebook
+
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Multiplication rule | A walk along one branch of the tree | The chance that two things both happen |
+| Total probability | Two branches that both end in "Yellow!" | A chance that has several ways |
+| Rule of Bayes | 8 plates for yellow and 18 for blue | Turn the question round |
+| The chance before | The same baker in four towns | Not to forget how rare a thing is |
+| Four steps | The lid of the judge's desk | Every witness, every test |
+
+## Think about it
+
+1. The postwoman was at the corner as well. Of ten yellow cabs she calls seven yellow, and of ten blue ones she calls one yellow. She says that the cab was yellow. What is the chance that it was, if she is the only witness? Is her word worth more than that of the lamplighter?
+2. When the baker says blue, he is nearly always right. Why is that no praise for his eyes?
+3. What would the baker's word be worth in a town that has no yellow cabs at all? What does the rule say, and what do you say?
+
+::: {.answers}
+**Answers.** 1. There are 10 and 90 cabs. Seven yellow and nine blue ones make her say yellow, so the chance is $\frac7{16}\approx0.44$. Her word is worth more, although she misses more yellow cabs than he does, because she rarely calls a blue one yellow. 2. Of a hundred cabs ninety are blue. Somebody who always says blue, with his eyes shut, is right nine times of ten. The baker's word raises that to $\frac{72}{74}\approx0.97$. 3. Step 1 has the number $0$, and $0$ times anything is $0$. The chance stays $0$, whatever he says. If one hears "yellow" there from many good witnesses, one should doubt that the $0$ was right. The rule never doubts it.
 :::
 
-Let $Y$ be the event that it was a yellow cab, and $S$ that the witness says "yellow". Oliver used three rules, one after the other.
+## History notes
 
-**The multiplication rule.** The chance that both happen is the chance of the first, times the chance of the second when the first is known: $P(Y \cap S) = P(Y)\,P(S \mid Y)$. It is the formula of the last tale, read from the other side. Here it is $\frac16 \cdot \frac45 = \frac4{30}$.
+**A paper from a drawer.** Thomas Bayes was a minister in Tunbridge Wells in England and died in 1761. The rule that has his name was not printed while he lived. Richard Price, a friend, found an essay "among the papers of our deceased friend Mr Bayes" and sent it to the Royal Society, because in his opinion it had "great merit". It asks how one can judge the chance of an event from the number of times that it has happened and failed. It was printed in 1764.
 
-**Total probability.** The cab was either yellow or not. So "he says yellow" has two parts, and we add them:
+*Source: J. J. O'Connor and E. F. Robertson, "Thomas Bayes", MacTutor.*
 
-$$P(S) = P(Y)\,P(S \mid Y) + P(Y^c)\,P(S \mid Y^c) = \frac16\cdot\frac45 + \frac56\cdot\frac15 = \frac9{30}.$$
+**The cab in the laboratory.** Psychologists have put a question about a cab to hundreds of people. There $85$ of a hundred cabs are green and $15$ blue, and a witness who is right $80$ times of a hundred says blue. The answer is $\frac{12}{12+17}\approx0.41$. In a study of 1981 students were asked to think aloud. One found that the two numbers were things "that you can't really put together". Another started from the $80$ per cent and came to "about three-quarters".
 
-The same works with three parts or with a thousand, as long as they do not overlap and together are everything.
-
-**Bayes's rule.** We know how sure the witness is when we know the cab. We want to know how sure the cab is when we know the witness. For this we divide the part that we want by all the parts:
-
-$$P(Y \mid S) = \frac{P(Y)\,P(S \mid Y)}{P(S)} = \frac{4/30}{9/30} = \frac49.$$
-
-The man from the lamp office had the four fifths, and that is $P(S \mid Y)$. He took it for $P(Y \mid S)$. In the court they are only a small line apart.
-
-![Figure 3. All evenings as a square. The wide part is blue. What he calls yellow is dark, and more of it lies on the wide side.](figs/2-square.svg)
-
-| 30 evenings | "yellow" | "blue" | Sum |
-| --- | --- | --- | --- |
-| yellow cab | 4 | 1 | 5 |
-| blue cab | 5 | 20 | 25 |
-| Sum | 9 | 21 | 30 |
-
-## Try it at home: the witness with the closed eye
-
-You need thirty cards from a pack, five red ones and twenty-five black ones, and a die. One person draws a card and throws the die, and both stay hidden. If the die shows a six, this person has to say the wrong colour, and otherwise the right one. So this is a witness who is right five times of six. Whenever the witness says "red", the others make a bet. Is the card really red?
-
-Play it thirty times or more, and put the card back each time. With five red cards, about eight evenings of thirty will be called red, and only about half of them are. Then take fifteen red cards and fifteen black ones, and the same witness becomes a very good one.
-
-::: {.play #window-witness}
-![](figs/play-still.svg)
-
-**The witness at the window.** There are thirty cabs, and each drives past on ten evenings. You choose how many of them are yellow and how good the witness is, and the court wants a certain answer each time. *On paper: draw a rectangle of thirty by ten squares and shade all evenings on which the witness says "yellow".*
-:::
-
-## Puzzles
-
-1. The cook at the customs house guesses from the footsteps whether a guest wants tea or coffee. One guest in four wants coffee. The cook is right nine times of ten, for both kinds. He says: "Coffee!" How sure is it?
-2. A bell in the harbour rings when a ship comes in. It works well: of a hundred ships it misses one. On evenings without a ship it rings only once in a hundred times, because of a gull. But a ship comes only on one evening in a hundred. Now it rings. Do you put on your shoes?
-3. A second town has thirty cabs too, and fifteen of them are yellow. The same witness stands at a window there and says "yellow". What does the court write into the book?
-
-::: answers
-**1.** Think of forty guests. Ten want coffee, and he says "coffee" for nine of them. Thirty want tea, and he says "coffee" for three of them. Nine of twelve is three quarters, and so he is probably right. **2.** Think of ten thousand evenings. A ship comes on a hundred, and it rings for 99 of them. On the other 9,900 evenings it rings 99 times too. So it is exactly a half, and you may keep your slippers on or not. **3.** Twelve times he is right about yellow, and three times wrong about blue. That is twelve of fifteen, or four fifths, and this *is* probably. When there are as many yellow cabs as blue ones, the man from the lamp office is right, and nobody would ever notice his mistake.
-:::
-
-## Where the story is not quite true
-
-The witness made exactly one mistake in five, with yellow as well as with blue. Real eyes do not do that. In yellow light a blue cab looks different again, and a person who has just quarrelled with Corlod sees more yellow than others. In such a case one needs two numbers, one for yellow and one for blue, and the rule can take them both.
-
-And nobody can really let the evening happen thirty times. The tiles are a way to count. If the numbers are not so friendly, one gets half a bun, and then the formula is better.
-
-## On the landing
-
-Outside, the lamps were already lit, and round each of them was a yellow ball of fog. The man from the lamp office stood on the steps of the court and folded his bill. "Then it was probably one of the blue ones," he said. "They belong to the town. So do I." He thought about it. "Now I have to send the bill to myself."
-
-"The rule says nothing about blue ones," said the judge. She had put on a coat which reached down to the ground. "The lamp stays broken, and the matter stays open. But the licence stays too, for the moment."
-
-"For the moment?" asked Corlod.
-
-"Excuse me," said a voice from behind.
-
-It was a woman with a tall hat, and in each hand she had another one. She had the hat shop next to the spectacles. She had not come earlier, because she had had a customer with a difficult head.
-
-"I was at my window too," she said. "It's the one beside his. I've seen it as well. It was yellow."
-
-The judge looked at the clock, and then at her ladder, which was already locked away. "Tomorrow," she said.
-
-Oliver still held half a bun with half a paw on it. "Two witnesses," he said softly. "Then we need more buns."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was it? · The minister and his friend**
-
-Thomas Bayes was a minister in Tunbridge Wells in England. When he died in 1761, he left an essay about chances among his papers, and he had not published it. His friend Richard Price found it there and sent it to the Royal Society in London. "I now send you an essay which I have found among the papers of our deceased friend Mr Bayes," he wrote, "and which, in my opinion, has great merit." So it was printed after all. Bayes asked there how one can judge a chance if one has only seen how often a thing has happened. The rule of our tale has his name today, and he never knew it.
-
-*Source: J. J. O'Connor and E. F. Robertson, Thomas Bayes, MacTutor History of Mathematics, mathshistory.st-andrews.ac.uk.*
-:::
-
-::: card
-**It really happened · The question with the cabs**
-
-Psychologists have put a question like ours to hundreds of people. In a city 85 percent of the cabs are green and 15 percent blue. A witness saw a blue one at night, and he is right in 80 percent of the cases. How sure is it that the cab was blue? By Bayes's rule it is 0.41, less than a half. In 1981 three researchers in Massachusetts wrote down how students thought about it aloud. One said: "It's 50-50." One came to three quarters. And one said that there are "these two things that you can't really put together". That is a good description of Alice at five o'clock.
-
-*Source: A. D. Well, A. W. Pollatsek and C. E. Konold, Probability Estimation and the Use and Neglect of Base-Rate Information, University of Massachusetts, 1981, ERIC ED286759.*
-:::
-
-::: links
-**Next tale:** 2.3, *Two Things That Know Nothing of Each Other*, where two witnesses are not always twice as much as one.
-
-**Look back:** 2.1, *Now You Know a Little*. There a fact was sure and crossed cards out. Here a word is only nearly sure, and it crosses out some evenings of each card.
-
-**A postcard from the station P2** (Statistics): *"Dear Oliver, we have your thirty tiles here too, but nobody has told us how many of them are yellow. We argue about it at breakfast, at lunch and at dinner. Please bring buns."*
-
-**In the Math3 Handbook:** P1, section 2.2, proposition `prop:cp-multiplication-rule` and theorems `thm:total-probability` and `thm:bayes`.
-:::
+*Source: A. D. Well and others, "Probability Estimation and the Use and Neglect of Base-Rate Information", Technical Report, 1981, ERIC ED286759.*
