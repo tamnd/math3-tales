@@ -18,15 +18,15 @@ TEXT = {
                 'A map: the string and its speed give an area. The area gives a sum with a rest and the slow sum. The rule for two times leads from the string to the fast sums, which need the sum with a rest too']),
     'vi': dict(
         pay='số lần trả', coins='đồng xu', post='cọc', drain='lỗ thoát nước', soap='xà phòng', height='độ cao trên cọc, tính bằng mét', time='phút cho mỗi mét', area='diện tích: π/4', t='t', value='giá trị', terms='số hạng của mỗi tổng', error='sai số',
-        ways=('cả mét một lúc', '1/2 và 1/3', '1/5 và 1/239'),
+        ways=('đi cả mét một lần', '1/2 và 1/3', '1/5 và 1/239'),
         boxes=dict(string=('Sợi dây', 'độ cao tan x'), speed=('Tốc độ', 'tan′ = 1 + tan²'), area=('Thời gian là diện tích', 'π/4 dưới 1/(1 + t²)'), rest=('Tổng kèm phần dư', '1 − t² + t⁴ − phần dư'), slow=('Tổng chậm', '1 − 1/3 + 1/5 − ...'),
-                   add=('Hai khoảng thời gian', 'quy tắc cho tan(x + y)'), fast=('Các tổng nhanh', '1/5 và 1/239')),
+                   add=('Hai khoảng thời gian', 'công thức tan(x + y)'), fast=('Các tổng nhanh', '1/5 và 1/239')),
         titles=['Ba mươi điểm ngoằn ngoèo quanh đường 3,1416. Bắt đầu ở 4 và 2,67 rồi chậm chạp sát lại đường ấy',
-                'Đường tròn có bánh xà phòng, một sợi dây từ tâm qua xà phòng đến cái cọc dựng đứng ở khoảng cách 1. Vết dây trên cọc cao tan x',
+                'Đường tròn có bánh xà phòng, một sợi dây từ tâm qua xà phòng đến cái cọc dựng đứng ở khoảng cách 1. Điểm chạm trên cọc cao tan x',
                 'Đường cong 1 chia 1 cộng t bình phương từ 0 đến 1,5. Đường này giảm từ 1 xuống một nửa tại t = 1, diện tích đến đó được tô màu',
                 'Đường cong từ 0 đến 1 và ba tổng: 1 nằm trên, 1 trừ t bình phương nằm dưới, 1 trừ t bình phương cộng t mũ bốn nằm trên',
                 'Ba đường đi xuống theo số hạng từ một đến sáu. Đường thứ nhất ở trên một phần mười, đường thứ hai xuống một phần trăm nghìn, đường thứ ba dưới một phần trăm triệu',
-                'Sơ đồ: sợi dây và tốc độ cho một diện tích. Diện tích cho tổng kèm phần dư và tổng chậm. Quy tắc cho hai khoảng thời gian dẫn từ sợi dây đến các tổng nhanh, các tổng này cũng cần tổng kèm phần dư']),
+                'Sơ đồ: sợi dây và tốc độ cho một diện tích. Diện tích cho tổng kèm phần dư và tổng chậm. Công thức cộng của tang dẫn từ sợi dây đến các tổng nhanh, các tổng này cũng cần tổng kèm phần dư']),
 }
 
 
@@ -123,7 +123,7 @@ def sums(t, num):
         s.add(f'<g stroke-dasharray="{dash}">')
         s.curve([at(k / 50, sum((-1)**j * (k / 50)**(2 * j) for j in range(last + 1))) for k in range(51)], ORANGE, 2.5)
         s.add('</g>')
-        s.text(at(1, 0)[0] + 12, at(0, 1 if last != 1 else 0)[1] + (0, 5, 20)[last], words, at='start', size=15)
+        s.text(at(1, 0)[0] + 12, at(0, 1 if last != 1 else 0)[1] + (-8, 5, 14)[last], words, at='start', size=15)
     s.curve([at(k / 50, 1 / (1 + (k / 50)**2)) for k in range(51)], BLUE, 4)
     s.text(at(1, 0)[0] + 12, at(0, .5)[1] + 6, '1/(1 + t²)', BLUE, at='start', bold=True)
     return s

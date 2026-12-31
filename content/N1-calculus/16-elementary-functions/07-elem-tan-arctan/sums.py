@@ -46,4 +46,5 @@ if __name__ == '__main__':
     assert (p, q) == (Fraction(5, 12), Fraction(120, 119)) and (q - 1) / (1 + q) == Fraction(1, 239)
     for n in range(1, 7):
         print(n, round(float(paid(n)), 6), round(float(halves(n)), 6), round(float(machin(n)), 8))
+    assert ERRORS['machin'][3] < 1e-6 < ERRORS['machin'][2] and .9e-3 < abs(float(paid(1000)) - pi) < 1.1e-3 and round(1 + 3**2) == 10 and round(.6 / .8, 2) == .75
     print(1e6 / 60 / 24 / 365, float(arc(Fraction(1, 2), 3)), atan(.5))
