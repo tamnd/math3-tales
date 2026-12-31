@@ -1,4 +1,4 @@
-"""The six pictures of D1 11.7, drawn from the tables of bridges in sums.py."""
+"""The seven pictures of D1 11.7, drawn from the tables of bridges in sums.py."""
 from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
 from sums import ALL, APART, BIG, BRIDGES, CLEARED, CUT, FIVE, LEFT, PULLED, ROUND, det, strike, table
 
@@ -7,25 +7,27 @@ AT = dict(A=(60, 50), B=(230, 40), C=(420, 40), D=(90, 190), E=(270, 180), F=(41
 BESIDE = dict(A=(-26, 6), B=(0, -22), C=(0, -22), D=(-26, 6), E=(0, 36), F=(0, 36), G=(27, 6))
 TEXT = {
     'en': dict(
-        before='before', after='after', shut='closed', tight='pulled tight', whole='all eight',
+        before='before', after='after', shut='closed', tight='pulled tight', pull=['B joined to E', 'pulling', 'one island'], whole='all eight',
         road=[('Table', 'bridges as numbers'), ('All rows', 'give only zero'), ('One island out', 'and it counts'), ('Close or pull', 'the reason'),
               ('Four turns', '144 nets'), ('Zero', 'the map is in parts')],
         titles=['The map of the seven islands. Arn has 2 bridges, Bor 4, Cal 4, Dun 3, Eld 4, Fyr 3 and Gor 2',
                 'The map of Arn, Bor, Dun and Eld with five bridges, and the table with four rows and columns. The row and the column of Eld are grey',
-                'Five small maps with the determinants 3, 4, 8, 16 and 0',
+                'Five small maps with their tables and the determinants 3, 4, 8, 16 and 0',
+                'Three maps: Bor is joined to Eld, then Bor is pulled close to Eld, then both are one island with two bridges from Dun side by side',
                 'Three maps: all five bridges with 8 nets, the bridge from Bor to Eld closed with 3 nets, and Bor pulled to Eld with 5 nets',
                 'Two tables with six rows. In the second one there are zeros below the diagonal in the first four columns',
                 'Six steps: table, all rows, one island out, close or pull, four turns, zero']),
     'vi': dict(
-        before='trước', after='sau', shut='đóng cầu', tight='kéo sát', whole='cả tám tấm',
-        road=[('Lập bảng', 'cầu thành con số'), ('Để nguyên', 'chỉ được số 0'), ('Bỏ một đảo', 'là đếm được'), ('Đóng hoặc kéo', 'lý do ở đây'),
+        before='trước', after='sau', shut='bỏ cầu', tight='kéo sát', pull=['B nối với E', 'đang kéo', 'thành một đảo'], whole='cả tám tấm',
+        road=[('Lập bảng', 'cầu thành con số'), ('Để nguyên', 'chỉ được số 0'), ('Bỏ một đảo', 'là đếm được'), ('Bỏ hoặc kéo', 'lý do ở đây'),
               ('Quay bốn lượt', '144 tấm lưới'), ('Số 0', 'bản đồ nhiều mảng')],
         titles=['Bản đồ bảy đảo. Arn có 2 cầu, Bor 4, Cal 4, Dun 3, Eld 4, Fyr 3 và Gor 2',
                 'Bản đồ Arn, Bor, Dun và Eld với năm chiếc cầu, cùng bảng bốn hàng bốn cột. Hàng và cột của Eld màu xám',
-                'Năm bản đồ nhỏ với các định thức 3, 4, 8, 16 và 0',
-                'Ba bản đồ: đủ năm cầu có 8 tấm lưới, đóng cầu từ Bor đến Eld có 3 tấm, kéo Bor sát vào Eld có 5 tấm',
+                'Năm bản đồ nhỏ với bảng của chúng và các định thức 3, 4, 8, 16 và 0',
+                'Ba bản đồ: Bor nối với Eld, rồi Bor được kéo lại gần Eld, rồi hai đảo thành một và có hai chiếc cầu nằm cạnh nhau từ Dun đến',
+                'Ba bản đồ: đủ năm cầu có 8 tấm lưới, bỏ cầu từ Bor đến Eld có 3 tấm, kéo Bor sát vào Eld có 5 tấm',
                 'Hai bảng sáu hàng. Ở bảng thứ hai, trong bốn cột đầu, dưới đường chéo toàn số 0',
-                'Sáu bước: lập bảng, để nguyên, bỏ một đảo, đóng hoặc kéo, quay bốn lượt, số 0']),
+                'Sáu bước: lập bảng, để nguyên, bỏ một đảo, bỏ hoặc kéo, quay bốn lượt, số 0']),
 }
 
 
@@ -76,14 +78,46 @@ def struck(t, num):
 
 
 def five(t, num):
-    s = Sheet(700, 200)
+    s = Sheet(700, 322)
     maps = [('ABD', ['AB', 'AD', 'BD']), ('ABDE', ROUND), ('ABDE', FIVE), ('ABDE', ALL), ('ABDE', APART)]
     for i, (isles, bridges) in enumerate(maps):
         x = 8 + 138.5 * i
-        s.rect(x, 8, 130, 184, SAND, r=9)
+        s.rect(x, 8, 130, 306, SAND, r=9)
         p = square(x + 30, 36, 70, 74)
-        draw_map(s, {v: p[v] for v in isles}, bridges, r=13)
-        s.text(x + 65, 174, str(det(strike(isles, bridges, isles[-1])[1])), size=26, bold=True)
+        draw_map(s, {v: p[v] for v in isles}, bridges, r=13, out=isles[-1])
+        rows = strike(isles, bridges, isles[-1])[1]
+        n = len(rows)
+        s.matrix(x + 67.5 - n * 18, 142 + (3 - n) * 17, words(rows), 31, 29, lambda a, b: (BLUE, .16) if a == b else ('#fff', 1))
+        s.text(x + 65, 294, str(det(rows)), size=26, bold=True)
+    return s
+
+
+def joined(s, x, y=0):
+    """Bor and Eld as one island, with two bridges from Dun side by side."""
+    p, new = square(x + 46, y + 76, 116, 84), (x + 162, y + 118)
+    s.line(*p['A'], *new, WOOD, 8)
+    s.line(*p['A'], *p['D'], WOOD, 8)
+    s.path(f'M{x + 46} {y + 160}Q{x + 88} {y + 118} {x + 162} {y + 118}', stroke=WOOD, width=8)
+    s.path(f'M{x + 46} {y + 160}Q{x + 122} {y + 172} {x + 162} {y + 118}', stroke=WOOD, width=8)
+    isle(s, *p['A'], 'A', r=14)
+    isle(s, *p['D'], 'D', r=14)
+    isle(s, *new, 'BE', DARK, 20)
+
+
+def pulling(t, num):
+    s = Sheet(700, 200)
+    for i, title in enumerate(t['pull']):
+        x = 8 + 238 * i
+        s.rect(x, 8, 208, 184, SAND, r=9)
+        s.text(x + 104, 36, title, bold=True)
+        p = square(x + 46, 76, 116, 84)
+        if i == 1:
+            p |= dict(B=(x + 162, 98), E=(x + 162, 144))
+        if i < 2:
+            draw_map(s, p, FIVE, hot=['BE'], out='E')
+            s.arrow(x + 213, 100, x + 233, 100, GREY, 2)
+        else:
+            joined(s, x)
     return s
 
 
@@ -99,14 +133,7 @@ def split(t, num):
             draw_map(s, p, bridges, hot=['BE'], out='E')
             rows = strike('ABDE', bridges, 'E')[1]
         else:
-            new = (x + 162, 118)
-            s.line(*p['A'], *new, WOOD, 8)
-            s.line(*p['A'], *p['D'], WOOD, 8)
-            s.path(f'M{x + 46} 160Q{x + 88} 118 {x + 162} 118', stroke=WOOD, width=8)
-            s.path(f'M{x + 46} 160Q{x + 122} 172 {x + 162} 118', stroke=WOOD, width=8)
-            isle(s, *p['A'], 'A', r=14)
-            isle(s, *p['D'], 'D', r=14)
-            isle(s, *new, 'BE', DARK, 20)
+            joined(s, x)
             rows = strike('ADE', PULLED, 'E')[1]
         n = len(rows)
         wide = n * 45 - 5
@@ -142,7 +169,7 @@ def road(t, num):
 
 
 def draw(lang, t, num):
-    for n, (picture, title) in enumerate(zip([big, struck, five, split, wheels, road], t['titles'], strict=True), 1):
+    for n, (picture, title) in enumerate(zip([big, struck, five, pulling, split, wheels, road], t['titles'], strict=True), 1):
         picture(t, num).save(f'{n:02d}', lang, title)
 
 

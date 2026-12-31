@@ -7,9 +7,9 @@ by: "The mayor of Eld, when the machine came in"
 
 It cost nothing to say, so the mayors had said it: each net that can hang under the eleven bridges shall shine for one evening, so that no bridge feels forgotten. Dallisk, who would have to hang the cables, asked only for how many evenings she should pack her supper.
 
-Oliver counted. He drew each net on a card, piled up the cards, and there were 139. To be safe he did it again with new cards, and there were 151. The third pile had 144. A net that has been forgotten leaves no gap in a pile, and a net that has been drawn twice looks perfectly honest. So now he had three numbers, and he did not know if even one of them was right.
+Oliver counted. He drew each net on a card, piled up the cards, and there were 139. To be safe he did it again with new cards, and there were 151. The third pile had 144. A net that has been forgotten leaves no gap in a pile, and a net that has been drawn twice looks perfectly honest. So now he had three numbers, and he did not know if one of them was right.
 
-The telegrams of tale 11.6 could not help him. They count the nets if a cable may hang between any two islands, and here it may hang only under a bridge. The bridges go from Arn to Bor, Arn to Dun, Bor to Cal, Bor to Dun, Bor to Eld, Cal to Eld, Cal to Fyr, Cal to Gor, Dun to Eld, Eld to Fyr and Fyr to Gor. This list is the graph, and the drawing does not matter.
+The telegrams of tale 11.6 could not help him. They count the nets if a cable may hang between any two islands, and here it may hang only under a bridge. The bridges go from Arn to Bor, Arn to Dun, Bor to Cal, Bor to Dun, Bor to Eld, Cal to Eld, Cal to Fyr, Cal to Gor, Dun to Eld, Eld to Fyr and Fyr to Gor.
 
 ![Figure 1. The seven islands and the eleven bridges. Beside each island stands the number of its bridges.](figs/01-en.svg)
 
@@ -19,7 +19,7 @@ Then Professor Abel had his machine brought over on a barrow. It is a wooden fra
 
 We try it first where we know the answer. Take only Arn, Bor, Dun and Eld with the five bridges between them. A net needs three cables. In tale 11.3 we chose three bridges out of five in ten ways, and two of these choices close a ring. So there are $8$ nets, and the machine ought to say eight.
 
-Each island gets a row and a column. Where its own row and its own column meet, we write how many bridges it has. In all other places stands $-1$ if there is a bridge between the two islands, and $0$ if there is none.
+Each island gets a row and a column. Where its own row and its own column meet, we write how many bridges it has. These places form the **diagonal**, from the upper left to the lower right corner. In all other places stands $-1$ if there is a bridge between the two islands, and $0$ if there is none.
 
 | | Arn | Bor | Dun | Eld |
 |---|---:|---:|---:|---:|
@@ -28,13 +28,13 @@ Each island gets a row and a column. Where its own row and its own column meet, 
 | **Dun** | -1 | -1 | 3 | -1 |
 | **Eld** | 0 | -1 | -1 | 2 |
 
-This table is called the **Laplace matrix** of the graph. In A1, tale 9.3, it told how water flows between basins, and here it will count. Each row adds up to zero, because each bridge of an island is counted once in the number of its bridges and once as $-1$.
+A table of numbers like this is called a matrix, and this one is the **Laplace matrix** of the graph. Each row adds up to zero, because each bridge of an island is counted once in the number of its bridges and once as $-1$.
 
-To each square table belongs one number, its **determinant**. We know it from A1, Chapter 7, and from there we take three rules without proving them again. *One may add a multiple of one row to another row, and the determinant stays the same. If there are only zeros below the first number of the first column, the determinant is this first number times the determinant of what is left without the first row and the first column. If a whole row is zero, the determinant is zero.* For two rows $\begin{pmatrix}a&b\\c&d\end{pmatrix}$ it is $ad-bc$.
+The **determinant** is one number that is calculated from all numbers of a square table. For two rows $\begin{pmatrix}a&b\\c&d\end{pmatrix}$ it is $ad-bc$, and a larger table is made smaller by three rules until only two rows are left. The rules are proved in A1, Chapter 7. *One may add a multiple of one row to another row, and the determinant stays the same. If there are only zeros below the first number of the first column, the determinant is this first number times the determinant of what is left without the first row and the first column. If a whole row is zero, the determinant is zero.*
 
 Oliver set all sixteen wheels, Alice turned the crank, and the machine showed 0.
 
-It could not do anything else. The table says the same across and down, so each column adds up to zero as well. If one adds all the other rows to the last one, the last row is all zeros. This happens with every map. The whole table has nothing to say about nets.
+It could not be otherwise. The table says the same across and down, so each column adds up to zero as well. If one adds all the other rows to the last one, the last row is all zeros. This happens with every map, so the whole table does not count the nets.
 
 ## One island goes
 
@@ -50,35 +50,33 @@ Below the 2 there are only zeros. So the determinant is
 
 $$2\cdot\left(\frac52\cdot\frac52-\frac32\cdot\frac32\right)=2\cdot\left(\frac{25}4-\frac94\right)=2\cdot 4=8.$$
 
-Eight! And eight came out again when they struck out Arn, Bor or Dun in the place of Eld. That made them curious, and they gave the machine more small maps.
+Eight! And eight came out again when they struck out Arn, Bor or Dun in the place of Eld. That made them curious, and they gave the machine more small maps. For three islands in a ring one can do the sum in one's head: without the third island the table is $\begin{pmatrix}2&-1\\-1&2\end{pmatrix}$, and $2\cdot2-1=3$.
 
-![Figure 3. Five small maps. Below each one stands the determinant after one island has been struck out.](figs/03-en.svg)
+![Figure 3. Five small maps. Below each one stands its table without the grey island, and below the table its determinant.](figs/03-en.svg)
 
-| Map | Table without one island | Determinant | Nets |
-|---|---|---:|---|
-| Ring of three | 2, 2 and all else $-1$ | 3 | one of three cables is missing |
-| Ring of four | 2, 2, 2 | 4 | one of four cables is missing |
-| Five bridges | 2, 3, 3 | 8 | ten choices less two rings |
-| All six bridges | 3, 3, 3 | 16 | as in tale 11.6 |
-| Two separate pairs | 1, 1, 1 | 0 | none, the map is in two parts |
-
-(The second column gives only the numbers on the diagonal from the upper left to the lower right corner.)
+| Map | Determinant | Nets |
+|---|---:|---|
+| Ring of three | 3 | one of three cables is missing |
+| Ring of four | 4 | one of four cables is missing |
+| Five bridges | 8 | ten choices less two rings |
+| All six bridges | 16 | as in tale 11.6 |
+| Two separate pairs | 0 | none, the map is in two parts |
 
 ::: {.verse}
 **How to Fill the Wheels**
 
 | The bridges of an isle go where
 |     Its row and column meet.
-| A minus one stands for each bridge,
+| Where two are joined, put minus one,
 |     And zeros fill the sheet.
 
 | Strike out one island, row and all,
-|     And column. What remains
-| Will give the number of the nets
-|     The map of isles contains.
+|     And column too. Then turn.
+| The number that the wheels will show
+|     Is what you want to learn.
 :::
 
-It fits five times. But five maps that fit are no reason. Why should a machine that only adds up rows know anything about cables?
+It fits five times. But why should a machine that only adds up rows know anything about cables?
 
 ## A bridge is closed, a bridge is pulled tight
 
@@ -86,22 +84,30 @@ Take one bridge at the struck island, for example the one from Bor to Eld, and a
 
 *The nets without it.* We close the bridge. Then Arn, Bor and Dun form a ring, and Eld hangs on Dun alone. The ring must be open in one of three places. That makes $3$ nets.
 
-*The nets with it.* In these nets Bor and Eld are always joined. So we may pull this cable tight, until the two islands bump into each other and are one island. Now there are three islands and four bridges, and two of the bridges go from Dun to the new island. A net needs two cables here. There are six ways to choose two bridges out of four, and only the two bridges side by side would close a ring. That makes $5$ nets. And each of them, with the tight cable added, is one of the nets that we are looking for.
+*The nets with it.* In these nets Bor and Eld are always joined. So we may pull this cable tight, until the two islands bump into each other and are one island. Now there are three islands and four bridges, and two of the bridges go from Dun to the new island, side by side.
 
-![Figure 4. The eight nets are split. In the middle the bridge from Bor to Eld is closed, on the right it is pulled tight. Below each map stands its table without Eld.](figs/04-en.svg)
+![Figure 4. The bridge from B to E is pulled tight. The bridges from D to B and from D to E end up side by side.](figs/04-en.svg)
 
-So $8=3+5$. Now look at what happens in the table. Eld is struck out. If the bridge is closed, a single number changes: the 3 of Bor becomes a 2. If the bridge is pulled tight, Bor sits on the struck island, so its row and its column are struck out as well. And for determinants there is a rule, also from A1, Chapter 7: *if a number on the diagonal is made smaller by 1, the determinant gets smaller by the determinant of the table without this row and this column.* Here it says
+In tale 11.1 the mayors did not allow two cables between the same two islands. Here two bridges side by side come from the pulling, and we have to keep them both, because they were two different bridges before. A net needs two cables here. There are six ways to choose two bridges out of four, and only the two bridges side by side would close a ring. That makes $5$ nets. And each of them, with the tight cable added, is one of the nets that we are looking for.
+
+![Figure 5. The eight nets are split. In the middle the bridge from Bor to Eld is closed, on the right it is pulled tight. Below each map stands its table without Eld.](figs/05-en.svg)
+
+So $8=3+5$. Now look at what happens in the table. Eld is struck out. If the bridge is closed, a single number changes: the 3 of Bor becomes a 2. If the bridge is pulled tight, Bor sits on the struck island, so its row and its column are struck out as well. For determinants there is a rule that fits this. With two rows one can see it. Make the first number smaller by 1:
+
+$$\det\begin{pmatrix}a-1&b\\c&d\end{pmatrix}=(a-1)d-bc=(ad-bc)-d.$$
+
+The determinant has become smaller by $d$, and $d$ is what is left if the row and the column of the changed number are struck out. The same is true for larger tables (A1, Chapter 7): *if a number on the diagonal is made smaller by 1, the determinant gets smaller by the determinant of the table without this row and this column.* For our table it says
 
 $$\det\begin{pmatrix}2&-1&-1\\-1&3&-1\\-1&-1&3\end{pmatrix}=\det\begin{pmatrix}2&-1&-1\\-1&2&-1\\-1&-1&3\end{pmatrix}+\det\begin{pmatrix}2&-1\\-1&3\end{pmatrix},$$
 
 and this is again $8=3+5$. The nets and the determinant are split in the same way.
 
-With each of the two smaller maps one can do it again, and again after that. (If there are $k$ bridges side by side between two islands, their table has $-k$. If a bridge leads from an island to itself after the pulling, no net can use it, and we forget it.) Each time the map has one bridge less or one island less, so it comes to an end. What does the end look like?
+With each of the two smaller maps one can do it again, and again after that. (If there are $k$ bridges side by side between two islands, their table has $-k$. If one of two such bridges is pulled tight, the other one leads from the new island to itself. No net can use it, and we forget it.) Each time the map has one bridge less or one island less, so it comes to an end. What does the end look like?
 
 - Only two islands are left, with $k$ bridges between them. Then there are $k$ nets, and the table without one island is the single number $k$.
 - There are more islands, but the struck island has no bridge any more. Then there is no net. And in the table no row has a bridge to the missing island, so each row adds up to zero, and the determinant is 0.
 
-At the end the two numbers are equal, and on the way they are split and added in the same way. So they are equal for every map. We have never asked which island was struck out, so each one gives the same number. This is the **matrix-tree theorem**.
+At the end the two numbers are equal, and on the way they are split and added in the same way. So they are equal for every map, whichever island was struck out. This is the **matrix-tree theorem**.
 
 ::: {.verse}
 **Eight Is Three and Five**
@@ -114,7 +120,7 @@ At the end the two numbers are equal, and on the way they are split and added in
 
 ## Forty-nine wheels
 
-Now the machine got the big map. Again they struck out Eld. The order of the six others is free, if the rows and the columns have the same order. Alice took Arn, Gor, Dun, Fyr, Bor, Cal, since that puts many zeros at the beginning. Four turns of the crank were enough:
+Now the machine got the big map. Again they struck out Eld. The order of the six others is free: if two islands change places, two rows and two columns do so, and the determinant changes its sign twice. Alice took Arn, Gor, Dun, Fyr, Bor, Cal, since that puts many zeros at the beginning. Four turns of the crank were enough, one for each row that was added to others:
 
 | This row | times | was added to |
 |---|---:|---|
@@ -123,19 +129,19 @@ Now the machine got the big map. Again they struck out Eld. The order of the six
 | Dun | $\frac35$ | Bor |
 | Fyr | $\frac35$ | Cal |
 
-![Figure 5. The table without Eld, before and after the four turns.](figs/05-en.svg)
+![Figure 6. The table without Eld, before and after the four turns.](figs/06-en.svg)
 
 In the first four columns there are now only zeros below the diagonal. So one takes the four numbers there, and then the small table of Bor and Cal:
 
 $$\begin{gathered}2\cdot2\cdot\frac52\cdot\frac52=25,\qquad \frac{13}5\cdot\frac{13}5-1=\frac{169}{25}-\frac{25}{25}=\frac{144}{25},\\25\cdot\frac{144}{25}=144.\end{gathered}$$
 
-There are $144$ nets, and the third pile was right. With this we can also keep a promise from tale 11.3. Six bridges out of eleven can be chosen in $462$ ways. Of these, $144$ are nets, and with the other $462-144=318$ somebody stays dark.
+There are $144$ nets. So the third pile had the right number, and still a net could be missing in it and another one be there twice. With this we can also keep a promise from tale 11.3. Six bridges out of eleven can be chosen in $462$ ways. Of these, $144$ are nets, and with the other $462-144=318$ somebody stays dark.
 
 And the pile of cards? For our islands it was only a nuisance. For a thousand islands with a bridge between any two there are $1000^{998}$ nets, by the formula of Cayley, and nobody could draw them. The table has a thousand rows. To clear it takes about $1000^3$ small sums, and a computer can do that.
 
 ## The road so far
 
-![Figure 6. The way of this tale.](figs/06-en.svg)
+![Figure 7. The way of this tale.](figs/07-en.svg)
 
 Dallisk wrote *144 evenings* into her book and added, without looking up, what she charges for one. The mayors read it. Then they found that the cheapest net had been very fair to everybody so far, and that it could stay where it was.
 

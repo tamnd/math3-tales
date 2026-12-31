@@ -72,6 +72,8 @@ if __name__ == '__main__':
     assert 3 - half == Q(5, 2) and -1 - half == -Q(3, 2) and 2 * (Q(5, 2) * Q(5, 2) - Q(3, 2) * Q(3, 2)) == 2 * (Q(25, 4) - Q(9, 4)) == 8
     assert all(det(strike(four, FIVE, v)[1]) == 8 for v in four) and nets(four, FIVE) == 8
 
+    assert strike('ABD', ['AB', 'AD', 'BD'], 'D')[1] == [[2, -1], [-1, 2]] and 2 * 2 - 1 == 3 == nets('ABD', ['AB', 'AD', 'BD'])
+
     # Cut the bridge B-E, or pull it tight.
     assert strike(four, CUT, 'E')[1] == [[2, -1, -1], [-1, 2, -1], [-1, -1, 3]] and det(strike(four, CUT, 'E')[1]) == nets(four, CUT) == 3
     assert 2 * (Q(3, 2) * Q(5, 2) - Q(9, 4)) == 3
