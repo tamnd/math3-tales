@@ -166,7 +166,7 @@ $f^{(n)}(a)$ is slope number $n$ at mark $a$, with $f^{(0)}=f$. For $a=0$ one al
 
 **On the back of a letter.** James Gregory wrote to John Collins about series of this kind on 15 February 1671. His own notes for the discovery still exist. They stand on the back of a letter that an Edinburgh bookseller had sent him on 30 January. When Collins answered that Newton had found something similar, Gregory decided to wait until Newton had published. Brook Taylor published the series in 1715. The idea came to him, he wrote, from a remark that John Machin had made in Child's Coffeehouse. It was called Taylor series only from 1785 on.
 
-*Sources: "James Gregory" and "Brook Taylor", MacTutor, University of St Andrews.*
+*Source: "James Gregory" and "Brook Taylor", MacTutor, University of St Andrews.*
 
 **Cauchy's flat curve.** Around the time when mathematicians argued about what a function is, many strange examples were made. Augustin-Louis Cauchy gave an early one, the valley of this tale. He noted that all its derivatives at $0$ are $0$, so that its Taylor series converges everywhere and equals the function only at $0$. In the 1870s Paul du Bois-Reymond made another one: a continuous function whose Fourier series, an endless sum of waves, diverges at a point.
 

@@ -7,13 +7,13 @@ by: "A guest on the white stroke"
 
 After closing time two chairs stood on the line in the rope walk. One was under the lamp at mark $0$. The other stood on the right white stroke, at mark $1$, with two legs in the ring and two legs outside it.
 
-On the wicks were the labels $0,1,-\frac12,\frac13,-\frac14,\ldots$. This is the area lamp of $\frac1{1+x}$: inside the ring its height at mark $x$ is the area under that curve from $0$ to $x$. The keeper wished to know what one reads on the stroke itself.
+On the wicks were the labels $0,1,-\frac12,\frac13,-\frac14,\ldots$. This is the area lamp of $\frac1{1+x}$, for that curve has the lamp $1-x+x^2-\cdots$, and the areas of its shares are $x,-\frac{x^2}2,\frac{x^3}3$ and so on. So inside the ring the height at mark $x$ is the area under $\frac1{1+x}$ from $0$ to $x$. The keeper wished to know what one reads on the stroke itself.
 
 Oliver took the chair at the edge. He put out all wicks and lit them again one after the other. Alice kept a second lamp of the same kind, with all wicks burning, and walked slowly from her chair towards the stroke.
 
 ## One sits, one walks
 
-Oliver's point of light hopped. After each wick he read the height, that is the total of all shares so far. At mark $1$ the shares are just the labels. He called his readings $s_0,s_1,s_2,\ldots$. The hops grew smaller, up and down in turn, so the light comes to rest, as with each sum whose shares change sign and shrink to $0$. Alice never had to wait. At each of her marks all wicks were burning, and she read one number.
+Oliver's point of light hopped. After each wick he read the height, that is the total of all shares so far. At mark $1$ the shares are just the labels. He called his readings $s_0,s_1,s_2,\ldots$. The light went up and down in turn, and each hop was smaller than the one before. As the hops also shrink to $0$, the light comes to rest, as an earlier chapter has shown. Alice did not have to wait. At each of her marks all wicks were burning, and she read one number.
 
 | Oliver, after wick | His total | Alice, at mark | Her height |
 |---:|---:|---:|---:|
@@ -24,15 +24,15 @@ Oliver's point of light hopped. After each wick he read the height, that is the 
 
 Both seem to go to $0.693\ldots$. But they do two quite different things. Oliver never leaves the edge and never has all wicks. Alice always has all wicks and never reaches the edge. The rope of an earlier tale does not help either: it must be tied inside the ring, and between the rope and the stroke there are always marks about which it says nothing.
 
-![Figure 1. Oliver's light hops at the edge, and Alice walks to it along the curve. Both go to the same height.](figs/01-en.svg)
+![Figure 1. Oliver's light hops at the edge, and Alice walks to it along the curve. Both go to the same height. On the right one sees all that happens at mark 1, one wick after the other.](figs/01-en.svg)
 
 ## Her height is made of his totals
 
-It helps to write Alice's height with Oliver's readings. A label is the difference of two totals, $c_n=s_n-s_{n-1}$. The total $s_3$, for example, stands in just two shares. In $c_3x^3$ it comes with a plus and in $c_4x^4$ with a minus. Together this is
+It helps to write Alice's height with Oliver's readings. A label is the difference of two totals, $c_n=s_n-s_{n-1}$. The total $s_3$, for example, stands in just two shares. In $c_3x^3$ it comes with a plus and in $c_4x^4$ with a minus. Together these two make
 
 $$s_3x^3-s_3x^4=(1-x)\,x^3\,s_3.$$
 
-It is the same with each total. If we stop after wick $N$, one piece $s_Nx^{N+1}$ is left over, but it goes to $0$: the totals stay between two bounds, and $x^{N+1}$ shrinks. So inside the ring, for the marks from $0$ to $1$,
+It is the same with each total. Only the last total has no partner yet. If we stop after wick $N$, then $s_N$ stands in $c_Nx^N$ and in no later share, so a piece $s_Nx^{N+1}$ is left over. It goes to $0$: the totals stay between two bounds, and $x^{N+1}$ shrinks. So inside the ring, for the marks from $0$ to $1$,
 
 $$f(x)=(1-x)\left(s_0+s_1x+s_2x^2+s_3x^3+\cdots\right).$$
 
@@ -42,7 +42,7 @@ $$\tfrac12\cdot0+\tfrac14\cdot1+\tfrac18\cdot0.5+\tfrac1{16}\cdot0.8333+\cdots$$
 
 After six totals this is $0.3951$, on the way to $0.4055$.
 
-![Figure 2. The weights of the totals at mark 0.5 and at mark 0.9. The first ten are blue. The scale on the right is five times as large.](figs/02-en.svg)
+![Figure 2. The weights of the totals at mark 0.5 and at mark 0.9. The totals 0 to 9 are blue, the later ones orange. The bars on the right are drawn five times as tall.](figs/02-en.svg)
 
 ## The early totals fade
 
@@ -55,7 +55,7 @@ Now let Alice walk on. The first weight is $1-x$, and near the edge that is almo
 | 0.99 | 9.6 % | 90.4 % |
 | 0.999 | 1.0 % | 99.0 % |
 
-At mark $0.5$ the first ten say nearly everything. At mark $0.999$ they have hardly a voice, and what counts is the long row of the later ones. But the later ones all stand close to the number at which Oliver's light comes to rest. A mean of numbers that nearly all are close to $s$ is itself close to $s$.
+At mark $0.5$ the first ten say nearly everything. At mark $0.999$ they count for one hundredth, and nearly all the weight lies on the long row of the later ones. But the later ones all stand close to the number at which Oliver's light comes to rest. A mean of numbers that nearly all are close to $s$ is itself close to $s$.
 
 Let us make this exact, first with numbers. The light at the edge misses its goal $s$ by at most the next hop. So from $s_{100}$ on each total is at most $\frac1{100}$ away from $s$. The totals $s_0$ to $s_{99}$ are at most $1$ away. Their weight is
 
@@ -67,7 +67,7 @@ $$100\,(1-x)+\tfrac1{100}.$$
 
 At mark $0.9999$ this is $0.02$, and still nearer to the edge the first part goes to $0$.
 
-The same works for each lamp whose light comes to rest at mark $1$, and for each tolerance. Choose the tolerance. From some number $N$ on, all totals are within half of it. The $N$ totals before are a finite crowd, and one of them is the farthest away, say by $D$. The crowd can disturb the mean by at most $N(1-x)D$, and Alice only has to go near enough to the edge to press this below the other half. So her height goes to $s$. This is **Abel's theorem**. It holds on the left stroke too, and for a ring of any size: count the marks in units of $R$.
+The same works for each lamp whose light comes to rest at mark $1$, and for each tolerance. Choose the tolerance. From some number $N$ on, all totals are within half of it. The $N$ totals before are a finite crowd, and one of them is the farthest away, say by $D$. The crowd can disturb the mean by at most $N(1-x)D$, and Alice only has to go near enough to the edge to press this below the other half. So her height goes to $s$. This is **Abel's theorem**. It holds for a ring of any size $R$ too: count the marks in units of $R$, and then label $n$ is $c_nR^n$. And it holds on the left stroke: there the shares of the odd wicks change their sign, and the rest is the same.
 
 ![Figure 3. Oliver's totals. The first ones lie far from the goal, but there are only finitely many. All later ones lie in the narrow band.](figs/03-en.svg)
 
@@ -76,18 +76,18 @@ The same works for each lamp whose light comes to rest at mark $1$, and for each
 
 | He sits on the stroke and he watches it hop,
 |     A bit down, a bit up, half the night.
-| She walks to the stroke, and she comes without stop,
-|     And around her each wick is alight.
+| She walks to the stroke, and has no need to stop,
+|     For around her each wick is alight.
 |
-| What he saw at first, she has half let go,
-|     What he will see late, she sees near.
-| And so when they meet, both the fast and the slow
-|     Read one and the same number here.
+| The first of his readings no longer weigh much,
+|     The late ones decide, every one.
+| And her height, when the stroke is so near she could touch,
+|     Is the height where his hopping is done.
 :::
 
 ## What may now be read on the stroke
 
-Alice's walk is easy to follow, for inside the ring we know the curves. The area under $\frac1{1+x}$ from $0$ to $x$ changes without a jump and goes to the area from $0$ to $1$. So this is the number on Oliver's chair. In this way the edge gives three old wishes at once.
+Alice's walk is easy to follow, for inside the ring we know the curves. The area under $\frac1{1+x}$ from $0$ to $x$ changes without a jump and goes to the area from $0$ to $1$. So this is the number on Oliver's chair. In the same way one finds three values that were still missing.
 
 | Labels of the lamp | On the stroke | Its value |
 |---|---|---|
@@ -95,9 +95,9 @@ Alice's walk is easy to follow, for inside the ring we know the curves. The area
 | $0,1,0,-\frac13,0,\frac15,\ldots$ | $1-\frac13+\frac15-\frac17+\cdots$ | $\frac\pi4=0.7853\ldots$ |
 | $1,\frac12,-\frac18,\frac1{16},\ldots$ | $1+\frac12-\frac18+\frac1{16}-\cdots$ | $\sqrt2=1.4142\ldots$ |
 
-In the first row the number is the area under $\frac1{1+x}$ from $0$ to $1$, and in the second the area under the gentle hill $\frac1{1+x^2}$. That these areas are $\ln2$ and $\frac\pi4$ we take on trust until the next chapter. The third row is for the carpet weaver. Its shares change sign from wick $1$ on, and they shrink to $0$ (this too we take on trust), so the light comes to rest, and she may stand at mark $1$ after all.
+In the first row the number is the area under $\frac1{1+x}$ from $0$ to $1$, and in the second the area under the gentle hill $\frac1{1+x^2}$. That these areas are $\ln2$ and $\frac\pi4$ we take on trust until the next chapter. The third row is for the carpet weaver. From wick $1$ on its shares change sign, and each is smaller than the one before, because the factor $\frac{n-1/2}{n+1}$ is less than $1$. They also shrink to $0$ (this we take on trust), so the light comes to rest, and she may stand at mark $1$ after all.
 
-Whoever sits there should bring a cushion. For $\frac\pi4$, a thousand burning wicks give $0.7851$, and only three digits are right.
+But one waits long on the stroke. For $\frac\pi4$, a thousand burning wicks give $0.7851$, and only three digits are right.
 
 ![Figure 4. Three lamps at their right edge. Each curve runs without a jump to the point that is reached on the stroke.](figs/04-en.svg)
 
@@ -109,7 +109,7 @@ But Alice walked to the edge as calmly as before. Inside the ring this lamp make
 
 So the theorem goes in one direction only. If the light at the edge comes to rest, the walk leads to the same number. If the walk leads to a number, the light at the edge may still hop for ever. One must first test the sum on the stroke, and only then may one ask the curve for its value.
 
-![Figure 5. The walk ends at one half. On the stroke the light hops between 1 and 0 and has no value.](figs/05-en.svg)
+![Figure 5. Alice's height goes to one half. On the stroke the light hops between 1 and 0 and has no value.](figs/05-en.svg)
 
 ## The road so far
 
@@ -119,13 +119,13 @@ It was late, and Alice brought her lamp back and hung it next to the other one. 
 
 ## The mathematical secret
 
-> **Abel's theorem.** Let $\sum_{n\ge0}c_n$ converge with the sum $s$. Then $f(x)=\sum_{n\ge0}c_nx^n$ converges for $|x|<1$, and
+> **Abel's theorem.** Let $\sum_{n\ge0}c_n$ converge with the sum $s$. Then $f(x)=\sum_{n\ge0}c_nx^n$ converges for $|x|<1$. If $x$ goes to $1$ from below, from inside the ring, then $f(x)$ goes to $s$:
 >
 > $$\lim_{x\to1^-}f(x)=s.$$
 >
-> The proof rests on $f(x)-s=(1-x)\sum_{n\ge0}(s_n-s)\,x^n$ with the totals $s_n=c_0+\cdots+c_n$. The converse is false.
+> The proof rests on $f(x)-s=(1-x)\sum_{n\ge0}(s_n-s)\,x^n$ with the partial sums $s_n=c_0+\cdots+c_n$, our totals. The converse is false.
 
-The sign $x\to1^-$ says that $x$ goes to $1$ from below, from inside the ring. If the radius is $R$ and the series converges at $R$ or at $-R$, put $\frac xR$ or $-\frac xR$ in the place of $x$. So the sum of a power series is continuous on all marks where it converges, the ends included. The converse would say: if $f(x)$ has a limit for $x\to1^-$, then $\sum c_n$ converges. The labels $1,-1,1,-1,\ldots$ disprove it.
+The small minus in $x\to1^-$ stands for "from below". Now let the radius be $R$. If the series converges at $R$, use the theorem with the labels $c_nR^n$ and the mark $\frac xR$. If it converges at $-R$, use it with $c_n(-R)^n$ and $-\frac xR$. In both cases the shares are $c_nx^n$ as before. So the sum of a power series is continuous on all marks where it converges, the ends included. The converse would say: if $f(x)$ has a limit for $x\to1^-$, then $\sum c_n$ converges. The labels $1,-1,1,-1,\ldots$ disprove it.
 
 ## Alice's notebook
 
@@ -151,7 +151,7 @@ The sign $x\to1^-$ says that $x$ goes to $1$ from below, from inside the ring. I
 
 **A letter from Berlin.** On his journey through Europe Niels Henrik Abel stayed in Berlin and became a friend of August Leopold Crelle, who was about to start a journal for mathematics. From there Abel wrote to his teacher Holmboe that his eyes had been opened in the most surprising manner. Apart from the very simplest cases, there was in all of mathematics not a single infinite series whose sum had been rigorously determined. Most of it was valid nevertheless, he added, and he was looking for a reason for that. His limit theorem dates back to 1826.
 
-*Sources: "Niels Henrik Abel" and "Alfred Tauber", MacTutor, University of St Andrews.*
+*Source: "Niels Henrik Abel" and "Alfred Tauber", MacTutor, University of St Andrews.*
 
 **The way back, with a condition.** In 1897 Alfred Tauber published a theorem on infinite series. He showed that one can turn Abel's theorem round if one adds a condition on the labels. His main income came from an insurance company in Vienna, where he was head of mathematics, and only in 1908 did the university give him a position as assistant lecturer. Hardy and Littlewood gave the name Tauberian to theorems of this kind. On 28 June 1942 the Nazis sent him to the camp Theresienstadt, and he was murdered there on 26 July.
 
