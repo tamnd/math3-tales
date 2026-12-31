@@ -1,267 +1,155 @@
 ---
 title: Câu nói có một chỗ trống
+form: 2
+quote: "Đã khóa cây đàn piano theo yêu cầu. Nó hỏi nó làm gì nên tội."
+by: "Bà Kennax, viết ở mặt sau một tờ phiếu"
 ---
 
-::: riddle
-| Lời này: mỗi cửa mỗi chìa,
-| lời kia: một chiếc đem chia mọi nhà.
-| Cũng ngần ấy chữ nói ra,
-| lời nào hứa quá sức ta, hỡi người?
+Ở vương quốc Vì Sao, cổng nào cũng chỉ mở khi được nghe một lý do cho ra lý do. Riêng phố Mười Hai Cửa thì cửa giả còn theo nếp cũ: nghe lý do xong, chúng vẫn đòi thêm một chiếc chìa. Phố có sáu cửa mỗi bên, đánh số từ $1$ đến $12$, và ở đầu phố là tiệm của bà thợ khóa Kennax. Hai bàn tay bà đen nhẻm đến tận cổ tay. Sau thắt lưng bà giắt ba chiếc giũa, một thô, một vừa, một mịn, và mỗi khi nghĩ ngợi bà lại lấy chiếc mịn ra gãi đầu.
 
-*Chương 2. Mỗi cánh cửa một chiếc chìa*
+Cô bé Alice và cậu bạn Oliver đến giúp việc cho tiệm một tuần. Trưa thứ Hai, bà cần biết những cửa nào đang khóa, vì cửa nào còn mở thì phải khóa trước khi trời tối. Bà giao cho hai bạn một xấp phiếu in sẵn. Hồi trẻ bà từng đặt in mười hai loại phiếu, mỗi cửa một loại, tốn cả một gia tài. In xong bà mới thấy mười hai loại ấy giống hệt nhau ở mọi chữ, trừ con số chỉ cửa. Từ đó bà chỉ cho in một loại, và chừa một chỗ trống ở đầu câu.
+
+Oliver giơ tờ phiếu trống lên soi, lật ra mặt sau, và chẳng thấy gì.
+
+"Nhưng phiếu này nói có đúng không ạ?" cậu hỏi.
+
+Cái gì đúng mới được chứ?
+
+## Một câu nằm chờ
+
+Trên phiếu có hai chữ *đang khóa*, trước đó là một khoảng trống. Câu ấy không đúng. Bảo là câu sai cũng không được, vì có ai ra phố mà xem được đâu. Tờ phiếu như thế đang chờ một thứ gì đó, và hễ có thứ ấy rồi thì kiểm tra được ngay.
+
+![Hình 1. Cùng một tờ phiếu, ba lần. Có cửa điền vào thì phiếu đúng hoặc sai. Còn trống thì chưa đúng mà cũng chưa sai.](figs/01-vi.svg)
+
+| Điền vào chỗ trống | Phiếu trở thành | Trưa thứ Hai |
+|---|---|---|
+| Cửa 1 | Cửa 1 đang khóa. | sai |
+| Cửa 2 | Cửa 2 đang khóa. | đúng |
+| Cửa 5 | Cửa 5 đang khóa. | đúng |
+| Cửa 12 | Cửa 12 đang khóa. | sai |
+
+Một câu có chỗ trống, điền vào thì trở thành đúng hoặc sai, gọi là một **vị từ**. Ở Chương 1, câu nào đúng hoặc sai thì gọi là mệnh đề. Vậy vị từ chưa phải là mệnh đề, nhưng cứ đưa cho nó một cánh cửa là nó cho ra một mệnh đề.
+
+Chỗ trống thì khó đọc thành tiếng, nên người ta đặt cho nó một chữ cái. Tờ phiếu thành ra *cửa $x$ đang khóa*, viết gọn là $P(x)$, đọc là "P của x". Bây giờ $P(2)$ là mệnh đề cửa số $2$ đang khóa, và mệnh đề ấy đúng. $P(1)$ thì sai. Còn $P(x)$ đứng một mình vẫn chỉ là tờ phiếu có chỗ trống. Chữ cái chẳng qua là tên của chỗ trống. Thay bằng $y$ thì vẫn là tờ phiếu ấy, và có lần nhà in hết chữ, bà Kennax lấy luôn một vết mứt mận, dùng cũng tốt.
+
+## Cái gì được điền vào chỗ trống?
+
+Oliver có một cây bút chì nhọn và cả một chồng phiếu. Điền xong mười hai cửa, cậu thấy mình còn chưa kịp vào cuộc. Thế là cậu viết rằng đàn piano không khóa, tủ mứt không khóa, chuồng gà không khóa, rồi cứ thế đi khắp xóm. Trước khi viết, cậu đều lay thử từng cái nắp, từng cái tay nắm, và phiếu nào cũng đúng sự thật. Tờ cuối cùng cậu viết *Chủ nhật đang khóa*, ngắm nghía hồi lâu mà không biết là đúng hay sai.
+
+Bà Kennax chờ $12$ tờ phiếu và nhận được $31$ tờ. Bà vốn là người có trách nhiệm. Bà xách túi đồ nghề nặng trĩu vào nhà số $4$ và khóa cây đàn piano lại, mặc dù đang có người ngồi đánh. Bà khóa tủ mứt, trong tủ vẫn còn chiếc thìa. Đến tờ Chủ nhật thì bà đứng khá lâu trước quyển lịch.
+
+Chẳng ai nói dối cả. Chỉ là hai bên quên bàn với nhau một chuyện: những gì được phép điền vào chỗ trống? Chuyện ấy phải thỏa thuận trước khi điền tờ đầu tiên. Tất cả những gì được điền hợp thành **miền của biến**. Với bà Kennax, miền ấy có mười hai phần tử, là mười hai cánh cửa của phố, và từ đây ta chỉ viết số nhà cho gọn:
+
+$$D=\{1,2,3,\dots,12\}$$
+
+Cặp ngoặc nhọn giữ mọi thứ trong tập hợp lại với nhau, như sợi dây buộc một gói hàng. Mà bên cạnh cửa số $12$ còn có một cánh cửa thứ mười ba, do ai đó vẽ lên tường, tay nắm bằng đồng cũng là sơn vàng nốt. Có tính là cửa không? Oliver bảo có, bà Kennax bảo không. Thỏa thuận thế nào cũng được, miễn là có thỏa thuận. Giấy là của bà Kennax mua, nên cánh cửa vẽ phải ở ngoài.
+
+![Hình 2. Miền của biến là hàng rào quanh chỗ trống. Mười hai cánh cửa ở bên trong. Cửa vẽ, đàn piano và Chủ nhật ở bên ngoài.](figs/02-vi.svg)
+
+Nghe thì tưởng chuyện nhỏ, một dòng chữ li ti cuối trang. Nhưng hãy xem một tờ phiếu khác, *hai lần $x$ bằng $1$*. Những số nào làm cho phiếu này đúng?
+
+| Được điền những gì | $2x=1$ đúng với | $x^2=4$ đúng với |
+|---|---|---|
+| số nhà trong phố, từ $1$ đến $12$ | chẳng số nào | $2$ |
+| mọi số nguyên, kể cả số âm | chẳng số nào | $2$ và $-2$ |
+| thêm cả phân số | $\frac12$ | $2$ và $-2$ |
+
+Hai lần một số nguyên thì được số chẵn, mà $1$ là số lẻ. Vậy cả phố không nhà nào giúp được. Trong bếp thì khác, nửa thìa đường là chuyện thường ngày, và ở đó phiếu có lời đáp. Cột cuối cũng thế, phải xem miền trước đã. Vì $(-2)\cdot(-2)=4$ nên $-2$ cũng làm cho phiếu đúng, nhưng trong phố chẳng có nhà nào mang số $-2$. Ngoài ra cũng chẳng bỏ sót số nào: $x^2=4$ tức là $(x-2)(x+2)=0$, mà một tích chỉ bằng $0$ khi có thừa số bằng $0$.
+
+::: {.verse}
+**Tờ phiếu**
+
+| Phiếu kia còn trống một nơi,
+| Hỏi câu sai, đúng, phiếu thời lặng thinh.
+| Số năm vừa bước vào mình,
+| Đúng sai lúc ấy hiện hình rõ ngay.
+| Thứ gì được viết vào đây,
+| Phải bàn, kẻo Chủ nhật bay vào liền.
 :::
 
-::: sofar
-**Chuyện đã qua.** Oliver, Alice, giáo sư Abel và con mèo Euclid sống trong toa cuối của một đoàn tàu nhỏ. Họ muốn đến dòng sông không bao giờ dừng, mà đường tàu duy nhất tới đó chạy xuyên qua Vương quốc Vì Sao. Có mười hai cánh cổng chắn ngang đường ray. Cánh cổng thứ nhất đã cho họ qua lúc nửa đêm thứ Bảy, và người trưởng tàu bấm một lỗ vào tấm vé dài màu xanh của họ. Bây giờ là sáng Chủ nhật, và ở thị trấn này nhà nào cũng có nhiều cửa ra vào hơn cửa sổ.
-:::
+## Những cánh cửa làm cho câu đúng
 
-"Có một chiếc chìa cho mọi cánh cửa," thị trưởng nói. "Đây. Có chữ ký hẳn hoi."
+Phương trình cũng là một câu có chỗ trống. Ở trường, nhiều người vẫn thắc mắc khi gặp $x^2=4$: thế nó đúng hay sai, và rốt cuộc $x$ là *gì*? Nó chưa đúng cũng chưa sai, còn $x$ là chỗ trống. **Giải** một phương trình là đi tìm mọi phần tử của miền làm cho phương trình ấy đúng.
 
-"Cho mọi cánh cửa, có một chiếc chìa," bà thợ khóa nói. "Đây. Cũng có chữ ký hẳn hoi."
+Các phần tử của miền làm cho một vị từ đúng hợp thành **tập đúng** của vị từ ấy. Với phương trình, ta quen gọi là tập nghiệm. Trưa thứ Hai, tập đúng của bà Kennax là:
 
-Họ đứng giữa phố, mỗi người chìa một tờ giấy vào tận mũi người kia, và mặt ai cũng đỏ gay.
+$$\{2,5,6,9,11\}$$
 
-Oliver nhìn tờ này rồi nhìn tờ kia. Cậu mới xuống tàu chưa đầy một phút. "Thế là hai bác đồng ý với nhau rồi còn gì," cậu nói.
+![Hình 3. Phố Mười Hai Cửa trưa thứ Hai. Năm cửa đang khóa là tập đúng của câu "cửa x đang khóa".](figs/03-vi.svg)
 
-Cả phố im bặt. Thị trưởng nhìn Oliver, bà thợ khóa cũng nhìn Oliver. Suốt một năm nay, đó là việc đầu tiên hai người làm cùng nhau.
+Tập đúng có thể rỗng, như của $2x=1$ khi chỉ được điền số nhà. Tập đúng cũng có thể là cả miền, như của phiếu *cửa $x$ làm bằng một thứ gì đó*. Cả hai đều là câu trả lời đàng hoàng.
 
-"Đồng ý!" thị trưởng nói. "Với bà ấy! Thị trấn đã trả tiền trước, mà bà ấy có mang *nó* đến đâu."
+Bây giờ đến lượt những từ nối của Chương 1. Lấy thêm tờ phiếu thứ hai $Q(x)$: *số của cửa $x$ lớn hơn $8$*. Hai phiếu có thể nối bằng "và" hoặc "hoặc", và trước một phiếu có thể đặt chữ "không". Chẳng cần luật nào mới. Ta lấy từng cánh cửa, điền vào cả hai chỗ trống cùng lúc, rồi làm như đã làm với các mệnh đề.
 
-"Tôi mang đến *đủ cả* rồi," bà thợ khóa nói.
+| Cửa $x$ | $P(x)$: đang khóa | $Q(x)$: lớn hơn 8 | $P(x)\land Q(x)$ | $P(x)\lor Q(x)$ |
+|---|---|---|---|---|
+| 1 | sai | sai | sai | sai |
+| 2 | đúng | sai | sai | đúng |
+| 9 | đúng | đúng | đúng | đúng |
+| 10 | sai | đúng | sai | đúng |
 
-Sau lưng họ, đường ray chạy đến cuối phố, và ở đó có một cánh cổng cao bằng tòa nhà, đóng im ỉm.
+Bốn dòng này là bốn trường hợp có thể xảy ra, tám cửa còn lại chỉ lặp lại chúng. Bà Kennax đem dùng luôn: muốn tìm cửa vừa khóa vừa có số lớn hơn $8$, bà chỉ cần xem phía cuối phố, và thấy cửa $9$ với cửa $11$.
 
-"Sao cổng lại đóng ạ?" Oliver hỏi trưởng tàu.
+![Hình 4. Năm tờ phiếu cùng tập đúng của chúng, mỗi phiếu một dòng. "Và" giữ lại những cửa có mặt ở cả hai dòng trên, "hoặc" giữ những cửa có mặt ở ít nhất một dòng. "Không" lật ngược dòng đầu.](figs/04-vi.svg)
 
-Vernaxa bỏ chiếc còi ra khỏi miệng. Cô thấp, áo khoác xanh của cô thì dài, và cả vương quốc chưa ai nhận được từ cô một câu trả lời sai. "Vì nó bị khóa," cô nói.
+Cửa hàng trên mạng cũng làm đúng như vậy. *Đôi giày này màu đỏ và giá dưới ba trăm nghìn* là một câu có chỗ trống. Máy lấy từng đôi giày trong kho điền vào, và những gì hiện lên màn hình là tập đúng.
 
-"Sao không ai mở khóa ra ạ?"
+## Hai chỗ trống và một chén đường
 
-"Vì chỉ có một người mở được, mà chừng nào vụ kiện của bà ấy chưa xử thì bà ấy không được giũa chìa hay vặn chìa cho ai cả. Trưa thứ Bảy mới xử."
+Trên quầy còn một xấp phiếu khác, chẳng dính dáng gì đến khóa. Ở một phố mà hàng xóm hay vay mượn nhau, phải có người giữ sổ nợ:
 
-"Nếu bà ấy thua thì sao ạ?"
+![Hình 5. Tờ phiếu có hai chỗ trống, và sổ nợ đường của cả phố. Mũi tên đi từ nhà đang nợ đến nhà cho vay.](figs/05-vi.svg)
 
-"Thì cửa hiệu đóng cửa," Vernaxa nói.
+*Cửa $x$ nợ cửa $y$ một chén đường.* Viết gọn là $S(x,y)$. Phiếu này nhận một cặp cửa, và cặp ấy có thứ tự. $S(3,8)$ đúng. Alice đọc vội nên điền ngược rồi đem đi đưa, thế là bà cụ ở cửa số $8$, người cả đời chưa nợ ai một hạt đường, giận tiệm khóa đến tận tối. $S(8,3)$ sai.
 
-Chuyện là thế. Bà thợ khóa tên là Kennax. Tay bà đen nhẻm, thắt lưng giắt ba chiếc giũa, và bà nhìn cánh cổng như người ta nhìn một con chó mà mình không được phép vuốt ve.
+Cùng một cửa cũng được đứng ở cả hai chỗ. $S(5,5)$ nói rằng cửa số $5$ nợ chính mình một chén đường. Câu ấy nghe lạ tai, nhưng vẫn là một mệnh đề, và là mệnh đề sai.
 
-![Hình 1. Sáng Chủ nhật ở thị trấn của những cánh cửa. Thị trưởng và bà thợ khóa mỗi người giơ một tờ giấy.](figs/1-street.svg)
+Nếu chỉ điền một chỗ thì sao? Cho cửa $3$ vào chỗ thứ nhất. *Cửa $3$ nợ cửa $y$ một chén đường* vẫn còn một chỗ trống, vậy đó lại là một vị từ, với tập đúng là $\{5,8\}$. Nếu cho cửa $8$ vào chỗ thứ hai thì phiếu lại hỏi những ai đang nợ đường cửa $8$. Đó là câu hỏi khác, với tập đúng khác, $\{3,5\}$. Mỗi chữ được thay bằng một giá trị thì bớt đi một chỗ trống, và khi chỗ cuối cùng đã đầy, ta có một mệnh đề.
 
-## Tờ khai có chỗ trống
+## Con đường đã đi
 
-"Đáng lẽ xong từ lâu rồi," thị trưởng nói. "Nhưng tòa muốn biết ta đang nói về cái gì. Giấy ghi là mọi cánh cửa. Những cửa nào? Cửa nào đang khóa? Tòa gửi cho tôi một tờ khai đây."
+![Hình 6. Cái gì nằm trên cái gì. Miền của biến ở dưới cùng, vì thiếu nó thì chẳng điền được chỗ trống nào.](figs/06-vi.svg)
 
-Đó là một tờ khai màu vàng. Trên đó in:
-
-$$\underline{\hspace{4em}}\ \text{đang khóa.}$$
-
-Bên dưới in thêm: *Điền vào chỗ trống. Kèm theo danh sách tất cả những gì làm cho câu này đúng.*
-
-Thị trưởng nhìn con phố với cả trăm tay nắm cửa mà thở dài. Một bên túi quần của thị trưởng trễ xuống gần đến đầu gối, vì chìa khóa của cả thị trấn nằm trong đó, thành ra lúc nào thị trưởng cũng đứng hơi nghiêng, như một cái cây ven biển.
-
-"Câu này đúng hay sai ạ?" Alice hỏi, cô vẫn đang đọc tờ khai.
-
-"Cái gì cơ?"
-
-"Câu này ấy ạ. Hôm trước bọn cháu gặp một cái hộp thu phí chỉ nhận những câu đúng hoặc sai. Câu này thì nó không nhận đâu. Không thể bảo là *đúng*, mà cũng không thể bảo là *sai*. Nó đã xong đâu."
-
-"Điền cái gì vào là biết ngay," Oliver nói. "Điền cửa tiệm bánh, ra lắc một cái là biết. Để bọn cháu làm cho. Mất mấy nỗi đâu." Cậu cược với giáo sư một tuần rửa bát rằng danh sách của cậu sẽ xong trước.
-
-Alice đi hết bên trái mỗi con phố rồi đến bên phải. Oliver thì gặp đâu làm đấy. Đến trưa, hai anh em đặt hai bản danh sách lên bậc thềm tòa thị chính.
-
-Alice có 23. Oliver có 32.
-
-"Có cái anh đếm hai lần rồi," Alice nói.
-
-"Còn em thì ngủ gật," Oliver nói.
-
-Họ cùng nhau đi lại một vòng nữa. Mãi đến ba giờ mới xong. Mọi thứ trong danh sách của Alice đều đang khóa. Mọi thứ trong danh sách của Oliver cũng đang khóa, vì cậu lắc từng cái ngay trước mặt cô. Chẳng có gì bị ghi hai lần.
-
-Bây giờ bạn biết đúng bằng hai anh em. Chắc chắn phải có một người sai. Hay là không?
-
-## Ba mươi hai thứ đang khóa
-
-"Anh đọc những thứ anh có mà em không có đi," Alice nói.
-
-Oliver đọc. "Lò nướng của cô hàng bánh. Chuồng gà sau trường học. Đàn piano ở quán cà phê. Một cuốn nhật ký, chị ấy giận anh lắm. Cái tủ đựng mứt. Ô cửa mèo ở cửa số 9. Hộp đàn cello." Cậu lật sang trang. "Với cánh cửa màu xanh bên hông nhà hát."
-
-"Tám thứ," thị trưởng nói, nãy giờ vẫn đếm trên cả hai bàn tay.
-
-"Còn thiếu một thứ," Alice nói. "Ba mươi hai trừ hai mươi ba là chín cơ mà. Với lại đàn *piano* có phải là cửa đâu."
-
-"Nhưng nó khóa," Oliver nói. "Em xem tờ khai đi. Cái gì đó đang khóa. Có chỗ nào ghi chữ cửa không?"
-
-Cô xem tờ khai, và quả thật chẳng chỗ nào ghi chữ cửa.
-
-"Thế thì," cô nói chậm rãi, "em điền gì vào chỗ trống cũng được. *Thứ Ba* đang khóa."
-
-"Thật à?" thị trưởng hoảng hốt hỏi.
-
-"*Bát súp* đang khóa," Oliver nói. Cậu bắt đầu thấy vui. "Bàn chân trái của anh đang khóa. Số bảy đang khóa."
-
-Giáo sư nãy giờ vẫn ngồi trên bậc thềm với một túi mận. "Số bảy," ông nói. "Thế số bảy phải ghi vào danh sách nào, danh sách những thứ đang khóa hay danh sách những thứ đang mở?"
-
-Chẳng ai trả lời được. Cửa thì lắc được, đến đàn piano cũng lắc được. Thứ Ba thì không lắc được.
-
-![Hình 2. Những thứ Alice điền vào chỗ trống, những thứ Oliver điền vào, và ba thứ không điền được.](figs/2-lists.svg)
-
-"Vậy là trước hết phải nói rõ cái gì được phép điền vào," Oliver nói. "Nói trước khi đi. Đếm có sai đâu. Cả hai đứa đều đếm đúng cả! Mình lấp cùng một chỗ trống bằng đồ lấy từ hai cái giỏ khác nhau."
-
-Cậu cầm bút chì, viết lên phía trên tờ khai: *Ở đây chỉ được điền cửa.*
-
-"Thế cửa là gì?" bà thợ khóa hỏi.
-
-Đã lâu lắm bà mới lên tiếng. Bà bước lên thềm lúc nào không ai hay, và bà đang nhìn dòng cuối trong danh sách của Oliver. Mặt bà trắng bệch như tờ giấy.
-
-"Cánh cửa xanh ở nhà hát," bà nói. "Cháu ghi nó vào à? Ghi là cửa à?"
-
-"Nó khóa mà bà," Oliver nói. "Cháu kéo năm phút không ra."
-
-"Cháu có kéo đến Giáng Sinh cũng thế thôi. Nó được vẽ lên tường. Nó ở đấy từ hồi diễn vở kịch về tên trộm." Bà ngồi xuống. "Giấy của ta ghi *cho mọi cánh cửa, có một chiếc chìa*. Cái đó mà nằm trong danh sách cửa thì ta phải có chìa cho một bức tường. Làm gì có. Ta thua rồi, mà mới Chủ nhật."
-
-![Hình 3. Cánh cửa xanh bên hông nhà hát. Người vẽ khéo tay lắm, đến cái tay nắm cũng có bóng.](figs/3-painted.svg)
-
-Oliver nhìn dòng chữ về cánh cửa xanh do chính tay cậu viết. Thị trưởng đã chìa tay ra định lấy bản danh sách.
-
-"Khoan đã ạ," Oliver nói. "Nó chưa xong."
-
-## Trên bản lề
-
-Họ cãi nhau cho đến lúc lên đèn. Thị trưởng muốn tính mọi thứ có tay cầm. Nhưng thế thì cái chảo cũng là cửa. Ông chủ quán cà phê muốn tính mọi thứ biết mở ra đóng vào, và có người chỉ vào miệng ông.
-
-"Phải treo trên bản lề," cuối cùng Oliver nói. "Thế là loại được cái cửa vẽ."
-
-"Lò nướng cũng có bản lề," Alice nói. "Đàn piano cũng có, hộp đàn cello cũng có."
-
-"Và một người lớn phải đi *qua* được."
-
-Họ thử từng thứ một, và thị trưởng đóng vai người lớn. Thị trưởng chui được vào hộp đàn cello, nhưng không đi qua nó được. Vào chuồng gà thì thị trưởng lọt đến vai. Đến lò nướng, cô hàng bánh khoanh tay lại và bảo cứ tin lời cô là được. Euclid đi qua ô cửa mèo ở cửa số 9, một lượt đi, một lượt về, nhưng chẳng ai tính nó là người lớn, và trông mặt nó thì biết là nó để bụng.
-
-Tám thứ lần lượt rời khỏi danh sách của Oliver. Còn lại hai mươi tư.
-
-"Em có hai mươi ba," Alice nói.
-
-"Thấy chưa," Oliver nói.
-
-Cô dò ngón tay theo cả hai bản danh sách, và thứ thứ chín hiện ra. "Số 60. Cuối ngõ Gạch. Em bỏ nó ra." Cô hơi đỏ mặt. "Cửa hẳn hoi, có số hẳn hoi, và đang khóa. Nhưng em vòng ra phía bên kia ngôi nhà mà xem, sau nó chẳng có căn phòng nào cả. Nó không dẫn đi đâu hết. Em tưởng thế thì không tính."
-
-"Nó có treo trên bản lề không?" Oliver hỏi.
-
-"Có."
-
-"Nếu nó mở thì thị trưởng có đi qua được không?"
-
-"Đi thẳng vào tường," Alice nói. "Nhưng qua khung cửa thì được."
-
-Thế là nó được tính. Không thể gạch tên một cánh cửa chỉ vì mình không thích cái ở đằng sau nó.
-
-Oliver chép lại tất cả cho sạch sẽ. Thị trấn có 60 cánh cửa, và đây là số của chúng. Vào chỗ trống chỉ được điền một số từ 1 đến 60, ngoài ra không gì khác. *Cửa số 7 đang khóa*: đúng. *Cửa số 8 đang khóa*: sai. *Cửa số 9 đang khóa*: đúng. Bây giờ có 60 câu, câu nào cũng đã xong. Hai mươi tư câu đúng.
-
-Thị trưởng ký. Bà thợ khóa đọc hai lần, đọc đến tận con số cuối cùng, rồi bà cũng ký. Xong bà nhìn một lúc cậu bé mà lúc ba giờ suýt nữa làm bà sạt nghiệp.
-
-"Sáu mươi," bà nói. "Bà hứa đúng ngần ấy. Không thêm một cái đàn piano nào." Rồi bà chùi tay vào tạp dề và bắt tay cậu.
+Tối đến, $19$ tờ phiếu thừa được cho vào bếp lò. Mười hai tờ dùng được nằm trên quầy, tờ nào cũng đã rõ đúng sai. Bà Kennax vừa ngáp vừa hỏi có cách nào nói hết chừng ấy mà đỡ tốn giấy hơn không. Oliver lấy một tờ giấy trắng, viết *Mọi cánh cửa trong phố này đều có chuông kêu.* Trong câu ấy chẳng còn chỗ trống nào. Vậy nó phải đúng hoặc sai ngay từ bây giờ, dù không nhắc đến riêng một cánh cửa nào cả. Phải thử bao nhiêu cửa thì mới biết được?
 
 ## Bí mật toán học
 
-Một câu có chỗ trống thì chưa đúng cũng chưa sai. Trong toán học, chỗ trống được đặt tên bằng một chữ cái, để người ta còn nói về nó:
+> **Vị từ.** Một vị từ $P(x)$ trên miền $D$ là một câu có chứa biến $x$. Với mỗi phần tử $a$ của $D$, câu $P(a)$ là một mệnh đề, nghĩa là đúng hoặc sai.
+>
+> **Tập đúng.** Tập đúng của $P$ là tập hợp mọi $a$ trong $D$ sao cho $P(a)$ đúng.
+>
+> **Hai biến.** Một vị từ $P(x,y)$ nhận một cặp $(a,b)$, và thứ tự trong cặp là quan trọng. Nếu $x$ đã có giá trị mà $y$ thì chưa, ta còn lại một vị từ theo $y$.
+>
+> **Phép nối.** $\lnot P(x)$, $P(x)\land Q(x)$, $P(x)\lor Q(x)$ và $P(x)\Rightarrow Q(x)$ là các vị từ trên cùng miền ấy. Với mỗi $a$, ta dùng các bảng chân lý của Chương 1.
 
-$$P(x)\colon\ \text{"cửa số } x \text{ đang khóa"}$$
+$P(x)$ đọc là "P của x". Sách giáo khoa lớp 10 gọi vị từ là mệnh đề chứa biến. Các ký hiệu vẫn là của Chương 1: $\lnot$ là "không", $\land$ là "và", $\lor$ là "hoặc", $\Rightarrow$ là "nếu thì". Hai vị từ trên cùng một miền mà có cùng tập đúng thì gọi là tương đương, chẳng hạn $x^2=4$ và $x=2$ khi miền là các số nhà. Trên mọi số nguyên thì chúng không tương đương.
 
-Câu như thế gọi là một **vị từ**. Điền một thứ vào, nó thành một câu trọn vẹn. $P(7)$ đúng, còn $P(8)$ sai. Những thứ được phép điền vào họp thành **miền**, và phải thỏa thuận miền trước tiên. Những thứ trong miền làm cho câu đúng họp thành **tập đúng**. Với sáu mươi cánh cửa, tập đúng có 24 phần tử.
+## Sổ tay của Alice
 
-Oliver và Alice có một câu, hai miền và hai tập đúng. Với các con số cũng xảy ra chuyện như vậy, chỉ có điều chẳng ai để ý, vì chẳng ai đi lắc con số. Đây là hai câu ngắn có chỗ trống.
-
-| Được phép điền | $2\cdot x=1$ | $x\cdot x=4$ |
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| $0,1,2,3,\ldots$ | không có gì | $2$ |
-| $\ldots,-2,-1,0,1,2,\ldots$ | không có gì | $-2$ và $2$ |
-| mọi phân số | $\tfrac12$ | $-2$ và $2$ |
+| Vị từ | Tờ phiếu có chỗ trống | Hỏi cùng một điều về nhiều thứ |
+| Miền của biến | Hàng rào, và Chủ nhật đứng bên ngoài | Biết được phép điền những gì |
+| Tập đúng | Những cửa đang khóa ở Hình 3 | Giải phương trình, tìm trong danh sách |
+| Hai chỗ trống | Bà cụ ở cửa số 8 giận dỗi | Giữ đúng thứ tự của một cặp |
+| Điền một chỗ | Cửa 3 đang nợ đường những ai? | Đổi câu hỏi lớn thành câu hỏi nhỏ hơn |
 
-![Hình 4. Ba con phố số và câu "2 nhân x bằng 1". Chỉ ở phố thứ ba mới có một cánh cửa sáng lên.](figs/4-numbers.svg)
+## Thử nghĩ xem
 
-"Giải phương trình" nghĩa là "tìm tập đúng". Và nếu có ai bảo bạn rằng một phương trình vô nghiệm, bạn có quyền hỏi câu mà đáng lẽ thị trưởng phải hỏi. Vô nghiệm trong những số nào?
+1. Câu nào là mệnh đề, câu nào là vị từ: *Cửa số 7 màu xanh*; *$x+3=10$*; *$2+2=5$*?
+2. Miền là $\{0,1,2,3,4,5,6\}$. Tìm tập đúng của *$x$ chẵn và $x>3$*, rồi của *$x$ chẵn hoặc $x>3$*.
+3. Hãy tìm một miền mà trên đó $x^2=4$ và $x=-2$ có cùng tập đúng.
 
-::: {.play #number-street}
-![](figs/play-still.svg)
-
-**Phố của những con số.** Chọn một câu và chọn xem ai sống trong phố. Trước khi gõ cửa, hãy đoán có mấy cánh cửa sẽ sáng. Thị trưởng có năm điều ước, và điều nào cũng có một câu và một con phố làm được. Trên giấy, bạn chơi bằng những mẩu giấy nhỏ. Viết lên mỗi mẩu một số, xếp thành hàng, rồi lật những mẩu làm cho câu của bạn đúng. Sau đó thêm ba mẩu mới và xem câu trả lời của bạn thay đổi thế nào.
+::: {.answers}
+**Lời giải.** 1. Câu thứ nhất và câu thứ ba là mệnh đề. Câu thứ ba là mệnh đề sai, mà sai thì vẫn là mệnh đề. Câu thứ hai là vị từ, vì phải điền một số vào $x$ đã. 2. Với "và" ta được $\{4,6\}$. Với "hoặc" ta được $\{0,2,4,5,6\}$. Số $0$ là số chẵn, vì $0=2\cdot0$. 3. Chẳng hạn các số nguyên âm. Ở đó cả hai chỉ có nghiệm $-2$. Miền nào không chứa số $2$ cũng được, kể cả khi thiếu luôn $-2$. Khi ấy hai tập đúng đều rỗng.
 :::
 
-## Thử tại nhà: danh sách dài nhất
+## Ghi chú lịch sử
 
-Hai người chơi lấy cùng một câu có chỗ trống, chẳng hạn "____ đang mở", và cùng một căn phòng. Mỗi người có ba phút, và không ai cho ai xem mình viết gì. Rồi đem so. Với mỗi thứ chỉ có trong một danh sách, hãy cùng nhau quyết định xem nó sai, hay nó không điền được vào chỗ trống. Bạn sẽ thấy cuốn sách có thể đang mở, một buổi họp cũng có thể đang mở, và phải thỏa thuận với nhau trước đã thì mới có người thắng.
-
-## Câu đố
-
-1. Câu là "____ có ba chữ cái". Nó có đúng với cánh cửa tiệm bánh không? Còn với từ *cửa*? Trước khi bắt đầu thì phải thỏa thuận điều gì?
-2. Câu là $x\cdot x=x$. Tìm tập đúng nếu được phép điền các số $0,1,2,3,\ldots$. Nếu được điền mọi phân số thì tập ấy có to ra không?
-3. Tìm một phố số mà ở đó câu "$x\cdot x$ ít nhất cũng lớn bằng $x$" đúng với mọi người. Rồi cho đúng một số mới dọn đến, sao cho câu ấy không còn đúng với mọi người nữa.
-
-::: answers
-**1.** Cánh cửa tiệm bánh làm bằng gỗ, nó chẳng có chữ cái nào. Còn từ *cửa* thì có ba. Vậy phải thỏa thuận xem điền vào chỗ trống là đồ vật hay là từ chỉ đồ vật. Ở đây nên là từ. **2.** Tập đúng gồm $0$ và $1$. Có thêm phân số nó cũng không to ra. Nếu $x$ khác $0$ thì chia được cả hai vế cho $x$, và còn lại $x=1$. **3.** Các số $0,1,2,3,\ldots$ là được, và cho cả các số nguyên âm vào ở cùng cũng được. Rồi cho $\tfrac12$ dọn đến. Một nửa của một nửa là một phần tư, mà một phần tư thì nhỏ hơn một nửa.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Các cánh cửa được lắc từ chín giờ đến mười hai giờ, và trong lúc ấy biết đâu có người vặn chìa. "Cửa số 7 đang khóa" có thể đúng lúc mười giờ và sai lúc mười một giờ. Vậy thời gian là một chỗ trống thứ hai giấu mặt, và một tờ khai thật thà phải chừa chỗ để ghi giờ. Các câu của toán học thì không vướng chuyện ấy. Còn "một người lớn đi qua được" cũng không rõ ràng như Oliver tưởng, vì còn tùy người lớn nào. Thị trấn lấy thị trưởng làm mẫu, và thị trưởng thì tầm thước, nhìn từ bên nào cũng vậy.
-
-## Trên bến tàu
-
-Thị trấn của những cánh cửa không có bến tàu. Chỉ có ba bậc lên xuống của toa cuối, và tối hôm ấy cả nhà ngồi trên đó ăn nốt chỗ mận. Danh sách của Oliver xong sau, nên cậu đang rửa bát.
-
-"Suýt nữa cháu làm bà ấy thua kiện," cậu nói xuống cái xô. "Bằng một danh sách mà dòng nào cũng đúng."
-
-"Dòng nào cũng đúng về một cái gì đó," giáo sư nói.
-
-::: verse
-| Nói mà chừa một chỗ không,
-| gà, mưa, bát súp, mứt hồng ùa vô.
-| Vẽ khung cửa trước đi cho,
-| rồi ai vào được, mới lo đếm người.
-:::
-
-Bà Kennax đi về ngang qua đoàn tàu. Mỗi tay bà xách một cái xô, và mỗi bước nó lại kêu leng keng, như thể bà vừa ăn trộm một chiếc đồng hồ.
-
-"Trong đó có gì thế ạ?" Alice gọi.
-
-"Bản sao," bà thợ khóa nói. "Bà giũa chiếc chìa nào cũng giữ lại một chiếc y như thế. Nằm đâu đó trong này. Bà chỉ ước một lần được thấy tất cả treo đúng chỗ của chúng." Bà đặt xô xuống để đổi tay. "Mai bà phải chứng tỏ cho tòa rằng cửa nào trong danh sách của các cháu cũng có chìa. *Mọi* cửa. Mà bà thì không được vặn chìa cho ai cả."
-
-"Nhưng bọn cháu thì được," Oliver nói.
-
-Alice nhìn dọc con phố. Trời đang tối dần, trên phố có sáu mươi tay nắm cửa, và sau một cánh cửa trong số đó, ở cuối ngõ Gạch, chẳng có gì hết.
-
-"Mỗi cánh cửa mất bao lâu ạ?" cô hỏi.
-
-"Với mấy cái xô này à?" bà Kennax nói. "Mười phút."
-
-Oliver ngừng rửa bát. Trông là biết cậu đang làm tính nhân.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Người ấy là ai? · Người để trống dấu ngoặc**
-
-Gottlob Frege sinh năm 1848 ở Wismar và dạy toán ở Đại học Jena. Logic cũ cắt một câu thành chủ ngữ và điều được nói về chủ ngữ. Frege cắt câu như người ta cắt một công thức. Ông lấy một cái tên ra khỏi câu và để lại một dấu ngoặc trống, nên "( ) > 2" có nghĩa là việc lớn hơn 2. Đặt một số vào ngoặc thì ra một trong hai giá trị, đúng hoặc sai. Ông gọi cái thứ chưa xong ấy là một khái niệm. Cuốn sách đầu tiên của ông về chuyện này ra năm 1879, và ít người hiểu nó. Cả chương này đứng trên cuốn sách ấy.
-
-*Nguồn: "Gottlob Frege", Stanford Encyclopedia of Philosophy.*
-:::
-
-::: card
-**Từ này ở đâu ra? · Một vũ trụ cho một câu**
-
-Những thứ được phép điền vào chỗ trống cũng cần một cái tên. Năm 1849 Augustus De Morgan đề nghị gọi là "vũ trụ của một mệnh đề", và chính ông nói rằng ông đang "đặt ra một thuật ngữ mới". Ví dụ của ông là một vũ trụ nhỏ. Cho nó là *người*, ông viết, thì *người Anh* và *người nước ngoài* là hai điều trái ngược. Trong vũ trụ rộng hơn thì không phải thế, vì ấm trà chẳng thuộc bên nào. Năm 1881 John Venn, người vẽ những vòng tròn, viết: "Phải coi như ta đã biết bản chất và ranh giới của vũ trụ mà ta đang nói đến." Cuốn handbook gọi nó là miền.
+**Một vũ trụ cho một câu nói.** Những gì được phép điền vào chỗ trống cần có một cái tên. Năm 1849, Augustus De Morgan gọi đó là "vũ trụ của một mệnh đề", và chính ông nói rằng mình đang "đặt ra một tên gọi kỹ thuật mới". Ví dụ của ông là một vũ trụ nhỏ. Ông viết: cứ lấy vũ trụ là *con người*, thế thì *người Anh* và *người nước ngoài* đối lập hẳn với nhau. Trong một vũ trụ rộng hơn, ấm trà chẳng phải là người nào trong hai người ấy. Cái ấm trà là của chúng tôi thêm vào. Năm 1881, John Venn viết rằng người đọc phải được biết "bản chất và giới hạn của vũ trụ mà ta đang nói tới". Hàng rào của bà Kennax cũng dùng vào việc ấy.
 
 *Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", chữ U, MacTutor.*
-:::
 
-::: links
-**Truyện sau:** 2.2, *Mọi cánh cửa và một cánh cửa*, nơi một người chỉ cần một phút, còn người kia cần cả ngày.
+**Hai chỗ trống ngang quyền nhau.** Logic cổ của Aristotle đối xử với phần đầu câu một kiểu, với phần sau một kiểu. Từ "John yêu Mary" muốn đi đến "có người yêu Mary" thì dùng một quy tắc, muốn đi đến "John yêu một người nào đó" thì phải dùng quy tắc khác. Gottlob Frege nhìn ra ở đây một thứ duy nhất có hai chỗ để ngỏ, *... yêu ...*, và John với Mary được điền vào như hai số điền vào một phép cộng. Thế là một quy tắc đủ cho cả hai chỗ. Đó chính là tờ phiếu ghi nợ đường, chỉ khác là thay đường bằng tình yêu.
 
-**Quay lại:** 1.1, *Trạm gác không nhận tiền*. Chiếc hộp chỉ nhận những câu đúng hoặc sai. Ở đây bạn tự làm ra những câu ấy, bằng cách lấp một chỗ trống.
-
-**Bưu thiếp từ ga N1** (Giải tích): *"Oliver thân mến, chúng tôi bán một cái máy cho ra một chia x. Tờ quảng cáo ghi là x nào cũng được. Xin đừng bỏ số không vào. Tờ quảng cáo nay đã được sửa. Edmund & Sons, chi nhánh Dòng Sông."*
-
-**Trong Math3 Handbook:** F1, mục 2.1, định nghĩa `def:predicate`.
-:::
+*Nguồn: E. N. Zalta, "Gottlob Frege", Stanford Encyclopedia of Philosophy.*

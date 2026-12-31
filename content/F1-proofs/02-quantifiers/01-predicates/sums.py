@@ -1,33 +1,42 @@
-"""Every number of F1 2.1 that a reader can check: the two lists, and the sentences with a hole on streets of numbers."""
+"""The street, the locked doors, the equations and the sugar of F1 tale 2.1."""
 from fractions import Fraction as F
 
-ALICE = 23                                                   # doors that Alice wrote down
-EXTRA = ['oven', 'hen house', 'piano', 'diary', 'jam cupboard', 'cat flap', 'cello case', 'painted door']
-OLIVER = 32
-assert OLIVER - ALICE == 9 and len(EXTRA) == 8               # the ninth is the real door number 60
-assert OLIVER - len(EXTRA) == ALICE + 1 == 24
-HINGES = {'oven', 'hen house', 'piano', 'diary', 'jam cupboard', 'cat flap', 'cello case'}
-assert set(EXTRA) - HINGES == {'painted door'}               # the hinges throw out the paint, "through" throws out the rest
+DOORS = list(range(1, 13))
+LOCKED = [2, 5, 6, 9, 11]                                  # Monday at noon
+SUGAR = [(3, 5), (3, 8), (5, 8), (8, 12)]                  # (who owes, who is owed)
 
 
-def truth_set(domain, sentence):
-    return [x for x in domain if sentence(x)]
+def truth(p, domain):
+    """The truth set: the elements of the domain that make a true statement."""
+    return [x for x in domain if p(x)]
 
 
-NATURAL = range(100)
-WHOLE = range(-100, 101)
-FRACTIONS = sorted({F(p, q) for q in range(1, 13) for p in range(-60, 61)})
-assert truth_set(NATURAL, lambda x: 2*x == 1) == truth_set(WHOLE, lambda x: 2*x == 1) == []
-assert truth_set(FRACTIONS, lambda x: 2*x == 1) == [F(1, 2)]
-assert truth_set(NATURAL, lambda x: x*x == 4) == [2]
-assert truth_set(WHOLE, lambda x: x*x == 4) == truth_set(FRACTIONS, lambda x: x*x == 4) == [-2, 2]
-assert truth_set(NATURAL, lambda x: x*x == x) == truth_set(FRACTIONS, lambda x: x*x == x) == [0, 1]   # puzzle 2
-assert all(x*x >= x for x in WHOLE) and not F(1, 2)**2 >= F(1, 2)                                     # puzzle 3
+def locked(x):
+    return x in LOCKED
 
-# the play: three streets, five sentences, five wishes
-STREETS = [[F(x) for x in range(8)], [F(x) for x in range(-3, 5)], [F(x, 2) for x in range(-3, 5)]]
-SENTENCES = [lambda x: 2*x == 1, lambda x: x*x == 4, lambda x: x*x == x, lambda x: x*x >= x, lambda x: x*x < 0]
-counts = [[len(truth_set(d, s)) for d in STREETS] for s in SENTENCES]
-assert counts == [[0, 0, 1], [1, 2, 1], [2, 2, 2], [8, 8, 7], [0, 0, 0]]
-assert all(any(n in row for row in counts) for n in (0, 1, 2, 7, 8))
-assert all(len(d) == 8 for d in STREETS)
+
+def high(x):
+    return x > 8
+
+
+def owes(x, y):
+    return (x, y) in SUGAR
+
+
+if __name__ == '__main__':
+    assert truth(locked, DOORS) == LOCKED and len(DOORS) - len(LOCKED) == 7
+    assert truth(high, DOORS) == [9, 10, 11, 12]
+    assert truth(lambda x: locked(x) and high(x), DOORS) == [9, 11]
+    assert truth(lambda x: locked(x) or high(x), DOORS) == [2, 5, 6, 9, 10, 11, 12]
+    assert truth(lambda x: not locked(x), DOORS) == [1, 3, 4, 7, 8, 10, 12]
+    assert [(locked(x), high(x)) for x in (1, 2, 9, 10)] == [(False, False), (True, False), (True, True), (False, True)]
+    # the two equations on three domains; the proof for the endless ones stands in the tale
+    whole = range(-50, 51)
+    parts = {F(a, b) for a in range(-60, 61) for b in range(1, 13)}
+    assert [truth(lambda x: 2 * x == 1, d) for d in (DOORS, whole, parts)] == [[], [], [F(1, 2)]]
+    assert [sorted(truth(lambda x: x * x == 4, d)) for d in (DOORS, whole, parts)] == [[2], [-2, 2], [-2, 2]]
+    # two holes
+    assert owes(3, 8) and not owes(8, 3) and not owes(5, 5)
+    assert truth(lambda y: owes(3, y), DOORS) == [5, 8] and truth(lambda x: owes(x, 8), DOORS) == [3, 5]
+    assert len(DOORS) ** 2 == 144 and 12 + 19 == 31
+    print('ok')
