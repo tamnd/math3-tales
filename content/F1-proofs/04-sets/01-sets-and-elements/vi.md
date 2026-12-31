@@ -107,9 +107,9 @@ Có những khúc của trục số hay dùng đến mức được đặt tên 
 | $[1;3]$ | $1\le x\le3$ | có, có |
 | $(1;3)$ | $1<x<3$ | không, không |
 | $[1;3)$ | $1\le x<3$ | có, không |
-| $[1;\infty)$ | $1\le x$ | có, có |
+| $[1;+\infty)$ | $1\le x$ | có, có |
 
-Dấu $\infty$ (vô cực) không phải là một số. Nó chỉ báo rằng phía ấy không có điểm cuối, nên bên cạnh nó luôn là dấu ngoặc tròn.
+Dấu $+\infty$ (dương vô cực) không phải là một số. Nó chỉ báo rằng phía ấy không có điểm cuối, nên bên cạnh nó luôn là dấu ngoặc tròn.
 
 ![Hình 6. Chấm đặc là có lấy, chấm rỗng là không lấy.](figs/06-vi.svg)
 

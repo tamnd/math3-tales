@@ -39,7 +39,7 @@ $$A=\{\text{kettle},\ \text{spoon},\ \text{string},\ \text{duck},\ \text{candle}
 
 For "the spoon is an element of $A$" one writes $\text{spoon}\in A$, and for "the teapot is not an element of $A$" one writes $\text{teapot}\notin A$.
 
-So a list and a box are two different things. A list has a first line and a last line, and it can say the same thing twice. The box knows nothing of this. Professor Abel wrote a third list, in the order of the alphabet, because he likes to find his duck quickly. When do two lists describe the same box? Exactly when each thing on the one is also on the other. All three lists passed this test. Oliver's sixth line was not a lie, only a waste of pencil.
+So a list and a box are two different things. A list has a first line and a last line, and it can say the same thing twice. The box knows nothing of this. Professor Abel wrote a third list, in the order of the alphabet, because he likes to find his duck quickly. When do two lists describe the same box? Exactly when each thing on the one is also on the other, and the other way round. All three lists passed this test. Oliver's sixth line was not a lie, only a waste of pencil.
 
 ![Figure 3. Three lists and one box. The order and the second spoon make no difference.](figs/03-en.svg)
 

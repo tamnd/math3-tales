@@ -53,9 +53,10 @@ The question of the chapter: a proof speaks about "all these things". What is su
 - The empty box of 4.1 is flat and grey. It comes again in 4.2 and in 4.6.
 - The chest of 4.2: a clock, a lamp and a small tin. In the tin are a button and a needle. The button belongs to the jacket of Oliver.
 - The hall of 4.3 has ten things: teapot, sugar tongs, candlestick, bell (silver); teapot, sugar tongs, cup, tea cosy, strainer (for tea); boot, umbrella, globe (neither). Four, five, two in both, seven in the rings, three outside.
-- The cupboard of 4.4 has twelve cups: 1 broken and blue, 2 broken and white, 4 whole and blue, 5 whole and white.
-- The shelf of 4.5: box $n$ holds each place on the shelf that is less than $\frac1n$ metre from the wall, without the wall itself.
-- The hats of 4.6: a top hat, a straw hat, a nightcap. Two coats, a grey one and a red one.
+- The table in the dining room of 4.4 has twelve cups: 1 broken and blue, 2 broken and white, 4 whole and blue, 5 whole and white. Four have a gold rim: one broken white, one whole blue, two whole white.
+- The shelf of 4.5: box $n$ holds each place on the shelf that is less than $\frac1n$ metre from the wall, without the wall itself. Beside it stand the visitors' book (three evenings, six guests, nobody at all three), the brass nail at 0 and the cloth that never covers the nail.
+- The hats of 4.6: a top hat, a straw hat, a nightcap. Two coats, a grey one and a red one. The fourth hat, small and green, stays at the home of the gentleman. On Friday he leaves with the flat grey box and without a hat, and the three hats stay in the house.
 - The five lists of 4.7: the kitchen list, the hat list, the list of the lists with a coffee stain (it names the kitchen list and the list of all lists), the list of all lists in the folder, the list of things made of paper. The last two name themselves.
+- The workshop is on Saturday: string, cups, three hats. The van comes at six. In front travel a box of coats and a box of numbered tickets for the opera, and this is the door to Chapter 5.
 - No Lean code is shown. The handbook shows none in this chapter. Tale 4.7 names the type `Set ℕ` in words.
 - `things.py` in this folder draws the things for the pictures of all tales.

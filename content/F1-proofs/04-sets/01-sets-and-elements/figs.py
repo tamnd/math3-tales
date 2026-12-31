@@ -130,7 +130,7 @@ def draw(lang, t, num):
     for v in (1, 3):
         s.line(place(v), 20, place(v), 244, PALE, 1.5, '4 5')
     sep = ',' if lang == 'en' else ';'
-    for i, (words, b, left, right) in enumerate(((f'[1{sep} 3]', 3, True, True), (f'(1{sep} 3)', 3, False, False), (f'[1{sep} 3)', 3, True, False), (f'[1{sep} ∞)', 4.2, True, None))):
+    for i, (words, b, left, right) in enumerate(((f'[1{sep} 3]', 3, True, True), (f'(1{sep} 3)', 3, False, False), (f'[1{sep} 3)', 3, True, False), (f'[1{sep} {"+" if sep == ";" else ""}∞)', 4.2, True, None))):
         y = 40 + 50 * i
         s.text(100, y + 7, words, size=20, bold=True)
         piece(s, place, y, 1, b, left, right)
