@@ -1,34 +1,50 @@
-"""The numbers of N1 8.4: a night of ten hours, a pen, two strips of paper and forty metres.
-
-Run: python3 sums.py
-"""
+"""The numbers of the tale "The Cat Who Never Moved". The program stops at the first false claim."""
 from fractions import Fraction as F
 
-EVENING, MIDNIGHT, MORNING = -4, 0, 6                                          # hours, midnight is nought
-MOVED, YEARS = 40, 11                                                          # metres, years
+SILL = 3  # metres from the mat to the window sill
 
 
-def left(x):
-    """The curve with two pieces: x divided by its size."""
-    return 1 if x > 0 else -1
+def pair(t):
+    """The way in metres after t minutes of a sledge that starts slowly: 30 t^2 for the first five minutes, then 300 metres a minute."""
+    return 30 * t * t if t <= 5 else 750 + 300 * (t - 5)
+
+
+def cubic(x):
+    return x * x * x / 3 - x * x - 3 * x
+
+
+def cubic_slope(x):
+    return x * x - 2 * x - 3
+
+
+def bern(x, n):
+    return (1 + x) ** n - 1 - n * x
 
 
 if __name__ == '__main__':
-    hours = MORNING-EVENING
-    assert hours == 10 and MOVED/hours == 4
-    # four metres an hour are a little more than a millimetre a second
-    assert round(4000/3600, 1) == 1.1
-    assert left(-3) == left(-.01) == -1 and left(.01) == left(3) == 1
-    # x^3 - 12x: the slope 3(x^2-4) is nought at -2 and 2
-    f = lambda x: x**3-12*x                                                    # noqa: E731
-    assert (f(-2), f(2), f(0)) == (16, -16, 0) and 3*(1-4) < 0 < 3*(9-4)
-    # the slope 3x^2 and the place 2 at time 1 give x^3+1
-    assert 1**3+1 == 2 and 5**3+1 == 126
-    # Bernoulli: (1+x)^n is at least 1+nx
-    assert all((1+F(k, 20))**n >= 1+n*F(k, 20) for k in range(-20, 61) for n in range(1, 12))
-    assert round(1.01**10, 4) == 1.1046 and 1.01**10 > 1.1
-    # fifteen an hour at the most: in ten minutes two and a half kilometres at the most
-    assert 15/6 == 2.5
-    # Racetrack Playa: two to five metres a minute are at most 0.3 kilometres an hour
-    assert 5*60/1000 == .3
+    assert F(SILL, 1) / 1 == 3                                                 # metres an hour from ten to eleven
+    assert 60 * 5 == 300 and (pair(5) - pair(4.9999)) / .0001 > 299            # the speed 60 t reaches 300 without a jump
+    h = 1e-6
+    for k in range(-60, 90):
+        x = k / 10
+        assert abs((cubic(x + h) - cubic(x - h)) / (2 * h) - cubic_slope(x)) < 1e-6
+        assert abs(cubic_slope(x) - (x + 1) * (x - 3)) < 1e-9
+    assert cubic(F(-1)) == F(5, 3) and cubic(F(3)) == -9
+    assert [cubic_slope(x) for x in (-2, 0, 4)] == [5, -3, 5]
+    grid = [k / 100 for k in range(-500, 801)]
+    for a, b in zip(grid, grid[1:], strict=False):
+        up = cubic(b) > cubic(a)
+        assert up == (b <= -1 or a >= 3)
+        assert b ** 3 > a ** 3                                                 # strictly increasing, with the slope 0 at 0
+    assert abs(1.01 ** 100 - 2.7048) < 1e-4 and 1 + 100 * F(1, 100) == 2
+    for n in range(1, 12):
+        assert all(bern(F(k, 20), n) >= 0 for k in range(-19, 80))
+    assert (1 - 3) ** 5 < 1 - 5 * 3 and (1 - 4) ** 3 < 1 - 3 * 4               # far below -1 it can fail
+    assert (1 + F(-1, 2)) ** 3 == F(1, 8) and 1 - F(3, 2) == F(-1, 2)
+    assert 8 * 5 == 40 and 8 * 15 * 60 == 7200 and 7200 / 2 == 3600
+    # the questions
+    assert all(3 * (k / 10) ** 2 + 1 > 0 for k in range(-50, 51))
+    assert (-2) ** 3 + 24 == 16 and 2 ** 3 - 24 == -16 and 3 * 4 - 12 == 0
+    assert 3 * 1 - 12 < 0 < 3 * 9 - 12
+    assert 0 + 0 + 3 == 3
     print('ok')
