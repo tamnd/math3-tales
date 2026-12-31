@@ -96,3 +96,6 @@ if __name__ == '__main__':
     # each of the fifteen lines of the ten musicians can be a boat
     assert all(boats(8, [(a - (a > e[0]) - (a > e[1]), b - (b > e[0]) - (b > e[1])) for a, b in TEN if not {a, b} & set(e)]) == 4 for e in TEN)
     print('ok')
+    # each coach alone needs three guards
+    inside = [e for e in GUESTS if max(e) < 5]
+    assert len(inside) == 7 and min(n for n in range(6) for c in combinations(range(5), n) if all(set(e) & set(c) for e in inside)) == 3

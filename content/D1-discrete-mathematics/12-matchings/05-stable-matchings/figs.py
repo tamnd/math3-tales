@@ -22,7 +22,7 @@ TEXT = {
         singers='các ca sĩ', players='những người đệm', wish='thứ', before='lúc đầu', sing='Ca sĩ gõ cửa', play='Người đệm gõ cửa',
         aunts=dict(eldest='bà cô cả', second='bà cô hai', youngest='bà cô út'), cousin='ông anh họ',
         road=[('Thiếu một cây đàn', 'có người bỏ đi'), ('Cặp phá', 'phải có hai người'), ('Không hoặc có lẽ', 'ba cánh cửa'),
-              ('Xuống và lên', 'không ai bỏ đi'), ('Ai gõ cửa?', 'người hỏi được lợi'), ('Ba bà cô', 'phải có hai phía')],
+              ('Xuống và lên', 'không ai bỏ đi'), ('Ai gõ cửa?', 'người hỏi được lợi'), ('Ba bà cô', 'phải có hai bên')],
         titles=['Ba ca sĩ bên trái, ba người đệm bên phải, kèm danh sách. Ba nét đậm là kế hoạch, nét đứt nối Clara với đàn hạc',
                 'Sáu kế hoạch nhỏ. Bốn cái có nét đứt, hai cái được ghi là ổn định',
                 'Ba vòng. Ở mỗi vòng nét liền cho biết ai đang giữ ai, nét đứt cho biết ai bị từ chối',

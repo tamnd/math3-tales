@@ -27,7 +27,7 @@ After an hour seven boats were on the water. Oliver had rowed back and forth bet
 
 On the stage stood one guest from the blue coach and one from the yellow one, and they did not know each other.
 
-On Tuesday the obstacle had been a group with too few jobs, on Wednesday it had been a small number of guards. Alice tried both. She looked for a group of people who knew too few others, and there was none. Then she looked for guards, one at an end of each line. If seven had been enough, that would have been the reason, for each boat needs a guard of its own. But nine were needed. The old obstacles were not there, and still there was no eighth boat.
+On Tuesday the obstacle had been a group with too few jobs, on Wednesday it had been a small number of guards. Alice tried both. She looked for a group of people who knew too few others, and there was none. Then she looked for guards, one at an end of each line. If seven had been enough, that would have been the reason, for each boat needs a guard of its own. But each coach needs three guards, however one seats them, and three times three is nine. The old obstacles were not there, and still there was no eighth boat.
 
 She made the company smaller, until she could see all of it at once. Three people who all know each other have one boat, and one of them stays on the shore. Each of the three has two friends, and no group is short of anybody. Only the number is wrong. Three is odd.
 
@@ -136,7 +136,7 @@ Now $G$ is any graph, with or without two sides, and $S$ is a set of vertices, t
 >
 > **Petersen's theorem:** if each vertex has degree $3$ and there is no bridge, then $G$ has a perfect matching.
 
-Read $\operatorname{odd}(G-S)\le|S|$ as "there are at most as many odd groups as walkers". The set $S$ may also be empty. Then the condition says that no component of $G$ is odd. The part "only if" of Tutte's theorem was proved in the tale. The part "if" and the formula were taken on trust.
+Read $\operatorname{odd}(G-S)\le|S|$ as "there are at most as many odd groups as walkers". The set $S$ may also be empty. Then the condition says that no component of $G$ is odd. The part "only if" of Tutte's theorem was proved in the tale. The part "if" and the formula were taken on trust. Reinhard Diestel proves the part "if" in his book "Graph Theory", in Chapter 2.
 
 ## Alice's notebook
 

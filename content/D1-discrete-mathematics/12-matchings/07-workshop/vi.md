@@ -86,10 +86,10 @@ Mấy câu đầu dễ. Đến hai câu cuối thì hãy ngồi xuống ghế b�
 | --- | --- | --- | --- | --- |
 | 1 | Có thể có bao nhiêu cặp? | Các cặp, và lính gác cho mọi đường | Hai số bằng nhau thì cả hai đều tốt nhất | "Không thêm được nữa" chưa phải là nhiều nhất |
 | 2 | Có phải ai cũng có việc? | Một nhóm có quá ít việc | Một dòng cho bác thư ký, và theo Hall thì không có vật cản nào khác | Phải đúng với *mọi* nhóm |
-| 3 | Bao nhiêu người dư ra? | Nhóm thiếu nhiều nhất và số việc còn thiếu | Số lính gác bằng số cặp | Cần có hai phía |
+| 3 | Bao nhiêu người dư ra? | Nhóm thiếu nhiều nhất và số việc còn thiếu | Số lính gác bằng số cặp | Cần có hai bên |
 | 4 | Làm sao thêm được một cặp? | Một chuỗi nối hai đầu còn trống | Theo Berge, hết chuỗi thì không có ghép cặp lớn hơn | Đèn lồng có thể bỏ sót chuỗi nếu có vòng lẻ |
 | 5 | Kế hoạch có bền không? | Danh sách ý thích | Bên gõ cửa đi xuống, bên kia đi lên | Hai bên không được như nhau |
-| 6 | Nếu không có hai phía thì sao? | Người đi dạo và các nhóm lẻ | Lại một dòng, và theo Tutte đó là vật cản duy nhất | Một nửa điều này ta tạm tin |
+| 6 | Nếu không có hai bên thì sao? | Người đi dạo và các nhóm lẻ | Lại một dòng, và theo Tutte đó là vật cản duy nhất | Một nửa điều này ta tạm tin |
 
 ::: {.verse}
 **Điều bác thư ký đã ghi**

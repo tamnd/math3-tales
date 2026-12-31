@@ -27,7 +27,7 @@ Một tiếng sau trên mặt nước có bảy chiếc thuyền. Oliver đã ch
 
 Trên bến còn một người khách xe xanh và một người khách xe vàng, và hai người này không quen nhau.
 
-Hôm thứ Ba vật cản là một nhóm có quá ít việc, hôm thứ Tư là một số ít lính gác. Alice thử cả hai. Cô tìm một nhóm người quen quá ít người khác, và không có nhóm nào. Rồi cô tìm lính gác, sao cho đường nào cũng có người gác ở một đầu. Nếu chỉ cần bảy người thì đó đã là lý do, vì mỗi thuyền cần một lính gác riêng. Nhưng phải cần đến chín. Những vật cản cũ không có ở đây, mà vẫn không có chiếc thuyền thứ tám.
+Hôm thứ Ba vật cản là một nhóm có quá ít việc, hôm thứ Tư là một số ít lính gác. Alice thử cả hai. Cô tìm một nhóm người quen quá ít người khác, và không có nhóm nào. Rồi cô tìm lính gác, sao cho đường nào cũng có người gác ở một đầu. Nếu chỉ cần bảy người thì đó đã là lý do, vì mỗi thuyền cần một lính gác riêng. Nhưng riêng mỗi xe đã cần ba lính gác, xếp kiểu gì cũng vậy, mà ba lần ba là chín. Những vật cản cũ không có ở đây, mà vẫn không có chiếc thuyền thứ tám.
 
 Cô lấy nhóm nhỏ đi, cho đến khi nhìn được tất cả cùng một lúc. Ba người đều quen nhau thì được một thuyền, và một người ở lại trên bờ. Mỗi người trong ba người có hai người bạn, và không nhóm nào thiếu bạn. Chỉ có con số là không ổn. Ba là số lẻ.
 
@@ -119,7 +119,7 @@ Sáu giờ chiều bữa tiệc bắt đầu. Có súp, có các tiết mục h�
 
 ## Bí mật toán học
 
-Bây giờ $G$ là một đồ thị bất kỳ, chia hai phía hay không cũng được, và $S$ là một tập hợp đỉnh, tức là những người đi dạo. $G-S$ là đồ thị còn lại khi bỏ các đỉnh ấy cùng các cạnh của chúng.
+Bây giờ $G$ là một đồ thị bất kỳ, chia hai bên hay không cũng được, và $S$ là một tập hợp đỉnh, tức là những người đi dạo. $G-S$ là đồ thị còn lại khi bỏ các đỉnh ấy cùng các cạnh của chúng.
 
 > **Thành phần lẻ:** một thành phần liên thông có số đỉnh lẻ. Số thành phần lẻ của $G-S$ được viết là $\operatorname{odd}(G-S)$.
 >
@@ -131,7 +131,7 @@ Bây giờ $G$ là một đồ thị bất kỳ, chia hai phía hay không cũng
 >
 > **Định lý Petersen:** nếu mọi đỉnh đều có bậc $3$ và không có cạnh cầu nào thì $G$ có ghép cặp hoàn hảo.
 
-Đọc $\operatorname{odd}(G-S)\le|S|$ là "số nhóm lẻ không vượt quá số người đi dạo". Tập hợp $S$ cũng có thể rỗng. Khi đó điều kiện nói rằng không thành phần nào của $G$ là lẻ. Trong truyện ta đã chứng minh phần "chỉ khi" của định lý Tutte. Phần "khi" và công thức kia thì ta tạm tin.
+Đọc $\operatorname{odd}(G-S)\le|S|$ là "số nhóm lẻ không vượt quá số người đi dạo". Tập hợp $S$ cũng có thể rỗng. Khi đó điều kiện nói rằng không thành phần nào của $G$ là lẻ. Trong truyện ta đã chứng minh phần "chỉ khi" của định lý Tutte. Phần "khi" và công thức kia thì ta tạm tin. Reinhard Diestel chứng minh phần "khi" trong cuốn "Graph Theory", Chương 2.
 
 ## Sổ tay của Alice
 

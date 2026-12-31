@@ -24,7 +24,7 @@ TEXT = {
         people='người', jobs='việc', rest='danh sách ngắn hơn', full='nhóm vừa khít', five='năm việc của nhóm', others='những người khác', left='những việc còn lại',
         gone='đã hết', eight='8 người', seven='7 việc', evening='tối',
         road=[('Ghế băng ngắn', 'ba người, hai việc'), ('Xem mọi nhóm', 'cả những nhóm ở giữa'), ('Dư một việc', 'cho đi cũng không sao'),
-              ('Vừa khít', 'chia cho nhóm này trước'), ('Định lý Hall', 'không còn trở ngại khác'), ('Số dải đều nhau', 'khỏi phải xem')],
+              ('Vừa khít', 'chia cho nhóm này trước'), ('Định lý Hall', 'không còn vật cản khác'), ('Số dải đều nhau', 'khỏi phải xem')],
         titles=['Ba người trên ghế băng. Ruy băng của họ đi tới hai tấm thẻ, đèn và cờ',
                 'Năm người và năm việc theo thứ tự mới. Các cặp nét đậm nằm ngang nhau, những dải khác đi lên trên',
                 'Bốn người thành vòng với bốn việc. Người đầu và việc đầu bị gạch, còn lại ba người với ba việc',

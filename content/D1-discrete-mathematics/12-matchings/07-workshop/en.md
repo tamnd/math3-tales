@@ -5,7 +5,7 @@ quote: "The broom had no partner at all, and it was the only one dancing."
 by: "The clerk, on the morning after"
 ---
 
-On Sunday the hall was quiet, and there were crumbs in it. The aunts had left on the first coach, and their cousin had slept through it. The board with the ribbons still stood against the wall, and beside it lay a pack of cards, six slips of paper and a tray from the kitchen. The clerk had put up a notice: *Whoever sweeps may also play.*
+On Sunday the hall was quiet, and there were crumbs in it. The aunts had left on the first coach, and their cousin had slept through it. The board with the ribbons still stood against the wall, and beside it lay a pack of cards, some slips of paper and a tray from the kitchen. The clerk had put up a notice: *Whoever sweeps may also play.*
 
 ## The laboratory
 

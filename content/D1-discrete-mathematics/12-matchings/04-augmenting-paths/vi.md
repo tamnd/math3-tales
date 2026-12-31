@@ -49,7 +49,7 @@ Chỉ chuyển người qua lại, sao lại có thêm được một chỗ? Lý
 
 Alice gặp may ngay từ cái giường đầu tiên cô thử. Nhưng trong một đại sảnh có một trăm cái giường, làm sao tìm ra một chuỗi như thế mà không phải đánh thức mọi người đến hai lần?
 
-Bác thư ký có một dãy đèn lồng nhỏ, và Oliver đem đặt từng vòng một. Vòng thứ nhất, cậu đặt một chiếc đèn cạnh mỗi giường hợp với ông chủ cối xay. Rồi cậu xem trong sổ giường xem ai đang nằm ở đó. Vòng tiếp theo, cậu đặt đèn cạnh mỗi giường hợp với một trong *những người ấy*, nếu ở đó chưa có đèn. Và cứ thế mà làm tiếp.
+Bác thư ký có một dãy đèn lồng nhỏ, và Oliver đem đặt từng vòng một. Vòng thứ nhất, cậu đặt một chiếc đèn cạnh mỗi giường hợp với ông chủ cối xay. Rồi cậu tra sổ giường xem ai đang nằm ở đó. Vòng tiếp theo, cậu đặt đèn cạnh mỗi giường hợp với một trong *những người ấy*, nếu ở đó chưa có đèn. Và cứ thế mà làm tiếp.
 
 | Vòng | Đèn mới ở | Ai đang nằm đó |
 | --- | --- | --- |
@@ -120,7 +120,7 @@ Cho một ghép cặp trong một đồ thị. Một đỉnh gọi là **đỉnh
 >
 > **Cách tìm, khi có hai phía:** từ các đỉnh tự do của một phía, đi từng vòng một, mỗi đỉnh chỉ ghi một lần. Hoặc ta tới được một đỉnh tự do của phía kia, hoặc các đỉnh tìm được làm thành một nhóm có quá ít đỉnh kề.
 
-Nếu một phía có $n$ đỉnh và đồ thị có $m$ cạnh thì cần nhiều nhất $n$ lần tìm thành công, và mỗi lần mất một số bước không vượt quá cỡ $n+m$. Nói theo Chương 4 thì thời gian chạy tất cả là $O(n(n+m))$.
+Nếu một phía có $n$ đỉnh và đồ thị có $m$ cạnh thì cần nhiều nhất $n$ lần tìm thành công, và mỗi lần mất một số bước không vượt quá cỡ $n+m$. Tất cả cộng lại không vượt quá cỡ $n(n+m)$, và người ta viết là $O(n(n+m))$. Chương 16 giải thích ký hiệu này. Muốn biết cách tìm được chữa ra sao khi có vòng lẻ thì xem sách lý thuyết đồ thị, ở mục "blossom algorithm".
 
 ## Sổ tay của Alice
 

@@ -121,7 +121,7 @@ Let a matching in a graph be given. A dot is called **free** if no line of the m
 >
 > **The search, if there are two sides:** go from the free dots of the one side in rounds, and note each dot only once. Either one arrives at a free dot of the other side, or the dots that were found are a group with too few neighbours.
 
-With $n$ dots on the one side and $m$ lines, one needs at most $n$ searches that succeed, and each of them takes a number of steps not larger than a fixed multiple of $n+m$. In the words of Chapter 4, all together this is $O(n(n+m))$.
+With $n$ dots on the one side and $m$ lines, one needs at most $n$ searches that succeed, and each of them takes a number of steps not larger than a fixed multiple of $n+m$. All together this is at most of the order of $n(n+m)$, and one writes $O(n(n+m))$ for it. Chapter 16 explains this sign. How the search is repaired for odd rings is told in books on graph theory, under the name of the blossom algorithm.
 
 ## Alice's notebook
 

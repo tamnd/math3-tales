@@ -54,7 +54,7 @@ So the question on this Tuesday was: *if no group is short, does everybody alway
 
 ## All have one to spare
 
-Professor Abel said that he did not know how to do this for a long list. But for a list with one person it was easy. If one person is not short, then he knows a job, and he gets it. So one may try to climb from shorter lists to longer ones, as in the chapter about proofs. Suppose that the claim is already known for all lists that are shorter than ours. On our own list no group is short. How can we make it shorter without spoiling that?
+Professor Abel said that he did not know how to do this for a long list. But for a list with one person it was easy. If one person is not short, then he knows a job, and he gets it. So one may try to climb from shorter lists to longer ones, as on a staircase, step by step, in "The Kingdom of Why", the volume about proofs. Suppose that the claim is already known for all lists that are shorter than ours. On our own list no group is short. How can we make it shorter without spoiling that?
 
 The simplest way is to send one person off to one job that he knows. Then his name is struck out, and so is the job. The others have lost something by that, but how much? Each group of them has lost at most *one* job from what it knew, because only one job was struck out.
 

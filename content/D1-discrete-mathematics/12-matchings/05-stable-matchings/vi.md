@@ -114,7 +114,7 @@ Chuyện này cũng không phải ngẫu nhiên. Ta gọi một người đệm 
 
 Mọi người tung đồng xu, và những người đệm thắng. Thế là phải in lại chương trình lần thứ ba.
 
-## Ba bà cô không chia hai phía
+## Ba bà cô không chia hai bên
 
 Buổi tối ba bà cô dọn sang quán trọ, vì ở đó vừa trống hai phòng, mỗi phòng hai giường. Người khách thứ tư là ông anh họ của các bà, và ông này ngáy. Cả ba bà đều xếp ông cuối cùng. Còn lại thì bà cô cả thích ở với bà cô hai nhất, bà cô hai thích bà cô út nhất, và bà cô út thích bà cô cả nhất.
 
@@ -122,7 +122,7 @@ Một trong ba bà phải ở chung với ông anh họ. Nhưng bà nào cũng l
 
 ![Hình 6. Ba bà cô và ông anh họ. Mũi tên cho biết mỗi bà thích ai nhất. Bà nào phải ở với ông anh họ thì cũng có một bà khác muốn đón về.](figs/06-vi.svg)
 
-Ở đây không gõ cửa được, vì không biết ai phải đứng ngoài hành lang. Chứng minh kia cần có hai phía. Ba bà cô dọn qua dọn lại giữa hai phòng đến mười giờ rưỡi, rồi cả ba ngủ chung một phòng, còn ông anh họ được phòng kia.
+Ở đây không gõ cửa được, vì không biết ai phải đứng ngoài hành lang. Chứng minh kia cần có hai bên. Ba bà cô dọn qua dọn lại giữa hai phòng đến mười giờ rưỡi, rồi cả ba ngủ chung một phòng, còn ông anh họ được phòng kia.
 
 ## Con đường đã đi
 
@@ -130,7 +130,7 @@ Một trong ba bà phải ở chung với ông anh họ. Nhưng bà nào cũng l
 
 Các tiết mục diễn ra tốt đẹp. Bác thư ký không cần đến con dấu thứ hai. Bác ghi vào sổ *Rosa với trống* và, vì cô nhờ, bác viết thêm một tờ giấy chứng nhận cho chú đánh trống.
 
-Thứ Bảy, trước bữa tiệc, khách muốn ra hồ chơi. Có thuyền chèo, mỗi thuyền hai người. Không ai muốn ngồi chung thuyền với người lạ, mà lần này không có ca sĩ với người đệm, cũng không có người với việc. Chỉ có mười sáu người khách, và một số người quen nhau. Alice nghĩ đến vòng năm người, nghĩ đến ba bà cô, và cô thấy không yên tâm. Nếu chẳng chia được hai phía, liệu có còn một vật cản mà ta nhìn thấy được không?
+Thứ Bảy, trước bữa tiệc, khách muốn ra hồ chơi. Có thuyền chèo, mỗi thuyền hai người. Không ai muốn ngồi chung thuyền với người lạ, mà lần này không có ca sĩ với người đệm, cũng không có người với việc. Chỉ có mười sáu người khách, và một số người quen nhau. Alice nghĩ đến vòng năm người, nghĩ đến ba bà cô, và cô thấy không yên tâm. Nếu chẳng chia được hai bên, liệu có còn một vật cản mà ta nhìn thấy được không?
 
 ## Bí mật toán học
 
@@ -157,7 +157,7 @@ Phương pháp này còn gọi là **chấp nhận trì hoãn**, vì mọi câu 
 | "Không" hoặc "có lẽ" | Ba cánh cửa và một hành lang | Để tìm kế hoạch ổn định với ít câu hỏi |
 | Xuống và lên | Ca sĩ đi xuống, người đệm đi lên | Chứng minh rằng không ai bỏ đi |
 | Ai gõ cửa | Tờ giấy chứng nhận của chú đánh trống | Để hỏi xem ai đặt ra luật |
-| Ba bà cô | Ba mũi tên thành vòng, và ông anh họ ngáy | Để nhớ rằng phải có hai phía |
+| Ba bà cô | Ba mũi tên thành vòng, và ông anh họ ngáy | Để nhớ rằng phải có hai bên |
 
 ## Thử nghĩ xem
 

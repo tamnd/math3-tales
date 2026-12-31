@@ -48,13 +48,13 @@ Cứ nhìn các nhóm ấy là gần như biết phải chia thế nào. Cô là
 
 ![Hình 2. Danh sách thứ Ba xếp theo thứ tự mới. Tính từ trên xuống, nhóm nào cũng vừa khít.](figs/02-vi.svg)
 
-Bác thư ký với lấy con dấu VIỆC NÀY ĐÃ XONG, rồi dừng tay. Bác nghĩ đến tất cả những danh sách sẽ còn đến sau danh sách này. Một nhóm thiếu việc là một trở ngại, và ta nhìn thấy được. Nhưng biết đâu còn những trở ngại khác, không ai nhìn thấy? Khi ấy sẽ có ngày bác ngồi trước một danh sách không có nhóm nào thiếu, vậy mà vẫn không chia nổi việc. Bác sẽ chẳng có lý do nào để ghi, và cứ phải ngồi nhìn danh sách ấy cho đến lúc về hưu.
+Bác thư ký với lấy con dấu VIỆC NÀY ĐÃ XONG, rồi dừng tay. Bác nghĩ đến tất cả những danh sách sẽ còn đến sau danh sách này. Một nhóm thiếu việc là một vật cản, và ta nhìn thấy được. Nhưng biết đâu còn những vật cản khác, không ai nhìn thấy? Khi ấy sẽ có ngày bác ngồi trước một danh sách không có nhóm nào thiếu, vậy mà vẫn không chia nổi việc. Bác sẽ chẳng có lý do nào để ghi, và cứ phải ngồi nhìn danh sách ấy cho đến lúc về hưu.
 
 Vậy câu hỏi của ngày thứ Ba là: *nếu không nhóm nào thiếu việc, có phải bao giờ ai cũng có việc không?*
 
 ## Nhóm nào cũng dư một việc
 
-Giáo sư Abel bảo rằng với một danh sách dài thì ông chưa biết làm thế nào. Nhưng danh sách chỉ có một người thì dễ. Một người mà không thiếu việc thì có biết một việc, và người ấy nhận việc đó. Vậy ta thử leo từ danh sách ngắn lên danh sách dài, như ở chương nói về chứng minh. Giả sử điều ta muốn đã đúng cho mọi danh sách ngắn hơn danh sách đang có. Trong danh sách của ta không nhóm nào thiếu. Làm sao rút ngắn nó mà không làm hỏng điều ấy?
+Giáo sư Abel bảo rằng với một danh sách dài thì ông chưa biết làm thế nào. Nhưng danh sách chỉ có một người thì dễ. Một người mà không thiếu việc thì có biết một việc, và người ấy nhận việc đó. Vậy ta thử leo từ danh sách ngắn lên danh sách dài, như leo cầu thang từng bậc một trong "Vương quốc Vì Sao", cuốn nói về chứng minh. Giả sử điều ta muốn đã đúng cho mọi danh sách ngắn hơn danh sách đang có. Trong danh sách của ta không nhóm nào thiếu. Làm sao rút ngắn nó mà không làm hỏng điều ấy?
 
 Cách đơn giản nhất là cho một người đi làm một việc người ấy biết. Ta gạch tên người ấy, và gạch luôn cả việc. Những người khác bị thiệt, nhưng thiệt bao nhiêu? Trong số việc mà mỗi nhóm của họ biết, nhiều nhất chỉ mất *một* việc, vì chỉ có một việc bị gạch.
 
@@ -76,7 +76,7 @@ Thế còn những người khác? Lúc này bác thư ký nín thở, vì nhữ
 
 Đổi sang những con số khác, phép tính vẫn đúng. Hãy lấy một nhóm bất kỳ trong những người còn lại. Gộp với nhóm vừa khít thì nhóm này không thiếu, nên số việc họ biết ít nhất bằng số người của cả hai nhóm. Nhóm vừa khít chỉ góp vào đúng những việc của mình, không hơn. Vậy phần của nhóm kia vẫn còn ít nhất mỗi người một việc. Những người còn lại là một danh sách ngắn hơn, trong đó không nhóm nào thiếu, nên ai ở đó cũng có việc.
 
-Không còn trường hợp thứ ba. Hoặc mọi nhóm nhỏ hơn đều dư ít nhất một việc, hoặc có một nhóm vừa khít. Trong cả hai trường hợp, danh sách tách ra thành những danh sách ngắn hơn, và cuối cùng mỗi danh sách chỉ còn một người với một việc. Vậy không có trở ngại nào giấu mặt. Nếu một danh sách không chia được việc thì trong đó thế nào cũng có một nhóm bị thiếu, và ta chỉ tay vào được.
+Không còn trường hợp thứ ba. Hoặc mọi nhóm nhỏ hơn đều dư ít nhất một việc, hoặc có một nhóm vừa khít. Trong cả hai trường hợp, danh sách tách ra thành những danh sách ngắn hơn, và cuối cùng mỗi danh sách chỉ còn một người với một việc. Vậy không có vật cản nào giấu mặt. Nếu một danh sách không chia được việc thì trong đó thế nào cũng có một nhóm bị thiếu, và ta chỉ tay vào được.
 
 ::: {.verse}
 **Chiếc ghế băng**
