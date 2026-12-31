@@ -5,11 +5,11 @@ quote: "A handful is what fits into the hand. What the hand then does with it is
 by: "Brennisk, about her box of nails"
 ---
 
-Brennisk's ten best nails had names, but she would not say them in front of the others. There was a long one and a bent one, one of copper, one with a square head, and one that had been in the water for a year and did not like to be asked about it. No two were alike. They lay side by side in a flat box, and under each of them Alice had written a number, from $1$ to $10$.
+Brennisk, the bridge master, had ten best nails. Each of them had a name, but she would not say it in front of the others. There was a long one and a bent one, one of copper, one with a square head, and one that had been in the water for a year and did not like to be asked about it. No two were alike. They lay side by side in a flat box, and under each of them Alice had written a number, from $1$ to $10$.
 
 It was the afternoon of the Day of the Two Counts, and the form of the town hall had one more line: "Handfuls of nails: how many are possible?" Until Brennisk forgot the number of the lock, the carpenters used to take nails out of this box, one or three or six at a time, and bring them back in the evening. Somebody in the town hall wished to know how many different handfuls there could be.
 
-"Ten times ten," said Oliver. "A hundred." He took nail $4$, put it back, and took nail $9$. That can be done in a hundred ways, and it was a fine answer. But the question had been about something else.
+"Ten times ten," said Oliver. "A hundred." He took nail $4$, put it back, and took nail $9$. That can be done in a hundred ways. But the carpenters take out one nail, or three, or six, and they do not put any of them back in between.
 
 ![Figure 1. The box with the ten nails. No two of them are alike.](figs/01-en.svg)
 
@@ -25,7 +25,7 @@ With three nails one can still see that none is missing. With ten nails nobody s
 
 ## Ask each nail
 
-So Alice turned the question round. She did not ask the hand which nails it wanted. She asked each nail: are you in, or are you out? Under the nail she wrote $1$ for "in" and $0$ for "out". When she had asked all ten, a row of ten digits lay on the bench.
+So Alice turned the question round and asked each nail: are you in, or are you out? Under the nail she wrote $1$ for "in" and $0$ for "out". When she had asked all ten, a row of ten digits lay on the bench.
 
 ![Figure 3. The handful with the nails 2, 5, 6 and 9, and its word.](figs/03-en.svg)
 
@@ -51,7 +51,7 @@ An empty box has one handful, the empty one. That is why the row begins with $1$
 
 Oliver did not believe in $1024$. He believed in things that lie on a bench. So he put out the handfuls one after the other, as they came to his mind, wrote each on a list, and swept it together again. He was quick, ten seconds for each. The forty-first seemed familiar to him. He looked through the list, and it was the ninth.
 
-Then he put the nails back into the box to begin again, and there were nine. He looked below the bench. He looked behind the chest. He emptied a bucket that had been empty before. In the end he sat down, to think about where a nail might be if it was neither here nor there, and he found out much faster than he had expected.
+Then he put the nails back into the box to begin again, and there were nine. He looked below the bench and behind the chest, and emptied a bucket that had been empty before. In the end he sat down on the bench to think. He got up again at once. He had sat on it.
 
 ::: {.verse}
 **The Nail That Was In**
@@ -67,7 +67,7 @@ Then he put the nails back into the box to begin again, and there were nine. He 
 |     And when it's out, a nought will do.
 :::
 
-Brennisk, the bridge master, who knocks on each plank before she trusts it, pulled the nail out, knocked on it, and said that it had suffered no damage. Oliver did the next part standing.
+A bridge master pulls out many nails in her life. Brennisk pulled out this one too, knocked on it, and said that it had suffered no damage. Oliver did the next part standing.
 
 "How long would it have taken me?" he asked. Alice worked it out: $1024$ handfuls at ten seconds each are $10\,240$ seconds. That is $2$ hours, $50$ minutes and $40$ seconds, if no handful comes twice. But with thirty nails there are
 
@@ -77,11 +77,13 @@ handfuls, and Oliver would be busy for about $340$ years, day and night. Twenty 
 
 ## A list that forgets nothing
 
-The words help with the list too. Oliver's list had gone wrong because it had no order. With words there is an order that needs no memory, the one of a counter on a machine. The last digit changes at each step. The digit before it changes when the last one has gone round, and so on.
+The words help with the list too. Oliver's list had gone wrong because it had no order. With words there is an order that needs no memory, the one of a counter on a machine. Such a counter goes up by one at each step. After $0199$ comes $0200$: each $9$ at the end goes back to $0$, and the digit before them goes up. Our counter has only the digits $0$ and $1$. So it is the $1$ that goes back to $0$, and the digit before goes up:
 
-![Figure 5. All words for four nails, from 0000 to 1111. Each column is a handful, and a dark box means "in".](figs/05-en.svg)
+$$0001\to0010\to0011\to0100$$
 
-No word comes twice, because the counter never goes back. None is left out, because it stops only when all digits are $1$. For four nails it shows $16$ words.
+![Figure 5. All words for four nails, from 0000 to 1111. Each column is a handful, and an orange box means "in".](figs/05-en.svg)
+
+No word comes twice, because the counter only goes up. None is left out, because it goes up by one each time and cannot jump over a word on its way from $0000$ to $1111$. For four nails it shows $16$ words.
 
 Now a wish came from the carpenters. "The long nail always goes with us," they had said, "and the bent one stays here." The long one is number $1$ and the bent one is number $2$. How many handfuls are left? One need not strike out anything. Two of the ten questions have been answered already. Only eight are still open:
 
@@ -93,11 +95,11 @@ $$2^8=256$$
 
 At last Brennisk put three tins on the bench, a red one, a blue one and a white one. All ten nails were to go into the tins, so that they would not lie about any more. A tin may stay empty, and one tin may have them all. "In how many ways can one do that?" asked Alice.
 
-There were a three and a ten again. Oliver said $10^3=1000$, Professor Abel said $3^{10}=59\,049$, and each of them had good reasons. Which is right? Test it with one nail. A single nail can go into the red, the blue or the white tin, so there are $3$ ways. The first formula says $1^3=1$ and the second says $3^1=3$. The second one is right.
+There were a three and a ten again. Oliver said $10^3=1000$, because there are three tins and each of them looks at ten nails. Professor Abel said $3^{10}=59\,049$, because there are ten nails and each of them looks at three tins. Which is right? Test it with one nail. A single nail can go into the red, the blue or the white tin, so there are $3$ ways. The first formula says $1^3=1$ and the second says $3^1=3$. The second one is right.
 
 ![Figure 7. Ten nails and three tins. Each nail chooses one tin.](figs/07-en.svg)
 
-The reason is again a question for each nail, now with three answers: "Which tin?" Each nail must give just one answer, and it gives it without asking the other nails. Tins cannot be asked "Which nail?", because a tin can have two nails or none. So look for the one who must answer, and then write the answers $3\cdot3\cdots3$, one factor for each nail. The $1000$ is also the right number of something, and it had been on this bench an hour ago: three wheels, each of which chooses one of ten digits.
+The reason is again a question for each nail, now with three answers: "Which tin?" Each nail must give just one answer, and it gives it without asking the other nails. Tins cannot be asked "Which nail?", because a tin can have two nails or none. So look for the one who must answer, and then write the answers $3\cdot3\cdots3$, one factor for each nail. The $1000$ was a right answer too, but to another question. It belongs to the lock that had lain on this bench an hour ago: three wheels, each of which chooses one of ten digits.
 
 | Who must answer | Possible answers | Number of ways |
 |---|---|---:|
@@ -121,7 +123,7 @@ Oliver wrote $1024$ into the form, still standing. On the lid of the box Alice w
 | One nail, two ways. One more, and then
 | The ways are doubled. So with ten:
 | A thousand ways and twenty-four,
-| The empty hand, the full, and more.
+| And not one less, and not one more.
 | And if there are three tins to fill,
 | Then each nail chooses, as it will.
 :::
@@ -138,7 +140,7 @@ There was a knock, and this time it was not the rain. Two clerks from the town h
 >
 > **Number of functions.** A function from $A$ to $B$ gives each element of $A$ exactly one element of $B$. If $|A|=k$ and $|B|=n$, both at least $1$, there are $n^k$ functions from $A$ to $B$.
 
-How to read the signs: $n^k$ is $n\cdot n\cdots n$ with $k$ factors, one for each element that must answer. $\subseteq$ is read "is a subset of". In everyday life a word has a meaning. Here it is only a row of signs, so $0110$ is a word, and $0110$ and $1100$ are different words. The first rule is the product rule with $k$ steps of $n$ choices each. The other two follow from it by pairing. Number the elements of $A$ from $1$ to $k$ and write their answers in this order: each function becomes one word and each word comes from one function. For subsets the answers are $0$ and $1$. The empty set has the one subset $\varnothing$, and this agrees with $2^0=1$.
+How to read the signs: $n^k$ is $n\cdot n\cdots n$ with $k$ factors, one for each element that must answer. $\subseteq$ is read "is a subset of". In everyday life a word has a meaning. Here it is only a row of signs, so $0110$ is a word, and $0110$ and $1100$ are different words. The first rule is the product rule with $k$ steps of $n$ choices each. The other two follow from it by pairing. Number the elements of $A$ from $1$ to $k$ and write their answers in this order: each function becomes one word and each word comes from one function. For subsets the answers are $0$ and $1$. We say "both at least $1$" because a product without any factor needs a rule of its own, and the rule is $n^0=1$. The empty set has the one subset $\varnothing$, and this agrees with $2^0=1$.
 
 ## Alice's notebook
 

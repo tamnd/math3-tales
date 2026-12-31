@@ -6,7 +6,7 @@ IRON, COPPER, WOOD, RUST = '#7b828a', '#b8702e', '#8a6a48', '#9a5a3a'
 TINS = ('#b8372e', BLUE, '#f4f4f0')
 TEXT = {
     'en': dict(
-        empty='empty', inn='in', out='out', open='open: 2 answers each', word='word:', two='nails 1, 2', new='with nail 3', first='nail 1', last='nail 4',
+        empty='empty', inn='in', out='out', open='open: 2 answers each', word='word:', two='nails 1, 2', new='with nail 3', row='nail',
         road=[('A handful', 'the order is not counted'), ('Who answers?', 'each nail'), ('What answers?', 'in or out'),
               ('Multiply', '2 ten times'), ('A list', 'like a counter')],
         titles=['An open box with ten different nails side by side, with the numbers 1 to 10',
@@ -18,7 +18,7 @@ TEXT = {
                 'Ten nails above three tins. From each nail one line goes to one tin',
                 'Five steps: a handful, who answers, what answers there are, multiply, make a list like a counter']),
     'vi': dict(
-        empty='rỗng', inn='vào', out='ra', open='để ngỏ: mỗi đinh 2 cách', word='dãy:', two='đinh 1 và 2', new='thêm đinh 3', first='đinh 1', last='đinh 4',
+        empty='rỗng', inn='vào', out='ra', open='để ngỏ: mỗi đinh 2 cách', word='dãy:', two='đinh 1 và 2', new='thêm đinh 3', row='đinh',
         road=[('Một nắm', 'không kể thứ tự'), ('Ai trả lời?', 'từng cái đinh'), ('Trả lời thế nào?', 'vào hoặc ra'),
               ('Nhân', 'mười thừa số 2'), ('Danh sách', 'theo kiểu máy đếm')],
         titles=['Hộp mở, trong có mười cái đinh khác nhau nằm cạnh nhau, mang số từ 1 đến 10',
@@ -132,8 +132,8 @@ def counter(t):
         for i, d in enumerate(digits):
             s.rect(x, 16 + i * 34, 31, 30, ORANGE if d == '1' else '#fff', GREY, 1.3, r=3)
         s.text(x + 15.5, 176, digits, size=14)
-    for i, name in ((0, t['first']), (3, t['last'])):
-        s.text(98, 37 + i * 34, name, at='end', size=15, bold=True)
+    for i in range(4):
+        s.text(98, 37 + i * 34, f"{t['row']} {i + 1}", at='end', size=15, bold=True)
     return s
 
 
