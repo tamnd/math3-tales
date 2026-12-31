@@ -159,7 +159,7 @@ Read $x_k$ as "the state after $k$ turns", and $\bmod\,m$ as "keep what is left 
 
 **A state of sin.** In 1951 a talk by John von Neumann about random digits was printed, in the words of George Forsythe. It says that anyone who considers arithmetical methods of producing random digits is, of course, in a state of sin. Von Neumann used such methods all the same. In a calculation one must be able to repeat something that was done before, he said, and new random numbers would make this impossible. He called the methods cooking recipes, which should be judged by their results. As a recipe he suggested to square a number with many digits and to take the middle ones.
 
-*Source: John von Neumann, Various Techniques Used in Connection with Random Digits, National Bureau of Standards, Applied Mathematics Series 3 (12), 1951, pages 36 to 38, mcnp.lanl.gov.*
+*Source: John von Neumann, Various Techniques Used in Connection with Random Digits, National Bureau of Standards, Applied Mathematics Series 12, 1951, pages 36 to 38, mcnp.lanl.gov.*
 
 **The wheel of the professor.** Stephen Park and Keith Miller looked at more than 50 textbooks on computer science that contained a program for random numbers, and they reported in 1988 that most of these programs were not satisfactory. As a least standard they proposed the rule with $16\,807$ and $2\,147\,483\,647$. The large wheel had been suggested by Derrick Lehmer, and the multiplier in 1969 by Lewis, Goodman and Miller. They also gave a test for the builder: with the start $1$ the state after $10\,000$ turns must be $1\,043\,618\,065$. Our large machine passes it.
 

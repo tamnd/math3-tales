@@ -151,7 +151,7 @@ Hãy đọc $x_k$ là "trạng thái sau $k$ vòng quay", và $\bmod\,m$ là "gi
 
 **Một tình trạng tội lỗi.** Năm 1951 người ta in lại một bài nói của John von Neumann về các chữ số ngẫu nhiên, theo bản ghi của George Forsythe. Trong đó có câu: ai nghĩ đến chuyện dùng các phép tính số học để làm ra những chữ số ngẫu nhiên thì dĩ nhiên là đang ở trong tình trạng tội lỗi. Vậy mà von Neumann vẫn dùng những cách ấy. Theo ông, khi tính toán người ta phải lặp lại được một việc đã làm trước đó để kiểm tra, mà nếu mỗi lần lại dùng những số ngẫu nhiên mới thì không kiểm tra được. Ông gọi chúng là những công thức nấu ăn, nên đánh giá qua món ăn làm ra. Một công thức ông gợi ý là bình phương một số có nhiều chữ số rồi lấy các chữ số ở giữa.
 
-*Nguồn: John von Neumann, Various Techniques Used in Connection with Random Digits, National Bureau of Standards, Applied Mathematics Series 3 (12), 1951, trang 36 đến 38, mcnp.lanl.gov.*
+*Nguồn: John von Neumann, Various Techniques Used in Connection with Random Digits, National Bureau of Standards, Applied Mathematics Series 12, 1951, trang 36 đến 38, mcnp.lanl.gov.*
 
 **Bánh xe của giáo sư.** Stephen Park và Keith Miller đã xem hơn 50 cuốn sách giáo khoa tin học có in chương trình tạo số ngẫu nhiên, và năm 1988 họ viết rằng phần lớn các chương trình ấy không đạt yêu cầu. Họ đề nghị lấy quy tắc với $16\,807$ và $2\,147\,483\,647$ làm tiêu chuẩn tối thiểu. Bánh xe lớn này là do Derrick Lehmer gợi ý, còn số nhân là do Lewis, Goodman và Miller đưa ra năm 1969. Họ còn cho người làm máy một phép thử: bắt đầu từ $1$, sau $10\,000$ vòng quay trạng thái phải là $1\,043\,618\,065$. Cái máy lớn trong truyện qua được phép thử này.
 
