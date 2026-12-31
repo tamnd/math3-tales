@@ -295,6 +295,8 @@ def check_text(path, lang, kind, faults):
             continue
         if math:
             continue
+        if m := re.search(r"(?<!\\)</?[A-Za-z][\w-]*(?:\s[^<>]*)?/?>", re.sub(r"`[^`]*`|(?<!\\)\$[^$]*\$", "", line)):
+            faults.add(path, n, f"'{m[0]}' is an HTML tag for pandoc and can make the EPUB invalid: write \\< and \\> for the signs themselves")
         clean = prose(line)
         for pattern, entry in words:
             text = clean
