@@ -25,7 +25,7 @@ Chấm được chọn gọi là **gốc**, và tấm lưới bây giờ là m�
 
 Cái bảng trên tường chính là bảng ghi cha của từng đảo. Bảng có sáu cột, mỗi cột là một sợi cáp, nên chỉ cần bảng này là vẽ lại được cả tấm lưới. Máy tính cũng cất một cây theo cách ấy. Các thư mục trên đĩa là một ví dụ: thư mục nào cũng nằm trong một thư mục khác, trừ thư mục đầu tiên.
 
-Tự một tấm lưới thì không có ngọn, cũng không có gốc. Nếu bánh xe nước đặt ở Arn thì vẫn sáu sợi cáp ấy sẽ treo theo kiểu khác, Bor sẽ nhận điện từ Arn, còn Cal và Gor sẽ có độ sâu $4$.
+Tự một tấm lưới thì không có ngọn, cũng không có gốc. Nếu bánh xe thủy triều đặt ở Arn thì vẫn sáu sợi cáp ấy sẽ treo theo kiểu khác, Bor sẽ nhận điện từ Arn, còn Cal và Gor sẽ có độ sâu $4$.
 
 ![Hình 2. Vẫn tấm lưới ấy, treo vào Arn.](figs/02-vi.svg)
 

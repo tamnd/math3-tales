@@ -68,7 +68,7 @@ Tám! Gạch Arn, Bor hay Dun thay cho Eld thì cũng vẫn ra tám. Hai chị e
 **Cách chỉnh bánh xe**
 
 | Số cầu đường chéo ghi vào,
-| Có cầu: trừ một, chỗ nào trống: không.
+| Có cầu: trừ một, chỗ nào trống: 0.
 | Gạch đi một đảo là xong,
 | Số ra là số lưới trong bản đồ.
 :::

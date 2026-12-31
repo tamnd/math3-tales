@@ -136,8 +136,8 @@ While the soup was on the fire, Alice wrote the whole chapter on the back of the
 
 | Six cables light up seven isles,
 |     A seventh makes a ring.
-| A leaf comes off, and what is left
-|     Is still that kind of thing.
+| And trees that lose a leaf are trees,
+|     In winter as in spring.
 
 | The cheapest cable goes up first,
 |     Unless it makes a round.

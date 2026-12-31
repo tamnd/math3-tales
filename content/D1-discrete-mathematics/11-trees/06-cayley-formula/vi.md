@@ -52,7 +52,7 @@ Cuối cùng còn 6 và 7. Hai đảo này chắc chắn phải nối với nhau
 
 ## Cách đọc lại
 
-Oliver chưa chịu. "Chị ghi chỗ chiếc lá bám vào," cậu nói, "nhưng có ghi đó là chiếc lá nào đâu!" Cậu đã chỉ đúng vào chỗ cần hỏi. Phải chăng tên của chiếc lá đã mất?
+Oliver chưa chịu. "Chị ghi chỗ chiếc lá bám vào," cậu nói, "nhưng có ghi đó là chiếc lá nào đâu!" Cậu đã chỉ đúng vào chỗ cần hỏi. Phải chăng số của chiếc lá đã mất?
 
 Không mất. Số của một đảo được ghi lại khi nào? Mỗi khi một láng giềng của đảo ấy bị gỡ đi còn đảo ấy ở lại. Cuối cùng, hoặc chính đảo ấy bị gỡ như một chiếc lá, hoặc nó là một trong hai đảo sau chót, và trong cả hai trường hợp nó còn đúng một láng giềng. Vậy số lần nó được ghi kém số sợi cáp của nó đúng một. *Eld* có ba sợi cáp nên được ghi hai lần, *Bor* có hai sợi nên được ghi một lần, còn lá thì không bao giờ được ghi. **Lá chính là những số vắng mặt trong bức điện.**
 
@@ -116,7 +116,7 @@ Có thể lấy phép chia mà ra số dạng không? Có $6\cdot 5\cdot 4\cdot 
 
 ![Hình 6. Con đường của câu chuyện này.](figs/06-vi.svg)
 
-Tiền điện báo hết mười lăm đồng, và Oliver còn phải xin cho bà hàng bánh một số điện thoại mới. Rồi cậu chợt nhớ đến những chiếc cầu. Giữa bảy hòn đảo, cáp không thể mắc tùy ý, mà chỉ treo được dưới mười một chiếc cầu. Phần lớn trong 16 807 tấm lưới cần đến một chiếc cầu không có thật. Còn lại bao nhiêu tấm, và có phải xem từng tấm một không?
+Oliver đã gửi ba bức điện, hết mười lăm đồng. Số điện thoại của bà hàng bánh thì anh nhân viên không tính tiền, vì chính anh bấm nhầm. Rồi Oliver chợt nhớ đến những chiếc cầu. Giữa bảy hòn đảo, cáp không thể mắc tùy ý, mà chỉ treo được dưới mười một chiếc cầu. Phần lớn trong 16 807 tấm lưới cần đến một chiếc cầu không có thật. Còn lại bao nhiêu tấm, và có phải xem từng tấm một không?
 
 ## Bí mật toán học
 

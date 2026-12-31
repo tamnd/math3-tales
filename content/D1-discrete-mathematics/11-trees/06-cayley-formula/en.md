@@ -52,7 +52,7 @@ Then 6 and 7 are left. They must be joined, so nobody has to write it. The teleg
 
 ## How to read it
 
-Oliver was not content. "You write where the leaf hung," he said, "but not which leaf it was!" He had put his finger on the point. Is the name of the leaf lost?
+Oliver was not content. "You write where the leaf hung," he said, "but not which leaf it was!" He had put his finger on the point. Is the number of the leaf lost?
 
 It is not. When is the number of an island written down? Each time when one of its neighbours is taken away while it stays itself. At the end it goes as a leaf, or it is one of the last two, and in both cases it has one neighbour left. So it is written once less than it has cables. *Eld* with three cables is written twice, *Bor* with two cables is written once, and a leaf is never written. **The leaves are the numbers that are missing in the telegram.**
 
@@ -116,7 +116,7 @@ Can one get the number of forms by dividing? Six numbers can be placed in $6\cdo
 
 ![Figure 6. The way of this tale.](figs/06-en.svg)
 
-The bill for the telegrams came to fifteen crowns, and Oliver still had to buy the baker a new telephone number. But then he remembered the bridges. Between the seven islands a cable cannot hang wherever one likes, but only under eleven bridges. Most of the 16 807 nets need a bridge that does not exist. How many nets are left, and does one have to look at them one by one?
+Oliver had sent three telegrams, and the bill came to fifteen crowns. The clerk did not count the number of the baker, for that one was his own mistake. But then Oliver remembered the bridges. Between the seven islands a cable cannot hang wherever one likes, but only under eleven bridges. Most of the 16 807 nets need a bridge that does not exist. How many nets are left, and does one have to look at them one by one?
 
 ## The mathematical secret
 

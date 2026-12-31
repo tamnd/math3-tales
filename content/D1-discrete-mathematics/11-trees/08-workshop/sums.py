@@ -78,8 +78,7 @@ if __name__ == '__main__':
     every = nets(ISLES, list(PRICE))
     price = sorted(sum(PRICE[b] for b in net) for net in every)
     assert price[0] == 47 < price[1] and all('UW' in net for net in every) and max(PRICE.values()) == PRICE['UW']
-    assert len(every) == det(struck(ISLES, list(PRICE), 'W'))
-    print(len(every), price[-1], price[:4])
+    assert len(every) == det(struck(ISLES, list(PRICE), 'W')) == 308
     rest = {b: p for b, p in PRICE.items() if b != 'TV'}
     assert sum(rest[b] for b in greedy(ISLES, rest)) == 53 == 47 - 6 + 12 and [b for b in greedy(ISLES, rest) if b not in BEST] == ['UV']
     own = {min((b for b in PRICE if v in b), key=PRICE.get) for v in ISLES}
