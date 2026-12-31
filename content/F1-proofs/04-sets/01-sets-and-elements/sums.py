@@ -1,31 +1,36 @@
-"""Every number and every claim of F1 4.1 that a reader can check."""
-LINES = ['kettle', 'silver spoon', 'ball of string', 'wooden duck', 'silver spoon', 'candlestick']
-BOX = ['kettle', 'silver spoon', 'ball of string', 'wooden duck', 'candlestick']
+"""The boxes of F1 4.1: three lists for one box, one question in three boxes of numbers, and boxes in boxes."""
+from fractions import Fraction as F
 
-# The list has six lines, the box has five things, and nothing is missing on either side.
-assert len(LINES) == 6 and len(BOX) == 5 == len(set(BOX))
-assert all(x in BOX for x in LINES) and all(x in LINES for x in BOX)
+OLIVER = ['kettle', 'spoon', 'string', 'duck', 'candle', 'spoon']
+ALICE = ['kettle', 'spoon', 'string', 'duck', 'candle']
+ABEL = ['candle', 'duck', 'kettle', 'spoon', 'string']
+KITCHEN = frozenset(ALICE)
+ROLLS = {'string', 'candle'}
+WHOLE = range(-50, 51)
 
-# Alice packs by the list. The fifth line changes nothing, however often she does it.
-box = set()
-for i, x in enumerate(LINES):
-    before = set(box); box.add(x)
-    assert (box == before) == (i == 4)
-for _ in range(10): box.add('silver spoon')
-assert box == set(BOX)
 
-# The mathematical secret.
-assert {'spoon', 'kettle', 'duck'} == set(['duck', 'spoon', 'kettle', 'spoon'])
-assert len({1, 2, 2, 3}) == 3  # noqa: B033
-Z = range(-1000, 1001)
-assert {x for x in Z if x*x == 4} == {2, -2} and {x for x in Z if x*x == 3} == set() == {x for x in Z if x % 2 == 0 and x % 2 == 1}
+def small(numbers):
+    """The numbers of a box that answer yes to: is your square less than 5?"""
+    return [x for x in numbers if x * x < 5]
 
-# Puzzles 1 and 2.
-assert set([7, 3, 7, 7, 1, 3]) == {1, 3, 7} and set('balloon') == set('balon') and len(set('balloon')) == 5
-assert {0, 1} == set([1, 0, 1]) == {x for x in Z if x*x == x} != {1}
-# Puzzle 3: both sentences are true for the empty box, and only the first one for the box with 3 and 8.
-quonna, oliver = lambda b: not any(x % 2 == 0 and x > 10 for x in b), lambda b: not b
-assert quonna(set()) and oliver(set()) and quonna({3, 8}) and not oliver({3, 8})
 
-# The picture with the three lists, and the packing list of the play (seven lines, three things).
-assert set('duck key duck'.split()) == set('key duck'.split()) == set('key key key duck'.split())
+IN_N, IN_Z = small(x for x in WHOLE if x >= 0), small(WHOLE)
+EMPTY = frozenset()
+
+if __name__ == '__main__':
+    assert len(OLIVER) == 6 and len(KITCHEN) == 5
+    assert set(OLIVER) == set(ALICE) == set(ABEL) == KITCHEN and 'teapot' not in KITCHEN
+    assert ABEL == sorted(KITCHEN)
+    assert {x for x in KITCHEN if x in ROLLS} == {'string', 'candle'}
+    assert {2, F(4, 2), 1 + 1, 5} == {2, 5} and len({2, F(4, 2), 1 + 1, 5}) == 2
+    assert IN_N == [0, 1, 2] and IN_Z == [-2, -1, 0, 1, 2]
+    assert 1.5 ** 2 < 5 and 2.2 ** 2 < 5 < 2.3 ** 2 and 3 * 3 == 9
+    assert [2 * k for k in range(-2, 3)] == [-4, -2, 0, 2, 4]
+    assert not [x for x in WHOLE if x >= 0 and x + 1 == 0]
+    assert len(EMPTY) == 0 and len({EMPTY}) == 1 and EMPTY != frozenset({EMPTY})
+    box = {1, frozenset({1, 2})}
+    assert len(box) == 2 and 1 in box and 2 not in box and frozenset({1, 2}) in box
+    # the questions at the end
+    assert len({3, 1 + 2, F(6, 2), frozenset({3})}) == 2
+    assert [x for x in WHOLE if x * x < 10] == [-3, -2, -1, 0, 1, 2, 3] and [x for x in WHOLE if x >= 0 and x * x < 10] == [0, 1, 2, 3]
+    assert {(2 * k) % 10 for k in range(1000)} == {0, 2, 4, 6, 8}

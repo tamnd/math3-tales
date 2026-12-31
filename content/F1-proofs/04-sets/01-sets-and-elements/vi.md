@@ -1,267 +1,190 @@
 ---
 title: Chiếc hộp không nhớ thứ tự
+form: 2
+quote: "Tôi mất tích từ sáng thứ Hai. Chính bản danh sách báo cho tôi biết."
+by: "Chiếc thìa bạc, nói vọng ra từ trong hộp"
 ---
 
-::: riddle
-| Hộp nào tôi cũng là phần,
-| đổ tôi vào đó, chẳng cần thêm dây.
-| Khắp nhà chỉ một tôi đây,
-| vật không là nó, vào ngay trong này.
+Đầu cầu bên kia có một ngôi nhà đội vali trên nóc, và ngôi nhà ấy sắp dọn đi. Ở nước khác thì người dọn đi, nhà ở lại. Ở Vương quốc Tại sao, có khi ngược hẳn. Thế nên mọi thứ trong nhà phải vào hộp trước tối thứ Sáu, vì chẳng ngôi nhà nào thích vừa đi vừa nghe bếp mình kêu loảng xoảng.
 
-*Chương 4. Ngôi nhà của những chiếc hộp*
+Người lo việc đóng gói là bà Quonna. Mỗi bên tai bà giắt một cây bút chì, tay cầm bản hợp đồng dài bằng cái khăn tắm, ai bước qua cửa cũng được nghe bà đọc. Alice, Oliver và giáo sư Abel vừa vào đến bếp thì bà đọc xong điều 1. Oliver được phát một tờ giấy để ghi xem trong hộp đồ bếp có những gì.
+
+Cậu ghi sáu dòng: ấm đun nước, thìa, cuộn dây, vịt gỗ, nến, thìa. (Con vịt bằng gỗ nên không có ý kiến gì về chuyện dọn nhà.) Rồi cho chắc, cậu đếm đồ trong hộp. Có năm món.
+
+"Có người lấy mất một cái thìa rồi," Oliver nói.
+
+Cậu tìm trong lò nướng, tìm trong thùng bột mì, rồi xin lỗi một câu và tìm cả dưới chân giáo sư. Tìm đến lúc trà nguội ngắt. Vậy bếp nhà này mất mấy cái thìa?
+
+![Hình 1. Danh sách của Oliver có sáu dòng. Trong hộp có năm món.](figs/01-vi.svg)
+
+## Câu hỏi duy nhất
+
+Chẳng mất cái nào. Oliver ghi chiếc thìa, có người gọi ra giữ hộ cánh cửa, cậu quay lại và ghi chiếc thìa. Bút chì làm được việc ấy, nhưng bút chì không làm ra thêm được cái thìa nào.
+
+Cô bé Alice để mặc tờ giấy đó và đi thẳng đến chiếc hộp. Bà Quonna đứng cạnh hộp, gõ gõ vào điều 1: "Với một chiếc hộp, chỉ được hỏi một câu: cái này có trong hộp không?"
+
+| Người ta hỏi | Hộp trả lời |
+|---|---|
+| Thìa có trong hộp không? | Có |
+| Vịt gỗ có trong hộp không? | Có |
+| Ấm trà có trong hộp không? | Không |
+| Món nào vào trước? | Hộp im lặng. Đó không phải câu hỏi dành cho hộp |
+| Thìa có trong hộp mấy lần? | Hộp im lặng. Thìa có trong hộp, chỉ biết thế |
+
+![Hình 2. Với mỗi vật, hộp đáp có hoặc không. Ngoài ra hộp không đáp câu nào khác.](figs/02-vi.svg)
+
+Trong toán học, một chiếc hộp như thế gọi là **tập hợp**. Không bìa cứng, không dây buộc, chỉ có các câu trả lời: hỏi vật nào cũng được một tiếng có hoặc một tiếng không. Những vật được đáp là có gọi là **phần tử** của tập hợp. Alice đặt tên hộp đồ bếp là $A$, rồi viết các món vào giữa hai dấu ngoặc nhọn. Hai dấu ấy là hai vách hộp:
+
+$$A=\{\text{ấm đun nước},\ \text{thìa},\ \text{cuộn dây},\ \text{vịt gỗ},\ \text{nến}\}$$
+
+"Thìa là phần tử của $A$" viết là $\text{thìa}\in A$, đọc là "thìa thuộc $A$". "Ấm trà không phải là phần tử của $A$" viết là $\text{ấm trà}\notin A$.
+
+Như vậy danh sách và chiếc hộp là hai thứ khác nhau. Danh sách có dòng đầu, dòng cuối, và có thể nhắc một món hai lần. Chiếc hộp không biết gì về những chuyện ấy. Giáo sư Abel viết bản danh sách thứ ba, xếp theo bảng chữ cái, để lúc nào cần thì tìm ra con vịt cho nhanh. Khi nào hai danh sách nói về cùng một hộp? Khi và chỉ khi món nào có trong bản này cũng có trong bản kia, và ngược lại. Cả ba bản đều qua được phép thử này. Dòng thứ sáu của Oliver không sai, chỉ tốn bút chì.
+
+![Hình 3. Ba danh sách, một chiếc hộp. Đổi thứ tự hay ghi thìa hai lần, hộp vẫn thế.](figs/03-vi.svg)
+
+Số phần tử của $A$ viết là $|A|$. Ở đây $|A|=5$, vì ta đếm đồ vật chứ không đếm dòng. Nghe thì tưởng chỉ ai hay bị gọi đi giữ cửa mới cần dặn, thế mà nhiều người khác cũng vấp. Tập hợp $\{2,\ \tfrac42,\ 1+1,\ 5\}$ có mấy phần tử? Hai. Ba cách viết đầu là ba cái tên của cùng một số.
+
+::: {.verse}
+**Hỏi chuyện chiếc hộp**
+
+| Hỏi ai vào hộp đầu tiên,
+|     Hộp im: chuyện ấy chẳng phiền nhớ đâu.
+| Thìa vào mấy lượt từ đầu?
+|     Hộp rằng: "Có đấy", một câu chẳng thừa.
+| Ấm trà có đó hay chưa?
+|     Đáp rằng: "Không có", xin thưa một lời.
+| Hỏi đi hỏi lại, hộp ơi,
+|     Chữ "không", chữ "có" muôn đời giữ nguyên.
 :::
 
-::: sofar
-**Chuyện đã qua.** Oliver, Alice, giáo sư Abel và con mèo Euclid muốn đến dòng sông không bao giờ dừng, mà đường tàu duy nhất tới đó chạy xuyên qua Vương quốc Vì Sao. Có mười hai cánh cổng chắn ngang đường ray, và ba cánh đã ở sau lưng họ. Ở cây cầu vừa rồi, họ gặp một người đánh xe đang tìm người giúp cho một ngôi nhà phải dọn trống trong một tuần. Ngôi nhà ấy nằm trên đường họ đi. Nói cho đúng thì đường đi xuyên qua ngôi nhà ấy.
+## Những chiếc hộp không có danh sách
+
+Ngoài hành lang có bốn chiếc hộp chẳng kèm danh sách nào, trên nắp chỉ ghi một chữ cái. Có muốn cũng không ai viết nổi danh sách cho chúng, vì đồ bên trong kể mãi không hết.
+
+| Chữ cái | Trong hộp có gì | Một thứ có trong hộp | Một thứ không có |
+|---|---|---|---|
+| $\mathbb N$ | Các số tự nhiên $0,1,2,3,\ldots$ | $7$ | $-1$ |
+| $\mathbb Z$ | Các số nguyên: những số trên và $-1,-2,-3,\ldots$ | $-1$ | $\tfrac12$ |
+| $\mathbb Q$ | Các số hữu tỉ: mọi phân số có tử và mẫu nguyên, mẫu khác $0$ | $\tfrac12$ | $\sqrt2$ |
+| $\mathbb R$ | Các số thực: mọi điểm trên trục số | $\sqrt2$ | Con vịt |
+
+(Vì sao $\sqrt2$ không phải là phân số, Chương 3 đã chứng minh.)
+
+Ba dấu chấm nghĩa là "cứ thế mà tiếp tục", nhưng mỗi người có thể hiểu chữ "thế" một kiểu. Sau $2,4,\ldots$ người này viết $6$, người kia viết $8$. Với những hộp lớn có cách nói rõ hơn: viết ra câu hỏi dùng để chọn đồ.
+
+## Câu hỏi biết chọn đồ
+
+Bà Quonna muốn biết món nào trong hộp đồ bếp sẽ lăn lung tung trên xe. Alice bèn bày cả năm món lên bàn, còn Oliver nhấc một đầu bàn lên một chút. Cây nến lăn xuống, cuộn dây lăn xuống, ba món còn lại đứng yên. Hai món biết lăn được xếp vào một hộp riêng:
+
+$$\{x\in A\mid x\text{ biết lăn}\}=\{\text{cuộn dây},\ \text{nến}\}$$
+
+Đọc là: "tập hợp các $x$ thuộc $A$ sao cho $x$ biết lăn". Trước vạch đứng là chiếc hộp có sẵn mà ta lấy đồ ra, sau vạch đứng là câu hỏi. Một vật được vào hộp mới khi và chỉ khi nó đã ở trong hộp cũ *và* câu trả lời là có. Chữ $x$ chỉ là ngón tay lần lượt trỏ vào từng món. Thay bằng chữ $y$ thì vẫn được chiếc hộp ấy.
+
+![Hình 4. Câu hỏi chọn đồ từ chiếc hộp có sẵn. Hai món lăn, ba món đứng yên.](figs/04-vi.svg)
+
+"Sao không viết gọn là mọi thứ biết lăn?" Oliver hỏi. Viết thế đỡ được nửa dòng. Bà Quonna lật đến điều 4 và đọc: "Đồ cho hộp mới chỉ được lấy từ một chiếc hộp đã có." Nếu không, bà bảo, bà sẽ phải gói tất cả bánh xe trong vương quốc.
+
+Nghe thì có vẻ khó tính. Nhưng chiếc hộp ban đầu quan trọng thật, cứ thử với các số là thấy. Hãy hỏi mỗi số xem bình phương của số ấy có nhỏ hơn $5$ không:
+
+$$
+\begin{gathered}
+\{x\in\mathbb N\mid x^2<5\}=\{0,1,2\}\\
+\{x\in\mathbb Z\mid x^2<5\}=\{-2,-1,0,1,2\}
+\end{gathered}
+$$
+
+Câu hỏi giống nhau mà hai hộp khác nhau. (Số $3$ không ở trong hộp nào, vì $9$ không nhỏ hơn $5$.) Nếu hỏi các số thực thì $1{,}5$ cũng được vào, cả $2{,}2$ nữa, và nhiều số khác đến mức không danh sách nào ghi xuể.
+
+![Hình 5. Một câu hỏi, ba chiếc hộp. Kết quả tùy thuộc vào chiếc hộp mà ta đem câu hỏi đến.](figs/05-vi.svg)
+
+Cũng có thể cho một chữ cái đi dạo trong hộp rồi mang về một thứ. Trong $\{2k\mid k\in\mathbb Z\}$, chữ $k$ đi qua mọi số nguyên, và số nào cũng mang về số gấp đôi của mình. Đó là tập hợp các số chẵn.
+
+Có những khúc của trục số hay dùng đến mức được đặt tên riêng. Dấu ngoặc vuông lấy cả đầu mút, dấu ngoặc tròn bỏ đầu mút ra. Lấy cả hai đầu mút thì gọi là **đoạn**, bỏ cả hai thì gọi là **khoảng**.
+
+| Kí hiệu | Số $x$ thuộc tập hợp này khi và chỉ khi | Có số $1$ không? Có số $3$ không? |
+|---|---|---|
+| $[1;3]$ | $1\le x\le3$ | có, có |
+| $(1;3)$ | $1<x<3$ | không, không |
+| $[1;3)$ | $1\le x<3$ | có, không |
+| $[1;\infty)$ | $1\le x$ | có, có |
+
+Dấu $\infty$ (vô cực) không phải là một số. Nó chỉ báo rằng phía ấy không có điểm cuối, nên bên cạnh nó luôn là dấu ngoặc tròn.
+
+![Hình 6. Chấm đặc là có lấy, chấm rỗng là không lấy.](figs/06-vi.svg)
+
+## Chiếc hộp chẳng đựng gì
+
+Dưới đáy tủ, Oliver tìm được một chiếc hộp dẹt màu xám. Danh sách kèm theo là một tờ giấy trắng. Cậu định đem vứt, nhưng Alice hỏi hộp có thìa không, và hộp đáp. Cô hỏi có vịt gỗ không, hộp cũng đáp. Hỏi gì hộp cũng trả lời, và lần nào cũng là không. Một chiếc hộp chỉ cần làm được có thế. Vậy đây cũng là một tập hợp, gọi là **tập rỗng**, kí hiệu $\varnothing$. Cũng có thể tạo ra tập rỗng bằng một câu hỏi không ai đáp là có: $\{x\in\mathbb N\mid x+1=0\}=\varnothing$.
+
+Sợ hộp xám thất lạc, Oliver đặt nó vào một chiếc hộp lớn, một mình nó thôi, rồi viết lên nắp chữ RỖNG. Đó là lỗi thứ hai của cậu trong ngày. Trong hộp lớn bây giờ có một vật, và vật ấy là một chiếc hộp:
+
+$$|\varnothing|=0,\qquad|\{\varnothing\}|=1$$
+
+Hộp cũng là một vật, nên hộp cũng làm phần tử được. Tập hợp $\{1,\{1,2\}\}$ có hai phần tử: số $1$ và chiếc hộp $\{1,2\}$. Số $2$ không phải là phần tử của tập hợp này. Số $2$ nằm trong hộp nhỏ, phải mở hộp nhỏ ra mới gặp.
+
+![Hình 7. Một hộp rỗng, một hộp đựng hộp rỗng, và một hộp đựng một số với một chiếc hộp.](figs/07-vi.svg)
+
+## Con đường đã đi
+
+![Hình 8. Năm ý của câu chuyện dựa vào đâu. Tất cả đều đứng trên câu hỏi duy nhất ấy.](figs/08-vi.svg)
+
+::: {.verse}
+**Đồ xếp hôm thứ Hai**
+
+| Giấy ghi thìa hai lượt,
+| Trong hộp có năm thôi.
+| Nghiêng bàn, ai ở lại?
+| Nến với dây lăn rồi.
+|
+| Hộp xám dưới đáy tủ,
+| Hỏi gì cũng lắc đầu.
+| Đem bỏ vào hộp lớn,
+| Hộp kia còn trống đâu!
 :::
 
-Mười một giờ sáng thứ Hai, cả nhà đi tìm một cái thìa.
-
-Đó là một cái thìa bạc. Oliver tìm dưới bụng một con gấu nhồi bông to như thật. Alice tìm trong mười một chiếc ủng chân trái, hết chiếc này đến chiếc kia. Giáo sư Abel thì được dặn là ngồi yên và đừng cất cái gì vào đâu cả. Ai cũng nghĩ chắc ông đang ngồi lên cái thìa, nên ông phải đứng dậy ba lần. Ngôi nhà có chín tầng, và trong cả chín tầng không có lấy một mảnh sàn nào nhìn thấy được.
-
-"Nó phải ở đây," ông cụ đứng bên cửa nói. Ông tên là Loxenn, tóc trắng như ria. "Năm mươi năm nay nhà này chưa mất thứ gì. Một cái cúc cũng không. Người ta mang đồ đến gửi tôi đến mai, thì tôi giữ đến mai. Ngày mai chẳng thấy đến. Nhưng tôi *vẫn giữ*."
-
-"Danh sách ghi sáu," người đóng hộp nói. "Trong hộp có năm. Vậy là thiếu một." Cô tên là Quonna. Sau mỗi tai cô giắt một cây bút chì, cô vừa đóng xong chiếc hộp đầu tiên của tuần, và nó sai.
-
-Thế thì gay, mà không chỉ vì cái thìa. Vì dưới cùng ngôi nhà, đoàn tàu đang đứng.
-
-## Cánh cổng mở vào trong
-
-Họ đến từ tối Chủ nhật. Đường ray chạy tới một ngôi nhà cũ, cao, rồi chui luôn vào cửa trước, thảo nào cửa trước to đến thế. Vào sảnh, nó chạy thêm một đoạn vừa bằng đoàn tàu rồi dừng lại trước một quả núi. Núi ấy làm bằng ghế, xe trượt tuyết và một cái bồn tắm, cao đến tận trần. Đâu đó sau quả núi là cửa sau của ngôi nhà, và đó chính là cánh cổng thứ tư.
-
-"Sao cổng không mở ạ?" Oliver đã hỏi.
-
-Cô Vernaxa, trưởng tàu, chưa từng cho ai một câu trả lời sai. "Vì nó mở vào trong," cô nói.
-
-Chẳng ai có lỗi cả. Ông Loxenn bán nhà vì cái cầu thang. Ông bảy mươi chín tuổi, mà cầu thang thì những chín tầng. Ông đã tự mình khuân đồ xuống, và khuân được đến chừng ấy. Chủ mới sẽ đến lúc sáu giờ chiều thứ Bảy. Cô Quonna đã đọc to bản hợp đồng cho mọi người nghe. *Đến sáu giờ, vật nào cũng đã nằm trong hộp của nó, hộp nào cũng đã có tên trong một danh sách và đã ra khỏi nhà. Những gì còn trong nhà lúc sáu giờ là của chủ mới.*
-
-"Cái gì cũng thế ạ?" Alice hỏi.
-
-"Cái gì ở trong nhà," cô Quonna nói.
-
-Alice quay lại nhìn đoàn tàu. Nó đứng trong sảnh, xanh và ấm, có ngọn đèn ở cửa sổ cuối, và nó ở trong nhà không kém gì cái bồn tắm.
-
-"Thế chủ mới là ai?" giáo sư hỏi.
-
-Họ soi bản hợp đồng lên đèn. Chữ ký ở cuối trông như một con nhện đang bò dở thì có người gọi đi. Nhưng chủ mới đã gửi đến một tấm biển, và ông Loxenn đã treo nó lên cửa trước, vì ông thấy thế là tử tế. Trên biển in: ĐÂY LÀ MỘT CÁI CỬA.
-
-![Hình 1. Tối Chủ nhật. Đường ray vào nhà ở phía trước và muốn ra ở phía sau. Cánh cổng thì mở vào trong.](figs/1-house.svg)
-
-## Sáu cái trong danh sách
-
-"Anh đọc lại đi," Alice nói, rồi trèo ra khỏi đống ủng.
-
-Danh sách là của Oliver. Từ tám giờ sáng cậu đã đứng ở tầng trên cùng với giấy bút, thấy gì thì hô lên rồi ghi xuống, còn cô Quonna đóng hộp. Bây giờ cậu đọc, và nghe giọng thì biết cậu không còn ưa cái danh sách ấy nữa.
-
-"*Ấm nước. Thìa bạc. Cuộn dây. Vịt gỗ. Thìa bạc. Cây đèn nến.* Rồi ở dưới ghi *sáu*."
-
-"Hai cái thìa," ông Loxenn nói. "Một cái đây. Trời ơi, cái kia là của ai?"
-
-"Cái kia trông thế nào hả anh?" Alice hỏi.
-
-"Giống cái thứ nhất." Cậu nghĩ một chút. "Giống lắm."
-
-"Nó nằm ở đâu?"
-
-"Trên bậu cửa sổ. À không, đấy là cái thứ nhất. Anh đang cầm nó thì em gọi anh ra xem con gấu, thế là anh đặt nó xuống." Cậu im bặt.
-
-Alice không nói gì. Cô lấy một chiếc hộp không, đặt cạnh chiếc hộp đầy rồi xắn tay áo. "Mình đóng lại một lần nữa," cô nói. "Theo đúng danh sách. Anh đọc gì em bỏ nấy, và chưa hết dòng cuối thì em chưa thôi."
-
-"Ấm nước," Oliver đọc. Cô lấy nó từ hộp cũ bỏ sang hộp mới. "Thìa bạc." Bỏ sang. "Cuộn dây. Vịt gỗ." Con vịt cắm đầu vào hộp. "Thìa bạc."
-
-Alice thò tay vào hộp cũ. Trong ấy chỉ còn cây đèn nến.
-
-Bạn dừng ở đây một lát và làm Alice xem. Dòng ấy ghi *thìa bạc*, mà cô đã hứa dòng nào cũng làm. Bây giờ cô làm gì? Và khi cô làm xong thì trong hộp mới có những gì, còn thiếu những gì?
-
-Cô nhìn vào hộp mới. "Nó ở trong này rồi," cô nói.
-
-"Thì bỏ vào lần nữa đi," Oliver nói.
-
-Cô lấy cái thìa ra rồi bỏ vào lần nữa. Mọi người cùng nhìn. Vẫn là chiếc hộp như lúc nãy. Cô làm lần nữa. Cô làm cho đến khi cả ông Loxenn cũng phải mỉm cười. Muốn bỏ cái thìa vào bao nhiêu lần tùy thích. Xong thì nó ở trong. *Ở trong* rồi thì không thể ở trong hơn được nữa.
-
-"Cây đèn nến," Oliver đọc, giọng bé tí.
-
-"Hết rồi," Alice nói. "Cái gì trong danh sách cũng có trong hộp. Cái gì trong hộp cũng có trong danh sách. Vậy thiếu cái gì nào?"
-
-Chẳng ai nói được là cái gì.
-
-"Nhưng nó ghi *sáu* cơ mà!" cô Quonna nói.
-
-"Có sáu *dòng* ạ," Alice nói. "Anh Oliver đếm dòng. Cô thì đếm đồ. Mà có ai làm mất gì đâu. Chỉ có một cái thìa, và nó bị ghi hai lần."
-
-![Hình 2. Danh sách của Oliver và chiếc hộp. Sáu dòng dẫn đến năm vật.](figs/2-spoon.svg)
-
-Ông Loxenn ngồi phịch xuống con gấu. Mặt ông hồng trở lại, bắt đầu từ mũi.
-
-"Để cháu gạch đi," Oliver nói.
-
-"Không cần đâu," cô Quonna nói chậm rãi. Cô đã rút một cây bút chì ở tai xuống rồi quên cả dùng. "Danh sách không sai. Nó chỉ nói một điều hai lần thôi. Dì tôi cũng hay thế." Cô gạch số *sáu* đi và viết số *năm* bên cạnh. "Sai là sai con *số*. Hộp thì nhớ trong nó có gì, ngoài ra không nhớ gì hết. Mình bảo nó mấy lần, nó chẳng nhớ đâu."
-
-## Có thể hỏi một chiếc hộp điều gì
-
-Đến một giờ thì công việc chạy đều. Oliver hô, Alice ghi, cô Quonna đóng hộp, người đánh xe vác từng hộp trên một bên vai xuống chín tầng cầu thang và huýt sáo gọi ngựa. Chỉ có một người làm mọi việc chậm lại, là ông Loxenn. Ông không thể để vật nào đi qua mà không kể xem ai đã mang nó đến.
-
-"Con vịt đến trước. Đấy là mùa đông tuyết ngập đến cửa sổ. Một thằng bé mang đến, nó phải vào bệnh viện, nó bảo gửi đến mai. *Rồi* mới đến ấm nước. Cái thìa thì mãi về sau, đám cưới." Ông lấy hết đồ trong hộp ra rồi xếp lại cho đàng hoàng, đúng thứ tự chúng đã đến, con vịt ở bên trái, cái thìa ở bên phải. "Đấy. Bây giờ mới đúng."
-
-Người đánh xe nhấc hộp lên vai. Họ nghe tiếng nó xuống cầu thang, đủ chín tầng. Cứ đến chiếu nghỉ là chiếc hộp kêu *lục cục*.
-
-Ông Loxenn đi theo. Xuống đến nơi, ông thở không ra hơi, mở nắp ra. Cây đèn nến nằm bên trái. Cái thìa chui trong ấm nước. Con vịt đang nhìn cuộn dây.
-
-"Tôi đã xếp đâu ra đấy rồi mà," ông nói.
-
-"Vẫn là chiếc hộp ấy thôi ông," cô Quonna nói. Cô nói không hề gắt.
-
-"Thế cô hỏi nó xem cái nào đến trước!"
-
-Alice quỳ xuống bên chiếc hộp, vì trông ông buồn quá, và cô hỏi thật. "Cái nào đến trước?" Hộp không nói gì. "Cái nào ở bên trái? Các bạn ở trong này bao lâu rồi?" Không nói gì. "Ai mang con vịt đến?"
-
-"Nó làm sao biết được," Oliver nói. "Em phải hỏi điều gì nó biết ấy."
-
-Alice nghĩ ngợi. "Con vịt có ở trong này không?" cô hỏi rồi ngó vào. *Có.* "Con gấu có ở trong này không?" *Không.*
-
-Họ thử mãi mà không tìm ra câu hỏi nào khác để chiếc hộp trả lời được. *Cái này có ở trong không?* Chỉ có thế. Hỏi về vật gì trên đời cũng được, và lần nào cũng nhận được một tiếng có hoặc một tiếng không.
-
-"Vậy hai cái hộp mà hỏi gì cũng trả lời giống *hệt* nhau," Oliver nói, "thì là cùng một hộp."
-
-"Trong sổ của cô thì đúng thế," cô Quonna nói.
-
-Ông Loxenn đặt tay lên nắp hộp. "Vậy là chẳng còn ai biết chuyện trận tuyết nữa," ông nói.
-
-"Có ông biết ạ," Alice nói. "Nó không ở trong hộp. Nó ở trong ông." Cô đã lấy cuốn sổ của mình ra. "Ai phải vào bệnh viện hả ông?"
-
-Thế là ông kể cho cô nghe, và từ đó họ làm như sau: cô Quonna ghi trong hộp có gì, còn Alice ghi tất cả những gì còn lại.
-
-![Hình 3. Ba danh sách, mỗi tờ trông một khác. Cả ba là của cùng một chiếc hộp.](figs/3-lists.svg)
-
-## Chiếc hộp trên cái kệ cao nhất
-
-Đến tối, tầng 9 đã vơi đủ để len được tới bức tường. Trên một cái đinh treo đôi giày trượt có bánh xe, cỡ nhỏ, của con trai. "Đôi ấy chẳng của ai cả," ông Loxenn nói vội, rồi quàng nó vào cổ. Bên cạnh là một cái kệ, và trên kệ còn một chiếc hộp nữa. Nó xám, dẹt và nhẹ. Nó được buộc dây, và ở đầu dây có treo một tờ danh sách.
-
-Tờ danh sách trắng tinh.
-
-"Có người quên viết rồi," Oliver nói.
-
-Cô Quonna cởi dây, nhìn vào trong. Rồi cô giơ tờ giấy lên bên cạnh hộp mà đối chiếu, cẩn thận y như với mọi chiếc hộp khác. "Không," cô nói. "Danh sách đúng đấy. Cái gì trong danh sách cũng có trong hộp, và cái gì trong hộp cũng có trong danh sách."
-
-Trong hộp không có gì cả. Cả ngày hôm ấy không có hộp nào gọn hơn.
-
-"Trên nắp có gì thế kia?" Alice hỏi.
-
-Mặt trong nắp hộp có chữ, viết bằng phấn, nhỏ và nghiêng. *Vậy p nhân p là chẵn.* Alice biết nét chữ này. Nó đã nằm dưới đáy hộp thu phí, ở mặt sau một cánh cửa, và ở mặt dưới một tấm ván trên vực. Cô chép dòng ấy vào sổ, dưới ba dòng kia.
-
-"Chắc là thơ," Oliver nói.
-
-"Có vần đâu."
-
-"Hay là chưa viết xong."
-
-Ông Loxenn cũng không biết. Chiếc hộp có ở đó từ trước khi ông đến. Nhưng loại ấy thì ông còn mấy cái nữa, ông bảo, rồi đi lấy ra: một hộp đựng mũ không có mũ, và một hộp dài đựng ô, không có ô.
-
-"Ba hộp không," Oliver đọc cho cô ghi. "Một hộp không có mũ, một hộp không có ô, một hộp không có gì cả."
-
-Cô Quonna đang viết, rồi cô ngừng viết. "Trong hộp này có cái gì mà hộp kia không có nào?" cô hỏi.
-
-Họ nhìn. Họ hỏi hộp mũ về mũ, về ô, về con gấu, và lần nào câu trả lời cũng là *không*. Cũng những câu ấy, hộp ô cũng trả lời *không*. Hộp xám cũng thế.
-
-"Trả lời giống hệt nhau," Oliver nói. "Thế thì... trong sổ của cô, đấy là *một* hộp ạ?"
-
-"Trong sổ của cô," cô Quonna nói, "chỉ có một chiếc hộp rỗng. Không thể có chiếc thứ hai. Muốn là chiếc thứ hai thì nó phải khác chiếc thứ nhất ở một vật nào đó, mà trong ấy có vật nào đâu." Cô gấp hộp mũ và hộp ô lại, vì chúng chỉ là bìa thôi, rồi nhét ra sau lò sưởi. Chiếc hộp xám thì cô buộc dây lại như cũ. "Và vì chỉ có một chiếc nên mình đừng làm mất," cô nói. "Cho nó vào hộp to này, chung với mấy cái đồng hồ."
-
-Cô bỏ nó vào, đậy nắp, và ghi thêm một dòng. Rồi cô nhấc bút chì khỏi giấy và nhìn dòng ấy hồi lâu.
-
-"Gì thế cô?" Alice hỏi.
-
-"Không có gì," cô Quonna nói. "Chỉ là, bây giờ trong hộp to có gì nhỉ? Sáu cái đồng hồ và *cái gì*?"
+Bà Quonna xóa chữ RỖNG, viết vào đó số $1$. Rồi bà gõ vào chiếc rương cạnh cửa, và chiếc rương kêu lách cách. Nghe như có vật gì nho nhỏ. Danh sách của rương không hề ghi món ấy, vậy mà rõ là nó ở trong đó. Có vật nào vừa ở trong hộp lại vừa không ở trong hộp được không?
 
 ## Bí mật toán học
 
-Trong toán học, một chiếc hộp gọi là một **tập hợp**, và những gì ở trong nó là các **phần tử** của nó. Nếu $D$ là chiếc hộp có con vịt, ta viết $\text{vịt}\in D$ và đọc là "vịt là phần tử của $D$" hay "vịt thuộc $D$". Còn với con gấu thì viết $\text{gấu}\notin D$. Dấu $\in$ là câu hỏi duy nhất mà một tập hợp trả lời.
+> **Tập hợp và phần tử**
+>
+> Một **tập hợp** $A$ được xác định bởi các phần tử của nó: với mỗi đối tượng $x$, hoặc $x\in A$, hoặc $x\notin A$. Trong cách viết $\{a,b,c\}$, thứ tự và sự lặp lại không có ý nghĩa gì. Số phần tử của một tập hợp hữu hạn là $|A|$.
+>
+> Nếu $A$ là một tập hợp và $P(x)$ là một câu nói về $x$ thì với mỗi $x$
+>
+> $$x\in\{x\in A\mid P(x)\}\iff x\in A\text{ và }P(x)$$
+>
+> **Tập rỗng** $\varnothing$ không có phần tử nào. Tập hợp $\{\varnothing\}$ có một phần tử.
 
-Muốn ghi một tập hợp, ta viết các phần tử của nó giữa hai dấu ngoặc nhọn, và đó chính là danh sách của Oliver. Chúng đứng theo thứ tự nào không quan trọng, và có phần tử nào đứng đó hai lần cũng không sao:
+$P(x)$ là một câu có chỗ trống, như ở Chương 2: đặt một vật vào chỗ của $x$ thì câu ấy trở thành đúng hoặc sai. Mũi tên hai đầu $\iff$ đọc là "khi và chỉ khi", nên dòng này dùng được theo cả hai chiều. Biết một vật ở trong hộp mới, ta biết ngay hai điều về nó. Còn muốn chỉ ra rằng một vật ở trong hộp mới, ta phải kiểm tra hai việc: nó đã ở trong hộp cũ, và câu trả lời là có.
 
-$$\{\text{thìa},\ \text{ấm},\ \text{vịt}\}=\{\text{vịt},\ \text{thìa},\ \text{ấm},\ \text{thìa}\}.$$
+## Sổ tay của Alice
 
-Hai tập hợp bằng nhau nếu chúng có cùng các phần tử. Ngoài ra không đòi gì thêm. Vì thế $\{1,2,2,3\}$ có ba phần tử, không phải bốn.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| $x\in A$ | Hộp đáp: có | Câu hỏi duy nhất về một tập hợp |
+| $\{a,b,c\}$ | Bản danh sách không kể thứ tự, không kể lặp lại | Viết các tập hợp nhỏ |
+| $\{x\in A\mid P(x)\}$ | Chiếc bàn Oliver nhấc nghiêng | Viết các tập hợp quá lớn, không ghi hết được |
+| $[a;b)$ | Một chấm đặc và một chấm rỗng | Các khúc của trục số |
+| $\varnothing$ và $\{\varnothing\}$ | Hộp dẹt màu xám, và chiếc hộp lớn đựng nó | Nhớ rằng vỏ hộp cũng là một vật |
 
-Danh sách mà dài quá thì ta viết một quy tắc thay cho nó. $\{x\in\mathbb{Z}\mid x^2=4\}$ đọc là: tất cả các số nguyên $x$ sao cho $x^2=4$. Vạch đứng ở giữa nghĩa là "sao cho". Trong hộp này có $2$ và $-2$, và không có gì khác.
+## Thử nghĩ xem
 
-Cũng có quy tắc chẳng hợp với ai. Tập hợp $\{x\in\mathbb{Z}\mid x^2=3\}$ không có phần tử nào. Nó là chiếc hộp xám trên cái kệ cao nhất. Nó tên là **tập hợp rỗng** và viết là $\varnothing$. Chỉ có một tập hợp rỗng. Tập hợp các số nguyên có bình phương bằng 3 và tập hợp những con vịt năm chân là một, vì bạn sẽ không tìm ra vật gì nằm trong tập này mà không nằm trong tập kia.
+1. Tập hợp $\{3,\ 1+2,\ \tfrac62,\ \{3\}\}$ có mấy phần tử?
+2. Hãy liệt kê các phần tử của $\{x\in\mathbb Z\mid x^2<10\}$. Nếu hỏi trong $\mathbb N$ thì có gì khác?
+3. Một người xếp vào hộp các số $0,2,4,6,8$. Một người khác xếp vào hộp mọi chữ số tận cùng mà một số tự nhiên chẵn có thể có. Hai người có xếp cùng một tập hợp không?
 
-![Hình 4. Chiếc hộp xám. Danh sách của nó đúng.](figs/4-empty.svg)
-
-::: {.play #packing-list}
-![](figs/play-still.svg)
-
-**Viết danh sách rồi nhìn vào hộp.** Mỗi lần bấm là viết thêm một dòng. Hộp nhận vật ấy nếu nó chưa có. Việc của bạn là viết một danh sách bảy dòng cho một hộp có ba vật, rồi viết danh sách cho một chiếc hộp do người khác đóng sẵn. Lúc nào cũng có thể lắc hộp. Trên giấy thì một người viết danh sách mười từ, trong đó có từ viết hai lần, còn người kia vẽ chiếc hộp. Rồi cùng tìm xem một chiếc hộp chỉ có hai vật thì có bao nhiêu danh sách khác nhau.
+::: {.answers}
+**Lời giải.** 1. Hai. $3$, $1+2$ và $\tfrac62$ là cùng một số. Chiếc hộp $\{3\}$ là một vật khác. 2. $\{-3,-2,-1,0,1,2,3\}$, vì $3^2=9$ nhỏ hơn $10$ còn $4^2=16$ thì không. Trong $\mathbb N$ chỉ còn $0,1,2,3$. 3. Có. Chữ số tận cùng của một số chẵn luôn là một trong năm số ấy, và cả năm số đều xuất hiện, chẳng hạn ở chính số đó. Tập hợp được mô tả bằng cách nào không quan trọng.
 :::
 
-## Thử tại nhà: cái ngăn kéo
+## Ghi chú lịch sử
 
-Chọn một ngăn kéo trong bếp và nhờ ai đó ghi ra tất cả những gì ở trong. Đóng lại, mở ra, rồi lắc thật kỹ. Danh sách còn đúng không? Sau đó ghi thêm một vật vào danh sách lần thứ hai và đưa cho một người khác kiểm tra. Hãy nghe xem người ấy nói gì. Phần lớn mọi người sẽ bắt đầu đi tìm.
+**Một câu của năm 1895.** Georg Cantor mở đầu công trình lớn cuối cùng của mình về tập hợp bằng cách nói tập hợp là gì. Theo bản dịch tiếng Anh năm 1915, đó là mọi sự gom lại "thành một toàn thể" những "đối tượng xác định và phân biệt" mà ta nhìn thấy hoặc nghĩ ra. Chữ Cantor dùng là *Menge*, một từ thường ngày trong tiếng Đức, nghĩa là một đống hay một đám đông. Ngay sau đó ông gọi các đối tượng ấy là phần tử, và viết tập hợp bằng dấu ngoặc nhọn. Chữ "xác định" chính là tiếng có hoặc tiếng không của chiếc hộp, còn chữ "phân biệt" là lí do chiếc thìa không thể ở trong đó hai lần.
 
-## Câu đố
+*Nguồn: Georg Cantor, Contributions to the Founding of the Theory of Transfinite Numbers, P. E. B. Jourdain dịch, 1915, trang đầu của bài thứ nhất.*
 
-1. Tập hợp $\{7,3,7,7,1,3\}$ có bao nhiêu phần tử? Còn tập hợp các chữ cái trong từ *lấp lánh*, không tính dấu, thì sao?
-2. Trong bốn tập hợp này, những tập nào là một? $\{0,1\}$, $\{1,0,1\}$, $\{x\in\mathbb{Z}\mid x\cdot x=x\}$, $\{1\}$.
-3. Cô Quonna nói: "Trong hộp này không có số chẵn nào lớn hơn 10." Oliver nói: "Trong hộp chẳng có số nào cả." Cả hai cùng đúng được không? Và có phải lúc nào họ cũng nói về cùng một hộp không?
+**Một chữ cái thay cho chữ "là".** Dấu "thuộc" là của Giuseppe Peano. Ông dùng dấu ấy năm 1889, trong một cuốn sách nhỏ về số học viết bằng tiếng Latinh. Đó là chữ epsilon, chữ cái đầu của một từ Hi Lạp có nghĩa là "là", và Peano nói nó thay cho từ *est* của tiếng Latinh. Dấu có gạch chéo $\notin$ ra đời muộn hơn. Hình như nó được in lần đầu năm 1939, trong một cuốn sách đề tên tác giả là Nicolas Bourbaki.
 
-::: answers
-**1.** Ba: 1, 3 và 7. Và năm: l, a, p, n, h. **2.** Ba tập hợp đầu. Một số nguyên mà $x\cdot x=x$ thì là 0 hoặc 1. Hỏi hộp $\{1\}$ về số 0 thì nó trả lời "không". **3.** Được, cả hai đều đúng nếu hộp rỗng. Nhưng hộp $\{3,8\}$ thì chỉ hợp với lời cô Quonna. Một câu nói về chiếc hộp chưa phải là một danh sách.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Hộp thật thì có góc, trong góc có bụi, và nhìn màu là phân biệt được hai chiếc hộp rỗng. Tập hợp thì không có bìa. Nó chỉ là những gì ở trong nó. Một cái thìa thật cũng có thể bỏ vào hai lần, nếu giữa chừng có người lấy nó ra. Tập hợp không hay biết gì. Và cô Quonna hoàn toàn có thể mua thêm một cái thìa giống hệt cái kia. Khi ấy trong hộp có hai vật, và phải đặt cho chúng hai cái tên để danh sách phân biệt được.
-
-## Trên bến tàu
-
-Tối hôm ấy họ ngồi ăn súp trên bậc thang tầng 9. Ngoài ra chẳng còn chỗ nào mà ngồi. Rốt cuộc cái thìa vẫn ở lại trên này, vì có món súp, và nó chuyền từ tay người này sang tay người kia.
-
-Ông Loxenn đọc mấy câu thơ. Ông đọc cho chiếc hộp đựng đồng hồ nghe, giọng hơi trách, như người ta nói với một con chó không vâng lời.
-
-::: verse
-| Hộp ơi, ta dặn đôi lần,
-| hộp ghi một bận, chẳng cần ghi thêm.
-| Chẳng hay năm tháng, ngày đêm,
-| vật nào đến trước, nằm êm chỗ nào.
-| Hỏi thì hộp đáp ra sao?
-| Rằng *không* hay *có*, câu nào cũng thôi.
-:::
-
-"Nghe buồn nhỉ," Oliver nói.
-
-"Nghe nhẹ cả người ấy chứ," cô Quonna nói.
-
-Dưới xa, cửa trước kêu cót két. Chín giờ tối rồi mà còn có người gõ cửa. Alice ngó qua lan can, thấy một ngọn đèn lồng và một bàn tay giơ tấm vé.
-
-"Xin lỗi," một giọng gọi vọng lên. "Tôi có gửi ở đây một cái thìa cà phê. Chỉ gửi đến mai thôi."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Lời của chính họ · Tập hợp là gì**
-
-Năm 1895, Georg Cantor mở đầu một bài báo bằng một câu dài, và câu ấy nói ông hiểu tập hợp là gì. Dịch ra thì gần như thế này: ta hiểu một tập hợp là bất kỳ sự gom lại nào, thành một toàn thể, của những vật xác định và phân biệt trong trực giác hay trong ý nghĩ của ta. Bản tiếng Đức dùng từ *Menge*, một từ hằng ngày để chỉ một đống hay một đám đông. "Phân biệt" chính là chuyện cái thìa: vật gì ở trong thì phải khác những vật còn lại. Còn về thứ tự thì trong câu này Cantor không nói gì.
-
-*Nguồn: Georg Cantor, hai bài báo về cơ sở của lý thuyết tập hợp siêu hạn, bản dịch tiếng Anh của Philip Jourdain, 1915.*
-:::
-
-::: card
-**Hôm nay vẫn dùng · Dòng nào khác dòng nào?**
-
-Cửa hàng, ngân hàng và thư viện giữ danh sách của mình trong các cơ sở dữ liệu, và nhiều cơ sở dữ liệu hiểu một ngôn ngữ tên là SQL. Trong ngôn ngữ này, một danh sách được phép nói một điều hai lần, y như danh sách của Oliver. Ai muốn có một tập hợp thì phải nói ra, bằng từ DISTINCT. Sách hướng dẫn của cơ sở dữ liệu PostgreSQL giải thích rằng từ ấy loại các dòng trùng nhau khỏi kết quả. Sách còn có một lời dặn dành cho ông Loxenn: ai không yêu cầu thứ tự thì sẽ nhận các dòng theo bất cứ thứ tự nào mà hệ thống làm ra nhanh nhất.
-
-*Nguồn: tài liệu của PostgreSQL, trang về lệnh SELECT.*
-:::
-
-::: links
-**Truyện sau:** 4.2, *Chiếc hộp trong chiếc hộp*. Có người đến lấy lại một cái thìa cà phê, mà trong danh sách không có cái thìa cà phê nào.
-
-**Quay lại:** 2.1, *Câu nói có một chỗ trống*. Ở đó hai anh em điền vào chỗ trống tất cả những gì vừa. Những thứ vừa ấy là một tập hợp.
-
-**Bưu thiếp từ ga S8** (Quy luật, quy tắc và dữ liệu): *"Oliver thân mến, chúng tôi đã phân loại hết cúc áo của cả thị trấn vào các lọ. Có một lọ vẫn rỗng. Chúng tôi dán nhãn cho nó, thế là bây giờ có người đến hỏi mua. Edmund & Sons, chi nhánh Cúc áo."*
-
-**Trong Math3 Handbook:** F1, mục 4.1, các định nghĩa `def:set` và `def:sets-empty`, ví dụ `ex:sets-builder`.
-:::
+*Nguồn: Earliest Uses of Symbols of Set Theory and Logic và The beginnings of set theory, MacTutor, Đại học St Andrews.*
