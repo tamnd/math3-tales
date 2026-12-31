@@ -1,4 +1,4 @@
-"""The numbers of the workshop of F1 3: the bridge of eleven pieces, the three glasses, the folded triangle, and six puzzles."""
+"""The numbers of the workshop of F1 3: the bridge of eleven pieces, the three glasses, the folded triangle, and five puzzles."""
 from collections import deque
 from itertools import combinations, product
 from math import hypot, isqrt, pi, sqrt, tan
@@ -65,7 +65,6 @@ if __name__ == '__main__':
     assert all((3*n+1) % 2 == 1 for n in range(-20, 21, 2))
     assert [2**n+1 for n in range(4)] == [2, 3, 5, 9] and 4 % 4 == 0 and 2 % 4 != 0
     assert not any(prime(p) and prime(4-p) and p != 4-p for p in range(1, 4))
-    assert not {2**k for k in range(1, 60)} & {3**k for k in range(1, 60)}
     places = [(i, j) for i in range(8) for j in range(8) if (i, j) not in ((0, 0), (7, 7))]
     assert len(places) == 62 and sorted(sum((i+j) % 2 == b for i, j in places) for b in (0, 1)) == [30, 32]
     assert TILES == 4*1_111_111+3 and {(x*x+y*y) % 4 for x in range(4) for y in range(4)} == {0, 1, 2}

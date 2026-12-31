@@ -9,7 +9,7 @@ Ponver put the lamp on the workbench, on the side away from the matches. Between
 
 Each guest may take out one piece, once in the week. Oliver had been thinking about his since the toll house, and he had already put out his hand.
 
-The bridge is in this workshop, and so are three glasses, a sheet of paper and six puzzles. You can try all of it at a kitchen table.
+The bridge is in this workshop, and so are three glasses, a sheet of paper and five puzzles. You can try all of it at a kitchen table.
 
 ## The laboratory
 
@@ -31,7 +31,7 @@ Here is what stands on the flags. The pieces are numbered from below, so each on
 | 10, a match | $q$ is even | 8 and 9 |
 | 11, a match | $\sqrt2$ is not a fraction | 7, 9 and 10 |
 
-The guest $\tfrac pq$ from 3.4, whose square is $2$, has no piece of his own. Flags 7, 9 and 10 speak about him, and at piece 11 he has gone home. Pieces 9 and 10 also need a little arithmetic with $p^2=2q^2$. We have not drawn those legs, because piece 8 stands on the pebbles 1 and 2 already, and so nothing changes in the answers.
+The guest $\tfrac pq$ from 3.4, whose square is $2$, has no piece of his own. Flags 7, 9 and 10 speak about him, and at piece 11 he has gone home. Pieces 9 and 10 also use some arithmetic, but piece 8 stands on the pebbles 1 and 2 already, so we have not drawn those legs.
 
 ::: {.play #ruined-bridge}
 ![](figs/01-en.svg)
@@ -105,34 +105,32 @@ Do you recognize them? $\tfrac{99}{70}$, $\tfrac{41}{29}$, $\tfrac{17}{12}$, $\t
 
 But suppose that somebody has the right number. (You may skip this part and come back to it.) He says that $\sqrt2$ is a fraction $\tfrac ca$, with positive whole numbers $a$ and $c$, so that $c^2=2a^2$. Now cut out a right triangle with two short sides $a$. By the theorem of Pythagoras the square of its long side is $a^2+a^2=2a^2$, and so the long side is *exactly* $c$.
 
-Fold it, and calculate as before, with $a$ in the place of $70$ and $c$ in the place of $99$. The new short side is $c-a$. The new long side is $a-(c-a)$, and that is $2a-c$. Both are whole numbers again, and they are positive, because they are sides of a real triangle. The short side has become smaller: $c$ is less than $a+a$, since the long side of a triangle is shorter than the two others together, and so $c-a$ is less than $a$.
+Fold it, and calculate as before, with $a$ in the place of $70$ and $c$ in the place of $99$. The new short side is $c-a$, and the new long side is $a-(c-a)=2a-c$. Both are whole numbers again, and they are positive, because they are sides of a real triangle. And $c$ is less than $a+a$, since the long side is shorter than the two others together. So the new short side $c-a$ is less than $a$.
 
-The small triangle has the same shape, so one can fold again, and again. The guest would need smaller and smaller positive whole numbers, without an end. But below $a$ there are only $a-1$ of them. He has to go.
+Now fold again, and again. The guest would need smaller and smaller positive whole numbers, without an end. But below $a$ there are only $a-1$ of them. He has to go.
 
 That is a second proof for flag 11, and it never speaks of even and odd. One may take out piece 8, and the top match still has something to lie on.
 
 ## Puzzles
 
-The first four are short. For the last two you should bring a chair.
+The first three are short. For the last two you should bring a chair.
 
 1. Oliver writes: "The product of two odd numbers is a square. For $m=2k+1$ and $n=2k+1$, and so $mn=(2k+1)^2$." Which plank does not hold? Name two numbers for which the claim is false.
 2. Let $n$ be an integer. If $3n+1$ is even, then $n$ is odd. On which bank do you begin?
-3. Alice begins with $2$ and doubles: $2,4,8,16$ and so on. Oliver begins with $3$ and triples: $3,9,27,81$ and so on. Will the same number ever stand on both sheets?
-4. Bring down each claim with one example. (a) For each natural number $n$, $2^n+1$ is a prime. (b) If $a$ divides $b^2$, then $a$ divides $b$. (c) Each even number greater than $2$ is the sum of two *different* primes.
-5. A deck has $8$ rows of $8$ square places, but two corners that lie opposite each other have broken off. A plank covers two places side by side. There are $62$ places left. Can $31$ planks cover them?
-6. The man with the $4\,444\,447$ tiles from 3.5 is back. Now he wants to lay *two* square platforms with them, and no tile may be left. Can he?
+3. Bring down each claim with one example. (a) For each natural number $n$, $2^n+1$ is a prime. (b) If $a$ divides $b^2$, then $a$ divides $b$. (c) Each even number greater than $2$ is the sum of two *different* primes.
+4. A deck has $8$ rows of $8$ square places, but two corners that lie opposite each other have broken off. A plank covers two places side by side. There are $62$ places left. Can $31$ planks cover them?
+5. The man with the $4\,444\,447$ tiles from 3.5 is back. Now he wants to lay *two* square platforms with them, and no tile may be left. Can he?
 
-![Figure 3. The deck of puzzle 5. One plank lies on it already.](figs/04-en.svg)
+![Figure 3. The deck of puzzle 4. One plank lies on it already.](figs/04-en.svg)
 
 ::: {.answers}
 **Answers.**
 
 1. The first one. It gives both numbers the same $k$, so it speaks only about two equal numbers, as in 3.2. For $3$ and $5$ the product is $15$, and that is not a square.
 2. On the far bank. If $n$ is not odd, it is even, $n=2k$. Then $3n+1=2\cdot3k+1$ is odd, and so it is not even.
-3. Never. Each number of Alice is two times a whole number, so it is even. Each number of Oliver is a product of odd numbers, so it is odd. No integer is both.
-4. (a) $n=3$ gives $9=3\cdot3$. For $0$, $1$ and $2$ one gets the primes $2$, $3$ and $5$. (b) $4$ divides $2^2=4$, but $4$ does not divide $2$. (c) $4$ is $1+3$ or $2+2$. The number $1$ is not a prime, and in $2+2$ the two primes are equal.
-5. No. Colour the places like a chessboard. Each plank covers one dark place and one light place, so $31$ planks would cover $31$ of each colour. But opposite corners have the same colour. So there are $32$ places of one colour and $30$ of the other.
-6. No. If $n=2k$, then $n^2=4k^2$. If $n=2k+1$, then $n^2=4(k^2+k)+1$. So a square leaves the remainder $0$ or $1$ when it is divided by $4$, and two squares together leave $0$, $1$ or $2$. But $4\,444\,447=4\cdot1\,111\,111+3$ leaves $3$. That a number has only one remainder is again a thing we trust until Chapter 8.
+3. (a) $n=3$ gives $9=3\cdot3$. For $0$, $1$ and $2$ one gets the primes $2$, $3$ and $5$. (b) $4$ divides $2^2=4$, but $4$ does not divide $2$. (c) $4$ is $1+3$ or $2+2$. The number $1$ is not a prime, and in $2+2$ the two primes are equal.
+4. No. Colour the places like a chessboard. Each plank covers one dark place and one light place, so $31$ planks would cover $31$ of each colour. But opposite corners have the same colour. So there are $32$ places of one colour and $30$ of the other.
+5. No. If $n=2k$, then $n^2=4k^2$. If $n=2k+1$, then $n^2=4(k^2+k)+1$. So a square leaves the remainder $0$ or $1$ when it is divided by $4$, and two squares together leave $0$, $1$ or $2$. But $4\,444\,447=4\cdot1\,111\,111+3$ leaves $3$. That a number has only one remainder is again a thing we trust until Chapter 8.
 :::
 
 ## The notebook of the chapter

@@ -9,7 +9,7 @@ Bác Ponver đặt đèn lên bàn thợ, ở phía xa những que diêm. Giữa
 
 Mỗi vị khách được rút một mảnh, cả tuần chỉ một lần. Oliver đã nghĩ về lượt của mình từ lúc còn ở trạm thu phí, và tay cậu đã chìa ra sẵn.
 
-Trong xưởng này có cây cầu ấy, ba chiếc cốc, một tờ giấy và sáu câu đố. Bạn ngồi ở bàn bếp nhà mình cũng thử được tất cả.
+Trong xưởng này có cây cầu ấy, ba chiếc cốc, một tờ giấy và năm câu đố. Bạn ngồi ở bàn bếp nhà mình cũng thử được tất cả.
 
 ## Phòng thí nghiệm
 
@@ -31,7 +31,7 @@ Trong xưởng này có cây cầu ấy, ba chiếc cốc, một tờ giấy và
 | 10, diêm | $q$ chẵn | 8 và 9 |
 | 11, diêm | $\sqrt2$ không phải là phân số | 7, 9 và 10 |
 
-Vị khách $\tfrac pq$ ở 3.4, người có bình phương bằng $2$, không có mảnh nào của riêng mình. Các lá cờ 7, 9 và 10 nói về ông, còn đến mảnh 11 thì ông đã ra về. Mảnh 9 và mảnh 10 còn cần tính toán đôi chút với $p^2=2q^2$. Chúng tôi không vẽ những chân đỡ ấy, vì mảnh 8 vốn đã đứng trên viên sỏi 1 và 2, nên các đáp án không thay đổi.
+Vị khách $\tfrac pq$ ở 3.4, người có bình phương bằng $2$, không có mảnh nào của riêng mình. Các lá cờ 7, 9 và 10 nói về ông, còn đến mảnh 11 thì ông đã ra về. Mảnh 9 và mảnh 10 còn dùng một chút tính toán, nhưng mảnh 8 vốn đã đứng trên viên sỏi 1 và 2, nên chúng tôi không vẽ thêm những chân đỡ ấy.
 
 ::: {.play #ruined-bridge}
 ![](figs/01-vi.svg)
@@ -105,34 +105,32 @@ Bạn có nhận ra người quen không? $\tfrac{99}{70}$, $\tfrac{41}{29}$, $\
 
 Nhưng giả sử có người biết con số đúng hẳn. (Bạn có thể bỏ qua đoạn này, lúc khác quay lại đọc.) Người đó bảo $\sqrt2$ là phân số $\tfrac ca$, với $a$ và $c$ là hai số nguyên dương, tức là $c^2=2a^2$. Ta cắt một tam giác vuông có hai cạnh ngắn bằng $a$. Theo định lý Pythagoras, bình phương của cạnh dài là $a^2+a^2=2a^2$, nên cạnh dài *đúng bằng* $c$.
 
-Ta gấp nó và tính như trước, với $a$ thay cho $70$ và $c$ thay cho $99$. Cạnh ngắn mới là $c-a$. Cạnh dài mới là $a-(c-a)$, tức là $2a-c$. Cả hai lại là số nguyên, và là số dương, vì chúng là cạnh của một tam giác có thật. Cạnh ngắn đã nhỏ đi: $c$ nhỏ hơn $a+a$, vì cạnh dài của một tam giác ngắn hơn hai cạnh kia cộng lại, nên $c-a$ nhỏ hơn $a$.
+Ta gấp nó và tính như trước, với $a$ thay cho $70$ và $c$ thay cho $99$. Cạnh ngắn mới là $c-a$, cạnh dài mới là $a-(c-a)=2a-c$. Cả hai lại là số nguyên, và là số dương, vì chúng là cạnh của một tam giác có thật. Mà $c$ nhỏ hơn $a+a$, vì cạnh dài ngắn hơn hai cạnh kia cộng lại. Do đó cạnh ngắn mới $c-a$ nhỏ hơn $a$.
 
-Tam giác nhỏ có cùng hình dạng, nên lại gấp được nữa, rồi được nữa. Vị khách sẽ cần những số nguyên dương nhỏ dần, nhỏ dần, không bao giờ dừng. Nhưng dưới $a$ chỉ có $a-1$ số như thế. Khách phải ra về.
+Giờ lại gấp nữa, rồi gấp nữa. Vị khách sẽ cần những số nguyên dương nhỏ dần, nhỏ dần, không bao giờ dừng. Nhưng dưới $a$ chỉ có $a-1$ số như thế. Khách phải ra về.
 
 Đó là chứng minh thứ hai cho lá cờ 11, và từ đầu đến cuối không hề nói đến chẵn lẻ. Cứ rút mảnh 8 đi, que diêm trên cùng vẫn còn chỗ để nằm.
 
 ## Câu đố
 
-Bốn câu đầu thì ngắn. Với hai câu cuối, bạn nên kéo ghế ngồi.
+Ba câu đầu thì ngắn. Với hai câu cuối, bạn nên kéo ghế ngồi.
 
 1. Oliver viết: "Tích của hai số lẻ là một số chính phương. Vì $m=2k+1$ và $n=2k+1$, nên $mn=(2k+1)^2$." Tấm ván nào không vững? Hãy nêu hai số cho thấy khẳng định này sai.
 2. Cho $n$ là số nguyên. Nếu $3n+1$ chẵn thì $n$ lẻ. Bạn bắt đầu từ bờ nào?
-3. Alice bắt đầu từ $2$ rồi nhân đôi mãi: $2,4,8,16$, vân vân. Oliver bắt đầu từ $3$ rồi nhân ba mãi: $3,9,27,81$, vân vân. Có khi nào cùng một số nằm trên cả hai tờ giấy không?
-4. Hãy đánh đổ mỗi khẳng định bằng một ví dụ. (a) Với mọi số tự nhiên $n$, $2^n+1$ là số nguyên tố. (b) Nếu $a$ là ước của $b^2$ thì $a$ là ước của $b$. (c) Mỗi số chẵn lớn hơn $2$ là tổng của hai số nguyên tố *khác nhau*.
-5. Một mặt sàn có $8$ hàng, mỗi hàng $8$ ô vuông, nhưng hai ô ở hai góc đối diện đã gãy mất. Một tấm ván che được hai ô nằm cạnh nhau. Còn lại $62$ ô. Có che kín được bằng $31$ tấm ván không?
-6. Người có $4\,444\,447$ tấm lát ở 3.5 quay lại. Lần này ông muốn lát *hai* sân hình vuông, và không được thừa tấm nào. Có làm được không?
+3. Hãy đánh đổ mỗi khẳng định bằng một ví dụ. (a) Với mọi số tự nhiên $n$, $2^n+1$ là số nguyên tố. (b) Nếu $a$ là ước của $b^2$ thì $a$ là ước của $b$. (c) Mỗi số chẵn lớn hơn $2$ là tổng của hai số nguyên tố *khác nhau*.
+4. Một mặt sàn có $8$ hàng, mỗi hàng $8$ ô vuông, nhưng hai ô ở hai góc đối diện đã gãy mất. Một tấm ván che được hai ô nằm cạnh nhau. Còn lại $62$ ô. Có che kín được bằng $31$ tấm ván không?
+5. Người có $4\,444\,447$ tấm lát ở 3.5 quay lại. Lần này ông muốn lát *hai* sân hình vuông, và không được thừa tấm nào. Có làm được không?
 
-![Hình 3. Mặt sàn của câu đố 5. Đã có sẵn một tấm ván nằm trên đó.](figs/04-vi.svg)
+![Hình 3. Mặt sàn của câu đố 4. Đã có sẵn một tấm ván nằm trên đó.](figs/04-vi.svg)
 
 ::: {.answers}
 **Lời giải.**
 
 1. Tấm đầu tiên. Nó cho cả hai số cùng một $k$, nên chỉ nói về hai số bằng nhau, giống như ở 3.2. Với $3$ và $5$ thì tích là $15$, không phải số chính phương.
 2. Từ bờ bên kia. Nếu $n$ không lẻ thì $n$ chẵn, $n=2k$. Khi đó $3n+1=2\cdot3k+1$ lẻ, vậy không chẵn.
-3. Không bao giờ. Số nào của Alice cũng là hai lần một số nguyên, nên là số chẵn. Số nào của Oliver cũng là tích của những số lẻ, nên là số lẻ. Không số nguyên nào vừa chẵn vừa lẻ.
-4. (a) $n=3$ cho $9=3\cdot3$. Với $0$, $1$ và $2$ ta được các số nguyên tố $2$, $3$ và $5$. (b) $4$ là ước của $2^2=4$, nhưng $4$ không là ước của $2$. (c) $4$ là $1+3$ hoặc $2+2$. Số $1$ không phải số nguyên tố, còn trong $2+2$ thì hai số nguyên tố bằng nhau.
-5. Không. Hãy tô các ô như bàn cờ. Tấm ván nào cũng che một ô sẫm và một ô nhạt, nên $31$ tấm sẽ che $31$ ô mỗi màu. Nhưng hai góc đối diện cùng màu. Do đó có $32$ ô màu này và $30$ ô màu kia.
-6. Không. Nếu $n=2k$ thì $n^2=4k^2$. Nếu $n=2k+1$ thì $n^2=4(k^2+k)+1$. Do đó một số chính phương chia cho $4$ dư $0$ hoặc $1$, và tổng của hai số chính phương chia cho $4$ dư $0$, $1$ hoặc $2$. Nhưng $4\,444\,447=4\cdot1\,111\,111+3$ thì dư $3$. Mỗi số chỉ có một số dư, đó lại là điều ta tạm tin cho đến Chương 8.
+3. (a) $n=3$ cho $9=3\cdot3$. Với $0$, $1$ và $2$ ta được các số nguyên tố $2$, $3$ và $5$. (b) $4$ là ước của $2^2=4$, nhưng $4$ không là ước của $2$. (c) $4$ là $1+3$ hoặc $2+2$. Số $1$ không phải số nguyên tố, còn trong $2+2$ thì hai số nguyên tố bằng nhau.
+4. Không. Hãy tô các ô như bàn cờ. Tấm ván nào cũng che một ô sẫm và một ô nhạt, nên $31$ tấm sẽ che $31$ ô mỗi màu. Nhưng hai góc đối diện cùng màu. Do đó có $32$ ô màu này và $30$ ô màu kia.
+5. Không. Nếu $n=2k$ thì $n^2=4k^2$. Nếu $n=2k+1$ thì $n^2=4(k^2+k)+1$. Do đó một số chính phương chia cho $4$ dư $0$ hoặc $1$, và tổng của hai số chính phương chia cho $4$ dư $0$, $1$ hoặc $2$. Nhưng $4\,444\,447=4\cdot1\,111\,111+3$ thì dư $3$. Mỗi số chỉ có một số dư, đó lại là điều ta tạm tin cho đến Chương 8.
 :::
 
 ## Sổ tay của cả chương
