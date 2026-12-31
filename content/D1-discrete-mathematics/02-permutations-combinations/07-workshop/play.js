@@ -11,7 +11,7 @@ Tales.start('sorted-slips', (box, lang) => {
   const pairs = s => lists(s, 2).filter(p => p[0] !== p[1]);
   const CASES = [
     { slips: pairs('ABCD'), key: sorted, by: 2, kind: 'word',
-      ask: vi ? 'Đội hai người chọn trong bốn người. Mỗi mảnh ghi ghế thứ nhất và ghế thứ hai.' : 'Crews of two out of four people. A slip says who has the first seat and who has the second.',
+      ask: vi ? 'Đội hai người chọn trong bốn người. Mỗi mảnh ghi chỗ ngồi thứ nhất và chỗ ngồi thứ hai.' : 'Crews of two out of four people. A slip says who has the first seat and who has the second.',
       end: vi ? 'Mỗi đội được viết 2 lần, nên có 12 : 2 = 6 đội.' : 'Each crew was written twice, so there are 12 / 2 = 6 crews.' },
     { slips: orders('AaNn'), key: s => s.toUpperCase(), by: 4, kind: 'word',
       ask: vi ? 'Từ ghép bằng bốn lá cờ A, A, N, N. Chữ thường là lá cờ thứ hai cùng loại.' : 'Words from the flags A, A, N, N. A small letter is the second flag of its kind.',
@@ -23,11 +23,11 @@ Tales.start('sorted-slips', (box, lang) => {
       ask: vi ? 'Vòng bốn ngọn đèn, hai đỏ hai trắng. Xoay được thành nhau thì coi như một.' : 'Rings of four lamps, two red and two white. Rings that become one another by turning are the same.',
       end: vi ? 'Hai đèn đỏ cạnh nhau cho 4 mảnh, hai đèn đỏ đối diện chỉ cho 2 mảnh. Có 2 vòng, và phép chia không tìm ra số ấy.' : 'Two red lamps side by side give 4 slips, two opposite ones give only 2. There are 2 rings, and dividing does not find them.' },
     { slips: orders('ABCD'), key: s => least([...turns(s), ...turns(back(s))]), by: 8, kind: 'table',
-      ask: vi ? 'Bốn thuyền trưởng quanh bàn tròn. Xoay bàn hoặc soi gương mà được nhau thì coi như một.' : 'Four captains at a round table. Plans that become one another by turning or in a mirror are the same.',
-      end: vi ? 'Bốn cách xoay, thêm gương là gấp đôi: mỗi cách xếp chỗ được viết 8 lần, nên có 24 : 8 = 3 cách.' : 'Four turns, and twice as many with the mirror. Each plan was written 8 times, so there are 24 / 8 = 3 plans.' },
+      ask: vi ? 'Bốn thuyền trưởng quanh bàn tròn. Hai mảnh coi như một nếu xoay bàn hoặc soi gương thì mảnh này thành mảnh kia.' : 'Four captains at a round table. Plans that become one another by turning or in a mirror are the same.',
+      end: vi ? 'Bốn cách xoay, thêm gương là gấp đôi: mỗi bữa tiệc được viết 8 lần, nên có 24 : 8 = 3 bữa tiệc.' : 'Four turns, and twice as many with the mirror. Each dinner was written 8 times, so there are 24 / 8 = 3 dinners.' },
     { slips: lists('123', 2), key: sorted, by: 0, kind: 'word',
-      ask: vi ? 'Hai viên kẹo giống nhau cho ba em 1, 2, 3. Mỗi mảnh ghi em nhận viên thứ nhất và em nhận viên thứ hai.' : 'Two alike sweets for the children 1, 2, 3. A slip says who gets the first sweet and who gets the second.',
-      end: vi ? 'Một em nhận cả hai viên thì chỉ được viết 1 lần, hai em khác nhau thì được viết 2 lần. Có 3 + 3 = 6 cách, còn 9 : 2 không phải số nguyên.' : 'Both sweets for one child were written once, two different children twice. There are 3 + 3 = 6 ways, and 9 / 2 is no whole number.' },
+      ask: vi ? 'Hai viên kẹo giống nhau cho ba đứa trẻ 1, 2, 3. Mỗi mảnh ghi đứa nhận viên thứ nhất và đứa nhận viên thứ hai.' : 'Two like sweets for the children 1, 2, 3. A slip says who gets the first sweet and who gets the second.',
+      end: vi ? 'Một đứa nhận cả hai viên thì chỉ được viết 1 lần, hai đứa khác nhau thì được viết 2 lần. Có 3 + 3 = 6 cách, còn 9 : 2 không phải số nguyên.' : 'Both sweets for one child were written once, two different children twice. There are 3 + 3 = 6 ways, and 9 / 2 is no whole number.' },
   ];
   const gcd = (a, b) => b ? gcd(b, a % b) : a;
   const mixed = s => { let step = s.length > 6 ? Math.floor(s.length / 2) + 1 : 5; while (gcd(step, s.length) > 1) step++; return s.map((_, i) => s[(i * step + 1) % s.length]); };

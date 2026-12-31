@@ -86,6 +86,8 @@ if __name__ == '__main__':
     assert len(FOUR) == 15
     # rings
     assert len(strips(5)) == 32
+    assert sorted(len(p) for p in rings(3).values()) == [1, 1, 3, 3] and len(strips(3)) == 8
+    assert [[1 + k * i % 5 for i in range(5)] for k in (2, 3, 4)] == [[1, 3, 5, 2, 4], [1, 4, 2, 5, 3], [1, 5, 4, 3, 2]]
     assert sorted(len(p) for p in FIVES.values()) == [1, 1] + [5] * 6
     assert len(FIVES) == 8 == len(rings(5, mirror=True)) == 2 + 30 // 5
     assert (len(rings(6)), len(rings(6, mirror=True))) == (14, 13)

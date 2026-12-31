@@ -17,10 +17,10 @@ TEXT = {
                 'A grid with five squares to the east and three to the north. The buoy lies two squares east and one north of the start',
                 'Cards on the floor in five lines: 1; 1, 1; 1, 2, 1; 1, 3, 3, 1; 1, 4, 6, 4, 1. A sixth line has six blank cards']),
     'vi': dict(
-        beans=['1 hạt: 3 dãy', '2 hạt: 6 dãy', '3 hạt: 10 dãy'], cut=['một dải', 'vòng của nó', 'một dải khác'], sea=['xuất phát', 'phao', 'hải đăng', 'bắc', 'đông'],
+        beans=['1 hạt: 3 dòng', '2 hạt: 6 dòng', '3 hạt: 10 dòng'], cut=['một dải', 'vòng của nó', 'một dải khác'], sea=['xuất phát', 'phao', 'hải đăng', 'bắc', 'đông'],
         members=['người', 'người'],
         titles=['Mười hai mảnh giấy, mỗi mảnh ghi hai trong các chữ A, B, C, D, nằm lẫn lộn',
-                'Tất cả các dãy gồm một, hai hoặc ba hạt đậu với hai que diêm: ba, sáu và mười dãy',
+                'Tất cả các dòng gồm một, hai hoặc ba hạt đậu với hai que diêm: ba, sáu và mười dòng',
                 'Một dải giấy năm ô có hai ô tô đậm, chiếc vòng làm từ dải ấy, và một dải khác cho cùng chiếc vòng',
                 'Lưới ô có năm ô về phía đông và ba ô về phía bắc. Phao cách nơi xuất phát hai ô về phía đông và một ô về phía bắc',
                 'Thẻ trên sàn thành năm dòng: 1; 1, 1; 1, 2, 1; 1, 3, 3, 1; 1, 4, 6, 4, 1. Dòng thứ sáu có sáu thẻ trống']),
