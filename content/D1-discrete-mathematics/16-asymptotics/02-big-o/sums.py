@@ -59,4 +59,6 @@ if __name__ == '__main__':
             whole = sum(k**d for k in range(1, n + 1))
             assert F(n, 2)**(d + 1) <= whole <= n**(d + 1)
     assert sum(k * k for k in range(1, 11)) == 385 and 5**3 == 125
+    assert F(10**3, 8) == 125 <= 385 <= 1000
+    assert all(F(n**3, 8) <= sum(k * k for k in range(1, n + 1)) <= n**3 for n in range(1, 200))
     print('16.2: all sums agree')

@@ -19,8 +19,8 @@ TEXT = {
                 'Ten columns with 1 to 10 boxes. In the last six there is a dark square of five times five boxes',
                 'Six steps: all pairs, a better way, lid, floor, both, sums']),
     'vi': dict(
-        self='6: thuyền với chính mình', need='15: cần so', again='15: hỏi lại', boats='số thuyền', seconds='số giây', pilot='bác hoa tiêu', machine='chiếc máy', oliver='Oliver',
-        lid='nắp 4n²', account='số bước', low='còn thấp', fits='đậy vừa', square='n · n', times='lần n', per='số bước chia cho n²', floor='sàn 3', cap='nắp 4',
+        self='6: thuyền với chính mình', need='15: cần so', again='15: máy hỏi lại', boats='số thuyền', seconds='số giây', pilot='bác hoa tiêu', machine='chiếc máy', oliver='Oliver',
+        lid='nắp 4n²', account='số bước', low='nắp còn thấp', fits='đậy vừa', square='n · n', times='lần n', per='số bước chia cho n²', floor='sàn 3', cap='nắp 4',
         rounds='vòng', half='vòng ít tốn',
         road=[('Mọi cặp', 'n(n − 1)/2'), ('Cách làm tốt hơn', 'thắng máy nhanh'), ('Nắp', 'O: không quá'),
               ('Sàn', 'Ω: không dưới'), ('Nắp và sàn', 'Θ: cùng một kiểu'), ('Tổng', 'giữ vòng tốn nhiều')],
@@ -56,7 +56,7 @@ def board(t, num):
         s.text(x, y - 12, name, size=15, bold=True)
         s.path(f'M{x} {y - 4}v12q0 8 9 8q8 0 8 -7', stroke=INK, width=2.5)
         for m in range(tags.get(name, 0)):
-            a, b = x - 20 + m * 14, y + 18 + m * 9
+            a, b = x - 20 + m * 14, y + 18 + m * 26
             s.rect(a, b, 38, 30, '#fff', ORANGE if tags[name] == 2 else BLUE, 2.5, r=4)
             s.text(a + 19, b + 21, name, size=15, bold=True)
     s.add(kit.person('oliver', 372, 246, .62, arm=20))
