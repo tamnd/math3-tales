@@ -1,265 +1,203 @@
 ---
 title: The Box That Forgets the Order
+form: 2
+quote: "I have been missing since Monday morning. I was told so by a list."
+by: "A silver spoon, from inside its box"
 ---
 
-::: riddle
-| I am a part of every box you own.
-| Pour me in yours, and yours is as before.
-| There is no other like me. I'm the one.
-| Things that are not themselves are in my store.
+The house was moving out. All its windows were open, boxes stood in the grass, and on the roof sat a suitcase that the house meant to carry itself. In other countries the people go and the house stays. In the Kingdom of Why the house goes too. A van takes the boxes on Saturday evening, and the empty house gets up and walks behind it. So everything must be packed by Friday evening, because no house likes to walk with its kitchen rattling.
 
-*Chapter 4. The House of Boxes*
+The packing was done by Quonna. She had a pencil behind each ear and a contract as long as a bath towel, and she read it aloud to everybody who came in at the door. Alice, Oliver and Professor Abel had got as far as the kitchen when she reached the end of clause 1. Oliver was given a sheet of paper. He was to write down what was in the kitchen box.
+
+He wrote six lines: kettle, spoon, string, duck, candle, spoon. (The duck was made of wood and had no opinion about the move. The spoon was the last one in the house. It had been kept back for the tea, and all the others were in the grass already.) Then, to be on the safe side, he counted what was in the box, and there were five things.
+
+"Somebody has taken a spoon," said Oliver.
+
+He looked for it in the oven, in the flour and, with an apology, under the professor. He looked until the tea was cold. How many spoons had the kitchen lost?
+
+![Figure 1. The list of Oliver has six lines. The box has five things.](figs/01-en.svg)
+
+## The one question
+
+It had lost none. Oliver had written down the spoon, had been called away to hold a door, and had come back and written down the spoon. A pencil can do that. It does not make a second spoon.
+
+Alice left the list where it was and went to the box. Beside it stood Quonna, and she tapped on clause 1: "Of a box one may ask only one thing: is this in it?"
+
+| What one asks | What the box answers |
+|---|---|
+| Is the spoon in it? | Yes |
+| Is the duck in it? | Yes |
+| Is the teapot in it? | No |
+| Which thing came first? | Nothing. That is not its question |
+| How many times is the spoon in it? | Nothing. The spoon is in it, and that is all |
+
+![Figure 2. Each thing gets one answer, yes or no. The box answers no other question.](figs/02-en.svg)
+
+In mathematics such a box is called a **set**. It need not be made of cardboard. Only the answers count: for each thing there is a yes or a no. The things with a yes are its **elements**. Alice called the kitchen box $A$ and wrote it with its things between two curly brackets, which are the walls of the box:
+
+$$A=\{\text{kettle},\ \text{spoon},\ \text{string},\ \text{duck},\ \text{candle}\}$$
+
+For "the spoon is an element of $A$" one writes $\text{spoon}\in A$, and for "the teapot is not an element of $A$" one writes $\text{teapot}\notin A$.
+
+So a list and a box are two different things. A list has a first line and a last line, and it can say the same thing twice. The box knows nothing of this. Alice wrote a list of her own, with five lines. Professor Abel wrote a third one, in the order of the alphabet, because he likes to find his duck quickly. When do two lists describe the same box? Exactly when each thing on the one is also on the other, and the other way round. All three lists passed this test. Oliver's sixth line was true, but nobody needed it.
+
+![Figure 3. Three lists and one box. The order and the second spoon make no difference.](figs/03-en.svg)
+
+The number of elements of $A$ is written $|A|$. Here $|A|=5$, because one counts the things and not the lines. This sounds like good advice for people who are called away to hold doors, but it catches others too. How many elements has $\{2,\ \tfrac42,\ 1+1,\ 5\}$? Two. The first three lines are three names of one number.
+
+::: {.verse}
+**The Box Is Questioned**
+
+| You ask me which of them came first.
+|     I could not tell you, dear.
+| You ask me which was packed the worst.
+|     I only say: it's here.
+|
+| You ask me if the spoon came twice.
+|     It's here, that's all I know.
+| You offer me a handsome price.
+|     It's here. I told you so.
+|
+| You ask me for the teapot then.
+|     It is not here, I say.
+| You ask me all of it again
+|     And get the same today.
 :::
 
-::: sofar
-**The story so far.** Oliver, Alice, Professor Abel and the cat Euclid want to reach the river that never stops, and the only railway line there runs through the Kingdom of Why. Twelve gates stand across the rails, and three of them are behind the travellers. At the last bridge they met a carter who was asking for hands, for a house that must be empty in a week. The house stands on the way. To be exact, the way goes through the house.
+## Boxes without a full list
+
+In the corridor stood four boxes that had no list, only a letter on the lid. Nobody could have written a list for them, for the things in them do not come to an end.
+
+| Letter | What is in the box | One thing that is in | One thing that is not |
+|---|---|---|---|
+| $\mathbb N$ | The natural numbers $0,1,2,3,\ldots$ | $7$ | $-1$ |
+| $\mathbb Z$ | The integers: these numbers, and $-1,-2,-3,\ldots$ | $-1$ | $\tfrac12$ |
+| $\mathbb Q$ | All fractions of integers, without a $0$ below the line | $\tfrac12$ | $\sqrt2$ |
+| $\mathbb R$ | The real numbers: all points of the number line, an endless ruler without gaps | $\sqrt2$ | The duck |
+
+(That $\sqrt2$ is not a fraction was shown in Chapter 3.)
+
+The three dots mean "go on in the same way", and they are only as good as the reader's idea of the same way. After $2,4,\ldots$ one reader writes $6$ and another one writes $8$. There is a better way to describe a large box. One writes down the question by which its things are chosen.
+
+## A question that picks things out
+
+Quonna wanted to know which things in the kitchen box would roll about in the van. So Alice put all five on the table, and Oliver lifted one side of the table a little. The candle rolled down, the ball of string rolled down, and the other three stayed where they were. The two that rolled got a box of their own:
+
+$$\{x\in A\mid x\text{ rolls}\}=\{\text{string},\ \text{candle}\}$$
+
+This is read: "the set of all $x$ in $A$ such that $x$ rolls". Before the upright line stands the box from which one takes. Behind it stands the question. A thing gets into the new box exactly when it was in the old box *and* the answer is yes. The letter $x$ is only a finger that points at one thing after the other. With a $y$ in its place one gets the same box.
+
+![Figure 4. The question picks from the box that is there. Two things roll, three stay.](figs/04-en.svg)
+
+"Why don't we just write: everything that rolls?" asked Oliver. It would have saved half a line. Quonna turned to clause 4 and read: "A new box is filled only from a box that is there already." Otherwise, she said, she would have to pack every cartwheel in the kingdom.
+
+This sounded fussy. But the first box really does matter, and with numbers one can see it. Ask a number whether its square is less than $5$:
+
+$$
+\begin{gathered}
+\{x\in\mathbb N\mid x^2<5\}=\{0,1,2\}\\
+\{x\in\mathbb Z\mid x^2<5\}=\{-2,-1,0,1,2\}
+\end{gathered}
+$$
+
+The question is the same, and the boxes are not. ($3$ is not in either of them, because $9$ is not less than $5$.) If one asks the real numbers, then $1.5$ gets in too, and $2.2$, and everything else between $-\sqrt5$ and $\sqrt5$. No list is possible.
+
+![Figure 5. One question in three boxes. What comes out depends on the box in which one asks.](figs/05-en.svg)
+
+There is a second form with an upright line, and it is built the other way round. In $\{2k\mid k\in\mathbb Z\}$ the box stands *behind* the line, and in front stands what one makes from each thing in it. This is read: *the set of all $2k$, where $k$ goes through the integers*. From $-1,0,1,2$ one gets $-2,0,2,4$, and in the end all the even numbers.
+
+Pieces of the number line are needed so often that they have a short name, **intervals**. A square bracket takes the end in, and a round one leaves it out.
+
+| Interval | A number $x$ is in it exactly when | Is $1$ in? Is $3$ in? |
+|---|---|---|
+| $[1,3]$ | $1\le x\le3$ | yes, yes |
+| $(1,3)$ | $1<x<3$ | no, no |
+| $[1,3)$ | $1\le x<3$ | yes, no |
+| $[1,\infty)$ | $1\le x$ | yes, yes |
+
+The sign $\infty$ is not a number and only says that there is no end on this side. So it always gets a round bracket.
+
+![Figure 6. A full dot is in, an empty dot is out.](figs/06-en.svg)
+
+## The box with nothing in it
+
+At the bottom of the cupboard Oliver found a flat grey box. Its list was a blank sheet. He wanted to put it with the rubbish, but Alice asked it for the spoon, and it answered. She asked it for the duck. It answered each question, and each time the answer was no. That is all that one may ask of a box. So it is a set, the **empty set**, and its sign is $\varnothing$. One can also get it by a question to which nobody says yes: $\{x\in\mathbb N\mid x+1=0\}=\varnothing$.
+
+So that it would not get lost, Oliver put it into a large box, all by itself, and wrote EMPTY on the lid. Here he made his second mistake of the day. In the large box there is now one thing, and this thing is a box:
+
+$$|\varnothing|=0,\qquad|\{\varnothing\}|=1$$
+
+A box is a thing too, so it can be an element. The set $\{1,\{1,2\}\}$ has two elements: the number $1$, and the box $\{1,2\}$. The number $2$ is not one of them. It is in the small box, and one meets it only if one opens that.
+
+![Figure 7. An empty box, a box with an empty box in it, and a box with a number and a box.](figs/07-en.svg)
+
+## The road so far
+
+![Figure 8. What the five ideas of this tale rest on. All of them rest on the one question.](figs/08-en.svg)
+
+::: {.verse}
+**What Was Packed on Monday**
+
+| A list may jump, a list may stray
+|     And name the spoon once more.
+| The box has five things anyway,
+|     As many as before.
+|
+| A question, put to everything,
+|     Can fill a box anew:
+| The candle and the ball of string
+|     Were all that it let through.
+|
+| And here's a box that's flat and grey.
+|     You find no thing in there.
+| But put it in a box, and say:
+|     Is that box just as bare?
 :::
 
-On Monday at eleven o'clock the whole house was looking for a spoon.
-
-It was a silver spoon. Oliver was looking for it under a stuffed bear. Alice was looking for it in eleven left boots, one after the other. Professor Abel had been told to sit down and not to put anything anywhere, and he was sitting on it, or so everybody thought, and he had to get up three times. The house had nine floors, and in the whole house there was no piece of floor that one could see.
-
-"It must be here," said the old man at the door. His name was Loxenn, and he was as white as his moustache. "In fifty years nothing has been lost in this house. Not a button. People brought us their things until tomorrow, and I have kept them until tomorrow. Tomorrow never came. But I've *kept* them."
-
-"Six on the list," said the packer. "Five in the box. So one is missing." She was called Quonna. She had a pencil behind each ear, and she had packed the first box of the week, and it was wrong.
-
-That was bad, and not only because of the spoon. For at the bottom of the house stood the train.
-
-## A gate that opens inwards
-
-They had come on Sunday evening. The rails ran up to a tall old house, and in through the front door, and that was why the front door was so large. In the hall they ran on for as long as a train is long, and there they stopped at a mountain. It was made of chairs and sledges and a bathtub, and it went up to the ceiling. Somewhere behind it was the back door of the house, and that was the fourth gate.
-
-"Why doesn't it open?" Oliver had asked.
-
-Vernaxa, the guard of the train, had never yet given anybody a false answer. "Because it opens inwards," she said.
-
-Nobody was at fault. Loxenn had sold the house because of the stairs. He was seventy-nine, and there were nine floors of stairs. He had begun to carry everything down by himself, and he had got as far as this. The new owner was coming on Saturday at six o'clock. Quonna had read them the contract aloud. *At six each thing is in its box, and each box is on a list, and has left the house. What is still in the house at six belongs to the new owner.*
-
-"What, anything?" asked Alice.
-
-"What is in the house," said Quonna.
-
-Alice turned round and looked at the train. It stood in the hall, green and warm, with a lamp in the last window, and it was in the house as much as anything can be.
-
-"And who is the new owner?" asked the professor.
-
-They held the contract up to the light. The name at the bottom looked as if a spider had been called away in the middle of it. But the new owner had sent a sign, and Loxenn had hung it on the front door, for he found it friendly. On it was printed: THIS IS A DOOR.
-
-![Figure 1. Sunday evening. The rails go in at the front and would like to go out at the back. The gate opens inwards.](figs/1-house.svg)
-
-## Six on the list
-
-"Read it out again," said Alice. She climbed out of the boots.
-
-It was Oliver's list. He had stood on the top floor since eight o'clock with paper and pencil, and called out what he saw, and written it down, and Quonna had packed. Now he read, and one could hear that he did not like the list any more.
-
-"*A kettle. A silver spoon. A ball of string. A wooden duck. A silver spoon. A candlestick.* And at the bottom it says *six*."
-
-"Two spoons," said Loxenn. "One of them is here. Good heavens, whose is the other one?"
-
-"What did the other one look like?" Alice asked Oliver.
-
-"Like the first one." He thought about it. "Very much like the first one."
-
-"Where was it?"
-
-"On the window sill. No, that was the first one. I had it in my hand, and then you called me because of the bear, and I put it down." He stopped.
-
-Alice said nothing. She fetched an empty box, put it next to the full one and pushed up her sleeves. "We'll pack it once more," she said. "By the list. You read, and I put in what you read, and I don't stop before you have done every line."
-
-"A kettle," read Oliver. She took it out of the old box and put it into the new one. "A silver spoon." In it went. "A ball of string. A wooden duck." The duck went in head first. "A silver spoon."
-
-Alice put out her hand to the old box. There was only a candlestick in it.
-
-Stop here for a moment, and be Alice. The line says *a silver spoon*, and she has promised to do each line. What does she do now? And when she is finished, what is in the new box, and what is missing from it?
-
-She looked into the new box. "It's in there already," she said.
-
-"Then put it in again," said Oliver.
-
-She took the spoon out and put it in again. They all looked. It was the same box as before. She did it once more. She did it until even Loxenn had to smile. One could put the spoon in as often as one liked. After that it was in. More than *in* it could not be.
-
-"A candlestick," read Oliver in a small voice.
-
-"That was the last line," said Alice. "Everything on the list is in the box. Everything in the box is on the list. What's missing?"
-
-Nobody could name it.
-
-"But it says *six*!" said Quonna.
-
-"There are six *lines*," said Alice. "Oliver counted lines. You counted things. And nobody has lost anything. We've got one spoon that was written down twice."
-
-![Figure 2. Oliver's list and the box. Six lines lead to five things.](figs/2-spoon.svg)
-
-Loxenn sat down on the bear. The colour came back into his face, first of all in his nose.
-
-"I'll strike it out," said Oliver.
-
-"You needn't," said Quonna slowly. She had taken one of her pencils from her ear and forgotten to use it. "The list isn't wrong. It only says one thing twice. My aunt does that too." She struck out the *six* and wrote a *five* next to it. "The *number* was wrong. A box remembers what is in it, and nothing else. How often you've told it, that it doesn't remember."
-
-## What one can ask a box
-
-By one o'clock things went quickly. Oliver called out, Alice wrote, Quonna packed, and the carter took the boxes down nine floors on one shoulder and whistled to the horse. Only one person made it slow, and that was Loxenn. He could not let anything pass without saying who had brought it.
-
-"The duck came first. That was the winter with the high snow. A boy brought it, he had to go into hospital, until tomorrow, he said. *Then* the kettle. The spoon was much later, that was a wedding." He took the things out of the box again and laid them in properly, in the order in which they had come, the duck on the left and the spoon on the right. "So. Now it's right."
-
-The carter took the box on one shoulder. They heard it on the stairs, nine floors down. *Rumble* went the box at each landing.
-
-Loxenn went after it. He was out of breath when he opened the lid at the bottom. The candlestick lay on the left now. The spoon was in the kettle. The duck was looking at the string.
-
-"But it was in order," he said.
-
-"It's the same box," said Quonna. She did not say it unkindly.
-
-"Then ask it which of them came first!"
-
-Alice knelt down by the box, for he looked so unhappy, and she did ask. "Which of you came first?" The box said nothing. "Which one is on the left? How long have you been in there?" Nothing. "Who brought the duck?"
-
-"It can't know that," said Oliver. "You've got to ask it something that it knows."
-
-Alice thought about this. "Is the duck in there?" she asked, and looked in. *Yes.* "Is the bear in there?" *No.*
-
-They tried for quite a while, and they found no other question to which a box had an answer. *Is it in there?* That was all. One could ask it about each thing in the world, and each time one got a yes or a no.
-
-"Then two boxes to which I get the same answers *every* time," said Oliver, "they'd be the same box."
-
-"In my book they are," said Quonna.
-
-Loxenn had put his hand on the lid. "So nobody knows about the snow any more," he said.
-
-"You do," said Alice. "It isn't in the box. It's in you." She had taken her notebook out. "Who was it who had to go to hospital?"
-
-So he told her, and from then on they worked like this: Quonna wrote down what was in the boxes, and Alice wrote down the rest.
-
-![Figure 3. Three lists, and each looks different. One box belongs to all three.](figs/3-lists.svg)
-
-## The box on the top shelf
-
-In the evening floor 9 was so far cleared that one could get to the wall. On a nail there hung a pair of roller skates, small ones, for a boy. "Those are nobody's," said Loxenn quickly, and hung them round his neck. Next to them was a shelf, and on the shelf lay one more box. It was grey and flat and light. It was tied up with string, and on the string hung a list.
-
-The list was a blank sheet.
-
-"Somebody has forgotten to write it," said Oliver.
-
-Quonna undid the string and looked inside. Then she held the sheet up to the box and compared them, and she did it as carefully as with all the others. "No," she said. "The list is right. Everything on it is in the box, and everything in the box is on it."
-
-There was nothing in the box. It was the tidiest box of the day.
-
-"What's that there, in the lid?" asked Alice.
-
-In the lid there was writing, in chalk, small and slanting. *So p times p is even.* Alice knew the writing. It had been under the toll box, and on the inside of a door, and under a plank in the gorge. She copied the line into her notebook under the other three.
-
-"Perhaps it's a poem," said Oliver.
-
-"It doesn't rhyme."
-
-"Perhaps it isn't finished."
-
-Loxenn did not know either. The box had been there before him. But he had some more like it, he said, and he brought them: a hat box with no hats in it, and a long one for an umbrella, without an umbrella.
-
-"Three empty boxes," Oliver dictated. "One without hats, one without umbrellas and one without anything."
-
-Quonna was already writing, and then she was not writing any more. "What's in this one that isn't in that one?" she asked.
-
-They looked. They asked the hat box about hats, and about umbrellas, and about the bear, and the answer was *no* each time. The umbrella box said *no* to the same questions. So did the grey one.
-
-"The same answers every time," said Oliver. "Then... in your book that's *one* box?"
-
-"In my book," said Quonna, "there is one empty box. There can't be a second. It would have to differ from the first in something, and there's nothing in there that could do it." She folded up the hat box and the long one, for that was just cardboard, and pushed them behind the stove. The grey one she gave back its string. "And because there's only one, we won't lose it," she said. "It goes into the big box here, with the clocks."
-
-She put it in, and shut the lid, and wrote down one more line. Then she took the pencil away from the paper and looked at the line for a long time.
-
-"What is it?" asked Alice.
-
-"Nothing," said Quonna. "Only, what's in the big box now? Six clocks and *what*?"
+Quonna rubbed out the word EMPTY and wrote $1$. Then she knocked on a chest beside the door, and the chest rattled. It sounded like something small. It was not on the list of the chest, and yet it was in there. Can a thing be in a box and not in the box?
 
 ## The mathematical secret
 
-In mathematics a box is called a **set**, and what is in it are its **elements**. If $D$ is the box with the duck in it, one writes $\text{duck}\in D$ and says "the duck is an element of $D$". For the bear one writes $\text{bear}\notin D$. The sign $\in$ is the only question that a set answers.
+The arrow with two points, $\iff$, says "exactly when".
 
-One can write down a set by writing its elements between two curly brackets, and that is Oliver's list. It does not matter in which order they stand there, and it does not matter if one of them stands there twice:
+> **Sets and their elements**
+>
+> A **set** $A$ is fixed by its elements: for each object $x$ either $x\in A$ or $x\notin A$. In $\{a,b,c\}$ the order and repeated entries do not count. The number of elements of a finite set is $|A|$.
+>
+> If $A$ is a set and $P(x)$ is a statement about $x$, then for each thing $a$
+>
+> $$a\in\{x\in A\mid P(x)\}\iff a\in A\text{ and }P(a)$$
+>
+> The **empty set** $\varnothing$ has no elements. The set $\{\varnothing\}$ has one.
 
-$$\{\text{spoon},\ \text{kettle},\ \text{duck}\}=\{\text{duck},\ \text{spoon},\ \text{kettle},\ \text{spoon}\}.$$
+$P(x)$ is a sentence with a hole in it, as in Chapter 2: it becomes true or false when a thing is put in for $x$. In the kitchen $P(x)$ was "$x$ rolls", and $P(\text{candle})$ was true. The line with the arrow can be used in both directions. If a thing is in the new box, one knows two things about it. And if one wants to show that a thing is in the new box, one has two things to check: that it was in the old one, and that the answer is yes.
 
-Two sets are equal if they have the same elements. More is not asked. So $\{1,2,2,3\}$ has three elements, not four.
+## Alice's notebook
 
-If a list gets too long, one writes down a rule in place of it. $\{x\in\mathbb{Z}\mid x^2=4\}$ is read like this: all whole numbers $x$ for which $x^2=4$. The line in the middle means "for which". In this box are $2$ and $-2$, and nothing else.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| $x\in A$ | The box says yes | The one question about a set |
+| $\{a,b,c\}$ | A list, but without order and without twice | Small sets |
+| $\{x\in A\mid P(x)\}$ | The table that Oliver lifted | Sets that are too large for a list |
+| $[a,b)$ | A full dot and an empty dot | Pieces of the number line |
+| $\varnothing$ and $\{\varnothing\}$ | A flat grey box, and a box with it inside | To remember that a box in a box is one thing |
 
-A rule may also fit nobody. The set $\{x\in\mathbb{Z}\mid x^2=3\}$ has no element at all. It is the grey box from the top shelf. It is called the **empty set** and is written $\varnothing$. There is only one of them. The whole numbers with the square 3 and the ducks with five legs are the same set, for you will not find anything that is in the one and not in the other.
+## Think about it
 
-![Figure 4. The grey box. The list is right.](figs/4-empty.svg)
+1. How many elements has the set $\{3,\ 1+2,\ \tfrac62,\ \{3\}\}$?
+2. Write $\{x\in\mathbb Z\mid x^2<10\}$ as a list. What changes if one asks in $\mathbb N$?
+3. One person packs the numbers $0,2,4,6,8$. Another person packs all last digits that an even natural number can have. Have they packed the same set?
 
-::: {.play #packing-list}
-![](figs/play-still.svg)
-
-**Write a list, and look into the box.** Each tap writes a line. The box takes the thing, if it has not got it yet. You are to write a list with seven lines for a box with three things, and then a second list for a box that somebody else has packed. In between you may shake the box. On paper, one of you writes a list of ten words with some of them twice, and the other draws the box. Then you find out how many different lists there are for a box with only two things in it.
+::: {.answers}
+**Answers.** 1. Two. $3$, $1+2$ and $\tfrac62$ are one number. The box $\{3\}$ is another thing. 2. $\{-3,-2,-1,0,1,2,3\}$, because $3^2=9$ is less than $10$ and $4^2=16$ is not. In $\mathbb N$ only $0,1,2,3$ are left. 3. Yes. Each last digit of an even number is one of the five, and each of the five occurs, for example in the number itself. How the set was described makes no difference.
 :::
 
-## Try it at home: the drawer
+## History notes
 
-Take a drawer in the kitchen, and let somebody write down everything that is in it. Then shut it, open it, and shake it well. Is the list still right? Then put one thing on the list a second time, and give the list to another person, who shall check it. Listen to what this person says. Most people begin to look.
+**One sentence of 1895.** Georg Cantor began his last large work on sets by saying what a set is. In the English translation of 1915 it is "any collection into a whole" of "definite and separate objects of our intuition or our thought". The translator called it an aggregate. Cantor's own word was *Menge*, which is also an everyday German word for a heap or a crowd. In the next line he calls the objects the elements, and writes the set with curly brackets. "Definite" is the yes or no of the box, and "separate" is the reason why a spoon is not in it twice.
 
-## Puzzles
+*Source: Georg Cantor, Contributions to the Founding of the Theory of Transfinite Numbers, translated by P. E. B. Jourdain, 1915, first page of the first article.*
 
-1. How many elements has the set $\{7,3,7,7,1,3\}$? And the set of the letters in the word *balloon*?
-2. Which of these four are the same set? $\{0,1\}$, $\{1,0,1\}$, $\{x\in\mathbb{Z}\mid x\cdot x=x\}$, $\{1\}$.
-3. Quonna says: "There's no even number in this box that is greater than 10." Oliver says: "There's no number at all in it." Can they both be right? And do they always mean the same box?
+**A letter for "is".** The sign for "is an element of" comes from Giuseppe Peano. He used it in 1889, in a small book on arithmetic that he wrote in Latin. It was a Greek epsilon, the first letter of a Greek word for "is", and Peano said that it stood for the Latin *est*. The crossed sign $\notin$ is younger. It was apparently first printed in 1939, in a book that has the name Nicolas Bourbaki on it.
 
-::: answers
-**1.** Three: 1, 3 and 7. And five: b, a, l, o, n. **2.** The first three. A whole number with $x\cdot x=x$ is 0 or 1. The box $\{1\}$ says "no" when one asks it about 0. **3.** Yes, both are right if the box is empty. But the box $\{3,8\}$ fits only what Quonna says. A sentence about a box is not yet a list.
-:::
-
-## Where the story is not quite true
-
-A real box has corners, and dust in them, and one can tell two empty boxes apart by the colour. A set has no cardboard. It is only that which is in it. A real spoon can be put in twice, too, if somebody has taken it out in between. The set does not notice. And Quonna could buy a second spoon that looks the same as the first one. Then there would be two things in the box, and one would have to give them two names, so that the list can tell them apart.
-
-## On the landing
-
-At night they sat on the stairs of floor 9 and ate soup. There was no other place to sit. The spoon had stayed upstairs after all, because of the soup, and it went round.
-
-Loxenn said the verse. He said it to the box with the clocks, a little reproachfully, like somebody who is talking to a dog that has not obeyed.
-
-::: verse
-| Tell a box twice, and it's only told once.
-| It won't know the years, and it won't know the months,
-| or who was the first one, or which one's on top.
-| It says *in* or *not in*. And there it will stop.
-:::
-
-"That's sad," said Oliver.
-
-"It's restful," said Quonna.
-
-Far below the front door creaked. Somebody was knocking, at nine o'clock at night, and when Alice leaned over the banister she saw a lantern, and a hand that held up a ticket.
-
-"Excuse me," called a voice. "I left a teaspoon here. Only until tomorrow."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · What a set is**
-
-In 1895 Georg Cantor began an article with one long sentence. It says what he means by a set. In English it goes: "By an 'aggregate' we are to understand any collection into a whole of definite and separate objects of our intuition or our thought." The word *aggregate* is the choice of the translator, who wrote in the time before everybody said *set*. In the German text the word is *Menge*, and this is an everyday word for a heap or a crowd. "Separate" is the spoon: what is in there must be different from the rest. Of an order Cantor says nothing in this sentence.
-
-*Source: Georg Cantor, "Contributions to the Founding of the Theory of Transfinite Numbers", translated by Philip Jourdain, 1915.*
-:::
-
-::: card
-**At work today · Which rows are different?**
-
-Shops, banks and libraries keep their lists in databases, and many of these understand the language SQL. In this language a list may say the same thing twice, just like Oliver's. If somebody wants to have a set, they must say so, with the word DISTINCT. The handbook of the database PostgreSQL explains it like this: "SELECT DISTINCT eliminates duplicate rows from the result." It also has a warning for Loxenn. Whoever does not ask for an order gets the rows "in whatever order the system finds fastest to produce".
-
-*Source: PostgreSQL Documentation, "SELECT".*
-:::
-
-::: links
-**Next tale:** 4.2, *The Box inside the Box*. Somebody wants a teaspoon back, and there is no teaspoon on the list.
-
-**Look back:** 2.1, *The Sentence with a Hole in It*. There the children filled a hole with all that fits. The things that fit are a set.
-
-**A postcard from the station S8** (Patterns, Rules and Data): *"Dear Oliver, we have sorted all the buttons of the town into jars. One jar has stayed empty. We have put a label on it, and now people ask for it. Edmund & Sons, Button Branch."*
-
-**In the Math3 Handbook:** F1, section 4.1, definitions `def:set` and `def:sets-empty`, example `ex:sets-builder`.
-:::
+*Source: Earliest Uses of Symbols of Set Theory and Logic, and The beginnings of set theory, MacTutor, University of St Andrews.*

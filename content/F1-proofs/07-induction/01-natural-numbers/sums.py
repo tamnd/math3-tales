@@ -1,28 +1,43 @@
-"""Every number and every claim of F1 7.1 that a reader can check."""
+"""The numbers of tale 7.1. The names are for figs.py; run this file to test all of them."""
+
+NIGHT = 12 * 60 // 2          # lamps in a night of twelve hours, two minutes for each
+ARM = 3                       # minutes until the arm of a lamp has lit the next one
+CAT = 9                       # Euclid sits on the arm of this lamp
+START = 3                     # from here on 2^n > 2n
 
 
-def burns(lit, reach=1, broken=(), last=11):
-    """The lamps from 0 to last that burn: some get a match, and each one that burns lights the one that its hand reaches."""
-    on = set(lit)
-    for n in range(last+1):
-        if n in on and n not in broken: on.add(n+reach)
-    return sorted(k for k in on if k <= last)
+def euler(n):
+    return n * n + n + 41
 
 
-assert len(range(40)) == 40 and burns([0], last=39) == list(range(40))             # forty lamps burn, from 0 to 39
-assert burns([0], broken=[63], last=500) == list(range(64)) and len(range(64)) == 64  # the light stops at the landing
-assert burns([]) == []                                                                # the supper
-assert all(n not in set(burns([])) or n+1 in set(burns([])) for n in range(12))     # and yet each promise is kept
-# the secret: layers and folds
-assert [2**n for n in range(5)] == [1, 2, 4, 8, 16] and all(2**n >= n+1 for n in range(2000))
-assert all(2*(n+1) == (n+2)+n >= n+2 for n in range(2000))
-# puzzles
-assert burns([0], 2) == [0, 2, 4, 6, 8, 10] and burns([0, 1], 2) == list(range(12))
-assert all(burns([k], 2) != list(range(12)) for k in range(12))
-assert not any(n == n+1 for n in range(100))
-assert [n for n in range(200) if 2**n > 2*n] == [0, *range(3, 200)] and [(2**n, 2*n) for n in range(4)] == [(1, 0), (2, 2), (4, 4), (8, 6)]
-assert all((2*n+2*n >= 2*n+2) == (n >= 1) for n in range(100))
-# the play
-assert burns([0]) == list(range(12)) and burns([0], broken=[6]) == list(range(7)) and burns([4]) == list(range(4, 12))
-# the card
-assert 1838 < 1887 < 1905
+def prime(n):
+    return n > 1 and all(n % d for d in range(2, int(n ** .5) + 1))
+
+
+def burning(lit, broken, size=60):
+    """The lamps that burn in the end: lit by hand, or by the arm of the lamp before."""
+    on = set()
+    for n in range(size):
+        if n in lit or (n - 1 in on and n - 1 not in broken):
+            on.add(n)
+    return on
+
+
+if __name__ == '__main__':
+    assert NIGHT == 360
+    assert 5000 * ARM == 15000 and 10 < 15000 / 60 / 24 < 11
+    assert [euler(n) for n in (0, 1, 2, 10, 39, 40)] == [41, 43, 47, 151, 1601, 1681] and 1681 == 41 * 41
+    assert all(prime(euler(n)) for n in range(40)) and not prime(euler(40)) and len(range(40)) == 40
+    everything = set(range(60))
+    assert burning(set(), set()) == set()
+    assert burning({0}, {CAT}) == set(range(CAT + 1))
+    assert burning({0}, set()) == everything
+    assert burning({5}, set()) == everything - set(range(5))
+    assert [2 ** n for n in range(5)] == [1, 2, 4, 8, 16]
+    for n in range(300):
+        assert 2 ** n >= n + 1 and 3 ** n >= 2 * n + 1
+        assert (2 ** n > 2 * n) == (n == 0 or n >= START)
+        assert 2 * (n + 1) == (n + 2) + n and 3 * (2 * n + 1) == (2 * n + 3) + 4 * n
+        if n >= 1:
+            assert 4 * n >= 2 * (n + 1)
+    print('ok')

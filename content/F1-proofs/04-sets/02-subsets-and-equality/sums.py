@@ -1,40 +1,29 @@
-"""Every number and every claim of F1 4.2 that a reader can check."""
-S = lambda *a: frozenset(a)
-EMPTY = S()
-tin = S('teaspoon', 'thimble', 'blue button'); clocks = S(*(f'clock {i}' for i in range(6)))
+"""The chest of F1 4.2, the multiples of 6, the empty box, and two sets that are almost equal."""
+from fractions import Fraction as F
 
-# Monday evening: the big box has six clocks, the empty box and the tin. It says no when one asks for the spoon.
-big = clocks | {EMPTY, tin}
-assert len(big) == 8 and 'teaspoon' not in big and tin in big and 'teaspoon' in tin
-# Put in: one thing more. Poured out: three things more, and then the tin is not in it.
-before = clocks | {EMPTY}
-assert len(before | {tin}) == len(before)+1 and len(before | tin) == len(before)+3
-assert tin <= before | tin and tin not in before | tin and not tin <= before | {tin}
-# Alice's cigar box: five marbles and a whistle are six lines.
-assert len([*'mmmmm', 'w']) == 6
+TIN = frozenset({'button', 'needle'})
+SHUT = frozenset({'clock', 'lamp', TIN})
+POURED = frozenset({'clock', 'lamp'}) | TIN
+TABLE = [('button' in SHUT, 'button' in POURED), (TIN in SHUT, TIN in POURED), (TIN <= SHUT, TIN <= POURED)]
+SIXES = {n for n in range(-12, 25) if n % 6 == 0}
+EVEN = {n for n in range(-12, 25) if n % 2 == 0}
 
-# The empty box is a part of every box, and it lies only in the one with the clocks.
-flutes = S(*(f'flute {i}' for i in range(7)))
-assert EMPTY <= big and EMPTY in big and EMPTY <= flutes and EMPTY not in flutes and EMPTY <= EMPTY and big | EMPTY == big
-# As it was: there, but not back.
-packed = S('teaspoon', 'thimble')
-assert packed <= tin and not tin <= packed and packed | {'blue button'} == tin
-
-# The mathematical secret.
-assert S(1, 2) <= S(1, 2, 3) and S(1, 2) in S(S(1, 2), 3) and len(S(S(1, 2), 3)) == 2 and 1 not in S(S(1, 2), 3)
-assert S(1) in S(1, S(1)) and S(1) <= S(1, S(1))
-A, B = {n for n in range(-600, 601) if n % 6 == 0}, {n for n in range(-600, 601) if n % 2 == 0 and n % 3 == 0}
-assert A == B and all(3*m % 2 == 1 for m in range(-99, 100, 2))
-
-# The puzzles.
-A = S(1, 2, 3)
-assert [2 in A, S(2) in A, S(2) <= A, EMPTY <= A, EMPTY in A] == [True, False, True, True, False]
-assert len(S(EMPTY)) == 1 == len(S(A))
-some = [S(*(i for i in range(3) if k >> i & 1)) for k in range(8)]
-assert all(a == b == c for a in some for b in some for c in some if a <= b <= c <= a)
-
-# The seven pairs of the play: (large box, small box, lies in it, is a part of it).
-d, k, c, s, b5 = 'duck key candle spoon 5'.split()
-PLAY = [(S(d, k, c), S(d, k), 0, 1), (S(c, S(d, k)), S(d, k), 1, 0), (S(d, k), S(d, s), 0, 0), (S(d, k), EMPTY, 0, 1),
-        (S(s, EMPTY), EMPTY, 1, 1), (S(b5, S(b5)), S(b5), 1, 1), (S(S(S(b5))), S(b5), 0, 0)]
-assert all((small in large, small <= large) == (bool(i), bool(p)) for large, small, i, p in PLAY)
+if __name__ == '__main__':
+    assert TABLE == [(False, True), (True, False), (False, True)]
+    assert len(SHUT) == 3 and len(POURED) == 4 and 'button' in TIN
+    box = {1, frozenset({1})}
+    assert len(box) == 2 and frozenset({1}) in box and frozenset({1}) <= box
+    assert all(6 * k == 2 * (3 * k) for k in range(-1000, 1001))
+    assert SIXES < EVEN and 4 in EVEN - SIXES and all(6 * k != 4 for k in range(-9, 9))
+    assert SIXES == {-12, -6, 0, 6, 12, 18, 24} and -18 % 6 == 0 == 600 % 6
+    grey = frozenset()
+    assert all(grey <= box for box in (TIN, SHUT, POURED, grey)) and grey not in SHUT
+    # the numbers with a square below 4 are those between -2 and 2, tested on quarters
+    quarters = [F(k, 4) for k in range(-40, 41)]
+    low, near, wide = ({x for x in quarters if t(x)} for t in (lambda x: x * x < 4, lambda x: -2 < x < 2, lambda x: -3 < x < 3))
+    assert low == near and low < wide and F(5, 2) in wide - low and 2.5 ** 2 == 6.25
+    # the questions at the end
+    b = {1, frozenset({2})}
+    assert grey <= b and grey not in b and frozenset({2}) in b and not frozenset({2}) <= b
+    assert all(4 * k == 2 * (2 * k) for k in range(-99, 99)) and all(4 * k != 2 for k in range(-9, 9))
+    assert set('ab') == set('bab')

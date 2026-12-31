@@ -1,257 +1,160 @@
 ---
 title: Phân số không thể ở lại
+form: 2
+quote: "Đo hai lần. Cưa một lần. Rồi đi mua thanh khác."
+by: "Khắc nung trên cán cưa của bác Ponver"
 ---
 
-::: sofar
-**Chuyện đã qua.** Ông Ponver bắc một cây cầu qua cái vực mà ở đó tấm ván chỉ đứng vững khi nằm trên một lý do. Tối thứ Bảy gió đến. Từ hôm thứ Tư, đường ray đã nằm trên cây kim, ngọn tháp đá ở giữa vực, vì Alice đã chứng tỏ, đi từ bờ bên kia, rằng cái sàn vuông có một số hàng chẵn. *Nếu $n$ nhân $n$ là chẵn thì $n$ là chẵn.* Nhưng mặt cầu lắc lư. Con mèo ngồi xuống là nó nghiêng. Nó cần một thanh chống từ góc này sang góc kia, và ông Ponver có một cái cưa mà trên sống cưa có những con số.
+Đến trưa thì mùn cưa quanh cái khung đã dày đến nỗi phải đào con mèo lên. Khung là một hình vuông cạnh $1$ mét, cần một thanh dầm nối từ góc này sang góc đối diện. Oliver cưa, hết phân số này đến phân số khác.
+
+Bác Ponver nói được độ dài ấy phải có tính chất gì, dù không nói được nó bằng bao nhiêu. Đặt bốn khung như thế cạnh nhau như ở Hình 1, sao cho bốn thanh dầm quây thành một vòng. Bốn thanh dài bằng nhau, và ở mỗi góc có hai nửa góc vuông ghép lại. Thế là các thanh dầm quây thành một hình vuông riêng. Hình ấy gồm bốn nửa khung, diện tích là $4\cdot\tfrac12=2$ mét vuông, và thanh dầm là cạnh của nó. Vậy bình phương độ dài thanh dầm bằng $2$.
+
+![Hình 1. Bốn khung, bốn thanh dầm. Hình vuông quây bằng các thanh dầm gồm bốn nửa khung, nên diện tích là 2.](figs/01-vi.svg)
+
+Nếu độ dài là một phân số $\tfrac pq$ thì $p^2$ phải bằng $2q^2$. Điều này thử được mà không tốn gỗ, và Alice ghi những lần thử tốt nhất lên bảng.
+
+| Phân số $\tfrac pq$ | $p^2$ | $2q^2$ | Hiệu |
+|---|---:|---:|---:|
+| $\tfrac{7}{5}$ | 49 | 50 | $-1$ |
+| $\tfrac{17}{12}$ | 289 | 288 | $1$ |
+| $\tfrac{41}{29}$ | 1681 | 1682 | $-1$ |
+| $\tfrac{99}{70}$ | 9801 | 9800 | $1$ |
+
+Lần nào cũng chỉ lệch một! Thiếu, thừa, thiếu, thừa. Gần đích đến thế thì ai nỡ dừng. Oliver tin chắc phân số đúng đang nằm đợi trong đống gỗ, chỉ sâu hơn một chút. Nhưng phân số thì nhiều vô hạn, và cưa cả đời cũng chưa ngó hết sau lưng từng cái. Làm sao có ngày biết chắc rằng *không cái nào* vừa?
+
+![Hình 2. Những lần thử nhìn qua kính lúp. Chúng tiến lại gần từ cả hai phía, và không cái nào chạm đúng vạch.](figs/02-vi.svg)
+
+## Làm sao tiễn một vị khách?
+
+Giáo sư Abel biết một cách không cần đến cưa. Ông học được cách ấy ngay bên bàn ăn nhà mình, vào buổi tối có người bước vào và tự xưng là số tự nhiên lớn nhất.
+
+Có thể cãi nhau với vị khách như vậy hàng giờ. Cũng có thể cư xử lịch sự. Mời ngài ngồi. Ngài là số tự nhiên lớn nhất, được, chúng tôi xin coi đó là điều đã cho, và xin gọi ngài là $N$. Vậy thì không có số tự nhiên nào lớn hơn $N$. Nhưng xin phép cộng thêm $1$ vào ngài, vì số tự nhiên nào cũng cộng thêm $1$ được. Thế là có $N+1$, và số ấy lớn hơn $N$. Chẳng ai cãi vị khách câu nào. Người ta chỉ mời khách giữ đúng lời mình đã nói, mà khách không giữ nổi.
+
+::: {.verse}
+**Số lớn nhất**
+
+| Có một số vào nhà,
+| Ngồi xuống, uống chén trà.
+| "Ta là số lớn nhất,
+| Chẳng ai hơn được ta."
+|
+| "Thế ngài cộng thêm một?"
+| Khách ngẫm nghĩ hồi lâu,
+| Đội mũ lên, đứng dậy,
+| Rồi đi chẳng ngoái đầu.
 :::
 
-Một cái khung đóng bằng bốn tấm ván chỉ là hình vuông chừng nào chưa ai dựa vào. Alice dựa vào. Nó nằm bẹp xuống.
+Đó là **chứng minh phản chứng**. Muốn chứng tỏ một điều không đúng, hãy mời nó vào. Coi như nó đúng, rồi dựng tiếp lên trên bằng những bước đúng luật như mọi khi, cho đến lúc gặp một điều vô lý, còn gọi là **mâu thuẫn**. Khi ấy khách phải ra về.
 
-"Từ góc này sang góc kia," ông Ponver nói và kéo nó dậy. "Thế là đứng. Mỗi cạnh một sào. Thanh chống dài mấy sào?"
+Vì sao làm thế không phải là ăn gian? Trông thì giống mẹo, vì ta bắt đầu bằng một điều mà chính ta không tin. Nhưng hãy nhớ một quy tắc của logic hứa điều gì. Từ những câu đúng, các bước đúng luật chỉ dẫn đến những câu đúng. Nếu các bước đúng luật dẫn đến một câu sai thì lúc đầu phải có gì đó không đúng. Đá và các bước thì xưa nay ta vẫn tin. Chỉ có vị khách là mới đến, nên khách phải ra về.
 
-"Không đo được ạ?" Oliver hỏi.
+![Hình 3. Bước đúng luật thì đưa cái đúng lên cao. Nếu trên đỉnh là điều vô lý thì thứ mới đặt ở dưới cùng đã sai.](figs/03-vi.svg)
 
-"Khỏi đo. Bảo cho cái cưa biết là được." Ông gác cái cưa lên hai cái mễ. Đó là một cái cưa cũ, sống bằng đồng, và trên miếng đồng có hai bánh xe nhỏ, cái này trên cái kia. "Bánh dưới để chỉnh một sào chia làm mấy phần. Bánh trên để chỉnh lấy mấy phần. Trên ba dưới hai là ba phần hai. Rồi nó cưa. Dài bao nhiêu nó cũng cưa được." Ông lấy ngón cái vuốt miếng đồng. "Độ dài nào cũng có con số của nó trên cái cưa này. Cưa của bà bác để lại đấy."
+## Một vị khách nhỏ trước đã
 
-"Thế nếu không biết con số ấy thì sao ạ?"
+Mọi người thử với một vị khách nhỏ, tự xưng là số vừa chẵn vừa lẻ. Theo định nghĩa ở 3.2, khách là $n=2k$, mà cũng là $n=2j+1$, với $k$ và $j$ là số nguyên. Khi đó $2k=2j+1$, nên $2k-2j=1$, nên $k-j=\tfrac12$. Nhưng hiệu của hai số nguyên là số nguyên, còn $\tfrac12$ thì không. Vô lý! Vậy **không có số nguyên nào vừa chẵn vừa lẻ**. Bác Ponver khắc nung câu ấy vào một tấm ván nhỏ rồi bỏ túi, vì biết đâu có lúc cần.
 
-"Thì tìm," ông Ponver nói. "Nó có ở đấy."
+## Vị khách có hai tầng
 
-## Lúc nào cũng sai một
+Rồi Oliver bỏ cưa xuống, và mọi người kê ghế mời phân số. Khách không nhất thiết phải là $\tfrac75$ hay một phân số nào gọi tên được. Khách là phân số bất kỳ mà người ta bảo rằng bình phương bằng $2$. Ta gọi khách là $\tfrac pq$, trong đó $p$ và $q$ là hai số nguyên dương. Tầng trên là tử số $p$, tầng dưới là mẫu số $q$.
 
-Oliver thích cái cưa ngay. Đó là một cái máy bảo gì làm nấy, chỉ cần biết phải bảo gì.
+Có một điều được phép đòi hỏi ở vị khách này. Phân số nào cũng rút gọn được, $\tfrac{42}{30}=\tfrac{21}{15}=\tfrac75$, cho đến khi tử số và mẫu số không còn ước chung nào ngoài $1$. Việc rút gọn phải có lúc dừng, vì mỗi bước hai số đều nhỏ đi mà không thể xuống dưới $1$. Giá trị thì vẫn như cũ. Vì thế ta mời khách vào ở dạng **phân số tối giản**. Đặc biệt, $p$ và $q$ *không cùng chẵn*, nếu không thì còn rút gọn cho $2$ được nữa.
 
-Cậu vẽ xuống đất bốn cái mặt cầu, hai cái trên hai cái dưới, và trong mỗi cái cậu vẽ thanh chống. Bốn thanh chống làm thành một hình vuông đứng trên một góc. "Em nhìn này," cậu nói với Alice. "Mặt cầu nào cũng bị chia đôi. Bên trong có bốn nửa. Vậy hình vuông dựng trên thanh chống to bằng *hai* mặt cầu."
+Nào, mời ngài ngồi, và xin ngài kể đôi điều về mình.
 
-"Thế thì phải là một số mà nhân với chính nó thì ra hai," Alice nói.
+| Bước | Suy ra điều gì | Nằm trên |
+|---:|---|---|
+| 1 | $p$ và $q$ không cùng chẵn | phân số tối giản |
+| 2 | $p^2=2q^2$, vậy $p^2$ chẵn | bình phương của khách bằng $2$ |
+| 3 | $p$ chẵn, vậy $p=2k$ | bước 2 và định lý ở 3.3 |
+| 4 | $p^2=2k\cdot2k=4k^2$, nên $4k^2=2q^2$, vậy $q^2=2k^2$ chẵn | bước 2 và bước 3 |
+| 5 | $q$ chẵn | bước 4 và định lý ở 3.3 |
+| 6 | $p$ và $q$ cùng chẵn | bước 3 và bước 5 |
 
-"Có thế thôi," Oliver nói và vặn hai bánh xe.
+Bạn đọc bước 6 rồi đọc lại bước 1. Lúc vào khách nói rằng hai tầng của mình không cùng chẵn, vậy mà giờ chính khách lại kể rằng chúng cùng chẵn. Không thể cả hai. Khách cầm lấy mũ. **Không có phân số nào mà bình phương bằng $2$.**
 
-![Hình 1. Bốn mặt cầu, mặt cầu nào cũng có thanh chống. Hình vuông ở giữa gồm bốn nửa, nên nó to bằng hai mặt cầu.](figs/1-two.svg)
+![Hình 4. Từ vị khách có hai con đường đi ra, và chúng gặp nhau ở một điều vô lý.](figs/04-vi.svg)
 
-Cậu bắt đầu với $\frac32$. Cái cưa ngân lên, và thanh chống rơi ra. Dài quá. Cậu đặt nó vào khung, và ở góc thò ra một mẩu, rộng bằng bốn ngón tay.
+Oliver nhẩm đếm. Mới xong một phân số, cậu nói, vậy còn lại bao nhiêu? Không còn cái nào. Hãy tìm xem chỗ nào ta đã dùng đến việc khách là phân số *nào*. Không có chỗ nào cả. Bất cứ phân số nào đến gõ cửa và nói "bình phương của tôi bằng $2$" thì sáu bước này đều đang đợi sẵn. Tấm bảng chỉ loại được bốn phân số, còn cái ghế loại được tất cả, kể cả những phân số dài một triệu chữ số.
 
-"Ba nhân ba là chín," Alice đếm, "mà đáng lẽ phải bằng hai lần hai nhân hai, tức là tám. Thừa một."
+## Thế còn căn bậc hai của 4?
 
-Rồi đến $\frac75$. Thanh này ngắn quá, kêu lạch cạch. $7\cdot 7=49$, còn hai lần $5\cdot 5$ là $50$. Thiếu một.
+Oliver khoái chí, muốn tiễn thêm khách nữa. Cậu lấy căn bậc hai của $4$ và chỉ thay mỗi con số.
 
-Đến mười một giờ, Oliver nhận ra một điều. Cậu không phải đoán nữa. Lấy phân số vừa rồi, cộng số trên với số dưới thì được số dưới mới. Cộng thêm số dưới cũ một lần nữa thì được số trên mới. $7+5=12$. $12+5=17$. Cậu chỉnh $\frac{17}{12}$. Vẫn dài quá, nhưng chỉ còn dài hơn bằng bề dày một cái bánh quy mỏng.
+> Cho $\tfrac pq$ là phân số tối giản có bình phương bằng $4$. Khi đó $p^2=4q^2$, vậy $p^2$ chẵn, vậy $p$ chẵn, và $p=2k$. Khi đó $4k^2=4q^2$, vậy $q^2=k^2$. Vậy $q$ cũng chẵn. Vô lý! Vậy căn bậc hai của $4$ không phải là phân số.
 
-"$289$," Alice nói. "Với $288$."
+Trước khi đọc tiếp, bạn hãy tìm tấm ván không nằm trên cái gì. Chắc chắn có chỗ sai, vì $\tfrac21$ là một phân số, và bình phương của nó bằng $4$.
 
-"Một," Oliver nói.
+Mấy câu đầu đều vững. Ở bước 4 lần trước ta có $q^2=2k^2$, và chính số $2$ trong đó làm cho $q^2$ chẵn. Lần này là $q^2=k^2$, câu ấy chỉ nói rằng $q$ và $k$ bằng nhau. Nhìn vào đó không ai biết được $q$ có chẵn hay không. Câu "vậy $q$ cũng chẵn" là câu chép lại, bên dưới chẳng có gì đỡ. Với $\tfrac21$ thì $q$ là $1$, lẻ đến không thể lẻ hơn. Một chứng minh càng đáng giá khi ta biết nó sẽ dừng ở chỗ nào nếu thay con số khác vào.
 
-Cậu chỉnh $\frac{41}{29}$. Đích thân ông Ponver cúi xuống cái góc, một mắt nhắm. Ông giật một sợi râu và luồn vào khe. Nó lọt.
+![Hình 5. Cùng những bước ấy cho số 2 và cho số 4, đọc từ dưới lên. Với số 4 có một tấm ván không nằm trên cái gì.](figs/05-vi.svg)
 
-"$41$ nhân $41$ là $1681$," Alice nói. Cô ngồi giữa những thanh chống như con chim trong tổ. "Còn cái kia là $1682$."
+## Khi nào thì kê ghế?
 
-"Lúc nào cũng *một*!" Oliver kêu lên. "Cứ như có người hễ anh vào phòng là người ta đi ra!"
+Cách mời khách hợp với những điều cần chứng minh thuộc loại "*không có*", "không bao giờ", hay "không có chỗ kết thúc". Trong một điều như vậy chẳng có gì để mà dựng. Nhưng hễ mời điều ngược lại vào nhà thì ta có thứ để đem ra tính.
 
-| Oliver chỉnh | số trên nhân chính nó | hai lần số dưới nhân chính nó | sai |
-| --- | --- | --- | --- |
-| $\frac{3}{2}$ | 9 | 8 | thừa một |
-| $\frac{7}{5}$ | 49 | 50 | thiếu một |
-| $\frac{17}{12}$ | 289 | 288 | thừa một |
-| $\frac{41}{29}$ | 1681 | 1682 | thiếu một |
+Ở 3.3, ta chỉ xuất phát từ "không Q" và phải đi đến "không P". Còn ở đây, ta dùng cả P lẫn "không Q", và gặp mâu thuẫn *nào* cũng được. Ta có nhiều thứ để dùng hơn, nhưng không biết trước sẽ gặp mâu thuẫn ở chỗ nào.
 
-"Khe gần như hết rồi," giáo sư nói. "Có thể cho vào một chút keo."
+Sau lưng ghế có sơn một lời dặn. Nếu suốt buổi khách không nói câu nào thì chẳng cần mời khách. Đây là một chứng minh như thế. "Cho $n$ lẻ, và giả sử $n+1$ không chẵn. Vì $n=2k+1$ nên $n+1=2(k+1)$, mà số này chẵn. Vô lý!" Vị khách ở đây là câu "$n+1$ không chẵn", và chẳng ai dùng đến khách cả. Bỏ những lời về khách đi thì còn lại một chứng minh trực tiếp, vừa ngắn hơn vừa rõ hơn.
 
-Ông Ponver không nói gì. Ông lắp thanh chống cuối cùng vào rồi buông cái khung ra. Ở bất cứ xứ nào khác nó đã đứng. Ở đây nó kêu cót két, nghiêng đi, và trả lại thanh chống. Cái vực không biết chữ *gần như*.
+Còn cái khung thì sao? Hai góc vẫn ở đó, và đoạn đường giữa chúng vẫn có độ dài, dù có phân số nào vừa hay không. Bác Ponver đặt một thanh dầm dài lên khung, rạch một vạch ở mỗi góc, rồi cưa theo vạch. Độ dài ấy viết là $\sqrt2$, và được gọi là **số vô tỉ**, nghĩa là không viết được thành phân số.
 
-"Thế thì là con số tiếp theo," ông Ponver nói. "Nó có ở đấy. Vặn đi."
+## Con đường đã đi
 
-## Một vị khách ăn tối
+![Hình 6. Định lý nằm trên cái gì. Vị khách đứng ở dưới cùng, và chỉ có vị khách là thứ bỏ đi được.](figs/06-vi.svg)
 
-Đến tối họ vẫn còn ngồi đó. Bốn mươi thanh chống nằm trên cỏ. Trong toa cuối, cô Vernaxa đã dọn bàn, năm cái đĩa và một bát sữa.
+Cái khung không còn lung lay. Chiều tối, mọi người khiêng ghế vào nhà, và giáo sư Abel ghi cuộc viếng thăm vào sổ khách của ông:
 
-"Thế nhỡ *không có* con số nào thì sao?" Alice nói vào bát súp.
+::: {.verse}
+**Vị khách lịch sự**
 
-"Em làm sao biết được," Oliver nói. Mấy ngón tay cậu xanh lè vì đồng. "Muốn biết thì anh phải thử hết. Mà em biết là có bao nhiêu phân số rồi đấy. Đến lúc anh già, có râu như bác Ponver, đã thử hết đến một triệu, thì phân số tiếp theo vẫn có thể vừa."
+| Mời ngài cứ việc ngồi chơi,
+| Tử và mẫu số, xin mời kể ra.
+| "Tử tôi là chẵn thôi mà,
+| Mẫu tôi cũng chẵn." "Thật là lạ ghê!
+| Lúc vào tối giản, ngài thề,
+| Cả hai cùng chẵn?" Khách về lặng im.
+:::
 
-"Nói về người vắng mặt," cô Vernaxa nói, "là bất lịch sự." Cô lấy ra cái đĩa thứ sáu và đẩy một cái ghế vào bàn. "Bởi vì phải nói *với* người ta."
-
-Họ nhìn cái ghế trống.
-
-"Với ai ạ?" Oliver hỏi.
-
-"Với phân số nào vừa," cô Vernaxa nói. "Nó được mời."
-
-Trong toa cuối có một nội quy. Nó được lồng khung treo phía trên bàn, giữa bảng giờ tàu và bức tranh vẽ củ cà rốt. *Kính mời các phân số ngồi vào bàn ở dạng rút gọn. Không được cả hai cùng chẵn.* Chính cô Vernaxa viết ra nó, vì có lần $\frac64$ và $\frac32$ cùng đến, ăn hai suất, mà hóa ra chỉ là một.
-
-Oliver đứng dậy. Cậu đi vòng quanh bàn, ngồi xuống cái ghế trống và quàng khăn ăn vào cổ.
-
-"Chào cả nhà," cậu nói. "Tôi là phân số vừa đây."
-
-"Ồ," Alice nói. "Thế bạn tên là gì?"
-
-"Tôi không nói. Trên tôi là $p$, dưới tôi là $q$." Cậu ngồi thẳng lưng. "Tôi không cả hai cùng chẵn. Tôi đọc nội quy rồi."
-
-"Thế bạn làm được gì?"
-
-"Tôi vừa," Oliver nói. "Nhân tôi với chính tôi thì ra hai."
-
-Alice đặt thìa xuống. Cô viết bằng ngón tay lên khăn trải bàn. "Thế thì $p$ nhân $p$ của bạn gấp đôi $q$ nhân $q$. *Đúng* gấp đôi. Không thừa một."
-
-"Tất nhiên," vị khách nói, rất trang trọng. "Những người khác lúc nào cũng sai một. Tôi thì không bao giờ."
-
-"Vậy $p$ nhân $p$ là chẵn."
-
-"Phải."
-
-"Vậy $p$ là chẵn."
-
-"Nó nằm trên cái gì?" ông Ponver hỏi từ phía cửa sổ.
-
-"Trên hôm thứ Tư ạ," Alice nói.
-
-"Được, phía trên tôi chẵn," vị khách nói. "Tôi được phép chẵn. Nội quy ghi là không được *cả hai*. Vậy $p$ là hai lần cái gì đó. Hai lần $k$." Cậu lấy một miếng bánh mì.
-
-Đến đây bạn cũng có thể đặt thìa xuống. Vị khách đã nói rằng mình vừa. Phía trên nó chẵn, nên $p=2k$. Vậy nó phải nói gì về con số ở phía dưới của mình? Và từ chỗ bạn ngồi có nhìn thấy tờ nội quy trên tường không?
-
-"Vậy $p$ nhân $p$ là bốn lần $k$ nhân $k$," Alice nói chầm chậm. "Mà nó phải bằng hai lần $q$ nhân $q$. Lấy một nửa của cả hai bên thì..."
-
-"Thì $q$ nhân $q$ là hai lần $k$ nhân $k$," Oliver vừa nhai vừa nói. "Lại y như lúc nãy. Chỉ là tụt xuống một tầng." Cậu ngừng nhai.
-
-Không ai nói gì. Nghe được cả tiếng ngọn đèn cháy.
-
-"Vậy $q$ nhân $q$ là chẵn," Oliver nói. "Vậy *tôi* chẵn. Cả phía dưới nữa." Cậu quay đầu nhìn tờ nội quy. Cậu đọc hai lần, dù nó ngắn. Rồi cậu tháo khăn ăn ra.
-
-"Bạn chia đôi mình đi," Alice nói. "Nhanh lên, trước khi cô Vernaxa thấy. Thế là bạn rút gọn thêm, mà bạn vẫn vừa."
-
-"Tôi nghĩ đến rồi. Nhưng rồi tôi lại ngồi đây, lại vừa, và bạn lại hỏi tôi đúng những câu ấy." Cậu đã đứng dậy. "Rồi tôi lại chẵn, cả trên lẫn dưới. Rồi tôi lại chia đôi. Mà tôi không chia đôi mãi được, tôi làm bằng số nguyên."
-
-Cậu đẩy cái ghế vào sát bàn, nhẹ nhàng, như người ta vẫn làm khi có ai vừa đi khỏi.
-
-"Nó đã *ở đây*," cậu nói. "Anh trả lời thay nó, và anh không nói dối câu nào. Anh chỉ nói là anh vừa. Mọi thứ còn lại đều từ đó mà ra. Thế mà nó không ở lại được."
-
-![Hình 2. Tối thứ Năm trong toa cuối. Vị khách vừa đọc nội quy lần thứ hai.](figs/2-supper.svg)
-
-"Nhưng đấy mới là một phân số thôi," cô Vernaxa nói.
-
-"Không ạ," Oliver nói. "Cháu có nói cháu là phân số *nào* đâu."
-
-Euclid được ăn bát súp của vị khách.
-
-## Nét bút chì
-
-Ông Ponver vẫn đứng bên cửa sổ. Ông ôm cái cưa trong tay như ôm một con vật.
-
-"Vậy là có một độ dài," mãi sau ông nói, "mà trên cái cưa này không có số cho nó."
-
-"Không có ạ," Oliver nói. "Cháu xin lỗi."
-
-"Nhưng thanh chống thì *có*. Từ góc này sang góc kia."
-
-"Vâng. Nó có thật. Nó chỉ không có phân số thôi ạ."
-
-Ông Ponver đặt cái cưa lên ghế dài và phủ một tấm vải lên. Rồi ông cầm đèn đi ra, và mọi người đi theo. Ông lấy một tấm ván chưa ai cưa. Ông đặt nó vắt qua khung, từ góc này sang góc kia, Alice và Oliver giữ cho khung ngay ngắn. Ông rút cây bút chì trong râu ra. Ông vạch một nét ở góc này, một nét ở góc kia.
-
-"Đấy," ông nói. Rồi ông lấy cái cưa tay cũ, cái không có con số nào, và cưa theo hai nét vạch.
-
-Vừa khít. Không lạch cạch, không thò ra chỗ nào. Euclid ngồi xuống mặt cầu mà chẳng có gì nhúc nhích. Nó hơi phật ý.
-
-"Nó dài bao nhiêu?" giáo sư hỏi.
-
-"Từ đây đến kia," ông Ponver nói.
-
-"Những số mà cái cưa cắt được," giáo sư nói, "gọi là **số hữu tỉ**. Độ dài thanh chống này là một **số vô tỉ**. Nó không phải là tỉ số của hai số nguyên nào cả, thế thôi." Ông ngửa bàn tay ra, vì vừa có một giọt nước rơi xuống. "Còn chuyện xảy ra ở bữa tối gọi là **chứng minh bằng phản chứng**. Ta để cho điều sai ngồi vào bàn, ta lịch sự với nó, và ta lắng nghe cho đến khi nó phải đi."
+Đoạn cầu tiếp theo phải lát $n$ hàng, và mỗi hàng có số ván nhiều hơn số hàng một tấm. Ván giao thành từng bó hai tấm. Bác Ponver không nói $n$ bằng bao nhiêu, vì bác quên hỏi. Nếu $n$ chẵn thì Alice biết phải làm gì. Nếu $n$ lẻ thì Oliver biết phải làm gì. Nhưng không ai biết $n$ là chẵn hay lẻ. Không biết mình đang ở trên đường nào thì có dựng cầu được không?
 
 ## Bí mật toán học
 
-Một số thực là **số hữu tỉ** nếu nó bằng $\frac pq$ với $p$ và $q$ là số nguyên, $q$ khác 0. Số hữu tỉ nào cũng viết được sao cho $p$ và $q$ không cùng chẵn: chừng nào cả hai còn chẵn thì chia đôi cả hai, và việc ấy phải có lúc hết.
+> **Chứng minh phản chứng.** Muốn chứng minh mệnh đề S, ta giả sử "không S". Đi tiếp bằng những bước được phép cho đến khi gặp mâu thuẫn, tức là một mệnh đề cùng với phủ định của chính nó. Khi đó "không S" sai, và S đúng.
+>
+> **Định lý.** Không có số hữu tỉ $r$ nào thỏa mãn $r^2=2$. Nói cách khác, $\sqrt2$ là số vô tỉ.
 
-**Không có số hữu tỉ nào mà bình phương bằng 2.** Giả sử có một số như thế. Ta viết nó là $\frac pq$, không cùng chẵn. Khi đó $\frac{p^2}{q^2}=2$, nên
+Cách đọc: **số hữu tỉ** là phân số $\tfrac pq$ của hai số nguyên, với $q\neq0$. Phân số âm có cùng bình phương với phân số dương tương ứng, còn $0$ thì có bình phương bằng $0$, nên chỉ mời khách dương là đủ. Chứng minh dùng định lý "nếu $n^2$ chẵn thì $n$ chẵn" hai lần, một lần cho $p$ và một lần cho $q$.
 
-$$p^2=2q^2.$$
+Có một điều lấy từ Chương 1: một mệnh đề thì hoặc đúng hoặc sai, không bao giờ cả hai. Vì thế khi "không S" sai thì S phải đúng.
 
-Vậy $p^2$ chẵn, và theo tấm ván hôm thứ Tư thì $p$ chẵn, $p=2k$. Thay vào, ta được $4k^2=2q^2$, tức là $q^2=2k^2$. Vậy $q^2$ chẵn, và cũng theo tấm ván ấy thì $q$ chẵn. Bây giờ cả hai cùng chẵn. Nhưng cả hai không cùng chẵn. Hai điều ấy không thể cùng đúng, vậy không có số nào như thế. Độ dài của thanh chống, ta gọi là $\sqrt2$.
+## Sổ tay của Alice
 
-Chuyện này khác hôm thứ Tư ở chỗ nào? Hôm thứ Tư, ngay từ đầu Alice đã biết mình muốn đến đâu: từ "không $Q$" đến "không $P$". Trong một chứng minh bằng phản chứng, ta giả sử cả điều cần chứng minh là sai, và không biết trước mình sẽ đến đâu. Gặp điều vô lý nào cũng được. Vì thế cách này giúp được với những câu nói rằng *không có cái nào*. Không phải đi hết một danh sách. Chỉ có một vị khách, và về vị khách ấy ta chỉ biết điều mà bất cứ ai trong số họ cũng sẽ phải nói.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Chứng minh phản chứng | Vị khách được hỏi chuyện lịch sự | Chứng tỏ rằng một thứ không tồn tại |
+| Vì sao không gian | Dưới đúng thì trên chỉ có thể đúng | Biết rằng lỗi tại khách, không tại đá |
+| Không vừa chẵn vừa lẻ | Vị khách nhỏ và số $\tfrac12$ | Đi từ "lẻ" sang "không chẵn" |
+| Phân số tối giản | Vị khách không rút gọn được nữa | Biết rằng $p$ và $q$ không cùng chẵn |
+| Số vô tỉ | Vết rạch mà không phân số nào rơi đúng vào | Gọi tên một độ dài không phải phân số |
+| Thử với số 4 | Tấm ván không nằm trên cái gì | Thấy chứng minh thật sự dựa vào câu nào |
 
-Có khi xong rất nhanh. *Không có số nguyên lớn nhất.* Giả sử có, và nó tên là $N$. Khi ấy $N+1$ cũng là số nguyên, và nó lớn hơn. Vậy $N$ đâu phải là số lớn nhất. Chào tạm biệt.
+## Thử nghĩ xem
 
-Còn một cách nữa để tiễn khách, và chỉ cần một tờ giấy. Lấy nửa hình vuông có hai cạnh ngắn $a$ và cạnh dài $c$. Gấp một cạnh ngắn cho nằm lên cạnh dài. Ở góc còn thừa ra một tam giác nhỏ, và nó có cùng hình dạng. Hai cạnh ngắn của nó là $c-a$, cạnh dài là $2a-c$. Nếu $a$ và $c$ là số nguyên thì các cạnh mới cũng là số nguyên, mà lại nhỏ hơn. Rồi lại gấp được nữa, và nữa, mà số nguyên dương thì không nhỏ đi mãi được.
+1. Phân số $\tfrac{99}{70}$ bước vào và nói rằng bình phương của mình bằng $2$. Đến bước nào trong sáu bước thì vị khách ấy phải ra về?
+2. Hãy chứng minh rằng không có phân số dương nhỏ nhất. Cứ mời một phân số như vậy vào xem sao.
+3. Số $1+\sqrt2$ có thể là phân số không?
 
-![Hình 3. Nếp gấp. Nếu a và c là số nguyên thì tam giác nhỏ ở góc cũng có các cạnh là số nguyên.](figs/3-fold.svg)
-
-Hãy thử với một phân số gần vừa. Từ $41$ và $29$, nếp gấp cho $17$ và $12$, rồi $7$ và $5$, rồi $3$ và $2$, rồi $1$ và $1$. Đó là cái bảng của Oliver, đọc ngược.
-
-Và một lời cảnh báo. "Giả sử trời không mưa. Tôi nhìn ra cửa sổ: trời mưa. Vô lý! Vậy trời mưa." Đúng đấy, nhưng ở đây ai làm việc? Chỉ có cái cửa sổ. Nếu bạn không hề dùng đến điều đã giả sử thì hãy bỏ nó đi, và bạn có một chứng minh trực tiếp.
-
-::: {.play #empty-chair}
-![](figs/play-still.svg)
-
-**Cái cưa và cái ghế.** Ở phần một, bạn vặn hai bánh xe của cái cưa. Chiếc kính lúp cho thấy cái góc của khung và nói nó phóng to bao nhiêu lần. Bạn đi được bao xa? Ở phần hai có bốn cái ghế quanh bàn, vì một phân số có thể lẻ hoặc chẵn ở trên, lẻ hoặc chẵn ở dưới. Hãy hỏi từng vị khách xem vì sao họ phải đi. Trên giấy thì một người đóng vai phân số và chỉ được nói những điều suy ra từ câu "tôi vừa".
+::: {.answers}
+**Lời giải.** 1. Ở bước 2. Bước ấy nói $p^2=2q^2$, nhưng $9801$ không bằng $9800$. Vị khách đã nói dối ngay ngoài cửa. 2. Giả sử $r$ là phân số dương nhỏ nhất. Khi đó $\tfrac r2$ cũng là phân số dương, mà lại nhỏ hơn $r$. Đó là một mâu thuẫn. 3. Không. Giả sử $1+\sqrt2=\tfrac pq$. Khi đó $\sqrt2=\tfrac pq-1=\tfrac{p-q}q$ cũng là phân số, mà ta vừa thấy điều đó không thể có.
 :::
 
-## Thử tại nhà: tờ giấy biết điều ấy
+## Ghi chú lịch sử
 
-Lấy hai tờ giấy A4. Gấp cạnh ngắn của tờ thứ nhất cho nằm lên cạnh dài, sao cho nếp gấp bắt đầu từ một góc. Nếp gấp ấy là thanh chống của một hình vuông. Bây giờ đặt cạnh dài của tờ thứ hai dọc theo nếp gấp. Khít, mắt thường không thấy lệch. Tờ A4 mang trong mình con số của thanh chống, và vì thế khi cắt đôi nó ta lại được đúng hình dạng cũ. Nếu nhà bạn dùng khổ giấy khác thì không khít đâu, và thế là bạn biết thêm một điều về giấy nhà mình.
+**Đường chéo trên đất sét.** Đại học Yale giữ một tấm đất sét nhỏ của xứ Babylon, mang số hiệu YBC 7289. Tấm ấy rộng khoảng $8$ xentimét, được viết trong khoảng từ năm 1800 đến năm 1600 trước Công nguyên. Trên đó có một hình vuông với hai đường chéo. Cạnh được ghi là $30$. Dọc theo đường chéo có số $1;24,51,10$, viết theo lối đếm hệ sáu mươi của người Babylon, tức là khoảng $1{,}41421296$. Giá trị đúng bắt đầu bằng $1{,}41421356$. Số ấy sát hơn hẳn mọi lần thử của Oliver, và nó vẫn là một phân số.
 
-## Câu đố
+*Nguồn: Bill Casselman, "YBC 7289", Đại học British Columbia.*
 
-1. Có người mời phân số mà nhân với chính nó thì ra **bốn**, và hỏi nó đúng những câu ấy. $p^2=4q^2$. Đến câu nào thì nó vẫn ngồi yên trên ghế?
-2. Hãy chứng tỏ bằng phản chứng: trong các phân số lớn hơn 0 không có phân số nhỏ nhất.
-3. Oliver luôn biến $\frac pq$ thành $\frac{p+2q}{p+q}$. Hãy chứng tỏ $(p+2q)^2-2(p+q)^2$ bằng $p^2-2q^2$ đổi dấu. Vì sao cậu sẽ sai một mãi mãi?
+**Ai chết đuối, và vì chuyện gì?** Người ta hay kể rằng Hippasus, một môn đệ của Pythagoras, bị dìm chết vì đã để lộ chuyện có những độ dài không phải là phân số. Các văn bản cổ thì nói ít hơn thế. Trong sách của Iamblichus, Hippasus chết ngoài biển vì đã công bố cách dựng khối mười hai mặt trong một quả cầu. Còn người để lộ chuyện số vô tỉ thì ở đó không được nêu tên. Theo một bản, người ấy bị đuổi đi và được đắp cho một nấm mộ, như thể đã chết. Theo một bản khác, người ấy chết đuối. Về sau hai câu chuyện mới nhập làm một.
 
-::: answers
-**1.** $p$ chẵn, $p=2k$. Khi đó $4k^2=4q^2$, nên $q^2=k^2$. Điều này chẳng nói gì về chẵn hay lẻ. Vị khách ở lại, và đó là $\frac21$. **2.** Giả sử có một phân số nhỏ nhất, gọi là $x$. Khi đó $\frac x2$ cũng là phân số, nó lớn hơn 0, và nó nhỏ hơn $x$. Vậy $x$ không phải là nhỏ nhất. **3.** Số thứ nhất là $p^2+4pq+4q^2$, số thứ hai là $2p^2+4pq+2q^2$, hiệu là $2q^2-p^2$. Ở $\frac32$ thì thừa một. Vậy lần sau thiếu một, rồi lại thừa một, cứ thế. Không bao giờ ra 0.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Một cây cầu không để ý chuyện thanh chống sai một sợi tóc, và người thợ nào cưa theo $\frac{41}{29}$ mét thì chỉ sai chưa đến nửa mi-li-mét. Với lại, chẳng độ dài nào đòi có phân số. Chính chúng ta muốn cho nó một phân số. Và nếu có một cái cưa hai bánh xe thật thì người ta sẽ chỉnh bánh dưới đến một nghìn rồi hài lòng. Cô Vernaxa quả quyết rằng cái đĩa thứ sáu đã được dùng. Trên đĩa có vụn bánh mì.
-
-## Trên bến tàu
-
-Đã khuya. Họ ngồi trên bậc toa tàu, quấn chăn. Sau lưng họ, mặt cầu đứng thẳng thớm như một cái ngăn kéo.
-
-::: verse
-| Tôi ngồi ghế trống thay ai,
-| hỏi gì đáp nấy, chẳng sai câu nào.
-| Toàn lời thật cả, lạ sao,
-| mà từng lời một tiễn chào tôi đi.
-:::
-
-"Anh hơi tiếc cho nó," Oliver nói. "Là phân số thì nó cũng dễ mến đấy chứ."
-
-"Nó là anh mà," Alice nói.
-
-"Thì thế." Cậu im một lúc. "Con số ấy cứ ở trong đầu anh mãi. $1681$. Bốn mươi mốt nhân bốn mươi mốt. Mà gặp lại nó lần nữa thì anh hét lên mất."
-
-Ở bờ bên kia, ngọn đèn đến đúng chỗ của nó. Tối nay nghe được tiếng vó ngựa, rồi tiếng bánh xe, rồi một tiếng thở dài. Có ai bên ấy đang đợi một cây cầu làm xong.
-
-"Còn một nhịp nữa," ông Ponver nói. "Từ đây sang kia. Mai." Ông nhìn xuống vực. Sương trong ấy dâng lên hạ xuống, chầm chậm, và vách đá cũng xích ra xích vào theo, chừng một gang tay. "Nó thở đấy," ông nói. "Đêm thì rộng, sáng thì hẹp. Chẳng bao giờ biết trước cần bao nhiêu tấm ván."
-
-![Hình 4. Đêm thứ Năm. Thanh chống đã vào chỗ, và không ai biết nó dài bao nhiêu.](figs/4-brace.svg)
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Người chết đuối**
-
-Người ta hay kể rằng Hippasus, một học trò của Pythagoras, tìm ra đường chéo không có phân số nào, và vì thế bị ném xuống biển. Sách cổ thì viết gì? Iamblichus viết rằng Hippasus chết đuối, nhưng vì đã tiết lộ cách dựng khối mười hai mặt. Còn về người đã kể cho thiên hạ nghe chuyện những độ dài vô tỉ thì ông biết hai dị bản, đều không nêu tên: một bản nói người ấy bị đuổi đi và được dựng cho một ngôi mộ, bản kia nói người ấy chết đuối. Những dòng ấy được viết sau đó nhiều thế kỷ. Không có tài liệu cổ nào nói Hippasus là người phát hiện. Ai đã tìm ra thì ta không biết.
-
-*Nguồn: mục "Pythagoreanism", Stanford Encyclopedia of Philosophy.*
-:::
-
-::: card
-**Đến mà xem · Thanh chống bằng đất sét**
-
-Tấm đất sét YBC 7289 hình tròn, rộng khoảng 8 xăng-ti-mét, nằm trong Bộ sưu tập Babylon của Đại học Yale. Nó được viết vào khoảng từ năm 1800 đến năm 1600 trước Công nguyên. Trên mặt đất sét có một hình vuông với hai đường chéo, và dọc đường chéo có một con số: 1; 24, 51, 10. Người Babylon đếm theo cơ số sáu mươi, và với chúng ta đó là khoảng 1,41421296. Giá trị đúng bắt đầu bằng 1,41421356. Cạnh hình vuông ghi số 30, và dưới đường chéo ghi 42; 25, 35. Sai số nhỏ hơn một phần triệu. Lấy thước mà đo thì không ai đo được chính xác đến thế.
-
-*Nguồn: Bill Casselman, "YBC 7289", University of British Columbia.*
-:::
-
-::: links
-**Truyện sau:** 3.5, *Ngã ba không có lối thứ ba*. Cái vực thở, không ai biết con số, mà ván thì vẫn phải xếp vừa hết thành cặp.
-
-**Quay lại:** 3.3, *Cây cầu bắc từ bờ bên kia*. Tấm ván Alice bắc từ trong giỏ hôm nay phải đỡ một người hai lần, một lần ở trên và một lần ở dưới.
-
-**Bưu thiếp từ ga S7** (Xưởng gạch lát): *"Oliver thân mến, bốn người thợ đã đo lối đi chéo qua sân gạch của chúng tôi. Mỗi người mang về một con số, không số nào giống số nào. Bây giờ chúng tôi bán nó theo mắt nhìn. Edmund & Sons, chi nhánh Gạch Lát."*
-
-**Trong Math3 Handbook:** F1, mục 3.4, định nghĩa `def:pf-rational`, định lý `thm:no-rational-square-two`, ví dụ `ex:pf-no-largest` và lời cảnh báo `pit:pf-hidden-direct`.
-:::
+*Nguồn: "Pythagoreanism", Stanford Encyclopedia of Philosophy.*
