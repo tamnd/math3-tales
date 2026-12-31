@@ -1,48 +1,28 @@
-"""The bell of F1 1.2: which states of the two lamps ring, and what cannot be said with one word."""
+"""The tables of tale 1.2, by all cases. The pictures import them. Run: uv run tools/tales.py figs F1/01-02"""
 from itertools import product
 
-ON = (False, True)
-STATES = list(product(ON, ON))          # (tea, cake)
+ROWS = [(True, False), (False, True), (True, True), (False, False)]  # Alice, the professor, Oliver, the cat
+AND = [p and q for p, q in ROWS]
+OR = [p or q for p, q in ROWS]
+CUPS = [(True, True), (True, False), (False, True), (False, False)]  # milk, lemon
+READINGS = {"not both": [not (m and z) for m, z in CUPS], "not milk": [(not m) and z for m, z in CUPS], "neither": [(not m) and (not z) for m, z in CUPS]}
 
 
-def rings(f): return tuple(bool(f(t, c)) for t, c in STATES)
+def rows(n):
+    return list(product((True, False), repeat=n))
 
 
-def both(a, b): return a and b
-def either(a, b): return a or b
-
-
-assert sum(rings(both)) == 1 and sum(rings(either)) == 3
-assert [s for s in STATES if not either(*s)] == [(False, False)]
-
-# Dovenn's list: a small not before each lamp or none, one of two words, the long not or none
-tunes = [rings(lambda t, c, a=a, b=b, w=w, n=n: w(t != a, c != b) != n) for a, b, w, n in product(ON, ON, (both, either), ON)]
-assert len(tunes) == 16 and len(set(tunes)) == 8 and {sum(t) for t in tunes} == {1, 3}
-assert all(tunes.count(t) == 2 for t in tunes)          # each one has a twin
-
-# one of them, but not both
-xor = rings(lambda t, c: (t or c) and not (t and c))
-assert xor == (False, True, True, False) and xor not in tunes
-assert xor == rings(lambda t, c: (t and not c) or (c and not t))
-assert len('Tea or cake, and not both tea and cake'.split()) == 3*len('Tea or cake'.split()) == 9
-assert len('Trà hoặc bánh, và không cả trà lẫn bánh'.split()) == 3*len('Trà hoặc bánh'.split()) == 9
-
-# the sign at the crossroads: silent in one state of four
-assert [(two, stuck) for two, stuck in STATES if not (two or stuck)] == [(False, False)]
-
-# puzzles: the garden, the dog, and three lamps
-assert sum(rings(lambda d, c: not (d and c))) == 3 and sum(rings(lambda d, c: not d and not c)) == 1
-assert all(d or not d for d in ON)
-three = list(product(ON, repeat=3))
-assert sum(any(s) for s in three) == 7 and sum(all(s) for s in three) == 1 and sum(sum(s) == 1 for s in three) == 3
-
-
-# one card "neither, nor" is enough, if it may be used more than once
-def nor(a, b): return not (a or b)
-
-
-assert rings(lambda t, c: nor(t, t)) == rings(lambda t, c: not t)
-assert rings(lambda t, c: nor(nor(t, c), nor(t, c))) == rings(either)
-assert rings(lambda t, c: nor(nor(t, t), nor(c, c))) == rings(both)
-# the postcard from the ball: 20 masks, 15 hats, 30 guests with one or the other
-assert 20+15-30 == 5
+if __name__ == "__main__":
+    assert AND == [False, False, True, False] and OR == [True, True, True, False]
+    assert sorted(ROWS) == sorted(rows(2)) == sorted(CUPS)
+    assert [len(rows(n)) for n in (1, 2, 3, 10)] == [2, 4, 8, 1024]
+    one = [(p or q) and not (p and q) for p, q in CUPS]
+    assert one == [False, True, True, False] and one == [p != q for p, q in CUPS]
+    assert READINGS == {"not both": [False, True, True, True], "not milk": [False, False, True, False], "neither": [False, False, False, True]}
+    assert 6 % 2 == 0 and 6 % 3 == 0 and 6 % 4 != 0
+    # "not greater" is "less or equal", and "not positive" is "negative or zero"
+    assert all((not a > b) == (a < b or a == b) for a in range(-20, 21) for b in range(-20, 21))
+    assert not 5 > 5 and not 5 < 5
+    # question 1: p is "6 is even", q is "6 is divisible by 4"
+    p, q = True, False
+    assert [p and q, p or q, not q, not (p and q), (not p) and (not q)] == [False, True, True, True, False]
