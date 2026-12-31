@@ -5,7 +5,7 @@ quote: "The hotel has no opinion about the weather. It has rules for people who 
 by: "Notice in the hall of Bodmur's hotel"
 ---
 
-In the hotel of Bodmur the kitchen cooks one dish each morning, and nobody knows which, not even the cook, who finds out when he lifts the lid. Guests who want to know more may write a forecast. A forecast is a list of dishes with a number beside each, and it hangs in the hall until breakfast has proved everybody wrong.
+In the hotel of Bodmur the kitchen cooks one dish each morning, and nobody knows which before the lid is lifted, not even the cook. Guests who want to know more may write a forecast. A forecast is a list of dishes with a number beside each, and it hangs in the hall until breakfast has proved everybody wrong.
 
 Oliver had slept badly from sheer hope. He had written down how likely each dish seemed to him, and he had asked himself about each one separately: porridge, certainly a half, pancakes, surely a half as well, eggs $0.4$, kippers $0.2$. Together this made $1.6$. He knew from the customs house that all that can happen weighs $1$. So he added a fifth line, *toast*, and gave it $-0.6$. Now the sum was right.
 
@@ -28,19 +28,19 @@ Bodmur took a lamp and led him to the wall. There hung a frame, and under the gl
 
 ## What the wall says
 
-The first sentence was short: no event has a chance below $0$. The second was no longer: all that can happen has together the chance $1$. The third one we shall need later, and we shall stop in front of it for a while.
+The first sentence was short: no event has a chance below $0$. The second was no longer: all that can happen has together the chance $1$. The third was the longest, and we leave it for later.
 
-The toast broke the first rule, so it had to go. Alice divided the four honest numbers by $1.6$, and then their sum was $1$ and none of them was below $0$. This is the last column. Is it the right forecast? The wall does not say. It only says that these numbers do not quarrel with each other.
+The toast broke the first rule, so it had to go. Alice divided the four honest numbers by $1.6$, and then their sum was $1$ and none of them was below $0$. This is the last column. Is it the right forecast? The wall does not say. It only says that these numbers fit together.
 
-At the next table sat three guests, and each had made a forecast in his own way. The first had counted the breakfasts of the last hundred mornings. The second had no reason to prefer any dish, and gave the same to each. The third simply said how sure she was, and she was prepared to wash up for it. They had argued all through the winter about what a chance *is*. The wall has no opinion about this. It asks the same three things of all of them, and whatever follows from the three rules is true at each end of the table.
+At the next table sat three guests, and each had made a forecast in his own way. The first had counted the breakfasts of the last hundred mornings. The second had no reason to prefer any dish, and gave the same to each. The third simply said how sure she was, and she was prepared to wash up for it. They had argued all through the winter about what a chance *is*. The wall does not decide this. All three have to keep the same three rules, and what follows from the rules is true for all three of them.
 
 ![Figure 2. The frame in the hall.](figs/02-en.svg)
 
 ## Two bells, sixteen questions
 
-A chance belongs to an event. But which sets may be events at all? Behind the desk Bodmur had a cabinet with small drawers, one for each question to which the hotel gives a number. In the first year he had put in a question whenever a guest asked one. That had led to scenes.
+A chance belongs to an event. But which sets may be events at all? One cannot give a number to one question alone, because it brings other questions along, and they want numbers too. Behind the desk Bodmur had a cabinet with small drawers, one for each question to which the hotel gives a number. In the first year he had put in a question whenever a guest asked one. That had led to scenes.
 
-For example, there are two bells in the hotel, one at the door and one in the kitchen. During the night each of them may ring or not. A guest asked how likely it was that the door bell rings, and Bodmur had a drawer for that. The guest asked how likely it was that it does *not* ring. There was no drawer. He who has a number for the one has to have one for the other, said the guest, and he was right, and he moved out.
+For example, there are two bells in the hotel, one at the door and one in the kitchen. During the night each of them may ring or not. A guest asked how likely it was that the door bell rings, and Bodmur had a drawer for that. The guest asked how likely it was that it does *not* ring. There was no drawer. If there is a number for the one, there has to be one for the other, said the guest. He was right, and he moved out.
 
 Since then the cabinet has three rules of its own. In it lies the sure event, everything that can happen. With each event its opposite lies in it too. And with each list of events, even an endless one, there lies in it the event that at least one of them happens.
 
@@ -48,7 +48,14 @@ How many drawers do two bells need? Oliver said two. Then he said four, because 
 
 ![Figure 3. What the two bells can do in one night. They cut all nights into four pieces.](figs/03-en.svg)
 
-There are four pieces: only the door bell, only the kitchen bell, both, none. Each of them must be in the cabinet. *Both ring* is the opposite of *at least one of them stays silent*, and that is an *or* of two opposites. In the same way one gets each of the other pieces. And as soon as the pieces are in it, all their unions are in it too. For each piece one may choose, take it or leave it, so there are $2\cdot2\cdot2\cdot2=16$ unions.
+There are four pieces: only the door bell, only the kitchen bell, both, none. Each of them must be in the cabinet. Alice took them one by one.
+
+- *None* is the opposite of *the door bell rings or the kitchen bell rings*.
+- *Both* is the opposite of *the door bell is silent or the kitchen bell is silent*.
+- *Only the door bell* is the opposite of *the door bell is silent or the kitchen bell rings*.
+- *Only the kitchen bell* is the opposite of *the kitchen bell is silent or the door bell rings*.
+
+Each line uses nothing but *or* and the opposite, and for these the cabinet has its rules. And as soon as the pieces are in it, all their unions are in it too. For each piece one may choose, take it or leave it, so there are $2\cdot2\cdot2\cdot2=16$ unions.
 
 | Pieces taken | How many questions | An example |
 |---|---:|---|
@@ -58,11 +65,11 @@ There are four pieces: only the door bell, only the kitchen bell, both, none. Ea
 | three | 4 | At least one bell rang |
 | all four | 1 | The night passed, one way or another |
 
-With sixteen it stops. The opposite of a union of pieces is the union of the other pieces, and two unions together are again a union. Whoever starts with these two questions never gets out of the sixteen drawers.
+The number stops at sixteen. The opposite of a union of pieces is the union of the other pieces, and two unions together are again a union.
 
-![Figure 4. The sixteen drawers. In each square the upper pieces are *only door* and *only kitchen*, the lower ones *both* and *none*. Taken pieces are blue.](figs/04-en.svg)
+![Figure 4. The sixteen drawers. The key at the top says which piece is where. Taken pieces are blue.](figs/04-en.svg)
 
-Such a cabinet is called a **σ-algebra**. The σ is a Greek s, read "sigma", and it stands for the sum, an old word for *or*. A set that lies in the cabinet is an **event**. A set that does not lie in it may be interesting, but it gets no number. On the thirty-six cells of the dice we could put all sets into the cabinet, and with any list of outcomes we can do that. With the evenings of the porter or the points of a tray one has to be more careful. Why, we shall see at the end of the chapter, in a round corridor.
+Such a cabinet is called a **σ-algebra**. The σ is a Greek s, read *sigma*. It is the first letter of *sum*, because people used to say the sum of two sets when they meant *this one or that one*. A set that lies in the cabinet is an **event**. A set that does not lie in it may be interesting, but it gets no number. On the thirty-six cells of the dice we could put all sets into the cabinet, and with any list of outcomes we can do that. With the evenings of the porter or the points of a tray one has to be more careful. Why, we shall see at the end of the chapter, in a round corridor.
 
 ## The long rule
 
@@ -76,7 +83,7 @@ This works, and for a pretty reason. Let $c$ be the chance of the impossible eve
 
 $$c=c+c+c+\cdots .$$
 
-If $c$ were above $0$, the sum on the right would grow beyond every number. So $c=0$. The filled lines cost nothing, and the long rule gives the short one: for porridge and eggs one may simply add.
+By the first rule $c$ is not below $0$. If $c$ were above $0$, the sum on the right would grow beyond every number. So $c=0$. The filled lines add nothing, and the long rule gives the short one: for porridge and eggs one may simply add.
 
 Oliver wanted to know if it goes the other way as well. If the short rule is right for any two events, one can use it again and again. Isn't the long one then a waste of glass?
 
@@ -92,23 +99,25 @@ A retired judge lived in room $3$. He had lost a slipper. The rooms of the hotel
 | any room at all | 1 |
 | a room with an even number | no verdict |
 
-Oliver tested him. Never below $0$, all together $1$: two rules are kept. The short rule? If two finite sets are put together, a finite set comes out, and $0+0=0$. If only finitely many rooms are missing from a set, then a disjoint one lies among the missing rooms and is finite, and $1+0=1$. Two sets of the second kind always have a room in common, so they need not be added. The judge passed the test with any two sets, and so with a hundred too.
+Oliver tested him. No verdict is below $0$, and all rooms together have $1$. So the first two rules are kept. And the short rule? If two finite sets are put together, a finite set comes out, and $0+0=0$. Now take a set from which only finitely many rooms are missing. A second set that has no room in common with it must lie among the missing rooms. So the second set is finite, and $1+0=1$. Two sets that both lack only finitely many rooms are never disjoint: if one goes far enough along the corridor, one is past all the missing rooms, and each room there lies in both. The judge passed the test with any two sets, and so with a hundred too.
 
 Then Alice went through the rooms one by one. The slipper is in room $1$ with the chance $0$, in room $2$ with $0$, in room $3$ with $0$. These events exclude each other, and together they are the whole hotel. By the third rule the whole hotel has the chance $0+0+0+\cdots=0$. But the judge had said $1$.
 
 ![Figure 5. Every single verdict is 0, and the verdict about the whole is 1.](figs/05-en.svg)
 
-So a person can obey the short rule all his life and still break the long one. It does not follow, and therefore it has to hang on the wall. His cabinet had a gap as well. He had a verdict about room $2$, about room $4$, about each even room, and none about all the even rooms together.
+So one can obey the short rule everywhere and still break the long one.
 
-He took it well. He put the slipper question back on his bedside table and remarked that the third rule must have been written by somebody with two slippers.
+Oliver had an objection. The cabinet of the judge was not in order. It had a verdict about room $2$, about room $4$, about each even room, and none about all the even rooms together. Perhaps the long rule would follow if his cabinet were full? It would not. One can fill it with a verdict for every set of rooms and still keep the short rule and the $0$ for each single room. But this takes far more work, and nobody can write those verdicts down one by one. We take it on trust here. Nothing later in the chapter needs it.
+
+The judge took it well. He asked for a candle and began to look, in room $1$.
 
 ::: {.verse}
 **Under the Glass**
 
-| Rule one: a chance is never less
-|     Than nothing. Don't discuss.
-| Rule two: all things that may occur
-|     Make one for all of us.
+| Rule one: no number under nought,
+|     Not even for the toast.
+| Rule two: the things that may occur
+|     Make one, and that's the most.
 |
 | Rule three goes on beyond the frame,
 |     It has no final line:
@@ -116,9 +125,9 @@ He took it well. He put the slipper question back on his bedside table and remar
 |     Their sum will do just fine.
 |
 | The wall won't tell you what to think
-|     Of kippers, toast or rain.
+|     Of kippers, toast or eggs.
 | It only asks that what you wrote
-|     Will not fall out again.
+|     Can stand on its own legs.
 :::
 
 ## The road so far
@@ -157,11 +166,11 @@ How to read the signs: $\mathcal F$ is a curly F, and it is the cabinet. Its mem
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
-| Not below 0, together 1 | Toast with −0.6 | Find the forecast that quarrels with itself |
+| Not below 0, together 1 | Toast with −0.6 | Find a forecast that cannot be right |
 | σ-algebra | A cabinet that keeps the opposite and every *or* | Know which sets get a number |
 | Pieces | Two bells, four pieces, sixteen drawers | List all questions that follow from a few |
 | Countable additivity | The longest sentence under the glass | Add an endless list of events |
-| It does not follow from two | The judge with one slipper | See why the third rule is there |
+| It does not follow from two | The judge and his slipper | See why the third rule is there |
 
 ## Think about it
 

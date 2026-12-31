@@ -9,7 +9,7 @@ TEXT = {
         dishes=['porridge', 'pancakes', 'eggs', 'kippers', 'toast'], sums='eggs or toast: 0.4 − 0.6 = −0.2',
         frame=[['No event has a chance below 0.'], ['All that can happen has together the chance 1.'],
                ['If events are disjoint in pairs and stand in an endless list,', 'then the chance that one of them happens', 'is the endless sum of their chances.']],
-        door='the door bell rings', kitchen='the kitchen bell rings', pieces=['only the door', 'both', 'only the kitchen', 'none'], all_='all nights',
+        door='the door bell rings', kitchen='the kitchen bell rings', pieces=['only the door', 'both', 'only the kitchen', 'none'], key=['only the door', 'only the kitchen', 'both', 'none'], all_='all nights',
         rows=['no piece', 'one piece', 'two pieces', 'three pieces', 'all four'],
         room='room {}', whole='the whole hotel', long='by the long rule: 0 + 0 + 0 + ... = 0', judge='the verdict of the judge: 1',
         road=[('Outcomes', 'what can happen'), ('Events', 'a cabinet of questions'), ('Numbers', 'one for each event'), ('Three rules', 'they keep the peace'), ('Probability space', 'all of it together')],
@@ -20,14 +20,14 @@ TEXT = {
                 'A row of doors with the verdict 0 on each of them, and under it the whole hotel: the long rule says 0, the judge says 1',
                 'Five steps: outcomes, events, numbers, three rules, probability space']),
     'vi': dict(
-        dishes=['cháo', 'bánh kếp', 'trứng', 'cá hun khói', 'bánh mì'], sums='trứng hoặc bánh mì: 0,4 − 0,6 = −0,2',
+        dishes=['cháo yến mạch', 'bánh kếp', 'trứng', 'cá hun khói', 'bánh mì nướng'], sums='trứng hoặc bánh mì nướng: 0,4 − 0,6 = −0,2',
         frame=[['Không biến cố nào có xác suất dưới 0.'], ['Tất cả những gì có thể xảy ra gộp lại có xác suất 1.'],
                ['Nếu các biến cố xung khắc từng đôi và xếp thành một danh sách', 'vô hạn, thì xác suất để một trong số chúng xảy ra', 'bằng tổng vô hạn của các xác suất.']],
-        door='chuông cửa reo', kitchen='chuông bếp reo', pieces=['chỉ chuông cửa', 'cả hai', 'chỉ chuông bếp', 'không chuông nào'], all_='mọi đêm',
+        door='chuông cửa reo', kitchen='chuông bếp reo', pieces=['chỉ chuông cửa', 'cả hai', 'chỉ chuông bếp', 'không chuông nào'], key=['chỉ chuông cửa', 'chỉ chuông bếp', 'cả hai', 'không chuông nào'], all_='mọi đêm',
         rows=['không mảnh nào', 'một mảnh', 'hai mảnh', 'ba mảnh', 'cả bốn mảnh'],
         room='phòng {}', whole='cả khách sạn', long='theo quy tắc dài: 0 + 0 + 0 + ... = 0', judge='lời tuyên án: 1',
         road=[('Kết quả', 'những gì có thể xảy ra'), ('Biến cố', 'một tủ câu hỏi'), ('Con số', 'mỗi biến cố một số'), ('Ba điều luật', 'giữ cho các số khớp nhau'), ('Không gian xác suất', 'tất cả gộp lại')],
-        titles=['Năm cột: cháo 0,5, bánh kếp 0,5, trứng 0,4 và cá hun khói 0,2 đứng trên vạch 0, còn bánh mì nướng treo bên dưới với âm 0,6',
+        titles=['Năm cột: cháo yến mạch 0,5, bánh kếp 0,5, trứng 0,4 và cá hun khói 0,2 đứng trên vạch 0, còn bánh mì nướng treo bên dưới với âm 0,6',
                 'Một khung kính có ba câu, câu thứ ba dài ba dòng',
                 'Một khung cho mọi đêm với hai vòng chồng lên nhau, một cho chuông cửa và một cho chuông bếp, tạo thành bốn mảnh',
                 'Mười sáu ô vuông nhỏ, mỗi ô chia bốn. Có 1 ô không tô mảnh nào, 4 ô tô một, 6 ô tô hai, 4 ô tô ba, 1 ô tô cả bốn',
@@ -74,6 +74,9 @@ def bells(s, t, _):
 
 def drawers(s, t, _):
     a, y = 46, 14
+    for i, name in enumerate(t['key']):
+        s.rect(330 + i % 2 * 150, y + i // 2 * 24, 150, 24, '#fff', INK, 1.2)
+        s.text(405 + i % 2 * 150, y + i // 2 * 24 + 17, name, size=14)
     for n, name in enumerate(t['rows']):
         s.text(190, y + 29, name, at='end')
         for k, chosen in enumerate(combinations(range(len(ATOMS)), n)):

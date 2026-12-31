@@ -5,7 +5,7 @@ quote: "Khách sạn không có ý kiến gì về thời tiết. Khách sạn c
 by: "Thông báo ở sảnh khách sạn của ông Bodmur"
 ---
 
-Ở khách sạn của ông Bodmur, mỗi sáng nhà bếp nấu một món duy nhất, và không ai biết trước là món gì, kể cả đầu bếp, người chỉ biết khi tự tay mở nắp vung. Khách nào sốt ruột thì có thể viết dự báo. Dự báo là một danh sách các món, bên cạnh mỗi món ghi một con số, treo ở sảnh cho đến khi bữa sáng chứng minh rằng ai cũng đoán trật.
+Ở khách sạn của ông Bodmur, mỗi sáng nhà bếp nấu một món duy nhất, và không ai biết trước là món gì, kể cả đầu bếp, cho đến khi nắp vung được mở ra. Khách nào sốt ruột thì có thể viết dự báo. Dự báo là một danh sách các món, bên cạnh mỗi món ghi một con số, treo ở sảnh cho đến khi bữa sáng chứng minh rằng ai cũng đoán trật.
 
 Đêm qua cậu Oliver ngủ không ngon, chỉ vì háo hức. Cậu đã ghi mỗi món theo cảm giác của mình, và tự hỏi riêng về từng món một: cháo yến mạch, chắc phải một nửa, bánh kếp, cũng một nửa chứ ít gì, trứng $0{,}4$, cá hun khói $0{,}2$. Cộng lại được $1{,}6$. Từ hôm ở trạm hải quan cậu đã biết tất cả những gì có thể xảy ra chỉ nặng $1$. Thế là cậu thêm dòng thứ năm, *bánh mì nướng*, và cho món ấy $-0{,}6$. Tổng số bây giờ vừa khéo.
 
@@ -28,19 +28,19 @@ Oliver cộng lại. Được $0{,}4-0{,}6=-0{,}2$. Còn cháo, bánh kếp ho�
 
 ## Bức tường nói gì
 
-Câu thứ nhất rất ngắn: không biến cố nào có xác suất dưới $0$. Câu thứ hai cũng không dài hơn: tất cả những gì có thể xảy ra gộp lại có xác suất $1$. Câu thứ ba thì lát nữa mới cần đến, và ta sẽ còn phải đứng trước nó khá lâu.
+Câu thứ nhất rất ngắn: không biến cố nào có xác suất dưới $0$. Câu thứ hai cũng không dài hơn: tất cả những gì có thể xảy ra gộp lại có xác suất $1$. Câu thứ ba dài nhất, lát nữa ta mới xem đến.
 
-Bánh mì nướng phạm điều luật thứ nhất nên phải bỏ. Cô bé Alice lấy bốn con số thật thà còn lại chia cho $1{,}6$, thế là tổng bằng $1$ và không số nào dưới $0$. Đó là cột cuối của bảng. Dự báo như vậy đã đúng chưa? Bức tường không nói. Bức tường chỉ nói rằng mấy con số này không cãi nhau.
+Bánh mì nướng phạm điều luật thứ nhất nên phải bỏ. Cô bé Alice lấy bốn con số thật thà còn lại chia cho $1{,}6$, thế là tổng bằng $1$ và không số nào dưới $0$. Đó là cột cuối của bảng. Dự báo như vậy đã đúng chưa? Bức tường không nói. Bức tường chỉ nói rằng mấy con số này khớp với nhau.
 
-Ở bàn bên cạnh có ba vị khách, mỗi người dự báo theo một kiểu. Người thứ nhất đếm lại một trăm bữa sáng gần đây. Người thứ hai chẳng thấy lý do gì để ưu ái món nào nên chia đều. Người thứ ba thì nói thẳng mình tin đến mức nào, và sẵn sàng cá bằng một chậu bát đĩa. Suốt cả mùa đông họ đã cãi nhau xem xác suất *là* cái gì. Bức tường không có ý kiến về việc đó. Với ai nó cũng đòi đúng ba điều ấy, và điều gì suy ra được từ ba điều luật thì ngồi ở đầu bàn nào cũng đúng.
+Ở bàn bên cạnh có ba vị khách, mỗi người dự báo theo một kiểu. Người thứ nhất đếm lại một trăm bữa sáng gần đây. Người thứ hai chẳng thấy lý do gì để ưu ái món nào nên chia đều. Người thứ ba thì nói thẳng mình tin đến mức nào, và sẵn sàng cá bằng một chậu bát đĩa. Suốt cả mùa đông họ đã cãi nhau xem xác suất *là* cái gì. Bức tường không phân xử chuyện đó. Ai cũng phải theo đúng ba điều ấy, và những gì suy ra được từ ba điều luật thì đúng cho cả ba vị khách.
 
 ![Hình 2. Khung kính ở sảnh.](figs/02-vi.svg)
 
 ## Hai cái chuông, mười sáu câu hỏi
 
-Mỗi xác suất thuộc về một biến cố. Nhưng những tập hợp nào được làm biến cố? Sau quầy, ông Bodmur có một cái tủ nhiều ngăn kéo nhỏ, mỗi ngăn dành cho một câu hỏi mà khách sạn chịu cho con số. Năm đầu tiên, hễ khách hỏi câu nào thì ông xếp câu ấy vào tủ. Làm thế đã sinh ra lắm chuyện ồn ào.
+Mỗi xác suất thuộc về một biến cố. Nhưng những tập hợp nào được làm biến cố? Không thể chỉ cho con số vào một câu hỏi, vì câu ấy kéo theo những câu khác, và chúng cũng cần con số. Sau quầy, ông Bodmur có một cái tủ nhiều ngăn kéo nhỏ, mỗi ngăn dành cho một câu hỏi mà khách sạn chịu cho con số. Năm đầu tiên, hễ khách hỏi câu nào thì ông xếp câu ấy vào tủ. Làm thế đã sinh ra lắm chuyện ồn ào.
 
-Chẳng hạn, khách sạn có hai cái chuông, một ở cửa ra vào và một ở nhà bếp. Mỗi đêm, chuông nào cũng có thể reo hoặc im. Một vị khách hỏi xác suất chuông cửa reo, và ông Bodmur có ngăn kéo cho câu ấy. Khách hỏi tiếp xác suất chuông cửa *không* reo. Không có ngăn nào cả. Đã có con số cho chuyện này thì phải có con số cho chuyện ngược lại chứ, vị khách nói. Ông ta nói đúng, và ông ta trả phòng.
+Chẳng hạn, khách sạn có hai cái chuông, một ở cửa ra vào và một ở nhà bếp. Mỗi đêm, chuông nào cũng có thể reo hoặc im. Một vị khách hỏi xác suất chuông cửa reo, và ông Bodmur có ngăn kéo cho câu ấy. Khách hỏi tiếp xác suất chuông cửa *không* reo. Không có ngăn nào cả. Đã có con số cho chuyện này thì phải có con số cho chuyện ngược lại chứ, vị khách nói. Ông nói đúng, rồi trả phòng luôn.
 
 Từ đó cái tủ có ba điều luật của riêng nó. Trong tủ phải có biến cố chắc chắn, tức là mọi điều có thể xảy ra. Có biến cố nào thì phải có cả biến cố đối của nó. Và có một danh sách biến cố, dù là danh sách vô hạn, thì phải có cả biến cố *ít nhất một trong số đó xảy ra*.
 
@@ -48,7 +48,14 @@ Hai cái chuông cần bao nhiêu ngăn kéo? Oliver bảo hai. Rồi cậu sử
 
 ![Hình 3. Những gì hai cái chuông có thể làm trong một đêm. Chúng chia mọi đêm thành bốn mảnh.](figs/03-vi.svg)
 
-Có bốn mảnh: chỉ chuông cửa reo, chỉ chuông bếp reo, cả hai cùng reo, không chuông nào reo. Mảnh nào cũng phải có trong tủ. *Cả hai cùng reo* là đối của *ít nhất một chuông im*, mà câu sau là một chữ *hoặc* nối hai biến cố đối. Ba mảnh kia cũng tìm được theo cách ấy. Có các mảnh rồi thì mọi cách gộp các mảnh cũng phải có. Với mỗi mảnh ta được chọn lấy hoặc bỏ, vậy có $2\cdot2\cdot2\cdot2=16$ cách gộp.
+Có bốn mảnh: chỉ chuông cửa reo, chỉ chuông bếp reo, cả hai cùng reo, không chuông nào reo. Mảnh nào cũng phải có trong tủ. Alice xét từng mảnh một.
+
+- *Không chuông nào reo* là biến cố đối của *chuông cửa reo hoặc chuông bếp reo*.
+- *Cả hai cùng reo* là biến cố đối của *chuông cửa im hoặc chuông bếp im*.
+- *Chỉ chuông cửa reo* là biến cố đối của *chuông cửa im hoặc chuông bếp reo*.
+- *Chỉ chuông bếp reo* là biến cố đối của *chuông bếp im hoặc chuông cửa reo*.
+
+Dòng nào cũng chỉ dùng chữ *hoặc* và biến cố đối, mà cho hai thứ ấy thì cái tủ đã có điều luật. Có các mảnh rồi thì mọi cách gộp các mảnh cũng phải có. Với mỗi mảnh ta được chọn lấy hoặc bỏ, vậy có $2\cdot2\cdot2\cdot2=16$ cách gộp.
 
 | Số mảnh được lấy | Số câu hỏi | Một ví dụ |
 |---|---:|---|
@@ -58,11 +65,11 @@ Có bốn mảnh: chỉ chuông cửa reo, chỉ chuông bếp reo, cả hai cù
 | ba | 4 | Ít nhất một chuông reo |
 | cả bốn | 1 | Đêm trôi qua, kiểu này hay kiểu khác |
 
-Đến mười sáu thì dừng. Đối của một nhóm mảnh là nhóm các mảnh còn lại, và gộp hai nhóm mảnh thì vẫn được một nhóm mảnh. Ai bắt đầu từ hai câu hỏi này thì đi đâu cũng chỉ loanh quanh trong mười sáu ngăn kéo.
+Đến mười sáu thì dừng. Phần bù của một nhóm mảnh là nhóm các mảnh còn lại, và gộp hai nhóm mảnh thì vẫn được một nhóm mảnh.
 
-![Hình 4. Mười sáu ngăn kéo. Trong mỗi ô vuông, hai mảnh trên là *chỉ chuông cửa* và *chỉ chuông bếp*, hai mảnh dưới là *cả hai* và *không chuông nào*. Mảnh được lấy có màu xanh.](figs/04-vi.svg)
+![Hình 4. Mười sáu ngăn kéo. Ô ghi chú ở trên cùng cho biết mảnh nào nằm ở đâu. Mảnh được lấy có màu xanh.](figs/04-vi.svg)
 
-Một cái tủ như thế gọi là một **σ-đại số**, đọc là *xích-ma đại số*. Chữ σ là chữ s của tiếng Hy Lạp, nhắc đến chữ *tổng*, một tên gọi cũ của phép *hoặc*. Tập hợp nào nằm trong tủ thì được gọi là **biến cố**. Tập hợp không nằm trong tủ có thể cũng thú vị, nhưng không được cho con số nào. Với ba mươi sáu ô của hai con xúc xắc, ta có thể xếp mọi tập hợp vào tủ, và với bất kỳ danh sách kết quả nào cũng làm được như vậy. Với các đêm của người khuân hành lý hay các điểm trên cái khay thì phải cẩn thận hơn. Vì sao, đến cuối chương ta sẽ thấy, trong một hành lang tròn.
+Một cái tủ như thế gọi là một **σ-đại số**, đọc là *xích-ma đại số*. Chữ σ là chữ s của tiếng Hy Lạp, chữ đầu của từ *sum*, nghĩa là tổng. Ngày trước người ta nói tổng của hai tập hợp khi muốn nói *thuộc tập này hoặc tập kia*. Tập hợp nào nằm trong tủ thì được gọi là **biến cố**. Tập hợp không nằm trong tủ có thể cũng thú vị, nhưng không được cho con số nào. Với ba mươi sáu ô của hai con xúc xắc, ta có thể xếp mọi tập hợp vào tủ, và với bất kỳ danh sách kết quả nào cũng làm được như vậy. Với các đêm của người khuân hành lý hay các điểm trên cái khay thì phải cẩn thận hơn. Vì sao, đến cuối chương ta sẽ thấy, trong một hành lang tròn.
 
 ## Điều luật dài
 
@@ -76,13 +83,13 @@ Làm thế được thật, và lý do cũng thú vị. Gọi $c$ là xác suấ
 
 $$c=c+c+c+\cdots .$$
 
-Nếu $c$ lớn hơn $0$ thì tổng bên phải sẽ lớn vượt mọi con số. Vậy $c=0$. Những dòng điền thêm không tốn gì, và từ quy tắc dài ta có ngay quy tắc ngắn: với cháo và trứng, cứ việc cộng.
+Theo điều luật thứ nhất, $c$ không dưới $0$. Nếu $c$ lớn hơn $0$ thì tổng bên phải sẽ lớn vượt mọi con số. Vậy $c=0$. Những dòng điền thêm không cộng thêm gì, và từ quy tắc dài ta có ngay quy tắc ngắn: với cháo và trứng, cứ việc cộng.
 
 Oliver muốn biết đi theo chiều ngược lại có được không. Nếu quy tắc ngắn đúng cho mọi cặp biến cố thì dùng đi dùng lại bao nhiêu lần mà chẳng được. Vậy điều luật dài kia có phí mặt kính không?
 
 ## Ông thẩm phán ở phòng số 3
 
-Phòng số $3$ có một ông thẩm phán về hưu. Ông bị mất một chiếc dép. Phòng của khách sạn đánh số $1,2,3$ và cứ thế không có số cuối cùng, và chiếc dép nằm ở một trong các phòng ấy. Ông thẩm phán đã suy nghĩ như người ta vẫn suy nghĩ khi một bàn chân bị lạnh, và ông tuyên án cho mọi tập hợp phòng mà ông xử nổi. Tập hợp nào chỉ có hữu hạn phòng thì dép không ở đó: xác suất $0$. Tập hợp nào chỉ thiếu hữu hạn phòng thì dép ở đó: xác suất $1$.
+Phòng số $3$ có một ông thẩm phán về hưu. Ông bị mất một chiếc dép. Phòng của khách sạn đánh số $1,2,3$, cứ thế mãi, không có phòng cuối cùng, và chiếc dép nằm ở một trong các phòng ấy. Ông thẩm phán đã suy nghĩ như người ta vẫn suy nghĩ khi một bàn chân bị lạnh, và ông tuyên án cho mọi tập hợp phòng mà ông xử nổi. Tập hợp nào chỉ có hữu hạn phòng thì dép không ở đó: xác suất $0$. Tập hợp nào chỉ thiếu hữu hạn phòng thì dép ở đó: xác suất $1$.
 
 | Chiếc dép ở | Lời tuyên án |
 |---|---|
@@ -92,15 +99,17 @@ Phòng số $3$ có một ông thẩm phán về hưu. Ông bị mất một chi
 | một phòng bất kỳ | 1 |
 | một phòng mang số chẵn | không xử được |
 
-Oliver thử ông. Không có số nào dưới $0$, tất cả gộp lại được $1$: hai điều luật được giữ. Còn quy tắc ngắn? Gộp hai tập hợp hữu hạn thì được một tập hợp hữu hạn, và $0+0=0$. Nếu một tập hợp chỉ thiếu hữu hạn phòng thì tập hợp nào xung khắc với nó cũng nằm trọn trong số phòng thiếu ấy, tức là hữu hạn, và $1+0=1$. Hai tập hợp cùng loại thứ hai thì bao giờ cũng có phòng chung, nên khỏi phải cộng. Ông thẩm phán vượt qua bài thử với mọi cặp tập hợp, và do đó cả với một trăm tập hợp.
+Oliver thử ông. Không lời tuyên án nào dưới $0$, và tất cả các phòng gộp lại được $1$. Vậy hai điều luật đầu được giữ. Còn quy tắc ngắn? Gộp hai tập hợp hữu hạn thì được một tập hợp hữu hạn, và $0+0=0$. Bây giờ lấy một tập hợp chỉ thiếu hữu hạn phòng. Tập hợp thứ hai mà không có phòng nào chung với nó thì phải nằm trọn trong số phòng thiếu ấy. Vậy tập hợp thứ hai hữu hạn, và $1+0=1$. Còn hai tập hợp cùng chỉ thiếu hữu hạn phòng thì bao giờ cũng có phòng chung: cứ đi đủ xa dọc hành lang là qua hết các phòng thiếu, và từ đó phòng nào cũng thuộc cả hai. Ông thẩm phán vượt qua bài thử với mọi cặp tập hợp, và do đó cả với một trăm tập hợp.
 
 Alice thì đi qua từng phòng một. Dép ở phòng $1$ với xác suất $0$, ở phòng $2$ với xác suất $0$, ở phòng $3$ với xác suất $0$. Các biến cố này xung khắc từng đôi, và gộp lại là cả khách sạn. Theo điều luật thứ ba, cả khách sạn có xác suất $0+0+0+\cdots=0$. Nhưng ông thẩm phán đã tuyên là $1$.
 
 ![Hình 5. Lời tuyên án cho từng phòng đều là 0, còn cho cả khách sạn là 1.](figs/05-vi.svg)
 
-Thế là một người có thể suốt đời giữ đúng quy tắc ngắn mà vẫn phạm quy tắc dài. Quy tắc dài không tự suy ra được, vì vậy phải treo hẳn lên tường. Tủ của ông thẩm phán cũng có một chỗ hổng. Ông tuyên án được cho phòng $2$, cho phòng $4$, cho từng phòng số chẵn, mà không tuyên án được cho tất cả các phòng số chẵn gộp lại.
+Vậy có thể giữ quy tắc ngắn ở mọi chỗ mà vẫn phạm quy tắc dài.
 
-Ông không giận. Ông cất hồ sơ chiếc dép lên bàn đầu giường và nhận xét rằng người viết ra điều luật thứ ba hẳn phải có đủ hai chiếc dép.
+Oliver còn một điều thắc mắc. Tủ của ông thẩm phán chưa đúng luật. Ông tuyên án được cho phòng $2$, cho phòng $4$, cho từng phòng số chẵn, mà không tuyên án được cho tất cả các phòng số chẵn gộp lại. Biết đâu tủ đầy đủ rồi thì quy tắc dài tự suy ra được? Không đâu. Có thể xếp thêm cho đủ, tập hợp phòng nào cũng có lời tuyên án, mà vẫn giữ quy tắc ngắn và số $0$ cho từng phòng. Nhưng việc ấy khó hơn nhiều, và không ai viết hết các lời tuyên án ấy ra được. Ở đây ta tạm tin điều này. Phần sau của chương không cần dùng đến nó.
+
+Ông thẩm phán không giận. Ông xin một cây nến rồi bắt đầu đi tìm, từ phòng số $1$.
 
 ::: {.verse}
 **Dưới mặt kính**
@@ -109,8 +118,8 @@ Thế là một người có thể suốt đời giữ đúng quy tắc ngắn m
 | Bánh mì nướng ấy phải cầm về thôi.
 | Điều hai: gộp hết chuyện đời,
 | Vừa tròn là một, chẳng rời một li.
-| Điều ba viết mãi còn ghi:
-| Mảnh nào rời mảnh, tức thì cộng chung.
+| Điều ba, dài mãi, ghi gì?
+| Mảnh không đè mảnh khác thì cộng chung.
 | Cháo hay trứng, kính lạnh lùng:
 | Đoán gì mặc khách, miễn cùng khớp nhau.
 :::
@@ -121,7 +130,7 @@ Thế là một người có thể suốt đời giữ đúng quy tắc ngắn m
 
 Tám giờ, đầu bếp mở nắp vung, và đó là cá hun khói. Oliver đã cho món này $\tfrac18$. Cậu ăn hai con.
 
-Ăn sáng xong, khách khứa đi dạo. Phía sau khách sạn, con đường tách thành năm ngả: một ngả ra khu vườn, một ngả đến quán trà, một ngả lên gác diều, một ngả vào vườn quả, một ngả xuống bến phà. Cuối mỗi ngả có một cánh cổng, cổng nào cũng treo biển, và cả năm tấm biển viết cùng một câu: "Con cọp có lẽ không ở đây." Ông Bodmur cam đoan rằng sáng nào người ta cũng đem ba điều luật ra kiểm tra các tấm biển, và cả năm tấm đều đúng.
+Ăn sáng xong, khách khứa đi dạo. Phía sau khách sạn, con đường tách thành năm ngả: một ngả ra khu vườn, một ngả đến quán trà, một ngả lên gác diều, một ngả vào vườn cây ăn quả, một ngả xuống bến phà. Cuối mỗi ngả có một cánh cổng, cổng nào cũng treo biển, và cả năm tấm biển viết cùng một câu: "Con cọp có lẽ không ở đây." Ông Bodmur cam đoan rằng sáng nào người ta cũng đem ba điều luật ra kiểm tra các tấm biển, và cả năm tấm đều đúng.
 
 Alice nhìn hết cổng này đến cổng khác. Con cọp luôn ở sau một trong năm cánh cổng ấy, cả thị trấn ai cũng biết. Làm sao cả năm tấm biển cùng đúng được?
 
@@ -145,17 +154,17 @@ Alice nhìn hết cổng này đến cổng khác. Con cọp luôn ở sau một
 >
 > Từ đó suy ra $\mathbb P(\varnothing)=0$, và $\mathbb P(A\cup B)=\mathbb P(A)+\mathbb P(B)$ với hai biến cố xung khắc. Còn điều luật thứ ba thì không suy ra được từ câu cuối này.
 
-Cách đọc các ký hiệu: $\mathcal F$ là chữ F viết hoa kiểu cách, và đó là cái tủ. Các phần tử của nó là những tập hợp, nên $A\in\mathcal F$ nghĩa là câu hỏi $A$ có ngăn kéo. "Xung khắc từng đôi" nghĩa là không có hai biến cố nào có kết quả chung. Điều luật thứ ba tên là **tính cộng tính đếm được**, vì các biến cố xếp thành một danh sách, mà danh sách là thứ đếm lần lượt được. Ba điều luật của $\mathbb P$ là các **tiên đề của xác suất**. Tiên đề là quy tắc mà ta bắt đầu từ đó và không chứng minh.
+Cách đọc các ký hiệu: $\mathcal F$ là chữ F viết hoa kiểu cách, và đó là cái tủ. Các phần tử của nó là những tập hợp, nên $A\in\mathcal F$ nghĩa là câu hỏi $A$ có ngăn kéo. "Xung khắc từng đôi" nghĩa là không có hai biến cố nào có kết quả chung. Điều luật thứ ba tên là **tính cộng tính đếm được**, vì các biến cố xếp thành một danh sách, mà danh sách là thứ đếm lần lượt được. Ba điều luật của $\mathbb P$ hợp thành **hệ tiên đề của xác suất**. Tiên đề là quy tắc mà ta bắt đầu từ đó và không chứng minh.
 
 ## Sổ tay của Alice
 
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| Không dưới 0, tất cả là 1 | Bánh mì nướng với −0,6 | Tìm ra bản dự báo tự cãi mình |
+| Không dưới 0, tất cả là 1 | Bánh mì nướng với −0,6 | Tìm ra bản dự báo không thể đúng |
 | σ-đại số | Cái tủ giữ cả biến cố đối và mọi chữ *hoặc* | Biết tập hợp nào được cho con số |
 | Các mảnh | Hai cái chuông, bốn mảnh, mười sáu ngăn | Kể hết các câu hỏi sinh ra từ vài câu |
 | Cộng tính đếm được | Câu dài nhất dưới mặt kính | Cộng cả một danh sách biến cố vô hạn |
-| Hai biến cố thì chưa đủ | Ông thẩm phán với một chiếc dép | Thấy vì sao cần điều luật thứ ba |
+| Hai biến cố thì chưa đủ | Ông thẩm phán và chiếc dép | Thấy vì sao cần điều luật thứ ba |
 
 ## Thử nghĩ xem
 
@@ -164,7 +173,7 @@ Cách đọc các ký hiệu: $\mathcal F$ là chữ F viết hoa kiểu cách, 
 3. Có người lập tủ gồm mọi tập hợp hữu hạn phòng và không có tập hợp nào khác. Những điều luật nào của cái tủ bị phạm?
 
 ::: {.answers}
-**Lời giải.** 1. Tám. Các mảnh là $\{1\}$, $\{2\}$ và $\{3,4\}$, vì không có gì tách số $3$ khỏi số $4$. Ba mảnh có $2\cdot2\cdot2=8$ cách gộp. 2. Ba biến cố xung khắc từng đôi và gộp lại là chắc chắn. Theo điều luật thứ ba, tổng của chúng phải bằng xác suất của biến cố chắc chắn, mà theo điều luật thứ hai thì số ấy là $1$. Nhưng tổng lại là $1{,}1$, nên điều luật hai và ba không thể cùng được giữ. 3. Cả ba. Tập hợp mọi phòng không hữu hạn. Phần đối của một tập hợp hữu hạn không hữu hạn. Và gộp phòng $2$, phòng $4$, phòng $6$, ... lại thì cũng không hữu hạn.
+**Lời giải.** 1. Tám. Các mảnh là $\{1\}$, $\{2\}$ và $\{3,4\}$, vì không có gì tách số $3$ khỏi số $4$. Ba mảnh có $2\cdot2\cdot2=8$ cách gộp. 2. Ba biến cố xung khắc từng đôi và gộp lại là chắc chắn. Theo điều luật thứ ba, tổng của chúng phải bằng xác suất của biến cố chắc chắn, mà theo điều luật thứ hai thì số ấy là $1$. Nhưng tổng lại là $1{,}1$, nên điều luật hai và ba không thể cùng được giữ. 3. Cả ba. Tập hợp mọi phòng không hữu hạn. Phần bù của một tập hợp hữu hạn thì không hữu hạn. Và gộp phòng $2$, phòng $4$, phòng $6$, ... lại thì cũng không hữu hạn.
 :::
 
 ## Ghi chú lịch sử
