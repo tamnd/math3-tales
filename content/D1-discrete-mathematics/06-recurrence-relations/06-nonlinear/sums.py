@@ -1,57 +1,78 @@
-"""The numbers of D1 6.6, worked out again."""
-from decimal import Decimal, getcontext
-from fractions import Fraction as Q
-from itertools import combinations
-from math import comb
+"""The numbers of D1 6.6: a rule that squares, two rules that a new name makes tame, and the slab that no trick helps."""
+from fractions import Fraction
+from itertools import product
+from math import log2
 
 
-def saw(n):
-    """All patterns for a beam of n steps: whole, or cut in the middle and each half by the same rule."""
-    return [(n,)] + ([] if n == 1 else [a+b for a in saw(n//2) for b in saw(n//2)])
+def pages(first, count):
+    """The number of paths on the cover and on each page after it: each number is the square of the one before."""
+    row = [first]
+    while len(row) < count:
+        row.append(row[-1]**2)
+    return row
 
 
-b = [1]
-while len(b) < 10: b.append(b[-1]**2+1)
-assert b[:7] == [1, 2, 5, 26, 677, 458330, 210066388901]
-for k in range(5):
-    p = saw(2**k)
-    assert len(p) == len(set(p)) == b[k] and all(sum(x) == 2**k for x in p)
-assert 26*26 == 676 and 677*677 == 458329
-assert sorted(saw(4)) == [(1, 1, 1, 1), (1, 1, 2), (2, 1, 1), (2, 2), (4,)] and 5*5+1 == 26
+def slab(n):
+    """All ways to cut a slab of n metres: it stays whole, or it is cut in the middle and each half has the same choice."""
+    return [(n,)] + ([] if n == 1 else [a + b for a in slab(n // 2) for b in slab(n // 2)])
 
-# Oliver tries the tricks of the week
-assert [round(b[k+1]/b[k], 2) for k in range(5)] == [2, 2.5, 5.2, 26.04, 677.0]
-square = [2]
-while len(square) < 6: square.append(square[-1]**2)
-assert square[:5] == [2, 4, 16, 256, 65536] and all(v == 2**2**k for k, v in enumerate(square))
-twice = [2*v for v in b]  # the sum of two rows is not a row
-assert twice[:4] == [2, 4, 10, 52] and twice[0]**2+1 == 5 != twice[1]
-assert all(2**2**(k-1) <= b[k] < 2**2**k for k in range(1, 10))
 
-# The path of Lommisk, and how long the patterns last
-tune = (8, 4, 2, 1, 1, 16)
-assert sum(tune) == 32 and tune[:5] in saw(16) and (16,) in saw(16)
-assert 1250 < 458330/365.25 < 1255
+def sort(row):
+    """Put a row in order by joining two ordered halves. The answer: the row and the number of times a stone was lifted."""
+    if len(row) == 1:
+        return row, 0
+    (left, a), (right, b) = sort(row[:len(row) // 2]), sort(row[len(row) // 2:])
+    out = []
+    while left or right:
+        front = left if not right or left and left[0] < right[0] else right
+        out.append(front[0])
+        front.pop(0)
+    return out, a + b + len(out)
 
-# The formula that needs the answer (Aho and Sloane 1973)
-getcontext().prec = 80
-c = (Decimal(b[9]).ln()/2**9).exp()
-assert str(c)[:7] == '1.50283' and [round(c**2**k) for k in range(1, 9)] == b[1:9]
-assert [str(round(c**2**k, 5)) for k in (2, 3, 4, 5)] == ['5.10091', '26.01924', '677.00074', '458330.00000']
 
-# Sorting by halves, the puzzles and the pitch
-sort = [0]
-for j in range(1, 11): sort.append(2*sort[-1]+2**j)
-assert all(v == j*2**j for j, v in enumerate(sort)) and sort[5] == 160 and sort[10] == 10240
-x, y = Q(1), Q(1)
-for n in range(12):
-    assert x == Q(1, 2*n+1) and y == Q(1, n+1)
-    x, y = x/(1+2*x), y/(1+y)
-for n in range(1, 9):  # pieces of a disc: one piece, one more for each chord and one more for each crossing
-    chords = list(combinations(range(n), 2))
-    crossings = sum(p < r < q < s for p, q in chords for r, s in chords)
-    assert 1+len(chords)+crossings == 1+comb(n, 2)+comb(n, 4)
-assert [1+comb(n, 2)+comb(n, 4) for n in range(1, 8)] == [1, 2, 4, 8, 16, 31, 57]
-for k in range(1, 5): assert sum(p == p[::-1] for p in saw(2**k)) == 1+b[k-1]
-assert 1+b[4] == 678 and 2*4 == 8
-print('ok')
+PAGE = pages(2, 12)
+CUTS = [1]
+while len(CUTS) < 8:
+    CUTS.append(CUTS[-1]**2 + 1)
+DIGITS = [len(str(v)) for v in PAGE]
+SHARE = [Fraction(1)]
+while len(SHARE) < 31:
+    SHARE.append(SHARE[-1] / (1 + SHARE[-1]))
+
+if __name__ == '__main__':
+    assert PAGE[:6] == [2, 4, 16, 256, 65536, 4294967296] and all(v == 2**2**n for n, v in enumerate(PAGE))
+    assert all(len(set(product('gb', repeat=2**n))) == PAGE[n] for n in range(5))
+    assert [PAGE[i + 1] // PAGE[i] for i in range(4)] == [2, 4, 16, 256]
+    three = pages(3, 3)
+    assert three == [3, 9, 81] and [a + b for a, b in zip(PAGE, three, strict=False)] == [5, 13, 97] and 5**2 - 13 == 12 == 2 * 2 * 3
+    # The digits, ten centimetres each, on a wall of 25 metres.
+    assert DIGITS[5:12] == [10, 20, 39, 78, 155, 309, 617] and DIGITS[10] - 250 == 59 and str(PAGE[10])[:4] == '1797'
+    # The bucket and the sorted stones.
+    assert SHARE[:4] == [1, Fraction(1, 2), Fraction(1, 3), Fraction(1, 4)] and SHARE[30] == Fraction(1, 31)
+    for k in range(5):
+        row = [(7 * i) % 2**k for i in range(2**k)]
+        assert sort(row) == (sorted(row), k * 2**k)
+    assert [k * 2**k for k in range(5)] == [0, 2, 8, 24, 64] and all(m == 2 * h + n for h, m, n in ((0, 2, 2), (2, 8, 4), (8, 24, 8), (24, 64, 16)))
+    # The slab.
+    assert CUTS[:7] == [1, 2, 5, 26, 677, 458330, 210066388901]
+    assert all(len(set(slab(2**n))) == len(slab(2**n)) == CUTS[n] and all(sum(p) == 2**n for p in slab(2**n)) for n in range(5))
+    assert sorted(slab(4)) == [(1, 1, 1, 1), (1, 1, 2), (2, 1, 1), (2, 2), (4,)]
+    assert all(PAGE[n - 1] <= CUTS[n] < PAGE[n] for n in range(1, 8)) and [round(log2(v), 2) for v in CUTS[:5]] == [0, 1, 2.32, 4.7, 9.4]
+    assert all(b + 1 <= a for a, b in zip(PAGE, CUTS, strict=False)) and all(2 * b + 1 >= 3 for b in CUTS)
+    assert all(len(str(PAGE[n])) <= 2 * len(str(CUTS[n])) <= 2 * len(str(PAGE[n])) for n in range(8))
+    # "Think about it": cubes from 2, the strength with two litres a day, and the half of a squared row.
+    cube = [2]
+    for _ in range(3):
+        cube.append(cube[-1]**3)
+    assert cube == [2, 8, 512, 134217728] and all(v == 2**3**n for n, v in enumerate(cube))
+    x = Fraction(1)
+    for n in range(10):
+        assert x == Fraction(1, 2 * n + 1)
+        x = x / (1 + 2 * x)
+    shifted = [1]
+    for _ in range(4):
+        shifted.append(shifted[-1]**2 + 2 * shifted[-1])
+    assert shifted == [1, 3, 15, 255, 65535] and [v + 1 for v in shifted] == PAGE[:5]
+    # Aho and Sloane: the whole part of k to the power 2**n is the row 1, 2, 5, 26, 677.
+    assert [int(1.5028368010497564**2**n) for n in range(6)] == CUTS[:6]
+    print('6.6: all numbers are right')

@@ -246,6 +246,9 @@ def check_code(path, faults):
             code = not code
         elif letters := "".join(sorted(set(re.findall("[\u0100-\u024f\u1e00-\u1eff]", line if code else "".join(re.findall(r"`[^`]+`", line)))))):
             faults.add(path, n, f"the letters {letters} stand in code, and the code font of the PDF may not have them: write these words outside of the code")
+            continue
+        if signs := "".join(sorted(set(re.findall("[⁎∡⟶⥤⦃⦄]", line if code else "".join(re.findall(r"`[^`]+`", line)))))):
+            faults.add(path, n, f"no font of the PDF has the signs {signs}, which stand in code: write the line without them, or add them to tex/tales.sty")
 
 
 def heading_id(text):

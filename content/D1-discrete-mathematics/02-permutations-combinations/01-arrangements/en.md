@@ -1,244 +1,188 @@
 ---
 title: Red over Blue Is Not Blue over Red
+form: 2
+quote: "The hay was very good. I only wonder what I had done."
+by: "The mayor, in a letter of thanks to the harbour"
 ---
 
-::: riddle
-| Three of us hang on a rope in the sky.
-| Change places, and somebody else will reply.
-| Four of us sit in a boat, and we row.
-| Change places, and nobody need ever know.
+The harbour had put hay on the red carpet, and a bucket of water beside it, because the signal tower had said that a cow was coming. At ten o'clock the mayor stepped off the ferry. He looked at the hay and he looked at the bucket, and since he was a polite man he took a sip.
 
-*Chapter 2. The Office of Flags*
+The signal had come from the round room at the top of the tower, where Fendrisk, the officer of the flags, keeps a mast, a book and a cabinet with twelve drawers. Fendrisk shouts, because for forty years he has talked to people who are two miles away. If somebody comes near him, he takes a step back. That morning Alice and Oliver were helping him. "RED, BLUE, YELLOW!" he had shouted, and Oliver had tied these three flags to the rope and pulled them up. But he had started from the wrong end of the rope, and so the yellow one flew at the top.
+
+A signal is read from the top to the bottom, and in the tower the order is part of the message.
+
+| At the top | In the middle | At the foot | What the harbour reads |
+|---|---|---|---|
+| red | blue | yellow | "The mayor is coming" |
+| yellow | blue | red | "A cow is coming" |
+
+![Figure 1. The same three flags on two masts. The left one is for the mayor, the right one for the cow.](figs/01-en.svg)
+
+::: {.verse}
+**Read It from the Top**
+
+| Red at the top, and the carpet comes out.
+| Red at the foot, and a cow is about.
+| Each time the flags on the rope are the same.
+| Nothing but order decides on the name.
 :::
 
-::: sofar
-**The story so far.** For a week Oliver and Alice have counted the City of Bridges, each thing twice. On Saturday the list was signed, and one line in it says *one hook too many*. In the evening somebody on the signal tower waved two flags at the landing, and Oliver waved back with a dishcloth. Now it is Monday, and the dishcloth has an answer.
+After that morning Fendrisk wanted a new signal book. It was to contain every signal that his flags can make, each one once, so that nobody would ever again have to guess. How many lines does such a book need? And how can one be sure that none has been left out?
+
+## One drawer, three flags
+
+Before one counts, one has to say what is counted. The first drawer of the cabinet holds six flags, one of each kind. Each has a number sewn on its middle: 1 is red, 2 is blue, 3 is yellow, 4 is white, 5 is black and 6 is striped. A signal is made of three of these flags, one under the other. Two signals are the same only if the same flag hangs at the top, the same one in the middle and the same one at the foot.
+
+With red, blue and yellow alone one can already hang six signals, and none of them is a copy of another.
+
+![Figure 2. All signals with the flags 1, 2 and 3. There are six orders.](figs/02-en.svg)
+
+Oliver was quick with the whole drawer. He said that there are six flags for the top, six for the middle and six for the foot, and that this makes $6\cdot6\cdot6=216$. Then he wanted to hang the first line of his list, red over red over red, and he stood for a long time in front of the drawer with one red flag in his hand.
+
+His number is a good count of something else, namely of the signals from a drawer in which each kind of flag lies three times. In this drawer each flag is there once. So one goes through the three places again. For the top there are six flags. When one of them hangs there, five are left, and each of these five can go in the middle. That gives $6\cdot5=30$ beginnings. After each beginning four flags are left for the foot. By the product rule of Chapter 1 one may multiply when each beginning goes on in the same number of ways, and so there are
+
+$$6\cdot5\cdot4=120$$
+
+signals. If red is at the top, the five flags that remain are other ones than if blue is at the top. But there are always five, and the product rule needs only this number.
+
+![Figure 3. One way through the drawer. The flags that remain change with the choice, but there are always five, and then four.](figs/03-en.svg)
+
+![Figure 4. All 120 signals, written as numbers. Each block has the same flag at the top, and in each block there are 20. The mayor, 123, and the cow, 321, are orange.](figs/04-en.svg)
+
+An **arrangement** of $k$ things out of $n$ is a list of $k$ different things that are taken from $n$ given things, and two lists with a different order are two arrangements. A signal is an arrangement of 3 flags out of 6. Their number has a sign of its own, $6^{\underline3}$, which is read "six falling three". The small line under the 3 says that the factors go down by one at each step. Without the line it would be the power $6^3$, and that is Oliver's 216.
+
+For $k$ places out of $n$ things there are $k$ factors:
+
+$$n^{\underline k}=n\,(n-1)\,(n-2)\cdots(n-k+1)$$
+
+The last factor looks strange, but it can be found by asking what is still in the drawer. When the last place is to be filled, $k-1$ things are already used, so $n-(k-1)$ are left, and this is $n-k+1$. With six flags and three places it is $6-3+1=4$.
+
+## The bare mast and the seventh flag
+
+Three flags are only the custom of this tower. The formula works for other lengths too.
+
+| Flags on the rope | Factors | Signals |
+|---|---|---|
+| 0 | none | 1 |
+| 1 | $6$ | 6 |
+| 2 | $6\cdot5$ | 30 |
+| 3 | $6\cdot5\cdot4$ | 120 |
+| 6 | $6\cdot5\cdot4\cdot3\cdot2\cdot1$ | 720 |
+| 7 | $6\cdot5\cdot4\cdot3\cdot2\cdot1\cdot0$ | 0 |
+
+There is exactly one way to hang nothing, and the harbour can see it: the bare mast means "I have nothing to say". This is why one agrees on $n^{\underline0}=1$. For a seventh place the drawer is empty, the factor is $0$, and there is no such signal.
+
+If all six flags go up, nothing is chosen any more. Only the order is left. An arrangement of all $n$ things is called a **permutation** of them, and the number of permutations is
+
+$$n!=n\,(n-1)\cdots2\cdot1$$
+
+This is read "$n$ factorial". Six flags have $6!=720$ permutations.
+
+Take any signal of three flags and hang the other three below it, in some order. That can be done in $3!=6$ ways, so each signal is the beginning of exactly six permutations, and $120\cdot6=720$. If one reads this backwards, it is a second formula for arrangements, for $k$ from $0$ to $n$:
+
+$$n^{\underline k}=\frac{n!}{(n-k)!}$$
+
+For $k=n$ the number below the line is $0!$. One puts $0!=1$, because there is one way to bring nothing into an order, and then the formula is right there too.
+
+![Figure 5. The signal 1, 2, 3 is the beginning of six permutations of all six flags.](figs/05-en.svg)
+
+Fendrisk would have liked to try all of them. If he hangs one signal each minute, without sleep and without dinner, it takes him this long to show all orders of a set of flags:
+
+| Flags, all used | Permutations | Time |
+|---|---|---|
+| 3 | 6 | 6 minutes |
+| 6 | 720 | 12 hours |
+| 8 | 40,320 | 28 days |
+| 10 | 3,628,800 | 2520 days, nearly 7 years |
+
+Each new flag multiplies the time by the number of flags there are now.
+
+## The next line of the book
+
+The number does not tell what to write in the book. For that Fendrisk uses the order of a dictionary. The top flag is compared first, then the flag below it, and so on, and the smaller number comes first.
+
+He practises with the small mast on the landing, which always carries four flags, namely 1, 2, 3 and 4. Its book has $4!=24$ lines. It starts with 1234, where the numbers only rise, and it ends with 4321, where they only fall. The last line that he had written was 2431. What comes next?
+
+| Step | What one does | The line |
+|---|---|---|
+| 1 | Go from the end to the left while the numbers grow: 1, 3, 4. Then comes 2, which is smaller. Stop there. | **2** 4 3 1 |
+| 2 | Among the numbers on the right of it, find the smallest one that is greater than 2. It is 3. | 2 4 **3** 1 |
+| 3 | Let the two change places. | 3 4 2 1 |
+| 4 | Turn round everything on the right of the place where you stopped. | 3 1 2 4 |
+
+![Figure 6. From 2431 to the next line, 3124. The bars show how large the numbers are.](figs/06-en.svg)
+
+Why is nothing left out between the two lines? The tail 431 falls all the way. This is the last of the orders of 4, 3 and 1, so no later line begins with 2. The top number has to become larger, and as little as possible, so 3 takes its place. What is left is 1, 2 and 4, and the first line with 3 at the top has them in rising order. After the exchange the tail is 4, 2, 1. It still falls, so it is enough to turn it round.
+
+It always still falls. The 2 went to exactly the place that the 3 had left. The numbers before that place are larger than 3, so they are larger than 2. The numbers behind it are smaller than 2, because 3 was the smallest one in the tail that is greater than 2.
+
+The stop may also lie further to the right. After 1243 one passes 3 and 4 and stops at 2. It changes places with 3, which gives 1342, and the tail 42 turned round gives 1324. The 1 before the stop remains, because there are still later lines that begin with 1. Only 4321 has no place to stop, and there the book ends. A book that starts with the first line, goes from each line to the very next one and stops at the last is complete.
+
+![Figure 7. The book of the small mast with its 24 lines. The two lines of the example are marked.](figs/07-en.svg)
+
+The big book has the same order, with six blocks of twenty lines. The mayor, 123, stands on line 1, and the cow, 321, on line 45. What comes after the cow? In 321 the recipe finds no place to stop, and yet the book goes on, because three flags are still in the drawer. So Fendrisk writes these three behind the signal in falling order, 321654. This is the last of the six permutations that begin with 321. Now one passes 4, 5 and 6 and stops at 1. The smallest larger number in the tail is 4, and the rule gives 324156. The next signal is 324.
+
+## The road so far
+
+![Figure 8. From the hay on the carpet to a complete book.](figs/08-en.svg)
+
+There are 120 signals because the first place has six choices, the second always has five and the third always has four. The book is complete because it runs from the first line to the last, and each line is followed by the very next one.
+
+::: {.verse}
+**The Next Line**
+
+| From the end the numbers rise.
+| Stop at one of smaller size.
+| Search the tail: the smallest there
+| That is larger makes a pair.
+| Change the two. Then turn about
+| All the tail, and write it out.
+| Do they fall from start to end?
+| Put away your pen, my friend.
 :::
 
-There is a plate on the door of the signal tower. *Office of Flags*, it says. *Please speak from a distance.*
-
-They spoke from a distance. It did not help, because the officer was at the top, and between him and the door there were a hundred and forty steps. So the professor went up, and Alice and Oliver went up. Euclid went up as well. He had not been asked, but he likes to know what is above him.
-
-At the top there was a round platform with a mast in the middle. Beside the mast stood a cabinet with twelve drawers, and beside the cabinet stood a thin man in a blue coat. When he saw them, he walked backwards until the railing stopped him.
-
-"GOOD MORNING!" he shouted. They were four steps away.
-
-"Good morning," said Alice.
-
-"RECEIVED!" shouted the thin man, and he became a little calmer. "You must forgive me. My name is Fendrisk. For forty years I've talked to people who are two miles away. When they're so near, I don't know what to do with my arms."
-
-He tried to put them behind his back. They did not stay there.
-
-## What a dishcloth means
-
-"You're the one with the cloth," said Fendrisk, and he looked at Oliver.
-
-"I only wanted to say hello," said Oliver.
-
-"Hello is both arms and no cloth." Fendrisk took a thick book from the cabinet and held it out to them, as far away from himself as he could. "*A cloth, waved with the right arm: I do. All of it.*"
-
-"All of what?" asked Alice.
-
-"Of what I had asked. I've asked it each evening since March. *Who finds a signal for each boat in the parade?* A signal has arrived when somebody has answered it. Nobody ever has." He looked at Oliver as one looks at a ship with bread on it. "And then came you."
-
-"What parade?" asked Oliver. He asked it quietly.
-
-It was on Saturday. All the boats of the harbour sail past the tower, and each one has a signal on its mast. Fendrisk reads the signal and hoists the same one on the tower, and that means "received". Then the clerk of the town hall looks into his list and thanks the boat for what it has done for the town. He does it for the mayor, who is out for a walk.
-
-"That's nice," said Alice.
-
-"Last year there were twenty signals and 119 boats," said Fendrisk. "Twenty is all that I have. The other boats hung up what they had, and it was mostly trousers. The clerk thanked the coal boat for the lovely flowers." He thought about it. "The coal men were very touched. But the flower boat has not spoken to us since."
-
-![Figure 1. The platform of the signal tower. Fendrisk has six flags, one mast and a whole harbour.](figs/1-tower.svg)
-
-He pulled out the first drawer. Six flags lay in it, neatly side by side. There was a red one, a blue one, a yellow one, a white one and a black one. The sixth was striped. It was green at the top and green at the bottom, with blue between, and a brown bar went over the blue.
-
-"Then take a seventh," said Oliver. "Or hang more of them on the rope."
-
-"A new flag needs a meaning," said Fendrisk, "and a meaning takes eleven months at the town hall. And three is the most that a small boat can carry. With four the cook can't get out of the door." His arms went up, and he pulled them down again. "Tonight the sewing room begins to sew the flags for the boats. Before that I must know if six flags are enough. You've said that you do it. All of it. It's in the book."
-
-## Upside down
-
-First Fendrisk showed them how it is done. The office has its rules. You take three flags out of the drawer, and you hang them on the rope in the order in which they lay there. Red is always over blue, and blue is always over yellow. Then you pull.
-
-"In this way there are twenty," he said. "I hoist them all each spring, to keep them dry. Now you."
-
-So Oliver took the red one, the blue one and the yellow one. He wanted to do it well, and because he wanted to do it well, he did it fast. He tied and he pulled, and the flags flew up. The yellow one was at the top and the red one was at the bottom.
-
-Fendrisk turned pale.
-
-"Upside down," he whispered. It was the first time that anybody had heard him whisper. "Down with it. Quick, before somebody sees it!"
-
-But somebody had. Far out on the water, on a boat as small as a walnut shell, a sailor stood up and waved both arms. Fendrisk read it aloud, because he always reads aloud. "*What is that? Not in my book.*" He sat down on a box. "That happened to me once. In my first year. I've never told anybody."
-
-"I'm sorry," said Oliver. He took hold of the rope. Then he did not pull it.
-
-"Wait," he said. "How does he know that?"
-
-"Know what?"
-
-"That it isn't in his book. If it were the same to him, he'd have answered, as always. He's two miles away, and he sees that it's a different one." Oliver began to walk round the mast. "You all say that it's the old signal, and I've done it wrong. But it isn't wrong. It's one that nobody has used yet!"
-
-Fendrisk looked up at the yellow flag, and at the blue one, and at the red one. For forty years he had seen to it that such a thing did not hang there.
-
-![Figure 2. The same three flags. The left rope is in the book, and the answer comes at once. The right one is not.](figs/1-upside.svg)
-
-"Then red over blue is one boat," said Alice, "and blue over red is another."
-
-"That's what I mean," said Oliver. He did not wait to be asked how many there were. "Three places on the rope, and six flags for each place. It's like the lock of the nail box. Six times six times six, that's 216. It's enough for two parades!" He put his hands into his pockets. "Good. That was that. Was it the whole of it?"
-
-"Red, red, blue," said Alice.
-
-"What?"
-
-"That's one of your 216. I'd like to see it." She had already pulled out the drawer. "You must hoist it, Mr Fendrisk, or it isn't received. Isn't that so?"
-
-"It is so," said Fendrisk. He took the red flag and tied it to the rope. Then he put his hand into the drawer again, and there it stayed.
-
-There is only one flag of each kind in the drawer. The tower must be able to answer each boat with the same three flags. How many signals are there now? Take a pencil and stop here for a moment.
-
-## A drawer gets emptier
-
-"There's no red one," said Fendrisk. "It's up there."
-
-"That's why the lock was different," said Alice. "If you turn the first wheel to six, the second wheel doesn't notice. All its numbers are still there. But a drawer notices."
-
-She sat down on the floor in front of it. "For the top I can choose. Six flags, so six ways. For the middle there are only five in the drawer. I don't know which five. It depends on what is up there already. But it's always five."
-
-"And four for the bottom," said Oliver. He had taken his hands out of his pockets again. "Six times five is thirty. Thirty times four." He did not like it that the number had become smaller, but he liked it that it came out. "120."
-
-![Figure 3. The drawer gets emptier. There are six flags for the top of the rope, five for the middle and four for the bottom.](figs/1-drawer.svg)
-
-Fendrisk said nothing for a time. Then he took the old book and counted with his finger on the cover.
-
-"I have twenty," he said. "Red, blue, yellow is one of them. How many can one make out of that one, if one is not careful?"
-
-Alice laid the three flags on the planks, one under the other, and then once more, and then once more. When nothing new came, she had six.
-
-"Twenty times six," said Fendrisk. "That's 120 too." He had got up. He even came one step nearer. "Then I've had five signals out of six in this drawer, for forty years. And I thought that they were mistakes."
-
-![Figure 4. One line in the old book is six signals in the new one. The three flags are the same each time.](figs/1-six.svg)
-
-"119 boats," said Oliver. "And 120 signals. There's one left over." He was quite content with that. He knew it from his walnuts.
-
-Then they heard somebody on the stairs. It took a long time, because there are a hundred and forty steps. In the end the clerk of the town hall stood on the platform with a sheet of paper, and he was out of breath.
-
-"One boat more," he said. "I had forgotten it, because it's always the last one. It sails without anybody in it, but it has always sailed."
-
-Nobody had to ask whose boat it was.
-
-"A hundred and twenty," said Alice. "That's exactly enough."
-
-Fendrisk walked back to the railing. He took one flag in each hand, turned to the sewing room on the other side of the square, and waved. It was a long message. At the end a window opened there, and somebody held out a pair of scissors and snapped them shut in the air.
-
-"Received," said Fendrisk happily.
+When the book was finished, Fendrisk found one more list on his desk, with four names for a rowing boat: the baker, the pilot, Edmund, Oliver. Below it somebody had written Oliver, Edmund, the pilot, the baker. He dipped his pen to give the second crew a line of its own. But is it a second crew?
 
 ## The mathematical secret
 
-You have $n$ different things, and you put $k$ of them in a row. Nothing may come twice, and the order counts. Such a row is called an **arrangement** of length $k$. For the first place there are $n$ choices, for the second there are $n-1$, and so on, and there are $k$ places. So the rule of product gives
+> **Arrangements.** An arrangement of $k$ things out of $n$ is a list of $k$ different things out of the $n$. The order counts. Their number is
+>
+> $$n^{\underline k}=n\,(n-1)\cdots(n-k+1),\qquad n^{\underline0}=1$$
+>
+> A permutation of $n$ things is an arrangement of all of them. There are $n!=n\,(n-1)\cdots2\cdot1$ permutations, and $0!=1$.
+>
+> If a thing may come again, there are $n^k$ lists of length $k$.
 
-$$n^{\underline{k}} = n\,(n-1)\,(n-2)\cdots(n-k+1).$$
+*How to read the signs.* $n^{\underline k}$ is a product of $k$ factors that starts with $n$ and goes down by one each time. It is called a falling factorial. For the flags, $n=6$ and $k=3$. If $k$ is greater than $n$, one of the factors is $0$, and the number is $0$. If $k$ is not greater than $n$, then $n^{\underline k}=\frac{n!}{(n-k)!}$.
 
-One says "$n$ to the falling $k$". The line under the $k$ tells you that the factors go down. For the flags it is $6^{\underline{3}} = 6 \cdot 5 \cdot 4 = 120$.
+*Why it is true.* However the first places were filled, the number of things that are left is always the same: one fewer at each step. So the product rule may multiply these numbers.
 
-There is a small step in this, and Alice has seen it. The rule of product does not ask that the second choice is made from the same things each time. After red you choose from other flags than after blue. It only asks that the *number* of choices is the same each time, and it is always five.
+## Alice's notebook
 
-If you use all $n$ things, the row is called a **permutation**. The number of permutations is
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Arrangement | Three flags on a rope, read from the top | Signals, passwords without a repeated sign, the first three places in a race |
+| Falling factorial | A drawer that has one flag fewer at each step | Counting without a list |
+| Permutation | All flags go up, and only the order is left | Queues, seating plans, the order of cards |
+| A thing may come again | A drawer with many flags of each kind | Number locks, where $n^k$ is right |
+| The next line | The tail falls, so the number before it must grow | Writing down all orders and leaving none out |
 
-$$n! = n\,(n-1)\cdots 2 \cdot 1,$$
+## Think about it
 
-and one says "$n$ factorial". Three flags can hang in $3! = 6$ orders. All six flags could hang in $6! = 720$ orders, if the cook had a taller door.
+1. Ten people run a race, and nobody arrives together with another. In how many ways can the first three places go?
+2. In a second drawer lie many flags of each of the six kinds. How many signals of three flags have at least two flags of the same kind?
+3. Which line comes after 1432 in the book of the small mast? And what is the last line of the big book, with three flags out of six?
 
-The lock is different. There the same number may come twice, and so it is $n \cdot n \cdots n = n^k$. Before you count, ask what happens to a thing after you have used it. Does it go back into the drawer, or does it stay on the rope?
-
-![Figure 5. All 120 signals. The top flag is the same in each row of twenty. The twenty from the old book have a frame.](figs/1-all.svg)
-
-::: verse
-| Red over blue is a boat with some bread,
-| blue over red is a boat full of thread.
-| Nothing was added, and nothing was lost:
-| only the two on the rope have been crossed.
-|
-| Six for the top of it, then five, then four,
-| and after that nothing is new any more.
-| A hundred and twenty go by on the sea,
-| and all of them come from one drawer, says he.
-
-*Fendrisk made it and sent it from the tower. It took him the whole afternoon, and three boats asked him to say it again.*
+::: {.answers}
+**Answers.** 1. $10\cdot9\cdot8=720$, because there are ten people for the first place, nine for the second and eight for the third. 2. All signals together are $6^3=216$. Of these, 120 have three different flags. So $216-120=96$ have at least two flags of the same kind. 3. The tail 432 falls, and 1 stands before it. The smallest larger number is 2, the exchange gives 2431, and the tail turned round gives 2134. The last line of the big book is 654. With the flags of the drawer behind it, it reads 654321, and this falls all the way.
 :::
 
-## Try it at home: the washing line
+## History notes
 
-Take six socks that all look different, and a piece of string. Hang three of them in a row. That is a signal, and there are 120 of them. Together with somebody else you can write down what ten of them mean: *come down, there is cake*, or *do not come in, I am thinking*.
+**A word that was in the book.** Before the battle of Trafalgar in 1805, Admiral Nelson wanted to tell his fleet: "England confides that every man will do his duty." His signal officer Pasco asked to put "expects" in place of "confides", because "expects" is in the vocabulary, and "confides" must be spelt. Nelson agreed. The signal needed twelve hoists of flags, eight for whole words and four for the letters of "duty". A code of this kind gives a number to each word, and a word that has no number costs one hoist for each letter.
 
-Now ask your friend to read the signal from the other side of the string. The first sock is the last one there, and the cake turns into something else. Hang the string from top to bottom, and it does not matter any more from where one looks. Now you know why flags hang one under the other.
+*Source: "Admiral Lord Nelson and his Navy", page on the signal "England expects", aboutnelson.co.uk.*
 
-::: {.play #flag-rope}
-![](figs/play-still.svg)
+**Twelve bells.** English bell ringers ring a row of bells in one order, then in another. A book of 1671, "Tintinnalogia", prints a table of how many orders there are: 6 for three bells, 24 for four, 5040 for seven, and 479,001,600 for twelve. The book also says how long twelve men would need for all of them, if they ring 720 orders in an hour, day and night: more than seventy-five years. These numbers are the factorials.
 
-**Which boat is it?** Fendrisk has written the 120 boats in a list, in the order of the drawer. Boat 1 has red, blue and yellow, and boat 120 has striped, black and white. A boat calls out its number. Hoist its three flags, from top to bottom. If you have the wrong boat, he tells you which one it is. After two or three boats you need no list any more. *On paper: cut out six strips in six colours and lay the signals 1 to 24 one after the other. What changes the most, and what changes the least?*
-:::
-
-## Puzzles
-
-1. How many signals are there with one flag, with two, with four, with five and with all six? Two of the numbers are the same. Why?
-2. In Fendrisk's list, boat 20 has red, striped and black. Which flags does boat 21 have?
-3. The sewing room makes three flags for each of the 120 boats. How many red ones must it sew?
-
-::: answers
-**1.** 6, then 6 · 5 = 30, then 6 · 5 · 4 · 3 = 360, then 720, and then 720 again. When five flags hang on the rope, one is left in the drawer, and it can go only to the last place. So each signal with five flags belongs to exactly one with six. **2.** Blue, red and yellow. With red at the top there are 5 · 4 = 20 signals, and boat 20 was the last of them. So the top flag changes to blue, and below it come the first flags that are still in the drawer. **3.** 60. The boats need 3 · 120 = 360 flags, and no colour is better than another, so each of the six comes 360 : 6 = 60 times.
-:::
-
-## Where the story is not quite true
-
-On real ships there are far more flags. The International Code has one for each letter, and with three different ones out of 26 you can make 26 · 25 · 24 = 15,600 signals. For the drawer we also said that no flag may come twice, because the tower has only one of each. Real ships have found a way round that, and it is on the second card.
-
-And red over blue is a different signal from blue over red only because the rope has a top. If the wind took the rope and laid it in a heap on the deck, there would be twenty heaps and not 120. The order is not in the flags. It is in the rope.
-
-## On the landing
-
-There were three plates in the evening, and Oliver washed them fast. Then he kept the dishcloth in his pocket, far down, so that it could not say anything.
-
-"You know what it means," said Alice. She was drawing the six flags in her book. "If somebody hangs up his flags the wrong way round, he isn't wrong any more. He's somebody else."
-
-"Then they must simply all do it right," said Oliver. "All 120 of them." He ate a walnut. It was the sixth one. The seventh lay on the planks and looked at him.
-
-Professor Abel had borrowed the old book and was reading it, as other people read the newspaper. "Five of the flags can also hang alone," he said. "Red is *stop*. Blue is *fish*. Yellow is *is anybody there?* White is *good night*. And black is *dinner*, which I find a little sad."
-
-"And the striped one?" asked Alice.
-
-He turned the page and held it into the light of the lamp. At the top there was a small striped flag, painted with care, green and blue and green, with the brown bar. Below it there was nothing.
-
-"Somebody has forgotten it," said Oliver.
-
-"Somebody has painted it," said the professor. "One doesn't do that for nothing." And he put a walnut shell between the pages, so that he would find the place again.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**It really happened · A word that was too long**
-
-Before the battle of Trafalgar in 1805, Admiral Nelson wanted to send a sentence to his whole fleet: "England confides that every man will do his duty." His flag lieutenant John Pasco asked if he might take "expects" and not "confides". For "expects" there was a number in the signal book, but "confides" would have to be spelt. Nelson agreed. The signal needed twelve hoists. The word "duty" was not in the book either, so four of the twelve were only for its letters: 4, 21, 19 and 24. In that alphabet, U was the letter number 21 and T was number 19.
-
-*Source: "England expects that every man will do his duty", navalmarinearchive.com.*
-:::
-
-::: card
-**At work today · The flag that means "the same again"**
-
-Many ships have only one set of signal flags on board. Then no flag can hang on the rope twice. The International Code of Signals has an answer to that. With the letters and the numbers come three long flags that are called substitutes. The first one means "the top flag again", the second one means "the second flag again", and the third one means "the third flag again". So the signal VV is the flag V with the first substitute under it. For the number 1100 a ship hoists 1, first substitute, 0, third substitute. No substitute may come twice in the same group.
-
-*Source: International Code of Signals, United States edition, Pub. 102, Chapter 1.*
-:::
-
-::: links
-**Next tale:** 2.2, *The Crew Has No Order*, where ten people want to row the boat of the mayor, and it has four seats.
-
-**Look back:** 1.4, *In or Out, for Each Nail*. The lock of the nail box had 1,000 numbers, because no wheel notices what the other wheels are doing.
-
-**A postcard from the station D2** (Combinatorics): *"Dear Oliver, four guests met at our door. Each one may shake hands with one other guest, or with nobody. That can happen in ten ways, and they began again from the front after each one. Edmund & Sons, Mirror Branch."*
-
-**In the Math3 Handbook:** D1, section 2.1, the definitions `def:permutation` and `def:falling-factorial`, the theorems `thm:count-injections` and `thm:count-permutations`, the algorithm `alg:next-permutation` and the pitfall `pit:sel-repetition`.
-:::
+*Source: Tintinnalogia, or, the Art of Ringing, London 1671, Project Gutenberg, book 18567.*

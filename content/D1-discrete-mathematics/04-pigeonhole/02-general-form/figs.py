@@ -1,123 +1,160 @@
-"""The pictures of D1 4.2: ninety guests, nine cups of tea and one plank."""
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, line, person, save, text
+"""The seven pictures of D1 4.2: the empty line, ten in three holes, the ceiling, dealt peas, Saturday night, ten bags in a ring, and the road."""
+from math import ceil, cos, pi, sin
 
-OAK, DARK, WALL, NIGHT = '#c49a6a', '#3a2c20', '#efe4cc', '#46506e'
-GREYS = ['#8e99a8', '#a9b1ba', '#7c8796', '#b8a99a', '#96a0ad', '#c3c7cb', '#858f9b', '#a39488', '#9aa6b5', '#707b8a']
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
+from sums import EVEN, NIGHT, RING, M, N, threes
 
-
-def pigeon(x, y, s=1.0, c='#8e99a8', look=1, legs=True):
-    """A pigeon; (x, y) is the point between its feet."""
-    g = (f'<path d="M-3 -9 L-5 0 H-1 M5 -9 L5 0 H9" fill="none" stroke="{RED}" stroke-width="2" stroke-linecap="round"/>' if legs else '')
-    g += f'<path d="M-14 -18 L-36 -11 L-34 -5 L-12 -8 Z" fill="{c}" stroke="{INK}" stroke-width="1"/><path d="M-20 -14 C-14 -30 6 -32 13 -44 C20 -48 26 -42 24 -34 C22 -18 12 -6 -4 -7 C-12 -7 -18 -9 -20 -14 Z" fill="{c}" stroke="{INK}" stroke-width="1.1"/>'
-    g += f'<path d="M-24 -12 C-14 -25 0 -25 6 -20 C2 -11 -10 -9 -24 -12 Z" fill="#fff" opacity=".38"/><path d="M12 -36 C16 -30 21 -30 24 -33 C22 -24 18 -20 14 -18 C10 -24 10 -30 12 -36 Z" fill="#4d7c5a" opacity=".55"/><path d="M24 -41 L32 -38 L24 -36 Z" fill="{GOLD}" stroke="{INK}" stroke-width=".8"/><circle cx="19" cy="-41" r="1.9" fill="{INK}"/>'
-    return f'<g transform="translate({x:.1f} {y:.1f}) scale({s*look} {s})">{g}</g>'
-
-
-def eyes(x, y, s=1.0):
-    return ''.join(f'<circle cx="{x+d*s:.1f}" cy="{y:.1f}" r="{2.6*s:.1f}" fill="#ffd76a"/>' for d in (-5, 5))
-
-
-def gurrisk(x, y, s=1.0, look=1, arm=-40):
-    """The postmaster: small, in a grey coat and a flat cap."""
-    return person(('officer', dict(h=112, coat='#7b7f77', hair='#d5d2ca', legs='#4a4a45')), x, y, s, look, arm)
-
-
-def mid(i, x, y, w, h):
-    """The middle of the floor of hole i (1 to 9)."""
-    r, c = divmod(i-1, 3)
-    return x+(c+.5)*w, y+(r+1)*h-10
-
-
-def holes(x, y, w, h, wood=OAK):
-    """The nine holes in the oak, in three rows."""
-    b = [f'<rect x="{x-14}" y="{y-12}" width="{3*w+28}" height="{3*h+22}" rx="6" fill="{wood}" stroke="#7a5830" stroke-width="2.5"/>']
-    for i in range(1, 10):
-        u, v = mid(i, x, y, w, h); a = w*.37
-        b += [f'<path d="M{u-a:.1f} {v:.1f} V{v-h*.42:.1f} C{u-a:.1f} {v-h*.76:.1f} {u+a:.1f} {v-h*.76:.1f} {u+a:.1f} {v-h*.42:.1f} V{v:.1f} Z" fill="{DARK}" stroke="#6d4f30" stroke-width="2"/>',
-              line(u-a-5, v+1, u+a+5, v+1, '#8a6436', 4), f'<circle cx="{u-w*.41:.1f}" cy="{v-h*.72:.1f}" r="9.5" fill="{GOLD}" stroke="#7a5830"/>', text(u-w*.41, v-h*.72+5, i, 14, INK)]
-    return ''.join(b)
+WOOD, STRAW, FEATHER = '#ead9b5', '#d9b65a', '#8fa3b5'
+GURRISK = ('edmund', dict(h=108, coat='#8a6a4a', hair='#b9b4aa'))
+TEXT = {
+    'en': dict(
+        form=('9 bowls', 'How many places?', 'at least two'), guests='100 guests', full='full at 9', tenth='the tenth', average='average', hole='hole', kg='{} kg',
+        road=[('Suppose less', 'at most 11 in each hole'), ('Add up', '9 times 11 is only 99'), ('The promise', 'some hole has 12 or more'),
+              ('An arrangement', 'dealt out: 12 and 11'), ('Best promise', '13 cannot be promised'), ('Averages', 'one is at least average')],
+        titles=['Gurrisk holds an order form for nine bowls. Beside him are a hundred pigeons in ten rows of ten and a wall with nine holes',
+                'Three holes with three pigeons each hold nine. The tenth pigeon goes to the third hole, which then has four',
+                'A line of numbers. From 3.33 an arrow goes up to 4, from 11.11 an arrow goes up to 12, and 11 is its own ceiling',
+                'Nine columns of peas: hole 1 has twelve and the holes 2 to 9 have eleven. The dashed line of the average is a little above eleven',
+                'Nine columns with 14, 12, 9, 13, 12, 12, 13, 8 and 7 pigeons. Six of them are higher than the dashed line of the average',
+                'Ten bags in a ring in the order 10, 1, 4, 9, 5, 3, 7, 8, 2, 6. The bags 4, 9 and 5 are joined and weigh 18 kilos together',
+                'Six boxes: suppose less, add up, the promise, an arrangement, best promise, averages']),
+    'vi': dict(
+        form=('9 cái bát', 'Bát mấy chỗ?', 'ít nhất hai'), guests='100 khách', full='chín con là đầy', tenth='con thứ mười', average='trung bình', hole='ô', kg='{} kg',
+        road=[('Giả sử ít hơn', 'mỗi ô nhiều nhất 11 con'), ('Cộng lại', '9 lần 11 mới được 99'), ('Lời hứa', 'có ô từ 12 con trở lên'),
+              ('Một cách xếp', 'chia lần lượt: 12 và 11'), ('Lời hứa tốt nhất', 'không thể hứa 13'), ('Số trung bình', 'có ô ít nhất bằng mức ấy')],
+        titles=['Ông Gurrisk cầm phiếu đặt mua chín cái bát. Bên cạnh là một trăm con bồ câu xếp thành mười hàng, mỗi hàng mười con, và bức tường có chín ô',
+                'Ba ô, mỗi ô ba con, chứa chín con. Con thứ mười vào ô thứ ba, và ô ấy có bốn con',
+                'Một trục số. Từ 3,33 mũi tên đi lên 4, từ 11,11 mũi tên đi lên 12, còn 11 là trần của chính mình',
+                'Chín cột hạt đậu: ô 1 có mười hai hạt, các ô từ 2 đến 9 có mười một hạt. Đường nét đứt của số trung bình cao hơn mười một một chút',
+                'Chín cột với 14, 12, 9, 13, 12, 12, 13, 8 và 7 con bồ câu. Sáu cột cao hơn đường nét đứt của số trung bình',
+                'Mười bao xếp thành vòng theo thứ tự 10, 1, 4, 9, 5, 3, 7, 8, 2, 6. Ba bao 4, 9 và 5 được nối với nhau, cả ba nặng 18 kg',
+                'Sáu khung: giả sử ít hơn, cộng lại, lời hứa, một cách xếp, lời hứa tốt nhất, số trung bình']),
+}
 
 
-def shelf(x, y, w, h, rows=7, cols=4):
-    """The letter shelf that nobody has ever moved."""
-    b = [f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="#8a6238" stroke="#5d4122" stroke-width="3"/>']
-    a, d = (w-12)/cols, (h-12)/rows
-    for r in range(rows):
-        for c in range(cols):
-            u, v = x+6+c*a, y+6+r*d
-            b += [f'<rect x="{u+3:.1f}" y="{v+3:.1f}" width="{a-6:.1f}" height="{d-6:.1f}" fill="#5d4122"/>']
-            b += [f'<rect x="{u+6+j*5:.1f}" y="{v+d*.32-(r*3+c*5+j)%4*2:.1f}" width="4" height="{d*.68-5+(r*3+c*5+j)%4*2:.1f}" fill="{("#fffdf7", "#f3e2b8", "#dfe8ee")[(r+c+j) % 3]}"/>' for j in range((r*5+c*3) % 4+1)]
-    return ''.join(b)
+def pigeon(s, x, y, k=1.0, colour=FEATHER, look=1):
+    """A pigeon that stands at (x, y)."""
+    s.add(f'<g transform="translate({x} {y}) scale({k * look} {k})"><path d="M-3 -6V0M4 -6V0" stroke="{ORANGE}" stroke-width="2"/>'
+          f'<path d="M-15 -14 L-31 -9 L-28 -18 Z" fill="{colour}" stroke="{INK}"/><ellipse cx="0" cy="-15" rx="17" ry="11" fill="{colour}" stroke="{INK}"/>'
+          f'<path d="M-13 -16 Q0 -26 7 -13 Q-3 -7 -13 -16Z" fill="#fff" fill-opacity=".45" stroke="{INK}" stroke-width=".8"/>'
+          f'<path d="M21 -31 l9 3 l-9 3 Z" fill="{STRAW}" stroke="{INK}" stroke-width=".8"/><circle cx="15" cy="-28" r="8" fill="{colour}" stroke="{INK}"/><circle cx="17" cy="-29.5" r="1.5" fill="{INK}"/></g>')
 
 
-COUNT = (9, 14, 11, 12, 8, 15, 10, 11, 10)
-MOVED = (11, 11, 11, 11, 11, 12, 11, 11, 11)
-CUPS = (.62, .80, .55, .72, .90, .60, .70, .50, .66)
+def form(t, num):
+    s = Sheet(700, 330)
+    s.add(kit.person(GURRISK, 70, 300, 1.35, 1, 25))
+    s.rect(132, 40, 158, 118, '#fff', INK, 1.4, r=4)
+    s.text(211, 68, t['form'][0], bold=True)
+    s.text(211, 96, t['form'][1])
+    s.text(211, 132, t['form'][2], '#8a6a4a', italic=True)
+    s.line(150, 140, 272, 140, GREY, 1.2)
+    s.line(166, 126, 258, 126, ORANGE, 2)
+    for k in range(M):
+        pigeon(s, 318 + k % 10 * 20.5, 62 + k // 10 * 24, .42)
+    s.text(410, 312, t['guests'], bold=True)
+    s.rect(536, 72, 150, 150, WOOD, INK, 1.6, r=6)
+    for k in range(9):
+        s.dot(561 + k % 3 * 50, 97 + k // 3 * 50, '#5a4632', 19)
+    s.text(611, 262, '?', ORANGE, size=30, bold=True)
+    return s
 
 
-def cup(x, y, w, h, full, c):
-    """A cup without a front: one sees how high the tea stands."""
-    t = y-h*full
-    g = f'<path d="M{x+w/2-1:.1f} {y-h*.75:.1f} c16 -2 16 {h*.5:.1f} -3 {h*.5:.1f}" fill="none" stroke="{c}" stroke-width="5"/>'
-    g += f'<path d="M{x-w/2:.1f} {y-h:.1f} L{x-w*.36:.1f} {y:.1f} H{x+w*.36:.1f} L{x+w/2:.1f} {y-h:.1f} Z" fill="#fffdf7" stroke="{c}" stroke-width="4" stroke-linejoin="round"/>'
-    a, b = w*(.36+.14*full)-3, w*.36-2
-    return g + f'<path d="M{x-a:.1f} {t:.1f} L{x-b:.1f} {y-2:.1f} H{x+b:.1f} L{x+a:.1f} {t:.1f} Z" fill="#b5702c"/>'
+def three(t, num):
+    s = Sheet(700, 190)
+    for k in range(3):
+        x = 22 + k * 170
+        s.rect(x, 40, 158, 92, WOOD, INK, 1.5, r=24)
+        s.text(x + 79, 28, '3 + 1 = 4' if k == 2 else 3, bold=True)
+        for j in range(3):
+            pigeon(s, x + 32 + j * 48, 122, .85)
+    pigeon(s, 610, 122, 1, '#e9a15f', -1)
+    s.arrow(574, 100, 532, 88, ORANGE, 2.5)
+    s.text(610, 152, t['tenth'])
+    s.size(22, 154, 520, 154, t['full'])
+    return s
 
 
-def stack(x, y, n, over, c=BLUE, w=17):
-    """n small marks in a column that stands on (x, y); the marks after the first `over` are red."""
-    return ''.join(f'<rect x="{x-w/2:.1f}" y="{y-(k+1)*15:.1f}" width="{w}" height="12" rx="4" fill="{c if k < over else RED}"/>' for k in range(n))
+def ceiling(t, num):
+    s = Sheet(700, 190)
+    for x0, first, unit, values in ((30, 2, 120, (10 / 3,)), (380, 11, 240, (100 / 9, 11.0))):
+        s.line(x0, 130, x0 + 290, 130)
+        for k in range(240 // unit + 1):
+            x = x0 + 25 + k * unit
+            s.line(x, 122, x, 138)
+            s.text(x, 162, first + k)
+        for v in values:
+            x = x0 + 25 + (v - first) * unit
+            s.dot(x, 130, BLUE, 6)
+            if v == int(v):
+                s.text(x, 60, f'⌈{int(v)}⌉ = {int(v)}', bold=True)
+                s.line(x, 72, x, 116, ORANGE, 2.5)
+                s.poly([(x, 122), (x - 6, 109), (x + 6, 109)], ORANGE)
+                continue
+            s.text(x + (10 if first == 11 else 0), 112, num(v), BLUE, bold=True)
+            top = x0 + 25 + (ceil(v) - first) * unit
+            s.path(f'M{x} 92 Q{(x + top) / 2:.0f} 40 {top - 3} 112', stroke=ORANGE, width=2.5)
+            s.poly([(top, 121), (top - 9, 108), (top + 4, 107)], ORANGE)
+            s.text(top, 60, f'⌈{num(v)}⌉ = {ceil(v)}', bold=True, at='middle')
+    return s
 
 
-if __name__ == '__main__':
-    # ---- 1: a hundred pigeons
-    b = [f'<rect width="800" height="470" fill="{WALL}"/><path d="M0 0 H800 V22 H0 Z" fill="#a07a4a"/><rect y="406" width="800" height="64" fill="#c9a473"/>']
-    b += [f'<rect y="{y}" width="800" height="9" fill="#a07a4a" stroke="#7a5830"/>' for y in (62, 108)] + [line(0, 432, 800, 432, '#a9834f', 1.4)]
-    H = (48, 148, 88, 82); b += [holes(*H), shelf(356, 117, 128, 289, 6)]
-    n = 0
-    for y, m in ((62, 24), (108, 24)):
-        for k in range(m):
-            b += [pigeon(22+k*33, y, .62, GREYS[(k*7+y) % 10], 1 if (k*k+y) % 3 else -1)]; n += 1
-    for i in range(1, 10):
-        u, v = mid(i, *H)
-        for d in ((-12, 12) if i % 2 else (0,)): b += [pigeon(u+d, v, .55, GREYS[(i+d) % 10], 1 if d < 1 else -1)]; n += 1
-    b += [person('oliver', 560, 436, 1.3, 1, 60), person('alice', 640, 436, 1.3, -1, 10), gurrisk(734, 440, 1.35, -1, -10)]
-    b += [pigeon(734, 283, .7, GREYS[3], -1)]
-    for x, y, k, d in ((40, 440, 1, 1), (92, 458, 5, 1), (140, 436, 8, -1), (190, 460, 2, 1), (238, 440, 0, -1), (290, 458, 6, 1), (340, 440, 4, 1), (392, 460, 9, -1), (438, 440, 7, 1), (484, 462, 3, -1), (600, 462, 5, 1), (676, 462, 1, -1), (782, 462, 8, -1), (508, 400, 6, 1), (520, 200, 1, 1), (560, 205, 7, -1)):
-        if y > 210: b += [pigeon(x, y, .7, GREYS[k], d)]; n += 1
-    save('2-guests.svg', 800, 470, b, 'The room of the pigeon post is full of pigeons. They sit in two long rows on the rafters, in the holes, on the floor and on the cap of the postmaster. Oliver points up at them')
+def columns(s, row, t, num, colour):
+    x0, base, u = 62, 262, 16
+    for k, n in enumerate(row):
+        x = x0 + k * 58
+        s.rect(x, base - n * u, 42, n * u, colour(n), INK, 1.2, r=2, opacity=.85)
+        for j in range(1, n):
+            s.line(x, base - j * u, x + 42, base - j * u, '#fff', 1)
+        s.text(x + 21, base - n * u - (12 if n == M // N else 7), n, bold=True)
+        s.text(x + 21, base + 21, k + 1)
+    s.text(x0 - 14, base + 21, t['hole'], at='end')
+    s.line(x0 - 12, base, x0 + 9 * 58 - 4, base)
+    y = base - M / N * u
+    s.line(x0 - 12, y, x0 + 9 * 58 - 4, y, INK, 2, '7 5')
+    s.text(x0 + 9 * 58 + 4, y - 3, t['average'], at='start', size=15)
+    s.text(x0 + 9 * 58 + 4, y + 16, num(M / N), at='start', size=15, bold=True)
 
-    # ---- 2: the tea
-    b = [f'<rect width="800" height="330" fill="{WALL}"/><rect y="236" width="800" height="94" fill="#b98a55"/><rect y="236" width="800" height="7" fill="#8a6238"/>']
-    b += [person('oliver', 118, 300, 1.6, 1, 24), person('alice', 430, 300, 1.6, -1, 0), person('abel', 610, 330, 1.6, -1, 0), '<rect y="240" width="800" height="90" fill="#b98a55"/><rect y="236" width="800" height="7" fill="#8a6238"/>']
-    b += [f'<g transform="translate(196 158) rotate(16)"><path d="M-34 -22 C-46 24 46 24 34 -22 Z" fill="#7d99a8" stroke="{INK}" stroke-width="2"/><path d="M34 -8 C52 -8 50 -26 64 -30" fill="none" stroke="#7d99a8" stroke-width="9"/><path d="M-36 -14 C-62 -16 -56 16 -34 8" fill="none" stroke="#7d99a8" stroke-width="7"/><path d="M-30 -24 C-24 -38 24 -38 30 -24 Z" fill="#93adba" stroke="{INK}" stroke-width="2"/><circle cx="0" cy="-39" r="5" fill="{GOLD}"/></g>', '<path d="M264 156 C272 170 272 190 272 206" fill="none" stroke="#b5702c" stroke-width="4"/>']
-    for i, (f, w, h, c) in enumerate(zip(CUPS, (54, 42, 60, 46, 38, 56, 44, 62, 48), (52, 60, 44, 62, 58, 48, 66, 42, 54), ('#4d7c5a', '#a63d2f', '#3b6fa0', '#c79a2b', '#6b5b8c', '#4d7c5a', '#a63d2f', '#3b6fa0', '#c79a2b'), strict=True)):
-        b += [cup(280+i*58, 262+(i % 2)*42, w, h, f, c)]
-    save('2-tea.svg', 800, 330, b, 'Oliver pours tea from a pot. Alice and the professor stand behind the table and look on. On the table are nine cups, and each has another shape. The tea stands at another height in each of them')
 
-    # ---- 3: the night count
-    b = [line(40, 290, 780, 290, INK, 2)]
-    for i, c in enumerate(COUNT):
-        x = 84+i*80; b += [stack(x, 288, c, 11, '#7c8796', 34), text(x, 288-c*15-(28 if c == 10 else 9), c, 26, RED if c > 11 else INK), f'<circle cx="{x}" cy="312" r="13" fill="{GOLD}" stroke="#7a5830"/>', text(x, 318, i+1, 17)]
-    y = 288-100/9*15
-    b += [line(36, y, 786, y, RED, 2.5, 'stroke-dasharray="9 6"')]
-    save('2-count.svg', 800, 336, b, 'Nine columns for the nine holes, with 9, 14, 11, 12, 8, 15, 10, 11 and 10 marks. A dashed red line lies a little above the eleventh mark. The columns with 14, 12 and 15 go above it')
+def peas(t, num):
+    s = Sheet(700, 295)
+    columns(s, EVEN, t, num, lambda n: ORANGE if n > 11 else STRAW)
+    return s
 
-    # ---- 4: seven pigeons move, and the plank goes under hole 6
-    b = [line(40, 290, 780, 290, INK, 2)]
-    for i, (old, new) in enumerate(zip(COUNT, MOVED, strict=True)):
-        x = 84+i*80; keep = min(old, new)
-        b += [stack(x, 288, keep, 99, '#7c8796', 34)] + [f'<rect x="{x-17}" y="{288-(k+1)*15}" width="34" height="12" rx="4" fill="{GREEN}"/>' for k in range(keep, new)] + [f'<rect x="{x-17}" y="{288-(k+1)*15}" width="34" height="12" rx="4" fill="none" stroke="{RED}" stroke-width="1.6" stroke-dasharray="4 3"/>' for k in range(keep, old)]
-        b += [text(x, 288-max(old, new)*15-9, new, 26), f'<circle cx="{x}" cy="{322 if i == 5 else 312}" r="13" fill="{GOLD}" stroke="#7a5830"/>', text(x, 328 if i == 5 else 318, i+1, 17)]
-    b += [f'<rect x="{84+5*80-32}" y="292" width="64" height="12" fill="#b08a5b" stroke="#6d4f30" stroke-width="1.6"/><circle cx="{84+5*80-24}" cy="298" r="2" fill="{INK}"/><circle cx="{84+5*80+24}" cy="298" r="2" fill="{INK}"/>']
-    save('2-plank.svg', 800, 344, b, 'The nine columns after the change. Seven marks have gone from the second, the fourth and the sixth column to four others. Now eight columns have 11 marks, and the sixth has 12. A plank lies under it')
 
-    # ---- the play, before it starts
-    from math import cos, pi, sin
-    ring = (10, 1, 4, 9, 5, 3, 7, 8, 2, 6)
-    b = [f'<rect width="418" height="250" fill="{WALL}"/><circle cx="209" cy="125" r="66" fill="#c49a6a" stroke="#7a5830" stroke-width="3"/>']
-    for i, v in enumerate(ring):
-        x, y = 209+98*cos(2*pi*i/10-pi/2), 125+98*sin(2*pi*i/10-pi/2)
-        b += [f'<circle cx="{x:.1f}" cy="{y:.1f}" r="20" fill="{"#f3dfa6" if i in (6, 7, 8) else PAPER}" stroke="#8a6436" stroke-width="2"/>', text(x, y+7, v, 20)]
-    b += [text(209, 137, '?', 40, RED)]
-    save('play-still.svg', 418, 250, b, 'A round table with the numbers 1 to 10 in a mixed order. Three neighbours are yellow, and a question mark stands in the middle')
+def night(t, num):
+    s = Sheet(700, 295)
+    columns(s, NIGHT, t, num, lambda n: ORANGE if n > M / N else FEATHER)
+    return s
+
+
+def ring(t, num):
+    s = Sheet(700, 330)
+    at = [(350 + 200 * sin(2 * pi * k / 10), 172 - 118 * cos(2 * pi * k / 10)) for k in range(10)]
+    s.ring(350, 172, 200, 118)
+    first = 2
+    s.poly([at[first + j] for j in range(3)], stroke=ORANGE, width=9, closed=False)
+    for k, (x, y) in enumerate(at):
+        on, r = first <= k < first + 3, 15 + RING[k] * 1.3
+        s.path(f'M{x - r:.1f} {y + r * .8:.1f}Q{x - r * 1.15:.1f} {y - r * .5:.1f} {x - r * .3:.1f} {y - r * .75:.1f}L{x - r * .45:.1f} {y - r * 1.1:.1f}H{x + r * .45:.1f}L{x + r * .3:.1f} {y - r * .75:.1f}Q{x + r * 1.15:.1f} {y - r * .5:.1f} {x + r:.1f} {y + r * .8:.1f}Z',
+               '#f3d9b0' if on else WOOD, INK, 1.4)
+        s.text(x, y + 9, RING[k], bold=True, size=18)
+    a, b, c = RING[first:first + 3]
+    assert a + b + c == threes(RING)[first] == 18
+    s.text(350, 170, f'{a} + {b} + {c} = {a + b + c}', bold=True, size=20)
+    s.text(350, 196, t['kg'].format(18), size=16)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip((form, three, ceiling, peas, night, ring, road), t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)

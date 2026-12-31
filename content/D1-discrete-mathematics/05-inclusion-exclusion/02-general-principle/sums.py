@@ -1,51 +1,57 @@
-"""The numbers of D1 5.2: four damages, fifteen lists, and the partner of each list."""
-from itertools import combinations, permutations
-from math import comb, gcd
+"""The numbers of 5.2: sixteen lists for four faults, one letter at a time, and the numbers with a 1, a 2 and a 3."""
+from itertools import chain, combinations, product
+from math import comb
 
-# How many letters lie in each part: (wet, torn, footprints), and how many of these have a pecked corner.
-PART = {(1, 0, 0): 30, (0, 1, 0): 20, (0, 0, 1): 10, (1, 1, 0): 40, (1, 0, 1): 12, (0, 1, 1): 8, (1, 1, 1): 20, (0, 0, 0): 20}
-PECK = {(1, 0, 0): 3, (0, 1, 0): 3, (0, 0, 1): 2, (1, 1, 0): 10, (1, 0, 1): 4, (0, 1, 1): 2, (1, 1, 1): 8, (0, 0, 0): 4}
-LETTERS = [(*p, k < PECK[p]) for p, n in PART.items() for k in range(n)]
-LISTS = [J for r in range(1, 5) for J in combinations(range(4), r)]
-
-
-def on(J): return sum(all(x[i] for i in J) for x in LETTERS)
+FAULTS = 'ABCD'  # wet, torn, paw prints, no stamp
+LETTERS = 175
+SIZE = {'': 175, 'A': 102, 'B': 88, 'C': 50, 'D': 36, 'AB': 60, 'AC': 32, 'AD': 25, 'BC': 28, 'BD': 23, 'CD': 16,
+        'ABC': 20, 'ABD': 18, 'ACD': 12, 'BCD': 10, 'ABCD': 8}
 
 
-assert len(LETTERS) == 160 and len(LISTS) == 15 == 4+6+4+1 and [on((i,)) for i in range(4)] == [102, 88, 50, 36]
-assert [on(J) for J in combinations(range(4), 2)] == [60, 32, 25, 28, 23, 16]
-assert [on(J) for J in combinations(range(4), 3)] == [20, 18, 12, 10] and on((0, 1, 2, 3)) == 8
-S = [sum(on(J) for J in combinations(range(4), r)) for r in range(1, 5)]
-assert S == [276, 184, 60, 8] and [276, 276-184, 276-184+60, 276-184+60-8] == [276, 92, 152, 144]
-assert sum(any(x) for x in LETTERS) == 144 == 140+4 and 160-144 == 16 and 152+16 == 168 == 160+8 and 50-4 == 46
-# The number on the wall: on how many lists does one letter with m faults stand, and what is left of its slips?
-for m in range(1, 11):
-    give, take = sum(comb(m, r) for r in range(1, m+1, 2)), sum(comb(m, r) for r in range(2, m+1, 2))
-    assert give == 2**(m-1) and take == give-1
-assert (4-6+4, 5-10+10-5, 5+10+10+5+1, 5+10+1, 10+5) == (2, 0, 31, 16, 15) and 2**10-1 == 1023 and 4+4 == 8 and 6+1 == 7
-# The partner of a list: put "wet" in, or take it out.
-for J in LISTS:
-    K = tuple(sorted(set(J) ^ {0}))
-    assert (K == ()) == (J == (0,)) and (K == () or (len(K)-len(J)) % 2 == 1)
-# Any order of the four kinds of work ends at the same number.
-assert {sum(o) for o in permutations([276, -184, 60, -8])} == {144} and -184-8 == -192
-# The play: two cards go together if they differ in one damage. Whatever the reader does, the last card alone is one that gives.
-for m in (3, 4):
-    cards = [J for r in range(1, m+1) for J in combinations(range(m), r)]
-    assert sum(1 if len(J) % 2 else -1 for J in cards) == 1
+def groups(faults):
+    """All groups of the faults, from the empty group to all of them."""
+    return [''.join(g) for g in chain.from_iterable(combinations(faults, j) for j in range(len(faults) + 1))]
 
 
-def pairs(left):  # can these sheets be taken down two and two?
-    if not left: return True
-    a, *rest = left
-    return any(bin(a ^ b).count('1') == 1 and pairs([x for x in rest if x != b]) for b in rest)
+def exactly(j):
+    """The number of letters that have the faults of j and no other fault."""
+    return sum((-1) ** (len(k) - len(j)) * SIZE[k] for k in groups(FAULTS) if set(j) <= set(k))
 
 
-# Each sheet that gives can be the one that is left, and no sheet that takes.
-assert all(pairs([x for x in range(1, 16) if x != stay]) == (bin(stay).count('1') % 2 == 1) for stay in range(1, 16))
+S = [sum(SIZE[g] for g in groups(FAULTS) if len(g) == j) for j in range(5)]
+RUNNING = [sum((-1) ** i * S[i] for i in range(j + 1)) for j in range(5)]
+BY_NUMBER = [sum(exactly(g) for g in groups(FAULTS) if len(g) == j) for j in range(5)]
 
-# The secret and the puzzles.
-free = [n for n in range(1, 211) if gcd(n, 210) == 1]
-assert 210-(105+70+42+30)+(35+21+15+14+10+6)-(7+5+3+2)+1 == 48
-assert 2**6-1 == 63 and 2**5 == 32 and 32-31 == 1
-assert 276-184+60-(160-16) == 8
+
+def with_all(digits, places):
+    """How many numbers with so many places have every one of the first `digits` digits 1, 2, 3."""
+    return sum((-1) ** j * comb(digits, j) * (10 - j) ** places for j in range(digits + 1))
+
+
+if __name__ == '__main__':
+    assert len(SIZE) == 16 == 2 ** 4 and set(SIZE) == set(groups(FAULTS))
+    assert S == [175, 276, 184, 60, 8] and RUNNING == [175, -101, 83, 23, 31]
+    assert all(exactly(g) >= 0 for g in groups(FAULTS)) and BY_NUMBER == [31, 56, 52, 28, 8] and sum(BY_NUMBER) == 175
+    # a post of 175 letters with these lists, letter by letter
+    post = [g for g in groups(FAULTS) for _ in range(exactly(g))]
+    assert len(post) == LETTERS and all(sum(set(g) <= set(x) for x in post) == SIZE[g] for g in SIZE)
+    assert sum(not x for x in post) == 31 and sum(len(x) == 1 for x in post) == 56 and sum(len(x) >= 1 for x in post) == 144
+    assert 276 - 184 == 92 and 276 - 184 + 60 - 8 == 144
+    # one letter: plus and minus lists
+    assert [g for g in groups(FAULTS) if set(g) <= set('ACD')] == ['', 'A', 'C', 'D', 'AC', 'AD', 'CD', 'ACD']
+    for m in range(1, 12):
+        assert sum((-1) ** j * comb(m, j) for j in range(m + 1)) == 0
+    # the pairs: put in or take out one chosen fault
+    for x in groups(FAULTS)[1:]:
+        lists, f = {g for g in groups(FAULTS) if set(g) <= set(x)}, x[0]
+        assert {''.join(sorted(set(g) ^ {f})) for g in lists} == lists
+    # the parcels, by trying all numbers
+    for places, n in ((3, 6), (4, 204), (5, 4350)):
+        assert with_all(3, places) == n == sum({0, 1, 2} <= set(p) for p in product(range(10), repeat=places))
+    assert 1000 - 3 * 729 + 3 * 512 - 343 == 6 and 3 * 729 == 2187 and 3 * 512 == 1536
+    assert 100000 - 3 * 59049 + 3 * 32768 - 16807 == 4350 and 3 * 59049 == 177147 and 3 * 32768 == 98304
+    # the questions: 1 to 210 without 2, 3, 5, 7; five faults; a letter with two faults
+    assert 2 ** 5 == 32 and 2 ** 10 == 1024 and [comb(5, j) for j in range(6)] == [1, 5, 10, 10, 5, 1]
+    # exactly one fault: S1 - 2 S2 + 3 S3 - 4 S4
+    assert 276 - 2 * 184 + 3 * 60 - 4 * 8 == 56
+    print('ok')
