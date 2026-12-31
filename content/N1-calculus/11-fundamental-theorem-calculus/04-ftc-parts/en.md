@@ -136,7 +136,7 @@ To celebrate the peace, there was to be tea in the west room, from three to four
 
 How to read the signs: $\bigl[u(t)v(t)\bigr]_a^b$ is $u(b)v(b)-u(a)v(a)$. The minus stands before the integral that one takes in the trade. Schoolbooks write for short $\int u\,dv=uv-\int v\,du$. There $dv$ stands for $v'(t)\,dt$ and $du$ for $u'(t)\,dt$.
 
-Why this is true: by the product rule, $u\cdot v$ is differentiable with the derivative $u'v+uv'$. The functions $u$ and $v$ are continuous, so they are integrable, and products and sums of integrable functions are integrable. We take this last fact from Chapter 10. So the second part of the fundamental theorem holds for $u\cdot v$: the integral of $u'v+uv'$ is $u(b)v(b)-u(a)v(a)$. The integral of a sum is the sum of the integrals, and we move one of them to the other side.
+Why this is true: by the product rule, $u\cdot v$ is differentiable with the derivative $u'v+uv'$. The functions $u$ and $v$ are continuous, so they are integrable. Sums of integrable functions are integrable by tale 10.5. Products are too: a product can jump only where one of its factors jumps, and by the criterion of Lebesgue in tale 10.8 this does no harm. That criterion was taken on trust there, and we do the same here. So the second part of the fundamental theorem holds for $u\cdot v$: the integral of $u'v+uv'$ is $u(b)v(b)-u(a)v(a)$. The integral of a sum is the sum of the integrals, and we move one of them to the other side.
 
 The picture with the map needs more: $u$ and $v$ must grow. The proof does not need this.
 

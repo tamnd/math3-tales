@@ -30,7 +30,7 @@ The door into the chapter: is there a way to know how much has gone by without a
 | 11.4 | A rectangle that grows on two sides: the two kinds of strip together are the last rectangle minus the first | The corner pieces spoil the sum | The map on the wall and the quarrel of the two rooms |
 | 11.4 | The corner pieces shrink to 0 | One must share them out | Steps of a week, a day, an hour |
 | 11.4 | The trade: give away a hard sum and take an easier one | It always helps | $x(1-x)^{40}$, and the trade the wrong way |
-| 11.4 | Both sides must grow without a blow | | A strip that is pasted in one instant |
+| 11.4 | Both sides need a slope at each place | | A strip that is pasted in one instant |
 | 11.5 | A clock with other hours changes the widths of the strips | Only the letter changes | A tea break of sixteen minutes |
 | 11.5 | The stretch at each instant is the speed of the clock, and the ends are read from the clock | The ends stay | Three answers, and one is right |
 | 11.5 | The reason is the chain rule and the page of 11.3 | | One page, read with two clocks |
@@ -49,7 +49,7 @@ The door into the chapter: is there a way to know how much has gone by without a
 | 11.1 | A letter of one line | The answer is always late | An envelope with a curve in it |
 | 11.2 | Cocoa | The two books meet in the corridor | A handwriting that gives the culprit away |
 | 11.3 | Thirty paper boats | The pages that are gone were not needed | A parcel with wet boats |
-| 11.4 | A man who is offended by his own letter | One man bargains with himself | A receipt with two signatures |
+| 11.4 | A man who is offended by his own letter | One man bargains with himself | A receipt with two signatures, and a kettle that needs more than an hour |
 | 11.5 | A tea break of sixteen minutes | The river drives the clock | A second clock with a label, and a petition |
 | 11.6 | A drawer with a will in it | Three heirs who do not speak | A pear tree on the line, and a label for the drawer |
 | 07 | Spring cleaning in the archive | Two rooms and one door between them | A page that nobody can find |
@@ -60,10 +60,10 @@ The door into the chapter: is there a way to know how much has gone by without a
 - The amount at the ends of the days 0 to 9 is 0, 1.25, 3, 5.25, 8, 10.75, 13, 14.75, 16, 15. These numbers are in `archive.py`.
 - The counter of 11.3 shows 417 at the start of March and 510 at its end. After four days it shows 425. It prints a sheet at each midnight, so March has 32 sheets, and 30 of them became boats. The counter of the lock shows 1,207 and 1,300.
 - In 11.5 the afternoon starts at noon, the clock shows $t^2$ after $t$ ordinary hours, and the flow for one hour of this clock is $1+u$, in units of ten thousand cubic metres. Before noon the water ran upstream and the clock ran back from one to twelve.
-- In 11.6 the field starts at the place 1, one unit is a hundred steps, and the depth at $x$ is $1/x$ of a unit.
+- In 11.6 the field starts at the place 1, one unit is a hundred steps, and the width at $x$, from the road to the river, is $1/x$ of a unit.
 - How Fast is blue and How Much is orange in all pictures. In 11.4 the strips of the width are blue and the strips of the height are orange.
 - The first part of the theorem is 11.2, the second part is 11.3. Tales 11.4 and 11.5 take a rule for derivatives and read it with 11.3.
-- On trust, and said so: that there are bounded derivatives without an integral, that $\sqrt{1+t^4}$ has no page made of the usual functions, that $\ell$ is the logarithm of Chapter 16, and that $e$ here is the $e$ of tale 3.2.
+- On trust, and said so: that there are bounded derivatives without an integral, that the product of two integrable functions is integrable (by the criterion of tale 10.8), that $\sqrt{1+t^4}$ has no page made of the usual functions, that $\ell$ is the logarithm of Chapter 16, and that $e$ here is the $e$ of tale 3.2.
 
 ## Words of the chapter in Vietnamese
 
@@ -78,6 +78,10 @@ The door into the chapter: is there a way to know how much has gone by without a
 | the lock | trạm âu |
 | page | trang |
 | antiderivative | nguyên hàm |
+| the ends of an integral | cận trên, cận dưới, hai cận |
+| to change the limits | đổi cận |
+| the trade | đổi việc |
+| pocket watch | đồng hồ bỏ túi |
 | boards and sheets | ván và vải |
 
 ## What the chapter leaves out

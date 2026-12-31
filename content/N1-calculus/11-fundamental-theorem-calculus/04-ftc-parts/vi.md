@@ -133,7 +133,7 @@ Thiếu mất cái dải làm sẵn, rộng 2 mét, cao 2 mét. Dải ấy đư�
 
 Cách đọc các ký hiệu: $\bigl[u(t)v(t)\bigr]_a^b$ là $u(b)v(b)-u(a)v(a)$. Dấu trừ đứng trước tích phân mà ta nhận về trong cuộc đổi việc. Sách giáo khoa viết gọn là $\int u\,dv=uv-\int v\,du$. Ở đó $dv$ thay cho $v'(t)\,dt$, còn $du$ thay cho $u'(t)\,dt$.
 
-Vì sao điều này đúng: theo quy tắc đạo hàm của tích, $u\cdot v$ khả vi và có đạo hàm $u'v+uv'$. Các hàm số $u$ và $v$ liên tục nên khả tích, mà tích và tổng của các hàm số khả tích thì khả tích. Điều sau cùng này ta lấy từ Chương 10. Vậy phần thứ hai của định lý cơ bản dùng được cho $u\cdot v$: tích phân của $u'v+uv'$ bằng $u(b)v(b)-u(a)v(a)$. Tích phân của một tổng bằng tổng các tích phân, và ta chuyển một trong hai sang vế kia.
+Vì sao điều này đúng: theo quy tắc đạo hàm của tích, $u\cdot v$ khả vi và có đạo hàm $u'v+uv'$. Các hàm số $u$ và $v$ liên tục nên khả tích. Tổng của các hàm số khả tích thì khả tích, theo truyện 10.5. Tích cũng vậy: tích chỉ có thể nhảy bậc ở chỗ một thừa số nhảy bậc, và theo tiêu chuẩn Lebesgue ở truyện 10.8 thì điều đó không gây hại. Tiêu chuẩn ấy ở đó đã được tạm tin, ở đây ta cũng tạm tin. Vậy phần thứ hai của định lý cơ bản dùng được cho $u\cdot v$: tích phân của $u'v+uv'$ bằng $u(b)v(b)-u(a)v(a)$. Tích phân của một tổng bằng tổng các tích phân, và ta chuyển một trong hai sang vế kia.
 
 Bức tranh với tấm bản đồ đòi hỏi nhiều hơn: $u$ và $v$ phải tăng. Chứng minh thì không cần điều đó.
 
