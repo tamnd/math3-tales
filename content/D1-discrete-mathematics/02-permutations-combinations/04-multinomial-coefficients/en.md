@@ -1,241 +1,158 @@
 ---
 title: The Flag Word with Double Letters
+form: 2
+quote: "They spelt it perfectly. I cannot say the same of any other word, but then I would not know."
+by: "The skipper of the Banana"
 ---
 
-::: sofar
-**The story so far.** The three carriers had such a good Wednesday that 119 boats already have their flags on the mast, two days too early. The parade is on Saturday. All night long a lamp was burning on a fruit boat, and there somebody hoisted six flags, took them down and hoisted them again. As far as Alice could see, they were always the same ones in the same order. Now it is Thursday morning.
+In the third drawer of the cabinet there was more than one flag of several kinds, for it held the flags with letters. Fendrisk needed them for the ships. If a message waits for a ship, he hoists the name of the ship, one letter on each flag, and the ship comes in. The skipper of the Banana could read one single word, and it was the name of her ship. For her this was enough.
+
+That morning a message for her lay on the table. Oliver took three flags with an A, two with an N and one with a B out of the drawer. He tied them to the rope, pulled, and from the top down one could read BANANA. Two miles away a ship turned round.
+
+Fendrisk looked at the mast through his telescope from a distance of three steps, and he turned pale. On the edge of each flag there is a number, so that no flag gets lost. The flag that hung in the second place was the A with the number 3. "THE FIRST A IS AT THE BOTTOM!" he shouted. "THE NAME IS WRONG!"
+
+![Figure 1. The rope as Fendrisk wants it, the rope as Oliver tied it, and what the ship sees.](figs/01-en.svg)
+
+He had also calculated how wrong it was. Six flags can be hung in $6!=720$ orders, and only one of them is his own. So there are 719 wrong names for this ship.
+
+::: {.verse}
+**Seen from the Sea**
+
+| One B, two N's, and three A's on the mast:
+| Which A is the first one, and which is the last?
+| The sea does not know it, the ship cannot tell.
+| She reads the one word that the six of them spell.
 :::
 
-The fruit boat was called *Banana*, and her skipper had not slept.
+## Which A hangs where?
 
-For the parade she had her three flags, like everybody. But she was a proud woman, and so she also had six pillowcases. On each of them she had painted a letter, and together they were the name of her boat. A boat should be able to say what it is called, she thought. Now the pillowcases lay in front of her on the deck, and she looked at them as one looks at six cats of which one has eaten the fish.
+Alice watched the ship, which came nearer without the least doubt. Whoever is out at sea sees letters and no numbers. So one has to decide first what is counted: the orders of six numbered flags, or the words that can be read from the sea. There are 720 orders. How many words are there?
 
-"It's wrong," she called across to the landing, where Oliver was putting on his shoes. "It's been wrong the whole night."
+She took the three flags with an A and hung them in every order on the three places where an A belongs. From the sea, nothing changed. The three have $3!=6$ orders. The two flags with an N can change places as well, and that gives $2!=2$ orders. The B stays where it is.
 
-Oliver looked up at her mast. "It says BANANA," he said.
+| Letter | Flags | Orders among themselves |
+|---|---|---|
+| A | 3 | $3!=6$ |
+| N | 2 | $2!=2$ |
+| B | 1 | $1!=1$ |
 
-"I know what it says. It says it wrongly!" She pulled the flags down and held up three of them. "I've got three letters A. This one has a patch. This one has a burn, from the iron. And on this one a gull has sat. They have an order. My mother sewed them on one after the other, and she always said which one comes first. And I've forgotten it."
+Each order of the A flags goes with each order of the N flags, and so $6\cdot2\cdot1=12$ of the 720 orders show the word BANANA.
 
-## The Book of Mistakes
+![Figure 2. The twelve orders that show BANANA. The small numbers are those on the edges of the flags.](figs/02-en.svg)
 
-"That can be cleared up," somebody called from far away. It was Fendrisk. He was coming along the landing with a book under his arm that was as thick as a loaf of bread, and he stopped at a good distance. "She only has to try them all."
+Now one would like to divide. After the sweets of Section 2.3 one has to ask first whether all the piles are equal. Take any other word, NABANA for example. It has three places with an A, two with an N and one with a B as well, and the flags with the same letter can change places there in the same 12 ways. This holds for every word that these flags can form. The piles are equal, and the number of words is
 
-"How many is that?" asked the skipper.
+$$\frac{6!}{3!\,2!\,1!}=\frac{720}{12}=60$$
 
-"Six flags for the first place, then five, then four." His arms went up and down with it, one place after the other. "720. One of them is right. The others go in here." He opened the book. It was empty and had lines, 720 lines, with a number in front of each. On the cover it said *Mistakes*. "I've wanted one for a long time. Once somebody hoisted ABANAN, and I reported a new country."
+One of the 60 is the right name, and so there are 59 wrong ones.
 
-So they began. The skipper hoisted, Fendrisk wrote. She did not change much. She took only the three letters A, laid them in another order and pulled. Then she shook her head, and he wrote down a line.
+A shorter name shows all of this at a glance. The rowing boat ANNA needs two flags with an A and two with an N. There are $4!=24$ orders, each word is shown by $2!\cdot2!=4$ of them, and $\frac{24}4=6$ words are possible.
 
-Oliver stood on a box and was the shore. It was not hard work. "BANANA," he read. "BANANA. BANANA. BANANA."
+![Figure 3. The 24 orders of the flags for ANNA. They lie in six piles with four orders each.](figs/03-en.svg)
 
-"You must look properly," said the skipper.
+## Place by place
 
-"I am looking properly. BANANA."
+Oliver wanted to see the 60 without all those numbers on the edges. He laid out the empty rope, with six places. The three A's have to go somewhere, and they are all alike, so he only has to choose three of the six places. Then he chooses two of the three free places for the N's. For the B one place is left.
 
-After six times she had been through with the letters A. Then she remembered that she also had two letters N. One had a button and the other one had none. She changed them, and everything began again from the front.
+| Letter | Free places | Places it needs | Choices |
+|---|---|---|---|
+| A | 6 | 3 | $\binom63=20$ |
+| N | 3 | 2 | $\binom32=3$ |
+| B | 1 | 1 | $\binom11=1$ |
 
-"BANANA," said Oliver. "BANANA." He had a piece of chalk, and he made a stroke for each time, so that he had at least something to do. And when she had finished and sat down on a box of fruit, there were twelve strokes on the planks.
+![Figure 4. A word is made in three steps. First the places for A, then the places for N, then the place for B.](figs/04-en.svg)
 
-![Figure 1. Thursday morning. The skipper has hoisted her name for the twelfth time. From the shore it has been right twelve times.](figs/4-banana.svg)
+The product rule gives $20\cdot3\cdot1=60$. It is the same number, and this time nothing was counted too often, so nothing had to be divided.
 
-## Twelve strokes
+Written with factorials, the second way is $\frac{6!}{3!\,3!}\cdot\frac{3!}{2!\,1!}\cdot1$. One $3!$ can be cancelled, and the fraction of the first way remains.
 
-"Now we've had all of those," said Fendrisk happily. "Twelve down, and 708 to go. What comes next?"
+Both ways work for any rope. Suppose that $n$ flags show $m$ different letters. The first letter is on $k_1$ flags, the second is on $k_2$ flags, and so on. The last letter is on $k_m$ flags. Together these are all the flags, so $k_1+k_2+\cdots+k_m=n$. The number of words that they can form is called a **multinomial coefficient** and written
 
-The skipper hoisted something at random. "NABANA," Oliver read.
+$$\binom n{k_1,k_2,\ldots,k_m}=\frac{n!}{k_1!\,k_2!\cdots k_m!}$$
 
-He made a stroke, and then he stopped with the chalk in his hand. He had been looking at these flags since breakfast, and nobody had been listening to him. He had always read the same word. Now it was another word. And she would change the three letters A in this one as well. And then the two letters N.
+We have met some of these numbers before. If all flags are different, each $k$ is $1$ and the number is $n!$. If there are only two kinds, with $k$ and $n-k$ flags, it is $\binom nk$. For the seven yellow and two black flags of Section 2.3 it is $\frac{9!}{7!\,2!}=36$, the number of ways to share seven sweets.
 
-"That'll be twelve too," he said.
+## Six sailors and three watches
 
-"What will?" said Fendrisk.
+By this time the Banana had tied up, and the skipper came up the stairs. She heard what was being counted, and she said that she had the same trouble on board, only with people. Each day her six sailors are put into three watches: three of them at night, two in the morning, one at noon. In how many ways can she do it?
 
-"NABANA. You can swap the letters A in it, six ways, and nobody here sees it. And for each of them you can swap the letters N, two ways. Then that's twelve strokes again. It doesn't matter which word it is!" He had got up. "Mr Fendrisk, when you stand on your tower, do you see the patch?"
+At first this looks like another question. The flags with an A are alike, and the sailors are not. But one can write the six sailors down in a row, in a fixed order, and write under each one the letter of the watch: A for the night, N for the morning, B for noon. Under the row stands a word with three A's, two N's and one B. Each plan for the watches is such a word, and each such word is a plan. So there are 60 plans.
 
-"Two miles away?" said Fendrisk. "I'm glad if I see the boat."
+![Figure 5. A plan for the watches is a word. The sailor in the second place has an A, so he watches at night.](figs/05-en.svg)
 
-"Then your book is too thick."
+The multinomial coefficient therefore answers two questions: in how many orders can one hang things of which some are alike, and in how many ways can one put different things into boxes of given sizes?
 
-Fendrisk looked at his book. On each page there were many lines, and in his mind he saw himself write the same word in them, again and again, with a neat number in front.
+The boxes must have names, however. On Sunday the six sailors go ashore in three pairs, and there is no first pair and no last one. If the pairs were called A, N and B, there would be $\frac{6!}{2!\,2!\,2!}=90$ plans. But the names can be handed out to the same three pairs in $3!=6$ ways, and without names these six are one and the same Sunday. This holds for every way to form the pairs, so there are $\frac{90}6=15$ of them. It is the names that decide. If the boxes have names, one never makes this second division, even if some boxes have the same size. The watches have names, so the number 60 stays. If the boxes have no names, one divides only for boxes of the same size, because only these can be exchanged.
 
-How many different words can one read from the shore, if one hangs up the six flags in every order? And how many of them are mistakes? Take your pencil now, before Oliver takes his chalk.
+## A rope with four places
 
-## Only sixty
+One more question was left, and it came from Fendrisk. His fifth drawer is full of red, blue and yellow flags. If a rope has four places and each place gets one of these three colours, there are $3^4=81$ signals. Fendrisk wanted to sort them by content. The content of a signal says how many flags of each colour it has, and it says nothing about their order.
 
-"I know how to do that," said Oliver. "Alice did it with the crews. You count too much, and then you ask how often everything came. It came twelve times, and each word did." He wrote it on the box of fruit.
+Write $r$ for red, $b$ for blue and $y$ for yellow. A signal with two red flags, one blue and one yellow has the content $r^2by$, and there are $\frac{4!}{2!\,1!\,1!}=12$ of them.
 
-$$\frac{6 \cdot 5 \cdot 4 \cdot 3 \cdot 2 \cdot 1}{(3 \cdot 2 \cdot 1) \cdot (2 \cdot 1)} = \frac{720}{12} = 60$$
+![Figure 6. The twelve signals with the content $r^2by$: two red flags, one blue and one yellow.](figs/06-en.svg)
 
-"At the top all the flags are different. At the bottom are the letters A, six ways, and the letters N, two ways. Sixty words! One is right, and fifty-nine go in the book."
+| Content | How many contents of this kind | Signals for each | Together |
+|---|---|---|---|
+| four of one colour, such as $r^4$ | 3 | 1 | 3 |
+| three and one, such as $r^3b$ | 6 | 4 | 24 |
+| two and two, such as $r^2b^2$ | 3 | 6 | 18 |
+| two, one and one, such as $r^2by$ | 3 | 12 | 36 |
 
-It was the first time in this week that he had found the whole thing by himself, and without having to row in between. He looked round for Alice. But Alice was standing far away on the landing with the clock, because the pilot was in the boat today and wanted to be quicker than the others.
+The sum of the last column is $3+24+18+36=81$, so no signal is missing. The same table comes up when one multiplies out a power of a sum:
 
-![Figure 2. The twelve hoists of the night. Close to, each one is different. From the shore each one says BANANA.](figs/4-twelve.svg)
+$$(r+b+y)^4=(r+b+y)(r+b+y)(r+b+y)(r+b+y)$$
 
-Fendrisk counted the lines on the first page. He tore out nothing, he never did that. He only closed the book a little more slowly than he had opened it. "Then this will last for a long time," he said. "One can make twelve boats' worth of mistakes with it."
+To multiply this out means to take one letter from each of the four brackets, in every possible way, and to add all the products. The brackets are the four places on the rope, and the letter that is taken is the flag that hangs there. As signals, $rrby$, $rbry$ and $yrbr$ are different. As products they are the same, because the order of the factors does not matter, and each of them is $r^2by$. So $r^2by$ comes up 12 times, and that is the number which stands before it in the result. This is why the number is called a coefficient.
 
-"And what about me?" called the skipper. "Which one goes to the front?"
+## The road so far
 
-Oliver looked at the patch, the burn and the gull. "From here it's right every time," he said. "I think that you can choose."
+![Figure 7. From the wrong A to the powers of a sum.](figs/07-en.svg)
 
-Nobody had ever said that to her. She thought about it for a long while. Then she hoisted the A with the gull at the front, because a gull always sits at the front, and she looked up at the mast until her neck hurt. She gave Oliver a banana. It was the best banana of his life.
+Flags with the same letter can change places, and nobody at sea notices. Therefore $3!\cdot2!$ orders show the same word, and 60 words remain of the 720 orders.
 
-## Oliver helps
-
-One should stop on such a morning. But Oliver had an idea in his pocket and a banana in his hand, and then one goes on.
-
-On the masts of the 119 boats the flags were hanging since yesterday. And above the flags the gulls had been sitting, all night long, all in a row.
-
-"Oh dear," said Brennisk, and she put up the collar of her coat.
-
-It was not on one flag, and it was not on ten. The baker said that it was good luck, and he went inside. The clerk of the town hall looked up "gulls" in his rules.
-
-"I'll wash them!" said Oliver.
-
-And why not? Nobody in this town had had more practice this week. The three carriers fetched all the flags down from the boats, and it went much faster than up. The sewing room had a tub that was as big as a rowing boat. Oliver was thorough. He put in all the flags, all 360, and also the three from the mayor's boat, on which nobody had sat, because he did not want to be unfair. He made the water hot, as hot as he could bear it. He rolled up his sleeves and stirred with an oar.
-
-It went well. The gulls came off. The water turned pink, and Oliver thought that this was the evening sun.
-
-Then he hung them up on Dallisk's longest rope, across the whole square. The blue ones were blue and the yellow ones were yellow. The black ones were black, and the striped ones were as striped as before. And beside them hung the red ones, and there were a great many of them. He counted. There were sixty of each kind. But there were 120 red ones.
-
-He looked for the white ones for quite a long time.
-
-![Figure 3. The washing on the square. There were six kinds of flags in the tub. Now there are five.](figs/4-washing.svg)
-
-## Twelve strokes again
-
-The sewing room has a very good red. It is made so that it does not come out. This time it had come out and gone into the white, and now it would not come out of there.
-
-"Wash them again," said Brennisk.
-
-"I have," said Oliver. "Twice."
-
-"Then sew new ones," said the baker.
-
-"Of what?" said Dallisk. "All the white cloth of the town is hanging here. The next ship with cloth comes on Monday."
-
-They stood under the rope. It dripped. "It's only one kind out of six," said the clerk, who wanted to be friendly. "Then we've lost a sixth."
-
-"Half," said the night watch. "Five times four times three is 60, and before it was 120."
-
-Oliver said nothing. He had taken the chalk out of his pocket, because he had to know. He sat down on the edge of the tub and did the same as in the morning, only that this time it was no fun.
-
-There were signals in which there had been no red and no white. Four flags are left for them, 4 · 3 · 2 = 24. Nothing had happened to those.
-
-There were signals with a red *or* a white. There were 72 of those, and they had become pairs. Red over blue over black is the coal boat. White over blue over black is the flower boat. Now both had red over blue over black. That made 36.
-
-And there were signals with a red *and* a white, 24. In those two flags were now alike, just like the letters N of the skipper. That made 12.
-
-$$24 + 36 + 12 = 72$$
-
-"It's not half," he said. "It's 72. Half would be if each one had a twin. But 24 of them never had one." He put the chalk down. "72 signals. And 120 boats."
-
-"The coal men," said Fendrisk softly, "will get flowers again."
-
-![Figure 4. All signals that are left. On the left are the 24 to which nothing has happened. Each of the others has swallowed two boats.](figs/4-left.svg)
-
-Nobody scolded Oliver, and that was the worst of it. It was Thursday evening. One boat after the other came to ask when the flags would be ready, and saw the rope, and went away again on tiptoe.
+The skipper asked what the message was. Fendrisk handed it to her, and since she could not read it, Alice read it out. It said that her name would soon get new flags. The skipper was very pleased. She asked for the old flags, and she tied them round the wheelhouse of her ship, with the end of the rope fastened to its beginning. One could now read BANANA and NANABA and ABANAN, depending on where one stood. In how many ways can one put things in a ring, if the ring has no first place?
 
 ## The mathematical secret
 
-You have $n$ things in a row. Of these $k_1$ look alike, $k_2$ others look alike, and so on. How many different rows can be seen?
+> **Like things in a row.** Among $n$ things there are $k_1$ of the first kind, $k_2$ of the second, and so on up to $k_m$ of the last, with $k_1+\cdots+k_m=n$. Things of the same kind are alike. They can be put in a row in
+>
+> $$\binom n{k_1,\ldots,k_m}=\frac{n!}{k_1!\,k_2!\cdots k_m!}$$
+>
+> ways. In the same number of ways one can put $n$ different things into $m$ boxes with names, $k_1$ into the first, $k_2$ into the second, and so on.
+>
+> This number stands before $a_1^{k_1}a_2^{k_2}\cdots a_m^{k_m}$ when one multiplies out $(a_1+a_2+\cdots+a_m)^n$.
 
-First pretend that you can tell all of them apart, by a patch or a button. Then there are $n!$ rows. Now take a step back. Each row that you see from there was there many times: the first kind can change places among themselves in $k_1!$ ways, the second in $k_2!$ ways, and nobody notices. So there are
+*How to read the signs.* For the ship, $n=6$, $m=3$, and $k_1=3$, $k_2=2$, $k_3=1$ are the numbers of flags with A, N and B. The letters $a_1$ to $a_m$ are the parts of the sum, for the colours $r$, $b$ and $y$. A kind that does not occur has $k=0$ and changes nothing, because $0!=1$.
 
-$$\frac{n!}{k_1!\;k_2!\cdots k_m!}$$
+*Why it is true.* First count as if all things were different: $n!$ orders. Each row is counted once for every way in which like things can change places, and that is $k_1!\,k_2!\cdots k_m!$ times, for every row the same. So one may divide.
 
-rows. This number is called a **multinomial coefficient**. For BANANA it is $\dfrac{6!}{1!\,3!\,2!} = 60$.
+## Alice's notebook
 
-This works because the marks have the same number of orders in *every* word. With the signals after the washing it does not work. There some had been there twice and some only once, and so you must sort them first and may divide only in each heap by itself.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Like things | Three A's change places, and the ship sees nothing | Words with double letters, rows of like tiles |
+| Place by place | Choose places for A, then for N, then for B | A second way without division |
+| Boxes with names | A letter for the watch under each sailor | Teams, shifts, hands of cards |
+| Boxes without names | Three pairs on a Sunday | Divide once more by the orders of boxes of the same size |
+| Powers of a sum | One letter from each bracket | To find one coefficient without multiplying everything out |
 
-::: verse
-| B and an A and an N and an A,
-| that's what it says, and it says it all day.
-| Patch at the front, or the patch at the end:
-| who's on the shore cannot tell, my good friend.
-|
-| Six for the As, and the Ns make it two.
-| Twelve times I've told you, and each time it's true.
-| Red in the tub with the white makes it one.
-| Nobody told me. And now it is done.
+## Think about it
 
-*The skipper made the first half. The second half was found in chalk on the edge of the tub.*
+1. How many words can one form with the letters of LEVEL, if words without a meaning count too?
+2. Eight people get into two boats, four into each. In how many ways can they do it if the boats are the Anna and the Banana? In how many ways can they form two groups of four if the groups have no names? And what changes if the groups have five and three people?
+3. Which number stands before $r^2b^2$ in $(r+b+y)^4$, and which signals does it count?
+
+::: {.answers}
+**Answers.** 1. There are two L's, two E's and one V, so there are $\frac{5!}{2!\,2!\,1!}=\frac{120}4=30$ words. 2. With names there are $\frac{8!}{4!\,4!}=70$ ways. Without names each pair of groups was counted twice, so there are 35. Groups of five and three can be told apart by their size, and so nothing is divided: $\frac{8!}{5!\,3!}=56$. 3. It is $\frac{4!}{2!\,2!}=6$. It counts the signals with two red and two blue flags: the red ones hang at places 1 and 2, 1 and 3, 1 and 4, 2 and 3, 2 and 4, or 3 and 4.
 :::
 
-## Try it at home: your name in slips
+## History notes
 
-Write your name on slips of paper, one letter on each. Are two of the letters alike? Then put a small dot on one of them, so that you can tell them apart. Now lay the slips in new orders and read them aloud to somebody who sits on the other side of the table and does not see the dot. When does this person say "I've had that one already"?
+**Galileo hides a discovery.** In 1610 Galileo saw something new at the planet Saturn. He described it in a row of 37 letters whose order he had changed: "smaismrmilmepoetaleumibunenugttauiras". Johannes Kepler tried to put the letters back. He made a Latin verse about two companions of Mars out of them, and he wrote later that he had been a very long way from the meaning. In November Galileo gave the solution: "I have observed the most distant of the planets to have a triple form." Many of the 37 letters are alike, but the number of possible rows is still far too large to try them all.
 
-If all letters in your name are different, borrow a name. Anna is a good one. And if you wash something afterwards, ask first.
+*Source: The Sidereal Messenger of Galileo Galilei and a part of the preface to Kepler's Dioptrics, translated by E. S. Carlos, Project Gutenberg, book 46036.*
 
-::: {.play #shore-view}
-![](figs/play-still.svg)
+**The rule in the Lilavati.** The Indian mathematician Bhaskara asks in his book "Lilavati" how many numbers can be written with the digits 2, 2, 1, 1. His rule says: take the number of orders as if the digits were different, and divide it by the number of orders of the like digits. That is 24 divided by 2 and by 2, so 6, and he lists all of them. For the digits 4, 8, 5, 5, 5 he gets 20 in the same way. The piles of ANNA are the piles of 2, 2, 1, 1.
 
-**What the shore sees.** On the rope hangs the name ANNA. One A has a patch, and one N has a button. Tap on two flags, and they change places. On the left you see them close to, and on the right you see what the tower reads. First find all hoists that say ANNA from far away. Then Fendrisk asks how many words he needs in his book. *On paper: write ANNA with a dot on one A and one N, and look for all 24 orders. Which of them can you not tell apart without the dots?*
-:::
-
-## Puzzles
-
-1. The Edmund from the shop also wants his name on a mast: E, D, M, U, N, D. How many words can one read from the shore, if the six flags hang in any order?
-2. Before the washing Dallisk hung four red and four white flags on a line, one beside the other. In how many ways could it look? And how many ways are there after the washing?
-3. Behind the *Banana* lies a boat from far away, and it is called *Mississippi*. That is one M, four I, four S and two P. How many words are there? You can divide. You can also seat the letters one kind after the other.
-
-::: answers
-**1.** 360. All letters are alone except the D, and there are two of those: 720 : 2. **2.** 70, for (8 · 7 · 6 · 5) : (4 · 3 · 2 · 1) = 70. That is a crew of four in eight places. After the washing there is one. **3.** 34,650. The M has 11 places. The four I sit on four of the other ten, 210 ways. The four S sit on four of the six that are left, 15 ways. The two P take the rest. 11 · 210 · 15 = 34,650.
-:::
-
-## Where the story is not quite true
-
-Red cloth that loses colour makes white cloth pink, and it does not make it as red as itself. If you look at pink and red side by side, you can tell them apart. But from two miles away, in the evening, on a wet mast, nobody would bet a boat on it.
-
-And real ships do not spell their names with pillowcases. They have a flag for each letter of the alphabet. A signal with a double letter was a trouble for them too, and for that there is a card in tale 2.1.
-
-## On the landing
-
-There was no washing-up on this evening. Somebody had done it already, and nobody would say who.
-
-Oliver sat on the edge of the landing and let his red hands hang down. The golden boat went by, with four people in it, and they rowed as quietly as they could.
-
-"You were right this morning," said Alice. "With the sixty. I'd have needed longer."
-
-"This morning I was somebody else," said Oliver.
-
-Fendrisk had come down from his tower. He stopped a long way off. Then he came nearer, and nearer still, until he stood right beside Oliver, where one can hear the other one breathe. He did not know what to do with his arms. So he let them hang down too, and he stayed.
-
-"I've reported a new country," he said after a while. "It was in the newspaper."
-
-Professor Abel gave Oliver his handkerchief. "You may use all of it," he said, "only not that corner. I still don't know what the knot is for."
-
-Oliver blew his nose. "Who's going to tell the captains?" he asked. "They're all coming tomorrow at noon."
-
-"Six of them," said the clerk from the dark. "To one table. And I don't know yet how to seat them."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Somebody was wrong · A riddle of 37 letters**
-
-In 1610 Galileo had seen something new in the sky, and he did not want to say yet what it was. So he sent a row of letters to Prague: *smaismrmilmepoetaleumibunenugttauiras*. Johannes Kepler sat down to it and made a Latin verse that uses each letter. In English it means "Hail, twin companionship, children of Mars", and he thought of two moons of Mars. Then the emperor wanted to know the meaning, and Galileo told it: "I have observed the most distant of the planets to have a triple form." It was about Saturn. The letters had been right both times. "I was a very long way from the meaning," wrote Kepler.
-
-*Source: The Sidereal Messenger of Galileo Galilei, and a part of the preface to Kepler's Dioptrics, translated by E. S. Carlos, Project Gutenberg.*
-:::
-
-::: card
-**In their own words · "Tell me quickly, mathematician"**
-
-The *Lilavati* is an old Indian book of arithmetic by Bhaskara, and its puzzles speak to the reader. One of them asks: "How many are the numbers with two, two, one and one? and tell me quickly, mathematician, their sum". The rule stands just before it. Count as if all digits were different, and divide by the orders of the like ones. That gives 24, divided by 4, and the book writes down all six: 2211, 2121, 2112, 1212, 1221, 1122. Another puzzle is about a god with ten arms who holds ten different things, from a rope to a bow. In how many ways can he hold them? The answer is 3,628,800.
-
-*Source: Bhaskara, Lilavati, chapter XIII, in "Algebra, with Arithmetic and Mensuration, from the Sanscrit", translated by Henry Thomas Colebrooke, Internet Archive.*
-:::
-
-::: links
-**Next tale:** 2.5, *Where Does a Round Table Begin?*, where six captains all want to sit at the top, and a handkerchief helps twice.
-
-**Look back:** 2.1, *Red over Blue Is Not Blue over Red*, where all 120 signals were still different.
-
-**A postcard from the station S11** (Expressions and Equations): *"Dear Oliver, I multiplied (a + b + c) by itself, four brackets in all, and I didn't tidy up. Then I counted: a · a · b · c was there twelve times, always in another order. You know why. Edmund & Sons, The Shop of Closed Boxes."*
-
-**In the Math3 Handbook:** D1, section 2.4, the definition `def:multinomial-coefficient`, the theorem `thm:multinomial-count`, the example `ex:sel-mississippi`, and the pitfall `pit:sel-divide-equal-classes`.
-:::
+*Source: Bhaskara, Lilavati, chapter 13, in: Algebra, with Arithmetic and Mensuration, translated by H. T. Colebrooke, London 1817, archive.org.*

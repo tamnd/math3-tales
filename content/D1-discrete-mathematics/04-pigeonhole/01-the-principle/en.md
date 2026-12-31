@@ -1,266 +1,202 @@
 ---
 title: Ten Pigeons, Nine Holes
+form: 2
+quote: "I have counted them three times, and I am sorry to report that the pigeons are right."
+by: "Gurrisk, postmaster of the pigeons, in a letter to the Head Office"
 ---
 
-::: riddle
-| Nine of us wait with our doors open wide.
-| Ten will come home, and they all go inside.
-| One of us then must be holding a pair.
-| One of us must. But we won't tell you where.
+Until that Thursday, Alice and Oliver had believed that one must look at things in order to count them. Then they climbed up to the pigeon house.
 
-*Chapter 4. One Hole Too Few*
+It stands on the smallest island of the Archipelago, at the top of forty steps, and it belongs to the post. It is a wooden wall with nine round holes in three rows of three, numbered from 1 to 9, and behind each hole is a small room with straw. The pigeons that carry the letters sleep there. Gurrisk, who looks after them, is a small and gentle man with crumbs in all his pockets. The punctual pigeons are fed from his left pocket and the late ones from his right, and he takes care that the crumbs are the same, so that nobody is hurt.
+
+That evening he stood in front of his wall with a letter from the Head Office. It was short, as letters are when they come from people who have never met a pigeon. *In each hole at most one pigeon.*
+
+On the rail sat Ada, Bix, Coro, Dot, Elma, Fitz, Gus, Hob, Ivy and Juno. That is ten.
+
+![Figure 1. The rule, the wall with nine holes, and the ten pigeons on the rail.](figs/01-en.svg)
+
+## An evening with a ladder
+
+Oliver said that it was only a question of order. He had once put a tent back into its own bag, and since then he believed that everything in the world will fit if you fold it properly. He took the ladder, and he made a plan. Then he made another one.
+
+| Attempt | Oliver's plan | Where it went wrong |
+|---|---|---|
+| 1 | By the alphabet, from hole 1 | Hole 9 has Ivy and Juno |
+| 2 | The smallest pigeons first | Hole 4 has two |
+| 3 | The politest pigeons first | Hole 1 has two, and both say "after you" |
+| 4 | Two by two, to save time | Holes 1 to 5 have two each |
+| 5 | With his eyes shut | Hole 7 has three |
+
+Whenever he took a pigeon out of a full hole, it had to go somewhere, and wherever it went, somebody was already at home. The trouble moved about on the wall like the last wrinkle in a carpet: you can tread on it, but then it comes up in another place.
+
+![Figure 2. The five attempts. The number in each hole is the number of its pigeons, and the holes with two or more are orange.](figs/02-en.svg)
+
+Alice had sat down on the top step with her back to the wall, because pigeons do not like to be watched while they go to bed. She heard the ladder being moved for the sixth time.
+
+"You need not tell me how it ends," she said. "Two of them are in the same hole."
+
+She had not turned round. Gurrisk was so surprised that he gave a crumb to Oliver.
+
+## How to know it with your back to the wall
+
+Suppose, said Alice, that Oliver has done it, and each hole has one pigeon or none. Then walk along the wall and add up. Hole 1 gives at most one pigeon, hole 2 gives at most one more, and so on to hole 9:
+
+$$1+1+1+1+1+1+1+1+1=9$$
+
+So there are at most nine pigeons in the wall. But ten went in. The sum of the holes has to be the number of the pigeons, because each pigeon sits in one hole and in no other. (In Chapter 1 this was the sum rule: if a heap is cut into parts and no part overlaps another, the sizes of the parts add up to the size of the heap.) So what we supposed cannot be true, and some hole has at least two pigeons.
+
+![Figure 3. If no hole has a second pigeon, the wall is full at nine. The tenth has to make a pair somewhere.](figs/03-en.svg)
+
+This is called the **pigeonhole principle**. If more things are put into holes than there are holes, then some hole gets at least two of the things.
+
+It looks like something that a pigeon could have thought of. But notice that Alice did not need to know the plan. Her sum speaks about the five attempts that failed, and also about all those that nobody had made yet. How many are there? We want to know which pigeon is where, and holes may be shared. So each pigeon can go to any of nine holes. In Chapter 1 we multiplied such choices, so ten pigeons can go to bed in
+
+$$9^{10}=3\,486\,784\,401$$
+
+ways. At one attempt a minute, day and night, Oliver would have been busy for more than $6600$ years. Alice's line of addition speaks about all of them.
+
+## The tenth pigeon finds a way out
+
+At that moment there was a shout from the ladder. Oliver had done it. He asked everybody to look, and everybody looked, and it was true: he went along the wall with his finger, hole by hole, and there was one pigeon in each and never two.
+
+He had not counted his cap. Alice wrote this on the back of the letter:
+
+::: {.verse}
+**The Tenth**
+
+| Nine pigeons went to bed at nine,
+|     Nine heads upon the straw,
+| And Juno looked from hole to hole
+|     And cleaned one dainty claw.
+|
+| "I've done it!" cried the happy boy.
+|     "No hole has more than one!"
+| "Then who is sitting on your cap
+|     And finishing my bun?"
+|
+| "If caps are holes," said Alice then,
+|     "You have ten holes, it's true,
+| And all the birds can sleep alone,
+|     And one can see the view."
 :::
 
-::: sofar
-**The story so far.** On Saturday the votes were read out on the great stair. Xabrisk won the harbour, and he lost his bet. Then a storm warning came, and in the same hour all the pigeons of the pigeon post flew home at once. The storm blew the whole of Sunday. Now it is Monday, the sky is as clean as a plate, and the City of Bridges is having its breakfast.
+The principle had not been broken. It speaks about ten pigeons that are all *in holes*, and Juno was in none.
+
+![Figure 4. Nine pigeons in nine holes, and one on a cap. The principle says nothing about pigeons that are not in a hole.](figs/04-en.svg)
+
+So there are two things to check before anybody uses the principle. There must be more things than holes, and each thing must really be in one of the holes. If the cap is counted as a hole, there are ten places for ten pigeons, and nobody has to share. They may still share, if they are fond of each other. With nine pigeons and nine holes the principle is silent in the same way: perhaps each has its own hole, and perhaps two sit in one and another hole is empty.
+
+## What it does not say
+
+Juno was carried in, and hole 6 now had two pigeons. Gurrisk asked whether he might tell the Head Office that it would always be hole 6. Alice looked at the five attempts again and made a list for him.
+
+| What one would like to know | Does the principle say it? |
+|---|---|
+| Which hole is shared | No. It was hole 9, then 4, then 1 |
+| Who shares | No |
+| That only one hole is shared | No. In attempt 4 there were five |
+| That nobody sits three to a hole | No. In attempt 5 hole 7 had three |
+| That no hole is empty | No. In attempt 4 four holes were empty |
+| That some hole has at least two pigeons | Yes, on every evening with all ten in the wall |
+
+It is as if somebody told you that there is a coin in one of your coats, and would not say in which. A sentence of this kind is called a statement of **existence**: the thing is there, and how to find it is another question. Often this is enough.
+
+![Figure 5. Four ways to put ten pigeons into nine holes. The principle is true in all four, and it does not tell them apart.](figs/05-en.svg)
+
+The principle also works in the other direction. Suppose that somebody on another island writes a letter: all his pigeons are in their holes, and no two of them share one. How many pigeons does he have? At most as many as he has holes, for with more pigeons two of them would share. We know this without a visit.
+
+There is a word for such an order. A rule that gives each thing a place, and never gives two different things the same place, is called **injective**. The Head Office had asked for an injective rule from ten pigeons to nine holes. There is none, so nobody could obey.
+
+## Holes without straw
+
+A hole need not be made of wood. Take thirteen people and ask each one for the month of the birthday. The people are the pigeons, the twelve months are the holes, and $13$ is more than $12$. So two of them have their birthdays in the same month, and you know it before anybody has answered.
+
+Here the holes were ready to use. Often one has to make them. Gurrisk's pigeons wear rings with the numbers from 1 to 10, one number each, and six of the ten fly in the morning. He had noticed that two of the six always had neighbouring numbers, such as 3 and 4, and he took it for friendship.
+
+Alice wanted holes in which only neighbours meet. So she put the ten numbers into five pairs: 1 with 2, 3 with 4, 5 with 6, 7 with 8, and 9 with 10. These are the holes. Six numbers go into five pairs, so one pair gets two of them, and the two numbers of a pair are neighbours.
+
+![Figure 6. Five pairs are five holes. Above, six numbers are chosen, and one pair is full. Below, five numbers are chosen, and no pair has to be full.](figs/06-en.svg)
+
+Six is needed. With five numbers one can avoid it, for example with 1, 3, 5, 7 and 9. This has to be shown separately, because the principle promises something for six and is silent about five. One example is enough.
+
+So each use of the principle has the same three questions.
+
+| What are the things? | What are the holes? | What does sharing mean? |
+|---|---|---|
+| Ten pigeons | Nine holes | Two sleep in one hole |
+| Thirteen people | Twelve months | Two birthdays in one month |
+| Six numbers from 1 to 10 | Five pairs of neighbours | Two chosen numbers are neighbours |
+| Two million people of a city | The numbers from 0 to 999 999 | Two have equally many hairs |
+
+In the last row a person goes to the hole with the number of his or her hairs. We take it on trust from the barbers that nobody has a million hairs or more. Then there are a million holes for two million people, and somewhere in the city two people have exactly the same number of hairs. They have not been introduced.
+
+## The road so far
+
+![Figure 7. The road of this tale. The two checks come before the answer.](figs/07-en.svg)
+
+It was dark when Gurrisk sat down to answer the letter. He was afraid of sounding rude, so he wrote in verse, and he put a crumb into the envelope.
+
+::: {.verse}
+**An Answer to the Head Office**
+
+| Dear Sirs, I have your rule to hand.
+|     I read it on the stair.
+| I read it to the birds as well,
+|     Who thought that it was fair.
+|
+| I have nine holes, I have ten birds,
+|     And all are in the wall.
+| If no hole held a second bird,
+|     There would be nine in all.
+|
+| So somewhere two are sharing straw,
+|     Although I can't say where.
+| It's not the birds who are to blame:
+|     One hole is just not there.
+|
+| So send a saw, and I shall cut
+|     One hole beside the door.
+| With kind regards and crumbs, I am
+|     Your Gurrisk, as before.
 :::
 
-The pigeon landed in the butter.
-
-It was a grey one, and it had a ring on its leg with the number 6. It looked at Oliver with one eye, and then it turned its head and looked at him with the other, as if the first one could not believe it. On its other leg was a strip of paper. Alice unrolled it.
-
-*Dear Counters,* it said. *Please come. I have one too many, and I do not know which one. Gurrisk, Pigeon Post.*
-
-"One too many what?" asked Oliver.
-
-The pigeon walked over the bread to the jam.
-
-## The quietest post in the world
-
-The pigeon post is on the Market Isle, right under the roof of the old corn house. One goes up ninety-one steps, and the last ten one goes on tiptoe, because there is a notice that asks for it. Upstairs there is a long room with one window. On the left a part of the wall is made of old oak, and in the oak are nine holes, three rows of three. Each is as large as a loaf of bread and has a brass number over it. Close beside them stands a letter shelf that reaches up to the ceiling.
-
-"I'm so sorry," said an old man in a flat cap, and he said it to the pigeon on Alice's shoulder. "You've had to fly before nine o'clock."
-
-This was Gurrisk, the postmaster. He was small and grey and gentle, and when he walked, his head nodded at each step. He had crumbs in all his pockets. He gave some to the pigeon, some to Oliver by mistake, and then he led them to a board on the wall.
-
-*Rules of the pigeon post. 1. Each pigeon of the post sleeps in a hole. 2. No pigeon shares its hole. Signed for the mayor, who is out for a walk.*
-
-"They're good rules," said Gurrisk. "In thirty years I've never had to read them. And now look." He opened a notebook. "On Saturday evening No. 4 and No. 7 sat together in hole 2. On Sunday it was No. 1 and No. 9, in hole 6. I've spoken to all four. I was quite sharp with No. 4." He lowered his voice. "And this has come."
-
-It was a letter with a stamp so straight that one could have ruled lines with it. The inspector of the posts was coming on Saturday at noon. She wished to see that each pigeon had its own hole, and she wished to see that it never happened otherwise.
-
-"How many pigeons are there?" asked Alice.
-
-"Ten," said Gurrisk. "They've always been ten. But one of them was always out with a letter. Since the storm warning they're all here."
-
-"Then send one away," said Oliver.
-
-Gurrisk nodded, but he did not take a step. "Which one?" he asked.
-
-It became very quiet in the room. Ten pigeons had stopped eating, and they looked at Oliver. He looked at his shoes.
-
-![Figure 1. The pigeon post under the roof of the corn house. There are nine holes in the wall. Beside them stands the letter shelf, which nobody has ever moved.](figs/1-post.svg)
-
-## A question of order
-
-"It's only a question of order," said Oliver when they were alone with the pigeons. "They go in as they like. That's no way to run a post. Somebody has to help them." He put on his cap back to front. "This evening each of them will sit in a hole of its own. I bet you the washing-up."
-
-"You do the washing-up as it is," said Alice.
-
-"Then I bet you next week as well."
-
-Pigeons go to bed when it gets dark. Until then Oliver got everything ready. He put three peas into each hole, so that none of them would be better than the others. In the middle of the afternoon hole 5 turned out to have the best peas. Three pigeons told each other about it.
-
-At dusk he began again without peas. He took No. 1 in both hands and put it into hole 1. He put No. 2 into hole 2. It went very well. The pigeons were warm and tired and let him do it, and he talked to each of them for a moment. No. 9 went into hole 9. Then he turned round for the last one, and he turned back, and he carried No. 10 along the wall as a waiter carries a tray through a full café.
-
-"Hm," he said.
-
-"One too many," said Gurrisk. "I'm so sorry."
-
-"It's this one," said Oliver. "It's always the last one that makes trouble. We'll begin with it." He took them all out again. He put No. 10 into hole 1, and then No. 9 into hole 2, and he went on backwards. It went very well. In the end he stood there with No. 1 in his hands.
-
-"That one was good before," he said.
-
-He began in the middle. He began at the bottom, on the right. He began with the fat ones and then with the thin ones. Once he sang.
-
-"In how many orders could one do it?" asked Professor Abel. He sat on a mailbag and had a pigeon in the crook of his arm, and it was asleep.
-
-Oliver knew that from the flags. "Ten for the first, then nine, then eight," he said, and he reached for the chalk. "3,628,800."
-
-"And how long does one of them take?"
-
-"A quarter of an hour."
-
-"Then you'll be done with all of them in about a hundred and three years," said the professor. "But they'll have to sit still."
-
-![Figure 2. Monday, half past nine in the evening. It is the eleventh order. Nine pigeons are in bed, and Oliver has one in his hands.](figs/1-tenth.svg)
-
-## With her back to the wall
-
-Alice had the lamp. A lamp disturbs a pigeon that wants to sleep. So she held it low, and she stood with her back to the wall and looked at the letter shelf.
-
-At ten o'clock Oliver had an idea. If one is quick, he thought, they will not have time to do it wrong. He took the pigeons one after the other and put them in as fast as he could, with both hands, without looking at the numbers, and before one of them had turned round, the next one was already in. Then he stepped back. His hands were empty. All ten were in the wall.
-
-"Don't turn round!" he whispered. "I think I've got it."
-
-"No," said Alice. "There are two together."
-
-"You can't see that at all."
-
-"No."
-
-"Then which hole is it?"
-
-"I don't know."
-
-"And which two are they?"
-
-"I don't know that either."
-
-"Then you don't know anything about it," said Oliver.
-
-But she did. She had not seen anything, and she had not heard anything either, and still she was right. How can that be? You know as much as Alice does: there are nine holes, ten pigeons, and all of them are in the wall. Stop here for a moment, and say it in one sentence.
-
-"Suppose I'm wrong," said Alice to the letter shelf. "Then nowhere are there two together. Then there's one pigeon in each hole, or none. How many are there in the whole wall?"
-
-"One, and one, and one," said Oliver, and he went along the holes with his finger. "Nine."
-
-"Nine at most. And how many did you put in?"
-
-"Ten."
-
-"You see," said Alice, and now she turned round.
-
-Oliver took the lamp and went from hole to hole. In hole 5, right at the back, two pairs of eyes were shining. They were No. 3 and No. 10. They sat very close together, and they looked quite content.
-
-"I only have to do it another way," said Oliver, but he said it more slowly.
-
-"What did I say about the way?" asked Alice. "I didn't use it. I didn't use the peas or the singing. I don't even know which way you did it today. I only used the ten and the nine."
-
-He thought about the hundred and three years. In all that time, in each of the 3,628,800 orders, there would be ten and nine.
-
-"Then it isn't the fault of the pigeons," he said.
-
-![Figure 3. What Alice said to the letter shelf. If each hole has at most one pigeon, there are at most nine in the wall. So the tenth one is not in the wall, or it is not alone.](figs/1-nine.svg)
-
-Gurrisk had sat down on the top step of the ladder. "I was sharp with No. 4," he said. He got up, went to hole 7, and stayed there for a while with his cap in his hand.
-
-## The cap
-
-It was No. 10 that found the way out. It had woken up from the light. It came out of hole 5, looked at the people, and flew on to Oliver's head. There it turned round twice and went to sleep.
-
-Oliver did not move. Only his eyes went along the wall. "Count them," he said through his teeth.
-
-Alice counted. There was one in hole 1, one in hole 2, one in each of the nine. "No pigeon shares its hole," she read from the board.
-
-"I've won!" whispered Oliver. "I've won, and I must never move again."
-
-"There's a first rule as well," said Alice.
-
-*Each pigeon of the post sleeps in a hole.* They all looked at Oliver's cap. It was blue, and it had a hole on the left, but only a small one.
-
-"So one can keep the second rule," said Alice slowly, "if one breaks the first. And you can keep the first one if you break the second. Only both together won't do. Not with ten and nine."
-
-"That's what I couldn't see all these years," said Gurrisk. "One of them was always out. A pigeon in the air needs no hole."
-
-![Figure 4. Ten pigeons, and none of them shares its hole. But one of them breaks the first rule.](figs/1-cap.svg)
-
-He took down a book that was larger than he was, the oldest one of the post. On the first page, in brown ink, somebody had written: *Opened today, with ten pigeons and ten holes.*
-
-"They couldn't count," said Gurrisk. "My grandfather always said so. We keep it because of the nice writing."
-
-Alice counted the holes once more. She did it from the left, and then from the top. It was nine both times. Over hole 5 the paint had come off a little, and under the brass number she could see some older letters. They said *ISLE*.
-
-"One hook too many," said Oliver from under his pigeon, "and one hole too few. In this town they have no luck with counting."
+The Head Office did not send a saw. It sent a timetable. On Saturday was the great race, and all the pigeons that took part would spend the night with Gurrisk. There would be a hundred of them. That two would share a hole was not much of a comfort now. How full would the fullest hole be?
 
 ## The mathematical secret
 
-What Alice knew is called the **pigeonhole principle**. If you put $n + 1$ things into $n$ boxes, then some box has at least two things in it.
+> **The pigeonhole principle.** If more than $n$ things are put into $n$ holes, then some hole has at least two of the things.
+>
+> **The reason.** If each hole had at most one thing, then there would be at most $n$ things in all.
+>
+> **For maps.** Let $A$ and $B$ be finite sets with $\lvert A\rvert>\lvert B\rvert$, and let $f\colon A\to B$ be a map. Then there are $a\ne a'$ in $A$ with $f(a)=f(a')$.
+>
+> **The other direction.** If $f\colon A\to B$ is injective, then $\lvert A\rvert\le\lvert B\rvert$.
 
-The proof is what she said to the letter shelf. Suppose that no box had two. Then each of the $n$ boxes has at most one thing, so there are at most $n$ things in all the boxes together. But there are $n + 1$. So it was wrong to suppose it.
+How to read the signs: a set is a collection of things, and it is finite if one can count them to the end. $\lvert A\rvert$ is the number of things in the finite set $A$. A map $f\colon A\to B$ is a rule that sends each thing of $A$ to one place in $B$, so $f(a)$ is the hole of the pigeon $a$. The dash in $a'$ only makes a second name. Injective means that different things go to different places.
 
-It looks like nothing at all, and you may ask why it has a name. It has one because of the things that it does *not* need. It does not ask how the things came into the boxes. It holds for each of the 3,628,800 orders in which Oliver could carry his pigeons, and for all other ways as well, so nobody has to try them.
+## Alice's notebook
 
-In return it keeps something to itself. It says that there is such a box. It does not say which one.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Pigeonhole principle | Ten on the rail, nine in the wall | To be sure that two things share |
+| Its reason | A sum of nine ones | To settle all cases at once |
+| The two checks | Juno on the cap | To see when the principle is silent |
+| Existence | A coin in one of the coats | To know that something is there |
+| Injective | One pigeon to a hole | To compare two numbers without counting |
+| Choosing the holes | 3 and 4 in one pair | To turn a question into pigeons |
 
-And before you use it, ask two questions. Are there really more things than boxes? And is each thing really in a box? A pigeon on a cap is enough to make it false. If there are as many boxes as things, the principle says nothing. Then perhaps two are together, and perhaps not.
+## Think about it
 
-The boxes need not be made of oak. Thirteen people sit in a room. The boxes are the twelve months, and each person belongs to the month of his birthday. So two of them have their birthday in the same month, and you know it before the first one has opened his mouth.
+1. There are ten pigeons and nine holes, and Oliver says: "So hole 5 is not empty." Is he right? Why, or why not?
+2. A bag has socks in five colours, many of each. How many must you take out in the dark to be sure of two with the same colour? What changes if somebody adds socks in a sixth colour?
+3. Take six different numbers from 1 to 10 again. This time the pairs are 1 and 10, 2 and 9, 3 and 8, 4 and 7, 5 and 6. What do you now know about the six numbers?
 
-::: verse
-| Ten came to nine, and we tried it all night:
-| quickly and slowly, by left and by right.
-| Give each a room of its own if you can.
-| Nine is as far as that ever once ran.
-|
-| So there are two in one hole of the nine.
-| Don't scold the birds, for the birds are just fine.
-| Ask me not who, and then ask me not where.
-| I never looked, but I know they are there.
-
-*Gurrisk says it to the pigeons in the evening. No. 4 gets the second part twice.*
+::: {.answers}
+**Answers.** 1. No. The principle says that some hole has two pigeons, and nothing about hole 5. In attempt 4 hole 5 had two, but another time all ten could sit in hole 1. 2. Six. The socks are the things and the five colours are the holes. With five socks it can happen that each has another colour. With six colours you need seven. 3. Two of them add up to 11, because six numbers go into five pairs, and the numbers of each pair have the sum 11. Other holes give another answer from the same six numbers.
 :::
 
-## Try it at home: a hand with your eyes shut
+## History notes
 
-You need the 52 cards of a pack without the jokers. Let somebody shuffle them and hold them out to you. Shut your eyes and draw five. Before you open your eyes, say: "Two of these have the same suit."
+**Hairs and gold coins.** The principle is older than its name. In 1622 Jean Leurechon published a book of mathematical statements at Pont-à-Mousson. On its second page he says in Latin that two men must have the same number of hairs, and that it is the same with gold pieces and similar things. Two years later the sentence came back in a French book of mathematical games, with explanations that use the principle. In 1842 Peter Gustav Lejeune Dirichlet used it in a proof about fractions that come close to a given number. In many languages the principle still has his name.
 
-You will be right each time, for the holes are hearts, diamonds, clubs and spades. Then let the others guess how many you must draw to be sure of two of the same value, for example two sevens or two kings. Try it only when everybody has named a number.
-
-::: {.play #full-house}
-![](figs/play-still.svg)
-
-**It can be done, or it cannot.** Choose the numbers so that the rule is kept. If you believe that nobody can do it, press the other button. But be careful. In two of the four rounds it can be done. *On paper: write the numbers 1 to 10. Try to mark six of them so that no two of the marked ones are neighbours. Where are the boxes?*
-:::
-
-## Puzzles
-
-1. In a dark drawer lie ten blue socks and ten red ones, all mixed up. How many must you take out to be sure of a pair in one colour? How many to be sure of a blue pair?
-2. Choose any six of the numbers 1 to 10. Show that two of them make 11 together. How many boxes do you need, and what is in them?
-3. No person has more than 200,000 hairs on their head, let us say. A town has 200,001 people, and one of them has no hair at all. Must two people have the same number of hairs?
-
-::: answers
-**1.** Three for a pair, because there are only two colours. For a blue pair you need twelve, because the first ten can all be red. The pigeonhole principle says nothing about the colour. **2.** Five boxes: {1, 10}, {2, 9}, {3, 8}, {4, 7} and {5, 6}. Six numbers go into five boxes, so two of them come from the same one, and they make 11. **3.** No. The possible numbers of hairs are 0, 1, 2 and so on up to 200,000, and these are 200,001 boxes. For as many people nothing is certain. With one more person it is.
-:::
-
-## Where the story is not quite true
-
-A real pigeon would not let a boy carry it to bed eleven times in one evening. After the third time it would sit on the roof. And real homing pigeons fly only one way, which is home. One has to take them away in a basket first, and then they come back with the letter. In the City of Bridges they fly there and back, because they are the pigeons of a tale, and because the postmaster asks them politely.
-
-Nine o'clock is not dark in all countries either. Here it was late August.
-
-## On the landing
-
-On the way home Gurrisk walked with them as far as the last bridge. He had written an answer to the inspector on a very small strip of paper. *Dear Inspector, two of them always share. I have it from a girl who did not look. It must be so.* No. 6 had taken it along, at once and without being asked.
-
-"What will she say?" asked Alice.
-
-"She believes only what she has seen," said Gurrisk. "It says so on her letters, at the top." His head nodded twice, although he was standing still. "I didn't send one away. You noticed that, didn't you? I wouldn't have known how to say it to it."
-
-Then he went back to his ninety-one steps.
-
-Oliver washed up. He did not count the plates tonight. He had one walnut left from the seven, and a small white feather behind his ear. "I only want to know one thing," he said. "If ten are one too many for nine, how many are too many by a lot?"
-
-Nobody answered. Euclid had stood up. He looked out over the water, where the last piece of the evening was still a little light. There was a cloud. It was low and grey, and it came nearer against the wind.
-
-And it cooed.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was it? · The man who did not count hairs**
-
-In 1622 a teacher in the French town of Pont-à-Mousson, the Jesuit Jean Leurechon, wrote one short sentence: it is necessary that two men have the same number of hairs. He gave no reason. Two years later a book from the same town explained it. Let there be 100 men, it says, and let nobody have more than 99 hairs. If the first 99 men all have different numbers, how many will the hundredth have? The book goes on to birds with equally many feathers, and to two pages with equally many words. This is the oldest use of the pigeonhole principle that two historians could find. It is some two hundred years older than the work of Dirichlet, who often gets the honour.
-
-*Source: Benoît Rittaud and Albrecht Heeffer, "The pigeonhole principle, two centuries before Dirichlet".*
-:::
-
-::: card
-**How it happened · Three thousand letters under a tail**
-
-In the winter of 1870 Paris was surrounded by an army, and no letter came in. Balloons flew out over the enemy, and they carried baskets with pigeons. The pigeons were taken as near to the city as was safe, and then they flew home. At first each had one message on thin paper. Then the photographer René Dagron made the pages so small that one piece of film held about three thousand messages. A pigeon could carry twelve to eighteen such pieces in a quill at its tail feathers, less than one gram in all. In Paris the film was thrown on a wall with a lamp, and clerks copied the letters. Many birds were lost, so the same messages were sent again and again.
-
-*Source: "A Message brought to Paris by Pigeon Post in 1870-71", Micscape Magazine, microscopy-uk.org.uk.*
-:::
-
-::: links
-**Next tale:** 4.2, *Somebody Is at Least Average*, where the cloud has a hundred beaks less ten, and all of them are tired.
-
-**Look back:** 1.1, *Seven Lamps on Eight Hooks*. There one hook was too many, and nobody knows yet what it is for.
-
-**A postcard from the station D4** (Probabilistic Method): *"Dear Alice, you know that they are there, and you cannot say where. We do that for a living. You need nine holes for it, and we need only a coin. Edmund & Sons, Coin Branch."*
-
-**In the Math3 Handbook:** D1, section 4.1, the theorem `thm:pigeonhole` and the examples `ex:pig-consecutive`, `ex:pig-remainders` and `ex:pig-hairs`.
-:::
+*Source: Mathematical Garden, "Finite Sets and their Cardinalities" (2020), section on the pigeonhole principle, which cites Benoît Rittaud and Albrecht Heeffer, The Mathematical Intelligencer 36 (2014), 27 to 29.*

@@ -1,241 +1,169 @@
 ---
 title: What the Hole Is
+form: 2
+quote: "Please do not cut the stamps. If you must cut the stamps, do not begin with the new one."
+by: "Notice at the counter of the smallest post office of the Archipelago"
 ---
 
-::: sofar
-**The story so far.** The pigeon post has ten pigeons and nine holes, and on Saturday the inspector comes to see that they never share. Alice knew that two of them always do. Oliver knew that a hundred pigeons put twelve into some hole, and he had learned it from a teapot. The whole town has heard of it. Now there is a queue on the landing.
+The question what a hole is, when there is no wall, was answered on Monday morning by a sneeze.
+
+The new stamp had come from the printer. It was a large one, a square of three centimetres, with a pigeon that looked to the left. Gurrisk laid it on the counter and bent over it with a bun in his hand, to see whether the pigeon was anybody he knew. The paper was dusty, and he had just taken a bite.
+
+::: {.verse}
+**The Sneeze**
+
+| Old Gurrisk took a bite of bun,
+|     And then he had to sneeze.
+| And out it went across the stamp
+|     In ones and twos and threes.
+|
+| Ten crumbs came down, and each one lay
+|     Wherever it might fall.
+| They had not asked for leave to land,
+|     And had no plan at all.
 :::
 
-The guests left on Wednesday morning, all ninety at once, and for a moment it was dark on the Market Isle.
+Gurrisk does not waste crumbs. He has a small pair of tongs for them, which opens one centimetre and a half. If two crumbs lie no further apart than that, he can lift both at once, and he likes to begin with a pair. "Are there always two that are near enough?" he asked. "Or have I been lucky so far?"
 
-At nine o'clock Oliver opened. He had put a board across two barrels at the foot of the ninety-one steps, and he had written a sign for it. *Things That Must Happen. One walnut each.* Alice sat beside him with the notebook. Professor Abel had a chair in the shade, and he had said that he was not there.
+![Figure 1. Ten crumbs on the stamp, and the tongs, which open 1.5 cm.](figs/01-en.svg)
 
-"And if something need not happen?" asked Alice.
+## Three ways to cut a stamp
 
-"Then they get their walnut back," said Oliver. "I'm an honest shop."
+Alice said that this was a case for the pigeonhole principle. The crumbs were the things. But where were the holes? Before she had finished the question, Oliver had found the scissors.
 
-First came the man with the parcel. He looked at the sign, and then at the people behind him. "After you," he said to them. "Mine takes longer." The parcel ticked.
+He cut the stamp into ten pieces, two rows of five, with great care and with his tongue between his teeth. Then he looked, and in each piece lay one crumb. Ten crumbs in ten pieces: nobody has to share, and the principle is silent. He had cut too often.
 
-So the first one was the baker. He put down his walnut and asked whether he must sell all his rolls tomorrow.
+He fetched a second stamp, put the crumbs back where they had been, and cut nine strips across, each a third of a centimetre high. Now two crumbs had to share, and there were even several pairs. One pair lay close together. But another lay near the two ends of its strip, more than two centimetres apart. A strip is three centimetres long, so two crumbs in one strip can be too far apart for the tongs, and after the next sneeze this may be so for all the pairs.
 
-Oliver counted on his fingers for a while. "No," he said, and gave the walnut back. That was how the day began.
+The third stamp he cut into nine squares with sides of one centimetre, and laid them out like the wall of the pigeon house. There are ten crumbs and nine squares, so two crumbs are in one square. And how far apart can they be? The longest way inside a square goes from corner to opposite corner. By the rule of Pythagoras, the square of this length is the sum of the squares of the two sides, so the length is
 
-![Figure 1. Oliver's counter at the foot of the ninety-one steps. The man with the parcel lets everybody go first.](figs/3-counter.svg)
+$$\sqrt{1^2+1^2}=\sqrt2,$$
 
-## The dealer's glass
+which is a little less than $1.42$ centimetres. The tongs open $1.5$. So there are always two crumbs that they can lift together, however he sneezes.
 
-The woman with the very small stamp laid it on the board. It showed the mayor from behind, going for a walk. It was square, and each side was thirty millimetres long.
+![Figure 2. The same ten crumbs and three cuts. Crumbs that share a piece are orange. The line joins two crumbs that share a strip and are too far apart. The squares are as many as the strips, but short in each direction.](figs/02-en.svg)
 
-"There's a dealer on the Lower Bank who has the same one with spots," she said. "Ten rust spots. He wants four gold pieces for it, because the spots are so far apart, he says. You can put his glass on it wherever you like, and you never see two of them at once." She took a reading glass out of her bag. It showed a round piece of the world, fifteen millimetres wide. "This is the same glass. My eyes are bad, and I can't check it. Does he tell the truth?"
+| The cut | Do two crumbs have to share? | What do we know if they share? |
+|---|---|---|
+| Ten pieces | No | Nothing, for nobody has to |
+| Nine strips | Yes | Up to 3 cm apart, too far |
+| Nine squares | Yes | At most 1.42 cm apart |
 
-"Have you got the stamp with the spots here?" asked Oliver.
+So this is the work. The principle itself takes one line. What has to be *found* is the holes, and they must do two things at once. There must be fewer holes than things. And when two things share a hole, this must tell us what we want to know.
 
-"No," said the woman. "Do you need it?"
+One crumb made trouble. It lay exactly on a line between two squares, and Oliver asked to which of them it belonged. To either of them, said Alice, but to one only. A square with its border has the same diagonal as one without, so the answer stays right.
 
-It was just the sort of question that Alice would have asked. Oliver looked for a piece of chalk.
+![Figure 3. One square of the cut. Two crumbs in it are at most as far apart as two opposite corners.](figs/03-en.svg)
 
-He drew a large stamp on the paving stones and put ten walnut shells on it for the spots. He pushed them to the edges and into the corners. Whenever two were far enough apart, two others were too near. With nine shells it worked, just about. With the tenth it never did.
+We have not shown that $1.42$ is the best number for ten crumbs. For the tongs it is good enough.
 
-"I think he's lying," he said at last. "But I only think so. Perhaps the dealer is better at it than I am."
+## Holes that are chains
 
-"What have you got ten of?" asked the professor, who was not there.
+The post office sells twenty sorts of stamps, for 1, 2, 3 and so on up to 20 pennies. A lady bought eleven stamps for her album, all of different sorts, and Gurrisk told her that among them there were surely two such that the dear one cost a whole number of times as much as the cheap one. He says this to all collectors who buy eleven, and so far it has been true. With 4 and 12, for example, three stamps of 4 make one of 12. We say that 4 **divides** 12.
 
-"Spots."
+Is it always true? The things are the eleven stamps. When two of them share a hole, we want one to divide the other. So we need groups of numbers in which, for *any* two numbers, one divides the other. The numbers 3, 6 and 12 are such a group. It is easy to make more: start with an odd number and keep doubling it. From 3 we get 3, 6 and 12. The next would be 24, and there is no such stamp. In this chain each number divides all the later ones, because each step only makes it twice as large.
 
-"And nine of?"
+Each number from 1 to 20 stands in one of these chains. Halve it as long as it can be halved, and you arrive at the odd number with which its chain begins: 20, 10, 5. There are ten odd numbers below 20, so there are ten chains. Eleven stamps go into ten chains, two of them are in one chain, and the smaller divides the larger.
 
-"Nothing. It's a stamp. A stamp has no holes. Well, round the edge."
+![Figure 4. The numbers from 1 to 20 in ten chains. Each chain begins with an odd number and goes on by doubling.](figs/04-en.svg)
 
-"Nobody has made any for you," said the professor. "That is the difficulty with all the things that are not pigeons."
+These holes are not equally large. The chain of 1 has five numbers, and the chain of 13 has only itself. This does no harm, because the principle asks only how many holes there are. With ten stamps the promise fails. If the lady takes 11, 12, 13 and so on up to 20, then no stamp divides another, for already twice the smallest is 22.
 
-Oliver stood on the stamp and looked at his feet. Then he bent down, and with four strokes of the chalk he made the holes himself.
+## Holes for sums
 
-Where would you draw the four strokes? You want nine places, and whoever shares a place must fit under the glass together. Try it on a piece of paper, before you read on.
+Letters leave the island in bundles of nine. Gurrisk writes down how many came in each day, and he has a wish: a few days one after another, whose letters together make whole bundles with none left over. One day alone will do too, if it brings whole bundles. In nine days, he says, there is always such a **run** of days. Can this be more than a wish?
 
-![Figure 2. Left: the stamp with ten spots, somewhere. Right: the same stamp after four strokes. Two of the spots share a square, and both of them fit under the glass.](figs/3-stamp.svg)
+Look at a smaller post office first, with five days and bundles of five. The days bring 3, 4, 3, 1 and 2 letters. It seems natural to take the days for pigeons. But that two days brought 3 letters each tells us nothing about a run of days. So we take something else, the **running totals**: how many letters have come since the start? At the start it is 0, after one day 3, after two days 7. From 7 letters one can make a bundle of five, and 2 are left over. This 2 is the **remainder**.
 
-"Noughts and crosses," said Alice.
+| After day | 0 | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|---|
+| Letters so far | 0 | 3 | 7 | 10 | 11 | 13 |
+| Remainder, with bundles of five | 0 | 3 | 2 | 0 | 1 | 3 |
 
-"Nine squares," said Oliver. "Each is ten millimetres wide. There are ten spots, so two of them sit in the same square. Even if they sit in opposite corners, they're only..." He measured it with the ruler. "They're fourteen millimetres apart, and a bit. The glass is fifteen wide. So you can see them both at once, wherever he has his spots."
+There are six totals, but only five possible remainders, 0 to 4. So two totals have the same remainder. Here 3 and 13 both leave 3. What came between them is $13-3=10$, and the 3 that was left over has gone, because both had it. So the days 2 to 5 brought ten letters, which make two bundles. There is even a second pair: 0 and 10 both leave 0, so the days 1 to 3 also brought two whole bundles. The principle promises one pair, and there may be more.
 
-"And if one sits exactly on a line?"
+![Figure 5. The totals on a road. Two totals with the same remainder, 3 and 13 or 0 and 10, have whole bundles between them.](figs/05-en.svg)
 
-"Then it's a pigeon on the doorstep. I put it into one of the two holes, and I don't mind which."
+With nine days it is the same. There are ten totals, because the start counts too, and there are nine remainders, 0 to 8. Two totals share a remainder, and the days between them make whole bundles of nine. So Gurrisk's wish comes true in any nine days, and he may wish it again on the tenth.
 
-"So he's lying," said the woman. She was pleased, although she had wanted to buy the stamp. "And you haven't even seen it."
+So one has two things to choose, and not only the holes. The question spoke of days, but we put the totals into the holes.
 
-"We never look at anything," said Oliver, and took his walnut. "That's what's so good about this shop."
+## Ten parcels on the scale
 
-## The stuffed whale
+One more surprise lay on the shelf. There were ten parcels, all of different weights, each in whole grams and none above 100. Can one put some of them on the left pan of the scale and some others on the right, so that it balances? Ten parcels do not look like many for a hundred possible weights.
 
-The boy had ink on his chin and one half of a walnut. Oliver took it, since he had been a boy with half a walnut himself.
+Here the pigeons are the *groups* of parcels. A group is made by saying yes or no to each parcel, so by the product rule of Chapter 1 there are $2^{10}=1024$ groups, and $1023$ without the empty one. The holes are the weights of the groups. The heaviest group that is possible has $91+92+\dots+100=955$ grams, and the lightest has at least 1. So there are at most $955$ holes for $1023$ groups. Two different groups weigh the same.
 
-"It's about the whale," said the boy.
+They might have a parcel in common, and a parcel cannot lie on both pans. Suppose that the group 7, 20, 31 and the group 20, 38 have come out equal, with $58$ grams each. Take the 20 away from both, and what is left still balances: 7 and 31 against 38. In the same way one may take away all common parcels. Neither pan becomes empty, for if one pan had nothing on it, the other would have to weigh nothing too, and then the two groups would have been one and the same.
 
-Everybody in the queue sighed. By the harbour there was a stall with a stuffed whale, which was as long as a rowing boat and had real eyelashes. In front of it lay eighteen wooden tiles with the numbers 1 to 18. Whoever took ten tiles so that none of the numbers divided another one could have the whale. Each try cost a penny. The whale had been there for eleven years.
+![Figure 6. Two groups with the same weight share a parcel. It is taken from both, and the scale still balances.](figs/06-en.svg)
 
-"With nine I can do it," said the boy. "I take 10 to 18. But the tenth one always spoils it. If I take the 5, then it divides the 10. I've been there each day since Sunday."
+It is certain, then, that the scale can be brought to rest. The proof does not say which parcels to take, and Oliver was still trying when the lamps were lit.
 
-"Ten tiles," said Oliver. He was already rubbing his hands. "So where are the nine holes?"
+## The road so far
 
-This time he asked it at once. But the answer took him two walnuts, and he had to eat them both. A tile with a number on it cannot be cut into squares. He tried the large numbers and the small ones. He tried the even ones and the odd ones, and there he stopped.
+![Figure 7. The road of this tale. If the holes fail, one goes back and chooses others.](figs/07-en.svg)
 
-"How many odd ones are there up to 18?"
+Three stamps were in pieces, and Alice wrote on the paper bag of the bun what they had been good for.
 
-"Nine," said Alice.
+::: {.verse}
+**What Is a Hole?**
 
-"Nine!" He wrote them on the stones, 1, 3, 5, 7 and on to 17, and drew an arch over each of them, like the holes in the oak. "And the even ones? Where does the 12 sleep?"
+| A hole may be a square of stamp,
+|     A chain that starts with three,
+| Or what is left when bundles go,
+|     Or what a weight can be.
+|
+| Too many holes, and every crumb
+|     Can have one of its own.
+| Too long a hole, and two can sit
+|     Inside and feel alone.
+|
+| So cut them few, and cut them so
+|     That when two things have met,
+| The meeting is the very thing
+|     That you set out to get.
+:::
 
-"Cut it in half," said the boy, with a look at his walnut.
-
-"That's 6. Still even. Once more, and it's 3." Oliver put the 12 into the hole of the 3. "The 6 lives there too. And the 16 goes 8, 4, 2, 1. Everybody goes on halving until he can't any more, and that's his hole." He set one tile after the other. "And now look at who shares a hole. The 3, the 6 and the 12! They come from each other by doubling. So the smaller one always divides the larger one."
-
-The boy looked at the nine arches for a long time.
-
-"So ten tiles are never good," he said slowly. "Two of them come from the same hole. Not on Sunday, and not today." He thought about all his pennies. "Then nobody can win the whale."
-
-"Nobody," said Oliver. "It *must* happen."
-
-"But I liked it," said the boy, "when I still could."
-
-Oliver gave him the half walnut back.
-
-![Figure 3. The nine holes of the whale stall. Each number is halved until it is odd, and that is where it lives. In each hole every number divides all those above it.](figs/3-tiles.svg)
-
-## Something is left over
-
-Towards noon somebody came down the ninety-one steps, very quietly, and stood at the end of the queue. It was Gurrisk. He had a walnut in his hand, and he held it as if it might wake up.
-
-"It's about the letters," he said when it was his turn. "They've been lying in the shelf for nine days, because of the wind. The mail boat only takes full bags, and a bag holds nine letters. And I can't take just any days. They must follow one another, because of the day book." He pulled out a slip of paper. "Is there a way to have only full bags? I don't mind which days. I'd only like to know that I'm not looking for nothing."
-
-On the slip were the letters of the nine days, from Monday of last week to yesterday: 29, 37, 19, 40, 34, 15, 11, 23, 24.
-
-Oliver was in good form. "Nine letters in a bag," he said. "So what counts is what's left over. That can be 0, or 1, and so on up to 8. That makes nine holes. And there are..." He counted the days, and his face grew longer. "Nine days. Nine in nine holes. That isn't enough." He pushed the walnut back over the board. "I'm sorry. It need not happen."
-
-"Wait," said Alice.
-
-She had written the numbers in the notebook, one below the other. "He doesn't want one day," she said. "He wants some days in a row. So I'd fill the bags day by day, and in the evening I'd write down how many letters are over." She did it. On the first evening it was 29 letters, three bags and 2 over. On the second it was 66 letters and 3 over. She went on to the ninth.
-
-"2, 3, 4, 8, 6, 3, 5, 1, 7," read Oliver. "There's a 3 twice."
-
-"After the second day and after the sixth. There were 3 on the floor, then four days of letters came, and then there were 3 on the floor again." She looked up. "So what came in between went into full bags, down to the last letter."
-
-Gurrisk's head had stopped nodding. "From Wednesday to Saturday," he said. "That's 19 and 40 and 34 and 15."
-
-"A hundred and eight," said Oliver. "Twelve bags! But that was luck. There were nine evenings and nine holes. It might have been 0, 1, 2 and so on, each of them once."
-
-"Then there'd have been an evening with 0," said Alice. "And on that one all the letters since the beginning are in full bags. That's all right too." She put her pencil at the top of the column, above the first number. There was room for one more line, and she wrote a 0 there. "This is the morning before the first letter. Nothing is on the floor yet. If you count it too, there are ten."
-
-![Figure 4. Above are the letters of the nine days, and below is what lies on the floor each evening. The 3 comes twice, so the four days between fill twelve bags.](figs/3-letters.svg)
-
-Oliver took back the walnut and laid it in front of Alice.
-
-"You had the right holes," said the professor from the shade. "You had the wrong pigeons. That's much rarer."
-
-They filled the twelve bags before the boat left. Upstairs Oliver heard something scratch behind the letter shelf. "Mice," said Gurrisk. "I wish them a good night too."
+A stamp has corners, and a row of numbers has a first one, so the scissors know where to begin. Outside, the lighthouse flashed for the first time that evening. A minute later it flashed again, but in another direction. Its light goes round in a circle. Can a circle be cut into holes too?
 
 ## The mathematical secret
 
-The pigeonhole principle has only one line, and nobody forgets it. The hard part comes before it: **which are the things, and which are the holes?** There must be fewer holes than things. And two things in one hole must have exactly what one is looking for.
+> **How to use the principle.** Choose the things and the holes so that there are more things than holes, and so that what you want to show is true for any two things in the same hole.
+>
+> **Points in a square.** Among 10 points in a square of side 3 there are two at a distance of at most $\sqrt2$.
+>
+> **A divisor.** Among $n+1$ different numbers from $1,2,\dots,2n$ there are two such that one divides the other. The holes are the $n$ chains $m,2m,4m,\dots$ with $m$ odd.
+>
+> **A run with a divisible sum.** Let $a_1,\dots,a_n$ be whole numbers. Then some run of neighbours $a_{i+1}+\dots+a_j$ is divisible by $n$. The things are the $n+1$ totals $s_0=0$ and $s_k=a_1+\dots+a_k$, and the holes are the $n$ remainders.
+>
+> **Two equal sums.** Among 10 different whole numbers from 1 to 100 there are two groups with no number in common and with equal sums, and neither group is empty.
 
-- **On the stamp** the things are ten points in a square with the side 30, and the holes are nine squares with the side 10. Two points in one small square are at most as far apart as its diagonal, and that is $10\sqrt{2} \approx 14.1$.
-- **At the whale stall** each number is an odd number, doubled a few times: $12 = 3 \cdot 2^2$. The 3 is its *odd part*, and the odd parts are the holes. Up to $2n$ there are $n$ of them. So among any $n + 1$ numbers from 1 to $2n$ one divides another.
-- **In the mailbags** the holes are the remainders on division by $n$, and the things are not the numbers but their **running totals**, beginning with 0. That makes $n + 1$ totals for $n$ remainders. If two totals leave the same remainder, then $n$ divides their difference, and the difference is a block of neighbours in the list. So in any row of $n$ whole numbers there is a block whose sum can be divided by $n$.
+How to read the signs: a run can also be a single number. $s_k$ is the total of the first $k$ numbers, and $s_j-s_i$ is the sum of the run from place $i+1$ to place $j$. With the letters 3, 4, 3, 1, 2, for example, $s_1=3$, $s_5=13$ and $s_5-s_1=4+3+1+2=10$. That $a$ divides $b$ means that $b$ is a whole number of times $a$.
 
-If it does not work, then do not count again. Look for other holes, or, like Alice, for other pigeons.
+## Alice's notebook
 
-::: verse
-| Holes in a wall are an easy affair.
-| Others are hidden, so look for them there:
-| cut up the stamp into square after square,
-| halve every number as long as it's fair.
-|
-| Look what is left when the bags are all tied,
-| and count the bare floor with nothing beside.
-| Ask not which two it will be, and not why.
-| Ask what the hole is, and two will drop by.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Choosing the holes | Three stamps and a pair of scissors | It is the real work in most problems |
+| Few and short in each direction | Nine squares, not nine strips | Two must share, and sharing says enough |
+| A thing on the line | The crumb between two squares | It goes into one of them, either will do |
+| Chains by doubling | 3, 6, 12 | To find a number that divides another |
+| Running totals | The road of the letters | To find a run with a divisible sum |
+| Groups as pigeons | Yes or no to each parcel | A few things make very many groups |
 
-*It hung over Oliver's counter. It cost nothing to read it.*
+## Think about it
+
+1. Five crumbs lie on a square biscuit with sides of one centimetre. Show that two of them are at most $0.71$ centimetres apart.
+2. Find eight days without a run of days that makes whole bundles of nine. Why does this not contradict what Gurrisk says?
+3. Eleven different numbers from 1 to 20 always contain one that divides another. Find ten numbers from 1 to 20, other than 11 to 20, in which no number divides another.
+
+::: {.answers}
+**Answers.** 1. Cut the biscuit into four squares with sides of half a centimetre. Five crumbs are in four squares, so two share one. The diagonal of such a square is half of $\sqrt2$, which is a little less than $0.71$. 2. Eight days with one letter each. A run has at most eight letters, so it never makes a bundle of nine. Gurrisk speaks of nine days: there are nine totals for eight days, and nine remainders are enough for all of them. 3. For example 6, 7, 8, 9, 10, 11, 13, 15, 17, 19. Twice 6 is 12, 7 and 14, 8 and 16, 9 and 18, 10 and 20: none of these doubles is in the list, and three times 6 is 18, which is not there either. There is one number from each of the ten chains.
 :::
 
-## Try it at home: six throws
+## History notes
 
-Throw a die six times and write the six numbers in a row. Now say to somebody: "In this row there are neighbours whose sum can be divided by 6." It can be a single six, or two neighbours, or more. You may say it before you have looked, for it is always right.
+**An answer after the soup.** In the summer of 1959 Paul Erdős had lunch with a boy named Pósa, who was not yet twelve, and gave him a question. Take $n+1$ different whole numbers from 1 to $2n$. Why are there two with no common divisor except 1? Erdős had once needed about ten minutes for it. Pósa finished his soup and said: two of them are neighbours. The holes in this answer are the pairs 1 and 2, 3 and 4, and so on, as with the rings in Tale 4.1. Erdős adds that $n$ numbers are not enough, because one can take the even ones.
 
-To find them, add up from the left and write down each time what is left over after division by 6. Do not forget the 0 at the beginning. If the same remainder stands there twice, the numbers in between are the ones. With five throws it can go wrong. Which five throws would you choose?
-
-::: {.play #whale-stall}
-![](figs/play-still.svg)
-
-**The stall with the whale.** Take ten of the eighteen tiles, so that no number divides another one. Nine can be done. If you have had enough, let the tiles go home to their holes. *On paper: write the numbers 1 to 18 on small pieces of paper. Find nine of them that go together, and not only 10 to 18.*
-:::
-
-## Puzzles
-
-1. Leave out the tiles 10 to 18 as one set. Can you find nine others that go together, with the 6 among them?
-2. The two fishermen found ten old coins in their net. All of them have different values, and none is worth more than 100. Can they always make two piles with the same value, one for each? Coins may be left over for the cat. Think of all the piles that they can make.
-3. The dealer has another stamp of the same size, with fifty spots. How many squares do you need, and how far apart are two of the spots at most?
-
-::: answers
-**1.** For example 6, 7, 8, 9, 10, 11, 13, 15 and 17. There are thirteen sets besides 10 to 18. In each of them there is one tile from each hole. **2.** Yes. Each coin is in the pile or not, so there are $2^{10} - 1 = 1023$ piles with at least one coin. The most valuable is worth at most $91 + 92 + \dots + 100 = 955$. So there are at most 955 values for 1023 piles, and two different piles have the same value. If they have a coin in common, both of them give it to the cat, and then they are still equal. **3.** Take 7 times 7, that is 49 squares. Each has the side 30/7, and its diagonal is a little less than 6.1 millimetres. So two of the fifty spots are no more than that apart.
-:::
-
-## Where the story is not quite true
-
-Oliver's squares prove that two of the ten spots are at most 14.1 millimetres apart. In truth the dealer is in an even worse position. If one places ten points in the best way, the two nearest ones are only about 12.6 millimetres apart. But that is hard to prove. Four strokes of chalk were enough to catch him, and for that they need not be the best strokes.
-
-And no post office packs its letters in bags of exactly nine. The rule came from the mayor, who is out for a walk.
-
-## On the landing
-
-In the afternoon people had come from the Garden Isle too. When it got dark, Oliver had eleven walnuts left, and he had eaten seven. He had never been so rich. He washed up all the same, because the professor had looked at the sink for so long.
-
-"Squares, and halves, and what's left over," said Alice. "And I'd thought that it was a rule about pigeons."
-
-"I can find holes in anything now," said Oliver. "Give me something. Give me anything at all."
-
-Somebody coughed.
-
-The man with the parcel was still there. He had let everybody go first, all day long, and two dogs as well. Now he took off the paper. Under it was a clock, of brass, very handsome, with twelve strokes on the dial and one single long hand.
-
-"I made it myself," he said. "I'm a clockmaker. It is always wrong."
-
-"Always?" asked Alice.
-
-"It gains a little more than three hours each day. I set it by the noon bell, and when the bell rings the next day, the hand is somewhere else." He put his walnut down on the landing. "I only want to know one thing. If I never touch it again, will it ever be right at noon?"
-
-The clock ticked. It showed twenty past, and it was a quarter to eight.
-
-Oliver looked at the hand, and at the twelve strokes, and round the whole empty dial. He could not see a hole anywhere.
-
-"Never," he said. "I bet you all my walnuts."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**It really happened · The boy who first finished his soup**
-
-In the summer of 1959 the mathematician Paul Erdős heard of a boy in Budapest who was not yet twelve. The next day he had lunch with him and gave him a problem. Among any $n + 1$ whole numbers from 1 to $2n$ there are two that have no common divisor except 1. Why? Erdős had once needed ten minutes for it. The boy, Lajos Pósa, went on eating. When the soup was gone, he said: two of the numbers are neighbours. That is the whole proof, because neighbours never have a common divisor, and the holes are the pairs 1 and 2, 3 and 4, and so on. Pósa became a mathematician.
-
-*Source: Paul Erdős, "Child prodigies" (1971), renyi.hu.*
-:::
-
-::: card
-**Where the word comes from · Drawers, boxes and pigeons**
-
-The principle has many names. In German it is the "Schubfachprinzip", and a Schubfach is a drawer. The French speak of drawers too, the "principe des tiroirs", and in Portuguese it is a house of pigeons. In Swedish it is Dirichlet's box principle, after the mathematician who used it so well. The English pigeonholes came late. The oldest place that is known is a paper by Raphael M. Robinson, which he presented in November 1940. And an English pigeonhole is often not a home for a bird at all. It is an open compartment for letters.
-
-*Source: Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics (P)".*
-:::
-
-::: links
-**Next tale:** 4.4, *A Fraction by the Post*, where Oliver has bet all his walnuts against a clock.
-
-**Look back:** 4.2, *Somebody Is at Least Average*. There the holes were in the wall, and one only had to count them.
-
-**A postcard from the station D13** (Posets, Lattices and Matroids): *"Dear Oliver, in our house nobody lives in holes. We stand on ladders, and whoever divides you stands below you. Please greet the 12 from its 3. Edmund & Sons, Ladder Branch."*
-
-**In the Math3 Handbook:** D1, section 4.3, the propositions `prop:pig-block-sum` and `prop:divisor-pair` and the examples `ex:pig-equal-sums` and `ex:pig-square-points`.
-:::
+*Source: Paul Erdős, "Child prodigies" (1971), typescript in the collection of his papers at the Rényi Institute, Budapest.*

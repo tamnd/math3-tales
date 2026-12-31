@@ -1,285 +1,167 @@
 ---
 title: Đếm theo hàng, đếm theo cột
+form: 2
+quote: "Tôi không ngủ trong giờ làm. Tôi chỉ nhắm mắt cho vài cột đi qua thôi."
+by: "Viên thư ký cao của tòa thị chính"
 ---
 
-::: sofar
-**Chuyện đã qua.** Oliver và Alice đếm mọi thứ ở Thành phố Những Cây Cầu, thứ gì cũng đếm hai lần. Trưa mai bản danh sách phải nộp cho tòa thị chính. Hôm qua Oliver thua cuộc, và từ lúc đó cậu phải rửa bát. Rồi có một lá thư gửi tới. Hội đồng cần bàn cho tất cả các ủy ban, mà không ai biết hội đồng có bao nhiêu ủy ban.
+Hai viên thư ký có thể cùng giữ một tờ giấy rất lâu, nếu chẳng ai dám tin người kia mà buông tay trước. Hai ông này đã giữ như thế suốt quãng đường từ quảng trường chợ tới đây. Một ông to ngang, một ông cao. Ông to ngang nắm mép trái, ông cao nắm mép trên, và căng ra giữa hai người là bảng ghi các giỏ đồ nghề.
+
+Đã cuối buổi chiều của Ngày đếm hai lần. Bốn cái giỏ là của bà Brennisk, người coi cầu. Bà tự tay xếp từng giỏ, và chỉ nhấc lên là biết giỏ nào. Trong bảng, mỗi giỏ có một hàng, mỗi thứ đồ nghề có một cột. Một dấu nghĩa là thứ ấy có trong giỏ ấy. Tòa thị chính muốn biết số dấu. "Mười một," ông to ngang nói. "Mười," ông cao nói. Từ trưa đến giờ họ chỉ nói với nhau có thế.
+
+![Hình 1. Bảng ghi các giỏ đồ nghề. Mỗi dấu cho biết một thứ có trong một giỏ.](figs/01-vi.svg)
+
+"Chào hai ông," giáo sư Abel nói. "Vậy ai trong hai ông đúng?"
+
+## Đi ngang hay đi xuống
+
+Hóa ra mỗi ông học một trường khác nhau. Ông to ngang đếm theo hàng, ghi một số ở cuối mỗi hàng, rồi cộng bốn số của mình. Ông cao đếm theo cột, ghi một số ở dưới mỗi cột, rồi cộng năm số của mình. Cả hai đã làm như thế hai mươi năm nay.
+
+"Thế thì có khi cả hai ông cùng đúng," Oliver nói. "Hàng là một chuyện, cột là chuyện khác."
+
+Alice lắc đầu. Cô bé đặt ngón tay lên một dấu, cái kìm trong giỏ $3$. Dấu này nằm trong một hàng, và chỉ trong hàng ấy. Vậy bốn hàng là bốn nhóm rời nhau, gộp lại thì đủ mọi dấu. Theo quy tắc cộng, cộng số ở cuối mỗi hàng thì ra số dấu. Rồi cô đặt ngón tay lên đúng dấu ấy lần nữa. Dấu này cũng nằm trong một cột, và chỉ trong cột ấy. Vậy cũng theo quy tắc đó, cộng số ở dưới mỗi cột thì cũng ra số dấu. Cả hai lần vẫn là chừng ấy dấu.
+
+Vậy hai tổng phải bằng nhau, dù bảng có thế nào đi nữa. Đếm cùng một đám đồ vật theo hai cách, và biết rằng hai con số phải bằng nhau, gọi là **đếm bằng hai cách**:
+
+$$\text{tổng các hàng}=\text{số dấu}=\text{tổng các cột}$$
+
+Chớ lẫn cách này với đếm trùng. Đếm trùng là lỗi: trong cùng một lần đếm, có thứ bị đếm hai lần. Ở đây chẳng ai mắc lỗi ấy. Có hai lần đếm trọn vẹn, và lần nào cũng đếm mỗi dấu đúng một lần.
+
+![Hình 2. Vẫn những dấu ấy, đếm theo hàng rồi đếm theo cột. Cả hai tổng đều là 11.](figs/02-vi.svg)
+
+Mười một và mười không bằng nhau. Vậy ít nhất một trong hai ông đã nhầm, và Alice biết điều đó mà chưa tự đếm lấy một dấu nào.
+
+## Người ngủ ở cột hai
+
+Cô nhờ hai ông đếm lại lần nữa, đếm to lên. Ông to ngang đọc ba, hai, bốn, hai, và được $11$. Ông cao đọc bốn, rồi bút chì của ông chuyển sang cột thứ hai, cột của những cái cưa. Đến đó thì bút dừng. Mọi người chờ. Cây bút từ từ trượt xuống, trượt ra khỏi mép giấy, rồi ai cũng nghe tiếng ngáy. Ông vẫn đứng thẳng tắp. Đến giờ của ông ấy đấy, ông bạn đẫy người bảo. Ngày nào cũng một giấc sau bữa trưa, một giấc trước bữa tối, và ở tòa thị chính chẳng ai tiện nhắc.
+
+Một lát sau ông mở mắt. Một, ông nói rành rọt, rồi đếm tiếp sang cột thứ ba.
+
+::: {.verse}
+**Người ngủ ở cột hai**
+
+| Một ông đi từng hàng,
+| Mười một dấu, rành rọt.
+| Ông kia đi từng cột,
+| Đứng ngủ, rất đàng hoàng.
+|
+| Bút trượt qua cái cưa,
+| Mắt nhắm lại, ngáy khẽ.
+| Tỉnh dậy, ông nói nhẹ:
+| "Mười. Tôi đếm hết chưa?"
 :::
 
-Sáng thứ Sáu, không ai vào được tiệm bánh.
+| Ai đếm | Các số của ông ấy | Tổng |
+|---|---|---:|
+| Ông to ngang, theo hàng | 3, 2, 4, 2 | 11 |
+| Ông cao, theo cột | 4, 1, 3, 1, 1 | 10 |
+| Ông cao, lúc thức | 4, 2, 3, 1, 1 | 11 |
 
-Trước cửa tiệm có sáu mươi cái bàn. Có bàn tròn và bàn vuông, một cái bàn đánh bài trải nỉ xanh, một cái bàn dài sặc mùi cá trích, và một cái bé tí có vẽ mấy con vịt. Chúng đứng thành sáu hàng, mỗi hàng mười cái, từ cửa tiệm bánh tới tận đài phun nước. Oliver đứng sau hàng cuối cùng. Đêm qua cậu ngủ chẳng được mấy.
+Có hai cái cưa, một cái trong giỏ $1$, một cái trong giỏ $3$, và ông đã ngủ qua mất một cái. Bây giờ cả hai ông cùng được $11$. Hai ông buông tay cùng một lúc, và tờ giấy rơi xuống sàn.
 
-Khắp Đảo Chợ, người ta đang đứng ăn sáng.
+"Vậy cứ hai số bằng nhau là đúng," Oliver nói. Giá mà được thế. Nhưng thử nghĩ xem: nếu ông to ngang bỏ sót cái giũa trong giỏ $1$, còn ông cao bỏ sót cái cưa, thì có tới hai lỗi, mà cả hai ông đều được $10$.
 
-"Cháu chỉ mượn thôi mà," Oliver nói.
+![Hình 3. Hai lỗi che cho nhau. Ông to ngang sót cái giũa, ông cao sót cái cưa, và cả hai cùng được 10.](figs/03-vi.svg)
 
-## Ngày Ủy ban
+Hai số khác nhau là bằng chứng chắc chắn: có lỗi ở đâu đó. Hai số bằng nhau thì mới chỉ là dấu hiệu tốt.
 
-Mỗi năm một lần, hội đồng thành phố có Ngày Ủy ban. Hôm ấy mỗi ủy ban được một cái bàn ngoài quảng trường, giấy tờ để sẵn trên bàn. Các thành viên đi từ bàn này sang bàn khác mà ký. Bàn nào có bao nhiêu người phải ký thì có bấy nhiêu cái ghế, và mỗi người có một tấm thẻ ghi tên.
+## Cái bảng không ai có
 
-Nhưng có bao nhiêu ủy ban? Không ai biết, vì danh sách mất rồi. Có một ủy ban chuyên giữ danh sách. Mà cũng không hỏi được ủy ban ấy, vì không ai biết trong đó có những ai. Chuyện ấy ghi trong danh sách.
+Từ đầu đến giờ, đếm bằng hai cách là một mẹo hay để bắt lỗi thư ký. Bây giờ cách ấy làm được một việc mà không thư ký nào làm nổi.
 
-Thế là Oliver đi hỏi các thành viên. Họ có mười người, và cậu đã gõ đủ mười cánh cửa, vài cánh vào buổi tối, vài cánh lúc chưa tới sáu giờ sáng. "Ông bà ngồi trong mấy ủy ban ạ?" cậu hỏi. Cả mười người đều trả lời như nhau. "Sáu," ông chủ tiệm bánh nói, rất hãnh diện. "Sáu," bà hoa tiêu của bến cảng nói, rồi gục mặt vào hai bàn tay.
+Bà Brennisk có mười người thợ cho đợt sửa cầu mùa đông. Bà muốn chia họ thành từng đội bốn người, mỗi lần sửa là một đội mới, không bao giờ cử lại đúng bốn người đã đi chung. Để công bằng thì mỗi người thợ phải có mặt trong đúng sáu đội. Thế thì cả thảy bao nhiêu đội? Ông thợ bánh mì đang chờ để biết phải gửi bánh mấy lần.
 
-"Mười thành viên, mỗi người ở trong sáu ủy ban," bây giờ Oliver nói. "Lại là cái tủ áo thôi. Mười nhân sáu." Cậu chỉ vào sáu mươi cái bàn. Trên mỗi bàn có một tấm thẻ, tấm nào cũng do chính tay cậu viết. Hàng nào cũng có đủ mười cái tên, mỗi tên một lần.
+Oliver lấy giấy ra và bắt đầu xếp đội. Cậu xếp được mấy đội rất đẹp. Đến đội thứ chín thì người thợ số một đã hết lượt, người thợ số bốn thì hầu như chưa được làm gì, và Oliver xé luôn tờ giấy.
 
-![Hình 1. Thứ Sáu, bảy giờ sáng. Sáu mươi cái bàn đứng trước tiệm bánh, trên mỗi bàn có một tấm thẻ. Mỗi thành viên có một màu riêng.](figs/5-square.svg)
+Alice cũng kẻ một cái bảng, nhưng cô để trống. Mỗi người thợ có một hàng, mỗi đội có một cột, và chỗ nào người thợ có mặt trong đội thì sẽ có một dấu. Cô chẳng biết dấu nào sẽ nằm ở đâu. Thế mà cô biết sẽ có bao nhiêu dấu. Trong mười hàng, mỗi hàng sẽ có $6$ dấu, nên có $10\cdot6=60$ dấu. Mỗi cột sẽ có $4$ dấu, vì một đội có bốn người. Các cột cộng lại cũng phải được đúng $60$:
 
-Alice đi dọc hàng thứ nhất rồi ngồi xuống ghế của ông chủ tiệm bánh. "Còn ai ngồi bàn này nữa ạ?" cô hỏi.
+$$4\cdot(\text{số đội})=60$$
 
-"Không ai cả," Oliver nói. "Bàn ấy là của bác bán bánh."
+Vậy có $15$ đội.
 
-"Một ủy ban có một người thôi sao?"
+![Hình 4. Một cái bảng chưa có dấu nào. Các hàng cộng lại được 60, nên các cột cũng vậy, và phải có 15 cột.](figs/04-vi.svg)
 
-Oliver há miệng ra, rồi ngậm lại. Cả hai cùng nhìn sang bà Brennisk, bà đang gõ thử từng cái bàn một.
+Chưa ai xếp đội cả, vậy mà số đội đã định xong. Alice nhìn cái bảng một lúc, không nói gì. Rồi cô hỏi: nếu mỗi người thợ có mặt trong năm đội thì sao? Các hàng cho $10\cdot5=50$ dấu. Các cột, mỗi cột $4$ dấu, phải cộng lại thành $50$, mà $50$ không chia hết cho $4$. Vậy không có cách xếp nào như thế. Khỏi cần thử, hôm nay cũng vậy mà một trăm năm nữa cũng vậy. Oliver được báo là có thể thôi đi tìm các mảnh giấy của mình.
 
-"Bốn," Brennisk nói. "Mỗi ủy ban có bốn người. Quy định ghi thế. Ba người thì chẳng khiêng nổi cái gì, còn năm người thì thế nào cũng có một người hát."
+| Số đội của mỗi người thợ | Số dấu trong các hàng | Số đội bốn người |
+|---:|---:|---|
+| 2 | 20 | 5 |
+| 3 | 30 | không thể có |
+| 4 | 40 | 10 |
+| 5 | 50 | không thể có |
+| 6 | 60 | 15 |
 
-"Bốn ạ!" Oliver nói. Mặt cậu tái đi. "Vậy thì cháu cần gấp bốn chỗ này." Cậu nhìn quanh các ngôi nhà và cố nhớ xem nhà nào còn bàn.
+Cẩn thận: cái bảng chứng minh rằng với $3$ hoặc $5$ thì không có cách xếp. Chia hết thì mới chỉ là có hy vọng, chưa chắc đã có cách xếp. Muốn chắc, phải đưa ra được một cách. Đây là một cách cho số $6$. Riêng mười cột đầu là một cách cho số $4$, còn năm cột cuối là một cách cho số $2$.
 
-Bạn hãy tính trước khi Alice tính. Có mười thành viên, mỗi người ở trong sáu ủy ban, và mỗi ủy ban có bốn người. Quảng trường cần bao nhiêu cái bàn?
+![Hình 5. Một cách xếp 15 đội. Mỗi ô xanh là một dấu. Mỗi hàng có 6 dấu, mỗi cột có 4 dấu. Nét đậm nằm sau đội thứ 10.](figs/05-vi.svg)
 
-## Hỏi những cái bàn
+## Mọi cái đinh trong mọi nắm
 
-"Anh đã đếm cái gì?" Alice hỏi.
+Nếu thế thì còn cái này nữa, ông to ngang nói, bắt đầu thấy vui. Ông giở sang trang về đinh. Trên trang ghi $1024$ nắm, và ở dưới, tòa thị chính hỏi tất cả các nắm ấy gộp lại có bao nhiêu cái đinh. Nắm rỗng chẳng có cái nào, nắm đầy có mười cái. Chẳng lẽ phải xem từng nắm một?
 
-"Đếm bàn. Em thấy đấy."
+Alice vẽ trường hợp nhỏ, với ba cái đinh và $8$ nắm. Mỗi cái đinh có một hàng, mỗi nắm có một cột. Theo cột thì phải cộng $0+1+1+1+2+2+2+3$. Theo hàng thì dễ hơn. Đinh số $1$ có mặt trong bao nhiêu nắm? Đinh ấy đã vào, còn hai cái kia trả lời sao cũng được, nên có $2\cdot2=4$ nắm. Đinh số $2$ và đinh số $3$ cũng vậy. Được $3\cdot4=12$, và các cột cũng cho $12$.
 
-"Em thấy trên mỗi bàn có một tấm thẻ," Alice nói. "Anh hỏi các thành viên, và mỗi người cho anh sáu tấm thẻ. Anh đã đếm thẻ. Rồi cứ mỗi tấm thẻ anh lại đi mượn một cái bàn."
+![Hình 6. Ba cái đinh và tám nắm. Mỗi hàng có 4 dấu, còn các cột có từ 0 đến 3 dấu.](figs/06-vi.svg)
 
-Cô cầm tấm thẻ của ông chủ tiệm bánh, đặt lên cái bàn trải nỉ xanh. Cô đặt tấm thẻ của bà hoa tiêu bên cạnh, rồi thêm hai tấm nữa. Bây giờ trên tấm nỉ xanh có bốn tấm thẻ, còn ba cái bàn thì trống trơn.
+Với mười cái đinh, mỗi cái có mặt trong $2^9=512$ nắm, vì chín cái còn lại được trả lời tùy ý. Vậy tất cả các nắm gộp lại có
 
-"Sáu mươi thì đúng," cô nói. "Nhưng đó là sáu mươi tấm thẻ. Bây giờ em không hỏi các thành viên. Em hỏi những cái bàn. Mỗi bàn có bốn thẻ, và cuối cùng thẻ nào cũng nằm trên một cái bàn nào đó. Vậy bốn nhân số bàn cũng bằng sáu mươi. Vẫn là những tấm thẻ ấy mà!"
+$$10\cdot512=5120$$
 
-Oliver đếm trên đầu ngón tay, và cậu không cần dùng hết. "Mười lăm," cậu nói. Rồi cậu nhìn khắp quảng trường, và trong lòng cậu bỗng im ắng hẳn. "Anh thừa bốn mươi lăm cái bàn."
+cái đinh. Chia đều cho $1024$ nắm thì mỗi nắm được $5$: tính trung bình, một nắm chứa nửa hộp. Có tới $1024$ cột, mà tổng của mỗi cột có thể là từ $0$ đến $10$. Hàng thì chỉ có mười, và tổng của hàng nào cũng như nhau. Vậy với bảng này, cộng theo hàng dễ hơn nhiều.
 
-"Tốt," Brennisk nói. "Tôi đang muốn ăn sáng."
+## Con đường đã đi
 
-![Hình 2. Vẫn sáu mươi tấm thẻ ấy. Bên trái chúng nằm thành mười hàng, mỗi thành viên một hàng. Bên phải chúng nằm thành mười lăm nhóm, mỗi ủy ban một nhóm.](figs/5-cards.svg)
+![Hình 7. Lập bảng, đếm theo hai cách, rồi dùng cách dễ để biết cách khó.](figs/07-vi.svg)
 
-Vậy là Oliver đem trả. Cậu đội bàn trên đầu mà chạy qua các cây cầu, sang Bờ Trên, sang Đảo Vườn, sang Bờ Dưới, rồi chạy về lấy cái tiếp theo. Mười giờ kém mười lăm thì cả thành phố lại được ngồi. Ngoài quảng trường còn mười lăm cái bàn, và Alice đứng bên cạnh, nhai đuôi bím tóc.
+Hai viên thư ký ghi $11$ vào tờ khai bằng chung một cây bút chì. Còn Alice viết vào mặt sau tờ giấy, viết chéo, để hai ông cùng đọc được nếu chịu nghiêng đầu:
 
-"Sao thế?" Oliver hỏi, thở không ra hơi.
+::: {.verse}
+**Đi ngang hay đi xuống**
 
-"Mình chưa hề thấy một ủy ban nào cả," Alice nói. "Mình không biết chúng tên là gì. Mình không biết trong đó có ai. Thế mà em đã cho bốn mươi lăm cái bàn đi mất."
+| Dấu nằm yên đó, chẳng đi,
+| Đếm ngang, đếm xuống khác gì nhau đâu.
+| Hai bên mà lệch, tìm mau:
+| Có người ngủ gật, gục đầu đó thôi.
+| Bên nào khó đếm, xin mời
+| Đếm bên kia đã, chia rồi là xong.
+| Chia không ra hết, đừng mong:
+| Thử bao nhiêu cách cũng không thể thành.
+:::
 
-"Đó là một phép chia," Oliver nói. "Không ai cãi được với phép chia."
-
-Nhưng rồi cậu cũng bắt đầu nhai cái gì đó.
-
-Mười giờ, các thành viên tới. Mỗi người cầm sáu tấm thẻ, rồi ai nấy chạy mỗi người một hướng. "Sương Mù!" có người gọi. "Ghế Đá, bên này!" "Còn ai ở Ủy ban Xúp nữa không?" Trông như một điệu nhảy mà chưa ai tập bao giờ. Ông chủ tiệm bánh chạy từ Hải Âu sang Ô Bỏ Quên, rồi từ đó sang Ủy ban Bướm Đêm, cái ủy ban mới có từ hôm thứ Tư. Rồi người chạy ít dần, và rồi không còn ai chạy nữa.
-
-Mười lăm cái bàn. Trên mỗi bàn có bốn tấm thẻ. Không thừa tấm nào, và không cái ghế nào trống.
-
-Oliver đi vòng quanh hai lần, một lần từ trái sang, một lần từ phải sang. Rồi cậu ngồi phịch xuống thành đài phun nước.
-
-## Năm thì dễ chịu hơn
-
-"Sáu thì nhiều quá," bà hoa tiêu nói. Bà ngồi ở cái bàn cuối cùng, sát đài phun nước, cùng ba người nữa, người nào mặt mũi cũng khá bơ phờ. "Mỗi người năm thôi thì dễ chịu biết mấy. Chúng tôi là Ủy ban Giảm Bớt Ủy ban. Chúng tôi làm việc này mười một năm rồi, mà lần nào cũng không khớp."
-
-"Và mỗi bàn vẫn phải có bốn người ạ?" Alice hỏi.
-
-"Ba người thì khiêng nổi cái gì," bà hoa tiêu nói.
-
-Alice lấy một tấm thẻ và viết lên mặt sau. Rồi cô viết chậm dần, và cô ngước nhìn bốn con người ấy, thương họ quá. "Mười thành viên, mỗi người năm tấm thẻ," cô nói. "Vậy là năm mươi tấm. Mười hai bàn đầy, rồi còn thừa hai tấm. Mà hai người một bàn thì đâu phải ủy ban. Đó là hai người ngồi nói chuyện."
-
-![Hình 3. Mỗi thành viên năm ủy ban. Năm mươi tấm thẻ xếp đầy mười hai bàn, còn ở bàn cuối thì hai cái ghế bỏ trống.](figs/5-half.svg)
-
-"Vậy phải chia kiểu khác," một người có vết mực trên mũi nói.
-
-"Bác chia kiểu nào cũng được ạ," Alice nói. "Ai ngồi đâu không quan trọng. Lúc nào cũng là năm mươi tấm, mà năm mươi thì không chia hết cho bốn. Mỗi người có thể ở trong bốn ủy ban, hoặc sáu. Năm thì không được."
-
-Một lúc lâu chỉ nghe tiếng đài phun nước. Mười một năm là dài lắm.
-
-Rồi hội đồng bỏ phiếu ngay tại chỗ, giữa quảng trường. Năm người chọn bốn, năm người chọn sáu. Thế là vẫn sáu.
-
-"Ít ra bây giờ cũng đóng được cái ủy ban này," Oliver nói. "Nó xong việc rồi mà."
-
-Bốn người nhìn nhau. "Nếu đóng nó lại," bà hoa tiêu chậm rãi nói, "thì bốn chúng tôi mỗi người chỉ còn năm."
-
-Ủy ban Giảm Bớt Ủy ban gọi cà phê.
-
-## Phòng đếm
-
-Buổi chiều, những tấm thẻ biến thành một tờ giấy lớn, vì Brennisk đâu thể nhét thẻ vào sổ. Tờ giấy có mười hàng, mỗi thành viên một hàng, và mười lăm cột, mỗi ủy ban một cột. Chỗ nào có tấm thẻ đã nằm trên bàn thì họ đánh một dấu chéo. Xong xuôi, họ mang nó tới tòa thị chính, vào phòng đếm.
-
-Trên cửa phòng đếm, ngày xưa có ai đó đã khắc mấy câu thơ vào gỗ. *Đếm tôi theo những hàng ngang,* Alice đọc, *đếm theo cột dọc rõ ràng ghi sau.* Bên dưới còn nữa, nhưng bụi một trăm năm đã phủ kín.
-
-Trong phòng có hai người ngồi quay lưng vào nhau. Ông thư ký hàng thì to ngang, bà thư ký cột thì cao lêu nghêu. Ông đếm từ trái sang phải, bà đếm từ trên xuống dưới. Họ làm thế đã mười một năm, và giữa hai lần đếm họ không nói với nhau câu nào.
-
-"Bao lâu thì hai bác ra cùng một số một lần ạ?" Alice hỏi.
-
-"Chưa bao giờ," ông thư ký hàng nói.
-
-"Chưa một lần nào," bà thư ký cột nói. "Ông ấy cứ ngân nga."
-
-"Bà ấy cứ nghiêng người," ông thư ký hàng nói.
-
-Cả hai có vẻ khá tự hào về chuyện đó.
-
-Tờ giấy được trải lên cái bàn lớn cạnh cửa sổ. Hai người không bao giờ tới đó cùng một lúc, vì quy định cũng ghi thế. Bốn giờ, ông thư ký hàng ra bàn, đặt thước dưới hàng thứ nhất và ngân nga. Rồi ông về chỗ. Mặt trời đi vòng qua góc tòa thị chính và rọi vào cửa sổ. Bốn giờ rưỡi, bà thư ký cột ra bàn, dựng đứng cây thước và nghiêng người. Rồi mỗi người chìa một mẩu giấy qua vai.
-
-*Theo hàng: 60 dấu chéo.*
-
-*Theo cột: 56 dấu chéo. 1 con mèo.*
-
-Brennisk đọc hai mẩu giấy. Bà đọc lại lần nữa, mẩu sau trước, mẩu trước sau. Rồi bà ngồi bệt xuống sàn, nguyên cả áo mưa. "Trưa mai," bà nói. "Đang suôn sẻ thế kia mà."
-
-"Đếm lại đi ạ," Oliver nói.
-
-"Không," hai người thư ký cùng nói. Đó là lần đầu tiên họ đồng ý với nhau một điều gì.
-
-![Hình 4. Bốn giờ rưỡi trong phòng đếm. Ông thư ký hàng viết 60, còn bà thư ký cột viết 56.](figs/5-cat.svg)
-
-"Tôi đếm đúng," ông thư ký hàng nói.
-
-"Tôi cũng thế," bà thư ký cột nói.
-
-"Có lẽ bác đúng thật," Alice nói. Cô đang nhìn mẩu giấy có số 56. "Cháu hỏi bác một câu được không ạ? Mỗi cột bác được bao nhiêu?"
-
-Bà thư ký cột đọc lên. Bà nhắm mắt mà đọc, vì những chuyện như thế bà thuộc lòng. "Bốn. Bốn. Bốn. Bốn..."
-
-Lần nào cũng là bốn. Nhưng Alice không nghe những số bốn. Cô đếm chúng.
-
-"Mười bốn," cô nói khi bà đọc xong. "Bác vừa nói mười bốn lần. Sáng nay ngoài quảng trường có mười lăm cái bàn. Cháu biết, vì cháu cứ sợ sẽ có mười sáu."
-
-"Tôi đã đếm mọi cột mà tôi thấy," bà thư ký cột nghiêm trang nói.
-
-"Thiếu bốn," Oliver chậm rãi nói. "Mà bốn là đúng một ủy ban. Vậy là bác không nhầm ở trong cột nào cả. Có nguyên một cột mà bác..." Cậu nhìn lại mẩu giấy, tận dòng cuối. "*Một con mèo* nghĩa là sao ạ?"
-
-"Nghĩa là có một con mèo," bà thư ký cột nói. "Tôi không đếm dưới bụng mèo. Tôi có ghi lại đấy."
-
-Mọi người bước tới cửa sổ. Ở mép phải tờ giấy, chút nắng cuối ngày làm thành một vệt dài và hẹp. Euclid nằm trong vệt nắng, cũng dài và hẹp như thế. Brennisk đỡ nửa trước, Oliver đỡ nửa sau.
-
-Dưới bụng mèo có bốn dấu chéo. Đó là Ủy ban Giữ Yên Lặng Buổi Trưa.
-
-"Sáu mươi," bà thư ký cột nói.
-
-"Sáu mươi," ông thư ký hàng nói.
-
-Trong phòng này không ai biết khi hai số khớp nhau thì phải làm gì. Brennisk viết ngay vào sổ bằng mực, thật nhanh, trước khi có ai kịp nghĩ lại. Hai người thư ký xoay ghế, cùng một lúc.
-
-"Tôi cứ tưởng ông có râu quai nón," bà thư ký cột nói.
-
-"Tôi cứ tưởng bà ngồi trên cái thùng," ông thư ký hàng nói.
-
-Bà cắt đôi quả táo của mình. Hai nửa không bằng nhau hẳn, và cả hai đều không nói gì về chuyện đó.
-
-Lúc ra về, Oliver dừng lại ở cửa. Cậu kéo tay áo trùm lên bàn tay rồi lau lớp bụi trên mấy câu thơ còn lại. *Nếu hai con số khác nhau,* cậu đọc to, *thì ai đó đã gục đầu ngủ quên.*
-
-Bên cửa sổ, Euclid lại nằm xuống.
+Trời sập tối, bà Brennisk thắp hai trong bảy ngọn đèn. Ai hôm nay đã đếm đều được mời ăn tối. Có chín người đến, và lúc vào cửa họ bắt tay nhau, người này bắt tay mấy người, người kia bắt tay mấy người. "Tớ đã bắt tay ba người," lát sau Alice bảo Oliver. Oliver cũng vậy. Rồi cả chín người đều nói như nhau: ba. Ông thư ký to ngang bèn đặt thìa xuống, vì ở bàn này có gì đó không ổn. Không ổn ở đâu nhỉ?
 
 ## Bí mật toán học
 
-Mọi chuyện trong truyện này đều xoay quanh những tấm thẻ. Trên mỗi tấm thẻ có hai thứ, một thành viên và một ủy ban. Vậy một tấm thẻ là một **cặp**, và tất cả các thẻ họp lại là một tập hợp các cặp.
+> **Đếm bằng hai cách.** Cho hai tập hợp hữu hạn $A$ và $B$, và đánh dấu một số cặp trong $A\times B$. Với $a$ thuộc $A$, gọi $r(a)$ là số cặp được đánh dấu bắt đầu bằng $a$, tức số dấu trong hàng $a$. Với $b$ thuộc $B$, gọi $c(b)$ là số cặp được đánh dấu kết thúc bằng $b$, tức số dấu trong cột $b$. Khi đó tổng của mọi số $r(a)$ bằng tổng của mọi số $c(b)$. Cả hai đều là số cặp được đánh dấu.
+>
+> **Hàng đều nhau, cột đều nhau.** Nếu mỗi $a$ có cùng số cặp được đánh dấu là $r$, và mỗi $b$ có cùng số cặp được đánh dấu là $c$, thì $|A|\cdot r=|B|\cdot c$.
+>
+> **Mọi tập con gộp lại.** Tổng số phần tử của mọi tập con của một tập hợp có $n$ phần tử, với $n\ge1$, là $n\cdot2^{n-1}$.
 
-Có thể xếp tập hợp ấy theo hai cách. Bạn có thể đem thẻ trả cho các thành viên. Khi đó mỗi thẻ thuộc về đúng một thành viên, nên bạn được phép cộng số thẻ của từng người. Hoặc bạn có thể đặt thẻ lên bàn. Khi đó mỗi thẻ thuộc về đúng một cái bàn, nên bạn được phép cộng số thẻ trên từng bàn. Lần nào bạn cũng cộng hết tất cả các thẻ.
+Cách đọc các ký hiệu: $r(a)$ đọc là "r của a". Trong bảng của hai viên thư ký, $A$ là tập hợp các giỏ, $B$ là tập hợp các thứ đồ nghề, và $r(a)=2$ nếu $a$ là giỏ $2$. Chứng minh chỉ là dùng quy tắc cộng hai lần. Mỗi cặp được đánh dấu có đúng một phần tử thứ nhất, nên các hàng rời nhau và gộp lại thì đủ mọi cặp được đánh dấu. Mỗi cặp ấy cũng có đúng một phần tử thứ hai, nên với các cột cũng vậy. Ở quy tắc cuối, ta đánh dấu cặp gồm một phần tử và một tập con nếu phần tử ấy thuộc tập con ấy. Mỗi phần tử thuộc $2^{n-1}$ tập con, vì $n-1$ phần tử còn lại được trả lời tùy ý.
 
-Bây giờ nói tổng quát. Cho $A$ và $B$ là hai tập hợp hữu hạn, và cho $R$ là một tập hợp các cặp $(a, b)$ với $a$ thuộc $A$ và $b$ thuộc $B$. Gọi $r(a)$ là số cặp bắt đầu bằng $a$, và gọi $c(b)$ là số cặp kết thúc bằng $b$. Khi đó
+## Sổ tay của Alice
 
-$$\sum_{a \in A} r(a) = |R| = \sum_{b \in B} c(b).$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Đếm bằng hai cách | Một tờ giấy, hai viên thư ký | Biết hai tổng phải bằng nhau |
+| Hai tổng khác nhau | Người ngủ ở cột hai | Chứng minh rằng có lỗi |
+| Hai tổng bằng nhau | Sót cái giũa và sót cái cưa | Nhớ rằng thế vẫn chưa phải chứng minh |
+| $\lvert A\rvert\cdot r=\lvert B\rvert\cdot c$ | Cái bảng chưa có dấu | Tìm một con số mà chưa cần xếp |
+| Chia không hết | 50 dấu cho các đội bốn người | Chứng minh rằng không thể có |
 
-Cách làm này gọi là **đếm bằng hai cách**. Hai tổng có thể trông khác hẳn nhau. Một bên có mười số hạng, bên kia có mười lăm, và không số nào ở bên này bằng một số nào ở bên kia. Nhưng cả hai cùng đếm một tập hợp, nên chúng là cùng một con số.
+## Thử nghĩ xem
 
-![Hình 5. Tờ giấy của hội đồng. Mép bên phải là những gì ông thư ký hàng đếm được, mép dưới là những gì bà thư ký cột đếm được.](figs/5-grid.svg)
+1. Kẻ một cái bảng có các số từ $1$ đến $6$ ở các hàng và cũng các số ấy ở các cột. Đánh dấu nếu số của hàng chia hết cho số của cột. Có bao nhiêu dấu? Đếm theo cách nào dễ hơn?
+2. Có $30$ bạn nhỏ, mỗi bạn vào đúng hai câu lạc bộ, và mỗi câu lạc bộ có $12$ bạn. Có bao nhiêu câu lạc bộ? Mỗi bạn vào ba câu lạc bộ như thế thì có được không?
+3. Một hộp có bốn cái đinh. Tất cả các nắm gộp lại có bao nhiêu cái đinh, và trung bình mỗi nắm có bao nhiêu cái?
 
-Điều này dùng được theo ba kiểu. Nếu biết một bên, bạn được bên kia: từ $10 \cdot 6 = 4c$ suy ra $c = 15$, mà không cần thấy mặt một ủy ban nào. Nếu hai bên không thể bằng nhau thì không có bảng nào như thế: với năm ủy ban mỗi người, $10 \cdot 5 = 4c$ không có số nguyên $c$ nào, và chẳng ai phải tìm suốt mười một năm. Còn nếu có người đếm cả hai bên mà ra hai tổng khác nhau thì một trong hai tổng có chỗ sai.
-
-Trước khi bắt đầu, hãy nói rõ bạn đếm **cái gì**. Con số của Oliver đúng ngay từ đầu. Nhưng cậu nói "bàn", mà đó là thẻ.
-
-::: verse
-| Hỏi từng người một cho tường,
-| cộng xong ghi sổ, để nhường chỗ sau.
-| Hỏi từng chiếc bàn kề nhau:
-| vẫn bao nhiêu thẻ, có đâu khác gì.
-|
-| Khớp rồi thì ngủ khì đi.
-| Thiếu bốn thì nhấc đầu kia, nhấc mình,
-| nhấc đuôi, nhấc cẳng mà rình:
-| cột nào nắng ấm, mèo mình nằm lên.
-
-*Ông thư ký hàng ngân nga. Bà thư ký cột viết lời.*
+::: {.answers}
+**Lời giải.** 1. Theo cột: có $6$ số chia hết cho $1$, có $3$ số chia hết cho $2$, có $2$ số chia hết cho $3$, và một số cho mỗi cột $4$, $5$, $6$. Được $6+3+2+1+1+1=14$ dấu. Theo hàng thì $1+2+2+3+2+4=14$, và phải tìm mọi ước của từng số. 2. Có $30\cdot2=60$ dấu, nên có $60/12=5$ câu lạc bộ. Nếu mỗi bạn vào ba câu lạc bộ thì có $90$ dấu, mà $90$ không chia hết cho $12$. Vậy không thể được. 3. Mỗi cái đinh có mặt trong $2^3=8$ nắm, nên có $4\cdot8=32$ cái đinh trong $16$ nắm. Trung bình mỗi nắm có $2$ cái.
 :::
 
-## Thử tại nhà: mười hai con số
+## Ghi chú lịch sử
 
-Lấy giấy kẻ ô và vẽ một hình vuông 12 nhân 12 ô. Các hàng là các số từ 1 đến 12, các cột cũng thế. Ở hàng số 6, đánh dấu chéo vào cột 1, cột 2, cột 3 và cột 6, vì 6 chia hết cho các số ấy. Làm như vậy với mọi hàng.
+**Hai tổng của người buôn.** Trong một cuốn sách in ở Venice năm 1494, Luca Pacioli tả cách người buôn giữ sổ sách. Mỗi khoản làm ăn được ghi hai lần trong sổ cái, một lần bên nợ, một lần bên có. Đến cuối, người ta cộng mọi khoản nợ ở bên trái và mọi khoản có ở bên phải. Ông viết rằng nếu một tổng lớn hơn tổng kia thì trong sổ có lỗi, và phải tìm lỗi ấy "bằng sự cần cù và trí khôn Chúa đã ban cho". Nếu hai tổng bằng nhau, ông kết luận rằng sổ đã được giữ "rất tốt". Kết luận ấy hơi quá, vì hai lỗi có cùng số tiền, mỗi bên một lỗi, vẫn để hai tổng bằng nhau.
 
-Bây giờ bạn là thư ký hàng. Mỗi hàng có bao nhiêu dấu chéo? Dãy số ấy lộn xộn lắm: 1, 2, 2, 3, 2, 4 và cứ thế, số nào cũng phải nghĩ lại từ đầu. Rồi bạn làm thư ký cột. Ở cột 1 ô nào cũng có dấu, ở cột 2 thì cách một ô lại có, ở cột 3 thì cứ ba ô có một. Cái đó tự nó chạy.
-
-![Hình 6. Các số từ 1 đến 12 và những số mà chúng chia hết. Đếm hàng thì khó, đếm cột thì dễ, và cả hai đều ra 35.](figs/5-twelve.svg)
-
-Một bên khó quá thì hãy hỏi bên kia.
-
-::: {.play #seating-plan}
-![](figs/play-still.svg)
-
-**Bản xếp chỗ.** Bốn thành viên đã nói mình muốn ở trong mấy ủy ban, và bốn ủy ban đã nói mình muốn có mấy người. Hãy đánh dấu chéo sao cho ai cũng được như ý. Nếu bạn nghĩ là không thể được, cứ nói ra. Nhưng cẩn thận nhé, vì sẽ có người hỏi bạn vì sao. *Trên giấy: vẽ một hình vuông có 16 ô, viết bốn số ở mép phải, bốn số ở mép dưới, rồi đưa cho người khác làm.*
-:::
-
-## Câu đố
-
-1. Tàu điện ở bến cảng có 15 trạm. Ở mỗi trạm có thể lên 4 tuyến khác nhau, và mỗi tuyến có 12 trạm. Có bao nhiêu tuyến?
-2. Trong hội đồng này, hai thành viên bất kỳ gặp nhau ở cùng một số ủy ban. Ông chủ tiệm bánh gặp bà hoa tiêu mấy lần? Lần này thứ phải đếm không phải là tấm thẻ.
-3. Hãy nhớ lại cái hộp mười cái đinh hôm qua. Số nắm có chẵn cái đinh nhiều hơn, hay số nắm có lẻ cái đinh nhiều hơn? Bạn không cần tính, chỉ cần cái đinh dài.
-
-::: answers
-**1.** Đếm các cặp gồm một trạm và một tuyến dừng ở đó. Tính theo trạm thì được 15 · 4 = 60, tính theo tuyến thì mỗi tuyến 12. Vậy có 5 tuyến. **2.** Đếm các lần gặp: hai thành viên và một ủy ban có cả hai người. Trong một ủy ban bốn người có 6 cặp thành viên, nên có 15 · 6 = 90 lần gặp. Trong một hội đồng mười người có 45 cặp thành viên. Nếu cặp nào cũng gặp nhau số lần như nhau thì đó là 90 : 45 = 2 lần. **3.** Mỗi loại có 512 nắm. Lấy một nắm bất kỳ. Nếu cái đinh dài ở trong thì bỏ nó ra, nếu không thì cho nó vào. Nắm chẵn thành nắm lẻ, nắm lẻ thành nắm chẵn. Làm thêm lần nữa thì bạn lại có nắm cũ. Vậy nắm chẵn và nắm lẻ đi thành từng đôi, không nắm nào bị thừa.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Khi hai tổng khác nhau thì có người đã nhầm. Điều đó chắc chắn. Nhưng khi hai tổng bằng nhau thì chưa chắc mọi thứ đều ổn. Nếu ông thư ký hàng cũng viết "1 con mèo" thì cả hai đều được 56, và Brennisk đã ghi luôn vào sổ bằng mực.
-
-Phép chia cũng vậy. Số 60 chia hết cho bốn chưa cho thấy rằng có một hội đồng như thế. Nó chỉ cho thấy rằng tới giờ chưa có gì chống lại. Với hội đồng này thì ổn, vì Hình 5 cho thấy hẳn một hội đồng. Trong trò chơi có một bản mà hai tổng khớp nhau, vậy mà vẫn không xếp được.
-
-Và chúng tôi đã làm cho hai người thư ký đỡ vất vả, vì thành viên nào cũng giống thành viên nào. Quy tắc không cần điều đó. Ở Hình 6 hầu như không có hai hàng nào giống nhau, mà hai tổng vẫn khớp.
-
-## Trên bến tàu
-
-Oliver ra bến muộn, hai tay áo ướt sũng. Đó là buổi rửa bát thứ hai. Alice lại lau.
-
-"Hôm nay không có quả óc chó nào à?" cô hỏi.
-
-"Anh quên lấy túi," Oliver nói. "Cả buổi sáng anh đi qua đi lại trên các cây cầu, đầu đội một cái bàn. Như thế thì chỉ nhìn thấy chân mình thôi." Cậu nhìn xuống chân. "Anh chẳng biết đó là những cây cầu nào."
-
-"Vậy thì có khi anh làm được rồi đấy," Alice nói. "Mỗi cây một lần, cây nọ tiếp cây kia. Ở đâu đó giữa chừng."
-
-Oliver ngồi bật dậy. Nhìn cậu là biết cậu đang đi lại cả buổi sáng trong đầu, từ cái bàn này sang cái bàn khác. Cậu đi tới được cái bàn có mấy con vịt. Rồi cậu nằm vật ra và lấy cánh tay che mắt.
-
-"Trưa mai chúng ta nộp danh sách," Brennisk nói. Bà đang ngồi thuyền dưới gầm bến, gõ các tấm ván từ dưới lên. "Mọi người đều tới, và ai cũng bắt tay. Cái đó hai cháu cũng phải đếm đấy."
-
-"Đếm tay ạ?" Alice hỏi.
-
-"Mọi thứ trong thành phố," Brennisk nói từ bên dưới. "Hai lần."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Lời của chính họ · Hai cái tổng**
-
-Năm 1494, thầy tu Luca Pacioli in một cuốn sách dày về số học. Có một phần ông giảng cách nhà buôn giữ sổ sách. Mỗi khoản được viết hai lần, một lần bên nợ và một lần bên có. Cuối cùng người ta cộng riêng từng bên. Nếu hai tổng lớn bằng nhau, ông viết, thì cuốn sổ đã được giữ tốt. "Nhưng nếu một trong hai tổng lớn hơn tổng kia, điều đó cho thấy trong sổ có chỗ sai, và bạn phải chăm chỉ tìm chỗ sai ấy, bằng sự cần cù và trí khôn mà Chúa đã ban cho bạn." Câu này dịch từ bản tiếng Anh. Pacioli viết bằng tiếng Ý.
-
-*Nguồn: J. B. Geijsbeek, "Ancient Double-Entry Bookkeeping", 1914, có bản dịch sách của Pacioli.*
-:::
-
-::: card
-**Có người đã nhầm · Buổi khiêu vũ ở trường**
-
-Người ta hay được hỏi trong đời đã có bao nhiêu người yêu. Trong một nghiên cứu ở Anh, trung bình đàn ông nói 12,7 và phụ nữ nói 6,5. Năm 2007, nhà toán học David Gale giải thích trên một tờ báo vì sao điều đó không thể đúng. Ông lấy một buổi khiêu vũ ở trường làm ví dụ. Mỗi cô gái nói mình đã nhảy với mấy chàng trai, rồi cộng lại. Sau đó hỏi các chàng trai, rồi cũng cộng lại. Cả hai tổng đều là số đôi đã nhảy với nhau, nên chúng bằng nhau. Nếu số phụ nữ và số đàn ông xấp xỉ nhau thì hai số trung bình cũng phải xấp xỉ nhau. Ông cho rằng những con số ấy không tin được.
-
-*Nguồn: Gina Kolata, "The Myth, the Math, the Sex", The New York Times, ngày 12 tháng 8 năm 2007.*
-:::
-
-::: links
-**Truyện sau:** 1.6, *Chín người và số bàn tay lẻ*, nơi ai cũng nói "ba", mà không thể như thế được.
-
-**Quay lại:** 1.2, *Không ở kệ này thì ở kệ kia*. Ở đó chỉ được cộng khi mỗi cuộn dây nằm trong đúng một trường hợp. Ở đây được cộng hai lần, vì mỗi tấm thẻ có một thành viên và một cái bàn.
-
-**Bưu thiếp từ ga N6** (Độ đo): *"Alice thân mến, tờ giấy của chúng tôi có vô số hàng và vô số cột. Thư ký hàng được 0, thư ký cột được 1. Cả hai đều thức. Chúng tôi đã nhìn dưới bụng mèo rồi. Edmund & Sons, chi nhánh Nhà Cân Mây."*
-
-**Trong Math3 Handbook:** D1, mục 1.5, mệnh đề `prop:cnt-even-odd`, định lý `thm:double-counting`, ví dụ `ex:cnt-committees` và cạm bẫy `pit:cnt-name-the-set`.
-:::
+*Nguồn: "Ancient Double-Entry Bookkeeping", bản dịch sách năm 1494 của Pacioli do J. B. Geijsbeek thực hiện, 1914, Chương 34.*

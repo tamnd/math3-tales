@@ -78,16 +78,16 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 1.3 | Three Coats and Four Hats | Ba áo khoác, bốn mũ | How many ways to dress for the rain? Oliver adds, and Alice hangs them in a rectangle |
 | 1.4 | In or Out, for Each Nail | Vào hay ra, hỏi từng cái đinh | Each nail of the box is asked one question. Ten nails give 1024 handfuls, with the empty one |
 | 1.5 | Count the Rows, Count the Columns | Đếm theo hàng, đếm theo cột | Two clerks count the same table in two directions, and if they do not agree, one of them is asleep |
-| 1.6 | Nine People and an Odd Number of Hands | Chín người và số bàn tay lẻ | Nine guests each say that they have shaken three hands. Brennisk knows without asking that somebody is wrong |
+| 1.6 | Nine People and an Odd Number of Hands | Chín người, hai mươi bảy bàn tay | Nine guests each say that they have shaken three hands. Brennisk knows without asking that somebody is wrong |
 
 ### Chapter 2: The Office of Flags | Phòng cờ hiệu
 
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
 | 2.1 | Red over Blue Is Not Blue over Red | Đỏ trên xanh khác xanh trên đỏ | Three flags on a mast out of six in the drawer, and the order says who is coming |
-| 2.2 | The Crew Has No Order | Thủy thủ đoàn không có thứ tự | Four rowers out of ten. Whoever counts them in order has counted each crew twenty-four times |
+| 2.2 | The Crew Has No Order | Đội chèo không kể thứ tự | Four rowers out of ten. Whoever counts them in order has counted each crew twenty-four times |
 | 2.3 | Sweets, and Matchsticks between Them | Kẹo và những que diêm ngăn giữa | Seven sweets for three children, and two matchsticks tell the whole story |
-| 2.4 | The Flag Word with Double Letters | Lá cờ có chữ lặp lại | Four flags of one kind and four of another. If they change places, nobody on the shore sees it |
+| 2.4 | The Flag Word with Double Letters | Tên thuyền có chữ lặp lại | Four flags of one kind and four of another. If they change places, nobody on the shore sees it |
 | 2.5 | Where Does a Round Table Begin? | Bàn tròn bắt đầu từ đâu? | They all move one chair on, and it is the same dinner |
 | 2.6 | Twelve Drawers | Mười hai ngăn kéo | Are the balls alike, are the boxes alike, may one stay empty? The officer has a drawer for each case, and some are still empty |
 
@@ -107,7 +107,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
 | 4.1 | Ten Pigeons, Nine Holes | Mười bồ câu, chín ô chuồng | They try for an evening to get around it. It is not the fault of the pigeons |
-| 4.2 | Somebody Is at Least Average | Có người ít nhất cũng bằng mức trung bình | A hundred pigeons and nine holes, and one hole has at least twelve in it. Nobody can say which |
+| 4.2 | Somebody Is at Least Average | Đâu thể ai cũng dưới mức trung bình | A hundred pigeons and nine holes, and one hole has at least twelve in it. Nobody can say which |
 | 4.3 | What the Hole Is | Cái gì là ô chuồng | Points on a stamp, sums of coins, days in a row. The trick is always to find the holes |
 | 4.4 | The Lighthouse That Came Back | Ngọn hải đăng quay về | The lamp turns by the same crooked angle each minute. Within ten minutes it points almost where it began, and the holes are pieces of the circle |
 | 4.5 | The Queue for the Ferry | Hàng người chờ phà | Ten people in a row. Four of them get taller or four of them get shorter, whatever the row is |
@@ -132,7 +132,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 6.2 | Guess a Power | Đoán một lũy thừa | They try if a power fits the rule. Two of them do, and a mixture of the two hits the first two paths |
 | 6.3 | When Both Guesses Are the Same | Khi hai lần đoán trùng nhau | Oliver's trick needs two answers and finds only one. The second one was hidden beside it |
 | 6.4 | One Extra Stone Each Day | Mỗi ngày thêm một viên | Something is added at each step. One answer that fits, and then all the answers of the rule without the extra |
-| 6.5 | Whole Numbers out of a Crooked One | Số nguyên từ một con số lẻ | A formula full of the root of five, and out come 1, 1, 2, 3, 5 without a fraction |
+| 6.5 | Whole Numbers out of a Crooked One | Số nguyên từ một con số dài đuôi | A formula full of the root of five, and out come 1, 1, 2, 3, 5 without a fraction |
 | 6.6 | The Rule That Runs Away | Quy tắc chạy mất dạng | Squaring at each step. A few of these rules become tame with a new name for the numbers. For most there is no trick, and the paver is allowed to say so |
 
 ### Chapter 7: The Endless Washing Line | Dây phơi không có đầu cuối
@@ -154,7 +154,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 8.1 | The New One Sits Down, or Takes a New Boat | Người mới ngồi ghép, hay lấy thuyền mới | One person more, and only two things can happen. So the next number comes from the last ones |
 | 8.2 | The Song with Four Lines | Bài hát bốn câu | Which lines rhyme with which? There are fifteen ways, as many as for four friends in boats |
 | 8.3 | Round Dances on the Pier | Những vòng múa trên cầu tàu | Everybody takes one hand, and the pier falls into rings. They count the ways by the number of rings |
-| 8.4 | Turn the Heap on Its Side | Lật nghiêng đống hàng | Crates in rows, the longest below. Seen from the side it is another heap, with as many crates |
+| 8.4 | Turn the Heap on Its Side | Lật nghiêng đống thùng | Crates in rows, the longest below. Seen from the side it is another heap, with as many crates |
 | 8.5 | The Last Drawers | Những ngăn kéo cuối cùng | Balls and boxes, alike or not: a chest with twelve drawers, one for each case, is full at last |
 
 ### Chapter 9: The Map without Distances | Tấm bản đồ không có khoảng cách
@@ -164,9 +164,9 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 9.1 | Four Dots, Seven Lines | Bốn chấm, bảy đường | Alice leaves everything out but who is joined to whom. Then she knows why nobody has ever done it |
 | 9.2 | At Most One Line between Two | Giữa hai chấm tối đa một đường | For most questions a second bridge changes nothing, and they agree on a plain kind of map |
 | 9.3 | The Odd Ones Come in Pairs | Những bậc lẻ đi thành đôi | Each line has two ends. A map with one odd dot has a mistake in it, and the map clerk has a stack of them |
-| 9.4 | A Shelf of Old Friends | Kệ bạn cũ | All joined to all, a ring, a path, two sides, a cube. They will meet each of them again |
+| 9.4 | A Shelf of Old Friends | Một kệ toàn bạn cũ | All joined to all, a ring, a path, two sides, a cube. They will meet each of them again |
 | 9.5 | The Map of the Missing Bridges | Bản đồ những cây cầu không có | Alice draws exactly the lines that are not there, and this is a map as well |
-| 9.6 | The Ring and the Star | Chiếc vòng và ngôi sao | Two plates with five pins. Nobody takes off a thread, and still they are the same graph. Two others have equal numbers everywhere and are different |
+| 9.6 | The Ring and the Pentagram | Chiếc vòng và sao năm cánh | Two plates with five pins. Nobody takes off a thread, and still they are the same graph. Two others have equal numbers everywhere and are different |
 | 9.7 | Two Ways to Keep a Map | Hai cách cất một tấm bản đồ | A large table with many zeros, or a list of neighbours for each dot. Which one is better depends on what one asks |
 
 ### Chapter 10: The Lowest Tide | Con nước ròng nhất năm
@@ -223,10 +223,10 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | --- | --- | --- | --- |
 | 14.1 | Three Who Know Each Other | Ba người quen nhau | With five guests it can be avoided, and the plan is a ring and a star. With six it cannot |
 | 14.2 | Eighteen Guests | Mười tám vị khách | For four of a kind one needs eighteen. For five of a kind nobody knows the number |
-| 14.3 | Friends, Strangers and Cousins | Bạn, người lạ và họ hàng | A third colour comes to the table, and there is still a number that is large enough |
+| 14.3 | Friends, Strangers and Cousins | Người quen, người lạ và họ hàng | A third colour comes to the table, and there is still a number that is large enough |
 | 14.4 | A Good Plan That Nobody Has Seen | Một sơ đồ tốt mà chưa ai thấy | They count all plans and all bad ones, and some must be left over. Nobody can show one |
 | 14.5 | One Plate Plus Another Plate | Một đĩa cộng một đĩa khác | Numbered plates in two colours. By five at the latest there are a, b and their sum in one colour |
-| 14.6 | Order Has the Last Word | Trật tự nói lời cuối | Nine candles in two colours: three at equal distances always have the same one |
+| 14.6 | Order Has the Last Word | Rốt cuộc vẫn là trật tự | Nine candles in two colours: three at equal distances always have the same one |
 
 ### Chapter 15: Will It Rain on Saturday? | Thứ Bảy có mưa không?
 

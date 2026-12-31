@@ -1,235 +1,193 @@
 ---
 title: Guess a Power
+form: 2
+quote: "Blue, orange, it meant nothing at all. I had two buckets open, and supper was at six."
+by: "The painter, asked about his choice of colours"
 ---
 
-::: sofar
-**The story so far.** Edmund has promised never to lay the same pattern twice, and the clerk of the town hall wants to know how many patterns there are for the path to the laundry, 32 steps. With short stones and long stones each count is the sum of the two counts before it. That is only adding. But on Sunday evening a barge brought the new stones, and half of the long ones are red.
-:::
+Next door to the Paving Branch lived a painter who could not bear to throw paint away. So when he had two buckets left over in the evening, he climbed over the wall and painted the paver's long stones, half of them blue and the other half orange. He did it as a favour, and he told nobody, because he was modest.
 
-Oliver had added until bedtime. On Monday morning he brought his sheet to the shop, folded very small, and he did not show it to anybody. He put it into the stove.
+In the morning the whole trade had changed. Alice and Oliver had come to talk about paths of a hundred metres. Now they stood before three heaps: short stones, which were still grey, blue long stones and orange long stones. City Hall allowed no two paths that look alike, and a path with a blue stone does not look like a path with an orange one.
 
-"Is a long red stone really something else than a long grey one?" asked Edmund. "It's only colour."
-
-They asked Lommisk. Monday is washing day, and her basket was so high that she had to come through the shop door on her knees. She stopped in front of two paths and looked at the ground between her feet. "This one is mine," she said. "That one has a red stone in it. I wouldn't go in there." And she went on, still on her knees.
-
-"So it's something else," said Oliver.
-
-Alice was standing on the last stone of a path. "It can be short," she said. "Then there's a path under it that is one step shorter. Or it's long and grey, and the rest is two steps shorter. Or it's long and *red*, and the rest is two steps shorter again." She moved her foot from one to the next. "So the one from before, and two times the one before that."
-
-$$a_n = a_{n-1} + 2a_{n-2}$$
-
-For a path without a step there is one pattern, the one without stones. For one step there is one. After that Oliver could say them while he walked: 1, 1, 3, 5, 11, 21, 43.
-
-![Figure 1. All the paths of four steps, sorted by the last stone. There are 5 with a short one, 3 with a long grey one and 3 with a long red one. That makes 11.](figs/2-last.svg)
-
-## Two long sheets
-
-The clerk of the town hall took no risk this time. He brought two people with him who add all day because they like it, the row clerk and the column clerk. He put them at two tables, back to back. "Up to thirty-two," he said. "Then we'll compare."
-
-It was quiet all morning. One heard only the two pens and the clock.
-
-![Figure 2. Half past eleven. The row clerk and the column clerk have added up to 32 steps, back to back.](figs/2-clerks.svg)
-
-At half past eleven the row clerk laid his pen down, straight. The column clerk laid hers down a moment later. Each of them had a long sheet with thirty-three numbers on it. The clerk of the town hall looked at the last line of the one sheet and then at the last line of the other.
-
-| | 32 steps |
-| --- | --- |
-| the row clerk | 2,863,311,531 |
-| the column clerk | 2,875,108,101 |
-
-"One of you has made a mistake," he said.
-
-"Yes," said the row clerk.
-
-"Yes," said the column clerk.
-
-They did not turn round.
-
-"Which line is wrong?" asked Edmund.
-
-"If one line is wrong, then all the lines after it are wrong too," said Oliver. "Each number comes out of the two in front of it. To check the last one you have to do all of them again."
-
-"Then we'll do it again," said the row clerk, and he took a new sheet.
-
-"And if we get a third number?" asked the clerk of the town hall. He looked at the clock. He has his bread at noon. He is not a man who doubts other people, but he has to sign, and he likes to know what. "I want one line," he said. "One that I can work out myself. I don't want to believe thirty others first."
+The painter looked over the wall. How many different paths of twenty metres could now be laid, thanks to him? He wanted to write the number on his cart. The question from City Hall was put under a stone, where it could wait.
 
 ## Nearly double
 
-Oliver lay down on the floor of the shop with the first few numbers. He can think better when he is flat.
+They did what they had learned the day before, and lifted off the last stone. If it is short, a path that is one metre shorter is left. If it is long, a path that is two metres shorter is left, and this happens in two ways, since the long stone was blue or orange. Let $a_n$ be the number of coloured paths of $n$ metres. For each length from three metres on,
 
-$$1,\ \ 1,\ \ 3,\ \ 5,\ \ 11,\ \ 21,\ \ 43,\ \ 85$$
+$$a_n=a_{n-1}+2a_{n-2}.$$
 
-"They're nearly doubling," he said after a while. "Twice 5 is 10, and it's 11. Twice 11 is 22, and it's 21. It's always one beside."
+For one metre there is one path. For two metres there are three: two short stones, a blue one, an orange one. So $a_1=1$ and $a_2=3$, and the rule goes on with $3+2\cdot1=5$.
 
-"Then let them double," said Edmund. "What's one stone among friends?"
+![Figure 1. All coloured paths of one, two and three metres. The gate is on the left.](figs/01-en.svg)
 
-"One beside, each time," said the clerk of the town hall. "I can't sign *nearly*."
+Oliver climbed a little: 1, 3, 5, 11, 21, 43. He could have gone on like that up to twenty. But the painter was already mixing the colour for the cart, and next time somebody would ask for two hundred. Then Alice saw something in the row. Each number is nearly twice the number before it. It is one too many, then one too few, then again one too many.
 
-Oliver wrote down the numbers that really double: 1, 2, 4, 8, 16, 32. Then he did something that he could not explain later. He asked them if they knew the rule. "4 is 2 and twice 1," he read. "8 is 4 and twice 2. 16 is 8 and twice 4." He sat up. "They *do* know it! The doubling numbers keep the rule of the stones. They keep it exactly."
+| Metres | Paths | Twice the number before | Difference |
+|---:|---:|---:|---:|
+| 2 | 3 | 2 | $+1$ |
+| 3 | 5 | 6 | $-1$ |
+| 4 | 11 | 10 | $+1$ |
+| 5 | 21 | 22 | $-1$ |
+| 6 | 43 | 42 | $+1$ |
 
-"Then why are they wrong?" asked Alice.
+## A question that is always the same
 
-"They're not wrong. They only start wrong. For one step they say two paths, and there's one." He lay down again. "That's a pity. They're so easy. You can say the thirty-second one without the others. It's just two times two times two, thirty-two of them."
+The best known row that doubles each time is the row of the powers of 2: 2, 4, 8, 16, 32. Does this row keep the paver's rule? Oliver tried it at the first places where one can try.
 
-Alice looked at the word *two* for a while.
+$$8=4+2\cdot2,\qquad 16=8+2\cdot4,\qquad 32=16+2\cdot8$$
 
-"And why two?" she asked. "Why not three times, each time? Or some other number?"
+It does. Only its beginning is wrong, since it starts with 2 and 4 and not with 1 and 3. Then he tried the powers of 3, which are 3, 9, 27. But $9+2\cdot3$ is 15 and not 27. So the 2 is good and the 3 is not.
 
-They tried. Put some number, and then the number times itself, and see if the rule holds. With three it would be 1, 3, 9. But the rule wants 3 and twice 1, and that is 5. With one it would be 1, 1, 1. But the rule wants 3.
+Must one now test the powers of 2 at every place, up to the end of the world? Look at the three lines above. Divide the first one by 2, the second one by 4 and the third one by 8. Each time the same line is left: $4=2+2$.
 
-Stop here for a moment and look for it yourself. You take 1, then a number, then the same number times itself, and the last must be the number and two more. Two can do it. Who else can do it?
+![Figure 2. Three places in the row of the powers of 2. After dividing, each of them asks the same question.](figs/02-en.svg)
 
-"Ten is much too large," said Edmund, who had got a taste for it.
+That is the reason for guessing a power. In a row of powers one gets from each number to the next with the same factor. Take the powers of any number $r$ except 0. At place 4 the rule asks for $r^4=r^3+2r^2$, and dividing by $r^2$ leaves $r^2=r+2$. At place 5 it asks for $r^5=r^4+2r^3$. Here one divides by $r^3$, and again $r^2=r+2$ is left. At place $n$ the rule asks for $r^n=r^{n-1}+2r^{n-2}$. Divide by $r^{n-2}$, and $n$ is gone:
 
-"What's on the other side?" asked Alice.
+$$r^2=r+2.$$
 
-"The other side of what?"
+If this one equation is true, the powers of $r$ keep the rule at every place, and if it is false, they fail at every place.
 
-"Of nothing." She took the chalk. "Minus one. Times minus one, each time. Then it goes 1, minus 1, 1, minus 1." She put her finger on the numbers, one after the other. "Minus 1 and twice 1 makes 1. That's right! And 1 and twice minus 1 makes minus 1. It's right again. It's right for ever!"
+A number for which an equation is true is called a **root** of the equation. One root is known already, since $2^2=2+2$. To see if there are others, bring everything to one side: $r^2-r-2=0$. The left side is a product,
 
-"I don't stock minus stones," said Edmund.
+$$r^2-r-2=(r-2)(r+1).$$
 
-"You don't have to lay them," said Alice. "You only have to add them."
+You can test this by multiplying out: $r\cdot r+r-2r-2$. A product is 0 only if one of its factors is 0. So $r-2=0$ or $r+1=0$, and there are exactly two roots, 2 and $-1$. Indeed $(-1)^2=1$, and $-1+2=1$.
 
-## Two lines and one sheet
+Oliver took the chalk and crossed out the $-1$. The powers of $-1$ are $-1,1,-1,1$. Somebody who orders paths of one metre would then have minus one path. He would have to bring one along and leave it there.
 
-So now there were two lines that kept the rule, one that grew and one that only hopped. Neither of them began with 1 and 1.
+::: {.verse}
+**Minus One Path**
 
-"When I add two of my rows," the row clerk said suddenly, "the sum is a row." He still did not turn round. But he had been listening.
+| A man went out to buy a path,
+|     The yard had none to show.
+| "We're one below," the paver said.
+|     "You'd bring us one, you know."
 
-"And if both keep a rule like yours," said the column clerk, "then the sum keeps it too. One can add first and then use the rule, or use the rule first and then add." She was quiet for a moment. "It's the same in columns."
-
-Oliver was already writing. He did not take each line once, because then one would begin with 2 and 1. He tried it a few times on the edge of the sheet. Then he took the doubling line twice and the hopping line once.
-
-| steps | 0 | 1 | 2 | 3 | 4 | 5 | 6 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| twice the doubling line | 2 | 4 | 8 | 16 | 32 | 64 | 128 |
-| the hopping line | 1 | −1 | 1 | −1 | 1 | −1 | 1 |
-| together | 3 | 3 | 9 | 15 | 33 | 63 | 129 |
-
-"3 and 3," said Alice. "We need 1 and 1."
-
-"Three times too much," said Oliver. "But three times too much in *both* places. Then it's three times too much everywhere." He divided. "1, 1, 3, 5, 11, 21, 43."
-
-Nobody said anything. One could hear that the two clerks had put down their pens for the second time that morning.
-
-![Figure 3. The smooth line is the doubling line with two thirds of it taken. The true counts hop over it and under it, always by a third of a path.](figs/2-hop.svg)
-
-"It can't be anything else," said Oliver slowly. "It keeps the rule, and the first two numbers are right. And if the first two are right, the rule makes all the others. It has no choice."
-
-He wrote it down on a clean piece of paper for the clerk of the town hall, in one line.
-
-$$a_n = \frac{2^{n+1} + (-1)^n}{3}$$
-
-The clerk of the town hall took it to the window. For 32 steps he needed two times itself thirty-three times. He did it in his own way: ten doublings make 1,024, so three times ten doublings are 1,024 times 1,024 times 1,024, and then there are three left. It took him a quarter of an hour, and he hummed.
-
-$$\begin{aligned}
-1{,}024 \cdot 1{,}024 \cdot 1{,}024 \cdot 8 &= 8{,}589{,}934{,}592 \\
-8{,}589{,}934{,}592 + 1 &= 8{,}589{,}934{,}593 \\
-8{,}589{,}934{,}593 : 3 &= 2{,}863{,}311{,}531
-\end{aligned}$$
-
-"The row clerk," he said.
-
-The row clerk straightened his pen, although it was straight. The column clerk took her sheet and did not say a word. She did not begin at the top. She tried the line of Oliver on number 24, and hers was wrong. She tried number 12, and hers was right. Three tries later she had it. "Sixteen steps," she said. "It's 43,691. I wrote 43,961." She looked at the two numbers with something like respect. "They have the same digits. I'd have gone past them again and again."
-
-"You could check one line without the others," said professor Abel. He had been sitting on the stairs with a cup of tea and had let them work. "That's the difference. The rule tells you how to go one step. A formula tells you where you are."
-
-"And how did we find it?" asked Alice. "We only guessed."
-
-"You guessed a power," said the professor. "But then you tried it, and after that it wasn't a guess."
-
-The row clerk and the column clerk had turned their chairs round. They wrote a verse together, he the lines and she the rhymes, and the clerk of the town hall put a stamp on it.
-
-::: verse
-| Guess a power. Try it out.
-| If it fits, you need not doubt.
-| If another one fits too,
-| any sum of both will do.
-| Mix them till the start is right,
-| and you'll be home before the night.
-
-*This hangs in the office of the two clerks, over the desk where the sheets with the mistakes are kept. They are not thrown away. Somebody may need one.*
+| He brought a path. They thanked him much
+|     And put it by the door,
+| And now the yard had none at all,
+|     And that was one path more.
 :::
+
+## Two wrong rows
+
+So there was one row that fits the rule and has a wrong beginning, and there was another one, crossed out, that fits the rule and makes no sense. Professor Abel had been sitting on the short stones. He asked what happens if one adds the two, place by place.
+
+| Place | 1 | 2 | 3 | 4 |
+|---|---:|---:|---:|---:|
+| Powers of 2 | 2 | 4 | 8 | 16 |
+| Powers of $-1$ | $-1$ | 1 | $-1$ | 1 |
+| Sum | 1 | 5 | 7 | 17 |
+
+Oliver tested the sum, and it kept the rule: $5+2\cdot1=7$ and $7+2\cdot5=17$. That has to be so. At place 4 the first row says $16=8+2\cdot4$, and the second row says $1=-1+2\cdot1$. Add the two lines, left side to left side and right side to right side, and you get $17=7+2\cdot5$, the line for the sum. At any other place it goes the same way. And if a row is multiplied by 5 or by $\frac23$, both sides of each line are multiplied, so the row still keeps the rule.
+
+![Figure 3. Two rows that keep the rule are added place by place. The sum keeps it too.](figs/03-en.svg)
+
+So one may take any amount of the first row and any amount of the second. Let $b$ be the amount of the powers of 2, and $c$ the amount of the powers of $-1$. The mixture is
+
+$$b\cdot2^n+c\cdot(-1)^n,$$
+
+and it keeps the rule whatever $b$ and $c$ are. Now the beginning can be put right. At place 1 there should be a 1, and at place 2 a 3:
+
+$$\begin{aligned}2b-c&=1\\4b+c&=3\end{aligned}$$
+
+Add the two lines, and $c$ drops out: $6b=4$. So $b=\frac23$, and then $c=\frac13$. Oliver wiped the cross off the $-1$ with his sleeve. They needed it, one third of it.
+
+$$a_n=\tfrac23\cdot2^n+\tfrac13\cdot(-1)^n=\frac{2^{n+1}+(-1)^n}3$$
+
+But only the first two numbers were put right. Are the others right too? The row of the paths and the mixture have the same first two numbers. The rule makes the third number out of these two, so the third is the same in both. The fourth comes from the second and the third, so it is the same as well, and it goes on like that, as far as there are paths.
+
+![Figure 4. The mixture for one to four metres. The thick line stands at two thirds of the power of 2. One third taken off (white) or put on (orange) gives the number of paths.](figs/04-en.svg)
+
+For twenty metres they had to multiply 2 by itself until there were twenty-one of them. $2^{10}$ is 1024, so $2^{20}=1024^2=1\,048\,576$, and $2^{21}=2\,097\,152$. Add 1, since 20 is even, and divide by 3. That makes 699 051 different paths, and the painter wrote it on his cart.
+
+## What the formula says
+
+Now one can see why the numbers nearly double. The first part, $\frac23\cdot2^n$, doubles exactly. The second part is a third, added or taken away, and it never gets larger. So the root 2 decides how the row grows, and the root $-1$ only makes it wobble. The number of paths is always the whole number nearest to $\frac23\cdot2^n$. For ten metres that is $682{.}67$, and there are 683 paths.
+
+![Figure 5. The number of paths, divided by the power of 2. The points lie by turns below and above two thirds, and each time the distance is halved. The scale on the left begins at 0.4 and not at 0.](figs/05-en.svg)
+
+If the painter had left his neighbour a yard with 2 paths of one metre and 4 paths of two metres, then $b=1$ and $c=0$, and there would be no wobble at all. In general the root that is farthest from 0 decides, if its amount is not 0 and if there is only one such root. The roots 2 and $-2$ are equally far from 0, and then neither part can be forgotten.
+
+The rule was good-natured in three ways. It is **linear**: it adds multiples of earlier numbers, and it never multiplies two of them or squares one. It is **homogeneous**: nothing else is added. And its factors, here 1 and 2, are fixed numbers, the same at each place. The table shows what happens when one of these is missing.
+
+| Rule | What happens to the guess $r^n$ | Does the trick work? |
+|---|---|---|
+| $a_n=a_{n-1}+2a_{n-2}$ | One question, two roots | Yes, with two amounts |
+| $a_n=2a_{n-1}+a_{n-2}-2a_{n-3}$ | One question, $r^3=2r^2+r-2$, with the roots 1, $-1$ and 2 | Yes, with three amounts |
+| $a_n=a_{n-1}^2$ | The question changes with $n$ | No, and two rows cannot be mixed: $(2+3)^2=25$, but $2^2+3^2=13$ |
+| $D_n=(n-1)(D_{n-1}+D_{n-2})$, the wrong envelopes | The factor $n-1$ changes with $n$ | No. Two rows can still be mixed, but no power keeps the rule |
+| $T_n=2T_{n-1}+1$, the tower | The 1 is divided too, and $n$ stays in the question | Not like this |
+
+## The road so far
+
+![Figure 6. From two buckets to a formula.](figs/06-en.svg)
+
+::: {.verse}
+**Two Rows**
+
+| One row was doubling all the way
+|     And started much too high.
+| One went from minus one to one
+|     And nobody knew why.
+
+| The rule was pleased with both of them,
+|     It never asked for more,
+| And what two rows can do alone,
+|     Their sum does as before.
+
+| So take two thirds, and take a third,
+|     And set the first two straight:
+| The rule itself will do the rest
+|     At three, at four, at eight.
+:::
+
+The paver liked the new trick and tried it at once on another rule. After a while he came back with his piece of paper. He had asked for two powers, and he had got 2 and 2. What does one do if both guesses come out the same?
 
 ## The mathematical secret
 
-A rule like $a_n = a_{n-1} + 2a_{n-2}$ is a **linear recurrence** of order two: each number is a sum of fixed multiples of the two before it. Try $a_n = r^n$ with a number $r$ that is not zero. The rule says $r^n = r^{n-1} + 2r^{n-2}$. Divide by $r^{n-2}$, and one short equation is left, the same for each $n$:
+> A recurrence $a_n=p\,a_{n-1}+q\,a_{n-2}$ with fixed numbers $p$ and $q$ is **linear** and **homogeneous**, and it has **order 2**, because it looks back two places. Let $q\neq0$. The powers $r^n$ of a number $r\neq0$ keep the rule exactly when
+>
+> $$r^2=p\,r+q.$$
+>
+> The expression $x^2-p\,x-q$ is called the **characteristic polynomial**, and its roots are the numbers $x$ that make it 0. If it has two different roots $r$ and $s$, then each row that keeps the rule is a mixture
+>
+> $$a_n=b\,r^n+c\,s^n,$$
+>
+> and the first two numbers of the row fix the amounts $b$ and $c$.
+>
+> With order $k$ and $k$ different roots it is the same, with $k$ amounts and $k$ first numbers. We take this last sentence on trust.
 
-$$r^2 = r + 2, \qquad \text{or} \qquad (r-2)(r+1) = 0.$$
+The sign $r^n$ is read "$r$ to the power $n$". For two roots one always finds $b$ and $c$, because in the two equations $rb+sc=a_1$ and $r^2b+s^2c=a_2$ one of them can be made to drop out. Take the second equation and subtract $s$ times the first. Then $r(r-s)\,b=a_2-s\,a_1$ is left. The roots are different and none of them is 0, so $r(r-s)$ is not 0, and one can divide by it.
 
-So $2^n$ and $(-1)^n$ keep the rule, and no other powers do. The polynomial $x^2 - x - 2$ is the **characteristic polynomial** of the rule.
+## Alice's notebook
 
-If two sequences keep the rule, then so does each mixture $b_1 2^n + b_2 (-1)^n$, because one may add the two rules. Now choose the mixture so that it begins right. For $n = 0$ and $n = 1$ it must give 1 and 1:
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Guess a power | The same question at each place | One equation instead of endlessly many |
+| Keep the odd root | The $-1$ that was crossed out | One root alone does not hit the beginning |
+| Mix two rows | Two lines of sums, added | New rows that keep the rule |
+| Two amounts | $\frac23$ and $\frac13$ | To hit the first two numbers |
+| The larger root decides | Nearly double, and a wobble | To see how fast a row grows |
 
-$$b_1 + b_2 = 1, \qquad 2b_1 - b_2 = 1.$$
+## Think about it
 
-This gives $b_1 = \frac{2}{3}$ and $b_2 = \frac{1}{3}$. A sequence that keeps the rule is fixed by its first two numbers, so this mixture *is* the sequence of the counts. The method works for each rule of this kind if the equation has two different roots. If the last step can look back at $k$ numbers, one needs $k$ different roots and $k$ first numbers.
+1. A row starts with $a_1=1$, $a_2=5$ and has the rule $a_n=5a_{n-1}-6a_{n-2}$. Find its formula and test it at the third place.
+2. Two rows keep the rule $a_n=a_{n-1}+2a_{n-2}$. All that you know is that they agree at the places 5 and 6. Do they also agree at place 1?
+3. Start with 1, 1 and use the rule $a_n=a_{n-1}-a_{n-2}$. Write down ten numbers. Why does no ordinary number $r$ fit here?
 
-::: {.play #two-lines}
-![](figs/play-still.svg)
-
-**Mix two powers.** The quarry sends stones in other colours. First find the two numbers whose powers keep the rule. Then mix the two lines, some of the one and some of the other, until the start is right. Look at what the right mixture has to do with the two numbers. *On paper: short stones have one colour and long stones have six. Which two powers keep the rule? How many paths are there with four steps?*
+::: {.answers}
+**Answers.** 1. The equation is $r^2=5r-6$, so $(r-2)(r-3)=0$. From $2b+3c=1$ and $4b+9c=5$ one gets $c=1$ and $b=-1$, so $a_n=3^n-2^n$. The third number is $27-8=19$, and the rule says $5\cdot5-6\cdot1=19$. 2. Yes. The rule can also be read backwards: $a_{n-2}=\frac12(a_n-a_{n-1})$. So the places 5 and 6 fix place 4, then 3, then 2, then 1. 3. The row is $1,1,0,-1,-1,0,1,1,0,-1$, and it runs in a circle of six. The equation would be $r^2-r+1=0$. But $r^2-r+1=(r-\frac12)^2+\frac34$ is never less than $\frac34$. There is a larger world of numbers, the complex numbers, in which a square can be negative. There the equation has two roots, and the trick works again.
 :::
 
-## Puzzles
+## History notes
 
-1. The quarry sends short stones in two colours and long stones in three. Then $a_n = 2a_{n-1} + 3a_{n-2}$, with $a_0 = 1$ and $a_1 = 2$. Find a formula. How many paths of six steps are there?
-2. The clerk of the town hall wants to test one of the numbers in this tale, but he has no time. He looks if it is odd. Is that a good test for the numbers 1, 1, 3, 5, 11, 21? Would it have found the mistake of the column clerk?
-3. A line of numbers begins with 0 and 1, and each number is the one before it *minus* the one before that. Write down the first eight numbers. Which powers keep this rule?
+**Over the border.** The numbers 1, 3, 5, 11, 21, 43 bear the name of Ernst Jacobsthal. He taught in Berlin, and in 1934 the government of Hitler took this right from him. In 1939 he set out to join his brother in England. On the way he stopped in Trondheim to visit a friend, the war broke out, and he stayed. In 1942 Norway too was no longer safe for him. A message came from a professor who had long been held in a camp: "Even if they have to creep on their bellies across the border, they have to get away." None of them could ski. They waited in the mountains for some weeks and then crossed into Sweden.
 
-::: answers
-**1.** $r^2 = 2r + 3$ has the roots 3 and −1, and $a_n = \frac{1}{4}(3^{n+1} + (-1)^n)$. For six steps this is $(2187 + 1) : 4 = 547$. **2.** All the numbers are odd, because each is an odd number and two times something. So an even number is certainly wrong. But 43,961 is odd, and all the numbers after it are odd as well, so the test would have found nothing. **3.** 0, 1, 1, 0, −1, −1, 0, 1. It repeats after six. No number on the line fits, because $r^2 = r - 1$ has no real root. There are two complex ones, and with them everything in this tale works as before, although the numbers in the sequence stay whole.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Ernst Jacobsthal", MacTutor History of Mathematics.*
 
-## Where the story is not quite true
+**The same row on a floor.** Take a floor two metres wide, and tiles of two kinds: dominoes of one metre by two, and squares of two metres by two. The end of the floor is closed by one domino that stands across, or by two dominoes that lie along the floor, or by one square. That is one way to get one metre further and two ways to get two metres further. So the numbers of the floors of 1, 2, 3 and 4 metres are again 1, 3, 5 and 11.
 
-Two people who add for a whole morning do not make only one mistake. The author knows this, because the author tried.
-
-The equation $r^2 = r + 2$ is friendly. It has two whole numbers as its roots, and a girl with a piece of chalk can find them. Most rules have less friendly ones. The stones that Edmund had on Saturday, before the red ones came, lead to $r^2 = r + 1$, and there is no whole number for that. Try it. One is too small, and two is too large.
-
-## On the landing
-
-Oliver did try it, on the stairs, on Monday evening. "It must be between one and two," he said.
-
-"Between one and two there's nothing," said Edmund. "I'd know. I stock both."
-
-He was in a very good mood. On the form of the town hall there was a number now, and it had ten digits. If he laid one path each day, they would last for more than seven million years. "The mayor should see that," he said. "Not only a number. He should see *paths*." So he had ordered a sample board for his window, with all the paths of six steps, one under the other. For samples one needs no real stones. Little ones will do, as long as a thumb, and those can have any length one likes.
-
-"Any length?" asked Oliver.
-
-"One, two, three, four, five or six," said Edmund. "All of them are in the cellar. You'll carry them up tomorrow, won't you? It can't be many."
-
-Oliver looked at Edmund. It was the same voice in which he had said on Saturday that he could count it on his fingers.
-
-"I'd like to know the number first," said Oliver.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was it? · Ernst Jacobsthal, who wanted to go to England**
-
-The numbers 1, 1, 3, 5, 11, 21, 43 are called after Ernst Jacobsthal, born in Berlin in 1882. As a Jew he lost the right to teach in 1934. In 1939 he left to join his brother in England, and on the way he stopped in Trondheim to visit his friend Max Dehn. The war began, and he stayed. In 1942 he had to flee, although he was no skier. "Even if they have to creep on their bellies across the border, they have to get away," was the message from Professor Tambs Lyche, who had long been in the camp at Falstad. He came to Sweden. After the war he went back to Trondheim and became a Norwegian.
-
-*Source: J. J. O'Connor and E. F. Robertson, "Ernst Jacobsthal", MacTutor History of Mathematics; the numbers: OEIS, A001045.*
-:::
-
-::: card
-**At work today · The toy that added up its own voice**
-
-In June 1978 a toy from Texas Instruments came into the shops that could talk. The Speak & Spell had the first speech synthesizer on a single chip. Inside was a linear recurrence: each small piece of the sound was made out of fixed multiples of the pieces just before it, and a little push. Before the toy was shown, one of its makers rang the scientists whose work he had used. John Markel asked where his royalties were. They would arrive soon, he was told. A week later came a Speak & Spell.
-
-*Source: Robert M. Gray, "Linear Predictive Coding and the Internet Protocol", 2010, Section 20.*
-:::
-
-::: links
-**Next tale:** 6.3, *When Both Guesses Are the Same*, in which Oliver goes to the cellar only when he knows how often.
-
-**Look back:** 6.1, *The Last Stone Is One or Two*, for the foot on the last stone. And A1 8.1, *The Arrow That Would Not Turn*, for things that are only stretched and never bent.
-
-**A postcard from the station A1** (Linear Algebra): *"Dear Oliver, we heard that two lines of yours can be added and still keep the rule. We have a word for a place like that, and a room, and in the room two chairs. Edmund & Sons, Branch for Spaces."*
-
-**In the Math3 Handbook:** D1, Section 6.2, theorem `thm:distinct-roots-solution` and example `ex:rec-two-roots`. The rule with period six is `ex:rec-complex-roots`.
-:::
+*Source: The On-Line Encyclopedia of Integer Sequences, A001045.*
