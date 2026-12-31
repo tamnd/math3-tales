@@ -5,37 +5,37 @@ quote: "Nếu gặp một ông vừa hát vừa thổi kèn cùng một lúc, xi
 by: "Mảnh giấy trên quầy, chữ của Oliver"
 ---
 
-"Dàn nhạc: móc 1, 3, 4. Dàn hợp xướng: móc 4, 5." Tối thứ Ba, hai mảnh giấy ấy nằm trên quầy gửi áo của nhà hát, và Oliver càng đọc càng thấy hồi hộp. Người viết là ông Loxenn, người đã giữ phòng gửi áo suốt năm mươi năm và chưa từng phí một giọt mực.
+"Dàn nhạc: móc 1, 3, 4. Dàn hợp xướng: móc 4, 5." Tối thứ Ba, hai mảnh giấy ấy nằm trên quầy gửi áo của nhà hát, và Oliver càng đọc càng thấy hồi hộp. Người viết là ông Loxenn, người giữ áo già chưa từng phí một giọt mực.
 
 Hai mảnh giấy dùng cho lúc tan buổi diễn. Trên thanh treo ngắn cạnh cửa có sáu chiếc áo, ba chiếc của dàn nhạc, ba chiếc của dàn hợp xướng. Sau bài hát cuối, người ta sẽ chở áo ra ngoài bằng hai xe đẩy, một xe cho nhạc công, một xe cho ca sĩ, và mảnh giấy cho biết phải tới những móc nào.
 
-Oliver nhìn mảnh thứ nhất, rồi nhìn mảnh thứ hai. Móc 4 có mặt ở cả hai. Thế thì, cậu nói với cô bé Alice, phải có một người vừa ở trong dàn nhạc vừa ở trong dàn hợp xướng. Trong nhà hát này có người đàn được, hát được trong cùng một vở, có khi còn cùng một lúc, và cậu, Oliver, sẽ tìm ra người ấy.
+Oliver nhìn mảnh thứ nhất, rồi nhìn mảnh thứ hai. Móc 4 có mặt ở cả hai. Thế thì phải có người vừa ở dàn nhạc vừa ở dàn hợp xướng, cậu bảo cô bé Alice. Trong nhà hát này có người đàn được, hát được trong cùng một vở, có khi còn cùng một lúc, và chính Oliver sẽ tìm ra người ấy.
 
-Một cái móc có mặt trong cả hai danh sách thì có nghĩa là có một chiếc áo thuộc cả hai nhóm chăng?
+Móc có tên trên cả hai mảnh giấy thì có chắc là có chiếc áo thuộc cả hai nhóm không?
 
 ## Người vừa hát vừa thổi kèn
 
-Oliver ngồi nấp sau bếp lò, từ đó trông rõ móc 4, và chờ. Mấy cái móc đứng yên một hàng, còn những chiếc áo thì giữ kín bí mật, như chỉ có áo mới giữ được. Đồng hồ điểm chín tiếng, giờ nghỉ giữa buổi bắt đầu. Có hai ông cùng bước xuống cầu thang, một ông gầy kẹp cây kèn dưới nách, một ông béo vừa đi vừa ngân nga. Ông nào cũng với tay lên móc 4, ông nào cũng lấy khăn tay trong túi chiếc áo của riêng mình, rồi cả hai lại đi lên.
+Bếp lò đứng ngay dưới móc 3 và móc 4. Oliver ngồi nấp sau bếp, ngước nhìn móc 4 và chờ. Đồng hồ điểm chín tiếng, giờ nghỉ giữa buổi bắt đầu. Có hai ông cùng bước xuống cầu thang, một ông gầy kẹp cây kèn dưới nách, một ông béo vừa đi vừa ngân nga. Ông nào cũng với tay lên móc 4, ông nào cũng lấy khăn tay trong túi chiếc áo của riêng mình, rồi cả hai lại đi lên.
 
-![Hình 1. Thanh treo ngắn vào tối thứ Ba. Có sáu chiếc áo và sáu cái móc, nhưng hai móc mang mỗi móc hai áo, còn hai móc bỏ trống.](figs/01-vi.svg)
+![Hình 1. Thanh treo ngắn vào tối thứ Ba. Có sáu chiếc áo và sáu cái móc, nhưng có hai móc phải mang hai áo mỗi móc, còn hai móc bỏ trống.](figs/01-vi.svg)
 
 ::: {.verse}
 **Người vừa hát vừa thổi kèn**
 
 | Chờ ai tài nhất trên đời,
 | vừa ngân tiếng hát, vừa chơi kèn đồng.
-| Đêm khuya, sảnh vắng, chờ mong,
-| có hai ông khách thong dong bước vào.
+| Chín giờ còn ngóng còn trông,
+| xuống thang lại có hai ông đi cùng.
 
-| Hai ông tìm áo, cúi chào,
-| chung nhau một móc, có sao đâu nào.
+| Ông kèn, ông hát ung dung,
+| mỗi người một áo, treo chung móc này.
 :::
 
 Một ông nhạc công gầy và một ông giọng nam cao béo treo áo chung một móc, bí mật chỉ có thế. Hai mảnh giấy của ông Loxenn hoàn toàn đúng. Câu mà Oliver rút ra từ hai mảnh giấy thì sai. Muốn biết sai từ đâu, phải vẽ các mũi tên ra.
 
 ## Những chiếc áo này đi đâu?
 
-Ở mục 5.1, một danh sách cho mỗi chiếc áo đúng một cái móc được gọi là hàm. Ta gọi hàm ở đây là $h$. Vậy là $h(\text{kèn})=4$, trong đó "kèn" là chiếc áo của ông thổi kèn.
+Ở mục 5.1, một danh sách cho mỗi chiếc áo đúng một cái móc được gọi là hàm. Ta gọi hàm ở đây là $h$, chữ đầu của *hook*, tiếng Anh nghĩa là cái móc. Vậy là $h(\text{kèn})=4$, trong đó "kèn" là chiếc áo của ông thổi kèn.
 
 ![Hình 2. Hàm h. Ba chiếc áo phía trên thuộc dàn nhạc, ba chiếc phía dưới thuộc dàn hợp xướng. Hai nhóm chỉ gặp nhau ở phía bên phải.](figs/02-vi.svg)
 
@@ -43,11 +43,13 @@ Một ông nhạc công gầy và một ông giọng nam cao béo treo áo chung
 
 Bây giờ đã thấy chỗ sai. Không chiếc áo nào thuộc cả hai nhóm, nên tập hợp "vừa dàn nhạc vừa hợp xướng" là tập rỗng, và ảnh của tập rỗng cũng rỗng. Thế mà hai ảnh lại có chung móc 4. Khi những chiếc áo khác nhau cùng tới một cái móc thì các mũi tên của chúng gặp nhau, và chỉ nhìn cái móc thì chẳng ai biết được chúng đến từ hai phía khác nhau.
 
-Có một chiều thì vẫn chắc chắn. Nếu quả có một chiếc áo thuộc cả hai nhóm thì cái móc của chiếc áo ấy phải có trên cả hai mảnh giấy. Vì vậy ảnh của phần chung bao giờ cũng nằm trong phần chung của hai ảnh. Ảnh ấy có thể nhỏ hơn, và tối nay đã nhỏ hơn thật. Với chữ "hoặc" thì chẳng có gì rắc rối: một cái móc có áo của dàn nhạc hoặc của dàn hợp xướng khi và chỉ khi móc ấy có trên mảnh giấy thứ nhất hoặc mảnh thứ hai.
+Có một chiều thì vẫn chắc chắn. Giả sử có một ông thổi sáo hát luôn trong dàn hợp xướng. Áo của ông thuộc cả hai nhóm, nên cái móc của áo ấy phải có trên cả hai mảnh giấy. Vì vậy ảnh của phần chung bao giờ cũng nằm trong phần chung của hai ảnh. Ảnh ấy có thể nhỏ hơn, và tối nay đã nhỏ hơn thật: một bên không có móc nào, một bên có móc 4.
+
+Với chữ "hoặc" thì chẳng có gì rắc rối. Cả sáu chiếc áo gộp lại dùng các móc 1, 3, 4 và 5. Đó đúng là những số có trên mảnh giấy thứ nhất hoặc mảnh thứ hai.
 
 ## Những chiếc áo nào đã đến đây?
 
-Alice hỏi câu hỏi kia. Cô đặt ngón tay lên một cái móc và hỏi những chiếc áo nào đã đến đó. Đây là một loại câu hỏi khác, và ông Loxenn có ngay việc để dùng. Móc 3 và móc 4 ở cạnh bếp lò, nên áo ở đó ấm. Móc 4 và móc 5 nằm dưới một đường ống bị rỉ nước, nên áo ở đó ướt. Những chiếc áo nào vừa ấm **vừa** ướt?
+Alice hỏi câu hỏi kia. Cô đặt ngón tay lên một cái móc và hỏi những chiếc áo nào đã đến đó. Đây là một loại câu hỏi khác, và ông Loxenn có ngay việc để dùng. Móc 3 và móc 4 ở ngay trên bếp lò, nên áo ở đó ấm. Móc 4 và móc 5 nằm dưới một đường ống bị rỉ nước, nên áo ở đó ướt. Những chiếc áo nào vừa ấm **vừa** ướt?
 
 ![Hình 3. Móc ấm là 3 và 4, móc ướt là 4 và 5, cùng những chiếc áo treo trên đó.](figs/03-vi.svg)
 
@@ -63,7 +65,9 @@ Với một tập hợp móc, tập hợp gồm tất cả những chiếc áo t
 
 Oliver bây giờ đã cẩn thận hơn. Cậu lấy hai hàng đầu và tìm những chiếc áo có mặt ở cả hai. Cậu tìm ra kèn và nam cao, và hàng thứ ba cũng nói đúng như thế. Hàng thứ tư là hai hàng đầu gộp lại. Hàng thứ năm gồm đúng những chiếc áo vắng mặt ở hàng đầu. Lần này chẳng có gì sai, và cậu muốn biết vì sao lại không thể sai.
 
-Lý do nằm ở lời hứa của mục 5.1: mỗi chiếc áo có đúng một cái móc. Áo ấm thì móc của áo là móc ấm. Áo ướt thì móc của áo là móc ướt. Nhưng áo chỉ có một cái móc, nên chính cái móc ấy vừa ấm vừa ướt. Hai chiếc áo khác nhau gặp nhau trên một cái móc thì được, còn một chiếc áo ở trên hai cái móc thì không. "Hoặc" và "không" cũng yên ổn vì cùng lý do ấy: hỏi gì về chiếc áo cũng là hỏi về cái móc duy nhất của chiếc áo đó.
+Lý do nằm ở lời hứa của mục 5.1: mỗi chiếc áo có đúng một cái móc. Áo ấm thì móc của áo là móc ấm. Áo ướt thì móc của áo là móc ướt. Nhưng áo chỉ có một cái móc, nên chính cái móc ấy vừa ấm vừa ướt. Hai chiếc áo khác nhau gặp nhau trên một cái móc thì được, còn một chiếc áo ở trên hai cái móc thì không.
+
+Với "hoặc" và "không", ta cũng chỉ cần hỏi cái móc duy nhất ấy. Áo của giọng nữ cao treo ở móc 5. Móc này ướt, vậy là "ấm hoặc ướt", nên chiếc áo thuộc hàng thứ tư. Áo của ông đánh trống treo ở móc 1. Móc này không ấm, mà áo chẳng có móc nào khác, nên chiếc áo thuộc hàng "không ấm".
 
 ## Đi rồi về
 
@@ -80,7 +84,7 @@ Hai bạn thử trên giấy trước, và may mà thử. Dàn nhạc có các m
 
 Bắt đầu từ áo thì lúc về có đủ những chiếc áo ban đầu, và có thể thừa. Bắt đầu từ móc thì lúc về không có thêm gì mới, và có thể thiếu. Trường hợp thứ nhất là tại móc chung, trường hợp thứ hai là tại móc trống.
 
-Cho nên số $-1$ nhỏ kia hứa ít hơn vẻ ngoài của nó. Ký hiệu ấy không nói rằng có một hàm dẫn từ cái móc về chiếc áo. Móc 4 có hai chiếc áo, móc 6 chẳng có chiếc nào. Tạo ảnh có một mẹo khiêm tốn để tránh chuyện đó: ta đưa vào một tập hợp móc và nhận lại một tập hợp áo. Nếu ở đó chẳng treo gì, câu trả lời là tập rỗng, và đó là một câu trả lời thành thật.
+Cho nên số $-1$ nhỏ kia hứa ít hơn vẻ ngoài của nó. Ký hiệu ấy không nói rằng có một hàm dẫn từ cái móc về chiếc áo. Móc 4 có hai chiếc áo, móc 6 chẳng có chiếc nào. Tạo ảnh lách chuyện ấy bằng một mẹo nhỏ: ta đưa vào một tập hợp móc và nhận lại một tập hợp áo. Nếu ở đó chẳng treo gì, câu trả lời là tập rỗng, và đó là một câu trả lời thành thật.
 
 ## Cũng chuyện ấy, trên một đường cong
 
@@ -96,7 +100,7 @@ Hàng cuối nói về mọi số thực của đoạn ấy, và hàng này có 
 
 ![Hình 5. Ảnh của đoạn từ −1 đến 2 qua phép bình phương. Đường cong xuống tới 0 rồi mới leo lên 4.](figs/05-vi.svg)
 
-Ai tìm kiếm trong máy tính là đang hỏi về một tạo ảnh. Mỗi tấm ảnh chụp có đúng một ngày chụp, và "mọi tấm ảnh chụp trong tháng Năm" là tạo ảnh của các ngày trong tháng Năm. Ta có thể yêu cầu "chụp trong tháng Năm, và không phải Chủ nhật", rồi máy cứ xét riêng từng điều kiện và so các kết quả với nhau sau cùng. Máy vẫn tìm đúng, vì tạo ảnh giữ được "và", "hoặc", "không".
+Mỗi lần tìm trong máy tính là một lần ta hỏi tạo ảnh. Mỗi tấm hình có đúng một ngày chụp, và "mọi tấm hình chụp trong tháng Năm" là tạo ảnh của các ngày trong tháng Năm. Ta có thể yêu cầu "chụp trong tháng Năm, và không phải Chủ nhật", rồi máy cứ xét riêng từng điều kiện và so các kết quả với nhau sau cùng. Máy vẫn tìm đúng, vì tạo ảnh giữ được "và", "hoặc", "không".
 
 ## Con đường đã đi
 
@@ -106,14 +110,18 @@ Ai tìm kiếm trong máy tính là đang hỏi về một tạo ảnh. Mỗi t�
 **Hai câu hỏi**
 
 | Hai danh sách có móc chung,
-| đâu cần một áo thuộc cùng cả hai.
-| Hỏi từ cái móc, chẳng sai,
-| bởi trong đám áo, chẳng ai hai lòng.
+| mà không chiếc áo nào cùng đôi bên.
+| Hỏi từ cái móc, chẳng quên:
+| "và", "không" cùng "hoặc" vẫn bền cả ba.
+| Vì rằng mỗi áo trong nhà
+| chỉ treo một móc, đâu mà có hai.
 :::
 
 Oliver ghi tên từng chiếc áo bên cạnh các móc trên giấy của ông Loxenn, và hai xe đẩy được xếp không sai một chiếc. Vừa lúc ấy một vị khách đến muộn hớt hải chạy xuống cầu thang, chìa ra một tấm vé nhỏ có ghi con số. Từ tấm vé phải tìm ra chiếc áo, rồi từ chiếc áo phải tìm ra cái móc. Vậy là một quy tắc nối tiếp một quy tắc. Có thể gộp cả hai thành một quy tắc duy nhất không?
 
 ## Bí mật toán học
+
+Bốn ký hiệu giúp ta viết gọn. $S\subseteq A$ nghĩa là "mọi phần tử của $S$ đều thuộc $A$", $T\cap U$ gồm những gì thuộc cả hai tập hợp, $T\cup U$ gồm những gì thuộc ít nhất một trong hai, còn $B\setminus T$ gồm những gì thuộc $B$ mà không thuộc $T$. Tập hợp $S'$, đọc là "S phẩy", là một tập hợp thứ hai bên cạnh $S$.
 
 > **Ảnh.** Cho hàm $f:A\to B$ và $S\subseteq A$. Ảnh của $S$ là tập hợp $f(S)$ gồm mọi giá trị $f(a)$ với $a\in S$. Đó là một tập con của $B$.
 >
@@ -129,7 +137,7 @@ Oliver ghi tên từng chiếc áo bên cạnh các móc trên giấy của ông
 >
 > **Đi rồi về.** Luôn có $S\subseteq f^{-1}(f(S))$ và $f(f^{-1}(T))\subseteq T$.
 
-Dấu $\cap$ nghĩa là "thuộc cả hai", $\cup$ là "thuộc ít nhất một", $\setminus$ là "bỏ đi", còn $\subseteq$ là "nằm trong". Câu "khi và chỉ khi" cuối cùng có một lý do ngắn. Nếu $a$ và $a'$ chung một giá trị, hãy lấy $S=\{a\}$ và $S'=\{a'\}$. Còn nếu không có móc chung, thì một cái móc nằm trong cả hai danh sách chỉ có một chiếc áo, và chính chiếc áo ấy phải thuộc cả hai nhóm.
+Câu "khi và chỉ khi" về ảnh có một lý do ngắn. Nếu $a$ và $a'$ chung một giá trị, hãy lấy $S=\{a\}$ và $S'=\{a'\}$: không có gì thuộc cả hai tập hợp, nhưng giá trị kia thuộc cả hai ảnh. Còn nếu không có móc chung, thì một cái móc nằm trong cả hai danh sách chỉ có một chiếc áo, và chính chiếc áo ấy phải thuộc cả hai nhóm.
 
 ## Sổ tay của Alice
 
@@ -153,7 +161,7 @@ Dấu $\cap$ nghĩa là "thuộc cả hai", $\cup$ là "thuộc ít nhất một
 
 ## Ghi chú lịch sử
 
-**Ba câu trả lời và một con người.** Năm 2000, Latanya Sweeney đặt câu hỏi: ở Hoa Kỳ, có bao nhiêu người nấp sau cùng ba câu trả lời là mã bưu chính, ngày sinh và giới tính? Bà dùng số liệu của cuộc điều tra dân số năm 1990. Với 216 trong số 248 triệu người, tức 87 phần trăm, ba câu trả lời ấy nhiều khả năng chỉ ứng với một người duy nhất. Bà còn mua danh sách cử tri của Cambridge, bang Massachusetts, với giá hai mươi đô la, trong đó có họ tên nằm bên cạnh chính ba câu trả lời kia. Vì thế một danh sách không ghi tên vẫn có thể làm lộ tên. Nói theo lời của truyện này: tạo ảnh của ba câu trả lời rất thường chỉ có một phần tử.
+**Ba câu trả lời và một con người.** Năm 2000, Latanya Sweeney đặt câu hỏi: ở Hoa Kỳ, có bao nhiêu người nấp sau cùng ba câu trả lời là mã bưu chính, ngày sinh và giới tính? Bà dùng số liệu của cuộc điều tra dân số năm 1990. Với 216 trong số 248 triệu người, tức 87 phần trăm, ba câu trả lời ấy nhiều khả năng chỉ ứng với một người duy nhất. Bà còn mua danh sách cử tri của Cambridge, bang Massachusetts, với giá hai mươi đô la, trong đó có họ tên nằm bên cạnh chính ba câu trả lời kia. Vì thế một danh sách không ghi tên vẫn có thể làm lộ tên. Nói theo lời của truyện này: tạo ảnh của ba câu trả lời thường chỉ là một người duy nhất.
 
 *Nguồn: L. Sweeney, "Simple Demographics Often Identify People Uniquely", Carnegie Mellon University, Data Privacy Working Paper 3, 2000.*
 
