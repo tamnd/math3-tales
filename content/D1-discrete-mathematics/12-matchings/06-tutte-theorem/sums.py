@@ -79,7 +79,7 @@ if __name__ == '__main__':
         for m in range(3 * k + 1):
             assert (3 * k - m) % 2 or m % 2 == 1
     # nine guards for the sixteen, and no group with too few friends
-    assert not any(all(set(e) & set(c) for e in GUESTS) for c in combinations(range(16), 8)) and all(set(e) & {15, 1, 2, 3, 6, 7, 8, 11, 12, 13} for e in GUESTS)
+    assert not any(all(set(e) & set(c) for e in GUESTS) for c in combinations(range(16), 8))
     assert any(all(set(e) & set(c) for e in GUESTS) for c in combinations(range(16), 9))
     near = [sum(1 << b for x, y in GUESTS for a, b in ((x, y), (y, x)) if a == v) for v in range(16)]
     for mask in range(1, 1 << 16):

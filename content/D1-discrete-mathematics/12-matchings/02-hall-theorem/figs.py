@@ -65,7 +65,7 @@ def stairs(t, num):
     for i in range(5):
         s.rect(100 - 14 * i, 14, 500 + 28 * i, 46 + 56 * i, None, '#cfc6b4', 1.6, r=8)
     for i, p in enumerate(STAIRS):
-        for j in TUESDAY[p]:
+        for j in sorted(TUESDAY[p]):
             k = STEPS.index(j)
             assert k <= i
             s.line(250, y[i], 450, y[k], BLUE if k == i else THIN, 6 if k == i else 1.8)

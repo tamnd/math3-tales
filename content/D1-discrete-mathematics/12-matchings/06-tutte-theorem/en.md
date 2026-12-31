@@ -106,7 +106,7 @@ Julius Petersen proved this in 1891, in another way and long before Tutte. *If e
 
 ## The eighth boat
 
-The clerk came back from his walk with wet shoes. For the first time in this week he got out the second stamp. THIS CANNOT BE DONE. Beneath it there was room for one line, and he wrote: *Take me away, and three groups of five remain.*
+The clerk came back from his walk with wet shoes. For the third time in this week he got out the second stamp. THIS CANNOT BE DONE. Beneath it there was room for one line, and he wrote: *Take me away, and three groups of five remain.*
 
 He was rather proud of it. Then he looked at the two people on the shore. "May I introduce you?" he said.
 

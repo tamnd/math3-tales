@@ -128,7 +128,7 @@ def two(t, num):
         s.text(left + 175, 30, t[word], size=17, bold=True)
         y = pair(s, plan, [], left + 130, left + 220, 80, 68)
         for p, q in plan.items():
-            for who, rank, x, at, d in ((p, SINGERS[p].index(q), left + 114, 'end', -1), (q, PLAYERS[q].index(p), left + 236, 'start', 1)):
+            for who, rank, x, at in ((p, SINGERS[p].index(q), left + 114, 'end'), (q, PLAYERS[q].index(p), left + 236, 'start')):
                 s.text(x, y[who] - 2, t['names'][who], at=at, size=16)
                 s.text(x, y[who] + 21, str(rank + 1), (BLUE, INK, ORANGE)[rank], at=at, size=19, bold=True)
     s.line(350, 50, 350, 240, '#c9c9c9', 1.2)

@@ -101,7 +101,7 @@ Julius Petersen đã chứng minh điều này năm 1891, bằng cách khác và
 
 ## Chiếc thuyền thứ tám
 
-Bác thư ký đi dạo về, giày ướt sũng. Lần đầu tiên trong tuần bác lấy con dấu thứ hai ra. VIỆC NÀY KHÔNG THỂ LÀM ĐƯỢC. Bên dưới có chỗ cho một dòng, và bác viết: *Bỏ tôi ra thì còn lại ba nhóm năm người.*
+Bác thư ký đi dạo về, giày ướt sũng. Lần thứ ba trong tuần bác lấy con dấu thứ hai ra. VIỆC NÀY KHÔNG THỂ LÀM ĐƯỢC. Bên dưới có chỗ cho một dòng, và bác viết: *Bỏ tôi ra thì còn lại ba nhóm năm người.*
 
 Bác khá tự hào về dòng ấy. Rồi bác nhìn hai người đứng trên bờ. "Cho phép tôi giới thiệu hai vị với nhau nhé?"
 

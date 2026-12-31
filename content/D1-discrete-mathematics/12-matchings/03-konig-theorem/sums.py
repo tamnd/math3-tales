@@ -8,7 +8,8 @@ KNOWS = {
 PEOPLE, JOBS = list(KNOWS), ['plates', 'spoons', 'glasses', 'pots', 'bowls', 'trays', 'floor']
 LINES = [(p, j) for p in PEOPLE for j in KNOWS[p]]
 BENCH, PAPER = PEOPLE[:4], ['praise', 'pudding']
-PLAN = [('postman', 'plates'), ('barber', 'praise'), ('teacher', 'spoons'), ('innkeeper', 'pudding'), ('tailor', 'glasses'), ('weaver', 'bowls'), ('baker', 'pots')]
+PLAN = [('postman', 'plates'), ('barber', 'praise'), ('teacher', 'spoons'), ('innkeeper', 'pudding'),
+        ('tailor', 'glasses'), ('weaver', 'bowls'), ('baker', 'pots')]
 REAL = [(p, j) for p, j in PLAN if j in JOBS]
 GUARDS = [*PEOPLE[4:], 'plates', 'spoons']
 
