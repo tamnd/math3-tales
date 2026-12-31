@@ -4,20 +4,20 @@ from sums import BACK, SEVEN, SEVEN_BACK, SMALL, SPREAD, SPREAD_BACK, TOWNS, sha
 
 TEXT = {
     'en': dict(
-        front='this way', lamp='a lantern of the street', two='two lanterns: 3', one='one lantern: 15', none='no lantern: 10', first='first lot', second='second lot',
+        front='this way', lamp='a lantern of the street', two='two lanterns: 3', one='one lantern: 15', none='no lantern: 10', how=['A square is made of the lot', 'at its left and the lot below it.'], first='first lot', second='second lot',
         a='First lot: 21 of 56', b='Second lot: 21 of 56', out='lots stay outside', back='lots go back', lanterns='lanterns in the hand', drawn='lots drawn', var='variance',
         exact='exact law', binom='binomial law', ask=['100 people asked', '400 people asked'], towns=['500 people', '5000 people', '5,000,000 people'],
         road=[('The handful', 'count the hands, not the rows'), ('First and last', 'exchange the two places'), ('The mean', 'as if lots went back'),
-              ('The variance', 'smaller, down to 0'), ('The large urn', 'nearly binomial'), ('The spoon', 'the sample counts')],
+              ('The variance', 'smaller than with return'), ('The large urn', 'nearly binomial'), ('The spoon', 'the sample counts')],
         titles=['A small litter with a crown and seven numbered handles', 'Twenty-eight squares for the handfuls of two lots', 'Two boards of 56 squares, with three rows and three columns in orange',
                 'Bars for no, one and two lanterns, with and without return', 'A straight line and an arch for the variance of the count', 'Two nearly equal groups of bars',
                 'Six bands around one half', 'The steps of the tale']),
     'vi': dict(
-        front='hướng đi', lamp='chiếc đèn của phố', two='hai đèn: 3', one='một đèn: 15', none='không đèn: 10', first='lá thứ nhất', second='lá thứ hai',
+        front='hướng đi', lamp='chiếc đèn của phố', two='hai đèn: 3', one='một đèn: 15', none='không đèn: 10', how=['Mỗi ô gồm lá ở đầu hàng bên trái', 'và lá ở chân cột bên dưới.'], first='lá thứ nhất', second='lá thứ hai',
         a='Lá thứ nhất: 21 trên 56', b='Lá thứ hai: 21 trên 56', out='thăm nằm lại bên ngoài', back='thăm được thả lại', lanterns='số đèn trong tay', drawn='số lá đã rút', var='phương sai',
         exact='phân phối đúng', binom='phân phối nhị thức', ask=['hỏi 100 người', 'hỏi 400 người'], towns=['500 người', '5000 người', '5 000 000 người'],
         road=[('Nắm thăm', 'đếm nắm, không đếm hàng'), ('Đầu và cuối', 'đổi hai chỗ cho nhau'), ('Trung bình', 'như khi thả thăm lại'),
-              ('Phương sai', 'nhỏ hơn, có thể về 0'), ('Chiếc bình lớn', 'gần như nhị thức'), ('Chiếc thìa', 'cỡ mẫu mới quyết định')],
+              ('Phương sai', 'nhỏ hơn khi thả lại'), ('Chiếc bình lớn', 'gần như nhị thức'), ('Chiếc thìa', 'cỡ mẫu mới quan trọng')],
         titles=['Chiếc kiệu nhỏ có vương miện và bảy tay cầm đánh số', 'Hai mươi tám ô vuông cho các nắm hai lá thăm', 'Hai bảng 56 ô, một bảng có ba hàng màu cam, một bảng có ba cột màu cam',
                 'Các cột cho không, một và hai đèn, khi trả lại và khi không trả lại', 'Một đường thẳng và một đường vòng cung cho phương sai', 'Hai nhóm cột gần bằng nhau',
                 'Sáu dải quanh một nửa', 'Các bước của truyện']),
@@ -62,8 +62,6 @@ def handfuls(t, num):
     mark = [True] * 3 + [False] * 5
     for i in range(8):
         for x, y in ((60 + i * w + w / 2, 272), (42, 14 + (7 - i) * w + w / 2)):
-            if (x == 42 and i == 0) or (y == 272 and i == 7):
-                continue
             s.dot(x, y, ORANGE if mark[i] else BLUE, 7)
         for j in range(i + 1, 8):
             k = mark[i] + mark[j]
@@ -71,6 +69,8 @@ def handfuls(t, num):
     for n, (key, colour, o) in enumerate((('two', ORANGE, 1), ('one', ORANGE, .4), ('none', BLUE, .3))):
         s.rect(400, 70 + n * 44, 26, 26, colour, r=3, opacity=o)
         s.text(440, 89 + n * 44, t[key], at='start')
+    for n, line in enumerate(t['how']):
+        s.text(400, 228 + n * 22, line, at='start', size=15)
     return s
 
 

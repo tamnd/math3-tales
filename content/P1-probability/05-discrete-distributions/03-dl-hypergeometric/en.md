@@ -15,7 +15,7 @@ Lantern Street has ten lots in the urn, and it had two advisers.
 
 "Take the seventh," said Alice. "By then six lots are gone, and they are most likely strangers. There will be fewer people in our way."
 
-Both of them were sure, and they bet the washing-up on it. The street hung up two lanterns to keep the peace, one at the front and one at the back. The clerk looked at the lanterns, and since it was still before lunch, she fetched the teacup.
+Both of them were sure. The street hung up two lanterns to keep the peace, one at the front and one at the back, and the clerk filled the teacup again.
 
 ![Figure 1. The litter from above. Lantern Street has hung a lantern on handle 1 and another on handle 7.](figs/01-en.svg)
 
@@ -23,9 +23,9 @@ Both of them were sure, and they bet the washing-up on it. The street hung up tw
 
 There are eight lots in the cup this time. Three of them have a lantern, and five belong to strangers. We draw two, and nothing goes back. How many lanterns do we get?
 
-If we only want to know the number, the order in the hand does not matter. Each pair of two different lots is a possible handful. For the first lot there are 8 choices and for the second 7, which makes 56 rows, and each handful has been counted in both of its orders. So there are 28 handfuls. The cup has been stirred and nobody looks, and so we give the same weight to all 28. That is the model.
+If we only want to know the number, the order in the hand does not matter. Each pair of two different lots is a possible handful. For the first lot there are 8 choices and for the second 7, which makes 56 rows, and each handful has been counted in both of its orders. So there are 28 handfuls. The cup has been stirred and nobody looks, and so our model gives the same chance to all 28.
 
-Now count. For a handful with one lantern we choose one of 3 lanterns and one of 5 strangers, and that can be done in 15 ways.
+Now count. Two strangers can be chosen from five in $5\cdot4/2=10$ ways, and two lanterns from three in $3\cdot2/2=3$ ways. For a handful with one lantern we choose one of 3 lanterns and one of 5 strangers, and that can be done in 15 ways.
 
 | Lanterns in the hand | Choose the lanterns | Choose the strangers | Handfuls |
 |---:|---:|---:|---:|
@@ -34,13 +34,13 @@ Now count. For a handful with one lantern we choose one of 3 lanterns and one of
 | 2 | 3 | 1 | 3 |
 | **Sum** | | | **28** |
 
-![Figure 2. The 28 handfuls of two lots. Each square is one handful, and its colour tells the number of lanterns.](figs/02-en.svg)
+![Figure 2. The 28 handfuls of two lots. Each square is one handful, made of the lot at the left of its row and the lot below its column. Orange lots have a lantern.](figs/02-en.svg)
 
 It goes the same way in every urn. Let there be $N$ lots, $K$ of them with a lantern, and let the hand take $n$. If $X$ is the number of lanterns in the hand, then
 
 $$\mathbb{P}(X=k)=\frac{\binom Kk\binom{N-K}{n-k}}{\binom Nn}$$
 
-This is the **hypergeometric distribution** $\operatorname{Hyp}(N,K,n)$. The name is longer than the idea. In a geometric law each line is the line before it multiplied by one fixed number. Here there is a multiplier too, but it changes from line to line.
+This is the **hypergeometric distribution** $\operatorname{Hyp}(N,K,n)$. In a geometric law each line is the line before it, multiplied by one fixed factor. Here the factor changes: from 10 handfuls to 15 it is $\frac32$, and from 15 to 3 it is $\frac15$. "Hyper" is Greek for "beyond".
 
 For the seven bearers we put in 500, 10 and 7:
 
@@ -52,7 +52,7 @@ In about 867 of 1000 such processions, the street would only stand at the edge a
 
 ## The first or the seventh?
 
-For the bet the order does matter, so let us go back to the 56 rows of the cup. All of them have the same weight.
+Oliver and Alice speak about a certain place in the row, so now the order does matter. A handful no longer tells enough, and we go back to the 56 rows of the cup. All of them have the same chance.
 
 | | Second lot has a lantern | Second lot is a stranger | Sum |
 |---|---:|---:|---:|
@@ -60,7 +60,7 @@ For the bet the order does matter, so let us go back to the 56 rows of the cup. 
 | First lot is a stranger | $5\cdot3=15$ | $5\cdot4=20$ | 35 |
 | **Sum** | **21** | **35** | **56** |
 
-The first lot has a lantern in 21 rows, and so has the second. Both times the chance is $\frac{21}{56}=\frac38$. Oliver's worry can be seen in the table: after a lantern, only 2 lanterns are left for 7 places. So can Alice's hope: after a stranger, there are 3 for 7 places. The good case and the bad case balance exactly.
+The first lot has a lantern in 21 rows, and so has the second. Both times the chance is $\frac{21}{56}=\frac38$. Oliver's worry can be seen in the table: after a lantern, only 2 of the 7 lots left have a lantern. So can Alice's hope: after a stranger, there are 3 of 7. In the column for the second lot the two cases together make $6+15=21$ again.
 
 ![Figure 3. The 56 rows. Orange on the left means a lantern as the first lot, and orange on the right a lantern as the second. The empty squares would need the same lot twice.](figs/03-en.svg)
 
@@ -72,9 +72,9 @@ That holds as long as nobody has looked. If the first lot is already on the tabl
 **The Seventh Handle**
 
 | The first in the row said: the full urn for me!
-|     The last said: the strangers have gone.
+|     The last said: the strangers are out.
 | They argued as long as a quarrel can be
-|     And neither had anything won.
+|     About what was never in doubt.
 |
 | For lay the lots forwards or lay the lots back,
 |     The rows are the very same rows,
@@ -82,9 +82,9 @@ That holds as long as nobody has looked. If the first lot is already on the tabl
 |     Which end gets the lantern that glows.
 :::
 
-## The mean does not mind
+## The mean stays the same
 
-How many bearers does Lantern Street send on average? Each handle brings one of them with the chance $\frac1{50}$, so its mean is $\frac1{50}$, and seven handles make $\frac7{50}=0.14$. But the handles are not independent. May we add all the same? We may. The mean of a sum is the sum of the means, whether the parts agree with each other or not. The cup can be used as a test: two places with $\frac38$ each give $\frac34$, and the first table says that 28 handfuls hold $15\cdot1+3\cdot2=21$ lanterns, which is $\frac34$ for each handful.
+How many bearers does Lantern Street send on average? Each handle brings one of them with the chance $\frac1{50}$, so its mean is $\frac1{50}$, and seven handles make $\frac7{50}=0.14$. But the handles are not independent. May we add all the same? We may. The mean of a sum is the sum of the means, even if the parts are not independent. Chapter 4 shows why. The cup can be used as a test: two places with $\frac38$ each give $\frac34$, and the first table says that 28 handfuls hold $15\cdot1+3\cdot2=21$ lanterns, which is $\frac34$ for each handful.
 
 So the mean is $n\frac KN$, exactly the same as if every lot went back. Does it make no difference at all, then? We compare the two ways in the cup.
 
@@ -93,15 +93,21 @@ So the mean is $n\frac KN$, exactly the same as if every lot went back. Does it 
 | Each lot goes back | 0.391 | 0.469 | 0.141 | 0.75 | 0.469 |
 | The lots stay outside | 0.357 | 0.536 | 0.107 | 0.75 | 0.402 |
 
-If the lots stay outside, the middle gets more and both ends get less. A lantern in the hand is missing in the cup, and that makes another one less likely. A stranger in the hand makes a lantern more likely. The draws correct each other, and the number stays closer to its mean.
+If the lots stay outside, the middle gets more and both ends get less. A lantern in the hand is missing in the cup, and that makes another one less likely. A stranger in the hand makes a lantern more likely. So the number stays closer to its mean.
 
 ![Figure 4. Two draws from the cup. The dark bars belong to the lots that stay outside.](figs/04-en.svg)
 
-How much closer? This can be found with a trick and almost no calculation. Write $p=\frac KN$. One draw alone has the variance $p(1-p)$, and when lots go back, these simply add up to $np(1-p)$. When they stay outside, each pair of places gives an extra term, because the two places influence each other. We may exchange places, so this term is the same number $c$ for all pairs, however many lots are drawn. There are $n(n-1)$ pairs, if we count each in both orders:
+How much closer? Give the first place the number $a$, which is 1 for a lantern and 0 for a stranger, and give the second place $b$ in the same way. The number of lanterns is $a+b$, and its square is $a^2+b^2+ab+ba$. The variance is the mean of this square, less the square of the mean, which is the same in both cups. The means of $a^2$ and $b^2$ are the same too, since each place has the chance $\frac38$. Only the product $ab$ differs. It is 1 if both lots have a lantern, and otherwise 0. With return its mean is $\frac38\cdot\frac38=\frac9{64}$. Without return it is $\frac6{56}$, from our table of rows. The difference is
+
+$$c=\frac6{56}-\frac9{64}\approx-0.0335$$
+
+It counts two times, for $ab$ and for $ba$, and $0.469-2\cdot0.0335=0.402$. That is the last number of the table.
+
+Now for any urn. Write $p=\frac KN$. If lots go back, the variances $p(1-p)$ of the single draws add up to $np(1-p)$. If they stay outside, each pair of places brings a difference $c$. It is the same for all pairs, because we may exchange places, and it does not depend on how many lots are drawn after them. With each pair counted in both orders there are $n(n-1)$:
 
 $$\operatorname{Var}(X)=np(1-p)+n(n-1)\,c$$
 
-What is $c$? Let the hand take the whole urn, $n=N$. Then it holds all $K$ lanterns for certain, and a number that is certain has the variance 0. So $p(1-p)+(N-1)c=0$, and this gives us $c$. We put it in and get
+What is $c$? Let the hand take the whole urn, $n=N$. Then it holds all $K$ lanterns for certain, and a number that is certain has the variance 0. We divide by $N$ and get $p(1-p)+(N-1)c=0$, so $c=-\frac{p(1-p)}{N-1}$. We put it in:
 
 $$\operatorname{Var}(X)=np(1-p)\,\frac{N-n}{N-1}$$
 
@@ -113,11 +119,11 @@ In the cup the last factor is $\frac{8-2}{8-1}=\frac67$, and indeed $\frac67\cdo
 
 For the seven bearers the factor is $\frac{493}{499}\approx0.988$, and one could easily forget it. Six lots more or less are nothing to an urn with 500, and the chances hardly move from draw to draw. The binomial law, which supposes that the lots go back, gives almost the same table:
 
-![Figure 6. The seven bearers, once with the exact law and once with the binomial law as if each lot went back.](figs/06-en.svg)
+![Figure 6. The seven bearers, once with the exact law and once with the binomial law as if each lot went back. For 2 and 3 the bars are too low to be seen.](figs/06-en.svg)
 
 So people often take the simpler binomial law when the hand takes only a small part of the urn. If the urn grows, while the share of lanterns and the size of the hand stay the same, the difference melts away.
 
-Something follows from this that few people believe at once. Suppose we want to know which share of a town likes raisins in its soup, and in truth it is one half. We draw some people as we drew the bearers and ask them. The share in our sample has a standard deviation, and it can be calculated from the formula above.
+This helps with a practical question. Suppose we want to know which share of a town likes raisins in its soup, and in truth it is one half. We draw some people as we drew the bearers and ask them. Of 500 people we ask 100. Then the number of "yes" has the variance $100\cdot\frac12\cdot\frac12\cdot\frac{400}{499}\approx20.0$ and the standard deviation $\sqrt{20.0}\approx4.48$. The share is this number divided by 100, so its standard deviation is about $0.0448$. The other entries of the table are found in the same way.
 
 | People in the town | Standard deviation, 100 asked | Standard deviation, 400 asked |
 |---:|---:|---:|
@@ -125,13 +131,13 @@ Something follows from this that few people believe at once. Suppose we want to 
 | 5000 | 0.0495 | 0.0240 |
 | 5,000,000 | 0.0500 | 0.0250 |
 
-From the second line to the third the town becomes a thousand times larger, and the numbers hardly change. But whoever asks 400 people instead of 100 halves the error, or does even better. It is the number of the people asked that counts, not the part of the town. Only if we ask a good part of the town, like 400 of 500, does its size help.
+From the second line to the third the town becomes a thousand times larger, and the numbers hardly change. But whoever asks 400 people instead of 100 halves the standard deviation, or does even better. What counts is above all the number of people asked. The size of the town matters only if we ask a good part of it, like 400 of 500.
 
 ![Figure 7. One standard deviation to both sides of one half, for three towns and two samples.](figs/07-en.svg)
 
-All this needs a well stirred urn. If the last street to come throws its lots on top and nobody stirs, the handful comes from the top, and no formula of this tale is worth anything.
+All this needs a well stirred urn. If the last street to come throws its lots on top and nobody stirs, the handful comes from the top, and the formulas of this tale do not hold.
 
-The procession was solemn. Neither of the two lanterns had won: a retired postman held the first handle, and the seventh belonged to a very tall lady from Bridge Street. But the fourth handle, where no lantern hung, was carried by a girl from Lantern Street, and on the cushion under the crown Euclid the cat lay asleep and made all seven sweat. Alice and Oliver washed up together. Then there was soup, and the cook tasted it, one spoon from the great pot.
+The procession was solemn. Neither of the two lanterns had won: a retired postman held the first handle, and the seventh belonged to a very tall lady from Bridge Street. But the fourth handle, where no lantern hung, was carried by a girl from Lantern Street, and on the cushion under the crown Euclid the cat lay asleep and made all seven sweat. Then there was soup, and the cook tasted it, one spoon from the great pot.
 
 ## The road so far
 
@@ -140,18 +146,18 @@ The procession was solemn. Neither of the two lanterns had won: a retired postma
 ::: {.verse}
 **The Spoon**
 
-| The cook has a pot for a family of three,
-|     The cook has a pot for the town.
-| She stirs, takes a spoon, and she tastes it, and she
-|     Puts the very same spoon again down.
+| A pot for a family, a pot for the town:
+|     The cook stirs them both very well,
+| So the salt at the top is the salt further down,
+|     And a spoonful from each pot will tell.
 |
-| She knows just as much from the pot like a lake
-|     As she knows from the one like a cup,
-| If she stirs it as well, for the taste she will take
-|     Is as big as the spoon that comes up.
+| The pot for the town is as wide as a door,
+|     The other as small as a cup,
+| But the large pot won't ask for a single spoon more
+|     Than the small, when they both are stirred up.
 :::
 
-On the way home the clerk was in a hurry. The people of the town write letters to their king, and the post comes each morning. Each of the 500 writes very seldom, and nobody tells the others about it. She hangs each letter on a hook of its own, and wants to know how many hooks she will need. Must she know all about the 500, or is one number enough?
+On the way home the clerk thought of the letters. The people of the town write letters to their king, and the post comes each morning. Each of the 500 writes very seldom, and nobody tells the others about it. She hangs each letter on a hook of its own, and wants to know how many hooks she will need. Must she know all about the 500, or is one number enough?
 
 ## The mathematical secret
 
@@ -175,9 +181,9 @@ How to read the signs: $\binom Nn$ is the number of handfuls of $n$ lots from $N
 |---|---|---|
 | Hypergeometric law | One handful from the cup, nothing goes back | Count marked lots in a sample |
 | All places are equal | Exchange the first lot and the seventh in each row | Not to fight for the first handle |
-| The mean does not mind | Seven handles with $\frac1{50}$ each | Add means without independence |
+| The mean stays the same | Seven handles with $\frac1{50}$ each | Add means without independence |
 | Factor $\frac{N-n}{N-1}$ | The whole urn in the hand leaves nothing to chance | See when draws without return are closer to the mean |
-| The spoon and the pot | A small and a large pot, the same spoon | Know that the size of the sample counts |
+| The spoon and the pot | A small and a large pot, the same spoon | Know that the number asked counts, not the town |
 
 ## Think about it
 

@@ -49,6 +49,10 @@ if __name__ == '__main__':
         law = [hyper(8, 3, n, k) for k in range(4)]
         m = sum(k * p for k, p in enumerate(law))
         assert sum(law) == 1 and m == Fraction(3 * n, 8) and sum(k * k * p for k, p in enumerate(law)) - m * m == SPREAD[n]
+    # the extra term of one ordered pair of places, from the 56 rows, and by the trick with the whole urn
+    pair = Fraction(table['LL'], 56) - Fraction(3, 8) ** 2
+    assert pair == Fraction(-15, 448) == -Fraction(15, 64) / 7 and round(float(pair), 4) == -.0335 and Fraction(15, 32) + 2 * pair == var
+    assert round(.469 - 2 * .0335, 3) == .402 and round(100 / 4 * 400 / 499, 1) == 20.0 and round(sqrt(100 / 4 * 400 / 499), 2) == 4.48
     # the seven bearers
     assert [round(p, 4) for p in SEVEN] == [.8674, .1254, .007, .0002] and [round(p, 4) for p in SEVEN_BACK] == [.8681, .1240, .0076, .0003]
     assert abs(sum(k * float(hyper(500, 10, 7, k)) for k in range(8)) - .14) < 1e-12 and round(493 / 499, 3) == .988
