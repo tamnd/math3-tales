@@ -5,13 +5,13 @@ quote: "Tôi đồng ý với cánh cống. Hôm qua tôi cũng đồng ý rồi
 by: "Nước trong hồ"
 ---
 
-NƯỚC SÂU BAO NHIÊU, CỐNG MỞ RỘNG BẤY NHIÊU. Câu ấy in trên tấm biển men treo cạnh bánh lái, chữ xanh nền trắng, nghe đâu do người giữ cống đầu tiên bắt vít vào tường. Làm thế thì cửa mở thành hình vuông, và thùng gỗ lọt qua cửa vuông không bị kẹt. Người ta chỉ biết lý do đến thế.
+NƯỚC SÂU BAO NHIÊU, CỐNG MỞ RỘNG BẤY NHIÊU. Câu ấy in trên tấm biển men treo cạnh bánh lái, chữ xanh nền trắng, nghe đâu do người giữ cống đầu tiên bắt vít vào tường. Làm thế thì cửa mở thành hình vuông, và thùng gỗ lọt qua cửa vuông không bị kẹt. Vì sao có tấm biển thì chỉ biết đến thế.
 
 Nghe thì đơn giản. Cánh cống trượt sang ngang. Buổi sáng, cống đang mở nửa mét, và bác giữ cống xem đồng hồ đo: nước sâu 0,8 mét. Thế là bác mở cống ra 0,8 mét. Nhưng bây giờ nước chảy ra nhiều hơn, và một giờ sau hồ chỉ còn sâu 0,61 mét. Bác khép lại còn 0,61. Một giờ nữa thì nước sâu 0,73.
 
 "Biển bảo sao bác làm vậy," bác giữ cống nói, "mà hễ làm xong là lại thành sai."
 
-Bao nhiêu năm nay ngày nào bác cũng làm thế, và đến trưa thì thôi, đang ở đâu dừng ở đấy. Thứ tư, cô bé Alice hỏi bác rằng hồ có quy tắc nào không. Có. Bố của bác đã đo ở từng độ mở và ghi vào sổ: khi cống đã mở $x$ mét được một giờ thì nước sâu
+Bao nhiêu năm nay ngày nào bác cũng làm thế, và đến trưa thì thôi, đang ở đâu dừng ở đấy. Thứ Tư, cô bé Alice hỏi bác rằng hồ có quy tắc nào không. Có. Bố của bác đã đo ở từng độ mở và ghi vào sổ: khi cống đã mở $x$ mét được một giờ thì nước sâu
 
 $$\frac{1}{1+x^2}$$
 
@@ -21,19 +21,19 @@ mét. Ta cứ tin cuốn sổ như thế. Cống đóng thì công thức cho 1 
 
 ## Con số đứng yên một chỗ
 
-Vậy tấm biển đòi một số $x$ thỏa mãn
+Vậy theo tấm biển, phải tìm số $x$ sao cho
 
 $$x=\frac{1}{1+x^2}$$
 
-Số nào được một quy tắc đưa về đúng chính số ấy thì gọi là **điểm bất động** của quy tắc. Ta đã gặp những số như thế trong truyện 6.2, trên sợi dây bị ném trở lại giữa hai cây cọc. Ở đó ta chứng tỏ được rằng điểm bất động có thật. Còn đi tới đó bằng cách nào thì chưa ai bảo.
+Số nào được một quy tắc đưa về đúng chính số ấy thì gọi là **điểm bất động** của quy tắc. Chẳng hạn quy tắc "chia đôi rồi cộng 5" để yên số 10 tại chỗ.
 
-Ở đây điểm ấy cũng có thật, và một hình vẽ cho thấy điều đó. Hãy vẽ độ sâu theo độ mở, rồi vẽ đường chéo, nơi hai con số bằng nhau. Đường cong bắt đầu ở trên đường chéo, tại độ cao 1, kết thúc ở dưới đường chéo, và không nhảy bậc. Chỗ hai đường cắt nhau là chỗ tấm biển được hài lòng.
+Quy tắc của bác giữ cống cũng có một điểm bất động, nhìn hình vẽ thì thấy. Hãy vẽ độ sâu theo độ mở, rồi vẽ đường chéo, nơi hai con số bằng nhau. Đường cong bắt đầu ở trên đường chéo, tại độ cao 1, kết thúc ở dưới đường chéo, và không nhảy bậc. Chỗ hai đường cắt nhau là chỗ vừa ý tấm biển.
 
 ![Hình 2. Độ mở ở chiều ngang, độ sâu ở chiều đứng. Trên đường chéo, hai số bằng nhau. Đường cong gặp đường chéo một lần, gần 0,68.](figs/02-vi.svg)
 
-Vậy đi tới đó bằng cách nào? Bác giữ cống có sẵn một cách, chỉ không biết đó là một phương pháp. Bác bỏ một số vào quy tắc, lấy số vừa ra, rồi lại bỏ vào. Làm như vậy gọi là **phép lặp**. Làm trên mặt nước thì mỗi bước mất của bác một giờ. Làm trên máy thì mất một phút, và chẳng ai phải quay bánh lái.
+Vậy đi tới đó bằng cách nào? Bác giữ cống có sẵn một cách, chỉ không biết đó là một phương pháp. Bác bỏ một số vào quy tắc, lấy số vừa ra, rồi lại bỏ vào. Làm như vậy gọi là **phép lặp**. Làm trên mặt nước thì mỗi lượt mất của bác một giờ. Làm trên máy thì mất một phút, và chẳng ai phải quay bánh lái.
 
-Alice bắt đầu từ 0,5 như bác giữ cống. Oliver không tin vào một chỗ xuất phát duy nhất, nên cậu bắt đầu từ 0,9, và hai bạn ghi hai dãy số cạnh nhau.
+Alice bắt đầu từ 0,5 như bác giữ cống. Oliver thấy thử một chỗ chưa đủ tin, nên cậu bắt đầu từ 0,9, và hai bạn ghi hai dãy số cạnh nhau. Đó là những số hiện trong các ô cửa, nên lượt nào cũng lại bị làm tròn.
 
 | Lượt | Alice | Oliver | Cách nhau |
 |---:|---:|---:|---:|
@@ -47,20 +47,20 @@ Alice bắt đầu từ 0,5 như bác giữ cống. Oliver không tin vào một
 
 Cả hai dãy đều nhảy qua nhảy lại, cao quá, thấp quá, rồi lại cao quá. Nhưng những cú nhảy ngắn dần, và hai dãy xích lại gần nhau. Sau mười hai lượt, Alice đến 0,68 và số ấy chỉ còn xê dịch chút ít. Trên hình, bạn có thể đi theo cô: đi thẳng đứng đến đường cong, đi ngang đến đường chéo, rồi lại đi thẳng đứng đến đường cong. Cô đi quanh giao điểm theo một đường xoắn ốc vuông góc.
 
-![Hình 3. Đường đi của bác giữ cống từ 0,5. Đi thẳng đứng đến đường cong nghĩa là dùng quy tắc. Đi ngang đến đường chéo nghĩa là lấy kết quả bỏ vào lại.](figs/03-vi.svg)
+![Hình 3. Đường đi của bác giữ cống từ 0,5. Đi thẳng đứng đến đường cong nghĩa là dùng quy tắc. Đi ngang đến đường chéo nghĩa là lấy kết quả bỏ vào lại. Hình vẽ sáu lượt, các lượt sau sẽ nằm chồng lên nhau.](figs/03-vi.svg)
 
 ::: {.verse}
 **Cống và hồ**
 
 | Bác hỏi hồ sâu mấy,
-| Rồi mở cống theo hồ.
-| Cống mở, hồ lại cạn,
-| Số cũ thành quá to.
+| Rồi mở cống cho vừa.
+| Cống mở, nước lại rút,
+| Số ấy hóa ra thừa.
 |
 | Bác khép vào một ít,
-| Hồ lại đầy thêm dần.
-| Hai bên cùng đỡ chạy,
-| Rồi gặp nhau thật gần.
+| Nước lại dâng dần dần.
+| Càng về sau càng khớp,
+| Bánh lái hết xoay vần.
 :::
 
 ## Cánh cống đập rầm rầm
@@ -79,7 +79,7 @@ Vẫn phương trình ấy, vẫn nghiệm ấy, chỉ khác bề ngoài, mà gi
 
 Cứ thế mà quay thì sẽ còn mãi như vậy. Máy lần lượt hiện 1,000 rồi 0,000, còn con số nằm giữa, chính là nghiệm của phương trình, thì không bao giờ tới.
 
-![Hình 4. Cũng xuất phát từ 0,5 nhưng theo quy tắc của Oliver. Đường xoắn ốc đi ra ngoài, tới các góc của hình vuông.](figs/04-vi.svg)
+![Hình 4. Cũng xuất phát từ 0,5 nhưng theo quy tắc của Oliver. Đường xoắn ốc đi ra ngoài, tới các góc của hình vuông. Hình vẽ năm lượt, sau đó đường đi chạy dọc theo mép.](figs/04-vi.svg)
 
 ## Bên kéo lại, bên đẩy ra
 
@@ -91,31 +91,31 @@ Quy tắc như thế gọi là **ánh xạ co**: nó kéo mọi cặp số lại
 
 Quy tắc của Oliver đưa 0,6 và 0,8 tới 0,784 và 0,488. Trước đó hai số cách nhau 0,2, bây giờ cách nhau 0,296. Ở gần điểm bất động, quy tắc này đẩy các số ra xa nhau, và vì thế cũng đẩy chúng ra xa điểm bất động.
 
-Có phải thử mọi cặp không? Không, vì đã có đạo hàm. Khi đưa một mẩu ngắn qua quy tắc, độ dốc cho biết mẩu ấy dài ra gấp mấy lần. Tại điểm bất động, đường cong của bác giữ cống có độ dốc khoảng $-0{,}63$, còn đường của Oliver khoảng $-1{,}40$. Dấu trừ làm cho các dãy nhảy từ bên này sang bên kia. Độ lớn mới quyết định: nhỏ hơn 1 thì sai số co lại, lớn hơn 1 thì sai số phình ra. Mà đường cong của bác giữ cống không chỗ nào dốc quá 0,65. Theo định lý giá trị trung bình ở Chương 8, điều này đúng cho mọi cặp số, vì độ chênh giữa hai giá trị bằng độ dốc tại một chỗ nào đó ở giữa, nhân với khoảng cách của hai số.
+Có phải thử mọi cặp không? Không, vì đã có đạo hàm. Lấy một đoạn ngắn trên trục số ở gần điểm bất động, từ 0,67 đến 0,69. Quy tắc của bác giữ cống đưa hai đầu đoạn tới 0,6902 và 0,6775. Lúc trước đoạn dài 0,02, bây giờ dài 0,0127, tức là bằng 0,64 lần. Thương ấy, độ dài mới chia cho độ dài cũ, chính là điều mà độ dốc của đường cong đo. (Sách giáo khoa gọi độ dốc là hệ số góc của tiếp tuyến.) Vậy độ dốc cho biết một đoạn ngắn đi qua quy tắc thì dài gấp mấy lần. Tại điểm bất động, đường cong của bác giữ cống có độ dốc khoảng $-0{,}64$, còn đường của Oliver khoảng $-1{,}40$. Dấu trừ làm cho các dãy nhảy từ bên này sang bên kia. Độ lớn mới quyết định: nhỏ hơn 1 thì sai số co lại, lớn hơn 1 thì sai số phình ra. Mà đường cong của bác giữ cống không chỗ nào dốc quá 0,65. Theo định lý giá trị trung bình ở Chương 8, điều này đúng cho mọi cặp số, vì độ chênh giữa hai giá trị bằng độ dốc tại một chỗ nào đó ở giữa, nhân với khoảng cách của hai số.
 
-![Hình 5. Một mẩu ngắn đi qua từng quy tắc. Quy tắc của bác giữ cống làm mẩu ấy ngắn đi, quy tắc của Oliver làm mẩu ấy dài ra. Các mũi tên bắt chéo vì cả hai độ dốc đều nhỏ hơn 0.](figs/05-vi.svg)
+![Hình 5. Một đoạn ngắn đi qua từng quy tắc. Quy tắc của bác giữ cống làm đoạn ấy ngắn đi, quy tắc của Oliver làm đoạn ấy dài ra. Các mũi tên bắt chéo vì cả hai độ dốc đều nhỏ hơn 0.](figs/05-vi.svg)
 
-Thế nên trước khi bỏ số vào, phải để ý phương trình được viết thế nào. Cùng một nghiệm, viết dạng này thì bị kéo lại, viết dạng kia thì bị đẩy ra. Và còn cần một điều nữa: các kết quả phải ở lại nơi quy tắc còn co, không thì lượt sau có thể gặp độ dốc khác. Ở đây thì không lo, vì quy tắc của bác giữ cống ở đâu cũng có độ dốc nhiều nhất 0,65.
+Thế nên trước khi bỏ số vào, phải để ý phương trình được viết thế nào. Cùng một nghiệm, viết dạng này thì bị kéo lại, viết dạng kia thì bị đẩy ra. Và còn cần một điều nữa: các kết quả phải ở lại nơi quy tắc còn co. Quy tắc $x^2$ kéo những số sát 0 về gần 0 hơn nữa, nhưng nếu xuất phát từ 2 thì nó đi tới 4, 16 rồi 256. Ở đây thì không lo, vì quy tắc của bác giữ cống ở đâu cũng có độ dốc nhiều nhất 0,65, không kể dấu.
 
 ## Bao giờ thì bỏ tay khỏi bánh lái?
 
-Mười một giờ, bác giữ cống hỏi còn thiếu bao nhiêu nữa. Alice không biết con số thật. Nhưng cô biết bước nhảy cuối của mình.
+Mười một giờ, bác giữ cống hỏi còn thiếu bao nhiêu nữa. Alice không biết con số thật. Nhưng cô biết cú nhảy cuối của mình.
 
-Nếu bước cuối dài 1 xentimét thì bước tiếp theo dài nhiều nhất 0,65 xentimét, bước sau nữa nhiều nhất $0{,}65^2$, và cứ thế mãi. Tất cả các bước ấy cộng lại, tính bằng xentimét, nhiều nhất là
+Nếu cú nhảy cuối dài 1 xentimét thì cú tiếp theo dài nhiều nhất 0,65 xentimét, cú sau nữa nhiều nhất $0{,}65^2$, và cứ thế mãi. Tất cả các cú nhảy ấy cộng lại, tính bằng xentimét, nhiều nhất là
 
 $$0{,}65+0{,}65^2+0{,}65^3+\cdots=\frac{0{,}65}{1-0{,}65}$$
 
-theo chuỗi hình học ở Chương 4, và số này nhỏ hơn 1,9. Vậy dù còn gì ở phía trước, phần ấy vẫn chưa tới 1,9 lần bước cuối. Muốn nói thế chỉ cần biết hệ số, còn đáp số thì không cần biết.
+và số này nhỏ hơn 1,9. Đó là chuỗi hình học ở Chương 4. Có thể thấy nó như sau: gọi tổng là $S$. Nhân tổng với 0,65 thì số hạng nào cũng thành số hạng kế tiếp, chỉ thiếu mất số đầu. Vậy $0{,}65\,S=S-0{,}65$, và $S=\frac{0{,}65}{0{,}35}$. Thế nên dù còn gì ở phía trước, phần ấy vẫn chưa tới 1,9 lần cú nhảy cuối. Muốn nói thế chỉ cần biết hệ số, còn đáp số thì không cần biết.
 
-Bước thứ mười hai của Alice đi từ 0,6835 đến 0,6817, dài khoảng hai milimét. Vậy cô còn cách con số của tấm biển chưa tới bốn milimét. Với một cánh cống nặng bằng con bò thì thế là đủ.
+Cú nhảy thứ mười hai của Alice đi từ 0,6835 đến 0,6817, dài khoảng hai milimét. Vậy cô còn cách con số của tấm biển chưa tới bốn milimét. Với một cánh cống nặng bằng con bò thì thế là đủ. Bác giữ cống đặt cống ở 0,68 rồi bỏ tay khỏi bánh lái, vì hồ cần một giờ mới trả lời.
 
 ## Con đường đã đi
 
 ![Hình 6. Một phương trình, hai cách viết, hai kết cục. Độ dốc tại điểm bất động quyết định.](figs/06-vi.svg)
 
-Trưa, chuông rung, và cống đứng ở 0,68. Bác giữ cống ra xem đồng hồ đo. Nước sâu 0,68 mét. Bác quay lại bên bánh lái, nhìn tấm biển, và suốt một giờ không phải làm gì, đến nỗi bác phải tập cho quen.
+Đến trưa thì vừa hết một giờ, và bác giữ cống ra xem đồng hồ đo. Nước sâu 0,68 mét. Bác quay lại bên bánh lái, nhìn tấm biển, và chẳng còn việc gì phải làm. Chuyện ấy bác cũng phải tập mới quen.
 
-Mười hai giờ kém hai mươi hôm thứ năm, lúc đàn vịt vừa quay về, có một lá thư đến. Sở Thủy lợi muốn biết quả bóng chìm sâu bao nhiêu, chính xác đến mười chữ số, và phải có trước mười hai giờ trưa. Chia đôi thì cần chừng ba mươi bước, mà xích lại gần theo một hệ số cố định cũng chẳng nhanh hơn. Có cách nào càng đi càng nhanh không?
+Mười hai giờ kém hai mươi hôm thứ Năm, lúc đàn vịt vừa quay về, có một lá thư đến. Sở Thủy lợi muốn biết quả bóng chìm sâu bao nhiêu, chính xác đến mười chữ số, và phải có trước mười hai giờ trưa. Chia đôi thì cần chừng ba mươi bước, mà xích lại gần theo một hệ số cố định cũng chẳng nhanh hơn. Có cách nào càng đi càng nhanh không?
 
 ## Bí mật toán học
 
@@ -129,11 +129,11 @@ Mười hai giờ kém hai mươi hôm thứ năm, lúc đàn vịt vừa quay v
 
 Cách đọc các ký hiệu: $x_n$ là số có được sau $n$ lượt. $\lvert x-y\rvert$ là khoảng cách giữa $x$ và $y$. Chữ $L$ là hệ số co. Phép thử dựa vào định lý giá trị trung bình: $g(x)-g(y)=g'(c)(x-y)$ với một số $c$ nào đó nằm giữa $x$ và $y$.
 
-Vì sao có điểm bất động? Ánh xạ co thì không nhảy bậc, lại đưa đoạn vào chính đoạn ấy, nên truyện 6.2 cho ta một điểm. Vì sao chỉ có một? Nếu có hai điểm $p$ và $q$ thì khoảng cách giữa chúng nhiều nhất bằng $L$ lần chính nó, mà điều ấy chỉ xảy ra khi khoảng cách bằng 0.
+Vì sao có điểm bất động? Ánh xạ co thì không nhảy bậc, lại đưa đoạn vào chính đoạn ấy. Vậy đường cong của nó bắt đầu không thấp hơn đường chéo và kết thúc không cao hơn đường chéo, như ở Hình 2, nên dọc đường hai đường phải gặp nhau. Vì sao chỉ có một? Nếu có hai điểm $p$ và $q$ thì khoảng cách giữa chúng nhiều nhất bằng $L$ lần chính nó, mà điều ấy chỉ xảy ra khi khoảng cách bằng 0.
 
 Với bác giữ cống, $g(x)=\dfrac1{1+x^2}$ và $g'(x)=\dfrac{-2x}{(1+x^2)^2}$. Chỗ dốc nhất là $x=\dfrac1{\sqrt3}$, độ lớn của độ dốc ở đó là $\dfrac{3\sqrt3}8\approx0{,}6495$, nên lấy $L=0{,}65$ là được. Quy tắc đưa $[0,1]$ vào $[\frac12,1]$.
 
-Phải có một hệ số chung cho mọi cặp. Quy tắc $x+\dfrac1x$ trên mọi số từ 1 trở lên cũng kéo từng cặp lại gần nhau, nhưng không có hệ số chung nào nhỏ hơn 1. Quy tắc ấy không có điểm bất động nào, vì $\dfrac1x$ khác 0, và dãy của nó cứ đi lên mãi không dừng. Định lý trong khung là trường hợp đầu tiên của một định lý tổng quát hơn nhiều, mang tên Stefan Banach.
+Phải có một hệ số chung cho mọi cặp. Quy tắc $x+\dfrac1x$ trên mọi số từ 1 trở lên cũng kéo từng cặp lại gần nhau, nhưng không có hệ số chung nào nhỏ hơn 1. Quy tắc ấy không có điểm bất động nào, vì $\dfrac1x$ khác 0, và dãy của nó cứ đi lên mãi không dừng. Định lý trong khung là trường hợp đơn giản nhất của một định lý tổng quát hơn nhiều, mang tên Stefan Banach.
 
 ## Sổ tay của Alice
 
@@ -143,14 +143,14 @@ Phải có một hệ số chung cho mọi cặp. Quy tắc $x+\dfrac1x$ trên m
 | Phép lặp | Lại bỏ vào lần nữa | Tới nơi mà không cần công thức |
 | Ánh xạ co | Hai dãy xích lại gần nhau | Biết chắc dãy sẽ dừng lại |
 | Hai cách viết | Một cánh cống đứng yên, một cánh cống đập rầm rầm | Bị đẩy ra thì đổi cách viết |
-| Độ dốc tại điểm bất động | Một mẩu ngắn đi hoặc dài ra | Nhìn ngay ra nhỏ hơn 1 hay lớn hơn 1 |
-| Bước cuối | Còn thiếu chưa tới 1,9 lần bước cuối | Biết lúc dừng mà không cần đáp số |
+| Độ dốc tại điểm bất động | Một đoạn co ngắn hoặc dài ra | Nhìn ngay ra nhỏ hơn 1 hay lớn hơn 1 |
+| Cú nhảy cuối | Còn thiếu chưa tới 1,9 lần cú nhảy cuối | Biết lúc dừng mà không cần đáp số |
 
 ## Thử nghĩ xem
 
 1. Cho quy tắc $g(x)=\frac12x+3$. Điểm bất động là số nào? Xuất phát từ 0 và làm ba lượt. Khoảng cách thay đổi thế nào?
 2. Quy tắc $g(x)=\dfrac2x$ có điểm bất động $\sqrt2$. Xuất phát từ 1 thì sao? Độ dốc tại $\sqrt2$ là bao nhiêu?
-3. Trong truyện 6.2 có người bấm nút cos hết lần này đến lần khác và tới khoảng 0,739. Ở đó cosin có độ dốc khoảng $-0{,}67$. Điều này có giải thích được không?
+3. Đặt máy tính bỏ túi ở đơn vị radian, gõ một số bất kỳ, rồi bấm nút cos hết lần này đến lần khác. Bạn sẽ tới khoảng 0,739. Ở đó cosin có độ dốc khoảng $-0{,}67$. Điều này có giải thích được không?
 
 ::: {.answers}
 **Lời giải.** 1. Từ $x=\frac12x+3$ ta được $x=6$. Ba lượt cho 3, rồi 4,5, rồi 5,25. Khoảng cách đến 6 lần lượt là 6; 3; 1,5; 0,75, mỗi số bằng nửa số trước. 2. Dãy là 1, 2, 1, 2 và cứ thế, không dừng lại mà cũng không văng ra. Đạo hàm là $-\dfrac2{x^2}$, tại $\sqrt2$ bằng $-1$. Độ lớn 1 nằm đúng ranh giới, nơi phép thử không nói gì. 3. Có, khi đã ở gần: độ lớn 0,67 nhỏ hơn 1, nên mỗi lần bấm sai số chỉ còn chừng hai phần ba. Dù xuất phát từ đâu, sau hai lần bấm đầu ta cũng ở giữa 0,54 và 1, mà ở đó độ dốc của cosin có độ lớn nhiều nhất 0,85, nên cả dãy dừng lại.

@@ -6,8 +6,8 @@ WATER, STONE = '#9cc4e4', '#b9ae97'
 TEXT = {
     'en': dict(
         early='just opened', late='one hour later', open='x = 0.8 m', deep=['0.8 m deep', '0.61 m deep'], gate='gate', opening='opening x (m)', depth='depth (m)', out='next number', diagonal='depth = opening', same='the same number', fixed='fixed point, about 0.68',
-        rule='1/(1 + x²)', other='1 − x³', start='start', keeper="the keeper's rule", oliver="Oliver's rule", before='before', after='after', times=['times 0.63', 'times 1.40'],
-        road=[('One equation', 'a number that stays'), ('x = 1/(1 + x²)', 'slope −0.63'), ('x = 1 − x³', 'slope −1.40'), ('It draws together', 'and settles at 0.68'), ('It pushes apart', 'and the gate bangs'), ('The last move', 'tells what is missing')],
+        rule='1/(1 + x²)', other='1 − x³', start='start', keeper="the keeper's rule", oliver="Oliver's rule", before='before', after='after', times=['slope −0.64: 0.64 times as long', 'slope −1.40: 1.40 times as long'],
+        road=[('One equation', 'a number that stays'), ('x = 1/(1 + x²)', 'slope −0.64'), ('x = 1 − x³', 'slope −1.40'), ('It draws together', 'and settles at 0.68'), ('It pushes apart', 'and the gate bangs'), ('The last move', 'tells what is missing')],
         titles=['Two views of a square opening in a wall. Both times it is 0.8 metres wide. First the water is 0.8 metres deep, an hour later 0.61 metres',
                 'A falling curve from 1 to one half and the rising diagonal. They cross once, near 0.68',
                 'The same curve and diagonal. A square spiral starts at 0.5 and winds inwards to the crossing point',
@@ -16,8 +16,8 @@ TEXT = {
                 'One box splits into two rows of boxes. The upper row settles, the lower one flies apart']),
     'vi': dict(
         early='vừa mở', late='một giờ sau', open='x = 0,8 m', deep=['sâu 0,8 m', 'sâu 0,61 m'], gate='cánh cống', opening='độ mở x (m)', depth='độ sâu (m)', out='số tiếp theo', diagonal='độ sâu = độ mở', same='đúng số cũ', fixed='điểm bất động, khoảng 0,68',
-        rule='1/(1 + x²)', other='1 − x³', start='xuất phát', keeper='quy tắc của bác giữ cống', oliver='quy tắc của Oliver', before='trước', after='sau', times=['nhân 0,63', 'nhân 1,40'],
-        road=[('Một phương trình', 'con số đứng yên'), ('x = 1/(1 + x²)', 'độ dốc −0,63'), ('x = 1 − x³', 'độ dốc −1,40'), ('Kéo lại gần', 'và dừng ở 0,68'), ('Đẩy ra xa', 'và cống đập rầm rầm'), ('Bước cuối', 'cho biết còn thiếu bao nhiêu')],
+        rule='1/(1 + x²)', other='1 − x³', start='xuất phát', keeper='quy tắc của bác giữ cống', oliver='quy tắc của Oliver', before='trước', after='sau', times=['độ dốc −0,64: dài gấp 0,64 lần', 'độ dốc −1,40: dài gấp 1,40 lần'],
+        road=[('Một phương trình', 'con số đứng yên'), ('x = 1/(1 + x²)', 'độ dốc −0,64'), ('x = 1 − x³', 'độ dốc −1,40'), ('Kéo lại gần', 'và dừng ở 0,68'), ('Đẩy ra xa', 'và cống đập rầm rầm'), ('Cú nhảy cuối', 'cho biết còn thiếu bao nhiêu')],
         titles=['Hai lần nhìn một cửa mở trên tường, lần nào cũng rộng 0,8 mét. Lúc đầu nước sâu 0,8 mét, một giờ sau sâu 0,61 mét',
                 'Một đường cong đi xuống từ 1 đến một phần hai và đường chéo đi lên. Hai đường cắt nhau một lần, gần 0,68',
                 'Vẫn đường cong và đường chéo ấy. Một đường xoắn ốc vuông góc xuất phát từ 0,5 và cuộn vào giao điểm',
@@ -89,7 +89,9 @@ def web(s, at, runs, t):
     for a, b in zip(runs, runs[1:], strict=False):
         path += [at(a, b), at(b, b)]
     s.curve(path, ORANGE, 2.2)
-    s.arrow(*path[0], path[0][0], (path[0][1] + path[1][1]) / 2, ORANGE, 2.2)
+    for (x1, y1), (x2, y2) in zip(path, path[1:], strict=False):
+        if abs(x2 - x1) + abs(y2 - y1) > 40:
+            s.arrow(x1, y1, (x1 + x2) / 2, (y1 + y2) / 2, ORANGE, 2.2)
     s.dot(*path[0], ORANGE, 6)
     s.text(path[0][0] - 10, path[0][1] - 10, t['start'], ORANGE, at='end', bold=True, size=15)
 
@@ -97,7 +99,7 @@ def web(s, at, runs, t):
 def inwards(t, num):
     s, at = square(t, num, level, t['rule'], t['same'])
     s.text(20, 24, t['out'], at='start', size=15)
-    web(s, at, KEEPER, t)
+    web(s, at, KEEPER[:7], t)
     s.dot(*at(FIXED, FIXED), INK, 4)
     return s
 
@@ -105,13 +107,13 @@ def inwards(t, num):
 def outwards(t, num):
     s, at = square(t, num, cube, t['other'], t['same'])
     s.text(20, 24, t['out'], at='start', size=15)
-    web(s, at, WILD, t)
+    web(s, at, WILD[:6], t)
     s.dot(*at(FIXED, FIXED), INK, 5)
     return s
 
 
 def pieces(t, num):
-    s = Sheet(700, 240)
+    s = Sheet(700, 246)
     for x0, name, k in ((20, t['keeper'], .635), (370, t['oliver'], 1.397)):
         c = x0 + 180
         w = 130
@@ -124,8 +126,8 @@ def pieces(t, num):
             s.arrow(c + e * w / 2, 96, c - e * w * k / 2, 168, GREY, 1.6)
         s.dot(c, 77, INK, 4)
         s.dot(c, 187, INK, 4)
-        s.text(c + 62, 138, t['times'][0 if k < 1 else 1], at='start', size=15, bold=True)
-    s.line(350, 20, 350, 220, PALE, 1.5)
+        s.text(c - 20, 226, t['times'][0 if k < 1 else 1], size=15, bold=True)
+    s.line(350, 20, 350, 230, PALE, 1.5)
     return s
 
 

@@ -53,6 +53,11 @@ if __name__ == '__main__':
     assert abs(FIXED - .6823278038280193) < 1e-15 and abs(cube(FIXED) - FIXED) < 1e-15
     assert abs(slope(FIXED) + .635) < .001 and abs(-3 * FIXED**2 + 1.397) < .001
     assert .6495 < STEEP < .65 and max(abs(slope(k / 1000)) for k in range(5000)) <= STEEP + 1e-12
+    # a short piece near the fixed point: 0.02 long before, 0.0127 after
+    ends = level(.67), level(.69)
+    assert [round(v, 4) for v in ends] == [.6902, .6775] and round(ends[0] - ends[1], 4) == .0127 and round((ends[0] - ends[1]) / .02, 2) == .64
+    assert round(slope(FIXED), 2) == -.64 and round(-3 * FIXED**2, 2) == -1.40
+    assert round(level(.68), 2) == .68      # the gate set at eleven, the water at noon
     print('keeper', [round(x, 4) for x in KEEPER])
     print('errors', [round(abs(x - FIXED), 4) for x in KEEPER])
     print('moves ', [round(abs(a - b), 4) for a, b in zip(KEEPER, KEEPER[1:], strict=False)])

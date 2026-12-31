@@ -25,15 +25,15 @@ So the plate asks for a number $x$ with
 
 $$x=\frac{1}{1+x^2}$$
 
-A number that a rule sends back to itself is called a **fixed point** of the rule. We met such numbers in the tale 6.2, on a rope that was thrown back between its posts. There we could show that a fixed point exists. We were not told how to get there.
+A number that a rule sends back to itself is called a **fixed point** of the rule. The rule "halve and add 5", for example, leaves 10 where it is.
 
-It exists here too, and a picture shows it. Draw the depth over the opening, and draw the diagonal, where both numbers are equal. The curve begins above the diagonal, at 1, and ends below it, and it does not jump. Where they cross, the plate is satisfied.
+The keeper's rule has a fixed point too, and a picture shows it. Draw the depth over the opening, and draw the diagonal, where both numbers are equal. The curve begins above the diagonal, at 1, and ends below it, and it does not jump. Where they cross, the plate is satisfied.
 
 ![Figure 2. The opening to the right, the depth upwards. On the diagonal both are equal. The curve meets it once, near 0.68.](figs/02-en.svg)
 
 And how does one get there? The keeper has a method already, without knowing that it is one. He puts a number into the rule, takes what comes out, and puts it in again. This is called **iteration**, which means doing the same thing again. On the water each step costs him an hour. On the machine it costs a minute, and nobody has to turn a wheel.
 
-Alice started at 0.5 like the keeper. Oliver did not trust a single start, so he began at 0.9, and they wrote both runs side by side.
+Alice started at 0.5 like the keeper. Oliver did not trust a single start, so he began at 0.9, and they wrote both runs side by side. The numbers are those of the windows, so again each step has been rounded.
 
 | Turn | Alice | Oliver | How far apart |
 |---:|---:|---:|---:|
@@ -47,7 +47,7 @@ Alice started at 0.5 like the keeper. Oliver did not trust a single start, so he
 
 Both runs jump to and fro, too high, too low, too high. But the jumps get smaller, and the two runs come nearer to each other. After twelve turns Alice had 0.68, with a small change behind it. In the picture you can follow her: go up to the curve, across to the diagonal, up or down to the curve again. She walks round the crossing point in a square spiral.
 
-![Figure 3. The keeper's way from 0.5. Up or down to the curve means: apply the rule. Across to the diagonal means: put the result in again.](figs/03-en.svg)
+![Figure 3. The keeper's way from 0.5. Up or down to the curve means: apply the rule. Across to the diagonal means: put the result in again. Six turns are drawn, and the next ones would lie on top of each other.](figs/03-en.svg)
 
 ::: {.verse}
 **The Gate and the Pool**
@@ -57,10 +57,10 @@ Both runs jump to and fro, too high, too low, too high. But the jumps get smalle
 | The pool, as any water would,
 |     Slipped past before the catch.
 |
-| But every time it moved less far,
-|     And so he had to press
-| Less hard, and now they meet, and are
-|     At neither's old address.
+| But every time it slipped less far
+|     And he had less to do,
+| And now they both stay where they are:
+|     One number does for two.
 :::
 
 ## The gate that banged
@@ -69,7 +69,7 @@ Dividing on the machine is tiresome, and Oliver had an idea how to avoid it. Mul
 
 $$x=1-x^3$$
 
-It is the same equation, with the same solution. It only looks different, and now one needs no division. He was sure of it, and he asked the keeper to turn the real gate, so that everybody could see it settle. The keeper took hold of the wheel. Oliver began at 0.5 and called out the results.
+It is the same equation with the same solution, and now one needs no division. He was sure of it, and he asked the keeper to turn the real gate, so that everybody could see it settle. The keeper took hold of the wheel. Oliver began at 0.5 and called out the results.
 
 | Turn | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -79,7 +79,7 @@ At 0.964 the keeper pulled the gate nearly right open. At 0.104 he pushed it nea
 
 It would have gone on like this. The machine shows 1.000 and 0.000 in turn, and the number between them, which solves the equation, is not reached.
 
-![Figure 4. The same start with Oliver's rule. The spiral goes outwards, to the corners of the square.](figs/04-en.svg)
+![Figure 4. The same start with Oliver's rule. The spiral goes outwards, to the corners of the square. Five turns are drawn, and after that the way runs along the edge.](figs/04-en.svg)
 
 ## What pulls and what pushes
 
@@ -91,11 +91,11 @@ Such a rule is called a **contraction**: it draws all pairs together, by a facto
 
 Oliver's rule sends 0.6 and 0.8 to 0.784 and 0.488. They were 0.2 apart, and now they are 0.296 apart. Near the fixed point this rule pushes numbers away from each other, and so also away from the fixed point.
 
-Must one try all pairs? No, for this is what the derivative is for. When a rule is applied to a short piece, its slope tells how many times as long the piece becomes. At the fixed point the slope of the keeper's curve is about $-0.63$, and the slope of Oliver's is about $-1.40$. The minus sign makes the runs jump from one side to the other. The size decides: below 1 the errors shrink, above 1 they grow. And the keeper's curve is nowhere steeper than 0.65. By the mean value theorem of Chapter 8 this holds for each pair, because the change between two numbers is the slope at some place between them, times their distance.
+Must one try all pairs? No, for this is what the derivative is for. Take a short piece near the fixed point, from 0.67 to 0.69. The keeper's rule sends its ends to 0.6902 and 0.6775. The piece was 0.02 long, and now it is 0.0127 long, which is 0.64 times as much. Such a quotient, new length by old length, is just what the slope of a curve measures. So the slope tells how many times as long a short piece becomes. At the fixed point the slope of the keeper's curve is about $-0.64$, and the slope of Oliver's is about $-1.40$. The minus sign makes the runs jump from one side to the other. The size decides: below 1 the errors shrink, above 1 they grow. And the keeper's curve is nowhere steeper than 0.65. By the mean value theorem of Chapter 8 this holds for each pair, because the change between two numbers is the slope at some place between them, times their distance.
 
 ![Figure 5. A short piece on the way through each rule. The keeper's rule makes it shorter, and Oliver's makes it longer. The arrows cross because both slopes are below 0.](figs/05-en.svg)
 
-So it matters how an equation is written before one starts to put things in. The same solution can pull in one form and push in the other. And one more thing is needed: the results must stay where the rule contracts, or the next turn may find other slopes. Here nothing can go wrong, for the keeper's rule has slopes of at most 0.65 everywhere.
+So it matters how an equation is written before one starts to put things in. The same solution can pull in one form and push in the other. And one more thing is needed: the results must stay where the rule contracts. The rule $x^2$ draws numbers close to 0 nearer to 0, but if you start at 2, it goes to 4, 16 and 256. Here nothing can go wrong, for the keeper's rule has slopes of at most 0.65 everywhere, not counting the sign.
 
 ## When may he let go of the wheel?
 
@@ -105,15 +105,15 @@ If the last move was 1 centimetre long, the next one is at most 0.65 centimetres
 
 $$0.65+0.65^2+0.65^3+\cdots=\frac{0.65}{1-0.65}$$
 
-centimetres, by the geometric series of Chapter 4, and that is less than 1.9. So whatever is still to come, it is less than 1.9 times the last move. For this one needs only the factor, and the answer can stay unknown.
+centimetres, and that is less than 1.9. This is the geometric series of Chapter 4. One sees it like this: call the sum $S$. If you multiply it by 0.65, each term becomes the next one, and only the first is missing. So $0.65\,S=S-0.65$, and $S=\frac{0.65}{0.35}$. So whatever is still to come, it is less than 1.9 times the last move. For this one needs only the factor, and the answer can stay unknown.
 
-Alice's twelfth move went from 0.6835 to 0.6817, about two millimetres. So she was less than four millimetres away from the number of the plate. That is good enough for a gate that weighs as much as a cow.
+Alice's twelfth move went from 0.6835 to 0.6817, about two millimetres. So she was less than four millimetres away from the number of the plate. That is good enough for a gate that weighs as much as a cow. The keeper set it to 0.68 and let go of the wheel, for the pool needs an hour to answer.
 
 ## The road so far
 
 ![Figure 6. One equation, two ways to write it, and two ends. The slope at the fixed point decides.](figs/06-en.svg)
 
-At noon the bell rang, and the gate stood at 0.68. The keeper went to the gauge. The water was 0.68 metres deep. He went back to the wheel, looked at the plate, and did nothing for a whole hour, and he had to get used to that.
+At noon the hour was over, and the keeper went to the gauge. The water was 0.68 metres deep. He went back to the wheel and looked at the plate, and there was nothing to do. He had to get used to that.
 
 On Thursday at twenty to twelve, when the ducks had just come back, a letter came. The Water Office wanted to know how deep the ball floats, to ten digits, and by noon. Halving would need about thirty steps for that, and pulling closer by a fixed factor is no quicker. Is there a way that gets faster while it goes?
 
@@ -129,11 +129,11 @@ On Thursday at twenty to twelve, when the ducks had just come back, a letter cam
 
 How to read the signs: $x_n$ is the number after $n$ turns. $\lvert x-y\rvert$ is the distance of $x$ and $y$. The letter $L$ stands for the factor. The word "test" uses the mean value theorem: $g(x)-g(y)=g'(c)(x-y)$ with some $c$ between $x$ and $y$.
 
-Why is there a fixed point? A contraction does not jump, and it sends the interval into itself, so the tale 6.2 gives one. Why only one? If $p$ and $q$ were two, their distance would be at most $L$ times itself, and that is possible only for the distance 0.
+Why is there a fixed point? A contraction does not jump, and it sends the interval into itself. So its curve begins on the diagonal or above it and ends on it or below it, as in Figure 2, and in between it meets it. Why only one? If $p$ and $q$ were two, their distance would be at most $L$ times itself, and that is possible only for the distance 0.
 
 For the keeper $g(x)=\dfrac1{1+x^2}$ and $g'(x)=\dfrac{-2x}{(1+x^2)^2}$. This is steepest at $x=\dfrac1{\sqrt3}$, with the size $\dfrac{3\sqrt3}8\approx0.6495$, so $L=0.65$ is allowed. The rule sends $[0,1]$ into $[\frac12,1]$.
 
-One factor for all pairs is needed. The rule $x+\dfrac1x$ on all numbers from 1 upwards also draws each pair together, but without a common factor below 1. It has no fixed point at all, since $\dfrac1x$ is not 0, and its run goes on upwards without end. The theorem in the box is the first case of a much more general one, and that one has the name of Stefan Banach.
+One factor for all pairs is needed. The rule $x+\dfrac1x$ on all numbers from 1 upwards also draws each pair together, but without a common factor below 1. It has no fixed point at all, since $\dfrac1x$ is not 0, and its run goes on upwards without end. The theorem in the box is the simplest case of a much more general one, and that one has the name of Stefan Banach.
 
 ## Alice's notebook
 
@@ -150,7 +150,7 @@ One factor for all pairs is needed. The rule $x+\dfrac1x$ on all numbers from 1 
 
 1. A rule is $g(x)=\frac12x+3$. What is its fixed point? Start at 0 and do three turns. How does the distance change?
 2. The rule $g(x)=\dfrac2x$ has the fixed point $\sqrt2$. Start at 1. What happens? What is the slope at $\sqrt2$?
-3. In the tale 6.2 somebody presses the cos button again and again and comes to about 0.739. The slope of cosine there is about $-0.67$. Does this explain it?
+3. Set a pocket calculator to radians, type any number, and press the cos button again and again. You come to about 0.739. The slope of cosine there is about $-0.67$. Does this explain it?
 
 ::: {.answers}
 **Answers.** 1. $x=\frac12x+3$ gives $x=6$. The turns are 3, then 4.5, then 5.25. The distances from 6 are 6, 3, 1.5 and 0.75, so each is half of the one before. 2. The run is 1, 2, 1, 2 and so on, it neither settles nor flies apart. The derivative is $-\dfrac2{x^2}$, and at $\sqrt2$ this is $-1$. The size 1 lies on the border, where the test says nothing. 3. Yes, near the point: the size 0.67 is below 1, so an error shrinks to about two thirds at each press. From any start the first two presses lead between 0.54 and 1, and there the slope of cosine has at most the size 0.85, so the whole run settles.
