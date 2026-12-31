@@ -23,7 +23,7 @@ Meanwhile Alice was drawing the paths of four metres. There were five of them.
 
 ![Figure 2. All paths of one, two, three and four metres. The gate is on the left.](figs/02-en.svg)
 
-Oliver examined the five one after the other, as if one of them had climbed over the fence. But each was four metres long, and no two were alike. The numbers 1, 2, 3 had gone on nicely for three lines, and that had been no reason at all for the fourth.
+Oliver examined the five one after the other. But each was four metres long, and no two were alike. The numbers 1, 2, 3 had gone on nicely for three lines, and that had been no reason at all for the fourth.
 
 One could go on drawing up to ten metres. But then somebody would have to be sure that no path was missing in the drawing, and that is hard to see in a heap of paper. So they asked the paver.
 
@@ -57,15 +57,15 @@ The rule alone does not know a single number. Somebody has to tell it where to b
 | 9 | 34 | 21 | 55 |
 | 10 | 55 | 34 | 89 |
 
-There are eighty-nine paths of ten metres. Oliver turned his 10 into an 89, which can be done if one presses hard and has no pride. The paver was pleased. He had always known it, he said, except for the number.
+There are eighty-nine paths of ten metres. Oliver turned his 10 into an 89. The paver was pleased. He had always known it, he said, except for the number.
 
 ::: {.verse}
 **The Paver's Memory**
 
-| The last one was a short one, or
-|     The last one was a long.
-| Of all the stones that went before
-|     I'd only tell you wrong.
+| Don't ask me how the path began,
+|     My answer would be wrong.
+| I only know what stone came last:
+|     It's short, or else it's long.
 
 | So lift the last one off the ground:
 |     A shorter path lies there,
@@ -75,17 +75,23 @@ There are eighty-nine paths of ten metres. Oliver turned his 10 into an 89, whic
 
 ## The largest disc
 
-In a corner of the yard stood three posts, and on one of them lay five round stones with holes, the largest at the bottom. It was the tower that they knew from the Foundations, Chapter 7: only one disc moves at a time, never may a larger one lie on a smaller one, and the whole tower must go to another post. There they had found a way. Bring all discs but the largest to the spare post, move the largest, and bring the others on top of it. If $T_n$ is the number of moves for $n$ discs, this way needs
+In a corner of the yard stood three posts, and on one of them lay five round stones with holes, the largest at the bottom. It was the tower that they knew from the Foundations, Chapter 7: only one disc moves at a time, never may a larger one lie on a smaller one, and the whole tower must go to another post. There they had found a way. Bring all discs but the largest to the spare post, move the largest, and bring the others on top of it. So the smaller discs travel twice and the largest one once. For one disc that is 1 move, for two discs $1+1+1=3$, for three $3+1+3=7$, then 15, and for five discs 31. But Alice was not content. So far they knew only that this way works. Perhaps somebody very clever could do it with fewer moves.
 
-$$T_n=2T_{n-1}+1,\qquad T_1=1,$$
-
-which gives 1, 3, 7, 15, 31. For five discs that is 31 moves. But Alice was not content. So far they knew only that this way works. Perhaps somebody very clever could do it with fewer moves.
-
-Here too it helps to look at a single piece, this time at the largest disc. At some moment it has to move. Just before its first move, nothing may lie on top of it, and nothing may lie on the post where it goes. So all the smaller discs stand on the third post, as a tower. To bring them there takes at least as many moves as the best way for $n-1$ discs. After the last move of the largest disc, the smaller ones are again together on another post and must come on top of it, and that takes at least as many moves once more. So nobody can do it with fewer than twice the best number for $n-1$, and one move more. The way that they knew needs exactly that.
+Here too it helps to look at a single piece, this time at the largest disc. At some moment it has to move. Just before its first move, nothing may lie on top of it. Nothing may lie on the post where it goes either, for each disc there would be smaller. So all the smaller discs stand on the third post, as a tower. To bring them there takes at least as many moves as the best way for these discs alone.
 
 ![Figure 4. The moment just before the largest of four discs moves for the first time. There is only one place where the three others can be.](figs/04-en.svg)
 
-These numbers have a formula as well. Add 1 to each of them, and you get 2, 4, 8, 16, 32. This is no accident of the first five: if $T_n=2T_{n-1}+1$, then $T_n+1=2(T_{n-1}+1)$, so with one more the number doubles each time. Therefore $T_n=2^n-1$.
+The largest disc may move several times, so look at its last move too. It comes to the post where it will stay. This post had to be empty, and again nothing lay on top of the disc. So once more all the smaller discs stand on the third post. They still have to come on top of the largest one, and that costs at least the best number for them a second time.
+
+Let $T_n$ be the smallest possible number of moves for $n$ discs. The smaller discs need $T_{n-1}$ moves before the first move of the largest and $T_{n-1}$ moves after its last, and in between the largest disc moves at least once. Nobody can do it with fewer, and the way that they knew needs exactly that many:
+
+$$T_n=2T_{n-1}+1,\qquad T_1=1.$$
+
+These numbers have a formula as well. Add 1 to each of them, and you get 2, 4, 8, 16, 32. This goes on for ever, because
+
+$$T_n+1=2T_{n-1}+2=2\,(T_{n-1}+1).$$
+
+So the number with 1 added doubles each time. It is $2^n$, and $T_n=2^n-1$.
 
 ## Chalk across the yard
 
@@ -95,11 +101,13 @@ With no line there is one piece, then two, then four. This time Oliver did not s
 
 ![Figure 5. The third line meets the two others in two points. So it consists of three parts, and each part cuts one piece in two.](figs/05-en.svg)
 
-Look at the last line, of course. The line number $n$ crosses the $n-1$ others, each at a point of its own. These points divide it into $n$ parts. Each part runs through one piece of the yard and makes two out of it. So the last line adds $n$ pieces. If $L_n$ is the number of pieces for $n$ lines,
+Look at the last line. The line number $n$ crosses the $n-1$ others, each at a point of its own. These points divide it into $n$ parts. Each part runs through one piece of the yard and makes two out of it. So the last line adds $n$ pieces. If $L_n$ is the number of pieces for $n$ lines,
 
 $$L_n=L_{n-1}+n,\qquad L_0=1,$$
 
-and the row is 1, 2, 4, 7, 11. The two conditions are needed. If the third line runs through the point where the first two cross, it has only two parts, and it adds only two pieces, so there are 6.
+and the row is 1, 2, 4, 7, 11. Both conditions are needed. If the third line runs through the point where the first two cross, it has only two parts and adds only two pieces, so there are 6. If it is parallel to one of the two, it crosses only the other. Again it has two parts, and again there are 6.
+
+![Figure 6. Twice the third line has only two parts. On the left it runs through the crossing, on the right it is parallel to the first line.](figs/06-en.svg)
 
 | What is counted | The last piece | The rule | Initial values | The row |
 |---|---|---|---|---|
@@ -107,24 +115,24 @@ and the row is 1, 2, 4, 7, 11. The two conditions are needed. If the third line 
 | Moves for $n$ discs | the largest disc | $T_n=2T_{n-1}+1$ | $T_1=1$ | 1, 3, 7, 15, 31 |
 | Pieces for $n$ lines | the last line | $L_n=L_{n-1}+n$ | $L_0=1$ | 1, 2, 4, 7, 11 |
 
-In Chapter 5 the letters in wrong envelopes were like that too: the number for ten letters came from the number for nine.
+The letters of Chapter 5, all in wrong envelopes, had a recurrence too. There the number for ten letters was ten times the number for nine, and one more. It can also be made from the numbers for nine and for eight letters, and that is the rule which comes back in the next tale.
 
 ## The road so far
 
-![Figure 6. From a letter to three rules.](figs/06-en.svg)
+![Figure 7. From a letter to three rules.](figs/07-en.svg)
 
 ::: {.verse}
 **One Piece Less**
 
-| A path, a tower, a yard with lines
-|     Are more than you can see.
-| So take one piece away, and ask
-|     How large the rest will be.
+| A path, a tower, a yard with lines:
+|     Too big to count, you say?
+| Then look at nothing but the end,
+|     And take one piece away.
 
-| The rest is of the same old kind,
+| What's left is of the same old kind,
 |     But smaller than before.
 | Say how its number makes the next,
-|     Say where to start. No more.
+|     And where to start. No more.
 
 | And if the list goes one, two, three,
 |     Then put away the ink.
@@ -161,7 +169,7 @@ Read $p_{n-1}$ as "the number for one metre less". The small letter says which p
 3. Why does the proof that no way is shorter than $2T_{n-1}+1$ need the first and the last move of the largest disc, and not only one of them?
 
 ::: {.answers}
-**Answers.** 1. The last stone is short, long or very long, so $p_n=p_{n-1}+p_{n-2}+p_{n-3}$. The rule looks back three places and needs three initial values: 1, 2 and 4. For four metres it gives $4+2+1=7$ paths. 2. No, because that path could end with a long stone. Before a long stone there must be a short one, and before these three metres any allowed path can lie. So the number is that for $n-1$ plus that for $n-3$. For four metres that is $3+1=4$: of the five paths only long, long is forbidden. 3. The way could move the largest disc more than once. Up to its first move the small discs have to be built up on one post, and after its last move they have to be built up on another one. These two pieces of work do not overlap, so both can be counted, whatever happens between them.
+**Answers.** 1. The last stone is short, long or very long, so $p_n=p_{n-1}+p_{n-2}+p_{n-3}$. The rule looks back three places and needs three initial values: 1, 2 and 4. For four metres it gives $4+2+1=7$ paths. 2. No, because that path could end with a long stone. Before a long stone there must be a short one, and before these three metres any allowed path can lie. So from four metres on the number is that for $n-1$ plus that for $n-3$, and the initial values are 1, 2 and 3 for one, two and three metres. For four metres the rule gives $3+1=4$: of the five paths only long, long is forbidden. 3. The way could move the largest disc more than once. Before its first move the small discs have to be built up on one post, and after its last move they have to be built up on top of it. These two pieces of work do not overlap, so both can be counted, whatever happens between them.
 :::
 
 ## History notes

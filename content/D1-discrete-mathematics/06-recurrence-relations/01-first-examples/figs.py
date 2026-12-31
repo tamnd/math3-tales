@@ -6,7 +6,7 @@ LONG = '#a9c6e4'
 TEXT = {
     'en': dict(
         short='short stone, 1 metre', long='long stone, 2 metres', gate='gate', unit='metres', one='metre', after='the last stone is short', after2='the last stone is long',
-        left4='5 paths of 4 metres', left3='3 paths of 3 metres', source='from here', free='to here', rest='the 3 smaller discs', count='pieces', line='line',
+        left4='5 paths of 4 metres', left3='3 paths of 3 metres', source='from here', free='to here', rest='the 3 smaller discs', count='pieces', line='line', point='one common point', flat='two parallel lines',
         road=[('City Hall asks', 'paths of 10 metres'), ('Five breaks 1, 2, 3', 'a list is no reason'), ('Look at the end', 'the rest is shorter'),
               ('Start values', 'then the rule runs'), ('Largest disc', 'nobody is faster'), ('Last line', 'it adds n pieces')],
         titles=['A short stone of one metre, a long stone of two metres, and the paths short, long and long, short, which both start at the gate',
@@ -14,10 +14,11 @@ TEXT = {
                 'The eight paths of five metres in two groups: five end with a short stone, three with a long one',
                 'Three posts. The largest disc is alone on the first, the second is empty, and the three smaller discs stand on the third',
                 'A yard with one, two and three chalk lines: 2, 4 and 7 pieces',
+                'Two yards with three lines each: three lines through one point, and two parallel lines with a third across them. Both have 6 pieces',
                 'Six steps: the question, the broken list, the last stone, the initial values, the largest disc, the last line']),
     'vi': dict(
         short='viên ngắn, 1 mét', long='viên dài, 2 mét', gate='cổng', unit='mét', one='mét', after='viên cuối ngắn', after2='viên cuối dài',
-        left4='5 lối dài 4 mét', left3='3 lối dài 3 mét', source='từ đây', free='sang đây', rest='3 đĩa nhỏ hơn', count='mảnh', line='vạch',
+        left4='5 lối dài 4 mét', left3='3 lối dài 3 mét', source='từ đây', free='sang đây', rest='3 đĩa nhỏ hơn', count='mảnh', line='vạch', point='chung một điểm', flat='hai vạch song song',
         road=[('Tòa Thị chính hỏi', 'lối đi dài 10 mét'), ('Số 5 phá dãy 1, 2, 3', 'dãy chưa phải lý do'), ('Nhìn viên cuối', 'phần còn lại ngắn hơn'),
               ('Giá trị ban đầu', 'rồi quy tắc chạy'), ('Đĩa to nhất', 'không ai nhanh hơn'), ('Vạch cuối', 'thêm n mảnh sân')],
         titles=['Một viên ngắn dài một mét, một viên dài dài hai mét, và hai lối đi ngắn, dài và dài, ngắn, cùng bắt đầu từ cổng',
@@ -25,6 +26,7 @@ TEXT = {
                 'Tám lối đi năm mét chia thành hai nhóm: năm lối kết thúc bằng viên ngắn, ba lối kết thúc bằng viên dài',
                 'Ba chiếc cọc. Đĩa to nhất đứng một mình trên cọc thứ nhất, cọc thứ hai trống, ba đĩa nhỏ hơn ở cọc thứ ba',
                 'Một mảnh sân có một, hai và ba vạch phấn: 2, 4 và 7 mảnh',
+                'Hai sân, mỗi sân có ba vạch: ba vạch qua một điểm, và hai vạch song song với một vạch cắt ngang. Sân nào cũng có 6 mảnh',
                 'Sáu chặng: câu hỏi, dãy số bị hỏng, viên cuối, giá trị ban đầu, đĩa to nhất, vạch cuối']),
 }
 
@@ -90,6 +92,30 @@ def tower(t, num):
     return s
 
 
+def six(t, num):
+    s, w, h = Sheet(700, 258), 200, 180
+    yards = [([((0, 44), (w, 128)), ((50, h), (150, 0)), ((0, 120), (w, 52))], (100, 86), t['point']),
+             ([((0, 30), (w, 90)), ((60, h), (140, 0)), ((0, 100), (w, 160))], None, t['flat'])]
+    for (lines, common, word), x in zip(yards, (90, 410), strict=True):
+        s.rect(x, 20, w, h, SAND, INK, 2)
+        for i, ((a, b), (c, d)) in enumerate(lines):
+            s.line(x + a, 20 + b, x + c, 20 + d, ORANGE if i == 2 else INK, 3.5 if i == 2 else 2.5)
+        if common is None:
+            # the one crossing of the third line with the second
+            (a, b), (c, d) = lines[2]
+            (e, f), (g, k) = lines[1]
+            u = side((e, f), (g, k), (a, b)) / (side((e, f), (g, k), (a, b)) - side((e, f), (g, k), (c, d)))
+            common = a + u * (c - a), b + u * (d - b)
+        s.dot(x + common[0], 20 + common[1], INK, 5.5)
+        spots = middles(lines, w, h)
+        assert len(spots) == 6
+        for i, (a, b) in enumerate(spots):
+            s.text(x + a, 26 + b, str(i + 1), size=16, bold=True)
+        s.text(x + w / 2, 224, word)
+        s.text(x + w / 2, 246, f"{len(spots)} {t['count']}", bold=True)
+    return s
+
+
 def side(p, q, r):
     return (q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0])
 
@@ -133,7 +159,7 @@ def middles(lines, w, h):
             free = min([abs(g) for g in gaps] + [a, b, w - a, h - b])
             sign = tuple(g > 0 for g in gaps)
             best[sign] = max(best.get(sign, (0, 0, 0)), (free, a, b))
-    return [(a, b) for _, a, b in sorted(best.values(), key=lambda v: (v[2] // 40, v[1]))]
+    return [(a, b) for _, a, b in sorted([v for v in best.values() if v[0] > 5], key=lambda v: (v[2] // 40, v[1]))]
 
 
 def the_road(t, num):
@@ -143,7 +169,7 @@ def the_road(t, num):
 
 
 def draw(lang, t, num):
-    for i, picture in enumerate((two_stones, all_small, sorted_five, tower, yard, the_road)):
+    for i, picture in enumerate((two_stones, all_small, sorted_five, tower, yard, six, the_road)):
         picture(t, num).save(f'{i + 1:02d}', lang, t['titles'][i])
 
 
