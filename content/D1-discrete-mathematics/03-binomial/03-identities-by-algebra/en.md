@@ -5,7 +5,7 @@ quote: "x is out today. Please leave your number at the door."
 by: "Slate at the house of the stair keeper"
 ---
 
-At the foot of the harbour stair stands the keeper's house, and next to its door hangs a slate. The keeper had written the fourth step of the stair on it. The stones of this step say $1$, $4$, $6$, $4$ and $1$. But on the slate they stood in one line, with letters between them:
+At the foot of the harbour stair stands the keeper's house, and next to its door hangs a slate. The keeper had written step $4$ of the stair on it. The steps count from $0$ at the top, and the stones of step $4$ say $1$, $4$, $6$, $4$ and $1$. But on the slate they stood in one line, with letters between them:
 
 $$1+4x+6x^2+4x^3+x^4$$
 
@@ -17,7 +17,7 @@ Alice had come with a question. She wanted to add up a whole step without lookin
 
 ## Four rowers write a formula
 
-In F1 Chapter 7 the two had multiplied out powers such as $(a+b)^4$. The line on the slate is of the same kind. It is $(1+x)^4$, a product of four brackets, and in the fourth step the rowers from the quay can help to see why. Give each of the rowers A, B, C and D one bracket $(1+x)$. If a rower stays on the quay, he takes the $1$ out of his bracket. If he goes in the boat, he takes the $x$. Then all four multiply what they have taken.
+In F1 Chapter 7 the two had multiplied out powers such as $(a+b)^4$. The line on the slate is of the same kind. It is $(1+x)^4$, a product of four brackets. The rowers from the quay can show why the stones of step $4$ appear in it. Give each of the rowers A, B, C and D one bracket $(1+x)$. If a rower stays on the quay, he takes the $1$ out of his bracket. If he goes in the boat, he takes the $x$. Then all four multiply what they have taken.
 
 ![Figure 1. The crew BD takes x twice, so it gives x². Six crews do that, and so x² gets the number 6.](figs/01-en.svg)
 
@@ -25,7 +25,7 @@ A crew of two always gives $x^2$, whoever they are. There are $6$ such crews, so
 
 $$(1+x)^4=1+4x+6x^2+4x^3+x^4.$$
 
-The left side is short. The right side is a whole step. And both sides are equal, whatever one puts in for $x$.
+The short left side is equal to a whole step, whatever one puts in for $x$.
 
 ## One
 
@@ -33,7 +33,7 @@ Alice wiped every $x$ off the slate and wrote a $1$ in its place. On the right n
 
 $$1+4+6+4+1=2^4=16$$
 
-This is the number of all crews out of four rowers, from the empty boat to the full one. It is $2\cdot2\cdot2\cdot2$, because each rower goes or stays. The sum of a step was known already. But the slate has more to give, because $1$ is not the only number.
+This is the number of all crews out of four rowers, from the empty boat to the full one. It is $2\cdot2\cdot2\cdot2$, because each rower goes or stays. The sum of a step was known already. Now Alice tried other numbers.
 
 ## Minus one
 
@@ -53,7 +53,7 @@ What happens if one stops too early? On step $6$ the alternating sum begins with
 
 $$1-(1+5)+(5+10)=10.$$
 
-The $1$ goes away against the $1$, and the $5$ against the $5$. Only the last number is left.
+The $1$ cancels the $1$, and the $5$ cancels the $5$. Only the $10$ is left.
 
 ![Figure 3. The alternating sum on step 6 stops at 15. Each stone splits into the two above it, and all but the 10 cancel.](figs/03-en.svg)
 
@@ -67,7 +67,7 @@ The $1$ goes away against the $1$, and the $5$ against the $5$. Only the last nu
 | Minus one came next, and they
 | All in pairs were swept away.
 | Two brought benches, left and right:
-| Eighty-one were there that night.
+| Eighty-one ways to sit that night.
 :::
 
 ## Two, and ten
@@ -84,7 +84,7 @@ With $x=2$ the left side is $3^4=81$. What do the $81$ count? Suppose that the b
 
 The last column has the sum $81$. But one can also ask each rower at once: quay, left or right? Four rowers with three answers each give $3\cdot3\cdot3\cdot3=81$.
 
-With $x=10$ the slate shows a small trick. The line becomes $1+40+600+4000+10\,000$, and this is $14\,641$. You read the stones $1$, $4$, $6$, $4$, $1$ as the digits of $11^4$. Oliver tried the next step at once and expected $1\,5\,10\,10\,5\,1$. But a digit cannot be larger than $9$. The $10$ hands a $1$ to the place on its left, and so $11^5$ is $161\,051$. The equation is still right. Only the digits no longer look like the stones.
+With $x=10$ the slate shows a small trick. The line becomes $1+40+600+4000+10\,000$, and this is $14\,641$. You read the stones $1$, $4$, $6$, $4$, $1$ as the digits of $11^4$. Oliver tried the next step at once and expected $1\,5\,10\,10\,5\,1$. But a digit cannot be larger than $9$. The right one of the two tens leaves a $0$ and carries a $1$ to the left. There the other ten becomes $11$. It leaves a $1$ and carries a $1$ too, and so the $5$ becomes a $6$. The result is $11^5=161\,051$. The equation is still right, but the digits no longer look like the stones.
 
 ![Figure 4. Step 4 can be read as a number. On step 5 two stones are too large for one digit and must carry.](figs/04-en.svg)
 
@@ -103,21 +103,23 @@ The sizes can be added without a list. Let each crew choose a helmsman from its 
 
 ![Figure 5. The sixteen crews by size. The board balances at 2.](figs/05-en.svg)
 
-With $n$ rowers one gets half of $n$ in the same way. But are most crews near this middle? For $100$ rowers one can calculate it: about $96$ of every $100$ crews have between $40$ and $60$ people. The sum has $21$ stones of step $100$, and it was done by a machine. If one draws a step far down, with a bar for each stone, the tops of the bars follow a curve in the form of a bell. Why this is so has to be taken on trust here. P1 Chapter 11 gives the reason.
+With $n$ rowers one gets half of $n$ in the same way. But are most crews near this middle? For $100$ rowers one can calculate it: about $96$ of every $100$ crews have between $40$ and $60$ people. The sum has $21$ stones of step $100$, and it was done by a machine. If one draws a step far down, with a bar for each stone, the tops of the bars follow a curve in the form of a bell. The reason comes in P1 Chapter 11. Here we take it on trust.
 
 ## The road so far
 
-![Figure 6. One line on a slate, and what one can put into it.](figs/06-en.svg)
+![Figure 6. The same four questions to step 3. The answers are 8, 0, 27 and 1331.](figs/06-en.svg)
 
-In the evening the keeper wiped the slate clean and wrote the next step on it. The $x$ was back in its place, and the slate knew no number at all. That is why it could take every number.
+In the evening the keeper wiped the slate clean and wrote step $3$ on it, $1+3x+3x^2+x^3$. Each question that Alice had put to step $4$ can be put to this step as well.
 
-So the crews crowd round the middle. Then the stone in the middle of a step must be the largest one, and Oliver was ready to bet that among a hundred rowers most crews have exactly fifty people. Would you take the bet?
+The crews crowd round the middle. So Oliver guessed that the stone in the middle of a step is the largest one. He was even ready to bet that with a hundred rowers more than half of the crews have exactly fifty people. The first is only a guess so far. Would you take the bet?
 
 ## The mathematical secret
 
 > **Binomial theorem.** For each whole number $n\ge0$ and each number $x$ we have
 >
 > $$(1+x)^n=\binom n0+\binom n1x+\binom n2x^2+\dots+\binom nnx^n.$$
+>
+> On step $0$ the right side is only the stone $1$, for every $x$. For $x=-1$ the left side is then $0^0$, and in this formula it means $1$. That is the top step, where nobody can climb in or out.
 >
 > **Whole step.** With $x=1$ the sum of step $n$ is $2^n$.
 >
@@ -135,9 +137,9 @@ So the crews crowd round the middle. Then the stone in the middle of a step must
 >
 > $$1\binom n1+2\binom n2+\dots+n\binom nn=n\,2^{n-1}.$$
 >
-> **Average.** A crew out of $n$ rowers has $\frac n2$ people on average, if all $2^n$ crews count equally. The average of the squares of the distances from $\frac n2$ is $\frac n4$.
+> **Average.** A crew out of $n$ rowers has $\frac n2$ people on average, if all $2^n$ crews count equally.
 >
-> The sign $\binom nk$ is the number of crews of $k$ out of $n$ rowers. The factor $(-1)^m$ is $1$ for even $m$ and $-1$ for odd $m$. The last sentence comes from a second count, with a helmsman and another person at the bell, which gives $n(n-1)2^{n-2}$ pairs of offices. For $n=4$ you can check it from the stones: the squares of the distances are $4,1,0,1,4$, and $4\cdot1+1\cdot4+0\cdot6+1\cdot4+4\cdot1=16$, which is $1$ for each of the $16$ crews.
+> The sign $\binom nk$ is the number of crews of $k$ out of $n$ rowers. The factor $(-1)^m$ is $1$ for even $m$ and $-1$ for odd $m$. The average is the sum of all sizes divided by the number of crews: $\frac{n\,2^{n-1}}{2^n}=\frac n2$.
 
 ## Alice's notebook
 
@@ -146,7 +148,7 @@ So the crews crowd round the middle. Then the stone in the middle of a step must
 | Binomial theorem | Each rower takes $1$ or $x$ from a bracket | It holds a whole step in one formula |
 | Put in $1$ | All crews stand on the quay | It adds up a step |
 | Put in $-1$ | Rower D climbs in or out | It compares even and odd |
-| Put in $2$ | Two benches | It counts when each chosen thing has two more choices |
+| Put in $2$ | Two benches | It counts crews when each person in the boat also chooses one of two benches |
 | Average | Each crew chooses a helmsman | It adds up the sizes without a list |
 
 ## Think about it

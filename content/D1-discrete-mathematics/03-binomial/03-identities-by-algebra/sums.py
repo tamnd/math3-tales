@@ -1,5 +1,4 @@
 """The numbers of tale 3.3."""
-from fractions import Fraction
 from itertools import product
 from math import comb
 
@@ -23,12 +22,11 @@ if __name__ == '__main__':
     assert at(4, 10) == 14641 == 11 ** 4 and at(5, 10) == 161051 == 11 ** 5
     assert 1 - 6 + 15 == 10 == comb(5, 2) and 1 - 4 + 6 == 3 == comb(3, 2)
     assert [h[2] for h in HELM] == [0, 4, 12, 12, 4] and sum(h[2] for h in HELM) == 32 == 4 * 8 == sum(map(len, CREWS))
-    assert sum((k - 2) ** 2 * comb(4, k) for k in range(5)) == 16
+    assert [at(3, x) for x in (1, -1, 2, 10)] == [8, 0, 27, 1331]
     for n in range(1, 13):
         assert at(n, 1) == 2 ** n and at(n, -1) == 0 and at(n, 2) == 3 ** n
         assert sum(comb(n, k) for k in range(0, n + 1, 2)) == 2 ** (n - 1)
         assert sum(k * comb(n, k) for k in range(n + 1)) == n * 2 ** (n - 1)
-        assert sum((k - Fraction(n, 2)) ** 2 * comb(n, k) for k in range(n + 1)) == Fraction(n, 4) * 2 ** n
         for m in range(n):
             assert sum((-1) ** k * comb(n, k) for k in range(m + 1)) == (-1) ** m * comb(n - 1, m)
     inside = sum(comb(100, k) for k in range(40, 61)) / 2 ** 100

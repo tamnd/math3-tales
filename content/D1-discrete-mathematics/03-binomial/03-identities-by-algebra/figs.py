@@ -1,4 +1,4 @@
-"""The pictures of tale 3.3: four brackets, eight pairs, a sum that stops early, digits, the balance of the crews, the road."""
+"""The pictures of tale 3.3: four brackets, eight pairs, a sum that stops early, digits, the balance of the crews, four questions to step 3."""
 from math import comb
 
 from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
@@ -7,18 +7,16 @@ from sums import CREWS, PAIRS
 TEXT = {
     'en': dict(
         titles=['The crew BD takes 1 or x from four brackets', 'Eight pairs of crews, joined by rower D', 'Step 6 split into the stones of step 5',
-                'Step 4 and step 5 read as numbers', 'The sixteen crews by size, balanced at 2', 'The road: one line and what one can put into it'],
+                'Step 4 and step 5 read as numbers', 'The sixteen crews by size, balanced at 2', 'The line of step 3 with 1, −1, 2 and 10 put in for x'],
         stay='stays', go='goes', taken='taken', crews='all crews of two', empty='empty', even='even', odd='odd', d='D',
         step='step', left='left over', carry='carry 1', size='people in the boat', stones='stones', digits='digits',
-        road=[('One line', '(1 + x)⁴ holds a step'), ('Put in 1', 'all crews: 16'), ('Put in −1', 'even minus odd: 0'), ('Put in 2 or 10', '3⁴ = 81, 11⁴ = 14641'),
-              ('Average', '32 : 16 = 2')]),
+        asks=['all crews', 'even minus odd', 'crews on two benches', 'the stones as digits']),
     'vi': dict(
         titles=['Đội BD lấy số 1 hoặc chữ x từ bốn dấu ngoặc', 'Tám cặp đội chèo, ghép nhờ tay chèo D', 'Bậc 6 tách thành các viên đá của bậc 5',
-                'Bậc 4 và bậc 5 đọc thành số', 'Mười sáu đội xếp theo số người, cân bằng ở số 2', 'Con đường: một dòng chữ và những số có thể thay vào'],
+                'Bậc 4 và bậc 5 đọc thành số', 'Mười sáu đội xếp theo số người, cân bằng ở số 2', 'Dòng chữ của bậc 3 khi thay x bằng 1, −1, 2 và 10'],
         stay='ở lại', go='đi', taken='lấy ra', crews='mọi đội hai người', empty='trống', even='chẵn', odd='lẻ', d='D',
         step='bậc', left='còn lại', carry='nhớ 1', size='số người trên thuyền', stones='viên đá', digits='chữ số',
-        road=[('Một dòng', '(1 + x)⁴ chứa cả bậc'), ('Thay 1', 'mọi đội: 16'), ('Thay −1', 'chẵn trừ lẻ: 0'), ('Thay 2 hoặc 10', '3⁴ = 81, 11⁴ = 14641'),
-              ('Trung bình', '32 : 16 = 2')]),
+        asks=['mọi đội', 'chẵn trừ lẻ', 'các đội trên hai ghế', 'viên đá thành chữ số']),
 }
 
 
@@ -110,9 +108,10 @@ def digits(t, num):
             s.rect(x, 156, w, 40, BLUE, r=6, opacity=.16)
             s.text(x + w / 2, 183, value[i], bold=True, size=20)
         wide = len(stones) * (w + 8) - 8
-        s.text(x0 + wide / 2, 228, f"{name} = {num(int(value))}", bold=True, size=18)
+        s.text(x0 + wide / 2, 228, f"{name} = {int(value) // 1000}\u2009{value[-3:]}", bold=True, size=18)
         s.text(x0, 24, f"{t['step']} {len(stones) - 1}", at='start', size=15)
-    s.text(330 + 3 * 54 + 18, 24, t['carry'], ORANGE, size=15, bold=True)
+    for i in (2, 3):
+        s.text(330 + i * 54 + w / 2, 24, t['carry'], ORANGE, size=15, bold=True)
     return s
 
 
@@ -129,14 +128,31 @@ def balance(t, num):
     return s
 
 
-def road(t, num):
-    s = Sheet(700, 215)
-    s.road(t['road'])
+def asked(t, num):
+    s = Sheet(700, 290)
+    for i, w in enumerate(('1', '3x', '3x²', 'x³')):
+        s.rect(112 + 78 * i, 14, 58, 36, SAND, GREY, r=6)
+        s.text(141 + 78 * i, 38, w, size=18, bold=True)
+        if i:
+            s.text(102 + 78 * i, 38, '+', size=18)
+    s.text(432, 38, '=', size=18)
+    s.text(452, 38, '(1 + x)³', at='start', size=18, bold=True)
+    for r, (x, words) in enumerate(zip((1, -1, 2, 10), t['asks'], strict=True)):
+        y, colour = 92 + 54 * r, (BLUE, ORANGE)[r % 2]
+        s.rect(14, y - 25, 672, 46, colour, r=6, opacity=.1)
+        s.text(28, y + 4, f'x = {x}'.replace('-', '−'), at='start', size=17, bold=True)
+        for k, part in enumerate((1, 3, 3, 1)):
+            s.text(141 + 78 * k, y + 4, abs(part * x ** k), size=18)
+            if k:
+                s.text(102 + 78 * k, y + 4, '−' if x < 0 and k % 2 else '+', size=18)
+        s.text(432, y + 4, '=', size=18)
+        s.text(452, y + 4, (1 + x) ** 3, colour, 'start', 18, bold=True)
+        s.text(518, y + 4, words, at='start', size=15)
     return s
 
 
 def draw(lang, t, num):
-    for n, picture in enumerate((brackets, pairs, early, digits, balance, road), 1):
+    for n, picture in enumerate((brackets, pairs, early, digits, balance, asked), 1):
         picture(t, num).save(f'{n:02d}', lang, t['titles'][n - 1])
 
 
