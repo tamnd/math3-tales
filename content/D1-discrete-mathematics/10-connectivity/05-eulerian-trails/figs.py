@@ -3,15 +3,15 @@ from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
 from sums import BRIDGES, EIGHT, FIRST, OLIVER, RING, WALK, numbers, places
 
 TEXT = {
-    'en': dict(full=dict(M='Market Isle', G='Garden Isle', U='Upper Bank', L='Lower Bank'), short=dict(M='Market', G='Garden', U='Upper', L='Lower'), in_='in', out='out', left='left over',
+    'en': dict(full=dict(M='Market Isle', G='Garden Isle', U='Upper Bank', L='Lower Bank'), short=dict(M='Market', G='Garden', U='Upper', L='Lower'), bead=dict(M='Market', G='Garden', U='Upper', L='Lower'), in_='in', out='out', left='left over',
                stuck='stuck', first='the first walk', rest='what is left', ring='the ring', sewn='sewn together', start='start', end='end',
-               road=[('31 failures', 'they show no reason'), ('In and out', 'a visit uses a pair'), ('More than two odd', 'then it is impossible'), ('Exactly two odd', 'from one to the other'), ('Walk until stuck', 'the rest is even'), ('Sew it in', 'if all is in one piece')],
+               road=[('31 failures', 'one bridge always left'), ('In and out', 'a visit uses a pair'), ('More than two odd', '5, 3, 3, 3: impossible'), ('Exactly two odd', '5, 4, 4, 3: it works'), ('Walk until stuck', 'e, f, a, c, g'), ('Sew it in', 'b, h, d and then the walk')],
                titles=['The old town with the bridges a and b, c and d, e, f, g', 'Upper Bank with one pair and one bridge left over; Market Isle with two pairs and one bridge left over', 'The old town with the stones h; the numbers are Market 5, Upper 4, Lower 4, Garden 3',
                        "Oliver's way with the numbers 1 to 7; bridge e is dashed", 'Left: the way e, f, a, c, g. Right: the bridges b, d and h', 'Above: the first walk with the ring at its first place. Below: the walk with all eight bridges in one row', 'Two separate triangles, the number 2 at each corner',
                        'The old town with the numbers 1 to 8 on the bridges b, h, d, e, f, a, c, g', 'Six steps from the failures to the rule']),
-    'vi': dict(full=dict(M='Đảo Chợ', G='Đảo Vườn', U='Bờ Trên', L='Bờ Dưới'), short=dict(M='Chợ', G='Vườn', U='Bờ Trên', L='Bờ Dưới'), in_='vào', out='ra', left='thừa',
+    'vi': dict(full=dict(M='Đảo Chợ', G='Đảo Vườn', U='Bờ Trên', L='Bờ Dưới'), short=dict(M='Chợ', G='Vườn', U='Bờ Trên', L='Bờ Dưới'), bead=dict(M='Chợ', G='Vườn', U='Trên', L='Dưới'), in_='vào', out='ra', left='thừa',
                stuck='mắc kẹt', first='chuyến đi thứ nhất', rest='phần còn lại', ring='cái vòng', sewn='sau khi khâu', start='bắt đầu', end='kết thúc',
-               road=[('31 lần thất bại', 'chưa cho biết lý do'), ('Vào và ra', 'mỗi lần ghé hết một đôi'), ('Hơn hai nơi lẻ', 'thì không thể được'), ('Đúng hai nơi lẻ', 'từ nơi này đến nơi kia'), ('Đi đến khi mắc kẹt', 'phần còn lại đều chẵn'), ('Khâu vào', 'nếu bản đồ liền một mảnh')],
+               road=[('31 lần thất bại', 'lần nào cũng sót một cây'), ('Vào và ra', 'mỗi lần ghé hết một đôi'), ('Hơn hai nơi lẻ', '5, 3, 3, 3: không thể'), ('Đúng hai nơi lẻ', '5, 4, 4, 3: làm được'), ('Đi đến khi mắc kẹt', 'e, f, a, c, g'), ('Khâu vào', 'b, h, d rồi đi tiếp')],
                titles=['Khu phố cổ với các cây cầu a và b, c và d, e, f, g', 'Bờ Trên có một đôi và một cây cầu thừa; Đảo Chợ có hai đôi và một cây cầu thừa', 'Khu phố cổ với hàng đá h; các số là Chợ 5, Bờ Trên 4, Bờ Dưới 4, Vườn 3',
                        'Đường của Oliver với các số từ 1 đến 7; cây cầu e vẽ nét đứt', 'Bên trái: đường e, f, a, c, g. Bên phải: các cây cầu b, d và h', 'Bên trên: chuyến đi thứ nhất với cái vòng ở nơi đầu tiên. Bên dưới: chuyến đi qua cả tám cây cầu trên một hàng', 'Hai tam giác rời nhau, mỗi góc ghi số 2',
                        'Khu phố cổ với các số từ 1 đến 8 trên các cây cầu b, h, d, e, f, a, c, g', 'Sáu bước từ những lần thất bại đến quy tắc']),
@@ -121,15 +121,15 @@ def draw(lang, t, num):
     for (a, b), n, (lx, ly) in zip(((0, 1), (1, 2), (2, 0)), RING[1], ((62, 118), (110, 50), (160, 118)), strict=False):
         s.line(*ring[a], *ring[b], ORANGE, 5)
         s.text(lx, ly, n, bold=True)
-    bead(s, *ring[1], t['short']['U'], 32)
-    bead(s, *ring[2], t['short']['L'], 32)
+    bead(s, *ring[1], t['bead']['U'], 32)
+    bead(s, *ring[2], t['bead']['L'], 32)
     s.text(110, 26, t['ring'], bold=True)
     for i in range(len(at)):
         if i:
             s.line(xs[i - 1], 150, xs[i], 150, BLUE, 5)
             s.text((xs[i - 1] + xs[i]) / 2, 140, FIRST[1][i - 1], bold=True)
     for i, q in enumerate(at):
-        bead(s, xs[i], 150, t['short'][q], 32)
+        bead(s, xs[i], 150, t['bead'][q], 32)
     s.text(430, 108, t['first'], bold=True)
     s.arrow(350, 186, 350, 222, INK, 2.5)
     s.text(368, 210, t['sewn'], at='start', bold=True)
@@ -139,7 +139,7 @@ def draw(lang, t, num):
         s.line(xs[i - 1], 280, xs[i], 280, ORANGE if i <= 3 else BLUE, 5)
         s.text((xs[i - 1] + xs[i]) / 2, 266, WALK[1][i - 1], bold=True)
     for i, q in enumerate(at):
-        bead(s, xs[i], 280, t['short'][q], 31)
+        bead(s, xs[i], 280, t['bead'][q], 31)
     s.text(xs[0], 316, t['start'], size=15, italic=True)
     s.text(xs[8], 316, t['end'], size=15, italic=True)
     s.save('06', lang, t['titles'][5])
