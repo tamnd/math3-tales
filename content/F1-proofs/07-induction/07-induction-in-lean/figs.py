@@ -11,7 +11,7 @@ TEXT = {
                l='Somebody goes up with a ladder', l1='Does the brass bend?', r='One can rely on the lamps',
                t1='A window with bars, the clerk behind it, and Oliver with a long roll', t2='A zero in three envelopes', t3='One claim above, two slips below it', t4='A rectangle of 3 by 4 squares grows into one of 4 by 5', t5='Two bar charts of the spoons for lamps 0 to 4', t6='Boxes that carry the result'),
     'vi': dict(each='Đèn nào cũng cháy?', every='với mọi n', know='cho biết', show='cần chứng minh', match='que diêm', arm='cánh tay đồng', zero='zero', two='hai lần S(3)', new='thêm mỗi bên một cột', right='quy tắc đúng', slip='bản chép của Oliver', lamp='đèn số', sum='tổng cộng',
-               c='Tấm thẻ trong ngăn kéo', c1='hai cách làm ra một số', s='Hai mảnh giấy', s1='zero và succ, que diêm và cánh tay', y='Người thư ký nói được', y1='điều đã viết ra được suy ra đúng', p='Có người đọc lại điều đã viết', p1='Có phải là điều ta muốn nói?',
+               c='Tấm thẻ trong ngăn kéo', c1='hai cách làm ra một số', s='Hai mảnh giấy', s1='zero và succ, que diêm và cánh tay', y='Người thư ký nói được', y1='điều đã viết được suy ra đúng cách', p='Có người đọc lại điều đã viết', p1='Có phải là điều ta muốn nói?',
                l='Có người vác thang lên xem', l1='Cánh tay đồng có cong không?', r='Có thể tin vào các ngọn đèn',
                t1='Ô cửa có song sắt, người thư ký ngồi sau, Oliver cầm cuộn giấy dài', t2='Một số 0 trong ba lớp phong bì', t3='Điều cần chứng minh ở trên, hai mảnh giấy ở dưới', t4='Hình chữ nhật 3 nhân 4 ô lớn lên thành 4 nhân 5 ô', t5='Hai biểu đồ cột số thìa dầu cho các đèn từ 0 đến 4', t6='Các ô đỡ lấy kết luận'),
 }
