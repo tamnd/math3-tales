@@ -80,6 +80,15 @@ if __name__ == '__main__':
     for n in range(1, 7):
         turn = [(b - a) % 3 for k, a, b in tower(n)[0] if k == 1]
         assert len(set(turn)) == 1 and all((k == 1) == (i % 2 == 0) for i, (k, a, b) in enumerate(tower(n)[0]))
+        # The paver's rule: the smallest coin goes round 1, 2, 3, and between its moves the smaller top coin of the two other squares moves.
+        squares, small = [list(range(n, 0, -1)), [], []], 0
+        for i in range(2**n - 1):
+            a, b = (small, (small + 1) % 3) if i % 2 == 0 else sorted({0, 1, 2} - {small}, key=lambda q: squares[q][-1] if squares[q] else n + 1)
+            small = b if i % 2 == 0 else small
+            assert not squares[b] or squares[b][-1] > squares[a][-1]
+            squares[b].append(squares[a].pop())
+        assert len(squares[2 if n % 2 == 0 else 1]) == n
+    assert [[i for i, k in enumerate(order, 1) if k == c] for c in (2, 3, 4)] == [[2, 6, 10, 14], [4, 12], [8]]
     anywhere = [(a, b) for a in range(3) for b in range(3) if a != b]
     assert [shortest(n, anywhere) for n in range(1, 6)] == [1, 3, 7, 15, 31]
     # The knobs.

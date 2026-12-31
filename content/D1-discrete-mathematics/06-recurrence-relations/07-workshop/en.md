@@ -25,7 +25,7 @@ You need a round plate, a sheet of paper, a pencil and a ruler. (In the kitchen 
 
 First say how many pieces there will be with six dots. Then draw them, on a large sheet and with a sharp pencil, and count twice. Give each piece its number while you count.
 
-And then ask for a reason. Lay the ruler down for one new line and watch what it does. It cuts a piece in two where it begins. What happens each time it crosses a line that is already there? From this you can find a way to calculate the pieces from the two rows above them.
+And then ask for a reason. Lay the ruler down for one new line and watch what it does. It cuts a piece in two where it begins. What happens each time it crosses a line that is already there? From this you can find a way to calculate the pieces from the row of the lines and the row of the crossings.
 
 ### Second experiment: who has to work
 
@@ -35,7 +35,12 @@ Guess first, and write down four numbers with the sum 15. The largest coin moves
 
 ![Figure 2. The way for three coins. Under each picture stands the coin that has just moved.](figs/02-en.svg)
 
-If you lose the thread, use the paver's rule. He cannot remember where he is, and so he found one that needs no memory. Each second move belongs to the smallest coin, beginning with the first. It always goes on to the next square, from the third one back to the first, and always in the same direction. In between, one makes the only move that is possible without the smallest coin. (There is only one: compare the two other squares, and the smaller of their top coins must go to the other one.) The tower arrives on one of the two other squares. If you wanted it on the other, send the smallest coin round the other way.
+If you lose the thread, use the paver's rule. The squares have the numbers 1, 2 and 3, and the pile stands on square 1.
+
+1. The moves 1, 3, 5 and so on belong to the smallest coin. It goes from square 1 to 2, from 2 to 3, and from 3 back to 1.
+2. The moves 2, 4, 6 and so on belong to the two squares where the smallest coin does not lie. Compare their top coins. The smaller one goes to the other square. If one of the two squares is empty, the top coin of the other goes there.
+
+One has to remember only whose turn it is. Four coins arrive on square 3 in this way, and three coins on square 2. If you want them on the other square, send the smallest coin round the other way.
 
 Here is a second question for those who have finished. Which coin moves in move 12? Try to say it without playing again.
 
@@ -50,7 +55,7 @@ Since then the painter has become fond of the rule and has made rows of his own,
 ::: {.play #painted-boards}
 ![Figure 3. Board B, with a cloth over the last three places. The amounts are b = 1 and c = 0, and the sum does not fit yet.](figs/03-en.svg)
 
-On paper: the four boards begin with 5, 7 (board A), with 4, 2 (board B), with 3, 3 (board C) and with 1, 3 (board D). The first two places say $2b-c$ and $4b+c$. If you add them, $c$ drops out, and $6b$ is left. So divide the sum of the two numbers by 6, and you have $b$. Then find $c$ from the first place. Calculate the places 3, 4 and 5 of your mixture, and compare them with the whole boards at the end of the puzzles.
+On paper: the four boards begin with 5, 7 (board A), with 4, 2 (board B), with 3, 3 (board C) and with 1, 3 (board D). The first two places say $2b-c$ and $4b+c$. If you add them, $c$ drops out, and $6b$ is left. So divide the sum of the two numbers by 6, and you have $b$. Then find $c$ from the first place. On board A the sum is $5+7=12$, so $b=2$, and $2\cdot2-c=5$ gives $c=-1$. Calculate the places 3, 4 and 5 of your mixture, and compare them with the whole boards at the end of the puzzles.
 :::
 
 ## Puzzles
@@ -74,15 +79,15 @@ On paper: the four boards begin with 5, 7 (board A), with 4, 2 (board B), with 3
 3. With $a_n=2a_{n-1}+1$ there comes 15. But $n^2-n+1$ is 1, 3, 7, 13, and $a_n=2a_{n-1}+a_{n-2}$ gives 1, 3, 7, 17. There are many more. Three numbers alone do not fix a rule.
 4. The numbers at the places 2, 5 and 8 are even. Odd plus even is odd, even plus odd is odd, and odd plus odd is even. So the pattern odd, even, odd repeats after three places for ever. As $100=3\cdot33+1$, place 100 is like place 1, and the number is odd. In 6.5 it ended with a 1.
 5. For the last stone there are two short ones or three long ones, so $a_n=2a_{n-1}+3a_{n-2}$ with $a_1=2$ and $a_2=2\cdot2+3=7$. The equation $r^2=2r+3$ has the roots 3 and $-1$. From $3b-c=2$ and $9b+c=7$ come $b=\frac34$ and $c=\frac14$. So $a_n=\frac14\bigl(3^{n+1}+(-1)^n\bigr)$, which is 2, 7, 20, 61.
-6. The largest disc must go to the middle and then to the right. Before its first move the smaller tower must be on the right, between the two moves it must go back to the left, and at the end to the right again. So $a_n=3a_{n-1}+2$ with $a_1=2$. The row $-1$ never changes, and $a_n=3^n-1$, which is 2, 8, 26, 80. As in 6.1, no way is shorter, because the smaller discs have to make each of these three journeys.
+6. The largest disc must go to the middle and then to the right. For its first move the middle must be empty, so the smaller tower has to go to the right. For its second move the right post must be empty, so the smaller tower has to go back to the left. At the end it goes to the right again. So $a_n=3a_{n-1}+2$ with $a_1=2$. The row $-1$ never changes, and $a_n=3^n-1$, which is 2, 8, 26, 80. As in 6.1, no way is shorter, because the smaller discs have to make each of these three journeys.
 7. Next come $6\cdot0-9\cdot3=-27$ and $6\cdot(-27)-9\cdot0=-162$. The equation $(r-3)^2=0$ has the double root 3, so $a_n=(b+c\,n)\,3^n$. The first two numbers give $b+c=1$ and $b+2c=0$, so $b=2$ and $c=-1$. The formula is $a_n=(2-n)\,3^n$. After the second place the customer is in debt for ever.
 8. Write each number as a power of 2. If one multiplies, the exponents are added, so they are 1, 1, 2, 3, 5, 8, 13, 21. At place 8 stands $2^{21}=2\,097\,152$.
 
-*The plate.* With six dots there are 31 pieces and not 32. A new line adds one piece, and one more for each line that it crosses. At the beginning there is one piece, so the number is 1 plus the lines plus the crossings. Six dots have 15 lines. Any four dots give exactly one crossing, and four out of six can be chosen in 15 ways. So it is $1+15+15=31$. (If six dots stand at equal distances, three lines meet in the middle, and one counts only 30.) The doubling had no reason behind it. The painter turned the 2 on his cart into a 1.
+*The plate.* With six dots there are 31 pieces and not 32. A new line adds one piece, and one more for each line that it crosses. At the beginning there is one piece, so the number is 1 plus the lines plus the crossings. Six dots have 15 lines. At a crossing two lines meet, and they have four ends, so each crossing belongs to four dots. And of the lines between four dots only two cross, those that join opposite dots. So there are as many crossings as choices of four dots. To choose four of the six is to leave out two, and there are 15 pairs, as many as lines. So it is $1+15+15=31$. (If six dots stand at equal distances, three lines meet in the middle, and one counts only 30.) Nobody had ever had a reason for the doubling. The painter turned the 2 on his cart into a 1.
 
-*The coins.* From the largest to the smallest they move 1, 2, 4 and 8 times. Each time a coin moves, the next smaller one must first get off it and afterwards get on again. So each coin moves twice as often as the one below it, and $1+2+4+8=15$. The coin of move 12 is the second largest. For the smallest coin moves in 1, 3, 5, the next one in 2, 6, 10, 14, the next one in 4 and 12, and the largest in 8.
+*The coins.* From the largest to the smallest they move 1, 2, 4 and 8 times. Each time a coin moves, the pile of all smaller ones must first go away as a whole and afterwards come back on it. These are two journeys, and in each of them the largest coin of that pile moves once. So each coin moves twice as often as the next larger one, and $1+2+4+8=15$. The coin of move 12 is the second largest. For the smallest coin makes the moves 1, 3, 5 up to 15. Forget it, and the three others are a tower that makes its own moves in 2, 4, 6, 8, 10, 12, 14. There the smallest one again has each second move from the first on: 2, 6, 10, 14. What remains is 4, 8, 12, and again the first and the third belong to the smaller coin. The largest has 8.
 
-*The boards.* The amounts are $2,-1$ for A, $1,-2$ for B, $1,-1$ for C, and $\frac23,\frac13$ for D. The whole boards are A: 5, 7, 17, 31, 65. B: 4, 2, 10, 14, 34. C: 3, 3, 9, 15, 35. D: 1, 3, 5, 11, 21, the coloured paths from 6.2. On A, B and D the mixture fits at all three hidden places. It must, because two numbers and the rule fix all the others. On C the mixture gives 33 at place 5, and so does the rule, $15+2\cdot9=33$. The painter had written 35.
+*The boards.* The amounts are $2,-1$ for A, $1,-2$ for B, $1,-1$ for C, and $\frac23,\frac13$ for D. The whole boards are A: 5, 7, 17, 31, 65. B: 4, 2, 10, 14, 34. C: 3, 3, 9, 15, 35. D: 1, 3, 5, 11, 21, the coloured paths from 6.2. On A, B and D the mixture fits at all three hidden places. It must, because two numbers and this rule fix all the others. On C the mixture gives 33 at place 5, and so does the rule, $15+2\cdot9=33$. The painter had written 35.
 :::
 
 ## The notebook of the chapter
@@ -93,7 +98,7 @@ Late in the evening Alice wrote the whole chapter on one page. The sister held t
 |---|---|---|---|---|
 | The last stone | $p_n=p_{n-1}+p_{n-2}$ | What stands at the end? | A rule for each number from earlier ones | It needs initial values |
 | Two colours | $a_n=a_{n-1}+2a_{n-2}$ | Which powers keep the rule? | A mixture of $2^n$ and $(-1)^n$ | One amount for each initial value |
-| All paths | $s_n=4s_{n-1}-4s_{n-2}$ | What if there is one root only? | The second row is $n\,2^n$ | Multiply by $n$, not by a number |
+| All paths | $s_n=4s_{n-1}-4s_{n-2}$ | What if there is one root only? | The second row is $n\,2^n$ | Multiply by $n$. A fixed number does not help |
 | The foreman | $a_n=2a_{n-1}+1$ | Which row fits the extra? | One such row and all plain rows | The first day comes last |
 | The root of 5 | $x^2=x+1$ | Why are they whole numbers? | $F_n=(\varphi^n-\psi^n):\sqrt5$ | For exact counting, cut in the middle |
 | The book | $a_{n+1}=a_n^2$ | What else can one count? | A new name that only doubles | It does not always exist |
@@ -104,9 +109,9 @@ Under the table she wrote what the plate had taught them. If one has a rule and 
 **What the Plate Said**
 
 | The first five numbers doubled well,
-|     And all of us agreed.
-| The sixth came by and broke the spell
-|     With one piece less than we'd need.
+|     And we said thirty-two.
+| The sixth came by and broke the spell.
+|     We counted: one too few.
 
 | So ask how each last stone can lie,
 |     What each new line will cut.
@@ -114,9 +119,9 @@ Under the table she wrote what the plate had taught them. If one has a rule and 
 |     With guesses, doors stay shut.
 
 | But if you know what makes it grow
-|     From those that went before,
-| Then two of them are all the row,
-|     And you need ask no more.
+|     From numbers gone before,
+| Then two may give you all the row,
+|     A hundred terms and more.
 :::
 
 The sister washed the plate, although nobody had eaten from it, and took it home.
