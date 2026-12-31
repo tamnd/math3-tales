@@ -38,9 +38,8 @@ if __name__ == '__main__':
     # the ribbons: 5 cm, then half of it, and so on. What is missing from ten is always the last ribbon
     for k in range(1, 40):
         assert 10 - sum(F(5, 2 ** i) for i in range(k)) == F(5, 2 ** (k - 1))
-    # a bare place in the second bed: the nearest long blade
-    bare = sqrt(2) / 2
-    assert min(LONG, key=lambda x: abs(x - bare)) == F(5, 7) and .007 < 5 / 7 - bare < .0072 and round(bare, 4) == .7071
+    # the narrow strip of the example: a blade at 0.714, and the diagonal of a tile of a tenth of a millimetre further on
+    assert .7135 < .714 < .714 + sqrt(2) / 10000 < .716 and round(sqrt(2) / 10000, 5) == .00014
     # the questions
     assert sum(F(k, 10) * F(1, 10) for k in range(1, 11)) == F('0.55')
     assert all(sum(F(k, n) * F(1, n) for k in range(1, n + 1)) == F(n + 1, 2 * n) > F(1, 2) for n in range(1, 60))

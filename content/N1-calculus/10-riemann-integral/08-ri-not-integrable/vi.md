@@ -5,15 +5,15 @@ quote: "Luống này bé thôi. Vậy mà tôi chưa lần nào nhổ cỏ cho x
 by: "Giáo sư Abel, tay cầm bình tưới"
 ---
 
-Chỗ cuối cùng trong danh sách dài một mét và sâu một mét. Ở đó có hàng rào, có cái cổng cao bằng hộp giày, có một bình tưới, và chủ đất là Giáo sư Abel. "Luống cỏ thử của tôi đấy," ông nói, rồi nhờ mọi người xắn tay áo lên trước khi cúi xuống xem.
+Chỗ cuối cùng trong danh sách của Sở Đường Bộ dài một mét và sâu một mét. Ở đó có hàng rào, có cái cổng cao bằng hộp giày, có một bình tưới. Chủ đất là giáo sư Abel. Chính ông đã ghi nó vào danh sách, vì muốn biết nó đáng giá bao nhiêu. "Luống cỏ thử của tôi đấy," ông nói, rồi nhờ mọi người xắn tay áo lên trước khi cúi xuống xem.
 
-Đứng ngoài đường thì thấy cả luống xanh rì. Lại gần mới thấy cỏ ở đây mọc có thứ tự. Chỗ nào cách cổng một phân số của mét, như $\frac12$, $\frac13$, $\frac23$ hay $\frac14$, và cả ở $0$ với ở $1$, thì có một ngọn cỏ dài một mét nằm từ mép đường vào tới hàng rào phía sau. Mọi chỗ khác là đất trống. Không cửa hàng nào bán thứ cỏ ấy, vì nó có chiều dài mà không có bề rộng. Vậy đây là một luống cỏ để nghĩ, và muốn nhổ cỏ thì cũng chỉ nhổ được trong đầu.
+Cỏ ở luống này mọc theo một quy tắc. Chỗ nào có khoảng cách tới cổng, tính bằng mét, là một phân số, như $\frac12$, $\frac13$, $\frac23$ hay $\frac14$, và cả ở $0$ với ở $1$, thì có một ngọn cỏ dài một mét nằm từ mép đường vào tới hàng rào phía sau. Mọi chỗ khác là đất trống. Không cửa hàng nào bán thứ cỏ ấy, vì nó có chiều dài mà không có bề rộng. Một luống cỏ như vậy chỉ có thể nghĩ ra trong đầu.
 
-Chiều sâu của phần xanh vì thế bằng $1$ ở mỗi phân số và bằng $0$ ở mọi chỗ còn lại. Quy tắc này gọi là **hàm số Dirichlet**. Dọc con sông của chúng ta, đây là mảnh đất đầu tiên không có tích phân.
+Chiều sâu của phần xanh vì thế bằng $1$ ở mỗi phân số và bằng $0$ ở mọi chỗ còn lại. Quy tắc này gọi là **hàm số Dirichlet**. Bãi lầy cũng không có tích phân, nhưng ở đó chiều sâu lớn vô hạn. Luống này chỉ sâu một mét, nên đây là mảnh đất bị chặn đầu tiên không có tích phân, và truyện này cho thấy vì sao.
 
-![Hình 1. Luống cỏ. Ở đây chỉ vẽ những phân số có mẫu số không quá 16. Thật ra phân số nào cũng có một ngọn cỏ.](figs/01-vi.svg)
+![Hình 1. Luống cỏ. Ở đây chỉ vẽ những phân số có mẫu số không quá 16. Thật ra phân số nào cũng có một ngọn cỏ, cả ở những chỗ trống gần 0 và gần 1.](figs/01-vi.svg)
 
-Trước hết là chuyện hai cái tổng. Cả hai bạn đều chia mét đất thành mười dải. Alice đặt đệm ở cọc đầu của mỗi dải, tức là ở $0$; $0{,}1$; $0{,}2$ và cứ thế. Đó đều là phân số, nên lần nào cô cũng đo được một mét. Còn Oliver không thích ngồi lên cọc. Từ mỗi cọc cậu nhích thêm một đoạn bằng đường chéo của viên gạch nhỏ có cạnh một xentimét. Đường chéo ấy dài $\sqrt2$ xentimét, khoảng $1{,}414$, mà $\sqrt2$ thì không phải phân số. Thế nên chỗ cậu ngồi cũng không phải phân số. Vì nếu cọc cộng đường chéo là một phân số thì ta trừ lại cái cọc, và riêng đường chéo cũng phải là phân số. Vậy là cả mười lần Oliver đều ngồi trên đất trống.
+Trước hết là chuyện hai cái tổng. Cả hai đều đã chia mét đất thành mười dải. Alice đặt đệm ở cọc đầu của mỗi dải, tức là ở $0$; $0{,}1$; $0{,}2$ và cứ thế. Đó đều là phân số, nên lần nào cô cũng đo được một mét. Còn Oliver không thích ngồi lên cọc. Từ mỗi cọc cậu nhích thêm một đoạn bằng đường chéo của viên gạch nhỏ có cạnh một xentimét. Đường chéo ấy dài $\sqrt2$ xentimét, khoảng $1{,}414$, mà từ Chương 1 ta đã biết $\sqrt2$ không phải phân số. Vậy đường chéo ấy, tính bằng mét, không phải phân số, và chỗ cậu ngồi cũng không phải phân số. Vì nếu cọc cộng đường chéo là một phân số thì ta trừ lại cái cọc, và riêng đường chéo cũng phải là phân số. Vậy là cả mười lần Oliver đều ngồi trên đất trống.
 
 | Số dải bằng nhau | Alice ngồi ở | Tổng của cô | Oliver ngồi ở | Tổng của cậu |
 |---:|---|---:|---|---:|
@@ -27,15 +27,17 @@ Trước hết là chuyện hai cái tổng. Cả hai bạn đều chia mét đ�
 
 "Thế thì phải cắm cọc dày hơn," bà Rood nói. Từ đầu tới giờ, ở mảnh đất nào cách ấy cũng có ích.
 
-Nhưng ta hãy lấy một dải bất kỳ, hẹp đến đâu cũng được. Trong nó có phân số. Nếu dải rộng hơn hai phần nghìn mét thì ít nhất hai vạch phần nghìn rơi vào đó, vì các vạch ấy chỉ cách nhau một phần nghìn. Nếu dải hẹp hơn thì ta lấy vạch phần triệu, hay vạch nào dày hơn nữa. Và trong nó có chỗ trống. Từ phân số bên trái trong hai phân số ấy, ta đi thêm một đường chéo của viên gạch, và viên gạch có thể nhỏ đến mức ta vẫn còn ở trong dải.
+Ta thử lấy một dải hẹp, chẳng hạn từ $0{,}7135$ đến $0{,}7160$. Dải ấy có phân số $0{,}714$, nên có một ngọn cỏ. Bây giờ từ $0{,}714$ ta đi thêm một đường chéo của viên gạch có cạnh một phần mười milimét. Đoạn ấy dài khoảng $0{,}00014$ mét, nên ta vẫn còn ở trong dải, và đang đứng trên đất trống.
 
-Vậy với hàng cọc nào thì dải nào cũng có một chỗ sâu $0$ và một chỗ sâu $1$. Ván của Alice không được sâu hơn chỗ nông nhất, nên nó chẳng có chút diện tích nào. Vải của bà Rood phải với tới chỗ sâu nhất, nên nó trải đến tận hàng rào phía sau. Với mọi hàng cọc,
+Dải nào cũng làm được như thế. Dải hẹp hơn thì ta lấy một phân số có nhiều chữ số sau dấu phẩy hơn, rồi lấy viên gạch nhỏ hơn.
+
+Vậy với hàng cọc nào thì dải nào cũng có một chỗ sâu $0$ và một chỗ sâu $1$. Như thế cũng có nghĩa là chiều sâu nhảy ở mọi chỗ của luống, vì sát bên chỗ nào, gần đến đâu cũng được, cũng có cả cỏ lẫn đất trống. Ván của Alice không được sâu hơn chỗ nông nhất, nên nó chẳng có chút diện tích nào. Vải của bà Rood phải với tới chỗ sâu nhất, nên nó trải đến tận hàng rào phía sau. Với mọi hàng cọc,
 
 $$\text{ván}=0,\qquad\text{vải}=1.$$
 
-![Hình 3. Một dải hẹp nhìn qua kính lúp, rồi một dải hẹp hơn nằm trong đó nhìn qua kính mạnh hơn. Lần nào cũng thấy cả cỏ lẫn đất trống.](figs/03-vi.svg)
+![Hình 3. Một dải hẹp nhìn qua kính lúp, rồi một dải hẹp hơn nằm trong đó nhìn qua kính mạnh hơn. Lần nào cũng thấy cả cỏ lẫn đất trống. Hình không vẽ hết mọi ngọn, những chỗ trông trống cũng có cỏ.](figs/03-vi.svg)
 
-Bạn hãy nhớ lại cuộc cược. Có người nói ra một độ chênh, và phải tìm được hàng cọc mà vải hơn ván ít hơn chừng ấy. Ở đây người ta chỉ cần nói nửa mét vuông là thắng, vì cắm cọc kiểu gì thì phần còn ngờ cũng là cả một mét vuông. Vậy luống cỏ này **không khả tích**. Người của Sở Đường Bộ đã mang sẵn tờ khai. Đo từ trong thì luống cỏ không đáng xu nào, đo từ ngoài thì đáng ba xu, mà tờ khai không có dòng nào dành cho chuyện ấy.
+Bạn hãy nhớ lại cuộc cược. Có người đưa ra một độ chênh, và phải tìm được hàng cọc mà vải nhiều hơn ván chưa tới chừng ấy. Ở đây người ta chỉ cần đưa ra nửa mét vuông là thắng, vì cắm cọc kiểu gì thì phần còn ngờ cũng là cả một mét vuông. Vậy luống cỏ này **không khả tích**. Người của Sở Đường Bộ đã mang sẵn tờ khai. Đo từ trong thì luống cỏ không đáng xu nào, đo từ ngoài thì đáng ba xu, mà tờ khai không có dòng nào dành cho chuyện ấy.
 
 ## Từng ngọn một
 
@@ -49,15 +51,15 @@ Giả sử ta ghé qua khi ông vừa trồng xong ngọn thứ năm. Lúc ấy 
 |---|---:|---:|---:|---:|
 | Tích phân | 0 | 0 | 0 | không có |
 
-Trên đường đi, luống cỏ nào cũng đo được, và lần nào cũng ra một kết quả. Luống cỏ hiện ra ở giới hạn thì không đo được. Vậy giới hạn của những hàm số có tích phân chưa chắc đã có tích phân.
+Trên đường đi, luống cỏ nào cũng đo được, và lần nào cũng ra một kết quả. Đến giới hạn thì luống cỏ lại không đo được. Vậy giới hạn của những hàm số có tích phân chưa chắc đã có tích phân.
 
-![Hình 4. Luống cỏ sau 5, 12 và 40 ngọn, rồi sau khi trồng đủ. Ba lần đầu tích phân bằng 0, lần cuối thì không có. Luống cuối không vẽ ra được, màu xanh ở đây chỉ để thay cho nó.](figs/04-vi.svg)
+![Hình 4. Luống cỏ sau 5, 12 và 40 ngọn, rồi sau khi trồng đủ. Ba lần đầu tích phân bằng 0, lần cuối thì không có. Luống cuối không vẽ ra được. Ô vuông xanh có vài vạch ở đây chỉ để thay cho nó.](figs/04-vi.svg)
 
 ## Những ngọn cỏ ngắn hơn
 
-Hay là tại có quá nhiều chỗ nhảy? Ở mỗi phân số chiều sâu nhảy lên một mét rồi lại rơi xuống, mà phân số thì vô hạn. Giáo sư còn một luống thứ hai, và luống ấy cho thấy không phải vậy. Ở đó mẫu số càng lớn thì ngọn cỏ càng ngắn. Ở $\frac12$ ngọn cỏ dài nửa mét, ở $\frac13$ và $\frac23$ dài một phần ba, ở $\frac57$ dài một phần bảy. Ở $0$ và ở $1$ nó dài một mét. Phân số phải rút gọn trước, nên $\frac24$ được tính là $\frac12$. Đó là **hàm số Thomae**. Ở đây chiều sâu cũng nhảy tại mọi phân số, vì ngọn cỏ nào cũng có chiều dài, mà sát bên nó, gần đến đâu cũng được, lại có đất trống.
+Ở luống thứ nhất chiều sâu nhảy khắp nơi. Có phải cứ vô hạn chỗ nhảy là mất tích phân không? Giáo sư còn một luống thứ hai, và luống ấy cho thấy không phải vậy. Ở đó mẫu số càng lớn thì ngọn cỏ càng ngắn. Ở $\frac12$ ngọn cỏ dài nửa mét, ở $\frac13$ và $\frac23$ dài một phần ba, ở $\frac57$ dài một phần bảy. Ở $0$ và ở $1$ nó dài một mét. Phân số phải rút gọn trước, nên $\frac24$ được tính là $\frac12$. Đó là **hàm số Thomae**. Ở đây chiều sâu cũng nhảy tại mọi phân số, vì ngọn cỏ nào cũng có chiều dài, mà sát bên nó, gần đến đâu cũng được, lại có đất trống.
 
-Vậy mà với luống này lại thắng cược được. Ván vẫn bằng $0$ như trước. Giả sử có người nói một phần năm mét vuông. Có bao nhiêu ngọn cỏ dài hơn mười xentimét? Chỉ những ngọn có mẫu số từ $1$ đến $9$, tất cả là $29$ ngọn. Alice cắm cho mỗi ngọn một dải riêng, rộng ba milimét. Cộng hết các dải ấy lại, bề rộng nhiều nhất là $87$ milimét, và vải ở đó sâu nhiều nhất một mét. Trong phần còn lại của luống, không ngọn nào dài quá mười xentimét. Vậy vải có nhiều nhất
+Vậy mà với luống này lại thắng cược được. Ván vẫn bằng $0$ như trước. Giả sử có người đưa ra độ chênh một phần năm mét vuông. Có bao nhiêu ngọn cỏ dài hơn mười xentimét? Chỉ những ngọn có mẫu số từ $1$ đến $9$, tất cả là $29$ ngọn. Alice cắm cho mỗi ngọn một dải riêng, rộng ba milimét. Cộng hết các dải ấy lại, bề rộng nhiều nhất là $87$ milimét, và vải ở đó sâu nhiều nhất một mét. Trong phần còn lại của luống, không ngọn nào dài quá mười xentimét. Vậy vải có nhiều nhất
 
 $$0{,}087\cdot1+1\cdot0{,}1=0{,}187$$
 
@@ -65,7 +67,7 @@ mét vuông, tức là chưa tới một phần năm.
 
 ![Hình 5. Luống thứ hai. Chỉ có 29 ngọn dài hơn mười xentimét. Mỗi ngọn có một dải hẹp, ở đây vẽ rộng hơn ba milimét, còn mọi chỗ khác chỉ cần một tấm vải thấp.](figs/05-vi.svg)
 
-Ai nói số nhỏ hơn thì cô kẻ một vạch thấp hơn mười xentimét. Kẻ ở đâu thì phía trên vạch cũng chỉ có hữu hạn ngọn cỏ, và hữu hạn dải thì muốn hẹp bao nhiêu cũng làm được. Vậy luống thứ hai có tích phân, và tích phân bằng $0$.
+Ai đưa ra số nhỏ hơn thì cô kẻ một vạch thấp hơn mười xentimét. Kẻ ở đâu thì phía trên vạch cũng chỉ có hữu hạn ngọn cỏ, và hữu hạn dải thì muốn hẹp bao nhiêu cũng làm được. Vậy luống thứ hai có tích phân, và tích phân bằng $0$.
 
 ## Ruy băng
 
@@ -73,33 +75,30 @@ Hai luống khác nhau ở đâu? Cỏ của chúng nằm ở đúng những ch�
 
 Ta lấy danh sách của giáo sư và một cái kéo. Ngọn cỏ thứ nhất được một mẩu ruy băng rộng năm xentimét, đặt đè lên chỗ của nó trên mép đường. Ngọn thứ hai được mẩu rộng hai xentimét rưỡi, ngọn thứ ba được một nửa của mẩu ấy, và cứ thế. Phần còn thiếu để đủ mười xentimét lúc nào cũng bằng đúng mẩu vừa cắt, nên tất cả cộng lại không bao giờ quá mười. Và không phân số nào bị bỏ sót, vì phân số nào cũng đến lượt trong danh sách. Nếu bắt đầu bằng nửa xentimét thì cả thảy chỉ cần một xentimét ruy băng là phủ hết các phân số.
 
-Một tập hợp những chỗ phủ được như thế, bằng một danh sách các mẩu ruy băng mà tổng bề rộng nhỏ tùy ý, gọi là tập **có độ đo không**. Các phân số nằm chen nhau đến mức không dải nào tránh được chúng, vậy mà chúng có độ đo không. Với cả một mét đất thì không làm thế được: các mẩu ruy băng phủ kín nó phải rộng tổng cộng ít nhất một mét. Nghe thì tự nhiên, nhưng khi có vô hạn mẩu ruy băng thì điều ấy phải chứng minh, và ở đây ta tạm tin.
+Một tập hợp những chỗ phủ được như thế, bằng một danh sách các mẩu ruy băng mà tổng bề rộng nhỏ tùy ý, gọi là tập **có độ đo 0**. Các phân số nằm chen nhau đến mức không dải nào tránh được chúng, vậy mà chúng có độ đo 0. Với cả một mét đất thì không làm thế được: các mẩu ruy băng phủ kín nó phải rộng tổng cộng ít nhất một mét. Nghe thì tự nhiên, nhưng khi có vô hạn mẩu ruy băng thì điều ấy phải chứng minh, và ở đây ta tạm tin.
 
 ![Hình 6. Ruy băng cho những ngọn cỏ đầu danh sách, mẩu sau rộng bằng nửa mẩu trước. Xếp liền nhau, chúng không bao giờ quá mười xentimét.](figs/06-vi.svg)
 
-Bây giờ ta hỏi ở mỗi luống, chiều sâu nhảy ở đâu. Ở luống thứ hai nó nhảy tại các ngọn cỏ. Tại một chỗ trống thì không. Lấy chỗ $\frac{\sqrt2}2$, khoảng $0{,}7071$. Ngọn cỏ dài hơn mười xentimét ở gần nhất nằm tại $\frac57$, cách đó hơn bảy milimét. Vậy trong vòng bảy milimét không có gì dài quá mười xentimét. Đổi mười xentimét thành một xentimét hay một milimét thì cũng tìm được một khoảng cách như thế, vì chỉ có hữu hạn ngọn cỏ dài hơn. Còn ở luống thứ nhất, sát mỗi chỗ trống, gần đến đâu cũng được, đều có những ngọn dài đủ một mét. Ở đó chiều sâu nhảy khắp nơi.
+Bây giờ ta hỏi ở mỗi luống, chiều sâu nhảy ở đâu. Ở luống thứ nhất nó nhảy khắp nơi. Ở luống thứ hai nó nhảy tại các ngọn cỏ, còn tại một chỗ trống thì không. Chỉ có $29$ ngọn dài hơn mười xentimét, nên trong số đó có một ngọn gần chỗ trống ấy nhất. Gần hơn nữa thì ngọn nào cũng ngắn hơn. Với những ngọn dài hơn một xentimét, hay dài hơn một milimét, cũng vậy. Thế nên càng sát chỗ trống, cỏ càng ngắn, ngắn bao nhiêu cũng được, và ở đó không có chỗ nhảy.
 
-Chính điều này quyết định. Henri Lebesgue đã chứng minh: **một mảnh đất bị chặn có tích phân khi và chỉ khi tập hợp những chỗ chiều sâu bị nhảy có độ đo không.** Muốn chứng minh thì cần nhiều hơn những gì chương này có, nên đây là điều thứ hai mà ta tạm tin.
+Chính điều này quyết định. Henri Lebesgue đã chứng minh: **một mảnh đất bị chặn có tích phân khi và chỉ khi tập hợp những chỗ chiều sâu bị nhảy có độ đo 0.** Muốn chứng minh thì cần nhiều hơn những gì chương này có, nên đây là điều thứ hai mà ta tạm tin.
 
-| Mảnh đất | Chiều sâu nhảy ở đâu | Độ đo không? | Tích phân? |
+| Mảnh đất | Chiều sâu nhảy ở đâu | Độ đo 0? | Tích phân? |
 |---|---|---|---|
-| Cánh đồng bên sông | không đâu cả | đúng | có |
-| Bờ đất chỉ đi lên, có bậc | ở một danh sách các chỗ | đúng | có |
-| Luống có những ngọn ngắn | ở mỗi phân số | đúng | có |
-| Luống có những ngọn dài đủ | khắp nơi | không | không |
-
-Ở dòng thứ hai, các bậc xếp được thành danh sách vì cả bờ đất chỉ cao lên hữu hạn. Chỉ có hữu hạn bậc cao hơn một mét, chỉ có hữu hạn bậc cao hơn một xentimét, và cứ thế. Mà cái gì xếp được thành danh sách thì phủ được bằng ruy băng.
+| Cánh đồng bên sông | không đâu cả | phải | có |
+| Luống có những ngọn ngắn | ở mỗi phân số | phải | có |
+| Luống có những ngọn dài đủ | khắp nơi | không phải | không |
 
 ::: {.verse}
 **Luống cỏ thử**
 
 | Nửa đường một ngọn cỏ non,
-| phần ba hai ngọn, đếm còn rất xa.
-| Sát nhau mấy cũng chen ra
-| giữa hai ngọn ấy lại là ngọn xanh.
+| phần ba hai ngọn, đếm còn rất lâu.
+| Dẫu cho hai ngọn sát nhau,
+| giữa hai ngọn ấy vẫn màu cỏ xanh.
 |
-| Cậu ngồi đất trống tay không,
-| cô ngồi ngọn cỏ, đo xong đủ đầy.
+| Cậu ngồi, đất trống vắng tanh,
+| cô ngồi, cả luống lại thành cỏ đầy.
 | Dải kia dẫu mỏng như dây,
 | cũng còn ngọn cỏ, cũng bày đất trơ.
 :::
@@ -118,9 +117,9 @@ Người của Sở Đường Bộ ghi "không bán" bên cạnh chỗ cuối c�
 >
 > Vậy $D$ không khả tích trên $[a;b]$.
 >
-> **Độ đo không.** Tập hợp $A$ các số thực có độ đo không nếu với mỗi $\varepsilon>0$ có một danh sách hữu hạn hoặc vô hạn các khoảng mở phủ $A$ mà tổng độ dài nhỏ hơn $\varepsilon$.
+> **Độ đo 0.** Tập hợp $A$ các số thực có độ đo 0 nếu với mỗi $\varepsilon>0$ có một danh sách hữu hạn hoặc vô hạn các khoảng mở phủ $A$ mà tổng độ dài nhỏ hơn $\varepsilon$.
 >
-> **Tiêu chuẩn Lebesgue** (không chứng minh). Một hàm số bị chặn trên $[a;b]$ khả tích khi và chỉ khi tập hợp các điểm gián đoạn của nó có độ đo không.
+> **Tiêu chuẩn Lebesgue** (không chứng minh). Một hàm số bị chặn trên $[a;b]$ khả tích khi và chỉ khi tập hợp các điểm gián đoạn của nó có độ đo 0.
 
 Cách đọc các ký hiệu: số hữu tỉ là các phân số, số vô tỉ là mọi số còn lại. $L$ và $U$ là ván và vải. Các khoảng là những mẩu ruy băng, $\varepsilon$ là lượng ruy băng được phép dùng. Với một danh sách $a_1,a_2,a_3,\dots$, ta cho $a_n$ một khoảng dài $\frac{\varepsilon}{2^{n+1}}$. Khi ấy tổng nhiều nhất là $\frac\varepsilon2$.
 
@@ -139,7 +138,7 @@ lớn bao nhiêu cũng được. Không tấm vải nào đủ sâu, nên không
 | Hàm số Dirichlet | Dải nào cũng có cả cỏ lẫn đất trống | Biết rằng hàm số bị chặn chưa chắc có tích phân |
 | Giới hạn có thể làm mất tích phân | Từng ngọn một, rồi tất cả | Không đổi chỗ giới hạn và tích phân khi chưa có lý do |
 | Hàm số Thomae | 29 ngọn dài trong những dải hẹp | Vô hạn chỗ nhảy vẫn có thể vô hại |
-| Độ đo không | Ruy băng, mẩu sau bằng nửa mẩu trước | Đo xem một tập hợp chiếm bao nhiêu chỗ |
+| Độ đo 0 | Ruy băng, mẩu sau bằng nửa mẩu trước | Đo xem một tập hợp chiếm bao nhiêu chỗ |
 | Tiêu chuẩn Lebesgue | Hỏi xem chiều sâu nhảy ở đâu | Không cắm cọc cũng biết có tích phân hay không |
 
 ## Thử nghĩ xem
@@ -149,11 +148,11 @@ lớn bao nhiêu cũng được. Không tấm vải nào đủ sâu, nên không
 3. Tại các chỗ $1,\frac12,\frac13,\frac14,\dots$ có ngọn cỏ dài một mét, còn mọi chỗ khác từ $0$ đến $1$ thì trống. Luống này có tích phân không?
 
 ::: {.answers}
-**Lời giải.** 1. Ván bằng $0$. Vải bằng $\frac1{10}\left(\frac1{10}+\frac2{10}+\dots+\frac{10}{10}\right)=0{,}55$. Với $n$ dải bằng nhau, vải bằng $\frac{n+1}{2n}$. Hàng cọc nào thì vải cũng phủ cả tam giác nằm dưới đường $y=x$, nên vải ít nhất bằng $\frac12$, và không thắng cược được. 2. Một mẩu từ $-1$ đến $51$ milimét phủ chỗ $\frac1{20}$ mét và mọi chỗ sau nó. Với $19$ chỗ còn lại, lấy những mẩu rộng hai milimét. Cộng lại là $52+38=90$ milimét. 3. Có. Chiều sâu nhảy tại các chỗ ấy và tại $0$. Thêm một mẩu ruy băng cho $0$ là đủ, nên đây là tập có độ đo không. Ván bằng $0$, vậy tích phân bằng $0$.
+**Lời giải.** 1. Ván bằng $0$. Vải bằng $\frac1{10}\left(\frac1{10}+\frac2{10}+\dots+\frac{10}{10}\right)=0{,}55$. Với $n$ dải bằng nhau, vải bằng $\frac{n+1}{2n}$. Hàng cọc nào thì vải cũng phủ cả tam giác nằm dưới đường $y=x$, nên vải ít nhất bằng $\frac12$, và không thắng cược được. 2. Một mẩu từ $-1$ đến $51$ milimét phủ chỗ $\frac1{20}$ mét và mọi chỗ sau nó. Với $19$ chỗ còn lại, lấy những mẩu rộng hai milimét. Cộng lại là $52+38=90$ milimét. 3. Có. Chiều sâu nhảy tại các chỗ ấy và tại $0$. Thêm một mẩu ruy băng cho $0$ là đủ, nên đây là tập có độ đo 0. Ván bằng $0$, vậy tích phân bằng $0$.
 :::
 
 ## Ghi chú lịch sử
 
-**Một thầy giáo ở Nancy.** Năm 1837 Peter Lejeune Dirichlet viết ra thế nào là một hàm số. Ông cho ví dụ một hàm số trên đoạn từ $0$ đến $1$ gián đoạn tại mọi điểm. Trong ví dụ của ông, các số hữu tỉ nhận giá trị $0$, còn các số vô tỉ nhận giá trị $1$. Henri Lebesgue dạy ở trường Lycée Centrale tại Nancy từ năm 1899 đến năm 1902. Trong những năm ấy ông xây dựng lý thuyết độ đo và một tích phân mới, mở rộng tích phân của Riemann. Ông trình luận án "Intégrale, longueur, aire" (Tích phân, độ dài, diện tích) ở Paris năm 1902. Luận án dài 130 trang và được in ở Milano ngay trong năm đó.
+**Một hàm số không có tích phân.** Năm 1829 Peter Lejeune Dirichlet công bố một bài báo bằng tiếng Pháp về các chuỗi lượng giác. Gần cuối bài, ông mô tả một hàm số nhận một giá trị cố định $c$ khi $x$ hữu tỉ và một giá trị cố định khác, $d$, khi $x$ vô tỉ. Ông nói rằng với hàm số ấy, các tích phân trong chuỗi của ông mất hết ý nghĩa. Henri Lebesgue dạy ở trường Lycée Centrale tại Nancy từ năm 1899 đến năm 1902. Trong những năm ấy ông xây dựng lý thuyết độ đo và một tích phân mới, mở rộng tích phân của Riemann. Ông trình luận án "Intégrale, longueur, aire" (Tích phân, độ dài, diện tích) ở Paris năm 1902. Luận án dài 130 trang và được in ở Milano ngay trong năm đó.
 
-*Nguồn: J. J. O'Connor và E. F. Robertson, "The function concept" và "Henri Léon Lebesgue", MacTutor History of Mathematics.*
+*Nguồn: P. G. Lejeune Dirichlet, "Sur la convergence des séries trigonométriques qui servent à représenter une fonction arbitraire entre des limites données", Crelle's Journal, 1829, bản chép lại ở arXiv:0806.1294; J. J. O'Connor và E. F. Robertson, "Henri Léon Lebesgue", MacTutor History of Mathematics.*

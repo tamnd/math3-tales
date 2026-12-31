@@ -23,7 +23,7 @@ TEXT = {
                        'Đường đi của câu chuyện: một câu hỏi, hai luống cỏ, hai câu trả lời'],
                road='số mét tính từ cổng', fence='hàng rào phía sau', sum='tổng {}', alice='Alice ngồi đúng cọc', oliver='Oliver ngồi cạnh cọc', board='ván', sheet='vải', times='× {}',
                blades='{} ngọn', all='tất cả', integral='tích phân 0', none='không có tích phân', line='10 cm', long='29 ngọn dài', on='trên mép đường', side='xếp liền nhau', cm='{} cm',
-               flow=[('Chiều sâu nhảy ở đâu?', 'mỗi phân số một ngọn cỏ'), ('Ngọn dài đủ', 'nhảy khắp nơi'), ('Ngọn ngắn hơn', 'nhảy tại các phân số'), ('Không có độ đo không', 'cả một mét chỗ nhảy'), ('Có độ đo không', 'ruy băng ít tùy ý'), ('Không có tích phân', 'ván 0, vải 1'), ('Có tích phân', 'và bằng 0')]),
+               flow=[('Chiều sâu nhảy ở đâu?', 'mỗi phân số một ngọn cỏ'), ('Ngọn dài đủ', 'nhảy khắp nơi'), ('Ngọn ngắn hơn', 'nhảy tại các phân số'), ('Độ đo khác 0', 'cả một mét chỗ nhảy'), ('Độ đo 0', 'ruy băng ít tùy ý'), ('Không có tích phân', 'ván 0, vải 1'), ('Có tích phân', 'và bằng 0')]),
 }
 
 

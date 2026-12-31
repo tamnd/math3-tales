@@ -5,15 +5,15 @@ quote: "It is a small bed. But I have never got to the end of weeding it."
 by: "Professor Abel, with a watering can"
 ---
 
-The last place on the list was one metre long and one metre deep. It had a fence, a gate as high as a shoe box and a watering can, and it belonged to Professor Abel. "My trial bed," he said, and he asked everybody to roll up their sleeves before they leaned over it.
+The last place on the Road Office's list was one metre long and one metre deep. It had a fence, a gate as high as a shoe box and a watering can. It belonged to Professor Abel, who had put it on the list himself because he wanted to know what it was worth. "My trial bed," he said, and he asked everybody to roll up their sleeves before they leaned over it.
 
-From the road the bed looked green all over. From nearby one saw that it had an order. At each place whose distance from the gate is a fraction of a metre, such as $\frac12$, $\frac13$, $\frac23$ or $\frac14$, and also at $0$ and at $1$, there lay a blade of grass one metre long, from the road to the back fence. At all other places the earth was bare. No shop sells such blades, because they have a length but no width at all. So this is a bed to think about, and one can weed it only in one's head.
+The grass in this bed grew by a rule. At each place whose distance from the gate is a fraction of a metre, such as $\frac12$, $\frac13$, $\frac23$ or $\frac14$, and also at $0$ and at $1$, there lay a blade of grass one metre long, from the road to the back fence. At all other places the earth was bare. No shop sells such blades, because they have a length but no width at all. One can only think of such a bed.
 
-The depth of the green is therefore $1$ at each fraction and $0$ everywhere else. This rule is called **Dirichlet's function**. It is the first piece of land on our river that has no integral.
+The depth of the green is therefore $1$ at each fraction and $0$ everywhere else. This rule is called **Dirichlet's function**. The marsh had no integral either, but its depth had no end. This bed is only one metre deep, so it is our first bounded piece of land without an integral, and this tale shows why.
 
-![Figure 1. The bed with its blades. Only the fractions with a bottom of at most 16 are drawn. In truth there is a blade at each fraction.](figs/01-en.svg)
+![Figure 1. The bed with its blades. Only the fractions with a bottom of at most 16 are drawn. In truth there is a blade at each fraction, also in the empty places near 0 and 1.](figs/01-en.svg)
 
-First the riddle of the two sums. Both had cut the metre into ten strips. Alice had put her cushion at the first post of each strip, at $0$, $0.1$, $0.2$ and so on. These are fractions, and so she measured one metre each time. Oliver does not like to sit on a post. From each post he had moved on by the diagonal of a small tile with sides of one centimetre. This diagonal is $\sqrt2$ centimetres long, about $1.414$, and $\sqrt2$ is not a fraction. Then his seats were no fractions either. For if a post plus the diagonal were a fraction, one could take the post away again, and the diagonal alone would be a fraction. So Oliver sat on bare earth ten times.
+First the riddle of the two sums. Both had cut the metre into ten strips. Alice had put her cushion at the first post of each strip, at $0$, $0.1$, $0.2$ and so on. These are fractions, and so she measured one metre each time. Oliver does not like to sit on a post. From each post he had moved on by the diagonal of a small tile with sides of one centimetre. This diagonal is $\sqrt2$ centimetres long, about $1.414$, and we know from Chapter 1 that $\sqrt2$ is not a fraction. Then the diagonal is not a fraction of a metre, and his seats were no fractions either. For if a post plus the diagonal were a fraction, one could take the post away again, and the diagonal alone would be a fraction. So Oliver sat on bare earth ten times.
 
 | Equal strips | Alice's seats | Her sum | Oliver's seats | His sum |
 |---:|---|---:|---|---:|
@@ -27,13 +27,15 @@ First the riddle of the two sums. Both had cut the metre into ten strips. Alice 
 
 "Then we need finer posts," said Mrs Rood. They had helped on every piece of land so far.
 
-But take any strip at all, however narrow. It contains a fraction. For if it is wider than two thousandths of a metre, then at least two of the thousandths fall into it, because they are only one thousandth apart. If it is narrower, one takes millionths, or something finer still. And it contains a bare place. From the left one of these two fractions one goes on by the diagonal of a tile, and the tile may be so small that one stays inside the strip.
+Take a narrow strip, say from $0.7135$ to $0.7160$. The fraction $0.714$ lies in it, so it has a blade. Now go on from $0.714$ by the diagonal of a tile with sides of a tenth of a millimetre. That is about $0.00014$ of a metre, so you are still in the strip, and you stand on bare earth.
 
-So each strip of each row of posts has a place of depth $0$ and a place of depth $1$. Alice's board must not be deeper than the shallowest place, so it has no area at all. Mrs Rood's sheet must reach the deepest place, so it goes to the back fence. For every row of posts
+This works in any strip. If it is narrower, one takes a fraction with more digits after the point and then a smaller tile.
+
+So each strip of each row of posts has a place of depth $0$ and a place of depth $1$. This also means that the depth jumps at every place of the bed, because grass and bare earth are both as near to it as you like. Alice's board must not be deeper than the shallowest place, so it has no area at all. Mrs Rood's sheet must reach the deepest place, so it goes to the back fence. For every row of posts
 
 $$\text{boards}=0,\qquad\text{sheets}=1.$$
 
-![Figure 3. A narrow strip under a glass, and a narrower strip in it under a stronger glass. Each time there are blades and bare places.](figs/03-en.svg)
+![Figure 3. A narrow strip under a glass, and a narrower strip in it under a stronger glass. Each time there are blades and bare places. Not all blades are drawn, and the empty places have blades too.](figs/03-en.svg)
 
 Now remember the bet. Somebody names a difference, and there must be posts for which the sheets have less than this much more than the boards. Here somebody names half a square metre and has won, because the doubt is a whole square metre, whatever the posts are. So the bed is **not integrable**. The man from the Road Office had his form with him. From inside the bed was worth nothing, from outside three pennies, and there was no line on the form for that.
 
@@ -51,11 +53,11 @@ Suppose we had come by after the fifth blade. Then the bed is bare except at fiv
 
 Each bed on the way could be measured, and always with the same result. The bed that comes out in the limit can't. So a limit of functions with an integral need not have an integral.
 
-![Figure 4. The bed after 5, 12 and 40 blades, and after all of them. The integral is 0 three times, and then there is none. The last bed cannot be drawn, and the plain green only stands for it.](figs/04-en.svg)
+![Figure 4. The bed after 5, 12 and 40 blades, and after all of them. The integral is 0 three times, and then there is none. The last bed cannot be drawn. The green square with some lines only stands for it.](figs/04-en.svg)
 
 ## Shorter blades
 
-Is it the fault of the many jumps? At each fraction the depth jumps up to one metre and down again, and there are infinitely many fractions. The professor had a second bed, and it speaks against this. There a blade is the shorter, the larger the lower number of its fraction is. At $\frac12$ it is half a metre long, at $\frac13$ and $\frac23$ a third, at $\frac{5}{7}$ a seventh. At $0$ and $1$ it is one metre long. The fractions must be in lowest terms, so $\frac24$ counts as $\frac12$. This is **Thomae's function**. Here too the depth jumps at every fraction, because each blade has some length, and there is bare earth as near to it as you like.
+In the first bed the depth jumps everywhere. Do infinitely many jumps always spoil the integral? The professor had a second bed, and it says no. There a blade is the shorter, the larger the lower number of its fraction is. At $\frac12$ it is half a metre long, at $\frac13$ and $\frac23$ a third, at $\frac{5}{7}$ a seventh. At $0$ and $1$ it is one metre long. The fractions must be in lowest terms, so $\frac24$ counts as $\frac12$. This is **Thomae's function**. Here too the depth jumps at every fraction, because each blade has some length, and there is bare earth as near to it as you like.
 
 And yet the bet can be won on it. The boards are $0$ as before. Let somebody name a fifth of a square metre. How many blades are longer than ten centimetres? Only those with a lower number from $1$ to $9$, and that makes $29$ blades. Alice puts each of them into a strip of its own, three millimetres wide. All these strips together are at most $87$ millimetres wide, and the sheets over them are at most one metre deep. In the rest of the bed no blade is longer than ten centimetres. So the sheets have at most
 
@@ -77,31 +79,28 @@ A set of places that can be covered like this, with a list of ribbons whose widt
 
 ![Figure 6. The ribbons for the first blades of the list, each half as wide as the one before. Put side by side, they never make more than ten centimetres.](figs/06-en.svg)
 
-Now we ask in each bed where the depth jumps. In the second bed it jumps at the blades. At a bare place it does not. Take the place $\frac{\sqrt2}2$, about $0.7071$. The nearest blade longer than ten centimetres lies at $\frac57$, more than seven millimetres away. So within seven millimetres nothing is longer than ten centimetres, and for one centimetre or one millimetre there is such a distance too, because only finitely many blades are longer. In the first bed, however, there are blades of a full metre as near as you like to each bare place. There the depth jumps everywhere.
+Now we ask in each bed where the depth jumps. In the first bed it jumps everywhere. In the second bed it jumps at the blades, but not at a bare place. Only $29$ blades are longer than ten centimetres, so one of them is the nearest, and closer than that all blades are shorter. The same is true for the blades longer than one centimetre, or longer than one millimetre. So near a bare place the blades become as short as you like, and there is no jump.
 
 This decides it. Henri Lebesgue proved: **a bounded piece of land has an integral exactly when the places where its depth jumps have measure zero.** The proof needs more than this chapter has, so this is the second thing here that we take on trust.
 
 | Land | Where the depth jumps | Measure zero? | Integral? |
 |---|---|---|---|
 | The meadow by the river | nowhere | yes | yes |
-| A side that only rises, with steps | at a list of places | yes | yes |
 | The bed with shorter blades | at each fraction | yes | yes |
 | The bed with full blades | everywhere | no | no |
-
-In the second row the steps can be put in a list because the whole rise is finite. Only finitely many steps are higher than one metre, only finitely many higher than one centimetre, and so on. And what is in a list can be covered with ribbons.
 
 ::: {.verse}
 **The Trial Bed**
 
 | A blade at a half and a blade at a third,
-| A blade at each fraction of which you have heard,
+| A blade at each fraction that ever was heard,
 | And none has a neighbour, for halfway between
-| There is always another blade, narrow and green.
+| There is always another blade, equally green.
 |
 | "It is nothing," says Oliver, seated on clay.
 | "It is all of it," Alice says, one step away.
-| You may narrow the strips till your pencil is gone,
-| There is grass in each strip and bare earth to sit on.
+| You may make every strip just as thin as you will,
+| And there's grass in it yet, and there's bare earth there still.
 :::
 
 ## The road so far
@@ -154,6 +153,6 @@ as much as you like. There is no sheet that is deep enough, and so there is no i
 
 ## History notes
 
-**A teacher in Nancy.** Peter Lejeune Dirichlet wrote in 1837 what a function is. As an example he gave one on the interval from $0$ to $1$ that is discontinuous at every point. In his version the rational numbers had the value $0$ and the irrational ones the value $1$. Henri Lebesgue taught at the Lycée Centrale in Nancy from 1899 to 1902. In these years he made his theory of measure and a new integral that extends the one of Riemann. He presented his dissertation, "Intégrale, longueur, aire" (Integral, length, area), in Paris in 1902. It has 130 pages, and it was printed in Milan in the same year.
+**A function without an integral.** In 1829 Peter Lejeune Dirichlet published a paper in French about trigonometric series. Near its end he describes a function that has one fixed value $c$ when $x$ is rational and another fixed value $d$ when $x$ is irrational. He says that the integrals in his series would lose all meaning for it. Henri Lebesgue taught at the Lycée Centrale in Nancy from 1899 to 1902. In these years he made his theory of measure and a new integral that extends the one of Riemann. He presented his dissertation, "Intégrale, longueur, aire" (Integral, length, area), in Paris in 1902. It has 130 pages, and it was printed in Milan in the same year.
 
-*Source: J. J. O'Connor and E. F. Robertson, "The function concept" and "Henri Léon Lebesgue", MacTutor History of Mathematics.*
+*Source: P. G. Lejeune Dirichlet, "Sur la convergence des séries trigonométriques qui servent à représenter une fonction arbitraire entre des limites données", Crelle's Journal, 1829, transcribed as arXiv:0806.1294; J. J. O'Connor and E. F. Robertson, "Henri Léon Lebesgue", MacTutor History of Mathematics.*
