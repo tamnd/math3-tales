@@ -33,15 +33,15 @@ Cô bé Alice bảo đây là việc của nguyên lý Dirichlet. Vật thì có
 
 Cậu cắt con tem thành mười mảnh, hai hàng, mỗi hàng năm mảnh, cẩn thận đến mức thè cả lưỡi. Rồi cậu nhìn: mỗi mảnh có đúng một mẩu vụn. Mười mẩu trong mười mảnh thì không mẩu nào phải ở chung, và nguyên lý im lặng. Cậu đã cắt nhiều nhát quá.
 
-Cậu lấy con tem thứ hai, đặt các mẩu vụn về đúng chỗ cũ, rồi cắt ngang thành chín dải, mỗi dải cao một phần ba xentimét. Lần này thì phải có hai mẩu ở chung, và còn có đến mấy đôi như thế. Nhưng có một đôi nằm ở hai đầu một dải, cách nhau hơn hai xentimét. Mỗi dải dài ba xentimét, nên ở chung một dải chẳng nói lên được bao nhiêu.
+Cậu lấy con tem thứ hai, đặt các mẩu vụn về đúng chỗ cũ, rồi cắt ngang thành chín dải, mỗi dải cao một phần ba xentimét. Lần này thì phải có hai mẩu ở chung, và còn có đến mấy đôi như thế. Có một đôi nằm sát nhau. Nhưng một đôi khác lại nằm gần hai đầu dải, cách nhau hơn hai xentimét. Mỗi dải dài ba xentimét, nên hai mẩu chung một dải vẫn có thể quá xa đối với cái kẹp, và sau cái hắt xì tới, biết đâu đôi nào cũng xa như thế.
 
-Con tem thứ ba, cậu cắt thành chín hình vuông cạnh một xentimét, rồi xếp lại như bức tường của nhà bồ câu. Có mười mẩu vụn và chín hình vuông, nên có hai mẩu nằm trong cùng một hình vuông. Hai mẩu ấy xa nhau được đến đâu? Trong một hình vuông, đoạn thẳng dài nhất đi từ góc này sang góc đối diện. Theo định lý Pythagoras, đoạn ấy dài
+Con tem thứ ba, cậu cắt thành chín hình vuông cạnh một xentimét, rồi xếp lại như bức tường của nhà bồ câu. Có mười mẩu vụn và chín hình vuông, nên có hai mẩu nằm trong cùng một hình vuông. Hai mẩu ấy xa nhau được đến đâu? Trong một hình vuông, đoạn thẳng dài nhất đi từ góc này sang góc đối diện. Theo định lý Pythagoras, bình phương độ dài ấy bằng tổng các bình phương của hai cạnh, vậy đoạn ấy dài
 
 $$\sqrt{1^2+1^2}=\sqrt2,$$
 
 chưa đến $1{,}42$ xentimét. Cái kẹp mở được $1{,}5$. Vậy lúc nào cũng có hai mẩu gắp được cùng một lượt, dù ông có hắt xì kiểu gì.
 
-![Hình 2. Vẫn mười mẩu vụn ấy, với ba cách cắt. Những mẩu ở chung một mảnh được tô màu cam. Chỉ có cách cuối vừa ít mảnh, vừa có mảnh nhỏ.](figs/02-vi.svg)
+![Hình 2. Vẫn mười mẩu vụn ấy, với ba cách cắt. Những mẩu ở chung một mảnh được tô màu cam. Đoạn thẳng nối hai mẩu chung một dải mà cách nhau quá xa. Số hình vuông bằng số dải, nhưng hình vuông thì chiều nào cũng ngắn.](figs/02-vi.svg)
 
 | Cách cắt | Có buộc phải có hai mẩu ở chung không? | Ở chung thì biết được gì? |
 |---|---|---|
@@ -49,9 +49,9 @@ chưa đến $1{,}42$ xentimét. Cái kẹp mở được $1{,}5$. Vậy lúc n�
 | Chín dải | Có | Cách nhau có thể đến 3 cm, xa quá |
 | Chín hình vuông | Có | Cách nhau nhiều nhất 1,42 cm |
 
-Công việc là như thế. Bản thân nguyên lý chỉ dài một dòng. Cái phải *tìm* là các ô, và chúng phải đạt hai điều cùng một lúc: số ô ít hơn số vật, và chung một ô phải có nghĩa đúng là điều ta muốn biết.
+Công việc là như thế. Bản thân nguyên lý chỉ dài một dòng. Cái phải *tìm* là các ô, và chúng phải đạt hai điều cùng một lúc. Số ô phải ít hơn số vật. Và hễ hai vật ở chung một ô thì ta suy ra ngay được điều muốn biết.
 
-Có một mẩu vụn gây rắc rối. Mẩu ấy nằm ngay trên đường cắt giữa hai hình vuông, và Oliver hỏi phải tính vào bên nào. Bên nào cũng được, Alice đáp, nhưng chỉ một bên thôi. Hình vuông tính cả viền thì đường chéo vẫn dài như thế, nên câu trả lời vẫn đúng. Mỗi vật vào một ô, và không ai hỏi vật thích ô nào hơn.
+Có một mẩu vụn gây rắc rối. Mẩu ấy nằm ngay trên đường cắt giữa hai hình vuông, và Oliver hỏi phải tính vào bên nào. Bên nào cũng được, Alice đáp, nhưng chỉ một bên thôi. Hình vuông tính cả viền thì đường chéo vẫn dài như thế, nên câu trả lời vẫn đúng.
 
 ![Hình 3. Một hình vuông trong cách cắt cuối. Hai mẩu nằm trong đó xa nhau nhiều nhất bằng khoảng cách giữa hai góc đối diện.](figs/03-vi.svg)
 
@@ -59,42 +59,42 @@ Ta chưa chứng tỏ rằng $1{,}42$ là con số tốt nhất cho mười mẩ
 
 ## Những cái ô là dây xích
 
-Bưu điện bán hai mươi loại tem, giá 1, 2, 3 xu và cứ thế đến 20 xu. Có một bà mua mười một con tem để dán vào sưu tập, mỗi con một loại, và ông Gurrisk bảo bà rằng trong đó thế nào cũng có một con đổi được ngang giá bằng vài con của một loại khác. Ai sưu tập mà mua mười một con, ông cũng nói thế, và đến giờ lần nào cũng đúng. Chẳng hạn với 4 và 12: ba con tem 4 xu bằng một con 12 xu. Nói cách khác, 4 là **ước** của 12.
+Bưu điện bán hai mươi loại tem, giá 1, 2, 3 xu và cứ thế đến 20 xu. Có một bà mua mười một con tem để dán vào sưu tập, mỗi con một loại, và ông Gurrisk bảo bà rằng trong đó thế nào cũng có hai con mà giá con đắt gấp giá con rẻ một số nguyên lần. Ai sưu tập mà mua mười một con, ông cũng nói thế, và đến giờ lần nào cũng đúng. Chẳng hạn với 4 và 12: ba con tem 4 xu vừa bằng một con 12 xu. Ta nói 4 là **ước** của 12.
 
-Có phải lúc nào cũng thế không? Vật là mười một con tem. Chung một ô phải có nghĩa là số này là ước của số kia. Vậy mỗi ô phải là một nhóm số mà *hai số nào* trong đó cũng như vậy. Dựng một nhóm như thế không khó: bắt đầu từ một số lẻ rồi cứ nhân đôi. Từ 3 ta được 3, 6 và 12. Số tiếp theo là 24, mà tem 24 xu thì không có. Trong dây xích này, mỗi số là ước của mọi số đứng sau, vì mỗi bước chỉ làm số ấy lớn gấp đôi.
+Có phải lúc nào cũng thế không? Vật là mười một con tem. Hai con đã chung ô thì ta muốn số này là ước của số kia. Vậy ta cần những nhóm số mà trong đó, lấy *hai số nào* cũng có một số là ước của số còn lại. Ba số 3, 6 và 12 là một nhóm như thế. Dựng thêm những nhóm khác không khó: bắt đầu từ một số lẻ rồi cứ nhân đôi. Từ 3 ta được 3, 6 và 12. Số tiếp theo là 24, mà tem 24 xu thì không có. Trong dây xích này, mỗi số là ước của mọi số đứng sau, vì mỗi bước chỉ làm số ấy lớn gấp đôi.
 
 Số nào từ 1 đến 20 cũng nằm trong một dây như thế. Cứ chia đôi chừng nào còn chia được, ta sẽ đến số lẻ mở đầu dây của nó: 20, 10, 5. Dưới 20 có mười số lẻ, vậy có mười dây xích. Mười một con tem vào mười dây, hai con ở chung một dây, và số nhỏ là ước của số lớn.
 
 ![Hình 4. Các số từ 1 đến 20 xếp thành mười dây xích. Mỗi dây bắt đầu từ một số lẻ rồi nhân đôi dần.](figs/04-vi.svg)
 
-Các ô này không to bằng nhau. Dây của số 1 có năm số, dây của số 13 chỉ có mỗi mình 13. Không sao cả, vì nguyên lý đếm số ô chứ không đo ô. Còn với mười con tem thì lời hứa không giữ được. Nếu bà khách lấy 11, 12, 13 và cứ thế đến 20 thì không số nào là ước của số nào, vì chỉ riêng hai lần số nhỏ nhất đã là 22.
+Các ô này không to bằng nhau. Dây của số 1 có năm số, dây của số 13 chỉ có mỗi mình 13. Không sao cả, vì nguyên lý chỉ hỏi có bao nhiêu ô. Còn với mười con tem thì lời hứa không giữ được. Nếu bà khách lấy 11, 12, 13 và cứ thế đến 20 thì không số nào là ước của số nào, vì chỉ riêng hai lần số nhỏ nhất đã là 22.
 
 ## Những cái ô cho các tổng
 
-Thư rời đảo theo từng bó chín lá. Ngày nào ông Gurrisk cũng ghi số thư gửi đến, và ông có một điều ước: có vài ngày liền nhau mà thư của những ngày ấy gộp lại bó vừa hết, không thừa lá nào. Cứ trong chín ngày, ông bảo, thế nào cũng có một quãng ngày như vậy. Đó chỉ là ước thôi, hay còn hơn thế?
+Thư rời đảo theo từng bó chín lá. Ngày nào ông Gurrisk cũng ghi số thư gửi đến, và ông có một điều ước: có vài ngày liền nhau mà thư của những ngày ấy gộp lại bó vừa hết, không thừa lá nào. Chỉ một ngày thôi cũng được, nếu thư của riêng ngày ấy bó vừa hết. Cứ trong chín ngày, ông bảo, thế nào cũng có một **quãng** ngày như vậy. Đó chỉ là điều ước, hay lúc nào cũng thành?
 
-Hãy xem một bưu điện nhỏ hơn trước, với năm ngày và mỗi bó năm lá. Năm ngày ấy có 3, 4, 3, 1 và 2 lá thư. Lẽ thường thì coi các ngày là bồ câu. Nhưng nếu hai ngày có cùng số dư thì ta chẳng biết gì về những ngày ở giữa. Vì thế ta lấy thứ khác, là các **tổng dồn**: từ đầu đến giờ đã có bao nhiêu lá? Lúc đầu là 0, sau một ngày là 3, sau hai ngày là 7.
+Hãy xem một bưu điện nhỏ hơn trước, với năm ngày và mỗi bó năm lá. Năm ngày ấy có 3, 4, 3, 1 và 2 lá thư. Lẽ thường thì coi các ngày là bồ câu. Nhưng biết rằng có hai ngày cùng được 3 lá thư thì ta chẳng biết thêm gì về một quãng ngày nào. Vì thế ta lấy thứ khác, là các **tổng dồn**, còn gọi là tổng tích lũy: từ đầu đến giờ đã có bao nhiêu lá? Lúc đầu là 0, sau một ngày là 3, sau hai ngày là 7. Có 7 lá thì bó được một bó năm, còn thừa 2 lá. Số 2 ấy là **số dư**.
 
 | Sau ngày thứ | 0 | 1 | 2 | 3 | 4 | 5 |
 |---|---|---|---|---|---|---|
 | Số thư đến lúc ấy | 0 | 3 | 7 | 10 | 11 | 13 |
-| Số lá thừa khi bó năm | 0 | 3 | 2 | 0 | 1 | 3 |
+| Số dư khi bó năm | 0 | 3 | 2 | 0 | 1 | 3 |
 
-Có sáu tổng, mà số dư chỉ có năm loại, từ 0 đến 4. Vậy có hai tổng cùng số dư. Ở đây 3 và 13 cùng dư 3. Số thư đến trong quãng ở giữa là $13-3=10$, và 3 lá thừa đã biến mất, vì cả hai tổng đều có chúng. Vậy từ ngày 2 đến ngày 5 có mười lá thư, vừa đúng hai bó.
+Có sáu tổng, mà số dư chỉ có năm loại, từ 0 đến 4. Vậy có hai tổng cùng số dư. Ở đây 3 và 13 cùng dư 3. Số thư đến trong quãng ở giữa là $13-3=10$, và 3 lá thừa đã biến mất, vì cả hai tổng đều có chúng. Vậy từ ngày thứ hai đến ngày thứ năm có mười lá thư, vừa đúng hai bó. Còn có cả đôi thứ hai: 0 và 10 cùng dư 0, nên ba ngày đầu cũng vừa đúng hai bó. Nguyên lý hứa có một đôi, và có thể có nhiều hơn.
 
-![Hình 5. Các tổng dồn trên một con đường. Giữa hai tổng có cùng số dư là những bó trọn vẹn.](figs/05-vi.svg)
+![Hình 5. Các tổng dồn trên một con đường. Giữa hai tổng có cùng số dư, như 3 và 13 hay 0 và 10, là những bó trọn vẹn.](figs/05-vi.svg)
 
 Với chín ngày thì cũng vậy. Có mười tổng, vì lúc đầu cũng tính, và có chín số dư, từ 0 đến 8. Hai tổng có chung một số dư, và thư của những ngày ở giữa bó vừa hết thành từng bó chín. Vậy điều ước của ông Gurrisk thành sự thật trong chín ngày bất kỳ, và đến ngày thứ mười ông lại có thể ước tiếp.
 
-Những vật nằm trong ô lần này không phải là những vật có tên trong câu hỏi. Chuyện này rất hay gặp, và chọn vật là lựa chọn thứ hai mà ta phải làm.
+Vậy có hai thứ phải chọn, chứ không chỉ có ô. Câu hỏi nhắc đến các ngày, còn thứ được ta xếp vào ô lại là các tổng.
 
 ## Mười gói hàng trên cân
 
-Trên giá còn một điều bất ngờ nữa. Có mười gói hàng nặng khác nhau, gói nào cũng nặng một số gam nguyên và không quá 100. Có thể đặt vài gói lên đĩa cân bên trái, vài gói khác lên đĩa bên phải, sao cho cân thăng bằng không? Trông thì mười gói có vẻ quá ít so với một trăm cân nặng khác nhau.
+Trên giá còn một điều bất ngờ nữa. Có mười gói hàng nặng khác nhau, gói nào cũng nặng một số gam nguyên và không quá 100. Có thể đặt vài gói lên đĩa cân bên trái, vài gói khác lên đĩa bên phải, sao cho cân thăng bằng không? Một gói có thể nặng đến một trăm mức khác nhau, nên mười gói trông có vẻ quá ít.
 
-Lần này bồ câu là các *nhóm* gói hàng. Muốn lập một nhóm, ta trả lời có hoặc không cho từng gói, nên theo quy tắc nhân ở Chương 1 thì có $2^{10}=1024$ nhóm, bỏ nhóm rỗng đi còn $1023$. Ô là cân nặng của các nhóm. Nhóm nặng nhất có thể có là $91+92+\dots+100=955$ gam, nhóm nhẹ nhất cũng được ít nhất 1 gam. Vậy có nhiều nhất $955$ ô cho $1023$ nhóm. Phải có hai nhóm khác nhau mà nặng bằng nhau.
+Lần này bồ câu là các *nhóm* gói hàng. Muốn lập một nhóm, ta trả lời có hoặc không cho từng gói, nên theo quy tắc nhân ở Chương 1 thì có $2^{10}=1024$ nhóm, bỏ nhóm rỗng đi còn $1023$. Ô là khối lượng của các nhóm. Nhóm nặng nhất có thể có là $91+92+\dots+100=955$ gam, nhóm nhẹ nhất cũng được ít nhất 1 gam. Vậy có nhiều nhất $955$ ô cho $1023$ nhóm. Phải có hai nhóm khác nhau mà nặng bằng nhau.
 
-Hai nhóm ấy có thể có chung một gói, mà một gói thì không nằm trên cả hai đĩa được. Giả sử nhóm 7, 20, 31 và nhóm 20, 38 nặng bằng nhau, đều là $58$ gam. Bỏ gói 20 khỏi cả hai, phần còn lại vẫn thăng bằng: 7 và 31 một bên, 38 một bên. Cứ như thế ta bỏ được hết các gói chung. Không đĩa nào thành trống, vì nếu một đĩa không có gì thì đĩa kia cũng phải nặng 0 gam, và khi ấy hai nhóm vốn chỉ là một.
+Hai nhóm ấy có thể có chung một gói, mà một gói thì không nằm trên cả hai đĩa được. Giả sử nhóm 7, 20, 31 và nhóm 20, 38 nặng bằng nhau, đều là $58$ gam. Bỏ gói 20 khỏi cả hai, phần còn lại vẫn thăng bằng: 7 và 31 một bên, 38 một bên. Cứ như thế ta bỏ được hết các gói chung. Không đĩa nào bị bỏ trống, vì nếu một đĩa không có gì thì đĩa kia cũng phải nặng 0 gam, và khi ấy hai nhóm vốn chỉ là một.
 
 ![Hình 6. Hai nhóm nặng bằng nhau có chung một gói. Bỏ gói ấy ở cả hai bên, cân vẫn thăng bằng.](figs/06-vi.svg)
 
@@ -102,7 +102,7 @@ Vậy chắc chắn có cách làm cho cân đứng yên. Chứng minh không n�
 
 ## Con đường đã đi
 
-![Hình 7. Con đường của truyện này. Cắt hỏng thì quay lại chọn ô khác.](figs/07-vi.svg)
+![Hình 7. Con đường của truyện này. Ô chưa được thì quay lại chọn ô khác.](figs/07-vi.svg)
 
 Ba con tem đã nát vụn, và Alice ghi lên túi giấy đựng bánh xem chúng đã giúp được việc gì.
 
@@ -111,19 +111,19 @@ Ba con tem đã nát vụn, và Alice ghi lên túi giấy đựng bánh xem ch�
 
 | Ô khi là mảnh tem vuông,
 | Khi là số lẻ dẫn đường nhân đôi,
-| Khi là phần sót chia rồi,
-| Khi là cân nặng hai nơi đĩa đồng.
-| Ô nhiều, mỗi mẩu riêng phòng,
-| Ô dài, chung chỗ mà không biết gì.
-| Ô cần thật ít, và khi
-| Hai con chung chỗ, tức thì hiểu ra.
+| Khi là số lá thừa thôi,
+| Khi là con số cân rồi ghi ra.
+| Ô nhiều, mỗi mẩu một nhà,
+| Ô dài, hai mẩu vẫn là xa nhau.
+| Ít ô, và nghĩ cho sâu:
+| Hai con chung chỗ là câu trả lời.
 :::
 
-Con tem thì có góc, dãy số thì có số đứng đầu, nên cái kéo biết phải bắt đầu từ đâu. Ngoài kia ngọn hải đăng đã bắt đầu quay, luồng sáng đi một vòng rồi trở về đúng chỗ cũ. Một vòng tròn có cắt thành ô được không?
+Con tem thì có góc, dãy số thì có số đứng đầu, nên cái kéo biết phải bắt đầu từ đâu. Ngoài kia, ngọn hải đăng lóe lên lần đầu trong buổi tối. Một phút sau đèn lại lóe, nhưng về một hướng khác. Luồng sáng của đèn đi theo vòng tròn. Một vòng tròn có cắt thành ô được không?
 
 ## Bí mật toán học
 
-> **Cách dùng nguyên lý.** Chọn vật và chọn ô sao cho số vật nhiều hơn số ô, và sao cho chung một ô có nghĩa đúng là điều cần chứng minh.
+> **Cách dùng nguyên lý.** Chọn vật và chọn ô sao cho số vật nhiều hơn số ô, và sao cho điều cần chứng minh đúng với hai vật bất kỳ trong cùng một ô.
 >
 > **Điểm trong hình vuông.** Trong 10 điểm của một hình vuông cạnh 3 có hai điểm cách nhau nhiều nhất $\sqrt2$.
 >
@@ -133,14 +133,14 @@ Con tem thì có góc, dãy số thì có số đứng đầu, nên cái kéo bi
 >
 > **Hai tổng bằng nhau.** Trong 10 số nguyên khác nhau từ 1 đến 100 có hai nhóm không chung số nào, có tổng bằng nhau, và không nhóm nào rỗng.
 
-Cách đọc các ký hiệu: một quãng có thể chỉ gồm một số. $s_k$ là tổng của $k$ số đầu tiên, và $s_j-s_i$ là tổng của quãng từ chỗ $i+1$ đến chỗ $j$. Nói $a$ là ước của $b$, hay $b$ chia hết cho $a$, nghĩa là $b$ bằng một số nguyên lần $a$.
+Cách đọc các ký hiệu: một quãng có thể chỉ gồm một số. $s_k$ là tổng của $k$ số đầu tiên, và $s_j-s_i$ là tổng của quãng từ chỗ $i+1$ đến chỗ $j$. Chẳng hạn với số thư 3, 4, 3, 1, 2 thì $s_1=3$, $s_5=13$ và $s_5-s_1=4+3+1+2=10$. Nói $a$ là ước của $b$, hay $b$ chia hết cho $a$, nghĩa là $b$ bằng một số nguyên lần $a$.
 
 ## Sổ tay của Alice
 
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | Chọn ô | Ba con tem và một cái kéo | Phần việc thật sự của phần lớn bài toán |
-| Vừa ít vừa nhỏ | Chín hình vuông chứ không phải chín dải | Phải ở chung, và ở chung thì biết đủ |
+| Ít ô, và chiều nào cũng ngắn | Chín hình vuông chứ không phải chín dải | Phải ở chung, và đã ở chung thì ở gần nhau |
 | Vật nằm trên đường cắt | Mẩu vụn giữa hai hình vuông | Cho vào một ô, bên nào cũng được |
 | Dây xích nhân đôi | 3, 6, 12 | Tìm một số là ước của số khác |
 | Tổng dồn | Con đường của những lá thư | Tìm một quãng có tổng chia hết |
@@ -158,6 +158,6 @@ Cách đọc các ký hiệu: một quãng có thể chỉ gồm một số. $s_
 
 ## Ghi chú lịch sử
 
-**Câu trả lời sau bát súp.** Mùa hè năm 1959, Paul Erdős ăn trưa với một cậu bé tên là Pósa, chưa đầy mười hai tuổi, và đố cậu một câu. Lấy $n+1$ số nguyên dương không vượt quá $2n$. Vì sao có hai số không có ước chung nào ngoài 1? Trước kia chính Erdős phải mất chừng mười phút mới nghĩ ra. Pósa ăn xong bát súp rồi nói: có hai số liền nhau. Các ô trong câu trả lời này là các cặp 1 và 2, 3 và 4, cứ thế tiếp, như với những chiếc vòng ở Truyện 4.1. Erdős nói thêm rằng $n$ số thì không đủ, vì có thể lấy toàn số chẵn.
+**Câu trả lời sau bát súp.** Mùa hè năm 1959, Paul Erdős ăn trưa với một cậu bé tên là Pósa, chưa đầy mười hai tuổi, và đố cậu một câu. Lấy $n+1$ số nguyên khác nhau từ 1 đến $2n$. Vì sao có hai số không có ước chung nào ngoài 1? Trước kia chính Erdős phải mất chừng mười phút mới nghĩ ra. Pósa ăn xong bát súp rồi nói: có hai số liền nhau. Các ô trong câu trả lời này là các cặp 1 và 2, 3 và 4, cứ thế tiếp, như với những chiếc vòng ở Truyện 4.1. Erdős nói thêm rằng $n$ số thì không đủ, vì có thể lấy toàn số chẵn.
 
 *Nguồn: Paul Erdős, "Child prodigies" (1971), bản đánh máy trong bộ sưu tập các bài viết của ông ở Viện Rényi, Budapest.*

@@ -1,5 +1,5 @@
 """The seven pictures of D1 4.3: crumbs and tongs, three cuts, one square, ten chains, running totals, the scale, and the road."""
-from math import floor
+from math import dist, floor
 
 import kit
 from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
@@ -10,31 +10,31 @@ GURRISK = ('edmund', dict(h=108, coat='#8a6a4a', hair='#b9b4aa'))
 CUTS = [lambda c: (floor(c[0] / .6), floor(c[1] / 1.5)), lambda c: floor(c[1] * 3), lambda c: (floor(c[0]), floor(c[1]))]
 TEXT = {
     'en': dict(
-        cm='{} cm', most='at most 1.42 cm', cuts=['ten pieces', 'nine strips', 'nine squares'], verdict=['nobody has to share', 'far apart in one strip', 'near each other'],
-        start='start', day='day {}', left='left over: {}', bundles='10 letters, two bundles',
+        cm='{} cm', most='at most 1.42 cm', cuts=['ten pieces', 'nine strips', 'nine squares'], verdict=['nobody has to share', 'one strip, and too far', 'near each other'],
+        start='start', day='day {}', left='remainder', bundles='10 letters, two bundles',
         both_='both 58 grams', without='without the 20',
-        road=[('The question', 'when do we call it sharing?'), ('Choose the things', 'crumbs, totals, groups'), ('Choose the holes', 'squares, chains, remainders'),
-              ('Fewer holes?', 'if not, cut again'), ('Sharing says it?', 'if not, cut again'), ('Two share a hole', 'and that is the answer')],
+        road=[('The question', 'what do we want to know?'), ('Choose the things', 'crumbs, totals, groups'), ('Choose the holes', 'squares, chains, remainders'),
+              ('Fewer holes?', 'if not, choose again'), ('Does sharing help?', 'if not, choose again'), ('Two share a hole', 'and that is the answer')],
         titles=['A square stamp of 3 cm with ten crumbs on it. Gurrisk stands beside it, and a pair of tongs opens 1.5 cm',
-                'The stamp with the same ten crumbs, cut in three ways. In ten pieces each crumb is alone. In nine strips crumbs share a strip but some of them are far apart. In nine squares two crumbs in one square are near each other',
+                'The stamp with the same ten crumbs, cut in three ways. In ten pieces each crumb is alone. In nine strips crumbs share a strip, but a line joins two of them that are 2.3 cm apart. In nine squares two crumbs in one square are near each other',
                 'A square with sides of 1 cm. Its diagonal is a little less than 1.42 cm, and two crumbs in the square are nearer than that',
                 'Ten chains of numbers: 1, 2, 4, 8, 16; 3, 6, 12; 5, 10, 20; 7, 14; 9, 18; and 11, 13, 15, 17, 19 alone',
-                'Days with 3, 4, 3, 1 and 2 letters. The totals are 0, 3, 7, 10, 11 and 13. The totals 3 and 13 both leave 3 over, and ten letters lie between them',
+                'Days with 3, 4, 3, 1 and 2 letters. The totals are 0, 3, 7, 10, 11 and 13. The totals 3 and 13 both leave 3, the totals 0 and 10 both leave 0, and ten letters lie between the two of each pair',
                 'Two scales. On the first, 7, 20 and 31 balance 20 and 38. On the second the two weights of 20 are gone, and 7 and 31 balance 38',
-                'Six boxes: the question, choose the things, choose the holes, are there fewer holes, does sharing say it, two share a hole']),
+                'Six boxes: the question, choose the things, choose the holes, are there fewer holes, does sharing help, two share a hole. Broken arrows go back to the choice of the holes']),
     'vi': dict(
-        cm='{} cm', most='nhiều nhất 1,42 cm', cuts=['mười mảnh', 'chín dải', 'chín hình vuông'], verdict=['không phải ở chung', 'chung dải mà xa nhau', 'ở gần nhau'],
-        start='lúc đầu', day='ngày {}', left='thừa: {}', bundles='10 lá thư, vừa đúng hai bó',
+        cm='{} cm', most='nhiều nhất 1,42 cm', cuts=['mười mảnh', 'chín dải', 'chín hình vuông'], verdict=['không phải ở chung', 'chung dải mà quá xa', 'ở gần nhau'],
+        start='lúc đầu', day='ngày {}', left='số dư', bundles='10 lá thư, vừa đúng hai bó',
         both_='đều là 58 gam', without='bỏ gói 20 ở hai bên',
-        road=[('Câu hỏi', 'thế nào là ở chung?'), ('Chọn vật', 'mẩu vụn, tổng dồn, nhóm'), ('Chọn ô', 'hình vuông, dây xích, số dư'),
-              ('Ô ít hơn vật?', 'chưa thì cắt lại'), ('Ở chung có đủ nghĩa?', 'chưa thì cắt lại'), ('Hai vật chung một ô', 'và đó là câu trả lời')],
+        road=[('Câu hỏi', 'ta muốn biết điều gì?'), ('Chọn vật', 'mẩu vụn, tổng dồn, nhóm'), ('Chọn ô', 'hình vuông, dây, số dư'),
+              ('Ô ít hơn vật?', 'chưa thì chọn lại'), ('Ở chung đã đủ chưa?', 'chưa thì chọn lại'), ('Hai vật chung một ô', 'và đó là câu trả lời')],
         titles=['Con tem vuông cạnh 3 cm có mười mẩu vụn bánh. Ông Gurrisk đứng bên cạnh, và cái kẹp mở được 1,5 cm',
-                'Con tem với cùng mười mẩu vụn, cắt theo ba cách. Với mười mảnh thì mỗi mẩu ở một mình. Với chín dải thì có mẩu ở chung một dải nhưng xa nhau. Với chín hình vuông thì hai mẩu chung một hình vuông ở gần nhau',
+                'Con tem với cùng mười mẩu vụn, cắt theo ba cách. Với mười mảnh thì mỗi mẩu ở một mình. Với chín dải thì có mẩu ở chung một dải, nhưng một đoạn thẳng nối hai mẩu cách nhau 2,3 cm. Với chín hình vuông thì hai mẩu chung một hình vuông ở gần nhau',
                 'Một hình vuông cạnh 1 cm. Đường chéo chưa đến 1,42 cm, và hai mẩu vụn trong hình vuông còn gần nhau hơn thế',
                 'Mười dây xích số: 1, 2, 4, 8, 16; 3, 6, 12; 5, 10, 20; 7, 14; 9, 18; còn 11, 13, 15, 17, 19 đứng một mình',
-                'Các ngày có 3, 4, 3, 1 và 2 lá thư. Các tổng dồn là 0, 3, 7, 10, 11 và 13. Hai tổng 3 và 13 cùng thừa 3, và ở giữa có mười lá thư',
+                'Các ngày có 3, 4, 3, 1 và 2 lá thư. Các tổng dồn là 0, 3, 7, 10, 11 và 13. Hai tổng 3 và 13 cùng dư 3, hai tổng 0 và 10 cùng dư 0, và giữa mỗi đôi có mười lá thư',
                 'Hai cái cân. Ở cân thứ nhất, 7, 20 và 31 cân bằng với 20 và 38. Ở cân thứ hai không còn hai gói 20, và 7 cùng 31 cân bằng với 38',
-                'Sáu khung: câu hỏi, chọn vật, chọn ô, ô có ít hơn vật không, ở chung có đủ nghĩa không, hai vật chung một ô']),
+                'Sáu khung: câu hỏi, chọn vật, chọn ô, ô có ít hơn vật không, ở chung đã đủ chưa, hai vật chung một ô. Các mũi tên nét đứt quay lại chỗ chọn ô']),
 }
 
 
@@ -88,6 +88,10 @@ def three(t, num):
         x = 20 + k * 230
         s.text(x + 99, 24, t['cuts'][k], bold=True)
         stamp(s, x, 42, 66, k)
+        if k == 1:
+            a, b = max(share(CUTS[1]), key=lambda v: dist(*v))
+            (x1, y1), (x2, y2) = [(x + c[0] * 66, 42 + c[1] * 66) for c in (a, b)]
+            s.line(x1 + 7, y1 + .4, x2 - 7, y2 - .4, '#a34f00', 4)
         s.text(x + 99, 264, t['verdict'][k])
     return s
 
@@ -124,7 +128,7 @@ def chains(t, num):
 
 
 def totals(t, num):
-    s = Sheet(700, 210)
+    s = Sheet(700, 230)
     x = [36 + n * 48 for n in TOTALS]
     y = 130
     s.line(x[0], y, x[-1], y, INK, 3)
@@ -135,12 +139,13 @@ def totals(t, num):
         s.text(m, y - 34, t['day'].format(k + 1), size=15)
         s.text(m, y - 14, f'+{n}', size=15)
     for k, n in enumerate(TOTALS):
-        on = LEFT[k] == 3
-        s.dot(x[k], y, ORANGE if on else BLUE, 15)
+        pair = {3: ORANGE, 0: BLUE}.get(LEFT[k])
+        s.dot(x[k], y, pair or '#85858d', 15)
         s.text(x[k], y + 6, n, '#fff', bold=True)
-        s.text(x[k], y + 38, LEFT[k], bold=on, size=18 if on else 16)
-    s.text(x[1], y + 62, t['left'].format(LEFT[1]), size=15)
-    s.text(x[5], y + 62, t['left'].format(LEFT[5]), size=15)
+        s.text(x[k], y + 38, LEFT[k], pair and {ORANGE: '#a34f00'}.get(pair, pair) or INK, bold=bool(pair), size=18 if pair else 16)
+    s.text((x[1] + x[2]) / 2, y + 38, t['left'], size=15)
+    s.path(f'M{x[0]} {y + 48}V{y + 62}H{x[3]}V{y + 48}', stroke=BLUE, width=2.5)
+    s.text((x[0] + x[3]) / 2, y + 82, t['bundles'], bold=True)
     s.path(f'M{x[1]} {y - 60}V{y - 78}H{x[5]}V{y - 60}', stroke=ORANGE, width=2.5)
     s.text((x[1] + x[5]) / 2, y - 88, t['bundles'], bold=True)
     s.text(x[0], y - 24, t['start'], size=15)
@@ -179,6 +184,8 @@ def parcels(t, num):
 def road(t, num):
     s = Sheet(700, 215)
     s.road(t['road'])
+    for x1, x2 in ((670, 670), (390, 520)):      # back to the choice of the holes
+        s.arrow(x1, 130, x2, 85, ORANGE, 2, '5 4')
     return s
 
 
