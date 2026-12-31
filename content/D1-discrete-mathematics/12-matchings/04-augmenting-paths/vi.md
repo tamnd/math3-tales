@@ -106,7 +106,7 @@ Trong hình vẽ ấy không chỗ nào cần đến hai bên. Đó là định 
 
 Sáng thứ Năm, ngồi ăn sáng có bảy người ngủ tạm đủ giấc và một bác thư ký. Ai cũng đã có một chỗ hợp với mình. Nhưng thế không có nghĩa là ai cũng vừa lòng. Bà cô hai cả đêm cứ nhìn sang giường 3, còn chú thổi kèn thì muốn nói chuyện về chỗ gió lùa.
 
-Ở bàn bên kia, nơi các nhạc sĩ ngồi, tình hình còn gay hơn. Tối hôm trước ngày tiệc sẽ có mấy tiết mục song tấu, mỗi tiết mục gồm một ca sĩ và một người chơi đàn. Bác thư ký có thể dùng đèn lồng mà ghép đôi cho họ. Nhưng một cô ca sĩ và cô nghệ sĩ đàn hạc đã chụm đầu to nhỏ với nhau. Hai cô quý nhau hơn bất cứ ai mà bác thư ký sẽ ghép cho. Một cách ghép ai cũng có đôi thì dùng làm gì, nếu có hai người rủ nhau trốn đi? Và có cách ghép nào mà không ai muốn trốn không?
+Ở bàn bên kia, nơi các nhạc sĩ ngồi, tình hình còn gay hơn. Tối hôm trước ngày tiệc sẽ có mấy tiết mục song tấu, mỗi tiết mục gồm một ca sĩ và một người đệm nhạc. Bác thư ký có thể dùng đèn lồng mà ghép đôi cho họ. Nhưng một cô ca sĩ và cô nghệ sĩ đàn hạc đã chụm đầu to nhỏ với nhau. Hai cô quý nhau hơn bất cứ ai mà bác thư ký sẽ ghép cho. Một cách ghép ai cũng có đôi thì dùng làm gì, nếu có hai người rủ nhau trốn đi? Và có cách ghép nào mà không ai muốn trốn không?
 
 ## Bí mật toán học
 
