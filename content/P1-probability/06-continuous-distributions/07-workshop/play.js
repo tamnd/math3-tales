@@ -39,7 +39,7 @@ Tales.start('early-change', (box, lang) => {
     for (const [a, c] of it.seen) kids.push(el('circle', { cx: x(a), cy: y(c), r: a === it.age ? 8 : 5, fill: it.colour, stroke: '#fff', 'stroke-width': 1.5 }));
     svg.replaceChildren(...kids);
   }
-  const named = a => a === NEVER ? (vi ? 'không thay sớm' : 'no early change') : (vi ? `thay khi đã cháy ${a} ${unit()}` : `change at ${a} ${unit()}`);
+  const named = a => a === NEVER ? (vi ? 'không thay sớm' : 'no early change') : (vi ? `thay khi đã cháy ${a} ${unit()}` : `change at ${a} ${a === 1 ? 'hour' : unit()}`);
   function tell() {
     const c = it.seen.get(it.age), best = [...it.seen].reduce((p, q) => q[1] < p[1] - 1e-9 ? q : p), many = it.seen.size > 3;
     if (!row.length) {
