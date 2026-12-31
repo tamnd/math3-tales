@@ -1,251 +1,198 @@
 ---
-title: Một nơi không phải một bước
+title: Ba bước đông, một bước bắc
+form: 2
+quote: "Cháu có lạc đâu. Chỉ tại nhà ga không còn ở chỗ lúc cháu đi."
+by: "Oliver, mẩu giấy ghim trên vách kho cỏ"
 ---
 
-::: riddle
-| Tôi có chiều dài, tôi chỉ về một phía,
-| mà không có cửa, chẳng có nhà.
-| Đặt tôi ở đây hay đem ra ngoài kia,
-| tôi vẫn là tôi, không khác mà.
+Đường sắt chạy đến chân núi, ngước lên nhìn một cái, rồi quyết định rằng đi thế là đủ xa. Bởi vậy nhà ga cuối cùng nằm đúng ở chỗ ấy. Hai thanh ray dừng lại trước một thanh gỗ chắn, còn phía sau thanh gỗ chỉ có sườn dốc, nắng và gió.
 
-*Chương 1. Nhà ga cuối cùng*
+Alice và Oliver xuống tàu cùng giáo sư Abel, hai chiếc túi và con mèo đen Euclid. Con mèo ấy không nói bao giờ, mà cũng chưa ai hỏi nó vì sao. Người mời họ tới đây là bà Sevlumma, người vẽ bản đồ. Bà chỉ vẽ một vật sau khi đã đến đứng tận bên cạnh vật ấy, cho nên bản đồ của bà còn trắng rất nhiều chỗ.
+
+Trong phòng đợi có một lò sưởi, một chiếc ghế dài và một ô cửa nhỏ, phía trên treo tấm biển: *Nhận giữ hành lý. Hành khách nào sợ công thức, xin gửi nỗi sợ tại đây. Chúng tôi cất nơi khô ráo và trả lại vào giờ tàu tối.* Oliver hỏi giá bao nhiêu. Không mất đồng nào cả, thế là cậu đẩy một bọc khá to qua ô cửa. Nếu bạn cũng có một bọc như vậy thì trên kệ vẫn còn chỗ. Ở vùng núi này, người ta cho bạn xem sự vật trước, công thức đến sau, mà công thức chẳng qua là cách viết ngắn lại điều bạn đã nhìn thấy. Người giữ đồ bảo rằng phần lớn các bọc ấy chẳng ai quay lại lấy.
+
+Bà Sevlumma đợi ở cuối sân ga, chỗ nhìn được khắp cả vùng.
+
+"Trên đường ray, chỉ một con số là biết mình đang ở đâu," bà nói. "Có một lối tới và một lối lui. Còn ở đây, muốn đi hướng nào cũng được, và mỗi hướng dốc một kiểu. Cứ hỏi đường lên núi mà xem, người ta sẽ bảo: ở đây, lên là lối kia. Đi thêm mười bước rồi hỏi lại, họ chỉ sang lối khác."
+
+Có hai điều bà muốn biết từ nhiều năm nay, và đó cũng là hai câu hỏi của cả tập sách này. Khi muốn đi hướng nào cũng được, thì tính từ đây, độ cao, cái lạnh, lớp tuyết dày mỏng thay đổi ra sao? Và khi cộng tất cả những mẩu nhỏ lại, ta được gì: cả ngọn núi có bao nhiêu tuyết, bao nhiêu nước từ đó chảy xuống? Nhưng trước hết phải nói được "đây" là đâu. Đó là việc của câu chuyện này.
+
+Nói xong bà đi trước để trông nồi súp. Khi mọi người ra tới cửa nhà ga, trên cánh cửa đã có một dòng phấn:
+
+**Súp: 3 đông, 1 bắc**
+
+Các con số ấy đếm ô vuông trên bản đồ của bà, mỗi ô rộng một trăm mét. Dòng chữ này chỉ nơi nào?
+
+## Một lời nhắn, hai người đọc
+
+Oliver đọc đó là một địa chỉ. Ở làng này, mọi thứ được đếm từ lò sưởi trong phòng đợi. Vậy là từ lò sưởi, cậu đi ba ô về phía đông, một ô về phía bắc, và đứng trước một ngôi nhà gỗ có khói bay trên ống khói.
+
+Alice thì ra giếng rửa tay trước đã, mang theo lời nhắn trong đầu. Cô bé cũng đi ba ô đông, một ô bắc, chỉ có điều cô bắt đầu từ giếng. Cô đứng trước một kho đầy cỏ khô. Trong kho có một con bê, và con bê đã ăn xong.
+
+![Hình 1. Cùng một lời nhắn, đi từ lò sưởi, từ giếng và từ cầu. Cả ba mũi tên đều dài ba ô về phía đông và một ô về phía bắc.](figs/01-vi.svg)
+
+| Xuất phát | Nằm ở | Ba đông, một bắc | Tới nơi thì gặp |
+|---|---|---|---|
+| Lò sưởi | $(0;0)$ | $(3;1)$ | Nhà gỗ có súp |
+| Giếng | $(1;2)$ | $(4;3)$ | Kho cỏ |
+| Cầu | $(-2;1)$ | $(1;2)$ | Giếng |
+
+Trong mỗi cặp, số thứ nhất đếm số ô về phía đông, số thứ hai đếm số ô về phía bắc. Dấu trừ biến đông thành tây, biến bắc thành nam. Với giếng, ta tính $1+3=4$ và $2+1=3$: đông cộng với đông, bắc cộng với bắc.
+
+Oliver giảng cho Alice rằng cô đã đi sai. Alice giảng cho Oliver rằng cậu chỉ gặp may. Ai nghe cũng nghĩ phải có một người sai, thế mà người nào cũng chứng minh được mình đã làm đúng từng chữ trên cửa. Bà Sevlumma, tay còn cầm muôi, nhìn lại nét chữ của mình. Bà bảo rằng một nửa số khách của bà coi đó là địa chỉ, nửa kia coi đó là một chuyến đi, và chỉ nhìn vết phấn thì chính bà cũng không biết là cái nào.
+
+## Địa điểm và chuyến đi viết giống hệt nhau
+
+Một bộ số có thể đọc theo hai cách.
+
+Đọc như một địa điểm, $(3;1)$ là một chỗ trên bản đồ, chỗ có súp. Khi ấy ta gọi nó là một **điểm**.
+
+Đọc như một chuyến đi, $(3;1)$ là "sang đông ba ô, lên bắc một ô", đang đứng ở đâu thì đi từ đó. Khi ấy ta gọi nó là một **vector**, và vẽ thành mũi tên. Mũi tên có độ dài, có hướng, nhưng không có nhà. Ba mũi tên trong Hình 1 là cùng một vector, vẽ từ ba chỗ xuất phát.
+
+Cả hai lần, hai con số ấy đều gọi là **tọa độ**. Trên giấy không ghi đang nói theo cách nào, nên người đọc phải tự hỏi: kể từ đâu?
+
+Địa chỉ cũng là một chuyến đi. Đó là chuyến đi từ một chỗ xuất phát mà mọi người đã thống nhất từ lâu, lâu đến mức chẳng ai buồn nhắc nữa. Chỗ xuất phát ấy, có địa chỉ $(0;0)$, gọi là **gốc tọa độ**. Mà ở làng này, đến cái gốc cũng chưa ngã ngũ. Mùa đông, người ta đếm từ lò sưởi. Mùa hè chẳng ai muốn lại gần lò sưởi, nên người ta đếm từ giếng.
+
+![Hình 2. Vẫn ba nơi ấy với hai gốc tọa độ. Nét đứt là cặp trục mùa đông đi qua lò sưởi, nét liền là cặp trục mùa hè đi qua giếng.](figs/02-vi.svg)
+
+| | Mùa đông, đếm từ lò sưởi | Mùa hè, đếm từ giếng |
+|---|---:|---:|
+| Địa chỉ nhà gỗ | $(3;1)$ | $(2;-1)$ |
+| Địa chỉ kho cỏ | $(4;3)$ | $(3;1)$ |
+| Chuyến đi từ nhà gỗ tới kho cỏ | $(1;2)$ | $(1;2)$ |
+
+Muốn có địa chỉ mùa hè, hãy lấy địa chỉ mùa đông trừ đi $(1;2)$, tức là trừ đi cái giếng: với nhà gỗ, $3-1=2$ và $1-2=-1$. Mùa hè, con bê ở số $(3;1)$, và ai đọc lời nhắn trên cửa vào tháng Bảy sẽ được mời ăn cỏ. Hai cách đọc khác nhau chính ở chỗ này. Dời gốc đi thì địa điểm nào cũng mang số mới. Còn chuyến đi từ nơi này sang nơi kia vẫn giữ nguyên số cũ, vì mặt đất nằm giữa có xê dịch gì đâu.
+
+::: {.verse}
+**Ba đông một bắc**
+
+| Ba đông một bắc ra đi,
+| Gõ từng cánh cửa thầm thì hỏi thuê.
+| "Nhà anh ở xóm hay quê?"
+| "Tôi không có chỗ đi về, chỉ đi."
+|
+| Đặt lò, đặt giếng, lạ kỳ,
+| Đích tuy mỗi khác, bước thì như nhau.
+| Muốn tìm, nhớ hỏi một câu:
+| Ba đông một bắc từ đâu, hỡi người?
 :::
 
-::: sofar
-**Chuyện đã qua.** Khi băng bắt đầu tan, bưu điện mang đến cho Oliver và Alice một chiếc ống. Trong ống có tấm bản đồ vùng núi, và ở giữa bản đồ là một mảng trắng. Không có thư. Chỉ có một mẩu giấy chép một câu đố, và dưới câu đố là một dòng: "Nhà ga cuối cùng, thứ Hai đầu tiên của tháng Ba. Nhớ mang ủng." Thế là từ hôm qua đến giờ, Oliver, Alice, giáo sư Abel và con mèo đen Euclid ngồi trên tàu. Họ có ủng. Ủng thuê, tính tiền theo từng nửa giờ.
+## Đó trừ đây
+
+Ăn súp xong thì tới việc. Bà Sevlumma cần biết đường đi từ một cây thông tới một mỏ đá. Cả hai đều nằm trên sườn dốc, nên cần thêm số thứ ba, cho biết chỗ ấy cao hơn lò sưởi bao nhiêu. Cây thông ở $\mathbf p=(2;3;2)$, mỏ đá ở $\mathbf q=(1;1;3)$. (Một chữ in đậm đứng thay cho cả bộ số.)
+
+Chuyến đi phải biến những số của cây thông thành những số của mỏ đá. Vậy với từng số, ta hỏi ở đó có bao nhiêu, rồi trừ đi số ở đây:
+
+| | Đông | Bắc | Lên cao |
+|---|---:|---:|---:|
+| Đó: mỏ đá $\mathbf q$ | 1 | 1 | 3 |
+| Đây: cây thông $\mathbf p$ | 2 | 3 | 2 |
+| Chuyến đi $\mathbf q-\mathbf p$ | −1 | −2 | 1 |
+
+Sang tây một ô, xuống nam hai ô, lên cao một ô. "Đó trừ đây" là câu đáng nhớ, và phải nhớ đúng thứ tự. Oliver làm ngược lại, được $(1;2;-1)$, rồi hăm hở đi về phía đông. Đó vẫn là một chuyến đi đàng hoàng, có điều nó dẫn từ mỏ đá về cây thông.
+
+![Hình 3. Chuyến đi từ cây thông tới mỏ đá, trong không gian và trên bản đồ phẳng. Trên bản đồ, độ cao ghi trong ô vuông nhỏ.](figs/03-vi.svg)
+
+Hai chuyến đi nối nhau gộp thành một chuyến. Đi $(3;1)$ rồi đi $(-1;2)$ thì tất cả là $(2;3)$. Đổi thứ tự cũng tới đúng chỗ ấy, vì $3+(-1)$ và $(-1)+3$ là cùng một số. Một chuyến đi còn có thể kéo giãn: gấp đôi $(3;1)$ là $(6;2)$, một nửa là $\left(\frac32;\frac12\right)$, còn nhân với trừ một thì được $(-3;-1)$, tức là đường về.
+
+![Hình 4. Bên trái, hai chuyến đi theo cả hai thứ tự. Bên phải, một chuyến đi được nhân với 2, với một nửa và với −1.](figs/04-vi.svg)
+
+Chừng ấy đủ để hẹn nhau uống trà. Alice đứng ở cây thông, Oliver đứng ở mỏ đá, và hai người muốn gặp nhau giữa đường. Từ cây thông, ta đi một nửa chuyến:
+
+$$\mathbf p+\tfrac12(\mathbf q-\mathbf p)=\tfrac12(\mathbf p+\mathbf q)=\left(1\tfrac12;\ 2;\ 2\tfrac12\right)$$
+
+Thay $\frac12$ bằng một phần $t$ khác, ta tới một chỗ khác trên đường: $t=0$ là ở cây thông, $t=1$ là ở mỏ đá, còn $t$ nằm giữa thì chỗ ấy cũng nằm giữa. Tất cả những chỗ đó gộp lại là **đoạn thẳng** nối $\mathbf p$ với $\mathbf q$.
+
+## Con la thứ tư
+
+Trước cửa có bốn con la đang thồ bao. (Con la là con của lừa và ngựa, và nó giống cả hai bên ở tính bướng.) Hôm thứ Hai chúng chở $(1;2;3;4)$ bao: con thứ nhất một bao, con thứ hai hai bao, và cứ thế. Hôm thứ Ba chúng chở $(2;0;3;6)$. Có gì thay đổi? Đó trừ đây: $(1;-2;0;2)$. Con thứ nhất thêm một bao, con thứ hai bớt hai bao, con thứ ba không thấy gì, còn con thứ tư thì thấy khá rõ.
+
+![Hình 5. Số bao của bốn con la trong hai ngày, và phần thay đổi. Phần thay đổi là một chuyến đi có bốn con số.](figs/05-vi.svg)
+
+Oliver định vẽ chuyến đi ấy thành mũi tên. Cậu dành hướng đông cho con thứ nhất, hướng bắc cho con thứ hai, hướng lên cao cho con thứ ba. Đến đó thì hết hướng, và con la thứ tư nhìn cậu. Mũi tên này không ai vẽ được. Nhưng từ lúc ăn súp tới giờ, ta cộng từng số, trừ từng số, nhân từng số, và chưa lần nào phải nhờ đến hình vẽ để tính. Vì thế bộ số dài bao nhiêu, phép tính cũng chẳng bận tâm. Tất cả các bộ hai số gộp lại gọi là $\mathbb R^2$, tất cả các bộ $n$ số gọi là $\mathbb R^n$. Bốn con la sống trong $\mathbb R^4$, và xem ra chúng thấy ở đó cũng dễ chịu.
+
+Chuyến hàng nào cũng ghép được từ những chuyến nhỏ nhất. Gọi $\mathbf e_1$ là một bao trên lưng con thứ nhất, các con kia đi không; $\mathbf e_2$ là một bao trên lưng con thứ hai, và cứ thế. Khi đó chuyến hôm thứ Hai là $1\mathbf e_1+2\mathbf e_2+3\mathbf e_3+4\mathbf e_4$. Trên bản đồ, $\mathbf e_1=(1;0)$ là một ô sang đông, $\mathbf e_2=(0;1)$ là một ô lên bắc.
+
+## Điều mà mỗi nơi đều biết
+
+Bây giờ ta đã nói được "đây" là đâu, bà Sevlumma có thể quay lại với câu hỏi của bà. Người vẽ bản đồ hỏi từng nơi: chỗ này cao bao nhiêu, lạnh bao nhiêu, tuyết dày bao nhiêu? Một quy tắc trả lời mỗi nơi bằng một con số gọi là một **hàm số** của nơi ấy. Ở đồng cỏ sau nhà ga, bà đo được quy tắc sau: tại chỗ $(x;y)$, tuyết dày $xy$ gang tay.
+
+| Tuyết (gang tay) | 1 đông | 2 đông | 3 đông |
+|---|---:|---:|---:|
+| 3 bắc | 3 | 6 | 9 |
+| 2 bắc | 2 | 4 | 6 |
+| 1 bắc | 1 | 2 | 3 |
+
+Đi thêm một ô sang đông thì tuyết dày thêm bao nhiêu? Oliver nhìn hàng dưới cùng và nói một gang. Alice nhìn hàng trên cùng và nói ba gang. Lần này không ai cãi ai. Cả hai cùng hỏi: đi từ đâu? Lại còn câu hỏi thứ hai, câu mà trên đường ray chẳng ai phải hỏi: đi về hướng nào?
+
+![Hình 6. Đồng cỏ nhìn từ trên xuống. Mỗi đường cong nối những chỗ có tuyết dày bằng nhau. Hai mũi tên là cùng một chuyến đi, một ô sang đông, ở hai chỗ khác nhau.](figs/06-vi.svg)
+
+Những đường cong trong Hình 6 là các **đường mức**. Đi dọc một đường mức thì hàm số giữ nguyên một giá trị, nhờ vậy một tờ giấy phẳng cũng kể được một thứ có chỗ cao chỗ thấp. Cũng có khi một nơi trả lời bằng nhiều con số. Hỏi về gió, ta được hai số, gió thổi sang đông bao nhiêu và lên bắc bao nhiêu, và khi ấy ở mỗi nơi có một mũi tên.
+
+## Con đường đã đi
+
+![Hình 7. Những việc làm được với một bộ số. Câu hỏi đầu tiên là đếm từ đâu.](figs/07-vi.svg)
+
+Buổi tối, bà Sevlumma viết thêm mấy chữ lên cửa: *kể từ lò sưởi*. Từ đó ai cũng tìm được nồi súp. Giáo sư ghi thêm ở dưới, bằng nét chữ nhỏ hơn:
+
+::: {.verse}
+**Lời dặn trên cánh cửa**
+
+| Cùng đo từ một cửa ga,
+| Ba đông một bắc là nhà có canh.
+| Còn đo từ gót chân anh,
+| Ba đông một bắc chỉ thành lối đi.
+| Từ đây sang đó, ta ghi:
+| Lấy nơi kia trước, trừ đi nơi này.
+| Bốn la bốn số hôm nay,
+| Tranh không vẽ nổi, phép này vẫn xong.
 :::
 
-Đường ray hết, nên tàu cũng dừng.
-
-Nó vừa chui ra khỏi một bức tường tuyết, qua cái lỗ to đúng bằng một con tàu. Trước mũi tàu còn mười mét đường ray, một chiếc đồng hồ trên cột, rồi đến bức tường tuyết thứ hai. Đầu máy thở phì một hơi. Có người mở cửa toa từ bên ngoài. Đó là một bà bé nhỏ, mái tóc bạc còn dính sương giá, và bà nhìn xuống chân họ.
-
-"Ủng thuê," bà nói.
-
-"Tính theo nửa giờ ạ," Oliver nói.
-
-"Thuê từ bao giờ?"
-
-"Từ mùa thu ạ."
-
-"Vậy thì đây là những đôi ủng đắt nhất vùng núi," bà nói. Bà đeo sau lưng một cuộn giấy, như người ta đeo ống tên. "Ta là Sevlumma. Tấm bản đồ là ta gửi. Xuống đi, kẻo sương mù xuống trước."
-
-## Mảng trắng
-
-Chẳng thấy làng đâu cả. Chỉ có tuyết, và từ trong tuyết nhô lên những ống khói. Ống khói nào cũng treo một tấm biển ghi hai con số.
-
-"Làng ở bên dưới," Sevlumma nói. "Tháng Ba, chúng ta sống từ mái nhà trở xuống. Ở đây, số thứ nhất là đi về đông bao xa, số thứ hai là đi về bắc bao xa. Mỗi ô một trăm mét. Đếm từ chiếc đồng hồ." Tấm biển dưới đồng hồ ghi 0, 0. "Đồng hồ thì không bao giờ bị tuyết lấp. Phải có ai đó biết mấy giờ chứ."
-
-Bà quỳ xuống sân ga và trải ra một tấm bản đồ, to hơn tấm trong ống. Alice chưa từng thấy bản đồ nào vẽ kỹ đến thế. Dòng suối nào cũng có đủ khúc quanh, tảng đá nào cũng có bóng. Và ở chính giữa, rộng chín ki-lô-mét, không có gì hết.
-
-![Hình 1. Nơi đường ray hết. Ngôi làng nằm dưới tuyết, còn mảng trắng nằm trên bản đồ.](figs/1-platform.svg)
-
-Oliver rút cây bút chì giắt sau tai. "Bà vẽ chưa xong," cậu tốt bụng nhắc.
-
-Cậu còn chưa kịp thấy tay bà động đậy. Cây bút chì đã biến mất, và nằm sau tai *bà*.
-
-"Trong ấy có gì ạ?" Alice hỏi.
-
-"Ta không biết."
-
-"Nhưng bà vẽ tấm bản đồ này mà!"
-
-"Vì thế nó mới trắng," Sevlumma nói. "Ở đây, sếu làm tổ trong ấy. Không ai bước vào, cũng không ai bay qua, dù chỉ là thả diều. Đến lúc tuyết tan, một đám mây sẽ nằm xuống đó và ngủ đến giữa hè mới dậy." Bà đặt ngón tay lên mép mảng trắng. "Chung quanh là một dải núi cao. Đó là vành núi. Trên vành núi có tám cột đá của các Nhà Đo Đạc Đầu Tiên. Đến đó thì được. Đứng cạnh từng cột đá thì được."
-
-"Vậy là đi đủ một vòng rồi vẫn biết đúng bằng lúc chưa đi," Oliver nói.
-
-"Ai cũng bảo thế," Sevlumma nói. "Đến giữa hè sếu bay đi, và người chăn cừu ở Cánh Đồng Cao lùa ba nghìn con cừu tới. Nếu trong ấy có nước, họ đi vào. Nếu không có, họ phải vòng qua sông băng, mất một tuần. Mà họ phải chọn *trước khi* đám mây dậy. Nên họ hỏi ta. *Đi vào, hay đi vòng?*"
-
-"Thế bà trả lời sao ạ?"
-
-Sevlumma cuộn bản đồ lại. "Ta nói là ta chưa vào đó."
-
-Giáo sư đã tháo kính ra lau rồi quên đeo lại. "Không được nhìn, mà phải biết," ông nói khẽ. "Thưa bà, tôi chờ một câu hỏi như thế đã nhiều năm. Cái rìa của một vật biết được bao nhiêu về phần giữa của nó?"
-
-"Vì vậy ta mới gửi ba tấm vé," Sevlumma nói.
-
-## Người đứng nhầm mái nhà
-
-Đâu đó trong màn trắng có tiếng chuông.
-
-"Đấy là Barsev, dắt la chở chuyến hàng đầu tiên," Sevlumma nói. "Và ông ấy đang ở sai chỗ, vì ông ấy ở đằng kia, còn lán của ta ở *đằng này*." Bà chỉ bằng cả hai tay. "Hàng phải gom về một chỗ trước khi sương mù mở ra một lỗ. Mỗi lỗ chỉ được ba tiếng, và chẳng ai biết bao giờ có lỗ sau. Ta đã để lại mẩu giấy ở giếng cho ông ấy. Trẻ con đọc cũng hiểu."
-
-Họ đi theo tiếng chuông. Dưới chân một ống khói có một người đàn ông rất to lớn, đội mũ nỉ, ngồi tựa lưng vào gạch ấm. Một con la đang ngắm cảnh, dù chẳng có cảnh nào. Tấm biển ghi 5, 3.
-
-"Ba về đông, một về bắc," người đàn ông nói và giơ mẩu giấy lên. "Tôi đây."
-
-"Lán ở ba, một cơ mà!" Oliver nói. "Đây là năm, ba. Bác đếm nhầm rồi."
-
-"Tôi đếm giỏi lắm," Barsev nói. Ông không giận. "Tôi ở chỗ giếng. Mẩu giấy ở chỗ giếng. Tôi đi ba về đông và một về bắc."
-
-"Nhưng phải bắt đầu từ đồng hồ chứ ạ!"
-
-"Lúc ấy tôi có ở đồng hồ đâu," Barsev nói. "Ai mà chẳng đi từ chỗ mình đang đứng. Tôi chưa thấy người nào đi kiểu khác."
-
-![Hình 2. Mẩu giấy ghi "ba về đông, một về bắc". Barsev hiểu đó là quãng đường phải đi, và ông đi từ giếng.](figs/1-roofs.svg)
-
-Oliver hít một hơi thật sâu. Khi người ta không hiểu điều gì, mình phải nói lại lần nữa, to hơn. "BA VỀ ĐÔNG, MỘT VỀ BẮC!" cậu gọi.
-
-Barsev nhìn cậu một lúc. Rồi ông đứng dậy, nắm dây cương và dắt la đi, ba ô về đông, một ô về bắc. Sương mù khép lại sau lưng ông. Tiếng chuông nhỏ dần.
-
-"Bác ấy đi sai đường rồi," Oliver nói.
-
-"Bác ấy đi đúng đường *anh* chỉ," Alice nói.
-
-Giếng có biển 2, 2. Lán có biển 3, 1. Barsev giờ ở ngoài kia, và người ta bảo gì ông làm đúng thế, tính từ chỗ ông đang đứng. Ông đang ở đâu? Và phải gọi thế nào để ông về tới lán? Bạn hãy thử trước khi đọc tiếp.
-
-::: {.play #snow-roofs}
-![](figs/play-still.svg)
-
-**Mái nhà dưới tuyết.** Hãy đưa Barsev đến đúng chỗ bằng một tiếng gọi. Bạn chọn ông đi bao nhiêu về phía đông, bao nhiêu về phía bắc, rồi gọi. Đi về tây là số âm, đi về nam cũng là số âm. Ông đi từ chỗ đang đứng và không bao giờ kêu ca. Nếu chơi trên giấy, bạn kẻ ô vuông, đặt một cái khuy áo vào chỗ ông đứng, và nói bước đi trước khi nhấc khuy.
-:::
-
-"Lúc nãy bác ấy ở năm, ba," Alice nói. "Rồi bác ấy đi thêm ba và một của anh. Vậy là đang ở tám, bốn." Cô lấy ngón tay vẽ lên tuyết. "Bác ấy phải về ba, một. Anh không thể gọi cái nơi bác ấy *cần đến*. Bác ấy không làm theo nơi. Bác ấy làm theo bước. Nên phải trừ đi chỗ bác ấy đang đứng." Cô khum hai tay lên miệng. "NĂM VỀ TÂY! BA VỀ NAM!"
-
-Một lúc lâu chỉ có sương mù. Rồi tiếng chuông quay lại, từ phải sang trái, ngang qua trước mặt họ, rồi xuống dưới, cho đến khi nó ở đúng chỗ tay trái Sevlumma vẫn chỉ từ nãy đến giờ.
-
-"Ba trừ tám," Alice nói. "Một trừ bốn."
-
-$$(3,1)-(8,4)=(-5,-3)$$
-
-"Nơi đến trừ nơi đi," Oliver nói. Mặt cậu hơi đỏ, và không phải vì lạnh. "Bác ấy sai hai lần, mà nhìn xem sai thế nào nhé. Lần đầu bác ấy đi quá hai về đông, hai về bắc. Đó là cái giếng! Lần sau bác ấy đi quá năm và ba, đó là mái nhà này. Lần nào bác ấy cũng sai đúng bằng chỗ mình đang đứng."
-
-"Thế nếu đứng ở đồng hồ?" giáo sư hỏi.
-
-"Thì bác ấy đứng ở không, không," Oliver nói. "Khi ấy bác ấy sẽ đi đúng. Giá mẩu giấy để ở đồng hồ, bác ấy đã đến thẳng lán, và ai cũng khen mẩu giấy viết rõ ràng."
-
-"Và chúng ta sẽ chẳng bao giờ nhận ra nó nói được hai điều," Alice nói.
-
-## Số không của Edmund
-
-"Xin hỏi ai đang xua khách hàng của tôi chạy đi chạy lại thế?" có tiếng người nói.
-
-Cách đó hai ô về đông và hai ô về bắc, một nhà kho đã được đào ra khỏi tuyết, vách thẳng, góc vuông. Trên cửa treo tấm biển: *Edmund & Sons, chi nhánh Đỉnh Núi. Bản đồ không có chỗ trống.* Ông chủ đeo tạp dề và để ria mép, cả hai đều sạch bong.
-
-"Đây đã phải đỉnh núi đâu ạ," Oliver nói.
-
-"Nó nằm trên đường lên đỉnh núi," Edmund nói. "Cửa hàng nào chẳng thế."
-
-Một nửa số hàng nằm trong lán của Sevlumma, nửa kia là của ông: dây thừng, cọc, cỏ khô. Ông không muốn khuân chúng đến lán, còn Sevlumma không muốn khuân đồ của bà đến nhà kho. Sau một cuộc nói chuyện ngắn, trong đó mấy chữ "còn lâu" xuất hiện sáu lần, hai người đồng ý gặp nhau ở chính giữa.
-
-"Lán ở ba, một," Oliver nói. "Nhà kho ở bảy, năm. Cộng lại được mười, sáu. Rồi lấy một nửa: năm, ba."
-
-"Vớ vẩn," Edmund nói. Ông gỡ tấm bản đồ của mình trên vách xuống. Không chỗ nào trên đó để trắng, vì chỗ trống là lỗi in. Ở nơi đáng lẽ có mảng trắng là bảng giá thuê ủng. "Nhà kho của tôi ở không, không. Xưa nay vẫn thế. Lán của bà ở bốn về tây và bốn về nam. Cộng lại được trừ bốn, trừ bốn. Rồi lấy một nửa: trừ hai, trừ hai."
-
-"Năm, ba!"
-
-"Trừ hai, trừ hai!"
-
-Hai người cùng chỉ vào một cái ống khói. Barsev đã quay lại xem có chuyện gì, và ông lại ngồi xuống tựa vào nó.
-
-![Hình 3. Hai tấm bản đồ và hai số không. Nơi nào cũng mang số khác, nhưng bước đi thì giống nhau, và điểm chính giữa cũng thế.](figs/1-noughts.svg)
-
-"Ồ," Alice nói. Cô đi từ bản đồ này sang bản đồ kia rồi quay lại. "Hai người nhìn hai cái tổng mà xem. Tổng của anh là mười, sáu, tít ngoài đồng tuyết, chẳng ai ở. Còn tổng của ông là trừ bốn, trừ bốn, chính là cái *lán*. Cùng cộng hai nơi ấy mà ra hai nơi khác nhau."
-
-"Thế ai đúng?" Oliver hỏi.
-
-"Không ai cả. Nơi thì không cộng được. Nhà ga cộng cái giếng thì ra gì? Còn tùy người ta dựng đồng hồ ở đâu." Cô vẽ một mũi tên từ lán đến nhà kho. "Nhưng *bước* từ đây đến đó thì trên cả hai bản đồ đều là bốn về đông, bốn về bắc. Mà nửa bước thì vẫn là một bước. Nên em xuất phát từ lán và đi một nửa."
-
-$$(3,1)+\tfrac12\,(4,4)=(5,3)$$
-
-"Tôi nói rồi mà," Barsev lên tiếng từ chỗ ống khói. "Ba về đông, một về bắc. Tôi đây."
-
-Thế là hàng được chở đến mái nhà sai, vì đó mới là mái nhà đúng. Từ hôm ấy, người ta gọi nó là Lán Một.
+Alice vẫn nghĩ về con la thứ tư. Đường từ giếng tới kho cỏ thì lấy dây mà đo được. Còn chuyến đi từ thứ Hai sang thứ Ba là $(1;-2;0;2)$: thêm một, bớt hai, để yên, thêm hai. Một chuyến đi không ai vẽ được thì dài bao nhiêu?
 
 ## Bí mật toán học
 
-Hai con số có thể nói hai điều. Chúng có thể là một **điểm**, tức là một nơi, và có thể là một **vectơ**, tức là một bước đi. Ta viết cả hai theo cùng một cách, và với ba số hay mười số cũng vậy:
+> $\mathbb R^n$ là tập hợp tất cả các bộ $\mathbf x=(x_1;x_2;\dots;x_n)$ gồm $n$ số thực. Số $x_i$ là **tọa độ** thứ $i$. Một bộ số có thể đọc như một **điểm**, tức là một địa điểm tính từ **gốc tọa độ** $\mathbf 0=(0;\dots;0)$, hoặc như một **vector**, tức là một chuyến đi bắt đầu từ đâu cũng được.
+>
+> **Tổng và tích với một số:** $\mathbf x+\mathbf y=(x_1+y_1;\dots;x_n+y_n)$ và $c\,\mathbf x=(c\,x_1;\dots;c\,x_n)$ với $c$ là một số.
+>
+> **Chuyến đi từ $\mathbf p$ tới $\mathbf q$** là vector $\mathbf q-\mathbf p$.
+>
+> **Đoạn thẳng nối $\mathbf p$ với $\mathbf q$** gồm các điểm $\mathbf p+t(\mathbf q-\mathbf p)$ với $0\le t\le1$. Khi $t=\frac12$ ta được trung điểm $\frac12(\mathbf p+\mathbf q)$.
+>
+> **Cơ sở chính tắc:** $\mathbf e_i$ có số $1$ ở vị trí thứ $i$ và số $0$ ở mọi vị trí khác. Mỗi $\mathbf x$ bằng $x_1\mathbf e_1+\dots+x_n\mathbf e_n$, và không có cách nào khác để ghép $\mathbf x$ từ các $\mathbf e_i$.
+>
+> **Hàm số nhiều biến:** quy tắc $f:\mathbb R^n\to\mathbb R$ cho mỗi điểm $\mathbf x$ một số $f(\mathbf x)$. Mọi điểm có $f(\mathbf x)=c$ hợp thành một **tập mức**. Trong mặt phẳng, tập mức thường là một đường mức. Quy tắc $F:\mathbb R^n\to\mathbb R^m$ cho ra một bộ $m$ số, và mỗi số là một hàm số riêng, gọi là một thành phần của $F$.
 
-$$x=(x_1,\dots,x_n)$$
+Cách đọc các ký hiệu: $\mathbb R$ là tập các số thực, còn chữ $n$ nhỏ cho biết mỗi bộ có bao nhiêu số. Mũi tên trong $f:\mathbb R^n\to\mathbb R$ cho biết cái gì đi vào và cái gì đi ra: đi vào là một bộ số, đi ra là một số. Tổng của hai điểm như $\mathbf p+\mathbf q$ phụ thuộc vào gốc tọa độ, nên riêng nó không phải là một chỗ trên mặt đất. Nửa tổng thì phải: đo từ lò sưởi hay từ giếng, trung điểm vẫn là một chỗ.
 
-Tất cả những dãy số ấy hợp lại gọi là $\mathbb R^n$. Được phép làm gì với chúng là tùy ở chỗ chúng có nghĩa gì:
+## Sổ tay của Alice
 
-| | ra | ví dụ |
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| nơi − nơi | một bước | lán − mái nhà |
-| nơi + bước | một nơi | Barsev đi |
-| bước + bước | một bước | ông đi hai lần |
-| nửa bước | một bước | ông ngồi nghỉ giữa đường |
-| nơi + nơi | không ra gì | tùy vào đồng hồ |
+| Điểm | Ngôi nhà gỗ ở ba đông một bắc | Nói một vật nằm ở đâu |
+| Vector | Một lời nhắn, ba chỗ xuất phát | Nói cách đi từ vật này sang vật kia |
+| Gốc tọa độ | Mùa đông lò sưởi, mùa hè giếng | Thống nhất chỗ bắt đầu cho mọi địa chỉ |
+| Đó trừ đây | Từ cây thông tới mỏ đá | Tìm chuyến đi giữa hai nơi |
+| $\mathbb R^n$ | Bốn con la thồ bao | Tính với những thứ không ai vẽ được |
+| Hàm số nhiều biến | Đồng cỏ có $xy$ gang tuyết | Hỏi từ đây một thứ thay đổi ra sao |
 
-Bước từ $x$ đến $y$ là $y-x$: nơi đến trừ nơi đi. Nếu dời số không đi, mọi nơi đều đổi số, còn mọi bước giữ nguyên số của mình.
+## Thử nghĩ xem
 
-Xuất phát từ $x$ và đi được phần $t$ của quãng đường tới $y$, ta đến
+1. Chuyến đi từ cầu tới nhà gỗ là gì, vào mùa đông và vào mùa hè?
+2. Hôm thứ Tư, số bao lại thay đổi đúng như từ thứ Hai sang thứ Ba. Ta được bộ số nào? Bộ số ấy có gì lạ?
+3. Trên đoạn thẳng từ cây thông tới mỏ đá, có chỗ nào cao hơn lò sưởi $2\frac14$ ô không? Còn điểm $(0;-1;4)$ có nằm trên đoạn thẳng ấy không?
 
-$$x+t\,(y-x)\qquad 0\le t\le1$$
-
-Với $t=0$ đó là $x$, với $t=1$ đó là $y$, và với $t=\frac12$ đó là điểm chính giữa, $\frac12(x+y)$. Vì vậy nửa tổng của hai nơi thì có nghĩa, dù bản thân cái tổng thì không. Tất cả các điểm này hợp thành **đoạn thẳng** nối $x$ và $y$.
-
-![Hình 4. Đoạn thẳng từ lán đến nhà kho. Con số ở mỗi điểm cho biết đã đi được bao nhiêu phần của bước.](figs/1-segment.svg)
-
-## Thử tại nhà: người biết vâng lời
-
-Bạn đặt một món đồ nhỏ ở đâu đó trên sàn nhà và nhờ một người chịu làm đúng từng lời bạn nói. Người ấy nhắm mắt lại. Bạn chỉ được nói một câu có hai con số: bao nhiêu bàn chân về phía cửa sổ, và bao nhiêu về phía cửa ra vào.
-
-Nếu món đồ cách góc phòng ba và một bàn chân, mà bạn nói "ba và một", thì chỉ đúng khi người ấy đang đứng ở góc phòng. Bây giờ bạn hãy viết hai mẩu giấy. Một mẩu ghi món đồ nằm ở đâu, tính từ góc phòng. Mẩu kia ghi cách đi từ ghế sofa đến món đồ. Đẩy ghế sofa sang chỗ khác, rồi xem mẩu giấy nào phải vứt đi.
-
-## Câu đố
-
-1. Barsev đứng ở 6, 1 và phải đến cái giếng ở 2, 2. Bạn gọi thế nào? Ông đứng ở giếng rồi, bạn lại gọi y như thế lần nữa. Lúc ấy ông ở đâu?
-2. Alice đi từ lán ở 3, 1 đến nhà kho ở 7, 5, nhưng được một phần tư đường thì cô nhớ ra mình quên găng tay. Cô đang ở đâu?
-3. Edmund đếm từ nhà kho của ông. Trên bản đồ của ông có một cái giếng ở −5, −3. Ông bán cho bạn tấm bản đồ thứ hai, trên đó số không nằm ở đồng hồ. Ở đó cái giếng mang số nào? Và bước từ giếng đến nhà kho là bao nhiêu trên mỗi bản đồ?
-
-::: answers
-**1.** Bốn về tây và một về bắc, vì $(2,2)-(6,1)=(-4,1)$. Sau lần gọi thứ hai, ông ở $(-2,3)$. **2.** Ở $(3,1)+\frac14(4,4)=(4,2)$. **3.** Nhà kho ở $(7,5)$, nên giếng ở $(7-5,\,5-3)=(2,2)$. Chính là cái giếng ta đã biết. Bước đến nhà kho là $(5,3)$ trên cả hai bản đồ.
+::: {.answers}
+**Lời giải.** 1. $(3;1)-(-2;1)=(5;0)$, đúng năm ô về phía đông. Mùa hè cũng vậy, vì chuyến đi không phụ thuộc vào gốc tọa độ. 2. $(2;0;3;6)+(1;-2;0;2)=(3;-2;3;8)$. Đó là một bộ số hợp lệ của $\mathbb R^4$, nhưng con la thứ hai sẽ phải chở ít hơn 0 tới hai bao. Toán học bằng lòng, con la thì không. 3. Độ cao là $2+t$, nên $t=\frac14$, và chỗ ấy là $\left(1\frac34;2\frac12;2\frac14\right)$. Điểm $(0;-1;4)$ ứng với $t=2$. Nó cùng nằm trên một đường thẳng, nhưng đã đi quá mỏ đá một quãng đúng bằng cả chuyến, nên không thuộc đoạn thẳng.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Các nhà toán học dùng chung một kiểu chữ cho điểm và vectơ, và khi cần thì họ vẫn cộng các điểm. Làm thế được, vì trong $\mathbb R^n$ *có* đồng hồ: số không là một phần của nó. Mỗi điểm khi ấy cũng là bước đi từ số không đến chính nó. Chỉ cần biết người ta đang nói điều nào. Barsev thì không biết, mà ông lại còn dắt theo một con la.
+**Hai trăm trang về thủy triều.** Năm 1840, Hermann Grassmann dự kỳ thi dành cho giáo viên trung học ở nước Phổ và phải viết một bài luận về thủy triều. Bài luận dài tới 200 trang. Trong đó ông cộng và trừ các vector, như ta vừa làm hôm nay, và đó là công trình đầu tiên thuộc loại này. Người chấm nhận bài mà không nhận ra điều gì mới. Năm 1844, ông in một cuốn sách trong đó số hướng không phải dừng ở ba. Hầu như không ai để ý. Về sau ông chuyển sang nghiên cứu ngôn ngữ, và ở đó ông được kính trọng. Số bao của con la thứ tư được viết theo cách của ông.
 
-Và "một trăm mét về phía đông" chỉ đơn giản trên một tấm bản đồ nhỏ. Trên cả trái đất, cứ đi về phía đông là đi thành vòng tròn, còn ở Bắc Cực thì chẳng có phía đông nào cả.
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Hermann Günter Grassmann", MacTutor History of Mathematics.*
 
-## Trên bến tàu
+**Hòn đảo rộng một mét vuông.** Ở nơi đường xích đạo cắt kinh tuyến gốc, cả hai con số trong địa chỉ đều là 0. Ở đó chỉ có nước, và một chiếc phao đo thời tiết. Nhưng khi máy tính không hiểu một địa chỉ, đôi khi nó trả lời "0, 0", và vật bị lạc rơi xuống đúng chỗ ấy giữa biển. Vì thế năm 2011, những người làm một bản đồ thế giới miễn phí đã đặt ở đó một hòn đảo rộng một mét vuông để hứng các lỗi như vậy. Đảo tên là Null Island. Đếm từ một gốc khác thì những vật bị lạc sẽ rơi xuống nơi khác.
 
-Ở xứ này, bến là một sân ga, và mới dọn được mười mét khỏi tuyết. Khi trời tối, người ta thắp một ngọn đèn dưới chiếc đồng hồ. Barsev dắt la đi ngang qua họ về chuồng, vì đã năm giờ, mà cứ năm giờ là nó về nhà, ai nói gì mặc ai. Tên nó là Có Lẽ. Cả vùng núi chỉ có mình nó là không bao giờ trễ. Ông hát cho nó nghe, vì hát thì bước chân đều.
-
-::: verse
-| Nơi là nơi, nơi đứng yên một chỗ,
-| ống khói treo biển, hỏi là hay.
-| Bước là bước, bước nằm trong bàn tay nhỏ,
-| đặt xuống nơi nào cũng đi ngay.
-:::
-
-"Câu đố trên mẩu giấy!" Oliver bỗng nói. "Nó có chiều dài, nó chỉ về một phía, và nó không có nhà. Đó là *bước đi*."
-
-Alice trải cả hai tấm bản đồ trên đầu gối, tấm có mảng trắng và tấm có bảng giá. Cô nhìn chúng như người ta nhìn hai bức ảnh chụp cùng một khuôn mặt.
-
-"Chỗ này thiếu cái gì đó," cô nói. "Không phải ở giữa. Ở đây này, giữa Lán Một và Lán Ba. Bản đồ của ông Edmund có một cái hồ nhỏ. Màu xanh. Còn bản đồ của bà thì không có gì."
-
-Sevlumma không ngẩng lên. Bà đang buộc cuộn giấy vào lưng, và bà buộc lâu hơn hồi sáng.
-
-"Ta đi xem khói thế nào," bà nói, rồi bước ra ngoài sương mù, nơi chẳng ai nhìn thấy khói.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Đến mà xem, nhưng đừng đi bộ · Đảo Null**
-
-Ở chỗ xích đạo gặp kinh tuyến Greenwich, cả hai con số đều là không. Nơi ấy chỉ có nước, thuộc vịnh Guinea. Nhưng máy tính cứ gửi mọi thứ đến đó: khi không hiểu một địa chỉ, chương trình thường ghi 0, 0. Vì thế năm 2011, những người làm bộ bản đồ thế giới miễn phí Natural Earth vẽ thêm ở đó một hòn đảo rộng một mét vuông để bắt lỗi. Nó được đánh dấu để không ai tưởng là đất thật. Người hâm mộ còn tặng nó một lá cờ. Suốt nhiều năm, có một vật thật nổi ở chỗ ấy, một chiếc phao đo thời tiết tên là "Soul".
-
-*Nguồn: T. St. Onge, "The Geographical Oddity of Null Island", Worlds Revealed, Thư viện Quốc hội Hoa Kỳ, 2016.*
-:::
-
-::: card
-**Chuyện xảy ra thế nào · Chín phút hai mươi mốt giây**
-
-Năm 1884, một hội nghị ở Washington chọn kinh tuyến Greenwich làm số không cho cả thế giới. Nước Pháp bỏ phiếu trắng và vẫn đếm từ Paris. Năm 1911, rốt cuộc Pháp cũng chỉnh đồng hồ, nhưng luật không nhắc đến Greenwich. Luật gọi giờ mới là "giờ trung bình của Paris lùi lại chín phút 21 giây". Đó chính là giờ Greenwich. Số không là do con người chọn, còn hiệu của hai số không thì cứ thế, ai giận cũng mặc.
-
-*Nguồn: "International Meridian Conference (1884)", thegreenwichmeridian.org; "Time scales", icalendars.net.*
-:::
-
-::: links
-**Truyện sau:** 1.2, *Cạnh thứ ba chẳng bao giờ dài hơn*. Ở đó một bảng số trên vách bị sai, và nhắm mắt cũng thấy là sai.
-
-**Quay lại:** A1 6.7, *Ngôi làng trong màn hình*. Ở đó mũi tên mang số cuối là không, còn nơi chốn mang số một, nên một cú đẩy làm mọi nơi dời chỗ mà để yên các mũi tên.
-
-**Bưu thiếp từ ga G4** (Đa tạp): *"Alice thân mến, ở đây chúng tôi không có đồng hồ chung. Làng nào cũng có đồng hồ riêng, và cái nào cũng đúng. Không thể đứng làng này gọi một bước sang làng kia, nhưng có thể bưng nó sang, nếu bưng từ từ. Edmund & Sons, chi nhánh Tập Bản Đồ."*
-
-**Trong Math3 Handbook:** N2, mục 1.1, phương trình `eq:rn-standard-basis`, hình `fig:rn-vectors-r3`, câu hỏi `chk:rn-points`.
-:::
+*Nguồn: T. St. Onge, "The Geographical Oddity of Null Island", Worlds Revealed, Thư viện Quốc hội Mỹ, 2016.*

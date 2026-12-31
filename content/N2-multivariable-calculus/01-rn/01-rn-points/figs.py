@@ -1,121 +1,239 @@
-"""The pictures of N2 1.1. All places are the numbers of sums.py, and one square of the map is one hundred metres."""
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, SKIN, SOFT, WOOD, arrow, cat, line, person, save, text
+"""The seven pictures of N2 1.1, drawn from the numbers in sums.py."""
+import math
 
-SKY, SNOW, ICE = '#dfe9ee', '#f7fafb', '#b9c6cf'
-CLOCK, WELL, HUT, ROOF, SHED, LOST = (0, 0), (2, 2), (3, 1), (5, 3), (7, 5), (8, 4)
-FUR, FROST = '#8a7768', '#c3c8cc'
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import BRIDGE, HUT, MESSAGE, MONDAY, PINE, QUARRY, SHED, STOVE, TUESDAY, WELL, add, on_the_way, snow, walk
 
-
-def folk(x, y, s, look, h, w, coat, arm, hair, back='', front=''):
-    """A person of this chapter in a winter coat: h is the height, w the half width, arm the place of the hand."""
-    top, (ax, ay) = -h + 17, arm
-    g = back + '<path d="M-7 -20 V-4 H1 M7 -20 V-4 H15" fill="none" stroke="#4b3a2e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>'
-    g += f'<path d="M{-w*.75:.0f} {top+21} H{w*.75:.0f} L{w} -18 H{-w} Z" fill="{coat}" stroke="{coat}" stroke-width="8" stroke-linejoin="round"/>' + front
-    g += f'<path d="M6 {top+27} L{ax} {ay}" stroke="{PAPER}" stroke-width="12" stroke-linecap="round"/><path d="M6 {top+27} L{ax} {ay}" stroke="{coat}" stroke-width="9" stroke-linecap="round"/><circle cx="{ax}" cy="{ay}" r="5" fill="{SKIN}"/>'
-    g += f'<circle cx="0" cy="{top}" r="15" fill="{SKIN}"/><g transform="translate(0 {top})">{hair}</g><circle cx="5" cy="{top-1}" r="1.7" fill="{INK}"/><circle cx="11" cy="{top-1}" r="1.7" fill="{INK}"/>'
-    return f'<g transform="translate({x} {y}) scale({s*look} {s})">{g}</g>'
-
-
-def sevlumma(x, y, s=1.0, look=1, arm=(30, -52)):
-    """The mapmaker: small, frost in her hair, and a roll of paper on her back like a quiver."""
-    back = f'<g transform="translate(-13 -48) rotate(-24)"><rect x="-7" y="-52" width="14" height="74" rx="3" fill="#fff" stroke="{INK}" stroke-width="1.3"/><ellipse cx="0" cy="-52" rx="7" ry="3" fill="{SOFT}" stroke="{INK}"/></g>'
-    hair = f'<path d="M-14 7 C-22 -8 -12 -20 0 -18 C10 -20 16 -12 14 -6 C6 -8 -4 -9 -9 -6 C-9 2 -10 6 -14 7 Z" fill="{FROST}"/><circle cx="-13" cy="-12" r="8" fill="{FROST}"/>'
-    hair += ''.join(f'<circle cx="{a}" cy="{b}" r="1.5" fill="#fff"/>' for a, b in ((-15, -15), (-10, -9), (-3, -14), (4, -14), (9, -11), (-12, 1))) + f'<path d="M4 6 q4 3 8 0" fill="none" stroke="{INK}" stroke-width="1.4" stroke-linecap="round"/>'
-    front = f'<path d="M-12 -70 H11" stroke="{RED}" stroke-width="7" stroke-linecap="round"/><path d="M-10 -68 L-14 -46" stroke="{RED}" stroke-width="6" stroke-linecap="round"/>'
-    return folk(x, y, s, look, 106, 13, '#2f6b63', arm, hair, back, front)
-
-
-def barsev(x, y, s=1.0, look=1, arm=(32, -70)):
-    """The mule driver: broad, with a felt hat and a short beard."""
-    hair = '<path d="M-14 1 C-14 14 -4 20 5 18 C14 17 16 8 14 3 C8 7 0 7 -6 3 Z" fill="#7b5a3a"/><path d="M-14 -5 C-13 -24 12 -26 14 -6 Z" fill="#4d5a3a"/><path d="M-22 -5 H22" stroke="#4d5a3a" stroke-width="5" stroke-linecap="round"/>'
-    front = f'<path d="M0 -100 V-20" stroke="{INK}" stroke-width="1.3"/><path d="M-17 -56 H17" stroke="#c9a66b" stroke-width="5"/>'
-    return folk(x, y, s, look, 140, 19, '#8a5a3b', arm, hair, '', front)
-
-
-def chimney(x, y, board, s=1.0, smoke=False):
-    """A roof under the snow with its chimney and the board with the two numbers of the place."""
-    g = f'<path d="M-52 0 C-34 -20 34 -20 52 0 Z" fill="#fff" stroke="#b9c6cf" stroke-width="2"/><rect x="-12" y="-52" width="24" height="40" fill="#a5533a" stroke="{INK}" stroke-width="1.3"/><rect x="-16" y="-58" width="32" height="8" fill="#fff" stroke="{INK}" stroke-width="1.2"/>'
-    if smoke: g += '<path d="M0 -62 C-10 -78 12 -88 2 -106" fill="none" stroke="#a9b2b8" stroke-width="7" stroke-linecap="round" opacity=".8"/>'
-    if board: g += f'<rect x="-21" y="-42" width="42" height="22" rx="2" fill="{PAPER}" stroke="{WOOD}" stroke-width="3"/>' + text(0, -26, board, 15, extra='font-weight="bold"')
-    return f'<g transform="translate({x} {y}) scale({s})">{g}</g>'
+TEXT = {
+    'en': dict(
+        stove='stove', well='well', bridge='bridge', hut='hut (soup)', shed='hay shed', hut2='hut', east='east', north='north', up='up',
+        winter='winter: the stove is (0, 0)', summer='summer: the well is (0, 0)', cold='winter', warm='summer', walk='walk', space='In space', flat='The flat map',
+        pine='pine', quarry='quarry', wayup='1 up', both_orders='first one, then the other', stretch='stretched', total='together',
+        monday='Monday', tuesday='Tuesday', change='Change', mule='mule', step='one square east', hands=['+1', '+3'], depth=['snow', 'in hands'],
+        road=[('A list of numbers', '(3, 1)'), ('From the origin', 'it is a place'), ('From anywhere', 'it is a walk'),
+              ('There minus here', 'walk between two places'), ('Add and stretch', 'number by number'), ('n numbers', 'no picture, same sums')],
+        titles=['A map with a stove, a well, a bridge, a hut and a hay shed. Three equal arrows, each three east and one north, start at the stove, the well and the bridge',
+                'The same map with two pairs of axes. One pair goes through the stove, the other through the well',
+                'A box in space with an arrow from the pine to the quarry, and beside it the flat map with the same arrow and the heights 2 and 3',
+                'On the left two arrows in both orders make a parallelogram. On the right the arrow (3, 1), twice as long, half as long, and reversed',
+                'Bars for the sacks of four mules on Monday and on Tuesday, and the change: plus 1, minus 2, 0, plus 2',
+                'Contour lines of the snow depth xy for 2, 4, 6 and 9, with the same step east at two places',
+                'Six boxes: a list of numbers, a place, a walk, there minus here, add and stretch, n numbers']),
+    'vi': dict(
+        stove='lò sưởi', well='giếng', bridge='cầu', hut='nhà gỗ (có súp)', shed='kho cỏ', hut2='nhà gỗ', east='đông', north='bắc', up='lên cao',
+        winter='mùa đông: lò sưởi là (0; 0)', summer='mùa hè: giếng là (0; 0)', cold='mùa đông', warm='mùa hè', walk='bước đi', space='Trong không gian',
+        flat='Bản đồ phẳng', pine='cây thông', quarry='mỏ đá', wayup='lên 1', both_orders='đi chuyến này rồi chuyến kia', stretch='kéo giãn', total='gộp lại',
+        monday='Thứ Hai', tuesday='Thứ Ba', change='Thay đổi', mule='con la', step='một ô về phía đông', hands=['+1', '+3'], depth=['tuyết', '(gang tay)'],
+        road=[('Một bộ số', '(3; 1)'), ('Kể từ gốc', 'là một địa điểm'), ('Kể từ nơi tùy ý', 'là một chuyến đi'),
+              ('Đó trừ đây', 'chuyến đi giữa hai nơi'), ('Cộng và kéo giãn', 'làm với từng số'), ('n con số', 'hết hình, vẫn tính được')],
+        titles=['Bản đồ có lò sưởi, giếng, cầu, nhà gỗ và kho cỏ. Ba mũi tên bằng nhau, mũi nào cũng ba ô đông một ô bắc, xuất phát từ lò sưởi, giếng và cầu',
+                'Vẫn bản đồ ấy với hai cặp trục. Một cặp đi qua lò sưởi, cặp kia đi qua giếng',
+                'Một chiếc hộp trong không gian với mũi tên từ cây thông đến mỏ đá, bên cạnh là bản đồ phẳng với cùng mũi tên và các độ cao 2, 3',
+                'Bên trái, hai mũi tên theo hai thứ tự tạo thành hình bình hành. Bên phải, mũi tên (3; 1) dài gấp đôi, còn một nửa, và quay ngược',
+                'Các cột cho số bao trên lưng bốn con la hôm thứ Hai và thứ Ba, và phần thay đổi: cộng 1, trừ 2, 0, cộng 2',
+                'Các đường mức của độ sâu tuyết xy ứng với 2, 4, 6 và 9, cùng một bước sang đông ở hai chỗ',
+                'Sáu ô: bộ số, địa điểm, chuyến đi, đó trừ đây, cộng và kéo giãn, n con số']),
+}
 
 
-
-def dot(x, y, c, r=6): return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{c}" stroke="{PAPER}" stroke-width="1.5"/>'
-
-
-# ---- 1: the platform, the wall of snow, the clock, the map on the ground
-b = [f'<rect width="800" height="430" fill="{SKY}"/><path d="M0 0 H215 C228 120 208 230 226 330 L0 330 Z" fill="#fff"/><path d="M215 0 C228 120 208 230 226 330" fill="none" stroke="{ICE}" stroke-width="2"/>']
-b += [f'<path d="M640 330 C636 220 668 120 652 0 H800 V330 Z" fill="#fff"/><path d="M640 330 C636 220 668 120 652 0" fill="none" stroke="{ICE}" stroke-width="2"/>', f'<rect y="326" width="800" height="104" fill="{SNOW}"/><path d="M0 328 H650" stroke="{ICE}" stroke-width="2"/>']
-b += [chimney(700, 128, '5, 3', .8, True), chimney(742, 232, '3, 1', .95, True)]
-b += ['<path d="M34 326 V214 Q34 148 100 148 H140 Q196 148 196 214 V326 Z" fill="#5d6b75"/>']
-b += [f'<path d="M58 316 V222 Q58 172 112 172 H132 Q182 172 182 222 V316 Z" fill="#7a3b2e" stroke="{INK}" stroke-width="2"/><rect x="74" y="196" width="38" height="34" rx="4" fill="#ffe7a6" stroke="{INK}"/><rect x="126" y="196" width="38" height="34" rx="4" fill="#ffe7a6" stroke="{INK}"/>']
-b += [f'<circle cx="80" cy="262" r="9" fill="#fff4c4" stroke="{INK}"/><circle cx="160" cy="262" r="9" fill="#fff4c4" stroke="{INK}"/><rect x="50" y="284" width="140" height="13" fill="{GOLD}" stroke="{INK}"/><path d="M40 322 H650 M40 313 H650" stroke="#6b7280" stroke-width="3"/>']
-b += [f'<path d="M592 326 V150" stroke="{INK}" stroke-width="7"/><circle cx="592" cy="126" r="31" fill="{PAPER}" stroke="{INK}" stroke-width="5"/>', line(592, 126, 592, 106, INK, 3), line(592, 126, 607, 134, INK, 3)]
-b += [f'<rect x="568" y="176" width="48" height="25" rx="2" fill="{PAPER}" stroke="{WOOD}" stroke-width="3"/>', text(592, 194, '0, 0', 16, extra='font-weight="bold"')]
-b += [person('abel', 262, 350, 1.02, 1, -45), person('oliver', 330, 350, 1.05, 1), person('alice', 398, 350, 1.05, 1, -30), sevlumma(520, 350, 1.12, -1, (32, -48)), cat(566, 350, .8, look=-1)]
-b += [f'<path d="M318 362 L488 358 L514 420 L290 424 Z" fill="{PAPER}" stroke="{INK}" stroke-width="1.6"/>']
-b += [f'<path d="M352 371 C380 364 428 366 444 376 C462 390 452 408 420 413 C384 418 346 412 340 396 C337 386 340 376 352 371 Z" fill="#fff" stroke="{RED}" stroke-width="2.4" stroke-dasharray="6 4"/>']
-b += [f'<path d="M{x} {y} l9 -9 l9 9" fill="none" stroke="#6b7280" stroke-width="1.6"/>' for x, y in ((306, 412), (312, 392), (322, 376), (462, 372), (470, 396), (478, 412), (456, 412))]
-b += [f'<path d="M320 384 C326 396 316 404 322 418 M446 372 C468 380 462 398 486 402" fill="none" stroke="{BLUE}" stroke-width="1.8"/>']
-save('1-platform.svg', 800, 430, b, 'A train between two walls of snow, and a map with a white patch in the middle')
-
-# ---- the map of the roofs
-S = 76
-def grid(x0, y0, nx, ny, s=S, numbers=True):
-    P = lambda p: (x0+p[0]*s, y0-p[1]*s)  # noqa: E731
-    g = [f'<rect x="{x0-s/2}" y="{y0-ny*s-s/2}" width="{nx*s+s}" height="{ny*s+s}" fill="{SNOW}"/>']
-    g += [line(*P((i, 0)), *P((i, ny)), SOFT, 1.2) for i in range(nx+1)]+[line(*P((0, j)), *P((nx, j)), SOFT, 1.2) for j in range(ny+1)]
-    if numbers: g += [text(P((i, 0))[0], y0+20, i, 13, '#6b665c') for i in range(1, nx+1)]+[text(x0-14, P((0, j))[1]+5, j, 13, '#6b665c') for j in range(1, ny+1)]
-    return P, g
-def roof(P, p, c=INK, s=1.0):
-    x, y = P(p)
-    return f'<g transform="translate({x} {y}) scale({s})"><path d="M-20 9 L0 -9 L20 9 Z" fill="#fff" stroke="{c}" stroke-width="2.2" stroke-linejoin="round"/><rect x="-5" y="-17" width="10" height="16" fill="#a5533a" stroke="{INK}"/></g>'
-def clock(P, p):
-    x, y = P(p)
-    return f'<circle cx="{x}" cy="{y}" r="14" fill="{PAPER}" stroke="{INK}" stroke-width="3"/>'+line(x, y, x, y-9, INK, 2)+line(x, y, x+6, y+3, INK, 2)
+def pair(v, num):
+    return '(' + ('; ' if num(.5) == '0,5' else ', ').join(num(x) for x in v) + ')'
 
 
-# ---- 2: the note, read as a place and read as a step
-P, b = grid(66, 372, 9, 4)
-b += [clock(P, CLOCK), dot(*P(WELL), BLUE, 10), roof(P, HUT, GREEN, 1.1), roof(P, ROOF, RED), dot(*P(LOST), RED, 8)]
-def stairs(p, q, c, dash):
-    (x, y), (u, v) = P(p), P(q)
-    return f'<path d="M{x} {y} H{u} V{v}" fill="none" stroke="{c}" stroke-width="2" stroke-dasharray="{dash}" opacity=".75"/>'
-b += [stairs(CLOCK, HUT, GREEN, '2 6'), stairs(WELL, ROOF, RED, '8 5'), stairs(ROOF, LOST, RED, '8 5')]
-for p, q, c in ((CLOCK, HUT, GREEN), (WELL, ROOF, RED), (ROOF, LOST, RED)):
-    (x, y), (u, v) = P(p), P(q)
-    d = ((u-x)**2+(v-y)**2)**.5
-    b += [arrow(x+18*(u-x)/d, y+18*(v-y)/d, u-24*(u-x)/d, v-24*(v-y)/d, c, 3.6, 13)]
-b += [text(P(WELL)[0]-30, P(WELL)[1]-18, 'the well 2, 2', 16, BLUE, 'middle'), text(P(HUT)[0]+30, P(HUT)[1]+24, 'the hut 3, 1', 16, GREEN, 'start'), text(P(ROOF)[0]-10, P(ROOF)[1]-28, 'the wrong roof 5, 3', 16, RED), text(P(LOST)[0], P(LOST)[1]-18, '8, 4', 16, RED), text(P(CLOCK)[0]+4, P(CLOCK)[1]-24, 'the clock', 15, INK, 'middle')]
-save('1-roofs.svg', 790, 415, b, 'The same step of three east and one north from the clock, from the well and from the roof')
+def short(a, b, start=0, end=22):
+    """The segment from a to b, cut at both ends so that the head of an arrow stays outside a small picture."""
+    n = math.dist(a, b)
+    ux, uy = (b[0] - a[0]) / n, (b[1] - a[1]) / n
+    return a[0] + ux * start, a[1] + uy * start, b[0] - ux * end, b[1] - uy * end
 
-# ---- 3: two maps with two noughts
-b = []
-for k, (o, name) in enumerate(((CLOCK, 'the map of Sevlumma'), (SHED, 'the map of Edmund'))):
-    s = 45
-    Q, g = grid(44+400*k, 316, 7, 5, s, False)
-    b += g+[text(44+400*k+3.5*s, 26, name, 18, extra='font-weight="bold"')]
-    u, v = Q(o)
-    b += [line(Q((0, 0))[0]-12, v, Q((7, 0))[0]+12, v, BLUE, 2.4), line(u, Q((0, 0))[1]+12, u, Q((0, 5))[1]-12, BLUE, 2.4)]
-    b += [arrow(Q(HUT)[0]+9, Q(HUT)[1]-9, Q(SHED)[0]-13, Q(SHED)[1]+13, RED, 3.4, 12), roof(Q, HUT, GREEN, .8), roof(Q, ROOF, RED, .8), roof(Q, SHED, INK, .8)]
-    for p, dx, dy in ((HUT, -4, 30), (ROOF, 42, 16), (SHED, -44, 24)):
-        n = f'{p[0]-o[0]}, {p[1]-o[1]}'.replace('-', '−')
-        x, y = Q(p)
-        b += [f'<rect x="{x+dx-23}" y="{y+dy-15}" width="46" height="20" rx="3" fill="{PAPER}" opacity=".94"/>', text(x+dx, y+dy, n, 15, extra='font-weight="bold"')]
-b += [line(401, 14, 401, 332, SOFT, 2)]
-save('1-noughts.svg', 802, 345, b, 'The hut, the roof and the shed on two maps. The noughts are different, and the arrow is the same')
 
-# ---- 4: the segment
-b, X, Y, T = [], lambda t: 90+560*t, lambda t: 200-120*t, ((0, '0'), (.25, '¼'), (.5, '½'), (.75, '¾'), (1, '1'))
-b += [line(X(-.12), Y(-.12), X(1.12), Y(1.12), SOFT, 3, 'stroke-dasharray="4 8"'), arrow(X(0), Y(0), X(1)-16, Y(1)+3.4, RED, 5, 16)]
-b += [dot(X(t), Y(t), BLUE if t in (0, 1) else GOLD, 9) for t, _ in T]+[text(X(t)-8, Y(t)-20, n, 21, extra='font-weight="bold"') for t, n in T]
-b += [text(X(0)+4, Y(0)+34, 'the hut 3, 1', 16), text(X(.25)+16, Y(.25)+32, '4, 2', 16), text(X(.5)+26, Y(.5)+32, 'the First Hut 5, 3', 16), text(X(.75)+16, Y(.75)+32, '6, 4', 16), text(X(1)+6, Y(1)+34, 'the shed 7, 5', 16)]
-save('1-segment.svg', 760, 250, b, 'The points between the hut and the shed, with the part of the step that has been walked')
+def house(s, x, y, colour, smoke=False):
+    s.rect(x - 13, y - 12, 26, 20, SAND, INK, 1.5)
+    s.poly([(x - 18, y - 11), (x, y - 27), (x + 18, y - 11)], colour, INK, 1.5)
+    s.rect(x - 4, y - 3, 8, 11, INK)
+    if smoke:
+        s.path(f'M{x + 9} {y - 28}q6 -7 0 -13q-6 -6 1 -12', stroke=GREY, width=2.5)
 
-# ---- the still picture of the play
-P, b = grid(40, 252, 9, 5, 42, True)
-b += [clock(P, CLOCK), roof(P, HUT, GREEN), dot(*P(WELL), BLUE, 6)]
-x, y = P(LOST)
-b += [barsev(x, y+14, .42, -1), text(P(HUT)[0]+26, P(HUT)[1]+18, '3, 1', 14, GREEN, 'start'), text(x+26, y+6, '8, 4', 14, INK, 'start')]
-save('play-still.svg', 450, 285, b, 'Squares of snow. Barsev stands at 8, 4, and the hut is at 3, 1')
+
+def stove(s, x, y):
+    s.rect(x - 11, y - 13, 22, 24, '#5d5a55', INK, 1.5, r=3)
+    s.rect(x - 6, y - 4, 12, 9, ORANGE)
+    s.line(x + 6, y - 14, x + 6, y - 26, INK, 4)
+
+
+def well(s, x, y):
+    s.ring(x, y, 13, 13, INK, 2.5, dash='')
+    s.add(f'<circle cx="{x}" cy="{y}" r="7" fill="{BLUE}"/>')
+
+
+def bridge(s, x, y):
+    s.path(f'M{x - 18} {y + 8}q18 -24 36 0', stroke=INK, width=4)
+    s.line(x - 18, y + 14, x + 18, y + 14, BLUE, 3)
+
+
+def message(t, num):
+    s = Sheet(700, 372)
+    p = s.plane(230, 320, 78, (-2, 5), (0, 3), names=(t['east'], t['north']), num=num)
+    for a in (STOVE, WELL, BRIDGE):
+        s.arrow(*short(p(*a), p(*add(a, MESSAGE)), end=17 if a == BRIDGE else 26), {STOVE: ORANGE, WELL: BLUE, BRIDGE: INK}[a], 4)
+    stove(s, *p(0, 0)), well(s, *p(1, 2)), bridge(s, *p(-2, 1)), house(s, *p(*HUT), ORANGE, True), house(s, *p(*SHED), '#d8c98a')
+    s.text(p(0, 0)[0] - 20, p(0, 0)[1] - 6, t['stove'], at='end')
+    s.text(p(1, 2)[0] - 20, p(1, 2)[1] - 12, t['well'], at='end')
+    s.text(p(-2, 1)[0] + 4, p(-2, 1)[1] - 16, t['bridge'], at='middle')
+    s.text(p(*HUT)[0] + 26, p(*HUT)[1] + 5, t['hut'], at='start')
+    s.text(p(*SHED)[0] + 26, p(*SHED)[1] + 5, t['shed'], at='start')
+    return s
+
+
+def seasons(t, num):
+    s = Sheet(700, 412)
+    p = s.plane(190, 330, 84, (-1, 5), (0, 3), numbers=False)
+    for i in range(-1, 6):
+        s.line(*p(i, 0), *p(i, 3), PALE, 1)
+    s.line(*p(-1.3, 0), *p(5.4, 0), GREY, 2.5, '8 6')
+    s.line(*p(0, -.5), *p(0, 3.4), GREY, 2.5, '8 6')
+    s.arrow(*p(-1.3, 2), *p(5.4, 2), BLUE, 2.5)
+    s.arrow(*p(1, -.5), *p(1, 3.4), BLUE, 2.5)
+    s.arrow(*short(p(*HUT), p(*SHED), 0, 22), ORANGE, 4)
+    stove(s, *p(0, 0)), well(s, *p(1, 2)), house(s, *p(*HUT), ORANGE, False), house(s, *p(*SHED), '#d8c98a')
+    s.text(p(0, 0)[0] - 18, p(0, 0)[1] - 8, t['stove'], at='end')
+    s.text(p(1, 2)[0] + 20, p(1, 2)[1] - 14, t['well'], at='start')
+    for place, name in ((HUT, 'hut2'), (SHED, 'shed')):
+        x, y = p(*place)
+        s.text(x + 26, y - 8, t[name], at='start', bold=True)
+        s.text(x + 26, y + 11, f"{t['cold']} {pair(place, num)}", at='start', size=15)
+        s.text(x + 26, y + 29, f"{t['warm']} {pair(walk(WELL, place), num)}", at='start', size=15)
+    mx, my = p(3.5, 2)
+    s.text(mx - 34, my + 26, pair(walk(HUT, SHED), num), at='end', bold=True)
+    s.line(60, 398, 96, 398, GREY, 2.5, '8 6')
+    s.text(104, 403, t['winter'], at='start', size=15)
+    s.line(390, 398, 426, 398, BLUE, 2.5)
+    s.text(434, 403, t['summer'], at='start', size=15)
+    return s
+
+
+def space(t, num):
+    s = Sheet(700, 400)
+
+    def at(x, y, z):
+        return 60 + 78 * x + 42 * y, 350 - 66 * z - 26 * y
+    s.text(190, 26, t['space'], bold=True)
+    for v in range(4):
+        s.line(*at(v, 0, 0), *at(v, 3, 0), PALE, 1.5)
+        s.line(*at(0, v, 0), *at(3, v, 0), PALE, 1.5)
+    s.arrow(*at(0, 0, 0), *at(3.5, 0, 0), GREY, 1.5, head=8)
+    s.arrow(*at(0, 0, 0), *at(0, 3.6, 0), GREY, 1.5, head=8)
+    s.arrow(*at(0, 0, 0), *at(0, 0, 4), GREY, 1.5, head=8)
+    s.text(at(3.5, 0, 0)[0] - 4, at(3.5, 0, 0)[1] + 20, t['east'], size=15)
+    s.text(at(0, 3.6, 0)[0] - 12, at(0, 3.6, 0)[1] - 8, t['north'], size=15)
+    s.text(at(0, 0, 4)[0], at(0, 0, 4)[1] - 8, t['up'], size=15)
+    for v in (1, 2, 3):
+        s.text(at(v, 0, 0)[0] - 2, at(v, 0, 0)[1] + 18, num(v), GREY, size=14)
+        s.text(at(0, 0, v)[0] - 10, at(0, 0, v)[1] + 5, num(v), GREY, 'end', 14)
+    a, b = PINE, QUARRY
+    corners = [(x, y, z) for x in (b[0], a[0]) for y in (b[1], a[1]) for z in (a[2], b[2])]
+    for u in corners:
+        for v in corners:
+            if sum(m != n for m, n in zip(u, v, strict=True)) == 1 and u < v:
+                s.line(*at(*u), *at(*v), GREY, 1.5)
+    for q in (a, b):
+        s.line(*at(*q), *at(q[0], q[1], 0), GREY, 1.5, '3 5')
+        s.dot(*at(q[0], q[1], 0), GREY, 3.5)
+    s.arrow(*short(at(*a), at(*b), 0, 14), ORANGE, 4)
+    s.dot(*at(*a), BLUE, 12, 'p')
+    s.dot(*at(*b), BLUE, 12, 'q')
+    s.text(at(*a)[0] + 18, at(*a)[1] + 6, t['pine'], at='start')
+    s.text(at(*b)[0] - 12, at(*b)[1] - 18, t['quarry'])
+    s.text(550, 26, t['flat'], bold=True)
+    p = s.plane(464, 330, 58, (0, 3), (0, 3), names=(t['east'], t['north']), num=num)
+    s.arrow(*short(p(*a[:2]), p(*b[:2]), 0, 14), ORANGE, 4)
+    for q, name, side in ((a, 'p', 1), (b, 'q', 1)):
+        x, y = p(*q[:2])
+        s.dot(x, y, BLUE, 12, name)
+        s.rect(x + 20 * side, y - 13, 24, 24, '#fff', INK, 1.5)
+        s.text(x + 32 * side, y + 5, num(q[2]), bold=True, size=15)
+    return s
+
+
+def algebra(t, num):
+    s = Sheet(700, 330)
+    s.text(170, 26, t['both_orders'], bold=True)
+    p = s.plane(94, 270, 58, (-1, 3), (0, 3), num=num)
+    a, b = (3, 1), (-1, 2)
+    s.arrow(*p(0, 0), *p(*a), ORANGE, 4)
+    s.arrow(*p(*a), *p(*add(a, b)), BLUE, 4)
+    s.arrow(*p(0, 0), *p(*b), BLUE, 2.5, '7 6')
+    s.arrow(*p(*b), *p(*add(a, b)), ORANGE, 2.5, '7 6')
+    s.arrow(*p(0, 0), *p(*add(a, b)), INK, 2.5)
+    s.text(p(1.55, .5)[0] + 8, p(1.55, .5)[1] + 22, pair(a, num), at='middle')
+    s.text(p(2.5, 2)[0] + 10, p(2.5, 2)[1], pair(b, num), at='start')
+    s.text(p(2, 3)[0] + 10, p(2, 3)[1] - 4, pair(add(a, b), num), at='start', bold=True)
+    s.text(500, 26, t['stretch'], bold=True)
+    x0, y0, u = 470, 80, 27
+    for k, (c, words) in enumerate(((1, '1'), (2, '2'), (.5, '½'), (-1, '−1'))):
+        y = y0 + 62 * k
+        s.dot(x0, y, INK, 3.5)
+        s.arrow(x0, y, x0 + u * 3 * c, y - u * c, ORANGE, 4)
+        s.text(x0 - 92, y + 5, words + ' ×', at='end', bold=True)
+        end = (3 * c, c)
+        s.text(x0 + max(u * 3 * c, 0) + 10, y - (u * c if c > 0 else 0) + 6, '(3/2' + ('; ' if num(.5) == '0,5' else ', ') + '1/2)' if c == .5 else pair(end, num), at='start', size=15)
+    return s
+
+
+def mules(t, num):
+    s = Sheet(700, 330)
+    change = walk(MONDAY, TUESDAY)
+    for col, (name, load) in enumerate((('monday', MONDAY), ('tuesday', TUESDAY), ('change', change))):
+        x0 = 40 + 224 * col
+        s.text(x0 + 88, 26, t[name], bold=True)
+        base = 226
+        s.line(x0 - 4, base, x0 + 180, base, INK, 2)
+        for i, v in enumerate(load):
+            x = x0 + 46 * i
+            for k in range(abs(v)):
+                y = base - 26 * (k + 1) if v > 0 else base + 26 * k + 2
+                s.rect(x + 4, y + 2, 32, 22, ORANGE if col == 2 and v > 0 else BLUE if col == 2 else '#cdb98f', INK, 1.2, r=6, opacity=.75)
+            s.text(x + 20, 306, num(v, sign=col == 2), bold=True)
+            if col < 2:
+                s.text(x + 20, base + 20, i + 1, GREY, size=14)
+        s.text(x0 + 88, base + 42, t['mule'], GREY, size=14) if col < 2 else None
+    return s
+
+
+def meadow(t, num):
+    s = Sheet(700, 420)
+    u = 72
+    p = s.plane(110, 360, u, (0, 5), (0, 4), names=(t['east'], t['north']), num=num)
+    for c, shade in ((2, .45), (4, .6), (6, .8), (9, 1)):
+        xs = [c / 4 + (5 - c / 4) * k / 80 for k in range(81)]
+        s.add(f'<g opacity="{shade}">')
+        s.curve([p(x, c / x) for x in xs], BLUE, 3)
+        s.add('</g>')
+        s.text(p(5, 0)[0] + 12, p(0, c / 5)[1] + 5, num(c), at='start', bold=True)
+    for y, words in ((1, t['hands'][0]), (3, t['hands'][1])):
+        a, b = p(1, y), p(2, y)
+        s.arrow(*a, *b, ORANGE, 4)
+        s.dot(*a, INK, 4)
+        s.text(a[0] - 8, a[1] - 8, num(snow(1, y)), at='end', size=15)
+        s.text(b[0] + 8, b[1] - 8, num(snow(2, y)), at='start', size=15)
+        s.text(p(1.56, 0)[0], a[1] + (22 if y == 1 else -10), words, at='middle', bold=True, size=15)
+    s.text(p(5, 0)[0] + 12, p(0, 9 / 5)[1] - 48, t['depth'][0], at='start', size=15)
+    s.text(p(5, 0)[0] + 12, p(0, 9 / 5)[1] - 28, t['depth'][1], at='start', size=15)
+    s.arrow(540, 80, 590, 80, ORANGE, 4)
+    s.text(565, 106, t['step'], size=15)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    assert tuple(on_the_way(PINE, QUARRY, 1)) == QUARRY
+    for i, make in enumerate((message, seasons, space, algebra, mules, meadow, road)):
+        make(t, num).save(f'{i + 1:02d}', lang, t['titles'][i])
+
+
+both(draw, TEXT)

@@ -1,40 +1,73 @@
-"""Checks each number of N2 1.1: the shouts, the two maps, the segment and the puzzles."""
+"""The numbers of N2 1.1: one message read from three starts, two zeros, a pine and a quarry, four mules, and the snow table xy."""
 from fractions import Fraction as F
 
+MESSAGE = (3, 1)
+STOVE, WELL, BRIDGE = (0, 0), (1, 2), (-2, 1)
+HUT, SHED = (3, 1), (4, 3)
+PINE, QUARRY = (2, 3, 2), (1, 1, 3)
+MONDAY, TUESDAY = (1, 2, 3, 4), (2, 0, 3, 6)
 
-def add(p, q): return tuple(a+b for a, b in zip(p, q, strict=True))
-def sub(p, q): return tuple(a-b for a, b in zip(p, q, strict=True))
-def part(p, q, t): return tuple(a+t*(b-a) for a, b in zip(p, q, strict=True))
+
+def add(x, y):
+    return tuple(a + b for a, b in zip(x, y, strict=True))
 
 
-CLOCK, WELL, HUT, ROOF, SHED = (0, 0), (2, 2), (3, 1), (5, 3), (7, 5)
-NOTE = (3, 1)
+def times(c, x):
+    return tuple(c * a for a in x)
 
-# Barsev reads the place of the hut as a step, first from the well and then from the roof
-assert add(WELL, NOTE) == ROOF
-lost = add(ROOF, NOTE)
-assert lost == (8, 4)
-assert sub(HUT, lost) == (-5, -3) and add(lost, (-5, -3)) == HUT
-assert sub(ROOF, HUT) == WELL and sub(lost, HUT) == ROOF  # wrong by the place where he stood
-assert add(CLOCK, NOTE) == HUT
 
-# the map of Edmund has its nought at the shed
-def his(p): return sub(p, SHED)
-assert his(SHED) == (0, 0) and his(HUT) == (-4, -4)
-assert add(HUT, SHED) == (10, 6) and add(his(HUT), his(SHED)) == (-4, -4) == his(HUT)
-assert his((10, 6)) != (-4, -4)  # the two sums are two different places
-assert part(HUT, SHED, F(1, 2)) == ROOF and part(his(HUT), his(SHED), F(1, 2)) == (-2, -2) == his(ROOF)
-assert sub(SHED, HUT) == (4, 4) == sub(his(SHED), his(HUT))
-assert sub(SHED, ROOF) == (2, 2)
+def walk(here, there):
+    """There minus here."""
+    return tuple(b - a for a, b in zip(here, there, strict=True))
 
-# the puzzles
-assert sub(WELL, (6, 1)) == (-4, 1) and add(WELL, (-4, 1)) == (-2, 3)
-assert part(HUT, SHED, F(1, 4)) == (4, 2)
-assert his(WELL) == (-5, -3) and add((-5, -3), SHED) == WELL and sub(SHED, WELL) == (5, 3)
 
-# the play: from, target and the right step of each job. In job 3 the numbers are those of Edmund
-JOBS = [((2, 2), (3, 1), (1, -1)), ((8, 4), (3, 1), (-5, -3)), ((1, 5), (3, 1), (2, -4)), ((3, 1), (5, 3), (2, 2))]
-for start, target, step in JOBS:
-    assert add(start, step) == target and all(0 <= a <= 9 for a in start+target)
-assert his((1, 5)) == (-6, 0) and sub(his(HUT), his((1, 5))) == (2, -4)
-print('N2 1.1: all numbers are right')
+def summer(place):
+    """The same place, counted from the well."""
+    return walk(WELL, place)
+
+
+def on_the_way(p, q, t):
+    return add(p, times(t, walk(p, q)))
+
+
+def snow(x, y):
+    return x * y
+
+
+if __name__ == '__main__':
+    # the message from three starts
+    assert add(STOVE, MESSAGE) == HUT and add(WELL, MESSAGE) == SHED and add(BRIDGE, MESSAGE) == WELL
+    # two zeros: the addresses change and the walk does not
+    assert summer(HUT) == (2, -1) and summer(SHED) == (3, 1) == MESSAGE
+    assert walk(HUT, SHED) == (1, 2) == walk(summer(HUT), summer(SHED))
+    # the sum of two addresses depends on the zero, their middle does not
+    assert add(HUT, SHED) == (7, 4) and add(summer(HUT), summer(SHED)) == (5, 0)
+    assert add((5, 0), WELL) == (6, 2) != (7, 4)
+    middle = times(F(1, 2), add(HUT, SHED))
+    assert middle == (F(7, 2), 2) and add(times(F(1, 2), (5, 0)), WELL) == middle
+    # the pine and the quarry
+    way = walk(PINE, QUARRY)
+    assert way == (-1, -2, 1) and add(PINE, way) == QUARRY and walk(QUARRY, PINE) == (1, 2, -1)
+    half = on_the_way(PINE, QUARRY, F(1, 2))
+    assert half == (F(3, 2), 2, F(5, 2)) == times(F(1, 2), add(PINE, QUARRY))
+    assert on_the_way(PINE, QUARRY, 0) == PINE and on_the_way(PINE, QUARRY, 1) == QUARRY
+    # two walks, and a walk stretched
+    assert add((3, 1), (-1, 2)) == (2, 3) == add((-1, 2), (3, 1))
+    assert times(2, (3, 1)) == (6, 2) and times(F(1, 2), (3, 1)) == (F(3, 2), F(1, 2)) and times(-1, (3, 1)) == (-3, -1)
+    # the mules
+    change = walk(MONDAY, TUESDAY)
+    assert change == (1, -2, 0, 2) and add(MONDAY, change) == TUESDAY
+    unit = [tuple(int(i == j) for i in range(4)) for j in range(4)]
+    built = (0, 0, 0, 0)
+    for c, e in zip(MONDAY, unit, strict=True):
+        built = add(built, times(c, e))
+    assert built == MONDAY
+    # the snow: a step east gives y, wherever x is
+    assert [snow(x, 1) for x in (1, 2, 3)] == [1, 2, 3] and [snow(x, 3) for x in (1, 2, 3)] == [3, 6, 9]
+    assert all(snow(x + 1, y) - snow(x, y) == y for x in range(5) for y in range(5))
+    assert snow(1, 4) == snow(2, 2) == snow(4, 1) == 4
+    # the questions
+    assert walk(BRIDGE, HUT) == (5, 0) == walk(summer(BRIDGE), summer(HUT))
+    assert add(TUESDAY, change) == (3, -2, 3, 8)
+    assert on_the_way(PINE, QUARRY, F(1, 4)) == (F(7, 4), F(5, 2), F(9, 4)) and on_the_way(PINE, QUARRY, 2) == (0, -1, 4)
+    print('ok')

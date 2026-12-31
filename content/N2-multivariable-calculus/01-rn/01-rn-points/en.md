@@ -1,251 +1,204 @@
 ---
-title: A Place Is Not a Step
+title: Three East, One North
+form: 2
+quote: "I was not lost. The station was no longer where I had left it."
+by: "Oliver, on a slip of paper pinned to a hay shed"
 ---
 
-::: riddle
-| I have a length, and I point somewhere,
-| but I have no house and no door.
-| Start me from here, or start me from there:
-| I am the same as before.
+The railway came as far as the mountains, looked up at them, and decided that it had gone far enough. So the last station stands where it stands. The rails end at two wooden buffers, and behind the buffers there is slope, light and wind.
 
-*Chapter 1. The Last Station*
+Alice and Oliver climbed down from the train with Professor Abel, two bags, and the black cat Euclid, who does not speak and has never been asked why. They had been invited by Sevlumma the mapmaker. She draws a thing only after she has stood beside it, and that is why her maps have a lot of white.
+
+In the waiting room there was a stove, a bench, and a hatch in the wall with a sign over it: *Left luggage. Passengers who are afraid of formulas may leave their fear here. It is kept in a dry place and handed back at the evening train.* Oliver asked what it cost. It cost nothing, and so he pushed a rather large parcel through the hatch. If you have one too, there is still room on the shelf. In these mountains you are shown the thing first and the formula afterwards, and a formula is only a short way of writing down what you have already seen. Most of the parcels, said the man behind the hatch, are never collected.
+
+Sevlumma was waiting at the end of the platform, where one can see the whole country.
+
+"On the rails, one number says where you are," she said. "There is one way on and one way back. Here you can walk off in every direction, and each direction has a slope of its own. Ask people for the way up, and they say: here, up is that way. Ten steps farther on, they point somewhere else."
+
+For years she had wanted to know two things, and they are the two questions of this whole volume. When one may go in every direction, how does a thing change from here: the height, the cold, the depth of the snow? And when all the small pieces are added, what do they give together: how much snow lies on the mountain, how much water runs down from it? But first one must be able to say where "here" is. That is the work of this story.
+
+Then she went ahead to see to the soup. When the others came to the door of the station, they found a message in chalk:
+
+**Soup: 3 east, 1 north**
+
+The numbers were squares of her map, and one square is a hundred metres wide. Which place does this message mean?
+
+## One message, two people
+
+To Oliver it was an address. In this village one counts from the stove in the waiting room. So he went three squares east and one square north from there, and he stood before a hut with smoke coming out of the chimney.
+
+Alice had gone to the well first, to wash her hands, and she had taken the message along in her head. She too went three squares east and one square north. She had simply begun at the well. She stood before a shed full of hay. In the shed was a calf, and the calf had already eaten.
+
+![Figure 1. The same message, followed from the stove, from the well, and from the bridge. All three arrows are three squares long to the east and one to the north.](figs/01-en.svg)
+
+| Start | Where it is | Three east, one north | What is there |
+|---|---|---|---|
+| The stove | $(0,0)$ | $(3,1)$ | The hut with the soup |
+| The well | $(1,2)$ | $(4,3)$ | The hay shed |
+| The bridge | $(-2,1)$ | $(1,2)$ | The well |
+
+The first number of a pair counts the squares to the east, and the second the squares to the north. A minus sign turns east into west, or north into south. For the well the sum is $1+3=4$ and $2+1=3$: east is added to east, and north to north.
+
+Oliver explained that Alice had made a mistake. Alice explained that Oliver had only been lucky. One of the two must be wrong, one would think, and yet each of them could show that they had done exactly what the door said. Sevlumma, with the ladle in her hand, looked at her own writing. She said that half of her guests took it for an address and the other half for a walk, and that from the chalk alone she could not tell either.
+
+## A place and a walk are written alike
+
+A list of numbers can be read in two ways.
+
+Read as a place, $(3,1)$ is one spot on the map, the spot with the soup. Then we call it a **point**.
+
+Read as a walk, $(3,1)$ is "three to the east and one to the north", wherever one happens to be. Then we call it a **vector**, and we draw it as an arrow. The arrow has a length and a direction, but it has no home. The three arrows in Figure 1 are one and the same vector, drawn from three starts.
+
+Both times the two numbers are called the **coordinates**. The paper does not say which of the two is meant, so the reader has to ask: from where?
+
+An address is a walk too. It is a walk from a start on which everybody has agreed for so long that nobody mentions it any more. This start, with the address $(0,0)$, is called the **origin**. In this village even the origin is not quite settled. In winter people count from the stove. In summer nobody wants to be near a stove, and they count from the well.
+
+![Figure 2. The same three places with two origins. The dashed lines are the winter axes through the stove, the solid lines are the summer axes through the well.](figs/02-en.svg)
+
+| | In winter, from the stove | In summer, from the well |
+|---|---:|---:|
+| Address of the hut | $(3,1)$ | $(2,-1)$ |
+| Address of the hay shed | $(4,3)$ | $(3,1)$ |
+| Walk from the hut to the shed | $(1,2)$ | $(1,2)$ |
+
+To get a summer address, take the well $(1,2)$ away from the winter address: for the hut, $3-1=2$ and $1-2=-1$. In summer the calf lives at $(3,1)$, and whoever reads the message on the door in July will be given hay. Here is the difference between the two readings. Move the origin, and each place gets new numbers. The walk from one place to another keeps its numbers, because the ground between them has not moved.
+
+::: {.verse}
+**Three East, One North**
+
+| A little walk of three and one
+|     Went knocking at a door.
+| "I'd like a room," it said, "for I
+|     Was never housed before."
+|
+| "And where do you begin?" they asked.
+|     "Wherever I am sent."
+| "And where do you arrive?" "Why, three
+|     And one from there." It went.
+|
+| They tried it at the stove, the well,
+|     The bridge, the mountain stair.
+| It ended somewhere else each time,
+|     The same walk everywhere.
 :::
 
-::: sofar
-**The story so far.** With the thaw a tube came by post for Oliver and Alice. In it was a map of the mountains, and in the middle of the map was a white patch. There was no letter. There was only a slip of paper with a riddle, and under the riddle: "Last station, first Monday of March. Bring boots." So Oliver, Alice, Professor Abel and the black cat Euclid have been on a train since yesterday. They have boots. The boots are rented by the half hour.
+## There minus here
+
+After the soup there was work. Sevlumma needed the walk from a pine to a quarry. Both are on the slope, so a third number is necessary, and it says how high a place is above the stove. The pine is at $\mathbf p=(2,3,2)$ and the quarry at $\mathbf q=(1,1,3)$. (A bold letter stands for a whole list.)
+
+A walk has to change what the pine has into what the quarry has. So for each number we ask what is there, and take away what is here:
+
+| | East | North | Up |
+|---|---:|---:|---:|
+| There: the quarry $\mathbf q$ | 1 | 1 | 3 |
+| Here: the pine $\mathbf p$ | 2 | 3 | 2 |
+| The walk $\mathbf q-\mathbf p$ | −1 | −2 | 1 |
+
+One square west, two squares south, one square up. "There minus here" is worth remembering in this order. Oliver did it the other way round, got $(1,2,-1)$, and set off to the east with great energy. That is a good walk too, but it leads from the quarry to the pine.
+
+![Figure 3. The walk from the pine to the quarry, in space and on the flat map. On the map the height stands in a small box.](figs/03-en.svg)
+
+Two walks, one after the other, make one walk. After $(3,1)$ and then $(-1,2)$ one has gone $(2,3)$ in all, and in the other order one gets there too, because $3+(-1)$ and $(-1)+3$ are the same number. A walk can also be stretched: twice $(3,1)$ is $(6,2)$, half of it is $\left(\frac32,\frac12\right)$, and minus one times it is $(-3,-1)$, the way back.
+
+![Figure 4. On the left two walks in both orders. On the right one walk, stretched by 2, by one half and by −1.](figs/04-en.svg)
+
+This is enough to arrange a tea. Alice stood at the pine and Oliver at the quarry, and they wanted to meet halfway. From the pine one goes half of the walk:
+
+$$\mathbf p+\tfrac12(\mathbf q-\mathbf p)=\tfrac12(\mathbf p+\mathbf q)=\left(1\tfrac12,\ 2,\ 2\tfrac12\right)$$
+
+Put another part $t$ in the place of $\frac12$, and you are at another place of the way: at the pine for $t=0$, at the quarry for $t=1$, and in between for every $t$ between. All these places together are the **segment** from $\mathbf p$ to $\mathbf q$.
+
+## The fourth mule
+
+At the door stood four mules with sacks. On Monday they had carried $(1,2,3,4)$ sacks, the first mule one, the second two, and so on. On Tuesday they carried $(2,0,3,6)$. What had changed? There minus here: $(1,-2,0,2)$. The first mule had one sack more, the second two fewer, the third had noticed nothing, and the fourth had noticed a good deal.
+
+![Figure 5. The loads of the four mules on two days, and the change. The change is a walk with four numbers.](figs/05-en.svg)
+
+Oliver wanted to draw this walk as an arrow. He gave east to the first mule, north to the second, and up to the third. Then he had no direction left, and the fourth mule looked at him. Nobody can draw this arrow. But since the soup we have added, taken away and stretched number by number, and not once did we need the picture for it. So the sums do not mind how long the list is. All lists with two numbers together are called $\mathbb R^2$, and all lists with $n$ numbers are called $\mathbb R^n$. The mules live in $\mathbb R^4$, and they seem to be comfortable there.
+
+Each load can be put together from the smallest ones. Let $\mathbf e_1$ be one sack on the first mule and nothing on the others, $\mathbf e_2$ one sack on the second, and so on. Then Monday is $1\mathbf e_1+2\mathbf e_2+3\mathbf e_3+4\mathbf e_4$. On the map $\mathbf e_1=(1,0)$ is one square east and $\mathbf e_2=(0,1)$ is one square north.
+
+## What each place knows
+
+Now that we can say where "here" is, Sevlumma could come back to her question. A mapmaker asks each place: how high are you, how cold are you, how deep is your snow? A rule that answers with one number for each place is a **function** of the place. For the meadow behind the station she had measured this one: at the place $(x,y)$ the snow is $xy$ hands deep.
+
+| Snow in hands | 1 east | 2 east | 3 east |
+|---|---:|---:|---:|
+| 3 north | 3 | 6 | 9 |
+| 2 north | 2 | 4 | 6 |
+| 1 north | 1 | 2 | 3 |
+
+How much deeper is the snow one square farther east? Oliver looked at the bottom row and said one hand. Alice looked at the top row and said three. This time nobody quarrelled. They both asked: from where? And there is a second question, which nobody has to ask on the rails: in which direction?
+
+![Figure 6. The meadow from above. Each line joins places with equally deep snow. The two arrows are the same walk, one square east, at two places.](figs/06-en.svg)
+
+The lines in Figure 6 are **contour lines**. On each of them the function has one value, so a flat sheet can show a thing that goes up and down. A place can also answer with more than one number. If you ask it for the wind, it gives you two, how much to the east and how much to the north, and then there is an arrow at each place.
+
+## The road so far
+
+![Figure 7. What one can do with a list of numbers. The first question is from where it is counted.](figs/07-en.svg)
+
+In the evening Sevlumma wrote three more words on the door: *from the stove*. After that everybody found the soup. The professor added something in smaller letters:
+
+::: {.verse}
+**What the Door Said**
+
+| Count from a door on which we all agree,
+| And then a list is where a house will be.
+| Count from wherever you have put your feet,
+| And then it is a way along the street.
+|
+| To find the way from here to there, my dear,
+| Write down the there, and take away the here.
+| It works for two, and it will work for four,
+| Though no one draws what walks behind that door.
 :::
 
-The rails stopped, so the train stopped too.
-
-It had come out of a wall of snow, through a hole that was as big as a train. Before it there were ten metres of track, a clock on a post, and then a second wall. The engine breathed out. Somebody opened the door from the outside, and a small woman with frost in her grey hair looked at their feet.
-
-"Rented," she said.
-
-"By the half hour," said Oliver.
-
-"Since when?"
-
-"Since autumn."
-
-"Then those are the most expensive boots in the mountains," said the woman. On her back she carried a roll of paper, as others carry arrows. "I'm Sevlumma. I sent the map. Come down, before the fog does."
-
-## The white patch
-
-There was no village. There was snow, and out of the snow stuck chimneys. Each chimney had a board with two numbers.
-
-"The village is underneath," said Sevlumma. "In March we live from the roof down. Here, the first number is how far to the east, and the second is how far to the north. One square is a hundred metres. We count from the clock." The board under the clock said 0, 0. "The clock never gets snowed in. Somebody has to know the time."
-
-She knelt on the platform and unrolled a map, larger than the one in the tube. It was the finest map that Alice had ever seen. Each stream had its bends and each rock had its shadow. And in the middle, nine kilometres wide, there was nothing.
-
-![Figure 1. The end of the line. The village is under the snow, and the white patch is on the map.](figs/1-platform.svg)
-
-Oliver took the pencil from behind his ear. "You haven't finished," he said kindly.
-
-He did not even see her hand. The pencil was gone, and it was behind *her* ear.
-
-"What's in there?" asked Alice.
-
-"I don't know."
-
-"But you made the map!"
-
-"That's why it's white," said Sevlumma. "Here, the cranes breed there. Nobody goes in, and nobody flies over it, not even with a kite. When the thaw comes, a cloud lies down on it, and it doesn't get up before midsummer." She put her finger on the edge of the white. "All around it runs a ridge. That's the rim. On the rim stand eight stones, from the First Surveyors. You can go to them. You can stand beside each of them."
-
-"So you can go once around it and know just as much as before," said Oliver.
-
-"That's what everybody says," said Sevlumma. "And at midsummer the cranes leave, and the herders of the Upper Fields come with three thousand sheep. If there's water in there, they go in. If there's none, they go around by the glacier, and that takes a week. They have to choose *before* the cloud goes up. So they ask me. *In, or around?*"
-
-"And what do you say?"
-
-Sevlumma rolled up the map. "I say that I haven't been there."
-
-The professor had taken off his glasses to clean them, and he had forgotten to put them on again. "One cannot look, and one has to know," he said softly. "Madam, I have waited for such a question for years. How much does the edge of a thing know about its middle?"
-
-"That's why I sent three," said Sevlumma.
-
-## The man on the wrong roof
-
-A bell rang somewhere in the white.
-
-"That's Barsev, with the mule and the first load," said Sevlumma. "And he is in the wrong place, for he's over there, and my hut is *there*." She pointed with both arms. "The loads have to be in one spot before the fog has a hole. The holes last for three hours, and nobody knows when the next one comes. I left him a note at the well. A child could follow it."
-
-They followed the bell. At the foot of a chimney sat a very large man in a felt hat with his back to the warm bricks. A mule was looking at the view, although there was none. The board said 5, 3.
-
-"Three east, one north," said the man, and he held up the note. "Here I am."
-
-"The hut is at three, one!" said Oliver. "This is five, three. You've miscounted."
-
-"I count well," said Barsev. He was not offended. "I was at the well. The note was at the well. I went three east and one north."
-
-"But you have to start at the clock!"
-
-"I wasn't at the clock," said Barsev. "A man starts from where he is. I've never seen it done in any other way."
-
-![Figure 2. The note says "three east, one north". Barsev read it as a way, and he began at the well.](figs/1-roofs.svg)
-
-Oliver took a deep breath. When people do not understand something, one has to say it once more, and louder. "THREE EAST, ONE NORTH!" he called.
-
-Barsev looked at him for a while. Then he got up, took the mule by the bridle, and went away: three squares to the east and one to the north. The fog closed behind him. The bell became small.
-
-"He's going the wrong way," said Oliver.
-
-"He's going *your* way," said Alice.
-
-The well has the board 2, 2. The hut has the board 3, 1. Barsev is out there now, and he does exactly what one tells him, from the place where he stands. Where is he? And what must one call, so that he comes to the hut? Try it before you read on.
-
-::: {.play #snow-roofs}
-![](figs/play-still.svg)
-
-**Snow roofs.** Bring Barsev to the right place with one shout. Choose how far he goes to the east and how far to the north, and then call. A step to the west is a minus, and a step to the south is a minus too. He starts from where he stands, and he never complains. On paper, draw squares, put a button on the place where he stands, and say the step before you move the button.
-:::
-
-"He was on five, three," said Alice. "Then he took your three and one. So he's on eight, four." She drew it in the snow with her finger. "He has to get to three, one. You can't call out where he should *be*. He doesn't do places. He does steps. So we have to take away the place where he is." She held her hands to her mouth. "FIVE WEST! THREE SOUTH!"
-
-For a while there was only fog. Then the bell came back, from the right to the left, in front of them, and then down, until it was where Sevlumma had been pointing with her left arm all the time.
-
-"Three less eight," said Alice. "One less four."
-
-$$(3,1)-(8,4)=(-5,-3)$$
-
-"Where to, minus where from," said Oliver. He had gone a little red, and it was not the cold. "He's been wrong twice, and look how. The first time he was too far by two east and two north. That's the well! The second time he was too far by five and three, and that's this roof. He's always wrong by exactly the place where he stands."
-
-"And at the clock?" asked the professor.
-
-"There he stands at nought, nought," said Oliver. "So there he'd have been right. If the note had been at the clock, he'd have come to the hut, and everybody would have said how clear the note was."
-
-"Then we'd never have noticed that it says two things," said Alice.
-
-## Edmund's nought
-
-"May I ask who is moving my customers about?" said a voice.
-
-Two squares to the east and two to the north, a shed had been dug out with straight walls and sharp corners. Over the door hung a sign: *Edmund & Sons, Summit Branch. Maps without gaps.* The owner had an apron and a moustache, and both were very clean.
-
-"This isn't the summit," said Oliver.
-
-"It is on the way to the summit," said Edmund. "All shops are."
-
-One half of the loads was in the hut of Sevlumma, and the other half was his: ropes, poles, hay. He had no wish to carry them to the hut, and Sevlumma had no wish to carry hers to the shed. After a short talk, in which the word "certainly not" came up six times, they agreed on the middle.
-
-"The hut is at three, one," said Oliver. "The shed is at seven, five. We add them up, that's ten, six. And then the half: five, three."
-
-"Nonsense," said Edmund. He took his own map from the wall. It had no white on it anywhere, because an empty place is a fault in printing. Where the patch should have been stood a price list for boots. "My shed is at nought, nought. It always was. Your hut is at four west and four south. I add them up, that's minus four, minus four. And the half: minus two, minus two."
-
-"Five, three!"
-
-"Minus two, minus two!"
-
-They were both pointing at the same chimney. Barsev, who had come back to see what was going on, sat down against it again.
-
-![Figure 3. Two maps and two noughts. All the places have other numbers, but the steps are the same, and so is the middle.](figs/1-noughts.svg)
-
-"Oh," said Alice. She went from the one map to the other and back again. "Look at the sums. Yours is ten, six, and that's far out in the snow, where nobody lives. And yours is minus four, minus four, and that's the *hut*. You have added the same two places, and you got two different ones."
-
-"And who's right?" asked Oliver.
-
-"Nobody. You can't add places. What would it be, the station plus the well? It depends on where somebody has put a clock." She drew an arrow from the hut to the shed. "But the *step* from here to there is four east and four north on both maps. And half of a step is a step again. So I start at the hut and go half of it."
-
-$$(3,1)+\tfrac12\,(4,4)=(5,3)$$
-
-"I said so," said Barsev from the chimney. "Three east, one north. Here I am."
-
-And so it came about that the loads were brought to the wrong roof, because it was the right one. From that day on it was called the First Hut.
+Alice was still thinking of the fourth mule. The way from the well to the hay shed can be measured with a string. But the walk from Monday to Tuesday, $(1,-2,0,2)$, goes one more, two fewer, none, and two more. How long is a walk that nobody can draw?
 
 ## The mathematical secret
 
-Two numbers can mean two things. They can be a **point**, which is a place, and they can be a **vector**, which is a step. We write both in the same way, and for three numbers or for ten it is the same:
+> $\mathbb R^n$ is the set of all lists $\mathbf x=(x_1,x_2,\dots,x_n)$ of $n$ real numbers. The number $x_i$ is the $i$-th **coordinate**. A list can be read as a **point**, a place counted from the **origin** $\mathbf 0=(0,\dots,0)$, or as a **vector**, a walk that can begin at any place.
+>
+> **Sum and multiple:** $\mathbf x+\mathbf y=(x_1+y_1,\dots,x_n+y_n)$ and $c\,\mathbf x=(c\,x_1,\dots,c\,x_n)$ for a number $c$.
+>
+> **The walk from $\mathbf p$ to $\mathbf q$** is the vector $\mathbf q-\mathbf p$.
+>
+> **The segment from $\mathbf p$ to $\mathbf q$** consists of the points $\mathbf p+t(\mathbf q-\mathbf p)$ with $0\le t\le1$. For $t=\frac12$ this is the midpoint $\frac12(\mathbf p+\mathbf q)$.
+>
+> **Standard basis:** $\mathbf e_i$ has the number $1$ in place $i$ and $0$ in all other places. Each $\mathbf x$ is $x_1\mathbf e_1+\dots+x_n\mathbf e_n$, and there is no other way to build it from the $\mathbf e_i$.
+>
+> **Function of several variables:** a rule $f:\mathbb R^n\to\mathbb R$ gives one number $f(\mathbf x)$ for each point $\mathbf x$. All points with $f(\mathbf x)=c$ together form a **level set**. In the plane it is often a contour line. A rule $F:\mathbb R^n\to\mathbb R^m$ gives a list of $m$ numbers, and each of them is a function of its own, a component of $F$.
 
-$$x=(x_1,\dots,x_n)$$
+How to read the signs: $\mathbb R$ stands for the real numbers, and the small $n$ says how many of them are in a list. The arrow in $f:\mathbb R^n\to\mathbb R$ says what goes in and what comes out: a list goes in, a number comes out. A sum of points such as $\mathbf p+\mathbf q$ depends on the origin, so by itself it is not a place on the ground. Half of it is one: the midpoint is the same for the stove and for the well.
 
-All these lists together are called $\mathbb R^n$. What one may do with them follows from what they mean:
+## Alice's notebook
 
-| | gives | example |
+| Idea | Picture to remember | What it is for |
 |---|---|---|
-| place − place | a step | hut − roof |
-| place + step | a place | Barsev walks |
-| step + step | a step | he walks twice |
-| half of a step | a step | he sits down on the way |
-| place + place | nothing | it depends on the clock |
+| Point | The hut at three and one | Say where a thing is |
+| Vector | One message from three starts | Say how to get from one thing to another |
+| Origin | The stove in winter, the well in summer | Agree on the start of all addresses |
+| There minus here | From the pine to the quarry | Find the walk between two places |
+| $\mathbb R^n$ | Four mules with sacks | Work with things that nobody can draw |
+| Function of the place | The meadow with $xy$ hands of snow | Ask how a thing changes from here |
 
-The step from $x$ to $y$ is $y-x$: where to, minus where from. If one moves the nought, all places get new numbers, and all steps keep theirs.
+## Think about it
 
-If one starts at $x$ and goes the part $t$ of the way to $y$, one comes to
+1. What is the walk from the bridge to the hut, in winter and in summer?
+2. On Wednesday the loads change once more, in the same way as from Monday to Tuesday. Which list comes out? What is odd about it?
+3. Is there a place on the segment from the pine to the quarry that is $2\frac14$ squares above the stove? And does the place $(0,-1,4)$ lie on this segment?
 
-$$x+t\,(y-x)\qquad 0\le t\le1$$
-
-For $t=0$ that is $x$, for $t=1$ it is $y$, and for $t=\frac12$ it is the middle, $\frac12(x+y)$. This is why half of a sum of two places makes sense, although the sum does not. All these points together are the **segment** between $x$ and $y$.
-
-![Figure 4. The segment from the hut to the shed. The number at each point says how much of the step has been walked.](figs/1-segment.svg)
-
-## Try it at home: the obedient person
-
-Lay a small thing somewhere on the floor of a room and take somebody who does exactly what you say. The person closes the eyes. You may say one sentence only, with two numbers in it: so many feet to the window, and so many to the door.
-
-If the thing lies three feet and one foot from the corner, and you say "three and one", it works only if the person is standing in the corner. Now write down two notes. The one says where the thing is, seen from the corner. The other one says how to get to it from the sofa. Move the sofa, and see which of the two notes you can throw away.
-
-## Puzzles
-
-1. Barsev stands at 6, 1 and shall go to the well at 2, 2. What do you call? He stands there, and you call the same thing once more. Where is he then?
-2. Alice goes from the hut at 3, 1 to the shed at 7, 5, but after a quarter of the way she remembers her gloves. Where is she?
-3. Edmund counts from his shed. On his map a well is at −5, −3. He sells you a second map, and on it the nought is at the clock. Which numbers does the well have there? And which step leads from the well to the shed on the one map and on the other?
-
-::: answers
-**1.** Four west and one north, since $(2,2)-(6,1)=(-4,1)$. After the second call he is at $(-2,3)$. **2.** At $(3,1)+\frac14(4,4)=(4,2)$. **3.** The shed is at $(7,5)$, so the well is at $(7-5,\,5-3)=(2,2)$. It is the well that we know. The step to the shed is $(5,3)$ on both maps.
+::: {.answers}
+**Answers.** 1. $(3,1)-(-2,1)=(5,0)$, five squares due east. In summer it is the same, because a walk does not depend on the origin. 2. $(2,0,3,6)+(1,-2,0,2)=(3,-2,3,8)$. It is a good list of $\mathbb R^4$, but the second mule would have to carry two sacks fewer than none. The mathematics allows it, and the mule does not. 3. The height is $2+t$, so $t=\frac14$, and the place is $\left(1\frac34,2\frac12,2\frac14\right)$. The place $(0,-1,4)$ belongs to $t=2$. It is on the same straight line, but as far behind the quarry as the pine is before it, so it is not on the segment.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Mathematicians use the same letters for points and for vectors, and they do add points if it helps them. It is allowed, because in $\mathbb R^n$ there *is* a clock: the nought is part of the thing. Each point is then also the step from the nought to itself. One has only to know what is meant. Barsev did not know, and he had a mule with him.
+**Two hundred pages about the tides.** In 1840 Hermann Grassmann took an examination as a schoolteacher in Prussia, and he had to write an essay on the ebb and flow of the sea. It became 200 pages long. In it he added and subtracted vectors, as we have done today, and it was the first work of that kind. The examiners accepted the essay and did not see what was new in it. In 1844 he published a book in which the number of directions could go on after three. It was hardly noticed. Later he turned to the study of languages, and there he was honoured. The load of the fourth mule is written in his way.
 
-And a hundred metres to the east is a simple thing only on a small map. On the whole earth, "to the east" goes round in circles, and at the North Pole there is no east at all.
+*Source: J. J. O'Connor and E. F. Robertson, "Hermann Günter Grassmann", MacTutor History of Mathematics.*
 
-## On the landing
-
-In this land the landing is a platform, and ten metres of it were free of snow. When it got dark, a lamp was lit under the clock. Barsev led the mule past them to her stable, for it was five, and at five she goes home, whatever people say. Her name was Perhaps. She was the only thing in the mountains that was never late. He sang to her, because it keeps the steps even.
-
-::: verse
-| A place is a place, and it stays where it stands,
-| with a chimney to tell you so.
-| A step is a step, and it fits in your hands,
-| and from anywhere it will go.
-:::
-
-"The riddle on the slip of paper," said Oliver suddenly. "It has a length, and it points somewhere, and it has no house. It's a *step*."
-
-Alice had both maps on her knees, the one with the white patch and the one with the price list. She looked at them as one looks at two photographs of the same face.
-
-"Something's missing here," she said. "Not in the middle. Here, between the First Hut and the third one. Edmund has a little lake there. A blue one. And on yours there's nothing."
-
-Sevlumma did not look up. She was tying her roll of paper to her back, and it took her longer than it had in the morning.
-
-"I'll go and look at the smoke," she said, and she went out into the fog, where one could not see any.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Go and see, but not on foot · Null Island**
-
-Where the equator meets the meridian of Greenwich, both numbers are nought. There is only water there, in the Gulf of Guinea. But computers keep sending things to this place: when a program does not understand an address, it often writes 0, 0. So in 2011 the makers of a free map of the world, Natural Earth, drew an island of one square metre there, in order to catch the mistakes. It is marked so that nobody takes it for real land. Fans have given it a flag. For years one real thing floated at the spot, a weather buoy named "Soul".
+**An island of one square metre.** Where the equator crosses the zero meridian, both numbers of an address are 0. There is only water there, and a buoy that measures the weather. But when a computer cannot understand an address, it sometimes answers "0, 0", and then the lost thing lands on this spot in the sea. So in 2011 the makers of a free map of the world put an island of one square metre there, to catch such mistakes. It is called Null Island. Count from another origin, and the lost things land somewhere else.
 
 *Source: T. St. Onge, "The Geographical Oddity of Null Island", Worlds Revealed, Library of Congress, 2016.*
-:::
-
-::: card
-**How it happened · Nine minutes and twenty-one seconds**
-
-In 1884 a conference in Washington chose the meridian of Greenwich as the nought for the whole world. France abstained. It went on counting from Paris. In 1911 France changed its clocks after all, but the law did not name Greenwich. It called the new time "the mean time of Paris retarded nine minutes and 21 seconds". That is the time of Greenwich. A nought is chosen by people, and the difference between two of them stays the same, whoever is offended.
-
-*Source: "International Meridian Conference (1884)", thegreenwichmeridian.org; "Time scales", icalendars.net.*
-:::
-
-::: links
-**Next tale:** 1.2, *The Third Side Is Never Longer*, where a table on a wall is wrong, and one can see it with the eyes shut.
-
-**Look back:** A1 6.7, *The Village inside the Screen*. There an arrow got the last number nought and a place got a one, so that a push moves the places and leaves the arrows as they are.
-
-**A postcard from the station G4** (Manifolds): *"Dear Alice, we have no clock here. Each village has its own, and all of them are right. You cannot call a step from one village to the next, but you can carry it over, if you do it slowly. Edmund & Sons, Atlas Branch."*
-
-**In the Math3 Handbook:** N2, section 1.1, equation `eq:rn-standard-basis`, figure `fig:rn-vectors-r3`, checkpoint `chk:rn-points`.
-:::
