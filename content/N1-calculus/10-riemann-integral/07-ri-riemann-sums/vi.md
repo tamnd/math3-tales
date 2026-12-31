@@ -109,7 +109,7 @@ Oliver cứ ngồi như thế mà đi hết một quãng sông, và hai ngày th
 >
 > với mọi phân hoạch $P$ có độ mịn nhỏ hơn $\delta$ và mọi cách chọn các điểm $t_k$.
 
-Cách đọc các ký hiệu: $t_k$ là chỗ Oliver ngồi trong dải thứ $k$. Độ mịn là số lớn nhất trong các bề rộng $x_k-x_{k-1}$. $\varepsilon$ là độ chênh được nói ra, $\delta$ là độ mịn để trả lời.
+Cách đọc các ký hiệu: $t_k$ là chỗ Oliver ngồi trong dải thứ $k$. Độ mịn là số lớn nhất trong các bề rộng $x_k-x_{k-1}$. $\varepsilon$ là độ chênh cho trước, $\delta$ là độ mịn để trả lời.
 
 Câu chuyện đã đi từ tích phân đến các tổng. Đường về thì ngắn. Nếu chỗ ngồi nào cũng cho gần như cùng một số, ta có thể ngồi gần chỗ sâu nhất của mỗi dải, rồi ngồi gần chỗ nông nhất. Vậy vải và ván đều gần số ấy, và cuộc cược thắng.
 

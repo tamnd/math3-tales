@@ -34,6 +34,7 @@ if __name__ == '__main__':
     assert low([0, 20, 50, 80, 100]) == F('124.5') and high([0, 20, 50, 80, 100]) == F('202.5')
     # two different rows, each good on one side, and all their posts together
     assert low(P) > F('159.5') and high(P) > F('160.5') and high(Q) < F('160.5')
+    assert round(float(low(P)), 4) == 159.5006 and round(float(high(P)), 4) == 160.5006
     R = sorted({*P, *Q})
     assert low(P) <= low(R) <= 160 <= high(R) <= high(Q) and high(R) - low(R) < 1 and len(R) == 601
     # the straight meadow, and the questions

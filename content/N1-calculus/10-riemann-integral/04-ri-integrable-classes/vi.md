@@ -110,7 +110,7 @@ Danh sách đã xong, trên bàn có ba tờ hợp đồng. Vừa lúc ấy ông
 >
 > Khi các đoạn bằng nhau và hẹp hơn $\delta$ thì mọi hiệu $M_k-m_k$ đều nhỏ hơn $\frac\varepsilon{b-a}$, vậy $U(f,P)-L(f,P)<\varepsilon$.
 
-Cách đọc các ký hiệu: $P_n$ là phân hoạch thành $n$ đoạn bằng nhau, $L$ và $U$ là tổng dưới và tổng trên của phân hoạch ấy. $m_k$ và $M_k$ là cận dưới đúng và cận trên đúng của $f$ trên đoạn thứ $k$. $\varepsilon$ là độ chênh được nói ra, $\delta$ là bề rộng để trả lời.
+Cách đọc các ký hiệu: $P_n$ là phân hoạch thành $n$ đoạn bằng nhau, $L$ và $U$ là tổng dưới và tổng trên của phân hoạch ấy. $m_k$ và $M_k$ là cận dưới đúng và cận trên đúng của $f$ trên đoạn thứ $k$. $\varepsilon$ là độ chênh cho trước, $\delta$ là bề rộng để trả lời.
 
 Phần thứ hai dựa vào hai định lý của các chương trước, và ở đây ta tin chúng: hàm số liên tục trên một đoạn thì đạt giá trị nhỏ nhất và giá trị lớn nhất trên mỗi đoạn con, và hàm số ấy liên tục đều (định lý Heine và Cantor). Trường hợp đơn điệu không cần đến định lý nào trong hai định lý ấy.
 

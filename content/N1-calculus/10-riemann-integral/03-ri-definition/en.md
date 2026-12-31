@@ -23,17 +23,17 @@ Mrs Rood drew a line for the prices. She put an orange dot at the price of the b
 
 ![Figure 1. Prices from inside in orange and from outside in blue, for six rows of posts. The two crowds never mix.](figs/01-en.svg)
 
-There is no last orange dot. Whichever you take, more posts bring another one farther right. But the orange crowd has walls in front of it: each blue dot is a number that no orange dot exceeds. An earlier chapter has shown that among all such walls there is one that stands farthest to the left. It is the least number that no orange dot exceeds. We call it **the best price from inside**. In the same way there is a greatest number that no blue dot falls below, and this is **the best price from outside**.
+In this meadow there is no last orange dot. Whichever you take, more posts bring another one farther right. But the orange crowd has walls in front of it: each blue dot is a number that no orange dot exceeds. Chapter 1 took on trust, as a property of the numbers, that among all such walls there is one that stands farthest to the left. It is the least number that no orange dot exceeds. We call it **the best price from inside**, because the boards can come as near to it as one likes. In the same way there is a greatest number that no blue dot falls below, and this is **the best price from outside**.
 
 ![Figure 2. The crowd from inside has no last dot, but it has a nearest wall. It is the least number that none of these dots exceeds.](figs/02-en.svg)
 
-These are two numbers now and no longer two crowds. The first cannot be larger than the second. For take any blue dot. It is a wall for the orange crowd, and the best price from inside is the nearest wall, so it is not to the right of this blue dot. That holds for each blue dot, and so the best price from inside is a number that no blue dot falls below. The best price from outside is the greatest such number.
+So there are two numbers now in place of two crowds, and the best price from inside is not larger than the best price from outside. For take any blue dot. No orange dot exceeds it, so this blue dot is one of the walls. The best price from inside is the nearest wall, so it is at most as large as this blue dot. The same is true for each blue dot. So no blue dot falls below the best price from inside. And the best price from outside is the greatest number that no blue dot falls below.
 
 Two cases are left. Either there is a gap between the two numbers, and then nobody can say what the land is worth. Or the two numbers are the same.
 
 ![Figure 3. Above, a gap stays between the two crowds, however many posts one takes. Below, the crowds have the same wall. Only then does the land have one price.](figs/03-en.svg)
 
-**The two prices meet if the best price from inside is equal to the best price from outside.** That is what the feeling meant. No single row of posts has to bring the two together.
+**The two prices meet if the best price from inside is equal to the best price from outside.** No single row of posts has to bring the two together.
 
 ## The bet
 
@@ -51,7 +51,7 @@ He named one crown. Alice knows the rule $\frac{300}n$, so she took $301$ strips
 
 Why was he not content with the penny? Suppose that he had stopped there. Then there could still be a gap of half a penny between the two best prices, and he would never have noticed. But suppose that Alice wins **for each difference that he can name**. Then there is no gap. For a gap would have some width, half a penny, say. All orange dots lie on its left and all blue ones on its right, so for each row of posts the two prices would differ by at least half a penny. He would only have to name a quarter of a penny, and Alice would lose. So whoever wins every time has shown that the two prices meet.
 
-The order of the two moves matters. First he names the difference, and then she looks for the posts. If she had to put up her posts first, once and for all, she would lose at once: with $301$ strips there stays a difference of almost a crown, and he would name a penny. She need not have one row that serves for everything. She needs an answer to each of his numbers.
+The order of the two moves matters. First he names the difference, and then she looks for the posts. If she had to put up her posts first, once and for all, she would lose at once: with $301$ strips there stays a difference of almost a crown, and he would name a penny. She does not need one row that serves for all his numbers.
 
 ![Figure 5. The bet in the right order and in the wrong order. In the right one Alice answers a number that she knows.](figs/05-en.svg)
 
@@ -59,25 +59,25 @@ The order of the two moves matters. First he names the difference, and then she 
 
 Is it perhaps too much to ask? Could there be land where the two best prices are the same, and Alice loses all the same? No, and here the third row of posts comes back.
 
-Say that both best prices are $160$ crowns, and that he names one crown. The number $159.50$ is less than the best price from inside, so it is not a wall: some orange dot lies to the right of it. This gives a first row of posts. In our meadow $300$ equal strips will do. And $160.50$ is more than the best price from outside, so some blue dot lies to the left of it. This gives a second row, for example with $301$ strips. The two rows have only the first and the last post in common, and neither of them has to be good on both sides. Now take all the posts together. The boards do not get smaller and the sheets do not get larger, so now both prices lie between $159.50$ and $160.50$. They differ by less than a crown. She halves the number that he names and does this on both sides, so she wins against each number.
+Say that both best prices are $160$ crowns, and that he names one crown. Alice allows half a crown on each side of $160$. The number $159.50$ is less than the best price from inside, so it is not a wall: some orange dot lies to the right of it. This gives a first row of posts. In our meadow $300$ equal strips will do, for their boards cost $159.5006$ crowns. And $160.50$ is more than the best price from outside, so some blue dot lies to the left of it. This gives a second row. Here $300$ strips are not quite enough, because their sheets cost $160.5006$, but $301$ are. The two rows have only the first and the last post in common, and neither of them has to be good on both sides. Now take all the posts together. The boards do not get smaller and the sheets do not get larger, so now both prices lie between $159.50$ and $160.50$. They differ by less than a crown. In the same way she halves each other number that he names, and she wins against it.
 
-![Figure 6. One row is good from inside, another from outside. All posts together are good from both sides.](figs/06-en.svg)
+![Figure 6. The same for another piece of land, where the two rows differ more. One row is good from inside, another from outside. All posts together are good from both sides.](figs/06-en.svg)
 
 So the bet and the two best prices say the same thing, once with posts that one can show and once with numbers that nobody has to look for. In the tales to come we shall use the bet.
 
 ## A sign for the price
 
-From here on we speak only of land with a bounded depth, because otherwise no sheet would be long enough. When its two best values are equal, the land is called **integrable**, and the common value is its **integral**. The word is meant for the area as well as for the price, because the price is only the area times $\frac3{100}$. The sign for it still shows where it comes from. One adds up strips, and each strip has a depth times a small width. Of the word "sum" only a long S is left, and it is written like this: $\int$.
+From here on we speak only of land with a bounded depth, because otherwise no sheet would be long enough. When its two best values are equal, the land is called **integrable**, and the common value is its **integral**. The integral of our meadow is its area, $5333\frac13$ square metres. The price is only this number times $\frac3{100}$, so the two prices meet exactly when the two measures of the area do. The sign for the integral still shows where it comes from. One adds up strips, and each strip has a depth times a small width. Of the word "sum" only a long S is left, and it is written like this: $\int$.
 
 $$\int_0^{100}\Big(20+\frac{x^2}{100}\Big)\,dx=5333\tfrac13.$$
 
-Read it as: from $0$ to $100$, add up depth times width of strip. At the bottom stands where the road begins, at the top where it ends. The $dx$ stands for the width of a strip along $x$. It tells us which letter runs along the road, and this letter may have any name. If one calls the metres from the gate $t$, one gets the same meadow.
+Read it as: from $0$ to $100$, add up depth times width of strip. At the bottom stands where the road begins, at the top where it ends. In Figure 7 the depth at the place $x$ is written $f(x)$ for short. The $dx$ stands for the width of a strip along $x$. It tells us which letter runs along the road, and this letter may have any name. If one calls the metres from the gate $t$, one gets the same meadow.
 
 ![Figure 7. The parts of the sign. The long S says "add up", the depth is the height of a strip, and dx recalls its width.](figs/07-en.svg)
 
 The bet says that there is one number. It does not say which. That it is $5333\frac13$ comes from the cubes of the first tale: there we saw that this number lies between the boards and the sheets for each number of equal strips, and between two crowds that meet there is room for one number only. At $3$ crowns for a hundred square metres it makes $160$ crowns. For a straight strip of land $20$ metres deep it is simpler. Its board and its sheet are the same rectangle, already with two posts, and the price is $60$ crowns without any bet.
 
-Mrs Rood wrote $160$ and took off her hat to the paper. The professor counted the coins and looked at his table once more. Each further digit had cost ten times as many posts. As a proof the bet is good, but as a way to work out a price it is slow.
+Mrs Rood wrote $160$ and took off her hat to the paper. The professor counted the coins and looked at his table once more. Each further digit had cost ten times as many posts. The bet is a good proof, but a slow way to work out a price.
 
 ::: {.verse}
 **The Bet**
@@ -93,9 +93,9 @@ Mrs Rood wrote $160$ and took off her hat to the paper. The professor counted th
 | And then the posts, and then the plot."
 |
 | No row of posts makes both the same.
-| But since no gap that he could tell
-| Was ever safe from her, as well
-| There is no gap to have a name.
+| But if a gap were left, he'd say
+| Half of its width, and win the day.
+| He never won in all the game.
 :::
 
 ## The road so far
