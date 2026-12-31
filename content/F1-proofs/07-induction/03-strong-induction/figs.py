@@ -4,10 +4,10 @@ from sums import burn, pay, swap
 
 LIGHT = '#f2c14e'
 TEXT = {
-    'en': dict(match='a match', match4='four matches', four='one four becomes a five', three='three fives become four fours', asks='11 would need lamp 7', near='89 is just before, but no help', by='90 = 9 · 10', nine='9 = 3 · 3', ten='10 = 2 · 5',
+    'en': dict(match='a match', match4='four matches', four='one four becomes a five', three='three fives become four fours', asks='11 would need lamp 7', near='89 is just below, but no help', by='90 = 9 · 10', nine='9 = 3 · 3', ten='10 = 2 · 5',
                a='A long arm', a1='From n - 4 to n', b='Enough matches', b1='Four in a row: 12 to 15', c='Induction with a longer sentence', c1='"All lamps up to n burn"', d='All amounts from 12 on', d1='and every other strong induction',
                t1='Twenty lamps, and those that burn are the amounts that can be paid', t2='Lamps 12 to 25 with arms that reach four steps; only 12, 16, 20 and 24 burn', t3='The same lamps with four lit by hand; all burn', t4='The stamps for 12, 13, 14, 15 and 16 pence', t5='Lamps 7 to 15; lamps 7, 11 and 15 are dark', t6='Lamp 90 gets its light from lamps 9 and 10', t7='Boxes that carry the result'),
-    'vi': dict(match='một que diêm', match4='bốn que diêm', four='một con bốn xu thành con năm xu', three='ba con năm xu thành bốn con bốn xu', asks='số 11 cần đến đèn số 7', near='89 ở ngay trước, nhưng không giúp được', by='90 = 9 · 10', nine='9 = 3 · 3', ten='10 = 2 · 5',
+    'vi': dict(match='một que diêm', match4='bốn que diêm', four='một con bốn xu thành con năm xu', three='ba con năm xu thành bốn con bốn xu', asks='số 11 cần đến đèn số 7', near='89 ở ngay bên dưới, nhưng không giúp được', by='90 = 9 · 10', nine='9 = 3 · 3', ten='10 = 2 · 5',
                a='Cánh tay dài', a1='Từ n - 4 đến n', b='Đủ số que diêm', b1='Bốn que liền nhau: 12 đến 15', c='Phép quy nạp với một câu dài hơn', c1='"Mọi đèn từ đầu đến số n đều cháy"', d='Mọi số tiền từ 12 trở lên', d1='và mọi chứng minh bằng quy nạp mạnh',
                t1='Hai mươi ngọn đèn, ngọn nào cháy là số tiền ấy trả được', t2='Các đèn từ 12 đến 25 với cánh tay dài bốn bậc; chỉ có 12, 16, 20 và 24 cháy', t3='Cũng những đèn ấy, bốn ngọn được thắp bằng tay; tất cả đều cháy', t4='Những con tem cho 12, 13, 14, 15 và 16 xu', t5='Các đèn từ 7 đến 15; đèn 7, 11 và 15 tối', t6='Đèn số 90 lấy lửa từ đèn số 9 và số 10', t7='Các ô đỡ lấy kết luận'),
 }
@@ -80,8 +80,8 @@ def draw(lang, t, num):
         for i, v in enumerate([4] * held[0] + [5] * held[1]):
             stamp(s, 190 + 50 * i, y, v)
         if n < 16:
-            s.arrow(420, y + 26, 420, y + 92, INK, 2, head=9)
-            s.text(436, y + 66, t['four'] if held[0] else t['three'], at='start', size=15)
+            s.arrow(402, y + 26, 402, y + 92, INK, 2, head=9)
+            s.text(418, y + 66, t['four'] if held[0] else t['three'], at='start', size=15)
         held, y = swap(*held), y + 74
     s.save('04', lang, t['t4'])
 

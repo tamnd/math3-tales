@@ -46,7 +46,7 @@ if __name__ == '__main__':
     for _ in range(4):
         way.append(swap(*way[-1]))
     assert way == [(3, 0), (2, 1), (1, 2), (0, 3), (4, 0)]
-    assert 90 == 9 * 10 == 3 * 3 * 2 * 5 and prime(89) and 91 == 7 * 13 and all(prime(p) for p in (2, 3, 5, 7, 13))
+    assert 90 == 9 * 10 == 6 * 15 == 3 * 3 * 2 * 5 and prime(89) and 91 == 7 * 13 and all(prime(p) for p in (2, 3, 5, 7, 13))
     # the largest amount that one cannot pay is ab - a - b in the two cases of the text
     assert max(n for n in range(1, 400) if all((n - 5 * a) < 0 or (n - 5 * a) % 17 for a in range(n // 5 + 1))) == 63 == 5 * 17 - 5 - 17
     assert 4 * 5 - 4 - 5 == 11

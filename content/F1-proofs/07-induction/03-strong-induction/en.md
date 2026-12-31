@@ -16,7 +16,7 @@ Eleven did not come out. Two fives are too little and three too much. With one f
 | Stamps of four | $1$ | $0$ | $2$ | $1$ | $0$ | $3$ | $2$ | $1$ | $0$ |
 | Stamps of five | $0$ | $1$ | $0$ | $1$ | $2$ | $0$ | $1$ | $2$ | $3$ |
 
-$1$, $2$, $3$, $6$, $7$ and $11$ are missing. But from $12$ on there was no gap as far as she had tried, and she had stopped at $20$, because Euclid had lain down on the stamps. When he got up again he was worth nine pence.
+$1$, $2$, $3$, $6$, $7$ and $11$ are missing. But from $12$ on there was no gap. She had tried each amount up to $20$ before Euclid lay down on the stamps. When he got up again he was worth nine pence.
 
 ![Figure 1. The amounts from 1 to 20. A lamp burns where the amount can be paid.](figs/01-en.svg)
 
@@ -28,7 +28,7 @@ Where does an arm come from here? If you can pay $12$ pence, what does that tell
 
 So Oliver lit lamp $12$, on paper, and let the arms work. *Which lamps will burn? Guess first.*
 
-![Figure 2. Only lamp 12 was lit, and each arm reaches four steps. The staircase is a comb.](figs/02-en.svg)
+![Figure 2. Only lamp 12 was lit, and each arm reaches four steps. One lamp in four burns.](figs/02-en.svg)
 
 $16$, $20$, $24$ and so on, one lamp in four. Between them it stays dark, because no arm ends there. With one match he does not get through. Alice counted the dark lamps up to $16$, there were three, and took three more matches.
 
@@ -36,7 +36,7 @@ $16$, $20$, $24$ and so on, one lamp in four. Between them it stays dark, becaus
 
 Lamp $16$ gets its light from $12$, lamp $17$ from $13$, lamp $18$ from $14$, lamp $19$ from $15$. Lamp $20$ gets it from $16$, and that one burns already. The four matches are the four amounts $12=4+4+4$, $13=4+4+5$, $14=4+5+5$ and $15=5+5+5$. So one can pay all amounts from $12$ on.
 
-This is still induction, but the step looks further back. To show the claim for $k+1$ we did not use the claim for $k$. We used the one for $k-3$, because $(k-3)+4=k+1$. A proof in which the step may use *all* the earlier cases is a proof by **strong induction**. The number of matches is no matter of taste. The arm looks back four steps, so four lamps in a row must burn before it can take over.
+This is still induction, but the step looks further back. To show that one can pay $n$ pence, we did not use the claim for $n-1$. We used the one for $n-4$, for $20$ pence the one for $16$. A proof in which the step may use *all* the earlier cases is a proof by **strong induction**. The arm looks back four steps, so four lamps in a row must burn before it can take over.
 
 ::: {.verse}
 **Four Matches**
@@ -62,17 +62,17 @@ The keeper counted. Four pence less and five pence more is one penny more. From 
 
 He took the three fives away and put down four fours. Again it was one penny more, and this always goes on. If there is a four on the table, exchange it for a five. If there is no four, then only fives lie there, and because the amount is at least $12$, there are at least three of them. Exchange three fives for four fours.
 
-This is an arm of the old kind, from each step to the next, and for that kind one match is enough. "You wanted four," said Oliver to Alice, and put three matches back into the box. Both of them are right. Alice's step is one short line, and it costs four matches. Oliver's step costs one match, and he has to look at two cases.
+This is an arm of the old kind, from each step to the next, and for that kind one match is enough. "You wanted four," said Oliver to Alice, and put three matches back into the box. Both of them are right. He had saved three matches, and he had paid for them with a step that has two cases.
 
 ## A step into nothing
 
 If four matches are good, perhaps three will do, somewhat lower down? Here is the proof that Oliver tried next. *We can pay $8=4+4$, $9=4+5$ and $10=5+5$. Whoever can pay an amount can pay four pence more. So all amounts from $8$ on can be paid.*
 
-The keeper had asked for eleven pence at the beginning, and he had not got them. So a line must be bad. Which arm is it that breaks?
+The keeper had asked for eleven pence at the beginning, and he had not got them. So one of these lines must be false. Which one?
 
 ![Figure 5. Matches at 8, 9 and 10. Lamp 12 gets its light from 8, but the arm to lamp 11 begins at 7.](figs/05-en.svg)
 
-$12$ comes from $8$, $13$ from $9$, $14$ from $10$. But $11$ would have to come from $7$, and lamp $7$ is dark. The arm at $7$ is in order, it only has no light to pass on, and so $15$, $19$ and all the others in this row get nothing from it either. The false line is the last one, "so all amounts from $8$ on". It uses four steps back at a place where only three lamps burn.
+$12$ comes from $8$, $13$ from $9$, $14$ from $10$. But $11$ would have to come from $7$, and lamp $7$ is dark. No arm is broken. The arm at $7$ only has no light to pass on, and so $11$ stays dark. For $15$ there is help from elsewhere, three fives, but Oliver's proof does not know that. The false line is the last one, "so all amounts from $8$ on". It uses four steps back at a place where only three lamps burn.
 
 There is a simple test for a step that looks back. Go to the first lamp that nobody has lit by hand, and look where its light comes from.
 
@@ -80,7 +80,7 @@ There is a simple test for a step that looks back. Go to the first lamp that nob
 |---|---|---|
 | The case just before | one | Oliver's exchange, from $12$ |
 | The case four steps before | four in a row | Alice's stamps, from $12$ to $15$ |
-| Some earlier case, nobody knows which | those that no earlier case gives | the next section |
+| Some earlier case, nobody knows which | one for each lamp that gets no light from below | the primes, in the next section |
 
 ## Ninety asks nine and ten
 
@@ -92,7 +92,11 @@ Alice wrote $90=9\cdot10$. Now lamps $9$ and $10$ are what we need, and they are
 
 ![Figure 6. Lamp 90 gets its light from 9 and 10. The lamp just before it, 89, does not help.](figs/06-en.svg)
 
-It works like this for each number $n$. Either $n$ is a prime, then its lamp burns without any help. Or $n$ is a product of two smaller numbers, both larger than $1$. Which ones, we do not know beforehand. But if *all* the lamps from $2$ to $n-1$ burn, then these two do as well, each is a prime or a product of primes, and so is $n$. That the primes for $90$ are always the same, however one begins, is another question, and this tale leaves it open.
+It works like this for each number $n$. If $n$ is a prime, no lamp below gives it light. We light it by hand: "$n$ is a prime" is already the claim. So here each prime costs a match, and there is no last one.
+
+If $n$ is not a prime, then a number other than $1$ and $n$ divides it, as $9$ divides $90$. So $n$ is a product of two numbers, both larger than $1$ and both smaller than $n$. Which ones, we do not know beforehand. But if *all* the lamps from $2$ to $n-1$ burn, then these two do as well. Each of them is a prime or a product of primes, and so is $n$.
+
+Alice could also have begun with $90=6\cdot15$. Do the same primes come out each time? That is another question, and this tale leaves it open.
 
 ## Is that allowed?
 
@@ -102,7 +106,7 @@ It is enough to hang another sentence on the steps. On step $n$ now stands: "All
 
 ## The road so far
 
-![Figure 7. What lies on what. A long arm and enough matches, and below both of them the old induction.](figs/07-en.svg)
+![Figure 7. What rests on what. The amounts from 12 on need the long arm, enough matches and the old induction.](figs/07-en.svg)
 
 ::: {.verse}
 **Ninety**
@@ -141,7 +145,7 @@ $a$ is the number of fours and $b$ the number of fives, and both may be $0$. In 
 | The first lamp without a match | Lamp $11$ asks lamp $7$ | To find where a false proof breaks |
 | All the lamps before | Ninety asks nine and ten | When one does not know which case is needed |
 | A longer sentence | "All lamps up to $n$ burn" | Strong induction is no new law |
-| Two good ways | Three fives become four fours | A longer step can save matches |
+| Two good ways | Three fives become four fours | A step with more cases can need fewer matches |
 
 ## Think about it
 
@@ -155,7 +159,7 @@ $a$ is the number of fours and $b$ the number of fives, and both may be $0$. In 
 
 ## History notes
 
-**Five pence and seventeen pence.** The English mathematician James Joseph Sylvester sent puzzles to a journal, the *Educational Times*. One of them says: "I have a large number of stamps to the value of 5d and 17d only. What is the largest denomination which I cannot make up with a combination of these two different values." The letter d stood for pence. The answer is $63$ pence, and $63=5\cdot17-5-17$. With the keeper's stamps the same calculation gives $4\cdot5-4-5=11$, the amount that he asked for. This tale has only checked the rule for these two pairs, and has not proved it.
+**Five pence and seventeen pence.** The English mathematician James Joseph Sylvester sent puzzles to a journal, the *Educational Times*. One of them says: "I have a large number of stamps to the value of 5d and 17d only. What is the largest denomination which I cannot make up with a combination of these two different values." The letter d stood for pence. The answer is $63$ pence, and $63=5\cdot17-5-17$. With the keeper's stamps the same calculation gives $4\cdot5-4-5=11$, the amount that he asked for. The tale has shown this for stamps of four and five only. It does not prove the rule for other pairs.
 
 *Source: J. J. O'Connor and E. F. Robertson, "James Joseph Sylvester", MacTutor History of Mathematics Archive.*
 
