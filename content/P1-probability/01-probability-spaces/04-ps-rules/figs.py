@@ -5,7 +5,7 @@ from sums import PLACES, TOGETHER, pearls, six
 TEXT = {
     'en': dict(
         places=['garden', 'tea house', 'kite loft', 'orchard', 'ferry'], sign='the sign at the garden: not here', half='half',
-        signs=['1 sign', '2 signs', '3 signs', '4 signs', '5 signs'], ok='probably', no='less than half', left='left',
+        signs=['1 sign', '2 signs', '3 signs', '4 signs', '5 signs'], ok='probably', no='less than half', never='never true', left='left',
         first='first die: 6', second='second die: 6', both_='both', lamp='lamp', night='night {}', counted='counted at lamp {}', none='not counted',
         dice='number of dice', oliver='sum of Oliver: n/6', exact='exact chance', one='1',
         road=[('Three rules', 'the wall in the hall'), ('Opposite', '1 minus the chance'), ('Larger event', 'at least as likely'), ('Or', 'take the overlap away'), ('Union bound', 'the sum is enough'), ('And', 'good promises wear out')],
@@ -16,27 +16,28 @@ TEXT = {
                 'A straight line that rises above 1 at more than six dice, and a curve of points that stays below 1',
                 'Six steps: three rules, opposite, larger event, or, union bound, and']),
     'vi': dict(
-        places=['vườn', 'quán trà', 'gác diều', 'vườn quả', 'bến phà'], sign='tấm biển ở vườn: không ở đây', half='một nửa',
-        signs=['1 tấm', '2 tấm', '3 tấm', '4 tấm', '5 tấm'], ok='có lẽ', no='chưa tới một nửa', left='còn',
+        places=['vườn', 'quán trà', 'gác diều', 'vườn cây ăn quả', 'bến phà'], sign='tấm biển ở vườn: không ở đây', half='một nửa',
+        signs=['1 tấm', '2 tấm', '3 tấm', '4 tấm', '5 tấm'], ok='có lẽ', no='chưa tới một nửa', never='không bao giờ', left='còn',
         first='con thứ nhất ra 6', second='con thứ hai ra 6', both_='cả hai', lamp='đèn', night='đêm {}', counted='tính ở ngọn số {}', none='không tính',
         dice='số con xúc xắc', oliver='tổng của Oliver: n/6', exact='xác suất đúng', one='1',
-        road=[('Ba điều luật', 'bức tường ở sảnh'), ('Biến cố đối', '1 trừ đi xác suất'), ('Biến cố lớn hơn', 'xác suất không nhỏ hơn'), ('Phép hoặc', 'bớt đi phần chung'), ('Bất đẳng thức cộng', 'chỉ cần tính tổng'), ('Phép và', 'lời hứa hao dần')],
-        titles=['Một dải cắt thành năm mảnh dài ngắn khác nhau cho vườn, quán trà, gác diều, vườn quả và bến phà. Tấm biển ở vườn ứng với bốn mảnh còn lại',
+        road=[('Ba điều luật', 'bức tường ở sảnh'), ('Biến cố đối', '1 trừ đi xác suất'), ('Biến cố lớn hơn', 'xác suất không nhỏ hơn'), ('Phép hoặc', 'bớt đi phần chung'), ('Bất đẳng thức Boole', 'chỉ cần tính tổng'), ('Phép và', 'lời hứa hao dần')],
+        titles=['Một dải cắt thành năm mảnh dài ngắn khác nhau cho vườn, quán trà, gác diều, vườn cây ăn quả và bến phà. Tấm biển ở vườn ứng với bốn mảnh còn lại',
                 'Năm dải. Từ một đến năm tấm biển lần lượt lấy đi mảnh của mình. Phần còn lại là 0,7, 0,45, 0,25, 0,1 và 0',
                 'Hình vuông 36 ô cho hai con xúc xắc. Hàng dưới cùng và cột cuối cùng được tô màu và có chung ô ở góc',
                 'Năm hàng cho năm đêm, mỗi hàng sáu ngọn đèn. Đêm nào có đèn tắt thì ngọn tắt đầu tiên được khoanh',
                 'Một đường thẳng vượt quá 1 khi có hơn sáu con xúc xắc, và một dãy điểm uốn cong luôn nằm dưới 1',
-                'Sáu bước: ba điều luật, biến cố đối, biến cố lớn hơn, phép hoặc, bất đẳng thức cộng, phép và']),
+                'Sáu bước: ba điều luật, biến cố đối, biến cố lớn hơn, phép hoặc, bất đẳng thức Boole, phép và']),
 }
 X, W = 40, 620
 
 
-def tiger(s, t, _):
+def tiger(s, t, num):
     x = X
     for k, (name, p) in enumerate(zip(t['places'], PLACES, strict=True)):
         w = W * float(p)
         s.rect(x, 40, w, 50, ORANGE if k == 0 else BLUE, '#fff', 2, opacity=.65 if k == 0 else .4)
-        s.text(x + w / 2, 71, name, size=16 if w > 80 else 14)
+        s.text(x + w / 2, 61, name, size=12 if len(name) > 11 else 16 if w > 80 else 14)
+        s.text(x + w / 2, 82, num(float(p), 2), size=15)
         x += w
     s.line(X + W / 2, 26, X + W / 2, 100, INK, 2, '5 4')
     s.text(X + W / 2, 18, t['half'], size=15)
@@ -58,7 +59,7 @@ def signs(s, t, num):
             s.rect(x, y, w, 32, '#fff' if gone else BLUE, PALE if gone else '#fff', 1.5, opacity=1 if gone else .5)
             x += w
         ok = left > .5
-        s.text(x0 + w0 + 16, y + 22, f'{num(float(left), 2)}  {t["ok"] if ok else t["no"]}', BLUE if ok else INK, at='start', bold=ok, size=15)
+        s.text(x0 + w0 + 16, y + 22, f'{num(float(left), 2)}  {t["ok"] if ok else t["no"] if left else t["never"]}', BLUE if ok else INK, at='start', bold=ok, size=15)
     s.line(x0 + w0 / 2, 26, x0 + w0 / 2, 34 + 5 * 42, INK, 2, '5 4')
 
 
