@@ -5,11 +5,11 @@ quote: "I don't sneeze near the urn any more. After all these mornings, one litt
 by: "The man with the cushion"
 ---
 
-There is a bench in the lot house for those who like to be near the crown when it happens. Oliver sat down on it at a quarter to eight, with a comb in his pocket and his boots polished. He had a lot of his own now. A sailor from Lantern Street had gone to sea for a year, and had lent him his place in the urn together with the washing-up bowl. One lot of 500 was Oliver's, and he only wanted to know how long he would have to sit.
+There is a bench in the lot house for those who like to be near the crown when it happens. Oliver sat down on it at a quarter to eight, with a comb in his pocket and his boots polished. He had a lot of his own now. A sailor from Lantern Street had gone to sea for a year, and had lent him his place in the urn. One lot of 500 was Oliver's, and he only wanted to know how long he would have to sit.
 
 The other end of the bench belonged to a man with a cushion. On the wall above him there were chalk strokes in neat bundles, one for each morning that he had waited in vain. There were 900.
 
-Oliver looked at the strokes with respect and then with envy. His own lot was as green as grass, he thought, while the lot of this man must be so ripe that it would jump out of the urn by itself. He made him an offer. Lot for lot, and Oliver would add his breakfast rolls and wash up for a week. The man with the cushion had grown fond of his lot, but he was also hungry. They shook hands, and the clerk of the urn wrote the exchange in her book. She looked at Oliver over her glasses, and said nothing, because it was before lunch.
+Oliver looked at the strokes with respect and then with envy. His own lot was as green as grass, he thought, while the lot of this man must be so ripe that it would jump out of the urn by itself. He made him an offer. Lot for lot, and Oliver would add his breakfast rolls. The man with the cushion had grown fond of his lot, but he was also hungry. They shook hands, and the clerk of the urn wrote the exchange in her book. She looked at Oliver over her glasses, and said nothing.
 
 Had he made a good bargain?
 
@@ -29,7 +29,7 @@ Now imagine 243 people, each with a cup of their own, and let the chances be kep
 
 ![Figure 1. The bench on five mornings. The orange part goes home with a crown, and the blue part stays.](figs/01-en.svg)
 
-For the crown to come on the third morning, there must be two failures and then a success, and there is only one strip of this kind. Two times the factor $\frac23$ and one time $\frac13$ gives $\frac4{27}$, and that is 36 of 243. For any chance $p$ the same thought leads to
+For the crown to come on the third morning, there must be two failures and then a success, and there is only one strip of this kind. Its chance is $\frac23\cdot\frac23\cdot\frac13=\frac4{27}$, and that is 36 of 243. Now take any chance $p$ and any morning, and call its number $n$. There must be $n-1$ failures, each with the chance $1-p$, and then a success:
 
 $$\mathbb{P}(T=n)=(1-p)^{n-1}\,p$$
 
@@ -43,9 +43,9 @@ The last column of the table is even simpler. Whoever is still waiting after $n$
 
 We could multiply each morning by its number of kings, and add without end. There is a shorter way. Let everybody pay one biscuit for each morning on which they sit down on the bench. Then a person who becomes king on the fifth morning has paid five biscuits, exactly as many as the length of the wait. How many biscuits are in the tin at the end?
 
-Count them morning by morning, and it is the second column of the table: $243+162+108+72+48+\cdots$ Call the sum $S$. If we leave out the first number, each number that remains is two thirds of its neighbour on the left, so the rest is $\frac23S$. Hence $243$ is the missing third, and $S=3\cdot243=729$. (That such an endless sum has a value at all is the geometric series of N1.) Shared among 243 people, this makes 3 biscuits each.
+Count them morning by morning, and it is the second column of the table: $243+162+108+72+48+\cdots$ Call the sum $S$. If we leave out the first number, each number that remains is two thirds of its neighbour on the left, so the rest is $\frac23S$. The first number is what the rest lacks, $243=S-\frac23S=\frac13S$, and so $S=3\cdot243=729$. (That such an endless sum has a value at all is shown in Chapter 4 of N1, the volume of these tales on calculus.) Shared among 243 people, this makes 3 biscuits each.
 
-![Figure 3. Each row is a person and each square is a biscuit. Counted by rows we get the waits, and counted by columns the people on the bench.](figs/03-en.svg)
+![Figure 3. One ninth of the bench, 27 people of 243. Each row is a person and each bar is a biscuit. A row is as long as the wait, and a column counts the people on the bench: 27 is a ninth of 243, 18 of 162, 12 of 108 and 8 of 72. How the white bars end is not shown.](figs/03-en.svg)
 
 The mean wait is therefore 3 mornings, and in general it is $\frac1p$. That is the number of lots in the cup, if only one of them is ours. For Oliver it is 500 mornings.
 
@@ -61,7 +61,7 @@ Yet 500 is not a time by which the crown must have come. Here are 1000 people wi
 
 ![Figure 4. The people who are still waiting, of 1000. Half of them are gone after 347 mornings, well before the mean.](figs/04-en.svg)
 
-After 347 mornings one half is through. The mean is so much larger because a small part has to wait for a very long time, and these people pay a great many biscuits. The standard deviation, which we take from the handbook, is $\frac{\sqrt{1-p}}p$, here about 499.5 mornings and almost as large as the mean. A wait of 900 mornings is nothing that needs an explanation. It happens to about one person in six.
+After 347 mornings one half is through. The mean is so much larger because a small part has to wait for a very long time, and these people pay a great many biscuits. The standard deviation is $\frac{\sqrt{1-p}}p$, here about 499.5 mornings and almost as large as the mean. We take this formula on trust. Its proof is in the Math 3.0 handbook, the book with the full proofs that these tales go along with. A wait of 900 mornings is nothing that needs an explanation. It happens to about one person in six.
 
 ## Is a lot ever ripe?
 
@@ -72,7 +72,7 @@ Now for the bargain. Go back to the table with the cups, and look only at the 10
 | All 243, from the start | $\frac{81}{243}=\frac13$ | $\frac{54}{243}=\frac29$ | $\frac{36}{243}=\frac4{27}$ |
 | The 108, after two failures | $\frac{36}{108}=\frac13$ | $\frac{24}{108}=\frac29$ | $\frac{16}{108}=\frac4{27}$ |
 
-The rest of the table is the whole table once more, only with fewer people. Cut off the beginning, stretch what is left, and you have the picture that you started with.
+The rest of the table is the whole table once more, only with fewer people. Cut off the beginning. The bars that are left add up to $\frac{108}{243}$ only, so divide each of them by $\frac{108}{243}$, and they stretch to the picture that you started with.
 
 ![Figure 5. The geometric law. Cut off the first two bars, divide the rest by the share of people who are left, and the old bars stand there again.](figs/05-en.svg)
 
@@ -85,15 +85,15 @@ This says nothing against the 900 strokes on the wall. They have happened. But t
 ::: {.verse}
 **The Ripe Lot**
 
-| A pear that has hung on the tree until late
-|     Is sweeter the longer you've let it hang on,
-| But a lot isn't sweetened by having to wait:
-|     It's as hard as the day that the first one was drawn.
+| A pear that is left on the tree until late
+|     Grows softer and sweeter the longer it stays,
+| But a lot does not sweeten by having to wait:
+|     It's as hard as before after nine hundred days.
 |
-| The urn doesn't ask you how long you have sat,
-|     It never kept count and it owes you no debt.
-| One lot in five hundred: each morning it's that,
-|     And that, every morning, is all that you get.
+| The urn does not ask you how long you have sat,
+|     It is stirred and it starts every morning anew.
+| One lot in five hundred: each morning it's that
+|     For the man with the cushion, for me and for you.
 :::
 
 ## A cup that does remember
@@ -108,7 +108,7 @@ Where does the feeling come from that something is due? It is the right answer a
 
 ![Figure 6. The two cups after two strangers have been drawn. On the left they are back in the cup, on the right they lie on the table.](figs/06-en.svg)
 
-In the second cup a lot really does ripen. Shoelaces are like that too, in a sad way: a lace that has held for three years is thinner than a new one, and it has a shorter future. A cup has a memory if something in it changes. The great urn is put back into its old state each morning, and so there is no place in it where the 900 strokes could be written down.
+In the second cup a lot really does ripen. A shoelace is like this cup: after three years it is thinner than a new one, and it has a shorter future. A cup has a memory if something in it changes. The great urn is put back into its old state each morning, and so there is no place in it where the 900 strokes could be written down.
 
 It even goes the other way round. If a wait in whole mornings has no memory, then the chance to go on waiting is the same number on each morning. Call it $1-p$, and after $n$ mornings the share $(1-p)^n$ is left. So on whole numbers the geometric laws are the only ones without a memory.
 
@@ -120,7 +120,7 @@ Oliver thought further. To be king once might be an accident. How long until the
 
 The mean needs no new sum. After the first crown the urn does not know that anything has happened, and the wait begins again with the same law. Two waits of 3 mornings make a mean of 6. For $r$ successes it is $\frac rp$.
 
-At nine minutes past eight the clerk rolled up her sleeve, stirred, and read out the name of a woman who had been king only the day before yesterday. The man with the cushion had eaten the rolls. He missed his old lot, and asked quietly whether they could change back. Oliver agreed at once. The clerk wrote it all in her book for the second time, and neither of the two exchanges had made any difference to anybody's chances. Only the rolls were gone.
+At nine minutes past eight the clerk rolled up her sleeve, stirred, and read out the name of a woman who had been king only the day before yesterday. The man with the cushion had eaten the rolls. He missed his old lot, and asked quietly whether they could change back. Oliver agreed at once. The clerk wrote it all in her book for the second time. Neither of the two exchanges had made any difference to anybody's chances.
 
 ## The road so far
 
@@ -162,7 +162,7 @@ One cup has stayed on the table, the one in which the lots do not go back. In a 
 >
 > Its mean is $\mathbb{E}[N]=r/p$.
 
-How to read the signs: the upright line in $\mathbb{P}(A\mid B)$ is read "given that", so it is the chance of $A$ among the cases in which $B$ has happened. $\operatorname{Geom}(p)$ is the same law as $\operatorname{NegBin}(1,p)$. The variance is taken on trust here. The handbook finds it with a power series. Some books count only the failures before the first success. That is $T-1$, and its mean is $\frac1p-1$, so look first which of the two a book means.
+How to read the signs: the upright line in $\mathbb{P}(A\mid B)$ is read "given that", so it is the chance of $A$ among the cases in which $B$ has happened. $\operatorname{Geom}(p)$ is the same law as $\operatorname{NegBin}(1,p)$. The variance is taken on trust here. The proof in the handbook uses a power series. Some books count only the failures before the first success. That is $T-1$, and its mean is $\frac1p-1$, so look first which of the two a book means.
 
 ## Alice's notebook
 
@@ -190,6 +190,6 @@ How to read the signs: the upright line in $\mathbb{P}(A\mid B)$ is read "given 
 
 *Source: "Fermat and Pascal on Probability", the letters of 1654 in English, University of York, Materials for the History of Statistics.*
 
-**A young name for an old law.** The words "geometric distribution" can be found in William Feller's textbook of 1950. The idea is much older. The historian Anders Hald has argued that one of Fermat's arguments of 1654 rests on this very law. So it had been in use for about three hundred years before that name for it was in the textbook.
+**An old law and a new name.** The words "geometric distribution" can be found in William Feller's textbook of 1950. The idea is much older. The historian Anders Hald has argued that one of Fermat's arguments of 1654 rests on this very law. If he is right, the thought is about three hundred years older than this textbook.
 
 *Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (G)", MacTutor.*

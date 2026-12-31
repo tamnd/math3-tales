@@ -4,9 +4,9 @@ from sums import BENCH, CUP, LEFT, TOWN, geometric, tail
 
 TEXT = {
     'en': dict(
-        king='king this morning', stay='still waiting', morning='morning', person='27 of the 243 people, one in each row', still='8 more people, who wait longer',
-        median='347 mornings: 499', mean='500 mornings: 368', man='900 mornings: 165', people='people still waiting', mornings='mornings',
-        cut=['1. The law from the start', '2. Cut off two bars', '3. Divide by 108 : 243'],
+        king='king this morning', stay='still waiting', morning='morning', person='27 of the 243 people, one in each row', still='8 people are still here on morning 4',
+        median='347 mornings: 499', mean='500 mornings: 368', man='900 mornings: 165', people='people still waiting', sums='people on the bench, morning 1 to 4', mornings='mornings',
+        cut=['1. The law from the start', '2. Cut off two bars', '3. Divide by 108/243'],
         back='lots go back', out='lots stay outside', ours='our lot', chance_back='chance of our lot: 1 of 3', chance_out='chance of our lot: 1 of 1',
         sure='always a crown', three='one crown in three boxes',
         road=[('One strip', 'failures, then a crown'), ('The tail', 'nobody home after n draws'), ('The mean', 'one biscuit each morning'),
@@ -15,9 +15,9 @@ TEXT = {
                 'A falling curve of people who still wait, with marks at 347, 500 and 900 mornings', 'The bars of the geometric law, cut and stretched back to the old bars',
                 'Two cups after two draws, one with three lots and one with a single lot', 'Three strips of four boxes with the second crown in the last box', 'The steps of the tale']),
     'vi': dict(
-        king='được làm vua sáng nay', stay='còn phải đợi', morning='buổi sáng', person='27 trong 243 người, mỗi hàng một người', still='8 người nữa, đợi lâu hơn',
-        median='347 buổi sáng: 499', mean='500 buổi sáng: 368', man='900 buổi sáng: 165', people='số người còn đợi', mornings='buổi sáng',
-        cut=['1. Phân phối từ đầu', '2. Cắt bỏ hai cột', '3. Chia cho 108 : 243'],
+        king='được làm vua sáng nay', stay='còn phải đợi', morning='buổi sáng', person='27 trong 243 người, mỗi hàng một người', still='8 người vẫn còn trên ghế vào sáng thứ 4',
+        median='347 buổi sáng: 499', mean='500 buổi sáng: 368', man='900 buổi sáng: 165', people='số người còn đợi', sums='số người trên ghế, sáng 1 đến sáng 4', mornings='buổi sáng',
+        cut=['1. Phân phối từ đầu', '2. Cắt bỏ hai cột', '3. Chia cho 108/243'],
         back='thăm được thả lại', out='thăm nằm lại trên bàn', ours='lá của ta', chance_back='xác suất trúng lá của ta: 1 trên 3', chance_out='xác suất trúng lá của ta: 1 trên 1',
         sure='luôn có vương miện', three='một vương miện trong ba ô',
         road=[('Một dải giấy', 'hụt mấy lần rồi mới trúng'), ('Phần đuôi', 'sau n lần vẫn chưa trúng'), ('Trung bình', 'mỗi sáng một chiếc bánh'),
@@ -78,12 +78,16 @@ def biscuits(t, num):
         many = waits[i] if i < 19 else 4
         for n in range(many):
             last = n == many - 1 and i < 19
-            s.rect(56 + n * 62, y, 54, 8.6, ORANGE if last else BLUE, r=2, opacity=.85 if last else .35)
+            if n == 3:
+                s.rect(56 + n * 62, y, 54, 8.6, 'none', GREY, 1, r=2)
+            else:
+                s.rect(56 + n * 62, y, 54, 8.6, ORANGE if last else BLUE, r=2, opacity=.85 if last else .35)
     s.line(312, 306, 344, 306, GREY, 1.5)
     s.arrow(312, 306, 352, 306, GREY, 1.5, head=8)
     s.text(364, 311, t['still'], at='start')
     for n, c in enumerate((27, 18, 12, 8)):
         s.text(83 + n * 62, 372, num(c), bold=True)
+    s.text(320, 372, t['sums'], at='start')
     for i, (key, colour, o) in enumerate((('king', ORANGE, .85), ('stay', BLUE, .35))):
         s.rect(400, 62 + i * 28, 16, 16, colour, r=3, opacity=o)
         s.text(426, 76 + i * 28, t[key], at='start')

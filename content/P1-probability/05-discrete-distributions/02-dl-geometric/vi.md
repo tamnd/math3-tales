@@ -5,17 +5,17 @@ quote: "Tôi không dám hắt hơi gần cái bình nữa. Đợi đến ngần
 by: "Người đàn ông có chiếc đệm ngồi"
 ---
 
-Trong nhà rút thăm có một chiếc ghế dài cho những ai muốn ở gần vương miện khi chuyện ấy xảy ra. Tám giờ kém mười lăm, Oliver ngồi xuống ghế, lược để sẵn trong túi, giày đánh bóng lộn. Bây giờ cậu đã có lá thăm của mình. Một anh thủy thủ ở phố Đèn Lồng đi biển một năm, cho cậu mượn chỗ của anh trong bình, kèm theo cả cái chậu rửa bát. Trong 500 lá thăm có một lá của Oliver, và cậu chỉ muốn biết mình sẽ phải ngồi đây bao lâu.
+Trong nhà rút thăm có một chiếc ghế dài cho những ai muốn ở gần vương miện khi chuyện ấy xảy ra. Tám giờ kém mười lăm, Oliver ngồi xuống ghế, lược để sẵn trong túi, giày đánh bóng lộn. Bây giờ cậu đã có lá thăm của mình. Một anh thủy thủ ở phố Đèn Lồng đi biển một năm, cho cậu mượn chỗ của anh trong bình. Trong 500 lá thăm có một lá của Oliver, và cậu chỉ muốn biết mình sẽ phải ngồi đây bao lâu.
 
 Đầu ghế bên kia là chỗ của một người đàn ông có chiếc đệm ngồi. Trên bức tường sau lưng ông có những vạch phấn bó thành từng bó gọn gàng, mỗi vạch là một buổi sáng ông đã đợi mà không được. Có cả thảy 900 vạch.
 
-Oliver nhìn những vạch phấn, ban đầu là nể, sau đó là thèm. Lá thăm của cậu còn xanh lè, cậu nghĩ, chứ lá của ông này chắc đã chín nẫu, sắp tự rụng ra khỏi bình đến nơi. Cậu bèn ngỏ ý đổi. Lá đổi lá, Oliver các thêm mấy ổ bánh mì ăn sáng và một tuần rửa bát. Người đàn ông vốn quyến luyến lá thăm của mình, nhưng ông cũng đang đói. Hai bên bắt tay, bà thư ký giữ bình ghi vụ đổi chác vào sổ. Bà nhìn Oliver qua gọng kính mà không nói gì, vì lúc ấy chưa đến bữa trưa.
+Oliver nhìn những vạch phấn, ban đầu là nể, sau đó là thèm. Lá thăm của cậu còn xanh lè, cậu nghĩ, chứ lá của ông này chắc đã chín nẫu, sắp tự rụng ra khỏi bình đến nơi. Cậu bèn ngỏ ý đổi. Lá đổi lá, Oliver bù thêm mấy ổ bánh mì ăn sáng. Người đàn ông vốn quyến luyến lá thăm của mình, nhưng ông cũng đang đói. Hai bên bắt tay, bà thư ký giữ bình ghi vụ đổi chác vào sổ. Bà nhìn Oliver qua gọng kính mà không nói gì.
 
 Cậu có đổi được món hời không?
 
 ## Hai trăm bốn mươi ba người và những chén trà
 
-Ta lấy lại chén trà có ba lá thăm, trong đó một lá là của mình. Mỗi sáng ta khuấy, rút, rồi thả lá thăm trở lại. Vậy sáng nào cũng có cùng một xác suất $\frac13$, và ta giả thiết các buổi sáng độc lập với nhau, vì lần nào chén cũng được khuấy kỹ. Câu hỏi thì mới. Lần này ta không định trước số buổi sáng. Ta cứ rút cho đến khi trúng lá của mình, rồi ghi lại đó là buổi sáng thứ mấy. Con số ấy gọi là $T$.
+Ta lấy lại chén trà có ba lá thăm, trong đó một lá là của mình. Mỗi sáng ta khuấy, rút, rồi thả lá thăm trở lại. Nhờ thế sáng nào cũng có cùng một xác suất $\frac13$, và ta giả thiết các buổi sáng độc lập với nhau, vì lần nào chén cũng được khuấy kỹ. Câu hỏi thì mới. Lần này ta không định trước số buổi sáng. Ta cứ rút cho đến khi trúng lá của mình, rồi ghi lại đó là buổi sáng thứ mấy. Con số ấy gọi là $T$.
 
 Hãy tưởng tượng có 243 người, mỗi người một chén, và mọi việc diễn ra đúng theo các xác suất. Mỗi sáng, một phần ba số người đang ngồi được làm vua, đứng dậy ra về. Những người khác ngồi lại.
 
@@ -29,7 +29,7 @@ Hãy tưởng tượng có 243 người, mỗi người một chén, và mọi v
 
 ![Hình 1. Chiếc ghế dài trong năm buổi sáng. Phần màu cam đội vương miện ra về, phần màu xanh ở lại.](figs/01-vi.svg)
 
-Muốn vương miện đến vào sáng thứ ba thì phải có hai lần thất bại rồi mới một lần thành công, và chỉ có đúng một dải như thế. Hai thừa số $\frac23$ và một thừa số $\frac13$ nhân lại được $\frac4{27}$, tức là 36 trong 243 người. Với một xác suất $p$ bất kỳ, lập luận ấy cho ta
+Muốn vương miện đến vào sáng thứ ba thì phải có hai lần thất bại rồi mới một lần thành công, và chỉ có đúng một dải như thế. Xác suất của dải ấy là $\frac23\cdot\frac23\cdot\frac13=\frac4{27}$, tức là 36 trong 243 người. Bây giờ lấy một xác suất $p$ bất kỳ và một buổi sáng bất kỳ, gọi số thứ tự của buổi ấy là $n$. Phải có $n-1$ lần thất bại, mỗi lần có xác suất $1-p$, rồi đến một lần thành công:
 
 $$\mathbb{P}(T=n)=(1-p)^{n-1}\,p$$
 
@@ -43,11 +43,11 @@ Cột cuối của bảng còn đơn giản hơn. Ai còn ngồi đợi sau $n$ 
 
 Ta có thể nhân số thứ tự của mỗi buổi sáng với số vua của buổi ấy rồi cộng mãi không dứt. Có một cách ngắn hơn. Cứ mỗi sáng ngồi xuống ghế, mỗi người nộp một chiếc bánh quy. Ai được làm vua vào sáng thứ năm thì đã nộp năm chiếc, đúng bằng thời gian người ấy đợi. Cuối cùng trong hộp có bao nhiêu bánh?
 
-Đếm theo từng buổi sáng thì ra ngay cột thứ hai của bảng: $243+162+108+72+48+\cdots$ Gọi tổng này là $S$. Bỏ số đầu tiên đi thì mỗi số còn lại bằng hai phần ba số đứng bên trái nó, nên cả phần còn lại bằng $\frac23S$. Vậy $243$ chính là một phần ba bị thiếu, và $S=3\cdot243=729$. (Một tổng dài vô hạn như thế mà vẫn có giá trị, đó là chuyện của chuỗi hình học trong quyển N1.) Chia cho 243 người, mỗi người 3 chiếc.
+Đếm theo từng buổi sáng thì ra ngay cột thứ hai của bảng: $243+162+108+72+48+\cdots$ Gọi tổng này là $S$. Để riêng số đầu tiên ra thì mỗi số còn lại bằng hai phần ba số đứng ngay bên trái, nên cả phần còn lại bằng $\frac23S$. Số để riêng ra là chỗ chênh giữa hai tổng: $243=S-\frac23S=\frac13S$, suy ra $S=3\cdot243=729$. (Vì sao một tổng dài vô hạn như thế vẫn có giá trị thì Chương 4 của N1, quyển giải tích trong bộ truyện này, đã kể.) Chia cho 243 người, mỗi người 3 chiếc.
 
-![Hình 3. Mỗi hàng là một người, mỗi ô vuông là một chiếc bánh. Đếm theo hàng thì được thời gian đợi, đếm theo cột thì được số người trên ghế.](figs/03-vi.svg)
+![Hình 3. Một phần chín chiếc ghế: 27 trong 243 người. Mỗi hàng là một người, mỗi thanh là một chiếc bánh. Đếm theo hàng thì được thời gian đợi. Đếm theo cột thì được số người trên ghế: 27 là một phần chín của 243, 18 của 162, 12 của 108 và 8 của 72. Những thanh trắng chưa rõ kết quả ra sao, hình không vẽ tiếp.](figs/03-vi.svg)
 
-Vậy trung bình phải đợi 3 buổi sáng, và nói chung là $\frac1p$. Nếu chỉ một lá thăm là của mình thì đó chính là số lá trong bình. Với Oliver, trung bình là 500 buổi sáng.
+Như vậy trung bình phải đợi 3 buổi sáng, và nói chung là $\frac1p$. Nếu chỉ một lá thăm là của mình thì đó chính là số lá trong bình. Với Oliver, trung bình là 500 buổi sáng.
 
 Nhưng 500 không phải là hạn chót để vương miện phải đến. Đây là 1000 người có lá thăm giống như của cậu, vẫn chia đúng theo các xác suất:
 
@@ -61,7 +61,7 @@ Nhưng 500 không phải là hạn chót để vương miện phải đến. Đ�
 
 ![Hình 4. Số người còn đợi, trong 1000 người. Sau 347 buổi sáng đã có một nửa ra về, sớm hơn nhiều so với trung bình.](figs/04-vi.svg)
 
-Sau 347 buổi sáng, một nửa đã đợi xong. Trung bình lớn hơn hẳn, vì có một số ít người phải đợi rất lâu, và những người ấy nộp rất nhiều bánh. Độ lệch chuẩn, mà ta mượn từ cuốn cẩm nang, là $\frac{\sqrt{1-p}}p$, ở đây khoảng 499,5 buổi sáng, gần bằng trung bình. Đợi 900 buổi sáng không phải là chuyện cần tìm lý do. Cứ khoảng sáu người thì có một người như vậy.
+Sau 347 buổi sáng, một nửa đã đợi xong. Trung bình lớn hơn hẳn, vì có một số ít người phải đợi rất lâu, và những người ấy nộp rất nhiều bánh. Độ lệch chuẩn là $\frac{\sqrt{1-p}}p$, ở đây khoảng 499,5 buổi sáng, gần bằng trung bình. Công thức này ta tạm tin. Chứng minh nằm trong cẩm nang Math 3.0, cuốn sách có đủ các chứng minh đi kèm bộ truyện này. Đợi 900 buổi sáng không phải là chuyện cần tìm lý do. Cứ khoảng sáu người thì có một người như vậy.
 
 ## Lá thăm có bao giờ chín không?
 
@@ -72,11 +72,11 @@ Giờ hãy xét món hời của Oliver. Trở lại bảng những chén trà, 
 | Cả 243 người, kể từ ngày đầu | $\frac{81}{243}=\frac13$ | $\frac{54}{243}=\frac29$ | $\frac{36}{243}=\frac4{27}$ |
 | 108 người, sau hai lần hụt | $\frac{36}{108}=\frac13$ | $\frac{24}{108}=\frac29$ | $\frac{16}{108}=\frac4{27}$ |
 
-Phần còn lại của bảng chính là cả bảng lặp lại một lần nữa, chỉ ít người hơn. Cắt bỏ khúc đầu, kéo cao phần còn lại, ta được đúng bức tranh lúc ban đầu.
+Phần còn lại của bảng chính là cả bảng lặp lại một lần nữa, chỉ ít người hơn. Cắt bỏ khúc đầu. Những cột còn lại cộng vào chỉ được $\frac{108}{243}$, nên hãy chia mỗi cột cho $\frac{108}{243}$. Các cột cao lên, và ta gặp lại đúng bức tranh lúc ban đầu.
 
 ![Hình 5. Phân phối hình học. Cắt hai cột đầu, chia phần còn lại cho tỉ lệ người còn đợi, ta gặp lại đúng những cột cũ.](figs/05-vi.svg)
 
-Như vậy, người đã đợi $m$ buổi sáng và người vừa mới đến có cùng một phân phối cho quãng đợi phía trước. Một quãng đợi như thế gọi là **không nhớ**. Viết bằng chữ thì chỉ mất một dòng. Muốn đợi quá $m+n$ buổi sáng thì trước hết phải đợi quá $m$ buổi, nên trong những người còn ngồi đó sau $m$ buổi, tỉ lệ người đợi thêm quá $n$ buổi là
+Như vậy, người đã đợi $m$ buổi sáng và người vừa mới đến có cùng một phân phối cho quãng đợi phía trước. Một quãng đợi như thế gọi là **không nhớ**. Viết bằng ký hiệu thì chỉ mất một dòng. Muốn đợi quá $m+n$ buổi sáng thì trước hết phải đợi quá $m$ buổi, nên trong những người còn ngồi đó sau $m$ buổi, tỉ lệ người đợi thêm quá $n$ buổi là
 
 $$\frac{(1-p)^{m+n}}{(1-p)^m}=(1-p)^n$$
 
@@ -86,16 +86,16 @@ $$\frac{(1-p)^{m+n}}{(1-p)^m}=(1-p)^n$$
 **Lá thăm chín**
 
 | Quả hồng treo mãi trên cành,
-| Nắng hong mấy bữa da xanh hóa vàng.
-| Lá thăm khuấy dọc khuấy ngang,
-| Đợi nghìn buổi sáng chẳng vàng hơn nhau.
-| Bình không ghi sổ ai lâu,
-| Năm trăm phần một, trước sau chẳng dời.
+| Nắng hong mấy bữa da xanh đỏ dần.
+| Lá thăm khuấy đủ nghìn lần,
+| Rút ra, thả lại, vẫn ngần ấy thôi.
+| Bình không ghi sổ ai ngồi,
+| Phần năm trăm ấy muôn đời chẳng tăng.
 :::
 
 ## Chiếc chén biết nhớ
 
-Vậy cảm giác "sắp đến lượt" từ đâu mà ra? Nó là câu trả lời đúng, nhưng cho một chiếc chén khác. Giả sử lá nào rút ra rồi thì nằm lại trên bàn. Khi ấy hai lá của người lạ lần lượt rời khỏi chén, và lần rút thứ ba chắc chắn là lá của ta.
+Thế cảm giác "sắp đến lượt" từ đâu mà ra? Cảm giác ấy đúng, nhưng đúng với một chiếc chén khác. Giả sử lá nào rút ra rồi thì nằm lại trên bàn. Khi ấy hai lá của người lạ lần lượt rời khỏi chén, và lần rút thứ ba chắc chắn là lá của ta.
 
 | Xác suất trúng, nếu từ đầu chưa trúng | Thăm được thả lại | Thăm nằm lại trên bàn |
 |---|---:|---:|
@@ -105,9 +105,9 @@ Vậy cảm giác "sắp đến lượt" từ đâu mà ra? Nó là câu trả l
 
 ![Hình 6. Hai chiếc chén sau khi đã rút phải hai lá của người lạ. Bên trái, hai lá ấy đã trở lại chén. Bên phải, chúng nằm trên bàn.](figs/06-vi.svg)
 
-Trong chiếc chén thứ hai, lá thăm quả thật có chín dần. Dây giày cũng vậy, theo một kiểu buồn hơn: sợi dây đã dùng ba năm thì mòn hơn dây mới, và chẳng còn bền được lâu. Một vật nhớ được khi có cái gì đó bên trong nó thay đổi. Còn chiếc bình lớn thì sáng nào cũng được trả về đúng tình trạng cũ, nên trong đó chẳng có chỗ nào để ghi 900 vạch phấn.
+Trong chiếc chén thứ hai, lá thăm quả thật có chín dần. Sợi dây giày cũng giống chiếc chén này: dùng ba năm thì mòn hơn dây mới, và chẳng còn bền được lâu. Một vật nhớ được khi có cái gì đó bên trong nó thay đổi. Còn chiếc bình lớn thì sáng nào cũng được trả về đúng tình trạng cũ, nên trong đó chẳng có chỗ nào để ghi 900 vạch phấn.
 
-Chiều ngược lại cũng đúng. Nếu một quãng đợi tính bằng số nguyên buổi sáng mà không nhớ gì, thì sáng nào xác suất phải đợi tiếp cũng là cùng một số. Gọi số ấy là $1-p$, vậy sau $n$ buổi sáng còn lại tỉ lệ $(1-p)^n$. Thành ra với các số nguyên dương, chỉ có phân phối hình học là không nhớ.
+Chiều ngược lại cũng đúng. Giả sử một quãng đợi đếm bằng buổi sáng và không nhớ gì. Khi đó sáng nào xác suất phải đợi tiếp cũng như nhau. Gọi xác suất ấy là $1-p$ thì sau $n$ buổi sáng, tỉ lệ người còn đợi là $(1-p)^n$, đúng như ở phân phối hình học. Vì vậy trong các phân phối trên $1,2,3,\dots$, chỉ phân phối hình học là không nhớ.
 
 ## Còn lần thứ hai?
 
@@ -115,9 +115,9 @@ Oliver lại nghĩ xa hơn. Làm vua một lần thì có thể là ăn may. Bao
 
 ![Hình 7. Vương miện thứ hai đến vào sáng thứ tư. Ô cuối chắc chắn có vương miện, còn chiếc đầu tiên có ba chỗ để chọn.](figs/07-vi.svg)
 
-Tìm trung bình thì không phải cộng gì thêm. Có vương miện lần đầu xong, chiếc bình không hề biết là vừa có chuyện gì, và quãng đợi bắt đầu lại với đúng phân phối cũ. Hai quãng đợi, mỗi quãng trung bình 3 buổi, cộng lại là 6. Với $r$ lần thành công thì trung bình là $\frac rp$.
+Tìm trung bình thì không cần một tổng mới. Trao xong vương miện thứ nhất, chiếc bình chẳng hề biết vừa có chuyện gì, và quãng đợi bắt đầu lại với đúng phân phối cũ. Hai quãng đợi, mỗi quãng trung bình 3 buổi, cộng lại là 6. Với $r$ lần thành công thì trung bình là $\frac rp$.
 
-Tám giờ chín phút, bà thư ký xắn tay áo, khuấy bình, rồi đọc tên một bà mới làm vua hôm kia. Người đàn ông có chiếc đệm đã ăn hết mấy ổ bánh mì. Ông nhớ lá thăm cũ, và khẽ hỏi có đổi lại được không. Oliver bằng lòng ngay. Bà thư ký ghi vào sổ lần thứ hai. Cả hai lần đổi, xác suất của mỗi người vẫn y nguyên. Chỉ có mấy ổ bánh mì là không còn.
+Tám giờ chín phút, bà thư ký xắn tay áo, khuấy bình, rồi đọc tên một bà mới làm vua hôm kia. Người đàn ông có chiếc đệm đã ăn hết mấy ổ bánh mì. Ông nhớ lá thăm cũ, và khẽ hỏi có đổi lại được không. Oliver bằng lòng ngay. Bà thư ký ghi vào sổ lần thứ hai. Sau cả hai lần đổi, xác suất của mỗi người vẫn y nguyên.
 
 ## Con đường đã đi
 
@@ -126,15 +126,15 @@ Tám giờ chín phút, bà thư ký xắn tay áo, khuấy bình, rồi đọc 
 ::: {.verse}
 **Chiếc ghế dài**
 
-| Trung bình năm trăm sáng,
+| Trung bình năm trăm buổi,
 | Quá nửa chẳng chờ lâu.
 | Những ai ngồi nghìn sáng
 | Bù cho người về mau.
 |
-| Đã ngồi nghìn buổi sáng
+| Dù ngồi nghìn ngày trọn
 | Hay vừa đến ban mai,
-| Quãng chờ còn phía trước
-| Trung bình chẳng khác ai.
+| Trung bình từng ấy nữa:
+| Chiếc bình chẳng nhớ ai.
 :::
 
 Trên bàn vẫn còn một chiếc chén, chiếc mà lá thăm không được trả lại. Một tuần nữa có đám rước, và thị trấn cần bảy người rước vương miện. Bảy lá thăm sẽ được bốc cùng một lúc, gọn trong một nắm tay. Khi lá này làm đổi khác chiếc bình đối với lá kia, các xác suất sẽ ra sao?
@@ -157,9 +157,9 @@ Trên bàn vẫn còn một chiếc chén, chiếc mà lá thăm không được
 >
 > $$\mathbb{P}(N=n)=\binom{n-1}{r-1}p^r(1-p)^{n-r}$$
 >
-> Kỳ vọng của nó là $\mathbb{E}[N]=r/p$.
+> Kỳ vọng của $N$ là $r/p$.
 
-Cách đọc các ký hiệu: vạch đứng trong $\mathbb{P}(A\mid B)$ đọc là "biết rằng", vậy đó là xác suất của $A$ khi chỉ xét những trường hợp mà $B$ đã xảy ra. $\operatorname{Geom}(p)$ cũng chính là $\operatorname{NegBin}(1,p)$. Phương sai ở đây ta tạm tin, cuốn cẩm nang tìm nó bằng chuỗi lũy thừa. Có sách chỉ đếm số lần thất bại trước lần thành công đầu tiên. Số đó là $T-1$, có trung bình $\frac1p-1$, vì vậy hãy xem trước cuốn sách đang nói về số nào.
+Cách đọc các ký hiệu: vạch đứng trong $\mathbb{P}(A\mid B)$ đọc là "biết rằng", và cả ký hiệu là xác suất của $A$ khi chỉ xét những trường hợp mà $B$ đã xảy ra. $\operatorname{Geom}(p)$ cũng chính là $\operatorname{NegBin}(1,p)$. Phương sai ở đây ta tạm tin, chứng minh trong cẩm nang dùng chuỗi lũy thừa. Có sách chỉ đếm số lần thất bại trước lần thành công đầu tiên. Số đó là $T-1$, có trung bình $\frac1p-1$, vì vậy hãy xem trước cuốn sách đang nói về số nào.
 
 ## Sổ tay của Alice
 
@@ -187,6 +187,6 @@ Cách đọc các ký hiệu: vạch đứng trong $\mathbb{P}(A\mid B)$ đọc 
 
 *Nguồn: "Fermat and Pascal on Probability", thư từ năm 1654, bản tiếng Anh, Đại học York, Materials for the History of Statistics.*
 
-**Cái tên trẻ của một phân phối già.** Tên gọi "phân phối hình học" có trong cuốn sách giáo khoa của William Feller in năm 1950. Ý tưởng thì già hơn nhiều. Nhà sử học Anders Hald cho rằng một lập luận của Fermat năm 1654 đã dựa trên chính phân phối này. Như vậy người ta đã dùng nó từ khoảng ba trăm năm trước khi cái tên ấy có mặt trong cuốn sách kia.
+**Phân phối cũ, tên mới.** Tên gọi "phân phối hình học" có trong cuốn sách giáo khoa của William Feller in năm 1950. Ý tưởng thì có từ lâu hơn nhiều. Nhà sử học Anders Hald cho rằng một lập luận của Fermat năm 1654 đã dựa trên chính phân phối này. Nếu ông nói đúng thì ý tưởng này ra đời trước cuốn sách kia khoảng ba trăm năm.
 
 *Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (G)", MacTutor.*
