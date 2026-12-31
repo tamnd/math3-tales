@@ -91,7 +91,7 @@ Theo cuốn sổ ấy, phòng $3$ là phòng tốt nhất, còn phòng $4$ chẳ
 
 ## Hàng rào quá hẹp
 
-Phòng $4$ có tỉ lệ $0{,}3967$. Xê dịch bao nhiêu? Alice lấy quy tắc của tối hôm trước. Độ lệch thường gặp của một buổi tối là căn bậc hai của $0{,}3967\cdot0{,}6033$, chừng $0{,}489$. Chia cho căn bậc hai của $10\,000$ rồi nhân với $1{,}96$, ta được $0{,}0096$.
+Phòng $4$ có tỉ lệ $0{,}3967$. Xê dịch bao nhiêu? Alice lấy quy tắc của tối hôm trước. Độ lệch chuẩn của một buổi tối là căn bậc hai của $0{,}3967\cdot0{,}6033$, chừng $0{,}489$. Chia cho căn bậc hai của $10\,000$ rồi nhân với $1{,}96$, ta được $0{,}0096$.
 
 Nhưng quy tắc ấy dành cho các lượt độc lập. Ai tối nay ngủ ở phòng $4$ thì tối mai vẫn ngủ đó với xác suất $0{,}625$, chứ không phải $0{,}4$. Hai buổi tối cạnh nhau kể gần như cùng một chuyện, nên $10\,000$ buổi tối này biết ít hơn $10\,000$ lượt độc lập. Vì vậy cô cắt dãy thành $20$ khúc, mỗi khúc $500$ buổi tối. Khúc sau hầu như không nhớ gì về khúc trước, trừ ngay ở chỗ nối. Trung bình của các khúc nằm từ $0{,}296$ đến $0{,}466$. Cô coi $20$ trung bình này như $20$ lượt độc lập, và kết quả là $0{,}0182$, gần gấp đôi.
 

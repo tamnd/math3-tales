@@ -40,7 +40,7 @@ Vậy chính tờ thứ hai mới là tờ mà may rủi không ưa viết. Th�
 
 ## Người bịa số sợ điều gì
 
-Còn hai thứ nữa đếm được. Từ lần tung này sang lần tung sau, mặt đồng xu đổi hoặc không đổi. Có $199$ chỗ như vậy, chỗ nào cũng đổi với xác suất $\frac12$. Dự kiến có $99{,}5$ lần đổi, và độ lệch thường gặp là $\sqrt{199\cdot\frac14}=7{,}05$. Tờ thứ nhất có $99$ lần đổi. Tờ thứ hai có $125$ lần, dư ra hơn ba lần độ lệch thường gặp.
+Còn hai thứ nữa đếm được. Từ lần tung này sang lần tung sau, mặt đồng xu đổi hoặc không đổi. Có $199$ chỗ như vậy, chỗ nào cũng đổi với xác suất $\frac12$. Dự kiến có $99{,}5$ lần đổi, và độ lệch chuẩn là $\sqrt{199\cdot\frac14}=7{,}05$. Tờ thứ nhất có $99$ lần đổi. Tờ thứ hai có $125$ lần, dư ra hơn ba lần độ lệch chuẩn.
 
 Thế còn mười mặt ngửa liền nhau? Trong $1000$ tờ trung thực, $962$ tờ có chỗ ít nhất sáu lần liền nhau giống nhau. Không tờ nào mà chuỗi dài nhất chỉ có bốn. Người bịa số cứ sau ba mặt ngửa là đâm lo, bèn cho một mặt sấp để giữ công bằng. Đồng xu thì không biết công bằng là gì, và cũng không nhớ lần tung vừa rồi.
 

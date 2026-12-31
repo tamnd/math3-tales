@@ -96,7 +96,7 @@ In his notebook room $3$ is the best of the house, and room $4$ is no better tha
 
 ## The fence is too narrow
 
-Room $4$ had the share $0.3967$. Give or take what? Alice took the rule of the evening before. The usual deviation of one evening is the root of $0.3967\cdot0.6033$, about $0.489$. Divided by the root of $10\,000$, and times $1.96$, it gives $0.0096$.
+Room $4$ had the share $0.3967$. Give or take what? Alice took the rule of the evening before. The standard deviation of one evening is the root of $0.3967\cdot0.6033$, about $0.489$. Divided by the root of $10\,000$, and times $1.96$, it gives $0.0096$.
 
 But that rule was for independent rounds. Whoever sleeps in room $4$ tonight will sleep there tomorrow with the chance $0.625$, not $0.4$. Two evenings side by side tell nearly the same story, so $10\,000$ of them know less than $10\,000$ rounds that do not know each other. Therefore she cut the row into $20$ pieces of $500$ evenings. One piece hardly remembers the piece before, only at the seam. The means of the pieces lay between $0.296$ and $0.466$. She treated these $20$ means like $20$ independent rounds, and they gave $0.0182$, nearly twice as much.
 

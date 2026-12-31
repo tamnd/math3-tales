@@ -25,7 +25,7 @@ Oliver cũng bịa một tờ, và tối qua cậu đã học được đôi đi
 | Số lần đổi từ chữ này sang chữ sau | 65 | 42 | 49,5, xê dịch chừng 5 |
 | Chuỗi dài nhất gồm những chữ giống nhau | 4 | 8 | từ 5 đến 9 ở 885 trên 1000 tờ |
 
-"Xê dịch chừng" trong bảng này là một lần độ lệch thường gặp. Số mặt ngửa của Oliver thì ổn, nhưng số lần đổi dư ra hơn ba lần độ lệch thường gặp. Còn chuỗi dài nhất thì tính được chính xác, chẳng cần máy cũng chẳng cần xu.
+"Xê dịch chừng" trong bảng này là một lần độ lệch chuẩn. Số mặt ngửa của Oliver thì ổn, nhưng số lần đổi dư ra hơn ba lần độ lệch chuẩn. Còn chuỗi dài nhất thì tính được chính xác, chẳng cần máy cũng chẳng cần xu.
 
 ![Hình 1. Trong 1000 tờ trung thực, mỗi tờ 100 lần tung, bao nhiêu tờ có chuỗi dài nhất như thế. Hiếm khi chuỗi dài nhất chỉ có bốn chữ trở xuống: 28 trên 1000 tờ.](figs/01-vi.svg)
 
@@ -45,7 +45,7 @@ Nếu ném đậu bằng tay, bàn tay sẽ có những chỗ ưa thích. Vì v�
 |---|---:|---:|
 | Số hạt nằm trong đường viền | 40 | 39 |
 | Diện tích, xăngtimét vuông | 240 | 234 |
-| Độ lệch thường gặp của cách làm | 30 | 12 |
+| Độ lệch chuẩn của cách làm | 30 | 12 |
 
 Đường viền của Alice được vẽ theo một quy tắc, nên diện tích thật tính được: $257$. Sáng hôm ấy cả hai cách đều ra thiếu, và đậu để tự do còn gần hơn một chút. "Thế thì bắt đầu lại với số khác đi," Oliver nói. Alice lắc đầu, vì ai cứ bắt đầu lại cho đến khi vừa ý thì chỉ đo được điều mình thích. Một buổi sáng không cho biết cách nào tốt hơn. Dòng cuối của bảng mới cho biết. Dòng ấy được tính từ đường viền thật, và có lý do của nó. Ô nào nằm hẳn bên trong thì hạt đậu luôn trúng, ô nào nằm hẳn bên ngoài thì không bao giờ trúng. May rủi chỉ còn chen vào được ở $29$ ô có mép bánh chạy qua. Với đậu để tự do, may rủi chen vào cả một trăm hạt.
 
@@ -55,7 +55,7 @@ Với chiếc bánh của bạn thì bạn không biết diện tích thật. B�
 
 Buổi tối thứ sáu, ông Bodmur muốn biết trong bao nhiêu lượt thì bát sữa bị uống hết. Một lượt là ba đêm. Đêm đầu tiên, con cọp ở khu vườn với xác suất $\frac25$. Sau một đêm ở khu vườn, cọp ở lại đó với xác suất $\frac12$. Từ chốn khác, cọp đến khu vườn với xác suất $\frac13$. Nếu cọp ở khu vườn ít nhất một trong ba đêm thì sữa hết. Xác suất thật là $\frac{11}{15}=0{,}733$.
 
-Mấy mẩu giấy trong cốc cũng đóng được vai ấy. Đêm đầu tiên, $0,1,2,3$ là khu vườn. Sau một đêm ở khu vườn, $0,1,2,3,4$ là khu vườn. Sau một đêm ở chốn khác, $1,2,3$ là khu vườn, từ $4$ đến $9$ là chốn khác, còn gặp $0$ thì rút lại. Một trăm lượt như thế cho một trung bình và một hàng rào quanh trung bình ấy, xê dịch về mỗi bên $1{,}96$ lần độ lệch thường gặp của trung bình. Hàng rào là tốt nếu xác suất thật nằm bên trong.
+Mấy mẩu giấy trong cốc cũng đóng được vai ấy. Đêm đầu tiên, $0,1,2,3$ là khu vườn. Sau một đêm ở khu vườn, $0,1,2,3,4$ là khu vườn. Sau một đêm ở chốn khác, $1,2,3$ là khu vườn, từ $4$ đến $9$ là chốn khác, còn gặp $0$ thì rút lại. Một trăm lượt như thế cho một trung bình và một hàng rào quanh trung bình ấy, xê dịch về mỗi bên $1{,}96$ lần độ lệch chuẩn của trung bình. Hàng rào là tốt nếu xác suất thật nằm bên trong.
 
 *Bây giờ mỗi hàng rào được dựng từ số lượt gấp bốn. Trong hai mươi hàng rào, số hàng rào trượt khỏi xác suất thật có ít đi không?* Hãy quyết định trước khi đọc tiếp.
 
@@ -72,7 +72,7 @@ Trên giấy: hãy đếm trong hình xem có bao nhiêu hàng rào không chạ
 3. Một số công bằng có thể gieo hai con xúc xắc cùng lúc không? Hãy thử với $u=0{,}7712$.
 4. Ba chốn có các xác suất $\frac12$, $\frac13$ và $\frac16$. Lấy ba sợi mì Ý dài bằng nhau, hãy chia sao cho mỗi sợi nhiều nhất hai chốn dùng chung. (Muốn tô màu thì đã có nước xốt cà chua.)
 5. Cái cốc bị đổ, mèo tha mất mấy mẩu giấy. Bạn chỉ còn một con xúc xắc bình thường. Làm thế nào để được các chữ số từ $0$ đến $9$ với xác suất như nhau? Trung bình mỗi chữ số tốn bao nhiêu lần gieo?
-6. Một tách trà lệch sang phải và lệch về phía sau, hai độ lệch ấy độc lập, và đều theo ngọn đồi có trung bình $0$, độ lệch thường gặp $1$ milimét. Trong $1000$ tách, bao nhiêu tách cách điểm giữa hơn $2$ milimét, đồng thời nằm ở phía bên phải và phía sau? Bạn có thể dùng $e^{-2}=0{,}135$.
+6. Một tách trà lệch sang phải và lệch về phía sau, hai độ lệch ấy độc lập, và đều theo ngọn đồi có trung bình $0$, độ lệch chuẩn $1$ milimét. Trong $1000$ tách, bao nhiêu tách cách điểm giữa hơn $2$ milimét, đồng thời nằm ở phía bên phải và phía sau? Bạn có thể dùng $e^{-2}=0{,}135$.
 7. Một hành lang chỉ có hai phòng, thẻ chìa khóa nặng $1$ và $3$. Vị khách giấy đi theo quy tắc của buổi tối thứ bảy. Để đỡ tốn giấy, Oliver chỉ ghi số phòng khi vị khách đổi phòng. Cậu được những tỉ lệ nào, và tỉ lệ đúng là bao nhiêu?
 8. Một cái máy trung thực phải qua hai mươi phép thử độc lập. Mỗi phép thử bắt nhầm máy trung thực $5$ lần trong $100$. Xác suất để có ít nhất một phép thử bắt nhầm là bao nhiêu?
 9. Oliver tung một đồng xu công bằng cho đến khi lần đầu tiên số mặt ngửa nhiều hơn số mặt sấp. Khi ấy cậu dừng lại và ghi tỉ lệ mặt ngửa. Cậu làm như vậy trong rất nhiều buổi sáng. Trung bình của các tỉ lệ ấy có gần $\frac12$ không?

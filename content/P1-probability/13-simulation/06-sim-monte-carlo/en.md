@@ -7,7 +7,7 @@ by: "Blackboard in the hotel of Bodmur"
 
 Ten thousand bowls of milk are a lot for one kitchen, but on paper they cost only ink. A bowl stands in the garden for three nights. If the tiger is in the garden on at least one of them, the milk is drunk. In how many of $1000$ such cases will it be drunk?
 
-Alice could have said it. In Chapter 12 they had calculated this chance exactly. She wrote it on a slip of paper, closed the slip in an envelope and laid the envelope under the sugar bowl. A new scale, too, is first tested with a weight that one knows. Only then does one put a pumpkin on it.
+Alice could have said it. In Chapter 12 they had calculated this chance exactly. She wrote it on a slip of paper, closed the slip in an envelope and laid the envelope under the sugar bowl. A new scale, too, is first tested with a weight that one knows.
 
 ## Ten thousand times three nights
 
@@ -34,13 +34,13 @@ That such a mean comes nearer and nearer to the chance is the law of large numbe
 
 ## Give or take
 
-One round gives $1$ or $0$, and it is off from its mean by a certain amount. For a chance $p$ the variance is $p(1-p)$. The true $p$ is in the envelope, so they put in what they had after $100$ rounds: $0.73\cdot0.27=0.197$. The root, $0.444$, is the usual deviation of a single round.
+One round gives $1$ or $0$, and it is off from its mean by a certain amount. For a chance $p$ the variance is $p(1-p)$. The true $p$ is in the envelope, so they put in what they had after $100$ rounds: $0.73\cdot0.27=0.197$. The root, $0.444$, is the standard deviation of a single round.
 
 For independent rounds the variances add up. The sum of $n$ rounds has $n$ times the variance. For the mean one divides by $n$, so its variance is divided by $n^2$, and $\frac{1}{n}$ of the variance of one round is left. The mean is therefore usually off by
 
 $$ \frac{0.444}{\sqrt n}. $$
 
-By Chapter 11 the errors of such a mean follow the hill, nearly, if $n$ is large. On the hill $95$ of $100$ values lie within $1.96$ usual deviations. So they wrote behind each mean $1.96$ times its usual deviation.
+By Chapter 11 the errors of such a mean follow the hill, nearly, if $n$ is large. On the hill $95$ of $100$ values lie within $1.96$ standard deviations. So they wrote behind each mean $1.96$ times its standard deviation, and this is what "give or take" means from now on. It puts a little fence round the mean. For $0.73$, give or take $0.087$, the fence goes from $0.643$ to $0.817$.
 
 | Rounds | Mean | Give or take |
 |---:|---:|---:|
@@ -48,7 +48,7 @@ By Chapter 11 the errors of such a mean follow the hill, nearly, if $n$ is large
 | 1000 | 0.744 | 0.027 |
 | 10 000 | 0.7307 | 0.0087 |
 
-![Figure 2. The mean after more and more rounds. The band shows how far off it may usually be.](figs/02-en.svg)
+![Figure 2. The mean after more and more rounds. The band is the fence. Each step on the scale below means ten times as many rounds.](figs/02-en.svg)
 
 From the first line to the last there are $100$ times as many rounds, and the error is only $10$ times smaller. That is the root in the denominator. Whoever wants $0.01$ after the "give or take" can calculate the rounds beforehand: $1.96\cdot0.444$ divided by $\sqrt n$ should be $0.01$, so $n=\left(\frac{1.96\cdot0.444}{0.01}\right)^2=7573$. For $0.001$ it would be $100$ times as many.
 
@@ -77,7 +77,7 @@ What exactly is promised by such a fence? Alice cut the $10\,000$ rounds into $1
 
 ![Figure 3. One hundred packets with 100 rounds each. The vertical line is the exact chance 11/15. Two intervals miss it.](figs/03-en.svg)
 
-$98$ of the $100$ intervals contain the true value, and two miss it. These two did nothing wrong. They had means of $0.83$ and $0.84$, and such luck exists. The truth stands still, and the intervals jump around it. The $95$ promises only that the method catches the truth in about $95$ of $100$ cases. In ordinary life one has a single interval and no envelope, and nobody says whether it is one of the unlucky ones.
+$98$ of the $100$ intervals contain the true value, and two miss it. These two did nothing wrong. They had means of $0.83$ and $0.84$, and such luck exists. The true value is always the same, but each packet has another interval. The $95$ promises only that the method catches the true value in about $95$ of $100$ cases. In ordinary life one has a single interval and no envelope, and nobody says whether it is one of the unlucky ones.
 
 There is something else that the fence does not say. Oliver had calculated one night for himself, but on the first night he had asked whether the number was below $0.5$, not $0.4$. He got $0.7745$, give or take $0.0082$. That is a neat and narrow interval, and the truth lies far outside. The "give or take" measures only luck. It knows nothing of a wrong rule, and with more rounds one only becomes more certain of the wrong number.
 
@@ -97,13 +97,13 @@ Twins do not always help. If one asks whether a fair number is more than $0.4$ a
 
 The second idea came from Bodmur, who as a hotel keeper counts nights. In the long run each of the three nights is a garden night with the chance $\frac25$. So a round has $3\cdot\frac25=1.2$ garden nights on the average. For this sum nothing needs to be independent, as they knew from Chapter 4. But their $10\,000$ rounds had only $11\,926$ garden nights, so $1.1926$ for each round. That is a little too few.
 
-If the tiger was in the garden too seldom, then too few bowls were drunk, probably. From the rounds one can see how the two hang together. The best straight line through the points climbs by about $0.36$ bowls for each garden night. So the mean is corrected:
+If the tiger was in the garden too seldom, then too few bowls were drunk, probably. How do the two hang together? Mark a point for each round, with its garden nights to the right and its bowl, $0$ or $1$, upwards. For the straight line that fits these points best there is a rule in Chapter 8, and it climbs by about $0.36$ bowls for each garden night. So the mean is corrected:
 
 $$ 0.7307+0.36\cdot(1.2-1.1926)=0.7334. $$
 
-![Figure 5. Garden nights and drunk bowls. The size of a dot shows how frequent the case is, and the line fits the dots best.](figs/05-en.svg)
+![Figure 5. Garden nights and drunk bowls. The size of a dot shows how frequent the case is, and the line fits the dots best. It shows only the trend, so for 0 nights it need not pass through the dot at 0 bowls.](figs/05-en.svg)
 
-The correction is $0$ on the average, so it spoils nothing. But each round now brings along less luck. If one subtracts from its value $0.36$ times the garden nights that it has above $1.2$, only $41$ percent of the variance is left. This was calculated elsewhere from the exact chances.
+The correction is $0$ on the average, so it spoils nothing. But it takes luck away. Look at two single rounds. In round $3$ the tiger had no garden night, $1.2$ fewer than the mean, and the bowl stayed full. Its value $0$ becomes $0+0.36\cdot1.2=0.432$. In round $6$ it had three garden nights, $1.8$ more than the mean. Its value $1$ becomes $1-0.36\cdot1.8=0.352$. The two values were $1$ apart, and now they are $0.08$ apart. For all rounds together only $41$ percent of the variance is left; a computer has calculated this from the exact chances.
 
 | The way | Estimate | Give or take | As good as so many plain rounds |
 |---|---:|---:|---:|
@@ -113,7 +113,7 @@ The correction is $0$ on the average, so it spoils nothing. But each round now b
 
 ![Figure 6. Three ways to the same number. The line stands at 11/15.](figs/06-en.svg)
 
-That $0.7334$ lies so close to $0.7333$ is luck. Only the narrower fence is earned.
+That $0.7334$ lies so close to $0.7333$ is luck. What the correction gives for certain is a narrower fence.
 
 ## The road so far
 
@@ -123,11 +123,11 @@ The milk was settled, and the crank could cool down. There was only one guest le
 
 ## The mathematical secret
 
-One round gives a value $X$ with the mean $m$ and the usual deviation $\sigma$. There are $n$ independent rounds, and $\overline X$ is the mean of their values.
+One round gives a value $X$ with the mean $m$ and the standard deviation $\sigma$. There are $n$ independent rounds, and $\overline X$ is the mean of their values.
 
 > **The estimate:** $\overline X$ has the mean $m$, and with probability $1$ it tends to $m$.
 >
-> **The error:** the usual deviation of $\overline X$ is $\frac{\sigma}{\sqrt n}$. For large $n$ the interval
+> **The error:** the standard deviation of $\overline X$ is $\frac{\sigma}{\sqrt n}$. For large $n$ the interval
 >
 > $$ \overline X\pm1.96\,\frac{\sigma}{\sqrt n} $$
 >
@@ -137,7 +137,7 @@ One round gives a value $X$ with the mean $m$ and the usual deviation $\sigma$. 
 >
 > **Less luck:** take pair means if twins tend to err in opposite directions, or correct by a companion $C$ whose mean $c$ is known: $X-b\,(C-c)$.
 
-Read $\pm$ as "give or take". Because $\sigma$ is not known, one estimates it from the same rounds; for large $n$ this changes little. All this needs a finite variance. For a law like that of Cauchy in Chapter 6, which has no mean, the fence is worthless. If the twins have the correlation $\rho$, the variance of a pair mean is $1+\rho$ times what it would be with two independent rounds. Here $\rho=-\frac14$. The best $b$ is the covariance of $X$ and $C$ divided by the variance of $C$, as for the best line in Chapter 8. We took the hill here from Chapter 11. How well it fits with only $100$ rounds one must try, as they did with the packets.
+Read $\pm$ as "give or take". In books this fence is called a *confidence interval* of $95$ percent. Because $\sigma$ is not known, one estimates it from the same rounds; for large $n$ this changes little. All this needs a finite variance. For a law like that of Cauchy in Chapter 6, which has no mean, the fence is worthless. If the twins have the correlation $\rho$, the variance of a pair mean is $1+\rho$ times what it would be with two independent rounds. Here $\rho=-\frac14$. The best $b$ is the covariance of $X$ and $C$ divided by the variance of $C$, as for the best line in Chapter 8. We took the hill here from Chapter 11. How well it fits with only $100$ rounds one must try, as they did with the packets.
 
 ## Alice's notebook
 
@@ -151,12 +151,12 @@ Read $\pm$ as "give or take". Because $\sigma$ is not known, one estimates it fr
 
 ## Think about it
 
-1. $400$ rounds of another question have the mean $3.2$, and the usual deviation of one round is $2$. Which interval belongs to it? How many rounds does one need for a give or take of $0.02$?
+1. $400$ rounds of another question have the mean $3.2$, and the standard deviation of one round is $2$. Which interval belongs to it? How many rounds does one need for a give or take of $0.02$?
 2. A newspaper writes: "The chance lies in this interval with $95$ percent certainty." What is wrong with this sentence, if the interval is already printed?
 3. In $1000$ rounds an accident never happened. Oliver writes $0$, give or take $0$. Show with the chance $0.003$ that this is too bold. You may use $0.997^{1000}=0.05$.
 
 ::: {.answers}
-**Answers.** 1. The usual deviation of the mean is $\frac{2}{\sqrt{400}}=0.1$, so the interval is $3.2\pm0.196$. For $0.02$ one needs $\left(\frac{1.96\cdot2}{0.02}\right)^2=196^2=38\,416$ rounds. 2. The true value does not jump, and the printed interval does not either. It contains the value or it does not. The $95$ percent belong to the method: of $100$ intervals which are made in this way, about $95$ contain their true value. 3. If the accident had the chance $0.003$, then $1000$ independent rounds without an accident would still come in $5$ of $100$ cases. So a chance up to about $0.003$ fits what one has seen. The formula with $\sigma$ fails here, since the estimate for $\sigma$ is $0$.
+**Answers.** 1. The standard deviation of the mean is $\frac{2}{\sqrt{400}}=0.1$, so the interval is $3.2\pm0.196$. For $0.02$ one needs $\left(\frac{1.96\cdot2}{0.02}\right)^2=196^2=38\,416$ rounds. 2. The true value does not jump, and the printed interval does not either. It contains the value or it does not. The $95$ percent belong to the method: of $100$ intervals which are made in this way, about $95$ contain their true value. 3. If the accident had the chance $0.003$, then $1000$ independent rounds without an accident would still come in $5$ of $100$ cases. So a chance up to about $0.003$ fits what one has seen. The formula with $\sigma$ fails here, since the estimate for $\sigma$ is $0$.
 :::
 
 ## History notes

@@ -100,6 +100,10 @@ if __name__ == '__main__':
     cv = sum(c * sum(path) ** 2 for path, c in p.items()) - Q(36, 25)
     cov = sum(c * sum(path) for path, c in p.items() if any(path)) - Q(6, 5) * EXACT
     assert cv == Q(67, 75) and cov == Q(8, 25) and round(cov / cv, 2) == SLOPE
+    mc, md = mean(COUNT), mean(DRUNK)  # the best line through the points of the rounds themselves
+    slope = sum((c - mc) * (d - md) for c, d in zip(COUNT, DRUNK, strict=True)) / sum((c - mc) ** 2 for c in COUNT)
+    assert round(slope, 2) == .36
+    assert round(.36 * 1.2, 3) == .432 and round(1 - .36 * 1.8, 3) == .352 and COUNT[2] == 0 and COUNT[5] == 3
     left = (var - 2 * SLOPE * cov + SLOPE**2 * cv) / var
     assert round(left, 2) == Q(41, 100) and round(1 / left, 1) == Q(24, 10)
     print('left', float(left), 'like', float(10_000 / left))

@@ -40,7 +40,7 @@ So it is the second page that chance does not like to write. Is it false, then? 
 
 ## What inventors are afraid of
 
-Two more things can be counted. From one throw to the next the side changes or it does not. There are $199$ such places, and each has the chance $\frac12$. One expects $99.5$ changes, and the usual deviation is $\sqrt{199\cdot\frac14}=7.05$. The first page had $99$ changes. The second had $125$, more than three usual deviations too many.
+Two more things can be counted. From one throw to the next the side changes or it does not. There are $199$ such places, and each has the chance $\frac12$. One expects $99.5$ changes, and the standard deviation is $\sqrt{199\cdot\frac14}=7.05$. The first page had $99$ changes. The second had $125$, more than three standard deviations too many.
 
 And the ten heads in a row? Of the $1000$ honest pages, $962$ had somewhere at least six alike in a row. On none of them was the longest row only four. Whoever invents throws becomes nervous after three heads, and gives a tail for the sake of justice. The coin does not know what justice is, and it does not remember the last throw.
 

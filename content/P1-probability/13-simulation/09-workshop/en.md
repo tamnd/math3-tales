@@ -25,7 +25,7 @@ Oliver invented a page too, and he had learned something on the evening before. 
 | Changes from one letter to the next | 65 | 42 | 49.5, give or take 5 |
 | Longest row of alike letters | 4 | 8 | from 5 to 9 on 885 of 1000 pages |
 
-Here "give or take" is one usual deviation. Oliver's number of heads is good, and his changes are more than three usual deviations too many. The longest row can even be calculated, without a machine and without a coin.
+Here "give or take" is one standard deviation. Oliver's number of heads is good, and his changes are more than three standard deviations too many. The longest row can even be calculated, without a machine and without a coin.
 
 ![Figure 1. How many of 1000 honest pages with 100 throws have this longest row. Rows of four or less are rare: 28 pages of 1000.](figs/01-en.svg)
 
@@ -55,7 +55,7 @@ For your own pancake you do not know the true area. You can count it on squared 
 
 On the sixth evening Bodmur wanted to know on how many rounds the bowl of milk is emptied. A round is three nights. The tiger is in the garden on the first night with the chance $\frac25$. After a night in the garden it stays there with the chance $\frac12$, and from another place it comes to the garden with the chance $\frac13$. If it is in the garden on at least one of the three nights, the milk is gone. The true chance is $\frac{11}{15}=0.733$.
 
-The slips can play this as well. On the first night $0,1,2,3$ mean garden. After a night in the garden $0,1,2,3,4$ mean garden. After a night elsewhere $1,2,3$ mean garden, $4$ to $9$ mean elsewhere, and with $0$ you draw again. One hundred such rounds give a mean and a fence around it, the mean give or take $1.96$ usual deviations of the mean. A fence is good if the true chance lies in it.
+The slips can play this as well. On the first night $0,1,2,3$ mean garden. After a night in the garden $0,1,2,3,4$ mean garden. After a night elsewhere $1,2,3$ mean garden, $4$ to $9$ mean elsewhere, and with $0$ you draw again. One hundred such rounds give a mean and a fence around it, the mean give or take $1.96$ standard deviations of the mean. A fence is good if the true chance lies in it.
 
 *Now each fence gets four times as many rounds. Will fewer of the twenty fences miss the true chance?* Decide before you go on.
 
@@ -72,7 +72,7 @@ On paper: count in the picture how many of the twenty fences do not touch the li
 3. Can one fair number throw two dice at once? Try it with $u=0.7712$.
 4. Three places have the chances $\frac12$, $\frac13$ and $\frac16$. Break three pieces of spaghetti of equal length so that at most two places share each piece. (Tomato sauce helps with the colours.)
 5. The cup with the slips has fallen down, and the cat has the slips. You still have an ordinary die. How do you get digits from $0$ to $9$ that are all equally likely? How many rolls does a digit cost on the average?
-6. The errors of a teacup to the right and to the back are independent and follow the hill with the mean $0$ and the usual deviation $1$ millimetre. How many of $1000$ cups stand more than $2$ millimetres from the middle, and to the right and to the back of it as well? You may use $e^{-2}=0.135$.
+6. The errors of a teacup to the right and to the back are independent and follow the hill with the mean $0$ and the standard deviation $1$ millimetre. How many of $1000$ cups stand more than $2$ millimetres from the middle, and to the right and to the back of it as well? You may use $e^{-2}=0.135$.
 7. A corridor has only two rooms, with tags of the weights $1$ and $3$. The paper guest walks by the rule of the seventh evening. To save paper, Oliver writes down a room only when the guest has moved. Which shares does he get, and which would be right?
 8. An honest machine takes twenty independent tests. Each of them catches an honest machine in $5$ of $100$ cases. How likely is it that at least one test catches it?
 9. Oliver throws a fair coin until for the first time he has more heads than tails. Then he stops and writes down the share of heads. He does this on many mornings. Is the mean of his shares near $\frac12$?
