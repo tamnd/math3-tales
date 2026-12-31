@@ -36,3 +36,8 @@ The facts that all tales share: Ponver builds alone from the near bank, and he a
 | 3.7 | A program can read a proof step by step and say yes or no | The program knows if the thing is important | The clerk at the small window |
 | 3.7 | A step that all people see can still be missing from the page | What everybody knows is written | "Not even" and "odd" |
 | 3.7 | The clerk checks the proof, and people must check that the claim says what they mean | A yes means that the claim is useful | A true sentence about numbers that do not exist |
+| 3.8 | To see how much a sentence carries, take it out and look at what falls | The theorem on top carries the most | The bridge of four pebbles and seven matches |
+| 3.8 | A sentence that lost its reason is not false, and another reason may carry it | The square root of 2 needs even and odd | A paper triangle that one can fold for ever |
+| 3.8 | A number that each move keeps even shows that a thing cannot be done | A hundred failures show it | Three glasses, two turned at each move |
+
+Four points where the tales add to the plan of the volume. In 3.6 Alice finds a proof on the back of the label, in which the prime 41 was forgotten, and the tale gives the true reason why the rule holds from 0 to 39. In 3.7 the missing nail is two nails, one for each direction of "not even" and "odd". In 3.8 the plank THIS BRIDGE HOLDS, which fell on the first day, is laid as the last one. The end of 3.8 leads to the house with the boxes in Chapter 4.

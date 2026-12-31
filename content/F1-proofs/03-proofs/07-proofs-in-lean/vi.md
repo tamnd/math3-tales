@@ -167,7 +167,7 @@ Tờ giấy có chữ "có" được treo trong trạm thu phí, và bác Ponver
 | Chưa ai đem ra đóng.
 :::
 
-Đó là truyện cuối cùng của tuần này, nhưng chưa phải là buổi tối cuối cùng. Bác Ponver cầm đèn, mở cửa xưởng. Giữa xưởng có một cây cầu nhỏ xếp bằng que diêm, trong đó có đủ các tấm ván của một chứng minh. Bác bảo mỗi người được rút đúng một tấm. Muốn cho đổ nhiều nhất thì bạn rút tấm nào?
+Đó là truyện cuối cùng của tuần này, nhưng chưa phải là buổi tối cuối cùng. Bác Ponver cầm đèn, mở cửa xưởng. Giữa xưởng có một cây cầu nhỏ xếp bằng que diêm, trong đó có đủ các tấm ván của một chứng minh. Bác bảo mỗi người được rút đúng một món. Muốn cho đổ nhiều nhất thì bạn rút món nào?
 
 ## Bí mật toán học
 
