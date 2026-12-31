@@ -1,6 +1,6 @@
 # Plan: The Lock That Everyone May Shut
 
-F1, Chapter 9, sections 9.1 to 9.7 and the workshop. This page is for writers. The place is the post office of the Kingdom of Why in the week of the apple harvest: parcels, an album of stamps, clocks with odd numbers of hours, and in the end a lock that is printed in the newspaper. The guest is the postmistress. She has no name. The question of the chapter: how can everybody be able to shut a lock that only one person can open? The answer: multiply on a clock with 3233 hours. Each step of the chapter is one part of the reason why the message comes back.
+F1, Chapter 9, sections 9.1 to 9.7 and the workshop. This page is for writers. The place is the post office of the Kingdom of Why in the week of the apple harvest: parcels, an album of stamps, clocks with odd numbers of hours, and in the end a lock that hangs as a card on the wall, where everybody can read it. The guest is the postmistress. She has no name. The question of the chapter: how can everybody be able to shut a lock that only one person can open? The answer: multiply on a clock with 3233 hours. Each step of the chapter is one part of the reason why the message comes back.
 
 The days: Monday 9.1, Tuesday 9.2, Wednesday 9.3, Thursday 9.4, Friday morning 9.5, Friday night 9.6, Saturday 9.7, Sunday the workshop. The album of stamps belongs to the postmistress. The house number of a letter is the product of the stamps on it (from 9.2). The clock with seven hours counts the parcels of the cart, which holds seven (from 9.4).
 
@@ -37,8 +37,22 @@ The days: Monday 9.1, Tuesday 9.2, Wednesday 9.3, Thursday 9.4, Friday morning 9
 | 9.6 | The reason: no box twice, as many boxes as numbers | The table is full by luck | 0 to 14 |
 | 9.6 | The number can be built | One must try all | 70, 21 and 15 |
 | 9.6 | It fails if the numbers have a common divisor | It holds for each pair | Rows of 4 and of 6 |
-| 9.7 RSA | A public rule can shut, and to open one needs another number | Who can shut can open | The padlock on the counter |
+| 9.7 RSA | A public rule can shut, and to open one needs another number | Who can shut can open | The padlock on the iron box, and the card on the wall |
 | 9.7 | The way back is further on: ed is one more than a multiple of 60 · 52 | One must take the 17th root | The clock with 3233 hours |
 | 9.7 | Why the message comes back: once on the clock of 61, once on that of 53, then together | It works only if 61 does not divide the message | 65 becomes 2790 and becomes 65 |
 | 9.7 | The opening number is calculated with Euclid's algorithm from 61 and 53 | It must be found by trial | 2753 |
 | 9.7 | The lock is as safe as the factoring is slow, and nobody has proved that it is slow | The lock is proved to be safe | A key with hundreds of digits |
+
+## The workshop
+
+Sunday. The guards have left, the postmistress sleeps, and Oliver tries a lock that is small enough to test every number.
+
+| Part | Idea | Wrong belief |
+|---|---|---|
+| 1. The second key (play) | For the lock 55 and 3 the keys are 7, 27, 47 and so on, because both clocks are home together after 20 turns. The key 413 opens the king's lock | Only the number that was calculated opens the lock |
+| 2. Five beans in a row | The rows with both colours fall into groups of p, so p divides a^p - a. A second proof of Fermat's theorem | A row can come back early for each length |
+| 3. The number in your friend's head | 70, 21, 15, and at most twice 105 is taken away | The trick needs the table with 105 boxes |
+
+The picture of the play begins with one turn, which brings back nine messages. The answer is not on the page before the question.
+
+The last page numbers the stamps 1, 2, 3 and so on, and a postcard comes from a hotel that is full. This opens Chapter 10.

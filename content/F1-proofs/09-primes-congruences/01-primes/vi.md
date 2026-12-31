@@ -27,7 +27,7 @@ Oliver xếp hai hàng, thừa một kiện. Ba hàng thì thừa 2, bốn hàng
 
 ![Hình 2. Bốn hàng, mỗi hàng sáu. Chỗ cuối cùng có mèo nằm.](figs/02-vi.svg)
 
-Cả ngày hôm ấy không có bàn nào ngay ngắn bằng. Bà trưởng bưu điện đang đeo cặp kính chỉ hợp để đọc chữ. Bà nhấc kiện thứ hai mươi tư lên cân, chê nặng, rồi dán cho nó một cái nhãn vào lưng.
+Cả ngày hôm ấy không có bàn nào ngay ngắn bằng. Bà trưởng bưu điện đang đeo cặp kính chỉ hợp để đọc chữ. Bà nhấc kiện thứ hai mươi tư lên cân, chê nặng, rồi dán một cái nhãn vào lưng kiện ấy.
 
 ::: {.verse}
 **Bưu kiện thứ hai mươi tư**
@@ -66,9 +66,9 @@ Thế còn 1? Một kiện thì cũng chẳng xếp được đúng lệ. Nhưng
 
 Với số lớn hơn, phép thử vẫn thế. Lấy số 91. Vì $10\cdot10=100$ đã quá 91, cạnh nhỏ nhiều nhất là 9. Và chỉ cần thử các số nguyên tố 2, 3, 5, 7: nếu có cách xếp thành 4, 6, 8 hay 9 hàng thì ta gộp các hàng thành những nhóm bằng nhau, và được ngay cách xếp 2 hoặc 3 hàng dày. Thử đến 7 thì vừa khít, $91=7\cdot13$, dù trông mặt số 91 chẳng ai ngờ. Còn với 97 thì cả bốn phép thử đều thừa, nên 97 là số nguyên tố.
 
-Muốn có mọi số nguyên tố đến 100 thì còn có cách khỏi phải chia. Trên tường bưu điện có một trăm ô thư. Alice chừa ô 1 ra. Cô bỏ một hạt đậu vào các ô 4, 6, 8, ..., cứ hai ô một hạt kể từ sau ô 2, rồi cứ ba ô một hạt kể từ sau ô 3, và làm như thế với 5 và 7. Ô nào từ 2 trở đi vẫn chưa có đậu là số nguyên tố. Bởi nếu nó là hợp số mà không chia hết cho 2, 3, 5, 7 thì cạnh nhỏ của nó phải hơn 10, và số kiện phải quá 100. Có 25 ô như thế.
+Muốn có mọi số nguyên tố đến 100 thì còn có cách khỏi phải chia. Trên tường bưu điện có một trăm ngăn thư. Alice chừa ngăn 1 ra. Cô bỏ một hạt đậu vào các ngăn 4, 6, 8, ..., cứ hai ngăn một hạt kể từ sau ngăn 2, rồi cứ ba ngăn một hạt kể từ sau ngăn 3, và làm như thế với 5 và 7. Từ 2 trở đi, ngăn nào vẫn chưa có đậu thì mang số nguyên tố. Bởi một hợp số không chia hết cho 2, 3, 5, 7 thì phải có cạnh nhỏ lớn hơn 10, và số kiện phải quá 100. Có 25 ngăn như thế.
 
-![Hình 5. Bức tường một trăm ô thư. Các ô sẫm không có đậu: đó là 25 số nguyên tố đến 100.](figs/05-vi.svg)
+![Hình 5. Bức tường một trăm ngăn thư. Các ngăn sẫm không có đậu: đó là 25 số nguyên tố đến 100.](figs/05-vi.svg)
 
 Cách lọc này tên là **sàng Eratosthenes**.
 
@@ -126,7 +126,7 @@ Hợp số nào cũng phá quy tắc ấy. Nếu $n=a\cdot b$ xếp được đ�
 |     Dưới màu xanh ấy hẳn là bảy đây.
 :::
 
-Tối đến, bà trưởng bưu điện đóng dấu nốt mấy lá thư. Bà có con tem in số 2, con tem in số 3, con tem in số 5, và mỗi trang trong cuốn album của bà là một số nguyên tố khác. Bà bảo bà có đủ cả. Một trăm ô thư trên tường dừng ở 100, nhưng các số nguyên tố có dừng lại ở đâu không?
+Tối đến, bà trưởng bưu điện đóng dấu nốt mấy lá thư. Bà có con tem in số 2, con tem in số 3, con tem in số 5, và mỗi trang trong cuốn album của bà là một số nguyên tố khác. Bà bảo bà có đủ cả. Một trăm ngăn thư trên tường dừng ở 100, nhưng các số nguyên tố có dừng lại ở đâu không?
 
 ## Bí mật toán học
 
@@ -153,7 +153,7 @@ Số $p$ chia hết $ab$ và chia hết $p\cdot b$. Vậy $p$ chia hết hiệu 
 | Số nguyên tố | Đống bưu kiện chỉ nằm được một hàng | Những số dựng nên các số khác |
 | Hợp số | Đống bưu kiện xếp được đúng lệ | Tách một số ra |
 | Chỉ thử đến căn bậc hai | 25 kiện là quá nhiều so với 23 | Dừng sớm mà vẫn chắc chắn |
-| Cái sàng | Những ô không có đậu | Tìm mọi số nguyên tố đến một mức |
+| Cái sàng | Những ngăn không có đậu | Tìm mọi số nguyên tố đến một mức |
 | Bổ đề Euclid | Hai chiếc xe, còn lại một phố | Số nguyên tố chia hết tích thì chia hết một thừa số |
 
 ## Thử nghĩ xem

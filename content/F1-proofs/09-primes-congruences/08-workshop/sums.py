@@ -54,7 +54,8 @@ if __name__ == '__main__':
     f = factorial(100)
     assert f % 10 ** 24 == 0 and f // 10 ** 24 % 10 and 100 // 5 + 100 // 25 == 24
     assert [k for k in range(1, 101) if sum(k % d == 0 for d in range(1, k + 1)) % 2] == [k * k for k in range(1, 11)]
-    assert all((factorial(101) + k) % k == 0 for k in range(2, 102)) and len(range(2, 102)) == 100
+    assert [p * p - 1 for p in (5, 7, 11, 13)] == [24, 48, 120, 168] and [k * k % 8 for k in (1, 3, 5, 7)] == [1] * 4
+    assert all((p * p - 1) % 24 == 0 for p in range(5, 2000) if all(p % d for d in range(2, p)))
     assert all((n ** 5 - n) % 30 == 0 for n in range(30))
     assert [(x % 3, x % 4, x % 5) for x in (40, 45, 36)] == [(1, 0, 0), (0, 1, 0), (0, 0, 1)]
     assert 2 * 40 + 3 * 45 + 4 * 36 == 359 == 5 * 60 + 59 and [59 % k for k in (3, 4, 5)] == [2, 3, 4]

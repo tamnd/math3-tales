@@ -92,7 +92,7 @@ The first three need only a pencil. For the last two you may walk up and down.
 2. What are the last two digits of $3^{100}$? Do not write out the number.
 3. The product $1\cdot2\cdot3\cdots100$ ends in many zeros. How many?
 4. A hundred pigeonholes with little doors are shut. The first guard turns every door, from shut to open or from open to shut. The second guard turns every second door, the third every third, and so on up to the hundredth. Which doors are open at the end?
-5. Find a hundred numbers in a row without a single prime among them. (Tale 9.2 says that later there will always come another one.)
+5. Take a prime that is larger than 3, square it and take 1 away. From 5 one gets 24, from 7 one gets 48, from 11 one gets 120, from 13 one gets 168. Why is it always a multiple of 24?
 6. Show that 30 goes into $n^5-n$ for every natural number $n$. Three small clocks help.
 7. Make a line in chalk like 70, 21, 15 for rows of 3, 4 and 5. A troop is smaller than 60, and its last rows are 2, 3 and 4. How large is it?
 8. A guard sees the card 2790 on its way to the king. He does not know the message. Even so he can make a card for the message that is twice as large. How? The lock is the one with 3233 and 17.
@@ -104,7 +104,7 @@ The first three need only a pencil. For the last two you may walk up and down.
 2. They are 01. Look at a clock with 100 hours. $3^{10}=59049$ stands at 49, and $49^2=2401$ stands at 1. So $3^{20}$ is home, and $3^{100}$ is five times home.
 3. It has 24 zeros. For each zero one needs a 2 and a 5 in the recipe. Among the numbers to 100 there are 20 multiples of 5, and four of them, 25, 50, 75 and 100, bring a second 5. Twos there are more than enough, for 50 of the numbers are even.
 4. The doors 1, 4, 9, 16, 25, 36, 49, 64, 81 and 100. Door $n$ is turned once for each divisor of $n$. The divisors go in pairs, $d$ with $n/d$, so their number is even, unless one divisor is its own partner. That happens for square numbers only.
-5. Let $M=1\cdot2\cdot3\cdots101$. The numbers $M+2$, $M+3$, and so on up to $M+101$ are a hundred. The first is a multiple of 2, the second of 3, the last of 101, and each is larger than its divisor. There are smaller examples too.
+5. The prime is no multiple of 3, so on the clock with 3 hours it stands at 1 or at 2, and the squares 1 and 4 both stand at 1. It is odd, so on the clock with 8 hours it stands at 1, 3, 5 or 7, and the squares 1, 9, 25 and 49 all stand at 1. With 1 taken away, both clocks show 0. So 3 and 8 go into the number, and since they have no common divisor but 1, 24 does too.
 6. On the clock with 5 hours $n^5$ stands where $n$ stands (experiment 2). On the clock with 2 hours it does too, for 0 stays 0 and 1 stays 1. On the clock with 3 hours $n^3$ stands where $n$ stands, so $n^5=n^3\cdot n^2$ stands where $n\cdot n^2=n^3$ stands, and that is $n$ again. So 2, 3 and 5 go into $n^5-n$, and because they are different primes, 30 does.
 7. The line is 40, 45, 36, and take away 60. The 40 leaves 1 by threes and nothing by fours and fives, and so on. $2\cdot40+3\cdot45+4\cdot36=359$, and five times 60 less is 59. It is quicker with another thought: one guard more, and all three kinds of rows would be full. So it is $60-1$.
 8. He shuts the message 2, for which he needs no key. $2^{17}=131{,}072$ gives the card 1752. Then he multiplies the two cards: $2790\cdot1752=4{,}888{,}080$ stands at 3017. Seventeen turns by 2 and seventeen turns by the message are together seventeen turns by twice the message. The king opens the card 3017 and reads 130. The little book has no sentence 130, and he will wonder.
@@ -147,7 +147,7 @@ In the evening the postmistress came down in her slippers and opened the album. 
 
 Then she stopped with the pencil in the air. There is no last prime, so this goes on without an end. Each prime gets a number, and each number from 1 on gets a prime. Nobody is left over on either side. So there would be as many primes as numbers.
 
-Oliver protested. Of the first hundred numbers only 25 are primes, and further out one meets a hundred numbers in a row without any. A part is smaller than the whole, he said, and everybody knows that from cake.
+Oliver protested. Of the first hundred numbers only 25 are primes, and further out one meets a hundred numbers in a row without any (tale 9.2). A part is smaller than the whole, he said, and everybody knows that from cake.
 
 Professor Abel had put a postcard on the counter, and it was not in secret writing. It came from a hotel, and the night porter had written it. The hotel is full, he wrote, and they should come, for there is a room for each of them.
 

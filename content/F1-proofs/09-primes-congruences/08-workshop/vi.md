@@ -92,7 +92,7 @@ Ba câu đầu chỉ cần một cây bút chì. Đến hai câu cuối thì b�
 2. Hai chữ số cuối của $3^{100}$ là gì? Xin đừng viết cả số ấy ra.
 3. Tích $1\cdot2\cdot3\cdots100$ có tận cùng là nhiều chữ số 0. Có bao nhiêu chữ số 0 như thế?
 4. Một trăm ngăn thư có cửa, cửa nào cũng đang đóng. Người lính thứ nhất đi qua, cửa nào cũng xoay một lần: đang đóng thì mở, đang mở thì đóng. Người thứ hai chỉ xoay các cửa 2, 4, 6, ..., người thứ ba các cửa 3, 6, 9, ..., cứ thế đến người thứ một trăm. Cuối cùng những cửa nào mở?
-5. Tìm một trăm số tự nhiên liên tiếp mà không có số nguyên tố nào. (Truyện 9.2 bảo rằng về sau thế nào cũng lại gặp số nguyên tố.)
+5. Lấy một số nguyên tố lớn hơn 3, bình phương lên rồi bớt đi 1. Từ 5 ta được 24, từ 7 được 48, từ 11 được 120, từ 13 được 168. Vì sao kết quả bao giờ cũng là bội của 24?
 6. Chứng tỏ rằng $n^5-n$ chia hết cho 30 với mọi số tự nhiên $n$. Hãy nhờ đến ba đồng hồ nhỏ.
 7. Hãy viết một dòng phấn kiểu 70, 21, 15 cho cách xếp hàng ba, hàng bốn và hàng năm. Một đội có ít hơn 60 người, ba hàng cuối có 2, 3 và 4 người. Đội ấy có bao nhiêu người?
 8. Một người lính thấy tấm bưu thiếp 2790 trên đường đến chỗ vua. Anh không biết lời nhắn. Thế mà anh vẫn làm được tấm bưu thiếp của lời nhắn lớn gấp đôi. Làm thế nào? Ổ khóa là ổ khóa có hai số 3233 và 17.
@@ -104,7 +104,7 @@ Ba câu đầu chỉ cần một cây bút chì. Đến hai câu cuối thì b�
 2. Là 01. Hãy nhìn đồng hồ 100 giờ. Số $3^{10}=59\,049$ đứng ở 49, và $49^2=2401$ đứng ở 1. Vậy $3^{20}$ đã về nhà, và $3^{100}$ là năm lần về nhà.
 3. Có 24 chữ số 0. Mỗi chữ số 0 cần một số 2 và một số 5 trong công thức. Từ 1 đến 100 có 20 bội của 5, trong đó bốn số 25, 50, 75 và 100 góp thêm một số 5 nữa. Số 2 thì thừa đủ, vì có tới 50 số chẵn.
 4. Các cửa 1, 4, 9, 16, 25, 36, 49, 64, 81 và 100. Cửa số $n$ bị xoay mỗi ước của $n$ một lần. Các ước đi thành cặp, $d$ đi với $n/d$, nên có một số chẵn các ước, trừ khi có một ước bắt cặp với chính mình. Điều đó chỉ xảy ra với các số chính phương.
-5. Đặt $M=1\cdot2\cdot3\cdots101$. Các số $M+2$, $M+3$, ..., $M+101$ gồm một trăm số. Số đầu chia hết cho 2, số tiếp theo chia hết cho 3, số cuối chia hết cho 101, và số nào cũng lớn hơn ước ấy. Cũng có những ví dụ nhỏ hơn.
+5. Số nguyên tố ấy không chia hết cho 3, nên trên đồng hồ 3 giờ số ấy đứng ở 1 hoặc 2, mà hai bình phương 1 và 4 đều đứng ở 1. Số ấy là số lẻ, nên trên đồng hồ 8 giờ đứng ở 1, 3, 5 hoặc 7, mà các bình phương 1, 9, 25 và 49 đều đứng ở 1. Bớt đi 1 thì cả hai đồng hồ chỉ số 0. Vậy kết quả chia hết cho 3 và cho 8. Hai số này không có ước chung nào ngoài 1, nên kết quả chia hết cho 24.
 6. Trên đồng hồ 5 giờ, $n^5$ đứng cùng chỗ với $n$ (thí nghiệm 2). Trên đồng hồ 2 giờ cũng vậy, vì 0 vẫn là 0 và 1 vẫn là 1. Trên đồng hồ 3 giờ, $n^3$ đứng cùng chỗ với $n$, nên $n^5=n^3\cdot n^2$ đứng cùng chỗ với $n\cdot n^2=n^3$, tức là lại cùng chỗ với $n$. Vậy $n^5-n$ chia hết cho 2, cho 3 và cho 5. Đó là ba số nguyên tố khác nhau, nên $n^5-n$ chia hết cho 30.
 7. Dòng phấn là 40, 45, 36, bớt đi 60. Số 40 chia cho 3 dư 1, chia hết cho 4 và cho 5, hai số kia cũng tương tự. $2\cdot40+3\cdot45+4\cdot36=359$, bớt năm lần 60 thì còn 59. Có một cách nghĩ nhanh hơn: thêm một người nữa thì cả ba kiểu xếp hàng đều vừa đủ. Vậy đội có $60-1$ người.
 8. Anh đóng khóa cho lời nhắn 2, việc này không cần chìa. Số $2^{17}=131\,072$ cho tấm bưu thiếp 1752. Rồi anh nhân hai số trên hai tấm bưu thiếp: $2790\cdot1752=4\,888\,080$ đứng ở 3017. Mười bảy vòng quay với số 2 cùng mười bảy vòng quay với lời nhắn cũng bằng mười bảy vòng quay với hai lần lời nhắn. Vua mở tấm 3017 và đọc được 130. Cuốn sổ nhỏ không có câu 130, chắc vua sẽ lấy làm lạ.
@@ -145,7 +145,7 @@ Buổi tối, bà trưởng bưu điện đi dép lê xuống nhà và mở cu�
 
 Rồi cô dừng bút giữa chừng. Không có số nguyên tố cuối cùng, vậy việc này cứ thế kéo dài không hết. Số nguyên tố nào cũng có một số thứ tự, và từ 1 trở đi số thứ tự nào cũng có một số nguyên tố. Không bên nào có ai bị thừa ra. Thế thì các số nguyên tố cũng nhiều bằng các số thứ tự 1, 2, 3, ... hay sao?
 
-Oliver không chịu. Trong một trăm số đầu tiên chỉ có 25 số nguyên tố, còn đi xa nữa thì gặp cả trăm số liền nhau không có số nguyên tố nào. Một phần thì phải nhỏ hơn cả cái, cậu nói, ai ăn bánh ngọt mà chẳng biết.
+Oliver không chịu. Trong một trăm số đầu tiên chỉ có 25 số nguyên tố, còn đi xa nữa thì gặp cả trăm số liền nhau không có số nguyên tố nào (truyện 9.2). Một phần thì phải nhỏ hơn cả cái, cậu nói, ai ăn bánh ngọt mà chẳng biết.
 
 Giáo sư Abel đặt lên quầy một tấm bưu thiếp, không hề viết bằng mật mã. Thiếp gửi từ một khách sạn, do người gác đêm viết. Khách sạn đã kín chỗ, ông viết, và xin mời mọi người cứ đến, ai cũng sẽ có phòng.
 

@@ -24,9 +24,9 @@ Oliver bảo tất nhiên phải là sáu, vì đồng hồ có bảy giờ mà 
 | 5 | 1 | 5 | 4 | 6 | 2 | 3 | **1** |
 | 6 | 1 | 6 | 1 | 6 | 1 | 6 | **1** |
 
-Có hàng về sớm hơn, sau một, hai hay ba vòng quay, rồi đi lại đúng lối cũ. Nhưng sau sáu vòng thì hàng nào cũng đã ở nhà. Trong bảng chỉ thiếu số 0. Tay quay đặt ở 0 thì vừa quay một vòng, kim đã rơi vào 0 và ở đó mãi mãi.
+Có dòng về sớm hơn, sau một, hai hay ba vòng quay, rồi đi lại đúng lối cũ. Nhưng sau sáu vòng thì dòng nào cũng đã ở nhà. Trong bảng chỉ thiếu số 0. Tay quay đặt ở 0 thì vừa quay một vòng, kim đã rơi vào 0 và ở đó mãi mãi.
 
-Trong sáu hàng ấy, chim kêu mười lăm lần. Bà trưởng bưu điện là người giữ lệ. Bà đang uống đến chén thứ mười lăm thì Alice, để cho bà nghỉ một lát, lắp vào đồng hồ một mặt số khác.
+Trong sáu dòng ấy, chim kêu mười lăm lần. Bà trưởng bưu điện là người giữ lệ. Bà đang uống đến chén thứ mười lăm thì Alice, để cho bà nghỉ một lát, lắp vào đồng hồ một mặt số khác.
 
 ## Con chim không ra
 
@@ -55,7 +55,7 @@ Kim đi từ 1 sang 2, sang 4, sang 8, sang 6 rồi về 2. Từ đó kim chỉ 
 
 ![Hình 2. Mười giờ, tay quay đặt ở số 2. Kim rời số 1 rồi rơi vào một vòng không có số 1.](figs/02-vi.svg)
 
-Vậy quy tắc "số vòng quay kém số giờ 1 đơn vị" của Oliver không đúng cho mọi đồng hồ. Số bảy có gì mà số mười không có? Bảy là số nguyên tố. Đó là một dấu vết, chưa phải là lý do. Sáu hàng của một cái bảng chẳng nói gì về chiếc đồng hồ 61 giờ, và không ai muốn quay chiếc ấy sáu mươi vòng cho từng số một.
+Vậy quy tắc "số vòng quay kém số giờ 1 đơn vị" của Oliver không đúng cho mọi đồng hồ. Số bảy có gì mà số mười không có? Bảy là số nguyên tố. Đó là một dấu vết, chưa phải là lý do. Sáu dòng của một cái bảng chẳng nói gì về chiếc đồng hồ 61 giờ, và không ai muốn quay chiếc ấy sáu mươi vòng cho từng số một.
 
 ## Sáu lá thư đổi chỗ
 
