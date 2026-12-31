@@ -79,7 +79,7 @@ Trên cao, cầu thang có một chiếu nghỉ với cái sàn $8$ nhân $8$ ô
 
 Ông cũng đã quyết định cột đèn đứng ở đâu. Đến tối ông quyết định lại, và đó là một ô khác.
 
-Số viên vừa đủ không có nghĩa là xếp được. Oliver thử với cột đèn đứng ở một chỗ. Cuối cùng còn ba ô chưa lát, mỗi ô ở một góc sàn, còn cậu thì cầm một viên gạch không biết đặt vào đâu. Vừa lúc đó ông giữ đèn bước vào, và ông đã đổi ý.
+Số viên vừa đủ không có nghĩa là xếp được. Oliver thử với cột đèn đứng ở một chỗ. Cuối cùng còn ba ô chưa lát, mỗi ô ở một góc sàn, còn cậu thì cầm một viên gạch không biết đặt vào đâu. Vừa lúc đó ông giữ đèn đi ngang qua, và ông đã đổi ý.
 
 ![Hình 5. Chiếu nghỉ, cột đèn, và một viên gạch chữ L. Cột đèn có thể đứng ở ô bất kỳ trong 64 ô.](figs/05-vi.svg)
 

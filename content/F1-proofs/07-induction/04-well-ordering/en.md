@@ -166,7 +166,7 @@ Oliver put the magnifying glass back in its drawer. There, under the stamps, he 
 
 ## History notes
 
-**A sum of two squares.** In 1659 Pierre de Fermat, a lawyer in Toulouse, sent an account of his discoveries about numbers to Christiaan Huygens. In it he described a method that he called infinite descent. If something were possible, he makes from it the same thing with smaller whole numbers, then with smaller ones again, and this cannot go on for ever. With it he could also show, he said, that certain primes are always the sum of two square numbers. He did not write how the smaller numbers are found. Leonhard Euler had to work this out later. The two floors on the landing go down in the same way.
+**A sum of two squares.** In 1659 Pierre de Fermat, a lawyer in Toulouse, sent an account of his discoveries about numbers to Christiaan Huygens. In it he described a method that he called infinite descent. If something were possible, he makes from it the same thing with smaller whole numbers, then with smaller ones again, and this cannot go on for ever. With it he could also show, he said, that certain primes are always the sum of two square numbers. He did not write how the smaller numbers are found. Leonhard Euler had to work this out later. The keeper's two floors go down in the same way.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Pierre de Fermat", MacTutor History of Mathematics Archive.*
 

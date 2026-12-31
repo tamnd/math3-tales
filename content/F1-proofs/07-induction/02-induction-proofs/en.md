@@ -82,7 +82,7 @@ High up in the staircase there is a landing with a floor of $8$ by $8$ squares. 
 
 He had also decided where the lamp should stand. In the evening he decided it again, and it was another square.
 
-That the number fits does not mean that the tiles fit. Oliver tried it with the lamp in one place. In the end three squares were left, each in a different corner of the floor, and he held a tile for which there was no room. After that the keeper came in and had changed his mind.
+That the number fits does not mean that the tiles fit. Oliver tried it with the lamp in one place. In the end three squares were left, each in a different corner of the floor, and he held a tile for which there was no room. After that the keeper came by and had changed his mind.
 
 ![Figure 5. The landing, the post, and one L-tile. The post may stand on any of the 64 squares.](figs/05-en.svg)
 

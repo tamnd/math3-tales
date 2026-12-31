@@ -160,7 +160,7 @@ Oliver cất kính lúp vào ngăn kéo. Ở đó, dưới đống tem, cậu t�
 
 ## Ghi chú lịch sử
 
-**Tổng của hai số chính phương.** Năm 1659, Pierre de Fermat, một luật sư ở Toulouse, gửi cho Christiaan Huygens một bản kể về những điều ông đã tìm ra về các số. Trong đó ông mô tả một phương pháp mà ông gọi là xuống thang vô hạn. Nếu một điều nào đó xảy ra được thì từ đó ông làm ra cũng điều ấy với những số tự nhiên nhỏ hơn, rồi nhỏ hơn nữa, mà như vậy thì không thể kéo dài mãi. Ông nói rằng nhờ đó ông còn chứng tỏ được một số loại số nguyên tố lúc nào cũng là tổng của hai số chính phương. Ông không viết những số nhỏ hơn ấy tìm ra bằng cách nào. Về sau Leonhard Euler phải tự làm phần này. Hai cái sàn trên chiếu nghỉ cũng đi xuống theo lối ấy.
+**Tổng của hai số chính phương.** Năm 1659, Pierre de Fermat, một luật sư ở Toulouse, gửi cho Christiaan Huygens một bản kể về những điều ông đã tìm ra về các số. Trong đó ông mô tả một phương pháp mà ông gọi là xuống thang vô hạn. Nếu một điều nào đó xảy ra được thì từ đó ông làm ra cũng điều ấy với những số tự nhiên nhỏ hơn, rồi nhỏ hơn nữa, mà như vậy thì không thể kéo dài mãi. Ông nói rằng nhờ đó ông còn chứng tỏ được một số loại số nguyên tố lúc nào cũng là tổng của hai số chính phương. Ông không viết những số nhỏ hơn ấy tìm ra bằng cách nào. Về sau Leonhard Euler phải tự làm phần này. Hai cái sàn của ông giữ đèn cũng đi xuống theo lối ấy.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Pierre de Fermat", MacTutor History of Mathematics Archive.*
 

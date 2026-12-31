@@ -5,7 +5,7 @@ quote: "Whoever lit lamp nought washes up. Whoever did not light it also washes 
 by: "Kitchen rules in the lamp house"
 ---
 
-On the last evening the keeper of the lamps had nothing to do. That had not happened to him for forty years, and he bore it badly. He counted his matches. He polished the match box.
+On the last evening the keeper of the lamps had nothing to do. That had not happened to him for thirty years, and he bore it badly. He counted his matches. He polished the match box.
 
 So Alice cleared the kitchen table, Oliver fetched saucers and coins, and Euclid lay down in the middle, where he was in the way of all three experiments. You can do them too. You need five coins of different sizes, three saucers, some paper with squares and a pencil.
 
@@ -117,7 +117,7 @@ It was late, and nobody wanted to be the first to go. Alice wrote the seven tale
 ::: {.verse}
 **The Keeper's Good Night**
 
-| For forty years I climbed the stair
+| For thirty years I climbed the stair
 |     And lit them, one by one,
 | And always there were more up there
 |     When all my work was done.

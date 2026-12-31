@@ -12,7 +12,7 @@ TEXT = {
                a='The base case', a1='Lamp 0 burns.', b='The inductive step', b1='If one burns, so does the next.', c='The whole numbers', c1='Each is reached from 0.', d='Every lamp burns.', d1='The sentence is true for all n.',
                t1='Oliver sits on step 40 with his book, lamp 41 is dark', t2='The drawing of a lamp whose arm lights the lamp on the next step', t3='Three rows of lamps for three evenings', t4='Bars that show the step of the doubling proof',
                t5='Lamps 0 to 6 for the claim that 2 to the n is more than 2n', t6='Two staircases, and only the first one is lit', t7='Three boxes that carry the result'),
-    'vi': dict(book='40 đèn đang cháy', dark='41: vẫn tối', this='bậc này', next='bậc kế', if_='Nếu ngọn này cháy', then='thì nó thắp ngọn kế.', arm='cánh tay đồng', wick='bấc',
+    'vi': dict(book='40 đèn đang cháy', dark='41: vẫn tối', this='bậc này', next='bậc kế', if_='Nếu ngọn này cháy', then='thì ngọn kế được thắp.', arm='cánh tay đồng', wick='bấc',
                e3='tối ăn xúp mò: chưa ai thắp đèn số 0', e4='tối có mèo: Euclid nằm trên cánh tay của đèn số 9', e5='tối kế đó: có đủ cả hai điều', more='cứ thế mãi',
                use='điều được dùng, nếu đèn số k cháy', need='điều phải có cho đèn số k + 1', k1='k + 1', dbl='gấp đôi', two='k + 2', rest='thêm k nữa',
                n='n', have='số kẹo', prom='2n', lit='thắp bằng tay', first='cầu thang thứ nhất', second='cầu thang thứ hai', never='không cánh tay nào sang đây',

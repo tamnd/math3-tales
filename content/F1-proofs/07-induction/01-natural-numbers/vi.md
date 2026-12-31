@@ -40,7 +40,7 @@ Ngọn đèn nào cũng có một cánh tay nhỏ bằng đồng, đầu gắn m
 
 ![Hình 2. Bản vẽ trong bếp ông giữ đèn. Trên đó không ghi số bậc nào, chỉ có "bậc này" và "bậc kế".](figs/02-vi.svg)
 
-Trong bếp nhà ông có treo bản vẽ mà người ta theo đó làm ra tất cả các ngọn đèn. Alice đứng xem rất lâu. Bản vẽ cho thấy một ngọn đèn, ngọn đèn kế sau đó, và cách cánh tay hoạt động. Không thấy ghi đó là ngọn thứ mấy. Vậy điều gì đọc được từ bản vẽ thì đúng cho từng ngọn đèn một, kể cả những ngọn sẽ chẳng bao giờ có ai đến thăm: *nếu ngọn này cháy thì nó thắp ngọn kế.*
+Trong bếp nhà ông có treo bản vẽ mà người ta theo đó làm ra tất cả các ngọn đèn. Alice đứng xem rất lâu. Bản vẽ cho thấy một ngọn đèn, ngọn đèn kế sau đó, và cách cánh tay hoạt động. Không thấy ghi đó là ngọn thứ mấy. Vậy điều gì đọc được từ bản vẽ thì đúng cho từng ngọn đèn một, kể cả những ngọn sẽ chẳng bao giờ có ai đến thăm: *nếu ngọn này cháy thì ngọn kế được thắp.*
 
 Chứng minh một điều cho mọi số tự nhiên theo lối ấy, từ mỗi số sang số kế, gọi là **quy nạp**. Đoạn đi từ một số sang số kế là **bước quy nạp**. Oliver thích chữ "bước", và cậu tưởng thế là đủ.
 
@@ -61,7 +61,7 @@ Tối hôm sau nữa, Oliver bảo ông giữ đèn cứ đi ngủ. Ngọn nào 
 
 Trời tối hẳn. Họ lần theo mùi thơm mà tìm ra nồi xúp, còn Oliver thì phết bơ lên tay áo. Các cánh tay đồng vẫn tốt, tốt từng cái một. Vậy sai ở đâu?
 
-"Nếu ngọn này cháy thì nó thắp ngọn kế." Câu ấy mở đầu bằng chữ *nếu*. Với một ngọn đèn không cháy, câu ấy chẳng hứa gì. Tối hôm đó không ngọn nào cháy, nên không cánh tay nào phải cử động, và cánh tay nào cũng đã giữ lời. Phải có ai đó thắp đèn số $0$.
+"Nếu ngọn này cháy thì ngọn kế được thắp." Câu ấy mở đầu bằng chữ *nếu*. Với một ngọn đèn không cháy, câu ấy chẳng hứa gì. Tối hôm đó không ngọn nào cháy, nên không cánh tay nào phải cử động, và cánh tay nào cũng đã giữ lời. Phải có ai đó thắp đèn số $0$.
 
 Qua một ngày, Oliver tự tay thắp đèn số $0$. Lần này các đèn từ số $0$ đến số $9$ cháy, còn phía trên thì tối om. Ở bậc $9$ là con mèo Euclid, nằm khoanh trên cánh tay đồng ấm áp. Đã có mèo nằm lên thì cánh tay nào cúi nổi.
 
@@ -98,7 +98,7 @@ $$2^{k+1}=2\cdot2^k\ \ge\ 2(k+1)=(k+2)+k\ \ge\ k+2.$$
 
 Đèn số $0$ cháy, và cánh tay hoạt động với mọi $k$, nên câu nói đúng với mọi số tự nhiên.
 
-Đến đây Alice thấy ngờ ngợ. *Chẳng phải ta vừa dùng chính điều đang muốn chứng minh hay sao?* Điều ta muốn là cho mọi ngày. Điều ta dùng chỉ cho một ngày $k$, và đứng sau chữ "nếu". Chưa ai nói rằng đèn số $k$ cháy. Ta chỉ nói chuyện gì xảy ra với ngọn bên cạnh trong trường hợp nó cháy. Phần "nếu" này gọi là **giả thiết quy nạp**, còn việc xem ngọn đèn đầu tiên gọi là **bước cơ sở**.
+Đến đây Alice thấy ngờ ngợ. *Chẳng phải ta vừa dùng chính điều đang muốn chứng minh hay sao?* Điều ta muốn là cho mọi ngày. Điều ta dùng chỉ cho một ngày $k$, và đứng sau chữ "nếu". Chưa ai nói rằng đèn số $k$ cháy. Ta chỉ nói chuyện gì xảy ra với ngọn bên cạnh trong trường hợp ngọn ấy cháy. Phần "nếu" này gọi là **giả thiết quy nạp**, còn việc xem ngọn đèn đầu tiên gọi là **bước cơ sở**.
 
 ## Ánh sáng bắt đầu từ đâu
 
@@ -179,7 +179,7 @@ $P(n)$ đọc là "P của $n$", tức là câu nói treo ở bậc $n$. Chữ $
 
 ## Ghi chú lịch sử
 
-**Một cái tên nhắc qua.** Cách chứng minh này có trước cái tên của nó. Năm 1838, Augustus De Morgan viết mục "Induction (Mathematics)" cho bộ bách khoa *Penny Cyclopaedia*. Trong bài ấy ông đề nghị gọi là "quy nạp liên tiếp". Ông cũng dùng cụm từ "quy nạp toán học", nhưng chỉ nhắc qua, và chính cái tên thứ hai này còn lại đến nay. Ở Đức, người ta quen gọi là "quy nạp đầy đủ", từ khi Richard Dedekind dùng tên ấy trong một bài báo năm 1887. Tên nào cũng chứa một từ vốn chỉ việc Oliver đã làm với cuốn sổ, là đoán ra quy tắc từ nhiều trường hợp. Cách chứng minh bằng ngọn đèn đầu và cánh tay là một việc khác.
+**Một cái tên nhắc qua.** Cách chứng minh này ra đời trước khi có tên. Năm 1838, Augustus De Morgan viết mục "Induction (Mathematics)" cho bộ bách khoa *Penny Cyclopaedia*. Trong bài ấy ông đề nghị gọi là "quy nạp liên tiếp". Ông cũng dùng cụm từ "quy nạp toán học", nhưng chỉ nhắc qua, và chính cái tên thứ hai này còn lại đến nay. Ở Đức, người ta quen gọi là "quy nạp đầy đủ", từ khi Richard Dedekind dùng tên ấy trong một bài báo năm 1887. Tên nào cũng chứa một từ vốn chỉ việc Oliver đã làm với cuốn sổ, là đoán ra quy tắc từ nhiều trường hợp. Cách chứng minh bằng ngọn đèn đầu và cánh tay là một việc khác.
 
 *Nguồn: Jeff Miller và các cộng tác viên, "Earliest Known Uses of Some of the Words of Mathematics (M)", MacTutor History of Mathematics Archive.*
 

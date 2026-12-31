@@ -1,11 +1,11 @@
 ---
 title: Một buổi tối ở nhà đèn
 form: 2
-quote: "Ai thắp đèn số không thì rửa bát. Ai không thắp thì cũng rửa bát."
+quote: "Ai thắp đèn số 0 thì rửa bát. Ai không thắp thì cũng rửa bát."
 by: "Nội quy nhà bếp của nhà đèn"
 ---
 
-Buổi tối cuối cùng, ông giữ đèn không có việc gì để làm. Bốn mươi năm nay ông chưa gặp cảnh ấy bao giờ, và ông thấy khổ sở lắm. Ông đếm que diêm. Rồi ông ngồi lau vỏ bao diêm.
+Buổi tối cuối cùng, ông giữ đèn không có việc gì để làm. Ba mươi năm nay ông chưa gặp cảnh ấy bao giờ, và ông thấy khổ sở lắm. Ông đếm que diêm. Rồi ông ngồi lau vỏ bao diêm.
 
 Thế là Alice dọn bàn bếp, Oliver đi lấy đĩa và đồng xu, còn Euclid nằm xuống chính giữa bàn, đúng chỗ vướng cho cả ba thí nghiệm. Bạn cũng làm được đấy. Bạn cần năm đồng xu to nhỏ khác nhau, ba cái đĩa, ít giấy kẻ ô và một cây bút chì.
 
@@ -117,7 +117,7 @@ Oliver đặt cái cúc áo lên mười một ô khác nhau, và lần nào cũ
 ::: {.verse}
 **Ông giữ đèn chúc ngủ ngon**
 
-| Bốn mươi năm bước lên cao,
+| Ba mươi năm bước lên cao,
 |     Thắp xong ngọn trước, ngọn sau còn chờ.
 | Một que diêm nhỏ, ai ngờ,
 |     Tay đồng chuyền lửa đến giờ chưa thôi.
