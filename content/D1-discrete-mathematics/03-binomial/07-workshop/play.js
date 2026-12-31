@@ -23,7 +23,7 @@ Tales.start('cat-votes', (box, lang) => {
       kids.push(el('polyline', { points: lead.map((v, i) => `${X(i).toFixed(1)},${Y(v).toFixed(1)}`).join(' '), fill: 'none', stroke: BLUE, 'stroke-width': 3, 'stroke-linejoin': 'round' }));
       if (t > 0) kids.push(el('circle', { cx: X(t), cy: Y(lead[t]), r: 9, fill: 'none', stroke: ORANGE, 'stroke-width': 3 }));
       s += t < 0 ? (vi ? 'Lần đọc vừa rồi, bên thuận dẫn trước suốt. ' : 'In the last reading yes was ahead after every slip. ')
-        : (vi ? `Lần đọc vừa rồi, sau lá phiếu thứ ${t} bên thuận không còn dẫn trước. ` : `In the last reading yes was not ahead after slip ${t}. `);
+        : (vi ? `Lần đọc vừa rồi, sau lá phiếu thứ ${t} bên thuận không dẫn trước. ` : `In the last reading yes was not ahead after slip ${t}. `);
       s += vi ? `Tính chung: dẫn trước suốt ${good} trên ${readings} lần đọc.` : `All together: always ahead in ${good} of ${readings} readings.`;
     } else s += vi ? 'Đoán trước, rồi hãy đọc phiếu.' : 'Guess first, and then read the bucket.';
     svg.replaceChildren(...kids); say.textContent = s;
