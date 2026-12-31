@@ -84,7 +84,6 @@ def biscuits(t, num):
     s.text(364, 311, t['still'], at='start')
     for n, c in enumerate((27, 18, 12, 8)):
         s.text(83 + n * 62, 372, num(c), bold=True)
-        s.text(83 + n * 62, 389, '', size=14)
     for i, (key, colour, o) in enumerate((('king', ORANGE, .85), ('stay', BLUE, .35))):
         s.rect(400, 62 + i * 28, 16, 16, colour, r=3, opacity=o)
         s.text(426, 76 + i * 28, t[key], at='start')
@@ -157,14 +156,13 @@ def cups(t, num):
 
 
 def second(t, num):
-    s = Sheet(700, 210)
+    s = Sheet(700, 172)
     for i in range(3):
         strip(s, 30 + i * 226, 30, [j == i or j == 3 for j in range(4)])
         s.rect(30 + i * 226 + 132, 30, 44, 44, 'none', INK, 3.5)
         s.text(30 + i * 226 + 88, 100, '4 / 81')
     s.line(30, 128, 162, 128, GREY, 1.5)
     s.text(30, 154, t['three'], at='start')
-    s.line(162, 128, 206, 128, ORANGE, 4)
     s.line(162, 128, 206, 128, ORANGE, 4)
     s.text(300, 154, t['sure'], at='start')
     s.arrow(296, 148, 214, 132, ORANGE, 1.5, head=8)
