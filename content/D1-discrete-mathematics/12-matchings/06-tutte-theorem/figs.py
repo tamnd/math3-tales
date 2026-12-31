@@ -22,14 +22,14 @@ TEXT = {
         coaches=['xe đỏ', 'xe xanh', 'xe vàng'], clerk='bác thư ký', shore='ở trên bờ', five='5, số lẻ', small=['vòng 3 người', 'vòng 5 người', 'một người có 3 bạn', 'vòng 6 người'],
         group='nhóm lẻ', inside='7 đường bên trong', ends='tất cả 15 đầu đường', walkers='đang đi dạo', one='một đường: cạnh cầu', three='không cạnh cầu: ít nhất ba', new='vừa được giới thiệu',
         road=[('Bảy chiếc thuyền', 'và hai người trên bờ'), ('Một người đi dạo', 'ba nhóm năm người'), ('Vật cản duy nhất', 'Tutte, tạm tin'),
-              ('Một số lẻ', 'đường đi ra'), ('Mười nhạc công', 'không cầu, năm thuyền'), ('Một cái bắt tay', 'chiếc thuyền thứ tám')],
+              ('Số đường đi ra', 'luôn là số lẻ'), ('Mười nhạc công', 'không cạnh cầu, năm thuyền'), ('Một cái bắt tay', 'chiếc thuyền thứ tám')],
         titles=['Bác thư ký ở giữa, xung quanh là ba nhóm năm chấm. Mỗi chấm có ba đường, và bảy đường được vẽ đậm',
                 'Vẫn hình ấy, bác thư ký là chấm trắng. Mỗi nhóm năm người nằm trong một khung',
                 'Bốn hình nhỏ: vòng ba, vòng năm, hình sao ba cánh và vòng sáu. Các nhóm lẻ nằm trong khung',
                 'Một nhóm năm người có một đường đi ra, và khung của một nhóm có ba đường đi ra',
                 'Năm chấm vòng ngoài, năm chấm vòng trong. Năm đường đậm nối mỗi chấm ngoài với một chấm trong',
                 'Hình đầu tiên thêm một đường đậm mới giữa xe xanh và xe vàng',
-                'Sáu bước: bảy chiếc thuyền, một người đi dạo, vật cản duy nhất, một số lẻ, mười nhạc công, một cái bắt tay']),
+                'Sáu bước: bảy chiếc thuyền, một người đi dạo, vật cản duy nhất, số đường đi ra, mười nhạc công, một cái bắt tay']),
 }
 RED, YELLOW, THIN = '#b5473c', '#c79a2b', '#a9a9a9'
 COLOUR = [RED, BLUE, YELLOW]
