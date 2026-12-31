@@ -7,7 +7,7 @@ by: "Oliver, wet to the skin"
 
 Oliver stood on the high snow field and held up the largest umbrella in the house, and under it was nothing but snow. He was protecting the formula. Since 17.2 he had known what becomes of 1,000 tonnes when a tenth of it goes per day, and it had taken him long enough. Now it was raining, and rain did not occur in his formula.
 
-Professor Abel always marks off exactly 1,000 tonnes with poles, because he likes to begin with a round number. The field lies in the shade like the hollow of 17.2. The rain that falls on it freezes in the snow and stays there as part of the heap. On day 0 there was only a drizzle, but it rained harder from day to day: on day $t$ it brought $t$ tonnes per day.
+Professor Abel always marks off exactly 1,000 tonnes with poles, because he likes to begin with a round number. The field lies in the shade like the hollow of 17.2. The rain that falls on it freezes in the snow and stays there as part of the heap. At the start of day 0 not a drop was falling yet, but then it rained harder from day to day: on day $t$ it brought $t$ tonnes per day.
 
 The wind turned the umbrella inside out after four minutes. So the rain had to go into the calculation after all.
 
@@ -26,11 +26,11 @@ At first it nearly fits. But by day 30 her sum has become almost twice as large 
 
 ![Figure 1. The field in the growing rain, and dashed Alice's sum. She forgot that the rain melts too, once it lies there.](figs/01-en.svg)
 
-The melting asks for all the snow, old and new, and the rain asks only for the day. So the rule has two parts:
+How much melts depends on all the snow, old and new. How much rain falls depends only on the day. So the rule has two parts:
 
 $$y'=-\frac{y}{10}+t.$$
 
-Could one sort it on the door of 17.3? If one divides by $y$, the rain on the other side becomes $\frac ty$, and there is the snow again. A sum cannot be sorted like a product. A rule in which $y$ and $y'$ stand only like this, each at most with a factor that depends on the day, is called **linear**.
+Could one sort it on the door of 17.3? If one divides by $y$, the rain on the other side becomes $\frac ty$, and there is the snow again. A sum cannot be sorted like a product. But the rule has another good property. In it $y$ and $y'$ stand alone, or times a factor that depends only on the day, like $\frac1{10}y$ or $t\,y$. Such a rule is called **linear**. The snowball $y'=y^2$ of 17.3 is not linear, because of the square.
 
 ## The glass once more
 
@@ -40,21 +40,21 @@ $$(yw)'=y'w+\frac{yw}{10}=w\left(y'+\frac{y}{10}\right)=w\,t.$$
 
 The melting has gone. Only rain times glass is left, and in this there is no $y$ any more. The product does not stay the same now, but we know its slope for each day, and from the slope Chapter 11 gives the product back. The factor $w$ is called an **integrating factor**, because after multiplying by it one can add up.
 
-There is a sense in this multiplying. A tonne that falls on day 10 counts 2.72 on the scale of the glass, and a tonne of the first snow counts 1. For a tonne of the first snow has already melted down to $\frac1{2.72}$ by day 10. The glass makes tonnes of different days comparable, and what is comparable may be added.
+Why does this multiplying make sense? By day 10 a tonne of the first snow has melted down to $\frac1{2.72}$ of a tonne. A tonne of rain that falls on day 10 is still whole, so it is worth as much as 2.72 tonnes of the first snow. The glass counts in just this way. It stands at 1 on day 0 and at 2.72 on day 10. So it turns tonnes of different days into tonnes of the first snow, and these we may add.
 
 ![Figure 2. What a tonne of rain counts on the scale of the glass, depending on the day on which it falls.](figs/02-en.svg)
 
-Now we add up the slope $t\,e^{t/10}$. By parts (Chapter 11) one finds a function with this slope, and it is $(10t-100)e^{t/10}$. The test is quick: its slope is $10e^{t/10}+(t-10)e^{t/10}$. So the product is this function plus a fixed number. At the start it was $1000\cdot1$, and the function was $-100$, so the number is 1,100. We divide by the glass:
+Now we add up the slope $t\,e^{t/10}$. By parts (Chapter 11) one gets $10t\,e^{t/10}-\int10\,e^{t/10}\,dt$, and this is $(10t-100)e^{t/10}$. The test is quick: its slope is $10e^{t/10}+(t-10)e^{t/10}=t\,e^{t/10}$. So the product is this function plus a fixed number. At the start it was $1000\cdot1$, and the function was $-100$, so the number is 1,100. We divide by the glass:
 
 $$y=10t-100+1100\,e^{-t/10}.$$
 
 On day 30 this is $200+54.8$, about 255 tonnes, as on the field. And as in 17.2 we did not ask which solution $y$ was. So there is no other one with this start.
 
-When is there least snow? When it melts just as fast as it rains, so when $\frac{y}{10}=t$. That is on day 24, with 240 tonnes. After that the field grows, in the middle of the thaw.
+When is there least snow? When it melts just as fast as it rains, so when $y=10t$. We put in our $y$, and $10t$ drops out on both sides: $1100\,e^{-t/10}=100$, so $t=10\ln11\approx24$. That is on day 24, with 240 tonnes. After that the field grows, in the middle of the thaw.
 
 ## The bare field next door
 
-Next to the poles lay a field of the same size that the wind had swept bare. The same rain fell on it. It started with 0 tonnes, and in place of 1,100 the number 100 comes out.
+Next to the poles lay a field of the same size that the wind had swept bare. The same rain fell on it. It started with 0 tonnes. So the product was $0\cdot1$ at the start and the function again $-100$, and in place of 1,100 the number is 100.
 
 | Day | Started with 1,000 | Started with 0 | Difference |
 |---:|---:|---:|---:|
@@ -70,7 +70,7 @@ The last column is an old acquaintance. It is $1000e^{-t/10}$, the snow without 
 
 $$\text{all solutions}=\underbrace{10t-100}_{\text{one with rain}}+\underbrace{C\,e^{-t/10}}_{\text{all without rain}}.$$
 
-The line $10t-100$ is itself a solution. As a heap of snow it makes no sense before day 10, because it is below zero there, but as a member of the family it does its work. The piece $Ce^{-t/10}$ holds everything that the start has to say, and it dies away. Lummane, who had been standing under the broken umbrella for a while, looked from one field to the other. In 40 days, they said, nobody would be able to tell from the snow which one had been bare.
+The line $10t-100$ is itself a solution. As a heap of snow it makes no sense before day 10, because it is below zero there, but as a member of the family it does its work. Only the piece $Ce^{-t/10}$ depends on the start, and it dies away. Lummane, who had been standing under the broken umbrella for a while, looked from one field to the other. On day 40, they said, one would still have to weigh them, 320 tonnes against 302. But if it went on raining like this until day 80, the difference would be a third of a tonne, and nobody could tell which one had been bare.
 
 ::: {.verse}
 **Two Fields**
@@ -82,8 +82,8 @@ The line $10t-100$ is itself a solution. As a heap of snow it makes no sense bef
 |
 | The white one lost, the bare one won,
 |     The gap grew thin and low.
-| Go out when forty days are done:
-|     Which one was bare? Who'd know?
+| Come back when eighty days are done
+|     And guess. You will not know.
 :::
 
 ## The corks forget nothing
@@ -95,7 +95,7 @@ Does every linear rule forget its start? In 17.1 it was the other way round. The
 | Snow: $y'+\frac1{10}y=t$ | $+\frac1{10}$ | shrinks like $e^{-t/10}$ |
 | Basin: $y'-y=-x$ | $-1$ | grows like $e^{x}$ |
 
-The rain or the stones on the right side do not matter for this question, for they drop out of the difference. If the factor before $y$ is a positive number, two neighbours come closer, and the start is forgotten. If it is a negative one, they move apart, and the start becomes the main thing.
+The rain or the stones on the right side do not matter for this question, for they drop out of the difference. If the factor before $y$ is a positive number, two neighbours come closer, and the start is forgotten. If it is a negative one, they move apart, and a small difference at the start becomes a large one.
 
 ![Figure 4. On the left all solutions of the snow field run together. On the right those of the basin run apart.](figs/04-en.svg)
 
@@ -107,7 +107,7 @@ In a hospital the first case is wanted. A drip gives a patient 20 milligrams of 
 
 ![Figure 6. Two ways from one rule. The factor gives each start its one solution, and the difference of two solutions tells what becomes of the start.](figs/06-en.svg)
 
-On day 40 the professor pulled his poles out of the snow. The longest one was missing. It had slid down to the lake, and there it floated upright, with a good piece sticking out of the water. But it did not stand still. It went down, came up, went past the middle and came down again. All rules until now had one number at the start, and all of them ran to a level or away from it. What kind of rule makes a thing come back?
+On day 40 the professor pulled his poles out of the snow. The longest one was missing. It had slid down to the lake, and there it floated upright, with a good piece sticking out of the water. But it did not stand still. It went down, came up, went past the middle and came down again. Until now one number at the start was enough to fix a solution, and no solution ever swung to and fro. What kind of rule makes a thing come back?
 
 ## The mathematical secret
 
@@ -116,7 +116,7 @@ On day 40 the professor pulled his poles out of the snow. The longest one was mi
 > **Theorem.** Let $x_0$ be in $I$ and $P(x)=\int_{x_0}^xp(s)\,ds$. For each $y_0$ there is exactly one solution with $y(x_0)=y_0$. It exists on the whole interval $I$, and
 > $$y(x)=e^{-P(x)}\left(y_0+\int_{x_0}^xe^{P(s)}q(s)\,ds\right).$$
 >
-> **Structure.** All solutions are one of them plus $Ce^{-P(x)}$ with any constant $C$.
+> **Structure.** All solutions are one of them plus $Ce^{-P(x)}$ with any constant $C$. The one is called a particular solution, the whole family the general solution.
 
 How to read the signs: $p$ is the factor before $y$, for the snow $\frac1{10}$, and $q$ is what comes from outside, the rain. $P$ adds up $p$ from the start on, so for the snow $P(t)=\frac t{10}$. The integrating factor $e^{P}$ is the glass.
 
@@ -131,7 +131,7 @@ So here the solution never ends too early, unlike the snowball $y'=y^2$ of 17.3.
 | Linear equation | Snow that melts, and rain on it | Loss by size plus something from outside |
 | Integrating factor | The glass that makes tonnes comparable | Turn the left side into one slope |
 | One plus all homogeneous | Two fields, and the rain drops out | One solution is enough to get all |
-| Fading of the start | After 40 days both fields are alike | A steady dose, a steady room |
+| Fading of the start | Two fields that differ less and less | A steady dose, a steady room |
 | Growing of the start | The corks of 17.1 | Know when a small mistake gets large |
 
 ## Think about it
@@ -146,6 +146,6 @@ So here the solution never ends too early, unlike the snowball $y'=y^2$ of 17.3.
 
 ## History notes
 
-**The only one of twenty.** Alexis Clairaut's mother had twenty children, and he alone grew up. His father taught mathematics in Paris and educated him at home. Alexis learned to read from Euclid's *Elements*, and at 13 he read a paper on new curves to the Paris Academy. In 1739 and 1740 he published work on the integral calculus. In it he proved that there are integrating factors for solving differential equations of first order. Johann Bernoulli, Reyneau and Euler worked on this subject as well. Before that he had been in Lapland for more than a year with an expedition that measured the Earth.
+**The only one of twenty.** Alexis Clairaut's mother had twenty children, and he alone grew up. His father taught mathematics in Paris and educated him at home. Alexis learned to read from Euclid's *Elements*, and at 13 he read a paper on new curves to the Paris Academy. In 1739 and 1740 he published work on the integral calculus. In it he proved that there are integrating factors for solving differential equations of first order. Before that he had been in Lapland for more than a year with an expedition that measured the Earth.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Alexis Clairaut", MacTutor History of Mathematics, University of St Andrews.*

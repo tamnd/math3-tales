@@ -39,6 +39,7 @@ if __name__ == '__main__':
             assert abs(slope(lambda u, s=s: field(u, s), t) + field(t, s) / 10 - t) < 1e-5
             # snow times glass has the slope rain times glass
             assert abs(slope(lambda u, s=s: field(u, s) * exp(u / 10), t) - t * exp(t / 10)) < 1e-3
+    assert round(1000 * exp(-8), 2) == .34 and round(field(80) - field(80, 0), 2) == .34
     assert round(LOW) == 24 and round(field(LOW)) == 240 and abs(field(LOW) - 10 * LOW) < 1e-9
     # what one tonne of rain on day 10 counts: 2.72 on the scale of the glass
     assert round(exp(1), 2) == 2.72
