@@ -50,10 +50,10 @@ Tales.start('wrong-tin', (box, lang) => {
     const s = slips[k];
     if (s.run) {
       count = 0; for (let i = 0; i < TRIALS; i++) if (s.run()) count++;
-      say.textContent = T(`The computer tried it ${TRIALS} times. It happened ${count} times, and ${short(s.p, 3)} of ${TRIALS} is about ${Math.round(s.p * TRIALS)}. Press again, and it will be another count.`, `Máy tính đã thử ${TRIALS} lần. Việc ấy xảy ra ${count} lần, còn ${short(s.p, 3)} của ${TRIALS} là chừng ${Math.round(s.p * TRIALS)}. Bấm lần nữa thì số đếm lại khác.`);
+      say.textContent = T(`The computer tried it ${TRIALS} times. It happened ${count} times. The chance speaks for about ${Math.round(s.p * TRIALS)}. Press again, and it will be another count.`, `Máy tính đã thử ${TRIALS} lần. Việc ấy xảy ra ${count} lần, còn tính theo xác suất thì chừng ${Math.round(s.p * TRIALS)} lần. Bấm lần nữa thì số đếm lại khác.`);
     } else {
       let long = 0; for (let i = 0; i < TRIALS; i++) { let n = 1; while (die() !== 6) n++; long = Math.max(long, n); }
-      say.textContent = T(`Nobody can throw for ever. The computer waited for a six ${TRIALS} times, and it came each time. The longest wait was ${long} throws.`, `Không ai tung mãi mãi được. Máy tính đã đợi mặt 6 ${TRIALS} lần, và lần nào nó cũng ra. Lần đợi lâu nhất là ${long} lần tung.`);
+      say.textContent = T(`Nobody can throw for ever. The computer waited for a six ${TRIALS} times, and it came each time. The longest wait was ${long} throws.`, `Không ai tung mãi mãi được. Máy tính đã ngồi đợi ${TRIALS} lần, và lần nào rồi mặt 6 cũng ra. Lần đợi lâu nhất là ${long} lần tung.`);
     }
   } }, T('Try it 1000 times', 'Thử 1000 lần'));
   const next = el('button', { type: 'button', onclick: () => { k = (k + 1) % slips.length; if (!k) wrong = []; start(); } }, T('Next slip', 'Mẩu tiếp theo'));
