@@ -201,7 +201,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 12.3 | Six Ways to Fall off a Bridge | Sáu cách ngã khỏi cầu | Before they knock, they look for the six common faults in their own page, and Oliver has made three of them |
 | 12.4 | From Chalk to Brass | Từ phấn sang đồng | The gate reads only the language of the clerk, so each line is cast in brass |
 | 12.5 | The Drawer of Old Reasons | Ngăn kéo những lý do cũ | The missing line, "if the square is even, the number is even", has long been in the drawer. One must know how to ask for it |
-| 12.6 | What the Clerk Cannot Know | Điều người thư ký không thể biết | The clerk checks that the proof is right, and not that it says what you meant. A proof can be right and prove less than its title says |
+| 12.6 | What the Clerk Is Not Asked | Điều không ai hỏi người thư ký | The clerk checks that the proof is right, and not that it says what you meant. A proof can be right and prove less than its title says |
 
 ## Vietnamese words
 
