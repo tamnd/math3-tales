@@ -21,7 +21,7 @@ def times(p, q):
     return out
 
 
-def register(pulls=3600, seed=9):
+def register(pulls=3600, seed=6):
     """The register of the archivist. The dice in the door are the odd ones, but nobody knows it yet."""
     r = random.Random(seed)
     c = Counter(r.choice(ODD[0]) + r.choice(ODD[1]) for _ in range(pulls))
@@ -66,3 +66,7 @@ if __name__ == '__main__':
     assert ten[0] == F(3, 4) ** 10 and mean(ten) == F(5, 2)
     die2 = times([F(0)] + [F(1, 4)] * 4, DIE)
     assert [24 * c for c in die2] == [0, 0, 1, 2, 3, 4, 4, 4, 3, 2, 1]
+    assert REGISTER[2:] == [105, 211, 308, 420, 494, 568, 513, 389, 303, 189, 100]
+    assert all(abs(n - 3600 * c) < 2 * sqrt(3600 * c * (1 - c)) for n, c in zip(REGISTER[2:], TWO_DICE[2:], strict=True))
+    assert UMBRELLAS[0] ** 7 == F(128, 10 ** 7)
+    assert slope(TWO_DAYS, 1) == 2 * slope(UMBRELLAS, 1) == 3

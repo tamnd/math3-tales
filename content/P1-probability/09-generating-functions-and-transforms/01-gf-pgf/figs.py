@@ -3,7 +3,6 @@ from math import cos, radians, sin
 
 import kit
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-from sums import UMBRELLAS, door, slope, value
 
 WOOD, RED = '#c8a06a', '#a33b3b'
 
@@ -96,6 +95,7 @@ COLOURS = [BLUE, ORANGE, '#398d76', '#9670b5']
 
 
 def draw(lang, t, num):
+    from sums import UMBRELLAS, door, slope, value  # here, because the other tales run this file beside their own sums
     p = UMBRELLAS
     names = iter(t['titles'])
 

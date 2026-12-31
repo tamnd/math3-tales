@@ -11,7 +11,7 @@ Sáng thứ hai, hội đồng thị trấn lại gửi tới một bảng nữa
 
 "Một chiếc đinh," ông bảo Alice và Oliver, hai người vừa từ ngoài sương bước vào. "Một cái bảng. Và không được để mất gì hết."
 
-Nhưng một chiếc đinh chỉ treo được một thứ, còn bảng thì có nhiều ô. Làm sao treo cả một cái bảng lên một chiếc đinh?
+Nhưng một chiếc đinh chỉ treo được một thứ, còn bảng thì có nhiều con số. Làm sao treo cả một cái bảng lên một chiếc đinh?
 
 ![Hình 1. Kho lưu trữ sáng thứ hai. Chiếc tủ bên phải đang khóa, lát nữa ta sẽ cần đến nó.](figs/01-vi.svg)
 
