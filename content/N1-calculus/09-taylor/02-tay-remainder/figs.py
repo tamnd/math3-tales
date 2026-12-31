@@ -10,19 +10,19 @@ from sums import PLACE, stair, wave
 TEXT = {
     'en': dict(hours='hours', km='km from the start', fast='60 km an hour', way='his way', most='at most 30 km', title1='The way of a driver between two lines of 60 kilometres an hour',
                steps=['4th derivative', '3rd derivative', 'bend', 'slope', 'the mistake'], cap='The slope of the first one is at most 1.', s='s', title2='Five curves from s to s to the fifth over 120, each with its height at 3',
-               metres='metres', nail='nail', wave='the wave', end='end of the sign', title3='The wave and four of its copies over five metres',
+               metres='metres', nail='nail', wave='the wave', end='end of the wave', title3='The wave and four of its copies over five metres',
                third='third derivative of the horn', cm='cm from the nail', here='here it is 1.31', small='smallest value 1', large='largest value 2.72', title4='The third derivative of the horn from the nail to the mouth',
                title5='Bars for the numbers 3 to the k over k factorial',
                road=[('The difference', ('starts with zeros', 'at the nail')), ('The stairs', ('a cap on one derivative', 'climbs down to the curve')), ('Lagrange form', ('the next piece, with the', 'derivative at a place c')),
-                     ('The promise', ('wrong by at most', 'M times the next power')), ('Cap stays', ('wave and horn: many', 'numbers reach each place')), ('Cap grows', ('slide: the promise is', 'true and of no use'))],
+                     ('The promise', ('wrong by at most M times', 'the next power, over (n+1)!')), ('Cap stays', ('wave and horn: many', 'numbers reach each place')), ('Cap grows', ('slide: the promise is', 'true and of no use'))],
                title6='The stairs lead to the Lagrange form and to the promise. The promise is small if the cap stays'),
     'vi': dict(hours='giờ', km='km tính từ chỗ xuất phát', fast='60 km một giờ', way='đường bác đi', most='nhiều nhất 30 km', title1='Đường đi của bác lái xe nằm giữa hai vạch 60 kilômét một giờ',
                steps=['đạo hàm cấp 4', 'đạo hàm cấp 3', 'độ uốn', 'độ dốc', 'phần sai'], cap='Độ dốc của đường đầu tiên nhiều nhất là 1.', s='s', title2='Năm đường cong từ s đến s mũ năm chia 120, kèm độ cao tại 3',
-               metres='mét', nail='đinh', wave='con sóng', end='cuối tấm biển', title3='Con sóng và bốn bản chép trên quãng năm mét',
+               metres='mét', nail='đinh', wave='con sóng', end='cuối con sóng', title3='Con sóng và bốn bản chép trên quãng năm mét',
                third='đạo hàm cấp ba của chiếc loa', cm='cm tính từ cây đinh', here='ở đây nó bằng 1,31', small='giá trị nhỏ nhất 1', large='giá trị lớn nhất 2,72', title4='Đạo hàm cấp ba của chiếc loa từ cây đinh ra miệng loa',
                title5='Các cột biểu diễn số 3 mũ k chia k giai thừa',
                road=[('Hiệu của hai đường', ('ở chỗ cây đinh', 'có toàn số 0')), ('Cầu thang', ('trần của một đạo hàm', 'dẫn dần xuống phần sai')), ('Dạng Lagrange', ('mảnh kế tiếp, đạo hàm', 'lấy tại một chỗ c')),
-                     ('Lời hứa', ('sai nhiều nhất M lần', 'lũy thừa kế tiếp')), ('Trần đứng yên', ('sóng, loa: thêm số thì', 'tới được mọi chỗ')), ('Trần tăng mãi', ('cầu trượt: lời hứa đúng', 'mà vô dụng'))],
+                     ('Lời hứa', ('sai nhiều nhất M lần lũy', 'thừa kế tiếp, chia (n+1)!')), ('Trần đứng yên', ('sóng, loa: thêm số thì', 'tới được mọi chỗ')), ('Trần tăng mãi', ('cầu trượt: lời hứa đúng', 'mà vô dụng'))],
                title6='Cầu thang dẫn tới dạng Lagrange và tới lời hứa. Lời hứa nhỏ khi cái trần đứng yên'),
 }
 
@@ -42,7 +42,9 @@ def boxes(s, items, joins, w=196, h=88):
             s.text(x + w / 2, y + 49 + 20 * i, line, size=14)
     for i, j in joins:
         (x, y), (u, v) = items[i][:2], items[j][:2]
-        if y == v:
+        if y == v and u < x:
+            s.arrow(x - 4, y + h / 2, u + w + 4, v + h / 2, INK, 2)
+        elif y == v:
             s.arrow(x + w + 4, y + h / 2, u - 4, v + h / 2, INK, 2)
         else:
             s.arrow(x + w / 2, y + h + 4, u + w / 2, v - 4, INK, 2)
@@ -96,7 +98,8 @@ def draw(lang, t, num):
     s = Sheet(700, 350)
     p = s.plane(60, 175, 108, xs=(0, 5), ys=(-1, 1), unit_y=95, num=num, names=(t['metres'], ''))
     low, high = -1.55, 1.55
-    s.line(*p(3, low), *p(3, high), INK, 1.5, '6 5')
+    s.line(*p(3, low), *p(3, -.33), INK, 1.5, '6 5')
+    s.line(*p(3, 0), *p(3, high), INK, 1.5, '6 5')
     s.text(p(3, high)[0], p(3, high)[1] - 6, t['end'], size=15)
     s.curve(graph(p, sin, 0, 5.2, low, high), '#c4c4c4', 9)
     for n in (3, 5, 7, 9):
@@ -104,7 +107,7 @@ def draw(lang, t, num):
         s.curve(g, BLUE, 2.2)
         x, y = g[-1]
         up = n in (5, 9)
-        s.text(x + (10 if up else -9) - (18 if n == 5 else 0), y + (-6 if up else 18), f'x{"³⁵⁷⁹"[(n - 3) // 2]}', bold=True)
+        s.text(x + (10 if up else -20) - (18 if n == 5 else 0), y + (-6 if up else 18), f'x{"³⁵⁷⁹"[(n - 3) // 2]}', bold=True)
     s.dot(*p(0, 0), ORANGE, 6)
     s.text(p(0, 0)[0] + 10, p(0, 0)[1] + 38, t['nail'], at='start', size=15)
     s.text(p(pi / 2, 1)[0] - 10, p(0, 1)[1] - 14, t['wave'], at='middle')
@@ -145,13 +148,11 @@ def draw(lang, t, num):
     s.save('05', lang, t['title5'])
 
     # 6. the road
-    s = Sheet(700, 290)
+    s = Sheet(700, 260)
     r = t['road']
-    places = [(12, 12), (252, 12), (492, 12), (12, 158), (252, 158), (492, 158)]
+    places = [(12, 12), (252, 12), (492, 12), (252, 158), (12, 158), (492, 158)]
     items = [(*at, *r[i]) for i, at in enumerate(places)]
-    boxes(s, items, [(0, 1), (1, 2), (1, 3), (3, 4)])
-    s.path('M110 250 V275 H590', stroke=INK, width=2)
-    s.arrow(590, 275, 590, 250, INK, 2)
+    boxes(s, items, [(0, 1), (1, 2), (1, 3), (3, 4), (3, 5)])
     s.save('06', lang, t['title6'])
 
 

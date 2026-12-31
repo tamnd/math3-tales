@@ -45,6 +45,13 @@ if __name__ == '__main__':
     for n in range(8):
         cap = factorial(n + 1) * F(2) ** (n + 2)
         assert stair(n + 1, F(1, 2), cap) == 2 and 2 - sum(F(1, 2) ** k for k in range(n + 1)) == F(1, 2) ** n
+    assert 2 * 2**3 == 16 and 6 * 2**4 == 96 and stair(2, F(1, 2), 16) == stair(3, F(1, 2), 96) == 2
+    # the Cauchy form for the slide with T_1 at 1/2: at most 16/27, at c = 1/4
+    cauchy = [2 / (1 - F(c, 400)) ** 3 * (F(1, 2) - F(c, 400)) / 2 for c in range(201)]
+    assert max(cauchy) == F(16, 27) < F(6, 10) and cauchy[0] == F(1, 2)
+    # the copy with x^9 ends 4 millimetres above the wave
+    assert .004 < wave(9, 3) - sin(3) < .005
+    assert stair(101, F(100)) < stair(100, F(100)) and stair(200, F(100)) == stair(199, F(100)) / 2
     # from step 2s on each step of s^k/k! is at most half of the one before
     for s in range(1, 30):
         for k in range(2 * s, 2 * s + 60):
