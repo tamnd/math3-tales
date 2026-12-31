@@ -1,51 +1,52 @@
-"""Checks each number of P1 3.3: forty lines of the ferry book, the rope on seven pegs, the windows and the puzzles."""
-from fractions import Fraction as F
+"""The numbers of P1 3.3: the lamp ship, its harbour book of 200 afternoons, and its distribution function."""
+from fractions import Fraction
+from random import Random
 
-BOOK = [0] * 10 + [6 * k for k in range(1, 31)]        # minutes late: ten times on time, then one every six minutes
-PEGS = [30 * k for k in range(7)]                      # minutes after 4.10
-
-
-def by(m): return sum(t <= m for t in BOOK)
-
-
-def rope(t):
-    """The chance that the ship is in at most t hours after 4.10."""
-    return F(0) if t < 0 else F(1) if t >= 3 else (1 + F(t)) / 4
+START = 4 * 60 + 10  # ten past four, in minutes
+BOOK = [50, 25, 25, 25, 25, 25, 25]  # exactly at 4.10, and then in each half hour, its end included
+QUARTER = Fraction(1, 4)
 
 
-def before(t): return F(0) if t <= 0 else rope(t) if t <= 3 else F(1)
+def clock(hours):
+    """0 is 4.10, 1.5 is 5.40."""
+    m = round(START + 60 * hours)
+    return f'{m // 60}.{m % 60:02d}'
 
 
-def window(a, b): return rope(b) - before(a)           # both ends belong to it
+def F(t):
+    """The chance that the lamp ship is in at most t hours after 4.10."""
+    t = Fraction(t)
+    return Fraction(0) if t < 0 else min((1 + t) / 4, Fraction(1))
 
 
-def clock(m): return f'{(250 + m) // 60}.{(250 + m) % 60:02d}'
+def before(t):
+    """The chance that it is in earlier than t hours after 4.10: the value just to the left."""
+    return Fraction(0) if t <= 0 else F(t)
+
+
+BY = [sum(BOOK[:i + 1]) for i in range(7)]  # ships that are in by 4.10, 4.40, ... 7.10
 
 
 if __name__ == '__main__':
-    assert len(BOOK) == 40 and max(BOOK) == 180 and [clock(p) for p in PEGS] == ['4.10', '4.40', '5.10', '5.40', '6.10', '6.40', '7.10']
-    assert [by(p) for p in PEGS] == [10, 15, 20, 25, 30, 35, 40] and all(F(by(p), 40) == rope(F(p, 60)) for p in PEGS)
-    # Oliver's list of minutes: thirty lonely ones, and nothing else beside 4.10
-    assert sum(BOOK.count(m) == 1 for m in range(181)) == 30 and sum(BOOK.count(m) == 0 for m in range(181)) == 150
-    # seven moments make 21 windows
-    assert 7 * 6 // 2 == 21
-    # the people at the window
-    assert rope(1) == F(1, 2) and 1 - rope(2) == F(1, 4) and rope(2) - rope(1) == F(1, 4) and rope(F(5, 2)) - rope(1) == F(3, 8)
-    assert rope(F(1, 2)) == F(3, 8)
-    # the jump
-    assert before(0) == 0 and rope(0) == F(1, 4) == window(0, 0) and window(1, 1) == 0 and window(0, 1) == F(1, 2) != rope(1) - rope(0) == F(1, 4)
-    # the shirts: half at 5.10, and then two fifths
-    assert F(2, 5) < rope(1) < rope(F(5, 4)) == F(9, 16)
-    # puzzles: the noon guests of 3.1; the largest of two dice; which rope is possible
-    stairs = [F(1, 8), F(4, 8), F(7, 8), F(1)]
-    assert stairs[1] == F(1, 2) and stairs[1] - stairs[0] == F(3, 8)
-    big = [F(k * k, 36) for k in range(1, 7)]
-    assert big == [F(sum(max(a, b) <= k for a in range(1, 7) for b in range(1, 7)), 36) for k in range(1, 7)] and big[3] - big[2] == F(7, 36)
-    assert rope(F(7, 5)) == F(3, 5) and clock(84) == '5.34'
-    # the play, in steps of a quarter of an hour
-    q = {(a, b): window(F(a, 4), F(b, 4)) for a in range(13) for b in range(a, 13)}
-    assert [k for k, v in q.items() if k[0] == 0 and v == F(1, 2)] == [(0, 4)]
-    assert all(b - a == 6 for (a, b), v in q.items() if v == F(3, 8) and a > 0) and q[0, 2] == F(3, 8)
-    assert min(b - a for (a, b), v in q.items() if v == F(3, 8)) == 2
-    assert [k for k, v in q.items() if v == F(1, 4) and k[1] - k[0] < 4] == [(0, 0)]
-    print('P1 3.3: all numbers agree')
+    assert sum(BOOK) == 200 and BY == [50, 75, 100, 125, 150, 175, 200]
+    assert [Fraction(n, 200) for n in BY] == [F(Fraction(i, 2)) for i in range(7)]
+    assert [clock(i / 2) for i in range(7)] == ['4.10', '4.40', '5.10', '5.40', '6.10', '6.40', '7.10']
+    # a quarter on time, and else a share t/3 of three quarters
+    assert all(F(t) == QUARTER + 3 * QUARTER * Fraction(t) / 3 for t in (0, 1, 2, 3, Fraction(1, 2)))
+    assert F(1) == Fraction(1, 2) and 1 - F(2) == QUARTER and F(-1) == 0 and F(5) == 1
+    assert F(Fraction(3, 2)) == Fraction(5, 8) and F(Fraction(1, 2)) == Fraction(3, 8) and F(Fraction(3, 2)) - F(Fraction(1, 2)) == QUARTER
+    assert F(0) - before(0) == QUARTER and F(1) - before(1) == 0
+    assert F(1) - before(0) == Fraction(1, 2) and F(1) - F(0) == QUARTER
+    grid = [Fraction(i, 20) for i in range(-40, 101)]
+    assert all(F(a) <= F(b) for a, b in zip(grid, grid[1:], strict=False))
+    assert all(abs(F(Fraction(1, n)) - F(0)) == Fraction(1, 4 * n) for n in (1, 2, 3)) and F(Fraction(-1, 1000)) == 0
+    # the full dot: one hour, half an hour and one minute after 4.10
+    assert [F(h) - F(0) for h in (1, Fraction(1, 2), Fraction(1, 60))] == [QUARTER, Fraction(1, 8), Fraction(1, 240)]
+    # the second way: 40000 ships from a fixed start
+    rng = Random(33)
+    ships = [0.0 if rng.random() < .25 else 3 * rng.random() for _ in range(40000)]
+    for t in (0, .5, 1, 2, 2.75):
+        assert abs(sum(x <= t for x in ships) / 40000 - F(t)) < .01, t
+    # Think about it, question 1: a die
+    assert Fraction(sum(k <= 4.7 for k in range(1, 7)), 6) == Fraction(2, 3)
+    print('ok')
