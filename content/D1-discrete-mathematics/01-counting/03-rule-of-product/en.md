@@ -5,7 +5,7 @@ quote: "I have never been late because of the rain. I have only ever been late b
 by: "Brennisk, bridge master"
 ---
 
-Three coats hung in the bridge office, and no two of them had ever agreed about anything. The red one had a hood. The green one had pockets, and in the pockets it had a smell. The grey one was so long that it had to be told about stairs. On the shelf above them stood four hats: a tall black top hat, a straw hat, a cap, and a rain hat with a wide brim.
+Three coats hung in the bridge office, and no two of them had ever agreed about anything. The red one had a hood. The green one had pockets, and in the pockets it had a smell. The grey one was so long that it had to be told about stairs. On the shelf above them stood four hats: a tall black top hat, a straw hat, a cap, and a soft rain hat.
 
 It was noon on the Day of the Two Counts. The lamps and the ropes were done, the soup was on the other side of the yard, and between the soup and the hungry people it rained. "Seven ways to dress," said Oliver again. "Three and four."
 
@@ -15,17 +15,17 @@ It was noon on the Day of the Two Counts. The lamps and the ropes were done, the
 
 Oliver put on the green coat and all four hats, one after the other, and looked at himself in the window. That made four ways, and the red and the grey coat had not even been touched. He took a fifth look and had the feeling that seven would not be enough.
 
-![Figure 1. Three coats and four hats. Seven things hang here, but how many ways are there to dress?](figs/01-en.svg)
+![Figure 1. Three coats and four hats. That makes seven things, but how many ways are there to dress?](figs/01-en.svg)
 
 Here one must say what is counted. A way to dress is not a coat, and it is not a hat. It is a pair: one coat together with one hat. Alice wrote the pairs down so that none could hide. She gave each coat a row and each hat a column, and each pair got a box of its own.
 
 ![Figure 2. Each box is one coat with one hat. Three rows of four boxes make 12.](figs/02-en.svg)
 
-There are three rows, and each row has four boxes. No box lies in two rows, because nobody in this picture wears two coats. So the sum rule of this morning does the work, $4+4+4$, and that is $3\cdot4$. If $C$ is the set of the coats and $H$ the set of the hats, the set of all pairs is written $C\times H$, and it is read "C times H":
+There are three rows, and each row has four boxes. No box lies in two rows, because nobody in this picture wears two coats. So the sum rule of this morning does the work, $4+4+4$, and that is $3\cdot4$. If $C$ is the set of the coats and $H$ the set of the hats, the set of all pairs is written $C\times H$. It is read "C times H", because one multiplies to count the pairs:
 
 $$|C\times H|=|C|\cdot|H|=3\cdot4=12$$
 
-This is the **product rule**. It is nothing new, only the sum rule for groups of the same size. Oliver's $7$ was a correct answer too, but to another question. It is the number of things that hang there, and it would have been very useful if somebody had asked how much there was to carry to the wash.
+This is the **product rule**. It is the sum rule once more, for groups of the same size. Oliver's $7$ was a correct answer too, but to another question. It is the number of things that hang there, and it would have been very useful if somebody had asked how much there was to carry to the wash.
 
 ## Two pairs of boots
 
@@ -39,17 +39,17 @@ For three steps a rectangle is not enough, but one can draw a tree. First it div
 
 ## The hat and the hood
 
-Oliver had waited long enough for his soup. He took the red coat, because it was the reddest, and the top hat, because it was the tallest. Then he pulled the hood over the hat, as one does in the rain. The hood came halfway. It sat on the hat like a tea cosy on a chimney, and Oliver, who could no longer see much, walked to the door and did not come out on the other side of it. The hat had met the top of the door frame. The hood held the hat, the coat held the hood, and Oliver was in the coat.
+Oliver had waited long enough for his soup. He took the red coat, because it was the reddest, and the top hat, because it was the tallest. Then he pulled the hood over the hat, as one does in the rain. The hood came halfway. It sat on the hat like a tea cosy on a chimney. Oliver, who could no longer see much, walked into the doorway, and there he stayed. The hat had met the top of the door frame. The hood held the hat, the coat held the hood, and Oliver was in the coat.
 
-Behind him three people looked at the rain past his elbows. Brennisk, the bridge master, who knocks on each plank before she trusts it, knocked on the door frame and then on the hat. She went away and came back with a saw, and asked which of the two was needed more.
+Behind him three people looked at the rain past his elbows. Brennisk was the master of the town's seven bridges, and she had met things that were stuck before. She knocked on the door frame, listened, and knocked on the hat. Then she went away and came back with a saw, and asked which of the two was needed more.
 
 ::: {.verse}
 **The Hat and the Hood**
 
 | The hat was tall, the hood was red,
-|     And each of them was very fine.
+|     And each of them was warm and dry.
 | But both at once upon one head
-|     Were higher than the door's top line.
+|     Were for that door a hand too high.
 |
 | The door held fast, the hat sat tight,
 |     The rain blew in, the soup grew cold.
@@ -70,7 +70,9 @@ They got him out backwards, and nothing had to be sawn. But the red coat and the
 
 The product rule needs rows of the same length. Now they are not of the same length, and the number of coats times the number of hats is no longer the answer. The sum rule still works: $3+4+4=11$.
 
-Then there is a case that looks dangerous and is not. Alice and Oliver both need a coat, and there are three coats. Alice chooses first and has $3$ choices. Then Oliver has $2$, and which two they are depends on Alice. If she takes the red one, he has green and grey. If she takes the grey one, he has red and green. The coats are different each time, but it is always two of them. So there are $3\cdot2=6$ ways to share out the coats. For each step one must ask only this: does the *number* of choices stay the same, whatever was chosen before?
+Now suppose that Alice and Oliver both need a coat, and there are three coats. Alice chooses first and has $3$ choices. Then Oliver has $2$, and which two they are depends on Alice. If she takes the red one, he has green and grey. If she takes the grey one, he has red and green. The coats are different each time, but it is always two of them. So there are $3\cdot2=6$ ways to share out the coats. So the choices may change, but the *number* of choices must stay the same, whatever was chosen before.
+
+There is a second thing to ask. Suppose that two of the three coats go to the wash. Again one takes a first coat and then a second one, and $3\cdot2=6$. But "red, then grey" and "grey, then red" put the same two coats into the tub. So the product counts each pair twice, and there are only $3$ pairs. The product rule needs this too: different choices must give different results.
 
 ## The lock on the chest
 
@@ -80,9 +82,9 @@ How many numbers would they have to try? Oliver was careful now and went from wh
 
 $$9\cdot9\cdot8=648$$
 
-![Figure 5. The three wheels, from left to right. The digits that are crossed out are forbidden, here for a number that begins with 27.](figs/05-en.svg)
+![Figure 5. The three wheels, from left to right. Each wheel is drawn flat, with all its ten digits. Those that are crossed out are forbidden, here for a number that begins with 27.](figs/05-en.svg)
 
-Professor Abel had got $720$, from $10\cdot9\cdot8$, and he wanted to know where his number went wrong. It had not gone wrong. It had answered another question, just as the seven had done.
+Professor Abel had got $720$, from $10\cdot9\cdot8$, and he wanted to know where his number went wrong. A table showed it.
 
 | What is counted | First wheel | Second | Third | Together |
 |---|---:|---:|---:|---:|
@@ -91,7 +93,7 @@ Professor Abel had got $720$, from $10\cdot9\cdot8$, and he wanted to know where
 | No digit twice, and it begins with 0 | 1 | 9 | 8 | 72 |
 | No digit twice, and it does not begin with 0 | 9 | 9 | 8 | 648 |
 
-The professor had also counted settings like $027$. There are $72$ of them, and $648+72=720$. So the two counts agree after all.
+The professor had forgotten the $0$, and had also counted settings like $027$. There are $72$ of them, and $648+72=720$.
 
 ## The wrong end of the lock
 
@@ -99,7 +101,11 @@ Oliver was proud, and he wanted to do it once more, from the other end. The last
 
 ![Figure 6. From the right it does not work. The number of choices for the first wheel is 7 or 8, and that depends on the digits behind it.](figs/06-en.svg)
 
-It is the red coat again: the rows do not have the same length. The numbers are the same numbers, and there are still $648$ of them, but in this order one cannot simply multiply. So begin with the wheel that has a special wish. After that, the others are easy to please.
+It is the red coat again: the rows do not have the same length, so one must add. There are $10\cdot9=90$ endings. In $18$ of them there is a $0$, in the last place or in the middle, and each of these has $8$ first digits. The other $72$ have $7$ each:
+
+$$18\cdot8+72\cdot7=144+504=648$$
+
+It is the same number, but it was more work. So begin with the wheel that has a special wish. After that, the others are easy to please.
 
 And how many three-digit numbers have some digit at least twice, such as $277$, $707$ or $555$? One could look for them in many small cases. But each number from $100$ to $999$ either has three different digits or it has not. There are $999-100+1=900$ of them, and the ones that we want are the rest, as it was with the dry pulleys:
 
@@ -116,10 +122,10 @@ At five seconds for each number, $648$ numbers take $3240$ seconds, or $54$ minu
 ::: {.verse}
 **Before You Multiply**
 
-| First ask how many can come first,
-|     Then ask how many after that.
-| If each time you are told the same,
-|     Then multiply, as coat with hat.
+| Ask every coat upon its peg
+|     How many hats will go with that.
+| If all of them reply the same,
+|     Then multiply them, coat by hat.
 |
 | But if one row has fewer hats,
 |     Then add the rows up, one by one.
@@ -137,7 +143,7 @@ She had come to $120$ when Brennisk knocked on the chest, only to see if it was 
 >
 > **Product rule for steps.** Something is made in $k$ steps. The first step has $n_1$ choices, the second has $n_2$, and so on up to $n_k$. The number of choices in each step is the same whatever was chosen before, and different choices give different results. Then there are $n_1\cdot n_2\cdots n_k$ results.
 
-How to read the signs: $\times$ between two sets is read "times", and it makes pairs. The small number in $n_2$ says to which step it belongs. The rule comes from the sum rule. The results that begin with one fixed first choice are one group. No result lies in two groups, all groups have the same size, and there are $n_1$ of them. Then the same is done inside each group. The last condition is important as well. If Alice and Oliver only send two coats to the wash, "red, then grey" and "grey, then red" are the same result, and the product counts it twice.
+How to read the signs: $\times$ between two sets is read "times", and it makes pairs. The small number in $n_2$ says to which step it belongs. The rule comes from the sum rule. The results that begin with one fixed first choice are one group. No result lies in two groups, all groups have the same size, and there are $n_1$ of them. Then the same is done inside each group. The last condition is the one that failed at the wash.
 
 ## Alice's notebook
 
@@ -152,15 +158,15 @@ How to read the signs: $\times$ between two sets is read "times", and it makes p
 ## Think about it
 
 1. A cook offers $9$ soups. Each comes in a small or a large bowl, with one of $3$ kinds of bread. How many different orders are there? And how many if the large bowl comes without bread?
-2. Alice and Oliver send two of the three coats to the wash. Why is the number of ways not $6$?
+2. Two of the four hats go to the wash. How many ways are there to choose them, and why is it not $4\cdot3$?
 3. How many even numbers with three different digits are there? Such a number ends in $0$, $2$, $4$, $6$ or $8$. Which wheel has the special wish now?
 
 ::: {.answers}
-**Answers.** 1. There are $9\cdot2\cdot3=54$. If the large bowl comes without bread, the small one still gives $9\cdot3=27$ and the large one gives $9$, so there are $27+9=36$. The number of choices for the bread is not the same any more, so we add. 2. The wash does not care which coat came first. The product counts "red, then grey" and also "grey, then red", and so with every two coats. Half of $6$ is $3$. It is easier still to choose the coat that stays. 3. Both the last and the first wheel have a wish, so take two cases. If the number ends in $0$, there are $9\cdot8=72$. If it ends in $2$, $4$, $6$ or $8$, take the last digit first ($4$ choices), then the first digit, which is neither $0$ nor that one ($8$ choices), then the middle one ($8$ choices). That is $4\cdot8\cdot8=256$, and together $328$.
+**Answers.** 1. There are $9\cdot2\cdot3=54$. If the large bowl comes without bread, the small one still gives $9\cdot3=27$ and the large one gives $9$, so there are $27+9=36$. The number of choices for the bread is not the same any more, so we add. 2. There are $6$. The product $4\cdot3=12$ counts "cap, then straw hat" and also "straw hat, then cap", and so with every two hats. The wash does not care which one came first, so take half of $12$. 3. Both the last and the first wheel have a wish, so take two cases. If the number ends in $0$, there are $9\cdot8=72$. If it ends in $2$, $4$, $6$ or $8$, take the last digit first ($4$ choices), then the first digit, which is neither $0$ nor that one ($8$ choices), then the middle one ($8$ choices). That is $4\cdot8\cdot8=256$, and together $328$.
 :::
 
 ## History notes
 
-**A book that nobody can finish.** In 1961 the French writer Raymond Queneau published "Cent mille milliards de poèmes". It holds only ten sonnets, and a sonnet has $14$ lines. But each line can be replaced by the line in the same place of any of the nine others. So for each of the $14$ lines there are $10$ choices, whatever was chosen before, and the product is $10^{14}$, which is the number in the title. A reader who reads day and night, on every day of the year, would still need $190\,258\,751$ years.
+**A book that nobody can finish.** In 1961 the French writer Raymond Queneau published "Cent mille milliards de poèmes", which means "A Hundred Thousand Billion Poems". It holds only ten sonnets, and a sonnet has $14$ lines. But each line can be replaced by the line in the same place of any of the nine others. So for each of the $14$ lines there are $10$ choices, whatever was chosen before, and the product is $10^{14}$, which is the number in the title. A reader who reads one poem in a minute, day and night, on every day of the year, would still need $190\,258\,751$ years.
 
 *Source: Warren Motte, book review in H-France Review, volume 23, 2023, number 5.*

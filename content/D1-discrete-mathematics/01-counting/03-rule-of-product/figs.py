@@ -21,8 +21,8 @@ TEXT = {
                 'A bar for 900 numbers in two parts, 648 and 252',
                 'Five steps: say what a way is, count the choices step by step, multiply if they stay the same, add if not, begin with the special wish']),
     'vi': dict(
-        coats=['đỏ', 'xanh', 'xám'], hats=['mũ chóp cao', 'mũ rơm', 'mũ lưỡi trai', 'mũ đi mưa'], boots=['thấp cổ', 'cao cổ'], add='3 + 4 + 4 = 11',
-        step=['3 áo', 'mỗi áo 4 mũ', 'mỗi mũ 2 đôi ủng', '24 đầu cành'], choices=['9 cách', '9 cách', '8 cách'],
+        coats=['đỏ', 'xanh lá', 'xám'], hats=['mũ chóp cao', 'mũ rơm', 'mũ lưỡi trai', 'mũ đi mưa'], boots=['thấp cổ', 'cao cổ'], add='3 + 4 + 4 = 11',
+        step=['3 áo', 'mỗi áo 4 mũ', 'mỗi mũ 2 đôi', '24 đầu cành'], choices=['9 cách', '9 cách', '8 cách'],
         ends=['số trên khóa kết thúc bằng 27', 'số trên khóa kết thúc bằng 07'], left=['còn 7 chữ số', 'còn 8 chữ số'],
         parts=['648 số: ba chữ số khác nhau', '252 số: một chữ số', 'có mặt 2 hoặc 3 lần'], all='900 số từ 100 đến 999',
         road=[('Một cách là gì?', 'một áo đi cùng một mũ'), ('Đi từng bước', 'mỗi bước mấy cách?'), ('Luôn như nhau?', 'thì nhân'),
@@ -139,9 +139,9 @@ def tree(t):
 def digit(s, x, y, n, out, w=34):
     s.rect(x, y, w, 30, '#fff' if out else BLUE, r=4, opacity=1 if out else .15)
     s.rect(x, y, w, 30, stroke=ORANGE if out else BLUE, width=1.6, r=4)
-    s.text(x + w / 2, y + 21, str(n), colour=GREY if out else INK, bold=not out)
+    s.text(x + w / 2, y + 21, str(n), bold=not out)
     if out:
-        s.line(x + 5, y + 25, x + w - 5, y + 5, ORANGE, 3)
+        s.line(x + 4, y + 26, x + w - 4, y + 4, ORANGE, 2)
 
 
 def wheels(t):

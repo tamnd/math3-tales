@@ -29,10 +29,13 @@ if __name__ == '__main__':
     # from the right: with the last two digits 2 7 the first wheel has 7 choices, with 0 7 it has 8
     first = {end: [w[0] for w in different if w[1:] == end and w[0]] for end in ((2, 7), (0, 7))}
     assert first == {(2, 7): [1, 3, 4, 5, 6, 8, 9], (0, 7): [1, 2, 3, 4, 5, 6, 8, 9]}
+    # all endings: 18 with a 0, and 72 without
+    ends = [len([w for w in different if w[1:] == e and w[0]]) for e in permutations(range(10), 2)]
+    assert (ends.count(8), ends.count(7), len(ends)) == (18, 72, 90) and 18 * 8 + 72 * 7 == 144 + 504 == 648
     assert len(numbers(lambda d: len(set(d)) < 3)) == 900 - 648 == 252
     assert 648 * SECONDS == 3240 == 54 * 60
     # questions
     even = numbers(lambda d: len(set(d)) == 3 and int(d) % 2 == 0)
     assert sum(k % 10 == 0 for k in even) == 9 * 8 == 72 and sum(k % 10 > 0 for k in even) == 4 * 8 * 8 == 256 and len(even) == 328
-    assert len({frozenset(p) for p in permutations(coats, 2)}) == 3
+    assert len({frozenset(p) for p in permutations(coats, 2)}) == 3 and len({frozenset(p) for p in permutations(hats, 2)}) == 4 * 3 // 2 == 6
     assert len(list(product(range(9), 'ab', range(3)))) == 9 * 2 * 3 == 54
