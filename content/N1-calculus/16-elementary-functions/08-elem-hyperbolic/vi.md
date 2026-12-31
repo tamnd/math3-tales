@@ -23,13 +23,13 @@ Chỗ thì lệch 15 xentimét, chỗ thì lệch 20. Không mắt xích nào b�
 
 ## Vòi thứ nhất, chạy xuôi và chạy ngược
 
-Con số 1,54 trông quen quen. Hồi bể 3 và bể 4 cãi nhau, Alice từng hỏi nếu không ai lấy đi chút nước nào thì sao. Khi ấy ở phút 1, bể 3 sẽ có
+Con số 1,54 trông quen quen. Hồi bể 3 và bể 4 cãi nhau, có lần Oliver mắc nhầm sợi xích, thế là chẳng ai bị lấy bớt chút nước nào. Khi ấy ở phút 1, mực nước bể 3 sẽ là
 
 $$
 1+\frac12+\frac1{24}+\frac1{720}+\cdots=1{,}5431 .
 $$
 
-Đây là các ống số chẵn của vòi thứ nhất, và ống nào cũng chảy vào. Làm sao chỉ lấy các ống số chẵn mà khỏi phải khóa từng ống số lẻ bằng tay? Bác thợ mở vòi thứ nhất một lần ở $x$, một lần ở $-x$. Trong $e^{-x}$, ống số lẻ nào cũng mang dấu trừ. Cộng hai lần mở lại thì các ống số lẻ triệt tiêu, còn các ống số chẵn có mặt hai lần. Vậy ta lấy một nửa:
+Đây là các ống số chẵn của vòi thứ nhất, và ống nào cũng chảy vào. Làm sao chỉ lấy các ống số chẵn mà khỏi phải khóa từng ống số lẻ bằng tay? Bác thợ lấy vòi thứ nhất ở phút $x$, rồi lấy cả ở phút $-x$, tức là $x$ phút trước lúc bắt đầu. Trong $e^{-x}$, ống số lẻ nào cũng mang dấu trừ. Cộng hai số lại thì các ống số lẻ triệt tiêu, còn các ống số chẵn có mặt hai lần. Vậy ta lấy một nửa:
 
 $$
 \cosh x=\frac{e^x+e^{-x}}2=1+\frac{x^2}{2}+\frac{x^4}{24}+\cdots
@@ -53,11 +53,11 @@ Cột thứ tư chính là sợi xích, ở mọi chỗ mà Alice đã đo. Cộ
 
 ![Hình 2. Vòi thứ nhất chạy xuôi, vòi thứ nhất chạy ngược, và ở chính giữa hai đường là cosin hyperbolic.](figs/02-vi.svg)
 
-Nhưng năm phép đo khớp nhau thì chưa phải là chứng minh. Sợi xích nào treo tự do cũng có hình như thế, nếu chọn đơn vị độ dài cho hợp: điều này ở đây ta tạm tin. Dù vậy vẫn có thể nhìn ra lí do nằm ở đâu, và muốn thế thì phải tính độ dốc.
+Nhưng năm phép đo khớp nhau thì chưa phải là chứng minh. Sợi xích nào treo tự do cũng có hình như thế, chỉ phóng to hay thu nhỏ mà thôi; ở đây ta tạm tin. Dù vậy vẫn có thể nhìn ra lý do nằm ở đâu, và muốn thế thì phải tính đạo hàm.
 
 ## Mỗi mắt xích gánh gì
 
-Độ dốc của $e^{-x}$ là $-e^{-x}$, theo quy tắc đạo hàm của hàm hợp ở Chương 7. Vì vậy khi lấy độ dốc thì hai nửa đổi chỗ cho nhau:
+Đạo hàm của $e^{-x}$ là $-e^{-x}$, theo quy tắc đạo hàm của hàm hợp ở Chương 7. Vì vậy đạo hàm của tổng là hiệu, còn đạo hàm của hiệu là tổng:
 
 $$
 \cosh'=\sinh,\qquad \sinh'=\cosh .
@@ -65,31 +65,31 @@ $$
 
 Chẳng có dấu trừ nào. Ở cosin và sin thì có một dấu trừ, và chính dấu trừ ấy cứ kéo nước quay lại mãi.
 
-Bây giờ hãy nhìn một mắt xích. Ở điểm thấp nhất, xích nằm ngang và bên dưới chẳng treo gì. Lên cao hơn, mỗi mắt phải gánh cả đoạn xích từ chỗ mình xuống đến điểm thấp nhất, và gánh càng nặng thì dựng càng dốc. Với sợi xích cỡ này, độ dốc tại $x$ đúng bằng số mét xích tính từ điểm thấp nhất đến đó. (Điều này ta cũng tạm tin: lực là chuyện của vật lí, còn độ dài của đường cong thì để đến N2.) Độ dốc của $\cosh$ tại $x$ là $\sinh x$. Vậy cách điểm giữa một mét thì độ dốc là 1,1752, và mắt xích ở đó đang gánh 1,1752 mét xích.
+Bây giờ hãy nhìn một mắt xích. Ở điểm thấp nhất, xích nằm ngang và bên dưới chẳng treo gì. Lên cao hơn, mỗi mắt phải gánh cả đoạn xích từ chỗ mình xuống đến điểm thấp nhất, và gánh càng nặng thì dựng càng dốc. Với sợi xích của ta thì quy luật rất gọn: mắt nào gánh 1 mét xích thì ở đó độ dốc là 1, mắt nào gánh 2 mét thì độ dốc là 2. (Điều này ta cũng tạm tin: lực là chuyện của vật lý, còn độ dài của đường cong thì để đến N2. Với sợi xích lớn hơn thì các con số sẽ khác.) Độ dốc tại $x$ là đạo hàm của $\cosh$, tức là $\sinh x$. Vậy cách điểm giữa một mét thì độ dốc là 1,1752, và mắt xích ở đó đang gánh 1,1752 mét xích.
 
 ![Hình 3. Cách điểm giữa một mét, độ dốc của xích bằng độ dài đoạn xích từ điểm thấp nhất đến đó.](figs/03-vi.svg)
 
-"Thế thì cho xích gánh thứ khác," Oliver nói. Cậu ôm khăn ướt từ phòng giặt ra vắt lên xích, cứ thẳng trên mỗi viên gạch lát sàn thì một chiếc, cả thảy mười một chiếc. Sợi xích trĩu xuống một chút ở giữa, nhích lên ở hai bên, và thêm mỗi chiếc khăn lại giống parabol hơn, tuy có võng sâu hơn nét sơn của cậu một chút. Hóa ra cậu đúng một nửa. Nếu sức nặng rải đều theo chiều ngang của sàn, còn bản thân sợi xích thì nhẹ không đáng kể, đường cong sẽ là một parabol. Dây cáp của cầu treo gánh mặt đường nặng theo đúng kiểu ấy. Gỡ khăn ra, xích lại trở về với $\cosh$.
+"Thế thì cho xích gánh thứ khác," Oliver nói. Cậu ôm khăn ướt từ phòng giặt ra vắt lên xích, cứ thẳng trên mỗi viên gạch lát sàn thì một chiếc, cả thảy mười một chiếc. Sợi xích trĩu xuống một chút ở giữa, nhích lên một chút ở hai bên. Thêm mỗi chiếc khăn, xích lại giống parabol hơn, tuy có võng sâu hơn parabol của cậu một chút. Hóa ra cậu đúng một nửa. Nếu sức nặng rải đều theo chiều ngang của sàn, còn bản thân sợi xích thì nhẹ không đáng kể, thì mắt ở xa điểm giữa gấp đôi sẽ gánh nặng gấp đôi. Vậy độ dốc tăng theo $x$, mà đường cong có độ dốc như thế là một parabol. Dây cáp của cầu treo gánh mặt đường nặng theo đúng kiểu ấy. Gỡ khăn ra, xích lại trở về với $\cosh$.
 
 ::: {.verse}
 **Lời sợi xích**
 
 | Người ta vẽ sẵn con đường,
 | Treo tôi lên móc, bảo: "Nương theo này!"
-| Tôi buông từng mắt, nặng tay,
-| Mắt trên gánh nặng cả bầy theo sau.
+| Tôi buông từng mắt xuống đây,
+| Mắt cao gánh trọn đoạn dây móc vào.
 |
-| Đáy thì chẳng gánh gì đâu,
-| Nên nằm gần phẳng, nhẹ đầu nhất dây.
-| Đường kia bác vẽ rất hay,
-| Tiếc rằng tôi nặng thế này, biết sao.
+| Đáy thì chẳng gánh mắt nào,
+| Nằm ngang, chẳng biết trên cao nhọc nhằn.
+| Đường nào đúng? Chớ băn khoăn,
+| Cứ nhìn mỗi mắt phải oằn bao nhiêu.
 :::
 
-## Một đường tròn mở ra
+## Chỉ một dấu trừ
 
-Oliver viết bốn cái tên lên tường thành hai hàng, cos và sin, cosh và sinh, rồi bảo người ta chỉ thêm có một chữ h chứ có gì đâu. Ở gần 0 thì cậu đúng: cặp mới và cặp cũ gần như không phân biệt được. Đi ra xa thì khác. Ở đó $e^{-x}$ gần như chẳng còn gì, nên cả hai hàm số mới đều sát lại một nửa của vòi thứ nhất. Tại $x=10$, mỗi hàm số khoảng 11013.
+Oliver viết bốn cái tên lên một chiếc khăn thành hai hàng, cos và sin, cosh và sinh, rồi bảo người ta chỉ thêm có một chữ h chứ có gì đâu. Ở gần 0 thì cậu đúng: cặp mới và cặp cũ gần như không phân biệt được. Đi xa về bên phải thì khác. Ở đó $e^{-x}$ gần như chẳng còn gì, nên cả hai hàm số mới đều tiến sát tới một nửa của vòi thứ nhất. (Về bên trái thì $\cosh$ cũng lên cao như vậy, còn $\sinh$ xuống sâu mãi.) Tại $x=10$, mỗi hàm số khoảng 11013.
 
-![Hình 4. Tại 0, hai nửa khởi đầu giống cosin và sin. Ra xa thì cả hai sát lại một nửa của vòi thứ nhất (nét đứt).](figs/04-vi.svg)
+![Hình 4. Tại 0, hai nửa khởi đầu giống cosin và sin. Xa về bên phải, cả hai tiến sát tới một nửa của vòi thứ nhất (nét đứt).](figs/04-vi.svg)
 
 Với cosin và sin ta còn có $\cos^2x+\sin^2x=1$. Cặp mới thì sao? Cộng hai hàm số lại, các ống số chẵn và các ống số lẻ ghép thành vòi thứ nhất như cũ. Lấy hiệu thì được vòi thứ nhất chạy ngược:
 
@@ -103,16 +103,16 @@ $$
 \cosh^2x-\sinh^2x=1 .
 $$
 
-Tại $x=1$ thì đó là $2{,}381-1{,}381$. Chỉ một dấu trừ mà cả bức tranh đổi khác. Điểm $(\cos x;\sin x)$ chạy quanh đường tròn và về nhà sau $2\pi$. Điểm $(\cosh x;\sinh x)$ chạy trên một đường gọi là **hypebol**, và không bao giờ trở lại. Tên của hai hàm số bắt nguồn từ đó.
+Tại $x=1$ thì đó là $2{,}381-1{,}381$. Chỉ một dấu trừ mà bức tranh đổi hẳn. Điểm $(\cos x;\sin x)$ chạy quanh đường tròn và về nhà sau $2\pi$. Điểm $(\cosh x;\sinh x)$ chạy trên một đường gọi là **hypebol**, và không bao giờ trở lại. Tên của hai hàm số bắt nguồn từ đó.
 
 ![Hình 5. Bên trái là bánh xà phòng trên đường tròn, bên phải là điểm có tọa độ cosh x và sinh x trên hypebol. Cả hai vẽ tại x = 1.](figs/05-vi.svg)
 
 | | $\cos$ và $\sin$ | $\cosh$ và $\sinh$ |
 |---|---|---|
 | Ghép từ | ống chẵn và ống lẻ, dấu luân phiên | ống chẵn và ống lẻ, toàn dấu cộng |
-| Độ dốc | $\cos'=-\sin$, $\sin'=\cos$ | $\cosh'=\sinh$, $\sinh'=\cosh$ |
+| Đạo hàm | $\cos'=-\sin$, $\sin'=\cos$ | $\cosh'=\sinh$, $\sinh'=\cosh$ |
 | Bình phương | $\cos^2+\sin^2=1$ | $\cosh^2-\sinh^2=1$ |
-| Độ lớn | luôn ở giữa $-1$ và $1$ | lớn lên mãi |
+| Độ lớn | luôn từ $-1$ đến $1$ | $\cosh x\ge1$, $\sinh$ nhận mọi giá trị |
 | Nhịp | lặp lại sau $2\pi$ | $\sinh$ không nhận giá trị nào hai lần |
 
 ## Ngọn đèn ở độ cao hai mét
@@ -129,7 +129,7 @@ $$
 x=\ln(2+\sqrt3)=1{,}317,\qquad x=\ln(2-\sqrt3)=-1{,}317 .
 $$
 
-Có hai chỗ, mỗi bên một chỗ, sợi xích như thế thì phải vậy thôi. Ngọn đèn được treo ở bên phải. Cánh cửa này không cần chìa khóa mới, logarit mở được. Với hàm sin thì không ai có công thức như thế bằng số thực, và vì sao hai gia đình hàm số vẫn giống nhau đến vậy là câu chuyện của số phức.
+Có hai chỗ, mỗi bên một chỗ, vì hai bên sợi xích như nhau. Ngọn đèn được treo ở bên phải. Vậy muốn đi ngược từ $\cosh$ về $x$ thì không cần hàm số nào mới, logarit là đủ. Còn vì sao hai họ hàm số giống nhau đến thế, tuy một họ cứ chạy vòng tròn, thì đó là câu chuyện của số phức.
 
 ![Hình 6. Xích cao 2 mét ở hai chỗ. Ngọn đèn treo ở một trong hai chỗ ấy.](figs/06-vi.svg)
 
@@ -137,7 +137,7 @@ Có hai chỗ, mỗi bên một chỗ, sợi xích như thế thì phải vậy 
 
 ![Hình 7. Hai nửa của vòi thứ nhất dẫn đến ba điều không cần đến nhau: độ dốc cùng sợi xích, đường hypebol, và đường về bằng logarit.](figs/07-vi.svg)
 
-Bác thợ sơn đè lên đường parabol. Buổi tối, bác viết nốt hai cái tên cuối cùng lên tường, rồi đẩy từ trong kho ra một cái tủ cao. Tủ đựng các ống nối bằng đồng, mỗi ngăn kéo mang một số: ngăn số 7 chứa mọi ống có độ dài là một số nguyên lần một phần bảy. Đi dọc theo tủ bao xa thì phía trước vẫn còn ngăn kéo. Bác có đơn đặt hai ống nối, một ống dài $e$, một ống dài $\pi$. Phải tìm trong những ngăn nào?
+Bác thợ sơn đè lên đường parabol. Buổi tối, bác đẩy từ trong kho ra một cái tủ cao. Tủ đựng các khớp nối bằng đồng, mỗi ngăn kéo mang một số: ngăn số 7 chứa mọi khớp nối có độ dài là một số nguyên lần một phần bảy. Đi dọc theo tủ bao xa thì phía trước vẫn còn ngăn kéo. Bác có đơn đặt hai khớp nối, một cái dài $e$, một cái dài $\pi$. Phải tìm trong những ngăn nào?
 
 ## Bí mật toán học
 
@@ -156,11 +156,11 @@ Bác thợ sơn đè lên đường parabol. Buổi tối, bác viết nốt hai
 
 Cách đọc các ký hiệu: cosh đọc là "cosin hyperbolic", sinh đọc là "sin hyperbolic", chữ h là viết tắt của hyperbolic. $\cosh^2x$ nghĩa là $(\cosh x)^2$.
 
-Vì sao $\sinh$ nhận mỗi giá trị đúng một lần? Mọi số hạng trong tổng của $\cosh$ đều không âm và số hạng đầu là 1, nên $\cosh x\ge1$. Đó là độ dốc của $\sinh$, vậy $\sinh$ đi lên ở mọi chỗ. Với $x\ge0$, tổng cho ta $\sinh x\ge x$, còn với $-x$ thì cũng thế nhưng mang dấu trừ. Vậy $\sinh$ vượt mọi độ cao ở cả hai phía, và theo Chương 6 thì không bỏ sót độ cao nào. Với $\cosh$ thì khác: giá trị 2 được nhận hai lần, còn 0 thì không lần nào.
+Vì sao $\sinh$ nhận mỗi giá trị đúng một lần? Mọi số hạng trong tổng của $\cosh$ đều không âm và số hạng đầu là 1, nên $\cosh x\ge1$. Đó là đạo hàm của $\sinh$, vậy $\sinh$ đi lên ở mọi chỗ. Với $x\ge0$, tổng cho ta $\sinh x\ge x$, còn với $-x$ thì cũng thế nhưng mang dấu trừ. Vậy $\sinh$ vượt mọi độ cao ở cả hai phía, và theo Chương 6 thì không bỏ sót độ cao nào. Với $\cosh$ thì khác: giá trị 2 được nhận hai lần, còn 0 thì không lần nào.
 
 Đường về của $\sinh$ đi giống như với ngọn đèn: $u-\frac1u=2y$ cho $u^2-2yu-1=0$, nên $u=y\pm\sqrt{y^2+1}$. Nghiệm mang dấu trừ là số âm, không thể là $e^x$. Vậy ở đây chỉ còn một chỗ.
 
-Cũng có quy tắc cho phép cộng, chứng minh bằng cách nhân các lũy thừa của $e$ ra:
+Cũng có công thức cộng, chứng minh bằng cách nhân các lũy thừa của $e$ ra:
 
 $$
 \begin{aligned}
@@ -176,9 +176,9 @@ Sợi xích võng ít hơn hay nhiều hơn thì có hình $a\cosh\frac xa$ vớ
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | $\cosh x=\frac{e^x+e^{-x}}2$ | Vòi thứ nhất chạy xuôi và chạy ngược | Lấy riêng các ống số chẵn |
-| $\sinh x=\frac{e^x-e^{-x}}2$ | Các ống số lẻ ở lại | Độ dốc của sợi xích |
+| $\sinh x=\frac{e^x-e^{-x}}2$ | Còn các ống số lẻ ở lại | Độ dốc của sợi xích |
 | Cứ treo lên là parabol? | Nét sơn ở trên, xích ở dưới | Hỏi xem đường cong gánh gì |
-| $\cosh^2x-\sinh^2x=1$ | Đường tròn mở ra | Một điểm trên hypebol |
+| $\cosh^2x-\sinh^2x=1$ | Đường cong không trở lại | Một điểm trên hypebol |
 | $u=e^x$ | Hai số chưa biết còn một | Đường về bằng $\ln$ |
 
 ## Thử nghĩ xem
@@ -197,6 +197,6 @@ Sợi xích võng ít hơn hay nhiều hơn thì có hình $a\cosh\frac xa$ vớ
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Catenary" và "Joachim Jungius", MacTutor History of Mathematics, Đại học St Andrews.*
 
-**Người của những dòng sông.** Vincenzo Riccati, một tu sĩ dòng Tên, nghiên cứu các hàm số hyperbolic trong những cuốn sách in từ năm 1757 đến năm 1767. Ông tìm ra quy tắc cộng, đạo hàm và mối liên hệ của các hàm số này với hàm mũ. Người ta hay nêu Johann Heinrich Lambert là người đầu tiên, nhưng đến năm 1770 Lambert mới viết về chúng. Riccati cũng rất am hiểu về nước. Theo lệnh của chính quyền, ông làm các công trình chống lũ trên những con sông Reno, Po, Adige và Brenta. Công việc của ông đã giữ cho vùng đất quanh Venice và Bologna khỏi ngập.
+**Người của những dòng sông.** Vincenzo Riccati, một tu sĩ dòng Tên, nghiên cứu các hàm số hyperbolic trong những cuốn sách in từ năm 1757 đến năm 1767. Ông tìm ra công thức cộng, đạo hàm và mối liên hệ của các hàm số này với hàm mũ. Người ta hay nêu Johann Heinrich Lambert là người đầu tiên, nhưng đến năm 1770 Lambert mới viết về chúng. Riccati cũng rất am hiểu về nước. Theo lệnh của chính quyền, ông làm các công trình chống lũ trên những con sông Reno, Po, Adige và Brenta. Công việc của ông đã giữ cho vùng đất quanh Venice và Bologna khỏi ngập.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Vincenzo Riccati", MacTutor History of Mathematics, Đại học St Andrews.*

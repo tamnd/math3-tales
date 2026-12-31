@@ -6,9 +6,9 @@ from sums import HOOK, LAMP, painted
 
 TEXT = {
     'en': dict(
-        sep=', ', middle='metres from the middle', high='metres above the floor', paint='paint', chain='chain', hook='hook', slope='slope', length='length of the orange piece:', trust='(on trust)', half='half of e^x', lamp='lamp', circle='circle', hyper='hyperbola',
+        sep=', ', middle='metres from the middle', high='metres above the floor', paint='paint', chain='chain', hook='hook', slope='slope', length='length of the orange piece:', trust='(on trust)', half='half of eˣ', lamp='lamp', circle='circle', hyper='hyperbola',
         boxes=dict(halves=('Two halves of tap 1', 'cosh x and sinh x'), slopes=('The slopes', 'cosh′ = sinh'), one=('The squares', 'cosh² − sinh² = 1'), u=('One unknown', 'u + 1/u = 4'), chain=('The chain', 'shape on trust'),
-                   curve=('The hyperbola', 'a circle that opens'), back=('The way back', 'x = ln u')),
+                   curve=('The hyperbola', 'it never comes back'), back=('The way back', 'x = ln u')),
         titles=['A dashed parabola and a chain between two hooks at 3.76 metres. Both touch the height 1 in the middle, and the chain hangs lower in between',
                 'The rising curve of e to the x, the falling curve of e to the minus x, and halfway between them the curve of cosh x with its lowest point 1',
                 'The chain with the piece from the lowest point to one metre beside the middle in orange. The straight line that touches it there has the slope 1.1752',
@@ -17,17 +17,17 @@ TEXT = {
                 'The chain between its hooks with a dashed line at 2 metres. It meets the chain at 1.317 on both sides, and a lamp hangs on the right',
                 'A map with one box on top and three ways down: the slopes to the chain, the squares to the hyperbola, one unknown to the way back']),
     'vi': dict(
-        sep='; ', middle='cách điểm giữa, tính bằng mét', high='độ cao so với sàn, tính bằng mét', paint='nét sơn', chain='xích', hook='móc', slope='độ dốc', length='độ dài đoạn màu cam:', trust='(tạm tin)', half='một nửa của e^x', lamp='đèn', circle='đường tròn',
+        sep='; ', middle='cách điểm giữa, tính bằng mét', high='độ cao so với sàn, tính bằng mét', paint='nét sơn', chain='xích', hook='móc', slope='độ dốc', length='độ dài đoạn màu cam:', trust='(tạm tin)', half='một nửa của eˣ', lamp='đèn', circle='đường tròn',
         hyper='hypebol',
-        boxes=dict(halves=('Hai nửa của vòi 1', 'cosh x và sinh x'), slopes=('Độ dốc', 'cosh′ = sinh'), one=('Bình phương', 'cosh² − sinh² = 1'), u=('Một số chưa biết', 'u + 1/u = 4'), chain=('Sợi xích', 'hình dạng: tạm tin'),
-                   curve=('Đường hypebol', 'đường tròn mở ra'), back=('Đường về', 'x = ln u')),
+        boxes=dict(halves=('Hai nửa của vòi 1', 'cosh x và sinh x'), slopes=('Đạo hàm', 'cosh′ = sinh'), one=('Bình phương', 'cosh² − sinh² = 1'), u=('Một số chưa biết', 'u + 1/u = 4'), chain=('Sợi xích', 'hình dạng: tạm tin'),
+                   curve=('Đường hypebol', 'không bao giờ trở lại'), back=('Đường về', 'x = ln u')),
         titles=['Parabol nét đứt và sợi xích giữa hai cái móc ở độ cao 3,76 mét. Cả hai chạm độ cao 1 ở chính giữa, còn ở quãng giữa thì xích võng thấp hơn',
                 'Đường e mũ x đi lên, đường e mũ trừ x đi xuống, và ở chính giữa hai đường là cosh x với điểm thấp nhất bằng 1',
                 'Sợi xích có đoạn từ điểm thấp nhất đến chỗ cách điểm giữa một mét được tô màu cam. Đường thẳng chạm xích tại đó có độ dốc 1,1752',
                 'cosh x bắt đầu từ 1, sinh x bắt đầu từ 0. Từ x = 2 trở đi, cả hai đều sát đường nét đứt là một nửa của e mũ x',
                 'Bên trái là đường tròn với một điểm, bên phải là nhánh phải của hypebol ở giữa hai đường nét đứt, với điểm 1,543 và 1,175',
                 'Sợi xích giữa hai cái móc và một đường nét đứt ở độ cao 2 mét. Đường ấy gặp xích tại 1,317 ở cả hai bên, bên phải có treo một ngọn đèn',
-                'Sơ đồ có một ô ở trên và ba đường đi xuống: độ dốc đến sợi xích, bình phương đến hypebol, một số chưa biết đến đường về']),
+                'Sơ đồ có một ô ở trên và ba đường đi xuống: đạo hàm đến sợi xích, bình phương đến hypebol, một số chưa biết đến đường về']),
 }
 
 
@@ -101,8 +101,8 @@ def halves(t, num):
     s.line(*at(1.5, exp(-1.5)), *at(1.5, exp(1.5)), ORANGE, 2, '5 4')
     for f, colour in ((exp, INK), (lambda x: exp(-x), INK), (cosh, BLUE)):
         s.dot(*at(1.5, f(1.5)), colour, 5)
-    s.text(at(1.5, 0)[0] - 10, at(0, exp(1.5))[1] - 4, 'e^x', at='end', bold=True)
-    s.text(at(-1.5, 0)[0] + 12, at(0, exp(1.5))[1] - 4, 'e^(−x)', at='start', bold=True)
+    s.text(at(1.5, 0)[0] - 10, at(0, exp(1.5))[1] - 4, 'eˣ', at='end', bold=True)
+    s.text(at(-1.5, 0)[0] + 12, at(0, exp(1.5))[1] - 4, 'e⁻ˣ', at='start', bold=True)
     s.text(at(2, 0)[0] + 10, at(0, cosh(2))[1] + 5, 'cosh x', BLUE, at='start', bold=True)
     return s
 
@@ -124,11 +124,11 @@ def slope(t, num):
 def far(t, num):
     s = Sheet(700, 410)
     at = frame(s, (60, 40, 500, 300), (0, 1, 2, 3), (0, 2, 4, 6, 8, 10), 'x', '', num)
+    s.curve([at(k / 50, cosh(k / 50)) for k in range(150)], BLUE, 4)
+    s.curve([at(k / 50, sinh(k / 50)) for k in range(150)], ORANGE, 4)
     s.add('<g stroke-dasharray="8 5">')
     s.curve([at(k / 50, exp(k / 50) / 2) for k in range(150)], INK, 2)
     s.add('</g>')
-    s.curve([at(k / 50, cosh(k / 50)) for k in range(150)], BLUE, 3.5)
-    s.curve([at(k / 50, sinh(k / 50)) for k in range(150)], ORANGE, 3.5)
     s.text(at(1.2, 0)[0], at(0, 2.7)[1], 'cosh x', BLUE, bold=True)
     s.text(at(1.45, 0)[0], at(0, .95)[1], 'sinh x', ORANGE, bold=True)
     s.text(at(3, 0)[0] + 10, at(0, 9.9)[1], t['half'], at='start', bold=True, size=15)

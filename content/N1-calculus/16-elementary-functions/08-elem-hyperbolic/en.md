@@ -23,13 +23,13 @@ The gap is 15 centimetres at one place and 20 at another. No link was stuck, and
 
 ## The first tap, forward and backward
 
-The number 1.54 seemed familiar to Alice. In the quarrel of tanks 3 and 4, she had once asked what happens if nobody takes anything away. Then tank 3 at minute 1 would hold
+The number 1.54 seemed familiar to Alice. When tanks 3 and 4 quarrelled, Oliver had once put the chain on the wrong way, and then nobody took anything away. In that case tank 3 at minute 1 would stand at
 
 $$
 1+\frac12+\frac1{24}+\frac1{720}+\cdots=1.5431 .
 $$
 
-These are the even pipes of the first tap, and all of them fill. How do we get only the even pipes, without closing the odd ones by hand? The plumber opened the first tap once at $x$ and once at $-x$. In $e^{-x}$ each odd pipe has a minus. If we add both, the odd pipes cancel and the even pipes come twice. So we take half:
+These are the even pipes of the first tap, and all of them fill. How do we get only the even pipes, without closing the odd ones by hand? The plumber asked for the first tap at minute $x$ and also at minute $-x$, which is $x$ minutes before the start. In $e^{-x}$ each odd pipe has a minus. If we add both, the odd pipes cancel and the even pipes come twice. So we take half:
 
 $$
 \cosh x=\frac{e^x+e^{-x}}2=1+\frac{x^2}{2}+\frac{x^4}{24}+\cdots
@@ -53,11 +53,11 @@ The fourth column is the chain, at each place that Alice had measured. It also e
 
 ![Figure 2. The first tap forward, the first tap backward, and halfway between them the hyperbolic cosine.](figs/02-en.svg)
 
-Five measurements that fit are not a proof, however. That each free chain hangs like this, if one chooses the unit of length to suit it, we take on trust here. One can at least see where the reason sits, and for that we need the slopes.
+Five measurements that fit are not a proof, however. That each free chain hangs in this curve, only drawn larger or smaller, we take on trust here. One can at least see where the reason sits, and for that we need the slopes.
 
 ## What each link carries
 
-The slope of $e^{-x}$ is $-e^{-x}$, by the chain rule of Chapter 7. So the two halves change places when we take slopes:
+The slope of $e^{-x}$ is $-e^{-x}$, by the chain rule of Chapter 7. So if we take the slope of the sum, we get the difference, and the slope of the difference is the sum:
 
 $$
 \cosh'=\sinh,\qquad \sinh'=\cosh .
@@ -65,19 +65,19 @@ $$
 
 There is no minus sign anywhere. With cosine and sine there was one, and it brought the water back again and again.
 
-Now look at a link of the chain. At the lowest point the chain is level, and nothing hangs below it. Higher up, a link has to carry all the chain between itself and the lowest point, and it stands steeper the more it carries. For a chain of this size the slope at $x$ is exactly the number of metres of chain from the lowest point to there. (This too is on trust: the forces belong to physics, and the length of a curve to N2.) The slope of $\cosh$ at $x$ is $\sinh x$. So one metre from the middle the slope is 1.1752, and 1.1752 metres of chain hang below that link.
+Now look at a link of the chain. At the lowest point the chain is level, and nothing hangs below it. Higher up, a link has to carry all the chain between itself and the lowest point, and it stands steeper the more it carries. On our chain the rule is simple. A link that carries 1 metre of chain has the slope 1, and a link that carries 2 metres has the slope 2. (This too is on trust: the forces belong to physics, and the length of a curve to N2. On a larger chain the numbers are different.) The slope of $\cosh$ at $x$ is $\sinh x$. So one metre from the middle the slope is 1.1752, and that link carries 1.1752 metres of chain.
 
 ![Figure 3. One metre from the middle, the slope of the chain is as large as the length of the piece from the lowest point to there.](figs/03-en.svg)
 
-"Then give it something else to carry," Oliver said. He took wet towels from the laundry and hung them on the chain, one above each floor tile, eleven of them. The chain sank a little in the middle and rose at the sides, and with each towel it looked more like a parabola, though a slightly deeper one than his. He was half right after all. If the load is spread evenly along the floor, and the chain itself weighs almost nothing beside it, the curve is a parabola. The cables of a hanging bridge carry a heavy road in this way. Without its towels the chain went back to $\cosh$.
+"Then give it something else to carry," Oliver said. He took wet towels from the laundry and hung them on the chain, one above each floor tile, eleven of them. The chain sank a little in the middle and rose at the sides, and with each towel it looked more like a parabola, though a slightly deeper one than his. He was half right after all. If the load is spread evenly along the floor, and the chain itself weighs almost nothing beside it, a link twice as far from the middle carries twice as much. So the slope grows like $x$, and a curve with such a slope is a parabola. The cables of a hanging bridge carry a heavy road in this way. When the towels were gone, the chain went back to $\cosh$.
 
 ::: {.verse}
 **The Chain**
 
 | You drew the road I had to take
-| Before you asked me what I weigh.
+| Before you asked what links must bear.
 | I tried it once, for manners' sake,
-| And then I hung the other way.
+| And then I sank a little there.
 |
 | The highest links hold all below,
 | The lowest link is holding none.
@@ -85,11 +85,11 @@ Now look at a link of the chain. At the lowest point the chain is level, and not
 | Then ask the links, and ask each one.
 :::
 
-## A circle that opens
+## One minus sign
 
-Oliver wrote the four names on the wall in two rows, cos and sin, cosh and sinh, and said that somebody had added a letter and nothing more. Near 0 he is right: there one can hardly tell the new pair from the old one. Far out it is different. There $e^{-x}$ is almost nothing, and both new functions come close to half of the first tap. At $x=10$ each of them is about 11013.
+Oliver wrote four names on a towel in two rows, cos and sin, cosh and sinh, and said that somebody had added a letter and nothing more. Near 0 he is right: there one can hardly tell the new pair from the old one. Far out to the right it is different. There $e^{-x}$ is almost nothing, and both new functions come close to half of the first tap. (To the left $\cosh$ rises in the same way, and $\sinh$ falls below every depth.) At $x=10$ each of them is about 11013.
 
-![Figure 4. The two halves start like cosine and sine at 0. Far out both come close to half of the first tap (dashed).](figs/04-en.svg)
+![Figure 4. The two halves start like cosine and sine at 0. Far out to the right both come close to half of the first tap (dashed).](figs/04-en.svg)
 
 For cosine and sine we also have $\cos^2x+\sin^2x=1$. What do the new ones do? Add them, and the odd pipes and the even pipes make the first tap again. Subtract them, and they make the first tap backward:
 
@@ -112,7 +112,7 @@ At $x=1$ this is $2.381-1.381$. The one minus sign changes the whole picture. Th
 | Made of | even and odd pipes with changing signs | even and odd pipes, all with plus |
 | Slopes | $\cos'=-\sin$, $\sin'=\cos$ | $\cosh'=\sinh$, $\sinh'=\cosh$ |
 | Squares | $\cos^2+\sin^2=1$ | $\cosh^2-\sinh^2=1$ |
-| Size | always between $-1$ and $1$ | grow without end |
+| Size | always between $-1$ and $1$ | $\cosh x\ge1$, $\sinh$ takes each value |
 | Rhythm | again after $2\pi$ | no value of $\sinh$ comes twice |
 
 ## A lamp at two metres
@@ -129,7 +129,7 @@ $$
 x=\ln(2+\sqrt3)=1.317,\qquad x=\ln(2-\sqrt3)=-1.317 .
 $$
 
-There are two places, one on each side, as there should be on such a chain. The lamp got the right one. No new key was needed for this door, the logarithm opened it. For the sine nobody has such a formula with real numbers, and why the two families are nevertheless so close to each other is a story for complex numbers.
+There are two places, one on each side, as there should be on such a chain. The lamp got the one on the right. So the way back from $\cosh$ needs no new function, the logarithm is enough. Why the two families look so much alike, although one of them turns in a circle, is a story for the complex numbers.
 
 ![Figure 6. The chain is 2 metres high at two places. The lamp hangs at one of them.](figs/06-en.svg)
 
@@ -137,7 +137,7 @@ There are two places, one on each side, as there should be on such a chain. The 
 
 ![Figure 7. The two halves of the first tap lead to three things that do not need each other: the slopes with the chain, the hyperbola, and the way back with a logarithm.](figs/07-en.svg)
 
-The plumber painted over the parabola. In the evening she put the last two names on the wall, and then she pushed a tall cabinet out of the store. It has drawers for brass fittings, and each drawer carries a number: in drawer 7 lie all the pieces whose length is a whole number of sevenths. There are always more drawers, however far you walk along it. She had an order for two fittings, one of length $e$ and one of length $\pi$. In which drawers should they look?
+The plumber painted over the parabola. In the evening she pushed a tall cabinet out of the store. It has drawers for brass fittings, and each drawer carries a number: in drawer 7 lie all the pieces whose length is a whole number of sevenths. There are always more drawers, however far you walk along it. She had an order for two fittings, one of length $e$ and one of length $\pi$. In which drawers should they look?
 
 ## The mathematical secret
 
@@ -178,7 +178,7 @@ A chain that hangs flatter or deeper has the shape $a\cosh\frac xa$ with some $a
 | $\cosh x=\frac{e^x+e^{-x}}2$ | The first tap forward and backward | The even pipes alone |
 | $\sinh x=\frac{e^x-e^{-x}}2$ | The odd pipes are left | The slope of the chain |
 | Each hanging curve a parabola? | Paint above, chain below | Ask what the curve carries |
-| $\cosh^2x-\sinh^2x=1$ | The circle that opens | A point on the hyperbola |
+| $\cosh^2x-\sinh^2x=1$ | A curve that never comes back | A point on the hyperbola |
 | $u=e^x$ | One unknown number for two | The way back with $\ln$ |
 
 ## Think about it
