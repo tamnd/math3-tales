@@ -1,96 +1,193 @@
-"""The pictures of F1 1.1: the first gate, the box from the inside, the line of chalk and the turning signs."""
-from math import cos, pi, sin
+"""The pictures of tale 1.1. Run: uv run tools/tales.py figs F1/01-01"""
+from kit import cat, person
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import EVENS, HOLE
 
-from kit import GOLD, INK, PAPER, RED, SKIN, SOFT, arrow, cat, line, person, save, text
+TEXT = {
+    "en": dict(
+        titles=["The toll house with an oak box, a white bar and the guard of the train", "Five things that are put into the box, and where each one goes",
+                "Bars for the even numbers from 4 to 26, each made of two primes", "A sentence with a hole, and three numbers that fill it",
+                "The paper goes from the drawer True to the drawer False and back", "Three questions to a sentence, and the two drawers at the end"],
+        board=["TOLL", "No coins.", "One sentence each."], box="box", guard="Vernaxa", bar="bar",
+        put=["a coin", "When does the night train leave?", "Open the bar!", "7 is a prime number.", "2 + 2 = 5."],
+        back="comes back", true="True", false="False", why=["claims nothing", "only asks", "only wants", "it is so", "it is not so"],
+        next="and the next?", first="smaller prime", second="other prime",
+        hole="A sentence with a hole", put_in="put in", value="value", t="T", f="F",
+        liar="This sentence is false.", so_false="It says it is false,|and that is so.", so_true="It says it is false,|and that is not so.",
+        q=["Does it claim|something?", "Is every hole filled|and every word sharp?", "Does it leave its|own truth alone?"],
+        no="no", yes="yes", out=["a question, an order", "x + 1 = 3, a large number", "This sentence is false."],
+        st="statement", tray="We do not know which? Then it waits in the tray."),
+    "vi": dict(
+        titles=["Trạm gác với chiếc hộp gỗ sồi, thanh chắn trắng và cô trưởng tàu", "Năm thứ được bỏ vào hộp và chỗ đến của từng thứ",
+                "Các cột cho số chẵn từ 4 đến 26, cột nào cũng ghép từ hai số nguyên tố", "Một câu có lỗ hổng và ba số lấp vào lỗ",
+                "Tờ giấy chạy từ ngăn Đúng sang ngăn Sai rồi quay lại", "Ba câu hỏi dành cho một câu, và hai ngăn kéo ở cuối"],
+        board=["TRẠM GÁC", "Không nhận tiền.", "Mỗi người một câu."], box="hộp", guard="Vernaxa", bar="thanh chắn",
+        put=["một đồng xu", "Chuyến tàu đêm chạy lúc mấy giờ?", "Mở thanh chắn ra!", "7 là số nguyên tố.", "2 + 2 = 5."],
+        back="bị trả lại", true="Đúng", false="Sai", why=["chẳng nói điều gì", "chỉ hỏi", "chỉ ra lệnh", "đúng là như thế", "không phải như thế"],
+        next="còn số sau?", first="số nguyên tố nhỏ", second="số nguyên tố kia",
+        hole="Một câu có lỗ hổng", put_in="lấp bằng", value="giá trị", t="Đ", f="S",
+        liar="Câu này sai.", so_false="Câu ấy bảo mình sai,|và quả đúng là thế.", so_true="Câu ấy bảo mình sai,|mà không phải thế.",
+        q=["Có khẳng định|điều gì không?", "Lỗ nào cũng đã lấp,|chữ nào cũng rõ?", "Có để yên sự đúng sai|của chính mình không?"],
+        no="không", yes="có", out=["câu hỏi, mệnh lệnh", "x + 1 = 3, một số lớn", "Câu này sai."],
+        st="mệnh đề", tray="Chưa biết ngăn nào? Vậy thì đợi trong khay."),
+}
+WOOD, DARK, GREEN = "#c9a36b", "#8a6236", "#2f6b4a"
 
-FOG, FAR, OAK, DARK, BRASS, IRON = '#e7e8e3', '#d3d7d2', '#6b4a32', '#4a3323', '#c9a13b', '#4b5058'
-VERNAXA = ('officer', dict(h=112, coat='#3c7048', hair='#9a5a2e'))
+
+def lines(s, x, y, words, **how):
+    for i, part in enumerate(words.split("|")):
+        s.text(x, y + i * 19, part, **how)
 
 
-def dovenn(x, y, s=1.0, look=1, arm=-62):
-    """The toll keeper: tall and thin, a long grey coat, ink on the cuffs."""
-    a = arm*pi/180; ax, ay = 6+44*cos(a), -114-44*sin(a); cx, cy = 6+34*cos(a), -114-34*sin(a)
-    g = f'<g transform="translate({x} {y}) scale({s*look} {s})">'+''.join(f'<path d="M{d} -22 V-3 H{d+11}" fill="none" stroke="{INK}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>' for d in (-6, 5))
-    g += '<path d="M-8 -118 L8 -118 L12 -20 L-13 -20 Z" fill="#85868d" stroke="#85868d" stroke-width="6" stroke-linejoin="round"/><path d="M3 -118 L4 -20" stroke="#5f6068" stroke-width="1.5"/>'
-    g += ''.join(f'<circle cx="8" cy="{y0}" r="1.8" fill="{INK}"/>' for y0 in (-100, -84, -68))
-    g += f'<path d="M6 -114 L{ax:.1f} {ay:.1f}" stroke="{PAPER}" stroke-width="11" stroke-linecap="round"/><path d="M6 -114 L{cx:.1f} {cy:.1f}" stroke="#74757d" stroke-width="8" stroke-linecap="round"/><path d="M{cx:.1f} {cy:.1f} L{ax:.1f} {ay:.1f}" stroke="#2b3a67" stroke-width="8"/><circle cx="{ax:.1f}" cy="{ay:.1f}" r="4.6" fill="{SKIN}"/>'
-    g += f'<ellipse cx="1" cy="-139" rx="13" ry="17" fill="{SKIN}"/><path d="M12 -141 L20 -134 L12 -132 Z" fill="{SKIN}"/><path d="M-13 -136 C-18 -156 0 -162 13 -152 C4 -152 -6 -150 -8 -138 Z" fill="#4d4540"/>'
-    return g+f'<circle cx="5" cy="-142" r="1.7" fill="{INK}"/><circle cx="11" cy="-142" r="1.7" fill="{INK}"/><path d="M5 -128 h8" stroke="{INK}" stroke-width="1.4" stroke-linecap="round"/></g>'
+def guard(x, y, s=1.0, look=1, arm=None):
+    """Vernaxa: short, with a long green coat, a cap and a whistle on a string."""
+    top = y - 112 * s
+    return person(("officer", dict(h=112, coat=GREEN, hair="#5a3a22")), x, y, s, look, arm) + (
+        f'<path d="M{x - 5 * look} {top + 34 * s} L{x + 3 * look} {top + 58 * s} L{x + 9 * look} {top + 35 * s}" fill="none" stroke="#fff" stroke-width="1.5"/>'
+        f'<circle cx="{x + 3 * look}" cy="{top + 60 * s}" r="4" fill="#e3b23c"/>')
 
 
-def scribble(x, y, w, c=INK, k=1.6):
-    """A line of writing that cannot be read."""
-    n = max(2, int(w/7)); return f'<path d="M{x:.1f} {y:.1f} '+' '.join(f'q{w/n/2:.1f} {-5 if i % 3 else -8} {w/n:.1f} 0' for i in range(n))+f'" fill="none" stroke="{c}" stroke-width="{k}" stroke-linecap="round"/>'
+def house(t, num):
+    s, g = Sheet(700, 300), 250
+    s.line(0, g, 700, g, GREY, 2)
+    s.rect(24, 110, 150, 140, "#efe3cd", INK, 1.5)
+    s.poly([(12, 112), (99, 52), (186, 112)], "#a8492e", INK, 1.5)
+    s.rect(136, 48, 18, 38, "#a8492e", INK, 1.5)
+    for x, y, r in ((150, 36, 7), (160, 24, 9), (176, 14, 10)):
+        s.dot(x, y, "#d9d9d9", r)
+    s.rect(34, 126, 130, 74, "#fff", INK, 1.5, r=3)
+    s.text(99, 146, t["board"][0], bold=True, size=15)
+    s.text(99, 167, t["board"][1], size=14)
+    s.text(99, 187, t["board"][2], size=14)
+    s.add(person("alice", 222, g, look=1), person("oliver", 282, g, look=1, arm=5))
+    s.rect(330, 150, 100, 100, WOOD, INK, 2, r=4)
+    s.rect(350, 164, 60, 7, INK, r=2)
+    for y in (184, 212):
+        s.rect(342, y, 76, 22, "#dcbb87", INK, 1.2, r=2)
+        s.dot(380, y + 11, DARK, 3.5)
+    s.path("M364 148a16 16 0 0 1 32 0z", "#e3b23c", INK, 1.5)
+    s.dot(380, 129, INK, 3)
+    s.add(guard(474, g, look=-1, arm=-20))
+    s.rect(528, 150, 14, 100, "#fff", INK, 1.5)
+    s.rect(516, 164, 176, 13, "#fff", INK, 1.5, r=5)
+    for x in (560, 610, 660):
+        s.rect(x, 164, 18, 13, ORANGE)
+    for x in range(560, 700, 26):
+        s.line(x, 262, x + 12, 262, DARK, 5)
+    s.line(552, 256, 700, 256, INK, 2.5)
+    s.text(380, 272, t["box"], size=15)
+    s.text(474, 272, t["guard"], size=15)
+    s.text(616, 152, t["bar"], size=15)
+    return s
 
 
-def paper(x, y, s='', turn=0, w=62, h=34, c=PAPER):
-    inner = text(0, 6, s, 17) if s else scribble(-w/2+8, -3, w-16)+scribble(-w/2+8, 9, w-24)
-    return f'<g transform="translate({x} {y}) rotate({turn})"><rect x="{-w/2}" y="{-h/2}" width="{w}" height="{h}" fill="{c}" stroke="{INK}" stroke-width="1.2"/>{inner}</g>'
+def slips(t, num):
+    s = Sheet(700, 292)
+    for i, (words, why) in enumerate(zip(t["put"], t["why"], strict=True)):
+        y, good = 14 + i * 54, i > 2
+        s.rect(16, y, 270, 42, "#fff", INK, 1.5, r=3)
+        s.text(151, y + 27, words, size=15, italic=i > 0)
+        s.arrow(294, y + 21, 340, y + 21, INK, 2)
+        s.text(424, y + 26, why, size=15)
+        s.arrow(508, y + 21, 552, y + 21, BLUE if good else ORANGE, 2.5, dash="" if good else "6 5")
+        if good:
+            s.rect(560, y, 126, 42, WOOD, INK, 1.5, r=4)
+            s.text(623, y + 27, t["true"] if i == 3 else t["false"], bold=True)
+        else:
+            s.text(623, y + 27, t["back"])
+    return s
 
 
-def fog(*bands): return ''.join(f'<ellipse cx="{x}" cy="{y}" rx="{rx}" ry="{ry}" fill="#f6f6f2" opacity="{o}"/>' for x, y, rx, ry, o in bands)
+def sums(t, num):
+    s, base, u = Sheet(700, 322), 268, 7.6
+    for i, (n, (p, q)) in enumerate(EVENS.items()):
+        x = 24 + i * 46
+        s.rect(x, base - p * u, 34, p * u - 1, BLUE, opacity=.85)
+        s.rect(x, base - n * u, 34, q * u - 1, ORANGE, opacity=.55)
+        s.text(x + 17, base - p * u / 2 + 5, p, "#fff", size=15, bold=True)
+        s.text(x + 17, base - p * u - q * u / 2 + 5, q, size=15, bold=True)
+        s.text(x + 17, base + 21, n, size=15)
+    s.line(16, base, 690, base, INK, 1.5)
+    x = 24 + 12 * 46
+    s.rect(x, base - 28 * u, 34, 28 * u, "none", GREY, 1.5)
+    s.text(x + 17, base - 100, "?", size=22, bold=True)
+    s.text(x + 17, base + 21, 28, size=15)
+    s.text(x + 90, base - 100, "?", size=22, bold=True, colour=GREY)
+    s.text(x + 62, base - 28 * u - 14, t["next"], size=15)
+    s.rect(24, 16, 14, 14, BLUE, opacity=.85)
+    s.text(44, 28, t["first"], at="start", size=15)
+    s.rect(24, 40, 14, 14, ORANGE, opacity=.55)
+    s.text(44, 52, t["second"], at="start", size=15)
+    s.text(350, 312, " ,  ".join(f"{n} = {p} + {q}" for n, (p, q) in list(EVENS.items())[:4]), size=15)
+    return s
 
 
-# ---- 1: the gate lifts for the train
-b = [f'<rect width="760" height="400" fill="{FOG}"/>', f'<path d="M0 250 C120 190 230 226 330 196 C470 160 600 206 760 178 V400 H0 Z" fill="{FAR}"/>', '<rect y="318" width="760" height="82" fill="#b9bfae"/>']
-b += [line(0, 312, 760, 312, '#8a7a68', 9)]+[line(x, 322, x, 312, '#6d5d4c', 5) for x in range(8, 760, 22)]+[line(0, 305, 760, 305, '#55595f', 3)]
-b += ['<rect x="596" y="244" width="120" height="50" rx="4" fill="#8d9aa0"/><rect x="690" y="222" width="34" height="72" rx="3" fill="#7f8c92"/><rect x="622" y="222" width="12" height="24" fill="#7f8c92"/>', '<rect x="612" y="236" width="18" height="10" fill="#7f8c92"/>']
-b += [f'<circle cx="{x}" cy="294" r="11" fill="#77838a"/>' for x in (618, 650, 704)]
-b += [fog((600, 200, 50, 22, .9), (560, 176, 60, 26, .8), (690, 270, 110, 60, .5))]
-b += ['<rect x="250" y="226" width="196" height="66" rx="5" fill="#8f3b34" stroke="#5b2a26" stroke-width="2"/><rect x="242" y="216" width="212" height="13" rx="5" fill="#4b4f55"/>', line(446, 288, 600, 288, '#55595f', 5)]
-b += [f'<rect x="{x}" y="242" width="28" height="26" rx="3" fill="#ffe9a8" stroke="#5b2a26" stroke-width="1.5"/>' for x in (266, 310, 354, 402)]+[f'<circle cx="{x}" cy="295" r="11" fill="{INK}"/><circle cx="{x}" cy="295" r="4" fill="#9a9a94"/>' for x in (276, 306, 396, 426)]
-b += [f'<path d="M462 58 H566 V196 H462 Z" fill="none" stroke="{IRON}" stroke-width="6"/>']+[line(x, 40, x, 206, IRON, 6) for x in (479, 496, 513, 530, 547)]+[line(462, y, 566, y, IRON, 5) for y in (96, 146)]
-b += [f'<path d="M{x-5} 204 h10 l-5 14 Z" fill="{IRON}"/>' for x in (479, 496, 513, 530, 547)]
-for x in (430, 566): b += [f'<rect x="{x}" y="20" width="34" height="304" fill="#8b8f8a" stroke="#6a6d69" stroke-width="1.5"/>']+[line(x, y, x+34, y, '#767a75', 1.4) for y in range(50, 320, 30)]
-b += [fog((500, 10, 220, 52, .95), (330, 26, 200, 44, .8), (690, 30, 160, 50, .8), (60, 300, 130, 26, .55))]
-b += [person(VERNAXA, 66, 384, 1.1, 1, 40), f'<circle cx="112" cy="272" r="4" fill="{BRASS}"/>', person('oliver', 142, 386, 1.0, 1, 24), person('alice', 208, 388, 1.0, 1, -50), person('abel', 296, 388, .98, 1, -20), cat(362, 390, .8)]
-b += [f'<path d="M{x} 382 q3 -5 12 -1 l2 6 h-15 Z" fill="#c2563a"/>' for x in (286, 300)]
-b += ['<rect x="238" y="340" width="13" height="25" fill="#7fae7c" stroke="#3b3a36" transform="rotate(-20 244 352)"/>']
-save('1-gate.svg', 760, 400, b, 'A small train rolls through a high iron gate that is lifted just far enough. The guard in the long green coat, Oliver, Alice, the professor in red socks and the cat stand in the fog and look after it')
+def hole(t, num):
+    s = Sheet(700, 246)
+    s.text(140, 34, t["hole"], bold=True)
+    s.rect(28, 84, 224, 64, "#fff", INK, 2, r=5)
+    s.rect(50, 96, 44, 40, "#fff", ORANGE, 2.5, r=6)
+    s.text(72, 122, "x", italic=True, size=20)
+    s.text(168, 123, "+  1  =  3", size=22)
+    s.text(402, 34, t["put_in"], bold=True, size=15)
+    s.text(620, 34, t["value"], bold=True, size=15)
+    for i, (x, ok) in enumerate(HOLE.items()):
+        y = 52 + i * 62
+        s.arrow(262, 116, 366, y + 22, GREY, 2)
+        s.rect(378, y, 48, 44, ORANGE, r=6, opacity=.25)
+        s.text(402, y + 29, x, size=20, bold=True)
+        s.text(512, y + 29, f"{x} + 1 = 3", size=18)
+        s.rect(596, y, 48, 44, BLUE if ok else "#fff", INK, 1.5, r=4)
+        s.text(620, y + 29, t["t"] if ok else t["f"], "#fff" if ok else INK, size=18, bold=True)
+    return s
 
-# ---- 2: the box from the inside
-b = ['<rect width="760" height="430" fill="#efe9dc"/><rect y="372" width="760" height="58" fill="#cbbfa6"/>', line(0, 372, 760, 372, '#a99c82', 2)]
-b += [f'<rect x="196" y="70" width="368" height="316" rx="8" fill="{DARK}" stroke="{INK}" stroke-width="2"/><rect x="212" y="86" width="336" height="284" fill="#caa57c"/>', *(line(212, y, 548, y, '#b98f63', 1.4) for y in range(116, 370, 32))]
-b += [f'<path d="M322 22 H438 L398 74 H362 Z" fill="{BRASS}" stroke="{INK}" stroke-width="1.6"/><ellipse cx="380" cy="22" rx="58" ry="9" fill="#8f7024" stroke="{INK}" stroke-width="1.6"/><rect x="362" y="74" width="36" height="34" fill="{BRASS}" stroke="{INK}" stroke-width="1.4"/>']
-for x, k in ((226, '#ffffff'), (396, '#1f1d1b')):
-    b += [f'<rect x="{x}" y="270" width="138" height="84" fill="#8a6242" stroke="{INK}" stroke-width="1.8"/><rect x="{x+8}" y="262" width="122" height="22" fill="#5a3f2b"/>']
-    if x == 226: b += [paper(284, 262, '', -6, 78)]
-    else: b += [paper(482, 260, '2+2=5', 5, 84)]
-    b += [f'<rect x="{x}" y="280" width="138" height="74" fill="#96704e" stroke="{INK}" stroke-width="1.8"/><circle cx="{x+69}" cy="316" r="13" fill="{k}" stroke="{INK}" stroke-width="2"/>']
-b += [f'<g stroke-dasharray="5 6" fill="none" stroke="{RED}" stroke-width="3" stroke-linecap="round"><path d="M296 236 C300 130 456 130 462 226"/><path d="M462 236 C440 176 320 176 300 236"/></g>', arrow(461, 214, 463, 234, RED, 3, 15), arrow(303, 222, 297, 238, RED, 3, 15), paper(380, 150, '?', -14, 60, 38)]
-b += [f'<path d="M{x} {y} q10 -10 2 -20 q-8 -10 2 -20" fill="none" stroke="#a9a08d" stroke-width="3" stroke-linecap="round"/>' for x, y in ((182, 74), (578, 70), (166, 104), (590, 106))]
-b += [cat(380, 386, 1.0), person('oliver', 74, 414, 1.25, 1, 30), person('alice', 148, 416, 1.2, 1, -40), dovenn(668, 414, 1.3, -1, 55)]
-save('2-inside.svg', 760, 430, b, 'The oak box cut open. In the drawer with the white knob lies one paper, in the drawer with the black knob lies the paper 2+2=5, the cat sits in front of the place between them, and one more paper jumps in a circle from drawer to drawer. Oliver and Alice look on, and the toll keeper raises his hand')
 
-# ---- 3: under the box
-b = ['<rect width="760" height="400" fill="#2c2622"/><rect y="150" width="760" height="120" fill="#d9d2c0"/>', '<rect y="262" width="760" height="138" fill="#5a4b3d"/>', *(line(380+(x-380)*.55, 262, x, 400, '#4a3d32', 2) for x in range(-300, 1100, 90))]
-b += [f'<g transform="translate({x} 268)"><path d="M-9 -130 V-6 M13 -130 V-6" stroke="{k}" stroke-width="{w}"/>{f}</g>' for x, k, w, f in ((612, '#5d5e66', 17, f'<path d="M-2 6 V-14 C-20 -20 -30 -14 -62 -8 Q-72 6 -62 6 Z M22 6 V-14 C40 -20 50 -14 82 -8 Q92 6 82 6 Z" fill="{INK}" stroke="#8d8577" stroke-width="1.5"/>'), (470, '#5b4d78', 15, '<path d="M-18 0 q0 -14 14 -14 l12 14 Z M4 0 q0 -14 14 -14 l12 14 Z" fill="#c2563a"/>'), (330, '#4a4a55', 11, '<path d="M-16 0 q0 -12 12 -12 l9 12 Z M7 0 q0 -12 12 -12 l9 12 Z" fill="#6b4a32"/>'))]
-b += [cat(210, 268, .9), f'<path d="M0 0 H760 L650 182 H110 Z" fill="{OAK}"/>', '<circle cx="400" cy="120" r="150" fill="#ffd97a" opacity=".16"/><circle cx="400" cy="110" r="90" fill="#ffe08a" opacity=".16"/>']
-b += [line(380+(x-380)*1.41, 0, x, 182, DARK, 2) for x in range(150, 640, 60)]+[f'<path d="M0 0 H760 L650 182 H110 Z" fill="none" stroke="{INK}" stroke-width="2"/>', f'<rect x="104" y="180" width="552" height="12" fill="{DARK}"/>']
-b += [f'<g transform="rotate(-3 380 90)">{scribble(206, 82, 92, "#f3efe4", 3)}{scribble(312, 80, 66, "#f3efe4", 3)}{scribble(394, 80, 80, "#f3efe4", 3)}{scribble(236, 128, 60, "#f3efe4", 3)}{scribble(312, 126, 96, "#f3efe4", 3)}{text(436, 132, "2", 38, "#f3efe4")}</g>']
-b += ['<circle cx="438" cy="318" r="86" fill="#ffd97a" opacity=".18"/>', f'<g transform="translate(150 350) rotate(90)">{person("alice", 0, 0, 1.55, -1, 20)}</g>']
-b += [f'<path d="M424 326 C424 298 456 298 456 326" fill="none" stroke="{BRASS}" stroke-width="3"/><rect x="422" y="326" width="36" height="42" rx="4" fill="#ffe08a" stroke="{BRASS}" stroke-width="4"/><path d="M440 360 q-9 -10 0 -24 q9 14 0 24" fill="#e58a2b"/><rect x="418" y="366" width="44" height="8" rx="2" fill="{BRASS}"/>']
-save('3-chalk.svg', 760, 400, b, 'Alice lies on the floor under the box with a lantern and looks up at a line of chalk writing that ends with a 2. Outside one sees the feet of Oliver, of the professor in red socks and of the toll keeper, whose shoes are very large, and the cat looks in')
+def loop(t, num):
+    s = Sheet(700, 300)
+    for x, words in ((30, t["true"]), (520, t["false"])):
+        s.rect(x, 104, 150, 92, WOOD, INK, 2, r=6)
+        s.rect(x + 14, 118, 122, 64, "#dcbb87", INK, 1.2, r=3)
+        s.text(x + 75, 156, words, bold=True, size=18)
+    s.rect(248, 130, 204, 40, "#fff", INK, 1.5, r=3)
+    s.text(350, 156, t["liar"], italic=True)
+    s.path("M112 98 C180 40 500 40 574 88", stroke=INK, width=2.5)
+    s.arrow(574, 88, 588, 99, INK, 2.5)
+    s.path("M588 202 C520 262 200 262 126 212", stroke=INK, width=2.5)
+    s.arrow(126, 212, 112, 201, INK, 2.5)
+    lines(s, 350, 82, t["so_false"], size=15)
+    lines(s, 350, 210, t["so_true"], size=15)
+    return s
 
-# ---- 4: the signs turn
-b = ['<defs><radialGradient id="m"><stop offset="0" stop-color="#fffbe6" stop-opacity=".55"/><stop offset="1" stop-color="#fffbe6" stop-opacity="0"/></radialGradient></defs>', '<rect width="760" height="420" fill="#2a3450"/>']
-b += [f'<circle cx="{x}" cy="{y}" r="1.4" fill="#fff" opacity=".8"/>' for x, y in ((60, 40), (130, 90), (220, 34), (300, 66), (480, 30), (560, 84), (720, 60), (690, 130))]
-b += ['<circle cx="612" cy="70" r="120" fill="url(#m)"/><circle cx="612" cy="70" r="26" fill="#fff6d6"/>', '<path d="M0 250 C110 170 210 214 290 180 C390 140 470 206 560 176 C640 150 700 180 760 166 V420 H0 Z" fill="#3b4763"/><path d="M0 306 C180 264 300 296 400 284 C540 268 660 290 760 276 V420 H0 Z" fill="#4b5a63"/>']
-b += [f'<path d="{d}" fill="#b7ab8f"/>' for d in ('M330 420 C330 340 250 320 150 262 C120 244 110 226 104 212 L112 210 C126 236 160 252 200 268 C330 316 400 340 420 420 Z', 'M340 420 C380 330 520 270 548 190 H558 C540 280 440 340 430 420 Z', 'M350 420 C400 350 540 326 630 278 C672 254 688 236 696 212 L705 214 C700 246 680 272 646 292 C540 342 450 350 440 420 Z')]
-b += [f'<rect x="{x-9}" y="{y-5}" width="18" height="8" fill="#d8d2c2"/><rect x="{x+4}" y="{y-13}" width="3" height="9" fill="{GOLD}"/>' for x, y in ((108, 212), (553, 188), (701, 212))]
-b += [fog((160, 330, 210, 24, .16), (600, 344, 230, 28, .16), (420, 226, 200, 18, .10))]
-b += ['<g transform="translate(77 78.4) scale(.8)">', f'<rect x="378" y="96" width="14" height="296" fill="#8a6242" stroke="{INK}" stroke-width="1.5"/><circle cx="385" cy="92" r="10" fill="{BRASS}" stroke="{INK}"/>']
-for i, (y, turn, side, wide) in enumerate(((124, -13, 1, 150), (152, 9, -1, 138), (184, 15, 1, 122), (214, -10, -1, 152), (248, 6, 1, 140), (280, 14, -1, 112))):
-    b += [f'<g transform="translate(385 {y}) rotate({turn}) scale({side} 1)"><path d="M-14 -12 H{wide} L{wide+18} 0 L{wide} 12 H-14 Z" fill="{("#e8dcc0", "#dccba6")[i % 2]}" stroke="{INK}" stroke-width="1.6"/>{scribble(14, 3, wide-26, "#5a4632", 2)}</g>']
-for y, turn, side, wide in ((124, -13, 1, 150), (152, 9, -1, 138), (184, 15, 1, 122), (214, -10, -1, 152), (248, 6, 1, 140), (280, 14, -1, 112)):
-    b += [f'<g transform="translate(385 {y}) rotate({turn}) scale({side} 1)" fill="none" stroke="#dfe6f5" stroke-width="2.6" stroke-linecap="round" opacity=".8"><path d="M{wide+26} 10 q3 -10 0 -20 M{wide+36} 7 q2 -7 0 -14"/></g>']
-b += ['</g>']
-b += [f'<path d="{d}" fill="none" stroke="#dfe6f5" stroke-width="2.4" stroke-linecap="round" opacity=".55"/>' for d in ('M40 140 H190 q22 0 18 -18 q-6 -14 -18 -4', 'M20 164 H120', 'M560 130 H716 q20 0 16 -16 q-6 -12 -16 -4', 'M590 152 H680')]
-save('4-signs.svg', 760, 420, b, 'A crossroads in the moonlight. A post with six arms stands in front of three roads that go up to three small platforms, and the wind turns all the arms')
 
-# ---- the still of the play
-b = [f'<rect width="620" height="300" fill="#efe9dc"/><rect y="262" width="620" height="38" fill="#cbbfa6"/><rect x="150" y="66" width="320" height="206" rx="8" fill="{OAK}" stroke="{INK}" stroke-width="2"/>']
-b += [f'<path d="M256 20 H364 L328 68 H292 Z" fill="{BRASS}" stroke="{INK}" stroke-width="1.6"/><ellipse cx="310" cy="20" rx="54" ry="8" fill="#8f7024" stroke="{INK}" stroke-width="1.6"/>', paper(310, 116, '?', -8, 84, 46)]
-b += [f'<rect x="{x}" y="168" width="126" height="62" rx="3" fill="#96704e" stroke="{INK}" stroke-width="1.8"/><circle cx="{x+63}" cy="199" r="13" fill="{k}" stroke="{INK}" stroke-width="2"/>' for x, k in ((172, '#ffffff'), (322, '#1f1d1b'))]
-b += [arrow(276, 130, 240, 160, RED, 3, 14), arrow(344, 130, 380, 160, RED, 3, 14), f'<rect x="262" y="244" width="96" height="20" fill="{SOFT}" stroke="{INK}" stroke-width="1.6"/>', arrow(310, 238, 310, 288, '#5a4632', 3, 13), person('oliver', 84, 288, 1.2, 1, 34), dovenn(540, 290, 1.12, -1, -50)]
-save('play-still.svg', 620, 300, b, 'The oak box with a white knob, a black knob and a flap at the bottom, and in front of it a paper with a question mark. Oliver and the toll keeper stand beside it')
+def needs(t, num):
+    s = Sheet(700, 470)
+    for i, (q, out) in enumerate(zip(t["q"], t["out"], strict=True)):
+        y = 14 + i * 98
+        s.rect(40, y, 230, 62, SAND, INK, 1.5, r=9)
+        lines(s, 155, y + 27, q, bold=True, size=15)
+        s.arrow(274, y + 31, 390, y + 31, ORANGE, 2.5, dash="6 5")
+        s.text(330, y + 22, t["no"], size=15)
+        s.text(400, y + 36, out, at="start", italic=True, size=15)
+        s.arrow(155, y + 64, 155, y + 95, INK, 2.5)
+        s.text(166, y + 85, t["yes"], at="start", size=15)
+    s.rect(80, 308, 150, 42, BLUE, INK, 1.5, r=9, opacity=.2)
+    s.text(155, 334, t["st"], bold=True)
+    for x, words in ((52, t["true"]), (168, t["false"])):
+        s.arrow(155, 352, x + 45, 384, INK, 2)
+        s.rect(x, 388, 90, 38, WOOD, INK, 1.5, r=4)
+        s.text(x + 45, 413, words, bold=True)
+    s.rect(300, 388, 386, 38, "#fff", GREY, 1.5, r=4)
+    s.text(493, 412, t["tray"], size=14)
+    s.line(264, 407, 296, 407, GREY, 1.5, dash="4 4")
+    s.add(cat(640, 380, .75))
+    return s
+
+
+def draw(lang, t, num):
+    pictures = (house, slips, sums, hole, loop, needs)
+    for n, (picture, title) in enumerate(zip(pictures, t["titles"], strict=True), 1):
+        picture(t, num).save(f"{n:02d}", lang, title)
+
+
+if __name__ == "__main__":
+    both(draw, TEXT)

@@ -1,354 +1,178 @@
 ---
 title: Trạm gác không nhận tiền
+form: 2
+quote: "Tôi hỏi thăm bác khuân vác. Bác kể thật, lại kèm đủ lý do. Thế là chúng tôi lỡ mất món súp."
+by: "Giáo sư Abel, nhật ký đi đường"
 ---
 
-::: riddle
-| Tôi không bảo sẽ có mưa,
-| chỉ rằng mưa xuống thì vừa ngập chân.
-| Móc hai câu lại cho gần,
-| là nghe then cổng bật dần, hát ca.
+"Vì sao?" bác khuân vác hỏi, rồi đặt giỏ trứng xuống đất và đứng đợi.
 
-*Chương 1. Trạm gác Đúng và Sai*
+Ở nơi khác, bác khuân vác gặp khách thì chào một câu là xong. Nhưng đây là ga đầu tiên của Vương quốc Vì Sao. Dân ở đây gặp nhau là hỏi "vì sao?", và hỏi xong thì đứng yên cho tới khi được trả lời. Bác bán bánh mì hỏi bác đưa sữa. Bác đưa sữa hỏi con bò. Có đứa trẻ khóc ngoài đường thì người ta tới hỏi lý do, và nếu lý do nghe xuôi tai, ai nấy gật gù hài lòng, thỉnh thoảng cả đứa trẻ cũng vậy. Cổng ở xứ này cũng một nết ấy. Cổng không nhận tiền. Cổng chỉ mở khi có người đưa ra một lý do, và dân ở đây thấy chuyện đó tự nhiên như cửa thì phải có tay nắm.
+
+Cô bé Alice và cậu Oliver tới đây vì một câu hỏi. "Làm thế nào để tin chắc một điều," Alice đã hỏi như vậy, "chắc đến mức sau này không ngày nào lật lại được nữa?" Giáo sư Abel nghĩ một lúc, rồi đi tìm mũ.
+
+Bây giờ đoàn tàu đã dừng trước một thanh chắn sơn trắng. Cạnh thanh chắn có ngôi nhà nhỏ, ống khói đang nhả khói. Trước nhà là một chiếc hộp gỗ sồi có khe bỏ thư, trên nắp gắn quả chuông. Đứng bên chiếc hộp là cô Vernaxa, trưởng tàu. Cô người thấp, áo choàng xanh dài gần chấm đất, cổ đeo cái còi. Ai hỏi cô "vì sao", cô đều nói thật.
+
+Cô bảo, những cánh cổng đòi lý do còn ở phía sau. Đây mới là trạm gác. Lý do bao giờ cũng là lý do của một điều gì đó, cho nên trước hết phải nói ra một điều đã. Ở trạm này ai cũng trả bằng một câu. Viết câu ấy lên mảnh giấy, bỏ qua khe. Nếu hộp dùng được, chuông reo, thanh chắn nhấc lên, và khách bước qua.
+
+![Hình 1. Trạm gác, với chiếc hộp, thanh chắn và cô trưởng tàu.](figs/01-vi.svg)
+
+## Ba thứ bị trả lại
+
+Cô chưa nói hết câu, Oliver đã nhét đồng xu vào khe. Chiếc hộp ho một tiếng, và đồng xu lăn ra ở phía dưới. Cậu bèn lấy một mảnh giấy, viết: *Chuyến tàu đêm chạy lúc mấy giờ?* Mảnh giấy cũng rơi ra phía dưới. Cậu viết tiếp: *Mở thanh chắn ra!* Mảnh này rơi ra còn nhanh hơn.
+
+Alice nghĩ một chút rồi viết: *7 là số nguyên tố.* Số nguyên tố là số nguyên lớn hơn 1 và chỉ chia hết cho 1 và chính số đó. Cô đã thử chia 7 cho 2, 3, 4, 5 và 6. Mảnh giấy lọt xuống. Chuông reo, thanh chắn nhấc lên, và cô bước qua.
+
+Vậy là hộp đòi sự thật, Oliver nghĩ. Nhưng hành khách tiếp theo, một ông xách hộp đựng mũ, lại viết: *2 + 2 = 5.* Chuông vẫn reo to như thế. Thanh chắn vẫn nhấc lên. Ông ngả mũ chào thanh chắn rồi đi khuất.
+
+"Vì sao?" Oliver hỏi. Cậu bắt đầu quen với xứ này.
+
+Cô Vernaxa mở nắp hộp. Bên trong có hai ngăn kéo, một ngăn đề chữ "Đúng", một ngăn đề chữ "Sai". Chiếc hộp chỉ đòi ở mỗi câu một điều: câu ấy phải thuộc về một trong hai ngăn. *2 + 2 = 5* nói rằng sự việc là thế này. Ta xem lại, thấy sự việc không phải thế, và mảnh giấy vào ngăn thứ hai, đâu ra đấy. Còn câu hỏi thì chẳng nói sự việc ra sao cả. Có thể trả lời một câu hỏi, có thể làm theo một mệnh lệnh, nhưng không ai bảo được là chúng đúng hay sai.
+
+![Hình 2. Số phận của các mảnh giấy và của đồng xu. Chỉ câu nào khẳng định một điều thì mới có ngăn.](figs/02-vi.svg)
+
+Một câu hoặc đúng, hoặc sai, và không thể vừa đúng vừa sai, gọi là một **mệnh đề**. Ngăn kéo mà mệnh đề thuộc về là **giá trị chân lý** của mệnh đề ấy, viết là Đ nếu đúng và S nếu sai. Vì thế mệnh đề sai vẫn là mệnh đề hẳn hoi, có giá trị S, cũng như con cừu đen vẫn là con cừu hẳn hoi. Ai vội thì đặt cho cả mệnh đề một chữ cái nhỏ. Gọi $p$ là *7 là số nguyên tố*, gọi $q$ là *2 + 2 = 5*, thì $p$ có giá trị Đ còn $q$ có giá trị S.
+
+Sau nửa giờ đầu, trong các ngăn kéo có những tờ này:
+
+| Mệnh đề | Ngăn | Nhờ đâu mà biết |
+|---|---|---|
+| 7 là số nguyên tố | Đúng | 7 không chia hết cho 2, 3, 4, 5, 6 |
+| $2+2=5$ | Sai | Tổng là 4 |
+| Giữa 90 và 96 có một số nguyên tố | Sai | $91=7\cdot13$, $93=3\cdot31$, $95=5\cdot19$, còn 92 và 94 là số chẵn |
+| Bình phương của số thực nào cũng lớn hơn hoặc bằng $0$ | Đúng | Kết quả là $0$, hoặc là tích của hai số cùng dấu |
+
+::: {.verse}
+**Trả bằng một câu**
+
+| Đồng xu tròn trịa, sáng ngời,
+|     Chẳng sai chẳng đúng, hộp mời trở ra.
+| Hỏi là để đợi người ta
+|     Trả lời, còn lệnh bảo là: làm đi!
+| Câu nào khẳng định điều gì,
+|     Dù sai, dù đúng, hộp thì nhận ngay.
+| Hai thêm hai hóa năm đây,
+|     Chuông reo một tiếng vẫn hay như thường.
 :::
 
-::: sofar
-**Chuyện đã qua.** Ngày cuối cùng của mùa hè, một lá thư không ký tên đến bến cảng. Thư chỉ hỏi một câu: "Ở đúng một khoảnh khắc, nó chảy nhanh bao nhiêu?" Con dấu là của ga N1, ở tận bên dòng sông. Chỉ có một tuyến đường sắt đi tới đó, và nó chạy xuyên qua Vương quốc Vì Sao. Thứ Hai, trời còn chưa sáng, Oliver, Alice, giáo sư Abel và con mèo Euclid đã bước lên toa cuối của một đoàn tàu bé xíu.
+## Tờ giấy nằm trong khay
+
+Giáo sư Abel đã có sẵn câu của mình. Tờ giấy gập vào mở ra nhiều lần quá, gần rách thành bốn mảnh. *Số chẵn nào lớn hơn 2 cũng là tổng của hai số nguyên tố.* Chiếc hộp bắt đầu kêu ù ù, và ù rất lâu.
+
+Trong lúc hộp ù, Alice đem câu ấy ra thử. $4=2+2$, được. $6=3+3$, $8=3+5$, $10=3+7$, cũng được cả. Cô thử tới 26 mà chưa gặp trục trặc nào.
+
+![Hình 3. Các số chẵn từ 4 đến 26 viết thành tổng của hai số nguyên tố. Hình thì hết, nhưng hàng số chẵn chưa hết.](figs/03-vi.svg)
+
+Máy tính đã đi xa hơn Alice nhiều. Người ta cho máy thử mọi số chẵn cho tới số 4 có mười tám chữ số 0 theo sau, và không gặp ngoại lệ nào. Nhưng sau số cuối cùng đã thử bao giờ cũng còn số khác, và biết đâu ngoại lệ đầu tiên đang ngồi ở đó. Đưa ra bao nhiêu ví dụ cũng chưa đủ để nói "mọi số". Muốn nói "mọi số" thì phải có một lý do, mà với câu này thì chưa ai tìm ra lý do. Cũng chưa ai tìm ra ngoại lệ. Đây là một lời phỏng đoán nổi tiếng, có từ năm 1742, gọi là giả thuyết Goldbach.
+
+Tiếng ù im bặt. Tờ giấy trượt vào một cái khay lưới nằm dưới hai ngăn kéo. Rồi chuông reo, và thanh chắn nhấc lên.
+
+"Thế thì câu này không đúng mà cũng không sai," Oliver nói.
+
+Nghe thì có lý, nhưng hãy xem kỹ lại. Hoặc số chẵn nào lớn hơn 2 cũng là một tổng như thế, hoặc có ít nhất một số không phải. Không có khả năng thứ ba. Vậy một trong hai ngăn kéo là ngăn của tờ giấy, và tờ giấy nằm đợi trong khay chỉ vì ta chưa biết là ngăn nào. "Chưa biết" là chuyện của ta, không phải chuyện của mệnh đề.
+
+## Câu có một lỗ hổng
+
+Oliver vẫn đứng trước thanh chắn. Cậu viết một câu đã gặp cả trăm lần trong sách giáo khoa: *x + 1 = 3.* Tờ giấy bị trả lại, trên có con dấu đỏ: X LÀ SỐ NÀO?
+
+| Thay $x$ bằng | Câu trở thành | Giá trị |
+|---:|---|:---:|
+| $0$ | $0+1=3$ | S |
+| $2$ | $2+1=3$ | Đ |
+| $5$ | $5+1=3$ | S |
+
+![Hình 4. Chữ x là một lỗ hổng trong câu. Phải có một số nằm vào lỗ thì câu mới có giá trị.](figs/04-vi.svg)
+
+Câu có lỗ hổng như thế gọi là **câu mở**. Tờ giấy của giáo sư có một ngăn mà chưa ai tìm ra. Tờ của Oliver thì chưa có ngăn nào cả, cho tới khi có người lấp lỗ hổng, và lấp xong là có ngay.
+
+Tờ tiếp theo viết: *1000 là một số lớn.* Tờ này quay về với con dấu LỚN LÀ BAO NHIÊU? Một nghìn cái bánh kẹp thì nhiều ghê gớm. Một nghìn hạt cát trong giày thì chẳng ai buồn cởi giày ra giũ. Chừng nào chưa thỏa thuận từ đâu trở lên là "lớn", chừng ấy chưa ai nói được câu này thuộc ngăn nào. Viết *1000 lớn hơn 500* thì đã qua ngay. Tờ của Alice cũng vậy: hộp xếp được là nhờ mấy chữ "số nguyên tố" có ranh giới rõ ràng. Cũng theo ranh giới ấy, *1 là số nguyên tố* phải vào ngăn "Sai", vì số nguyên tố phải lớn hơn 1. Muốn cãi nhau về một câu, trước hết phải thống nhất với nhau về từng chữ trong câu.
+
+## Câu mà hộp không xếp nổi
+
+Lúc này hàng người sau lưng Oliver đã dài tới tận đầu máy. Cậu ngắm nghía tờ tiếp theo thật kỹ. Không phải câu hỏi, không phải mệnh lệnh, không có chữ x, không có chữ nào lờ mờ. Cậu chắc ăn lắm, vì cậu lý luận thế này:
+
+1. Câu nào khẳng định một điều thì hoặc đúng, hoặc sai.
+2. Câu của mình khẳng định một điều.
+3. Vậy câu của mình hoặc đúng, hoặc sai, và hộp phải nhận.
+
+Rồi cậu bỏ giấy vào khe. Trên giấy viết: *Câu này sai.*
+
+Chuông reo, thanh chắn nhấc lên. Rồi thanh chắn hạ xuống. Rồi chuông lại reo.
+
+| Giả sử câu ấy thuộc ngăn | Thì điều câu ấy nói về mình | Nên phải sang ngăn |
+|---|---|---|
+| Đúng | là có thật: câu ấy sai | Sai |
+| Sai | là không có thật: câu ấy không sai | Đúng |
+
+![Hình 5. Đường đi của tờ giấy trong hộp. Ngăn nào cũng đẩy sang ngăn kia.](figs/05-vi.svg)
+
+Thanh chắn lên, xuống, rồi lại lên. Đám người xếp hàng hiểu ra trước cả chiếc hộp. Cứ mỗi lần thanh chắn nhấc lên là một hành khách chạy vụt qua, thêm cả ba con gà mái chẳng rõ của ai. Rồi trong hộp có cái lò xo kêu "tách", và thanh chắn đứng sững ở lưng chừng.
+
+Chuyện này khác hẳn chuyện tờ giấy của giáo sư. Tờ kia có một ngăn là ngăn của mình, chỉ là ta chưa biết ngăn nào. Ở đây ta đã thử cả hai, và ngăn nào cũng hất ra. Vậy chẳng có giá trị nào được giấu kín để một ngày kia có người thông minh tìm ra. *Câu này sai* trông y như một mệnh đề mà lại không phải mệnh đề. Bây giờ hãy quay lại ba dòng của Oliver và tìm dòng hỏng. Chính là dòng thứ nhất.
+
+Toán học tự giữ mình bằng một luật: không mệnh đề nào được nói về sự đúng sai của chính mình. Viết luật ấy cho thật kín kẽ là cả một câu chuyện dài trong các sách logic, còn ở đây ta tạm tin như vậy.
+
+Cô Vernaxa lấy kìm bấm vé gắp tờ giấy ra, và cái lò xo thở phào về chỗ cũ. Oliver còn đúng một mảnh giấy. Cậu viết: *Câu này có năm tiếng.* Câu này cũng nói về chính mình, nhưng chỉ nói về số tiếng, mà tiếng thì đếm được. Chiếc hộp đếm. Chuông reo, và Oliver đút tay túi quần thong thả đi qua.
+
+## Con đường đã đi
+
+![Hình 6. Một câu cần những gì thì mới có giá trị. Hai ô cuối là hai ngăn kéo, còn cái khay là dành cho người chưa biết.](figs/06-vi.svg)
+
+::: {.verse}
+**Ba tờ giấy**
+
+| Một tờ có ngăn đấy,
+| Ngăn nào, chẳng ai hay.
+| Một tờ còn chỗ trống,
+| Điền số vào, xong ngay.
+|
+| Tờ thứ ba chạy mãi,
+| Ngăn nào cũng đuổi ra.
+| Chẳng giấu điều gì cả,
+| Chỉ chạy quanh thôi mà.
 :::
 
-Chín giờ mười, đoàn tàu dừng lại ở giữa một đám mây.
-
-"Vì sao tàu dừng ạ?" Oliver hỏi.
-
-"Vì bánh xe không quay nữa," người gác tàu nói.
-
-Cô tên là Vernaxa. Cô thì thấp mà áo khoác xanh của cô thì dài, nên nhìn từ phía sau chỉ thấy một chiếc áo khoác đang tự đi đâu đó một mình. Từ bữa sáng đến giờ Oliver đã hỏi cô mười một câu. Câu nào cô cũng trả lời ngay, câu trả lời nào cũng đúng, và cậu vẫn biết đúng bằng lúc chưa hỏi.
-
-"Thế vì sao bánh xe không quay ạ?"
-
-"Vì cô kéo phanh."
-
-"Nhưng *vì sao* cô lại kéo..."
-
-"Vì cái kia kìa," cô Vernaxa nói, và cầm còi chỉ vào sương mù.
-
-Họ trèo xuống và đi dọc đường ray về phía trước. Chắn ngang đường ray là một cánh cổng cao bằng cả ngôi nhà. Oliver tìm tay nắm, không có. Cậu tìm lỗ khóa, cũng không. Phía trên cổng, bằng những chữ sắt to như chiếc ủng, chỉ có một từ: BỞI VÌ.
-
-"Bởi vì *cái gì?*" Oliver nói.
-
-"Nó cũng đang muốn biết đấy," cô Vernaxa nói.
-
-Cô đưa cho mỗi người một tấm vé. Vé dài, màu xanh, trên có mười hai vòng tròn nhỏ, vòng nào cũng còn trống. "Từ đây đến dòng sông có mười hai cổng," cô nói. "Cổng nào mở rồi thì cô bấm một lỗ."
-
-"Cái gì làm cho cổng mở ạ?" Alice hỏi.
-
-"Một lý do."
-
-"Lý do loại nào ạ?"
-
-"Mỗi cổng một loại, loại mà các cháu chưa có."
-
-Cô thổi còi. Cánh cổng nhấc lên, vừa đúng chiều cao của một đoàn tàu nhỏ. Đoàn tàu đi qua, mang theo giường của họ, va li của họ và đôi dép của giáo sư, rồi cổng hạ xuống ngay sau toa cuối.
-
-"Thế là suôn sẻ," Oliver nói. "Suôn sẻ cho cái tàu."
-
-"Tàu nó có giờ của nó," cô Vernaxa nói. "Nó đợi trong nhà kho trên kia. Nửa đêm thứ Bảy nó chạy tiếp tới cổng thứ hai. Đến lúc ấy mà vé có một lỗ thì các cháu được lên."
-
-"Lên ở sân ga nào ạ?" Alice hỏi.
-
-"Ở sân ga nào có tàu đang đỗ," cô Vernaxa nói.
-
-![Hình 1. Cánh cổng thứ nhất, lúc hơn chín giờ. Đoàn tàu thì được đi qua.](figs/1-gate.svg)
-
-## Chiếc hòm
-
-Cạnh cổng có một trạm gác, và từ trong tường trạm gác mọc ra một chiếc hòm. Hòm bằng gỗ sồi đen, to như cái tủ áo. Trên có một cái phễu bằng đồng, dưới có một cánh cửa lật, ở giữa là hai ngăn kéo, một ngăn núm trắng, một ngăn núm đen. Đứng cạnh hòm là một người đàn ông cao gầy, hai cổ tay áo dính đầy mực. Bác nhìn chiếc hòm như người ta nhìn một con ngựa mà mình tự tay nuôi lớn.
-
-"Dovenn," bác nói. "Bác giữ trạm này. Khi nào mọi người trả xong, một tấm thẻ sẽ rơi ra ở dưới này, và trên thẻ có số sân ga."
-
-Thế thì dễ. Oliver bỏ một đồng xu vào phễu. Nghe thấy nó lăn lông lốc bên trong. Rồi cửa lật mở ra, và đồng xu nằm ngay dưới chân cậu. Cậu thử một đồng to hơn. Đồng này ra còn nhanh hơn.
-
-"Nó không nhận tiền," bác Dovenn nói. "Nó nhận câu. Giấy ở trên kệ ấy."
-
-"Câu như thế nào ạ?"
-
-"Câu đúng hoặc câu sai."
-
-"Loại nào đắt hơn ạ?" Oliver hỏi.
-
-"Bằng giá nhau."
-
-Alice nhíu mày. "Nó nhận cả lời *nói dối* ạ?"
-
-"Nó nhận câu sai, cháu ạ. Câu sai là tiền tốt hẳn hoi. Nó khẳng định một điều, và điều ấy hoặc là thế, hoặc là không. Còn nói dối thì là việc của con người." Bác kéo thử núm này rồi núm kia, chẳng núm nào nhúc nhích. "Trắng là đúng, đen là sai. Hòm xếp mỗi tờ giấy vào đúng ngăn của nó. Không ai được mở ra cả. Nó chưa xếp nhầm bao giờ."
-
-"Không ai mở ra," Alice hỏi, "thì sao bác biết ạ?"
-
-Bác Dovenn há miệng định nói. Rồi bác quay sang xếp mấy cây bút chì trên kệ cho thật thẳng hàng.
-
-Oliver đã viết xong một câu. *Từ đây đến sông có xa không?* Chiếc hòm sột soạt, và tờ giấy chui ra ở dưới.
-
-"Đấy là câu hỏi," bác Dovenn nói. "Trong đó chẳng có gì để mà đúng."
-
-*Mở cổng ra ngay!* Tờ này cũng chui ra. Oliver viết thêm ở dưới: *làm ơn*. Nó vẫn chui ra, nhưng có cảm giác là lần này lễ phép hơn.
-
-Đến lượt Alice. *Anh ấy cao hơn cô ấy,* cô viết, và cô được nhận lại tờ giấy.
-
-"Nhưng câu này *có* khẳng định mà," Alice nói. "Lại còn đúng nữa."
-
-"Anh ấy là ai?" Oliver hỏi.
-
-"Là anh chứ ai."
-
-"Nó biết sao được. Nó là cái hòm." Cậu lấy cây bút chì của cô, gạch đi mấy chữ và viết vào hai cái tên. *Oliver cao hơn Alice.* Chiếc hòm lật qua lật lại cái gì đó trong bụng. Rồi nó kêu *cộp*, ở tận dưới sâu, như một chiếc ủng rơi từ trên giường xuống.
-
-"Một," bác Dovenn đếm.
-
-Oliver trả bằng câu *Hai với hai là năm.* Tiếng cộp nghe y như vậy.
-
-Giáo sư thì lâu hơn. Ông viết chữ rất nhỏ, rồi đọc lại hai lần. *Số chẵn nào từ bốn trở lên cũng là hai số nguyên tố cộng lại.* Cộp.
-
-"Câu ấy đúng không ạ?" Oliver hỏi.
-
-"Ông không biết," giáo sư vui vẻ nói. "Chẳng ai biết cả. Người ta tìm hơn hai trăm năm nay rồi."
-
-"Thế thì làm sao nó *rơi* được ạ?" Oliver nói. "Cả thế giới không ai biết ngăn nào là đúng, thì sao nó nằm đúng ngăn được?"
-
-Giáo sư áp tai vào lớp gỗ sồi. "Nó xin ông một câu," ông nói. "Nó có hỏi ông biết hay không đâu."
-
-Họ nhìn hai cái núm, một trắng, một đen. Trong một trong hai ngăn ấy, giờ đây có một mẩu giấy mà khối người sẵn sàng đổi cả cánh tay phải để được xem.
-
-"Vậy là chỉ cần có ai kéo ra," Alice nói.
-
-"Ừ," bác Dovenn nói. "Thế nên không ai được kéo."
-
-## Suất vé cuối cùng
-
-"Còn con mèo nữa," bác nói. "Đã đi tàu là phải trả."
-
-Euclid đang ngồi trên kệ, một chân đặt lên xấp giấy. Oliver rút một tờ từ dưới chân nó. Cậu đang rất vui vẻ, mà đó chưa bao giờ là điềm lành.
-
-"Câu nào nó cũng nhận thật ạ?"
-
-"Câu nào khẳng định một điều gì đó thì nó nhận."
-
-"Vào ngăn trắng hoặc ngăn đen? Lỡ có câu thừa ra thì sao ạ?"
-
-"Chưa có câu nào thừa ra cả," bác Dovenn nói. "Làm gì có ngăn thứ ba."
-
-"Cháu sẽ tìm cho bác một câu," Oliver nói. "Không tìm được thì cháu rửa bát ở đây đến thứ Bảy."
-
-"Đừng," Alice nói. Cô quen cậu cũng khá lâu rồi.
-
-"Còn nếu cháu tìm được," bác Dovenn nói, và lần đầu tiên trong buổi sáng bác mỉm cười, "thì đến thứ Bảy khỏi trả tiền ăn sáng. Bình thường là tính riêng."
-
-Oliver ngồi xuống bậc thềm. Cậu nghĩ đến thời tiết một trăm năm nữa. Nhưng một trăm năm nữa thì trời cũng chỉ mưa hoặc không mưa, và chiếc hòm chỉ cần xếp đúng thôi. Cậu gặm bút chì. Cậu nhìn tờ giấy trắng, còn tờ giấy trắng, có thể nói thế, cũng nhìn cậu.
-
-"Một câu có được nói về chính nó không ạ?" cậu hỏi.
-
-"Sao lại không," bác Dovenn nói. "Người ta nói về mình suốt ngày đấy thôi."
-
-Oliver viết: *Câu này có năm tiếng.* Cậu giơ lên. Bác Dovenn xòe ngón tay ra đếm. "Ngăn trắng," bác nói. "Chẳng có gì khó."
-
-"Cháu hỏi cho biết thôi ạ," Oliver nói. Cậu lật tờ giấy lại, và ở mặt sau cậu viết ba tiếng.
-
-*Câu này sai.*
-
-Cậu giơ nó lên trên miệng phễu. Trắng hay đen? Bạn hãy chọn đi, trước khi cậu thả tay.
-
-::: {.play #toll-box}
-![](figs/play-still.svg)
-
-**Chiếc hòm ở cổng thứ nhất.** Chọn một tờ giấy, đoán xem chuyện gì sẽ xảy ra với nó, rồi thả nó vào. Trên giấy, bạn cần hai cái cốc, một trắng một đen. Một người viết một câu lên mẩu giấy rồi bỏ vào một cốc. Người kia đọc to lên và nói "nó ở đó được" hoặc "nó phải chuyển chỗ". Mẩu giấy nào chỉ ở được một cốc thì là tiền. Hãy để ý mẩu giấy không ở yên được cốc nào, và mẩu giấy ở cốc nào cũng yên.
-:::
-
-*Tích.*
-
-"Ngăn đen," Alice thì thầm. "Vậy là nó sai."
-
-"Nhưng nó nói đúng như thế mà," Oliver nói. "Nó bảo là nó sai, và nó sai *thật*. Thế thì điều nó nói là đúng. Thế thì nó đúng."
-
-*Tắc,* chiếc hòm kêu, ở phía bên kia.
-
-"Giờ nó sang ngăn trắng," Oliver nói. "Vậy điều nó nói là đúng. Mà nó nói là..."
-
-*Tích.*
-
-"...là nó sai," Alice nói.
-
-*Tắc. Tích. Tắc.* Tiếng kêu bắt đầu nhanh dần. Mấy cây bút chì trên kệ bắt đầu bò. Tích với tắc nhập vào nhau thành tiếng ù ù, tiếng ù ù leo cao mãi thành tiếng rít, và có mùi bụi nóng. Euclid nhảy xuống khỏi kệ. Rồi từ bên trong vọng ra một tiếng như cả một ngăn kéo đầy thìa lăn xuống cầu thang, và sau đó thì không còn tiếng gì nữa.
-
-Không ai nhúc nhích.
-
-Rồi, rất khẽ, nó lại bắt đầu. Tích. Tắc. Tích. Tắc. Nghe như một người chẳng có gì phải vội.
-
-![Hình 2. Chiếc hòm nhìn từ bên trong. Hai tờ giấy đã nằm yên. Tờ thứ ba nằm sau lưng con mèo, ở ngăn này hoặc ngăn kia. Tờ thứ tư thì không chịu nằm.](figs/2-inside.svg)
-
-"Bữa sáng lúc bảy giờ," mãi sau bác Dovenn mới nói. Bác là người nợ gì trả nấy.
-
-"Còn thẻ của bọn cháu ạ?" Alice hỏi.
-
-Tất cả nhìn xuống cánh cửa lật. Không có tấm thẻ nào. Cả ngày hôm ấy không có, và hôm sau cũng không.
-
-## Giả sử
-
-Bác Dovenn vẫn lịch sự, và như thế lại càng khó xử. Bác kể cho họ những gì cần biết. Sau trạm gác một trăm bước có một ngã ba. Từ đó có ba con đường đi lên, đường nào cũng mất một giờ và đường nào cũng dẫn đến một sân ga. Nửa đêm thứ Bảy kém năm phút, tàu sẽ ra khỏi nhà kho và vào một trong ba sân ga ấy.
-
-"Nếu lúc đó bọn cháu đứng ở sân ga khác thì sao ạ?" Oliver hỏi.
-
-"Thì các cháu sẽ thấy nó rất rõ," bác Dovenn nói. "Thấy hết cả đèn." Không hiểu sao bác lại nói câu ấy với mấy cây bút chì.
-
-Không có thẻ thì không ai được lên tàu. Nhưng còn một ô cửa nhỏ, ở góc bên kia, ngay trên cánh cổng, và mười giờ tối thứ Bảy nó mở cho hành khách. "Các cháu viết ra giấy đó là sân ga nào, và vì sao. Trong ấy có người đọc cái vì sao. Nếu cái vì sao đứng vững thì các cháu được đóng dấu, cũng có giá trị như thẻ."
-
-"Thế làm sao biết là sân ga nào ạ?"
-
-"Ở ngã ba có biển," bác Dovenn nói. "Tấm nào cũng nói đúng. Cái này thì bác hứa."
-
-"Thế thì tốt quá," Oliver nói, nhẹ cả người.
-
-"Ừ," bác Dovenn nói. "Ai cũng tưởng thế."
-
-"Ở đây có chữ này," tiếng Alice nói.
-
-Chỉ còn thấy đôi ủng của cô. Cô đã cầm đèn lồng chui xuống gầm hòm, vì muốn xem từ dưới có lấy được tờ giấy ra không. Không lấy được. Nhưng ở mặt dưới lớp gỗ sồi có một dòng phấn cũ, nét chữ nhỏ và nghiêng:
-
-*Giả sử có một phân số mà bình phương bằng 2.*
-
-"Có từ trước thời bác rồi," bác Dovenn nói. "Ở đây không ai xóa cái gì cả. Luật là thế. Muốn viết thêm thì được, bỏ đi thì không."
-
-"Có người không trả được tiền đấy," Oliver nói. "Nó viết *giả sử*. Thế là bảo người ta làm chứ có khẳng định gì đâu. Nên tờ giấy bị trả ra, và người ấy bực quá, viết luôn lên hòm."
-
-Đoán thế cũng không tệ. Alice có một cuốn sổ mới tinh, và cô chép dòng chữ vào trang đầu tiên, chép cả độ nghiêng. Cô nhìn chữ G lớn lâu hơn mức người ta cần để nhìn một chữ G. "Em biết nét chữ này," cô nói.
-
-Nhưng chẳng ai nghe. Giáo sư đang hỏi có ai cho ông mượn đôi dép không, còn bác Dovenn, người có bàn chân to khủng khiếp, vừa mang ra một đôi mà ngồi vào có thể chèo qua sông.
-
-![Hình 3. Dưới gầm hòm. Dòng phấn này già hơn cả người giữ trạm.](figs/3-chalk.svg)
-
-Bảy giờ tối, bác Dovenn đội mũ và đi ra ngoài sương mù. Bác không nói đi đâu.
-
-Một lát sau, ngoài kia có một giọng nói. "Có," nó nói. Không biết là gần hay xa. "Có," nó nói lần nữa, y hệt như trước. Rồi thêm một lần, "Có." Sau đó chỉ còn nghe sương nhỏ giọt từ mái nhà.
-
-"Ai thế ạ?" Oliver hỏi.
-
-"Ô cửa nhỏ," cô Vernaxa nói. Cô đang ngồi bên bếp lò, mạng một chiếc tất.
-
-"Vì sao nó nói được ạ?"
-
-"Vì nó không tìm thấy chỗ sai."
-
-"Chỗ sai trong *cái gì* ạ?"
-
-"Trong cái người ta đưa cho nó," cô Vernaxa nói, và cô cắn đứt sợi len.
-
-Mười lăm phút sau bác Dovenn trở về. Bác treo mũ lên, rồi rửa hết chồng tách, mà chồng tách ấy vốn đã sạch.
+Alice đợi ở phía bên kia cùng chú mèo Euclid, kẻ không trả gì mà cũng chẳng ai hỏi đến. Cô vừa nghĩ ra một mẹo. Hai hành khách có thể đỡ tốn giấy nếu viết chung một tờ: *7 là số nguyên tố và 2 + 2 = 5.* Nửa đầu thuộc ngăn thứ nhất, nửa sau thuộc ngăn thứ hai. Nhưng tờ giấy chỉ có một, không thể nằm ở cả hai ngăn. Vậy cả tờ thì vào ngăn nào?
 
 ## Bí mật toán học
 
-Một **mệnh đề** là một câu hoặc đúng, hoặc sai, và không thể vừa đúng vừa sai. Nó đúng hay nó sai, điều đó gọi là **giá trị chân lý** của nó. Viết tắt là Đ và S.
+> **Định nghĩa.** **Mệnh đề** là một câu hoặc đúng, hoặc sai, và không thể vừa đúng vừa sai. **Giá trị chân lý** của mệnh đề là Đ nếu mệnh đề đúng và S nếu mệnh đề sai.
+>
+> **Ký hiệu.** Các chữ $p$, $q$, $r$, $s$ thay cho cả một mệnh đề, cũng như $x$ và $y$ thay cho số.
+>
+> **Câu mở.** Câu có chứa một chữ như $x$, và trở thành mệnh đề khi chữ ấy nhận một giá trị.
+>
+> **Nhận xét.** "Câu này sai" không phải là mệnh đề. Nếu câu ấy đúng thì câu ấy sai, và nếu câu ấy sai thì câu ấy đúng.
 
-| Thứ bỏ vào phễu | Mệnh đề? | Giá trị chân lý |
+Dòng "$p$ có giá trị Đ" đọc là "p đúng". Mệnh đề vẫn có giá trị của mình, kể cả khi chưa ai biết đó là giá trị nào.
+
+## Sổ tay của Alice
+
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| *Oliver cao hơn Alice.* | Có | Đ |
-| *Hai với hai là năm.* | Có | S |
-| *Số chẵn nào từ bốn trở lên cũng là hai số nguyên tố cộng lại.* | Có | Đ hoặc S, và không ai biết là cái nào |
-| *Từ đây đến sông có xa không?* | Không | Không có |
-| *Anh ấy cao hơn cô ấy.* | Không, chừng nào chưa ai nói đó là ai | Không có |
-| *Câu này sai.* | Không | Không có. Đ cũng hỏng, S cũng hỏng |
+| Mệnh đề | Tờ giấy thuộc về một trong hai ngăn kéo | Chỉ những câu như thế mới chứng minh hay bác bỏ được |
+| Mệnh đề sai | 2 + 2 = 5 cũng làm chuông reo | Có thể bàn về một điều trước khi biết điều ấy đúng hay sai |
+| Giá trị chưa biết | Cái khay lưới | Câu hỏi còn để ngỏ thì cứ tìm tiếp |
+| Câu mở | Con dấu X LÀ SỐ NÀO? | Thấy chỗ còn thiếu trước khi hỏi "đúng hay sai?" |
+| Định nghĩa | Ranh giới rõ ràng của "số nguyên tố" | Để cãi nhau về sự việc chứ không phải về chữ nghĩa |
+| Câu nói dối | Thanh chắn đứng ở lưng chừng | Nhắc rằng một câu đúng ngữ pháp chưa chắc đã là mệnh đề |
 
-Bạn hãy nhìn dòng thứ ba một lát. Khởi đầu của nó rất tốt:
+## Thử nghĩ xem
 
-$$4=2+2,\qquad 6=3+3,\qquad 8=3+5,\qquad 10=5+5,\qquad 100=3+97$$
+1. Câu nào sau đây là mệnh đề, và giá trị là gì? (a) "1 có phải là số nguyên tố không?" (b) "1 là số nguyên tố." (c) "$y$ là số chẵn." (d) "$3+4=7$." (e) "Món súp nóng quá."
+2. Có người thử các số từ $0$ đến 1000 rồi nói: "Vậy bình phương của số tự nhiên nào cũng nhỏ hơn 2 000 000." Còn thiếu điều gì? Mệnh đề ấy thuộc ngăn nào?
+3. Mặt trước một tấm thẻ viết: "Câu ở mặt sau đúng." Mặt sau viết: "Câu ở mặt trước sai." Chiếc hộp có xếp được hai câu ấy không?
 
-Chưa ai tìm được số chẵn nào hỏng, và cũng chưa ai tìm được lý do vì sao không thể có số nào hỏng. Dù vậy, ngay hôm nay câu ấy đã nằm trong một trong hai ngăn kéo, và nó nằm ở đó từ trước khi có người hỏi. "Chưa biết" là chuyện của chúng ta. Nó không phải là ngăn kéo thứ ba.
-
-"$x+1=3$" thì lại khác. Nó giống chữ *anh ấy* của Alice. Nó đang đợi một cái tên. Bảo $x$ là 2 thì được một mệnh đề đúng. Bảo $x$ là 5 thì được một mệnh đề sai.
-
-Với dòng cuối bảng thì chẳng phải đợi ai cả. Giả sử nó đúng. Khi ấy điều nó nói là thật, mà nó nói là nó sai. Giả sử nó sai. Khi ấy điều nó nói không phải thật, tức là nó không sai. Ngăn nào cũng đẩy nó sang ngăn kia.
-
-Từ đây trở đi, nhiều khi ta cần đến các mệnh đề mà chẳng quan tâm bên trong viết gì. Lúc ấy ta đặt tên cho chúng bằng một chữ cái nhỏ, $p$ hoặc $q$, như một con số được gọi là $x$.
-
-## Thử tại nhà: câu văn tự đếm mình
-
-Bạn chép câu này ra giấy, rồi điền vào chỗ trống một con số, viết bằng chữ, sao cho câu trở thành đúng:
-
-*Câu này có ........ chữ cái.*
-
-Bạn sẽ thấy chỗ trống ấy biết chống cự. Điền số nào vào thì số chữ cái phải đếm cũng đổi theo. Thử *hai mươi*, đếm, rồi thử con số vừa đếm được. Có hai số làm cho câu này đúng, và chúng đứng sát nhau. Tìm được cả hai rồi thì thêm chữ *đúng* vào sau chữ *có*, và làm lại từ đầu.
-
-## Câu đố
-
-1. Chiếc hòm nhận câu nào trong những câu sau, và xếp vào ngăn nào? *Đóng cửa lại!* Rồi: *Bảy là số chẵn.* Rồi: *Một nghìn là một số lớn.* Rồi: *Ở đâu đó trong các chữ số thập phân của $\pi$ có một nghìn chữ số bảy đứng liền nhau.*
-2. Mặt trước một tấm thẻ viết: *Câu ở mặt sau đúng.* Mặt sau viết: *Câu ở mặt trước sai.* Hãy tìm ngăn kéo cho hai câu ấy. Ở một tấm thẻ khác, cả hai mặt đều viết: *Câu ở mặt bên kia sai.* Tấm này thì sao?
-3. Sáng hôm sau, có người muốn chữa cho chiếc hòm nên bỏ vào câu này: *Câu này đúng.* Nó thuộc ngăn nào?
-
-::: answers
-**1.** Câu thứ nhất bị trả ra, vì nó là một mệnh lệnh. Câu thứ hai vào ngăn đen. Câu thứ ba bị trả ra, vì trước hết phải có người bảo cho chiếc hòm biết "lớn" là lớn đến đâu. Câu thứ tư vào một trong hai ngăn, và hiện giờ không ai biết là ngăn nào. **2.** Tấm thẻ thứ nhất không có ngăn nào hợp. Nếu mặt trước đúng thì mặt sau đúng, thế là mặt trước sai. Nếu mặt trước sai thì mặt sau sai, thế là mặt trước không sai. Với tấm thẻ thứ hai, một mặt vào ngăn trắng, mặt kia vào ngăn đen. Như thế thì hợp, nhưng đổi hai mặt cho nhau cũng hợp, và chẳng có gì bảo cho chiếc hòm biết phải chọn cách nào. **3.** Nó nằm yên được ở ngăn trắng, mà nằm ở ngăn đen cũng yên như thế. Câu của Oliver thiếu chỗ, còn câu này thừa một chỗ. Vì vậy nó cũng không phải là mệnh đề, vì chẳng có gì quyết định nó đúng hay sai.
+::: {.answers}
+**Lời giải.** 1. (b) là mệnh đề, giá trị S. (d) là mệnh đề, giá trị Đ. (a) là câu hỏi. (c) có lỗ hổng. (e) chỉ có giá trị sau khi đã thống nhất nóng đến đâu thì gọi là "nóng quá", và nóng với ai. 2. Thiếu một lý do cho mọi số lớn hơn 1000. Lý do ấy không có, vì $2000^2=4\,000\,000$, nên mệnh đề thuộc ngăn "Sai". Chỉ một ngoại lệ là đủ. 3. Không. Nếu mặt trước đúng thì mặt sau đúng, và khi ấy mặt trước sai. Nếu mặt trước sai thì mặt sau không đúng, tức là điều mặt sau nói không có thật, nên mặt trước không sai. Cả hai trường hợp đều tự phá mình, dù không câu nào chỉ nói về riêng mình.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Không có chiếc hòm nào như thế, và cũng không thể có. Ngay cả khi bạn chỉ cho nó những mệnh đề về số nguyên, không cỗ máy nào xếp được tất cả vào đúng ngăn. Điều đó đã được chứng minh, và ga F5 với ga F13 sẽ kể cho bạn nghe. *Oliver cao hơn Alice* chỉ dùng được khi chúng ta đồng ý với nhau đó là Oliver nào và vào lúc nào. Trong đời thường thì thế là đủ, còn trong toán học thì phải nói ra. Và không phải ở đâu người ta cũng đã xong chuyện với câu *Câu này sai*. Trong số những người lấy việc nghĩ về nó làm nghề, có người bảo nó không có giá trị chân lý, có người cho nó một giá trị thứ ba, có người cho nó cả hai. Trong cuốn sách này, ta làm cách đơn giản nhất. Ta không gọi nó là mệnh đề, và thế là nó không được vào.
+**Một lời đoán trong thư.** Năm 1742, Christian Goldbach viết thư cho Leonhard Euler về tổng của các số nguyên tố. Viết theo cách ngày nay, lời đoán của ông chính là câu trên tờ giấy của giáo sư: số chẵn nào lớn hơn 2 cũng là tổng của hai số nguyên tố. Một dự án do Tomás Oliveira e Silva dẫn dắt đã thử mọi số chẵn cho tới $4\cdot10^{18}$, và chạm mốc ấy vào tháng 4 năm 2012. Nếu chỉ có một nhân máy tính làm việc thì mất chừng 782 năm, nên người ta chia việc cho rất nhiều máy. Không gặp ngoại lệ nào. Câu hỏi vẫn còn để ngỏ, nên đây là một mệnh đề có giá trị chân lý mà chưa ai biết.
 
-## Trên bến tàu
+*Nguồn: MacTutor History of Mathematics, "Christian Goldbach"; T. Oliveira e Silva, "Goldbach conjecture verification", Đại học Aveiro.*
 
-"Phải có một tờ thông báo dán lên đó," bác Dovenn nói sau bữa tối. "Ai làm nó kẹt thì người ấy viết. Nhưng đừng viết cái gì không phải thế nhé. Nó sẽ treo ở đó lâu đấy."
+**Kẻ Nói Dối đã nhiều tuổi.** Oliver không phải người đầu tiên làm kẹt hộp. Eubulides ở thành Miletus, sống vào thế kỷ thứ tư trước Công nguyên, được ghi là người nghĩ ra Kẻ Nói Dối, câu đố về câu nói tự bảo mình sai. Người ta còn kể ông nghĩ ra những câu đố khác cùng loại. Một trong số đó là câu đố về đống cát: thêm hạt nào thì vài hạt cát thành ra một đống? Đó cũng chính là chỗ rắc rối của chữ "lớn".
 
-Oliver viết đến chín giờ mới xong.
-
-::: verse
-| Đúng sai bỏ hết vào đây,
-| câu hỏi thì trả lại ngay cho người.
-| Một câu tự bảo: sai rồi,
-| tôi đang nghĩ tiếp, một hồi đã lâu.
-:::
-
-Bác Dovenn đọc hai lần. "Dòng cuối này," bác nói. "Có thế thật không?" Họ nín thở lắng nghe. Tích. Tắc.
-
-"Có," bác Dovenn nói, và bác đi lấy búa.
-
-"Liệu có lúc nào nó dừng không ạ?" Alice hỏi. Cô hỏi giáo sư, nhưng ông chỉ nhìn chiếc hòm qua phía trên cặp kính, nhìn khá lâu. Trông ông rất thích thú.
-
-Đêm ấy trời nổi gió. Gió lay cửa chớp, và Alice mở ra. Trong khoảng một hơi thở, màn sương rách toạc, và dưới ánh trăng cô nhìn thấy ngã ba. Ở đó có một cây cột, và cột có rất nhiều cánh tay. Cô định đếm. Nhưng cô không đếm được, vì chúng không chịu đứng yên. Tất cả đang chầm chậm quay trên cột, lúc sang bên này, lúc sang bên kia, như những người vừa nghe thấy ai gọi.
-
-"Cái gì thế?" Oliver nói sau lưng cô.
-
-Bác Dovenn đã lên cầu thang với một cây nến. "Mấy tấm biển đấy," bác nói.
-
-"Chúng chỉ về hướng nào ạ?" Alice hỏi.
-
-Bác nghe tiếng gió một lúc.
-
-"Lúc này ấy à?" bác nói.
-
-![Hình 4. Ngã ba trong đêm. Tấm biển nào cũng nói đúng.](figs/4-signs.svg)
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chưa ai biết · Thứ giáo sư dùng để trả tiền**
-
-Năm 1742, Christian Goldbach viết một lá thư cho Leonhard Euler. Điều ông đoán trong thư ngày nay được kể lại thế này: số chẵn nào lớn hơn 2 cũng là hai số nguyên tố cộng lại. Đến ngày 4 tháng 4 năm 2012, Tomás Oliveira e Silva và những người giúp ông đã thử mọi số chẵn đến 4.000.000.000.000.000.000. Việc ấy cần rất nhiều máy tính trong lúc rảnh rỗi, còn nếu chỉ có một bộ xử lý thì phải mất chừng 780 năm. Không số nào hỏng. Câu hỏi vẫn còn để ngỏ. Sau hai triệu triệu triệu lần đúng, người làm toán bảo rằng khởi đầu như thế là tốt.
-
-*Nguồn: "Christian Goldbach", MacTutor; T. Oliveira e Silva, "Goldbach conjecture verification", Đại học Aveiro.*
-:::
-
-::: card
-**Chuyện xảy ra thế nào? · Mười bốn cuốn sách về một câu**
-
-Câu làm kẹt chiếc hòm đã rất cũ. Diogenes Laertius, một tác giả thời cổ viết về đời các triết gia, để lại cho ta danh sách những lập luận của Eubulides xứ Miletus, và cái tên đầu tiên trong đó là "Kẻ nói dối". Ông còn chép lại danh mục tác phẩm của Chrysippus. Trong đó có một cuốn nhập môn về Kẻ nói dối, sáu cuốn về chính lập luận ấy, ba cuốn về lời giải, và hai cuốn "gửi những người giải Kẻ nói dối bằng cách mổ xẻ nó". Cùng với hai tên sách nữa, tất cả là mười bốn cuốn, chỉ về một câu viết vừa lên mặt sau tấm vé.
-
-*Nguồn: Diogenes Laertius, Lives of Eminent Philosophers, bản dịch của R. D. Hicks, quyển II, 108, và quyển VII, 196 đến 197.*
-:::
-
-::: links
-**Truyện sau:** 1.2, *Tấm bảng có hai ngọn đèn*, nơi Oliver uống trà và ăn cả bánh, và phải có một cái chuông điện mới biết cậu có được làm thế không.
-
-**Quay lại:** Lá thư tìm thấy Oliver và Alice ở bến cảng của tập A1. Chuyện mùa hè ở đó bắt đầu từ *Con thuyền đi về đâu?*.
-
-**Bưu thiếp từ ga F5** (Tính toán được): *"Oliver thân mến, nghe nói chiếc hòm của cháu vẫn còn tích tắc. Ở đây chúng tôi có nhiều cái như thế. Có cái rồi sẽ dừng. Từng cái một thì cứ đợi mà xem, nhưng không cỗ máy nào trả lời thay được cho tất cả. Edmund & Sons, chi nhánh Ca Đêm."*
-
-**Bưu thiếp từ ga F2** (Logic): *"Alice thân mến, câu "Anh ấy cao hơn cô ấy" cũng từng ra tòa ở đây. Nó bị mời ra ngoài, cho đến khi có người nói anh ấy là ai và cô ấy là ai. Edmund & Sons, chi nhánh Tòa án Từng Chữ."*
-
-**Trong Math3 Handbook:** F1, mục 1.1, định nghĩa `def:statement`, nhận xét `rem:stmt-liar`, và cạm bẫy `pit:stmt-unknown-is-not-open`.
-:::
+*Nguồn: S. Bobzien, "Ancient Logic", và mục "Sorites Paradox", Stanford Encyclopedia of Philosophy.*
