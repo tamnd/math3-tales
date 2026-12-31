@@ -39,6 +39,7 @@ if __name__ == '__main__':
         '0.1453 0.0042 0.0163', '0.1409 0.0002 0.0011', '0.1411 0.0000 0.0001']
     assert all(e <= b for *_, e, b in ROWS) and f'{sin(3):.4f}' == '0.1411'
     assert [f'{float(wave(1, n)):.4f}' for n in (1, 3, 5, 7)] == ['1.0000', '0.8333', '0.8417', '0.8415'] and f'{sin(1):.4f}' == '0.8415'
+    assert f'{1 - sin(1):.2f}' == '0.16' and float(bound(1, 1)) == .5 and exp(-1) == valley(1) and exp(-4) == valley(.5)
     # 3^n / n!: it grows, and from wick 5 on each is at most half of the one before
     b = [F(3) ** n / factorial(n) for n in range(20)]
     assert b[1] < b[2] == b[3] > b[4] and all(b[n + 1] <= b[n] / 2 for n in range(5, 19))

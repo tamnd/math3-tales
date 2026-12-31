@@ -17,8 +17,8 @@ TEXT = {
 
 
 def waves(t, num):
-    s = Sheet(700, 350)
-    x0, y0, u, h = 350, 175, 52, 70
+    s = Sheet(700, 396)
+    x0, y0, u, h = 350, 196, 52, 70
     for v in (-2, -1, 0, 1, 2):
         s.line(30, y0 - v * h, 670, y0 - v * h, INK if v == 0 else PALE, 1.5 if v == 0 else 1)
         s.text(24, y0 - v * h + 5, num(v), at='end', size=13)
@@ -39,7 +39,7 @@ def waves(t, num):
         s.curve([(x0 + x * u, y0 - y * h) for x, y in full], ORANGE, 1.8)
     s.curve([(x0 + x * u, y0 - sin(x) * h) for x in xs], BLUE, 3.5)
     for n, (x, y) in ends.items():
-        s.text(x0 + x * u + (0 if n < 9 else 4), y0 - y * h + (-6 if y > 0 else 16), t['after'].format(n), ORANGE, 'middle' if n < 9 else 'middle', 14, True)
+        s.text(x0 + x * u + {3: 14, 7: -14}.get(n, 0), y0 - y * h + (-10 if y > 0 else 20), t['after'].format(n), ORANGE, {3: 'end', 7: 'start'}.get(n, 'middle'), 14, True)
     s.text(x0 - 4.7 * u, y0 - h - 12, t['wave'], BLUE, size=15, bold=True)
     return s
 
@@ -59,6 +59,8 @@ def slide(t, num):
 
     def part(x, k):
         return sum((1 - x) ** n for n in range(k))
+    s.text(x0 + 2 * u + 10, y0 - 9, t['after'].format(7), ORANGE, 'start', 14, True)
+    s.text(x0 + 2.29 * u, y0 - 3.7 * h, t['after'].format(8), ORANGE, 'start', 14, True)
     for k in (8, 9):
         pts = [(j / 200, part(j / 200, k)) for j in range(0, 470)]
         s.curve([(x0 + x * u, y0 - y * h) for x, y in pts if 0 <= y <= 4.3], ORANGE, 1.8)
