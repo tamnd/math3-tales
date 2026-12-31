@@ -8,18 +8,18 @@ TEXT = {
     'en': dict(
         cat='with the cat: 30 pages', nocat='without her: 70 pages', on='lamp on', off='lamp off', count='{} of {}', summer='summer', winter='winter', c='cat: 0.3', n='no cat: 0.7',
         rows=[('the lamp is on', 'news: the cat is there'), ('the lamp is on', 'news: no cat'), ('the lamp is off', 'news: the lamp is on')], before='before', after='after',
-        events=dict(alice='Alice has heads', oliver='Oliver has heads', agree='they agree'), h='H', t='T', each='each two: 1/4', all='all three: 1/4, and not 1/8', heads='H: heads, T: tails',
+        events=dict(alice='Alice has heads', oliver='Oliver has heads', agree='they agree'), h='H', t='T', each='any two of them: 1/4', all='all three: also 1/4, and not 1/8', heads='H: heads, T: tails',
         own='a pipe for each lamp', one='one pipe for all', out='all out: 0.001', out1='all out: 0.1', tap='tap',
-        road=[('A book', 'four fields, 100 evenings'), ('Empty news', '18 of 30 is 60 of 100'), ('The product rule', 'no division needed'), ('Exclude each other', 'the opposite'), ('Pairs', 'are not enough for three'), ('One pipe', 'why may I multiply?')],
+        road=[('A book', 'four fields, 100 evenings'), ('Empty news', '18 of 30 is 60 of 100'), ('The product rule', 'no division needed'), ('Exclude each other', 'not independent at all'), ('Pairs', 'are not enough for three'), ('One pipe', 'why may I multiply?')],
         titles=['A hundred small windows. In the upper thirty, eighteen are light. In the lower seventy, forty-two are light', 'Two squares with a cat column of width 0.3. In summer the lamp is on up to the height 0.6 in both columns. In winter up to 0.93 and 0.46',
                 'Three pairs of bars. The first two pairs stay at 0.6. The third one falls from 0.4 to 0', 'Three squares with the four cases of two coins. Each event covers two fields, and all three cover the field with two heads',
                 'Left three lamps that hang on three pipes. Right three lamps that hang on one pipe with one tap', 'Six steps: a book, empty news, the product rule, exclude each other, pairs, one pipe']),
     'vi': dict(
         cat='có mèo: 30 trang', nocat='vắng mèo: 70 trang', on='đèn sáng', off='đèn tắt', count='{} trên {}', summer='mùa hè', winter='mùa đông', c='có mèo: 0,3', n='vắng mèo: 0,7',
         rows=[('đèn sáng', 'tin: có mèo'), ('đèn sáng', 'tin: vắng mèo'), ('đèn tắt', 'tin: đèn sáng')], before='trước', after='sau',
-        events=dict(alice='Alice ngửa', oliver='Oliver ngửa', agree='giống nhau'), h='N', t='S', each='từng đôi: 1/4', all='cả ba: 1/4, không phải 1/8', heads='N: ngửa, S: sấp',
+        events=dict(alice='Alice ngửa', oliver='Oliver ngửa', agree='giống nhau'), h='N', t='S', each='hai biến cố bất kỳ: 1/4', all='cả ba: cũng 1/4, không phải 1/8', heads='N: ngửa, S: sấp',
         own='mỗi ngọn một ống', one='chung một ống', out='cả ba tắt: 0,001', out1='cả ba tắt: 0,1', tap='vòi',
-        road=[('Cuốn sổ', 'bốn ô, 100 tối'), ('Tin rỗng', '18 trên 30, 60 trên 100'), ('Quy tắc tích', 'không cần chia'), ('Xung khắc', 'thì ngược lại'), ('Từng đôi một', 'chưa đủ cho ba'), ('Chung một ống', 'sao lại được nhân?')],
+        road=[('Cuốn sổ', 'bốn ô, 100 tối'), ('Tin rỗng', '18 trên 30, 60 trên 100'), ('Quy tắc tích', 'không cần chia'), ('Xung khắc', 'là phụ thuộc rất mạnh'), ('Từng đôi một', 'chưa đủ cho ba'), ('Chung một ống', 'sao lại được nhân?')],
         titles=['Một trăm ô cửa nhỏ. Trong ba mươi ô bên trên có mười tám ô sáng. Trong bảy mươi ô bên dưới có bốn mươi hai ô sáng', 'Hai hình vuông có cột con mèo rộng 0,3. Mùa hè, đèn sáng đến độ cao 0,6 ở cả hai cột. Mùa đông, đến 0,93 và 0,46',
                 'Ba cặp thanh. Hai cặp đầu vẫn ở 0,6. Cặp thứ ba rơi từ 0,4 xuống 0', 'Ba hình vuông gồm bốn trường hợp của hai đồng xu. Mỗi biến cố phủ hai ô, và cả ba cùng phủ ô có hai mặt ngửa',
                 'Bên trái, ba ngọn đèn treo trên ba ống. Bên phải, ba ngọn đèn treo trên một ống có một cái vòi', 'Sáu bước: cuốn sổ, tin rỗng, quy tắc tích, xung khắc, từng đôi một, chung một ống']),
@@ -27,16 +27,16 @@ TEXT = {
 
 
 def pages(t, num):
-    s = Sheet(700, 400)
-    for y, c, name in ((44, 1, t['cat']), (208, 0, t['nocat'])):
+    s = Sheet(700, 416)
+    for y, c, name in ((36, 1, t['cat']), (180, 0, t['nocat'])):
         s.text(20, y - 14, name, at='start', bold=True)
         on, both_ = SUMMER[c, 1], SUMMER[c, 1] + SUMMER[c, 0]
-        cols = both_ // (3 if c else 5)
+        rows = both_ // 10
         for i in range(both_):
-            row, col = i % (3 if c else 5), i // (3 if c else 5)
+            row, col = i % rows, i // rows
             x, y1 = 20 + 30 * col, y + 32 * row
             s.rect(x, y1, 25, 27, GOLD if i < on else NIGHT, INK, 1, 3)
-        s.text(20 + 30 * cols + 22, y + (52 if c else 84), t['on'] + ': ' + t['count'].format(on, both_), at='start', bold=True)
+        s.text(342, y + 16 * rows + 3, t['on'] + ': ' + t['count'].format(on, both_), at='start', bold=True)
     s.add(cat_glyph(630, 134, 1.3, INK, -1))
     return s
 
@@ -100,9 +100,8 @@ def coins(t, num):
             s.rect(x, y, w, w, '#fbe3cc' if c in event else PALE, ORANGE if c == 'HH' else GREY, 3.5 if c == 'HH' else 1.2, 8)
             for j, side in enumerate(c):
                 s.dot(x + 24 + 34 * j, y + 42, (BLUE if side == 'H' else '#767676'), 14, t['h'] if side == 'H' else t['t'])
-    s.text(28, 254, t['each'], at='start', bold=True)
-    s.text(672, 254, t['all'], at='end', bold=True)
-    s.text(350, 286, t['heads'], size=15)
+    s.text(350, 252, t['each'] + '. ' + t['all'][0].upper() + t['all'][1:], bold=True)
+    s.text(350, 284, t['heads'], size=15)
     return s
 
 
