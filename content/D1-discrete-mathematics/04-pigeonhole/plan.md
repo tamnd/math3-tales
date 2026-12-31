@@ -27,9 +27,9 @@ D1, Chapter 4, sections 4.1 to 4.6 and the workshop. This page is for writers. T
 | 4.2 | Averages find a hidden sum: ten bags in a ring, three neighbours with at least 17. The best possible promise is 18, so a bound from the average can be too modest | A bound that is proved is the best one | The ring of ten bags |
 | 4.3 | The work is to choose the holes: few enough, and sharing must mean what we want | The problem says what the holes are | Ten crumbs on a stamp, and three ways to cut it |
 | 4.3 | Ten points in a square of side 3: two at most $\sqrt2$ apart. A point on a line goes to one of its squares | The points must be in the middle of a square | The stamp |
-| 4.3 | Eleven numbers from 1 to 20: one divides another. The holes are chains of doubles | The holes are always equally large | The rings of the pigeons |
+| 4.3 | Eleven numbers from 1 to 20: one divides another. The holes are chains of doubles | The holes are always equally large | Twenty sorts of stamps |
 | 4.3 | Nine days: a run of days in a row whose total is divisible by 9. The pigeons are the running totals | The pigeons are the things that the question names | The letters of nine days |
-| 4.3 | Ten coins from 1 to 100: two groups without a common coin and with equal sums. The pigeons are the groups | Ten coins are too few for a hundred values | 1023 groups and fewer than 1000 sums |
+| 4.3 | Ten weights from 1 to 100: two groups without a common weight and with equal sums. The pigeons are the groups | Ten parcels are too few for a hundred values | 1023 groups and fewer than 1000 sums |
 | 4.4 | Ten directions and nine pieces of the circle: two are in one piece, and their difference in minutes brings the lamp nearly back | A crooked angle never comes near its start | The lamp that jumps once a minute |
 | 4.4 | The gaps between ten directions add up to a full turn, so one gap is at most a tenth | The best bound comes from the first choice of holes | 40 degrees becomes 36 |
 | 4.4 | For each real $\alpha$ and each $n$ there are $q\le n$ and $p$ with $\lvert q\alpha-p\rvert\le1/(n+1)$, so $\lvert\alpha-p/q\rvert<1/q^2$ | A fraction with the bottom $q$ is only good to $1/(2q)$ | 22/7, 333/106 and 355/113 |
