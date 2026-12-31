@@ -1,62 +1,35 @@
-"""The numbers of F1 1.1: the box, the liar, Goldbach's sums and the sentences that count their own letters."""
-WHITE, BLACK = True, False
+"""The numbers of tale 1.1. The pictures import them. Run: uv run tools/tales.py figs F1/01-01"""
 
 
-def settle(sentence, start=BLACK, most=20):
-    """Drop a paper into a drawer. sentence(drawer) says where it belongs when it lies in that drawer. Returns the way it goes."""
-    way = [start]
-    while len(way) < most:
-        there = sentence(way[-1])
-        if there == way[-1]: return way
-        way.append(there)
-    return way
+def prime(n):
+    return n > 1 and all(n % d for d in range(2, int(n**0.5) + 1))
 
 
-assert settle(lambda d: 2+2 == 5) == [BLACK]
-assert settle(lambda d: len('This sentence has five words'.split()) == 5, WHITE) == [WHITE]
-assert len('Câu này có năm tiếng'.split()) == 5
-
-# "This sentence is false": in the white drawer it belongs into the black one, and the other way round
-liar = settle(lambda d: not d)
-assert len(liar) == 20 and all(a != b for a, b in zip(liar, liar[1:], strict=False))
-assert not any(d == (not d) for d in (WHITE, BLACK))
-
-# "This sentence is true": it can stay in each of the two drawers
-assert [d for d in (WHITE, BLACK) if settle(lambda x: x, d) == [d]] == [WHITE, BLACK]
-
-# the paper with two sides, front: "the back is true", back: "the front is false"
-assert [(f, b) for f in (WHITE, BLACK) for b in (WHITE, BLACK) if f == b and b == (not f)] == []
-# both sides: "the other side is false"
-assert [(f, b) for f in (WHITE, BLACK) for b in (WHITE, BLACK) if f == (not b) and b == (not f)] == [(WHITE, BLACK), (BLACK, WHITE)]
-
-# each even number from 4 on: two primes added together
-primes = [n for n in range(2, 5000) if all(n % k for k in range(2, int(n**.5)+1))]
-known = set(primes)
-assert all(any(n-p in known for p in primes if p <= n/2) for n in range(4, 5000, 2))
-for n, p, q in ((4, 2, 2), (6, 3, 3), (8, 3, 5), (10, 5, 5), (100, 3, 97)): assert p in known and q in known and p+q == n
-
-# the sentence that counts its own letters
-ones = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
-tens = 'x x twenty thirty forty fifty sixty seventy eighty ninety'.split()
-chu = 'không một hai ba bốn năm sáu bảy tám chín'.split()
+def split(n):
+    """The first way to write n as a sum of two primes, or None."""
+    return next(((p, n - p) for p in range(2, n // 2 + 1) if prime(p) and prime(n - p)), None)
 
 
-def english(n): return ones[n] if n < 20 else tens[n//10]+('' if n % 10 == 0 else '-'+ones[n % 10])
+EVENS = {n: split(n) for n in range(4, 27, 2)}
+BETWEEN = {90: (2, 45), 91: (7, 13), 92: (2, 46), 93: (3, 31), 94: (2, 47), 95: (5, 19), 96: (2, 48)}
+HOLE = {x: x + 1 == 3 for x in (0, 2, 5)}
+FIVE = {"en": "This sentence has five words", "vi": "Câu này có năm tiếng"}
 
 
-def viet(n):
-    if n < 10: return chu[n]
-    last = {0: '', 1: ' mốt' if n > 20 else ' một', 5: ' lăm'}.get(n % 10, ' '+chu[n % 10])
-    return ('mười' if n < 20 else chu[n//10]+' mươi')+last
+def liar():
+    """The truth values v that the sentence "this sentence is false" can have: v must be equal to "v is false"."""
+    return [v for v in (True, False) if v == (not v)]
 
 
-def letters(s): return sum(c.isalpha() for c in s)
-
-
-assert [n for n in range(1, 100) if letters(f'This sentence has {english(n)} letters') == n] == [31, 33]
-assert [n for n in range(1, 100) if letters(f'This sentence has exactly {english(n)} letters') == n] == [39]
-assert [n for n in range(1, 100) if letters(f'Câu này có {viet(n)} chữ cái') == n] == [23, 24]
-assert [n for n in range(1, 100) if letters(f'Câu này có đúng {viet(n)} chữ cái') == n] == [28, 29]
-
-# the books of Chrysippus on the Liar in the list of Diogenes Laertius, VII.196 to 197
-assert sum((1, 1, 6, 2, 3, 1)) == 14
+if __name__ == "__main__":
+    assert prime(7) and not prime(1) and 2 + 2 != 5
+    assert [split(n) for n in (4, 6, 8, 10)] == [(2, 2), (3, 3), (3, 5), (3, 7)]
+    assert all(EVENS.values()) and len(EVENS) == 12
+    assert all(split(n) for n in range(4, 20001, 2))  # a test, and no proof
+    assert all(a * b == n and a > 1 and b > 1 for n, (a, b) in BETWEEN.items()) and list(BETWEEN) == list(range(90, 97))
+    assert HOLE == {0: False, 2: True, 5: False}
+    assert liar() == []
+    assert all(len(s.split()) == 5 for s in FIVE.values())
+    assert len(str(4 * 10**18)) == 19
+    # the question 3 of the tale: both sentences of the pair speak about each other
+    assert [(a, b) for a in (True, False) for b in (True, False) if a == b and b == (not a)] == []

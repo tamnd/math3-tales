@@ -1,299 +1,195 @@
 ---
 title: Người thư ký đọc những tấm vé
+form: 2
+quote: "Ông đọc rồi chứ? Đúng. Thế ông có thích không?"
+by: "Ông Loxenn hỏi ở ô cửa nhỏ. Câu thứ hai đến giờ vẫn chưa có trả lời"
 ---
 
-::: sofar
-**Chuyện đã qua.** Bác thợ đã đánh số các móc của nhà hát từ 1 đến 624. Chúng chạy từ phòng gửi áo lên cầu thang lớn, vòng quanh sảnh, đến tận cánh cửa sắt sau sân khấu. 312 chiếc áo vẫn treo trên 312 cái móc đầu tiên. Hôm nay là thứ Bảy, ba giờ chiều, và trời đang mưa. Bốn tiếng nữa khách sẽ đứng trước quầy, và ai cũng mang theo một cái ô. Vậy mỗi khách được hai cái móc. Hai cái nào?
+Ô cửa nhỏ có song sắt, và sáng Chủ nhật thì bên trong có ánh đèn. Nhìn vào, người ta thấy hai ống tay áo xám, một ngọn đèn và một con dấu. Đó là người thư ký. Giấy nào đẩy qua khe, người thư ký cũng đọc từng dòng một, rồi nói "đúng" hoặc "không". Chưa ai nghe được từ thứ ba.
+
+Mọi quy tắc của phòng gửi áo phải qua ô cửa này trước buổi tối. Cho đến nay ông Loxenn chỉ giữ chúng trong đầu, và hôm nay là ngày làm việc cuối cùng của ông. Oliver bắt đầu bằng quy tắc chắc chắn nhất. Chiếc ô của vé $n$ treo ở móc $2n$, nên không hai chiếc ô nào chung một móc. Cậu đẩy qua khe một trăm tấm vé, tấm nào cũng ghi số móc, và không số móc nào xuất hiện hai lần.
+
+Người thư ký đọc hết, đặt tấm cuối cùng xuống rồi nói "không". Những tấm vé ấy sai ở đâu?
+
+## Một trăm tấm vé nói được gì
+
+Chẳng sai ở đâu cả.
+
+| Vé | 1 | 2 | 3 | 99 | 100 |
+|---|---:|---:|---:|---:|---:|
+| Móc treo ô | 2 | 4 | 6 | 198 | 200 |
+
+Một trăm tấm vé cho thấy trong một trăm chiếc ô đầu tiên, không có hai chiếc nào chung móc. Giả sử quy tắc chỉ dành cho 120 tấm vé của nhà hát thì thêm hai mươi tấm nữa là xong việc, vì khi ấy trường hợp nào cũng đã được thử. Nhưng quy tắc dán trên tường ghi là "với mọi số". Sau vé 100 còn vé 101, cứ thế không bao giờ hết, và về những vé ấy thì chồng giấy của Oliver chẳng nói gì.
+
+![Hình 1. Oliver trước ô cửa nhỏ. Một trăm tấm vé đều đúng, nhưng như thế chưa đủ.](figs/01-vi.svg)
+
+::: {.verse}
+**Một trăm tấm vé**
+
+| Trăm tờ vé đúng đưa vào,
+| đọc xong trăm lượt, cớ nào lại "không"?
+| Phía sau còn một hàng đông,
+| vé trăm linh một chờ mong một lời.
+
+| Số thì đếm mãi không thôi,
+| trăm tờ nói hộ mọi người được sao?
 :::
 
-"Đơn giản thôi mà," ông giám đốc nói. "Áo cứ để nguyên chỗ cũ. Ô thì treo lên các móc mới. Khách số 1 có áo ở móc 1 và ô ở móc 313."
+Thứ người thư ký chờ là một **chứng minh**: một bài viết mà dòng nào cũng có lý do, lấy từ các dòng trước hoặc từ những điều đã cho. Để soát một bài như thế, chỉ cần kiên nhẫn và không cần ý kiến riêng, cho nên máy tính cũng làm được. Chương trình làm việc này gọi là **trợ lý chứng minh**. Chương trình trong mục này tên là Lean, và người thư ký là hình ảnh của chương trình ấy. Bạn không cần máy tính để đọc tiếp.
 
-Đơn giản thật, và không phải chuyển chiếc áo nào. Họ thử ngay. Oliver làm khách số 40. Cậu lấy áo ở móc 40, rồi chạy lên cầu thang lớn lấy ô ở móc 352. Alice làm khách số 200, và cô bé phải lên tận móc 512, vòng quanh sảnh. Người chơi vĩ cầm thứ hai làm khách số 312, và ô của anh treo ở tận cùng, sau sân khấu.
-
-Họ gặp nhau trên cầu thang, và cả ba người đều đang vội.
-
-"Bây giờ thì cho ba trăm mười hai người," cô Vernaxa nói. "Cả đi lẫn về. Tay cầm ô ướt."
-
-Ông giám đốc ngồi xuống một bậc thang.
-
-## Hàng xóm
-
-Oliver xoa khuỷu tay. Rắc rối là ở chỗ hai cái móc của một người khách nằm xa nhau quá. Khách thứ nhất nhận 1 và 2, khách thứ hai nhận 3 và 4, khách thứ ba nhận 5 và 6.
-
-"Thế còn khách số 200?" Alice hỏi. "Em phải đếm đến tận đấy à?"
-
-"Gấp đôi," Oliver nói. "Áo ở móc gấp đôi. Còn ô thì..." Cậu ngừng lại. Cậu nhìn lên bức tường sau dãy A. Bác thợ đã đóng biển số đè lên mọi thứ, nhưng dòng chữ bút chì mờ mờ vẫn còn đó. *Gấp đôi. Bên trái, bớt một.*
-
-"Cái ô là bên trái," Alice nói.
-
-![Hình 1. Khách số $n$ có áo ở móc $2n$, còn ô treo ngay bên cạnh, ở móc $2n-1$.](figs/1-neighbours.svg)
-
-Thế nghĩa là phải chuyển hết áo. Oliver lấy chiếc áo ở móc 1 định treo sang móc 2, nhưng ở đó đang treo áo của khách thứ hai. Chiếc ấy phải sang móc 4, mà ở đó đang treo chiếc thứ tư. Chẳng mấy chốc cậu đã ôm năm chiếc áo trên tay và đội một chiếc trên đầu. "Bắt đầu từ đầu kia ấy," có tiếng nói dưới gầm cầu thang. Đó là bác thợ, đang cất búa. "Sáu trăm hai mươi tư. Cái đó trống."
-
-Thế là Alice mang chiếc áo cuối cùng đi trước. Nó nhỏ, màu nâu, và nó đi từ móc 312 đến móc 624, lên tận cánh cửa sắt. Sau đó thì chiếc áo nào đến nơi cũng gặp móc trống. Công việc kéo dài đến sáu giờ kém mười lăm.
-
-## Ô cửa sổ sau tấm áp phích
-
-Ông đội trưởng cứu hỏa là người đầu tiên bước qua cửa. Ông rũ nước mưa trên mũ, rồi nhìn hàng móc chạy lên cầu thang cho đến khi khuất hẳn.
-
-"Không móc nào chung chứ?" ông hỏi.
-
-"Không ạ," Oliver nói, và lần này cậu không bắt tay hứa nữa.
-
-"Hôm thứ Năm thì ta đã đếm. Lần này nhiều gấp đôi, mà chúng còn chạy vòng qua mấy góc tường." Ông đội trưởng nắm lấy một tấm áp phích cạnh quầy bán vé và nhấc nó lên. "Lần này ta muốn có giấy trắng mực đen."
-
-Sau tấm áp phích là một ô cửa sổ nhỏ có song sắt. Dưới song sắt có một khe hẹp, và trong khe cài một tấm bìa. *Mở cửa lúc sáu giờ.*
-
-Hai đứa biết ô cửa sổ ấy. Nó nói *Có* và nó nói *Không*, và chưa bao giờ nó nói vì sao.
-
-Đồng hồ vừa điểm thì ô cửa nhích lên chừng một gang tay, và kia là cái chụp đèn xanh lá, kia là hai ống tay áo xám. Oliver đút tờ giấy vào. *Không có hai tấm vé nào chung một móc.* Cậu kèm theo ba tấm vé, để người ta thấy cậu muốn nói gì. Áo ở móc 2, móc 4 và móc 6.
-
-*Không.*
-
-"Cháu biết," Oliver nói. "Ba tấm chưa phải là tất cả." Điều ấy cậu đã học ở thị trấn của những cánh cửa. Vì thế cậu không cãi. Cậu có đủ 312 tấm vé trong một cái hộp, và cậu đẩy cả hộp vào.
-
-Hai ống tay áo xám lấy ra tấm vé thứ nhất và tấm thứ hai, rồi đặt cạnh nhau. *Có*, một mẩu giấy ghi. Tấm thứ nhất và tấm thứ ba. *Có.* Tấm thứ nhất và tấm thứ tư. *Có.*
-
-"Được rồi kìa!" Oliver nói.
-
-"Người ấy đang so từng tấm với từng tấm," Alice nói. Cô bé đã rút bút chì ra. "Ba trăm mười hai nhân ba trăm mười một, rồi lấy một nửa. Là 48.516 cặp. Nếu mỗi cặp mất một giây..." Cô bé nhìn đồng hồ. Lúc ấy là sáu giờ mười. "Thì mình sẽ có tiếng *Có* lúc tám giờ kém hai mươi."
-
-"Nhưng bảy rưỡi là mở màn rồi!" ông giám đốc nói.
-
-"Sáng mai ạ," Alice nói.
-
-![Hình 2. Sáu giờ mười. Người thư ký đã bắt đầu với tấm vé thứ nhất.](figs/2-window.svg)
-
-## Hai cái tên
-
-Bên ngoài, người ta đã xếp hàng đến tận hiệu bánh mì, và mưa rơi xuống đầu họ. Đứng đầu hàng là một ông cụ cầm một cái túi giấy. Cụ ra khỏi nhà từ sớm, vì cụ đi bộ.
-
-"Cái này không phải của tôi," cụ nói, và lấy từ trong túi ra một chiếc mũ xám. "Đội thì vừa lắm. Nhưng trong mũ có mùn cưa."
-
-"Nó đây rồi," bác thợ nói.
-
-Alice đến móc số 1 và mang chiếc mũ kia lại. Ông cụ xoay nó trong tay cho đến khi chiếc lông chim nằm ở bên trái. Rồi cụ phải nhìn ra ngoài mưa một lúc. "Tôi chỉ định mang trả thôi mà," cụ nói.
-
-"Nhà hát vẫn còn một ghế," ông giám đốc nói, và mặt ông đỏ lên. "Ghế không tốt đâu ạ. Trước mặt có một cây cột. Chẳng trông thấy gì hết."
-
-"Đằng nào tôi cũng nhắm mắt," ông cụ nói.
-
-Tất cả những chuyện ấy Oliver chỉ nghe bằng một bên tai. Vài tấm vé thì ít quá, mọi tấm vé thì nhiều quá, và cậu đang tìm một thứ ở khoảng giữa.
-
-Bây giờ bạn đang đứng cạnh cậu. Hàng người mỗi lúc một dài, còn người thư ký đã đến tấm vé thứ tám và tấm thứ chín mươi. Làm sao chứng tỏ rằng hai người khách không bao giờ gặp nhau ở một cái móc, mà không nhìn đến một người khách nào? Đừng bắt đầu từ những người khách. Hãy bắt đầu từ cái móc, nơi họ sẽ gặp nhau.
-
-"*Lại* thế nữa rồi!" ông giám đốc kêu lên. Ông chạy tới với hai bản danh sách. "Móc 88! Trong danh sách của Hội Bạn thì ghi là *bà góa của ông trưởng cảng*. Còn trong danh sách gửi thiệp sinh nhật thì ghi là *bà có cái kèn trợ thính*. Hai người! Trên *một* cái móc!"
-
-"Dì tôi đấy," người chơi vĩ cầm thứ hai nói.
-
-"Bà nào?"
-
-"Cả hai. Dì tôi có cái kèn trợ thính, còn ông trưởng cảng là dượng tôi."
-
-Oliver quay lại, rất chậm.
-
-"Anh nói lại đi ạ," cậu nói.
-
-"Dì tôi có cái kèn trợ thính..."
-
-"Có hai cái tên," Oliver nói. "Và hai cái tên chung một móc. Mà thế chẳng sao cả, vì đó là một người." Cậu đã với tay lấy một tờ giấy. "Từ nãy đến giờ cháu cứ muốn chứng tỏ là hai người *không thể* đến cùng một móc. Nhưng cháu đâu cần biết ai đến. Cháu cứ để họ đến! Có người đến nói một cái tên, rồi có người đến nói một cái tên, và cả hai có chung một móc. Rồi cháu chứng tỏ rằng họ là cùng một người."
-
-"Hôm thứ Năm ông đội trưởng nói đúng câu ấy đấy," Alice nói.
-
-"Anh đã bắt tay ông về câu ấy. Mà anh có nghe đâu."
-
-Cậu viết, kê tờ giấy lên lưng Alice.
-
-*Gọi a và b là hai cái tên. Giả sử áo của họ có chung một móc. Khi đó hai lần a bằng hai lần b. Vậy a là b.*
-
-Hai ống tay áo đặt tấm vé thứ tám và tấm thứ chín mươi mốt xuống. Chúng cầm lấy tờ giấy. Ngón tay lần theo dòng chữ, không nhanh mà cũng không chậm. Nó không nhìn vào cái hộp lấy một lần.
-
-*Có.*
-
-"Đến ô ạ," Alice nói, và viết tiếp. *Hai lần a bớt một bằng hai lần b bớt một. Vậy hai lần a bằng hai lần b. Vậy a là b.*
-
-*Có.*
-
-"Thế còn áo với ô?" ông đội trưởng hỏi. "Chúng gặp nhau được không?"
-
-Alice đã từng treo mình dưới gầm cầu vì đúng chuyện này. *Áo ở các số chẵn, ô ở các số lẻ*, cô bé viết. *Không số nào vừa chẵn vừa lẻ.*
-
-*Có.* Rồi đến con dấu, nện xuống mạnh đến nỗi tấm áp phích rơi khỏi tường.
-
-Lúc ấy là bảy giờ kém hai phút. Ông đội trưởng thổi còi, và lần này tiếng còi nghe khá thân thiện.
-
-## Tiếng động ở màn ba
-
-*Áo 88, ô 87*, tấm vé của bà dì ghi thế, và suốt đoạn đường đến đó người ta nghe tiếng cái ô nhỏ giọt.
-
-Gần cuối hàng là một bà nhỏ nhắn, lưng rất thẳng, mặc áo váy xám có cổ trắng. Bà dừng trước quầy, và có vẻ bà không biết đứng ở phía bên này thì người ta làm gì. Sau lưng bà có người ho. "C, trái, ba," bà nói mà không quay lại. Rồi bà nhìn tấm vé trong tay Alice, nhìn những cái móc sau lưng cô bé, và bà đọc các con số khá lâu.
-
-"Gấp đôi," bà Fovenna nói. "Còn ô thì bớt một."
-
-"Nó có sẵn trên tường của bà ạ," Oliver nói.
-
-"Tôi viết ở đó trong tuần đầu tiên đi làm, để khỏi quên," bà Fovenna nói. Bà không lấy vé. Bà đi vòng qua quầy và treo áo của mình lên cái đinh sau cánh cửa, nơi nó đã treo bốn mươi mốt năm. Rồi ông giám đốc chìa cánh tay cho bà khoác, và dẫn bà lên lô ghế của ông, đến chiếc ghế đỏ.
-
-Giữa hai tấm phông cảnh, cạnh cánh cửa sắt, có một khe hở, và từ đó nhìn được ra sân khấu. Hai đứa đứng ở đấy từ đầu buổi. Sang màn ba, người ta đẩy ra một cái thùng. Trên nắp có dòng chữ *không vỡ hoặc không xanh*, nét chữ của Oliver. Hoàng hậu lấy ra một cái tách và ném vào tường.
-
-Đó là một tiếng động tuyệt vời. Hoàng hậu ném một cái xanh, rồi một cái trắng bị nứt, rồi lại một cái xanh. Và đúng lúc âm nhạc nín thở một thoáng, người ta nghe thấy có tiếng nói từ lô ghế của ông giám đốc.
-
-"*Tách!*" bà Fovenna nói.
-
-Bà không nhận ra là ai cũng nghe thấy. Bà đang chồm hẳn ra ngoài thành ghế bọc nhung đỏ. Bốn mươi mốt năm bà ngồi ở phía bên kia bức tường, tối nào cũng vậy, đúng chín giờ hai mươi, và cứ tưởng có ai đánh rơi cái khay.
-
-![Hình 3. Màn ba, nhìn từ chỗ cạnh cánh cửa sắt.](figs/3-cups.svg)
-
-## Trong nhà vẫn còn người
-
-Mười một giờ, ai cũng đã có đồ của mình. Bà dì đã nhận áo. Ông cụ được ông giám đốc tặng một cái ô, và cụ đi dưới cái ô ấy, chiếc lông chim ở bên trái. Cụ nghe được hết, cụ bảo thế. Ở chỗ ấy từng có người gõ nhịp theo nhạc trước cụ rồi, vì trên tay ghế có một chỗ mòn. Nhà báo đã đếm, và không có cái móc nào trống, vì trên móc 623, cạnh chiếc áo nâu nhỏ, suốt buổi tối có treo một chiếc mũ xám.
-
-"Nào!" ông giám đốc nói. Ông đẩy cánh cửa sắt. Nó không nhúc nhích.
-
-"Khi nào trong nhà không còn ai thì nó mới mở," ông đội trưởng nói. "Còn ai ở đây nhỉ?"
-
-Họ đi xem. Ở sảnh, trước lối ra, có hai bà cụ đã mặc áo khoác, và không bà nào chịu bước qua cửa.
-
-"Tôi trước bà," bà này nói. Trên cổ áo bà có một bánh xe cối xay nhỏ bằng bạc.
-
-"*Tôi* trước bà chứ," bà kia nói. Trên cổ áo bà có một cái đe nhỏ bằng bạc.
-
-"Tôi tám mươi mốt tuổi, bà bảy mươi chín."
-
-"Còn tôi thì đã ở đây khi bà đến."
-
-Hai bà nói rất lịch sự, và đây không phải lần đầu. Oliver cố tìm xem ai sai. Bà này *đúng là* nhiều tuổi hơn, còn bà kia *đúng là* có mặt trước. Cả hai đều đúng.
-
-Alice nhìn cánh cửa. Cửa có hai cánh, và một cánh đang cài then. Cô bé kéo then lên. Thế là hai bà cụ đi cạnh nhau ra ngoài mưa, và bà nào cũng liếc sang xem bà kia đã đi được đến đâu.
-
-"*Bây giờ* nhé," ông giám đốc nói. Cánh cửa sắt không nhúc nhích.
-
-Chừng nào còn một chiếc áo treo ở đó thì trong nhà vẫn chưa hết người. Trên móc 624, ngay cạnh cửa, còn treo một chiếc áo nâu nhỏ, tay ngắn, có một cái túi vá bằng chỉ xanh lá.
-
-"Không ai đến lấy nó đâu," Oliver nói.
-
-"Không," Alice nói. Cô bé đợi thêm một lát. Rồi cô bé viết lên mặt sau một tấm vé và cài nó vào cái móc. *Chiếc áo ở móc 624 đã đi tiếp theo tàu. Ai tìm nó thì đến đó mà nhận.* Cô bé gỡ chiếc áo xuống và vắt lên cánh tay. Nó nhẹ gần như không.
-
-Sau lưng cô bé, chẳng cần ai đẩy, cánh cửa sắt mở ra.
-
-## Bí mật toán học
-
-Hàm số $f\colon A\to B$ là đơn ánh nếu hai phần tử khác nhau không bao giờ có cùng giá trị. Có thể nói đúng điều ấy từ đầu kia, và khi đó thì chứng minh được:
-
-$$\forall a\;\forall b\colon\quad f(a)=f(b)\implies a=b.$$
-
-Hai chữ $a$ và $b$ là hai cái **tên**. Chúng không nhất thiết là hai người. Chứng minh một hàm số là đơn ánh thì hầu như lúc nào cũng mở đầu như nhau: *giả sử $f(a)=f(b)$*, và kết thúc bằng *vậy $a=b$*. Với những chiếc áo thì chỉ cần một bước, từ $2a=2b$ sang $a=b$. Nó dùng được cho 312 vị khách và cho mọi số. Danh sách tất cả các cặp cũng sẽ là một chứng minh, chỉ có điều dài:
-
-$$\frac{312\cdot311}{2}=48\,516.$$
-
-Hãy để ý chiều đi. *Nếu $a=b$ thì $f(a)=f(b)$* đúng với mọi hàm số. Câu ấy chỉ nói rằng mỗi khách có một cái móc.
-
-Người thư ký là hình ảnh của **Lean**. Ở đó `ℕ → ℕ` nghĩa là một số tự nhiên đi vào và một số tự nhiên đi ra. Bạn có thể bỏ qua phần này, nhưng dòng nào ở đây bạn cũng đã quen.
+Muốn nói chuyện với Lean thì phải dùng ngôn ngữ của Lean. Quy tắc treo ô viết ra như sau:
 
 ```lean
-def coat : ℕ → ℕ :=
-  fun n => 2 * n
+def double : ℕ → ℕ := fun n => 2 * n
 
-example :
-    Function.Injective coat := by
+#eval double 7          -- 14
+#eval (fun n : ℕ => n ^ 2) 7   -- 49
+```
+
+Dòng đầu đặt cho quy tắc một cái tên, `double`, nghĩa là "gấp đôi". Sau dấu hai chấm là **kiểu** của hàm. Ở đây `ℕ → ℕ` cho biết: đưa vào một số tự nhiên, hàm cho ra một số tự nhiên. Đó chính là tập xác định và tập đích ở mục 5.1, và hàm nào Lean cũng đòi có đủ hai thứ ấy. Rồi mới đến bản thân quy tắc: `fun n => 2 * n` đọc là "$n$ ứng với $2n$".
+
+Hai dòng có `#eval` không phải là chứng minh. Đó là lời nhờ Lean tính một giá trị, việc này không cần đến người thư ký. Lean viết `double 7`, không dùng dấu ngoặc. Phần sau hai dấu gạch là lời ghi cho người đọc, ở đây là kết quả. Trong dòng cuối, quy tắc không có tên. Quy tắc ấy lấy bình phương, và với số 7 thì cho 49.
+
+![Hình 2. Một hàm mang theo kiểu của mình. Kiểu cho biết được đưa gì vào và hàm sẽ cho ra gì.](figs/02-vi.svg)
+
+## Hai cái tên, một vị khách
+
+Làm sao nói về mọi con số chỉ trong vài dòng? Ông Loxenn nhớ ra một chuyện. Ngày xưa, trong danh sách khách quen của ông có hai người. Ông kín đáo, chỉ gọi họ là ông $a$ và ông $b$. Mỗi khách quen có một cái móc riêng, và không bao giờ hai vị khách chung một móc. Thế mà ông $a$ có móc 12, ông $b$ cũng móc 12. Suốt một mùa đông, ông Loxenn ái ngại cho ông $b$, người chỉ đến vào những hôm ông $a$ vắng mặt. Sang xuân ông mới hiểu. Chỉ có một vị khách thôi, và vị ấy đã ghi tên hai lần.
+
+![Hình 3. Trong danh sách có hai cái tên mà chỉ có một cái móc. Nếu không móc nào chung thì hai tên là của cùng một vị khách.](figs/03-vi.svg)
+
+Câu mà người thư ký cần nằm ngay ở đây. "Không móc nào chung" nghĩa là: hễ hai cái tên $a$ và $b$ có cùng một móc thì đó là hai cái tên của cùng một thứ. Ta không cần biết đó là thứ nào, nên một câu ấy nói được về tất cả. Ở mục 5.4, hàm như vậy được gọi là đơn ánh.
+
+Để viết điều này, Lean cần vài ký hiệu. `∀` đọc là "với mọi", `∃` đọc là "tồn tại". Mũi tên giữa hai mệnh đề là "nếu, thì", còn `∧` đọc là "và". Hai chữ `α` và `β` chỉ tập xác định và tập đích. Số tự nhiên thì có kiểu `ℕ`, còn mệnh đề thì có kiểu `Prop`. Trong thư viện của Lean, ba khái niệm ở mục 5.4 được viết như sau, ở đây có giản lược đôi chút:
+
+```lean
+def Function.Injective (f : α → β) : Prop :=
+  ∀ a₁ a₂, f a₁ = f a₂ → a₁ = a₂
+
+def Function.Surjective (f : α → β) : Prop :=
+  ∀ b, ∃ a, f a = b
+
+def Function.Bijective (f : α → β) : Prop :=
+  Function.Injective f ∧ Function.Surjective f
+```
+
+Hãy đọc to dòng thứ hai: với mọi $a_1$ và $a_2$, nếu $f(a_1)=f(a_2)$ thì $a_1=a_2$. Tức là không có móc chung. Định nghĩa tiếp theo nói: với mỗi cái móc $b$ đều tồn tại một thứ treo ở đó, tức là không có móc trống. Định nghĩa thứ ba đòi cả hai điều. Ta sẽ chỉ cần định nghĩa đầu.
+
+## Ba dòng trước ô cửa
+
+Oliver quay lại, lần này mang theo hai cái tên thay cho một trăm tấm vé. Cậu viết: "Gọi $a$ và $b$ là hai vé có cùng móc treo ô. Vậy $a$ và $b$ là cùng một vé."
+
+Lại "không", và lần này là vì chữ "vậy". Câu thứ hai chính là điều cậu phải chứng minh, mà cậu chưa đưa ra lý do nào. Cậu còn chưa dùng đến cách tính số móc.
+
+Nếu hai móc trùng nhau thì $2a=2b$. Nếu $a$ nhỏ hơn $b$ thì $2a$ phải nhỏ hơn $2b$. Nếu $a$ lớn hơn thì $2a$ phải lớn hơn. Cả hai điều đều không xảy ra, nên $a=b$. Viết bằng Lean, ta có:
+
+```lean
+example : Function.Injective double := by
   intro a b h
   have h2 : 2 * a = 2 * b := h
   omega
 ```
 
-| trong Lean | trên tờ giấy của Oliver |
-| --- | --- |
-| `intro a b h` | Gọi $a$ và $b$ là hai cái tên. Giả sử áo của họ có chung một móc. Đặt tên cho điều này là `h` |
-| `have h2 : ... := h` | Khi đó hai lần $a$ bằng hai lần $b$ |
-| `omega` | Vậy $a$ là $b$. Công cụ `omega` biết làm những phép tính kiểu này |
+| Dòng | Dòng ấy nói gì | Còn phải chứng minh |
+|---|---|---|
+| `example ... := by` | Đây là điều khẳng định, và sau đây là các bước | Quy tắc treo ô là đơn ánh |
+| `intro a b h` | Gọi $a$ và $b$ là hai cái tên. Tờ giấy `h` ghi rằng chúng có cùng một móc | $a=b$ |
+| `have h2 ... := h` | Theo định nghĩa, `double a` là $2a$. Vậy tờ `h` đã là lý do cho $2a=2b$ | $a=b$ |
+| `omega` | Phần còn lại chỉ là tính toán | không còn gì |
 
-Dòng của Alice về áo và ô thì viết thế này.
+Từ `omega` gọi một người giúp việc bên trong Lean. Người ấy trả lời được những câu hỏi về số nguyên trong đó các số chưa biết chỉ được cộng, so sánh hoặc nhân với những số cho sẵn. Câu hỏi này thuộc loại đó.
 
-```lean
-example (a b : ℕ) (hb : 1 ≤ b) :
-    2 * a ≠ 2 * b - 1 := by
-  omega
-```
+Người thư ký nói "đúng", giọng không khác gì lúc trước.
 
-Chữ `hb` làm gì ở đó? Nó nói rằng khách được đánh số từ 1. Nếu bỏ nó đi thì Lean nói không, và khi ấy dòng này sai thật, vì có một vị khách số 0. Trong `ℕ` không có gì nằm dưới 0, nên Lean quy ước `2 * 0 - 1` là `0`. Thế là khách số 0 treo cả hai thứ ở móc 0. Chẳng ai nghĩ đến vị khách này cả.
+![Hình 4. Điều khẳng định, và bên dưới là ba dòng của chứng minh. Mỗi dòng chỉ dùng những gì đứng trên nó.](figs/04-vi.svg)
 
-::: {.play #same-hook}
-![](figs/play-still.svg)
+## Đi lùi từ đích
 
-**Có hai người chung móc không?** Mười hai vị khách và bốn quy tắc, hết quy tắc này đến quy tắc kia. Chạm vào một vị khách thì bạn thấy cái móc. Nếu có hai người chung một móc, hãy chỉ họ cho người thư ký. Nếu bạn tin rằng không ai chung, hãy nộp một lý do. Bạn phải xem ít nhất bao nhiêu vị khách? Chơi trên giấy: một người nghĩ ra một quy tắc cho các số từ 1 đến 12, người kia tìm hai số chung nhau, hoặc tìm một lý do vì sao không có.
+Alice có một quy tắc gồm hai bước. Bước thứ nhất, $f$, cho mỗi vị khách một tấm vé, và không hai khách nào chung vé. Bước thứ hai, $g$, cho mỗi tấm vé một móc treo ô, và không hai vé nào chung móc. Vậy hẳn là không hai khách nào chung móc. Cô không biết phải bắt đầu ra sao, nên cô bắt đầu từ chỗ kết thúc.
+
+Gọi $a$ và $b$ là hai cái tên của những vị khách có cùng một móc. Cô phải chứng minh đó là cùng một khách. Biết điều gì thì đủ? Biết hai người có cùng một vé là đủ. Còn để có cùng một vé, biết điều gì thì đủ? Biết hai vé có cùng một móc là đủ, mà điều này đã cho sẵn.
+
+| Trong Lean | Bằng lời | Còn phải chứng minh |
+|---|---|---|
+| `intro a b h` | $a$ và $b$ có cùng một móc, tờ `h` ghi điều đó | cùng một khách |
+| `apply hf` | Bước thứ nhất không cho hai khách chung vé, nên cùng vé là đủ | cùng một vé |
+| `apply hg` | Bước thứ hai không cho hai vé chung móc, nên cùng móc là đủ | cùng một móc |
+| `exact h` | Đây đúng là điều ghi trong tờ `h` | không còn gì |
+
+Ở đây `hf` và `hg` là hai điều đã cho: $f$ là đơn ánh, và $g$ là đơn ánh. Lệnh `apply` dùng một điều đã biết, còn lệnh `exact` nộp đúng thứ đang được hỏi. Ta được phép đi lùi như thế vì mỗi bước đều nói "chừng này là đủ". Còn nếu hỏi từ đích suy ra được gì thì vô ích. Cùng một khách thì cùng một vé, điều ấy đúng, nhưng không giúp ta chứng minh rằng đó là cùng một khách.
+
+![Hình 5. Ở trên là đường của vị khách đến cái móc. Ở dưới là đường của chứng minh, từ đích lùi về điều đã cho.](figs/05-vi.svg)
+
+## Điều người thư ký không biết
+
+Oliver bắt đầu bạo dạn. Cậu muốn chứng minh rằng trên thanh treo dài, móc nào cũng có ô, nên cậu đưa vào câu: "Mỗi chiếc ô đều có một cái móc." Câu trả lời là "đúng", và cậu đánh dấu vào danh sách.
+
+Ông Loxenn nhìn thanh treo rồi chỉ vào móc 7. Không chiếc ô nào treo ở đó, vì $2n$ không bao giờ bằng 7. Người thư ký không hề nhầm. Câu của Oliver đúng, mà đúng với mọi hàm trên đời. Điều cậu định nói là "Mỗi cái móc đều có một chiếc ô". Hai chữ đã đổi chỗ cho nhau, và người ngồi sau song sắt không thể biết người đứng trước nghĩ gì trong đầu.
+
+![Hình 6. Câu Oliver đã viết và câu cậu định nói. Chỉ câu thứ nhất đúng.](figs/06-vi.svg)
+
+Còn một cái bẫy nữa cùng loại. Trong Lean, hàm nào cũng phải có giá trị tại mọi đầu vào. Vì thế trên các số tự nhiên, Lean trả lời `2 - 5` là `0`. Ai cứ nghĩ đến phép trừ học ở trường thì có thể chứng minh được một câu đúng, có điều câu ấy nói về một phép trừ khác.
+
+Vậy công việc được chia đôi. Người thư ký kiểm tra từng dòng. Nếu người ấy nói "đúng" với một chứng minh dài ba trăm trang, thì độc giả cần đọc kỹ điều khẳng định cùng các định nghĩa trong đó, và không phải dò từng trang để tìm chỗ hở. Nhưng tìm ra điều khẳng định và các lý do là việc của con người, và chỉ con người mới xét được câu viết ra có đúng ý mình không. Muốn thế, hãy đọc to và chậm câu ấy lên trước khi đẩy qua khe.
+
+## Con đường đã đi
+
+![Hình 7. Từ một trăm ví dụ đến một chứng minh mà người soát chẳng cần có ý kiến riêng.](figs/07-vi.svg)
+
+::: {.verse}
+**Hai cái tên**
+
+| Sổ đề hai khách đàng hoàng
+| mà chung một móc trên hàng bấy lâu.
+| Đã rằng không móc chung nhau
+| thì hai tên ấy trước sau một người.
+
+| Khi chưa biết lối tới nơi,
+| đứng từ chỗ cuối mà dời bước lui.
 :::
 
-## Thử tại nhà: hai cái tên
+Đến chiều, mọi quy tắc đều đã qua ô cửa. Người thư ký cất con dấu vào hộp rồi khép cánh cửa lại, không nói một lời. Ông Loxenn treo ba chiếc áo lên một thanh treo nhỏ có ba cái móc và đưa cho Oliver. Buổi tối cuối cùng này, ông bảo, ông muốn được thấy đúng một lỗi: hoặc có móc chung mà không có móc trống, hoặc có móc trống mà không có móc chung. Oliver có chiều được ông không?
 
-Mỗi người viết ra mười người mà cả nhà đều biết, nhưng không viết tên. *Bác hàng xóm có con chó. Cô bán tem.* Rồi hãy tìm một người có mặt trong cả hai danh sách với hai cách gọi khác nhau. Bạn nhận ra bằng cách nào?
+## Bí mật toán học
 
-## Câu đố
+> **Việc kiểm tra.** Trợ lý chứng minh đọc một mệnh đề cùng một chứng minh và kiểm tra từng bước. Câu "đúng" nói rằng mệnh đề, theo đúng cách nó được viết, đã được chứng minh. Câu "không" chỉ nói rằng bài viết này không phải là một chứng minh. Mệnh đề vẫn có thể đúng.
+>
+> **Kiểu.** `f : α → β` nghĩa là $f$ là một hàm có tập xác định `α` và tập đích `β`. Hàm ấy có giá trị tại mọi phần tử của `α`. Các mệnh đề có kiểu `Prop`.
+>
+> **Để chứng minh một hàm là đơn ánh.** Lấy $a$ và $b$ trong tập xác định với $f(a)=f(b)$. Hãy chứng minh $a=b$.
+>
+> **Hàm hợp.** Nếu $f:A\to B$ và $g:B\to C$ là đơn ánh thì $g\circ f$ là đơn ánh. Từ $g(f(a))=g(f(b))$ suy ra $f(a)=f(b)$, vì $g$ là đơn ánh, rồi suy ra $a=b$, vì $f$ là đơn ánh.
+>
+> **Các ký hiệu khác trong Lean.** Ảnh của $S$ là `f '' S`, tạo ảnh của $T$ là `f ⁻¹' T`. Hàm hợp là `g ∘ f`. Định lý ở mục 5.5, rằng $f$ có hàm ngược khi và chỉ khi $f$ là song ánh, mang tên `Function.bijective_iff_has_inverse`.
 
-1. Ở một nhà hát khác, khách số $n$ được móc $7n+3$. Hãy viết cho người thư ký một tờ giấy chứng tỏ không có hai vị khách nào chung một móc.
-2. Có người viết: *Khách số $n$ được móc $(n-4)^2$. Giả sử $(a-4)^2=(b-4)^2$. Vậy $a-4=b-4$. Vậy $a=b$.* Người thư ký nói không. Hỏng ở bước nào, và hai vị khách nào đứng ở cùng một móc?
-3. Các vị khách từ 1 đến 12 trước hết nhận một số theo quy tắc $n\mapsto13-n$, rồi nhận cái móc bằng hai lần số ấy. Có ai chung móc không? Hãy thử trả lời mà không tính ra cái móc nào cả.
+Trong khung, chứng minh về hàm hợp đi xuôi, từ cái móc đã cho đến vị khách. Alice thì đi ngược lại. Đó là cùng một chứng minh, và Lean chấp nhận cả hai chiều.
 
-::: answers
-**1.** Giả sử $7a+3=7b+3$. Bớt 3 ở cả hai bên, ta có $7a=7b$. Chia cho 7, ta có $a=b$. **2.** Bước thứ hai. Từ hai bình phương bằng nhau chỉ suy ra được $a-4=b-4$ hoặc $a-4=-(b-4)$. Khách số 3 và khách số 5 cùng đứng ở móc 1. **3.** Không ai cả. Từ $13-a=13-b$ suy ra $a=b$, nên quy tắc thứ nhất là đơn ánh, và quy tắc thứ hai cũng thế. Vậy $g\circ f$ cũng là đơn ánh, như ở 5.4.
+## Sổ tay của Alice
+
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Ví dụ không chứng minh được "với mọi" | Một trăm tấm vé và một tiếng "không" | Để thấy còn thiếu điều gì |
+| Hai cái tên | Vị khách ghi tên hai lần | Để chứng minh rằng không có gì chung |
+| Kiểu của hàm | Một khe để đưa vào, một khe để cho ra | Để biết được hỏi quy tắc điều gì |
+| Chứng minh đi lùi | Câu hỏi "biết điều gì thì đủ?" | Để tìm được chỗ bắt đầu |
+| Câu viết và ý định | "Mỗi chiếc ô đều có một cái móc" | Để tự kiểm tra điều người thư ký không kiểm tra được |
+
+## Thử nghĩ xem
+
+1. Một quy tắc được viết là `fun n : ℕ => n + 1`. Kiểu của quy tắc ấy là gì, và với số 4 thì cho ra số nào?
+2. Chiếc áo của vé $n$ treo ở móc $2n-1$. Hãy dùng hai cái tên để chứng minh rằng không có hai chiếc áo nào chung móc.
+3. Có người muốn chứng minh $a=b$ và nhận xét: "Nếu $a=b$ thì $a^2=b^2$, mà ở đây $a^2=b^2$ đúng." Vì sao nhận xét ấy không giúp được gì?
+
+::: {.answers}
+**Lời giải.** 1. Kiểu là `ℕ → ℕ`, và với số 4 thì giá trị là 5. 2. Gọi $a$ và $b$ là hai vé có $2a-1=2b-1$. Cộng 1 vào hai vế: $2a=2b$. Chia đôi hai vế: $a=b$. Vậy hai cái tên có cùng móc là cùng một vé. 3. Bước ấy đi sai chiều. Ta cần suy ra $a=b$ từ $a^2=b^2$, mà điều này nói chung là sai: $(-3)^2=3^2$ nhưng $-3\neq3$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Lean không so vé, và nó cũng không cần chụp đèn xanh. Ta cũng có thể bảo nó thử hết mọi trường hợp. Với 48.516 cặp thì chẳng khó gì, còn với *mọi* số tự nhiên thì vô vọng, vì danh sách ấy không có điểm cuối. Và người thư ký đã kiểm tra quy tắc, chứ không kiểm tra buổi tối hôm ấy. Giả sử Alice viết nhầm lên một tấm vé số 78 thay cho 88, thì không tiếng *Có* nào trên đời đem được chiếc áo ấy trở lại.
+**Dài gần gấp bốn.** Từ năm 1968, nhà toán học Hà Lan N. G. de Bruijn xây dựng Automath, một ngôn ngữ viết toán chính xác đến mức máy tính kiểm tra được. Cả một cuốn sách đã được dịch sang ngôn ngữ này, cuốn *Grundlagen der Analysis* của Landau, trong đó các con số được xây dựng từ đầu. De Bruijn nhận thấy bản dịch dài hơn sách, nhưng tỉ lệ dài hơn ấy gần như không đổi: tỉ lệ này "không tăng lên khi ta đọc xa hơn trong cuốn sách". Về sau Freek Wiedijk nén cả hai bản của cuốn sách Landau trên máy tính rồi so sánh. Bản dành cho máy dài gấp 3,7 lần.
 
-## Trên bến tàu
+*Nguồn: Freek Wiedijk, "The de Bruijn factor", Đại học Radboud Nijmegen. MacTutor, "Nicolaas de Bruijn".*
 
-Đường ray chạy thẳng ngang sân khấu, qua ngai của hoàng hậu và một đống tách vỡ, rồi qua cánh cửa sắt mà ra ngoài mưa. Bà Fovenna đứng ở cánh gà với một cây chổi. Bà đã hỏi xem mình có được phép quét không.
-
-Cô Vernaxa bấm lỗ thứ năm vào tấm vé.
-
-"Nhưng chiếc áo đâu phải của chúng cháu ạ," Oliver nói.
-
-"Không phải," cô Vernaxa nói, và cất tấm vé đi.
-
-::: verse
-| Ba tờ thì chỉ nghe *Không*,
-| xem cho đủ hết, trời đông tuyết dày.
-| Hai tên chung một móc này:
-| hóa ra một khách đứng ngay trước quầy.
-:::
-
-Alice treo chiếc áo nhỏ lên cái móc cạnh cửa toa, và nó đung đưa ở đó. Giáo sư cầm tách cà phê đi ngang qua. Ông đứng lại trước chiếc áo, và lấy một ngón tay vuốt cái túi cho phẳng, hơi cẩn thận quá một chút. Rồi ông nói rằng khuya rồi, và ông để quên cái tách ở lại.
-
-Ngoài kia, trên con đường chạy dọc đường ray, có hai cái ô đi trong bóng tối, ngang nhau đúng từng bước. Khi đoàn tàu đến gần, chúng bắt đầu đi nhanh hơn, cả hai cái.
-
-"Hai bà ấy ở đâu ạ?" Oliver hỏi.
-
-"Ở thị trấn sau," cô Vernaxa nói. "Ở đó ai cũng có chỗ của mình."
-
-![Hình 4. Mười hai giờ đêm kém mười lăm, trên đường sang thị trấn sau.](figs/4-road.svg)
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Dài gần gấp bốn**
-
-Cuối những năm 1960, nhà toán học Hà Lan N. G. de Bruijn thiết kế Automath, một ngôn ngữ để viết toán chính xác đến mức máy tính kiểm tra được. Trong những năm bảy mươi, L. S. van Benthem Jutting dịch cả một cuốn sách sang ngôn ngữ ấy, cuốn *Grundlagen der Analysis* của Landau, xây dựng các con số từ đầu. De Bruijn nhận thấy bản dịch như thế thì dài hơn, nhưng lúc nào cũng dài hơn chừng ấy lần: "nó không tăng lên khi ta đi tiếp trong cuốn sách." Về sau Freek Wiedijk so sánh hai bản của cuốn Landau, cả hai đều đã nén. Bản viết cho máy dài gấp 3,7 lần.
-
-*Nguồn: Freek Wiedijk, "Automath" và "The de Bruijn factor", Đại học Radboud, Nijmegen.*
-:::
-
-::: card
-**Đang làm việc hôm nay · Hai tài liệu, một con số**
-
-Máy tính có thể tính cho mỗi tệp một con số ngắn, như một tấm vé. Nếu hai tệp có cùng tấm vé, người ta coi chúng là một. Nhưng số tệp nhiều hơn số vé, nên ở đâu đó phải có hai tệp chung nhau. Người ta chỉ mong đừng ai tìm ra. Tháng 2 năm 2017, các nhà nghiên cứu của CWI ở Amsterdam và của Google đưa ra hai tệp PDF khác nhau có cùng một tấm vé. Phương pháp ấy tên là SHA-1 và đã hơn hai mươi năm tuổi. Họ cần đến chín tỷ tỷ phép tính, chính xác là 9.223.372.036.854.775.808. Họ khuyên mọi người chuyển sang phương pháp mới hơn.
+**Hai văn bản, một con số.** Với mỗi tệp, máy tính có thể tính ra một con số ngắn, giống như một tấm vé. Nếu hai tệp có cùng vé, người ta coi đó là cùng một tệp. Nhưng các tệp có thể tạo ra nhiều hơn hẳn số vé, nên ở đâu đó phải có hai tệp khác nhau chung một vé, và người ta mong rằng không ai tìm ra. Tháng 2 năm 2017, viện CWI ở Amsterdam và Google đưa ra hai tệp PDF khác nhau có cùng vé. Cách tính vé ấy tên là SHA-1, khi đó đã hơn hai mươi năm tuổi. Để tìm ra, họ đã cần 9.223.372.036.854.775.808 phép tính. Họ khuyên mọi người chuyển sang một cách mới hơn.
 
 *Nguồn: Google Security Blog, "Announcing the first SHA1 collision", ngày 23 tháng 2 năm 2017.*
-:::
-
-::: links
-**Truyện sau:** 6.1, *Cuốn sổ ai quen ai*. Ở thị trấn sau, ai cũng có chỗ của mình, và tất cả đều được ghi vào sổ.
-
-**Quay lại:** 5.4, nơi ông đội trưởng cứu hỏa nói ra trọn vẹn chứng minh vào một ngày thứ Năm, trong khi ai cũng mải nhìn một chỗ hổng.
-
-**Bưu thiếp từ ga F4** (Toán học hình thức): *"Oliver thân mến, các thư ký ở đây đọc cả ngày lẫn đêm và không bao giờ mệt. Nhưng họ cũng chẳng bao giờ cười, kể cả ở đoạn cái khay. Chúng tôi đã xin một thư ký từng đi xem nhà hát. Edmund & Sons, phòng Chụp đèn."*
-
-**Trong Math3 Handbook:** F1, mục 5.7, *Hàm số trong Lean*, có chứng minh cho hai đơn ánh nối tiếp nhau, và phần kiểm tra `chk:fun-lean`.
-:::

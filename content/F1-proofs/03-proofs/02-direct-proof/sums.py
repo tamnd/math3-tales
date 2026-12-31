@@ -1,21 +1,34 @@
-"""Every number and every claim of F1 3.2 that a reader can check."""
-OLIVER, ALICE = 23, 31                                                    # the two piles of the morning
-assert (OLIVER//2, OLIVER % 2, ALICE//2, ALICE % 2) == (11, 1, 15, 1)     # eleven pairs and one, fifteen pairs and one
-assert OLIVER+ALICE == 54 == 2*27 and 11+15+1 == 27                       # the pairs on the deck, after the last one
-assert 2*(11+15) == 52                                                    # what lay on the deck at noon
+"""The numbers of F1 3.2: pairs and spares, the sum of two odd numbers, the plank with one letter too few, and the tray."""
 
-for k in range(-40, 41):
-    for m in range(-40, 41):
-        a, b = 2*k+1, 2*m+1
-        assert a+b == 2*(k+m+1) and a*b == 2*(2*k*m+k+m)+1                # the two claims of the secret
-        assert (a+b == 4*k+2) == (k == m)                                 # the plank with one letter speaks of equal piles only
-        assert 2*k+2*m == 2*(k+m) and 2*k+b == 2*(k+m)+1                  # even and even, even and odd
-assert 7+7 == 14 == 4*3+2 and 7+9 == 16 and 4*3+2 != 16 != 4*4+2          # the piles after lunch: 14 or 18, and there were 16
-assert 7 == 2*3+1 and 9 == 2*4+1 and 16 == 2*(3+4+1)
-assert 5*7 == 35 == 2*17+1 and 2*2*3+2+3 == 17                            # the tray of five rows with seven biscuits: 17 pairs and one
-assert 5*(7//2) == 15 and 5//2 == 2 and 15+2 == 17                        # 15 pairs in the rows, 2 pairs in the last column
+OLIVER, ALICE = 7, 9
+SUMS = [(7, 9), (3, 5), (1, 1), (21, 13)]
 
-assert all((a+b+c) % 2 == 1 for a in range(1, 30, 2) for b in range(1, 30, 2) for c in range(1, 30, 2))    # puzzle 1
-assert (2+4) % 4 == 2 and all((2*k+2*k) % 4 == 0 for k in range(50))      # puzzle 2: two and four are six
-assert all((n+n+2) % 4 == 0 for n in range(-99, 100, 2)) and 7+9 == 16    # puzzle 3: neighbours
-assert all((2*k+1)+(2*k+3) == 4*(k+1) for k in range(-50, 50))
+
+def pairs(n):
+    """The number of pairs and the number of spares, 0 or 1."""
+    return n//2, n % 2
+
+
+def odd(n):
+    return pairs(n)[1] == 1
+
+
+if __name__ == '__main__':
+    assert pairs(OLIVER) == (3, 1) and pairs(ALICE) == (4, 1) and pairs(16) == (8, 0) and pairs(0) == (0, 0)
+    assert pairs(-3) == (-2, 1) and 2*(-2)+1 == -3 and 2*3.5 == 7
+    assert [a+b for a, b in SUMS] == [16, 8, 2, 34] and all(odd(a) and odd(b) and not odd(a+b) for a, b in SUMS)
+    assert [(a+b)//2 for a, b in SUMS] == [8, 4, 1, 17]
+    for k in range(-40, 41):
+        for m in range(-40, 41):
+            assert (2*k+1)+(2*m+1) == 2*(k+m+1)
+            assert (2*k+1)*(2*m+1) == 2*(2*k*m+k+m)+1
+    assert 3+4+1 == 8
+    # the plank with one letter: right for 7 and 7, wrong for 7 and 9
+    assert 7+7 == 14 == 4*3+2 and [n for n in range(-99, 99) if 4*n+2 == 16] == []
+    assert 5*7 == 35 == 2*17+1 and 2*2*3+2+3 == 17
+    assert (4+1)*(6+1) == 35 == 24+4+6+1 == 4*6+4*1+1*6+1*1
+    assert 2003*2005 == 4016015 and odd(4016015)
+    # think about it
+    assert 2+3 == 5 == 4*1+1 and 2+5 == 7 and 7 % 4 == 3
+    assert all(odd(sum(2*x+1 for x in range(s, s+7))) for s in range(-20, 20))
+    print('ok')

@@ -1,47 +1,50 @@
-"""The sums of F1 5.3: the hall, the rule on the wall in both orders, the puzzles and the play."""
-from itertools import permutations
+"""Two rules one after the other (F1 5.3): the hooks of the long rail, the wrong order, the brackets and the way back."""
+from itertools import product
 
-ROWS = 'ABCDEFGHIJKLM'
-seats = [(r, side, k) for r in ROWS for side in 'LR' for k in range(1, 13)]
-assert len(seats) == 312
-
-
-def hook(r, side, k): return r, 2*k-(side == 'L')          # twice, and on the left one less
-def wrong(r, side, k): return r, 2*(k-1) if side == 'L' else 2*k  # on the left one less, and then twice
+TICKETS = range(1, 121)      # 120 tickets, 240 hooks on the long rail
+HOOKS = range(1, 241)
+OWNER = dict(doctor='black', baker='green', painter='striped')   # guest -> coat
+PLACE = dict(black=5, green=2, striped=4)                        # coat -> hook on the short rail
 
 
-right = {hook(*s) for s in seats}
-assert len(right) == 312 and right == {(r, h) for r in ROWS for h in range(1, 25)}
-assert hook('C', 'R', 5) == ('C', 10) and hook('K', 'L', 11) == ('K', 21) and wrong('K', 'L', 11) == ('K', 20)
-left = [s for s in seats if s[1] == 'L']
-assert len(left) == 156 and all(hook(*s)[1]-wrong(*s)[1] == 1 for s in left)
-zero = [s for s in left if wrong(*s)[1] == 0]
-assert len(zero) == 13 and {s[2] for s in zero} == {1} and 156-13 == 143
-# each of the other 143 shares its hook with a coat of the right side; on each rail only hook 24 is free for the right side
-rside = {hook(*s) for s in seats if s[1] == 'R'}
-assert all(wrong(*s) in rside for s in left if s not in zero)
-assert {h for r, h in rside-{wrong(*s) for s in left}} == {24}
-assert [2*k-1 for k in (1, 2, 6, 12)] == [1, 3, 11, 23] and [2*(k-1) for k in (1, 2, 6, 12)] == [0, 2, 10, 22]
-assert 312-1 == 311 and hook('M', 'R', 12) == ('M', 24)
-# one coat has no slip, and nobody has the seat M right 12, so Oliver has one coat fewer than Alice
-assert 311-156 == 155
-
-# puzzles
-f, g = (lambda x: x+3), (lambda x: 2*x)
-assert (g(f(4)), f(g(4))) == (14, 11) and all(g(f(x)) == 2*x+6 and f(g(x)) == 2*x+3 for x in range(50))
-assert (3+1)**2 == 16 and 3**2+1 == 10 and [x for x in range(-50, 51) if (x+1)**2 == x*x+1] == [0]
-
-# the play: the number at the start, the machines, the wish
-M = {'d': lambda x: 2*x, 't': lambda x: 3*x, 'm': lambda x: x-1, 'p': lambda x: x+3}
+def double(n):
+    return 2 * n
 
 
-def run(x, order):
-    for c in order: x = M[c](x)
-    return x
+def less(n):
+    return n - 1
 
 
-for x, ms, goal, n in ((6, 'dm', 11, 1), (3, 'ddm', 10, 1), (4, 'pdm', 9, 1)):
-    good = {o for o in permutations(ms) if run(x, o) == goal}
-    assert len(good) == n, good
-assert {run(5, o) for o in permutations('dt')} == {30} and 30 != 36
-print('F1 5.3: all sums are right')
+def after(g, f):
+    """g after f: first f, then g."""
+    return lambda x: g(f(x))
+
+
+coat_hook, wrong_hook, umbrella_hook = after(less, double), after(double, less), double
+
+if __name__ == '__main__':
+    both = after(PLACE.get, OWNER.get)
+    assert [both(p) for p in ('doctor', 'baker', 'painter')] == [5, 2, 4]
+    # the right order and the wrong order
+    assert [coat_hook(n) for n in range(1, 5)] == [1, 3, 5, 7] and [umbrella_hook(n) for n in range(1, 5)] == [2, 4, 6, 8]
+    assert [wrong_hook(n) for n in range(1, 5)] == [0, 2, 4, 6]
+    assert sorted([coat_hook(n) for n in TICKETS] + [umbrella_hook(n) for n in TICKETS]) == list(HOOKS)
+    assert all(coat_hook(n) == 2 * n - 1 and wrong_hook(n) == 2 * n - 2 for n in TICKETS)
+    assert all(wrong_hook(n) == umbrella_hook(n - 1) for n in TICKETS if n > 1) and wrong_hook(1) not in HOOKS
+    # some rules can change places
+    assert all(after(lambda x: x + 3, lambda x: x + 2)(n) == after(lambda x: x + 2, lambda x: x + 3)(n) == n + 5 for n in range(100))
+    # the brackets: all triples of functions on a set with two elements
+    rules = [dict(zip((0, 1), v, strict=True)).get for v in product((0, 1), repeat=2)]
+    for f, g, h in product(rules, repeat=3):
+        assert all(after(h, after(g, f))(x) == after(after(h, g), f)(x) for x in (0, 1))
+    ticket = dict(doctor=1, baker=3, painter=4).get
+    assert after(coat_hook, ticket)('baker') == after(less, after(double, ticket))('baker') == 5
+    # the way back for the hooks 5, 6, 7
+    before = {m for m in range(1, 300) if less(m) in {5, 6, 7}}
+    assert before == {6, 7, 8} and {n for n in TICKETS if double(n) in before} == {3, 4} == {n for n in TICKETS if coat_hook(n) in {5, 6, 7}}
+    # prices, x squared plus one, and think about it
+    off, voucher = (lambda p: p * 80 / 100), (lambda p: p - 10)
+    assert after(voucher, off)(100) == 70 and after(off, voucher)(100) == 72
+    assert (3 * 1 + 2, 3 * (1 + 2)) == (5, 9) and (3 * 4 + 2, 3 * (4 + 2)) == (14, 18)
+    assert all((3 * (x + 2)) - (3 * x + 2) == 4 for x in range(100))
+    print('F1 5.3: the sums are right')

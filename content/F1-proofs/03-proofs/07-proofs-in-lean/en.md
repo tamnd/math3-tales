@@ -1,312 +1,228 @@
 ---
 title: The Missing Nail
+form: 2
+quote: "Return bent nails to the box. Do not return them to the bridge."
+by: "Lid of Ponver's nail box"
 ---
 
-::: sofar
-**The story so far.** The bridge of Ponver reaches from the one rock to the other. On Friday plank number 40 split, and all the nails fell into the gorge. The last four planks are held by the nails of Oliver's bed. It is Saturday. In the evening the wind comes, and it takes each plank that nothing holds. The train still stands on the near side. In the rock on the far side there is a small window, and a card in it says that it opens at eight.
+At the small window of the toll house nobody says good morning. The clerk takes the sheet, reads, and gives it back with one word. Oliver's sheet came back while he was still bowing. The word was "no".
+
+It was their best proof, the one of the third day: if the square of an integer is even, then the integer is even. Oliver had copied it in his finest writing and tied a ribbon round it. There were only three planks in it. Alice had walked over them, and so had Ponver.
+
+There was a small pencil mark behind the first plank.
+
+| Plank | Sentence | Answer |
+|---:|---|---|
+| 1 | Let $n$ be an integer that is not even. Then $n$ is odd | no |
+| 2 | Then $n^2$ is odd, by 3.2 | not read |
+| 3 | So $n^2$ is not even | not read |
+
+If a number is not even, what else can it be but odd? What was the clerk missing?
+
+![Figure 1. The window with the grille. The sheet goes in, and it comes back with one word.](figs/01-en.svg)
+
+## What everybody knows
+
+Oliver improved the sheet. He tried it four times that morning.
+
+| New on the sheet | Answer |
+|---|---|
+| The first plank, written twice as large | no |
+| "Everybody knows this" | no |
+| "Professor Abel thinks so too" | no |
+| A biscuit | no |
+
+The biscuit came back as well. The clerk is not unfriendly. He does one thing only. He has a cabinet with drawers, and in the drawers lie the definitions, the rules, and all theorems that he has once checked. For each line he looks if it is given, if it lies in a drawer, or if it follows from earlier lines by one of the rules. If so, he goes on to the next line. If not, he stops and says "no".
+
+A proof that is written so completely that each step can be checked in this way is called a **formal proof**. In our world the clerk is a computer program. There are several of them, and the one in this book is called **Lean**.
+
+::: {.verse}
+**The Small Window**
+
+| I brought the clerk my finest page.
+|     "It's known to all," I said.
+| He did not smile, he did not rage,
+|     He only shook his head.
+|
+| I brought a biscuit and a smile.
+|     He had no use for these.
+| The pencil mark said all the while:
+|     "A reason, if you please."
 :::
 
-At eight the window opened by the width of a hand.
+## Two words that are not neighbours
 
-It was as large as a tea tray, it had a grille, and behind the grille stood a green lampshade. Under the lampshade lay two hands in grey sleeves. Oliver knew them at once.
+While Oliver was looking for a larger pen, Alice did what one can always do: she wrote out what the words mean. She had both definitions from 3.2.
 
-"How did they get here?" he asked.
+*$n$ is not even* means: there is **no** integer $k$ with $n=2k$.
 
-"Because it's Saturday," said Vernaxa. She had a form under her arm. "*A bridge is open to trains when all of it has been read, and when there is a Yes under it.*" She turned the form over. On the back there was nothing.
+*$n$ is odd* means: there **is** an integer $j$ with $n=2j+1$.
 
-They had copied the bridge in the night, all of it, on the back of Ponver's bills. Alice had written, and Oliver had glued the bills together with jam. Each plank had its line, and beside each line stood what it lay on. It made a roll as thick as an arm. Alice was pleased with it. At one line she had even stopped and thought of something that had been missing. *One is left over, so it is not even*, the plank said, and she had added in small writing: *for otherwise 1 would be two times a whole number.*
+The first sentence says that something is missing. The second says that something is there. How does one get from the one to the other?
 
-"Nobody would have noticed that," Oliver had said.
+| Number | Twice an integer? | Twice an integer and one more? |
+|---:|---|---|
+| $6$ | $6=2\cdot3$ | no |
+| $7$ | no | $7=2\cdot3+1$ |
+| $-5$ | no | $-5=2\cdot(-3)+1$ |
+| $\tfrac12$ | no | no |
 
-"I did," said Alice.
+The last row shows the trouble. The number $\tfrac12$ is not even, and it is not odd either. So "not even" alone does not lead to "odd". One must use that $n$ is an integer, and one must know something about integers: *each integer is even or odd.* That is the sentence from the fork in 3.5, that there is no third sort. On the third day they had used it without a word. We shall call such a small missing sentence a **nail**, because it holds two planks together.
 
-The hands took the end of the roll and pulled it in. A finger began to walk.
+![Figure 2. Out of "not even" there are two doors. For the integers, the sentence from the fork closes one of them.](figs/02-en.svg)
 
-## The finger
+Now Ponver remembered too. On the third day he had stopped at this very place with his pencil in the air. He had wanted to say something, and then there had been soup.
 
-It went along the first line and stopped at the end. "Yes," said the window. It went along the second line, and back to the first. "Yes."
+Where does this nail itself lie? If one divides an integer by $2$, the remainder is $0$ or $1$. In the first case it is even, in the second it is odd. That remainders behave like this is proved in Chapter 8, and until then we trust it. The clerk need not trust. He has the nail in a drawer, with its proof.
 
-It took its time. At nine o'clock it was still Monday. Ponver stood beside the window with his cap in his hand, and at each yes he nodded, as one nods to an acquaintance across the street. At half past ten the finger came to Tuesday, to the two odd piles. Yes. Yes. Euclid was lying on the sill and followed the finger with his nose.
+Alice wrote the missing line on the sheet. The clerk read plank 1, read the nail, read plank 2, and said "no".
 
-In the west the yellow stripe had become as wide as a scarf. The grass on the edge was still standing upright. But now and then one blade bent down, all by itself, and stood up again.
+This time the mark stood behind plank 3. *So $n^2$ is not even.* They knew that $n^2$ is odd. But who says that an odd number is not even as well? Again it was something everybody knows. This nail they already had. It is the sentence of the small guest in 3.4, and Ponver still had it in his pocket. So Alice wrote that down also.
 
-"We'll be across by noon," said Oliver.
+| Line | Sentence | Lies on |
+|---:|---|---|
+| 1 | $n$ is an integer and not even | the start |
+| 2 | Each integer is even or odd | the nail from 3.5 |
+| 3 | $n$ is odd | lines 1 and 2 |
+| 4 | $n^2$ is odd | line 3 and 3.2 |
+| 5 | No integer is both even and odd | the nail from 3.4 |
+| 6 | $n^2$ is not even | lines 4 and 5 |
 
-The finger reached Wednesday. *If $n$ times $n$ is even, then $n$ is even.* It went through the lines below, down to the last one. It stopped. It went up again, and down again.
+"Yes," said the clerk.
 
-"No," said the window.
+He says it exactly as he says "no". Oliver gave him the biscuit all the same.
 
-![Figure 1. Saturday, a quarter past eleven. The roll has gone in as far as Wednesday, and it is coming out again.](figs/1-roll.svg)
+## The clerk's own handwriting
 
-## Everybody believes it
+At the window one does not write in English. This is a page the clerk accepts. It says that the sum of two odd integers is even, which is Alice's and Oliver's first proof from 3.2.
 
-They all spoke at the same time.
+```lean
+example : ∀ m n : ℤ, Odd m → Odd n → Even (m + n) := by
+  intro m n hm hn
+  rcases hm with ⟨k, hk⟩
+  rcases hn with ⟨j, hj⟩
+  exact ⟨k + j + 1, by omega⟩
+```
 
-"But the rails are *lying* on it!" cried Oliver. "Since Wednesday! They're nailed into the joint! There *is* a joint!" He pushed a slip through the slot: *There are 14 rows. I have counted them.* No. He took a new one: *I have counted them twice.* No. That he had also got fifteen, and once the cat, he did not write down.
+One need not be able to write this. But one can read it, because one knows the proof. We count the lines from `example`. The first line is the claim: for all $m$ and $n$ among the integers `ℤ`, if $m$ is odd and $n$ is odd, then $m+n$ is even. After `by` the proof begins.
 
-"I've jumped on it," he said through the grille. "We all have. The *cat* has."
+| Word | In our language |
+|---|---|
+| `intro` | Let $m$ and $n$ be integers. Call the facts "$m$ is odd" and "$n$ is odd" `hm` and `hn` |
+| `rcases hm` | Since $m$ is odd, there is a $k$ with $m=2k+1$. Call this fact `hk` |
+| `rcases hn` | The same for $n$, with a second letter $j$ |
+| `exact` | Here is the witness, $k+j+1$. The helper `omega` checks the arithmetic |
 
-The hands lay one on top of the other and waited.
+While one writes, Lean shows two lists at every moment: what one has, and what is still to be shown. In front of the second it puts the sign `⊢`. That is the near bank and the far bank, and with each line the gap becomes smaller.
 
-"Is it wrong, then?" asked Ponver. He had become pale under his beard. For on Wednesday's plank lay the floor of the needle, and the rails, and Thursday's brace too.
+![Figure 3. What one has and what is wanted: after the first line, after the fourth, and at the end.](figs/03-en.svg)
 
-"*No* doesn't mean that it's wrong," said Alice. "It means that we haven't shown it." She knew that from the town of doors. It did not help at all. She had built this plank herself, in the basket, and it was the best thing that she had done all week. "It's a good proof," she said. "The professor gave it a name."
+And here is the proof with the nails.
 
-They looked at the professor. He was holding the slip on which there was only one word, and he read it as if it were a long letter.
+```lean
+example (n : ℤ) (h : Even (n ^ 2)) : Even n := by
+  by_contra hn
+  rw [Int.not_even_iff_odd] at hn
+  have h2 : Odd (n ^ 2) := hn.pow
+  rw [← Int.not_even_iff_odd] at h2
+  exact h2 h
+```
 
-"I would have let it through," he said. "On Wednesday I *did* let it through. I had the lantern in my hand."
+The first line gives us the fact `h`, "$n^2$ is even". And `Int.not_even_iff_odd` is the name of a drawer, in which lies: *an integer is not even if and only if it is odd.*
 
-A gust came up over the edge. It was not a wind yet. It only lifted the lid of the coffee pot, and looked inside, and put it down again.
+| Line | Words | In our language |
+|---:|---|---|
+| 2 | `by_contra hn` | Suppose that $n$ is not even. The guest is called `hn` |
+| 3 | `rw [...] at hn` | Rewrite `hn` by the sentence in the drawer. Now it says "$n$ is odd": the first nail |
+| 4 | `have h2 ... := hn.pow` | So we have a new fact `h2`, "$n^2$ is odd", because powers of odd numbers are odd |
+| 5 | `rw [← ...] at h2` | The same drawer, read backwards. Now `h2` says "$n^2$ is not even": the second nail |
+| 6 | `exact h2 h` | `h2` contradicts `h`, and the guest must go |
 
-"Give me the roll," said Alice.
+These are the planks of the sheet. Only the end is new: "$n^2$ is not even" is put beside the given `h`, and so the page is a proof by contradiction. If one leaves out the third line, the clerk says "no". We tried it.
 
-Here is Wednesday, line by line. There is no mistake in any line, and yet the window has said no, and it will not say why. Somewhere in here nothing lies under a plank. Read it as somebody would who was not there, and find it before Alice does.
+![Figure 4. The two nails sit in the same drawer. One goes in from the front, the other from behind.](figs/04-en.svg)
 
-> 1. *Suppose that $n$ is not even.* That is where we begin, on the other side.
-> 2. *Then $n=2k+1$, with a whole number $k$.* From 1.
-> 3. *Then $n\cdot n=2(2k^2+2k)+1$.* From 2, multiplied out.
-> 4. *One is left over, so $n\cdot n$ is not even.* From 3, for otherwise 1 would be two times a whole number.
-> 5. *So if $n\cdot n$ is even, then $n$ is even.* From 1 to 4, read from above.
+## A "yes" for nothing
 
-## The place where one says nothing
+Then Oliver became bold. He handed in a theorem of his own: *if an integer is even and odd at the same time, then it is equal to $1000$.* The clerk said "yes".
 
-They sat down on the deck, with the roll across their knees. Ponver sat opposite. "I'll ask," he said. "I'll ask each time. Four."
+Oliver wanted to have it framed. But the sentence is a bridge that nobody can step on. No integer is even and odd at the same time, so the promise never has to be kept, and by Chapter 1 it is true. It is as true as "all elephants in this empty cup are green".
 
-"On three," said Alice. "And on the one. I thought of that in the night."
+![Figure 5. A good bridge with a proof, and nobody who could ever walk over it.](figs/05-en.svg)
 
-"Three?"
+The clerk has checked the proof. He cannot know if the sentence says what Oliver wanted to say. Somebody must read the first line and think about it, and that is work for people. His "no" must be read with care too.
 
-"On two. That's multiplying." Oliver did it again, on the plank, with his finger. "It's right."
+| Answer | It means | It does not mean |
+|---|---|---|
+| yes | each step of this proof has its reason | the sentence says what you meant |
+| no | this sheet is not yet a proof | the sentence is false |
 
-"Two. What does it lie on?"
+The sentence about the even square was true on the third day too, and the old proof was honest. People who write for people may leave out a nail that the reader can put in himself. The clerk only asks if there really is one. In most cases there is. Now and then one looks for it for a long time, and those are the cases for which the window was built.
 
-"On one," said Alice.
+## The road so far
 
-"How?"
+![Figure 6. The proof of the third day with its two nails. Both lie on the rock.](figs/06-en.svg)
 
-"Well, if it isn't even, then it's odd. And *odd* means..." She stopped.
+The sheet with the "yes" hangs in the toll house, and beside it Ponver has nailed the one with the "no". Under that he burnt a few lines into the wood:
 
-"What does *odd* mean?" asked Ponver.
+::: {.verse}
+**The Nail**
 
-They walked back to Tuesday, to the lowest planks, where the two words lie on the rock. *Even means: a number of pairs. Odd means: a number of pairs, and one more.* Oliver read it aloud twice.
+| The planks were good, the ropes were strong,
+| And nothing that we said was wrong.
+| We walked across it with a song
+| And did not stay to look for long.
+| The clerk looked down, and there was none.
+| We had it in our heads, each one.
+:::
 
-"There's nothing about *not* in it," he said. "I always thought *odd* was short for *not even*."
-
-"So did I," said Alice. "I said it. I said, *It's not even, so it's odd*. I said it quite loudly. And I never wrote it down." She turned to Ponver. "And you didn't ask."
-
-"I did," said Ponver. "I said *Mmf*." He looked at his hands. "I had the rope between my teeth."
-
-"Then somebody could stand in between," said Oliver slowly. "Not here and not there. Like the gentleman with the tea."
-
-"But nobody does!" said Alice. "There isn't any..." She put her hand over her mouth. Then she took it away again. "Oliver. What did you burn in yesterday? When you were marching on the spot?"
-
-He had already jumped up. "*Each whole number is even or odd!*"
-
-![Figure 2. Tuesday's rock and Friday's plank. The rock says what *odd* means. It does not say that there is no third sort of number.](figs/2-gap.svg)
-
-"Wait," said Ponver. "What does Friday's plank lie on? If it lies on Wednesday's, then the two of you have had that on Monday."
-
-They looked. It lay on what the two words mean, and on nothing else. Friday had never needed Wednesday. One could push it under.
-
-"So we *had* it," said Oliver. "The whole time since yesterday. It was only lying somewhere else."
-
-## Number 40
-
-Alice wrote it on the roll, between the first line and the second, as small as one has to write when one has left no room.
-
-> 1½. *Each whole number is even or odd (Friday). By line 1 it is not even. So $n$ is odd.*
-
-"And on the bridge?" asked Vernaxa. "Because the paper says a nail now. And the bridge doesn't."
-
-Nobody had thought of this. Alice got into the basket. This time Ponver tied the rope to the mast of the crane, twice round, and kept his mouth free. She went down under the floor of the needle, where it was not quiet any more. The wind was humming on the edges of the planks as one hums on a bottle. She held up the lantern to Wednesday's first plank and to the second one. They fitted as neatly as on the first day. And in the middle there was a hole for a nail, clean and round, and she could put her little finger into it.
-
-"There's nothing in it!" she called up.
-
-"What did it hold with?" Oliver called down.
-
-She thought about this. "With all of us being sure," she called.
-
-"I need a nail!"
-
-Above, there was silence. Then she heard them turning out their pockets. A cork. Half a carrot. A tin whistle, but that one was needed. The bed had no more nails, and the bag was still falling.
-
-Oliver had his hand in his pocket and was holding on to something. It was a small piece of tin with a $40$ on it, and through its edge went one nail, still quite straight, for it had held nothing longer than one jump.
-
-He worked it out of the tin with his teeth. He put the tag back into his pocket, and he put the nail into the coal shovel, and they let it down to her on a string.
-
-"What does it lie on?" called Ponver from above. It echoed.
-
-"On *Friday!*" shouted Alice, and struck.
-
-![Figure 3. Under the needle, half past four. The nail of plank number 40 fits.](figs/3-nail.svg)
-
-## Yes
-
-The finger went along line 1. "Yes." It went along the line that was squeezed in, and off to the right, where Friday was still rolled up, and it unrolled Friday, and read it, and Friday's rock as well, and came back. The wind was turning over the end of the roll. Vernaxa had to put her foot on it.
-
-"Yes," said the window.
-
-Then it went quickly. Two, yes. Three, yes. Four, yes. Five. Thursday, which lay on Wednesday, yes. The fork, yes, yes, and yes. The four planks of Friday afternoon, each one by itself: yes, yes, yes, yes. The hand reached for the stamp.
-
-It did not say that it was a fine bridge. It said yes, exactly as it had said it at five past eight, and it pulled the window down, because it was six.
-
-"Now!" said Vernaxa.
-
-The train had been under steam since noon. It came out onto the bridge at a walking pace, with Ponver in front of it, going backwards and with both arms spread, as one leads a cow over a doorstep. The first trestle took it and did not say a word. The needle took it. The brace took it, whose length nobody had ever been able to say. On the short planks, that lie in pairs, one could hear the wheels count: *two, two, two*. And then the last four, on which Oliver walked beside the engine and put down his feet only where there was a nail from his bed.
-
-When the last coach stood on the grass, the wind came.
-
-It came up the gorge as if somebody had pulled out a cork. It went through the trestles from below, and it felt along each plank, one after the other, for one that lay on nothing. It rattled. It tried Wednesday for a long time. Ponver stood at the edge with his cap pressed against his chest and his head on one side. All the week's work was singing.
-
-Nothing fell.
+That was the last tale of the week, but not the last evening. Ponver took a lamp and opened the door of his workshop. In the middle stood a small bridge made of matchsticks, with all the planks of a proof in it. One may pull out a single one, he said. Which would you take, if you wanted the most to fall?
 
 ## The mathematical secret
 
-What was missing on Saturday is called a **gap**. A gap is not a false sentence. Each line of Wednesday was true, and the end was true too. But a proof is not a list of true lines. From one line to the next there must be a step that anybody can check, also somebody who does not already believe the end. Here is Wednesday with all its nails.
+> **What was missing.** For each integer $n$: $n$ is not even if and only if $n$ is odd.
+>
+> **What the clerk checks.** A formal proof is a list of steps in a fixed language. A program such as Lean accepts it only if each step follows by the rules from the hypotheses, the definitions and what has been proved before.
 
-**If $n^2$ is even, then $n$ is even.** Suppose that $n$ is not even. *Each whole number is even or odd*, so $n$ is odd, and $n=2k+1$. Then
+How to read it: the first sentence is two sentences, as always with "if and only if". "Not even gives odd" says that there is no third sort. "Odd gives not even" says that no integer belongs to both sorts. Each needs its own proof.
 
-$$n^2=2(2k^2+2k)+1,$$
-
-so $n^2$ is odd. *No whole number is both*, for from $2a=2b+1$ it would follow that $1=2(a-b)$. So $n^2$ is not even.
-
-The two sentences in italics are a pair, and they are easily mixed up. The first one leads from "not even" to "odd", and the second one from "odd" to "not even". Alice had thought of the second one in the night. That is how it goes: one finds one gap, is pleased, and walks past the other.
-
-The clerk is a picture of **Lean**, a program that checks proofs. This is what Wednesday morning looked like there. `Even n` and `Odd n` are the two words on the rock, `¬` is *not*, and after `exact` comes what one hands in.
+The last tale also fits on a page for the clerk. `¬` means "not", `ℕ` are the natural numbers $0,1,2,3$ and so on, and `Nat.Prime` means "is a prime".
 
 ```lean
-example (n : ℤ)
-    (hn : ¬ Even n) :
-    Odd n := by
-  exact hn
+example : ¬ ∀ n : ℕ, Nat.Prime (n ^ 2 + n + 41) := by
+  intro h
+  have h40 := h 40
+  norm_num at h40
 ```
 
-In words: here is a reason `hn` that $n$ is not even. I want to have that $n$ is odd. There you are: `hn`. Lean says no, and it says it like this:
+The library of drawers that Lean uses here is called Mathlib. All three pages come from the Math 3.0 handbook, the textbook that belongs to these tales, and we have put them through Lean once more.
 
-> *Type mismatch* `hn` *has type* `¬Even n` *but is expected to have type* `Odd n`
+## Alice's notebook
 
-It is Alice's jump, letter by letter. She has a "not even" in her hand, and somebody has asked her for an "odd". And this is the whole plank, with its nail:
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Formal proof | A clerk with drawers and no opinions | To have each step checked |
+| The missing nail | "Not even" and "odd" with a gap between | To find steps that everybody makes and nobody writes |
+| Write the words out | What is missing, and what is there | To see whether two words really say the same |
+| Goal, and what one has | The far bank and the near bank | To know what is still to be done |
+| A "yes" for nothing | A bridge that nobody can step on | To read the claim oneself |
 
-```lean
-theorem wednesday (n : ℤ)
-    (h : Even (n * n)) :
-    Even n := by
-  by_contra hn
-  have f := Int.even_or_odd n
-  rcases f with e | o
-  · exact hn e
-  · have q := o.mul o
-    rw [← Int.not_even_iff_odd] at q
-    exact q h
-```
+## Think about it
 
-You can read it like a bridge, and you do not have to be able to write it.
+1. A sheet says: "$x^2=9$. So $x=3$." Where does the clerk put his mark? What must be added to the sheet so that the step is right?
+2. Somebody writes: "If $n$ is a number and not positive, then it is negative." Which nail is missing? Find the case that the writer forgot.
+3. Read the page about $40$. Which line is Oliver's step onto the plank?
 
-| in Lean | on the bridge |
-| --- | --- |
-| `by_contra hn` | Suppose that $n$ is not even. Call this `hn` |
-| `have f := ...` | Friday's plank: $n$ is even or odd |
-| `rcases f with e \| o` | the fork: on the left road $n$ is even, and on the right one odd |
-| `exact hn e` | left: even and not even, so nobody can stand here |
-| `have q := o.mul o` | right: odd times odd is odd, the tray of Tuesday |
-| `rw [...] at q` | odd is the same as not even |
-| `exact q h` | but $n\cdot n$ is even, that was given. Nobody can stand here either |
-
-Lean says nothing to this. That is its yes. It checks what is written there, and not whether this is the sentence that you meant. And it did not find the nail. Alice had to do that.
-
-::: {.play #nail-hole}
-![](figs/play-still.svg)
-
-**Where is the hole?** Six papers lie in front of the window. Choose the hole between two lines, choose a slip, and hand the paper in. The clerk knows how to calculate and says only *Yes* or *No*. If you get stuck, ask Ponver, who points at a line. One of the papers has no gap, and one of them cannot be saved by any nail. On paper, write a proof, leave out one reason, and let the others look for it.
+::: {.answers}
+**Answers.** 1. Behind "so $x=3$". From $x^2=9$ one gets only $x=3$ or $x=-3$. If the sheet also says that $x$ is positive, the step is right. 2. The sentence that there is no third sort, and here it is false: $0$ is not positive and not negative. This nail cannot be made. The claim itself must be changed, for example to "negative or zero". 3. `have h40 := h 40`. The guest `h` says that all the numbers are primes, and here he is asked about $40$. In the last line the helper `norm_num` calculates $1681$, finds that it is not a prime, and the guest is refuted.
 :::
 
-## Try it at home: a glass of water
+## History notes
 
-One of you is the clerk and stands in the kitchen. The other one says how one gets a glass of water, and the clerk does what is said and nothing else. *Fill the glass.* Which glass? It is still in the cupboard. Is the cupboard open? Count how many steps you left out because everybody knows them. Then change places.
+**Euclid's missing nail.** In Book VII of the *Elements* the seventh definition says what an odd number is: one that is not divisible into two equal parts, *or* one that differs by a unit from an even number. Those are two descriptions, and that they fit the same numbers is not proved there. David Joyce remarks this in his edition. He adds that a later proposition, IX.22, uses the step, and that this proposition and many that depend on it are not justified as long as the gap is not filled. It is the nail of this tale.
 
-## Puzzles
+*Source: David E. Joyce, "Euclid's Elements", guides to Definition VII.7 and Proposition IX.22, Clark University.*
 
-1. Somebody writes: *Let $x^2=4x$. So $x=4$.* The clerk says no. Which step was not written? And is there a nail for this hole?
-2. In the long Lean proof, at the line `exact hn e`: what does one have there, and why is this enough?
-3. Here is a proof that $n^2+n$ is always even. *If $n$ is even, then $n^2$ and $n$ are even, and so is the sum. If $n$ is odd, then $n^2$ and $n$ are odd, and the sum of two odd numbers is even.* Write down all the planks on which this one lies. There are four, and one of them is in no line.
+**A clerk for a very long proof.** How does one pack equal balls as densely as possible? In 1998 Samuel Ferguson and Thomas Hales had a proof that the pile of the fruit seller is the best. The referees found it so hard to check that it was printed in full only in 2006, and without their complete certificate. In 2003 Hales announced a project to have each step checked by programs of the clerk's kind. The report on the finished work appeared in January 2015. The hardest part takes about $5000$ hours of computing.
 
-::: answers
-**1.** Somebody has divided by $x$. For this one needs the nail "$x$ is not 0", and it does not exist, because $x=0$ fulfils $x^2=4x$ too. This hole cannot be filled, and the sentence is false. **2.** One has `e`, that $n$ is even, and `hn`, that it is not. The two together are a contradiction, and so this road is closed. **3.** Even times even is even and odd times odd is odd, that is one plank for the squares, the tray of Tuesday. Even and even make an even number. Odd and odd make an even number, the two piles. And the one that is in no line: each whole number is even or odd.
-:::
-
-## Where the story is not quite true
-
-A real bridge does not stand because somebody has proved it. It stands because somebody has calculated it, and measured, and then taken twice as much wood. And people do not write their proofs like the roll. If one wrote down each nail, nobody would read it to the end, and so one leaves out what the reader can put in without help. That is allowed. But one should be able to put it in when somebody asks. With Lean one *has* to, and so a proof in Lean is often much longer than the one in the book.
-
-## On the landing
-
-Vernaxa took the long green ticket out of her coat and punched the third hole into it.
-
-"Because the clerk said yes?" asked Alice.
-
-"Because we're on the other side," said Vernaxa.
-
-The lamp was standing in the grass, and behind it stood a cart, and in front of the cart a horse with a cold. A carter was walking round the planks that were left over, 41 and 44 and what was left of the rest, and knocked on them.
-
-"Do they split?" asked the carter.
-
-"Unfortunately," said Oliver. "This one into forty-three. All the same."
-
-"*Fortunately*," said the carter. "I'm making crates. I'd only have had to saw them." The horse looked at the heap and sighed. The carter took half. "I've been standing here every evening since Monday, waiting to get across. I work for a house. Nine floors, full up to the roof, and it must be empty in a week. All of it into boxes. On Saturday at six the new owner comes." The carter looked at their hands, first at Alice's, then at Oliver's. "You wouldn't happen to know somebody who can pack?"
-
-Ponver was not listening. He had turned a bucket over at the edge and was sitting on it, with a blanket, as other people sit at a concert. It was the night for which he had built. The wind blew, and the bridge hummed, and nothing fell, and nothing fell. Oliver sat with him, and so did Alice.
-
-At one o'clock in the morning they heard it. It came from very far below, and it was quite small. *Tock.*
-
-Ponver took his cap off.
-
-"That was number 40," said Oliver.
-
-They listened for a while longer. Then the nails came too. It sounded like rain.
-
-::: verse
-| We all of us knew it, so nobody said it,
-| and on it we laid half a bridge for a train.
-| A finger came walking. It stopped where it read it,
-| went back to the start of it, stopped there again.
-:::
-
-In the last coach the light was still on. The professor sat at the table and had the slip from the window in front of him, on which there was one word.
-
-"Is it because you're angry?" asked Alice.
-
-"No," said the professor. "I have read this proof so often that I no longer read that line." He put the slip into the drawer, right at the front, where he would see it. "Good night. Ponver would like his blanket back."
-
-"He's keeping the bucket warm," said Oliver, yawning, and lay down on the floor beside his bed.
-
-![Figure 4. Saturday night, eleven o'clock. Nothing falls.](figs/4-wind.svg)
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Somebody was wrong · A nail that Euclid left out**
-
-In the ninth book of Euclid's *Elements*, proposition 22 says that an even number of odd numbers makes an even sum. Euclid takes one away from each of them, and then each remainder is even. This is the step from "odd" to "even and one". It is mentioned in a definition in the seventh book, but it is never proved. David Joyce, who has put all thirteen books on the web with notes, writes that unless the gap is filled, this proposition and many that depend on it are not justified. The sentence is true, and one can close the gap. The book is more than two thousand years old, and people are still asking it what it lies on.
-
-*Source: David E. Joyce, "Euclid's Elements", Book IX, Proposition 22, Clark University.*
-:::
-
-::: card
-**At work today · Twenty-two authors and two programs**
-
-How does one stack balls as closely as possible? Kepler believed that it is done as at a fruit stall. In 1998 Thomas Hales announced a proof, with a great deal of computer work. The proof was printed in 2006, but the referees had not been able to give it a complete certificate. So Hales started a project, Flyspeck, to have each step checked by a machine. The report has twenty-two authors, and two proof assistants did the checking, HOL Light and Isabelle. It appeared in January 2015. The programs looked at each nail. The people had to write them all down first.
-
-*Source: Thomas Hales and others, "A Formal Proof of the Kepler Conjecture", arXiv 1501.02155.*
-:::
-
-::: links
-**Next tale:** 4.1, *The Box That Forgets the Order*. Nine floors, one week, and Oliver writes the same spoon on the list twice.
-
-**Look back:** 3.3, *The Bridge from the Other Side*. If you have a slip in your pocket since Wednesday, you may take it out now.
-
-**A postcard from the station F24** (The Great Copying Hall): *"Dear Alice, we are copying the library in a hand that a machine can read. Eleven days ago we came to the words 'as anybody can see'. We are still on that page. Edmund & Sons, Copying Branch."*
-
-**In the Math3 Handbook:** F1, section 3.7, figure `fig:pf-lean-goal`. Wednesday's plank is `prop:square-even-iff`, and the nail is `prop:even-or-odd`.
-:::
+*Source: Thomas Hales and others, "A formal proof of the Kepler conjecture", arXiv 1501.02155.*

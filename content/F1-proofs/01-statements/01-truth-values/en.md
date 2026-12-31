@@ -1,354 +1,184 @@
 ---
 title: The Toll House That Took No Coins
+form: 2
+quote: "I asked the porter how he was, and he told me, with reasons. That is how we missed the soup."
+by: "Professor Abel, in his travel diary"
 ---
 
-::: riddle
-| I never say that it will rain,
-| I only say what rain would bring.
-| Hook two of us into a chain
-| and you will hear the gate bolts sing.
+"Why?" said the porter, and he put down his basket of eggs and waited.
 
-*Chapter 1. The Toll House of True and False*
+In most countries a porter says good morning. But this was the first station of the Kingdom of Why, and the people here say "why?" when they meet, and then they stand still until they have been answered. The baker says it to the milkman. The milkman says it to the cow. If a child cries in the street, somebody asks it for the reason, and when the reason is a good one, everybody nods and is satisfied, sometimes even the child. The gates of the country work in the same way. They take no money. A gate opens for a reason and for nothing else.
+
+Alice and Oliver had come here because of a question. "How can one be sure of something," Alice had asked, "so sure that no later day can change it?" Professor Abel had thought about this for a while, and then he had gone to look for his hat.
+
+Now the train stood in front of a white bar. Beside the bar was a small house with a smoking chimney, and in front of the house stood a box of oak with a slot in it and a bell on top. Next to the box stood Vernaxa, the guard of the train. She was short, her green coat reached almost to the ground, and she had a whistle on a string. If you asked her why, she told you the truth.
+
+The gates that want reasons, she said, come later. A reason is always a reason for something, so you must first have said something. This was the toll house, and here everybody pays with one sentence. You write it on a slip of paper and drop it through the slot. If the box can use it, the bell rings, the bar goes up, and you walk through.
+
+![Figure 1. The toll house, with the box, the bar and the guard of the train.](figs/01-en.svg)
+
+## Three things come back
+
+Oliver had his coin in the slot before she had finished. The box coughed, and the coin rolled out at the bottom. So he took a slip and wrote, *When does the night train leave?* The slip came out at the bottom too. Then he wrote, *Open the bar!* That one came out faster.
+
+Alice thought for a moment and wrote, *7 is a prime number.* A prime is a whole number greater than 1 that can be divided without a remainder only by 1 and by itself, and she had tried 2, 3, 4, 5 and 6. The slip fell in. The bell rang, the bar went up, and she walked through.
+
+So the box wants the truth, thought Oliver. But the next passenger was a gentleman with a hat box, and he wrote, *2 + 2 = 5.* The bell rang just as loudly. The bar went up. The gentleman raised his hat to it and was gone.
+
+"Why?" said Oliver, who was beginning to feel at home.
+
+Vernaxa opened the lid. There were two drawers in the box. One had the label "True" and the other the label "False". The box asks only one thing of a sentence, that it belongs in one of the two. *2 + 2 = 5* says how something is. It is not so, and therefore it lies in the second drawer. A question does not say how anything is. One can answer it, and one can obey an order, but nobody can call them true or false.
+
+![Figure 2. What happens to the papers and to the coin. Only a sentence that claims something finds a drawer.](figs/02-en.svg)
+
+A sentence that is true or false, and not both, is called a **statement**. The drawer in which it belongs is its **truth value**, written T for true and F for false. A false statement is therefore a real statement with the value F, just as a black sheep is a real sheep. People who are in a hurry give a whole statement one small letter. If $p$ is *7 is a prime number* and $q$ is *2 + 2 = 5*, then $p$ has the value T and $q$ has the value F.
+
+This is what lay in the drawers after the first half hour:
+
+| Statement | Drawer | How one knows |
+|---|---|---|
+| 7 is a prime number | True | None of 2, 3, 4, 5, 6 divides it |
+| $2+2=5$ | False | The sum is 4 |
+| There is a prime number between 90 and 96 | False | $91=7\cdot13$, $93=3\cdot31$, $95=5\cdot19$, and 92 and 94 are even |
+| The square of each number on the number line is at least 0 | True | It is 0, or a product of two numbers with the same sign, and such a product is positive |
+
+::: {.verse}
+**The Toll**
+
+| A coin is round, a coin is bright,
+|     It rolls and makes no claim.
+| It can't be wrong, it can't be right,
+|     And so back out it came.
+|
+| A question waits for a reply,
+|     An order wants a deed.
+| The box can only pass them by:
+|     A claim is what you need.
+|
+| The false ones have a drawer as well,
+|     As tidy as the true.
+| The box will ring the selfsame bell
+|     For five from two and two.
 :::
 
-::: sofar
-**The story so far.** On the last day of summer a letter without a name came to the harbour. It asked one thing: "How fast does it flow at one instant?" The stamp was from the station N1, up at the river. Only one railway line goes there, and it goes through the Kingdom of Why. On Monday, before it was light, Oliver, Alice, Professor Abel and Euclid the cat got into the last coach of a very small train.
+## The paper in the tray
+
+Professor Abel had his sentence ready. He had folded and unfolded it so often that it was nearly four sentences. *Each even number greater than 2 is the sum of two primes.* The box began to hum, and it hummed for a long time.
+
+While it hummed, Alice tried the sentence out. $4=2+2$ is fine, and so are $6=3+3$, $8=3+5$ and $10=3+7$. She went on as far as 26, and nothing went wrong.
+
+![Figure 3. The even numbers from 4 to 26 as sums of two primes. The row does not end where the picture ends.](figs/03-en.svg)
+
+Computers have gone a good deal farther than Alice. They have tried each even number up to a 4 with eighteen zeros behind it, and they have found no exception. But behind the last number that was tried there is always another one, and the first exception may sit there. "All numbers" needs a reason, and for this sentence nobody has found one. Nobody has found an exception either. The sentence is a famous guess, made in 1742, and it is called the Goldbach conjecture.
+
+The hum stopped. The paper slid into a wire tray under the drawers. Then the bell rang and the bar went up.
+
+"So this one is neither true nor false," said Oliver.
+
+That sounds right, but look again. Either each even number greater than 2 is such a sum, or there is at least one that is not. There is no third way. One of the two drawers is therefore the right one, and the paper waits in the tray because we do not know which. "Unknown" is a word about us and says nothing about the sentence.
+
+## A sentence with a hole
+
+Oliver was still standing in front of the bar. He wrote a sentence that he had met in a hundred schoolbooks, *x + 1 = 3.* It came back with a red stamp: WHO IS X?
+
+| Put for $x$ | The sentence becomes | Value |
+|---:|---|:---:|
+| 0 | $0+1=3$ | F |
+| 2 | $2+1=3$ | T |
+| 5 | $5+1=3$ | F |
+
+![Figure 4. The letter x is a hole in the sentence. Only when a number lies in the hole does the sentence have a value.](figs/04-en.svg)
+
+A sentence with such a hole is an **open sentence**. The professor's paper has a drawer that nobody can find yet. Oliver's paper has no drawer at all until somebody fills the hole, and then it has one at once.
+
+His next slip said, *1000 is a large number.* It came back with the stamp HOW LARGE? A thousand sandwiches are a great many. A thousand grains of sand are hardly worth shaking out of a shoe. As long as nobody has agreed where "large" begins, nobody can say in which drawer the sentence belongs. *1000 is greater than 500* would have gone through at once. The same holds for Alice's slip, for the box could place it only because the word "prime" has a sharp edge. By that same edge *1 is a prime number* belongs in the drawer "False", since a prime must be greater than 1. Before people can argue about a sentence, they must agree about its words.
+
+## The sentence that the box could not place
+
+By now the queue behind Oliver reached back to the engine. He took his time over the next slip. It held no question and no order, no letter and no blurred word. He was sure of it, and these were his reasons.
+
+1. Each sentence that claims something is true or false.
+2. My sentence claims something.
+3. So my sentence is true or false, and the box must take it.
+
+Then he dropped it in. It said, *This sentence is false.*
+
+The bell rang and the bar went up. Then the bar came down. Then the bell rang again.
+
+| Suppose it lies in | What follows | So it belongs in |
+|---|---|---|
+| True | Then what it says is so. It says that it is false. So it is false. | False |
+| False | Then what it says is not so. It says that it is false. So it is not false. | True |
+
+![Figure 5. The way of the paper through the box. Each drawer sends it to the other one.](figs/05-en.svg)
+
+Up went the bar, and down, and up. The queue understood sooner than the box did. At each "up" one passenger ran through, and so did three hens. Then a spring inside said "ping", and the bar stopped exactly halfway.
+
+This is not the same trouble as with the professor's paper. In his case one drawer is right and we do not know which. Here we have tried both, and each of them throws the paper out. So there is no hidden value for some clever person to find. *This sentence is false* looks like a statement and is none. Now go back to Oliver's three lines and look for the bad one. It is the first.
+
+Mathematics protects itself with a rule. No statement may speak about its own truth, and it may not do so by a detour either, through a second sentence that speaks about the first. How to write down such a rule without a gap is a long story that belongs to books on logic, and we take it on trust here.
+
+Vernaxa pulled the paper out with her ticket punch, and the spring went back with a sigh. Oliver had one slip left. He wrote, *This sentence has five words.* It speaks about itself too, but only about its words, and those can be counted. The box counted. The bell rang, and Oliver walked through with his hands in his pockets.
+
+## The road so far
+
+![Figure 6. What a sentence needs before it has a value. The two last boxes are the drawers. The tray is for the paper whose drawer we do not know.](figs/06-en.svg)
+
+::: {.verse}
+**Three Papers**
+
+| One paper has its proper place,
+|     But no one knows which one.
+| One waits, and has an empty space:
+|     Fill that, and it is done.
+|
+| The third one runs from side to side,
+|     For neither drawer will do.
+| There are but two, and both were tried.
+|     It's neither false nor true.
 :::
 
-At ten past nine the train stopped in the middle of a cloud.
-
-"Why have we stopped?" asked Oliver.
-
-"Because the wheels aren't turning," said the guard.
-
-Her name was Vernaxa. She was short, and her green coat was not, so that from behind one saw a coat that was going somewhere on its own. Oliver had asked her eleven questions since breakfast. She had answered all of them at once, and all her answers were true, and he knew exactly as much as before.
-
-"And why aren't they turning?"
-
-"Because I've pulled the brake."
-
-"But *why* have you pulled..."
-
-"Because of that," said Vernaxa, and she pointed into the fog with her whistle.
-
-They climbed down and walked forward along the rails. A gate stood across them, as high as a house. Oliver looked for the handle, and there was none. He looked for the keyhole. Over the gate, in iron letters as big as boots, there was one word: BECAUSE.
-
-"Because *what?*" said Oliver.
-
-"That's what it would like to know," said Vernaxa.
-
-She gave each of them a ticket. It was long and green, and there were twelve small circles on it, all of them empty. "Twelve gates between here and the river," she said. "When one has opened, I punch a hole."
-
-"What makes it open?" asked Alice.
-
-"A reason."
-
-"What kind of reason?"
-
-"At each gate a kind that you haven't got yet."
-
-She blew her whistle. The gate went up, exactly as far as a small train is high. The train went through with their beds, their suitcases and the professor's slippers, and the gate came down behind the last coach.
-
-"That went very well," said Oliver. "For the train."
-
-"The train has a timetable," said Vernaxa. "It waits in the shed up there. On Saturday at midnight it goes on to the second gate. If you've got your hole by then, you can get on."
-
-"From which platform?" asked Alice.
-
-"From the one that it's standing at," said Vernaxa.
-
-![Figure 1. The first gate, a little after nine. The train may go through.](figs/1-gate.svg)
-
-## The box
-
-Beside the gate there was a toll house, and out of its wall grew a box. It was made of black oak and it was as big as a wardrobe. It had a brass funnel at the top, a flap at the bottom, and two drawers, one with a white knob and one with a black one. Beside it stood a tall thin man with ink on both his cuffs. He looked at the box as other people look at a horse that they have brought up themselves.
-
-"Dovenn," he said. "I'm the toll keeper. When everybody has paid, a card falls out down here, and on the card is the number of your platform."
-
-That was easy enough. Oliver put a coin into the funnel. One heard it roll about inside. Then the flap opened, and the coin lay at his feet. He tried a bigger one. It came out faster.
-
-"It takes no coins," said Dovenn. "It takes sentences. There's paper on the shelf."
-
-"What sort of sentences?"
-
-"The sort that is true or false."
-
-"Which costs more?" asked Oliver.
-
-"They cost the same."
-
-Alice frowned. "It takes *lies?*"
-
-"It takes false sentences, miss. A false sentence is perfectly good money. It states something, and either the thing is so or it isn't. A lie is something that people do." He pulled at the one knob and then at the other, and neither of them moved. "White for true, black for false. The box puts each paper into the right drawer. Nobody ever opens them. It has never made a mistake."
-
-"How do you know," asked Alice, "if nobody ever opens them?"
-
-Dovenn opened his mouth. Then he put the pencils on the shelf into a straight line.
-
-Oliver had already written something. *Is it far to the river?* The box rustled, and the paper came out below.
-
-"A question," said Dovenn. "There's nothing in it that could be true."
-
-*Open the gate at once!* That came out too. Oliver wrote *please* under it. It came out again, but one had the feeling that it came out more politely.
-
-Then it was Alice's turn. *He is taller than she is,* she wrote, and she got it back.
-
-"But that *does* state something," said Alice. "And it's true."
-
-"Who's he?" asked Oliver.
-
-"You are, of course."
-
-"How should it know that? It's a box." He took the pencil from her, crossed out two words and put in two names. *Oliver is taller than Alice.* The box turned something over in its inside. Then it went *clonk*, deep down, like a boot that falls off a bed.
-
-"One," said Dovenn.
-
-Oliver paid with *Two and two is five.* The clonk was the same.
-
-The professor needed longer. He wrote in very small letters, and he read it through twice. *Every even number from four on is two prime numbers added together.* Clonk.
-
-"Is that true?" asked Oliver.
-
-"I have no idea," said the professor cheerfully. "Nobody has. People have been trying to find out for more than two hundred years."
-
-"Then how can it *fall?*" said Oliver. "How can it be lying in the right drawer, if nobody in the world knows which one that is?"
-
-The professor laid his ear against the oak. "It asked me for a sentence," he said. "It didn't ask me whether I know."
-
-They looked at the two knobs, the white one and the black one. In one of the two drawers there was now a piece of paper for which quite a few people would have given their right arm.
-
-"So somebody only has to pull," said Alice.
-
-"Yes," said Dovenn. "That's why nobody may."
-
-## The last fare
-
-"That leaves the cat," he said. "Everybody who goes by train pays."
-
-Euclid was sitting on the shelf with one paw on the paper. Oliver pulled out a sheet from under it. He was in an excellent mood, and that was never a good sign.
-
-"And it really takes everything?"
-
-"Everything that states something."
-
-"Into the white one or into the black one? What if there's something left over?"
-
-"Nothing has ever been left over," said Dovenn. "There's no third drawer."
-
-"I'll find you something," said Oliver. "If I don't, I'll wash up here until Saturday."
-
-"Don't," said Alice, who had known him for some time.
-
-"And if you do," said Dovenn, and he smiled for the first time that morning, "breakfast is free until Saturday. It's usually extra."
-
-Oliver sat down on the step. He thought about the weather in a hundred years. But it will rain or it will not, and the box only had to be right. He chewed the pencil. He looked at the empty paper, and the paper, so to speak, looked at him.
-
-"May a sentence talk about itself?" he asked.
-
-"Why not?" said Dovenn. "People do it all day."
-
-Oliver wrote: *This sentence has five words.* He held it up. Dovenn counted on his fingers. "White drawer," he said. "No trouble at all."
-
-"I only wanted to know," said Oliver. He turned the paper over, and on the back he wrote four words.
-
-*This sentence is false.*
-
-He held it over the funnel. White or black? Decide before he lets go.
-
-::: {.play #toll-box}
-![](figs/play-still.svg)
-
-**The box at the first gate.** Choose a paper, say what will happen to it, and drop it in. On paper you need two cups, one white and one black. One player writes a sentence on a slip and puts it into a cup. The other one reads it aloud and says "it can stay there" or "it has to move". A slip that can stay in one cup only is money. Look out for a slip that can never stay, and for one that can stay in both.
-:::
-
-*Tick.*
-
-"The black one," whispered Alice. "So it's false."
-
-"But that's what it says," said Oliver. "It says that it's false, and it *is* false. So what it says is so. So it's true."
-
-*Tack,* went the box, on the other side.
-
-"Now it's in the white one," said Oliver. "So what it says is so. And it says..."
-
-*Tick.*
-
-"...that it's false," said Alice.
-
-*Tack. Tick. Tack.* It began to go faster. The pencils on the shelf started to walk. Tick and tack ran together into a hum, and the hum climbed until it was a whistle, and there was a smell of hot dust. Euclid got down from the shelf. Then somewhere inside there was a noise like a drawer full of spoons on a staircase, and after that no noise at all.
-
-Nobody moved.
-
-Then, very softly, it started again. Tick. Tack. Tick. Tack. It sounded like somebody who has all the time in the world.
-
-![Figure 2. The box from the inside. Two papers have come to rest. The third one lies behind the cat, in one drawer or in the other. The fourth one does not lie at all.](figs/2-inside.svg)
-
-"Breakfast is at seven," said Dovenn at last. He was a man who paid what he owed.
-
-"And our card?" asked Alice.
-
-They all looked at the flap. No card came. No card came on that day, and none came on the next one.
-
-## Suppose
-
-Dovenn was polite about it, and that made it worse. He told them what there was to know. A hundred steps behind the toll house was a crossroads. Three roads went up from it, and each of them ended after an hour at a platform. At five minutes to midnight on Saturday the train would come out of its shed to one of the three.
-
-"And if we're standing at another one?" asked Oliver.
-
-"Then you'll see it very well," said Dovenn. "One sees all the lights." For some reason he said that to the pencils.
-
-Without a card nobody got on. But there was also a small window, round the corner in the gate itself, and on Saturday at ten it opened for passengers. "You write down which platform it is, and why. Somebody in there reads the why. If the why holds, you get a stamp, and that's as good as a card."
-
-"And how do we find out which platform it is?"
-
-"There are signs at the crossroads," said Dovenn. "Every one of them is true. I can promise you that."
-
-"Well then," said Oliver, very much relieved.
-
-"Yes," said Dovenn. "One would think so."
-
-"There's something written here," said Alice's voice.
-
-Only her boots were to be seen. She had taken a lantern and crawled under the box, because she wanted to know whether one could get at the paper from below. One could not. But on the underside of the oak there was a line in old chalk, in a small slanting hand:
-
-*Suppose that some fraction has the square 2.*
-
-"That was there before my time," said Dovenn. "Nothing is wiped out here. It's the law. You may add something, but you may not take anything away."
-
-"Somebody couldn't pay," said Oliver. "It says *suppose*. That's an order. So it came out again, and he was cross and wrote it on the box."
-
-It was not a bad guess. Alice had a new notebook with nothing in it, and she copied the line on the first page, slant and all. She looked at the big S for longer than one needs for an S. "I know that hand," she said.
-
-But nobody was listening. The professor was asking whether anybody could lend him some slippers, and Dovenn, who had enormous feet, had just come back with a pair in which one could have crossed a river.
-
-![Figure 3. Under the box. The chalk is older than the toll keeper.](figs/3-chalk.svg)
-
-At seven o'clock in the evening Dovenn put on his hat, although it was his own house, and went out into the fog. He did not say where he was going.
-
-A little later there was a voice out there. "Yes," it said. One could not tell whether it was near or far. "Yes," it said again, in exactly the same way. And then once more, "Yes." After that one only heard the fog dripping from the roof.
-
-"Who was that?" asked Oliver.
-
-"The small window," said Vernaxa. She was sitting by the stove, darning a stocking.
-
-"Why does it say yes?"
-
-"Because it has found no mistake."
-
-"In *what?*"
-
-"In what it was given," said Vernaxa, and she bit off the wool.
-
-After a quarter of an hour Dovenn came back. He hung up his hat and washed all the cups, and they had been clean before.
+Alice had been waiting on the other side with the cat Euclid, who had not paid and had not been asked. She had a new idea about the toll. Two passengers could save paper if they wrote on one slip, *7 is a prime number and 2 + 2 = 5.* One half belongs in the first drawer and the other half in the second. But the slip cannot lie in both. Where does it go?
 
 ## The mathematical secret
 
-A **statement** is a sentence that is either true or false, and not both. Which of the two it is, true or false, is called its **truth value**. For short one writes T and F.
+> **Definition.** A **statement** is a sentence that is either true or false, and not both. Its **truth value** is T if it is true and F if it is false.
+>
+> **Notation.** The letters $p$, $q$, $r$, $s$ stand for whole statements, as $x$ and $y$ stand for numbers.
+>
+> **Open sentence.** A sentence with a letter such as $x$ that becomes a statement when the letter gets a value.
+>
+> **Remark.** "This sentence is false" is not a statement. If it were true, it would be false, and if it were false, it would be true.
 
-| What went into the funnel | A statement? | Truth value |
+The line "$p$ has the value T" is read "p is true". The value belongs to the statement also when nobody knows it.
+
+## Alice's notebook
+
+| Idea | Picture to remember | What it is for |
 |---|---|---|
-| *Oliver is taller than Alice.* | Yes | T |
-| *Two and two is five.* | Yes | F |
-| *Every even number from four on is two prime numbers added together.* | Yes | T or F, and nobody knows which |
-| *Is it far to the river?* | No | None |
-| *He is taller than she is.* | No, until somebody says who | None |
-| *This sentence is false.* | No | None. T is wrong, and F is wrong too |
+| Statement | A paper that belongs in one of two drawers | Only such a sentence can be proved, or shown to be false |
+| False statement | 2 + 2 = 5 rings the bell too | One can speak about a claim before one knows if it is right |
+| Unknown value | The wire tray | An open question stays open, and we go on looking |
+| Open sentence | The stamp WHO IS X? | To see what is missing before one asks "true or false?" |
+| Definition | The sharp edge of the word "prime" | To argue about the thing and not about the word |
+| Liar sentence | The bar stops halfway | A warning: not each sentence in good English is a statement |
 
-Look at the third line for a moment. It begins well:
+## Think about it
 
-$$4=2+2,\qquad 6=3+3,\qquad 8=3+5,\qquad 10=5+5,\qquad 100=3+97$$
+1. Which of these are statements, and what is the value? (a) "Is 1 a prime number?" (b) "1 is a prime number." (c) "$y$ is an even number." (d) "$3+4=7$." (e) "The soup is too hot."
+2. Somebody has tried the numbers 0 to 1000 and says, "So the square of each whole number is less than 2 000 000." What is missing? In which drawer does the sentence belong?
+3. On the front of a card stands, "The sentence on the back is true." On the back stands, "The sentence on the front is false." Can the box place the two?
 
-Nobody has found an even number that fails, and nobody has found a reason why none can. All the same, the sentence lies in one of the two drawers today, and it lay there before anybody asked. "We do not know" says something about us. It is not a third drawer.
-
-"$x+1=3$" is another matter. That one is like Alice's *he*. It is waiting for a name. Say that $x$ is 2, and you have a true statement. Say that $x$ is 5, and you have a false one.
-
-With the last line of the table you do not have to wait for anybody. Suppose that it is true. Then what it says is so, and it says that it is false. Suppose that it is false. Then what it says is not so, and it is not false. Each drawer sends it to the other one.
-
-From here on we shall often need statements without caring what is in them. Then they get a small letter for a name, $p$ or $q$, as a number gets $x$.
-
-## Try it at home: a sentence that counts itself
-
-Write this on a piece of paper and put a number into the gap, in words, so that the sentence is true:
-
-*This sentence has ........ letters.*
-
-You will see that the gap fights back. Each number that you write changes what there is to count. Try *thirty*, count, and then try what you have counted. There are two numbers that make it true, and the number between them does not. When you have both of them, put in the word *exactly* after *has* and begin again.
-
-## Puzzles
-
-1. Which of these does the box take, and into which drawer does it put them? *Shut the door!* And: *Seven is an even number.* And: *A thousand is a large number.* And: *Somewhere among the digits of $\pi$ there are a thousand sevens in a row.*
-2. On the front of a card it says: *The sentence on the back is true.* On the back it says: *The sentence on the front is false.* Find drawers for the two sentences. On another card both sides say: *The sentence on the other side is false.* How is it with that one?
-3. The next morning somebody wants to put the box right and drops in: *This sentence is true.* Which drawer does it belong in?
-
-::: answers
-**1.** The first comes back, because it is an order. The second goes into the black drawer. The third comes back, because the box would first have to be told how large "large" is. The fourth goes into one of the two drawers, and at present nobody knows into which. **2.** There are no drawers for the first card. If the front is true, the back is true, and so the front is false. If the front is false, the back is false, and so the front is not false. For the second card, one side goes into the white drawer and the other side into the black one. That fits, but it fits both ways round, and nothing tells the box which way to choose. **3.** It can stay in the white drawer, and it can stay in the black drawer just as well. The liar has too few places, and this one has a place too many. So it is not a statement either, because nothing decides which of the two it is.
+::: {.answers}
+**Answers.** 1. (b) is a statement with the value F, and (d) is a statement with the value T. (a) is a question. (c) has a hole. (e) has a value only after one has agreed how hot "too hot" is, and for whom. 2. A reason for all the numbers behind 1000. There is none, because $2000^2=4\,000\,000$, so the sentence belongs in "False". One exception is enough. 3. No. If the front is true, the back is true, and then the front is false. If the front is false, then the back is not true, and what it says fails, so the front is not false. Both cases contradict themselves. Each sentence speaks only about the other one, and so it speaks about itself by a detour.
 :::
 
-## Where the story is not quite true
+## History notes
 
-There is no such box, and there cannot be one. Even if you only give it statements about whole numbers, no machine can put each of them into the right drawer. That has been proved, and the stations F5 and F13 will tell you how. *Oliver is taller than Alice* only works as long as we agree on which Oliver we mean and at which time. In everyday life that is good enough, and in mathematics one has to say it. And the liar is not finished everywhere. Some people who think about it for a living say that it has no truth value, some give it a third one, and some give it both. In this book we do the simplest thing. We do not call it a statement, and then it may not come in.
+**A guess in a letter.** In 1742 Christian Goldbach wrote to Leonhard Euler about sums of primes. In its modern form his guess says what stood on the professor's paper: each even number greater than 2 is the sum of two primes. A project led by Tomás Oliveira e Silva tested all even numbers up to $4\cdot10^{18}$ and reached this limit in April 2012. A single processor core would have needed about 782 years for it, so the work was shared out among many machines. No exception was found. The question is still open, so the sentence has a truth value that nobody knows.
 
-## On the landing
+*Source: MacTutor History of Mathematics, "Christian Goldbach"; T. Oliveira e Silva, "Goldbach conjecture verification", University of Aveiro.*
 
-"There should be a notice on it," said Dovenn after supper. "And whoever has stopped it writes the notice. But nothing that isn't so, please. It has to hang there."
+**The Liar is old.** Oliver was not the first person to jam a box. Eubulides of Miletus, who lived in the fourth century before Christ, is on record as the inventor of the Liar, the puzzle of the sentence that calls itself false. He is also said to have invented other puzzles of this kind. One of them is the Sorites, the puzzle of the heap: which grain of sand turns a few grains into a heap? That is the trouble with the word "large".
 
-It took Oliver until nine.
-
-::: verse
-| Put in what's false, put in what's true.
-| A question I give back to you.
-| One sentence said that it was wrong.
-| I'm thinking. It is taking long.
-:::
-
-Dovenn read it twice. "The last line," he said. "Is that so?" They held their breath and listened. Tick. Tack.
-
-"It's so," said Dovenn, and he went to get a hammer.
-
-"Will it ever stop?" asked Alice. She asked the professor, but he only looked at the box, over the tops of his glasses, for quite a long time. He was enjoying himself.
-
-In the night the wind got up. It rattled at the shutters, and Alice opened them. For as long as one breath the fog tore open, and in the moonlight she saw the crossroads. There was a post, and it had many arms. She wanted to count them. But she could not count them, because they did not hold still. They were all turning slowly on their post, first this way and then that way, like people who have heard somebody call.
-
-"What's that?" said Oliver behind her.
-
-Dovenn had come up the stairs with a candle. "Those are the signs," he said.
-
-"And which way do they point?" asked Alice.
-
-He listened to the wind for a while.
-
-"Now?" he said.
-
-![Figure 4. The crossroads at night. Every sign is true.](figs/4-signs.svg)
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Nobody knows yet · What the professor paid with**
-
-In 1742 Christian Goldbach wrote a letter to Leonhard Euler. What he guessed in it is told today like this: every even number greater than 2 is two prime numbers added together. On 4 April 2012 Tomás Oliveira e Silva and his helpers had tried every even number up to 4,000,000,000,000,000,000. It had taken many computers in their spare time, and one single processor would have needed about 780 years. Not one number failed. The question is still open. After two million million million times yes, a mathematician says that it is a good beginning.
-
-*Source: "Christian Goldbach", MacTutor; T. Oliveira e Silva, "Goldbach conjecture verification", University of Aveiro.*
-:::
-
-::: card
-**How it happened · Fourteen books about one sentence**
-
-The sentence that jams the box is very old. An ancient writer about the lives of the philosophers, Diogenes Laertius, gives us a list of arguments by Eubulides of Miletus, and the first name in the list is "The Liar". He also copied out a catalogue of the works of Chrysippus. In it there are an introduction to the Liar, six books on the argument itself, three on its solution, and two "to those who solve the Mentiens by dissecting it". Mentiens is Latin for the one who lies. Together with two more titles this makes fourteen books, all about a sentence that fits on the back of a ticket.
-
-*Source: Diogenes Laertius, Lives of Eminent Philosophers, translated by R. D. Hicks, book II, 108, and book VII, 196 to 197.*
-:::
-
-::: links
-**Next tale:** 1.2, *The Board with Two Lamps*, where Oliver has tea and cake, and it takes an electric bell to find out whether he may.
-
-**Look back:** The letter found Oliver and Alice at the harbour of volume A1. What happened there in the summer begins with *Where Is the Boat Going?*.
-
-**A postcard from the station F5** (Computability): *"Dear Oliver, we hear that your box is still ticking. We have many like it. Some will stop. For each of them you may wait and see, but no machine can tell you for all. Edmund & Sons, Night Shift."*
-
-**A postcard from the station F2** (Logic): *"Dear Alice, "He is taller than she is" has been before this court too. It was sent out again until somebody said who he was and who she was. Edmund & Sons, Court of Exact Words."*
-
-**In the Math3 Handbook:** F1, section 1.1, definition `def:statement`, remark `rem:stmt-liar`, and pitfall `pit:stmt-unknown-is-not-open`.
-:::
+*Source: S. Bobzien, "Ancient Logic", and the entry "Sorites Paradox", Stanford Encyclopedia of Philosophy.*
