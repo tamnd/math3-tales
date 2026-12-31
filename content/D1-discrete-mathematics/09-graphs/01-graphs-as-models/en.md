@@ -33,42 +33,42 @@ Oliver bent over the washing and looked for a way that he had missed. Alice took
 
 Whatever got a "no" was left out. Then the islands had no shape any more, and a thing without a shape can be drawn as a dot. The bridges had no length, and a thing that only joins two dots can be drawn as a line. In the end she had four dots, M, G, U and L, and seven lines: MU twice, ML twice, MG, GU and GL. It was a very small map for such a large tea table.
 
-![Figure 2. The same town three times. The land shrinks to four dots, and the bridges stay as seven lines.](figs/02-en.svg)
+![Figure 2. The same town three times. On the left it still looks like the map. Then the land shrinks to four dots, and the bridges stay as seven lines.](figs/02-en.svg)
 
 A picture of this kind is called a **graph**. (The curve that one draws for a function has the same name and is something else.) The dots are its **vertices**, and one of them is a vertex. The lines are its **edges**. A graph remembers which dots there are and which of them are joined, and that is all it remembers. In this one, two lines join M and U. If a graph may have several lines between the same two dots, one also calls it a **multigraph**.
 
 ## In by one, out by another
 
-On the small map Oliver's best walk was soon written down. He went U, M, U, G, M, L, M, over the bridges 1, 2, 6, 5, 3 and 4. Then he stood on the Market Isle, and all five bridges there were used. Bridge 7 was left, and it does not touch the Market Isle.
+On the small map Oliver's best walk was soon written down. He went U, M, U, G, M, L, M, over the bridges 1, 2, 6, 5, 3 and 4. Then he stood on the Market Isle, and its five bridges, 1 to 5, were all used. Bridge 7 was left, and it does not touch the Market Isle.
 
-![Figure 3. Oliver's best walk. The numbers show the order. The dashed line is the bridge that was left.](figs/03-en.svg)
+![Figure 3. Oliver's best walk. The numbers are the names of the bridges, as in Figure 1. The dashed line is bridge 7, which was left.](figs/03-en.svg)
 
 ::: {.verse}
 **The Old Cheese**
 
-| A cheese sat waiting on a shelf
-|     For somebody to win.
+| A cheese lay waiting on a shelf
+|     For eighty years or so.
 | It read the rules, and asked itself
-|     Where all of them had been.
+|     Where all the walkers go.
 |
 | They crossed on six, and looked around,
 |     And each went home to tea.
 | The seventh bridge was always found
 |     Where they could never be.
 |
-| It was not luck, it was not rain,
-|     It was not time of day.
-| They tried, and stuck, and tried again,
+| They tried from left, they tried from right,
+|     They tried it every way.
+| They were one bridge too short each night,
 |     And why, no one could say.
 :::
 
-One could write down all walks and look at them. If one walks on until no fresh bridge is left where one stands, there are 372 of them, as a patient program can count, and Oliver had done eleven. Alice wanted a reason instead. She looked at one dot only, and at what a walk does there.
+One could write down all walks and look at them. Let each walk go on until no fresh bridge is left where one stands, and let the two bridges between M and U count as different, and also the two between M and L. Then there are 372 walks. A program has counted them, and Oliver had done eleven. Alice wanted a reason instead. She looked at one dot only, and at what a walk does there.
 
 Suppose that you pass through a dot on your way. You come in by one line and go out by another. If you visit it again, you need two fresh lines. So a dot in the middle of the walk uses its lines in pairs. There are only two places where this can fail. At the start you go out once without having come in, and at the end you come in and do not go out.
 
 ![Figure 4. Left: a dot that is passed twice uses four lines. Right: the first dot of a walk uses one line that has no partner.](figs/04-en.svg)
 
-The number of line ends at a dot is called its **degree**. It has nothing to do with the temperature. Now each line must be used, and exactly once. So a dot with an odd degree has one line without a partner, and the walk must begin there or end there.
+Count how many line ends come together at a dot. This number is called the **degree** of the dot. One counts ends, because a line could also leave a dot and come back to the same dot, and then it has two ends there. Now each line must be used, and exactly once. So a dot with an odd degree has one line without a partner, and the walk must begin there or end there.
 
 | Dot | Degree | Pairs | Left over |
 |---|---:|---:|---:|
@@ -77,7 +77,7 @@ The number of line ends at a dot is called its **degree**. It has nothing to do 
 | U, Upper Bank | 3 | 1 | 1 |
 | L, Lower Bank | 3 | 1 | 1 |
 
-All four dots would have to be a start or an end. But a walk has one start and one end, which makes two. So nobody has ever crossed all seven bridges once, and nobody will, unless the town builds something.
+All four dots would have to be a start or an end. But a walk has one start and one end, which makes two. So nobody has ever crossed all seven bridges once, and nobody will, as long as these seven stand where they are.
 
 ![Figure 5. The lines at each dot, tied in pairs. At each of the four dots one line is left over.](figs/05-en.svg)
 
@@ -108,11 +108,11 @@ The map clerk was rather hurt about the whale. But she had a drawer for things t
 
 Look at the exams in the picture. Exams 1 and 3 are not joined, so no pupil takes both, and they can be written at the same time. Exams 2 and 4 each need a morning of their own. No name of a pupil is on the paper, and none was needed.
 
-It does not always go so well. Somebody asks for the shortest way from the Upper Bank to the Garden Isle, and the small map says nothing, because Alice threw all lengths away. For that question one must write a number on each line, and Chapter 11 does so. A graph is a **model**, a thing that keeps some of the truth and leaves out the rest. It is a good one if it keeps exactly what the question needs. With less it gives no answer, and with more you look for the answer among the washing.
+It does not always go so well. Somebody asks for the shortest way from the Upper Bank to the Garden Isle, and the small map says nothing, because Alice threw all lengths away. For that question one must write a number on each line, and Chapter 11 does so. A graph is a **model**, a thing that keeps some of the truth and leaves out the rest. It is a good one if it keeps exactly what the question needs.
 
 ## The road so far
 
-![Figure 8. From the painted map to the reason.](figs/08-en.svg)
+![Figure 8. The whole reason in one line.](figs/08-en.svg)
 
 Alice wrote a new card for the cupboard, and on the back she put this.
 
@@ -124,15 +124,15 @@ Alice wrote a new card for the cupboard, and on the back she put this.
 | The length of things, the shape of land.
 |     Four dots and lines will do.
 |
-| One line to come, one line to go,
-|     In pairs they wear away.
-| The dot with one left over, though,
-|     Is where you start or stay.
+| In by a line and out again,
+|     Two lines is what you spend.
+| A dot that has one over, then,
+|     Must be the start or end.
 |
-| A walk has room for two of those,
-|     And four is two too many.
-| So that is how the matter goes:
-|     Of walks there are not any.
+| A walk has room for two, no more,
+|     Of all the dots like these.
+| I counted, and the town has four,
+|     So no one wins the cheese.
 :::
 
 The map clerk read it, turned the key twice and hung it round her neck again. The cheese stayed where it was. Euclid went and sat in front of the cupboard, in case the rules should change.
@@ -143,13 +143,13 @@ Oliver was still looking at the four dots. Between M and U there were two lines,
 
 > **Graph:** a set of dots, called **vertices**, together with lines, called **edges**. Each edge joins two vertices, its ends. Nothing else belongs to the graph: no place, no length, no shape.
 >
-> **Multigraph:** a graph in which two vertices may be joined by more than one edge, and in which an edge may also begin and end at the same vertex. Such an edge is called a **loop**.
+> **Multigraph:** a graph in which two vertices may be joined by more than one edge, and in which an edge may also begin and end at the same vertex. Such an edge is called a **loop**. Some books keep the word multigraph for graphs without loops, and call a graph with loops a pseudograph.
 >
 > **Degree of a vertex:** the number of edge ends at it. A loop counts twice there, because both its ends are there.
 >
 > **A walk over every edge:** if some walk uses each edge of a graph exactly once, then at most two vertices have an odd degree. If the walk ends where it began, then no vertex has an odd degree.
 
-In the old town the degrees are $5,3,3$ and $3$. Four of them are odd, and four is more than two, so there is no such walk. The sentence goes in one direction only. It can show that a walk does not exist. That a walk does exist is not proved by it.
+In the old town the degrees are $5,3,3$ and $3$. Four of them are odd, and four is more than two, so there is no such walk. The sentence goes in one direction only. It can show that a walk does not exist, but it cannot show that there is one.
 
 ## Alice's notebook
 

@@ -24,7 +24,7 @@ Bà giữ bản đồ trải ra tấm đẹp nhất. Nó dài bằng cái giư�
 
 Oliver cúi sát đám quần áo phơi, dò xem mình có bỏ sót lối nào. Alice thì lấy một tờ giấy trắng. Gặp thứ gì trên bản đồ, cô bé cũng hỏi đúng một câu: nếu thứ này khác đi, một chuyến đi hỏng có thành chuyến đi đạt được không?
 
-| Nếu đổi thứ này | Chuyến nào đạt, chuyến nào hỏng có khác đi không? |
+| Nếu đổi thứ này | Có làm một chuyến hỏng thành chuyến đạt không? |
 |---|---|
 | Cá voi, đèn đường, màu xanh | Không |
 | Chiều dài một cây cầu | Không |
@@ -33,15 +33,15 @@ Oliver cúi sát đám quần áo phơi, dò xem mình có bỏ sót lối nào.
 
 Thứ nào nhận chữ "không" thì cô bỏ. Các đảo thế là mất hình dáng, mà một thứ không có hình dáng thì vẽ một dấu chấm là đủ. Các cây cầu mất chiều dài, mà một thứ chỉ còn việc nối hai chấm thì vẽ thành một đường nối. Cuối cùng cô có bốn chấm và bảy đường nối. Tên chấm lấy theo chữ cổ trên bản đồ: M là đảo Chợ (Market), G là đảo Vườn (Garden), U là Bờ Trên (Upper), L là Bờ Dưới (Lower). Bảy đường là MU hai lần, ML hai lần, rồi MG, GU và GL. Tấm bản đồ ấy bé tí giữa cái bàn trà rộng.
 
-![Hình 2. Ba lần vẽ cùng một khu phố. Đất co lại thành bốn chấm, còn cầu vẫn là bảy đường nối.](figs/02-vi.svg)
+![Hình 2. Ba lần vẽ cùng một khu phố. Hình bên trái còn giống bản đồ. Rồi đất co lại thành bốn chấm, còn cầu vẫn là bảy đường nối.](figs/02-vi.svg)
 
 Một bức vẽ như thế gọi là **đồ thị**. (Đường cong vẽ cho một hàm số cũng mang tên này, nhưng đó là chuyện khác.) Mỗi chấm là một **đỉnh**, dù chẳng có gì nhọn hay cao. Mỗi đường nối là một **cạnh**. Đồ thị nhớ có những chấm nào và những chấm nào được nối với nhau, ngoài ra không nhớ gì nữa. Ở đây M và U có hai đường nối. Khi cho phép hai chấm có nhiều đường nối như vậy, người ta còn gọi là **đa đồ thị**.
 
 ## Vào một đường, ra một đường
 
-Trên tấm bản đồ nhỏ, chuyến đi khá nhất của Oliver chép lại rất nhanh. Cậu đi U, M, U, G, M, L, M, lần lượt qua các cầu 1, 2, 6, 5, 3 và 4. Lúc ấy cậu đứng trên đảo Chợ, và cả năm cây cầu ở đó đều đã đi. Còn sót cầu 7, mà cầu 7 lại không chạm tới đảo Chợ.
+Trên tấm bản đồ nhỏ, chuyến đi khá nhất của Oliver chép lại rất nhanh. Cậu đi U, M, U, G, M, L, M, lần lượt qua các cầu 1, 2, 6, 5, 3 và 4. Lúc ấy cậu đứng trên đảo Chợ, và cả năm cây cầu ở đó, từ 1 đến 5, đều đã đi. Còn sót cầu 7, mà cầu 7 lại không chạm tới đảo Chợ.
 
-![Hình 3. Chuyến đi khá nhất của Oliver. Các số cho biết thứ tự. Đường đứt nét là cây cầu còn sót.](figs/03-vi.svg)
+![Hình 3. Chuyến đi khá nhất của Oliver. Con số là tên cầu, như ở Hình 1. Đường đứt nét là cầu 7, cây cầu còn sót.](figs/03-vi.svg)
 
 ::: {.verse}
 **Bánh pho mát già**
@@ -56,19 +56,19 @@ Trên tấm bản đồ nhỏ, chuyến đi khá nhất của Oliver chép lại
 | Cứ đứng bên kia nước
 | Nhìn người ta chạy vòng.
 |
-| Nào phải hôm trời gió,
-| Nào phải tại vận đen.
-| Thử mãi rồi vẫn kẹt,
-| Mà vì sao? Đố em.
+| Đi xuôi rồi đi ngược,
+| Tối mịt mới về nhà,
+| Hôm nào cũng sót một,
+| Vì sao? Nghĩ chẳng ra.
 :::
 
-Có thể chép ra mọi chuyến đi rồi xem từng chuyến. Nếu cứ đi tới khi chỗ đang đứng hết cầu mới, thì có cả thảy 372 chuyến, một chương trình máy tính kiên nhẫn đếm được như vậy, mà Oliver mới đi mười một. Alice muốn một lý do hơn. Cô chỉ nhìn vào một chấm và xem chuyến đi làm gì ở đó.
+Có thể chép ra mọi chuyến đi rồi xem từng chuyến. Chuyến nào cũng cứ đi tới khi chỗ đang đứng hết cầu mới. Hai cây cầu nối M với U tính là hai cầu khác nhau, hai cây nối M với L cũng vậy. Như thế có cả thảy 372 chuyến. Máy tính đã đếm, còn Oliver mới đi mười một. Alice muốn một lý do hơn. Cô chỉ nhìn vào một chấm và xem chuyến đi làm gì ở đó.
 
 Giả sử bạn đi ngang qua một chấm. Bạn vào bằng một đường và ra bằng một đường khác. Lần sau ghé lại, bạn cần thêm hai đường mới. Thế là chấm nào nằm giữa chuyến đi cũng dùng các đường nối theo từng đôi. Chỉ có hai chỗ có thể khác. Lúc bắt đầu, bạn ra mà chưa hề vào. Lúc kết thúc, bạn vào rồi không ra nữa.
 
-![Hình 4. Bên trái: chấm được đi qua hai lần dùng bốn đường. Bên phải: chấm đầu tiên dùng một đường không có bạn cặp.](figs/04-vi.svg)
+![Hình 4. Bên trái: chấm được đi qua hai lần dùng bốn đường. Bên phải: chấm đầu tiên dùng một đường lẻ đôi.](figs/04-vi.svg)
 
-Số đầu đường nối chụm vào một chấm gọi là **bậc** của chấm đó. Nay mỗi đường phải được đi, và đi đúng một lần. Vậy chấm nào có bậc lẻ thì thừa một đường không có đôi, và chuyến đi buộc phải bắt đầu hoặc kết thúc ở chấm ấy.
+Đếm xem có bao nhiêu đầu dây chụm vào một chấm, ta được **bậc** của chấm ấy. Phải đếm đầu dây, vì cũng có thể có một đường ra khỏi một chấm rồi quay về chính chấm ấy, và khi đó nó có hai đầu ở đấy. Đường nào cũng phải đi, và chỉ đi một lần. Vậy chấm nào có bậc lẻ thì thừa một đường không có đôi, và chuyến đi buộc phải bắt đầu hoặc kết thúc ở chấm ấy.
 
 | Chấm | Bậc | Số đôi | Còn thừa |
 |---|---:|---:|---:|
@@ -77,7 +77,7 @@ Số đầu đường nối chụm vào một chấm gọi là **bậc** của c
 | U, Bờ Trên | 3 | 1 | 1 |
 | L, Bờ Dưới | 3 | 1 | 1 |
 
-Cả bốn chấm đều đòi làm điểm đầu hoặc điểm cuối. Nhưng một chuyến đi có một điểm đầu và một điểm cuối, cộng lại là hai. Cho nên chưa từng có ai qua đủ bảy cầu mỗi cầu một lần, và sau này cũng không có ai, trừ khi thành phố xây thêm.
+Cả bốn chấm đều đòi làm điểm đầu hoặc điểm cuối. Nhưng một chuyến đi có một điểm đầu và một điểm cuối, cộng lại là hai. Cho nên chưa từng có ai qua đủ bảy cầu mỗi cầu một lần, và chừng nào bảy cây cầu còn đứng nguyên như thế thì cũng sẽ không có ai.
 
 ![Hình 5. Các đường nối ở mỗi chấm, buộc thành từng đôi. Chấm nào cũng thừa một đường.](figs/05-vi.svg)
 
@@ -87,7 +87,7 @@ Còn tấm bản đồ tốt hơn? Cả lập luận chỉ cần bốn số 5, 3
 
 ## Ba bức vẽ, một đồ thị
 
-Để cho chắc, Oliver tự vẽ lại tấm bản đồ nhỏ. Cậu xếp các chấm thành một hàng ngang, và hai đường nối cắt nhau. Cậu nghĩ thế này thì không thể là một được. Ở giữa còn mọc ra một giao điểm mới, biết đâu tới đó lại rẽ được từ đường này sang đường kia.
+Để cho chắc, Oliver tự vẽ lại tấm bản đồ nhỏ. Cậu xếp các chấm thành một hàng ngang, và hai đường nối cắt nhau. Cậu nghĩ hai hình này không thể là cùng một bản đồ. Ở giữa còn mọc ra một giao điểm mới, biết đâu tới đó lại rẽ được từ đường này sang đường kia.
 
 Nhưng chỗ hai nét cắt nhau trên giấy không phải là một chấm. Cầu này bắc qua phía trên cầu kia, hoặc là bút chì không tìm ra lối nào khéo hơn. Đồ thị là một danh sách chấm và một danh sách những đôi chấm được nối, và bức vẽ nào cho thấy đúng hai danh sách ấy thì đều dùng được. Chấm đặt ở đâu, đường cong ra sao, cắt nhau chỗ nào, đó là việc riêng của bút chì.
 
@@ -108,11 +108,11 @@ Bà giữ bản đồ hơi tủi thân thay cho con cá voi. Nhưng bà có mộ
 
 Thử nhìn các môn thi trong hình. Môn 1 và môn 3 không có đường nối, nghĩa là không học sinh nào thi cả hai, nên xếp chung một buổi được. Môn 2 và môn 4 thì mỗi môn phải có buổi riêng. Trên giấy không có tên học sinh nào, và cũng không cần.
 
-Không phải lúc nào cũng êm xuôi như vậy. Có người hỏi từ Bờ Trên sang đảo Vườn đi lối nào ngắn nhất, thì tấm bản đồ nhỏ đành im lặng, vì Alice đã vứt hết chiều dài. Muốn trả lời, phải ghi thêm một số lên mỗi đường nối, và Chương 11 sẽ làm việc đó. Đồ thị là một **mô hình**: nó giữ một phần sự thật và bỏ phần còn lại. Mô hình tốt giữ đúng những gì câu hỏi cần. Giữ ít hơn thì không trả lời được, giữ nhiều hơn thì ta lại đi tìm câu trả lời giữa đám quần áo phơi.
+Không phải lúc nào cũng êm xuôi như vậy. Có người hỏi từ Bờ Trên sang đảo Vườn đi lối nào ngắn nhất, thì tấm bản đồ nhỏ đành im lặng, vì Alice đã vứt hết chiều dài. Muốn trả lời, phải ghi thêm một số lên mỗi đường nối, và Chương 11 sẽ làm việc đó. Đồ thị là một **mô hình**: nó giữ một phần sự thật và bỏ phần còn lại. Mô hình tốt giữ đúng những gì câu hỏi cần.
 
 ## Con đường đã đi
 
-![Hình 8. Từ tấm bản đồ nhiều màu đến lý do.](figs/08-vi.svg)
+![Hình 8. Cả lý do trong một hàng.](figs/08-vi.svg)
 
 Alice viết một tấm thiếp mới cho cánh tủ, và ở mặt sau cô chép mấy câu này.
 
@@ -124,10 +124,10 @@ Alice viết một tấm thiếp mới cho cánh tủ, và ở mặt sau cô ch�
 | Bảy đường nối bốn chấm kia,
 |     Vào ra từng cặp, đem chia gọn gàng.
 |
-| Chấm nào dư một đường sang
-|     Là nơi xuất phát, hay trang cuối cùng.
-| Hai đầu mà bốn chấm chung,
-|     Nên pho mát vẫn ung dung nằm chờ.
+| Chấm nào còn một đường dư
+|     Là nơi bước tới, hoặc từ đó đi.
+| Bốn nơi cùng muốn thế thì
+|     Hai đầu chẳng đủ, lấy gì mà chia.
 :::
 
 Bà giữ bản đồ đọc xong, vặn khóa hai vòng rồi lại đeo chìa lên cổ. Bánh pho mát ở nguyên chỗ cũ. Mèo Euclid ra ngồi trước cửa tủ, phòng khi thể lệ thay đổi.
@@ -138,13 +138,13 @@ Oliver vẫn nhìn bốn dấu chấm. Giữa M và U có hai đường nối n�
 
 > **Đồ thị:** một tập hợp các chấm, gọi là **đỉnh**, cùng với các đường nối, gọi là **cạnh**. Mỗi cạnh nối hai đỉnh, là hai đầu của nó. Đồ thị không gồm gì khác: không vị trí, không chiều dài, không hình dáng.
 >
-> **Đa đồ thị:** đồ thị trong đó hai đỉnh có thể được nối bằng nhiều cạnh, và một cạnh có thể bắt đầu và kết thúc ở cùng một đỉnh. Cạnh như thế gọi là **khuyên**.
+> **Đa đồ thị:** đồ thị trong đó hai đỉnh có thể được nối bằng nhiều cạnh, và một cạnh có thể bắt đầu và kết thúc ở cùng một đỉnh. Cạnh như thế gọi là **khuyên**. Có sách chỉ dùng chữ đa đồ thị khi không có khuyên, còn đồ thị có khuyên thì gọi là giả đồ thị.
 >
 > **Bậc của một đỉnh:** số đầu cạnh chụm vào đỉnh ấy. Mỗi khuyên được tính hai lần, vì cả hai đầu của nó đều ở đó.
 >
-> **Đường đi qua mọi cạnh:** nếu có một đường đi dùng mỗi cạnh của đồ thị đúng một lần thì nhiều nhất hai đỉnh có bậc lẻ. Nếu đường đi ấy kết thúc ở nơi bắt đầu thì không đỉnh nào có bậc lẻ.
+> **Chuyến đi qua mọi cạnh:** nếu có một chuyến đi dùng mỗi cạnh của đồ thị đúng một lần thì nhiều nhất hai đỉnh có bậc lẻ. Nếu chuyến đi ấy kết thúc ở nơi bắt đầu thì không đỉnh nào có bậc lẻ.
 
-Trong khu phố cổ, các bậc là $5;3;3$ và $3$. Có bốn bậc lẻ, mà bốn lớn hơn hai, nên không có đường đi như vậy. Câu cuối trong khung chỉ dùng được theo một chiều. Câu ấy có thể cho thấy một đường đi không tồn tại. Rằng đường đi có thật thì câu ấy không chứng minh.
+Trong khu phố cổ, các bậc là $5,3,3$ và $3$. Có bốn bậc lẻ, mà bốn lớn hơn hai, nên không có chuyến đi như vậy. Câu cuối trong khung chỉ dùng được theo một chiều. Câu ấy có thể cho thấy một chuyến đi không tồn tại. Còn chuyện có một chuyến đi như thế thì câu ấy không chứng minh được.
 
 ## Sổ tay của Alice
 
@@ -153,8 +153,8 @@ Trong khu phố cổ, các bậc là $5;3;3$ và $3$. Có bốn bậc lẻ, mà 
 | Đồ thị | Bốn chấm và bảy đường nối | Chỉ giữ lại ai nối với ai |
 | Mô hình tốt | Tấm bản đồ không có cá voi | Bỏ những gì không làm đổi câu trả lời |
 | Bức vẽ và đồ thị | Vẫn các đường ấy, thêm một chỗ cắt nhau | Hai bức vẽ có thể là một đồ thị |
-| Bậc | Các đầu đường nối ở một chấm | Đếm xem đường đi phải dùng gì ở đó |
-| Từng đôi ở một chấm | Vào một đường, ra một đường | Chứng minh rằng một đường đi không tồn tại |
+| Bậc | Các đầu đường nối ở một chấm | Đếm xem chuyến đi phải dùng gì ở đó |
+| Từng đôi ở một chấm | Vào một đường, ra một đường | Chứng minh rằng một chuyến đi không tồn tại |
 
 ## Thử nghĩ xem
 
@@ -163,7 +163,7 @@ Trong khu phố cổ, các bậc là $5;3;3$ và $3$. Có bốn bậc lẻ, mà 
 3. Người dẫn đường muốn biết cầu nào quá thấp đối với một con thuyền cao. Đồ thị của khu phố cổ có phải là mô hình tốt cho câu hỏi này không?
 
 ::: {.answers}
-**Lời giải.** 1. Các bậc là $4;2;3$ và $3$. Chỉ còn U và L có bậc lẻ, nên không còn gì bị cấm. Đường đi cũng có thật: U, M, U, G, L, M, L, qua các cầu 1, 2, 6, 7, 3 và 4. 2. Cem có bậc 3, Dot có bậc 1, hai người còn lại có bậc 2. Vậy lá thư bắt đầu ở Cem hoặc Dot và kết thúc ở người kia, chẳng hạn Cem, Ann, Ben, Cem, Dot. 3. Không. Chiều cao của cầu đã bị bỏ đi rồi. Phải ghi thêm chiều cao lên mỗi đường nối.
+**Lời giải.** 1. Các bậc là $4,2,3$ và $3$. Chỉ còn U và L có bậc lẻ, nên không còn gì bị cấm. Chuyến đi cũng có thật: U, M, U, G, L, M, L, qua các cầu 1, 2, 6, 7, 3 và 4. 2. Cem có bậc 3, Dot có bậc 1, hai người còn lại có bậc 2. Vậy lá thư bắt đầu ở Cem hoặc Dot và kết thúc ở người kia, chẳng hạn Cem, Ann, Ben, Cem, Dot. 3. Không. Chiều cao của cầu đã bị bỏ đi rồi. Phải ghi thêm chiều cao lên mỗi đường nối.
 :::
 
 ## Ghi chú lịch sử

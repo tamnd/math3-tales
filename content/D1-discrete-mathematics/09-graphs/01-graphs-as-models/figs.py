@@ -10,30 +10,28 @@ TEXT = {
         upper='Upper Bank', lower='Lower Bank', market='Market Isle', garden='Garden Isle', start='start', end='end', left='not used',
         through='passed twice: four lines', first='the first dot: one line', pair='a pair', alone='no partner',
         degree='degree', over='left over', friends='friends', exams='exams', butane='butane', c='C: carbon', h='H: hydrogen',
-        road=[('Painted map', 'all that one can see'), ('One question', 'does the answer change?'), ('Graph', 'dots and lines'),
-              ('Pairs at a dot', 'in by one, out by one'), ('Odd degree', 'only at start or end'), ('Four are odd', 'so there is no walk')],
+        road=[('5, 3, 3 and 3', 'the four degrees'), ('4 odd dots', 'each a start or an end'), ('1 start and 1 end', 'so there is no walk')],
         titles=['A painted map. Two bridges go from the Market Isle to the Upper Bank, two to the Lower Bank, one to the Garden Isle, and one from the Garden Isle to each bank',
-                'The islands shrink in three steps until four dots with seven lines are left',
-                'The walk over the bridges 1, 2, 6, 5, 3, 4 with the order on the lines. Bridge 7 is dashed',
+                'A small copy of the map, then the land as four patches, then four dots with seven lines',
+                'The walk over the bridges 1, 2, 6, 5, 3, 4 with the name of each bridge on its line. Bridge 7 is dashed',
                 'A dot with four lines in two pairs, and a dot with one line that goes out',
                 'The line ends at the dots M, G, U and L. Two pairs and one line at M, one pair and one line at each of the others',
                 'Three drawings of the same graph: one like the map, one with the dots in a row and a crossing, one with M in the middle',
                 'Three graphs: four friends, four exams, and a molecule of butane',
-                'Six steps from the painted map to the reason']),
+                'Three boxes: the degrees 5, 3, 3 and 3, four odd dots, but only one start and one end']),
     'vi': dict(
         upper='Bờ Trên', lower='Bờ Dưới', market='đảo Chợ', garden='đảo Vườn', start='bắt đầu', end='kết thúc', left='còn sót',
         through='đi qua hai lần: bốn đường', first='chấm đầu tiên: một đường', pair='một đôi', alone='không có đôi',
         degree='bậc', over='còn thừa', friends='bạn bè', exams='môn thi', butane='butan', c='C: cacbon', h='H: hiđro',
-        road=[('Bản đồ vẽ màu', 'mọi thứ nhìn thấy'), ('Một câu hỏi', 'câu trả lời có đổi?'), ('Đồ thị', 'chấm và đường nối'),
-              ('Từng đôi ở chấm', 'vào một, ra một'), ('Bậc lẻ', 'chỉ ở đầu hoặc cuối'), ('Bốn bậc lẻ', 'nên không có đường')],
+        road=[('5, 3, 3 và 3', 'bậc của bốn chấm'), ('4 chấm bậc lẻ', 'đòi làm đầu hoặc cuối'), ('1 đầu và 1 cuối', 'nên không có chuyến đi')],
         titles=['Bản đồ vẽ màu. Từ đảo Chợ có hai cầu sang Bờ Trên, hai cầu sang Bờ Dưới, một cầu sang đảo Vườn, và từ đảo Vườn có một cầu sang mỗi bờ',
-                'Các đảo co lại qua ba bước cho tới khi còn bốn chấm và bảy đường nối',
-                'Chuyến đi qua các cầu 1, 2, 6, 5, 3, 4 với thứ tự ghi trên đường nối. Cầu 7 vẽ nét đứt',
+                'Một bản thu nhỏ của bản đồ, rồi đất co thành bốn mảng, rồi còn bốn chấm và bảy đường nối',
+                'Chuyến đi qua các cầu 1, 2, 6, 5, 3, 4, tên cầu ghi trên đường nối. Cầu 7 vẽ nét đứt',
                 'Một chấm có bốn đường ghép thành hai đôi, và một chấm có một đường đi ra',
                 'Các đầu đường nối ở M, G, U và L. Ở M có hai đôi và một đường thừa, ở mỗi chấm kia có một đôi và một đường thừa',
                 'Ba bức vẽ của cùng một đồ thị: một bức giống bản đồ, một bức xếp chấm thành hàng ngang và có chỗ cắt nhau, một bức đặt M ở giữa',
                 'Ba đồ thị: bốn người bạn, bốn môn thi, và một phân tử butan',
-                'Sáu bước từ bản đồ vẽ màu đến lý do']),
+                'Ba ô: các bậc 5, 3, 3 và 3, bốn chấm bậc lẻ, mà chỉ có một đầu và một cuối']),
 }
 WATER, LAND, WOOD = '#cfe3ee', '#dfe8c8', '#a87b4f'
 
@@ -108,8 +106,21 @@ def place(x, y, w, h=None):
 
 def shrink(t, num):
     s = Sheet(700, 270)
-    for step, x in enumerate((44, 292, 540)):
-        at, big = place(x, 135, 114, 108), (1, .5, 0)[step]
+    # the small copy of the map: banks above and below, two islands, seven bridges
+    s.rect(12, 14, 200, 242, WATER)
+    s.rect(12, 14, 200, 50, LAND, GREY)
+    s.rect(12, 206, 200, 50, LAND, GREY)
+    spots = [(44, 64, 44, 110), (90, 64, 90, 110), (44, 160, 44, 206), (90, 160, 90, 206), (112, 135, 138, 135), (170, 64, 170, 110), (170, 160, 170, 206)]
+    assert len(spots) == len(BRIDGES)
+    for a, b, c, d in spots:
+        s.line(a, b, c, d, WOOD, 7)
+    s.rect(22, 106, 92, 58, LAND, GREY, r=24)
+    s.rect(136, 106, 68, 58, LAND, GREY, r=24)
+    for v, (x, y) in {'U': (112, 46), 'L': (112, 238), 'M': (68, 141), 'G': (170, 141)}.items():
+        s.text(x, y, v, bold=True)
+    s.arrow(222, 135, 250, 135, INK, 2.5)
+    for step, x in enumerate((302, 540), 1):
+        at, big = place(x, 135, 114, 108), (1, .6, 0)[step]
         lines = [(at[a], at[b]) for a, b in BRIDGES]
         for i, (p, q) in enumerate(lines):
             link(s, p, q, (0 if i > 3 else 13 * (1 - 2 * (i % 2))), width=3)
@@ -120,7 +131,7 @@ def shrink(t, num):
             else:
                 s.dot(cx, cy, BLUE, 15, v)
         if step < 2:
-            s.arrow(x + 176, 135, x + 206, 135, INK, 2.5)
+            s.arrow(x + 160, 135, x + 190, 135, INK, 2.5)
     return s
 
 
@@ -133,9 +144,9 @@ def walk(t, num):
         if used:
             s.dot(x, y, '#fff', 13)
             s.ring(x, y, 13, colour=INK, dash='')
-            s.text(x, y + 6, OLIVER_BY.index(i + 1) + 1, bold=True)
+            s.text(x, y + 6, i + 1, bold=True)
         else:
-            s.text(x + 14, y + 22, t['left'], at='start')
+            s.text(x + 14, y + 22, f'{i + 1}: {t["left"]}', at='start')
     for v, (x, y) in at.items():
         s.dot(x, y, BLUE, 16, v)
     s.text(302, 40, t['start'], at='end')
@@ -229,7 +240,7 @@ def others(t, num):
 
 
 def road(t, num):
-    s = Sheet(700, 215)
+    s = Sheet(700, 96)
     s.road(t['road'])
     return s
 
