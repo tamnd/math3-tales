@@ -56,6 +56,18 @@ def pieces(names, lines):
     return len(set(group.values()))
 
 
+def jugs(small=3, large=5):
+    """The number of steps from two empty jugs to each pair of amounts."""
+    far, queue = {(0, 0): 0}, [(0, 0)]
+    for a, b in queue:
+        there, back = min(a, large - b), min(b, small - a)
+        for p in ((small, b), (a, large), (0, b), (a, 0), (a - there, b + there), (a + back, b - back)):
+            if p not in far:
+                far[p] = far[a, b] + 1
+                queue.append(p)
+    return far
+
+
 FAR = knight()
 COUNT = [list(FAR.values()).count(d) for d in range(max(FAR.values()) + 1)]
 
@@ -98,3 +110,9 @@ if __name__ == '__main__':
     assert len(dark) == 14 and (0, 0, 0) in dark and (1, 1, 1) not in dark
     # puzzle 5: ten guests, five friends each
     assert 5 >= 10 / 2
+    # puzzle 8: four litres in the large jug
+    far = jugs()
+    assert min(d for (_, b), d in far.items() if b == 4) == 6
+    assert [far[p] for p in ((0, 0), (0, 5), (3, 2), (0, 2), (2, 0), (2, 5), (3, 4))] == [0, 1, 2, 3, 4, 5, 6]
+    # the row that is opened and gets three more tiles
+    assert sorted(pairs([1, 2, 3, 4, 2, 5])) == sorted([(1, 2), (2, 5), (2, 3), (3, 4), (2, 4)])

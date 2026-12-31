@@ -4,14 +4,14 @@ from sums import DRAWINGS, FAR
 
 VI = dict(Boat='Thuyền', Net='Lưới', Fish='Cá', Salt='Muối', Bell='Chuông', Shell='Ốc', Kite='Diều', Moss='Rêu', Goat='Dê', Mill='Cối', Lamp='Đèn')
 TEXT = {
-    'en': dict(name={x: x for x in VI}, drawing=dict(house='the house', letter='the letter', cellar='the house with a cellar', panes2='two panes', panes4='four panes'), knight='the knight',
+    'en': dict(name={x: x for x in VI}, drawing=dict(house='the house', letter='the letter', cellar='the house with a cellar', panes2='two window panes', panes4='four window panes'), knight='the knight',
                titles=['Six dominoes in a ring: 0-0, 0-1, 1-1, 1-2, 2-2, 2-0', 'Five drawings of lines between dots with letters: a house, a letter, a house with a cellar, two window panes, four window panes',
                        'A corner of a chessboard with 0 in the corner, 1 on two squares and a question mark on the next square of the diagonal', 'A chessboard with the number of jumps on each square, from 0 in one corner to 6 in the opposite corner',
-                       'The map of the eleven inner islands on dark water; only Lamp is bright']),
-    'vi': dict(name=VI, drawing=dict(house='ngôi nhà', letter='phong thư', cellar='ngôi nhà có hầm', panes2='hai ô', panes4='bốn ô'), knight='quân mã',
+                       'The map of the eleven inner islands on dark water; only Lamp is bright, and its neighbours Mill and Moss have a little light']),
+    'vi': dict(name=VI, drawing=dict(house='ngôi nhà', letter='phong thư', cellar='ngôi nhà có hầm', panes2='cửa sổ hai ô', panes4='cửa sổ bốn ô'), knight='quân mã',
                titles=['Sáu quân đô-mi-nô thành một vòng: 0-0, 0-1, 1-1, 1-2, 2-2, 2-0', 'Năm hình vẽ gồm các nét nối những chấm có chữ: ngôi nhà, phong thư, ngôi nhà có hầm, cửa sổ hai ô, cửa sổ bốn ô',
                        'Một góc bàn cờ có số 0 ở góc, số 1 ở hai ô và dấu hỏi ở ô kế tiếp trên đường chéo', 'Bàn cờ có số bước nhảy trên từng ô, từ 0 ở một góc đến 6 ở góc đối diện',
-                       'Bản đồ mười một đảo bên trong trên mặt nước tối; chỉ Đảo Đèn sáng']),
+                       'Bản đồ mười một đảo bên trong trên mặt nước tối; chỉ Đảo Đèn sáng, hai đảo bên cạnh là Cối và Rêu được một chút ánh sáng']),
 }
 SPOTS = {
     'house': dict(A=(0, 0), B=(1, 0), C=(1, 1), D=(0, 1), E=(.5, 1.6)),
@@ -115,7 +115,7 @@ def draw(lang, t, num):
         a, b = e.split()
         s.line(*PLACE[a], *PLACE[b], '#8a8f92', 3)
     for n, (x, y) in PLACE.items():
-        fill = '#ffe49a' if n == 'Lamp' else '#5a6b7a'
+        fill = {'Lamp': '#ffe49a', 'Mill': '#8c8872', 'Moss': '#8c8872'}.get(n, '#4a5a69')
         s.add(f'<ellipse cx="{x}" cy="{y}" rx="36" ry="17" fill="{fill}" stroke="{GREY if n != "Lamp" else INK}" stroke-width="1.5"/>')
         s.text(x, y + 5, t['name'][n], INK if n == 'Lamp' else '#ffffff', size=14, bold=n == 'Lamp')
     s.save('05', lang, t['titles'][4])
