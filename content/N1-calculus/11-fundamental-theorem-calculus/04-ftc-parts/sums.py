@@ -37,7 +37,12 @@ if __name__ == '__main__':
         assert first + top == 8 and corner == 2 * h and first < RIGHT < second
     print({k: [round(float(x), 3) for x in v] for k, v in TABLE.items()})
     assert abs(area(high, 0, 2) - 10 / 3) < 1e-5 and abs(area(lambda t: wide(t) * t, 0, 2) - 14 / 3) < 1e-5
-    # the trade
+    # the trade: v = -(1 - x)^5/5 has the slope (1 - x)^4, and -(1 - x)^6/30 has the slope (1 - x)^5/5
+    for x in (F(1, 5), F(2, 3)):
+        for n, low in ((5, 5), (6, 30)):
+            h = F(1, 10**7)
+            slope = (-(1 - x - h)**n + (1 - x + h)**n) / (2 * h * low)
+            assert abs(slope - (1 - x)**(n - 1) * n / low) < 1e-9
     parts = [F(1, 2), F(-4, 3), F(6, 4), F(-4, 5), F(1, 6)]
     assert sum(parts) == F(1, 30) and parts == [F((-1)**k * comb(4, k), k + 2) for k in range(5)]
     assert sum(F((-1)**k * comb(40, k), k + 2) for k in range(41)) == F(1, 1722) == F(1, 41 * 42)

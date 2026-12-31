@@ -15,7 +15,7 @@ TEXT = {
                        'The map with a horizontal piece at the height 2. Under it lies a grey square of 2 by 2, above are strips of 1 and 3',
                        'A map: a product of width and height forks into two integrals, they meet in one subtraction, and then come the trade and the jump'],
                old='old map', right='right', top='top', claimed='claimed twice', width='width (m)', height='height (m)', at='pasted at the right', on='pasted at the top', path='the corner on its way',
-               f='x(1 − x)⁴', g='(1 − x)⁵ / 5', land='area 1/30', missing='in no integral',
+               f=('x(1 − x)', '4', ''), g=('(1 − x)', '5', '/ 5'), land='area 1/30', missing='in neither integral', leap='the jump',
                road=[('A rectangle u · v grows', 'on two sides at once'), ('At the right', 'slope of u, times v'), ('At the top', 'u, times slope of v'), ('Both together', 'last minus first rectangle'),
                      ('The trade', 'give a hard one, take an easy one'), ('A jump of u or v', 'a piece is missing')]),
     'vi': dict(titles=['Hình vuông 3 nhân 3 mét: bản đồ cũ 1 nhân 1, một mảnh 2 nhân 1 bên phải, một mảnh 1 nhân 2 phía trên và một góc 2 nhân 2',
@@ -25,7 +25,7 @@ TEXT = {
                        'Bản đồ với một đoạn nằm ngang ở độ cao 2. Bên dưới là hình vuông xám 2 nhân 2, phía trên là các dải 1 và 3',
                        'Bản đồ: tích của bề rộng và chiều cao rẽ thành hai tích phân, gặp lại trong một phép trừ, rồi đến cuộc đổi việc và bước nhảy'],
                old='bản đồ cũ', right='bên phải', top='phía trên', claimed='cả hai cùng nhận', width='bề rộng (m)', height='chiều cao (m)', at='dán bên phải', on='dán phía trên', path='góc bản đồ di chuyển',
-               f='x(1 − x)⁴', g='(1 − x)⁵ / 5', land='diện tích 1/30', missing='không tích phân nào có',
+               f=('x(1 − x)', '4', ''), g=('(1 − x)', '5', '/ 5'), land='diện tích 1/30', missing='ngoài cả hai tích phân', leap='bước nhảy',
                road=[('Hình chữ nhật u · v lớn lên', 'ở hai phía cùng lúc'), ('Bên phải', 'độ dốc của u, nhân v'), ('Phía trên', 'u, nhân độ dốc của v'), ('Gộp cả hai', 'hình chữ nhật cuối trừ đầu'),
                      ('Đổi việc', 'đưa cái khó, nhận cái dễ'), ('u hoặc v nhảy bậc', 'thiếu mất một mảnh')]),
 }
@@ -113,7 +113,12 @@ def trade(t, num):
         g = Graph(s, x0, 246, 236, 860, (0, 1), (0, .2), ('x', ''), num, (0, .5, 1), (0, .1, .2))
         g.land(f, 0, 1, colour, .26)
         g.curve(f, 0, 1, colour)
-        s.text(x0 + 150, 70, name, bold=True, size=18)
+        base, power, rest = name
+        x = x0 + (182 if not rest else 166)
+        s.text(x, 70, base, at='end', bold=True, size=18)
+        s.text(x + 1, 61, power, at='start', bold=True, size=15)
+        if rest:
+            s.text(x + 14, 70, rest, at='start', bold=True, size=18)
         s.text(x0 + 150, 98, t['land'], size=16)
     return s
 
@@ -130,6 +135,8 @@ def blow(t, num):
     key(s, 500, 110, [(ORANGE, t['on']), (GREY, t['missing'])])
     s.line(500, 168, 524, 168, INK, 3.4)
     s.text(534, 173, t['path'], at='start', size=15)
+    s.line(500, 200, 526, 200, INK, 3.4, '9 6')
+    s.text(534, 205, t['leap'], at='start', size=15)
     return s
 
 
