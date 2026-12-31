@@ -45,7 +45,7 @@ If one draws the sequence, one gets a point above each number, and nothing betwe
 
 ## A row is not a heap
 
-In the foyer the builder had made something else, on the short piece of wall opposite: two rows of small signs. "Signs: coat and umbrella," the slip had said. So he had painted a coat for hook 1, an umbrella for hook 2, a coat for hook 3, and always in turn. In the lower row he had begun with the umbrella, because the brush was still blue.
+In the foyer the builder had made something else, on the short piece of wall opposite: two rows of small signs. "Signs: coat and umbrella," said the back of the slip. So he had painted a coat for hook 1, an umbrella for hook 2, a coat for hook 3, and always in turn. In the lower row he had begun with the umbrella, because the brush was still blue.
 
 Oliver checked them. In the upper row there were coats and umbrellas. In the lower row there were coats and umbrellas. So both rows were the same, he said, and he put a tick on his list.
 
@@ -149,10 +149,10 @@ The letter $\chi$ is the Greek "chi". The function $\chi_S$ is a list of answers
 
 ## History notes
 
-**A piece of music for 639 years.** In a church in Halberstadt in Germany an organ plays a piece by John Cage. Its title contains the wish "as slow as possible", and there they took this seriously: it is to last 639 years. It started on 5 September 2001 with a rest, so for a long time one heard only the bellows and the wind. The end is planned for the year 2640. On 5 August 2026 the sound changed for the seventeenth time. A piece of music is a list too. It says what sounds at each moment, and most of the values of this one will be heard by nobody who is alive now.
+**A piece of music for 639 years.** In a church in Halberstadt in Germany an organ plays a piece by John Cage. Its title contains the wish "as slow as possible", and there they took this seriously: it is to last 639 years. It started on 5 September 2001 with a rest, so for a long time one heard only the bellows and the wind. The end is planned for the year 2640. The seventeenth change of the sound was set for 5 August 2026. A piece of music is a list too. It says what sounds at each moment, and most of the values of this one will be heard by nobody who is alive now.
 
 *Source: John-Cage-Orgel-Stiftung Halberstadt, aslsp.org.*
 
-**A game of chess that need not end.** An old German rule said that a game of chess is a draw if the same series of moves comes three times in a row. Does each game end then? In 1929 Max Euwe, who later became world champion, showed that it does not. He found a sequence of the two signs 0 and 1 in which no block ever comes three times in a row. If one plays one harmless pair of knight moves for 0 and another pair for 1, the game goes on for ever and never breaks the rule. The set of values has only two elements. All the art is in the order.
+**A game of chess that need not end.** An old German rule said that a game of chess is a draw if the same series of moves comes three times in a row. Does each game end then? In 1929 Max Euwe, who later became world champion, showed that it does not. He found a sequence of the two signs 0 and 1 in which no block ever comes three times in a row. If one moves two knights out and back for 0, and the two other knights for 1, the game goes on for ever and never breaks the rule. The set of values has only two elements. All the art is in the order.
 
 *Source: J.-P. Allouche and J. Shallit, "The ubiquitous Prouhet-Thue-Morse sequence", section 3.2.*
