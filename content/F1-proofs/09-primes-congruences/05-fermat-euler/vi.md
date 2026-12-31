@@ -1,0 +1,189 @@
+---
+title: Bước chân quay về nhà
+form: 2
+quote: "Cứ gặp góc phố là tôi rẽ trái, thế mà tôi về đến nơi vừa kịp bữa sáng của chính mình."
+by: "Một người khách của vương quốc, trong tấm bưu thiếp gửi cho mình"
+---
+
+Có. Sáng thứ Sáu, khi chưa có bưu kiện nào, Oliver quay tay quay sáu vòng. Đến vòng thứ sáu, một cánh cửa nhỏ phía trên mặt số bật mở, một con chim gỗ thò ra, kêu "Cúc cu!" rồi thụt vào.
+
+Bà trưởng bưu điện liền bắc ấm nước lên bếp. Trong nhà này có một lệ còn cũ hơn cả chiếc tay quay: chim kêu thì pha trà. Mà cứ khi nào kim đến giờ số 1 là chim kêu.
+
+Từ nãy đến giờ kim đã đi những đâu? Tay quay nhân với 3, và chỉ có giờ là đáng kể. Vậy 1 thành 3. Tiếp theo là 9, trên đồng hồ này là 2, rồi 6, rồi 18 tức là 4, rồi 12 tức là 5, cuối cùng là 15, tức là 1.
+
+![Hình 1. Tay quay đặt ở số 3. Kim ghé qua mọi giờ từ 1 đến 6 và về nhà sau sáu vòng quay.](figs/01-vi.svg)
+
+Oliver bảo tất nhiên phải là sáu, vì đồng hồ có bảy giờ mà chẳng bao giờ kim rơi vào 0. Đó là một lời đoán, và đoán khá hay. Nhưng tay quay còn đặt được ở những số khác, đâu chỉ số 3. Cô bé Alice thử nốt.
+
+| Tay quay | Lúc đầu | 1 | 2 | 3 | 4 | 5 | 6 |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 1 | 1 | 1 | 1 | 1 | 1 | **1** |
+| 2 | 1 | 2 | 4 | 1 | 2 | 4 | **1** |
+| 3 | 1 | 3 | 2 | 6 | 4 | 5 | **1** |
+| 4 | 1 | 4 | 2 | 1 | 4 | 2 | **1** |
+| 5 | 1 | 5 | 4 | 6 | 2 | 3 | **1** |
+| 6 | 1 | 6 | 1 | 6 | 1 | 6 | **1** |
+
+Có hàng về sớm hơn, sau một, hai hay ba vòng quay, rồi đi lại đúng lối cũ. Nhưng sau sáu vòng thì hàng nào cũng đã ở nhà. Trong bảng chỉ thiếu số 0. Tay quay đặt ở 0 thì vừa quay một vòng, kim đã rơi vào 0 và ở đó mãi mãi.
+
+Trong sáu hàng ấy, chim kêu mười lăm lần. Bà trưởng bưu điện là người giữ lệ. Bà đang uống đến chén thứ mười lăm thì Alice, để cho bà nghỉ một lát, lắp vào đồng hồ một mặt số khác.
+
+## Con chim không ra
+
+Đó là mặt số mười giờ. Oliver chờ chim kêu sau chín vòng quay. Cậu đặt tay quay ở số 2.
+
+Kim đi từ 1 sang 2, sang 4, sang 8, sang 6 rồi về 2. Từ đó kim chỉ còn biết lặp lại những gì đã làm. Kim cứ đi vòng quanh bốn giờ ấy, mà trong bốn giờ ấy không có số 1. Oliver quay đến một trăm vòng. Người đánh xe vào xin chén trà và ra về tay trắng.
+
+::: {.verse}
+**Hôm nay không có trà**
+
+| Thay mặt số mười giờ,
+| Tay quay đặt số hai.
+| Hai, bốn, tám rồi sáu,
+| Lại hai, cứ thế hoài.
+|
+| Ấm nằm im trên bếp,
+| Chén xếp thành một hàng.
+| Chim đợi kim về một,
+| Kim chẳng chịu rẽ ngang.
+|
+| Bác đánh xe ghé cửa,
+| Chén khô, chẳng thấy chim.
+| Trà hôm nay không có,
+| Xin bác hỏi cây kim.
+:::
+
+![Hình 2. Mười giờ, tay quay đặt ở số 2. Kim rời số 1 rồi rơi vào một vòng không có số 1.](figs/02-vi.svg)
+
+Vậy quy tắc "số vòng quay kém số giờ 1 đơn vị" của Oliver không đúng cho mọi đồng hồ. Số bảy có gì mà số mười không có? Bảy là số nguyên tố. Đó là một dấu vết, chưa phải là lý do. Sáu hàng của một cái bảng chẳng nói gì về chiếc đồng hồ 61 giờ, và không ai muốn quay chiếc ấy sáu mươi vòng cho từng số một.
+
+## Sáu lá thư đổi chỗ
+
+Trên tường cạnh đồng hồ là các ngăn thư. Alice lấy các ngăn từ 1 đến 6, đặt vào mỗi ngăn một lá thư. Rồi cô ra một lệnh chung cho tất cả: lá thư ở ngăn 1 chuyển sang ngăn 3 nhân 1, lá thư ở ngăn 2 chuyển sang ngăn 3 nhân 2, cứ thế mà làm, tính theo đồng hồ bảy giờ.
+
+![Hình 3. Sáu lá thư, mỗi lá chuyển đến ngăn có số gấp ba số cũ. Sau đó mỗi ngăn lại có một lá.](figs/03-vi.svg)
+
+Sáu lá thư đến các ngăn 3, 6, 2, 5, 1 và 4. Không ngăn nào trống, không ngăn nào có hai lá. Đây không phải là chuyện may của riêng số 3. Có hai lý do.
+
+Thứ nhất, không lá nào rơi vào 0. Muốn rơi vào 0 thì 3 nhân với số của ngăn phải chia hết cho 7. Theo bổ đề Euclid (truyện 9.1), khi ấy 3 hoặc một số từ 1 đến 6 phải chia hết cho 7, mà cả hai đều không. Thứ hai, không có hai lá nào gặp nhau. Nếu 3 nhân ngăn này và 3 nhân ngăn kia đứng cùng một giờ thì ta giản ước được số 3, vì đồng hồ có số giờ nguyên tố cho phép làm thế (truyện 9.4). Vậy hai ngăn ấy vốn là một. Sáu lá thư, không lá nào ở 0, không hai lá nào chung chỗ: sáu ngăn lại đầy đủ như trước.
+
+Bây giờ ta nhân. Trước khi chuyển, tích số của các ngăn có thư là $1\cdot2\cdot3\cdot4\cdot5\cdot6=720$. Sau khi chuyển, vẫn là những ngăn ấy, chỉ có thư là khác. Vậy tích không đổi. Nhưng ta cũng có thể tính theo từng lá thư, và lá nào cũng mang theo một số 3:
+
+$$(3\cdot1)\cdot(3\cdot2)\cdot(3\cdot3)\cdot(3\cdot4)\cdot(3\cdot5)\cdot(3\cdot6)=3^6\cdot720.$$
+
+Trên đồng hồ, $3^6\cdot720$ và $720$ đứng cùng một giờ. Các thừa số của 720 đều là số từ 1 đến 6, nên 720 không chia hết cho 7, và ta giản ước được 720. Còn lại
+
+$$3^6\equiv1\pmod7.$$
+
+Quả nhiên $3^6=729=104\cdot7+1$. Sáu vòng quay với số 3 đưa kim từ 1 về 1, và ta biết điều đó mà chẳng cần quay.
+
+Ta đã dùng đến số 3 ở chỗ nào? Chỉ ở một chỗ: 3 không chia hết cho 7. Còn số bảy? Chỉ ở những chỗ giản ước và dùng bổ đề Euclid, mà ở đó số giờ phải là số nguyên tố. Vậy vẫn những lá thư ấy chứng minh được cho mọi đồng hồ có số giờ nguyên tố. Nếu số giờ là số nguyên tố $p$, và $a$ không chia hết cho $p$, thì sau $p-1$ vòng quay với số $a$, kim về nhà. Giáo sư Abel đến vì trà rồi ở lại vì mấy lá thư. Ông bảo đó là **định lý Fermat nhỏ**.
+
+Trên mặt số mười giờ, chứng minh ấy gãy ở một chỗ chỉ ra được. Khi tay quay đặt ở số 2, lá thư ở ngăn 1 và lá thư ở ngăn 6 cùng đến ngăn 2, còn lá thư ở ngăn 5 rơi vào 0. Các ngăn lẻ thì chẳng nhận được lá nào. Câu "vẫn là những ngăn ấy" ở đây là câu sai.
+
+![Hình 4. Vẫn lệnh ấy, với mười giờ và tay quay ở số 2. Ở các ngăn 2, 4, 6, 8 đều có hai lá gặp nhau, và một lá rơi vào 0.](figs/04-vi.svg)
+
+## Vòng quay gỡ lại một vòng quay
+
+Hãy nhìn bước cuối trước khi về nhà. Quay với số 3, kim đã đến 5, và thêm một vòng nữa thì về 1. Vậy $5\cdot3\equiv1$. Thế là số 5 thành người bạn lạ lùng của số 3. Ai quay một vòng với số 3 rồi một vòng với số 5 thì đã nhân với 15, mà trên đồng hồ này nhân với 15 cũng như nhân với 1. Số 3 làm gì, số 5 gỡ lại hết.
+
+Hai số như thế là **nghịch đảo** của nhau. Trên đồng hồ bảy giờ, trừ số 0, giờ nào cũng có nghịch đảo. Đó là giờ mà kim đứng ngay trước khi về nhà. Với các số thường ngày, muốn gỡ một phép nhân với 3 ta phải dùng đến phân số. Đồng hồ làm được việc ấy bằng một số nguyên.
+
+Với mặt số mười giờ thì phải nhìn kỹ hơn. Ở đó $3\cdot7=21$ đứng ở 1, $9\cdot9=81$ cũng thế, và $1\cdot1$ thì khỏi nói. Số 2 không có nghịch đảo, vì bội của 2 là số chẵn, chẳng bao giờ đứng ở 1. Số 5 cũng vậy, vì bội của 5 chỉ đứng ở 0 hoặc 5. Giờ nào không có ước chung với 10 ngoài số 1 thì có nghịch đảo, các giờ còn lại thì không.
+
+![Hình 5. Ai là nghịch đảo của ai. Với bảy giờ, trừ số 0, giờ nào cũng có nghịch đảo. Với mười giờ chỉ có 1, 3, 7 và 9.](figs/05-vi.svg)
+
+Bốn giờ ấy là đủ cho những lá thư. Ta chỉ đặt thư vào các ngăn 1, 3, 7, 9, và đặt tay quay ở một trong bốn số ấy. Các lá thư đổi chỗ cho nhau, không lá nào ra khỏi bốn ngăn, không lá nào gặp lá nào. Vậy cũng chứng minh ấy cho biết kim về nhà sau **bốn** vòng. Với số 3, kim đi 1, 3, 9, 7, 1. Chim kêu, và người đánh xe có trà. Nói chung, số vòng quay bằng số những giờ có nghịch đảo. Đó là **định lý Euler**. Khi số giờ là số nguyên tố thì chỉ có số 0 không có nghịch đảo, và ta gặp lại định lý Fermat.
+
+## Biết đường về để làm gì
+
+Trên đồng hồ bảy giờ, sau một trăm vòng quay với số 3 thì kim ở đâu? Cứ sáu vòng là kim về nhà một lần. Một trăm vòng là mười sáu lần như thế, thêm bốn vòng lẻ ra, và sau bốn vòng kim đứng ở 4. Vậy $3^{100}$ chia cho 7 dư 4, mà chưa ai nhìn thấy số ấy, một số có 48 chữ số.
+
+Ở đây có đến hai đồng hồ. Một chiếc chỉ giờ và có bảy giờ. Chiếc kia đếm vòng quay và chỉ có sáu chỗ.
+
+![Hình 6. Các vòng quay có đồng hồ riêng, với sáu chỗ. Một trăm vòng dừng đúng chỗ của bốn vòng.](figs/06-vi.svg)
+
+Thế con chim có mách được số nào là số nguyên tố không? Hãy làm một đồng hồ $n$ giờ, đặt tay quay ở số 2 và quay $n-1$ vòng. Nếu $n$ là số lẻ mà vòng cuối chim không kêu thì chắc chắn $n$ không phải là số nguyên tố, vì nếu phải thì định lý Fermat đã gọi chim ra. Với $n=9$, ta có $2^8=256=28\cdot9+4$. Chim không kêu, vậy 9 là hợp số, và ta biết điều đó mà chưa cần tìm ra ước nào.
+
+Nhưng nếu chim kêu thì phải cẩn thận. Với 341 giờ, $2^{10}=1024=3\cdot341+1$, nên kim về nhà sau 10 vòng, và do đó sau 340 vòng cũng ở nhà. Chim kêu. Vậy mà $341=11\cdot31$.
+
+| Số giờ | Số vòng quay với số 2 | Kim đứng ở | Con chim | Là số nguyên tố? |
+|---:|---:|---:|---|---|
+| 7 | 6 | 1 | kêu | phải |
+| 9 | 8 | 4 | im lặng | không, 3 · 3 |
+| 11 | 10 | 1 | kêu | phải |
+| 15 | 14 | 4 | im lặng | không, 3 · 5 |
+| 341 | 340 | 1 | kêu | không, 11 · 31 |
+
+Định lý nói số nguyên tố thì làm gì. Định lý không hề nói rằng các số khác chẳng bao giờ làm thế.
+
+## Con đường đã đi
+
+![Hình 7. Điều gì dựa vào điều gì. Những lá thư cần phép giản ước. Hai định lý dựa vào những lá thư, còn nghịch đảo nằm cách nhà một bước.](figs/07-vi.svg)
+
+::: {.verse}
+**Sáu lá thư**
+
+| Sáu thư đổi chỗ cho nhau,
+|     Ngăn đầy như trước, trước sau vẫn đầy.
+| Số 0 đứng đợi cả ngày,
+|     Chẳng thư nào ghé, trắng tay ngồi chờ.
+|
+| Ba nhân sáu bận, nào ngờ
+|     Tích kia còn đó, vẫn giờ cũ thôi.
+| Giản xong, số một đây rồi,
+|     Sáu vòng quay hết, kim ngồi nhà xưa.
+|
+| Số giờ nguyên tố, nhớ chưa?
+|     Kẻo hai thư gặp, ngăn thừa ngăn đông.
+:::
+
+Khi tay quay đã nằm lại trong ngăn kéo, một cậu bé mang tin từ lâu đài đến. Thứ Bảy này sẽ có một món đồ quý được chuyển tới bưu điện, và đêm hôm trước, nhà vua cho đội lính của mình đến canh. Bà trưởng bưu điện phải nấu súp và dọn giường. Có bao nhiêu lính thì cậu bé không biết. Cậu chỉ biết họ không chịu để ai đếm mình. Với những vị khách như thế thì dọn bàn ăn làm sao đây?
+
+## Bí mật toán học
+
+> **Định lý Fermat nhỏ.** Cho $p$ là số nguyên tố và $a$ là số nguyên với $p\nmid a$. Khi đó $a^{p-1}\equiv1\pmod p$. Với mọi số nguyên $a$, kể cả bội của $p$, ta có $a^p\equiv a\pmod p$.
+>
+> **Nghịch đảo.** Cho $n\ge2$. Số nguyên $a$ có nghịch đảo modulo $n$, tức là có $b$ để $a\cdot b\equiv1\pmod n$, khi và chỉ khi $\gcd(a,n)=1$. Khi đó mọi nghịch đảo của $a$ đều đồng dư với nhau modulo $n$.
+>
+> **Định lý Euler.** Gọi $\varphi(n)$ là số các số nguyên từ $1$ đến $n$ nguyên tố cùng nhau với $n$. Nếu $\gcd(a,n)=1$ thì $a^{\varphi(n)}\equiv1\pmod n$.
+
+Ký hiệu $\varphi(n)$ đọc là "phi của $n$". Chẳng hạn $\varphi(10)=4$ là đếm các số 1, 3, 7, 9, và với số nguyên tố thì $\varphi(p)=p-1$.
+
+**Vì sao có nghịch đảo.** Nếu $\gcd(a,n)=1$ thì có các số nguyên $x$ và $y$ để $xa+yn=1$ (đẳng thức Bézout, Chương 8). Theo modulo $n$, điều này nói rằng $xa\equiv1$, vậy $x$ là nghịch đảo. Thuật toán Euclid tìm ra $x$. Với $a=17$ và $n=60$ ta được $53$, và $17\cdot53=901=15\cdot60+1$. Ngược lại, giả sử $ab-1$ là bội của $n$. Khi đó mọi ước chung của $a$ và $n$ cũng là ước của $1$.
+
+**Những lá thư, trường hợp chung.** Gọi $r_1,r_2,\dots,r_k$ là $k=\varphi(n)$ giờ có nghịch đảo. Các số $a\cdot r_1,\dots,a\cdot r_k$ vẫn là những giờ ấy theo thứ tự khác, vì ta giản ước được $a$. Do đó
+
+$$a^k\cdot r_1r_2\cdots r_k\equiv r_1r_2\cdots r_k\pmod n,$$
+
+và tích $r_1r_2\cdots r_k$ cũng giản ước được.
+
+**Lũy thừa lớn.** Không cần quay một trăm vòng. Bình phương liên tiếp, ta được $3^2\equiv2$, $3^4\equiv4$, $3^8\equiv2$, $3^{16}\equiv4$, $3^{32}\equiv2$ và $3^{64}\equiv4$ modulo $7$. Mà $100=64+32+4$, nên $3^{100}\equiv4\cdot2\cdot4=32\equiv4$. Chỉ tám phép nhân thay cho 99 phép.
+
+**Một lời cảnh báo.** Mệnh đề đảo của định lý Fermat là sai. Ta có $2^{340}\equiv1\pmod{341}$, mà $341$ là hợp số.
+
+## Sổ tay của Alice
+
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Về nhà sau $p-1$ vòng | Con chim gọi pha trà | Tính lũy thừa lớn khi số giờ là số nguyên tố |
+| Vẫn những giờ ấy, thứ tự khác | Sáu lá thư đổi ngăn | Lý do của định lý |
+| Mười giờ, quay với số 2 thì không về | Ấm nước nằm im | Thấy chỗ nào trong chứng minh cần số nguyên tố |
+| Nghịch đảo | Số 3 làm gì, số 5 gỡ lại | Chia được trên đồng hồ |
+| Định lý Euler | Chỉ bốn lá thư, ở 1, 3, 7 và 9 | Cho những đồng hồ có số giờ là hợp số |
+
+## Thử nghĩ xem
+
+1. Tìm nghịch đảo của 4 trên đồng hồ chín giờ. Ở đó số 6 có nghịch đảo không?
+2. Chia $5^{100}$ cho 13 thì dư bao nhiêu?
+3. Trên đồng hồ mười hai giờ, các số 1, 5, 7, 11 có nghịch đảo. Vậy theo Euler, kim về nhà sau bốn vòng. Thật ra với 5, với 7, với 11 thì khi nào kim về nhà lần đầu?
+
+::: {.answers}
+**Lời giải.** 1. $4\cdot7=28=3\cdot9+1$, vậy nghịch đảo là 7. Số 6 không có nghịch đảo, vì cả 6 và 9 đều chia hết cho 3, nên bội của 6 không thể hơn bội của 9 đúng 1 đơn vị. 2. Sau 12 vòng thì kim về nhà. $100=8\cdot12+4$, nên chỉ cần $5^4$. $5^2=25$ đứng ở 12, kém 13 một bước, tức là ở $-1$. Vậy $5^4$ đứng ở $(-1)\cdot(-1)=1$. Số dư là 1. 3. Mới hai vòng đã về, vì $25$, $49$ và $121$ chia cho 12 đều dư 1. Định lý Euler cho biết một lúc mà kim chắc chắn ở nhà, chứ không nói đó là lần đầu.
+:::
+
+## Ghi chú lịch sử
+
+**Số 2, rồi số 3, rồi mọi số.** Định lý mang tên Fermat, nhưng chứng minh đầu tiên được in ra là của Leonhard Euler. Ông viết năm 1736, và bài in năm 1741. Ông không đi theo lối những lá thư. Trước hết ông chứng minh định lý cho các lũy thừa của 2, rồi cho các lũy thừa của 3, sau đó chỉ ra rằng định lý truyền từ mỗi số sang số kế tiếp. Như vậy ông leo lên bằng quy nạp, giống trong Chương 7. Những lá thư chẳng cần cầu thang nào, vì mọi giờ cùng đổi chỗ một lượt.
+
+*Nguồn: The Euler Archive, "Theorematum quorundam ad numeros primos spectantium demonstratio" (E54).*
