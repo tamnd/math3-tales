@@ -45,7 +45,8 @@ if __name__ == '__main__':
     assert all(isclose(slope(A, x), 2 * sin(x) * cos(x), abs_tol=1e-8) and isclose(slope(O, x), 2 * sin(x) * cos(x), abs_tol=1e-8) for x in (0, .4, 1.1, 1.5))
     assert all(isclose(A(x) - O(x), 1) for x in (0, .3, 1, 1.5))
     assert [f'{v:.3f}' for v in (A(0), A(DEEP), O(0), O(DEEP))] == ['0.000', '0.995', '-1.000', '-0.005']
-    assert isclose(log(1) - log(2), area(lambda x: 1 / x, -2, -1), rel_tol=1e-6) and round(-log(2), 3) == -.693
+    assert isclose(area(lambda x: 1 / x ** 2, -2, -1), .5, rel_tol=1e-6) and isclose(area(lambda x: 1 / x ** 2, 1, 2), .5, rel_tol=1e-6)
+    assert -1 / 1 - (-1 / -1) == -2                                      # what the tool says across the gap
     assert round(area(lambda x: exp(-x * x), 0, 1), 4) == .7468 and round(area(lambda x: exp(-x * x), 0, 2), 4) == .8821
     # think about it: 1/(1+4x^2) from 0 to 1/2, and tan
     assert isclose(area(lambda x: 1 / (1 + 4 * x * x), 0, .5), pi / 8, rel_tol=1e-6) and round(pi / 8, 3) == .393

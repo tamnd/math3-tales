@@ -13,7 +13,7 @@ The digger read the slip. Without looking he put his hand into the top drawer, t
 
 ## Two books and one test
 
-He was right, and Alice wanted to know why. The work is the area under the curve of $x^2$ from $0$ to $3$, the integral $\int_0^3x^2\,dx$. Cutting it into thin layers and adding them would take all day. But there is a short way, which was proved in Chapter 11. If one knows a function $F$ whose derivative is $f$ at each place from $a$ to $b$, then
+He was right, and Alice wanted to know why. The work is the area under the curve of $x^2$ from $0$ to $3$, the integral $\int_0^3x^2\,dx$. Cutting it into thin layers and adding them would take all day. But there is a short way, which was proved in Chapter 11. The derivative of a function says how fast it changes at each place, that is, how steep its curve is there. If one knows a function $F$ whose derivative is $f$ at each place from $a$ to $b$, then
 
 $$\int_a^bf(x)\,dx=F(b)-F(a).$$
 
@@ -36,11 +36,13 @@ So a tool is a pair: a function that it opens, and what comes out. This is what 
 | $\frac1{\sqrt{1-x^2}}$ | $\arcsin x$ | between $-1$ and $1$ |
 | $\ln x$ | $x\ln x-x$ | for $x>0$ |
 
-Who made these tools, and how can one trust them? The professor had the other book with him, the one with the rules for derivatives. One takes what the tool gives, finds its derivative, and looks if the first column comes out again. The last line looks the strangest. By the product rule the derivative of $x\ln x$ is $1\cdot\ln x+x\cdot\frac1x$, that is, $\ln x+1$. Take away the derivative of $x$, which is $1$, and $\ln x$ is left. The tool fits.
+Here $\ln x$ is the natural logarithm, which undoes $e^x$. In the same way $\arctan$ undoes the tangent and $\arcsin$ undoes the sine.
 
-Nothing more is needed. An antiderivative may come from a calculation, a guess or a dream, because the test does not ask where it comes from. And this is why the drawer is small. The book of derivatives has a rule for each product and for each function inside a function. Read backwards, it has no such rules, and one must see which line of the book could have made the function on the slip.
+Who made these tools, and how can one trust them? The professor had the other book with him, the one with the rules for derivatives. One takes what the tool gives, finds its derivative, and looks if the first column comes out again. The last line looks the strangest. By the product rule the derivative of $x\ln x$ is $1\cdot\ln x+x\cdot\frac1x$, that is, $\ln x+1$. Take away the derivative of $x$, which is $1$, and $\ln x$ is left, as it should be.
 
-![Figure 2. A tool has two directions. The way back, to the right, can be tested by the way to the left.](figs/02-en.svg)
+Nothing more is needed. An antiderivative may come from a calculation, a guess or a dream, because the test does not ask where it comes from. But to find one is harder than to test one. The book of derivatives has a rule for each product and for each function inside a function, and these rules always work. Some of them can also be read backwards, as we shall soon do, but then none of them works for every slip. One must see which line of the book could have made the function that stands there.
+
+![Figure 2. A tool has two directions. To the right one must search for the antiderivative. To the left one finds the derivative, and this is the test.](figs/02-en.svg)
 
 ::: {.verse}
 **The Song of the Top Drawer**
@@ -80,7 +82,7 @@ Now a tool from the chain rule fits. If $g(x)$ is a positive function, then the 
 
 $$\int_0^1\frac x{1+x^2}\,dx=\frac{\ln2-\ln1}2\approx0.347 .$$
 
-A power can have a partner too. In $x^2\sqrt{1+x^3}$ the inside $1+x^3$ has the derivative $3x^2$, and $x^2$ stands beside the root. By the second line of the drawer, $\sqrt u$ gives $\frac23u^{3/2}$. The missing $3$ is paid by a third, so $\frac29(1+x^3)^{3/2}$ is an antiderivative. From $0$ to $2$ this makes $\frac29(27-1)=\frac{52}9\approx5.78$.
+A power can have a partner too. In $x^2\sqrt{1+x^3}$ the inside $1+x^3$ has the derivative $3x^2$, and $x^2$ stands beside the root. A root is a power, $\sqrt u=u^{1/2}$, and by the second line of the drawer it gives $\frac23u^{3/2}$. Try $\frac23(1+x^3)^{3/2}$. Turned back, it gives $3x^2\sqrt{1+x^3}$, three times what we want. So we take a third of it, and $\frac13\cdot\frac23=\frac29$. The antiderivative is $\frac29(1+x^3)^{3/2}$. From $0$ to $2$ this makes $\frac29(27-1)=\frac{52}9\approx5.78$.
 
 | On the slip | The inside $g$ | Its derivative | The partner that is there | It gives |
 |---|---|---|---|---|
@@ -88,7 +90,7 @@ A power can have a partner too. In $x^2\sqrt{1+x^3}$ the inside $1+x^3$ has the 
 | $x^2\sqrt{1+x^3}$ | $1+x^3$ | $3x^2$ | $x^2$, one third of it | $\frac29(1+x^3)^{3/2}$ |
 | $\sqrt{1+x^3}$ | $1+x^3$ | $3x^2$ | none | nothing with this tool |
 
-A missing number does no harm, because a fixed factor may go in front of the integral. But in the last line an $x^2$ is missing. One cannot write it in and divide by it in front, for at each depth it is a different number. The tool does not grip.
+A missing number does no harm, because a fixed factor may go in front of the integral. But in the last line an $x^2$ is missing. One cannot write it in and divide by it in front, for at each depth it is a different number.
 
 ## Two bills for one well
 
@@ -105,13 +107,15 @@ Since $\sin^2x+\cos^2x=1$, Alice's function lies above Oliver's by exactly $1$, 
 
 ## Where the drawer ends
 
-Beside the last well there was a mound of earth. The professor counted the depth from the ground, so the top of the mound was at $-1$ and the bottom of the well at $1$, and the slip said $\frac1x$. For negative $x$ the tool is $\ln(-x)$, for its derivative is $\frac{-1}{-x}=\frac1x$. Both cases together are written $\ln|x|$, with the size of $x$. From $-2$ to $-1$ it works: $\ln1-\ln2\approx-0.69$, and the area counts as negative, because the curve lies below the axis.
+Under the fifth place lay a thin sheet of rock, and the professor had measured from there: $x$ was negative above the rock and positive below it. The nearer to the rock, the harder the ground, and the slip said $\frac1{x^2}$ hours for a metre. The tool is $-\frac1x$, for its derivative is $\frac1{x^2}$ on both sides. From $-2$ to $-1$ it gives $1-\frac12=\frac12$ hour, and from $1$ to $2$ it gives $-\frac12+1=\frac12$ hour.
 
-Oliver put in $-1$ and $1$ and got $\ln1-\ln1=0$, a well for nothing. But at $0$ the tool has no value, and the curve $\frac1x$ has none either. Near $0$ it goes down without end on one side and up without end on the other. The rule asks for $F'=f$ at each place from $a$ to $b$, and here the ground itself has a gap. The tool may be used on each side, and never across.
+The well was to go from $-1$ to $1$. Oliver put in the two numbers and got $-1-1=-2$, so that the digger would have to give back two hours. Each metre costs time, and the sum cannot be negative. But at $0$ the tool has no value, and $\frac1{x^2}$ has none either: near the rock the curve rises without end. The rule asks for $F'=f$ at each place from $a$ to $b$, and at $0$ it fails. The tool may be used on each side, and never across.
+
+It is the same with $\frac1x$. For negative $x$ its tool is $\ln(-x)$, for the derivative of this is $\frac{-1}{-x}=\frac1x$. Both sides together are written $\ln|x|$, where the **absolute value** $|x|$ is the number without its sign: $|-3|=3$ and $|3|=3$.
 
 ![Figure 5. On the left side and on the right side the tool works. No bill may cross the gap at 0.](figs/05-en.svg)
 
-Then came a slip with $e^{-x^2}$. The hand went into the drawer, felt about for some time and came back empty. The area is there: the curve has no jump, and from $0$ to $1$ thin layers give about $0.747$. The area from $0$ up to $x$ is even an antiderivative, as Chapter 11 has shown. But there is no formula for it that is put together from the functions that we know here: powers, roots, $e^x$, $\ln x$, sine, cosine and the ones that undo them. It is so with $\frac{\sin x}x$ and $\frac1{\ln x}$ too. This was proved in the nineteenth century, and we take it on trust. It is not a matter of looking longer.
+Then came a slip with $e^{-x^2}$. The hand went into the drawer, felt about for some time and came back empty. The area is there: the curve has no jump, and from $0$ to $1$ thin layers give about $0.747$. The area from $0$ up to $x$ is even an antiderivative, as Chapter 11 has shown. But there is no formula for it that is put together from the functions that we know here: powers, roots, $e^x$, $\ln x$, sine, cosine and the ones that undo them. It is so with $\frac{\sin x}x$ and $\frac1{\ln x}$ too. This was proved in the nineteenth century, and we take it on trust. Whoever looks longer will not find one.
 
 ## The road so far
 
@@ -145,7 +149,7 @@ On the last slip of the day stood $\frac{5x+1}{(x-1)(x+2)}$, from $2$ to $4$ met
 >
 > **On trust (Liouville).** $e^{-x^2}$, $\frac{\sin x}x$ and $\frac1{\ln x}$ have antiderivatives, but none that is a formula in the elementary functions.
 
-The dash in $F'$ means the derivative, and $\ln|g|$ is the logarithm of the size of $g$, without its sign. Each rule is a line of the derivative book read from right to left, and all three come from the chain rule. "On an interval" is the condition that Oliver forgot at the mound.
+The dash in $F'$ means the derivative, and $|g|$ is the absolute value of $g$. Each rule is a line of the derivative book read from right to left, and all three come from the chain rule. "On an interval" is the condition that Oliver forgot at the rock.
 
 ## Alice's notebook
 

@@ -13,7 +13,7 @@ Bác đào giếng đọc tờ phiếu. Bác thò tay vào ngăn trên cùng, m�
 
 ## Hai cuốn sách, một phép thử
 
-Bác nói đúng, và Alice muốn biết vì sao. Số giờ công là diện tích dưới đường cong $x^2$ từ $0$ đến $3$, tức tích phân $\int_0^3x^2\,dx$. Cắt thành từng lớp mỏng rồi cộng lại thì mất cả ngày. Nhưng có một lối tắt, đã chứng minh ở Chương 11. Nếu ta biết một hàm $F$ có đạo hàm bằng $f$ tại mọi điểm từ $a$ đến $b$ thì
+Bác nói đúng, và Alice muốn biết vì sao. Số giờ công là diện tích dưới đường cong $x^2$ từ $0$ đến $3$, tức tích phân $\int_0^3x^2\,dx$. Cắt thành từng lớp mỏng rồi cộng lại thì mất cả ngày. Nhưng có một lối tắt, đã chứng minh ở Chương 11. Đạo hàm của một hàm cho biết hàm ấy thay đổi nhanh chậm ra sao tại mỗi điểm, tức là đồ thị dốc bao nhiêu ở đó. Nếu ta biết một hàm $F$ có đạo hàm bằng $f$ tại mọi điểm từ $a$ đến $b$ thì
 
 $$\int_a^bf(x)\,dx=F(b)-F(a).$$
 
@@ -36,11 +36,13 @@ Vậy mỗi dụng cụ là một cặp: hàm mà dụng cụ mở được, và
 | $\frac1{\sqrt{1-x^2}}$ | $\arcsin x$ | giữa $-1$ và $1$ |
 | $\ln x$ | $x\ln x-x$ | với $x>0$ |
 
-Ai làm ra những món này, và lấy gì mà tin? Giáo sư có mang theo cuốn sách kia, cuốn ghi các quy tắc đạo hàm. Ta lấy hàm ở cột giữa, tính đạo hàm, rồi xem có ra lại cột đầu không. Dòng cuối trông lạ nhất. Theo quy tắc đạo hàm của tích, $x\ln x$ có đạo hàm $1\cdot\ln x+x\cdot\frac1x$, tức là $\ln x+1$. Bớt đi đạo hàm của $x$, bằng $1$, thì còn lại $\ln x$. Khớp.
+Ở đây $\ln x$ là logarit tự nhiên, hàm ngược của $e^x$. Tương tự, $\arctan$ là hàm ngược của tang, còn $\arcsin$ là hàm ngược của sin.
 
-Chỉ cần có thế. Nguyên hàm có thể do tính toán, do đoán mò, hay do nằm mơ mà ra, phép thử không hỏi đến gốc gác. Cũng vì vậy mà ngăn kéo nhỏ. Sách đạo hàm có quy tắc cho mọi tích, cho mọi hàm nằm trong một hàm khác. Đọc ngược từ phải sang trái thì không còn quy tắc nào như thế, và ta phải tự nhìn ra dòng nào trong sách đã sinh ra hàm trên phiếu.
+Ai làm ra những món này, và lấy gì mà tin? Giáo sư có mang theo cuốn sách kia, cuốn ghi các quy tắc đạo hàm. Ta lấy hàm ở cột giữa, tính đạo hàm, rồi xem có ra lại cột đầu không. Dòng cuối trông lạ nhất. Theo quy tắc đạo hàm của tích, $x\ln x$ có đạo hàm $1\cdot\ln x+x\cdot\frac1x$, tức là $\ln x+1$. Bớt đi đạo hàm của $x$, bằng $1$, thì còn lại $\ln x$, đúng như phải có.
 
-![Hình 2. Dụng cụ nào cũng có hai chiều. Chiều đi sang phải tìm khó, nhưng thử lại thì dễ, vì chiều về bên trái đã có quy tắc.](figs/02-vi.svg)
+Chỉ cần có thế. Nguyên hàm có thể do tính toán, do đoán mò, hay do nằm mơ mà ra, phép thử không hỏi đến gốc gác. Nhưng tìm thì khó hơn thử. Sách đạo hàm có quy tắc cho mọi tích, cho mọi hàm nằm trong một hàm khác, và các quy tắc ấy lúc nào cũng dùng được. Vài quy tắc có thể đọc ngược, lát nữa ta sẽ làm, nhưng khi đọc ngược thì không quy tắc nào dùng được cho mọi tờ phiếu. Ta phải tự nhìn ra dòng nào trong sách đã sinh ra hàm trên phiếu.
+
+![Hình 2. Dụng cụ nào cũng có hai chiều. Sang phải là đi tìm nguyên hàm. Sang trái là tính đạo hàm, và đó là phép thử.](figs/02-vi.svg)
 
 ::: {.verse}
 **Bài hát của ngăn trên cùng**
@@ -48,11 +50,11 @@ Chỉ cần có thế. Nguyên hàm có thể do tính toán, do đoán mò, hay
 | Chẳng cần hỏi bạn từ đâu,
 | Ai đưa bạn đến, trước sau thế nào.
 | Tôi xoay ngược lại xem sao,
-| Đúng hàm trên phiếu, chỗ nào cũng y,
-| Thì xin ở lại, đừng đi,
-| Nằm chung với bạn, còn gì vui hơn.
-| Xoay ra chẳng khớp tờ đơn,
-| Mời ra khỏi cửa, chớ hờn trách tôi.
+| Nếu ra đúng phiếu, xin chào bạn ngay.
+| Mời nằm một góc ngăn này,
+| Cùng bao bạn cũ từ nay chung nhà.
+| Ví bằng thử mãi chẳng ra,
+| Thì xin tạm biệt, đường xa bạn về.
 :::
 
 ## Bữa trưa lúc hai rưỡi
@@ -79,7 +81,7 @@ Thế là dùng được một món rút ra từ quy tắc hàm hợp. Nếu $g(
 
 $$\int_0^1\frac x{1+x^2}\,dx=\frac{\ln2-\ln1}2\approx0{,}347 .$$
 
-Lũy thừa cũng có thể có bạn đi kèm. Trong $x^2\sqrt{1+x^3}$, phần bên trong $1+x^3$ có đạo hàm $3x^2$, mà $x^2$ đang đứng ngay cạnh căn. Theo dòng thứ hai của bảng, $\sqrt u$ cho ra $\frac23u^{3/2}$. Còn thiếu số $3$ thì ta bù bằng một phần ba, nên $\frac29(1+x^3)^{3/2}$ là một nguyên hàm. Từ $0$ đến $2$ ta được $\frac29(27-1)=\frac{52}9\approx5{,}78$.
+Lũy thừa cũng có thể có bạn đi kèm. Trong $x^2\sqrt{1+x^3}$, phần bên trong $1+x^3$ có đạo hàm $3x^2$, mà $x^2$ đang đứng ngay cạnh căn. Căn cũng là lũy thừa, $\sqrt u=u^{1/2}$, và theo dòng thứ hai của bảng thì cho ra $\frac23u^{3/2}$. Ta thử $\frac23(1+x^3)^{3/2}$. Xoay ngược lại, ta được $3x^2\sqrt{1+x^3}$, gấp ba hàm trên phiếu. Vậy chỉ lấy một phần ba, mà $\frac13\cdot\frac23=\frac29$. Nguyên hàm là $\frac29(1+x^3)^{3/2}$. Từ $0$ đến $2$ ta được $\frac29(27-1)=\frac{52}9\approx5{,}78$.
 
 | Trên phiếu | Bên trong $g$ | Đạo hàm của $g$ | Bạn đi kèm | Cho ra |
 |---|---|---|---|---|
@@ -87,7 +89,7 @@ Lũy thừa cũng có thể có bạn đi kèm. Trong $x^2\sqrt{1+x^3}$, phần 
 | $x^2\sqrt{1+x^3}$ | $1+x^3$ | $3x^2$ | có $x^2$, được một phần ba | $\frac29(1+x^3)^{3/2}$ |
 | $\sqrt{1+x^3}$ | $1+x^3$ | $3x^2$ | không có | món này không mở được |
 
-Thiếu một con số thì không sao, vì hệ số cố định được phép đưa ra trước dấu tích phân. Nhưng dòng cuối thiếu hẳn $x^2$. Không thể tự viết thêm $x^2$ vào rồi chia trả ở bên ngoài, bởi mỗi độ sâu $x^2$ là một số khác. Dụng cụ trượt đi, không bám được.
+Thiếu một con số thì không sao, vì hệ số cố định được phép đưa ra trước dấu tích phân. Nhưng dòng cuối thiếu hẳn $x^2$. Không thể tự nhân thêm $x^2$ rồi chia lại ở ngoài dấu tích phân, vì ở mỗi độ sâu, $x^2$ lại là một số khác.
 
 ## Một giếng, hai hóa đơn
 
@@ -104,13 +106,15 @@ Vì $\sin^2x+\cos^2x=1$ nên ở độ sâu nào hàm của Alice cũng cao hơn
 
 ## Chỗ ngăn kéo chịu thua
 
-Cạnh giếng cuối cùng có một ụ đất. Giáo sư đo độ sâu tính từ mặt đất, nên đỉnh ụ ở $-1$, đáy giếng ở $1$, và tờ phiếu ghi $\frac1x$. Với $x$ âm thì dụng cụ là $\ln(-x)$, vì đạo hàm của nó là $\frac{-1}{-x}=\frac1x$. Gộp hai trường hợp, người ta viết $\ln|x|$, tức là lấy độ lớn của $x$. Từ $-2$ đến $-1$ thì dùng tốt: $\ln1-\ln2\approx-0{,}69$, diện tích mang dấu âm vì đường cong nằm dưới trục.
+Dưới chỗ đào thứ năm có một vỉa đá mỏng, và giáo sư lấy vỉa đá làm mốc: phía trên vỉa thì $x$ âm, phía dưới thì $x$ dương. Càng gần vỉa đá đất càng cứng, và tờ phiếu ghi $\frac1{x^2}$ giờ cho một mét. Dụng cụ là $-\frac1x$, vì ở cả hai bên đạo hàm của nó đều là $\frac1{x^2}$. Từ $-2$ đến $-1$, ta được $1-\frac12=\frac12$ giờ, và từ $1$ đến $2$, ta được $-\frac12+1=\frac12$ giờ.
 
-Oliver đặt $-1$ và $1$ vào, được $\ln1-\ln1=0$, một cái giếng không mất tiền. Nhưng tại $0$ dụng cụ không có giá trị, và đường cong $\frac1x$ cũng vậy. Gần $0$, một bên đường cong tụt xuống không có điểm dừng, bên kia vọt lên không có điểm dừng. Quy tắc đòi $F'=f$ tại mọi điểm từ $a$ đến $b$, mà ở đây ngay nền đất đã đứt. Dụng cụ dùng được cho từng bên, còn vắt ngang qua thì không.
+Giếng phải đào từ $-1$ đến $1$. Oliver đặt hai số ấy vào, được $-1-1=-2$, vậy là bác đào giếng còn phải trả lại hai giờ. Mét nào cũng tốn công, tổng không thể âm được. Nhưng tại $0$ dụng cụ không có giá trị, và $\frac1{x^2}$ cũng vậy: gần vỉa đá, đường cong vọt lên không có điểm dừng. Quy tắc đòi $F'=f$ tại mọi điểm từ $a$ đến $b$, mà tại $0$ thì điều ấy không đúng. Dụng cụ dùng được cho từng bên, còn vắt ngang qua thì không.
 
-![Hình 5. Bên trái và bên phải đều có dụng cụ. Không hóa đơn nào được bắc qua chỗ đứt ở số 0.](figs/05-vi.svg)
+Với $\frac1x$ cũng thế. Khi $x$ âm, dụng cụ là $\ln(-x)$, vì đạo hàm của hàm này là $\frac{-1}{-x}=\frac1x$. Gộp cả hai bên, người ta viết $\ln|x|$, trong đó **giá trị tuyệt đối** $|x|$ là số $x$ bỏ dấu đi: $|-3|=3$ và $|3|=3$.
 
-Rồi đến tờ phiếu ghi $e^{-x^2}$. Bàn tay thò vào ngăn, sờ soạng một hồi lâu, rồi trở ra tay không. Diện tích thì có thật: đường cong không đứt chỗ nào, và cắt lớp mỏng từ $0$ đến $1$ thì được khoảng $0{,}747$. Diện tích từ $0$ đến $x$ còn là một nguyên hàm hẳn hoi, như Chương 11 đã chỉ ra. Nhưng không có công thức nào cho nguyên hàm ấy, nếu chỉ được ghép từ những hàm ta quen: lũy thừa, căn, $e^x$, $\ln x$, sin, cosin và các hàm ngược của chúng. Với $\frac{\sin x}x$ và $\frac1{\ln x}$ cũng thế. Điều này đã được chứng minh từ thế kỷ mười chín, ở đây ta xin tin. Tìm lâu hơn cũng không ra.
+![Hình 5. Bên trái và bên phải đều có dụng cụ. Không được tính một hóa đơn vắt qua chỗ đứt ở số 0.](figs/05-vi.svg)
+
+Rồi đến tờ phiếu ghi $e^{-x^2}$. Bàn tay thò vào ngăn, sờ soạng một hồi lâu, rồi trở ra tay không. Diện tích thì có thật: đường cong không đứt chỗ nào, và cắt lớp mỏng từ $0$ đến $1$ thì được khoảng $0{,}747$. Diện tích từ $0$ đến $x$ còn là một nguyên hàm hẳn hoi, như Chương 11 đã chỉ ra. Nhưng không có công thức nào cho nguyên hàm ấy, nếu chỉ được ghép từ những hàm ta quen: lũy thừa, căn, $e^x$, $\ln x$, sin, cosin và các hàm ngược của chúng. Với $\frac{\sin x}x$ và $\frac1{\ln x}$ cũng thế. Điều này đã được chứng minh từ thế kỷ mười chín, ở đây ta tạm công nhận. Ai tìm lâu hơn cũng không ra.
 
 ## Con đường đã đi
 
@@ -119,8 +123,8 @@ Rồi đến tờ phiếu ghi $e^{-x^2}$. Bàn tay thò vào ngăn, sờ soạng
 ::: {.verse}
 **Mặt trong nắp hộp**
 
-| Bên trong đường thẳng, nhớ ngay
-| Đem chia hệ số, kẻo ngày dài đôi.
+| Bên trong đường thẳng, ai ơi,
+| Đem chia hệ số, kẻo thời gấp đôi.
 | Đạo hàm đứng sẵn kia rồi,
 | Dùng ngay công thức, khỏi ngồi nghĩ lâu.
 | Hai hàm chênh một, chớ rầu,
@@ -141,9 +145,9 @@ Tờ phiếu cuối ngày ghi $\frac{5x+1}{(x-1)(x+2)}$, từ $2$ đến $4$ mé
 > - Logarit: $\frac{g'}g$ có nguyên hàm $\ln|g|$, nếu $g$ không bằng $0$ ở đâu cả.
 > - Lũy thừa: $g^r\,g'$ có nguyên hàm $\frac{g^{r+1}}{r+1}$, nếu $r\ne-1$ và $g>0$. Với $r=1,2,3,\ldots$ thì $g$ mang dấu gì cũng được.
 >
-> **Xin tin (Liouville).** $e^{-x^2}$, $\frac{\sin x}x$ và $\frac1{\ln x}$ đều có nguyên hàm, nhưng không nguyên hàm nào viết được thành công thức theo các hàm sơ cấp.
+> **Tạm công nhận (Liouville).** $e^{-x^2}$, $\frac{\sin x}x$ và $\frac1{\ln x}$ đều có nguyên hàm, nhưng không nguyên hàm nào viết được thành công thức theo các hàm sơ cấp.
 
-Dấu phẩy trong $F'$ chỉ đạo hàm, còn $\ln|g|$ là logarit tự nhiên của độ lớn của $g$, bỏ dấu đi. Mỗi quy tắc là một dòng của sách đạo hàm đọc từ phải sang trái, và cả ba đều từ quy tắc đạo hàm của hàm hợp mà ra. Cụm từ "trên một khoảng" chính là điều kiện mà Oliver bỏ quên ở ụ đất.
+Dấu phẩy trong $F'$ chỉ đạo hàm, còn $|g|$ là giá trị tuyệt đối của $g$. Mỗi quy tắc là một dòng của sách đạo hàm đọc từ phải sang trái, và cả ba đều từ quy tắc đạo hàm của hàm hợp mà ra. Cụm từ "trên một khoảng" chính là điều kiện mà Oliver bỏ quên ở vỉa đá.
 
 ## Sổ tay của Alice
 

@@ -8,7 +8,7 @@ TEXT = {
     'en': dict(depth='depth x, metres', rate='hours for a metre', work='9 hours', tool='the tool:', opens='it opens', gives='it gives', at='3³/3 − 0³/3 = 9',
                back='find the derivative: this always works', forth='find an antiderivative: search in the drawer', has='on the slip', out='what comes out',
                wide='from 0 to 2', narrow='from 0 to 1', area1='area 6.39', area2='area 3.19',
-               alice='Alice: sin²x', oliver='Oliver: −cos²x', both_='both rise by 0.995', one='1', bottom='bottom, 1.5 m', left='ln(−x) works', right='ln x works', gap='gap at 0',
+               alice='Alice: sin²x', oliver='Oliver: −cos²x', both_='both rise by 0.995', one='1', bottom='bottom, 1.5 m', half='½ hour', gap='rock at 0', way='the curve has no top',
                road=[('Is it in the table?', 'x², 1/x, sin x, ...'), ('Yes', 'take F(b) − F(a)'), ('Straight inside?', 'e^(2x), cos(3x + 1)'), ('Yes', 'divide by the factor'),
                      ('A partner beside it?', 'x above 1 + x²'), ('Yes', 'logarithm or power'), ('None of these', 'another drawer,'), ('or', '')],
                other='another drawer, or no formula at all', no='no',
@@ -16,12 +16,12 @@ TEXT = {
                        'Two boxes, x ln x − x and ln x. One arrow finds the derivative, the other goes back',
                        'The area under e^x from 0 to 2 beside the area under e^(2x) from 0 to 1, with equal heights and half the width',
                        'Two parallel curves, one above the other by 1, from 0 to 1.5',
-                       'The curve 1/x falls without end to the left of 0 and rises without end to the right of 0',
+                       'The curve 1/x² rises without end on both sides of 0. The areas from −2 to −1 and from 1 to 2 are one half each',
                        'Three questions one under the other. Each yes leads to its own tool, and the last no leads to another drawer']),
     'vi': dict(depth='độ sâu x, mét', rate='số giờ cho một mét', work='9 giờ', tool='dụng cụ:', opens='mở được', gives='cho ra', at='3³/3 − 0³/3 = 9',
                back='tính đạo hàm: lúc nào cũng làm được', forth='tìm nguyên hàm: phải lục ngăn kéo', has='trên phiếu', out='kết quả',
                wide='từ 0 đến 2', narrow='từ 0 đến 1', area1='diện tích 6,39', area2='diện tích 3,19',
-               alice='Alice: sin²x', oliver='Oliver: −cos²x', both_='cả hai cùng tăng 0,995', one='1', bottom='đáy giếng, 1,5 m', left='dùng ln(−x)', right='dùng ln x', gap='đứt ở 0',
+               alice='Alice: sin²x', oliver='Oliver: −cos²x', both_='cả hai cùng tăng 0,995', one='1', bottom='đáy giếng, 1,5 m', half='½ giờ', gap='vỉa đá ở 0', way='lên mãi không có đỉnh',
                road=[('Có trong bảng không?', 'x², 1/x, sin x, ...'), ('Có', 'lấy F(b) − F(a)'), ('Bên trong là đường thẳng?', 'e^(2x), cos(3x + 1)'), ('Có', 'chia cho hệ số'),
                      ('Có bạn đi kèm không?', 'x ở trên 1 + x²'), ('Có', 'logarit hoặc lũy thừa'), ('Đều không', 'sang ngăn khác,'), ('hay', '')],
                other='sang ngăn khác, hoặc không có công thức nào', no='không',
@@ -29,7 +29,7 @@ TEXT = {
                        'Hai ô x ln x − x và ln x. Một mũi tên tính đạo hàm, mũi tên kia đi ngược lại',
                        'Diện tích dưới e^x từ 0 đến 2 đặt cạnh diện tích dưới e^(2x) từ 0 đến 1, cao bằng nhau mà bề ngang chỉ một nửa',
                        'Hai đường cong song song, đường này cao hơn đường kia đúng 1, từ 0 đến 1,5',
-                       'Đường cong 1/x tụt xuống mãi ở bên trái số 0 và lên cao mãi ở bên phải số 0',
+                       'Đường cong 1/x² lên cao mãi ở cả hai bên số 0. Diện tích từ −2 đến −1 và từ 1 đến 2 đều bằng một nửa',
                        'Ba câu hỏi xếp từ trên xuống. Mỗi câu trả lời có dẫn đến một dụng cụ, câu không cuối cùng dẫn sang ngăn khác']),
 }
 
@@ -123,22 +123,22 @@ def bills(t, num):
 
 def gap(t, num):
     s = Sheet(700, 330)
-    x0, y0, u, v = 350, 165, 140, 26
+    x0, y0, u, v = 350, 280, 140, 62
     for x in (-2, -1, 1, 2):
-        s.text(x0 + x * u, y0 + (21 if x > 0 else -10), num(x), size=14)
+        s.text(x0 + x * u, y0 + 21, num(x), size=14)
         s.line(x0 + x * u, y0 - 3, x0 + x * u, y0 + 3, INK, 1.5)
     s.arrow(x0 - 2.2 * u, y0, x0 + 2.25 * u, y0, INK, 1.5, head=8)
     s.text(x0 + 2.25 * u + 10, y0 - 10, 'x', size=15)
-    s.rect(x0 - 5, 20, 10, 290, ORANGE, opacity=.35)
-    xs = [.19 * 1.045 ** i for i in range(54)]
-    for sign, c in ((1, BLUE), (-1, BLUE)):
-        s.curve([(x0 + sign * x * u, y0 - sign * v / x) for x in [*(x for x in xs if x < 2), 2]], c, 3)
-        strip = [(x0 + sign * x * u, y0 - sign * v / x) for x in [1 + i / 20 for i in range(21)]]
-        s.poly([(strip[0][0], y0), *strip, (strip[-1][0], y0)], c, opacity=.18)
-    s.text(x0 + 66, 60, t['right'], at='start', size=16, bold=True)
-    s.text(x0 - 66, 285, t['left'], at='end', size=16, bold=True)
-    s.text(x0 - 16, 40, t['gap'], at='end', size=16, bold=True)
-    s.text(x0 + 1.2 * u, y0 - 40, '1/x', at='start', size=16)
+    s.rect(x0 - 5, 20, 10, y0 - 20, ORANGE, opacity=.35)
+    for sign in (1, -1):
+        s.curve([(x0 + sign * x * u, y0 - v / x ** 2) for x in (.5 + i / 40 for i in range(61))], BLUE, 3)
+        strip = [(x0 + sign * x * u, y0 - v / x ** 2) for x in [1 + i / 20 for i in range(21)]]
+        s.poly([(strip[0][0], y0), *strip, (strip[-1][0], y0)], BLUE, opacity=.2)
+        s.text(x0 + sign * 1.45 * u, y0 - 48, t['half'], size=16, bold=True)
+    s.text(x0, y0 + 21, '0', size=14)
+    s.text(x0 + 88, 42, t['way'], at='start', size=15)
+    s.text(x0 - 88, 42, t['gap'], at='end', size=16, bold=True)
+    s.text(x0 + .82 * u, y0 - 105, '1/x²', at='start', size=17, bold=True)
     return s
 
 

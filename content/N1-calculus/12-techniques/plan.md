@@ -10,7 +10,7 @@ N1, Chapter 12, sections 12.1 to 12.7 and the workshop. This page is for writers
 | 12.1 | A straight inside: divide by its factor | The tool for e^x also opens e^(2x) | The dinner that Oliver ordered too late |
 | 12.1 | A partner: g'/g gives the logarithm, g^r g' gives a power. A number may be repaired, a letter may not | Each factor can be put in | The slip with x over 1 + x² |
 | 12.1 | Two antiderivatives on one interval differ by a constant | Two answers, so one is wrong | Two bills for one well |
-| 12.1 | ln of the size on each side of 0, never across | The table works everywhere | The mound that costs nothing |
+| 12.1 | A tool works on each side of a gap, never across | The table works everywhere | The well at the rock that gives two hours back |
 | 12.1 | Some functions have an integral and no formula (Liouville, on trust) | Somebody was not clever enough | The hand that comes back empty |
 | 12.2 Partial fractions | A proper fraction is a sum of simple ones, one for each zero below | A fraction is one thing | The pot from the well |
 | 12.2 | Cover up a factor and look at its zero, with the reason | It is a trick | The thumb on the seam |
