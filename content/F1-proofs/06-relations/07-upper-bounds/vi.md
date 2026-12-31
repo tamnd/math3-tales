@@ -1,239 +1,170 @@
 ---
 title: Bậc thấp nhất trong những bậc cao
+form: 2
+quote: "Tôi sắp tới nơi rồi. Từ mùa xuân đến giờ tôi vẫn sắp tới nơi."
+by: "Một con ốc sên đang bò lên bậc đầu tiên"
 ---
 
-::: sofar
-**Chuyện đã qua.** Trước cánh cổng thứ sáu có một cái then sắt, phải đủ 240 người cùng nâng mới nổi. Nó chưa bao giờ nhấc lên. Sáng nay cả thị trấn đã đi đến đó, mỗi phường một con đường, và lần đầu tiên không thiếu ai. Ai cũng đã đưa tay ra. Nhưng họ đang cầm năm lá cờ, mà một lá thì chỉ còn cái cán, vì vải đã đem luộc mất rồi.
+Vòng hoa treo cao đến nỗi bác gác đêm tưởng là con cú.
+
+Hôm ấy là Chủ nhật. Bốn phường đã treo cờ lên vách đá sau thị trấn, và trong vách đá ấy có một cầu thang đục vào đá. Ông thị trưởng muốn có một vòng hoa, và phải treo *cao sao cho không lá cờ nào cao hơn*. Người quét ống khói vốn làm gì cũng tới nơi tới chốn. Ông vác vòng hoa lên tận bậc $40$. Từ quảng trường nhìn lên, chẳng ai còn nhận ra trong đó có hoa.
+
+"Thế là sai à?" người quét ống khói hỏi. Không sai, và rắc rối là ở chỗ đó.
+
+## Bậc mười lăm
+
+Alice đi dọc chân vách đá mà đếm. Mép trên của bốn lá cờ lên đến các bậc $12$, $9$, $15$ và $11$. Cô thử vài bậc cho vòng hoa:
+
+| Vòng hoa ở bậc | 12 | 9 | 15 | 11 |
+| --- | --- | --- | --- | --- |
+| 14 | không thấp hơn | không thấp hơn | thấp hơn | không thấp hơn |
+| 15 | không thấp hơn | không thấp hơn | không thấp hơn | không thấp hơn |
+| 16 | không thấp hơn | không thấp hơn | không thấp hơn | không thấp hơn |
+| 40 | không thấp hơn | không thấp hơn | không thấp hơn | không thấp hơn |
+
+Bậc nào không thấp hơn bất kỳ số nào trong bốn số ấy thì gọi là một **cận trên** của bốn số. Bậc $14$ hỏng vì một lá cờ. Bậc $40$ là một cận trên, bậc $16$, bậc $15$ cũng vậy, và mọi bậc từ $15$ trở lên đều thế. Có rất nhiều cận trên, và người quét ống khói đã chọn một trong số đó, lòng chẳng có gì phải áy náy.
+
+Điều ông thị trưởng muốn thì ông lại quên nói ra: bậc thấp nhất trong những bậc cao ấy. Bậc ấy gọi là **cận trên đúng**, cũng có người gọi là *cận trên bé nhất*. Hai tên ấy chỉ cùng một thứ. Muốn được gọi như thế phải đủ hai điều: là một cận trên, và đi trước mọi cận trên khác. Với bốn lá cờ, cận trên đúng là $15$. Người quét ống khói thở dài, lại leo lên và treo vòng hoa vào bậc $15$.
+
+![Hình 1. Vách đá với bốn lá cờ. Chỗ của vòng hoa là bậc 15. Các bậc cao hơn cũng đều được phép.](figs/01-vi.svg)
+
+![Hình 2. Bốn số là bốn chấm, còn tất cả các cận trên của chúng là một tia màu cam. Cận trên bé nhất là 15.](figs/02-vi.svg)
+
+## Ba người cùng đi cuối
+
+Người quét ống khói xuống rồi thì đến lượt ông thị trưởng leo lên, để tận mắt thấy ở bậc $40$ không còn gì nữa. Thế là đám rước ở dưới phải tự xếp hàng lấy. Không có ông thì còn bảy chỗ, vì bác thợ rèn và ông chủ cối xay chung một chỗ, và lập tức có cãi nhau. Hôm thứ Bảy mọi người đã biết ai đi đầu. Bây giờ đến lượt chỗ cuối cùng.
+
+Cô giáo bảo cô đi cuối, vì chẳng ai phải đi sau cô. Đúng thế. Ngoài ông thị trưởng, không ai có chìa khóa, ngọn đèn và thêm một huy hiệu nữa. Nhưng người làm vườn có chìa khóa và cái chổi cũng nói y như vậy về mình, và bác gác đêm có ngọn đèn và cái chổi cũng thế. Cả ba đều nói đúng.
+
+Ở đây phải tách riêng hai chuyện. Trong một nhóm, người không có ai đi sau gọi là phần tử **cực đại**. Người mà tất cả những người còn lại đều đi trước gọi là phần tử **lớn nhất**. Trong bảy người, cô giáo là phần tử cực đại. Nhưng cô không phải phần tử lớn nhất, vì bác gác đêm đâu có đi trước cô: bác có cái chổi mà cô thì không. Bảy người ấy có ba phần tử cực đại và không có phần tử lớn nhất. Khi có ông thị trưởng thì ông là phần tử lớn nhất, và ba người kia không còn cực đại nữa.
+
+Trong hình, ai đi sau thì được vẽ cao hơn. Vậy từ đây, *ở trên* cũng nghĩa là *đi sau*, còn *ở dưới* cũng nghĩa là *đi trước*.
+
+![Hình 3. Bên trái là bảy người khi vắng ông thị trưởng: ba người không có ai ở trên. Bên phải là đủ tám người: chỉ mình ông thị trưởng không có ai ở trên, và tất cả những người khác ở dưới ông.](figs/03-vi.svg)
+
+Không thể có hai phần tử lớn nhất. Nếu cả $g$ và $h$ đều lớn nhất thì $g$ đi trước $h$, mà $h$ cũng đi trước $g$. Theo tính phản đối xứng, hai phần tử ấy là một. Và nếu đã có một phần tử lớn nhất thì không phần tử nào khác cực đại được, vì phần tử lớn nhất đi sau nó. Với các số bình thường thì ta không nhận ra hai chữ ấy khác nhau. Ở đó hai số nào cũng so sánh được, nên số nào không có gì ở trên thì mọi số khác đều ở dưới nó.
+
+::: {.verse}
+**Cãi nhau giành chỗ cuối**
+
+| Sau tôi có bóng ai đâu,
+| Vậy tôi đi cuối, còn câu hỏi gì?
+| Hai người kia nói tức thì:
+| Sau tôi cũng vắng, việc gì nhường ai.
+| Ba người chẳng có ai sai,
+| Mà sau tất cả thì ai bây giờ?
 :::
 
-"Dựa tạm vào đâu đấy cũng được mà," bác Gavonn nói.
+## Con ốc sên
 
-Đó là loại câu chẳng ai nói ra, vì ai cũng chờ người khác nói. Họ luồn năm cái cán dài qua khe song sắt rồi dựa vào cầu thang phía sau. Chân cán ở trên quảng trường, ngọn cán gác lên các bậc, vải cờ rủ xuống ở giữa. Thế là có 480 bàn tay rảnh. Mọi người đặt tay lên then, và cô Vernaxa thổi còi.
+Trên bậc đầu tiên, Oliver ngồi xem một con ốc sên. Nó muốn bò từ mặt đất lên mép bậc. Cứ mỗi giờ nó đi được một nửa quãng đường còn lại. Sau giờ thứ nhất nó ở $\frac12$ chiều cao, rồi đến $\frac34$, rồi đến $\frac78$. "Nó lên được tới đâu nhỉ?" cậu hỏi.
 
-Cái then không nhúc nhích.
+Nó không bao giờ tới mép, vì lúc nào cũng còn một nửa của phần còn lại. Mọi chỗ nó dừng đều thấp hơn $1$. Vậy mép bậc, ở độ cao $1$, là một cận trên.
 
-"Vòng lá," cô Vernaxa nói, lấy còi chỉ lên phiến đá phía trên hàng song sắt. Trên đó có khắc chữ, nhưng dây thường xuân phủ dày đến mức phải thuộc sẵn mới đọc được.
+Bây giờ ta không chỉ lấy những chỗ dừng. Ta lấy *mọi* độ cao dưới $1$, kể cả những chỗ con ốc sên không hề nghỉ, và gọi tập hợp ấy là $S$. Trong $S$, độ cao nào lớn nhất? Giả sử có người bảo: "Độ cao $u$ này đây." Ta đặt con ốc sên vào đó. Một giờ sau nó ở chính giữa $u$ và $1$, tức là ở độ cao
 
-**VÒNG LÁ CAO HƠN MỌI LÁ CỜ, NHƯNG KHÔNG CAO HƠN MỨC CẦN.**
+$$\frac{u+1}{2}.$$
 
-"Sao phải cao hơn mọi lá cờ ạ?" Oliver hỏi.
+Chỗ này cao hơn $u$ mà vẫn thấp hơn $1$. Vậy $u$ không phải là lớn nhất. Ai nói ra độ cao nào trong $S$ thì cũng thế cả. **Tập hợp mọi độ cao dưới $1$ không có phần tử lớn nhất.**
 
-"Vì không thế thì phường nào cũng nhìn cờ của phường mình, thấy *nó* rung là nâng. Then thì phải cùng nâng, không thì thôi."
+Tuy vậy $S$ vẫn có cận trên đúng. Một độ cao $u$ dưới $1$ thì không phải cận trên, vì con ốc sên tìm được một chỗ cao hơn, mà chỗ ấy vẫn thuộc $S$. Số đầu tiên dùng được là $1$. Số ấy không thuộc $S$, nhưng nằm đúng ở chỗ $S$ kết thúc. Người ta viết $\sup S$ cho cận trên đúng của tập hợp $S$, vậy ở đây $\sup S=1$. Phần tử lớn nhất lúc nào cũng thuộc tập hợp, còn cận trên đúng có thể nằm ở bên ngoài. Vì thế, dù tập hợp không có phần tử lớn nhất, cận trên đúng vẫn cho ta biết nó kết thúc ở đâu.
 
-"Thế sao lại không được cao hơn mức cần ạ?" Alice hỏi.
+![Hình 4. Con ốc sên trên bậc đầu tiên, vẽ phóng to. Mỗi chặng đi hết một nửa quãng còn lại, và mỗi khúc của thanh màu là quãng đường trong một giờ. Mép bậc ở độ cao 1 nằm trên mọi chỗ dừng mà không phải là chỗ dừng nào.](figs/04-vi.svg)
 
-"Cháu ngửa hẳn đầu ra sau đi," cô Vernaxa nói, "rồi thử nhấc một cái ghế."
+Còn nếu tập hợp có phần tử lớn nhất thì phần tử ấy cũng là cận trên đúng. Nó là một cận trên vì nó lớn nhất. Và không cận trên nào nhỏ hơn nó được, vì cận trên nào cũng phải cao ít nhất bằng phần tử này. Số $15$ lúc nãy chính là như vậy.
 
-Ở đấy không có ghế. Nhưng có một ông giáo sư, và hai đứa thử với ông. Không nhấc nổi.
+## Khi không có cao thấp
 
-## Cho chắc ăn
+Từ nãy đến giờ toàn là chuyện cao thấp. Nhưng định nghĩa thì chỉ cần một thứ tự. Khi bác sĩ có chìa khóa và thợ rèn có ngọn đèn đi tìm một người đi sau cả hai, người ấy phải có chìa khóa và ngọn đèn. Cô giáo có đủ, ông thị trưởng cũng có đủ. Cô giáo đi trước ông thị trưởng, vậy cô là cận trên đúng. Với các bộ huy hiệu, đó chính là hợp: mọi thứ có trong ít nhất một bộ, và không thêm gì nữa.
 
-Vòng lá kết bằng cành thông và bánh mì tròn. "Ai đi sau tất cả mọi người thì được treo," bà thị trưởng nói. Tức là Quầy Hàng. Nhưng người của Quầy Hàng hai tay đầy bánh cắm que, ai cũng lắc đầu.
+Còn với quan hệ "chia hết"? Cận trên của $4$ và $6$ là một số mà cả $4$ lẫn $6$ đều chia hết: $12$, $24$, $36$ và cứ thế. Hãy xem lần lượt các bội của $6$: $6$, $12$, $18$, $24$, $30$, $36$ và tiếp nữa. Cứ hai số mới có một số là bội của $4$, và đó chính là các bội của $12$. Vậy $12$ chia hết mọi cận trên, nên $12$ là cận trên đúng, tức là bội chung nhỏ nhất. Nếu lật ngược thứ tự, ta có **cận dưới** và *cận dưới đúng*, tức là cận dưới lớn nhất. Các cận dưới của $4$ và $6$ là $1$ và $2$, và cận dưới lớn nhất là $2$.
 
-"Vậy thì lấy phường đi cuối, không kể họ," bà thị trưởng nói. "Tức là ..."
+![Hình 5. Hai lần cùng một câu hỏi. Thứ thấp nhất ở trên chìa khóa và ngọn đèn là bộ gồm cả hai. Số thấp nhất ở trên 4 và 6 là 12.](figs/05-vi.svg)
 
-"Lò Bánh," bà trưởng phường Lò Bánh nói. "Sau chúng tôi chẳng còn ai, trừ Quầy Hàng."
+Chỉ có thể có một cận trên đúng. Nếu có hai thì cái này đi trước cái kia, cái kia cũng đi trước cái này, và tính phản đối xứng bảo rằng hai cái là một. Đó lại là chứng minh trong vụ cãi nhau lúc nãy.
 
-"Bánh Xe," ông trưởng phường Bánh Xe nói. "Sau chúng tôi chẳng còn ai, trừ Quầy Hàng."
+## Khi không có cái nào
 
-Cả hai đều đúng, vì giữa thợ bánh và thợ đóng xe cũng không có mũi tên nào. Bà thị trưởng nhắm mắt một lát. Rồi bà đưa vòng lá cho người này và cái thang cho người kia.
+Nhưng lúc nào cũng có một cái chứ? Có thể hỏng ở ba chỗ.
 
-Cạnh cái then có một cửa hẹp dành cho vòng lá. Đoàn tàu thì không chui lọt. Hai vị trưởng phường vào cửa ấy và bắt đầu lên cầu thang. Trên mỗi bậc có một ngọn đèn, chẳng ngọn nào cháy. Ông trưởng phường Bánh Xe mang theo cái thước gấp, và ngọn cán nào ông cũng đo hai lần.
+Chỗ thứ nhất: chẳng có cận trên nào cả. Nếu cầu thang có một bậc cho mỗi số tự nhiên thì không có chỗ nào để treo vòng hoa cao hơn mọi bậc. Sau bậc $n$ nào cũng còn bậc $n+1$.
 
-| Lá cờ | Ngọn cán cao hơn bậc |
-| --- | --- |
-| Cối Xay | 23 |
-| Lò Rèn | 31 |
-| Lò Bánh, không có vải | 28 |
-| Bánh Xe | 40 |
-| Quầy Hàng | 37 |
+Chỗ thứ hai: có cận trên, nhưng không cái nào là bé nhất. Ông thị trưởng định sang năm thêm loại huy hiệu thứ tư, *cái chuông*. Trong danh sách của ông, bác sĩ có chìa khóa, thợ rèn có ngọn đèn. Cô giáo bây giờ có chìa khóa, ngọn đèn và cái chổi, bác gác đêm có chìa khóa, ngọn đèn và cái chuông, còn ông thị trưởng có đủ bốn thứ. Ai đi sau cả bác sĩ lẫn thợ rèn? Cô giáo, bác gác đêm và ông thị trưởng. Trong ba người, ông thị trưởng không phải bé nhất, vì hai người kia đi trước ông. Nhưng hai người kia thì chẳng ai đi trước ai. Mà trong danh sách không người nào chỉ có chìa khóa và ngọn đèn. Vậy không có cận trên bé nhất.
 
-"Treo ở bậc nào đây?" bà trưởng phường Lò Bánh gọi.
+![Hình 6. Dự định cho năm sau. Có ba người ở trên bác sĩ và thợ rèn. Ông thị trưởng ở trên hai người kia, mà giữa hai người ấy không ai trước ai sau. Vậy trong ba người không ai là bé nhất.](figs/06-vi.svg)
 
-"Bậc sáu mươi," ông trưởng phường Bánh Xe nói. "Cho chắc ăn."
+Chỗ thứ ba lạ hơn cả, vì nó nằm ngay giữa những con số xếp thành hàng. Lấy mọi phân số $x$ mà $x\leq0$ hoặc $x^2<2$. Phần $x\leq0$ là để cho các phân số âm. Bình phương của $-2$ là $4$, nhưng $-2$ nằm tít bên trái và cũng phải thuộc tập hợp. Số $2$ là một cận trên. Số $1{,}5$ cũng vậy, vì $1{,}5^2=2{,}25$. Số $1{,}42$ cũng vậy, vì $1{,}42^2=2{,}0164$, rồi cả $1{,}415$ nữa. Các cận trên cứ thấp dần, nhưng trong các phân số thì không có cái nào bé nhất. Muốn thấy thế phải có hai lý do. Nếu có cận trên bé nhất thì bình phương của nó phải đúng bằng $2$. Điều này ở đây ta tạm tin, quyển giải tích sẽ chứng minh. Và không có phân số nào bình phương lên bằng $2$, như Chương 3 đã chỉ ra. **Đúng chỗ phải treo vòng hoa thì các phân số có một cái lỗ.** Muốn lấp những cái lỗ như thế, ta cần đến các số thực.
 
-Bà treo vòng lá ở bậc sáu mươi. Cao ra phết. Dưới quảng trường, 240 người ngửa cổ đến rơi cả mũ, và cô Vernaxa thổi còi. Có tiếng cổ ai kêu rắc. Cái then không nhúc nhích.
+![Hình 7. Một đoạn rất ngắn của trục số, vẽ phóng to. Từ bên phải, các cận trên lùi dần về: 1,42 rồi 1,415. Cận trên 1,5 nằm xa ngoài hình. Chỗ mà chúng lùi về không phải là một phân số.](figs/07-vi.svg)
 
-"Sáu mươi cao hơn mọi lá cờ," ông trưởng phường Bánh Xe nói, có phần tự ái. "Tôi đo rồi."
+Còn nếu gió cuốn sạch cả bốn lá cờ? Khi ấy bậc nào cũng là cận trên, xuống tận mặt đất, vì chẳng ai chỉ ra được một lá cờ nào cao hơn.
 
-"Bảy mươi cũng thế ạ," Alice nói. "Một trăm cũng thế."
+## Con đường đã đi
 
-## Thế nào là đủ cao
+| Tập hợp | Thứ tự | Phần tử lớn nhất | Cận trên đúng |
+| --- | --- | --- | --- |
+| $9;\ 11;\ 12;\ 15$ | theo độ lớn | $15$ | $15$ |
+| mọi độ cao dưới $1$ | theo độ lớn | không có | $1$ |
+| mọi số tự nhiên | theo độ lớn | không có | không có |
+| chìa khóa, ngọn đèn | huy hiệu | không có | chìa khóa và ngọn đèn |
+| $4;\ 6$ | "chia hết" | không có | $12$ |
+| các phân số có $x\leq0$ hoặc $x^2<2$ | theo độ lớn, chỉ trong các phân số | không có | không có |
 
-"Vậy những bậc nào *thì* được?" Oliver hỏi. Cậu đã chép lại cái bảng. "Bốn mươi thì không. Cán của Bánh Xe nhô quá mép bậc bốn mươi, hơn nửa bậc. Nhưng bậc bốn mốt thì cao hơn nó, nên cũng cao hơn tất cả các cán khác. Bốn hai cũng được. Bốn ba cũng được."
+![Hình 8. Cái gì dựa vào cái gì. Trước hết hỏi có những cận trên nào, rồi hỏi cái nào bé nhất. Tính phản đối xứng nói rằng có nhiều nhất một cái. Còn chuyện có hay không thì chẳng ai hứa.](figs/08-vi.svg)
 
-"Vân vân," thầy ký tay ngắn nói. Hễ được viết *vân vân* là thầy vui.
+::: {.verse}
+**Vòng hoa**
 
-"Nhiều quá," Oliver nói. "Chẳng bao giờ hết. Làm sao mà chọn được một bậc?"
+| Treo lên bậc bốn mươi cao,
+| Cờ không với tới, trời sao mới gần.
+| Người ngồi dưới đất phân vân:
+| Hoa hay là cú, khó phân thế này.
+| Ngang cờ cao nhất đang bay,
+| Treo đây là thấy rõ ngay hoa vàng.
+:::
 
-"Chẳng bao giờ hết ở phía *trên* thôi," Alice nói. "Em nhìn đầu kia xem."
-
-Cậu nhìn đầu kia. Ở đó thì hết thật. Trong tất cả những bậc đủ cao, có một bậc thấp hơn mọi bậc còn lại. Lấy bậc ấy thì không thừa một bậc nào, mà cũng không ai lấy được bậc thấp hơn, vì ngay dưới nó là bậc bốn mươi, và ở đó có cái cán.
-
-"Bốn mốt," Oliver nói. "Nó chẳng phải bậc cao nhất của cái gì cả. Nó là bậc thấp nhất trong những bậc cao."
-
-Thế là bà trưởng phường Lò Bánh ôm vòng lá đi xuống mười chín bậc, và treo nó ở bậc bốn mốt. Ai cũng nhìn vòng lá, chẳng ai nhìn cái bậc.
-
-![Hình 1. Năm cán cờ trên cầu thang, và vòng lá nằm ngay trên cán cao nhất. Cán của Lò Bánh là cái nhìn xuyên qua được.](figs/1-stairs.svg)
-
-## Một nửa chỗ còn lại
-
-"Đặt tay lên then," cô Vernaxa nói. Cô đã ngậm còi vào miệng thì có người bật cười.
-
-Euclid đang ngồi dưới chân cầu thang, trên gờ đá rộng chạy dọc theo các bậc. Nó nhìn vòng lá. Từ vòng lá buông xuống hai đầu dải ruy băng, đang phất phơ trong gió.
-
-Nó làm đúng như mèo vẫn làm. Nó rón rén chạy lên, sát mặt đá, rồi ở đúng chính giữa mặt đất và vòng lá thì ngồi xuống liếm chân, như thể xưa nay vẫn ngồi đấy. Rồi nó rón rén đi tiếp, một nửa chỗ còn lại, lại ngồi xuống, lại liếm chân.
-
-"Hai mươi rưỡi," thầy ký tay dài nói. Cái gì thầy cũng ghi. "Ba mươi và ba phần tư. Ba mươi lăm và bảy phần tám."
-
-"Để lúc khác," cô Vernaxa nói, vì cô thấy chuyện đang xảy ra ở cái then. Cả 240 người đều nhìn con mèo.
-
-"Nó sắp thôi rồi," bà thị trưởng nói.
-
-Nó không thôi. Nó vượt qua ngọn cờ Lò Rèn, rồi ngọn cờ Quầy Hàng. Lần nào nó cũng đi một nửa chỗ còn lại, và lần nào cũng vẫn còn lại một chỗ. Đến lần ngồi thứ bảy thì nó đã ở trên mọi lá cờ.
-
-"Phải treo cao lên nữa!" ông trưởng phường Bánh Xe kêu. "Nó đang lên, mà nó cứ lên mãi. Chỗ nào rồi cũng có chỗ cao hơn! Loáng cái là nó ở trên vòng lá, và mọi người sẽ nhìn *con mèo* hết!"
-
-"Cao lên bao nhiêu?" bà trưởng phường Lò Bánh hỏi, vì người phải vác là bà.
-
-"Ai mà biết được? Nó có bao giờ xong đâu! Sáu mươi. Cho chắc ăn."
-
-Bạn thấy sao? Con mèo cứ đi mãi, và chỗ ngồi nào cũng cao hơn chỗ trước. Nó có lên quá bậc bốn mốt không? Còn nếu không, liệu có thể treo vòng lá thấp hơn bốn mốt một chút, mà nó vẫn không vượt qua được không?
-
-![Hình 2. Những chỗ Euclid ngồi. Bên trái là cả cầu thang, bên phải là hai bậc cuối, phóng to lên nhiều.](figs/2-halves.svg)
-
-"Nó lên cao mãi," Oliver nói chậm rãi. "Nhưng lần nào nó cũng chỉ đi *một nửa*. Lúc nó ngồi xuống, trước mặt nó còn đúng bằng quãng nó vừa đi. Vậy là nó chẳng bao giờ tới vòng lá. Mà ở trên vòng lá thì lại càng không."
-
-"Đi đến tận Giáng sinh cũng không à?" ông trưởng phường Bánh Xe hỏi.
-
-"Cũng không ạ. Bốn mốt đủ cao cho tất cả. Ý cháu là cho tất cả các chỗ, kể cả những chỗ nó chưa ngồi."
-
-"Thế thì ta bớt đi một tí được đấy," ông trưởng phường Bánh Xe nói, vì giờ ông bắt đầu thấy thích. "Nếu nó chẳng bao giờ tới bốn mốt thì bốn mươi phẩy chín cũng xong."
-
-Họ nhìn con mèo. Nó vừa ngồi xuống lần thứ chín.
-
-"Không được ạ," Alice nói. "Chỗ ấy nó qua mất rồi." Cô giơ hai bàn tay lên, sát vào nhau. "Bác cứ nói bác muốn thấp hơn bao nhiêu. Một đốt ngón tay nhé? Nó lấy một nửa chỗ còn lại, rồi lại một nửa, đến lúc nào đó chỗ còn lại ngắn hơn một đốt ngón tay. Thế là nó ngồi trên vòng lá của bác. Bác bớt ít đến đâu cũng vậy thôi. Chỗ *nào* thấp hơn bốn mốt nó cũng vượt qua."
-
-"Nhưng nó không tới được bốn mốt," Oliver nói.
-
-"Ừ. Mà nhờ có nó ta mới biết bốn mốt là đúng."
-
-Giáo sư không nói gì. Ông chỉ ghi vài chữ lên cổ tay áo, và phải viết thật nhỏ, vì cổ tay áo chỉ còn trống một nửa.
-
-## Tất cả cùng nâng
-
-Trời đã tối. Bác gác đêm giơ đèn lên, và ánh đèn rọi vào vòng lá. "Đặt tay lên then," cô Vernaxa nói.
-
-Đầu bên trái cái then là thợ rèn, đầu bên phải là người của Lò Bánh. Bốn tấm vải cờ treo giữa họ và cầu thang. Đứng bên phải thì đáng lẽ chỉ nhìn thấy toàn vải, nếu không thiếu mất một lá cờ. Thế là ba mươi sáu người nhìn qua khoảng giữa hai cái cán, dưới một thanh ngang có bốn cái vòng, và ngay chính giữa, như trong khung ảnh, là vòng lá.
-
-"Lá cờ ấy cũng không đến nỗi nào," bà trưởng phường Lò Bánh nói.
-
-Bác Gavonn không đáp. Bác đứng giữa bà và bà khuỷu tay dính bột, hai tay đặt trên sắt lạnh, và bác đang thức cùng một lúc với mọi người.
-
-Tiếng còi vang lên.
-
-Không ai hò hét. Chỉ nghe 240 người cùng hít vào. Rồi có tiếng như ai mở một cái tủ rất cũ, gỉ sắt rơi lên 478 chiếc giày và hai bàn chân trần, và cái then nhấc lên. Nó lên đến đầu gối. Nó lên đến thắt lưng, rồi đến cằm những người thấp nhất, rồi rơi vào hai cái móc vẫn chờ nó ở hai bên, chẳng ai biết từ bao giờ.
-
-Tiếng động to đến nỗi Euclid quên cả một nửa. Nó nhảy. Nó phóng một cái qua vòng lá, lên cầu thang, và mất hút trong bóng tối.
-
-"Cái ấy thì hơn một nửa rồi," Oliver nói.
-
-![Hình 3. Cái then nhấc lên.](figs/3-bar.svg)
+Đến trưa, vòng hoa đã treo ở bậc $15$, và đứng ở quảng trường cũng thấy nó kết bằng hoa cúc. Đám rước lên đường. Người thợ bánh kia đi đầu, và lần này chẳng ai phải gọi. Sau ông là những người khác, rồi đến ba người lúc nãy cùng đòi đi cuối, và sau hết là ông thị trưởng. Ăn sáng no nê xong ông đã leo lên leo xuống $40$ bậc, nên dọc đường chiếc cúc trên cùng của áo khoác bật đi đâu mất. Cả buổi tối ông tìm một chiếc cúc đi được với mấy chiếc còn lại. Giáo sư Abel bảo trong bếp nhà mình có cả một ngăn kéo đầy cúc. Ông thị trưởng bỗng im lặng. Với một ngăn kéo đầy cúc thì có làm lại được mọi chuyện này không?
 
 ## Bí mật toán học
 
-Cho $\preceq$ là một thứ tự bộ phận trên $A$, và $S$ là một phần của $A$. Ở đây $A$ là mọi độ cao trên cầu thang, còn $S$ là các chỗ ngồi của con mèo, hoặc các ngọn cán cờ.
+> Cho $\preceq$ là một thứ tự bộ phận trên $A$, và $S$ là một tập con của $A$.
+>
+> **Lớn nhất, cực đại.** Phần tử $g\in S$ là phần tử lớn nhất của $S$ nếu $x\preceq g$ với mỗi $x\in S$. Phần tử $m\in S$ là phần tử cực đại nếu không có $x\in S$ nào với $m\prec x$. Nếu có phần tử lớn nhất thì đó là phần tử cực đại duy nhất.
+>
+> **Cận trên.** Phần tử $u\in A$ là một cận trên của $S$ nếu $s\preceq u$ với mỗi $s\in S$. Nó không nhất thiết thuộc $S$.
+>
+> **Cận trên đúng.** Phần tử $b\in A$ là cận trên đúng của $S$ nếu nó là một cận trên của $S$ và $b\preceq u$ với mỗi cận trên $u$ của $S$. Có nhiều nhất một phần tử như thế, và nó được viết là $\sup S$. Cũng có thể không có.
+>
+> **Hai ví dụ.** Với thứ tự $\subseteq$, cận trên đúng của hai tập hợp là hợp của chúng. Với quan hệ "chia hết" trên các số $1,2,3,\dots$, đó là bội chung nhỏ nhất.
 
-Một phần tử $u$ của $A$ là **cận trên** của $S$ nếu $s\preceq u$ với mọi $s$ trong $S$. Nó không nhất thiết phải nằm trong $S$. Một cận trên $b$ là **cận trên nhỏ nhất**, hay **supremum**, nếu $b\preceq u$ với mọi cận trên $u$. Ta viết $b=\sup S$. Vậy phải chỉ ra hai điều:
+Đọc $\sup S$ là "cận trên đúng của $S$". Ký hiệu ấy lấy từ chữ *supremum*, tên quốc tế của cận trên đúng. Lật ngược thứ tự thì được cận dưới và cận dưới đúng, viết là $\inf S$, từ chữ *infimum*.
 
-1. không gì trong $S$ vượt qua $b$,
-2. không gì thấp hơn $b$ mà đủ.
+## Sổ tay của Alice
 
-Sau $n$ lần, con mèo ngồi ở $41-\frac{41}{2^n}$. Lần nào cũng nhỏ hơn 41. Nhưng nếu $u<41$ thì đến lúc nào đó phần còn lại $\frac{41}{2^n}$ nhỏ hơn $41-u$, và khi ấy nó ở trên $u$. Vậy supremum là 41. Còn chỗ cao nhất, tức **phần tử lớn nhất**, thì không có. Cũng như thế, $\sup\,[0,1)=1$, mà 1 không thuộc $[0,1)$.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+| --- | --- | --- |
+| Cận trên | Vòng hoa ở bậc 40 | Nói rằng một thứ không lên cao hơn |
+| Cận trên đúng | Vòng hoa ở bậc 15 | Nói điều ấy cho thật sát |
+| Cực đại mà không lớn nhất | Ba người cùng đi cuối | Đừng nhầm *không ai ở trên* với *ở trên mọi người* |
+| Không có phần tử lớn nhất | Con ốc sên dưới mép bậc | Tả chỗ kết thúc của một tập hợp không với tới đó |
+| Không có cận trên đúng | Hàng phân số có một cái lỗ | Thấy vì sao cần thêm những số khác |
 
-Ta được phép tìm ở đâu cũng là chuyện quan trọng. Trong mọi độ cao, chỗ thấp nhất đủ cao cho các lá cờ chính là ngọn cán của Bánh Xe. Trong các *bậc* thì là bậc 41.
+## Thử nghĩ xem
 
-Không thể có hai cận trên nhỏ nhất. Cái này sẽ $\preceq$ cái kia và ngược lại, và câu hỏi thứ hai ở cửa sau bảo rằng chúng là một.
+1. Lấy các số $1-\frac1n$ với $n=1,2,3,\dots$, tức là $0$, $\frac12$, $\frac23$, $\frac34$ và cứ thế. Tìm cận trên đúng. Có phần tử lớn nhất không?
+2. Trong các ước của $12$, xếp thứ tự theo quan hệ "chia hết", hãy tìm cận trên đúng và cận dưới đúng của $2$ và $3$.
+3. Nhìn tám người của đám rước. Ai là cận trên đúng của thợ rèn (ngọn đèn) và người quét ống khói (cái chổi)? Ai là cận dưới đúng của cô giáo (chìa khóa, ngọn đèn) và người làm vườn (chìa khóa, cái chổi)?
 
-Nếu thứ tự không toàn phần thì cần thêm một từ nữa. Trong $\{2,3,4,6\}$ với quan hệ chia hết, không có gì ở trên 4 và cũng không có gì ở trên 6. Cả hai đều **tối đại**. Nhưng không số nào ở trên số kia, nên không có phần tử lớn nhất. Đó là hai vị trưởng phường với một vòng lá. Trong các số nguyên dương, cận trên nhỏ nhất của 4 và 6 là 12, bội chung nhỏ nhất. Với hai tập hợp thì đó là $S\cup T$.
-
-![Hình 4. Các ước của 60. Vòng lá treo ở số thấp nhất nằm trên cả 4 và 6.](figs/4-sixty.svg)
-
-Cận trên nhỏ nhất cũng có khi không có. Hãy lấy mọi phân số có bình phương nhỏ hơn 2. Số 2 là một cận trên, 1,5 và 1,42 cũng thế. Nhưng phân số nào đủ cao thì cũng có một phân số thấp hơn mà vẫn đủ cao. Ở chỗ đáng lẽ là số thấp nhất thì có một cái lỗ. Các số thực được dựng lên sao cho không còn cái lỗ nào, và tập sách về giải tích bắt đầu từ đó.
-
-::: {.play #two-banners}
-![](figs/play-still.svg)
-
-**Hai lá cờ, một vòng lá.** Trong mạng các ước của 60 có hai số đang cắm cờ. Hãy treo vòng lá ở số thấp nhất nằm trên cả hai. Số này ở trên số kia nếu có đường nối đi từ số kia lên nó. Sau đó thử mạng thứ hai, ở đó có chuyện trục trặc. Trên giấy thì bạn tô đỏ mọi số nằm trên số thứ nhất, tô xanh mọi số nằm trên số thứ hai. Ở chỗ có cả hai màu, hãy tìm số thấp nhất.
+::: {.answers}
+**Lời giải.** 1. Đó là $1$. Mọi số ấy đều nhỏ hơn $1$. Một số $u<1$ thì không phải cận trên: chọn $n$ đủ lớn để $\frac1n$ nhỏ hơn khoảng hở $1-u$, khi đó $1-\frac1n$ lớn hơn $u$. Không có phần tử lớn nhất, vì sau $1-\frac1n$ còn có $1-\frac1{n+1}$. 2. Các cận trên là $6$ và $12$, vậy cận trên đúng là $6$. Cận dưới duy nhất là $1$. 3. Bác gác đêm có ngọn đèn và cái chổi, không thêm gì nữa, nên bác là cận trên đúng. Bác sĩ chỉ có chìa khóa, thứ mà cả hai người kia đều có, nên ông là cận dưới đúng.
 :::
 
-## Thử tại nhà: dải giấy dùng mãi không hết
+## Ghi chú lịch sử
 
-Hãy cắt một dải giấy dài 32 cm, và kẻ một đoạn thẳng 32 cm lên một tờ giấy lớn. Cắt đôi dải giấy. Đặt một nửa lên đoạn thẳng, sát đầu này, rồi lại cắt đôi nửa kia. Đặt một mảnh nối tiếp mảnh trước, rồi cắt đôi phần còn lại, cứ thế mãi. Bạn đặt được bao nhiêu mảnh thì cái kéo chịu thua? Đoạn thẳng còn trống bao nhiêu, và mảnh nào dài đúng bằng chỗ trống ấy? Giờ nhờ ai đó đánh một dấu trên đoạn thẳng, gần cuối. Bạn cần bao nhiêu mảnh để vượt qua dấu ấy?
+**Cái lỗ trong bài giảng.** Mùa thu năm 1858, lần đầu tiên Richard Dedekind phải giảng về phép tính vi phân, ở trường Bách khoa Zürich. Ông dùng hình ảnh những đại lượng lớn dần và tiến sát một giới hạn, mà thấy còn thiếu một nền móng thật sự. Ngày 24 tháng 11 ông tìm ra. Ông cắt trục số thành phần bên trái và phần bên phải, rồi hỏi ở chỗ cắt có số nào không. Với các phân số, có những chỗ cắt mà ở đó không có số nào, và ông tạo ra một số mới tại đó. Mãi đến năm 1872 ông mới cho in, và ông nghĩ nhiều người đọc sẽ thấy chuyện này rất tầm thường.
 
-## Câu đố
+*Nguồn: Richard Dedekind, "Continuity and Irrational Numbers", trong Essays on the Theory of Numbers, Project Gutenberg. MacTutor History of Mathematics Archive, "Richard Dedekind".*
 
-1. Xét các số $1-\frac1n$ với $n=1,2,3,\dots$ Những số nào là cận trên của chúng? Supremum là bao nhiêu? Có số lớn nhất không?
-2. Lấy các ước của 12 với quan hệ chia hết. Cận trên nhỏ nhất của 2 và 3 là số nào? Cận dưới lớn nhất, tức số cao nhất nằm dưới cả hai, là số nào?
-3. Bà thị trưởng muốn có một bậc cao hơn *mọi* bậc, để sang năm khỏi ai phải đo. Bạn trả lời bà thế nào nếu cầu thang không bao giờ hết? Còn nếu nó có hết?
+**Bậc trên cùng.** Dọc theo đường tàu leo núi Niesen ở Thụy Sĩ có một cầu thang $11\,674$ bậc. Hãng đường tàu gọi nó là cầu thang dài nhất thế giới. Người ta tổ chức chạy thi trên đó, và cuộc thi tới, lần thứ 24, dự định vào thứ Bảy, ngày 12 tháng 6 năm 2027. Vậy các bậc của nó làm thành một tập hợp có phần tử lớn nhất, và đó cũng là cận trên đúng.
 
-::: answers
-**1.** Mọi số từ 1 trở lên. Supremum là 1. Không có số lớn nhất, vì $1-\frac1{n+1}$ lớn hơn $1-\frac1n$. **2.** Cận trên nhỏ nhất là 6, cận dưới lớn nhất là 1. **3.** Nếu cầu thang không bao giờ hết thì không có bậc như thế, vì trên bậc $n$ còn bậc $n+1$. Các số tự nhiên không có cận trên nào cả. Nếu cầu thang có hết thì bậc cuối cùng cao ít nhất bằng mọi bậc. Nhưng trước hết phải có người biết chắc là có bậc cuối cùng.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Chẳng con mèo nào đi một nửa chỗ còn lại đến một trăm lần. Sau lần thứ chín, trước mặt Euclid chỉ còn tám phần trăm của một bậc, ngắn hơn một bàn chân mèo. Mèo thật có kích thước, vòng lá thật cũng có. Đi mãi không hết là các *chỗ ngồi*, mà chỗ ngồi là số chứ không phải mèo. Với lại, một cái then cần đúng 240 người là một cái then dở. Kỹ sư giỏi sẽ làm nó cho 200 người thôi, cho chắc ăn.
-
-## Trên bến tàu
-
-Họ ăn vòng lá. Lệ này có từ lâu, chỉ là trước nay chưa bao giờ có dịp. Không, không ăn hết. Cành thông được treo lại ở bậc bốn mốt, cùng dải ruy băng, để sang năm còn tìm ra cái bậc.
-
-Chín rưỡi tối, bác Gavonn đội mũ lên. "Tôi phải đi đây," bác nói. "Còn mẻ bột." Cả thị trấn đang đứng trên quảng trường, ai cũng sắp về đi ngủ. Và 239 người nói: "Chào buổi sáng, bác Gavonn."
-
-::: verse
-| Thấp thì ai ngó cờ ai,
-| cao thì ngửa cổ, vẹo vai đứng chờ.
-| Cứ treo trên mọi lá cờ,
-| rồi đem hạ xuống, sát bờ thì thôi.
-:::
-
-Cô Vernaxa bấm cái lỗ thứ sáu lên tấm vé. Các cán cờ được rút ra, hàng song sắt mở rộng, và đoàn tàu từ từ lăn bánh dưới cái then. Đến chân cầu thang thì nó lại dừng.
-
-"Euclid ơi!" Alice gọi. Chỉ có tiếng gió đáp lại.
-
-Họ nhìn lên. Bậc này nối bậc kia, ngọn đèn này nối ngọn đèn kia, chẳng ngọn nào cháy. Sau vòng lá, cầu thang đi tiếp, lên cao nữa nó vẫn đi tiếp, rồi đến một đám mây.
-
-"Có bao nhiêu bậc ạ?" Oliver hỏi.
-
-"Ông chưa gặp ai biết cả," giáo sư nói.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Đến mà xem · 11 674 bậc**
-
-Bên đường ray của tuyến Niesenbahn ở Thụy Sĩ có một cầu thang đi lên núi Niesen. Nó có 11 674 bậc, và những người làm ở tuyến đường ray ấy gọi nó là cầu thang dài nhất thế giới. Bạn có thể ngồi trên tàu mà ngắm. Còn muốn đi bộ trên đó thì phải được phép, vì nó dành cho việc bảo trì và lúc khẩn cấp. Nhưng mỗi năm một lần, vào tháng 6, người ta chạy thi trên đó. Lần tới là lần thứ 24, dự định vào ngày 12 tháng 6 năm 2027 cho người chạy một mình. Các đội tiếp sức chạy chiều hôm trước.
-
-*Nguồn: Niesenbahn AG, trang về cuộc chạy cầu thang Niesen (niesenlauf.ch), đọc tháng 12 năm 2026.*
-:::
-
-::: card
-**Chuyện xảy ra thế nào? · Electron chạy đua với đồng hồ**
-
-Đẩy một vật mạnh hơn thì nó đi nhanh hơn. Được đến đâu? Năm 1964, nhà vật lý William Bertozzi công bố một thí nghiệm về việc ấy. Ông truyền cho các electron năng lượng ngày càng lớn, từ nửa triệu đến mười lăm triệu electronvolt, rồi đo thời gian chúng đi hết một quãng đường cho trước. Năng lượng gấp ba mươi lần, nhưng chúng không nhanh lên tùy thích. Các phép đo cho thấy có một tốc độ giới hạn, và nó khớp với kết quả của thuyết tương đối hẹp.
-
-*Nguồn: W. Bertozzi, Speed and Kinetic Energy of Relativistic Electrons, American Journal of Physics 32 (1964), trang 551 đến 555, phần tóm tắt.*
-:::
-
-::: links
-**Truyện sau:** 7.1, *Ngọn đèn đầu và ngọn đèn kế*. Một ông cụ bó bột ở chân thắp một ngọn đèn, và muốn thắp hết mọi ngọn.
-
-**Quay lại:** 6.6, *Đám rước không ai chịu đi đầu*. Ở đó có hai phường đứng đầu, còn ở đây có hai phường đứng cuối. Và 3.4, *Phân số không thể ở lại*. Cái lỗ nằm ở đó.
-
-**Bưu thiếp từ ga G1** (Tô pô): *"Gửi Euclid, chúng tôi giao nửa phần ăn, hôm sau giao một nửa chỗ còn lại. Chưa có khách nào ăn xong, và cũng chưa có khách nào phàn nàn. Edmund & Sons, chi nhánh thức ăn cho mèo."*
-
-**Trong Math3 Handbook:** F1, mục 6.7, các định nghĩa `def:maximal-element`, `def:upper-bound` và `def:least-upper-bound`, cùng các ví dụ `ex:rel-upper-bounds-reals` và `ex:rel-lub-examples`.
-:::
+*Nguồn: Niesenlauf, niesenlauf.ch, đọc tháng 12 năm 2026.*
