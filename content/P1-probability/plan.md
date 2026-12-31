@@ -78,28 +78,28 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 1.5 | A Little More Each Night | Mỗi đêm thêm một chút | The chance that the first head has come after one throw, after two, after three. The growing chances run to the chance of "at some time" |
 | 1.6 | A Weight on Each Thing | Mỗi thứ một quả cân | Bodmur has endlessly many keys, and each hangs with a weight. All weights alike does not work, and he is not surprised |
 | 1.7 | A Moment Has No Weight | Một khoảnh khắc không nặng gì | The kettle sings at some time between eight and nine. For each exact moment the chance is 0, and yet it sings |
-| 1.8 | The Room without a Weight | Căn phòng không cân được | A round corridor, and a set of points on it that no weight fits. It comes from a proof, and nobody can show it |
+| 1.8 | The Red Nails | Những cái đinh đỏ | A round corridor, and a set of points on it that no weight fits. It comes from a proof, and nobody can show it |
 
 ### Chapter 2: The Witness in the Fog | Nhân chứng trong sương
 
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
 | 2.1 | Now You Know a Little | Giờ bạn đã biết một chút | A cab with a round lamp, says one. They cross out all others and give the weights new sizes |
-| 2.2 | A Yellow Cab, Probably | Taxi màu vàng, có lẽ thế | The witness is right four times of five, and most cabs are blue. So it was probably a blue one all the same |
+| 2.2 | A Yellow Cab, Probably | Một chiếc taxi vàng, có lẽ thế | The witness is right four times of five, and most cabs are blue. So it was probably a blue one all the same |
 | 2.3 | Two Things That Know Nothing of Each Other | Hai việc chẳng biết gì nhau | The lamp of the hotel and the cat on the wall. If you hear of the one, the other one keeps its chance. Three things need more care |
 | 2.4 | How Long Has the Player Enough? | Người chơi trụ được bao lâu? | A guest with few buttons plays a fair game against a house with many. They compute how it ends, without waiting |
-| 2.5 | Some Time or Never Again | Rồi sẽ có hay không bao giờ nữa | A game whose chance gets smaller each night. In the one kind it stops for good, and in the other kind it comes again and again |
-| 2.6 | Three Doors and One Host | Ba cánh cửa và một chủ nhà | Bodmur gives away a breakfast behind one of three doors. The quarrel ends when Alice asks what the host knows and what he always does |
+| 2.5 | Some Time or Never Again | Còn nữa, hay chẳng bao giờ nữa? | A game whose chance gets smaller each night. In the one kind it stops for good, and in the other kind it comes again and again |
+| 2.6 | Three Doors and One Host | Ba cánh cửa và một người dẫn trò | Bodmur gives away a breakfast behind one of three doors. The quarrel ends when Alice asks what the host knows and what he always does |
 
 ### Chapter 3: A Number for Each Fate | Mỗi số phận một con số
 
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
 | 3.1 | The Ferryman Asks How Many | Người lái đò chỉ hỏi bao nhiêu | He does not want to know who comes. A rule turns each story into one number |
-| 3.2 | The Same Chances, Another Story | Cùng cơ may, khác câu chuyện | Two queues have nothing to do with each other and have the same table. He uses one ticket roll for both |
-| 3.3 | At Most This Late | Muộn nhất là chừng này | One curve says for each time how likely it is that the ship is in by then. It never goes down, and it may jump |
-| 3.4 | Only Whole People | Chỉ có người nguyên | The count of passengers has bars. Each bar is a jump of the curve |
-| 3.5 | Not a Chance but a Thickness | Không phải cơ may mà là độ dày | How thick is the chance around ten past four? A thickness can be larger than 1, and Oliver writes a complaint |
+| 3.2 | The Same Chances, Another Story | Cùng phân phối, khác câu chuyện | Two queues have nothing to do with each other and have the same table. He uses one ticket roll for both |
+| 3.3 | At Most This Late | Muộn nhất là mấy giờ | One curve says for each time how likely it is that the ship is in by then. It never goes down, and it may jump |
+| 3.4 | Only Whole People | Làm gì có nửa hành khách | The count of passengers has bars. Each bar is a jump of the curve |
+| 3.5 | Not a Chance but a Thickness | Không phải xác suất mà là độ dày | How thick is the chance around ten past four? A thickness can be larger than 1, and Oliver writes a complaint |
 | 3.6 | The Square of a Delay | Bình phương của độ trễ | The harbour fee is the square of the delay. The thin places become thick, and two delays have the same fee |
 | 3.7 | From the Curve Back to a Ship | Từ đường cong ngược về con tàu | They throw one fair number and read the curve backwards. It gives them a ship as late as the real ones |
 
@@ -107,20 +107,20 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
-| 4.1 | The Point Where It Balances | Điểm giữ thăng bằng | Edmund puts the weights on a rod. The fair price is the place where the rod stays level, even if nobody ever gets exactly that |
+| 4.1 | The Point Where It Balances | Điểm thăng bằng | Edmund puts the weights on a rod. The fair price is the place where the rod stays level, even if nobody ever gets exactly that |
 | 4.2 | A Rod without Gaps | Thanh cân không kẽ hở | The delays have a thickness and no bars. They balance a board, and one board cannot be balanced |
 | 4.3 | One Definition for Both | Một định nghĩa cho cả hai | A lamp fails at once with some chance, or later. It is neither the one kind nor the other, and they fit it in from below |
 | 4.4 | Fifty Hats | Năm mươi chiếc mũ | All hats come back in a wrong order. On average one person has the right one, with ten guests and with fifty. They only had to add |
-| 4.5 | How Far from the Middle? | Cách điểm giữa bao xa? | Two insurances have the same fair price. With the one Edmund sleeps, and with the other one he does not |
+| 4.5 | How Far from the Balance Point? | Cách điểm thăng bằng bao xa? | Two insurances have the same fair price. With the one Edmund sleeps, and with the other one he does not |
 | 4.6 | A Promise from Two Numbers | Lời hứa từ hai con số | They know only the mean and the spread. That is enough to promise that the largest damage is rare |
 | 4.7 | The Mean of the Squares | Trung bình của bình phương | First the mean and then the square, or first the square and then the mean? For a curve like a bowl the order has a winner |
-| 4.8 | Count the Days That Are Left | Đếm những ngày còn lại | The mean of a waiting time is the sum of the chances that one is still waiting. Edmund had multiplied for an hour |
+| 4.8 | Count the Letters That Are Left | Đếm những lá thư còn lại | The mean of a waiting time is the sum of the chances that one is still waiting. Edmund had multiplied for an hour |
 
 ### Chapter 5: King for a Day | Làm vua một ngày
 
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
-| 5.1 | How Often in Thirty Mornings? | Ba mươi sáng được mấy lần? | A street has ten names in the urn. They count how likely each number of crowns in one month is |
+| 5.1 | How Often in Thirty Mornings? | Ba mươi buổi sáng, được mấy lần? | A street has ten names in the urn. They count how likely each number of crowns in one month is |
 | 5.2 | Waiting for the Crown | Đợi vương miện | How long until Oliver is king? The urn does not remember how long he has waited |
 | 5.3 | The Lots Do Not Go Back | Thăm rút rồi không trả lại | For the seven crown bearers they draw seven lots at once. Now one lot changes the next one, and the mean does not mind |
 | 5.4 | The Law of the Rare | Quy luật của những điều hiếm | Many names, a tiny chance for each. They need only one number, the mean, and the whole table is there |
@@ -146,7 +146,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 7.2 | The Sum at the Edge | Tổng ở mép bảng | From the large table one gets the two small ones at the edge. From the small ones nobody gets the large one |
 | 7.3 | If the Table Is a Product | Khi cái bảng là một tích | The sea wind and the hill wind know nothing of each other exactly if each cell is a product. Then the day of the kite feast can be computed |
 | 7.4 | Two Winds Added | Cộng hai ngọn gió | How strong is the pull of both? They slide one law over the other one, and two flat laws give a roof |
-| 7.5 | They Go Up Together | Cùng lên với nhau | One number says if two things rise together. For one pair it is 0, and yet the one knows all about the other |
+| 7.5 | They Go Up Together | Cùng lên cùng xuống | One number says if two things rise together. For one pair it is 0, and yet the one knows all about the other |
 | 7.6 | A Straw on a Round Table | Cọng rơm trên bàn tròn | How often is a straw longer than the side of the triangle? Three people throw it in three ways and are all right |
 | 7.7 | Tall Fathers, Less Tall Sons | Cha cao, con bớt cao | The kite maker shows a cloud of points in the form of an egg. The best line through it is less steep than Oliver bets |
 

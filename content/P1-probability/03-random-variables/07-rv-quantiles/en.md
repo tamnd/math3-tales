@@ -1,250 +1,167 @@
 ---
 title: From the Curve Back to a Ship
+form: 2
+quote: At six this morning I saw a ship come in that was not there. It was late.
+by: The woman with the two geese
 ---
 
-::: sofar
-**The story so far.** This afternoon the ship with the lamps comes, at ten past four or later, and nobody knows how much later. Eight people have a ticket, and nobody knows how many of them come. All of them have to go over to the long mole and be back before the gong at nine. On a crossing the ferry takes two lamps, and with the barge it takes four. For *how late* a rope hangs on the wall, and for *how many* a staircase. Oliver would like to have a day twenty times, beforehand. It is Sunday morning, and at noon the ferryman has to know if he tows the barge.
+At six in the morning the ferryman stood on the empty quay and scolded a ship. "YOU ARE LATE!" he called. Behind the hut Oliver stood with a lamp on his head and waited to be allowed to come in.
+
+The noon ferry had been rehearsed with the tin and its eight tickets. For the lamp ship the tin does not help. The ship is on the dot with the chance $\tfrac14$, and otherwise it comes at some moment of three hours. For each moment one would need a ticket of its own. In place of the tin there was an old ship's wheel on the wall of the hut. The ferryman had written numbers on the rim, from 0 once around to 1, and a needle pointed at it. Whoever pushes the wheel gets a number between 0 and 1, and we suppose that pieces of the rim with the same length have the same chance. Let us call it a *fair number*.
+
+How does one get a ship from it?
+
+## Seven tenths
+
+Alice pushed. The wheel stopped at 0.7.
+
+Oliver had it at once: 0.7 of three hours are 2.1 hours, so the ship comes at 6.16. They did this for a while, until the boy with the scrubbing brush came to ask why the ship was never on the dot. In the harbour book it is, on a quarter of the afternoons. With Oliver's way each moment of the three hours is equally likely, and exactly 4.10 has the chance 0.
+
+The wheel does not know the lamp ship. Everything that is known about its delay stands in the curve $F$ of tale 3.3: at 4.10 it jumps to $\tfrac14$, then it climbs evenly and reaches 1 at 7.10. Until now we gave the curve a time, and it gave us a height. Alice gave it a height and wanted a time.
+
+She laid her finger on the left edge of the drawing, at 0.7, and went to the right until she met the curve. From there she went straight down. She landed 1.8 hours after 4.10, at 5.58.
+
+![Figure 1. With the number of the wheel to the right until the curve, then down to the time.](figs/01-en.svg)
+
+One can calculate it too. After 4.10 the curve has the height $\tfrac{1+t}4$ after $t$ hours. If this shall be $u$, then $t=4u-1$, and for $u=0.7$ this is 1.8.
+
+And if the wheel stands at 0.1? At this height the finger meets no point of the curve. It walks through the jump. Just before 4.10 the curve is at 0, and at 4.10 it is at $\tfrac14$, already above 0.1. So Alice did not ask at which time the curve has *exactly* this height. She asked **at which time it is at least so high for the first time**. This is 4.10. All numbers of the wheel from just above 0 up to 0.25 give 4.10, on the dot. There is the quarter that Oliver had been missing.
+
+| Wheel | 0.1 | 0.25 | 0.4 | 0.5 | 0.7 | 0.95 |
+|---|---:|---:|---:|---:|---:|---:|
+| The ship comes at | 4.10 | 4.10 | 4.46 | 5.10 | 5.58 | 6.58 |
+
+![Figure 2. The curve lying on its side: below stands the wheel, on the left the time. The jump has become a level piece.](figs/02-en.svg)
+
+::: {.verse}
+**A Ship from a Wheel**
+
+| Push the old wheel and let it spin.
+| The needle shows where you begin:
+| Climb to this height, then go to the right
+| Until the curve comes into sight.
+|
+| Stop where you meet it, and look down:
+| That is the time she comes to town.
+| Low numbers meet the jump, no more,
+| And then she's there at ten past four.
 :::
 
-"Twenty times," said the ferryman. "Before noon." He looked at the clock. "I've never managed more than one Sunday in a week."
+## Two hundred ships before breakfast
 
-"Not a real one," said Oliver. "A rehearsal. Like the shells on Thursday."
+In a rehearsal an hour lasts one minute, and for the rest of the ships nobody had to walk about with a lamp. They pushed the wheel 200 times and wrote the times down as the harbour office does.
 
-"The shells were *all* the stories," said Alice. "Now we want only twenty of them. Who chooses?"
+| Arrival | Harbour book | From the wheel |
+|---|---:|---:|
+| at 4.10 exactly | 50 | 55 |
+| after 4.10, by 4.40 | 25 | 20 |
+| after 4.40, by 5.10 | 25 | 18 |
+| after 5.10, by 5.40 | 25 | 35 |
+| after 5.40, by 6.10 | 25 | 29 |
+| after 6.10, by 6.40 | 25 | 21 |
+| after 6.40, by 7.10 | 25 | 22 |
 
-"Something that doesn't care." Oliver had taken the round lid of a herring tin from the shelf. In its middle he had fixed one of the big needles for mending nets, so that it turned easily. If one gave it a push, it ran round and round, and it stopped where it liked. "On the edge I write the times. From 4.10 up to 7.10, all the way round. The needle stops, and that's when the ship comes."
+The two columns are not the same, and they do not have to be, because 200 other real afternoons would also give other numbers. To compare them, Alice drew the curve of the rehearsed ships over the old one. For each time it shows which part of the 200 is in by then. The two curves never stand higher or lower than each other by more than 0.045. This is the largest gap between their heights. With 2,000 ships it was 0.018, and with 20,000 it was 0.004. (For these long rows a computer took the place of the wheel.)
 
-Professor Abel had the herrings that belonged to the lid. He made room on the bench.
+![Figure 3. The true curve and the staircase of the 200 rehearsed ships. Their heights differ nowhere by more than 0.045.](figs/03-en.svg)
 
-## The needle doesn't know the ship
+That this gap goes to 0, with chance 1, is a theorem. The tools for it come in chapters 10 and 11, and until then we take it on trust. But no table proves that the *way* is right. A small mistake could hide behind a gap of 0.004. For that we need a reason.
 
-Oliver spun twenty times, and Alice wrote. 5.32. 4.47. 6.58. 5.03. It went quickly, and it looked very real. After the twentieth time the ferryman bent over the list. He had thirty years of ships in his head, and he moved his finger down the list and up again.
+## Two questions that always agree
 
-"Something's missing," he said.
+Leave the wheel at 0.7, so that the ship comes at 5.58, and ask two questions for some other time. Is the ship in by then? And is 0.7 at most as high as the curve at this time?
 
-"What?"
+| Time | Height of the curve | 0.7 at most this height? | Ship in by then? |
+|---|---:|---|---|
+| 5.10 | 0.5 | no | no |
+| 5.58 | 0.7 | yes | yes |
+| 6.10 | 0.75 | yes | yes |
 
-"Four ten."
+The answers agree, and this is no accident of 0.7. Our ship comes at the first moment at which the curve is at least as high as the number $u$ of the wheel. Before this moment the curve is lower than $u$, and the ship is not in: twice no. After it the curve keeps its height, because it never goes down, and the ship is in: twice yes. And at the moment itself? If the curve jumps just there, it already has the upper value, as the full dot of tale 3.3 says. So the answer is twice yes there as well. Therefore "the ship is in by $x$" and "$u$ is at most $F(x)$" say the same.
 
-They looked. There was a 4.12 and a 4.19. There was no 4.10.
+![Figure 4. The ship is in by x exactly when the wheel stands in the orange piece from 0 to F(x).](figs/04-en.svg)
 
-"You said that yourself on Wednesday," said Alice. "One time in four she's there already. In your list she's *never* there already."
+How likely is it, then, that the wheel stops between 0 and $F(x)$? The chance is the length of this piece, and the length is $F(x)$. **The rehearsed ship is in by $x$ with the chance $F(x)$, just like the real one.** This holds for each time $x$. So both have the same curve, and by tale 3.3 the same distribution.
 
-"I could spin more often."
+Nowhere did we use that $F$ belongs to a lamp ship. We only used that the curve never goes down, runs from 0 to 1 and has the upper value at a jump. In tale 3.3 each random number had a curve with these three properties. Now we have the converse: to each curve with these three properties there is a random number, and one wheel is enough for all of them.
 
-"You could spin until Christmas. On your lid 4.10 is a dot. A dot has no butter."
+## The queue on the wheel
 
-Oliver was silent for a moment. Then he wiped a quarter of the edge clean, painted it black with a piece of coal, and squeezed the times into the other three quarters. "Black means 4.10," he said. "Now it's right."
+Is it enough for the noon ferry too? Its curve is the staircase of tale 3.4, with the heights $\tfrac18$, $\tfrac48$, $\tfrac78$ and 1. The finger goes to the right until it meets the staircase, at the first step that is high enough.
 
-It really was right. The ferryman nodded. "And the people?" he asked.
+| Wheel | up to 1/8 | over 1/8, up to 4/8 | over 4/8, up to 7/8 | over 7/8 |
+|---|---:|---:|---:|---:|
+| Passengers | 0 | 1 | 2 | 3 |
+| Chance | 1/8 | 3/8 | 3/8 | 1/8 |
 
-So Oliver needed a second lid, with nine pieces, for nobody up to eight. The piece for nobody was so narrow that he couldn't draw it. And while he was drawing he thought of the mail boat, which likes the middle of the hour, and of the fee, which likes the beginning. Each of them would need its own lid. The ferryman went to look for more herrings.
+![Figure 5. The staircase of the noon ferry cuts the rim into four pieces. They are the eight tickets of the tea tin.](figs/05-en.svg)
 
-Alice hadn't said anything for some time. She had the first lid in her hand, the one with the black quarter, and she was looking at the wall. The rope lay on the ground there, it went up straight to the brass disc, a quarter high, and then it climbed to the top.
 
-"That's your lid," she said.
 
-"What?"
+At the height $\tfrac12$ something special happens. There the staircase is level, from 1 to 2, and the finger slides along a whole step. "First time" decides: 1. A little higher, and it is 2. So a level piece of the curve becomes a jump on the way back.
 
-"The rope. It has a black quarter as well. *There*, where it goes straight up." She got up. "You're asking the needle *when*. It can't know that, it's never seen a ship. We must ask it for something that it can do."
+## When does one put the kettle on?
 
-"What can it do, then?"
+The hotel cook has no use for rehearsals, but he wants to have hot water for the crew. For him the kettle shall be ready when the ship is in with an even chance. That is the middle of the three hours, he thinks, so 5.40.
 
-"Stop somewhere. Everywhere alike." She was already wiping the edge of the lid with her sleeve, the times and the coal and everything. "From nothing to everything. That's all it knows. It throws a *height*, Oliver. And the rope knows the rest!"
+But by 5.40 the ship is already in with the chance $\tfrac58$, because a quarter of the ships comes on the dot, and this makes the middle earlier. He must go into the curve at the height $\tfrac12$, and this gives 5.10. This value is called the **median**: at least half of the chance lies up to it, and at least half from it on. The piano tuner wants to eat with the crew, and he orders supper for the time at which the ship is in with the chance $\tfrac34$. That is 6.10. And how long must the soup stay warm, so that the ship is in with the chance 0.9? Until 6.46. Each such value is a **quantile**.
 
-## Backwards
+![Figure 6. The same curve, read backwards at three heights: 1/2 for the kettle, 3/4 for the supper, 0.9 for the soup.](figs/06-en.svg)
 
-They made a hundred marks on the edge, and at the top stood the hundred. On the wall Alice drew a hundred small lines with the chalk from her pocket, from the ground up to the highest nail. Then she pushed the needle.
+A median need not be the only one. At noon at least half of the chance lies on "at most 1", and at least half lies on "at least 1". But the same holds for 2, and for all that lies between. If one must name one number, the first time gives the smallest, 1.
 
-It stopped at seventy.
+## And back to the wheel?
 
-She laid her finger on the wall, at height seventy, and went to the right, always at the same height, until her finger bumped into the rope. There she stopped and looked straight down. "Two minutes to six," she said.
+Alice now went the other way. She took a ship that had come in, and read the height of its curve at its arrival. Does a fair number come out again?
 
-"All week we went the other way," said Oliver slowly. "First the time, then up to the rope, then over to the height."
+For the mail boat, yes. Take the height 0.3. The curve of the mail boat climbs from 0 to 1 without a jump, so it passes 0.3 on its way, at about 4.02. A boat that is in by 4.02 gives a height of at most 0.3, and a later boat gives a larger one. How likely is it to be in by 4.02? That is what the curve says at 4.02: 0.3. So the read height is at most 0.3 with the chance 0.3, just like the number of the wheel. With each other $u$ it goes the same way, for each curve without a jump. (If the curve stays level at the height $u$ for a while, take the last moment of the level piece.)
 
-"And now we go home."
+With the lamp ship it fails. Its curve is at least $\tfrac14$ at each arrival, so a height such as 0.1 never comes, and $\tfrac14$ comes with the chance $\tfrac14$. On the wheel, 0.1 and 0.2 both gave 4.10. Whoever starts from 4.10 finds only the height $\tfrac14$, and cannot know which number the wheel had shown.
 
-He pushed the needle himself. Nineteen. He went along the wall at height nineteen, and he had hardly started when he bumped into the piece that goes straight up. He looked down. "Four ten." He tried it at thirteen, without a needle, and at five, and at twenty-four. "They all bump into the same piece! A quarter of all heights. I don't have to paint anything black. It hangs there!"
+![Figure 7. The heights of 60 mail boats are spread from 0 to 1, with gaps, because 60 are few. Those of 60 lamp ships pile up at 1/4, and below it is nothing.](figs/07-en.svg)
 
-"And where the rope is steep, many heights hit it," said Alice, "and where it's flat, none do. That's why it's always right. Not only with this rope."
+## The road so far
 
-They ran over to the staircase. There it went just the same. One came from the left at one's height, bumped into the front of a step, and looked down, and there stood a whole number. It needed no lid with nine pieces. It needed no second lid at all.
+![Figure 8. From the wheel to the ship.](figs/08-en.svg)
 
-Now it is your turn, too. For the first evening the needle had thrown seventy for the ship. For the people it threw seventy-eight. The steps of the staircase end at 0.4, 3.5, 14.5, 36.3, 63.7, 85.5, 96.5, 99.6 and 100, for at most nobody, at most one, and so on up to eight. How many people come?
-
-"Five," said Oliver. "Five people are three crossings with the ferry. She's there at 5.58, each crossing takes an hour... We're back at 8.58!"
-
-"Two minutes before the gong," said the ferryman. He sat down.
-
-![Figure 1. The needle throws a height. Alice goes to the right until she meets the rope, and then she looks down. Low heights all meet the same piece.](figs/7-wall.svg)
-
-"And what if the needle stops at twenty-five exactly?" asked the professor. He had found a bone and was holding it against the light. "There one goes along under the disc, and at the same time the whole rope still lies in front."
-
-Oliver and Alice walked up to the wall. The full disc of brass sat at a quarter, just at the height of the finger. "At the disc it's a quarter already," said Alice. "We take the first moment when the rope is high enough. Four ten."
-
-"The first moment when it's high enough," the professor repeated. He looked satisfied, but that may have been the herring.
-
-## Twenty Sundays
-
-They played one Sunday after the other. Oliver pushed the needle, once for the ship and once for the people. Alice walked along the wall, and the ferryman said when he would have been home, once with the ferry alone and once with the barge. On the second Sunday the ship came at 6.46, and six people stood there. The ferry came back at 9.46.
-
-Nobody said anything. In the ferryman's face one could see that he was lying in the reeds somewhere, with six people and four lamps, far from the nearest door, and it was getting dark.
-
-"With the barge?" asked Alice.
-
-"8.46." He breathed out. "Go on."
-
-On the fifth Sunday he was late again, and on the seventeenth. On the twentieth the needle stopped at exactly twenty-five, and the professor put down his fork so as not to disturb.
-
-![Figure 2. Twenty rehearsed Sundays. The empty rings are the last way home with the ferry alone, and the full dots are the way home with the barge. The red line is the gong.](figs/7-evenings.svg)
-
-"Three out of twenty with the ferry alone," said Oliver. "None with the barge. But it's only twenty. If we play another twenty, it's something else."
-
-"Something else," said the ferryman, "but not something quite different." He was a man who had seen many ships. He went out to look for the towing rope.
-
-The barge is as broad as a barn, and it goes through the water like one. When he had fastened it, his shirt was wet through, and it was only noon.
-
-## The one that counted
-
-At ten past four the chain of the harbour fell, and the ship with the lamps was there. She had been lying behind the chain since three.
-
-On the landing stage stood the baker, the washerwoman and the man from the lamp office. That was all. They waited for ten more minutes, but nobody else came, because the postman had got a letter, and Corlod had said perhaps.
-
-Three lamps would have been two crossings without the barge, and they would have been back at ten past six. With the barge they were back at ten past five. In the middle of the barge sat the cat, alone, and she had a lot of room.
-
-"You didn't need it," said Oliver. He could see how the ferryman's arms were trembling.
-
-The ferryman wrung out his hat. "I'd tow it again," he said.
-
-Oliver thought of a square, and of nine coins. "Yes," he said. "I know."
-
-On the way back the fog came. The baker lit his lamp, to try it. Then the washerwoman lit hers, and then they lit the one that stood next to the ferryman, the big one for the hotel. The fog around the ferry turned yellow. The ferryman began to sing, quite low for his size, and he sang to the other shore, although for once there was nobody to call over.
-
-![Figure 3. Sunday, shortly before five. The barge was not needed.](figs/7-lamps.svg)
+By Sunday half of the town was pushing the wheel. Only the boy with the scrubbing brush had no patience for it. He wrote down thirty-two ships out of his head and laid his sheet between the others, and nobody said a word. Then Alice put two of the sheets side by side. They looked equally late. Can one see from the numbers alone which ships were made up?
 
 ## The mathematical secret
 
-::: verse
-| I do not ask you who you are,
-| nor why, nor what you bring.
-| How many and how late, I ask,
-| and that is everything.
+> Let $F$ be a curve that never goes down, is continuous from the right and goes from 0 to 1. For $0<u<1$ the **quantile function** is
+>
+> $$F^{-1}(u)=\inf\{x:F(x)\ge u\}.$$
+>
+> 1. For each $x$: $F^{-1}(u)\le x$ holds if and only if $u\le F(x)$.
+> 2. If $U$ is uniform on $(0,1)$, then $X=F^{-1}(U)$ has the distribution function $F$.
+> 3. A **median** of $X$ is a number $m$ with $\mathbb P(X\le m)\ge\frac12$ and $\mathbb P(X\ge m)\ge\frac12$. The smallest one is $F^{-1}(\frac12)$.
+> 4. If $X$ has the distribution function $F$ and $F$ is continuous, then $F(X)$ is uniform on $(0,1)$.
 
-*The ferryman's song. He has sung it for thirty years. Oliver and Alice found that this week they had worked for each line of it.*
+How to read the signs: the braces hold all $x$ at which the curve is at least as high as $u$, and $\inf$ is the left end of this set. Here it belongs to the set, so it is the first $x$. The small $-1$ says "backwards" and does not mean $1/F$. The heights 0 and 1 are left out, because some curves come near to them and never reach them. "Uniform on $(0,1)$" means that at most $x$ has the chance $x$ for each $x$ between 0 and 1.
+
+## Alice's notebook
+
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Quantile function | Finger to the right, then down | Turn a chance into a value |
+| At a jump | The first quarter of the wheel | Make a value that comes often |
+| At a level piece | The step from 1 to 2 | See where the way back jumps |
+| Two questions that agree | The orange piece of the rim | Prove that the way is right |
+| Median | The cook's kettle | Name a middle that a lump may pull |
+| From the ship to the wheel | 60 lamp ships, none below 1/4 | Test a curve without jumps |
+
+## Think about it
+
+1. Draw the curve of a fair die with the numbers 1 to 6. What does the finger find there if the wheel stands at 0.4? Which medians does the die have?
+2. A dart hits a round board of radius 1, and equal areas have equal chances. The distance from the centre is at most $r$ with the chance $r^2$. How does one make this distance from the wheel, and what is the median?
+3. Someone reads "for the first time higher than $u$" in place of "at least as high as $u$". What changes at noon for $u=\tfrac12$? Does it change the distribution of the rehearsed queue?
+
+::: {.answers}
+**Answers.** 1. The staircase has the heights $\tfrac16$, $\tfrac26$, $\tfrac36$ and so on. The first one that is at least 0.4 is $\tfrac36$, so the finger gives 3. At most 3 has the chance $\tfrac12$ and at least 4 has it too, so all numbers from 3 to 4 are medians. 2. From $r^2=u$ one gets $r=\sqrt u$: push the wheel and take the root. The median is $\sqrt{\tfrac12}\approx0.71$, because the outer rings have more area. 3. At $u=\tfrac12$ the answer is now 2 and not 1, and the two questions no longer agree there. The distribution stays the same, because the wheel stops at exactly $\tfrac12$ with the chance 0.
 :::
 
-Let $F$ be a distribution function and $u$ a number between nought and one. The **quantile function** gives the first place where $F$ has the height $u$ or more:
+## History notes
 
-$$F^{-1}(u) = \inf \{ x : F(x) \ge u \}.$$
+**A state of sin.** In 1951 John von Neumann wrote about random numbers for the first computers. One of his questions was the one of this tale: how does one get from evenly spread numbers to any other distribution? His answer was the inverse of the distribution function. A person can read it from a table well enough, he said, but for a machine it is likely to be cumbersome, and he looked for tricks with fewer steps. He also warned that whoever wants to make random digits by arithmetic lives in a state of sin, because a calculation always gives the same result. The numbers for our long rows of ships came from such a calculation, and one calls them pseudorandom.
 
-If $F$ is continuous and climbs all the time, this is the ordinary way back. But it also works with jumps and with flat pieces. A jump of $F$ is hit by many heights, and all of them give the same place. A flat piece of $F$ is hit by nobody.
-
-For the ship with the lamps we have $F(t) = \frac{1+t}{4}$ from nought to three hours, with a jump at nought. So
-
-$$F^{-1}(u) = \begin{cases} 0 & \text{for } 0 < u \le \frac14, \\ 4u - 1 & \text{for } \frac14 < u < 1. \end{cases}$$
-
-**The switching rule.** For each $u$ between nought and one, and for each $x$,
-
-$$F^{-1}(u) \le x \quad \text{exactly if} \quad u \le F(x).$$
-
-The first place where the rope is high enough comes at the latest at $x$ exactly if the rope is high enough at $x$. For this one needs the full disc of tale 3.3: at a jump, the upper end counts.
-
-**Why the needle is enough.** Let $U$ be spread evenly between 0 and 1, and let $X = F^{-1}(U)$. Then
-
-$$P(X \le x) = P(U \le F(x)) = F(x).$$
-
-The first step is the switching rule. The second is all that the needle can do: it stops below the height $h$ with the chance $h$. So $X$ has the distribution function $F$, and it was only one line of work. **From a single even needle one gets every distribution that there is.** And each curve that never goes down, is continuous from the right and goes from 0 to 1 belongs to some random variable.
-
-**The middle.** A place with the chance of at least a half on both sides is called a **median**. The smallest one is $F^{-1}(\frac12)$. For the ship it is 5.10, and for the people it is four.
-
-**Is the list right?** One draws a staircase out of the twenty ships. At each ship it climbs by one twentieth. This is the **empirical distribution function**, and it should lie near the rope. In our list it is never further away than 0.09. With more ships it comes nearer, but slowly: for half of the distance one needs about four times as many.
-
-![Figure 4. The twenty ships as stairs, each step one twentieth high, and the rope behind them. The first step is the five ships of 4.10.](figs/7-stairs.svg)
-
-## Try it at home: a machine that talks like your book
-
-Open a book and count the letters of the first twenty words. How many words have at most one letter, how many at most two, how many at most three? From this draw a staircase that goes up to twenty.
-
-Now write the numbers from 1 to 20 on slips and put them into a bag. Draw one. This is the height. Go to the right until you meet the staircase, and read off a length. Put the slip back and draw again, ten times. Then write a sentence whose words have exactly these lengths. It has the rhythm of your book, and it is certainly not in it.
-
-::: {.play #twenty-evenings}
-![](figs/play-still.svg)
-
-**One height, one ship.** The needle has thrown a height. Set the time where the rope is high enough for the first time. There are three ships, then one round with people. After that you may let twenty Sundays run, and twenty more, and watch how the stairs lie down on the rope. *On paper: draw the rope of tale 3.3, 10 centimetres high. Draw slips with the numbers from 1 to 100, and each number is a height in millimetres.*
-:::
-
-## Puzzles
-
-1. The needle stops at 45. When does the ship come? And when does it come if the needle stops at 10?
-2. For a die, $F$ is a staircase with six equal steps. What is $F^{-1}(0.5)$, and what is $F^{-1}(0.51)$? Which numbers could one call the middle?
-3. For the fee of the salt boat we had $F(z) = \sqrt{z/10}$. How does one make a fee out of the height $u$? What does the needle give at 30?
-
-::: answers
-**1.** $4 \cdot 0.45 - 1 = 0.8$ hours, that is 48 minutes, so 4.58. For 10 it is 4.10, because the height 0.1 meets the piece that goes straight up. **2.** It is 3 and 4. Each number from 3 to 4 has a chance of at least a half on both sides, and the quantile function takes the smallest one. **3.** From $\sqrt{z/10} = u$ comes $z = 10u^2$. At 30 this is 0.9 coins. Here one needs only one side, because $u$ is never negative.
-:::
-
-## Where the story is not quite true
-
-On a lid with a hundred marks nobody can never come. The chance for that is 1 in 256, and the lowest mark is already higher. For rare things one needs finer marks. The needle in the theorem has no marks at all, and it never stops exactly at nought or at one.
-
-The twenty Sundays were chosen by the writer, but they are not unusual. If one counts everything exactly, the ferry alone is late with the chance 0.135, and with the barge it is 0.015. In twenty Sundays this gives 2.7 late ones on average, and there were three. So "none with the barge" does not mean "never".
-
-And the ship and the people each got a needle of their own. That is right only if the people do not care how late the ship is. Whoever waits until seven perhaps goes home.
-
-## On the landing
-
-The man from the lamp office stood on the landing stage and counted the coins of Oliver and Alice. It did not take him long. "Five," he said. "The lamp costs ten."
-
-"The other five are with the harbour master," said Oliver.
-
-The man thought about this for some time. Then he wrote on the bill: *Paid, with five tenths.*
-
-"Per what?" asked Alice.
-
-"Per lamp," said the man, a little offended. But he let them have it.
-
-It is not easy to carry a lamp up a hill if two people want to be the one who carries it. First there was soup in the hut, a lot of it, and it was already dark when they started. The ferryman walked with them for a bit. "On Saturday I have the big crossing," he said. "There you'll help me. Either I give you a coin for each passenger, afterwards. Or I give you three coins, now." He scratched his beard. "I don't know myself which is better. What is a crossing worth, if nobody has crossed yet?"
-
-Oliver opened his mouth. Then he remembered the week and shut it again.
-
-"That isn't *how many*," said Alice.
-
-"No," said the ferryman. "I know that I can't ask it with my rope."
-
-They got to the hotel at ten to nine. Bodmur hung up the lamp himself, and he stood under it for a long time and pretended to look at the weather. Then the gong sounded.
-
-On Monday morning the print was in the garden, in the middle of the wet gravel, and Murloda wrote a G. On the hill behind her somebody was hammering. A new sign was going up there, over a door that had not been there on Friday, and a man in a grey coat looked if it hung straight, and then he looked a second time.
-
-*EDMUND & SONS*, it said. *Branch for Perhaps.* And below, in smaller letters: *We insure against the tiger.*
-
-"For how much?" asked Alice.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · A state of sin**
-
-A computer has no needle. It calculates numbers that only look as if they were thrown. John von Neumann wrote about this in 1951: "Any one who considers arithmetical methods of producing random digits is, of course, in a state of sin." In the same article he recommends such a method himself: square a number and take the middle digits. Already in 1947 he had written a letter to Stan Ulam about making other random numbers out of evenly spread ones. The first way in it reads the curve backwards, and it had been Ulam's idea. For the path of a neutron one gets a logarithm in this way. Computers still do it like this today, with better digits.
-
-*Source: J. von Neumann, "Various Techniques Used in Connection with Random Digits", 1951; R. Eckhardt, "Stan Ulam, John von Neumann, and the Monte Carlo Method", Los Alamos Science, Special Issue 1987.*
-:::
-
-::: card
-**Read on · A book with a needle in it**
-
-Charles M. Grinstead and J. Laurie Snell wrote "Introduction to Probability" for people who like to try things out. The first chapter begins with throwing, and only then come the formulas. The second chapter is about densities. There are needles, darts, chords in a circle and many small programs, and one also meets famous people who were wrong. One needs a little calculus for it, but not on the first pages. The second edition was printed by the American Mathematical Society. A version from 2006 is free, and everybody may copy it.
-
-*Source: C. M. Grinstead and J. L. Snell, "Introduction to Probability", 2nd edition, American Mathematical Society; free version of 2006 at math.dartmouth.edu/~prob.*
-:::
-
-::: links
-**Next tale:** 4.1, *The Point Where It Balances*, where a man in a grey coat puts the weights on a rod.
-
-**Look back:** 3.3, *At Most This Late*. There the rope was hung up, and one went from the time to the height.
-
-**A postcard from the station P4** (Stochastic Processes): *"Dear Alice, we also rehearse evenings here. But we throw again for each minute, and each throw begins where the last one stopped. Yesterday our ship went home while we were still throwing."*
-
-**In the Math3 Handbook:** P1, section 3.7, definition `def:quantile-function`, proposition `prop:rv-quantile-switch`, theorem `thm:quantile-transform`, the example `ex:rv-quantile-traffic`, and the pitfall `pit:rv-quantile-inverse`.
-:::
+*Source: J. von Neumann, "Various techniques used in connection with random digits", written down by G. E. Forsythe, National Bureau of Standards, Applied Mathematics Series 12, 1951, pages 36 to 38. We opened a reprint, which prints Series 3, on 31 December 2026.*

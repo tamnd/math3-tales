@@ -1,48 +1,62 @@
-"""The numbers of P1 1.8: one nail from each family, and the pushes that fill the corridor."""
+"""P1 1.8: a round corridor of length 1, families of nails, and copies of a red pattern."""
 from fractions import Fraction as F
 from itertools import product
-from math import isqrt, sqrt
+from math import gcd, sqrt
+
+STRETCH, TURN = (.7, .9), .25
+NAILS, STEP, RED = 12, 3, (3, 10, 5)                     # the small corridor: twelve nails, turns by a quarter
 
 
-def families(n, step):
-    """The families of a ring with n spots, when one may only push by multiples of step."""
-    return sorted({tuple(sorted((s + step * k) % n for k in range(n))) for s in range(step)}) if n % step == 0 else None
+def copies():
+    """The red nails of the small corridor after each of its turns."""
+    return [tuple((v + r) % NAILS for v in RED) for r in range(0, NAILS, STEP)]
 
 
-def tiles(nails, n, step):
-    """True if the pushes of the nails lie on each spot of the ring exactly once."""
-    return sorted((v + step * k) % n for v in nails for k in range(n // step)) == list(range(n))
+def turned(a, b, r):
+    """The stretch from a to b on the ring after a turn by r, as one or two stretches."""
+    a, b = a + r, b + r
+    if b <= 1:
+        return [(a, b)]
+    if a >= 1:
+        return [(a - 1, b - 1)]
+    return [(a, 1), (0, b - 1)]
 
 
-def fam(n, step):
-    return [sorted(set(f)) for f in families(n, step)]
+def fractions(top):
+    """The fractions from 0 up to below 1 in the order of the list."""
+    return [F(p, q) for q in range(1, top + 1) for p in range(q) if gcd(p, q) == 1]
 
 
-# every choice of one nail from each family fills the ring once, and no other set of spots does
-for n, step in ((12, 3), (12, 2), (12, 1), (12, 4)):
-    fs = fam(n, step)
-    good = {tuple(sorted(c)) for c in product(*fs)}
-    assert len(fs) == step and all(len(f) == n // step for f in fs) and all(tiles(c, n, step) for c in good)
-    every = [tuple(i for i in range(n) if m >> i & 1) for m in range(1 << n)]
-    assert {c for c in every if tiles(c, n, step)} == good
-assert F(3, 12) == F(1, 4) and F(2, 12) == F(1, 6)                                # the clock, and the version on paper
+# A nail of the family of k*sqrt(2) is written as (k, f) with a fraction f from 0 up to below 1.
+def place(nail):
+    return (nail[0] * sqrt(2) + float(nail[1])) % 1
 
-# the cat: quarters of the round, and two fifths
-assert sorted({F(k, 4) % 1 for k in range(9)}) == [0, F(1, 4), F(1, 2), F(3, 4)]
-assert [F(2 * k, 5) % 1 for k in range(6)] == [0, F(2, 5), F(4, 5), F(1, 5), F(3, 5), 0]
 
-# no weight fits
-assert 1_000_000 * F(1, 1_000_000) == 1 < 1_000_001 * F(1, 1_000_000) and 4 * F(1, 4) == 1 < 5 * F(1, 4)
+def turn(nail, r):
+    return nail[0], (nail[1] + r) % 1
 
-# pairs of the second puzzle: the way is a half; the other two ways contain the root of two
-assert F(7, 10) - F(2, 10) == F(1, 2) and abs((2 - sqrt(2)) - (sqrt(2) - 1) - (3 - 2 * sqrt(2))) < 1e-12
-assert all(isqrt(2 * q * q)**2 != 2 * q * q for q in range(1, 5000))
 
-assert 19 * 52 == 988                                                              # the Sundays of the officer
-
-# the third picture: five nails that differ by no small fraction, and pushes that never meet
-NAILS = [(sqrt(k) * m) % 1 for k, m in ((2, 1), (3, 1), (5, 1), (7, 1), (11, 1))]
-PUSHES = [F(0), F(1, 2), F(1, 3), F(2, 3), F(1, 4), F(3, 4), F(1, 5), F(2, 5)]
-dots = sorted((v + float(r)) % 1 for v in NAILS for r in PUSHES)
-assert min(b - a for a, b in zip(dots, dots[1:], strict=False)) > 1e-3
-if __name__ == '__main__': print('P1 1.8: all numbers agree', len(dots), 'dots')
+if __name__ == '__main__':
+    parts = turned(*STRETCH, TURN)
+    assert [tuple(round(v, 9) for v in p) for p in parts] == [(.95, 1), (0, .15)]
+    assert abs(sum(b - a for a, b in parts) - .2) < 1e-9
+    assert copies() == [(3, 10, 5), (6, 1, 8), (9, 4, 11), (0, 7, 2)]
+    assert sorted(v for c in copies() for v in c) == list(range(NAILS))
+    # any choice of one nail from each family does it, not only this one
+    for red in product(*[range(f, NAILS, STEP) for f in range(STEP)]):
+        assert sorted((v + r) % NAILS for v in red for r in range(0, NAILS, STEP)) == list(range(NAILS))
+    # families
+    assert F(5, 6) - F(1, 3) == F(1, 2) and F(1, 3) + F(1, 4) == F(7, 12)
+    assert (round(sqrt(2) - 1, 4), round(sqrt(2) - 1 + .25, 4), round(sqrt(2) - 1.25, 4)) == (.4142, .6642, .1642)
+    # the two halves of the reason, tried with exact numbers on eleven families
+    red = {k: (k, F((7 * k) % 5, 5)) for k in range(-5, 6)}
+    some = fractions(12)
+    for k, f in product(red, some):
+        nail = (k, f)
+        way = (f - red[k][1]) % 1                         # from the red nail of the family forward to this one
+        assert 0 <= way < 1 and turn(red[k], way) == nail
+        hits = [(j, r) for j in red for r in {*some, way} if turn(red[j], r) == nail]
+        assert hits == [(k, way)]
+    # the box
+    assert 1001 * F(1, 1000) > 1 and 11 * F(1, 10) > 1 and 5 * F(1, 4) > 1
+    print('ok')
