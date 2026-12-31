@@ -131,7 +131,7 @@ Alice viết bài thơ bằng cây bút chì ướt, trong khi bà Brennisk lắ
 | Đảo nào cũng đọc một tờ báo chung.
 :::
 
-Chiều tối thì sương tan. Trên cây cầu dẫn sang Đảo Cá, giáo sư Abel đang đứng với chiếc cần câu. Ông đứng đó từ sáng, và chẳng câu được con nào. Vậy mà sáng hôm sau, khắp các đảo đều bàn tán chuyện ấy. Đảo nào nghe được tin đầu tiên, và đảo nào nghe sau cùng?
+Chiều tối thì sương tan. Trên Đảo Cá, giáo sư Abel vẫn đứng với chiếc cần câu. Ông đứng đó từ sáng, và chẳng câu được con nào. Vậy mà sáng hôm sau, khắp các đảo đều bàn tán chuyện ấy. Đảo nào nghe được tin đầu tiên, và đảo nào nghe sau cùng?
 
 ## Bí mật toán học
 

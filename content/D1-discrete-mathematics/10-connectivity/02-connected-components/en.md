@@ -135,7 +135,7 @@ Alice wrote her poem with a wet pencil, while Brennisk listened for the bell of 
 |     So one knows me and you.
 :::
 
-In the evening the fog lifted. On the bridge to Fish Isle stood Professor Abel with his fishing rod. He had been there all day, and he had caught nothing at all. By the next morning all the islands were talking about it. Which island hears such a thing first, and which one last?
+In the evening the fog lifted. On Fish Isle stood Professor Abel with his fishing rod. He had been there all day, and he had caught nothing at all. By the next morning all the islands were talking about it. Which island hears such a thing first, and which one last?
 
 ## The mathematical secret
 
