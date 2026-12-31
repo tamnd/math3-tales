@@ -15,15 +15,15 @@ How much of a curve can there be in one of its points?
 
 The copyist first explained how the drawing had been made. The horn lies on its side, and the $x$ axis runs through its middle. The curve gives the radius of the horn at each place. One unit is ten centimetres in both directions. The nail was at $x=0$. The narrow end, where the needle sits, is at $x=-2$, and the wide mouth is at $x=1$.
 
-![Figure 1. The horn, the old drawing on its nail, and what the mice left of it.](figs/01-en.svg)
+![Figure 1. The horn, the wall after the winter, and the pencil line on one of the scraps.](figs/01-en.svg)
 
 Then she put a strong glass over the scrap and began to read. The line passed the nail at the height $1$, so the horn has a radius of ten centimetres there. It went up with the slope $1$, and this is what Chapter 7 calls the derivative. To the right the line became steeper, and it did so at a rate of $1$: if this went on, the slope would be greater by $1$ after one unit. That is the derivative of the slope, the second derivative. She called it the **bend**. And the bend was changing too, again at the rate $1$, and this is the third derivative.
 
-Nobody else in the room could see that last number. It took patience, the copyist said, and good lunch. She read a few more numbers, and each of them was $1$. So she wrote on a slip of paper:
+Nobody else in the room could see that last number. It took patience, the copyist said, and a good lunch. She read eight numbers in all, and each of them was $1$. The first five she wrote on a slip of paper:
 
 $$\text{height }1,\quad\text{slope }1,\quad\text{bend }1,\quad\text{third number }1,\quad\text{fourth number }1.$$
 
-She had seen these numbers before. There is one curve whose derivative is the curve itself, the curve $e^x$, and at $x=0$ its height and all its derivatives are $1$. (Chapter 16 proves this. Here we take it on trust.) But the slip was enough for her. She did not need the name.
+She had seen these numbers before. There is a number $e$, about $2.718$, and the curve of its powers $e^x$ is its own derivative. So at $x=0$ its height and all its derivatives are $1$. (Chapter 16 proves this. Here we take it on trust.) But for her work the slip was enough.
 
 ## A floor, a ramp and a mistake
 
@@ -52,7 +52,7 @@ What about the third number? The slope of $x^3$ is $3x^2$, its bend is $6x$, and
 | $x^3$ | 0 | 0 | 0 | 6 | 0 |
 | $x^4$ | 0 | 0 | 0 | 0 | 24 |
 
-Each power says one number and is silent about all others. Before its turn there is still an $x$ in the derivative, and at the nail this is $0$. After its turn nothing is left. So nobody disturbs anybody: one can choose the piece with $x^3$ for the third number alone, and all earlier numbers stay as they were.
+Each power says one number and is silent about all others. Before its turn there is still an $x$ in the derivative, and at the nail this is $0$. After its turn nothing is left. So one can choose the piece with $x^3$ for the third number alone, and all earlier numbers stay as they were.
 
 ::: {.verse}
 **An Interview with the Cube**
@@ -76,11 +76,11 @@ This is called the **Taylor polynomial**. The copy $T_n$ uses the height and the
 
 $$T_n(x)=f(0)+f'(0)\,x+\frac{f''(0)}{2!}x^2+\cdots+\frac{f^{(n)}(0)}{n!}x^n,$$
 
-where $f^{(n)}$ is the derivative number $n$. It has the same height and the same first $n$ derivatives at the nail as the curve, and no other polynomial of degree at most $n$ has them all. If the nail is at $a$ and not at $0$, then the way from the nail, $x-a$, takes the place of $x$.
+where $f'$ is the slope, $f''$ the bend, and $f^{(n)}$ the derivative number $n$. It has the same height and the same first $n$ derivatives at the nail as the curve. No other polynomial of degree at most $n$ has them all, and Oliver will soon help us to see why. If the nail is at $a$ and not at $0$, then the way from the nail, $x-a$, takes the place of $x$.
 
 ## The horn grows
 
-Now the copyist could build. A better copy does not begin again. It is the old copy and one more piece.
+Now the copyist could build. For a better copy she kept the old one and added one more piece.
 
 | Copy | At the needle | At $x=-1$ | At the mouth |
 |---|---:|---:|---:|
@@ -99,15 +99,15 @@ With $T_7$ the drawing was right everywhere to less than a millimetre, and the l
 
 ## Two more orders
 
-Oliver did not trust it yet. He turned his back, drew a secret curve, and let the copyist see it only through the glass, at $x=1$. She read $1,3,6,6$, and after that only zeros. She divided by $1,1,2,6$, wrote $u$ for the way $x-1$ from the nail, and had
+Oliver did not trust it yet. He turned his back and drew a secret curve. He gave away only that it was a polynomial of degree three, and let the copyist see it through the glass, at $x=1$. She read $1,3,6,6$. She divided by $1,1,2,6$, wrote $u$ for the way $x-1$ from the nail, and had
 
 $$1+3u+3u^2+u^3=(1+u)^3=x^3.$$
 
-This was Oliver's curve, and it was not only near it. It was the same curve, at each place, even a mile away. The curve $x^3$ is a polynomial. If one puts $x=1+u$ into any polynomial and multiplies out, one has a sum of powers of $u$, and each of its coefficients is told by one number at the nail. So a polynomial of degree at most $n$ is its own copy $T_n$. All of it is in the scrap.
+This was Oliver's curve, and it was not only near it. It was the same curve, at each place, even a mile away. If one puts $x=1+u$ into any polynomial and multiplies out, one has a sum of powers of $u$, and each of its coefficients is told by one number at the nail. So two polynomials of degree at most $n$ with the same numbers are one and the same, and a polynomial of degree at most $n$ is its own copy $T_n$.
 
 ![Figure 4. Oliver's curve in grey, with the nail at 1. The ramp and the bowl leave it. The copy with the third number is the curve itself.](figs/04-en.svg)
 
-The second order was a slide for a park, and the numbers at the nail were $1,1,2,6,24$. They look harmless. Divided by $1,1,2,6,24$ they give
+The second order was a slide for a park, and the numbers at the nail were $1,1,2,6,24$. Divided by $1,1,2,6,24$ they give
 
 $$1+x+x^2+x^3+x^4.$$
 
@@ -121,13 +121,17 @@ But the slide was the curve $\frac1{1-x}$. It gets steeper and steeper towards a
 | $T_4$ | 1.9375 | 31 |
 | The slide | 2 | −1 |
 
-![Figure 5. The slide in grey. Up to the wall the copies follow it better and better. Behind the wall each new number makes them worse.](figs/05-en.svg)
+![Figure 5. The slide in grey. Between the nail and the wall each new number makes the copies better, but close to the wall only slowly. Behind the wall it makes them worse.](figs/05-en.svg)
 
-At $x=\frac12$ each new number halves the mistake. At $x=2$ each new number makes it larger. The mistake has a name: the **remainder** $R_n(x)$ is the curve minus its copy, $f(x)-T_n(x)$. For the slide one can write it down, because in $(1-x)(1+x+x^2+x^3)$ everything cancels up to $1-x^4$. If this is divided by $1-x$, one sees
+At $x=\frac12$ each new number halves the mistake. At $x=2$ each new number makes it larger. The mistake has a name: the **remainder** $R_n(x)$ is the curve minus its copy, $f(x)-T_n(x)$. For the slide one can write it down. Multiply $T_3$ by $1-x$, and nearly everything cancels:
+
+$$(1+x+x^2+x^3)-(x+x^2+x^3+x^4)=1-x^4.$$
+
+If this is divided by $1-x$, one sees
 
 $$\frac1{1-x}-T_3(x)=\frac{x^4}{1-x}.$$
 
-For a small $x$ the fourth power is tiny, for $x=2$ it is $16$. So the copy is always made at the nail, and how far it holds is another question. It holds everywhere for a polynomial, as far as you like for the horn if you take enough numbers, and for the slide not even up to $x=2$. That it holds for the horn we have only seen in a table. The next tale gives the reason.
+For a small $x$ the fourth power is tiny, for $x=2$ it is $16$. The powers of $x$ go to zero only between $-1$ and $1$, so the copies of the slide are of use only there. The copy is always made at the nail, and how far it holds is another question. It holds everywhere for a polynomial, for the horn as far as you like if you take enough numbers, and for the slide less than one unit to each side. That it holds for the horn we have only seen in a table. The next tale gives the reason.
 
 What is this good for? A machine that can only add and multiply cannot do $e^x$. But it can do $T_7$. Many programs work out such curves from polynomials, near a well-chosen nail.
 
@@ -143,8 +147,8 @@ What is this good for? A machine that can only add and multiply cannot do $e^x$.
 | The third one bends it. With one more
 |     It follows like a seam.
 |
-| But do not hang it in its frame
-|     Among the others all
+| But do not put it in its frame
+|     And hang it in the hall
 | Before you know how far it came
 |     And where it starts to fall.
 :::

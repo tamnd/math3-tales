@@ -17,21 +17,21 @@ Trước hết bà kể bản vẽ cũ được dựng ra sao. Chiếc loa nằm
 
 ![Hình 1. Chiếc loa kèn, bức tường sau mùa đông, và nét chì trên một mẩu giấy còn sót.](figs/01-vi.svg)
 
-Rồi bà đặt kính lúp lên mẩu giấy và bắt đầu đọc. Nét chì đi qua lỗ đinh ở độ cao $1$, vậy chỗ ấy loa có bán kính mười xentimét. Nét chì đi lên với độ dốc $1$. Độ dốc này chính là đạo hàm ở Chương 7. Càng sang phải nét chì càng dốc, và mức tăng ấy cũng là $1$: cứ tăng đều như vậy thì đi hết một đơn vị, độ dốc lớn thêm $1$. Đó là đạo hàm của độ dốc, tức đạo hàm cấp hai. Bà gọi nó là **độ uốn**. Độ uốn cũng đang thay đổi, lại với mức $1$, và đó là đạo hàm cấp ba.
+Rồi bà đặt kính lúp lên mẩu giấy và bắt đầu đọc. Nét chì đi qua lỗ đinh ở độ cao $1$, vậy chỗ ấy loa có bán kính mười xentimét. Nét chì đi lên với độ dốc $1$. Độ dốc này chính là đạo hàm ở Chương 7. Càng sang phải nét chì càng dốc: nếu cứ tăng đều như ở đây thì đi hết một đơn vị, độ dốc thêm $1$. Đó là đạo hàm của độ dốc, tức đạo hàm cấp hai. Bà gọi nó là **độ uốn**. Độ uốn cũng đổi, và cứ tăng đều như ở đây thì đi một đơn vị nó lại thêm $1$. Con số $1$ này là đạo hàm cấp ba.
 
-Con số cuối này cả phòng không ai khác nhìn ra. Bà bảo chỉ cần kiên nhẫn, và ăn trưa cho tử tế. Bà đọc thêm vài số nữa, số nào cũng là $1$, rồi ghi lên một mảnh giấy:
+Con số cuối này, cả phòng chỉ mình bà nhìn ra. Bà bảo chỉ cần kiên nhẫn, và ăn trưa cho tử tế. Bà đọc được cả thảy tám số, số nào cũng là $1$, rồi ghi năm số đầu lên một mảnh giấy:
 
 $$\text{độ cao }1,\quad\text{độ dốc }1,\quad\text{độ uốn }1,\quad\text{số thứ ba }1,\quad\text{số thứ tư }1.$$
 
-Những số này bà từng gặp. Có một đường cong mà đạo hàm lại bằng chính nó, là đường $e^x$. Tại $x=0$, độ cao và mọi đạo hàm của nó đều bằng $1$. (Chương 16 sẽ chứng minh, ở đây ta tạm tin.) Nhưng với bà, mảnh giấy ghi số là đủ rồi, tên gọi để sau cũng được.
+Những số này bà từng gặp. Có một số $e$, khoảng $2{,}718$, và đường cong $e^x$ vẽ các lũy thừa của nó có đạo hàm bằng chính nó. Vậy tại $x=0$, độ cao và mọi đạo hàm của đường này đều bằng $1$. (Chương 16 sẽ chứng minh, ở đây ta tạm tin.) Nhưng để làm việc thì bà chỉ cần mảnh giấy ghi số.
 
 ## Một vạch ngang, một vạch dốc và một chỗ nhầm
 
-Nếu chỉ dùng độ cao, bà vẽ được một vạch ngang, và chiếc loa thành một khúc ống máng. Thêm độ dốc thì được vạch dốc $1+x$, tức tiếp tuyến. Gần cây đinh, vạch này khá đúng. Nhưng tại $x=-1$ bán kính đã bằng $0$, loa tịt hẳn. Sang trái nữa thì bán kính còn nhỏ hơn không, bác thợ thiếc chẳng biết phải gõ từ phía nào.
+Nếu chỉ dùng độ cao, bà vẽ được một vạch ngang, và chiếc loa thành một khúc ống máng. Thêm độ dốc thì được vạch dốc $1+x$, tức tiếp tuyến. Gần cây đinh, vạch này khá đúng. Nhưng tại $x=-1$ bán kính đã bằng $0$, loa tịt hẳn. Sang trái nữa thì bán kính còn nhỏ hơn $0$, bác thợ thiếc chẳng biết phải gõ từ phía nào.
 
-Vậy phải đưa độ uốn vào. Cần thêm một mảnh mà vẫn giữ nguyên độ cao và độ dốc ở chỗ cây đinh. Mảnh $x^2$ làm được việc này: tại $x=0$ nó bằng $0$ và nằm ngang. Oliver thấy độ uốn là $1$ nên viết ngay $1+x+1\cdot x^2$, rồi hỏi mượn giấy gói. Alice thì tìm một chỗ để thử: cách cây đinh một xentimét về bên phải.
+Vậy phải đưa độ uốn vào. Cần thêm một mảnh mà vẫn giữ nguyên độ cao và độ dốc ở chỗ cây đinh. Mảnh $x^2$ làm được việc này: tại $x=0$ nó bằng $0$ và nằm ngang. Oliver thấy độ uốn là $1$ nên viết ngay $1+x+1\cdot x^2$, rồi xin luôn giấy để gói hàng. Alice thì tìm một chỗ để thử: cách cây đinh một xentimét về bên phải.
 
-| Cách đinh 1 cm về bên phải, $x=0{,}1$ | Bán kính (cm) | Sai số |
+| Cách đinh 1 cm về bên phải, $x=0{,}1$ | Bán kính (cm) | Phần sai |
 |---|---:|---:|
 | Chiếc loa | 11,052 | |
 | Vạch dốc $1+x$ | 11,000 | thiếu 0,052 |
@@ -57,14 +57,14 @@ Mỗi lũy thừa lên tiếng đúng một lần, ở mọi cột khác thì im
 ::: {.verse}
 **Phỏng vấn ngài x mũ ba**
 
-| Hỏi: "Ngài cao bao nhiêu?"
-|     Lặng im. Hỏi độ dốc,
-| Độ uốn, hỏi đủ điều,
-|     Chỉ nghe ngài ngáy khọc.
+| Hỏi cao, ngài chẳng đáp.
+|     Hỏi dốc, ngài làm thinh.
+| Hỏi uốn, ngài vẫn ngáy
+|     Khò khò có một mình.
 |
 | Đến số thứ ba: "Sáu!"
 |     Ngài đáp, rồi ngủ khì.
-| Mỗi lũy thừa một số,
+| Ngài mũ tư: "Hăm bốn!"
 |     Ngoài ra chẳng nói gì.
 :::
 
@@ -76,7 +76,7 @@ $$1+x+\frac{x^2}{2}+\frac{x^3}{6}+\frac{x^4}{24}.$$
 
 $$T_n(x)=f(0)+f'(0)\,x+\frac{f''(0)}{2!}x^2+\cdots+\frac{f^{(n)}(0)}{n!}x^n,$$
 
-trong đó $f^{(n)}$ là đạo hàm cấp $n$. Tại cây đinh, bản chép có cùng độ cao và cùng $n$ đạo hàm đầu tiên với đường cong, và trong các đa thức bậc không quá $n$ thì chỉ một mình nó có đủ cả. Nếu cây đinh ở $a$ chứ không ở $0$, ta thay $x$ bằng $x-a$, tức quãng đi tính từ cây đinh.
+trong đó $f'$ là độ dốc, $f''$ là độ uốn, $f^{(n)}$ là đạo hàm cấp $n$. Tại cây đinh, bản chép có cùng độ cao và cùng $n$ đạo hàm đầu tiên với đường cong. Trong các đa thức bậc không quá $n$, chỉ có một đa thức như thế. Vì sao thì lát nữa Oliver sẽ giúp ta thấy. Nếu cây đinh ở $a$ chứ không ở $0$, ta thay $x$ bằng $x-a$, tức quãng đi tính từ cây đinh.
 
 ## Chiếc loa dài dần
 
@@ -99,15 +99,15 @@ Với $T_7$, bản vẽ sai chưa tới một milimét ở mọi chỗ, mà nét
 
 ## Thêm hai đơn hàng
 
-Oliver vẫn chưa tin. Cậu quay lưng lại, vẽ một đường cong bí mật, rồi chỉ cho bà nhìn qua kính lúp tại $x=1$. Bà đọc được $1$, $3$, $6$, $6$, sau đó toàn số $0$. Bà chia cho $1$, $1$, $2$, $6$, gọi $u$ là quãng $x-1$ tính từ cây đinh, và viết
+Oliver vẫn chưa tin. Cậu quay lưng lại, vẽ một đường cong bí mật. Cậu chỉ tiết lộ đó là một đa thức bậc ba, rồi cho bà nhìn qua kính lúp tại $x=1$. Bà đọc được $1$, $3$, $6$, $6$. Bà chia cho $1$, $1$, $2$, $6$, gọi $u$ là quãng $x-1$ tính từ cây đinh, và viết
 
 $$1+3u+3u^2+u^3=(1+u)^3=x^3.$$
 
-Đúng là đường cong của Oliver, và lần này không phải "gần đúng". Hai đường trùng nhau ở mọi chỗ, đi xa cả cây số vẫn trùng. Lý do là $x^3$ vốn là một đa thức. Lấy đa thức nào cũng vậy, thay $x=1+u$ rồi nhân ra, ta được một tổng các lũy thừa của $u$, và mỗi hệ số được một con số ở chỗ cây đinh cho biết. Cho nên một đa thức bậc không quá $n$ là bản chép $T_n$ của chính nó. Cả đường cong nằm gọn trong mẩu giấy.
+Đúng là đường cong của Oliver, và lần này không phải "gần đúng". Hai đường trùng nhau ở mọi chỗ, đi xa cả cây số vẫn trùng. Lấy đa thức nào cũng vậy, thay $x=1+u$ rồi nhân ra, ta được một tổng các lũy thừa của $u$, và mỗi hệ số được một con số ở chỗ cây đinh cho biết. Cho nên hai đa thức bậc không quá $n$ có cùng các con số ấy thì là một, và một đa thức bậc không quá $n$ là bản chép $T_n$ của chính nó.
 
 ![Hình 4. Đường cong của Oliver màu xám, đinh đóng ở 1. Vạch dốc và cái bát đều rời khỏi đường cong. Bản có thêm số thứ ba thì trùng với nó.](figs/04-vi.svg)
 
-Đơn hàng thứ hai là chiếc cầu trượt cho công viên, các số ở chỗ cây đinh là $1$, $1$, $2$, $6$, $24$. Trông rất hiền. Chia cho $1$, $1$, $2$, $6$, $24$ thì được
+Đơn hàng thứ hai là chiếc cầu trượt cho công viên, các số ở chỗ cây đinh là $1$, $1$, $2$, $6$, $24$. Chia cho $1$, $1$, $2$, $6$, $24$ thì được
 
 $$1+x+x^2+x^3+x^4.$$
 
@@ -121,15 +121,19 @@ Nhưng chiếc cầu trượt lại là đường $\frac1{1-x}$. Càng gần b�
 | $T_4$ | 1,9375 | 31 |
 | Cầu trượt | 2 | −1 |
 
-![Hình 5. Chiếc cầu trượt màu xám. Trước bức tường, các bản chép bám theo mỗi lúc một sát. Sau bức tường, thêm số chỉ làm chúng sai thêm.](figs/05-vi.svg)
+![Hình 5. Chiếc cầu trượt màu xám. Từ cây đinh tới bức tường, thêm một số thì bản chép sát hơn, nhưng gần tường thì chỉ sát thêm từng chút. Sau bức tường, thêm số lại làm chúng sai thêm.](figs/05-vi.svg)
 
-Tại $x=\frac12$, thêm một số thì sai số giảm một nửa. Tại $x=2$, thêm một số thì sai số lại lớn lên. Phần sai này có tên: **phần dư** $R_n(x)$ là đường cong trừ bản chép, $f(x)-T_n(x)$. Với cầu trượt ta viết hẳn ra được, vì trong tích $(1-x)(1+x+x^2+x^3)$ mọi thứ triệt tiêu, chỉ còn $1-x^4$. Chia cho $1-x$, ta thấy
+Tại $x=\frac12$, thêm một số thì phần sai giảm một nửa. Tại $x=2$, thêm một số thì phần sai lại lớn lên. Phần sai này có tên trong toán học: **phần dư** $R_n(x)$ là đường cong trừ bản chép, $f(x)-T_n(x)$. Với cầu trượt ta viết hẳn ra được. Nhân $T_3$ với $1-x$, gần như mọi thứ triệt tiêu:
+
+$$(1+x+x^2+x^3)-(x+x^2+x^3+x^4)=1-x^4.$$
+
+Chia cho $1-x$, ta thấy
 
 $$\frac1{1-x}-T_3(x)=\frac{x^4}{1-x}.$$
 
-Khi $x$ nhỏ, lũy thừa bốn bé tí, còn tại $x=2$ nó là $16$. Vậy bản chép được làm ngay ở chỗ cây đinh, còn nó đúng tới đâu lại là một câu hỏi khác. Với đa thức, nó đúng ở mọi chỗ. Với chiếc loa, muốn đúng xa bao nhiêu cũng được, miễn là dùng đủ nhiều số. Với cầu trượt, nó không tới nổi $x=2$. Riêng điều nói về chiếc loa, ta mới chỉ thấy trong bảng. Lý do để dành cho truyện sau.
+Khi $x$ nhỏ, lũy thừa bốn bé tí, còn tại $x=2$ nó là $16$. Các lũy thừa của $x$ chỉ giảm dần về $0$ khi $x$ nằm giữa $-1$ và $1$, nên các bản chép của cầu trượt chỉ dùng được ở đó. Bản chép nào cũng được làm ngay ở chỗ cây đinh, còn nó đúng tới đâu lại là một câu hỏi khác. Với đa thức, nó đúng ở mọi chỗ. Với chiếc loa, muốn đúng xa bao nhiêu cũng được, miễn là dùng đủ nhiều số. Với cầu trượt, nó đúng chưa đầy một đơn vị về mỗi phía. Riêng điều nói về chiếc loa, ta mới chỉ thấy trong bảng. Lý do để dành cho truyện sau.
 
-Tất cả những thứ này để làm gì? Một cái máy chỉ biết cộng và nhân thì không tính nổi $e^x$. Nhưng $T_7$ thì nó tính được. Nhiều chương trình máy tính đã tính các đường cong loại này bằng đa thức, ở gần một cây đinh chọn khéo.
+Tất cả những thứ này để làm gì? Một cái máy chỉ biết cộng và nhân thì không tính nổi $e^x$. Nhưng $T_7$ thì nó tính được. Nhiều chương trình máy tính vẫn tính các đường cong loại này bằng đa thức, quanh một cây đinh khéo chọn.
 
 ## Con đường đã đi
 
@@ -139,12 +143,12 @@ Tất cả những thứ này để làm gì? Một cái máy chỉ biết cộn
 **Bài ca của người sao chép**
 
 | Độ cao: một vạch nằm ngang.
-| Thêm vào độ dốc, vạch bàng hoàng nghiêng.
+| Thêm vào độ dốc, vạch sang thế nghiêng.
 | Uốn cong thì lại bám liền,
 | Cứ thêm một số, thêm miền giống nhau.
 |
-| Khoan treo, hãy đợi hồi lâu:
-| Chưa hay bản chép tới đâu thì lầm.
+| Khoan treo, hãy hỏi một câu:
+| Bản này đúng được tới đâu thì ngừng?
 :::
 
 Tối hôm ấy chiếc máy hát lại hát. Euclid được trả về nhà cùng với cái loa, còn lũ chuột viết thư nói rằng xưa nay chúng vẫn quý chú.

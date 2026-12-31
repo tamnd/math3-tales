@@ -40,14 +40,14 @@ def left(n, line=.01):
     return k / 1000
 
 
-REACH = {n: round(10 * reach(n), 1) for n in range(1, 6)}  # centimetres
+REACH = {n: round(10 * reach(n), 1) for n in (1, 2, 3, 4, 5, 7)}  # centimetres
 LEFT = {n: round(10 * left(n), 1) for n in (1, 2, 3, 5, 7)}
 
 if __name__ == '__main__':
     assert round(exp(1), 3) == 2.718 and round(exp(-1), 3) == .368 and round(exp(-2), 3) == .135
     assert [round(horn(n, 1), 3) for n in range(1, 6)] == [2, 2.5, 2.667, 2.708, 2.717]
     assert [round(horn(n, -1), 3) for n in range(1, 6)] == [0, .5, .333, .375, .367]
-    assert REACH == {1: 1.4, 2: 3.8, 3: 6.8, 4: 10.0, 5: 13.4}
+    assert REACH == {1: 1.4, 2: 3.8, 3: 6.8, 4: 10.0, 5: 13.4, 7: REACH[7]} and REACH[7] > 10
     # both ends within a pencil line, one millimetre: not yet with 6, but with 7
     assert abs(horn(6, -2) - exp(-2)) > .01 > abs(horn(7, -2) - exp(-2)) and abs(horn(7, 1) - exp(1)) < .01
     assert all(abs(horn(7, i / 100) - exp(i / 100)) < .01 for i in range(-200, 101))

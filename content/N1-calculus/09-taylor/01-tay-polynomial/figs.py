@@ -67,7 +67,7 @@ def draw(lang, t, num):
     s.text(x0 - 8, y0 - u - 10, t['nail'], at='end')
     s.text(x0 + 5, y0 - 20, t['ten'], at='start', size=14)
     for k in (-2, -1, 1):
-        s.text(x0 + k * u - (14 if k == 1 else 0), y0 + (42 if k < 0 else 22), num(k), GREY, size=14)
+        s.text(x0 + k * u - (14 if k == 1 else 0), y0 + 42, num(k), GREY, size=14)
     s.text(x0 - 2 * u, y0 - 22, t['needle'], size=15)
     s.text(x0 + u, 28, t['mouth'], size=15)
     s.text(x0 - 40, 345, t['horn'], bold=True)
@@ -115,15 +115,15 @@ def draw(lang, t, num):
     s.curve(line(lambda x: 1 + x + x * x), ORANGE, 2.5)
     s.curve(line(lambda x: horn(2, x)), BLUE, 2.5)
     s.dot(*p(0, 10), ORANGE, 6)
-    s.text(p(2, 12.4)[0] + 10, p(2, 12.4)[1] + 2, t['oliver'], at='start')
-    s.text(p(2, 12.2)[0] + 10, p(2, 12.2)[1] - 1, t['true'], at='start')
-    s.text(p(2, 12.2)[0] + 10, p(2, 12.2)[1] + 18, t['half'], at='start', size=14)
+    s.text(p(2, 12.4)[0] + 10, p(2, 12.4)[1] + 2, t['oliver'], ORANGE, at='start')
+    s.text(p(2, 12.2)[0] + 10, p(2, 12.2)[1] - 1, t['true'], GREY, at='start')
+    s.text(p(2, 12.2)[0] + 10, p(2, 12.2)[1] + 18, t['half'], BLUE, at='start', size=14)
     s.text(p(2, 12)[0] + 10, p(2, 12)[1] + 18, t['ramp'], at='start')
     s.save('02', lang, t['title2'])
 
     # 3. four copies
     s = Sheet(700, 300)
-    for k, n in enumerate((1, 2, 3, 5)):
+    for k, n in enumerate((1, 2, 3, 7)):
         x0, y0, u = 122 + 172 * k, 190, 48
         p = lambda x, y: (x0 + u * x, y0 - u * y)
         s.line(*p(-2.1, 0), *p(1.15, 0), GREY, 1.5)
@@ -131,10 +131,10 @@ def draw(lang, t, num):
         s.curve([p(i / 20, horn(n, i / 20)) for i in range(-40, 21)], BLUE, 2.5)
         s.line(*p(-LEFT[n] / 10, 0), *p(min(REACH[n], 10) / 10, 0), ORANGE, 6)
         s.dot(*p(0, 1), ORANGE, 5)
-        s.text(x0 - 40, 60, f'T{"₀₁₂₃₄₅"[n]}', size=20, bold=True)
+        s.text(x0 - 40, 60, f'T{"₀₁₂₃₄₅₆₇"[n]}', size=20, bold=True)
         if k == 0:
             s.text(*p(-1.95, .42), t['needle'], size=14, at='middle')
-            s.text(p(1, 0)[0], y0 + 22, t['mouth'], size=14)
+            s.text(p(1, 0)[0] + 12, y0 + 22, t['mouth'], size=14, at='end')
     s.text(350, 285, t['holds'])
     s.save('03', lang, t['title3'])
 
