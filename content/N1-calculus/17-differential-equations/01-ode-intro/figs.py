@@ -7,28 +7,28 @@ from sums import LONG, STARTS, WIDE, path, rule, trough
 TEXT = {
     'en': dict(
         west='west wall', east='grating', north='north', x='x (m)', y='y (m)', one='one cork, enlarged', a='1 m east', b='y − x', c='metres north', at='here x = 1 and y = 3,', so='so y − x = 2',
-        first='expected from', arrow='the first arrow', real='the real ways', hat='Oliver and his hat', four='4 m', oliver="Oliver's cork", alice="Alice's cork", start='dropped at', stick='the stick y = x + 1',
-        up='carried to the north', down='turns to the south', stay='stays on it', flat='y = x: all stripes lie flat', along='y = x + 1: along the line', steep='y = x + 2: slope 2', low='y = x − 1: slope −1',
+        first='expected from', arrow='the first arrow', real='the real paths', hat='Oliver and his hat', four='4 m', oliver="Oliver's cork", alice="Alice's cork", start='dropped at', stick='the stick y = x + 1',
+        up='further and further north', down='falls behind the stick', stay='stays on it', flat='y = x: all stripes lie flat', along='y = x + 1: along the line', steep='y = x + 2: slope 2', low='y = x − 1: slope −1',
         copy='always the same distance', trough="the rule: y' = 2x",
-        rule=("The rule y' = y − x", 'one direction for each place'), many=('A family of curves', 'x + 1 + C eˣ'), pick=('The start', 'gives the number C'), outs=[('C > 0', 'to the north'), ('C = 0', 'along the stick'), ('C < 0', 'to the south')],
-        titles=['A basin seen from above, 3 metres long and 7 metres wide, with a small line at each half metre. The lines point upwards at the top left and downwards at the bottom right. Beside it one cork is enlarged',
+        rule=("The rule y' = y − x", 'one direction for each place'), many=('A family of curves', 'x + 1 + C eˣ'), pick=('The start', 'gives the number C'), outs=[('C > 0', 'away to the north'), ('C = 0', 'along the stick'), ('C < 0', 'behind the stick')],
+        titles=['A basin seen from above, 3 metres from west to east and 7 metres from south to north, with a small line at each half metre. The lines point upwards at the top left and downwards at the bottom right. Beside it one cork is enlarged',
                 'The same basin. From 0.9 and 1.1 at the west wall two dashed straight lines go to 3.6 and 4.4, and two curves go to 2 and 6',
                 'Nine curves that start near 1. Those above the straight line y = x + 1 bend upwards, those below it bend downwards',
                 'Four slanting lines in the basin, each with small stripes that all have the same direction',
                 'A trough 1 metre long with stripes that get steeper to the right, and four curves of the same shape above each other',
-                'Boxes: the rule leads to a family of curves, the start picks one, and three arrows lead to north, straight and south']),
+                'Boxes: the rule leads to a family of curves, the start picks one, and three arrows lead to the north of the stick, along it and behind it']),
     'vi': dict(
         west='tường phía tây', east='tấm lưới', north='bắc', x='x (m)', y='y (m)', one='một nút bấc, phóng to', a='1 m về đông', b='y − x', c='mét về bắc', at='ở đây x = 1 và y = 3,', so='nên y − x = 2',
         first='đường đoán theo', arrow='mũi tên đầu tiên', real='đường đi thật', hat='Oliver và chiếc mũ', four='4 m', oliver='nút của Oliver', alice='nút của Alice', start='thả ở', stick='cây gậy y = x + 1',
-        up='bị đẩy lên phía bắc', down='quay xuống phía nam', stay='ở lại trên gậy', flat='y = x: mọi vạch nằm ngang', along='y = x + 1: dọc theo đường', steep='y = x + 2: độ dốc 2', low='y = x − 1: độ dốc −1',
+        up='mỗi lúc một xa về bắc', down='tụt lại dưới cây gậy', stay='ở lại trên gậy', flat='y = x: mọi vạch nằm ngang', along='y = x + 1: dọc theo đường', steep='y = x + 2: độ dốc 2', low='y = x − 1: độ dốc −1',
         copy='khoảng cách không đổi', trough="phương trình: y' = 2x",
-        rule=("Phương trình y' = y − x", 'mỗi chỗ một hướng'), many=('Một họ đường cong', 'x + 1 + C eˣ'), pick=('Chỗ thả', 'cho biết số C'), outs=[('C > 0', 'lên phía bắc'), ('C = 0', 'dọc cây gậy'), ('C < 0', 'xuống phía nam')],
-        titles=['Bồn nước nhìn từ trên xuống, dài 3 mét, rộng 7 mét, cứ nửa mét có một vạch nhỏ. Vạch chỉ lên ở góc trên bên trái và chỉ xuống ở góc dưới bên phải. Bên cạnh là một nút bấc phóng to',
+        rule=("Phương trình y' = y − x", 'mỗi chỗ một hướng'), many=('Một họ đường cong', 'x + 1 + C eˣ'), pick=('Chỗ thả', 'cho biết số C'), outs=[('C > 0', 'xa dần lên phía bắc'), ('C = 0', 'dọc cây gậy'), ('C < 0', 'tụt lại dưới cây gậy')],
+        titles=['Bồn nước nhìn từ trên xuống, 3 mét từ tây sang đông, 7 mét từ nam lên bắc, cứ nửa mét có một vạch nhỏ. Vạch chỉ lên ở góc trên bên trái và chỉ xuống ở góc dưới bên phải. Bên cạnh là một nút bấc phóng to',
                 'Vẫn bồn nước ấy. Từ 0,9 và 1,1 ở tường phía tây có hai đường thẳng nét đứt đi đến 3,6 và 4,4, hai đường cong đi đến 2 và 6',
                 'Chín đường cong xuất phát gần 1. Những đường phía trên đường thẳng y = x + 1 cong lên, những đường phía dưới cong xuống',
                 'Bốn đường xiên trong bồn, trên mỗi đường các vạch nhỏ đều cùng một hướng',
                 'Cái máng dài 1 mét, vạch càng sang phải càng dốc, và bốn đường cong cùng hình dạng nằm chồng lên nhau',
-                'Các ô: phương trình dẫn đến một họ đường cong, chỗ thả chọn một đường, ba mũi tên dẫn lên bắc, đi thẳng và xuống nam']),
+                'Các ô: phương trình dẫn đến một họ đường cong, chỗ thả chọn một đường, ba mũi tên dẫn lên phía bắc cây gậy, dọc theo gậy và tụt lại dưới gậy']),
 }
 U = 68
 
@@ -107,18 +107,18 @@ def corks(t, num):
     x = at(LONG, 0)[0]
     s.text(x + 14, at(0, 6)[1] + 5, num(6), at='start', bold=True)
     s.text(x + 14, at(0, 2)[1] + 5, num(2), at='start', bold=True)
-    s.text(x + 14, at(0, 4.4)[1] + 5, num(4.4), at='start', size=15)
-    s.text(x + 14, at(0, 3.6)[1] + 5, num(3.6), at='start', size=15)
-    s.text(x + 60, at(0, 4)[1] + 5, t['hat'], at='start', bold=True, size=15)
-    s.size(x + 48, at(0, 5.95)[1], x + 48, at(0, 4.3)[1])
-    s.size(x + 48, at(0, 3.7)[1], x + 48, at(0, 2.05)[1])
-    s.text(x + 62, at(0, 5.1)[1] + 5, '2 m', at='start', size=15)
-    s.text(x + 62, at(0, 2.9)[1] + 5, '2 m', at='start', size=15)
-    s.line(x + 60, 60, x + 90, 60, GREY, 3, '7 6')
-    s.text(x + 98, 58, t['first'], at='start', size=14)
-    s.text(x + 98, 76, t['arrow'], at='start', size=14)
-    s.line(x + 60, 100, x + 90, 100, GREY, 4)
-    s.text(x + 98, 105, t['real'], at='start', size=14)
+    s.text(x + 20, at(0, 4.4)[1] + 5, num(4.4), at='start', size=15)
+    s.text(x + 20, at(0, 3.6)[1] + 5, num(3.6), at='start', size=15)
+    s.text(x + 72, at(0, 4)[1] + 5, t['hat'], at='start', bold=True, size=15)
+    s.size(x + 58, at(0, 6)[1], x + 58, at(0, 4)[1])
+    s.size(x + 58, at(0, 4)[1], x + 58, at(0, 2)[1])
+    s.text(x + 72, at(0, 5)[1] + 5, '2 m', at='start', size=15)
+    s.text(x + 72, at(0, 3)[1] + 5, '2 m', at='start', size=15)
+    s.line(x + 60, 34, x + 90, 34, GREY, 3, '7 6')
+    s.text(x + 98, 32, t['first'], at='start', size=14)
+    s.text(x + 98, 50, t['arrow'], at='start', size=14)
+    s.line(x + 60, 74, x + 90, 74, GREY, 4)
+    s.text(x + 98, 79, t['real'], at='start', size=14)
     return s
 
 
@@ -137,8 +137,8 @@ def family(t, num):
     s.text(x + 14, at(0, 1.8)[1] + 5, t['down'], at='start', bold=True, size=15)
     s.text(x + 14, at(0, 1.5)[1] + 7, 'C < 0', at='start', size=15)
     s.text(176, at(0, 1.9)[1] + 5, t['start'], at='end', size=15)
-    for start, dy in ((1.5, 5), (.5, 5)):
-        s.text(176, at(0, start)[1] + dy, num(start), at='end', size=15)
+    for start, dy, name in ((1.5, 5, ''), (1.1, 1, 'Oliver: '), (.9, 9, 'Alice: '), (.5, 5, '')):
+        s.text(176, at(0, start)[1] + dy, name + num(start), at='end', size=15)
     return s
 
 
@@ -148,11 +148,11 @@ def rows(t, num):
     for c, name in ((2, 'steep'), (1, 'along'), (0, 'flat'), (-1, 'low')):
         colour = ORANGE if c == 1 else GREY
         first = max(0, -c)
-        s.line(*at(first, first + c), *at(LONG, LONG + c), colour, 3 if c == 1 else 1.4, '' if c == 1 else '6 5')
+        s.line(*at(first, first + c), *at(LONG, LONG + c), colour, 1.4, '6 5')
         for k in range(1, 12):
             x = k / 4 + .1
             if x > first + .15:
-                stripe(s, at, x, x + c, c, ORANGE if c == 1 else BLUE, 10, 3)
+                stripe(s, at, x, x + c, c, ORANGE if c == 1 else BLUE, 7 if c == 1 else 10, 4 if c == 1 else 3)
         s.text(at(LONG, 0)[0] + 14, at(0, LONG + c)[1] + 5, t[name], at='start', bold=c == 1, size=15)
     return s
 

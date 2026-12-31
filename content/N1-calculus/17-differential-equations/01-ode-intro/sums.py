@@ -1,6 +1,6 @@
 """N1 17.1: the numbers of the basin with the rule y' = y - x, and of the small trough with y' = 2x."""
 from fractions import Fraction
-from math import exp
+from math import exp, log
 
 LONG, WIDE = 3, 7            # the basin in metres: along the water (x) and across it (y)
 STARTS = (1.1, 1.0, 0.9)     # the two loose corks, and Lummane's cork between them
@@ -44,6 +44,8 @@ if __name__ == '__main__':
     assert [round(path(1.1, x) - x - 1, 2) for x in range(4)] == [.10, .27, .74, 2.01]
     # the lower cork turns to the south where y = x, that is after ln 10 metres
     assert abs(path(.9, 2.302585) - 2.302585) < 1e-5 and rule(2.2, path(.9, 2.2)) > 0 > rule(2.4, path(.9, 2.4))
+    # a cork from 0.99 turns only after 4.6 metres, behind the grating
+    assert round(path(.99, 4.605), 1) == 4.6 and round(log(10), 1) == 2.3 and round(log(100), 1) == 4.6 > LONG
     # the small trough
     assert [trough(1, x) for x in range(2)] == [1, 2]
     for s in (Fraction(1, 2), 1, 2):

@@ -5,11 +5,11 @@ quote: "I was not asleep. I was waiting for the cork to make up its mind."
 by: "Oliver, with one hat, at the wrong place"
 ---
 
-The corks in the old basin are tied to the bottom with threads, so they cannot go anywhere. All they can do is turn. Each cork has a white stripe, and the water turns it until the stripe shows which way the water wants to go.
+The corks in the old basin are tied to the bottom with threads, so they cannot go anywhere. All they can do is turn. Each cork has a white stripe, and the water turns it until the stripe shows the direction of the water at that place.
 
-The basin stands in the wash house, high in the valley. It is 3 metres long and 7 metres wide. The brook comes in through holes along the whole west wall and leaves through a grating along the east wall. Everything that floats is carried to the east, always at one metre per minute. But the bottom is full of old stones, and they push the water to the north or to the south as well, at some places a little and at others a lot.
+The basin stands in the wash house, high in the valley. From the west wall to the east wall it measures 3 metres, from the south wall to the north wall 7 metres. The brook comes in through holes along the whole west wall and leaves through a grating along the east wall. The two long walls are old and let some water through as well. Everything that floats is carried to the east, always at one metre per minute. But the bottom is full of old stones, and they push the water to the north or to the south as well, at some places a little and at others a lot.
 
-On the edge sat Lummane, a walker in a grey coat, thin and patient. Lummane goes half of the rest each day. For a week they had been on the way along the edge from the west wall to the grating, and a little more than 2 centimetres were left. That gives one time to look at corks. Alice and Oliver had two corks without a thread. Chapter 16 ended with a question: if one knows only how a thing changes, does one know what it will be tomorrow? The corks on their threads show only how things change. Can they say where a loose cork will be in three minutes?
+On the edge sat Lummane, a walker in a grey coat, thin and patient. Each day Lummane goes half of the distance that is still left, and so they come near to every goal and never quite arrive. After a week on the edge between the west wall and the grating, a little more than 2 centimetres were left, and that gives one time to look at corks. Alice and Oliver had two corks without a thread. Chapter 16 ended with a question: if one knows only how a thing changes, does one know what it will be tomorrow? The corks on their threads show only how things change. Can they say where a loose cork will be in three minutes?
 
 ## A rule for each place
 
@@ -23,7 +23,7 @@ Lummane had written down what the corks show. Let $x$ be the distance from the w
 | $y=1$ | 1 | 0 | −1 | −2 |
 | $y=0$ | 0 | −1 | −2 | −3 |
 
-Look at the table for a moment, and you see it too: the number is always $y$ minus $x$. Lummane had tried the places in between, and there it was the same.
+Look at the table for a moment, and you see it too: the number is always $y$ minus $x$. At the places in between it is the same. Since the water always goes from west to east, each stripe can be read as an arrow.
 
 ![Figure 1. The basin from above. Each short line is the stripe of a cork on its thread. The water goes from left to right.](figs/01-en.svg)
 
@@ -31,9 +31,9 @@ Look at the table for a moment, and you see it too: the number is always $y$ min
 
 Three minutes later one cork went through the grating at 6 metres, and the other one at 2 metres. Oliver stood between them, at 4, and his hat was dry.
 
-![Figure 2. Dashed: what Oliver expected from the first arrow. Solid: the way of the two corks. At the end they are about 4 metres apart.](figs/02-en.svg)
+![Figure 2. Dashed: what Oliver expected from the first arrow. Solid: the paths of the two corks. At the end they are about 4 metres apart.](figs/02-en.svg)
 
-What had he done wrong? He had used the arrow at the start for the whole way. But a cork asks for the direction again at each place, because at the next place another arrow is valid. After one metre his cork was at about 2.27, and there the rule says 1.27 and no longer 1.1.
+What had he done wrong? He had used the arrow at the start for the whole path. But a cork asks for the direction again at each place, because at the next place another arrow is valid. After one metre his cork was at about 2.27, and there the rule says 1.27 and no longer 1.1.
 
 ## A curve that obeys
 
@@ -41,7 +41,7 @@ The slope of a curve is the derivative $y'$, as we know since Chapter 7. So the 
 
 $$y'=y-x.$$
 
-This is a **differential equation**. It does not say what $y$ is. It says how $y$ changes, at each place where the cork can be. The picture of all the small lines is called its **direction field**. A **solution** is a curve that has the prescribed slope at each of its places. In the basin that is the way of a loose cork.
+This is a **differential equation**. It says how $y$ changes at each place where the cork can be, and it leaves open what $y$ is. The picture of all the small lines is called its **direction field**. A **solution** is a curve that has the prescribed slope at each of its places. In the basin that is the path of a loose cork.
 
 Can we test whether a curve is a solution? Yes, and for that nobody needs to know where it comes from. We work out its slope, we work out what the rule demands at the same place, and we compare. Lummane laid a straight stick over the basin, first along $y=x+2$ and then along $y=x+1$. Each stick has the slope 1 everywhere.
 
@@ -50,11 +50,11 @@ Can we test whether a curve is a solution? Yes, and for that nobody needs to kno
 | $y=x+2$ | 1 | 2 | No, at no place |
 | $y=x+1$ | 1 | 1 | Yes, at each place |
 
-So a cork that starts at $y=1$ moves along the second stick, dead straight, and arrives at 4. And the two corks of Alice and Oliver? Measure how far they are from this stick. Call the distance $g$, so that $y=x+1+g$. The slope of $y$ is then $1+g'$. The rule demands $y-x$, and that is $1+g$. Both must be the same, so
+So a cork that starts at $y=1$ moves along the second stick, dead straight, and arrives at 4. And the two corks of Alice and Oliver? Look how far they are from this stick. Oliver's cork starts 0.1 above it, and there the rule demands 1.1. The stick has the slope 1, so the cork climbs 0.1 per metre more than the stick, and the distance grows. After one metre the distance is 0.27. Now the rule demands 1.27, and the distance grows by 0.27 per metre. At each place it grows as fast as it is large. In letters: call the distance $g$, so that $y=x+1+g$. The slope of $y$ is $1+g'$, the rule demands $y-x=1+g$, and so
 
 $$g'=g.$$
 
-The distance from the stick grows as fast as it is large. We know a function that does this. It is the tap that grows in Chapter 16: the slope of $e^x$ is $e^x$ itself. The same holds for $Ce^x$ with each fixed number $C$. So these curves obey:
+We know a function that does this from the growing tap in Chapter 16: the slope of $e^x$ is $e^x$ itself. The same holds for $Ce^x$ with each fixed number $C$. So these curves obey:
 
 $$y=x+1+Ce^x.$$
 
@@ -64,14 +64,14 @@ Are they the only ones? We take this on trust today, and the next tale will show
 **What the Cork Says**
 
 | "I do not know where I shall be,
-|     I only know the way,
-| And that is all you'll get from me,
-|     However long you stay.
+|     I only turn and show,
+| And that is all you'll get from me:
+|     The way the waters go.
 |
 | But ask me here, and ask me there,
 |     And ask me in between,
 | And join my answers up with care:
-|     Then my whole way is seen."
+|     Then my whole path is seen."
 :::
 
 ## Where did it start?
@@ -84,25 +84,25 @@ The rule alone does not decide for one curve. It allows a whole family of them, 
 | 1.0 | 0 | 2 | 3 | 4 |
 | 0.9 | −0.1 | 1.73 | 2.26 | 1.99 |
 
-![Figure 3. The family of the solutions. Above the straight stick each curve goes up more and more steeply. Below it each one turns to the south sooner or later.](figs/03-en.svg)
+![Figure 3. The family of the solutions. Above the straight stick each curve goes up more and more steeply. The curves below it fall behind, and those that start low enough turn to the south before the grating.](figs/03-en.svg)
 
-The stick is a watershed. Whoever starts above it is carried further and further to the north, whoever starts below it turns back sooner or later, and only on it does one stay. So the corks were not whimsical, although they were neighbours. The rule and the start together had fixed both ways. The basin does know its future, but it reads the start 20 times larger than we do.
+The stick is a watershed. A cork that starts above it is carried further and further away to the north, and a cork that starts below it falls further and further behind. Alice's cork even turned to the south, after 2.3 metres. A cork from 0.99 would turn only after 4.6 metres, and the basin ends before that. So the rule and the start together had fixed both paths. The basin does know its future, but on the way to the grating it makes each difference between two starts 20 times as large.
 
-How did Lummane see this without any formula? They did not look at the corks one by one. They looked for lines on which all corks point the same way. Where $y-x=0$, all stripes lie flat: that is the slanting line $y=x$. Where $y-x=1$, all stripes have the slope 1, and because this line itself has the slope 1, the water runs along it. Above it all stripes are steeper than the line, so nobody comes down to it. With three such lines one has sketched the whole basin.
+Lummane had seen all this without any formula. They looked for lines on which all corks point the same way. The books call them isoclines. Where $y-x=0$, all stripes lie flat: that is the slanting line $y=x$. Where $y-x=1$, all stripes have the slope 1, and because this line itself has the slope 1, the water runs along it. Above it all stripes are steeper than the line, so no cork comes down to it. A few such lines are enough to sketch the whole basin.
 
 ![Figure 4. Lines of equal direction. On each slanting line all corks point the same way. On the orange one they point along the line itself.](figs/04-en.svg)
 
 ## A trough that forgets the bank
 
-Beside the basin stands a small trough for boots, 1 metre long and 2 metres wide. Its corks are simpler. All corks at the same distance $x$ from its west end point the same way, wherever they are between the banks. Lummane had noted $y'=2x$.
+Beside the basin stands a small trough for boots, 1 metre in the direction of the water and 2 metres from bank to bank. Its corks are simpler. All corks at the same distance $x$ from its west end point the same way, wherever they are between the banks. Lummane had noted $y'=2x$.
 
-Here the bank does not matter, only the length already travelled, and we have solved this in Chapter 11. We look for a function with the slope $2x$. One of them is $x^2$, and each curve $x^2+C$ is one too. This time we can say why there are no others. Take two solutions. At each place both have the same slope, so their difference has the slope 0 everywhere. A thing whose slope is 0 on a whole piece does not change there (Chapter 8). So the difference is a fixed number: each curve is the same curve, only moved.
+We have solved this in Chapter 11. We look for a function with the slope $2x$. One of them is $x^2$, and each curve $x^2+C$ is one too. This time we can say why there are no others. Take two solutions. At each place both have the same slope, so their difference has the slope 0 everywhere. A thing whose slope is 0 on a whole piece does not change there (Chapter 8). So the difference is a fixed number: each curve is the same curve, only moved.
 
 ![Figure 5. The trough. All corks in one column point the same way, so all curves are copies of one curve. Two corks keep their distance.](figs/05-en.svg)
 
-Two corks that start 20 centimetres apart in the trough arrive 20 centimetres apart. Here Oliver's hat would do. In the basin the way itself appears in the rule, on the right side, and that makes the trouble: to know how the cork moves, one must already know where it is.
+Two corks that start 20 centimetres apart in the trough arrive 20 centimetres apart. Here Oliver's hat would do. In the basin the path itself appears in the rule, on the right side, and that makes the trouble: to know how the cork moves, one must already know where it is.
 
-Such rules are everywhere, not only in basins. If $x$ is the time and $y$ the weight of a heap of snow, the curves are not ways of corks. They are futures. Warm air says at each moment how fast the heap shrinks, and the rule is like a net of corks over all days that may come. We put today's weight in at the left side and look where it goes.
+Such rules are everywhere, not only in basins. If $x$ is the time and $y$ the weight of a heap of snow, each curve is a possible future of the heap. The rule says how fast the heap shrinks, for each day and each weight. We put today's weight in at the left side and follow the curve that starts there.
 
 ## The road so far
 
@@ -125,7 +125,7 @@ How to read the signs: $f(x,y)$ is a number that depends on the place, and for t
 
 The test of the family takes one line: for $y=x+1+Ce^x$ the slope is $y'=1+Ce^x$, and $y-x$ is also $1+Ce^x$. That each solution of $y'=y-x$ is in this family follows from the next tale. For if $y$ is a solution, then $g=y-x-1$ obeys $g'=g$, and there we shall find all functions that do this.
 
-A solution always belongs to an interval, and this interval can be short although the rule looks harmless. The function $\tan x$ obeys $y'=1+y^2$ and starts at 0. But it goes beyond each bound before $x$ reaches $\frac{\pi}{2}\approx1.57$.
+A solution always belongs to an interval, and this interval can be short although the rule looks harmless. The function $\tan x$ obeys $y'=1+y^2$ and starts at 0. But it becomes larger than any given number before $x$ reaches $\frac{\pi}{2}\approx1.57$.
 
 ## Alice's notebook
 
@@ -133,7 +133,7 @@ A solution always belongs to an interval, and this interval can be short althoug
 |---|---|---|
 | Differential equation | A stripe on each cork | Say how a thing changes, at each place |
 | Direction field | The whole basin from above | See the futures before one calculates |
-| Solution | The way of a loose cork | A curve that obeys at each of its places |
+| Solution | The path of a loose cork | A curve that obeys at each of its places |
 | The test | A stick over the basin | Compare the slope it has with the slope it should have |
 | Initial value | The place where the cork is dropped | Pick one curve out of the family |
 | Lines of equal direction | Slanting rows of corks | Sketch the field with a few lines |
