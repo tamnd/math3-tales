@@ -21,14 +21,14 @@ def place(v):
 TEXT = {
     'en': dict(harbour='harbour', check='checking a list', walk='following the walks', islands='islands', yes='yes', no='no', looks='look',
                road=[('The chalk', 'stuck after 18 islands'), ('The list', 'checked in a minute'), ('The search', 'each island doubles it'),
-                     ('The floor', 'six orders, four lists'), ('One question', 'many on one rope'), ('Before dark', 'the boat is back')],
+                     ('The floor', 'six orders, two looks fail'), ('One question', 'many on one rope'), ('Before dark', 'the boat is back')],
                titles=['Twenty islands in three rings with thirty ways, three from each island, and the harbour on No. 1', "Oliver's walk from island 1 to island 3, with 6 and 11 left over",
                        'The closed round trip of the man on the same chart', 'Bars for 4, 6, 8 and 10 islands: 8, 12, 16, 20 steps against 12, 48, 192, 768 walks',
                        'A tree of questions for three slips a, b, c with six ends', 'The quay in the evening with a lamp, Alice, Oliver, the cat, and the pilot in her boat',
                        'Six steps: the chalk, the list, the search, the floor, one question, before dark']),
     'vi': dict(harbour='cảng', check='kiểm tra một danh sách', walk='đi thử mọi cách', islands='đảo', yes='có', no='không', looks='lần nhìn',
                road=[('Viên phấn', 'kẹt lại sau 18 đảo'), ('Tờ danh sách', 'kiểm tra trong một phút'), ('Cuộc tìm kiếm', 'thêm một đảo là gấp đôi'),
-                     ('Cái sàn', 'sáu thứ tự, bốn dãy'), ('Một câu hỏi', 'nhiều câu chung một thừng'), ('Trước khi tối', 'thuyền đã về')],
+                     ('Cái sàn', '6 thứ tự, 2 lần nhìn chưa đủ'), ('Một câu hỏi', 'nhiều câu, một sợi thừng'), ('Trước khi tối', 'thuyền đã về')],
                titles=['Hai mươi hòn đảo trong ba vòng với ba mươi lối, mỗi đảo ba lối, cảng nằm trên đảo số 1', 'Đường đi của Oliver từ đảo 1 đến đảo 3, còn sót đảo 6 và 11',
                        'Vòng đi khép kín của ông khách trên cùng một hải đồ', 'Các cột cho 4, 6, 8 và 10 đảo: 8, 12, 16, 20 bước so với 12, 48, 192, 768 cách đi',
                        'Cây câu hỏi cho ba tờ phiếu a, b, c với sáu chỗ kết thúc', 'Bến cảng buổi tối có ngọn đèn, Alice, Oliver, con mèo, và bác hoa tiêu trên thuyền',
@@ -104,17 +104,17 @@ def questions(t, num):
 
 def evening(t, num):
     s = Sheet(700, 270)
-    s.rect(0, 0, 700, 270, '#33415c', None, 0)
-    for x, y in ((60, 40), (150, 78), (262, 30), (350, 92), (585, 34), (655, 86), (520, 66)):
-        s.dot(x, y, '#ffffff', 2.4)
-    s.rect(0, 190, 700, 80, '#22304a', None, 0)
+    s.rect(0, 0, 700, 270, '#8794b8', None, 0)
+    s.rect(0, 130, 700, 60, '#c9a79b', None, 0)
+    s.dot(585, 44, '#ffffff', 3)
+    s.rect(0, 190, 700, 80, '#3f5375', None, 0)
     s.poly([(0, 172), (330, 172), (330, 192), (352, 192), (352, 212), (374, 212), (374, 270), (0, 270)], '#8a8f9a', None, 0)
     s.dot(290, 60, '#ffd76a', 46, None)
     s.line(290, 172, 290, 70, '#d9d9d9', 5)
     s.rect(280, 46, 20, 26, '#ffd76a', '#1f1f1f', 2)
     s.add(kit.person('oliver', 90, 172, .95, arm=10))
     s.add(kit.person('alice', 160, 172, .95, arm=35))
-    s.add(kit.cat(228, 172, .85, '#c9ccd6'))
+    s.add(kit.cat(228, 172, .85))
     s.add(kit.person(('clara', dict(coat='#3f6f8a', hair='#cfcac0')), 480, 244, .95, look=-1, arm=5))
     s.poly([(396, 208), (590, 208), (560, 246), (424, 246)], ORANGE, None, 0)
     s.line(500, 200, 580, 256, '#d8b98a', 5)

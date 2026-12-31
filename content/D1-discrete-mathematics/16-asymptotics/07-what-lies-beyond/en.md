@@ -63,7 +63,7 @@ And how long does it take to *find* such a list, if one has to be sure not to mi
 
 It is better to follow the ways, as Oliver did. From the harbour there are 3 ways. From each later island there are at most 2, since by the third one has just come. After 19 steps that makes at most $3\cdot2^{18}=786\,432$ walks. For the machine this is nothing, and so for twenty islands the matter is settled: a program finds that there are 30 different round trips.
 
-But what about other charts of this kind, with more islands? Each further island doubles the number.
+But what about other charts with three ways from each island, which may also cross, and with more islands? Each further island doubles the number.
 
 | Islands | Walks, at most | Time with a billion walks in a second |
 |---:|---:|---|
@@ -71,13 +71,15 @@ But what about other charts of this kind, with more islands? Each further island
 | 50 | $3\cdot2^{48}\approx8{.}4\cdot10^{14}$ | almost ten days |
 | 100 | $3\cdot2^{98}\approx9{.}5\cdot10^{29}$ | 30 million million years |
 
-![Figure 4. Checking a list and following all walks, for charts with 4 to 10 islands and three ways from each.](figs/04-en.svg)
+![Figure 4. Charts with 4 to 10 islands and three ways from each. Blue: the steps for checking a list. Orange: the walks that one has to follow, at most.](figs/04-en.svg)
 
-This is the Doubler from the regatta in 16.3. There are cleverer methods, and on many charts they are quick. But for each method that anybody knows, there are charts on which, as far as one can prove, the steps may grow like the Doubler, multiplied again and again. A method that finds a round trip on each chart, or says that there is none, in at most $n^2$ steps, or $n^3$, or any fixed power of $n$: nobody has it.
+This is the Doubler from the regatta in 16.3. There are cleverer methods, and on many charts they are quick. But one has to think of the worst chart, and there none of them can promise to escape the Doubler: with each further island the steps may still be multiplied by a fixed number that is larger than 1.
+
+We shall call a method **fast** if it needs at most $n^2$ steps, or $n^3$, or some other fixed power of $n$, on each chart with $n$ islands. For a hundred islands $n^3$ is a million steps, and the machine is finished before one has blinked. A fast method for the round trip has not been found by anybody.
 
 "So it cannot be done," said Oliver.
 
-This is where one has to be careful. Nobody *has* it. That is a sentence about us. *It cannot be done* would be a sentence about all methods, also those that nobody has thought of yet. Can one ever know such a thing?
+This is where one has to be careful. We know only that nobody has found such a method. If one says that it cannot be done, one speaks of all methods, also of those that nobody has thought of yet. Can one ever know such a thing?
 
 ## The floor under all methods
 
@@ -101,17 +103,21 @@ In the same way, $h$ looks give at most $2^h$ lists of answers, and $n$ slips ha
 
 ## Nobody knows
 
-For the round trip nobody has found such a floor. So there are two things we do not have: a fast method, and a proof that there is none.
+For the round trip there is no such proof. Nobody has a fast method, and nobody can show that there is none.
 
 Professor Abel had come to see the boat off. "Suppose a chart has no round trip," he said. "What would you show me, so that I believe you?"
 
 Alice thought about it. If there is one, she shows the list. If there is none, she could show an island with only one way. But a chart can fail without such an island. For some charts there is a good reason, and for the others she would have to try everything while he stands beside her. Nobody knows whether each no has a reason that is quick to check.
 
-Questions whose yes has a list that is quick to check are found everywhere. Can this map be painted with three colours, as in Chapter 13? Here is the painting, look at each border once. For many of them nobody knows a fast method. And now comes the strangest thing, which we take on trust, because the proof fills some chapters of a later book: a great number of these questions hang together. If somebody finds a fast method for the round trip, then with it one can answer the question of the three colours fast, and all other questions whose yes is quick to check. And if one of them has a floor, then the round trip has one as well.
+Questions like this one are found everywhere. Can this map be painted with three colours, as in Chapter 13? If somebody says yes, he shows the painting, and one looks at each border once. The questions whose yes can be checked fast in this way are called **NP**. Those that can be answered by a fast method are called **P**.
 
-"Then it is one single question," said Alice.
+Some of these questions can be led back to others. Oliver, for example, asks for less: a walk that comes to each island once and may begin and end anywhere, like his second try. Draw one more island, No. 21, with a way to each of the twenty, and ask for a round trip through all 21. If there is one, take No. 21 out, and what is left is a walk for Oliver. And if there is a walk for Oliver, No. 21 joins its two ends. So a fast method for round trips would also be a fast method for Oliver's walks.
 
-It is one single question, and it has been open for more than fifty years. Most people who work on it believe that there is no fast method. They have been asked for a proof, and they are looking for it.
+The next thing we take on trust, because the proof fills some chapters of a later book. *Every* question in NP can be led back to the round trip, also the one of the three colours. If somebody finds a fast method for the round trip, there is one for all of them. And if a single one of them has no fast method, then the round trip has none either.
+
+"So everything depends on one question," said Alice. "If a yes is quick to check, is there always a fast way to the answer?"
+
+In short: is P the same as NP? This has been open for more than fifty years. Most people who work on it believe that the answer is no, but nobody has a proof.
 
 ## Before dark
 
@@ -131,10 +137,10 @@ At four the pilot put the list on the seat, laid a stone on it and rowed off. Fr
 | For round trips nobody has found
 | A quick way, or such solid ground.
 
-| The lamp is lit, and in her boat
-| The pilot comes in hat and coat.
-| We know one way around the sea,
-| And not how hard such ways must be.
+| The lamp is lit. The boat is back
+| Before the harbour roofs are black.
+| This chart is done. And is there one
+| Fast way for all? So far, there's none.
 :::
 
 The boat is back, and the chapter is finished, and with it the book. But one evening is left over. There are things to try with string and paper, there are puzzles, and the last page looks back at all sixteen chapters.
@@ -145,14 +151,14 @@ The boat is back, and the chapter is finished, and with it the book. But one eve
 > $$\lceil\log_2n!\rceil$$
 > comparisons. That is $\Omega(n\log n)$, so merge sort is the best possible up to a factor.
 >
-> **Two kinds of fast**, for questions with the answer yes or no about something of size $n$:
+> **Quick to find and quick to check**, for questions with the answer yes or no about something of size $n$:
 >
 > - A question is in **P** if some method finds the answer in $O(n^k)$ steps, with a fixed number $k$.
 > - A question is in **NP** if for each yes there is a **certificate**, something that one can show and that is checked in $O(n^k)$ steps.
 >
 > Each question in P is in NP. **Whether P and NP are the same, nobody knows.**
 >
-> A question in NP is **NP-complete** if a fast method for it would give a fast method for all questions in NP. "Has this graph a Hamiltonian cycle?" and "Can this graph be coloured with three colours?" are NP-complete.
+> A question in NP is **NP-complete** if each question in NP can be led back to it: a fast method turns each case of the other question into a case of this one with the same answer. So a fast method for this one would give a fast method for all. "Has this graph a Hamiltonian cycle?" and "Can this graph be coloured with three colours?" are NP-complete.
 
 How to read the signs: $\Omega$ is the floor of 16.2, and $\lceil\,\rceil$ means rounded up. A Hamiltonian cycle is the round trip of the tale: it visits each point of the graph once and comes back. The letters NP do not stand for "not P". They come from an older description, by a machine that may guess.
 
@@ -173,7 +179,7 @@ How to read the signs: $\Omega$ is the floor of 16.2, and $\lceil\,\rceil$ means
 3. Why are four looks not enough to sort four slips, whatever method one uses?
 
 ::: {.answers}
-**Answers.** 1. No. There is a way for each step, also from 6 to 1, but 6 stands in the list twice and 10 is missing. 2. Colour the islands red and white like a chessboard, with red corners. That makes 13 red and 12 white ones, and each way joins red to white. On a round trip red and white take turns, so there would have to be equally many of both. That is a certificate for a no, but it works only for charts with two such colours. 3. Four looks give at most $2^4=16$ lists of answers, and there are 24 orders. So two orders get the same answers, and one of them comes out wrong.
+**Answers.** 1. No. There is a way for each step, also from 6 to 1, but 6 stands in the list twice and 10 is missing. 2. Colour the islands red and white like a chessboard, with red corners. That makes 13 red and 12 white ones, and each way joins red to white. On a round trip red and white take turns, so there would have to be equally many of both. This reason for a no is quick to check. But it helps only on charts where two colours are enough and do not come out equally often. 3. Four looks give at most $2^4=16$ lists of answers, and there are 24 orders. So two orders get the same answers, and one of them comes out wrong.
 :::
 
 ## History notes
