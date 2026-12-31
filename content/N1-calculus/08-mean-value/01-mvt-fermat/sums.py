@@ -1,40 +1,63 @@
-"""The numbers of N1 8.1: the box from one sheet of tin, 30 by 30 centimetres.
-
-Run: python3 sums.py
-"""
-SIDE = 30
-WHOLE = [1, 2, 3, 4, 5, 6, 7, 10]
+"""The numbers of the tale "Flat at the Top". The program stops at the first false claim."""
+from fractions import Fraction as F
 
 
-def box(x, a=SIDE, b=SIDE):
-    """The soup in cubic centimetres, when a square with the side x is cut from each corner of a sheet of a by b."""
-    return x*(a-2*x)*(b-2*x)
+def volume(x):
+    """The box from a sheet of 12 by 12 centimetres with squares of the side x cut out."""
+    return x * (12 - 2 * x) ** 2
 
 
-def slope(x, a=SIDE, b=SIDE):
-    """How fast the soup grows, in cubic centimetres for each centimetre."""
-    return 12*x*x-4*(a+b)*x+a*b
+def volume_slope(x):
+    return 12 * (x - 2) * (x - 6)
 
+
+def path(x):
+    """The garden path: metres above the river, x in tens of metres."""
+    return x ** 3 - F(9, 2) * x ** 2 + 6 * x if not isinstance(x, float) else x ** 3 - 4.5 * x ** 2 + 6 * x
+
+
+def path_slope(x):
+    return 3 * (x - 1) * (x - 2)
+
+
+def coal(v):
+    """Kilograms of coal for one kilometre at v kilometres an hour, if an hour costs 100 + v^2."""
+    return (100 + v * v) / v
+
+
+BOXES = [volume(x) for x in range(7)]
 
 if __name__ == '__main__':
-    assert [box(x) for x in WHOLE] == [784, 1352, 1728, 1936, 2000, 1944, 1792, 1000]
-    assert box(14) == 56 and box(15) == 0 and box(.1) < 100
-    # Alice's test with a millimetre
-    assert round(box(3.1)-box(3)) == 28 and round(box(3)-box(2.9)) == 30
-    assert abs(box(4.9)-1999.396) < 1e-9 and abs(box(5.1)-1999.404) < 1e-9
-    assert box(5.2) < 1998 and box(5.2) > 1997 and box(4.8) > 1997
-    # level places: five and fifteen, and no other
-    assert slope(5) == slope(15) == 0 and slope(3) == 288 and abs(slope(3)-(30-6)*(30-18)) < 1e-9
-    assert all(abs(slope(x)-(30-2*x)*(30-6*x)) < 1e-9 for x in (0, 1, 4.2, 9, 14))
-    assert all(box(i/100) <= box(5) for i in range(1501))
-    # the short shears: the best is at the edge, and it is not level there
-    assert max(box(i/100) for i in range(401)) == box(4) and slope(4) == 132
-    # the other sheet of the play and of the puzzle: 48 by 30, best at six
-    assert box(6, 48, 30) == 3888 and slope(6, 48, 30) == 0 and max(box(i/10, 48, 30) for i in range(151)) == 3888 and box(5, 48, 30) == 3800
-    # puzzles: a rope of 20 metres round three sides of a bed for hens; x^3-3x on [0, 3]
-    assert max((20-2*x)*x for x in range(11)) == 50 == (20-2*5)*5
-    f = lambda x: x**3-3*x  # noqa: E731
-    assert [f(0), f(1), f(3)] == [0, -2, 18]
-    # soup: four mouths and one old driver
-    assert box(5)+box(10) == 3000
+    assert BOXES == [0, 100, 128, 108, 64, 20, 0]
+    assert 12 - 2 * 4 == 4 and volume(4) == 4 ** 3 == volume(2) / 2       # the cube holds half
+    grid = [F(k, 1000) for k in range(6001)]
+    assert max(grid, key=volume) == 2 and all(volume(x) < 128 for x in grid if x != 2)
+    assert all(128 - volume(x) == 4 * (x - 2) ** 2 * (8 - x) for x in grid)                 # an exact reason
+    for x in grid:
+        assert volume(x) == 4 * x ** 3 - 48 * x ** 2 + 144 * x
+        assert volume_slope(x) == 12 * x ** 2 - 96 * x + 144
+    h = F(1, 10 ** 6)
+    for x in (F(1), F(2), F(3), F(5)):
+        assert abs((volume(x + h) - volume(x)) / h - volume_slope(x)) < F(1, 1000)
+    assert volume_slope(1) == 60 and volume_slope(3) == -36 and volume_slope(2) == volume_slope(6) == 0
+    # one more bend, on both sides of 2
+    steps = {F(1): -20, F(1, 10): F(-236, 100), F(1, 100): F(-2396, 10000), F(-1): 28, F(-1, 10): F(244, 100), F(-1, 100): F(2404, 10000)}
+    for d, slope in steps.items():
+        assert (volume(2 + d) - 128) / d == slope, (d, (volume(2 + d) - 128) / d)
+    assert volume(F(21, 10)) == F(127764, 1000) and volume(F(19, 10)) == F(127756, 1000)
+    # the path in the garden
+    assert [path(F(x)) for x in range(4)] == [0, F(5, 2), 2, F(9, 2)]
+    way = [F(k, 1000) for k in range(3001)]
+    assert all(path(x) <= F(5, 2) for x in way if abs(x - 1) < 1) and all(path(x) >= 2 for x in way if abs(x - 2) < 1)
+    assert max(way, key=path) == 3 and min(way, key=path) == 0 and path_slope(3) == 6
+    for x in way:
+        assert path_slope(x) == 3 * x ** 2 - 9 * x + 6
+    assert path(F(5, 2)) == F(5, 2)                                                            # past 2.5 it is higher than the bump
+    # the steamer
+    assert [coal(F(v)) for v in ('5', '8', '10', '12.5', '20')] == [25, F(41, 2), 20, F(41, 2), 25]
+    assert all(coal(F(v, 100)) > 20 for v in range(500, 2001) if v != 1000)
+    # the questions
+    assert all((F(k, 100)) * (40 - 2 * F(k, 100)) <= 200 for k in range(2001)) and 10 * (40 - 20) == 200
+    three = [F(k, 100) for k in range(201)]
+    assert max(three, key=lambda x: x ** 3 - 3 * x) == 2 and min(three, key=lambda x: x ** 3 - 3 * x) == 1
     print('ok')
