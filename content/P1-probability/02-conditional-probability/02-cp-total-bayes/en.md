@@ -7,7 +7,7 @@ by: "The baker, a witness, to the judge"
 
 There had been forty-one tulips in the flower bed in front of the court, and since last night there were thirty-eight. Across the bed ran the track of a wheel. The judge of small matters, who counts his tulips every morning, opened a file at once. The penalty was fixed, as it is for everything in this town: the company whose cab had done it must wash the plates after the summer lunch of the court.
 
-And there was a witness. The baker had stood at the corner in the thick fog and had seen a cab turn round in the tulips. "It was yellow," he said, "I am sure." The judge knew from experience that people who are sure must be measured. So he had tested the baker for a week, at the same corner and in the same fog, and had compared his answers with the register. Of five yellow cabs he had called four yellow, of five blue ones he had called four blue, and so it went on. The baker is right four times of five, with either colour.
+And there was a witness. The baker had stood at the corner in the thick fog and had seen a cab turn round in the tulips. "It was yellow," he said, "I am sure." The judge knew from experience that people who are sure must be measured. So last autumn, when there was fog every evening, he had tested the baker for a whole week at the same corner, and had compared his answers with the register. Of five yellow cabs he had called four yellow, of five blue ones he had called four blue, and so it went on. The baker is right four times of five, with either colour.
 
 Four times of five, thought Oliver, so it was a yellow cab with the chance $\frac45$. He was already writing the bill to the Yellow Company. Perhaps you would have done the same. Its director had rolled up his sleeves.
 
@@ -59,25 +59,31 @@ And the baker was not useless either. Before he spoke, the chance of yellow was 
 
 ## Along the branches
 
-What the table does with whole cabs, one can also do with chances. Draw a tree. First the cab comes, then the baker calls, and on each branch stands its chance. On the second branches these are chances with a condition: given yellow he says yellow with $\frac45$, given blue with $\frac15$.
+The table counts cabs. One can do the same with chances. Draw a tree. First the cab comes, then the baker calls, and on each branch stands its chance. On the second branches these are chances with a condition: given yellow he says yellow with $\frac45$, given blue with $\frac15$.
 
 ![Figure 3. The tree. Multiply along a branch, and add the ends that you want.](figs/03-en.svg)
 
-To get to the end of a branch, one multiplies. Of all evenings $\frac1{10}$ have a yellow cab, and of these he calls $\frac45$ yellow, so both together have the chance $\frac1{10}\cdot\frac45=\frac8{100}$. This is the **multiplication rule**: $\mathbb P(A\cap B)=\mathbb P(A)\,\mathbb P(B\mid A)$. It is the definition of the last tale with the line under the fraction taken away.
+To get to the end of a branch, one multiplies. Of all evenings $\frac1{10}$ have a yellow cab, and of these he calls $\frac45$ yellow, so both together have the chance $\frac1{10}\cdot\frac45=\frac8{100}$.
+
+This is the **multiplication rule**, and it is not new. Let $A$ be "the cab is yellow" and $B$ "he says yellow". The last tale divided what is left by the weight of the condition, and here the condition is $A$:
+
+$$\mathbb P(B\mid A)=\frac{\mathbb P(A\cap B)}{\mathbb P(A)}.$$
+
+Multiply both sides by $\mathbb P(A)$. The fraction disappears, and $\mathbb P(A)\,\mathbb P(B\mid A)=\mathbb P(A\cap B)$ is left.
 
 How often does he say yellow at all? Two branches lead there, and they do not overlap, because no cab is yellow and blue. So one adds:
 
 $$\frac1{10}\cdot\frac45+\frac9{10}\cdot\frac15=\frac8{100}+\frac{18}{100}=\frac{26}{100}.$$
 
-This is the **rule of total probability**: divide everything into cases that do not overlap and leave nothing out, find the chance in each case, and add. There may be three cases or twenty, and even an endless list.
+This is the **rule of total probability**: divide everything into cases that do not overlap and leave nothing out, find the chance in each case, and add. There may be three cases or twenty, or an endless list such as "the first six comes at throw $1$, at throw $2$, at throw $3$" and so on.
 
-![Figure 4. All evenings as a square with the side 1. The width is the colour, the height is what he says. The coloured areas are 0.08 and 0.18.](figs/04-en.svg)
+![Figure 4. All evenings as a square with the side 1. The width is the colour, the height is what he says. In the strong colours he says yellow, 0.08 and 0.18. In the pale ones he says blue.](figs/04-en.svg)
 
-And now the question can be turned round. If $A$ is "the cab is yellow" and $S$ is "he says yellow", then
+And now the question can be turned round. The judge wants $\mathbb P(A\mid B)$, the chance of yellow, given his word. This time the condition is $B$, so one divides by $\mathbb P(B)$:
 
-$$\mathbb P(A\mid S)=\frac{\mathbb P(A)\,\mathbb P(S\mid A)}{\mathbb P(S)}=\frac{0.1\cdot0.8}{0.26}=\frac4{13}.$$
+$$\mathbb P(A\mid B)=\frac{\mathbb P(A\cap B)}{\mathbb P(B)}=\frac{\mathbb P(A)\,\mathbb P(B\mid A)}{\mathbb P(B)}.$$
 
-This is the **rule of Bayes**. On its right side stand only numbers that one can measure before anything happens: how many cabs are yellow, and how the baker calls. The $\frac1{10}$ is called the prior probability, the chance before the evidence. The $\frac4{13}$ is the posterior probability, the chance after it.
+On the top the multiplication rule has been used, nothing else. This is the **rule of Bayes**. For the baker the top is $0.1\cdot0.8=0.08$, one end of a branch. The bottom is $0.26$, the sum of the two ends. And $\frac{0.08}{0.26}=\frac4{13}$, as in the table. Whoever wants to use the rule needs only numbers that can be found out beforehand: how many cabs are yellow, and how often the baker says yellow for each colour. The bottom is calculated from them. The $\frac1{10}$ is called the prior probability, the chance before the evidence. The $\frac4{13}$ is the posterior probability, the chance after it.
 
 ## In another town the baker is right
 
@@ -90,13 +96,13 @@ Whoever answers $\frac45$ has forgotten the $\frac1{10}$. But is $\frac45$ never
 | 20 | 16 | 16 | 1/2 |
 | 50 | 40 | 10 | 4/5 |
 
-In a town with as many yellow cabs as blue ones Oliver would be right. He had calculated without a fault, for a town that he was not in.
+In a town with as many yellow cabs as blue ones Oliver would be right.
 
 ![Figure 5. One witness in four towns. The thin bar is the chance before he speaks, the thick one the chance after.](figs/05-en.svg)
 
 ## Another witness
 
-On Thursday the lamplighter came too. He had stood on his ladder and also says yellow. The judge knows him well: of ten yellow cabs he calls nine yellow. That is better than the baker. But fog and lamplight make everything a little yellow, and of ten blue cabs he calls three yellow. What is his word worth, if he were the only witness? Take a pencil. The steps are the same for every witness.
+On Thursday the lamplighter came to the court too. He had seen nothing at all, for on the evening of the tulips he had been in bed with a cold. But he stands on his ladder in every other fog, and so the judge had measured him as well. Of ten yellow cabs he calls nine yellow, which is better than the baker. But fog and lamplight make everything a little yellow, and of ten blue cabs he calls three yellow. Suppose that some other evening he is the only witness, and he says yellow. What is his word worth? Take a pencil. The steps are the same for every witness.
 
 | Step | Question | Yellow | Blue |
 |---|---|---:|---:|
@@ -107,9 +113,9 @@ On Thursday the lamplighter came too. He had stood on his ladder and also says y
 
 He knows more yellow cabs than the baker, and yet his word counts for less, $\frac14$ and not $0.31$. The second number in step 2 matters as much as the first: a man who says yellow to many things does not tell us much when he says yellow.
 
-![Figure 6. What the word "yellow" is worth from the two witnesses. Each number is one evening of a hundred.](figs/06-en.svg)
+![Figure 6. What the word "yellow" is worth from each of the two witnesses. The numbers count evenings, out of a hundred.](figs/06-en.svg)
 
-The same four steps are done every day in places where more is at stake than tulips. A test looks for a rare illness. Of 1,000 people 20 have it, and the test finds $95$ of a hundred of these. Of the healthy ones it reports $5$ of a hundred by mistake. Then $19$ ill people get a report, and $49$ healthy ones do. Whoever gets a report is ill with the chance $\frac{19}{68}\approx0.28$. It is a reason for a second test, and no reason to despair. The test itself is good: of the $932$ people without a report only one is ill.
+The same four steps are done every day in places where more is at stake than tulips. A test looks for a rare illness. Of 1,000 people 20 have it, and the test finds $95$ of a hundred of these. Of the healthy ones it reports $5$ of a hundred by mistake. Then $19$ ill people get a report, and $49$ healthy ones do. Whoever gets a report is ill with the chance $\frac{19}{68}\approx0.28$. So one does not stop here, but makes a second test. The test itself is good: of the $932$ people without a report only one is ill.
 
 ![Figure 7. The same sum with 1,000 people and a test.](figs/07-en.svg)
 
@@ -127,10 +133,10 @@ The judge had the four steps written on the inside of the lid of his desk, where
 | Then ask how often such a car
 |     Would make him say the same.
 |
-| Then multiply, and add the two,
-|     For both can make him speak.
-| The yellow share of both will do:
-|     That is the chance you seek.
+| Then multiply for either kind,
+|     And add. Then, last of all,
+| Divide the yellow part, to find
+|     How far to trust his call.
 :::
 
 The judgement was read out on Friday. After the lunch there were $26$ plates, one for each evening on which the baker would say yellow. The Blue Company washed $18$ and the Yellow Company $8$, and both complained, from which the judge concluded that he had been just. Who had really driven through the tulips nobody ever learnt.
@@ -145,7 +151,7 @@ During the washing-up the baker looked out of the window. The lamp of the hotel 
 >
 > **Rule of Bayes:** if also $\mathbb P(B)>0$, then $\mathbb P(A_i\mid B)=\dfrac{\mathbb P(A_i)\,\mathbb P(B\mid A_i)}{\mathbb P(B)}$ for each of the cases $A_i$.
 
-Read the last rule from right to left. $\mathbb P(A_i)$ is how sure one was before, $\mathbb P(B\mid A_i)$ how well this case explains what one has seen, and $\mathbb P(B)$ is the sum over all cases from the rule before. "Countably many" means that one can number them, $1,2,3$ and so on, also without an end.
+Read the last rule from right to left. $\mathbb P(A_i)$ is how sure one was before, $\mathbb P(B\mid A_i)$ how well this case explains what one has seen, and $\mathbb P(B)$ is the sum over all cases from the rule before. "Countably many" means that one can number them, $1,2,3$ and so on, also without an end. The cases need a chance larger than $0$ because one cannot divide by $0$. A case with the chance $0$ adds nothing and can be left out.
 
 ## Alice's notebook
 
@@ -159,7 +165,7 @@ Read the last rule from right to left. $\mathbb P(A_i)$ is how sure one was befo
 
 ## Think about it
 
-1. The postwoman was at the corner as well. Of ten yellow cabs she calls seven yellow, and of ten blue ones she calls one yellow. She says that the cab was yellow. What is the chance that it was, if she is the only witness? Is her word worth more than that of the lamplighter?
+1. On a foggy evening in June somebody drives over the roses, and this time the postwoman is the only witness. Of ten yellow cabs she calls seven yellow, and of ten blue ones she calls one yellow. She says that the cab was yellow. What is the chance that it was? Is her word worth more than that of the lamplighter?
 2. When the baker says blue, he is nearly always right. Why is that no praise for his eyes?
 3. What would the baker's word be worth in a town that has no yellow cabs at all? What does the rule say, and what do you say?
 

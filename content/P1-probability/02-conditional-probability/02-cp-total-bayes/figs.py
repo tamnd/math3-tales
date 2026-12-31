@@ -8,18 +8,18 @@ TEXT = {
         frame='he says yellow: 8 + 18 = 26', yellow='yellow', blue='blue', yes='yellow cab: 8 evenings', no='blue cab: 18 evenings', evening='one evening', says_y='says yellow', says_b='says blue',
         before='before', after='after', cabs='yellow cabs: {}', baker='the baker', lamp='the lamplighter', really='it is yellow', isblue='it is blue',
         people='1,000 people', ill='20 are ill', well='980 are healthy', report='report', none='no report', total='68 get a report, 19 of them are ill',
-        road=[('Whole cabs', '10 yellow, 90 blue'), ('His word', 'it leaves 8 and 18'), ('A tree', 'multiply, then add'), ('Turn round', '8 of 26'), ('Another town', 'another answer'), ('Four steps', 'for every witness')],
+        road=[('Count cabs', '10 yellow, 90 blue'), ('His word', 'it leaves 8 and 18'), ('A tree', 'multiply, then add'), ('Turn round', '8 of 26'), ('Another town', 'another answer'), ('Four steps', 'for every witness')],
         titles=['A hundred small cabs. Eight of the ten yellow ones and eighteen of the ninety blue ones have an orange frame', 'Twenty-six cabs are left, eight yellow and eighteen blue', 'A tree with two branches 1/10 and 9/10, and four ends with the chances 0.08, 0.02, 0.18 and 0.72',
                 'A square with a narrow yellow column and a wide blue one. The lower parts have the areas 0.08 and 0.18', 'Four towns with 1, 10, 20 and 50 yellow cabs. The chance grows to 0.04, 0.31, 0.50 and 0.80', 'Two bars. The baker: 8 yellow and 18 blue. The lamplighter: 9 yellow and 27 blue',
-                'From 1,000 people to 20 ill and 980 healthy ones, and from there to 19 and 49 with a report', 'Six steps: whole cabs, his word, a tree, turn round, another town, four steps']),
+                'From 1,000 people to 20 ill and 980 healthy ones, and from there to 19 and 49 with a report', 'Six steps: count cabs, his word, a tree, turn round, another town, four steps']),
     'vi': dict(
         frame='bác nói vàng: 8 + 18 = 26', yellow='xe vàng', blue='xe xanh', yes='xe vàng: 8 tối', no='xe xanh: 18 tối', evening='một buổi tối', says_y='nói vàng', says_b='nói xanh',
-        before='trước', after='sau', cabs='xe vàng: {}', baker='bác làm bánh', lamp='người thắp đèn', really='xe vàng thật', isblue='xe lại xanh',
+        before='trước', after='sau', cabs='xe vàng: {}', baker='bác làm bánh', lamp='anh thắp đèn', really='xe vàng thật', isblue='thật ra xe xanh',
         people='1000 người', ill='20 người bệnh', well='980 người khỏe', report='có giấy báo', none='không có', total='68 người có giấy báo, 19 người trong số đó mắc bệnh',
-        road=[('Đếm cả chiếc xe', '10 vàng, 90 xanh'), ('Lời nhân chứng', 'giữ lại 8 và 18'), ('Cái cây', 'nhân, rồi cộng'), ('Đảo câu hỏi', '8 trên 26'), ('Thị trấn khác', 'đáp số khác'), ('Bốn bước', 'cho mọi nhân chứng')],
-        titles=['Một trăm chiếc taxi nhỏ. Tám trong mười xe vàng và mười tám trong chín mươi xe xanh được đóng khung màu cam', 'Còn hai mươi sáu xe, tám xe vàng và mười tám xe xanh', 'Cái cây có hai cành 1/10 và 9/10, bốn ngọn mang xác suất 0,08, 0,02, 0,18 và 0,72',
-                'Hình vuông có một cột vàng hẹp và một cột xanh rộng. Hai phần dưới có diện tích 0,08 và 0,18', 'Bốn thị trấn có 1, 10, 20 và 50 xe vàng. Xác suất tăng lên 0,04, 0,31, 0,50 và 0,80', 'Hai thanh. Bác làm bánh: 8 vàng và 18 xanh. Người thắp đèn: 9 vàng và 27 xanh',
-                'Từ 1000 người đến 20 người bệnh và 980 người khỏe, rồi đến 19 và 49 người có giấy báo', 'Sáu bước: đếm cả chiếc xe, lời nhân chứng, cái cây, đảo câu hỏi, thị trấn khác, bốn bước']),
+        road=[('Đếm xe', '10 vàng, 90 xanh'), ('Lời nhân chứng', 'giữ lại 8 và 18'), ('Cái cây', 'nhân, rồi cộng'), ('Đảo câu hỏi', '8 trên 26'), ('Thị trấn khác', 'đáp số khác'), ('Bốn bước', 'cho mọi nhân chứng')],
+        titles=['Một trăm chiếc taxi nhỏ. Tám trong mười xe vàng và mười tám trong chín mươi xe xanh được đóng khung màu cam', 'Còn hai mươi sáu xe, tám xe vàng và mười tám xe xanh', 'Cái cây có hai nhánh 1/10 và 9/10, bốn đầu nhánh mang xác suất 0,08, 0,02, 0,18 và 0,72',
+                'Hình vuông có một cột vàng hẹp và một cột xanh rộng. Hai phần dưới có diện tích 0,08 và 0,18', 'Bốn thị trấn có 1, 10, 20 và 50 xe vàng. Xác suất tăng lên 0,04, 0,31, 0,50 và 0,80', 'Hai thanh. Bác làm bánh: 8 vàng và 18 xanh. Anh thắp đèn: 9 vàng và 27 xanh',
+                'Từ 1000 người đến 20 người bệnh và 980 người khỏe, rồi đến 19 và 49 người có giấy báo', 'Sáu bước: đếm xe, lời nhân chứng, cái cây, đảo câu hỏi, thị trấn khác, bốn bước']),
 }
 
 
@@ -86,6 +86,7 @@ def square(t, num):
         s.rect(x, y0 + w - h, wide, h, c, INK, 1.5, opacity=.85)
     s.text(x0 + a / 2, 336, num(.1), size=15)
     s.text(x0 + (w + a) / 2, 336, num(.9), size=15)
+    s.text(x0 + (w + a) / 2, y0 + 44, t['says_b'], at='middle')
     s.size(x0 - 14, y0 + w * .2, x0 - 14, y0 + w)
     s.text(x0 - 30, y0 + w * .6 + 5, num(.8), at='end')
     s.size(x0 + w + 14, y0 + w * .8, x0 + w + 14, y0 + w, num(.2))
