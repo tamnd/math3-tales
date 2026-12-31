@@ -1,233 +1,171 @@
 ---
 title: Đồng xu không buộc phải dừng
+form: 2
+quote: "Xin đừng giục đồng xu. Nó thong thả lắm, còn quý khách thì sắp trễ tàu."
+by: "Tấm thẻ trong túi người gác cổng khách sạn"
 ---
 
-::: sofar
-**Chuyện đã qua.** Ở trạm hải quan của Vương quốc May Rủi, không ai được đóng dấu nếu chưa có danh sách mọi điều có thể xảy ra. Đúng một dòng trong danh sách phải thành sự thật. Oliver và Alice có năm dòng cho đêm nay: vườn, quán trà, gác diều, vườn quả và bến phà, dành cho một con cọp chưa ai từng thấy. Hai anh em ngủ trên băng ghế. Sáng ra, tờ khai có một dòng bút chì đỏ: *Thế các bạn ở lại bao lâu?*
+Người gác cổng của khách sạn chưa bao giờ từ chối xách va li. Ông chỉ hỏi ý kiến đồng xu trước đã. Ra mặt ngửa thì ông xách, ra mặt sấp thì ông tung lại, và đã có những vị khách vội quá, lẳng lặng tự xách lấy hành lý mà đi, mắt không nhìn ai.
+
+Lúc này ông đang đứng bên quầy của trạm hải quan, trước mặt là tờ khai. *Có thể xảy ra những gì?* Mỗi dòng ông ghi một số, tức là lần tung đầu tiên ra mặt ngửa: $1$, $2$, $3$, $4$. Ông đã viết đến $41$. Ông hải quan nhìn tờ giấy, nhìn đồng hồ, rồi nhìn cái tủ đựng chỗ giấy còn lại.
+
+"Bác cứ tung đi ạ," cô bé Alice bảo người gác cổng. "Vừa tung vừa nghĩ cũng được."
+
+Ông tung. Mặt sấp.
+
+## Một nửa, rồi một nửa của phần còn lại
+
+Tờ khai cần có các phần nặng, mà phần nặng thì phải có lý do. Alice ghi lý do trước: *đồng xu tốt, và không lần tung nào nhớ lần trước.* Như vậy mọi hàng gồm ba lần tung đều nặng như nhau. Có tám hàng như thế, viết N cho mặt ngửa và S cho mặt sấp, nên chỉ việc đếm.
+
+| Mặt ngửa đầu tiên | Các hàng ba lần tung | Số hàng | Phần nặng |
+|---|---|---:|---:|
+| ở lần 1 | NNN, NNS, NSN, NSS | 4 | 1/2 |
+| ở lần 2 | SNN, SNS | 2 | 1/4 |
+| ở lần 3 | SSN | 1 | 1/8 |
+| chưa thấy | SSS | 1 | 1/8 |
+
+Cứ tung thêm một lần thì hàng cuối bị chia đôi, một nửa tách ra thành dòng mới của tờ khai. Vậy dòng $n$ nặng $\tfrac1{2^n}$. Ai muốn biết dòng $41$ nặng bao nhiêu thì lấy dòng $40$ chia đôi thêm lần nữa, khỏi cần mở tủ lấy giấy.
+
+Cậu Oliver vẫn chưa yên tâm. Có vô hạn dòng, dòng nào cũng nặng hơn $0$. Gộp lại chẳng phải sẽ nặng vô hạn sao?
+
+Alice cắt một dải giấy dài đúng $1$. Cô chia cho dòng $1$ một nửa. Phần còn lại, cô chia một nửa cho dòng $2$. Phần còn lại nữa, cô lại chia một nửa cho dòng $3$.
+
+![Hình 1. Mỗi dòng lấy một nửa phần còn lại. Dải giấy đầy dần mà không bao giờ tràn.](figs/01-vi.svg)
+
+Sau $n$ dòng, dải giấy còn thừa $\tfrac1{2^n}$. Không dòng nào lấy quá phần còn lại, nên tất cả các dòng cộng lại không bao giờ vượt quá $1$. Mà phần còn lại thì nhỏ dần, nhỏ hơn bất kỳ mẩu giấy nào bạn kể ra được. Nói một tổng vô hạn bằng $1$ là nói như thế: cứ cộng thêm từng dòng một, tổng đang có sẽ đến gần $1$ tới mức nào tùy ý, và không rời ra nữa.
+
+Ông hải quan rê ngón tay đọc tờ khai. "Nhỡ đồng xu ra mặt sấp suốt buổi tối, suốt đêm, rồi không bao giờ ra mặt khác thì sao? Danh sách này chẳng có dòng nào giơ tay cả."
+
+Ông nói đúng. Danh sách cần thêm một dòng nữa: *không bao giờ*. Dòng ấy nặng bao nhiêu? Dải giấy trả lời được. Muốn *không bao giờ* xảy ra thì trước hết đồng xu phải ra $n$ mặt sấp liền, nên dòng ấy không thể nặng hơn phần còn thừa sau $n$ dòng. Điều đó đúng với mọi $n$, và chỉ có số $0$ mới nhỏ đến thế. Vậy dòng cuối của tờ khai ghi: *không bao giờ, nặng* $0$.
+
+Trong lúc ấy, đồng xu đã ra mặt sấp lần thứ hai.
+
+## Ván cá của ông hải quan
+
+Ông hải quan thích đánh cá, chuyện này ta biết rồi, và vẫn còn một chồng đĩa lót tách chưa rửa. Mặt ngửa đầu tiên rơi vào lần chẵn, tức là lần thứ hai, thứ tư, thứ sáu và tiếp nữa, thì ông rửa. Rơi vào lần lẻ thì Oliver rửa. Có bao nhiêu số lẻ thì có bấy nhiêu số chẵn, ông bảo. Thế là công bằng.
+
+![Hình 2. Các dòng lẻ màu xanh, các dòng chẵn màu cam.](figs/02-vi.svg)
+
+Alice nhìn dải giấy rồi tô màu. Cạnh mỗi mảnh xanh là một mảnh cam dài bằng một nửa. Vậy tất cả các mảnh cam gộp lại dài bằng một nửa tất cả các mảnh xanh gộp lại, mà cả xanh lẫn cam thì vừa đầy dải giấy. Suy ra lần chẵn được $\tfrac13$, lần lẻ được $\tfrac23$. Oliver treo khăn trở lại lên móc.
+
+Sau đó cô thử tính theo cách khác, cộng từng mảnh cam một.
+
+| Các lần chẵn, tính đến lần | Tổng các phần nặng | Còn kém 1/3 |
+|---|---:|---:|
+| 2 | 1/4 | 1/12 |
+| 4 | 5/16 | 1/48 |
+| 6 | 21/64 | 1/192 |
+| 8 | 85/256 | 1/768 |
+
+Hai cách khớp nhau. Nhưng đến đây Alice dừng lại, cây bút chì còn giơ lên. Lúc nãy cô đã học rằng xác suất của những biến cố xung khắc thì cộng được với nhau. Cô học điều đó cho *hai* biến cố. Với ba biến cố cũng được, vì ta gộp hai biến cố đầu lại rồi cộng thêm biến cố thứ ba. Với bốn, với một nghìn, với bất kỳ con số nào mà ta đi tới được, cách làm vẫn vậy.
+
+Biến cố "một lần chẵn" thì ghép từ vô hạn mảnh. Cộng dần từng đôi thì không bao giờ xong, và quy tắc cho hai biến cố không cho ai biết điều gì xảy ra khi chẳng có mảnh cuối cùng. Dải giấy làm Alice tin. Quy tắc cũ thì chưa đủ.
+
+Vậy phải viết ra một quy tắc mới: nếu các biến cố xung khắc từng đôi và xếp được thành một danh sách vô hạn, thì xác suất để một trong số chúng xảy ra bằng tổng vô hạn của các xác suất. Alice viết câu ấy vào mặt sau tờ khai. Cô đánh thêm một dấu hỏi bên cạnh, vì ta cần một quy tắc chưa có nghĩa là ta được phép dùng nó.
+
+## Cuốn sổ ghi mọi đêm
+
+Đúng lúc ấy cửa mở, một người cao lớn mặt buồn rười rượi bước vào, tay ôm cuốn sổ rất dày. Đó là ông Bodmur, chủ khách sạn, người có nhiều phòng hơn bất cứ ai. Ông đến xem khách của mình lạc đi đâu. Nghe kể về đồng xu, ông mừng lắm, theo như người ta có thể đoán được qua nét mặt ông.
+
+Số là đã nhiều năm nay ông Bodmur cứ nghĩ về người gác cổng của mình. Giả sử ông ấy không dừng lại ở mặt ngửa đầu tiên. Giả sử ông ấy cứ tung mãi, suốt một đêm không bao giờ hết. Khi ấy cả đêm là một kết quả: một dãy vô hạn mặt ngửa và mặt sấp. Ông Bodmur muốn ghi mọi đêm có thể có vào một cuốn sổ, mỗi đêm một dòng, và cuốn sổ của ông có vô hạn dòng. Ông đã chừa chỗ cho tất cả.
+
+Alice xin xem sáu dòng đầu.
+
+![Hình 3. Sáu đêm đầu tiên trong cuốn sổ. Alice đọc các ô trên đường chéo và lật ngược từng ô. Đêm ở bên dưới không nằm trên dòng nào.](figs/03-vi.svg)
+
+Cô không xem hết cả đêm nào. Ở dòng $1$ cô chỉ đọc lần tung $1$, ở dòng $2$ chỉ đọc lần tung $2$, và cứ thế đi xuống theo đường chéo. Trên đó ghi S, S, N, S, S, N. Rồi cô lật ngược từng chữ và viết N, N, S, N, N, S, và tiếp tục như vậy cho cả cuốn sổ.
+
+Đêm này có trong sổ không? Không ở dòng $1$, vì khác dòng $1$ ở lần tung $1$. Không ở dòng $2$, vì khác dòng $2$ ở lần tung $2$. Cũng không thể ở dòng $578$, vì ở đó lần tung $578$ bị lệch. Một đêm có thể xảy ra hẳn hoi, mà cuốn sổ không có.
+
+Ông Bodmur chậm rãi gật đầu và ghi đêm còn thiếu lên đầu trang nhất. Mọi đêm khác lùi xuống một dòng. Rồi ông nhìn Alice, còn Alice nhìn vào đường chéo của cuốn sổ mới.
+
+Chuyện này không phải do ông Bodmur xếp vụng hay ghi ẩu. Ai lập danh sách vô hạn kiểu gì đi nữa thì vẫn có một đêm nằm ngoài danh sách. Vậy là có hai kiểu vô hạn. Các dòng của người gác cổng đếm lần lượt được, thứ nhất, thứ nhì, thứ ba, dòng nào rồi cũng tới lượt. Các đêm thì không.
+
+## Một đêm nặng bao nhiêu
+
+Thế thì không thể ghi phần nặng bên cạnh từng dòng được nữa. Nhưng vẫn có thể hỏi một đêm nặng bao nhiêu, chẳng hạn đêm mà Alice vừa tìm ra.
+
+Mười lần tung có $2^{10}=1024$ hàng, nặng như nhau. Đêm của Alice bắt đầu bằng một trong các hàng ấy, nên nặng nhiều nhất là $\tfrac1{1024}$. Xét hai mươi lần tung, đêm ấy nặng nhiều nhất là một phần triệu. Cứ xét tiếp như với dòng *không bao giờ*, ta thấy xác suất của đêm ấy là $0$. Đêm nào khác cũng vậy.
+
+![Hình 4. Những đêm mở đầu giống đêm của Alice. Thêm một lần tung thì chỉ còn lại một nửa, và đêm của cô nằm trong tất cả các ô.](figs/04-vi.svg)
+
+Oliver phản đối. Thế nào chẳng có một đêm xảy ra! Vậy là một việc có xác suất $0$ đã xảy ra rồi.
+
+Đúng thế, và chẳng có gì sai cả. Trong ngăn kéo của ông hải quan có biến cố không thể, cái biến cố chẳng chứa kết quả nào. Xác suất của nó cũng là $0$. Còn một đêm thì là một kết quả hẳn hoi, và có thể đến. **Xác suất $0$ và không thể xảy ra là hai chuyện khác nhau.** Điều không thể thì bao giờ cũng có xác suất $0$. Nhưng điều có xác suất $0$ vẫn có thể xảy ra, khi số kết quả nhiều đến nỗi sức nặng $1$ chẳng để lại gì cho riêng một kết quả nào.
+
+::: {.verse}
+**Đêm đến ngồi nhờ**
+
+| Đêm nào đặt xuống bàn cân,
+| Kim không nhúc nhích một phân bao giờ.
+| Vậy mà giữa lúc sương mờ,
+| Một đêm gõ cửa, ngồi nhờ ghế bên.
+| Hỏi cân, đêm đáp: "Chớ phiền,
+| Tôi là một giữa vô biên đêm dài."
 :::
 
-"Đến khi nào thấy con cọp thì thôi ạ," Oliver nói.
+Đêm nào cũng nhẹ như vậy thì sức nặng nằm ở đâu? Nằm ở những tập hợp lớn. Biến cố "lần đầu ra mặt ngửa" chứa hẳn một nửa số đêm và nặng $\tfrac12$, tuy từng đêm trong đó chẳng nặng gì.
 
-"Tôi cần một danh sách," cô hải quan nói. "Không phải một kế hoạch."
+Ông hải quan có sẵn một thứ để minh họa cho chuyện này, đó là cái khay trà. Khay hình vuông, mỗi cạnh dài một gang tay, chính giữa đặt chiếc đĩa tròn có bán kính $0{,}3$ gang. Một vụn bánh rơi xuống khay, không thiên vị chỗ nào. Xác suất để vụn bánh rơi trúng đĩa là bao nhiêu? Chẳng ai lập danh sách các điểm của một cái khay. Ta so diện tích: khay có diện tích $1$, đĩa có diện tích $\pi\cdot0{,}3^2\approx0{,}283$, và đó chính là xác suất.
 
-Hôm ấy là thứ Ba, hơn tám giờ một chút. Sương đứng ngoài cửa sổ như một bác hàng xóm. Cái băng ghế đã cứng đúng như một cái băng ghế, và cây bút chì đỏ đã nằm sẵn trên vành tai cô hải quan.
+![Hình 5. Máy tính thả 400 vụn bánh (số ngẫu nhiên với hạt giống 7). Có 105 vụn trên đĩa. Tính theo diện tích thì chờ đợi khoảng 113 vụn.](figs/05-vi.svg)
 
-"Có thể đêm đầu mình đã thấy," Alice nói. "Hoặc đêm thứ hai, hoặc đêm thứ ba." Cô viết *1, 2, 3,* số nọ dưới số kia. Đến số *10* thì cô kẻ một vạch bên dưới. "Chẳng ai ở lại quá mười đêm đâu."
+Còn đúng cái điểm nằm dưới vụn bánh thì sao? Vẽ quanh điểm ấy một ô vuông nhỏ, rồi một ô nhỏ hơn nữa. Xác suất của điểm ấy không vượt quá diện tích của ô nào trong số đó, vậy phải bằng $0$. Thế mà vụn bánh vẫn đang nằm đấy.
 
-"Ông ngồi đằng kia ở đây mười một năm rồi," cô hải quan nói.
+## Con đường đã đi
 
-Ông khách trên băng ghế thứ ba khẽ nhấc mũ chào.
+![Hình 6. Xác suất rời các dòng và chuyển sang các tập hợp như thế nào.](figs/06-vi.svg)
 
-"Vậy với một chuyện muốn kéo dài bao lâu cũng được thì phải viết gì?" cô hải quan nói. "Khoan hãy trả lời. Bác khuân vác sắp đến. Bác ấy chính là một chuyện như thế."
+Lần tung thứ năm, người gác cổng được mặt ngửa. Ông cất đồng xu, xách cả ba chiếc va li một lượt và đi vào màn sương.
 
-## Bác khuân vác
-
-Sáng nào bác khuân vác của khách sạn cũng xuống lấy va li. Va li thì không cần đóng dấu, vì có chuyện gì xảy ra với nó cũng không phải lỗi của nó. Bác to lớn, chậm rãi, đội cái mũ bé xíu, và bác có một nguyên tắc.
-
-"Chưa đến lúc thì bác không xách va li," bác nói. "Mà lúc nào là đến lúc? Bác làm sao biết được. Nên bác hỏi đồng xu."
-
-Bác tung. Đồng xu ra sấp thì bác ngồi xuống cái va li gần nhất mà nghỉ. Nghỉ xong bác tung lại. Đồng xu ra ngửa thì bác đứng dậy, cắp hết mọi thứ dưới nách rồi đi thẳng lên đồi, không nói thêm một lời.
-
-![Hình 1. Bác khuân vác hỏi đồng xu. Đồng xu ra sấp, nên bác nghỉ.](figs/2-porter.svg)
-
-"Lần lâu nhất bác phải tung mấy lần ạ?" Alice hỏi.
-
-"Hôm qua mãi đến lần thứ mười một," bác khuân vác nói. "Ông khách ở tiệm đèn lỡ mất bữa tối."
-
-Alice nhìn cái vạch dưới số mười của mình, rồi tẩy nó đi.
-
-"Mười một trở lên," Oliver nói. "Thế là *một* dòng. Một, hai, ba, cho đến mười, rồi 'mười một trở lên'. Đúng một dòng thành sự thật. Xong."
-
-Cô hải quan nghiêng đầu. "Danh sách ấy đúng," cô nói. "Nó đúng cho đến khi có người hỏi một câu. Bây giờ sẽ có người hỏi một câu."
-
-Trên tường có một ô cửa nhỏ bật mở. Trong ô cửa là khuôn mặt bà đầu bếp của trạm.
-
-"Trà hay cà phê?" bà hỏi.
-
-## Trà hay cà phê
-
-Sáng nào bác khuân vác cũng được một tách. Nếu mặt ngửa đầu tiên ra ở lần chẵn, lần hai, lần bốn hay lần sáu, thì bác uống trà. Ra ở lần lẻ thì bác uống cà phê. Chẳng ai biết vì sao, và chính bác cũng bảo chuyện ấy không quan trọng.
-
-Nhưng nước thì phải đun *ngay bây giờ*. Bà đầu bếp chỉ pha một ấm. Một phút nữa bác khuân vác tung đồng xu, và lúc ấy đã muộn.
-
-"Sáng nào cũng thế," bà đầu bếp nói. "Nên bà tự nhủ, có số chẵn, có số lẻ, bên này bao nhiêu thì bên kia bấy nhiêu. Vậy là một nửa với một nửa, thích pha gì thì pha. Thế mà chẳng hiểu sao, bà pha sai nhiều hơn pha đúng."
-
-"Với danh sách của anh thì em còn không hỏi được nữa, Oliver ạ," Alice nói. "Dòng 'mười một trở lên' vừa chẵn *vừa* lẻ."
-
-"Vậy thì phải viết tiếp," Oliver nói. "Mười hai, mười ba, mười bốn. Viết hết." Cậu há miệng ngẫm nghĩ. "Tức là danh sách được phép không có dòng cuối ạ?"
-
-"Được," cô hải quan nói. "Giấy thì tôi có đủ. Em chỉ cần biết mỗi dòng ghi gì."
-
-Bây giờ bạn có đúng quãng thời gian nước sôi. Mặt ngửa đầu tiên ra ở lần 1, 2, 3 và cứ thế. Số ấy dễ là số chẵn hơn, dễ là số lẻ hơn, hay hai bên như nhau? Bà đầu bếp nên pha trà hay cà phê?
-
-## Dải giấy
-
-Oliver xé một dải dài ở mép tờ báo. Đó là mép của tờ báo từng gói một thứ gì đó, nên Euclid có mặt ngay lập tức.
-
-"Cả dải này là mọi chuyện có thể xảy ra," Oliver nói. "Bác ấy tung. Một nửa là ngửa, thế là xong." Cậu gấp đôi dải giấy, xé ra, và viết số 1 lên nửa bên trái. "Phần còn lại là sấp. Ở đó bác tung lần nữa. Vậy nửa của phần còn lại là số hai." Cậu xé đôi phần còn lại và viết số 2. "Rồi nửa của phần còn lại là số ba."
-
-Cậu xé rồi viết, xé rồi viết. Các mảnh giấy nằm thành hàng trên quầy: một phần hai, một phần tư, một phần tám, một phần mười sáu, mảnh sau dài bằng nửa mảnh trước. Lần nào ở cuối cũng thừa ra một mẩu, và mẩu ấy lúc nào cũng dài đúng bằng mảnh cậu vừa viết số.
-
-Euclid nằm xuống chỗ cuối dải giấy. Dưới bụng nó có còn gì không thì chẳng ai thấy được.
-
-![Hình 2. Dải giấy của Oliver. Mỗi lần tung lấy đi một nửa phần còn lại.](figs/2-strip.svg)
-
-"Gộp lại là một," Alice nói. "Nguyên cả dải. Mình có vứt đi mẩu nào đâu."
-
-"Giờ anh chỉ lấy các số chẵn," Oliver nói. Cậu kéo mảnh 2, mảnh 4, mảnh 6 xuống, đặt mỗi mảnh dưới mảnh đứng ngay trước nó. Mảnh 2 nằm dưới mảnh 1, và dài bằng một nửa. Mảnh 4 nằm dưới mảnh 3, và cũng dài bằng một nửa. Cậu nhìn mãi, đến nỗi không để ý rằng có ai đang kéo tờ báo ra khỏi bàn tay kia của mình.
-
-"Hai lúc nào cũng đi với một," cậu nói chậm rãi. "Bốn đi với ba. Trong mỗi cặp, mảnh lẻ dài gấp đôi. Mà cặp *nào* cũng thế. Vậy gộp hết lại thì bên lẻ được gấp đôi bên chẵn."
-
-"Bên kia hai phần, bên này một phần," Alice nói.
-
-"Thế thì chẵn là một phần ba! Không phải một nửa. Đúng một phần ba, mà anh chẳng phải cộng gì cả." Cậu quay về phía ô cửa và hô to: "Cà phê!"
-
-![Hình 3. Các mảnh chẵn nằm dưới các mảnh lẻ. Trong mỗi cặp, mảnh trên dài gấp đôi.](figs/2-pairs.svg)
-
-"Một phần ba," bà đầu bếp nói. "Còn cà phê thì hai phần ba." Trông mắt bà cũng biết ba mươi năm những ấm pha sai đang lần lượt đi qua. Rồi bà kéo ô cửa xuống, và phía sau có tiếng cối xay cà phê.
-
-Bác khuân vác đã nghe hết, có vẻ thích thú. "Giờ bác xin phép tung nhé," bác nói.
-
-Đồng xu xoay tròn trong ánh đèn vàng rồi rơi xuống quầy. Sấp. Bác ngồi xuống va li của giáo sư mà nghỉ. Bác tung lần nữa, và lần này ngửa.
-
-"Hai," bác khuân vác nói.
-
-Không ai nói gì. Ô cửa mở ra, ở đó có một tách cà phê đang bốc hơi.
-
-"Ôi," Oliver nói.
-
-Bác khuân vác cầm cái tách bằng cả hai tay, nhìn vào đó một lúc, như một người đang mong được uống trà. Rồi bác uống. "Bà pha cà phê là phải lắm," bác lịch sự nói với ô cửa. "Tôi mà ở chỗ bà thì tôi cũng làm thế."
-
-## Số không cũng là một số
-
-"Còn một dòng nữa," cô hải quan nói. Cô đang nhìn danh sách của Alice, lúc này đã dài quá mép quầy và thõng xuống. "Nếu lần nào cũng sấp thì sao?"
-
-"Sấp mãi mãi ạ?" Oliver nói. "Làm gì có chuyện ấy."
-
-"Em chỉ cho tôi xem đến lần tung nào thì cấm ra sấp?"
-
-Oliver nghĩ. Sau mười lần sấp, đồng xu không biết là đã mười lần. Nó không có trí nhớ, và cũng chẳng ai mách nó. Nó có thể ra sấp nữa, rồi lại một lần nữa. Không có lần tung nào mà ở đó một chuyện gì buộc phải xảy ra.
-
-"Không có lần nào ạ," cậu nói.
-
-"Vậy là có một trường hợp mà dấu chéo của tôi không có dòng để đặt," cô hải quan nói. "Và em biết tôi nghĩ gì về chuyện đó."
-
-Thế là Alice viết thêm mấy chữ cuối cùng ở dưới các dấu chấm: *không bao giờ.* Rồi cô đưa bút chì sang cột trọng lượng, và dừng lại.
-
-"Đó là phần còn lại của dải giấy khi anh Oliver đã xé hết," cô nói. "Sau một lần tung còn một nửa. Sau mười lần còn chưa đến một phần nghìn. Dòng 'không bao giờ' lần nào cũng nằm trong phần còn lại ấy. Vậy nó nhẹ hơn một nửa, nhẹ hơn một phần nghìn, nhẹ hơn mọi thứ mình kể ra được."
-
-"Số nào thì nhỏ hơn tất cả những số ấy?" giáo sư hỏi. Ông đang đọc tờ thông báo về con mèo, và không quay lại.
-
-"Số không ạ," Alice nói. Cô viết xuống một số không tròn trịa, sạch sẽ. "Thế thì em gạch dòng này đi cũng được."
-
-"Xin đừng," cô hải quan nói. "Tôi chưa nghe thấy chữ 'không thể'. Tôi chỉ nghe thấy chữ 'số không'. Trong sổ của tôi, đó là hai cột khác nhau."
-
-![Hình 4. Danh sách không có dòng cuối. Dưới các dấu chấm còn một dòng nữa, và trọng lượng của nó bằng không.](figs/2-list.svg)
+Thế là ông hải quan đính thêm một trang cuối vào tờ khai. Trên trang ấy, xác suất được giao cho các tập hợp kết quả, không ai phải ghi từng kết quả nặng bao nhiêu. Nhưng vậy thì lấy gì bảo đảm các con số ăn khớp với nhau? Ông Bodmur có biết vài điều luật. Chúng treo trên tường khách sạn của ông, ông bảo, mà ông mãi chưa có dịp gỡ xuống. Phải cần bao nhiêu điều luật thì mới đủ cho mọi chuyện?
 
 ## Bí mật toán học
 
-Bây giờ các kết quả là $1, 2, 3, \ldots$, nhiều vô hạn. Mặt ngửa đầu tiên ra ở lần $n$ khi trước đó có $n - 1$ mặt sấp rồi đến một mặt ngửa. Với đồng xu cân đối, đó là một trong $2^n$ dãy nặng như nhau, nên
+> **Mặt ngửa đầu tiên.** Tung một đồng xu cân đối, các lần tung không phụ thuộc vào nhau, và gọi $n$ là số thứ tự của lần đầu tiên ra mặt ngửa. Khi đó
+>
+> $$\mathbb P(\{n\})=\frac1{2^n},\qquad \sum_{n=1}^{\infty}\frac1{2^n}=1,\qquad \mathbb P(\text{không bao giờ})=0 .$$
+>
+> Mặt ngửa đầu tiên rơi vào một lần chẵn với xác suất $\dfrac14+\dfrac1{16}+\dfrac1{64}+\cdots=\dfrac13$.
+>
+> **Điều cần có.** Với một danh sách vô hạn $A_1,A_2,\dots$ gồm các biến cố xung khắc từng đôi, ta muốn
+>
+> $$\mathbb P(A_1\cup A_2\cup\cdots)=\mathbb P(A_1)+\mathbb P(A_2)+\cdots .$$
+>
+> Quy tắc cho hai biến cố không cho ta điều này.
+>
+> **Các dãy vô hạn.** Tập hợp mọi dãy vô hạn mặt ngửa và mặt sấp không thể viết thành một danh sách. Trong mô hình đồng xu cân đối, mỗi dãy riêng lẻ có xác suất $0$, vì $0\le p\le\dfrac1{2^n}$ với mọi $n$ thì chỉ còn $p=0$.
+>
+> **Hình vuông có diện tích $1$.** Nếu không thiên vị chỗ nào thì $\mathbb P(A)$ là diện tích của $A$, và mỗi điểm riêng lẻ có xác suất $0$.
 
-$$P(n) = \frac{1}{2^n}, \qquad \frac12 + \frac14 + \frac18 + \cdots = 1.$$
+Cách đọc các ký hiệu: $\{n\}$ là tập hợp chỉ có một phần tử là $n$. Dấu $\infty$, đọc là "vô cực", đặt trên $\sum$ cho biết không có dòng cuối cùng. Đó không phải một con số mà ta đi tới được. Ba dấu chấm ở cuối một tổng cũng nói điều đó. Một tập hợp mà các phần tử xếp được thành danh sách, kể cả danh sách vô hạn, gọi là **đếm được**. Các dòng của người gác cổng là đếm được, các đêm thì không.
 
-Câu hỏi của bà đầu bếp là biến cố $E = \{2, 4, 6, \ldots\}$. Nó có vô hạn kết quả, và xác suất của nó là một tổng vô hạn:
+## Sổ tay của Alice
 
-$$P(E) = \frac14 + \frac1{16} + \frac1{64} + \cdots = \frac{1/4}{1 - 1/4} = \frac13.$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Danh sách vô hạn có tổng 1 | Dải giấy đầy dần mà không tràn | Chia phần nặng khi không có dòng cuối |
+| Quy tắc cho danh sách vô hạn | Những mảnh cam không ai cộng xong từng đôi | Hỏi "một lần chẵn" và có câu trả lời |
+| Không đếm được | Đường chéo của cuốn sổ bị lật ngược | Biết khi nào đừng lập danh sách |
+| Xác suất 0 | Đêm đến ngồi nhờ ghế bên | Đừng lẫn với điều không thể |
+| Sức nặng của tập hợp | Vụn bánh rơi trên đĩa | Có xác suất cả khi từng điểm chẳng nặng gì |
 
-Oliver tìm ra điều này mà không cần cộng. Mỗi mảnh chẵn bằng nửa mảnh lẻ đứng trước nó, nên gộp cả lại, phần chẵn bằng nửa phần lẻ.
+## Thử nghĩ xem
 
-Bạn có nhận ra bước nhảy không? Với *hai* biến cố không thể cùng xảy ra, ai cũng cộng xác suất. Từ hai ta đi đến ba, rồi đến một trăm. Nhưng cứ đi như thế thì không bao giờ tới được vô hạn. Ở đây có được cộng hay không, chưa có gì chứng minh cho ta cả. Điều ấy phải là một quy tắc, và đến thứ Tư ta sẽ cần đến nó.
+1. Mặt ngửa đầu tiên rơi vào lần $3$, $6$, $9$ hoặc một bội khác của $3$. Xác suất là bao nhiêu? Hãy tô màu một dải giấy.
+2. Ông Bodmur lập cuốn sổ thứ hai. Ông chỉ muốn ghi những đêm mà từ một lần tung nào đó trở đi toàn là mặt sấp. Cuốn sổ này có thể đầy đủ không?
+3. Vụn bánh rơi vào nửa bên trái của khay, tính cả đường chính giữa hoặc không tính. Xác suất có khác đi không?
 
-Bây giờ hãy để bác khuân vác tung mãi, cả sau khi đã ra ngửa, không bao giờ dừng. Khi ấy mỗi kết quả là một dãy vô hạn, chẳng hạn $NSSNNS\ldots$, với $N$ là ngửa, $S$ là sấp. Chọn một dãy bất kì trong số đó. Xác suất của nó không quá $\frac12$, không quá $\frac14$, không quá $\frac18$, cứ thế, nên bằng $0$. Dãy *nào* cũng vậy, đâu chỉ riêng dãy "sấp mãi mãi". Thế mà vẫn có một dãy nào đó xảy ra. Vậy với các dãy vô hạn, ta không thể tìm xác suất của một câu hỏi bằng cách cộng từng kết quả: bao nhiêu số không ấy gộp lại chẳng nói lên điều gì. Và xác suất bằng không chẳng có nghĩa là không thể xảy ra. Nó chỉ có nghĩa là không còn phần trọng lượng nào dành cho chuyện ấy.
-
-::: verse
-| Nửa cho lần ném đầu tiên,
-| nửa phần còn lại đến liền lần sau.
-| Giấy kia xé mãi, còn đâu?
-| Mèo nằm che kín, biết đâu mà dò.
-|
-| Cuối hàng có một dòng to:
-| "không bao giờ" đấy, ai cho mà cười.
-| Dòng kia cũng được phần rồi,
-| một con số trống mà ngồi đúng ghi.
-
-*Oliver viết bài này ở mặt sau dải giấy. Cậu dùng hết bốn mảnh.*
+::: {.answers}
+**Lời giải.** 1. Trong mỗi nhóm ba dòng liền nhau, các mảnh tỉ lệ với $4$, $2$, $1$, và dòng thứ ba lấy $1$ trong $7$ phần. Vậy xác suất là $\tfrac17$. 2. Có. Trước hết ghi những đêm toàn mặt sấp kể từ lần tung thứ nhất, rồi những đêm toàn mặt sấp kể từ lần thứ hai, từ lần thứ ba, và tiếp tục. Với mỗi $n$ chỉ có hữu hạn đêm như thế, vì chỉ $n-1$ lần tung đầu là được tự do, nên đêm nào cũng có dòng của mình. 3. Không. Quanh đường chính giữa có một dải hẹp tùy ý, và diện tích của dải nhỏ tùy ý. Vậy đường ấy có xác suất $0$, và nửa khay có xác suất $\tfrac12$ trong cả hai trường hợp.
 :::
 
-## Thử tại nhà: cuộn giấy bếp
+## Ghi chú lịch sử
 
-Lấy một dải giấy dài và xé như Oliver. Viết số lên từng mảnh. Bạn viết được đến số mấy thì mảnh giấy nhỏ quá, không còn chỗ cho con số? Hiếm ai tới được số 10. Sau đó đặt các mảnh chẵn xuống dưới các mảnh lẻ.
+**2048 ván.** Năm 1777, Georges-Louis Leclerc, bá tước Buffon, thuật lại $2048$ ván tung đồng xu cho đến mặt ngửa đầu tiên. Chỉ có $6$ ván phải tung đến chín lần, và không ván nào dài hơn. Theo các phần nặng của người gác cổng thì dòng $9$ có xác suất $\tfrac1{512}$, tức là khoảng $4$ ván trong $2048$ ván. Nhà sử học Oscar Sheynin gọi đây là nghiên cứu thống kê đầu tiên về một trò may rủi.
 
-Rồi lấy một đồng xu, tung cho đến khi ra mặt ngửa đầu tiên, làm như thế hai mươi lượt. Mỗi lượt gạch một vạch dưới chữ "chẵn" hoặc "lẻ". Bạn đặt cược vào bên lẻ, còn người kia thua thì rửa bát.
+*Nguồn: Oscar Sheynin, "Theory of Probability. An Elementary Treatise against a Historical Background", arXiv 1802.03485, viết về "Essai d'arithmétique morale" của Buffon, 1777, mục 18.*
 
-::: {.play #sixty-cups}
-![](figs/play-still.svg)
+**Tháng 12 năm 1873.** Georg Cantor đã đếm lần lượt được các phân số, và ông muốn biết có đếm như thế được mọi số trên trục số hay không. Ông bàn chuyện này qua thư với Richard Dedekind. Đến tháng 12 năm 1873 ông có một chứng minh rằng không thể, và chứng minh được in năm 1874. Vậy là có những tập hợp vô hạn lớn nhỏ khác nhau, như các dòng của người gác cổng và các đêm của ông Bodmur.
 
-**Sáu mươi tách.** Bà đầu bếp cho bạn biết lần tung nào thì bác khuân vác uống trà, lần nào thì uống cà phê. Bạn chọn một loại cho cả sáu mươi buổi sáng. Rồi đồng xu được tung. Bạn đúng khi lý do của bạn đúng, và có hôm điều ấy không giống với thắng cuộc. *Trên giấy: tung đồng xu đến khi ra mặt ngửa đầu tiên, làm hai mươi lượt. Trước mỗi lượt hãy nói bạn pha trà hay cà phê.*
-:::
-
-## Câu đố
-
-1. Khả năng bác khuân vác phải tung quá ba lần là bao nhiêu? Hãy tính một lần bằng dải giấy, một lần bằng các dãy sấp ngửa.
-2. Ba người bạn lần lượt tung một đồng xu: Ada, Ben, Cleo, Ada, Ben, Cleo, cứ thế. Ai tung ra mặt ngửa đầu tiên thì được chiếc bánh quy cuối cùng. Khả năng của ba người là bao nhiêu? Hãy dùng mẹo của Oliver.
-3. Sau bao nhiêu lần tung thì dải giấy còn lại chưa đến một phần nghìn?
-
-::: answers
-**1.** Trên dải giấy, một phần hai, một phần tư và một phần tám đã đi rồi, nên còn 1/8. Bằng dãy: ba lần đầu đều sấp, và đó là một dãy trong tám dãy. **2.** Trong mỗi vòng, mảnh của Ada dài gấp đôi mảnh của Ben, mảnh của Ben dài gấp đôi mảnh của Cleo. Vậy ba phần tỉ lệ 4, 2, 1, và khả năng là 4/7, 2/7 và 1/7. Ai cũng muốn làm Ada. **3.** Sau 10 lần. Khi ấy còn 1/1024, trong khi sau 9 lần vẫn còn 1/512.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Một dải giấy báo thật thì xé khoảng mười lần là hết, và một bác khuân vác thật thì đến lúc nào đó cũng về nhà. "Không bao giờ" là một dòng trong danh sách, và chưa ai từng ngồi cạnh nó mà đợi. Ta cần nó để danh sách không có lỗ hổng.
-
-Đồng xu cân đối là vì ta đã nói thế. Nếu nó ra ngửa với khả năng 0,6 thì các mảnh sẽ có độ dài khác, và cà phê vẫn là lựa chọn tốt hơn. Nhưng tỉ lệ hai phần với một phần thì không còn.
-
-Còn câu "nhỏ hơn tất cả, vậy bằng không" thì đúng với xác suất, vì ở đây không ai có xác suất dưới không. Sáng hôm sau, một trong hai anh em vẫn cứ thử.
-
-## Trên bến tàu
-
-Buổi chiều, hai anh em giúp bác khuân vác, vì đồng xu đã ra sấp bốn lần liền mà khách thì vội. Từ cảng lên khách sạn có một trăm bốn mươi bậc thang. Chưa có dấu thì họ chỉ được đến tấm thảm chùi chân. Trên thảm có chữ *Chào mừng, có lẽ thế.*
-
-Qua cánh cửa mở, họ thấy một gian sảnh dài và tối, trên tường có tấm bản đồ thành phố lồng kính. Ở giữa là một khu vườn, mỗi phía có một thứ gì đó. Tấm bản đồ bụi đến mức không đọc được tên, và bác khuân vác treo mũ lên đó.
-
-"Một trăm bốn mươi bậc," Oliver nói lúc đi xuống. "Có con cá trích thì đỡ hơn."
-
-Họ ngồi trên bến đến khi đèn lên. Alice đã chép lại tờ khai cho sạch. *Mình thấy con cọp vào đêm thứ nhất, đêm thứ hai, đêm thứ ba,* cứ thế, và dưới cùng là: *không bao giờ.* Cô hải quan đã đọc, và không với tay lấy bút chì. Nhưng tờ kia, tờ có vườn, quán trà và ba nơi còn lại, thì cột bên phải vẫn trống trơn.
-
-"Để anh điền," Oliver nói. "Em tìm ra dòng của con mèo. Anh tìm ra cà phê. Giờ anh quen tay rồi."
-
-Tiếng cồng vang lên, xa tít trên đồi, sau lớp sương. Họ vào nhà. Oliver ngồi xuống dưới ngọn đèn duy nhất và điền năm trọng lượng. Cậu làm chưa đến một phút. Cậu rất rộng rãi.
-
-Sáng ra tờ khai nằm trên quầy. Cạnh các con số có một lời ghi bằng bút đỏ, và lần này lời ghi được gạch chân.
-
-*Ai cho phép những trọng lượng này?*
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có thật đấy · Bốn giờ mười tám phút**
-
-Tháng 5 năm 2009, bà Patricia DeMauro đứng bên một bàn chơi trong sòng bạc ở Atlantic City và ném hai con xúc xắc. Đó mới là lần thứ hai bà chơi trò craps. Trong trò này người chơi được ném tiếp cho đến khi ra tổng bằng bảy vào lúc không may. Lần ấy đến ở cú ném thứ 154, sau bốn giờ mười tám phút. Ai cũng muốn biết khả năng xảy ra. Một ước tính ban đầu là một phần 1,56 nghìn tỉ. Đó là khả năng ném 154 lần mà không lần nào ra bảy, và hai nhà toán học gọi nó là "câu trả lời đúng cho một câu hỏi sai", vì có những lần ra bảy chẳng hại gì. Câu trả lời đúng là khoảng một phần 5,6 tỉ.
-
-*Nguồn: S. N. Ethier và F. M. Hoppe, "A World Record in Atlantic City and the Length of the Shooter's Hand at Craps", 2009, arXiv 0906.1545.*
-:::
-
-::: card
-**Chuyện xảy ra thế nào? · Một đứa trẻ tung xu cho Buffon**
-
-Nhà tự nhiên học người Pháp Buffon viết mười lăm tập sách lớn về thiên nhiên, và năm 1777 ông viết cả về trò chơi. Ông muốn biết một trò chơi đáng giá bao nhiêu: tung đồng xu đến khi ra mặt ngửa đầu tiên, càng lâu thì được càng nhiều tiền. Theo lý thuyết, trò ấy đáng giá hơn mọi thứ tiền trên đời. Buffon không tin. Ông nhờ một đứa trẻ tung xu và chơi 2.048 ván. Ván dài nhất có chín lần tung, và chỉ xảy ra sáu lần. Trung bình mỗi ván được 4,9 écu. Nhà sử học Oscar Sheynin gọi đây là nghiên cứu thống kê đầu tiên về một trò may rủi.
-
-*Nguồn: Oscar Sheynin, "Theory of Probability. An Elementary Treatise against a Historical Background", arXiv 1802.03485; P. Gorroochurn và B. Levin, "On Two Historical Aspects of Buffon's Needle Problem", 2013.*
-:::
-
-::: links
-**Truyện sau:** 1.3, *Ba điều luật trên tường*, nơi một trọng lượng tụt xuống dưới không và một ông khách đứng dậy sau mười một năm.
-
-**Quay lại:** N1 4.1, *Một nửa, rồi một nửa của một nửa*. Ở đó lần đầu tiên một tổng vô hạn có giá trị. Ở đây tổng ấy là tất cả những gì có thể xảy ra với một bác khuân vác.
-
-**Bưu thiếp từ ga D12** (Thuật toán): *"Oliver thân mến, chương trình của chúng tôi tung xu đến khi được thì thôi. Hay có người hỏi như thế thì lâu đến đâu. Có thể là mãi mãi, chúng tôi đáp, nhưng trung bình là hai lần. Edmund & các con."*
-
-**Trong Math3 Handbook:** P1, mục 1.2, ví dụ `ex:ps-never-head` và cạm bẫy `pit:ps-zero-impossible`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Georg Ferdinand Ludwig Philipp Cantor", MacTutor History of Mathematics, Đại học St Andrews.*

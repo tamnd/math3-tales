@@ -1,75 +1,146 @@
-"""The pictures of P1 1.2: the porter and his coin, the strip, the even pieces under the odd ones, and the list without an end."""
-from kit import BLUE, GOLD, INK, RED, SOFT, WOOD, cat, line, person, save, text
+"""The six pictures of P1 1.2: a strip that gets full, the book of all evenings, and crumbs on a tray."""
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import CRUMBS, HITS, MISSING, RADIUS, ROWS, crumbs, on_plate
 
-VIOLET, GREY, LAMP, FOG = '#7c3aed', '#8b8f98', '#f5cf5b', '#d9dbe0'
-ODD, EVEN = '#c9b7ee', LAMP
+TEXT = {
+    'en': dict(
+        after='after line {}', rest='rest {}', line='line', odd='odd: 2/3', even='even: 1/3', letters={'H': 'H', 'T': 'T'},
+        throw='throw', eve='evening {}', new='on no line', share='share of all evenings', begin='all evenings that begin with',
+        plate='on the plate: {}', beside='beside it: {}', area='area of the plate: about 0.283', all_='all evenings',
+        road=[('Lines', '1, 2, 3 and so on'), ('Endless sum', 'a strip gets full'), ('A new rule', 'for endless lists'), ('Evenings', 'no list is enough'), ('One evening', 'chance 0, yet it comes'), ('Sets', 'here are the chances')],
+        titles=['A strip of length 1 after the lines 1, 2, 3 and 4. The rest is one half, one quarter, one eighth, one sixteenth',
+                'The full strip with odd lines blue and even lines orange, and under it pairs in which the orange piece is half as long as the blue one',
+                'Six rows of heads and tails with the slanted line marked. Under them the row of the turned letters',
+                'Boxes that lie in each other: all evenings, then those that begin with H, with HH, with HHT and with HHTH. Each is half as wide as the one before',
+                'A square with a round plate and 400 small dots, 105 of them on the plate',
+                'Six steps: lines, endless sum, a new rule, evenings, one evening, sets']),
+    'vi': dict(
+        after='sau dòng {}', rest='còn {}', line='dòng', odd='lẻ: 2/3', even='chẵn: 1/3', letters={'H': 'N', 'T': 'S'},
+        throw='lần tung', eve='đêm {}', new='không ở dòng nào', share='phần của mọi đêm', begin='mọi đêm bắt đầu bằng',
+        plate='trên đĩa: {}', beside='ngoài đĩa: {}', area='diện tích đĩa: khoảng 0,283', all_='mọi đêm',
+        road=[('Các dòng', '1, 2, 3, ...'), ('Tổng vô hạn', 'dải giấy đầy dần'), ('Quy tắc mới', 'cho danh sách vô hạn'), ('Các đêm', 'không lập nổi danh sách'), ('Một đêm', 'xác suất 0 mà vẫn đến'), ('Tập hợp', 'nơi có các xác suất')],
+        titles=['Dải giấy dài 1 sau các dòng 1, 2, 3 và 4. Phần còn lại là một phần hai, một phần tư, một phần tám, một phần mười sáu',
+                'Cả dải giấy với dòng lẻ màu xanh, dòng chẵn màu cam, bên dưới là từng cặp mảnh, mảnh cam dài bằng nửa mảnh xanh',
+                'Sáu dãy mặt ngửa và mặt sấp, đường chéo được đánh dấu. Bên dưới là dãy các chữ đã lật ngược',
+                'Các ô lồng vào nhau: mọi đêm, rồi những đêm bắt đầu bằng N, bằng NN, bằng NNS và bằng NNSN. Ô sau rộng bằng nửa ô trước',
+                'Một hình vuông có chiếc đĩa tròn và 400 chấm nhỏ, trong đó 105 chấm nằm trên đĩa',
+                'Sáu bước: các dòng, tổng vô hạn, quy tắc mới, các đêm, một đêm, tập hợp']),
+}
+X, W = 130, 540
 
 
-def lamp(x, y, s=1.0):
-    return (f'<g transform="translate({x} {y}) scale({s})"><circle r="46" fill="{LAMP}" opacity=".22"/><circle r="28" fill="{LAMP}" opacity=".35"/>'
-            f'<path d="M-9 -14 H9 L12 12 H-12 Z" fill="{LAMP}" stroke="{INK}" stroke-width="2"/><path d="M-6 -14 C-6 -26 6 -26 6 -14 M-14 13 H14" fill="none" stroke="{INK}" stroke-width="2.4"/></g>')
+def pieces(n):
+    """The first n pieces of the strip: (start, length)."""
+    x = 0
+    for k in range(1, n + 1):
+        yield k, x, .5 ** k
+        x += .5 ** k
 
 
-def case(x, y, w, h, c):
-    return (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="7" fill="{c}" stroke="{INK}" stroke-width="1.6"/><path d="M{x+w/2-11} {y} q11 -13 22 0" fill="none" stroke="{INK}" stroke-width="3"/>'
-            f'<path d="M{x+w*.2} {y} V{y+h} M{x+w*.8} {y} V{y+h}" stroke="{INK}" stroke-width="1.2" opacity=".6"/>')
+def colour(k):
+    return BLUE if k % 2 else ORANGE
 
 
-def officer(x, y, s=1.0, look=1, arm=None):
-    return person(('officer', dict(coat='#74757f', hair='#5b3f2c')), x, y, s, look, arm)
+def strip(s, t):
+    s.text(X, 24, '0', GREY)
+    s.text(X + W, 24, '1', GREY)
+    for n in range(1, 5):
+        y = 38 + (n - 1) * 58
+        s.text(X - 14, y + 25, t['after'].format(n), at='end', size=15)
+        for k, x, w in pieces(n):
+            s.rect(X + W * x, y, W * w, 38, BLUE, '#fff', opacity=.6 if k == n else .3)
+            s.text(X + W * (x + w / 2), y + 25, f'1/{2 ** k}', size=16 if k < 4 else 14, bold=k == n)
+        r = .5 ** n
+        s.rect(X + W * (1 - r), y, W * r, 38, '#fff', GREY)
+        if n < 3:
+            s.text(X + W * (1 - r / 2), y + 25, t['rest'].format(f'1/{2 ** n}'), GREY)
+        elif n == 3:
+            s.text(X + W * (1 - r / 2), y + 25, f'1/{2 ** n}', GREY, size=14)
+        else:
+            s.text(X + W, y + 58, t['rest'].format(f'1/{2 ** n}'), GREY, at='end')
 
 
-# ---- 1: the porter rests on a suitcase, and the coin is in the air
-b = ['<rect width="720" height="320" fill="#ece6d8"/>', '<rect y="268" width="720" height="52" fill="#cdbfa6"/>']
-b += [f'<rect x="520" y="52" width="150" height="130" fill="{FOG}" stroke="{WOOD}" stroke-width="9"/>', line(595, 52, 595, 182, WOOD, 5), line(520, 117, 670, 117, WOOD, 5), lamp(360, 56, 1.15)]
-b += [case(286, 236, 70, 46, '#4d7c5a'), case(66, 226, 84, 56, '#9b2f3f')]
-P = ('edmund', dict(h=150, coat='#7a2f3d', hair='#4a3426'))
-b += [person(P, 206, 238, 1.08, 1, 40), case(168, 216, 104, 66, '#7a4a2b'), '<path d="M206 216 L256 220 L258 280 L272 280" fill="none" stroke="#4a4a55" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>']
-b += ['<path d="M184 92 C184 70 226 70 228 91 L236 95 L183 96 Z" fill="#7a2f3d" stroke="#3b3a36"/>']
-b += [f'<path d="M262 140 C282 60 322 50 340 128" fill="none" stroke="{GREY}" stroke-width="2" stroke-dasharray="3 6"/><ellipse cx="302" cy="80" rx="17" ry="10" fill="{GOLD}" stroke="{INK}" stroke-width="2" transform="rotate(-24 302 80)"/>']
-b += [person('oliver', 470, 290, 1.05, -1, 10), person('alice', 540, 290, 1.05, -1), cat(640, 284, .95, look=-1)]
-save('2-porter.svg', 720, 320, b, 'The porter sits on a suitcase and throws a coin, and the children look on')
+def odd_even(s, t):
+    x0, w0 = 30, 640
+    for k, x, w in pieces(9):
+        s.rect(x0 + w0 * x, 30, w0 * w, 46, colour(k), '#fff', 1, opacity=.75)
+        if k < 6:
+            s.text(x0 + w0 * (x + w / 2), 96, k)
+    s.text(x0, 20, t['line'], at='start', size=15)
+    for i, k in enumerate((1, 3, 5)):
+        x, w = [(30, 320), (440, 80), (610, 20)][i]
+        s.rect(x, 126, w, 26, BLUE, opacity=.75)
+        s.rect(x, 156, w / 2, 26, ORANGE, opacity=.75)
+        s.text(x + w + 8, 145, k, at='start', size=14)
+        s.text(x + w / 2 + 8, 175, k + 1, at='start', size=14)
+    s.rect(200, 206, 18, 18, BLUE, opacity=.75)
+    s.text(226, 221, t['odd'], at='start', bold=True)
+    s.rect(400, 206, 18, 18, ORANGE, opacity=.75)
+    s.text(426, 221, t['even'], at='start', bold=True)
 
-# ---- 2: the strip: 1/2, 1/4, 1/8, ..., and the cat on the rest
-L, X, Y = 640, 36, 150
-b, x = [line(X, Y - 22, X + L, Y - 22, GREY, 1.4), line(X, Y - 28, X, Y - 16, GREY, 1.4), line(X + L, Y - 28, X + L, Y - 16, GREY, 1.4), text(X + L / 2, Y - 30, '1', 20)], X
-for n in range(1, 8):
-    w = L / 2**n
-    b += [f'<rect x="{x+1:.2f}" y="{Y}" width="{max(w-2, 1):.2f}" height="64" fill="{ODD if n % 2 else EVEN}" stroke="{INK}" stroke-width="1.2"/>']
-    if n < 6: b += [text(x + w / 2, Y + 40, n, (30, 28, 24, 18, 12)[n - 1])]
-    if n < 5: b += [text(x + w / 2, Y + 90, f'1/{2**n}', (20, 20, 18, 14)[n - 1])]
-    x += w
-b += [cat(X + L - 10, Y + 64, .62, look=-1), line(20, Y + 66, 700, Y + 66, WOOD, 3)]
-save('2-strip.svg', 720, 260, b, 'A strip that is cut into a half, a quarter, an eighth and so on, with a cat on the last bit')
 
-# ---- 3: each even piece under the odd piece before it
-b, x, y = [], 40, 50
-for k in range(4):
-    a, c = L / 2**(2 * k + 1) * .92, L / 2**(2 * k + 2) * .92
-    s = (28, 22, 12, 0)[k]
-    b += [f'<rect x="{x:.1f}" y="{y}" width="{a:.1f}" height="56" fill="{ODD}" stroke="{INK}" stroke-width="1.2"/>', f'<rect x="{x:.1f}" y="{y+72}" width="{c:.1f}" height="56" fill="{EVEN}" stroke="{INK}" stroke-width="1.2"/>']
-    b += [f'<path d="M{x+c:.1f} {y+58} V{y+128}" stroke="{RED}" stroke-width="1.6" stroke-dasharray="4 4"/>']
-    if s: b += [text(x + a / 2, y + 37, 2 * k + 1, s), text(x + c / 2, y + 109, 2 * k + 2, s)]
-    x += a + 26
-b += [text(660, y + 36, '2/3', 26, VIOLET), text(660, y + 108, '1/3', 26, '#9a7414')]
-save('2-pairs.svg', 720, 220, b, 'The pieces 2, 4, 6 lie under the pieces 1, 3, 5, and each is half as long')
+def book(s, t):
+    x0, y0, w, h = 190, 40, 56, 34
+    s.text(x0 - 14, 26, t['throw'], at='end', size=15)
+    for j in range(6):
+        s.text(x0 + j * w + w / 2, 26, j + 1, GREY)
+    for i, row in enumerate(ROWS):
+        y = y0 + i * h
+        s.text(x0 - 14, y + 22, t['eve'].format(i + 1), at='end', size=15)
+        for j, c in enumerate(row):
+            s.rect(x0 + j * w + 2, y + 2, w - 4, h - 4, ORANGE if i == j else SAND, r=4, opacity=.65 if i == j else 1)
+            s.text(x0 + j * w + w / 2, y + 22, t['letters'][c], bold=i == j)
+        s.text(x0 + 6 * w + 24, y + 22, '. . .', GREY)
+    y = y0 + 6 * h + 24
+    s.line(x0 - 110, y - 12, x0 + 6 * w + 60, y - 12, PALE, 2)
+    s.text(x0 - 14, y + 22, t['new'], at='end', size=15)
+    for j, c in enumerate(MISSING):
+        s.rect(x0 + j * w + 2, y + 2, w - 4, h - 4, BLUE, r=4, opacity=.45)
+        s.text(x0 + j * w + w / 2, y + 22, t['letters'][c], bold=True)
+    s.text(x0 + 6 * w + 24, y + 22, '. . .', GREY)
 
-# ---- 4: the list without an end
-b = ['<rect width="720" height="380" fill="#ece6d8"/>', '<path d="M0 214 H720 V240 H0 Z" fill="#a98a66"/>', '<rect y="240" width="720" height="140" fill="#8f7352"/>']
-b += [officer(120, 340, 1.5, 1, 16), '<path d="M0 230 H232 V380 H0 Z" fill="#a98a66"/>']
-b += ['<path d="M262 18 H470 V330 C470 356 440 346 430 358 C414 372 300 372 262 352 Z" fill="#fff" stroke="#b9b2a2" stroke-width="2"/>', line(372, 26, 372, 344, INK, 2)]
-for i, (u, v) in enumerate((('1', '1/2'), ('2', '1/4'), ('3', '1/8'), ('4', '1/16'), ('5', '1/32'))):
-    b += [text(318, 50 + 40 * i, u, 22), text(420, 50 + 40 * i, v, 20, BLUE), line(268, 62 + 40 * i, 464, 62 + 40 * i, SOFT, 1.2)]
-b += [f'<circle cx="{u}" cy="{v}" r="3" fill="{INK}"/>' for u in (318, 420) for v in (240, 256, 272)]
-b += [f'<circle cx="318" cy="312" r="13" fill="none" stroke="{INK}" stroke-width="2.4"/><path d="M309 321 L327 303" stroke="{INK}" stroke-width="2.4"/>', text(420, 320, '0', 24, RED), line(268, 288, 464, 288, SOFT, 1.2)]
-b += [person('alice', 560, 340, 1.5, -1, 24), person('oliver', 650, 340, 1.4, -1)]
-save('2-list.svg', 720, 380, b, 'A long list with the lines 1, 2, 3, dots, and a last line for never with the weight nought')
 
-# ---- the still of the play
-b = [line(40, 220, 420, 220, INK, 2)]
-for n, c in enumerate((29, 16, 7, 4, 2, 1, 1), 1):
-    b += [f'<rect x="{52*n-4}" y="{220-c*6}" width="36" height="{c*6}" fill="{ODD if n % 2 else EVEN}" stroke="{INK}"/>', text(52 * n + 14, 242, n, 17)]
-for x, c in ((470, '#fff'), (524, '#fff')):
-    b += [f'<path d="M{x-17} 180 H{x+17} C{x+17} 206 {x+8} 214 {x} 214 C{x-8} 214 {x-17} 206 {x-17} 180 Z" fill="{c}" stroke="{INK}" stroke-width="2"/><path d="M{x+16} 186 q14 2 -3 16" fill="none" stroke="{INK}" stroke-width="2.4"/>']
-b += [f'<ellipse cx="470" cy="181" rx="15" ry="4" fill="#5a3a22"/><ellipse cx="524" cy="181" rx="15" ry="4" fill="{GOLD}"/>', f'<circle cx="496" cy="96" r="26" fill="{GOLD}" stroke="{INK}" stroke-width="2.4"/><circle cx="496" cy="96" r="18" fill="none" stroke="{INK}" stroke-width="1.2"/>']
-save('play-still.svg', 570, 256, b, 'Sixty mornings in columns, by the throw of the first head, and two cups')
+def boxes(s, t):
+    x0, w0 = 200, 480
+    s.text(188, 24, t['begin'], at='end', size=14)
+    s.text(x0 + w0 / 2, 24, t['share'], size=15)
+    for n in range(5):
+        y = 38 + n * 40
+        w = w0 * .5 ** n
+        word = ''.join(t['letters'][c] for c in MISSING[:n])
+        s.text(188, y + 22, word or t['all_'], at='end', size=15, bold=bool(n))
+        s.rect(x0, y, w0, 32, PALE, r=3, opacity=.5)
+        # H is the left half and T the right half of each box
+        left = sum(.5 ** (i + 1) for i in range(n) if MISSING[i] == 'T')
+        s.rect(x0 + w0 * left, y, w, 32, BLUE, r=3, opacity=.25 + .12 * n)
+        name = f'1/{2 ** n}' if n else '1'
+        if n < 4:
+            s.text(x0 + w0 * left + w / 2, y + 22, name, bold=True)
+        else:
+            s.text(x0 + w0 * left + w + 10, y + 22, name, at='start', bold=True)
+
+
+def tray(s, t):
+    x0, y0, a = 60, 16, 330
+    s.rect(x0, y0, a, a, SAND, INK, 2, r=4)
+    s.ring(x0 + a / 2, y0 + a / 2, a * RADIUS, colour=INK, width=2, dash='')
+    for p in crumbs():
+        s.dot(x0 + a * p[0], y0 + a * p[1], BLUE if on_plate(p) else GREY, 2.6)
+    s.dot(440, 120, BLUE, 6)
+    s.text(456, 126, t['plate'].format(HITS), at='start', bold=True)
+    s.dot(440, 156, GREY, 6)
+    s.text(456, 162, t['beside'].format(CRUMBS - HITS), at='start')
+    s.text(432, 206, t['area'], at='start', size=15)
+
+
+def draw(lang, t, _num):
+    for i, (make, height) in enumerate([(strip, 282), (odd_even, 236), (book, 310), (boxes, 246), (tray, 362)]):
+        s = Sheet(700, height)
+        make(s, t)
+        s.save(f'0{i + 1}', lang, t['titles'][i])
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    s.save('06', lang, t['titles'][5])
+
+
+both(draw, TEXT)
