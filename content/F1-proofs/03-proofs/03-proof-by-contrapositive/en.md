@@ -1,212 +1,185 @@
 ---
 title: The Bridge from the Other Side
+form: 2
+quote: "I took the short way. That is why I am late."
+by: "The ferryman, in the visitors' book"
 ---
 
-::: sofar
-**The story so far.** The third gate is a bridge over a deep gorge, and Ponver builds it. It must stand before the wind comes on Saturday evening. In this gorge a plank holds only if it lies on a reason. Since Tuesday the deck has reached the needle, a tower of rock in the middle. On top of the needle lies a square floor of stones, in a cloud. The bill of the mason says that the floor was delivered in pairs, with none left over. In the place where the number of rows had stood there is a hole.
+The ferry over the gorge is a basket on a rope, and it takes one person or two cats. Alice climbed in on the third morning, because she could not look at that square root any longer. Oliver was still holding it. It was given that $n^2$ is even, so $n^2=2k$, and he wanted to know if $n$ is even. So he had taken the root, and $n$ was $\sqrt{2k}$. He turned it this way and that way. It had no handle on any side.
+
+From the basket everything looked different. Alice swung over the river, with the near bank behind her and the far bank in front, and there was a thought that would not leave her alone. A bridge has two ends. Nobody can see, when it is finished, on which side the builder began.
+
+She got out on the far bank and picked up a plank. But what stands on the far bank before anything is proved? And if one starts over there, is it still the same bridge?
+
+![Figure 1. Alice goes over by the ferry. On this side stands what is given, on that side what is wanted.](figs/01-en.svg)
+
+## What a dry deck knows
+
+She found the first part of the answer in Ponver's logbook, which hung there on a nail. Each morning he writes down whether it rained in the night, and he is asleep in the night. He only looks out of the window at the deck. There is no roof over it, so one thing is sure: *if it rains, the deck gets wet.* On Tuesday the deck was dry. So he wrote: no rain.
+
+::: {.verse}
+**The Dry Deck**
+
+| All night I slept, and did not peep
+|     To see if rain came by.
+| I know it did not. In my sleep?
+|     No, now. The deck is dry.
+|
+| A wet deck would have told me less,
+|     A wet deck tells a tale
+| With two beginnings: rain, I guess,
+|     Or Ponver and his pail.
 :::
 
-"Then one of us goes up and counts," said Oliver.
+He had taken his sentence and walked through it from the back: *if the deck is dry, it did not rain.* Is that the same sentence or a new one? One can find out by asking what each of them forbids. A night can go in four ways.
 
-It was Wednesday, and this was the shortest plan of the week. Ponver had built a ramp in the night, up to the edge of the square floor. One had only to walk into the cloud.
+| The night | "If it rains, the deck gets wet" | "If the deck is dry, it did not rain" | "If the deck is wet, it rained" |
+|---|---|---|---|
+| Rain, wet deck | possible | possible | possible |
+| Rain, dry deck | **forbidden** | **forbidden** | possible |
+| No rain, wet deck | possible | possible | **forbidden** |
+| No rain, dry deck | possible | possible | possible |
 
-Oliver walked into the cloud. They heard him counting. He crawled along the edge on his knees and felt for the joints between the stones with his fingers, for up there one could not see one's own hand. After a while he came back, wet, with his hair full of drops.
+The first two sentences forbid the same night and no other: the night in which it rains and the deck stays dry. They allow the same and they forbid the same. So whoever has proved one of them has proved the other, without another nail. The second one is called the **contrapositive** of the first. One puts "not" before both halves and lets them change places.
 
-"Fourteen rows," he said. "Or fifteen. The first time it was fourteen, and the second time it was fifteen, and the third time I counted Euclid."
+The last column is another matter. It forbids a night that comes each Saturday, when Ponver washes the deck with a pail. "If the deck is wet, it rained" is the **converse**. It has the same words in the other order and without "not", and it can be false while the first sentence is true.
 
-"What does it lie on?" asked Ponver.
+![Figure 2. Four nights. Both honest sentences cross out the same one. The converse crosses out another one, and that one really happens.](figs/02-en.svg)
 
-"On my knees," said Oliver, and gave up.
+## Beginning with "not"
 
-And why did one have to know it at all? Because of the rails. No nail goes into stone. It only goes into a joint. The rails must run across the middle, and so there must be a joint in the middle, with as many rows on the left as on the right.
+Now Alice knew what stands on the far bank. The order was: *if $n^2$ is even, then $n$ is even.* The near bank is "$n^2$ is even". The far bank is "$n$ is even". She may begin on the far side if she takes the *not* of it into her hand, and she must arrive at the *not* of the near side:
 
-"The number of rows must be even," said Alice. "Do we know that?"
+*If $n$ is not even, then $n^2$ is not even.*
 
-"I know what is on the bill," said Ponver. "*Rows times rows* is even. It came out in pairs. More I don't know." He had written this on a plank and nailed it to the end of the ramp. *$n$ times $n$ is even.* Beyond the edge, in the middle of the floor, he wanted to have another one: *$n$ is even.* Between them there was a gap, as long as a plank and as deep as everything here.
+Oliver shouted across that this was no help, because now there were two things that one did not have, and before there had been only one. But look at what lies in the hand. A square that is even is a smooth ball. A number $n$ that is not even is something one can take hold of, because $n$ is odd, and so $n=2k+1$. One can square that. They had even done it already, over the biscuits in 3.2: the square of an odd number is odd.
 
-## No hold on this side
+| Side $n$ | Tiles $n^2$ | Is $n^2$ even? | Is $n$ even? |
+|---:|---:|---|---|
+| 3 | 9 | no | no |
+| 4 | 16 | yes | yes |
+| 5 | 25 | no | no |
+| 6 | 36 | yes | yes |
+| 11 | 121 | no | no |
+| 12 | 144 | yes | yes |
 
-Oliver was not discouraged. He had found a proof on Tuesday, and he knew how it is done. "One writes it in the words of the definition," he said. "$n$ times $n$ is two times something. So there's a $k$, and $n\cdot n=2k$." The plank held. "And now I look for $n$."
+The table is only for the eyes. The bridge is this, and it has three planks:
 
-He looked for it until ten o'clock. He turned the plank over. He put it upright. "$n$ is what comes out if one... it's the number that, times itself..." Each plank that he pushed forward slid back from the rock, as if the rock had been soaped. One had the $n$ twice, and both of them were stuck in each other, and there was no place where one could have got one's fingernails in between.
+1. Let $n$ be an integer that is not even. Then $n$ is odd.
+2. The square of an odd number is odd (3.2). So $n^2$ is odd.
+3. So $n^2$ is not even.
 
-Then he had an idea, and he came running. "I've got it! It's quite short! If $n$ is even, then $n=2k$. And then $n\cdot n=2k\cdot 2k$, and that's two times $2k\cdot k$. Even!" He waved the plank. "It holds. I've jumped on it."
+That is "if not Q, then not P", and it is the same sentence as "if P, then Q". So an even square has an even side, and the platform can be built. Ponver came over in the basket, which groaned, and he went along the three planks with his pencil. At the first one he stopped, and his lips moved. Then the bell rang for soup, and he forgot what he had wanted to say.
 
-"Good," said Ponver. "Where does it begin?"
+![Figure 3. From the near bank there is nothing to hold. From the far bank there are three short planks.](figs/03-en.svg)
 
-"At *$n$ is even*."
+## A good bridge to the wrong place
 
-"And where does it end?"
+Oliver had not been idle. While Alice was over there he had built too, and he was proud, because his bridge had cost him one line. Let $n$ be even, so $n=2k$. Then
 
-"At *$n$ times $n$ is even*."
+$$n^2=4k^2=2(2k^2),$$
 
-Ponver only looked from the one side of the gap to the other. With Oliver's plank one could get down from the middle of the floor quite comfortably. One had to be up there already.
+and so $n^2$ is even. Each step is right. Ponver walked over it and it did not even creak. He was looking around on the other side, and he asked where the platform was.
 
-"That's the way back," said Alice.
+Oliver had proved: *if $n$ is even, then $n^2$ is even.* That is the converse of the order. The builder of the platform knows that $n^2$ is even, and he stands at the other end. For him this bridge begins in the wrong place, and it goes only one way.
 
-"A return ticket," said Vernaxa, "without the ticket."
+It was a pity about the converse, but no waste. Here it is true as well, and now both directions were there: from $n$ to $n^2$ by Oliver, from $n^2$ to $n$ by Alice. When one has both, one may say "$n$ is even **if and only if** $n^2$ is even". It is short, and it always costs two bridges.
 
-Oliver sat down on it. It was a good plank. He sat well.
+And in general one cannot trust the way back. If a number is a multiple of $4$, then it is even. The way back is false: $6$ is even, and it is not a multiple of $4$.
 
-![Figure 1. Wednesday at ten. Below is the end of the ramp, and above, in the cloud, is the middle of the floor. The plank of Oliver would be right for somebody who is coming down.](figs/1-gap.svg)
+![Figure 4. Oliver's bridge and Alice's bridge. Each goes one way, and together they carry "if and only if".](figs/04-en.svg)
 
-## The stone that is not there
+## Two ropes
 
-Alice was standing under the edge of the cloud with the bill in her hand. She had read it so often that she could have sung it.
+In the afternoon there was a gap of $2$ metres to be spanned with two ropes, tied end to end. (The knot is so small that nobody counts it.) If the ropes reach across, then at least one of them must be $1$ metre long or longer. Everybody nods at that. But what does it lie on? Call the lengths $x$ and $y$. Given is $x+y\ge2$. Wanted is "$x\ge1$ or $y\ge1$".
 
-"*None left over,*" she said. "Oliver, yesterday. The biscuits. What was that with the biscuits?"
+From the front there is no good beginning, since one does not even know which of the two ropes will be the long one. So go to the other side. What is the *not* of "$x\ge1$ or $y\ge1$"? Oliver said at once: "One of them is shorter than $1$ metre." It sounds right. But then take ropes of $0.5$ and $1.6$ metres. One of them is shorter than $1$, and still the wanted sentence is true, because the other one is long. A sentence and its "not" can never be true together. So this was not the "not".
 
-"Five rows of seven. One was left over."
+"At least one is long" fails only if *neither* is long. Under the "not" the word "or" has turned into "and":
 
-"Because five and seven are odd. And if it's odd rows and odd rows, there's *always* one left over."
+*Not ($x\ge1$ or $y\ge1$)* is the same as *$x<1$ and $y<1$.*
 
-"Yes, but nobody says that it's odd."
+This is a present, for now there are two things to hold instead of one. Both ropes are shorter than $1$ metre. Then together they are shorter than $1+1=2$ metres, so $x+y\ge2$ is false, and they do not reach across. That is the whole proof.
 
-"No," said Alice. She was speaking slowly now, like somebody who is walking on ice and hears that it holds. "But suppose somebody did. Suppose somebody sat over there, on the other side, and said: it is *not* even. What would have to be on his bill?"
+![Figure 5. If both ropes are shorter than 1 metre, a hole stays open. So if there is no hole, one of them is 1 metre or longer.](figs/05-en.svg)
 
-Here is a good place to stop. You have the bill, and it says that nothing was left over. You would like to know that the number of rows is even, and from this side there is nothing to hold on to. What would be on the bill if it were *not* even?
+When does one take the basket? Ponver has painted a small table on its side.
 
-"One left over," said Oliver.
+| What you see | Why the other side is better |
+|---|---|
+| The given thing gives no hold, as "$n^2$ is even" | "$n$ is odd" is an equation that one can use |
+| The goal has an "or" in it | Under "not" it becomes "and", and that gives two things |
+| The goal says "not" | On the other side the "not" goes away |
 
-They both looked at the piece of paper. In the wind it moved a little.
+It fails as a plan if the *not* of the goal is just as smooth as what was given. And it is no proof at all if one forgets one of the two "nots", or forgets to let the halves change places.
 
-"There would be a stone too many, and the mason would have written it down," said Alice. "He even wrote down the string. There's no stone too many. So he can't be sitting there, the one who says that it isn't even." She turned round. "I needn't get over the gap from here. I'll build it from *over there*. From the *not*."
+## The road so far
 
-"From over there one has something to hold," said Oliver, and jumped up. "If it's odd, you've got a $2k+1$!"
+![Figure 6. What the order lies on. The left foot is the work, and the right foot is the rule that lets one begin on the other side.](figs/06-en.svg)
 
-"What does it lie on?" asked Ponver, but he was already fetching the basket.
+Alice went home over the three planks, and nobody who watched her could tell that they had been laid from the far end. The basket swung home empty, and on its side one could read:
 
-## In the basket
+::: {.verse}
+**To Whom It May Concern**
 
-It was a basket for coal. It hung on a rope, the rope ran over a beam, and at the other end was Ponver, who had wound it round his fists and held the last piece between his teeth. Alice stepped in. She had seven nails, a hammer and the iron. They let her down into the gap and across it, under the floor, to the far edge.
+| If what you have is smooth and round
+| And gives no hold, then change your ground.
+| Go over, take the "not" in hand,
+| And build until "not" comes to land.
+| It is the bridge you wished to make.
+| But mind one thing, for safety's sake:
+| To turn the sentence, end for end,
+| Gives you another bridge, my friend.
+:::
 
-It is quiet under a bridge. The wind comes from below and smells of stones. When Alice looked up, she saw all their planks from the other side, those of Monday and Tuesday and Wednesday, and she saw something that she had not known.
-
-There was something written on the undersides too.
-
-She held up the lantern. She knew the plank over her head, for it was one of those that Vernaxa had brought along from the left road. On its upper side it said: *If it rains, the left road is flooded.* And below it said: *If the left road is not flooded, it does not rain.*
-
-"They have the same on both sides," she called. "Only from the other end! And with two nots!"
-
-Up there Ponver said something. It sounded like "Mmf".
-
-Right at the rock there was an old, grey plank. It was the one that had lain across the edge on Saturday night, before Ponver came. He had built it in up here, for wood is wood. On the upper side of it there was nothing. On the underside there was a line of chalk, in small, slanting writing, as if somebody had written it hanging in a basket and in a hurry. *Multiply. Then p times p is twice q times q.* Alice did not understand it. But she liked it when things were written where nobody looks, and she copied it into her notebook.
-
-![Figure 2. Under the bridge. From here one can read the undersides, and one of them has been waiting for a long time.](figs/2-basket.svg)
-
-Then she began, on the far side.
-
-"*$n$ is not even!*" she called, and burnt it in and nailed it to the rock. "So it's odd! $n=2k+1$!" The next plank. "Then $n$ times $n$ is odd! That's from yesterday, from the biscuits!" The next one. "$n\cdot n=2(2k^2+2k)+1$! One left over! So it's *not even*!"
-
-"Mmf," said Ponver with the rope between his teeth.
-
-At that word the plank touched the end of the ramp. It fitted as if it had been measured. Alice knocked the last nail in from below, and they pulled her up, and then all four stood before it and looked at it from above. Oliver read it aloud. For from above one now read the other side.
-
-*If $n$ times $n$ is even, then $n$ is even.*
-
-"It was built from there," he said, "and one can walk on it from here."
-
-![Figure 3. On the left seven rows of seven stones: one is left over. So the mason would have had to write it down. On the right six rows of six, and none is left over.](figs/3-corner.svg)
-
-"The planks of this sort have a name," said the professor. He had held the lantern the whole time and had a wet sleeve. "One builds *if not Q, then not P*, and one walks over it as *if P, then Q*. This is a **proof by contrapositive**. And now I would like Alice to have some tea."
+Near the toll house stood a square frame that wobbled, and its sides were exactly $1$ metre long. It needed one beam from corner to corner. Ponver has a saw that cuts each length that can be written as a fraction, and he said that no order had ever beaten it. The beam must have a length whose square is $2$. Oliver tried $\tfrac75$, and it was a hair too short. He tried $\tfrac{17}{12}$, and it was a hair too long. How many more fractions would he have to try?
 
 ## The mathematical secret
 
-You know the sentence and its twin from the signs at the crossroads. "If $P$, then $Q$" and "if not $Q$, then not $P$" are broken by the same cases: those in which $P$ is true and $Q$ is not. So they are true together and false together, and he who proves the one has proved the other. One may choose from which side one builds.
+> The **contrapositive** of "if P, then Q" is "if not Q, then not P". The two are equivalent: when one is true, the other is true. To prove the first, one may prove the second.
+>
+> $$(P\Rightarrow Q)\iff(\lnot Q\Rightarrow\lnot P)$$
+>
+> **Theorem.** Let $n$ be an integer. If $n^2$ is even, then $n$ is even.
+>
+> **The rule for "or".** "Not (A or B)" means "not A, and not B".
 
-This is the proof of Wednesday. *If $n^2$ is even, then $n$ is even.* We show: if $n$ is not even, then $n^2$ is not even. So let $n$ be not even. Then $n$ is odd, and $n=2k+1$ for a whole number $k$. Then
+How to read it: the sign $\Rightarrow$ is read "implies", and $\lnot$ is read "not". The sign $\iff$ is read "if and only if". Chapter 1 has all of them. The reason is the table of the four nights: both sentences are false only when P is true and Q is false.
 
-$$n^2=4k^2+4k+1=2(2k^2+2k)+1,$$
+Three sentences look like relatives of "if P, then Q", and one of them is really the same.
 
-and so $n^2$ is odd, and not even.
+| Sentence | Name | The same as the first? |
+|---|---|---|
+| If not Q, then not P | contrapositive | yes, always |
+| If Q, then P | converse | no, it needs its own proof |
+| If not P, then not Q | the contrapositive of the converse | no, it stands and falls with the converse |
 
-When is it a good idea to go to the other side? When the *not* gives you more to hold than the sentence itself. From "$n^2=2k$" one cannot get at the $n$. But "$n$ is odd" is an equation for $n$, and with an equation one can calculate. Here is another one: *if there are 20 apples or more in two baskets, then there are 10 or more in one of them.* In which one? One does not know, and so one does not know where to begin. From the other side it goes at once: if there are 10 or more in neither of them, there are at most $9+9=18$.
+## Alice's notebook
 
-![Figure 4. The four planks between two shores. The first and the last are the same plank, seen from above and from below. The two in the middle belong to the way back.](figs/4-shores.svg)
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Contrapositive | A dry deck means no rain | To begin on the other bank |
+| Converse | A wet deck, and Ponver's pail | To know what has not been proved |
+| If and only if | Two bridges, one for each way | To go there and back |
+| Even square, even side | A platform laid in pairs | To get from $n^2$ to $n$ |
+| "Not (A or B)" | Neither rope is long | To get two things to hold |
 
-And here is the warning. Oliver's plank was "if $n$ is even, then $n^2$ is even". This is the **converse**. It is true, and it has a good proof, and it is another plank. Whoever goes over to the other side must take *both* halves along, and hang a *not* on each. If you only swap them, you have built the way back. If you only hang on the two nots and do not swap, you have built it too.
+## Think about it
 
-::: {.play #plank-undersides}
-![](figs/play-still.svg)
+1. Say the contrapositive of "if somebody is in the basket, then the rope is tight". Then say the converse. Which of the two do you believe, if the first sentence is true?
+2. "If $n^2$ is a multiple of $4$, then $n$ is a multiple of $4$." It looks like the theorem of this tale. Is it true?
+3. Three baskets hold $100$ apples together. Show that one of them holds at least $34$.
 
-**What is on the underside?** You see the upper side of a plank and four slips. One of them says the same thing from the other side. Nail it on, and the page looks for a case in which the plank holds and your slip breaks. For three of the planks it finds one quickly. For one of them there are slips that never break and are still the wrong ones. On paper, write a sentence with *if* on a strip of paper and its twin on the back, and let the others guess the back before they turn it over.
+::: {.answers}
+**Answers.** 1. Contrapositive: if the rope is not tight, then nobody is in the basket. This is as sure as the first sentence. Converse: if the rope is tight, then somebody is in the basket. This may be false, because the basket can be full of planks. 2. No. For $n=2$ the square is $4$, a multiple of $4$, and $2$ is not. The same happens with $6$ and $36$. 3. From the other side: suppose that no basket holds $34$ or more. Then each one holds at most $33$, and together they hold at most $99$. That is not $100$.
 :::
 
-## Try it at home: the biscuit that did not crumble
+## History notes
 
-If somebody eats biscuits in bed, there are crumbs. Go and look. Are there no crumbs? Then you know something about last night, and you have not seen anything. But take care with the way back. If there *are* crumbs, it may have been the toast.
+**The dog that did nothing.** In Arthur Conan Doyle's story "Silver Blaze" a famous horse is taken from its stable at night. Two lads sleep in the loft, and a dog is kept there too. Sherlock Holmes speaks of "the curious incident of the dog in the night-time". The inspector answers that the dog did nothing in the night-time, and Holmes says that this was the curious incident. Somebody had come in and led out a horse, and the dog had not barked enough to wake the lads. So the midnight visitor was somebody whom the dog knew well. It is a dry deck: if a stranger comes, the dog barks. It did not bark, so it was no stranger.
 
-## Puzzles
+*Source: Arthur Conan Doyle, "The Memoirs of Sherlock Holmes", Project Gutenberg, eBook 834.*
 
-1. The plank says: *if a number can be divided by 4, it is even*. What is on the underside? And which number breaks the plank "if it is even, it can be divided by 4"?
-2. Show from the other side: *if $3n+2$ is odd, then $n$ is odd.*
-3. Two numbers are multiplied, and the result is even. Show that at least one of them is even. Begin with the *not*, and take care what becomes of the words "at least one".
+**A tunnel from both ends.** On the Greek island of Samos there is a water tunnel from the sixth century BC. It is $1036$ metres long and goes through a hill of limestone. Two teams dug it, one from each side, and they met in the middle with only a small error. No text tells how the builders kept the direction, and people have argued about it for a long time. A bridge from the far side is laid in the same trust: what counts is that the two ends fit.
 
-::: answers
-**1.** *If a number is not even, it cannot be divided by 4.* The other plank is broken by 2, and by 6, and by each even number that is not a multiple of 4. **2.** Let $n$ be even, $n=2k$. Then $3n+2=6k+2=2(3k+1)$ is even. So if $3n+2$ is odd, $n$ cannot be even. **3.** The *not* of "at least one is even" is "neither is even". So both are odd, and odd times odd is odd: this is the tray of Tuesday. So the result would not be even.
-:::
-
-## Where the story is not quite true
-
-A bill with a hole in it is better than no bill at all, but no mason counts in pairs. And when one hangs in a basket and has a good idea, one easily goes faster than one is allowed to. Ponver had asked his question at each plank since Monday. This time he had a rope between his teeth. All that Alice called out is true. Whether each word of it was *said* is another matter. If you have noticed something at which you would have liked to ask "What does it lie on?", then write it on a slip and put it into your pocket until Saturday.
-
-## On the landing
-
-In the afternoon the rails lay on the floor. Ponver had put the first nail in the middle and struck it once, with his eyes shut. It went in like butter. There was the joint.
-
-::: verse
-| If it was odd, there'd be one stone too many.
-| I asked for that stone, and there wasn't any.
-| So now I know more than I ever could see:
-| it's even up there, and it has to be.
-:::
-
-Towards evening the cloud lifted for a while. Oliver walked along the edge, upright this time. "Fourteen!" he called. "Fourteen rows! I had it the first time!"
-
-"And the second time you had fifteen," said Alice.
-
-"Yes," he said. "How did you know which one was right, when you hadn't counted at all?"
-
-She thought about this. "I still don't know what's up there," she said. "I only know what *isn't*."
-
-The light on the far side was closer now, for they were in the middle of the gorge. It came, and it stopped. This time one could hear something too. It snorted.
-
-"Somebody has a cold," said Vernaxa.
-
-Then Euclid walked across the new deck to have a look at it, and the deck moved. It did not fall. It only leaned to one side, slowly, all of it, like a picture frame that has come loose at the corners. When Euclid sat down, it leaned back.
-
-Everybody stood still, even the lamp.
-
-"It needs a brace," said Ponver without opening his mouth much. "From corner to corner. Tomorrow I'll cut one." He took out his saw. On its back there were small notches, and at each notch there was a number.
-
-![Figure 5. Wednesday evening. The rails lie across the middle, seven rows on each side. The deck in front of it would like to be a square and is leaning.](figs/5-rails.svg)
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Read on · The dog in the night-time**
-
-A racehorse disappears from its stable at night. An inspector asks the detective Sherlock Holmes if there is anything that he should look at. "To the curious incident of the dog in the night-time," says Holmes. "The dog did nothing in the night-time." "That was the curious incident." If a stranger had come, the dog would have barked and woken the boys in the loft. It did not bark enough to wake them. So it was no stranger. Holmes builds from the other side, and he makes use of something that did not happen. The story is called "Silver Blaze". The horse is in it to the end, and it is in good health.
-
-*Source: Arthur Conan Doyle, "The Memoirs of Sherlock Holmes", Project Gutenberg.*
-:::
-
-::: card
-**Go and see · Begun from both ends**
-
-On the Greek island of Samos there is a tunnel through a mountain. It is 1,036 metres long, and it was dug in the sixth century before Christ to bring water into the city. The engineer was Eupalinos of Megara. Two teams began at the same time, one in the north and one in the south, with hammers and chisels, and they met inside the mountain. The two floors differed by only 60 centimetres in height. No one knows for sure how they kept their direction in the dark, for nobody wrote it down. Herodotus wrote of the tunnel about a hundred years later.
-
-*Source: Tom M. Apostol, "The Tunnel of Samos", Engineering and Science, no. 1, 2004.*
-:::
-
-::: links
-**Next tale:** 3.4, *The Fraction That Could Not Stay*. The brace goes from corner to corner, and Oliver is always wrong by one.
-
-**Look back:** 1.4, *Two Signs with One Meaning*. There the twin of a sentence was a sign on the other side of a road. Here somebody walks over it.
-
-**A postcard from the station S12** (Geometry and Transformations): *"Dear Alice, we have turned a map over, and now the sea is on the left. The roads still meet where they met before. Only the writing has complained. Edmund & Sons, Attic Branch."*
-
-**In the Math3 Handbook:** F1, section 3.3, proposition `prop:square-even-iff`, example `ex:pf-contra-sum` and the warning `pit:pf-converse`.
-:::
+*Source: Tom M. Apostol, "The Tunnel of Samos", Engineering and Science, no. 1, 2004, California Institute of Technology.*
