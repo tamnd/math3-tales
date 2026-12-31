@@ -25,10 +25,10 @@ Không ai phải làm ra chiếc đồng hồ ấy. Muốn biết 17 vòng quay 
 |---:|---|---:|
 | 1 | | 65 |
 | 2 | 65 · 65 = 4225 | 992 |
-| 4 | 992 · 992 = 984 064 | 1232 |
-| 8 | 1232 · 1232 = 1 517 824 | 1547 |
-| 16 | 1547 · 1547 = 2 393 209 | 789 |
-| 17 | 789 · 65 = 51 285 | 2790 |
+| 4 | 992 · 992 = 984 064 | 1232 |
+| 8 | 1232 · 1232 = 1 517 824 | 1547 |
+| 16 | 1547 · 1547 = 2 393 209 | 789 |
+| 17 | 789 · 65 = 51 285 | 2790 |
 
 Cô viết số 2790 lên một tấm bưu thiếp rồi đặt lên quầy. Ba mươi năm nay, bà trưởng bưu điện đã đọc mọi tấm bưu thiếp của vương quốc. Bà đóng dấu tấm này, và lần đầu tiên đọc xong mà chẳng hiểu gì.
 
@@ -59,7 +59,7 @@ Cuốn sổ nhỏ chỉ có đến câu 100. Đội lính biết con số trên 
 
 Còn nhà vua? Nếu ông không lấy lại được số 65 thì ổ khóa chỉ là một cách đánh mất lời nhắn.
 
-Thoạt đầu Oliver muốn đi lùi. Mười bảy thừa số bằng nhau đã cho ra 2790, vậy phải tìm số có lũy thừa bậc 17 là 2790. Nhưng $1^{17}$ là 1, còn $2^{17}$ đã là 131 072. Không số tự nhiên nào có lũy thừa bậc 17 bằng 2790. Đồng hồ đã quên hết những vòng trọn của mặt số, nên lối này không lần về được.
+Thoạt đầu Oliver muốn đi lùi. Mười bảy thừa số bằng nhau đã cho ra 2790, vậy phải tìm số có lũy thừa bậc 17 là 2790. Nhưng $1^{17}$ là 1, còn $2^{17}$ đã là 131 072. Không số tự nhiên nào có lũy thừa bậc 17 bằng 2790. Đồng hồ đã quên hết những vòng trọn của mặt số, nên lối này không lần về được.
 
 Rồi cậu nhớ đến con chim. Hôm thứ Sáu nào có ai quay ngược lại đâu. Kim về nhà là nhờ người ta cứ quay tiếp. Nếu biết sau bao nhiêu vòng quay với số 65 thì kim đồng hồ lớn lại ở số 1, thì chỉ cần thêm một vòng nữa là có số 65.
 
@@ -73,7 +73,7 @@ Vậy sau 3120 vòng thì kim ở nhà, sau hai lần, ba lần hay mười lăm
 
 $$17\cdot2753=46\,801=15\cdot3120+1.$$
 
-![Hình 3. 2753 vòng của vua đáng giá 46 801 vòng. Đó là mười lăm lần về nhà, thêm một bước.](figs/03-vi.svg)
+![Hình 3. 2753 vòng của vua đáng giá 46 801 vòng. Đó là mười lăm lần về nhà, thêm một bước.](figs/03-vi.svg)
 
 Số 2753 không treo trên bức tường nào. Đó là chìa khóa của vua.
 
@@ -85,14 +85,14 @@ Alice chưa chịu tin khi chưa nhìn thấy điều đó trên hai đồng h�
 |---|---:|---:|
 | Lời nhắn 65 đứng ở | 4 | 12 |
 | Số 2790 trên bưu thiếp đứng ở | 45 | 34 |
-| 46 800 vòng quay với số 65 | 780 lần về nhà, nên là 1 | 900 lần về nhà, nên là 1 |
+| 46 800 vòng quay với số 65 | 780 lần về nhà, nên là 1 | 900 lần về nhà, nên là 1 |
 | Thêm một vòng | 4 | 12 |
 
 Cuối cùng hai đồng hồ nhỏ chỉ 4 và 12, y như với số 65. Trong các số nhỏ hơn 3233, chỉ có một số cho hai giờ như vậy (truyện 9.6). Vậy vua đọc được 65.
 
 ![Hình 4. Lời nhắn 65 trên hai đồng hồ nhỏ. Tấm bưu thiếp đưa hai kim đi chỗ khác, và những vòng quay của vua đưa cả hai về.](figs/04-vi.svg)
 
-Lý do ấy chẳng dựa vào riêng số 65. Nhưng có dựa vào một điều kiện: định lý Fermat chỉ nói về những số không đứng ở 0. Nếu lời nhắn là 122, tức hai lần 61, thì sao? Trên đồng hồ 61 giờ, số ấy đứng ở 0. Mà 0 nhân 0 là 0, nên kim ở yên đó, sau 17 vòng cũng vậy, sau 46 801 vòng cũng vậy. Kim ở đúng chỗ vì có đi đâu bao giờ. Trên đồng hồ 53 giờ thì mọi việc như cũ. Vậy số 122 cũng trở lại, qua tấm bưu thiếp mang số 1830. **Mọi** số từ 0 đến 3232 đều trở lại.
+Lý do ấy chẳng dựa vào riêng số 65. Nhưng có dựa vào một điều kiện: định lý Fermat chỉ nói về những số không đứng ở 0. Nếu lời nhắn là 122, tức hai lần 61, thì sao? Trên đồng hồ 61 giờ, số ấy đứng ở 0. Mà 0 nhân 0 là 0, nên kim ở yên đó, sau 17 vòng cũng vậy, sau 46 801 vòng cũng vậy. Kim ở đúng chỗ vì có đi đâu bao giờ. Trên đồng hồ 53 giờ thì mọi việc như cũ. Vậy số 122 cũng trở lại, qua tấm bưu thiếp mang số 1830. **Mọi** số từ 0 đến 3232 đều trở lại.
 
 Vua không phải quay đủ 2753 vòng. Vua chỉ cần bình phương mười một lần và nhân bốn lần, vì $2753=2048+512+128+64+1$. Chúng tôi đã nhờ máy tính làm, và kết quả là 65.
 
