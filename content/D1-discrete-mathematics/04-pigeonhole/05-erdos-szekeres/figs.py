@@ -19,7 +19,7 @@ TEXT = {
                 'Six boxes: a row of ten, two numbers, no equal cards, only nine, ten people, nine can avoid it']),
     'vi': dict(
         up='Lên', down='Xuống', grows='tăng', rises='cao dần', falls='thấp dần', earlier='đứng trước', later='đứng sau', taller='đứng sau và cao hơn', shorter='đứng sau và thấp hơn', tenth='người thứ mười',
-        road=[('Hàng mười người', 'có cầu thang bốn người?'), ('Hai con số', 'Lên và Xuống cho mỗi người'), ('Không trùng thẻ', 'người đứng sau được hơn'),
+        road=[('Hàng mười người', 'có cầu thang bốn người?'), ('Hai con số', 'số Lên và số Xuống'), ('Không trùng thẻ', 'người đứng sau hơn một số'),
               ('Chỉ chín thẻ', 'ghi các số 1, 2 và 3'), ('Mười người', 'có người mang số 4'), ('Chín thì tránh được', 'ba nhóm thấp dần')],
         titles=['Mười người cao thấp khác nhau trên bến phà, từ trái sang phải mang các số 4, 7, 2, 9, 5, 1, 8, 3, 10, 6',
                 'Hàng người vẽ hai lần. Ở trên, những người số 4, 7, 9 và 10 được nối bằng một đường đi lên. Ở dưới, những người số 7, 5 và 3 được nối bằng một đường đi xuống',
@@ -149,18 +149,18 @@ def nine(t, num):
     s = Sheet(700, 250)
     deck(s, 190)
     for k, h in enumerate(NINE):
-        person(s, 50 + k * 56 + k // 3 * 14, 190, h, 1)
-    x = 628
+        person(s, 44 + k * 52 + k // 3 * 12, 190, h, 1)
+    x = 594
     for h, colour in ((9.8, ORANGE), (5, BLUE)):
         top = 190 - tall(h)
         s.path(f'M{x - 14} 188L{x - 9} {top + 18:.1f}M{x + 14} 188L{x + 9} {top + 18:.1f}', stroke=colour, width=2, extra='stroke-dasharray="5 4"')
         s.ring(x, top + 9, 10, colour=colour, width=2)
     s.text(x, 215, t['tenth'], bold=True)
-    last = 50 + 8 * 56 + 28
+    last = 44 + 8 * 52 + 24
     s.arrow(last + 14, 190 - tall(7) - 2, x - 16, 190 - tall(9.8) + 6, ORANGE, 3)
     s.arrow(last + 14, 190 - tall(7) + 14, x - 16, 190 - tall(5) + 6, BLUE, 3)
     s.text(x, 48, t['rises'], '#a34f00', bold=True)
-    s.text(x - 52, 158, t['falls'], BLUE, bold=True)
+    s.text(x + 20, 134, t['falls'], BLUE, at='start', bold=True)
     return s
 
 

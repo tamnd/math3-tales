@@ -41,6 +41,10 @@ if __name__ == '__main__':
     for people, stair in ((5, 3), (10, 4), (17, 5), (26, 6), (101, 11)):
         assert (stair - 1) ** 2 + 1 == people and ceil(people ** .5) == stair == isqrt(people - 1) + 1
     assert cards((3, 1, 4, 5, 9, 2, 6)) == [(1, 1), (1, 2), (2, 1), (3, 1), (4, 1), (2, 2), (4, 2)]
+    assert {x for g in stairs((3, 1, 4, 5, 9, 2, 6), 4) for x in g} == {1, 3, 4, 5, 6, 9}      # answer 1: all except 2
+    assert all(max(u for u, _ in cards(p)) >= 3 or max(d for _, d in cards(p)) >= 4 for p in permutations(range(7)))
+    hundred = cards([10 * g + 9 - k for g in range(10) for k in range(10)])
+    assert max(max(c) for c in hundred) == 10
     twelve = cards((4, 3, 2, 1, 8, 7, 6, 5, 12, 11, 10, 9))
     assert max(u for u, _ in twelve) == 3 and max(d for _, d in twelve) == 4
     print('ok')

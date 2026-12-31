@@ -7,7 +7,7 @@ by: "The fourth person in the queue, to the man with the camera"
 
 On Tuesday morning ten people stood on the landing in a row, and not one of them would move.
 
-The mechanic had come over with the ferry and had gone up to the lamp, and until the ferry went back there was time. It was the wrong morning for having time. The Head Office wanted a new stamp to praise the race, and had sent a man with a camera. The stamp was to show four people who make a **stair**: from left to right each is taller than the one before, or from left to right each is shorter.
+The mechanic had come over with the ferry and had gone up to the lamp, so the ferry had to wait, and the ten had to wait too. Just then a man with a camera came down the path. The Head Office had sent him, because it wanted a new stamp to praise the race. The stamp was to show four people who make a **stair**: from left to right each is taller than the one before, or from left to right each is shorter.
 
 "They need not stand side by side," said the man with the camera. "I paint out the others." But they had to keep their order, and nobody would change places, because on the ferry the first ones get the seats at the window.
 
@@ -35,7 +35,7 @@ So today it was easy, and Gurrisk was pleased. But was it luck? Ten people can s
 | From the middle outwards | 5, 6, 4, 7, 3, 8, 2, 9, 1, 10 | 5, 6, 7, 8 rises |
 | With his eyes shut | 4, 2, 8, 5, 7, 1, 9, 3, 10, 6 | 2, 5, 7, 9 rises |
 
-He had tidied many things in his life. This was the first time that he wanted disorder, and it would not stay in one piece.
+He had tidied many things in his life. This was the first time that he wanted disorder, and he could not get it.
 
 ::: {.verse}
 **The Tidy Mess**
@@ -46,9 +46,9 @@ He had tidied many things in his life. This was the first time that he wanted di
 |     And found a stair in sight.
 |
 | "Then I shall mix the mix," he said,
-|     And chalked till half past nine.
+|     And chalked another line.
 | The captain slipped upon the chalk
-|     And said it looked quite fine.
+|     And sat down on the nine.
 :::
 
 ## A card with two numbers
@@ -57,7 +57,9 @@ To look through all groups of four in all rows is no work for a morning. Alice d
 
 Up says how many people are in the longest rising stair that *ends* with this person, who is counted too. Down says the same for the falling stairs.
 
-The first person, number 4, has nobody before him. He is a stair of one all by himself, so his card is $(1,1)$. Then comes 7, who is taller than 4. The stair 4, 7 rises and has two people, so her Up is 2, and her Down is 1. Then comes 2. Nobody before him is shorter, so his Up is 1. But 4 and 7 are taller, and with either of them he makes a falling stair of two, so his Down is 2. For 9 one need not begin again. Among the shorter people before her, look for the largest Up. This is 7, with an Up of 2. She stands at the end of that stair as the third.
+The first person, number 4, has nobody before him. He is a stair of one all by himself, so his card is $(1,1)$. Then comes 7, who is taller than 4. The stair 4, 7 rises and has two people, so her Up is 2, and her Down is 1. Then comes 2. Nobody before him is shorter, so his Up is 1. But 4 and 7 are taller, and with either of them he makes a falling stair of two, so his Down is 2.
+
+The fourth person is 9. Must we look through all the stairs again? No. In a rising stair that ends with 9, somebody shorter comes just before her, and up to that person the stair has at most as many people as that person's Up says. So we look for the largest Up among the shorter people before her, and add 1. The people 4, 7 and 2 have the Ups 1, 2 and 1. The largest is 2, so the Up of 9 is 3, and the stair is 4, 7, 9. Nobody before her is taller, so her Down is 1.
 
 | Height | 4 | 7 | 2 | 9 | 5 | 1 | 8 | 3 | 10 | 6 |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -86,11 +88,11 @@ Now suppose that somewhere there is a queue of ten without a stair of four. Then
 
 Nine. Gurrisk looked up the hill, to where the wall stood with its three rows of three.
 
-There are ten people and only nine cards. So by the principle of Thursday two people have the same card. But no two cards are the same! There can be no such queue. In each row of ten people with different heights four get taller or four get shorter, whoever they are and wherever they stand.
+There are ten people and only nine cards. So by the principle of Thursday two people have the same card. But no two cards are the same! There can be no such queue. In each row of ten people with different heights there is a rising stair of four or a falling stair of four.
 
 ![Figure 5. The wall of the nine cards with the queue of this morning. Nine people fill all nine holes, and the tallest needs a card with a 4.](figs/05-en.svg)
 
-In the queue of this morning the first nine cards are really all used, and number 10 stands outside with $(4,1)$. The cards even know who belongs to the stair. Number 10 has an Up of 4, so there is a shorter person before him with an Up of 3. That is 9. (It could also be 8.) Before 9 there is a shorter person with an Up of 2, and that is 7. Before 7 there is 4, with an Up of 1. Read backwards, this is the stair 4, 7, 9, 10.
+In the queue of this morning the nine cards with numbers up to 3 are really all used, and number 10 stands outside with $(4,1)$. He is not the last in the queue. Number 6 comes after him and has the card $(3,3)$. The cards even know who belongs to the stair. Number 10 has an Up of 4, so there is a shorter person before him with an Up of 3. That is 9. (It could also be 8.) Before 9 there is a shorter person with an Up of 2, and that is 7. Before 7 there is 4, with an Up of 1. Read backwards, this is the stair 4, 7, 9, 10.
 
 ## Nine can do it
 
@@ -98,7 +100,7 @@ Oliver was not beaten yet. He wiped the boards and tried it with nine numbers in
 
 $$3,\;2,\;1,\quad6,\;5,\;4,\quad9,\;8,\;7.$$
 
-There are three groups. Inside a group it only falls, so a rising stair can take one person from each group, and that makes three at most. From one group to the next it only rises, so a falling stair must stay in one group, and that makes three again. No stair of four! For nine people nothing can be promised, and ten is the smallest number that is enough.
+There are three groups. Inside a group it only falls, so a rising stair can take one person from each group, and that makes three at most. From one group to the next it only rises, so a falling stair must stay in one group, and that makes three again. No stair of four! For nine people a stair of three is still certain, but a stair of four cannot be promised. Ten is the smallest number that is enough for it.
 
 He was so proud that he called the captain, who came ashore and stood at the end of the chalk row to see it better. That made ten. Nobody could say how tall a chalk 7 is, but it did not matter. If the captain is taller than the 7 beside him, then 3, 6, 7 and the captain rise. If he is shorter, then 9, 8, 7 and the captain fall.
 
@@ -106,7 +108,9 @@ He was so proud that he called the captain, who came ashore and stood at the end
 
 ## Longer queues
 
-The number 3 was only the size of the wall. Let a queue have no rising stair of more than $r$ people and no falling stair of more than $s$. Then there are $r\cdot s$ possible cards, and so there are at most $rs$ people. With one person more, $rs+1$, there is a rising stair of $r+1$ or a falling stair of $s+1$.
+The number 3 was only the size of the wall. Take a queue in which at most 2 people rise and at most 3 fall. Then the upper number of a card is 1 or 2, and the lower one is 1, 2 or 3. This gives $2\cdot3=6$ cards, and so there are at most six people. Among seven people, three rise or four fall.
+
+It is the same with other numbers. Let a queue have no rising stair of more than $r$ people and no falling stair of more than $s$. Then there are $r\cdot s$ possible cards, and so there are at most $rs$ people. With one person more, $rs+1$, there is a rising stair of $r+1$ or a falling stair of $s+1$.
 
 If both stairs are to have the same length, the wall is a square.
 
@@ -118,13 +122,13 @@ If both stairs are to have the same length, the wall is a square.
 | 26 | $5\cdot5+1$ | 6 |
 | 101 | $10\cdot10+1$ | 11 |
 
-One might expect that a hundred people make a very long stair, but the promise grows slowly. For $n$ people it is $\lceil\sqrt n\,\rceil$, with the ceiling of Saturday: the smallest whole number that is not below the root of $n$. For $n=10$ the root is about $3.16$, and its ceiling is 4. Many queues have a longer stair. But for each number of people there is also a queue in which no stair is longer than promised, built from falling groups as Oliver built his.
+One might expect that a hundred people make a very long stair, but the promise grows slowly. For $n$ people it is $\lceil\sqrt n\,\rceil$, with the ceiling of Saturday: the smallest whole number that is not below the square root of $n$. For $n=10$ the square root is about $3.16$, and its ceiling is 4. Many queues have a longer stair. But for each number of people there is also a queue in which no stair is longer than promised. For a hundred people one takes ten falling groups of ten, as Oliver took three groups of three.
 
 ## The road so far
 
 ![Figure 7. The road of this tale. A question about four people became a question about two cards.](figs/07-en.svg)
 
-The man with the camera took his picture of 4, 7, 9 and 10. Nobody had moved, and nobody had lost a window. Gurrisk collected the cards, and on the back of the last one he found a verse.
+The man with the camera took his picture of 4, 7, 9 and 10, and they could stay where they were. Gurrisk collected the cards, and on the back of the last one he found a verse.
 
 ::: {.verse}
 **Two Numbers on a Card**
@@ -136,13 +140,13 @@ The man with the camera took his picture of 4, 7, 9 and 10. Nobody had moved, an
 |
 | If you are shorter, you go down
 |     One step below his own.
-| So one of your two numbers grew,
-|     And your card is yours alone.
+| So one of your two numbers grows:
+|     Your card is yours alone.
 |
 | Nine cards have numbers up to three,
-|     And ten have come today.
-| So one of them must have a four,
-|     Whatever queues may say.
+|     But ten are standing here.
+| So one of them must hold a four,
+|     And there the stair is clear.
 :::
 
 The ferry left with ten people, and Gurrisk waved until it was small. Then he stood for a while and looked at the empty landing. Four out of ten, eleven out of a hundred and one: with more people there was more order. What if somebody came after the last one, and after that one somebody again, and the queue had no end?
@@ -168,7 +172,7 @@ How to read the signs: $a_i$ is the number at place $i$, and $N$ is how many num
 | Different cards | The later one is taller or shorter | To know that nobody shares |
 | Wall of cards | Three rows of three | To count the possible cards |
 | Oliver's nine | 3 2 1, 6 5 4, 9 8 7 | To show that nine are too few |
-| Root of $n$ | A square wall | To say how long the stair must be |
+| Square root of $n$ | A square wall | To say how long the stair must be |
 
 ## Think about it
 
@@ -177,11 +181,11 @@ How to read the signs: $a_i$ is the number at place $i$, and $N$ is how many num
 3. The argument needed different heights. What goes wrong if two people are equally tall? Give a queue of ten that has not even a stair of two.
 
 ::: {.answers}
-**Answers.** 1. The cards are $(1,1)$, $(1,2)$, $(2,1)$, $(3,1)$, $(4,1)$, $(2,2)$ and $(4,2)$. The longest rising stair has four people, for example 3, 4, 5, 9 or 1, 4, 5, 6. 2. Thirteen, because $r=3$ and $s=4$ give $3\cdot4+1$. With twelve it can be avoided by three falling groups of four: 4, 3, 2, 1, then 8, 7, 6, 5, then 12, 11, 10, 9. 3. If the later one is as tall as the earlier one, neither stair gets longer, and two people can have the same card. Ten people of one height all have the card $(1,1)$, and there is no stair of two.
+**Answers.** 1. The cards are $(1,1)$, $(1,2)$, $(2,1)$, $(3,1)$, $(4,1)$, $(2,2)$ and $(4,2)$. The longest rising stair has four people, for example 3, 4, 5, 9 or 1, 4, 5, 6. Everybody except 2 can be in such a stair. 2. Thirteen, because $r=3$ and $s=4$ give $3\cdot4+1$. With twelve it can be avoided by three falling groups of four: 4, 3, 2, 1, then 8, 7, 6, 5, then 12, 11, 10, 9. 3. If the later one is as tall as the earlier one, neither stair gets longer, and two people can have the same card. Ten people of one height all have the card $(1,1)$, and there is no stair of two.
 :::
 
 ## History notes
 
-**Five points and a wedding.** A group of young friends in Hungary met to solve problems, and one day Esther Klein brought this one. Among five points in the plane, no three of them on a line, there are always four that are the corners of a quadrilateral without a dent. George Szekeres and Paul Erdős asked how many points one needs for more corners, and in their paper of 1935 they also proved the theorem of this tale. Esther Klein and George Szekeres married in 1937, and so Erdős called it the Happy Ending problem. The proof with the two numbers was published by Abraham Seidenberg in 1959.
+**Five points and a wedding.** A group of young friends in Hungary met to solve problems, and one day Esther Klein brought this one. Take five points in the plane, no three of them on a line. Then there are always four that are the corners of a quadrilateral without a dent. George Szekeres and Paul Erdős asked how many points one needs for more corners, and in their paper of 1935 they also proved the theorem of this tale. Esther Klein and George Szekeres married in 1937, and so Erdős called it the Happy Ending problem. The proof with the two numbers was published by Abraham Seidenberg in 1959.
 
 *Source: P. Erdős and G. Szekeres, "A combinatorial problem in geometry", Compositio Mathematica 2 (1935), 463 to 470; MacTutor History of Mathematics, "George Szekeres"; S. Ault and B. Shemmer, "Erdős-Szekeres Tableaux" (arXiv:1407.0579), for the proof of Seidenberg.*
