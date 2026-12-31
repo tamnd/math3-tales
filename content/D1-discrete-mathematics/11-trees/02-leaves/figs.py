@@ -11,7 +11,7 @@ TEXT = {
         before='all six cables', after='without E to F', evening='evening {}', back='leads back: a ring', on='leads on: not the longest', end='end', way='the longest way',
         build='always a leaf', never='no leaf', second='second cable?', row='path: 2 leaves', twelve='7 leaves', star='star: 6 leaves', leaves='leaves',
         names=['propane', 'butane', 'isobutane'],
-        road=[('Leaf', 'a dot with one line'), ('Take it away', 'the rest is a tree'), ('Longest way', 'two leaves at least'), ('Going down', 'a proof for all trees'),
+        road=[('Leaf', 'a dot with one line'), ('Take it away', 'the rest is a tree'), ('Longest way', 'two leaves at least'), ('Take it down', 'a proof for all trees'),
               ('Two colours', 'one neighbour each time'), ('Coins', 'count the leaves')],
         titles=['Left the net with seven bright islands. Right the same net without the cable from E to F: A, B, D and E are dark',
                 'Six small maps. D goes first, then A, B, E, C and G, and at the end only F is left',
@@ -21,12 +21,12 @@ TEXT = {
                 'Twelve coins at the ends of six cables, and the numbers 1, 2, 1, 1, 3, 3, 1 beside the islands',
                 'A row of seven dots, a tree of twelve dots with seven leaves, and a star of seven dots',
                 'Molecules as trees: propane with 8 hydrogen atoms, butane and isobutane with 10 each',
-                'Six steps: leaf, take it away, longest way, going down, two colours, coins']),
+                'Six steps: leaf, take it away, longest way, take it down, two colours, coins']),
     'vi': dict(
         before='đủ sáu sợi cáp', after='mất sợi E đến F', evening='tối thứ {}', back='quay về: có vòng', on='đi tiếp: chưa phải dài nhất', end='cuối', way='lối đi dài nhất',
-        build='lúc nào cũng có lá', never='không có lá', second='sợi thứ hai?', row='dãy: 2 lá', twelve='7 lá', star='ngôi sao: 6 lá', leaves='lá',
-        names=['propan', 'butan', 'isobutan'],
-        road=[('Lá', 'chấm chỉ có một nét'), ('Bỏ lá đi', 'phần còn lại vẫn là cây'), ('Lối dài nhất', 'ít nhất hai lá'), ('Đi xuống', 'chứng minh cho mọi cây'),
+        build='tấm nào cũng có lá', never='không có lá', second='sợi thứ hai?', row='dãy: 2 lá', twelve='7 lá', star='ngôi sao: 6 lá', leaves='lá',
+        names=['propane', 'butane', 'isobutane'],
+        road=[('Lá', 'chấm chỉ có một nét'), ('Bỏ lá đi', 'phần còn lại vẫn là cây'), ('Lối dài nhất', 'ít nhất hai lá'), ('Gỡ dần', 'chứng minh cho mọi cây'),
               ('Hai màu', 'mỗi lần một láng giềng'), ('Đồng xu', 'đếm được số lá')],
         titles=['Trái: tấm lưới với bảy đảo sáng đèn. Phải: cũng tấm lưới ấy khi mất sợi cáp từ E đến F: A, B, D và E tối',
                 'Sáu bản đồ nhỏ. D đi trước, rồi A, B, E, C và G, cuối cùng chỉ còn F',
@@ -35,8 +35,8 @@ TEXT = {
                 'Trái: bốn tấm lưới, mỗi lần thêm một đảo. Phải: một vòng ba đảo',
                 'Mười hai đồng xu ở đầu của sáu sợi cáp, và các số 1, 2, 1, 1, 3, 3, 1 bên cạnh các đảo',
                 'Một dãy bảy chấm, một cây mười hai chấm có bảy lá, và một ngôi sao bảy chấm',
-                'Phân tử là cây: propan có 8 nguyên tử hydro, butan và isobutan mỗi chất có 10',
-                'Sáu bước: lá, bỏ lá đi, lối dài nhất, đi xuống, hai màu, đồng xu']),
+                'Phân tử là cây: propane có 8 nguyên tử hydrogen, butane và isobutane mỗi chất có 10',
+                'Sáu bước: lá, bỏ lá đi, lối dài nhất, gỡ dần, hai màu, đồng xu']),
 }
 
 
@@ -179,13 +179,15 @@ def shapes(t, num):
 
 
 def molecule(s, carbons, bonds, atoms):
-    """Atoms of carbon on a square grid. Each free arm gets an atom of hydrogen."""
+    """Atoms of carbon with arms to the right, left, up and down. Each free arm gets an atom of hydrogen."""
     for a, b in bonds:
         s.line(*carbons[a], *carbons[b], INK, 3)
     count = 0
-    for x, y in carbons:
-        for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-            if not any(abs(x + 52 * dx - u) < 2 and abs(y + 52 * dy - v) < 2 for u, v in carbons):
+    for i, (x, y) in enumerate(carbons):
+        held = [((carbons[k][0] > x) - (carbons[k][0] < x), (carbons[k][1] > y) - (carbons[k][1] < y)) for b in bonds if i in b for k in b if k != i]
+        for arm in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+            dx, dy = arm
+            if arm not in held:
                 s.line(x, y, x + 33 * dx, y + 33 * dy, INK, 3)
                 s.add(f'<circle cx="{x + 33 * dx}" cy="{y + 33 * dy}" r="10" fill="#fff" stroke="{INK}" stroke-width="1.5"/>')
                 s.text(x + 33 * dx, y + 33 * dy + 5, 'H', size=14)
@@ -199,8 +201,8 @@ def gases(t, num):
     s = Sheet(700, 240)
     molecule(s, [(66 + 52 * i, 110) for i in range(3)], [(0, 1), (1, 2)], 8)
     molecule(s, [(278 + 52 * i, 110) for i in range(4)], [(0, 1), (1, 2), (2, 3)], 10)
-    molecule(s, [(538, 84), (590, 84), (642, 84), (590, 136)], [(0, 1), (1, 2), (1, 3)], 10)
-    for x, name, h in ((118, 0, 8), (356, 1, 10), (590, 2, 10)):
+    molecule(s, [(535, 70), (595, 70), (655, 70), (595, 142)], [(0, 1), (1, 2), (1, 3)], 10)
+    for x, name, h in ((118, 0, 8), (356, 1, 10), (595, 2, 10)):
         s.text(x, 208, t['names'][name], bold=True)
         s.text(x, 229, f'{h} H')
     return s
