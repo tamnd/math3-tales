@@ -1,67 +1,79 @@
-"""Checks each number of P1 3.4: 256 shells in nine bowls, bars and stairs, the wrong pour, the puzzles and the play."""
-from fractions import Fraction as F
+"""The numbers of P1 3.4: the stair of the noon ferry, eight Sunday tickets, the first noon, a stair on all fractions."""
+from fractions import Fraction
 from itertools import product
-from math import comb
+from math import comb, exp, factorial, perm
+from random import Random
 
-PEOPLE = 8
-
-
-def pour(heaps, share=F(1, 2), right_first=True):
-    """One more person: the share of each heap moves one bowl to the right."""
-    h = [F(x) for x in heaps] + [F(0)]
-    for k in (reversed(range(len(heaps))) if right_first else range(len(heaps))):
-        moved = h[k] * share
-        h[k] -= moved
-        h[k + 1] += moved
-    return h
+NOON = [Fraction(n, 8) for n in (1, 3, 3, 1)]  # the bars of the noon ferry
+SUNDAY = [comb(8, k) for k in range(9)]  # stories with k of eight people, out of 256
+KICKS = [144, 91, 32, 11, 2]  # von Bortkiewicz 1898: corps and years with 0, 1, 2, 3, 4 deaths
 
 
-def rows(n, start=256):
-    out = [[F(start)]]
-    for _ in range(n):
-        out.append(pour(out[-1]))
-    return out
+def stair(bars, x):
+    """The sum of the bars at 0, 1, 2, ... up to x."""
+    return sum((p for k, p in enumerate(bars) if k <= x), Fraction(0))
 
 
-ROWS = rows(PEOPLE)
-BARS = [int(x) for x in ROWS[-1]]
-STAIRS = [sum(BARS[:k + 1]) for k in range(9)]
-GAME = [(1, 2), (1, 2), (1, 4), (1, 1)]          # the four people of the play
+def first(n, p=Fraction(1, 2)):
+    """The chance that she comes on noon n for the first time."""
+    return (1 - p) ** (n - 1) * p
+
+
+def fractions(n):
+    """The first n fractions between 0 and 1, ordered by the lower number: 1/2, 1/3, 2/3, 1/4, 3/4, ..."""
+    out, d = [], 2
+    while len(out) < n:
+        out += [Fraction(a, d) for a in range(1, d) if Fraction(a, d).denominator == d]
+        d += 1
+    return out[:n]
 
 
 if __name__ == '__main__':
-    assert BARS == [1, 8, 28, 56, 70, 56, 28, 8, 1] == [comb(8, k) for k in range(9)] and sum(BARS) == 256 == 2 ** 8
-    assert BARS == [sum(sum(s) == k for s in product((0, 1), repeat=8)) for k in range(9)]
-    assert all(x.denominator == 1 for r in ROWS for x in r)
-    assert ROWS[1] == [128, 128] and ROWS[2] == [64, 128, 64] and ROWS[3] == [32, 96, 96, 32] and ROWS[4] == [16, 64, 96, 64, 16]
-    assert ROWS[7] == [2, 14, 42, 70, 70, 42, 14, 2]
-    # the noon queue of 3.1
-    assert [x / 256 for x in ROWS[3]] == [F(1, 8), F(3, 8), F(3, 8), F(1, 8)]
-    # from the wrong end
-    assert pour([128, 128], right_first=False) == [64, 96, 96]
-    # one shell is under the cat
-    assert sum(BARS[1:]) == 255
-    # the stairs
-    assert STAIRS == [1, 9, 37, 93, 163, 219, 247, 255, 256]
-    assert STAIRS[3] == 93 and BARS[3] == 56 and STAIRS[2] == 37 and 37 + 56 == 93 and 256 - STAIRS[4] == 93 and 256 - STAIRS[3] == 163
-    assert F(1, 3) < F(93, 256) < F(3, 8) and round(93 / 256, 2) == .36 and round(56 / 256, 2) == .22
-    assert F(37 + 93, 2) == 65                       # Alice's rope at two and a half
-    # five friends, 32 beans
-    assert rows(5, 32)[-1] == [1, 5, 10, 10, 5, 1]
-    # puzzles
-    four = rows(4, 16)[-1]
-    assert four == [1, 4, 6, 4, 1] and sum(four[:3]) == 11
-    w = {1: F(2, 10), 4: F(5, 10), 6: F(3, 10)}
-    assert [sum(p for x, p in w.items() if x <= t) for t in (1, 4, 5, 6)] == [F(2, 10), F(7, 10), F(7, 10), 1]
-    assert sum(F(1, 2 ** k) for k in range(1, 5)) == F(15, 16) and F(1, 2 ** 5) == F(1, 32)
-    # the card: fourteen corps in twenty years
-    kicks = [144, 91, 32, 11, 2]
-    assert sum(kicks) == 280 == 14 * 20 and sum(k * n for k, n in enumerate(kicks)) == 196 and F(196, 280) == F(7, 10)
-    # the play: 64 shells
-    h, seen = [F(64)], []
-    for a, b in GAME:
-        h = pour(h, F(a, b))
-        seen.append([int(x) for x in h])
-        assert all(x.denominator == 1 for x in h)
-    assert seen == [[32, 32], [16, 32, 16], [12, 28, 20, 4], [0, 12, 28, 20, 4]]
-    print('P1 3.4: all numbers agree')
+    stories = list(product((0, 1), repeat=3))
+    assert NOON == [Fraction(sum(sum(s) == k for s in stories), 8) for k in range(4)] and sum(NOON) == 1
+    assert [stair(NOON, x) for x in (-1, 0, .5, 1, 1.4, 2, 3, 9)] == [Fraction(n, 8) for n in (0, 1, 1, 4, 4, 7, 8, 8)]
+    # eight Sunday tickets, by trying all 256 stories
+    sundays = list(product((0, 1), repeat=8))
+    assert len(sundays) == 256 and SUNDAY == [sum(sum(s) == k for s in sundays) for k in range(9)] == [1, 8, 28, 56, 70, 56, 28, 8, 1]
+    assert 8 * 7 // 2 == 28 and 8 * 7 * 6 == 336 and 336 // 6 == 56 and 8 * 7 * 6 * 5 == 1680 and 1680 // 24 == 70
+    assert all(comb(n, k) == perm(n, k) // factorial(k) for n in range(12) for k in range(n + 1))
+    assert sum(SUNDAY[5:]) == 93 and round(93 / 256, 2) == .36 and sum(SUNDAY[:5]) == 163
+    # with the chance 1/3 for each person
+    third = Fraction(1, 3)
+    assert third ** 2 * (1 - third) ** 6 == Fraction(64, 6561) and 28 * 64 == 1792 and round(1792 / 6561, 2) == .27
+    assert sum(comb(8, k) * third ** k * (1 - third) ** (8 - k) for k in range(9)) == 1
+    assert sum((third ** sum(s) * (1 - third) ** (8 - sum(s)) for s in sundays if sum(s) == 2), Fraction(0)) == Fraction(1792, 6561)
+    # the first noon
+    assert [first(n) for n in (1, 2, 3, 4)] == [Fraction(1, 2 ** n) for n in (1, 2, 3, 4)]
+    assert all(sum(first(k) for k in range(1, n + 1)) == 1 - Fraction(1, 2 ** n) for n in range(1, 30))
+    assert 1 - sum(first(n) for n in (1, 2, 3)) == Fraction(1, 8) and Fraction(1, 2 ** 10) == Fraction(1, 1024)
+    assert [first(n, third) for n in (1, 2, 3)] == [Fraction(1, 3), Fraction(2, 9), Fraction(4, 27)]
+    assert all(1 - sum(first(k, third) for k in range(1, n + 1)) == (1 - third) ** n for n in range(1, 20))
+    rng = Random(34)
+    late = 0
+    for _ in range(40000):
+        n = 1
+        while rng.random() < .5:
+            n += 1
+        late += n > 3
+    assert abs(late / 40000 - .125) < .01
+    # a bar on each fraction between 0 and 1
+    assert Fraction(17, 40) in fractions(500) and max(q.denominator for q in fractions(500)[:fractions(500).index(Fraction(17, 40))]) == 40
+    assert [str(q) for q in fractions(9)] == ['1/2', '1/3', '2/3', '1/4', '3/4', '1/5', '2/5', '3/5', '4/5']
+    assert Fraction(1, 2) + Fraction(1, 4) + Fraction(1, 32) == Fraction(25, 32)
+    assert [q for q in fractions(9)[:7] if q <= Fraction(1, 2)] == [Fraction(1, 2), Fraction(1, 3), Fraction(1, 4), Fraction(1, 5), Fraction(2, 5)]
+    # Think about it
+    die = list(product(range(1, 7), repeat=2))
+    gaps = [sum(abs(a - b) == d for a, b in die) for d in range(6)]
+    assert gaps == [6, 10, 8, 6, 4, 2] and sum(gaps) == 36 and Fraction(sum(gaps[3:]), 36) == third
+    late_ship = lambda t: min((1 + Fraction(t)) / 4, Fraction(1))  # tale 3.3
+    assert [late_ship(1), late_ship(2) - late_ship(1), late_ship(3) - late_ship(2)] == [Fraction(1, 2), Fraction(1, 4), Fraction(1, 4)]
+    assert Fraction(2, 3) + Fraction(2, 9) == Fraction(8, 9)
+    assert Fraction(2, 3) * sum(Fraction(1, 3 ** k) for k in range(40)) > 1 - Fraction(1, 10 ** 15)
+    # history: one rate for all corps
+    assert sum(KICKS) == 280 and sum(k * n for k, n in enumerate(KICKS)) == 196 and 196 / 280 == .7
+    fit = [280 * exp(-.7) * .7 ** k / factorial(k) for k in range(5)]
+    assert [round(x) for x in fit] == [139, 97, 34, 8, 1] and [round(x, 1) for x in fit] == [139.0, 97.3, 34.1, 7.9, 1.4]
+    his = [143.1, 92.1, 33.3, 8.9, 2.0, .6]  # the row of the author, page 24 of the scan
+    assert round(sum(his), 1) == 280.0
+    print('ok')
