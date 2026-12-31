@@ -1,6 +1,6 @@
 """The seven pictures of P1 8.3: the folded note, two distributions, the trees made level, two notes, three gates, the pears, and the road."""
 import kit
-from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
 from sums import ALL, SHARE, SOILS, G, level
 
 GREEN, BARK = '#5b8a3c', '#7a4a2b'

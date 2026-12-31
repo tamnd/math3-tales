@@ -9,13 +9,13 @@ Nan tre cho giỏ của Alice phải ngâm nước ngay tối nay, nên bà đan
 
 Không có mảnh giấy thì phỏng đoán tốt nhất là $4$, trung bình của cả hai mươi cây. Có mảnh giấy rồi thì sẽ là một số khác. Bà đan giỏ muốn ghi luôn số khác ấy bây giờ, khi giấy còn chưa mở. Bà ghi được gì?
 
-![Hình 1. Trong giấy có một lời. Mười cây trong vườn đứng trên đất cát, năm cây trên đất sét, năm cây trên đất thịt.](figs/01-vi.svg)
+![Hình 1. Trong giấy có một lời. Mười cây trong vườn đứng trên đất cát, năm cây trên đất sét, năm cây trên đất thịt. Con mèo ra ngửi giấy, mà chẳng ai báo cho Alice.](figs/01-vi.svg)
 
 ## Một tấm thẻ thay cho một con số
 
 Một số thì không ghi được, nhưng ba số thì được. Bà lấy một tấm thẻ và viết: đất cát $2$, đất sét $5$, đất thịt $7$. Đó là trung bình của ba loại đất ở câu chuyện thứ nhất. Ai mở giấy ra chỉ việc dò lời ấy trên thẻ là có ngay phỏng đoán tốt nhất. Phần phải nghĩ đã nghĩ xong từ trước.
 
-Chừng nào giấy còn gấp, số nào trên thẻ sẽ được dùng vẫn là chuyện may rủi. Bàn tay trong mũ rơm đã định đoạt rồi, nhưng người đứng ở cổng không ai biết nó định thế nào.
+Chừng nào giấy còn gấp, số nào trên thẻ sẽ được dùng vẫn là chuyện may rủi. Bàn tay trong mũ rơm đã định đoạt rồi, nhưng những người đứng ở cổng chưa ai biết kết quả.
 
 | Lời trong giấy | Xác suất | Số trên thẻ |
 |---|---:|---:|

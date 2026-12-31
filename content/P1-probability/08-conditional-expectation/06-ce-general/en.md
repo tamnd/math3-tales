@@ -111,7 +111,7 @@ The weather report works with different information every day. A station on the 
 | The water's sum is also mine.
 :::
 
-When the list was full, it was autumn, and the gardener took twenty tags out of his pocket. The cook had only one worry. The baskets of the drawn trees were to go on a shelf in her cellar. "Nobody knows how many baskets there will be on a tree", she said, "and nobody knows how heavy a basket is. How strong must my shelf be?"
+When the list was full, it was autumn, and the gardener took the tags out of his pocket. The cook had only one worry. The baskets of the drawn trees were to go on a shelf in her cellar. "Nobody knows how many baskets there will be on a tree", she said, "and nobody knows how heavy a basket is. How strong must my shelf be?"
 
 ## The mathematical secret
 

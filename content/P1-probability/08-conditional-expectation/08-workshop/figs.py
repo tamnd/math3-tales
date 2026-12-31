@@ -11,7 +11,7 @@ TEXT = {
                one='harvest of the first year', two='mean of the second year', again='the same again', guess='the best guess', fall='falls back', rise='gets better',
                length='length of the last piece (cm)', chance='chance', mean='mean 6.75', first='first die', other='second die', sums='number of pairs for each sum',
                titles=['The places at which an evening can stop, by the number of baskets and the score. Stops are marked at each place that has had an iron basket',
-                       'A tree in two years. The soil die shows 5 in both years, the luck die shows 5 in the first year and 2 in the second',
+                       'A tree in two years. The soil die shows 4 in both years, the luck die shows 6 in the first year and 3 in the second',
                        'A cucumber of 24 centimetres is cut to 15 and then to 6, and beside each cut stands the hat with the slips',
                        'The mean of the second year is a line with half the slope. It meets the line for the same harvest at 7',
                        'The chances of the last lengths fall from about 16 percent at 1 to nearly 0 at 24. The mean stands at 6.75',
@@ -22,8 +22,8 @@ TEXT = {
                one='số giỏ năm thứ nhất', two='trung bình năm thứ hai', again='y như năm trước', guess='phỏng đoán tốt nhất', fall='tụt xuống', rise='khá lên',
                length='độ dài khúc cuối (cm)', chance='xác suất', mean='trung bình 6,75', first='con thứ nhất', other='con thứ hai', sums='số cặp cho mỗi tổng',
                titles=['Những chỗ một buổi tối có thể dừng, xếp theo số giỏ và điểm. Mọi chỗ đã có một giỏ đai sắt đều được đánh dấu dừng',
-                       'Một cái cây trong hai năm. Con xúc xắc đất ra 5 ở cả hai năm, con hên xui ra 5 năm thứ nhất và ra 2 năm thứ hai',
-                       'Quả dưa chuột 24 xen-ti-mét được cắt còn 15 rồi còn 6, bên cạnh mỗi lần cắt là chiếc mũ đựng các mảnh giấy',
+                       'Một cái cây trong hai năm. Con xúc xắc đất ra 4 ở cả hai năm, con hên xui ra 6 năm thứ nhất và ra 3 năm thứ hai',
+                       'Quả dưa chuột 24 xăng-ti-mét được cắt còn 15 rồi còn 6, bên cạnh mỗi lần cắt là chiếc mũ đựng các mảnh giấy',
                        'Trung bình năm thứ hai là một đường thẳng dốc bằng một nửa. Đường ấy gặp đường y như năm trước tại 7',
                        'Xác suất của các độ dài cuối giảm từ khoảng 16 phần trăm ở 1 đến gần 0 ở 24. Trung bình đứng ở 6,75',
                        '36 cặp của hai con xúc xắc với tổng của chúng, số cặp cho mỗi tổng từ 2 đến 12, và một chiếc tủ khóa có hai con xúc xắc trên cánh cửa']),
@@ -74,14 +74,14 @@ def places(t, num):
 
 def years(t, num):
     s = Sheet(700, 270)
-    for k, (luck, x) in enumerate(((5, 175), (2, 525))):
+    for k, (luck, x) in enumerate(((6, 175), (3, 525))):
         s.text(x, 30, t['year'][k], bold=True, size=18)
-        die(s, x - 62, 104, 74, 5, '#ecdcc0')
+        die(s, x - 62, 104, 74, 4, '#ecdcc0')
         die(s, x + 62, 104, 74, luck)
         s.text(x, 112, '+', bold=True, size=24)
         s.text(x - 62, 166, t['soil'])
         s.text(x + 62, 166, t['luck'])
-        s.text(x, 204, t['sum'].format(5 + luck), bold=True, size=19)
+        s.text(x, 204, t['sum'].format(4 + luck), bold=True, size=19)
     s.line(350, 20, 350, 210, GREY, 1.5, '6 5')
     s.text(350, 236, t['same'], '#7a4a2b', size=15)
     s.text(350, 258, t['new'], size=15)

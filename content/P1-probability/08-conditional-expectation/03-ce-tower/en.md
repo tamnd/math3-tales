@@ -9,7 +9,7 @@ The reeds for Alice's baskets had to go into the water that night, and the weave
 
 Without the note the best guess is $4$, the mean of all twenty trees. With the note it will be another number. The weaver wanted to write down that other number now, before the note was opened. What can she write?
 
-![Figure 1. One word is in the note. Ten of the twenty trees stand on sand, five on clay and five on loam.](figs/01-en.svg)
+![Figure 1. One word is in the note. Ten of the twenty trees stand on sand, five on clay and five on loam. The cat has come to sniff at the paper, and nobody tells Alice.](figs/01-en.svg)
 
 ## A card instead of a number
 

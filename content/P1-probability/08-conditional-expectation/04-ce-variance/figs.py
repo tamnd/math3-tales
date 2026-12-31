@@ -21,7 +21,7 @@ TEXT = {
     'vi': dict(soil=dict(sand='đất cát', clay='đất sét', loam='đất thịt'), rake='Cái cào: trộn các loại đất', saw='Cái cưa: sửa từng cây', all='trung bình chung: 4', own='trung bình đất thịt: 7', tree='cây này: 9',
                one='đến loại đất: 3', two='đến cây: 2', whole='cả quãng: 5', inside='bên trong', between='giữa các loại', from4='khoảng cách đến trung bình đất thịt', zero='tổng các bước: 0', squares='tổng các bình phương',
                now='bây giờ: 5,5', raked='các loại đất như nhau: 1', sawn='các cây cùng đất như nhau: 4,5', young='18 cây non', old='2 cây già', v='phương sai {}',
-               road=[('Cây không đều', 'phương sai 5,5'), ('Đi hai bước', 'đến đất, rồi đến cây'), ('Bình phương', 'các tích chéo mất đi'), ('Giữa các loại đất', '4,5'), ('Bên trong', 'trung bình là 1'), ('Lời mách đáng giá', 'bớt phân tán, tính trung bình')],
+               road=[('Cây không đều', 'phương sai 5,5'), ('Đi hai bước', 'đến đất, rồi đến cây'), ('Bình phương', 'các tích chéo mất đi'), ('Giữa các loại đất', '4,5'), ('Bên trong', 'trung bình là 1'), ('Lời mách đáng giá', 'trung bình 4,5')],
                titles=['Bác làm vườn đứng giữa cái cào và cái cưa. Phía cái cào, ba loại đất trộn làm một. Phía cái cưa, hai cây được sửa cho bằng nhau',
                        'Một trục số. Từ 4 đến trung bình đất thịt ở 7 là 3 bước, thêm 2 bước nữa đến cây có 9 giỏ',
                        'Năm cây đất thịt thấp hơn trung bình 7 là 2, thấp hơn 1, bằng đúng, cao hơn 1 và cao hơn 2. Các bước cộng lại bằng 0',

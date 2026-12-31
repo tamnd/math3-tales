@@ -5,7 +5,7 @@ quote: "Họ tính sức tôi vừa cho một cây táo, thế mà bà ấy đã
 by: "Cái kệ trong hầm nhà bếp"
 ---
 
-Bà bếp muốn có một cái kệ, mỗi cây một tầng. Táo của cây bốc được sẽ đứng trên tầng của mình cho đến khi khách về. Bà đã hỏi tầng kệ phải chắc đến mức nào mà không ai nói được. Một cây cho bao nhiêu giỏ còn tùy tấm thẻ gỗ. Trong hầm lại có hai kiểu giỏ. Giỏ mây xếp đầy nặng $17$ ki-lô-gam, giỏ đai sắt xếp đầy nặng $23$, tuy số táo bên trong bằng nhau. Alice bao giờ cũng lấy giỏ mây. Oliver bao giờ cũng lấy giỏ đai sắt, vì cậu thấy trông thế mới ra dáng làm việc. Trước mỗi giỏ, hai bạn tung đồng xu xem ai xếp.
+Bà bếp muốn có một cái kệ, mỗi cây một tầng. Táo của cây bốc được sẽ đứng trên tầng của mình cho đến khi khách ra về. Bà đã hỏi tầng kệ phải chắc đến mức nào mà không ai nói được. Một cây cho bao nhiêu giỏ còn tùy tấm thẻ gỗ. Trong hầm lại có hai kiểu giỏ. Giỏ mây xếp đầy nặng $17$ ki-lô-gam, giỏ đai sắt xếp đầy nặng $23$, tuy số táo bên trong bằng nhau. Alice bao giờ cũng lấy giỏ mây. Oliver bao giờ cũng lấy giỏ đai sắt, vì cậu thấy trông thế mới ra dáng làm việc. Trước mỗi giỏ, hai bạn tung đồng xu xem ai xếp.
 
 ![Hình 1. Một tầng kệ, chưa biết bao nhiêu giỏ, và chưa biết mỗi giỏ nặng bao nhiêu.](figs/01-vi.svg)
 
@@ -68,7 +68,7 @@ $$\tfrac12\cdot23+\tfrac14\cdot40+\tfrac18\cdot57+\tfrac18\cdot51=35$$
 
 ## Xem trước đồng xu
 
-Tối thứ hai, Oliver khôn ra. Cậu tung đồng xu trước đã, và nếu đến lượt mình thì cậu mệt ngay từ khi chưa đụng vào giỏ sắt.
+Tối thứ hai, Oliver khôn ra. Cậu tung đồng xu trước đã, và nếu đến lượt mình thì cậu mệt ngay từ khi chưa đụng vào giỏ đai sắt.
 
 ![Hình 5. Quy tắc xem trước. Không giỏ đai sắt nào được xếp, và một nửa số buổi tối kết thúc khi chưa bắt đầu.](figs/05-vi.svg)
 
@@ -85,7 +85,7 @@ Còn cần một điều nữa. Số giỏ trung bình phải hữu hạn. Lấy
 
 ![Hình 6. Táo của hai người khách. Bên này thiếu hai giỏ, bên kia thừa hai giỏ.](figs/06-vi.svg)
 
-Đến ngày hái táo, bác làm vườn đọc số trên các thẻ gỗ. Cây của Alice là cây cạnh giếng. Nó cho bốn giỏ táo, mà ở chỗ bà đan giỏ chỉ có hai chiếc đang đợi cô. Cây của Oliver đứng ở cuối bờ tường, cho năm giỏ. Bà đã đan cho cậu bảy chiếc. Cả hai đều đặt theo đúng tấm thẻ, và cả hai đều sai hai giỏ. Oliver nhìn hai chiếc giỏ không của mình, nhìn hai đống táo của Alice trên cỏ, rồi xách giỏ sang cho cô.
+Đến ngày hái táo, bác làm vườn đọc số trên các thẻ gỗ. Cây của Alice là cây cạnh giếng. Cây ấy cho bốn giỏ táo, mà ở chỗ bà đan giỏ chỉ có hai chiếc đang đợi cô. Cây của Oliver đứng ở cuối bờ tường, cho năm giỏ. Bà đã đan cho cậu bảy chiếc. Cả hai đều đặt theo đúng tấm thẻ, và cả hai đều sai hai giỏ. Oliver nhìn hai chiếc giỏ không của mình, nhìn hai đống táo của Alice trên cỏ, rồi xách giỏ sang cho cô.
 
 ![Hình 7. Từ hai con số chưa biết đến ngày hái táo.](figs/07-vi.svg)
 
@@ -127,7 +127,7 @@ Bà bếp khen cái kệ rồi hỏi một thứ mà chưa ai có sẵn. Để v
 | Trung bình của tổng | 4 lần 20 | Dùng được khi cân nặng không phụ thuộc số giỏ |
 | Hai độ phân tán | 36 và 2200 | Thấy chỗ không chắc từ đâu ra |
 | Nghỉ sau giỏ đai sắt | Bốn dãy, 1,75 và 35 | Số giỏ được phép phụ thuộc vào những gì đã xếp |
-| Xem trước | Mệt khi chưa đụng vào giỏ sắt | Khi nào "mỗi giỏ $20$" là sai |
+| Xem trước | Mệt khi chưa đụng vào giỏ đai sắt | Khi nào "mỗi giỏ $20$" là sai |
 | Trung bình hữu hạn | Luôn vượt được ba ki-lô-gam | Một điều kiện dễ bị quên |
 
 ## Thử nghĩ xem

@@ -151,7 +151,7 @@ Dấu $\int$ cộng các tấm ván mỏng qua mọi $y$. Số $f_X(x)$ là mậ
 3. Trong mô hình này, khi chưa cân gì cả, trung bình của cân nặng lúc khô là $2$ gam. Với cân nặng lúc ướt nào thì chiếc cân không làm phỏng đoán ấy thay đổi?
 
 ::: {.answers}
-**Lời giải.** 1. Lúc ướt $3$ gam thì phỏng đoán là $\tfrac23\cdot3=2$ gam. Lúc khô $2$ gam thì lát cắt bằng phẳng từ $2$ đến $4$, phỏng đoán là $3$ gam. Lần này đi ngược lại đúng về $3$, vì hai đường cắt nhau ở chính điểm ấy và chỉ ở đó. 2. Lát cắt là một tam giác. Phần cho đến $1{,}5$ là tam giác có đáy bằng một nửa và cao bằng một nửa, nên diện tích bằng một phần tư. Xác suất cần tìm là $3/4$. 3. Cần $\tfrac23x=2$, tức là $x=3$ gam. Chùm nặng hơn đẩy phỏng đoán lên, chùm nhẹ hơn kéo nó xuống.
+**Lời giải.** 1. Lúc ướt $3$ gam thì phỏng đoán là $\tfrac23\cdot3=2$ gam. Lúc khô $2$ gam thì lát cắt bằng phẳng từ $2$ đến $4$, phỏng đoán là $3$ gam. Lần này đi ngược lại đúng về $3$, vì hai đường cắt nhau ở chính điểm ấy và chỉ ở đó. 2. Lát cắt là một tam giác. Phần cho đến $1{,}5$ là tam giác có đáy bằng một nửa và cao bằng một nửa, nên diện tích bằng một phần tư. Xác suất cần tìm là $3/4$. 3. Cần $\tfrac23x=2$, tức là $x=3$ gam. Chùm nặng hơn đẩy phỏng đoán lên, chùm nhẹ hơn kéo phỏng đoán xuống.
 :::
 
 ## Ghi chú lịch sử

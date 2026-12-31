@@ -54,7 +54,7 @@ Phần đầu là phương sai **giữa** các nhóm, phần sau là trung bình
 
 ![Hình 5. Khu vườn bây giờ, sau cái cào, và sau cái cưa. Số ghi bên mỗi dòng là phương sai.](figs/05-vi.svg)
 
-Phép tính nghe mát ruột, nhưng nó chỉ đúng chừng nào cái cào làm được điều ta giả định. $4{,}5/5{,}5$, tức khoảng $82$ phần trăm phương sai, nằm giữa các loại đất. Câu ấy nói về các nhóm. Nó không nói rằng nguyên nhân là đất. Dải đất thịt chạy dọc bờ tường, mà bờ tường thì chắn gió. Nếu cây ở đó sai quả nhờ bức tường, bác làm vườn có đẩy xe đất cả tháng cũng công cốc.
+Phép tính nghe mát ruột, nhưng nó chỉ đúng chừng nào cái cào làm được điều ta giả định. Trong phương sai, $4{,}5/5{,}5$, tức khoảng $82$ phần trăm, nằm giữa các loại đất. Câu ấy nói về các nhóm. Nó không nói rằng nguyên nhân là đất. Dải đất thịt chạy dọc bờ tường, mà bờ tường thì chắn gió. Nếu cây ở đó trĩu quả nhờ bức tường, bác làm vườn có đẩy xe đất cả tháng cũng công cốc.
 
 Oliver muốn đọc kết quả bằng giỏ chứ không bằng giỏ bình phương, nên cậu lấy căn. Độ lệch chuẩn của cả vườn là $\sqrt{5{,}5}\approx2{,}35$. Giữa các loại đất là $\sqrt{4{,}5}\approx2{,}12$, phần bên trong là $\sqrt1=1$. Nhưng $2{,}12+1$ lại là $3{,}12$. Tích chéo triệt tiêu là chuyện của các bình phương, lấy căn rồi thì chẳng còn gì bù trừ. Cho nên hãy cộng phương sai, đến cuối cùng mới lấy căn.
 

@@ -81,9 +81,9 @@ Thế nếu ông trừ theo độ lớn của chỗ sai chứ không theo bình 
 
 ![Hình 6. Ba cây, hai số đoán, hai cách trừ tiền. Cách trừ quyết định số nào tốt hơn.](figs/06-vi.svg)
 
-Vậy chữ "tốt nhất" đi liền với bình phương. Ai trừ theo độ lớn thì nên hỏi số đứng giữa, tức là trung vị. Chọn bình phương thì có lý do, ngoài việc dễ tính: một chỗ sai lớn thường tai hại hơn hai chỗ sai nhỏ nhiều, và với bình phương nó cũng bị trừ nặng hơn nhiều.
+Vậy chữ "tốt nhất" đi liền với bình phương. Ai trừ theo độ lớn thì nên hỏi số đứng giữa, tức là trung vị. Chọn bình phương thì có lý do, ngoài việc phép tính gọn hơn: một chỗ sai lớn thường tai hại hơn hai chỗ sai nhỏ nhiều, và với bình phương nó cũng bị trừ nặng hơn nhiều.
 
-Còn một điều nữa mà tấm thẻ của bà đan giỏ không hứa. Ai biết cây cạnh giếng có thể dành cho nó một dòng riêng và bị trừ ít hơn. Chẳng có gì mâu thuẫn cả. Người ấy nhìn thấy nhiều hơn loại đất, và mảnh phẳng của người ấy có thêm một hướng.
+Còn một điều nữa mà tấm thẻ của bà đan giỏ không hứa. Ai biết cây cạnh giếng có thể dành cho cây ấy một dòng riêng và bị trừ ít hơn. Chẳng có gì mâu thuẫn cả. Người ấy nhìn thấy nhiều hơn loại đất, và mảnh phẳng của người ấy có thêm một hướng.
 
 Lọc tiếng ồn trong một cuộc gọi là làm việc với cái bóng này. Điện thoại chỉ biết những gì micrô nghe được, giọng nói và tiếng xe cộ trộn vào nhau. Trong mọi quy tắc biến mớ ấy thành giọng nói, nó tìm quy tắc có trung bình bình phương chỗ sai nhỏ nhất, và quy tắc tốt nhất có thể có là một kỳ vọng có điều kiện.
 

@@ -106,7 +106,7 @@ The first four go without paper. For the last ones the workbench has a pencil on
 | How large is a sum with a random number of terms? | $E[S]=\mu\,E[N]$ | Nobody peeks, and $E[N]$ is finite |
 
 ::: {.verse}
-**One Word**
+**Seven**
 
 | He gave one word and shook his head.
 | I walked along the wall,

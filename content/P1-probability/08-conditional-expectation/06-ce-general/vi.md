@@ -43,7 +43,7 @@ Giờ có thể nói phỏng đoán tốt nhất là gì mà chưa cần nói c�
 1. Nó chỉ dùng những gì được thấy.
 2. Với mọi câu hỏi $A$ mà điều được thấy trả lời được, $E[g;A]=E[Y;A]$.
 
-Quy tắc như thế gọi là kỳ vọng có điều kiện khi biết điều được thấy. Cần cả hai điều kiện. Chính mực nước thật thì so tổng nào cũng khớp, nhưng nó phạm điều thứ nhất, vì những sáng kính khô có ai ghi được nó đâu mà ghi.
+Quy tắc như thế gọi là kỳ vọng có điều kiện khi biết điều được thấy. Cần cả hai điều kiện. Chính mực nước thật thì so tổng nào cũng khớp, nhưng nó phạm điều thứ nhất, vì những sáng kính khô chẳng ai đọc được mực nước mà ghi.
 
 ## Tám câu hỏi trong vườn táo
 
@@ -111,7 +111,7 @@ Bản tin thời tiết ngày nào cũng làm việc với những thông tin kh
 | Hai tổng khớp nhau ngay.
 :::
 
-Sổ ghi kín trang thì trời đã sang thu, và bác làm vườn lấy hai mươi tấm thẻ gỗ ra khỏi túi. Bà bếp chỉ lo một chuyện. Táo của những cây bốc được sẽ xếp lên cái kệ trong hầm của bà. "Chẳng ai biết một cây được bao nhiêu giỏ", bà nói, "cũng chẳng ai biết một giỏ nặng bao nhiêu. Thế kệ của tôi phải chắc đến mức nào?"
+Sổ ghi kín trang thì trời đã sang thu, và bác làm vườn lấy các thẻ gỗ ra khỏi túi. Bà bếp chỉ lo một chuyện. Táo của những cây bốc được sẽ xếp lên cái kệ trong hầm của bà. "Chẳng ai biết một cây được bao nhiêu giỏ", bà nói, "cũng chẳng ai biết một giỏ nặng bao nhiêu. Thế kệ của tôi phải chắc đến mức nào?"
 
 ## Bí mật toán học
 

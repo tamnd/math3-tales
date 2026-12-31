@@ -57,7 +57,8 @@ if __name__ == '__main__':
     total = sum(y * 2 * y / 3.2 ** 2 * 3.2 / n for y in boards)
     assert abs(total - float(g(X))) < 1e-6 and round(float(g(X)), 2) == 2.13
     # the table of the slices: edge, area, edge after the division, balance point
-    assert [tuple(round(float(v), 3) for v in (F(3, 32) * x, wet(x), 2 / x, g(x))) for x in (F(1, 2), F(1), F(2), X)] == [(.047, .012, 4, .333), (.094, .047, 2, .667), (.188, .188, 1, 1.333), (.3, .48, .625, 2.133)]
+    rows = [tuple(round(float(v), 3) for v in (F(3, 32) * x, wet(x), 2 / x, g(x))) for x in (F(1, 2), F(1), F(2), X)]
+    assert rows == [(.047, .012, 4, .333), (.094, .047, 2, .667), (.188, .188, 1, 1.333), (.3, .48, .625, 2.133)]
     # chances from the slice, and the width of the strip that goes away
     assert wet(X) - F(3, 32) * F(24, 10) ** 2 / 2 == F(21, 100) and F(21, 100) / F(48, 100) == F(7, 16)
     assert 1 - (F(24, 10) / X) ** 2 == F(7, 16)

@@ -31,7 +31,7 @@ Cây nào năm thứ nhất cho từ $10$ giỏ trở lên thì được Oliver 
 
 ### 3. Quả dưa chuột bị cắt hai lần
 
-Giờ thì xuống bếp. Cần một quả dưa chuột hoặc một dải giấy dài $24$ xen-ti-mét, và các mảnh giấy ghi số từ $1$ đến $24$ đựng trong mũ. Bốc một mảnh, cắt quả dưa còn đúng chừng ấy xen-ti-mét. Phần thừa thì cứ ăn. Sau đó chỉ để lại trong mũ những số không quá độ dài đang còn, bốc lần nữa và cắt lần nữa. Ví dụ lần đầu cắt còn $9$ xen-ti-mét thì trong mũ còn các số từ $1$ đến $9$.
+Giờ thì xuống bếp. Cần một quả dưa chuột hoặc một dải giấy dài $24$ xăng-ti-mét, và các mảnh giấy ghi số từ $1$ đến $24$ đựng trong mũ. Bốc một mảnh, cắt quả dưa còn đúng chừng ấy xăng-ti-mét. Phần thừa thì cứ ăn. Sau đó chỉ để lại trong mũ những số không quá độ dài đang còn, bốc lần nữa và cắt lần nữa. Ví dụ lần đầu cắt còn $9$ xăng-ti-mét thì trong mũ còn các số từ $1$ đến $9$.
 
 ![Hình 2. Hai lần cắt. Chiếc mũ thứ hai chỉ còn những số có thể cắt được.](figs/03-vi.svg)
 
@@ -69,7 +69,7 @@ Các cây cho $10$, $11$ và $12$ giỏ xuất hiện theo tỉ lệ $3:2:1$. Nh
 
 Oliver kết luận rằng huy chương làm cây sinh lười, còn mắng thì có ích. Nhưng hai con xúc xắc có nghe thấy câu nào đâu. Đi ngược thời gian cũng y như vậy: chọn những cây tốt nhất của năm thứ hai, bạn sẽ thấy năm thứ nhất chúng chỉ được khoảng $8{,}8$, mà hồi ấy chưa cây nào được thưởng gì. Ai hay khen hay mắng sau một ngày quá tốt hoặc quá tệ đều gặp đúng chuyện này. Hiện tượng ấy gọi là **hồi quy về trung bình**.
 
-**Quả dưa chuột.** Khúc cuối cùng trung bình dài $6{,}75$ xen-ti-mét. Sau lần cắt đầu còn $x$ thì các số từ $1$ đến $x$ đồng khả năng, trung bình của chúng là $(x+1)/2$. Đây chính là tấm thẻ. Theo quy tắc tháp của truyện 8.3, chỉ cần đặt trung bình của lần cắt đầu vào tấm thẻ, vì tấm thẻ chỉ cộng thêm và chia đôi. Lần cắt đầu có trung bình $12{,}5$, nên
+**Quả dưa chuột.** Khúc cuối cùng trung bình dài $6{,}75$ xăng-ti-mét. Sau lần cắt đầu còn $x$ thì các số từ $1$ đến $x$ đồng khả năng, trung bình của chúng là $(x+1)/2$. Đây chính là tấm thẻ. Theo quy tắc tháp của truyện 8.3, chỉ cần đặt trung bình của lần cắt đầu vào tấm thẻ, vì tấm thẻ chỉ cộng thêm và chia đôi. Lần cắt đầu có trung bình $12{,}5$, nên
 
 $$\frac{12{,}5+1}2=6{,}75$$
 
@@ -77,7 +77,7 @@ $$\frac{12{,}5+1}2=6{,}75$$
 
 ![Hình 4. Xác suất của từng độ dài cuối cùng. Vạch cam đứng ở trung bình, 6,75.](figs/05-vi.svg)
 
-Khoảng một nửa số khúc cuối chỉ dài từ $5$ xen-ti-mét trở xuống, và vài khúc dài kéo trung bình lên. Như ở truyện 8.4, phương sai có hai phần, $16{,}9$ ở bên trong lần cắt thứ hai và $12{,}0$ do lần cắt đầu, căn bậc hai của tổng ấy là $5{,}4$ xen-ti-mét. Với trung bình của mười quả dưa, độ lệch chuẩn là $5{,}4/\sqrt{10}\approx1{,}7$, nên bạn có ra $5$ hay $8$ cũng không có gì lạ.
+Khoảng một nửa số khúc cuối chỉ dài từ $5$ xăng-ti-mét trở xuống, và vài khúc dài kéo trung bình lên. Như ở truyện 8.4, phương sai có hai phần, $16{,}9$ ở bên trong lần cắt thứ hai và $12{,}0$ do lần cắt đầu, căn bậc hai của tổng ấy là $5{,}4$ xăng-ti-mét. Với trung bình của mười quả dưa, độ lệch chuẩn là $5{,}4/\sqrt{10}\approx1{,}7$, nên bạn có ra $5$ hay $8$ cũng không có gì lạ.
 
 ## Câu đố
 
@@ -106,7 +106,7 @@ Bốn câu đầu không cần giấy. Mấy câu cuối thì trên bàn thợ c
 | Tổng có số lượng số hạng ngẫu nhiên lớn chừng nào? | $E[S]=\mu\,E[N]$ | Không ai được xem trước, và $E[N]$ hữu hạn |
 
 ::: {.verse}
-**Một lời mách**
+**Con số bảy**
 
 | Bác làm vườn mách một lời,
 | Dọc tường tôi ngó khắp nơi trên cành.

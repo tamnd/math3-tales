@@ -1,4 +1,4 @@
-"""The numbers of P1 8.3: the card with three lines, its mean, a rough note, coins for a whole tree, three gates in the fog, and a message that is sent again."""
+"""The numbers of P1 8.3: the card with three lines, its mean, a rough note, coins for a tree, three gates in the fog, and a message that is sent again."""
 from fractions import Fraction as F
 from random import Random
 

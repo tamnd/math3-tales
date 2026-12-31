@@ -60,7 +60,7 @@ Phải chia cho tổng của dòng, và chỗ này có một cái bẫy hai cử
 
 Có những dòng không chia được. Vườn còn một góc đất than bùn, và không có cây nào mọc ở đó. Tổng của dòng ấy bằng $0$, nên không có phỏng đoán nào cho "một cây trên đất than bùn". Chẳng ai bốc được cái thẻ như thế nên cũng chẳng ai thấy thiếu.
 
-Cũng có khi lời mách không giúp được gì. Nếu bác làm vườn chỉ nói thẻ nằm ở túi trái hay túi phải thì hai mươi cây vẫn có cơ may ngang nhau như trước, và số giỏ nào cũng thế. Phỏng đoán tốt nhất vẫn là $4$. Ở Chương 2 ta gọi hai điều như vậy là **độc lập**.
+Cũng có khi lời mách không giúp được gì. Nếu bác làm vườn chỉ nói thẻ nằm ở túi trái hay túi phải thì hai mươi cây vẫn có cơ may ngang nhau như trước, và xác suất của từng số giỏ vẫn y nguyên. Phỏng đoán tốt nhất vẫn là $4$. Ở Chương 2 ta gọi hai điều như vậy là **độc lập**.
 
 ## Từ ba trung bình trở về một
 
