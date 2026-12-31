@@ -15,9 +15,9 @@ TEXT = {
                        'Two parallel curves, one from 0 to 8 and one from 5 to 13',
                        'Left: a curve that rises without a bound on both sides of 0. Right: a curve in two pieces, both climbing, with a break at 0',
                        'A map: a function G with the slope f leads to two facts, they meet in the theorem, and below it are two remarks'],
-               first='first sheet', last='last sheet', boats='thirty boats', diff='510 − 417 = 93', days='days', count='counter (million m³)', fast='How Fast (million m³ a day)', much='How Much (million m³)',
+               first='first sheet', last='last sheet', boats='thirty boats', diff='510 − 417 = 93', days='days', count='Counter (million m³)', fast='How Fast (million m³ a day)', much='How Much (million m³)',
                cloth='cloth: 9', row='the row between: 8', boards='boards: 7', climb='climbs by 8', f='f(x) = 1/x²', g='G(x) = −1/x', gap='the gap',
-               road=[('G has the slope f', 'an antiderivative of f'), ('The changes of G', 'in the middle all cancels'), ('Each change', 'is a height of f times a width'), ('Integral of f = G(b) − G(a)', 'only one number is in between'),
+               road=[('G has the slope f', 'an antiderivative of f'), ('The changes of G', 'in the middle all cancels'), ('Each change', 'is a height of f times a width'), ('Integral of f = G(b) − G(a)', 'boards and cloth leave one number'),
                      ('Another G', 'the same difference'), ('A gap in between', 'the rule says nothing')]),
     'vi': dict(titles=['Bên trái một tờ ghi 417, bên phải một tờ ghi 510, ở giữa là ba mươi chiếc thuyền giấy trên sông',
                        'Đường cong của máy đếm từ 417 đến 425 với bốn bậc cao 1,25, 1,75, 2,25 và 2,75',
@@ -25,9 +25,9 @@ TEXT = {
                        'Hai đường cong song song, một đường từ 0 đến 8, một đường từ 5 đến 13',
                        'Trái: đường cong lên cao không có mức chặn ở hai bên số 0. Phải: đường cong gồm hai mảnh cùng leo lên, bị đứt tại 0',
                        'Bản đồ: hàm số G có độ dốc f dẫn đến hai điều, hai điều gặp nhau trong định lý, bên dưới là hai nhận xét'],
-               first='tờ đầu', last='tờ cuối', boats='ba mươi chiếc thuyền', diff='510 − 417 = 93', days='ngày', count='máy đếm (triệu m³)', fast='sổ Nhanh (triệu m³ một ngày)', much='sổ Nhiều (triệu m³)',
+               first='tờ đầu', last='tờ cuối', boats='ba mươi chiếc thuyền', diff='510 − 417 = 93', days='ngày', count='Máy đếm (triệu m³)', fast='Sổ Nhanh (triệu m³ một ngày)', much='Sổ Nhiều (triệu m³)',
                cloth='vải: 9', row='hàng ở giữa: 8', boards='ván: 7', climb='lên thêm 8', f='f(x) = 1/x²', g='G(x) = −1/x', gap='chỗ đứt',
-               road=[('G có độ dốc là f', 'một nguyên hàm của f'), ('Các thay đổi của G', 'ở giữa triệt tiêu hết'), ('Mỗi thay đổi', 'một độ cao của f nhân chiều rộng'), ('Tích phân của f = G(b) − G(a)', 'ở giữa chỉ có một số'),
+               road=[('G có độ dốc là f', 'một nguyên hàm của f'), ('Các thay đổi của G', 'ở giữa triệt tiêu hết'), ('Mỗi thay đổi', 'một độ cao của f nhân chiều rộng'), ('Tích phân của f = G(b) − G(a)', 'ván và vải chỉ kẹp đúng một số'),
                      ('Một G khác', 'hiệu vẫn như cũ'), ('Có chỗ bị đứt', 'quy tắc không nói gì')]),
 }
 
@@ -81,8 +81,9 @@ def rows(t, num):
         s.poly([g.at(d, flow(d)), g.at(d, flow(d + 1)), g.at(d + 1, flow(d + 1)), g.at(d + 1, flow(d))], fill=BLUE, opacity=.16)
         s.line(*g.at(d, flow(d + 1)), *g.at(d + 1, flow(d + 1)), BLUE, 1.8, '6 4')
         s.line(*g.at(d, DAYS[d][4]), *g.at(d + 1, DAYS[d][4]), INK, 4)
-        s.text((x1 + x2) / 2, g.at(0, 0)[1] - 24, num(float(DAYS[d][4])), bold=True)
     g.curve(flow, 0, 4)
+    for d in range(4):
+        s.text(g.at(d, 0)[0] + 5, g.at(0, DAYS[d][4])[1] - 4, num(float(DAYS[d][4])), at='start', bold=True, size=14)
     y = 74
     for words, colour, kind in ((t['cloth'], BLUE, '6 4'), (t['row'], INK, ''), (t['boards'], None, '')):
         if colour:
@@ -96,7 +97,8 @@ def rows(t, num):
 
 def family(t, num):
     s = Sheet(700, 370)
-    g = Graph(s, 80, 316, 116, 20, (0, 4), (0, 13), (t['days'], t['much']), num, range(5), (0, 5, 8, 13))
+    s.text(80 + 116 * 3.5, 307, t['days'], size=15)
+    g = Graph(s, 80, 316, 116, 20, (0, 4), (0, 13), ('', t['much']), num, range(5), (0, 5, 8, 13))
     for up, colour in ((0, ORANGE), (5, INK)):
         g.curve(lambda x, up=up: amount(x) + up, 0, 4, colour)
         g.dot(0, up, colour)
@@ -121,7 +123,7 @@ def gap(t, num):
     b.dot(1, -1)
     s.line(*b.at(0, -4.4), *b.at(0, 4.2), GREY, 1.6, '4 5')
     s.text(b.at(0, 0)[0], 34, t['g'], bold=True)
-    s.text(b.at(0, 0)[0], 290, t['gap'], size=15)
+    s.text(b.at(0, 0)[0] + 10, b.at(0, 1.7)[1], t['gap'], at='start', bold=True)
     return s
 
 
