@@ -8,20 +8,20 @@ AT = {'H': (60, 200), 'A': (205, 95), 'B': (205, 290), 'C': (355, 200), 'D': (50
 SPOON = [(60, 200), (75, 60), (200, 18), (355, 18), (460, 30), (505, 95)]  # the long groove from H to D runs round A
 
 TEXT = {
-    'en': dict(harbour='harbour', after='after round', settled='settled', opened='open', other='another way', border='border', pays='pays you 2', costs='costs', soup='soup', cables='cables', total='together',
+    'en': dict(harbour='harbour', after='after round', settled='settled', opened='open', other='another way', border='border', pays='pays you 2', costs='costs', soup='soup', sec='s', cables='cables', total='together',
                road=[('Soup in grooves', 'first come, shortest way'), ('The board', 'one number each'), ('Settle the nearest', 'round after round'),
                      ('The first open one', 'why it is final'), ('The ferryman', 'no negative lengths'), ('Two trees', '20 and 18')],
                titles=['A graph with the harbour H, the islands A to F and eleven ways with their minutes', 'The same chart with soup in the grooves after 5 seconds',
-                       'Four small charts: after round 1, 2, 4 and 7, with the numbers of the board', 'The chart at the start of round 4 with a border between settled and open places and two ways across it',
+                       'Four small charts: after round 1, 2, 5 and 6, with the numbers of the board', 'The chart at the start of round 4 with a border between settled and open places and two ways across it',
                        'Three places H, A, B: 2 from H to A, 3 from H to B, and an arrow from B to A with minus 2', 'Two trees on the same chart, with the sums 20 and 18',
                        'Six steps: soup in grooves, the board, settle the nearest, the first open island, the ferryman, two trees']),
-    'vi': dict(harbour='cảng', after='sau vòng', settled='đã chốt', opened='còn mở', other='một đường khác', border='ranh giới', pays='cho bạn 2 xu', costs='mất', soup='súp', cables='dây cáp', total='cộng lại',
-               road=[('Súp trong rãnh', 'đến đầu là đường ngắn nhất'), ('Tấm bảng', 'mỗi đảo một số'), ('Chốt đảo gần nhất', 'hết vòng này đến vòng khác'),
-                     ('Đảo mở đầu tiên', 'vì sao là số cuối cùng'), ('Ông lái đò', 'không có độ dài âm'), ('Hai cái cây', '20 và 18')],
+    'vi': dict(harbour='cảng', after='sau vòng', settled='đã chốt', opened='còn mở', other='một đường khác', border='ranh giới', pays='cho bạn 2 xu', costs='mất', soup='súp', sec='giây', cables='dây cáp', total='cộng lại',
+               road=[('Súp trong rãnh', 'tới trước là ngắn nhất'), ('Tấm bảng', 'mỗi đảo một số'), ('Chốt đảo gần nhất', 'hết vòng này đến vòng khác'),
+                     ('Đảo đầu tiên chưa chốt', 'vì sao là số cuối cùng'), ('Ông lái đò', 'không có độ dài âm'), ('Hai cái cây', '20 và 18')],
                titles=['Đồ thị có cảng H, các đảo từ A đến F và mười một lối nước kèm số phút', 'Vẫn hải đồ ấy với súp trong rãnh sau 5 giây',
-                       'Bốn hải đồ nhỏ: sau vòng 1, 2, 4 và 7, với các số trên bảng', 'Hải đồ lúc bắt đầu vòng 4, có ranh giới giữa nơi đã chốt và nơi còn mở, và hai đường vượt qua',
+                       'Bốn hải đồ nhỏ: sau vòng 1, 2, 5 và 6, với các số trên bảng', 'Hải đồ lúc bắt đầu vòng 4, có ranh giới giữa nơi đã chốt và nơi còn mở, và hai đường vượt qua',
                        'Ba nơi H, A, B: từ H đến A là 2, từ H đến B là 3, và một mũi tên từ B đến A ghi trừ 2', 'Hai cái cây trên cùng một hải đồ, với tổng 20 và 18',
-                       'Sáu bước: súp trong rãnh, tấm bảng, chốt đảo gần nhất, đảo mở đầu tiên, ông lái đò, hai cái cây']),
+                       'Sáu bước: súp trong rãnh, tấm bảng, chốt đảo gần nhất, đảo đầu tiên chưa chốt, ông lái đò, hai cái cây']),
 }
 
 
@@ -86,14 +86,14 @@ def soup(t, num):
     for v in PLACES:
         s.dot(*AT[v], INK if v == 'H' else ORANGE if v in 'AB' else BLUE, 15, v)
     s.text(60, 240, 0, size=16, bold=True)
-    s.text(205, 330, '3 s', size=16, bold=True)
-    s.text(205, 68, '5 s', size=16, bold=True)
+    s.text(205, 330, f"3 {t['sec']}", size=16, bold=True)
+    s.text(205, 68, f"5 {t['sec']}", size=16, bold=True)
     return s
 
 
 def four(t, num):
     s = Sheet(700, 480)
-    for i, r in enumerate((1, 2, 4, 7)):
+    for i, r in enumerate((1, 2, 5, 6)):
         x0, y0 = 10 + (i % 2) * 350, 36 + (i // 2) * 240
         done = {u: d for u, d, _ in STEPS[:r]}
         before = {}
@@ -111,7 +111,7 @@ def four(t, num):
 def border(t, num):
     s = Sheet(700, 335)
     chart(s, soft=True, colours={v: BLUE if v in 'HAB' else GREY for v in PLACES}, minutes=False)
-    s.curve(smooth([(280, 40), (270, 120), (285, 220), (280, 325)]), INK, 2)
+    s.curve(smooth([(292, 3), (270, 120), (285, 220), (280, 325)]), INK, 2)
     s.curve(groove('HD'), ORANGE, 4)
     s.curve(smooth([(505, 95), (440, 130), (355, 200)]), ORANGE, 4)
     s.curve([AT['H'], AT['B'], AT['C']], BLUE, 5)
@@ -119,8 +119,8 @@ def border(t, num):
         x, y = AT[v]
         s.dot(x, y, BLUE if v in 'HAB' else GREY, 15, v)
         s.text(x + (0 if v != 'D' else 26), y + (-22 if v == 'A' else 36 if v != 'D' else 6), d, at='middle' if v != 'D' else 'start', size=18, bold=True)
-    s.text(272, 60, t['settled'], at='end', size=15)
-    s.text(290, 60, t['opened'], at='start', size=15)
+    s.text(270, 62, t['settled'], at='end', size=15)
+    s.text(292, 62, t['opened'], at='start', size=15)
     s.text(408, 140, t['other'], ORANGE, at='end', size=15)
     return s
 
