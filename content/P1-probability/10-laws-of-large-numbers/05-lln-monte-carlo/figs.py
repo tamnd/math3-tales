@@ -18,7 +18,7 @@ TEXT = {
                 'A line with ten marks, a square with a hundred marks, and the same numbers of scattered drops',
                 'Two curves with narrow bands: even rain goes to 314.2, rain with a leaking gutter goes to 282.7',
                 'Boxes from the wanted number to the number with a band; two conditions stand above and one below'],
-        plop='plop: water', tap='tap: stone', side='20 metres', surface='square metres', drops='drops', count='counting', measure='measuring', height='height in metres', place='metres from the first post',
+        plop='plop (water)', tap='tap (stone)', side='20 metres', surface='square metres', drops='drops', count='counting', measure='measuring', height='height in metres', place='metres from the first post',
         net='net', rain='rain', even='even rain', gutter='leaking gutter',
         road=[('Wanted number', 'a surface, an area'), ('A mean', 'of 0 and 1, or heights'), ('Drops', 'many cases'), ('Average', 'strong law'), ('Band', 'promise of 10.3'), ('Answer', 'a number and its band')],
         c1='even and independent', c2='needs bounds'),
@@ -30,7 +30,7 @@ TEXT = {
                 'Một đường có mười vạch, một hình vuông có một trăm vạch, và chừng ấy giọt rơi rải rác',
                 'Hai đường có dải hẹp: mưa đều đi tới 314,2, mưa có máng nước dột đi tới 282,7',
                 'Các ô đi từ con số cần tìm đến con số có kèm dải; các điều kiện ghi phía trên và phía dưới'],
-        plop='tõm: nước', tap='cạch: đá', side='20 mét', surface='mét vuông', drops='số giọt', count='đếm', measure='đo', height='chiều cao, mét', place='số mét tính từ cọc thứ nhất',
+        plop='tõm (nước)', tap='tách (đá)', side='20 mét', surface='mét vuông', drops='số giọt', count='đếm', measure='đo', height='chiều cao, mét', place='số mét tính từ cọc thứ nhất',
         net='lưới', rain='mưa', even='mưa đều', gutter='máng nước dột',
         road=[('Số cần tìm', 'một diện tích'), ('Một kỳ vọng', 'của 0 và 1, hay chiều cao'), ('Các giọt', 'nhiều trường hợp'), ('Trung bình cộng', 'luật mạnh'), ('Dải sai số', 'lời hứa ở 10.3'), ('Đáp số', 'con số kèm dải')],
         c1='đều và độc lập', c2='cần có cận'),
@@ -141,12 +141,13 @@ def net(t, num):
         s.text(x0 + 10, 22, word, at='start', bold=True)
         s.line(x0, 130, x0 + 100, 130, INK, 1.4)
         for k in range(10):
-            s.dot(x0 + (100 * r.random() if rain else 5 + 10 * k), 130, ORANGE if rain else BLUE, 3.4)
+            x = x0 + (3 + 94 * r.random() if rain else 5 + 10 * k)
+            s.line(x, 121, x, 139, ORANGE if rain else BLUE, 2.2)
         s.text(x0 + 50, 250, 10, size=15)
         s.rect(x0 + 130, 40, 180, 180, '#fff', INK, 1.4)
         for k in range(100):
             x, y = (r.random(), r.random()) if rain else ((k % 10 + .5) / 10, (k // 10 + .5) / 10)
-            s.dot(x0 + 130 + 180 * x, 40 + 180 * y, ORANGE if rain else BLUE, 3.4)
+            s.dot(x0 + 135 + 170 * x, 45 + 170 * y, ORANGE if rain else BLUE, 3)
         s.text(x0 + 220, 250, 100, size=15)
     s.line(350, 20, 350, 250, PALE, 1.6)
     return s

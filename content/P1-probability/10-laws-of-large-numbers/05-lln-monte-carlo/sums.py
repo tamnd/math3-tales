@@ -73,6 +73,8 @@ if __name__ == '__main__':
     print('plops in the first 300 drops', sum(x * x + y * y < 1 for x, y in drops(300)))
     print('dune', [(n, round(dune(n), 4)) for n in (10, 100, 1000, 10_000, 100_000)], AREA)
     print('strips', strips(10), strips(100))
+    assert round(strips(10), 4) == .8818 and round(strips(100), 4) == round(AREA, 4) == .8821
+    assert 10_000 / 3600 < 3 and round(YARD * band(10_000), 1) == 5.4
     mean, square = AREA / 2, sqrt(pi / 2) / 2 * erf(2 * sqrt(2)) / 2
     hit, height = mean * (1 - mean), square - mean ** 2
     print('variances', hit, height, height / hit)

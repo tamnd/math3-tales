@@ -5,9 +5,9 @@ quote: "Tớ đã đo cái hồ mà không bị ướt. Sàn đò thì không đ
 by: "Oliver, trong sổ nhật ký của con đò"
 ---
 
-Trong sổ của phòng quản lý cảng có một hàng để trống đã sáu mươi năm. Hàng ấy ghi: "Hồ trong sân. Hình dạng: tròn. Diện tích: ______ mét vuông." Chẳng ai muốn cầm thước dây lội xuống nước.
+Trong sổ của phòng quản lý cảng có một hàng để trống đã sáu mươi năm. Hàng ấy ghi: "Hồ trong sân. Hình dạng: tròn. Diện tích, phải đo chứ không được tính: ______ mét vuông." Chẳng ai muốn cầm thước dây lội xuống nước.
 
-Đêm ấy đò buộc ở bến cảng, và cái sân nằm ngay bên cạnh, sau một bức tường thấp. Đó là một hình vuông lát đá, dài hai mươi mét, rộng hai mươi mét, còn cái hồ bên trong thì chạm cả bốn cạnh. Khi mưa bắt đầu rơi, người ta nghe được từng giọt. Rơi xuống đá thì kêu cạch. Rơi xuống nước thì kêu tõm.
+Đêm ấy đò buộc ở bến cảng, và cái sân nằm ngay bên cạnh, sau một bức tường thấp. Đó là một hình vuông lát đá, dài hai mươi mét, rộng hai mươi mét, còn cái hồ bên trong thì chạm cả bốn cạnh. Khi mưa bắt đầu rơi, người ta nghe được từng giọt. Rơi xuống đá thì kêu tách. Rơi xuống nước thì kêu tõm.
 
 ![Hình 1. Cái sân nhìn từ trên xuống, với 300 giọt mưa do máy tính thả với số khởi đầu cố định. Có 228 giọt màu xanh rơi xuống hồ.](figs/01-vi.svg)
 
@@ -17,11 +17,11 @@ Tối hôm trước cô bé Alice đã hỏi liệu có nghe ra được hồ r�
 
 $$p=\frac{\text{diện tích hồ}}{400}$$
 
-Viết $1$ cho tiếng tõm và $0$ cho tiếng cạch. Nếu các giọt độc lập với nhau thì đây là một đồng xu ra ngửa với xác suất $p$, và mọi điều đã hứa với cô thư ký về đồng xu đều đúng cho mưa. Tỉ lệ tiếng tõm lặng dần ở $p$. Bốn trăm lần tỉ lệ ấy lặng dần ở diện tích hồ.
+Viết $1$ cho tiếng tõm và $0$ cho tiếng tách. Nếu các giọt độc lập với nhau thì đây là một đồng xu ra ngửa với xác suất $p$, và đồng xu đã hứa gì với cô thư ký thì mưa cũng hứa được như thế. Tỉ lệ tiếng tõm lặng dần về $p$. Lấy tỉ lệ ấy nhân với 400, ta được một số lặng dần về diện tích hồ.
 
-Cậu bé Oliver đếm tiếng tõm, ông Arthur đếm tiếng cạch, cho tới khi cả hai ngủ mất. Những con số dưới đây là do máy tính thả mưa bằng các số ngẫu nhiên:
+Cậu bé Oliver đếm tiếng tõm, ông Arthur đếm tiếng tách, cho tới khi cả hai ngủ mất. Những con số dưới đây là do máy tính thả mưa bằng các số ngẫu nhiên:
 
-| Số giọt | 400 lần tỉ lệ tiếng tõm | Lệch chưa tới, hai mươi lần được sai một |
+| Số giọt | 400 × tỉ lệ tiếng tõm | Lệch dưới (20 lần trượt nhiều nhất 1) |
 |---:|---:|---:|
 | 100 | 308,0 | 54,3 |
 | 1000 | 315,6 | 17,2 |
@@ -29,27 +29,27 @@ Cậu bé Oliver đếm tiếng tõm, ông Arthur đếm tiếng cạch, cho t�
 | 100 000 | 314,03 | 1,7 |
 | 1 000 000 | 314,18 | 0,54 |
 
-Cột cuối là lời hứa của Hoeffding ở truyện 10.3, đọc theo chiều ngược lại: với $n$ giọt và hai mươi lần được sai một, tỉ lệ lệch chưa tới $\sqrt{\frac{\ln40}{2n}}$, rồi nhân số ấy với 400.
+Cột cuối là lời hứa của Hoeffding ở truyện 10.3, đọc theo chiều ngược lại: với $n$ giọt và hai mươi lần chỉ được trượt một, tỉ lệ lệch chưa tới $\sqrt{\frac{\ln40}{2n}}$, rồi nhân số ấy với 400.
 
-Giáo sư Abel đã chọn cái hồ này rất cẩn thận, vì với hình tròn thì có thể kiểm tra đáp số. Bán kính là mười mét, nên diện tích là $\pi\cdot10\cdot10$, khoảng $314{,}16$ mét vuông. Mưa chưa từng nghe nói đến số $\pi$. Vậy mà mưa vẫn tìm ra các chữ số của nó, vì bốn lần tỉ lệ tiếng tõm lặng dần ở $\pi$.
+Hồ hình tròn, nên giáo sư Abel kiểm tra được đáp số. Bán kính là mười mét, nên diện tích là $\pi\cdot10\cdot10$, khoảng $314{,}16$ mét vuông. Mưa chưa từng nghe nói đến số $\pi$. Vậy mà mưa vẫn tìm ra các chữ số của nó, vì tỉ lệ tiếng tõm nhân với 4 thì lặng dần về $\pi$.
 
 ::: {.verse}
-**Cạch và tõm**
+**Tách và tõm**
 
 | Mưa rơi xuống sân đá,
 | Mưa rơi xuống mặt hồ.
 | Chỗ nào mưa cũng ghé,
-| Không cần đến họa đồ.
+| Đều như rây bột khô.
 |
-| Giọt này kêu tiếng cạch,
-| Giọt kia kêu tiếng tõm.
+| Giọt thì tách trên đá,
+| Giọt thì tõm, rồi im.
 | Đếm từng tiếng một thôi
 | Mà ra số cần tìm.
 |
 | Số ba rồi số một,
 | Số bốn mất nửa đêm.
-| "Số sau," ông Arthur bảo,
-| "Chờ tóc bạc trắng thêm."
+| Ông bảo: "Thêm số nữa,
+| Chờ tóc bạc trắng thêm."
 :::
 
 ## Mưa nhiều gấp trăm
@@ -58,17 +58,17 @@ Hãy nhìn lại cột cuối của bảng. Cứ xuống một hàng thì mưa n
 
 ![Hình 2. Ba trận mưa xuống cùng một cái hồ. Dải màu là lời hứa trong bảng. Trên trục ngang, mỗi vạch có số giọt gấp mười lần vạch trước.](figs/02-vi.svg)
 
-Nếu mỗi giây rơi một giọt thì mười triệu giọt mất 116 ngày. Khi ấy diện tích được biết tới chừng $0{,}17$ mét vuông, và hai mươi trận mưa như thế được sai một. Với một cái hồ tròn, làm thế thật là dại. Lấy thước dây đo bán kính thì chỉ một phút là xong, mà còn tốt hơn.
+Nếu mỗi giây đếm được một giọt thì mười nghìn giọt mất chưa tới ba giờ, và đáp số lệch chưa tới $5{,}4$ mét vuông, trừ ra nhiều nhất một trong hai mươi trận mưa như thế. Muốn diện tích chỉ còn lệch chừng $0{,}17$ mét vuông thì cần mười triệu giọt, tức 116 ngày. Với một cái hồ tròn, làm thế thật là dại. Lấy thước dây đo bán kính thì chỉ một phút là xong, mà còn tốt hơn.
 
 Vậy cách này để làm gì? Để dùng cho những cái hồ có hình dạng khác. Mưa không cần công thức của đường bờ. Chỉ cần có người nói được với từng giọt: ở trong hay ở ngoài.
 
 ## Đo chiều cao thay vì đếm tiếng tõm
 
-Cạnh hồ, gió đã dồn thành một đụn cát nhỏ giữa hai cây cọc cách nhau hai mét. Ở chỗ cách cọc thứ nhất $x$ mét, đụn cát cao $e^{-x^2}$ mét. Tức là cao $1$ mét ở cọc thứ nhất và chừng $2$ xăngtimét ở cọc thứ hai. Mặt bên của đụn cát, phần nằm dưới đường ấy, rộng bao nhiêu?
+Cạnh hồ, gió đã dồn thành một đụn cát nhỏ giữa hai cây cọc cách nhau hai mét. Ở chỗ cách cọc thứ nhất $x$ mét, đụn cát cao $e^{-x^2}$ mét. Tức là cao $1$ mét ở cọc thứ nhất và chừng $2$ xăngtimét ở cọc thứ hai. Mặt bên của đụn cát, tức là phần nằm giữa đường ấy và mặt đất, có diện tích bao nhiêu?
 
-Đó là diện tích dưới một đường cong, tức là một tích phân, và tích phân này nổi tiếng bướng bỉnh: không công thức nào ghép từ các hàm quen thuộc cho ra được nó. Có thể đặt quanh đụn cát một cái khung dài hai mét, cao một mét, rồi đếm những giọt rơi dưới đường cong. Nhưng một giọt chỉ biết nói "ở trong" hay "ở ngoài" thì đã bỏ phí mất một điều. Alice dùng nó khéo hơn. Hãy chọn ngẫu nhiên một chỗ $x$ giữa hai cọc rồi đo **chiều cao** tại đó. Trung bình của mọi chiều cao, nhân với chiều dài, chính là diện tích. Đụn cát có đúng bằng ấy cát như một chiếc hộp phẳng cùng chiều dài và có chiều cao trung bình.
+Đó là diện tích dưới một đường cong, tức là một tích phân, và tích phân này nổi tiếng bướng bỉnh: không công thức nào ghép từ các hàm quen thuộc cho ra được nó. Có thể đặt quanh đụn cát một cái khung dài hai mét, cao một mét, rồi đếm những giọt rơi dưới đường cong. Nhưng một giọt chỉ biết nói "ở trong" hay "ở ngoài" thì đã bỏ phí mất một điều. Alice dùng nó khéo hơn. Hãy chọn ngẫu nhiên một chỗ $x$ giữa hai cọc rồi đo **chiều cao** tại đó. Trung bình của mọi chiều cao, nhân với chiều dài, chính là diện tích. Mặt bên của đụn cát rộng đúng bằng một hình chữ nhật có cùng chiều dài và cao bằng chiều cao trung bình.
 
-![Hình 3. Mười hai chỗ chọn ngẫu nhiên và chiều cao tại đó. Chiếc hộp nét đứt cao bằng trung bình cộng của mười hai chiều cao.](figs/03-vi.svg)
+![Hình 3. Mười hai chỗ chọn ngẫu nhiên và chiều cao tại đó. Hình chữ nhật nét đứt cao bằng trung bình cộng của mười hai chiều cao.](figs/03-vi.svg)
 
 | Số chỗ đo | Trung bình chiều cao nhân 2 |
 |---:|---:|
@@ -78,7 +78,7 @@ Cạnh hồ, gió đã dồn thành một đụn cát nhỏ giữa hai cây cọ
 | 10 000 | 0,8880 |
 | 100 000 | 0,8855 |
 
-Giá trị đúng bắt đầu bằng $0{,}8821$. Luật mạnh nói rằng trung bình chiều cao lặng dần ở đó, vì các chiều cao độc lập với nhau và có kỳ vọng. Luật không nói rằng hàng nào cũng tốt hơn hàng trên, và hàng thứ hai quả thật kém hàng thứ nhất.
+Giá trị đúng bắt đầu bằng $0{,}8821$. (Giáo sư Abel tìm ra nó bằng một trăm dải mỏng, theo cách ở dưới.) Luật mạnh nói rằng trung bình chiều cao lặng dần về đó, vì các chiều cao độc lập với nhau và có kỳ vọng. Luật không nói rằng hàng nào cũng tốt hơn hàng trên, và hàng thứ hai quả thật kém hàng thứ nhất.
 
 Đo có hơn đếm không? Cả hai cách đều nhắm vào đúng con số cần tìm. Nhưng tiếng tõm được ghi là $0$ hoặc $1$, hai giá trị xa nhau hết mức, còn phần lớn chiều cao thì nằm đâu đó ở giữa. Phương sai của một chiều cao chưa bằng một nửa phương sai của một tiếng tõm: $0{,}119$ so với $0{,}247$. Vậy để có cùng độ lệch thường gặp, cách đo cần chưa tới một nửa số giọt.
 
@@ -90,51 +90,51 @@ Giá trị đúng bắt đầu bằng $0{,}8821$. Luật mạnh nói rằng trun
 
 Giáo sư Abel cắt chính đụn cát ấy thành mười dải rộng bằng nhau, nối các đỉnh bằng đoạn thẳng rồi cộng các dải lại. Ông được $0{,}8818$. Mười dải đã thắng một trăm nghìn giọt mưa.
 
-Dọc theo một đường, lưới chia đều tốt hơn mưa rất nhiều nếu đường cong trơn. Nhưng không phải cái gì cũng nằm dọc một đường. Cô thư ký muốn biết một giá trị trung bình tính trên mọi cách mà mười hành khách có thể đứng trên sàn đò, và đó là câu hỏi có một chiều, thậm chí hai chiều, cho mỗi hành khách. Lưới có mười vạch theo mỗi chiều thì cứ thêm một chiều là số điểm lại gấp mười:
+Dọc theo một đường, lưới chia đều tốt hơn mưa rất nhiều nếu đường cong trơn. Nhưng không phải trường hợp nào cũng chỉ là một chỗ trên một đường. Một chỗ trên đụn cát là một con số. Một chỗ trong sân là hai con số: cách bức tường này bao xa, cách bức tường kia bao xa. Ta nói trường hợp ấy có hai **chiều**. Cô thư ký thì muốn biết một giá trị trung bình tính trên mọi cách mà mười hành khách có thể đứng dọc lan can. Mỗi hành khách góp vào một con số, nên mỗi trường hợp có mười chiều. Lưới có mười vạch theo mỗi chiều thì cứ thêm một chiều là số điểm lại gấp mười:
 
-| Số chiều | Số điểm của lưới, mỗi chiều mười vạch | Số giọt để lệch chưa tới 0,01, hai mươi lần được sai một |
+| Số chiều | Số điểm của lưới, mỗi chiều mười vạch | Số giọt để lệch dưới 0,01 (20 lần trượt nhiều nhất 1) |
 |---:|---:|---:|
 | 1 | 10 | 18 445 |
 | 2 | 100 | 18 445 |
 | 3 | 1000 | 18 445 |
 | 10 | 10 000 000 000 | 18 445 |
 
-Cột cuối lại là con số của cô thư ký. Nó đúng cho trung bình của mọi giá trị nằm giữa $0$ và $1$, và không hỏi mỗi trường hợp có bao nhiêu chiều. Trong lời hứa của Hoeffding chỉ có số trường hợp và các cận. Mưa thì chậm, nhưng ở đâu cũng chậm như nhau. Khi có nhiều chiều, chậm như thế đã là nhanh.
+Cột cuối lại là con số của cô thư ký. Nó đúng cho trung bình của mọi giá trị nằm giữa $0$ và $1$, và không hỏi mỗi trường hợp có bao nhiêu chiều. Trong lời hứa của Hoeffding chỉ có số trường hợp và các cận. Lưới cũng có sai số, và bảng này không cho thấy điều đó: nó tùy vào chiều cao thay đổi êm hay gắt. Nhưng với mười chiều, ngay cái lưới thưa như thế cũng cần mười tỉ điểm, còn mưa chỉ cần 18 445 giọt.
 
 ![Hình 5. Mười vạch trên một đường và một trăm vạch trong một hình vuông. Bên cạnh là mười giọt và một trăm giọt. Lưới phải lớn lên theo mỗi chiều. Các giọt thì chỉ cần độc lập.](figs/05-vi.svg)
 
-## Khi mưa nói sai
+## Khi mưa nói dối
 
-Sang giờ thứ hai, Oliver thấy có quá nhiều tiếng cạch. Máng nước của phòng quản lý cảng bị dột. Cứ mười giọt thì một giọt không từ trời mà từ máng nước rơi xuống, và lúc nào cũng rơi trên đá, dọc chân tường.
+Sang giờ thứ hai, Oliver thấy có quá nhiều tiếng tách. Máng nước của phòng quản lý cảng bị dột. Cứ mười giọt thì một giọt không từ trời mà từ máng nước rơi xuống, và lúc nào cũng rơi trên đá, dọc chân tường.
 
-Khi ấy luật số lớn làm gì? Luật vẫn giữ lời. Tỉ lệ tiếng tõm lặng dần, và dải quanh nó hẹp lại. Nhưng xác suất nghe tiếng tõm bây giờ chỉ bằng $\frac9{10}$ lúc trước, và tỉ lệ lặng dần ở diện tích $0{,}9\cdot314{,}16\approx282{,}7$. Một triệu giọt cho ra $282{,}7$, rất chính xác, và sai cũng rất chính xác.
+Khi ấy luật số lớn ra sao? Luật vẫn giữ lời. Tỉ lệ tiếng tõm lặng dần, và dải quanh nó hẹp lại. Nhưng xác suất nghe tiếng tõm bây giờ chỉ bằng $\frac9{10}$ lúc trước, nên tỉ lệ nhân với 400 lặng dần về $0{,}9\cdot314{,}16\approx282{,}7$. Một triệu giọt cho ra $282{,}7$ mét vuông. Diện tích hồ thì vẫn là $314{,}16$.
 
 ![Hình 6. Mưa đều và mưa có máng nước dột. Cả hai đều lặng dần. Mưa thêm nữa cũng không chữa được đường bên dưới.](figs/06-vi.svg)
 
-Dải số cho biết trong đáp số còn bao nhiêu ngẫu nhiên. Nó không cho biết gì về một trận mưa rơi không đều, cũng không cho biết gì về những giọt không độc lập. Điều đó phải biết từ nơi khác, trước khi đếm.
+Dải số cho biết phần sai do may rủi còn bao nhiêu. Nó không cho biết gì về một trận mưa rơi không đều, cũng không cho biết gì về những giọt không độc lập. Điều đó phải biết từ nơi khác, trước khi đếm.
 
-Ngoài ra còn cần có cận. Hãy chọn chỗ $x$ giữa $0$ và $1$, và lấy chiều cao $\frac1{\sqrt x\,\sqrt[4]x}$. Chiều cao này có kỳ vọng, đó là $4$, nên trung bình cộng lặng dần ở đấy. Nhưng gần $0$ thì chiều cao vượt qua mọi cận. Tại $x=0{,}0001$ nó bằng $1000$. Một giọt hiếm hoi cũng đủ hất trung bình cộng đi xa, và không vẽ được dải nào theo kiểu Hoeffding.
+Dải số còn cần biết trước các cận của chiều cao. Nếu ở gần một chỗ nào đó đường cong vọt lên mãi không ngừng thì chiều cao vẫn có thể có kỳ vọng, và khi ấy trung bình cộng vẫn lặng dần về đó. Nhưng một giọt hiếm hoi rơi gần chỗ ấy cũng đủ hất trung bình cộng đi xa, và không vẽ được dải nào theo kiểu Hoeffding.
 
 ## Con đường đã đi
 
-![Hình 7. Từ con số cần tìm đến một con số có kèm dải. Các điều kiện được ghi bên cạnh bước cần đến chúng.](figs/07-vi.svg)
+![Hình 7. Từ con số cần tìm đến một con số có kèm dải. Phía trên ghi điều các giọt phải có, phía dưới ghi điều dải sai số cần đến.](figs/07-vi.svg)
 
 ::: {.verse}
 **Đo bằng mưa**
 
-| Số cần tìm, hãy nghĩ xem
-| Là trung bình của thứ đem đo nhiều.
-| Mưa rơi khắp chốn cho đều,
-| Đếm xong hãy viết kèm theo độ nhòe.
-| Muốn thêm một chữ số khoe,
-| Trăm lần mưa nữa, ngồi nghe suốt mùa.
-| Máng kia dột suốt cơn mưa,
-| Càng mưa càng chắc, mà chưa đúng nào.
+| Số cần tìm, hãy coi là
+| Trung bình của thứ đo qua nhiều lần.
+| Mưa rơi đều khắp xa gần,
+| Đo xong hãy viết kèm phần lệch đi.
+| Thêm chiều chẳng tốn thêm gì,
+| Thêm con số lẻ, mưa thì gấp trăm.
+| Máng kia dột xuống âm thầm,
+| Mưa thêm, số vẫn cứ nhầm y nguyên.
 :::
 
-Buổi sáng cô thư ký điền vào hàng trống: "314, xê xích một nửa, đo bằng mưa." Rồi cô hỏi đường bờ của cả vịnh trông ra sao. Cô không cần diện tích. Cô cần chính đường ấy.
+Buổi sáng, với mười nghìn giọt mưa đã đếm, cô thư ký điền vào hàng trống: "314, hơn kém 6 mét vuông, đo bằng mưa." Rồi cô hỏi đường bờ của cả vịnh trông ra sao. Cô không cần diện tích. Cô cần chính đường ấy.
 
-Ông Arthur xoay đồng xu trong tay. Một đường thì ở chỗ nào cũng có một chiều cao, còn một đồng xu chỉ có hai mặt. "Cô có phiền không," ông hỏi, "nếu tôi vẽ nó bằng những lần tung?"
+Ông Arthur xoay đồng xu trong tay. Một đường thì ở chỗ nào cũng có một chiều cao, còn một đồng xu chỉ có hai mặt. "Cô cho tôi vẽ nó bằng cách tung đồng xu nhé?" ông hỏi.
 
 ## Bí mật toán học
 
@@ -156,8 +156,8 @@ Vì sao điều này đúng? Với một chỗ $U$, kỳ vọng của $g(U)$, t�
 
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| Xác suất là một diện tích | Tiếng cạch và tiếng tõm | Đo những hình không có công thức |
-| Chiều cao trung bình nhân chiều dài | Đụn cát và chiếc hộp phẳng | Tìm diện tích dưới đường cong |
+| Xác suất là một diện tích | Tiếng tách và tiếng tõm | Đo những hình không có công thức |
+| Chiều cao trung bình nhân chiều dài | Đụn cát và hình chữ nhật | Tìm diện tích dưới đường cong |
 | Đo thay vì đếm | Hai đống kết quả, một đống hẹp hơn | Cùng độ lệch mà bớt một nửa công |
 | Mưa nhiều gấp trăm | Thêm một chữ số thập phân | Biết cái giá phải trả |
 | Bao nhiêu chiều cũng được | Lưới lớn lên, mưa thì không | Bài toán có nhiều ẩn số |
@@ -165,12 +165,12 @@ Vì sao điều này đúng? Với một chỗ $U$, kỳ vọng của $g(U)$, t�
 
 ## Thử nghĩ xem
 
-1. Trong một cái sân 100 mét vuông, 250 trên 1000 giọt mưa rơi xuống luống hoa. Bạn ước lượng luống hoa rộng bao nhiêu? Con số ấy có thể lệch đến đâu, nếu hai mươi lần được sai một? (Trong bảng, với 1000 giọt và 400 mét vuông, số ấy là $17{,}2$.)
+1. Trong một cái sân 100 mét vuông, 250 trên 1000 giọt mưa rơi xuống luống hoa. Bạn ước lượng luống hoa rộng bao nhiêu? Con số ấy có thể lệch đến đâu, nếu hai mươi lần chỉ được trượt một? (Trong bảng, với 1000 giọt và 400 mét vuông, số ấy là $17{,}2$.)
 2. Tìm diện tích đụn cát thế nào nếu cái khung dài hai mét và cao *hai* mét? Lấy khung rộng hơn mức cần thiết có phải là ý hay không?
-3. Một máy tính lấy các giọt mưa từ một danh sách số ngẫu nhiên, và cứ sau 1000 số thì danh sách lặp lại từ đầu. Máy thả một triệu giọt. Đáp số tốt đến đâu?
+3. Một máy tính lấy các giọt mưa từ một dãy số ngẫu nhiên, và cứ sau 1000 số thì dãy lặp lại từ đầu. Máy thả một triệu giọt. Đáp số tốt đến đâu?
 
 ::: {.answers}
-**Lời giải.** 1. Khoảng 25 mét vuông. Dải sai số bằng một phần tư của trường hợp 400 mét vuông, tức khoảng $4{,}3$. 2. Đếm tỉ lệ giọt rơi dưới đường cong rồi nhân với diện tích khung là $4$. Về lâu về dài vẫn đúng, nhưng ít giọt trúng hơn, tỉ lệ lại nhân với số lớn hơn, nên kết quả lệch nhiều hơn. 3. Chỉ tốt bằng một vòng của danh sách. Các giọt về sau là bản chép chứ không phải những trường hợp độc lập, và một triệu giọt ấy không biết gì hơn vòng đầu tiên.
+**Lời giải.** 1. Khoảng 25 mét vuông. Dải sai số bằng một phần tư của trường hợp 400 mét vuông, tức khoảng $4{,}3$. 2. Đếm tỉ lệ giọt rơi dưới đường cong rồi nhân với diện tích khung là $4$. Về lâu về dài vẫn đúng, nhưng ít giọt trúng hơn, tỉ lệ lại nhân với số lớn hơn, nên kết quả lệch nhiều hơn. 3. Chỉ tốt bằng một vòng của dãy số. Các giọt về sau là bản chép chứ không phải những trường hợp độc lập, và một triệu giọt ấy không biết gì hơn vòng đầu tiên.
 :::
 
 ## Ghi chú lịch sử
