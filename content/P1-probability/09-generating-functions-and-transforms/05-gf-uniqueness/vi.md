@@ -15,7 +15,7 @@ Oliver nhặt lên. Cậu xoay con thứ nhất, xoay con kia, rồi xoay lại 
 
 ## Ba mươi sáu cặp
 
-Bạn thử đoán trước nhé. Một con có mặt $8$, con kia có hai mặt $2$, và chẳng con nào có mặt $7$. Xúc xắc như thế có cho các tổng từ $2$ đến $12$ thường xuyên như hai con bình thường không? Oliver tin chắc là không. Cậu đã cầm sẵn bút để gạch dòng chữ của ông giữ kho.
+Bạn thử đoán trước nhé. Một con có mặt $8$, con kia có hai mặt $2$, và chẳng con nào có mặt $7$. Với hai con như thế, các tổng từ $2$ đến $12$ có ra đều như với hai con thường không? Oliver tin chắc là không. Cậu đã cầm sẵn bút để gạch dòng chữ của ông giữ kho.
 
 Alice thì lập bảng. Mỗi con có sáu mặt, và ta coi các mặt có khả năng như nhau. Hai con độc lập với nhau. Vậy mỗi cặp trong $36$ cặp có xác suất $\frac1{36}$:
 
@@ -34,9 +34,9 @@ Giờ ta đếm. Số $2$ có mặt một lần, số $3$ hai lần, số $4$ ba
 
 Oliver đặt bút xuống. Cuốn sổ đúng, đúng từng tổng một. Nhưng đếm thì chỉ biết là đúng, chứ không biết vì sao, cũng không biết còn những con xúc xắc nào khác có thể nấp sau một mặt đồng hồ như thế.
 
-## Máy tính bỏ túi gợi ý trước
+## Máy tính gợi ý trước
 
-Móc áo biết nhiều hơn cái bảng. Ở truyện 9.2 ta đã nhân móc áo của một con xúc xắc thường với chính nó, và tại $s=10$ thì máy tính bỏ túi làm được: $111\,111^2=12\,345\,654\,321$. Các chữ số chính là số cách.
+Móc áo biết nhiều hơn cái bảng. Ở truyện 9.2 ta đã nhân móc áo của một con xúc xắc thường với chính nó, và tại $s=10$ thì máy tính làm giúp ta: $111\,111^2=12\,345\,654\,321$. Các chữ số chính là số cách.
 
 Hai con xúc xắc lạ thì cho gì? Con nhỏ có một mặt $1$, hai mặt $2$, hai mặt $3$ và một mặt $4$. Viết thành chữ số, từ mặt $4$ xuống mặt $1$, ta được $1221$. Con lớn có mỗi thứ một mặt $8$, $6$, $5$, $4$, $3$, $1$, và không có mặt $7$ hay $2$, nên ta được $10\,111\,101$. Đem nhân:
 
@@ -54,7 +54,7 @@ Liệu có làm thế được với cả chiếc móc áo, cho mọi $s$ chứ 
 
 $$1+s+s^2+s^3+s^4+s^5=(1+s)(1+s^2+s^4)$$
 
-Ngoặc cuối cùng cũng tách được. Đó là $(1+s^2)^2-s^2$, hiệu của hai bình phương, nên bằng $(1+s+s^2)(1-s+s^2)$. Tất cả gộp lại, xúc xắc thường gồm bốn thừa số:
+Ngoặc cuối cùng cũng tách được. Đó là $(1+s^2)^2-s^2$, hiệu của hai bình phương. Theo quy tắc $a^2-b^2=(a+b)(a-b)$, ngoặc ấy bằng $(1+s+s^2)(1-s+s^2)$. Tất cả gộp lại, xúc xắc thường gồm bốn thừa số:
 
 $$s\cdot(1+s)\cdot(1+s+s^2)\cdot(1-s+s^2)$$
 
@@ -79,28 +79,28 @@ $$s(1+s)(1+s+s^2)=s+2s^2+2s^3+s^4$$
 
 $$s+s^3+s^4+s^5+s^6+s^8$$
 
-Đó là $1,3,4,5,6,8$. Đáng lẽ chỗ này có thể hỏng, vì tấm bìa có dấu trừ, mà xúc xắc thì không thể có âm một mặt. Nhưng các thẻ còn lại đều là $0$ hoặc $1$.
+Đó là $1,3,4,5,6,8$. Chỗ này rất dễ hỏng: tấm bìa có dấu trừ, mà xúc xắc thì làm gì có mặt nào xuất hiện $-1$ lần. Nhưng các thẻ còn lại đều là $0$ hoặc $1$.
 
 ![Hình 3. Tám tấm bìa, chia theo hai cách. Chỉ hai tấm màu cam là được chọn chỗ.](figs/03-vi.svg)
 
-Vậy hai con xúc xắc lạ không phải là chuyện tình cờ, và nếu các mặt bắt đầu từ số $1$ thì không có cặp thứ ba. Có một điều ta tạm tin: bốn tấm bìa ấy không cắt nhỏ hơn được nữa bằng các số nguyên. Nhờ vậy mọi con xúc xắc loại này đều đúng là một nhóm của những tấm bìa kia. Chứng minh có trong bài báo ở phần ghi chú cuối truyện.
+Vậy hai con xúc xắc lạ không phải là chuyện tình cờ, và nếu các mặt bắt đầu từ số $1$ thì không có cặp thứ ba. Có hai điều ta tạm tin. Bốn tấm bìa ấy không tách tiếp được thành các thừa số nhỏ hơn có hệ số nguyên. Và cả cái tích lớn chỉ tách được thành những tấm bìa nhỏ nhất theo một cách, giống như $12$ lúc nào cũng cho $2$, $2$ và $3$. Nhờ vậy, mọi con xúc xắc loại này đều là một nhóm của những tấm bìa kia. Chứng minh có trong bài báo ở phần ghi chú cuối truyện.
 
 ::: {.verse}
 **Hai con xúc xắc sau tấm sắt**
 
-| Người ta chỉ ngó mặt ngoài,
-| Ghi luôn vào sổ: "Cả hai thường mà."
-| Cửa rơi, hai đứa lăn ra:
-| Đứa mang số tám, đứa ba, hai nhiều.
-| Nào ai nói dối một điều?
-| Tổng nào trong sổ cũng đều đúng y.
+| Nghe lăn lộp cộp, bên ngoài
+| Ông ghi vào sổ: "Cả hai thường mà."
+| Nào ai hỏi đến bọn ta:
+| Đây thì mặt tám, đó là đôi hai.
+| Cửa rơi mới rõ hình hài,
+| Nhưng bao tổng cũ chẳng sai tổng nào.
 :::
 
 ## Điều mặt đồng hồ không thể nói
 
-Ông giữ kho nhìn chữ "chứng minh" như người ta nhìn một vết mực trên áo. Cuốn sổ đã cho thấy điều gì? Rằng các tổng hiện ra thường xuyên như với hai con xúc xắc thường, và điều đó đến giờ vẫn đúng. Nhưng hàm của tổng chỉ biết cái tổng, chẳng biết gì về từng số hạng. Một cuốn sổ ghi cả triệu lần kéo cũng không cho biết gì hơn.
+Ông giữ kho nhìn chữ "chứng minh" như người ta nhìn một vết mực trên áo. Cuốn sổ đã cho thấy điều gì? Rằng mỗi tổng ra nhiều ít y như với hai con xúc xắc thường, và điều đó đến giờ vẫn đúng. Nhưng hàm sinh của tổng không xác định được hai số hạng. Có đến hai cặp xúc xắc khác nhau cùng khớp với hàm này. Một cuốn sổ ghi cả triệu lần kéo cũng không cho biết gì hơn.
 
-Muốn phân biệt, ta phải hỏi một câu không dính đến tổng. Hai con ra cùng một số thì có thường xuyên không? Với xúc xắc thường có sáu cặp như thế, từ $1$ và $1$ đến $6$ và $6$. Với hai con lạ, $1$ và $1$ là một cặp, hai mặt $3$ của con nhỏ gặp mặt $3$ của con lớn thành hai cặp, $4$ và $4$ thêm một cặp nữa.
+Muốn phân biệt, ta phải hỏi một câu không dính đến tổng. Hai con ra cùng một số thì nhiều hay ít? Với xúc xắc thường có sáu cặp như thế, từ $1$ và $1$ đến $6$ và $6$. Với hai con lạ, $1$ và $1$ là một cặp, hai mặt $3$ của con nhỏ gặp mặt $3$ của con lớn thành hai cặp, $4$ và $4$ thêm một cặp nữa.
 
 | | Hai con thường | Hai con lạ |
 |---|---:|---:|
@@ -114,15 +114,15 @@ Vậy trong một trò chơi chỉ tính tổng, cứ dùng hai con lạ, chẳn
 
 ## Một đường cong, một phân phối
 
-Từ nãy đến giờ ta vẫn dùng một điều: cùng một hàm thì cùng một bảng. Với các số đếm, ta biết điều này từ truyện 9.1, nơi người ta gỡ từng tấm thẻ khỏi móc áo ở gần $s=0$. Với những đường cong của truyện 9.4 thì không có thẻ nào để gỡ. Thế nhưng điều ấy vẫn đúng. **Nếu hai biến ngẫu nhiên có cùng hàm sinh mômen trên một khoảng quanh $0$, và hàm này hữu hạn ở đó, thì chúng có cùng phân phối.** Chứng minh cần những công cụ khác, sẽ có trong tập P3, chương 6. Ở đây ta tạm tin.
+Từ nãy đến giờ ta vẫn dùng một điều: cùng một hàm thì cùng một bảng. Với các biến đếm, ta biết điều này từ truyện 9.1, nơi người ta gỡ từng tấm thẻ khỏi móc áo ở gần $s=0$. Với những đường cong của truyện 9.4 thì không có thẻ nào để gỡ. Thế nhưng điều ấy vẫn đúng. **Nếu hai biến ngẫu nhiên có cùng hàm sinh mômen trên một khoảng quanh $0$, và hàm này hữu hạn ở đó, thì chúng có cùng phân phối.** Chứng minh cần những công cụ khác, sẽ có trong tập P3, chương 6. Ở đây ta tạm tin.
 
-Nhờ vậy, việc tính tổng trở nên ngắn gọn. Có hai sai số nhỏ, độc lập, mỗi sai số theo ngọn đồi có kỳ vọng $0$ và phương sai $1$. Tổng của chúng có phân phối nào? Ở truyện 9.4, ngọn đồi này có hàm $e^{t^2/2}$. Tích của hai hàm như thế là $e^{t^2}$. Hàm này ta cũng biết mặt: đó là hàm của ngọn đồi có kỳ vọng $0$ và phương sai $2$. Vậy tổng có đúng phân phối ấy. Hai ngọn đồi cộng lại thành một ngọn đồi, rộng gấp $\sqrt2$ lần, mà chẳng ai phải trượt đường cong này dọc theo đường cong kia.
+Nhờ vậy, việc tính tổng trở nên ngắn gọn. Có hai sai số nhỏ, độc lập, mỗi sai số theo ngọn đồi có kỳ vọng $0$ và phương sai $1$. Tổng của chúng có phân phối nào? Ở truyện 9.4, ngọn đồi này có hàm sinh mômen $e^{t^2/2}$. Tích của hai hàm như thế là $e^{t^2}$. Hàm này ta cũng gặp rồi: đó là hàm sinh mômen của ngọn đồi có kỳ vọng $0$ và phương sai $2$. Vậy tổng có đúng phân phối ấy. Hai ngọn đồi cộng lại thành một ngọn đồi, rộng gấp $\sqrt2$ lần.
 
 ![Hình 5. Xanh: ngọn đồi của một sai số. Cam: ngọn đồi của tổng hai sai số độc lập, có phương sai 2.](figs/05-vi.svg)
 
-Điều kiện "hữu hạn quanh số $0$" không phải để cho đủ lệ bộ. Cho $Z$ theo ngọn đồi, và lấy $X=e^Z$. Trung bình của $X^j$ là trung bình của $e^{jZ}$, tức là hàm của ngọn đồi tại $t=j$, nên bằng $e^{j^2/2}$. Có một phân phối khác, với độ dày gợn sóng, mà trung bình của $X$, của $X^2$, của $X^3$ và của mọi lũy thừa sau đó đều y hệt. Tất cả những trung bình ấy gộp lại vẫn chưa xác định được phân phối. Hàm sinh mômen của $X$ là vô hạn với mọi $t>0$, giống như của hội đồng trong truyện 9.4. Phép tính có trong sách tra cứu, mục 9.5.
+Điều kiện "hữu hạn quanh số $0$" không phải để cho đủ lệ bộ. Cho $Z$ theo ngọn đồi, và lấy $X=e^Z$. Kỳ vọng của $X^j$ là kỳ vọng của $e^{jZ}$, tức là hàm sinh mômen của ngọn đồi tại $t=j$, nên bằng $e^{j^2/2}$. Có một phân phối khác, với độ dày gợn sóng, mà kỳ vọng của $X$, của $X^2$, của $X^3$ và của mọi lũy thừa sau đó đều y hệt. Vậy tất cả những kỳ vọng ấy gộp lại vẫn chưa xác định được phân phối. Ở đây điều kiện bị vi phạm: $e^{tX}$ là hàm mũ của một hàm mũ, tăng nhanh đến nỗi kỳ vọng là vô hạn với mọi $t>0$. Phép tính có trong sách tra cứu, mục 9.5.
 
-![Hình 6. Hai phân phối khác nhau. Trung bình của X, của X bình phương và của mọi lũy thừa sau đó đều bằng nhau.](figs/06-vi.svg)
+![Hình 6. Phân phối của X, tức là e mũ Z, và một phân phối khác. Kỳ vọng của X, của X bình phương và của mọi lũy thừa sau đó đều bằng nhau.](figs/06-vi.svg)
 
 ## Con đường đã đi
 
@@ -130,21 +130,21 @@ Nhờ vậy, việc tính tổng trở nên ngắn gọn. Có hai sai số nhỏ
 
 Oliver vặn ốc lắp lại cánh cửa, bên trong vẫn là hai con xúc xắc lạ. Ông giữ kho tự tay gạch mấy chữ cuối của mình. Bây giờ dòng ấy là: "Hai con xúc xắc. Các tổng khớp với hai con thường." Ông còn gắn lên cửa một tấm biển mới, ghi đủ các mặt của cả hai con cho ai cũng đọc được.
 
-Đến chiều thì cả thị trấn đều hay chuyện, và một trăm lá thư nằm trên tấm thảm trước cửa. Thư nào cũng hỏi cái tổng của người viết có công bằng không. Ông giữ kho không thể viết một trăm lá thư trả lời trong một buổi tối. Nhưng ông có hai con dấu, "có lẽ có" và "có lẽ không", một đồng xu, và cho con dấu "có lẽ có" thì có một hộp mực nhỏ đủ đóng $74$ lần. Chừng ấy mực có đủ không? Và một buổi tối không đủ mực thì hiếm đến mức nào?
+Đến chiều thì cả thị trấn đều hay chuyện, và một trăm lá thư nằm trên tấm thảm trước cửa. Ai cũng hỏi lần kéo của mình có công bằng không. Ông giữ kho không thể viết một trăm lá thư trả lời trong một buổi tối. Nhưng ông có hai con dấu, "có lẽ có" và "có lẽ không", và một đồng xu. Riêng con dấu "có lẽ có" chỉ có một hộp mực nhỏ, đủ đóng $74$ lần. Chừng ấy mực có đủ không? Và một buổi tối không đủ mực thì hiếm đến mức nào?
 
 ## Bí mật toán học
 
-> **Số đếm:** nếu $G_X(s)=G_Y(s)$ với mọi $s$ trong một khoảng quanh $0$ thì $X$ và $Y$ có cùng một bảng xác suất.
+> **Biến đếm:** nếu $G_X(s)=G_Y(s)$ với mọi $s$ trong một khoảng quanh $0$ thì $X$ và $Y$ có cùng một bảng xác suất.
 >
 > **Tính duy nhất:** nếu $M_X(t)=M_Y(t)<\infty$ với mọi $t$ thỏa $-h<t<h$, với một số $h>0$ nào đó, thì $X$ và $Y$ có cùng phân phối. (Ở đây không chứng minh.)
 >
 > **Không bỏ được điều kiện:** có hai phân phối khác nhau mà các mômen $\mathbb E[X^j]$ hữu hạn và bằng nhau với mọi $j=0,1,2,\dots$
 >
-> **Cách dùng:** tính hàm của một tổng các số hạng độc lập dưới dạng tích, rồi xem phân phối nào có hàm ấy. Tổng của các biến chuẩn độc lập là biến chuẩn. Các kỳ vọng cộng lại, các phương sai cũng cộng lại.
+> **Cách dùng:** tính hàm sinh của một tổng các số hạng độc lập dưới dạng tích, rồi xem phân phối nào có hàm ấy. Tổng của các biến chuẩn độc lập là biến chuẩn. Các kỳ vọng cộng lại, các phương sai cũng cộng lại.
 >
 > **Xúc xắc lạ:** cho hai con xúc xắc, mỗi con có sáu mặt đồng khả năng, trên mặt là các số nguyên từ $1$ trở lên. Nếu tổng của chúng có phân phối như hai con thường thì hoặc cả hai là xúc xắc thường, hoặc chúng là $1,2,2,3,3,4$ và $1,3,4,5,6,8$.
 
-Cách đọc các ký hiệu: $<\infty$ nghĩa là "hữu hạn". Khi hàm của hai tổng bằng nhau, ta biết về phân phối của hai tổng, chứ không biết gì về từng số hạng. Thời gian chờ đến khi chuông reo đủ $n$ lần có hàm $\frac1{(1-3t)^n}$. Đó là hàm của phân phối gamma ở chương 6, nên thời gian chờ này có phân phối gamma.
+Cách đọc các ký hiệu: $<\infty$ nghĩa là "hữu hạn". Khi hai tổng có cùng hàm sinh, chúng có cùng phân phối. Từng số hạng thì vẫn có thể khác nhau. Thời gian chờ đến khi chuông reo đủ $n$ lần có hàm sinh mômen $\frac1{(1-3t)^n}$. Phân phối của một tổng các lần chờ như thế gọi là phân phối gamma (chương 6), và đây chính là hàm sinh mômen của phân phối ấy.
 
 ## Sổ tay của Alice
 

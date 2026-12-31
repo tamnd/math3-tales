@@ -13,7 +13,7 @@ TEXT = {
     'en': dict(
         door='the door', two='the two dice', usual='two usual dice', odd='the odd dice', small='the small die', large='the large die',
         heap=['die 1', 'die 2'], faces='faces', one='one error, variance 1', two_hills='the sum, variance 2', thick='thickness',
-        smooth='one law', wave='the other law',
+        smooth='X = e to the Z', wave='another law',
         road=[('36 pairs', 'the same numbers of ways'), ('Two products', '1221 × 10,111,101'), ('Eight cards', 'two of them are free'),
               ('Other questions', 'equal numbers differ'), ('Same curve', 'the same law'), ('A condition', 'finite around 0')],
         titles=['The door of the cupboard lies on the floor, two dice lie beside it, and Oliver, Alice and the archivist look at them',
@@ -26,7 +26,7 @@ TEXT = {
     'vi': dict(
         door='cánh cửa tủ', two='hai con xúc xắc', usual='hai con xúc xắc thường', odd='hai con xúc xắc lạ', small='con nhỏ', large='con lớn',
         heap=['con thứ nhất', 'con thứ hai'], faces='các mặt', one='một sai số, phương sai 1', two_hills='tổng, phương sai 2', thick='độ dày',
-        smooth='phân phối này', wave='phân phối kia',
+        smooth='X = e mũ Z', wave='một phân phối khác',
         road=[('36 cặp', 'số cách bằng nhau'), ('Hai tích bằng nhau', '1221 × 10 111 101'), ('Tám tấm bìa', 'hai tấm được chọn chỗ'),
               ('Hỏi câu khác', 'cặp số giống nhau thì khác'), ('Cùng đường cong', 'cùng phân phối'), ('Một điều kiện', 'hữu hạn quanh số 0')],
         titles=['Cánh cửa tủ nằm trên sàn, bên cạnh là hai con xúc xắc, Oliver, Alice và ông giữ kho đứng nhìn',
@@ -67,7 +67,7 @@ def draw(lang, t, num):
     s.poly([(150, 306), (330, 306), (366, 262), (186, 262)], '#dcbf90', INK, 2.5)
     s.ring(262, 283, 34, 13, INK, 2, '')
     s.rect(300, 274, 26, 5, INK, r=2)
-    s.text(250, 252, t['door'], size=15)
+    s.text(240, 326, t['door'], size=15)
     for x, k in ((420, 3), (478, 8)):
         face(s, x, 268, 38, k)
     s.text(470, 326, t['two'], size=15)

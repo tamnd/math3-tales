@@ -54,7 +54,7 @@ Can one do the same with whole hangers, for each $s$ and not only for $10$? We l
 
 $$1+s+s^2+s^3+s^4+s^5=(1+s)(1+s^2+s^4)$$
 
-The last bracket falls apart too. It is $(1+s^2)^2-s^2$, a difference of two squares, and so it is $(1+s+s^2)(1-s+s^2)$. Altogether a usual die consists of four factors:
+The last bracket falls apart too. It is $(1+s^2)^2-s^2$, a difference of two squares. The rule $a^2-b^2=(a+b)(a-b)$ turns it into $(1+s+s^2)(1-s+s^2)$. Altogether a usual die consists of four factors:
 
 $$s\cdot(1+s)\cdot(1+s+s^2)\cdot(1-s+s^2)$$
 
@@ -83,7 +83,7 @@ These are $1,3,4,5,6,8$. It could have gone wrong here, because the card has a m
 
 ![Figure 3. The eight cards, shared in two ways. Only the two orange cards have a choice.](figs/03-en.svg)
 
-So the odd dice are no accident, and there is no third pair with faces from $1$ on. One thing we take on trust: that the four cards cannot be cut into still smaller ones with whole numbers. Then every such die really is a heap of these cards. The article in the note at the end has the proof.
+So the odd dice are no accident, and there is no third pair with faces from $1$ on. Two things we take on trust. The four cards cannot be cut into still smaller ones with whole numbers. And the whole product can be cut into such smallest cards in only one way, as $12$ always gives $2$, $2$ and $3$. Then every such die is a heap of these cards. The article in the note at the end has the proof.
 
 ::: {.verse}
 **The Dice Behind the Plate**
@@ -94,13 +94,13 @@ So the odd dice are no accident, and there is no third pair with faces from $1$ 
 | And called us usual in the town.
 | One has an eight. One has two twos.
 | The door is off, and that is news.
-| But did we lie to you? Not we!
-| We showed the sum for all to see.
+| We told no lie. Each sum was true,
+| And every one we showed to you.
 :::
 
 ## What the dial could not tell
 
-The archivist looked at the word "Proved" as one looks at a stain. What had the register shown? It had shown that the sums come as often as with two usual dice, and this is still true. But the function of the sum knows the sum, and nothing about the two terms. A register with a million pulls would not have found out more.
+The archivist looked at the word "Proved" as one looks at a stain. What had the register shown? It had shown that the sums come as often as with two usual dice, and this is still true. But the function of the sum does not fix the two terms. Two different pairs of dice fit it. A register with a million pulls would not have found out more.
 
 One can tell the dice apart by a question that is not about the sum. How often do both dice show the same number? With usual dice there are six such pairs, $1$ and $1$ up to $6$ and $6$. With the odd dice, $1$ and $1$ is one pair, the two $3$ of the small die meet the $3$ of the large one, and $4$ and $4$ is one more.
 
@@ -118,13 +118,13 @@ So in a game that counts only sums, one may use the odd dice and nobody loses by
 
 We have used one thing all the time: the same function means the same table. For counts we know it from tale 9.1, where one takes the tickets off the hanger near $s=0$. For the curves of tale 9.4 there are no tickets to take off. But it is still true. **If two variables have the same moment generating function in a piece around $0$, and it is finite there, then they have the same law.** The proof needs other tools and comes in volume P3, chapter 6. We take it on trust here.
 
-This makes sums short. Two small errors are independent, and each follows the hill with the mean $0$ and the variance $1$. What law has their sum? In tale 9.4 this hill had the function $e^{t^2/2}$. The product of two such functions is $e^{t^2}$. We know this one as well: it belongs to the hill with the mean $0$ and the variance $2$. So the sum has exactly this law. Two hills add up to a hill, which is $\sqrt2$ times as wide, and nobody slid one curve along the other.
+This makes sums short. Two small errors are independent, and each follows the hill with the mean $0$ and the variance $1$. What law has their sum? In tale 9.4 this hill had the function $e^{t^2/2}$. The product of two such functions is $e^{t^2}$. We know this one as well: it belongs to the hill with the mean $0$ and the variance $2$. So the sum has exactly this law. Two hills add up to a hill, which is $\sqrt2$ times as wide.
 
 ![Figure 5. Blue: the hill of one error. Orange: the hill of the sum of two independent errors, with the variance 2.](figs/05-en.svg)
 
-The condition "finite around $0$" does its work. Let $Z$ follow the hill, and take $X=e^Z$. The mean of $X^j$ is the mean of $e^{jZ}$, and that is the function of the hill at $t=j$, so $e^{j^2/2}$. There is another law, with a wavy density, that has the same mean of $X$, of $X^2$, of $X^3$, and of all further powers. All these means together do not fix the law. The function of $X$ is infinite for each $t>0$, like that of the council in tale 9.4. The handbook, section 9.5, has the calculation.
+The condition "finite around $0$" is needed. Let $Z$ follow the hill, and take $X=e^Z$. The mean of $X^j$ is the mean of $e^{jZ}$, and that is the function of the hill at $t=j$, so $e^{j^2/2}$. There is another law, with a wavy thickness, that has the same mean of $X$, of $X^2$, of $X^3$, and of all further powers. So all these means together do not fix the law. The condition fails here: $e^{tX}$ is an exponential of an exponential, and this grows so fast that its mean is infinite for each $t>0$. The calculation is in the handbook, section 9.5.
 
-![Figure 6. Two different laws. The means of X, of X squared and of all further powers are the same for both.](figs/06-en.svg)
+![Figure 6. The law of X, the exponential of Z, and another law. The means of X, of X squared and of all further powers are the same for both.](figs/06-en.svg)
 
 ## The road so far
 
@@ -146,7 +146,7 @@ By the evening the whole town knew, and a hundred letters lay on the mat. Each a
 >
 > **Odd dice:** let two dice have six equally likely faces each, with whole numbers from $1$ on. If their sum has the law of two usual dice, then either both are usual, or they are $1,2,2,3,3,4$ and $1,3,4,5,6,8$.
 
-How to read the signs: $<\infty$ means "is finite". The equality of the functions of two sums says something about the laws of the sums, and nothing about the single terms. The waiting time until the bell has rung $n$ times has the function $\frac1{(1-3t)^n}$. This is the function of the gamma law of chapter 6, so the waiting time has this law.
+How to read the signs: $<\infty$ means "is finite". If the functions of two sums are equal, the sums have the same law. The single terms may still have different laws. The waiting time until the bell has rung $n$ times has the function $\frac1{(1-3t)^n}$. The law of such a sum of waits is called the gamma law (chapter 6), and this is its function.
 
 ## Alice's notebook
 
@@ -157,7 +157,7 @@ How to read the signs: $<\infty$ means "is finite". The equality of the function
 | Value at $1$ | The number of faces is $6$ | See which cards have no choice |
 | The sum hides its terms | The dial in front of the plate | Know what a register can show |
 | Recognize the product | Two hills give a hill | Find the law of a sum in one line |
-| Equal moments are too little | The wavy density | Remember "finite around $0$" |
+| Equal moments are too little | The wavy thickness | Remember "finite around $0$" |
 
 ## Think about it
 
