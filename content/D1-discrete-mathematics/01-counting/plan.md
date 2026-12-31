@@ -33,4 +33,4 @@ All six tales take place on one day, the Day of the Two Counts, which is the las
 | 1.6 | The number of people with an odd number of handshakes is always even | It depends on the party | Each handshake changes two people from even to odd or back |
 | 1.6 | An even sum does not prove that such a party exists | If the parity is right, the numbers are right | Four guests with 3, 3, 1 and 1 |
 | 1.6 | The same count works for bridges and banks | Fourteen reported bridges are fourteen bridges | The list of the town hall, and the reason why the town counts twice |
-| 1.7 | The two principles that one can play with: a change of two people, and a crossing of a row and a column | One needs a formula to see it | Nine guests with lamps, beans in a tray, all handfuls of four things |
+| 1.7 | The two principles that one can play with: a change of two people, and a crossing of a row and a column | One needs a formula to see it | Nine guests with cups, beans in a tray, all handfuls of four things |
