@@ -3,29 +3,29 @@ from random import Random
 
 import kit
 from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
-from sums import SLIPS, insertion, levels, merge
+from sums import EAST, SLIPS, WEST, insertion, levels, merge
 
 TEXT = {
     'en': dict(
         looks='looks', moves='moves', fell='as it fell', order='in order', wrong='14 crossings', east='east pile', west='west pile', down='laid down', compare='one look',
-        split='split', merging='merge', ready='999, if they lie in order', mean='249 750 moves on average', worst='499 500 at worst', less='fewer than 10 000 at worst',
+        split='split', merging='merge', ready='999 looks, if they lie in order', mean='about 250 700 looks on average', worst='499 500 looks at worst', less='fewer than 10 000 looks at worst',
         insertion='insertion sort', mergesort='merge sort',
         road=[('Insertion', '19 looks, 14 moves'), ('Inversions', 'pairs that are wrong'), ('Two piles', 'only the tops count'),
               ('A thousand piles', 'all of them in order'), ('Ten rounds', 'under 1000 looks each'), ('One pile', 'under 10 000 looks')],
         titles=['Eight rows of slips. The shaded part on the left grows by one slip in each row, and an arrow takes the next slip to its place',
-                'Two rows of eight numbers, joined by lines, with 14 crossings', 'Two piles with the tops 37 and 25, and a row with 3 and 14',
+                'Two rows of eight numbers, joined by lines, with 14 crossings', 'Two piles with the tops 33 and 29, and a row with 7 and 12',
                 'A floor full of single slips, with Oliver and the cat', 'Eight slips are split into halves down to single slips and merged again in three rounds',
-                'Four bars: 999, 249 750, 499 500 and 10 000 looks', 'Six steps: insertion, inversions, two piles, a thousand piles, ten rounds, one pile']),
+                'Four bars: 999, about 250 700, 499 500 and 10 000 looks', 'Six steps: insertion, inversions, two piles, a thousand piles, ten rounds, one pile']),
     'vi': dict(
         looks='lần nhìn', moves='đổi chỗ', fell='lúc rơi xuống', order='đúng thứ tự', wrong='14 chỗ cắt', east='chồng bến đông', west='chồng bến tây', down='đã đặt xuống', compare='một lần nhìn',
-        split='chia', merging='trộn', ready='999, nếu đã đúng thứ tự', mean='trung bình 249 750 lần đổi chỗ', worst='xấu nhất là 499 500', less='xấu nhất cũng chưa đến 10 000',
+        split='chia', merging='trộn', ready='999 lần nhìn, nếu đã đúng thứ tự', mean='trung bình khoảng 250 700 lần nhìn', worst='xấu nhất: 499 500 lần', less='xấu nhất cũng chưa đến 10 000 lần nhìn',
         insertion='sắp xếp chèn', mergesort='sắp xếp trộn',
         road=[('Chèn từng tờ', '19 lần nhìn, 14 lần đổi'), ('Nghịch thế', 'cặp đứng ngược'), ('Hai chồng', 'chỉ nhìn tờ trên cùng'),
-              ('Một nghìn chồng', 'chồng nào cũng đúng'), ('Mười vòng', 'mỗi vòng dưới 1000'), ('Một chồng', 'chưa đến 10 000 lần')],
+              ('Một nghìn chồng', 'đều đúng thứ tự'), ('Mười vòng', 'mỗi vòng dưới 1000'), ('Một chồng', 'chưa đến 10 000 lần')],
         titles=['Tám hàng phiếu. Phần tô màu bên trái mỗi hàng dài thêm một tờ, và một mũi tên đưa tờ tiếp theo đến chỗ',
-                'Hai dãy tám số nối với nhau bằng những đường thẳng, có 14 chỗ cắt', 'Hai chồng có tờ trên cùng là 37 và 25, và một dãy có 3 và 14',
+                'Hai dãy tám số nối với nhau bằng những đường thẳng, có 14 chỗ cắt', 'Hai chồng có tờ trên cùng là 33 và 29, và một dãy có 7 và 12',
                 'Sàn nhà đầy những tờ phiếu riêng lẻ, có Oliver và con mèo', 'Tám tờ được chia đôi đến khi còn từng tờ, rồi trộn lại trong ba vòng',
-                'Bốn thanh: 999, 249 750, 499 500 và 10 000 lần nhìn', 'Sáu bước: chèn, nghịch thế, hai chồng, một nghìn chồng, mười vòng, một chồng']),
+                'Bốn thanh: 999, khoảng 250 700, 499 500 và 10 000 lần nhìn', 'Sáu bước: chèn, nghịch thế, hai chồng, một nghìn chồng, mười vòng, một chồng']),
 }
 
 
@@ -86,13 +86,13 @@ def crossings(t, num):
 
 def tops(t, num):
     s = Sheet(700, 300)
-    for x, rest, word in ((170, [37, 58, 80], t['east']), (370, [25, 42, 94], t['west'])):
+    for x, rest, word in ((170, EAST[1:], t['east']), (370, WEST[1:], t['west'])):
         s.text(x, 40, word, bold=True)
         for i, v in enumerate(rest):
             slip(s, x, 90 + i * 40, v, ORANGE if i == 0 else BLUE, .45 if i == 0 else .15, 62, 34)
     s.line(206, 90, 334, 90, ORANGE, 2.5)
     s.text(270, 80, t['compare'], size=15)
-    out, _ = merge([14, 37, 58, 80], [3, 25, 42, 94])
+    out, _ = merge(EAST, WEST)
     s.text(130, 248, t['down'], at='end', bold=True)
     for i in range(8):
         if i < 2:
@@ -151,7 +151,7 @@ def bars(t, num):
     s = Sheet(700, 272)
     s.text(20, 30, t['insertion'], at='start', bold=True)
     s.text(20, 206, t['mergesort'], at='start', bold=True)
-    for y, v, word, colour in ((44, 999, t['ready'], ORANGE), (90, 249750, t['mean'], ORANGE), (136, 499500, t['worst'], ORANGE), (222, 10000, t['less'], BLUE)):
+    for y, v, word, colour in ((44, 999, t['ready'], ORANGE), (90, 250743, t['mean'], ORANGE), (136, 499500, t['worst'], ORANGE), (222, 10000, t['less'], BLUE)):
         w = v / 499500 * 400
         s.bar(20, y, max(w, 1.5), 32, colour, .8)
         s.text(30 + w, y + 22, word, at='start', size=15)

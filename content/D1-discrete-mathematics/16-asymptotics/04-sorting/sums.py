@@ -5,6 +5,7 @@ from math import ceil, log2
 from random import Random
 
 SLIPS = [37, 80, 14, 58, 3, 94, 25, 42]
+EAST, WEST = [12, 33, 61, 75], [7, 29, 48, 90]
 SPEED = 4  # looks of the pilot in one second
 
 
@@ -79,8 +80,15 @@ if __name__ == '__main__':
         assert max(merge_sort(p)[1] for p in orders) == worst(k) and all(merge_sort(p)[0] == sorted(p) for p in orders)
         assert all(inversions(p) <= sum(c for c, _ in insertion(p)[1]) <= inversions(p) + max(k - 1, 0) for p in orders)
     assert 1000 * 999 // 2 == 499500 and 499500 // 2 == 249750 and 249750 + 999 == 250749
-    out, looks = merge([14, 37, 58, 80], [3, 25, 42, 94])
-    assert out == sorted(SLIPS) and [w for _, _, w in looks] == [3, 14, 25, 37, 42, 58, 80] and len(looks) == 7
+    # on average: one look for each inversion, and one more for each slip that is not the smallest so far
+    assert round(249750 + 1000 - sum(1 / k for k in range(1, 1001))) == 250743
+    for k in range(1, 7):
+        orders = list(permutations(range(k)))
+        assert F(sum(sum(c for c, _ in insertion(p)[1]) for p in orders), len(orders)) == F(k * (k - 1), 4) + k - sum(F(1, j) for j in range(1, k + 1))
+    out, looks = merge(EAST, WEST)
+    assert out == sorted(EAST + WEST) and looks == [(12, 7, 7), (12, 29, 12), (33, 29, 29), (33, 48, 33), (61, 48, 48), (61, 90, 61), (75, 90, 75)]
+    assert not set(EAST + WEST) & set(SLIPS)
+    assert int(20e6 / SPEED / 86400 + .5) == 58 and 1900 < 250e9 / SPEED / 86400 / 365 < 2000
     assert levels(SLIPS)[1] == [4, 6, 7] and merge_sort(SLIPS) == (sorted(SLIPS), 17)
     assert [worst(k) for k in range(1, 9)] == [0, 1, 3, 5, 8, 11, 14, 17]
     assert worst(1000) == 8977 and 2**9 < 1000 <= 2**10
