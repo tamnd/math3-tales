@@ -21,9 +21,9 @@ TEXT = {
                 'Three waves through the point 0. The first is high and long, the second a quarter as high and as long, the third a sixteenth',
                 'A map with two ways. A common day for the heights leads to the weight on a board of finite length. A common day for the slopes together with one place leads to the slope'],
         road=[('One day for all?', 'ask before you exchange'), ('For the heights', 'a blanket over the board'), ('For the slopes', 'and one place that settles'), ('The weight passes', 'if the length is finite'),
-              ('The slope passes', 'area gives height'), ('No common day', 'the tower: 1 kg gets lost')]),
+              ('The slope passes', 'height from areas'), ('No common day', 'the tower: 1 kg gets lost')]),
     'vi': dict(
-        place='vị trí x (m)', height='độ cao (cm)', day='ngày {}', plan='bản vẽ', model='mô hình', gap='M', a='a', b='b', blanket='tấm chăn', same='dài bằng nhau', thick='dày M',
+        place='vị trí x (m)', height='độ cao (cm)', day='ngày {}', plan='bản vẽ', model='mô hình', gap='M', a='a', b='b', blanket='tấm chăn', same='dài bằng tấm ván', thick='dày M',
         tower='cái tháp', pastry='tấm bánh', kilo='1 kg', cm='vị trí x (cm)', one='độ dốc 1 tại 0', at03='độ cao tại chỗ 0,3 (cm)', weight='cân nặng (kg)', days='ngày',
         titles=['Bốn tam giác cùng bắt đầu từ mép trái. Tam giác sau hẹp hơn và cao hơn tam giác trước, diện tích đều bằng nhau',
                 'Hai hàng cột từ ngày 1 đến ngày 8. Hàng trên là độ cao tại 0,3: 1,2 rồi 3,2 rồi 1,2, sau đó là 0. Hàng dưới là cân nặng: ngày nào cũng 1',
@@ -32,7 +32,7 @@ TEXT = {
                 'Ba đường sóng qua điểm 0. Đường thứ nhất cao và dài, đường thứ hai thấp và ngắn bằng một phần tư, đường thứ ba bằng một phần mười sáu',
                 'Sơ đồ hai ngả. Độ cao có ngày chung thì cân nặng qua được, trên tấm ván dài hữu hạn. Độ dốc có ngày chung và thêm một chỗ ổn định thì độ dốc qua được'],
         road=[('Có ngày chung không?', 'hỏi trước khi đổi chỗ'), ('Cho độ cao', 'tấm chăn trùm lên ván'), ('Cho độ dốc', 'và một chỗ ổn định'), ('Cân nặng qua được', 'nếu ván dài hữu hạn'),
-              ('Độ dốc qua được', 'diện tích cho độ cao'), ('Không có ngày chung', 'cái tháp: mất 1 kg')]),
+              ('Độ dốc qua được', 'từ diện tích ra độ cao'), ('Không có ngày chung', 'cái tháp: mất 1 kg')]),
 }
 
 

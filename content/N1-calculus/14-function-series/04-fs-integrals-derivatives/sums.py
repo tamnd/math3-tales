@@ -31,7 +31,8 @@ if __name__ == '__main__':
         w = area(lambda x, n=n: sqrt(x * x + 1 / n**2), -1, 1)
         assert 0 < w - 1 < 2 / n
     assert round(area(lambda x: sqrt(x * x + .01), -1, 1), 3) == 1.035
-    # the scraped board
+    # the scraped board: heights x**n in metres, so 100 x**n centimetres, and 100/(n+1) kilograms
+    assert abs(area(lambda x: 100 * x, 0, 1) - 50) < 1e-9
     assert all(abs(area(lambda x, n=n: x**n, 0, 1) - 1 / (n + 1)) < 1e-4 for n in (1, 5, 20, 100))
     # the bell from 0 to 1/2
     copy = F(1, 2) - F(1, 24) + F(1, 320)
