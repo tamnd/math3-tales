@@ -1,228 +1,166 @@
 ---
 title: The Tally on the Wall
+form: 2
+quote: "I counted them twice. It took two afternoons and gave three results."
+by: "The keeper of the tally before the mason"
 ---
 
-::: sofar
-**The story so far.** Tonight the frost comes. Since yesterday four of the eight new rows stand at the gate, with exactly four litres of water in each tub. For the other four there are a hundred stones, four sacks of lime, two brown jugs, and one Saturday. The sign on the gate still says: THIS GATE OPENS WHEN THE WALL STANDS.
+Nobody had ever caught the mason making a mistake in his tally, because nobody had ever managed to count it. For each stone that goes into the shed he cuts one notch in the back wall. There is no notch too many and none too few, and by now they ran from the door to the window.
+
+For the new wall beside the gate he needed eight rows of $25$ stones, and that is $200$. Were there so many in the shed? Alice and Oliver took a piece of chalk each and went in from opposite ends. After an hour each of them hung a slip on the door.
+
+Alice's slip said $200$. Oliver's said $148$.
+
+"Fifty-two stones have been stolen," said Professor Abel.
+
+Which of the two had counted wrongly? Or is there another way for this to happen?
+
+![Figure 1. The tally: one notch for each stone. How many are there?](figs/01-en.svg)
+
+::: {.verse}
+**The Missing Fifty-Two**
+
+| There were fifty-two stones that had gone from the shed.
+| "The thief has a backache by now," someone said.
+| They searched by the pump, and they searched by the gate.
+| The stones, which had never been gone, had to wait.
 :::
 
-At three o'clock on Saturday Vernaxa came across the field with a form.
+## Packs, and packs of packs
 
-"The wall can stand as much as it likes," she said. "It has to be on paper too. Two people count the stones, each for himself, in two books. If the same is written in both, I punch." She licked her pencil. "The railway has been like that since somebody once reported a bridge."
+It is hard to count so many notches one by one and not lose the place. So both had drawn chalk rings, and there the ways had parted. Alice had put a ring round each $10$ notches, and round ten rings a large ring. Oliver had put a ring round each $12$, because the quarry sells its stones by the dozen, and round twelve rings a large one.
 
-The seventh row was in. Jorvane stood on two crates with both hands in the mortar and laid the eighth one, and her deaf ear was turned to the field. Nobody spoke to her. The sun had an hour and a half left. The books lay beside each other on the lid of the lime box, the thick one of the yard and Jexver's thin one, and both were open at the last page.
+Then each of them wrote down, from the largest to the smallest, how many of each kind there were.
 
-Vernaxa looked into the one and wrote. Then she looked into the other one, and she stopped writing.
+| | Large rings | Rings | Single notches | Slip |
+|---|---:|---:|---:|---|
+| Alice, tens | $2$ | $0$ | $0$ | $200$ |
+| Oliver, dozens | $1$ | $4$ | $8$ | $148$ |
 
-"A hundred and forty-eight," she said. "And two hundred."
+A large ring of Alice's holds $10\cdot10=100$ notches. One of Oliver's holds $12\cdot12=144$. So his slip says
 
-## Fifty-two stones
+$$1\cdot144+4\cdot12+8=144+48+8=200.$$
 
-"Fifty-two are missing," said Vernaxa.
+No stone was missing. **The number is the heap, and the signs are only a letter about the heap.** Both letters are right, but they are written in two languages, and neither said in which.
 
-"The post office!" said Oliver.
+![Figure 2. The same 200 notches. On the left in tens, on the right in dozens.](figs/02-en.svg)
 
-Jexver had turned white, and this time it was not the lime. "I counted each one," he said. "When it was trimmed, and when it was carried, and when it was laid." He ran to the wall and counted again, with his finger. He came back. "Two hundred, when she's done."
+The size of a ring is called the **base**, and the signs are the **digits**. When it matters, one writes the base small behind the number: $200=(148)_{12}$. For base ten one leaves it out, because most people have ten fingers and think that this explains everything.
 
-"Then hers is wrong," said Oliver.
+Two things have to be kept in mind. The first is that each digit is smaller than the base. If twelve single notches were left, there would be one ring more. So with dozens one needs a sign for ten and one for eleven, and often one takes $A$ and $B$. The other is that an empty place has to be written too. Alice's $200$ has no rings and no single notches left over. If she leaves out the two zeros, she has $2$ stones.
 
-They all looked at Jorvane's back. She set a stone, knocked on it once, and it lay straight.
+## The yard with 841 stones
 
-"I shouldn't like to be the one who tells her," said Vernaxa.
+The mason does not like chalk on his wall. Can one get the $148$ from the $200$ without drawing rings? One can, and we have had the tool since 8.3. Rings of twelve are carts of twelve. So divide:
 
-Alice had pulled the thick book over to her. She did not look at the last line. She read the page from the top, as one reads a letter, because she wanted to know when it had gone wrong. It was a tidy page. Now and then a tiny drawing stood in a line, a trowel or a hammer. She had taken that for decoration.
+$$200=16\cdot12+8$$
 
-![Figure 1. The mason's book and the apprentice's book, open at the last page.](figs/1-books.svg)
+There are $16$ full rings, and $8$ notches are left. These $8$ are the single notches, so they are the **last** digit. Now pack the $16$ rings in the same way, and then what comes out:
 
-"The carter," she said. "On Wednesday. How many stones were that?"
+| Divide | Full packs | Remainder | It is the digit for |
+|---:|---:|---:|---|
+| $200$ by $12$ | $16$ | $8$ | single notches |
+| $16$ by $12$ | $1$ | $4$ | rings of $12$ |
+| $1$ by $12$ | $0$ | $1$ | large rings of $144$ |
 
-"Forty-seven," said Jexver. He would never forget it.
+When nothing is left to pack, one stops. Oliver did it on the door, and because he wrote down the remainders as they came, from left to right, the door said $841$. Read by the dozen, that is $8\cdot144+4\cdot12+1=1201$. For half a minute the mason was a rich man. He owned $1001$ stones that did not exist.
 
-"She's got a three here. And then a trowel."
+The first remainder is the last digit. The division takes the small things first, but in writing the large ones come first. So one has to **fill the line from the right**.
 
-Oliver bent over it. "And a row's got twenty-five. She's written twenty-one."
+![Figure 3. The remainders come in the order 8, 4, 1. Written from the right they say 148, and written from the left they say 841.](figs/03-en.svg)
 
-"And on the left there are fourteen. She's written twelve." Alice put her finger on the line below. "And on the right, just a trowel."
+The way back is even shorter. Begin on the left with $1$. That is one large ring, so $12$ small ones, and with the $4$ there are $1\cdot12+4=16$. These are $16\cdot12$ notches, and with the $8$ there are $200$. The same numbers come by in the opposite order: $1$, $16$, $200$. "Times the base, plus the next digit" is all one has to remember. One never needs to know that a large ring holds $144$.
 
-You have both books in front of you now. Five times they write about the same stones, and five times they do not agree. Jorvane has not made one mistake. How does she count, and what is the trowel?
+![Figure 4. To the left one divides. To the right one takes twelve times the number and adds the digit. Both ways pass the same numbers.](figs/04-en.svg)
 
-"On the right there are eleven," said Alice slowly. "So the trowel is eleven. In one single sign." She held up both hands and looked at them. "We've got no sign for eleven. We don't need one, because at ten we begin a new heap. She doesn't. She goes on till..."
+## Only one letter for each number
 
-"Twelve and two," said Oliver. "Fourteen! That's not a twelve, that's a *one* and a *two*. One dozen, and two."
+Now a doubt. Alice and Oliver had different slips for one heap. Could it also happen that two people both count in dozens, and both do it properly, and still get different digits?
 
-"And twenty-five is two dozen and one."
+No, and the reason is again 8.3. Whoever counts in dozens says in the end: so many full rings, and so many single notches, fewer than twelve. That is a slip for the carts, and there is only one of these. So the last digit is fixed, and the number of rings is fixed as well. All the other digits together are a letter about the number of rings. This number is smaller than the one we began with, and it is not below $0$. For it the same is true: its last digit is fixed, and so on. A row of whole numbers that become smaller comes to $0$ after finitely many steps. Then all digits are fixed.
 
-"And three dozen and a trowel are thirty-six and eleven." Jexver had pulled out his pencil. "Forty-seven," he said, and his voice was nearly back to normal.
+The same steps show that there is always such a letter, because one can always divide. So **each whole number from $1$ on has exactly one list of digits in each base**. In Chapter 7 this way of proving was called strong induction: what is already right for the smaller numbers is right for the next one.
 
-There was only the last line left. *One, four, eight.* Eight loose ones. Four dozen. And the one in front?
+Each condition does some work here. If one allows digits that are too large, the heap has two letters, because $16$ rings and $8$ notches are also $200$. If one allows zeros at the front, there are $148$ and $0148$ and $00148$. And the base must be at least $2$. With rings round one notch each, there are as many rings as notches, and nothing gets smaller. That is just what the mason has on his wall.
 
-"Twelve dozen," said Alice. "When she's got twelve dozen, she makes a big heap of them."
+## How long is the line?
 
-$$1\cdot144+4\cdot12+8=200$$
+How small may a base be, then? A computer takes the smallest one, $2$. It has only the digits $0$ and $1$, or in its case "no current" and "current". The rings hold $1,2,4,8,16$ notches and so on, each twice as many as the one before.
 
-Jorvane got down from the crate. The last stone was in. She wiped her hands and looked at the four faces round her book. "What is it?" she asked. "It's two hundred. I've written it down."
+![Figure 5. 200 in base 2: a pack of 128, one of 64 and one of 8. The empty packs are zeros.](figs/05-en.svg)
 
-"But you *say* two hundred," said Oliver, "and you *write* a hundred and forty-eight!"
+| Base | $200$ | Places | Why so many |
+|---:|---|---:|---|
+| $12$ | $148$ | $3$ | $144\le200<1728$ |
+| $10$ | $200$ | $3$ | $100\le200<1000$ |
+| $3$ | $21102$ | $5$ | $81\le200<243$ |
+| $2$ | $11001000$ | $8$ | $128\le200<256$ |
 
-"I write it as it lies," said Jorvane. "One gross, four dozen, eight. My teacher did it like that, because one can share a dozen by two and by three and by four and by six. Try that with ten." She thought it over. "It's true that the bills always came out odd. I write a hundred on the bill, and people bring me the money, and it's too little. I've never said anything. I thought times were hard."
+The last column tells how one finds the length without dividing. The first digit belongs to the largest pack that is not larger than the heap. For base $2$ this is $128$, because the next one, $256$, is too large already. $1,2,4,\dots,128$ are eight packs, so there are eight places. Even in the smallest base the line stays short. One more place, and the heap may be twice as large. One more notch, and it may be one stone larger.
 
-Vernaxa looked at the two books for a long time. Then she wrote on the form, in words: *two hundred*. "One wall," she said. "It doesn't mind how one writes it." She put the pencil behind her ear. "Now it only has to stand."
+The last digit has one more thing to tell. In base ten each number is a multiple of $10$ plus its last digit. $2$ and $5$ go into $10$. So by 8.2 they go into the number exactly when they go into the last digit. In dozens $3$ joins them, since $3$ goes into $12$. Oliver's $148$ ends in $8$, and $3$ does not go into $8$. So $3$ does not go into the heap either, and one knows that without a division.
 
-It looked good. But the old wall on the left had not come through the storm so well. Higher up the wind had bitten pieces out of its edge, and behind the last new stones there were holes as big as fists.
+## The road so far
 
-"Chips," said Jorvane. "Small ones. Behind the last heap there's a whole mountain of them. Quick!" She pointed at the sun.
+![Figure 6. The remainder of 8.3 gives one digit after the other, and because there is only one remainder, there is only one list.](figs/06-en.svg)
 
-## The twelve notches
+Two notes with different digits need not contradict each other. One has to ask how the packs were made. Where one notch stood for each stone, there is now one sign for each size of pack.
 
-Oliver ran. The last heap was not of stones but of what stones leave behind, chips and splinters and broken boards, and the storm had blown nettles over it. He filled a bucket, and a second one. With the third one he came to the old wall behind it, and there he forgot the bucket.
+::: {.verse}
+**How to Write a Heap**
 
-"Come here!" he called. "Somebody's been writing!"
+| What's over, when packed, is the last sign of all.
+| Then pack up the packs, for the heap must get small.
+| Write leftward each time what is over, and stop
+| When nothing is left to be packed at the top.
 
-There were notches, cut into the stone at the height of his chest. They were clean and deep, all in one row. Some were as long as a hand and some were as short as a thumb.
+| But write it the wrong way, from left to the right,
+| And a thousand and one stones will come overnight.
+:::
 
-*Long, long, short, short, long, short, long, short, short, short, short, long.*
-
-"That was my teacher," said Jorvane from the wall. "When he had no paper, he did his sums there. I never knew how it goes. He used to say: the hammer has two signs. It hits, or it doesn't."
-
-She needed the chips, so she went on working. But Oliver stood there and moved his lips. Tens needed ten signs, and Jorvane's dozens needed twelve. And if somebody had only two signs?
-
-"Then he has to begin a new heap at two!" he said. "He's got nought and one, and that's all. Two is already a heap. And two of the heaps are a bigger heap, that's four. And then eight. It doubles each time!" He put his hand on the first notch at the left. "Long is one. Short is nothing. One, two, that makes three..."
-
-He added up along the row, and Jexver took it down. "Two thousand one hundred and thirty-one," he said at the end.
-
-"I get something else," said Alice. She stood at the other end, near the gate, and she had begun there. "Three thousand two hundred and thirty-three."
-
-It was quiet. It was the second time on that day that two people had counted the same thing.
-
-"This time it's not the same number," said Jexver.
-
-"No," said Oliver. "This time one of us is standing at the wrong end." He looked along the row. "On which side are the small ones? With us it's on the right. We're used to that. But he could have done it as he liked."
-
-They had no idea. A long notch stood at both ends. It was Euclid who sat down in front of the wall and scratched, for there was moss under the notches, and in the moss there was something that ran away. Under the last notch, on the side of the gate, a dot came out. Alice helped with her thumbnail. Under the next one there were two dots. Then four. Then eight, very small and close together, and after that the teacher had not felt like it any more.
-
-![Figure 2. The row on the old wall, and what each place is worth. The gate is on the right.](figs/2-notches.svg)
-
-"One, two, four, eight," said Oliver. He was disappointed for a moment, and then he was not. "So it begins at the gate. Then I'll do it from the left now, but properly. I don't even need the big numbers." He walked along the row and tapped each notch. "For each step to the right it doubles, for everything moves up one place. And if it's a long one, one more comes in. One. Three. Six. Twelve. Twenty-five."
-
-"That's a row," said Jexver.
-
-"Fifty. A hundred and one. Two hundred and two, four hundred and four, eight hundred and eight. One thousand six hundred and sixteen." He was standing beside the gate now, with his finger on the last notch. It was a long one. "Three thousand two hundred and thirty-three."
-
-"What did he have three thousand two hundred and thirty-three of?" asked Alice.
-
-"Not stones," said Jorvane. "We never had that many of one kind." She came over with the empty bucket. "He was in a very good mood that day. He bought everybody a beer. And he wouldn't say why."
-
-Then they saw the nail. It was in the joint under the notches, and on it hung a yellow card. It must have hung there for a long time, for the ink had gone brown.
-
-**We read everything. This we have read too, and we do not understand it. Would the finder please come. The Post Office.**
+The mason smoothed his wall and cut three signs into it, $148$, and a small $12$ beside them. The eight rows could be laid, and not a stone was left over. Oliver wondered what would have happened with one stone fewer. With $199$ he found no equal rows at all, only one long one, or rows of a single stone. Had he not looked long enough, or are there numbers that will not be shared out?
 
 ## The mathematical secret
 
-Choose an integer $b\ge2$, the **base**. Then each integer $n\ge1$ can be written as
+> **Definition.** Let $b\ge2$ be an integer, the **base**. A **representation** of $n\ge1$ in base $b$ is an equation
+>
+> $$n=d_k\,b^k+\dots+d_1\,b+d_0$$
+>
+> with integers $0\le d_i<b$ and $d_k\ne0$. The $d_i$ are the **digits**, and one writes $n=(d_k\dots d_1d_0)_b$.
+>
+> **Theorem.** Each integer $n\ge1$ has exactly one representation in each base $b\ge2$.
+>
+> **Finding the digits.** Divide $n$ by $b$. The remainder is $d_0$. Do the same with the quotient for $d_1$, and so on, until the quotient is $0$.
+>
+> **Length.** $n$ has $k+1$ digits in base $b$ exactly when $b^k\le n<b^{k+1}$.
 
-$$n=d_kb^k+\dots+d_1b+d_0,$$
+How to read the signs: the small number below a digit counts places from the right, and it begins with $0$, so $d_0$ is the last digit. $b^k$ is the size of a pack: $b^0=1$ is a single notch, $b^1=b$ a ring, $b^2$ a ring of rings. $(148)_{12}$ is read "one four eight in base twelve", because "a hundred and forty-eight" would be a promise about tens. The number $0$ has no digit that is not $0$. One writes it as $0$ all the same.
 
-where each **digit** $d_i$ is an integer with $0\le d_i<b$, and the first one, $d_k$, is not nought. One writes $n=(d_k\dots d_1d_0)_b$. So
+## Alice's notebook
 
-$$200=(200)_{10}=(148)_{12},\qquad 3233=(110010100001)_2.$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Base and digits | Rings, and rings round rings | Write a large heap with a few signs |
+| Remainders from the right | The door with $841$ on it | Change from one base to another |
+| Times the base, plus the next digit | One ring becomes twelve | Read a number back |
+| Exactly one list | One slip for each division | Rely on it that different digits in the same base mean different numbers |
 
-How does one find the digits? With the last cart. In $n$ everything except $d_0$ is a multiple of $b$. **So the last digit is the remainder when one divides $n$ by $b$.** The quotient is the number without its last digit, and with this one does the same again:
+## Think about it
 
-$$\begin{aligned}200&=16\cdot12+8\\16&=1\cdot12+4\\1&=0\cdot12+1\end{aligned}$$
+1. How does one write $45$ in base $2$? And why does the last digit show whether a number is even?
+2. Somebody claims that the number $(132)_3$ is written in an ordinary way. What is wrong?
+3. In every base there is a number that is written $10$. Which one is it, and why?
 
-The digits come out from the back to the front: first the 8, then the 4, then the 1. Whoever writes them down as they come writes 841 and is standing at the wrong end of the wall.
-
-In 8.3 we saw that quotient and remainder are fixed, without any choice. So here one has no choice either, at any step. **Each number has exactly one representation in each base.** That is why Jorvane and Jexver could compare their books at all. And it is why a row of notches means one number and no other, once one knows at which end it begins.
-
-For the way back, from the digits to the number, take Oliver's walk. Begin with 0, and for each digit from the left multiply by $b$ and add the digit.
-
-Digits above nine need new signs. In the handbook 10 is written as $A$ and 11 as $B$, and not as a hammer and a trowel.
-
-::: {.play #long-and-short}
-![](figs/play-still.svg)
-
-**Hammer and chisel.** Cut a number into the wall. A click on a notch makes it long or short, and the last place at the gate counts as one. There are five numbers, and the last one you know. Watch what happens from 100 to 200. On paper, draw strokes, and work out what somebody would read who begins at the wrong end.
+::: {.answers}
+**Answers.** 1. $45=22\cdot2+1$, $22=11\cdot2+0$, $11=5\cdot2+1$, $5=2\cdot2+1$, $2=1\cdot2+0$, $1=0\cdot2+1$. From the right this gives $(101101)_2$. The last digit is the remainder by $2$, and it is $0$ exactly for the even numbers. 2. In base $3$ there are only the digits $0$, $1$ and $2$. Three rings would long have become a large one. One would have to pack again: $9+9+2=20$, and $20=(202)_3$. 3. It is the base itself. "$10$" means one ring and no single notch, and a ring holds as many notches as the base says.
 :::
 
-## Try it at home: thirty-one on one hand
+## History notes
 
-How far can you count on one hand? If each finger counts as one, you get to five. Now give them two signs, finger up and finger down. The thumb is one, the next finger is two, the middle one four, then eight, and the little one sixteen. Begin with a fist, that is nought, and count on. At three you need the thumb and the next finger, and at four it is only the middle one, so hold it so that nobody takes offence. How far do you get with one hand? And with both? Then ask somebody to show you the thumb, the middle finger and the little one, and say the number faster than you can count to it.
+**Digits from a school in the Arctic.** In Kaktovik in the north of Alaska, people speak Iñupiaq, and in that language one counts in twenties, with a smaller step at five. In September 1994, pupils of the Harold Kaveolook School were looking at base $2$, and they noticed that the usual ten digits did not suit their own numbers. First they invented ten new signs, but these were hard to remember. Then they made signs of strokes, in which one can see the fives and the ones. In 2021 it was proposed to give these signs a place in Unicode, the list of all signs for computers. In base $20$ the number $2026$ has only three digits: $5$, $1$ and $6$.
 
-## Puzzles
+*Source: E. Marín Silva, K. Miller and C. Strand, "Unicode request for Kaktovik numerals", L2/21-058R, 29 April 2021.*
 
-1. Jorvane has sold a hundred stones. What did she write on the bill, and what should she have written, so that people bring enough money?
-2. In Jexver's book one sees at once from the last digit if a number is even, and if five goes into it. What does one see in Jorvane's book from the last digit? Which rods go into the number without a rest exactly if they go into the last digit?
-3. The teacher had room for twelve notches. What is the largest number that he could cut there? And how many notches does one need for a million?
+**A base of sixty without a zero.** In Babylon numbers were written in base $60$, with only two signs, one for $1$ and one for $10$. For a long time there was no sign for an empty place. So $1$ and $60$ looked the same on the clay tablet, and the reader had to find out from the text which one was meant. Only later did a sign for an empty place inside a number come into use. Our hours still have $60$ minutes, and our minutes $60$ seconds. At one o'clock a digital clock shows $1{:}00$, and so it says what the early tablets could not say: this place is empty.
 
-::: answers
-**1.** She wrote 84, because $100=8\cdot12+4$. People read eighty-four and brought sixteen too little. For the others she should have written 100, which in her own book means a gross, 144. **2.** Everything that goes into twelve: 2, 3, 4 and 6, and also twelve itself, but only if the last digit is nought. For $n=12m+d$, and such a rod goes into $12m$ anyway. The rest is the hidden stone of 8.2. **3.** Twelve long ones, that is $2^{12}-1=4095$. For a million one needs twenty, because $2^{19}=524288$ is too small and $2^{20}=1048576$ is enough.
-:::
-
-## Where the story is not quite true
-
-Nobody could write 148 for two hundred for forty years without a neighbour coming over to talk about it. Dozens and gross are real, though, and eggs are still counted in that way. Lime mortar that is one day old does not like frost at all. A real mason would have started in spring or covered the wall with straw. And old notches in walls and sticks were mostly simpler: one notch for each sheep.
-
-## On the landing
-
-When the sun touched the rock, Jorvane pushed the last chip into the last hole. She stepped back. She looked along the wall, from the old piece to the gate and from the gate to the rock, eight rows and one, and then she knocked on it with her knuckles and put her good ear against it.
-
-"Whole," said Jorvane.
-
-Something clicked in the gate. It opened by itself, quite slowly, although one could have walked round it all week.
-
-Vernaxa took out the ticket. "Eight," she said, and punched the eighth hole.
-
-They took the stone of sixty-one fingers out of the nettles, all of them together, and put it beside the track on two short ones. "It doesn't go into anything," said Jorvane. "So one can sit on it." They sat down on it in a row, and it was just long enough. Oliver had the yellow card on his knee.
-
-"We'll go there," he said.
-
-"The rails go there anyway," said Vernaxa.
-
-Jexver had cut something into the back of the lime box, with a small chisel. It was a row of twenty-five very neat notches, for he had not been told yet that one may do it shorter. "Tomorrow you'll have the next one here," Jorvane said to him. "The new one. You'll send him out for the stone. And when he comes back, you ask him why." Jexver grew red up to his ears, and then he wrote it down.
-
-Then it became cold. One could hear it, a very fine crackling in the grass. The wall stood in the moonlight and did nothing at all.
-
-![Figure 3. Saturday night. The gate is open, and the stone of sixty-one fingers is a bench.](figs/3-gate.svg)
-
-In the train the brown jug for five litres stood on Alice's table. Jorvane had wrapped it in a sack and had said only that she still had one for three. Alice wrote on the back of the form, for the railway needed only the front.
-
-::: verse
-| My mason counts dozens, her lad counts in tens.
-| They counted one wall, and they wouldn't be friends.
-| Her teacher had two signs, and cut with a blade
-| a long and a short in the stone, in the shade.
-| Now start from the gate, and then double, and see:
-| three thousand, two hundred and thirty and three.
-| The wall is the wall, and it stands there all night,
-| in tens or in twelves, or in black or in white.
-:::
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · The children's digits**
-
-In the Iñupiaq language of Alaska one counts in twenties. In September 1994 pupils in the village of Kaktovik were doing sums with base two, and they noticed that their own language had a base too. For base twenty they first invented ten extra signs, but nobody could remember them. So they made new digits, all from straight strokes: the strokes below count ones, and the strokes above count fives. With them one can see many sums. In 1998 the Canadian part of the Inuit Circumpolar Council supported the digits, and since 2022 they have been in Unicode, the list of all the signs that computers know.
-
-*Source: Eduardo Marín Silva, Kirk Miller and Catherine Strand, "Unicode request for Kaktovik numerals", 2021; The Unicode Standard, version 15.0.*
-:::
-
-::: card
-**Nobody knows yet · Powers of two without a 2**
-
-Write the powers of two in base three. Then $4=(11)_3$ and $256=(100111)_3$, and neither of them has the digit 2. The number 1 has none either. Are there any others? Paul Erdős believed that there are none. H. Gupta found no other one up to $2^{4373}$. But nobody has a proof. Erdős wrote: "As far as I can see, there is no method at our disposal to attack this conjecture."
-
-*Source: Jeffrey C. Lagarias, "Ternary expansions of powers of 2", arXiv math/0512006.*
-:::
-
-::: links
-**Next tale:** 9.1, *The Parcels That Would Not Split*. The rails run straight into a post office, and there somebody has already read everything.
-
-**Look back:** In front of 8.1, *The Rules of the Yard*, there is a riddle in four lines. By now you know who is speaking. And 8.3, *The Last Cart*, for the reason why there is only one quotient and one remainder.
-
-**A postcard from the station C1** (Numerical Analysis): *"Dear Alice, a customer wants one tenth, in twos. It begins 0.000110011, and we have been writing since March. Please send paper. Edmund & Sons, Rounding Branch."*
-
-**In the Math3 Handbook:** F1, section 8.6, definition `def:base-representation`, algorithm `alg:to-base`, proposition `prop:base-representation-unique`, figure `fig:base-two-blocks`, and pitfall `pit:div-digit-order`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Babylonian numerals", MacTutor.*

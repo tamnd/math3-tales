@@ -1,56 +1,60 @@
-"""Every number and every claim of F1 8.6 that a reader can check."""
-
-LEFT, RIGHT, ROWS = 14, 11, 8
-ROW = LEFT+RIGHT
-STONES = ROW*ROWS
-NOTCHES = [1, 1, 0, 0, 1, 0, 1, 0, 0, 0, 0, 1]
-DOTS = 8          # the teacher marked the places 1, 2, 4 and 8 with dots
-ORDERS = [13, 45, 100, 200, 3233]
+"""The numbers of F1 8.6. A test of many cases is not a proof. The proof stands in the tale."""
+STONES, ROWS, EACH = 200, 8, 25
 
 
-def digits(n, b):
-    """Digits of n in base b, the largest place first: divide, keep the rest, and read from the bottom."""
-    d = []
-    while n: d.append(n % b); n //= b
-    return d[::-1]
+def digits(n, base):
+    """The digits of n from the left, found by dividing again and again."""
+    out = []
+    while n:
+        n, r = divmod(n, base)
+        out.append(r)
+    return out[::-1]
 
 
-def value(d, b):
-    """Horner's rule."""
+def value(signs, base):
+    """Horner's way back: from the left, times the base, plus the next digit."""
     n = 0
-    for x in d: n = n*b+x
+    for d in signs:
+        n = n * base + d
     return n
 
 
-def ladder(d):
-    """All values on the way from the left end."""
-    return [value(d[:k+1], 2) for k in range(len(d))]
+BASES = [12, 10, 3, 2]
+WRONG = value([8, 4, 1], 12)
+FENCES = [(200, 16, 8), (16, 1, 4), (1, 0, 1)]  # number, full dozens, rest
+
+
+def lists(n, base, places):
+    """All lists of digits with at most `places` places, a first digit that is not 0, and the value n. Every list is tried."""
+    found = []
+    todo = [[d] for d in range(1, base)]
+    while todo:
+        signs = todo.pop()
+        if value(signs, base) == n:
+            found.append(signs)
+        if len(signs) < places:
+            todo += [signs + [d] for d in range(base)]
+    return found
 
 
 if __name__ == '__main__':
-    # the two books
-    assert (ROW, STONES) == (25, 200) and digits(LEFT, 12) == [1, 2] and digits(RIGHT, 12) == [11] and digits(ROW, 12) == [2, 1]
-    assert digits(STONES, 12) == [1, 4, 8] and 144+4*12+8 == 200 and 148+52 == 200 and digits(47, 12) == [3, 11] and digits(10, 12) == [10]
-    assert [divmod(200, 12), divmod(16, 12), divmod(1, 12)] == [(16, 8), (1, 4), (0, 1)] and digits(STONES, 10) == [2, 0, 0]
-    # the notches, from both ends
-    assert value(NOTCHES, 2) == 3233 and value(NOTCHES[::-1], 2) == 2131 and len(NOTCHES) == 12 and digits(3233, 2) == NOTCHES
-    assert ladder(NOTCHES) == [1, 3, 6, 12, 25, 50, 101, 202, 404, 808, 1616, 3233]
-    assert [2**(11-k) for k, x in enumerate(NOTCHES) if x] == [2048, 1024, 128, 32, 1] and 2048+1024+128+32+1 == 3233
-    # exactly one way for each number, in each base up to 16
-    for b in range(2, 17):
-        for n in range(1, 3000):
-            d = digits(n, b); assert value(d, b) == n and all(0 <= x < b for x in d) and d[0]
-        assert len({tuple(digits(n, b)) for n in range(1, 3000)}) == 2999
-    # the play
-    assert [''.join(map(str, digits(n, 2))) for n in ORDERS] == ['1101', '101101', '1100100', '11001000', '110010100001']
-    assert value([1, 0, 1, 1], 2) == 11 and digits(45, 2) == digits(45, 2)[::-1] and digits(200, 2) == digits(100, 2)+[0]
-    # at home and in the puzzles
-    assert sum(2**k for k in range(5)) == 31 and sum(2**k for k in range(10)) == 1023 and digits(21, 2) == [1, 0, 1, 0, 1]
-    assert digits(100, 12) == [8, 4] and value([1, 0, 0], 12) == 144
-    assert [r for r in range(2, 12) if 12 % r == 0] == [2, 3, 4, 6] and all((n % r == 0) == (n % 12 % r == 0) for r in (2, 3, 4, 6) for n in range(500))
-    assert 2**12-1 == 4095 and 2**19 < 10**6 < 2**20 and 2**20 == 1048576 and 2**19 == 524288
-    # the cards and the postcard
-    assert digits(4, 3) == [1, 1] and digits(256, 3) == [1, 0, 0, 1, 1, 1] and [k for k in range(4374) if 2 not in digits(2**k, 3)] == [0, 2, 8]
-    x, t = 1, []
-    for _ in range(12): x *= 2; t.append(x//10); x %= 10
-    assert t == [0, 0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 1]
+    assert ROWS * EACH == STONES and STONES - 148 == 52
+    assert digits(200, 12) == [1, 4, 8] and 1 * 144 + 4 * 12 + 8 == 200 and all(divmod(n, 12) == (q, r) for n, q, r in FENCES)
+    assert digits(200, 10) == [2, 0, 0] and digits(200, 3) == [2, 1, 1, 0, 2] and digits(200, 2) == [1, 1, 0, 0, 1, 0, 0, 0]
+    assert 2 * 81 + 27 + 9 + 2 == 200 == 128 + 64 + 8
+    assert WRONG == 1201 == 8 * 144 + 4 * 12 + 1 and WRONG - STONES == 1001
+    assert 16 * 12 + 8 == 200 and 1 * 12 + 4 == 16
+    assert 144 <= 200 < 1728 and 128 <= 200 < 256 and 81 <= 200 < 243 and 12**3 == 1728
+    for base in (2, 3, 5, 10, 12):
+        for n in range(1, 300):
+            signs = digits(n, base)
+            assert value(signs, base) == n and signs[0] and all(0 <= d < base for d in signs)
+            assert base ** (len(signs) - 1) <= n < base ** len(signs)
+            assert n % base == signs[-1]
+    assert all(lists(n, 3, 5) == [digits(n, 3)] for n in range(1, 60)) and lists(200, 12, 3) == [[1, 4, 8]]
+    assert digits(131, 12) == [10, 11] and digits(12, 12) == [1, 0] and digits(144, 12) == [1, 0, 0]
+    assert digits(45, 2) == [1, 0, 1, 1, 0, 1] and digits(45, 5) == [1, 4, 0] and value([7, 7, 7], 8) == 511 == 8**3 - 1
+    assert digits(1000, 7) == [2, 6, 2, 6]
+    assert all((n % 3 == 0) == (digits(n, 12)[-1] % 3 == 0) for n in range(1, 500))
+    assert all(199 % d for d in range(2, 199))
+    assert 2 * 20 + 6 == 46 and digits(2026, 20) == [5, 1, 6] and 60 + 1 == 61

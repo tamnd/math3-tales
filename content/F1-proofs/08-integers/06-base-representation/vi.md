@@ -1,228 +1,166 @@
 ---
 title: Những vạch khắc trên tường
+form: 2
+quote: "Tôi đếm hai lần, mất hai buổi chiều, được ba kết quả."
+by: "Người giữ sổ trước thời bác thợ đá"
 ---
 
-::: sofar
-**Chuyện đã qua.** Đêm nay băng giá đến. Từ hôm qua, bốn trong tám hàng mới đã đứng bên cổng, máng vữa nào cũng đúng bốn lít nước. Để làm bốn hàng còn lại, họ có một trăm hòn đá, bốn bao vôi, hai chiếc bình nâu và một ngày thứ Bảy. Tấm biển trên cổng vẫn viết: CỔNG NÀY MỞ KHI BỨC TƯỜNG ĐỨNG ĐƯỢC.
+Chưa ai bắt được bác thợ đá khắc sai một vạch nào, vì cũng chưa ai đếm nổi có bao nhiêu vạch. Cứ mỗi viên đá vào kho, bác khắc một vạch lên bức tường phía trong. Không thừa vạch nào, không thiếu vạch nào, và đến giờ vạch đã kéo từ cửa ra vào tới cửa sổ.
+
+Bức tường mới cạnh cổng cần tám hàng, mỗi hàng $25$ viên, tức là $200$ viên. Trong kho có đủ chừng ấy không? Alice và Oliver mỗi người cầm một viên phấn, đi vào từ hai đầu tường. Một tiếng sau, mỗi người treo một tờ phiếu lên cửa.
+
+Phiếu của Alice ghi $200$. Phiếu của Oliver ghi $148$.
+
+"Mất trộm năm mươi hai viên rồi," giáo sư Abel nói.
+
+Ai trong hai người đã đếm sai? Hay chuyện này còn cách giải thích nào khác?
+
+![Hình 1. Những vạch khắc: mỗi viên đá một vạch. Có tất cả bao nhiêu vạch?](figs/01-vi.svg)
+
+::: {.verse}
+**Năm mươi hai viên đá**
+
+| Năm hai viên đá đâu rồi?
+| Tên nào vác nổi, chắc ngồi đấm lưng.
+| Người tìm đáy giếng, soi thùng,
+| Đá còn nguyên đó, nằm trông nãy giờ.
 :::
 
-Ba giờ chiều thứ Bảy, cô Vernaxa đi qua cánh đồng, tay cầm một tờ khai.
+## Gói, rồi gói của những gói
 
-"Tường đứng được thì mặc nó đứng," cô nói. "Trên giấy cũng phải đứng nữa. Hai người đếm đá, mỗi người đếm riêng, ghi vào hai cuốn sổ. Hai cuốn ghi giống nhau thì tôi bấm lỗ." Cô liếm đầu bút chì. "Đường sắt làm thế từ dạo có người báo thừa một cây cầu."
+Từng ấy vạch mà đếm từng vạch một thì rất dễ lạc. Vì thế cả hai đều khoanh vòng bằng phấn, và từ đây mỗi người đi một ngả. Alice cứ $10$ vạch thì khoanh một vòng, cứ mười vòng lại khoanh một vòng lớn. Oliver thì cứ $12$ vạch khoanh một vòng, vì mỏ đá bán đá theo tá, và cứ mười hai vòng lại khoanh một vòng lớn.
 
-Hàng thứ bảy đã xong. Bác Jorvane đứng trên hai cái thùng, hai tay ngập trong vữa, đang đặt hàng thứ tám, và cái tai điếc của bác quay về phía cánh đồng. Không ai bắt chuyện với bác. Mặt trời chỉ còn một tiếng rưỡi nữa. Hai cuốn sổ nằm cạnh nhau trên nắp thùng vôi, cuốn dày của bãi đá và cuốn mỏng của anh Jexver, đều mở ở trang cuối.
+Xong đâu đấy, mỗi người ghi số lượng từng loại, từ lớn đến nhỏ.
 
-Cô Vernaxa nhìn vào một cuốn rồi viết. Sau đó cô nhìn vào cuốn kia, và cô ngừng viết.
+| | Vòng lớn | Vòng nhỏ | Vạch lẻ | Phiếu |
+|---|---:|---:|---:|---|
+| Alice, theo chục | $2$ | $0$ | $0$ | $200$ |
+| Oliver, theo tá | $1$ | $4$ | $8$ | $148$ |
 
-"Một trăm bốn mươi tám," cô nói. "Và hai trăm."
+Vòng lớn của Alice chứa $10\cdot10=100$ vạch. Vòng lớn của Oliver chứa $12\cdot12=144$ vạch. Vậy phiếu của cậu nói rằng
 
-## Năm mươi hai hòn đá
+$$1\cdot144+4\cdot12+8=144+48+8=200.$$
 
-"Thiếu năm mươi hai hòn," cô Vernaxa nói.
+Chẳng viên đá nào mất cả. **Con số là chính đống đá, còn các chữ số chỉ là lá thư kể về đống đá.** Hai lá thư đều đúng, chỉ có điều viết bằng hai thứ tiếng, mà không lá nào nói rõ là tiếng gì.
 
-"Bưu điện lấy rồi!" Oliver kêu.
+![Hình 2. Vẫn 200 vạch ấy. Bên trái gói theo chục, bên phải gói theo tá.](figs/02-vi.svg)
 
-Mặt anh Jexver trắng bệch, và lần này không phải vì vôi. "Em đếm từng hòn một," anh nói. "Lúc đẽo, lúc khuân, rồi lúc đặt." Anh chạy ra tường đếm lại, lấy ngón tay chỉ từng hòn. Rồi anh quay về. "Bác ấy đặt xong thì đủ hai trăm."
+Số vạch trong một vòng nhỏ gọi là **cơ số**, còn các ký hiệu gọi là **chữ số**. Khi cần phân biệt, người ta viết cơ số nhỏ xuống phía sau: $200=(148)_{12}$. Cơ số mười thì bỏ qua không viết, vì hầu hết mọi người có mười ngón tay và cho rằng như thế là đủ hiểu.
 
-"Thế thì sổ của bác ấy sai," Oliver nói.
+Có hai điều phải nhớ. Điều thứ nhất, chữ số nào cũng nhỏ hơn cơ số. Nếu còn lẻ mười hai vạch thì đã khoanh được thêm một vòng rồi. Bởi vậy khi đếm theo tá, ta cần một ký hiệu cho mười và một ký hiệu cho mười một, thường dùng $A$ và $B$. Điều thứ hai, chỗ trống cũng phải viết ra. Trong số $200$ của Alice, không có vòng nhỏ nào lẻ, không có vạch nào lẻ. Bỏ hai chữ số 0 đi thì cô chỉ còn $2$ viên đá.
 
-Tất cả cùng nhìn lưng bác Jorvane. Bác đặt một hòn đá, gõ một cái, và nó nằm thẳng.
+## Cái bãi có 841 viên đá
 
-"Tôi thì tôi không dám ra nói với bác ấy đâu," cô Vernaxa bảo.
+Bác thợ không thích ai vẽ phấn lên tường của mình. Liệu có đi từ $200$ đến $148$ mà không phải khoanh vòng không? Có, và đồ nghề thì đã sẵn từ truyện 8.3. Vòng mười hai vạch cũng là xe chở mười hai viên. Vậy ta chia:
 
-Alice đã kéo cuốn sổ dày về phía mình. Cô không nhìn dòng cuối. Cô đọc từ đầu trang như đọc một lá thư, vì cô muốn biết chuyện hỏng từ chỗ nào. Trang giấy rất ngay ngắn. Thỉnh thoảng giữa dòng lại có một hình vẽ bé tí, một cái bay hoặc một cái búa. Xưa nay cô cứ tưởng vẽ cho đẹp.
+$$200=16\cdot12+8$$
 
-![Hình 1. Sổ của bác thợ xây và sổ của người học việc, mở ở trang cuối.](figs/1-books.svg)
+Có $16$ vòng đầy, còn lẻ $8$ vạch. Số $8$ ấy là các vạch lẻ, nên là chữ số **cuối cùng**. Tiếp theo, gói $16$ vòng này đúng như thế, rồi lại gói những gì vừa nhận được:
 
-"Bác đánh xe," cô nói. "Hôm thứ Tư ấy. Là bao nhiêu hòn nhỉ?"
+| Phép chia | Số gói đầy | Số dư | Là chữ số của |
+|---:|---:|---:|---|
+| $200$ chia $12$ | $16$ | $8$ | các vạch lẻ |
+| $16$ chia $12$ | $1$ | $4$ | các vòng $12$ vạch |
+| $1$ chia $12$ | $0$ | $1$ | các vòng lớn $144$ vạch |
 
-"Bốn mươi bảy," anh Jexver đáp. Con số ấy thì cả đời anh không quên.
+Khi không còn gì để gói thì dừng. Oliver làm bài này ngay trên cửa, được số dư nào cậu viết luôn số ấy, từ trái sang phải, nên trên cửa hiện ra $841$. Đọc theo tá, đó là $8\cdot144+4\cdot12+1=1201$. Bác thợ đá giàu lên trong nửa phút. Bác có thêm $1001$ viên đá không tồn tại.
 
-"Ở đây bác ghi số ba. Rồi đến một cái bay."
+Số dư đầu tiên là chữ số cuối cùng. Phép chia lấy ra thứ nhỏ trước, còn chữ viết thì đặt thứ lớn lên đầu. Vì thế phải **điền từ phải sang trái**.
 
-Oliver cúi xuống xem. "Mà một hàng có hai mươi lăm hòn. Bác lại ghi hai mươi mốt."
+![Hình 3. Số dư lần lượt là 8, 4, 1. Viết từ phải sang thì được 148, viết từ trái sang thì được 841.](figs/03-vi.svg)
 
-"Bên trái có mười bốn. Bác ghi mười hai." Alice đặt ngón tay lên dòng dưới. "Còn bên phải thì chỉ có mỗi cái bay."
+Đường về còn ngắn hơn. Bắt đầu từ bên trái, với số $1$. Một vòng lớn là $12$ vòng nhỏ, thêm $4$ vòng nữa là $1\cdot12+4=16$. Từng ấy vòng là $16\cdot12$ vạch, thêm $8$ vạch lẻ nữa là $200$. Ta gặp lại đúng những số lúc nãy, theo thứ tự ngược lại: $1$, $16$, $200$. Chỉ cần nhớ "nhân với cơ số, cộng chữ số tiếp theo". Chẳng cần biết vòng lớn chứa $144$ vạch.
 
-Bây giờ hai cuốn sổ đang ở trước mặt bạn. Năm lần chúng ghi về cùng một chỗ đá, và cả năm lần chúng không khớp nhau. Bác Jorvane không nhầm chỗ nào hết. Bác đếm kiểu gì, và cái bay kia là gì?
+![Hình 4. Sang trái thì chia. Sang phải thì nhân mười hai rồi cộng chữ số. Cả hai lượt đều đi qua những số ấy.](figs/04-vi.svg)
 
-"Bên phải có mười một hòn," Alice nói chậm rãi. "Vậy cái bay là mười một. Chỉ bằng một ký hiệu thôi." Cô giơ hai bàn tay lên ngắm. "Bọn mình không có ký hiệu nào cho mười một. Bọn mình không cần, vì đến mười là đã sang đống mới rồi. Bác thì không. Bác đếm tiếp cho đến..."
+## Mỗi số chỉ có một lá thư
 
-"Mười hai với hai," Oliver nói. "Mười bốn! Đây không phải số mười hai, đây là một chữ *một* và một chữ *hai*. Một tá, và hai hòn lẻ."
+Đến đây có một điều đáng ngờ. Alice và Oliver có hai tờ phiếu khác nhau cho cùng một đống đá. Liệu có khi nào hai người cùng đếm theo tá, cùng làm đúng cách, mà lại ra các chữ số khác nhau không?
 
-"Còn hai mươi lăm là hai tá và một."
+Không thể, và lý do vẫn nằm ở truyện 8.3. Đếm theo tá thì cuối cùng ai cũng phải nói: có chừng này vòng đầy, và chừng này vạch lẻ, chưa đủ mười hai. Đó là một tờ phiếu xếp xe, mà phiếu như thế chỉ có một. Vậy chữ số cuối cùng đã được định, và số vòng cũng đã được định. Các chữ số còn lại, đứng cùng nhau, là lá thư kể về số vòng. Số vòng nhỏ hơn số ban đầu, và không âm. Với số vòng, mọi chuyện lặp lại: chữ số cuối đã được định, rồi tiếp tục như thế. Một dãy số nguyên không âm cứ nhỏ dần thì sau hữu hạn bước sẽ về $0$. Đến lúc đó, mọi chữ số đều đã được định.
 
-"Còn ba tá với một cái bay là ba mươi sáu với mười một." Anh Jexver đã rút bút chì ra. "Bốn mươi bảy," anh nói, và giọng anh gần như bình thường trở lại.
+Cũng những bước ấy cho thấy lá thư luôn luôn có, vì lúc nào cũng chia được. Vậy **trong mỗi cơ số, mỗi số nguyên từ $1$ trở lên có đúng một dãy chữ số**. Ở Chương 7, cách chứng minh này mang tên quy nạp mạnh: điều đã đúng cho mọi số nhỏ hơn thì đúng cho số kế tiếp.
 
-Chỉ còn dòng cuối cùng. *Một, bốn, tám.* Tám hòn lẻ. Bốn tá. Thế còn chữ số đứng đầu?
+Điều kiện nào ở đây cũng có việc để làm. Nếu cho phép chữ số quá lớn, một đống đá sẽ có hai lá thư, vì $16$ vòng và $8$ vạch cũng là $200$. Nếu cho phép chữ số 0 đứng đầu, ta sẽ có $148$, $0148$ rồi $00148$. Còn cơ số thì phải từ $2$ trở lên. Khoanh mỗi vòng một vạch thì có bao nhiêu vạch sẽ có bấy nhiêu vòng, chẳng có gì nhỏ đi. Đó chính là thứ đang nằm trên tường của bác thợ đá.
 
-"Mười hai tá," Alice nói. "Khi nào đủ mười hai tá thì bác dồn lại thành một đống to."
+## Phải viết dài bao nhiêu?
 
-$$1\cdot144+4\cdot12+8=200$$
+Vậy cơ số được phép nhỏ đến đâu? Máy tính dùng cơ số nhỏ nhất, là $2$. Nó chỉ có hai chữ số $0$ và $1$, theo cách hiểu của máy là "không có điện" và "có điện". Các gói chứa $1,2,4,8,16$ vạch và tiếp tục, gói sau gấp đôi gói trước.
 
-Bác Jorvane bước từ trên thùng xuống. Hòn cuối cùng đã nằm vào chỗ. Bác chùi tay và nhìn bốn khuôn mặt quanh cuốn sổ của mình. "Có chuyện gì?" bác hỏi. "Hai trăm hòn. Bác ghi rồi còn gì."
+![Hình 5. Số 200 trong cơ số 2: một gói 128, một gói 64 và một gói 8. Gói nào trống thì viết 0.](figs/05-vi.svg)
 
-"Nhưng bác *nói* là hai trăm," Oliver nói, "mà bác lại *viết* một trăm bốn mươi tám!"
+| Cơ số | Số $200$ | Số chữ số | Vì sao từng ấy |
+|---:|---|---:|---|
+| $12$ | $148$ | $3$ | $144\le200<1728$ |
+| $10$ | $200$ | $3$ | $100\le200<1000$ |
+| $3$ | $21102$ | $5$ | $81\le200<243$ |
+| $2$ | $11001000$ | $8$ | $128\le200<256$ |
 
-"Đá nằm thế nào thì bác viết thế ấy," bác Jorvane nói. "Một đống to, bốn tá, tám hòn. Thầy bác cũng làm thế, vì một tá thì chia hai được, chia ba được, chia bốn được, chia sáu cũng được. Cứ thử chia mười kiểu ấy xem." Bác ngẫm nghĩ. "Kể ra thì tiền bán đá lúc nào cũng lạ. Bác viết một trăm vào giấy tính tiền, người ta mang tiền đến, và lần nào cũng thiếu. Bác chẳng nói gì. Bác cứ tưởng thời buổi khó khăn."
+Cột cuối cho biết cách tìm độ dài mà khỏi phải chia. Chữ số đầu tiên ứng với gói lớn nhất chưa vượt quá đống đá. Với cơ số $2$, đó là gói $128$, vì gói sau là $256$ thì đã quá lớn. Từ $1,2,4,\dots$ đến $128$ có tám gói, nên có tám chữ số. Ngay cả với cơ số nhỏ nhất, dòng chữ vẫn ngắn. Thêm một chữ số, đống đá có thể lớn gấp đôi. Thêm một vạch khắc thì chỉ được thêm một viên.
 
-Cô Vernaxa nhìn hai cuốn sổ một lúc lâu. Rồi cô viết vào tờ khai, bằng chữ: *hai trăm*. "Một bức tường," cô nói. "Viết kiểu gì thì nó cũng kệ." Cô gài bút chì lên vành tai. "Giờ nó chỉ còn phải đứng nữa thôi."
+Chữ số cuối còn cho biết một điều nữa. Trong cơ số mười, mỗi số là một bội của $10$ cộng với chữ số cuối. $2$ và $5$ đều chia hết $10$. Vậy theo truyện 8.2, chúng chia hết một số khi và chỉ khi chúng chia hết chữ số cuối của số ấy. Đếm theo tá thì có thêm $3$ nhập hội, vì $3$ chia hết $12$. Số $148$ của Oliver tận cùng là $8$, mà $3$ không chia hết $8$. Vậy $3$ cũng không chia hết đống đá, và ta biết điều đó mà chẳng cần làm phép chia nào.
 
-Trông thì ổn. Nhưng mẩu tường cũ bên trái qua trận bão không được lành lặn như thế. Trên cao, gió đã gặm mất mấy miếng ở mép tường, và sau những hòn đá mới ngoài cùng có những cái hốc to bằng nắm tay.
+## Con đường đã đi
 
-"Đá vụn," bác Jorvane nói. "Loại nhỏ ấy. Sau đống cuối cùng có cả một núi. Nhanh lên!" Bác chỉ tay lên mặt trời.
+![Hình 6. Số dư của truyện 8.3 cho ra lần lượt từng chữ số. Số dư chỉ có một, nên dãy chữ số cũng chỉ có một.](figs/06-vi.svg)
 
-## Mười hai vạch khắc
+Hai tờ giấy ghi các chữ số khác nhau chưa chắc đã cãi nhau. Phải hỏi xem người ta đã gói theo mấy. Trước kia mỗi viên đá một vạch, nay mỗi cỡ gói một chữ số.
 
-Oliver chạy đi. Đống cuối cùng không phải là đống đá, mà là những gì đá để lại: đá vụn, mảnh vỡ, ván gãy, và bão đã xô cả bụi tầm ma phủ lên trên. Cậu xúc đầy một xô, rồi xô thứ hai. Đến xô thứ ba thì cậu chạm tới bức tường cũ phía sau, và ở đó cậu quên luôn cái xô.
+::: {.verse}
+**Viết số một đống đá**
 
-"Ra đây mà xem!" cậu gọi. "Có người viết ở đây này!"
+| Gói xong, phần lẻ viết đầu,
+| Viết ngay chỗ cuối, rồi sau gói dần.
+| Số dư kế tiếp, mỗi lần
+| Đứng sang bên trái, xếp gần số kia.
 
-Đó là những vạch khắc vào đá, ngang tầm ngực cậu. Vạch nào cũng sâu, cũng gọn, tất cả thẳng một hàng. Có vạch dài bằng bàn tay, có vạch chỉ ngắn bằng ngón cái.
+| Lỡ tay viết ngược phiếu chia,
+| Nghìn viên lẻ một đêm khuya kéo về.
+:::
 
-*Dài, dài, ngắn, ngắn, dài, ngắn, dài, ngắn, ngắn, ngắn, ngắn, dài.*
-
-"Thầy bác đấy," bác Jorvane nói vọng lại từ trên tường. "Hết giấy là ông tính ở đấy. Bác chẳng bao giờ biết đọc thế nào. Ông hay bảo: cái búa có hai ký hiệu. Nó gõ, hoặc nó không gõ."
-
-Bác đang cần đá vụn nên bác làm tiếp. Nhưng Oliver cứ đứng đó, môi mấp máy. Đếm theo chục thì cần mười ký hiệu, đếm theo tá như bác Jorvane thì cần mười hai. Còn nếu một người chỉ có hai ký hiệu?
-
-"Thì đến hai là ông ấy phải sang đống mới rồi!" cậu nói. "Ông ấy có không, có một, hết. Hai đã là một đống. Hai đống như thế là một đống to hơn, tức là bốn. Rồi đến tám. Cứ thế gấp đôi!" Cậu đặt tay lên vạch đầu tiên bên trái. "Dài là một. Ngắn là không có gì. Một, hai, thế là ba..."
-
-Cậu cộng dọc theo hàng vạch, còn anh Jexver ghi lại. "Hai nghìn một trăm ba mươi mốt," cuối cùng cậu nói.
-
-"Tớ ra số khác," Alice nói. Cô đứng ở đầu kia, gần cổng, và cô đã bắt đầu từ đó. "Ba nghìn hai trăm ba mươi ba."
-
-Không ai nói gì. Trong một ngày mà đã hai lần có hai người cùng đếm một thứ.
-
-"Lần này thì không phải cùng một số nữa rồi," anh Jexver nói.
-
-"Vâng," Oliver nói. "Lần này có một đứa đang đứng nhầm đầu." Cậu nhìn suốt hàng vạch. "Số bé nằm phía nào? Bọn mình viết thì nó nằm bên phải. Mình quen thế. Nhưng ông ấy muốn viết kiểu nào chẳng được."
-
-Họ chịu, không biết. Đầu nào cũng là một vạch dài. Chính Euclid ngồi xuống trước bức tường mà cào, vì dưới các vạch có rêu, và trong rêu có con gì đó đang chạy trốn. Dưới vạch cuối cùng, ở phía cổng, lộ ra một dấu chấm. Alice lấy móng tay cái cạo giúp. Dưới vạch bên cạnh có hai dấu chấm. Rồi bốn. Rồi tám, rất nhỏ và rất sát nhau, và sau đó thì ông thầy không muốn chấm nữa.
-
-![Hình 2. Hàng vạch trên tường cũ, và mỗi chỗ đáng giá bao nhiêu. Cổng ở bên phải.](figs/2-notches.svg)
-
-"Một, hai, bốn, tám," Oliver nói. Cậu tiu nghỉu một lúc, rồi thôi không tiu nghỉu nữa. "Vậy là nó bắt đầu từ phía cổng. Thế thì tớ vẫn đi từ bên trái, nhưng lần này đi cho đúng. Tớ còn chẳng cần đến mấy số to." Cậu đi dọc hàng vạch và gõ vào từng vạch một. "Bước sang phải một bước thì gấp đôi, vì cái gì cũng được đẩy lên một chỗ. Gặp vạch dài thì thêm một. Một. Ba. Sáu. Mười hai. Hai mươi lăm."
-
-"Bằng một hàng đá," anh Jexver nói.
-
-"Năm mươi. Một trăm linh một. Hai trăm linh hai, bốn trăm linh bốn, tám trăm linh tám. Một nghìn sáu trăm mười sáu." Cậu đã đến sát cổng, ngón tay đặt trên vạch cuối cùng. Đó là một vạch dài. "Ba nghìn hai trăm ba mươi ba."
-
-"Ông ấy có cái gì mà những ba nghìn hai trăm ba mươi ba?" Alice hỏi.
-
-"Không phải đá," bác Jorvane nói. "Chưa bao giờ nhà bác có nhiều đến thế cùng một loại." Bác xách cái xô rỗng đi tới. "Hôm ấy ông vui lắm. Ông mua bia mời cả làng. Mà hỏi vì sao thì ông không nói."
-
-Rồi họ nhìn thấy cái đinh. Nó cắm ở mạch vữa ngay dưới hàng vạch, và trên đó treo một tấm thẻ vàng. Chắc tấm thẻ treo ở đó lâu lắm rồi, vì mực đã ngả nâu.
-
-**Chúng tôi đọc tất cả. Cái này chúng tôi cũng đã đọc, và chúng tôi không hiểu. Ai tìm thấy thì xin mời đến. Bưu điện.**
+Bác thợ đá trát phẳng bức tường rồi khắc lên đó ba chữ số, $148$, kèm số $12$ nho nhỏ bên cạnh. Tám hàng đá xây được, vừa đủ, không thừa viên nào. Oliver tự hỏi nếu thiếu mất một viên thì sao. Với $199$ viên, cậu không tìm ra cách nào xếp thành những hàng bằng nhau, trừ khi xếp một hàng dài duy nhất, hoặc mỗi hàng một viên. Cậu tìm chưa kỹ, hay có những số nhất định không chịu chia đều?
 
 ## Bí mật toán học
 
-Hãy chọn một số nguyên $b\ge2$, gọi là **cơ số**. Khi đó mọi số nguyên $n\ge1$ đều viết được thành
+> **Định nghĩa.** Cho số nguyên $b\ge2$, gọi là **cơ số**. **Biểu diễn** của $n\ge1$ trong cơ số $b$ là một đẳng thức
+>
+> $$n=d_k\,b^k+\dots+d_1\,b+d_0$$
+>
+> với các số nguyên $0\le d_i<b$ và $d_k\ne0$. Các $d_i$ là các **chữ số**, và ta viết $n=(d_k\dots d_1d_0)_b$.
+>
+> **Định lý.** Trong mỗi cơ số $b\ge2$, mỗi số nguyên $n\ge1$ có đúng một biểu diễn.
+>
+> **Tìm các chữ số.** Chia $n$ cho $b$. Số dư là $d_0$. Làm như thế với thương để được $d_1$, rồi tiếp tục, cho đến khi thương bằng $0$.
+>
+> **Độ dài.** $n$ có $k+1$ chữ số trong cơ số $b$ khi và chỉ khi $b^k\le n<b^{k+1}$.
 
-$$n=d_kb^k+\dots+d_1b+d_0,$$
+Cách đọc các ký hiệu: số nhỏ viết dưới một chữ số cho biết chỗ đứng, đếm từ phải sang và bắt đầu từ $0$, nên $d_0$ là chữ số cuối. $b^k$ là cỡ của một gói: $b^0=1$ là một vạch lẻ, $b^1=b$ là một vòng, $b^2$ là một vòng của các vòng. $(148)_{12}$ đọc là "một bốn tám trong cơ số mười hai", vì đọc "một trăm bốn mươi tám" tức là đã hứa rằng ta gói theo chục. Số $0$ thì không có chữ số nào khác $0$ để đứng đầu, nhưng ta vẫn viết là $0$.
 
-trong đó mỗi **chữ số** $d_i$ là một số nguyên với $0\le d_i<b$, và chữ số đứng đầu, $d_k$, khác không. Ta viết $n=(d_k\dots d_1d_0)_b$. Vậy
+## Sổ tay của Alice
 
-$$200=(200)_{10}=(148)_{12},\qquad 3233=(110010100001)_2.$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Cơ số và chữ số | Vòng phấn, rồi vòng của những vòng | Viết một đống lớn bằng vài ký hiệu |
+| Điền số dư từ phải sang | Cánh cửa có số $841$ | Đổi từ cơ số này sang cơ số khác |
+| Nhân cơ số, cộng chữ số tiếp theo | Một vòng mở ra thành mười hai | Từ các chữ số tìm lại con số |
+| Chỉ có một dãy chữ số | Mỗi phép chia một tờ phiếu | Tin chắc: cùng cơ số mà khác chữ số thì khác số |
 
-Tìm các chữ số bằng cách nào? Bằng chiếc xe cuối cùng. Trong $n$, mọi phần trừ $d_0$ đều là bội của $b$. **Vậy chữ số cuối chính là số dư khi chia $n$ cho $b$.** Thương là số ban đầu bỏ đi chữ số cuối, và với thương ta lại làm y như thế:
+## Thử nghĩ xem
 
-$$\begin{aligned}200&=16\cdot12+8\\16&=1\cdot12+4\\1&=0\cdot12+1\end{aligned}$$
+1. Viết $45$ trong cơ số $2$ thế nào? Vì sao nhìn chữ số cuối là biết số ấy chẵn hay lẻ?
+2. Có người bảo $(132)_3$ là một cách viết bình thường. Sai ở đâu?
+3. Cơ số nào cũng có một số được viết là $10$. Đó là số nào, và vì sao?
 
-Các chữ số hiện ra từ sau ra trước: đầu tiên là 8, rồi 4, rồi 1. Ai cứ thấy số nào viết số ấy thì được 841, và người ấy đang đứng nhầm đầu tường.
-
-Ở mục 8.3 ta đã thấy thương và số dư là cố định, không chọn được. Vậy ở đây cũng không bước nào được chọn cả. **Trong mỗi cơ số, mỗi số có đúng một cách viết.** Vì thế bác Jorvane và anh Jexver mới so sổ với nhau được. Và cũng vì thế, một hàng vạch chỉ một số duy nhất, một khi đã biết nó bắt đầu từ đầu nào.
-
-Muốn đi ngược lại, từ các chữ số về con số, thì hãy đi như Oliver. Bắt đầu từ 0, rồi cứ gặp mỗi chữ số từ trái sang thì nhân với $b$ và cộng chữ số ấy vào.
-
-Những chữ số lớn hơn chín cần ký hiệu mới. Trong cuốn cẩm nang, 10 viết là $A$ và 11 viết là $B$, chứ không phải cái búa và cái bay.
-
-::: {.play #long-and-short}
-![](figs/play-still.svg)
-
-**Búa và đục.** Hãy khắc một số lên tường. Bấm vào một vạch thì nó thành dài hoặc thành ngắn, và chỗ cuối cùng sát cổng có giá trị là một. Có năm số, số cuối thì bạn biết rồi. Hãy để ý xem từ 100 sang 200 có chuyện gì. Trên giấy, hãy vẽ các vạch, rồi tính xem người bắt đầu từ đầu sai sẽ đọc ra số mấy.
+::: {.answers}
+**Lời giải.** 1. $45=22\cdot2+1$, $22=11\cdot2+0$, $11=5\cdot2+1$, $5=2\cdot2+1$, $2=1\cdot2+0$, $1=0\cdot2+1$. Điền từ phải sang, ta được $(101101)_2$. Chữ số cuối là số dư khi chia cho $2$, và số dư ấy bằng $0$ khi và chỉ khi số đã cho là số chẵn. 2. Cơ số $3$ chỉ có các chữ số $0$, $1$ và $2$. Có ba vòng nhỏ thì đã phải khoanh thành một vòng lớn. Đếm lại: $9+9+2=20$, mà $20=(202)_3$. 3. Đó là chính cơ số. Viết "$10$" nghĩa là có một vòng và không có vạch lẻ, mà một vòng chứa bao nhiêu vạch là do cơ số định.
 :::
 
-## Thử tại nhà: ba mươi mốt trên một bàn tay
+## Ghi chú lịch sử
 
-Một bàn tay đếm được đến mấy? Nếu mỗi ngón tính là một thì được đến năm. Bây giờ hãy cho ngón tay hai ký hiệu, giơ lên và gập xuống. Ngón cái là một, ngón trỏ là hai, ngón giữa là bốn, rồi đến tám, và ngón út là mười sáu. Bắt đầu bằng nắm tay, đó là không, rồi đếm tiếp. Đến ba thì cần ngón cái và ngón trỏ, còn đến bốn thì chỉ có mỗi ngón giữa, nên hãy giơ thế nào cho không ai phật ý. Một bàn tay thì đếm được đến mấy? Còn cả hai bàn? Sau đó nhờ ai đó giơ ngón cái, ngón giữa và ngón út cho bạn xem, và hãy nói ra con số nhanh hơn là đếm đến nó.
+**Những chữ số ra đời ở một ngôi trường Bắc Cực.** Ở Kaktovik, miền bắc Alaska, người ta nói tiếng Iñupiaq, thứ tiếng đếm theo hai mươi, có thêm bậc nhỏ ở số năm. Tháng 9 năm 1994, học sinh trường Harold Kaveolook đang tìm hiểu cơ số $2$ thì nhận ra mười chữ số quen thuộc không hợp với cách đếm của mình. Ban đầu các em đặt thêm mười ký hiệu mới, nhưng khó nhớ quá. Sau đó các em làm ra những chữ số ghép bằng nét gạch, nhìn vào là thấy mấy lần năm và mấy đơn vị. Năm 2021 có đề nghị đưa các chữ số này vào Unicode, bảng ký hiệu dùng chung cho máy tính. Trong cơ số $20$, số $2026$ chỉ có ba chữ số: $5$, $1$ và $6$.
 
-## Câu đố
+*Nguồn: E. Marín Silva, K. Miller và C. Strand, "Unicode request for Kaktovik numerals", L2/21-058R, 29 tháng 4 năm 2021.*
 
-1. Bác Jorvane bán một trăm hòn đá. Bác đã viết gì vào giấy tính tiền, và đáng lẽ phải viết gì để người ta mang đủ tiền?
-2. Trong sổ của anh Jexver, chỉ nhìn chữ số cuối là biết ngay một số có chẵn không, và có chia hết cho năm không. Còn trong sổ của bác Jorvane thì nhìn chữ số cuối biết được gì? Những cây thước nào chia vừa cả con số đúng khi chúng chia vừa chữ số cuối?
-3. Ông thầy có chỗ cho mười hai vạch. Số lớn nhất ông khắc được ở đó là số nào? Và muốn viết một triệu thì cần bao nhiêu vạch?
+**Cơ số sáu mươi mà thiếu số 0.** Người Babylon viết số trong cơ số $60$, chỉ dùng hai ký hiệu, một cho $1$ và một cho $10$. Suốt một thời gian dài, họ không có ký hiệu cho chỗ trống. Thế là $1$ và $60$ trông giống nhau trên phiến đất sét, người đọc phải dựa vào phần chữ xung quanh mà đoán. Mãi về sau mới có ký hiệu cho chỗ trống ở giữa một số. Ngày nay một giờ vẫn có $60$ phút, một phút vẫn có $60$ giây. Lúc một giờ đúng, đồng hồ điện tử hiện $1{:}00$, và như thế là nói được điều mà các phiến đất sét thời đầu không nói được: chỗ này trống.
 
-::: answers
-**1.** Bác viết 84, vì $100=8\cdot12+4$. Người ta đọc là tám mươi tư và mang thiếu tiền của mười sáu hòn. Với người khác thì đáng lẽ bác phải viết 100, mà trong sổ của bác con số ấy lại nghĩa là một đống to, 144. **2.** Mọi cây thước chia vừa mười hai: 2, 3, 4 và 6, và cả chính mười hai nữa, nhưng chỉ khi chữ số cuối là không. Vì $n=12m+d$, mà cây thước như thế đằng nào cũng chia vừa $12m$. Phần còn lại là chuyện hòn đá bị che ở mục 8.2. **3.** Mười hai vạch dài, tức là $2^{12}-1=4095$. Muốn viết một triệu thì cần hai mươi vạch, vì $2^{19}=524288$ thì chưa đủ mà $2^{20}=1048576$ thì thừa.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Không ai viết 148 thay cho hai trăm suốt bốn mươi năm mà chẳng có người hàng xóm nào sang nói chuyện. Nhưng đếm theo tá và theo mười hai tá là có thật, và nhiều nơi bây giờ vẫn đếm trứng như vậy. Vữa vôi mới một ngày tuổi thì rất sợ băng giá. Thợ xây thật sẽ bắt đầu từ mùa xuân, hoặc phủ rơm lên tường. Còn những vạch khắc cổ trên tường và trên gậy thì phần lớn đơn giản hơn nhiều: mỗi con cừu một vạch.
-
-## Trên bến tàu
-
-Khi mặt trời chạm vách đá, bác Jorvane ấn mẩu đá vụn cuối cùng vào cái hốc cuối cùng. Bác lùi lại. Bác nhìn dọc bức tường, từ mẩu tường cũ đến cổng rồi từ cổng đến vách đá, tám hàng và một hàng, sau đó bác lấy đốt ngón tay gõ vào tường và áp cái tai còn thính lên.
-
-"Chẵn," bác Jorvane nói.
-
-Trong cổng có tiếng tách một cái. Cánh cổng tự mở ra, chậm rãi, dù cả tuần nay ai cũng có thể đi vòng qua nó.
-
-Cô Vernaxa rút tấm vé ra. "Tám," cô nói, và bấm lỗ thứ tám.
-
-Họ cùng nhau khiêng hòn đá sáu mươi mốt ngón ra khỏi bụi tầm ma, rồi kê nó lên hai hòn ngắn, bên cạnh đường ray. "Nó chẳng chia vừa vào đâu cả," bác Jorvane nói. "Thế thì để ngồi." Họ ngồi thành một hàng, và hòn đá vừa đủ dài. Trên đầu gối Oliver là tấm thẻ vàng.
-
-"Bọn mình sẽ đến đó," cậu nói.
-
-"Đằng nào đường ray cũng đi đến đó," cô Vernaxa nói.
-
-Anh Jexver đã lấy một cái đục nhỏ khắc gì đó lên mặt sau thùng vôi. Đó là hai mươi lăm vạch thẳng tắp, vì chưa ai bảo anh là có thể viết ngắn hơn. "Mai là có đứa mới đến đây," bác Jorvane bảo anh. "Đứa học việc mới. Cậu sai nó đi tìm hòn đá. Và khi nào nó về thì cậu hỏi nó vì sao." Anh Jexver đỏ đến tận mang tai, rồi anh ghi vào sổ.
-
-Rồi trời lạnh hẳn. Nghe được cả tiếng lạnh, tiếng lách tách rất nhỏ trong cỏ. Bức tường đứng dưới ánh trăng và chẳng làm gì cả.
-
-![Hình 3. Đêm thứ Bảy. Cổng đã mở, và hòn đá sáu mươi mốt ngón thành một cái ghế dài.](figs/3-gate.svg)
-
-Trên tàu, chiếc bình nâu năm lít đứng trên bàn của Alice. Bác Jorvane đã bọc nó trong một cái bao, và chỉ nói rằng bác vẫn còn cái ba lít. Alice viết lên mặt sau tờ khai, vì đường sắt chỉ cần mặt trước.
-
-::: verse
-| Theo mười, theo tá hai bên,
-| một tường hai sổ, viết lên chẳng bằng.
-| Thầy xưa ngồi dưới ánh trăng,
-| vạch dài là một, ngắn rằng là không.
-| Đứng bên cánh cổng mà trông:
-| ba hai ba ba, một dòng khắc sâu.
-| Chục hay là tá, sao đâu,
-| bức tường vẫn đứng, trắng đầu vì sương.
-:::
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Chữ số của học trò**
-
-Trong tiếng Iñupiaq ở Alaska, người ta đếm theo hai mươi. Tháng 9 năm 1994, học sinh làng Kaktovik đang làm tính với cơ số hai thì nhận ra rằng tiếng nói của mình cũng có một cơ số. Để viết theo cơ số hai mươi, lúc đầu các em nghĩ thêm mười ký hiệu, nhưng không ai nhớ nổi. Thế là các em làm ra những chữ số mới, toàn bằng nét thẳng: nét ở dưới đếm từng một, nét ở trên đếm từng năm. Với chúng, nhiều phép tính nhìn là thấy. Năm 1998, phía Canada của Hội đồng Inuit vùng quanh Bắc Cực ủng hộ các chữ số này, và từ năm 2022 chúng có mặt trong Unicode, bảng tất cả các ký hiệu mà máy tính biết.
-
-*Nguồn: Eduardo Marín Silva, Kirk Miller và Catherine Strand, "Đề nghị đưa chữ số Kaktovik vào Unicode", 2021; Tiêu chuẩn Unicode, phiên bản 15.0.*
-:::
-
-::: card
-**Chưa ai biết · Lũy thừa của hai mà không có chữ số 2**
-
-Hãy viết các lũy thừa của hai theo cơ số ba. Khi đó $4=(11)_3$ và $256=(100111)_3$, và cả hai đều không có chữ số 2. Số 1 cũng không có. Còn số nào nữa không? Paul Erdős tin là không. H. Gupta tìm đến tận $2^{4373}$ mà không thấy số nào khác. Nhưng chưa ai chứng minh được. Erdős viết: "Theo như tôi thấy, chúng ta chưa có trong tay phương pháp nào để tấn công giả thuyết này."
-
-*Nguồn: Jeffrey C. Lagarias, "Khai triển cơ số ba của các lũy thừa của 2", arXiv math/0512006.*
-:::
-
-::: links
-**Truyện sau:** 9.1, *Những bưu kiện không chịu chia*. Đường ray chạy thẳng vào một bưu điện, và ở đó có người đã đọc hết mọi thứ rồi.
-
-**Quay lại:** Trước truyện 8.1, *Nội quy của bãi đá*, có một câu đố bốn dòng. Bây giờ thì bạn biết ai đang nói rồi. Và 8.3, *Chiếc xe cuối cùng*, để xem vì sao chỉ có một thương và một số dư.
-
-**Bưu thiếp từ ga C1** (Giải tích số): *"Alice thân mến, có ông khách muốn một phần mười, viết bằng cơ số hai. Nó bắt đầu là 0,000110011, và chúng tôi viết từ tháng Ba đến giờ chưa xong. Xin gửi thêm giấy. Edmund & Sons, chi nhánh Làm Tròn."*
-
-**Trong Math3 Handbook:** F1, mục 8.6, định nghĩa `def:base-representation`, thuật toán `alg:to-base`, mệnh đề `prop:base-representation-unique`, hình `fig:base-two-blocks`, và chỗ dễ sai `pit:div-digit-order`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Babylonian numerals", MacTutor.*
