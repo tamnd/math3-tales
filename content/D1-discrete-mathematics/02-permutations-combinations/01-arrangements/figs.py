@@ -26,7 +26,7 @@ TEXT = {
         places=['trên cùng', 'ở giữa', 'dưới cùng'], drawer='trong ngăn kéo', choices=['6 lựa chọn', '5 lựa chọn', '4 lựa chọn'],
         block='lá trên cùng', all='cả sáu lá cờ: 6 · 5 · 4 · 3 · 2 · 1 = 720', first='tín hiệu', rest='ba lá còn lại, theo 3! = 6 thứ tự',
         steps=['dừng ở số 2', 'số lớn hơn kề nó là 3', 'đổi chỗ', 'viết ngược đoạn đuôi'],
-        road=[('Kể cả thứ tự', 'thị trưởng hay con bò'), ('Sáu, năm, bốn', 'quy tắc nhân'), ('Giai thừa giảm', 'k thừa số'), ('Hoán vị', 'dùng hết, n!'), ('Thứ tự từ điển', 'số nhỏ đứng trước'), ('Dòng kế tiếp', 'không sót dòng nào')],
+        road=[('Có kể thứ tự', 'thị trưởng hay con bò'), ('Sáu, năm, bốn', 'quy tắc nhân'), ('Giai thừa giảm', 'k thừa số'), ('Hoán vị', 'dùng hết, n!'), ('Thứ tự từ điển', 'số nhỏ đứng trước'), ('Dòng kế tiếp', 'không sót dòng nào')],
         titles=['Hai cột cờ. Bên trái từ trên xuống là đỏ, xanh, vàng, báo thị trưởng. Bên phải là vàng, xanh, đỏ, báo con bò',
                 'Sáu cột cờ treo ba lá 1, 2 và 3 theo đủ sáu thứ tự',
                 'Ba bước chọn. Ngăn kéo có sáu lá, rồi năm, rồi bốn, mỗi bước cột cờ thêm một lá',
@@ -34,7 +34,7 @@ TEXT = {
                 'Bên trái là cột cờ có ba lá 1, 2, 3, bên phải là sáu cột treo tiếp ba lá 4, 5, 6 theo mọi thứ tự',
                 'Bốn nhóm, mỗi nhóm bốn cột cao thấp theo các số 2431, 2431, 3421 và 3124',
                 'Hai mươi bốn dòng từ 1234 đến 4321 xếp thành bốn cột. Hai dòng 2431 và 3124 được đánh dấu',
-                'Các bước của truyện: kể cả thứ tự, sáu năm bốn, giai thừa giảm, hoán vị, thứ tự từ điển, dòng kế tiếp']),
+                'Các bước của truyện: có kể thứ tự, sáu năm bốn, giai thừa giảm, hoán vị, thứ tự từ điển, dòng kế tiếp']),
 }
 
 

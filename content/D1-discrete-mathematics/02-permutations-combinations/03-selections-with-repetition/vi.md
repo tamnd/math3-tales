@@ -1,8 +1,8 @@
 ---
 title: Kẹo và những que diêm ngăn giữa
 form: 2
-quote: "Người ta hỏi ý kiến tôi bảy lần, lần nào tôi cũng đáp: giấy."
-by: "Chiếc túi kẹo, về cuộc trò chuyện với một cậu bé rất kỹ tính"
+quote: "Chưa bao giờ có ai hỏi tôi muốn về với ai. Tôi bảo: với đứa giữa."
+by: "Viên kẹo thứ tư, về cuộc trò chuyện với một cậu bé rất kỹ tính"
 ---
 
 Ông Fendrisk xếp bảy viên kẹo thành một hàng trên bàn, vì thứ gì ông cũng xếp thành hàng, rồi nhờ Oliver tìm xem ba đứa trẻ có thể chia kẹo theo bao nhiêu cách. Ba đứa đứng ở phía bên kia bàn. Đó là những đứa vẫn ôm cờ chạy lên cầu thang của tháp, và ai cũng gọi chúng là đứa lớn, đứa giữa và đứa nhỏ. Theo chúng thì chuyện này chẳng cần phải tính.
@@ -13,11 +13,11 @@ Các viên kẹo giống hệt nhau. Viên nào cũng gói trong giấy vàng, k
 
 ## Oliver hỏi ý kiến từng viên kẹo
 
-Cậu bạn Oliver bắt đầu từ viên thứ nhất. Cậu cúi xuống, lễ phép hỏi nó muốn về với ai. Có ba câu trả lời: đứa lớn, đứa giữa hoặc đứa nhỏ. Viên thứ hai cũng có ba câu trả lời, và cứ thế cho đến viên thứ bảy. Theo quy tắc nhân của Chương 1, có
+Oliver bắt đầu từ viên thứ nhất. Cậu cúi xuống, lễ phép hỏi viên kẹo muốn về với ai. Có ba câu trả lời: đứa lớn, đứa giữa hoặc đứa nhỏ. Viên thứ hai cũng có ba câu trả lời, và cứ thế cho đến viên thứ bảy. Theo quy tắc nhân của Chương 1, có
 
 $$3\cdot3\cdot3\cdot3\cdot3\cdot3\cdot3=3^7=2187$$
 
-bản ghi câu trả lời. Con số này đếm đúng, nhưng đếm một thứ khác: số cách chia bảy viên kẹo khác nhau. Ở đây như thế là thừa rất nhiều, vì chỉ có Oliver biết viên nào nói gì, còn bọn trẻ chỉ thấy mình được mấy viên.
+danh sách trả lời. Nếu bảy viên kẹo đều khác nhau thì đó chính là số cách chia. Ở đây như thế là thừa rất nhiều, vì chỉ có Oliver biết viên nào nói gì, còn bọn trẻ chỉ thấy mình được mấy viên.
 
 Nhưng ở mục 2.2 cậu đã học được một điều. Đếm thừa thì chia cho số cách xếp thứ tự. Bảy viên kẹo có $7!=5040$ thứ tự, thế là cậu chia:
 
@@ -27,16 +27,16 @@ Hóa ra không có nổi nửa cách để chia chỗ kẹo này. Ông Fendrisk 
 
 Quy tắc ở mục 2.2 có một điều kiện: thứ nào cũng phải bị đếm số lần như nhau. Vậy hãy xem mỗi cách chia đã bị đếm mấy lần.
 
-| Cách chia | Phải chọn những gì | Số bản ghi |
+| Cách chia | Phải chọn những gì | Số danh sách trả lời |
 |---|---|---|
 | $(7,0,0)$ | không phải chọn, cả bảy viên đều nói "đứa lớn" | 1 |
 | $(6,1,0)$ | viên nào về với đứa giữa | 7 |
 | $(5,1,1)$ | một viên cho đứa giữa, rồi một viên cho đứa nhỏ | $7\cdot6=42$ |
 | $(3,2,2)$ | ba trong bảy viên cho đứa lớn, rồi hai trong bốn viên còn lại cho đứa giữa | $\binom73\binom42=35\cdot6=210$ |
 
-![Hình 2. Bốn cách chia và chồng bản ghi của từng cách. Các chồng không bằng nhau.](figs/02-vi.svg)
+![Hình 2. Bốn cách chia và chồng danh sách trả lời của từng cách. Các chồng không bằng nhau.](figs/02-vi.svg)
 
-Có chồng chỉ gồm một bản ghi, có chồng gồm 210 bản. Không có con số nào để chia chung cho tất cả các chồng ấy. Lối làm "đếm có thứ tự rồi chia" hỏng ngay ở bước thứ hai, và đổi sang số chia nào khác cũng không cứu được.
+Có chồng chỉ gồm một danh sách, có chồng gồm 210 danh sách. Không có con số nào để chia chung cho tất cả các chồng ấy. Lối làm "đếm có thứ tự rồi chia" hỏng ngay ở bước thứ hai, và đổi sang số chia nào khác cũng không cứu được.
 
 ## Oliver dốc hết túi áo
 
@@ -46,7 +46,7 @@ Kẹo nằm trước que diêm thứ nhất là phần của đứa lớn. Kẹo
 
 ![Hình 3. Ba cách chia viết thành những dòng có bảy viên kẹo và hai que diêm. Nếu hai que diêm nằm sát nhau thì đứa giữa không được viên nào.](figs/03-vi.svg)
 
-Mỗi cách chia cho một dòng như thế, và mỗi dòng cho lại một cách chia: chỉ cần đếm số kẹo giữa các que diêm. Lúc đi không mất gì, lúc về cũng không mất gì. Một mối ghép mà mỗi thứ ở bên này có đúng một bạn ở bên kia, và ngược lại, gọi là một **song ánh**. Nhờ nó, ta được phép đếm các dòng thay cho các cách chia.
+Từ mỗi cách chia, ta xếp được đúng một dòng như thế. Nhìn mỗi dòng, ta đọc lại được đúng một cách chia: chỉ cần đếm số kẹo đứng trước, đứng giữa và đứng sau hai que diêm. Khi mỗi thứ ở bên này ghép với đúng một thứ ở bên kia, và ngược lại, người ta gọi đó là một **song ánh**. Nhờ vậy, đếm dòng cũng là đếm cách chia. Ở Việt Nam, bài này quen gọi là bài toán chia kẹo Euler.
 
 Hai viên kẹo và ba đứa trẻ là trường hợp đủ nhỏ để vẽ ra cho hết. Mỗi dòng có $2+2=4$ chỗ, và hai que diêm chiếm hai chỗ. Có $\binom42=6$ cách đặt.
 
@@ -62,20 +62,22 @@ cách chia. Không ai phải chia những chồng cao thấp khác nhau nữa, v
 **Hai que diêm**
 
 | Bảy viên kẹo xếp một hàng,
-| Hai que diêm đặt, rõ ràng chia ba.
-| Khúc đầu đứa lớn nhận quà,
-| Khúc sau đứa nhỏ, giữa là đứa kia.
+| Hai que diêm đặt xen ngang làm ngăn.
+| Đầu hàng đứa lớn được ăn,
+| Cuối hàng đứa nhỏ, giữa phần đứa kia.
 :::
 
-Cô bé Alice thử lại con số. Cô xếp mọi cách chia thành một hình tam giác. Nếu đứa lớn được bảy viên thì có 1 cách chia. Được sáu viên thì có 2 cách, vì viên còn lại về với đứa giữa hoặc đứa nhỏ. Được năm viên thì có 3 cách, cứ thế xuống đến 8 cách. Cộng lại là $1+2+3+4+5+6+7+8=36$.
+Alice thử lại con số. Cô xếp mọi cách chia thành một hình tam giác. Nếu đứa lớn được bảy viên thì có 1 cách chia. Được sáu viên thì có 2 cách, vì viên còn lại về với đứa giữa hoặc đứa nhỏ. Được năm viên thì có 3 cách, cứ thế xuống đến 8 cách. Cộng lại là $1+2+3+4+5+6+7+8=36$.
 
 ![Hình 5. Đủ 36 cách chia. Trên mỗi dòng, đứa lớn được cùng một số kẹo. Ba chữ số lần lượt là phần của đứa lớn, đứa giữa, đứa nhỏ.](figs/05-vi.svg)
 
-Với $k$ viên kẹo và $n$ đứa trẻ, lý lẽ vẫn vậy. Số que diêm ít hơn số đứa trẻ một que, tức là $n-1$. Dòng có $k+n-1$ chỗ, và ta chọn chỗ cho que diêm hoặc chọn chỗ cho kẹo:
+Với $k$ viên kẹo và $n$ đứa trẻ, lý lẽ vẫn vậy. Số que diêm ít hơn số đứa trẻ một que, tức là $n-1$. Dòng có $k+n-1$ chỗ, và ta chọn chỗ cho que diêm hoặc chọn chỗ cho kẹo. Cũng như chuyện người chèo và người ở lại, hai cách chọn ấy cho cùng một con số:
 
 $$\binom{n+k-1}{n-1}=\binom{n+k-1}{k}$$
 
-Cũng có thể nhìn chuyện này từ phía chiếc túi. Ta gọi tên một đứa trẻ, bảy lần như thế. Tên nào cũng được gọi lại nhiều lần, và gọi theo thứ tự nào cũng được. Cách chọn như vậy là một **tổ hợp lặp** chập $k$ của $n$: lấy $k$ lần, mỗi lần một trong $n$ loại, loại nào cũng được lấy lại, và chỉ cần biết mỗi loại được lấy mấy lần. Kết quả không phải là một tập hợp, nơi mỗi thứ chỉ có mặt một lần, mà là một **đa tập hợp**, nơi người ta ghi rõ mỗi thứ có mặt mấy lần. Mua sáu cái bánh thuộc bốn loại cũng là chuyện như thế. Và ai đi tìm mọi số nguyên $x,y,z$ từ $0$ trở lên sao cho $x+y+z=7$ thì người ấy cũng đang chia kẹo.
+Mua bánh cũng là chuyện như thế. Tiệm có bốn loại bánh, và có người mua sáu cái. Người ấy sáu lần gọi tên một loại bánh. Loại nào cũng được gọi lại, và gọi theo thứ tự nào cũng được. Cách chọn như vậy là một **tổ hợp lặp** chập $k$ của $n$: lấy $k$ lần, mỗi lần một trong $n$ loại, và chỉ cần biết mỗi loại được lấy mấy lần. Ở đây $n=4$ và $k=6$. Trong một tập hợp, mỗi thứ chỉ có mặt một lần. Trong túi bánh, một loại có thể có mặt nhiều lần, và một bộ như thế gọi là **đa tập hợp**.
+
+Với bảy viên kẹo, ba đứa trẻ đóng vai các loại bánh. Ta bảy lần gọi tên một đứa, vậy $n=3$ và $k=7$. Và ai đi tìm mọi số nguyên $x,y,z$ từ $0$ trở lên (các số tự nhiên) sao cho $x+y+z=7$ thì người ấy cũng đang chia kẹo.
 
 ## Bọn trẻ ra điều kiện
 
@@ -83,9 +85,9 @@ Trong lúc đó bọn trẻ bắt đầu ra điều kiện, mà điều kiện n
 
 Điều kiện thứ nhất: không đứa nào phải về tay không. Vậy trước hết cho mỗi đứa một viên. Còn bốn viên thì chia thế nào cũng được, có $\binom{4+2}2=\binom62=15$ cách. Nhìn vào dòng kẹo cũng thấy điều đó. Giữa bảy viên kẹo có sáu khe, và hai que diêm phải nằm ở hai khe khác nhau, nếu không sẽ có đứa chẳng được gì. Lại là $\binom62$. Nói chung, có $\binom{k-1}{n-1}$ cách chia $k$ viên kẹo cho $n$ đứa trẻ sao cho đứa nào cũng được ít nhất một viên.
 
-Điều kiện thứ hai là của đứa lớn: nó muốn được ít nhất ba viên. Vẫn mẹo ấy dùng được. Đưa trước cho nó ba viên rồi chia bốn viên còn lại. Lại có 15 cách.
+Điều kiện thứ hai là của đứa lớn: nó muốn được ít nhất ba viên. Mẹo ấy vẫn dùng được. Đưa trước cho nó ba viên rồi chia bốn viên còn lại. Lại có 15 cách.
 
-Điều kiện thứ ba: đứa nhỏ chỉ được nhiều nhất hai viên, vì nó có cái răng đang lung lay. Mức nhiều nhất thì không thể đưa trước. Nhưng ta có thể đếm những cách chia hỏng, tức là những cách mà đứa nhỏ được từ ba viên trở lên. Có 15 cách như thế, đúng bằng số cách của đứa lớn, và phần còn lại là những cách dùng được: $36-15=21$. Nếu nhiều đứa cùng bị giới hạn, sẽ có những cách chia hỏng theo hai kiểu một lúc, và phải đếm cẩn thận hơn. Đó là chuyện của Chương 5.
+Điều kiện thứ ba: đứa nhỏ chỉ được nhiều nhất hai viên, vì nó có cái răng đang lung lay. Với điều kiện "nhiều nhất" thì không có gì để đưa trước. Nhưng ta có thể đếm những cách chia hỏng, tức là những cách mà đứa nhỏ được từ ba viên trở lên. Có 15 cách như thế, đúng bằng số cách của đứa lớn, và phần còn lại là những cách dùng được: $36-15=21$. Nếu nhiều đứa cùng bị giới hạn, sẽ có những cách chia hỏng theo hai kiểu một lúc, và phải đếm cẩn thận hơn. Đó là chuyện của Chương 5.
 
 | Điều kiện | Cách làm | Số cách chia |
 |---|---|---|
@@ -94,9 +96,9 @@ Trong lúc đó bọn trẻ bắt đầu ra điều kiện, mà điều kiện n
 | đứa lớn được ít nhất ba viên | đưa trước 3 viên, chia 4 viên | 15 |
 | đứa nhỏ được nhiều nhất hai viên | bỏ đi 15 cách có từ ba viên trở lên | 21 |
 
-![Hình 6. Ba điều kiện trong tam giác 36 cách chia. Chấm đậm là những cách chia được phép.](figs/06-vi.svg)
+![Hình 6. Ba điều kiện trong tam giác 36 cách chia. Chấm cam là những cách chia được phép.](figs/06-vi.svg)
 
-Con số 36 cần đi kèm một lời dặn. Có 36 cách chia, nhưng nếu nhắm mắt ném từng viên kẹo cho một trong ba đứa thì các cách chia ấy không xuất hiện thường xuyên như nhau. Trong 2187 bản ghi, chỉ 1 bản cho đứa lớn cả bảy viên, còn cách chia $(3,2,2)$ nằm trong 210 bản. Vậy là những chồng không bằng nhau của Oliver cũng không uổng công. Chúng cho biết khả năng xảy ra của mỗi cách chia khi việc chia kẹo giao cho may rủi.
+Về con số 36, xin dặn thêm một điều. Có 36 cách chia, nhưng nếu nhắm mắt ném từng viên kẹo cho một trong ba đứa thì các cách chia ấy không xuất hiện thường xuyên như nhau. Trong 2187 danh sách trả lời, chỉ 1 danh sách cho đứa lớn cả bảy viên, còn cách chia $(3,2,2)$ có tới 210 danh sách. Những chồng không bằng nhau của Oliver cho biết mỗi cách chia dễ hay khó xảy ra khi chia kẹo bằng may rủi.
 
 ## Con đường đã đi
 
@@ -128,7 +130,7 @@ Khi Oliver ngẩng lên thì trên bàn đã sạch kẹo. Trước mặt đứa
 |---|---|---|
 | Song ánh | Cách chia nào cũng có dòng của nó, dòng nào cũng có cách chia của nó | Đếm thứ này bằng cách đếm thứ kia |
 | Phương pháp vách ngăn | Bảy viên kẹo và hai que diêm trên chín chỗ | Chia những thứ giống nhau, mua nhiều cái thuộc vài loại |
-| Chồng không bằng nhau | Một bản ghi cho (7, 0, 0), nhưng 210 bản cho (3, 2, 2) | Nhận ra lúc nào không được phép chia |
+| Chồng không bằng nhau | Một danh sách cho (7, 0, 0), nhưng 210 danh sách cho (3, 2, 2) | Nhận ra lúc nào không được phép chia |
 | Ít nhất | Đưa trước, rồi chia phần còn lại | Giới hạn dưới |
 | Nhiều nhất | Tất cả các cách, bỏ đi những cách hỏng | Một giới hạn trên |
 
@@ -148,6 +150,6 @@ Khi Oliver ngẩng lên thì trên bàn đã sạch kẹo. Trước mặt đứa
 
 *Nguồn: Simon Saunders, The concept "indistinguishable", 2020, arXiv 2007.14214.*
 
-**Những hạt giống như kẹo.** Năm 1924, Satyendranath Bose, một thầy giáo vật lý ở Dhaka, gửi cho Albert Einstein một bài viết dài bốn trang. Ông viết rằng ông mạnh dạn gửi bài để Einstein đọc và cho ý kiến. Einstein tự tay dịch bài ấy sang tiếng Đức và cho in. Bose đã đếm các hạt ánh sáng theo một lối mới. Với mỗi trạng thái, ông chỉ cần biết có bao nhiêu hạt, không cần biết đó là những hạt nào. Những hạt được đếm đúng theo lối này ngày nay mang tên ông, gọi là boson.
+**Những hạt giống như kẹo.** Năm 1924, Satyendranath Bose, một thầy giáo vật lý ở Dhaka, gửi cho Albert Einstein một bài viết dài bốn trang. Ông viết rằng ông mạnh dạn gửi bài để Einstein đọc và cho ý kiến. Einstein tự tay dịch bài ấy sang tiếng Đức và cho in. Bose đã đếm các hạt ánh sáng theo một lối mới. Mỗi hạt ở vào một trong nhiều trạng thái, như mỗi viên kẹo về với một trong ba đứa trẻ. Với mỗi trạng thái, ông chỉ cần biết có bao nhiêu hạt, không cần biết đó là những hạt nào. Những hạt được đếm đúng theo lối này ngày nay mang tên ông, gọi là boson.
 
 *Nguồn: MacTutor History of Mathematics Archive, Đại học St Andrews, tiểu sử Satyendranath Bose.*

@@ -22,7 +22,7 @@ TEXT = {
                 'Twelve ropes with four flags each: two red, one blue and one yellow',
                 'The steps of the tale: like flags, equal piles, place by place, many kinds, watches, powers']),
     'vi': dict(
-        masts=['theo ý ông Fendrisk', 'Oliver buộc', 'nhìn từ ngoài khơi'], steps=['chỗ cho A', 'chỗ cho N', 'chỗ cho B'],
+        masts=['theo ý ông Fendrisk', 'do Oliver buộc', 'nhìn từ ngoài khơi'], steps=['chỗ cho A', 'chỗ cho N', 'chỗ cho B'],
         ways=['20 cách', '3 cách', '1 cách'], sailors='thủy thủ', watches=[('A', 'đêm', 3), ('N', 'sáng', 2), ('B', 'trưa', 1)],
         road=[('Cờ giống nhau', 'ngoài khơi chỉ thấy chữ'), ('Chồng bằng nhau', '720 : 12 = 60'), ('Chọn từng chỗ', '20 · 3 · 1 = 60'), ('Nhiều loại', 'hệ số đa thức'), ('Ca trực', 'hộp có tên'), ('Lũy thừa', 'xếp loại 81 tín hiệu')],
         titles=['Ba cột cờ cùng mang từ BANANA. Ở cột thứ nhất các lá A mang số 1, 2, 3 từ trên xuống, ở cột thứ hai là 3, 2, 1, ở cột thứ ba không có số',
@@ -40,7 +40,7 @@ def letter(s, x, y, c, n=None, w=40, h=30, size=19):
     s.rect(x, y, w, h, FLAG[c], INK, 1.3)
     s.text(x + w / 2 - (5 if n else 0), y + h / 2 + size * .36, c, size=size, bold=True)
     if n:
-        s.text(x + w - 4, y + h - 4, n, ORANGE, at='end', size=14, bold=True)
+        s.text(x + w - 4, y + h - 4, n, ORANGE, at='end', size=17, bold=True)
 
 
 def masts(t, num):

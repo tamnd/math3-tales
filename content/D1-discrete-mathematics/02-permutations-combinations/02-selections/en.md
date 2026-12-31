@@ -7,11 +7,11 @@ by: "The baker, after a morning in a rowing boat"
 
 On the landing below the tower ten people stood in a row, each with a number on the cap, and in front of them lay a boat with four seats. The race was a few days away, and Fendrisk wanted the best crew that these ten people could make. He had decided to try every crew once. A trial took ten minutes. He stood at the top of the tower with a list, and he shouted the numbers down.
 
-He had written the list as he writes his signals. There are ten people for the first name, nine for the second, eight for the third and seven for the fourth, and so there are
+He had counted as he counts his signals. There are ten people for the first name, nine for the second, eight for the third and seven for the fourth, and so there are
 
 $$10\cdot9\cdot8\cdot7=5040$$
 
-lists. That makes 35 days of rowing, by day and by night. A great plan needs a beginning, and Fendrisk began with the caps 2, 5, 7 and 9. These were the baker, the pilot, Edmund and Oliver.
+lists. That makes 35 days of rowing, by day and by night. To climb in and out costs time, and so he wanted to call new caps only when the four in the boat had tried all their orders. He began with the caps 2, 5, 7 and 9. These were the baker, the pilot, Edmund and Oliver, in this order.
 
 | Trial | What Fendrisk shouted | Who sat in the boat |
 |---|---|---|
@@ -29,9 +29,9 @@ At eight o'clock they had rowed out for the first time, and at noon they came ba
 **Between Eight and Noon**
 
 | At eight the baker led the four,
-| At nine the pilot had his oar,
-| At ten came Edmund's turn in front,
-| At noon they ended this long hunt.
+| At nine the pilot went before,
+| At ten the front was Edmund's seat,
+| At noon they stood on shaky feet.
 | Two dozen crews, the papers claim.
 | The four on board are still the same.
 :::
@@ -44,7 +44,7 @@ A signal in Section 2.1 was a list. Red over blue is not blue over red. In a cre
 
 $$\binom{n}{k}$$
 
-and read "$n$ choose $k$". It is one number, and there is no line between $n$ and $k$, because nothing is divided here. The question of the day is $\binom{10}4$.
+and read "$n$ choose $k$". The whole sign is one number. It is not the fraction $\frac nk$, and so there is no line between $n$ and $k$. The question of the day is $\binom{10}4$.
 
 ## Count too much, and divide
 
@@ -76,7 +76,7 @@ When four people sit in the boat, six stand on the landing. A new choice of rowe
 
 $$\binom{10}4=\binom{10}6,\qquad\binom nk=\binom n{n-k}$$
 
-This saves work too. Seven people out of ten could be counted with seven factors above and seven below. It is easier to choose the three who stay, and that gives $\frac{10\cdot9\cdot8}{3\cdot2\cdot1}=120$.
+This saves work too. As a fraction, $\binom{10}7$ has seven factors above the line and seven below. It is easier to choose the three who stay, and that gives $\frac{10\cdot9\cdot8}{3\cdot2\cdot1}=120$.
 
 ![Figure 4. The number of crews for every size of the boat, with ten people. The left half is the mirror image of the right half.](figs/04-en.svg)
 
@@ -98,7 +98,9 @@ Now each crew gets a captain, who is one of its four. How many crews with a capt
 | Alice | one of 210 crews | one of its 4 people as captain | $210\cdot4=840$ |
 | Oliver | one of 10 people as captain | 3 more out of the other 9, which is $\frac{9\cdot8\cdot7}{3\cdot2\cdot1}=84$ | $10\cdot84=840$ |
 
-Both have counted the same thing, namely the crews with a captain, so their results must be equal. Counting one thing in two ways is a good test of a number, and in general it gives $k\binom nk=n\binom{n-1}{k-1}$ for $k\ge1$.
+Both have counted the same thing, namely the crews with a captain, so their results must be equal. Counting one thing in two ways is a good test of a number. It works for every $n$ and every $k\ge1$. If the crew comes first, there are $\binom nk$ crews, and each has $k$ people who can be captain. If the captain comes first, there are $n$ people for this, and then $k-1$ more are chosen out of the other $n-1$. So
+
+$$\binom nk\cdot k=n\cdot\binom{n-1}{k-1}$$
 
 ## The course is a crew too
 
@@ -114,7 +116,7 @@ There is a second way to find this number, and it uses only small sums. At each 
 
 ![Figure 6. At each buoy stands the number of courses that lead to it. It is the number on the left plus the number below.](figs/06-en.svg)
 
-At the lighthouse this gives $126+84=210$. The adding knows nothing of factorials and piles, and it arrives at the same number. Chapter 3 has more to say about this field of numbers.
+At the lighthouse this gives $126+84=210$. This is the same number as before. Chapter 3 has more to say about this field of numbers.
 
 ## The road so far
 
@@ -124,7 +126,7 @@ There are 210 crews, because 5040 lists lie in equal piles of 24. The same numbe
 
 Fendrisk tried all the crews in the end, and it took him 35 hours. The fastest of the 210 was the crew with the baker, the pilot, Edmund and Oliver. This surprised nobody, because the others had rowed once and this one had rowed 24 times.
 
-The ten people on the landing had numbers on their caps, and each of them was somebody. The prize for the children who carry the flags was seven sweets, all of the same kind, in a paper bag. How does one count the ways to share things that nobody can tell apart?
+On the landing nobody could be confused with another, because each had a number on the cap. On a table in the tower lay a paper bag with the prize for the children who carry the flags: seven sweets, all of the same kind. How does one count the ways to share things that nobody can tell apart?
 
 ## The mathematical secret
 
@@ -162,10 +164,10 @@ The ten people on the landing had numbers on their caps, and each of them was so
 
 ## History notes
 
-**The perfume that was counted four times.** The Indian scholar Varahamihira described in his "Brihat Samhita" how to mix perfumes. One takes any four of sixteen substances and mixes them in one, two, three and four parts. The text counts 1820 sets of four, which is $\binom{16}4$, and for each set 96 mixtures. In 1884 the translator N. Chidambaram Iyer wrote beside it that there are only 24. The author had counted 24 mixtures for each substance with which one can begin, and these four lists are the same, so each mixture was counted four times. Iyer thought that he must have "dozed a little".
+**The perfume that was counted four times.** The Indian scholar Varahamihira described in his "Brihat Samhita" how to mix perfumes. One takes any four of sixteen substances and mixes them in one, two, three and four parts. The text counts 1820 sets of four, which is $\binom{16}4$, and for each set 96 mixtures. In 1884 the translator N. Chidambaram Iyer wrote beside it that there are only 24. A mixture says which substance has one part, which has two, which three and which four, and that can be done in $4!=24$ ways. The author had made such a list of 24 for each substance with which the list can begin. The four lists hold the same mixtures, so each mixture was counted four times. Iyer thought that he must have "dozed a little".
 
 *Source: The Brihat Samhita of Varaha Mihira, translated by N. Chidambaram Iyer, 1884, chapter 77 on the preparation of perfumes, wisdomlib.org.*
 
-**A city with 5040 citizens.** In Plato's dialogue "Laws" a new city is planned, and the number of its citizens is fixed at 5040. The reason given there is that this number can be divided in fifty-nine ways, and by every number from one to ten, which helps when land is shared out or people are put into groups. The number of lists on the paper of Fendrisk is the same, $10\cdot9\cdot8\cdot7=7!=5040$. A product of many factors in a row has many divisors.
+**A city with 5040 citizens.** In Plato's dialogue "Laws" a new city is planned, and the number of its citizens is fixed at 5040. The reason given there is that this number has fifty-nine divisors apart from itself, among them every number from one to ten, which helps when land is shared out or people are put into groups. The number of lists on the paper of Fendrisk is the same, $10\cdot9\cdot8\cdot7=7!=5040$. A product of many factors in a row has many divisors.
 
 *Source: Plato, Laws, Book V, translated by Benjamin Jowett, Project Gutenberg, book 1750.*

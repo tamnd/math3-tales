@@ -1,7 +1,7 @@
 ---
 title: Đỏ trên xanh khác xanh trên đỏ
 form: 2
-quote: "Cỏ khô rất ngon. Tôi chỉ thắc mắc không biết mình đã làm gì."
+quote: "Cỏ khô rất ngon. Tôi chỉ thắc mắc mình đã làm gì mà được đãi như thế."
 by: "Thị trưởng, trong thư cảm ơn gửi bến cảng"
 ---
 
@@ -23,7 +23,7 @@ Tín hiệu bao giờ cũng đọc từ trên xuống. Trên tháp này, thứ t
 
 | Đỏ trên thì trải thảm ra,
 | Đỏ nằm ở dưới, thế là bò sang.
-| Vẫn ba lá ấy, rõ ràng,
+| Vẫn là đỏ với xanh, vàng,
 | Chỉ thay thứ tự, tin càng khác xa.
 :::
 
@@ -31,7 +31,7 @@ Sau buổi sáng đó, ông Fendrisk muốn có một cuốn sách tín hiệu m
 
 ## Một ngăn kéo, ba lá cờ
 
-Trước khi đếm, phải nói rõ mình đếm cái gì. Ngăn kéo đầu tiên của chiếc tủ đựng sáu lá cờ, mỗi loại một lá. Mép cờ có khâu một con số: 1 là đỏ, 2 là xanh, 3 là vàng, 4 là trắng, 5 là đen, 6 là cờ sọc. Một tín hiệu gồm ba lá trong số đó, treo lá nọ dưới lá kia. Hai tín hiệu chỉ được coi là một khi chúng có cùng lá trên cùng, cùng lá ở giữa và cùng lá dưới cùng.
+Trước khi đếm, phải nói rõ mình đếm cái gì. Ngăn kéo đầu tiên của chiếc tủ đựng sáu lá cờ, mỗi loại một lá. Giữa lá cờ có khâu một con số: 1 là đỏ, 2 là xanh dương, 3 là vàng, 4 là trắng, 5 là đen, 6 là cờ sọc. Một tín hiệu gồm ba lá trong số đó, treo lá nọ dưới lá kia. Hai tín hiệu chỉ được coi là giống nhau nếu lá trên cùng, lá giữa và lá dưới cùng đều giống nhau.
 
 Riêng ba lá đỏ, xanh, vàng đã treo được sáu tín hiệu, không cái nào trùng cái nào.
 
@@ -39,17 +39,17 @@ Riêng ba lá đỏ, xanh, vàng đã treo được sáu tín hiệu, không cá
 
 Với cả ngăn kéo thì Oliver tính rất nhanh. Cậu bảo: trên cùng có sáu cách chọn, ở giữa sáu cách, dưới cùng sáu cách, vậy là $6\cdot6\cdot6=216$. Rồi cậu định treo dòng đầu tiên trong danh sách của mình, đỏ, đỏ, đỏ, và cứ đứng ngẩn trước ngăn kéo với một lá cờ đỏ duy nhất trên tay.
 
-Con số của cậu đếm đúng, nhưng đếm một thứ khác: số tín hiệu của một ngăn kéo có mỗi loại cờ ba lá. Trong ngăn kéo này, mỗi loại chỉ có một. Vậy ta đi lại từng chỗ một. Chỗ trên cùng có sáu lá để chọn. Treo xong một lá thì trong ngăn còn năm, lá nào trong năm lá ấy cũng treo được vào giữa. Thế là có $6\cdot5=30$ cách mở đầu. Sau mỗi cách mở đầu, ngăn kéo còn bốn lá cho chỗ dưới cùng. Tổng cộng có
+Con số của cậu đếm đúng, nhưng đếm một thứ khác: số tín hiệu của một ngăn kéo có mỗi loại cờ ba lá. Trong ngăn kéo này, mỗi loại chỉ có một. Vậy ta lần lại từng chỗ. Chỗ trên cùng có sáu lá để chọn. Treo xong một lá thì trong ngăn còn năm, lá nào trong năm lá ấy cũng treo được vào giữa. Thế là có $6\cdot5=30$ cách mở đầu. Sau mỗi cách mở đầu, ngăn kéo còn bốn lá cho chỗ dưới cùng. Theo quy tắc nhân ở Chương 1, khi cách mở đầu nào cũng có cùng một số cách đi tiếp thì ta được phép nhân. Tổng cộng có
 
 $$6\cdot5\cdot4=120$$
 
-tín hiệu. Hãy dừng lại một chút ở con số năm. Nếu lá trên cùng là đỏ, năm lá còn lại sẽ khác với khi lá trên cùng là xanh. Còn lại những lá nào thì tùy lựa chọn trước đó. Còn lại bao nhiêu lá thì không, mà phép nhân chỉ cần biết bao nhiêu. Chương 1 gọi đó là quy tắc nhân.
+tín hiệu. Nếu lá trên cùng là đỏ, năm lá còn lại sẽ khác với khi lá trên cùng là xanh. Còn những lá nào là tùy lá đã chọn, nhưng còn mấy lá thì lúc nào cũng vậy. Phép nhân chỉ cần biết còn mấy lá.
 
 ![Hình 3. Một lượt chọn cờ. Những lá còn lại thay đổi theo lựa chọn, nhưng lúc nào cũng còn năm, rồi còn bốn.](figs/03-vi.svg)
 
-![Hình 4. Đủ 120 tín hiệu, viết bằng số. Mỗi khối có chung lá trên cùng, và khối nào cũng có 20 tín hiệu.](figs/04-vi.svg)
+![Hình 4. Đủ 120 tín hiệu, viết bằng số. Mỗi khối có chung lá trên cùng, và khối nào cũng có 20 tín hiệu. Thị trưởng 123 và con bò 321 có màu cam.](figs/04-vi.svg)
 
-Một **chỉnh hợp chập $k$ của $n$** là một danh sách gồm $k$ thứ khác nhau lấy từ $n$ thứ cho trước. Hai danh sách khác thứ tự là hai chỉnh hợp khác nhau. Mỗi tín hiệu là một chỉnh hợp chập 3 của 6 lá cờ. Số chỉnh hợp này có ký hiệu riêng, $6^{\underline3}$, đọc là "sáu giảm ba". Nét gạch dưới số 3 nhắc rằng cứ sang một thừa số lại giảm đi một. Bỏ nét gạch ấy đi, ta được lũy thừa $6^3$, tức là con số 216 của Oliver.
+Một **chỉnh hợp chập $k$ của $n$** là một danh sách gồm $k$ thứ khác nhau lấy từ $n$ thứ cho trước. Hai danh sách khác thứ tự là hai chỉnh hợp khác nhau. Mỗi tín hiệu là một chỉnh hợp chập 3 của 6 lá cờ. Số chỉnh hợp này có ký hiệu riêng, $6^{\underline3}$, đọc là "sáu giảm ba". Nét gạch dưới số 3 nhắc rằng cứ sang một thừa số lại giảm đi một. Bỏ nét gạch ấy đi, ta được lũy thừa $6^3$, tức là con số 216 của Oliver. Sách giáo khoa thường viết số này là $A_6^3$, và viết $A_n^k$ khi có $n$ thứ và $k$ chỗ.
 
 Có $n$ thứ và $k$ chỗ thì có $k$ thừa số:
 
@@ -78,7 +78,7 @@ $$n!=n\,(n-1)\cdots2\cdot1$$
 
 đọc là "$n$ giai thừa". Sáu lá cờ có $6!=720$ hoán vị.
 
-Hai con số 120 và 720 ăn khớp với nhau. Lấy một tín hiệu ba lá bất kỳ rồi treo ba lá còn lại xuống dưới theo một thứ tự nào đó. Có $3!=6$ cách làm việc ấy, nên mỗi tín hiệu là phần đầu của đúng sáu hoán vị, và $120\cdot6=720$. Đọc ngược lại, ta được công thức thứ hai cho số chỉnh hợp, đúng với mọi $k$ từ $0$ đến $n$:
+Hai con số 120 và 720 ăn khớp với nhau. Lấy một tín hiệu ba lá bất kỳ rồi treo ba lá còn lại xuống dưới theo một thứ tự nào đó. Có $3!=6$ cách treo, nên mỗi tín hiệu là phần đầu của đúng sáu hoán vị, và $120\cdot6=720$. Đọc ngược lại, ta được công thức thứ hai cho số chỉnh hợp, đúng với mọi $k$ từ $0$ đến $n$:
 
 $$n^{\underline k}=\frac{n!}{(n-k)!}$$
 
@@ -95,7 +95,7 @@ Khi $k=n$, mẫu số là $0!$. Người ta quy ước $0!=1$, vì khi không c�
 | 8 | 40 320 | 28 ngày |
 | 10 | 3 628 800 | 2520 ngày, gần 7 năm |
 
-Thêm một lá cờ thì thời gian được nhân với số lá cờ hiện có. Đến lúc không ai xem hết được các thứ tự nữa, người ta vẫn đếm được chúng.
+Cứ thêm một lá cờ thì thời gian lại nhân với số lá cờ sau khi thêm.
 
 ## Dòng kế tiếp trong sách
 
@@ -112,29 +112,31 @@ Con số cho biết sách phải dài bao nhiêu, chứ không cho biết phải
 
 ![Hình 6. Từ 2431 sang dòng kế tiếp là 3124. Cột càng cao thì số càng lớn.](figs/06-vi.svg)
 
-Vì sao giữa hai dòng này không sót dòng nào? Đoạn đuôi 431 giảm từ đầu đến cuối. Trong mọi thứ tự của 4, 3 và 1, đó là thứ tự đứng sau cùng, nên không còn dòng nào bắt đầu bằng 2 nữa. Số trên cùng buộc phải lớn lên, nhưng lớn lên ít nhất có thể, vì vậy 3 thế chỗ nó. Còn lại 1, 2 và 4, và trong các dòng bắt đầu bằng 3, dòng đầu tiên xếp ba số ấy tăng dần. Sau khi đổi chỗ, đoạn đuôi vẫn giảm, ở đây là 4, 2, 1, cho nên chỉ cần viết ngược nó lại là xong.
+Vì sao giữa hai dòng này không sót dòng nào? Đoạn đuôi 431 giảm từ đầu đến cuối. Trong mọi thứ tự của 4, 3 và 1, đó là thứ tự đứng sau cùng, nên không còn dòng nào bắt đầu bằng 2 nữa. Số đứng đầu phải tăng, nhưng tăng ít nhất có thể, vì vậy 3 thế chỗ 2. Còn lại 1, 2 và 4, và trong các dòng bắt đầu bằng 3, dòng đầu tiên xếp ba số ấy tăng dần. Sau khi đổi chỗ, đoạn đuôi là 4, 2, 1. Đoạn ấy vẫn giảm, cho nên chỉ cần viết ngược lại là xong.
 
-Ở dòng nào lý lẽ cũng như thế. Phần đứng trước chỗ dừng giữ nguyên, đoạn đuôi không lớn thêm được nữa, còn số ở chỗ dừng thì tăng một nấc nhỏ nhất. Chỉ riêng 4321 không có chỗ nào để dừng, và sách kết thúc ở đó. Một cuốn sách mở đầu bằng dòng đầu tiên, từ mỗi dòng đi sang đúng dòng kế tiếp và kết thúc bằng dòng cuối cùng thì không thể thiếu dòng nào.
+Lúc nào đoạn đuôi cũng vẫn giảm. Số 2 vào đúng chỗ số 3 vừa rời đi. Những số đứng trước chỗ ấy lớn hơn 3, nên cũng lớn hơn 2. Những số đứng sau chỗ ấy nhỏ hơn 2, vì trong đuôi, 3 là số nhỏ nhất mà vẫn lớn hơn 2.
+
+Chỗ dừng cũng có thể nằm ở giữa dòng. Sau dòng 1243, ta đi qua 3 và 4 rồi dừng ở 2. Đổi 2 với 3 thì được 1342, viết ngược đuôi 42 thì được 1324. Số 1 đứng trước chỗ dừng giữ nguyên, vì vẫn còn những dòng sau bắt đầu bằng 1. Chỉ riêng 4321 không có chỗ nào để dừng, và sách kết thúc ở đó. Một cuốn sách mở đầu bằng dòng đầu tiên, từ mỗi dòng đi sang đúng dòng kế tiếp và kết thúc bằng dòng cuối cùng thì không thể thiếu dòng nào.
 
 ![Hình 7. Cuốn sách của cột cờ nhỏ với 24 dòng. Hai dòng trong ví dụ được đánh dấu.](figs/07-vi.svg)
 
-Cuốn sách lớn cũng được viết theo thứ tự ấy, sáu khối, mỗi khối hai mươi dòng, tất cả 120 dòng. Thị trưởng, 123, đứng ở dòng 1. Con bò, 321, đứng ở dòng 45. Ông Fendrisk thấy khoảng cách như thế là vừa phải.
+Cuốn sách lớn cũng viết theo thứ tự ấy, sáu khối, mỗi khối hai mươi dòng. Thị trưởng, 123, đứng ở dòng 1, còn con bò, 321, ở dòng 45. Sau con bò là dòng nào? Trong 321 không có chỗ nào để dừng, vậy mà sách vẫn còn, vì trong ngăn kéo còn ba lá cờ. Ông Fendrisk bèn viết thêm ba lá ấy vào sau tín hiệu, theo thứ tự giảm: 321654. Đó là hoán vị cuối cùng trong sáu hoán vị bắt đầu bằng 321. Bây giờ ta đi qua 4, 5, 6 và dừng ở 1. Trong đuôi, số nhỏ nhất lớn hơn 1 là 4, và quy tắc cho 324156. Vậy tín hiệu kế tiếp là 324.
 
 ## Con đường đã đi
 
 ![Hình 8. Từ đống cỏ khô trên thảm đến một cuốn sách không thiếu dòng nào.](figs/08-vi.svg)
 
-Có 120 tín hiệu, vì chỗ thứ nhất có sáu lựa chọn, chỗ thứ hai lúc nào cũng còn năm và chỗ thứ ba lúc nào cũng còn bốn. Sách không thiếu dòng nào, vì sau mỗi dòng là đúng dòng kế tiếp.
+Có 120 tín hiệu, vì chỗ thứ nhất có sáu lựa chọn, chỗ thứ hai lúc nào cũng còn năm và chỗ thứ ba lúc nào cũng còn bốn. Sách không thiếu dòng nào, vì sách đi từ dòng đầu đến dòng cuối, và sau mỗi dòng là đúng dòng kế tiếp.
 
 ::: {.verse}
 **Dòng kế tiếp**
 
 | Lần từ cuối, số tăng dần,
-| Gặp con số tụt, dừng chân đổi liền.
-| Đổi cho số lớn kề trên,
-| Rồi đem cả đoạn phía bên quay đầu.
-| Dòng không còn chỗ dừng đâu,
-| Ấy là dòng cuối, phía sau hết dòng.
+| Gặp con số nhỏ, dừng chân lại liền.
+| Tìm trong đuôi số kề trên,
+| Đổi rồi viết ngược đuôi liền phía sau.
+| Dòng nào giảm suốt từ đầu,
+| Ông ơi, cất bút, còn đâu dòng nào!
 :::
 
 Sách viết xong, ông Fendrisk lại thấy trên bàn một danh sách nữa, ghi tên bốn người chèo thuyền: bác thợ bánh, bác hoa tiêu, Edmund, Oliver. Bên dưới có ai đó viết thêm: Oliver, Edmund, bác hoa tiêu, bác thợ bánh. Ông chấm bút vào lọ mực, định ghi đội thứ hai thành một dòng riêng. Nhưng đó có phải là đội thứ hai không?
@@ -149,7 +151,7 @@ Sách viết xong, ông Fendrisk lại thấy trên bàn một danh sách nữa,
 >
 > Nếu mỗi thứ được phép lặp lại thì có $n^k$ danh sách độ dài $k$.
 
-*Cách đọc các ký hiệu.* $n^{\underline k}$ là tích của $k$ thừa số, bắt đầu từ $n$ rồi mỗi lần giảm đi một. Tích ấy gọi là giai thừa giảm. Trong chuyện lá cờ, $n=6$ và $k=3$. Nếu $k$ lớn hơn $n$ thì có một thừa số bằng $0$, và cả tích bằng $0$. Nếu $k$ không lớn hơn $n$ thì $n^{\underline k}=\frac{n!}{(n-k)!}$.
+*Cách đọc các ký hiệu.* $n^{\underline k}$ là tích của $k$ thừa số, bắt đầu từ $n$ rồi mỗi lần giảm đi một. Tích ấy gọi là giai thừa giảm, sách giáo khoa viết là $A_n^k$. Trong chuyện lá cờ, $n=6$ và $k=3$. Nếu $k$ lớn hơn $n$ thì có một thừa số bằng $0$, và cả tích bằng $0$. Nếu $k$ không lớn hơn $n$ thì $n^{\underline k}=\frac{n!}{(n-k)!}$.
 
 *Vì sao đúng.* Dù những chỗ đầu được điền thế nào, số thứ còn lại vẫn như nhau: mỗi bước bớt đi một. Vì vậy quy tắc nhân được phép nhân các con số ấy với nhau.
 
@@ -160,7 +162,7 @@ Sách viết xong, ông Fendrisk lại thấy trên bàn một danh sách nữa,
 | Chỉnh hợp | Ba lá cờ trên dây, đọc từ trên xuống | Tín hiệu, mật khẩu không lặp ký tự, ba người về đầu trong cuộc chạy |
 | Giai thừa giảm | Ngăn kéo cứ mỗi bước lại vơi đi một lá | Đếm mà không cần liệt kê |
 | Hoán vị | Kéo hết cờ lên, chỉ còn chuyện thứ tự | Xếp người đứng chờ, xếp chỗ ngồi, thứ tự các quân bài |
-| Được phép lặp lại | Ngăn kéo có nhiều lá mỗi loại | Khóa số, nơi $n^k$ mới là con số đúng |
+| Được phép lặp lại | Ngăn kéo có nhiều lá mỗi loại | Khóa số: ở đây phải dùng $n^k$ |
 | Dòng kế tiếp | Đoạn đuôi giảm, nên số đứng trước nó phải lớn lên | Viết ra mọi thứ tự mà không sót |
 
 ## Thử nghĩ xem
@@ -170,12 +172,12 @@ Sách viết xong, ông Fendrisk lại thấy trên bàn một danh sách nữa,
 3. Trong sách của cột cờ nhỏ, sau dòng 1432 là dòng nào? Còn trong cuốn sách lớn, ba lá lấy từ sáu lá, dòng cuối cùng là dòng nào?
 
 ::: {.answers}
-**Lời giải.** 1. $10\cdot9\cdot8=720$, vì người về nhất có mười khả năng, về nhì có chín, về ba có tám. 2. Tất cả có $6^3=216$ tín hiệu. Trong đó 120 tín hiệu có ba lá khác nhau. Vậy có $216-120=96$ tín hiệu có ít nhất hai lá cùng loại. 3. Đoạn đuôi 432 giảm, đứng trước nó là 1. Số nhỏ nhất lớn hơn 1 là 2, đổi chỗ được 2431, viết ngược đoạn đuôi thì được 2134. Dòng cuối của cuốn sách lớn là 654.
+**Lời giải.** 1. $10\cdot9\cdot8=720$, vì người về nhất có mười khả năng, về nhì có chín, về ba có tám. 2. Tất cả có $6^3=216$ tín hiệu. Trong đó 120 tín hiệu có ba lá khác nhau. Vậy có $216-120=96$ tín hiệu có ít nhất hai lá cùng loại. 3. Đoạn đuôi 432 giảm, đứng trước nó là 1. Số nhỏ nhất lớn hơn 1 là 2, đổi chỗ được 2431, viết ngược đoạn đuôi thì được 2134. Dòng cuối của cuốn sách lớn là 654. Viết thêm cờ trong ngăn kéo vào sau thì được 654321, giảm từ đầu đến cuối.
 :::
 
 ## Ghi chú lịch sử
 
-**Một từ có sẵn trong sổ.** Trước trận Trafalgar năm 1805, đô đốc Nelson muốn nhắn cả hạm đội rằng nước Anh tin mỗi người sẽ làm tròn bổn phận. Ông dùng từ "confides". Viên sĩ quan tín hiệu Pasco xin thay bằng "expects", vì từ ấy có trong bảng từ vựng của cờ hiệu, còn "confides" thì phải đánh vần. Nelson đồng ý. Bản tin cần mười hai lượt kéo cờ, tám lượt cho những từ có sẵn và bốn lượt cho bốn chữ cái của "duty". Bảng mã kiểu này cho mỗi từ một con số, từ nào không có số thì mỗi chữ cái tốn một lượt cờ.
+**Một từ có sẵn trong sổ.** Trước trận Trafalgar năm 1805, đô đốc Nelson muốn nhắn cả hạm đội rằng nước Anh tin mỗi người sẽ làm tròn bổn phận. Ông dùng từ "confides" (tin chắc). Viên sĩ quan tín hiệu Pasco xin thay bằng "expects" (trông đợi), vì từ ấy có trong bảng từ vựng của cờ hiệu, còn "confides" thì phải đánh vần. Nelson đồng ý. Bản tin cần mười hai lượt kéo cờ, tám lượt cho những từ có sẵn và bốn lượt cho bốn chữ cái của "duty" (bổn phận). Bảng mã kiểu này cho mỗi từ một con số, từ nào không có số thì mỗi chữ cái tốn một lượt cờ.
 
 *Nguồn: "Admiral Lord Nelson and his Navy", trang về tín hiệu "England expects", aboutnelson.co.uk.*
 

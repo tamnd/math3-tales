@@ -31,7 +31,7 @@ After that morning Fendrisk wanted a new signal book. It was to contain every si
 
 ## One drawer, three flags
 
-Before one counts, one has to say what is counted. The first drawer of the cabinet holds six flags, one of each kind. Each has a number sewn on its edge: 1 is red, 2 is blue, 3 is yellow, 4 is white, 5 is black and 6 is striped. A signal is made of three of these flags, one under the other. Two signals are the same only if the same flag hangs at the top, the same one in the middle and the same one at the foot.
+Before one counts, one has to say what is counted. The first drawer of the cabinet holds six flags, one of each kind. Each has a number sewn on its middle: 1 is red, 2 is blue, 3 is yellow, 4 is white, 5 is black and 6 is striped. A signal is made of three of these flags, one under the other. Two signals are the same only if the same flag hangs at the top, the same one in the middle and the same one at the foot.
 
 With red, blue and yellow alone one can already hang six signals, and none of them is a copy of another.
 
@@ -39,15 +39,15 @@ With red, blue and yellow alone one can already hang six signals, and none of th
 
 Oliver was quick with the whole drawer. He said that there are six flags for the top, six for the middle and six for the foot, and that this makes $6\cdot6\cdot6=216$. Then he wanted to hang the first line of his list, red over red over red, and he stood for a long time in front of the drawer with one red flag in his hand.
 
-His number is a good count of something else, namely of the signals from a drawer in which each kind of flag lies three times. In this drawer each flag is there once. So one goes through the three places again. For the top there are six flags. When one of them hangs there, five are left, and each of these five can go in the middle. That gives $6\cdot5=30$ beginnings. After each beginning four flags are left for the foot, and so there are
+His number is a good count of something else, namely of the signals from a drawer in which each kind of flag lies three times. In this drawer each flag is there once. So one goes through the three places again. For the top there are six flags. When one of them hangs there, five are left, and each of these five can go in the middle. That gives $6\cdot5=30$ beginnings. After each beginning four flags are left for the foot. By the product rule of Chapter 1 one may multiply when each beginning goes on in the same number of ways, and so there are
 
 $$6\cdot5\cdot4=120$$
 
-signals. It is worth looking at the word "five" once more. If red is at the top, the five flags are other ones than if blue is at the top. The flags that remain depend on the choice. Their number does not, and only the number goes into the multiplication. Chapter 1 called this the product rule.
+signals. If red is at the top, the five flags that remain are other ones than if blue is at the top. But there are always five, and the product rule needs only this number.
 
 ![Figure 3. One way through the drawer. The flags that remain change with the choice, but there are always five, and then four.](figs/03-en.svg)
 
-![Figure 4. All 120 signals, written as numbers. Each block has the same flag at the top, and in each block there are 20.](figs/04-en.svg)
+![Figure 4. All 120 signals, written as numbers. Each block has the same flag at the top, and in each block there are 20. The mayor, 123, and the cow, 321, are orange.](figs/04-en.svg)
 
 An **arrangement** of $k$ things out of $n$ is a list of $k$ different things that are taken from $n$ given things, and two lists with a different order are two arrangements. A signal is an arrangement of 3 flags out of 6. Their number has a sign of its own, $6^{\underline3}$, which is read "six falling three". The small line under the 3 says that the factors go down by one at each step. Without the line it would be the power $6^3$, and that is Oliver's 216.
 
@@ -59,7 +59,7 @@ The last factor looks strange, but it can be found by asking what is still in th
 
 ## The bare mast and the seventh flag
 
-Three is only the custom of this tower. The formula has an answer for other lengths too.
+Three flags are only the custom of this tower. The formula works for other lengths too.
 
 | Flags on the rope | Factors | Signals |
 |---|---|---|
@@ -70,7 +70,7 @@ Three is only the custom of this tower. The formula has an answer for other leng
 | 6 | $6\cdot5\cdot4\cdot3\cdot2\cdot1$ | 720 |
 | 7 | $6\cdot5\cdot4\cdot3\cdot2\cdot1\cdot0$ | 0 |
 
-The first line of the table is no mistake. There is exactly one way to hang nothing, and the harbour can see it: the bare mast means "I have nothing to say", and Fendrisk hoists it rarely. This is why one agrees on $n^{\underline0}=1$. The last line is right as well. For a seventh place the drawer is empty, the factor is $0$, and there is no such signal.
+There is exactly one way to hang nothing, and the harbour can see it: the bare mast means "I have nothing to say". This is why one agrees on $n^{\underline0}=1$. For a seventh place the drawer is empty, the factor is $0$, and there is no such signal.
 
 If all six flags go up, nothing is chosen any more. Only the order is left. An arrangement of all $n$ things is called a **permutation** of them, and the number of permutations is
 
@@ -78,7 +78,7 @@ $$n!=n\,(n-1)\cdots2\cdot1$$
 
 This is read "$n$ factorial". Six flags have $6!=720$ permutations.
 
-The 120 signals and the 720 permutations fit together. Take any signal of three flags and hang the other three below it, in some order. That can be done in $3!=6$ ways, so each signal is the beginning of exactly six permutations, and $120\cdot6=720$. If one reads this backwards, it is a second formula for arrangements, for $k$ from $0$ to $n$:
+Take any signal of three flags and hang the other three below it, in some order. That can be done in $3!=6$ ways, so each signal is the beginning of exactly six permutations, and $120\cdot6=720$. If one reads this backwards, it is a second formula for arrangements, for $k$ from $0$ to $n$:
 
 $$n^{\underline k}=\frac{n!}{(n-k)!}$$
 
@@ -95,13 +95,13 @@ Fendrisk would have liked to try all of them. If he hangs one signal each minute
 | 8 | 40,320 | 28 days |
 | 10 | 3,628,800 | 2520 days, nearly 7 years |
 
-Each new flag multiplies the time by the number of flags there are now. Orders can be counted long after it has become impossible to look at them all.
+Each new flag multiplies the time by the number of flags there are now.
 
 ## The next line of the book
 
-The number tells how long the book must be. It does not tell what to write in it. For that Fendrisk uses the order of a dictionary. The top flag is compared first, then the flag below it, and so on, and the smaller number comes first.
+The number does not tell what to write in the book. For that Fendrisk uses the order of a dictionary. The top flag is compared first, then the flag below it, and so on, and the smaller number comes first.
 
-He practises with the small mast on the landing, which always carries four flags, namely 1, 2, 3 and 4. Its book has $4!=24$ lines. It starts with 1234, where the numbers only rise, and it ends with 4321, where they only fall. In the middle he had stopped with his pen in the air. The last line that he had written was 2431. What comes next?
+He practises with the small mast on the landing, which always carries four flags, namely 1, 2, 3 and 4. Its book has $4!=24$ lines. It starts with 1234, where the numbers only rise, and it ends with 4321, where they only fall. The last line that he had written was 2431. What comes next?
 
 | Step | What one does | The line |
 |---|---|---|
@@ -112,27 +112,31 @@ He practises with the small mast on the landing, which always carries four flags
 
 ![Figure 6. From 2431 to the next line, 3124. The bars show how large the numbers are.](figs/06-en.svg)
 
-Why is nothing left out between the two lines? The tail 431 falls all the way. This is the last of the orders of 4, 3 and 1, so no later line begins with 2. The top number has to become larger, and as little as possible, so 3 takes its place. What is left is 1, 2 and 4, and the first line with 3 at the top has them in rising order. After the exchange the tail still falls, here 4, 2, 1, so it is enough to turn it round.
+Why is nothing left out between the two lines? The tail 431 falls all the way. This is the last of the orders of 4, 3 and 1, so no later line begins with 2. The top number has to become larger, and as little as possible, so 3 takes its place. What is left is 1, 2 and 4, and the first line with 3 at the top has them in rising order. After the exchange the tail is 4, 2, 1. It still falls, so it is enough to turn it round.
 
-The same reason works in each line. What stands before the place of the stop remains, the tail cannot grow any more, and the number at the stop takes the smallest step up. Only 4321 has no place to stop, and there the book ends. A book that starts with the first line, goes from each line to the very next one and stops at the last is complete.
+It always still falls. The 2 went to exactly the place that the 3 had left. The numbers before that place are larger than 3, so they are larger than 2. The numbers behind it are smaller than 2, because 3 was the smallest one in the tail that is greater than 2.
+
+The stop may also lie further to the right. After 1243 one passes 3 and 4 and stops at 2. It changes places with 3, which gives 1342, and the tail 42 turned round gives 1324. The 1 before the stop remains, because there are still later lines that begin with 1. Only 4321 has no place to stop, and there the book ends. A book that starts with the first line, goes from each line to the very next one and stops at the last is complete.
 
 ![Figure 7. The book of the small mast with its 24 lines. The two lines of the example are marked.](figs/07-en.svg)
 
-The big book was written in the same order, with six blocks of twenty lines, and it has 120 of them. The mayor, 123, stands on line 1. The cow, 321, stands on line 45, and Fendrisk thought that this was about the right distance.
+The big book has the same order, with six blocks of twenty lines. The mayor, 123, stands on line 1, and the cow, 321, on line 45. What comes after the cow? In 321 the recipe finds no place to stop, and yet the book goes on, because three flags are still in the drawer. So Fendrisk writes these three behind the signal in falling order, 321654. This is the last of the six permutations that begin with 321. Now one passes 4, 5 and 6 and stops at 1. The smallest larger number in the tail is 4, and the rule gives 324156. The next signal is 324.
 
 ## The road so far
 
 ![Figure 8. From the hay on the carpet to a complete book.](figs/08-en.svg)
 
-There are 120 signals because the first place has six choices, the second always has five and the third always has four. The book is complete because each line is followed by the very next one.
+There are 120 signals because the first place has six choices, the second always has five and the third always has four. The book is complete because it runs from the first line to the last, and each line is followed by the very next one.
 
 ::: {.verse}
 **The Next Line**
 
 | From the end the numbers rise.
 | Stop at one of smaller size.
-| Swap it with the next in height.
-| Turn round all upon its right.
+| Search the tail: the smallest there
+| That is larger makes a pair.
+| Change the two. Then turn about
+| All the tail, and write it out.
 | Do they fall from start to end?
 | Put away your pen, my friend.
 :::
@@ -170,7 +174,7 @@ When the book was finished, Fendrisk found one more list on his desk, with four 
 3. Which line comes after 1432 in the book of the small mast? And what is the last line of the big book, with three flags out of six?
 
 ::: {.answers}
-**Answers.** 1. $10\cdot9\cdot8=720$, because there are ten people for the first place, nine for the second and eight for the third. 2. All signals together are $6^3=216$. Of these, 120 have three different flags. So $216-120=96$ have at least two flags of the same kind. 3. The tail 432 falls, and 1 stands before it. The smallest larger number is 2, the exchange gives 2431, and the tail turned round gives 2134. The last line of the big book is 654.
+**Answers.** 1. $10\cdot9\cdot8=720$, because there are ten people for the first place, nine for the second and eight for the third. 2. All signals together are $6^3=216$. Of these, 120 have three different flags. So $216-120=96$ have at least two flags of the same kind. 3. The tail 432 falls, and 1 stands before it. The smallest larger number is 2, the exchange gives 2431, and the tail turned round gives 2134. The last line of the big book is 654. With the flags of the drawer behind it, it reads 654321, and this falls all the way.
 :::
 
 ## History notes

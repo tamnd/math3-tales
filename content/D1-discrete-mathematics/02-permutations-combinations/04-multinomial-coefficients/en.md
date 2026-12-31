@@ -21,7 +21,7 @@ He had also calculated how wrong it was. Six flags can be hung in $6!=720$ order
 | One B, two N's, and three A's on the mast:
 | Which A is the first one, and which is the last?
 | The sea does not know it, the ship cannot tell.
-| She reads her one word, and she reads it quite well.
+| She reads the one word that the six of them spell.
 :::
 
 ## Which A hangs where?
@@ -44,7 +44,7 @@ Now one would like to divide. After the sweets of Section 2.3 one has to ask fir
 
 $$\frac{6!}{3!\,2!\,1!}=\frac{720}{12}=60$$
 
-One of the 60 is the right name. There are not 719 wrong names but 59.
+One of the 60 is the right name, and so there are 59 wrong ones.
 
 A shorter name shows all of this at a glance. The rowing boat ANNA needs two flags with an A and two with an N. There are $4!=24$ orders, each word is shown by $2!\cdot2!=4$ of them, and $\frac{24}4=6$ words are possible.
 
@@ -64,7 +64,9 @@ Oliver wanted to see the 60 without all those numbers on the edges. He laid out 
 
 The product rule gives $20\cdot3\cdot1=60$. It is the same number, and this time nothing was counted too often, so nothing had to be divided.
 
-Both ways work for any rope. Let there be $n$ flags, of which $k_1$ show the first letter, $k_2$ the second, and so on up to $k_m$ of the last, the $m$-th letter. Together they are all the flags, so $k_1+k_2+\cdots+k_m=n$. The number of words that they can form is called a **multinomial coefficient** and written
+Written with factorials, the second way is $\frac{6!}{3!\,3!}\cdot\frac{3!}{2!\,1!}\cdot1$. One $3!$ can be cancelled, and the fraction of the first way remains.
+
+Both ways work for any rope. Suppose that $n$ flags show $m$ different letters. The first letter is on $k_1$ flags, the second is on $k_2$ flags, and so on. The last letter is on $k_m$ flags. Together these are all the flags, so $k_1+k_2+\cdots+k_m=n$. The number of words that they can form is called a **multinomial coefficient** and written
 
 $$\binom n{k_1,k_2,\ldots,k_m}=\frac{n!}{k_1!\,k_2!\cdots k_m!}$$
 
@@ -80,11 +82,11 @@ At first this looks like another question. The flags with an A are alike, and th
 
 The multinomial coefficient therefore answers two questions: in how many orders can one hang things of which some are alike, and in how many ways can one put different things into boxes of given sizes?
 
-The boxes must have names, however. On Sunday the six sailors go ashore in three pairs, and there is no first pair and no last one. If the pairs were called A, N and B, there would be $\frac{6!}{2!\,2!\,2!}=90$ plans. But the names can be handed out to the same three pairs in $3!=6$ ways, and without names these six are one and the same Sunday. This holds for every way to form the pairs, so there are $\frac{90}6=15$ of them. With the watches no such division is needed. They have different sizes, and so one can tell them apart even without a name.
+The boxes must have names, however. On Sunday the six sailors go ashore in three pairs, and there is no first pair and no last one. If the pairs were called A, N and B, there would be $\frac{6!}{2!\,2!\,2!}=90$ plans. But the names can be handed out to the same three pairs in $3!=6$ ways, and without names these six are one and the same Sunday. This holds for every way to form the pairs, so there are $\frac{90}6=15$ of them. It is the names that decide. If the boxes have names, one never makes this second division, even if some boxes have the same size. The watches have names, so the number 60 stays. If the boxes have no names, one divides only for boxes of the same size, because only these can be exchanged.
 
 ## A rope with four places
 
-One more question was left, and it came from Fendrisk. His fifth drawer is full of red, blue and yellow flags. If a rope has four places and each place gets one of these three colours, there are $3^4=81$ signals. How are they spread over the possible contents? By the content we mean how many flags of each colour are used.
+One more question was left, and it came from Fendrisk. His fifth drawer is full of red, blue and yellow flags. If a rope has four places and each place gets one of these three colours, there are $3^4=81$ signals. Fendrisk wanted to sort them by content. The content of a signal says how many flags of each colour it has, and it says nothing about their order.
 
 Write $r$ for red, $b$ for blue and $y$ for yellow. A signal with two red flags, one blue and one yellow has the content $r^2by$, and there are $\frac{4!}{2!\,1!\,1!}=12$ of them.
 
@@ -101,7 +103,7 @@ The sum of the last column is $3+24+18+36=81$, so no signal is missing. The same
 
 $$(r+b+y)^4=(r+b+y)(r+b+y)(r+b+y)(r+b+y)$$
 
-To multiply this out means to take one letter from each of the four brackets, in every possible way, and to add all the products. The brackets are the four places on the rope, and the letter that is taken is the flag that hangs there. So $r^2by$ comes up 12 times, and that is the number which stands before it in the result. This is why the number is called a coefficient.
+To multiply this out means to take one letter from each of the four brackets, in every possible way, and to add all the products. The brackets are the four places on the rope, and the letter that is taken is the flag that hangs there. As signals, $rrby$, $rbry$ and $yrbr$ are different. As products they are the same, because the order of the factors does not matter, and each of them is $r^2by$. So $r^2by$ comes up 12 times, and that is the number which stands before it in the result. This is why the number is called a coefficient.
 
 ## The road so far
 
@@ -109,7 +111,7 @@ To multiply this out means to take one letter from each of the four brackets, in
 
 Flags with the same letter can change places, and nobody at sea notices. Therefore $3!\cdot2!$ orders show the same word, and 60 words remain of the 720 orders.
 
-The skipper asked what the message was. Fendrisk handed it to her, and since she could not read it, Alice read it out. It said that the flags with her name would soon be sewn anew and that the numbers would be made larger. The skipper was very pleased. She asked for the old flags, and she tied them round the wheelhouse of her ship, with the end of the rope fastened to its beginning. One could now read BANANA and NANABA and ABANAN, depending on where one stood. In how many ways can one put things in a ring, if the ring has no first place?
+The skipper asked what the message was. Fendrisk handed it to her, and since she could not read it, Alice read it out. It said that her name would soon get new flags. The skipper was very pleased. She asked for the old flags, and she tied them round the wheelhouse of her ship, with the end of the rope fastened to its beginning. One could now read BANANA and NANABA and ABANAN, depending on where one stood. In how many ways can one put things in a ring, if the ring has no first place?
 
 ## The mathematical secret
 

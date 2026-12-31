@@ -16,16 +16,16 @@ TEXT = {
                 'Three triangles of 36 dots. In the first and in the second 15 dots are dark, in the third 21',
                 'The steps of the tale: seven questions, unequal piles, two matchsticks, nine places, at least, at most']),
     'vi': dict(
-        kids=['đứa lớn', 'đứa giữa', 'đứa nhỏ'], short=['lớn', 'giữa', 'nhỏ'], lists='số bản ghi',
+        kids=['đứa lớn', 'đứa giữa', 'đứa nhỏ'], short=['lớn', 'giữa', 'nhỏ'], lists='số danh sách trả lời',
         gets='đứa lớn được', wishes=[('đứa nào cũng có', '15 cách chia'), ('đứa lớn ít nhất 3 viên', '15 cách chia'), ('đứa nhỏ nhiều nhất 2 viên', '21 cách chia')],
-        road=[('Bảy câu hỏi', '2187 bản ghi'), ('Chồng không đều', 'không chia được'), ('Hai que diêm', 'mỗi cách chia một dòng'), ('Chín chỗ', 'chọn hai: 36'), ('Ít nhất', 'đưa trước, rồi chia'), ('Nhiều nhất', '36 - 15 = 21')],
+        road=[('Bảy câu hỏi', '2187 danh sách trả lời'), ('Chồng cao thấp', 'không chia được'), ('Hai que diêm', 'mỗi cách một dòng'), ('Chín chỗ', 'chọn hai: 36'), ('Ít nhất', 'đưa trước, rồi chia'), ('Nhiều nhất', '36 - 15 = 21')],
         titles=['Ba chiếc đĩa đựng 3, 2 và 2 viên kẹo vàng',
-                'Bốn cách chia với các thanh chỉ số bản ghi: 1, 7, 42 và 210',
+                'Bốn cách chia với các thanh chỉ số danh sách trả lời: 1, 7, 42 và 210',
                 'Ba dòng, mỗi dòng có bảy viên kẹo và hai que diêm, ứng với các cách chia (3, 2, 2), (4, 0, 3) và (0, 7, 0)',
                 'Sáu dòng, mỗi dòng có hai viên kẹo và hai que diêm, cùng sáu cách chia',
                 'Tam giác gồm 36 cách chia trên tám dòng, từ 1 đến 8 cách',
                 'Ba tam giác 36 chấm. Ở hình thứ nhất và thứ hai có 15 chấm đậm, ở hình thứ ba có 21',
-                'Các bước của truyện: bảy câu hỏi, chồng không đều, hai que diêm, chín chỗ, ít nhất, nhiều nhất']),
+                'Các bước của truyện: bảy câu hỏi, chồng cao thấp, hai que diêm, chín chỗ, ít nhất, nhiều nhất']),
 }
 
 

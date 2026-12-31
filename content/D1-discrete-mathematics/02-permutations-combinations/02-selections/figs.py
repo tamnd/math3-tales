@@ -75,7 +75,7 @@ def bars(t, num):
     for k, n in enumerate(SIZES):
         x = 44 + 58 * k
         hot = k in (4, 6)
-        s.rect(x, base - n * unit, 40, n * unit, ORANGE if hot else BLUE, r=1, opacity=.85 if hot else .45)
+        s.rect(x, base - max(n * unit, 3), 40, max(n * unit, 3), ORANGE if hot else BLUE, r=1, opacity=.85 if hot else .45)
         s.text(x + 20, base - n * unit - 8, n, size=16, bold=hot)
         s.text(x + 20, base + 22, k, size=16)
     s.line(34, base, 676, base, INK, 1.6)

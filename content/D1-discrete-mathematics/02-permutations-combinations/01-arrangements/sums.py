@@ -45,6 +45,11 @@ if __name__ == '__main__':
     assert len(book((1, 2, 3, 4))) == 24 and book((1, 2, 3, 4))[-1] == (4, 3, 2, 1)
     assert next_line(START) == (0, 2, (3, 4, 2, 1), (3, 1, 2, 4))
     assert next_line((1, 4, 3, 2))[3] == (2, 1, 3, 4)
+    assert next_line((1, 2, 4, 3)) == (1, 3, (1, 3, 4, 2), (1, 3, 2, 4))  # a stop in the middle
+    for signal, after in zip(SIGNALS, [*SIGNALS[1:], None], strict=True):  # the big book: the drawer stands behind, falling
+        step = next_line(signal + tuple(sorted(set(FLAGS) - set(signal), reverse=True)))
+        assert (step and step[3][:3]) == after
+    assert next_line((3, 2, 1, 6, 5, 4))[3] == (3, 2, 4, 1, 5, 6) and next_line((6, 5, 4, 3, 2, 1)) is None
     assert perm(10, 3) == 720 and factorial(7) == 5040 and factorial(12) == 479001600
     assert 75 < factorial(12) / 720 / 24 / 365 < 76  # 720 changes in an hour, day and night
     print('ok')

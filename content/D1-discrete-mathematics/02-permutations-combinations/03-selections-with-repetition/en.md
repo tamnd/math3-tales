@@ -1,8 +1,8 @@
 ---
 title: Sweets, and Matchsticks between Them
 form: 2
-quote: "I was asked for my opinion seven times, and each time I said: paper."
-by: "The bag, about its talk with a very thorough boy"
+quote: "Nobody had ever asked me where I wished to go. I said: to the middle one."
+by: "The fourth sweet, about its talk with a very thorough boy"
 ---
 
 Fendrisk had laid the seven sweets on the table in a row, because he lays everything in a row, and he asked Oliver to find out in how many ways three children can share them. The three children stood on the other side of the table. They were the ones who carry the flags up the stairs of the tower, and they were called the big one, the middle one and the small one. They did not think that a calculation was needed.
@@ -17,7 +17,7 @@ Oliver began with the first sweet. He bent down to it and asked politely to whom
 
 $$3\cdot3\cdot3\cdot3\cdot3\cdot3\cdot3=3^7=2187$$
 
-lists of answers. This is a right count of something else, namely of the ways to share seven different sweets. Here far too many are counted, because Oliver knows which sweet has said what, and the children only see how many they get.
+lists of answers. If the seven sweets were all different, this would be the number of ways to share them. Here far too many are counted, because Oliver knows which sweet has said what, and the children only see how many they get.
 
 But he had learnt something in Section 2.2. If one has counted too much, one divides by the number of orders. Seven sweets have $7!=5040$ orders, and so he divided:
 
@@ -46,7 +46,7 @@ What lies before the first matchstick is for the big child. What lies between th
 
 ![Figure 3. Three sharings as rows of seven sweets and two matchsticks. If the matchsticks lie side by side, the middle child gets nothing.](figs/03-en.svg)
 
-Every sharing gives one such row, and every row gives one sharing: one only has to count the sweets between the matchsticks. Nothing gets lost on the way there, and nothing on the way back. Such a relation, in which each thing on one side has exactly one partner on the other side, is called a **bijection**. It lets us count the rows instead of the sharings.
+Every sharing gives one such row, and every row gives one sharing: one only has to count the sweets before, between and behind the matchsticks. Such a relation, in which each thing on one side has exactly one partner on the other side, is called a **bijection**. It lets us count the rows instead of the sharings.
 
 Two sweets and three children make a case that is small enough to be drawn completely. The rows have $2+2=4$ places, and the two matchsticks take two of them. That can be done in $\binom42=6$ ways.
 
@@ -73,11 +73,13 @@ Alice tested the number. She laid out all the sharings in the form of a triangle
 
 ![Figure 5. All 36 sharings. In each row the big child gets the same number. Three digits stand for big, middle and small.](figs/05-en.svg)
 
-The same reason works for $k$ sweets and $n$ children. One needs one matchstick fewer than there are children, so $n-1$. The row has $k+n-1$ places, and one chooses the places of the matchsticks or those of the sweets:
+The same reason works for $k$ sweets and $n$ children. One needs one matchstick fewer than there are children, so $n-1$. The row has $k+n-1$ places, and one chooses the places of the matchsticks or those of the sweets. As with the rowers and those who stay, both give the same number:
 
 $$\binom{n+k-1}{n-1}=\binom{n+k-1}{k}$$
 
-One can also look at the matter from the side of the bag. Seven times one says the name of a child. A name may be said more than once, and the order does not matter. Such a choice is called a **combination with repetition** of $k$ things out of $n$: one takes $k$ times one of $n$ kinds, a kind may come again, and only the number of each kind counts. The result is not a set, in which each thing is there once, but a **multiset**, in which it is noted how often each thing is there. Buying six buns of four kinds is of this sort. And whoever looks for all whole numbers $x,y,z$ from $0$ on with $x+y+z=7$ is sharing sweets, too.
+Buying buns is a question of the same sort. A bakery has four kinds, and somebody buys six buns. Six times the name of a kind is said. A kind may be named again, and the order does not matter. Such a choice is called a **combination with repetition** of $k$ things out of $n$: one takes $k$ times one of $n$ kinds, and only the number of each kind counts. Here $n=4$ and $k=6$. In a set each thing is there once. In the bag a kind may be there several times, and a collection of this sort is called a **multiset**.
+
+With the sweets, the children play the part of the kinds. Seven times one says the name of a child, so $n=3$ and $k=7$. And whoever looks for all whole numbers $x,y,z$ from $0$ on with $x+y+z=7$ is sharing sweets, too.
 
 ## The children have wishes
 
@@ -96,9 +98,9 @@ The third condition was that the small child must get at most two, because of a 
 | at least three for the big child | give 3 sweets first, share 4 | 15 |
 | at most two for the small child | take away the 15 with three or more | 21 |
 
-![Figure 6. The three conditions in the triangle of the 36 sharings. The dark dots are the sharings that are allowed.](figs/06-en.svg)
+![Figure 6. The three conditions in the triangle of the 36 sharings. The orange dots are the sharings that are allowed.](figs/06-en.svg)
 
-One warning belongs to the number 36. There are 36 sharings, but if each sweet were thrown blindly to one of the children, they would not all turn up equally often. All seven sweets go to the big child in 1 of the 2187 lists of answers, and the sharing $(3,2,2)$ comes in 210 of them. The unequal piles of Oliver were not wasted after all. They tell how likely a sharing is when chance shares the sweets.
+One warning belongs to the number 36. There are 36 sharings, but if each sweet were thrown blindly to one of the children, they would not all turn up equally often. All seven sweets go to the big child in 1 of the 2187 lists of answers, and the sharing $(3,2,2)$ comes in 210 of them. The unequal piles of Oliver tell how likely a sharing is when chance shares the sweets.
 
 ## The road so far
 
@@ -150,6 +152,6 @@ Fendrisk was still looking at the row that Oliver had drawn in the book. For him
 
 *Source: Simon Saunders, The concept "indistinguishable", 2020, arXiv 2007.14214.*
 
-**Particles that are like sweets.** In 1924 Satyendranath Bose, a teacher of physics in Dhaka, sent a paper of four pages to Albert Einstein. "Respected Sir," he wrote, "I have ventured to send you the accompanying article for your perusal and opinion." Einstein translated it into German himself and had it printed. Bose had counted particles of light in a new way. For his states it only matters how many particles are in each of them, and not which ones. Particles for which this count is right are called bosons today, after him.
+**Particles that are like sweets.** In 1924 Satyendranath Bose, a teacher of physics in Dhaka, sent a paper of four pages to Albert Einstein. "Respected Sir," he wrote, "I have ventured to send you the accompanying article for your perusal and opinion." Einstein translated it into German himself and had it printed. Bose had counted particles of light in a new way. Each particle is in one of several states, as each sweet is with one of the children. It only matters how many particles are in each state, and not which ones. Particles for which this count is right are called bosons today, after him.
 
 *Source: MacTutor History of Mathematics Archive, University of St Andrews, biography of Satyendranath Bose.*
