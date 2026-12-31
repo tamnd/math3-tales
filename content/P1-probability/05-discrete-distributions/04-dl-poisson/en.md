@@ -13,15 +13,15 @@ by: "The owner of the pear tree"
 
 These three letters came on the morning on which the crown hung ready again. Whoever is king for the day reads the letters of the day, and answers as well as he can. Until he comes, each letter hangs on a hook of its own beside the crown. For this there are three hooks in the lot house. On some mornings two of them stay empty. On others the last letters lie on the floor, and Euclid the cat, who likes warm paper, sits on them until noon.
 
-The clerk of the urn has kept count for years. There are 500 people in the town, and on any morning each of them writes to the king with the chance $\frac1{200}$. "That makes a mean of $\frac{500}{200}=2.5$ letters," said Oliver. "So there are two letters in the morning, or three. Three hooks are enough, and I bet the washing-up on it."
+The clerk of the urn has kept count for years. There are 500 people in the town, and on any morning each of them writes to the king with the chance $\frac1{200}$. "That makes a mean of $\frac{500}{200}=2.5$ letters," said Oliver. "So there are two letters in the morning, or three. Three hooks are enough."
 
-The clerk looked at the cat, and then at the clock. It was not yet lunch.
+The clerk looked at the cat, and then at Oliver.
 
 ![Figure 1. A morning with five letters and three hooks. Euclid has taken care of the rest.](figs/01-en.svg)
 
 ## Towns with the same mean
 
-First the model. Each of the 500 people writes or does not write, with the chance $\frac1{200}$ for a letter. We assume that nobody asks the others first, so we have 500 independent trials. Then the number of letters is binomial, $\operatorname{Bin}(500,\frac1{200})$. That is correct, and it is no pleasure. For three letters alone one needs $\binom{500}3$ and a power with the exponent 497.
+First the model. Each of the 500 people writes or does not write, with the chance $\frac1{200}$ for a letter. We assume that nobody asks the others first, so we have 500 independent trials. Then the number of letters is binomial, $\operatorname{Bin}(500,\frac1{200})$. That is correct, but it is much work. For three letters alone one needs $\binom{500}3$ and a power with the exponent 497.
 
 Alice had another idea. Let us try smaller towns first, but leave the mean at 2.5. In a hamlet of 10 people each writes with the chance $\frac14$, in a village of 50 with $\frac1{20}$. And because we are at it, we add a city of 5000 with $\frac1{2000}$. The table shows how 1000 mornings would be divided if the chances were kept exactly.
 
@@ -36,11 +36,11 @@ Alice had another idea. Let us try smaller towns first, but leave the mean at 2.
 | 6 | 16.2 | 26.0 | 27.7 | 27.8 |
 | 7 | 3.1 | 8.6 | 9.8 | 9.9 |
 
-Read it from left to right. At first the numbers move, then they only tremble, and between the last two columns hardly anything happens. The city is ten times as large as our town, each person in it writes ten times less often, and the clerk of the city would need just the same hooks.
+Read it from left to right. At first the numbers change a lot, and between the last two columns hardly at all. The city is ten times as large as our town, each person in it writes ten times less often, and the clerk of the city would need just the same hooks.
 
-![Figure 2. The chances for 10, 50 and 500 people with the mean 2.5. The black marks are the same in all three pictures: they show where the bars are going.](figs/02-en.svg)
+![Figure 2. The chances for 10, 50 and 500 people with the mean 2.5. The black marks are the same in all three pictures: they show the heights towards which the bars are going.](figs/02-en.svg)
 
-So there seems to be a last column, towards which all these towns run. It no longer knows how many people there are, and it no longer knows how seldom they write. It has kept one number only, the mean. This mean is usually called $\lambda$, a Greek l, read "lambda". The law in the last column is the **Poisson distribution** $\operatorname{Poisson}(\lambda)$, named after the French mathematician Siméon Denis Poisson. Now we have to find it.
+So there seems to be a last column, towards which all these towns run. As long as each person writes without asking the others, and seldom, this column depends on one number only, the mean. The mean is usually called $\lambda$, a Greek l, read "lambda". The law in the last column is the **Poisson distribution** $\operatorname{Poisson}(\lambda)$, named after the French mathematician Siméon Denis Poisson. Now we have to find it.
 
 ## A morning without letters
 
@@ -48,13 +48,22 @@ We begin with the first line. No letter comes if all $n$ people do not write. If
 
 $$\Bigl(1-\frac\lambda n\Bigr)^n$$
 
-Two things pull at this number. The more people there are, the more factors it has, and that makes it smaller. But each factor comes closer to 1, and that makes it larger. We have met this quarrel in N1, where interest was paid in smaller and smaller steps, and it ends in a draw: the number tends to $e^{-\lambda}$, with $e\approx2.718$. For letters this is $e^{-2.5}\approx0.0821$. On about 82 mornings of 1000 the king has nothing to read.
+With more people there are more factors, but each factor comes closer to 1. What wins? Take 500 people. The factor is $1-\frac1{200}=\frac{199}{200}$, and there are 500 of them, which is 2.5 times 200. Turned upside down, the factor is $\frac{200}{199}$, and 200 of these give $(\frac{200}{199})^{200}\approx2.725$. So the chance of an empty morning is $1$ divided by $2.725^{2.5}$, and that is $0.0816$, as in the table. We do the same for each town:
+
+| People | Chance of each one | Turned upside down | Empty mornings of 1000 |
+|---:|---:|---:|---:|
+| 10 | $\frac14$ | $(\frac43)^4\approx3.160$ | 56.3 |
+| 50 | $\frac1{20}$ | $(\frac{20}{19})^{20}\approx2.790$ | 76.9 |
+| 500 | $\frac1{200}$ | $(\frac{200}{199})^{200}\approx2.725$ | 81.6 |
+| 5000 | $\frac1{2000}$ | $(\frac{2000}{1999})^{2000}\approx2.719$ | 82.0 |
+
+The third column comes to rest at a famous number, $e=2.71828\dots$ That it does so is shown in tale 3.2 of N1, the volume of these tales on calculus. There the same powers come from interest that is paid in smaller and smaller steps. So the chance of an empty morning tends to $1$ divided by $e^{2.5}$, which is written $e^{-2.5}$ and is about $0.0821$. On about 82 mornings of 1000 the king has nothing to read. For any mean $\lambda$ the limit is $e^{-\lambda}$, for the same reason.
 
 ![Figure 3. The chance of a morning without letters, for more and more people with the mean 2.5. It climbs towards the dashed line.](figs/03-en.svg)
 
 ## One step, one factor
 
-Now up the stairs, as in the first tale of this chapter. How does one get from $k-1$ letters to $k$? One more person has to write, and there are $n-k+1$ who have not written yet. In this way each group of $k$ writers is made $k$ times, once from each of its members. And one factor $1-p$ is exchanged for a $p$. So the chance is multiplied by
+Now up the stairs, as in the first tale of this chapter. There we went from $k$ to $k+1$. Here we call the same step the one from $k-1$ to $k$, since this gives a shorter formula. How does one get from $k-1$ letters to $k$? One more person has to write, and there are $n-k+1$ who have not written yet. In this way each group of $k$ writers is made $k$ times, once from each of its members. And one factor $1-p$ is exchanged for a $p$. So the chance is multiplied by
 
 $$\frac{n-k+1}{k}\cdot\frac{p}{1-p}$$
 
@@ -76,31 +85,31 @@ That is all. The first line is $e^{-\lambda}$, and the step to line $k$ is a mul
 | 7 | 0.357 | 0.0099 | 0.9958 |
 | 8 | 0.313 | 0.0031 | 0.9989 |
 
-After $k$ steps there are $k$ factors $\lambda$ on top and $1\cdot2\cdots k=k!$ below. So
+Let $X$ be the number of letters on a morning. It is a random variable: we know its value only when the post has come. After $k$ steps there are $k$ factors $\lambda$ on top and $1\cdot2\cdots k=k!$ below. So
 
 $$\mathbb{P}(X=k)=e^{-\lambda}\,\frac{\lambda^k}{k!}$$
 
 ![Figure 4. The table as stairs. Each arrow carries its factor. As long as the factor is above 1, the bars grow.](figs/04-en.svg)
 
-And the hooks? Three hooks are enough with the chance 0.7576. On nearly every fourth morning at least one letter is on the floor, and Oliver has to wash up. The mean of 2.5 is right. But two or three letters come only on 47 mornings of 100, and on the others there are more or fewer. With six hooks there would be too few on about 14 mornings of 1000, and with eight on about one.
+And the hooks? Three hooks are enough with the chance 0.7576. On nearly every fourth morning at least one letter is on the floor. The mean of 2.5 is right. But two or three letters come only on 47 mornings of 100, and on the others there are more or fewer. With six hooks there would be too few on about 14 mornings of 1000, and with eight on about one.
 
 ::: {.verse}
 **The Stamp**
 
-| Five hundred may write, and they none of them say,
-|     And each of them once in a while.
-| You ask who it was that has written today?
-|     It could have been anyone's style.
+| Five hundred could write, but they don't, as a rule,
+|     And nobody warns you before.
+| A letter may come from the baker, the school,
+|     Or the captain who lives by the shore.
 |
-| But hold back the names, and the streets, and the town,
+| But leave out the names, and the streets, and the town,
 |     And how seldom each one takes the pen:
-| Two and a half is the one thing kept down,
-|     And it gives you the table again.
+| Put two and a half on a stamp, write it down,
+|     And you have the whole table again.
 :::
 
 ## Does it add up?
 
-The new law has a line for each whole number, and there is no last one. So we must check that all the chances together make 1. Without the common factor $e^{-\lambda}$ the lines are $1$, $\lambda$, $\frac{\lambda^2}{2!}$, $\frac{\lambda^3}{3!}$ and so on. This is the series of the function $e^\lambda$, which we know from N1. And $e^{-\lambda}\cdot e^\lambda=1$.
+The new law has a line for each whole number, and there is no last one. So we must check that all the chances together make 1. Without the common factor $e^{-\lambda}$ the lines are $1$, $\lambda$, $\frac{\lambda^2}{2!}$, $\frac{\lambda^3}{3!}$ and so on. Their sum without end is $e^\lambda$. This too we take from N1, where $e^x$ is built as $1+x+\frac{x^2}{2!}+\frac{x^3}{3!}+\cdots$ And $e^{-\lambda}\cdot e^\lambda=1$. The table agrees: up to the line for 8 letters it has already reached 0.9989.
 
 The mean should be $\lambda$, but we have built the law by a limit, and it is better to look. For the mean each chance is multiplied by its number of letters. Now line $k$ was made from the line before by the factor $\frac\lambda k$. If we multiply by $k$, the $k$ below disappears:
 
@@ -110,15 +119,15 @@ On the left are the parts of the mean, and on the right is the old table, moved 
 
 ![Figure 5. Above are the chances. Below is each chance multiplied by its number of letters, and that is the same row, one place further and 2.5 times as high.](figs/05-en.svg)
 
-If we move the table by two places in the same way, we find the variance, and it is $\lambda$ too. Here the mean and the variance are the same number. That is a mark by which one can recognise this law, or rather a mark by which one sees that it is not there. For the letters, the standard deviation is $\sqrt{2.5}\approx1.58$.
+For the variance we move the table by two places: $k(k-1)\cdot\mathbb{P}(X=k)=\lambda^2\cdot\mathbb{P}(X=k-2)$. So $X(X-1)$ has the mean $\lambda^2$. Add $X$, and $X^2$ has the mean $\lambda^2+\lambda$. The variance is the mean of the square, less the square of the mean: $\lambda^2+\lambda-\lambda^2=\lambda$. Here the mean and the variance are the same number. If the counts of some other thing have a mean and a variance that are far apart, this law does not fit them. For the letters, the standard deviation is $\sqrt{2.5}\approx1.58$.
 
 ![Figure 6. The law for the means 1, 2.5 and 10. The larger the mean, the wider the bars are spread and the more even the two sides.](figs/06-en.svg)
 
-## What the last column does not know
+## When may we use it?
 
-Our town has 500 people and not infinitely many. How wrong is the clerk's table? We take the differences of all lines between $\operatorname{Bin}(500,\frac1{200})$ and $\operatorname{Poisson}(2.5)$, add them up and take one half, and get about 0.0013. No question about the letters can have two answers that differ by more than this. There is a bound that is always valid and easy to remember: the distance is at most $np^2$, and here that is 0.0125. The mathematician Lucien Le Cam proved it, and we take it on trust.
+Our town has 500 people and not infinitely many. How wrong is the clerk's table? In each line we take the size of the difference between $\operatorname{Bin}(500,\frac1{200})$ and $\operatorname{Poisson}(2.5)$, without its sign. We add up these sizes, take one half, and get about 0.0013. No question about the letters can have two answers that differ by more than this. There is a bound that is always valid and easy to remember: the distance is at most $np^2$, and here that is 0.0125. The mathematician Lucien Le Cam proved it, and we take it on trust.
 
-The bound also shows when the table is worth nothing. For the hamlet with $p=\frac14$ it is 0.625. The chance of each one must be small. That all the chances are the same is not needed, by the way. If one person writes often and another seldom, it is enough that each chance is small.
+For the hamlet with $p=\frac14$ the true distance is about 0.074. That is more than fifty times as much, and one can see it in the table. The bound is 0.625 there, so it promises very little. The chance of each one must be small. It need not be the same for all: one person may write a little more often than another.
 
 Something else is needed much more. Suppose that the streets start to write together: on a morning either all ten people of a street write or none, with the chance $\frac1{200}$ for each street. Each person still writes with $\frac1{200}$, and the mean is still 2.5.
 
@@ -128,9 +137,9 @@ Something else is needed much more. Suppose that the streets start to write toge
 
 ![Figure 7. The same mean, once with people who write alone and once with streets that write together.](figs/07-en.svg)
 
-On most mornings all the hooks are empty, and on 22 of 100 not even eight would be enough. The variance is now about 24.9 and has nothing to do with 2.5 any more. So only the mean is left, but it is left of many trials that are independent, and each of them must have a small chance.
+On most mornings all the hooks are empty, and on 22 of 100 not even eight would be enough. The variance is now about 24.9, far away from 2.5. So the mean alone is enough on one condition: there must be many independent trials, and each of them must have a small chance.
 
-The clerk hung up six hooks, two rows of three. Then she sat down, because by now it was after lunch, and wrote a letter herself. "Dear King, for about one morning in seventy I should need a seventh. I shall not ask for it. The cat has got used to his seat."
+The clerk hung up six hooks, two rows of three. Then she sat down and wrote a letter herself. "Dear King, for about one morning in seventy I should need a seventh. I shall not ask for it. The cat has got used to his seat."
 
 ## The road so far
 
@@ -140,12 +149,12 @@ The clerk hung up six hooks, two rows of three. Then she sat down, because by no
 **One Number**
 
 | Start with the morning when nothing has come,
-|     Then multiply step after step:
+|     Then multiply, stair after stair:
 | The mean over one, over two, over three,
-|     That's the ladder on which the bars crept.
+|     And every next column is there.
 |
 | They climb while the number is under the mean,
-|     And they sink when it's over and past.
+|     And they fall when the number is past.
 | How many could write, and how seldom they do,
 |     Has all been forgotten at last.
 :::
@@ -166,7 +175,7 @@ A few days later the crown came to Lantern Street at last. The oldest of the ten
 >
 > **How good it is (Le Cam).** For each $n$ and $p$ and for each set $A$ of whole numbers, the chances of $A$ under $\operatorname{Bin}(n,p)$ and under $\operatorname{Poisson}(np)$ differ by at most $np^2$.
 
-How to read the signs: $k!$ is $1\cdot2\cdots k$, and $0!=1$. $\lim$ means the value that is approached as closely as we like. The proof is in the tale: the first line tends to $e^{-\lambda}$, and each step tends to $\frac\lambda k$. For a fixed $k$ these are finitely many steps, so the limits may be multiplied. We calculated with $p_n=\frac\lambda n$ exactly, and the handbook shows that $np_n\to\lambda$ is enough. The bound of Le Cam is taken on trust.
+How to read the signs: $k!$ is $1\cdot2\cdots k$, and $0!=1$. $\lim$ means the value that is approached as closely as we like. The tale has the steps of the proof: the first line tends to $e^{-\lambda}$, and each step tends to $\frac\lambda k$. For a fixed $k$ these are finitely many steps, so the limits may be multiplied. The two facts about $e$ come from N1. We calculated with $p_n=\frac\lambda n$ exactly, and the handbook shows that $np_n\to\lambda$ is enough. The bound of Le Cam is taken on trust.
 
 ## Alice's notebook
 
@@ -194,6 +203,6 @@ How to read the signs: $k!$ is $1\cdot2\cdots k$, and $0!=1$. $\lim$ means the v
 
 *Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (P)", MacTutor.*
 
-**A sad table that fits.** In 1898 Ladislaus von Bortkiewicz published a small book with the title "The Law of Small Numbers". One of its tables counts the soldiers of the Prussian army who were killed by the kick of a horse, in ten army corps over twenty years. These are 200 reports of one corps in one year, with 122 deaths in all, a mean of 0.61. In 109 reports there was no death, in 65 one, in 22 two, in 3 three and in one four. The law of Poisson with this mean gives 108.7, 66.3, 20.2, 4.1 and 0.6.
+**A sad table that fits.** In 1898 Ladislaus von Bortkiewicz published a small book with the title "The Law of Small Numbers". One of its tables counts the soldiers of the Prussian army who were killed by the kick of a horse, in fourteen corps over twenty years. Four of the corps were put together in another way than the rest, and Bortkiewicz left them out in his second count. The ten others give 200 reports of one corps in one year, with 122 deaths in all, a mean of 0.61. In 109 reports there was no death, in 65 one, in 22 two, in 3 three and in one four. The law of Poisson with this mean gives 108.7, 66.3, 20.2, 4.1 and 0.6.
 
 *Source: L. von Bortkiewicz, "Das Gesetz der kleinen Zahlen", Teubner, Leipzig 1898, paragraph 12.*

@@ -34,6 +34,10 @@ if __name__ == '__main__':
     assert [round(p, 4) for p in LAW[:7]] == [.0821, .2052, .2565, .2138, .1336, .0668, .0278]
     # the first line and the steps
     assert [round((1 - MEAN / n) ** n, 4) for n in TOWNS] == [.0563, .0769, .0816, .082] and round(exp(-2.5), 4) == .0821
+    # the factor turned upside down: 1 / (1 - p), multiplied 1 / p times, and that 2.5 times over
+    turned = [(m / (m - 1)) ** m for m in (4, 20, 200, 2000)]
+    assert [round(q, 3) for q in turned] == [3.160, 2.790, 2.725, 2.719] and [round(1000 / q ** 2.5, 1) for q in turned] == [56.3, 76.9, 81.6, 82.0]
+    assert round(1 / 2.725 ** 2.5, 4) == .0816 and distance(10) > 50 * distance(500)
     assert all(abs(LAW[k] - LAW[k - 1] * MEAN / k) < 1e-15 for k in range(1, 12))
     assert abs(binom(500, 1 / 200, 1) / binom(500, 1 / 200, 0) - 500 / 199) < 1e-9 and round(500 / 199, 4) == 2.5126 and round(499 / 398, 4) == 1.2538
     # hooks

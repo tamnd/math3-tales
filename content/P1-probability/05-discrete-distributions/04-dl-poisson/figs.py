@@ -7,21 +7,21 @@ from sums import LAW, MEAN, STREETS, binom, poisson
 
 TEXT = {
     'en': dict(
-        people='people', limit='where the bars are going', letters='letters', empty='chance of no letter', chance='chance', times='chance times number of letters', mean='mean',
+        people='people', limit='the heights towards which the bars are going', letters='letters', empty='chance of no letter', chance='chance', times='chance times number of letters', mean='mean',
         alone='each person alone', street='the whole street or nobody',
         road=[('500 people', 'and a tiny chance for each'), ('Other towns', 'the same mean, 2.5'), ('First line', 'nobody writes'),
               ('Stairs', 'one factor for each step'), ('Mean and variance', 'the same number'), ('A warning', 'letters in groups')],
         titles=['A crown and three hooks with letters, and a cat on two more letters', 'Bars for 10, 50 and 500 people with marks that stay the same', 'Points that climb towards a dashed line',
                 'Bars as stairs with a factor on each step', 'Two rows of bars, the lower one moved by one place', 'Three laws with the means 1, 2.5 and 10',
-                'Bars from 0 to 9, and bars at 0, 10 and 20 only', 'The steps of the tale']),
+                'Bars from 0 to 9, and bars at 0, 10, 20 and 30 only', 'The steps of the tale']),
     'vi': dict(
-        people='người', limit='nơi các cột tiến đến', letters='số thư', empty='xác suất không có thư', chance='xác suất', times='xác suất nhân với số thư', mean='trung bình',
+        people='người', limit='mức mà các cột tiến tới', letters='số thư', empty='xác suất không có thư', chance='xác suất', times='xác suất nhân với số thư', mean='trung bình',
         alone='từng người viết riêng', street='cả phố viết hoặc không ai viết',
         road=[('500 người', 'mỗi người một xác suất nhỏ'), ('Những nơi khác', 'cùng trung bình 2,5'), ('Dòng đầu', 'không ai viết thư'),
               ('Cầu thang', 'mỗi bậc một thừa số'), ('Trung bình, phương sai', 'cùng một con số'), ('Lời dặn', 'coi chừng thư đi cả nhóm')],
         titles=['Vương miện, ba cái móc có thư, và con mèo ngồi trên hai bức thư nữa', 'Các cột cho 10, 50 và 500 người, với những vạch không đổi', 'Các điểm leo dần tới một đường nét đứt',
                 'Các cột như cầu thang, mỗi bậc một thừa số', 'Hai hàng cột, hàng dưới dời sang một chỗ', 'Ba phân phối có trung bình 1; 2,5 và 10',
-                'Các cột từ 0 đến 9, và các cột chỉ ở 0, 10 và 20', 'Các bước của truyện']),
+                'Các cột từ 0 đến 9, và các cột chỉ ở 0, 10, 20 và 30', 'Các bước của truyện']),
 }
 
 
@@ -154,13 +154,13 @@ def groups(t, num):
         x0 = 30 + i * 340
         s.text(x0 + 150, 30, t[key], bold=True, size=15)
         s.line(x0, base, x0 + 300, base, GREY, 1.5)
-        for k, p in (enumerate(LAW[:10]) if i == 0 else STREETS[:3]):
-            s.rect(x0 + 8 + k * 13.4, base - p * scale, 11, p * scale, (ORANGE, BLUE)[i], r=1, opacity=.75)
+        for k, p in (enumerate(LAW[:10]) if i == 0 else STREETS):
+            s.rect(x0 + 9 + k * 9.4, base - p * scale, 8, p * scale, (ORANGE, BLUE)[i], r=1, opacity=.75)
             if i:
-                s.text(x0 + 14 + k * 13.4, base - p * scale - 8, num(p, 3), size=14)
-        for k in (0, 10, 20):
-            s.text(x0 + 14 + k * 13.4, base + 20, num(k), size=14)
-        x = x0 + 14 + MEAN * 13.4
+                s.text(x0 + 13 + k * 9.4, base - p * scale - 8, num(p, 3), size=14)
+        for k in (0, 10, 20, 30):
+            s.text(x0 + 13 + k * 9.4, base + 20, num(k), size=14)
+        x = x0 + 13 + MEAN * 9.4
         s.line(x, 60 + 60 * (1 - i), x, base, INK, 1.5, dash='4 4')
         s.text(x + 8, 74 + 60 * (1 - i), f'{t["mean"]} {num(MEAN, 1)}', at='start', size=14)
     s.text(670, 286, t['letters'], at='end', size=15)
