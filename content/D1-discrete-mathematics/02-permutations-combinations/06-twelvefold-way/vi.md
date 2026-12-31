@@ -1,282 +1,142 @@
 ---
 title: Mười hai ngăn kéo
+form: 2
+quote: "Tôi hỏi một câu ngắn và nhận được bốn bức điện. Tôi cất cả bốn vào mũ, vì đến giờ chỉ mỗi chuyện mũ là đã ngã ngũ."
+by: "Thị trưởng, trên sân ga"
 ---
 
-::: sofar
-**Chuyện đã qua.** Bến cảng có 120 chiếc thuyền, và chiếc nào cũng có tín hiệu riêng. Từ hôm qua, một nút thắt trên lá cờ nghĩa là màu trắng. Cả 210 đội đã chèo quanh cái thùng đỏ, và Alice đã gập sổ lại mà ngón tay vẫn kẹp ở trong. Hôm nay là thứ Bảy, và trưa nay thì diễu hành.
+Buổi sáng sau bữa tiệc, cờ nằm trong giỏ quần áo giặt, vì ông Fendrisk cần chiếc tủ cho một việc lớn hơn. Mỗi loại câu hỏi phải có một ngăn kéo riêng, cả thảy mười hai ngăn, và ông đã cắt sẵn nhãn. Chỉ có điều ông chưa biết viết gì lên nhãn. Đúng lúc ấy có thư của thị trưởng.
+
+Thị trưởng sắp đi xa. "Tôi có ba chiếc mũ và hai hộp đựng mũ," ông viết. "Có bao nhiêu cách xếp? Xin trả lời bằng một chữ." Mọi người trong tháp đều ngồi tính, cả giáo sư Abel cũng tính, dù ông chỉ lên mượn cái kính viễn vọng. Thị trưởng nhận được bốn bức điện. Ông Fendrisk đánh điện "TÁM", Alice "bốn", Oliver cũng "bốn", còn giáo sư thì "hai".
+
+![Hình 1. Bốn câu trả lời cho một câu hỏi. Mỗi hình nhỏ là một cách xếp.](figs/01-vi.svg)
+
+::: {.verse}
+**Ba chiếc mũ**
+
+| Mũ thì ba, hộp thì hai,
+| Bốn người cùng đếm, chẳng ai đếm nhầm.
+| Hỏi sao để khỏi hiểu lầm,
+| Giống hay khác phải để tâm từ đầu.
 :::
 
-Bảy giờ sáng, trên cầu thang tháp tín hiệu có một hàng người.
+## Bốn người cùng đúng
 
-Hàng người bắt đầu ở trên đỉnh và kéo xuống tận cửa, một trăm bốn mươi bậc, bậc nào cũng có một người cầm một tờ giấy. Tin đã đồn khắp phố. Phòng cờ hiệu tính được số thuyền, tính được số đội chèo, tính được cả kẹo. Thế thì hẳn là tính được cả những thứ khác.
+Không ai tính sai cả. Chỉ là mỗi người ngầm hiểu một kiểu, khi nào thì hai cách xếp được coi là một.
 
-"Bốn mươi năm tôi có bốn người khách," Fendrisk nói. Ông đứng tựa lưng vào lan can. "Hai người trong số đó đi tìm trạm bồ câu đưa thư."
+Với ông Fendrisk, mỗi chiếc mũ là một chiếc riêng, còn hộp thì có tên, "trái" và "phải". Chiếc mũ thứ nhất có hai hộp để vào, chiếc thứ hai cũng vậy, chiếc thứ ba cũng vậy, nên có $2\cdot2\cdot2=8$ cách.
 
-Ông thợ làm bánh đứng ở bậc trên cùng. *Bảy chiếc bánh cho ba cái bàn*, tờ giấy của ông ghi. *Có thể có bàn để trống. Có bao nhiêu cách?*
+Với Alice, mũ nào cũng là mũ. Nếu các mũ giống nhau thì chỉ còn thấy được mỗi hộp có mấy chiếc. Hộp trái có thể đựng 3, 2, 1 hoặc 0 chiếc, hộp phải đựng số còn lại. Thế là bốn cách.
 
-"Chưa thử thì chưa biết được," Fendrisk nói. "Ông có mang bánh theo không?"
+Oliver phân biệt các mũ, nhưng không phân biệt các hộp, vì có ai nhìn một hộp mũ đóng kín mà gọi nó là hộp trái đâu? Nếu đổi tên hai hộp cho nhau, một cách trong tám cách của ông Fendrisk sẽ thành một cách khác, vì khi ấy chiếc mũ nào cũng nằm ở hộp kia. Vậy tám cách nằm thành từng chồng hai cách, và theo quy tắc chia ở mục 2.5 thì có $\frac82=4$ cách. Hoặc cả ba mũ ở chung, hoặc một trong ba chiếc nằm riêng.
 
-"Sau lưng tôi còn một trăm ba mươi chín người," ông thợ làm bánh nói.
+Giáo sư thì không phân biệt gì hết. Với ông chỉ có "ba chiếc chung một hộp" và "hai chiếc một hộp, một chiếc hộp kia", ngoài ra không còn gì.
 
-Fendrisk nhìn hàng người, rồi ông nhìn cái tủ. Tủ có mười hai ngăn kéo. Cờ nằm trong ngăn thứ nhất, còn mười một ngăn kia xưa nay vẫn trống. Ông là người ngăn nắp. Ông lấy một viên phấn, viết chữ *Bánh* lên ngăn thứ hai, rồi đặt tờ giấy vào.
+Như vậy có hai điều phải hỏi trước: các mũ khác nhau hay giống nhau, và các hộp có tên hay không có tên?
 
-## Túi quần
+## Câu hỏi thứ ba
 
-Đến tám giờ thì đã có một ngăn cho mũ, một ngăn cho cá trích và một ngăn cho ô. Có một ngăn cho mèo. Tám rưỡi, Fendrisk viết chữ *Túi quần* lên ngăn cuối cùng, mà hàng người vẫn kéo xuống tận cửa.
+Thị trưởng lại viết thư. Ông bảo mũ của ông sẽ bẹp nếu hai chiếc phải chung một hộp. Mà xách một hộp rỗng ra sân ga thì trông cũng kỳ. Ông Fendrisk nhận ra ngay đây là câu hỏi thứ ba: mỗi hộp được đựng mấy chiếc mũ? Có ba câu trả lời hay gặp nhất. Hoặc bao nhiêu cũng được, hoặc nhiều nhất một, hoặc ít nhất một.
 
-"Thị trấn này có những thứ," ông nói, "mà tôi chưa đánh tín hiệu bao giờ."
+Câu đầu có hai đáp án, câu sau cũng hai, câu thứ ba có ba, vậy là $2\cdot2\cdot3=12$ trường hợp. Vừa đúng mỗi ngăn kéo một trường hợp.
 
-Tờ giấy tiếp theo hỏi về thang.
+| Mũ | Hộp | Bao nhiêu cũng được | Nhiều nhất một | Ít nhất một |
+|---|---|---|---|---|
+| khác nhau | có tên | 8 | 0 | 6 |
+| giống nhau | có tên | 4 | 0 | 2 |
+| khác nhau | không tên | 4 | 0 | 3 |
+| giống nhau | không tên | 2 | 0 | 1 |
 
-![Hình 1. Sáng thứ Bảy. Người trong thị trấn có thứ gì thì cái tủ có một ngăn cho thứ ấy, và tủ đã đầy.](figs/6-queue.svg)
+Đây là các con số cho ba mũ và hai hộp. Cột cuối tính được từ cột đầu, bằng cách bỏ đi những cách để một hộp rỗng. Khi hộp có tên thì có hai cách như thế, "tất cả bên trái" và "tất cả bên phải", nên $8-2=6$ và $4-2=2$. Khi hộp không tên thì chỉ có một, "tất cả ở chung", nên $4-1=3$ và $2-1=1$. Cột giữa toàn số 0, vì ba chiếc mũ không thể vào hai hộp mà chiếc nào cũng nằm riêng.
 
-Oliver đọc to từng tờ giấy. Cậu đã đọc nhiều đến nỗi không còn nghe mình đọc gì nữa. "*Bảy cái ô giống hệt nhau, chia cho ba cửa tiệm*," cậu đọc một tờ không còn nhét vừa vào ngăn của nó. "*Có thể có tiệm không được cái nào.* Ba mươi sáu." Rồi cậu chìa tay chờ tờ tiếp theo.
+Với hai mũ và ba hộp thì cột giữa trông khá hơn. Nếu mũ khác nhau và hộp có tên, chiếc thứ nhất có 3 hộp, chiếc thứ hai còn 2 hộp, vậy là 6 cách. Nếu mũ giống nhau thì chỉ cần chọn hai trong ba hộp, có $\binom32=3$ cách. Nếu hộp không có tên thì trường hợp nào cũng chỉ có một cách: hai hộp có mũ, một hộp rỗng.
 
-Chẳng ai đưa cho cậu.
+![Hình 2. Hai mũ trong ba hộp, mỗi hộp nhiều nhất một chiếc. Bốn trường hợp có 6, 3, 1 và 1 cách.](figs/02-vi.svg)
 
-"Cậu đã thử đâu," Fendrisk nói.
+## Cái gì là mũ, cái gì là hộp?
 
-"Cháu không phải thử. Đây là kẹo mà." Oliver nhìn lại tờ giấy, phòng khi nó đã đổi. "Bảy viên kẹo, ba đứa trẻ, hai que diêm. Hôm thứ Tư đấy ạ. Giấy *ghi* là ô. Nhưng nó là kẹo!"
+Bây giờ ông Fendrisk lấy các câu hỏi của những ngày qua ra, lần lượt từng câu, và tìm ngăn kéo cho chúng. Muốn vậy phải biết cái gì đóng vai mũ và cái gì đóng vai hộp. Gọi $k$ là số đồ vật và $n$ là số hộp. Hôm đầu tiên Oliver đã cho mỗi loại trong sáu loại cờ được dùng lại bao nhiêu lần cũng được, và hỏi có bao nhiêu tín hiệu ba lá.
 
-"Thế còn bánh của tôi?" ông thợ làm bánh hỏi.
+Lá cờ được treo vào một chỗ, Oliver nghĩ, vậy cờ là đồ vật, chỗ treo là hộp. Như thế ra $3^6=729$. Nhưng đếm như thế thì cả sáu lá đều phải lên cột, có lá phải treo chung chỗ, trong khi một tín hiệu chỉ có ba lá. Phải làm ngược lại mới đúng. Mỗi chỗ trong ba chỗ trên cột nhận đúng một lá cờ, còn một loại cờ có thể dùng cho nhiều chỗ. Vậy chỗ treo là đồ vật, loại cờ là hộp, và có $6^3=216$ tín hiệu.
 
-"Bảy chiếc bánh, ba cái bàn." Oliver kéo ngăn thứ hai ra. "Cũng là kẹo nốt! Nó nói về *cái gì* thì có quan trọng gì đâu."
+![Hình 3. Bên trái, mỗi chỗ chọn một lá cờ, và đó là một tín hiệu. Bên phải, mỗi lá cờ chọn một chỗ, và đó là chuyện khác.](figs/03-vi.svg)
 
-Fendrisk nhìn mười một cái nhãn của mình. Ông đã nắn nót từng chữ. "Thế thì cái gì mới quan trọng?" ông hỏi.
+Có một cách để thử: **mỗi đồ vật vào đúng một hộp**, còn hộp thì có thể rỗng hoặc đựng nhiều đồ vật. Với đội chèo, đồ vật là bốn chỗ ngồi trên thuyền. Mỗi chỗ ngồi có đúng một người, còn mỗi người ngồi nhiều nhất một chỗ. Các chỗ ngồi coi như giống nhau, vì với một đội chèo thì không ai hỏi người nào ngồi đâu. Nhờ cách thử ấy, Oliver xếp đầy hết ngăn này đến ngăn khác.
 
-## Hàng người biết điều gì
+| Câu hỏi | Đồ vật | Hộp | Trong mỗi hộp | Số cách |
+|---|---|---|---|---|
+| Tín hiệu, cờ được dùng lại (2.1) | 3 chỗ, khác nhau | 6 loại cờ | bao nhiêu cũng được | $n^k=6^3=216$ |
+| Tín hiệu, mỗi lá một lần (2.1) | 3 chỗ, khác nhau | 6 lá cờ | nhiều nhất một | $n(n-1)(n-2)=120$ |
+| Đội chèo (2.2) | 4 chỗ ngồi, giống nhau | 10 người | nhiều nhất một | $\binom nk=\binom{10}4=210$ |
+| Bảy viên kẹo (2.3) | 7 viên kẹo, giống nhau | 3 đứa trẻ | bao nhiêu cũng được | $\binom{n+k-1}k=\binom97=36$ |
+| Bảy viên kẹo, đứa nào cũng có (2.3) | 7 viên kẹo, giống nhau | 3 đứa trẻ | ít nhất một | $\binom{k-1}{n-1}=\binom62=15$ |
 
-Alice đã nhặt tờ giấy về thang lên. *Bốn cái thang giống hệt nhau, cho mười con phố. Không phố nào được hai cái.*
+Trong cả năm câu, hộp đều có tên, vì người và cờ thì phân biệt được. Hai ngăn nữa cũng xong nhanh. Nếu hộp không có tên và mỗi hộp đựng nhiều nhất một đồ vật, thì $k$ hộp có đồ, các hộp còn lại rỗng, và mọi cách xếp trông như nhau. Vậy có 1 cách, hoặc 0 cách nếu số đồ vật lớn hơn số hộp. Ở đây đồ vật giống nhau hay khác nhau cũng không quan trọng.
 
-"Cái này trông cũng giống kẹo," cô nói. "Thang thì giống nhau, phố thì khác nhau. Nhưng nó là đội chèo! Bốn chỗ ngồi cho mười người, và không ai ngồi được hai chỗ. Vậy là 210." Cô nhìn từ tờ này sang tờ kia. "Thế thì phải hỏi xem có ai được hai cái không."
+Thế là đủ bảy ngăn. Từ BANANA và vòng đèn thì không tìm được ngăn nào, vì chúng đòi hỏi nhiều hơn ba câu trả lời kia. Ông Fendrisk đặt chúng lên nóc tủ.
 
-"Hoặc chẳng được gì," có tiếng nói từ bậc thứ ba. Đó là đứa bé hôm thứ Tư. "Phải hỏi xem có ai *chẳng được gì* không ạ."
+## Năm mảnh giấy
 
-Trên cầu thang có nhiều người gật đầu. Ai mà chẳng có lúc từng là đứa bé.
+Còn lại năm ngăn. Với những số nhỏ, ta có thể vẽ ra hết mà đếm, như đã làm với ba chiếc mũ. Nhưng chương này không có công thức cho năm ngăn ấy, nên ông Fendrisk đặt vào mỗi ngăn một mảnh giấy.
 
-"Vậy có ba trường hợp," Alice nói. "Sao cũng được. Không ai được hai. Không ai về không."
+Có một điều đã thấy được ngay. Nếu mũ khác nhau và không hộp nào rỗng, thì có 6 cách khi hộp có tên và 3 cách khi hộp không tên. Đây lại là quy tắc chia: hai tên "trái" và "phải" gắn vào hai hộp có mũ theo $2!=2$ cách, và hai cách ấy khác nhau, vì trong hai hộp là những chiếc mũ khác nhau. Tương tự, với $n$ hộp thì mỗi chồng có $n!$ cách. Vì vậy ai tìm được công thức cho một trong hai ngăn này thì cũng có luôn công thức cho ngăn kia. Chương 5 sẽ lo ngăn hộp có tên, còn Chương 8 sẽ bỏ tên đi.
 
-"Còn cờ thì sao?" Fendrisk hỏi. "Cờ đến trước mà."
+Giá lúc nào cũng chỉ cần chia là bỏ được tên thì hay biết mấy. Ta thử với hai mũ khác nhau và ba hộp, mỗi hộp bao nhiêu mũ cũng được. Khi hộp có tên, có $3\cdot3=9$ cách. Ba cái tên gắn được theo $3!=6$ cách, mà làm gì có chuyện $\frac96$ cách.
 
-"Ở đó thì các vật không giống nhau. Thứ mình chia ra là các chỗ trên sợi dây. Chỗ trên cùng cho lá vàng, chỗ giữa cho lá xanh, và không lá nào được hai chỗ."
+![Hình 4. Hai mũ khác nhau trong ba hộp có tên. Những cách chỉ khác nhau ở tên hộp nằm chung một chồng.](figs/04-vi.svg)
 
-"Trong ngăn mỗi loại chỉ có một lá," Fendrisk nói. Chừng ấy thì ông biết.
+Các chồng không bằng nhau. Nếu hai mũ nằm riêng thì ba hộp khác hẳn nhau, một hộp có mũ thứ nhất, một hộp có mũ thứ hai, một hộp rỗng, và có 6 cách. Nếu hai mũ ở chung thì có hai hộp rỗng, trông y như nhau, và chỉ có 3 cách. Vậy có hai chồng, nghĩa là khi hộp không tên thì có 2 cách. Mũ giống nhau cũng gây rắc rối kiểu ấy. Nếu hai chiếc mũ giống nhau nằm riêng trong ba hộp, ta chỉ thấy được hộp nào rỗng, nên khi hộp có tên cũng chỉ có 3 cách chứ không phải 6.
 
-"Còn nếu một lá *được* hai chỗ," Oliver nói, "thì sẽ là 216." Rồi cậu đứng sững. "Nhưng đó là của cháu mà! Con số của cháu hôm thứ Hai. Nó có sai đâu. Nó chỉ nằm nhầm ngăn thôi!"
+Ba ngăn còn lại cũng thuộc về Chương 8. Như vậy cả bốn ngăn hộp không tên còn để ngỏ đều chờ ở đó, hai ngăn cho bao nhiêu cũng được và hai ngăn cho ít nhất một. Giữa chúng cũng có một mối liên hệ. Nếu mỗi hộp đựng bao nhiêu cũng được, thì số hộp dùng đến là một, hoặc hai, cứ thế cho tới $n$, và hộp nào dùng đến cũng có ít nhất một đồ vật. Vậy chỉ việc cộng lại. Với ba mũ khác nhau và hai hộp, ta được $1+3=4$, đúng là câu trả lời của Oliver.
 
-Cậu mừng đến nỗi bắt tay ông thợ làm bánh.
+![Hình 5. Chiếc tủ với mười hai nhãn. Bảy ngăn đã có quy tắc, năm ngăn còn lại có mảnh giấy ghi chương sẽ lấp đầy nó.](figs/05-vi.svg)
 
-"Tôi còn một chuyện nữa," ông thợ làm bánh nói. "Hôm qua tôi cho sáu chiếc bánh vòng vào sáu cái túi giấy. Mỗi túi một chiếc. Bây giờ tôi cứ tự hỏi mình đã có thể làm việc ấy bằng bao nhiêu cách."
+## Con đường đã đi
 
-"Túi thứ nhất có sáu cách," Oliver nói, "rồi năm."
+![Hình 6. Từ một câu hỏi có bốn câu trả lời đến chiếc tủ mười hai ngăn.](figs/06-vi.svg)
 
-"Túi nào là túi thứ nhất?" ông thợ làm bánh hỏi. "Túi giấy mà. Cái nào trông cũng như nhau."
+Ai hỏi một việc có bao nhiêu cách làm, ta hỏi lại ba câu. Các đồ vật có khác nhau không? Các hộp có tên không? Mỗi hộp được đựng mấy đồ vật? Rồi mới đếm.
 
-Alice bật cười. "Thế thì chỉ có một cách," cô nói. "Bánh thì khác nhau, nhưng chẳng ai nói được túi nào là túi nào. Còn nếu bác chỉ có năm cái túi thì sao ạ?"
+Trong khi ấy thị trưởng phải ra cho kịp tàu. Ông không đợi được đợt điện báo thứ ba, nên đội luôn cả ba chiếc mũ, chiếc nọ chồng lên chiếc kia, và xách theo hai cái hộp rỗng. "KHÔNG CÓ TRONG BẢNG!" ông Fendrisk hét, khi nhìn thấy cảnh ấy qua kính viễn vọng.
 
-"Thì tôi chịu."
-
-"Không cách nào," Alice ghi. "Đó cũng là một câu trả lời."
-
-Vậy tờ giấy nào cũng phải trả lời ba câu hỏi. Các vật được chia giống nhau, hay phân biệt được? Những người nhận giống nhau, hay phân biệt được? Và sao cũng được, hay không ai được hai, hay không ai về không? Fendrisk muốn mỗi trường hợp có một ngăn, không thừa một ngăn, không thiếu một ngăn. Ông cần bao nhiêu ngăn? Bạn hãy lấy bút chì và dừng ở đây một lát.
-
-## Cái tủ
-
-"Hai nhân hai nhân ba," Oliver nói.
-
-Không ai nói con số ấy ra. Tất cả quay lại nhìn cái tủ.
-
-Fendrisk đếm, dù ông đã phủi bụi cho nó suốt bốn mươi năm. Tủ có bốn hàng, mỗi hàng ba ngăn. "Tôi đến đây thì nó đã ở đây rồi," ông nói. "Tôi cứ nghĩ là nó to quá."
-
-Từ đó thì mọi việc nhanh hẳn. Ông xóa chữ *Túi quần* và tất cả những chữ kia. Oliver xếp giấy, Alice tính, còn Fendrisk gọi các con số xuống cầu thang. "BA MƯƠI SÁU!" ông gọi, và từ bên dưới vọng lên "ĐÃ NHẬN!". "HAI TRĂM MƯỜI!" Hàng người ngắn dần từ trên xuống. Ai có ngăn đã có quy tắc thì tính luôn trên cầu thang rồi về nhà ăn sáng.
-
-![Hình 2. Cái tủ, trong mỗi ngăn đã có quy tắc là một con số của tuần này. Bên trái: các vật có giống nhau không, và những người nhận có giống nhau không? Bên trên: sao cũng được, không ai được hai, không ai về không.](figs/6-cabinet.svg)
-
-Nhưng có mấy người không về. "*Bảy chiếc mũ khác nhau cho ba anh em trai*," Oliver đọc. "*Đứa nào cũng đòi một chiếc, không thì sẽ có hét.*"
-
-"Nếu sao cũng được thì là ba nhân ba nhân ba, bảy lần như thế," Alice nói. "2.187. Rồi em bớt đi những cách có một đứa chẳng được gì. Nhưng trong đó có cách em bớt mất hai lần." Cô cắn bút chì. "Em phải trả lại một ít. Cái này em chưa làm được."
-
-Còn bốn ngăn nữa cũng như thế, cả bốn đều ở hai hàng dưới, chỗ những cái túi giống nhau. Với vài chiếc bánh thì thử được, và Fendrisk rất sẵn lòng thử. Nhưng đó là một tờ giấy, chưa phải một quy tắc. Cuối cùng có bảy ngăn chứa quy tắc. Lên năm ngăn còn lại, Fendrisk viết chữ *Trống*.
-
-Bà thuyền trưởng thuyền *Banana* mang đến một cái vỏ gối. Nó chẳng vào được ngăn nào. Họ đặt nó lên nóc tủ.
-
-## Chín phút bốn mươi giây
-
-Mười một rưỡi, ông thư ký tòa thị chính leo lên tới nơi, thở không ra hơi. "Thuyền của thị trưởng!" ông nói. "Ai chèo đây? Tôi có sáu bức thư, *Thị trưởng lấy làm tiếc*, mà tôi không biết ông ấy tiếc ai."
-
-Mọi người nhìn Alice. Cô mở cuốn sổ ở đúng chỗ ngón tay cô đã kẹp.
-
-"Thời gian tốt nhất là chín phút bốn mươi giây," cô nói. "Bác Brennisk, bác Dallisk, bác thợ làm bánh và anh Oliver. Đó là đội đầu tiên."
-
-"Thế thì tôi ở nhà với bánh cũng được," ông thợ làm bánh nói.
-
-"Và đội cuối cùng," Alice nói. "Bác gác đêm, bác hoa tiêu và hai bác thư ký hàng với cột. Hai bác ấy đếm nhịp chèo theo hai chiều khác nhau, mà ra cùng một số."
-
-Ông thư ký ngồi phịch xuống một bậc thang. "Bốn chỗ ngồi," ông nói, "mà có tám người."
-
-"Cái đó vào ngăn nào?" Fendrisk hỏi, đầy hy vọng.
-
-"Không ngăn nào cả ạ," Alice nói. "Câu này không hỏi *bao nhiêu*. Câu này hỏi *ai*."
-
-"Thuyền đi ra tháp rồi lại đi về," Oliver nói. "Vậy một đội chèo ra, còn đội kia chèo về."
-
-Mọi người im lặng một lát, vì ai cũng đang tìm xem sai ở đâu.
-
-"Thế thì tôi chỉ cần hai bức thư," ông thư ký nói. Ông bấm đốt ngón tay xem còn những ai. "Một bức cho Edmund. Và một bức cho tôi."
-
-Đúng trưa, cánh buồm đầu tiên vòng qua đầu cầu tàu. Fendrisk đứng bên cột cờ. Ông đọc ba lá cờ, ông lấy ba lá cờ trong ngăn kéo ra, và ông kéo chúng lên. Rồi ông thư ký nói qua loa, cảm ơn chiếc thuyền thay mặt thị trưởng, hiện đang đi dạo.
-
-Đỏ, xanh, đen. Ông thư ký nhìn danh sách ba lần. "Cảm ơn các bạn vì THAN!" ông gọi, và tất cả những người chở than đều bỏ mũ. Trên khuy áo mỗi người có cài một bông hoa. Chiếc tiếp theo có nút thắt ở trên cùng. "Cảm ơn các bạn vì HOA!" Trên thuyền có người vẫy cả hai tay, không cầm khăn.
-
-"*Xin chào*," Fendrisk đọc to. Ông phải lau ống nhòm. "Họ lại nói chuyện với chúng tôi rồi."
-
-Cứ thế họ đi qua, chiếc này nối chiếc kia, bánh mì rồi chỉ rồi chuối rồi cá trích, và không có chiếc quần nào. Tít ngoài khơi, trên một chiếc thuyền bé như vỏ quả óc chó, một thủy thủ đứng dậy vẫy tay. "*Sách của tôi không có*," Fendrisk đọc. "*Xin gửi sách mới.*"
-
-Sau chiếc thứ 119 thì một lúc lâu chẳng thấy gì. Rồi một chiếc thuyền vàng óng đi tới, và lần đầu tiên sau một trăm năm, trên thuyền có người. Oliver ngồi ở đầu thuyền. Cậu đặt mái chèo xuống, cầm lấy sợi dây và buộc. Hôm thứ Hai cậu muốn làm cho thật tốt, nên cậu đã làm thật nhanh. Hôm nay cậu làm chậm. Lá sọc, lá đen, và lá có nút thắt.
-
-![Hình 3. Chiếc thuyền số 120. Tháp đáp lại bằng đúng ba lá cờ ấy, và ở trên tháp thì lá dưới cùng vẫn còn trắng.](figs/6-parade.svg)
-
-Fendrisk kéo đúng ba lá ấy lên. "Một trăm hai mươi," Alice nói. Cô gạch một đường dưới danh sách. Lần đầu tiên sau bốn mươi năm, trong bến cảng không còn ai phải chờ một lời đáp.
-
-Dưới chân tháp, hai đội đổi chỗ cho nhau. Fendrisk hạ tín hiệu cuối cùng xuống. Ông tháo lá trắng và lá đen ra, đúng lúc ấy có người gọi với lên cầu thang, và ông buông sợi dây. Trong một thoáng, lá cờ sọc bay một mình trên cột.
-
-Trên chiếc thuyền vàng, bà hoa tiêu nhìn thấy nó, và bà quên cả chèo.
-
-## Chưa thử thì chưa biết
-
-Chiều tối, Fendrisk vẫn còn một xấp giấy mà chưa ai tính được. "Tôi sẽ cất đi," ông nói, "cho đến khi có người biết. Tờ nào vào ngăn của tờ ấy."
-
-"Các ngăn ấy trống mà bác," Oliver nói. "Trên ngăn có ghi."
-
-"Chữ ấy là tôi viết," Fendrisk nói. "Nhưng chưa thử thì chưa biết được."
-
-Ông kéo ngăn thứ nhất trong năm ngăn ấy ra. Nó trống. Ngăn thứ hai cũng thế, ngăn thứ ba cũng thế, ngăn thứ tư cũng thế. Ngăn cuối cùng nằm tận dưới cùng bên phải, và nó bị kẹt. Ông nắm lấy nó bằng cả hai tay mà kéo, và lần này thì hai cánh tay ông biết chúng dùng để làm gì.
-
-Ngăn kéo bật ra đánh rầm một tiếng. Dưới đáy ngăn có một trang giấy.
-
-Tờ giấy đã ngả vàng, và nó bị xé ra từ một cuốn sách. Trên đầu trang là một lá cờ sọc nhỏ, lục, lam rồi lục, có một vạch nâu. Đó chính là trang trong cuốn sách cũ, do cùng một bàn tay vẽ. Nhưng ở đây bên dưới lá cờ có chữ, chỉ một dòng. Fendrisk đọc to lên, vì lúc nào ông cũng đọc to.
-
-"*Cây cầu giữa hai bờ đã đóng.*"
-
-"Cầu nào cơ?" Oliver nói. "Giữa hai bờ làm gì có cầu. Muốn từ Bờ Trên sang Bờ Dưới thì phải đi qua một trong hai hòn đảo. Đôi giày của cháu làm chứng."
-
-Fendrisk ngẫm nghĩ chuyện ấy rất lâu.
-
-"Thế thì trang này nói đúng," ông nói. "Cầu đóng rồi."
-
-Ông đặt trang giấy cạnh lá cờ, trong ngăn thứ nhất. Rồi ông quay lại, và ông bước tới gần một bước. Ông bước thêm một bước, rồi một bước nữa. Cuối cùng ông đứng ngay trước mặt Oliver, gần đến mức nói thầm cũng nghe được. Ông nhìn cánh tay phải của mình như thể ai đó vừa cho ông mượn, và ông chìa nó ra.
-
-"Cảm ơn cậu," ông nói. Ông không hét.
-
-Oliver nắm lấy bàn tay ấy và lắc. Đó là một cái bắt tay trọn vẹn, đầu nào cũng có một bàn tay.
-
-"Đã nhận ạ," Oliver nói.
-
-![Hình 4. Ngăn kéo cuối cùng. Bốn mươi năm nay Fendrisk chưa đứng gần ai như thế.](figs/6-page.svg)
+Buổi tối, ông xem lại các nhãn một lần nữa. Đội chèo, kẹo, và kẹo mà đứa trẻ nào cũng có phần là ba câu hỏi khác nhau, vậy mà trên cả ba ngăn đều có cùng một ký hiệu, hai con số trong một cặp ngoặc tròn. $\binom62$ là 15, $\binom97$ là 36, $\binom{10}4$ là 210. Cho đến nay số nào cũng được tính riêng một mình. Có nơi nào tất cả những con số này ở chung với nhau không, và ở đó chúng có là hàng xóm của nhau không?
 
 ## Bí mật toán học
 
-Bạn chia $k$ vật vào $n$ chỗ. Các vật có thể khác nhau hoặc giống nhau, các chỗ cũng vậy. Sau đó là ba quy tắc: sao cũng được, mỗi chỗ nhiều nhất một vật, hoặc mỗi chỗ ít nhất một vật. Vậy có $2 \cdot 2 \cdot 3 = 12$ bài toán, và người ta gọi chung chúng là **mười hai cách chia**.
+> **Mười hai trường hợp.** Xếp $k$ đồ vật vào $n$ hộp, mỗi đồ vật vào đúng một hộp. Đồ vật khác nhau hoặc giống nhau, hộp có tên hoặc không tên, và mỗi hộp đựng bao nhiêu đồ vật cũng được, hoặc nhiều nhất một, hoặc ít nhất một. Vậy có $2\cdot2\cdot3=12$ trường hợp. Với $k\ge1$ và $n\ge1$, ta đã giải được bảy.
+>
+> Đồ vật khác nhau, hộp có tên: $n^k$ cách nếu bao nhiêu cũng được, và $n(n-1)\cdots(n-k+1)$ cách nếu nhiều nhất một.
+>
+> Đồ vật giống nhau, hộp có tên: $\binom{n+k-1}k$ cách nếu bao nhiêu cũng được, $\binom nk$ cách nếu nhiều nhất một, và $\binom{k-1}{n-1}$ cách nếu ít nhất một.
+>
+> Hộp không tên, mỗi hộp nhiều nhất một đồ vật: 1 cách nếu $k\le n$, và 0 cách nếu $k>n$. Điều này đúng cả khi đồ vật khác nhau lẫn khi đồ vật giống nhau.
 
-| Vật | Chỗ | Sao cũng được | Không ai được hai | Không ai về không |
-|---|---|---|---|---|
-| khác nhau | khác nhau | $n^k$ | $n(n-1)\cdots(n-k+1)$ | Chương 5 |
-| giống nhau | khác nhau | $\binom{n+k-1}{k}$ | $\binom{n}{k}$ | $\binom{k-1}{n-1}$ |
-| khác nhau | giống nhau | Chương 8 | 1 hoặc 0 | Chương 8 |
-| giống nhau | giống nhau | Chương 8 | 1 hoặc 0 | Chương 8 |
+*Cách đọc các ký hiệu.* $k$ là số đồ vật, $n$ là số hộp. Trong chuyện mũ thì $k=3$ và $n=2$. Tích $n(n-1)\cdots(n-k+1)$ có $k$ thừa số, và bằng 0 nếu $k>n$.
 
-Hai ngăn ghi "1 hoặc 0" là chuyện những cái túi giấy. Nếu $k \le n$ thì có một cách, còn nếu thiếu túi thì không có cách nào.
+*Vì sao đúng.* Công thức đầu tiên là quy tắc nhân, mỗi đồ vật chọn một hộp. Bốn công thức còn lại cho hộp có tên đã được chứng minh ở các mục 2.1, 2.2 và 2.3. Hai trường hợp cuối vừa giải thích ở trên. Năm trường hợp còn lại vẫn để ngỏ trong chương này: một trường hợp chờ Chương 5, bốn trường hợp chờ Chương 8.
 
-Vậy bạn đừng tính ngay. Trước hết hãy hỏi xem cái gì được chia ra và ai nhận, rồi hỏi ba câu kia, và sau đó hãy tính.
+## Sổ tay của Alice
 
-::: verse
-| Vật chia giống hết hay không?
-| Người chìa tay nhận, có trông khác gì?
-| Ai nhiều, ai trắng tay đi?
-| Hỏi xong ba chuyện, còn chi? Toàn rơm.
-|
-| Hai nhân hai, lại nhân ba,
-| mười hai ngăn nhỏ, chia ra gọn gàng.
-| Bảy ngăn có số đàng hoàng,
-| năm ngăn toàn gió. Mở toang, biết đâu!
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Khi nào hai cách được coi là một? | Bốn bức điện, bức nào cũng đúng | Hỏi cho rõ trước khi đếm |
+| Ba câu hỏi | Mũ, hộp mũ, và mỗi hộp mấy chiếc | Tìm đúng trường hợp trong mười hai trường hợp |
+| Đồ vật hay hộp | Mỗi chỗ trên cột nhận một lá cờ | Chọn giữa $6^3$ và $3^6$ |
+| Bỏ tên hộp | Hai hộp rỗng trông y như nhau | Chỉ chia cho $n!$ được khi các chồng bằng nhau |
+| Ngăn kéo còn để ngỏ | Năm mảnh giấy | Đánh dấu điều còn phải tìm |
 
-*Hàng người trên cầu thang làm ra bài này, mỗi bậc một câu, và ông thợ làm bánh mở đầu. Câu cuối là của Fendrisk.*
+## Thử nghĩ xem
+
+1. Người đưa thư có tám tờ quảng cáo giống nhau cho ba ngôi nhà, nhà nào không có tờ nào cũng được. Đồ vật là gì, hộp là gì, đó là trường hợp nào, và có bao nhiêu cách phát?
+2. Sáu đứa trẻ, mỗi đứa chọn một trong ba loại kem. Có bao nhiêu cách chọn? Người bán chỉ ghi mỗi loại bán được bao nhiêu, vậy có thể có bao nhiêu tờ ghi khác nhau?
+3. Có bao nhiêu cách xếp ba chiếc mũ khác nhau vào ba hộp không tên, nếu mỗi hộp đựng bao nhiêu mũ cũng được?
+
+::: {.answers}
+**Lời giải.** 1. Tờ quảng cáo là đồ vật, và chúng giống nhau. Ngôi nhà là hộp có tên, và mỗi hộp bao nhiêu cũng được. Vậy có $\binom{3+8-1}8=\binom{10}8=45$ cách. 2. Đứa trẻ là đồ vật, vì mỗi đứa nhận đúng một loại kem, còn loại kem là hộp. Các đứa trẻ khác nhau, nên có $3^6=729$ cách chọn. Với người bán, các đứa trẻ giống nhau, nên có $\binom{3+6-1}6=\binom86=28$ tờ ghi khác nhau. 3. Cả ba ở chung: 1 cách. Hai chiếc ở chung, một chiếc nằm riêng: 3 cách, tùy chiếc nào nằm riêng. Mỗi chiếc một hộp: 1 cách. Tất cả là 5 cách.
 :::
 
-## Thử tại nhà: ba thứ và hai cái cốc
+## Ghi chú lịch sử
 
-Lấy một cái cúc, một đồng xu và một quả óc chó, cùng hai cái cốc trông khác nhau. Bỏ ba thứ ấy vào cốc theo mọi cách có thể. Cốc có thể để trống. Bạn sẽ tìm được tám cách.
-
-Bây giờ lấy ba đồng xu giống hệt nhau. Trong tám cách ấy bạn còn phân biệt được bao nhiêu? Rồi lấy lại cái cúc, đồng xu và quả óc chó, nhưng dùng hai cái cốc giống nhau, và nhờ ai đó tráo cốc trong lúc bạn nhìn đi chỗ khác. Cuối cùng, dùng cả xu giống nhau *lẫn* cốc giống nhau. (Bạn sẽ được bốn, bốn và hai.)
-
-::: {.play #right-drawer}
-![](figs/play-still.svg)
-
-**Đúng ngăn kéo.** Đây là mười hai tờ giấy, mỗi ngăn kéo một tờ. Hãy đọc tờ giấy rồi bấm vào ngăn của nó. Nếu nhầm ngăn, bạn sẽ được nhắc nên hỏi lại câu nào trong ba câu hỏi. Những ngăn sẫm màu thì chưa có quy tắc, nên Fendrisk đã thử hết từng cách. *Trên giấy: vẽ bốn hàng, mỗi hàng ba ô, rồi nghĩ ra cho mỗi ô một tờ giấy của riêng bạn.*
-:::
-
-## Câu đố
-
-1. Ông gác đêm có tám đồng xu giống hệt nhau và ba cái túi, một bên trái, một bên phải và một đằng sau. Có thể có túi để trống. Đó là ngăn kéo nào, và có bao nhiêu cách?
-2. Ba chiếc bánh ngọt khác nhau được xếp vào một hộp đỏ và một hộp xanh, và không hộp nào để trống. Có sáu cách. Nếu cả hai hộp đều trắng thì có bao nhiêu cách?
-3. Sáu chiếc bánh giống hệt nhau được cho vào một túi đỏ và một túi xanh, và không túi nào để trống. Có năm cách. Bây giờ cả hai túi đều trắng. Oliver lấy năm chia đôi và được hai rưỡi. Sai ở đâu, và có bao nhiêu cách?
-
-::: answers
-**1.** Vật thì giống nhau, chỗ thì khác nhau, và sao cũng được. Đó là ngăn của kẹo, và có $\binom{10}{2} = 45$ cách. **2.** Ba. Mỗi cách đã có mặt hai lần, một lần là do hai màu đổi cho nhau. **3.** Ba: 5 và 1, 4 và 2, 3 và 3. Hai túi đổi chỗ cho nhau thì 3 và 3 vẫn y như cũ. Vậy nó chỉ có mặt một lần trong danh sách, giống chiếc bánh vòng có bốn hạt óc chó, và không được chia đôi.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Chẳng tờ giấy nào tự nó nói được là "giống hệt nhau". Ông thợ làm bánh phân biệt được bánh của mình, và chiếc bị cháy cạnh thì không về tay ai cả. Thế nào là giống nhau thì bạn quyết định, và bạn phải quyết định trước khi đi tìm ngăn kéo.
-
-Và không phải thứ gì cũng vào được tủ. Vỏ gối của thuyền *Banana* có mấy chữ giống nhau và mấy chữ không, còn cái bàn tròn thì xoay được. Cả hai đều cần một quy tắc riêng.
-
-## Trên bến tàu
-
-Hai tay Oliver phồng rộp. "Cái nào cũng khác nhau," cậu nói, "và không ngón nào về không."
-
-Ông thư ký đã đọc bức thư gửi cho chính mình hai lần. *Thị trưởng lấy làm tiếc*, thư viết, và ông thấy cảm động, dù chính ông viết nó. Rồi ông đóng một tờ thông báo mới lên cột. *Cần một thuyền trưởng bến cảng*, tờ giấy ghi. *Phải nói được ai chèo.* "Tôi không thể để chuyện này xảy ra lần nữa," ông nói.
-
-Lúc người ta thắp đèn thì trên tờ giấy đã có hai cái tên.
-
-"Hai ạ?" Alice nói.
-
-"Thế thì phải bỏ phiếu," ông thư ký nói, mặt tái đi. "Hội đồng có mười người. Tôi phải cho quét cầu thang lớn."
-
-"Đếm mười lá phiếu thì cần cầu thang làm gì ạ?" Oliver hỏi.
-
-Nhưng ông thư ký đã đi tìm chổi mất rồi.
-
-Giáo sư Abel cầm trang giấy vàng đặt cạnh trang trong cuốn sách cũ. Hai lá cờ giống nhau như hai chiếc bánh. "Có người đã xé trang thứ nhất ra," ông nói, "rồi vẽ lại một lần nữa, mà không dám viết lại dòng chữ ấy." Ông nhìn ra mặt nước tối, nhìn về phía Bờ Trên, rồi nhìn về phía Bờ Dưới. "Lúc nó bay một mình trên ấy," ông hỏi, "có ai đáp lại không?"
-
-Chẳng ai để ý nhìn cả.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Một cái tên có khuôn mẫu**
-
-Vào những năm 1960, nhà toán học Gian-Carlo Rota xếp nhiều bài toán đếm quen thuộc vào chung một bảng. Bảng có bốn hàng ba cột, y như cái tủ của Fendrisk. Joel Spencer là người đề nghị cái tên. Ông mượn ý từ Bát Chánh Đạo của đạo Phật, tức là con đường có tám phần, và thế là có tên "The Twelvefold Way", con đường có mười hai phần. Richard Stanley, một học trò của Rota, làm cho cái bảng được nhiều người biết qua một cuốn sách. Từ đó người khác còn xây thêm. Kenneth Bogart thêm hai hàng, và hai cột nữa đến từ Chapel Hill ở bang North Carolina. Cái tủ ấy có sáu hàng năm cột, vậy là ba mươi ngăn kéo.
+**Mười hai cách đếm.** Vào những năm 1960, nhà toán học Gian-Carlo Rota xếp các bài toán đếm kiểu này, cùng với lời giải, vào một bảng có bốn dòng và ba cột. Joel Spencer đề nghị một cái tên cho bảng ấy, "The Twelvefold Way", lấy ý từ Bát chính đạo, con đường tám nhánh của đạo Phật. Richard Stanley, học trò của Rota, làm cho bảng được nhiều người biết đến. Về sau người ta thấy cần thêm ngăn kéo. Kenneth Bogart thêm hai dòng, hai cột nữa đến từ Chapel Hill, và năm 2007 Robert Proctor đưa ra một bảng có sáu dòng và năm cột. Thế là có ba mươi trường hợp.
 
 *Nguồn: Robert A. Proctor, Let's Expand Rota's Twelvefold Way for Counting Partitions!, 2007, arXiv math/0606404.*
-:::
-
-::: card
-**Đọc tiếp · Bảy chiếc bánh quy và một lời giải sai**
-
-Nếu bạn muốn đếm tiếp thì có cả một cuốn sách không mất tiền. Đó là "Discrete Mathematics: An Open Introduction" của Oscar Levin, bản in lần thứ tư, và bạn đọc được ngay trên mạng, bằng tiếng Anh. Chương ba nói về đếm. Có một chỗ, bạn có bảy chiếc bánh quy cho bốn đứa trẻ, và có thể có đứa không được chiếc nào. Trước khi giải, tác giả đưa ra một lời giải sai, 4 lũy thừa 7, rồi để bạn tự tìm xem vì sao nó sai. Bạn thì biết rồi: nó nằm nhầm ngăn. Gợi ý và lời giải được giấu đi, bạn muốn xem thì mới bấm vào.
-
-*Nguồn: Oscar Levin, Discrete Mathematics: An Open Introduction, bản thứ 4, discrete.openmathbooks.org.*
-:::
-
-::: links
-**Truyện sau:** 3.1, *Con số trên mỗi viên đá*, ở đó người ta quét một cầu thang, và dưới lớp bụi có những con số.
-
-**Quay lại:** 2.1, *Đỏ trên xanh khác xanh trên đỏ*. Ở đó Oliver nói 216, và bây giờ con số ấy đã có ngăn kéo.
-
-**Bưu thiếp từ ga F7** (Lý thuyết kiểu): *"Oliver thân mến, chúng tôi nghe nói có một cái nhãn 'Trống' dán trên ngăn kéo có một trang giấy ở trong. Nhãn của chúng tôi thì nhìn vào trong trước đã, và nếu sai thì không dính. Xin gửi kèm năm cái. Edmund & Sons, chi nhánh Khóa và Nhãn."*
-
-**Trong Math3 Handbook:** D1, mục 2.6, hình `fig:twelvefold-way`, ví dụ `ex:sel-small-table`, và chỗ dễ sai `pit:sel-which-cell`.
-:::

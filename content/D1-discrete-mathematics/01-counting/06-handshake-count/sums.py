@@ -1,71 +1,53 @@
-"""The numbers of D1 1.6: nine people, fourteen handshakes, seven bridges, a football, and the lamps of the play."""
+"""The numbers of D1 1.6: nine guests, thirteen handshakes and a paw, the numbers 3, 3, 1, 1, and fourteen ends of bridges."""
 from itertools import combinations, product
 
-# B Brennisk, K the clerk of the town hall, R and C the row and the column clerk, P the professor, A Alice, O Oliver, W the night watch, D Dallisk, M the mayor
-ROOM = 'BKRCPAOWD'
-SHAKES = ['BK', 'BM', 'BD', 'KR', 'KW', 'RC', 'RP', 'CP', 'CA', 'PA', 'AO', 'OW', 'OD', 'WD']
+# the guests in the order of the picture: 0 Oliver, 1 baker, 2 Alice, 3 Abel, 4 tall clerk, 5 broad clerk, 6 Brennisk, 7 ropemaker, 8 night watch
+GUESTS = 9
+SHAKES = [(i, (i + 1) % GUESTS) for i in range(GUESTS)] + [(1, 5), (2, 6), (3, 7), (4, 8)]
+SMALL = [(0, 1), (1, 2)]        # Alice and Oliver, Oliver and Brennisk
+PARTS = {'north': 3, 'island': 5, 'south': 3, 'east': 3}
+BRIDGES = [('north', 'island'), ('north', 'island'), ('south', 'island'), ('south', 'island'), ('island', 'east'), ('north', 'east'), ('south', 'east')]
 
 
-def ends(people, shakes):
-    return {p: sum(p in s for s in shakes) for p in people}
+def numbers(n, shakes):
+    """For each guest, in how many handshakes he was."""
+    return [sum(i in s for s in shakes) for i in range(n)]
 
 
-HANDS = ends(ROOM + 'M', SHAKES)
-assert len(set(map(frozenset, SHAKES))) == len(SHAKES) == 14
-assert all(HANDS[p] == 3 for p in ROOM) and HANDS['M'] == 1
-assert sum(HANDS.values()) == 9*3 + 1 == 28 == 2*14
-assert 9*3 == 27 and divmod(27, 2) == (13, 1)
-assert sum('M' not in s for s in SHAKES) == 13                      # thirteen ropes with a person at each end
-# Without the mayor it is the clerk who has four, and the ends are still 28.
-assert HANDS['K'] + HANDS['M'] == 4 and 8*3 + 4 == 28
-
-# The bridges of the old town, by their ends.
-BRIDGES = ['MU', 'MU', 'ML', 'ML', 'MG', 'UG', 'LG']
-assert sorted(sum(p in b for b in BRIDGES) for p in 'MULG') == [3, 3, 3, 5] and 5+3+3+3 == 14 == 2*7
-
-# The number of odd people is even in each meeting of five people: all 1,024 of them.
-PAIRS = list(combinations(range(5), 2))
-for pick in product((0, 1), repeat=len(PAIRS)):
-    d = ends(range(5), [p for p, on in zip(PAIRS, pick, strict=True) if on])
-    assert sum(n % 2 for n in d.values()) % 2 == 0
-
-# Ten people can do it: a ring, and each one with the person opposite.
-RING = [(i, (i+1) % 10) for i in range(10)] + [(i, i+5) for i in range(5)]
-assert set(ends(range(10), RING).values()) == {3} and len(RING) == 15
-
-# Four people cannot shake 3, 3, 1 and 1 hands, although the sum is 8.
-FOUR = list(combinations(range(4), 2))
-FOUND = {tuple(sorted(ends(range(4), [p for p, on in zip(FOUR, pick, strict=True) if on]).values())) for pick in product((0, 1), repeat=6)}
-assert (1, 1, 3, 3) not in FOUND and 3+3+1+1 == 8 and (1, 1, 1, 3) in FOUND
-
-# Puzzle 1: six people. Puzzle 2: the football. Puzzle 3: seven friends with three letters each.
-assert 6*5//2 == 15
-SIDES = 12*5 + 20*6
-assert SIDES == 180 and SIDES//2 == 90 and SIDES//3 == 60 and 60-90+32 == 2
-assert 7*3 % 2 == 1
-
-# The card: 8,513 handshakes have 17,026 hands.
-assert 2*8513 == 17026
-
-# The play. Which sets of burning lamps can be put out, if only some pairs can shake hands?
-ALL = list(combinations(range(7), 2))
-CHAIN = [(i, i+1) for i in range(6)]
-ROOMS = list(combinations(range(3), 2)) + list(combinations(range(3, 7), 2))
-JOBS = [((1, 4), ALL), ((0, 5), CHAIN), ((1, 3, 6), ALL), ((0, 3, 4, 6), ROOMS)]
+def odd(ns):
+    return sum(k % 2 for k in ns)
 
 
-def dark(burning, pairs):
-    """The smallest number of handshakes that puts out all lamps, or None."""
-    best = None
-    seen, now = {frozenset(burning)}, {frozenset(burning)}
-    for n in range(8):
-        if frozenset() in now:
-            best = n
-            break
-        now = {s ^ set(p) for s in now for p in pairs} - seen
-        seen |= now
-    return best
+def parties(n):
+    """All parties of n guests in which two guests shake hands at most once."""
+    pairs = list(combinations(range(n), 2))
+    for bits in product((0, 1), repeat=len(pairs)):
+        yield [p for p, b in zip(pairs, bits, strict=True) if b]
 
 
-print('fewest handshakes for the four rooms:', [dark(*j) for j in JOBS])
-assert [dark(*j) for j in JOBS] == [1, 5, None, None]
+if __name__ == '__main__':
+    assert numbers(3, SMALL) == [1, 2, 1] and sum(numbers(3, SMALL)) == 4 == 2 * len(SMALL)
+    ns = numbers(GUESTS, SHAKES)
+    assert ns == [2] + [3] * 8 and len(set(SHAKES)) == 13 and sum(ns) == 26 == 2 * 13 and odd(ns) == 8
+    assert 9 * 3 == 27 == 2 * 13 + 1
+    cat = numbers(10, [*SHAKES, (0, 9)])
+    assert cat == [3] * 9 + [1] and sum(cat) == 28 == 2 * 14 and odd(cat) == 10
+    # each handshake changes two guests, so the number of odd ones changes by 2, 0 or -2; tested along the whole supper
+    for k in range(len(SHAKES)):
+        a, b = numbers(GUESTS, SHAKES[:k]), numbers(GUESTS, SHAKES[:k + 1])
+        i, j = SHAKES[k]
+        assert odd(b) - odd(a) == {0: 2, 1: 0, 2: -2}[a[i] % 2 + a[j] % 2]
+    # a test on all 1024 parties of five guests; the proof is in the text
+    assert sum(1 for _ in parties(5)) == 1024 and all(odd(numbers(5, p)) % 2 == 0 and sum(numbers(5, p)) == 2 * len(p) for p in parties(5))
+    # 3, 3, 1, 1: no party with at most one handshake for two guests, but one if two guests shake twice
+    assert not any(sorted(numbers(4, p)) == [1, 1, 3, 3] for p in parties(4))
+    twice = [(0, 1), (0, 1), (0, 2), (1, 3)]
+    assert [sum(i in s for s in twice) for i in range(4)] == [3, 3, 1, 1] and len(twice) == 4
+    # bridges
+    assert {p: sum(p in b for b in BRIDGES) for p in PARTS} == PARTS and sum(PARTS.values()) == 14 == 2 * len(BRIDGES)
+    # questions: ball, roads, six guests
+    assert 12 * 5 + 20 * 6 == 180 and 180 / 2 == 90 and 180 / 3 == 60
+    assert 15 * 5 == 75 and 14 * 5 / 2 == 35
+    assert {numbers(6, p)[5] for p in parties(6) if numbers(6, p)[:5] == [1, 2, 3, 4, 5]} == {3}
+    town = [(i, (i + d) % 14) for i in range(14) for d in (1, 2)] + [(i, i + 7) for i in range(7)]
+    assert numbers(14, town) == [5] * 14 and len(town) == 35

@@ -1,115 +1,159 @@
-"""The pictures of D1 5.2: the fifteen lists, the two clerks, and the pairs."""
-from itertools import combinations
+"""The pictures of 5.2: the string with sixteen lists, the swinging sum, letter 71 and the dance of its lists."""
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import BY_NUMBER, FAULTS, RUNNING, S, groups
 
-from kit import GOLD, GREEN, INK, PAPER, RED, SKIN, arrow, line, person, save, text
+SORTER = ('edmund', dict(coat='#3c4f63', hair='#8f8a82'))
+SIGN = {True: ('+', BLUE), False: ('−', ORANGE)}
 
-WALL, FLOOR, CORN = '#efe4cc', '#c9a473', '#e3b21c'
-COAT = dict(R='#6b5b4a', C='#4a6a78', K='#2b2a2e')
-HUE = ('#5b9bc8', RED, '#7a5a3c', GOLD)
-SIGN = ('M0 -8 C4 -2 6 1 6 3 A6 6 0 0 1 -6 3 C-6 1 -4 -2 0 -8 Z', 'M-7 -7 H7 V7 H4 L1.5 1 L-1 7 L-3.5 2 L-5 7 H-7 Z', 'M0 7 V-7 M0 2 L-6 -4 M0 2 L6 -4', 'M-6 -6 L8 0 L-6 6 Z')
-PART = {(1, 0, 0): 30, (0, 1, 0): 20, (0, 0, 1): 10, (1, 1, 0): 40, (1, 0, 1): 12, (0, 1, 1): 8, (1, 1, 1): 20, (0, 0, 0): 20}
-PECK = {(1, 0, 0): 3, (0, 1, 0): 3, (0, 0, 1): 2, (1, 1, 0): 10, (1, 0, 1): 4, (0, 1, 1): 2, (1, 1, 1): 8, (0, 0, 0): 4}
-SIZE = {J: sum(PECK[p] if 3 in J else n for p, n in PART.items() if all(p[i] for i in J if i < 3)) for r in range(1, 5) for J in combinations(range(4), r)}
-
-
-def pigeon(x, y, s=1.0, c='#8e99a8', look=1, legs=True):
-    """A pigeon; (x, y) is the point between its feet."""
-    g = (f'<path d="M-3 -9 L-5 0 H-1 M5 -9 L5 0 H9" fill="none" stroke="{RED}" stroke-width="2" stroke-linecap="round"/>' if legs else '')
-    g += f'<path d="M-14 -18 L-36 -11 L-34 -5 L-12 -8 Z" fill="{c}" stroke="{INK}" stroke-width="1"/><path d="M-20 -14 C-14 -30 6 -32 13 -44 C20 -48 26 -42 24 -34 C22 -18 12 -6 -4 -7 C-12 -7 -18 -9 -20 -14 Z" fill="{c}" stroke="{INK}" stroke-width="1.1"/>'
-    g += f'<path d="M-24 -12 C-14 -25 0 -25 6 -20 C2 -11 -10 -9 -24 -12 Z" fill="#fff" opacity=".38"/><path d="M12 -36 C16 -30 21 -30 24 -33 C22 -24 18 -20 14 -18 C10 -24 10 -30 12 -36 Z" fill="#4d7c5a" opacity=".55"/><path d="M24 -41 L32 -38 L24 -36 Z" fill="{GOLD}" stroke="{INK}" stroke-width=".8"/><circle cx="19" cy="-41" r="1.9" fill="{INK}"/>'
-    return f'<g transform="translate({x:.1f} {y:.1f}) scale({s*look} {s})">{g}</g>'
-
-
-def clerk(kind, x, y, s=1.0, look=1, arm=(32, -66)):
-    """A clerk of the town hall, standing: 'R' is broad, 'C' is tall, and 'K' signs for the mayor."""
-    h, w = dict(R=(120, 21), C=(144, 12), K=(128, 13))[kind]
-    c, top, (ax, ay) = COAT[kind], -h+17, arm
-    g = f'<path d="M-7 -20 V-3 H0 M7 -20 V-3 H14" fill="none" stroke="#3b3a36" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M-{w*.75:.0f} {top+22} H{w*.75:.0f} L{w} -18 H-{w} Z" fill="{c}" stroke="{c}" stroke-width="8" stroke-linejoin="round"/>'
-    if kind == 'K': g += f'<path d="M2 {top+17} L10 {top+17} L6 {top+34} Z" fill="#fff"/><path d="M-13 {top+26} L12 -34" stroke="{GOLD}" stroke-width="4"/>'
-    g += f'<path d="M6 {top+27} L{ax} {ay}" stroke="{PAPER}" stroke-width="12" stroke-linecap="round"/><path d="M6 {top+27} L{ax} {ay}" stroke="{c}" stroke-width="9" stroke-linecap="round"/><circle cx="{ax}" cy="{ay}" r="5" fill="{SKIN}"/><circle cx="0" cy="{top}" r="15" fill="{SKIN}"/>'
-    g += {'R': f'<path d="M-15 {top+4} C-20 {top-14} -8 {top-18} -3 {top-16} C-8 {top-6} -8 {top} -15 {top+4} Z" fill="#8d8a86"/><path d="M6 {top+7} q8 -4 14 2 q-8 3 -14 -2" fill="#8d8a86"/>',
-          'C': f'<path d="M-15 {top+5} C-20 {top-18} 10 {top-24} 15 {top-5} C4 {top-8} -6 {top-8} -15 {top+5} Z" fill="#8d4a2a"/><circle cx="-11" cy="{top-13}" r="8" fill="#8d4a2a"/>',
-          'K': f'<path d="M-15 {top+5} C-19 {top-4} -16 {top-10} -9 {top-10} C-8 {top-4} -9 {top+2} -15 {top+5} Z" fill="#b9a27a"/><path d="M-9 {top-12} q8 -5 16 -1" fill="none" stroke="#b9a27a" stroke-width="2"/>'}[kind]
-    g += f'<circle cx="5" cy="{top-1}" r="1.7" fill="{INK}"/><circle cx="11" cy="{top-1}" r="1.7" fill="{INK}"/>'
-    if kind != 'R': g += f'<path d="M4 {top+6} q4 {3 if kind == "C" else 1} 7 0" fill="none" stroke="{INK}" stroke-width="1.4" stroke-linecap="round"/>'
-    return f'<g transform="translate({x} {y}) scale({s*look} {s})">{g}</g>'
+TEXT = {
+    'en': dict(
+        titles=['Sixteen lists on the string', 'The sum swings', 'The lists of letter 71', 'The dance of the eight lists', 'None, one, or at least one', 'Numbers with a 1, a 2 and a 3', 'The road to the reason'],
+        faults=('wet', 'torn', 'paw print', 'no stamp'), blank='no heading', start='all', steps=('− 1 fault: 276', '+ 2 faults: 184', '− 3 faults: 60', '+ 4 faults: 8'),
+        on='letter 71 is on it', off='letter 71 is not on it', add='add A', none='none: 31', some='at least one: 144', one='exactly one: 56', count='faults',
+        bars=('all numbers', 'one digit missing', 'two digits missing', 'three digits missing'), left='left over', num='letters',
+        road=[('Four lists', '175 − 276 = −101'), ('Pairs, triples, all', '184, 60, 8'), ('The sum is 31', 'but why?'), ('Ask one letter', '1 − 3 + 3 − 1 = 0'), ('Lists in pairs', 'one plus, one minus'), ('Sound letters', 'each counts once')]),
+    'vi': dict(
+        titles=['Mười sáu danh sách trên dây', 'Kết quả đung đưa', 'Các danh sách của lá thư số 71', 'Điệu nhảy của tám danh sách', 'Không, đúng một, hay ít nhất một', 'Các số có đủ 1, 2 và 3', 'Con đường đến lý do'],
+        faults=('ướt', 'rách', 'dấu chân', 'mất tem'), blank='không tiêu đề', start='tất cả', steps=('− 1 lỗi: 276', '+ 2 lỗi: 184', '− 3 lỗi: 60', '+ 4 lỗi: 8'),
+        on='có tên lá thư số 71', off='không có tên lá thư số 71', add='thêm lỗi A', none='không lỗi: 31', some='ít nhất một: 144', one='đúng một: 56', count='số lỗi',
+        bars=('mọi con số', 'thiếu một chữ số', 'thiếu hai chữ số', 'thiếu ba chữ số'), left='còn lại', num='số thư',
+        road=[('Bốn danh sách', '175 − 276 = −101'), ('Cặp, bộ ba, cả bốn', '184, 60, 8'), ('Kết quả là 31', 'nhưng vì sao?'), ('Hỏi một lá thư', '1 − 3 + 3 − 1 = 0'), ('Danh sách xếp đôi', 'một cộng, một trừ'), ('Thư lành lặn', 'mỗi lá đếm một lần')]),
+}
 
 
-def toes(x, y, s=1.0, turn=0):
-    """One footprint of a pigeon."""
-    return f'<path transform="translate({x} {y}) rotate({turn}) scale({s})" d="M0 5 L0 -6 M0 0 L-5 -5 M0 0 L5 -5" fill="none" stroke="#7a5a3c" stroke-width="1.8" stroke-linecap="round"/>'
+def mark(s, fault, x, y):
+    """A small sign for each fault: a drop, a jagged edge, a paw print, an empty place for a stamp."""
+    if fault == 'A':
+        s.path(f'M{x} {y - 8}q8 10 0 15q-8 -5 0 -15z', BLUE)
+    elif fault == 'B':
+        s.curve([(x - 8, y + 4), (x - 4, y - 5), (x, y + 4), (x + 4, y - 5), (x + 8, y + 4)], ORANGE, 2.5)
+    elif fault == 'C':
+        s.add(kit.paw(x, y, 1.05))
+    else:
+        s.add(f'<rect x="{x - 6}" y="{y - 7}" width="12" height="14" fill="none" stroke="{INK}" stroke-width="1.6" stroke-dasharray="3 2"/>')
 
 
-def envelope(x, y, s=1.0, wet=0, torn=0, feet=0, peck=0, corn=0, turn=0):
-    """A closed envelope with its damages; (x, y) is its middle, and it is 60 wide and 38 high."""
-    edge = 'M-30 -19 H30 V19 H12 L7 9 L1 19 L-4 12 L-9 19 H-30 Z' if torn else 'M-30 -19 H30 V19 H-30 Z'
-    g = f'<path d="{edge}" fill="#fffaf0" stroke="{INK}" stroke-width="1.4" stroke-linejoin="round"/><path d="M-30 -19 L0 3 L30 -19" fill="none" stroke="{INK}" stroke-width="1.1"/><circle cx="0" cy="2" r="4" fill="{RED}"/>'
-    if wet: g += '<path d="M-29 18 V-8 C-22 -14 -12 -6 -14 2 C-6 6 -8 14 -10 18 Z" fill="#7fb2d6" opacity=".72"/><path d="M-20 25 c-4 6 4 6 0 0 M-26 29 c-4 6 4 6 0 0" fill="#7fb2d6" stroke="#7fb2d6"/>'
-    if feet: g += toes(12, -9, .9, 60)+toes(19, 2, .9, 60)+toes(24, 11, .9, 75)
-    g += f'<rect x="15" y="-16" width="12" height="13" fill="#cfe0c4" stroke="{INK}" stroke-width=".8"/>' if not feet else ''
-    if peck: g += f'<path d="M30 -19 H21 L24 -15 L20 -12 L26 -10 L25 -5 L30 -6 Z" fill="{PAPER}" stroke="{INK}" stroke-width="1"/>'
-    g += ''.join(f'<ellipse cx="{-24+i*8}" cy="-25" rx="3.4" ry="4.4" fill="{CORN}" stroke="{INK}" stroke-width=".8"/>' for i in range(corn))
-    return f'<g transform="translate({x:.1f} {y:.1f}) rotate({turn}) scale({s})">{g}</g>'
+def room(t, num):
+    s = Sheet(700, 372)
+    s.rect(0, 322, 700, 50, '#e9dfcb')
+    top = lambda x: 22 + 26 * (1 - ((x - 350) / 342) ** 2)
+    s.curve([(8 + 6.84 * i, top(8 + 6.84 * i)) for i in range(101)], INK, 1.8)
+    for i, g in enumerate(groups(FAULTS)):
+        x = 31 + i * 42.5
+        s.rect(x - 18, top(x) + 4, 36, 112, SAND if g else '#fff', INK, 1.3)
+        s.rect(x - 3, top(x) - 6, 6, 15, '#c9a66b', INK, 1)
+        for k, fault in enumerate(g):
+            mark(s, fault, x, top(x) + 25 + 24 * k)
+        s.text(x, top(x) + 133, *SIGN[len(g) % 2 == 0], bold=True, size=20)
+    for x, fault, words in zip((70, 220, 370, 540), FAULTS, t['faults'], strict=True):
+        mark(s, fault, x, 204)
+        s.text(x + 16, 209, words, at='start', size=15)
+    s.add(kit.person(SORTER, 170, 342, .95, 1, -20), kit.person('oliver', 330, 344, .95, 1, 40), kit.person('alice', 470, 344, .95, -1, 45))
+    s.path('M198 291 q14 -13 28 0 l9 3 h-37 z', '#3c4f63', INK, 1)
+    s.add(kit.cat(590, 344, .85, look=-1))
+    return s
 
 
-def mark(x, y, i, s=1.0):
-    """The sign of one damage: 0 a drop, 1 a torn edge, 2 a foot, 3 a beak."""
-    look = f'fill="none" stroke="{HUE[i]}" stroke-width="2.6" stroke-linecap="round"' if i == 2 else f'fill="{HUE[i]}"'
-    return f'<path transform="translate({x:.1f} {y:.1f}) scale({s})" d="{SIGN[i]}" {look}/>'
+def swing(t, num):
+    s = Sheet(700, 316)
+    at = lambda v: 200 + (v + 101) * 1.62
+    s.line(at(0), 22, at(0), 292, GREY, 1.5, '5 5')
+    s.text(at(0), 310, '0', GREY, size=15)
+    for i, value in enumerate(RUNNING):
+        y = 40 + i * 56
+        if i:
+            before, colour = at(RUNNING[i - 1]), BLUE if i % 2 == 0 else ORANGE
+            s.line(before, y - 48, before, y, PALE, 1.5)
+            s.arrow(before, y, at(value) + (9 if value < RUNNING[i - 1] else -9), y, colour, 4, head=13)
+        s.text(16, y + 5, t['start'] if not i else t['steps'][i - 1], at='start', size=15)
+        s.dot(at(value), y, INK if i < 4 else BLUE, 7)
+        s.text(at(value) + (14 if i % 2 == 0 else -14), y + 6, num(value), at='start' if i % 2 == 0 else 'end', bold=True, size=16 if i < 4 else 20)
+    return s
 
 
-def marks(x, y, J, s=1.0):
-    """The signs of a list, side by side; (x, y) is their middle."""
-    return ''.join(mark(x+(k-(len(J)-1)/2)*21*s, y, i, s) for k, i in enumerate(J))
+def heading(t, g):
+    return g or t['blank']
 
 
-def sheet(x, y, J, w=112, h=74, n=None):
-    """One list on the wall; (x, y) is the middle of its upper edge."""
-    c = GREEN if len(J) % 2 else RED
-    return f'<rect x="{x-w/2}" y="{y}" width="{w}" height="{h}" fill="{PAPER}" stroke="{INK}" stroke-width="1.4"/><circle cx="{x}" cy="{y+1}" r="3.5" fill="{c}"/>' + marks(x, y+24, J, 1.15) + (text(x, y+h-12, n, 25, c) if n is not None else '')
+def lists(t, num):
+    s = Sheet(700, 372)
+    for j in range(5):
+        row, y, (sign, colour) = [g for g in groups(FAULTS) if len(g) == j], 14 + j * 64, SIGN[j % 2 == 0]
+        s.text(34, y + 32, sign, colour, bold=True, size=26)
+        for i, g in enumerate(row):
+            w = 130 if not g else 84
+            x, on = 375 + (i - (len(row) - 1) / 2) * 98 - w / 2, set(g) <= set('ACD')
+            s.rect(x, y, w, 46, colour if on else '#fff', None if on else GREY, 1.3, r=5)
+            s.text(x + w / 2, y + 29, heading(t, g), '#fff' if on else GREY, bold=on)
+    for x, on, words in ((90, True, t['on']), (380, False, t['off'])):
+        for k in range(2 if on else 1):
+            s.rect(x - 24 * k, 340, 20, 20, SIGN[k == 1][1] if on else '#fff', None if on else GREY, 1.3, r=3)
+        s.text(x + 28, 355, words, at='start', size=15)
+    return s
 
 
-if __name__ == '__main__':
-    # ---- 1: the wall
-    b = [f'<rect width="800" height="500" fill="{WALL}"/>']
-    for r in range(1, 5):
-        row = [J for J in SIZE if len(J) == r]; y = 24+(r-1)*92; w = 118 if r == 3 else 104; gap = 124 if r == 3 else 110
-        b += [line(20, y-6, 688, y-6, '#a07a4a', 2)] + [sheet(355+(k-(len(row)-1)/2)*gap, y, J, w, 76, SIZE[J]) for k, J in enumerate(row)]
-        total = sum(SIZE[J] for J in row)
-        b += [text(782, y+48, f'{"+" if r % 2 else "−"}{total}', 30, GREEN if r % 2 else RED, 'end')]
-    b += [line(700, 392, 784, 392, INK, 2), text(782, 428, 144, 34, INK, 'end'), f'<rect y="480" width="800" height="20" fill="{FLOOR}"/>']
-    b += [person('oliver', 60, 484, .92, 1, 60), clerk('C', 560, 486, .9, 1, (30, -96)), person('alice', 160, 484, .9, 1, 35), envelope(250, 462, .7, 1, 1, 1, 1)]
-    save('2-wall.svg', 800, 500, b, 'Fifteen sheets hang on the wall in four rows: four, six, four and one. The rows add up to 276, 184, 60 and 8, with the signs plus, minus, plus, minus, and the sum is 144. Oliver, Alice and the column clerk stand below')
+def dance(t, num):
+    s = Sheet(700, 236)
+    for i, g in enumerate(('', 'C', 'D', 'CD')):
+        x, more = 92 + i * 172, 'A' + g
+        for y, name in ((14, g), (156, more)):
+            sign, colour = SIGN[len(name) % 2 == 0]
+            s.rect(x - 64, y, 128, 48, colour, r=6)
+            s.text(x - 52, y + 31, sign, '#fff', bold=True, size=22)
+            s.text(x + 12, y + 30, heading(t, name), '#fff', bold=True, size=16 if name else 14)
+        s.arrow(x, 66, x, 152, INK, 2.5)
+        s.text(x + 10, 114, t['add'], at='start', size=14)
+        s.text(x, 228, '1 − 1 = 0' if len(g) % 2 == 0 else '−1 + 1 = 0', size=15)
+    return s
 
-    # ---- 2: the two clerks and one letter
-    b = [f'<rect width="800" height="330" fill="{WALL}"/><rect y="270" width="800" height="60" fill="{FLOOR}"/>']
-    b += [clerk('R', 90, 304, 1.6, 1, (44, -58)), clerk('C', 710, 304, 1.6, -1, (44, -62))]
-    b += [f'<path d="M150 214 q-14 40 -2 62 h40 q12 -22 -2 -62 Z" fill="#c9b28a" stroke="{INK}" stroke-width="1.4"/><ellipse cx="168" cy="214" rx="18" ry="6" fill="{CORN}" stroke="{INK}"/>']
-    b += [envelope(400, 196, 3, 1, 1, 1, 1, 1)]
-    b += [text(238, 66, '+8', 44, GREEN), text(562, 66, '−7', 44, RED), text(400, 66, '= 1', 44)]
-    b += [arrow(238, 82, 296, 142, GREEN, 5, 16), arrow(504, 142, 562, 82, RED, 5, 16)]
-    b += [pigeon(262, 312, .8, '#8e99a8', 1), pigeon(480, 312, .8, '#b8a99a', -1), pigeon(408, 318, .7, '#a9b1ba', 1)]
-    save('2-clerks.svg', 800, 330, b, 'A letter that is wet, torn, walked on and pecked. The broad row clerk gives it eight grains of corn, the tall column clerk takes seven, and one is left. Pigeons wait below')
 
-    # ---- 3: seven pairs and one alone
-    b = [f'<rect width="800" height="400" fill="{WALL}"/>']
-    plain = [J for J in SIZE if 0 not in J]
-    for k, J in enumerate(plain):
-        x, y = 104+(k % 4)*198, 22+k//4*188
-        K = (0, *J)
-        for M, dx in ((J, -40), (K, 40)):
-            c = GREEN if len(M) % 2 else RED
-            b += [f'<rect x="{x+dx-37}" y="{y+(8 if dx > 0 else 0)}" width="74" height="112" fill="{PAPER}" stroke="{INK}" stroke-width="1.4"/>']
-            b += [mark(x+dx+(-14 if n % 2 == 0 and n+1 < len(M) else 14 if n % 2 else 0), y+(8 if dx > 0 else 0)+22+n//2*28, i, 1.35) for n, i in enumerate(M)]
-            b += [text(x+dx, y+(8 if dx > 0 else 0)+102, '+1' if len(M) % 2 else '−1', 22, c)]
-        b += [text(x, y+148, '0', 24)]
-    x, y = 104+3*198, 210
-    b += [f'<rect x="{x-46}" y="{y}" width="92" height="120" fill="#ffe58a" stroke="{INK}" stroke-width="2.4"/>', mark(x, y+32, 0, 1.9), text(x, y+88, '+1', 36, GREEN), text(x, y+152, '1', 28)]
-    save('2-pairs.svg', 800, 400, b, 'Seven pairs of sheets. In each pair the second sheet has the drop for wet and the first has not, one says plus 1 and the other minus 1. The sheet with nothing but the drop stands alone with plus 1')
+def questions(t, num):
+    s, x, u = Sheet(700, 210), 14, 672 / 175
+    s.text(14, 90, t['count'] + ':', at='start', size=15)
+    edges = [x]
+    for k, n in enumerate(BY_NUMBER):
+        w = n * u
+        s.rect(x, 100, w - 2, 46, BLUE if k == 0 else ORANGE, opacity=(.75, .25, .45, .65, .9)[k])
+        if k:
+            s.text(x + w / 2, 90, k, size=15, bold=True)
+        s.text(x + w / 2, 129, n, bold=True)
+        x += w
+        edges.append(x)
+    s.text(edges[0] + 100, 90, '0', bold=True, size=15)
+    s.size(edges[0], 156, edges[1] - 4, 156)
+    s.text(14, 186, t['none'], at='start', bold=True, size=15)
+    s.size(edges[1], 156, edges[5] - 2, 156, t['some'])
+    s.size(edges[1], 62, edges[2] - 2, 62)
+    s.text((edges[1] + edges[2]) / 2, 44, t['one'], bold=True, size=15)
+    return s
 
-    # ---- the play, before it starts
-    b = []
-    for k, J in enumerate(J for J in SIZE if 3 not in J):
-        x, y = 74+(k % 3)*135, 10+k//3*84
-        b += [sheet(x, y, J, 122, 74, '+1' if len(J) % 2 else '−1')]
-    save('play-still.svg', 418, 262, b, 'Seven sheets for a letter that is wet, torn and walked on: three sheets with one damage give a slip, three with two take one, and the sheet with all three gives one')
+
+def digits(t, num):
+    s = Sheet(700, 286)
+    for i, (v, words) in enumerate(zip((1000, 2187, 1536, 343), t['bars'], strict=True)):
+        y, (sign, colour) = 14 + i * 46, SIGN[i % 2 == 0]
+        s.text(190, y + 21, words, at='end', size=15)
+        s.text(208, y + 23, sign, colour, bold=True, size=20)
+        s.bar(222, y, v * .185, 30, colour, .75)
+        s.text(222 + v * .185 + 8, y + 21, v, at='start', bold=True)
+    s.line(20, 204, 680, 204, INK, 1.5)
+    s.text(190, 244, f"{t['left']}: 6", at='end', bold=True)
+    for i, n in enumerate((123, 132, 213, 231, 312, 321)):
+        s.cell(222 + i * 76, 220, 66, 38, n, SAND, 1, bold=True)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip((room, swing, lists, dance, questions, digits, road), t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+assert S == [175, 276, 184, 60, 8]
+both(draw, TEXT)

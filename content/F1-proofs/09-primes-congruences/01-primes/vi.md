@@ -1,251 +1,173 @@
 ---
 title: Những bưu kiện không chịu chia
+form: 2
+quote: "Tôi đã bày hai mươi ba kiện ấy đủ mọi kiểu. Chúng vẫn nằm một hàng, trông lại còn có vẻ đắc ý."
+by: "Oliver, trong sổ giao nhận"
 ---
 
-::: riddle
-| Xếp hàng, tôi chỉ một hàng,
-| chẳng ai chui lọt, dẫu càng bé con,
-| trừ một, với chính tôi còn.
-| Vậy mà mọi số lớn khôn nhờ nhà tôi.
+Người thợ xây muốn cưa thanh gỗ ở đâu cũng được. Bưu kiện thì không ai dám cưa. Người ta đã buộc dây, đã đề hai chữ "dễ vỡ". Vì thế, ở bưu điện của Vương quốc Vì sao, một đống bưu kiện có chia đều được hay không chỉ còn tùy vào số kiện.
 
-*Chương 9. Ổ khóa ai cũng đóng được*
+Tuần ấy bưu điện thiếu người, vì nửa vương quốc đã đi hái táo. Giáo sư Abel xin đến giúp, dắt theo Oliver và cô bé Alice. Chú mèo Euclid không ai rủ mà lại đến trước tiên. Bà trưởng bưu điện, người nhỏ nhắn, cổ tay áo lấm mực, chỉ cho họ chiếc bàn dài và đọc lệ của nhà này: bưu kiện phải xếp thành các hàng bằng nhau, ít nhất hai hàng, mỗi hàng ít nhất hai kiện. Xếp một hàng dài thì chắn mất cửa ra vào.
+
+Sáng thứ Hai có 24 kiện, và Oliver tha hồ chọn.
+
+| Số hàng | Số kiện trong một hàng | Tất cả |
+|---:|---:|---:|
+| 2 | 12 | 24 |
+| 3 | 8 | 24 |
+| 4 | 6 | 24 |
+
+Ai đi vòng sang đầu bàn bên kia sẽ thấy 12 hàng 2 kiện chứ không phải 2 hàng 12 kiện. Mỗi dòng trong bảng vì thế ứng với hai cách xếp.
+
+![Hình 1. Hai mươi bốn bưu kiện, ba cách xếp.](figs/01-vi.svg)
+
+Rồi một bác nông dân vào quầy, nói rõ lý do (ở vương quốc này người ta trả bằng lý do) và ôm một kiện về nhà. Còn lại 23.
+
+Oliver xếp hai hàng, thừa một kiện. Ba hàng thì thừa 2, bốn hàng thừa 3, năm hàng cũng lại thừa 3. Sau cùng cậu đặt sáu kiện một hàng, được ba hàng đầy, còn hàng thứ tư hở một chỗ ở cuối. Euclid ngắm cái chỗ hở, bước lên bàn, xoay một vòng rồi nằm xuống đó.
+
+![Hình 2. Bốn hàng, mỗi hàng sáu. Chỗ cuối cùng có mèo nằm.](figs/02-vi.svg)
+
+Suốt ngày hôm ấy chưa lần xếp nào ngay ngắn đến thế. Bà trưởng bưu điện đang đeo cặp kính đọc chữ, nhìn hàng hóa thì chịu. Bà nhấc kiện thứ hai mươi tư lên cân, chê nặng, rồi dán một cái nhãn vào lưng kiện ấy.
+
+::: {.verse}
+**Bưu kiện thứ hai mươi tư**
+
+| Xếp thành bốn dãy thẳng hàng,
+|     Cuối bàn còn hở một khoang vừa mèo.
+| Chẳng ai mời, vẫn cứ leo,
+|     Cuộn tròn như kiện đã đeo dây rồi.
+|
+| Đem cân, dán nhãn hẳn hoi,
+|     Hai mươi bốn kiện, ai coi cũng mừng.
+| Bỗng dây rơi xuống sau lưng,
+|     Mèo ta bật dậy, chẳng ngừng chạy theo.
+|
+| Cả tờ nhãn cũng biến vèo,
+|     Hai mươi ba kiện, thiếu mèo chẳng xong.
 :::
 
-::: sofar
-**Chuyện đã qua.** Tám cánh cổng của Vương quốc Vì Sao đã ở phía sau. Ở cổng thứ tám, họ xây tường cùng bác thợ xây Jorvane, và trên đoạn tường cũ họ tìm thấy số 3233 khắc bằng những vạch. Dưới các vạch có mẩu giấy của bưu điện: ai tìm thấy thì xin mời đến. Chủ nhật tàu lăn bánh, và sáng thứ Hai đường ray chạy thẳng vào một ngôi nhà.
+## Thử nhiều chưa phải là biết
+
+Oliver đã hỏng năm lần. Năm lần hỏng có chứng tỏ là không thể xếp được không? Biết đâu xếp mười một hàng thì được, chỉ là chưa ai nghĩ ra.
+
+Ta có thể thử hết các số hàng, từ 2 đến 22. Đó là một chứng minh thật sự, vì không trường hợp nào bị bỏ sót. Nhưng Alice đứng xem từ đầu, và cô bảo chỉ cần thử đến bốn hàng là đủ. Cô có lý do. Giả sử 23 kiện xếp được đúng lệ. Hãy đi vòng quanh bàn cho đến khi số hàng là số nhỏ hơn trong hai số, hoặc hai số bằng nhau. Nếu khi ấy có 5 hàng, mỗi hàng phải có ít nhất 5 kiện, vị chi 25 kiện. Ta không có nhiều đến thế. Vậy số nhỏ hơn chỉ có thể là 2, 3 hoặc 4.
+
+![Hình 3. Năm hàng, mỗi hàng ít nhất năm kiện, là 25 kiện. Với 23 kiện, số hàng phải dưới năm.](figs/03-vi.svg)
+
+Số 4 cũng khỏi cần thử. Bốn hàng là hai cặp hàng, nên xếp hai hàng đã thừa thì xếp bốn hàng không thể vừa khít. Chỉ còn hai phép thử: $23=2\cdot11+1$ và $23=3\cdot7+2$. Cả hai đều thừa. Thế là xong, số hàng nào cũng vậy, không còn gì phải ngờ.
+
+Lấy một đống có từ hai kiện trở lên mà chỉ xếp được thành một hàng duy nhất. Số kiện của đống ấy chỉ có hai ước, là 1 và chính nó. (6 là ước của 24 vì 24 chia hết cho 6, như ở Chương 8.) Số như vậy gọi là **số nguyên tố**. Số nào xếp được đúng lệ, từ hai hàng trở lên và mỗi hàng từ hai kiện trở lên, gọi là **hợp số**.
+
+Những số nào là số nguyên tố? Oliver đoán là các số lẻ, vì số chẵn thì xếp được thành hai hàng. Nhưng 9 kiện xếp được ba hàng ba, 15 kiện xếp được ba hàng năm. Còn 2 là số chẵn mà vẫn là số nguyên tố: hai kiện thì không đủ cho hai hàng, mỗi hàng ít nhất hai kiện. Ngoài 2 ra, không số chẵn nào là số nguyên tố.
+
+![Hình 4. Các đống từ 1 đến 12 kiện, mỗi đống được xếp gần vuông nhất có thể. Các đống màu cam là số nguyên tố.](figs/04-vi.svg)
+
+Thế còn 1? Một kiện thì cũng chẳng xếp được đúng lệ. Nhưng hai ước "1 và chính nó" ở đây chỉ là một ước. Người ta không gọi 1 là số nguyên tố, cũng không gọi là hợp số. Người ta đã chọn như thế, và đến truyện 9.3, một lá thư dán sáu mươi con tem sẽ cho biết vì sao.
+
+Với số lớn hơn, phép thử vẫn thế. Lấy số 91. Vì $10\cdot10=100$ đã quá 91, cạnh nhỏ không quá 9. Và chỉ cần thử các số nguyên tố 2, 3, 5, 7: nếu có cách xếp thành 4, 6, 8 hay 9 hàng thì ta gộp các hàng thành những nhóm bằng nhau, và được ngay cách xếp 2 hoặc 3 hàng dày. Thử đến 7 thì vừa khít: $91=7\cdot13$. Còn với 97 thì cả bốn phép thử đều thừa, nên 97 là số nguyên tố.
+
+Muốn có mọi số nguyên tố đến 100 thì còn có cách khỏi phải chia. Trên tường bưu điện có một trăm ngăn thư. Alice chừa ngăn 1 ra. Cô bỏ một hạt đậu vào các ngăn 4, 6, 8, ..., cứ hai ngăn một hạt kể từ sau ngăn 2, rồi cứ ba ngăn một hạt kể từ sau ngăn 3, và làm như thế với 5 và 7. Từ 2 trở đi, ngăn nào vẫn chưa có đậu thì mang số nguyên tố. Vì sao? Hãy lấy một hợp số không quá 100. Cạnh nhỏ của nó không quá 10, vì $11\cdot11$ đã là 121. Giống như với 91, khi ấy cũng xếp được thành 2, 3, 5 hoặc 7 hàng dày. Vậy ngăn mang số ấy đã có đậu. Đến 100 có 25 số nguyên tố.
+
+![Hình 5. Bức tường một trăm ngăn thư. Các ngăn sẫm không có đậu: đó là 25 số nguyên tố đến 100.](figs/05-vi.svg)
+
+Cách lọc này tên là **sàng Eratosthenes**.
+
+## Tờ phiếu có vết mực xanh
+
+Buổi chiều trời mưa, mái nhà dột, nước nhỏ xuống tập phiếu giao hàng. Có tờ ghi: "4 phố, phố nào cũng có số nhà như nhau, là", rồi đến một vết mực xanh nhòe nhoẹt. Mỗi nhà nhận một kiện. Cuối tờ phiếu còn đọc được: "Bao nào cũng đầy." Làng ấy dùng bao đỏ, mỗi bao đựng 6 kiện. Mấy cái bao nằm tận đáy xe, bên trên chất đầy táo. Muốn đếm thì phải dỡ cả xe xuống giữa trời mưa. Oliver bảo ngồi nghĩ thì khô ráo hơn.
+
+Oliver suy luận. Số kiện bằng 4 nhân với con số dưới vết mực, và số ấy chia hết cho 6. Mà 4 không chia hết cho 6. Vậy con số bị nhòe phải chia hết cho 6, tức là mỗi phố có 6 nhà, hoặc 12, hoặc 18. Cậu bảo người đánh xe là 12.
+
+Một giờ sau người đánh xe quay về. Đến làng, bác thấy dưới đống táo có 36 kiện. Bác phát cho mỗi phố 12 kiện, và đến phố thứ tư thì hết sạch. Một bà không có phần đã ném chiếc dép vào bác. Bà thong thả nhắm rồi mới ném. Thật ra mỗi phố có 9 nhà.
+
+| | Số bốn | nhân chín | được 36 |
+|---|---|---|---|
+| Có chia hết cho 6 không? | không | không | có, 6 bao |
+| Có chia hết cho 2 không? | có | không | có |
+| Có chia hết cho 3 không? | không | có | có |
+
+Chỗ sai trong suy luận của Oliver nằm ở chữ "vậy". Số 6 đã tách ra. Thừa số 2 nằm trong số bốn, thừa số 3 nằm trong số chín, và chẳng ai để ý, vì bao nào cũng đầy.
+
+![Hình 6. Tích của bốn và chín chia hết cho sáu, nhưng bốn không chia hết, chín cũng không. Hai thừa số của số sáu nằm ở hai nơi.](figs/06-vi.svg)
+
+Tờ phiếu tiếp theo cũng nhòe đúng chỗ ấy. Cũng 4 phố, cũng mỗi nhà một kiện, bao nào cũng đầy, và cũng nằm dưới đống táo. Nhưng lần này là bao xám, mỗi bao đựng 7 kiện.
+
+Số 7 là số nguyên tố, không tách ra như thế được. Có phải vì vậy mà con số bị nhòe chia hết cho 7? Alice đi tìm lý do, và cô tìm ra nhờ hai chiếc xe.
+
+Chất bưu kiện của cả làng lên một xe. Bao nào cũng đầy. Chất thêm một xe nữa y như thế, hai xe cộng lại là 8 phố, và các bao vẫn đầy. Bây giờ bớt đi 7 phố trong 8 phố ấy. Bưu kiện của 7 phố bằng nhau cũng xếp vừa đầy các bao: 7 căn nhà số 1 ở 7 phố vào một bao, 7 căn nhà số 2 vào một bao, cho đến căn nhà cuối phố. Từ những bao đầy mà bớt đi những bao đầy thì còn lại toàn bao đầy. Mà phần còn lại chính là một phố.
+
+![Hình 7. Hai làng là 8 phố. Bớt 7 phố thì còn một phố, vẫn đầy các bao 7 kiện.](figs/07-vi.svg)
+
+Vậy mỗi phố có 7 nhà, hoặc 14, hoặc 21. Làng ấy không phố nào quá một tá nhà, nên người đánh xe lên đường với 7 kiện cho mỗi phố. Lần này bác về mà không ăn dép, lại còn được cho một quả táo.
+
+Mẹo ấy chỉ cần một điều: hai lần 4 hơn 7 một đơn vị. Nếu có 5 phố, ta chất ba xe, vì $3\cdot5=15$ hơn $2\cdot7$ một đơn vị, rồi bớt đi 14 phố. Nếu có 6 phố, ta chất sáu xe, vì $6\cdot6=36$ hơn $5\cdot7$ một đơn vị, rồi bớt đi 35 phố. Có phải lúc nào cũng tìm được hai số như thế không? Chương 8 đã cho biết khi nào thì được. Hai số không có ước chung nào ngoài 1 thì có một bội của số này hơn một bội của số kia đúng 1 đơn vị. Số 7 chỉ có hai ước là 1 và 7. Nếu số phố không chia hết cho 7 thì ước chung chỉ còn là 1, và mẹo dùng được. Thay 7 bằng số nguyên tố nào khác, lý lẽ vẫn y nguyên.
+
+Với bao đỏ thì mẹo không dùng được ngay từ đầu. Các bội của 4 là 4, 8, 12, ..., các bội của 6 là 6, 12, 18, ..., tất cả đều là số chẵn. Hai số chẵn không bao giờ hơn kém nhau 1.
+
+Quy tắc là thế này. Nếu một tích chia hết cho một số nguyên tố thì ít nhất một trong hai thừa số chia hết cho số nguyên tố ấy. Cả hai cùng chia hết cũng được, như $7\cdot14$ với số 7. Quy tắc này tên là **bổ đề Euclid**. Chú mèo đang bận liếm cho bong cái nhãn, nghe gọi tên mình thì ngẩng lên.
+
+## Con đường đã đi
+
+![Hình 8. Điều gì dựa vào điều gì. Tính chất mới của số nguyên tố cần đến định nghĩa của nó và mẹo hơn kém 1.](figs/08-vi.svg)
+
+::: {.verse}
+**Vết mực**
+
+| Bốn nhân với chín, lạ chưa,
+|     Bao mang sáu kiện vẫn vừa đầy bao.
+| Sáu âm thầm tách lúc nào,
+|     Hai nằm trong bốn, ba vào chín đây.
+|
+| Bảy không tách được thế này,
+|     Bốn không có bảy, đoán ngay số nhà.
+| Mưa rơi, mực ố nhòe ra,
+|     Dưới màu xanh, bảy hẳn là nằm trong.
 :::
 
-Đó là bưu điện của vương quốc, và nó đã nuốt luôn cả đường tàu.
-
-Đoàn tàu chui vào qua một bức tường. Bên trong là một gian sảnh rộng như cánh đồng, mái bằng kính, và cái gì ở đó cũng chuyển động. Bao tải treo trên dây xích bay ngang dưới mái. Bưu kiện ngồi trên băng chuyền. Thư rơi từ ống đồng xuống giỏ, và những người đeo tạp dề xám chạy giữa các giỏ, không ngẩng đầu lên. Ở đầu bên kia, đường ray chạy thẳng tới một khe thư.
-
-Khe thư có nắp đồng, giống như ở cửa nhà ai, nhưng nó rộng bằng đoàn tàu và cao bằng đoàn tàu. Bên trên đề THƯ, và dưới chữ ấy có một tấm biển.
-
-**CỔNG NÀY MỞ CHO LÁ THƯ AI CŨNG ĐƯỢC ĐỌC MÀ CHỈ MỘT NGƯỜI HIỂU. Bởi vì.**
-
-"Cổng thứ chín," cô Vernaxa nói. Cô nhìn bảng giờ bên cạnh. "Chuyến thư cuối đi cổng mười là sáu giờ chiều thứ Bảy."
-
-"Oliver, mười một tuổi, tất trái thủng một lỗ," một giọng nói cất lên. "Alice. Một ông giáo sư hay viết lên cổ tay áo. Còn con mèo thì đã đào lên một hòn đá móng."
-
-Trên sân ga có một bà gầy, chừng sáu mươi tuổi. Bà đeo ống tay đen bên ngoài tay áo trắng để khỏi dây mực. Một cặp kính ở trên mũi, một cặp nữa ở trên trán.
-
-"Sao bà biết ạ?" Oliver hỏi, và nhìn xuống tất của mình.
-
-"Ta là Rulvenna. Ta là Người Đọc Thứ Nhất. Mọi lá thư của vương quốc đều qua tay ta, và ta đọc hết, vì đó là phận sự của ta." Trong lúc nói, bà cầm một lá thư đã mở, mà cầm ngược, nhưng có vẻ chuyện ấy chẳng phiền gì bà. "Các cháu đã tìm ra những vạch trên tường. Chúng nói gì?"
-
-"3233 ạ," Alice đáp.
-
-Bà Rulvenna tháo kính ra rồi lại đeo vào. "Ta có cái này cho các cháu xem," bà nói. "Nhưng để sau. Hôm nay cả nhà này không ai rảnh tay."
-
-"Vì sao ạ?" Oliver hỏi.
-
-Bà chỉ lên trên. Mái kính có một cái lỗ.
-
-## Sáu thì vừa cái gì đó
-
-Đêm thứ Bảy trời đóng băng, Chủ nhật băng tan, và thế là một mảng mái đổ xuống đống phiếu giao hàng. Bây giờ phiếu được kẹp trên dây phơi, nước nhỏ tong tong.
-
-"Nến mùa đông đấy," bà chia thư nói. Bà to lớn, mệt mỏi, có cây bút chì buộc dây. "Mỗi nhà trong vương quốc nhận một bưu kiện nến trước khi tuyết rơi. Một nhà, một bưu kiện. Bưu kiện ở đây rồi. Bao đã đóng, đã khâu. Còn phiếu thì bây giờ ghi thế này."
-
-**Khu 4. 4 phố. Số nhà mỗi phố: một đám mây xanh. Mọi bao đều đầy.**
-
-"Không đếm bao được ạ?" Alice hỏi.
-
-"Tất cả nằm chung một đống. Đủ các khu. Tôi cần số nhà. Người đứng băng chuyền phải biết sau bao nhiêu bưu kiện thì sang phố mới, không thì nến của phố này nằm lại ở phố kia. Tôi có thể cho người chạy đi đếm. Trưa mai mới về."
-
-"*Mọi bao đều đầy* nghĩa là sao ạ?" Oliver hỏi.
-
-"Là không thừa bưu kiện nào. Bà Đọc Thứ Nhất không ưa bao vơi nửa chừng. Chẵn, hoặc là thôi, bà ấy bảo thế."
-
-"Bác Jorvane cũng nói đúng như thế," Oliver nói.
-
-"Jorvane là ai?" bà Rulvenna hỏi. Rồi bà phải đi ngay, đi khá vội, vì ở đâu đó có cái giỏ bị tràn.
-
-Khu 4 vẫn dùng loại bao đỏ cũ, mỗi bao sáu bưu kiện. Chuyện này thì tuần trước Oliver đã học được đôi điều.
-
-"Sáu chia vừa tổng số bưu kiện, không thừa," cậu nói. "Mà tổng là bốn lần số nhà. Sáu thì không chia vừa bốn. Vậy nó phải chia vừa số nhà. Mỗi phố có sáu nhà, hoặc mười hai, hoặc mười tám."
-
-"Thế thì mười hai," bà chia thư nói. Bà chỉnh băng chuyền thành mười hai, và chuyến xe đầu tiên lên đường.
-
-Nửa tiếng sau xe quay về. "*Chín*," bác đánh xe nói. "Họ có chín nhà. Phố nào tôi cũng thừa ba bưu kiện, đến phố thứ tư thì chẳng còn cái nào, và một bà ở đó ném dép vào tôi."
-
-Oliver tính lại. Bốn lần chín là ba mươi sáu, tức là sáu bao, bao nào cũng đầy. "Nhưng sáu không chia vừa bốn," cậu nói. "Mà cũng không chia vừa chín!"
-
-"Hai chia vừa bốn," một lúc sau Alice nói, "còn ba chia vừa chín. Cái bao đã tách đôi ra. Một nửa việc làm ở bên này, nửa kia làm ở bên kia."
-
-## Cái bao không ai chung được
-
-**Khu 11. 25 phố. Số nhà mỗi phố: một chữ số 2, rồi một đám mây xanh. Mọi bao đều đầy.**
-
-Vậy là hơn mười chín nhà và chưa đến ba mươi. "Lại nữa rồi," Oliver nói.
-
-"Khu này dùng bao mới," bà chia thư nói, và kéo từ trên móc xuống một vật màu xám. Nó dài như con rắn, và chỉ to hơn bưu kiện một chút. "Bao đỏ sinh chuyện lắm. Hai người đưa thư hay chung nhau một bao, anh ba cái, tôi ba cái. Hoặc ba người, mỗi người hai cái. Rồi họ đứng nói chuyện, và bưu kiện nguội hết. Nên bà Đọc Thứ Nhất cho may loại này. Đựng hai mươi ba cái."
-
-"Sao lại hai mươi ba ạ?" Oliver hỏi.
-
-"Cháu thử chia đi," bà chia thư nói.
-
-Cậu thử. Cậu xếp hai mươi ba bưu kiện ra sàn. Hai hàng thì không khớp, ba hàng cũng không khớp. Bốn, năm, sáu. Cậu đi đến tận mười một hàng, mà trước đó Alice đã nói hai lần rằng dừng được từ lâu rồi. Chỉ có đúng một cách, là cái nọ nối đuôi cái kia.
-
-![Hình 1. Sáu bưu kiện nằm kín được theo ba cách, kể cả một hàng dài. Hai mươi ba cái thì chỉ có một hàng dài.](figs/1-rows.svg)
-
-Alice ướm cái bao xám dưới cằm mình. Nó dài chấm đất. "Nó không tách ra được," cô nói chậm rãi. "Nó không thể gửi một mẩu vào số phố và một mẩu vào số nhà. Nó làm gì có mẩu nào."
-
-"Vậy nó chia vừa số nhà," Oliver nói.
-
-"Chị cũng nghĩ thế."
-
-"Sáng nay cháu cũng nghĩ thế," bà chia thư bảo Oliver, giọng không hề có ý trêu. "Tôi không cho chiếc xe nào đi nữa, chừng nào chưa có ai nói được vì sao."
-
-## Cái chuông
-
-Có một băng chuyền gắn chuông. Bưu kiện chạy đến từng cái một và rơi vào bao. Bao đầy thì rụng xuống, bao sau đu vào thay chỗ. Sau bưu kiện cuối của mỗi phố có một tấm thẻ đỏ. Hễ bao vừa đầy đúng lúc thẻ đỏ chạy tới thì cái chuông trên mái reo. Thế là những người đưa thư biết chỗ ấy nghỉ được.
-
-"Bác cho chạy bao đỏ đi ạ," Alice nói. "Với chín nhà."
-
-Người đứng băng chuyền cho chạy. Phố thứ nhất: một bao, thừa ba bưu kiện. Phố thứ hai: chuông reo. Phố thứ ba: không. Phố thứ tư: chuông reo. Thứ năm không, thứ sáu có.
-
-"Cứ hai phố một lần," Oliver nói.
-
-"Có mãi như thế không?"
-
-"Phải thế thôi. Chị xem. Lúc chuông reo thì ở đó treo một cái bao rỗng, và một phố mới bắt đầu. Y như lúc sáng. Băng chuyền có biết mấy giờ rồi đâu! Nó bắt đầu lại từ đầu, nên nó lại cần đúng chừng ấy thời gian."
-
-Họ thử bao mười bưu kiện với phố bốn nhà. Chuông reo sau năm phố, sau mười phố, sau mười lăm phố. Lần reo đầu tiên cho biết *bước*, và từ đấy chuông cứ reo theo bước ấy, không bao giờ reo ở giữa.
-
-"Giờ thì hai mươi ba cái một bao," Alice nói. "Mà ta không biết có bao nhiêu nhà. Chỉ biết không phải là không nhà."
-
-"Thế thì chạy thử sao được."
-
-"Không được. Nhưng ta biết một điều. Sau hai mươi lăm phố thì chuông reo. Mọi bao đều đầy, phiếu ghi thế." Cô nhắm mắt, trông như đang lắng nghe. "Và chị biết thêm một chỗ nữa nó reo. Chắc chắn reo, dù số nhà là bao nhiêu."
-
-Bạn thấy sao? Bạn ngồi cạnh băng chuyền, mỗi bao đựng hai mươi ba bưu kiện. Không ai nói cho bạn biết phố dài bao nhiêu. Sau phố thứ mấy thì thế nào chuông cũng reo? Và tiếp nữa: bước của chuông có thể là những số nào?
-
-![Hình 2. Cái chuông với bao sáu bưu kiện và phố chín nhà. Bước là hai.](figs/2-bell.svg)
-
-"Sau hai mươi ba phố," Oliver nói.
-
-"Vì sao?"
-
-"Vì lúc ấy là hai mươi ba phố, mỗi phố ngần ấy nhà. Mà thế thì cũng bằng ngần ấy *bao*, mỗi bao hai mươi ba cái. Chỉ lật lại thôi." Cậu lật bàn tay. "Có chín nhà thì chín bao. Bao nào cũng đầy."
-
-"Hay," Alice nói. "Vậy nó reo ở hai mươi ba. Mà nó reo theo bước. Tức là đi những bước đều nhau từ không thì đến đúng hai mươi ba. Bước dài bao nhiêu?"
-
-Oliver mở miệng định bắt đầu từ hai, rồi ngậm lại. Cậu nhìn xuống sàn. Mấy bưu kiện ban nãy vẫn nằm đó, cái nọ nối đuôi cái kia, hai mươi ba cái.
-
-"Một," cậu nói. "Hoặc hai mươi ba. Chẳng còn gì khác."
-
-"Mà ở hai mươi lăm nó cũng reo."
-
-"Bước hai mươi ba thì không reo ở đó. Nó reo ở hai mươi ba, rồi mãi đến bốn mươi sáu. Vậy bước là một! Sau phố *nào* nó cũng reo. Ngay sau phố đầu tiên! Vậy riêng phố đầu tiên đã làm đầy các bao của nó, không thừa cái nào."
-
-"Vậy hai mươi ba chia vừa số nhà."
-
-"Mà số nhà hơn mười chín và chưa đến ba mươi."
-
-Bà chia thư chỉnh băng chuyền thành hai mươi ba nhà, và người đứng máy nhổ nước bọt vào tay. Chuông reo sau phố thứ nhất. Chuông reo sau phố thứ hai. Chuông reo hai mươi lăm lần, và trong sảnh từng người một dừng chạy, ngẩng lên, vì chuyện ấy chưa ai nghe thấy bao giờ.
-
-Bốn giờ thì xe về. Xe rỗng không, và bác đánh xe còn được mời một chén trà.
-
-## Tấm phiếu không nói gì
-
-"Bốn mươi sáu phố," bà chia thư nói, và gỡ tấm tiếp theo khỏi dây. "Bao xám, cả con số bay sạch. Vậy lại là hai mươi ba nhà?"
-
-"Vâng," Oliver nói.
-
-"Không ạ," Alice nói. "Khoan đã. Hai mươi ba chia vừa bốn mươi sáu. Riêng số phố đã lo xong rồi. Sau hai mươi ba phố thì thế nào chuông cũng reo, sau bốn mươi sáu phố nó lại reo, và cháu chẳng nghe được gì về số nhà cả."
-
-Bà chia thư gật đầu. Bà đút hai ngón tay vào miệng huýt một tiếng, và một cậu bé chân dài chạy đến, cúi xuống buộc dây giày. "Giờ thì tôi biết vì sao phải sai cậu đi," bà bảo cậu ta.
-
-![Hình 3. Bước của Khu 11. Bước một và bước 23 đều đến được 23, nhưng chỉ bước một đến được 25.](figs/3-steps.svg)
+Tối đến, bà trưởng bưu điện đóng dấu nốt mấy lá thư. Bà có con tem in số 2, con tem in số 3, con tem in số 5, và mỗi trang trong cuốn album của bà là một số nguyên tố khác. Bà bảo bà có đủ cả. Một trăm ngăn thư trên tường dừng ở 100, nhưng các số nguyên tố có dừng lại ở đâu không?
 
 ## Bí mật toán học
 
-Số tự nhiên $p$ là **số nguyên tố** nếu $p\ge2$ và chỉ có 1 và $p$ chia hết nó. Bưu kiện của một số nguyên tố chỉ nằm kín được trong một hàng dài. Một số từ 2 trở lên mà không nguyên tố gọi là **hợp số**.
+> **Số nguyên tố.** Số tự nhiên $p\ge2$ là số nguyên tố nếu $p$ chỉ có hai ước dương là $1$ và $p$. Số $n\ge2$ không phải số nguyên tố gọi là hợp số. Khi đó $n=ab$ với $1<a<n$ và $1<b<n$. Số $1$ không là số nguyên tố, cũng không là hợp số.
+>
+> **Thử đến đâu thì đủ.** Nếu $n$ là hợp số thì $n$ có một ước nguyên tố $p$ với $p^2\le n$.
+>
+> **Bổ đề Euclid.** Cho $p$ là số nguyên tố. Nếu $p\mid ab$ thì $p\mid a$ hoặc $p\mid b$.
 
-Muốn biết $n$ có nguyên tố không, chẳng cần đi xa như Oliver. Nếu $n=a\cdot b$ thì số nhỏ hơn trong hai số, đem nhân với chính nó, không vượt quá $n$. Vậy chỉ cần thử những số có bình phương không quá $n$, và trong đó chỉ thử số nguyên tố. Với 23 thì là 2 và 3, vì $5\cdot5$ đã quá rồi.
+Ký hiệu $p\mid a$ đọc là "$p$ chia hết $a$", hay "$a$ chia hết cho $p$", nghĩa là chia $a$ cho $p$ thì không còn dư.
 
-Điều cái chuông cho thấy gọi là **bổ đề Euclid**. Nếu số nguyên tố $p$ chia hết tích $a\cdot b$ thì $p$ chia hết $a$ hoặc $p$ chia hết $b$.
+Câu thứ hai là chuyến đi vòng quanh bàn của Alice. Trong $n=ab$, gọi $a$ là cạnh nhỏ hơn, hoặc bằng cạnh kia. Khi đó $a\cdot a\le a\cdot b=n$. Số tự nhiên nào từ 2 trở lên cũng có ước nguyên tố (Chương 7), nên $a$ có một ước nguyên tố $p$. Số $p$ ấy cũng là ước của $n$, và $p\cdot p\le a\cdot a\le n$.
 
-*Vì sao.* Ở đây $a$ là số nhà mỗi phố, $b$ là số phố. Chuông reo sau $m$ phố nếu $p\mid m\cdot a$. Gọi $d$ là số $m\ge1$ đầu tiên như thế. Nếu chuông reo sau $m$ phố, ta chia có dư, $m=kd+r$. Vì nó đã reo sau $kd$ phố nên $r$ phố đằng sau cũng làm đầy các bao của mình. Nhưng $r<d$, vậy $r=0$. Nghĩa là chuông chỉ reo ở các bội của $d$. Nó reo ở $p$. Vậy $d\mid p$, và $d$ là 1 hoặc $p$. Nếu $d=1$ thì $p\mid a$. Nếu $d=p$ thì $p\mid b$, vì chuông cũng reo ở $b$.
+Câu thứ ba là chuyện hai chiếc xe. Nếu $a$ không chia hết cho $p$ thì ước chung duy nhất của hai số là $1$. Vậy có các số nguyên $x$ và $y$ để $xa=yp+1$ (đẳng thức Bézout, Chương 8). Nhân cả hai vế với $b$:
 
-Tấm phiếu 46 phố cho thấy chữ "hoặc" là nói thật. Và quy tắc này chỉ dành cho số nguyên tố: $6\mid4\cdot9$, nhưng $6\nmid4$ và $6\nmid9$. Hợp số nào cũng bị bắt quả tang như vậy. Nếu $n=a\cdot b$ với cả hai nhỏ hơn $n$ thì $n$ chia hết $a\cdot b$, mà không chia hết $a$, cũng không chia hết $b$.
+$$x\cdot ab-y\cdot p\cdot b=b.$$
 
-Nhiều hơn hai số thì cũng thế. Nếu một số nguyên tố chia hết $a_1a_2\cdots a_k$ thì nó chia hết ít nhất một trong các số ấy.
+Ở đây $x\cdot ab$ là các xe đầy, $y\cdot p\cdot b$ là các phố bớt đi, còn $b$ là một phố còn lại. Với 4 phố, đẳng thức là $2\cdot4b-1\cdot7b=b$. Cả $ab$ và $p\cdot b$ đều chia hết cho $p$. Vậy hiệu của chúng cũng chia hết cho $p$, mà hiệu ấy là $b$. Với tích của ba thừa số trở lên, ta dùng bổ đề nhiều lần liên tiếp: tích chia hết cho một số nguyên tố thì ít nhất một thừa số chia hết cho số ấy.
 
-Còn số 1? Một bưu kiện cũng nằm trong một hàng. Nhưng bao đựng một bưu kiện thì đâu phải là bao, và người ta không gọi 1 là số nguyên tố. Đến thứ Tư, một bát tem sẽ cho lý do rõ hơn.
+Hợp số nào cũng phá quy tắc ấy. Nếu $n=a\cdot b$ xếp được đúng lệ thì $a\cdot b$ chia hết cho $n$, nhưng $a$ và $b$ đều nhỏ hơn $n$ và khác 0 nên không số nào chia hết cho $n$. Thành ra số nguyên tố chính là những số từ 2 trở lên giữ được quy tắc.
 
-::: {.play #bell-and-bag}
-![](figs/play-still.svg)
+## Sổ tay của Alice
 
-**Cái chuông và cái bao.** Bạn chọn mỗi phố có bao nhiêu nhà. Chuông phải reo sau phố thứ tư, nhưng không được reo sau phố thứ nhất. Với bao sáu bưu kiện thì làm được, với bao mười cũng được. Hãy thử bao bảy, rồi bao 23. Nếu bạn nghĩ là không làm được thì cứ nói. Trên giấy, hãy viết $a$, $2a$, $3a$, $4a$ và đánh dấu những số mà cái bao chia vừa.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Số nguyên tố | Đống bưu kiện chỉ nằm được một hàng | Những số dựng nên các số khác |
+| Hợp số | Đống bưu kiện xếp được đúng lệ | Tách một số ra |
+| Chỉ thử đến căn bậc hai | 25 kiện là quá nhiều so với 23 | Dừng sớm mà vẫn chắc chắn |
+| Cái sàng | Những ngăn không có đậu | Tìm mọi số nguyên tố đến một mức |
+| Bổ đề Euclid | Hai chiếc xe, còn lại một phố | Tích chia hết cho số nguyên tố thì một thừa số cũng vậy |
+
+## Thử nghĩ xem
+
+1. Trong các số 51, 53, 57 và 59, số nào là số nguyên tố?
+2. Số 199 là số nguyên tố. Phải thử những số nguyên tố nào mới dám chắc?
+3. Bao đựng 10 kiện, 4 phố, các bao đều đầy. Oliver nói số nhà trong một phố chia hết cho 10. Hãy tìm số nhà nhỏ nhất chứng tỏ cậu sai.
+
+::: {.answers}
+**Lời giải.** 1. $51=3\cdot17$ và $57=3\cdot19$ là hợp số. Với 53 và 59, ta thử 2, 3, 5, 7 đều thấy còn dư, mà $11\cdot11=121$ đã lớn hơn. Vậy 53 và 59 là số nguyên tố. 2. Các số 2, 3, 5, 7, 11 và 13. Số nguyên tố tiếp theo là 17, mà $17\cdot17=289$ đã lớn hơn 199. 3. Năm nhà. Khi đó có $4\cdot5=20$ kiện, vừa hai bao đầy. Số 10 đã tách ra: phần 2 nằm trong số bốn, phần 5 là chính số năm.
 :::
 
-## Thử tại nhà: những đống hạt lẻ loi
+## Ghi chú lịch sử
 
-Lấy 40 hạt đậu và xếp từng đống: 2 hạt, 3 hạt, 4 hạt, cứ thế tiếp. Với mỗi đống, hãy thử xếp thành hình chữ nhật có ít nhất hai hàng. Ghi lại những đống không xếp được. Bạn sẽ có 2, 3, 5, 7, 11 và vài số nữa. Số chẵn nào có trong danh sách, và vì sao chỉ có một?
+**Những con số trên một đường thẳng.** Từ rất lâu trước khi có tên gọi như ngày nay, đã có người hình dung số nguyên tố là một hàng duy nhất. Tác giả Hy Lạp Iamblichus kể rằng Thymaridas gọi số nguyên tố là số "thẳng", vì chỉ có thể bày số ấy theo một chiều: thành một hàng, không bao giờ thành hình chữ nhật. Trong tiếng Anh, tên "prime number" có mặt năm 1570, trong bản dịch sách Euclid của Henry Billingsley. Còn số nguyên tố đầu tiên là số nào thì sách vở lâu nay không thống nhất. Một cuốn đại số cho học sinh của Joseph Ray, in năm 1866, mở đầu danh sách số nguyên tố bằng 1, 2, 3, 5.
 
-## Câu đố
-
-1. Trong các số 51, 53, 57, 59 và 91, số nào nguyên tố? Với 91 phải thử bao nhiêu số?
-2. Mỗi bao đựng mười bưu kiện. Hãy tìm số phố và số nhà sao cho mọi bao đều đầy, mà mười không chia hết số nào trong hai số ấy.
-3. Một cái sân vuông lát bằng những viên đá vuông bằng nhau. Số viên đá là bội của 7. Vì sao nó còn là bội của 49?
-
-::: answers
-**1.** 53 và 59 nguyên tố. $51=3\cdot17$, $57=3\cdot19$ và $91=7\cdot13$. Với 91 ta thử 2, 3, 5 và 7, và số thứ tư thì vừa. **2.** Chẳng hạn 4 phố, mỗi phố 5 nhà, hoặc 4 với 15, hoặc 6 với 5. Một số phải giữ thừa số 2, số kia giữ thừa số 5. **3.** Nếu mỗi cạnh có $a$ viên thì tất cả có $a\cdot a$ viên. 7 nguyên tố và chia hết $a\cdot a$, nên nó chia hết $a$ hoặc $a$. Vậy $a=7k$, và có $49k^2$ viên.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Chẳng vương quốc thật nào có mọi phố trong một khu đều cùng số nhà. Với lại, riêng tấm phiếu này thì không cần nghĩ ra cái gì cả. Từ 20 đến 29 có mười số, thử hết là xong. Cái chuông là để cho mọi tấm phiếu khác. Còn người đưa thư thật thì chia 23 bưu kiện với bạn bằng cách lấy mười hai cái, đưa bạn mười một.
-
-## Trên bến tàu
-
-Buổi tối, gian sảnh vắng tanh. Băng chuyền đứng im, và dưới cái lỗ trên mái có ai đã đặt một cái xô. Cậu bé chân dài đứng cạnh đó chờ thêm một tấm phiếu nữa, và hát.
-
-::: verse
-| Sáu là số dễ chia đôi,
-| phố xin hai mẩu, nhà đòi mẩu ba.
-| Hai mươi ba đứng tà tà:
-| "Lấy tôi thì lấy cả nhà, hoặc thôi."
-:::
-
-"Nào," bà Rulvenna nói.
-
-Bà dẫn họ đến cuối đường ray. Trước cái nắp đồng to tướng có một bậc cửa, hẹp thôi, mòn ở giữa. Trên cái giá bên cạnh có một cái hộp sắt, không lớn hơn ổ bánh mì. Ổ khóa của nó có bốn bánh xe chữ số, và nó đang mở, bên trong rỗng không.
-
-"Ba mươi năm trước có người gửi cho ta cái này," bà Rulvenna nói. "Từ cổng mười. *Ai muốn viết thư cho tôi thì cứ dùng.* Ai cũng đóng được nó. Ta đã đóng cả trăm lần. Ta đọc mọi thứ trong vương quốc này, nhưng nếu có người đóng cái hộp đúng như lời trên nắp, thì trong nhà ta sẽ có một lá thư mà ta không đọc được." Bà nói như người ta nói về một cái răng sâu.
-
-Oliver cúi xuống nắp hộp. Ở đó có một dòng chữ nhỏ, và bên trên, to và sâu, là một con số họ đã biết.
-
-*3233.*
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Từ này ở đâu ra? · Những số nằm trên một đường thẳng**
-
-Tác giả Hy Lạp Iamblichus kể lại cách một nhà toán học sống trước ông, Thymaridas, gọi số nguyên tố. Thymaridas gọi đó là số *thẳng*, nghĩa là nằm trên một đường thẳng. Lý do chính là lý do của cái bao xám. Chỉ có thể bày nó ra theo một chiều, thành một hàng, chứ không bao giờ thành hình chữ nhật. Cái tên ấy không còn dùng nữa. Trong tiếng Anh, tên gọi "prime number" có mặt năm 1570, trong bản dịch Euclid của Henry Billingsley.
-
-*Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", chữ P, MacTutor.*
-:::
-
-::: card
-**Chuyện xảy ra thế nào? · Căn phòng đen**
-
-Đã có những Người Đọc Thứ Nhất thật. Ở Pháp, thư của người bị nghi ngờ được quan chức mở ra đọc trước khi cho đi tiếp. Các đại thần của Louis XIII và Louis XIV hay dùng cách này. Đến thời Louis XV, việc ấy có văn phòng riêng, *cabinet du secret des postes*. Dân chúng gọi nó là *cabinet noir*, căn phòng đen. Thời Cách mạng nó bị lên án, nhưng chính những người lãnh đạo Cách mạng cũng dùng, và Napoléon cũng dùng. Ở Anh, vụ mở thư của người Ý Mazzini năm 1844 trở nên tai tiếng.
-
-*Nguồn: Encyclopædia Britannica, ấn bản 11, 1911, mục "Cabinet Noir".*
-:::
-
-::: links
-**Truyện sau:** 9.2, *Cuốn album luôn thiếu một con tem*. Người giữ tem bảo rằng chú có đủ cả.
-
-**Quay lại:** 8.2, *Chia vào không thừa mẩu nào*. Ở đó có một hòn đá chẳng gì chia vừa, và chẳng ai muốn mua. Và A1 1.7, về một bức điện gửi cho các vì sao, trong đó số 23 có việc để làm.
-
-**Bưu thiếp từ ga T2** (Lý thuyết số đại số): *"Gửi Oliver, ở đây số 5 vừa rời ra làm hai. Nó rời ra rất khẽ. Những số khác cùng loại thì vẫn nguyên. Chúng tôi có keo cho cả hai. Edmund & Sons, chi nhánh sửa chữa."*
-
-**Trong Math3 Handbook:** F1, mục 9.1, định nghĩa `def:prime`, các mệnh đề `prop:pc-trial-division` và `thm:euclid-lemma`, hệ quả `cor:pc-euclid-many` và lời cảnh báo `pit:pc-one-not-prime`.
-:::
+*Nguồn: Jeff Miller và các cộng sự, "Earliest Known Uses of Some of the Words of Mathematics (P)", MacTutor History of Mathematics Archive.*
