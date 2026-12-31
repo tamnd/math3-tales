@@ -1,6 +1,6 @@
 """The pictures of tale 7.4."""
 import kit
-from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sheet import BLUE, INK, ORANGE, SAND, Sheet, both
 from sums import LARGE, SMALL
 
 LIGHT = '#f2c14e'
