@@ -5,7 +5,7 @@ quote: "Dice from yesterday, half price. The faces are a little hard."
 by: "Sign in the window of the baker, on Saturday"
 ---
 
-The hundred letters of Friday were answered before tea, $47$ with "probably" and $53$ with "probably not". After tea the baker came into the archive. He carried a loaf under one arm and a picture frame under the other, and in the frame hung his own answer: "probably". He wanted to know if it was still valid.
+On Friday the archivist did not wait for the evening. He began with the new letters after breakfast, and before tea all hundred were answered, $47$ with "probably" and $53$ with "probably not". After tea the baker came into the archive. He carried a loaf under one arm and a picture frame under the other, and in the frame hung his own answer: "probably". He wanted to know if it was still valid.
 
 The archivist said that it was, and the baker hung the frame on the wall for the evening. Alice had been waiting for somebody like the baker. He had not been there on Thursday, when the door fell off, and he had not yet read the new plate on it. So Oliver placed himself in front of the plate, with both arms spread out, and Alice laid eight cards on the table and showed the baker how to multiply them.
 
@@ -25,12 +25,12 @@ In tale 9.5 all eight together were the hanger of the sum of two usual dice, if 
 
 This time we drop a rule. In tale 9.5 each die had to have six faces. Now a die may have any number of faces, as long as they are equally likely. A die with nine faces is hard to carve, but a cup with nine slips of paper does the same work.
 
-Multiplying is done with rows of numbers. Begin with the card $s$: a $1$ on peg $1$. For the card $1+s$ write your row, write it once more one peg further to the right, and add. For $1+s+s^2$ write it three times, each time one peg further. For $1-s+s^2$ write it three times too, but take the middle row away. Here are two ways of sharing, worked out for you:
+Multiplying is done with rows of numbers. Begin with the card $s$: a $1$ on peg $1$. For the card $1+s$ write your row, write it once more one peg further to the right, and add. For $1+s+s^2$ write it three times, each time one peg further. For $1-s+s^2$ write it three times too, but subtract the middle row. Here are two ways of sharing, worked out for you:
 
 | Cards of die 1, besides $s$ | Its tickets, from peg 1 on | What it is |
 |---|---|---|
 | $1+s$ | 1, 1 | A die with the faces $1$ and $2$ |
-| $1+s$, and twice $1-s+s^2$ | 1, −1, 1, 1, −1, 1 | No die: the face $2$ would stand there minus one time |
+| $1+s$, and twice $1-s+s^2$ | 1, −1, 1, 1, −1, 1 | No die: the face $2$ would stand there $-1$ times, and the face $5$ too |
 
 In the first line all the other cards belong to die 2. Its tickets are $1,1,2,2,3,3,2,2,1,1$ on the pegs $1$ to $10$. These are $18$ faces, and $2\cdot18=36$ pairs, as many as with usual dice. The sum $7$ comes from $1+6$ in three ways and from $2+5$ in three ways, and that makes six, as it should.
 
@@ -62,7 +62,7 @@ The second column of the table comes from the staircase of tale 9.3, multiplied 
 | 6 | 9.2 | 11 |
 | in the end | 10 | 11 |
 
-(On this page a machine tossed the coins, with random numbers. It played eleven such evenings, and this was the fourth. In the others the last number lay between $5$ and $15$, so do not be surprised by yours.)
+(On this page a machine tossed the coins, with random numbers. It played eleven such evenings, and the table shows one of them. In the others the last number lay between $5$ and $15$, so do not be surprised by yours.)
 
 ![Figure 3. The twenty families of that evening. Each row is a book, each square a page with its number of names, and a black square is an empty page.](figs/03-en.svg)
 
@@ -78,7 +78,7 @@ On paper: choose a table and calculate $G(s)$ at $s=\frac13$. If the result is $
 
 ### Third experiment: a calculator as a wardrobe
 
-You need a calculator with at least ten places, and somebody who likes to keep a secret.
+You need a calculator that shows twelve digits, and somebody who likes to keep a secret.
 
 At $s=100$ the hanger $1+s$ of a coin, without its factor $\frac12$, is $101$. Its powers count the ways of several coins:
 
@@ -88,7 +88,7 @@ At $s=100$ the hanger $1+s$ of a coin, without its factor $\frac12$, is $101$. I
 | 3 | $101\cdot101\cdot101$ | 1 030 301 | 1, 3, 3, 1 |
 | 4 | $101\cdot101\cdot101\cdot101$ | 104 060 401 | 1, 4, 6, 4, 1 |
 
-![Figure 5. The display for four coins is a rail with five pegs, and each peg has two places.](figs/05-en.svg)
+![Figure 5. The display for four coins is a rail with five pegs, and each peg has two places. A 0 in front is not shown, so the first peg has 1 and not 01.](figs/05-en.svg)
 
 Why $101$ and not $11$? For four coins $11$ would do, since $11^4=14{,}641$. Try $11^5$. What went wrong there, and what are the right numbers for five coins?
 
@@ -98,7 +98,9 @@ The second half is a trick for two. You put three slips with the numbers $1,1,2$
 |---|---:|---:|---:|---:|---:|
 | Pairs | 2 | 5 | 2 | 2 | 1 |
 
-From the sum $6$ down to the sum $2$ the digits are $12252$. Your own cup is $12$: one slip with $2$ and two with $1$. What is in the other cup? The hanger of the sum is a product, so one single division tells you. The trick works as long as no number in the table is greater than $9$. For greater numbers, give each peg two places.
+Write the numbers of pairs as digits, from the sum $6$ down to the sum $2$: $12252$. Write your own cup in the same way, from the $2$ down to the $1$. You have one slip with $2$ and two with $1$, and that gives $12$. What is in the other cup? The hanger of the sum is a product, so one single division tells you.
+
+Why do the places fit, although the slips begin at $1$ and the sums at $2$? The last digit of each cup belongs to the $1$, and the last digit of the sums belongs to $1+1$. One place further to the left means one more, for the slips and for the sums. In a written multiplication the places add up, as the slips do. The trick works as long as no number in the table is greater than $9$. For greater numbers, give each peg two places.
 
 ## Puzzles
 
@@ -127,14 +129,14 @@ From the sum $6$ down to the sum $2$ the digits are $12252$. Your own cup is $12
 
 *All pairs.* There are nine: these three, and two each with $2$ and $18$ faces, with $3$ and $12$, and with $6$ and $6$. The small dice are $1,2$ and $1,4$, then $1,2,3$ and $1,3,5$, and the pairs with six faces are the usual ones and the ones from the cupboard. (If one also allows a die on which only a $1$ stands, there is a tenth pair.)
 
-*The family with one third.* The chances of no child and of two children are $0.05$ and $0.15$, or $0.1$ and $0.3$, $0.15$ and $0.45$, $0.2$ and $0.6$, $0.25$ and $0.75$. Each time the second is three times the first. For all tables with at most two children the name ends with the chance "none divided by two", or for sure if this is not less than $1$. The chance of one child does not matter, as long as it is less than $1$: with one child the question is only passed on to the next page.
+*The family with one third.* The chances of no child and of two children are $0.05$ and $0.15$, or $0.1$ and $0.3$, $0.15$ and $0.45$, $0.2$ and $0.6$, $0.25$ and $0.75$. Each time the second is three times the first. For all tables with at most two children the name ends with the chance "no child" divided by the chance "two children". If this is not less than $1$, or if nobody can have two children, the name ends for sure. The chance of one child does not matter, as long as it is less than $1$: with one child the question is only passed on to the next page.
 
 *The calculator.* $11^5=161{,}051$, because two of the numbers for five coins are $10$, and a $10$ does not fit on one place. The right numbers stand in $101^5=10{,}510{,}100{,}501$: $1,5,10,10,5,1$. The hidden cup is $12252:12=1021$, so it holds $4$, $2$, $2$ and $1$.
 :::
 
 ## The notebook of the chapter
 
-Towards midnight the baker coughed. One heap of his cards was a die with four faces, and the other a die with nine. Oliver said that a die has six faces. Nobody had told him that, said the baker. He cut the loaf into nine equal slices, wrote the numbers on them with a clove, and put them into a basket. For the four faces he used four rolls.
+Towards midnight the baker coughed. One heap of his cards was a die with four faces, and the other a die with nine. Oliver said that a die has six faces. The baker said that in a bakery one counts slices. He cut the loaf into nine equal slices, wrote the numbers on them with a clove, and put them into a basket. For the four faces he used four rolls.
 
 Then he moved a few cards, and there were six faces on each die. He moved one more card and read out $1,2,2,3,3,4$. Oliver let his arms sink, and behind him one could read the same numbers on the plate.
 
@@ -144,12 +146,12 @@ Meanwhile Alice had written the whole chapter on one page:
 |---|---|---|---|---|
 | The hanger | Where can a whole table hang? | $G(s)=p_0+p_1s+p_2s^2+\dots$ | The slope at $1$ is the mean | Only for the values $0,1,2,\dots$ |
 | The dial | How often does each sum come? | $G_X(s)\cdot G_Y(s)$ | A sum is one product | The terms must be independent |
-| The family book | Will the name end? | $q=G(q)$ | The first solution from $0$ on is the chance | A mean above $1$ makes nobody safe for sure |
+| The family book | Will the name end? | $q=G(q)$ | The first solution from $0$ on is the chance | A mean above $1$ does not by itself make a name safe |
 | The bell | What about values without steps? | $M(t)=\mathbb E[e^{tX}]$ | The slopes at $0$ are the means of the powers | It can be infinite |
-| The odd dice | Does the same curve mean the same law? | $M_X=M_Y$ in a piece around $0$ | One recognizes the law of a sum | The sum does not know its terms |
-| The ink pad | How rare is that far? | $\dfrac{G(s)}{s^a}$ | Far values are bounded without adding | It says "at most", not "exactly" |
+| The odd dice | Does the same curve mean the same law? | $M_X=M_Y$ in a piece around $0$ | One recognizes the law of a sum | The sum does not fix its terms |
+| The ink pad | So far out, how rare is it? | $\dfrac{G(s)}{s^a}$ | Far values are bounded without adding | It says "at most", not "exactly" |
 
-Under the table she wrote what the six tales have in common. First one packs all the chances into one function, and nothing is lost. After that, a long piece of work with the table becomes a short one with the function: a sum becomes a product, a mean becomes a slope, and a page in the family book becomes one more step on a staircase.
+Under the table she wrote what the six tales have in common. First one packs all the chances into one function, and nothing is lost. After that, a long piece of work with the table becomes a short one with the function: a sum becomes a product, and a mean becomes a slope.
 
 ::: {.verse}
 **Nine Slices**
@@ -172,7 +174,7 @@ Under the table she wrote what the six tales have in common. First one packs all
 
 ## The next door
 
-It was past midnight when they locked the archive. The way home goes over the river, and at the landing stage stood Arthur, who lives over the café in Clock Square and chooses his way by a coin. The ferry was his for this night. He held a lantern in one hand, and with the other he tossed.
+It was past midnight when they locked the archive. The way home goes over the river, and at the landing stage stood Arthur. He lives over the café in Clock Square, and when he goes out, a coin decides which way he takes. The ferry was his for this night. He held a lantern in one hand, and with the other he tossed.
 
 Heads was upstream and tails was downstream. Oliver counted, since he could not help it. After ten tosses there were seven heads, a share of $0.7$. After twenty there were eleven, a share of $0.55$.
 
@@ -182,4 +184,4 @@ Heads was upstream and tails was downstream. Oliver counted, since he could not 
 
 ![Figure 6. Arthur at the landing stage, with the lantern and the coin.](figs/06-en.svg)
 
-Alice thought of the hanger on the curtain rail. They can bound how far the number of heads goes, for ten tosses, for a hundred or for a thousand. But this was a night with no last toss. What happens to the mean if one never stops?
+Alice thought of the hanger on the curtain rail. With it one can bound how far the number of heads goes, for ten tosses, for a hundred or for a thousand. But this was a night with no last toss. What happens to the mean if one never stops?

@@ -20,10 +20,10 @@ TEXT = {
                 'A display with the digits 1 04 06 04 01, and under it a rail with five pegs and the tickets 1, 4, 6, 4 and 1',
                 'Night at a river. Arthur stands on a landing stage with a lantern and tosses a coin, and a small ferry waits']),
     'vi': dict(
-        valid='có lẽ có', die=['con 1', 'con 2'], page='số trang sau trang đầu', family='gia đình', stopped='hơn 10: dừng ở đây',
-        gone='trang trống', line='đường chéo', curve='G(s)', meet='chỗ gặp đầu tiên: ½', display='màn hình', peg='số mặt ngửa', heads='ngửa: ngược dòng', tails='sấp: xuôi dòng',
+        valid='có lẽ có', die=['xúc xắc 1', 'xúc xắc 2'], page='số trang sau trang đầu', family='gia đình', stopped='hơn 10: dừng ở đây',
+        gone='trang trống', line='đường chéo', curve='G(s)', meet='gặp nhau: ½', display='màn hình', peg='số mặt ngửa', heads='ngửa: ngược dòng', tails='sấp: xuôi dòng',
         titles=['Bác thợ làm bánh cầm ổ bánh đứng bên bàn có tám tấm bìa, Alice đứng cạnh, còn Oliver dang tay che tấm biển trên tủ',
-                'Hai khay bìa. Con 1 có hai tấm s và 1 + s, các mặt là 1 và 2. Con 2 có những tấm còn lại và 18 mặt',
+                'Hai khay bìa. Xúc xắc 1 có hai tấm s và 1 + s, các mặt là 1 và 2. Xúc xắc 2 có những tấm còn lại và 18 mặt',
                 'Hai mươi hàng hình vuông nhỏ có ghi số. Mười một hàng kết thúc bằng hình đen, chín hàng kết thúc bằng hình cam',
                 'Đường cong bắt đầu ở một phần tư, đường chéo, và cầu thang ở giữa đi từ 0 lên đến một nửa',
                 'Màn hình có các chữ số 1 04 06 04 01, bên dưới là thanh năm mấu với các thẻ 1, 4, 6, 4 và 1',
@@ -73,7 +73,7 @@ def draw(lang, t, num):
         y = 12 + 142 * d
         s.rect(10, y, 680, 130, SAND, GREY, 1.2, r=8)
         s.text(24, y + 38, t['die'][d], at='start', bold=True)
-        cards(s, 88, y + 14, ['s'] + [n for n, m in zip(NAMES, share, strict=True) for _ in range(m)])
+        cards(s, 88 if lang == 'en' else 118, y + 14, ['s'] + [n for n, m in zip(NAMES, share, strict=True) for _ in range(m)])
         for m, k in enumerate(faces(die(share))):
             s.rect(24 + 36.4 * m, y + 74, 32, 38, '#fff', INK, 1.5, r=5)
             s.text(40 + 36.4 * m, y + 99, k, size=16)
@@ -158,9 +158,9 @@ def draw(lang, t, num):
     s.rect(420, 214, 92, 36, '#b98a55', INK, 2)
     for x in (430, 460, 490):
         s.rect(x, 222, 14, 14, '#f5d98a', INK, 1.2)
-    s.arrow(620, 176, 690, 176, '#e9e3c8', 2.5, head=9)
+    s.arrow(600, 176, 670, 176, '#e9e3c8', 2.5, head=9)
     s.arrow(340, 176, 270, 176, '#e9e3c8', 2.5, head=9)
-    s.text(690, 162, t['heads'], '#e9e3c8', at='end', size=15)
+    s.text(670, 162, t['heads'], '#e9e3c8', at='end', size=15)
     s.text(270, 162, t['tails'], '#e9e3c8', at='start', size=15)
     s.save('06', lang, next(names))
 

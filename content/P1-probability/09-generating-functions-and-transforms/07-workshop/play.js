@@ -10,17 +10,17 @@ Tales.start('factor-cards', (box, lang) => {
   const svg = el('svg', { viewBox: '0 0 640 330', role: 'img', 'aria-label': vi ? 'Hai khay, mỗi khay có các tấm bìa của một con xúc xắc, bên dưới là các mặt.' : 'Two trays with the cards of the two dice, and under them the faces.' });
   const say = el('p', { class: 'say', 'aria-live': 'polite' });
   const text = (x, y, s, size = 18, fill = INK, at = 'start', bold = 400) => el('text', { x, y, 'font-size': size, 'text-anchor': at, fill, 'font-weight': bold }, s);
-  const die = d => (vi ? `Con ${d + 1}` : `Die ${d + 1}`);
+  const die = d => (vi ? `Xúc xắc ${d + 1}` : `Die ${d + 1}`);
   function show() {
     const rows = [0, 1].map(tickets), kids = [];
     rows.forEach((row, d) => {
       const y = 4 + 164 * d, bad = row.findIndex(n => n < 0), list = faces(row), per = 18;
       kids.push(el('rect', { x: 4, y, width: 632, height: 156, rx: 8, fill: '#f6f1e6', stroke: '#8a8a8a' }), text(16, y + 40, die(d), 18, INK, 'start', 700));
-      let x = 76;
+      let x = vi ? 108 : 76;
       const card = (name, w, colour) => { kids.push(el('rect', { x, y: y + 14, width: w, height: 40, rx: 5, fill: '#fff', stroke: colour, 'stroke-width': 2.5 }), text(x + w / 2, y + 40, name, 16, INK, 'middle', 700)); x += w + 5; };
       card('s', 30, BLUE);
       NAME.forEach((n, i) => { if (where[i] === d) card(n, WIDE[i] - 10, i > 3 ? ORANGE : BLUE); });
-      if (bad >= 0) kids.push(text(16, y + 98, vi ? `Mặt ${bad} có ${row[bad]} lần`.replace('-', '−') : `The face ${bad} stands there ${row[bad]} times`.replace('-', '−'), 19, RED, 'start', 700));
+      if (bad >= 0) kids.push(text(16, y + 98, vi ? `Mặt ${bad} xuất hiện ${row[bad]} lần`.replace('-', '−') : `The face ${bad} stands there ${row[bad]} times`.replace('-', '−'), 19, RED, 'start', 700));
       else list.forEach((k, m) => {
         const X = 14 + 34 * (m % per), Y = y + 68 + 40 * Math.floor(m / per), many = list.length > per;
         kids.push(el('rect', { x: X, y: Y, width: 30, height: many ? 34 : 34, rx: 5, fill: '#fff', stroke: INK, 'stroke-width': 1.5 }), text(X + 15, Y + 23, String(k), 17, INK, 'middle'));
@@ -41,7 +41,7 @@ Tales.start('factor-cards', (box, lang) => {
     say.textContent = s;
     buttons.forEach((b, i) => {
       b.textContent = `${NAME[i]}: ${die(where[i])}`;
-      b.setAttribute('aria-label', vi ? `Tấm bìa ${NAME[i]} đang ở con ${where[i] + 1}. Bấm để chuyển sang con kia.` : `The card ${NAME[i]} is with die ${where[i] + 1}. Press to move it to the other die.`);
+      b.setAttribute('aria-label', vi ? `Tấm bìa ${NAME[i]} đang ở xúc xắc ${where[i] + 1}. Bấm để chuyển sang con kia.` : `The card ${NAME[i]} is with die ${where[i] + 1}. Press to move it to the other die.`);
     });
   }
   const buttons = NAME.map((_, i) => el('button', { type: 'button', onclick: () => { where[i] = 1 - where[i]; show(); } }));
