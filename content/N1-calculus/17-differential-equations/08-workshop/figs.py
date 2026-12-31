@@ -6,33 +6,35 @@ from sums import bottle, drop, spoon, steps, way
 
 # chapter: column and row on the map, and then the ways from one chapter to another
 PLACES = {1: (0, 0), 2: (1, 0), 3: (2, 0), 4: (3, 0), 5: (1, 1), 6: (2, 1), 14: (4, 1), 7: (0, 2), 8: (1, 2), 10: (3, 2), 15: (4, 2),
-          9: (0, 3), 11: (2, 3), 16: (4, 3), 12: (1, 4), 13: (2, 4), 17: (3, 4)}
-WAYS = ((1, 2), (2, 3), (3, 4), (2, 5), (3, 6), (5, 6), (5, 7), (6, 8), (7, 8), (6, 10), (8, 9), (8, 11), (10, 11), (11, 12), (11, 13), (4, 14), (14, 15), (15, 16), (11, 17), (16, 17))
+          9: (0, 3), 11: (2, 3), 16: (4, 3), 12: (3, 4), 13: (2, 4), 17: (0, 5)}
+WAYS = ((1, 2), (2, 3), (3, 4), (2, 5), (3, 6), (5, 6), (5, 7), (6, 8), (7, 8), (6, 10), (8, 9), (8, 11), (10, 11), (11, 12), (11, 13), (4, 14), (14, 15), (15, 16), (8, 17), (9, 17), (11, 17), (12, 17), (13, 17), (14, 17), (16, 17))
+MOUTH = {8: ((210, 235), (210, 450)), 9: ((66, 325), (66, 450)), 11: ((302, 325), (246, 450)), 12: ((492, 415), (492, 450)), 13: ((350, 415), (350, 450)),
+         14: ((571, 128), (563, 128), (563, 450)), 16: ((634, 325), (634, 450))}  # the ways into chapter 17, which is as wide as the map
 FIELDS = (('A', lambda x, y: -y), ('B', lambda x, y: x + y), ('C', lambda x, y: x), ('D', lambda x, y: y * y))
 
 TEXT = {
     'en': dict(
         comma=',', x='metres to the east', y='metres to the north', chain='the chain, at 5 m', line='calculated, steps of 1 m', cork='the way of the cork', start='start: 1.125 m',
-        min='time (minutes)', cm='height (cm), and its root', high='the height', root='its root', guess='the guess', sec='time (seconds)', swing='distance from rest (cm)',
-        small='one spoon, small swing', large='one spoon, large swing', four='four spoons',
+        min='time (minutes)', cm='height (cm), and its root', high='the height', root='its root', guess='the guess', sec='time (seconds)', swing='above or below the middle (cm)',
+        small='one spoon, small swing', large='one spoon, large swing', four='four spoons, large swing',
         names=dict(zip(range(1, 18), ('no holes', 'nearer', 'it comes to rest', 'endless sums', 'no jump', 'no height missing', 'slope', 'the whole curve', 'copies', 'area', 'two books meet', 'tools', 'numbers',
                                       'limits of curves', 'long polynomials', 'eˣ, sin, π', 'tomorrow'), strict=True)),
         titles=['The basin from above with its small stripes. A broken line from 1.125 at the west wall comes to the chain at 5 metres, and the true way from the same start comes to 6.51',
                 'The height of the water falls along a curve from 16 to 0 in 4 minutes, its root along a straight line from 4 to 0. A dashed line reaches 0 after 2.1 minutes',
                 'Three waves over 2 seconds. The small and the large wave of one spoon pass through 0 at the same moments, and the wave of four spoons is twice as long',
                 'Four square fields of small stripes with the letters A, B, C and D',
-                'Seventeen boxes with arrows. From chapter 1 the ways spread out to sums, slopes and areas, meet in chapter 11, and come together again in chapter 17']),
+                'Seventeen boxes with arrows. From chapter 1 the ways spread out to sums, slopes and areas, meet in chapter 11, and seven of them come together in a wide box, chapter 17']),
     'vi': dict(
         comma='', x='số mét về phía đông', y='số mét về phía bắc', chain='sợi xích, ở mức 5 m', line='phép tính, bước 1 m', cork='đường của nút bấc', start='xuất phát: 1,125 m',
-        min='thời gian (phút)', cm='độ cao (cm), và căn của độ cao', high='độ cao', root='căn của độ cao', guess='điều ta đoán', sec='thời gian (giây)', swing='khoảng cách đến chỗ nghỉ (cm)',
-        small='một thìa, dao động hẹp', large='một thìa, dao động rộng', four='bốn thìa',
+        min='thời gian (phút)', cm='độ cao (cm), và căn của độ cao', high='độ cao', root='căn của độ cao', guess='điều ta đoán', sec='thời gian (giây)', swing='độ lệch khỏi chỗ giữa (cm)',
+        small='một thìa, dao động hẹp', large='một thìa, dao động rộng', four='bốn thìa, dao động rộng',
         names=dict(zip(range(1, 18), ('hết lỗ hổng', 'gần hơn', 'sẽ dừng lại', 'tổng vô hạn', 'không nhảy', 'không sót độ cao', 'độ dốc', 'cả đường cong', 'bản sao', 'diện tích', 'hai sổ gặp nhau', 'dụng cụ', 'con số',
-                                      'giới hạn hàm', 'đa thức vô hạn', 'eˣ, sin, π', 'ngày mai'), strict=True)),
+                                      'giới hạn của hàm', 'đa thức vô tận', 'eˣ, sin, π', 'ngày mai'), strict=True)),
         titles=['Bồn nước nhìn từ trên xuống với các vạch nhỏ. Đường gấp khúc từ 1,125 ở tường tây đến đúng sợi xích ở mức 5 mét, đường đi thật từ cùng chỗ ấy đến mức 6,51',
                 'Độ cao của nước giảm theo một đường cong từ 16 về 0 trong 4 phút, căn của độ cao giảm theo một đường thẳng từ 4 về 0. Đường đứt nét về 0 sau 2,1 phút',
                 'Ba đường sóng trong 2 giây. Sóng hẹp và sóng rộng của một chiếc thìa qua mức 0 cùng lúc, còn sóng của bốn chiếc thìa dài gấp đôi',
                 'Bốn trường hướng hình vuông gồm các vạch nhỏ, mang chữ A, B, C và D',
-                'Mười bảy ô với các mũi tên. Từ chương 1 các đường tỏa ra đến tổng, độ dốc và diện tích, gặp nhau ở chương 11, rồi cùng đổ về chương 17']),
+                'Mười bảy ô với các mũi tên. Từ chương 1 các đường tỏa ra đến tổng, độ dốc và diện tích, gặp nhau ở chương 11, rồi bảy đường cùng đổ về một ô rộng, chương 17']),
 }
 
 
@@ -107,9 +109,9 @@ def spoons(t, num):
     s = Sheet(700, 370)
     at = frame(s, num, (70, 76, 580, 230), (0, .5, 1, 1.5, 2), (-3, -2, -1, 0, 1, 2, 3), t['sec'], t['swing'])
     s.line(*at(0, 0), *at(2, 0), GREY, 1.5)
-    for n, size, colour, width in ((1, 1, INK, 2.5), (1, 3, BLUE, 3.5), (4, 2, ORANGE, 3.5)):
+    for n, size, colour, width in ((1, 1, INK, 2.5), (1, 3, BLUE, 3.5), (4, 3, ORANGE, 3.5)):
         s.curve(graph(at, lambda x, n=n, size=size: spoon(n, x, size), 0, 2, 160), colour, width)
-    for x, colour, name in ((70, BLUE, t['large']), (285, INK, t['small']), (500, ORANGE, t['four'])):
+    for x, colour, name in ((70, BLUE, t['large']), (278, INK, t['small']), (480, ORANGE, t['four'])):
         s.line(x, 20, x + 24, 20, colour, 4)
         s.text(x + 32, 25, name, colour, at='start', size=15)
     return s
@@ -133,13 +135,19 @@ def fields(t, num):
 
 
 def river(t, num):
-    s = Sheet(700, 424)
+    s = Sheet(700, 512)
     w, h = 124, 50
 
     def corner(n):
         c, r = PLACES[n]
         return 4 + 142 * c, 4 + 90 * r
     for a, b in WAYS:
+        if b == 17:
+            *bends, last, end = MOUTH[a]
+            if bends:
+                s.curve([*bends, last], BLUE, 2.4)
+            s.arrow(*last, *end, BLUE, 2.4)
+            continue
         (x, y), (u, v) = corner(a), corner(b)
         side = (u > x) - (u < x)
         if y == v:
@@ -148,6 +156,7 @@ def river(t, num):
             s.arrow(x + w / 2 + side * 40, y + h + 1, u + w / 2 - side * 40, v - 2, BLUE, 2.4)
     for n, name in t['names'].items():
         x, y = corner(n)
+        w = 692 if n == 17 else 124
         s.rect(x, y, w, h, '#fbeee2' if n == 17 else SAND, ORANGE if n == 17 else INK, r=9)
         s.text(x + w / 2, y + 20, str(n), bold=True, size=15)
         s.text(x + w / 2, y + 40, name, size=14)
