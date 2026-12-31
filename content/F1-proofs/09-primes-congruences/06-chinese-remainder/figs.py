@@ -14,13 +14,13 @@ TEXT = {
                 'What lies on what in tale 9.6'],
         rows='rows of {}', dark='dark: ? full rows', last='last row: {}', by='remainder by {}', part=['2 · 70 = 140', '3 · 21 = 63', '2 · 15 = 30'], away='take away 105', left='23', empty='grey: empty',
         big='105 hours', small='{} hours', number='number', leaves='by sevens',
-        boxes=[('No box gets two', '15 would divide the difference'), ('Each box is full', 'as many boxes as numbers'), ('Last rows fix the number', 'below 3 · 5 · 7'), ('Fours and sixes', 'a common divisor spoils it'),
+        boxes=[('No box gets two', '15 would divide the difference'), ('Each box is full', 'as many boxes as numbers'), ('Last rows fix the number', 'below 3 · 5 · 7'), ('Fours and sixes', 'two meet in one box'),
                ('Small clocks', 'they replace a large one')]),
     'vi': dict(
         titles=['Ngọn đèn soi thấy gì', 'Mười lăm số trong mười lăm ô', 'Bảy số chia cho 7', 'Số 233 và đội lính', 'Hàng bốn và hàng sáu', 'Một đồng hồ lớn và ba đồng hồ nhỏ', 'Điều gì dựa vào điều gì trong truyện 9.6'],
-        rows='xếp hàng {}', dark='tối: ? hàng đủ', last='hàng cuối: {}', by='số dư khi chia cho {}', part=['2 · 70 = 140', '3 · 21 = 63', '2 · 15 = 30'], away='bớt 105', left='23', empty='xám: trống',
-        big='105 giờ', small='{} giờ', number='số', leaves='chia 7 dư',
-        boxes=[('Không ô nào hai số', 'hiệu sẽ là bội của 15'), ('Ô nào cũng đầy', 'số ô bằng số các số'), ('Hàng cuối cho biết số', 'khi nhỏ hơn 3 · 5 · 7'), ('Hàng bốn, hàng sáu', 'ước chung làm hỏng việc'),
+        rows='mỗi hàng {} người', dark='tối: ? hàng đủ', last='hàng cuối: {}', by='số dư khi chia cho {}', part=['2 · 70 = 140', '3 · 21 = 63', '2 · 15 = 30'], away='bớt 105', left='23', empty='xám: trống',
+        big='mặt số 105 giờ', small='mặt số {} giờ', number='số', leaves='chia 7 dư',
+        boxes=[('Không ô nào hai số', 'nếu có, hiệu là bội của 15'), ('Ô nào cũng đầy', 'bao nhiêu số, bấy nhiêu ô'), ('Hàng cuối cho biết số', 'khi nhỏ hơn 3 · 5 · 7'), ('Hàng bốn, hàng sáu', 'có ô nhận hai số'),
                ('Đồng hồ nhỏ', 'thay cho đồng hồ lớn')]),
 }
 
@@ -138,7 +138,7 @@ def chain(t, num):
     spots = {'two': (240, 12), 'full': (240, 108), 'fix': (12, 204), 'spoil': (470, 12), 'clocks': (240, 204)}
     colour = {'two': BLUE, 'fix': ORANGE, 'clocks': ORANGE}
     chart(s, {k: (*spots[k], *box, colour.get(k)) for k, box in zip(spots, t['boxes'], strict=True)},
-          [('two', 'full'), ('full', 'fix'), ('full', 'clocks'), ('spoil', 'two', 'side')], w=215)
+          [('two', 'full'), ('full', 'fix'), ('full', 'clocks')], w=215)
     return s
 
 
