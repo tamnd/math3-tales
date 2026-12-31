@@ -13,7 +13,7 @@ Is there a good card among them, a card without four of a kind? For six guests o
 
 ## The stamp
 
-The hostess had a rubber stamp that showed a broken fork. Oliver proposed to mark the bad cards with it, one group of guests after the other.
+The hostess had a rubber stamp that showed a broken fork. Oliver proposed to mark the bad cards with it, one group of guests after the other. The lids stay closed, so this happens in thought only. We need not see the cards that get a stamp. It is enough to know how many there are.
 
 Take the group A, B, C, D. It has six lines. On how many cards are all six of them red? The six lines are fixed then, and the other nine may be red or blue. That gives $2^9=512$ cards. On another 512 cards all six are blue. So this group is one of a kind on $512+512=1024$ cards, and each of these gets one stamp.
 
@@ -33,7 +33,7 @@ cards have no stamp at all. On such a card no group of four has one colour. So g
 
 It is the old rule of the pigeons, read backwards. If there are more holes than pigeons, some hole stays empty.
 
-A card can have more than one stamp. The card with only red lines has all fifteen of them. So the number of bad cards is smaller than the number of stamps. A small program has gone through all cards of this example, against the rule of the house, and it found 10 284 bad ones. For our reason this number is not needed. The stamps count some cards twice or more often, and still they are too few.
+A card can have more than one stamp. The card with only red lines has all fifteen of them. So the number of bad cards is smaller than the number of stamps. A small program has gone through all cards of this example, against the rule of the house, and it found 10 284 bad ones. For our reason this number is not needed.
 
 ![Figure 3. Three of the cards: one without a stamp, one with a single stamp for the group A, B, C, D, and the one with fifteen stamps.](figs/03-en.svg)
 
@@ -45,10 +45,10 @@ A card can have more than one stamp. The card with only red lines has all fiftee
 | So some were clean. It can't be wrong,
 |     Though no one looked at any.
 |
-| "Which card is clean?" the printer cried.
-|     "I cannot say," said she,
-| "But there are more than stamps inside,
-|     And that's enough for me."
+| "Which one is clean?" the printer cried.
+|     The hostess shook her head.
+| "I know that there are some inside,
+|     And that's enough," she said.
 :::
 
 ## Shares are easier
@@ -66,7 +66,7 @@ So here is the rule for each party. Add the shares of all groups. If the sum is 
 
 With seven guests the sum is above 1. Now there are more stamps than cards, 2 293 760 on 2 097 152 cards. Does this mean that no good card exists? No, because many stamps can lie on the same card. The count simply says nothing. We know from the second Thursday that good plans exist for up to 17 guests.
 
-The last row is the most surprising one. The party is larger and so is the group that we fear, and the sum has become tiny. A group of ten has 45 lines, and for 45 lines it is a rare thing to have one colour. If all cards are equally likely and somebody draws one with closed eyes, he has a good plan almost always.
+The last row is the most surprising one. The party is larger and so is the group that we fear, and the sum has become tiny. A group of ten has 45 lines, and for 45 lines it is a rare thing to have one colour. There is only about one stamp for 272 695 cards. So if somebody draws a card with closed eyes, he has a good plan almost always.
 
 ## The city ball
 
@@ -74,19 +74,28 @@ The mayor had invited the whole city and the towns around it, and everybody had 
 
 First the share of one group. Forty guests have $\frac{40\cdot39}2=780$ lines. So the share is $2/2^{780}=1/2^{779}$.
 
-Then the number of groups. We choose the forty guests one after the other. Each time there are at most $2^{20}$ possibilities, so we get at most $(2^{20})^{40}=2^{800}$ lists. But the same forty guests stand in many lists, one for each order, and there are $40!=1\cdot2\cdot3\cdots40$ orders. So there are at most $2^{800}/40!$ groups.
+Then the number of groups. We choose the forty guests one after the other. Each time there are at most $2^{20}$ possibilities, so we get at most $(2^{20})^{40}$ lists. Forty times twenty factors 2 are 800 factors 2, so this is $2^{800}$. But the same forty guests stand in many lists, one for each order, and there are $40!=1\cdot2\cdot3\cdots40$ orders. So there are at most $2^{800}/40!$ groups.
 
 Now add up the shares, by multiplying the two:
 
 $$\frac{2^{800}}{40!}\cdot\frac1{2^{779}}=\frac{2^{21}}{40!}$$
 
-The top is $2^{21}=2\,097\,152$. The bottom is a product, and its first ten factors alone give 3 628 800. So the sum is less than 1. It is even less by far, since $40!$ has 48 digits. The number of stamps is so small beside the number of cards that nearly all plans are good.
+The top is $2^{21}=2\,097\,152$. The bottom is a product, and its first ten factors alone give 3 628 800. So the sum is less than 1. In fact it is tiny, since $40!$ has 48 digits. So there are very few stamps for so many cards, and nearly all plans are good.
 
 ![Figure 4. The count for the ball. The enormous powers of 2 cancel each other almost completely, and the 40! below the line decides.](figs/04-en.svg)
 
-The hostess wrote to the town hall that a good plan exists. It was the shortest letter of the season, and every word in it was true.
+The hostess wrote to the town hall that a good plan exists. It was the shortest letter of the season.
 
-Nothing in this calculation needs the number 40. If we fear $k$ of a kind, we take $2^{k/2}$ guests, or the whole number just below. For $k=40$ that is the million of the ball. The lists give $2^{k\cdot k/2}$, the share takes away nearly all of it, and $2^{1+k/2}/k!$ is left. For $k=3$ this is less than $6/6$. With each further step the top grows by less than the factor 2 and the bottom by at least the factor 4. So the sum stays below 1, and a party of this size is never enough to force $k$ of a kind:
+The same count works for other numbers. At the ball the fear was 40 of a kind and the party had $2^{20}$ guests, and 20 is half of 40. So for $k$ of a kind we take $2^{k/2}$ guests. If $k$ is odd, this means the square root of $2^k$, and we take the whole number just below it.
+
+| | The ball | Any $k$ |
+|---|---:|---:|
+| Guests | $2^{20}$ | $2^{k/2}$ |
+| Lists of $k$ guests, at most | $2^{40\cdot20}=2^{800}$ | $2^{k\cdot k/2}$ |
+| Share of one group | $2/2^{780}$ | $2/2^{k(k-1)/2}$ |
+| Sum of the shares, at most | $2\cdot2^{20}/40!$ | $2\cdot2^{k/2}/k!$ |
+
+In the last row 780 of the 800 factors 2 are gone, and 20 are left. In the same way $k(k-1)/2$ of the $k\cdot k/2$ factors are gone, and $k/2$ are left. Is the sum always below 1? For $k=3$ the top is $\sqrt{32}$, about 5.66, and the bottom is 6. For $k=4$ we have 8 and 24. If $k$ grows by 2, the top is doubled. The bottom gets two more factors, and each of them is at least 4. So the bottom stays larger, and a party of this size is never enough to force $k$ of a kind:
 
 $$R(k,k)>2^{k/2}\qquad(k\ge3)$$
 
@@ -107,11 +116,11 @@ In general $k-1$ clubs with $k-1$ members give a good plan for $(k-1)^2$ guests,
 | 20 of a kind | $19^2=361$ guests | $2^{10}=1024$ guests |
 | 40 of a kind | $39^2=1521$ guests | $2^{20}=1\,048\,576$ guests |
 
-![Figure 6. The clubs and the count. From 16 of a kind on, the count is ahead, and it does not wait for the clubs.](figs/06-en.svg)
+![Figure 6. The clubs and the count. From 16 of a kind on, the count is ahead.](figs/06-en.svg)
 
 Oliver had another idea. If nearly all plans are good, one can throw a coin for each line. The plan that comes out is good, almost certainly. But the town hall wants a plan that is certainly good. For that somebody would have to test all groups of forty, and their number has 193 digits. No quick way to do this is known.
 
-There are better rules than the clubs. But so far nobody has found a rule that writes down such plans for all $k$, for as many guests as the count allows, together with a proof that they are good. Nobody has shown that it is impossible, either. So the letter stayed as it was. Good plans exist, nearly every plan that one could draw is one of them, and nobody can hold one up and prove it.
+There are better rules than the clubs, and one of them was found as late as 2023. But at the end of 2026 we know of no quick rule that writes down such plans for all $k$, for as many guests as the count allows, together with a proof that they are good. We know of no proof that it is impossible, either. So the letter stayed as it was. Good plans for the ball exist, and nearly every plan is one of them. But the town hall got no plan that is known to be good.
 
 ## The road so far
 
@@ -157,6 +166,6 @@ How to read the signs: $\binom nk$ is the number of groups of $k$ among $n$ poin
 
 ## History notes
 
-**One hundred dollars for a rule.** Paul Erdős printed this proof in 1947. For many problems he offered prizes out of his own pocket, and here he offered 100 dollars. One gets them for a rule that writes down good plans whose number of guests grows by at least a fixed factor, a little larger than 1, each time the feared group grows by one. Peter Frankl and Richard Wilson found plans that are made from sets. Their number of guests grows faster than any fixed power of $k$, but more slowly than that. A survey of 2015 by David Conlon, Jacob Fox and Benny Sudakov describes the prize and says that an answer still seems to be a long way off.
+**One hundred dollars for a rule.** Paul Erdős printed this proof in 1947. For many problems he offered prizes out of his own pocket, and here he offered 100 dollars. One gets them for a rule that writes down a good plan for each $k$, and that multiplies the number of guests by at least $c$ whenever $k$ grows by 1. Here $c$ is a fixed number larger than 1, and 1.01 would do. Peter Frankl and Richard Wilson found plans that are made from sets. Their number of guests grows faster than $k^2$, $k^3$ or any other fixed power of $k$, but not as fast as the prize demands. A survey of 2015 by David Conlon, Jacob Fox and Benny Sudakov said that an answer seemed to be a long way off. In 2023 Xin Li found a rule with still more guests for large $k$. In December 2026 he wrote that these are the best plans known that can be written down, and they do not reach the goal either.
 
-*Source: D. Conlon, J. Fox and B. Sudakov, "Recent developments in graph Ramsey theory", in Surveys in Combinatorics 2015, arXiv:1501.02474.*
+*Source: D. Conlon, J. Fox and B. Sudakov, "Recent developments in graph Ramsey theory", in Surveys in Combinatorics 2015, arXiv:1501.02474, and X. Li, arXiv:2303.06802 (2023) and arXiv:2611.32086 (2026).*

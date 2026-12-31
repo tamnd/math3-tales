@@ -51,6 +51,8 @@ if __name__ == '__main__':
     # for each k: 2^(1 + k/2) < k!, tested as squares
     assert all(2 ** (2 + k) < factorial(k) ** 2 for k in range(3, 60))
     assert all(comb(2 * k - 2, k - 1) < 4 ** (k - 1) for k in range(2, 60))
+    # the steps for any k: 800 - 780 = 20, the square root of 32 is about 5.66, and 8 against 24
+    assert 40 * 20 - 780 == 20 and round(32**.5, 2) == 5.66 < factorial(3) and 2 * 2**2 == 8 < factorial(4) == 24
     # the clubs
     for k in (3, 4, 5):
         m, red = clubs(k)

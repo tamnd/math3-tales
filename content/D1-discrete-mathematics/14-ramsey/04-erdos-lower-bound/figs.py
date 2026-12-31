@@ -11,24 +11,24 @@ TEXT = {
         fixed=['6 lines: all red', '9 lines: free'], ways=['1 way', '2 · 2 · 2 · 2 · 2 · 2 · 2 · 2 · 2 = 512 ways'], blue='all blue: 512 more',
         cards='32 768 cards', stamps='15 360 stamps', left='17 408 cards without a stamp, or more',
         three=['no stamp', 'one stamp', 'fifteen stamps'],
-        ball=['lists of 40 guests', 'the share of one group', 'the sum is at most'], ball2=['each group stands in 40! lists', '780 lines, one colour', '7 digits above, 48 digits below'],
+        ball=['groups of 40, at most', 'the share of one group', 'the sum is at most'], ball2=['each group stands in 40! lists', '780 lines, one colour', '7 digits above, 48 digits below'],
         clubs='three clubs, three members each', show='clubs (can be shown)', count='count (exists)', fear='of a kind that we fear',
         road=[('Print all plans', '32 768 cards'), ('Stamp the bad ones', '1024 for each group'), ('Compare', 'fewer stamps than cards'),
               ('Use shares', 'a sum below 1'), ('A million guests', '40 of a kind avoided'), ('Good plans exist', 'and none is at hand')],
         titles=['Six guests: the six lines of the group A, B, C, D are red, the nine other lines are grey', 'Two bars: 32 768 cards and 15 360 stamps',
                 'Three cards with no stamp, one stamp and fifteen stamps', 'The three steps of the count for the city ball: 2 to the 800 over 40!, 1 over 2 to the 779, 2 to the 21 over 40!',
-                'Three clubs of three guests, red inside and blue dashed between the clubs', 'Bars for the clubs and for the count, for 4, 8, 12, 16 and 18 of a kind', 'Six steps from the cards to the city ball']),
+                'Three clubs of three guests, red inside and blue dashed between the clubs', 'Bars for the clubs and for the count, for 4, 8, 12, 16 and 20 of a kind', 'Six steps from the cards to the city ball']),
     'vi': dict(
         fixed=['6 nét: đều đỏ', '9 nét: tùy ý'], ways=['1 cách', '2 · 2 · 2 · 2 · 2 · 2 · 2 · 2 · 2 = 512 cách'], blue='đều xanh: thêm 512',
         cards='32 768 tấm thẻ', stamps='15 360 dấu', left='ít nhất 17 408 tấm thẻ không có dấu',
         three=['không có dấu', 'một dấu', 'mười lăm dấu'],
-        ball=['danh sách 40 khách', 'phần của một nhóm', 'tổng không vượt quá'], ball2=['mỗi nhóm có 40! danh sách', '780 nét cùng một màu', 'tử có 7 chữ số, mẫu có 48'],
-        clubs='ba câu lạc bộ, mỗi câu lạc bộ ba người', show='câu lạc bộ (đưa ra được)', count='phép đếm (chỉ biết là có)', fear='số người cùng kiểu mà ta sợ',
+        ball=['số nhóm, nhiều nhất là', 'tỉ lệ của một nhóm', 'tổng không vượt quá'], ball2=['mỗi nhóm đứng trong 40! danh sách', '780 nét cùng một màu', 'tử có 7 chữ số, mẫu có 48'],
+        clubs='ba câu lạc bộ, mỗi câu lạc bộ ba người', show='câu lạc bộ (vẽ ra được)', count='phép đếm (chỉ biết là có)', fear='số người cùng kiểu mà ta sợ',
         road=[('In mọi sơ đồ', '32 768 tấm thẻ'), ('Đóng dấu thẻ hỏng', 'mỗi nhóm 1024 dấu'), ('So sánh', 'dấu ít hơn thẻ'),
-              ('Tính bằng phần', 'tổng nhỏ hơn 1'), ('Một triệu khách', 'tránh được nhóm 40'), ('Có sơ đồ tốt', 'mà chưa ai cầm được')],
+              ('Tính bằng tỉ lệ', 'tổng nhỏ hơn 1'), ('Một triệu khách', 'tránh được nhóm 40'), ('Có sơ đồ tốt', 'mà chưa ai cầm được')],
         titles=['Sáu vị khách: sáu nét của nhóm A, B, C, D màu đỏ, chín nét còn lại màu xám', 'Hai thanh: 32 768 tấm thẻ và 15 360 dấu',
                 'Ba tấm thẻ: không có dấu, một dấu và mười lăm dấu', 'Ba bước của phép đếm cho vũ hội: 2 mũ 800 trên 40!, 1 trên 2 mũ 779, 2 mũ 21 trên 40!',
-                'Ba câu lạc bộ, mỗi câu lạc bộ ba người, bên trong nét đỏ, giữa các câu lạc bộ nét xanh đứt', 'Các cột của câu lạc bộ và của phép đếm, với 4, 8, 12, 16 và 18 người cùng kiểu', 'Sáu bước từ các tấm thẻ đến vũ hội thành phố']),
+                'Ba câu lạc bộ, mỗi câu lạc bộ ba người, bên trong nét đỏ, giữa các câu lạc bộ nét xanh đứt', 'Các cột của câu lạc bộ và của phép đếm, với 4, 8, 12, 16 và 20 người cùng kiểu', 'Sáu bước từ các tấm thẻ đến vũ hội thành phố']),
 }
 
 
@@ -137,8 +137,8 @@ def three_clubs(t):
 
 
 def race(t):
-    s, low, unit = Sheet(700, 330), 262, .42
-    for i, k in enumerate((4, 8, 12, 16, 18)):
+    s, low, unit = Sheet(700, 330), 262, .2
+    for i, k in enumerate((4, 8, 12, 16, 20)):
         x = 80 + 128 * i
         for dx, n, fill, line in ((0, (k - 1) ** 2, PALE, INK), (42, 2 ** (k // 2), BLUE, BLUE)):
             s.rect(x + dx, low - n * unit, 38, n * unit, fill, line, 1.5)
