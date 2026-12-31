@@ -6,23 +6,23 @@ from sums import MEASURED_35, MEASURED_42
 BRASS, GOOD, WOOD, RED = '#e3c26b', '#398d76', '#b9a27e', '#b5382c'
 TEXT = {
     'en': dict(
-        inside='the foundry', yard='the yard', goes='and so on', pieces=['less or equal', 'follows from', 'divides'], end='the end', cond='the condition', made='m ≤ n', given='m ∣ n',
+        inside='the foundry', yard='the yard', goes='and so on', pieces=['less or equal', 'follows from', 'divides'], end='the conclusion', cond='the condition', made='m ≤ n', given='m ∣ n',
         three='12 = 3 · 4', zero='0 = 5 · 0', small='3 is at most 12', big='5 is not at most 0', goal='your goal', ways=['guess the name', 'ask exact?', 'the catalogue', 'search by form'], card='a card', test='#check', own='prove it yourself',
         none='no card', card6='If p is a prime and divides a power of m,', card7='then p divides m.', put=['p = 2', 'm = a', 'second power'], c1='2 is a prime', c2='2 divides a²', line5='line 5', line6='line 6: 2 divides a', cardprime='a card of its own',
-        jugs=['3 and 5', '4 and 2'], left='what can be left over', page=['5 a² even', '6 a even', '8 b² even', '9 b even', '10 against 2'], big6='p prime, p ∣ mⁿ: then p ∣ m', two='2 is a prime', ch='Chapters 8 and 9', bolt='first bolt: back', shut='second bolt: shut',
+        jugs=['3 and 5', '4 and 2'], left='what can be left over', page=['5 a² even', '6 a even', '7 a = 2c', '8 b² = 2c²', '9 b even', '10 against line 2'], big6='p prime, p ∣ mⁿ: then p ∣ m', two='2 is a prime', ch='the jugs of Chapter 8', bolt='first bolt: back', shut='second bolt: shut',
         titles=['A drawer that comes out under the small window and goes through the door and across the yard, with the cat in it and Oliver at a distance',
-                'The name le_of_dvd in three pieces, with an arrow from the condition to the end', 'On the left twelve dots in four groups of three, on the right an empty row beside a bar of length five',
-                'A goal with four ways to a card, and a fifth way for the case that there is none', 'A card with three places filled in; two conditions go in at the bottom and line 6 comes out at the top',
-                'The amounts from 1 to 8 for the jugs 3 and 5 and for the jugs 4 and 2', 'Lines 6 and 9 lie on the card, and the card lies on two reasons. Beside it one bolt is back and one is shut']),
+                'The name le_of_dvd in three pieces, with an arrow from the condition to the conclusion', 'On the left twelve dots in four groups of three, on the right a point at 0 and a bar of length five on a line',
+                'A goal, four ways to a card with a red arrow from each to the next, and a fifth way after the last', 'A card with three places filled in; two conditions go in at the bottom and line 6 comes out at the top',
+                'The amounts from 1 to 8 for the jugs 3 and 5 and for the jugs 4 and 2', 'Lines 6 and 9 lie on the card and on the fact that 2 is a prime. Beside it one bolt is back and one is shut']),
     'vi': dict(
-        inside='xưởng đúc', yard='sân', goes='và cứ thế', pieces=['nhỏ hơn hoặc bằng', 'suy ra từ', 'là ước của'], end='nơi cần tới', cond='điều kiện', made='m ≤ n', given='m ∣ n',
+        inside='xưởng đúc', yard='sân', goes='và cứ thế', pieces=['nhỏ hơn hoặc bằng', 'suy ra từ', 'là ước của'], end='kết luận', cond='điều kiện', made='m ≤ n', given='m ∣ n',
         three='12 = 3 · 4', zero='0 = 5 · 0', small='3 không lớn hơn 12', big='5 lớn hơn 0', goal='đích của bạn', ways=['đoán tên', 'hỏi exact?', 'xem danh mục', 'tìm theo dạng'], card='một tấm thẻ', test='#check', own='tự chứng minh',
         none='không có thẻ', card6='Nếu p là số nguyên tố và là ước của một lũy thừa của m', card7='thì p là ước của m.', put=['p = 2', 'm = a', 'lũy thừa bậc hai'], c1='2 là số nguyên tố', c2='2 là ước của a²', line5='dòng 5', line6='dòng 6: 2 là ước của a', cardprime='có thẻ riêng',
-        jugs=['3 và 5', '4 và 2'], left='lượng nước đong được', page=['5 a² chẵn', '6 a chẵn', '8 b² chẵn', '9 b chẵn', '10 trái với 2'], big6='p nguyên tố, p ∣ mⁿ thì p ∣ m', two='2 là số nguyên tố', ch='Chương 8 và 9', bolt='then thứ nhất: đã mở', shut='then thứ hai: còn đóng',
+        jugs=['3 và 5', '4 và 2'], left='lượng nước đong được', page=['5 a² chẵn', '6 a chẵn', '7 a = 2c', '8 b² = 2c²', '9 b chẵn', '10 trái với dòng 2'], big6='p nguyên tố, p ∣ mⁿ thì p ∣ m', two='2 là số nguyên tố', ch='hai chiếc bình ở Chương 8', bolt='then thứ nhất: đã mở', shut='then thứ hai: còn đóng',
         titles=['Ngăn kéo thò ra dưới ô cửa nhỏ, đi qua cửa xưởng rồi băng qua sân, con mèo ngồi trong đó và Oliver ở đằng xa',
-                'Cái tên le_of_dvd tách làm ba mảnh, mũi tên đi từ điều kiện tới nơi cần tới', 'Bên trái là mười hai chấm chia thành bốn nhóm ba, bên phải là một hàng trống cạnh một thanh dài năm',
-                'Một cái đích với bốn cách tìm thẻ, và cách thứ năm khi không có thẻ', 'Tấm thẻ với ba chỗ đã điền; hai điều kiện đi vào từ dưới và dòng 6 đi ra phía trên',
-                'Các lượng từ 1 đến 8 với hai bình 3 và 5, và với hai bình 4 và 2', 'Dòng 6 và dòng 9 nằm trên tấm thẻ, tấm thẻ nằm trên hai lý do. Bên cạnh, một then đã mở và một then còn đóng']),
+                'Cái tên le_of_dvd tách làm ba mảnh, mũi tên đi từ điều kiện tới kết luận', 'Bên trái là mười hai chấm chia thành bốn nhóm ba, bên phải là một điểm ở số 0 và một thanh dài năm trên trục số',
+                'Một cái đích, bốn cách tìm thẻ có mũi tên đỏ từ cách này sang cách sau, và cách thứ năm sau cùng', 'Tấm thẻ với ba chỗ đã điền; hai điều kiện đi vào từ dưới và dòng 6 đi ra phía trên',
+                'Các lượng từ 1 đến 8 với hai bình 3 và 5, và với hai bình 4 và 2', 'Dòng 6 và dòng 9 nằm trên tấm thẻ và trên điều 2 là số nguyên tố. Bên cạnh, một then đã mở và một then còn đóng']),
 }
 
 
@@ -85,10 +85,13 @@ def small_print(t, num):
     s.text(177, 146, t['three'], bold=True, size=18)
     s.text(177, 178, t['small'], GOOD, bold=True)
     s.line(362, 16, 362, 192, GREY, 1.4, '5 5')
-    s.line(420, 24, 420, 56, INK, 2.4)
-    s.text(406, 47, '0', bold=True, at='end')
-    s.rect(420, 74, 120, 32, '#fff', RED, 2.4, r=8)
-    s.text(480, 96, '5', RED, bold=True)
+    s.line(410, 84, 660, 84, INK, 2)
+    for i in range(6):
+        s.line(430 + i * 40, 79, 430 + i * 40, 89, INK, 1.8)
+        s.text(430 + i * 40, 110, i, bold=i in (0, 5))
+    s.dot(430, 84, BLUE, 7)
+    s.rect(430, 24, 200, 32, '#fff', RED, 2.4, r=8)
+    s.text(530, 46, '5', RED, bold=True)
     s.text(530, 146, t['zero'], bold=True, size=18)
     s.text(530, 178, t['big'], RED, bold=True)
     return s
@@ -98,24 +101,24 @@ def ways(t, num):
     s = Sheet(700, 330)
     s.rect(270, 12, 160, 40, '#fff', ORANGE, 2.6, r=8)
     s.text(350, 38, t['goal'], ORANGE, bold=True)
+    s.path('M268 32L78 32L78 84', stroke=INK, width=2)
+    s.poly([(78, 92), (72, 82), (84, 82)], INK, INK)
     for i, words in enumerate(t['ways']):
-        x = 12 + i * 172
-        s.line(350, 54, x + 80, 92, INK, 1.8)
-        s.rect(x, 94, 160, 44, SAND, INK, 1.8, r=8)
-        s.text(x + 80, 122, words, bold=True, size=15)
-        s.line(x + 80, 140, 200 + i * 10, 194, GOOD, 1.8)
+        x = 8 + i * 181
+        s.rect(x, 94, 140, 44, SAND, INK, 1.8, r=8)
+        s.text(x + 70, 122, words, bold=True, size=15)
+        s.line(x + 70, 140, 180 + i * 24, 194, GOOD, 1.8)
+        if i < 3:
+            s.arrow(x + 143, 116, x + 178, 116, RED, 2.4)
     s.rect(130, 196, 170, 44, BRASS, INK, 2, r=5)
     s.text(215, 224, t['card'], bold=True)
     s.arrow(215, 242, 215, 276, GOOD, 2.4)
     s.rect(150, 280, 130, 36, '#fff', GOOD, 2.2, r=8)
     code(s, 215, 304, t['test'])
-    s.path('M612 140L612 214L548 214', stroke=RED, width=2.2)
-    s.poly([(540, 214), (550, 208), (550, 220)], RED, RED)
-    s.text(622, 190, t['none'], RED, bold=True, at='start' if t['none'] == 'no card' else 'middle', size=14) if t['none'] == 'no card' else s.text(604, 170, t['none'], RED, bold=True, at='end', size=14)
-    s.rect(366, 194, 172, 40, '#fff', RED, 2.2, r=8)
-    s.text(452, 220, t['own'], RED, bold=True)
-    s.path('M452 236L452 298L294 298', stroke=GOOD, width=2, )
-    s.poly([(286, 298), (296, 292), (296, 304)], GOOD, GOOD)
+    s.arrow(630, 140, 630, 232, RED, 2.4)
+    s.text(620, 204, t['none'], RED, bold=True, at='end', size=15)
+    s.rect(500, 236, 190, 42, '#fff', RED, 2.2, r=8)
+    s.text(595, 262, t['own'], RED, bold=True)
     return s
 
 
@@ -160,24 +163,28 @@ def jugs(t, num):
 
 def paid(t, num):
     s = Sheet(700, 400)
-    spots = {0: (20, 236), 1: (20, 156), 2: (250, 236), 3: (250, 156), 4: (135, 40)}
-    for i, (x, y) in spots.items():
-        s.rect(x, y, 150, 38, BRASS, INK, 1.8, r=5)
-        s.text(x + 75, y + 25, t['page'][i], bold=True)
-    s.arrow(95, 154, 175, 84, INK, 2)
-    s.arrow(325, 154, 245, 84, INK, 2)
-    s.arrow(95, 234, 95, 198, INK, 2)
-    s.arrow(325, 234, 325, 198, INK, 2)
-    s.rect(72, 304, 276, 38, '#fffdf6', GOOD, 2.6, r=6)
-    s.text(210, 329, t['big6'], GOOD, bold=True, size=15)
-    s.path('M72 322C10 316 2 214 14 184', stroke=GOOD, width=2.4)
-    s.poly([(18, 177), (8, 185), (20, 189)], GOOD, GOOD)
-    s.path('M348 322C416 316 420 214 407 184', stroke=GOOD, width=2.4)
-    s.poly([(403, 177), (401, 189), (413, 185)], GOOD, GOOD)
-    s.arrow(172, 190, 246, 236, INK, 2)
-    for x, words in ((120, t['two']), (300, t['ch'])):
-        s.arrow(x, 364, x, 346, INK, 2)
-        s.text(x, 384, words, GREY, bold=True, size=15)
+    spots = ((36, 246, 104), (36, 166, 104), (158, 206, 104), (280, 246, 104), (280, 166, 104), (115, 30, 190))
+    for (x, y, w), words in zip(spots, t['page'], strict=True):
+        s.rect(x, y, w, 38, BRASS, INK, 1.8, r=5)
+        s.text(x + w / 2, y + 25, words, bold=True, size=16)
+    s.arrow(80, 164, 145, 74, INK, 2)
+    s.arrow(340, 164, 275, 74, INK, 2)
+    s.arrow(100, 244, 100, 208, INK, 2)
+    s.arrow(320, 244, 320, 208, INK, 2)
+    s.arrow(128, 206, 154, 218, INK, 2)
+    s.arrow(264, 236, 279, 250, INK, 2)
+    s.rect(140, 118, 140, 32, '#fff', GOOD, 2.2, r=6)
+    s.text(210, 139, t['two'], GOOD, bold=True, size=14)
+    s.arrow(150, 152, 129, 172, GOOD, 2.2)
+    s.arrow(270, 152, 291, 172, GOOD, 2.2)
+    s.rect(72, 312, 276, 38, '#fffdf6', GOOD, 2.6, r=6)
+    s.text(210, 337, t['big6'], GOOD, bold=True, size=15)
+    s.path('M72 331L16 331L16 185L26 185', stroke=GOOD, width=2.4)
+    s.poly([(34, 185), (24, 179), (24, 191)], GOOD, GOOD)
+    s.path('M348 331L404 331L404 185L394 185', stroke=GOOD, width=2.4)
+    s.poly([(386, 185), (396, 179), (396, 191)], GOOD, GOOD)
+    s.arrow(210, 372, 210, 354, INK, 2)
+    s.text(210, 390, t['ch'], GREY, bold=True, size=15)
     s.line(440, 20, 440, 385, GREY, 1.4, '5 5')
     s.rect(470, 40, 100, 330, '#3d3630', INK, 2)
     s.rect(610, 40, 70, 330, '#8d8579', INK, 2)

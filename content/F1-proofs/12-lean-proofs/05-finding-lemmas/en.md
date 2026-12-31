@@ -27,11 +27,11 @@ It can be read, because each piece is short for a sign.
 | `pow` | $a^n$ | power |
 | `of` | | follows from |
 
-The name begins with the end. First comes what the card claims, then the word `of`, and then what it wants from you. So `le_of_dvd` says: "less or equal" follows from "divides". Alice guessed the rest. If $m$ divides $n$, then $m\le n$, as $3$ divides $12$ and is not larger than $12$. A divisor is never larger than its number.
+A name says the conclusion first and the conditions after it. The **conclusion** is what the card claims. Then comes the word `of`, and then the **conditions**, that is, what the card wants from you. So `le_of_dvd` says: "less or equal" follows from "divides". Alice guessed the rest. If $m$ divides $n$, then $m\le n$, as $3$ divides $12$ and is not larger than $12$.
 
-![Figure 2. The name of a card, taken apart. It begins with the place that you want to reach.](figs/02-en.svg)
+![Figure 2. The name of a card, taken apart. It begins with the conclusion.](figs/02-en.svg)
 
-You may wonder why the cards are not named after the people who made them. But you do not come to the drawer with a person in your hand. You come with a goal, and you look for the end of a card that fits it.
+You may wonder why the cards are not named after the people who made them. But when you come to the drawer you do not know who made your card. You know your goal, and you look for a card with this conclusion.
 
 ::: {.verse}
 **How to Name a Card**
@@ -43,8 +43,8 @@ You may wonder why the cards are not named after the people who made them. But y
 |
 | Then put an OF, and after that
 |     The things it needs to start.
-| So every name says what is meant,
-|     And none is learnt by heart.
+| With such a rule you find your way,
+|     And nothing's learnt by heart.
 |
 | And if the drawer has no such card,
 |     Then prove it, line by line,
@@ -56,9 +56,9 @@ You may wonder why the cards are not named after the people who made them. But y
 
 The keeper took his thumb away. The card said a little more than Alice had guessed. It spoke of whole numbers $m$ and $n$, and it asked for two things: that $m$ divides $n$, and that $n$ is larger than $0$. The name had left the second one out, as names often do.
 
-Oliver, who was on his way back along the drawer, called out that this was fussy. But try it without the second condition. The number $5$ divides $0$, because $0=5\cdot0$. And $5$ is not less than or equal to $0$. So without the condition the card would claim something false, and a drawer with one false card in it is worth nothing, because you would not know which one it is.
+Oliver, who was on his way back along the drawer, called out that this was fussy. But try it without the second condition. The number $5$ divides $0$, because $0=5\cdot0$. And $5$ is not less than or equal to $0$. So without the condition the card would claim something false, and from one false card a false claim can be cast.
 
-![Figure 3. Twelve is made of threes, and none of them is longer than 12. Nothing at all is made of no fives.](figs/03-en.svg)
+![Figure 3. Four bars of 3 make 12, and a bar of 3 is not longer than 12. No bar of 5 at all makes 0, so 5 divides 0, but 5 is larger than 0.](figs/03-en.svg)
 
 You can ask for any card by its name. The order is `#check`, and the clerk then shows what is written on it. If there is no card with this name, he says so.
 
@@ -68,11 +68,11 @@ You can ask for any card by its name. The order is `#check`, and the clerk then 
 #check @Nat.exists_infinite_primes
 ```
 
-The word before the first dot says in which part of the drawer the card lies, and `Nat` is the part for the whole numbers from $0$ on. The first card says that a prime is at least $2$. The second is our card with the small print. (The sign `@` asks for the whole card, with the pieces that are otherwise left out.) The third says that for each $n$ there is a prime which is at least $n$, so the primes never come to an end.
+The word before the first dot says in which part of the drawer the card lies, and `Nat` is the part for the whole numbers from $0$ on. The first card says that a prime is at least $2$. The second is our card with the small print. (The sign `@` asks to see all its letters, also those that the clerk fills in by himself when the card is used.) The third says that for each $n$ there is a prime which is at least $n$, so the primes never come to an end.
 
 ## Four ways to a card
 
-Oliver came back with cobwebs on his hat, and he tried the direct way. He wrote on a slip *something about squares, please*, and pushed it through the slot. The clerk said "No". That was fair. Thousands of cards have something about squares on them, and the clerk does not know what you have in mind.
+Oliver came back with cobwebs in his hair, and he tried the direct way. He wrote on a slip *something about squares, please*, and pushed it through the slot. The clerk said "No". That was fair. Thousands of cards have something about squares on them, and the clerk does not know what you have in mind.
 
 There are four ways that lead to a card, and each asks something else of you.
 
@@ -83,23 +83,22 @@ There are four ways that lead to a card, and each asks something else of you.
 | Walk through the catalogue | the subject, and an hour | you do not know where the subject lies |
 | Search by the form of the claim, or in plain words | the claim with gaps in it | it brings many cards, and you must read them |
 
-The second way is the strangest, because there you put a question mark in the place of a reason. The clerk goes through the drawer and looks for a card whose end is your goal and whose conditions lie in your tray HAVE.
+The second way needs a new word. The order `exact`, with a card behind it, says: here is exactly what I owe. With a question mark in place of the card, the clerk has to find the card himself. He goes through the drawer and looks for one whose conclusion is your goal and whose conditions lie in your tray HAVE.
 
 ```lean
 example (p : ℕ) (hp : p.Prime) : 2 ≤ p := by exact?
 example (a b : ℕ) (h : a ∣ b) (hb : 0 < b) : a ≤ b := by exact?
-example (x y : ℝ) : |x + y| ≤ |x| + |y| := by exact?
 ```
 
-To the first question he answers with the card `Nat.Prime.two_le`, and to the second with `Nat.le_of_dvd`. Alice noticed that both conditions were on the second plate, `h` and `hb`. Without `hb` the claim is false for $b=0$, and then there is no card to find. The third question is about all the numbers on a line, `ℝ`, and the bars mean the distance from $0$. For $x=-2$ and $y=3$ it says that $1\le2+3$. The clerk knows this one as `abs_add_le`.
+Read aloud, the first plate says: let $p$ be a whole number, and let it be a prime (`p.Prime`, and this fact is called `hp`). Then $2\le p$. The clerk answers with the card `Nat.Prime.two_le`. The second plate says: if $a$ divides $b$ and $0<b$, then $a\le b$. He answers with `Nat.le_of_dvd`. Alice noticed that both conditions were on this plate, `h` and `hb`. Without `hb` the claim is false for $b=0$, and then there is no card to find.
 
-It can take him a minute or more, for he does walk through the whole drawer. And he compares, but he does not think along. If your goal is turned round, or is a little less than what a card says, he may walk past the right one.
+It can take him a minute or more, for he does walk through the whole drawer. And he only compares. If your goal is turned round, or is a little less than what a card says, he may walk past the right one.
 
-![Figure 4. From a goal to a card. If one way fails, the next one is still open, and the last one always is.](figs/04-en.svg)
+![Figure 4. From a goal to a card. If a way fails, the red arrow leads to the next one. If they all fail, you try to prove the claim yourself.](figs/04-en.svg)
 
 ## The card for line 6
 
-Alice tried the first way. The goal of line 6 was: $2$ divides $a$. It had to follow from: $2$ divides $a^2$, and this is a power. She put the pieces in a row, the end first, and got `dvd_of_dvd_pow`. "Divides, from divides a power," she read, and Oliver ran along the cards for the primes and held it up.
+Alice tried the first way. The goal of line 6 was: $2$ divides $a$. It had to follow from: $2$ divides $a^2$, and this is a power. She put the pieces in a row, the conclusion first, and got `dvd_of_dvd_pow`. "Divides, from divides a power," she read. But in which part of the drawer? The page on the gate speaks of $2$, which is a prime, so Oliver ran along to the part `Nat.Prime`, and there it was: `Nat.Prime.dvd_of_dvd_pow`.
 
 *If p is a prime, and p divides a power of m, then p divides m.*
 
@@ -115,11 +114,11 @@ It said much more than they had asked for. They wanted to know something about $
 
 Oliver read the card again and stopped at the word *prime*. The day before, on the ladder, they had put $4$ in place of $2$, and the page had broken on this very rung. Now they saw why. The number $4$ divides $2^2$ and does not divide $2$, and $4$ is not a prime. The page on the gate had never said that it used this about the number $2$. The card says it.
 
-And what does a prime have to do with it? The clerk would not tell them, but Chapter 8 has two jugs that help. Take $p=3$ and $a=5$. The prime $3$ has only the divisors $1$ and $3$, and $3$ does not divide $5$. So $3$ and $5$ have only the divisor $1$ in common, and two such jugs can measure out $1$ litre: $2\cdot3-5=1$. Now take everything five times.
+And what does a prime have to do with it? Two jugs from Chapter 8 help here. Take $p=3$ and $a=5$. The prime $3$ has only the divisors $1$ and $3$, and $3$ does not divide $5$. So $3$ and $5$ have only the divisor $1$ in common, and two such jugs can measure out $1$ litre: $2\cdot3-5=1$. Now take everything five times.
 
 $$2\cdot3\cdot5-5\cdot5=5$$
 
-If $3$ divided $5\cdot5$, then it would divide both pieces on the left, and so also the $5$ on the right. It does not. So $3$ does not divide $5\cdot5$ either. The same can be said of each prime $p$ and each $a$ that $p$ does not divide, for the two of them can always measure out $1$. That is what we take from Chapter 8 on trust. For higher powers one takes the step again. But with $4$ and $2$ it goes wrong at the start. All that these two jugs can measure is $2$, $4$, $6$ and so on, and never $1$.
+If $3$ divided $5\cdot5$, then it would divide both pieces on the left, and so also the $5$ on the right. It does not. So $3$ does not divide $5\cdot5$ either. The same can be said of each prime $p$ and each $a$ that $p$ does not divide, for the two of them can always measure out $1$. That is what we take from Chapter 8 on trust. For the next power take everything $25$ times: $2\cdot3\cdot25-5\cdot25=25$. If $3$ divided $5\cdot25$, which is $5^3$, it would divide $25$, and we have just seen that it does not. So one goes on from power to power. But with $4$ and $2$ it goes wrong at the start. All that these two jugs can measure is $2$, $4$, $6$ and so on, and never $1$.
 
 ![Figure 6. Jugs of 3 and 5 can leave 1. Jugs of 4 and 2 leave only even amounts.](figs/06-en.svg)
 
@@ -133,7 +132,7 @@ Oliver knew now why the drawer was so long. At the far end, behind the pump, he 
 
 ## The road so far
 
-![Figure 7. The debt is paid. Lines 6 and 9 rest on the card, and the card rests on what was proved before it. One bolt is back.](figs/07-en.svg)
+![Figure 7. The debt is paid. Lines 6 and 9 rest on the card and on the fact that 2 is a prime. One bolt is back.](figs/07-en.svg)
 
 They laid the card on the plate where the word `sorry` had been, once for $a$ and once for $b$, and pushed the plate through the slot. The grey sleeve took its time over it. Then the voice said "Yes", and no red ticket came with it.
 
@@ -161,7 +160,7 @@ How to read the signs: $p\mid m$ says "$p$ divides $m$", and $4\nmid2$ says "$4$
 |---|---|---|
 | A name made from the claim | A thumb over the text of a card | Guess a name that nobody told me |
 | Conditions | $5$ divides $0$, and is not at most $0$ | Know what a card wants before I use it |
-| `exact?` | A question mark in the place of a reason | Let the clerk look for a card that fits just so |
+| `exact?` | A question mark in the place of a card | Let the clerk look for a card that fits just so |
 | A lemma for more than I need | Each prime and each power | Put in my own numbers |
 | No card | Empty cards at the far end | Prove it once, use it many times |
 

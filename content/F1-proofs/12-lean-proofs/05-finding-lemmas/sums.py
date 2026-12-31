@@ -22,5 +22,5 @@ if __name__ == '__main__':
     assert divides(4, 2 * 2) and not divides(4, 2) and divides(6, 12) and divides(9, 3 * 3) and not divides(9, 3)
     assert divides(6, 6 ** 2) and all(divides(6, m) for m in range(200) if divides(6, m * m))
     assert all((2 * c) ** 2 == 4 * c * c and (3 * c) ** 2 == 9 * c * c for c in range(50))
-    assert all(abs(x + y) <= abs(x) + abs(y) for x in range(-20, 20) for y in range(-20, 20)) and 5 == abs(-2 - 3) == 2 + 3 and abs(-2 + 3) == 1
+    assert 2 * 3 * 25 - 5 * 25 == 25 and not divides(3, 5 ** 3)
     print('F1 12.5: all numbers of the tale are right')
