@@ -19,7 +19,7 @@ The keeper put the chisel down again. In forty years she had never carved a numb
 
 ## Ten ways down
 
-Mathematicians call this stair **Pascal's triangle**, and its numbers are the **binomial coefficients**. In F1 Chapter 7 the two had met its first steps, when they sawed up an ice cube and multiplied $a+b$ by itself. There it was a table for calculating. The keeper knew a simpler story about it. "The number says how many ways lead down to the stone," she said. "I sweep them all."
+Mathematicians call this stair **Pascal's triangle**, and its numbers are the **binomial coefficients**. In F1 Chapter 7 the two had met the top of it, as a small triangle of stones on a landing. The cat Euclid went down over it every evening, and each number counted his ways. "It is no different here," said the keeper. "The number says how many ways lead down to the stone. I sweep them all."
 
 A **way** starts on the top stone. It goes down with one hop from each step to the next, and never up. The keeper calls the top step number $0$, because you stand there after $0$ hops. The bare stone is on step $5$, so each way to it has five hops. She counts the places on a step from the left, and she begins with $0$ here too. Then the place tells you how many of your hops went to the right. The bare stone is at place $2$.
 

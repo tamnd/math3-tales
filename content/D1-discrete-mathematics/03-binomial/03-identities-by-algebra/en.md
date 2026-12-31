@@ -17,7 +17,7 @@ Alice had come with a question. She wanted to add up a whole step without lookin
 
 ## Four rowers write a formula
 
-In F1 Chapter 7 the two had multiplied out powers such as $(a+b)^3$. The line on the slate is of the same kind. It is $(1+x)^4$, a product of four brackets, and in the fourth step the rowers from the quay can help to see why. Give each of the rowers A, B, C and D one bracket $(1+x)$. If a rower stays on the quay, he takes the $1$ out of his bracket. If he goes in the boat, he takes the $x$. Then all four multiply what they have taken.
+In F1 Chapter 7 the two had multiplied out powers such as $(a+b)^4$. The line on the slate is of the same kind. It is $(1+x)^4$, a product of four brackets, and in the fourth step the rowers from the quay can help to see why. Give each of the rowers A, B, C and D one bracket $(1+x)$. If a rower stays on the quay, he takes the $1$ out of his bracket. If he goes in the boat, he takes the $x$. Then all four multiply what they have taken.
 
 ![Figure 1. The crew BD takes x twice, so it gives x². Six crews do that, and so x² gets the number 6.](figs/01-en.svg)
 

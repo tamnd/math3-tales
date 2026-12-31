@@ -19,7 +19,7 @@ Bà cụ lại hạ cái đục xuống. Bốn mươi năm nay bà chưa từng 
 
 ## Mười đường xuống
 
-Các nhà toán học gọi bậc thang này là **tam giác Pascal**, và các con số trên đó là **hệ số nhị thức**. Ở chương 7 của tập F1, hai bạn đã gặp mấy bậc đầu tiên, hồi cưa khối nước đá và nhân $a+b$ với chính nó. Khi ấy đó là một cái bảng để tính. Bà cụ thì biết một câu chuyện giản dị hơn. "Con số cho biết có bao nhiêu đường dẫn xuống viên đá," bà nói. "Đường nào bà cũng quét."
+Các nhà toán học gọi bậc thang này là **tam giác Pascal**, và các con số trên đó là **hệ số nhị thức**. Ở chương 7 của tập F1, hai bạn đã gặp phần đầu của tam giác này, xếp bằng mấy phiến đá nhỏ trên một chiếu nghỉ. Tối nào chú mèo Euclid cũng đi xuống qua đó, và mỗi con số đếm các đường đi của chú. "Ở đây cũng thế thôi," bà cụ nói. "Con số cho biết có bao nhiêu đường dẫn xuống viên đá. Đường nào bà cũng quét."
 
 Một **đường xuống** xuất phát từ viên đá trên cùng. Mỗi cú nhảy đưa ta từ một bậc xuống bậc ngay dưới, không bao giờ nhảy lên. Bậc trên cùng được bà cụ gọi là bậc $0$, vì đứng ở đó khi chưa nhảy cú nào. Viên đá trống nằm ở bậc $5$, nên đường nào tới đó cũng gồm năm cú nhảy. Các vị trí trên một bậc thì bà đếm từ trái sang, và cũng đếm từ $0$. Nhờ vậy, vị trí cho biết ta đã nhảy sang phải mấy lần. Viên đá trống ở vị trí $2$.
 

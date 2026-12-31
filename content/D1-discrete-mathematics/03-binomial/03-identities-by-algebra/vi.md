@@ -17,7 +17,7 @@ Alice mang theo một câu hỏi. Cô muốn cộng cả một bậc mà không 
 
 ## Bốn tay chèo viết một công thức
 
-Ở chương 7 của tập F1, hai bạn đã nhân hết những lũy thừa như $(a+b)^3$. Dòng chữ trên bảng cũng thuộc loại ấy. Đó là $(1+x)^4$, tích của bốn dấu ngoặc, và ở bậc thứ tư thì các tay chèo trên bến giúp ta thấy vì sao. Hãy phát cho mỗi tay chèo A, B, C, D một dấu ngoặc $(1+x)$. Ai ở lại trên bến thì lấy số $1$ trong dấu ngoặc của mình. Ai xuống thuyền thì lấy chữ $x$. Rồi cả bốn nhân những thứ vừa lấy với nhau.
+Ở chương 7 của tập F1, hai bạn đã nhân hết những lũy thừa như $(a+b)^4$. Dòng chữ trên bảng cũng thuộc loại ấy. Đó là $(1+x)^4$, tích của bốn dấu ngoặc, và ở bậc thứ tư thì các tay chèo trên bến giúp ta thấy vì sao. Hãy phát cho mỗi tay chèo A, B, C, D một dấu ngoặc $(1+x)$. Ai ở lại trên bến thì lấy số $1$ trong dấu ngoặc của mình. Ai xuống thuyền thì lấy chữ $x$. Rồi cả bốn nhân những thứ vừa lấy với nhau.
 
 ![Hình 1. Đội BD lấy x hai lần nên cho x². Có sáu đội như thế, vì vậy trước x² là số 6.](figs/01-vi.svg)
 
