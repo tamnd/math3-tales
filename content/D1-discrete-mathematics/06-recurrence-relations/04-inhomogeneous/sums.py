@@ -1,63 +1,42 @@
-"""The numbers of D1 6.4, worked out again."""
-from itertools import combinations
+"""The numbers of D1 6.4: a pile that doubles and gets something extra, the yard that owes a stone, and guesses of the right shape."""
+from fractions import Fraction
 
 
-def path(n):
-    """The path after n days: yesterday, one new stone, yesterday again."""
-    return [] if n == 0 else [*path(n-1), n, *path(n-1)]
+def pile(first, extra, days, factor=2):
+    """The stones on day 1, 2, 3, ...: each day the factor times the day before, and the extra of the day."""
+    row = [first]
+    for day in range(2, days + 1):
+        row.append(factor * row[-1] + extra(day))
+    return row
 
 
-def tower(n, a=0, b=1, c=2):
-    """The discs that move, in turn, for a tower of n discs from a to c."""
-    return [] if n == 0 else [*tower(n-1, a, c, b), n, *tower(n-1, b, a, c)]
+ONE = pile(1, lambda n: 1, 12)
+FOUR = pile(4, lambda n: 1, 12)
+LINE = pile(1, lambda n: n, 12)
+PIECES = [1]
+for _n in range(1, 13):
+    PIECES.append(PIECES[-1] + _n)
 
-
-def shortest(n, slow=False):
-    """The fewest moves for n discs, found by a search and not by a formula. Slow: only to the peg next to it."""
-    start, goal, seen, layer, k = (0,)*n, (2,)*n, {(0,)*n}, [(0,)*n], 0
-    assert start in seen
-    while goal not in seen:
-        new = []
-        for s in layer:
-            for d in range(n):
-                if s[d] in s[:d]: continue  # a smaller disc lies on it
-                for t in range(3):
-                    if t == s[d] or t in s[:d] or slow and abs(t-s[d]) != 1: continue
-                    q = (*s[:d], t, *s[d+1:])
-                    if q not in seen: seen.add(q); new.append(q)
-        layer, k = new, k+1
-    return k
-
-
-days = [len(path(n)) for n in range(1, 7)]
-assert days == [1, 3, 7, 15, 31, 63] and all(x == 2**n-1 for n, x in enumerate(days, 1))
-assert all(path(n) == path(n)[::-1] == tower(n) for n in range(1, 9))
-assert path(3) == [1, 2, 1, 3, 1, 2, 1] and [x+1 for x in days] == [2, 4, 8, 16, 32, 64]
-assert [path(5).count(c) for c in range(1, 6)] == [16, 8, 4, 2, 1] and days[4]-days[3] == 16 > days[3]
-assert days[4]+1 == 32 and all(x % 2 for x in days) and 2*-1+1 == -1
-# Oliver's row: he fits the doubling line first and takes the one away afterwards
-row = [2**k for k in range(5)]
-assert row == [1, 2, 4, 8, 16] and [x-1 for x in row] == [0, *days[:4]] and [x+1 for x in row] == [2, 3, 5, 9, 17]
-# No power keeps the rule two times running: r³ - 2r² = 1 = r² - 2r would mean r = 1, and 1 - 2 is not 1
-assert all(abs(r*r-2*r-1) < 1e-9 and abs(r**3-2*r*r-1) > .4 for r in (1+2**.5, 1-2**.5))
-
-# The tower
-assert [shortest(n) for n in range(1, 6)] == days[:5]
-assert 2**64-1 == 18446744073709551615 and (2**64-1)/(365.25*24*3600) > 5.8e11
-
-# The sequences of the secret and the puzzles
-a = [0]
-for n in range(1, 9): a.append(3*a[-1]+2**n)
-assert a[1:4] == [2, 10, 38] and all(v == 2*3**n-2**(n+1) for n, v in enumerate(a))
-b = [3]
-while len(b) < 9: b.append(3*b[-1]-4)
-assert 3*2-4 == 2 and b[:5] == [3, 5, 11, 29, 83] and all(v == 3**n+2 for n, v in enumerate(b))
-lines = [(m, m*m) for m in range(5)]  # y = mx + m², two of them meet at x = -(m+k), all points are different
-points = {(-(m+k), m*-(m+k)+c) for (m, c), (k, _) in combinations(lines, 2)}
-assert len(points) == 10 and 1+5+10 == 16
-yard = [1]
-for n in range(1, 6): yard.append(yard[-1]+n)
-assert yard == [1, 2, 4, 7, 11, 16] and all(v == 1+n*(n+1)//2 for n, v in enumerate(yard))
-assert [shortest(n, True) for n in range(1, 5)] == [2, 8, 26, 80] == [3**n-1 for n in range(1, 5)]
-assert 2**12-1 == 4095
-print('ok')
+if __name__ == '__main__':
+    days = range(1, 13)
+    assert ONE[:5] == [1, 3, 7, 15, 31] and FOUR[:5] == [4, 9, 19, 39, 79]
+    assert [y - x for x, y in zip(ONE, FOUR, strict=True)][:5] == [3, 6, 12, 24, 48]
+    assert [2**n for n in days][1] == 4 and 2 * 2 + 1 == 5
+    assert [c for c in range(-50, 51) if c == 2 * c + 1] == [-1] and pile(-1, lambda n: 1, 6) == [-1] * 6
+    assert ONE == [2**n - 1 for n in days] and FOUR == [5 * 2**(n - 1) - 1 for n in days]
+    assert ONE[8] == 511 and ONE[9] == 1023 and [n for n in days if ONE[n - 1] > 1000][0] == 10
+    assert FOUR[7] == 639 and FOUR[8] == 1279 and FOUR[9] == 2559
+    assert [2**(n - 1) - 1 for n in days][:3] == [0, 1, 3]
+    # The extra n: the line -n - 2, and then the start 1.
+    assert LINE[:5] == [1, 4, 11, 26, 57] and pile(-3, lambda n: n, 12) == [-n - 2 for n in days]
+    assert LINE == [2**(n + 1) - n - 2 for n in days]
+    # The extra 3**n: the row 3 * 3**n.
+    assert pile(9, lambda n: 3**n, 8) == [3 * 3**n for n in range(1, 9)]
+    # The taken shapes: the lines of 6.1 and the stones of 6.3.
+    assert PIECES[:5] == [1, 2, 4, 7, 11] and all(PIECES[n] == 1 + n * (n + 1) // 2 for n in range(13))
+    board = [Fraction(n, 4) * 2**n for n in range(1, 9)]
+    assert all(board[i] == 2 * board[i - 1] + Fraction(2**(i + 1), 4) for i in range(1, 8))
+    # Puzzles.
+    assert pile(1, lambda n: 2, 8, 3) == [2 * 3**(n - 1) - 1 for n in range(1, 9)] and pile(1, lambda n: 2, 3, 3) == [1, 5, 17]
+    assert pile(2, lambda n: 2**n, 8, 3) == [2 * 3**n - 2 * 2**n for n in range(1, 9)] and pile(2, lambda n: 2**n, 3, 3) == [2, 10, 38]
+    print('6.4: all numbers are right')

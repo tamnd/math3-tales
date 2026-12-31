@@ -1,97 +1,129 @@
-"""The pictures of D1 6.4: the path of four days, the tower of three discs, the doorstep and the hole."""
-from kit import GOLD, INK, WOOD, cat, line, person, save, text
+"""The pictures of D1 6.4, drawn from the piles of the foreman in sums.py."""
+from sheet import GREY, INK, ORANGE, SAND, Sheet, both
+from sums import FOUR, ONE
 
-GREY, SLATE = '#d8d0bd', '#8f9ba6'
-DAY = {1: GREY, 2: '#c4553b', 3: '#e0b13a', 4: '#5a7fb0', 5: '#6f9a58'}
-GRASS, WALL, EARTH, SKY = '#b9cc9c', '#efe4cc', '#8a6a4a', '#e6f1f5'
-
-
-def ruler(n):
-    """The path after n days: yesterday, one new stone, yesterday again."""
-    return [] if n == 0 else [*ruler(n-1), n, *ruler(n-1)]
-
-
-def row(p, x, y, u, h, edge=1.6):
-    return ''.join(f'<rect x="{x+i*u+1.2:.1f}" y="{y+1.2:.1f}" width="{u-2.4:.1f}" height="{h-2.4:.1f}" rx="{min(6, h/4):.1f}" fill="{DAY[k]}" stroke="{INK}" stroke-width="{edge}"/>' for i, k in enumerate(p))
-
-
-def tower(pegs, x, y, s=1.0):
-    """Three pegs with discs; each peg is a list of sizes from the bottom up. (x, y) is the middle of the board."""
-    g = f'<rect x="-78" y="0" width="156" height="9" rx="3" fill="{WOOD}" stroke="{INK}" stroke-width="1.6"/>'
-    for i, p in enumerate(pegs):
-        px = (i-1)*50
-        g += f'<path d="M{px} 0 V-58" stroke="{WOOD}" stroke-width="6" stroke-linecap="round"/>'
-        for j, d in enumerate(p): g += f'<rect x="{px-6-d*5.6:.1f}" y="{-15-j*14}" width="{12+d*11.2:.1f}" height="14" rx="5" fill="{DAY[d]}" stroke="{INK}" stroke-width="1.6"/>'
-    return f'<g transform="translate({x} {y}) scale({s})">{g}</g>'
-
-
-def moves(n, a=0, b=1, c=2):
-    return [] if n == 0 else [*moves(n-1, a, c, b), (n, a, c), *moves(n-1, b, a, c)]
-
-
-def rabbit(x, y, s=1.0, c='#8a6a4c', look=1):
-    """A sitting rabbit; (x, y) is the middle of its base."""
-    g = f'<path d="M3 -33 C-2 -54 4 -60 7 -57 C11 -50 10 -40 9 -32 Z M10 -32 C10 -52 17 -58 20 -54 C22 -46 17 -36 15 -30 Z" fill="{c}" stroke="{INK}" stroke-width="1.2"/><circle cx="-19" cy="-7" r="6.5" fill="#fff" stroke="{INK}" stroke-width="1"/>'
-    g += f'<path d="M-17 0 C-24 -18 -10 -30 2 -25 C10 -18 13 -8 12 0 Z" fill="{c}" stroke="{INK}" stroke-width="1.2"/><circle cx="11" cy="-26" r="10.5" fill="{c}" stroke="{INK}" stroke-width="1.2"/><circle cx="14" cy="-28" r="1.8" fill="{INK}"/><circle cx="21" cy="-25" r="1.8" fill="#d98a8a"/>'
-    return f'<g transform="translate({x:.1f} {y:.1f}) scale({s*look} {s})">{g}</g>'
+DARK, LIGHT, WARM = '#7fa8cc', '#d5e4f1', '#f0b98a'
+TEXT = {
+    'en': dict(
+        day='day', stones='stones', stone='1 stone', owes1='owes 1 stone', owes2='owes 2 stones', double='doubled', extra='one extra stone', again='the next day again',
+        paver='the paver’s yard', river='the yard across the river', whole='across the river', diff='difference', full='room for 1000', stair='1 + 2 + 3 + 4', total='4 · 5 = 20, and half of it is 10',
+        road=[('Double and 1 more', 'the 1 spoils it'), ('A row that rests', 'the debt of 1'), ('Two yards', 'the extra drops out'),
+              ('One row + plain rows', 'all solutions'), ('Shape of the extra', 'if taken, times n'), ('The first day', 'comes last')],
+        titles=['Piles of 1, 3, 7 and 15 stones. Each pile is the old pile, as many new stones, and one orange stone',
+                'A circle: owes 1 stone, doubled to 2, one extra stone comes, owes 1 stone again',
+                'Bars for four days: 1, 3, 7, 15 stones in one yard and 4, 9, 19, 39 in the other. The differences are 3, 6, 12, 24',
+                'Bars for day 6 to day 10. The yard across the river passes 1000 on day 9, the paver’s yard on day 10',
+                'A rectangle of 4 rows and 5 columns, cut into two equal stairs of 1, 2, 3 and 4 squares',
+                'Six steps: the extra stone, the row that rests, two yards, all solutions, the shape of the extra, the first day']),
+    'vi': dict(
+        day='ngày', stones='viên', stone='1 viên', owes1='nợ 1 viên', owes2='nợ 2 viên', double='gấp đôi', extra='thêm một viên', again='hôm sau lại thế',
+        paver='sân ông thợ', river='sân bên kia sông', whole='sân bên kia sông', diff='hiệu', full='chứa được 1000', stair='1 + 2 + 3 + 4', total='4 · 5 = 20, một nửa là 10',
+        road=[('Gấp đôi, thêm 1', 'số 1 làm hỏng'), ('Một dãy đứng yên', 'món nợ một viên'), ('Hai cái sân', 'phần thêm mất đi'),
+              ('Một dãy + dãy trơn', 'mọi nghiệm'), ('Theo hình phần thêm', 'có chủ thì nhân n'), ('Ngày thứ nhất', 'để sau cùng')],
+        titles=['Những đống 1, 3, 7 và 15 viên. Mỗi đống gồm đống cũ, chừng ấy viên mới và một viên màu cam',
+                'Một vòng: nợ 1 viên, gấp đôi thành 2, thêm một viên, lại nợ 1 viên',
+                'Các cột cho bốn ngày: 1, 3, 7, 15 viên ở một sân và 4, 9, 19, 39 viên ở sân kia. Hiệu là 3, 6, 12, 24',
+                'Các cột từ ngày 6 đến ngày 10. Sân bên kia sông vượt 1000 vào ngày 9, sân ông thợ vào ngày 10',
+                'Hình chữ nhật 4 hàng 5 cột, cắt thành hai cầu thang bằng nhau gồm 1, 2, 3 và 4 ô vuông',
+                'Sáu chặng: viên phòng xa, dãy đứng yên, hai cái sân, mọi nghiệm, hình dạng phần thêm, ngày thứ nhất']),
+}
 
 
-def house(x, ground):
-    """The back of the laundry with its door and the old doorstep to the left of the wall."""
-    g = f'<rect x="{x}" y="20" width="{800-x}" height="{ground-20}" fill="{WALL}" stroke="{INK}" stroke-width="2"/><rect x="{x+26}" y="{ground-150}" width="76" height="150" fill="#5f86a8" stroke="{INK}" stroke-width="2"/><circle cx="{x+40}" cy="{ground-72}" r="4.5" fill="{GOLD}"/>'
-    return g
+def heaps(t, num):
+    s, k, floor = Sheet(700, 214), 26, 150
+    s.line(20, floor, 680, floor, INK, 2)
+    for day, x in zip(range(1, 5), (50, 150, 296, 470), strict=True):
+        old = ONE[day - 2] if day > 1 else 0
+        wide = {0: 0, 1: 1, 3: 2, 7: 3}[old]
+        for part, fill in ((0, DARK), (1, LIGHT)):
+            for i in range(old):
+                s.rect(x + part * (wide * k + 6) + (i % wide) * k, floor - (i // wide + 1) * k, k - 2, k - 2, fill, INK, 1.3, r=4)
+        middle = x + wide * k + 2 if old else x + 12
+        high = -(-old // wide) if old else 0
+        s.rect(middle - 12, floor - (high + 1) * k - 2, k - 2, k - 2, WARM if old else SAND, ORANGE if old else INK, 2.5 if old else 1.3, r=4)
+        s.text(middle, 176, f"{t['day']} {day}", size=15)
+        s.text(middle, 200, t['stone'] if day == 1 else f"{ONE[day - 1]} {t['stones']}", bold=True)
+    return s
 
 
-if __name__ == '__main__':
-    # ---- 1: four days
-    U, H, b = 42, 40, ['<rect width="800" height="330" fill="#fffdf7"/>', f'<rect x="108" y="10" width="676" height="310" rx="12" fill="{GRASS}" opacity=".5"/>']
-    for n in range(1, 5):
-        y = 26+(n-1)*76
-        p = ruler(n)
-        b += [text(52, y+30, len(p), 32), row(p, 126, y, U, H)]
-        if n > 1:
-            m = len(p)//2
-            for x0 in (126, 126+(m+1)*U): b += [f'<path d="M{x0+5} {y+H+5} v7 H{x0+m*U-5} v-7" fill="none" stroke="{INK}" stroke-width="1.8"/>']
-    save('4-days.svg', 800, 330, b, 'Four rows of little square stones with 1, 3, 7 and 15 stones. In each row the row above it stands two times, and between the two lies one stone in a new colour')
+def debt(t, num):
+    s = Sheet(700, 210)
+    for x, word, n in ((40, t['owes1'], 1), (270, t['owes2'], 2), (500, t['owes1'], 1)):
+        s.rect(x, 50, 160, 86, '#f7f3ea', INK, 1.5, r=8)
+        for i in range(n):
+            s.add(f'<rect x="{x + 80 - n * 22 + i * 44 + 4}" y="62" width="36" height="28" rx="4" fill="none" stroke="{ORANGE}" stroke-width="2.5" stroke-dasharray="5 4"/>')
+        s.text(x + 80, 122, word, bold=True)
+    s.arrow(206, 93, 264, 93)
+    s.arrow(436, 93, 494, 93)
+    s.text(235, 32, t['double'])
+    s.text(465, 32, t['extra'])
+    s.path('M580 142C560 190 140 190 122 150', stroke=GREY, width=2.5)
+    s.poly([(120, 140), (114, 153), (129, 151)], fill=GREY)
+    s.text(350, 200, t['again'])
+    return s
 
-    # ---- 2: three discs, seven moves
-    pegs, b = [[3, 2, 1], [], []], ['<rect width="800" height="390" fill="#fffdf7"/>']
-    spots = [(106+(k % 4)*196, 116+(k//4)*180) for k in range(8)]
-    b += [tower(pegs, *spots[0], 1.12)]
-    for k, (d, s, t) in enumerate(moves(3), 1):
-        assert pegs[s].pop() == d and (not pegs[t] or pegs[t][-1] > d)
-        pegs[t].append(d)
-        x, y = spots[k]
-        b += [tower(pegs, x, y, 1.12), row([d], x-20, y+20, 40, 38)]
-    assert pegs == [[], [], [3, 2, 1]]
-    save('4-tower.svg', 800, 390, b, 'Eight pictures of three pegs with three discs. At the start all of them stand on the left, and at the end all on the right. Under the seven moves lie stones in the colours grey, red, grey, yellow, grey, red, grey')
 
-    # ---- 3: the doorstep on Thursday evening
-    u, x0, g = 18.4, 22, 330
-    b = [f'<rect width="800" height="420" fill="#e9d9c4"/><rect y="{g}" width="800" height="90" fill="{GRASS}"/>', house(614, g)]
-    b += [f'<path d="M0 {g} C30 296 60 300 84 {g} Z" fill="#7f9a62"/>']
-    b += [row(ruler(5), x0, 344, u, 34, 1.3), f'<path d="M{x0+31*u} 380 V350 Q{x0+31.5*u+6} 358 {x0+32*u+12} 350 V380 Z" fill="{SLATE}" stroke="{INK}" stroke-width="2.4"/>']
-    b += [f'<path d="M96 {g} v-26 h26 v26 M124 {g} v-26 h26 v26 M96 {g-27} v-26 h54 v26 Z M96 {g-54} v-26 h54 v26 Z" fill="#c4553b" stroke="{INK}" stroke-width="1.8"/><path d="M96 {g} h54 v-26 h-54 Z" fill="#c4553b" stroke="{INK}" stroke-width="1.8"/>']
-    b += [person(('edmund', dict(coat='#4a5560')), 210, 372, 1.2, 1, 6), person('oliver', 508, 340, 1.12, 1, 30), person('alice', 592, 372, 1.12, -1, 10), cat(404, 338, .85)]
-    b += [text(x0+15.5*u, 408, '31', 26), text(x0+32*u+4, 408, '+ 1', 26)]
-    save('4-step.svg', 800, 420, b, 'The yard in the evening. From the lane to the house lies a path of 31 small stones in five colours, with a green one in the middle. Before the door is an old grey step with a hollow, and Alice stands on it. Edmund walks along the path. A stack of red stones stands by the hedge')
+def compare(t, num):
+    s, k, floor = Sheet(700, 270), 4.6, 220
+    s.line(30, floor, 440, floor, INK, 2)
+    for day in range(1, 5):
+        x, low, high = 50 + (day - 1) * 98, ONE[day - 1], FOUR[day - 1]
+        s.rect(x, floor - low * k, 56, low * k, DARK, INK, 1.3)
+        s.rect(x, floor - high * k, 56, (high - low) * k, WARM, ORANGE, 2.2)
+        s.text(x + 28, floor - high * k - 9, str(high), bold=True, size=17)
+        s.text(x + 62, floor - (low + high) / 2 * k + 6, str(high - low), at='start', size=16, colour='#a34f00')
+        s.text(x + 28, floor + 24, f"{t['day']} {day}", size=15)
+    s.text(470, 56, f"4, 9, 19, 39: {t['whole']}", at='start', size=14, bold=True)
+    for y, fill, edge, word in ((84, WARM, ORANGE, f"3, 6, 12, 24: {t['diff']}"), (122, DARK, INK, f"1, 3, 7, 15: {t['paver']}")):
+        s.rect(470, y, 22, 16, fill, edge, 2)
+        s.text(500, y + 14, word, at='start', size=14)
+    return s
 
-    # ---- 4: the hole on Friday morning
-    b = [f'<rect width="800" height="470" fill="{SKY}"/><rect y="210" width="800" height="260" fill="{EARTH}"/>', house(640, 210)]
-    b += [f'<path d="M0 210 V196 C20 172 60 176 76 210 Z" fill="#7f9a62"/><rect y="204" width="66" height="14" fill="{GRASS}"/>']
-    b += [f'<path d="M66 204 C80 214 74 250 92 262 C160 282 240 268 330 280 C420 290 500 268 566 276 C590 268 588 226 596 204 Z" fill="{SKY}"/>', '<path d="M66 204 q-4 18 5 26 M72 206 q4 14 10 18 M596 206 q-6 14 -12 16 M592 214 q-2 14 -8 20" stroke="#7f9a62" stroke-width="4" fill="none" stroke-linecap="round"/>']
-    rooms = [(118, 330, 44, 28), (246, 344, 50, 30), (380, 336, 46, 28), (512, 340, 50, 30), (180, 426, 46, 27), (322, 430, 48, 27), (462, 430, 46, 27), (690, 420, 50, 28), (620, 338, 40, 26)]
-    b += ['<path d="M118 330 L246 344 L380 336 L512 340 L620 338 L690 420 M118 330 L180 426 L322 430 L462 430 L512 340 M246 344 L322 430 M150 276 L118 330 M420 284 L380 336 M548 276 L512 340" stroke="#4f3a27" stroke-width="20" fill="none" stroke-linecap="round" stroke-linejoin="round"/>']
-    b += [f'<ellipse cx="{x}" cy="{y}" rx="{rx}" ry="{ry}" fill="#4f3a27"/>' for x, y, rx, ry in rooms]
-    fallen = [(104, 254, 20), (134, 264, -14), (166, 262, 35), (198, 268, 8), (232, 262, -30), (268, 270, 14), (300, 266, 60), (338, 274, -8), (372, 276, 22), (452, 278, -20), (486, 270, 40), (520, 268, 5), (554, 262, -28), (118, 344, 12), (258, 360, -18), (392, 350, 30), (500, 356, 10), (314, 444, -12), (478, 444, 24)]
-    for (x, y, a), k in zip(fallen, (1, 2, 1, 3, 1, 1, 4, 2, 1, 5, 1, 2, 1, 1, 3, 1, 4, 1, 2), strict=True): b += [f'<rect x="{x-10}" y="{y-10}" width="20" height="20" rx="4" fill="{DAY[k]}" stroke="{INK}" stroke-width="1.5" transform="rotate({a} {x} {y})"/>']
-    b += [rabbit(150, 344, .6, '#8a6a4c'), rabbit(232, 364, .6, '#b08a62', -1), rabbit(528, 362, .6, '#8a6a4c', -1), rabbit(180, 444, .6), rabbit(336, 448, .55, '#e6d3b5'), rabbit(676, 440, .62, '#8a6a4c'), rabbit(706, 440, .5, '#e6d3b5', -1), rabbit(616, 354, .55, '#b08a62'), rabbit(412, 281, .55, '#e6d3b5', -1)]
-    b += [f'<path d="M596 214 V196 Q618 204 640 196 V214 Z" fill="{SLATE}" stroke="{INK}" stroke-width="2.4"/>']
-    b += [person(('edmund', dict(coat='#4a5560')), 36, 206, 1.08, 1)]
-    save('4-hole.svg', 800, 470, b, 'The yard cut open. Where the path was there is a long hole, and below it are passages and rooms with rabbits and fallen stones in five colours. Edmund stands at the left edge. On the right only the old grey doorstep is still in its place')
 
-    # ---- the play, before it starts
-    b = ['<rect width="420" height="180" fill="#fffdf7"/>', tower([[3, 2], [1], []], 210, 104, 1.4), row([1], 60, 132, 40, 36)]
-    b += [f'<rect x="{62+i*42}" y="133" width="37" height="33" rx="6" fill="none" stroke="{INK}" stroke-width="1.5" stroke-dasharray="4 4"/>' for i in range(1, 7)]
-    b += [line(40, 172, 380, 172, '#b8a988', 2)]
-    save('play-still.svg', 420, 180, b, 'Three pegs. The two larger discs stand on the left peg and the smallest on the middle peg. Below lies one grey stone, and there is room for six more')
+def full(t, num):
+    s, k, floor = Sheet(700, 290), .15, 236
+    s.line(50, floor, 670, floor, INK, 2)
+    for i, day in enumerate(range(6, 11)):
+        x = 66 + i * 122
+        for j, (row, fill) in enumerate(((ONE, DARK), (FOUR, LIGHT))):
+            v = row[day - 1]
+            if v > 1300:
+                continue
+            s.rect(x + j * 48, floor - v * k, 44, v * k, fill, INK, 1.3)
+            s.text(x + j * 48 + 22, floor - v * k - 6, str(v), size=15, bold=v > 1000)
+        s.text(x + 46, floor + 22, f"{t['day']} {day}", size=15)
+    s.line(50, floor - 1000 * k, 670, floor - 1000 * k, ORANGE, 2.5, '8 6')
+    s.text(60, floor - 1000 * k - 9, t['full'], at='start', size=15)
+    for x, fill, word in ((130, DARK, t['paver']), (380, LIGHT, t['river'])):
+        s.rect(x, 268, 20, 14, fill, INK, 1.3)
+        s.text(x + 28, 281, word, at='start', size=15)
+    return s
+
+
+def stairs(t, num):
+    s, k = Sheet(700, 230), 42
+    for row in range(4):
+        for col in range(5):
+            one = col <= row
+            s.rect(150 + col * k, 20 + row * k, k - 2, k - 2, DARK if one else WARM, INK, 1.3, r=3)
+    s.text(150 + 2.5 * k, 214, '4 × 5')
+    s.rect(400, 56, 24, 18, DARK, INK, 1.3)
+    s.text(434, 71, t['stair'], at='start')
+    s.rect(400, 92, 24, 18, WARM, INK, 1.3)
+    s.text(434, 107, '4 + 3 + 2 + 1', at='start')
+    s.text(400, 150, t['total'], at='start', bold=True)
+    return s
+
+
+def the_road(t, num):
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for i, picture in enumerate((heaps, debt, compare, full, stairs, the_road)):
+        picture(t, num).save(f'{i + 1:02d}', lang, t['titles'][i])
+
+
+both(draw, TEXT)
