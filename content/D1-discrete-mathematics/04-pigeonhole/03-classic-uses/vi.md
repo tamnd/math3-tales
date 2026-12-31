@@ -1,241 +1,163 @@
 ---
 title: Cái gì là ô chuồng
+form: 2
+quote: "Xin đừng cắt tem. Nếu không nhịn được thì xin đừng bắt đầu từ con tem mới."
+by: "Giấy dán ở quầy của bưu điện nhỏ nhất Quần đảo"
 ---
 
-::: sofar
-**Chuyện đã qua.** Bưu điện bồ câu có mười con bồ câu và chín ô, và thứ Bảy này bà thanh tra sẽ đến xem chúng không bao giờ ở chung. Alice biết lúc nào cũng có hai con ở chung. Oliver biết một trăm con thì có ô phải chứa mười hai, và cậu học được điều đó từ một bình trà. Cả thị trấn đã nghe chuyện. Bây giờ có một hàng người đứng đợi trên bến.
+Không có tường thì cái gì là ô? Sáng thứ Hai, câu hỏi ấy được trả lời bằng một cái hắt xì.
+
+Nhà in vừa gửi con tem mới sang. Tem khá to, hình vuông mỗi cạnh ba xentimét, in hình một chú bồ câu ngoảnh mặt sang trái. Ông Gurrisk đặt tem lên quầy rồi cúi xuống, tay còn cầm cái bánh, để xem chú này có phải người quen không. Giấy thì bụi, mà ông vừa cắn một miếng.
+
+::: {.verse}
+**Cái hắt xì**
+
+| Ông vừa cắn miếng bánh
+| Thì cái mũi ngứa ran.
+| Hắt xì! Miếng bánh ngọt
+| Thoắt một cái, bay tan.
+|
+| Mười mẩu rơi trên tem,
+| Thích đâu thì nằm đấy.
+| Chẳng mẩu nào xin phép,
+| Con tem đành chịu vậy.
 :::
 
-Sáng thứ Tư các vị khách bay đi, cả chín mươi con một lúc, và trong giây lát Đảo Chợ tối sầm lại.
+Ông Gurrisk không bỏ phí vụn bánh bao giờ. Ông có cái kẹp nhỏ để nhặt, mở hết cỡ được một xentimét rưỡi. Hai mẩu cách nhau không quá chừng ấy thì ông gắp được cả đôi một lượt, và ông thích mở đầu bằng một đôi. "Lúc nào cũng có hai mẩu đủ gần," ông hỏi, "hay từ trước đến nay tôi chỉ gặp may?"
 
-Đúng chín giờ Oliver mở hàng. Cậu bắc một tấm ván qua hai cái thùng ở chân cầu thang chín mươi mốt bậc, và viết một tấm biển. *Những chuyện nhất định phải xảy ra. Mỗi chuyện một hạt óc chó.* Alice ngồi bên cạnh với cuốn sổ. Giáo sư Abel có một cái ghế trong bóng râm, và ông đã nói trước là ông không có mặt ở đây.
+![Hình 1. Mười mẩu vụn trên con tem, và cái kẹp mở được 1,5 cm.](figs/01-vi.svg)
 
-"Nếu có chuyện không nhất định phải xảy ra thì sao?" Alice hỏi.
+## Ba cách cắt một con tem
 
-"Thì trả lại hạt óc chó," Oliver nói. "Hàng của anh là hàng tử tế."
+Cô bé Alice bảo đây là việc của nguyên lý Dirichlet. Vật thì có rồi, là các mẩu vụn. Nhưng còn ô ở đâu? Cô chưa hỏi dứt câu thì Oliver đã tìm được cái kéo.
 
-Đứng đầu là người đàn ông ôm cái gói. Ông nhìn tấm biển, rồi nhìn những người phía sau. "Mời các vị trước," ông nói. "Chuyện của tôi lâu hơn." Cái gói kêu tích tắc.
+Cậu cắt con tem thành mười mảnh, hai hàng, mỗi hàng năm mảnh, cẩn thận đến mức thè cả lưỡi. Rồi cậu nhìn: mỗi mảnh có đúng một mẩu vụn. Mười mẩu trong mười mảnh thì không mẩu nào phải ở chung, và nguyên lý im lặng. Cậu đã cắt nhiều nhát quá.
 
-Thế là bác thợ bánh thành người thứ nhất. Bác đặt hạt óc chó xuống và hỏi ngày mai bác có nhất định bán hết bánh không.
+Cậu lấy con tem thứ hai, đặt các mẩu vụn về đúng chỗ cũ, rồi cắt ngang thành chín dải, mỗi dải cao một phần ba xentimét. Lần này thì phải có hai mẩu ở chung, và còn có đến mấy đôi như thế. Có một đôi nằm sát nhau. Nhưng một đôi khác lại nằm gần hai đầu dải, cách nhau hơn hai xentimét. Mỗi dải dài ba xentimét, nên hai mẩu chung một dải vẫn có thể quá xa đối với cái kẹp, và sau cái hắt xì tới, biết đâu đôi nào cũng xa như thế.
 
-Oliver đếm ngón tay một lúc. "Không ạ," cậu nói, và trả lại hạt óc chó. Ngày hôm ấy bắt đầu như vậy.
+Con tem thứ ba, cậu cắt thành chín hình vuông cạnh một xentimét, rồi xếp lại như bức tường của nhà bồ câu. Có mười mẩu vụn và chín hình vuông, nên có hai mẩu nằm trong cùng một hình vuông. Hai mẩu ấy xa nhau được đến đâu? Trong một hình vuông, đoạn thẳng dài nhất đi từ góc này sang góc đối diện. Theo định lý Pythagoras, bình phương độ dài ấy bằng tổng các bình phương của hai cạnh, vậy đoạn ấy dài
 
-![Hình 1. Quầy hàng của Oliver ở chân cầu thang chín mươi mốt bậc. Người đàn ông ôm cái gói nhường cho tất cả mọi người.](figs/3-counter.svg)
+$$\sqrt{1^2+1^2}=\sqrt2,$$
 
-## Cái kính của người bán tem
+chưa đến $1{,}42$ xentimét. Cái kẹp mở được $1{,}5$. Vậy lúc nào cũng có hai mẩu gắp được cùng một lượt, dù ông có hắt xì kiểu gì.
 
-Người đàn bà có con tem rất nhỏ đặt nó lên tấm ván. Trên tem là ông thị trưởng nhìn từ phía sau, đang đi dạo. Con tem hình vuông, mỗi cạnh ba mươi mi-li-mét.
+![Hình 2. Vẫn mười mẩu vụn ấy, với ba cách cắt. Những mẩu ở chung một mảnh được tô màu cam. Đoạn thẳng nối hai mẩu chung một dải mà cách nhau quá xa. Số hình vuông bằng số dải, nhưng hình vuông thì chiều nào cũng ngắn.](figs/02-vi.svg)
 
-"Ở Bờ Dưới có một người bán tem có con giống hệt thế này, nhưng có đốm," bà nói. "Mười đốm gỉ. Ông ta đòi bốn đồng vàng, vì theo lời ông ta các đốm nằm cách nhau rất xa. Đặt kính của ông ta lên chỗ nào cũng không bao giờ thấy hai đốm một lúc." Bà lấy trong túi ra một cái kính lúp. Nó cho thấy một mẩu tròn của thế giới, rộng mười lăm mi-li-mét. "Kính ấy giống hệt cái này. Mắt tôi kém, tôi không tự kiểm tra được. Ông ta có nói thật không?"
+| Cách cắt | Có buộc phải có hai mẩu ở chung không? | Ở chung thì biết được gì? |
+|---|---|---|
+| Mười mảnh | Không | Chẳng biết gì, vì không mẩu nào phải ở chung |
+| Chín dải | Có | Cách nhau có thể đến 3 cm, xa quá |
+| Chín hình vuông | Có | Cách nhau nhiều nhất 1,42 cm |
 
-"Bà có mang con tem có đốm theo không ạ?" Oliver hỏi.
+Công việc là như thế. Bản thân nguyên lý chỉ dài một dòng. Cái phải *tìm* là các ô, và chúng phải đạt hai điều cùng một lúc. Số ô phải ít hơn số vật. Và hễ hai vật ở chung một ô thì ta suy ra ngay được điều muốn biết.
 
-"Không," bà nói. "Cậu có cần không?"
+Có một mẩu vụn gây rắc rối. Mẩu ấy nằm ngay trên đường cắt giữa hai hình vuông, và Oliver hỏi phải tính vào bên nào. Bên nào cũng được, Alice đáp, nhưng chỉ một bên thôi. Hình vuông tính cả viền thì đường chéo vẫn dài như thế, nên câu trả lời vẫn đúng.
 
-Đúng là câu mà Alice sẽ hỏi. Oliver đi tìm một viên phấn.
+![Hình 3. Một hình vuông trong cách cắt cuối. Hai mẩu nằm trong đó xa nhau nhiều nhất bằng khoảng cách giữa hai góc đối diện.](figs/03-vi.svg)
 
-Cậu vẽ một con tem thật to trên nền đá và đặt lên đó mười vỏ óc chó thay cho các đốm. Cậu đẩy chúng ra mép, đẩy vào góc. Cứ hai cái vừa đủ xa nhau thì lại có hai cái khác quá gần. Với chín vỏ thì tạm được, vừa khít. Thêm cái thứ mười thì không lần nào được.
+Ta chưa chứng tỏ rằng $1{,}42$ là con số tốt nhất cho mười mẩu vụn. Với cái kẹp thì như thế đã đủ.
 
-"Cháu nghĩ là ông ta nói dối," cuối cùng cậu nói. "Nhưng cháu chỉ nghĩ thế thôi. Biết đâu ông ta xếp giỏi hơn cháu."
+## Những cái ô là dây xích
 
-"Cháu có mười cái gì?" giáo sư, người không có mặt ở đây, lên tiếng.
+Bưu điện bán hai mươi loại tem, giá 1, 2, 3 xu và cứ thế đến 20 xu. Có một bà mua mười một con tem để dán vào sưu tập, mỗi con một loại, và ông Gurrisk bảo bà rằng trong đó thế nào cũng có hai con mà giá con đắt gấp giá con rẻ một số nguyên lần. Ai sưu tập mà mua mười một con, ông cũng nói thế, và đến giờ lần nào cũng đúng. Chẳng hạn với 4 và 12: ba con tem 4 xu vừa bằng một con 12 xu. Ta nói 4 là **ước** của 12.
 
-"Mười đốm ạ."
+Có phải lúc nào cũng thế không? Vật là mười một con tem. Hai con đã chung ô thì ta muốn số này là ước của số kia. Vậy ta cần những nhóm số mà trong đó, lấy *hai số nào* cũng có một số là ước của số còn lại. Ba số 3, 6 và 12 là một nhóm như thế. Dựng thêm những nhóm khác không khó: bắt đầu từ một số lẻ rồi cứ nhân đôi. Từ 3 ta được 3, 6 và 12. Số tiếp theo là 24, mà tem 24 xu thì không có. Trong dây xích này, mỗi số là ước của mọi số đứng sau, vì mỗi bước chỉ làm số ấy lớn gấp đôi.
 
-"Thế chín cái gì?"
+Số nào từ 1 đến 20 cũng nằm trong một dây như thế. Cứ chia đôi chừng nào còn chia được, ta sẽ đến số lẻ mở đầu dây của nó: 20, 10, 5. Dưới 20 có mười số lẻ, vậy có mười dây xích. Mười một con tem vào mười dây, hai con ở chung một dây, và số nhỏ là ước của số lớn.
 
-"Chẳng có gì chín cả. Nó là con tem. Tem thì làm gì có ô. À, có lỗ răng cưa quanh mép."
+![Hình 4. Các số từ 1 đến 20 xếp thành mười dây xích. Mỗi dây bắt đầu từ một số lẻ rồi nhân đôi dần.](figs/04-vi.svg)
 
-"Chưa ai làm ô cho cháu cả," giáo sư nói. "Cái khó của mọi thứ không phải bồ câu là ở chỗ đó."
+Các ô này không to bằng nhau. Dây của số 1 có năm số, dây của số 13 chỉ có mỗi mình 13. Không sao cả, vì nguyên lý chỉ hỏi có bao nhiêu ô. Còn với mười con tem thì lời hứa không giữ được. Nếu bà khách lấy 11, 12, 13 và cứ thế đến 20 thì không số nào là ước của số nào, vì chỉ riêng hai lần số nhỏ nhất đã là 22.
 
-Oliver đứng giữa con tem và nhìn xuống chân mình. Rồi cậu cúi xuống, và với bốn nét phấn, cậu tự làm ra các ô.
+## Những cái ô cho các tổng
 
-Bạn sẽ kẻ bốn nét ấy ở đâu? Bạn cần chín chỗ, và hai đốm nào ở chung một chỗ thì phải nằm lọt cùng nhau dưới mặt kính. Hãy thử trên giấy trước khi đọc tiếp.
+Thư rời đảo theo từng bó chín lá. Ngày nào ông Gurrisk cũng ghi số thư gửi đến, và ông có một điều ước: có vài ngày liền nhau mà thư của những ngày ấy gộp lại bó vừa hết, không thừa lá nào. Chỉ một ngày thôi cũng được, nếu thư của riêng ngày ấy bó vừa hết. Cứ trong chín ngày, ông bảo, thế nào cũng có một **quãng** ngày như vậy. Đó chỉ là điều ước, hay lúc nào cũng thành?
 
-![Hình 2. Bên trái: con tem với mười đốm, nằm đâu cũng được. Bên phải: con tem ấy sau bốn nét kẻ. Có hai đốm ở chung một ô vuông, và cả hai lọt dưới mặt kính.](figs/3-stamp.svg)
+Hãy xem một bưu điện nhỏ hơn trước, với năm ngày và mỗi bó năm lá. Năm ngày ấy có 3, 4, 3, 1 và 2 lá thư. Lẽ thường thì coi các ngày là bồ câu. Nhưng biết rằng có hai ngày cùng được 3 lá thư thì ta chẳng biết thêm gì về một quãng ngày nào. Vì thế ta lấy thứ khác, là các **tổng dồn**, còn gọi là tổng tích lũy: từ đầu đến giờ đã có bao nhiêu lá? Lúc đầu là 0, sau một ngày là 3, sau hai ngày là 7. Có 7 lá thì bó được một bó năm, còn thừa 2 lá. Số 2 ấy là **số dư**.
 
-"Giống bàn cờ ca-rô ba nhân ba," Alice nói.
+| Sau ngày thứ | 0 | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|---|
+| Số thư đến lúc ấy | 0 | 3 | 7 | 10 | 11 | 13 |
+| Số dư khi bó năm | 0 | 3 | 2 | 0 | 1 | 3 |
 
-"Chín ô vuông," Oliver nói. "Mỗi ô rộng mười mi-li-mét. Có mười đốm, nên hai đốm phải nằm trong cùng một ô. Dù chúng ngồi ở hai góc đối nhau thì cũng chỉ cách nhau..." Cậu lấy thước đo. "Mười bốn mi-li-mét và một tí. Mặt kính rộng mười lăm. Vậy là nhìn thấy cả hai một lúc, dù ông ta có đốm ở chỗ nào đi nữa."
+Có sáu tổng, mà số dư chỉ có năm loại, từ 0 đến 4. Vậy có hai tổng cùng số dư. Ở đây 3 và 13 cùng dư 3. Số thư đến trong quãng ở giữa là $13-3=10$, và 3 lá thừa đã biến mất, vì cả hai tổng đều có chúng. Vậy từ ngày thứ hai đến ngày thứ năm có mười lá thư, vừa đúng hai bó. Còn có cả đôi thứ hai: 0 và 10 cùng dư 0, nên ba ngày đầu cũng vừa đúng hai bó. Nguyên lý hứa có một đôi, và có thể có nhiều hơn.
 
-"Lỡ có đốm nằm đúng trên vạch thì sao?"
+![Hình 5. Các tổng dồn trên một con đường. Giữa hai tổng có cùng số dư, như 3 và 13 hay 0 và 10, là những bó trọn vẹn.](figs/05-vi.svg)
 
-"Thì nó là con bồ câu đứng trên ngưỡng cửa. Anh cho nó vào một trong hai ô, ô nào cũng được."
+Với chín ngày thì cũng vậy. Có mười tổng, vì lúc đầu cũng tính, và có chín số dư, từ 0 đến 8. Hai tổng có chung một số dư, và thư của những ngày ở giữa bó vừa hết thành từng bó chín. Vậy điều ước của ông Gurrisk thành sự thật trong chín ngày bất kỳ, và đến ngày thứ mười ông lại có thể ước tiếp.
 
-"Vậy là ông ta nói dối," người đàn bà nói. Bà có vẻ hài lòng, dù bà đã định mua con tem. "Mà cậu còn chưa nhìn thấy nó."
+Vậy có hai thứ phải chọn, chứ không chỉ có ô. Câu hỏi nhắc đến các ngày, còn thứ được ta xếp vào ô lại là các tổng.
 
-"Ở đây chúng cháu chẳng bao giờ nhìn cả," Oliver nói và cầm lấy hạt óc chó. "Hàng này hay ở chỗ đó."
+## Mười gói hàng trên cân
 
-## Con cá voi nhồi bông
+Trên giá còn một điều bất ngờ nữa. Có mười gói hàng nặng khác nhau, gói nào cũng nặng một số gam nguyên và không quá 100. Có thể đặt vài gói lên đĩa cân bên trái, vài gói khác lên đĩa bên phải, sao cho cân thăng bằng không? Một gói có thể nặng đến một trăm mức khác nhau, nên mười gói trông có vẻ quá ít.
 
-Cậu bé có vết mực trên cằm và nửa hạt óc chó. Oliver vẫn nhận, vì chính cậu cũng từng là một cậu bé có nửa hạt óc chó.
+Lần này bồ câu là các *nhóm* gói hàng. Muốn lập một nhóm, ta trả lời có hoặc không cho từng gói, nên theo quy tắc nhân ở Chương 1 thì có $2^{10}=1024$ nhóm, bỏ nhóm rỗng đi còn $1023$. Ô là khối lượng của các nhóm. Nhóm nặng nhất có thể có là $91+92+\dots+100=955$ gam, nhóm nhẹ nhất cũng được ít nhất 1 gam. Vậy có nhiều nhất $955$ ô cho $1023$ nhóm. Phải có hai nhóm khác nhau mà nặng bằng nhau.
 
-"Chuyện con cá voi ạ," cậu bé nói.
+Hai nhóm ấy có thể có chung một gói, mà một gói thì không nằm trên cả hai đĩa được. Giả sử nhóm 7, 20, 31 và nhóm 20, 38 nặng bằng nhau, đều là $58$ gam. Bỏ gói 20 khỏi cả hai, phần còn lại vẫn thăng bằng: 7 và 31 một bên, 38 một bên. Cứ như thế ta bỏ được hết các gói chung. Không đĩa nào bị bỏ trống, vì nếu một đĩa không có gì thì đĩa kia cũng phải nặng 0 gam, và khi ấy hai nhóm vốn chỉ là một.
 
-Cả hàng người thở dài. Ngoài cảng có một quầy trò chơi treo một con cá voi nhồi bông, dài bằng cái thuyền chèo và có lông mi thật. Trước nó bày mười tám thẻ gỗ ghi các số từ 1 đến 18. Ai lấy được mười thẻ sao cho không số nào chia hết cho số nào thì được con cá voi. Mỗi lần thử mất một xu. Con cá voi đã ở đó mười một năm.
+![Hình 6. Hai nhóm nặng bằng nhau có chung một gói. Bỏ gói ấy ở cả hai bên, cân vẫn thăng bằng.](figs/06-vi.svg)
 
-"Chín thẻ thì em lấy được," cậu bé nói. "Em lấy từ 10 đến 18. Nhưng thẻ thứ mười lần nào cũng làm hỏng. Lấy số 5 thì 10 lại chia hết cho 5. Từ Chủ nhật đến nay ngày nào em cũng ra đó."
+Vậy chắc chắn có cách làm cho cân đứng yên. Chứng minh không nói phải chọn những gói nào, và đến lúc lên đèn Oliver vẫn còn đang thử.
 
-"Mười thẻ," Oliver nói. Cậu đã xoa xoa hai tay. "Vậy chín cái ô ở đâu?"
+## Con đường đã đi
 
-Lần này cậu hỏi ngay câu ấy. Nhưng muốn trả lời thì phải mất hai hạt óc chó, và cậu ăn hết cả hai. Một cái thẻ ghi số thì không kẻ thành ô vuông được. Cậu thử với các số lớn, rồi các số nhỏ. Cậu thử với các số chẵn, rồi các số lẻ, và đến đó thì cậu dừng lại.
+![Hình 7. Con đường của truyện này. Ô chưa được thì quay lại chọn ô khác.](figs/07-vi.svg)
 
-"Từ 1 đến 18 có bao nhiêu số lẻ?"
+Ba con tem đã nát vụn, và Alice ghi lên túi giấy đựng bánh xem chúng đã giúp được việc gì.
 
-"Chín," Alice nói.
+::: {.verse}
+**Cái gì là ô?**
 
-"Chín!" Cậu viết chúng lên nền đá, 1, 3, 5, 7 cho đến 17, và vẽ trên đầu mỗi số một cái vòm, giống các ô trong vách gỗ sồi. "Thế còn các số chẵn? Số 12 ngủ ở đâu?"
+| Ô khi là mảnh tem vuông,
+| Khi là số lẻ dẫn đường nhân đôi,
+| Khi là số lá thừa thôi,
+| Khi là con số cân rồi ghi ra.
+| Ô nhiều, mỗi mẩu một nhà,
+| Ô dài, hai mẩu vẫn là xa nhau.
+| Ít ô, và nghĩ cho sâu:
+| Hai con chung chỗ là câu trả lời.
+:::
 
-"Bổ đôi nó ra," cậu bé nói, mắt nhìn hạt óc chó của mình.
-
-"Được 6. Vẫn chẵn. Bổ lần nữa thì được 3." Oliver cho số 12 vào ô của số 3. "Số 6 cũng ở đó. Còn 16 thì thành 8, 4, 2, rồi 1. Ai cũng tự bổ đôi mãi cho đến khi không bổ được nữa, và đó là ô của mình." Cậu xếp từng thẻ một. "Bây giờ nhìn xem ai ở chung ô nào. Đây, 3, 6 và 12! Số này gấp đôi số kia. Vậy số lớn luôn chia hết cho số nhỏ."
-
-Cậu bé nhìn chín cái vòm rất lâu.
-
-"Vậy là mười thẻ thì không bao giờ được," cậu chậm rãi nói. "Thế nào cũng có hai thẻ chung một ô. Chủ nhật cũng thế, hôm nay cũng thế." Cậu nghĩ đến những đồng xu của mình. "Vậy là chẳng ai được con cá voi."
-
-"Chẳng ai cả," Oliver nói. "*Nhất định* phải thế."
-
-"Nhưng em thích cái lúc," cậu bé nói, "em còn có thể được nó."
-
-Oliver trả lại cậu nửa hạt óc chó.
-
-![Hình 3. Chín cái ô của quầy cá voi. Số nào cũng được chia đôi cho đến khi thành số lẻ, và nó ở đó. Trong mỗi ô, số dưới là ước của mọi số nằm trên nó.](figs/3-tiles.svg)
-
-## Còn dư mấy lá
-
-Gần trưa có người đi xuống chín mươi mốt bậc thang, rất khẽ, và đứng vào cuối hàng. Đó là ông Gurrisk. Ông cầm một hạt óc chó, và cầm như thể nó có thể thức giấc.
-
-"Chuyện mấy lá thư," ông nói khi đến lượt mình. "Vì gió nên chúng nằm trên giá đã chín ngày rồi. Tàu thư chỉ nhận bao đầy, mà mỗi bao chín lá. Tôi lại không được lấy ngày nào cũng được. Các ngày phải liền nhau, vì còn sổ nhật ký." Ông lấy ra một mẩu giấy. "Có cách nào để chỉ toàn bao đầy không? Ngày nào cũng được. Tôi chỉ muốn biết là mình không đi tìm một thứ không có."
-
-Trên giấy là số thư của chín ngày, từ thứ Hai tuần trước đến hôm qua: 29, 37, 19, 40, 34, 15, 11, 23, 24.
-
-Oliver đang vào đà. "Mỗi bao chín lá," cậu nói. "Vậy chỉ cần xem còn dư mấy lá. Có thể dư 0, dư 1, cứ thế đến dư 8. Thế là chín ô. Còn số ngày thì..." Cậu đếm, và mặt cậu dài ra. "Chín ngày. Chín vật trong chín ô. Không đủ." Cậu đẩy hạt óc chó trở lại qua tấm ván. "Cháu xin lỗi. Chuyện này không nhất định phải có."
-
-"Khoan đã," Alice nói.
-
-Cô đã chép các số vào sổ, số này dưới số kia. "Ông ấy không hỏi về một ngày," cô nói. "Ông ấy hỏi về mấy ngày liền nhau. Nên em sẽ xếp thư vào bao từng ngày một, và mỗi tối ghi lại xem còn dư mấy lá." Cô làm luôn. Tối đầu tiên có 29 lá, được ba bao và dư 2. Tối thứ hai có tất cả 66 lá, dư 3. Cô làm tiếp cho đến tối thứ chín.
-
-"2, 3, 4, 8, 6, 3, 5, 1, 7," Oliver đọc. "Số 3 có hai lần."
-
-"Sau ngày thứ hai và sau ngày thứ sáu. Trên sàn có 3 lá, rồi có thêm thư của bốn ngày, và rồi trên sàn lại còn 3 lá." Cô ngẩng lên. "Vậy số thư đến trong khoảng đó đã vào hết các bao đầy, không sót lá nào."
-
-Đầu ông Gurrisk thôi gật. "Từ thứ Tư đến thứ Bảy," ông nói. "Là 19 với 40 với 34 với 15."
-
-"Một trăm lẻ tám," Oliver nói. "Mười hai bao! Nhưng đấy là may. Có chín buổi tối và chín ô. Nhỡ ra được 0, 1, 2 và cứ thế, mỗi số một lần thì sao."
-
-"Thì sẽ có một tối dư 0," Alice nói. "Mà tối ấy thì toàn bộ thư từ đầu đến giờ đều nằm trong bao đầy. Thế cũng được." Cô đặt bút chì lên đầu cột, phía trên con số thứ nhất. Ở đó còn chỗ cho một dòng nữa, và cô viết vào một số 0. "Đây là buổi sáng trước lá thư đầu tiên. Trên sàn chưa có gì. Nếu kể cả nó thì có mười."
-
-![Hình 4. Ở trên là số thư của chín ngày, ở dưới là số thư còn trên sàn mỗi tối. Số 3 có hai lần, nên bốn ngày ở giữa xếp đầy mười hai bao.](figs/3-letters.svg)
-
-Oliver cầm lại hạt óc chó và đặt nó trước mặt Alice.
-
-"Cháu chọn đúng ô rồi," giáo sư nói từ trong bóng râm. "Cháu chọn nhầm bồ câu thôi. Nhầm kiểu ấy hiếm hơn nhiều."
-
-Họ xếp xong mười hai bao trước khi tàu chạy. Ở trên gác, Oliver nghe có tiếng gì sột soạt sau giá đựng thư. "Chuột đấy," ông Gurrisk nói. "Tôi cũng chúc chúng ngủ ngon."
+Con tem thì có góc, dãy số thì có số đứng đầu, nên cái kéo biết phải bắt đầu từ đâu. Ngoài kia, ngọn hải đăng lóe lên lần đầu trong buổi tối. Một phút sau đèn lại lóe, nhưng về một hướng khác. Luồng sáng của đèn đi theo vòng tròn. Một vòng tròn có cắt thành ô được không?
 
 ## Bí mật toán học
 
-Nguyên lý chuồng bồ câu chỉ có một dòng, và chẳng ai quên nó. Phần khó đến trước nó: **cái gì là vật, và cái gì là ô?** Số ô phải ít hơn số vật. Và hai vật ở chung một ô phải có đúng cái điều mà ta đang tìm.
+> **Cách dùng nguyên lý.** Chọn vật và chọn ô sao cho số vật nhiều hơn số ô, và sao cho điều cần chứng minh đúng với hai vật bất kỳ trong cùng một ô.
+>
+> **Điểm trong hình vuông.** Trong 10 điểm của một hình vuông cạnh 3 có hai điểm cách nhau nhiều nhất $\sqrt2$.
+>
+> **Ước số.** Trong $n+1$ số khác nhau lấy từ $1,2,\dots,2n$ có hai số mà số này là ước của số kia. Các ô là $n$ dây xích $m,2m,4m,\dots$ với $m$ lẻ.
+>
+> **Một quãng có tổng chia hết.** Cho $a_1,\dots,a_n$ là các số nguyên. Khi đó có một quãng số liền nhau $a_{i+1}+\dots+a_j$ chia hết cho $n$. Vật là $n+1$ tổng dồn $s_0=0$ và $s_k=a_1+\dots+a_k$, ô là $n$ số dư.
+>
+> **Hai tổng bằng nhau.** Trong 10 số nguyên khác nhau từ 1 đến 100 có hai nhóm không chung số nào, có tổng bằng nhau, và không nhóm nào rỗng.
 
-- **Trên con tem**, vật là mười điểm trong hình vuông cạnh 30, và ô là chín hình vuông cạnh 10. Hai điểm trong cùng một hình vuông nhỏ cách nhau nhiều nhất là bằng đường chéo của nó, tức là $10\sqrt{2} \approx 14.1$.
-- **Ở quầy cá voi**, số nào cũng là một số lẻ được gấp đôi vài lần: $12 = 3 \cdot 2^2$. Số 3 là *phần lẻ* của nó, và các phần lẻ chính là các ô. Từ 1 đến $2n$ có $n$ phần lẻ. Vậy trong $n + 1$ số bất kỳ từ 1 đến $2n$ luôn có một số là ước của một số khác.
-- **Trong các bao thư**, ô là các số dư khi chia cho $n$, còn vật không phải là chính các số ấy mà là các **tổng cộng dồn** của chúng, bắt đầu từ 0. Thế là có $n + 1$ tổng cho $n$ số dư. Nếu hai tổng có cùng số dư thì hiệu của chúng chia hết cho $n$, và hiệu ấy là tổng của một đoạn liền nhau trong dãy. Vậy trong dãy $n$ số nguyên nào cũng có một đoạn liền nhau với tổng chia hết cho $n$.
+Cách đọc các ký hiệu: một quãng có thể chỉ gồm một số. $s_k$ là tổng của $k$ số đầu tiên, và $s_j-s_i$ là tổng của quãng từ chỗ $i+1$ đến chỗ $j$. Chẳng hạn với số thư 3, 4, 3, 1, 2 thì $s_1=3$, $s_5=13$ và $s_5-s_1=4+3+1+2=10$. Nói $a$ là ước của $b$, hay $b$ chia hết cho $a$, nghĩa là $b$ bằng một số nguyên lần $a$.
 
-Nếu chưa được thì đừng đếm lại. Hãy tìm những cái ô khác, hoặc, như Alice, tìm những con bồ câu khác.
+## Sổ tay của Alice
 
-::: verse
-| Ô trên vách gỗ dễ tìm,
-| ô nào ẩn kín thì mình kẻ ra:
-| con tem kẻ chín ô qua,
-| số nào còn chẵn thì ta bổ hoài.
-|
-| Thư dư mấy lá bên ngoài,
-| sàn không cũng tính, chớ ai bỏ rời.
-| Đừng lo ai ở với ai,
-| tìm ra ô đã, thì hai chú vào.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Chọn ô | Ba con tem và một cái kéo | Phần việc thật sự của phần lớn bài toán |
+| Ít ô, và chiều nào cũng ngắn | Chín hình vuông chứ không phải chín dải | Phải ở chung, và đã ở chung thì ở gần nhau |
+| Vật nằm trên đường cắt | Mẩu vụn giữa hai hình vuông | Cho vào một ô, bên nào cũng được |
+| Dây xích nhân đôi | 3, 6, 12 | Tìm một số là ước của số khác |
+| Tổng dồn | Con đường của những lá thư | Tìm một quãng có tổng chia hết |
+| Lấy nhóm làm bồ câu | Có hay không cho từng gói | Ít vật mà lập được rất nhiều nhóm |
 
-*Bài thơ treo trên quầy của Oliver. Đọc thì không mất tiền.*
+## Thử nghĩ xem
+
+1. Năm mẩu vụn nằm trên một cái bánh quy vuông cạnh một xentimét. Hãy chỉ ra rằng có hai mẩu cách nhau nhiều nhất $0{,}71$ xentimét.
+2. Hãy tìm tám ngày mà không có quãng ngày nào bó vừa hết thành từng bó chín. Vì sao điều này không trái với lời ông Gurrisk?
+3. Trong mười một số khác nhau từ 1 đến 20, lúc nào cũng có một số là ước của số khác. Hãy tìm mười số từ 1 đến 20, không phải các số từ 11 đến 20, sao cho không số nào là ước của số nào.
+
+::: {.answers}
+**Lời giải.** 1. Cắt bánh thành bốn hình vuông cạnh nửa xentimét. Năm mẩu trong bốn hình vuông thì có hai mẩu ở chung. Đường chéo của hình vuông ấy bằng nửa $\sqrt2$, tức là chưa đến $0{,}71$. 2. Tám ngày, mỗi ngày một lá thư. Quãng nào cũng có nhiều nhất tám lá, nên không bao giờ đủ một bó chín. Ông Gurrisk nói về chín ngày: tám ngày thì chỉ có chín tổng, và chín số dư đủ cho mỗi tổng một số. 3. Chẳng hạn 6, 7, 8, 9, 10, 11, 13, 15, 17, 19. Hai lần 6 là 12, rồi 7 và 14, 8 và 16, 9 và 18, 10 và 20: không số gấp đôi nào có mặt, mà ba lần 6 là 18 cũng không có. Mỗi dây trong mười dây xích góp đúng một số.
 :::
 
-## Thử tại nhà: sáu lần gieo
+## Ghi chú lịch sử
 
-Hãy gieo một con xúc xắc sáu lần và viết sáu số thành một hàng. Rồi hãy nói với ai đó: "Trong hàng này có những số liền nhau mà tổng chia hết cho 6." Đó có thể là một số 6 đứng một mình, hoặc hai số cạnh nhau, hoặc nhiều hơn. Bạn có thể nói trước khi nhìn, vì lần nào cũng đúng.
+**Câu trả lời sau bát súp.** Mùa hè năm 1959, Paul Erdős ăn trưa với một cậu bé tên là Pósa, chưa đầy mười hai tuổi, và đố cậu một câu. Lấy $n+1$ số nguyên khác nhau từ 1 đến $2n$. Vì sao có hai số không có ước chung nào ngoài 1? Trước kia chính Erdős phải mất chừng mười phút mới nghĩ ra. Pósa ăn xong bát súp rồi nói: có hai số liền nhau. Các ô trong câu trả lời này là các cặp 1 và 2, 3 và 4, cứ thế tiếp, như với những chiếc vòng ở Truyện 4.1. Erdős nói thêm rằng $n$ số thì không đủ, vì có thể lấy toàn số chẵn.
 
-Muốn tìm ra chúng, hãy cộng dồn từ trái sang và mỗi lần ghi lại số dư khi chia cho 6. Đừng quên số 0 lúc đầu. Nếu một số dư có mặt hai lần thì các số ở giữa chính là những số cần tìm. Với năm lần gieo thì có thể không được. Bạn sẽ chọn năm lần gieo nào?
-
-::: {.play #whale-stall}
-![](figs/play-still.svg)
-
-**Quầy trò chơi có con cá voi.** Hãy lấy mười trong mười tám thẻ, sao cho không số nào chia hết cho số nào. Chín thẻ thì làm được. Khi nào thấy đủ rồi, hãy cho các thẻ về ô của mình. *Trên giấy: viết các số từ 1 đến 18 lên những mẩu giấy nhỏ. Hãy tìm chín số hợp với nhau, mà không chỉ có bộ từ 10 đến 18.*
-:::
-
-## Câu đố
-
-1. Không kể bộ từ 10 đến 18. Bạn có tìm được chín số khác hợp với nhau, trong đó có số 6 không?
-2. Hai người đánh cá vớt được mười đồng tiền cổ trong lưới. Giá trị của chúng khác nhau, và không đồng nào đáng giá quá 100. Họ có luôn chia được thành hai đống giá trị bằng nhau, mỗi người một đống không? Được phép để thừa vài đồng cho con mèo. Hãy nghĩ đến tất cả các đống có thể xếp được.
-3. Người bán tem còn một con tem khác cùng cỡ, có năm mươi đốm. Cần kẻ bao nhiêu ô vuông, và sẽ có hai đốm cách nhau nhiều nhất là bao nhiêu?
-
-::: answers
-**1.** Chẳng hạn 6, 7, 8, 9, 10, 11, 13, 15 và 17. Ngoài bộ từ 10 đến 18 còn có mười ba bộ nữa. Bộ nào cũng có đúng một thẻ ở mỗi ô. **2.** Có. Mỗi đồng hoặc nằm trong đống, hoặc không, nên có $2^{10} - 1 = 1023$ đống có ít nhất một đồng. Đống đắt nhất đáng giá nhiều nhất là $91 + 92 + \dots + 100 = 955$. Vậy có nhiều nhất 955 giá trị cho 1023 đống, nên có hai đống khác nhau mà giá trị bằng nhau. Nếu chúng có đồng nào chung thì cả hai cùng cho con mèo đồng ấy, và chúng vẫn bằng nhau. **3.** Hãy lấy 7 nhân 7, tức là 49 ô vuông. Mỗi ô có cạnh 30/7, và đường chéo ngắn hơn 6,1 mi-li-mét một chút. Vậy có hai trong năm mươi đốm cách nhau không quá chừng ấy.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Các ô vuông của Oliver chứng minh rằng có hai trong mười đốm cách nhau nhiều nhất 14,1 mi-li-mét. Thật ra người bán tem còn gặp thế khó hơn. Nếu đặt mười điểm theo cách tốt nhất thì hai điểm gần nhau nhất cũng chỉ cách nhau chừng 12,6 mi-li-mét. Nhưng chứng minh điều đó thì khó. Bốn nét phấn đã đủ để bắt được ông ta, và muốn thế thì chúng không cần là bốn nét tốt nhất.
-
-Và chẳng bưu điện nào đóng bao đúng chín lá thư. Quy định ấy là của ông thị trưởng, hiện đang đi dạo.
-
-## Trên bến tàu
-
-Buổi chiều còn có cả người từ Đảo Vườn sang. Khi trời tối, Oliver còn mười một hạt óc chó, mà cậu đã ăn bảy hạt rồi. Chưa bao giờ cậu giàu đến thế. Cậu vẫn rửa bát, vì giáo sư đã nhìn chậu bát quá lâu.
-
-"Ô vuông, rồi bổ đôi, rồi số dư," Alice nói. "Thế mà em cứ tưởng đó là nội quy cho bồ câu."
-
-"Bây giờ cái gì anh cũng tìm ra ô được," Oliver nói. "Cứ đưa đây. Đưa gì cũng được."
-
-Có tiếng ai đó ho.
-
-Người đàn ông ôm cái gói vẫn còn đứng đó. Suốt cả ngày ông đã nhường cho mọi người, và cả cho hai con chó. Bây giờ ông mở lớp giấy ra. Bên trong là một cái đồng hồ bằng đồng thau, rất đẹp, với mười hai vạch trên mặt và chỉ có một cái kim dài.
-
-"Tôi tự làm đấy," ông nói. "Tôi là thợ đồng hồ. Nó lúc nào cũng sai."
-
-"Lúc nào cũng sai ạ?" Alice hỏi.
-
-"Mỗi ngày nó chạy nhanh hơn ba tiếng một chút. Tôi chỉnh theo chuông trưa, và hôm sau khi chuông reo thì kim đã ở chỗ khác." Ông đặt hạt óc chó của mình xuống bến. "Tôi chỉ muốn biết một điều. Nếu tôi không bao giờ đụng vào nó nữa, thì có trưa nào nó đúng lại không?"
-
-Cái đồng hồ kêu tích tắc. Kim dài chỉ hai mươi phút, mà lúc ấy là tám giờ kém mười lăm.
-
-Oliver nhìn cái kim, nhìn mười hai vạch, rồi nhìn quanh cả mặt đồng hồ trống trơn. Cậu chẳng thấy cái ô nào.
-
-"Không bao giờ," cậu nói. "Cháu cược tất cả óc chó của cháu."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có thật đấy · Cậu bé ăn xong bát xúp đã**
-
-Mùa hè năm 1959, nhà toán học Paul Erdős nghe nói ở Budapest có một cậu bé chưa đầy mười hai tuổi. Hôm sau ông ăn trưa với cậu và ra cho cậu một bài toán. Trong $n + 1$ số nguyên bất kỳ từ 1 đến $2n$ luôn có hai số không có ước chung nào ngoài 1. Vì sao? Chính Erdős từng mất mười phút với bài ấy. Cậu bé Lajos Pósa cứ ăn tiếp. Khi hết bát xúp, cậu nói: có hai số liền nhau. Thế là xong cả chứng minh, vì hai số liền nhau không bao giờ có ước chung, còn các ô là các cặp 1 và 2, 3 và 4, và cứ thế. Về sau Pósa trở thành nhà toán học.
-
-*Nguồn: Paul Erdős, bài "Child prodigies" (1971), renyi.hu.*
-:::
-
-::: card
-**Từ này ở đâu ra? · Ngăn kéo, cái hộp và bồ câu**
-
-Nguyên lý này có nhiều tên. Trong tiếng Đức nó là "Schubfachprinzip", và Schubfach là cái ngăn kéo. Người Pháp cũng nói đến ngăn kéo, "principe des tiroirs", còn trong tiếng Bồ Đào Nha thì đó là nhà của bồ câu. Tiếng Thụy Điển gọi nó là nguyên lý cái hộp của Dirichlet, theo tên nhà toán học đã dùng nó rất khéo. Chuồng bồ câu trong tiếng Anh đến muộn. Chỗ cổ nhất mà người ta biết là một bài báo của Raphael M. Robinson, trình bày vào tháng 11 năm 1940. Mà chữ "pigeonhole" trong tiếng Anh nhiều khi chẳng phải chỗ ở của con chim nào. Nó là một ngăn để đựng thư.
-
-*Nguồn: Jeff Miller, trang "Earliest Known Uses of Some of the Words of Mathematics (P)".*
-:::
-
-::: links
-**Truyện sau:** 4.4, *Phân số gửi qua bưu điện*, ở đó Oliver đã cược tất cả óc chó với một cái đồng hồ.
-
-**Quay lại:** 4.2, *Có người ít nhất cũng bằng mức trung bình*. Khi ấy ô nằm sẵn trên vách, và người ta chỉ phải đếm.
-
-**Bưu thiếp từ ga D13** (Tập thứ tự, dàn và matroid): *"Oliver thân mến, nhà chúng tôi không ai ở trong ô. Chúng tôi đứng trên thang, và ước của ai thì đứng dưới người ấy. Nhờ cậu chuyển lời số 3 hỏi thăm số 12. Edmund & Sons, chi nhánh Cái Thang."*
-
-**Trong Math3 Handbook:** D1, mục 4.3, các mệnh đề `prop:pig-block-sum`, `prop:divisor-pair` và các ví dụ `ex:pig-equal-sums`, `ex:pig-square-points`.
-:::
+*Nguồn: Paul Erdős, "Child prodigies" (1971), bản đánh máy trong bộ sưu tập các bài viết của ông ở Viện Rényi, Budapest.*

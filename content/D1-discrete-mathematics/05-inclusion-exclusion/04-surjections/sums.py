@@ -1,47 +1,56 @@
-"""The numbers of D1 5.4: seven letters for three brothers, and nobody goes home without one."""
+"""The numbers of 5.4: ways to give n different letters to k people so that nobody is left out."""
 from itertools import product
-from math import comb, factorial
+from math import comb, factorial, perm
 
 
-def ways(n, k): return list(product(range(k), repeat=n))
+def onto(n, k):
+    """Take away the ways with a named empty tray, give back those with two, and so on."""
+    return sum((-1) ** j * comb(k, j) * (k - j) ** n for j in range(k + 1))
 
 
-def formula(n, k): return sum((-1)**j*comb(k, j)*(k-j)**n for j in range(k+1))
+WAYS = list(product(range(3), repeat=4))  # four letters, and for each of them the person who gets it
 
 
-def full(n, k): return sum(len(set(w)) == k for w in ways(n, k))
+def full(way, k=3):
+    return len(set(way)) == k
 
 
-# The sheet: 27 rows and 81 columns, and a ticket for each way.
-sheet = ways(7, 3)
-assert len(sheet) == 3**7 == 27*81 == 2187
-# On each list there are 128 tickets, but in the box one finds 128, then 127, then 126.
-box, found = list(sheet), []
-for brother in range(3):
-    assert sum(brother not in w for w in sheet) == 2**7 == 128
-    found.append(sum(brother not in w for w in box)); box = [w for w in box if brother in w]
-assert found == [128, 127, 126] and sum(found) == 381 and 3*128 == 384
-assert len(box) == 2187-381 == 1806 == 2187-384+3 and 2187-384 == 1803
-# The three that were called twice: all seven letters for one brother.
-twice = [w for w in sheet if sum(b not in w for b in range(3)) == 2]
-assert twice == [(b,)*7 for b in range(3)]
-# Three letters for two brothers, on the back of a bun bag.
-assert (len(ways(3, 2)), full(3, 2)) == (8, 6) and 8-1-1 == 6
-# The ticket that was drawn: the middle one gets letter 5, the eldest 3 and 6, the youngest the rest.
-drawn = (2, 2, 0, 2, 1, 0, 2)
-assert drawn in box and [drawn.count(b) for b in range(3)] == [2, 1, 4]
-# The formula, its two ends, and the paper bags.
-assert all(full(n, k) == formula(n, k) for n in range(7) for k in range(5))
-assert all(formula(n, k) == 0 for k in range(1, 8) for n in range(k)) and all(formula(k, k) == factorial(k) for k in range(8))
-assert 9-3*4+3 == 0 == formula(2, 3) and 27-3*8+3 == 6 == formula(3, 3)
-assert 81-48+3 == 36 == formula(4, 3) and [formula(n, 3) for n in range(3, 8)] == [6, 36, 150, 540, 1806]
-bags = {frozenset(frozenset(i for i in range(7) if w[i] == b) for b in range(3)) for w in box}
-assert len(bags) == 301 and 301*6 == 1806
-# The puzzles.
-assert 2**7-2 == 126 == full(7, 2) and 243-3*32+3 == 150 == full(5, 3)
-assert 4**5-4*3**5+6*2**5-4 == 240 == full(5, 4) == comb(5, 2)*24
-# The play: with four, three and two letters the box is left with 36, 6 and 0 tickets.
-for n, finds, left in ((4, [16, 15, 14], 36), (3, [8, 7, 6], 6), (2, [4, 3, 2], 0)):
-    box, got = ways(n, 3), []
-    for b in range(3): got.append(sum(b not in w for w in box)); box = [w for w in box if b in w]
-    assert (got, len(box)) == (finds, left)
+def parts(n):
+    """All the divisions of the letters 1 to n into three parcels without names, none empty."""
+    seen = {frozenset(frozenset(i + 1 for i in range(n) if w[i] == p) for p in range(3)) for w in product(range(3), repeat=n) if full(w)}
+    return sorted(sorted(sorted(b) for b in d) for d in seen)
+
+
+def sizes(way):
+    return tuple(sorted((way.count(p) for p in range(3)), reverse=True))
+
+
+if __name__ == '__main__':
+    for n in range(1, 8):
+        for k in range(1, 5):
+            assert onto(n, k) == sum(full(w, k) for w in product(range(k), repeat=n))
+            assert (onto(n, k) == 0) if n < k else True
+        assert onto(n, n) == factorial(n)
+    assert len(WAYS) == 81 == 3 ** 4 and 81 - 48 + 3 == onto(4, 3) == 36 == 3 * 6 * 2 and 3 * 2 ** 4 == 48
+    assert 3 ** 7 == 2187 and 2 ** 7 == 128 and 2187 - 384 + 3 == onto(7, 3) == 1806
+    assert [3 ** n for n in range(3, 8)] == [27, 81, 243, 729, 2187]
+    assert [onto(n, 3) for n in range(3, 8)] == [6, 36, 150, 540, 1806]
+    assert [f'{onto(n, 3) / 3 ** n:.2f}' for n in range(3, 8)] == ['0.22', '0.44', '0.62', '0.74', '0.83']
+    # who is left out with seven letters: exactly one person, two people, and one named person
+    seven = [len(set(w)) for w in product(range(3), repeat=7)]
+    assert [seven.count(m) for m in (3, 2, 1)] == [1806, 378, 3] and 3 * (128 - 2) == 378 and 1806 + 378 + 3 == 2187
+    assert f'{381 / 2187:.3f}' == '0.174' and 378 + 3 == 381
+    # the professor alone: his tray empty, whatever the others get; three times that counts the 3 ways with two empty trays twice
+    assert sum(2 not in w for w in product(range(3), repeat=7)) == 128 and f'{128 / 2187:.3f}' == '0.059' and 3 * 128 == 384 == 381 + 3
+    # one each first, then the rest: too many
+    assert perm(4, 3) * 3 == 72 and perm(5, 3) * 9 == 540 and perm(7, 3) * 3 ** 4 == 17010 > 2187
+    five = [sizes(w) for w in product(range(3), repeat=5)]
+    assert five.count((3, 1, 1)) == 60 == 3 * 10 * 2 and five.count((2, 2, 1)) == 90 == 3 * 5 * 6 and 60 + 90 == 150 == onto(5, 3)
+    assert 60 * 3 == 180 and 90 * 4 == 360 and 180 + 360 == 540
+    # too few letters, and just enough
+    assert 9 - 12 + 3 == onto(2, 3) == 0 and 27 - 24 + 3 == onto(3, 3) == 6
+    # parcels without names
+    assert len(parts(4)) == 6 and len(parts(7)) == 301 == 1806 // 6 and 1806 % 6 == 0 and 2187 % 6 == 3
+    # the questions: five letters for two people, six for three, two parcels
+    assert onto(5, 2) == 30 == 2 ** 5 - 2 and 30 // 2 == 15 == 2 ** 4 - 1 and onto(4, 4) == 24 == 256 - 4 * 81 + 6 * 16 - 4
+    print('ok')

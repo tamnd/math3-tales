@@ -107,7 +107,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
 | 4.1 | Ten Pigeons, Nine Holes | Mười bồ câu, chín ô chuồng | They try for an evening to get around it. It is not the fault of the pigeons |
-| 4.2 | Somebody Is at Least Average | Có người ít nhất cũng bằng mức trung bình | A hundred pigeons and nine holes, and one hole has at least twelve in it. Nobody can say which |
+| 4.2 | Somebody Is at Least Average | Đâu thể ai cũng dưới mức trung bình | A hundred pigeons and nine holes, and one hole has at least twelve in it. Nobody can say which |
 | 4.3 | What the Hole Is | Cái gì là ô chuồng | Points on a stamp, sums of coins, days in a row. The trick is always to find the holes |
 | 4.4 | The Lighthouse That Came Back | Ngọn hải đăng quay về | The lamp turns by the same crooked angle each minute. Within ten minutes it points almost where it began, and the holes are pieces of the circle |
 | 4.5 | The Queue for the Ferry | Hàng người chờ phà | Ten people in a row. Four of them get taller or four of them get shorter, whatever the row is |
@@ -132,7 +132,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 6.2 | Guess a Power | Đoán một lũy thừa | They try if a power fits the rule. Two of them do, and a mixture of the two hits the first two paths |
 | 6.3 | When Both Guesses Are the Same | Khi hai lần đoán trùng nhau | Oliver's trick needs two answers and finds only one. The second one was hidden beside it |
 | 6.4 | One Extra Stone Each Day | Mỗi ngày thêm một viên | Something is added at each step. One answer that fits, and then all the answers of the rule without the extra |
-| 6.5 | Whole Numbers out of a Crooked One | Số nguyên từ một con số lẻ | A formula full of the root of five, and out come 1, 1, 2, 3, 5 without a fraction |
+| 6.5 | Whole Numbers out of a Crooked One | Số nguyên từ một con số dài đuôi | A formula full of the root of five, and out come 1, 1, 2, 3, 5 without a fraction |
 | 6.6 | The Rule That Runs Away | Quy tắc chạy mất dạng | Squaring at each step. A few of these rules become tame with a new name for the numbers. For most there is no trick, and the paver is allowed to say so |
 
 ### Chapter 7: The Endless Washing Line | Dây phơi không có đầu cuối
