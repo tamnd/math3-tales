@@ -108,7 +108,7 @@ Lọc tiếng ồn trong một cuộc gọi là làm việc với cái bóng nà
 | Quãng ngang dài ngắn là tiền trả thêm.
 :::
 
-Người mua ký nhận tấm thẻ của bà đan giỏ. Lúc ra về, ông ta uống một gáo nước ở cái thùng hứng nước mưa sau nhà kho rồi ngó vào thùng. Thùng cao bằng Alice, và chỉ nửa trên có ô kính nhìn vào. "Hôm nay tôi thấy được mặt nước", ông nói, "còn có hôm tôi chỉ thấy là mình không thấy. Lúc ấy tấm thẻ của bà nói sao?" Ở đây chẳng có loại đất nào để kê thành dòng, mà cắt một lát thì xem ra cũng không hợp.
+Người mua ký nhận tấm thẻ của bà đan giỏ. Lúc ra về, ông ta ghé uống nước ở cái vòi của thùng hứng nước mưa sau nhà kho. Thùng đậy nắp, và chỉ nửa trên có ô kính nhìn vào. "Hôm nay tôi thấy được mặt nước", ông nói, "còn có hôm tôi chỉ thấy là mình không thấy. Lúc ấy tấm thẻ của bà nói sao?" Ở đây chẳng có loại đất nào để kê thành dòng, mà cắt một lát thì xem ra cũng không hợp.
 
 ## Bí mật toán học
 

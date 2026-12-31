@@ -110,7 +110,7 @@ Whoever cleans the noise out of a telephone call works with this shadow. The tel
 | Is for all cards one size.
 :::
 
-The buyer signed for the weaver's card. On the way out he drank from the rain barrel behind the shed and looked into it. The barrel is as tall as Alice, and only its upper half has a window of glass. "Today I can see the water", he said, "and on other days I see that I cannot see it. What does your card say then?" There were no soils here to give a row to, and a slice did not seem to fit either.
+The buyer signed for the weaver's card. On the way out he drank from the tap of the rain barrel behind the shed. The barrel has a lid, and only its upper half has a window of glass. "Today I can see the water", he said, "and on other days I see that I cannot see it. What does your card say then?" There were no soils here to give a row to, and a slice did not seem to fit either.
 
 ## The mathematical secret
 
