@@ -10,7 +10,8 @@ WOOD, BLUEDOOR, IRON, BRASS, PAPER = '#d9b98c', '#8fb3d9', '#6f7680', '#c79a2b',
 def padlock(s, x, y, closed=True, colour=None, k=1.0):
     """A padlock with its middle at (x, y). An open one has its bow lifted and turned away."""
     colour = colour or (ORANGE if closed else GREY)
-    d = f'M{x - 6 * k} {y - 3 * k}v{-6 * k}a{6 * k} {6 * k} 0 0 1 {12 * k} 0v{6 * k}' if closed else f'M{x + 6 * k} {y - 3 * k}v{-9 * k}a{6 * k} {6 * k} 0 0 1 {12 * k} 0v{3 * k}'
+    x0, up, down = (x - 6 * k, 6 * k, 6 * k) if closed else (x + 6 * k, 9 * k, 3 * k)
+    d = f'M{x0} {y - 3 * k}v{-up}a{6 * k} {6 * k} 0 0 1 {12 * k} 0v{down}'
     s.path(d, stroke=colour, width=3 * k)
     s.rect(x - 10 * k, y - 3 * k, 20 * k, 16 * k, colour if closed else '#fff', colour, 2 * k, r=3)
 
