@@ -1,282 +1,193 @@
 ---
-title: Ten Laws in the Dark
+title: Eight Rules on One Nail
+form: 2
+quote: "I shook it, I held it up to the lamp, and I asked it politely. It does not point anywhere."
+by: "Oliver, about a recipe"
 ---
 
-::: sofar
-**The story so far.** Deep under the Valley of Engines, Oliver and Alice have promised to put a store in order. If they do it by Saturday noon, there will be oil for the winter, and they may stay with Number Eight, the machine that nobody has ever seen whole. They know which clocks can count. The rest is one large heap and one small lamp. And today is Tuesday, and Dunmirra needs the lamp.
+What can a list, a recipe and a dial have in common? Behind the door of the store there was at least something that they shared, and that was a nail.
+
+The store has no windows. The stool of Forsolk stood on the threshold, half outside and half inside, so that he did not have to move for either. Three shelves ran past him into the dark. On the left one lay slips of paper with two numbers each. On the middle one lay recipes, such as $2+3x$ or $1-3x+x^2$, which say what to do with a number $x$, whichever number it may be. The right one held the settings of Number Eight. This is the machine at the bottom of the Dark Works: it has eight dials, and one beat of it changes them all at once by a fixed plan. What it is for, nobody knows.
+
+Three such different shelves would need three cards with instructions, one would think. There was one nail in the wall, and on it hung one card. It had eight lines, and above them somebody had written: *Good for all three.*
+
+![Figure 1. The inside of the store. Three shelves with three kinds of things, and one card on one nail for all of them.](figs/01-en.svg)
+
+Oliver protested. In volume A1 the things that one adds and stretches were called vectors, and a vector is an arrow, as everybody knows. He took a recipe from the shelf, shook it, and held it up to the lamp to look for the point. Nothing. "Then it is not a vector," he said, "and the card is hanging on the wrong nail."
+
+Can eight lines hold for a slip of paper, a recipe and a machine at the same time?
+
+## What one does at a shelf
+
+The professor did not ask what the things were. He asked what one could do with them. Two orders came to the store day after day, Forsolk said: "both of these together" and "this one three times over". So Alice took two things from each shelf and filled both orders.
+
+| Shelf | One | Another | Together | The first one, twice |
+|---|---|---|---|---|
+| Lists | $(1,2)$ | $(3,1)$ | $(4,3)$ | $(2,4)$ |
+| Recipes | $2+3x$ | $1-3x+x^2$ | $3+x^2$ | $4+6x$ |
+
+For the lists one adds place by place. For the recipes one adds the plain numbers, then the amounts of $x$, then the amounts of $x^2$. For the dials she took the setting with 1 on all of them, and the setting that Number Eight shows one beat later. Dial by dial they can be added too.
+
+![Figure 2. Eight dials with 1 on each, the same dials after one beat, and the sum of the two settings, dial by dial.](figs/02-en.svg)
+
+None of this needs a point at the end. It needs a sum and a stretching, and both have to be decent: it must not matter in which sequence one adds, or whether one stretches before the adding or after it. What "decent" means is what stood on the card.
+
+| | The rule | In the words of the store |
+|---|---|---|
+| 1 | $u+v=v+u$ | First this and then that, or the other way round |
+| 2 | $(u+v)+w=u+(v+w)$ | It does not matter which two one packs first |
+| 3 | $v+\mathbf 0=v$ | There is a thing $\mathbf 0$ that adds nothing |
+| 4 | $v+(-v)=\mathbf 0$ | Each thing has an opposite that takes it back |
+| 5 | $a(u+v)=au+av$ | Stretch the parcel, or stretch what is in it |
+| 6 | $(a+b)v=av+bv$ | Two times and three times are five times |
+| 7 | $(ab)v=a(bv)$ | Three times the double is six times |
+| 8 | $1v=v$ | One times a thing is the thing |
+
+Here $u$, $v$ and $w$ are any things from the same shelf, and $a$ and $b$ are any numbers from a **field**. A field, as in tale 1.1, is a set of numbers in which one can divide by all but 0, such as the fractions or the clock with five hours.
+
+A shelf with a sum and a stretching that obey all eight rules is called a **vector space** over that field, and the things on it are called **vectors**. That is the whole meaning of the word. An arrow is a vector because arrows can be added and stretched by these rules, and for the same reason a recipe is one. The book name for such a recipe is **polynomial**. Oliver put it back on the shelf and wished it a good evening.
+
+## The rule that nobody needed
+
+The last line made him laugh. One times a thing is the thing! Who had been paid for writing that down?
+
+Professor Abel said nothing, but he turned the lamp a little. In the corner stood a fourth shelf, a small one, and it had no card. It held slips with two numbers, like the first one, and somebody had built a stretching device for it. The device multiplied the first number and dropped the second one behind the shelf:
+
+$$c\cdot(x,y)=(cx,\,0)$$
+
+![Figure 3. The faulty shelf. The device sends (3, 2) to (6, 0) when it is asked for the double, and even when it is asked for one times the thing it gives back (3, 0).](figs/03-en.svg)
+
+"Crooked, but surely not against the rules," said Oliver. Alice went down the card, line by line. The first four speak of adding only, and the adding was in order. For the other lines she wrote down both sides, with $u=(x,y)$ and $v=(s,t)$.
+
+| Rule | Left side | Right side | Does it hold? |
+|---|---|---|---|
+| 5 | $a(u+v)=(ax+as,\,0)$ | $au+av=(ax+as,\,0)$ | yes |
+| 6 | $(a+b)u=(ax+bx,\,0)$ | $au+bu=(ax+bx,\,0)$ | yes |
+| 7 | $(ab)u=(abx,\,0)$ | $a(bu)=(abx,\,0)$ | yes |
+| 8 | $1u=(x,\,0)$ | $u=(x,\,y)$ | only if $y=0$ |
+
+Seven rules had looked at the device and found nothing wrong with it. The eighth, the one that nobody needed, caught it.
+
+::: {.verse}
+**The Eighth Rule**
+
+| "One times a thing is still the thing,"
+|     The lowest line explained.
+| They laughed, until a three and two
+|     Went in, and three remained.
+|
+| The other seven had looked on,
+|     And not one raised a hand.
+| The one that had been laughed about
+|     Was quick to understand.
 :::
 
-At six in the morning the light went up the passage to the pumps, and there was nothing left.
+## Things that fall off the shelf
 
-It was not like night. At night one waits a little, and then there is a window. Here Alice waited a little, and then she was a person who had waited a little.
+There is one more condition, and it is hidden in the word "shelf". What comes out when one adds or stretches must lie on the same shelf again.
 
-"Is everybody here?" she asked.
+Oliver wanted to tidy up and put all recipes with highest power exactly $x^2$ on a board of their own. He put $x+x^2$ there, and $1-x^2$ beside it, and then somebody ordered both together. The squares cancelled, and what came out was $1+x$. It has no $x^2$ in it, so it fell off the board. Even $\mathbf 0$ is missing there.
 
-"I think so," said Oliver's voice.
+![Figure 4. The values of two recipes with highest power 2, and of their sum. The sum is a straight line, so it belongs to another board.](figs/04-en.svg)
 
-"I am," said Forsolk. "Since the spring."
+The board becomes a vector space if one takes the recipes with $x^2$ or lower powers. Another board of his held all lists of two whole numbers, with the fractions as multipliers. There half of $(1,0)$ is $(\tfrac12,0)$, and that has no place among whole numbers.
 
-"This is very interesting," said Professor Abel, from a place where he had not been before.
+## Over which numbers?
 
-## Soft, cold and round
+At the very top of the card was a line that Alice had not noticed before: *Numbers used:* and then a blank. She asked if it mattered.
 
-Oliver had thought about it in the night, and he had a plan. A person has ten fingers. One can feel what a thing is. So he sat down at the edge of the heap, and for two hours he put soft things on the left, cold things on the right and round things behind him. He was quick, and he hummed.
+It does. Take the lists of two hours from the clock with five hours, and with them the hours as multipliers. There are $5\cdot5=25$ such lists, so the whole space fits on a page. What are all multiples of $(1,2)$? Three times it is $(3,6)$, and 6 is 1 on this clock, so it is $(3,1)$.
 
-"What have you got?" asked Alice.
+![Figure 5. All multiples of (1, 2). On the left with the numbers 0 to 4 of the clock, five points in a plane that has only 25. On the right the multiples by 0, 1, 2 and 3 with usual numbers, which lie on one straight line.](figs/05-en.svg)
 
-"Three very good shelves," said Oliver. "The soft one is nearly full."
+Over $\mathbb F_5$ the list $(3,1)$ is a multiple of $(1,2)$. Over the fractions it is not. The slip is the same, the numbers that one may multiply by are different, and so the space is a different one. So nobody says "the vector space of the lists" without saying over which field, and Forsolk does not give anything out before the blank is filled in. The four operations are all that is needed for elimination, the method of A1 for systems of equations, so elimination works over each field.
 
-She felt her way along it. There was a sack, a glove, half a loaf of bread, one of Forsolk's scarves, and then something that was soft, and also warm, and it bit her.
+## Why eight rules are worth a nail
 
-"That's Euclid," said Alice.
+Suppose that one can show something by using these eight lines and nothing else. Then it has been shown for all shelves in one go, also for those that nobody has built yet. Alice tried it. Is zero times a thing always the thing $\mathbf 0$?
 
-On the cold shelf lay a pump handle, a brass plate, and the nose of Euclid, who had moved on. On the round shelf she found a sieve, a clock and Forsolk's hat. She had the form in her pocket. She could not read it, but she knew it by heart, and there was not one word on it about cold.
+$$0v=(0+0)v=0v+0v$$
 
-"The oil man doesn't ask what a thing *is*," she said. "He asks if the ten laws hold. The laws are about adding and stretching. So a shelf isn't for things that are like each other. It's for things that one can put *together*."
+This is rule 6. Add the opposite of $0v$ on both sides, and $\mathbf 0=0v$ is left. For lists one could have seen this at a glance. But now it is also true for recipes and for the dials of Number Eight. In the same way $v+(-1)v=(1-1)v=0v=\mathbf 0$, so $(-1)v$ is the opposite $-v$. Rule 8 was needed for this one, because it turns $v$ into $1v$.
 
-There was a silence, in which one could hear somebody take something off a shelf again, and then a second thing, and then very many.
+![Figure 6. A proof that uses only the eight rules is made once, and each shelf that obeys them may use it.](figs/06-en.svg)
 
-![Figure 1. The three shelves of Tuesday morning, as nobody saw them. They are soft, cold and round, and one thing is on two of them.](figs/2-heaps.svg)
+So people try to find the card on as many shelves as they can.
 
-## Four questions for a box
+| Thing | Sum | Multiple | Field |
+|---|---|---|---|
+| A sound, as air pressure in time | both sounds at once | the same sound louder or softer | real numbers |
+| A setting of Number Eight | dial by dial | all dials times the same number | fractions |
+| A solution of $x+y+z=0$ | again a solution | again a solution | any field |
+| A list of 0 and 1 on the clock with two hours | $1+1=0$ at each place | only by 0 and 1 | $\mathbb F_2$ |
 
-After breakfast they did it another way. There were boxes in the heap, and in each box there were things of one kind. One of them took a box on their knees, and the others asked.
+The first line is what a mixing desk lives on. The air adds two sounds by itself, and everything that is proved for vectors may be used for music, although no sound has ever had an arrowhead.
 
-"Put two of them together. Is it again one of them?"
+## The road so far
 
-"Is there one that changes nothing?"
+![Figure 7. The road of this tale. The two checks in the middle are the ones that Oliver and Alice needed.](figs/07-en.svg)
 
-"Does each one have an opposite, so that the two together are the one that changes nothing?"
+::: {.verse}
+**What Is a Vector?**
 
-"And if you take one of them three times, or half of it, is that in the box too?"
+| It need not point, it need not fly,
+|     It need not have a length.
+| You add it to its like, and by
+|     A number change its strength.
+|
+| A list, a sound, a recipe,
+|     They all may lie in store,
+| And add and stretch respectably:
+|     The eight rules ask no more.
+:::
 
-Linnet's book has ten laws, and the other six are about the order of things and about brackets. They asked those as well. But these four were the ones at which a box fell off its shelf.
-
-The sacks fell off first. "Flour and flour is flour," said Oliver. "And the empty sack changes nothing. And the opposite..." He thought. "What do I put to a sack of flour, so that nothing is left?"
-
-"Mice," said Forsolk.
-
-It was the best answer, but it was not in the box. The flour went to the kitchen.
-
-Next came the sieves. If you hold two sieves one under the other, then only that falls through which gets through the finer one. So two sieves are again a sieve. One of them had holes as wide as a fist, and it changed nothing. "It's like the empty sack," said Oliver. "And now the opposite of a fine one. A sieve that lets fall what the other one has kept." He laughed. The sieves went to the kitchen too.
-
-But the rods stayed. One lays them end to end, forwards or backwards, and forwards and backwards is nothing. The brass plates stayed, and there were six numbers on each, and one could feel them with a finger. There were recipe cards with punched holes, and they stayed. The panels with three switches made some trouble.
-
-"Take it three times," said Alice.
-
-Oliver pressed the switches, and again, and again. "Three times is the same as once," he said.
-
-"And half of it?"
-
-He tried to press by half. "It won't."
-
-"Then it counts with the clock with two hours," said Alice. "There's no half on that one. You may only stretch a thing by the numbers of its own shelf. That's why he wants to know the numbers *first*." They could hear that she was pleased with the oil carrier.
-
-There was also a machine for stretching rods. One put in a rod and set a number, and the rod came out so many times as long. That is to say, it should have. Whatever number they set, there came out a rod of no length at all. The professor took it on his knees and tried all the laws on it, and he got happier each time. "It keeps nine of them," he said. "It has no trouble with brackets. It only does not know that once a thing is the thing. I have rarely met such good manners in a person who does nothing."
-
-That went out as well. By eleven they had four shelves. Oliver had built them by feeling, and if one of them was crooked, nobody would know until six.
-
-## Two and three
-
-The fifth box was heavy, and it was Oliver's.
-
-"Gears," he said. "Each one has a little frame. You turn on this side, and it turns on that side." He felt along the rim of the first one, and there was a number punched in the brass. "Two. I turn once, and it turns twice." There were others with three, and five, and six, and also with a half and a third. And one could plug the end of the one into the beginning of the next, and it clicked.
-
-"Two and two," said Oliver, and he plugged, and turned the handle once. At the other end he held his finger against the axle and counted. "Four! Good. That's a decent box."
-
-He took the two and the three.
-
-He turned the handle once, and he counted. He did it again, more slowly. "Six," he said.
-
-"Isn't there a five?" asked Alice.
-
-"There is a five. It's here. But two and three don't make it. They make *six*." After a clock on which six was one, he had been patient with many things. But a gear is an honest object, and it has a number on it. "And there's no nought in it either. I've felt all of them. A box that can't add two and three and hasn't got a nought! That isn't a shelf, that's a mistake." And he gave the box a push with his foot.
-
-The floor of the store is iron, and it is smooth. They heard the box go out through the door. They heard it for a long time. At last, quite far away, there was a small *ting*.
-
-"What was that?" asked Alice.
-
-"The end of it," said Oliver.
-
-But was he right? Put the four questions to the gears, one after another. Do you find one at which they fall off the shelf?
-
-## Something that does nothing
-
-For the upper shelves there was a hoist, a crank and a drum with a rope, and between the two there was a slot for a gear. Oliver put a crate on the hook. He had taken off his shoes, because feet are good at floors, and in his third step he trod on something and said a word that belongs to the harbour.
-
-It was a gear. It must have jumped out of the box. "Well, at least it's good for something," he said. He pushed it into the slot and took hold of the crank. If he was lucky, it was the five, and then the crate would fly.
-
-He turned the crank once. The drum turned once.
-
-He turned it three times, and the drum turned three times. The crate rose at its ease. It was exactly as if there were no gear in the slot at all.
-
-"What a silly thing," said Oliver. "It does *nothing!*"
-
-Then it was so quiet that they could hear the jug under the lift.
-
-"Oliver?" asked Alice.
-
-"It does nothing," said Oliver, in quite another voice. "It changes nothing. That's what I asked the sieves! *Who changes nothing?* If I plug this one to the two, it's a two. If I plug it to the three, it's a three." He pulled it out of the slot and felt along the rim. "And there's a *one* on it. I looked for one with a nought on it. I looked at the number, and I never asked what it does."
-
-"You did it with your finger," said Alice. "Looking."
-
-"Two and three *are* six, in that box. Why not? No law says that two and three have to be five. It only says that it must be one of them. And it is." He was walking up and down, and one could hear it by the things that he trod on. "And the opposite of the two. Together they must make the one. Turn twice as often, and then half as often."
-
-"The half," said Alice.
-
-"The half! It was in there, and I didn't even wonder why. The third is the opposite of the three. And three times the two is two and two and two." He counted on his toes. "Eight! It doesn't *look* as if it were three times the two. But that's what it is."
-
-$$2 \oplus 3 = 2 \cdot 3 = 6, \qquad 2 \oplus \tfrac12 = 1, \qquad 3 \odot 2 = 2 \cdot 2 \cdot 2 = 8.$$
-
-![Figure 2. The adding of the gears. Two and three make six. Two and a half make one, and one is the gear that does nothing. Oliver writes a ring round the plus, so that nobody takes it for the usual one.](figs/2-gears.svg)
-
-"And half of the two?" asked Alice. "That would be a gear that makes a two, if you take it twice."
-
-Nobody said anything. One and a half was too much, for one and a half times one and a half is two and a quarter.
-
-"There are two long cones in that box, with a belt," said Forsolk from his place. "You push the belt along, and it makes everything in between. My uncle used it when he was undecided."
-
-"Then all ten hold," said Oliver. "It's one of the best boxes we've got." And after a while he said, "Where is it?"
-
-## Eight things on a wall
-
-He went alone, because it was his foot.
-
-It is a strange thing to look for a box that one has kicked away in the dark. He went along the wall with his right hand, and he slid his feet. The iron was cold. There was a pipe, and there was a doorpost, and then for a long time there was nothing. Then under his hand there was glass.
-
-It was round, and as large as a plate. He knew where he was.
-
-Yesterday he would have said that he had seen Number Eight, three eighths at a time. Now he saw it better. After the first glass came a second one, and all of them stood in one row, at the same height, close together. Round each one ran a ring with fine lines. He counted with his fingernail. There were ten, and then a longer one, and between two of them there were ten again, much finer. Somebody had wanted to know this to a hundredth. Below the row he found a wheel as large as the wheel of a cart, with a brake shoe on it, and it was tight. And then there was a crank.
-
-It was a small crank with a wooden handle, and the wood was worn. It was made for one turn, and for one hand. He held it, and it fitted.
-
-He did not turn it. He only stood there for a while, like a person at the bed of somebody who is asleep.
-
-"One beat," said a voice behind him. "That's what it's for. One turn, one beat."
-
-It was Dunmirra. He had not heard her come, and there was no lamp. It was in her other hand, and it was out.
-
-"To save oil," she said. "What are you looking for?"
-
-"A box," said Oliver.
-
-"It's at your foot," said Dunmirra. "It hit her at ten past eleven. She rang." She laid two fingers on the iron, as if to beg pardon for him. Then she bent down in the dark and gave him the box, and she did not have to feel for it.
-
-![Figure 3. What Oliver has under his hands: eight dials in a row, the wheel with the brake, and the crank for one beat. The box lies at the foot of the wall.](figs/2-wall.svg)
-
-## Six o'clock
-
-At six there was light again. It came through the door, three steps wide, and it was so bright that they had to shut their eyes.
-
-Then they looked at what they had done. It was a heap with planks in it. One of the shelves was so crooked that the things on it had all gone to live at one end. But it was five shelves. On the first there were rods, and on the second plates. On the third there were recipes, each with its jars, on the fourth there were panels, and on the fifth there were gears. In the light one saw at once that they had nothing to do with each other.
-
-"And they all do the same," said Alice. She found it more beautiful than she wanted to say.
-
-Dunmirra went along the shelves with the lamp, and she touched each one. At the fifth she stopped. "Gears," she said. "Two and three are six. Good." She said it as other people say that it has stopped raining.
-
-"In Linnet's book there is a puzzle about a money changer," said Professor Abel. "He has the same way of adding."
-
-"I skipped that one," said Oliver.
-
-"I know," said the professor.
-
-Forsolk held the form against his hat and wrote *yes*, and *yes*, and *yes*, five times, behind the question about the ten laws. Alice had taken the lamp to look at the jars. They stood in a row in front of the recipes, and each had a label, and the label on the first one was 1, and on the second one *x*. Then came *x* with a little 2, and *x* with a little 3. She went three steps, and the light went with her, and the jars went on. She went another three steps.
-
-"Mr Forsolk," she called, "where does this shelf stop?"
-
-"I couldn't tell you," said Forsolk. "I stand here."
+Alice hung the card back on its nail. Then she went along the shelf with the recipes, with one hand on the wood. After $x^2$ came $x^3$, after $x^{40}$ came $x^{41}$. She walked for a good while, and the shelf did not stop. On the floor stood the basket for the customers, and it was a small one. How does one fetch things from a shelf without end, if the basket holds only so many?
 
 ## The mathematical secret
 
-A **vector space** over a field $F$ is a collection of things that one can add, and that one can multiply by the numbers of $F$, so that the ten laws hold. The laws do not say what the things are. They do not say either what the sign for adding looks like, or how the nought is called. They only ask how all this behaves.
+> Let $F$ be a field. A **vector space over $F$** is a set $V$ with a sum $u+v$ in $V$ for all $u,v$ in $V$ and a multiple $av$ in $V$ for all $a$ in $F$ and $v$ in $V$, such that for all $u,v,w$ in $V$ and all $a,b$ in $F$:
+>
+> 1. $u+v=v+u$
+> 2. $(u+v)+w=u+(v+w)$
+> 3. there is a $\mathbf 0$ in $V$ with $v+\mathbf 0=v$ for each $v$
+> 4. for each $v$ there is a $-v$ in $V$ with $v+(-v)=\mathbf 0$
+> 5. $a(u+v)=au+av$
+> 6. $(a+b)v=av+bv$
+> 7. $(ab)v=a(bv)$
+> 8. $1v=v$
+>
+> The members of $V$ are called **vectors**, and the members of $F$ are called **scalars**.
+>
+> **Consequences:** in each vector space $0v=\mathbf 0$ and $(-1)v=-v$.
+>
+> **Subspace:** a part $W$ of $V$ is a vector space with the same sum and the same multiples if and only if $\mathbf 0$ is in $W$ and all sums $u+v$ and multiples $av$ of members of $W$ are in $W$ again.
+>
+> **Examples:** $F^n$, the lists of $n$ numbers from $F$, and $F[x]$, the polynomials in $x$ with coefficients from $F$. A polynomial is its list of coefficients.
 
-In lists, tables and polynomials one adds place by place, and the nought looks like a nought. The gears are an example in which it does not. The things are all positive numbers $g$, the field is $\mathbb{R}$, and
+How to read the signs: $u,v,w$ are vectors and $a,b$ are numbers. The number $0$ and the vector $\mathbf 0$ are two different things, and in $0v=\mathbf 0$ both appear. In rule 6 the plus on the left adds two numbers, and the plus on the right adds two vectors. The square brackets in $F[x]$ say that $x$ is a sign to calculate with.
 
-$$g \oplus h = g \cdot h, \qquad c \odot g = g^c.$$
+## Alice's notebook
 
-The nothing is 1. The opposite of $g$ is $\tfrac1g$. And the last two laws, which look so dull in Linnet's list, are the rules for powers that one learns at school:
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Vector space | One card on one nail | One proof for lists, recipes, sounds and dials |
+| Vector | A thing that lies on such a shelf, with or without a point | To add and to stretch |
+| Rule 8 | The device that dropped the 2 | A rule that looks like a joke can be needed |
+| Closed | The sum that fell off the board | The first check for each new shelf |
+| Over $F$ | The blank at the top of the card | To say which numbers may stretch |
 
-$$(g h)^c = g^c h^c, \qquad g^{a+b} = g^a \cdot g^b.$$
+## Think about it
 
-The field belongs to the space. The panels are a space over $\mathbb{F}_2$, and there one can take a thing nought times or once. The rods are a space over the fractions if one stretches them by fractions only. In the last tale of this chapter the same shelf will be counted with two kinds of numbers, and it will not have the same size both times.
+1. Another device keeps the second number: $c\cdot(x,y)=(cx,y)$. Which rule catches it?
+2. On the clock with two hours, what values does the recipe $x+x^2$ give for $x=0$ and for $x=1$? Is it the recipe $\mathbf 0$?
+3. Solve $x+2y=1$ and $2x+y=1$ on the clock with five hours.
 
-::: verse
-| Tell me no colour and tell me no name.
-| Two of you added: is one of you the sum?
-| Whom can I add, so that all stays the same?
-| Who takes me back to the place I came from?
-| Answer me that, and you're in from the heap.
-| Answer me wrong, and the flour will keep.
-
-*Made in the dark between nine and eleven. Nobody knows any more who said which line.*
+::: {.answers}
+**Answers.** 1. Rule 6. For $a=b=1$ the left side is $2(x,y)=(2x,y)$ and the right side is $(x,y)+(x,y)=(2x,2y)$. They are different when $y$ is not 0. Rules 5, 7 and 8 hold. 2. It gives $0+0=0$ and $1+1=0$. So all its values are 0, but the recipe is not $\mathbf 0$, because it says "one $x$ and one $x^2$". The shelf holds recipes and not values. Over the fractions this difference never shows, because there only the recipe $\mathbf 0$ gives 0 for each $x$. 3. Take twice the first equation away from the second: $-3y=-1$, so $3y=1$. The inverse of 3 is 2, so $y=2$ and $x=1-4=-3=2$. The check: $2+4=6$ and $4+2=6$, and both are 1.
 :::
 
-## Try it at home: noughts and crosses without a draw
+## History notes
 
-You know the game with nine squares and three in a row. Clever people always play it to a draw. So give the board the numbers 0, 1 and 2 across, and 0, 1 and 2 down, and let it be a space that counts with the clock with three hours. After two comes nought. So a line that walks out on the right comes in again on the left.
+**Peano's card.** The first list of rules of this kind is in a book that Giuseppe Peano published in Turin in 1888, "Calcolo geometrico". The rules say that $a+b=b+a$, that a number can be shared out over a sum, and also that $1a=a$. Peano named his teachers in the matter: Leibniz, Möbius, Grassmann and Hamilton. He knew that polynomials fit the rules too. The book had little influence for many years. Work that rests on such rules alone came back with the dissertation of Stefan Banach in 1920. He needed them for spaces whose members are functions.
 
-![Figure 4. All twelve lines of the board: three across, three down and three on each slope. Each line has one colour. Four of them look broken, but a clock with three hours sees no difference.](figs/2-lines.svg)
-
-Now there are twelve lines in place of eight, and through each square there go four. Play by the old rules, but with all twelve. You will never get a draw again, however well you both play. One of you has five crosses when the board is full, and on this board nobody can put down five without a line of three.
-
-::: {.play #strange-sums}
-![](figs/play-still.svg)
-
-**What does nothing?** Forsolk has five more boxes, and it is dark. In each box things are added in another way. Lay two things together and feel what comes out. Then say which one changes nothing, and which one is the opposite of the marked one. In one of the boxes there is no opposite, and this box goes to the kitchen. *On paper: one of you thinks of a way to add the numbers from 1 to 9, and the other one asks for sums.*
-:::
-
-## Puzzles
-
-1. In the box of gears, what is two times the gear 3, and what is minus one times the gear 5?
-2. Somebody has pasted the labels of a shelf on wrongly, and each label is 3 too large. So the things with the labels 5 and 6 together make the thing with the label 8. Which label is on the nothing? And which one is on the opposite of 5?
-3. Take a board with nine squares and write one number of the clock with three hours into each square. One adds two boards square by square. How many boards are on this shelf? Which one is the nothing? And what is three times a board?
-
-::: answers
-**1.** Two times the gear 3 is 3 · 3 = 9. Minus one times the gear 5 is the gear one fifth, its opposite. **2.** Really the things are 2 and 3, and together 5, so the label is 8. The nothing is 0, and its label is 3. The opposite of 5 is really −2, and its label is 1. Check it: 5 and 1 make 5 + 1 − 3 = 3. **3.** There are 3 choices for each of nine squares, so 3⁹ = 19,683. The nothing is the board with nine noughts. Three times any board is the nothing too, because on this clock three is nought.
-:::
-
-## Where the story is not quite true
-
-A real gear has whole teeth, so its number is always a fraction. The gear that makes a two when one takes it twice would need a number that is not a fraction. This is why Forsolk needs the two cones, and they would have to be endlessly long to make everything from very slow to very fast. With teeth alone, half of the two is not in the box.
-
-And four questions are not ten. Oliver and Alice asked the other six too, and the tale does not tell it, because it was dark and it took until eleven.
-
-## On the landing
-
-On the bench in front of the lift there were four plates, and today one could see what was on them. Oliver had a plaster on his foot, and Dunmirra had put it on without a word. Under it there was a small mark in the form of a one.
-
-"It's a good thing to know," he said. "I looked for the nought everywhere, and I was standing on it."
-
-"Tomorrow," said Alice, "I'm going to find the end of that shelf."
-
-From the store there came a small cough. It was the kind of cough with which a polite person says that their uncle tried that as well.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · A lost weekend**
-
-In 1947 the mathematician Richard Hamming worked at Bell Labs in the United States. The computers there ran over the weekend, when nobody was with them. One Monday he came to work and found that an error early on had spoiled everything after it. If a machine can notice an error, he asked, why can it not also find the place and correct it? His answer was printed in April 1950. One adds a few noughts and ones to a message, and each of them watches over a part of it. The good messages are then a shelf like the one with the panels: if one adds two of them, there is again a good one.
-
-*Source: J. J. O'Connor and E. F. Robertson, "Richard Wesley Hamming", MacTutor, University of St Andrews.*
-:::
-
-::: card
-**It really exists · Eighty-one cards**
-
-The game Set has 81 cards. On each card there are figures with four features, and each feature has three values. One looks for three cards that agree or are all different in each feature. These are the lines of a space with four numbers from the clock with three hours. How many cards can lie on the table without such a line? The answer is 20, and Giuseppe Pellegrino proved it in 1971, three years before the game was invented. For more features the question was hard for a long time. In May 2016 there came a new idea, and with it a proof of three pages that the share of such cards gets very small.
-
-*Source: Erica Klarreich, "Simple Set Game Proof Stuns Mathematicians", Quanta Magazine, 31 May 2016.*
-:::
-
-::: links
-**Next tale:** 1.3, *An Endless Shelf and a Small Basket*, where the pump room orders one of each.
-
-**Look back:** A1 4.1, *The Laws of a World*. There the ten laws stand in a list, and the money changer is in the third puzzle.
-
-**A postcard from the station N2** (Multivariable Calculus): *"Dear Alice, up here each point of the mountain has an arrow on it that shows the way up. One can add two mountains, and then one adds the arrows. What does one do with a flat country? Edmund & Sons, Mountain Branch."*
-
-**In the Math3 Handbook:** A2, section 1.2, the pitfall `pit:fld-polynomial-function`, the algorithm `alg:fld-rref`, the examples `ex:fld-system-f5` and `ex:fld-rank-depends`, and the figure `fig:fld-finite-plane-lines`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Abstract linear spaces", MacTutor, University of St Andrews.*

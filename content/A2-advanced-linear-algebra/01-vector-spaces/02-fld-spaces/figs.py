@@ -1,128 +1,180 @@
-"""The pictures of A2 1.2. The twelve lines of the board are computed."""
-from math import cos, radians, sin, sqrt
+"""The seven pictures of A2 1.2: the store, the dials of Number Eight, the faulty shelf, a sum that falls off, the plane over five hours."""
+from math import cos, radians, sin
 
-from kit import BLUE, INK, RED, SKIN, cat, line, person, save, text
+from kit import cat, person
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import ONES, beat, line, plus, times, value
 
-NIGHT = '#24262e'
-GLOW = '#f6dd9a'
-CREAM = '#f3ead6'
-BRASS = '#c79a2b'
-
-
-def lamp(x, y, s=1.0, lit=True):
-    """The one lamp, standing on its base or held at its ring; (x, y) is the middle of the base."""
-    glass = GLOW if lit else '#6b7280'
-    g = f'<path d="M-12 0 H12 L9 -9 H-9 Z M-8 -36 H8 L5 -45 H-5 Z" fill="#6b4a2a" stroke="{INK}" stroke-width="1.2"/><rect x="-9" y="-36" width="18" height="27" rx="4" fill="{glass}" stroke="{INK}" stroke-width="1.4"/>'
-    if lit: g += '<path d="M0 -12 C-7 -18 -2 -23 0 -31 C3 -23 7 -18 0 -12 Z" fill="#e8762c"/>'
-    g += f'<path d="M-6 -45 C-9 -62 9 -62 6 -45" fill="none" stroke="{INK}" stroke-width="2"/>'
-    return f'<g transform="translate({x} {y}) scale({s})">{g}</g>'
-
-
-def dunmirra(x, y, s=1.0, look=1, arm=None):
-    """The forewoman: tall, bent a little, a leather apron with chalk in the pocket, and shut eyes."""
-    g = person(('clara', dict(h=154, coat='#44566b', hair='#6a4a35', legs='#2f2c2a')), 0, 0, 1, 1, arm)
-    g += '<rect x="2" y="-66" width="9" height="11" fill="none" stroke="#7a552c" stroke-width="1.3"/><rect x="5" y="-72" width="3.4" height="10" rx="1" fill="#fff" stroke="#999" stroke-width=".5"/>'
-    g += f'<path d="M1 -141 H7 V-135 H1 Z M9 -141 H14 V-135 H9 Z" fill="{SKIN}"/><path d="M1.5 -138 q2.5 2.4 5 0 M9 -138 q2.4 2.4 4.6 0" fill="none" stroke="{INK}" stroke-width="1.3" stroke-linecap="round"/>'
-    return f'<g transform="translate({x} {y}) scale({s*look} {s}) rotate(5)">{g}</g>'
-
-
-def dial(x, y, r, a=0.0, dim=False):
-    """A dial of Number Eight; its hand stands at the angle a, measured from the top."""
-    face, rim, ink = ('#4a4844', '#4f463a', '#6a675f') if dim else (CREAM, '#8a6a2a', INK)
-    t = radians(a-90)
-    g = f'<circle cx="{x}" cy="{y}" r="{r}" fill="{face}" stroke="{rim}" stroke-width="{r*.13:.1f}"/>'
-    g += ''.join(line(x+r*.7*cos(radians(k)), y+r*.7*sin(radians(k)), x+r*.82*cos(radians(k)), y+r*.82*sin(radians(k)), ink, 1.3) for k in range(0, 360, 30))
-    return g + line(x-r*.18*cos(t), y-r*.18*sin(t), x+r*.62*cos(t), y+r*.62*sin(t), ink if dim else '#9a6b10', r*.08) + f'<circle cx="{x}" cy="{y}" r="{r*.09:.1f}" fill="{ink}"/>'
-
-
-def crate(x, y, w, h, c='#a9814f'):
-    """A wooden crate; (x, y) is the left end of its base."""
-    n = max(2, round(h/16))
-    return f'<rect x="{x}" y="{y-h}" width="{w}" height="{h}" fill="{c}" stroke="{INK}" stroke-width="1.5"/>' + ''.join(line(x, y-h+h*i/n, x+w, y-h+h*i/n, '#6d4f30', 1.2) for i in range(1, n)) + line(x+7, y-h, x+7, y, '#6d4f30', 1.2) + line(x+w-7, y-h, x+w-7, y, '#6d4f30', 1.2)
+FORSOLK = ('boris', dict(coat='#5d6b52', hair='#4a4038'))
+SUM = plus(ONES, beat(ONES))
+TEXT = {
+    'en': dict(
+        lists='lists', recipes='recipes', dials='dials', rules='8 rules', ones='at the start', beat='one beat later', sum='the sum', dial='dial', asked='asked', one='1 times', two='2 times', usual='usual numbers', hours='five hours',
+        proof=('one proof', 'with the 8 rules only'), shelves=['lists', 'recipes', 'settings', 'sounds'], new='shelves not yet built', degree='falls off the board',
+        road=[('Two orders', 'together, and so often'), ('Eight rules', 'one card for all'), ('Test each rule', '1v = v caught one'),
+              ('Stay on the shelf', 'sums and multiples'), ('Name the numbers', 'over which field?'), ('One proof', 'for all shelves')],
+        titles=['Three shelves with slips, recipes and dials run into the dark. One card with eight lines hangs on one nail. Forsolk sits at the threshold, Oliver holds a recipe up to the lamp',
+                'Three rows of eight dials: all 1, then 1, 1, 0, 0, -1, 1, -1, 0, and the sum 2, 2, 1, 1, 0, 2, 0, 1',
+                'A plane with the point (3, 2), and the two answers of the device, (3, 0) and (6, 0), on the first axis',
+                'Two parabolas and a straight line, which is the sum of the two at each x',
+                'On the left 25 points with the five multiples (0, 0), (1, 2), (2, 4), (3, 1) and (4, 3). On the right the points (0, 0), (1, 2), (2, 4) and (3, 6) on a line',
+                'One box with a proof, and arrows from it to the shelves with lists, recipes, settings and sounds, and to shelves that nobody has built yet',
+                'Six steps: two orders, eight rules, test each rule, stay on the shelf, name the numbers, one proof']),
+    'vi': dict(
+        lists='bộ số', recipes='công thức', dials='mặt số', rules='8 điều luật', ones='lúc đầu', beat='sau một nhịp', sum='tổng', dial='mặt', asked='bảo máy', one='nhân 1', two='nhân 2', usual='số thông thường', hours='năm giờ',
+        proof=('một chứng minh', 'chỉ dùng 8 điều luật'), shelves=['bộ số', 'công thức', 'trạng thái', 'âm thanh'], new='những kệ chưa ai đóng', degree='rơi khỏi tấm ván',
+        road=[('Hai kiểu đặt', 'gộp lại, gấp lên'), ('Tám điều luật', 'một thẻ cho mọi kệ'), ('Thử từng điều', '1v = v bắt được lỗi'),
+              ('Không rơi khỏi kệ', 'cả tổng lẫn bội'), ('Dùng những số nào', 'trên trường nào?'), ('Một chứng minh', 'cho mọi chiếc kệ')],
+        titles=['Ba dãy kệ xếp phiếu, công thức và mặt số chạy vào bóng tối. Một tấm thẻ tám dòng treo trên một cây đinh. Ông Forsolk ngồi ở ngưỡng cửa, Oliver giơ một công thức lên đèn',
+                'Ba dòng, mỗi dòng tám mặt số: toàn số 1, rồi 1, 1, 0, 0, -1, 1, -1, 0, và tổng 2, 2, 1, 1, 0, 2, 0, 1',
+                'Mặt phẳng có điểm (3, 2), và hai câu trả lời của máy, (3, 0) và (6, 0), nằm trên trục thứ nhất',
+                'Hai parabol và một đường thẳng, là tổng của hai parabol tại mỗi x',
+                'Bên trái là 25 điểm với năm bội (0, 0), (1, 2), (2, 4), (3, 1) và (4, 3). Bên phải là các điểm (0, 0), (1, 2), (2, 4) và (3, 6) trên một đường thẳng',
+                'Một khung ghi chứng minh, có mũi tên tới các kệ bộ số, công thức, trạng thái, âm thanh và tới những kệ chưa ai đóng',
+                'Sáu bước: hai kiểu đặt, tám điều luật, thử từng điều, không rơi khỏi kệ, dùng những số nào, một chứng minh']),
+}
 
 
-FAINT = '#c9bfa8'
+def store(t, num):
+    s = Sheet(700, 320)
+    s.rect(0, 0, 700, 320, '#2f3040')
+    s.path('M350 20L70 290H630Z', fill='#fdf6de')
+    s.rect(0, 290, 700, 30, '#4a4438')
+    s.path('M330 22L342 8H358L370 22Z', fill='#d8d2c2')
+    # three shelves that run into the dark
+    goods = ((t['lists'], ('(1, 2)', '(3, 1)', '(4, 3)')), (t['recipes'], ('', '3 + x²', '1 + x')), (t['dials'], None))
+    for i, (name, slips) in enumerate(goods):
+        x = 14 + i * 203
+        s.rect(x, 206, 190, 9, '#8a6a45', INK, 1.5)
+        s.rect(x, 262, 190, 9, '#8a6a45', INK, 1.5)
+        for k in range(3):
+            u = x + 6 + k * 61
+            if slips and not slips[k]:
+                continue
+            if slips:
+                s.rect(u, 176, 56, 29, SAND, INK, 1.2, 3)
+                s.text(u + 28, 196, slips[k], size=14)
+            else:
+                s.ring(u + 28, 190, 15, colour=INK, width=2, dash='')
+                s.rect(u + 14, 176, 28, 28, SAND, r=14, opacity=.9)
+                s.arrow(u + 28, 190, u + 28 + 11 * sin(.7 * k - .7), 190 - 11 * cos(.7 * k - .7), BLUE, 2.5, head=6)
+        s.rect(x + 45, 222, 100, 26, '#fff', r=3)
+        s.text(x + 95, 241, name, bold=True)
+    s.dot(350, 74, GREY, 4)
+    s.poly([(350, 74), (312, 92), (388, 92)], stroke=GREY, width=1.5, closed=True)
+    s.rect(300, 92, 100, 70, '#fff', INK, 1.5, 3)
+    s.text(350, 111, t['rules'], size=14, bold=True)
+    for k in range(8):
+        s.line(310 + 46 * (k // 4), 121 + 10 * (k % 4), 344 + 46 * (k // 4), 121 + 10 * (k % 4), '#b9b3a6', 2)
+    s.add(person('oliver', 232, 304, .82, 1, 66), person('alice', 190, 306, .82, 1), person('abel', 408, 304, .8, -1), cat(560, 308, .5, INK, -1))
+    s.rect(238, 154, 56, 29, '#fff', INK, 1.2, 3)
+    s.text(266, 174, '2 + 3x', size=14)
+    s.rect(626, 262, 60, 7, '#6b4a2c', INK, 1.5, 2)
+    for x in (632, 680):
+        s.line(x, 269, x, 290, '#6b4a2c', 5)
+    s.add(person(FORSOLK, 656, 286, .9, -1))
+    return s
 
 
-def heaps():
-    W, H = 780, 230
-    b = [f'<rect width="{W}" height="{H}" fill="{NIGHT}"/>']
-    def o(d, w=2.4): return f'<path d="{d}" fill="none" stroke="{FAINT}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round"/>'
-    for x in (30, 285, 540):
-        b += [o(f'M{x} 226 L{x+210} 220 M{x} 236 L{x+210} 230 M{x+16} 236 V300 M{x+194} 231 V300')]
-    # soft: a sack, half a loaf, a scarf, the cat
-    b += [o('M48 224 C34 190 44 160 62 156 C56 148 58 142 64 140 H78 C84 142 84 150 80 156 C98 162 104 196 94 223 M62 156 H80'), o('M106 222 V200 C106 184 140 184 144 200 V221 M116 196 l4 10 M128 193 l4 11'), cat(192, 222, 1.35, '#121318'), '<path d="M181 163 l3 1 M192 163 l3 1" stroke="#e8b52c" stroke-width="4" stroke-linecap="round"/>']
-    # cold: a pump handle, a brass plate with six numbers, a nose
-    b += [o('M300 222 V150 M300 160 C330 140 352 150 366 176 M292 222 H310', 5), o('M382 221 V166 H456 V219 Z'), *(f'<circle cx="{398+20*j}" cy="{182+22*i}" r="3" fill="{FAINT}"/>' for i in range(2) for j in range(3)), o('M470 188 l8 0 l-4 6 z M474 194 v6 M460 192 h-9 M488 192 h9 M461 197 l-8 3 M487 197 l8 3')]
-    # round: a sieve, a clock, a hat
-    b += [f'<circle cx="590" cy="188" r="33" fill="none" stroke="{FAINT}" stroke-width="5"/>', *(line(590-28+7*k, 188-sqrt(max(0, 900-(28-7*k)**2)), 590-28+7*k, 188+sqrt(max(0, 900-(28-7*k)**2)), FAINT, .9) for k in range(1, 8)), *(line(590-sqrt(max(0, 900-(28-7*k)**2)), 188-28+7*k, 590+sqrt(max(0, 900-(28-7*k)**2)), 188-28+7*k, FAINT, .9) for k in range(1, 8))]
-    b += [f'<circle cx="656" cy="197" r="23" fill="none" stroke="{FAINT}" stroke-width="3"/>', line(656, 197, 656, 182, FAINT, 2.5), line(656, 197, 668, 203, FAINT, 2.5), o('M686 219 C704 212 734 211 752 217 M698 213 C696 186 710 188 718 194 C728 186 742 190 740 212', 3)]
-    save('2-heaps.svg', W, H, [b[0], '<g transform="translate(0 -92)">', *b[1:], '</g>'], 'Three crooked shelves in the dark with outlines of things. The cat sits on the first one, and its nose is on the second one')
+def dial(s, x, y, v, label, colour=BLUE):
+    """A dial from -2 to 2 with its hand, and its number below."""
+    s.arc(x, y, 24, -10, 190, INK, 2)
+    for k in range(-2, 3):
+        a = radians(90 - 45 * k)
+        s.line(x + 19 * cos(a), y - 19 * sin(a), x + 24 * cos(a), y - 24 * sin(a), INK, 1.5)
+    a = radians(90 - 45 * v)
+    s.arrow(x, y, x + 17 * cos(a), y - 17 * sin(a), colour, 3, head=7)
+    s.text(x, y + 22, label, colour, bold=True)
 
 
-def wheel(x, y, r, c, teeth, a=0.0):
-    """A wheel with teeth."""
-    g = ''.join(f'<rect x="{-3.2}" y="{-r-5}" width="6.4" height="9" fill="{c}" transform="translate({x} {y}) rotate({a+360*k/teeth:.1f})"/>' for k in range(teeth))
-    return g + f'<circle cx="{x}" cy="{y}" r="{r}" fill="{c}" stroke="{INK}" stroke-width="1.5"/><circle cx="{x}" cy="{y}" r="{r*.2:.1f}" fill="{INK}"/>'
+def eight(t, num):
+    s = Sheet(700, 300)
+    for r, (name, v, colour) in enumerate(((t['ones'], ONES, BLUE), (t['beat'], beat(ONES), BLUE), (t['sum'], SUM, ORANGE))):
+        y = 62 + r * 88
+        s.text(12, y + 2, name, at='start', size=15, bold=r == 2)
+        for k, a in enumerate(v):
+            dial(s, 164 + k * 70, y, a, num(a), colour)
+    for k in range(8):
+        s.text(164 + k * 70, 20, k + 1, GREY, size=14)
+    s.text(12, 20, t['dial'], GREY, at='start', size=14)
+    s.line(12, 206, 688, 206, '#b9b3a6', 1.5)
+    return s
 
 
-def frame(x, y, label, c=BRASS):
-    """One gear in its frame: an axle on the left, an axle on the right, and the number between them."""
-    return line(x-16, y, x+118, y, INK, 7) + f'<rect x="{x}" y="{y-32}" width="102" height="64" rx="8" fill="{c}" stroke="{INK}" stroke-width="2"/><circle cx="{x+51}" cy="{y}" r="25" fill="{CREAM}" stroke="{INK}" stroke-width="1.5"/>' + text(x+51, y+10, label, 28)
+def faulty(t, num):
+    s = Sheet(700, 230)
+    p = s.plane(130, 180, 62, (0, 7), (0, 2), names=('x', 'y'))
+    s.arrow(*p(3, 1.86), *p(3, .14), GREY, 2, '6 5')
+    s.arrow(*p(3.1, 1.92), *p(5.9, .13), GREY, 2, '6 5')
+    s.dot(*p(3, 2), BLUE, 8)
+    s.text(p(3, 2)[0] - 14, p(3, 2)[1] - 8, '(3, 2)', BLUE, at='end', bold=True)
+    s.dot(*p(3, 0), ORANGE, 8)
+    s.dot(*p(6, 0), ORANGE, 8)
+    s.text(p(3, 0)[0] - 10, p(0, 1)[1] + 6, f"{t['one']}: (3, 0)", at='end')
+    s.text(p(4.8, 0)[0] + 10, p(0, 1)[1] - 2, f"{t['two']}: (6, 0)", at='start')
+    return s
 
 
-def turns(x, y, n):
-    """A round arrow with the number of turns."""
-    return f'<path d="M{x-19} {y+9} A21 21 0 1 1 {x+15} {y+15}" fill="none" stroke="{RED}" stroke-width="3.4"/><path d="M{x+15} {y+15} l12 -9 l-13 -4 z" fill="{RED}" transform="rotate(38 {x+15} {y+15})"/>' + text(x, y+8, n, 23, RED)
+def falls(t, num):
+    s = Sheet(700, 330)
+    p = s.plane(210, 208, 62, (-2, 2), (-1, 2), unit_y=56, names=('x', ''), num=num)
+    xs = [k / 20 - 2 for k in range(81)]
+    cut = lambda f: [p(x, value(f, x)) for x in xs if -1.8 <= value(f, x) <= 2.7]  # noqa: E731
+    a, b = (0, 1, 1), (1, 0, -1)
+    s.curve(cut(a), BLUE)
+    s.curve(cut(b), GREY)
+    s.curve(cut(plus(a, b)), ORANGE, 4)
+    for k, (name, colour, y) in enumerate((('x + x²', BLUE, 96), ('1 − x²', GREY, 140), ('1 + x', ORANGE, 208))):
+        s.line(430, y - 5, 470, y - 5, colour, 4 if k == 2 else 2.5)
+        s.text(486, y, name, colour, at='start', size=18, bold=True)
+    s.text(410, 140, '+', at='middle', size=20)
+    s.line(400, 166, 600, 166, INK, 1.5)
+    s.text(486, 236, t['degree'], at='start', size=15)
+    return s
 
 
-def gears():
-    W, H = 780, 390
-    b = []
-    rows = [('2', '3', '1', '2', '6', '2 ⊕ 3 = 6', BRASS), ('2', '½', '1', '2', '1', '2 ⊕ ½ = 1', BRASS), ('2', '1', '1', '2', '2', '2 ⊕ 1 = 2', '#8fb08f')]
-    for i, (p, q, s, t, u, f, c) in enumerate(rows):
-        y = 72+122*i
-        b += [turns(46, y, s), frame(96, y, p), turns(262, y, t), frame(312, y, q, c), turns(478, y, u), text(642, y+10, f, 30, BLUE)]
-        if i < 2: b += [line(30, y+61, 750, y+61, '#d8d2c2', 1.4)]
-    save('2-gears.svg', W, H, b, 'Three pairs of gears. Two and three make six turns, two and a half make one turn, two and one make two turns')
+def planes(t, num):
+    s = Sheet(700, 330)
+    p = s.plane(60, 270, 46, (0, 4), (0, 4), grid=False)
+    for x in range(5):
+        for y in range(5):
+            s.dot(*p(x, y), '#cfc9bb', 5)
+    for k, v in enumerate(line((1, 2))):
+        s.dot(*p(*v), ORANGE, 13, str(k))
+    s.text(p(2, 0)[0], 318, t['hours'], bold=True)
+    q = s.plane(430, 270, 34, (0, 6), (0, 6))
+    s.line(*q(0, 0), *q(3.2, 6.4), ORANGE, 2)
+    for k in range(4):
+        s.dot(*q(*times(k, (1, 2))), ORANGE, 13, str(k))
+    s.ring(*q(3, 1), 9, colour=BLUE, width=2.5, dash='')
+    s.text(q(3, 1)[0] + 16, q(3, 1)[1] + 5, '(3, 1)', BLUE, at='start', bold=True)
+    s.text(q(3, 0)[0], 318, t['usual'], bold=True)
+    return s
 
 
-def wall():
-    W, H = 780, 400
-    b = [f'<rect width="{W}" height="{H}" fill="{NIGHT}"/>', f'<rect y="350" width="{W}" height="50" fill="#17181d" opacity=".7"/>']
-    b += [line(20, 150, 700, 150, '#3a3b42', 5)]
-    for i in range(8):
-        x = 58+80*i
-        b += [dial(x, 92, 31, 200+47*i, True)] + [line(x+37*cos(radians(k*9)), 92+37*sin(radians(k*9)), x+(43 if k % 5 == 0 else 40)*cos(radians(k*9)), 92+(43 if k % 5 == 0 else 40)*sin(radians(k*9)), '#8b8577', 1.1) for k in range(40)]
-    b += ['<circle cx="180" cy="250" r="66" fill="none" stroke="#6a675f" stroke-width="9"/><circle cx="180" cy="250" r="9" fill="#6a675f"/>'] + [line(180, 250, 180+62*cos(radians(60*k+12)), 250+62*sin(radians(60*k+12)), '#6a675f', 5) for k in range(6)]
-    b += ['<path d="M244 214 C262 236 262 266 244 288 L262 296 C282 266 282 234 262 204 Z" fill="#7a4a3a" stroke="#17181d" stroke-width="2"/>', line(270, 250, 304, 250, '#6a675f', 6)]
-    b += ['<circle cx="420" cy="236" r="16" fill="#6a675f"/>', line(420, 236, 452, 262, '#8b8577', 8), line(452, 262, 476, 262, '#a9814f', 12)]
-    b += [crate(396, 352, 74, 40, '#6d5638'), *(wheel(414+20*k, 312, 9, '#8a6a2a', 9, 9*k) for k in range(3))]
-    b += [person('oliver', 516, 366, 1.12, -1, 12).replace('<g ', '<g opacity=".62" ', 1), dunmirra(668, 372, 1.02, -1, -48).replace('<g ', '<g opacity=".6" ', 1), lamp(735, 352, 1, False)]
-    save('2-wall.svg', W, H, b, 'Oliver in the dark before a wall with eight dials, a wheel with a brake and a small crank. A box with gears lies at his feet')
+def proof(t, num):
+    s = Sheet(700, 230)
+    s.rect(20, 66, 220, 96, SAND, INK, 2, 9)
+    s.text(130, 98, t['proof'][0], bold=True, size=18)
+    s.text(130, 122, t['proof'][1], size=14)
+    s.text(130, 148, '0v = 0v + 0v', BLUE)
+    for k, name in enumerate(t['shelves'] + [t['new']]):
+        y, last = 14 + k * 42, k == 4
+        s.arrow(246, 114, 414, y + 17, GREY if last else BLUE, 2, '6 5' if last else '')
+        s.rect(420, y, 250, 34, '#fff' if last else BLUE, GREY if last else None, 1.5, 6, 1 if last else .14)
+        s.text(545, y + 23, name, GREY if last else INK, bold=not last)
+    return s
 
 
-def lines():
-    W, H = 780, 236
-    b = []
-    cols = ['#e7a08a', '#9dbbe0', '#a5c99a']
-    for p, (u, v) in enumerate(((1, 0), (0, 1), (1, 1), (1, 2))):
-        x0 = 34+186*p
-        for x in range(3):
-            for y in range(3):
-                k = (x*v-y*u) % 3  # the points of one line have the same k
-                b += [f'<rect x="{x0+52*x}" y="{30+52*y}" width="52" height="52" fill="{cols[k]}" stroke="{INK}" stroke-width="2"/>', text(x0+52*x+26, 30+52*y+34, f'{x}{y}', 21, INK)]
-    save('2-lines.svg', W, H, b, 'Four small boards. In each of them three lines with one direction cover the nine squares in three colours')
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
 
 
-def still():
-    W, H = 420, 250
-    b = [f'<rect width="{W}" height="{H}" fill="{NIGHT}"/>', frame(66, 92, '?'), frame(236, 92, '3'), text(210, 190, '? ⊕ 3 = 3', 40, GLOW)]
-    save('play-still.svg', W, H, b, 'A gear with a question mark and a gear with a three')
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip((store, eight, faulty, falls, planes, proof, road), t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
 
 
-heaps()
-gears()
-wall()
-lines()
-still()
+both(draw, TEXT)
