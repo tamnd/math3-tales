@@ -19,19 +19,19 @@ TEXT = {
                 'Three rows of points over the days 1 to 60: one stays at 1, one sinks from 0.9 to nearly 0, and one sinks as 1 over n',
                 'Four curves with a hill of height one half. On day 1 the top is at the right end, on day 5 at 0.2, on day 20 at 0.05',
                 'A map: from the gap at each place one road goes over place first, then day, to pointwise convergence, and the other one over day first, then place, to uniform convergence and the painter'],
-        road=[('The gap', 'between model and plan'), ('First the place', 'then its day'), ('First the day', 'then any place'), ('Pointwise', 'each place on its own'), ('Uniform', 'largest gap goes to 0'),
+        road=[('The gap', 'between model and plan'), ('Name the place first', 'then its day'), ('Name the day first', 'then any place'), ('Pointwise', 'each place on its own'), ('Uniform', 'largest gap goes to 0'),
               ('Not enough', 'latecomers, the mole'), ('The painter', 'comes once')]),
     'vi': dict(
         place='vị trí x (m)', height='độ cao (m)', day='ngày {}', days='ngày', plan='bản vẽ', gap='khe hở lớn nhất (m)', tenth='độ cao 0,1',
         long='độ cao của mô hình', a='|x|', b='1/n', shown='ngày 10, x = 0,24',
-        cliff='ván có vách đá', short='ván từ 0 đến 0,9', gorge='khe núi',
+        cliff='ván có vách đá', short='ván từ 0 đến 0,9', gorge='hẻm núi',
         titles=['Đường chữ V từ độ cao 1 bên trái xuống 0 ở giữa rồi lại lên. Ba đường cong đáy tròn nằm phía trên, càng về sau càng sát',
                 'Ba đường cong đi lên của ngày 5, 22 và 230 gần mép phải, cùng một đường ngang ở độ cao 0,1. Các giao điểm dời dần về mép phải',
                 'Tam giác vuông có cạnh nằm dưới dài x, cạnh ngắn dài 1/n, và cạnh dài ghi là độ cao của mô hình',
                 'Ba hàng điểm từ ngày 1 đến ngày 60: một hàng đứng yên ở 1, một hàng giảm từ 0,9 xuống gần 0, một hàng giảm như 1 phần n',
                 'Bốn đường cong có ụ cao một nửa. Ngày 1 đỉnh ở mép phải, ngày 5 ở 0,2, ngày 20 ở 0,05',
                 'Sơ đồ: từ khe hở tại từng chỗ, một ngả nêu vị trí trước rồi ngày, dẫn đến hội tụ điểm. Ngả kia nêu ngày trước rồi vị trí, dẫn đến hội tụ đều và bác thợ sơn'],
-        road=[('Khe hở', 'giữa mô hình và bản vẽ'), ('Vị trí trước', 'rồi mới đến ngày'), ('Ngày trước', 'rồi đến chỗ bất kỳ'), ('Hội tụ điểm', 'mỗi chỗ một ngày riêng'), ('Hội tụ đều', 'khe lớn nhất về 0'),
+        road=[('Khe hở', 'giữa mô hình và bản vẽ'), ('Nêu chỗ trước', 'rồi mới nêu ngày'), ('Nêu ngày trước', 'rồi đến chỗ bất kỳ'), ('Hội tụ điểm', 'mỗi chỗ một ngày riêng'), ('Hội tụ đều', 'khe hở lớn nhất về 0'),
               ('Chưa đủ', 'kẻ đến muộn, chuột chũi'), ('Bác thợ sơn', 'đến một lần')]),
 }
 

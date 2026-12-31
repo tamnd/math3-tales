@@ -49,7 +49,10 @@ if __name__ == '__main__':
     assert all(mole(n, F(k, 200)) <= F(1, 2) for k in range(201) for n in range(1, 50))
     # the copy of the sine
     assert max(abs(sin(k / 1000) - (k / 1000 - (k / 1000)**3 / 6)) for k in range(501)) < .5**5 / 120 < .0003
-    # two late models: |f_m - f_n| <= 1/m + 1/n
+    # two late models of the gorge are furthest apart at the bottom, days 100 and 400: 3/4 of a centimetre
+    assert max(range(101), key=lambda k: gorge(100, k / 100) - gorge(400, k / 100)) == 0 and abs(gorge(100, 0) - gorge(400, 0) - .0075) < 1e-12
+    assert round(.5**5 / 120, 5) == .00026
+    # any two: |f_m - f_n| <= 1/m + 1/n
     assert all(abs(gorge(m, k / 50) - gorge(n, k / 50)) <= 1 / m + 1 / n + 1e-12 for m in range(1, 20) for n in range(1, 20) for k in range(51))
     # the questions
     assert max(k / 100 / 7 for k in range(101)) == 1 / 7
