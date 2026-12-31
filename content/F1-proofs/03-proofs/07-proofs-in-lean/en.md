@@ -7,7 +7,7 @@ by: "Lid of Ponver's nail box"
 
 At the small window of the toll house nobody says good morning. The clerk takes the sheet, reads, and gives it back with one word. Oliver's sheet came back while he was still bowing. The word was "no".
 
-It was their best proof, the one of the third day: if the square of an integer is even, then the integer is even. Oliver had copied it in his finest writing and tied a ribbon round it. There were only three planks in it. Four people had walked over them, and one of the four was Ponver.
+It was their best proof, the one of the third day: if the square of an integer is even, then the integer is even. Oliver had copied it in his finest writing and tied a ribbon round it. There were only three planks in it. Alice had walked over them, and so had Ponver.
 
 There was a small pencil mark behind the first plank.
 
@@ -32,7 +32,7 @@ Oliver improved the sheet. He tried it four times that morning.
 | "Professor Abel thinks so too" | no |
 | A biscuit | no |
 
-The biscuit came back as well. It must be said for the clerk that he is not unfriendly. He does one thing only. He has a cabinet with drawers, and in the drawers lie the definitions, the rules, and all theorems that he has once checked. For each line he looks if it is given, if it lies in a drawer, or if it follows from earlier lines by one of the rules. If so, he goes on to the next line. If not, he stops and says "no". Large letters are no rule. "Everybody" has no drawer.
+The biscuit came back as well. The clerk is not unfriendly. He does one thing only. He has a cabinet with drawers, and in the drawers lie the definitions, the rules, and all theorems that he has once checked. For each line he looks if it is given, if it lies in a drawer, or if it follows from earlier lines by one of the rules. If so, he goes on to the next line. If not, he stops and says "no".
 
 A proof that is written so completely that each step can be checked in this way is called a **formal proof**. In our world the clerk is a computer program. There are several of them, and the one in this book is called **Lean**.
 
@@ -41,8 +41,8 @@ A proof that is written so completely that each step can be checked in this way 
 
 | I brought the clerk my finest page.
 |     "It's known to all," I said.
-| He had no drawer for things so sage,
-|     And so he shook his head.
+| He did not smile, he did not rage,
+|     He only shook his head.
 |
 | I brought a biscuit and a smile.
 |     He had no use for these.
@@ -56,9 +56,9 @@ While Oliver was looking for a larger pen, Alice did what one can always do: she
 
 *$n$ is not even* means: there is **no** integer $k$ with $n=2k$.
 
-*$n$ is odd* means: there **is** an integer $l$ with $n=2l+1$.
+*$n$ is odd* means: there **is** an integer $j$ with $n=2j+1$.
 
-She read it twice. The first sentence says that something is missing. The second says that something is there. How does one get from a thing that is missing to a thing that one can hold in one's hand?
+The first sentence says that something is missing. The second says that something is there. How does one get from the one to the other?
 
 | Number | Twice an integer? | Twice an integer and one more? |
 |---:|---|---|
@@ -67,17 +67,17 @@ She read it twice. The first sentence says that something is missing. The second
 | $-5$ | no | $-5=2\cdot(-3)+1$ |
 | $\tfrac12$ | no | no |
 
-And there it stood, in the last row. The number $\tfrac12$ is not even, and it is not odd either. So "not even" alone does not lead to "odd". One must use that $n$ is an integer, and one must know something about integers: *each integer is even or odd.* That is the plank from the fork in 3.5, the one that says there is no third sort. They had used it on the third day without a word, two days before anybody spoke of it.
+The last row shows the trouble. The number $\tfrac12$ is not even, and it is not odd either. So "not even" alone does not lead to "odd". One must use that $n$ is an integer, and one must know something about integers: *each integer is even or odd.* That is the sentence from the fork in 3.5, that there is no third sort. On the third day they had used it without a word. We shall call such a small missing sentence a **nail**, because it holds two planks together.
 
-![Figure 2. Out of "not even" there are two doors. The plank from the fork closes one of them for the integers.](figs/02-en.svg)
+![Figure 2. Out of "not even" there are two doors. For the integers, the sentence from the fork closes one of them.](figs/02-en.svg)
 
-Now Ponver remembered too. On the third day he had stopped at this very plank with his pencil in the air. He had wanted to say something, and then there had been soup.
+Now Ponver remembered too. On the third day he had stopped at this very place with his pencil in the air. He had wanted to say something, and then there had been soup.
 
-Where does the plank itself lie? If one divides an integer by $2$, the remainder is $0$ or $1$. In the first case it is even, in the second it is odd. That remainders behave like this is proved in Chapter 8, and until then we trust it. The clerk need not trust. He has the plank in a drawer, with its proof.
+Where does this nail itself lie? If one divides an integer by $2$, the remainder is $0$ or $1$. In the first case it is even, in the second it is odd. That remainders behave like this is proved in Chapter 8, and until then we trust it. The clerk need not trust. He has the nail in a drawer, with its proof.
 
 Alice wrote the missing line on the sheet. The clerk read plank 1, read the nail, read plank 2, and said "no".
 
-This time the mark stood behind plank 3. *So $n^2$ is not even.* They knew that $n^2$ is odd. But who says that an odd number is not even as well? Again it was something everybody knows. This nail they had already made: at the end of 3.4 we let in an integer that is even and odd at once, and it had to go, because two integers would have had the difference $\tfrac12$. So Alice wrote that down also.
+This time the mark stood behind plank 3. *So $n^2$ is not even.* They knew that $n^2$ is odd. But who says that an odd number is not even as well? Again it was something everybody knows. This nail they already had. It is the sentence of the small guest in 3.4, and Ponver still had it in his pocket. So Alice wrote that down also.
 
 | Line | Sentence | Lies on |
 |---:|---|---|
@@ -100,24 +100,24 @@ At the window one does not write in English. This is a page the clerk accepts. I
 example : ∀ m n : ℤ, Odd m → Odd n → Even (m + n) := by
   intro m n hm hn
   rcases hm with ⟨k, hk⟩
-  rcases hn with ⟨l, hl⟩
-  exact ⟨k + l + 1, by omega⟩
+  rcases hn with ⟨j, hj⟩
+  exact ⟨k + j + 1, by omega⟩
 ```
 
-One need not be able to write this. But one can read it, because one knows the proof. The first line is the claim: for all $m$ and $n$ among the integers `ℤ`, if $m$ is odd and $n$ is odd, then $m+n$ is even. After `by` the proof begins.
+One need not be able to write this. But one can read it, because one knows the proof. We count the lines from `example`. The first line is the claim: for all $m$ and $n$ among the integers `ℤ`, if $m$ is odd and $n$ is odd, then $m+n$ is even. After `by` the proof begins.
 
 | Word | In our language |
 |---|---|
 | `intro` | Let $m$ and $n$ be integers. Call the facts "$m$ is odd" and "$n$ is odd" `hm` and `hn` |
 | `rcases hm` | Since $m$ is odd, there is a $k$ with $m=2k+1$. Call this fact `hk` |
-| `rcases hn` | The same for $n$, with a second letter $l$ |
-| `exact` | Here is the witness, $k+l+1$. The helper `omega` checks the arithmetic |
+| `rcases hn` | The same for $n$, with a second letter $j$ |
+| `exact` | Here is the witness, $k+j+1$. The helper `omega` checks the arithmetic |
 
 While one writes, Lean shows two lists at every moment: what one has, and what is still to be shown. In front of the second it puts the sign `⊢`. That is the near bank and the far bank, and with each line the gap becomes smaller.
 
-![Figure 3. What one has and what is wanted, before the first line, after the second and third, and at the end.](figs/03-en.svg)
+![Figure 3. What one has and what is wanted: after the first line, after the fourth, and at the end.](figs/03-en.svg)
 
-And here is the proof with the nails. It goes by contradiction, as in 3.4: the guest `hn` says that $n$ is not even.
+And here is the proof with the nails.
 
 ```lean
 example (n : ℤ) (h : Even (n ^ 2)) : Even n := by
@@ -128,7 +128,17 @@ example (n : ℤ) (h : Even (n ^ 2)) : Even n := by
   exact h2 h
 ```
 
-Look at the third line and at the fifth. `Int.not_even_iff_odd` is the name of a drawer, and in it lies: *an integer is not even if and only if it is odd.* The third line turns "not even" into "odd", which is the first nail. The fifth goes through the same sentence backwards, which is why there is an arrow in it, and turns "odd" into "not even". That is the second nail. The last line puts "$n^2$ is not even" beside "$n^2$ is even", and the guest must go. If one leaves out the third line, the clerk says "no" to the page. We tried it.
+The first line gives us the fact `h`, "$n^2$ is even". And `Int.not_even_iff_odd` is the name of a drawer, in which lies: *an integer is not even if and only if it is odd.*
+
+| Line | Words | In our language |
+|---:|---|---|
+| 2 | `by_contra hn` | Suppose that $n$ is not even. The guest is called `hn` |
+| 3 | `rw [...] at hn` | Rewrite `hn` by the sentence in the drawer. Now it says "$n$ is odd": the first nail |
+| 4 | `have h2 ... := hn.pow` | So we have a new fact `h2`, "$n^2$ is odd", because powers of odd numbers are odd |
+| 5 | `rw [← ...] at h2` | The same drawer, read backwards. Now `h2` says "$n^2$ is not even": the second nail |
+| 6 | `exact h2 h` | `h2` contradicts `h`, and the guest must go |
+
+These are the planks of the sheet. Only the end is new: "$n^2$ is not even" is put beside the given `h`, and so the page is a proof by contradiction. If one leaves out the third line, the clerk says "no". We tried it.
 
 ![Figure 4. The two nails sit in the same drawer. One goes in from the front, the other from behind.](figs/04-en.svg)
 
@@ -140,14 +150,14 @@ Oliver wanted to have it framed. But the sentence is a bridge that nobody can st
 
 ![Figure 5. A good bridge with a proof, and nobody who could ever walk over it.](figs/05-en.svg)
 
-The clerk has checked the proof. Whether the sentence says what one wanted to say, he was not asked. Somebody must read the first line and think about it, and that is work for people. The same holds for his "no".
+The clerk has checked the proof. He cannot know if the sentence says what Oliver wanted to say. Somebody must read the first line and think about it, and that is work for people. His "no" must be read with care too.
 
 | Answer | It means | It does not mean |
 |---|---|---|
 | yes | each step of this proof has its reason | the sentence says what you meant |
 | no | this sheet is not yet a proof | the sentence is false |
 
-The sentence about the even square was true on the third day too. And the old proof was not a swindle. People who write for people may leave out a nail that the reader can put in himself. The clerk only asks if there really is one. In most cases there is. Now and then one looks for it for a long time, and those are the cases for which the window was built.
+The sentence about the even square was true on the third day too, and the old proof was honest. People who write for people may leave out a nail that the reader can put in himself. The clerk only asks if there really is one. In most cases there is. Now and then one looks for it for a long time, and those are the cases for which the window was built.
 
 ## The road so far
 
@@ -185,7 +195,7 @@ example : ¬ ∀ n : ℕ, Nat.Prime (n ^ 2 + n + 41) := by
   norm_num at h40
 ```
 
-The library of drawers that Lean uses here is called Mathlib. All three pages stand in the same section of the handbook, and we have put them through Lean once more.
+The library of drawers that Lean uses here is called Mathlib. All three pages come from the Math 3.0 handbook, the textbook that belongs to these tales, and we have put them through Lean once more.
 
 ## Alice's notebook
 
@@ -201,7 +211,7 @@ The library of drawers that Lean uses here is called Mathlib. All three pages st
 
 1. A sheet says: "$x^2=9$. So $x=3$." Where does the clerk put his mark? What must be added to the sheet so that the step is right?
 2. Somebody writes: "If $n$ is a number and not positive, then it is negative." Which nail is missing? Find the case that the writer forgot.
-3. Read the three lines about $40$. Which line is Oliver's step onto the plank?
+3. Read the page about $40$. Which line is Oliver's step onto the plank?
 
 ::: {.answers}
 **Answers.** 1. Behind "so $x=3$". From $x^2=9$ one gets only $x=3$ or $x=-3$. If the sheet also says that $x$ is positive, the step is right. 2. The sentence that there is no third sort, and here it is false: $0$ is not positive and not negative. This nail cannot be made. The claim itself must be changed, for example to "negative or zero". 3. `have h40 := h 40`. The guest `h` says that all the numbers are primes, and here he is asked about $40$. In the last line the helper `norm_num` calculates $1681$, finds that it is not a prime, and the guest is refuted.

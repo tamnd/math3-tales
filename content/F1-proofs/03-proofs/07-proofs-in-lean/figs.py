@@ -12,7 +12,7 @@ RED, GREEN = '#c62828', '#4d7a35'
 TEXT = {
     'en': dict(
         no='no', yes='yes', sheet=['1. n is odd', '2. n² is odd', '3. n² is not even'], start='n is not even', odd='odd', neither='neither', nail='each integer is even or odd',
-        have='what one has', want='what is wanted', state=[(['nothing yet'], ['for all odd m, n:', 'm + n is even']), (['m = 2k + 1', 'n = 2l + 1'], ['m + n is even']), (['witness k + l + 1'], ['nothing left'])],
+        have='what one has', want='what is wanted', state=[(['nothing yet'], ['for all odd m, n:', 'm + n is even']), (['m = 2k + 1', 'n = 2j + 1'], ['m + n is even']), (['witness k + j + 1'], ['nothing left'])],
         drawer='n is not even  ⇔  n is odd', first='nail 1', second='nail 2', a=('n is not even', 'n is odd'), b=('n² is odd', 'n² is not even'),
         both='even and odd', nobody='nobody', goal='n = 1000',
         stack=[('n² is not even', 'the claim'), ('n² is odd', 'line 4'), ('Not both even and odd', 'nail from 3.4'), ('n is odd', 'line 3'), ('Odd · odd is odd', 'proved in 3.2'), ('n is not even', 'the start'), ('Even or odd', 'nail from 3.5'), ('Division by 2', 'Chapter 8'), ('Even and odd', 'definitions')],
@@ -23,12 +23,12 @@ TEXT = {
                 'A good bridge from the bank even and odd, on which nobody stands, to the bank n equals 1000',
                 'The six lines of the proof. The two nails are drawn in orange and lie on the rock']),
     'vi': dict(
-        no='không', yes='có', sheet=['1. n lẻ', '2. n² lẻ', '3. n² không chẵn'], start='n không chẵn', odd='lẻ', neither='không loại nào', nail='số nguyên nào cũng chẵn hoặc lẻ',
-        have='cái đã có', want='cái cần có', state=[(['chưa có gì'], ['với mọi m, n lẻ:', 'm + n chẵn']), (['m = 2k + 1', 'n = 2l + 1'], ['m + n chẵn']), (['vật chứng k + l + 1'], ['không còn gì'])],
+        no='không được', yes='được', sheet=['1. n lẻ', '2. n² lẻ', '3. n² không chẵn'], start='n không chẵn', odd='lẻ', neither='không loại nào', nail='số nguyên nào cũng chẵn hoặc lẻ',
+        have='cái đã có', want='cái cần có', state=[(['chưa có gì'], ['với mọi m, n lẻ:', 'm + n chẵn']), (['m = 2k + 1', 'n = 2j + 1'], ['m + n chẵn']), (['vật chứng k + j + 1'], ['không còn gì'])],
         drawer='n không chẵn  ⇔  n lẻ', first='đinh 1', second='đinh 2', a=('n không chẵn', 'n lẻ'), b=('n² lẻ', 'n² không chẵn'),
         both='vừa chẵn vừa lẻ', nobody='không có ai', goal='n = 1000',
-        stack=[('n² không chẵn', 'điều cần chứng minh'), ('n² lẻ', 'câu 4'), ('Không vừa chẵn vừa lẻ', 'đinh từ 3.4'), ('n lẻ', 'câu 3'), ('Lẻ · lẻ là số lẻ', 'đã chứng minh ở 3.2'), ('n không chẵn', 'chỗ bắt đầu'), ('Chẵn hoặc lẻ', 'đinh từ 3.5'), ('Chia cho 2', 'Chương 8'), ('Chẵn và lẻ', 'định nghĩa')],
-        titles=['Ô cửa có song sắt trên tường đá, phía sau là người thư ký, một tờ giấy có vết chì và chữ không, và Oliver đang cúi chào',
+        stack=[('n² không chẵn', 'điều cần chứng minh'), ('n² lẻ', 'câu 4'), ('Không vừa chẵn vừa lẻ', 'đinh từ 3.4'), ('n lẻ', 'câu 3'), ('Lẻ nhân lẻ ra lẻ', 'đã chứng minh ở 3.2'), ('n không chẵn', 'chỗ bắt đầu'), ('Chẵn hoặc lẻ', 'đinh từ 3.5'), ('Chia cho 2', 'Chương 8'), ('Chẵn và lẻ', 'định nghĩa')],
+        titles=['Ô cửa có song sắt trên tường đá, phía sau là người thư ký, một tờ giấy có vết chì và hai chữ không được, và Oliver đang cúi chào',
                 'Từ hai chữ không chẵn có hai cánh cửa đi ra, lẻ với 7 và âm 5, và không loại nào với một nửa. Cánh cửa thứ hai bị đóng một tấm ván ngang',
                 'Ba lúc của chứng minh, bên trái là cái đã có, bên phải là cái cần có. Khoảng trống hẹp dần',
                 'Ngăn kéo có câu không chẵn khi và chỉ khi lẻ. Đinh 1 đi qua từ trái sang phải, đinh 2 từ phải sang trái',
@@ -46,17 +46,22 @@ def window(s, t, num):
             s.line(x, y, x, y+50, DARK, 1)
     s.rect(80, 44, 180, 150, '#3a3f4a', EDGE, 7)
     s.add('<circle cx="170" cy="108" r="24" fill="#e9c9a5"/><path d="M118 192 C118 150 146 136 170 136 C194 136 222 150 222 192 Z" fill="#5a6b7d"/>'
-          '<path d="M146 100 C146 78 194 78 194 100 Z" fill="#2f3440"/>')
-    s.ring(161, 108, 7, None, INK, 2, '')
-    s.ring(179, 108, 7, None, INK, 2, '')
-    for x in (108, 139, 170, 201, 232):
-        s.line(x, 48, x, 190, '#8d96a3', 5)
+          '<path d="M146 100 C146 80 194 80 194 100 Z" fill="#6b4a2e"/><path d="M142 100 L198 100 L206 108 L134 108 Z" fill="#4d7a35"/>'
+          '<path d="M160 121 C164 127 176 127 180 121" fill="none" stroke="#222" stroke-width="2" stroke-linecap="round"/>'
+          '<path d="M162 138 L170 146 L178 138 L178 152 L170 146 L162 152 Z" fill="#d9730d"/>')
+    s.dot(162, 114, INK, 2.2)
+    s.dot(178, 114, INK, 2.2)
+    for x in range(102, 250, 17):
+        s.line(x, 48, x, 70, '#8d96a3', 4)
+    s.line(86, 72, 254, 72, '#8d96a3', 5)
     s.rect(66, 194, 208, 14, PLANK, EDGE, 2)
+    s.rect(100, 184, 44, 10, '#fff', INK, 1.5)
+    s.line(216, 190, 246, 182, ORANGE, 4)
     s.rect(350, 34, 200, 150, '#fff', INK, 2)
     for i, words in enumerate(t['sheet']):
         s.text(366, 70+42*i, words, at='start', bold=True)
     s.line(500, 78, 532, 54, RED, 5)
-    s.rect(404, 200, 92, 42, '#fbe3e0', RED, 3, r=6)
+    s.rect(378, 200, 144, 42, '#fbe3e0', RED, 3, r=6)
     s.text(450, 228, t['no'], bold=True, size=20, colour=RED)
     s.add('<g transform="rotate(-24 620 262)">'+person('oliver', 620, 262, 1.2, -1, 10)+'</g>')
     grass(s, 340, 690, 264)
@@ -68,15 +73,15 @@ def doors(s, t, num):
     s.arrow(184, 124, 262, 82, INK, 3)
     s.arrow(184, 142, 262, 186, INK, 3)
     for y, words, numbers, colour in ((14, t['odd'], '7,  −5', GREEN), (142, t['neither'], '½', GREY)):
-        s.rect(270, y, 400, 112 if y < 100 else 136, SAND, r=8)
+        s.rect(270, y, 400, 112 if y < 100 else 148, SAND, r=8)
         s.rect(290, y+10, 62, 96, '#7b4a2b', EDGE, 3, r=5)
         s.dot(341, y+60, ORANGE, 4)
-        s.text(376, y+44, words, at='start', bold=True, size=18, colour=colour if colour != GREY else INK)
-        s.text(376, y+80, numbers, at='start', size=20)
-    s.add(f'<g transform="rotate(-5 480 212)"><rect x="276" y="222" width="386" height="32" rx="4" fill="{PLANK}" stroke="{ORANGE}" stroke-width="3.5"/></g>')
-    s.add(f'<text x="476" y="243" transform="rotate(-5 480 212)" text-anchor="middle" font-size="16" font-weight="600" fill="{INK}">{t["nail"]}</text>')
-    s.dot(292, 254, INK, 4)
-    s.dot(652, 223, INK, 4)
+        s.text(376, y+38, words, at='start', bold=True, size=18, colour=colour if colour != GREY else INK)
+        s.text(376, y+68, numbers, at='start', size=20)
+    s.add(f'<g transform="rotate(-5 480 224)"><rect x="276" y="234" width="386" height="32" rx="4" fill="{PLANK}" stroke="{ORANGE}" stroke-width="3.5"/></g>')
+    s.add(f'<text x="476" y="255" transform="rotate(-5 480 224)" text-anchor="middle" font-size="16" font-weight="600" fill="{INK}">{t["nail"]}</text>')
+    s.dot(292, 266, INK, 4)
+    s.dot(652, 235, INK, 4)
 
 
 def gap(s, t, num):
@@ -144,7 +149,7 @@ def lies(s, t, num):
     p.draw()
 
 
-PICTURES = [(window, 274), (doors, 288), (gap, 276), (drawer, 276), (nobody, 262), (lies, 428)]
+PICTURES = [(window, 274), (doors, 300), (gap, 276), (drawer, 276), (nobody, 262), (lies, 428)]
 
 
 def draw(lang, t, num):
