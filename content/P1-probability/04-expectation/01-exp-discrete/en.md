@@ -9,17 +9,17 @@ There were two chairs in front of Mr Edmund's desk. One was for people to whom s
 
 Alice took the hard chair. She had a new umbrella, and she had seen what the wind on the hill did to umbrellas. She wanted to buy a **policy**, which is a sheet of paper that costs a little now and pays you something later if things go wrong.
 
-Mr Edmund first complained about the post, which had brought him a letter that he had sent himself. Then he wrote down what a policy for one umbrella pays for one month. If the wind breaks a rib, it pays 10 pennies. If the wind carries the whole umbrella out to sea, it pays 50 pennies. If nothing happens, it pays nothing. A second accident in the same month does not count, because the office has only one line for each umbrella.
+Mr Edmund first complained about the post, which had brought him one of his own letters back. Then he wrote down what a policy for one umbrella pays for one month. If the wind breaks a rib, it pays 10 pennies. If the wind carries the whole umbrella out to sea, it pays 50 pennies. If nothing happens, it pays nothing. A second accident in the same month does not count, because the office has only one line for each umbrella.
 
 "And what does this paper cost?" asked Alice.
 
 "That is the only difficult question in my trade," said Mr Edmund. "It must have one price today, and you and I shall both be sorry about it at the end of the month, one of us at a time."
 
-What he will have to pay is a number that nobody knows yet. It can be 0, 10 or 50. But the policy cannot cost "0, 10 or 50". Someone has to name one number for it.
+What he will have to pay is a number that nobody knows yet: 0, 10 or 50. But somebody has to name one price for it.
 
 ## A book with a hundred umbrellas
 
-Before anybody may speak of a price, they must say what can happen, and how much weight each case has. Mr Edmund had a book for this. In it were the last hundred umbrellas of the town, each with its fate.
+First we must say what can happen, and how much weight each case has. Mr Edmund had a book for this, with the last hundred umbrellas of the town.
 
 | What happened | Payment in pennies | Umbrellas |
 |---|---:|---:|
@@ -30,11 +30,11 @@ Before anybody may speak of a price, they must say what can happen, and how much
 
 ![Figure 1. The hundred umbrellas of the book. Each small umbrella is one line in it.](figs/01-en.svg)
 
-From now on we treat Alice's umbrella as if somebody drew one line of this book with closed eyes, each line with the same chance. Then the chance that nothing happens is $90/100$, the chance of a broken rib is $6/100$, and the chance of a loss is $4/100$. This is an assumption, and Mr Edmund's whole business rests on it. If the wind changes its habits, the book is wrong and so is the price.
+From now on we treat Alice's umbrella as if somebody drew one line of this book with closed eyes, each line with the same chance. Then the chance that nothing happens is $90/100$, the chance of a broken rib is $6/100$, and the chance of a loss is $4/100$. This is an assumption. If the wind changes its habits, the book is wrong and so is the price.
 
-Now Oliver, who was sitting on the coal box, made two offers. Most umbrellas get 0, he said, so the policy is worth 0. Mr Edmund took off his glasses. At that price the office would pay for ten umbrellas in every such hundred and be paid for none. Then 25, said Oliver, because 25 is the middle between 0 and 50. This time it was Alice who protested. She would give 25 pennies for a paper that is nearly always worth nothing.
+Now Oliver, who was sitting on the coal box, made two offers. Most umbrellas get 0, he said, so the policy is worth 0. But at that price the office would pay for ten umbrellas in every such hundred and be paid for none. Then 25, said Oliver, because 25 is the middle between 0 and 50. This time it was Alice who protested. She would give 25 pennies for a paper that is nearly always worth nothing.
 
-The two offers have the same fault. The first looks only at the most common case. The second looks only at the two ends. Neither of them has asked for all the weights.
+The first offer looks only at the most common case, and the second only at the two ends. Neither of them uses all the weights.
 
 ## Mr Edmund hangs up the chances
 
@@ -50,7 +50,7 @@ Alice did not search for it with her finger. She searched for it on paper. All t
 
 $$90\cdot0+6\cdot10+4\cdot50=260$$
 
-pennies. Shared equally among a hundred umbrellas, that makes $2.6$ pennies for each. Oliver put his finger there, a hair's breadth after the mark 2. The rod trembled and stayed level.
+pennies. Shared equally among a hundred umbrellas, that makes $2.6$ pennies for each. Oliver put his finger there, a little more than half a mark after the mark 2. The rod trembled and stayed level.
 
 ![Figure 3. The rod is level when the finger stands at 2.6. No weight hangs there.](figs/03-en.svg)
 
@@ -71,9 +71,9 @@ This is the fair price: $2.6$ pennies. It favours neither side, because what can
 
 $$0\cdot\tfrac{90}{100}+10\cdot\tfrac{6}{100}+50\cdot\tfrac{4}{100}=2.6$$
 
-So here is the rule. Take each value that the number can have, multiply it by its chance, and add everything up. The result is called the **mean**, or the **expectation**, and it is written $\mathbb{E}[X]$, where $X$ is the name of the number that nobody knows yet. Read it as "the mean of $X$".
+So here is the rule. Take each value that the number can have, multiply it by its chance, and add everything up. The result is called the **mean**, or the **expectation**, and it is written $\mathbb{E}[X]$, read "the mean of $X$". Here $X$ is the name of the number that nobody knows yet, a random variable as in Chapter 3.
 
-Take care with the word "expectation". If you expect a guest at home, you think that he will come. Nobody at all should expect to get $2.6$ pennies from this policy. Alice will get 0, or 10, or 50. The mean is not what will happen, and it is not what happens most often either. It is the point at which all the things that can happen are in balance.
+Take care with the word "expectation". If you expect a guest at home, you think that he will come. Nobody at all should expect to get $2.6$ pennies from this policy. Alice will get 0, or 10, or 50. The mean need not be a value that can happen at all, and it need not be the most frequent one. It is the point at which all the things that can happen are in balance.
 
 ::: {.verse}
 **The Finger**
@@ -96,58 +96,58 @@ Take care with the word "expectation". If you expect a guest at home, you think 
 
 ## The grand umbrella
 
-Suppose that one of the ninety quiet umbrellas in the book had been a different one: large and silver, with a whistle in the handle, lost at sea, and insured for 500 pennies. Would you bother to change the price for one line of a hundred?
+Suppose that one of the ninety quiet umbrellas in the book had been a different one: large and silver, with a whistle in the handle, lost at sea, and insured for 500 pennies. Is it worth changing the price for one line of a hundred?
 
 The payments are now $260+500=760$, so the fair price is $7.6$. One umbrella has moved it to almost three times its old place.
 
 ![Figure 4. One gram at the mark 500 pulls the finger from 2.6 to 7.6. The rod had to be ten times as long.](figs/04-en.svg)
 
-The rod does not only ask how often something happens. It asks how often times how far. Something rare can weigh a good deal if it hangs far out, and that is why the office looks so carefully at whistles.
+What counts for the rod is the weight times the distance. Something rare can pull hard if it hangs far out, and that is why the office looks so carefully at whistles.
 
-The smallest policy of the house shows the opposite. It pays 1 penny if anything happens to the umbrella, and 0 if not. Its mean is $1\cdot\frac{10}{100}+0\cdot\frac{90}{100}=0.1$, and this is just the chance that something happens. So a chance is itself a mean: the fair price of a paper that pays 1 if the thing comes true.
+The smallest policy of the house pays 1 penny if anything happens to the umbrella, and 0 if not. Its mean is $1\cdot\frac{10}{100}+0\cdot\frac{90}{100}=0.1$, and this is just the chance that something happens. So a chance is itself a mean: the fair price of a paper that pays 1 if the thing comes true.
 
-There are also two ways to do the sum. You can go through the book umbrella by umbrella, a hundred lines, each with the weight $1/100$. Or you can put equal payments together first, and then there are only three hooks. The pieces are the same, only in another order, so both ways give $2.6$.
+We can also do the sum umbrella by umbrella: a hundred lines, each with the weight $1/100$. These are the same pieces, not yet put together on three hooks, so the result is again $2.6$.
 
 ## A rod that leaves the room
 
-The next customer was a gentleman who throws a coin at breakfast until the first head appears, and who loses 1 penny for each throw. He wanted to insure the pennies. He needs one throw with the chance $\frac12$, two throws with the chance $\frac14$, three with the chance $\frac18$, and so on without end. The rod for this has a hook at every whole number, and it leaves the office through the wall of the accountant.
+The next customer was a gentleman who throws a coin at breakfast until the first head appears, and who loses 1 penny for each throw. He wanted to insure the pennies. He needs exactly one throw with the chance $\frac12$. He needs exactly two if the first is tails and the second is heads, and that is a half of a half, $\frac14$. For three it is $\frac18$, and so on without end. The rod for this has a hook at every whole number, and it leaves the office through the wall of the accountant.
 
-Can a rod without an end have a balance point? The hook at $k$ adds $k$ times $\frac1{2^k}$. Let us add the first hooks and see:
+Can a rod without an end have a balance point? In Figure 3 we measured each pull from the finger. Now we do not know yet where the finger belongs, so we measure from the mark 0: place times weight. The chances together make 1, so by our rule the sum of these pulls is the mean itself. The hook at $k$ adds $k$ times $\frac1{2^k}$. Let us add the first hooks and see:
 
 | Hooks so far | 1 | 2 | 3 | 5 | 10 |
 |---|---:|---:|---:|---:|---:|
 | Sum so far | 0.5 | 1 | 1.375 | 1.781 | 1.988 |
 | Still missing to 2 | 1.5 | 1 | 0.625 | 0.219 | 0.012 |
 
-After $n$ hooks, $\frac{n+2}{2^n}$ is missing to $2$. You can test this with the table, and the next hook always takes its share so that the rule stays true:
+After $n$ hooks, $\frac{n+2}{2^n}$ is missing to $2$. You can test this with the table. And if it is true after $n$ hooks, it is true after the next one. Take away what the hook $n+1$ adds, and the same form is left, with $n+1$ in the place of $n$:
 
 $$\frac{n+2}{2^n}-\frac{n+1}{2^{n+1}}=\frac{n+3}{2^{n+1}}$$
 
-The gap closes, because the bottom doubles each time while the top grows only by 1. So the mean is 2 throws, and the gentleman pays 2 pennies. The far hooks are far, but their weights shrink much faster than their distances grow.
+The gap closes, because the bottom doubles each time while the top grows only by 1. So the mean is 2 throws, and the gentleman pays 2 pennies.
 
 Not every endless rod is so kind. An old lady came about her hiccups. She wanted 1 penny for each hiccup of an attack, and she had kept a table for it all her life: exactly one hiccup with the chance $\frac12$, exactly two with $\frac16$, exactly three with $\frac1{12}$, and exactly $k$ with $\frac1{k(k+1)}$. The first $n$ of these chances add up to $1-\frac1{n+1}$, so all of them together make 1, and every attack stops. But the hook at $k$ adds $k\cdot\frac1{k(k+1)}=\frac1{k+1}$, and so the sum is
 
 $$\tfrac12+\bigl(\tfrac13+\tfrac14\bigr)+\bigl(\tfrac15+\tfrac16+\tfrac17+\tfrac18\bigr)+\dots$$
 
-Each bracket is larger than $\frac12$, since none of its parts is smaller than its last one, and there is always a next bracket. The sum passes every number. Whatever price Mr Edmund names, it is too low. One says that this mean is **infinite**, and it is no price at all.
+Each bracket is larger than $\frac12$, since none of its parts is smaller than its last one, and there is always a next bracket. The sum passes every number. Whatever price Mr Edmund names, it is too low. One says that this mean is **infinite**. He cannot write that on a policy, so he does not sell one.
 
-![Figure 5. The sum of the pulls after more and more hooks. For the coin it stays below 2. For the hiccups it passes every line that you draw.](figs/05-en.svg)
+![Figure 5. The sum of the pulls, measured from 0, after more and more hooks. For the coin it stays below 2. For the hiccups it passes every line that you draw.](figs/05-en.svg)
 
-It becomes stranger still with gains and losses on one rod. Suppose that the lady receives a penny for each hiccup when their number is odd, and pays one for each when it is even. Then the pieces are $+\frac12$, $-\frac13$, $+\frac14$, $-\frac15$ and so on. Two clerks added them up on a machine. One took them in this order and came to about $0.31$. The other took two gains before each loss, left nothing out, and came to about $0.65$. When the result depends on who does the adding, there is no fair price.
+Gains and losses on one rod can be worse. Suppose that the lady receives a penny for each hiccup when their number is odd, and pays one for each when it is even. Then the pieces are $+\frac12$, $-\frac13$, $+\frac14$, $-\frac15$ and so on. A machine added them in this order and came to about $0.31$. Then it took two gains before each loss, left nothing out, and came to about $0.65$. A price cannot depend on the order in which somebody adds.
 
-So there is a condition, and Mr Edmund has it framed on the wall. Put a plus on every pull, on both sides of the 0. The sum of all of them must be finite. Then the order does not matter, and there is one balance point. We take this last sentence on trust here. It is a theorem about sums without end, and its proof is in the volume on analysis, N1. For a table with finitely many hooks there is nothing to fear, since a finite sum is the same in every order.
+So there is a condition, and Mr Edmund has it framed on the wall. Put a plus on every pull, on both sides of the 0. The sum of all of them must be finite. Then the order does not matter, and there is one balance point. We take this last sentence on trust here. It is a theorem about sums without end. Its proof belongs to calculus, which has its own volume in this collection with the short name N1. For a table with finitely many hooks there is nothing to fear, since a finite sum is the same in every order.
 
 ## The road so far
 
 ![Figure 6. The way from a policy to its fair price.](figs/06-en.svg)
 
-Alice bought her policy. It cost 3 pennies, because $2.6$ was for the wind and the rest was for ink, paper and the post. Mr Edmund never pretended that 3 was the fair price. He said it was the price of the fair price.
+Alice bought her policy. It cost 3 pennies: $2.6$ for the wind, and the rest for ink, paper and the post.
 
-Then he picked up the letter that the ferry company had sent him, and sighed. They wished to be paid for the minutes by which the ferry is late. He took the brass rod and looked for the first hook. A delay can be 10 minutes, or 10.2 minutes, or anything in between. What do you hang up when there are no hooks, and no single value has any weight at all?
+Then Mr Edmund opened a letter from the ferry company, and sighed. They wished to be paid for the minutes by which the ferry is late. He took the brass rod and looked for the first hook. A delay can be 10 minutes, or 10.2 minutes, or anything in between. What do you hang up when there are no hooks, and no single value has any weight at all?
 
 ## The mathematical secret
 
-> Let $X$ be a number that depends on chance, with the values $x_1,x_2,\dots$ (finitely many, or an endless list) and the chances $p(x)=\mathbb{P}(X=x)$.
+> Let $X$ be a random variable, that is, a number that depends on chance. Let its values be $x_1,x_2,\dots$ (finitely many, or an endless list), and let $p(x)=\mathbb{P}(X=x)$ be the chance that $X$ has the value $x$.
 >
 > **Mean:** if $\displaystyle\sum_x\lvert x\rvert\,p(x)$ is finite, then $\displaystyle\mathbb{E}[X]=\sum_x x\,p(x)$.
 >
