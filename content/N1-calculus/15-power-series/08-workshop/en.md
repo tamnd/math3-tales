@@ -36,21 +36,27 @@ counts the rows of two biscuits: one has the length $2$, two have the length $3$
 | 5 | 0 | 0 | 0 | 0 | 1 |
 | All | 1 | 2 | 3 | 5 | 8 |
 
-Add all powers of $x+x^2$, beginning with $1$ for the empty row. This is a geometric series, and for marks $x$ near $0$ its sum is $\frac1{1-(x+x^2)}$. So the fraction of the rabbits counts biscuits as well. Now put a third kind into the tin, $3$ long. Which fraction counts these rows, and how many rows of the length $5$ are there? (The answer stands under the puzzles.)
+Add all powers of $x+x^2$, beginning with $1$ for the empty row. Each term is the one before, times $x+x^2$. So this is a geometric series with $x+x^2$ in the place of $x$, and for marks near $0$ its sum is $\frac1{1-(x+x^2)}$. So the fraction of the rabbits counts biscuits as well. Now put a third kind into the tin, $3$ long. Which fraction counts these rows, and how many rows of the length $5$ are there? (The answer stands under the puzzles.)
 
 ### Second experiment: a pan, a thread and one step back
 
-Lay a thread once around a round pan and measure it. Divide by the width of the pan. For a pan that is $24$ centimetres wide you will read $75$ or $76$ centimetres, and this gives $3.12$ or $3.17$. The pan knows the number $\pi$, but not even two decimals of it. Can a lamp do better?
+Lay a thread once around a round pan and measure it. Divide by the width of the pan. For a pan that is $24$ centimetres wide you will read $75$ or $76$ centimetres, and this gives $3.125$ or about $3.17$. So the thread does not give even two decimals of $\pi$. Can a lamp do better?
 
 In tale 6 there was a sum with the value $\frac\pi4$. It came from the area lamp of the gentle hill $\frac1{1+x^2}$. We call the area from $0$ to $x$ here $A(x)$:
 
 $$A(x)=x-\frac{x^3}3+\frac{x^5}5-\frac{x^7}7+\cdots$$
 
-At mark $1$ this gives $\frac\pi4$, but mark $1$ is the edge, and there the shares are $1,\frac13,\frac15,\frac17$. They shrink so slowly that for an error of one millionth one would light about a million wicks. Deep inside the ring it is different. At mark $\frac15$ each share is less than one twentieth of the share before. And there is a rule that leads from the edge to the inside:
+At mark $1$ this gives $\frac\pi4$, but mark $1$ is the edge, and there the shares are $1,\frac13,\frac15,\frac17$. They shrink so slowly that for $\pi$ itself, with an error of one millionth, one would light about a million wicks. Deep inside the ring it is different. At mark $\frac15$ each share is less than one twentieth of the share before. And there is a rule that leads from the edge to the inside:
 
 $$\frac\pi4=A(1)=4\,A\!\left(\tfrac15\right)-A\!\left(\tfrac1{239}\right)$$
 
-Why it holds we do not show here. We take it on trust; the tools for it come in the next chapter. But you can test it. The shares at $\frac15$ are $0.2$, then $-0.0026667$, then $0.0000640$, then $-0.0000018$. For $A\!\left(\frac1{239}\right)$ one wick is enough, $0.0041841$. Take four times the first sum, subtract this, and then take four times the result.
+Why it holds we do not show here. We take it on trust; the tools for it come in the next chapter. But you can test it. The shares at $\frac15$ are $0.2$, then $-0.0026667$, then $0.0000640$, then $-0.0000018$. For $A\!\left(\frac1{239}\right)$ one wick is enough, $0.0041841$. Take four times the first sum, subtract this, and you have $\frac\pi4$. Four times the result is $\pi$. With two wicks at $\frac15$ the first sum is $0.1973333$, and
+
+$$4\cdot0.1973333-0.0041841=0.7851491,$$
+
+$$4\cdot0.7851491=3.140596.$$
+
+The table was calculated with more decimals, so its last digit can be a little different.
 
 | Burning wicks | $4A(1)$, at the edge | with marks $\frac15$ and $\frac1{239}$ |
 |---:|---:|---:|
@@ -59,9 +65,9 @@ Why it holds we do not show here. We take it on trust; the tools for it come in 
 | 3 | 3.467 | 3.141621 |
 | 4 | 2.895 | 3.141592 |
 
-![Figure 2. The gentle hill. The whole area from 0 to 1 is as large as four times the blue area, less a very thin strip at mark 0.](figs/02-en.svg)
+![Figure 2. The gentle hill. The whole area from 0 to 1 is as large as four times the blue area, less the strip from 0 to 1/239. This strip is so narrow that it looks like a line.](figs/02-en.svg)
 
-The true number, rounded, is $3.141593$. Four wicks and one more have beaten the thread by far, and only because somebody took a step back from the edge. This somebody was John Machin. A book of 1706 reports that he had calculated $\pi$ in this way to more than $100$ decimals. In 1873 William Shanks published $707$ decimals with the same rule, after years of work. Later it turned out that he had left something out, and only the first $527$ were right.
+The true number, rounded, is $3.141593$. Four wicks and one more have beaten the thread by far, because somebody took a step back from the edge. It was John Machin. A book of 1706 reports that he had calculated $\pi$ in this way to more than $100$ decimals. In 1873 William Shanks published $707$ decimals with the same rule, after years of work. Later it turned out that he had left something out, and only the first $527$ were right.
 
 ### Third experiment: a lamp with handles
 
@@ -87,7 +93,7 @@ Numbers 1 to 4 repeat the tales. Numbers 5 to 8 need one idea. Number 9 is hard.
 6. What is $\frac13+\frac49+\frac9{27}+\frac{16}{81}+\cdots$, with $\frac{n^2}{3^n}$ as number $n$? (Tale 3. Take the slope of the first lamp, multiply by $x$, and do this once more.)
 7. Look at $1+\frac12-\frac13-\frac14+\frac15+\frac16-\frac17-\frac18+\cdots$. Under which curve is this the area from $0$ to $1$? (Tales 3 and 6.)
 8. A die is a lamp too: $x+x^2+x^3+x^4+x^5+x^6$, one wick for each face. In how many ways do two dice show the sum $7$, and where does this number stand? Now take two strange dice. One has the faces $1,2,2,3,3,4$, the other $1,3,4,5,6,8$. Compare all their sums with those of two common dice. (Tale 7.)
-9. A lamp can be read at each mark of the world. At the marks $1,\frac12,\frac13,\frac14,\ldots$ it shows $5$ spans each time. What does it show at mark $7$? (Tales 2 and 3. Look first at mark $0$.)
+9. With a certain lamp every mark can be read. At the marks $1,\frac12,\frac13,\frac14,\ldots$ it shows $5$ spans each time. What does it show at mark $7$? (Tales 2 and 3. Look first at mark $0$.)
 
 ::: {.answers}
 **Answers.**
@@ -100,7 +106,7 @@ Numbers 1 to 4 repeat the tales. Numbers 5 to 8 need one idea. Number 9 is hard.
 6. $\frac32$. From $\frac1{1-x}$ comes $\frac x{(1-x)^2}$ with the labels $n$, and from this comes $\frac{x(1+x)}{(1-x)^3}$ with the labels $n^2$. At $\frac13$ this is $\frac49\cdot\frac{27}8$.
 7. The slope lamp has the labels $1,1,-1,-1,1,1,\ldots$. It is the lamp of the gentle hill, multiplied by $1+x$. So the curve is $\frac{1+x}{1+x^2}$. The sum comes to rest: take the terms in pairs, then the pairs change sign and shrink to $0$. By Abel's theorem it is the area, about $1.132$.
 8. In $6$ ways. The square of the lamp is $x^2+2x^3+3x^4+4x^5+5x^6+6x^7+5x^8+\cdots+x^{12}$, and $6$ is the label of wick $7$. The strange dice have the lamps $x+2x^2+2x^3+x^4$ and $x+x^3+x^4+x^5+x^6+x^8$. Their product is the same polynomial. So each sum comes in just as many ways as with common dice.
-9. $5$. The light has no jump, so it shows $5$ at mark $0$, and $c_0=5$. Suppose another label is not $0$, and let $c_m$ be the first one. Then the lamp shows $5+x^m\left(c_m+c_{m+1}x+\cdots\right)$. The bracket is a lamp too. It shows $c_m$ at mark $0$, and it has no jump, so near mark $0$ it is not $0$. But then the lamp does not show $5$ at $\frac1n$ for large $n$. So all the other labels are $0$, and the lamp shows $5$ everywhere.
+9. $5$. The light has no jump, so it shows $5$ at mark $0$, and $c_0=5$. Suppose another label is not $0$, and let $c_m$ be the first one. Then the lamp shows $5+x^m\left(c_m+c_{m+1}x+\cdots\right)$. The bracket is a lamp too. It shows $c_m$ at mark $0$, and it has no jump. So near mark $0$ it stays close to $c_m$ and is not $0$. For large $n$ the mark $\frac1n$ is that near, and there $x^m$ is not $0$ either. So the lamp would show something other than $5$ at $\frac1n$, and that is false. So all the other labels are $0$, and the lamp shows $5$ everywhere.
 
 *Three kinds of biscuits.* The fraction is $\frac1{1-x-x^2-x^3}$, with the labels $1,1,2,4,7,13,24,\ldots$, each the sum of the three before it. So there are $13$ rows of the length $5$. At mark $0.001$ the wall shows $1.001\,002\,004\,007\,013\,024\ldots$.
 
@@ -113,7 +119,9 @@ Numbers 1 to 4 repeat the tales. Numbers 5 to 8 need one idea. Number 9 is hard.
 | $1,\ 0,\ -0.5$ | 0.086 | 0.038 |
 | $0.95,\ 0,\ -0.5$ | 0.050 | 0.050 |
 
-The surprise: the true labels of the hill are no better on the whole floor than one single wick. They are measured at mark $0$, and near mark $0$ they win by far. More wicks do not help them at mark $1$ either. There the true lamp shows $1$ and $0$ in turn, and it is always half a span away. So one must know what one asks for. Good labels for one fixed number of wicks belong to one piece of the floor. The labels of a power series belong to the mark under the lamp, and they stay as they are when a new wick is lit.
+The table looks at all marks. With the five marks on paper you may find a little less. For the labels $1,0,-0.5$ you get $0.079$, for the light is farthest away near mark $0.64$, between two of your marks.
+
+The surprise: the true labels of the hill are no better on the whole floor than one single wick. They are measured at mark $0$, and near mark $0$ they win by far. More wicks do not help them at mark $1$ either. There the true lamp shows $1$ and $0$ in turn, and it is always half a span away. With three wicks the best labels depend on the piece of floor that you choose. The labels of a power series do not. They come from mark $0$ alone, and they stay as they are when a new wick is lit.
 :::
 
 ## The notebook of the chapter
@@ -122,13 +130,13 @@ The keeper turned the pancakes, and Alice wrote the chapter on one page.
 
 | Tale | The question | What one looks at | What comes out | Take care |
 |---|---|---|---|---|
-| The two strokes | Where can the lamp be read? | $\left\vert\frac{c_{n+1}}{c_n}\right\vert$, or the roots | From $-R$ to $R$, and not outside | At the edge each lamp is different |
-| The rope | Is one number of wicks enough for all? | What is missing at the rope | Yes, for all marks up to a rope inside the ring | Not on the whole ring |
-| Wick by wick | May one ask each wick alone? | $n$ against $q^n$ | Slope and area, with the same $R$ | Test the edge again |
-| The curve | Which lamp makes a given curve? | The slopes at one mark | $c_n=\frac{f^{(n)}(0)}{n!}$, if there is one | The valley has a lamp of noughts |
-| The carpet | What is a power one half? | The factor $\frac{a-n}{n+1}$ | $(1+x)^a$ for $\vert x\vert<1$ | Scale large numbers first |
-| The two chairs | Does the walk end at the sum? | The totals $s_n$ and their weights | Yes, if the sum comes to rest | The way back is closed |
-| The window | What do two lamps make together? | The slanted lines | The product, up to the smaller $R$ | Not wick by wick |
+| 1. How Far Does It Shine? | Where can the lamp be read? | $\left\vert\frac{c_{n+1}}{c_n}\right\vert$, or the roots | From $-R$ to $R$, and not outside | At the edge each lamp is different |
+| 2. One Step Back from the Edge | Is one number of wicks enough for all? | What is missing at the rope | Yes, for all marks up to a rope inside the ring | Not on the whole ring |
+| 3. Wick by Wick | May one ask each wick alone? | $n$ against $q^n$ | Slope and area, with the same $R$ | Test the edge again |
+| 4. The Curve and Its Lamp | Which lamp makes a given curve? | The slopes at one mark | $c_n=\frac{f^{(n)}(0)}{n!}$, if there is one | The valley has a lamp of noughts |
+| 5. A Power That Is Not Whole | What is a power one half? | The factor $\frac{a-n}{n+1}$ | $(1+x)^a$ for $\vert x\vert<1$ | Scale large numbers first |
+| 6. At the Edge of the Light | Does the walk end at the sum? | The totals $s_n$ and their weights | Yes, if the sum comes to rest | The way back is closed |
+| 7. Two Lamps, One Light | What do two lamps make together? | The slanted lines | The product, up to the smaller $R$ | Not wick by wick |
 
 ::: {.verse}
 **Rules of the Rope Walk**
@@ -138,23 +146,23 @@ The keeper turned the pancakes, and Alice wrote the chapter on one page.
 | But what will you read at the edge of the light?
 |     Ask each of the lamps. Ask them all.
 |
-| Step back from the edge, and one number of wicks
-|     Will do for each mark up to you.
-| Take slopes, and take areas, wick after wick:
-|     Inside of the ring they are true.
+| Put a rope well inside, and one number will do
+|     For all who are standing behind.
+| Take slopes, and take areas, wick by wick too:
+|     The ring stays as large, you will find.
 |
-| And lamp times a lamp? You must go on the slant,
-|     With panes on a table outspread.
-| You may write on the labels whatever you want,
-|     But find out how far they are read.
+| To multiply lamps, lay the panes in a square
+|     And add on the slant, line by line.
+| The product is right at the marks that they share,
+|     Inside of the rings where both shine.
 :::
 
 ## The next door
 
-The batter had become too thick, and the keeper looked for water. He moved the oven a little from the wall, and there were four taps, one beside the other, green with age. "They have always been here," he said. "I never knew what comes out."
+The batter had become too thick, and the keeper looked for water. He moved the oven a little from the wall, and there were four taps, one beside the other, green with age. "They are older than the lamp," he said. "I put the oven in front of them, and I have never asked what comes out."
 
 ![Figure 4. The wall behind the oven. On the first tap hangs a label with five numbers.](figs/04-en.svg)
 
-On the first tap hung a piece of tin. Alice rubbed it clean with her sleeve and read: $1,\ 1,\ \frac12,\ \frac16,\ \frac1{24}$. The next numbers were eaten by rust, but she could guess them, for each is the one before divided by $1$, then by $2$, by $3$, by $4$. This lamp can be read everywhere, she thought. And if one asks each wick for its slope, the same lamp comes back.
+On the first tap hung a piece of tin. Alice rubbed it clean with her sleeve and read: $1,\ 1,\ \frac12,\ \frac16,\ \frac1{24}$. The next numbers were eaten by rust, but she could guess them, for each is the one before divided by $1$, then by $2$, by $3$, by $4$. With this lamp every mark can be read, she thought. And if one asks each wick for its slope, the same lamp comes back.
 
-She put her hand on the tap. There are functions that everybody uses and that no polynomial makes: growth, the logarithm, the waves. Can one build all of them from such lamps, and from nothing else?
+She put her hand on the tap. Growth, the logarithm and the waves are functions that everybody uses, and no polynomial makes them. Perhaps such lamps could.

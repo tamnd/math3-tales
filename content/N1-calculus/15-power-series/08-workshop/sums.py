@@ -48,11 +48,15 @@ if __name__ == '__main__':
     assert f'{pi:.6f}' == '3.141593' and abs(float(4 * NEAR[3]) - pi) < 1.2e-6
     assert [f'{float(x):.7f}' for x in (F(1, 5), F(1, 375), F(1, 15625), F(1, 546875), F(1, 239))] == [
         '0.2000000', '0.0026667', '0.0000640', '0.0000018', '0.0041841']
-    assert F(1, 3 * 239 ** 3) < F(1, 40 * 10 ** 6) and 2 * 200000 + 1 > 4 * 10 ** 5
+    assert F(1, 3 * 239 ** 3) < F(1, 40 * 10 ** 6)
+    # at the edge pi has an error of about 1/n after n wicks, so a millionth needs about a million
+    assert abs(abs(4 * area(1., 10000) - pi) * 10000 - 1) < 1e-3
+    assert f'{4 * (.2 - 1 / 375):.7f}' == '0.7893333' and f'{4 * .1973333 - .0041841:.7f}' == '0.7851491' and f'{4 * .7851491:.6f}' == '3.140596'
     assert 24 * 3.125 == 75 and round(76 / 24, 2) == 3.17 and round(75 / 24, 2) == 3.12
     # the lamp with handles
     assert [round(far(*h)[0], 3) for h in HANDLES] == [.5, .5, .086, .05] and [round(far(*h, .3)[0], 3) for h in HANDLES] == [.083, .007, .038, .05]
     assert [round(-far(*h)[1], 2) for h in HANDLES[:3]] == [1, 1, .64]
+    assert round(max(abs(1 - x * x / 2 - 1 / (1 + x * x)) for x in (0, .25, .5, .75, 1)), 3) == .079
     best = [(a / 20, b / 20, c / 20) for a, b, c in product(range(14, 27), range(-4, 5), range(-24, 5)) if far(a / 20, b / 20, c / 20, 1, 200)[0] < .0501]
     assert best == [(.95, 0, -.5)], best
     # the puzzles

@@ -3,9 +3,9 @@ from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
 from sums import rows
 
 TEXT = {
-    'en': dict(count=['3 biscuits: 3 rows', '4 biscuits: 4 rows', '5 biscuits: 1 row'], spans='height, spans', hill='the hill 1/(1 + x²)', four='four times this area', whole='the whole area is π/4', thin='minus a strip up to 1/239', light='the light for 1, 0, −1', half='half a span', labels='1, 1, 1/2, 1/6, 1/24',
+    'en': dict(count=['3 biscuits: 3 rows', '4 biscuits: 4 rows', '5 biscuits: 1 row'], spans='height, spans', hill='the hill 1/(1 + x²)', four='four times this area', whole='the whole area is π/4', thin='minus the strip from 0 to 1/239', light='the light for 1, 0, −1', half='half a span', labels='1, 1, 1/2, 1/6, 1/24',
                titles=['The eight rows of the length 5', 'The area under the hill, near mark 0 and up to mark 1', 'The hill and the light of the labels 1, 0, −1', 'Four old taps on a wall']),
-    'vi': dict(count=['3 chiếc bánh: 3 hàng', '4 chiếc bánh: 4 hàng', '5 chiếc bánh: 1 hàng'], spans='độ cao, gang', hill='ngọn đồi 1/(1 + x²)', four='bốn lần diện tích này', whole='cả diện tích là π/4', thin='bớt một dải đến 1/239', light='ánh sáng với nhãn 1, 0, −1', half='nửa gang', labels='1, 1, 1/2, 1/6, 1/24',
+    'vi': dict(count=['3 chiếc bánh: 3 hàng', '4 chiếc bánh: 4 hàng', '5 chiếc bánh: 1 hàng'], spans='độ cao, gang', hill='ngọn đồi 1/(1 + x²)', four='bốn lần diện tích này', whole='cả diện tích là π/4', thin='trừ dải từ 0 đến 1/239', light='ánh sáng với nhãn 1, 0, −1', half='nửa gang', labels='1, 1, 1/2, 1/6, 1/24',
                titles=['Tám hàng bánh dài 5', 'Diện tích dưới ngọn đồi, gần vạch 0 và đến vạch 1', 'Ngọn đồi và ánh sáng của các nhãn 1, 0, −1', 'Bốn vòi nước cũ trên tường']),
 }
 
