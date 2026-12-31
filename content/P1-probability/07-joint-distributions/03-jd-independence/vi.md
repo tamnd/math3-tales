@@ -1,13 +1,13 @@
 ---
 title: Khi cái bảng là một tích
 form: 2
-quote: "Hôm nay gió đồi mạnh. Biển thế nào tôi không biết. Tôi không hỏi."
-by: "Người chăn cừu, ghi bên lề cuốn sổ của mình"
+quote: "Tháng Năm: mười sáu ngày đồi lặng, mười lăm ngày có gió. Biển thế nào tôi không biết. Tôi không hỏi."
+by: "Người chăn cừu, trong cuốn sổ của mình"
 ---
 
-Mỗi năm thị trấn có một ngày hội diều, và phải có người chọn ngày trước cả năm. Ngày hội diều khó chiều lắm. Nó cần gió biển vừa phải, vì biển lặng thì chẳng con diều nào lên, còn biển động thì đứt dây. Và nó cần gió đồi nghỉ hẳn, vì gió đồi thổi mọi thứ xuống nước, kể cả bánh ngọt.
+Mỗi năm thị trấn có một ngày hội diều, và phải có người chọn ngày trước cả năm. Ngày hội diều khó chiều lắm. Gió biển phải vừa, vì biển lặng thì chẳng con diều nào lên, còn biển động thì đứt dây. Gió đồi thì phải nghỉ hẳn, vì gió đồi thổi mọi thứ xuống nước, kể cả bánh ngọt.
 
-Về gió biển đã có một cuốn sổ, bến cảng ghi suốt ba mươi năm. Về gió đồi cũng có một cuốn, do một người chăn cừu ghi. Bến cảng không viết chữ nào về ngọn đồi, người chăn cừu không viết chữ nào về biển. Bác thợ diều đặt hai cuốn sổ cạnh nhau và nhớ đến cuốn nâu, cuốn xanh của mình.
+Về gió biển đã có một cuốn sổ, bến cảng ghi suốt ba mươi năm. Về gió đồi cũng có một cuốn, do một người chăn cừu ghi. Hai bên có chung một thói quen: cuối mỗi tháng mới ghi lại tháng ấy có bao nhiêu ngày mỗi loại, chứ không ghi là những ngày nào. Bác thợ diều đặt hai cuốn sổ cạnh nhau và nhớ đến cuốn nâu, cuốn xanh của mình.
 
 "Lại hai danh sách," cậu Oliver nói. "Mà ta biết là hai danh sách thì không đủ."
 
@@ -25,15 +25,15 @@ Trước hết là hai cuốn sổ, cho ba tháng có bánh ngọt:
 | Tháng Sáu | 70 trên 100 | 30 trên 100 |
 | Tháng Chín | 30 trên 100 | 60 trên 100 |
 
-Bến cảng chọn tháng Sáu, người chăn cừu chọn tháng Chín. Ngày hội cần cả hai điều cùng lúc, mà về chuyện ấy thì không có cuốn sổ nào.
+Về gió biển thì tháng Sáu tốt nhất, về gió đồi thì tháng Chín. Ngày hội cần cả hai điều trong cùng một ngày. Giá sổ ghi rõ từng ngày thì chỉ việc đặt hai cuốn cạnh nhau mà đếm những ngày cả hai ngọn gió đều tốt. Nhưng trong sổ chỉ có tổng của từng tháng.
 
-Cô bé Alice nghĩ đến một nghìn ngày tháng Năm. Trong đó 550 ngày có gió biển vừa phải. Bao nhiêu ngày trong số này đồi lặng gió? Bác thợ diều quen cả hai ngọn gió. Gió biển nổi lên khi đất liền ấm dần trước buổi trưa. Gió đồi đến từ vùng tuyết sau dãy núi. Theo bác biết thì không ngọn gió nào để ý đến ngọn gió kia. Nếu đúng thế thì đồi lặng gió trong một nửa của 550 ngày này, cũng như trong một nửa của mọi ngày. Được 275 ngày.
+Cô bé Alice nghĩ đến một nghìn ngày tháng Năm. Trong đó 550 ngày có gió biển vừa phải. Bao nhiêu ngày trong số này đồi lặng gió? Bác thợ diều quen cả hai ngọn gió. Gió biển nổi lên khi đất liền ấm dần trước buổi trưa. Gió đồi đến từ vùng tuyết sau dãy núi. Theo bác biết thì ngọn gió này không ảnh hưởng gì đến ngọn gió kia. Nếu đúng thế thì đồi lặng gió trong một nửa của 550 ngày này, cũng như trong một nửa của mọi ngày. Được 275 ngày.
 
 Đây là sự độc lập ở Chương 2: biết tin về thứ này không làm đổi xác suất của thứ kia, và khi ấy xác suất của cả hai là một tích. Tháng Sáu cho $0{,}7\cdot0{,}3=0{,}21$, tháng Chín cho $0{,}3\cdot0{,}6=0{,}18$, còn tháng Năm cho $0{,}55\cdot0{,}5=0{,}275$. Tháng tốt nhất là tháng Năm, tháng không đứng đầu trong cuốn sổ nào.
 
 ## Mọi ô cùng một lúc
 
-Ngọn gió còn làm được nhiều việc khác ngoài việc chiều lòng ngày hội. Gọi gió biển là $X$, gió đồi là $Y$, mỗi biến nhận giá trị 0 khi lặng, 1 khi vừa và 2 khi mạnh. Theo hai cuốn sổ, trong tháng Năm $X$ nhận các giá trị ấy với xác suất $0{,}12$, $0{,}55$ và $0{,}33$, còn $Y$ với $0{,}5$, $0{,}4$ và $0{,}1$. Nếu hai ngọn gió không để ý đến nhau thì mỗi ô trong bảng chung đều tìm được theo cùng một cách. Tính cho một nghìn ngày:
+Ngày hội chỉ hỏi đến một ô của bảng. Các ô khác cũng tìm được. Gọi gió biển là $X$, gió đồi là $Y$, mỗi biến nhận giá trị 0 khi lặng, 1 khi vừa và 2 khi mạnh. Theo hai cuốn sổ, trong tháng Năm $X$ nhận các giá trị ấy với xác suất $0{,}12$, $0{,}55$ và $0{,}33$, còn $Y$ với $0{,}5$, $0{,}4$ và $0{,}1$. Nếu hai ngọn gió không ảnh hưởng đến nhau thì mỗi ô trong bảng chung đều tìm được theo cùng một cách. Tính cho một nghìn ngày:
 
 | Tháng Năm | Biển lặng | Biển vừa | Biển mạnh | Tổng |
 |---|---:|---:|---:|---:|
@@ -42,9 +42,9 @@ Ngọn gió còn làm được nhiều việc khác ngoài việc chiều lòng 
 | **Đồi lặng** | 60 | 275 | 165 | 500 |
 | **Tổng** | 120 | 550 | 330 | 1000 |
 
-Ở đây ta được phép điền các ô từ mép bảng. Đó là điều bác thợ diều nói đến ở cuối câu chuyện trước. Hai biến ngẫu nhiên $X$ và $Y$ có bảng như thế, mỗi ô là tích của hai xác suất ở mép, gọi là **độc lập**.
+Ở đây ta được phép điền các ô từ mép bảng. Hai biến ngẫu nhiên $X$ và $Y$ có bảng như thế, mỗi ô là tích của hai xác suất ở mép, gọi là **độc lập**.
 
-Có các ô rồi thì mọi câu hỏi khác cũng nhân được. Lấy những ngày biển không lặng và đồi không mạnh. Đó là bốn ô, $220+132+275+165=792$. Tính từ mép thì được $0{,}88\cdot0{,}9=0{,}792$. Hai kết quả giống nhau, vì khi nhân $(0{,}55+0{,}33)\cdot(0{,}5+0{,}4)$ ra, ta được tổng của đúng bốn tích ấy. Vì vậy mỗi câu hỏi chỉ về $X$ và mỗi câu hỏi chỉ về $Y$ là hai biến cố độc lập.
+Có các ô rồi thì mọi câu hỏi khác cũng nhân được. Lấy những ngày biển không lặng và đồi không mạnh. Đó là bốn ô, $220+132+275+165=792$. Tính từ mép thì được $0{,}88\cdot0{,}9=0{,}792$. Hai kết quả giống nhau, vì khi nhân $(0{,}55+0{,}33)\cdot(0{,}5+0{,}4)$ ra, ta được tổng của đúng bốn tích ấy. Vì vậy một biến cố chỉ nói về $X$ và một biến cố chỉ nói về $Y$ luôn độc lập với nhau.
 
 Điều này nhìn thấy được. Cắt một hình vuông từ trên xuống dưới, bề rộng các dải là xác suất của gió biển. Rồi cắt ngang từng dải theo các phần của gió đồi. Mỗi viên gạch có diện tích bằng xác suất của ô tương ứng.
 
@@ -59,17 +59,17 @@ Có các ô rồi thì mọi câu hỏi khác cũng nhân được. Lấy nhữn
 ::: {.verse}
 **Hai ngọn gió**
 
-| Gió đồi rung chiếc chuông trâu,
-| Gió khơi chẳng hỏi vì đâu chuông rền.
-| Gió khơi chia dải kề bên,
-| Gió đồi cắt tiếp ngang trên mỗi phần.
-| Hai bên chẳng hỏi một lần,
-| Vết ngang nối thẳng, chẳng cần bậc thang.
+| Gió đồi rung mấy chuông cừu,
+| Gió ngoài biển thổi những chiều buồm căng.
+| Biển chia dải dọc thẳng hàng,
+| Đồi theo phần cắt vạch ngang mỗi hình.
+| Gió nào lo việc gió mình,
+| Vạch ngang thẳng suốt, không chênh bậc nào.
 :::
 
 ## Ngày có dông
 
-Một người ở bến cảng đến lấy lại cuốn sổ và lắc đầu. Có năm tháng Năm hay có dông, bác ấy bảo, và khi ấy thì hướng nào cũng nổi gió cùng lúc. Bác vẽ một bảng khác.
+Một người ở bến cảng đến lấy lại cuốn sổ và lắc đầu. Có những năm, cứ đến tháng Năm là hay có dông, bác ấy bảo, và khi ấy thì hướng nào cũng nổi gió cùng lúc. Bác vẽ một bảng khác.
 
 | Tháng Năm có dông | Biển lặng | Biển vừa | Biển mạnh | Tổng |
 |---|---:|---:|---:|---:|
@@ -82,9 +82,9 @@ Các tổng ở mép vẫn như cũ, nên hai cuốn sổ không phân biệt đ
 
 ![Hình 4. Tháng Năm có dông. Năm ô là tích, bốn ô thì không.](figs/04-vi.svg)
 
-Vậy con số 275 ngày dựa vào hai cuốn sổ và một giả thiết: hai ngọn gió không để ý đến nhau. Hai cuốn sổ không kiểm tra được giả thiết ấy. Bác thợ diều có lý do để tin, người ở bến cảng có lý do để ngờ. (Với ngày hội thì tình cờ không khác gì, vì cột gió biển vừa giống nhau trong cả hai bảng.)
+Vậy con số 275 ngày dựa vào hai cuốn sổ và một giả thiết: hai ngọn gió độc lập. Hai cuốn sổ không kiểm tra được giả thiết ấy, vì không ghi từng ngày. Bác thợ diều có lý do để tin, người ở bến cảng có lý do để ngờ. (Với ngày hội thì tình cờ không khác gì, vì cột gió biển vừa giống nhau trong cả hai bảng.)
 
-Có lúc giả thiết này đắt giá. Ngọn đèn ở cầu tàu tắt một đêm trong một trăm đêm, ngọn đèn dự phòng bên cạnh cũng vậy. Nếu hai ngọn đèn độc lập thì cả hai cùng tắt với xác suất $\frac1{100}\cdot\frac1{100}$, một đêm trong mười nghìn đêm. Nhưng nếu lần nào cũng là cùng một con sóng cao dập tắt cả hai, thì cứ một trăm đêm có một đêm tối đen. Ai cần hai ngọn đèn an toàn thì đừng đặt chúng trên cùng một tảng đá.
+Có lúc tin nhầm vào giả thiết này thì phải trả giá đắt. Ngọn đèn ở cầu tàu tắt một đêm trong một trăm đêm, ngọn đèn dự phòng bên cạnh cũng vậy. Nếu hai ngọn đèn độc lập thì cả hai cùng tắt với xác suất $\frac1{100}\cdot\frac1{100}$, một đêm trong mười nghìn đêm. Nhưng nếu lần nào cũng là cùng một con sóng cao dập tắt cả hai, thì cứ một trăm đêm có một đêm tối đen. Ai cần hai ngọn đèn an toàn thì đừng đặt chúng trên cùng một tảng đá.
 
 ## Một tam giác phẳng
 
@@ -92,15 +92,15 @@ Khi thay các ô bằng độ dày, quy tắc vẫn thế: $X$ và $Y$ độc l�
 
 Oliver nghĩ đến hai dải ruy băng trên sợi dây. Hàm mật độ đồng thời của chúng là 2. Trong số 2 chẳng có $x$ cũng chẳng có $y$, cậu nói, nên hai dải không thể dính dáng gì đến nhau.
 
-Nhưng nó chỉ bằng 2 trên tam giác có $x<y$. Giả sử dải bên trái nằm ở nửa phải của sợi dây. Xác suất của điều ấy là $\frac14$. Xác suất để dải bên phải nằm ở nửa trái cũng là $\frac14$. Tích của chúng là $\frac1{16}$, còn sự thật là 0, vì dải bên phải không thể nằm bên trái dải bên trái. Số 2 thì phẳng, nhưng vùng của nó có một cạnh nghiêng, và chính cạnh nghiêng ấy buộc hai dải vào nhau.
+Nhưng nó chỉ bằng 2 trên tam giác có $x<y$. Giả sử dải bên trái nằm ở nửa phải của sợi dây. Khi ấy dải kia cũng nằm ở đó, tức là cả hai nút đều rơi vào nửa này, xác suất là $\frac12\cdot\frac12=\frac14$. Cũng như vậy, dải bên phải nằm ở nửa trái với xác suất $\frac14$. Tích của chúng là $\frac1{16}$, còn sự thật là 0, vì dải bên phải không thể nằm bên trái dải bên trái. Số 2 thì phẳng, nhưng vùng của nó có một cạnh nghiêng, và chính cạnh nghiêng ấy buộc hai dải vào nhau.
 
 ![Hình 5. Trên bãi cỏ, lát nào cũng như lát nào. Trên tam giác thì không, nên dải bên trái cho biết đôi điều về dải bên phải.](figs/05-vi.svg)
 
 ## Lá cờ và cái chuông
 
-Vào ngày hội, bến cảng kéo cờ khi gió biển vừa phải, còn người chăn cừu rung chuông khi đồi lặng gió. Có phải kiểm tra lại xem lá cờ và cái chuông có độc lập không? Không cần. "Cờ được kéo" là câu hỏi chỉ về $X$, "chuông reo" là câu hỏi chỉ về $Y$, mà mọi câu hỏi như thế đã được trả lời ở trên. Vậy nếu $X$ và $Y$ độc lập thì cái gì tính từ riêng $X$ cũng độc lập với cái gì tính từ riêng $Y$.
+Vào ngày hội, bến cảng kéo cờ khi gió biển vừa phải, còn người chăn cừu rung chuông khi đồi lặng gió. Có phải kiểm tra lại xem lá cờ và cái chuông có độc lập không? Không cần. "Cờ được kéo" chỉ nói về $X$, "chuông reo" chỉ nói về $Y$, mà hai biến cố như thế thì độc lập, như đã thấy ở trên. Vậy nếu $X$ và $Y$ độc lập thì cái gì tính từ riêng $X$ cũng độc lập với cái gì tính từ riêng $Y$.
 
-Lý lẽ này dừng lại khi có người dùng cả hai. Sức của hai ngọn gió cộng lại được tính từ $X$ và $Y$, nên nó chẳng phải người lạ với $X$.
+Lý lẽ này dừng lại khi có người dùng cả hai. Sức của hai ngọn gió cộng lại được tính từ $X$ và $Y$, nên có thể phụ thuộc vào $X$.
 
 ## Con đường đã đi
 
@@ -108,7 +108,7 @@ Lý lẽ này dừng lại khi có người dùng cả hai. Sức của hai ng�
 
 Ở thị trấn này, người ta nói luôn mình chắc đến mức nào. Vì vậy giấy mời in thế này: *Hội diều ngày 14 tháng Năm, xác suất 0,275. Bánh ngọt, xác suất 1.*
 
-Còn một việc. Trong ngày hội, một con diều đỏ và một con diều xanh sẽ treo cùng một cái móc, mỗi con kéo theo kiểu của mình, mà chưa ai hỏi cái móc. Cả hai cùng kéo thì mạnh bao nhiêu?
+Ngày đã in, hôm ấy gió thế nào thì cũng chịu. Còn một việc. Một con diều đỏ và một con diều xanh sẽ treo cùng một cái móc, mỗi con kéo theo kiểu của mình, mà chưa ai hỏi cái móc. Cả hai cùng kéo thì mạnh bao nhiêu?
 
 ## Bí mật toán học
 
@@ -116,15 +116,15 @@ Còn một việc. Trong ngày hội, một con diều đỏ và một con diề
 >
 > $$P(X\in A,\;Y\in B)=P(X\in A)\cdot P(Y\in B).$$
 >
-> **Cách nhận ra.** Mỗi điều sau đây nói cùng một chuyện:
+> **Cách nhận ra.** Các điều sau đây tương đương với nhau:
 >
-> - khi có các ô, $P(X=x,\,Y=y)=P(X=x)\,P(Y=y)$ với mọi $x$ và $y$,
-> - khi có hàm mật độ đồng thời, $f(x;\,y)=f_X(x)\,f_Y(y)$ (có thể bỏ qua nhiều nhất một tập có diện tích 0),
+> - khi $X$ và $Y$ rời rạc (có các ô), $P(X=x,\,Y=y)=P(X=x)\,P(Y=y)$ với mọi $x$ và $y$,
+> - khi có hàm mật độ đồng thời, $f(x;\,y)=f_X(x)\,f_Y(y)$ (có thể trừ ra một tập có diện tích 0, chẳng hạn một đường thẳng, vì không xác suất nào thay đổi),
 > - trong mọi trường hợp, $F(x;\,y)=P(X\le x)\,P(Y\le y)$ với mọi $x$ và $y$.
 >
 > **Hàm số:** nếu $X$ và $Y$ độc lập thì $g(X)$ và $h(Y)$ cũng độc lập.
 
-Từ các ô suy ra dòng đầu bằng cách nhân ra, như với 792 ngày. Còn việc chỉ từ $F$ cũng suy ra được thì ta tạm tin, lý do nằm ở N6. Với ba biến trở lên, tích phải đúng cho tất cả các biến cùng một lúc, với mọi cách chọn các tập.
+Từ các ô suy ra dòng đầu bằng cách nhân ra, như với 792 ngày. Còn việc chỉ từ $F$ cũng suy ra được thì ta tạm tin, lý do nằm ở tập sách về độ đo (N6). Với ba biến trở lên, tích phải đúng cho tất cả các biến cùng một lúc, với mọi cách chọn các tập.
 
 ## Sổ tay của Alice
 

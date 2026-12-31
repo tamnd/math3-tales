@@ -1,13 +1,13 @@
 ---
 title: If the Table Is a Product
 form: 2
-quote: "Hill wind strong today. I do not know what the sea did. I did not ask."
-by: "The shepherd, in the margin of his book"
+quote: "May: sixteen days without hill wind and fifteen with. What the sea did I do not know. I did not ask."
+by: "The shepherd, in his book"
 ---
 
 Once a year the town has a feast of kites, and somebody must choose the day a year before. A feast of kites is hard to please. It wants a fair wind from the sea, because a calm sea lifts nothing and a wild one tears the strings. And it wants no wind at all from the hill, because the hill wind blows everything into the water, with the cake.
 
-About the sea wind there was a book. The harbour had written it for thirty years. About the hill wind there was a book too, and a shepherd had written it. The harbour had never written a word about the hill, and the shepherd never one about the sea. The kite maker laid the two books side by side and thought of her brown one and her blue one.
+About the sea wind there was a book, which the harbour had written for thirty years. About the hill wind there was a book too, and a shepherd had written it. Both had the same habit. At the end of each month they wrote down how many days of each kind there had been, and not which days. The kite maker laid the two books side by side and thought of her brown one and her blue one.
 
 "Two lists again," said Oliver. "And we know that two lists are not enough."
 
@@ -25,15 +25,15 @@ First the books, for the three months in which there is cake:
 | June | 70 of 100 | 30 of 100 |
 | September | 30 of 100 | 60 of 100 |
 
-The harbour voted for June, and the shepherd for September. The feast needs both at once, and there is no book about that.
+June is best for the sea and September for the hill. The feast needs both on the same day. If the books named the days, one could lay them side by side and count the days on which both winds were good. But they have only the sums of the months.
 
 Alice thought of a thousand days in May. On 550 of them the sea wind is fair. On how many of these is the hill calm? The kite maker knew both winds well. The sea wind comes when the land gets warm before noon. The hill wind comes from the snow behind the mountains. As far as she knew, neither takes any notice of the other. If this is so, then the hill is calm on half of these 550 days, just as it is on half of all days. That makes 275.
 
-This is the independence of Chapter 2: a news about the one thing does not change the chance of the other, and then the chance of both is the product. For June it gives $0.7\cdot0.3=0.21$, for September $0.3\cdot0.6=0.18$, and for May $0.55\cdot0.5=0.275$. So the best month is May, which is the first in neither book.
+This is the independence of Chapter 2: news about the one thing does not change the chance of the other, and then the chance of both is the product. For June it gives $0.7\cdot0.3=0.21$, for September $0.3\cdot0.6=0.18$, and for May $0.55\cdot0.5=0.275$. So the best month is May, which is the first in neither book.
 
 ## Every cell at once
 
-A wind can do more than please a feast. Write $X$ for the sea wind and $Y$ for the hill wind, each with the value 0 for calm, 1 for fair and 2 for wild. For May the books say that $X$ takes them with the chances $0.12$, $0.55$ and $0.33$, and $Y$ with $0.5$, $0.4$ and $0.1$. If the winds take no notice of each other, each cell of the table for both is found in the same way. For a thousand days it is this:
+The feast asks about one cell of a table. The other cells can be found too. Write $X$ for the sea wind and $Y$ for the hill wind, each with the value 0 for calm, 1 for fair and 2 for wild. For May the books say that $X$ takes them with the chances $0.12$, $0.55$ and $0.33$, and $Y$ with $0.5$, $0.4$ and $0.1$. If the winds take no notice of each other, each cell of the table for both is found in the same way. For a thousand days it is this:
 
 | May | Sea calm | Sea fair | Sea wild | Together |
 |---|---:|---:|---:|---:|
@@ -42,9 +42,9 @@ A wind can do more than please a feast. Write $X$ for the sea wind and $Y$ for t
 | **Hill calm** | 60 | 275 | 165 | 500 |
 | **Together** | 120 | 550 | 330 | 1000 |
 
-Here one may fill in the cells from the edges. This is what the kite maker meant at the end of the last tale. Two random variables $X$ and $Y$ with such a table, where each cell is the product of its two edge chances, are called **independent**.
+Here one may fill in the cells from the edges. Two random variables $X$ and $Y$ with such a table, where each cell is the product of its two edge chances, are called **independent**.
 
-And with the cells all other questions multiply too. Take the days on which the sea is not calm and the hill is not wild. These are four cells, $220+132+275+165=792$. From the edges it is $0.88\cdot0.9=0.792$. It is the same, because $(0.55+0.33)\cdot(0.5+0.4)$, multiplied out, is a sum of just these four products. So each question about $X$ alone and each question about $Y$ alone have independent answers.
+And with the cells all other questions multiply too. Take the days on which the sea is not calm and the hill is not wild. These are four cells, $220+132+275+165=792$. From the edges it is $0.88\cdot0.9=0.792$. It is the same, because $(0.55+0.33)\cdot(0.5+0.4)$, multiplied out, is a sum of just these four products. So an event that speaks only of $X$ and an event that speaks only of $Y$ are always independent.
 
 One can see this. Cut a square from top to bottom, so that the widths are the chances of the sea wind. Then cut each strip across in the shares of the hill wind. Each tile has the area of its cell.
 
@@ -62,12 +62,12 @@ Here one also sees what Oliver had done in the first tale. He had taken 36 hundr
 | The sea wind never asks the hill,
 |     The hill wind never tells.
 | One fills a sail, or leaves it still,
-|     And one rings cattle bells.
+|     And one rings small sheep bells.
 |
 | So cut the square for one of these,
-|     Then cut each strip in two.
+|     And every strip in three.
 | If neither minds the other's breeze,
-|     One line runs straight on through.
+|     Straight lines are what you see.
 :::
 
 ## The day of the thunderstorm
@@ -85,9 +85,9 @@ The edges are as before, so the two books cannot tell this May from the other. I
 
 ![Figure 4. A May with thunderstorms. Five cells are products, four are not.](figs/04-en.svg)
 
-So the 275 days stand on two books and on an assumption, that the winds take no notice of each other. The books cannot check it. The kite maker had a reason for it, and the man from the harbour had one against it. (For the feast it happened to make no difference, since the column of the fair sea wind is the same in both tables.)
+So the 275 days stand on two books and on an assumption, that the winds take no notice of each other. The books cannot check it, because they do not name the days. The kite maker had a reason for it, and the man from the harbour had one against it. (For the feast it happened to make no difference, since the column of the fair sea wind is the same in both tables.)
 
-At other times the assumption is dear. The lamp on the pier goes out in one night of a hundred, and so does the spare lamp beside it. If the two are independent, both are out in $\frac1{100}\cdot\frac1{100}$, one night of ten thousand. But if it is always the same high wave that puts them out, both are dark in one night of a hundred. Whoever wants two safe lamps does not put them on the same stone.
+At other times a wrong assumption costs a lot. The lamp on the pier goes out in one night of a hundred, and so does the spare lamp beside it. If the two are independent, both are out in $\frac1{100}\cdot\frac1{100}$, one night of ten thousand. But if it is always the same high wave that puts them out, both are dark in one night of a hundred. Whoever wants two safe lamps does not put them on the same stone.
 
 ## A flat triangle
 
@@ -95,15 +95,15 @@ With a thickness in the place of cells the rule is the same: $X$ and $Y$ are ind
 
 Oliver thought of the two ribbons on the cord. Their joint density is 2. There is neither an $x$ nor a $y$ in it, he said, so neither can have anything to do with the other.
 
-But it is 2 only on the triangle where $x<y$. Suppose the left ribbon lies in the right half of the cord. The chance of that is $\frac14$. The chance that the right ribbon lies in the left half is $\frac14$ too. The product is $\frac1{16}$, and the truth is 0, because the right one cannot lie to the left of the left one. The number 2 is flat, but its region has a slanted edge, and in this edge the two are tied together.
+But it is 2 only on the triangle where $x<y$. Suppose the left ribbon lies in the right half of the cord. Then the other one lies there too, so both knots came into this half, and the chance is $\frac12\cdot\frac12=\frac14$. In the same way the right ribbon lies in the left half with the chance $\frac14$. The product is $\frac1{16}$, and the truth is 0, because the right one cannot lie to the left of the left one. The number 2 is flat, but its region has a slanted edge, and in this edge the two are tied together.
 
 ![Figure 5. On the field the slices are all alike. On the triangle they are not, and so the left ribbon says something about the right one.](figs/05-en.svg)
 
 ## A flag and a bell
 
-For the feast the harbour hoists a flag when the sea wind is fair, and the shepherd rings a bell when the hill is calm. Must one now find out if the flag and the bell are independent? No. "The flag is up" is a question about $X$ alone, and "the bell rings" is one about $Y$ alone, and all such questions have been answered above. So if $X$ and $Y$ are independent, then whatever one calculates from $X$ alone and whatever one calculates from $Y$ alone are independent too.
+For the feast the harbour hoists a flag when the sea wind is fair, and the shepherd rings a bell when the hill is calm. Must one now find out if the flag and the bell are independent? No. "The flag is up" speaks only of $X$, and "the bell rings" speaks only of $Y$, and such events are independent, as we saw above. So if $X$ and $Y$ are independent, then whatever one calculates from $X$ alone and whatever one calculates from $Y$ alone are independent too.
 
-This ends where somebody uses both. The strength of both winds together is made from $X$ and $Y$, and it is certainly no stranger to $X$.
+This ends where somebody uses both. The strength of both winds together is made from $X$ and $Y$, and it can depend on $X$.
 
 ## The road so far
 
@@ -111,7 +111,7 @@ This ends where somebody uses both. The strength of both winds together is made 
 
 In this town one says how sure one is. So the invitation was printed like this: *Feast of the kites on the 14th of May, with the chance 0.275. Cake with the chance 1.*
 
-One thing was left to do. At the feast a red kite and a blue kite will hang on the same hook, each with a pull of its own, and nobody has asked the hook. How hard do both pull together?
+The date was now printed, whatever the winds would do on that day. One thing was left. A red kite and a blue kite will hang on the same hook, each with a pull of its own, and nobody has asked the hook. How hard do both pull together?
 
 ## The mathematical secret
 
@@ -121,13 +121,13 @@ One thing was left to do. At the feast a red kite and a blue kite will hang on t
 >
 > **How to see it.** Each of these says the same:
 >
-> - with cells, $P(X=x,\,Y=y)=P(X=x)\,P(Y=y)$ for all $x$ and $y$,
-> - with a joint density, $f(x,y)=f_X(x)\,f_Y(y)$ (at the most a set of area 0 may be left out),
+> - for discrete $X$ and $Y$ (with cells), $P(X=x,\,Y=y)=P(X=x)\,P(Y=y)$ for all $x$ and $y$,
+> - with a joint density, $f(x,y)=f_X(x)\,f_Y(y)$ (it may fail on a set of area 0, such as a line, because this changes no chance),
 > - in every case, $F(x,y)=P(X\le x)\,P(Y\le y)$ for all $x$ and $y$.
 >
 > **Functions:** if $X$ and $Y$ are independent, so are $g(X)$ and $h(Y)$.
 
-The first line follows from the cells by multiplying out, as with the 792 days. That it follows from $F$ alone too is taken on trust from N6. For three and more variables the product must hold with all of them at once, for every choice of the sets.
+The first line follows from the cells by multiplying out, as with the 792 days. That it follows from $F$ alone too is taken on trust from the volume on measure (N6). For three and more variables the product must hold with all of them at once, for every choice of the sets.
 
 ## Alice's notebook
 
