@@ -17,6 +17,27 @@
 \setsansfont{LibertinusSans}[Extension=.otf,UprightFont=*-Regular,ItalicFont=*-Italic,BoldFont=*-Bold,BoldItalicFont=*-Bold]
 \setmonofont{DejaVuSansMono}[Extension=.ttf,Scale=0.8,Ligatures=TeXOff]
 \setmathfont{LibertinusMath-Regular.otf}
+% Lean uses signs that the code font does not have, such as the bar of "divides". They come from the maths font and keep the width of one letter of code.
+\RequirePackage{newunicodechar}
+\newfontfamily\talessignfont{LibertinusMath-Regular.otf}[Scale=0.85]
+\newcommand\talessign[2]{\newunicodechar{#1}{\ifmmode\mathord{\hbox{\talessignfont\symbol{"#2}}}\else\leavevmode\hbox to\fontcharwd\font`a{\hss\talessignfont\symbol{"#2}\hss}\fi}}
+\talessign{∣}{2223}
+\talessign{∤}{2224}
+\talessign{∥}{2225}
+\talessign{∖}{2216}
+\talessign{≪}{226A}
+\talessign{≫}{226B}
+\talessign{⊓}{2293}
+\talessign{⊔}{2294}
+\talessign{⋂}{22C2}
+\talessign{⋃}{22C3}
+\talessign{⨅}{2A05}
+\talessign{⨆}{2A06}
+\talessign{⟪}{27EA}
+\talessign{⟫}{27EB}
+\talessign{∎}{220E}
+\talessign{𝓝}{1D4DD}
+\talessign{𝕜}{1D55C}
 \linespread{1.08}
 \RequirePackage[protrusion=true,expansion=false]{microtype}
 \setlength{\emergencystretch}{3em}
