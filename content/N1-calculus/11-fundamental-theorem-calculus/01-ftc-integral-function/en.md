@@ -7,7 +7,7 @@ by: "The clerk of the archive, to the lock"
 
 The letter was one line long, and it had no date. *How much water has gone by until now?* it asked. It came from the lock, where people are always in a hurry, and it was meant for the clerk of the archive.
 
-The clerk had what he needed. In the east room of the archive lies the book **How Fast**. Beside it a pen on a float writes, day and night, how fast the river flows. In the west room lies the book **How Much**. It is for the water that has gone by, and it was still empty. The clerk is the head of both rooms, and he has a hat for each. So he had put on the first hat, cut the river of the first days of March into strips, as in Chapter 10, and added them up. Then he had changed his hat, written down the sum, and sent it to the lock. He had guessed that now was Monday at noon. The answer came back with one word across it: *No.* He tried Tuesday. *No.* When Alice and Oliver came in to get warm, he was cutting strips for the fourth now, and the other three lay beside him.
+The clerk had what he needed. In the east room of the archive lies the book **How Fast**. Beside it a pen on a float writes, day and night, how fast the river flows. In the west room lies the book **How Much**. It is for the water that has gone by, and it was still empty. The clerk is the head of both rooms, and he has a hat for each. So he had put on the first hat, cut the river of the first days of March into strips, as in Chapter 10, and added them up. Then he had changed his hat, written down the sum, and sent it to the lock. He had guessed that now was Monday at noon, and he had put that beside the sum. The card came back with one word across it: *No.* He tried Tuesday. *No.* When Alice and Oliver came in to get warm, he was cutting strips for the fourth now, and the other three lay beside him.
 
 Can you answer a question if you do not know where it ends?
 
@@ -17,11 +17,11 @@ The book counts the time in days from the first midnight of March, and the **flo
 
 $$f(t)=1+\frac t2$$
 
-If a river flowed evenly at 2 million a day, 6 million would go by in 3 days: height times width, the area of a rectangle. Our river does not flow evenly. But in a thin strip of time it almost does, and all the strips together fill the land under the curve. So the area of this land is the amount of water. For the first two days it is written $\int_0^2 f(t)\,dt$, and this is read "the integral of $f$ from 0 to 2".
+If a river flowed evenly at 2 million a day, 6 million would go by in 3 days: height times width, the area of a rectangle. Our river does not flow evenly. But in a thin strip of time it almost does, and all the strips together fill the land under the curve. So the area of this land is the amount of water. For the first two days it is written $\int_0^2 f(t)\,dt$, and this is read "the integral of $f$ from 0 to 2". The numbers 0 and 2 are the two **ends** of the integral. Schoolbooks call them its limits.
 
 ![Figure 1. The book How Fast. The height of the line is the flow. The land under it, from 0 to 2, is the water of the first two days.](figs/01-en.svg)
 
-The upper edge is straight here, so we need no thin strips. We take the width of the land times its mean height, which lies halfway between the height at the left and the height at the right.
+The upper edge is straight here, so we need no thin strips. We take the width of the land times its mean height, which lies halfway between the height at the left and the height at the right. Why halfway? Draw a level line at that height. Above it, at the right, a small triangle sticks out. Below it, at the left, an equal triangle is missing. Cut off the first, turn it round, and it fills the gap. Now the land is a rectangle.
 
 | Until the end of day | Height at the left | Height at the right | Mean height | Amount |
 |---:|---:|---:|---:|---:|
@@ -34,7 +34,7 @@ When the table had two rows, Oliver ran ahead. Two days give 3 million, so four 
 
 ## The end gets a letter
 
-Look at the table once more. Nothing in it needs the end to be midnight. Let the end be any time $x$ in these four days. Then the land is $x$ wide, its height is 1 at the left and $1+\frac x2$ at the right, and so its mean height is $1+\frac x4$:
+Nothing in the table needs the end to be midnight. Let the end be any time $x$ in these four days. Then the land is $x$ wide, its height is 1 at the left and $1+\frac x2$ at the right, and so its mean height is $1+\frac x4$:
 
 $$F(x)=\int_0^x f(t)\,dt=x\Bigl(1+\frac x4\Bigr)=x+\frac{x^2}4$$
 
@@ -42,7 +42,7 @@ For $x=2$ this gives 3, as in the table. For noon on the third day, $x=2.5$, it 
 
 This is what the clerk had been missing. He had looked for one number, and the question asks for a number for *each* end. That is a **function**. We call $F$ the **integral function** of $f$: put in the end, and it gives the amount up to that end.
 
-There are two letters under the sign, and they have two jobs. The letter $t$ walks from 0 to the end and says at each step how high the land is. The letter $x$ is the end, and it stands still while $t$ is walking. Whoever writes $x$ for both sends the walker to a place that walks along with him.
+There are two letters under the sign, and they have two jobs. The letter $t$ walks from 0 to the end and says at each step how high the land is. The letter $x$ is the end, and it stands still while $t$ is walking. If you write $x$ for both and then put in 2, the 2 goes to both places. The height is then 2 on both days, and the amount is 4. The right amount is 3.
 
 ![Figure 2. The first page of the book How Much. The dots are the four rows of the table. The dashed line is Oliver's guess.](figs/02-en.svg)
 
@@ -52,19 +52,19 @@ There are two letters under the sign, and they have two jobs. The letter $t$ wal
 | "How much until now?" asked the man at the lock.
 | We answered for nine and for ten by the clock,
 | For Monday, for Tuesday, for noon and for night,
-| And each one came back, though the sums were all right.
+| And each one came back, for the time wasn't right.
 |
 | So send him no number, but send him a line
 | With room for the evening, for noon and for nine.
-| He goes to his now on the scale down below,
-| Looks up to the curve, and has all he must know.
+| He looks for his now on the scale down below
+| And reads from the curve what he wanted to know.
 :::
 
 ## Two books, one river
 
 After day 4 it became cold. The flow fell evenly from 3 back to 1, and this took until day 8. Now the amount will go down too, thought Oliver.
 
-It did not. Less water is still water. On the fifth day the flow fell from 3 to 2.5. Its mean was 2.75, so 2.75 million were added to the 8. At the ends of the days 5, 6, 7 and 8 the amount was 10.75, then 13, then 14.75, then 16. The curve of How Much goes on climbing. It only climbs less steeply each day.
+It did not. There was less water each day, but it still went by in the same direction. On the fifth day the flow fell from 3 to 2.5. Its mean was 2.75, so 2.75 million were added to the 8. At the ends of the days 5, 6, 7 and 8 the amount was 10.75, then 13, then 14.75, then 16. The curve of How Much goes on climbing, each day a little less steeply.
 
 On the ninth day something odd happened. A little below the archive our river joins a larger one, and the larger one was in flood. It pushed the water back, up past the archive, at 1 million a day. The pen wrote $-1$. Land below the axis is counted as a debt, as in tale 10.5, and at the end of that day the amount was 15.
 
@@ -81,7 +81,7 @@ On the ninth day something odd happened. A little below the archive our river jo
 
 At the start of the ninth day the water turned so suddenly that the pen jumped, from 1 to $-1$. Does How Much jump there as well?
 
-In these nine days the flow was never more than 3, in either direction. So in five minutes only a little water goes by. The strip for a time $h$ is not larger than a rectangle that is $h$ wide and 3 high, and this rectangle holds $3h$. Now we can bet, as in Chapter 5. You name an error, for example a hundredth of a million. I answer with a time: $\frac1{300}$ of a day, because $3\cdot\frac1{300}=\frac1{100}$. That is 4.8 minutes. If two ends are less than 4.8 minutes apart, their amounts differ by less than your hundredth. For an error a thousand times smaller I take a time that is a thousand times shorter. I always have an answer, so $F$ is **continuous** at each place, also at day 8. The jump of How Fast becomes only a corner in How Much.
+In these nine days the flow was never more than 3, in either direction. So in five minutes only a little water goes by. The strip for a time $h$ is not larger than a rectangle that is $h$ wide and 3 high, and this rectangle holds $3h$. Now we can bet, as in Chapter 5. You name an error, as small as you like. I must answer with a time so short that the amount changes by less than your error. Say you name a hundredth of a million. I answer with $\frac1{300}$ of a day, because $3\cdot\frac1{300}=\frac1{100}$. That is 4.8 minutes. If two ends are less than 4.8 minutes apart, their amounts differ by less than your hundredth. For an error a thousand times smaller I take a time that is a thousand times shorter. I always have an answer, so $F$ is **continuous** at each place, also at day 8. The jump of How Fast becomes only a corner in How Much.
 
 ![Figure 4. The half days before and after day 8. At the left How Fast jumps. At the right How Much has a corner, but no jump.](figs/04-en.svg)
 
@@ -89,7 +89,7 @@ We used one thing: there is a bound that the flow does not pass. For a jump of H
 
 ## Since when?
 
-One thing was still open. The letter did not say from when on the lock was counting. The keeper had started there at the end of the second day. Until then 3 million had gone by, and he had not seen them. His amount is $F(x)-3$. This is the same curve, moved down by 3. At the end of day 8 he has 13, and the archive has 16. Whoever starts at another time gets the same shape at another height.
+One thing was still open, and Oliver found it. On the back of the third card the keeper of the lock had written a line that nobody had read: *I came here at the end of the second day, and I count from then.* Until then 3 million had gone by, and he had not seen them. So for him each sum of the clerk was too large by 3, and it would have been so on the right day too. His amount is $F(x)-3$. This is the same curve, moved down by 3. At the end of day 8 he has 13, and the archive has 16. Whoever starts at another time gets the same shape at another height.
 
 ![Figure 5. One river and two starts. The curve of the lock is the curve of the archive, moved down by 3.](figs/05-en.svg)
 
@@ -111,8 +111,8 @@ The next morning there was a card from the lock. It said: *Thank you. And now?*
 |
 | How Fast is nought: How Much lies flat
 |     As long as nothing flows.
-| How Fast is minus: only then
-|     It's down that How Much goes.
+| How Fast is minus: water turns,
+|     And down the How Much goes.
 |
 | How Fast may make a sudden jump.
 |     How Much will only bend,
@@ -120,7 +120,7 @@ The next morning there was a card from the lock. It said: *Thank you. And now?*
 |     To add on at the end.
 :::
 
-Professor Abel held the two curves against the window, one over the other. The upper one is highest at day 4, and at day 4 the lower one is steepest. He asked nobody in particular whether that was an accident. The amount remembers all the water since the first of March. But how fast does it grow at one single instant, and who has a say in that: all these days, or only the last drop?
+Professor Abel copied the two curves on thin paper and held them against the window, one over the other. How Fast is highest at day 4, and at day 4 How Much is steepest. He asked nobody in particular whether that was an accident.
 
 ## The mathematical secret
 
@@ -130,11 +130,11 @@ Professor Abel held the two curves against the window, one over the other. The u
 >
 > **Another start.** For each $c$ in $[a,b]$ we have $\displaystyle\int_c^x f(t)\,dt=F(x)-F(c)$.
 
-How to read the signs: **integrable** means that boards from inside and sheets from outside close in on one number, as in Chapter 10. The sign $[a,b]$ means all numbers from $a$ to $b$, with both ends. The letter $B$ is a bound for the size of $f$, and it was 3 in the tale. The bars mean the size without the sign.
+How to read the signs: **integrable** means that the strips that stay inside the land and the strips that cover it close in on one number, as the boards and the cloth did in Chapter 10. The sign $[a,b]$ means all numbers from $a$ to $b$, with both ends. The letter $B$ is a bound for the size of $f$, and it was 3 in the tale. The bars mean the size without the sign.
 
-Why this is true: pieces of land add up. For $x<y$ the land from $a$ to $y$ is the land from $a$ to $x$ and the land from $x$ to $y$. So $F(y)-F(x)=\int_x^y f$. This piece has the width $y-x$, and its height lies between $-B$ and $B$. So its area lies between $-B(y-x)$ and $B(y-x)$. The answer in the bet is the time $\varepsilon/B$ for the error $\varepsilon$, if $B$ is not 0. This $\varepsilon$, read "epsilon", is the usual letter for the error. The same time is good at each place, so $F$ is even uniformly continuous, as in tale 6.4.
+Why this is true: pieces of land add up. For $x<y$ the land from $a$ to $y$ is the land from $a$ to $x$ and the land from $x$ to $y$. So $F(y)-F(x)=\int_x^y f$. This piece has the width $y-x$, and its height lies between $-B$ and $B$. So its area lies between $-B(y-x)$ and $B(y-x)$. The answer in the bet is the time $\varepsilon/B$ for the error $\varepsilon$, if $B$ is not 0. This $\varepsilon$, read "epsilon", is the usual letter for the error. The same time is good at each place. In tale 6.4 this was called uniformly continuous.
 
-A function that is integrable has a bound, because boards and sheets need one. But a function with a bound need not be integrable. The function that is 1 at each fraction and 0 at all other numbers has no integral, as tale 10.8 shows, and so it has no integral function.
+A function that is integrable has a bound, because the boards and the cloth need one. But a function with a bound need not be integrable. The function that is 1 at each fraction and 0 at all other numbers has no integral, as tale 10.8 shows, and so it has no integral function.
 
 ## Alice's notebook
 

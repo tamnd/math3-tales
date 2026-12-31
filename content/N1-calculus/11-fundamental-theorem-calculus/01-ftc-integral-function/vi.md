@@ -1,27 +1,27 @@
 ---
-title: Đã trôi qua bao nhiêu tới giờ
+title: Đến giờ đã trôi qua bao nhiêu
 form: 2
-quote: "Bây giờ của ông đã đến nơi. Xin cho biết đó là bây giờ nào."
+quote: "Cái 'bây giờ' của ông đã đến nơi. Xin cho biết đó là 'bây giờ' nào."
 by: "Ông giữ sổ, thư gửi trạm âu"
 ---
 
-Bức thư chỉ có một dòng, mà lại quên đề ngày. *Tới bây giờ nước đã trôi qua bao nhiêu rồi?* Thư gửi từ trạm âu, nơi ai cũng vội, đến ông giữ sổ của kho lưu trữ bên sông.
+Bức thư chỉ có một dòng, mà lại quên đề ngày. *Đến bây giờ nước đã trôi qua bao nhiêu rồi?* Thư gửi từ trạm âu thuyền, nơi tàu bè chờ nước lên xuống và ai cũng vội, đến ông giữ sổ của kho lưu trữ bên sông.
 
-Ông giữ sổ có đủ mọi thứ cần dùng. Phòng phía đông của kho để cuốn **sổ Nhanh**. Cạnh sổ có một cây bút gắn vào chiếc phao, ngày đêm ghi xem nước sông chảy nhanh bao nhiêu. Phòng phía tây để cuốn **sổ Nhiều**, dành cho lượng nước đã trôi qua, và cuốn này còn trắng tinh. Ông là trưởng cả hai phòng, mỗi phòng ông đội một chiếc mũ. Thế là ông đội mũ thứ nhất, cắt dòng nước mấy ngày đầu tháng ba thành từng dải như ở Chương 10, rồi cộng lại. Sau đó ông đổi mũ, chép tổng vào giấy và gửi cho trạm âu. Ông đoán "bây giờ" là trưa thứ hai. Thư quay về, có một chữ viết đè lên: *Sai.* Ông thử thứ ba. *Sai.* Lúc Alice và Oliver ghé vào sưởi nhờ, ông đang cắt dải cho cái bây giờ thứ tư, ba cái trước nằm xếp bên cạnh.
+Ông giữ sổ có đủ mọi thứ cần dùng. Phòng phía đông của kho để cuốn **sổ Nhanh**. Cạnh sổ có một cây bút gắn vào chiếc phao, ngày đêm ghi xem nước sông chảy nhanh bao nhiêu. Phòng phía tây để cuốn **sổ Nhiều**, dành cho lượng nước đã trôi qua, và cuốn này còn trắng tinh. Ông là trưởng cả hai phòng, mỗi phòng ông đội một chiếc mũ. Thế là ông đội mũ thứ nhất, cắt dòng nước mấy ngày đầu tháng Ba thành từng dải như ở Chương 10, rồi cộng lại. Sau đó ông đổi mũ, chép tổng vào giấy và gửi cho trạm âu. Ông đoán "bây giờ" là trưa hôm thứ Hai, và ghi luôn điều đó bên cạnh con số. Tấm thiếp quay về, có một chữ viết đè lên: *Sai.* Ông thử sang thứ Ba. *Sai.* Lúc Alice và Oliver ghé vào sưởi nhờ, ông đang cắt dải cho lần đoán sau, ba tấm thiếp trước nằm xếp bên cạnh.
 
-Làm sao trả lời được một câu hỏi khi không biết nó dừng ở đâu?
+Làm sao trả lời được khi không biết phải tính đến lúc nào?
 
 ## Một trang của sổ Nhanh
 
-Sổ đếm thời gian bằng ngày, bắt đầu từ nửa đêm đầu tiên của tháng ba. **Lưu lượng** là lượng nước chảy qua trong một đơn vị thời gian, ở đây tính bằng triệu mét khối một ngày. Một triệu mét khối một ngày là chừng 12 mét khối mỗi giây, nên đây không phải con suối con. Trời đang ấm, tuyết trên núi tan. Trong bốn ngày đầu, lưu lượng tăng đều từ 1 lên 3. Tại thời điểm $t$, lưu lượng là
+Sổ đếm thời gian bằng ngày, bắt đầu từ nửa đêm đầu tiên của tháng Ba, nên ngày 4 nghĩa là lúc hết ngày thứ tư. **Lưu lượng** là lượng nước chảy qua trong một đơn vị thời gian, ở đây tính bằng triệu mét khối một ngày. Một triệu mét khối một ngày là chừng 12 mét khối mỗi giây, nên đây không phải con suối con. Trời đang ấm, tuyết trên núi tan. Trong bốn ngày đầu, lưu lượng tăng đều từ 1 lên 3. Tại thời điểm $t$, lưu lượng là
 
 $$f(t)=1+\frac t2$$
 
-Nếu một con sông lúc nào cũng chảy 2 triệu một ngày thì sau 3 ngày có 6 triệu trôi qua: chiều cao nhân chiều rộng, tức là diện tích một hình chữ nhật. Con sông của ta thì lúc chảy ít lúc chảy nhiều. Nhưng trong một dải thời gian thật mỏng, lưu lượng gần như không đổi, và tất cả các dải ghép lại thì lấp đầy phần đất dưới đường cong. Vì thế diện tích phần đất ấy chính là lượng nước. Với hai ngày đầu, ta viết $\int_0^2 f(t)\,dt$, đọc là "tích phân của $f$ từ 0 đến 2".
+Nếu một con sông lúc nào cũng chảy 2 triệu một ngày thì sau 3 ngày có 6 triệu trôi qua: chiều cao nhân chiều rộng, tức là diện tích một hình chữ nhật. Con sông của ta thì lúc chảy ít lúc chảy nhiều. Nhưng trong một dải thời gian thật mỏng, lưu lượng gần như không đổi, và tất cả các dải ghép lại thì lấp đầy phần đất dưới đường cong. Vì thế diện tích phần đất ấy chính là lượng nước. Với hai ngày đầu, ta viết $\int_0^2 f(t)\,dt$, đọc là "tích phân của $f$ từ 0 đến 2". Số 0 và số 2 là hai đầu mút, sách giáo khoa gọi là hai **cận** của tích phân: 0 là cận dưới, 2 là cận trên.
 
 ![Hình 1. Sổ Nhanh. Độ cao của đường là lưu lượng. Phần đất bên dưới, từ 0 đến 2, là lượng nước của hai ngày đầu.](figs/01-vi.svg)
 
-Ở đây mép trên là đường thẳng nên khỏi cần đến dải mỏng. Lấy chiều rộng của mảnh đất nhân với chiều cao trung bình, mà chiều cao trung bình thì nằm chính giữa chiều cao bên trái và chiều cao bên phải.
+Ở đây mép trên là đường thẳng nên khỏi cần đến dải mỏng. Lấy chiều rộng của mảnh đất nhân với chiều cao trung bình, mà chiều cao trung bình thì nằm chính giữa chiều cao bên trái và chiều cao bên phải. Vì sao lại chính giữa? Kẻ một đường nằm ngang ở độ cao ấy. Bên phải có một tam giác nhỏ thừa ra phía trên. Bên trái thiếu đúng một tam giác như thế ở phía dưới. Cắt tam giác thừa, xoay lại, nó lấp vừa chỗ thiếu, và mảnh đất thành hình chữ nhật.
 
 | Đến hết ngày | Cao bên trái | Cao bên phải | Cao trung bình | Lượng nước |
 |---:|---:|---:|---:|---:|
@@ -32,24 +32,24 @@ Nếu một con sông lúc nào cũng chảy 2 triệu một ngày thì sau 3 ng
 
 Bảng mới có hai dòng, Oliver đã chạy trước. Hai ngày được 3 triệu, vậy bốn ngày được 6. Với một con sông chảy đều thì đoán thế là phải. Nhưng mảnh đất của ngày thứ ba và ngày thứ tư cao hơn mảnh của hai ngày đầu, nên chứa 5 triệu chứ không phải 3.
 
-## Đầu mút có tên riêng
+## Cận trên có tên riêng
 
-Nhìn lại cái bảng. Trong đó chẳng có gì buộc đầu mút phải rơi vào nửa đêm. Cho đầu mút là một thời điểm $x$ bất kỳ trong bốn ngày ấy. Khi đó mảnh đất rộng $x$, bên trái cao 1, bên phải cao $1+\frac x2$, nên chiều cao trung bình là $1+\frac x4$:
+Trong bảng chẳng có gì buộc cận trên phải rơi vào nửa đêm. Cho cận trên là một thời điểm $x$ bất kỳ trong bốn ngày ấy. Khi đó mảnh đất rộng $x$, bên trái cao 1, bên phải cao $1+\frac x2$, nên chiều cao trung bình là $1+\frac x4$:
 
 $$F(x)=\int_0^x f(t)\,dt=x\Bigl(1+\frac x4\Bigr)=x+\frac{x^2}4$$
 
 Với $x=2$ ta được 3, đúng như trong bảng. Với trưa ngày thứ ba, $x=2{,}5$, ta được $2{,}5+1{,}5625$, tức là 4,0625. Còn $F(0)=0$, vì chưa có lúc nào trôi qua thì cũng chưa có giọt nước nào trôi qua.
 
-Đây chính là thứ ông giữ sổ còn thiếu. Ông cứ đi tìm một con số, trong khi câu hỏi cần một con số cho *mỗi* đầu mút. Đó là một **hàm số**. Ta gọi $F$ là **hàm tích phân** của $f$: cho vào một đầu mút, nhận về lượng nước tính đến đầu mút ấy.
+Đây chính là thứ ông giữ sổ còn thiếu. Ông cứ đi tìm một con số, trong khi câu hỏi cần một con số cho *mỗi* cận trên. Đó là một **hàm số**. Ta gọi $F$ là **hàm tích phân** của $f$: cho vào một cận trên, nhận về lượng nước tính đến lúc ấy.
 
-Dưới dấu tích phân có hai chữ, mỗi chữ một việc. Chữ $t$ đi từ 0 đến đầu mút và đến đâu cũng cho biết chỗ ấy đất cao bao nhiêu. Chữ $x$ là đầu mút, đứng yên trong lúc $t$ đi. Nếu dùng $x$ cho cả hai thì người đi đường phải đi đến một chỗ cứ đi theo mình.
+Dưới dấu tích phân có hai chữ, mỗi chữ một việc. Chữ $t$ đi từ 0 đến cận trên, và đến đâu cũng cho biết chỗ ấy đất cao bao nhiêu. Chữ $x$ là cận trên, đứng yên trong lúc $t$ đi. Nếu viết $x$ ở cả hai chỗ rồi thay 2 vào, số 2 sẽ rơi vào cả hai chỗ. Khi đó suốt hai ngày đất đều cao 2, và lượng nước thành 4. Kết quả đúng là 3.
 
 ![Hình 2. Trang đầu tiên của sổ Nhiều. Các chấm là bốn dòng của bảng. Đường nét đứt là điều Oliver đoán.](figs/02-vi.svg)
 
 ::: {.verse}
 **Bây giờ là lúc nào?**
 
-| Thư hỏi: tới bây giờ
+| Thư hỏi: đến bây giờ
 | Nước qua bao nhiêu rồi?
 | Ta đoán trưa thứ hai,
 | Thư về: "Sai." Thế thôi.
@@ -60,16 +60,16 @@ Dưới dấu tích phân có hai chữ, mỗi chữ một việc. Chữ $t$ đi
 | Chữ "sai" nằm ngay đây.
 |
 | Thôi, gửi cả đường cong,
-| Có đủ mọi bây giờ.
-| Bác viết thư lúc nào
-| Cứ dóng, khỏi phải chờ.
+| Đủ mọi ngày, mọi giờ.
+| Ông viết thư lúc nào,
+| Nhìn vào, khỏi phải chờ.
 :::
 
 ## Hai cuốn sổ, một dòng sông
 
 Sau ngày thứ tư, trời trở lạnh. Lưu lượng giảm đều từ 3 về 1, đến hết ngày thứ tám. Oliver nghĩ: vậy lượng nước cũng sẽ giảm.
 
-Không phải thế. Nước ít thì vẫn là nước. Trong ngày thứ năm, lưu lượng giảm từ 3 xuống 2,5, trung bình là 2,75, nên 8 triệu có sẵn được cộng thêm 2,75 triệu. Đến hết các ngày thứ 5, 6, 7 và 8, lượng nước là 10,75, rồi 13, rồi 14,75, rồi 16. Đường cong của sổ Nhiều vẫn leo lên. Chỉ có điều mỗi ngày leo một thoải hơn.
+Không phải thế. Mỗi ngày nước một ít đi, nhưng vẫn trôi qua theo chiều cũ. Trong ngày thứ năm, lưu lượng giảm từ 3 xuống 2,5, trung bình là 2,75, nên 8 triệu có sẵn được cộng thêm 2,75 triệu. Đến các ngày 5, 6, 7 và 8, lượng nước là 10,75, rồi 13, rồi 14,75, rồi 16. Đường cong của sổ Nhiều vẫn leo lên, chỉ là càng ngày càng thoải.
 
 Đến ngày thứ chín thì có chuyện lạ. Phía dưới kho lưu trữ một quãng, sông của ta đổ vào một con sông lớn hơn, và con sông lớn đang lũ. Nó đẩy nước chảy ngược lên, qua kho lưu trữ, mỗi ngày 1 triệu. Cây bút ghi $-1$. Phần đất nằm dưới trục được tính là khoản nợ, như ở truyện 10.5, và đến hết ngày hôm ấy lượng nước là 15.
 
@@ -86,21 +86,21 @@ Không phải thế. Nước ít thì vẫn là nước. Trong ngày thứ năm,
 
 Đầu ngày thứ chín, nước quay đầu đột ngột đến mức cây bút nhảy một bậc, từ 1 xuống $-1$. Sổ Nhiều có nhảy theo không?
 
-Suốt chín ngày ấy, dù nước chảy xuôi hay ngược, lưu lượng chưa lúc nào quá 3. Vì vậy trong năm phút chỉ có một ít nước trôi qua. Dải ứng với quãng thời gian $h$ không thể lớn hơn hình chữ nhật rộng $h$, cao 3, mà hình chữ nhật ấy chứa $3h$. Giờ thì cá cược được rồi, như ở Chương 5. Bạn đưa ra một sai số, chẳng hạn một phần trăm triệu, tức là $\frac1{100}$. Tôi đáp bằng một quãng thời gian: $\frac1{300}$ ngày, vì $3\cdot\frac1{300}=\frac1{100}$. Quãng ấy dài 4,8 phút. Hai đầu mút cách nhau chưa đến 4,8 phút thì hai lượng nước chênh nhau chưa đến sai số của bạn. Bạn đưa sai số nhỏ hơn một nghìn lần, tôi lấy quãng thời gian ngắn hơn một nghìn lần. Lần nào tôi cũng đáp được, nên $F$ **liên tục** tại mọi điểm, kể cả ở ngày 8. Bước nhảy của sổ Nhanh sang đến sổ Nhiều chỉ còn là một chỗ gãy góc.
+Suốt chín ngày ấy, dù nước chảy xuôi hay ngược, lưu lượng chưa lúc nào quá 3. Vì vậy trong năm phút chỉ có một ít nước trôi qua. Dải ứng với quãng thời gian $h$ không thể lớn hơn hình chữ nhật rộng $h$, cao 3, mà hình chữ nhật ấy chứa $3h$. Giờ thì cá cược được rồi, như ở Chương 5. Bạn đưa ra một sai số, nhỏ bao nhiêu tùy ý. Tôi phải đáp bằng một quãng thời gian đủ ngắn để lượng nước thay đổi chưa đến sai số ấy. Giả sử bạn đưa ra $\frac1{100}$ của một triệu. Tôi đáp: $\frac1{300}$ ngày, vì $3\cdot\frac1{300}=\frac1{100}$. Quãng ấy dài 4,8 phút. Hai cận trên cách nhau chưa đến 4,8 phút thì hai lượng nước chênh nhau chưa đến sai số của bạn. Bạn đưa sai số nhỏ hơn một nghìn lần, tôi lấy quãng thời gian ngắn hơn một nghìn lần. Lần nào tôi cũng đáp được, nên $F$ **liên tục** tại mọi điểm, kể cả ở ngày 8. Sổ Nhanh nhảy bậc, sổ Nhiều chỉ gãy góc.
 
 ![Hình 4. Nửa ngày trước và nửa ngày sau ngày 8. Bên trái, sổ Nhanh nhảy bậc. Bên phải, sổ Nhiều gãy góc nhưng không nhảy.](figs/04-vi.svg)
 
-Ta chỉ dùng một điều: có một mức mà lưu lượng không bao giờ vượt qua. Muốn sổ Nhiều nhảy bậc thì phải có một khối nước trôi qua mà không tốn chút thời gian nào, và lưu lượng đã có mức chặn thì không làm được việc ấy.
+Ta chỉ dùng một điều: có một mức mà lưu lượng không bao giờ vượt qua. Muốn sổ Nhiều nhảy bậc thì phải có một khối nước trôi qua không tốn chút thời gian nào, mà lưu lượng đã có mức chặn thì không làm được việc ấy.
 
 ## Tính từ bao giờ?
 
-Vẫn còn một chỗ bỏ ngỏ. Bức thư không nói trạm âu đếm từ lúc nào. Người gác âu mới nhận việc ở đó vào cuối ngày thứ hai. Trước lúc ấy đã có 3 triệu trôi qua mà ông ta không thấy. Lượng nước của ông ta là $F(x)-3$. Vẫn là đường cong cũ, dời xuống 3. Hết ngày 8, trạm âu có 13 còn kho lưu trữ có 16. Ai bắt đầu vào lúc khác thì được cùng một hình dáng, chỉ nằm ở độ cao khác.
+Vẫn còn một chỗ bỏ ngỏ, và Oliver là người tìm ra. Ở mặt sau tấm thiếp thứ ba, người gác âu có viết một dòng mà chưa ai đọc: *Tôi nhận việc lúc hết ngày thứ hai, và tôi đếm từ lúc ấy.* Trước đó đã có 3 triệu trôi qua mà ông ta không thấy. Vậy với ông ta, con số nào ông giữ sổ gửi đi cũng thừa 3, dù có đoán đúng ngày. Lượng nước của ông ta là $F(x)-3$. Vẫn là đường cong cũ, dời xuống 3. Hết ngày 8, trạm âu có 13 còn kho lưu trữ có 16. Ai bắt đầu vào lúc khác thì được cùng một hình dáng, chỉ nằm ở độ cao khác.
 
 ![Hình 5. Một dòng sông, hai lúc bắt đầu. Đường cong của trạm âu là đường cong của kho lưu trữ dời xuống 3.](figs/05-vi.svg)
 
-Thế là ông giữ sổ thôi không ném các con số về phía trạm âu nữa. Ông vẽ đường cong của chín ngày lên một tờ giấy sạch, rồi viết bên dưới: *Thưa ông, ông biết mình viết thư lúc nào, còn chúng tôi thì không. Xin tìm bây giờ của ông trên trục nằm ngang rồi nhìn lên. Nếu ông đếm từ một ngày muộn hơn, xin trừ đi lượng nước của ngày ấy.* Ông đổi mũ hai lần, mỗi chữ ký một chiếc.
+Thế là ông giữ sổ thôi không ném các con số về phía trạm âu nữa. Ông vẽ đường cong của chín ngày lên một tờ giấy sạch, rồi viết bên dưới: *Thưa ông, ông biết mình viết thư lúc nào, còn chúng tôi thì không. Xin tìm lúc ấy trên trục nằm ngang rồi nhìn lên. Nếu ông đếm từ một ngày muộn hơn, xin trừ đi lượng nước của ngày ấy.* Ông đổi mũ hai lần, mỗi chữ ký một chiếc.
 
-Sáng hôm sau, trạm âu gửi lại một tấm thiếp: *Cảm ơn ông. Thế còn bây giờ?*
+Sáng hôm sau, trạm âu gửi lại một tấm thiếp: *Cảm ơn ông. Thế còn đến bây giờ?*
 
 ## Con đường đã đi
 
@@ -112,28 +112,28 @@ Sáng hôm sau, trạm âu gửi lại một tấm thiếp: *Cảm ơn ông. Th�
 | Nhanh dương mà lại tăng dần,
 | Nhiều leo thêm dốc mỗi lần bước lên.
 | Nhanh dương mà bớt, chớ quên
-| Nhiều leo thoải lại, vẫn lên cao dần.
+| Nhiều leo thoải lại, vẫn lên từng phần.
 | Nhanh bằng không, nước dừng chân,
 | Nhiều nằm ngang đó, chẳng cần đi đâu.
 | Nhanh âm, nước chảy ngược mau,
-| Giờ Nhiều mới chịu cúi đầu thấp đi.
-| Nhanh mà nhảy bậc tức thì,
-| Nhiều đâu kịp nhảy, chỉ đi ngoặt đường.
+| Nhiều thôi leo dốc, quay đầu xuống ngay.
+| Nhanh mà nhảy bậc trong ngày,
+| Nhiều không nhảy được, chỉ thay dốc liền.
 :::
 
-Giáo sư Abel áp hai đường cong lên cửa kính, đường nọ chồng lên đường kia. Đường của sổ Nhanh cao nhất ở ngày 4, mà cũng ở ngày 4 thì đường của sổ Nhiều dốc nhất. Ông hỏi bâng quơ, chẳng riêng ai, rằng đó có phải là tình cờ không. Lượng nước trong sổ Nhiều nhớ hết mọi giọt từ đầu tháng ba. Nhưng ngay tại một thời điểm, nó lớn lên nhanh bao nhiêu? Và ai được góp tiếng nói vào đó: tất cả những ngày đã qua, hay chỉ giọt nước cuối cùng?
+Giáo sư Abel chép hai đường cong lên giấy mỏng rồi áp lên cửa kính, đường nọ chồng lên đường kia. Sổ Nhanh cao nhất ở ngày 4, mà cũng đúng ngày 4 thì sổ Nhiều dốc nhất. Ông hỏi bâng quơ, chẳng riêng ai, rằng đó có phải là tình cờ không.
 
 ## Bí mật toán học
 
-> **Hàm tích phân.** Cho $f$ khả tích trên đoạn $[a,b]$. Hàm tích phân của $f$ là $\displaystyle F(x)=\int_a^x f(t)\,dt$ với $a\le x\le b$. Nói riêng, $F(a)=0$.
+> **Hàm tích phân.** Cho $f$ khả tích trên đoạn $[a,b]$. Hàm tích phân của $f$ (tích phân theo cận trên thay đổi) là $\displaystyle F(x)=\int_a^x f(t)\,dt$ với $a\le x\le b$. Nói riêng, $F(a)=0$.
 >
 > **Hàm tích phân liên tục.** Nếu $|f(t)|\le B$ với mọi $t$ thuộc $[a,b]$ thì $|F(y)-F(x)|\le B\,|y-x|$ với mọi $x$ và $y$ thuộc $[a,b]$.
 >
 > **Bắt đầu ở chỗ khác.** Với mọi $c$ thuộc $[a,b]$, ta có $\displaystyle\int_c^x f(t)\,dt=F(x)-F(c)$.
 
-Cách đọc các ký hiệu: **khả tích** nghĩa là ván đặt bên trong và vải phủ bên ngoài cùng ép về một số, như ở Chương 10. Ký hiệu $[a,b]$ là đoạn gồm mọi số từ $a$ đến $b$, kể cả hai đầu. Chữ $B$ là một mức chặn cho độ lớn của $f$, trong truyện mức ấy là 3. Hai vạch đứng là giá trị tuyệt đối.
+Cách đọc các ký hiệu: **khả tích** nghĩa là các dải nằm lọt bên trong và các dải trùm ra bên ngoài cùng ép về một số, như ván và vải ở Chương 10. Ký hiệu $[a,b]$ là đoạn gồm mọi số từ $a$ đến $b$, kể cả hai đầu. Chữ $B$ là một mức chặn cho độ lớn của $f$, trong truyện mức ấy là 3. Hai vạch đứng là giá trị tuyệt đối.
 
-Vì sao điều này đúng: các mảnh đất cộng lại được với nhau. Với $x<y$, mảnh từ $a$ đến $y$ gồm mảnh từ $a$ đến $x$ và mảnh từ $x$ đến $y$. Do đó $F(y)-F(x)=\int_x^y f$. Mảnh này rộng $y-x$, chiều cao nằm giữa $-B$ và $B$, nên diện tích nằm giữa $-B(y-x)$ và $B(y-x)$. Trong cuộc cá cược, nếu $B$ khác 0 thì với sai số $\varepsilon$ ta đáp bằng quãng thời gian $\varepsilon/B$. Chữ $\varepsilon$, đọc là "épsilon", là ký hiệu quen dùng cho sai số. Quãng ấy dùng được ở mọi chỗ, nên $F$ còn liên tục đều, như ở truyện 6.4.
+Vì sao điều này đúng: các mảnh đất cộng lại được với nhau. Với $x<y$, mảnh từ $a$ đến $y$ gồm mảnh từ $a$ đến $x$ và mảnh từ $x$ đến $y$. Do đó $F(y)-F(x)=\int_x^y f$. Mảnh này rộng $y-x$, chiều cao nằm giữa $-B$ và $B$, nên diện tích nằm giữa $-B(y-x)$ và $B(y-x)$. Trong cuộc cá cược, nếu $B$ khác 0 thì với sai số $\varepsilon$ ta đáp bằng quãng thời gian $\varepsilon/B$. Chữ $\varepsilon$, đọc là "épsilon", là ký hiệu quen dùng cho sai số. Quãng ấy dùng được ở mọi chỗ. Truyện 6.4 gọi điều đó là liên tục đều.
 
 Hàm số khả tích thì phải bị chặn, vì có bị chặn mới đặt được ván và phủ được vải. Nhưng bị chặn thì chưa chắc đã khả tích. Hàm số bằng 1 tại mọi phân số và bằng 0 tại mọi số khác không có tích phân, như truyện 10.8 cho thấy, nên cũng không có hàm tích phân.
 
@@ -141,8 +141,8 @@ Hàm số khả tích thì phải bị chặn, vì có bị chặn mới đặt 
 
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| Hàm tích phân | Bức thư quên đề ngày, và đường cong có đủ mọi bây giờ | Trả lời "đến $x$ được bao nhiêu" cho mọi $x$ một lượt |
-| Hai chữ khác nhau | Người đi đường $t$, và đầu mút $x$ đứng yên | Đọc $\int_a^x f(t)\,dt$ mà không lẫn |
+| Hàm tích phân | Bức thư quên đề ngày, và đường cong có đủ mọi lúc | Trả lời "đến $x$ được bao nhiêu" cho mọi $x$ một lượt |
+| Hai chữ khác nhau | Người đi đường $t$, và cận trên $x$ đứng yên | Đọc $\int_a^x f(t)\,dt$ mà không lẫn |
 | Sổ Nhanh trên 0 thì sổ Nhiều leo lên | Bốn ngày lạnh, lượng nước vẫn tăng | Không lẫn "chậm lại" với "đi lùi" |
 | Dưới 0 là khoản nợ | Con sông bị đẩy ngược | Thấy lượng nước lớn nhất ở đâu |
 | Không nhảy bậc | Trong 4,8 phút, nhiều nhất một phần trăm triệu | Biết hàm tích phân luôn liên tục |
@@ -164,6 +164,6 @@ Hàm số khả tích thì phải bị chặn, vì có bị chặn mới đặt 
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Nicole Oresme", MacTutor History of Mathematics, Đại học St Andrews.*
 
-**Chữ S dài có hai đầu.** Ngày 29 tháng 10 năm 1675, Gottfried Wilhelm Leibniz viết rằng nên dùng $\int$ thay cho "omn.", là chữ viết tắt của một từ Latinh có nghĩa là "tất cả". Dấu ấy là một chữ S kéo dài, lấy từ "summa", nghĩa là tổng. Hai đầu mút thì mãi về sau mới có. Lúc đầu người ta chỉ nói chúng bằng lời. Leonhard Euler viết chúng trong ngoặc bên cạnh dấu tích phân. Còn hai chữ nhỏ ở dưới và ở trên, như trong $\int_a^b$, là của Joseph Fourier, ông dùng chúng trong cuốn sách về nhiệt năm 1822.
+**Chữ S dài có hai đầu.** Ngày 29 tháng 10 năm 1675, Gottfried Wilhelm Leibniz viết rằng nên dùng $\int$ thay cho "omn.", là chữ viết tắt của một từ Latinh có nghĩa là "tất cả". Dấu ấy là một chữ S kéo dài, lấy từ "summa", nghĩa là tổng. Hai cận thì mãi về sau mới có. Lúc đầu người ta chỉ nói chúng bằng lời. Leonhard Euler viết chúng trong ngoặc bên cạnh dấu tích phân. Còn hai chữ nhỏ ở dưới và ở trên, như trong $\int_a^b$, là của Joseph Fourier, ông dùng chúng trong cuốn sách về nhiệt năm 1822.
 
 *Nguồn: "Earliest Uses of Symbols of Calculus", MacTutor History of Mathematics, Đại học St Andrews.*

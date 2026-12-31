@@ -12,22 +12,22 @@ TEXT = {
     'en': dict(titles=['The flow rises in a straight line from 1 to 3 in four days, and the land from 0 to 2 is coloured',
                        'The amount bends upwards through 1.25, 3, 5.25 and 8. A dashed line goes to 6',
                        'Above: the flow rises for four days, falls for four days, and jumps below 0. Below: the amount climbs until day 8 and then goes down',
-                       'Left: the flow jumps from 1 to minus 1, and a rectangle of height 3 stands on a short time. Right: the amount has a corner at 16',
+                       'Left: the flow jumps from 1 to minus 1, and a strip that reaches from minus 3 to 3 stands on a short time. Right: the amount has a corner at 16',
                        'Two curves of the same shape, one 3 lower than the other', 'A map: flow, strip and moving end lead to the integral function, and three facts lie below it'],
-               days='days', fast='How Fast (million m³ a day)', much='How Much (million m³)', end='the end x', walk='t walks', three='3 million', guess="Oliver's guess: 6", real='8',
-               back='debt: 1 million', top='highest', turn='the water turns', box='3 high, h wide', jump='a jump', corner='a corner',
+               days='days', fast='How Fast (million m³ a day)', much='How Much (million m³)', end='the end: 2', walk='t walks', three='3 million', guess="Oliver's guess: 6", real='8',
+               back='debt: 1 million', top='highest', turn='the water turns', box='h wide, at most 3 up or down', jump='a jump', corner='a corner',
                here='the archive, from day 0', lock='the lock, from day 2', down='3 lower',
                road=[('How Fast', 'a flow for each instant'), ('The land under it', 'is the water'), ('The end moves', 'it gets the letter x'), ('F(x)', 'an amount for each end'),
                      ('The flow changes', 'above 0: climb. Below: fall'), ('The flow jumps', 'a corner, and no jump'), ('Another start', 'same shape, other height')]),
     'vi': dict(titles=['Lưu lượng tăng theo đường thẳng từ 1 lên 3 trong bốn ngày, phần đất từ 0 đến 2 được tô màu',
                        'Lượng nước cong lên qua 1,25, 3, 5,25 và 8. Một đường nét đứt đi đến 6',
                        'Trên: lưu lượng tăng bốn ngày, giảm bốn ngày, rồi nhảy xuống dưới 0. Dưới: lượng nước leo lên đến ngày 8 rồi đi xuống',
-                       'Trái: lưu lượng nhảy từ 1 xuống trừ 1, một hình chữ nhật cao 3 đứng trên một quãng thời gian ngắn. Phải: lượng nước gãy góc ở mức 16',
-                       'Hai đường cong cùng hình dáng, đường này thấp hơn đường kia 3', 'Bản đồ: lưu lượng, dải nước và đầu mút di chuyển dẫn đến hàm tích phân, bên dưới là ba điều rút ra'],
-               days='ngày', fast='sổ Nhanh (triệu m³ một ngày)', much='sổ Nhiều (triệu m³)', end='đầu mút x', walk='t đi', three='3 triệu', guess='Oliver đoán: 6', real='8',
-               back='nợ 1 triệu', top='cao nhất', turn='nước quay đầu', box='cao 3, rộng h', jump='nhảy bậc', corner='gãy góc',
+                       'Trái: lưu lượng nhảy từ 1 xuống trừ 1, một dải từ trừ 3 đến 3 nằm trên một quãng thời gian ngắn. Phải: lượng nước gãy góc ở mức 16',
+                       'Hai đường cong cùng hình dáng, đường này thấp hơn đường kia 3', 'Bản đồ: lưu lượng, dải nước và cận trên di chuyển dẫn đến hàm tích phân, bên dưới là ba điều rút ra'],
+               days='ngày', fast='Sổ Nhanh (triệu m³ một ngày)', much='Sổ Nhiều (triệu m³)', end='cận trên: 2', walk='t đi', three='3 triệu', guess='Oliver đoán: 6', real='8',
+               back='nợ 1 triệu', top='cao nhất', turn='nước quay đầu', box='rộng h, lên hay xuống nhiều nhất 3', jump='nhảy bậc', corner='gãy góc',
                here='kho lưu trữ, từ ngày 0', lock='trạm âu, từ ngày 2', down='thấp hơn 3',
-               road=[('Sổ Nhanh', 'mỗi lúc một lưu lượng'), ('Phần đất bên dưới', 'chính là nước'), ('Đầu mút di chuyển', 'và mang tên x'), ('F(x)', 'mỗi đầu mút một lượng nước'),
+               road=[('Sổ Nhanh', 'mỗi lúc một lưu lượng'), ('Phần đất bên dưới', 'chính là nước'), ('Cận trên di chuyển', 'và mang tên x'), ('F(x)', 'mỗi cận trên một lượng nước'),
                      ('Lưu lượng thay đổi', 'trên 0: lên, dưới 0: xuống'), ('Lưu lượng nhảy bậc', 'chỉ gãy góc, không nhảy'), ('Bắt đầu lúc khác', 'cùng hình, khác độ cao')]),
 }
 
@@ -83,11 +83,11 @@ def books(t, num):
 
 def jump(t, num):
     s = Sheet(700, 292)
-    g = Graph(s, 56, 186, 230, 38, (0, 1), (-1, 3), ('', t['fast']), num, (), range(-1, 4))
+    g = Graph(s, 56, 131, 230, 31, (0, 1), (-3, 3), ('', t['fast']), num, (), range(-3, 4))
     for x, w in ((0, 7.5), (.5, 8), (1, 8.5)):
         s.text(g.at(x, 0)[0], 252, num(w), size=14)
-    g.s.rect(*g.at(.5, 3), .16 * 230, 3 * 38, GREY, opacity=.22)
-    s.text(g.at(.68, 0)[0], g.at(0, 2.3)[1], t['box'], at='start', size=14)
+    g.s.rect(*g.at(.5, 3), .16 * 230, 6 * 31, GREY, opacity=.22)
+    s.text(g.at(1, 0)[0] + 14, g.at(0, -2.6)[1], t['box'], at='end', size=14)
     g.curve(lambda x: flow(7.5 + x), 0, .4999)
     g.curve(lambda x: -1, .5, 1)
     g.ring(.5, 1)
