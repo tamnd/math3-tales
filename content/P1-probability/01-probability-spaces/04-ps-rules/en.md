@@ -89,7 +89,7 @@ Why not? One walks along the road and stops at the first dark lamp. *The first d
 | Each on its own, no lamp cares for the others | about 0.0488 |
 | Never two dark in the same night | 0.05 |
 
-Three hotels, three different truths, and the same bound for all of them. A sum of chances is an upper bound for *or*. It is exact only for disjoint events. And if the sum is $1$ or more, as with Oliver's six dice, it says nothing that we did not know.
+Three hotels, three different truths, and the same bound for all of them. A sum of chances is an upper bound for *or*. It is exact when the events are disjoint. And if the sum is $1$ or more, as with Oliver's six dice, it says nothing that we did not know.
 
 One can turn this around, and then it is a rule for signs. A sign is wrong with a small chance. Take two signs, one right with the chance $0.9$ and the other with $0.8$. At least one is wrong with a chance of at most $0.1+0.2=0.3$, so both are right with a chance of at least $0.7$. Two good promises make one promise, but it is a weaker one. And if one collects enough of them, there may be nothing left to stand on.
 
