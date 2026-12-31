@@ -11,7 +11,7 @@ He came back to the crossroads, emptied the shoes over the grass and looked at t
 
 "Why?" asked Vernaxa.
 
-There was no rain, and there was a flood. Oliver thought that this was enough. Vernaxa thought that it was a good reason to be cross and no reason to call anyone a liar. Up at the canal somebody had forgotten to close a gate, she said, and so the road was under water. The sign had spoken of days with rain. This was a day without rain, and about such a day the sign had not said one word.
+There was no rain, and there was a flood. Oliver thought that this was enough. Vernaxa thought that it was a reason to be cross, but not yet a reason to call anyone a liar. Up at the canal somebody had forgotten to close a gate, she said, and so the road was under water. The sign had spoken of days with rain. This was a day without rain, and about such a day the sign had not said one word.
 
 ![Figure 1. The crossroads at noon. The sun is shining, and the left road is flooded.](figs/01-en.svg)
 
@@ -32,6 +32,8 @@ Three kinds of day do no harm to the sign. Only one could make it a liar: a day 
 
 A sentence of the form "if $p$, then $q$" is called an **implication**. It is false in one case only, when $p$ is true and $q$ is false. In the other three cases it is true. One writes $p\Rightarrow q$ and reads "if p, then q" or "p implies q". The part $p$ behind the "if" is the **hypothesis**, and the part $q$ behind the "then" is the **conclusion**.
 
+For one day, then, the sign is one implication $p\Rightarrow q$, and that day decides if $p$ and $q$ are true. The sign itself says more. It says $p\Rightarrow q$ for each day, and one bad day is enough to make it false.
+
 ![Figure 2. The four kinds of day. The sign breaks its word on one of them.](figs/02-en.svg)
 
 ::: {.verse}
@@ -40,24 +42,24 @@ A sentence of the form "if $p$, then $q$" is called an **implication**. It is fa
 | I told you what the rain would do.
 |     I never spoke of sun.
 | Today the water's in your shoe,
-|     And rain, my friend, there's none.
+|     And rain? There has been none.
 |
 | So show me first a rainy day
 |     On which the road was dry.
 | Then take your piece of chalk and say
 |     In capitals: A LIE.
 |
-| Till then I stand here, straight and true,
-|     With moss upon my head,
-| And ask that people listen to
-|     The words that I have said.
+| Till then I stand here, rain or shine,
+|     And ask one thing instead:
+| Before you scold a word of mine,
+|     Look twice at what I said.
 :::
 
 ## Why "true", and not "no idea"?
 
 Oliver put his shoes on again. He admitted that the sign had not lied. But it had not been tested today either, so why should one call its sentence true? Perhaps on a dry day it has no value at all.
 
-Look at a sentence about numbers: *For each integer $n$: if $n>2$, then $n^2>4$.* The integers are the whole numbers with their negatives, and everybody agrees with this sentence. It is true for a good reason. If $n$ is greater than 2, then $n\cdot n$ is greater than $2\cdot n$, and $2\cdot n$ is greater than $2\cdot2=4$. But "each integer" means each one, so the part behind the colon must also be true for the numbers that are not greater than 2. Alice tried three.
+Look at a sentence about numbers: *For each integer $n$: if $n>2$, then $n^2>4$.* The integers are the whole numbers with their negatives, and everybody agrees with this sentence. It is true for a good reason. If $n$ is greater than 2, then $n\cdot n$ is greater than $2\cdot n$, and $2\cdot n$ is greater than $2\cdot2=4$. But "each integer" means each one, so the part behind the colon must also be true for the numbers that are not greater than 2. Alice tried three. For the last one, remember that $(-3)\cdot(-3)=9$.
 
 | $n$ | $n>2$ | $n^2>4$ | If $n>2$, then $n^2>4$ |
 |---:|:---:|:---:|:---:|
@@ -65,7 +67,7 @@ Look at a sentence about numbers: *For each integer $n$: if $n>2$, then $n^2>4$.
 | 1 | F | F, $1>4$ fails | T |
 | $-3$ | F | T, $9>4$ | T |
 
-The number 1 is a day without rain and without a flood, and $-3$ is a day like today, with a flood and no rain. If one of these rows had an F in the last column, then the whole sentence would be false, although no number breaks it. So the rule with the three T is there for a use. It lets an "if" speak about all numbers at once, and the numbers that it does not mean are left in peace.
+The number 1 is a day without rain and without a flood, and $-3$ is a day like today, with a flood and no rain. If one of these rows had an F in the last column, then the whole sentence would be false, although no number breaks it. That is why people agreed on three T and only one F. With this agreement an "if" can speak about all numbers at once, and the numbers that it does not mean do no harm.
 
 ![Figure 3. The integers from -5 to 5. No number has an upper mark without a lower mark, and that is all the sentence promises.](figs/03-en.svg)
 
@@ -73,7 +75,7 @@ One thing sounds odd at first. An implication does not say that one thing is the
 
 ## One ring in another
 
-Vernaxa keeps a book in which she writes each day whether it rained and whether the road was flooded. One can draw such a book. All days with rain lie in one ring, and all days with a flood lie in another. The sign says that no day of rain lies outside the ring of the floods. In other words, the ring of the rain lies completely inside the ring of the floods.
+Vernaxa keeps a book in which she writes each day whether it rained and whether the road was flooded. One can draw such a book. All days with rain lie in one ring, and all days with a flood lie in another. The sign says that no day of rain lies outside the ring of the floods. So the ring of the rain lies completely inside the ring of the floods.
 
 ![Figure 4. The sign as a picture. Today lies in the large ring, but not in the small one.](figs/04-en.svg)
 
@@ -91,9 +93,11 @@ Lines 1 and 2 were true. Line 3 does not follow from them. A point outside the s
 
 Professor Abel now came along, saw the water, and put up his umbrella. "The road is flooded," he said, "so it has rained."
 
-He had read the sign backwards: if there is a flood, there is rain. This is a new sentence, $q\Rightarrow p$, and it is called the **converse** of $p\Rightarrow q$. The sign does not promise it, and today it is false. With numbers one sees the difference in one line. *If a number is divisible by 4, it is even* is true, because $4\cdot k=2\cdot(2\cdot k)$. The converse is *If a number is even, it is divisible by 4*, and the number 6 breaks it. For a sentence about all numbers one such number is enough.
+He had read the sign backwards: if there is a flood, there is rain. This is a new sentence, $q\Rightarrow p$, and it is called the **converse** of $p\Rightarrow q$. The sign does not promise it, and with the values of today it is false. With numbers one sees the difference in one line. *If a number is divisible by 4, it is even* is true, because $4\cdot k=2\cdot(2\cdot k)$. The converse is *If a number is even, it is divisible by 4*, and the number 6 breaks it. For a sentence about all numbers one such number is enough.
 
 The words "only if" are a famous trap here. At the station hangs the rule *You may enter the train only if you have a ticket.* It means that whoever enters has a ticket: enter $\Rightarrow$ ticket. It does not mean that each person with a ticket may enter, for the ticket may be from last year. "If" stands in front of the hypothesis, and "only if" stands in front of the conclusion.
+
+Three more words belong here. The ticket is **necessary** for entering, because without it nobody enters. It is not **sufficient**, because the ticket alone may not be enough. To be divisible by 4 is sufficient for being even, because nothing more is needed. And "unless" means "if not". *We eat outside unless it rains* says: if it does not rain, we eat outside. It leaves open what we do in the rain.
 
 ![Figure 5. The numbers from 0 to 12 in two rings. The number 6 is even and is not divisible by 4.](figs/05-en.svg)
 
@@ -106,13 +110,13 @@ Sometimes both directions are true. The last digit of a whole number is 0 if the
 | F | T | T | F | F |
 | F | F | T | T | T |
 
-The sentence and its converse differ in the two middle rows. The double arrow is true where $p$ and $q$ have the same value. It needs two reasons, one for each direction, and it is easy to forget the second one. "$x^2=1$ if and only if $x=1$" looks harmless, until somebody puts $-1$ for $x$.
+The sentence and its converse differ in the two middle rows. The double arrow is true where $p$ and $q$ have the same value. It needs two reasons, one for each direction, and it is easy to forget the second one. "$x^2=1$ if and only if $x=1$" looks harmless, until somebody puts $-1$ for $x$, because $(-1)\cdot(-1)=1$.
 
-Oliver had just wiped his chalk off the sign when the first drops fell. It rained hard for ten minutes. Professor Abel stood dry under his umbrella and was very content with his thought, although it was still a bad one.
+Oliver had just wiped his chalk off the sign when the first drops fell. It rained hard for ten minutes. Professor Abel stood dry under his umbrella and was very content with his bad thought.
 
 ## The road so far
 
-![Figure 6. One arrow, its converse, and the double arrow that is made of both.](figs/06-en.svg)
+![Figure 6. One arrow, its converse, and the double arrow that is made of both. "p only if q" is another way to say the first arrow.](figs/06-en.svg)
 
 ::: {.verse}
 **Which Way the Arrow Flies**
@@ -140,7 +144,7 @@ Behind the crossroads the ground had turned to mud, and in the mud lay another s
 >
 > **Other words for $p\Rightarrow q$.** $p$ only if $q$. $q$ whenever $p$. $p$ is **sufficient** for $q$. $q$ is **necessary** for $p$.
 >
-> **Unless.** "$p$ unless $q$" means $\lnot q\Rightarrow p$.
+> **Unless.** "$p$ unless $q$" means "if not $q$, then $p$", so $\lnot q\Rightarrow p$.
 >
 > **Custom.** In a definition, "if" means "if and only if".
 

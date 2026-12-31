@@ -19,7 +19,7 @@ TEXT = {
         sign=["Nếu trời mưa thì đường", "bên trái ngập nước."], lies="BIỂN NÀY NÓI DỐI", left="đường bên trái", keeps="giữ lời", breaks="thất hứa", today="hôm nay",
         head=["có mưa", "không mưa"], side=["đường ngập", "đường khô"], up="n > 2", down="n² > 4", rain="ngày mưa", flood="ngày đường ngập", dry="ngày đường khô",
         four="chia hết cho 4", even="số chẵn", odd="số lẻ", ifthen="nếu p thì q", false="chỉ sai khi|p đúng mà q sai", conv="nếu q thì p", convs="mệnh đề đảo, một câu|mới, cần lý do riêng",
-        iff="p khi và chỉ khi q", iffs="cả hai mũi tên, vậy hai lý do", sets="vẽ thành hình: vòng p|nằm trong vòng q", only="p chỉ khi q|cũng là mũi tên ấy"),
+        iff="p khi và chỉ khi q", iffs="hai mũi tên, nên cần hai lý do", sets="vẽ thành hình: vòng p|nằm trong vòng q", only="p chỉ khi q|cũng là mũi tên ấy"),
 }
 WATER, GREEN = "#9cc7ea", "#2f6b4a"
 
@@ -56,7 +56,7 @@ def cross(t, num):
     s.poly([(0, 176), (0, 232), (300, 262), (330, 216)], WATER, BLUE, 1.5)
     s.poly([(700, 176), (700, 232), (400, 262), (370, 216)], "#e5cfa4", "#b99a63", 1.5)
     s.poly([(300, 262), (330, 216), (370, 216), (400, 262), (440, 320), (260, 320)], "#e5cfa4", "#e5cfa4", 0)
-    waves(s, 30, 200, 210)
+    waves(s, 20, 212, 168)
     s.path("M118 196c0-14 34-14 40-4c-2 14-34 16-40 4z", "#fff", INK, 1.5)
     s.dot(116, 184, "#fff", 9)
     s.ring(116, 184, 9, 9, INK, 1.5, dash="")
@@ -64,14 +64,13 @@ def cross(t, num):
     s.dot(114, 182, INK, 1.8)
     sun(s, 620, 52, 22)
     s.rect(344, 60, 12, 178, "#8a6236", INK, 1.5)
-    s.poly([(214, 62), (244, 34), (470, 34), (470, 90), (244, 90)], "#fff", INK, 2)
-    s.text(354, 58, t["sign"][0], size=15)
-    s.text(354, 79, t["sign"][1], size=15)
-    s.rect(264, 104, 172, 30, "#8a6236", INK, 1.5, r=3)
-    s.text(350, 125, t["lies"], "#fff", bold=True, size=15)
+    s.poly([(206, 80), (244, 30), (470, 30), (470, 130), (244, 130)], "#8a6236", INK, 2)
+    s.text(354, 54, t["sign"][0], "#fff", size=16)
+    s.text(354, 75, t["sign"][1], "#fff", size=16)
+    s.line(256, 88, 458, 88, "#a98358", 1.5)
+    s.text(354, 115, t["lies"], "#ffe48a", bold=True, italic=True, size=18)
     s.add(person("oliver", 456, 268, look=-1, arm=65), guard(536, 270, look=-1, arm=-10))
-    for x in (420, 402):
-        s.path(f"M{x - 8} 280h10l7 5v5h-17z", "#3d3a5c", INK, 1)
+
     s.text(110, 282, t["left"], size=15)
     return s
 
@@ -180,9 +179,10 @@ def road(t, num):
     s.rect(250, 234, 250, 74, SAND, INK, 2, r=10)
     s.text(375, 264, t["iff"], bold=True, size=18)
     s.text(375, 290, t["iffs"], size=15)
-    s.rect(16, 296, 200, 60, "#fff", GREY, 1.5, r=10)
-    lines(s, 116, 320, t["only"])
-    s.path("M30 60H8V326H14", stroke=INK, width=2)
+    s.rect(44, 296, 192, 64, BLUE, INK, 1.5, r=10, opacity=.18)
+    lines(s, 140, 322, t["only"])
+    s.path("M30 60H8V328H30", stroke=INK, width=2)
+    s.arrow(28, 328, 42, 328, INK, 2)
     return s
 
 
