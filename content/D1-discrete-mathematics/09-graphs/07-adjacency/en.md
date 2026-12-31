@@ -27,13 +27,13 @@ Each bridge stands in the table twice, and it stands on two cards. So there are 
 
 ## Questions at the window
 
-To see whose way was better, Professor Abel stood in front of the door and asked, and he counted how many cells or names each of them had to read.
+To see whose way was better, they fetched Professor Abel, who likes exact questions. He stood in front of the door and asked, and he counted how many cells or names each of them had to read.
 
-He asked if there was a bridge between Borrisk and Dunnisk. Oliver put his finger on row $b$, column $d$, read $0$ and had finished. Alice took the card of $b$ and had to read all its names, $a$ and $c$, before she could say no. One point for Oliver.
+He asked if there was a bridge between Borrisk and Dunnisk. Oliver put his finger on row $b$, column $d$, read $0$ and had finished. Alice took the card of $b$ and had to read all its names, $a$ and $c$, before she could say no.
 
-Then he asked for all neighbours of Emmisk. Alice took the card of $e$ and read the only name on it. Oliver went along row $e$ through all five cells, for the next one might always be a $1$. One point for Alice.
+Then he asked for all neighbours of Emmisk. Alice took the card of $e$ and read the only name on it. Oliver went along row $e$ through all five cells, for the next one might always be a $1$. So each of them had won once.
 
-So it went on. In the end they wrote down what each question costs if there are $n$ dots and $m$ lines.
+In the end they wrote down what each question costs if there are $n$ dots and $m$ lines.
 
 | Question | Table | Cards |
 |---|---|---|
@@ -50,35 +50,35 @@ So it went on. In the end they wrote down what each question costs if there are 
 | "Who lives next door?" The table goes
 |     Through zeros, one by one.
 |
-| "Who lives next door?" The card will say
-|     The names and nothing more.
-| "Is there a bridge?" It reads away
-|     Until it finds the door.
+| "Who lives next door?" The card is fast:
+|     Its names are all you need.
+| "Is there a bridge?" Down to the last,
+|     If there is none, you read.
 :::
 
-"Then it is a draw," said Oliver. For five islands it is one. But the five were only the test.
+"Then it is a draw," said Oliver. For five islands it is one.
 
 ## A thousand islands
 
 The whole archipelago has a thousand islands and three thousand bridges. Oliver was allowed to go first. He made the cells as small as he could write, one centimetre wide and one centimetre high, and began to glue sheets together.
 
-A thousand columns of one centimetre are ten metres. A thousand rows are ten metres as well. The table has $1000\cdot1000=1\,000\,000$ cells. By noon it had left the cupboard, by two it was going down the steps of the town hall, and at four the harbour master sent a boy to ask what was coming over the quay.
+A thousand columns of one centimetre are ten metres. A thousand rows are ten metres as well. The table has $1000\cdot1000=1\,000\,000$ cells. By noon it had left the cupboard, by two it was going down the steps of the town hall, and at four it lay on the quay, and the harbour master sent a boy to ask what that was.
 
-![Figure 2. The table of the thousand islands on its way to the harbour, and the box with the cards beside it.](figs/02-en.svg)
+![Figure 2. The table of the thousand islands on the quay, ten metres wide and ten metres long. Each square drawn here is one metre wide and holds 10 000 cells.](figs/02-en.svg)
 
 And what stood in it? Each of the $3000$ bridges gives two ones, which makes $6000$ ones. The other $994\,000$ cells held a zero. Alice wrote the same $6000$ names on a thousand cards, six on each on average. They went into a shoe box.
 
 Most large maps are like that. An island has a few bridges, however many islands there are. If a graph has far fewer lines than pairs, it is called **sparse**, and then one takes the cards. Computers do the same with roads and with circles of friends.
 
-It would be a mistake to laugh at Oliver now. In the map of the ferries from Chapter 9.5, two islands are joined exactly when there is no bridge between them. A thousand islands have $1000\cdot999/2=499\,500$ pairs, so there are $499\,500-3000=496\,500$ ferry lines. On cards that would be $993\,000$ names, nearly as many as the table has cells, and a name takes more ink than a digit. A graph in which nearly all pairs are joined is called **dense**, and for it the table is the better way. (Or one keeps the bridges and answers each question the other way round.)
+But there are maps for which Oliver is right. In the map of the ferries from Chapter 9.5, two islands are joined exactly when there is no bridge between them. A thousand islands have $1000\cdot999/2=499\,500$ pairs, so there are $499\,500-3000=496\,500$ ferry lines. On cards that would be $993\,000$ names, nearly as many as the table has cells, and a name takes more ink than a digit. A graph in which nearly all pairs are joined is called **dense**, and for it the table is the better way. (Or one keeps the bridges and answers each question the other way round.)
 
 ![Figure 3. Two tables for twenty islands. A dark cell is a one. The left map has few bridges. The right one has a line for each pair that the left one lacks.](figs/03-en.svg)
 
-So neither way is the better one. One must know the map, and one must know what will be asked.
+So one must know the map, and one must know what will be asked, before one chooses.
 
 ## What the zeros are good for
 
-At the end Professor Abel asked something that stood neither in the table nor on the cards. There is no bridge from $a$ to $d$. Over how many islands can one go from $a$ to $d$ with exactly two bridges?
+At the end Professor Abel asked something that stood neither in the table nor on the cards. There is no bridge from $a$ to $d$. In how many ways can one go from $a$ to $d$ with exactly two bridges?
 
 The island in the middle must be a neighbour of both. Oliver put row $a$ and row $d$ under each other and looked for columns with a $1$ in both. If one multiplies the two numbers in each column, one gets $1$ exactly there, and $0$ everywhere else. Then one adds up.
 
@@ -88,17 +88,25 @@ The island in the middle must be a neighbour of both. Oliver put row $a$ and row
 | Row $d$ | 0 | 0 | 1 | 0 | 1 | |
 | Product | 0 | 0 | 1 | 0 | 0 | 1 |
 
-One way, over Cattisk. He did this for each two rows and wrote the sums into a new table. In the volume on linear algebra this is the product of the matrix with itself, and one writes $A^2$.
+One way, over Cattisk. The sum $1$ goes into row $a$, column $d$ of a new table. Oliver did the same for every pair of rows, and also for each row with itself. In the volume on linear algebra the new table is the product of the matrix with itself, so it is called the square of $A$, written $A^2$.
 
-![Figure 4. The table A and its square. The square counts the ways over two bridges. The marked cell is the way from a to d.](figs/04-en.svg)
+![Figure 4. The table A and its square. The marked rows a and d of A give the marked cell in row a, column d of the square.](figs/04-en.svg)
 
 On the diagonal of $A^2$ stand $2,2,3,2,1$, the degrees. That must be so: from $a$ to $a$ over two bridges means out and back again, and one can do this over each bridge at $a$. (Here a way may use a bridge twice.)
 
-If one multiplies by $A$ once more, one gets $A^3$, and it counts the ways over three bridges. Take row $a$ of $A^2$, which is $2,1,1,1,0$. It says in how many ways one reaches each island with two bridges. The third bridge must lead home, so only the neighbours $b$ and $c$ count, and $1+1=2$. These are the two ways $a,b,c,a$ and $a,c,b,a$. No bridge leads from an island to itself, so three bridges that lead home always pass three different islands. That is a triangle, and one can go round it in two directions.
+If one multiplies by $A$ once more, one gets $A^3$, and it counts the ways over three bridges. Here is one of its cells, row $a$, column $a$: three bridges out and home again. Row $a$ of $A^2$ says in how many ways one reaches each island with two bridges. Row $a$ of $A$ says from which islands a third bridge leads home to $a$.
+
+| Column | $a$ | $b$ | $c$ | $d$ | $e$ | Sum |
+|---|---:|---:|---:|---:|---:|---:|
+| Row $a$ of $A^2$ | 2 | 1 | 1 | 1 | 0 | |
+| Row $a$ of $A$ | 0 | 1 | 1 | 0 | 0 | |
+| Product | 0 | 1 | 1 | 0 | 0 | 2 |
+
+These are the two ways $a,c,b,a$ and $a,b,c,a$. No bridge leads from an island to itself, so three bridges that lead home always pass three different islands. That is a triangle, and one can go round it in two directions.
 
 ![Figure 5. The two ways from a over three bridges and back to a. Both go round the same triangle.](figs/05-en.svg)
 
-On the whole diagonal of $A^3$ stand $2,2,2,0,0$, with the sum $6$. Each triangle is counted at its three corners and in two directions, six times in all, so this map has $6/6=1$ triangle. Oliver had found it without looking at a drawing. For the first plate of Chapter 9.6, the prism, the same sum is $12$, and for the other two it is $0$.
+On the whole diagonal of $A^3$ stand $2,2,2,0,0$, with the sum $6$. Each triangle is counted at its three corners and in two directions, six times in all, so this map has $6/6=1$ triangle. For the first plate of Chapter 9.6, the prism, the same sum is $12$, and for the other two it is $0$.
 
 ## Another order of the names
 
@@ -110,7 +118,7 @@ The ones stood somewhere else. Two tables can be different and still belong to t
 
 ## The road so far
 
-![Figure 7. From the cupboard under the stairs to the sum of a diagonal.](figs/07-en.svg)
+![Figure 7. What the table costs, and what its powers count.](figs/07-en.svg)
 
 By evening everything was in its place. The box with the cards stood on the left, and on the right lay a few small tables for maps with many lines. Oliver's large sheet had become a roof for the fishermen's nets. On the inside of the door he pinned a verse.
 
@@ -122,10 +130,10 @@ By evening everything was in its place. The box with the cards stood on the left
 | Three bridges home along the track:
 |     A triangle must close.
 |
-| The table never looked or drew,
-|     It only summed a row.
-| At every corner it counts two,
-|     For left and right you go.
+| The table needs no drawing tricks,
+|     It adds what it has found.
+| Each triangle comes out as six:
+|     Three corners, two ways round.
 :::
 
 There was even some room left over, as wide as a bench. The map clerk pushed a bench into it and put on it what she had not been able to write down: the plates with the pins, a bowl of grapes, a box of toothpicks and the jar with the silver coins. A map could now be kept, compared and asked. But all of that is done with a pencil. What do hands find out that no table says?

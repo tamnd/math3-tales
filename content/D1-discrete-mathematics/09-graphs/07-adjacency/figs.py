@@ -9,27 +9,25 @@ TEXT = {
     'en': dict(
         cards='Alice: five cards', grid="Oliver: a table", metres='10 m', box='1000 cards', few='few lines: sparse', many='many lines: dense',
         one='one bridge: A', two='two bridges: A²', rounds=['a, b, c, a', 'a, c, b, a'], order=['from a to e', 'from e to a'],
-        road=[('One map', 'a table or cards'), ('Questions', 'each wins sometimes'), ('A thousand islands', 'a million cells'),
-              ('Few or many lines', 'cards or table'), ('The square', 'common neighbours'), ('The third power', 'triangles times six')],
+        road=[('1000 islands', '1 000 000 cells, 6000 names'), ('A², row a, column d', '1 way over two bridges'), ('Diagonal of A³', 'sum 6: one triangle')],
         titles=['On the left a graph with five dots, in the middle its table with zeros and ones, on the right five cards with neighbours',
-                'A white sheet of ten metres comes down the steps of the town hall to the harbour. Beside it stands a small box with cards',
+                'A square white sheet of ten by ten metres lies on the quay. Beside it stand Oliver, Alice and a small box with cards',
                 'Two square patterns of twenty rows. On the left few dark cells, on the right nearly all cells are dark except the diagonal and a few more',
-                'Two tables with five rows. On the left A, on the right A squared with 2, 2, 3, 2, 1 on the diagonal and an orange cell in row a, column d',
+                'Two tables with five rows. On the left A with rows a and d in orange, on the right A squared with 2, 2, 3, 2, 1 on the diagonal and an orange cell in row a, column d',
                 'The same graph two times. On the left the way a, b, c, a in orange, on the right the way a, c, b, a',
                 'Two tables of the same graph, the left one with the names from a to e, the right one from e to a',
-                'Six steps from one map to the third power of its table']),
+                'Three boxes. 1000 islands need 1 000 000 cells or 6000 names. A squared has 1 in row a, column d. The diagonal of the third power has the sum 6, so one triangle']),
     'vi': dict(
         cards='Alice: năm tấm thẻ', grid='Oliver: một cái bảng', metres='10 m', box='1000 tấm thẻ', few='ít đường nối: thưa', many='nhiều đường nối: dày',
         one='một cây cầu: A', two='hai cây cầu: A²', rounds=['a, b, c, a', 'a, c, b, a'], order=['từ a đến e', 'từ e về a'],
-        road=[('Một bản đồ', 'bảng hay thẻ'), ('Những câu hỏi', 'mỗi bên thắng một lúc'), ('Nghìn hòn đảo', 'một triệu ô'),
-              ('Ít hay nhiều đường', 'thẻ hay bảng'), ('Bình phương', 'láng giềng chung'), ('Lũy thừa ba', 'sáu lần số tam giác')],
+        road=[('1000 hòn đảo', '1 000 000 ô, 6000 tên'), ('A², hàng a, cột d', '1 cách qua hai cây cầu'), ('Đường chéo của A³', 'tổng 6: một tam giác')],
         titles=['Bên trái là đồ thị năm chấm, ở giữa là bảng các số 0 và 1, bên phải là năm tấm thẻ ghi láng giềng',
-                'Tờ giấy trắng dài mười mét trải từ bậc thềm tòa thị chính xuống bến cảng. Bên cạnh là một chiếc hộp nhỏ đựng thẻ',
+                'Tờ giấy trắng hình vuông mười mét nhân mười mét nằm trên bến cảng. Bên cạnh là Oliver, Alice và một chiếc hộp nhỏ đựng thẻ',
                 'Hai bảng vuông hai mươi hàng. Bên trái có ít ô sẫm, bên phải gần như mọi ô đều sẫm, trừ đường chéo và vài ô khác',
-                'Hai bảng năm hàng. Bên trái là A, bên phải là A bình phương với đường chéo 2, 2, 3, 2, 1 và một ô màu cam ở hàng a, cột d',
+                'Hai bảng năm hàng. Bên trái là A với hàng a và hàng d màu cam, bên phải là A bình phương với đường chéo 2, 2, 3, 2, 1 và một ô màu cam ở hàng a, cột d',
                 'Cùng một đồ thị vẽ hai lần. Bên trái là lối a, b, c, a màu cam, bên phải là lối a, c, b, a',
                 'Hai cái bảng của cùng một đồ thị, bảng bên trái ghi tên từ a đến e, bảng bên phải từ e về a',
-                'Sáu bước từ một bản đồ đến lũy thừa bậc ba của bảng']),
+                'Ba ô. 1000 hòn đảo cần 1 000 000 ô hoặc 6000 tên. A bình phương có số 1 ở hàng a, cột d. Đường chéo của lũy thừa ba có tổng 6, tức một tam giác']),
 }
 PAPER = '#fbf8f1'
 
@@ -71,24 +69,24 @@ def both_ways(t, num):
 
 
 def large(t, num):
-    s = Sheet(700, 380)
-    s.rect(0, 322, 700, 58, '#cfe0ea')
-    s.poly([(0, 135), (150, 135), (150, 164), (190, 164), (190, 193), (230, 193), (230, 222), (270, 222), (270, 250), (560, 250), (560, 322), (0, 322)], '#d8d2c4', GREY, 1.5)
-    top, low = [(60, 127), (150, 127), (270, 208), (430, 242)], [(20, 175), (120, 175), (240, 262), (400, 300)]
-    s.poly([*top, *low[::-1]], '#fff', INK, 1.8)
-    for q in range(1, 6):
-        s.curve([(a + (c - a) * q / 6, b + (d - b) * q / 6) for (a, b), (c, d) in zip(top, low, strict=True)], '#b9b4a8', 1)
-    for (a, b), (c, d), (e, f), (g, h) in zip(top, top[1:], low, low[1:], strict=False):
-        n = round(hypot(c - a, d - b) / 13)
-        for i in range(n):
-            s.line(a + (c - a) * i / n, b + (d - b) * i / n, e + (g - e) * i / n, f + (h - f) * i / n, '#b9b4a8', 1)
-    s.text(290, 190, t['metres'], bold=True)
-    s.add(kit.person('oliver', 90, 137, .9, 1, 40))
-    s.add(kit.person('alice', 480, 300, 1.0, -1, 30))
-    s.rect(512, 274, 40, 24, '#c9a26b', INK, 1.5, r=2)
-    s.rect(509, 268, 46, 8, '#b98e55', INK, 1.5, r=2)
-    s.text(575, 236, t['box'], bold=True)
-    s.add(kit.boat(640, 350, '#a87b4f', .9))
+    s = Sheet(700, 330)
+    s.rect(0, 282, 700, 48, '#cfe0ea')
+    s.rect(0, 0, 700, 282, '#d8d2c4')
+    # the sheet lies flat: its front edge is 400 wide, so one metre is 40, and all sides are ten metres
+    x0, y0, w, dx, dy = 40, 262, 400, 110, -170
+    s.poly([(x0, y0), (x0 + w, y0), (x0 + w + dx, y0 + dy), (x0 + dx, y0 + dy)], '#fff', INK, 1.8)
+    for i in range(1, 10):
+        q = i / 10
+        s.line(x0 + w * q, y0, x0 + w * q + dx, y0 + dy, '#b9b4a8', 1)
+        s.line(x0 + dx * q, y0 + dy * q, x0 + w + dx * q, y0 + dy * q, '#b9b4a8', 1)
+    s.text(x0 + dx + w / 2, y0 + dy - 10, t['metres'], bold=True)
+    s.text(x0 + dx / 2 - 14, y0 + dy / 2, t['metres'], at='end', bold=True)
+    s.add(kit.person('oliver', 545, 178, .5, -1, 40))
+    s.add(kit.person('alice', 520, 262, .5, 1, 30))
+    s.rect(560, 250, 18, 11, '#c9a26b', INK, 1.3, r=1)
+    s.rect(558, 247, 22, 4, '#b98e55', INK, 1.3, r=1)
+    s.text(590, 262, t['box'], at='start', bold=True)
+    s.add(kit.boat(620, 308, '#a87b4f', .7))
     return s
 
 
@@ -108,10 +106,10 @@ def crowd(t, num):
 
 def square(t, num):
     s = Sheet(700, 260)
-    grid(s, 110, 44, A, ISLES, lambda i, j: (BLUE, .28) if A[i][j] else (SAND, 1))
+    grid(s, 110, 44, A, ISLES, lambda i, j: (ORANGE, .3) if i in (0, 3) else (SAND, 1))
     s.text(203, 244, t['one'], bold=True)
     s.arrow(325, 126, 385, 126, INK, 2.5)
-    grid(s, 440, 44, SQUARE, ISLES, lambda i, j: (ORANGE, .55) if (i, j) == (0, 3) else (BLUE, .28) if i == j else (SAND, 1))
+    grid(s, 440, 44, SQUARE, ISLES, lambda i, j: (ORANGE, .55) if (i, j) == (0, 3) else (SAND, 1))
     s.text(533, 244, t['two'], bold=True)
     return s
 
@@ -147,7 +145,7 @@ def order(t, num):
 
 
 def road(t, num):
-    s = Sheet(700, 215)
+    s = Sheet(700, 96)
     s.road(t['road'])
     return s
 
