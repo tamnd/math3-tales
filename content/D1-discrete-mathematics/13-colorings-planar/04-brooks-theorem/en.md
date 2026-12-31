@@ -114,7 +114,7 @@ The school was glad about it too. If one exam shares pupils with at most six oth
 
 ![Figure 7. The way from the fourth bucket to the theorem with two exceptions.](figs/07-en.svg)
 
-When the painter came home, there was a letter under the door. On the new plan of the town the water is to be painted as well, one cup of blue for each piece of water between the bridges. The plan itself would follow tomorrow. For today there were only two numbers in the letter: twenty islands and thirty bridges, no bridge crosses another one, and one can walk from everywhere to everywhere. "Twelve cups, then," said the painter, and went to bed. How could he know?
+When the painter came home, there was a letter under the door. On the new plan of the town the water is to be painted as well, one cup of blue for each stretch of water between the bridges. The plan itself would follow tomorrow. For today there were only two numbers in the letter: twenty islands and thirty bridges, no bridge crosses another one, and one can walk from everywhere to everywhere. "Twelve cups, then," said the painter, and went to bed. How could he know?
 
 ## The mathematical secret
 
