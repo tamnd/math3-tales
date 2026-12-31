@@ -154,7 +154,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 8.1 | The New One Sits Down, or Takes a New Boat | Người mới ngồi ghép, hay lấy thuyền mới | One person more, and only two things can happen. So the next number comes from the last ones |
 | 8.2 | The Song with Four Lines | Bài hát bốn câu | Which lines rhyme with which? There are fifteen ways, as many as for four friends in boats |
 | 8.3 | Round Dances on the Pier | Những vòng múa trên cầu tàu | Everybody takes one hand, and the pier falls into rings. They count the ways by the number of rings |
-| 8.4 | Turn the Heap on Its Side | Lật nghiêng đống hàng | Crates in rows, the longest below. Seen from the side it is another heap, with as many crates |
+| 8.4 | Turn the Heap on Its Side | Lật nghiêng đống thùng | Crates in rows, the longest below. Seen from the side it is another heap, with as many crates |
 | 8.5 | The Last Drawers | Những ngăn kéo cuối cùng | Balls and boxes, alike or not: a chest with twelve drawers, one for each case, is full at last |
 
 ### Chapter 9: The Map without Distances | Tấm bản đồ không có khoảng cách
@@ -223,10 +223,10 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | --- | --- | --- | --- |
 | 14.1 | Three Who Know Each Other | Ba người quen nhau | With five guests it can be avoided, and the plan is a ring and a star. With six it cannot |
 | 14.2 | Eighteen Guests | Mười tám vị khách | For four of a kind one needs eighteen. For five of a kind nobody knows the number |
-| 14.3 | Friends, Strangers and Cousins | Bạn, người lạ và họ hàng | A third colour comes to the table, and there is still a number that is large enough |
+| 14.3 | Friends, Strangers and Cousins | Người quen, người lạ và họ hàng | A third colour comes to the table, and there is still a number that is large enough |
 | 14.4 | A Good Plan That Nobody Has Seen | Một sơ đồ tốt mà chưa ai thấy | They count all plans and all bad ones, and some must be left over. Nobody can show one |
 | 14.5 | One Plate Plus Another Plate | Một đĩa cộng một đĩa khác | Numbered plates in two colours. By five at the latest there are a, b and their sum in one colour |
-| 14.6 | Order Has the Last Word | Trật tự nói lời cuối | Nine candles in two colours: three at equal distances always have the same one |
+| 14.6 | Order Has the Last Word | Rốt cuộc vẫn là trật tự | Nine candles in two colours: three at equal distances always have the same one |
 
 ### Chapter 15: Will It Rain on Saturday? | Thứ Bảy có mưa không?
 
