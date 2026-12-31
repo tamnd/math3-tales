@@ -104,14 +104,11 @@ def lanes(t, num):
             s.dot(x[n], y, LIGHT[n % 4], 6)
             if n not in (a, b, a + b):
                 s.text(x[n], y + 26, n, '#777', size=14)
-        for p, bend in ((a, -46), (b, -26)):
-            if a + b - p > 2 or p == a:
-                link(s, (x[p], y), (x[a + b], y), INK, 16, bend if a > 1 else -30, 1.8, 9)
-            else:
-                link(s, (x[p], y), (x[a + b], y), INK, 15, 0, 1.8, 6)
+        link(s, (x[a], y), (x[a + b], y), INK, 17, -56, 2, 9)
+        s.text((x[a] + x[a + b]) / 2, y - 43, f'+{b}', COLOURS[b % 4], size=17, bold=True)
         for n in (a, b, a + b):
             chip(s, x[n], y, n, COLOURS[n % 4], 14)
-        s.text(686, y - 38, f'{a} + {b} = {a + b}', at='end', bold=True)
+        s.text(686, y - 34, f'{a} + {b} = {a + b}', at='end', bold=True)
     return s
 
 
@@ -143,7 +140,7 @@ def book(t, num):
         assert all(alike(p[0], q) for q in p)
         colour, width = (ORANGE, 5) if d == 2 else ((BLUE, 5) if d == -5 else ('#cfc8b8', 2))
         (x1, y1), (x2, y2) = at(*p[0]), at(*p[-1])
-        s.line(x1 - 8, y1 + 8, x2 + 14, y2 - 14, colour, width)
+        s.line(x1 - 8, y1 + 8, x2 + 12, y2 - 12, colour, width)
         s.text(x2 + 24, y2 - 18, str(d).replace('-', '−'), colour if width > 2 else '#666', size=15, bold=width > 2)
     for a in range(8):
         s.text(at(a, 0)[0], y0 + 28, a, size=14)
@@ -152,12 +149,12 @@ def book(t, num):
             s.dot(*at(a, b), INK, 3.5)
     s.text(x0 + 7 * u + 44, y0 + 28, t['days'], at='start', bold=True)
     s.text(x0 - 40, at(0, 7)[1] + 5, t['out'], at='end', bold=True)
-    for (a, b), words, dx, dy, side in (((7, 5), t['mon'], 16, 22, 'start'), ((2, 0), t['tue'], 0, 50, 'middle'), ((2, 7), t['wed'], 16, 20, 'start')):
+    for (a, b), words, dx, dy, side in (((7, 5), t['mon'], 50, 5, 'start'), ((2, 0), t['tue'], 0, 50, 'middle'), ((2, 7), t['wed'], 0, -40, 'middle')):
         x, y = at(a, b)
+        if b:
+            s.line(x + dx * .2, y - 10 * (dy < 0), x + dx * .9, y + (dy + 6) * (dy < 0), INK, 1.4)
         s.dot(x, y, '#fff', 10)
         s.dot(x, y, INK, 7)
-        if side == 'start':
-            s.rect(x + dx - 4, y + dy - 14, 9 * len(words) + 6, 18, '#fff', None, r=3)
         s.text(x + dx, y + dy, words, at=side, size=15, bold=True)
     return s
 

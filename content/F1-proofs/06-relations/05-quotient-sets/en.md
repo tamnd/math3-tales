@@ -15,7 +15,7 @@ It was the truth, and he had painted it well. The tailor from house $3$ and the 
 
 Alice and Oliver saw nothing of this at first. They were climbing the path up the cliff with Professor Abel. From there the lane is as thin as a thread, and one can no longer recognize anybody. In the square there were only four spots of colour.
 
-Here one had to decide what one was looking at. A set of thirteen people? From above there was nothing to be seen of thirteen. It was a set of four things, and each of the four was a whole guild. Such a set, whose elements are the classes, is called the **quotient set**. For the set $A$ and the relation $\sim$ one writes it $A/{\sim}$. It is a common mistake to take it for a smaller set of people, perhaps four chiefs. But no element of it is a person. The baker is in $A$, and $[1]=\{1,5,9\}$ is in $A/{\sim}$.
+Here one had to decide what one was looking at. A set of thirteen people? From above there was nothing to be seen of thirteen. It was a set of four things, and each of the four was a whole guild. Such a set, whose elements are the classes, is called the **quotient set**. The word comes from dividing. If one divides twelve eggs into boxes of four, the quotient is the number of boxes. Here one divides a set into its classes, and the quotient is the set of the classes. So it is written like a division as well: $A/{\sim}$ for the set $A$ and the relation $\sim$. It is a common mistake to take it for a smaller set of people, perhaps four chiefs. But no element of it is a person. The baker is in $A$, and $[1]=\{1,5,9\}$ is in $A/{\sim}$.
 
 ![Figure 1. Above, the thirteen people. Below, the quotient set with its four elements. Each arrow leads from a person to his guild.](figs/01-en.svg)
 
@@ -25,7 +25,7 @@ An arrow leads from each person to his guild. This function is called the **quot
 
 When they came down again, the sweep was still explaining himself. He had been asked to write something about the guild. He had taken a member, as one does, he had put a question to that member, and he had painted the answer. The member was himself. If the tailor had held the brush, a $3$ would be there now.
 
-That is the danger. To say something about a class, one picks one of its members and asks him. If the answer depends on whom one has picked, one has learned something about him and nothing about the guild. The mayor thought that the only way out was to stop talking about guilds. But not each question goes wrong.
+That is the danger. To say something about a class, one picks one of its members and asks him. If the answer depends on whom one has picked, it is his answer and not the answer of the guild. The mayor thought that the only way out was to stop talking about guilds. But not each question goes wrong.
 
 | Question | House 3 | House 7 | House 11 | One answer? |
 | --- | --- | --- | --- | --- |
@@ -48,10 +48,10 @@ A rule for classes is called **well defined** if the answer does not depend on w
 | One banner will not do for me
 |     With such a mixed-up crowd.
 |
-| I asked them: "Odd or even, please?"
-|     And each of them said odd.
-| So paint it now and be at ease:
-|     The whole guild gave a nod.
+| I asked: "An odd one, is it not?"
+|     And each one told me yes.
+| So paint it on with brush and pot:
+|     There's nothing left to guess.
 :::
 
 ## Ten o'clock and four hours
@@ -66,41 +66,53 @@ For the four guilds one must first let the lane go on in thought, at both ends a
 | 5 and 6 | 11 | [3] | 30 | [2] |
 | 9 and 10 | 19 | [3] | 90 | [2] |
 
-The sums are different, and their class is the same. Three good cases are not a proof, but here one can see what lies behind them. If one swaps a number for another one of its class, it changes by a multiple of $4$. Let $a$ become $a+4k$ and $b$ become $b+4l$. Then
+The sums are different, and their class is the same. Three good cases are not a proof, but here one can see what lies behind them. If one swaps a number for another one of its class, it changes by a multiple of $4$. Let $a$ become $a+4k$ and $b$ become $b+4m$. Then
 
-$$(a+4k)+(b+4l)=(a+b)+4(k+l).$$
+$$(a+4k)+(b+4m)=(a+b)+4(k+m).$$
 
 The sum also changes only by a multiple of $4$, so it stays in its class. The product is hardly more trouble, for in
 
-$$(a+4k)(b+4l)=ab+4(al+kb+4kl)$$
+$$(a+4k)(b+4m)=ab+4(am+kb+4km)$$
 
 everything new has a $4$ in front. So both rules are well defined, and one may write $[1]+[2]=[3]$ without saying which numbers one means. With $12$, or with any other whole number $n\geq1$ in place of $4$, the two lines work in the same way.
 
-![Figure 3. Three sums on the long lane. The numbers from the class of 1 and the class of 2 are different each time, but each sum falls on a house of the class of 3.](figs/03-en.svg)
+![Figure 3. Three sums on the long lane. One starts at the first number and goes on as many houses as the second number says. The numbers are different each time, but one always ends at a house of the class of 3.](figs/03-en.svg)
 
 ![Figure 4. All sums and all products of the four classes. These two small tables hold the sums and products of all whole numbers, as far as their remainder by 4 is concerned.](figs/04-en.svg)
 
 ## The cash book of the goose woman
 
-The goose woman listened, and then she took out her cash book. It has two columns, *in* and *out*. She knows only the numbers $0$, $1$, $2$ and so on, because one cannot sell fewer than no geese. On Monday $7$ coins had come in and $5$ had gone out. On Tuesday $2$ had come in and $0$ had gone out. For her these were two equal days. Two pairs, and the same in this way: she has gained as much.
+The goose woman listened, and then she took out her cash book. It has two columns, *in* and *out*. She knows only the natural numbers $0$, $1$, $2$ and so on, because one cannot sell fewer than no geese. On Monday $7$ coins had come in and $5$ had gone out. She writes this day as the pair $(7,5)$. Tuesday was $(2,0)$. For her these were two equal days, because on each of them she had gained two coins.
 
-She would have liked to write "in minus out". But on Wednesday $2$ coins came in and $7$ went out, and $2-7$ is not a number in her book. So she compares two days $(a,b)$ and $(c,d)$ without a minus sign, by asking whether $a+d=b+c$. For Monday and Tuesday this is $7+0=5+2$. That is an equivalence relation. It passes on, because one can add the two equations and take away on both sides what is the same.
+She would have liked to write "in minus out". But Wednesday was $(2,7)$, and $2-7$ is not a number in her book. So she compares two days $(a,b)$ and $(c,d)$ without a minus sign, by asking whether $a+d=b+c$. For Monday and Tuesday this is $7+0=5+2$.
 
-Now look at the classes. If one takes away the same number of coins from both columns, one stays in the class, until one column is empty. So each class has one day with a zero in it. Monday belongs to $(2,0)$, a gain of two, and Wednesday to $(0,5)$. This last class is something that was not in the book before. It is a debt of five, and one can call it $-5$. **Each whole number, also below zero, is a class of pairs of natural numbers.** Even adding is well defined: one adds the columns, and if one takes an equal day for one of the days, the sum is an equal day too.
+Is it an equivalence relation? Each day is equal to itself, and it holds both ways, since one only swaps the sides of the equation. For the third question she takes one more day, $(3,1)$. Monday is equal to Tuesday, and Tuesday is equal to this day:
+
+$$7+0=5+2,\qquad 2+1=0+3.$$
+
+Now add the two left sides, and add the two right sides:
+
+$$7+0+2+1=5+2+0+3.$$
+
+The $2$ and the $0$ of Tuesday stand on both sides. Take them away, and $7+1=5+3$ is left. So Monday is equal to the third day. With letters in place of the numbers it goes in the same way, so the relation passes on.
+
+Now look at one class. If one takes a coin from both columns, the gain stays the same. So one can go down from Monday: $(7,5)$, $(6,4)$, $(5,3)$, $(4,2)$, $(3,1)$, $(2,0)$. There it ends, for one column is empty. All these days say "two more", and for this she has a number, $2$. From Wednesday one comes down to $(0,5)$. All days of this class say "five fewer", and for this she had no number.
+
+But she has the class. So one takes the class itself as the new number and calls it $-5$. One can do this with each class. **Each whole number, also below zero, is a class of pairs of natural numbers.** Even adding is well defined. One adds column by column, and the gains are added too. If one takes an equal day for one of the days, the gain is the same as before, so the new sum is equal to the old one.
 
 ![Figure 5. Each dot is a day with its two columns. The days on one slanting line are equal days, and the line is one whole number.](figs/05-en.svg)
 
 ## The road so far
 
-![Figure 6. What lies on what. A question goes to a member, and the answer belongs to the class only if all members give the same one. For sums and products the four in front takes care of that.](figs/06-en.svg)
+![Figure 6. What lies on what. A question goes to a member, and the answer belongs to the class only if all members give the same one. In a sum or a product all that is new has a four in front, so the class stays the same.](figs/06-en.svg)
 
 ::: {.verse}
 **Ten and Four**
 
-| At ten I fell asleep. I slept
+| I said good night at ten, and slept
 |     Four hours through and through.
-| What day it was, nobody kept.
-|     The clock hand stood at two.
+| On any day, the clock I kept
+|     Showed nothing else but two.
 |
 | You take your ten, I take my ten
 |     From any day you please.
@@ -122,7 +134,7 @@ So the town was sorted. Inside a guild nobody was more than anybody else. But on
 >
 > **Whole numbers from pairs.** For natural numbers let $(a,b)\sim(c,d)$ mean $a+d=b+c$. Each class of this relation is one whole number, and the class of $(a,b)$ stands for $a-b$.
 
-Read $A/{\sim}$ as "$A$ modulo the relation". The letter $\mathbb{Z}$ stands for the set of all whole numbers.
+Read $A/{\sim}$ as "$A$ modulo the relation". In the second part $g$ is a question that one asks a person, for example "even or odd?", and $f$ is the answer of the guild. The sweep says $g(7)=\text{odd}$, so his guild says $f([7])=\text{odd}$. The letter $\mathbb{Z}$ stands for the set of all whole numbers.
 
 ## Alice's notebook
 
@@ -147,7 +159,7 @@ Read $A/{\sim}$ as "$A$ modulo the relation". The letter $\mathbb{Z}$ stands for
 
 ## History notes
 
-**Tops and bottoms.** In 1816 the geologist John Farey sent four paragraphs to the Philosophical Magazine. List all fractions from $0$ to $1$ in lowest terms with bottoms up to a given number, by size. Then each one with a neighbour on both sides equals what one gets from adding the tops and the bottoms of these neighbours: $\frac25$ stands between $\frac13$ and $\frac12$. Farey asked for a proof, and Cauchy gave one. "In lowest terms" is needed. With $\frac24$ in place of $\frac12$ the same rule gives $\frac37$, so it is not well defined for fractions. Haros had described such a list in 1802.
+**Tops and bottoms.** In 1816 the geologist John Farey sent four paragraphs to the Philosophical Magazine. List all fractions from $0$ to $1$ in lowest terms with bottoms up to a given number, by size. Take three that stand side by side, for example $\frac13$, $\frac25$ and $\frac12$. The one in the middle can be made from the other two: add the tops, $1+1=2$, and add the bottoms, $3+2=5$. Farey asked for a proof, and Cauchy gave one. "In lowest terms" is needed. With $\frac24$ in place of $\frac12$ the rule gives $\frac37$, so it is not well defined for fractions. Haros had described such a list in 1802.
 
 *Source: J. J. O'Connor and E. F. Robertson, "John Farey", MacTutor History of Mathematics Archive.*
 
