@@ -9,7 +9,7 @@ Trong ngăn cuối cùng của hộp đồ không có dụng cụ nào, nhưng c
 
 $$I=\int_{-\infty}^{\infty}e^{-x^2}\,dx .$$
 
-Nhưng $I$ là số nào? Dụng cụ nào trong hộp cũng cần một nguyên hàm, mà ở đây sẽ không ai tìm được nguyên hàm ghép từ các hàm trong ngăn trên cùng. Người ta đã chứng minh là không có. Điều này ta xin tin. Bác đào giếng thì biết từ ba mươi năm nay rồi. "Vẫn đếm được mà," bác nói, và Oliver ngồi cộng $6000$ dải mỏng từ $-3$ đến $3$. Cậu được $1{,}77241$. Ra ngoài $3$, mỗi bên còn chưa tới $0{,}00003$, nên $I$ vào khoảng $1{,}7724$. Có điều đó là một con số chưa có tên.
+Nhưng $I$ là số nào? Dụng cụ nào trong hộp cũng cần một nguyên hàm, mà ở đây sẽ không ai tìm được nguyên hàm ghép từ các hàm trong ngăn trên cùng. Người ta đã chứng minh là không có. Điều này ta tạm công nhận. Bác đào giếng thì biết từ ba mươi năm nay rồi. "Vẫn đếm được mà," bác nói, và Oliver ngồi cộng $6000$ dải mỏng từ $-3$ đến $3$. Cậu được $1{,}77241$. Ra ngoài $3$, mỗi bên còn chưa tới $0{,}00003$, nên $I$ vào khoảng $1{,}7724$. Nhưng con số ấy từ đâu ra?
 
 ![Hình 1. Đường cong hình chuông. Diện tích thì đếm ra được, nhưng không dụng cụ nào trong hộp mở nổi.](figs/01-vi.svg)
 
@@ -17,28 +17,28 @@ Giáo sư Abel lấy một cái cưa, một cây gậy và đôi dép đi biển
 
 ## Tấm ván quay một vòng
 
-Ông cưa một nửa quả chuông từ một tấm ván, từ đỉnh xuống đến chỗ mỏng tới mức không còn thấy gì. Một đơn vị là một mét. Ra bãi cát, ông cắm gậy xuống lớp cát ướt và giữ chặt, còn Oliver với Alice đẩy tấm ván quanh cây gậy, đúng một vòng, giữa đống cát tơi. Tấm ván đi qua, để lại một ngọn đồi. Cách cây gậy một khoảng $r$, đồi cao $e^{-r^2}$ mét, dù nhìn về hướng nào.
+Ông vẽ một nửa quả chuông lên tấm ván, từ đỉnh xuống đến chỗ mỏng tới mức không còn thấy gì, rồi cưa bỏ nó đi. Ông cần phần ván còn lại, phần có cạnh lõm vào. Một đơn vị là một mét. Ra bãi cát, ông cắm gậy xuống lớp cát ướt và giữ chặt, còn Oliver với Alice đẩy tấm ván quanh cây gậy, đúng một vòng, giữa đống cát tơi. Cạnh lõm gạt đi chỗ cát thừa, để lại một ngọn đồi. Cách cây gậy một khoảng $r$, đồi cao $e^{-r^2}$ mét, dù nhìn về hướng nào.
 
 Đến lúc ấy mọi người mới thấy giáo sư đang đứng ngay giữa đồi, cát ngập tới hông. Trèo ra thì hỏng mất ngọn đồi, nên ông đành ở lại. Euclid nằm lên mũ của ông.
 
 ![Hình 2. Ngọn đồi sau khi tấm ván quay một vòng. Cách gậy một khoảng r, phía nào đồi cũng cao e^(−r²).](figs/02-vi.svg)
 
-"Chỗ này là bao nhiêu cát ạ?" Alice hỏi. Với bác đào giếng, mãi mới có một câu hỏi bình thường. Bác có hai cách dọn một đống cát, và chưa lần nào bác chọn dứt khoát được một cách.
+"Chỗ này là bao nhiêu cát ạ?" Alice hỏi. Với bác đào giếng, mãi mới có một câu hỏi bình thường. Bác biết hai cách dọn một đống cát. Chưa động đến ngọn đồi, bác vẽ cả hai cách lên bãi cát bên cạnh rồi tính. Giáo sư cũng được tính là cát.
 
 ::: {.verse}
 **Giáo sư trong đồi cát**
 
-| Khoan đào tôi đã, bác ơi
-| Đếm xem đống cát quanh tôi cỡ nào
-| Vòng quanh từng lớp mà đào
+| Khoan đào tôi đã, bác ơi,
+| Đếm xem đống cát quanh tôi cỡ nào.
+| Vòng quanh từng lớp mà đào,
 | Vòng nào vòng ấy cộng vào là xong.
-| Đắp đồi lại, chớ nề công
-| Cắt ra từng lát xem không hụt gì?
+| Lại chia từng lát, bác trông:
+| Vẫn là chỗ cát mà không hụt gì.
 :::
 
 ## Cách thứ nhất: từng vòng
 
-Bác đào giếng đi quanh đồi, dỡ hết vòng cát mỏng này đến vòng cát mỏng khác. Lấy vòng từ $1$ đến $1{,}1$ mét. Ở giữa vòng, chu vi là $2\pi\cdot1{,}05\approx6{,}60$ mét. Vòng ấy dày $0{,}1$ mét và cao khoảng $0{,}332$ mét. Duỗi thẳng ra, ta được một bức tường dài và thấp, có thể tích $6{,}60\cdot0{,}1\cdot0{,}332\approx0{,}219$ mét khối.
+Ở cách thứ nhất, ta đi quanh đồi, dỡ hết vòng cát mỏng này đến vòng cát mỏng khác. Lấy vòng từ $1$ đến $1{,}1$ mét. Ở giữa vòng, chu vi là $2\pi\cdot1{,}05\approx6{,}60$ mét. Vòng ấy dày $0{,}1$ mét và cao khoảng $0{,}332$ mét. Duỗi thẳng ra, ta được một bức tường dài và thấp, có thể tích $6{,}60\cdot0{,}1\cdot0{,}332\approx0{,}219$ mét khối.
 
 ![Hình 3. Một vòng cát nhìn từ trên xuống, và cũng vòng ấy khi duỗi thẳng. Chu vi cho ta thừa số 2πr.](figs/03-vi.svg)
 
@@ -52,19 +52,19 @@ mét khối cát.
 |---|---:|---:|---:|---:|
 | Số mét khối cát | 1,986 | 3,084 | 3,141 | $\pi$ |
 
-Cả ngọn đồi có đúng $\pi$ mét khối. (Chưa trừ giáo sư. Ông chiếm chỗ của khá nhiều cát.)
+Cả ngọn đồi có đúng $\pi$ mét khối.
 
 ## Cách thứ hai: từng lát
 
-Giờ mọi người vun đồi lại như cũ rồi cắt như cắt bánh, thành những lát thẳng, lát sau xa giữa đồi hơn lát trước. Vị trí một điểm được ghi bằng hai số: $y$ là khoảng cách từ lát của điểm ấy đến giữa đồi, còn $x$ là chỗ của điểm trong lát. Theo định lý Pythagoras, khoảng cách $r$ từ điểm ấy đến cây gậy thỏa mãn $r^2=x^2+y^2$. Vậy tại đó đồi cao
+Ở cách thứ hai, ngọn đồi lại nguyên vẹn như cũ, và ta cắt nó như cắt ổ bánh mì, thành những lát thẳng, lát nào cũng cùng một hướng. Vị trí một điểm được ghi bằng hai số: $y$ là khoảng cách từ lát của điểm ấy đến giữa đồi, còn $x$ là chỗ của điểm trong lát. Theo định lý Pythagoras, khoảng cách $r$ từ điểm ấy đến cây gậy thỏa mãn $r^2=x^2+y^2$. Vậy tại đó đồi cao
 
 $$e^{-r^2}=e^{-(x^2+y^2)}=e^{-y^2}\cdot e^{-x^2}.$$
 
-Trong một lát, $y$ không đổi. Thế thì $e^{-y^2}$ ở đó chỉ là một số cố định, và mép của lát cắt lại là quả chuông $e^{-x^2}$, chỉ thấp hơn. Lát nào của ngọn đồi cũng giấu một quả chuông!
+Trong một lát, $y$ không đổi. Thế thì $e^{-y^2}$ ở đó chỉ là một số cố định, và mép của lát cắt lại là quả chuông $e^{-x^2}$, chỉ thấp hơn. Vậy lát nào của ngọn đồi cũng có một quả chuông.
 
 | Lát tại $y$ | $0$ | $0{,}5$ | $1$ | $1{,}5$ |
 |---|---:|---:|---:|---:|
-| Thấp đi theo thừa số $e^{-y^2}$ | 1 | 0,779 | 0,368 | 0,105 |
+| Độ cao nhân với $e^{-y^2}$ | 1 | 0,779 | 0,368 | 0,105 |
 | Diện tích lát cắt | $I$ | $0{,}779\,I$ | $0{,}368\,I$ | $0{,}105\,I$ |
 
 ![Hình 4. Bốn lát của ngọn đồi. Lát nào cũng là quả chuông ấy, chỉ thấp dần.](figs/04-vi.svg)
@@ -73,15 +73,15 @@ Lát tại $y$ có diện tích $I\cdot e^{-y^2}$. Bây giờ cộng mọi lát 
 
 $$\int_{-\infty}^{\infty}I\cdot e^{-y^2}\,dy=I\cdot I=I^2 .$$
 
-Một ngọn đồi, hai cách đào. Đổi cách cắt thì cát không nhiều lên cũng không ít đi. Với cát thì dễ tin. Còn việc điều đó đúng cả với hai tích phân này là một định lý của tập N2, ở đây ta xin tin. Vậy
+Hai cách nói về cùng một ngọn đồi. Đổi cách cắt thì cát không nhiều lên cũng không ít đi. Với cát thì dễ tin. Còn việc điều đó đúng cả với hai tích phân này là một định lý của tập N2, ở đây ta tạm công nhận. Vậy
 
 $$I^2=\pi,\qquad I=\sqrt\pi\approx1{,}77245 .$$
 
-Con số của cái ngăn trống đã có tên. Số $1{,}77241$ của Oliver chỉ thiếu phần nằm ngoài $3$.
+Vậy con số cho cái ngăn cuối cùng là căn của $\pi$. Số $1{,}77241$ của Oliver chỉ thiếu phần nằm ngoài $3$.
 
 ## Hình vuông giữa hai hình tròn
 
-Có một chỗ Alice chưa ưng. Các vòng dừng ở một đường tròn, các lát dừng ở một hình vuông, mà hai chữ "vô cực" lại là nơi dễ giấu lỗi. Cô bèn cho cả hai cách dừng ở một chỗ hữu hạn. Hình vuông từ $-R$ đến $R$ theo cả hai chiều chứa trọn hình tròn bán kính $R$. Đến lượt mình, hình vuông lại nằm trong hình tròn đi qua bốn đỉnh, có bán kính $R\sqrt2$. Cho nên lượng cát trên hình vuông nằm giữa lượng cát trên hai hình tròn.
+Có một chỗ Alice chưa ưng. Các vòng dừng ở một đường tròn, các lát dừng ở một hình vuông, mà hai chữ "vô cực" lại là nơi dễ giấu lỗi. Cô bèn cho cả hai cách dừng ở một chỗ hữu hạn. Lấy hình vuông từ $-R$ đến $R$ theo cả hai chiều. Hình tròn bán kính $R$ nằm gọn bên trong. Bên ngoài có một hình tròn lớn hơn, đi qua bốn đỉnh của hình vuông. Từ tâm đến một đỉnh là $R\sqrt2$. Cho nên lượng cát trên hình vuông nằm giữa lượng cát trên hai hình tròn.
 
 | $R$ | Hình tròn nhỏ | Hình vuông | Hình tròn lớn |
 |---|---:|---:|---:|
@@ -89,11 +89,11 @@ Có một chỗ Alice chưa ưng. Các vòng dừng ở một đường tròn, c
 | $2$ | 3,084 | 3,112 | 3,141 |
 | $3$ | 3,1412 | 3,1415 | 3,1416 |
 
-Hai hình tròn kẹp hình vuông từ hai phía, và cả ba cùng tiến tới $\pi$. Số ở cột giữa là bình phương của diện tích từ $-R$ đến $R$, vì thế diện tích ấy tiến tới $\sqrt\pi$.
+Hai hình tròn cùng tiến tới $\pi$, nên hình vuông kẹp ở giữa cũng phải tiến tới đó. Vậy lượng cát trên hình vuông liên quan gì đến quả chuông? Bây giờ các lát đi từ $-R$ đến $R$, và mỗi lát cũng bị cắt ở $-R$ và $R$. Ta tính như trước, chỉ thay $I$ bằng diện tích dưới quả chuông từ $-R$ đến $R$. Lượng cát trên hình vuông bằng diện tích ấy nhân với chính nó. Với $R=1$, diện tích là $1{,}4936$, và $1{,}4936\cdot1{,}4936\approx2{,}231$. Các tích này tiến tới $\pi$, vì thế bản thân diện tích tiến tới $\sqrt\pi$.
 
 ![Hình 5. Hình vuông nằm giữa hai đường tròn. Hai hình tròn đều dẫn tới π, nên hình vuông cũng vậy.](figs/05-vi.svg)
 
-Cách làm này có giới hạn của nó. Ta được diện tích trên cả đường thẳng, còn một đoạn ở giữa thì không. Từ $0$ đến $1$ diện tích là $0{,}7468\ldots$, và ở đó mấy góc của hình vuông làm hỏng hết. Muốn có số ấy vẫn phải đếm. Ngoài ra số mũ phải là bình phương. Thay $e^{-x^2}$ bằng $e^{-x^4}$ thì ngọn đồi ghép từ các lát không còn tròn nữa, và không có vòng nào để dỡ.
+Cách này không phải việc gì cũng làm được. Ta được diện tích trên cả đường thẳng, nhưng không được diện tích từ $0$ đến $1$, bằng $0{,}7468\ldots$. Với một đoạn hữu hạn, các lát cho lượng cát trên một hình vuông, còn các vòng cho lượng cát trên một hình tròn, và hai lượng ấy không bằng nhau. Phải đi ra vô cực thì chỗ chênh mới mất đi. Vậy số ấy vẫn phải đếm. Ngoài ra số mũ phải có $x^2$. Thay $e^{-x^2}$ bằng $e^{-x^4}$ thì ngọn đồi ghép từ các lát không còn tròn nữa, và không có vòng nào để dỡ.
 
 ## Chuông rộng và chuông hẹp
 
@@ -101,7 +101,7 @@ Kéo một quả chuông sang hai bên cho rộng gấp đôi thì mỗi dải m
 
 $$\int_{-\infty}^{\infty}e^{-x^2/2}\,dx=\sqrt2\cdot\sqrt\pi=\sqrt{2\pi}\approx2{,}5066 .$$
 
-Quả chuông này xuất hiện ở những nơi có nhiều sai lệch nhỏ cộng lại với nhau. Có lần bác đào giếng thả dây xuống cùng một cái giếng một nghìn lần, và lần nào cũng đọc được một độ sâu hơi khác. Các sai số xếp thành một quả chuông như thế. (Vì sao như vậy thì các tập về xác suất sẽ kể. Ở đây ta xin tin.) Chia cho $\sqrt{2\pi}$ thì cả quả chuông có diện tích $1$, và phần từ $-1$ đến $1$ chiếm $0{,}683$. Nghĩa là khoảng $683$ trong số $1000$ sai số nằm ở đó, nếu đo bằng đơn vị thích hợp. Con số trong dấu căn vốn là của hình tròn, và đã đi qua ngọn đồi mà tới đây.
+Quả chuông này xuất hiện ở những nơi có nhiều sai lệch nhỏ cộng lại với nhau. Có lần bác đào giếng thả dây xuống cùng một cái giếng một nghìn lần, và lần nào cũng đọc được một độ sâu hơi khác. Các sai số xếp thành một quả chuông như thế. (Vì sao như vậy thì các tập về xác suất sẽ kể. Ở đây ta tạm công nhận.) Chia cho $\sqrt{2\pi}$ thì cả quả chuông có diện tích $1$, và phần từ $-1$ đến $1$ chiếm $0{,}683$. Nghĩa là khoảng $683$ trong số $1000$ sai số nằm ở đó. Muốn vậy phải chọn đơn vị độ dài sao cho quả chuông của các sai số đúng là quả chuông này.
 
 ![Hình 6. Quả chuông e^(−x²), và cũng quả chuông ấy kéo rộng √2 lần. Khoảng 68 phần trăm quả rộng nằm giữa −1 và 1.](figs/06-vi.svg)
 
@@ -112,15 +112,15 @@ Quả chuông này xuất hiện ở những nơi có nhiều sai lệch nhỏ c
 ::: {.verse}
 **Một đồi cát, hai cách đào**
 
-| Đào vòng, ra số pi
-| Cắt lát, chuông nhân chuông
-| Cát có thêm bớt gì
-| Hai ngả chung một đường.
+| Đào vòng, ra số pi.
+| Cắt lát, chuông bình phương.
+| Cát chẳng thêm bớt gì,
+| Hai cách đo tương đương.
 |
-| Căn của pi, viết vào
-| Tờ phiếu còn trắng chữ
-| Ngăn trống từ thuở nào
-| Nay đã có thứ giữ.
+| Bao năm ngăn để trống,
+| Giờ có phiếu ghi rồi:
+| Cả quả chuông cao rộng
+| Bằng căn của pi thôi.
 :::
 
 Bác đào giếng viết $\sqrt\pi$ lên một tờ phiếu mới cho ngăn cuối cùng, rồi đào giáo sư ra, theo từng vòng. Trên đường về, bác rút từ trong ủng ra một tờ khai. Làng Hạ gửi tới, và có một ô bác không biết điền thế nào. Ô ấy hỏi giai thừa, $1\cdot2\cdot3\cdots$ cho đến số giếng, mà bác thì có nửa cái giếng. Một phần hai liệu có giai thừa không?
@@ -139,15 +139,15 @@ Bác đào giếng viết $\sqrt\pi$ lên một tờ phiếu mới cho ngăn cu�
 >
 > $$\int_{-\infty}^{\infty}e^{-(x/s)^2}\,dx=s\sqrt\pi,\qquad\int_{-\infty}^{\infty}e^{-x^2/2}\,dx=\sqrt{2\pi}.$$
 
-Ký hiệu $\int_{-\infty}^{\infty}$ chỉ một tích phân suy rộng ở cả hai đầu, mỗi đầu có giới hạn riêng. $e^{-x^2}$ nghĩa là $e^{-(x^2)}$: bình phương trước, lấy dấu trừ sau. Cũng có một cách chứng minh chỉ dùng hàm một biến. Ở đó người ta dựng hai tích phân có tổng không đổi, luôn bằng $\frac\pi4$.
+Ký hiệu $\int_{-\infty}^{\infty}$ chỉ một tích phân suy rộng ở cả hai đầu, mỗi đầu có giới hạn riêng. $e^{-x^2}$ nghĩa là $e^{-(x^2)}$: bình phương trước, lấy dấu trừ sau. Cũng có những cách chứng minh chỉ dùng hàm một biến.
 
 ## Sổ tay của Alice
 
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| Tích phân không có dụng cụ | Cái ngăn với tờ phiếu "Xin lỗi" | Vẫn biết được giá trị dù không nguyên hàm nào có tên |
+| Tích phân không có dụng cụ | Cái ngăn với tờ phiếu "Xin lỗi" | Vẫn biết được giá trị dù nguyên hàm không có công thức |
 | Các vòng | Bức tường duỗi ra từ ngọn đồi | Đem đến bạn đi kèm $r$ còn thiếu |
-| Các lát | Cái bánh mà lát nào cũng là quả chuông ấy | $e^{-(x^2+y^2)}$ là một tích |
+| Các lát | Ổ bánh mì mà lát nào cũng là quả chuông ấy, chỉ thấp hơn | $e^{-(x^2+y^2)}$ là một tích |
 | $I^2=\pi$ | Một đống cát, hai cách đào | Chỗ hình tròn đi vào quả chuông |
 | $\sqrt{2\pi}$ | Các sai số của sợi dây | Diện tích quả chuông trong xác suất |
 
@@ -163,7 +163,7 @@ Ký hiệu $\int_{-\infty}^{\infty}$ chỉ một tích phân suy rộng ở cả
 
 ## Ghi chú lịch sử
 
-**Một phần của những đồng xu.** Abraham de Moivre sống ở London và rất rành các trò may rủi. Trong một bài viết ngắn bằng tiếng Latin đề ngày 13 tháng 11 năm 1733, ông hỏi rằng khi gieo đồng xu nhiều lần, kết quả lệch khỏi mức trung bình bao xa. Ông dùng diện tích của một quả chuông và tính ra rằng $0{,}341344$ nằm ở một phía, từ giữa cho đến một đơn vị bề rộng. Hai phía cộng lại được khoảng $0{,}683$. Đó đúng là phần của một nghìn lần thả dây.
+**Tỉ lệ khi gieo đồng xu.** Abraham de Moivre sống ở London và rất rành các trò may rủi. Trong một bài viết ngắn bằng tiếng Latin đề ngày 13 tháng 11 năm 1733, ông hỏi: gieo đồng xu nhiều lần thì kết quả lệch khỏi mức trung bình bao xa? Ông dùng diện tích của một quả chuông, và tính ra tỉ lệ rơi vào một phía, từ giữa đến một đơn vị bề rộng, là $0{,}341344$. Hai phía cộng lại được khoảng $0{,}683$. Đó đúng là tỉ lệ đã gặp trong một nghìn lần thả dây.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Abraham de Moivre", MacTutor, và K. Conrad, "The Gaussian integral", University of Connecticut.*
 

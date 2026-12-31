@@ -32,6 +32,7 @@ if __name__ == '__main__':
         d = 4 if r == 3 else 3
         got = (disc(r), area(bell, -r, r) ** 2, disc(r * sqrt(2)))
         assert tuple(round(v, d) for v in got) == row and got[0] < got[1] < got[2] < pi
+    assert round(area(bell, -1, 1), 4) == 1.4936 and round(1.4936 ** 2, 3) == 2.231
     # from 0 to 1 there is only the number
     assert round(area(bell, 0, 1), 4) == .7468
     # stretching
