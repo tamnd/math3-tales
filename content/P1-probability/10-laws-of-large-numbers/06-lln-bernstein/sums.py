@@ -68,4 +68,11 @@ if __name__ == '__main__':
     print('slope', max(abs((q - p) / (b - a)) for (a, p), (b, q) in zip(SHORE, SHORE[1:], strict=False)))
     print('quay', [curve(quay, n, .5) for n in (5, 21, 101)], curve(quay, 100, .5), [curve(quay, n, .4) for n in (5, 21, 101)])
     print('square', curve(lambda t: t * t, 10, .5), 'three posts', curve(lambda t: {0: .2, F(1, 2): .8, 1: .4}[t], 2, .5))
+    # the row of the table that the text works out by hand, and the quay for an even number of throws
+    assert 4 * F(1, 4) * F(3, 4) ** 3 == F(108, 256)
+    assert all(abs(curve(quay, n, .5) - .5) < 1e-9 for n in (5, 21, 101))
+    even = [curve(quay, n, .5) - .5 for n in (4, 20, 100, 1000)]
+    print('quay, even', even)
+    assert all(a > b > 0 for a, b in zip(even, even[1:], strict=False))
+    assert gap(1000)[0] < .049
     print('ok')

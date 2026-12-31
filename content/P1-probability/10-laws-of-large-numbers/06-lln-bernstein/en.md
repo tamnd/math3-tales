@@ -11,17 +11,17 @@ She had come aboard with the map of the bay under her arm, one sheet wide. She h
 
 ![Figure 1. The shore on the map, with its five posts. At one quarter of the way it has a sharp cape of height 0.8.](figs/01-en.svg)
 
-"The other harbours have no copy of my map," she said. "I can send them a letter, and in it a rule: numbers to be multiplied and added, nothing else." So the whole line, with all its corners, had to become a sum of powers of $x$ with numbers in front of them. For a wavy line one may hope for that. But a sum of powers has no corners at all.
+"The other harbours have no copy of my map," she said. "I can send them a letter, and in it a rule: numbers to be multiplied and added, nothing else." So the whole line, with all its corners, had to become a sum of powers of $x$ with numbers in front of them. For a wavy line one may hope for that. But a sum of powers has no corners. The steepness of $x$, $x^2$, $x^3$ and so on changes only gradually, and so does that of a sum of them. At a corner it changes at once.
 
 ## One place, one coin
 
-Arthur began with a single place, $x=\frac14$. For this place he needed a coin that falls heads with the chance $\frac14$. The rain had shown him how to get one. He held a ruler out into it, as long as the map is wide. The drops fall on all places of the ruler with equal chances. A drop to the left of $x$ was heads, and a drop to the right was tails.
+Arthur began with a single place, $x=\frac14$. For this place he needed a coin that falls heads with the chance $\frac14$. The rain had shown him how to get one. He held a ruler out into it, as long as the map is wide. The drops fall on all places of the ruler with equal chances. Each drop on the ruler counted as one throw: to the left of $x$ it was heads, to the right tails. One quarter of the ruler lies to the left of $\frac14$, so heads has the chance $\frac14$.
 
 He threw four times and had one head. The share of heads was $\frac14$, so he looked up the height at $\frac14$ and wrote down $0.8$. He threw four times again and had two heads. The share was $\frac24$, so he looked up the height at $\frac12$ and wrote down $0.3$. He went on like this and took the average of all that he had written.
 
 "You want to know the height at one quarter," said Oliver, "and you look it up in the wrong places."
 
-He did, but not in just any wrong places. The share of heads likes to be near the chance of heads. That is the law of this whole chapter. If one throws often enough, the share is almost certainly close to $x$, and if the line makes no jump, the height there is close to $f(x)$.
+They were wrong, but most of them were near. The share of heads likes to be near the chance of heads. That is the law of this whole chapter. If one throws often enough, the share is almost certainly close to $x$, and if the line makes no jump, the height there is close to $f(x)$.
 
 ## Nobody has to throw
 
@@ -29,11 +29,11 @@ Alice noticed that the average need not be waited for. It settles down at a mean
 
 | Heads | Share | Height there | Chance |
 |---:|---:|---:|---:|
-| 0 | 0 | 0.2 | 81 : 256 |
-| 1 | 1/4 | 0.8 | 108 : 256 |
-| 2 | 1/2 | 0.3 | 54 : 256 |
-| 3 | 3/4 | 0.6 | 12 : 256 |
-| 4 | 1 | 0.1 | 1 : 256 |
+| 0 | 0 | 0.2 | 81/256 |
+| 1 | 1/4 | 0.8 | 108/256 |
+| 2 | 1/2 | 0.3 | 54/256 |
+| 3 | 3/4 | 0.6 | 12/256 |
+| 4 | 1 | 0.1 | 1/256 |
 
 Height times chance, added up, is $\frac{126.1}{256}\approx0.493$. The cape has the height $0.8$. With four throws the coin is a bad draughtsman.
 
@@ -43,11 +43,13 @@ Now the same for every place $x$. A row of throws with $k$ heads and $n-k$ tails
 
 $$f\!\left(\tfrac kn\right)\binom nk\,x^k(1-x)^{n-k},\qquad k=0,1,\dots,n$$
 
+With $n=4$, $x=\frac14$ and $k=1$ the height is $0.8$, and the rest is $4\cdot\frac14\cdot\left(\frac34\right)^3=\frac{108}{256}$. This is the second row of the table.
+
 And there is the letter for the other harbours. The heights $f(\frac kn)$ are fixed numbers from the map. Everything else is multiplying and adding, so the sum is a **polynomial** in $x$. For two throws and a line with the heights $0.2$, $0.8$ and $0.4$ at $0$, $\frac12$ and $1$ it is
 
 $$0.2\,(1-x)^2+1.6\,x(1-x)+0.4\,x^2=0.2+1.2x-x^2$$
 
-Nobody can see in this that it was once a coin.
+No coin is left in it, only numbers and $x$.
 
 ::: {.verse}
 **The Draughtsman**
@@ -95,25 +97,25 @@ Together the curve is off from the shore by at most
 
 $$2.4\,d+\frac1{4n\,d^2}$$
 
-There is no $x$ in it, so it holds for the whole map at once. First choose $d$ to make the first part small, for example $d=0.01$. Then choose $n$ to make the second part small. For $100\,000$ throws the sum is $0.024+0.025=0.049$.
+There is no $x$ in it, so it holds for the whole map at once. First choose $d$ to make the first part small, for example $d=0.01$. Then choose $n$ to make the second part small. For $100\,000$ throws the sum is $0.024+0.025=0.049$. This is a very careful promise. By the table the largest gap is $0.024$ already after 1000 throws.
 
 ![Figure 4. The chances of the share of heads for the place one quarter, with 20 and with 100 throws. The orange bars are 0.1 or more away from it. Their sum is 0.44 above and 0.03 below.](figs/04-en.svg)
 
-The steepness helped, but it is not needed. For each line without a jump on the whole stretch from $0$ to $1$, ends included, and for each error that one allows, there is a distance $d$ that serves all places at once. We take this on trust; it belongs to the volume on analysis. So for each such line there are sums of powers that come as near to it as one likes, everywhere at the same time. This theorem was found by Weierstrass. The proof with the coin is Bernstein's, and the curves are called **Bernstein polynomials**.
+The steepness helped, but it is not needed. For each line without a jump on the whole stretch from $0$ to $1$, ends included, and for each error that one allows, there is a distance $d$ that serves all places at once. This has to be said, for the line $\frac1x$ has no such distance: near $0$ it becomes steeper without end. But it has no height at $0$, so it is not one of our lines. We take the general statement on trust; it belongs to the volume on analysis. So for each such line there are sums of powers that come as near to it as one likes, everywhere at the same time. This theorem was found by Weierstrass. The proof with the coin is Bernstein's, and the curves are called **Bernstein polynomials**.
 
 ## What the coin cannot do
 
-The curve starts exactly at the first post, since a coin with the chance $0$ never falls heads. In the same way it ends exactly at the last post. But it does not go through the posts between them, and nobody promised it.
+The curve starts exactly at the first post, since a coin with the chance $0$ never falls heads. In the same way it ends exactly at the last post. But as a rule it does not go through the posts between them.
 
 It is also slow. For ten times the throws the gap at the cape becomes only about three times smaller. Whoever wants a good curve quickly takes other methods. This one shows that it can be done at all, and for which lines.
 
-And the line must not jump. The clerk had a second sheet with a quay on it, a wall of stone that rises straight up from $0.2$ to $0.8$. Just at the wall the coin looks up the low side about half of the time and the high side the other half. The curve passes through the middle, $0.5$, and more throws do not change that.
+And the line must not jump. The clerk had a second sheet with a quay on it, a wall of stone that rises straight up from $0.2$ to $0.8$. Just at the wall the coin looks up the low side about half of the time and the high side the other half. The curve passes through the middle, $0.5$, and more throws do not change that. This is exact for an odd number of throws. For an even number the share can also fall just on the wall, and then the curve is a little off $0.5$ there, less and less with more throws.
 
 ![Figure 5. A quay with a jump. The curves for 5, 21 and 101 throws become steeper, but at the wall they all have the height 0.5.](figs/05-en.svg)
 
 ## The road so far
 
-![Figure 6. From a place on the map to one polynomial for the whole shore. The condition stands beside the step that needs it.](figs/06-en.svg)
+![Figure 6. From a place on the map to one polynomial for the whole shore. Each of the two conditions stands beside the step that needs it.](figs/06-en.svg)
 
 ::: {.verse}
 **A Letter to the Harbours**
@@ -126,8 +128,8 @@ And the line must not jump. The clerk had a second sheet with a quay on it, a wa
 | And, after many throws, not quite
 | The height itself. But weigh them all,
 | And see the error growing small.
-| Then send the numbers, send no art:
-| The powers do the other part.
+| Then send the numbers, row by row,
+| And in each port the shore will grow.
 :::
 
 The clerk folded the letter and stamped it. Then she took Arthur's coin and stamped that too, on both sides, so that nobody could say it was not registered.
@@ -152,7 +154,7 @@ In the morning Alice went ashore with a coin of her own in her pocket, on her wa
 
 How to read the signs: $\binom nk$, "n choose k", is the number of ways to have $k$ heads in $n$ throws. $B_nf$ is the curve that the coin makes of $f$ with $n$ throws. The Greek letters are $\delta$, delta, for what counts as near (our $d$), and $\varepsilon$, epsilon, for the error of the near throws (for our shore $2.4\,d$).
 
-Where does $\frac M{2n\delta^2}$ come from? The share of heads has the variance $\frac{x(1-x)}n\le\frac1{4n}$. By Chebyshev it is far away with a chance of at most $\frac1{4n\delta^2}$, and then two heights between $-M$ and $M$ differ by at most $2M$. On the map all heights lie between $0$ and $1$, and $1$ takes the place of $2M$.
+Where does $\frac M{2n\delta^2}$ come from? The share of heads has the variance $\frac{x(1-x)}n\le\frac1{4n}$. By Chebyshev it is far away with a chance of at most $\frac1{4n\delta^2}$, and then two heights between $-M$ and $M$ differ by at most $2M$. On the map all heights lie between $0$ and $1$. Two of them differ by at most $1$, so there we wrote $1$ where the general bound has $2M$.
 
 ## Alice's notebook
 

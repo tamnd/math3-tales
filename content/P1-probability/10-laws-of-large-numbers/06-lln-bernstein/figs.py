@@ -76,7 +76,7 @@ def looked_up(t, num):
     for (x, y), w, c, (dx, dy, side) in zip(SHORE, weights(4, F(1, 4)), (81, 108, 54, 12, 1), spots, strict=True):
         px, py = at(x, y)
         s.dot(px, py, ORANGE, max(3, 19 * sqrt(w)))
-        s.text(px + dx, py + dy, f'{c} : 256', at=side, size=15)
+        s.text(px + dx, py + dy, f'{c}/256', at=side, size=15)
     px, py = at(.25, curve(shore, 4, .25))
     for q in (1, -1):
         s.line(px - 9, py - 9 * q, px + 9, py + 9 * q, BLUE, 3.4)
