@@ -1,7 +1,7 @@
 ---
 title: How to Catch a Boaster
 form: 2
-quote: "This key was bent when I bought it, or shortly afterwards, by sardines."
+quote: "This key was already bent when I found it. The sardines had gone too."
 by: "Oliver, in the book of complaints"
 ---
 
@@ -17,7 +17,7 @@ The first key had been used by somebody to open a tin of sardines. It was bent l
 
 ![Figure 1. One bent key is enough against the word "all". The next 22 make the row longer, but the sentence was false before.](figs/01-en.svg)
 
-An element that shows a sentence with "all" to be false is called a **counterexample**. It does not matter how many good keys there are. Kennax fetched a box of keys that turned beautifully, a hundred of them, and set it beside the sardine key. The sign stayed false.
+An element that makes a sentence with "all" false is called a **counterexample**. It does not matter how many good keys there are. Kennax fetched a box of keys that turned beautifully, a hundred of them, and set it beside the sardine key. It did not help, for the sign was still false.
 
 It is unfair, if you like. Whoever says "all" has to answer for each single one, and whoever doubts it needs only one. Yesterday Oliver was on the wrong side of this. Today he enjoyed it.
 
@@ -46,11 +46,11 @@ In daily life this gets lost quickly. If the teacher says "not all of you have d
 
 Why must it be like this? With three keys one can write out the word "all". *All turn* means: the first turns **and** the second turns **and** the third turns. That is like a path over three planks that lie one behind the other. If a single plank breaks, nobody gets across.
 
-*There is one that turns* means: the first turns **or** the second turns **or** the third turns. That is like three planks side by side over the same stream. Now one broken plank does not help the enemy at all. He has to break all three.
+*There is one that turns* means: the first turns **or** the second turns **or** the third turns. That is like three planks side by side over the same stream. Now one broken plank stops nobody, and two do not either. The way is closed only when all three are broken.
 
 ![Figure 3. "And" is a path of planks in a row, and one gap stops it. "Or" is planks side by side, and only gaps in all of them stop it.](figs/03-en.svg)
 
-These are the two rules of De Morgan from Chapter 1, with three parts in place of two. "All" is a long "and". "There is" is a long "or". The rule does not mind the length, and it still holds when the row has no end and nobody can write it out.
+These are the two rules of De Morgan from Chapter 1, with three parts in place of two. "All" is a long "and". "There is" is a long "or". The rule does not mind the length. It even holds when the row has no end and nobody can write it out. If it is false that every plank holds, then at least one is broken. If it is false that there is a plank that holds, then each of them is broken.
 
 ::: {.verse}
 **One Is Enough**
@@ -58,7 +58,7 @@ These are the two rules of De Morgan from Chapter 1, with three parts in place o
 | The sign was large, the sign was proud.
 | "All keys will turn," it said out loud.
 | One crooked key that hung its head
-| Has taken back the thing it said.
+| Made false the thing the sign had said.
 |
 | But if I say, "One key will do,"
 | Then do not stop at one or two.
@@ -68,20 +68,20 @@ These are the two rules of De Morgan from Chapter 1, with three parts in place o
 
 ## The lady from door 5
 
-While they were still looking at the hook, the lady from door $5$ came in. She had lost her key. Kennax, who wanted to be right about something on that day, pointed at the bag. "One of those will open your door," she said.
+While they were still looking at the hook, the lady from door $5$ came in. She had lost her key. On the shelf stood a cigar box with $15$ keys that had been found in the street, and nobody knew where they belonged. Kennax, who wanted to be right about something on that day, pointed at it. "One of those will open your door," she said.
 
-The lady took a key out, tried it, came back and said that it was not true. Was she right? She had tried *one* key. That is enough against "all". But against *there is a key in this bag that opens door 5* it is almost nothing, for the good one may still be in the bag. She had to try the second, and the third. It took a minute for each key, and after $23$ minutes she had tried them all. Not one opened the door. Only now had she shown that the sentence is false.
+The lady took a key out, tried it, came back and said that it was not true. Was she right? She had tried *one* key. That is enough against "all". But against *there is a key in this box that opens door 5* it is almost nothing, for the good one may still be in the box. She had to try the second, and the third. It took a minute for each key, and after $15$ minutes she had tried them all. Not one opened the door. Only now had she shown that the sentence is false.
 
-![Figure 4. Against "there is a key in the bag" all 23 have to fail. After 22 failures there is still hope for the last one.](figs/04-en.svg)
+![Figure 4. Against "one key in the box opens door 5" all 15 have to fail. After 14 failures there is still hope for the last one.](figs/04-en.svg)
 
-So the opposite of *there is one that opens* is *for every one: it does not open*. Two different sentences, two different amounts of work:
+So the opposite of *there is one that opens* is *for every one: it does not open*. The two kinds of sentence need different amounts of work:
 
 | Sentence | To show that it is true | To show that it is false |
 |---|---|---|
 | All keys turn. | look at every key | one key that does not turn |
 | There is a key that opens. | one key that opens | look at every key |
 
-The table is worth a second look: the second line is the first one turned round. This is why somebody who finds a fault in a computer program sends in a single example. The makers had promised "it works for every input", and they cannot argue with one input for which it fails.
+Compare the two lines: the two kinds of work have changed places. This is why somebody who finds a fault in a computer program sends in a single example. The makers had promised "it works for every input", and they cannot argue with one input for which it fails.
 
 With an endless row, "look at every one" is again work for an arbitrary element, as on Tuesday. *There is a largest natural number.* To show that this is false, one must deal with every number that might claim to be it. Take any natural number $m$. Then $m+1$ is a natural number too, and it is larger. So $m$ is not the largest. Nothing was used about $m$, so no number at all is the largest.
 
@@ -89,13 +89,13 @@ With an endless row, "look at every one" is again work for an arbitrary element,
 
 Kennax had an idea. On Mondays she is well rested. So she would write *All keys that I cut on a Monday turn.* Oliver held the sardine key under her nose. She looked at the small stamp on it, and it said *Thursday*. The key was bent, but it had nothing to do with the new sentence.
 
-What does one need against it? A key that was cut on a Monday **and** does not turn. The condition stays as it is, and only the end is turned round.
+Written out, the new sentence says: *for every key, if it was cut on a Monday, then it turns.* The opposite is: *there is a key that was cut on a Monday **and** does not turn.* Three things have changed. "For every" has become "there is", "if" has become "and", and the end has got a "not". Only the condition, *cut on a Monday*, is as it was.
 
 ![Figure 5. Four kinds of keys. Only a key that was cut on a Monday and does not turn is a counterexample.](figs/05-en.svg)
 
-With numbers it is the same. *Every prime number is odd.* Is $9$ against it? No, because $9$ is odd, and besides it is not a prime. Is $4$ against it? It is even, but it is not a prime, so nobody has said anything about it. The number $2$ is a prime **and** even. One number, and the sentence is gone.
+With numbers it is the same. *Every prime number is odd.* Is $9$ against it? No, because $9$ is odd, and besides it is not a prime. Is $4$ against it? It is even, but it is not a prime, so nobody has said anything about it. The number $2$ is a prime **and** even, so it is the counterexample.
 
-Oliver looked through the bag for the stamp *Monday* and found it on four keys.
+Oliver looked through the bag for the stamp *Monday* and found it on four keys. None of the $23$ turned, so these four did not either, and the new sentence was false before it was painted.
 
 ## The road so far
 
@@ -119,10 +119,10 @@ The sign $\lnot$ is read "not". If it passes a quantifier, it turns it over, and
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
-| Counterexample | The key from the sardine tin | Settle "all" with one example |
+| Counterexample | The key from the sardine tin | Show with one example that "all" is false |
 | All and none are not opposites | The two hooks in the middle | Not accuse a whole class |
 | Opposite of "all" | A path with one broken plank | Know what to look for |
-| Opposite of "there is" | A bag that must be emptied | Know that one failure is not enough |
+| Opposite of "there is" | A box that must be emptied | Know that one failure is not enough |
 | The condition stays | The stamp *Thursday* | Look for the counterexample in the right place |
 
 ## Think about it

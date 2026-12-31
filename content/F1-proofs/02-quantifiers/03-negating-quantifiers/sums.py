@@ -2,6 +2,7 @@
 from itertools import product
 
 BAG = 23                                                   # keys that do not turn in the lock for which they were cut
+FOUND = 15                                                 # keys found in the street, tried at door 5
 MONDAY = [4, 9, 17, 20]                                    # the keys of the bag that were cut on a Monday
 HOOKS = [3, 2, 1, 0]                                       # how many of the three keys on the hook turn
 
@@ -23,8 +24,8 @@ if __name__ == '__main__':
         assert (not (hook[0] or hook[1] or hook[2])) == (not hook[0] and not hook[1] and not hook[2])
     rows = [judge((True,) * k + (False,) * (3 - k)) for k in HOOKS]
     assert rows == [(True, False, False), (False, False, True), (False, False, True), (False, True, True)]
-    # the bag: one bad key is enough against the sign, and all 23 are needed against "one of them opens door 5"
-    assert len(MONDAY) == 4 and max(MONDAY) <= BAG and BAG - 1 == 22
+    # the bag: one bad key is enough against the sign, and all 15 found keys are needed against "one of them opens door 5"
+    assert len(MONDAY) == 4 and max(MONDAY) <= BAG and BAG - 1 == 22 and FOUND - 1 == 14
     # the primes: 2 is the only witness against "each prime is odd", and 9 and 4 are none
     assert [n for n in range(5000) if prime(n) and n % 2 == 0] == [2] and not prime(9) and not prime(4)
     # no largest natural number

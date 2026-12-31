@@ -15,13 +15,13 @@ This page is for writers. It has one line for each idea that a reader can explai
 | 2.2 | The truth can change with the domain | The square of a number is never smaller than the number | The number 1/2 |
 | 2.2 | "For all" goes with "if", "there is" goes with "and". "For all" over nothing is true | A sentence about yellow doors is false if there is no yellow door | The yellow doors that hang upside down |
 | 2.3 | The opposite of "for all" is "there is one that does not" | The opposite of "all" is "none" | The boast on the sign and the bent key |
-| 2.3 | The opposite of "there is" is "for all, not" | One bad try is enough against "there is" | A bag of 23 keys at door 5 |
+| 2.3 | The opposite of "there is" is "for all, not" | One bad try is enough against "there is" | A box of 15 found keys at door 5 |
 | 2.3 | On a short list "for all" is a long "and", and "there is" is a long "or" | The two rules are new | Three keys on a hook |
 | 2.3 | The condition stays in the opposite | The condition is negated too | Keys that were cut on a Monday, and the odd primes |
-| 2.4 | "For each door there is a key" and "there is a key for each door" are two promises | Both papers say the same | Two signed papers and a table of five keys and five doors |
+| 2.4 | "For every door there is a key" and "there is a key for every door" are two promises | Both papers say the same | Two signed papers and a table of five keys and five doors |
 | 2.4 | In the picture one asks for a mark in each column, or for a full row | One mark in each column makes a full row | The table with coloured cells |
 | 2.4 | The strong paper gives the weak one, but not the other way | They follow from each other | Doors 8 and 11 want different first teeth |
-| 2.4 | The second player has seen the first move. The opposite changes the parts of the two players | The order is only style | The game at the counter. For each integer there is a larger one |
+| 2.4 | The second player has seen the first move. The sentence is true exactly when the player for "there is" can always win | The order is only style | The game at the counter. For each integer there is a larger one |
 | 2.5 | "Exactly one" is two claims: at least one, and at most one | One shows uniqueness by trying other things that fail | The only key to door 7, and a second one under the mat |
 | 2.5 | For "at most one", take two that both fit and show that they are equal | One must know the solution first | Three teeth, one after the other |
 | 2.5 | The number of solutions depends on the lock and on the domain | An equation has one solution | A table of locks with 0, 1, 4, 16 and 64 cuts. The equation x² = 4 |
