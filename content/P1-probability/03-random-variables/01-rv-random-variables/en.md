@@ -27,7 +27,7 @@ In this way something is lost. If the slate says 2, nobody can tell from it whet
 
 ## One day, two numbers
 
-Oliver thought that a story has its number as a dog has a tail: one, and always the same one. Then the boy who scrubs the plank put his head out of the hut. He does not care about cushions. He cares about feet, because each foot leaves a mark, and a goose has two of them just as a tuner has.
+Oliver thought that each story had one number, and that this was the end of it. Then the boy who scrubs the plank put his head out of the hut. He does not care about cushions. He cares about feet, because each foot leaves a mark, and a goose has two of them just as a tuner has.
 
 | The story of the day | Passengers | Feet on the plank |
 |---|---:|---:|
@@ -42,7 +42,7 @@ Oliver thought that a story has its number as a dog has a tail: one, and always 
 
 The woman with the geese alone brings $2+2\cdot2=6$ feet. It is the same story, with the same chance, and it has the number 1 for the one man and the number 6 for the other. A number belongs to a story only through a rule, and each person at the ferry may have a rule of his own.
 
-![Figure 3. The same eight cards, sorted once by passengers and once by feet. The cards do not change, only their places do.](figs/03-en.svg)
+![Figure 3. The same eight cards, sorted once by passengers and once by feet.](figs/03-en.svg)
 
 ## Who throws the dice here?
 
@@ -52,9 +52,9 @@ He told it nine times that day. The answer was always two.
 
 The rule has no moods. If the story is known, so is the number. What nobody knows in the morning is which story the day will draw from the eight cards. All the chance sits there, before the rule begins to work.
 
-![Figure 4. First the day draws a card, and here is the chance. Then the rule reads the card, and here is no chance at all.](figs/04-en.svg)
+![Figure 4. First the day draws a card, and here is the chance. Then the rule reads the card, and here is no chance at all. The dashed frame is the place from which the card was drawn.](figs/04-en.svg)
 
-One writes the rule with a large letter, for example $X$ for "the number of passengers". A small letter $x$ is a plain number with which one compares, such as 2. When Oliver mixes the two up, he asks for the chance of the number 2, and that is a question without a sense: the number 2 is always there. One can ask for the chance that the rule *gives* 2.
+One writes the rule with a large letter, for example $X$ for "the number of passengers". A small letter $x$ is a plain number with which one compares, such as 2. When Oliver mixes the two up, he asks for the chance of the number 2. This has no meaning, because a number by itself does not happen or fail to happen. One can ask for the chance that the rule *gives* 2.
 
 ## Questions are bags of cards
 
@@ -67,7 +67,7 @@ How does one answer such a question? Alice did it with her hands. She asked "exa
 | at least one passenger | all cards but "nobody" | 7/8 |
 | at most four feet | nobody, washerwoman, tuner, both of these | 4/8 |
 
-A question about the number is always a set of stories. The bag for "at most one" is written $\{X\le1\}$. This looks like a comparison, but it is a name on a bag: all the stories to which the rule $X$ gives a number of at most 1. And a set of stories is something that can have a chance.
+A question about the number is always a set of stories. The bag for "at most one" is written $\{X\le1\}$. Read this as the name of the bag: all the stories to which the rule $X$ gives a number of at most 1. And a set of stories is something that can have a chance.
 
 ![Figure 5. The bag with the name "at most one passenger" holds four of the eight cards. Its chance is 4/8.](figs/05-en.svg)
 
@@ -100,9 +100,9 @@ The flag is up, or it is down. That is all he knows. Which questions can he answ
 
 "Is the number odd?" he can answer. "At most one passenger?" he cannot. If the flag is down, there are 0 or 2. If it is up, there are 1 or 3. In both cases one number would fit the question and the other would not. The bag $\{X\le1\}$ cuts through both of his heaps, so for a man who has only the flag it is not one of the things that he can ask about.
 
-In tale 1.1, the officer at the customs house wanted two lists: one of all that can happen, and one of the sets that one may ask about, the events. The second list decides here. **A rule is a random variable only if, for each number $x$, the set of stories with "at most $x$" is one of the events.** For Oliver, who sees each card, every set of cards is an event, and so every rule will do. For the man with the flag, "count the passengers" is no random variable. The poorer rule "1 if the flag is up, 0 if it is down" is one.
+In tale 1.1, the officer at the customs house wanted two lists: one of all that can happen, and one of the sets that one may ask about, the events. The second list decides here. **A rule is a random variable only if, for each number $x$, the set of stories with "at most $x$" is one of the events.** For Oliver, who sees each card, every set of cards is an event, and so every rule will do. For the man with the flag, "count the passengers" is no random variable. The poorer rule "1 if the flag is up, 0 if it is down" is one. Its bag "at most $x$" is empty for each $x$ below 0. From 0 on it is the heap with the flag down, and from 1 on it is the whole stack. He can tell all three.
 
-Why only "at most"? Because the other questions can be built from it. "Exactly two" means: at most two, but not at most one. One takes the larger bag and takes the smaller one out of it.
+Why only "at most"? Because the other questions can be built from it. In chapter 1 the list of events had a rule: with two events, what they have in common is also an event, and so is what is left of one when the other is taken out. "Exactly two" is such a remainder: at most two, without at most one. For whole numbers this one step is enough. A number that can also be 1.9 or 1.99 needs an endless list of such steps, and the rule for events allows this too.
 
 ![Figure 7. "Exactly two" is what is left of "at most two" without "at most one".](figs/07-en.svg)
 
@@ -110,7 +110,9 @@ Why only "at most"? Because the other questions can be built from it. "Exactly t
 
 In the evening there is a second ferry, with a number $Y$ of its own. The cushions dry in between and can be used again. So for the whole day the ferryman needs as many cushions as the larger of the two numbers says. Must he begin again with new cards?
 
-He need not. The larger number is at most 1 exactly when *both* numbers are at most 1. So the new bag is made of the days that lie in both of the old bags, and if one can ask about these two, one can ask about their overlap as well. It is similar with the smaller number, where a day must lie in one of the two bags at least, and with twice the number. For the sum of two rules it is also true. With whole numbers of passengers one can go through the pairs, such as 0 and 1, or 1 and 0. For any two numbers it needs a small trick with fractions, which we take on trust here. It is in the handbook, in the same section.
+He need not. The larger number is at most 1 exactly when *both* numbers are at most 1. So the new bag is the overlap of the two old bags, and the overlap of two events is an event. For the smaller number, a day must lie in at least one of the two bags. Twice the number is at most 3 exactly when the number is at most $1\tfrac12$, and this is one of the old bags again.
+
+The sum of two rules is a random variable too. With passengers one can go through the pairs: the sum is 1 for 0 and 1, or for 1 and 0. For numbers of any kind we take it on trust. The handbook proves it in the same section.
 
 ## The road so far
 
@@ -161,6 +163,6 @@ A rule that is 1 on an event $A$ and 0 elsewhere is called the **indicator** of 
 
 ## History notes
 
-**A name that was tossed for.** The words "random variable" have been in print since 1914 at least, but for a long time other names were in use too. Andrey Kolmogorov wrote in 1933, in German, "zufällige Größe", a chance quantity. Joseph Doob wrote "chance variable". Later, Doob and William Feller were each writing a large book on probability, and they wanted to use the same name. Feller said that everybody said "random variable", and Doob said that everybody said "chance variable". They tossed for it, and Feller won. So the rule that has no chance in it got its name by chance.
+**A name that was tossed for.** The words "random variable" have been in print since 1914 at least, but for a long time other names were in use too. Andrey Kolmogorov wrote in 1933, in German, "zufällige Größe", a chance quantity. Joseph Doob wrote "chance variable". Later, Doob and William Feller were each writing a large book on probability, and they wanted to use the same name. Feller said that everybody said "random variable", and Doob said that everybody said "chance variable". They tossed for it, and Feller won.
 
 *Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (R)", MacTutor, University of St Andrews, with the words of J. L. Doob from "A Conversation with Joe Doob", Statistical Science, 1997.*

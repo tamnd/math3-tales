@@ -18,12 +18,12 @@ TEXT = {
     'vi': dict(
         W='bà thợ giặt', P='ông chỉnh đàn', G='bà dắt ngỗng', people='hành khách', feet='bàn chân trên ván', stories='câu chuyện', numbers='con số', rule='quy tắc X',
         day='Ngày rút thẻ', rules='Quy tắc đọc thẻ', chance='may rủi: mỗi thẻ 1/8', none='không may rủi: cùng một thẻ, cùng một số',
-        bag='nhiều nhất một hành khách', bagless='nhiều hơn một', flagup='cờ lên: số lẻ', flagdown='cờ xuống: số chẵn', cannot='"nhiều nhất một" nằm ở cả hai chồng',
+        bag='không quá một hành khách', bagless='nhiều hơn một', flagup='cờ lên: số lẻ', flagdown='cờ xuống: số chẵn', cannot='"không quá một" nằm ở cả hai chồng',
         most2='không quá hai', most1='không quá một', exact='đúng hai', take='bỏ đi', gives='=',
-        road=[('Ngày', 'rút một câu chuyện'), ('Quy tắc X', 'cho ra một số'), ('Câu hỏi', 'không quá x?'), ('Túi thẻ', 'các câu chuyện'), ('Biến cố?', 'có hỏi được không'), ('Xác suất', 'cộng các phần')],
+        road=[('Ngày', 'rút một câu chuyện'), ('Quy tắc X', 'cho ra một số'), ('Câu hỏi', 'không quá x?'), ('Túi thẻ', 'các câu chuyện'), ('Biến cố?', 'có hỏi được không?'), ('Xác suất', 'cộng các phần')],
         titles=['Tám tấm thẻ ghi các câu chuyện của chuyến đò trưa, dưới mỗi thẻ là số hành khách', 'Những mũi tên từ tám tấm thẻ tới các số 0, 1, 2 và 3',
                 'Tám tấm thẻ xếp thành hai dãy: theo số hành khách từ 0 đến 3 và theo số bàn chân từ 0 đến 10', 'Ngày rút một tấm thẻ, rồi quy tắc biến tấm thẻ thành số 2',
-                'Bốn trong tám tấm thẻ nằm trong khung mang tên nhiều nhất một hành khách', 'Người lái đò ở bờ bên kia nhìn thấy lá cờ. Bốn tấm thẻ ứng với cờ lên, bốn tấm ứng với cờ xuống',
+                'Bốn trong tám tấm thẻ nằm trong khung mang tên không quá một hành khách', 'Người lái đò ở bờ bên kia nhìn thấy lá cờ. Bốn tấm thẻ ứng với cờ lên, bốn tấm ứng với cờ xuống',
                 'Bảy tấm thẻ không quá hai, bỏ đi bốn tấm không quá một, còn lại ba tấm', 'Sáu bước: ngày, quy tắc, câu hỏi, túi thẻ, biến cố, xác suất']),
 }
 
@@ -110,7 +110,7 @@ def draws(t, num):
     for i, story in enumerate(STORIES):
         if i != 4:
             card(s, story, 30 + (i % 4) * 56, 56 + (i // 4) * 60, 48, 48, k=.76)
-    s.rect(30, 116, 48, 48, 'none', GREY, 1.4, 6)
+    s.path('M30 116H78V164H30Z', stroke=GREY, width=1.6, extra='stroke-dasharray="5 4"')
     s.arrow(262, 116, 318, 116, ORANGE, 3)
     card(s, STORIES[4], 330, 76, 80, 80, k=1.15)
     s.arrow(422, 116, 474, 116, INK, 3)
@@ -138,7 +138,7 @@ def bag(t, num):
 
 def other_shore(t, num):
     s = Sheet(700, 372)
-    s.path('M0 330C160 322 250 322 330 330L330 372H0Z', SAND)
+    s.path('M0 330C80 322 150 322 220 334L230 372H0Z', SAND)
     s.add(ferryman(74, 336, 1.1, 1))
     for top, up, name in ((44, 1, t['flagup']), (194, 0, t['flagdown'])):
         x = 184
