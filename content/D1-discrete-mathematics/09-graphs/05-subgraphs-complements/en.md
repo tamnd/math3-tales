@@ -7,7 +7,7 @@ by: "The author of the thickest book in the map room"
 
 The thickest book in the map room was about bridges that are not there. It lay on a table of its own, because the shelf had given way. "The harbour has a hundred islands and a hundred and fifty bridges," the map clerk explained. "The bridges fit on two pages. My great-aunt wrote down the others."
 
-Every pair of islands without a bridge had an entry in it, and there were $4800$ entries. For a hundred islands have $100\cdot99/2=4950$ pairs, and only $150$ of them have a bridge. The great-aunt had worked on it for thirty years. She had died a contented woman, at the letter W.
+Every pair of islands without a bridge had an entry in it, and there were $4800$ entries. For a hundred islands have $100\cdot99/2=4950$ pairs, and only $150$ of them have a bridge. The great-aunt had worked on it for thirty years, and she had written the last entry on her ninetieth birthday.
 
 This morning two notes lay on top of the book. The first said: Cattisk will be painted and is closed until Friday, please send a map without it. The second came from the ferrymen. By an old rule of the harbour a ferry may run between two islands only if there is no bridge between them, and the ferrymen asked for a map of the ferries that are allowed. Oliver took the first note and Alice took the second. What may one take out of a map? And can one draw what is not there?
 
@@ -46,13 +46,13 @@ This gives a name. A **subgraph** of a graph $G$ has some of the dots of $G$ and
 
 ![Figure 2. Three subgraphs of the same map. What was taken away is dashed and grey.](figs/02-en.svg)
 
-Two kinds are used so often that they have names of their own. If all dots stay and only lines may go, the subgraph is called **spanning**. That is the map for closed bridges, as in the third row of the table. If one chooses the dots and then has to keep each line between them, the subgraph is called **induced**. That is the map for closed islands. If $S$ is the set of the dots that one keeps, one writes $G[S]$. The second row of the table is $G[\{a,b,d,e\}]$. The fourth row is neither of the two, for $d$ and $e$ are missing, and so is $ac$, although $a$ and $c$ are both there.
+Two kinds are used so often that they have names of their own. If all dots stay and only lines may go, the subgraph is called **spanning**. That is the map for closed bridges, as in the third row of the table. If one chooses the dots and then has to keep each line between them, the subgraph is called **induced**. That is the map for closed islands. If $S$ is the set of the dots that one keeps, one writes $G[S]$. The second row of the table is $G[\{a,b,d,e\}]$. The fourth row is neither of the two. It does not have all dots, for $d$ and $e$ are missing. And it does not have every line between its dots, for $ac$ is missing.
 
 ## Two inspectors
 
 Among the old papers Oliver found a quarrel. Four islands $p,q,r,s$ in the north have a bridge between every two, six bridges in all. The town had sent two inspectors with the question: "Does this map contain a ring of four?" The first had written *yes*. The second had written *no*. Each had added a remark about the eyes of the other one.
 
-![Figure 3. The four islands with six bridges. The first inspector drew the ring p, q, r, s in orange. The dashed lines are the bridges that he left out.](figs/03-en.svg)
+![Figure 3. The four islands with six bridges. The first inspector drew the ring p, q, r, s in orange. The dashed grey lines are the bridges that he closed.](figs/03-en.svg)
 
 The first inspector had the bridges in his care. He could close $pr$ and $qs$, and then the ring $p,q,r,s$ was left. The second had the islands in his care. He could close islands, but the bridges between open islands stayed open. With four open islands he always has six bridges, and with three he has three. He never gets a ring of four.
 
@@ -68,11 +68,11 @@ spanning subgraphs. The second decides for each of the four islands. That gives 
 
 Meanwhile Alice had begun with the ferries. She was going to sail out with a notebook and ask on each island. "But we have the map," Oliver said. "It says where the bridges are, so it says where they are not." He was right, and for once nobody had to get wet.
 
-Five dots have $5\cdot4/2=10$ pairs. Five of them have a bridge. The other five are $ad,ae,bd,be,ce$, and there the ferries may run.
+Five dots have $5\cdot4/2=10$ pairs. Five of them have a bridge. The other five are $ad,ae,bd,be,ce$, and there the ferries may run. In Figure 4 the dots stand in a circle, so that no line hides another.
 
 ![Figure 4. On the left the bridges, on the right the ferries. Each pair stands on exactly one of the two maps.](figs/04-en.svg)
 
-The graph on the right is the **complement** of the graph on the left. It has the same dots, and two dots are joined in it exactly when they are not joined in $G$. One writes $\overline G$ and says "G bar". The word means what fills up the rest, and it has nothing to do with a compliment, although the ferrymen were pleased.
+The graph on the right is the **complement** of the graph on the left. It has the same dots, and two dots are joined in it exactly when they are not joined in $G$. One writes $\overline G$ and says "G bar". The word means what fills up the rest.
 
 | Island | Bridges to | Ferries to | Together |
 |---|---|---|---:|
@@ -86,7 +86,7 @@ The last column is no accident. For each island there are four others, and each 
 
 $$m+\overline m=\frac{n(n-1)}2$$
 
-And if one makes the complement of the complement? A pair is joined there if it is not joined in $\overline G$, so if it is joined in $G$. The old map is back. The great-aunt's thick book and the two thin pages therefore say the same thing. This is useful: of two such maps one can keep the one with fewer lines.
+And if one makes the complement of the complement? The pair $ab$ has a line in $G$, so it has none in $\overline G$, so it has one again in the complement of $\overline G$. For $ad$ it goes: none, one, none. The old map is back. The great-aunt's thick book and the two thin pages therefore say the same thing. This is useful: of two such maps one can keep the one with fewer lines.
 
 ## Friends become strangers
 
@@ -94,7 +94,7 @@ The islands $a,b,c$ are all joined to one another. Such a set of dots is called 
 
 This is always so. If every pair in a set is joined in $G$, no pair in it is joined in $\overline G$, and the other way round. So one search does the work of two. The harbour master once needed a crew without quarrels. On his map a line joined two sailors who could not stand each other, and he looked for an independent set. His wife drew the complement, where a line joins two who get on, and looked for a clique. They found the same three men.
 
-A graph with two sides, as in Chapter 9.4, falls apart in this way. If two islands lie on one shore and three on the other, and all six bridges between the shores are there, then the ferries run only along the shores: one ferry on the first and three on the second.
+Take a graph with two sides, as in Chapter 9.4, that has all bridges between the sides. Its complement falls into two pieces. In Figure 5 two islands lie on one shore and three on the other, and all six bridges between the shores are there. So the ferries run only along the shores: one ferry on the first and three on the second.
 
 ![Figure 5. Every bridge from shore to shore is there, so the ferries stay on their own shore.](figs/05-en.svg)
 
@@ -104,7 +104,7 @@ Can a map look like its own complement? Then both have the same number of lines,
 
 ## The road so far
 
-![Figure 7. From the lost island to the map that comes back.](figs/07-en.svg)
+![Figure 7. A graph and its complement share out all the pairs.](figs/07-en.svg)
 
 The painters got their map, the ferrymen got theirs, and the thick book got a new shelf. In front, on the empty page, Alice wrote what she had learned from it.
 
@@ -113,8 +113,8 @@ The painters got their map, the ferrymen got theirs, and the thick book got a ne
 
 | One map shows where the bridges go,
 |     The other where they fail.
-| Where one says yes, the other, no,
-|     And there the ferries sail.
+| And where there is no bridge to show,
+|     The ferries set their sail.
 |
 | Lay one upon the other now,
 |     No pair is left alone.
@@ -122,7 +122,7 @@ The painters got their map, the ferrymen got theirs, and the thick book got a ne
 |     By water or by stone.
 :::
 
-Oliver was still trying small maps, to see what they leave out. He drew a ring of five pins, $1,2,3,4,5$. The missing lines were $13,24,35,14,25$, and on the paper stood a star with five points. "A new map," he said, and reached for a new sheet. Alice counted. Five dots, five lines, two lines at each dot, on the ring and on the star. Is it really a new one?
+Oliver was still trying small maps, to see what they leave out. He drew a ring of five pins, $1,2,3,4,5$. The missing lines were $13,24,35,14,25$, and on the paper stood a star with five points, a **pentagram**. "A new map," he said, and reached for a new sheet. Alice counted. Five dots, five lines, two lines at each dot, on the ring and on the pentagram. Is it really a new one?
 
 ## The mathematical secret
 

@@ -10,30 +10,28 @@ TEXT = {
     'en': dict(
         parts=[('without Cattisk', 'induced'), ('cd is closed', 'spanning'), ('a, b, c without ac', 'neither')],
         bridges='bridges', ferries='ferries', keeps='a path', leaves='what it leaves out', walk='the same, pulled straight', shore=['one shore', 'the other shore'],
-        road=[('Cattisk is gone', 'its bridges go too'), ('Subgraph', 'each line keeps both ends'), ('Two inspectors', 'close lines or close dots'),
-              ('Complement', 'joined where G is not'), ('Two sums', 'a bridge or a ferry'), ('Clique', 'turns independent')],
+        road=[('5 bridges', 'the graph G'), ('5 ferries', 'its complement'), ('5 + 5 = 10', 'each pair exactly once')],
         titles=['Four islands and a bridge from each of Allisk, Borrisk and Dunnisk that ends in the water, where Cattisk was. A cart has gone into the water',
                 'Three subgraphs: the dots a, b, d, e with ab and de; all dots without the line cd; the dots a, b, c with ab and bc',
                 'Four dots p, q, r, s with six lines. The ring pq, qr, rs, sp is orange, the lines pr and qs are dashed',
-                'Two graphs on the dots a, b, c, d, e. On the left ab, ac, bc, cd, de, on the right ad, ae, bd, be, ce, dashed',
-                'Two dots on the left, three on the right, six lines between them. Dashed lines join the two on the left, and every two on the right',
+                'Two graphs on the dots a, b, c, d, e. On the left ab, ac, bc, cd, de, on the right ad, ae, bd, be, ce, in orange',
+                'Two dots on the left, three on the right, six lines between them. Orange lines join the two on the left, and every two on the right',
                 'A path 1, 2, 3, 4 on a square, the three missing lines 13, 14, 24, and the same three lines as a straight path 3, 1, 4, 2',
-                'Six steps from the lost island to the clique']),
+                'Three boxes. 5 bridges in G, 5 ferries in the complement, together 10, each pair once']),
     'vi': dict(
         parts=[('không có Cattisk', 'cảm sinh'), ('đóng cầu cd', 'bao trùm'), ('a, b, c, thiếu ac', 'không loại nào')],
         bridges='cầu', ferries='đò', keeps='một đường đi', leaves='phần nó bỏ trống', walk='phần ấy, kéo thẳng ra', shore=['bên này', 'bên kia'],
-        road=[('Mất đảo Cattisk', 'cầu của đảo cũng đi'), ('Đồ thị con', 'đường giữ đủ hai đầu'), ('Hai ông thanh tra', 'đóng cầu hay đóng đảo'),
-              ('Đồ thị bù', 'nối chỗ G không nối'), ('Hai tổng', 'hoặc cầu, hoặc đò'), ('Clique', 'hóa ra tập độc lập')],
+        road=[('5 cầu', 'đồ thị G'), ('5 tuyến đò', 'đồ thị bù của G'), ('5 + 5 = 10', 'mỗi cặp đúng một lần')],
         titles=['Bốn hòn đảo, và từ Allisk, Borrisk, Dunnisk mỗi đảo một cây cầu cụt giữa nước, ở chỗ trước kia là Cattisk. Một chiếc xe đã lao xuống nước',
                 'Ba đồ thị con: các chấm a, b, d, e với ab và de; đủ các chấm nhưng không có đường cd; các chấm a, b, c với ab và bc',
                 'Bốn chấm p, q, r, s với sáu đường. Vòng pq, qr, rs, sp màu cam, hai đường pr và qs nét đứt',
-                'Hai đồ thị trên các chấm a, b, c, d, e. Bên trái là ab, ac, bc, cd, de, bên phải là ad, ae, bd, be, ce, nét đứt',
-                'Hai chấm bên trái, ba chấm bên phải, sáu đường ở giữa. Nét đứt nối hai chấm bên trái, và nối từng cặp chấm bên phải',
+                'Hai đồ thị trên các chấm a, b, c, d, e. Bên trái là ab, ac, bc, cd, de, bên phải là ad, ae, bd, be, ce, màu cam',
+                'Hai chấm bên trái, ba chấm bên phải, sáu đường ở giữa. Đường màu cam nối hai chấm bên trái, và nối từng cặp chấm bên phải',
                 'Đường đi 1, 2, 3, 4 trên một hình vuông, ba đường còn thiếu 13, 14, 24, và ba đường ấy kéo thẳng thành đường đi 3, 1, 4, 2',
-                'Sáu bước từ hòn đảo bị tẩy đến clique']),
+                'Ba ô. 5 cầu trong G, 5 tuyến đò trong đồ thị bù, cộng lại là 10, mỗi cặp một lần']),
 }
 WATER, LAND, WOOD, PALEGREY = '#cfe3ee', '#dfe8c8', '#a87b4f', '#b9c0c8'
-DASH = '9 7'
+DASH = '6 6'
 
 
 def circle(x, y, r, names, turn=0):
@@ -120,17 +118,17 @@ def inspectors(t, num):
     assert list(at) == list(FOUR)
     for a, b in FULL4:
         ring = a + b not in ('pr', 'qs')
-        s.line(*at[a], *at[b], ORANGE if ring else INK, 6 if ring else 3, '' if ring else DASH)
+        s.line(*at[a], *at[b], ORANGE if ring else PALEGREY, 6 if ring else 3, '' if ring else DASH)
     dots(s, at, 18)
     return s
 
 
 def pair(t, num):
     s = Sheet(700, 300)
-    for x, lines, dash, colour, words in ((175, LINES, '', INK, 'bridges'), (525, FERRIES, DASH, ORANGE, 'ferries')):
+    for x, lines, colour, words in ((175, LINES, INK, 'bridges'), (525, FERRIES, ORANGE, 'ferries')):
         at = circle(x, 135, 100, ISLES)
         for a, b in lines:
-            s.line(*at[a], *at[b], colour, 3.5, dash)
+            s.line(*at[a], *at[b], colour, 3.5)
         dots(s, at, 17)
         s.text(x, 280, f'{t[words]}: {", ".join(lines)}', bold=True)
     return s
@@ -143,7 +141,7 @@ def shores(t, num):
     for a, b in two:
         s.line(*at[a], *at[b], INK, 3)
     for a, b in missing('12345', two):
-        link(s, at[a], at[b], {'12': -32, '34': 22, '45': 22, '35': 80}[a + b], ORANGE, 4, DASH)
+        link(s, at[a], at[b], {'12': -32, '34': 22, '45': 22, '35': 80}[a + b], ORANGE, 4)
     dots(s, at, 17)
     s.text(150, 38, t['shore'][0], bold=True)
     s.text(600, 38, t['shore'][1], bold=True)
@@ -169,7 +167,7 @@ def own(t, num):
 
 
 def road(t, num):
-    s = Sheet(700, 215)
+    s = Sheet(700, 96)
     s.road(t['road'])
     return s
 
