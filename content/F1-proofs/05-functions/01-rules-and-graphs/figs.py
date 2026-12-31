@@ -1,91 +1,150 @@
-"""The pictures of F1 5.1: the cloakroom on Monday, three little lists, the hooks by the button, and the lists on squared paper."""
-from kit import GOLD, GREEN, INK, PAPER, RED, arrow, cat, line, person, save, text
+"""The seven pictures of F1 5.1: a rail of coats, the answers of a list, its arrows and its graph."""
+import sys
+from pathlib import Path
 
-RAIL, WALL, FLOOR = '#8a5a33', '#e9dcc3', '#b08a5b'
-COLS = ['#7a4a3a', '#5b6b4a', '#8a8d92', '#3f5f8f', '#a5562f', '#6b5b8c', '#4a4a55', '#b9975b', '#2f6b5e', '#9b2f3f']
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import COATS, FIRST, HOOKS, LAST, answers
+
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cloak import BROWN, FOG, FUR, GREEN, LOXENN, RED, arrows, coat, rail  # noqa: E402
+
+COLOURS = dict(zip(COATS, [RED, FOG, FUR, GREEN, BROWN], strict=True))
+TEXT = {
+    'en': dict(names=['red', 'grey', 'fur', 'raincoat', 'brown'], shared='two on hook 1', wide='two hooks at once', chair='on no hook',
+               ask='Where does it hang?', hook='hook', none='no answer', good='one answer', two='two answers', coats='coats', hooks='hooks',
+               domain='domain', codomain='codomain', once='meets it once', twice='meets it twice', side=['n', '1'], strip='n strip',
+               road=[('Three doubts', 'fur, raincoat, shared'), ('Ask each coat', 'count the answers'), ('Exactly one', 'at least and at most'),
+                     ('Two boxes', 'questions and answers'), ('Graph', 'one dot in a column'), ('Equal functions', 'the same answers')],
+               titles=['A rail with six hooks: two coats on hook 1, a fur over hooks 3 and 4, a brown coat on hook 6, and a raincoat on a chair. Loxenn, Alice and Oliver stand below',
+                       'Five coats with the answers of the first list: one, one, two, none, one',
+                       'An arrow diagram: red and grey to 1, fur to 3, raincoat to 5, brown to 6. No arrow comes to 2 and 4',
+                       'A grid with five columns for the coats and six rows for the hooks, and one dot in each column',
+                       'Left a curve that opens upwards with three vertical lines, right a circle with a vertical line that meets it twice',
+                       'A square with side n plus 1 cut into a square with side n, two strips and a square with side 1',
+                       'Six steps: three doubts, ask each coat, exactly one, two boxes, graph, equal functions']),
+    'vi': dict(names=['đỏ', 'xám', 'lông', 'áo mưa', 'nâu'], shared='hai áo ở móc 1', wide='chiếm hai móc', chair='không ở móc nào',
+               ask='Áo treo ở đâu?', hook='móc', none='không trả lời', good='một câu trả lời', two='hai câu trả lời', coats='áo', hooks='móc',
+               domain='tập xác định', codomain='tập đích', once='gặp một lần', twice='gặp hai lần', side=['n', '1'], strip='dải n',
+               road=[('Ba điều nghi ngờ', 'áo lông, áo mưa, móc chung'), ('Hỏi từng chiếc áo', 'đếm số câu trả lời'), ('Đúng một', 'ít nhất và nhiều nhất'),
+                     ('Hai chiếc hộp', 'câu hỏi và câu trả lời'), ('Đồ thị', 'mỗi cột một chấm'), ('Hai hàm bằng nhau', 'cùng các câu trả lời')],
+               titles=['Thanh treo có sáu móc: hai chiếc áo ở móc 1, áo lông vắt lên móc 3 và 4, áo nâu ở móc 6, áo mưa trên ghế. Ông Loxenn, Alice và Oliver đứng phía dưới',
+                       'Năm chiếc áo với câu trả lời của danh sách đầu tiên: một, một, hai, không có, một',
+                       'Sơ đồ mũi tên: đỏ và xám tới 1, lông tới 3, áo mưa tới 5, nâu tới 6. Không có mũi tên tới 2 và 4',
+                       'Lưới có năm cột cho các chiếc áo và sáu hàng cho các móc, mỗi cột có một chấm',
+                       'Bên trái là đường cong mở lên trên với ba đường thẳng đứng, bên phải là đường tròn với một đường thẳng đứng gặp nó hai lần',
+                       'Hình vuông cạnh n cộng 1 được cắt thành hình vuông cạnh n, hai dải và hình vuông cạnh 1',
+                       'Sáu bước: ba điều nghi ngờ, hỏi từng chiếc áo, đúng một, hai chiếc hộp, đồ thị, hai hàm bằng nhau']),
+}
 
 
-def hook(x, y, c=INK): return f'<path d="M{x} {y} v7 q0 7 6 7 q6 0 5 -6" fill="none" stroke="{c}" stroke-width="2.6" stroke-linecap="round"/><circle cx="{x}" cy="{y}" r="2.6" fill="{c}"/>'
+def scene(t):
+    s = Sheet(700, 400)
+    xs = [60 + 92 * i for i in range(6)]
+    rail(s, 20, 565, 60, xs, HOOKS)
+    coat(s, xs[0] + 13, 84, FOG)
+    coat(s, xs[0] - 7, 80, RED)
+    s.path(f'M{xs[2] + 3} 79l14 9h54l14 -9', 'none', INK, 3)
+    coat(s, (xs[2] + xs[3]) / 2 + 2, 86, FUR, k=1.15, width=1.5)
+    coat(s, xs[5] + 2, 80, BROWN)
+    s.text(xs[0] + 8, 192, t['shared'], size=15)
+    s.text((xs[2] + xs[3]) / 2, 212, t['wide'], size=15)
+    # the chair with the raincoat
+    s.path('M592 160v150M592 236h70v74M662 236v74', 'none', GREY, 6)
+    s.path('M600 226c10 -22 46 -20 58 -2l8 40c-14 -10 -20 6 -30 -4c-12 8 -26 -6 -38 4z', GREEN, INK, 1.6)
+    s.text(630, 336, t['chair'], size=15)
+    s.add(kit.person(LOXENN, 90, 385, 1.15), kit.person('alice', 330, 385, 1.15, -1, 62), kit.person('oliver', 232, 385, 1.15, 1, 62), kit.cat(470, 385, .85))
+    s.line(20, 385, 680, 385, PALE, 3)
+    return s
 
 
-def coat(x, y, s=1.0, c='#7a4a3a', fur=False, patch=False, turn=0):
-    """A coat; (x, y) is the loop at its collar, from which it hangs. It is about 60 wide and 100 high."""
-    g = f'<path d="M-9 4 L-24 12 L-31 58 L-20 61 L-15 34 L-19 100 H19 L15 34 L20 61 L31 58 L24 12 L9 4 Q0 12 -9 4 Z" fill="{c}" stroke="{INK}" stroke-width="1.8" stroke-linejoin="round"/><path d="M0 10 V100 M-15 34 L-14 26 M15 34 L14 26" stroke="{INK}" stroke-width="1.2" fill="none"/>'
-    g += ''.join(f'<circle cx="5" cy="{v}" r="2.3" fill="{GOLD}" stroke="{INK}" stroke-width=".8"/>' for v in (24, 42, 60, 78))
-    if fur: g += f'<path d="M-13 6 Q-18 16 -9 20 Q-3 24 0 16 Q3 24 9 20 Q18 16 13 6 Q0 18 -13 6 Z" fill="#efe6d2" stroke="{INK}" stroke-width="1.4"/>'
-    if patch: g += f'<rect x="-14" y="66" width="11" height="12" fill="#e0b04a" stroke="{INK}" stroke-width="1.2"/>'
-    return f'<g transform="translate({x} {y}) rotate({turn}) scale({s})">{g}</g>'
+def questions(t):
+    s = Sheet(700, 268)
+    s.text(350, 26, t['ask'], bold=True)
+    for i, (name, n) in enumerate(zip(COATS, answers(FIRST), strict=True)):
+        x = 74 + 138 * i
+        bad = n != 1
+        s.rect(x - 60, 42, 120, 212, '#fdf0e4' if bad else SAND, ORANGE if bad else PALE, 2.4 if bad else 1.5, 10)
+        coat(s, x, 56, COLOURS[name])
+        s.text(x, 164, t['names'][i], bold=True)
+        hooks = sorted(b for a, b in FIRST if a == name)
+        s.text(x, 194, f"{t['hook']} " + ', '.join(map(str, hooks)) if hooks else '?')
+        s.text(x, 234, {0: t['none'], 1: t['good'], 2: t['two']}[n], size=14, bold=bad)
+    return s
 
 
-def director(x, y, s=1.0, look=1, arm=None):
-    """The director of the opera: large, in black, with a red scarf."""
-    g = person(('bernard', dict(h=140, coat='#33343c', hair='#5a4632')), x, y, s, look, arm)
-    return g+f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M-13 -108 Q0 -98 13 -107 L14 -99 Q0 -90 -13 -100 Z M-10 -101 L-17 -62 L-8 -61 L-3 -98 Z" fill="{RED}" stroke="{INK}" stroke-width="1"/></g>'
+def diagram(t):
+    s = Sheet(700, 326)
+    pairs = [(i, HOOKS.index(b)) for i, a in enumerate(COATS) for c, b in LAST if c == a]
+    arrows(s, t['names'], HOOKS, pairs, 170, 530, 56, 38, (t['coats'], t['hooks']), right_y=44)
+    s.text(170, 294, t['domain'], size=15)
+    s.text(530, 312, t['codomain'], size=15)
+    return s
 
 
-def singer(x, y, s=1.0, look=1, arm=None):
-    return person(('nell', dict(h=134, coat='#8a6a4a', hair='#c98a2b')), x, y, s, look, arm)
+def grid(t):
+    s = Sheet(700, 330)
+    x0, y0, u, v = 190, 280, 84, 40
+    for i in range(5):
+        s.rect(x0 + u * i + 14, y0 - 6 * v - 6, u - 28, 6 * v + 6, SAND, r=8)
+        s.text(x0 + u * (i + .5), y0 + 24, t['names'][i])
+    for h in HOOKS:
+        s.line(x0, y0 - v * (h - .5), x0 + 5 * u, y0 - v * (h - .5), PALE, 1.5)
+        s.text(x0 - 16, y0 - v * (h - .5) + 6, h)
+    s.arrow(x0, y0, x0 + 5 * u + 24, y0, GREY, 1.6, head=9)
+    s.arrow(x0, y0, x0, y0 - 6 * v - 26, GREY, 1.6, head=9)
+    s.text(x0 - 60, y0 - 6 * v - 8, t['hooks'], bold=True)
+    s.text(x0 + 5 * u + 34, y0 + 6, t['coats'], bold=True, at='start')
+    for i, name in enumerate(COATS):
+        h = next(b for a, b in LAST if a == name)
+        s.dot(x0 + u * (i + .5), y0 - v * (h - .5), BLUE, 9)
+    return s
 
 
-def rail(x, y, w, n, letter=None):
-    g = f'<rect x="{x}" y="{y-7}" width="{w}" height="12" rx="3" fill="{RAIL}" stroke="{INK}" stroke-width="1.6"/>'
-    if letter: g += f'<circle cx="{x-15}" cy="{y}" r="13" fill="{PAPER}" stroke="{INK}" stroke-width="1.6"/>'+text(x-15, y+6, letter, 17)
-    return g+''.join(hook(x+w*(i+.5)/n, y+3) for i in range(n))
+def lines(t, num):
+    s = Sheet(700, 340)
+    p = s.plane(170, 270, 34, (-3, 3), (0, 6), names=('x', ''), num=num)
+    s.curve([p(x / 20, (x / 20) ** 2 * .7) for x in range(-58, 59)])
+    for x in (-2, 1, 2):
+        s.line(*p(x, 0), *p(x, 6.2), ORANGE, 2, '7 5')
+        s.dot(*p(x, .7 * x * x), ORANGE, 6)
+    s.text(170, 326, t['once'], bold=True)
+    q = s.plane(510, 170, 24, (-5, 5), (-5, 5), names=('x', ''), numbers=False)
+    s.ring(510, 170, 120, colour=BLUE, width=2.5, dash='')
+    s.line(*q(3, -5.4), *q(3, 5.4), ORANGE, 2, '7 5')
+    for y in (4, -4):
+        s.dot(*q(3, y), ORANGE, 6)
+        s.text(q(3, y)[0] + 12, q(3, y)[1] + (-6 if y > 0 else 18), num(y), at='start', bold=True)
+    s.text(q(3, 0)[0] + 10, 190, '3', at='start')
+    s.text(510, 326, t['twice'], bold=True)
+    return s
 
 
-if __name__ == '__main__':
-    # ---- 1: Monday morning
-    b = [f'<rect width="760" height="430" fill="{WALL}"/><rect y="318" width="760" height="112" fill="{FLOOR}"/>']
-    b += [f'<path d="M0 {y} H760" stroke="#96713f" stroke-width="1.4"/>' for y in (350, 388)]
-    b += [f'<rect x="330" y="40" width="100" height="278" fill="{RAIL}" stroke="{INK}" stroke-width="2.4"/><rect x="342" y="54" width="76" height="252" fill="none" stroke="#5f4526" stroke-width="2"/><rect x="352" y="96" width="56" height="42" fill="{PAPER}" stroke="{INK}" stroke-width="1.5"/><path d="M359 108 H400 M359 117 H396 M359 126 H384" stroke="#8b8476" stroke-width="2.4"/><circle cx="380" cy="96" r="3" fill="{RED}"/>']
-    for x, w, n, L, on in ((46, 268, 8, 'A', 6), (474, 268, 8, 'M', 4), (46, 268, 8, 'B', 0), (474, 268, 8, 'L', 0)):
-        y = 44 if L in 'AM' else 186
-        b.append(rail(x, y, w, n, L))
-        for i in range(on):
-            k = i if L == 'A' else n-1-i
-            if L == 'M' or i != 9: b.append(coat(x+w*(k+.5)/n+4, y+13, .98 if L == 'A' else .98, COLS[(i*3+(0 if L == 'A' else 2)) % 10], fur=(L == 'A' and i == 4), turn=(-2 if i % 2 else 2)))
-    b += [coat(300, 372, .95, COLS[4], turn=70), coat(462, 366, .95, COLS[8], turn=-72), coat(330, 330, 1.0, COLS[5], turn=48), coat(430, 326, 1.0, COLS[0], turn=-50), coat(380, 300, 1.05, COLS[7], turn=8), coat(350, 338, .9, COLS[9], patch=True, turn=28), coat(412, 336, .95, COLS[2], turn=-20)]
-    b += [person('oliver', 176, 396, 1.12, -1, 66), coat(140, 268, .72, COLS[1]), person('alice', 590, 398, 1.12, 1, 38), coat(652, 262, .72, COLS[6]), cat(382, 330, .86)]
-    b += [f'<g transform="rotate(-6 236 372)"><rect x="216" y="344" width="44" height="58" fill="{PAPER}" stroke="{INK}" stroke-width="1.6"/>'+''.join(f'<path d="M222 {v} H{252-(v % 3)*4}" stroke="#8b8476" stroke-width="2"/>' for v in (354, 363, 372, 381, 390))+'</g>', f'<g transform="rotate(6 530 374)"><rect x="508" y="346" width="44" height="58" fill="{PAPER}" stroke="{INK}" stroke-width="1.6"/>'+''.join(f'<path d="M514 {v} H{544-(v % 3)*4}" stroke="#8b8476" stroke-width="2"/>' for v in (356, 365, 374, 383, 392))+'</g>']
-    save('1-cloakroom.svg', 760, 430, b, 'A cloakroom with rails of hooks. In the middle lies a hill of coats with the cat on top. On the left Oliver hangs coats on rail A, on the right Alice hangs coats on rail M, and each of them has a list. A small note is pinned to the door')
+def square(t):
+    s = Sheet(700, 300)
+    x, y, a, b = 240, 36, 170, 50
+    s.rect(x, y, a, a, SAND, INK, 2)
+    s.rect(x + a, y, b, a, '#cfe0f2', INK, 2)
+    s.rect(x, y + a, a, b, '#cfe0f2', INK, 2)
+    s.rect(x + a, y + a, b, b, '#fbe3cc', INK, 2)
+    s.text(x + a / 2, y + a / 2 + 6, 'n · n', size=20)
+    s.text(x + a + b / 2, y + a / 2 + 6, 'n')
+    s.text(x + a / 2, y + a + b / 2 + 6, 'n')
+    s.text(x + a + b / 2, y + a + b / 2 + 6, '1')
+    s.size(x - 20, y, x - 20, y + a)
+    s.text(x - 40, y + a / 2 + 6, 'n')
+    s.size(x - 20, y + a, x - 20, y + a + b)
+    s.text(x - 40, y + a + b / 2 + 6, '1')
+    s.size(x + a + b + 20, y, x + a + b + 20, y + a + b, 'n + 1')
+    s.text(x + (a + b) / 2, y + a + b + 34, '(n + 1)² = n² + n + n + 1', size=18)
+    return s
 
-    # ---- 2: three little lists
-    LISTS = [{(1, 2), (2, 1), (2, 3), (3, 4), (4, 3)}, {(1, 2), (2, 1), (4, 3)}, {(1, 2), (2, 2), (3, 4), (4, 1)}]
-    C4 = [COLS[3], COLS[9], COLS[8], COLS[7]]
-    b = [f'<rect width="760" height="330" fill="{WALL}"/>']
-    for k, L in enumerate(LISTS):
-        x = 14+k*248; b.append(f'<rect x="{x}" y="14" width="236" height="302" rx="6" fill="{PAPER}" stroke="{INK}" stroke-width="1.6"/>')
-        px = lambda i: x+34+(i-1)*56
-        b += [coat(px(i), 34, .8, C4[i-1]) for i in range(1, 5)]
-        b.append(f'<rect x="{x+12}" y="262" width="212" height="10" rx="3" fill="{RAIL}" stroke="{INK}" stroke-width="1.4"/>')
-        b += [hook(px(i)-2, 272)+text(px(i), 308, 'ABCD'[i-1], 17) for i in range(1, 5)]
-        b += [arrow(px(i), 124, px(j)+(0 if sum(q == j for _, q in L) < 2 else (i-1.5)*9), 256, INK, 2.8, 12) for i, j in sorted(L)]
-    save('2-three.svg', 760, 330, b, 'Three sheets of paper, each with four coats at the top and four hooks A to D below. On the first sheet two arrows go out from the second coat. On the second sheet no arrow goes out from the third coat. On the third sheet two arrows come in at hook B and none at hook C')
 
-    # ---- 3: by the button
-    b = [f'<rect width="760" height="430" fill="{WALL}"/><rect y="336" width="760" height="94" fill="{FLOOR}"/>', rail(52, 62, 690, 8, 'C')]
-    at = lambda i: 52+690*(i+.5)/8+4
-    for i, c, n in ((0, COLS[2], 1), (1, COLS[4], 2), (3, COLS[1], 3), (4, '#2f3036', 14), (6, COLS[3], 1)):
-        for j in range(n): b.append(coat(at(i)+(j-(n-1)/2)*(5.2 if n > 5 else 7), 76+(j % 3)*3, 1.25, c if n < 14 else ['#2f3036', '#46474f', '#3a3b43'][j % 3], fur=(i == 6), turn=(j-(n-1)/2)*(1.5 if n > 5 else 3)))
-    b += [f'<rect x="0" y="318" width="250" height="20" fill="{RAIL}" stroke="{INK}" stroke-width="1.8"/><rect x="0" y="338" width="250" height="92" fill="#a06c3f" stroke="{INK}" stroke-width="1.8"/>']
-    b += [f'<circle cx="{26+k*25}" cy="{309}" r="8" fill="{["#2f2f33", GOLD, "#cfe3ea", "#a0703c", "#f3efe2", "#9b2f3f", "#3f5f8f", "#7c8a5a"][k]}" stroke="{INK}" stroke-width="1.4"/><circle cx="{24+k*25}" cy="308" r="1.2" fill="{INK}"/><circle cx="{28+k*25}" cy="310" r="1.2" fill="{INK}"/>' for k in range(8)]
-    b += [person('oliver', 330, 412, 1.12, 1, 48), person('alice', 640, 414, 1.12, -1, 50), cat(560, 410, .95, look=-1)]
-    save('3-buttons.svg', 760, 430, b, 'A rail with eight hooks. On one hook hang fourteen dark coats on top of each other, on others one, two or three, and three hooks are empty. On the counter lies a row of buttons, one of each kind. Oliver and Alice look up at the coats')
+def draw(lang, t, num):
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    for i, (sheet, title) in enumerate(zip((scene(t), questions(t), diagram(t), grid(t), lines(t, num), square(t), s), t['titles'], strict=True), 1):
+        sheet.save(f'{i:02d}', lang, title)
 
-    # ---- 4: the lists on squared paper
-    b = [f'<rect width="760" height="318" fill="{WALL}"/>']
-    for k, L in enumerate(LISTS):
-        x, y, u = 52+k*248, 24, 46; bad = [i for i in range(1, 5) if sum(a == i for a, _ in L) != 1]
-        b.append(f'<rect x="{x-38}" y="12" width="236" height="296" rx="6" fill="{PAPER}" stroke="{INK}" stroke-width="1.6"/>')
-        b += [f'<rect x="{x+(i-1)*u}" y="{y}" width="{u}" height="{4*u}" fill="#f6cdbb"/>' for i in bad]
-        b += [line(x+i*u, y, x+i*u, y+4*u, '#a9a08c', 1.4)+line(x, y+i*u, x+4*u, y+i*u, '#a9a08c', 1.4) for i in range(5)]
-        b += [text(x-18, y+(4-j)*u+u/2+6, 'ABCD'[j-1], 17) for j in range(1, 5)]+[coat(x+(i-.5)*u, y+4*u+8, .56, C4[i-1]) for i in range(1, 5)]
-        for i, j in L: cx, cy = x+(i-.5)*u, y+(4-j+.5)*u; b.append(line(cx-10, cy-10, cx+10, cy+10, INK, 4)+line(cx+10, cy-10, cx-10, cy+10, INK, 4))
-        b.append(f'<path d="M{x+80} 288 l8 9 l16 -20" fill="none" stroke="{GREEN}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>' if not bad else line(x+82, 279, x+100, 297, RED, 5)+line(x+100, 279, x+82, 297, RED, 5))
-    save('4-graph.svg', 760, 318, b, 'Three tables with four columns for the coats and four rows for the hooks. In the first table the second column has two crosses, in the second table the third column has none. These columns are coloured. In the third table each column has exactly one cross, and below it is a tick')
 
-    # ---- the play, standing still
-    b = [f'<rect width="420" height="236" fill="{WALL}"/><rect x="40" y="170" width="340" height="10" rx="3" fill="{RAIL}" stroke="{INK}" stroke-width="1.4"/>']
-    b += [coat(50+80*i, 16, .72, COLS[(3, 9, 8, 7, 5)[i]]) for i in range(5)]+[hook(88+80*j, 180)+text(90+80*j, 222, 'ABCD'[j], 18) for j in range(4)]
-    b += [arrow(50+80*i, 98, 90+80*j+d, 164, INK, 2.8, 11) for i, j, d in ((0, 0, -4), (1, 2, -8), (2, 0, 8), (4, 2, 10))]
-    save('play-still.svg', 420, 236, b, 'Five coats at the top and four hooks A to D below. Arrows go from four of the coats to hooks, two of them to the same hook. From one coat no arrow goes out')
+both(draw, TEXT)
