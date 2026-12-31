@@ -1,5 +1,5 @@
 """The numbers of P1 6.6: a thousand visits, four curves beside them, and evenings that a computer made up. Time is counted in minutes."""
-from math import comb, erf, exp, factorial, log, prod, sqrt, tan, pi
+from math import comb, erf, exp, factorial, log, pi, prod, sqrt, tan
 from random import Random
 
 MEAN, SD, LATE = 45, 15, 90

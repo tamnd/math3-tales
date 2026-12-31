@@ -1,5 +1,5 @@
 """The numbers of P1 6.3: cups that are poured by eye, 200 millilitres on average, with the standard deviation 8 millilitres."""
-from math import erf, erfc, exp, log10, pi, sqrt
+from math import erfc, exp, log10, pi, sqrt
 from random import Random
 
 MU, SIGMA, RIM = 200, 8, 220

@@ -15,7 +15,7 @@ Tối nào có nhạc, ba mươi người khách đến lúc bảy rưỡi. Ai n
 
 Ông thanh tra trải danh sách ra bàn, xếp một nghìn lượt khách vào từng nhóm rộng 15 phút. Người ta vẽ các nhóm thành cột, và *diện tích* của cột là tỉ lệ khách trong nhóm. Hình vẽ như thế gọi là **biểu đồ tần suất** (tiếng Anh là histogram). Mật độ cũng có diện tích, nên ta đem nó ướm vào các cột được. (Danh sách này do máy tính tạo ra, số khởi đầu là 5.)
 
-Chương này có bốn đường cong để mời. Đường nào cũng chỉnh được cho kỳ vọng bằng 45, và ba đường chỉnh được cả độ lệch chuẩn cho bằng 15. Khi ấy đường phẳng chạy từ 19 đến 71 phút. Ngọn đồi là $\mathcal N(45;\ 15^2)$. Phân phối gamma có kỳ vọng $\frac r\lambda$ và phương sai $\frac r{\lambda^2}$. Lấy 45 chia cho 225 thì được $\lambda=\frac15$, rồi $r=9$. Với ngọn đèn chỉ có một con số để chọn, và khi kỳ vọng là 45 thì độ lệch chuẩn cũng là 45.
+Chương này có bốn đường cong để mời. Đường nào cũng chỉnh được cho kỳ vọng bằng 45, và ba đường chỉnh được cả độ lệch chuẩn cho bằng 15. Khi ấy đường phẳng chạy từ 19 đến 71 phút. Ngọn đồi là $N(45;\ 15^2)$. Phân phối gamma có kỳ vọng $\frac r\lambda$ và phương sai $\frac r{\lambda^2}$. Lấy 45 chia cho 225 thì được $\lambda=\frac15$, rồi $r=9$. Với ngọn đèn chỉ có một con số để chọn, và khi kỳ vọng là 45 thì độ lệch chuẩn cũng là 45.
 
 | Số phút | đến 15 | đến 30 | đến 45 | đến 60 | đến 75 | đến 90 | trên 90 |
 |---|---:|---:|---:|---:|---:|---:|---:|

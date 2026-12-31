@@ -1,6 +1,6 @@
 """The seven pictures of P1 6.3, drawn from the hill and the list of cups in sums.py."""
 import kit
-from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
 from sums import EDGES, FOUND, MU, SIGMA, hill
 
 GREEN, WALL, TEA = '#398d76', '#eef2ea', '#c98b3c'
@@ -165,7 +165,7 @@ def hands(t, num):
     s.poly([(x(110), y)] + pts + [(x(240), y)], '#f7dcc0', opacity=.7)
     s.curve(pts, ORANGE, 3.5)
     wide = [(x(108 + k), y - high * hill((108 + k - 175) / 26.25) / 26.25) for k in range(136)]
-    for a, b, c in zip(wide[::3], wide[1::3], wide[2::3], strict=False):
+    for a, _b, c in zip(wide[::3], wide[1::3], wide[2::3], strict=False):
         s.line(*a, *c, BLUE, 2.5)
     s.text(x(150), 50, t['two'][0], size=16, bold=True)
     s.text(x(200), 50, t['two'][1], size=16, bold=True)

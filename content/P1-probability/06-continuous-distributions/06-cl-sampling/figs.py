@@ -93,7 +93,7 @@ def four(t, num):
 def late(t, num):
     s = Sheet(700, 350)
     x, y, high = lambda v: 60 + (v - 85) * 17, 292, 40 * HIGH
-    for g, colour, fill in ((gamma, ORANGE, '#f3b98a'), (hill, BLUE, '#a9cbe8')):
+    for g, fill in ((gamma, '#f3b98a'), (hill, '#a9cbe8')):
         s.poly([(x(LATE), y)] + path(x, y, high, g, LATE, 120) + [(x(120), y)], fill)
     for g, colour in ((gamma, ORANGE), (hill, BLUE)):
         s.curve(path(x, y, high, g, 85, 120), colour, 3.5)

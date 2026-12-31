@@ -15,7 +15,7 @@ On the evening with music thirty guests come at half past seven. A guest who sta
 
 The inspector laid the list on the table and sorted the thousand visits into classes of 15 minutes. One draws them as bars, and the *area* of a bar is the share of its guests. Such a picture is called a **histogram**. A density has areas too, and so one can hold it beside the bars. (A computer made this list, with the start number 5.)
 
-This chapter has four curves to offer. Each of them can be set to the mean 45, and three of them also to the standard deviation 15. The flat one then runs from 19 to 71 minutes. The hill is $\mathcal N(45,\,15^2)$. The gamma law has the mean $\frac r\lambda$ and the variance $\frac r{\lambda^2}$. Divide 45 by 225, and one gets $\lambda=\frac15$, and then $r=9$. For the lamp there is only one number to choose, and with the mean 45 its standard deviation is 45 as well.
+This chapter has four curves to offer. Each of them can be set to the mean 45, and three of them also to the standard deviation 15. The flat one then runs from 19 to 71 minutes. The hill is $N(45,\,15^2)$. The gamma law has the mean $\frac r\lambda$ and the variance $\frac r{\lambda^2}$. Divide 45 by 225, and one gets $\lambda=\frac15$, and then $r=9$. For the lamp there is only one number to choose, and with the mean 45 its standard deviation is 45 as well.
 
 | Minutes | to 15 | to 30 | to 45 | to 60 | to 75 | to 90 | over 90 |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -127,7 +127,7 @@ But look at the second row. The computer made no mistake there. With a million e
 | Go to the curve, that is, go right,
 |     Then down, and that is all.
 |
-| Ten thousand guests came in like this
+| So thirty thousand came like this
 |     Who never drank a cup,
 | And if the curve was drawn amiss,
 |     They will not make it up.
