@@ -7,7 +7,7 @@ STONE = '#cfc8b8'
 MASON = ('edmund', dict(coat='#7d6a55', hair='#8f8f8f', h=134))
 TEXT = {
     'en': dict(
-        wall='old wall', gate='gate', rock='rock', long='long cord', short='short cord', out='sticks out', cat='for the cat', cut='cut here',
+        wall='old wall', gate='gate', rock='rock', long='long cord', short='short cord', out='sticks out', cat='for the cat', off='cut off, for the cat', cut='cut here',
         start='start', after='after cut', keep='Alice keeps', good='keep 3 and 2', bad='keep 8 and 2', fits=['rod 1 fits both', 'rod 2 fits both, but not 3'],
         half='half', cases=['The short cord is at most half', 'The short cord is more than half'], rest='remainder',
         boxes=['8.2: sums and differences', 'fits both, so fits what sticks out', '8.3: one remainder', 'smaller than the short cord', 'The same rods', 'with each step, down and up', 'It stops',
@@ -20,7 +20,7 @@ TEXT = {
                 'Two long cords. In both cases the remainder ends before the half of the long cord',
                 'A map: from 8.2 comes that the rods stay the same, from 8.3 that it stops and that it is quick, and the first two lead to the answer']),
     'vi': dict(
-        wall='tường cũ', gate='cổng', rock='vách núi', long='sợi dài', short='sợi ngắn', out='thừa ra', cat='phần của mèo', cut='cắt ở đây',
+        wall='tường cũ', gate='cổng', rock='vách núi', long='sợi dài', short='sợi ngắn', out='thừa ra', cat='phần của mèo', off='cắt ra cho mèo', cut='cắt ở đây',
         start='lúc đầu', after='sau nhát', keep='Alice giữ', good='giữ 3 và 2', bad='giữ 8 và 2', fits=['thước 1 vừa cả hai', 'thước 2 vừa cả hai, nhưng không vừa 3'],
         half='một nửa', cases=['Sợi ngắn không quá nửa sợi dài', 'Sợi ngắn dài quá nửa sợi dài'], rest='số dư',
         boxes=['8.2: tổng và hiệu', 'vừa cả hai thì vừa mẩu thừa', '8.3: có đúng một số dư', 'nhỏ hơn sợi ngắn', 'Thước vẫn y nguyên', 'qua mỗi bước, xuống và lên', 'Phải dừng',
@@ -94,8 +94,9 @@ def first(t, num):
     s.text(x - 14, 232, t['short'], at='end')
     cord(s, x, 178, b, words=RIGHT)
     cord(s, x, 214, a - b, ORANGE, .55, LEFT - RIGHT)
-    cord(s, x + 130, 252, b, GREY, .25, RIGHT)
-    s.text(x + 118, 269, t['cat'], at='end', size=15)
+    s.line(8, 246, 692, 246, PALE, 1)
+    cord(s, x + 130, 262, b, GREY, .25, RIGHT)
+    s.text(x + 118, 279, t['off'], at='end', size=15)
     return s
 
 

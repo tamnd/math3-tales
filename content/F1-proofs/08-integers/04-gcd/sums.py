@@ -54,4 +54,4 @@ if __name__ == '__main__':
             assert rods(a, b) == rods(gcd(a, b))
             if a > b:
                 assert len(lines) <= 5 * len(str(b))
-    assert 10**50 < 2**167 and 2 * 167 == 334
+    assert 10 < 2**4 and 10**50 < 2 ** (4 * 50) == 2**200 and 2 * 200 == 400

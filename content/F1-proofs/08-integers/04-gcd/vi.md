@@ -5,7 +5,7 @@ quote: "Thất lạc 414 đốt dây còn tốt. Ai nhặt được, xin vui lò
 by: "Mẩu giấy ghim cạnh ổ của con mèo"
 ---
 
-Cái cổng mới của bác thợ đá ai cũng khen, chỉ phải tội hai bên cổng còn hai chỗ trống. Bên trái, từ bức tường cũ đến cột cổng, tường thiếu mất $252$ đốt. Bên phải, từ cột kia đến vách núi, thiếu $198$ đốt. Bác muốn lấp cả hai chỗ bằng những viên đá dài như nhau, mà phải là viên nguyên, vì viên nào để đến phút chót mới cắt thì y như rằng cắt nhầm phía. Đá lại phải càng dài càng tốt. Mỗi mạch nối giữa hai viên đều tốn vôi, và gió cứ nhằm mạch nối mà chui vào.
+Cái cổng mới của bác thợ đá ai cũng khen, chỉ phải tội hai bên cổng còn hai chỗ trống. Bên trái, từ bức tường cũ đến cột cổng, tường thiếu mất $252$ đốt. Bên phải, từ cột kia đến vách núi, thiếu $198$ đốt. Bác muốn lấp cả hai chỗ bằng những viên đá dài như nhau, mà phải là viên nguyên, vì viên nào để đến phút chót mới cắt thì y như rằng cắt nhầm phía. Đá lại phải càng dài càng tốt. Mỗi mạch nối giữa hai viên đều tốn vôi, và gió cứ nhằm mạch nối mà chui vào. Khi tính, bác bỏ qua các mạch nối, vì bác đẽo viên nào cũng ngắn hơn thước một tí.
 
 "Thước số 1 thì vừa cả hai chỗ đấy," bác nói. "Nhưng tường xây bằng đá dài một đốt, người ta gọi là đống sỏi."
 
@@ -19,9 +19,9 @@ Oliver biết cách. Cứ thử hết là ra. Thước dài hơn $198$ đốt th
 **Danh sách của Oliver**
 
 | Thử từ thước một, thước hai,
-| Chín mươi chín chiếc, miệt mài chưa ngơi.
+| Chín mươi chín thước, miệt mài chưa ngơi.
 | Chín mươi chín nữa đứng mời.
-| Đo xong chiếc cuối, mặt trời lặn lâu.
+| Đo xong thước cuối, mặt trời lặn lâu.
 :::
 
 ## Mẩu dây thừa ra
@@ -30,13 +30,13 @@ Alice không động đến cây thước nào. Cô bé căng một sợi dây n
 
 Cô chưa biết cây thước cần tìm dài bao nhiêu. Nhưng cô biết được một điều về cây thước ấy. Thước nào vừa cả hai sợi thì cũng vừa phần hơn của sợi dài so với sợi ngắn, như ta đã thấy ở truyện 8.2. Nghĩa là **thước ấy vừa mẩu thừa ra**. Đi ngược lại cũng được. Thước nào vừa sợi ngắn và vừa mẩu thừa thì vừa cả hai khi nối chúng lại, mà nối lại thì chính là sợi dài.
 
-Vậy những cây thước vừa cả $252$ và $198$ cũng chính là những cây vừa cả $198$ và $54$. Không cây nào rơi mất, không cây nào lọt thêm. Sợi dài biết gì đã kể ra hết. Alice cắt sợi dài ở đúng chỗ sợi ngắn kết thúc, giữ lại mẩu $54$ đốt và thả khúc kia xuống.
+Vậy những cây thước vừa cả $252$ lẫn $198$ cũng chính là những cây vừa cả $198$ lẫn $54$. Không cần đến sợi dài nữa. Alice cắt sợi ấy ở đúng chỗ sợi ngắn kết thúc, giữ lại mẩu $54$ đốt và thả khúc kia xuống.
 
 ![Hình 2. Nhát cắt đầu tiên. Những thước vừa hai sợi ở trên cũng là những thước vừa hai sợi ở dưới.](figs/02-vi.svg)
 
 Khúc dây chưa kịp chạm cỏ thì con mèo Euclid đã đớp lấy, tha về ổ.
 
-Bây giờ câu hỏi vẫn y như cũ, chỉ có dây là ngắn hơn. Thế là Alice làm lại như vừa rồi: đặt sợi dài cạnh sợi ngắn, cắt, giữ sợi ngắn và mẩu thừa ra.
+Bây giờ câu hỏi vẫn y như cũ, chỉ có dây là ngắn hơn. Thế là Alice làm lại như vừa rồi: đặt sợi dài cạnh sợi ngắn, cắt, giữ sợi ngắn và mẩu thừa ra. Ở nhát thứ hai, mẩu thừa $144$ dài hơn sợi ngắn $54$. Vậy sang dòng sau, nó thành sợi dài.
 
 | Nhát cắt | Sợi dài | Sợi ngắn | Mẩu thừa | Phần của mèo |
 |---:|---:|---:|---:|---:|
@@ -49,13 +49,13 @@ Bây giờ câu hỏi vẫn y như cũ, chỉ có dây là ngắn hơn. Thế l�
 
 Sau sáu nhát, trong tay cô là hai sợi dây cùng dài $18$ đốt, chẳng còn mẩu nào thừa ra. Thước dài nhất vừa cả hai sợi ấy là cây nào? Là chính cây $18$. Và vì qua mỗi nhát cắt, những cây thước vừa được vẫn y nguyên, $18$ cũng là cây dài nhất cho hai chỗ trống bên cổng.
 
-Số chia hết cả $a$ và $b$ gọi là **ước chung** của hai số ấy. Số lớn nhất trong các ước chung gọi là **ước chung lớn nhất**, viết là $\gcd(a,b)$. Vậy $\gcd(252,198)=18$. Cách làm bằng kéo có tên là **thuật toán Euclid**, theo tên người đã chép nó lại khoảng $2300$ năm trước. Con mèo trùng tên với ông, và đinh ninh rằng ông được đặt tên theo mình.
+Số chia hết cả $a$ lẫn $b$ gọi là **ước chung** của hai số ấy. Số lớn nhất trong các ước chung gọi là **ước chung lớn nhất**, ở trường viết tắt là ƯCLN, còn ở đây viết là $\gcd(a,b)$. Vậy $\gcd(252,198)=18$. Cách làm bằng kéo có tên là **thuật toán Euclid**, theo tên người đã chép nó lại khoảng $2300$ năm trước. Con mèo trùng tên với ông, và đinh ninh rằng ông được đặt tên theo mình.
 
 ![Hình 3. Cả sáu nhát cắt. Màu xanh là phần Alice giữ, màu xám là phần của mèo.](figs/03-vi.svg)
 
 ## Một lý do, hai nửa
 
-Lý do vừa rồi đáng được xem lại cho kỹ, vì nó gồm hai nửa, mỗi nửa lo một việc.
+Lý do vừa rồi gồm hai nửa, mỗi nửa lo một việc.
 
 **Lượt đi xuống** không để rơi mất cây nào. Thước vừa cả hai chỗ trống thì vừa mẩu tiếp theo, rồi vừa mẩu sau nữa, xuống tới $18$. Mà thước vừa $18$ thì không dài quá $18$. Vậy không có thước nào dài hơn $18$ mà vừa cả hai chỗ trống. Nhưng bản thân cây $18$ có vừa không? Nửa này chưa trả lời.
 
@@ -63,7 +63,7 @@ Lý do vừa rồi đáng được xem lại cho kỹ, vì nó gồm hai nửa, 
 
 ![Hình 4. Lượt đi lên. Thước 18 vừa hai sợi cuối, nên vừa mọi sợi mà từ đó chúng được cắt ra.](figs/04-vi.svg)
 
-Đến trưa, giáo sư Abel ghé qua và cho mọi người thấy chuyện gì xảy ra khi giữ nhầm dây. Ông có hai sợi, $8$ đốt và $3$ đốt. Ông cắt đi $3$ đốt hai lần, còn $2$. Rồi ông làm tiếp với $8$ và $2$, vì ông đâm ra quyến luyến sợi dài. Thước số 2 vừa cả hai, và ông tưởng đó là đáp số. Nhưng thước số 2 đâu có vừa sợi $3$. Phải làm tiếp với $3$ và $2$, tức là sợi ngắn và mẩu thừa, và khi ấy chỉ có thước số 1 là vừa. Lượt đi lên cần đến sợi ngắn, vì thiếu nó thì không ai nối lại được sợi dài.
+Đến trưa, giáo sư Abel ghé qua và cũng muốn thử. Ông lấy hai sợi, $8$ đốt và $3$ đốt. Ông cắt đi $3$ đốt hai lần, còn $2$. Rồi ông làm tiếp với $8$ và $2$, vì ông đâm ra quyến luyến sợi dài, sợi tốt nhất, bỏ đi thì tiếc. Thước số 2 vừa cả hai, và ông tưởng đó là đáp số. Nhưng thước số 2 đâu có vừa sợi $3$. Phải làm tiếp với $3$ và $2$, tức là sợi ngắn và mẩu thừa, và khi ấy chỉ có thước số 1 là vừa. Lượt đi lên cần đến sợi ngắn, vì thiếu nó thì không ai nối lại được sợi dài.
 
 ![Hình 5. Cắt xong phải giữ sợi ngắn. Giữ sợi dài là quên mất số 3.](figs/05-vi.svg)
 
@@ -90,37 +90,39 @@ Số dư luôn **ngắn hơn một nửa sợi dài**. Có hai trường hợp. 
 
 ![Hình 6. Hai trường hợp. Số dư màu cam không bao giờ chạm tới điểm giữa của sợi dài.](figs/06-vi.svg)
 
-Số dư ở dòng này sẽ là sợi dài ở hai dòng sau. Vậy cứ qua hai phép chia, sợi dài còn chưa đến một nửa. Số có $50$ chữ số thì nhỏ hơn $10^{50}$, mà $10^{50}$ lại nhỏ hơn $2^{167}$. Chia đôi $167$ lần thì còn lại chưa đến $1$, và số nguyên không âm nhỏ hơn $1$ chỉ có $0$. Vậy nhiều nhất $2\cdot167=334$ phép chia là đủ. Máy tính làm xong trước khi bạn kịp đọc hết mấy chữ "ước chung lớn nhất".
+Giờ ta theo dõi số dư $54$ trong bảng ở trên. Nó sinh ra ở dòng một, nơi sợi dài là $252$. Ở dòng hai nó là sợi ngắn, đến dòng ba nó là sợi dài. Lúc nào cũng thế: số dư ở dòng này, xuống thêm hai dòng, sẽ thành sợi dài. Vậy cứ qua hai phép chia, sợi dài còn chưa đến một nửa.
+
+Một số có $50$ chữ số thì chia đôi được mấy lần? Số ấy nhỏ hơn $10^{50}$. Vì $10$ nhỏ hơn $16=2^4$, nên $10^{50}$ nhỏ hơn $2^{4\cdot50}=2^{200}$. Chia đôi $200$ lần thì còn lại chưa đến $1$, mà số nguyên không âm nhỏ hơn $1$ chỉ có $0$. Vậy nhiều nhất $2\cdot200=400$ phép chia là đủ. Máy tính làm xong trước khi bạn kịp đọc hết mấy chữ "ước chung lớn nhất".
 
 Rút gọn phân số cũng là việc ấy. Với $\frac{198}{252}$, ta tìm cây thước dài nhất vừa cả tử lẫn mẫu. Đó là $18$, và vì $198=11\cdot18$, $252=14\cdot18$, phân số bằng $\frac{11}{14}$. Với bức tường thì đó là $11$ viên bên phải và $14$ viên bên trái, mỗi hàng $25$ viên.
 
-Chiều tối, Oliver mang về hai danh sách. Các thước $1,2,3,6,9$ và $18$ có mặt trong cả hai. Cây dài nhất là $18$, điều mà Alice đã biết từ sáng. Còn con mèo thì đang ngủ trên đống lý do.
+Chiều tối, Oliver mang về hai danh sách. Các thước $1,2,3,6,9$ và $18$ có mặt trong cả hai. Cây dài nhất là $18$, điều mà Alice đã biết từ sáng. Còn con mèo thì đang ngủ trên $414$ đốt dây.
 
 ## Con đường đã đi
 
-![Hình 7. Hai điều đỡ lấy cây kéo: những thước vừa được vẫn y nguyên, còn dây thì ngắn dần.](figs/07-vi.svg)
+![Hình 7. Cách cắt dây dựa vào hai điều: những thước vừa được vẫn y nguyên, còn dây thì ngắn dần.](figs/07-vi.svg)
 
-Muốn tìm thứ vừa với cả hai, ta có thể thay sợi dài bằng mẩu thừa ra. Câu hỏi giữ nguyên, còn các số nhỏ dần, cho tới lúc đáp số nằm gọn trong tay.
+Muốn tìm thứ vừa với cả hai, ta có thể thay sợi dài bằng mẩu thừa ra. Các số nhỏ dần, còn những cây thước vừa được thì vẫn y nguyên.
 
 ::: {.verse}
 **Phần của mèo**
 
-| Hai dây đặt sát đầu nhau,
+| Hai dây so khớp một đầu,
 | Sợi dài thừa mẩu phía sau, cắt rời.
 | Giữ dây ngắn, giữ mẩu thôi,
-| Thước nào vừa trước, sau rồi vẫn ưng.
+| Thước vừa đôi trước, vừa đôi dây này.
 
-| Hết thừa thì kéo cũng ngừng.
-| Mèo ôm chỗ vụn ngủ lưng chừng ngày.
-| Đem cây thước nọ đo dây,
-| Khúc nào cũng khít, mèo ngây mặt nhìn.
+| Hết phần thừa, kéo dừng tay.
+| Mèo ôm đống vụn, ngủ ngày thật êm.
+| Đem cây thước nọ đo thêm,
+| Khúc nào cũng khít, mèo xem gật gù.
 :::
 
-Từ $252$ và $198$, Alice đã làm ra $54$, rồi $36$, rồi $18$, mà chỉ toàn lấy độ dài này bớt đi độ dài kia. Nếu được cộng vào và bớt đi bao nhiêu lần tùy thích, thì từ hai độ dài còn làm ra được những gì nữa?
+Từ $252$ và $198$, Alice đã có được $54$, rồi $36$, rồi $18$, mà chỉ toàn lấy độ dài này bớt đi độ dài kia. Nếu được cộng vào và bớt đi bao nhiêu lần tùy thích, thì từ hai độ dài còn đo được những gì nữa?
 
 ## Bí mật toán học
 
-> **Định nghĩa.** Cho hai số nguyên $a$ và $b$ không đồng thời bằng $0$. **Ước chung lớn nhất** $\gcd(a,b)$ là số nguyên lớn nhất chia hết cả $a$ và $b$. Ta quy ước thêm $\gcd(0,0)=0$.
+> **Định nghĩa.** Cho hai số nguyên $a$ và $b$ không đồng thời bằng $0$. **Ước chung lớn nhất** $\gcd(a,b)$ là số nguyên lớn nhất chia hết cả $a$ lẫn $b$. Ta quy ước thêm $\gcd(0,0)=0$.
 >
 > **Bước Euclid.** Nếu $a=qb+r$ thì các ước chung của $a$ và $b$ cũng chính là các ước chung của $b$ và $r$. Do đó
 >
@@ -128,7 +130,7 @@ Từ $252$ và $198$, Alice đã làm ra $54$, rồi $36$, rồi $18$, mà chỉ
 >
 > **Thuật toán Euclid.** Cho $a\ge0$ và $b\ge0$. Chừng nào $b$ còn khác $0$, thay cặp $a,b$ bằng cặp $b,\ a\bmod b$. Thuật toán dừng sau nhiều nhất $b$ phép chia, và lúc đó số thứ nhất là $\gcd(a,b)$.
 
-Cách đọc các ký hiệu: $\gcd(252,198)=18$ đọc là "ước chung lớn nhất của 252 và 198 bằng 18". Sách giáo khoa ở Việt Nam thường viết ƯCLN thay cho $\gcd$. Ước chung lớn nhất lúc nào cũng có, vì $1$ là một ước chung, và nếu $a$ khác $0$ thì không ước chung nào vượt quá $\lvert a\rvert$. Dấu không ảnh hưởng gì, nên $\gcd(-252,198)$ cũng bằng $18$. Với cặp $0$ và $0$, số nào cũng là ước chung và không có số lớn nhất. Vì thế mới phải quy ước giá trị $0$. Trong bước Euclid, $a-qb=r$ là lượt đi xuống, $qb+r=a$ là lượt đi lên.
+Cách đọc các ký hiệu: $\gcd(252,198)=18$ đọc là "ước chung lớn nhất của 252 và 198 bằng 18". Ước chung lớn nhất lúc nào cũng có, vì $1$ là một ước chung, và nếu $a$ khác $0$ thì không ước chung nào vượt quá $\lvert a\rvert$. Dấu không ảnh hưởng gì, nên $\gcd(-252,198)$ cũng bằng $18$. Với cặp $0$ và $0$, số nào cũng là ước chung và không có số lớn nhất. Vì thế mới phải quy ước giá trị $0$. Trong bước Euclid, $a-qb=r$ là lượt đi xuống, $qb+r=a$ là lượt đi lên. Số dư đầu tiên nhỏ hơn $b$, và số dư sau luôn nhỏ hơn số dư trước. Vậy sau nhiều nhất $b$ phép chia thì gặp $0$.
 
 ## Sổ tay của Alice
 
@@ -151,10 +153,10 @@ Cách đọc các ký hiệu: $\gcd(252,198)=18$ đọc là "ước chung lớn 
 
 ## Ghi chú lịch sử
 
-**Cây kéo của Euclid.** Cách cắt này mở đầu Quyển VII trong bộ Cơ sở của Euclid, ở hai mệnh đề đầu tiên. Số nhỏ được bớt khỏi số lớn, hết lần này đến lần khác. Ta chỉ cần một mệnh đề, ông viết thành hai, vì với người Hy Lạp thời ấy, đơn vị chưa được coi là một số, nên trường hợp kết thúc ở $1$ phải xét riêng. Trong Quyển X, Euclid làm như vậy với những độ dài không đếm bằng đơn vị nguyên. Theo ông, nếu mẩu còn lại không bao giờ đo vừa mẩu trước nó, thì hai độ dài hoàn toàn không có thước chung. Khi ấy cây kéo cắt mãi không dừng.
+**Cây kéo của Euclid.** Cách cắt này mở đầu Quyển VII trong bộ Cơ sở của Euclid, ở hai mệnh đề đầu tiên. Số nhỏ được bớt khỏi số lớn, hết lần này đến lần khác. Ta chỉ cần một mệnh đề, ông viết thành hai, vì người Hy Lạp thời ấy chưa coi đơn vị là một số, nên trường hợp kết thúc ở $1$ phải xét riêng. Trong Quyển X, Euclid làm như vậy với những độ dài không đếm bằng đơn vị nguyên. Theo ông, nếu mẩu còn lại không bao giờ đo vừa mẩu trước nó, thì hai độ dài hoàn toàn không có thước chung. Khi ấy cây kéo cắt mãi không dừng.
 
 *Nguồn: Euclid, Cơ sở, VII.1, VII.2 và X.2, kèm chú giải của D. E. Joyce, Đại học Clark.*
 
-**Cặp số chậm nhất.** Thuật toán Euclid có thể kéo dài đến đâu? Gabriel Lamé trả lời câu này năm 1844: số phép chia không bao giờ vượt quá năm lần số chữ số của số nhỏ hơn. Những cặp chậm nhất là hai số đứng cạnh nhau trong dãy $1,2,3,5,8,13,21,\dots$, trong đó mỗi số bằng tổng hai số đứng trước. Ở những cặp ấy, trừ dòng cuối, dòng nào sợi ngắn cũng chỉ cắt được đúng một lần, nên phần cắt đi ít đến mức tối thiểu. Chứng minh của ông được coi là ứng dụng đầu tiên của dãy số mang tên Fibonacci. Cặp $21$ và $13$ mà bạn vừa gặp là một cặp như thế.
+**Cặp số chậm nhất.** Thuật toán Euclid có thể kéo dài đến đâu? Gabriel Lamé trả lời câu này năm 1844: số phép chia không bao giờ vượt quá năm lần số chữ số của số nhỏ hơn. Những cặp chậm nhất là hai số đứng cạnh nhau trong dãy $1,2,3,5,8,13,21,\dots$, trong đó mỗi số bằng tổng hai số đứng trước. Ở những cặp ấy, trừ dòng cuối, dòng nào sợi ngắn cũng chỉ cắt được đúng một lần, nên mỗi lần cắt đi ít hết mức. Dãy số này mang tên Fibonacci, và chứng minh của Lamé thường được gọi là ứng dụng thực tế đầu tiên của dãy. Cặp $21$ và $13$ mà bạn vừa gặp là một cặp như thế.
 
 *Nguồn: MacTutor, "Gabriel Lamé"; A. Bogomolny, "Lamé's Theorem", Cut the Knot; E. W. Weisstein, "Euclidean Algorithm", MathWorld.*
