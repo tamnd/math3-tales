@@ -10,9 +10,9 @@ Stack, cliff, grass, ponver, PLANK, EDGE = (B[k] for k in ('Stack', 'cliff', 'gr
 
 TEXT = {
     'en': dict(
-        three='3 pairs + 1', four='4 pairs + 1', zero='no pair, no spare', eight='3 + 4 + 1 = 8 pairs', given='GIVEN', wanted='WANTED', integer='m + n = 2 · (an integer)',
-        middle='2k + 1 + 2l + 1 = 2(k + l + 1)', one='The proof says:', in7='In the 7: k = 3', in9='In the 9: k = 4', out='left out',
-        stack=[('m + n is even', 'the claim'), ('m + n = 2(k + l + 1)', None), ('m = 2k + 1', 'm is odd'), ('n = 2l + 1', 'n is odd'), ('"odd"', 'definition'), ('Arithmetic', 'of school'), ('"even"', 'definition')],
+        three='3 pairs + 1', four='4 pairs + 1', zero='no pair, no spare', eight='k = 3, j = 4:   3 + 4 + 1 = 8 pairs', given='GIVEN', wanted='WANTED', integer='m + n = 2 · (an integer)',
+        middle='2k + 1 + 2j + 1 = 2(k + j + 1)', one='The proof says:', in7='In the 7: k = 3', in9='In the 9: k = 4', out='left out',
+        stack=[('m + n is even', 'the claim'), ('m + n = 2(k + j + 1)', None), ('m = 2k + 1', 'm is odd'), ('n = 2j + 1', 'n is odd'), ('"odd"', 'definition'), ('Arithmetic', 'of school'), ('"even"', 'definition')],
         titles=['Oliver with three pairs of planks and a spare one, Alice with four pairs and a spare one',
                 'Six squares in three pairs, seven squares in three pairs and one alone, and an empty frame for zero',
                 'Three pairs, four pairs, and in the middle a pair that is made of the two spares',
@@ -21,9 +21,9 @@ TEXT = {
                 'Five rows of seven biscuits. The first four rows are paired upright, the last row side by side, one biscuit is alone',
                 'The claim lies on the sum and on the definition of even. The sum lies on the two equations and on arithmetic, and these lie on the definition of odd']),
     'vi': dict(
-        three='3 đôi + 1', four='4 đôi + 1', zero='không đôi, không thừa', eight='3 + 4 + 1 = 8 đôi', given='ĐÃ CHO', wanted='CẦN CÓ', integer='m + n = 2 · (số nguyên)',
-        middle='2k + 1 + 2l + 1 = 2(k + l + 1)', one='Chứng minh viết:', in7='Trong số 7: k = 3', in9='Trong số 9: k = 4', out='bị bỏ sót',
-        stack=[('m + n là số chẵn', 'điều cần chứng minh'), ('m + n = 2(k + l + 1)', None), ('m = 2k + 1', 'm là số lẻ'), ('n = 2l + 1', 'n là số lẻ'), ('"số lẻ"', 'định nghĩa'), ('Số học', 'ở trường'), ('"số chẵn"', 'định nghĩa')],
+        three='3 đôi + 1', four='4 đôi + 1', zero='không đôi, không lẻ', eight='k = 3, j = 4:   3 + 4 + 1 = 8 đôi', given='ĐÃ CHO', wanted='CẦN CÓ', integer='m + n = 2 · (số nguyên)',
+        middle='2k + 1 + 2j + 1 = 2(k + j + 1)', one='Chứng minh viết:', in7='Trong số 7: k = 3', in9='Trong số 9: k = 4', out='bị bỏ sót',
+        stack=[('m + n là số chẵn', 'điều cần chứng minh'), ('m + n = 2(k + j + 1)', None), ('m = 2k + 1', 'm là số lẻ'), ('n = 2j + 1', 'n là số lẻ'), ('"số lẻ"', 'định nghĩa'), ('Số học', 'ở trường'), ('"số chẵn"', 'định nghĩa')],
         titles=['Oliver có ba đôi ván và một tấm thừa, Alice có bốn đôi và một tấm thừa',
                 'Sáu ô thành ba đôi, bảy ô thành ba đôi và một ô lẻ, và một khung trống cho số 0',
                 'Ba đôi, bốn đôi, và ở giữa là đôi ghép từ hai tấm thừa',
@@ -81,7 +81,7 @@ def total(s, t, num):
     pile(s, 20, y, 3, False, gap=8)
     s.text(100, 40, '2k', bold=True)
     pile(s, 440, y, 4, False, gap=8)
-    s.text(550, 40, '2l', bold=True)
+    s.text(550, 40, '2j', bold=True)
     s.rect(290, y-14, 74, H+28, '#fff', ORANGE, 3, r=8)
     plank(s, 304, y, True)
     plank(s, 304+W, y, True)
@@ -98,7 +98,7 @@ def banks(s, t, num):
     grass(s, 482, 690, 119)
     s.text(106, 152, t['given'], bold=True)
     s.text(106, 182, 'm = 2k + 1', size=18)
-    s.text(106, 210, 'n = 2l + 1', size=18)
+    s.text(106, 210, 'n = 2j + 1', size=18)
     s.text(594, 152, t['wanted'], bold=True)
     s.text(590, 186, t['integer'], size=15)
     s.rect(196, 96, 308, 26, PLANK, EDGE, 2, r=3)

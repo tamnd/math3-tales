@@ -26,6 +26,7 @@ if __name__ == '__main__':
     # the plank with one letter: right for 7 and 7, wrong for 7 and 9
     assert 7+7 == 14 == 4*3+2 and [n for n in range(-99, 99) if 4*n+2 == 16] == []
     assert 5*7 == 35 == 2*17+1 and 2*2*3+2+3 == 17
+    assert (4+1)*(6+1) == 35 == 24+4+6+1 == 4*6+4*1+1*6+1*1
     assert 2003*2005 == 4016015 and odd(4016015)
     # think about it
     assert 2+3 == 5 == 4*1+1 and 2+5 == 7 and 7 % 4 == 3

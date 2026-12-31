@@ -5,7 +5,7 @@ quote: "I have never lost a sock. I have only lost its brother."
 by: "The washerman of the gorge"
 ---
 
-On the second morning Oliver would not take off his jacket. He walked past the breakfast table like somebody who has swallowed a ruler, and when he sat down, something knocked against the bench. Alice did not laugh, because she could not get up herself. She was sitting on hers.
+On the second morning Oliver would not take off his jacket. He walked past the breakfast table like somebody who has swallowed a ruler, and when he sat down, something knocked against the bench. Alice did not laugh, because she could not get up herself. She was sitting on a plank of her own.
 
 Ponver had asked for planks in pairs. The way over the gorge has two planks side by side, one for the left foot and one for the right, and a single plank lets one foot walk while the other one swims. Oliver had counted his pile and got three pairs and one plank that belonged to nobody. He had counted again, and it was still there. So he had hidden it. Alice had four pairs and one plank too many, and she was just as much ashamed, and each of them thought it was a fault of their own.
 
@@ -62,17 +62,17 @@ Oliver tried a few sums, and they all behaved.
 
 He knew by now what Ponver would ask, and he asked it himself before the others could. What does it lie on? Not on this table. It has four rows, and the claim speaks of all odd numbers: *if $m$ and $n$ are odd, then $m+n$ is even.*
 
-Alice looked across to the far bank, and she could not see how to get there. That was no wonder, because nobody sees the whole way from the edge. A builder does not wait for that. Ponver does two small things first, and he does them every time.
+Alice looked across to the far bank, and she could not see how to get there. Nobody sees the whole way from the edge. So Ponver does two small things first, and he does them every time.
 
-**On the near bank he writes out what is given.** The number $m$ is odd. By the definition there is an integer $k$ with $m=2k+1$. The number $n$ is odd too, so there is an integer $l$ with $n=2l+1$.
+**On the near bank he writes out what is given.** The number $m$ is odd. By the definition there is an integer $k$ with $m=2k+1$. The number $n$ is odd too, so there is an integer $j$ with $n=2j+1$.
 
 **On the far bank he writes out what is wanted.** The sum $m+n$ is to be even. By the definition this means that it must be two times some integer. So the question is only: *which* integer?
 
 After these two things the gorge is not so wide any more. On one side there are two equations, and on the other side an empty place waits for an integer. Between them there is school arithmetic:
 
-$$\begin{aligned}m+n&=(2k+1)+(2l+1)\\&=2k+2l+2\\&=2(k+l+1).\end{aligned}$$
+$$\begin{aligned}m+n&=(2k+1)+(2j+1)\\&=2k+2j+2\\&=2(k+j+1).\end{aligned}$$
 
-The number $k+l+1$ is an integer, since $k$, $l$ and $1$ are. There is the witness, and so $m+n$ is even. For the two piles we have $k=3$ and $l=4$, and $3+4+1=8$ is the number of pairs on the ground. One can even see why there is a $1$ in it: it is the pair that was made of the two spares.
+The number $k+j+1$ is an integer, since $k$, $j$ and $1$ are. There is the witness, and so $m+n$ is even. For the two piles we have $k=3$ and $j=4$, and $3+4+1=8$ is the number of pairs on the ground. One can even see why there is a $1$ in it: it is the pair that was made of the two spares.
 
 ![Figure 3. The two piles together. All pairs stay pairs, and the two spares make one more.](figs/03-en.svg)
 
@@ -90,7 +90,7 @@ The last line is right, and each equation can be checked. Ponver put seven plank
 
 Read it again before you go on. Where is the fault?
 
-It is in the second sentence. It says that $m$ is $2k+1$, and it says that $n$ is $2k+1$, with the same $k$. So it says that $m$ and $n$ are the same number, and nobody has given us that. For $7$ the $k$ is $3$ and for $9$ it is $4$, and one letter cannot be both. What Oliver really proved is a smaller sentence: an odd number and *the same* odd number make an even one. This is true, and it is a pity, because it is not the sentence on the plank.
+It is in the second sentence. It says that $m$ is $2k+1$, and it says that $n$ is $2k+1$, with the same $k$. So it says that $m$ and $n$ are the same number, and nobody has given us that. For $7$ the $k$ is $3$ and for $9$ it is $4$, and one letter cannot be both. What Oliver really proved is a smaller sentence: an odd number and *the same* odd number make an even one. This is true, but it is not the sentence on the plank.
 
 ![Figure 5. One letter for two piles. If k is 3, then Alice's fourth pair is not in the proof.](figs/05-en.svg)
 
@@ -98,15 +98,17 @@ The witness for $m$ and the witness for $n$ come from two different piles, and n
 
 ## The tray
 
-There was a tray with biscuits for the afternoon, $5$ rows with $7$ in each. Oliver had become careful. For sums, he said, two odd numbers make an even one, so for products it will be the same. This is a decent guess. Alice paired the biscuits with her finger.
+There was a tray with biscuits for the afternoon, $5$ rows with $7$ in each. Oliver had become careful. For sums, he said, two odd numbers make an even one, so for products it will be the same. Alice paired the biscuits with her finger.
 
 ![Figure 6. Five rows of seven biscuits. Everything finds a partner except the last one.](figs/06-en.svg)
 
-The first four rows are two double rows, and there each biscuit has a partner above it or below it. In the fifth row three pairs lie side by side, and then one biscuit is alone. It was $35=2\cdot17+1$. The guess was wrong, and the picture also says what is right: *odd times odd is odd.* Now the same two things on the two banks. Given are $m=2k+1$ and $n=2l+1$. Wanted is an integer that shows that $mn$ is odd.
+The first four rows are two double rows, and there each biscuit has a partner above it or below it. In the fifth row three pairs lie side by side, and then one biscuit is alone. It was $35=2\cdot17+1$. The guess was wrong, and the picture also says what is right: *odd times odd is odd.* Now the same two things on the two banks. Given are $m=2k+1$ and $n=2j+1$. Wanted is an integer that shows that $mn$ is odd.
 
-$$\begin{aligned}mn&=(2k+1)(2l+1)\\&=4kl+2k+2l+1\\&=2(2kl+k+l)+1.\end{aligned}$$
+Two brackets with two parts each give four products, because each part of the one meets each part of the other. On the tray $5\cdot7=(4+1)(6+1)$, and the four products are $4\cdot6=24$, $4\cdot1=4$, $1\cdot6=6$ and $1\cdot1=1$, together $35$. With letters they are $4kj$, $2k$, $2j$ and $1$.
 
-The witness is $2kl+k+l$. On the tray $k=2$ and $l=3$, and that gives $12+2+3=17$ pairs and one biscuit, which the cat was given. So $2003\cdot2005$ is odd, and one need not multiply to know it. And if both numbers are the same, we have a corollary that we shall want tomorrow: **the square of an odd number is odd.**
+$$\begin{aligned}mn&=(2k+1)(2j+1)\\&=4kj+2k+2j+1\\&=2(2kj+k+j)+1.\end{aligned}$$
+
+The witness is $2kj+k+j$. On the tray $k=2$ and $j=3$, and that gives $12+2+3=17$ pairs and one biscuit, which the cat was given. So $2003\cdot2005$ is odd, and one need not multiply to know it. And if both numbers are the same, we have a corollary that we shall want tomorrow: **the square of an odd number is odd.**
 
 When does one choose the direct way? When one can calculate with what is given, as one can with $2k+1$. When the given thing gives nothing to hold, it is better to look for another way.
 
@@ -120,16 +122,16 @@ In the evening eight pairs lay over the gorge, and Oliver had taken his jacket o
 **From Both Banks**
 
 | First write out what the words contain,
-| Then write the goal in words as plain.
+| Then write the goal, and write it plain.
 | Now look: the gap that was so wide
 | Is one short plank from side to side.
 | And give to every number there
-| A letter that it need not share,
-| For two who go by one same name
-| Will soon be taken for the same.
+| A letter that it need not share:
+| When two must answer to one name,
+| We soon believe they are the same.
 :::
 
-Then came an order that looked quite harmless. A square platform was to be laid, as many tiles long as it is wide, and the tiles came out in pairs, with none left over. Now the builder wants to know if one side also has an even number of tiles. Oliver wrote out the near bank: $n^2=2k$. He wanted $n$, so he took the root, and there he stood with $\sqrt{2k}$ in his hand. What can one build on a thing like that?
+Then came an order that looked quite harmless. A square platform was to be laid, as many tiles long as it is wide, and the tiles came out in pairs, with none left over. Now the builder wants to know if one side also has an even number of tiles. Oliver wrote out the near bank: $n^2=2k$. He wanted $n$, so he needed the number whose square is $2k$, and there he stood with the root $\sqrt{2k}$ in his hand. What can one build on a thing like that?
 
 ## The mathematical secret
 
@@ -141,13 +143,13 @@ Then came an order that looked quite harmless. A square platform was to be laid,
 
 How to read it: "for some integer $k$" means that there is at least one such integer, and the one we show is the witness. "Assume P" means that we take P as given while we build. We do not claim that P is true for all numbers. If a number is not odd, the theorem says nothing about it.
 
-Is each integer either even or odd, and never both? Everybody expects it. The definitions do not say so, and it needs a proof of its own. This will be important in 3.7, and the reason stands in Chapter 8, where one divides with a remainder.
+Is each integer either even or odd, and never both? Everybody expects it, but the definitions do not say so. That no number is both is proved in 3.4. That there is no third sort is proved in Chapter 8, where one divides with a remainder.
 
 ## Alice's notebook
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
-| Even and odd | Pairs, or pairs and a spare | To make an equation out of a feeling |
+| Even and odd | Pairs, or pairs and a spare | To have an equation with which one can calculate |
 | Witness | The number that one can put on the table | To show that "there is one" |
 | Direct proof | Write out both banks, then the middle | When one can calculate with what is given |
 | Two letters | Two piles, two numbers of pairs | To avoid saying that two things are equal |
@@ -160,7 +162,7 @@ Is each integer either even or odd, and never both? Everybody expects it. The de
 3. Can seven odd numbers make $100$ together?
 
 ::: {.answers}
-**Answers.** 1. Two letters: $m=2k$ and $n=2l+1$. Then $m+n=2(k+l)+1$, and $k+l$ is an integer. 2. For $2$ and $3$ the sum is $5=4+1$, and it fits. For $2$ and $5$ it is $7$, and it does not. The first line is wrong, because it uses the same $k$ for both, so it speaks only about an even number and the number after it. 3. No. Take six of them in three groups of two. Each group has an even sum, so the six are even together. The seventh is odd, and by question 1 the whole sum is odd. But $100$ is even.
+**Answers.** 1. Two letters: $m=2k$ and $n=2j+1$. Then $m+n=2(k+j)+1$, and $k+j$ is an integer. 2. For $2$ and $3$ the sum is $5=4+1$, and it fits. For $2$ and $5$ it is $7$, and it does not. The first line is wrong, because it uses the same $k$ for both, so it speaks only about an even number and the number after it. 3. No. Take six of them in three groups of two. Each group has an even sum, so the six are even together. The seventh is odd, and by question 1 the whole sum is odd. But $100$ is even.
 :::
 
 ## History notes
