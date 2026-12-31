@@ -128,7 +128,7 @@ def draw(lang, t, num):
     s.save('05', lang, t['t5'])
 
     s = Sheet(700, 330)
-    for x, y, on, names, words in ((30, 300, True, [str(i) for i in range(6)], t['first']), (390, 158, False, ['½', '1½', '2½', '3½'], t['second'])):
+    for x, y, on, names in ((30, 300, True, [str(i) for i in range(6)]), (390, 158, False, ['½', '1½', '2½', '3½'])):
         n = len(names)
         w = 52 if on else 74
         stairs(s, x, y, n, w, 20, y + 20)

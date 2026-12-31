@@ -59,13 +59,13 @@ The triangle is the same from both sides, because each way has a mirror way, wit
 
 ## The carpets
 
-The large landing is a square of eight tiles by eight. The mason's triangle lies on it, and the floor is cold for paws. So Oliver ordered a carpet, or rather two of them, because the shop had no large ones: a square of five by five and a square of three by three. Together that is eight by eight, he said, and he wrote it on the order.
+In the daytime Euclid lives in the keeper's kitchen. Its floor is a square of eight tiles by eight, and it is cold for paws. So Oliver ordered a carpet, or rather two of them, because the shop had no large ones: a square of five by five and a square of three by three. Together that is eight by eight, he said, and he wrote it on the order.
 
 $$(5+3)^2=5^2+3^2$$
 
 The carpets came, and they were laid in two corners. Euclid walked over both of them without a look and lay down on the bare floor. There was plenty of it. *How many tiles are bare? And in which place does the line of Oliver's order go wrong?*
 
-![Figure 4. The landing with both carpets.](figs/04-en.svg)
+![Figure 4. The kitchen floor with both carpets.](figs/04-en.svg)
 
 The left side is $64$ and the right side is $25+9=34$. Thirty tiles are bare, two pieces of five by three. A square of a sum has four parts and not two:
 
@@ -87,8 +87,8 @@ Let us test it with $a=2$ and $b=1$: $16+32+24+8+1=81$, and $3^4=81$. The test s
 **The Order**
 
 | Two carpets, five by five and three by three,
-| Were laid upon the landing by the stair.
-| The cat came down to see what he might see,
+| Were laid upon the kitchen floor with care.
+| The cat came in to see what he might see,
 | And took a place where all the floor was bare.
 |
 | For five and three make eight along one side,

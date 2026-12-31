@@ -32,7 +32,9 @@ def tile(n, hole, x=0, y=0):
 def good(n, hole):
     pieces = tile(n, hole)
     squares = [q for p in pieces for q in p] + [hole]
-    corner = all(len({q[0] for q in p}) == 2 and len({q[1] for q in p}) == 2 and len(set(p)) == 3 and max(q[0] for q in p) - min(q[0] for q in p) == 1 == max(q[1] for q in p) - min(q[1] for q in p) for p in pieces)
+    def near(line):               # the piece takes two columns, or two rows, that lie side by side
+        return len(set(line)) == 2 and max(line) - min(line) == 1
+    corner = all(len(set(p)) == 3 and near([q[0] for q in p]) and near([q[1] for q in p]) for p in pieces)
     return corner and sorted(squares) == [(i, j) for i in range(2 ** n) for j in range(2 ** n)]
 
 

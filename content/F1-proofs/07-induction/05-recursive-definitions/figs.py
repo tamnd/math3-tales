@@ -45,7 +45,7 @@ def draw(lang, t, num):
     steps = moves(3)
     for row, (words, cut) in enumerate(((None, 0), ('a', 3), ('b', 4), ('c', 7))):
         done = {p: list(v) for p, v in held.items()}
-        for k, a, b in steps[:cut]:
+        for _, a, b in steps[:cut]:
             done[b].append(done[a].pop())
         posts(s, 250, 82 + 90 * row, [done['A'], done['C'], done['B']], 12, 20, 140, 12 + 90 * row, 3)
         if words:

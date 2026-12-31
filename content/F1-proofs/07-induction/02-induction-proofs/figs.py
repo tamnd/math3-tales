@@ -1,6 +1,5 @@
 """The pictures of tale 7.2. The floors are laid by sums.py."""
-import kit
-from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sheet import BLUE, INK, ORANGE, SAND, Sheet, both
 from sums import HOLE, LOW, tile
 
 BROWN = '#8a5a2b'

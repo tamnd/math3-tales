@@ -1,6 +1,5 @@
 """The pictures of tale 7.3."""
-import kit
-from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sheet import BLUE, INK, ORANGE, SAND, Sheet, both
 from sums import burn, pay, swap
 
 LIGHT = '#f2c14e'

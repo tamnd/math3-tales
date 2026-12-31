@@ -30,7 +30,8 @@ def swap(a, b):
 
 if __name__ == '__main__':
     assert NEVER == [1, 2, 3, 6, 7, 11]
-    assert pay(23) == [(2, 3)] and pay(12) == [(3, 0)] and pay(13) == [(2, 1)] and pay(14) == [(1, 2)] and pay(15) == [(0, 3)] and pay(16) == [(4, 0)] and pay(17) == [(3, 1)]
+    assert pay(23) == [(2, 3)] and pay(12) == [(3, 0)] and pay(13) == [(2, 1)] and pay(14) == [(1, 2)]
+    assert pay(15) == [(0, 3)] and pay(16) == [(4, 0)] and pay(17) == [(3, 1)]
     assert pay(4) == [(1, 0)] and pay(5) == [(0, 1)] and pay(8) == [(2, 0)] and pay(9) == [(1, 1)] and pay(10) == [(0, 2)]
     assert pay(18) == [(2, 2)] and pay(19) == [(1, 3)] and pay(20) == [(0, 4), (5, 0)]
     assert burn([12], 4, 30) == [12, 16, 20, 24, 28] and burn([12, 13, 14, 15], 4, 30) == list(range(12, 31))

@@ -5,7 +5,7 @@ from math import comb, factorial
 
 def next_row(row):
     """Each stone gets the sum of its two neighbours in the row above; outside the triangle there are 0 ways."""
-    return [a + b for a, b in zip([0] + row, row + [0])]
+    return [a + b for a, b in zip([0] + row, row + [0], strict=True)]
 
 
 ROWS = [[1]]

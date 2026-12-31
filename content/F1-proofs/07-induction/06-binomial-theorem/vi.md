@@ -56,13 +56,13 @@ Tam giác nhìn từ hai bên giống hệt nhau, vì mỗi đường có một 
 
 ## Hai tấm thảm
 
-Chiếu nghỉ lớn là một hình vuông, mỗi cạnh tám viên gạch. Tam giác của bác thợ đá nằm trên đó, và nền thì lạnh chân mèo. Vì thế Oliver đặt mua một tấm thảm, nói cho đúng là hai tấm, vì cửa hàng không có tấm lớn: một hình vuông cạnh năm và một hình vuông cạnh ba. Cậu bảo gộp lại thì thành hình vuông cạnh tám, và ghi luôn vào đơn đặt hàng.
+Ban ngày Euclid ở trong bếp của ông giữ đèn. Nền bếp là một hình vuông, mỗi cạnh tám viên gạch, và lạnh chân mèo lắm. Vì thế Oliver đặt mua một tấm thảm, nói cho đúng là hai tấm, vì cửa hàng không có tấm lớn: một hình vuông cạnh năm và một hình vuông cạnh ba. Cậu bảo gộp lại thì thành hình vuông cạnh tám, và ghi luôn vào đơn đặt hàng.
 
 $$(5+3)^2=5^2+3^2$$
 
 Thảm được đưa đến và trải ở hai góc. Euclid bước qua cả hai tấm mà không thèm nhìn, rồi nằm xuống nền gạch trống. Chỗ trống thì còn nhiều lắm. *Có bao nhiêu viên gạch chưa được phủ? Và dòng chữ trên đơn đặt hàng của Oliver sai ở chỗ nào?*
 
-![Hình 4. Chiếu nghỉ với hai tấm thảm.](figs/04-vi.svg)
+![Hình 4. Nền bếp với hai tấm thảm.](figs/04-vi.svg)
 
 Vế trái là $64$, còn vế phải là $25+9=34$. Có ba mươi viên gạch chưa được phủ, gồm hai mảnh năm nhân ba. Bình phương của một tổng có bốn phần chứ không phải hai:
 
