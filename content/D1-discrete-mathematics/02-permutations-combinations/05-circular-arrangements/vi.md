@@ -11,7 +11,7 @@ Chỉ còn một việc phải định trước là ai ngồi cạnh ai. Những
 
 Canh vừa bưng ra thì ông thổi còi. "TẤT CẢ DỜI SANG MỘT GHẾ!" ông hét. Các thuyền trưởng đứng dậy, dời sang ghế bên cạnh rồi lại ngồi xuống. Thuyền trưởng A nhìn sang bên trái, thấy thuyền trưởng B. Ông nhìn sang bên phải, thấy thuyền trưởng F. Trước tiếng còi đã như thế rồi. Sau tiếng còi tiếp theo vẫn như thế, và đến sơ đồ thứ sáu thì canh nguội.
 
-![Hình 1. Sáu sơ đồ đầu tiên của ông Fendrisk. Con số nhỏ là số của ghế, thuyền trưởng A có màu cam.](figs/01-vi.svg)
+![Hình 1. Sáu sơ đồ đầu tiên của ông Fendrisk. Con số nhỏ là số của ghế, thuyền trưởng A có màu cam. Ai cũng quay mặt vào bàn, nên người bên trái luôn là người kế tiếp theo chiều kim đồng hồ.](figs/01-vi.svg)
 
 ::: {.verse}
 **Các thuyền trưởng dời ghế**
@@ -19,14 +19,14 @@ Canh vừa bưng ra thì ông thổi còi. "TẤT CẢ DỜI SANG MỘT GHẾ!" 
 | Đứng lên, dời ghế một lần,
 | Nhìn sang hai phía vẫn gần người quen.
 | Bát canh nguội ngắt dưới đèn,
-| Đổi đi đổi lại sáu phen một bàn.
+| Ngồi đi ngồi lại, sáu phen một bàn.
 :::
 
 ## Thế nào là một bữa tiệc?
 
-Cô bé Alice đếm xem rốt cuộc có gì thay đổi. Ghế nào cũng như ghế nào, con số chỉ nằm trên giấy của ông Fendrisk. Một thuyền trưởng chỉ để ý ai ngồi bên trái mình và ai ngồi bên phải mình. Vậy ta hãy coi hai sơ đồ là cùng một bữa tiệc nếu ở cả hai sơ đồ, mỗi thuyền trưởng có cùng một người bên trái và cùng một người bên phải. Điều đó xảy ra khi xoay sơ đồ này thì thành sơ đồ kia, tức là khi mọi người cùng dời đi một số ghế như nhau. Ngoài ra không còn trường hợp nào khác. Vì một khi đã biết ai ngồi bên trái A, ai ngồi bên trái người ấy, cứ thế đi hết vòng bàn, thì chỉ còn chưa biết A ngồi ghế nào.
+Alice đếm xem rốt cuộc có gì thay đổi. Ghế nào cũng như ghế nào, con số chỉ nằm trên giấy của ông Fendrisk. Một thuyền trưởng chỉ để ý ai ngồi bên trái mình và ai ngồi bên phải mình. Vậy ta hãy coi hai sơ đồ là cùng một bữa tiệc nếu ở cả hai sơ đồ, mỗi thuyền trưởng có cùng một người bên trái và cùng một người bên phải. Điều đó xảy ra khi xoay sơ đồ này thì thành sơ đồ kia, tức là khi mọi người cùng dời đi một số ghế như nhau. Ngoài ra không còn trường hợp nào khác: một khi đã biết ai ngồi bên trái A, ai ngồi bên trái người ấy, cứ thế đi hết vòng bàn, thì chỉ còn chưa biết A ngồi ghế nào.
 
-Như vậy một bữa tiệc là một vòng gồm sáu thuyền trưởng, còn một sơ đồ là vòng ấy đọc từ ghế số 1. Có bao nhiêu sơ đồ cho cùng một vòng? Thuyền trưởng A có thể ngồi vào ghế nào trong sáu ghế cũng được, thế là có sáu sơ đồ. Sáu sơ đồ ấy đều khác nhau, vì mỗi sơ đồ A ngồi một ghế khác. Vòng nào cũng vậy, nên các chồng bằng nhau, và số bữa tiệc là
+Như vậy một bữa tiệc là một vòng gồm sáu thuyền trưởng, còn một sơ đồ là vòng ấy đọc từ ghế số 1. Sách giáo khoa gọi một vòng như thế là một **hoán vị vòng quanh**. Có bao nhiêu sơ đồ cho cùng một vòng? Thuyền trưởng A có thể ngồi vào ghế nào trong sáu ghế cũng được, thế là có sáu sơ đồ. Sáu sơ đồ ấy đều khác nhau, vì mỗi sơ đồ A ngồi một ghế khác. Vòng nào cũng vậy, nên các chồng bằng nhau, và số bữa tiệc là
 
 $$\frac{6!}6=\frac{720}6=120$$
 
@@ -43,15 +43,15 @@ Khi ít khách hơn, vẫn lý lẽ ấy cho những con số nhỏ hơn. Với 
 
 ![Hình 2. Tất cả các bữa tiệc với bốn khách. Dưới mỗi bàn là bốn sơ đồ của nó, đọc từ ghế 1, 2, 3 và 4.](figs/02-vi.svg)
 
-Đây là lần thứ ba trong chương này một phép chia giúp được việc. Một đội bốn người nằm trong 24 danh sách, từ BANANA hiện ra trong 12 thứ tự của các lá cờ, còn một bữa tiệc ứng với 6 sơ đồ. Lần nào cũng là một quy tắc, nên phải đặt tên cho nó. **Quy tắc chia** nói rằng: nếu xếp các danh sách thành chồng sao cho mỗi chồng ứng với một thứ cần đếm và chồng nào cũng có đúng $d$ danh sách, thì số thứ cần đếm bằng số danh sách chia cho $d$.
+Một đội bốn người nằm trong 24 danh sách, từ BANANA hiện ra trong 12 thứ tự của các lá cờ, còn một bữa tiệc ứng với 6 sơ đồ. Lần nào ta cũng dùng một quy tắc. **Quy tắc chia** nói rằng: nếu xếp các danh sách thành chồng sao cho mỗi chồng ứng với một thứ cần đếm và chồng nào cũng có đúng $d$ danh sách, thì số thứ cần đếm bằng số danh sách chia cho $d$.
 
 ## Thuyền trưởng A ngồi xuống trước
 
-Cậu bạn Oliver đang đói, nên cậu tìm một cách nào xong sớm hơn. Cậu mời thuyền trưởng A ngồi xuống trước, vào ghế nào tùy ý. Ghế nào cũng như ghế nào nên việc ấy không ảnh hưởng gì. Nhưng từ lúc ấy chiếc bàn có chỗ bắt đầu. Ghế thứ nhất là ghế bên trái A, rồi đến ghế thứ hai, thứ ba, thứ tư, và ghế thứ năm là ghế bên phải A.
+Oliver đang đói, nên cậu tìm một cách nào xong sớm hơn. Cậu mời thuyền trưởng A ngồi xuống trước, vào ghế nào tùy ý. Ghế nào cũng như ghế nào nên việc ấy không ảnh hưởng gì. Nhưng từ lúc ấy chiếc bàn có chỗ bắt đầu. Ghế thứ nhất là ghế bên trái A, rồi đến ghế thứ hai, thứ ba, thứ tư, và ghế thứ năm là ghế bên phải A.
 
-Ghế thứ nhất có năm thuyền trưởng để chọn, ghế sau còn bốn, rồi ba, hai và một. Vậy có $5!=120$ thứ tự, và hai thứ tự khác nhau cho hai bữa tiệc khác nhau, vì có ít nhất một ghế, tính từ A, mà người ngồi không giống nhau.
+Ghế thứ nhất có năm thuyền trưởng để chọn, ghế sau còn bốn, rồi ba, hai và một. Vậy có $5!=120$ thứ tự, và thứ tự khác nhau thì bữa tiệc khác nhau, vì tính từ A có ít nhất một ghế đã đổi người.
 
-![Hình 3. Thuyền trưởng A đã ngồi, các ghế khác tính từ ông. Con số lớn cho biết còn bao nhiêu người để chọn.](figs/03-vi.svg)
+![Hình 3. Thuyền trưởng A đã ngồi, các ghế khác tính từ ông. Trên mỗi ghế ghi còn mấy người để chọn. A quay mặt vào bàn, nên bên trái của ông là bên phải của hình.](figs/03-vi.svg)
 
 Cách này không đếm thừa gì nên cũng không phải chia. Với $n$ khách, nó cho $(n-1)!$ bữa tiệc, khớp với phép chia ở trên, vì $\frac{n!}n=(n-1)!$.
 
@@ -61,7 +61,7 @@ Thuyền trưởng B và thuyền trưởng C có chung một cặp kính, nên 
 
 Hãy coi hai người là một khách, ngồi trên một chiếc ghế dài. Khi ấy có năm khách, và họ ngồi được theo $4!=24$ cách. Trên ghế dài, B có thể ngồi bên trái C hoặc bên phải C, nên mỗi cách trong 24 cách ấy cho hai bữa tiệc. Tất cả là $24\cdot2=48$.
 
-![Hình 4. Hai thuyền trưởng trên một ghế dài, thoạt đầu tính là một khách. Sau đó hai người có hai thứ tự trên ghế.](figs/04-vi.svg)
+![Hình 4. Hai thuyền trưởng trên một ghế dài, thoạt đầu tính là một khách. Sau đó hai người có hai thứ tự trên ghế. Họ cũng quay mặt vào bàn.](figs/04-vi.svg)
 
 Ở $120-48=72$ bữa tiệc còn lại, hai người không ngồi cạnh nhau. Đếm thẳng 72 bữa này thì mất công hơn là đếm những bữa kia rồi trừ đi.
 
@@ -77,7 +77,7 @@ Trước khi chia, lại phải hỏi các chồng có bằng nhau không. Có b
 
 ## Bốn ngọn đèn trên khay xoay
 
-Trời đã tối, và câu hỏi cuối cùng do người nấu bếp đặt lên bàn. Đó là một chiếc khay tròn xoay được, trên khay có bốn ngọn đèn. Mỗi ngọn đèn có chụp kính đỏ hoặc trắng. Nếu bốn chỗ trên khay có đánh số thì có $2^4=16$ kiểu. Nhưng khay xoay được, và những kiểu xoay thành nhau thì chỉ là một vòng đèn. "MƯỜI SÁU CHIA CHO BỐN!" ông Fendrisk hét. "BỐN!"
+Trời đã tối. Người nấu bếp đặt lên bàn câu hỏi cuối cùng: một chiếc khay tròn xoay được, trên có bốn ngọn đèn. Mỗi ngọn đèn có chụp kính đỏ hoặc trắng. Nếu bốn chỗ trên khay có đánh số thì có $2^4=16$ kiểu. Nhưng khay xoay được, và hai kiểu mà xoay khay thì trùng nhau chỉ là một vòng đèn. "MƯỜI SÁU CHIA CHO BỐN!" ông Fendrisk hét. "BỐN!"
 
 Alice vẽ ra tất cả rồi xếp lại thành chồng, và cô đếm được sáu chồng.
 
@@ -85,7 +85,7 @@ Alice vẽ ra tất cả rồi xếp lại thành chồng, và cô đếm đư�
 
 Ông Fendrisk đã quên mất điều kiện của quy tắc chia. Sáu thuyền trưởng là sáu người khác nhau, nên lần xoay nào cũng làm sơ đồ thay đổi. Đèn thì có thể giống nhau. Nếu cả bốn ngọn đều trắng thì xoay thế nào cũng không có gì đổi, và kiểu ấy nằm một mình một chồng. Nếu đỏ và trắng xen kẽ thì chồng có hai kiểu. Trong sáu chồng chỉ có ba chồng đủ bốn kiểu.
 
-Dù vậy vẫn cứu được phép chia, nếu ta đếm một thứ khác. Với mỗi lần xoay, ta hỏi trong 16 kiểu có bao nhiêu kiểu trông vẫn y như trước. Xoay một chỗ thì ngọn đèn nào cũng sang chỗ của ngọn bên cạnh, nên muốn không có gì đổi thì cả bốn ngọn phải giống nhau, và có 2 kiểu như thế. Xoay ba chỗ cũng vậy, vì đó là xoay lùi một chỗ. Xoay hai chỗ thì mỗi ngọn đèn sang chỗ của ngọn đối diện. Vậy hai ngọn đối diện phải giống nhau, và hai cặp đối diện có $2\cdot2=4$ cách chọn màu.
+Dù vậy vẫn cứu được phép chia. Chồng nhỏ có ít kiểu hơn, nhưng lại có nhiều lần xoay giữ nguyên các kiểu ấy, nên ta đếm cả những lần xoay này. Với mỗi lần xoay, ta hỏi trong 16 kiểu có bao nhiêu kiểu trông vẫn y như trước. Xoay một chỗ thì ngọn đèn nào cũng sang chỗ của ngọn bên cạnh, nên muốn không có gì đổi thì cả bốn ngọn phải giống nhau, và có 2 kiểu như thế. Xoay ba chỗ cũng vậy, vì đó là xoay lùi một chỗ. Xoay hai chỗ thì mỗi ngọn đèn sang chỗ của ngọn đối diện. Vậy hai ngọn đối diện phải giống nhau, và hai cặp đối diện có $2\cdot2=4$ cách chọn màu.
 
 | Xoay | Những đèn phải giống nhau | Số kiểu giữ nguyên |
 |---|---|---|
@@ -98,7 +98,9 @@ Cứ mỗi kiểu và mỗi lần xoay giữ nguyên kiểu ấy, ta đánh mộ
 
 ![Hình 7. Mỗi dấu cho biết lần xoay ấy giữ nguyên kiểu đèn. Chồng nào cũng có bốn dấu.](figs/07-vi.svg)
 
-Vòng nào có $n$ chỗ cũng thế. Hãy xoay một kiểu lần lượt từng chỗ một, và giả sử sau $d$ chỗ thì lần đầu tiên nó trông lại như lúc đầu. Dọc đường nó đã hiện ra $d$ kiểu khác nhau, và đó là cả chồng của nó. Nó cũng trông như lúc đầu sau $2d$ chỗ, $3d$ chỗ, cứ thế tiếp tục, còn ở giữa thì không. Sau $n$ chỗ thì khay trở về vị trí cũ, nên $n$ là một trong các số ấy, và trong $n$ lần xoay có $\frac nd$ lần giữ nguyên kiểu này. Chồng có $d$ kiểu, mỗi kiểu $\frac nd$ dấu, và $d\cdot\frac nd=n$. Vì vậy cứ lấy số dấu chia cho $n$, dù các chồng không bằng nhau.
+Vòng nào cũng thế chăng? Lấy kiểu đỏ trắng xen kẽ. Khay có $n=4$ chỗ, và phải xoay $d=2$ chỗ thì kiểu này mới trở lại như lúc đầu. Chồng của nó có 2 kiểu, mỗi kiểu có $\frac42=2$ dấu, và $2\cdot2=4$.
+
+Bây giờ cho $n$ và $d$ là những số bất kỳ như thế. Trên đường xoay qua $d$ chỗ, lần nào ta cũng thấy một kiểu khác. Nếu có hai lần giống hệt nhau thì đoạn xoay giữa hai lần ấy đã giữ nguyên kiểu đèn, và kiểu đèn phải trở lại như lúc đầu trước khi đủ $d$ chỗ. Vậy chồng có $d$ kiểu. Từ lúc đầu phải xoay $d$ chỗ thì kiểu đèn mới trở lại, rồi lại phải xoay thêm $d$ chỗ nữa. Vì thế kiểu đèn trở lại sau $d$, $2d$, $3d$ chỗ, cứ thế tiếp tục, còn ở giữa thì không. Sau $n$ chỗ thì cả chiếc khay về vị trí cũ, nên $n$ là bội của $d$, và trong $n$ lần xoay có $\frac nd$ lần giữ nguyên kiểu này. Chồng có $d$ kiểu, mỗi kiểu $\frac nd$ dấu, và $d\cdot\frac nd=n$. Vì vậy cứ lấy số dấu chia cho $n$, dù các chồng không bằng nhau.
 
 ## Con đường đã đi
 
@@ -148,6 +150,6 @@ Người nấu bếp hâm lại canh, và các thuyền trưởng bắt đầu �
 
 *Nguồn: The Phrase Finder, "Round robin", phrases.org.uk, có dẫn bài trên The Weekly Journal, tháng 1 năm 1730.*
 
-**Một bổ đề mang nhầm tên.** Quy tắc đếm những kiểu giữ nguyên thường được gọi là bổ đề Burnside. William Burnside in nó năm 1897 trong cuốn sách của ông về nhóm, và viết rõ rằng nó là của Georg Frobenius, người đã công bố nó năm 1887. Vì thế năm 1979 Peter Neumann viết một bài báo nhan đề "A lemma that is not Burnside's", nghĩa là "Một bổ đề không phải của Burnside". Hồi còn là sinh viên ở Cambridge, Burnside từng chuyển sang một học viện khác, và lý do là một chiếc thuyền: ông không đủ giỏi để vào đội chèo thứ nhất của học viện cũ, nhưng đủ giỏi cho đội của học viện mới.
+**Một bổ đề mang nhầm tên.** Quy tắc đếm những kiểu giữ nguyên thường được gọi là bổ đề Burnside. Bổ đề là một định lý nhỏ dùng để chứng minh những định lý khác. William Burnside in quy tắc này năm 1897 trong cuốn sách của ông về nhóm (tất cả các lần xoay của một chiếc khay làm thành một nhóm), và viết rõ rằng đó là của Georg Frobenius, người đã công bố từ năm 1887. Vì thế năm 1979 Peter Neumann viết một bài báo nhan đề "A lemma that is not Burnside's", nghĩa là "Một bổ đề không phải của Burnside". Hồi còn là sinh viên ở Cambridge, Burnside từng chuyển sang một trường thành viên (college) khác, và lý do là một chiếc thuyền: ông không đủ giỏi để vào đội chèo thứ nhất của trường cũ, nhưng đủ giỏi cho đội của trường mới.
 
 *Nguồn: MacTutor, "William Burnside"; W. Burnside, Theory of Groups of Finite Order, Cambridge 1897, mục 118 và 119, Project Gutenberg, sách số 40395.*

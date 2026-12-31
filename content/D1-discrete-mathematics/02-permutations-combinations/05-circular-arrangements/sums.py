@@ -69,6 +69,10 @@ if __name__ == '__main__':
             groups = piles(all_)
             assert len(groups) * n == sum(turn(p, k) == p for p in all_ for k in range(n))
             assert all(n % len(g) == 0 for g in groups)
+            for g in groups:
+                for p in g:
+                    back = min(d for d in range(1, n + 1) if turn(p, d) == p)
+                    assert back == len(g) and n // back == sum(turn(p, k) == p for k in range(n))
     # the questions
     assert sum(together(p[0]) for p in piles(words('ABCDE'))) == 12 == 2 * factorial(3)
     opposite = [p[0] for p in DINNERS if (p[0].index('A') - p[0].index('D')) % 6 == 3]

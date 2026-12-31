@@ -11,7 +11,7 @@ Now one thing was left to settle, and that was who should sit beside whom. Fendr
 
 The soup came, and he blew his whistle. "EVERYBODY MOVES ONE CHAIR ON!" he shouted. The captains stood up, moved on by one chair and sat down again. Captain A looked to his left, and there sat Captain B. Captain A looked to his right, and there sat Captain F. It had been the same before the whistle. It was the same after the next whistle too, and after the sixth plan the soup was cold.
 
-![Figure 1. The first six plans of Fendrisk. The small numbers belong to the chairs, and Captain A is orange.](figs/01-en.svg)
+![Figure 1. The first six plans of Fendrisk. The small numbers belong to the chairs, and Captain A is orange. Everybody faces the table, so the man on the left is always the next one clockwise.](figs/01-en.svg)
 
 ::: {.verse}
 **The Captains Move On**
@@ -19,7 +19,7 @@ The soup came, and he blew his whistle. "EVERYBODY MOVES ONE CHAIR ON!" he shout
 | They rise from their chairs and move on by one place,
 | And each of them looks for a different face.
 | But left sits the same man, and right sits the same,
-| And this is the dinner from which they all came.
+| And cold is the soup that was hot when it came.
 :::
 
 ## What is a dinner?
@@ -43,7 +43,7 @@ dinners. For fewer guests the same reason gives smaller numbers. With $n$ guests
 
 ![Figure 2. All dinners for four guests. Under each table stand its four plans, read from chair 1, 2, 3 and 4.](figs/02-en.svg)
 
-This is the third time in this chapter that a division has helped. A crew of four stood on 24 lists, the word BANANA was shown by 12 orders of the flags, and a dinner is shown by 6 plans. It was always the same rule, and it deserves a name. **The division rule** says: if a number of lists is sorted into piles, so that each pile stands for one thing and each pile has exactly $d$ lists, then the number of things is the number of lists divided by $d$.
+A crew of four stood on 24 lists, the word BANANA was shown by 12 orders of the flags, and a dinner is shown by 6 plans. The same rule was used each time. **The division rule** says: if a number of lists is sorted into piles, so that each pile stands for one thing and each pile has exactly $d$ lists, then the number of things is the number of lists divided by $d$.
 
 ## Captain A sits down first
 
@@ -51,7 +51,7 @@ Oliver was hungry, and he looked for a way that was over sooner. He asked Captai
 
 For the first of these chairs there are five captains to choose from, for the next four, then three, two and one. This makes $5!=120$ orders, and two different orders are two different dinners, since they differ in some chair counted from A.
 
-![Figure 3. Captain A sits, and the other chairs count from him. The large numbers say how many captains one can still choose from.](figs/03-en.svg)
+![Figure 3. Captain A sits, and the other chairs count from him. Each chair shows how many captains are left for it. A faces the table, so his left is on the right side of the drawing.](figs/03-en.svg)
 
 So nothing had been counted too often, and nothing had to be divided. For $n$ guests this way gives $(n-1)!$ dinners, and that agrees with the division, for $\frac{n!}n=(n-1)!$.
 
@@ -61,7 +61,7 @@ Captains B and C own one pair of glasses between them, and they wanted to sit si
 
 Think of the two as one guest, who sits on a bench instead of a chair. Then there are five guests, and they can sit in $4!=24$ ways. On the bench B can sit on the left of C or on the right, and so each of the 24 ways gives two dinners. That makes $24\cdot2=48$.
 
-![Figure 4. Two captains on a bench are one guest at first. Then the two can sit on the bench in two orders.](figs/04-en.svg)
+![Figure 4. Two captains on a bench are one guest at first. Then the two can sit on the bench in two orders. They too face the table.](figs/04-en.svg)
 
 In the other $120-48=72$ dinners the two do not sit side by side. To count these directly is more work than to count the others and take them away.
 
@@ -85,7 +85,7 @@ Alice drew them all and sorted them, and there were six.
 
 It was the condition of the division rule that had been forgotten. The captains are six different men, so that each turn changes the plan. Lamps can be alike. If all four are white, no turn changes anything, and this pattern lies in its pile alone. If red and white alternate, there are two patterns in the pile. Only three of the six piles have the full four.
 
-One can save the division all the same, if one counts something else. For each turn we ask how many of the 16 patterns look the same after it as before. A turn by one place gives each lamp the place of its neighbour, so that nothing changes only if all four are alike, and that is true for 2 patterns. The same holds for a turn by three places, which is a turn by one place backwards. After a turn by two places each lamp stands where the opposite one was. So opposite lamps must be alike, and the two pairs can be coloured in $2\cdot2=4$ ways.
+One can save the division all the same. A small pile has fewer patterns, but more turns leave them unchanged, so we count these turns as well. For each turn we ask how many of the 16 patterns look the same after it as before. A turn by one place gives each lamp the place of its neighbour, so that nothing changes only if all four are alike, and that is true for 2 patterns. The same holds for a turn by three places, which is a turn by one place backwards. After a turn by two places each lamp stands where the opposite one was. So opposite lamps must be alike, and the two pairs can be coloured in $2\cdot2=4$ ways.
 
 | Turn by | What must be alike | Patterns that stay the same |
 |---|---|---|
@@ -98,7 +98,9 @@ Make a tick for each pattern and each turn that leaves it unchanged. There are $
 
 ![Figure 7. A tick means that the turn leaves the pattern unchanged. Each pile has four ticks.](figs/07-en.svg)
 
-This is true for every ring with $n$ places. Turn a pattern on, one place after the other, and suppose that after $d$ places it looks for the first time as it did at the start. On the way it has shown $d$ different patterns, and these are its pile. It also looks the same after $2d$ places, $3d$ places and so on, and not in between. After $n$ places the tray is back, so $n$ is one of these numbers, and $\frac nd$ of the $n$ turns leave the pattern unchanged. The pile has $d$ patterns with $\frac nd$ ticks each, and $d\cdot\frac nd=n$. So we may divide the number of ticks by $n$, even if the piles are not equal.
+Is it so for every ring? Take the pattern in which red and white alternate. The tray has $n=4$ places, and after $d=2$ places the pattern looks for the first time as at the start. Its pile has 2 patterns, each of them has $\frac42=2$ ticks, and $2\cdot2=4$.
+
+Now let $n$ and $d$ be any such numbers. On the way through the $d$ places the pattern looks different each time. For if it looked the same twice, the turn between these two moments would leave it unchanged, and it would have been back before $d$ places. So the pile has $d$ patterns. From the start the pattern needs $d$ places to come back, and then it needs $d$ places again. So it is back after $d$, $2d$, $3d$ places and so on, and never in between. After $n$ places the whole tray is back, so $n$ is a multiple of $d$, and $\frac nd$ of the $n$ turns leave the pattern unchanged. The pile has $d$ patterns with $\frac nd$ ticks each, and $d\cdot\frac nd=n$. So we may divide the number of ticks by $n$, even if the piles are not equal.
 
 ## The road so far
 
@@ -148,6 +150,6 @@ The captains ate, and the cook had warmed the soup. Fendrisk sat a little apart 
 
 *Source: The Phrase Finder, "Round robin", phrases.org.uk, with the text from The Weekly Journal, January 1730.*
 
-**A lemma with the wrong name.** The rule with the unchanged patterns is often called Burnside's lemma. William Burnside printed it in 1897 in his book on groups, and he wrote there that it comes from Georg Frobenius, who published it in 1887. In 1979 Peter Neumann therefore wrote an article with the title "A lemma that is not Burnside's". As a student in Cambridge he had once moved to another college, and the reason was a boat: he was not good enough for the first crew of the old college, but he was for that of the new one.
+**A lemma with the wrong name.** The rule with the unchanged patterns is often called Burnside's lemma. A lemma is a small theorem that helps to prove others. William Burnside printed it in 1897 in his book on groups (all turns of a tray together are a group), and he wrote there that it comes from Georg Frobenius, who published it in 1887. In 1979 Peter Neumann therefore wrote an article with the title "A lemma that is not Burnside's". As a student in Cambridge Burnside had once moved to another college, and the reason was a boat: he was not good enough for the first crew of the old college, but he was for that of the new one.
 
 *Source: MacTutor, "William Burnside"; W. Burnside, Theory of Groups of Finite Order, Cambridge 1897, sections 118 and 119, Project Gutenberg, book 40395.*

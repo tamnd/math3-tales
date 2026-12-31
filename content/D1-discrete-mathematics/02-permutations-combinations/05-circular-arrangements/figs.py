@@ -9,7 +9,7 @@ SEAT = {'A': '#f6b27a', 'B': '#cfe0f5', 'C': '#cfe0f5'}
 GLASS = {'r': '#cf3a2e', 'w': '#ffffff'}
 TEXT = {
     'en': dict(
-        plan='plan', chair='chair', first='first', bench=['B on the left of C', 'B on the right of C'], sides=['the table', 'in the lid'], turns='turn by', sum='ticks', pile='pile',
+        plan='plan', chair='chair', left='{} left', first='first', bench=['B on the left of C', 'B on the right of C'], sides=['the table', 'in the lid'], turns='turn by', sum='ticks', pile='pile',
         road=[('Round table', 'a dinner is a ring'), ('Division rule', '720 / 6 = 120'), ('A sits first', '5! = 120'), ('One bench', '2 · 24 = 48'), ('Mirror image', '120 / 2 = 60'), ('Lamps', '24 ticks / 4 = 6 rings')],
         titles=['Six round tables with six captains. From one to the next everybody has moved on by one chair',
                 'Six tables for four guests in two rows. Each table in the lower row is the mirror image of the one above it',
@@ -20,7 +20,7 @@ TEXT = {
                 'A table of ticks: four turns, sixteen patterns. The rows have 16, 2, 4 and 2 ticks, and each of the six piles has 4',
                 'The steps of the tale: round table, division rule, A sits first, one bench, mirror image, lamps']),
     'vi': dict(
-        plan='sơ đồ', chair='ghế', first='thứ nhất', bench=['B bên trái C', 'B bên phải C'], sides=['bàn tiệc', 'trong nắp nồi'], turns='xoay', sum='số dấu', pile='chồng',
+        plan='sơ đồ', chair='ghế', left='còn {}', first='thứ nhất', bench=['B bên trái C', 'B bên phải C'], sides=['bàn tiệc', 'trong nắp nồi'], turns='xoay', sum='số dấu', pile='chồng',
         road=[('Bàn tròn', 'bữa tiệc là một vòng'), ('Quy tắc chia', '720 : 6 = 120'), ('A ngồi trước', '5! = 120'), ('Một ghế dài', '2 · 24 = 48'), ('Ảnh trong gương', '120 : 2 = 60'), ('Khay đèn', '24 dấu : 4 = 6 vòng')],
         titles=['Sáu bàn tròn với sáu thuyền trưởng. Từ bàn này sang bàn kế tiếp, mọi người dời đi một ghế',
                 'Sáu bàn cho bốn khách, xếp hai dòng. Mỗi bàn ở dòng dưới là ảnh trong gương của bàn ở trên',
@@ -87,7 +87,7 @@ def first(t, num):
     for i in range(1, 6):
         a, b = spot(x, y, r + 14, i, 6)
         s.add(f'<circle cx="{a:.1f}" cy="{b:.1f}" r="26" fill="#ffffff" stroke="{BLUE}" stroke-width="2" stroke-dasharray="5 4"/>')
-        s.text(a, b + 9, 6 - i, BLUE, size=26, bold=True)
+        s.text(a, b + 6, t['left'].format(6 - i), BLUE, size=16, bold=True)
         if i == 3:
             s.text(a + 36, b + 14, f'{t["chair"]} {i}', at='start', size=16)
         else:
