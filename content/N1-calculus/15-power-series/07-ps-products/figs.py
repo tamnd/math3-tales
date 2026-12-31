@@ -112,7 +112,7 @@ def undo(t, num):
         s.text(x0 + x * u, y0 + 25, num(x), size=15)
     s.curve([(x0 - u + 6, y0 - h), (x0 + u - 6, y0 - h)], INK, 3)
     for x in (x0 - u, x0 + u):
-        s.ring(x, y0 - h, 5, 5, INK, 2)
+        s.ring(x, y0 - h, 5, 5, INK, 2, '')
     s.curve([(x0 - u, y0 - 2 * h), (x0 + u, y0)], ORANGE, 3)
     s.curve([(x0 + k / 100 * u, y0 - h / (1 - k / 100)) for k in range(-100, 77)], BLUE, 3.5)
     s.text(x0 + .62 * u, y0 - 3.6 * h, t['undo'], BLUE, 'end', 16, True)

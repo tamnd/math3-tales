@@ -71,7 +71,7 @@ So the new lamp can be read at each mark that lies in both rings, and it shows t
 | $1,1,1,1,\ldots$ | $0,1,\frac12,\frac13,\ldots$ | $0,1,\frac32,\frac{11}6,\ldots$ | totals of $1+\frac12+\frac13+\cdots$ |
 | $1,1,1,1,\ldots$ | $1,-1,0,0,\ldots$ | $1,0,0,0,\ldots$ | the number $1$ |
 
-On the stroke itself the rule can break. The lamp with the labels $1,-\frac1{\sqrt2},\frac1{\sqrt3},-\frac1{\sqrt4},\ldots$ can be read at mark $1$, for its shares change sign and shrink to $0$. Multiply it by itself. On line $n$ all $n+1$ panes have the same sign, and none is smaller than $\frac2{n+2}$. So the line has at least the size $\frac{2n+2}{n+2}$, which is never less than $1$. The shares of the product do not go to $0$, and mark $1$ is dark. In the proof we needed that the *sizes* have a finite sum, and on the stroke this is not promised.
+On the stroke itself the rule can break. The lamp with the labels $1,-\frac1{\sqrt2},\frac1{\sqrt3},-\frac1{\sqrt4},\ldots$ can be read at mark $1$, for its shares change sign and shrink to $0$. Multiply it by itself. On line $n$ all $n+1$ panes have the same sign. The numbers $k+1$ and $n-k+1$ under the two roots have the sum $n+2$, so their product is at most $\left(\frac{n+2}2\right)^2$, and no pane is smaller than $\frac2{n+2}$. So the line has at least the size $\frac{2n+2}{n+2}$, which is never less than $1$. The shares of the product do not go to $0$, and mark $1$ is dark. In the proof we needed that the *sizes* have a finite sum, and on the stroke this is not promised.
 
 ## The lamp that undoes a lamp
 
@@ -88,7 +88,7 @@ Call the unknown labels $e_0,e_1,e_2,\ldots$. The product must be $1$, so line $
 | 4 | $e_4-e_3-e_2=0$ | $e_4=5$ |
 | 5 | $e_5-e_4-e_3=0$ | $e_5=8$ |
 
-Oliver read the last column aloud, and at $13$ he put down his pencil. "Those are the rabbits!" Each label is the sum of the two before it, and so grows the number of pairs in the old rabbit problem. Nobody had put them into the lamp. They sat in the fraction $\frac1{1-x-x^2}$ all the time.
+Oliver read the last column aloud, and at $13$ he put down his pencil. "Those are the rabbits!" Each label is the sum of the two before it, and the number of pairs in the old rabbit problem grows in the same way. Nobody had put them into the lamp. They sat in the fraction $\frac1{1-x-x^2}$ all the time.
 
 So far this is only a wish: *if* there is such a lamp, it has these labels. Now the test. Each label is at most twice the one before, so $e_n\le2^n$, and between the marks $-\frac12$ and $\frac12$ the lamp can be read. There we may multiply it by $1-x-x^2$ along the slanted lines, and this gives $1$, for so the labels were made. So for these marks
 

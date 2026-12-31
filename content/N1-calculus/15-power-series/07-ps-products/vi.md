@@ -68,7 +68,7 @@ Vậy ở mỗi vạch nằm trong cả hai vòng sáng, ta đọc được đè
 | $1,1,1,1,\ldots$ | $0,1,\frac12,\frac13,\ldots$ | $0,1,\frac32,\frac{11}6,\ldots$ | các tổng của $1+\frac12+\frac13+\cdots$ |
 | $1,1,1,1,\ldots$ | $1,-1,0,0,\ldots$ | $1,0,0,0,\ldots$ | số $1$ |
 
-Ngay trên vạch sơn thì quy tắc có thể hỏng. Đèn có các nhãn $1,-\frac1{\sqrt2},\frac1{\sqrt3},-\frac1{\sqrt4},\ldots$ đọc được ở vạch $1$, vì các phần góp đổi dấu luân phiên và nhỏ dần về $0$. Hãy nhân nó với chính nó. Trên đường số $n$, cả $n+1$ ô cùng một dấu, và ô nào cũng không nhỏ hơn $\frac2{n+2}$. Vậy cả đường có độ lớn ít nhất $\frac{2n+2}{n+2}$, không bao giờ dưới $1$. Các phần góp của tích không tiến về $0$, và vạch $1$ tối. Trong chứng minh ta đã cần tổng của các *độ lớn* là hữu hạn, mà trên vạch sơn thì không ai hứa điều đó.
+Ngay trên vạch sơn thì quy tắc có thể hỏng. Đèn có các nhãn $1,-\frac1{\sqrt2},\frac1{\sqrt3},-\frac1{\sqrt4},\ldots$ đọc được ở vạch $1$, vì các phần góp đổi dấu luân phiên và nhỏ dần về $0$. Hãy nhân nó với chính nó. Trên đường số $n$, cả $n+1$ ô cùng một dấu. Hai số dưới hai dấu căn là $k+1$ và $n-k+1$, có tổng $n+2$, nên tích của chúng nhiều nhất là $\left(\frac{n+2}2\right)^2$, và không ô nào nhỏ hơn $\frac2{n+2}$. Vậy cả đường có độ lớn ít nhất $\frac{2n+2}{n+2}$, không bao giờ dưới $1$. Các phần góp của tích không tiến về $0$, và vạch $1$ tối. Trong chứng minh ta đã cần tổng của các *độ lớn* là hữu hạn, mà trên vạch sơn thì không ai hứa điều đó.
 
 ## Ngọn đèn xóa một ngọn đèn
 
