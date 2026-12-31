@@ -19,7 +19,7 @@ TEXT = {
         near='How near?', near2='wrong by less than 1/100', sure='How certain?', sure2='except 1 count in 20', late='How late?', late2='after so many throws:',
         heads='heads in 100 throws', chance='chance', after='after', throws=['the start', '1 throw', '2 throws', '3 throws'], h='heads: times 1.5', t='tails: as it is', factor='factor for each head', promise='promise', best='1.5',
         old='old promise', new='Hoeffding', nights='nights', share='share of heads', mornings='mornings', limit='1 in 20', once='one look after 1000 nights: 0.0067',
-        road=[('Heads', 'a sum'), ('Slate', 'a product'), ('Mean', 'also a product'), ('Mean / tower', 'a promise'), ('Best factor', 'one for all coins'), ('The gap', '18,445 throws')], cond='needs independence'),
+        road=[('Heads', 'a sum'), ('Slate', 'a product'), ('Mean', 'also a product'), ('Mean / tower', 'a promise'), ('Hoeffding', 'one for all coins'), ('The gap', '18,445 throws')], cond='needs independence'),
     'vi': dict(
         titles=['Một trang sổ đăng ký với ba câu hỏi: sai chưa tới một phần trăm, hai mươi đợt chỉ được trượt một, và chỗ trống cho số lần tung',
                 'Các cột ứng với số lần ngửa trong 100 lần tung; những cột từ 40 trở xuống và từ 60 trở lên có màu cam',
@@ -32,7 +32,7 @@ TEXT = {
         near='Gần chừng nào?', near2='sai chưa tới 1/100', sure='Chắc đến đâu?', sure2='20 đợt chỉ được trượt 1', late='Muộn là bao giờ?', late2='sau chừng ấy lần tung:',
         heads='số lần ngửa trong 100 lần tung', chance='xác suất', after='sau', throws=['lúc đầu', '1 lần tung', '2 lần tung', '3 lần tung'], h='ngửa: nhân với 1,5', t='sấp: để nguyên', factor='thừa số cho mỗi lần ngửa', promise='lời hứa', best='1,5',
         old='lời hứa cũ', new='Hoeffding', nights='đêm', share='tỉ lệ ngửa', mornings='số buổi sáng', limit='1 trong 20', once='nhìn một lần sau 1000 đêm: 0,0067',
-        road=[('Số lần ngửa', 'một tổng'), ('Tấm bảng', 'một tích'), ('Trung bình', 'cũng là một tích'), ('Trung bình / tháp', 'một lời hứa'), ('Thừa số tốt nhất', 'chung cho mọi đồng xu'), ('Chỗ trống', '18\u202f445 lần tung')], cond='cần độc lập'),
+        road=[('Số lần ngửa', 'một tổng'), ('Tấm bảng', 'một tích'), ('Trung bình', 'cũng là một tích'), ('Trung bình / tháp', 'một lời hứa'), ('Hoeffding', 'chung cho mọi đồng xu'), ('Chỗ trống', '18\u202f445 lần tung')], cond='cần độc lập'),
 }
 
 

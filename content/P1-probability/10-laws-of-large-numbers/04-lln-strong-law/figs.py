@@ -17,10 +17,10 @@ TEXT = {
                 'A table of the sixteen products of four steps a and b; eight of them are orange',
                 'Five curves over ten thousand crossings that enter the outer band and then the inner band around one half',
                 'The first 24 binary digits of 1/3, 1/4 and 1/7 as squares, with the share of ones they settle at',
-                'Boxes from the ring to the strong law, with the conditions under two of them'],
+                'Boxes from the ring to the strong law, with one condition above the boxes and one below'],
         share='share of heads', crossings='crossings', bell='bell', nights='night', column='column: the weak law', row='row: the strong law', s1='sum of 1/n', s2='sum of 1/n²', terms='terms',
         always='always 1', zero='mean 0', settle='settles at', digits='binary digits',
-        road=[('A ring', 'the share is far off'), ('Fourth power', 'mean below 3n²'), ('A ring at n', 'at most 1875 : n²'), ('Finite sum', 'there is a last ring'), ('All bells', 'each falls silent'), ('Strong law', 'near, and it stays')],
+        road=[('A ring', 'the share is far off'), ('Fourth power', 'mean below 3n²'), ('A ring at n', 'at most 1875/n²'), ('Finite sum', 'there is a last ring'), ('All bells', 'each falls silent'), ('Strong law', 'near, and it stays')],
         c1='needs independence', c2='for every distance'),
     'vi': dict(
         titles=['Tỉ lệ ngửa trong bốn mươi chuyến đầu, dải từ 0,4 đến 0,6, và chuông ở các chuyến 1, 3, 4, 5, 8 và 20',
@@ -29,10 +29,10 @@ TEXT = {
                 'Bảng mười sáu tích gồm bốn bước a và b; tám ô có màu cam',
                 'Năm đường qua mười nghìn chuyến, đi vào dải ngoài rồi vào dải trong quanh một nửa',
                 'Hai mươi tư chữ số nhị phân đầu tiên của 1/3, 1/4 và 1/7 vẽ thành ô vuông, kèm giá trị mà tỉ lệ chữ số 1 tiến tới',
-                'Các ô đi từ tiếng chuông đến luật mạnh, hai điều kiện ghi dưới hai ô'],
-        share='tỉ lệ ngửa', crossings='số chuyến', bell='chuông', nights='đêm', column='cột: luật yếu', row='hàng: luật mạnh', s1='tổng các 1/n', s2='tổng các 1/n²', terms='số số hạng',
-        always='luôn bằng 1', zero='trung bình 0', settle='lặng dần ở', digits='chữ số nhị phân',
-        road=[('Tiếng chuông', 'tỉ lệ lệch xa'), ('Lũy thừa bốn', 'trung bình dưới 3n²'), ('Kêu ở chuyến n', 'nhiều nhất 1875 : n²'), ('Tổng hữu hạn', 'có tiếng cuối cùng'), ('Mọi chuông', 'chiếc nào cũng im'), ('Luật mạnh', 'đã gần thì ở lại')],
+                'Các ô đi từ tiếng chuông đến luật mạnh, một điều kiện ghi phía trên và một điều kiện ghi phía dưới'],
+        share='tỉ lệ ngửa', crossings='số chuyến', bell='chuông', nights='đêm', column='cột: luật yếu', row='hàng: luật mạnh', s1='tổng các 1/n', s2='tổng các 1/n²', terms='số các số hạng',
+        always='luôn bằng 1', zero='trung bình 0', settle='lặng dần về', digits='chữ số nhị phân',
+        road=[('Tiếng chuông', 'tỉ lệ lệch xa'), ('Lũy thừa bốn', 'trung bình dưới 3n²'), ('Kêu ở chuyến n', 'nhiều nhất 1875/n²'), ('Tổng hữu hạn', 'có tiếng cuối cùng'), ('Mọi chuông', 'chiếc nào cũng im'), ('Luật mạnh', 'đã gần thì ở lại')],
         c1='cần độc lập', c2='với mọi khoảng cách'),
 }
 
@@ -133,7 +133,7 @@ def five(t, num):
     def X(n):
         return x0 + w * (log10(n) - 1) / 3
     s.rect(x0, y0 - .1 * v, w, .2 * v, BLUE, opacity=.13)
-    s.rect(x0, y0 - .01 * v, w, .02 * v, BLUE, opacity=.45)
+    s.rect(x0, y0 - .01 * v, w, .02 * v, YELLOW, opacity=.9)
     for q in (.3, .4, .5, .6, .7):
         s.line(x0, y0 - (q - .5) * v, x0 + w, y0 - (q - .5) * v, PALE, 1.2)
         s.text(x0 - 10, y0 - (q - .5) * v + 5, num(q), at='end', size=14)
