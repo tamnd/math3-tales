@@ -1,238 +1,206 @@
 ---
 title: Wet or Torn or Both
+form: 2
+quote: "Of the one hundred and seventy-five letters, one hundred and ninety are damaged."
+by: "The night sorter, in his report on the storm"
 ---
 
-::: riddle
-| Each of us has a house with a name.
-| A man put us in there without a light.
-| You may not look in at any door.
-| How likely is it that no one is right?
+The night sorter of the post knew everybody in the city, and he had never seen one of them. He came to work when the streets were empty and went home before they filled. But for thirty years he had read every envelope. He knew who pressed too hard with the pen, who had moved house in a hurry, and who had owed a certain aunt an answer since the spring. He spoke of them all with affection, as other people speak of the persons in a novel.
 
-*Chapter 5. The Wrong Envelopes*
+Then came the night of the storm. The sea walked in under the door of the sorting room, the wind climbed in through the window, and the two of them went through the post together without asking anybody. The night sorter saved every letter. He numbered them, dried them on a string above the stove, wrote down on one list the numbers of those that were wet and on another the numbers of those that were torn, and sent them all off with the morning post. After that he wrote a report to the head office.
+
+| Letters of that night | Number |
+|---|---:|
+| Wet | 102 |
+| Torn | 88 |
+| Damaged | 190 |
+| All the letters in the room | 175 |
+
+The head office sent the report back. In the margin somebody had drawn a question mark, not a large one, but very neat.
+
+When Alice and Oliver came by, he was lying on the floor with a lamp and looking under the stove. They were the first people of the city he had ever met, and he told Oliver politely that from his handwriting he had imagined him taller.
+
+"There are fifteen letters missing," he explained. "If a hundred and ninety are damaged, there must have been a hundred and ninety at least. I have found a hundred and seventy-five. The others cannot have gone far."
+
+![Figure 1. The sorting room, three days after the storm. The string is empty: only the lists are left.](figs/01-en.svg)
+
+## A small storm
+
+The letters themselves could not be asked, for they were in people's pockets by now, all over the city. So Alice asked for twelve old envelopes and a watering can. Twelve envelopes have one great advantage over a hundred and seventy-five: you can see all of them at once.
+
+They numbered the envelopes and laid them out on the floor. Oliver was the rain. Unfortunately Euclid was already asleep on the envelopes, and when the rain began he left, in a straight line, with all his claws. The storm was over sooner than planned, and they counted. Seven envelopes were wet. Six were torn. That made thirteen damaged envelopes out of twelve.
+
+So there it was again, and this time it was small enough to look at. Before you read on, make a guess: where is the thirteenth envelope?
+
+Alice laid a ring of string round the wet envelopes and a second ring round the torn ones. It could be done only in one way: the two rings had to overlap.
+
+![Figure 2. The twelve envelopes after the small storm. Three of them lie in both rings, and two in neither.](figs/02-en.svg)
+
+There is no thirteenth envelope. Numbers 5, 6 and 7 are wet and also torn. When we counted the wet ones, they were there. When we counted the torn ones, they were there again. The sum $7+6$ counts these three twice, and so it is $3$ too large.
+
+::: {.verse}
+**The Thirteenth Envelope**
+
+| I had a dozen envelopes,
+|     And seven had got wet,
+| And six were torn, which makes thirteen.
+|     I haven't solved it yet.
+|
+| I looked for number thirteen then
+|     Beneath the stove and chair,
+| And asked the cat, who looked at me
+|     As if it might be there.
+|
+| But three were wet and torn at once,
+|     And each of them, I fear,
+| When I called "Wet!" and I called "Torn!"
+|     Had twice responded "Here!"
 :::
 
-::: sofar
-**The story so far.** It is the fifth week in the City of Bridges. On Friday the storm opened the window of the pigeon post, blew all the letters out of their envelopes and threw down the letter shelf. On Saturday the inspector of the posts signed that two of the pigeons must share a hole. Behind the shelf was one hole more, with the words TOLL HOUSE, and a chick hatched. On the floor lay a hundred and sixty letters and a hundred and sixty envelopes. "I'll help," whispered the night watch.
+## Once each
+
+Let us give the two rings short names. The set of the wet envelopes is $A$, and the set of the torn ones is $B$. A **set** is a collection of things, and $\lvert A\rvert$ is the number of things in it, so here $\lvert A\rvert=7$ and $\lvert B\rvert=6$.
+
+The envelopes that lie in at least one of the rings form the **union** $A\cup B$. The envelopes that lie in both form the **intersection** $A\cap B$. In words, the union is "wet or torn", and here we must be careful with a small word. If somebody offers you tea or coffee, he will be surprised when you take both. In mathematics you may take both: "wet or torn" always includes "wet and torn".
+
+Now the thirteen can be repaired:
+
+$$\lvert A\cup B\rvert=\lvert A\rvert+\lvert B\rvert-\lvert A\cap B\rvert=7+6-3=10$$
+
+Why is this right for any two sets, and not only for these twelve envelopes? Follow one envelope through the sum. If it is only wet, it is counted once with $A$ and never again. If it is only torn, it is counted once with $B$. If it is both, it is counted twice and taken away once, and that leaves once. And an envelope that is neither does not appear at all. In the end each damaged envelope counts exactly once, and that is all we ever mean by counting.
+
+![Figure 3. Seven wet and six torn, put end to end, make thirteen. Pushed over each other, they cover ten envelopes.](figs/03-en.svg)
+
+This is the smallest case of the **principle of inclusion and exclusion**: we include too much, and then we exclude what came in too often.
+
+The night sorter fetched the two real lists. He read out the wet numbers, Alice looked for each of them among the torn ones, and Oliver made a stroke whenever she found it. There were $60$ strokes. So
+
+$$102+88-60=130$$
+
+letters were damaged, and $175-130=45$ were sound.
+
+The night sorter was relieved, but he was also a precise man. If $60$ letters had been counted twice, why were there only $15$ too many? Because his report had not said a word about the sound letters. The $45$ of them had quietly filled up most of the hole, and only $60-45=15$ still stuck out.
+
+One thing should be noticed. The number $60$ did not come out of $102$ and $88$ by any calculation. Somebody had to compare the lists.
+
+## Every fourth and every sixth
+
+Sometimes "both" can be found without a list, if you think about what it means. In the sorting room there was a wall with $100$ pigeonholes, numbered from $1$ to $100$. The storm had been strangely orderly there. In every fourth hole there was water, and every sixth hole had lost its door. How many holes must the carpenter visit?
+
+Every fourth hole is wet, so there are $100/4=25$ of them. For every sixth we divide $100$ by $6$ and drop the remainder, because after $96$ there is no complete step of six left. That gives $16$. For "both", Oliver said without hesitation: every fourth and every sixth, so every twenty-fourth. Those are $24$, $48$, $72$ and $96$, and the carpenter must visit $25+16-4=37$ holes.
+
+The night sorter put his hand into hole $12$. It was wet, and it had no door, and it is not a multiple of $24$.
+
+A hole has both faults when its number is a multiple of $4$ and also of $6$. The first such number is $12$, for $4$ and $6$ already share a factor $2$. And after $12$ they come at every twelfth step, and nowhere between. For if we divide such a number by $12$, the remainder is again a multiple of $4$ and of $6$, and it is smaller than $12$, so it can only be $0$. Up to $100$ there are $8$ multiples of $12$:
+
+$$25+16-8=33$$
+
+The carpenter visits $33$ holes, and $67$ are in order.
+
+![Figure 4. The wall of pigeonholes. Every fourth is wet, every sixth has no door, and the eight with both faults are the multiples of 12.](figs/04-en.svg)
+
+## The third list
+
+The second report went off, and it came back too. The head office asked whether anything was known about the paw prints.
+
+A good deal was known about them. On the night of the storm Euclid had disapproved of the wet floor, and he had crossed the room on the post. The night sorter had a list of that as well, with $50$ letters on it, but he had not liked to mention it. Now there were three sets: $A$ wet, $B$ torn and $C$ with paw prints. They compared the lists two at a time.
+
+| On both lists | Letters |
+|---|---:|
+| Wet and torn | 60 |
+| Wet and paw prints | 32 |
+| Torn and paw prints | 28 |
+| Together | 120 |
+
+By now Oliver knew how it was done. Add up the lists, and take away what is on two of them: $102+88+50=240$, and $240-120=120$. He wrote down $120$ and underlined it.
+
+Alice looked at the line for some time. Wet or torn had been $130$ letters. A cat had walked over the post, and that had repaired ten of them.
+
+It is impossible, of course. With one more kind of damage there can be more damaged letters, or just as many, but never fewer. So back to the twelve envelopes, and Euclid, whose paws were still wet, was kind enough to walk across once more. He stepped on numbers 4, 7, 10 and 11. Now $7+6+4=17$, and the pairs of rings share $3$, $2$ and $2$ envelopes, which makes $7$. Then $17-7=10$, and yet $11$ of the envelopes lie in a ring. Which one has been lost?
+
+![Figure 5. Three rings. Only envelope 12 is still sound.](figs/05-en.svg)
+
+It is number 7, in the very middle. It is wet, torn and stepped on, so it was counted three times. But it also belongs to all three pairs, so it was taken away three times. The most damaged envelope in the whole room was missing from the count of the damaged ones. We must give it back, once.
+
+| Faults of the envelope | Counted in the lists | Taken away in the pairs | Given back | At the end |
+|---|---:|---:|---:|---:|
+| One | 1 | 0 | 0 | 1 |
+| Two | 2 | 1 | 0 | 1 |
+| Three | 3 | 3 | 1 | 1 |
+
+![Figure 6. Three envelopes on their way through the sum. A full mark counts it, an empty mark takes it away.](figs/06-en.svg)
+
+The table has a line for every kind of damaged envelope, so it proves the rule for any three sets, large or small. The set of the things that lie in all three is $A\cap B\cap C$:
+
+$$\begin{aligned}\lvert A\cup B\cup C\rvert={}&\lvert A\rvert+\lvert B\rvert+\lvert C\rvert\\&-\lvert A\cap B\rvert-\lvert A\cap C\rvert-\lvert B\cap C\rvert\\&+\lvert A\cap B\cap C\rvert\end{aligned}$$
+
+For the twelve envelopes this is $17-7+1=11$, as it should be. For the post they went through all three lists together and found $20$ letters that stood on every one of them. So $240-120+20=140$ letters were damaged, and $175-140=35$ were sound.
+
+Alice wanted to see it with her own eyes. She drew the three rings and filled them from the inside. In the middle go the $20$. Wet and torn are $60$, and $20$ of those are already in the middle, so $40$ belong beside it. When everything that is shared has found its place, the wet ring still needs $102-40-20-12=30$, and the others are filled in the same way.
+
+![Figure 7. The 175 letters. Each stands in exactly one part, and the seven parts inside the rings add up to 140.](figs/07-en.svg)
+
+Seven numbers, no letter in two places, and the sum is $140$. The night sorter wrote his third report. It began with the sound letters this time. Then he looked under the stove once more, out of habit, and found Euclid.
+
+## The road so far
+
+![Figure 8. From two lists to three. What is counted too often is taken away, and what is taken away too often is given back.](figs/08-en.svg)
+
+The kettle on the stove had something to say about it, and it took a long breath first:
+
+::: {.verse}
+**What the Kettle Sang**
+
+| Three lists there are. We add them all,
+| And get a sum that is too tall.
+| For every pair we take away
+| What stands on both. And now, we say,
+| It must be right! But hurt the most
+| Are those now missing from the post.
+| So give them back, and you will see
+| Each spoilt one once, not two or three.
 :::
 
-On Sunday morning the happiest man in the City of Bridges sat on the top stair of the pigeon post. He had a pot of glue between his knees. He was long and thin, and he whispered, as he does by day too, because he is not used to anything else.
-
-"Done," whispered the night watch. "Every letter is in an envelope. Every envelope has a letter. And all of them are shut." He held up his hands to show it. Two of the fingers no longer came apart.
-
-Postmaster Gurrisk had climbed the ninety-one steps with bread for the pigeons. Now he stood there and had tears in his eyes. "A hundred and sixty letters," he said. "In one night. And you read all the names, by candle."
-
-"No candle," whispered the night watch. "The pigeons were asleep."
-
-"Then how did you read the names?" asked Alice.
-
-The night watch looked at her kindly. "At night," he whispered, "the night watch sees nothing."
-
-It became quiet on the stairs. One could hear the glue dry.
-
-![Figure 1. Sunday morning. A hundred and sixty envelopes lie on the floor of the pigeon post. All of them are shut, and nobody knows what is in them.](figs/1-floor.svg)
-
-## A report with three questions
-
-"Then we'll open them again," said Oliver, "and put it right."
-
-"We may not," said Professor Abel. He had found a sheet of paper on the table. It lay so straight that only one person could have put it there. The inspector of the posts had left with the first ferry, but she had not left without a word.
-
-*Report of a Misfortune*, it said at the top. *To be sent with the mail boat on Saturday. No envelope may be opened before this report is complete and signed. Question 1: How many letters are damaged? Each letter counts once. Question 2: What are the damages? Show that they lead to the number in question 1.* There was a third question. Somebody had added it by hand, with a ruler under the words. The professor read it, read it again, and folded the sheet so that one could not see it.
-
-"One after the other," he said.
-
-They were in a bad way, the letters. The rain had come in at the window, and many envelopes were wet. The shelf had fallen on the others, and many were torn. Gurrisk went from one to the next on the tips of his toes with a notebook in his hand. He wanted to pin a slip of paper to each damaged letter, with the words *The post is sorry*.
-
-"One slip for each letter," he said. "Not two. If somebody says it twice, one begins to wonder what else he has done."
-
-After an hour he had two lists. A hundred and two letters were wet. Eighty-eight letters were torn.
-
-"A hundred and ninety," said Oliver. He was already sitting at the table, with a pile of paper and the good pen. "I'll write the slips. It's faster if one person does it."
-
-*The post is sorry*, he wrote. *The post is sorry.* At forty he had found a rhythm. At ninety his hand hurt. At a hundred and fifty he was no longer sorry at all, and he wrote it all the same.
-
-## Two rings of rope
-
-Alice had swept a path through the letters in the meantime. "How many letters are lying here?" she asked.
-
-"A hundred and sixty," said Gurrisk. "I counted them twice."
-
-"Then Oliver has written thirty slips more than there are letters. And I've just stepped over one that has nothing at all."
-
-Oliver laid down the pen. He looked at the hundred and ninetieth slip. It was the best of them all.
-
-"Some of them get two," said Alice. She took the washing line down from its hook and laid a large ring on the floor. "All the wet ones go in here." Beside it she laid a second ring. "And all the torn ones go in here." Then she picked up the nearest letter and stood still with it. A corner of it was hanging down, and water was dripping out.
-
-She held it over the left ring. She held it over the right ring. Then she gave the letter to the night watch to hold, took hold of the right ring and pulled it over the edge of the left one.
-
-"There," she said, and she put the letter where the rings covered each other.
-
-They all helped, and at noon the hundred and sixty letters were sorted. Forty-two lay on the left and were only wet. Twenty-eight lay on the right and were only torn. In the middle lay sixty that were both, and outside lay thirty, dry and whole.
-
-![Figure 2. Two rings of rope. The left one holds 102 letters and the right one holds 88. The 60 in the middle are in both.](figs/1-two.svg)
-
-"The sixty in the middle are on both of your lists," said Alice. "So they've got two slips. If you take one off each of them, it's right."
-
-"A hundred and ninety less sixty," said Oliver. "A hundred and thirty."
-
-Alice pointed from left to right. "Forty-two and sixty and twenty-eight."
-
-"A hundred and thirty," said Oliver, and he was so relieved that he forgot his hand.
-
-## Somebody has walked on them
-
-Gurrisk pinned. He did it slowly, and at each letter he said the words as well. At the third letter he bent down lower.
-
-"Oh," he said.
-
-On the envelope were three small toes and a heel. There were more of them, in a row, as if somebody had walked across the address in thought. Gurrisk looked at the holes in the wall. The ten pigeons looked at the ceiling.
-
-"Their feet were wet," he said. "They were upset, and they walked home. It isn't their fault. But it's a damage." And he took out his notebook. Fifty letters had footprints.
-
-"A third ring," said Alice. She laid it so that it reached into both of the others, and there was a place in the middle where all three of them met.
-
-This time Oliver did not write one word too early. He was somebody who learned from pain. "A slip for each list," he said. "That's a hundred and two and eighty-eight and fifty, so two hundred and forty. Some have two now, and so I take one off for each pair of lists. Wet and torn are sixty. Wet with feet are thirty-two. Torn with feet are twenty-eight. That makes a hundred and twenty." He wrote it down. "Two hundred and forty less a hundred and twenty is a hundred and twenty. Done!"
-
-"It was a hundred and thirty before," said Alice.
-
-"Yes."
-
-"And since then some more have been walked on."
-
-Oliver looked at his number. A hundred and thirty letters had been damaged, then new ones were added, and now there were a hundred and twenty.
-
-At least ten letters have lost their slip. Which ones are they? Take one letter from each part of the three rings, pin on one slip for each ring that it lies in, and then take one off for each pair of rings.
-
-## The worst letter
-
-It was Gurrisk who found the first one. He held it with both hands.
-
-It was the worst letter in the whole room. It was so wet that the ink had run. It was torn on two sides. And right across the address somebody had walked, turned round, and walked back again. There was not one slip on it.
-
-"This one has everything," said Gurrisk, "and we don't say sorry to it at all." He had to sit down.
-
-![Figure 3. One slip for each ring, less one for each pair of rings. The letters in the middle of the three rings have lost all their slips.](figs/1-three.svg)
-
-Oliver took the letter from him. He held up one finger for wet, one for torn and one for the feet. "It got three," he said. "Then I took one off because it's wet and torn. I took one off because it's wet and walked on. And I took one off because it's torn and walked on." With each sentence he bent one finger down, and then he was looking at his fist. "Three things make three pairs. I went there three times. With two things I only take one away, and one stays. But here I've taken them all."
-
-"How many letters are like that?" asked the professor.
-
-Alice counted in the middle, where the three rings met. "Twenty."
-
-"Then these twenty get one back," said Oliver. "A hundred and twenty and twenty is a hundred and forty."
-
-"It was a hundred and thirty," said Alice, "and ten have only footprints." She walked round the outside once more and counted the letters that nothing had happened to. There were twenty of them. "And a hundred and forty and twenty is a hundred and sixty."
-
-They pinned until the sun was low. Every damaged letter had one slip now, and none had two. The worst letter got the slip with the number a hundred and ninety, because that was the best one. Oliver had fifty left over.
-
-"Keep them," said Gurrisk. "With us there's always another time."
-
-![Figure 4. The worst letter gets three slips, loses three, and gets one back.](figs/1-worst.svg)
-
-Then the postmaster wrote the number 140 in the first line of the report, in ink. Under it Professor Abel wrote the second answer.
-
-$$102 + 88 + 50 - 60 - 32 - 28 + 20 = 140$$
-
-At dusk the night watch put on his hat, for his work began. At the door he turned round once more. "Was it a help?" he whispered.
-
-Alice looked at Oliver, and Oliver looked at the glue.
-
-"It was a great help," said Gurrisk, because he is like that. And the night watch went down the ninety-one steps so lightly that one did not hear him.
+The head office was satisfied for a whole day. Then it wrote that according to the regulations a letter without a stamp is damaged too, and the storm had floated off a good many stamps. That makes a fourth list. Two lists needed one step back, and three needed a step back and a step forward. How long does this go on?
 
 ## The mathematical secret
 
-Let $A$ and $B$ be two finite sets. $\lvert A \rvert$ is the number of things in $A$. The things that are in $A$ or in $B$ or in both make up the union $A \cup B$, and the things that are in both make up the intersection $A \cap B$. If you add the two lists, you count the middle twice. So
+> A **set** $A$ is a collection of things, and $\lvert A\rvert$ is the number of things in it. All sets here are finite.
+>
+> The **union** $A\cup B$ holds everything that is in at least one of the two sets. The **intersection** $A\cap B$ holds everything that is in both.
+>
+> **Two sets:** $\lvert A\cup B\rvert=\lvert A\rvert+\lvert B\rvert-\lvert A\cap B\rvert$.
+>
+> **Three sets:** add the three sizes, take away the sizes of the three intersections of two sets, and add the size of $A\cap B\cap C$.
+>
+> **What is left outside:** if there are $N$ things in all, then $N-\lvert A\cup B\rvert$ of them are in neither set.
+>
+> **Multiples:** to count the multiples of $d$ from $1$ to $N$, divide $N$ by $d$ and drop the remainder.
 
-$$\lvert A \cup B \rvert = \lvert A \rvert + \lvert B \rvert - \lvert A \cap B \rvert.$$
+How to read the signs: $\lvert A\rvert$ is read "the size of $A$". The sign $\cup$ looks like a bowl, and everything goes in. The sign $\cap$ is the bowl turned over, and only what lies in both sets stays under it.
 
-With three sets you take away each pair, and then the middle comes back once:
+## Alice's notebook
 
-$$\begin{aligned} \lvert A \cup B \cup C \rvert ={}& \lvert A \rvert + \lvert B \rvert + \lvert C \rvert \\ & - \lvert A \cap B \rvert - \lvert A \cap C \rvert - \lvert B \cap C \rvert \\ & + \lvert A \cap B \cap C \rvert. \end{aligned}$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| "Or" means at least one | Two rings that overlap | Know what is being counted |
+| Take away the pair once | Three envelopes that call "Here!" twice | Join two lists |
+| Give back the middle | Envelope 7, counted three times and taken away three times | Join three lists |
+| Common multiples | Pigeonhole 12, wet and without a door | Find "both" without a list |
+| Fill the rings from the inside | 20 first, then 40 beside it | Check the answer in another way |
 
-You need not believe the formula. You can ask each letter. A letter in one ring is counted $1$ time. A letter in two rings is counted $2 - 1 = 1$ time, and a letter in all three rings $3 - 3 + 1 = 1$ time. A letter outside is never counted. That is the whole proof: **each one counts once.**
+## Think about it
 
-It works with numbers too. How many of the numbers from 1 to 100 can be divided by 2 or by 3? There are $50$ and $33$, and the $16$ numbers that can be divided by 6 are in both lists. So there are $50 + 33 - 16 = 67$.
+1. Suppose the lists were lost, and we knew only that $102$ of the $175$ letters were wet and $88$ were torn. What is the smallest possible number of letters that were both? What is the largest?
+2. How many of the numbers from $1$ to $30$ can be divided by $2$, by $3$ or by $5$?
+3. The three pairs of lists had $60$, $32$ and $28$ letters in common, together $120$. How many letters had exactly two kinds of damage?
 
-::: verse
-| One slip for the wet, and one for the torn,
-| and one for the marks of feet.
-| Then take one off for every two
-| that on one letter meet.
-|
-| But the letter with all three of them
-| has lost all three again.
-| So give it one, and count the slips:
-| there's one for each letter then.
-
-*Gurrisk said it while he pinned, so that he would not lose his place. He means each damaged letter. The others got a friendly look.*
+::: {.answers}
+**Answers.** 1. At least $15$ and at most $88$. The union cannot be larger than $175$, so $102+88$ minus the common part is at most $175$, and the common part is at least $15$. It cannot be larger than the smaller list, which has $88$. Both ends can happen: $15$ if no letter is sound, and $88$ if every torn letter is also wet. 2. There are $15+10+6=31$ multiples of $2$, $3$ and $5$. The multiples of $6$, $10$ and $15$ are taken away, $5+3+2=10$. The number $30$ is a multiple of all three and is given back. So $31-10+1=22$, and $8$ numbers are left. 3. There were $60$. Each of the $20$ letters with all three faults is in all three pairs, so it is among the $120$ three times. That leaves $120-3\cdot20=60$, which is $40+12+8$ in Figure 7.
 :::
 
-::: {.play #one-slip}
-![](figs/play-still.svg)
+## History notes
 
-**One slip for each.** The three rings lie on the floor, and in each part you see how many slips a letter there has. With the buttons you give or take slips: for each ring, for each pair of rings, and for all three together. First each letter in a ring must get exactly one slip. In the second round only the letters with at least two damages get one, and in the third only those with exactly one. *On paper: draw three rings that overlap and do the first round with matchsticks.*
-:::
+**The hundred pensioners.** Lewis Carroll, who wrote about Alice in Wonderland, printed puzzles in the form of stories in a magazine and answered his readers there. One of them asks about a hundred old soldiers. Of these, 70 have lost an eye, 75 an ear, 80 an arm and 85 a leg. How many, at least, have lost all four? Nineteen answers came in. Carroll printed the solution of a reader called Polar Star and said that it was better than his own: there are $70+75+80+85=310$ wounds among $100$ men, so if each man has three, ten wounds are still left, and at least ten men have four. As in the first report of the night sorter, the sum of the lists is larger than the number of men, because one man stands on several lists.
 
-## Puzzles
-
-1. How many of the numbers from 1 to 100 can be divided by 2 or by 3 or by 5?
-2. How many of the numbers from 1 to 100 can be divided by 4 or by 6? Be careful in the middle.
-3. Before Alice laid the rings, one knew only this: there are 160 letters, 102 are wet and 88 are torn. How many must be both, at least? How many can be both, at most?
-
-::: answers
-**1.** 74. The lists have 50, 33 and 20 numbers. The pairs are the numbers that can be divided by 6, by 10 and by 15, and there are 16, 10 and 6 of them. By 30 you can divide 3 of them. So $103 - 32 + 3 = 74$. **2.** 33. There are 25 and 16 in the lists. In both are the numbers that can be divided by 12, not only by 24, because 12 itself can already be divided by 4 and by 6. There are 8 of them, and $25 + 16 - 8 = 33$. **3.** At least 30, because $102 + 88$ is 30 more than 160. At most 88, for then each torn letter is also wet. The floor of the pigeon post had 60, and nothing but looking could tell you that.
-:::
-
-## Where the story is not quite true
-
-Real damages do not come in such neat lists. One would have to say first how wet is wet. The rule does not help you there. It takes the lists as they are, and it is exact only if the lists are exact.
-
-And the rule does not save you from looking. Whoever wants to use it must know how many letters are in two rings and how many are in three. It is good for the times when these numbers are easier to get than the number you want. With letters on the floor one could also have counted the twenty clean ones. With numbers up to a million you would not want to do that.
-
-## On the landing
-
-There were four plates, and Oliver washed them with his left hand.
-
-"What was the third question?" asked Alice.
-
-Professor Abel took the report out of his coat. He unfolded it on the bollard and put his cup on one corner, because there was some wind. The words stood on the line as if they were waiting for a train.
-
-*Question 3. How great is the chance that not one letter is in its right envelope? Three places after the point. On Saturday I learned from you that one can know a thing without looking. I would like to see it a second time.*
-
-"Not one?" said Oliver. "Out of a hundred and sixty? One of them must be right. By accident." He ate a walnut, and it did not taste as sure as he had said it. "Mustn't it?"
-
-"On Tuesday," said the professor. "First comes tomorrow."
-
-"What's tomorrow?"
-
-From the window of the pigeon post, high above the harbour, they heard a very small sound. *Tk*, it went. *Tk. Tk.* Up there, on top of the twenty letters that nothing had happened to, sat the chick, and it had found out what a beak is for.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · Newspapers on the roof**
-
-When mail was saved from a wrecked ship, the General Post Office in London had to dry it. James Wilson Hyde, who worked for the post, reported that at times the roof of the chief office was used as a "drying-green for shipwrecked newspapers", because there was not enough room indoors. After the steamer European was lost off Ushant in December 1877, a letter-bag from Cape Town came to London. In it were packets of diamonds, and the sea had taken off their addresses. About seven pounds of loose diamonds lay at the bottom. Nobody could say which stone belonged to whom, so they were sold together for 19,000 pounds and the money was shared out. Hyde writes that not a single complaint came.
-
-*Source: James Wilson Hyde, "The Royal Mail: Its Curiosities and Romance", third edition, 1889, chapter VI.*
-:::
-
-::: card
-**In their own words · Three to each, and four to ten men**
-
-Lewis Carroll, who wrote *Alice in Wonderland*, also set puzzles in a magazine and gave marks to the readers. In one of them old soldiers have been hurt. Of a hundred men 70 have lost an eye, 75 an ear, 80 an arm and 85 a leg. How many, at least, must have lost all four? The solution that Carroll printed came from a reader who signed as Polar Star, and he called it better than his own: "Adding the wounds together, we get 70 + 75 + 80 + 85 = 310, among 100 men; which gives 3 to each, and 4 to 10 men." It is the thought that Alice had when she saw 190 slips for 160 letters.
-
-*Source: Lewis Carroll, "A Tangled Tale", Knot X and its answers.*
-:::
-
-::: links
-**Next tale:** 5.2, *Take Away, Give Back, Take Away*, where the chick is not finished yet, and a letter can have four damages.
-
-**Look back:** 1.2, *Either on This Shelf or on That*. There one could only add because no rope lay on two shelves.
-
-**A postcard from the station S7** (The Tile Yard): *"Dear Oliver, our two carpets cover the floor together, and in the middle they lie on top of each other. The customer paid for both. Who paid for the middle? Edmund & Sons, Carpet Branch."*
-
-**In the Math3 Handbook:** D1, section 5.1, the propositions `prop:ie-two-sets` and `prop:ie-three-sets`, the examples `ex:ie-two-or-three` and `ex:ie-none-of-three` and the pitfall `pit:ie-intersections`.
-:::
+*Source: Lewis Carroll, "A Tangled Tale", Knot X and the answers to it, Project Gutenberg.*

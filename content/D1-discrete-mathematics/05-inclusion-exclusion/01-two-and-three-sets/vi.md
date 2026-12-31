@@ -1,236 +1,206 @@
 ---
 title: Ướt, rách, hoặc cả hai
+form: 2
+quote: "Trong số một trăm bảy mươi lăm lá thư, có một trăm chín mươi lá bị hỏng."
+by: "Bác phân thư ca đêm, báo cáo về trận bão"
 ---
 
-::: riddle
-| Mỗi tôi có một ngôi nhà,
-| đêm không đèn đóm, người ta xếp bừa.
-| Cửa im ỉm khép sớm trưa.
-| Mấy phần là cả bọn chưa đúng nhà?
+Bác phân thư ca đêm ở bưu điện quen hết mọi người trong thành phố mà chưa từng gặp một ai. Bác đi làm khi đường đã vắng và về nhà khi đường chưa đông. Nhưng ba mươi năm nay phong bì nào cũng qua tay bác. Bác biết ai viết ấn bút quá mạnh, ai vừa dọn nhà vội vàng, ai còn nợ bà cô một lá thư trả lời từ mùa xuân. Bác nhắc đến họ bằng giọng trìu mến, như người ta nhắc đến các nhân vật trong một cuốn tiểu thuyết.
 
-*Chương 5. Thư lạc phong bì*
+Rồi đến đêm bão. Biển lách qua khe cửa vào phòng phân thư, gió trèo qua cửa sổ, và cả hai cùng nhau lục hết chồng thư mà chẳng hỏi ai một tiếng. Bác phân thư cứu được tất cả. Bác đánh số từng lá, phơi trên sợi dây phía trên bếp lò, ghi số của những lá bị ướt vào một danh sách, số của những lá bị rách vào một danh sách khác, rồi gửi hết đi theo chuyến thư sáng. Xong đâu đấy, bác viết báo cáo cho bưu điện trung tâm.
+
+| Thư của đêm hôm ấy | Số lá |
+|---|---:|
+| Bị ướt | 102 |
+| Bị rách | 88 |
+| Bị hỏng | 190 |
+| Tất cả thư trong phòng | 175 |
+
+Bưu điện trung tâm trả lại bản báo cáo. Bên lề có ai vẽ một dấu hỏi, không to, nhưng rất ngay ngắn.
+
+Lúc Alice và Oliver ghé vào, bác đang nằm trên sàn, tay cầm đèn, soi xuống gầm bếp lò. Đây là hai người đầu tiên của thành phố mà bác được gặp. Bác lịch sự bảo Oliver rằng cứ theo nét chữ thì bác tưởng cậu cao hơn.
+
+"Còn thiếu mười lăm lá," bác giải thích. "Hỏng một trăm chín mươi lá thì ít nhất phải có một trăm chín mươi lá. Bác mới tìm được một trăm bảy mươi lăm. Mấy lá kia chắc chưa đi xa được đâu."
+
+![Hình 1. Phòng phân thư, ba ngày sau trận bão. Sợi dây phơi đã trống, chỉ còn lại các danh sách.](figs/01-vi.svg)
+
+## Một trận bão nhỏ
+
+Hỏi chính những lá thư thì không được nữa, vì giờ này chúng đã nằm trong túi áo người ta ở khắp thành phố. Alice bèn xin mười hai chiếc phong bì cũ và một bình tưới. Mười hai chiếc phong bì hơn một trăm bảy mươi lăm lá thư ở một điểm: liếc một cái là thấy hết.
+
+Hai bạn đánh số phong bì rồi bày ra sàn. Oliver làm mưa. Chẳng may Euclid đang ngủ trên đống phong bì, và khi mưa bắt đầu rơi thì chú mèo bỏ đi, theo đường thẳng, giương đủ mọi móng vuốt. Trận bão kết thúc sớm hơn dự định, và hai bạn ngồi đếm. Bảy phong bì bị ướt. Sáu phong bì bị rách. Vị chi mười ba phong bì hỏng trong số mười hai chiếc.
+
+Vẫn chuyện lạ ấy, nhưng lần này nó đủ bé để nhìn cho kỹ. Trước khi đọc tiếp, bạn thử đoán xem: chiếc phong bì thứ mười ba ở đâu?
+
+Alice lấy dây quây một vòng quanh những phong bì ướt, rồi một vòng nữa quanh những phong bì rách. Chỉ có một cách quây được: hai vòng phải chờm lên nhau.
+
+![Hình 2. Mười hai phong bì sau trận bão nhỏ. Ba chiếc nằm trong cả hai vòng, hai chiếc nằm ngoài cả hai.](figs/02-vi.svg)
+
+Chẳng có chiếc thứ mười ba nào cả. Các phong bì số 5, 6 và 7 vừa ướt vừa rách. Khi đếm phong bì ướt, chúng có mặt. Khi đếm phong bì rách, chúng lại có mặt lần nữa. Tổng $7+6$ đếm ba chiếc ấy hai lần, nên thừa ra $3$.
+
+::: {.verse}
+**Chiếc phong bì thứ mười ba**
+
+| Phong bì mười hai chiếc,
+| Bảy chiếc ướt vì mưa,
+| Sáu chiếc mèo cào rách:
+| Mười ba, một chiếc thừa!
+|
+| Tìm chiếc thừa chẳng thấy,
+| Soi gầm ghế, gầm lò,
+| Hỏi mèo, mèo chỉ ngáp,
+| Chẳng nói nhỏ nói to.
+|
+| Thì ra ba chiếc nọ
+| Đã ướt lại rách thêm,
+| Gọi "Ướt!", thưa: "Em ạ!"
+| Gọi "Rách!", lại thưa: "Em!"
 :::
 
-::: sofar
-**Chuyện đã qua.** Đây là tuần thứ năm ở Thành phố Những Cây Cầu. Hôm thứ Sáu, cơn bão mở toang cửa sổ bưu điện bồ câu, thổi hết thư ra khỏi phong bì và xô đổ cái giá đựng thư. Hôm thứ Bảy, bà thanh tra bưu điện ký giấy rằng thế nào cũng có hai con bồ câu ở chung một ô. Sau cái giá hiện ra thêm một ô nữa, trên biển ghi NHÀ THU PHÍ, và một chú chim non nở ra. Trên sàn có một trăm sáu mươi lá thư và một trăm sáu mươi phong bì. "Để tôi giúp," người gác đêm thì thầm.
+## Mỗi chiếc một lần
+
+Ta đặt tên ngắn cho hai vòng dây. Tập hợp các phong bì ướt là $A$, tập hợp các phong bì rách là $B$. **Tập hợp** là một nhóm gồm những thứ nào đó, còn $\lvert A\rvert$ là số phần tử, tức là số thứ nằm trong nhóm. Ở đây $\lvert A\rvert=7$ và $\lvert B\rvert=6$.
+
+Những phong bì nằm trong ít nhất một vòng làm thành **hợp** $A\cup B$. Những phong bì nằm trong cả hai vòng làm thành **giao** $A\cap B$. Nói bằng lời, hợp là "ướt hoặc rách", và phải cẩn thận với chữ "hoặc" bé nhỏ này. Có người mời bạn trà hoặc cà phê mà bạn cầm cả hai tách thì người ấy sẽ ngạc nhiên. Trong toán học, bạn cứ việc cầm cả hai: "ướt hoặc rách" luôn tính cả "vừa ướt vừa rách".
+
+Bây giờ thì sửa được con số mười ba:
+
+$$\lvert A\cup B\rvert=\lvert A\rvert+\lvert B\rvert-\lvert A\cap B\rvert=7+6-3=10$$
+
+Vì sao công thức này dùng được cho hai tập hợp bất kỳ, chứ đâu chỉ cho mười hai phong bì đây? Ta đi theo một phong bì qua cả phép tính. Phong bì chỉ ướt được đếm một lần cùng với $A$, rồi thôi. Phong bì chỉ rách được đếm một lần cùng với $B$. Phong bì vừa ướt vừa rách được đếm hai lần và bị bớt một lần, còn lại một. Phong bì lành lặn thì không có mặt ở đâu hết. Rốt cuộc mỗi phong bì hỏng được đếm đúng một lần, mà đếm thì chỉ cần có thế.
+
+![Hình 3. Bảy phong bì ướt xếp nối với sáu phong bì rách thành mười ba. Đẩy cho chồng lên nhau thì chỉ còn mười.](figs/03-vi.svg)
+
+Đây là trường hợp nhỏ nhất của **nguyên lý bao hàm và loại trừ**: trước hết ta gom vào quá tay, sau đó loại ra phần đã gom thừa.
+
+Bác phân thư mang hai danh sách thật ra. Bác đọc từng số ở danh sách ướt, Alice dò trong danh sách rách, và cứ mỗi lần dò thấy thì Oliver gạch một gạch. Có tất cả $60$ gạch. Vậy số thư bị hỏng là
+
+$$102+88-60=130$$
+
+và số thư lành lặn là $175-130=45$.
+
+Bác phân thư nhẹ cả người, nhưng bác cũng là người kỹ tính. Nếu $60$ lá bị đếm hai lần, sao lại chỉ thừa có $15$? Ấy là vì bản báo cáo không nhắc gì đến những lá lành lặn. $45$ lá ấy đã lặng lẽ lấp gần kín chỗ hổng, chỉ còn $60-45=15$ lòi ra ngoài.
+
+Có một điều nên để ý. Con số $60$ không tính ra được từ $102$ và $88$. Phải có người ngồi so hai danh sách với nhau.
+
+## Cứ bốn ô, cứ sáu ô
+
+Đôi khi có thể biết phần "cả hai" mà không cần danh sách nào, nếu chịu nghĩ xem nó nghĩa là gì. Trong phòng phân thư có một bức tường $100$ ô đựng thư, đánh số từ $1$ đến $100$. Trận bão qua đây lại ngăn nắp lạ lùng: cứ bốn ô thì có một ô đọng nước, cứ sáu ô thì có một ô bật mất cánh cửa. Bác thợ mộc phải ghé bao nhiêu ô?
+
+Các ô đọng nước mang số chia hết cho $4$, nên có $100/4=25$ ô. Với số $6$, ta chia $100$ cho $6$ rồi bỏ phần dư, vì sau ô $96$ không còn đủ sáu ô nữa. Được $16$ ô. Còn "cả hai" thì Oliver đáp ngay không cần nghĩ: vừa cứ bốn ô vừa cứ sáu ô, tức là cứ hai mươi tư ô. Đó là các ô $24$, $48$, $72$ và $96$, và bác thợ mộc phải ghé $25+16-4=37$ ô.
+
+Bác phân thư thò tay vào ô số $12$. Trong ô có nước, cửa cũng không còn, mà $12$ đâu có chia hết cho $24$.
+
+Một ô bị cả hai lỗi khi số của ô vừa chia hết cho $4$ vừa chia hết cho $6$. Số đầu tiên như thế là $12$, vì $4$ và $6$ vốn đã có chung thừa số $2$. Sau $12$, cứ mười hai ô lại gặp một ô, ở giữa thì không có ô nào. Thật vậy, đem một số như thế chia cho $12$ thì phần dư cũng chia hết cho $4$ và cho $6$, mà phần dư lại nhỏ hơn $12$, nên chỉ có thể là $0$. Từ $1$ đến $100$ có $8$ số chia hết cho $12$:
+
+$$25+16-8=33$$
+
+Bác thợ mộc ghé $33$ ô, còn $67$ ô vẫn tốt.
+
+![Hình 4. Bức tường ô đựng thư. Cứ bốn ô có một ô đọng nước, cứ sáu ô có một ô mất cửa. Tám ô bị cả hai lỗi là các bội của 12.](figs/04-vi.svg)
+
+## Danh sách thứ ba
+
+Bản báo cáo thứ hai gửi đi, rồi cũng quay về. Bưu điện trung tâm muốn biết những dấu chân mèo là thế nào.
+
+Chuyện ấy thì trong phòng ai cũng rõ. Đêm bão, Euclid không ưa cái sàn ướt, nên đã đi ngang phòng bằng cách bước trên thư. Bác phân thư cũng có danh sách những lá in dấu chân, tất cả $50$ lá, chỉ là bác ngại không muốn nhắc. Bây giờ có ba tập hợp: $A$ là thư ướt, $B$ là thư rách, $C$ là thư có dấu chân. Cả ba ngồi so từng cặp danh sách.
+
+| Có trong cả hai danh sách | Số lá |
+|---|---:|
+| Ướt và rách | 60 |
+| Ướt và có dấu chân | 32 |
+| Rách và có dấu chân | 28 |
+| Cộng lại | 120 |
+
+Đến lúc này thì Oliver đã thạo. Cộng các danh sách lại, rồi bớt phần nằm trong hai danh sách: $102+88+50=240$, và $240-120=120$. Cậu viết số $120$ rồi gạch chân.
+
+Alice nhìn dòng ấy một lúc. Ướt hoặc rách là $130$ lá. Một con mèo vừa đi qua đống thư, thế mà mười lá bỗng lành trở lại.
+
+Dĩ nhiên là vô lý. Thêm một kiểu hỏng thì số thư hỏng có thể tăng, có thể giữ nguyên, chứ không thể giảm. Đành quay về với mười hai phong bì. Chân Euclid vẫn còn ướt, và chú mèo vui lòng đi qua thêm một lượt. Chú giẫm lên các số 4, 7, 10 và 11. Bây giờ $7+6+4=17$, còn các cặp vòng dây có chung $3$, $2$ và $2$ phong bì, cộng lại là $7$. Thế thì $17-7=10$, vậy mà có tới $11$ phong bì nằm trong vòng dây. Chiếc nào đã bị bỏ quên?
+
+![Hình 5. Ba vòng dây. Chỉ còn phong bì số 12 là lành lặn.](figs/05-vi.svg)
+
+Đó là số 7, nằm ngay chính giữa. Nó đã ướt, đã rách, lại bị giẫm lên, nên được đếm ba lần. Nhưng số 7 cũng thuộc về cả ba cặp, nên bị bớt ba lần. Chiếc phong bì hỏng nặng nhất phòng lại vắng mặt trong số những chiếc bị hỏng. Phải trả nó lại, một lần.
+
+| Phong bì có | Được đếm trong danh sách | Bị bớt trong các cặp | Được trả lại | Cuối cùng |
+|---|---:|---:|---:|---:|
+| Một lỗi | 1 | 0 | 0 | 1 |
+| Hai lỗi | 2 | 1 | 0 | 1 |
+| Ba lỗi | 3 | 3 | 1 | 1 |
+
+![Hình 6. Ba phong bì đi qua phép tính. Dấu đặc là một lần đếm, dấu rỗng là một lần bớt.](figs/06-vi.svg)
+
+Kiểu phong bì hỏng nào cũng có một hàng trong bảng, nên bảng này chứng minh quy tắc cho ba tập hợp bất kỳ, dù to hay nhỏ. Tập hợp những thứ nằm trong cả ba là $A\cap B\cap C$:
+
+$$\begin{aligned}\lvert A\cup B\cup C\rvert={}&\lvert A\rvert+\lvert B\rvert+\lvert C\rvert\\&-\lvert A\cap B\rvert-\lvert A\cap C\rvert-\lvert B\cap C\rvert\\&+\lvert A\cap B\cap C\rvert\end{aligned}$$
+
+Với mười hai phong bì, ta được $17-7+1=11$, đúng như phải thế. Với thư thật, họ dò cùng lúc cả ba danh sách và thấy $20$ lá có tên ở khắp nơi. Vậy $240-120+20=140$ lá bị hỏng, và $175-140=35$ lá lành lặn.
+
+Alice muốn nhìn tận mắt. Cô vẽ ba vòng tròn rồi điền số từ trong ra ngoài. Chính giữa là $20$. Vừa ướt vừa rách có $60$ lá, trong đó $20$ lá đã nằm ở giữa, vậy $40$ lá ở ngay bên cạnh. Khi các phần chung đã yên chỗ, vòng ướt còn cần $102-40-20-12=30$, và hai vòng kia cũng điền như vậy.
+
+![Hình 7. 175 lá thư. Mỗi lá nằm trong đúng một phần, và bảy phần bên trong các vòng tròn cộng lại được 140.](figs/07-vi.svg)
+
+Bảy con số, không lá nào ở hai chỗ, và tổng là $140$. Bác phân thư viết bản báo cáo thứ ba. Lần này bác kể những lá lành lặn trước. Rồi theo thói quen, bác soi xuống gầm bếp lò thêm một lần nữa, và tìm thấy Euclid.
+
+## Con đường đã đi
+
+![Hình 8. Từ hai danh sách đến ba. Phần nào đếm thừa thì bớt đi, phần nào bớt thừa thì trả lại.](figs/08-vi.svg)
+
+Ấm nước trên bếp lò cũng có đôi lời về chuyện này. Nó lấy hơi thật dài rồi hát:
+
+::: {.verse}
+**Bài hát của ấm nước**
+
+| Cộng ba danh sách vào nhau,
+| Số thành lớn quá, bớt mau phần thừa.
+| Từng đôi danh sách, nhớ chưa,
+| Chung bao nhiêu lá, bớt vừa bấy nhiêu.
+| Lá nào thiệt đủ ba điều,
+| Bớt đi ba lượt, hóa tiêu mất rồi.
+| Trả về đúng một lần thôi,
+| Thư nào hỏng cũng được ngồi một nơi.
 :::
 
-Sáng Chủ nhật, người sung sướng nhất Thành phố Những Cây Cầu ngồi trên bậc thang cao nhất của bưu điện bồ câu, giữa hai đầu gối kẹp một lọ hồ. Ông cao và gầy, và ông nói thì thầm. Ban ngày ông cũng thì thầm, vì ông không quen nói kiểu khác.
-
-"Xong rồi," người gác đêm thì thầm. "Lá thư nào cũng nằm trong một phong bì. Phong bì nào cũng có một lá thư. Và tất cả đã dán kín." Ông giơ hai bàn tay lên làm chứng. Có hai ngón đã dính vào nhau, không rời ra được nữa.
-
-Ông trưởng bưu điện Gurrisk vừa leo hết chín mươi mốt bậc, mang bánh mì cho bồ câu. Giờ ông đứng đó, mắt rưng rưng. "Một trăm sáu mươi lá thư," ông nói. "Trong một đêm. Mà bác đọc hết từng ấy cái tên bên ngọn nến."
-
-"Không có nến," người gác đêm thì thầm. "Bồ câu đang ngủ mà."
-
-"Thế ông đọc tên bằng cách nào ạ?" Alice hỏi.
-
-Người gác đêm nhìn cô thật hiền. "Ban đêm," ông thì thầm, "người gác đêm chẳng nhìn thấy gì cả."
-
-Trên cầu thang bỗng im phăng phắc. Nghe được cả tiếng hồ khô lại.
-
-![Hình 1. Sáng Chủ nhật. Một trăm sáu mươi phong bì nằm trên sàn bưu điện bồ câu. Cái nào cũng dán kín, và chẳng ai biết bên trong là gì.](figs/1-floor.svg)
-
-## Tờ khai có ba câu hỏi
-
-"Thế thì ta mở ra lại," Oliver nói, "rồi xếp cho đúng."
-
-"Không được phép," giáo sư Abel nói. Ông vừa thấy trên bàn một tờ giấy. Nó nằm ngay ngắn đến mức chỉ có một người có thể đặt nó như thế. Bà thanh tra bưu điện đã đi chuyến phà đầu tiên, nhưng bà không đi mà không để lại lời nào.
-
-*Tờ khai sự cố*, dòng trên cùng ghi. *Gửi theo tàu thư ngày thứ Bảy. Không phong bì nào được mở trước khi tờ khai này điền xong và có chữ ký. Câu 1: Có bao nhiêu lá thư bị hư? Mỗi lá chỉ tính một lần. Câu 2: Hư những gì? Hãy chỉ ra vì sao các con số ấy dẫn tới con số ở câu 1.* Còn câu thứ ba nữa. Ai đó đã viết thêm bằng tay, dưới chữ có gạch bằng thước. Giáo sư đọc, đọc lại lần nữa, rồi gập tờ giấy cho khuất đi.
-
-"Từng câu một thôi," ông nói.
-
-Mấy lá thư trông thật tội. Mưa hắt vào cửa sổ, nên nhiều phong bì bị ướt. Cái giá đổ lên những chiếc khác, nên nhiều phong bì bị rách. Gurrisk nhón chân đi từ lá này sang lá khác, tay cầm cuốn sổ. Ông muốn ghim lên mỗi lá thư bị hư một mẩu giấy, trên đó viết *Bưu điện xin lỗi*.
-
-"Mỗi lá một mẩu thôi," ông nói. "Đừng hai. Ai xin lỗi đến hai lần thì người ta lại nghĩ không biết hắn còn làm gì nữa."
-
-Một tiếng sau, ông có hai danh sách. Một trăm linh hai lá bị ướt. Tám mươi tám lá bị rách.
-
-"Một trăm chín mươi," Oliver nói. Cậu đã ngồi sẵn vào bàn, với một chồng giấy và cây bút tốt. "Cháu viết cho. Một người viết thì nhanh hơn."
-
-*Bưu điện xin lỗi*, cậu viết. *Bưu điện xin lỗi.* Đến mẩu bốn mươi, tay cậu đã vào nhịp. Đến mẩu chín mươi thì tay đau. Đến mẩu một trăm năm mươi thì cậu chẳng thấy có lỗi gì nữa, nhưng vẫn viết.
-
-## Hai vòng dây
-
-Trong lúc ấy Alice đã quét được một lối đi giữa đám thư. "Ở đây có bao nhiêu lá thư ạ?" cô hỏi.
-
-"Một trăm sáu mươi," Gurrisk nói. "Bác đếm hai lần rồi."
-
-"Vậy là anh Oliver viết thừa hơn số thư đến ba mươi mẩu. Mà cháu vừa bước qua một lá chẳng bị làm sao cả."
-
-Oliver đặt bút xuống. Cậu nhìn mẩu giấy thứ một trăm chín mươi. Trong cả đống thì mẩu ấy đẹp nhất.
-
-"Có lá được những hai mẩu," Alice nói. Cô tháo sợi dây phơi khỏi móc và xếp thành một vòng lớn trên sàn. "Lá nào ướt thì vào đây." Bên cạnh, cô xếp vòng thứ hai. "Còn lá nào rách thì vào đây." Rồi cô nhặt lá thư gần nhất lên và đứng sững. Một góc của nó rủ xuống, và nước đang nhỏ giọt.
-
-Cô giơ nó trên vòng bên trái. Cô giơ nó trên vòng bên phải. Rồi cô nhờ người gác đêm cầm hộ, nắm lấy vòng bên phải và kéo cho nó lấn lên vòng bên trái.
-
-"Đấy," cô nói, và đặt lá thư vào chỗ hai vòng đè lên nhau.
-
-Mọi người xúm vào làm, và đến trưa thì một trăm sáu mươi lá thư đã chia xong. Bên trái là bốn mươi hai lá chỉ bị ướt. Bên phải là hai mươi tám lá chỉ bị rách. Ở giữa là sáu mươi lá vừa ướt vừa rách, còn bên ngoài là ba mươi lá khô ráo, nguyên lành.
-
-![Hình 2. Hai vòng dây. Vòng trái có 102 lá thư, vòng phải có 88 lá. 60 lá ở giữa thuộc về cả hai.](figs/1-two.svg)
-
-"Sáu mươi lá ở giữa có tên trong cả hai danh sách của bác," Alice nói. "Nên chúng được hai mẩu giấy. Gỡ của mỗi lá một mẩu là vừa."
-
-"Một trăm chín mươi bớt sáu mươi," Oliver nói. "Một trăm ba mươi."
-
-Alice chỉ từ trái sang phải. "Bốn mươi hai, sáu mươi, hai mươi tám."
-
-"Một trăm ba mươi," Oliver nói, và cậu nhẹ cả người đến nỗi quên luôn cái tay đau.
-
-## Có ai giẫm lên
-
-Gurrisk ghim giấy. Ông ghim chậm rãi, và ghim lá nào cũng nói lời xin lỗi thành tiếng. Đến lá thứ ba, ông cúi xuống sát hơn.
-
-"Ôi," ông nói.
-
-Trên phong bì có dấu ba ngón chân bé xíu và một cái gót. Còn nhiều dấu như thế nữa, thành một hàng, như thể có ai vừa đi ngang dòng địa chỉ vừa nghĩ ngợi. Gurrisk nhìn lên các ô chuồng. Mười con bồ câu nhìn lên trần nhà.
-
-"Chân chúng ướt," ông nói. "Chúng đang rối lòng, và chúng đi bộ về nhà. Đâu phải lỗi của chúng. Nhưng thế cũng là hư." Rồi ông rút cuốn sổ ra. Năm mươi lá có dấu chân.
-
-"Thêm vòng thứ ba," Alice nói. Cô xếp vòng dây ấy lấn vào cả hai vòng kia, và ở giữa có một chỗ mà cả ba vòng cùng đè lên.
-
-Lần này Oliver không viết sớm chữ nào. Cậu là người biết rút kinh nghiệm từ chỗ đau. "Mỗi danh sách một mẩu," cậu nói. "Một trăm linh hai, tám mươi tám, năm mươi, cộng lại là hai trăm bốn mươi. Bây giờ có lá được hai mẩu, nên cứ hai danh sách trùng nhau thì anh gỡ đi một. Vừa ướt vừa rách là sáu mươi. Vừa ướt vừa có dấu chân là ba mươi hai. Vừa rách vừa có dấu chân là hai mươi tám. Cộng lại là một trăm hai mươi." Cậu ghi ra giấy. "Hai trăm bốn mươi bớt một trăm hai mươi còn một trăm hai mươi. Xong!"
-
-"Lúc nãy là một trăm ba mươi rồi mà," Alice nói.
-
-"Ừ."
-
-"Mà từ lúc ấy lại có thêm mấy lá bị giẫm."
-
-Oliver nhìn con số của mình. Đã có một trăm ba mươi lá hư, rồi thêm mấy lá nữa, và bây giờ thành một trăm hai mươi.
-
-Vậy ít nhất mười lá thư đã mất mẩu giấy của mình. Đó là những lá nào? Bạn hãy lấy từ mỗi phần của ba vòng dây một lá thư, ghim cho nó mỗi vòng một mẩu, rồi cứ mỗi cặp vòng thì gỡ đi một mẩu.
-
-## Lá thư khổ nhất
-
-Chính Gurrisk tìm ra lá đầu tiên. Ông nâng nó bằng cả hai tay.
-
-Đó là lá thư khổ nhất trong cả căn phòng. Nó ướt đến nhòe hết mực. Nó rách hai bên mép. Và có ai đã đi ngang dòng địa chỉ, quay đầu, rồi đi ngược trở lại. Trên nó không có mẩu giấy nào.
-
-"Lá này bị đủ thứ," Gurrisk nói, "thế mà ta chẳng xin lỗi nó một câu nào." Ông phải ngồi xuống.
-
-![Hình 3. Mỗi vòng ghim một mẩu, mỗi cặp vòng gỡ một mẩu. Những lá ở chính giữa ba vòng mất sạch.](figs/1-three.svg)
-
-Oliver đỡ lấy lá thư. Cậu giơ một ngón tay cho chỗ ướt, một ngón cho chỗ rách và một ngón cho dấu chân. "Nó được ba mẩu," cậu nói. "Rồi cháu gỡ một mẩu vì nó vừa ướt vừa rách. Cháu gỡ một mẩu vì nó ướt lại có dấu chân. Và cháu gỡ một mẩu vì nó rách lại có dấu chân." Mỗi câu cậu gập một ngón, và cuối cùng cậu nhìn nắm tay mình. "Ba thứ thì làm thành ba cặp. Cháu gỡ của nó đến ba lần. Nếu chỉ hư hai thứ thì cháu gỡ một và còn một. Nhưng lá này cháu gỡ sạch."
-
-"Có bao nhiêu lá như thế?" giáo sư hỏi.
-
-Alice đếm ở chính giữa, nơi ba vòng gặp nhau. "Hai mươi ạ."
-
-"Vậy hai mươi lá ấy được trả lại mỗi lá một mẩu," Oliver nói. "Một trăm hai mươi với hai mươi là một trăm bốn mươi."
-
-"Lúc nãy là một trăm ba mươi," Alice nói, "và có mười lá chỉ bị dấu chân thôi." Cô đi thêm một vòng bên ngoài và đếm những lá chẳng bị làm sao. Có hai mươi lá. "Mà một trăm bốn mươi với hai mươi là một trăm sáu mươi."
-
-Họ ghim đến khi mặt trời xuống thấp. Lá nào hư giờ cũng có một mẩu giấy, không lá nào có hai. Lá thư khổ nhất được mẩu thứ một trăm chín mươi, vì đó là mẩu đẹp nhất. Oliver còn thừa năm mươi mẩu.
-
-"Cất đi cháu," Gurrisk nói. "Ở chỗ bác thì thế nào cũng có lần sau."
-
-![Hình 4. Lá thư khổ nhất được ba mẩu giấy, mất cả ba, rồi được trả lại một.](figs/1-worst.svg)
-
-Rồi ông trưởng bưu điện viết số 140 vào dòng đầu của tờ khai, bằng mực. Bên dưới, giáo sư Abel viết câu trả lời thứ hai.
-
-$$102 + 88 + 50 - 60 - 32 - 28 + 20 = 140$$
-
-Chập tối, người gác đêm đội mũ lên, vì đã đến giờ làm việc của ông. Ra đến cửa ông còn quay lại. "Tôi có giúp được gì không?" ông thì thầm.
-
-Alice nhìn Oliver, còn Oliver nhìn lọ hồ.
-
-"Giúp được nhiều lắm," Gurrisk nói, vì tính ông là thế. Và người gác đêm bước xuống chín mươi mốt bậc thang, nhẹ đến nỗi chẳng ai nghe thấy gì.
+Bưu điện trung tâm hài lòng được trọn một ngày. Rồi họ viết rằng theo quy định, thư không có tem cũng là thư hỏng, mà trận bão thì đã làm trôi mất khối tem. Thế là có danh sách thứ tư. Hai danh sách cần một bước lùi, ba danh sách cần một bước lùi và một bước tiến. Cứ thế này thì đến bao giờ mới xong?
 
 ## Bí mật toán học
 
-Cho hai tập hợp hữu hạn $A$ và $B$. $\lvert A \rvert$ là số phần tử của $A$. Những phần tử thuộc $A$, hoặc thuộc $B$, hoặc thuộc cả hai làm thành hợp $A \cup B$, còn những phần tử thuộc cả hai làm thành giao $A \cap B$. Nếu bạn cộng hai danh sách thì bạn đếm phần giữa hai lần. Vì thế
+> **Tập hợp** $A$ là một nhóm gồm những thứ nào đó, và $\lvert A\rvert$ là số phần tử của $A$. Mọi tập hợp ở đây đều hữu hạn.
+>
+> **Hợp** $A\cup B$ gồm mọi thứ nằm trong ít nhất một trong hai tập hợp. **Giao** $A\cap B$ gồm mọi thứ nằm trong cả hai.
+>
+> **Hai tập hợp:** $\lvert A\cup B\rvert=\lvert A\rvert+\lvert B\rvert-\lvert A\cap B\rvert$.
+>
+> **Ba tập hợp:** cộng số phần tử của ba tập hợp, bớt số phần tử của ba giao hai tập hợp, rồi cộng số phần tử của $A\cap B\cap C$.
+>
+> **Phần nằm ngoài:** nếu có tất cả $N$ thứ thì $N-\lvert A\cup B\rvert$ thứ không nằm trong tập hợp nào trong hai tập hợp.
+>
+> **Các bội:** muốn đếm các bội của $d$ từ $1$ đến $N$, ta chia $N$ cho $d$ rồi bỏ phần dư.
 
-$$\lvert A \cup B \rvert = \lvert A \rvert + \lvert B \rvert - \lvert A \cap B \rvert.$$
+Cách đọc các ký hiệu: $\lvert A\rvert$ đọc là "số phần tử của $A$". Dấu $\cup$ giống cái bát để ngửa, thứ gì cũng rơi vào. Dấu $\cap$ là cái bát úp, chỉ những gì thuộc cả hai tập hợp mới ở lại bên dưới.
 
-Với ba tập hợp, bạn bớt đi từng cặp, rồi phần chính giữa được trả lại một lần:
+## Sổ tay của Alice
 
-$$\begin{aligned} \lvert A \cup B \cup C \rvert ={}& \lvert A \rvert + \lvert B \rvert + \lvert C \rvert \\ & - \lvert A \cap B \rvert - \lvert A \cap C \rvert - \lvert B \cap C \rvert \\ & + \lvert A \cap B \cap C \rvert. \end{aligned}$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| "Hoặc" nghĩa là ít nhất một | Hai vòng dây chờm lên nhau | Biết mình đang đếm cái gì |
+| Bớt phần chung một lần | Ba phong bì thưa "Em!" hai lượt | Gộp hai danh sách |
+| Trả lại phần chính giữa | Phong bì số 7, đếm ba lần, bớt ba lần | Gộp ba danh sách |
+| Bội chung | Ô số 12, vừa đọng nước vừa mất cửa | Tìm phần "cả hai" mà không cần danh sách |
+| Điền từ trong ra ngoài | Số 20 trước, rồi số 40 bên cạnh | Kiểm tra lại bằng cách khác |
 
-Bạn không cần phải tin công thức. Bạn cứ hỏi từng lá thư. Lá nằm trong một vòng được đếm $1$ lần. Lá nằm trong hai vòng được đếm $2 - 1 = 1$ lần, và lá nằm trong cả ba vòng được đếm $3 - 3 + 1 = 1$ lần. Lá nằm ngoài không bao giờ được đếm. Chứng minh chỉ có thế: **ai cũng được đếm đúng một lần.**
+## Thử nghĩ xem
 
-Với các con số cũng vậy. Từ 1 đến 100 có bao nhiêu số chia hết cho 2 hoặc cho 3? Có $50$ số và $33$ số, và $16$ số chia hết cho 6 nằm trong cả hai danh sách. Vậy có $50 + 33 - 16 = 67$ số.
+1. Giả sử các danh sách đã thất lạc, ta chỉ biết trong $175$ lá thư có $102$ lá ướt và $88$ lá rách. Số lá vừa ướt vừa rách ít nhất là bao nhiêu? Nhiều nhất là bao nhiêu?
+2. Trong các số từ $1$ đến $30$, có bao nhiêu số chia hết cho $2$, cho $3$ hoặc cho $5$?
+3. Ba cặp danh sách có chung $60$, $32$ và $28$ lá, cộng lại là $120$. Có bao nhiêu lá bị đúng hai lỗi?
 
-::: verse
-| Ướt ghim một mẩu, rách thêm,
-| chân chim giẫm phải lại kèm mẩu ba.
-| Cứ hai lỗi gặp nhau là
-| gỡ ra một mẩu, thế mà lá kia,
-|
-| đủ ba, ba mẩu gỡ lìa.
-| Ghim trả một mẩu, khỏi chìa tay xin.
-
-*Gurrisk vừa ghim vừa đọc để khỏi nhầm chỗ. Ông nói về những lá bị hư. Mấy lá kia thì được ông nhìn một cái thật hiền.*
+::: {.answers}
+**Lời giải.** 1. Ít nhất $15$, nhiều nhất $88$. Hợp không thể lớn hơn $175$, nên $102+88$ bớt đi phần chung thì nhiều nhất là $175$, vậy phần chung ít nhất là $15$. Phần chung cũng không thể lớn hơn danh sách ngắn hơn, tức là $88$. Cả hai đầu đều có thể xảy ra: $15$ nếu không lá nào lành lặn, $88$ nếu lá rách nào cũng ướt. 2. Có $15+10+6=31$ bội của $2$, $3$ và $5$. Ta bớt các bội của $6$, $10$ và $15$, tức là $5+3+2=10$. Số $30$ là bội của cả ba nên được trả lại. Vậy có $31-10+1=22$ số, và còn lại $8$ số. 3. Có $60$ lá. Mỗi lá trong số $20$ lá bị cả ba lỗi thuộc về cả ba cặp, nên có mặt ba lần trong $120$. Còn lại $120-3\cdot20=60$, chính là $40+12+8$ trong Hình 7.
 :::
 
-::: {.play #one-slip}
-![](figs/play-still.svg)
+## Ghi chú lịch sử
 
-**Mỗi lá một mẩu.** Ba vòng dây nằm trên sàn, và trong mỗi phần bạn thấy một lá thư ở đó đang có mấy mẩu giấy. Bấm nút để ghim thêm hoặc gỡ bớt: cho mỗi vòng, cho mỗi cặp vòng, và cho cả ba vòng cùng lúc. Lần đầu, lá nào nằm trong vòng cũng phải có đúng một mẩu. Lần thứ hai, chỉ những lá hư ít nhất hai chỗ mới có một mẩu, và lần thứ ba là những lá hư đúng một chỗ. *Trên giấy: vẽ ba vòng đè lên nhau và làm lần đầu bằng que diêm.*
-:::
+**Một trăm người lính già.** Lewis Carroll, người viết chuyện Alice ở xứ sở thần tiên, từng in những câu đố dưới dạng truyện kể trên một tạp chí và trả lời bạn đọc ngay ở đó. Có câu hỏi về một trăm người lính già. Trong số họ, 70 người mất một mắt, 75 người mất một tai, 80 người mất một cánh tay, 85 người mất một chân. Có ít nhất bao nhiêu người mất cả bốn? Mười chín câu trả lời gửi về. Carroll cho in lời giải của một bạn đọc ký tên là Polar Star và nói rằng nó hay hơn lời giải của chính ông: có $70+75+80+85=310$ vết thương trên $100$ người, nên nếu mỗi người nhận ba vết thì vẫn còn mười vết, vậy có ít nhất mười người mang đủ bốn. Cũng như trong bản báo cáo đầu tiên của bác phân thư, tổng các danh sách lớn hơn số người, vì một người có tên trong nhiều danh sách.
 
-## Câu đố
-
-1. Từ 1 đến 100 có bao nhiêu số chia hết cho 2, hoặc cho 3, hoặc cho 5?
-2. Từ 1 đến 100 có bao nhiêu số chia hết cho 4 hoặc cho 6? Hãy cẩn thận với phần giữa.
-3. Trước khi Alice xếp vòng dây, người ta chỉ biết thế này: có 160 lá thư, 102 lá ướt và 88 lá rách. Ít nhất bao nhiêu lá phải vừa ướt vừa rách? Nhiều nhất là bao nhiêu?
-
-::: answers
-**1.** 74. Các danh sách có 50, 33 và 20 số. Các cặp là những số chia hết cho 6, cho 10 và cho 15, tức là 16, 10 và 6 số. Có 3 số chia hết cho 30. Vậy $103 - 32 + 3 = 74$. **2.** 33. Hai danh sách có 25 và 16 số. Nằm trong cả hai là những số chia hết cho 12, chứ không phải chỉ những số chia hết cho 24, vì chính 12 đã chia hết cho 4 và cho 6. Có 8 số như thế, và $25 + 16 - 8 = 33$. **3.** Ít nhất 30 lá, vì $102 + 88$ hơn 160 đúng 30. Nhiều nhất 88 lá, vì khi đó lá nào rách cũng ướt luôn. Trên sàn bưu điện là 60 lá, và chỉ có cách nhìn tận mắt mới biết được điều ấy.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Hư hỏng ngoài đời không xếp thành những danh sách gọn gàng như thế. Trước hết phải nói ướt đến đâu thì gọi là ướt. Quy tắc không giúp bạn việc ấy. Nó nhận danh sách thế nào thì tính thế ấy, và nó chỉ đúng khi danh sách đúng.
-
-Quy tắc cũng không cho bạn khỏi phải nhìn. Muốn dùng nó, bạn phải biết bao nhiêu lá nằm trong hai vòng và bao nhiêu lá nằm trong ba vòng. Nó có ích khi những con số ấy dễ tìm hơn con số bạn cần. Với thư trên sàn thì đếm luôn hai mươi lá lành cũng xong. Với các số đến một triệu thì chắc bạn chẳng muốn làm thế.
-
-## Trên bến tàu
-
-Có bốn cái đĩa, và Oliver rửa bằng tay trái.
-
-"Câu hỏi thứ ba là gì ạ?" Alice hỏi.
-
-Giáo sư Abel lấy tờ khai trong áo khoác ra. Ông mở nó trên cọc buộc thuyền và đặt cái tách lên một góc, vì trời hơi có gió. Chữ đứng trên dòng kẻ như đang xếp hàng chờ tàu.
-
-*Câu 3. Khả năng để không một lá thư nào nằm đúng phong bì của nó là bao nhiêu? Lấy ba chữ số sau dấu phẩy. Hôm thứ Bảy, các vị đã cho tôi thấy rằng có thể biết một điều mà không cần nhìn. Tôi muốn thấy điều đó lần thứ hai.*
-
-"Không một lá nào?" Oliver nói. "Trong một trăm sáu mươi lá? Thế nào chẳng có một lá đúng. Tình cờ thôi." Cậu ăn một quả óc chó, và nó không chắc chắn được như lời cậu vừa nói. "Phải có chứ nhỉ?"
-
-"Thứ Ba đã," giáo sư nói. "Còn ngày mai nữa."
-
-"Mai có gì ạ?"
-
-Từ cửa sổ bưu điện bồ câu, tít trên cao phía bến cảng, vọng xuống một tiếng rất nhỏ. *Tách*, nó kêu. *Tách. Tách.* Trên đó, ngay trên chồng hai mươi lá thư chẳng bị làm sao, chú chim non đang ngồi, và nó vừa khám phá ra cái mỏ dùng để làm gì.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Phơi báo trên mái nhà**
-
-Mỗi khi vớt được thư từ một con tàu đắm, Tổng cục Bưu điện ở London phải đem phơi. James Wilson Hyde, người từng làm ở bưu điện, kể rằng có lúc mái nhà của tòa nhà chính trở thành "bãi phơi cho những tờ báo đắm tàu", vì trong nhà không đủ chỗ. Tháng 12 năm 1877, tàu hơi nước European chìm ngoài khơi đảo Ushant. Một túi thư từ Cape Town về được đến London. Trong đó có những gói kim cương mà nước biển đã xóa mất địa chỉ, và dưới đáy túi là chừng bảy pound kim cương rời, tức khoảng ba ki-lô-gam. Chẳng ai nói được viên nào của ai, nên người ta bán chung được 19.000 bảng rồi chia tiền. Hyde viết rằng không có lấy một lời khiếu nại.
-
-*Nguồn: James Wilson Hyde, "The Royal Mail: Its Curiosities and Romance", bản in lần thứ ba, 1889, chương VI.*
-:::
-
-::: card
-**Lời của chính họ · Mỗi người ba vết, và mười người bốn vết**
-
-Lewis Carroll, tác giả *Alice ở xứ sở thần tiên*, còn ra câu đố trên tạp chí và chấm điểm cho độc giả. Có một câu về những người lính già bị thương. Trong một trăm người, 70 người mất một mắt, 75 người mất một tai, 80 người mất một tay và 85 người mất một chân. Hỏi ít nhất bao nhiêu người mất cả bốn thứ? Lời giải mà Carroll cho in là của một độc giả ký tên Sao Bắc Cực, và ông bảo nó hay hơn lời giải của mình: "Cộng các vết thương lại, ta có 70 + 75 + 80 + 85 = 310, chia cho 100 người; mỗi người được 3, và 10 người được 4." Alice cũng nghĩ như vậy khi thấy 190 mẩu giấy cho 160 lá thư.
-
-*Nguồn: Lewis Carroll, "A Tangled Tale", Knot X và phần lời giải.*
-:::
-
-::: links
-**Truyện sau:** 5.2, *Bớt đi, trả lại, rồi lại bớt*, khi chú chim non vẫn chưa xong việc, và một lá thư có thể hư bốn thứ.
-
-**Quay lại:** 1.2, *Không ở kệ này thì ở kệ kia*. Ở đó chỉ được cộng vì không sợi dây nào nằm trên cả hai kệ.
-
-**Bưu thiếp từ ga S7** (Xưởng gạch lát): *"Oliver thân mến, hai tấm thảm của chúng tôi phủ kín sàn nhà, và ở giữa chúng đè lên nhau. Khách trả tiền cả hai tấm. Vậy ai trả tiền phần giữa? Edmund & Sons, chi nhánh Thảm."*
-
-**Trong Math3 Handbook:** D1, mục 5.1, các mệnh đề `prop:ie-two-sets` và `prop:ie-three-sets`, các ví dụ `ex:ie-two-or-three` và `ex:ie-none-of-three` và chỗ dễ nhầm `pit:ie-intersections`.
-:::
+*Nguồn: Lewis Carroll, "A Tangled Tale", Knot X và phần lời giải, Project Gutenberg.*
