@@ -12,7 +12,7 @@ TEXT = {
         sign='All my keys turn', pencil='All?', bent='one bent key: the sign is false', rest='22 more: nothing changes',
         turn='turn', all_='All turn', none='None turns', one='One or more do not', yes='true', no='false',
         and_='"and": one gap is enough', or_='"or": each one must be broken',
-        minute='minute', hope='still hope', done='now one knows: false', bag='23 keys at door 5',
+        minute='minute', hope='still hope', done='it is false', bag='23 keys at door 5',
         monday='cut on a Monday', other='cut on another day', turns='turns', bad='does not turn', counter='counterexample', silent='the sentence does not speak about it', good='as promised',
         walk=[[('not', 0), ('for all x', 1), ('P(x)', 2)], [('there is x', 1), ('not', 0), ('P(x)', 2)], [('not', 0), ('there is x', 1), ('P(x)', 2)], [('for all x', 1), ('not', 0), ('P(x)', 2)]], same='the same as',
         planks=[[(20, 220, 'A counterexample', 'one is enough'), (240, 220, 'The condition stays', 'only the end turns'), (460, 220, 'No largest number', 'each m has m + 1')],
