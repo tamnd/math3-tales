@@ -28,20 +28,20 @@ One unit in these drawings is ten metres, along the path and upwards. So one met
 
 Oliver said that this was only the copy. The true path could have other plans. So one has to see why the bend decides about the path and not only about the drawing.
 
-The bend is the slope of the slope. It tells how the slope changes while one walks. At nail A the slope is $0$, and the bend $2$ says that it is growing there, about $0.2$ for each metre. So one metre to the right it is about $0.2$, and the path rises. One metre to the left it is about $-0.2$: for a walker who comes from the left the path still falls. It falls, it is level, it rises. That is a hollow. At nail B all signs are turned round, and the path rises, is level and falls. That is a hill.
+The bend is the slope of the slope. It tells how the slope changes while one walks. At nail A the slope is $0$, and the bend $2$ says that it is growing there, about $0.2$ for each metre. So one metre to the right it is about $0.2$, and the path rises. One metre to the left it is about $-0.2$: for a walker who comes from the left the path still falls. It falls, it is level, it rises. That is a hollow. At nail B it is the other way round. The path rises, is level and falls. That is a hill.
 
 | Distance from the nail | −2 m | −1 m | 0 | 1 m | 2 m |
 |---|---:|---:|---:|---:|---:|
 | Slope at A | −0.4 | −0.2 | 0 | 0.2 | 0.4 |
 | Slope at B | 0.4 | 0.2 | 0 | −0.2 | −0.4 |
 
-![Figure 2. The spots A and B with short ramps. At A the ramps turn from falling to rising, at B from rising to falling.](figs/02-en.svg)
+![Figure 2. The spots A and B with short ramps. At A the ramps turn from falling to rising, at B from rising to falling. The heights are drawn twice as large as the distances.](figs/02-en.svg)
 
-The table is about the copies. But the reason needs only the bend at the nail. The bend is the number at which the fraction "slope at $x$, divided by the distance $x$" settles near the nail. If this number is $2$, then near enough to the nail the fraction is greater than $1$, so it is positive. A positive fraction has a top and a bottom with the same sign. So to the left of the nail the slope is below zero and to the right it is above zero, and Chapter 8 has shown that a path falls where its slope is negative and rises where it is positive. This works with each positive bend, also with $0.001$, and in the same way with each negative one.
+The table is about the copies. But the reason needs only the bend at the nail. The slope starts there from $0$. So the slope at $x$ is all that has been added on the way, and divided by the way $x$ it tells how much was added for each unit. Nearer and nearer to the nail this fraction settles at the bend. If the bend is $2$, then near enough to the nail the fraction is greater than $1$, so it is positive. A positive fraction has a top and a bottom with the same sign. So to the left of the nail the slope is below zero and to the right it is above zero, and Chapter 8 has shown that a path falls where its slope is negative and rises where it is positive. This works with each positive bend, even $0.001$, and in the same way with each negative one.
 
-This is the **second derivative test**. A level spot with a positive bend is a hollow, one with a negative bend is a hill. The mathematicians call them a local minimum and a local maximum.
+This is the **second derivative test**. A level spot with a positive bend is a hollow, one with a negative bend is a hill. In books they are called a local minimum and a local maximum.
 
-People use it when something should be as large or as small as possible. If forty metres of fence must go around a rectangle with the side $x$, its area is $x(20-x)$. The slope of this curve is $20-2x$, so it is level at $x=10$. The bend is $-2$, so this is a hill, and the square is the best field and not the worst one.
+People use it when something should be as large or as small as possible. Forty metres of fence must go around a rectangle. If one side has $x$ metres, the other has $20-x$, and the area is $x(20-x)$. The slope of this curve is $20-2x$, so it is level at $x=10$ and nowhere else. The bend is $-2$, so this is a hill. At the two ends, $x=0$ and $x=20$, no area is left at all. So the square is the largest of these fields.
 
 ::: {.verse}
 **The Cheese Decides**
@@ -52,20 +52,20 @@ People use it when something should be as large or as small as possible. If fort
 |     And left it there alone.
 |
 | It did not ask how flat it lay,
-|     It asked about the rim.
-| On either side the ground gave way,
-|     And that decided him.
+|     It only felt the ground.
+| On either side that fell away,
+|     And then, the cheese was round.
 :::
 
 ## Only the neighbours
 
-The word "near" in the reason is not there for decoration. The club had one part of the path complete, with the heights in metres: $x^3-3x$. Its slope is $3x^2-3$, and that is zero at $x=-1$ and at $x=1$. The bend is $6x$. So at $-1$ the bend is $-6$, and there is a hill, two metres high. At $1$ the bend is $6$, and there is a hollow, two metres deep.
+The word "near" in the reason is important. The club had one part of the path complete, on a sheet of its own: $x^3-3x$. Here $x$ counts hundreds of metres along the path, and the height is in metres. Its slope is $3x^2-3$, and that is zero at $x=-1$ and at $x=1$. The bend is $6x$. So at $-1$ the bend is $-6$, and there is a hill, two metres high. At $1$ the bend is $6$, and there is a hollow, two metres deep.
 
 Oliver put his finger on the hollow and called it the lowest place of the path. Then he walked with the finger to the left, down the other side of the hill. At $x=-2$ the finger was two metres deep again, and at $x=-3$ it was eighteen metres deep.
 
 ![Figure 3. The path has a hill at minus 1 and a hollow at 1. The hollow is lower than its neighbours, but the path at the far left is lower still.](figs/03-en.svg)
 
-The hollow is lower than its neighbours, and nothing more was said. A scrap knows its own surroundings. If one wants the lowest place of a whole stretch, one has to compare all its hollows, and the two ends as well.
+The hollow is lower than its neighbours, and the test does not promise more. If one wants the lowest place of a whole stretch, one has to compare all its hollows, and the two ends as well.
 
 ## When the bend says nothing
 
@@ -79,25 +79,25 @@ The other three scraps were worse. The slope was $0$, and the bend was $0$ too.
 
 The copies are $x^3$, $x^4$ and $-x^4$. C is a shelf. D is a hollow and E is a hill, both so flat that one would see nothing with bare eyes. The bend is zero at all three, so from a bend of zero one learns nothing at all.
 
-![Figure 4. The three spots with bend zero, drawn from five metres on the left to five metres on the right. C goes on in its direction, D is a hollow, E is a hill.](figs/04-en.svg)
+![Figure 4. The three spots with bend zero, drawn from five metres on the left to five metres on the right. C goes on in its direction, D is a hollow, E is a hill. At the ends C is 1.25 metres from the level line, D and E 62.5 centimetres.](figs/04-en.svg)
 
 What decides now? Alice read on until a number came that was not zero. The first such number gives the first piece of the copy, and near the nail this piece is the strongest. The pieces behind it have more factors $x$, and $x$ is small there.
 
-How near is near? Take $x^2-10x^3$. One metre to the right of the nail the first piece is ten centimetres and the second one takes all ten away again. Ten centimetres from the nail the first piece is one millimetre, and the second one is only a tenth of that. Another ten times nearer it is a hundredth. So at last the first piece wins, whatever numbers come after it. How soon it wins, that depends on them.
+How near is near? Take $x^2-10x^3$. One metre to the right of the nail the first piece is ten centimetres and the second one takes all ten away again. Ten centimetres from the nail the first piece is one millimetre, and the second one is only a tenth of that. Another ten times nearer it is a hundredth. With other numbers behind the first piece it goes in the same way, only sooner or later. The mathematical secret at the end shows why this is true for the path itself and not only for its copy.
 
 Now only the first piece counts, and it is a power of $x$ times a number. An even power does not care about the side: $(-0.1)^4$ is the same as $0.1^4$. So with an even power the path goes up on both sides, or down on both sides, and the sign of the number says which. An odd power has the sign of $x$. It goes up on one side and down on the other, and this is a shelf.
 
 > **The rule of the first number.** At a level spot, look for the first number after the slope that is not zero. If it is the second, the fourth, the sixth and so on, the spot is a hollow for a plus and a hill for a minus. If it is the third, the fifth and so on, the spot is neither.
 
-And if all numbers are zero, as many as one likes to read? The copyist put this question into a drawer, and it did not stay there for long. It comes out again in the last tale of this chapter.
+And if all numbers are zero, as many as one likes to read? This question comes back in the last tale of this chapter.
 
 ## How closely two lines keep together
 
 C looks flatter than A, and D flatter than C. There is a name for this. Two curves have **contact of order $n$** at a point if there the heights agree, and the slopes, and so on up to the derivative $n$, and the next one does not agree. A curve and its tangent always agree in height and slope. So $x^2$ has contact of order $1$ with its level tangent, $x^3$ of order $2$ and $x^4$ of order $3$.
 
-Many people believe that a tangent never crosses its curve. But the shelf C is below its tangent on the left and above it on the right. The next piece decides here too. If the order of contact is even, as with $x^3$, the next power is odd, and the curve goes across. If the order is odd, it stays on one side, at least near the point.
+A tangent can cross its curve. The shelf C is below its tangent on the left and above it on the right. The next piece decides here. If the order of contact is even, as with $x^3$, the next power is odd, and the curve goes across. If the order is odd, it stays on one side, at least near the point.
 
-Rails show what the order is good for. Put a straight track and the arc of a circle with a radius of $500$ metres together, so that height and slope agree. This is contact of order $1$, and to the eye the joint is perfect. But the bend jumps there from $0$ to $\frac1{500}$. A train with $20$ metres in a second is pushed sideways by the bend, and in one instant everybody gets a shove of about a twelfth of their own weight. So a piece of track is laid between the two, on which the bend grows evenly from $0$. In the drawing below it is $\frac{x^3}{300000}$, with $x$ in metres. After $100$ metres it has the bend of the circle, and nobody has spilled any soup.
+Rails show what the order is good for. Put a straight track and the arc of a circle with a radius of $500$ metres together, so that height and slope agree. This is contact of order $1$, and to the eye the joint is perfect. But the bend jumps there from $0$ to $\frac1{500}$. The push to the side is the speed times the speed times the bend. With $20$ metres in a second this is $\frac{400}{500}=0.8$, and on the same scale the weight is $9.8$. So in one instant everybody gets a shove of about a twelfth of their own weight. For this reason a piece of track is laid between the two, on which the bend grows evenly from $0$ to $\frac1{500}$. If it is $100$ metres long, nobody spills any soup.
 
 ![Figure 5. The bend along the rails. Above: straight track and circle put together. Below: with a piece of track whose bend grows evenly.](figs/05-en.svg)
 
@@ -142,7 +142,7 @@ with some $p$ between $c$ and $x$. Near $c$ the number $f^{(n)}(p)$ has the sign
 | Idea | Picture to remember | What it is for |
 |---|---|---|
 | Level is not enough | The cheese that reached the valley first | Look at the bend at each level spot |
-| The sign of the bend | Falls, level, rises: a hollow | Decide between the best and the worst |
+| The sign of the bend | Falls, level, rises: a hollow | Tell the largest from the smallest |
 | Local | The hollow at $1$ and the deep left end | Do not promise the lowest place of all |
 | The first number that is not zero | The shelf C, the hollow D, the hill E | Go on when the bend is silent |
 | Order of contact | Rails without a shove | Say how closely two curves keep together |

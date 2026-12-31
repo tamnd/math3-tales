@@ -52,6 +52,8 @@ if __name__ == '__main__':
     pair = [(round(x**2 * 1e4, 6), round(10 * x**3 * 1e4, 6)) for x in (.1, .01)]
     assert pair == [(100, 100), (1, .1)]
     assert all(x**2 - 10 * x**3 > 0 for x in (i / 1000 for i in range(-500, 100)) if x)
+    # the ends of the three small drawings, in metres
+    assert [round(10 * spot(k, .5), 4) for k in 'CDE'] == [1.25, .625, -.625]
     # the field: a fence of 40 metres around a rectangle
     assert max(range(21), key=lambda x: x * (20 - x)) == 10 and 10 * 10 == 100
     # rails

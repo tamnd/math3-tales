@@ -102,8 +102,8 @@ def draw(lang, t, num):
         s.text(x0 - 105, far, one, size=15)
         s.text(x0, far, t['level'], size=15)
         s.text(x0 + 105, far, two, size=15)
-        for x in (-2, -1, 1, 2):
-            s.text(x0 + 48 * x, 254, f'{num(x)} m', GREY, size=13)
+        for x in (-2, -1, 0, 1, 2):
+            s.text(x0 + 48 * x, 254, f'{num(x)} m' if x else num(0), GREY, size=13)
     s.save('02', lang, t['title2'])
 
     # 3. the path in one piece
@@ -113,10 +113,11 @@ def draw(lang, t, num):
         s.line(p(k, 0)[0], 106, p(k, 0)[0], 114, GREY, 1.5)
         s.text(p(k, 0)[0], 100, num(k), GREY, size=14)
     s.text(p(-1, 0)[0], 130, num(-1), GREY, size=14)
+    s.text(p(3, 0)[0] - 10, 134, 'x (100 m)', size=15)
     for k in (-18, -10, -2, 2):
         s.line(356, p(0, k)[1], 364, p(0, k)[1], GREY, 1.5)
-        s.text(350 if k < 0 else 372, p(0, k)[1] + (5 if k != -2 else 14), num(k), GREY, at='end' if k < 0 else 'start', size=14)
-    s.line(*p(-3, -2), *p(2.7, -2), ORANGE, 1.5, '6 5')
+        s.text(350 if k < 0 else 372, p(0, k)[1] + (5 if k != -2 else 20), num(k), GREY, at='end' if k < 0 else 'start', size=14)
+    s.line(*p(-3, -2), *p(2.3, -2), ORANGE, 1.5, '6 5')
     s.curve(graph(p, path, -3, 2.3, -18.1, 4.6), INK, 3)
     s.dot(*p(-1, 2), BLUE, 6)
     s.dot(*p(1, -2), BLUE, 6)
