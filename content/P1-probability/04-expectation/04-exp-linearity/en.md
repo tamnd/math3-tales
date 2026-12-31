@@ -42,7 +42,7 @@ The mean is
 
 $$\frac{1\cdot4+6\cdot2+8\cdot1+9\cdot0}{24}=\frac{24}{24}=1$$
 
-Again 1! Four guests bring no more right hats than three. This cannot be an accident, but the last column does not tell us why. Its numbers look as if they had been thrown together.
+Again 1! Four guests bring no more right hats than three. This cannot be an accident. But the last column of the first table reads 3, 1, 1, 1, 0, 0, and in these numbers nobody sees a reason.
 
 ## The other way round
 
@@ -52,7 +52,7 @@ The total of all ones in the table is 6. She had counted it case by case, that i
 
 ![Figure 3. The same six ones, counted along the rows and down the columns. The rows are all different, and the columns are all alike.](figs/03-en.svg)
 
-And a column can be filled in without any table. Take one guest among 50. To this guest comes one of 50 hats, all with the same chance, and one of them is the right one. So the chance is $\frac1{50}$. A number that is 1 with the chance $\frac1{50}$ and otherwise 0 has the mean $\frac1{50}$, as we saw in 4.1. Now add the 50 guests:
+And a column can be filled in without any table. Take one guest among 50. To this guest comes one of 50 hats, all with the same chance, and one of them is the right one. So the chance is $\frac1{50}$. A number that is 1 if a thing happens and 0 if it does not is called an **indicator**. Its mean is the chance of the thing, as we saw in 4.1, and here that is $\frac1{50}$. Now add the 50 guests:
 
 $$\underbrace{\tfrac1{50}+\tfrac1{50}+\cdots+\tfrac1{50}}_{50\text{ guests}}=1$$
 
@@ -61,8 +61,8 @@ One penny. For three guests it is $3\cdot\frac13$, for five hundred guests it is
 ::: {.verse}
 **The Good-Hearted Boy**
 
-| He took from the heap, and he gave with a bow,
-| And whose it might be, he did not ask now.
+| He bowed, and he gave them whatever he took,
+| And whose hat it was, he did not even look.
 | With three at the party, or fifty, or more,
 | How many went home in the hat that they wore?
 |
@@ -78,7 +78,7 @@ Oliver found something. "If 49 guests have their own hats," he said, "then the l
 
 The first half is right. It is not possible that exactly 49 of 50 hats are right. The guests **depend** on each other: if you know something about one, you know something about the others. But the second half is wrong, and it is worth looking closely at the reason.
 
-Look at one case, say case 1. In this case the number of right hats is $1+1+1$. In case 2 it is $1+0+0$. In every single case the total is the sum of its parts, for that is what the last column means. Now give each case its weight and add up all cases. Whether one adds first along the rows or first down the columns, the same products are added. Nowhere has anybody asked in *which* rows the ones of Oliver stand. Push them up and down in his column, as you like. The rows change. The totals of the rows change. The total of his column does not, and so the grand total does not either.
+Look at one case, say case 1. In this case the number of right hats is $1+1+1$. In case 2 it is $1+0+0$. In every single case the total is the sum of its parts, for that is what the last column means. Now give each case its weight and add up all cases. Whether one adds first along the rows or first down the columns, the same products are added. Nowhere has anybody asked in *which* rows the ones of Oliver stand. Push them up and down in his column, as you like. The rows and their totals change, but the total of his column stays the same, and so does the grand total.
 
 ![Figure 4. In both tables each column has two ones. On the left the ones stand together, on the right they avoid each other. The row totals are different, and the mean is 1 in both.](figs/04-en.svg)
 
@@ -88,15 +88,15 @@ $$\mathbb{E}[X+Y]=\mathbb{E}[X]+\mathbb{E}[Y]$$
 
 **The mean of a sum is the sum of the means, whether the parts depend on each other or not.** The one condition is that both means exist. In the same way each row can be doubled, or 3 pennies can be added to it. If the hostess doubles the prize and gives 3 pennies to the boy besides, the price is $2\cdot1+3=5$. And if one policy pays in no case more than another one, its fair price is not higher.
 
-We have seen the reason for tables with finitely many cases. For boards and mixtures the watch of 4.3 makes finite tables of both numbers, and the rule climbs with them. The last step of this uses the statement that we took on trust from N6.
+We have seen the reason for tables with finitely many cases. For boards and mixtures we time both numbers with the watches of 4.3. For each watch the tables are finite, and there the rule holds. The two rounded numbers together are a family of watches for the sum, and by 4.3 every such family climbs to the right mean. (That was the step that we took on trust from N6, the volume on measure.)
 
 This is the tool for all questions that begin with "how many". Do not ask how likely 0, 1, 2, 3 are. Give each guest, each coin, each page its own number, 1 or 0, and add the chances. In 100 throws of a coin there are on average $100\cdot\frac12=50$ heads, and for that nobody has to list the ways.
 
 ## What the columns do not know
 
-It is tempting now to do the same with everything. But a sum is special. Ask for the chance that Alice *and* Oliver both get their own hats, among three guests. Multiplying the two chances gives $\frac13\cdot\frac13=\frac19$. The table shows one such case in six, so it is $\frac16$. For "both" is a product: $1\cdot1=1$, and otherwise 0. A product does ask in which rows the ones stand. So in general the mean of a product is not the product of the means.
+It is tempting now to do the same with everything. But the argument was about sums. Ask for the chance that Alice *and* Oliver both get their own hats, among three guests. Multiplying the two chances gives $\frac13\cdot\frac13=\frac19$. The table shows one such case in six, so it is $\frac16$. For "both" is a product: $1\cdot1=1$, and otherwise 0. A product does ask in which rows the ones stand. So in general the mean of a product is not the product of the means. It is allowed when the two numbers are independent as in tale 2.3, for example the points of two dice that do not touch each other.
 
-The mean also does not say what a usual evening looks like. With three guests nobody has the own hat in 2 cases of 6. With 50 guests the chance of that is about $0.368$. (A machine has calculated it, with the counting rules of D1.) In more than a third of all such evenings Mr Edmund pays nothing.
+The mean also does not say what a usual evening looks like. With three guests nobody has the own hat in 2 cases of 6. With 50 guests the chance of that is about $0.368$. (A machine has calculated it, with the counting rules of D1, the volume on discrete mathematics.) In more than a third of all such evenings Mr Edmund pays nothing.
 
 ![Figure 5. The number of right hats for 3, 4 and 50 guests. The bars differ, and the finger always stands at 1.](figs/05-en.svg)
 
@@ -104,7 +104,7 @@ Meanwhile the hostess had thought of something better. Every guest with the own 
 
 $$\frac{2\cdot0+3\cdot1+1\cdot9}6=2$$
 
-One may always do this: to find the mean of a value that is calculated from $X$, change the values and leave the weights. But do not calculate the new value from the old mean. That would be $1^2=1$, and the price is 2.
+One may always do this: to find the mean of a value that is calculated from $X$, change the values and leave the weights. If two hooks land on the same place, as $-1$ and $1$ do when they are squared, both weights hang there. But do not calculate the new value from the old mean. That would be $1^2=1$, and the price is 2.
 
 ![Figure 6. Above, the number of right hats for three guests. Below, the pennies for them. The weights are the same, but one hook has moved, and the balance point moves with it.](figs/06-en.svg)
 
@@ -118,19 +118,19 @@ And she was right. If the wind comes in many little puffs, and each umbrella has
 
 ## The mathematical secret
 
-> **Linearity.** Let $X$ and $Y$ be chance numbers for the same cases, both with a mean, and let $a$ and $b$ be fixed numbers. Then
+> **Linearity.** Let $X$ and $Y$ be random variables for the same cases, both with a mean (the expected value), and let $a$ and $b$ be fixed numbers. Then
 >
 > $$\mathbb{E}[aX+bY]=a\,\mathbb{E}[X]+b\,\mathbb{E}[Y]$$
 >
 > also if $X$ and $Y$ depend on each other. If $X\le Y$ in each case, then $\mathbb{E}[X]\le\mathbb{E}[Y]$.
 >
-> **Counting.** If $N$ counts how many of $n$ things happen, and thing number $k$ has the chance $p_k$, then
+> **Counting.** Let $N$ count how many of $n$ things happen, and let thing number $k$ have the chance $p_k$. Then $N$ is the sum of $n$ indicators, and
 >
 > $$\mathbb{E}[N]=p_1+p_2+\cdots+p_n$$
 >
 > **A value calculated from $X$.** Keep the weights and change the values: $\mathbb{E}[g(X)]$ is the sum of $g(x)$ times $\mathbb{P}(X=x)$ over all values $x$, and with a density $f$ it is $\int_{-\infty}^{\infty}g(x)\,f(x)\,dx$. The sum or the integral must be finite with $\lvert g(x)\rvert$ in place of $g(x)$.
 
-The letter $g$ is any instruction that makes one number from another, for example "square it". From $-\lvert X\rvert\le X\le\lvert X\rvert$ it follows that $\lvert\mathbb{E}[X]\rvert\le\mathbb{E}[\lvert X\rvert]$: gains and losses can cancel in the mean, but not if all signs are made positive.
+The letter $g$ is any function, that is, any instruction that makes one number from another, for example "square it". Another example is $g(x)=\lvert x\rvert$, which makes all signs positive. In the bet of 4.3 the mean was gains minus losses, $2.125-1.625=0.5$. With $\lvert X\rvert$ it is gains plus losses, $2.125+1.625=3.75$. So always $\lvert\mathbb{E}[X]\rvert\le\mathbb{E}[\lvert X\rvert]$.
 
 ## Alice's notebook
 
@@ -139,7 +139,7 @@ The letter $g$ is any instruction that makes one number from another, for exampl
 | Means are added | The napkin, turned by a quarter | Find a mean without the table of the sum |
 | No condition on dependence | Ones that slide up and down in their columns | Hats, cards and umbrellas in one wind |
 | "How many" is a sum of ones and zeros | One guest asks about one hat | Every question that begins with "how many" |
-| Products are different | One case of six, and not one of nine | Do not multiply means without a reason |
+| Products are different | One case of six, and not one of nine | Multiply means only if the numbers are independent |
 | New values, old weights | One hook moves from 3 to 9 | The mean of a square |
 
 ## Think about it

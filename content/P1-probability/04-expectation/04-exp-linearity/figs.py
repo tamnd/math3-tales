@@ -28,7 +28,7 @@ TEXT = {
         rows='cộng theo hàng', cols='cộng theo cột', total='tổng cộng 6',
         both=['các số 1 đứng chụm lại', 'các số 1 tránh nhau'], mean='trung bình {}',
         n='{} khách', hats='số mũ đúng', law=['số mũ đúng', 'số xu'], old='{} trên 6',
-        road=[('Năm mươi chiếc mũ', 'mọi thứ tự nặng như nhau'), ('Sáu trường hợp', 'trung bình là 1'), ('Xoay tờ giấy', 'đếm theo cột'),
+        road=[('Năm mươi chiếc mũ', 'mọi thứ tự nặng như nhau'), ('Sáu trường hợp', 'trung bình là 1'), ('Xoay khăn giấy', 'đếm theo cột'),
               ('Một vị khách', 'xác suất 1 phần 50'), ('Cộng trung bình', 'phụ thuộc cũng không sao'), ('Giá trị mới', 'cân giữ nguyên, móc dời')],
         titles=['Cậu bé sau chiếc bàn có đống mũ, và ba vị khách đội mũ sai màu',
                 'Sáu trường hợp, mỗi trường hợp ba người đội mũ: một lần đúng cả ba, ba lần đúng một, hai lần không ai đúng',
@@ -140,7 +140,7 @@ def bars(t, num):
         for k in range(min(n, 5) + 1):
             v = float(p[k])
             s.rect(x + k * u - 12 + 6, y - v * 330, 24, v * 330, BLUE, opacity=.4 if v > 0 else 0)
-            if v > .02:
+            if v > .01:
                 s.text(x + k * u + 6, y - v * 330 - 7, num(v, 2), size=14)
             s.text(x + k * u + 6, y + 18, num(k), INK if k != 1 else ORANGE, size=15, bold=k == 1)
         finger(s, x + u + 6, y + 24)
@@ -162,7 +162,7 @@ def hooks(t, num):
             s.line(x + v * u, y + 3, x + v * u, y + 58, c, 1.6)
             s.path(f'M{x + v * u - r * .7} {y + 58}h{r * 1.4}l{r * .4} {1.7 * r}h{-2.2 * r}z', fill='#8d99a6' if c == GREY else BLUE, stroke=INK, width=1.4)
             s.text(x + v * u, y + 58 + r * .85 + 6, w, '#fff', bold=True)
-        s.path(f'M{x + m * u - 9} {y + 24}l9 -20l9 20z', fill=ORANGE, stroke=INK, width=1.2)
+        finger(s, x + m * u, y + 3)
         s.text(x + m * u + 16, y + 26, t['mean'].format(num(m)), ORANGE, 'start', 14, True)
     s.path(f'M{x + 3 * u + 24} 132C{x + 5 * u} 170 {x + 7 * u} 168 {x + 9 * u - 12} 200', stroke=BLUE, width=2, extra='stroke-dasharray="6 5"')
     s.arrow(x + 9 * u - 18, 195, x + 9 * u - 6, 206, BLUE, 2)
