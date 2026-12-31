@@ -1,233 +1,174 @@
 ---
 title: A Coin That Never Has to Stop
+form: 2
+quote: "Please do not hurry the coin. It has all the time there is, and you have a train."
+by: "Card in the pocket of the hotel porter"
 ---
 
-::: sofar
-**The story so far.** At the customs house of the Kingdom of Chance nobody gets a stamp without a list of all that can happen. Exactly one line of the list must come true. Oliver and Alice have five lines for tonight: the garden, the tea house, the kite loft, the orchard and the ferry, for a tiger that nobody has seen. They slept on a bench. In the morning there is a remark on their form in red pencil: *And how long do you stay?*
+The porter of the hotel had never refused to carry a suitcase. He only asked his coin first. With a head he carried, with a tail he threw again, and guests who were in a hurry had sometimes been seen to walk off with their own luggage, looking at nobody.
+
+Now he stood at the counter of the customs house, and before him lay the form. *What can happen?* He had written a number on each line, the number of the throw that brings the first head: $1$, $2$, $3$, $4$. He was at $41$ already. The officer looked at the paper, then at the clock, then at the cupboard where he kept the rest of the paper.
+
+"Throw," said Alice to the porter. "We can think at the same time."
+
+He threw. It was a tail.
+
+## Half, and half of the rest
+
+A form needs weights, and weights need a reason. Alice wrote it down first: *a good coin, and no throw remembers the one before.* Then every row of three throws is as heavy as every other row of three. There are eight such rows, with H for a head and T for a tail, so one may count.
+
+| First head | The rows of three throws | How many | Weight |
+|---|---|---:|---:|
+| at throw 1 | HHH, HHT, HTH, HTT | 4 | 1/2 |
+| at throw 2 | THH, THT | 2 | 1/4 |
+| at throw 3 | TTH | 1 | 1/8 |
+| not yet | TTT | 1 | 1/8 |
+
+With each further throw the part *not yet* is cut in two, and one half of it becomes a new line of the form. So the line $n$ has the weight $\tfrac1{2^n}$. Whoever wants to know this for the line $41$ halves one more time than for the line $40$, and there is no need to fetch any paper.
+
+Oliver was worried all the same. Endlessly many lines, and on each line a weight that is more than $0$. Must they not weigh endlessly much together?
+
+Alice cut a strip of paper that was exactly $1$ long. She gave half of it to the line $1$. She gave half of the rest to the line $2$, and half of the new rest to the line $3$.
+
+![Figure 1. Each line takes half of what is still there. The strip gets full, and it never runs over.](figs/01-en.svg)
+
+After $n$ lines the strip is used up to a rest of $\tfrac1{2^n}$. No line ever takes more than the rest, so the lines together never weigh more than $1$. And the rest gets smaller than any scrap that you can name. This is what we mean when we write that an endless sum is $1$: one adds one line after another, and what one has comes as near to $1$ as one likes, and stays there.
+
+The officer read the form with his finger. "And if it shows tails all evening, and all night, and never anything else? Then no hand goes up on this list."
+
+He was right. The list needed one more line, *never*. But what should it weigh? The strip gave the answer. For *never* to happen, the coin must first show $n$ tails, so *never* cannot weigh more than the rest after $n$ lines. This holds for each $n$, and only the number $0$ is as small as that. So the last line of the form says: *never, weight* $0$.
+
+The coin had shown a second tail in the meantime.
+
+## The officer's bet
+
+The officer liked to bet, as we know, and there were still saucers to wash. If the first head comes at an even throw, at the second, the fourth, the sixth and so on, he will wash. If it comes at an odd throw, Oliver will. There are as many even numbers as odd ones, said the officer. So it is fair.
+
+![Figure 2. The odd lines are blue, the even lines are orange.](figs/02-en.svg)
+
+Alice looked at the strip and coloured it. Beside each blue piece lies an orange one that is half as long. So it looks as if the orange together is half as long as the blue together. Blue and orange fill the strip, and this would leave $\tfrac13$ for the even throws and $\tfrac23$ for the odd ones. For the moment this was only a guess from a picture, because she had put endlessly many pieces together without asking if one may. Oliver put the towel back on its hook all the same.
+
+Then she added the orange pieces one after another.
+
+| Even throws up to | Sum of the weights | Below 1/3 by |
+|---|---:|---:|
+| 2 | 1/4 | 1/12 |
+| 4 | 5/16 | 1/48 |
+| 6 | 21/64 | 1/192 |
+| 8 | 85/256 | 1/768 |
+
+The numbers come as near to $\tfrac13$ as one likes. But here she stopped, with her pencil in the air. In the customs house she had learned that the chances of disjoint events may be added. She had learned it for *two* events. With three it goes too, because one can take the first two together and then add the third. With four, with a thousand, with any number at which one can arrive, it goes in the same way.
+
+The event "an even throw" is made of endlessly many pieces. Whoever adds them two by two is never finished, and nobody can promise from the rule for two what holds when there is no last piece. So the old rule does not make her guess certain.
+
+A new rule had to be written down: if events are disjoint and stand in an endless list, the chance that one of them happens is the endless sum of their chances. Alice wrote it on the back of the form. She put a question mark beside it, because she needed this rule and did not know yet if she was allowed to use it.
+
+## The book of all evenings
+
+At this point the door opened, and a tall man came in with a sad face and a very thick book. It was Bodmur, keeper of the hotel, which has endlessly many rooms, numbered $1$, $2$, $3$ and so on. He had come to see what had become of his guests. When he had heard about the coin he was pleased, as far as this could be seen.
+
+For Bodmur had thought about his porter for years. Suppose the man does not stop at the first head. Suppose he throws on and on, an evening without an end. Then the whole evening is one outcome: an endless row of heads and tails. Bodmur wanted to have all possible evenings in one book, one on each line, and the book had endlessly many lines.
+
+Alice asked to see the first six lines.
+
+![Figure 3. The first six evenings in the book. Alice reads the cells on the slanted line and turns each one over. The evening below is not on any line.](figs/03-en.svg)
+
+She did not look at the whole evenings. From line $1$ she took only the throw $1$, from line $2$ only the throw $2$, and so she went down the slanted line. It said T, T, H, T, T, H. Then she turned each letter over and wrote H, H, T, H, H, T, and so on through the whole book.
+
+Is this evening in the book? It is not on line $1$, for it differs from line $1$ at the throw $1$. It is not on line $2$, for it differs at the throw $2$. It cannot stand on the line $578$, because there the throw $578$ is wrong. The evening is possible, and the book does not have it.
+
+Bodmur nodded slowly and wrote the missing evening at the top of the first page. Everything else moved down by one line. Then he looked at Alice, and Alice looked at the slanted line of the new book.
+
+This did not depend on the order of Bodmur, or on his care. Whatever endless list anybody makes, there is an evening that is not on it. So there are at least two kinds of endless. The lines of the porter can be counted off, first, second, third, and each has its turn. The evenings cannot.
+
+## What a single evening weighs
+
+If no list holds all the evenings, one cannot write a weight beside each of them. But one can still ask what one evening weighs, for example the one that Alice had found.
+
+In ten throws there are $2^{10}=1024$ rows, all equally heavy. Her evening begins with one of them, so it weighs at most $\tfrac1{1024}$. In twenty throws it weighs at most a millionth. And so it goes on, as with the line *never*. Its chance is $0$. The same holds for every other evening.
+
+![Figure 4. All evenings with the same beginning as Alice's. Each further throw keeps one half of them, and her evening lies in all the blue boxes. In each box the left half belongs to a head and the right half to a tail.](figs/04-en.svg)
+
+Oliver protested. Some evening will come! And then a thing has happened that had the chance $0$.
+
+Yes, and nothing is wrong with that. **Chance $0$ and impossible are two different things.** An impossible event has no outcome at all, so it cannot come, and its chance is $0$. But an event with the chance $0$ may have an outcome. Each single evening is one. The line *never* is another: a coin may show tails and nothing but tails, this row is as possible as any other, and it weighs $0$ too. Chance $0$ says only this much: the event weighs less than every scrap of the strip that one can cut.
+
+::: {.verse}
+**The Evening That Came**
+
+| Each evening weighs precisely nought,
+|     Whichever one you name.
+| The scales stood still for all of them,
+|     And yet an evening came.
+|
+| It hung its coat beside the door
+|     And sat down by the fire.
+| "My chance was nought," it said, "but then
+|     No other chance was higher."
 :::
 
-"Until we've seen the tiger," said Oliver.
+And where is the weight, if no evening has any? In the great sets. "The first throw is a head" holds for a whole half of all evenings, and it weighs $\tfrac12$, although each of its evenings weighs nothing.
 
-"I need a list," said the customs officer. "Not a plan."
+The officer showed the same with his tea tray. It was square, one foot long and one foot wide, and in the middle stood a round plate with a radius of $0.3$ feet. A crumb of cake falls on the tray, and no place is more likely than another. How likely does it land on the plate? One compares areas: the tray has the area $1$, the plate has $\pi\cdot0.3^2\approx0.283$, and that is the chance.
 
-It was Tuesday, a little after eight. The fog stood in the window like a neighbour. The bench had been exactly as hard as a bench, and the red pencil was already behind the officer's ear.
+![Figure 5. A computer let 400 crumbs fall. Its random numbers start from the number 7, so anybody can make the same ones again. On the plate lie 105. By the area one expects about 113.](figs/05-en.svg)
 
-"We can see it in the first night," said Alice. "Or in the second, or in the third." She wrote *1, 2, 3,* one under the other. When she came to *10*, she drew a line under it. "Nobody stays longer than ten nights."
+And the exact point under a crumb? Around it one can draw a small square, then a smaller one. The chance of the point is at most the area of each of them, so it is $0$.
 
-"The gentleman there has been here for eleven years," said the officer.
+## The road so far
 
-The gentleman on the third bench lifted his hat a little.
+![Figure 6. How the chance leaves the lines and moves into the sets.](figs/06-en.svg)
 
-"And what does one write," said the officer, "for a thing that can take as long as it likes? Don't tell me now. The porter is coming. He is just such a thing."
+At his fifth throw the porter had a head. He put the coin away, took all three suitcases at once and went out into the fog.
 
-## The porter
-
-The porter of the hotel came each morning to fetch the suitcases. A suitcase needs no stamp, because nothing that happens to it is its fault. He was a large, slow man with a small cap, and he had one principle.
-
-"I never carry a suitcase before the time," he said. "And when is the time? I can't know that. So I ask the coin."
-
-He threw. When the coin showed tails, he sat down on the first suitcase and rested. When he had rested, he threw again. When it showed heads, he stood up, took everything under his arms and went up the hill without another word.
-
-![Figure 1. The porter asks the coin. It was tails, so he rests.](figs/2-porter.svg)
-
-"What is the most that you've ever needed?" asked Alice.
-
-"Yesterday it was the eleventh throw," said the porter. "The man from the lamp shop had missed his dinner."
-
-Alice looked at her line under the ten, and rubbed it out.
-
-"Eleven or more," said Oliver. "That's *one* line. One, two, three, up to ten, and then 'eleven or more'. Exactly one comes true. Finished."
-
-The officer put her head to one side. "That's a correct list," she said. "It's correct until somebody asks something. Now somebody is going to ask something."
-
-A hatch opened in the wall. In it was the face of the customs cook.
-
-"Tea or coffee?" said the cook.
-
-## Tea or coffee
-
-For the porter there was a cup each morning. If the coin had shown its first head at an even throw, at the second, the fourth or the sixth, he wanted tea. At an odd throw he wanted coffee. Nobody knew why, and he said himself that it was not important.
-
-But the water had to go on the fire *now*. The cook made one pot. In a minute the porter would throw his coin, and then it was too late.
-
-"It's every morning the same," said the cook. "So I say to myself, there are even numbers and there are odd ones, and there is as much of the one as of the other. So it's a half and a half, and I just do what I like. And I don't know what it is, but I'm wrong more often than I'm right."
-
-"With your list, Oliver," said Alice, "I can't even ask. 'Eleven or more' is even *and* odd."
-
-"Then it has to go on," said Oliver. "Twelve, thirteen, fourteen. All of them." He thought about it with his mouth open. "So a list may be without an end."
-
-"It may," said the officer. "I have enough paper. You must only know what stands on each line."
-
-Now you have as long as the water takes. The first head comes at throw 1, 2, 3 and so on. Is it more likely that this number is even, or that it is odd, or is it the same? Should the cook make tea or coffee?
-
-## The strip
-
-Oliver tore a long strip from the edge of a newspaper. It was the edge of the newspaper in which something had been wrapped, and Euclid came at once.
-
-"The whole strip is everything that can happen," said Oliver. "Now he throws. Half of it is heads, and then it's over." He folded the strip in the middle, tore it, and wrote a 1 on the left half. "The rest is tails. There he throws again. So half of the rest is number two." He tore the rest in the middle and wrote a 2 on it. "And half of the rest is three."
-
-He tore and wrote. The pieces lay in a row on the counter: a half, a quarter, an eighth, a sixteenth, and each piece was half as long as the piece before it. At the end a small bit was left over each time. It was always exactly as long as the last piece on which he had written.
-
-Euclid lay down on the end of the strip. One could not see if there was still anything under him.
-
-![Figure 2. The strip of Oliver. Each throw takes half of what is left.](figs/2-strip.svg)
-
-"Together it's one," said Alice. "The whole strip. Nothing was thrown away."
-
-"And now I only take the even ones," said Oliver. He pulled down the 2, the 4 and the 6, and laid each of them under the piece before it. The 2 lay under the 1, and it was half as long. The 4 lay under the 3, and it was half as long. He looked at this for a while, and he did not even notice that somebody was pulling the newspaper out of his other hand.
-
-"Two always goes with one," he said slowly. "Four goes with three. In each pair the odd one is twice as long. It's like that in *all* the pairs. So if I lay everything together, the odd ones have twice as much as the even ones."
-
-"Two parts and one part," said Alice.
-
-"So even is a third! It's not a half. It's a third, exactly, and I didn't have to add up anything." He turned to the hatch and shouted: "Coffee!"
-
-![Figure 3. The even pieces lie under the odd ones. In each pair the upper one is twice as long.](figs/2-pairs.svg)
-
-"A third," said the cook. "And two thirds for coffee." One saw how thirty years of wrong pots passed before her eyes. Then she pulled down the hatch, and behind it one heard a coffee mill.
-
-The porter had listened with interest. "I'll throw now, if I may," he said.
-
-The coin turned in the yellow light and fell on the counter. It was tails. He sat down on the professor's suitcase and rested. He threw again, and it was heads.
-
-"Two," said the porter.
-
-Nobody said anything. The hatch opened, and there stood a cup of coffee, and the steam rose from it.
-
-"Oh," said Oliver.
-
-The porter took the cup in both hands and looked into it for a moment, like a man who was looking forward to tea. Then he drank it. "It's quite right that you made coffee," he said politely to the hatch. "I would have done the same."
-
-## Nought is a number
-
-"There is one more line," said the officer. She was looking at Alice's list, which now ran down over the edge of the counter. "What if it's tails each time?"
-
-"For ever?" said Oliver. "That can't be."
-
-"Can you show me the throw at which it's forbidden?"
-
-Oliver thought about it. After ten tails the coin does not know that it was ten. It has no memory, and nobody tells it. It could show tails again, and then it could do it once more. There was no throw at which something had to happen.
-
-"No," he said.
-
-"Then there is a case in which my cross has no line," said the officer. "And you know what I think of that."
-
-So Alice wrote a last word at the bottom of the list, below the dots: *never.* Then she took up the pencil for the weight of it, and stopped.
-
-"It's what's left of the strip when he has torn off everything," she said. "After one throw it's a half. After ten it's less than a thousandth. 'Never' lies in the rest each time. So its weight is smaller than a half, and smaller than a thousandth, and smaller than anything I can name."
-
-"Which number is smaller than all of them?" asked the professor. He had been reading the notice about the cat, and did not turn round.
-
-"Nought," said Alice. She wrote it down, a clean, round nought. "Then I could cross out the line."
-
-"Please don't," said the officer. "I have not heard the word 'impossible'. I have heard the word 'nought'. In my book these are two columns."
-
-![Figure 4. The list without an end. Below the dots stands one more line, and its weight is nought.](figs/2-list.svg)
+So the officer gave the form a new last page. There, chances are given to sets of outcomes, and nobody has to write down what a single outcome weighs. But then who takes care that the numbers fit together? Bodmur knew of a rule or two. They hang on a wall in his hotel, he said, and he has never got around to taking them down. How many are there, if they have to do for everything?
 
 ## The mathematical secret
 
-The outcomes are now $1, 2, 3, \ldots$, and there are endlessly many of them. The first head comes at throw $n$ if first there are $n - 1$ tails and then one head. For a fair coin that is one of $2^n$ words of the same weight, so
+> **The first head.** For a fair coin whose throws do not depend on each other, let $n$ be the number of the throw with the first head. Then
+>
+> $$\mathbb P(\{n\})=\frac1{2^n},\qquad \sum_{n=1}^{\infty}\frac1{2^n}=1,\qquad \mathbb P(\text{never})=0 .$$
+>
+> The first head comes at an even throw with the chance $\dfrac14+\dfrac1{16}+\dfrac1{64}+\cdots=\dfrac13$.
+>
+> **What is needed.** For an endless list $A_1,A_2,\dots$ of disjoint events one wants
+>
+> $$\mathbb P(A_1\cup A_2\cup\cdots)=\mathbb P(A_1)+\mathbb P(A_2)+\cdots .$$
+>
+> The rule for two events does not give this.
+>
+> **Endless rows.** The set of all endless rows of heads and tails cannot be written as a list. In the model of the fair coin each single row has the chance $0$, because $0\le p\le\dfrac1{2^n}$ for each $n$ leaves only $p=0$.
+>
+> **A square of area $1$.** If all places are alike, $\mathbb P(A)$ is the area of $A$, and each single point has the chance $0$.
 
-$$P(n) = \frac{1}{2^n}, \qquad \frac12 + \frac14 + \frac18 + \cdots = 1.$$
+How to read the signs: $\{n\}$ is the set whose only member is $n$. The sign $\infty$ over $\sum$ says that there is no last line. It is not a number at which one arrives. The three dots at the end of a sum say the same. A set whose members can be put in a list, even an endless one, is called **countable**. The lines of the porter are countable, the evenings are not.
 
-The question of the cook is the event $E = \{2, 4, 6, \ldots\}$. It has endlessly many outcomes, and its chance is an endless sum:
+## Alice's notebook
 
-$$P(E) = \frac14 + \frac1{16} + \frac1{64} + \cdots = \frac{1/4}{1 - 1/4} = \frac13.$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| An endless list with the sum 1 | A strip that gets full and never runs over | Give weights without a last line |
+| The rule for endless lists | Orange pieces that nobody can add to the end | Ask "at an even throw" and get an answer |
+| Not countable | The evening on the slanted line, turned over | Know when a list cannot work |
+| Chance 0 | The evening that sat down by the fire | Do not mix it up with the impossible |
+| Weight of a set | Crumbs on a plate | Give chances where single points have none |
 
-Oliver has found this without a sum. Each even piece is half of the odd piece before it, so the even ones together are half of the odd ones together.
+## Think about it
 
-Did you notice the step? For *two* events that cannot both happen, everybody adds the chances. From two one gets to three, and to a hundred. But one never gets from there to endlessly many. That one may add here as well is not proved by anything. It has to be a rule, and we will need it on Wednesday.
+1. The first head comes at the throw $3$, $6$, $9$ or another multiple of $3$. How likely is that? Colour a strip.
+2. Bodmur makes a second book. In it he wants only the evenings that show tails from some throw on, for ever. Can this book be complete?
+3. The crumb falls on the left half of the tray, with the middle line or without it. Does this change the chance?
 
-Now let the porter go on throwing, also after the first head, for ever. An outcome is then an endless row such as $HTTHHT\ldots$ Take any one of these rows. It has a chance of at most $\frac12$, at most $\frac14$, at most $\frac18$, and so on, so it has the chance $0$. This is true for *each* row, not only for "always tails". And still some row comes. So with endless rows one cannot get the chance of a question by adding up its outcomes: all the noughts together say nothing. And the chance nought does not mean that a thing is impossible. It means that no weight is left for it.
-
-::: verse
-| Half for the first, and half of the rest,
-| and half of the rest again.
-| The strip gets shorter with each request
-| and never gets shorter than then.
-|
-| And under the cat, at the end of the row,
-| where nothing is left to tear,
-| there lies a line that we all may know,
-| and nought is its honest share.
-
-*Oliver wrote it on the back of the strip. He needed four pieces for it.*
+::: {.answers}
+**Answers.** 1. In each group of three lines the pieces are as $4$ to $2$ to $1$, and the third takes $1$ of $7$ parts. So the chance is $\tfrac17$. 2. Yes. First come the evenings with tails from the first throw on, then those from the second on, from the third on, and so on. For each $n$ there are only finitely many, because only the first $n-1$ throws are free, and so each evening gets its line. 3. No. Around the middle line lies a strip of any small width that you like, and its area is that small. So the line has the chance $0$, and the half has $\tfrac12$ in both cases.
 :::
 
-## Try it at home: the kitchen paper
+## History notes
 
-Take a long strip of paper and tear it as Oliver did. Write the numbers on the pieces. How many can you write before the piece is too small for a number? Hardly anybody gets to 10. Then lay the even pieces under the odd ones.
+**2048 games.** Georges-Louis Leclerc, Count of Buffon, reported in 1777 on $2048$ games in which a coin is thrown until the first head. In only $6$ of them the coin had to be thrown nine times, and no game was longer. By the weights of the porter the line $9$ has the chance $\tfrac1{512}$, which would be about $4$ games of $2048$. The historian Oscar Sheynin calls this the first statistical study of a game of chance.
 
-After that take a coin and throw it until the first head comes, twenty times in all. Make a mark under "even" or "odd" each time. Bet on odd, and let the other one wash up.
+*Source: Oscar Sheynin, "Theory of Probability. An Elementary Treatise against a Historical Background", arXiv 1802.03485, on Buffon's "Essai d'arithmétique morale" of 1777, section 18.*
 
-::: {.play #sixty-cups}
-![](figs/play-still.svg)
+**December 1873.** Georg Cantor could already count off the fractions, and he wanted to know whether all numbers of the line can be counted off as well. He discussed it in letters with Richard Dedekind. By December 1873 he had a proof that they cannot, and in 1874 it was printed. So there are endless collections of different sizes, like the lines of the porter and the evenings of Bodmur.
 
-**Sixty cups.** The cook tells you for which throws the porter wants tea, and for which he wants coffee. You choose one pot for sixty mornings. Then the coin is thrown. You are right if your reason was good, and sometimes that is not the same as winning. *On paper: throw a coin until the first head, and do it twenty times. Say before each time if you make tea or coffee.*
-:::
-
-## Puzzles
-
-1. What is the chance that the porter needs more than three throws? Do it once with the strip and once with the words of the coin.
-2. Three friends throw one coin in turn: Ada, Ben, Cleo, Ada, Ben, Cleo and so on. Whoever throws the first head gets the last biscuit. What are the three chances? Use Oliver's trick.
-3. After how many throws is less than one thousandth of the strip left?
-
-::: answers
-**1.** On the strip, a half, a quarter and an eighth are gone, and so 1/8 is left. In words: the first three throws are all tails, and that is one word of eight. **2.** In each round, Ada's piece is twice as long as Ben's, and Ben's is twice as long as Cleo's. So the parts are 4, 2 and 1, and the chances are 4/7, 2/7 and 1/7. Everybody wants to be Ada. **3.** After 10 throws. The rest is 1/1024 then, and after 9 throws it is still 1/512.
-:::
-
-## Where the story is not quite true
-
-A real strip of newspaper ends after about ten pieces, and a real porter goes home at some time. "Never" is a line in a list, and nobody has ever sat beside it and waited. One needs it so that the list has no gap.
-
-The coin is fair because we have said that it is. If heads came with 0.6, the pieces would have other lengths, and coffee would still be the better pot. But the two parts to one would be gone.
-
-And "smaller than all of them, so it is nought" is right for chances, because nobody here has a chance that is below nought. On the next morning, one of the two children tries this all the same.
-
-## On the landing
-
-In the afternoon the two of them helped the porter, because it had been tails four times and the customer was in a hurry. A hundred and forty steps go up from the harbour to the hotel. Without a stamp they could go as far as the doormat. It said *Welcome, probably.*
-
-Through the open door they saw a long, dark hall, and on the wall a plan of the town under glass. There was a garden in the middle and something on each side. It was so dusty that one could not read the names, and the porter hung his cap on it.
-
-"A hundred and forty steps," said Oliver on the way down. "With a herring that would be easier."
-
-They sat on the landing until the lamps were lit. Alice had copied out the form again. *We see the tiger in the first night, in the second, in the third,* and so on, and right at the bottom: *never.* The officer had read it and had not reached for her pencil. But the other sheet, with the garden and the tea house and the three others, still had nothing in its right column.
-
-"I'll do that," said Oliver. "You found the cat's line. I found the coffee. Now I've got a feeling for it."
-
-The gong sounded, far up behind the fog. They went in, and Oliver sat down under the one lamp and filled in the five weights. It took him less than a minute. He was generous.
-
-In the morning the form lay on the counter. Beside the numbers was a remark in red, and this time it was underlined.
-
-*Who allows these weights?*
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**It really happened · Four hours and eighteen minutes**
-
-In May 2009 Patricia DeMauro stood at a table in a casino in Atlantic City and threw two dice. It was only the second time that she played craps. In this game a player may go on until a seven comes at the wrong moment. It came at throw 154, after four hours and eighteen minutes. Everybody wanted to know the chance. An early estimate was one in 1.56 trillion. This is the chance of 154 throws without any seven, and two mathematicians called it "the right answer to the wrong question", because some sevens do no harm. The right answer is about one in 5.6 billion. Nobody had to allow that game to end.
-
-*Source: S. N. Ethier and F. M. Hoppe, "A World Record in Atlantic City and the Length of the Shooter's Hand at Craps", 2009, arXiv 0906.1545.*
-:::
-
-::: card
-**How it happened · A child throws coins for Buffon**
-
-The French naturalist Buffon wrote fifteen large volumes about nature, and in 1777 also something about games. He wanted to know what a certain game is worth: one throws a coin until the first head, and the longer it takes, the more one wins. In theory the game is worth more than all the money in the world. Buffon did not believe it. He let a child throw coins and played the game 2,048 times. The longest one took nine throws, and that happened only six times. On the average a game brought 4.9 écus. The historian Oscar Sheynin calls it the first statistical study of a game of chance.
-
-*Source: Oscar Sheynin, "Theory of Probability. An Elementary Treatise against a Historical Background", arXiv 1802.03485; P. Gorroochurn and B. Levin, "On Two Historical Aspects of Buffon's Needle Problem", 2013.*
-:::
-
-::: links
-**Next tale:** 1.3, *Three Rules on the Wall*, where a weight goes below nought and a gentleman stands up after eleven years.
-
-**Look back:** N1 4.1, *The Half, and the Half of the Half*. There an endless sum had a value for the first time. Here the sum is everything that can happen to a porter.
-
-**A postcard from the station D12** (Algorithms): *"Dear Oliver, our programs throw coins until something fits. We are often asked how long this can take. For ever, we say, but on the average two throws. Edmund & Sons."*
-
-**In the Math3 Handbook:** P1, section 1.2, example `ex:ps-never-head` and the pitfall `pit:ps-zero-impossible`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Georg Ferdinand Ludwig Philipp Cantor", MacTutor History of Mathematics, University of St Andrews.*

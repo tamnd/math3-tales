@@ -1,271 +1,205 @@
 ---
-title: The Clerk from the Bell Hills
+title: The Numbers That Share Nothing
+form: 2
+quote: "I was shortened, and now I am number one of one."
+by: "Letter 360 of 360"
 ---
 
-::: sofar
-**The story so far.** The night watch is gone, or in any case everybody says so. Since Tuesday his window has been dark, nobody shows the hours, and the baker sleeps until noon. So the clerk of the town hall has borrowed a clerk from the Office of Divisors in the Bell Hills for one night. With bell.
+Oliver had the best handwriting in the room, and so he also had the ink on his cuffs.
+
+There were $360$ letters that evening. Each of them was to have a label, from "letter 1 of 360" to "letter 360 of 360", so that never again could one be lost without a gap in the numbers. But the ink was running low. The night sorter held the bottle up to the lamp and said that it would do for a hundred labels of this length and no more.
+
+Then Oliver had his idea. Letter $90$ of $360$ is a fraction, and fractions can be shortened. "Letter 1 of 4" says the same and needs hardly any ink. Letter $75$ becomes $5$ of $24$. And no two letters can get the same label by this, because two different fractions of $360$ never have the same value.
+
+For the short labels a pencil would do. The ink was only for the long ones, those that cannot be shortened and must still say "of 360". Letter $7$ of $360$ is one of them, and so is letter $89$. Everything now depended on how many such stubborn labels there are.
+
+![Figure 1. Oliver, 360 labels, and not much ink.](figs/01-en.svg)
+
+Will the bottle last? Guess first. How many of the $360$ labels cannot be shortened?
+
+## A dozen labels
+
+Oliver tried it with twelve letters. Letter $2$ of $12$ becomes $1$ of $6$, letter $3$ becomes $1$ of $4$, and letter $12$ of $12$ becomes $1$ of $1$.
+
+![Figure 2. Twelve labels before and after. Four of them have to stay as they are.](figs/02-en.svg)
+
+A label $k$ of $n$ can be shortened when there is a number greater than $1$ that divides both $k$ and $n$. If there is none, then $k$ and $n$ share nothing but the $1$, and they are called **coprime**. We count the numbers $k$ from $1$ to $n$ that are coprime with $n$. This number is written $\varphi(n)$ and called the **totient** of $n$. The sign $\varphi$ is Greek and is read "phi". So $\varphi(12)=4$, for the four labels $1$, $5$, $7$ and $11$.
+
+What we want to know is $\varphi(360)$.
+
+## Sixteen out of twelve
+
+Now for a rule. The divisors of $12$, apart from $1$, are $2$, $3$, $4$, $6$ and $12$. All multiples of these can be shortened. So Oliver counted what he had to strike out:
+
+| Divisor of 12 | Its multiples up to 12 | How many |
+|---:|---|---:|
+| 2 | 2, 4, 6, 8, 10, 12 | 6 |
+| 3 | 3, 6, 9, 12 | 4 |
+| 4 | 4, 8, 12 | 3 |
+| 6 | 6, 12 | 2 |
+| 12 | 12 | 1 |
+
+These are $16$ labels struck out of $12$. "Then the bottle will last for ever," said Oliver.
+
+Alice picked up label $12$. It had been struck out five times, once for each divisor. We know this kind of trouble, and we know a rule for it. But we can save some work first. Every multiple of $4$ is already a multiple of $2$, and every multiple of $6$ or $12$ is too. The divisors $4$, $6$ and $12$ strike out nothing that $2$ and $3$ have not struck out before.
+
+![Figure 3. The strokes of the five divisors. The rows of 4, 6 and 12 bring nothing new.](figs/03-en.svg)
+
+This is always so. A **prime** is a number greater than $1$ that only $1$ and the number itself divide, such as $2$, $3$, $5$, $7$ and $11$. Every number greater than $1$ is a multiple of at least one prime. So if some number greater than $1$ divides both $k$ and $n$, a prime does so too. When $6$ divides both, for example, $2$ also divides both. Therefore only the primes that divide $n$ matter. For $12$ these are $2$ and $3$. Let us call it a fault of $k$ if $2$ divides it, and another fault if $3$ divides it. Of the numbers up to $12$, $6$ have the first fault, $4$ the second, and the multiples of $6$ have both, which are $2$. The numbers without a fault are
+
+$$12-6-4+2=4$$
+
+One small thing makes the counting easy. If $d$ divides $n$, there are exactly $\frac nd$ multiples of $d$ from $1$ to $n$, and nothing is left over at the end.
+
+## Three hundred and sixty labels
+
+The primes of $360$, that is, the primes that divide it, are $2$, $3$ and $5$, for $360=2\cdot2\cdot2\cdot3\cdot3\cdot5$. A number that is a multiple of $2$ and of $3$ is also a multiple of $6$, and if $5$ divides it too, it is a multiple of $30$. In the same way every number that several different primes divide is a multiple of their product. We take this on trust from the volume T1. For numbers that are not primes it can be false: $12$ is a multiple of $4$ and of $6$, and not of $24$.
+
+| Divided by | How many up to 360 | Together |
+|---|---|---:|
+| 2, 3, 5 | $180$, $120$, $72$ | 372 |
+| 6, 10, 15 | $60$, $36$, $24$ | 120 |
+| 30 | $12$ | 12 |
+
+With the rule of 5.2 we get
+
+$$\varphi(360)=360-372+120-12=96$$
+
+There are $96$ stubborn labels, and the ink is enough for $100$. Oliver dipped his pen. There would even be enough for four mistakes.
+
+## Each prime takes its share
+
+Let us look at $96$ once more. Of the $360$ numbers, $2$ strikes out a half, and $180$ stay. Now comes $3$. There are $120$ multiples of $3$, but half of them are even and have gone already, so $3$ finds only $60$. That is one third of $180$. It leaves $120$. And $5$? Of its $72$ multiples $36$ are even and $24$ are multiples of $3$, and $12$ are both, so it finds $72-36-24+12=24$. That is one fifth of $120$, and $96$ stay.
+
+![Figure 4. Two takes a half, three takes a third of the rest, five takes a fifth of what is still there.](figs/04-en.svg)
+
+Each prime takes exactly its own share of what it finds. The order does not matter. If $5$ comes first, it takes $72$ of the $360$, then $3$ takes $96$ of the $288$, then $2$ takes $96$ of the $192$, and again $96$ stay. To see why, we multiply out two brackets:
+
+$$\left(1-\frac12\right)\left(1-\frac13\right)=1-\frac12-\frac13+\frac16$$
+
+On the right stands the rule of 5.2: take away the halves and the thirds, and give back the sixths. Now comes a third bracket. Each of the four terms is taken once times $1$ and once times $-\frac15$, and this makes eight:
+
+$$\left(1-\frac12\right)\left(1-\frac13\right)\left(1-\frac15\right)=1-\frac12-\frac13-\frac15+\frac16+\frac1{10}+\frac1{15}-\frac1{30}$$
+
+Multiply this by $360$, and you get $360-180-120-72+60+36+24-12$. These are the numbers of our table, each with its right sign. So the long sum is a short product:
+
+$$\varphi(360)=360\cdot\frac12\cdot\frac23\cdot\frac45=96$$
+
+For every $n$ it goes in the same way, with one bracket for each prime that divides $n$. It is important that the prime divides $n$. Up to $100$ there are $33$ multiples of $3$, and $67$ numbers stay. That is not $100\cdot\frac23$, which is about $66.67$. The number $3$ does not divide $100$, and so something is left over at the end.
+
+::: {.verse}
+**Letter Ninety Speaks**
+
+| They wrote me ninety on the list,
+|     Three hundred sixty strong.
+| They took away what no one missed,
+|     And I am not so long.
+|
+| By two, by three, by three, by five
+|     They cut me to the core,
+| And one of four is still alive
+|     Worth all I was before.
+|
+| Next door is number eighty-nine.
+|     No scissors cut him through.
+| He takes up all the label's line
+|     And half the next one too.
 :::
 
-At midnight the clerk from the Bell Hills rang twelve times.
+## The cat in column seven
 
-He did it well. He stood on the square in front of the town hall, in grey felt slippers, he held the bell away from him with a straight arm, and he counted under his breath. After the twelfth stroke he put the bell into a felt bag, sat down on the edge of the fountain and took out his bread and butter.
+Oliver laid the finished labels on the floor to dry, thirty in a row and twelve rows, one below the other. He had left the ink bottle open. Euclid put one paw into it, thought it over, and walked away straight across the labels, from the first row to the last. He made twelve paw prints. When Oliver looked, he had stepped on $7$, $37$, $67$, and so on down to $337$, and each of these was a label that cannot be shortened.
 
-Then he looked up. All round the square there was light in the windows.
+"He knows the way," said Oliver. But Alice found the reason. One row down means $30$ more. The number $30$ is a multiple of $2$, of $3$ and of $5$, so adding it changes nothing about the faults. In each column either all twelve are stubborn or none is. The first row has $\varphi(30)=8$ stubborn numbers, and $12\cdot8=96$.
 
-"Is something on fire?" he whispered.
+![Figure 5. The 360 labels in twelve rows of thirty. The 96 stubborn ones stand in eight columns, and somebody has walked down one of them.](figs/05-en.svg)
 
-![Figure 1. Midnight on the square. The clerk from the Bell Hills has rung twelve times, and now he wonders who has lit all the lamps.](figs/5-midnight.svg)
+So the share depends only on which primes divide $n$. How often they do it does not matter.
 
-They came down in nightshirts, in coats over nightshirts, and one in a bath towel. They came from both banks over the bridges. The clerk of the town hall had an old file under his arm and one shoe on. "Here it is," he said. "Page four. *We have tried it with a bell. Nobody could sleep. We now have a night watch.*"
+| $n$ | Its primes | Brackets | $\varphi(n)$ |
+|---:|---|---|---:|
+| 30 | 2, 3, 5 | $\frac12\cdot\frac23\cdot\frac45$ | 8 |
+| 360 | 2, 3, 5 | $\frac12\cdot\frac23\cdot\frac45$ | 96 |
+| 100 | 2, 5 | $\frac12\cdot\frac45$ | 40 |
+| 101 | 101 | $\frac{100}{101}$ | 100 |
 
-"At home nobody has ever complained," whispered the clerk with the bell.
+## One letter more
 
-"And what have you got behind your windows at home?" asked Alice.
+The $96$ long labels were written. The ink stood a finger's breadth above the bottom. Then the flap of the letter box went, and one more letter fell in.
 
-"Felt," he whispered. He thought about it. Then he slowly put down the bread and butter.
+Now there were $361$. What does one letter more matter, thought Oliver, one label or two. Then he looked for the primes of $361$. It is not divided by $2$, by $3$ or by $5$, nor by $7$, $11$, $13$ or $17$. But $361=19\cdot19$. The only prime is $19$, and it strikes out no more than one number in nineteen:
 
-## A tag for each one
+$$\varphi(361)=361\cdot\frac{18}{19}=342$$
 
-In the Office of Divisors nobody has a name. One is called by one's number, or by one's counter, and this clerk sat at the third counter, the one for strangers, whenever the lady there had her day off. So he was called Counter Three too. He whispered, because in the office everybody whispers, and he had brought what he always takes with him when he goes among people: a bag full of tin tags. Everybody took one. There were 360 tags, and they were just enough.
+Now $342$ labels would have to be written in full, and there was ink for four. The night sorter looked at the late letter for some time. Then he opened the flap and put it out again, for the next post.
 
-"They always are, with 360," he whispered.
+![Figure 6. 361 labels in a square of 19 by 19. Only the last column can be shortened.](figs/06-en.svg)
 
-Oliver had the 7, because of the walnuts. Alice had the 11. The pilot had the 6 and the baker the 30. Professor Abel had taken the last one that was left in the bag, the 360, and sat down with it on a bench.
+## The road so far
 
-"Now you can't all go home at once," whispered Counter Three. "Not over those bridges, and not in the dark. And not all of you may go. A town in which nobody calls the hours must have somebody who is awake. At ours there's a rule for that. I look at how many are in the hall, and then I look at each one's number. Whoever has something in common with the hall may go home. The strangers stay and look after the night."
+![Figure 7. From twelve labels to one letter too many.](figs/07-en.svg)
 
-"What does a 7 have in common with 360?" asked the clerk of the town hall, who had to write it down.
+Oliver washed his cuffs, and while he did so he made up a rhyme, so that he would not forget it:
 
-"Only the 1. Everybody has that. He's a stranger."
+::: {.verse}
+**What the Primes Take**
 
-"And I?" asked the pilot.
+| Two came first and took a half
+|     Of all the labels there.
+| Three came next and took a third
+|     Of what was left to share.
+|
+| Five came last and took a fifth
+|     Of all that still remained.
+| Had five come first and two come last,
+|     No label had been gained.
+|
+| So ninety-six were left to write,
+|     With ink for just four more,
+| And Euclid signed a dozen, too,
+|     While walking to the door.
+:::
 
-"Two goes into 6, and two goes into 360. That's enough." He counted on three fingers. "360 is made of twos, threes and a five. There's nothing else in it. So I call all whose number can be divided by two. Then those with three, and then those with five. That's everybody who has something in common with it."
-
-"The ones who stay need lamps," said the skipper of the *Banana*. She had boxes full of them on her boat. "How many?"
-
-"One can work that out," whispered Counter Three.
-
-## Twelve people too few
-
-He did it on the back of his paper, by the light of the first lamp. "Every second one makes 180. Every third one makes 120. Every fifth one makes 72. I send home 372."
-
-$$360 - 180 - 120 - 72 = -12$$
-
-He did not look surprised. "Twelve people too few," he whispered.
-
-"What does that mean?" asked the clerk of the town hall.
-
-"That 372 are to go to bed, and we're only 360. Twelve are missing. Without them it can't be done properly." He reached for the felt bag. "I could wake up twelve more."
-
-"NO!" shouted 360 people.
-
-"It happens," whispered Counter Three. "At ours a drawer had this trouble in the summer. It was twelve cards short. Somebody put it right, but that was on a Saturday, and on Saturdays I'm out with the bell."
-
-"Then do it without the paper first," said Alice. "Just call them. We'll see who goes."
-
-So Counter Three stood on the edge of the fountain and called the first group. He called it in a whisper, and Fendrisk stood beside him and called it again so that one could hear it. "ALL THE EVEN ONES! GOOD NIGHT!" And 180 people went off over the bridges. The pilot went, and the baker went, and Professor Abel lifted his hat and stayed where he was, because he wanted to see how it went on.
-
-"I count you as gone," whispered Counter Three.
-
-"I am as good as gone," said the professor.
-
-"ALL WITH A THREE IN THEM!" called Fendrisk. On the list there were 120 of them.
-
-Before you read on: how many went?
-
-## Who still stands here
-
-They stood in rows on the square, thirty in each row, twelve rows one behind the other. That was Alice's idea. She ran along the first row with a piece of chalk. "Three goes," she said. "Six isn't here any more. Nine goes. Twelve isn't here any more. Fifteen goes. It's only ever every second one!"
-
-In the end 60 people went, not 120.
-
-From the bridge came the pilot, with one shoe in her hand. "I was nearly in bed," she said. "Am I to go home, or am I to come back and go home?"
-
-"You were sent twice," said Alice. "All the numbers with a six in them were. There are sixty of you." She wrote a plus and a 60 on the paper of Counter Three. "They've got to be given back. You can't take away somebody who's gone."
-
-"ALL WITH A FIVE!" called Fendrisk. On the list there were 72, and 24 went. All the others lay in bed already and heard him there too. A window opened on the Upper Bank. "That's the *third* time!" shouted the baker, number 30. "I'm asleep! What more do you want?"
-
-"For him it's one too many again," said Alice, and she wrote.
-
-$$360 - 180 - 120 - 72 + 60 + 36 + 24 - 12 = 96$$
-
-Sixty had been in the twos and in the threes, 36 in the twos and in the fives, and 24 in the threes and in the fives. And 12 people had been sent to bed three times like the baker. She counted those who still stood in the first row. 1, 7, 11, 13, 17, 19, 23, 29. That was eight. In the second row there were eight too, in the very same places, and so it went on to the last row. "Twelve rows with eight," she said. "Ninety-six."
-
-Counter Three had known this number for years. A visitor in a waistcoat came to his counter with it every day. "But the first time I counted him one by one," he whispered. "It took until noon."
-
-![Figure 2. The paper of Counter Three. First it falls below nothing, then it gets too much back, and at the end it stands at 96.](figs/5-account.svg)
-
-## Oliver does it without a plus
-
-Oliver had not looked at the paper. He had looked at the people who went.
-
-"First half of them went," he said. "All right. Then there were 180. And of those sixty went, and that's a third! He called every third one, and a third of those who were *still here* went. And then there were 120, and 24 went, and that's a fifth. It's always just the part that he calls. Only you mustn't take it from the 360. You've got to take it from what's left."
-
-$$360 \cdot \tfrac12 \cdot \tfrac23 \cdot \tfrac45 = 96$$
-
-"Why?" asked Alice.
-
-"Because the threes don't care about the twos." He pointed along the row. "Take six people. Two of them have a three in them, the third and the sixth. One is even and one is odd. So among those who are gone there's a third with a three in them, and among those who are still here there's a third too. It's as with jam. If it's spread right to the edge, there's the same on each half of the bread."
-
-Counter Three looked at his bread and butter. He looked at it for a long time. "And one never has to give anything back?" he whispered.
-
-"Never. You never took too much."
-
-"Then the two lines are the same line," said Alice. She had written the three brackets one beside the other, and now she took one thing out of each. "If I take the 1 each time, I've got everybody. If I take the half and the third, minus times minus, I've got plus a sixth. That's the sixty. If you multiply it out, it's my line again, with all its signs."
-
-"Ninety-six lamps," said the skipper, and wanted to go.
-
-"Wait!" said Oliver. "We forgot the fours! Four goes into 360 as well. So a quarter goes too. A quarter off 96 makes 72. Seventy-two lamps, please!"
-
-The skipper went off. Oliver climbed onto the fountain. "All with a four in them!" he called. "Good night!"
-
-Nobody moved.
-
-The 96 people looked at each other. Oliver went along the first row and looked for somebody with a four in them. There was a 1, a 7, an 11. There was a 13.
-
-"They're all even," said Alice kindly. "They went first."
-
-"The four isn't anything new," said Oliver after a while. "It's only the two, a second time." He got down from the fountain. The skipper came back with 72 lamps, and he had to run to the harbour for the other 24, twice over the bridge and twice back.
-
-![Figure 3. The way of Oliver. Out of what is left, a half goes, then a third, then a fifth. Nobody is sent away twice.](figs/5-parts.svg)
-
-## Knock
-
-So there they were, 96 people with lamps, wide awake at two in the morning. Counter Three stood up and took the bell out of the felt bag. Ninety-six people looked at him. He put it back. "Two," he whispered.
-
-"And what do we do now, until it's light?" asked the tall carrier, who had the 13.
-
-"Somebody ought to tell him," said Alice.
-
-"Tell whom?"
-
-"The night watch. That he heard only half of it."
-
-"But he's gone with the ferry," said the 13. She had it from the ropemaker, and the ropemaker had the 17 and stood beside her, and she had it from the postmaster. Gurrisk had the 23. He had it from the 7.
-
-Everybody looked at the 7. He was still out of breath from the lamps.
-
-"I only said that I would have," said Oliver.
-
-"On Tuesday evening the ferry took two boxes of onions across," said the skipper. "And nobody else."
-
-It was so quiet that one could hear the lamps. Then Alice asked it. "Has anybody knocked at his door?"
-
-It turned out that nobody had. Everybody had looked up at the window. Everybody had told somebody. On Tuesday two people had even called. They were the 7 and the 11.
-
-So 96 people with lamps went through the town at night, over the fish market and up the tower, one behind the other, and on their feet they had slippers. Oliver went in front. In one hand he carried the lantern from the stairs of the pigeon post, and he had lit it. At the top there was a door. He knocked.
-
-It opened at once.
-
-"There you are," whispered the night watch. He was long and thin, and he was wearing the yellow coat with the hood, and a cap on top of the hood. "On Tuesday I answered you straight away. But you were calling so loudly that you couldn't hear me."
-
-"You're *here*!" said Oliver.
-
-"Where else? It's night." He sounded a little offended. "At two o'clock it's the yellow coat with the cap. I didn't go down, because I thought that nobody wanted to see me. But I've changed at each hour, yesterday too, and stood at the window. Nobody can have missed it."
-
-"But it was dark up here!"
-
-"Of course it was dark. My lantern was with you."
-
-They looked at the lantern. Then they looked at the floor. Then everybody told him at once, down the whole stair, and since Counter Three stood in the middle of it, it was whispered. It was the whole sentence this time. That it's a little more than one in three that none of them is right. That it's nearly two in three that at least one of them is. That it would be just the same for anybody, in the dark, with ten letters or with ten thousand. That nobody in the world could have done it better without a light.
-
-The night watch listened to the end. "Not even with practice?" he whispered.
-
-"There isn't any practice for that," said Alice.
-
-He took his lantern from Oliver's hand and looked to see if the wick was straight. "Then I'll come on Friday," he whispered, "and help to open them."
-
-![Figure 4. A door, a knock, and 96 lamps. Up in the tower nobody had gone away.](figs/5-lamps.svg)
+The next post was a sack of a thousand letters, and by mistake it had been put on the boat before anybody had looked at it. The night sorter could still ask questions across the water by lamp. But each answer took its time, and the boat left at six. A sum of taking away and giving back that nobody can finish, is it worth anything at all?
 
 ## The mathematical secret
 
-Two numbers with no common divisor other than 1 are called **coprime**. In the Bell Hills they say strangers. The number of the numbers from 1 to $n$ that are coprime to $n$ is $\varphi(n)$, said "phi of $n$". So $\varphi(360) = 96$.
+> Two whole numbers are **coprime** if no number greater than $1$ divides both of them. The **totient** $\varphi(n)$ is the number of whole numbers from $1$ to $n$ that are coprime with $n$.
+>
+> **Only primes count:** $k$ and $n$ are coprime exactly when no prime divides both of them.
+>
+> **The product:** $\varphi(n)=n\left(1-\dfrac1p\right)\left(1-\dfrac1q\right)\cdots$, with one bracket for each of the different primes $p$, $q$ and so on that divide $n$.
+>
+> **One prime only:** $\varphi(p)=p-1$ for a prime $p$. The powers of a prime have the same share, for example $\varphi(361)=361-19$.
 
-Whoever shares something with $n$ shares a prime with it. So it is enough to call the primes of $n$, each of them once. Let $p_1, \dots, p_r$ be the different primes that divide $n$. Then $n / p_1$ numbers have the first one in them, $n / (p_1 p_2)$ have the first two, and so on, always without a remainder. Inclusion and exclusion gives
+How to read the signs: $\varphi(n)$ is read "phi of $n$". There is only one bracket for a prime, even if it divides $n$ several times. The three dots stand for the brackets of the other primes. For $n=1$ there is no prime and no bracket, and $\varphi(1)=1$.
 
-$$\varphi(n) = n - \sum_i \frac{n}{p_i} + \sum_{i<j} \frac{n}{p_i p_j} - \dots$$
+## Alice's notebook
 
-And this long sum is a product that has been multiplied out:
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Coprime | A label that cannot be shortened | Recognize fractions in their shortest form |
+| Only primes matter | Label 12, struck out five times | Keep the list of faults short |
+| $\varphi(360)=96$ | A bottle with ink for a hundred | Know the size before you begin |
+| The sum is a product | Each prime takes its share of the rest | Calculate in one line |
+| Only which primes, not how often | A cat walks down column seven | Go from 30 to 360 |
 
-$$\varphi(n) = n \left(1 - \frac{1}{p_1}\right) \left(1 - \frac{1}{p_2}\right) \cdots \left(1 - \frac{1}{p_r}\right).$$
+## Think about it
 
-How often a prime is in $n$ plays no part in the brackets. That is why the four was nothing new. For the same reason $\varphi(8) = 8 \cdot \frac12 = 4$.
+1. How many of the labels "letter 1 of 210" to "letter 210 of 210" cannot be shortened? Use $210=2\cdot3\cdot5\cdot7$.
+2. A sorting room with too much ink would like every label but the last to be written in full. For which numbers of letters is this so?
+3. Someone says: "Up to $50$ one third of the numbers are multiples of $3$, so $50\cdot\frac12\cdot\frac23$ numbers are neither even nor multiples of $3$." How many are there in truth, and where is the mistake?
 
-::: verse
-| Half of the square may go to bed,
-| a third of those who stay,
-| a fifth of those, and in their stead
-| the strangers wait for day.
-|
-| But take each list from the full square,
-| and somebody goes twice.
-| So add what every pair must share,
-| less threes, and it's precise.
-
-*Counter Three whispers this now when he goes home from the office. It is the first verse that was ever heard there, and only by the person beside him.*
+::: {.answers}
+**Answers.** 1. $210\cdot\frac12\cdot\frac23\cdot\frac45\cdot\frac67=48$. 2. For the primes. If $n$ is a prime, no number from $1$ to $n-1$ shares a divisor with it, so $\varphi(n)=n-1$. If $n$ is greater than $1$ and not a prime, then it has a divisor between $1$ and $n$, and the label with that number can be shortened too. 3. There are $25$ even numbers, $16$ multiples of $3$ and $8$ multiples of $6$, so $50-25-16+8=17$ numbers stay. The product is about $16.67$, which cannot be a number of labels. The mistake is that $3$ does not divide $50$, so the multiples of $3$ are not exactly one third.
 :::
 
-::: {.play #night-queue}
-![](figs/play-still.svg)
+## History notes
 
-**Good night, every third one.** There are 60 or 120 people on the square. Call every second one to bed, every third, every fourth, every fifth or every sixth, in any order you like. Each time, say first how many will really go. With which call does nobody move? And which two calls together do the same as three? *On paper: write the numbers from 1 to 30, and cross out every second one, then every third, then every fifth, each with a colour of its own.*
-:::
+**The name came late.** The word totient was made up by James Joseph Sylvester, who liked to give new names to things. In 1879 he wrote in the American Journal of Mathematics that he would from then on call the "so-called" phi function of a number its totient. He also wanted another Greek sign for it, the tau. The word has stayed in English, and the tau has not. The formula with the brackets is still written with phi.
 
-## Puzzles
+*Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (T)", MacTutor.*
 
-1. On another night there are 100 people on the square. How many lamps are needed?
-2. How many of the fractions $\frac1{60}, \frac2{60}, \dots, \frac{60}{60}$ cannot be made shorter?
-3. The 7 stays, and the 353 stays too. The 11 stays, and so does the 349. Why do the lamps come in pairs, and for how many people on the square is their number odd?
+**A question of 1932.** If $n$ is a prime, then $\varphi(n)=n-1$. The number $\varphi(n)$ then divides $n-1$, for it is the same number. In 1932 Derrick Henry Lehmer asked whether this can also happen when $n$ is not a prime and greater than $1$. He showed that such a number would have to be odd and could not be divided twice by the same prime. So $361$ is out of the question. Nobody has found such a number, and nobody has shown that there is none.
 
-::: answers
-**1.** 100 is made of twos and fives only, so it is $100 \cdot \frac12 \cdot \frac45 = 40$. **2.** Those whose upper number is a stranger to 60: $60 \cdot \frac12 \cdot \frac23 \cdot \frac45 = 16$. **3.** If a number goes into $m$ and into 360, it also goes into $360 - m$. So $m$ and $360 - m$ are both strangers, or neither of them is. The one in the middle, 180, is its own partner, but it is no stranger. It is the same for each square with at least three people, so the number is always even there. Only with one or with two people is there one single lamp.
-:::
-
-## Where the story is not quite true
-
-Oliver's jam is spread right to the edge only because 360 can be divided by all three numbers without a remainder. With 100 people, every third one would be 33, and a third of 100 is not a number of people at all. Then the fractions give only nearly the right answer, while the long line with plus and minus still gives the exact one, if one counts each list properly. For $\varphi$ this never happens, because one calls only numbers that go into $n$.
-
-## On the landing
-
-At four o'clock the night watch went through the streets in the yellow coat and the fur hat. He had his lantern, and he took the long way round, past the bakery. A window opened. "Four!" shouted the baker, as happy as if somebody had given it to him.
-
-By six there was bread for everybody. The strangers of the night got theirs first.
-
-The night watch and Counter Three had sat together at the top of the tower until it was light and had talked about their work. Nobody else heard a word of it. "At last a person who doesn't shout," each of them said afterwards.
-
-Counter Three went home with the first ferry. He forgot the bell, or he left it there. It stands in the town hall now, in its felt bag, on top of the file, on page four.
-
-"Tomorrow is Friday," said Gurrisk. "Three digits, a hundred and sixty envelopes, and the boat goes on Saturday morning. How long is your sum, in fact?"
-
-Alice counted it on her fingers and then stopped, because she did not have enough of them. "A hundred and sixty-one pieces," she said.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was it? · A man called Beta**
-
-Crossing out every second number, every third, every fifth: this is called the sieve of Eratosthenes. He was born in Cyrene, in what is now Libya, and he became the third librarian of the great library in Alexandria. He worked on geography, on the theatre, on music and on poems. From the shadow at noon in two towns he worked out how long the way round the earth is. In each subject, people said, he just fell short of the highest place. So they called him Beta, after the second letter of the alphabet. The first letter had other people. He has the sieve.
-
-*Source: J. J. O'Connor and E. F. Robertson, "Eratosthenes of Cyrene", MacTutor History of Mathematics, with a quotation from T. L. Heath.*
-:::
-
-::: card
-**Nobody knows yet · The number that would pass for a prime**
-
-For a prime $p$ all smaller numbers are strangers, so $\varphi(p) = p - 1$. For all other numbers it is less. But could it be a number that goes into $n - 1$ without a remainder, although $n$ is not a prime? Lehmer asked this, and in 1932 he showed that such a number would have to be odd, that no prime could be in it twice, and that at least seven different primes would have to be in it. Nobody has ever found one. Nobody has shown that there is none.
-
-*Source: Eric W. Weisstein, "Lehmer's Totient Problem", MathWorld.*
-:::
-
-::: links
-**Next tale:** 5.6, *Good Enough before the Boat Leaves*, with a sum of 161 pieces and a form that has room for three digits.
-
-**Look back:** 5.1, *Wet or Torn or Both*, where the slips were also given back. And T1 5.1, *The Visitor with the Number 360*, for whoever wants to see the third counter by day.
-
-**A postcard from the station T3** (Analytic Number Theory): *"Dear Oliver, on the street we ask pairs of large numbers if they are strangers. About six pairs in ten say yes. It stays at six in ten, however long we stand here. There is a circle behind it. Edmund & Sons, Branch for Primes."*
-
-**In the Math3 Handbook:** D1, section 5.5, the theorem `thm:totient-formula`, the example `ex:ie-totient-values` and the algorithm `alg:totient-sieve`.
-:::
+*Source: "Lehmer's Totient Problem", Wolfram MathWorld.*

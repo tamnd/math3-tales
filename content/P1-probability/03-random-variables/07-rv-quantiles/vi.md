@@ -1,250 +1,167 @@
 ---
-title: Từ đường cong trở về con tàu
+title: Từ đường cong ngược về con tàu
+form: 2
+quote: Sáu giờ sáng nay tôi thấy một con tàu cập bến, mà tàu thì chẳng có. Đã thế còn vào muộn.
+by: Bà dắt hai con ngỗng
 ---
 
-::: sofar
-**Chuyện đã qua.** Chiều nay tàu chở đèn đến, lúc bốn giờ mười hoặc muộn hơn, và chẳng ai biết muộn hơn bao nhiêu. Tám người có vé, và chẳng ai biết bao nhiêu người trong số họ sẽ đi. Ai đi thì phải sang con đê dài rồi về trước tiếng cồng chín giờ. Mỗi chuyến đò chở được hai cây đèn, còn nếu kéo theo sà lan thì được bốn. Cho câu *muộn bao nhiêu* có một sợi dây trên vách, cho câu *bao nhiêu người* có một cái cầu thang. Oliver ước được sống một ngày hai mươi lần, sống trước. Bây giờ là sáng Chủ nhật, và đúng trưa người lái đò phải biết có kéo sà lan hay không.
+Sáu giờ sáng, người lái đò đứng trên bến vắng mà mắng một con tàu. "TÀU ĐẾN MUỘN!" ông gọi to. Sau chòi, Oliver đội một ngọn đèn trên đầu, đứng chờ được cho vào bến.
+
+Chuyến đò trưa thì họ đã tập dượt với chiếc hộp trà và tám tờ vé. Với tàu dầu đèn, chiếc hộp không giúp được. Tàu đúng giờ với xác suất $\tfrac14$, còn lại thì vào ở một thời điểm nào đó trong ba giờ. Mỗi thời điểm sẽ cần một tờ vé riêng. Thay cho chiếc hộp, trên vách chòi có một cái bánh lái tròn, tháo từ một con tàu cũ. Người lái đò đã viết số lên vành, từ 0 đi trọn một vòng đến 1, và có một cây kim chỉ vào vành. Ai quay bánh lái thì được một số giữa 0 và 1, và ta giả sử những cung dài bằng nhau trên vành có khả năng như nhau. Ta gọi số ấy là một *số ngẫu nhiên đều*.
+
+Làm sao từ con số ấy ra được một con tàu?
+
+## Bảy phần mười
+
+Alice quay bánh lái. Kim dừng ở 0,7.
+
+Oliver tính ngay: 0,7 của ba giờ là 2,1 giờ, vậy tàu vào lúc 6 giờ 16. Họ làm như thế một hồi, cho đến khi cậu bé cọ ván cầu ra hỏi vì sao con tàu này không bao giờ đúng giờ. Trong sổ của cảng, một phần tư số buổi chiều tàu vào đúng 4 giờ 10. Với cách của Oliver, mọi thời điểm trong ba giờ có khả năng như nhau, và đúng 4 giờ 10 thì xác suất là 0.
+
+Bánh lái đâu biết gì về tàu dầu đèn. Mọi điều đã biết về độ trễ của tàu nằm trong đường cong $F$ ở truyện 3.3: tại 4 giờ 10 đường cong nhảy lên $\tfrac14$, rồi đi lên đều đều và đạt 1 lúc 7 giờ 10. Từ trước tới nay, ta đưa vào một giờ, nhận ra một độ cao. Lần này Alice đưa vào một độ cao và muốn nhận ra một giờ.
+
+Cô đặt ngón tay lên mép trái của hình, ở độ cao 0,7, rồi đi sang phải cho đến khi gặp đường cong. Từ đó cô đi thẳng xuống. Ngón tay dừng ở 1,8 giờ sau 4 giờ 10, tức là 5 giờ 58.
+
+![Hình 1. Mang số của bánh lái sang phải đến đường cong, rồi đi xuống tới giờ vào bến.](figs/01-vi.svg)
+
+Cũng có thể tính. Sau 4 giờ 10, khi đã qua $t$ giờ, đường cong cao $\tfrac{1+t}4$. Muốn độ cao ấy bằng $u$ thì $t=4u-1$, và với $u=0{,}7$ ta được 1,8.
+
+Còn nếu kim chỉ 0,1? Ở độ cao này ngón tay không gặp điểm nào của đường cong. Ngón tay đi xuyên qua bước nhảy. Ngay trước 4 giờ 10, đường cong còn ở 0, và đúng 4 giờ 10 đã ở $\tfrac14$, cao hơn 0,1 rồi. Vì thế Alice không hỏi lúc nào đường cong cao *đúng bằng* số ấy. Cô hỏi **lúc nào đường cong lần đầu tiên cao ít nhất bằng số ấy**. Đó là 4 giờ 10. Mọi số trên bánh lái, từ ngay trên 0 đến 0,25, đều cho 4 giờ 10, không sai một phút. Đây chính là phần tư mà Oliver đã để thiếu.
+
+| Số trên bánh lái | 0,1 | 0,25 | 0,4 | 0,5 | 0,7 | 0,95 |
+|---|---:|---:|---:|---:|---:|---:|
+| Tàu vào bến lúc | 4h10 | 4h10 | 4h46 | 5h10 | 5h58 | 6h58 |
+
+![Hình 2. Đường cong đặt nằm nghiêng: phía dưới là số trên bánh lái, bên trái là giờ. Bước nhảy đã thành một đoạn nằm ngang.](figs/02-vi.svg)
+
+::: {.verse}
+**Con tàu từ bánh lái**
+
+| Cái bánh lái già quay thật say,
+| Kim dừng số mấy, ghi vào tay.
+| Lên cao bằng số, rồi sang phải,
+| Gặp vạch cong thì dừng lại ngay.
+|
+| Thả thẳng từ đây xuống trục giờ,
+| Con tàu vừa ló giữa sương mờ.
+| Kim mà chỉ thấp, xích vừa hạ,
+| Tàu đã ung dung ở bến chờ.
 :::
 
-"Hai mươi lần," người lái đò nói. "Trước giữa trưa." Ông nhìn đồng hồ. "Tôi thì mỗi tuần chưa bao giờ làm được quá một ngày Chủ nhật."
+## Hai trăm con tàu trước bữa sáng
 
-"Không phải Chủ nhật thật ạ," Oliver nói. "Diễn tập thôi. Giống như mấy cái vỏ sò hôm thứ Năm."
+Khi tập dượt, một giờ chỉ kéo dài một phút, và với các chuyến sau thì không ai phải đội đèn đi lại nữa. Họ quay bánh lái 200 lần và ghi giờ vào bến theo lối của văn phòng cảng.
 
-"Vỏ sò là *tất cả* các câu chuyện," Alice nói. "Bây giờ mình chỉ cần hai mươi chuyện trong số đó. Ai chọn?"
+| Giờ vào bến | Sổ của cảng | Từ bánh lái |
+|---|---:|---:|
+| đúng 4h10 | 50 | 55 |
+| sau 4h10, muộn nhất 4h40 | 25 | 20 |
+| sau 4h40, muộn nhất 5h10 | 25 | 18 |
+| sau 5h10, muộn nhất 5h40 | 25 | 35 |
+| sau 5h40, muộn nhất 6h10 | 25 | 29 |
+| sau 6h10, muộn nhất 6h40 | 25 | 21 |
+| sau 6h40, muộn nhất 7h10 | 25 | 22 |
 
-"Một thứ chẳng thiên vị ai." Oliver đã lấy trên giá xuống cái nắp tròn của một hộp cá trích. Ở chính giữa cậu gắn một cây kim to dùng để vá lưới, sao cho nó quay thật trơn. Đẩy một cái là nó chạy vòng vòng, rồi thích dừng đâu thì dừng. "Quanh mép cháu ghi giờ. Từ 4.10 đến 7.10, đủ một vòng. Kim dừng ở đâu thì tàu đến lúc ấy."
+Hai cột không giống nhau, và cũng không cần giống, vì 200 buổi chiều thật khác cũng sẽ cho những số khác. Để so sánh, Alice vẽ đường cong của các chuyến tập dượt chồng lên đường cũ. Với mỗi giờ, đường ấy cho biết bao nhiêu phần của 200 chuyến đã vào bến. Tại mỗi giờ, độ cao của hai đường chênh nhau không quá 0,045. Với 2 000 chuyến, độ chênh lớn nhất là 0,018, và với 20 000 chuyến là 0,004. (Với những dãy dài này, một máy tính đã làm thay bánh lái.)
 
-Giáo sư Abel đang giữ mấy con cá trích vốn ở trong cái hộp. Ông nhích sang một bên trên ghế cho mọi người có chỗ.
+![Hình 3. Đường cong thật và cầu thang của 200 chuyến tập dượt. Không chỗ nào độ cao chênh nhau quá 0,045.](figs/03-vi.svg)
 
-## Cây kim không biết con tàu
+Độ chênh ấy tiến tới 0 với xác suất 1: đó là một định lý. Công cụ để chứng minh sẽ có ở chương 10 và 11, còn đến lúc ấy ta tạm tin. Nhưng không bảng nào chứng minh được rằng *cách làm* là đúng. Một lỗi nhỏ có thể nấp sau độ chênh 0,004. Muốn chắc, ta cần một lý do.
 
-Oliver quay hai mươi lần, Alice ghi. 5.32. 4.47. 6.58. 5.03. Việc chạy rất nhanh, và trông rất giống thật. Sau lần thứ hai mươi, người lái đò cúi xuống danh sách. Trong đầu ông có ba mươi năm tàu bè, và ông rê ngón tay từ trên xuống dưới rồi lại từ dưới lên trên.
+## Hai câu hỏi luôn cùng câu trả lời
 
-"Thiếu một thứ," ông nói.
+Cứ để kim ở 0,7, tức là tàu vào lúc 5 giờ 58, rồi với một giờ khác bất kỳ, ta hỏi hai câu. Tàu có vào bến không muộn hơn giờ ấy không? Và 0,7 có không quá độ cao của đường cong tại giờ ấy không?
 
-"Thiếu gì ạ?"
+| Giờ | Độ cao của đường cong | 0,7 không quá độ cao này? | Tàu vào không muộn hơn giờ này? |
+|---|---:|---|---|
+| 5h10 | 0,5 | không | không |
+| 5h58 | 0,7 | có | có |
+| 6h10 | 0,75 | có | có |
 
-"Bốn giờ mười."
+Hai câu trả lời luôn giống nhau, và đó không phải nhờ may mà chọn trúng số 0,7. Con tàu của ta vào bến ở thời điểm đầu tiên mà đường cong cao ít nhất bằng số $u$ trên bánh lái. Trước thời điểm ấy, đường cong còn thấp hơn $u$ và tàu chưa vào: hai lần "không". Sau thời điểm ấy, đường cong giữ nguyên độ cao hoặc cao thêm, vì không bao giờ đi xuống, và tàu đã vào: hai lần "có". Còn đúng thời điểm ấy? Nếu đường cong nhảy ngay ở đó thì nó đã có giá trị phía trên, như chấm đặc trong truyện 3.3 cho biết. Vậy ở đó cũng là hai lần "có". Vì thế "tàu vào không muộn hơn $x$" và "$u$ không quá $F(x)$" nói cùng một điều.
 
-Hai anh em nhìn lại. Có 4.12, có 4.19. Không có 4.10.
+![Hình 4. Tàu vào bến không muộn hơn x khi và chỉ khi kim dừng trong cung cam từ 0 đến F(x).](figs/04-vi.svg)
 
-"Hôm thứ Tư chính anh nói mà," Alice nói. "Bốn lần thì một lần tàu đã ở đó sẵn. Trong danh sách của anh nó *chẳng bao giờ* ở đó sẵn cả."
+Vậy xác suất để kim dừng giữa 0 và $F(x)$ là bao nhiêu? Xác suất bằng độ dài của cung này, mà cung dài $F(x)$. **Xác suất để con tàu tập dượt vào bến không muộn hơn $x$ là $F(x)$, đúng như con tàu thật.** Điều này đúng với mỗi giờ $x$. Vậy hai con tàu có cùng đường cong, và theo truyện 3.3, có cùng phân phối.
 
-"Anh có thể quay thêm."
+Không chỗ nào ta dùng đến việc $F$ là của tàu dầu đèn. Ta chỉ dùng ba điều: đường cong không bao giờ đi xuống, đi từ 0 đến 1, và tại bước nhảy thì có giá trị phía trên. Ở truyện 3.3, mỗi biến ngẫu nhiên có một đường cong với ba tính chất ấy. Bây giờ ta có cả điều ngược lại: với mỗi đường cong có ba tính chất ấy, có một biến ngẫu nhiên, và một cái bánh lái là đủ cho tất cả.
 
-"Anh có quay đến Giáng sinh cũng thế thôi. Trên cái nắp của anh, 4.10 chỉ là một chấm. Một chấm thì làm gì có bơ."
+## Đếm khách bằng bánh lái
 
-Oliver im lặng một lúc. Rồi cậu lau sạch một phần tư mép nắp, lấy than bôi đen, và dồn hết các giờ vào ba phần tư còn lại. "Đen nghĩa là 4.10," cậu nói. "Bây giờ thì đúng rồi."
+Có đủ cho cả chuyến đò trưa không? Đường của chuyến này là cầu thang ở truyện 3.4, với các độ cao $\tfrac18$, $\tfrac48$, $\tfrac78$ và 1. Ngón tay đi sang phải cho đến khi gặp cầu thang, ở bậc đầu tiên đủ cao.
 
-Đúng thật. Người lái đò gật đầu. "Thế còn số người?" ông hỏi.
+| Số trên bánh lái | không quá 1/8 | hơn 1/8, không quá 4/8 | hơn 4/8, không quá 7/8 | hơn 7/8 |
+|---|---:|---:|---:|---:|
+| Số khách | 0 | 1 | 2 | 3 |
+| Xác suất | 1/8 | 3/8 | 3/8 | 1/8 |
 
-Vậy là Oliver cần một cái nắp thứ hai, chia làm chín phần, từ không ai cho đến tám người. Phần dành cho *không ai* hẹp đến mức cậu không vẽ nổi. Và trong lúc vẽ, cậu nghĩ đến thuyền thư, vốn thích khoảng giữa giờ, rồi nghĩ đến lệ phí, vốn thích ở gần số không. Mỗi thứ lại đòi một cái nắp riêng. Người lái đò đi tìm thêm cá trích.
+![Hình 5. Cầu thang của chuyến đò trưa cắt vành bánh lái thành bốn cung. Đó là tám tờ vé trong hộp trà.](figs/05-vi.svg)
 
-Alice im lặng đã khá lâu. Cô cầm cái nắp thứ nhất, cái có một phần tư màu đen, và nhìn lên vách. Ở đó sợi dây nằm dưới đất, dựng đứng lên đến miếng đồng tròn, cao một phần tư, rồi leo dốc lên tận trên cùng.
 
-"Cái nắp của anh đấy," cô nói.
 
-"Cái gì cơ?"
+Ở độ cao $\tfrac12$ có một chuyện lạ. Tại đó cầu thang nằm ngang, từ 1 đến 2, và ngón tay trượt dọc cả một bậc. Chữ "lần đầu tiên" quyết định: 1. Cao hơn một chút là thành 2. Vậy một đoạn nằm ngang của đường cong trở thành một bước nhảy trên đường về.
 
-"Sợi dây. Nó cũng có một phần tư màu đen. Ở *kia* kìa, chỗ nó dựng đứng lên ấy." Cô đứng dậy. "Anh cứ hỏi cây kim là *lúc nào*. Nó làm sao biết được, nó đã thấy con tàu bao giờ đâu. Phải hỏi nó việc gì mà nó làm được."
+## Khi nào thì bắc ấm nước?
 
-"Thế nó làm được việc gì?"
+Ông đầu bếp khách sạn không cần tập dượt, nhưng ông muốn có nước sôi cho thủy thủ. Ông muốn nước sôi đúng lúc khả năng tàu đã vào bến vừa tròn một nửa. Đó là chính giữa ba giờ, ông nghĩ, vậy là 5 giờ 40.
 
-"Dừng lại ở đâu đó. Chỗ nào cũng như chỗ nào." Cô đã lấy tay áo lau mép nắp, lau cả giờ lẫn than, sạch trơn. "Từ không đến tất cả. Nó chỉ biết có thế. Nó tung ra một *độ cao*, Oliver ạ. Phần còn lại thì sợi dây biết!"
+Nhưng đến 5 giờ 40 thì tàu đã vào với xác suất $\tfrac58$, vì một phần tư số tàu vào đúng giờ, và phần ấy kéo điểm giữa sớm lên. Ông phải vào đường cong ở độ cao $\tfrac12$, và ở đó là 5 giờ 10. Giá trị này gọi là **trung vị**: ít nhất một nửa xác suất nằm từ đó trở về trước, và ít nhất một nửa nằm từ đó trở về sau. Ông chỉnh đàn muốn ăn tối cùng thủy thủ, nên đặt bữa vào lúc tàu đã vào với xác suất $\tfrac34$. Đó là 6 giờ 10. Còn nồi súp phải giữ nóng đến lúc nào, để tàu đã vào với xác suất 0,9? Đến 6 giờ 46. Mỗi giá trị như thế là một **phân vị**.
 
-## Đi ngược
+![Hình 6. Cùng đường cong ấy, đọc ngược ở ba độ cao: 1/2 cho ấm nước, 3/4 cho bữa tối, 0,9 cho nồi súp.](figs/06-vi.svg)
 
-Hai anh em vạch một trăm vạch quanh mép nắp, và vạch trên cùng là một trăm. Trên vách, Alice lấy viên phấn trong túi ra vẽ một trăm nét nhỏ, từ mặt đất lên đến cái đinh cao nhất. Rồi cô đẩy cây kim.
+Trung vị không nhất thiết chỉ có một. Buổi trưa, ít nhất một nửa xác suất nằm ở "không quá 1", và ít nhất một nửa nằm ở "từ 1 trở lên". Nhưng với 2 cũng vậy, và với mọi số nằm giữa cũng vậy. Nếu phải nêu một số duy nhất thì chữ "lần đầu tiên" cho số nhỏ nhất, là 1.
 
-Nó dừng ở bảy mươi.
+## Có về lại được bánh lái không?
 
-Cô đặt ngón tay lên vách, ở độ cao bảy mươi, rồi đi sang phải, cứ giữ nguyên độ cao ấy, cho đến khi ngón tay chạm vào sợi dây. Đến đó cô dừng lại và nhìn thẳng xuống. "Sáu giờ kém hai," cô nói.
+Giờ Alice đi theo chiều kia. Cô lấy một con tàu đã vào bến và đọc độ cao của đường cong tại giờ tàu vào. Có ra lại một số ngẫu nhiên đều không?
 
-"Cả tuần nay mình đi chiều kia," Oliver nói chậm rãi. "Trước tiên là giờ, rồi lên đến sợi dây, rồi ngang sang độ cao."
+Với tàu thư thì có. Hãy lấy độ cao 0,3. Đường cong của tàu thư đi từ 0 đến 1 không có bước nhảy nào, nên có đi qua độ cao 0,3, vào khoảng 4 giờ 02. Tàu vào không muộn hơn 4 giờ 02 thì cho độ cao không quá 0,3, tàu vào sau đó thì cho độ cao lớn hơn. Xác suất để tàu vào không muộn hơn 4 giờ 02 là bao nhiêu? Đó chính là điều đường cong nói tại 4 giờ 02: 0,3. Vậy độ cao đọc được không quá 0,3 với xác suất 0,3, y như con số trên bánh lái. Với mọi $u$ khác cũng thế, và với mọi đường cong không có bước nhảy cũng thế. (Nếu đường cong nằm ngang một quãng ở độ cao $u$ thì ta lấy thời điểm cuối của quãng ấy.)
 
-"Còn bây giờ thì mình đi về."
+Với tàu dầu đèn thì hỏng. Tại mọi giờ vào bến, đường cong của tàu này cao ít nhất $\tfrac14$, nên một độ cao như 0,1 không bao giờ xuất hiện, còn độ cao $\tfrac14$ xuất hiện với xác suất $\tfrac14$. Trên bánh lái, cả 0,1 lẫn 0,2 đều cho 4 giờ 10. Đi ngược từ 4 giờ 10 thì chỉ gặp độ cao $\tfrac14$, và không ai biết được bánh lái đã chỉ số nào.
 
-Cậu tự đẩy cây kim. Mười chín. Cậu đi dọc vách ở độ cao mười chín, và vừa mới đi đã chạm ngay vào đoạn dựng đứng. Cậu nhìn xuống. "Bốn giờ mười." Cậu thử ở mười ba, chẳng cần kim, rồi ở năm, rồi ở hai mươi tư. "Đều chạm vào cùng một đoạn cả! Một phần tư tất cả các độ cao. Anh chẳng phải bôi đen cái gì hết. Nó treo sẵn ở đây rồi!"
+![Hình 7. Độ cao của 60 chuyến tàu thư rải từ 0 đến 1, có chỗ thưa, vì 60 chuyến là ít. Độ cao của 60 chuyến tàu dầu đèn dồn đống ở 1/4, và dưới đó không có gì.](figs/07-vi.svg)
 
-"Chỗ nào dây dốc thì nhiều độ cao chạm vào," Alice nói, "chỗ nào dây phẳng thì chẳng có độ cao nào. Vì thế lúc nào nó cũng đúng. Không riêng gì sợi dây này đâu."
+## Con đường đã đi
 
-Hai anh em chạy sang cầu thang. Ở đó cũng y như vậy. Cứ đi từ bên trái sang ở độ cao của mình, chạm vào mặt trước của một bậc, nhìn xuống, và ở đó là một số nguyên. Chẳng cần cái nắp nào chia chín phần. Chẳng cần cái nắp thứ hai nào hết.
+![Hình 8. Từ bánh lái đến con tàu.](figs/08-vi.svg)
 
-Bây giờ cũng đến lượt bạn. Cho buổi chiều đầu tiên, cây kim đã tung ra bảy mươi cho con tàu. Cho số người, nó tung ra bảy mươi tám. Các bậc của cầu thang kết thúc ở 0,4; 3,5; 14,5; 36,3; 63,7; 85,5; 96,5; 99,6 và 100, ứng với nhiều nhất không ai, nhiều nhất một người, cứ thế cho đến tám. Có bao nhiêu người đi?
-
-"Năm," Oliver nói. "Năm người là ba chuyến đò. Tàu đến lúc 5.58, mỗi chuyến mất một tiếng... Mình về lúc 8.58!"
-
-"Trước tiếng cồng hai phút," người lái đò nói. Ông ngồi xuống.
-
-![Hình 1. Cây kim tung ra một độ cao. Alice đi sang phải cho đến khi gặp sợi dây, rồi nhìn xuống. Các độ cao thấp đều gặp cùng một đoạn dây.](figs/7-wall.svg)
-
-"Thế nếu kim dừng đúng ở hai mươi lăm?" giáo sư hỏi. Ông vừa tìm được một cái xương và đang soi nó lên ánh sáng. "Ở đó ta đi ngay sát miếng đồng, mà phía trước vẫn còn nguyên cả đoạn dây dốc."
-
-Oliver và Alice lại gần vách. Miếng đồng đặc nằm ở một phần tư, đúng tầm ngón tay. "Ngay chỗ miếng đồng thì đã được một phần tư rồi," Alice nói. "Mình lấy khoảnh khắc đầu tiên mà sợi dây đủ cao. Bốn giờ mười."
-
-"Khoảnh khắc đầu tiên mà nó đủ cao," giáo sư nhắc lại. Trông ông có vẻ hài lòng, nhưng cũng có thể là nhờ con cá trích.
-
-## Hai mươi ngày Chủ nhật
-
-Họ chơi hết ngày Chủ nhật này đến ngày Chủ nhật khác. Oliver đẩy cây kim, một lần cho con tàu, một lần cho số người. Alice đi dọc vách, còn người lái đò nói mấy giờ thì ông về đến nhà, một lần nếu chỉ có đò, một lần nếu có sà lan. Ngày Chủ nhật thứ hai, tàu đến lúc 6.46, và có sáu người đứng đợi. Chuyến đò cuối về lúc 9.46.
-
-Chẳng ai nói gì. Nhìn mặt người lái đò cũng biết ông đang mắc kẹt trong đám sậy ở đâu đó, với sáu người và bốn cây đèn, xa cánh cửa gần nhất, mà trời thì đang tối dần.
-
-"Còn nếu có sà lan ạ?" Alice hỏi.
-
-"8.46." Ông thở phào. "Tiếp đi."
-
-Đến ngày Chủ nhật thứ năm ông lại về muộn, rồi đến ngày thứ mười bảy. Ở ngày thứ hai mươi, cây kim dừng đúng ở hai mươi lăm, và giáo sư đặt nĩa xuống để khỏi làm phiền.
-
-![Hình 2. Hai mươi ngày Chủ nhật diễn tập. Vòng rỗng là chuyến về cuối cùng nếu chỉ có đò, chấm đặc là chuyến về nếu có sà lan. Vạch đỏ là tiếng cồng.](figs/7-evenings.svg)
-
-"Chỉ có đò thì hai mươi lần muộn ba," Oliver nói. "Có sà lan thì không lần nào. Nhưng mới có hai mươi. Nếu mình chơi hai mươi lần nữa thì nó lại ra khác."
-
-"Ra khác," người lái đò nói, "nhưng không khác hẳn." Ông là người đã thấy nhiều tàu. Ông ra ngoài tìm dây kéo.
-
-Cái sà lan rộng như một nhà kho, và nó đi trong nước cũng y như một nhà kho. Khi buộc xong, áo ông đã ướt sũng, mà mới có giữa trưa.
-
-## Ngày Chủ nhật được tính
-
-Bốn giờ mười, sợi xích của cảng hạ xuống, và tàu chở đèn đã ở đó. Nó nằm đợi sau sợi xích từ lúc ba giờ.
-
-Trên bến đò có bác thợ bánh, cô thợ giặt và ông ở Sở Đèn. Chỉ có thế. Mọi người đợi thêm mười phút, nhưng chẳng còn ai đến, vì ông đưa thư có thư, và vì bà Corlod đã nói *có lẽ*.
-
-Ba cây đèn thì không có sà lan là hai chuyến, và họ sẽ về lúc sáu giờ mười. Có sà lan nên họ về lúc năm giờ mười. Giữa sà lan có con mèo ngồi, một mình, và nó có rất nhiều chỗ.
-
-"Hóa ra bác chẳng cần đến nó," Oliver nói. Cậu thấy hai cánh tay người lái đò đang run.
-
-Người lái đò vắt nước ở mũ. "Lần sau tôi vẫn kéo," ông nói.
-
-Oliver nghĩ đến một cái bình phương, và đến chín đồng xu. "Vâng," cậu nói. "Cháu hiểu."
-
-Trên đường về thì sương mù kéo đến. Bác thợ bánh thắp cây đèn của mình lên, để thử. Rồi cô thợ giặt thắp cây của cô, rồi mọi người thắp cây đèn đứng cạnh người lái đò, cây to của khách sạn. Sương quanh con đò ngả màu vàng. Người lái đò cất tiếng hát, khá khẽ so với tầm vóc của ông, và ông hát về phía bờ bên kia, dù lần này ở đó chẳng có ai để mà gọi.
-
-![Hình 3. Chủ nhật, gần năm giờ. Hóa ra không cần đến sà lan.](figs/7-lamps.svg)
+Đến Chủ nhật thì nửa thị trấn đã ra quay bánh lái. Riêng cậu bé cọ ván cầu không đủ kiên nhẫn. Cậu nghĩ trong đầu ra ba mươi hai con tàu, viết lên giấy, kẹp tờ giấy vào giữa những tờ khác, và chẳng ai nói gì. Rồi Alice đặt hai tờ cạnh nhau. Trông hai tờ muộn ngang nhau. Chỉ nhìn các con số, có thể biết con tàu nào là bịa ra không?
 
 ## Bí mật toán học
 
-::: verse
-| Khách là ai, mặc, chẳng màng,
-| từ đâu, vì cớ gì sang bến này.
-| Chỉ xin hỏi khách câu đây:
-| bao nhiêu người, muộn mấy giây mấy giờ.
+> Cho $F$ là một đường cong không bao giờ đi xuống, liên tục phải và đi từ 0 đến 1. Với $0<u<1$, **hàm phân vị** là
+>
+> $$F^{-1}(u)=\inf\{x:F(x)\ge u\}.$$
+>
+> 1. Với mỗi $x$: $F^{-1}(u)\le x$ khi và chỉ khi $u\le F(x)$.
+> 2. Nếu $U$ có phân phối đều trên $(0;1)$ thì $X=F^{-1}(U)$ có hàm phân phối $F$.
+> 3. **Trung vị** của $X$ là một số $m$ có $\mathbb P(X\le m)\ge\frac12$ và $\mathbb P(X\ge m)\ge\frac12$. Số nhỏ nhất như thế là $F^{-1}(\frac12)$.
+> 4. Nếu $X$ có hàm phân phối $F$ và $F$ liên tục thì $F(X)$ có phân phối đều trên $(0;1)$.
 
-*Bài hát của người lái đò. Ông hát nó đã ba mươi năm. Oliver và Alice nhận ra rằng cả tuần nay hai anh em đã làm việc cho từng câu một.*
+Cách đọc các ký hiệu: trong dấu ngoặc nhọn là mọi $x$ mà tại đó đường cong cao ít nhất bằng $u$, và $\inf$ là đầu mút trái của tập hợp ấy. Ở đây đầu mút thuộc về tập hợp, nên đó là $x$ đầu tiên. Số $-1$ nhỏ đọc là "ngược", không có nghĩa là $1/F$. Ta bỏ hai độ cao 0 và 1 ra ngoài, vì có những đường cong đến gần mà không bao giờ chạm tới. "Phân phối đều trên $(0;1)$" nghĩa là: với mỗi $x$ giữa 0 và 1, xác suất để số ấy không quá $x$ là $x$.
+
+## Sổ tay của Alice
+
+| Ý tưởng | Hình ảnh cần nhớ | Dùng để làm gì |
+|---|---|---|
+| Hàm phân vị | Ngón tay sang phải, rồi đi xuống | Biến một xác suất thành một giá trị |
+| Ở bước nhảy | Một phần tư đầu của vành bánh lái | Làm ra một giá trị hay gặp |
+| Ở đoạn nằm ngang | Bậc thang từ 1 đến 2 | Thấy chỗ mà đường về nhảy |
+| Hai câu hỏi cùng câu trả lời | Cung cam trên vành | Chứng minh rằng cách làm đúng |
+| Trung vị | Ấm nước của ông đầu bếp | Nêu một điểm giữa, có thể bị một bước nhảy kéo đi |
+| Từ con tàu về bánh lái | 60 tàu dầu đèn, không tàu nào dưới 1/4 | Kiểm tra một đường cong không có bước nhảy |
+
+## Thử nghĩ xem
+
+1. Hãy vẽ đường cong của một con xúc xắc cân đối với các số từ 1 đến 6. Nếu kim chỉ 0,4 thì ngón tay tìm được số nào? Xúc xắc có những trung vị nào?
+2. Một mũi phi tiêu cắm vào tấm bia tròn bán kính 1, những phần diện tích bằng nhau có xác suất bằng nhau. Khoảng cách tới tâm không quá $r$ với xác suất $r^2$. Làm thế nào để có khoảng cách ấy từ bánh lái, và trung vị là bao nhiêu?
+3. Có người đọc "lần đầu tiên cao hơn $u$" thay cho "cao ít nhất bằng $u$". Với chuyến đò trưa và $u=\tfrac12$ thì có gì khác? Phân phối của số khách tập dượt có đổi không?
+
+::: {.answers}
+**Lời giải.** 1. Cầu thang có các độ cao $\tfrac16$, $\tfrac26$, $\tfrac36$ và cứ thế. Độ cao đầu tiên ít nhất bằng 0,4 là $\tfrac36$, nên ngón tay tìm được 3. Không quá 3 có xác suất $\tfrac12$, và ít nhất 4 cũng vậy, nên mọi số từ 3 đến 4 đều là trung vị. 2. Từ $r^2=u$ ta có $r=\sqrt u$: quay bánh lái rồi lấy căn bậc hai. Trung vị là $\sqrt{\tfrac12}\approx0{,}71$, vì những vòng phía ngoài có nhiều diện tích hơn. 3. Tại $u=\tfrac12$, câu trả lời giờ là 2 chứ không phải 1, và ở đó hai câu hỏi không còn cùng câu trả lời. Phân phối thì vẫn vậy, vì xác suất để kim dừng đúng ở $\tfrac12$ là 0.
 :::
 
-Cho $F$ là một hàm phân phối và $u$ là một số nằm giữa không và một. **Hàm phân vị** cho ta chỗ đầu tiên mà $F$ cao bằng $u$ hoặc hơn:
+## Ghi chú lịch sử
 
-$$F^{-1}(u) = \inf \{ x : F(x) \ge u \}.$$
+**Trong vòng tội lỗi.** Năm 1951, John von Neumann viết về số ngẫu nhiên cho những máy tính đầu tiên. Một trong các câu hỏi của ông chính là câu hỏi của truyện này: từ những số rải đều, làm sao có được một phân phối bất kỳ? Câu trả lời của ông là hàm ngược của hàm phân phối. Con người có thể tra bảng mà đọc ra khá nhanh, ông nói, nhưng với máy thì cách ấy dễ thành cồng kềnh, và ông đi tìm những mẹo ít bước hơn. Ông cũng cảnh báo rằng ai muốn làm ra chữ số ngẫu nhiên bằng phép tính thì đang sống trong tội lỗi, vì một phép tính lúc nào cũng cho cùng một kết quả. Những con số cho các dãy tàu dài của chúng ta đến từ chính một phép tính như thế, và người ta gọi chúng là số giả ngẫu nhiên.
 
-Nếu $F$ liên tục và lúc nào cũng đi lên, thì đó là đường về thông thường. Nhưng nó cũng làm được việc với các bậc và các đoạn phẳng. Một bậc của $F$ được nhiều độ cao chạm vào, và tất cả đều cho cùng một chỗ. Một đoạn phẳng của $F$ thì chẳng có độ cao nào chạm vào.
-
-Với tàu chở đèn ta có $F(t) = \frac{1+t}{4}$ từ không đến ba giờ, với một bậc ở số không. Vậy
-
-$$F^{-1}(u) = \begin{cases} 0 & \text{với } 0 < u \le \frac14, \\ 4u - 1 & \text{với } \frac14 < u < 1. \end{cases}$$
-
-**Quy tắc đổi bên.** Với mọi $u$ nằm giữa không và một, và với mọi $x$,
-
-$$F^{-1}(u) \le x \quad \text{đúng khi và chỉ khi} \quad u \le F(x).$$
-
-Chỗ đầu tiên mà sợi dây đủ cao nằm muộn nhất ở $x$ đúng khi sợi dây đã đủ cao tại $x$. Muốn vậy ta cần miếng đồng đặc của truyện 3.3: ở một cái bậc, đầu trên mới được tính.
-
-**Vì sao cây kim là đủ.** Cho $U$ trải đều giữa 0 và 1, và đặt $X = F^{-1}(U)$. Khi đó
-
-$$P(X \le x) = P(U \le F(x)) = F(x).$$
-
-Bước đầu là quy tắc đổi bên. Bước thứ hai là tất cả những gì cây kim làm được: nó dừng ở dưới độ cao $h$ với xác suất $h$. Vậy $X$ có hàm phân phối $F$, và chỉ mất có một dòng. **Từ một cây kim đều duy nhất ta có được mọi phân phối trên đời.** Và đường cong nào không bao giờ đi xuống, liên tục từ bên phải và đi từ 0 đến 1 thì cũng thuộc về một biến ngẫu nhiên nào đó.
-
-**Điểm giữa.** Một chỗ mà cả hai phía đều có xác suất ít nhất một nửa gọi là **trung vị**. Trung vị nhỏ nhất là $F^{-1}(\frac12)$. Với con tàu, đó là 5.10, còn với số người, đó là bốn.
-
-**Danh sách có đúng không?** Từ hai mươi con tàu ta vẽ một cầu thang. Đến mỗi con tàu nó lên một phần hai mươi. Đó là **hàm phân phối thực nghiệm**, và nó phải nằm gần sợi dây. Trong danh sách của chúng ta, nó không bao giờ cách sợi dây quá 0,09. Càng nhiều tàu thì nó càng lại gần, nhưng chậm: muốn khoảng cách còn một nửa thì cần chừng gấp bốn số tàu.
-
-![Hình 4. Hai mươi con tàu xếp thành cầu thang, mỗi bậc cao một phần hai mươi, và phía sau là sợi dây. Bậc đầu tiên là năm con tàu lúc 4.10.](figs/7-stairs.svg)
-
-## Thử tại nhà: cỗ máy nói giống cuốn sách của bạn
-
-Hãy mở một cuốn sách và đếm số chữ cái của hai mươi tiếng đầu tiên. Có bao nhiêu tiếng nhiều nhất một chữ cái, bao nhiêu tiếng nhiều nhất hai, bao nhiêu tiếng nhiều nhất ba? Từ đó vẽ một cái cầu thang lên đến hai mươi.
-
-Bây giờ viết các số từ 1 đến 20 lên những mẩu giấy và bỏ vào một cái túi. Rút một mẩu. Đó là độ cao. Đi sang phải cho đến khi gặp cầu thang, rồi đọc ra một độ dài. Bỏ mẩu giấy trở lại rồi rút tiếp, cả thảy mười lần. Sau đó hãy viết một câu mà các tiếng có đúng những độ dài ấy. Nó có nhịp của cuốn sách của bạn, và chắc chắn nó không có trong sách.
-
-::: {.play #twenty-evenings}
-![](figs/play-still.svg)
-
-**Một độ cao, một con tàu.** Cây kim đã tung ra một độ cao. Hãy chọn thời điểm mà sợi dây đủ cao lần đầu tiên. Có ba con tàu, rồi một lượt với số người. Sau đó bạn có thể cho chạy hai mươi ngày Chủ nhật, rồi thêm hai mươi nữa, và xem cầu thang nằm áp xuống sợi dây ra sao. *Trên giấy: vẽ sợi dây của truyện 3.3, cao 10 xăng-ti-mét. Rút các mẩu giấy ghi số từ 1 đến 100, và mỗi số là một độ cao tính bằng mi-li-mét.*
-:::
-
-## Câu đố
-
-1. Cây kim dừng ở 45. Tàu đến lúc nào? Còn nếu kim dừng ở 10 thì tàu đến lúc nào?
-2. Với một con xúc xắc, $F$ là cầu thang có sáu bậc bằng nhau. $F^{-1}(0{,}5)$ là bao nhiêu, và $F^{-1}(0{,}51)$ là bao nhiêu? Những số nào có thể gọi là điểm giữa?
-3. Với lệ phí của thuyền muối ta đã có $F(z) = \sqrt{z/10}$. Làm sao từ độ cao $u$ ra được một mức lệ phí? Kim dừng ở 30 thì được bao nhiêu?
-
-::: answers
-**1.** $4 \cdot 0{,}45 - 1 = 0{,}8$ giờ, tức là 48 phút, vậy là 4.58. Với 10 thì là 4.10, vì độ cao 0,1 gặp đoạn dựng đứng. **2.** Đó là 3 và 4. Mọi số từ 3 đến 4 đều có xác suất ít nhất một nửa ở cả hai phía, và hàm phân vị lấy số nhỏ nhất. **3.** Từ $\sqrt{z/10} = u$ ta được $z = 10u^2$. Ở 30 thì đó là 0,9 xu. Ở đây chỉ cần một phía, vì $u$ không bao giờ âm.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Trên cái nắp có một trăm vạch thì chuyện *không ai đi* không bao giờ xảy ra được. Xác suất của nó là 1 trên 256, mà vạch thấp nhất đã cao hơn thế. Với những việc hiếm, ta cần vạch mịn hơn. Cây kim trong định lý thì chẳng có vạch nào, và nó không bao giờ dừng đúng ở không hay ở một.
-
-Hai mươi ngày Chủ nhật là do người viết chọn, nhưng chúng không có gì khác thường. Nếu tính chính xác tất cả, thì chỉ có đò sẽ muộn với xác suất 0,135, còn có sà lan thì 0,015. Trong hai mươi ngày Chủ nhật, trung bình có 2,7 lần muộn, và ở đây có ba. Vậy "có sà lan thì không lần nào" không có nghĩa là "không bao giờ".
-
-Và con tàu với số người mỗi bên được một lần quay kim riêng. Điều đó chỉ đúng nếu mọi người chẳng để ý tàu muộn bao nhiêu. Ai phải đợi đến bảy giờ thì có khi đã bỏ về.
-
-## Trên bến tàu
-
-Ông ở Sở Đèn đứng trên bến đếm tiền của Oliver và Alice. Việc ấy chẳng mất bao lâu. "Năm," ông nói. "Cây đèn giá mười."
-
-"Năm xu kia thì bà cảng trưởng giữ ạ," Oliver nói.
-
-Ông ngẫm nghĩ về chuyện đó một hồi. Rồi ông ghi lên hóa đơn: *Đã trả, với năm phần mười.*
-
-"Mỗi cái gì ạ?" Alice hỏi.
-
-"Mỗi đèn," ông nói, hơi phật ý. Nhưng ông vẫn cho hai anh em mang đèn đi.
-
-Khiêng một cây đèn lên đồi chẳng dễ gì, nếu cả hai người đều muốn làm người khiêng. Trước đó còn có xúp trong lều, nhiều xúp lắm, và lúc lên đường thì trời đã tối. Người lái đò đi cùng một đoạn. "Thứ Bảy tới tôi có chuyến đò lớn," ông nói. "Hai cháu giúp tôi nhé. Hoặc tôi trả mỗi hành khách một xu, trả sau. Hoặc tôi trả ba xu, trả ngay." Ông gãi râu. "Chính tôi cũng chẳng biết đằng nào hơn. Một chuyến đò đáng giá bao nhiêu, khi chưa có ai sang?"
-
-Oliver há miệng ra. Rồi cậu nhớ lại cả tuần vừa rồi và ngậm miệng lại.
-
-"Đấy không phải là *bao nhiêu người*," Alice nói.
-
-"Không," người lái đò nói. "Tôi biết là câu ấy thì không hỏi sợi dây của tôi được."
-
-Chín giờ kém mười họ về đến khách sạn. Ông Bodmur tự tay treo cây đèn lên, rồi đứng dưới nó rất lâu, làm như đang xem thời tiết. Rồi tiếng cồng vang lên.
-
-Sáng thứ Hai, dấu chân nằm trong vườn, ngay giữa đám sỏi ướt, và bà Murloda ghi một chữ G. Trên ngọn đồi sau lưng bà có người đang đóng búa. Ở đó người ta treo một tấm biển mới, phía trên một cánh cửa mà hôm thứ Sáu chưa hề có, và một ông mặc áo khoác xám nhìn xem nó đã ngay chưa, rồi nhìn lại lần nữa.
-
-*EDMUND & SONS*, tấm biển ghi. *Chi nhánh Có Lẽ.* Và ở dưới, bằng chữ nhỏ hơn: *Nhận bảo hiểm cọp.*
-
-"Bảo hiểm bao nhiêu ạ?" Alice hỏi.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Lời của chính họ · Trong vòng tội lỗi**
-
-Máy tính không có kim. Nó tính ra những con số chỉ trông như được tung ra. Năm 1951 John von Neumann viết về việc ấy: "Ai nghĩ đến các phương pháp số học để tạo ra chữ số ngẫu nhiên thì dĩ nhiên là đang ở trong vòng tội lỗi." Cũng trong bài ấy chính ông lại khuyên dùng một phương pháp như thế: bình phương một số rồi lấy các chữ số ở giữa. Từ năm 1947 ông đã viết cho Stan Ulam một lá thư về cách làm ra những số ngẫu nhiên khác từ những số trải đều. Cách thứ nhất trong thư đọc đường cong theo chiều ngược, và đó vốn là ý của Ulam. Với quãng đường của một nơ-tron, cách này cho ra một lôgarit. Ngày nay máy tính vẫn làm thế, chỉ có chữ số là tốt hơn.
-
-*Nguồn: J. von Neumann, "Various Techniques Used in Connection with Random Digits", 1951; R. Eckhardt, "Stan Ulam, John von Neumann, and the Monte Carlo Method", Los Alamos Science, số đặc biệt 1987. Dịch từ tiếng Anh.*
-:::
-
-::: card
-**Đọc thêm · Một cuốn sách có cây kim**
-
-Charles M. Grinstead và J. Laurie Snell viết "Introduction to Probability" cho những người thích tự tay thử. Chương đầu mở ra bằng việc tung và gieo, rồi mới đến công thức. Chương hai nói về mật độ. Trong sách có kim, có phi tiêu, có dây cung trong đường tròn và nhiều chương trình nhỏ, và ta còn gặp cả những người nổi tiếng từng nhầm. Sách cần một chút giải tích, nhưng không phải ngay ở những trang đầu. Bản in lần thứ hai do Hội Toán học Mỹ phát hành. Có một bản năm 2006 miễn phí, và ai cũng được sao chép.
-
-*Nguồn: C. M. Grinstead và J. L. Snell, "Introduction to Probability", ấn bản 2, American Mathematical Society; bản miễn phí năm 2006 ở math.dartmouth.edu/~prob.*
-:::
-
-::: links
-**Truyện sau:** 4.1, *Điểm giữ thăng bằng*, nơi một ông mặc áo khoác xám đặt các quả cân lên một cái đòn.
-
-**Quay lại:** 3.3, *Muộn nhất là chừng này*. Ở đó sợi dây được treo lên, và ta đi từ giờ đến độ cao.
-
-**Bưu thiếp từ ga P4** (Quá trình ngẫu nhiên): *"Alice thân mến, ở đây chúng tôi cũng diễn tập các buổi chiều. Nhưng mỗi phút chúng tôi lại tung một lần, và lần tung nào cũng bắt đầu từ chỗ lần trước dừng lại. Hôm qua con tàu của chúng tôi về nhà rồi mà chúng tôi vẫn còn đang tung."*
-
-**Trong Math3 Handbook:** P1, mục 3.7, định nghĩa `def:quantile-function`, mệnh đề `prop:rv-quantile-switch`, định lý `thm:quantile-transform`, ví dụ `ex:rv-quantile-traffic`, và cạm bẫy `pit:rv-quantile-inverse`.
-:::
+*Nguồn: J. von Neumann, "Various techniques used in connection with random digits", G. E. Forsythe ghi lại, National Bureau of Standards, Applied Mathematics Series 12, 1951, trang 36 đến 38. Chúng tôi đọc một bản in lại, trong đó ghi là Series 3, ngày 31 tháng 12 năm 2026.*

@@ -1,34 +1,53 @@
-"""Every number of D1 1.2 that a reader can check. A rope is a number from 1 to 19, and number 19 is the belt."""
-from itertools import combinations
+"""The numbers of D1 1.2: ropes on two shelves, squares in a window, and pulleys with and without oil."""
+from itertools import combinations, product
 
-made = set(range(1, 20))
-left, right = set(range(1, 13)), set(range(10, 19))          # 10, 11 and 12 lie on both shelves
-assert (len(made), len(left), len(right)) == (19, 12, 9)
-assert len(left) + len(right) == 21 and len(left & right) == 3
-assert len(left | right) == 21 - 3 == 18 and len(left - right) == 9 and len(right - left) == 6 and 9 + 3 + 6 == 18
-assert made - (left | right) == {19} and 21 - 3 + 1 == 19 and len(made) - len(left | right) == 1
-
-grid = {(x, y) for x in range(4) for y in range(4)}          # the 16 corners of a window with nine panes
+UPPER, LOWER = 4, 3             # ropes that lie on one shelf only. One more rope lies on both.
+PANES = 3
+PULLEYS, EACH = 100, 5
 
 
-def squares(points):
-    """All squares with corners among these points, sorted by the vector (a, b) of one side."""
+def squares(n):
+    """All squares whose corners are nails of a grid with n by n panes, as (corner, side vector) with the corners in a set."""
+    nails = set(product(range(n + 1), repeat=2))
     found = {}
-    for p, q in combinations(sorted(points), 2):
-        a, b = q[0] - p[0], q[1] - p[1]
-        s = frozenset({p, q, (q[0] - b, q[1] + a), (p[0] - b, p[1] + a)})
-        if s <= points: found[s] = a * a + b * b
+    for a, b in product(range(n + 1), range(n + 1)):
+        if a == 0:
+            continue
+        for x, y in nails:
+            corners = frozenset([(x, y), (x + a, y + b), (x + a - b, y + a + b), (x - b, y + a)])
+            if corners <= nails:
+                found[corners] = (a, b)
     return found
 
 
-kinds = list(squares(grid).values())
-assert {k: kinds.count(k) for k in set(kinds)} == {1: 9, 4: 4, 9: 1, 2: 4, 5: 2}
-assert 9 + 4 + 1 == 14 and 4 + 2 == 6 and len(kinds) == 20
-
-seven = [n for n in range(1, 101) if '7' in str(n)]          # puzzle 1
-assert sum(n % 10 == 7 for n in seven) == 10 and sum(n // 10 == 7 for n in seven) == 10 and len(seven) == 19 and 100 - 19 == 81
-assert 20 - 4 == 16 and 12 + 9 - 16 == 5 and 12 - 5 + 5 + 9 - 5 == 16      # puzzle 2
-assert 16 + 9 + 4 + 1 == 30                                  # puzzle 3: a window of four by four
-assert sum(1 for x in range(4) for y in range(4) for s in range(1, 5) if x + s <= 4 and y + s <= 4) == 30
-
-assert round(18.8 - 18.0, 1) == 0.8                          # card: millions of people missed and counted too often
+if __name__ == '__main__':
+    upper = {f'u{i}' for i in range(UPPER)}
+    lower = {f'l{i}' for i in range(LOWER)}
+    assert len(upper | lower) == 4 + 3 == 7
+    # Alice's tickets 1, 2, 3 become 5, 6, 7
+    assert [*range(1, 5), *(n + 4 for n in range(1, 4))] == list(range(1, 8))
+    both = {'long'}
+    assert len(upper | both) == 5 and len(lower | both) == 4 and 5 + 4 == 9
+    assert len(upper | lower | both) == 8 == 5 + 4 - 1 == 4 + 3 + 1
+    # the window: straight squares by size, then all squares on the sixteen nails
+    found = squares(PANES)
+    straight = [v for v in found.values() if v[1] == 0]
+    assert [sum(a == k for a, _ in straight) for k in (1, 2, 3)] == [9, 4, 1] and len(straight) == 14
+    tilted = [v for v in found.values() if v[1]]
+    assert sorted(tilted) == [(1, 1)] * 4 + [(1, 2), (2, 1)] and len(found) == 20
+    # a second search without any idea: four nails with four equal sides and two equal diagonals
+    nails, n = list(product(range(4), repeat=2)), 0
+    for four in combinations(nails, 4):
+        d = sorted((p[0] - q[0]) ** 2 + (p[1] - q[1]) ** 2 for p, q in combinations(four, 2))
+        n += d[0] == d[3] and d[4] == d[5] == 2 * d[0]
+    assert n == 20
+    # the pulleys
+    oiled = [k for k in range(1, PULLEYS + 1) if k % EACH == 0]
+    assert len(oiled) == 20 and PULLEYS - len(oiled) == 80
+    # questions: numbers below 1000 that are written with one digit; the window with 2 by 2 panes
+    same = [k for k in range(1, 1000) if len(set(str(k))) == 1]
+    assert [sum(len(str(k)) == d for k in same) for d in (1, 2, 3)] == [9, 9, 9] and len(same) == 27
+    two = squares(2).values()
+    assert sum(b == 0 for _, b in two) == 5 and sum(b > 0 for _, b in two) == 1
+    # 30 people, 18 with a hammer, 15 with a saw, 7 with both
+    assert 18 + 15 - 7 == 26 and 30 - 26 == 4

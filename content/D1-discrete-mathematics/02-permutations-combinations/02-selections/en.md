@@ -1,243 +1,173 @@
 ---
 title: The Crew Has No Order
+form: 2
+quote: "We have now met one another twenty-four times. I believe we are friends."
+by: "The baker, after a morning in a rowing boat"
 ---
 
-::: sofar
-**The story so far.** Since Monday each boat in the parade has a signal of its own, three flags on a rope. Red over blue is one boat, and blue over red is another. The last signal went to the boat of the mayor. She sails at the end of the parade, and there has never been anybody in her. Now it is Tuesday, and Fendrisk has thought about that boat all night.
+On the landing below the tower ten people stood in a row, each with a number on the cap, and in front of them lay a boat with four seats. The race was a few days away, and Fendrisk wanted the best crew that these ten people could make. He had decided to try every crew once. A trial took ten minutes. He stood at the top of the tower with a list, and he shouted the numbers down.
+
+He had counted as he counts his signals. There are ten people for the first name, nine for the second, eight for the third and seven for the fourth, and so there are
+
+$$10\cdot9\cdot8\cdot7=5040$$
+
+lists. That makes 35 days of rowing, by day and by night. To climb in and out costs time, and so he wanted to call new caps only when the four in the boat had tried all their orders. He began with the caps 2, 5, 7 and 9. These were the baker, the pilot, Edmund and Oliver, in this order.
+
+| Trial | What Fendrisk shouted | Who sat in the boat |
+|---|---|---|
+| 1 | "TWO, FIVE, SEVEN, NINE!" | the baker, the pilot, Edmund, Oliver |
+| 2 | "TWO, FIVE, NINE, SEVEN!" | the baker, the pilot, Edmund, Oliver |
+| 3 | "TWO, SEVEN, FIVE, NINE!" | the baker, the pilot, Edmund, Oliver |
+| 4 to 23 | twenty other orders of the same numbers | the baker, the pilot, Edmund, Oliver |
+| 24 | "NINE, SEVEN, FIVE, TWO!" | the baker, the pilot, Edmund, Oliver |
+
+![Figure 1. The ten caps on the landing. All morning Fendrisk called the same four.](figs/01-en.svg)
+
+At eight o'clock they had rowed out for the first time, and at noon they came back for the last time. In between they had done nothing but change seats. The other six had eaten their sandwiches. Fendrisk had looked at his list all the time and never at the boat, and he noted with satisfaction that he had tried twenty-four crews.
+
+::: {.verse}
+**Between Eight and Noon**
+
+| At eight the baker led the four,
+| At nine the pilot went before,
+| At ten the front was Edmund's seat,
+| At noon they stood on shaky feet.
+| Two dozen crews, the papers claim.
+| The four on board are still the same.
 :::
 
-Fendrisk had come down from his tower. It had taken him a long time, because on a staircase he does not know what to do with his arms either. Now he stood on the landing and spoke to the town. When the town came nearer, he took a step back, and on the landing there is no railing. So Dallisk had tied him to a post.
+## What is a crew?
 
-"A signal must be hoisted," he called. "So somebody must be on board who hoists it. And whoever is on board must row. It's in the book!"
+Alice had sat on the landing and counted nothing but faces. She asked what a crew is. Is it a list of names, or is it the four people?
 
-Behind him lay the boat of the mayor. She was golden all over. For a hundred years she had gone past the tower on a rope, behind the last boat, and nobody had ever sat in her. She had four seats and four oars, and the oars were still wrapped in paper.
+A signal in Section 2.1 was a list. Red over blue is not blue over red. In a crew the seats do not matter to Fendrisk. He wants to know who goes with whom, and the four can settle the seats among themselves. So two crews are the same if the same people are in them. Such a choice without an order is called a **combination** of $k$ things out of $n$: it consists of $k$ different things that are taken from $n$ given things, and only what is in it counts. The number of these combinations is written
 
-## Four seats
+$$\binom{n}{k}$$
 
-The notice hung on the post since six in the morning. *Four people wanted who can row. Those who cannot row may also come.* At nine o'clock there were ten names on it.
+and read "$n$ choose $k$". The whole sign is one number. It is not the fraction $\frac nk$, and so there is no line between $n$ and $k$. The question of the day is $\binom{10}4$.
 
-They stood in a row on the planks. There were Brennisk and Dallisk, the baker, and the night watch, who should have been in bed. There were the row clerk and the column clerk, the pilot of the harbour and the clerk of the town hall. The Edmund from the shop had come with a bag of walnuts, and beside the bag stood Oliver.
+## Count too much, and divide
 
-"Aren't you on it?" he asked Alice.
+A small landing with four people and a boat for two shows how the lists and the crews belong together. There are $4\cdot3=12$ lists. Each crew appears on two of them, once in each order, so there are 6 crews.
 
-"Somebody has to hold the clock," said Alice.
+![Figure 2. Four people and two seats. Twelve lists lie in six piles, and each pile is one crew.](figs/02-en.svg)
 
-"Which four are the best ones?" asked the clerk.
+With ten people it is the same work with larger piles. Alice wrote each of the 5040 lists on a paper, or at least she imagined it, and laid two papers on the same pile if the same four people were on them. How high is a pile? The papers of one pile are all the orders of four people. There are four people for the first name, then three, then two, then one, and that is $4!=24$. This holds for every pile, whichever four people are on it.
 
-"One doesn't know that," called Fendrisk, "before one has tried it." He never decides anything that he has not tried. "All of them must row once. Out to the red barrel, round it and back again. That takes ten minutes. And I know how many times!" He was so proud that both his arms went up. "I learnt it yesterday. For the first seat there are ten people. Then nine are left on the landing, then eight, then seven. It's a drawer that gets emptier!"
+![Figure 3. The pile of the crew 2, 5, 7, 9. It has 24 papers, and Fendrisk had rowed through exactly this pile.](figs/03-en.svg)
 
-"10 · 9 · 8 · 7," said Alice. "That's 5,040."
+So the 5040 papers lie in piles of 24, with none left over, and the number of piles is
 
-"RECEIVED!" shouted Fendrisk.
+$$\binom{10}4=\frac{5040}{24}=210$$
 
-Oliver had already begun to divide. 5,040 times ten minutes were 50,400 minutes. That was 840 hours. "Thirty-five days," he said. "If we row at night too."
+This is the number of crews. With ten minutes for each, they can be tried in 35 hours instead of 35 days.
 
-"The parade is on Saturday," said the clerk.
+One may divide here for one reason only: each crew was counted equally often. If one pile had 24 papers and another had 12, the division by 24 would give a wrong number. "Count with the order first, then ask how often each thing was counted" is a good plan, but the second half is a real question, and it has to be answered each time.
 
-"Then we had better begin," said Fendrisk.
+For $k$ people out of $n$ nothing in the reason changes. There are $n^{\underline k}$ lists, and each combination stands on $k!$ of them. So
 
-![Figure 1. Tuesday morning on the landing. Ten people want to row, and the boat has four seats. Fendrisk is tied to a post, to be on the safe side.](figs/2-landing.svg)
+$$\binom nk=\frac{n^{\underline k}}{k!}=\frac{n!}{k!\,(n-k)!}\qquad(0\le k\le n)$$
 
-## Nine minutes and forty seconds
+The second form comes from Section 2.1, where $n^{\underline k}$ was $n!$ divided by $(n-k)!$. If the boat has more seats than there are people, there is no crew, and $\binom nk=0$.
 
-First Brennisk, Dallisk, the baker and Oliver rowed. They rowed to the barrel, they had a short quarrel about which way round, and they came back. Alice looked at the clock and wrote: *nine minutes and forty seconds.*
+## Who stays on the landing?
 
-"Next!" called Fendrisk, and he looked into his list. "Brennisk, Dallisk, Oliver, the baker."
+When four people sit in the boat, six stand on the landing. A new choice of rowers is also a new choice of those who stay, and the other way round. For this reason there must be as many ways to choose six people as to choose four:
 
-Oliver and the baker changed places. They rowed to the barrel. *Nine minutes and forty seconds.*
+$$\binom{10}4=\binom{10}6,\qquad\binom nk=\binom n{n-k}$$
 
-"Next! Brennisk, the baker, Dallisk, Oliver."
+This saves work too. As a fraction, $\binom{10}7$ has seven factors above the line and seven below. It is easier to choose the three who stay, and that gives $\frac{10\cdot9\cdot8}{3\cdot2\cdot1}=120$.
 
-It took some time until Dallisk was in the middle, because the boat did not like it when Dallisk was on her way. Everybody got wet feet. *Nine minutes and forty seconds.*
+![Figure 4. The number of crews for every size of the boat, with ten people. The left half is the mirror image of the right half.](figs/04-en.svg)
 
-"I've got bread in the oven," said the baker.
+At the two ends of the picture stands a 1. All ten can row in one way only. Nobody can row in one way only as well: the boat stays at the landing, and everyone sees it there. So $\binom{10}{10}=\binom{10}0=1$. The formula agrees, because $0!=1$.
 
-"Next!" called Fendrisk happily.
+::: {.verse}
+**Who Stays**
 
-"Wait," said Alice. She held up her sheet of paper. "It's the same boat every time."
+| Pick four to row and go to sea,
+| And six must wait upon the quay.
+| Pick six to wait, and you will know
+| Without a word which four will row.
+:::
 
-"It's the mayor's boat," said Fendrisk. "We have only the one."
+Now each crew gets a captain, who is one of its four. How many crews with a captain are there? Alice chose the crew first. Oliver chose the captain first.
 
-"No, I mean the people. It's the same four people. They only sit somewhere else."
+| Who counts | First choice | Second choice | Together |
+|---|---|---|---|
+| Alice | one of 210 crews | one of its 4 people as captain | $210\cdot4=840$ |
+| Oliver | one of 10 people as captain | 3 more out of the other 9, which is $\frac{9\cdot8\cdot7}{3\cdot2\cdot1}=84$ | $10\cdot84=840$ |
 
-Fendrisk took a step back. The rope became tight. "Yesterday," he said, and one could hear that he was hurt, "yesterday you told me that upside down is not the same. Yellow over blue over red, you said, is *another boat*. I haven't slept for joy. And today it's all the same again?"
+Both have counted the same thing, namely the crews with a captain, so their results must be equal. Counting one thing in two ways is a good test of a number. It works for every $n$ and every $k\ge1$. If the crew comes first, there are $\binom nk$ crews, and each has $k$ people who can be captain. If the captain comes first, there are $n$ people for this, and then $k-1$ more are chosen out of the other $n-1$. So
 
-It was a good question. Alice sat down on a box and thought about it, and nobody said anything. The baker looked in the direction of his oven.
+$$\binom nk\cdot k=n\cdot\binom{n-1}{k-1}$$
 
-"The rope has a top," she said at last. "Two miles away somebody stands with a telescope and looks at which flag is at the top. For him it's something else if you change them. But who looks at the seats?" She looked at the water. The water did not look at anything. "What will you write in your list, for the mayor's boat?" she asked the clerk.
+## The course is a crew too
 
-"The names," said the clerk. "So that I can thank them."
+The race itself goes through a field of buoys. The boat starts at the landing. The course has ten stretches, and on each of them the boat goes from one buoy to the next one, either to the east or to the north. At the end it has to be at the lighthouse, six stretches to the east and four to the north. In mathematics such a course on a grid is called a **lattice path**. How many of them are there?
 
-"And if Oliver sits at the back?"
+Oliver was still wet, and he wanted to draw them all. Alice wrote the numbers of the ten stretches in a row, from 1 to 10. A course is known as soon as one knows on which four stretches the boat goes north, because on the other six it goes east. That is a choice of four numbers out of ten. The caps on the landing had the same ten numbers, and so each crew of four has its own course: it goes north on the stretches that have the numbers of its caps.
 
-"Then I thank him too." He thought about it. "I would thank him just as much."
+![Figure 5. The course of the crew 2, 5, 7, 9. The boat goes north on the stretches 2, 5, 7 and 9.](figs/05-en.svg)
 
-"There you are," said Alice. "Nobody is asking who sits where. You've only asked who is in it."
+Two different crews get two different courses, and each course belongs to a crew. So there are exactly $\binom{10}4=210$ courses, and nobody has to draw them.
 
-Fendrisk's list has 5,040 lines. How many times are the same four names in it? And how many crews are there really, if one asks only who is in the boat? Take a pencil and stop here for a moment.
+There is a second way to find this number, and it uses only small sums. At each buoy one writes how many courses lead there from the landing. Along the two edges it is always 1, because one can only go straight on. Every other buoy is reached either from the buoy on its left or from the buoy below it. Each course to it ends in one of these two ways and not in both, so the two numbers are added.
 
-## The same four
+![Figure 6. At each buoy stands the number of courses that lead to it. It is the number on the left plus the number below.](figs/06-en.svg)
 
-Alice tore a page out of her book and made four slips of paper with four names on them. She laid them in a row. Then she laid them in another row.
+At the lighthouse this gives $126+84=210$. This is the same number as before. Chapter 3 has more to say about this field of numbers.
 
-"It's a little drawer," she said. "Four people can sit at the front. Then there are three for the seat behind, then two, and the last one takes what's left. 4 · 3 · 2 · 1. They come back twenty-four times, these four. And always in nine minutes and forty seconds."
+## The road so far
 
-"Twenty-four times!" said the baker.
+![Figure 7. From the lists to the crews, and from the crews to the courses.](figs/07-en.svg)
 
-"And the four after you as well," said Alice. "It doesn't matter who they are. Each crew is in the list twenty-four times. Not once more, and not once less." She wrote it down.
+There are 210 crews, because 5040 lists lie in equal piles of 24. The same number counts the groups of six who stay behind, and the courses of the race.
 
-$$5{,}040 : 24 = 210$$
+Fendrisk tried all the crews in the end, and it took him 35 hours. The fastest of the 210 was the crew with the baker, the pilot, Edmund and Oliver. This surprised nobody, because the others had rowed once and this one had rowed 24 times.
 
-![Figure 2. One crew, seen from above, 24 times. Fendrisk would have sent these four round the barrel for four hours.](figs/2-same.svg)
-
-Oliver stood in his wet shoes and counted on his fingers. "35 days," he said slowly. "And now everything through 24. But a day *has* 24 hours. So each day turns into an hour!" He laughed so loudly that the cat woke up. "It's thirty-five hours! Five this afternoon, ten tomorrow, ten on Thursday, ten on Friday. We'll be done on Friday evening."
-
-"And my bread?" asked the baker.
-
-"You can go now," said Alice. "You four have rowed."
-
-Fendrisk looked at his list. It had 5,040 lines, and he had written it by hand. "So I must cross out twenty-three," he said, "and then keep one, and then cross out twenty-three." He was quite calm again. It was work, and it came one piece after the other. "But on the mast it stays as it was?"
-
-"On the mast it stays," said Alice.
-
-"Received," said Fendrisk.
-
-## Six letters
-
-Now it was the clerk of the town hall who did not look well.
-
-"Four may row," he said, "and six may not. Those get a letter. *The mayor regrets.* It must be ready on Friday, and I don't know who they will be. So I must write one for each case." He held his pen as if it were an oar. "In how many ways can six people stay at home?"
-
-"I can do that," said Oliver, for now he knew how it was done. "Ten for the first name, then nine, eight, seven, six, five." He needed the back of the notice for it. "151,200."
-
-The clerk sat down beside the baker's shoes.
-
-"And now divide," said Alice.
-
-"I'm just doing it. Six names have 6 · 5 · 4 · 3 · 2 · 1 orders. That's 720. So 151,200 divided by 720." He wrote and wrote, and then he took the pencil away and looked. "210. Again! That's odd. It was a quite different sum."
-
-At that moment the second crew pushed off from the landing. It was the row clerk, the column clerk, the pilot and the Edmund from the shop. They rowed off a little crooked, and the water between the boat and the planks grew wider.
-
-"Look," said Alice. "Who's still here?"
-
-Brennisk was still there, and Dallisk, and the baker, who had missed his chance to leave. The night watch was asleep on his feet. The clerk sat on the planks, and Oliver stood beside him.
-
-"Six," said Oliver. Then he stood quite still, because he had understood it. "You can't put four into the boat without leaving six here. It's the same choice! We've counted it once from the water and once from the land."
-
-![Figure 3. Whoever chooses four for the boat has also chosen six for the landing.](figs/2-stay.svg)
-
-"Then I need no list at all," said the clerk. "I only have to look who is standing about." It was the best news that he had had since spring.
-
-All afternoon the golden boat went out and came back, and each time there were four others in her. When they all were gone and only the post was left, somebody noticed that Fendrisk was still tied to it. He had not said anything. From there, he said, one had such a good view of the barrel.
+On the landing nobody could be confused with another, because each had a number on the cap. On a table in the tower lay a paper bag with the prize for the children who carry the flags: seven sweets, all of the same kind. How does one count the ways to share things that nobody can tell apart?
 
 ## The mathematical secret
 
-You have $n$ things, and you take $k$ of them. Nobody asks in which order. Such a choice is called a **combination**, or a subset with $k$ elements. The number of them is written
+> **Combinations.** A combination of $k$ things out of $n$ is a choice of $k$ different things out of the $n$. The order does not count. For $0\le k\le n$ their number is
+>
+> $$\binom nk=\frac{n^{\underline k}}{k!}=\frac{n!}{k!\,(n-k)!}$$
+>
+> For $k>n$ it is $0$. To choose who goes is to choose who stays:
+>
+> $$\binom nk=\binom n{n-k}$$
 
-$$\binom{n}{k} = \frac{n\,(n-1)\cdots(n-k+1)}{k\,(k-1)\cdots 2 \cdot 1} = \frac{n!}{k!\,(n-k)!},$$
+*How to read the signs.* $\binom nk$ is read "$n$ choose $k$". $n^{\underline k}=n\,(n-1)\cdots(n-k+1)$ is the number of lists, that is, of arrangements with an order. $k!=k\,(k-1)\cdots2\cdot1$ is the number of orders of $k$ things, and $0!=1$.
 
-and one says "$n$ choose $k$". At the top is the list of Fendrisk, in which the order counts. At the bottom is the number of times that the same names come back. For the boat it is
+*Why it is true.* First one counts the lists. All lists with the same $k$ things form a pile, and every pile has $k!$ lists. Because the piles are equal, the number of piles is the number of lists divided by $k!$.
 
-$$\binom{10}{4} = \frac{10 \cdot 9 \cdot 8 \cdot 7}{4 \cdot 3 \cdot 2 \cdot 1} = \frac{5{,}040}{24} = 210.$$
+## Alice's notebook
 
-You need not know how to count crews. You count something that is easier, and you count each crew too often. That does no harm, as long as you know *how many times* too often, and as long as it is the same number for each of them.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Combination | Four caps in a boat, and nobody asks for the seats | Teams, hands of cards, the numbers of a lottery |
+| Count with the order, then divide | A pile of 24 papers for one crew | Everything where the same thing was counted equally often |
+| Who goes, who stays | Four in the boat, six on the landing | Large choices become small ones |
+| Counting in two ways | A captain for each crew, or a crew for each captain | To test a number and to find new formulas |
+| A course through the buoys | North on the stretches 2, 5, 7 and 9 | Streets in a grid, results that build up step by step |
 
-Whoever chooses who goes also chooses who stays. So
+## Think about it
 
-$$\binom{n}{k} = \binom{n}{n-k},$$
+1. Ten people meet on the landing, and each of them shakes hands once with each other. How many handshakes are there? Why is $10\cdot9$ not the answer?
+2. How many of the 210 crews have the baker in them, and how many do not? Find both numbers without using the other one, and test them with the sum.
+3. One buoy lies three stretches to the east and two to the north of the landing. How many of the 210 courses go past it?
 
-and nobody has to calculate for it.
-
-![Figure 4. Five people and two seats. There are 20 orders, two for each crew, and so there are 10 crews.](figs/2-small.svg)
-
-::: verse
-| Four of us rowed to the barrel and home.
-| Then we changed places and rowed through the foam.
-| Twenty-four times we could do it, and then
-| all the same faces would come round again.
-|
-| Ask who is sitting here, not who sits where.
-| The water won't ask, and the gulls do not care.
-| And if you would know who was wanting to go:
-| look at the landing. They stand in a row.
-
-*The first crew made it, on the third time round. The baker beat time, with his foot.*
+::: {.answers}
+**Answers.** 1. A handshake is a choice of two people, so there are $\binom{10}2=\frac{10\cdot9}2=45$. In $10\cdot9$ each handshake is counted twice, once from each hand. 2. With the baker, three more are chosen from the other nine, and that gives $\binom93=84$. Without the baker all four come from the other nine, and that gives $\binom94=\frac{9\cdot8\cdot7\cdot6}{24}=126$. The sum is $84+126=210$. 3. Figure 6 shows 10 courses to this buoy. From there three stretches to the east and two to the north are left, and that is again $\binom52=10$. Each beginning goes with each end, so there are $10\cdot10=100$.
 :::
 
-## Try it at home: the fruit salad
+## History notes
 
-Put five different fruits on the table. Three of them go into the salad. Make all salads that are possible, but use only slips of paper with the names, or you will have to eat a great deal. How many are there?
+**The perfume that was counted four times.** The Indian scholar Varahamihira described in his "Brihat Samhita" how to mix perfumes. One takes any four of sixteen substances and mixes them in one, two, three and four parts. The text counts 1820 sets of four, which is $\binom{16}4$, and for each set 96 mixtures. In 1884 the translator N. Chidambaram Iyer wrote beside it that there are only 24. A mixture says which substance has one part, which has two, which three and which four, and that can be done in $4!=24$ ways. The author had made such a list of 24 for each substance with which the list can begin. The four lists hold the same mixtures, so each mixture was counted four times. Iyer thought that he must have "dozed a little".
 
-Now look at what is left on the table each time. It is always two. Make a second list, with the pairs that were left. You will not need a new idea for it, only an eraser. And if somebody asks which fruit went into the bowl first, give them a spoon.
+*Source: The Brihat Samhita of Varaha Mihira, translated by N. Chidambaram Iyer, 1884, chapter 77 on the preparation of perfumes, wisdomlib.org.*
 
-::: {.play #ten-crews}
-![](figs/play-still.svg)
+**A city with 5040 citizens.** In Plato's dialogue "Laws" a new city is planned, and the number of its citizens is fixed at 5040. The reason given there is that this number has fifty-nine divisors apart from itself, among them every number from one to ten, which helps when land is shared out or people are put into groups. The number of lists on the paper of Fendrisk is the same, $10\cdot9\cdot8\cdot7=7!=5040$. A product of many factors in a row has many divisors.
 
-**Is that all of them?** Five people want to row, and this boat has three seats. Choose three and send them off. Fendrisk writes down each new crew, and he does not take the same crew twice, even if they sit somewhere else. When you think that you have every crew, press "That is all". He will only tell you if you are right. *On paper: write five names in a circle and look for all groups of three. How will you know that none is missing?*
-:::
-
-## Puzzles
-
-1. In how many of the 210 crews does Oliver row? How many hours will he sit in the boat until Friday evening?
-2. The old signal book of Fendrisk had twenty signals with three flags out of six. Today you can say in one line why it was twenty. Say it.
-3. The row clerk and the column clerk do not want to sit in one boat, because they would count the strokes in different directions. How many crews are left?
-
-::: answers
-**1.** 84. When Oliver is in it, three more must be chosen out of the other nine, and (9 · 8 · 7) : (3 · 2 · 1) = 84. At ten minutes each that is 14 hours. **2.** In the old book the order did not count, and (6 · 5 · 4) : (3 · 2 · 1) = 20. So the book was a list of crews. **3.** 182. If both are in the boat, two more come out of the other eight, and there are (8 · 7) : 2 = 28 such crews. 210 − 28 = 182.
-:::
-
-## Where the story is not quite true
-
-In a real rowing boat the seats do matter. The one at the back sets the beat, and the heaviest ones sit in the middle. Ask a rower, and you will hear about it for a long time. We were allowed to forget it because the clerk wanted only the names.
-
-And dividing is not always allowed. It went well because each crew was in the list exactly 24 times. If two of the ten had been twins whom nobody can tell apart, some crews would have come back more often than others. Then 5,040 : 24 would not be the answer. On Friday, when the captains sit down at their table, somebody will remember that.
-
-## On the landing
-
-Oliver could not lift his arms in the evening. He had rowed four times, and he had eighty more before him. Alice put the walnuts into his mouth, one after the other, and he counted them in there.
-
-"Yesterday it all depended on the order," he said. "And today it doesn't. How do I know what it'll be tomorrow?"
-
-"You ask who is looking," said Alice.
-
-Professor Abel had the old book on his knees. "Twenty signals," he said. "I've been wondering who wrote it. People say that he couldn't count. But he counted quite correctly. He laid three flags on a heap and asked which ones they were. It's only that nobody can hoist a heap."
-
-The pilot was sitting with them and warming her feet on the cat. She had brought ships into this harbour for thirty years. Alice showed her the page with the small striped flag. The pilot held it near the lamp, and then a little farther away.
-
-"I know every flag there is," she said. "I've never seen that one hoisted."
-
-"Then it was never needed," said Oliver.
-
-"Or somebody has always hoped that it wouldn't be," said the professor.
-
-Under the lamp at the sewing room, three children sat on the steps with an empty paper bag. One was tall, one was middle-sized and one was small. They were not speaking to each other.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · A city with 5,040 citizens**
-
-The number of Fendrisk's list has been famous for a long time. In the "Laws" of Plato three men plan a new city, and one of them, a man from Athens, says how large it shall be: "The number of our citizens shall be 5040." This, he says, "will be a convenient number". He explains it too. 5040 "can be divided by exactly fifty-nine divisors, and ten of these proceed without interval from one to ten". So one can share out land, taxes and work evenly, whether for two groups, for seven or for nine. Every legislator, he says, ought to know "so much arithmetic as to be able to tell what number is most likely to be useful to all cities".
-
-*Source: Plato, Laws, Book V, translated by Benjamin Jowett, Project Gutenberg.*
-:::
-
-::: card
-**Where the word comes from · A crew is something that grows**
-
-In the Middle Ages the English word *creue* did not mean the people on a ship. It meant soldiers who came to help other soldiers, so that there were more of them. The word came from Old French, where it meant "increase". Behind it stands the Latin word *crescere*, "to grow". Two other English words have the same root. A *crescent* is a thin moon, and by its name it is "growing". And a *recruit* comes from a French word for "to grow again", and an army grows again when new people come.
-
-*Source: The American Heritage Dictionary of the English Language, fifth edition, the entries "crew", "crescent" and "recruit".*
-:::
-
-::: links
-**Next tale:** 2.3, *Sweets, and Matchsticks between Them*, where seven sweets are all alike, and three children are not.
-
-**Look back:** 2.1, *Red over Blue Is Not Blue over Red*. There the order was everything.
-
-**A postcard from the station S21** (Counting and Probability): *"Dear Alice, we threw two dice and wrote down 21 results, without the order. But a double one came only half as often as a one with a two. Somebody does look at the seats here. Edmund & Sons, The Masked Ball."*
-
-**In the Math3 Handbook:** D1, section 2.2, the definition `def:combination`, the theorem `thm:count-combinations`, the examples `ex:sel-committees` and `ex:sel-complement-subsets`, and the pitfall `pit:sel-order-or-not`.
-:::
+*Source: Plato, Laws, Book V, translated by Benjamin Jowett, Project Gutenberg, book 1750.*

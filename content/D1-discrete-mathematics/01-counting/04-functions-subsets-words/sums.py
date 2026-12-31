@@ -1,57 +1,36 @@
-"""Every number of D1 1.4 that a reader can check. A handful is a set of nails, and the list of the afternoon is made by doubling."""
-from datetime import date, timedelta
-from itertools import permutations, product
-from math import comb
+"""The numbers of D1 1.4: handfuls of nails, words of 0 and 1, and nails that are sorted into tins."""
+from itertools import chain, combinations, product
 
-NAILS = ('long', 'tack', 'bent', 'rusty', 'brass', 'square', 'headless', 'ring', 'twisted', 'fat')
-assert len(set(NAILS)) == 10
+NAILS, TINS = 10, 3
+SECONDS = 10                    # for one handful on the bench
+HAND = (2, 5, 6, 9)             # the handful of Alice
 
-tries = len(list(product(range(10), repeat=3)))              # the lock: 000 to 999, one number in each second
-assert tries == 10**3 == 1000 and divmod(tries, 60) == (16, 40) and 3**10 == 59049
 
-# the morning: from nine to twelve, 20 seconds for each line
-lines = 3 * 3600 // 20
-assert lines == 540
-ones, twos, threes = (list(permutations(range(10), k)) for k in (1, 2, 3))
-written = (ones + twos + threes)[:lines]
-assert (len(ones), len(twos), len(threes)) == (10, 90, 720) and lines - 100 == 440
-assert len({frozenset(p) for p in twos}) == 45 and all(sum(set(q) == set(p) for q in threes) == 6 for p in threes[:20])
-assert len({frozenset(p) for p in written}) == 171 == 10 + 45 + 116
+def handfuls(n):
+    """All handfuls of the nails 1 to n, made one size after the other, without any word."""
+    return [set(c) for c in chain.from_iterable(combinations(range(1, n + 1), k) for k in range(n + 1))]
 
-# the afternoon: each new nail doubles the list
-the_list = [frozenset()]
-sizes = []
-for nail in NAILS:
-    the_list += [old | {nail} for old in the_list]
-    sizes.append(len(the_list))
-assert sizes == [2, 4, 8, 16, 32, 64, 128, 256, 512, 1024] and len(set(the_list)) == 2**10 == sum(comb(10, k) for k in range(11))
-start, ten_to_five, supper = 14 * 3600, 14 * 3600 + 512 * 20, 18 * 3600
-assert divmod(ten_to_five - 16 * 3600, 60) == (50, 40)       # nine nails are done at ten to five
-done = (supper - start) // 20
-assert done == 720 and 1024 - done == 304 and 1024 / 32 == 32 and done / 32 == 22.5
-end = start + 1024 * 20
-assert divmod(end - 19 * 3600, 60) == (41, 20)               # the last line would come at 19:41
-assert sum(sizes[:9]) == 1022 and 512 == 1 + sum(2**k for k in range(9))
 
-shelf = frozenset(('long', 'brass', 'twisted', 'fat'))       # what Brennisk takes for the shelf
-assert the_list.index(shelf) + 1 == 786 > done
-assert [n in shelf for n in NAILS] == [True, False, False, False, True, False, False, False, True, True]
+def word(hand, n):
+    return ''.join('1' if i in hand else '0' for i in range(1, n + 1))
 
-both = 2**20
-assert both == 1024 * 1024 == 1_048_576
-days = both * 20 / 86400
-assert 242 < days < 243 and date(2026, 8, 6) + timedelta(days=int(days)) == date(2027, 4, 5)       # from August to April
 
-assert 6**4 == 1296 and 6**3 == 216                          # puzzle 1
-assert 2**9 == 512 and 1024 - 1 - 10 == 1013                 # puzzle 2
-assert 3**6 == 729 != 6**3                                   # puzzle 3: six letters, three boxes
-
-CARDS = [[n for n in range(32) if n >> k & 1] for k in range(5)]                                   # the play and the experiment
-assert all(len(c) == 16 for c in CARDS) and [min(c) for c in CARDS] == [1, 2, 4, 8, 16]
-assert len({tuple(n in c for c in CARDS) for n in range(32)}) == 32
-assert [n in c for c in CARDS for n in (19,)] == [True, True, False, False, True] and 1 + 2 + 16 == 19
-assert sum(2**k for k in range(10)) == 1023                  # ten fingers
-
-assert 2**6 == 64 == 1 + 63                                  # card: Braille
-toppings = sum(comb(11, k) for k in range(6))                # card: a pizza with up to five of eleven toppings
-assert toppings == 1024 and toppings**2 == 1_048_576 and comb(1024, 2) + 1024 == 524_800
+if __name__ == '__main__':
+    assert [len(handfuls(n)) for n in range(NAILS + 1)] == [1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024]
+    assert sorted(word(h, 3) for h in handfuls(3)) == [f'{k:03b}' for k in range(8)]
+    assert word(HAND, NAILS) == '0100110010' and len({word(h, NAILS) for h in handfuls(NAILS)}) == 2 ** 10
+    # an extra nail doubles: the handfuls of three nails without nail 3 are the handfuls of two nails
+    assert [h for h in handfuls(3) if 3 not in h] == handfuls(2) and sum(3 in h for h in handfuls(3)) == 4
+    # the time
+    s = 2 ** 10 * SECONDS
+    assert s == 10240 == 2 * 3600 + 50 * 60 + 40
+    assert 2 ** 30 == 1_073_741_824 and round(2 ** 30 * SECONDS / (365.25 * 86400)) == 340
+    # two answers are given: nail 1 in, nail 2 out
+    assert sum(1 in h and 2 not in h for h in handfuls(NAILS)) == 2 ** 8 == 256
+    # tins
+    assert [len(list(product(range(TINS), repeat=n))) for n in (1, 2, 3, 10)] == [3, 9, 27, 59049]
+    assert 10 ** 3 == 1000 and 10 * 10 == 100
+    # questions
+    assert 2 ** 6 == 64 and 4 ** 3 == 64 and 3 ** 4 == 81 and 2 ** 10 - 1 == 1023
+    assert sum(len(h) == 1 for h in handfuls(NAILS)) == 10 and 1024 - 1 - 10 == 1013 == sum(len(h) > 1 for h in handfuls(NAILS))
+    assert sum(2 ** k for k in range(1, 5)) == 30 and sum(2 ** k for k in range(1, 4)) == 14
