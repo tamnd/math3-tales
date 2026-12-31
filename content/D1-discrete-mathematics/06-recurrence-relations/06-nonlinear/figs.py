@@ -1,111 +1,159 @@
-"""The pictures of D1 6.6: the folded rope, the square of twenty-five beams, and the walk that sings."""
-from kit import GOLD, INK, RED, SKIN, WOOD, cat, line, person, save, text
+"""The pictures of D1 6.6, drawn from the pages, the bucket, the sorted stones and the slab of sums.py."""
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import DIGITS, PAGE, slab
 
-OIL, HEMP, WALL, GRASS, EARTH, SKY, DARK, SLATE, OAK = '#d8b13c', '#b8955a', '#efe4cc', '#b9cc9c', '#8a6a4a', '#e6f1f5', '#4f3a27', '#8f9ba6', '#5f4326'
-PLANK = {1: '#f0d9ae', 2: '#e2bf87', 4: '#cda468', 8: '#b48850', 16: '#97703f', 32: '#7f5c33'}
-TUNE = (8, 4, 2, 1, 1, 16)
-
-
-def saw(n):
-    return [(n,)] + ([] if n == 1 else [a+b for a in saw(n//2) for b in saw(n//2)])
-
-
-def beam(p, x, y, u, h):
-    """The planks p, one after the other; u is the length of one step."""
-    g = ''
-    for k in p:
-        g += f'<rect x="{x+.9:.1f}" y="{y}" width="{k*u-1.8:.1f}" height="{h}" rx="{min(3, h/6):.1f}" fill="{PLANK[k]}" stroke="{INK}" stroke-width="1.5"/>'
-        x += k*u
-    return g
-
-
-def lommisk(x, y, s=1.0, look=1):
-    """The head of the laundry. The basket hides her face."""
-    g = person(('clara', dict(h=126, coat='#5f86a8', hair='#5a4632')), 0, 0, 1, 1, 6)
-    pile = ''.join(f'<path d="M{16+i%2*3} {-92-i*13} q26 {-9-i%3*2} 56 0 q5 7 0 13 q-28 5 -56 0 q-5 -7 0 -13 Z" fill="{c}" stroke="{INK}" stroke-width="1.2"/>' for i, c in enumerate(('#fff', '#dfe9f0', '#fff', '#f3e3c4', '#fff', '#d9e4ec')))
-    basket = f'<path d="M10 -96 H80 L72 -52 H18 Z" fill="#c9a06a" stroke="{INK}" stroke-width="2"/><path d="M12 -84 H78 M14 -72 H76 M16 -62 H74" stroke="#8a6436" stroke-width="2"/><path d="M8 -96 H82" stroke="#8a6436" stroke-width="6" stroke-linecap="round"/>'
-    return f'<g transform="translate({x} {y}) scale({s*look} {s})">{g}{pile}{basket}<circle cx="42" cy="-72" r="5" fill="{SKIN}"/></g>'
-
-
-def clerk(x, y, s=1.0, look=1):
-    """The clerk who signs for the mayor, with a form."""
-    return person(('edmund', dict(h=128, coat='#2b2a2e', hair='#b9a27a')), x, y, s, look, -10) + f'<g transform="translate({x} {y}) scale({s*look} {s})"><rect x="0" y="-84" width="13" height="66" fill="#2b2a2e"/><path d="M-13 -86 L12 -34" stroke="{GOLD}" stroke-width="4"/><rect x="38" y="-98" width="26" height="34" rx="2" fill="#fff" stroke="{INK}" stroke-width="1.3" transform="rotate(8 50 -80)"/><path d="M43 -86 H59 M43 -79 H59" stroke="{INK}" stroke-width="1.4"/></g>'
-
-
-def rabbit(x, y, s=1.0, c='#8a6a4c', look=1):
-    """A sitting rabbit; (x, y) is the middle of its base."""
-    g = f'<path d="M3 -33 C-2 -54 4 -60 7 -57 C11 -50 10 -40 9 -32 Z M10 -32 C10 -52 17 -58 20 -54 C22 -46 17 -36 15 -30 Z" fill="{c}" stroke="{INK}" stroke-width="1.2"/><circle cx="-19" cy="-7" r="6.5" fill="#fff" stroke="{INK}" stroke-width="1"/>'
-    g += f'<path d="M-17 0 C-24 -18 -10 -30 2 -25 C10 -18 13 -8 12 0 Z" fill="{c}" stroke="{INK}" stroke-width="1.2"/><circle cx="11" cy="-26" r="10.5" fill="{c}" stroke="{INK}" stroke-width="1.2"/><path d="M4 0 h11 M-14 0 h13" stroke="{INK}" stroke-width="2.4" stroke-linecap="round"/><circle cx="14" cy="-28" r="1.8" fill="{INK}"/><circle cx="21" cy="-25" r="1.8" fill="#d98a8a"/>'
-    return f'<g transform="translate({x:.1f} {y:.1f}) scale({s*look} {s})">{g}</g>'
+STONE = {'g': '#e4e0d8', 'b': '#7fa8cc'}
+WARM = '#f0b98a'
+TEXT = {
+    'en': dict(
+        cover='cover: 2 paths', one='page 1: 4 paths', two='page 2: 16 paths, and one of them', half='a path of page 1', paths='paths', stones='stones', squared='squared', twice='doubled',
+        yard='the wall of the yard, 25 metres', next='the next houses', page='page', digits='digits', litre=['1 litre', '2 litres', '3 litres', '4 litres'], evening='evening', paint='paint', water='water',
+        rounds=['single stones', 'rows of two', 'rows of four', 'one row of eight'], whole='whole', halves='in halves: 2 · 2 ways', ways='1 + 4 = 5 ways',
+        road=[('Each page squares', '2, 4, 16, 256'), ('The tricks fail', 'no power, no mixture'), ('Count the stones', 'they only double'),
+              ('Two more names', 'litres, one stone'), ('One more', 'no trick found'), ('Two fences', 'and then one climbs')],
+        titles=['Two single squares; four strips of two squares; one strip of four squares, cut in the middle into two strips of page 1',
+                'Two lines. Stones 1, 2, 4, 8 with the word doubled, and above them the paths 2, 4, 16, 256 with the word squared',
+                'Four bars of 7.8, 15.5, 30.9 and 61.7 metres. The wall of the yard ends at 25 metres',
+                'Four buckets with 1, 2, 3 and 4 litres. In each of them one litre is paint',
+                'Four rows of eight numbered stones: 6 3 8 1 7 4 2 5, then ordered in pairs, in fours, and as one row from 1 to 8',
+                'A slab of four metres: whole, or in two halves, where each half is whole or cut: five ways',
+                'Six steps: squaring, tricks that fail, counting stones, two more new names, one more, two fences']),
+    'vi': dict(
+        cover='bìa: 2 lối', one='trang 1: 4 lối', two='trang 2: 16 lối, đây là một lối', half='một lối của trang 1', paths='số lối', stones='số viên', squared='bình phương', twice='gấp đôi',
+        yard='tường sân, 25 mét', next='các nhà bên cạnh', page='trang', digits='chữ số', litre=['1 lít', '2 lít', '3 lít', '4 lít'], evening='tối', paint='sơn', water='nước',
+        rounds=['từng viên một', 'dãy hai viên', 'dãy bốn viên', 'một dãy tám viên'], whole='để nguyên', halves='cắt đôi: 2 · 2 cách', ways='1 + 4 = 5 cách',
+        road=[('Mỗi trang bình phương', '2, 4, 16, 256'), ('Các mẹo đều hỏng', 'lũy thừa, trộn dãy'), ('Đếm số viên', 'chỉ gấp đôi'),
+              ('Hai cái tên nữa', 'số lít, một viên'), ('Thêm có một', 'không tìm ra mẹo'), ('Hai hàng rào', 'rồi thì trèo')],
+        titles=['Hai ô vuông đơn; bốn dải hai ô; một dải bốn ô, cắt ở giữa thành hai dải của trang 1',
+                'Hai dòng. Số viên 1, 2, 4, 8 kèm chữ gấp đôi, phía trên là số lối 2, 4, 16, 256 kèm chữ bình phương',
+                'Bốn thanh dài 7,8; 15,5; 30,9 và 61,7 mét. Tường sân hết ở mét thứ 25',
+                'Bốn chiếc thùng có 1, 2, 3 và 4 lít. Thùng nào cũng có một lít sơn',
+                'Bốn dãy tám viên đá có số: 6 3 8 1 7 4 2 5, rồi đúng thứ tự từng đôi, từng bốn viên, và cả dãy từ 1 đến 8',
+                'Phiến đá bốn mét: để nguyên, hoặc cắt làm hai nửa, mỗi nửa để nguyên hoặc cắt: năm cách',
+                'Sáu chặng: bình phương, các mẹo hỏng, đếm số viên, hai cái tên nữa, thêm một, hai hàng rào']),
+}
 
 
-def brennisk(x, y, s=1.0, look=1, arm=None):
-    """The bridge master in oilskins, with a rope as a belt, the hammer in it and the seal of the ropemaker at the end."""
-    g = person(('clara', dict(h=112, coat=OIL, hair='#7b4b2a')), x, y, s, look, arm)
-    hat = f'<path d="M-19 -100 C-22 -132 15 -130 16 -101 L25 -96 C10 -99 -14 -98 -27 -91 Z" fill="{OIL}" stroke="{INK}" stroke-width="1.3" stroke-linejoin="round"/>'
-    coat = f'<path d="M-2 -62 L13 -62 L16 -16 L-7 -16 Z" fill="{OIL}"/><path d="M3 -74 L4 -17" stroke="{INK}" stroke-width="1.1"/>'
-    hammer = '<path d="M-10 -52 L-14 -24" stroke="#8a6a48" stroke-width="4" stroke-linecap="round"/><rect x="-18" y="-58" width="17" height="8" rx="2" fill="#6b7280"/>'
-    belt = f'<path d="M-14 -44 H15 M9 -44 C12 -36 9 -32 12 -26" stroke="{HEMP}" stroke-width="5" fill="none"/><path d="M-14 -44 H15" stroke="#8a6a3c" stroke-width="5" stroke-dasharray="1.5 4"/><circle cx="12" cy="-22" r="6" fill="{RED}" stroke="{INK}"/>'
-    front = person(('clara', dict(h=112, coat=OIL, hair='#7b4b2a')), 0, 0, 1, 1, arm)
-    a = front[front.index('<line x1="7" y1="-70.0"'):front.index('<circle cx="0"')]
-    return g + f'<g transform="translate({x} {y}) scale({s*look} {s})">{coat}{hammer}{belt}{a}{hat}</g>'
+def strip(s, x, y, colours, k=34):
+    for i, c in enumerate(colours):
+        s.rect(x + i * k, y, k - 2, k - 2, STONE[c], INK, 1.4, r=4)
 
 
-if __name__ == '__main__':
-    # ---- 1: the folded rope, and the five patterns of four steps
-    b = ['<rect width="800" height="470" fill="#fffdf7"/>', f'<rect y="238" width="800" height="14" fill="{GRASS}"/>']
-    X, W, Y = 200, 400, 150
-    b += [brennisk(124, 244, 1.3, 1, -4), person(('edmund', dict(coat='#4a5560')), 700, 244, 1.3, -1, -20)]
-    b += [f'<path d="M{X+40} 240 L{X+56} {Y+24} L{X+72} 240 M{X+W-72} 240 L{X+W-56} {Y+24} L{X+W-40} 240" fill="none" stroke="{OAK}" stroke-width="8" stroke-linejoin="round"/>']
-    b += [f'<rect x="{X}" y="{Y}" width="{W}" height="24" rx="3" fill="{PLANK[4]}" stroke="{INK}" stroke-width="2"/><path d="M{X+20} {Y+9} H{X+170} M{X+230} {Y+14} H{X+380}" stroke="#a77d44" stroke-width="1.5"/>']
-    b += [f'<path d="M{X} {Y-10} H{X+W/2-14} a9 9 0 0 0 0 -18 H{X}" fill="none" stroke="#8a6a3c" stroke-width="8" stroke-linecap="round"/><path d="M{X} {Y-10} H{X+W/2-14} a9 9 0 0 0 0 -18 H{X}" fill="none" stroke="{HEMP}" stroke-width="5" stroke-linecap="round" stroke-dasharray="7 3"/>']
-    b += [line(X+W/2, Y-46, X+W/2, Y+34, RED, 3.4, 'stroke-dasharray="9 5"')]
-    b += [f'<path d="M658 160 v10" stroke="{INK}" stroke-width="2"/><rect x="647" y="170" width="22" height="28" rx="4" fill="#f4d67a" stroke="{INK}" stroke-width="2"/>']
-    p, u = saw(4), 54
-    for i, q in enumerate(p):
-        x, y = [(292, 282), (150, 346), (434, 346), (150, 410), (434, 410)][i]
-        b += [beam(q, x, y, u, 34)]
-    save('6-saw.svg', 800, 470, b, 'Brennisk stands beside a long plank on two trestles. A rope lies on it, folded once, and a red line at the fold shows the middle. Edmund holds a lamp. Below are the five patterns of a beam of four steps: whole, two halves, and the three in which one half or both are cut again')
+def cover(t, num):
+    s = Sheet(700, 262)
+    s.text(90, 30, t['cover'], bold=True)
+    strip(s, 50, 50, 'g')
+    strip(s, 98, 50, 'b')
+    s.text(420, 30, t['one'], bold=True)
+    for i, c in enumerate(('gg', 'gb', 'bg', 'bb')):
+        strip(s, 262 + i * 84, 50, c)
+    s.text(350, 138, t['two'], bold=True)
+    strip(s, 250, 158, 'gb', 48)
+    strip(s, 354, 158, 'bb', 48)
+    s.line(349, 148, 349, 216, ORANGE, 4)
+    s.text(238, 188, t['half'], at='end')
+    s.text(462, 188, t['half'], at='start')
+    s.text(350, 244, f'4 · 4 = {PAGE[2]}')
+    return s
 
-    # ---- 2: five times five and one more
-    b, u, h = ['<rect width="800" height="470" fill="#fffdf7"/>'], 15.5, 22
-    X0, Y0, DX, DY = 160, 76, 126, 58
-    for j, q in enumerate(p):
-        b += [f'<rect x="{X0+j*DX}" y="14" width="{DX}" height="48" fill="#e3edf4"/>', beam(q, X0+j*DX+(DX-4*u)/2, 27, u, h), f'<rect x="40" y="{Y0+j*DY}" width="106" height="{DY}" fill="#f7e6df"/>', beam(q, 40+(106-4*u)/2, Y0+j*DY+(DY-h)/2, u, h)]
-    v = 14
-    for i, q in enumerate(p):
-        for j, r in enumerate(p):
-            x, y = X0+j*DX, Y0+i*DY
-            b += [f'<rect x="{x}" y="{y}" width="{DX}" height="{DY}" fill="#fff" stroke="#cfc6b2" stroke-width="1.5"/>', beam(q+r, x+(DX-8*v)/2, y+(DY-h)/2, v, h), line(x+DX/2, y+10, x+DX/2, y+DY-10, RED, 2.6)]
-    y = Y0+5*DY+30
-    b += [text(300, y+32, '5 · 5', 32), text(372, y+32, '+', 32), beam((8,), 404, y+8, v, 28), text(560, y+32, '= 26', 32, RED)]
-    save('6-square.svg', 800, 470, b, 'A square with five rows and five columns. Each row has one of the five patterns for the left half, each column one for the right half, and each field shows the beam that they make together. Under the square stands: five times five plus one uncut beam is 26')
 
-    # ---- 3: the walk
-    G, B = 300, 262
-    b = [f'<rect width="800" height="480" fill="{SKY}"/><rect y="{G}" width="800" height="{480-G}" fill="{EARTH}"/><rect y="{G-5}" width="800" height="13" fill="{GRASS}"/>']
-    b += [f'<rect x="716" y="40" width="84" height="{G-40}" fill="{WALL}" stroke="{INK}" stroke-width="2"/><rect x="734" y="{G-160}" width="60" height="144" fill="#5f86a8" stroke="{INK}" stroke-width="2"/><circle cx="745" cy="{G-84}" r="4.5" fill="{GOLD}"/>']
-    b += [f'<path d="M716 62 C520 92 240 84 0 40" fill="none" stroke="{INK}" stroke-width="2.4"/><circle cx="716" cy="62" r="5" fill="{INK}"/>']
-    cloth = [(60, 51, '#fff'), (134, 61, '#dfe9f0'), (392, 80, '#fff'), (560, 77, '#f3e3c4')]
-    b += [f'<path d="M{x} {y} h46 v46 q-23 8 -46 0 Z" fill="{c}" stroke="{INK}" stroke-width="1.4"/><path d="M{x+6} {y-6} v11 M{x+40} {y-6} v11" stroke="{WOOD}" stroke-width="4" stroke-linecap="round"/>' for x, y, c in cloth]
-    rooms = [(120, 392, 60, 34), (300, 412, 62, 34), (478, 392, 60, 34), (650, 412, 60, 34)]
-    b += [f'<path d="M120 392 L300 412 L478 392 L650 412" fill="none" stroke="{DARK}" stroke-width="24"/>', f'<path d="M478 392 C500 340 520 330 520 {G-4}" fill="none" stroke="{DARK}" stroke-width="22"/>']
-    b += [f'<ellipse cx="{x}" cy="{y}" rx="{rx}" ry="{ry}" fill="{DARK}"/>' for x, y, rx, ry in rooms]
-    b += [rabbit(106, 416, .8), rabbit(146, 416, .55, '#e6d3b5', -1), rabbit(290, 436, .8, '#b08a62'), rabbit(330, 436, .7, '#8a6a4c', -1), rabbit(468, 416, .8, '#8a6a4c'), rabbit(504, 416, .55, '#e6d3b5', -1), rabbit(640, 436, .8, '#b08a62'), rabbit(678, 436, .55, '#e6d3b5', -1)]
-    X, u = 60, 19.2
-    b += [f'<rect x="0" y="{B+13}" width="{X+14}" height="{G-B-8}" fill="{SLATE}" stroke="{INK}" stroke-width="2"/><path d="M{X+32*u-14} {G+6} V{B+24} H716 V{G+6} Z" fill="{SLATE}" stroke="{INK}" stroke-width="2"/>']
-    b += [f'<rect x="{X-6}" y="{B+11}" width="{32*u+12}" height="13" fill="{PLANK[32]}" stroke="{INK}" stroke-width="1.8"/>']
-    x = X
-    for k in (0, *TUNE):
-        x += k*u
-        b += [f'<rect x="{x-5:.1f}" y="{B+4}" width="10" height="8" fill="{OAK}"/>']
-    b += [beam(TUNE, X, B-6, u, 11)]
-    b += [person(('edmund', dict(coat='#4a5560')), 690, B+20, 1.12, -1), person('oliver', 634, B-6, 1.02, -1), person('alice', 584, B-6, 1.02, -1), lommisk(238, B-6, 1.08, 1), clerk(34, B+12, 1.1, 1), cat(424, B-6, .8)]
-    for x, y, s, c in ((330, 214, 26, INK), (356, 196, 22, INK), (386, 172, 18, INK)):
-        b += [f'<ellipse cx="{x}" cy="{y}" rx="{s*.28:.1f}" ry="{s*.2:.1f}" fill="{c}" transform="rotate(-18 {x} {y})"/><path d="M{x+s*.25:.1f} {y-2} V{y-s*1.2:.1f} q{s*.4:.0f} 4 {s*.3:.0f} {s*.5:.0f}" fill="none" stroke="{c}" stroke-width="2.4"/>']
-    save('6-walk.svg', 800, 480, b, 'The yard of the laundry, cut open. A beam lies from the kerb on the left to the old doorstep on the right, with planks of 8, 4, 2, 1, 1 and 16 steps on it. Lommisk walks over it behind her basket, and notes rise from the planks. The clerk stands at the lane, the cat sits on the planks, and Alice, Oliver and Edmund wait at the door. Rabbits listen in their rooms below. Over the yard runs a washing line that leaves the picture')
+def twice(t, num):
+    s = Sheet(700, 226)
+    for y, name in ((56, t['paths']), (170, t['stones'])):
+        s.text(24, y + 6, name, at='start', bold=True)
+    for i in range(4):
+        x = 150 + i * 150
+        s.dot(x, 56, WARM, 29)
+        s.text(x, 63, str(PAGE[i]), size=20, bold=True)
+        s.dot(x, 170, STONE['b'], 25)
+        s.text(x, 177, str(2**i), size=20, bold=True)
+        s.line(x, 142, x, 90, GREY, 2, '5 4')
+        if i < 3:
+            s.arrow(x + 33, 56, x + 116, 56, ORANGE)
+            s.text(x + 75, 34, t['squared'], size=14)
+            s.arrow(x + 33, 170, x + 116, 170, BLUE)
+            s.text(x + 75, 194, t['twice'], size=14)
+    return s
 
-    # ---- the play, before it starts
-    b = ['<rect width="420" height="150" fill="#fffdf7"/>', beam((4, 2, 1, 1), 34, 72, 44, 34), f'<rect x="28" y="110" width="364" height="13" fill="{PLANK[32]}" stroke="{INK}" stroke-width="1.6"/>']
-    b += [line(210, 34, 210, 132, RED, 3, 'stroke-dasharray="8 5"'), f'<path d="M226 58 L330 24 l4 12 L230 64 Z" fill="#c9d2d8" stroke="{INK}" stroke-width="1.6"/><path d="M330 20 q26 -8 24 12 q-6 12 -20 6 Z" fill="{WOOD}" stroke="{INK}" stroke-width="1.6"/>']
-    save('play-still.svg', 420, 150, b, 'A beam with planks of four, two, one and one step. A saw lies over a dashed red line in the middle')
+
+def wall(t, num):
+    s, k, x0 = Sheet(700, 292), 8.4, 128
+    end = x0 + 25 * k
+    s.rect(x0, 40, 25 * k, 200, '#f3ede1', None)
+    s.text((x0 + end) / 2, 28, t['yard'], size=15)
+    s.text(end + 160, 28, t['next'], size=15)
+    for i, n in enumerate(range(8, 12)):
+        y, w = 56 + i * 46, DIGITS[n] * .1 * k
+        s.text(x0 - 12, y + 21, f"{t['page']} {n}", at='end')
+        s.rect(x0, y, min(w, 25 * k), 30, STONE['b'], INK, 1.3)
+        if w > 25 * k:
+            s.rect(end, y, w - 25 * k, 30, WARM, INK, 1.3)
+        s.text(x0 + (w if n == 8 else 0) + 10, y + 21, f"{DIGITS[n]} {t['digits']}", at='start', size=15)
+    s.line(end, 40, end, 244, ORANGE, 4)
+    for v in (0, 25, 50):
+        s.text(x0 + v * k, 270, f'{v} m')
+    return s
+
+
+def bucket(t, num):
+    s, k = Sheet(700, 258), 40
+    for i in range(4):
+        x, top = 60 + i * 160, 196 - (i + 1) * k
+        s.rect(x, 196 - k, 100, k, ORANGE, None)
+        s.text(x + 50, 196 - k / 2 + 6, t['paint'], colour='#ffffff', bold=True)
+        for j in range(i):
+            s.rect(x, 196 - (j + 2) * k, 100, k, STONE['b'] if j % 2 else '#a9c6e4', None)
+            s.text(x + 50, 196 - (j + 1.5) * k + 6, t['water'], size=15)
+        s.line(x, 22, x, 196, INK, 3)
+        s.line(x + 100, 22, x + 100, 196, INK, 3)
+        s.line(x - 1.5, 196, x + 101.5, 196, INK, 3)
+        s.line(x, top, x + 100, top, INK, 1.5)
+        s.text(x + 50, 222, t['litre'][i], bold=True)
+        s.text(x + 50, 244, f"{t['evening']} {i}", size=15)
+    return s
+
+
+def sorted_rows(t, num):
+    s, k, row = Sheet(700, 294), 52, [6, 3, 8, 1, 7, 4, 2, 5]
+    for r in range(4):
+        n, y = 2**r, 20 + r * 72
+        parts = [sorted(row[i:i + n]) for i in range(0, 8, n)]
+        s.text(20, y + 27, t['rounds'][r], at='start')
+        for p, part in enumerate(parts):
+            for i, v in enumerate(part):
+                x = 190 + (p * n + i) * (k + 6) + (0 if n == 8 else 4 * p * (n > 1))
+                s.rect(x, y, k, 40, SAND if r == 0 else STONE['b'] if p % 2 else WARM, INK, 1.4, r=4)
+                s.text(x + k / 2, y + 27, str(v), size=19, bold=True)
+        if r < 3:
+            s.arrow(420, y + 45, 420, y + 67, GREY)
+    return s
+
+
+def cuts(t, num):
+    s, k = Sheet(700, 262), 52
+    ways = sorted(slab(4), key=lambda p: (len(p), p))
+    places = [(40, 60)] + [(400, 40 + i * 48) for i in range(4)]
+    for (x, y), way in zip(places, ways, strict=True):
+        for part in way:
+            s.rect(x, y, part * k - 3, 34, WARM if part == 4 else STONE['b'] if part == 2 else STONE['g'], INK, 1.5, r=4)
+            s.text(x + part * k / 2 - 1, y + 23, str(part))
+            x += part * k
+    s.text(40 + 2 * k, 26, t['whole'], bold=True)
+    s.text(400 + 2 * k, 26, t['halves'], bold=True)
+    s.line(400 + 2 * k - 1.5, 34, 400 + 2 * k - 1.5, 222, ORANGE, 2.5, '6 4')
+    s.text(40 + 2 * k, 170, t['ways'], size=20)
+    return s
+
+
+def the_road(t, num):
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for i, picture in enumerate((cover, twice, wall, bucket, sorted_rows, cuts, the_road)):
+        picture(t, num).save(f'{i + 1:02d}', lang, t['titles'][i])
+
+
+both(draw, TEXT)

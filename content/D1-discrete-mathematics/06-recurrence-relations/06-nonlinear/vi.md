@@ -1,245 +1,172 @@
 ---
 title: Quy tắc chạy mất dạng
+form: 2
+quote: "Tôi chỉ xin một cuốn mẫu nho nhỏ. Ông ấy hỏi lại cửa nhà tôi rộng bao nhiêu."
+by: "Vị khách đầu tiên đặt mua cuốn sách mẫu lối đi"
 ---
 
-::: sofar
-**Chuyện đã qua.** Những viên đá của lối đi đến hiệu giặt nằm dưới một cái hố, và đất quanh hố toàn là phòng khách của thỏ. Đất ấy không đỡ nổi một viên đá nào, mà ông Edmund thì không chịu đuổi thỏ đi. Trong tờ khai của tòa thị chính có một con số tốt, 3.524.578, nhưng nó tính cho đá. Bây giờ là ba giờ mười lăm chiều thứ Sáu. Trưa mai lối đi phải xong, và bà Brennisk vừa bảo bà từng bắc những cái dài hơn, mà bên dưới là nước.
+Cuốn mẫu nào cũng phải có bìa, và ông thợ lát đường bắt đầu từ cái bìa, vì đó là phần dễ. Ông đã quyết không bao giờ đếm lối đi cho Tòa Thị chính nữa. Từ nay khách cứ mở sách ra, trong sách có đủ mọi lối, thích lối nào thì lấy ngón tay chỉ vào.
+
+Cuốn sách vẽ các lối đi lát bằng viên vuông dài một mét, có viên xám và viên xanh. (Bác thợ sơn lại vừa trèo qua tường.) Ở bìa là những lối chỉ có một viên, có hai lối như thế. Sang mỗi trang, lối đi dài gấp đôi trang trước: trang 1 có các lối hai viên, trang 2 bốn viên, trang 3 tám viên. Ông thợ định làm mười trang cho tròn.
+
+Ông cũng có sẵn một quy tắc để làm. Lấy một lối bất kỳ ở trang mới, cắt ở giữa. Mỗi nửa là một lối của trang trước. Nửa đầu lấy lối nào cũng được, nửa sau cũng lấy lối nào cũng được. Vậy nếu trang trước có $a$ lối thì trang mới có $a\cdot a$ lối. Gọi $a_n$ là số lối ở trang $n$, và coi bìa là trang 0:
+
+$$a_{n+1}=a_n^2,\qquad a_0=2.$$
+
+![Hình 1. Bìa, trang 1, và một lối của trang 2. Hai nửa của lối ấy đều lấy từ trang 1.](figs/01-vi.svg)
+
+Kết quả là 2, 4, 16, 256. Vẽ đến trang 3 thì ông hết mực. Trước khi mua thêm, ông muốn biết những trang sau còn bao nhiêu. Chuyện ấy thì bây giờ đã có mẹo.
+
+## Ba mẹo đều hỏng
+
+Oliver đoán một lũy thừa. Với các lũy thừa của $r$, đi từ chỗ này sang chỗ kế tiếp lúc nào cũng nhân với cùng một số. Còn ở đây thì nhân với 2, rồi với 4, rồi với 16, nghĩa là lần nào cũng nhân với chính số đang có. Chẳng số $r$ nào theo kịp.
+
+Cậu bèn thử trộn. Trong hầm nhà bác thợ sơn còn một thùng màu cam. Có ba màu thì bìa có 3 lối, trang 1 có 9 lối, trang 2 có 81 lối. Dãy này theo đúng quy tắc cũ. Oliver cộng hai dãy, chỗ nào vào chỗ nấy, như cậu vẫn làm từ hồi những viên đá sơn màu, và được 5, 13, 97. Nhưng quy tắc đòi bình phương, mà $5^2$ là 25, đâu phải 13. Bình phương của một tổng lớn hơn tổng các bình phương. Ở đây thiếu mất $2\cdot2\cdot3=12$. Trước kia trộn được là vì các số đứng trước chỉ bị nhân với những số cố định rồi cộng lại. Quy tắc có bình phương thì làm việc khác.
+
+Còn phần thêm để mà bớt đi thì ở đây chẳng có.
+
+Alice không tìm mẹo thứ tư. Cô đếm một thứ khác. Ông thợ đếm lối, nhưng mỗi lối lại có số viên của mình: ở bìa là 1 viên, rồi 2, 4, 8, 16. Số viên chỉ gấp đôi. Mà gấp đôi thì chẳng cần mẹo gì, trang $n$ có những lối dài $2^n$ viên. Mỗi viên có hai cách chọn màu, nên $k$ viên thì có $2^k$ lối. Ghép lại là
+
+$$a_n=2^{2^n}.$$
+
+Công thức này đọc từ trên xuống. Trước hết tính $2^n$, đó là số viên, rồi lấy 2 lũy thừa lên bằng ấy.
+
+| Trang | Số viên trong một lối | Số lối |
+|---:|---:|---:|
+| 0 | 1 | 2 |
+| 1 | 2 | 4 |
+| 2 | 4 | 16 |
+| 3 | 8 | 256 |
+| 4 | 16 | 65 536 |
+| 5 | 32 | 4 294 967 296 |
+
+Quy tắc vẫn là quy tắc cũ, chỉ tên gọi của các số là khác. Bình phương số $2^k$ thì được $2^k\cdot2^k=2^{2k}$. Vậy bình phương ở tầng trên cũng là gấp đôi ở tầng dưới.
+
+![Hình 2. Vẫn những trang ấy, đếm theo hai cách. Tầng dưới, số viên gấp đôi. Tầng trên, số lối bình phương lên.](figs/02-vi.svg)
+
+## Con số trên tường
+
+Ông thợ bỏ ý định vẽ. Nhưng cuốn sách thì ông không bỏ. Không cho khách xem được các lối thì ít ra cũng cho họ thấy có bao nhiêu lối. Ông định lấy phấn viết lên tường sân, mỗi chữ số rộng mười xăng-ti-mét. Tường dài hai mươi lăm mét, thế là thừa thãi. Con số của trang 5 chỉ chiếm một mét.
+
+Oliver lo việc nhân. Trang 8 có 78 chữ số, trang 9 có 155. Phép nhân cuối cùng mất của cậu hai ngày, và cậu không thích ai hỏi đến chuyện ấy. Kết quả là một số có 309 chữ số. Ông thợ viết từ trưa thứ Bảy cho đến lúc trời tối, lưng quay ra phố, cứ ba chữ số lại dịch chân sang phải một lần. Khi ngẩng lên thì ông đang đứng trước cửa bếp nhà bác thợ sơn. 59 chữ số cuối nằm trên tường nhà bên cạnh, viết ngang qua cả cửa sổ lẫn cửa ra vào, và bác thợ sơn đã bắt đầu tô màu cho chúng.
+
+![Hình 3. Số lối của các trang từ 8 đến 11, viết bằng phấn, mỗi chữ số rộng mười xăng-ti-mét. Tường sân hết ở mét thứ 25.](figs/03-vi.svg)
+
+::: {.verse}
+**Vị khách ở trang bìa**
+
+| Con hai ngồi ở trang bìa,
+| Nhỏ như hạt đậu, chẳng chia cho người.
+| Tự nhân mình đến lần mười,
+| Bò sang nhà cạnh, miệng cười nghênh ngang.
+| Cửa nhà, cửa sổ, cầu thang:
+| Thôi đừng nhân nữa, kẻo sang lò mì!
 :::
 
-Cái dầm dài ba mươi hai bước thì không biết rẽ. Phải một trăm người mới khiêng được nó qua thành phố, và đó chính là một trăm người đã xếp hàng hôm thứ Bảy.
+## Thêm hai cái tên mới
 
-"COI CHỪNG CỘT ĐÈN," ông Fendrisk đi đầu gọi to. "COI CHỪNG CỘT ĐÈN NỮA."
+Bác thợ sơn cũng có một dãy số riêng. Bác không nỡ đổ sơn đi, nhưng pha loãng thì được. Trong thùng lúc đầu có một lít sơn cam nguyên chất, và tối nào bác cũng đổ thêm một lít nước. Bác ghi vào sổ độ đậm, tức là số lít sơn nguyên chất trong một lít hỗn hợp. Quy tắc của bác là lấy độ đậm chia cho chính độ đậm cộng 1:
 
-Sáu giờ, cái dầm đã nằm trong sân hiệu giặt. Một đầu gác lên mép đường ngoài ngõ, đầu kia gác lên bậc cửa cũ. Ở giữa nó không chạm vào đâu cả. Bên dưới là cỏ, và dưới cỏ có ai đó đi từ phòng này sang phòng khác, ngước nhìn trần nhà.
+$$x_{n+1}=\frac{x_n}{1+x_n},\qquad x_0=1.$$
 
-"Chắc rồi," bà Brennisk nói. "Giờ phải lát ván lên trên, không thì bà ấy trượt chân. Ván thì con bán bao nhiêu một tấm?"
+Trông thì khó chịu, và chẳng ai muốn đoán lũy thừa cho quy tắc này. Nhưng Alice hỏi trong thùng có những gì. Lúc nào trong đó cũng có đúng một lít sơn. Nếu độ đậm là $x$ thì cả thùng có $\frac1x$ lít, và con số này mỗi tối chỉ tăng thêm một. Vậy cứ lộn ngược các phân số lại.
 
-Ông Edmund không biết. Ông không nhớ nổi lần cuối mình bán ván là bao giờ. Ông bèn kéo ngăn dưới cùng của cửa hiệu, ngăn đựng những tờ hóa đơn cũ nhất, và tìm được một tờ ở tận trong cùng. "*Gửi chi nhánh Lát Đường,*" ông đọc. "*Ván cho tám cây cầu.*" Ông đưa tờ giấy lại gần đèn. Ai đó đã chữa số tám thành số bảy, bằng một thứ mực khác.
+| Tối thứ | Độ đậm | Số lít trong thùng |
+|---:|---:|---:|
+| 0 | 1 | 1 |
+| 1 | $\frac12$ | 2 |
+| 2 | $\frac13$ | 3 |
+| 3 | $\frac14$ | 4 |
 
-"Có bảy cây cầu thôi mà," Oliver nói.
+Sau $n$ tối, độ đậm là $\frac1{n+1}$. Sau ba mươi tối là $\frac1{31}$, và đó chính là màu bác đang tô lên các chữ số trên tường nhà mình.
 
-"Thế thì có người không biết đếm," bà Brennisk nói. Bà nói hơi nhanh quá. Bà rút tờ hóa đơn khỏi tay ông Edmund, xem giá tiền, không xem gì khác, rồi nhét nó vào áo mưa. "Cưa của tôi đâu?"
+![Hình 4. Chiếc thùng trong bốn tối. Sơn vẫn một lít, chỉ có nước tăng lên.](figs/04-vi.svg)
 
-## Sợi thừng gấp đôi
+Ông thợ lát đường cũng có một quy tắc kiểu ấy. Ông có mười sáu viên đá mẫu, mặt sau ghi số, vừa bị đổ lộn xộn cả. Ông có cách xếp thứ tự riêng. Nếu đã có hai dãy đá đúng thứ tự thì ông ghép chúng lại: nhìn hai viên đứng đầu, nhấc viên có số nhỏ hơn, đặt vào cuối dãy mới, rồi lại làm thế. Mỗi viên được nhấc đúng một lần. Muốn xếp $n$ viên, ông xếp nửa này, xếp nửa kia, rồi ghép. Gọi $M(n)$ là số lần nhấc đá thì
 
-Bà Brennisk không có thước. "Ai đo thì cũng lệch một ngón tay," bà nói. "Tôi có dây thừng." Bà đặt sợi thừng dọc theo tấm ván đầu tiên, tấm này dài đúng bằng cả cái dầm. Rồi bà gấp đôi sợi thừng, và đánh dấu ở chỗ gấp. "Đây là chính giữa. Dây thừng thì không nhầm được."
+$$M(n)=2M\bigl(\tfrac n2\bigr)+n,\qquad M(1)=0.$$
 
-Bà cưa đúng chỗ đánh dấu, rồi đẩy một miếng gỗ sồi xuống dưới vết cưa, để hai đầu ván đều nằm vững. Sau đó bà lấy một trong hai nửa và lại gấp đôi sợi thừng.
+Ở đây ta đi từ một nửa lên cả dãy, và chẳng mẹo cũ nào dùng được. Bây giờ hãy đếm cho riêng một viên. Viên ấy được nhấc một lần khi vào dãy hai viên, một lần khi vào dãy bốn viên, một lần cho dãy tám và một lần cho dãy mười sáu. Cả thảy bốn lần, và viên nào cũng thế. Vậy mười sáu viên cần $16\cdot4=64$ lần nhấc. Nói chung, dãy có $n=2^k$ viên cần $k\cdot2^k$ lần. (Nếu $n$ không phải lũy thừa của 2 thì có lúc không chia đôi được, và phải xem xét kỹ hơn.)
 
-Quy tắc chỉ có thế. Tấm ván nào cũng hoặc để nguyên, hoặc cưa ở chính giữa. Nếu cưa thì mỗi nửa lại hoặc để nguyên, hoặc cưa ở chính giữa của nó, và nửa này không cần hỏi nửa kia. Ván còn một bước thì thôi, vì phải đặt vừa một chiếc giày.
+![Hình 5. Xếp thứ tự tám viên đá. Mỗi lượt, viên nào cũng được nhấc một lần, và có ba lượt.](figs/05-vi.svg)
 
-"Vậy là không còn viên ngắn viên dài nữa," Alice nói. "Thế thì *bây giờ* có bao nhiêu kiểu?"
+## Thêm có một
 
-Không ai trả lời được, và đúng lúc ấy ông thư ký tòa thị chính cầm tờ khai đi vòng qua góc nhà. Ông nhìn cái dầm, rồi rút thước kẻ ra và gạch một nét ngang qua 3.524.578. Con số ấy mới ở trong tờ khai được sáu tiếng, và ông chưa từng chạy vì con số nào khác. "Số này tôi cũng quý," ông nói. "Trưa mai nhé. Trên dòng còn chỗ cho một số nữa."
+Đến lúc này thì ai cũng tin rằng bao giờ cũng tìm được một cái tên mới. Đúng lúc ấy bà thợ cắt đá ngó qua tường. Bà có những phiến đá dài 1, 2, 4, 8 và 16 mét. Ở xưởng của bà, một phiến hoặc để nguyên, hoặc cắt ở giữa, rồi mỗi nửa lại được chọn như thế. Mỗi phiến có bao nhiêu cách?
 
-Họ bắt đầu từ những cái dầm nhỏ. Dầm một bước thì chỉ có một kiểu. Dầm hai bước thì để nguyên hoặc cưa, vậy là 2. Đến dầm bốn bước thì Oliver vẽ ra trên mùn cưa.
+Nếu một nửa phiến có $b$ cách thì hai nửa có $b\cdot b$ cách. Thêm vào đó là phiến để nguyên không cắt:
 
-![Hình 1. Gấp đôi sợi thừng là thấy chính giữa. Dầm bốn bước có năm kiểu.](figs/6-saw.svg)
+$$b_{n+1}=b_n^2+1,\qquad b_0=1.$$
 
-"Năm," Oliver nói.
+Kết quả là 1, 2, 5, 26, 677. So với quy tắc của ông thợ thì chỉ thêm có một. Họ đếm số viên, nhưng cùng một phiến đá mà cắt ra lúc được ít viên, lúc được nhiều viên. Họ lộn ngược các số lại. Họ tìm xem mỗi số là 2 lũy thừa mấy, mà 5 thì không phải lũy thừa của 2. Alice loay hoay đến tối. Ông thợ ngồi nhìn con số màu cam trên tường nhà bác thợ sơn, rồi nói ra điều mà người làm nghề chẳng ai thích nói. Ông không biết mẹo nào cho quy tắc này. Giáo sư Abel gật đầu. Ông cũng không biết.
 
-"Một, hai, năm," ông Edmund nói. Ông thò tay vào túi rồi rút ra, và trên lòng bàn tay là đồng một xu, đồng hai xu và đồng năm xu. Mặt ông sáng hẳn lên. "Dãy này thì tôi *biết*! Tiếp theo là mười. Rồi hai mươi, rồi năm mươi. Tôi biết từ hồi còn bé tí. Thế mà nãy giờ tôi cứ sợ!"
+Nhưng không phải họ chẳng còn gì trong tay. Số nào cũng ít nhất bằng bình phương của số đứng trước, nên dãy lớn lên ít nhất cũng nhanh như cuốn mẫu. Mà cũng chẳng nhanh hơn bao nhiêu. Giả sử $b+1$ không quá $a$. Số tiếp theo cộng 1 là $b^2+2$, không quá $(b+1)^2$, vì $2b$ ít nhất bằng 1. Vậy số ấy không quá $a^2$. Ở bìa thì điều này đúng, vì $1+1=2$, nên cứ thế đúng mãi. Còn ở đầu bên kia, $b_1$ bằng 2, đúng như ở bìa. Vì vậy số cách cắt phiến đá luôn nằm giữa hai trang liền nhau.
 
-Bạn nghĩ một chút rồi hãy đọc tiếp. Dầm tám bước thì hoặc để nguyên, hoặc rời ra thành hai dầm bốn bước. Nó có bao nhiêu kiểu?
+| $n$ | Trang $n-1$ | Số cách cắt phiến đá, $b_n$ | Trang $n$ |
+|---:|---:|---:|---:|
+| 1 | 2 | 2 | 4 |
+| 2 | 4 | 5 | 16 |
+| 3 | 16 | 26 | 256 |
+| 4 | 256 | 677 | 65 536 |
+| 5 | 65 536 | 458 330 | 4 294 967 296 |
 
-"Không phải mười đâu ạ," Oliver nói. "Mười là năm cộng năm. Nhưng bên trái cháu được chọn một trong năm kiểu, và với *mỗi* kiểu ấy, bên phải cháu lại được chọn một trong năm." Cậu vẽ lên mùn cưa một hình vuông năm hàng năm cột, mỗi ô vừa chỗ cho một cái dầm. "Thế là hai mươi lăm. Thêm cái dầm không cưa nhát nào nữa!"
+![Hình 6. Năm cách cho phiến đá bốn mét: để nguyên, hoặc cắt đôi, và mỗi nửa có hai cách.](figs/06-vi.svg)
 
-![Hình 2. Năm kiểu bên trái, năm kiểu bên phải, và một tấm chưa ai cưa.](figs/6-square.svg)
+Ai cần đúng con số thì trèo. Với một quy tắc như thế thì trèo cũng chẳng lâu: qua năm lần đã đến 458 330. Ông thợ lau bức tường, phần tường của mình thôi, rồi ở chỗ con số cũ ông viết cho khách: *Có đủ loại lối đi. Khách chờ một lát, chúng tôi đếm ngay.*
 
-"Hai mươi sáu," ông Edmund nói. Ông nhìn mấy đồng xu, như thể vừa rồi là một đồng trong đó nói.
+## Con đường đã đi
 
-## Bốn cái mẹo và một cái cưa
+![Hình 7. Từ trang bìa có hai lối đến một quy tắc không có mẹo.](figs/07-vi.svg)
 
-Giờ thì quy tắc đã nằm trên mùn cưa. Nếu một cái dầm có $b$ kiểu, thì cái dầm dài gấp đôi có
+::: {.verse}
+**Một cái tên khác**
 
-$$b \cdot b + 1$$
-
-kiểu.
-
-"Tốt," ông Edmund nói, và ngồi xuống một cái giỏ úp ngược. Ông không lo nữa. Thứ Bảy trước ông còn tưởng chỉ có vài ba kiểu, nhưng từ đó đến nay ông đã trải qua cả một tuần. "Bây giờ cho tôi xin cái mẹo. Quy tắc nào cũng có mẹo mà."
-
-Oliver cũng chỉ chờ có thế. Trước hết cậu thử mẹo thứ Hai. Hôm thứ Hai, số nào cũng bằng số trước nhân với một số nào đó, và chỉ cần đoán ra số ấy. Cậu bèn lấy mỗi số chia cho số đứng trước.
-
-| từ | đến | nhân với |
-| --- | --- | --- |
-| 1 | 2 | 2 |
-| 2 | 5 | 2,5 |
-| 5 | 26 | 5,2 |
-| 26 | 677 | 26,04 |
-
-"Nó không đứng yên," cậu nói. "Nó còn chẳng buồn thử! Số phải nhân lúc nào cũng to bằng chính con số. Cháu đoán số nào thì hai lượt sau nó cũng vượt mất."
-
-Rồi cậu thử mẹo thứ Ba, đặt thêm một chữ $n$ đằng trước. Cậu thử mẹo thứ Tư, cộng thêm bậc cửa vào từng số: 2, 3, 6, 27. Dãy ấy không phải gấp đôi, mà cũng chẳng phải cái gì khác. Cuối cùng cậu thử trộn. "Nhưng lần này là nhân với chính nó," cậu nói. "Cháu lấy một số gấp đôi thì số sau gấp gần bốn lần, chứ không phải hai. Vậy là chẳng trộn được gì cả."
-
-"Mà chỉ tại cái số một ngớ ngẩn ấy thôi," Alice nói. "Anh xem này, bỏ nó đi thì thế nào." Cô viết một dãy bắt đầu từ 2, số nào cũng là số trước nhân với chính nó.
-
-$$2, \quad 4, \quad 16, \quad 256, \quad 65.536$$
-
-"Toàn là số hai," cô nói. "Một số hai, rồi hai số hai nhân với nhau, rồi bốn, tám, mười sáu. *Có bao nhiêu* số hai thì cứ gấp đôi lên. Lại là mẹo thứ Hai! Chỉ cần đếm các số hai, đừng nhìn con số."
-
-"Vậy thì làm thế đi!" ông Edmund nói.
-
-"Không được ạ. Còn phải thêm một nữa. Bốn thêm một là năm, mà trong số năm thì có mấy số hai?"
-
-Cả sân im lặng, trừ cái cưa. Bà Brennisk vẫn làm từ nãy đến giờ. Ông Edmund soi đèn cho bà, và mỗi lần gấp sợi thừng bà lại hỏi ông đúng một câu, còn ông thì phải nói *cưa* hoặc *để nguyên*. Họ đã cưa nhát đầu tiên, rồi làm dần từ phía ngõ vào. Cưa. Để nguyên. Cưa. Để nguyên.
-
-"Giáo sư ơi," cuối cùng ông Edmund nói. "Dùng mẹo nào đây?"
-
-Giáo sư Abel đã mang theo một cái ghế, và ông ngồi dưới hàng giậu, mặc áo khoác. "Tôi không biết mẹo nào cả," ông nói.
-
-Ông Edmund hạ cái đèn xuống. Ông chưa bao giờ nghe giáo sư nói câu ấy.
-
-"Phần lớn các quy tắc không có mẹo," giáo sư nói. "Người ta hay nghe về những quy tắc có mẹo, vì chúng đem khoe được. Oliver làm đúng đấy. Cháu đã thử mọi cách cháu biết, và cháu thấy được *vì sao* không khớp. Một buổi tối thì không ai làm hơn thế được."
-
-"Vậy là ta không có con số," ông Edmund nói.
-
-"Không có ạ?" Alice nói. Cô đang nhẩm đếm trên đầu ngón tay. "Hai người thư ký phải cộng ba mươi dòng, vì cứ mỗi bước là một dòng. Nhưng ở đây dòng sau *dài gấp đôi* dòng trước. Một, hai, bốn, tám, mười sáu, ba mươi hai. Có năm dòng thôi! Việc gì phải có mẹo? Mình cứ tính là xong."
-
-Ông Edmund nhìn cô. "Thế cũng được à?"
-
-"Xưa nay vẫn được," giáo sư nói.
-
-$$
-\begin{aligned}
-2 \text{ bước:} \quad & 1 \cdot 1 + 1 = 2 \\
-4 \text{ bước:} \quad & 2 \cdot 2 + 1 = 5 \\
-8 \text{ bước:} \quad & 5 \cdot 5 + 1 = 26 \\
-16 \text{ bước:} \quad & 26 \cdot 26 + 1 = 677 \\
-32 \text{ bước:} \quad & 677 \cdot 677 + 1 = 458.330
-\end{aligned}
-$$
-
-Chỉ dòng cuối mới cần đến bút chì. Alice tính ở mặt sau tờ giấy ráp, Oliver tính ở mặt trước, và lần này hai anh em ra cùng một số. "Thế sáu mươi tư bước thì sao?" ông Edmund hỏi.
-
-"Thêm một dòng ạ," Oliver nói, và cậu tính luôn. "210.066.388.901."
-
-Ông Edmund bỏ từng đồng xu trở lại túi. "Nó chạy mất dạng," ông nói. "Nhưng ta cứ đi bộ theo sau thì nó cũng không phiền."
-
-## Mười hai giờ kém năm
-
-Thứ Bảy, lối đi đã xong. Nó nằm cách mặt cỏ một gang tay, thẳng, sạch, thơm mùi gỗ mới cưa, và một trăm người đứng dọc hàng rào đều hài lòng. Chỉ có ông Edmund đứng ở đầu bên kia, chỗ bậc cửa, và từ đó ông mới nhìn nó như người bê giỏ sẽ nhìn.
-
-Nó màu nâu. Từ đầu đến cuối đều nâu. Ván dài màu nâu, ván ngắn cũng màu nâu, và giữa hai tấm là một khe mảnh như sợi tóc.
-
-"Bà ấy tìm nhà bằng cách nhìn kiểu lát," ông nói. "Bà ấy chỉ thấy được hai bước trước mặt. Bà ấy sẽ chẳng thấy *gì* cả." Lúc ấy là mười hai giờ kém năm. "Sơn," ông nói. "Có ai có sơn không?"
-
-Nhưng cái giỏ đã đi vào ngõ. Hôm nay trong giỏ là khăn trải bàn, chất cao hơn mọi bận. Đến trước lối đi thì nó dừng lại.
-
-"Gỗ à," bà Lommisk nói từ sau cái giỏ. Nghe giọng thì bà không vui lắm. Bà đặt một chân lên, rồi chân kia.
-
-*Tùng*, tấm ván nói.
-
-Đó là một tấm dài, tám bước từ miếng kê này đến miếng kê kia, và ở giữa nó không tựa vào đâu. Bà đi tiếp. Sau tám bước là một tấm bốn bước, nó cũng nói thế, chỉ cao giọng hơn. Rồi một tấm hai bước. Rồi hai tấm ngắn, *tinh* và *tinh*, như thìa gõ vào chén. Rồi mười sáu bước bằng cái giọng trầm nhất sân, cho đến khi chân bà chạm vào chỗ trũng trên bậc cửa cũ.
-
-Không ai nói gì. Bà Lommisk ôm cái giỏ quay lại, trở ra ngõ. Bà đi qua lần thứ hai, và được nửa đường thì có ai đó dưới đất giậm chân sau hòa theo.
-
-"Tôi chưa bao giờ *nghe thấy* nhà mình ở đâu," bà nói.
-
-![Hình 3. Thứ Bảy, mười hai giờ kém năm. Bà không nhìn thấy kiểu lát, mà cũng không cần nhìn.](figs/6-walk.svg)
-
-"Mỗi kiểu có một điệu riêng," Oliver nói. "Cả 458.330 kiểu! Bác không phải nhìn xuống đất nữa ạ."
-
-"Qua đống khăn này tôi vẫn nghe được," bà Lommisk nói. "Bê *hai* giỏ cũng nghe được."
-
-Euclid cũng đi qua, từ ngõ vào đến cửa, và không có một tiếng động nào. Trông nó rất ưng cái điệu của mình.
-
-Ông thư ký tòa thị chính viết 458.330 vào chỗ trống cuối cùng trên dòng. "Thế bao giờ thì dùng hết?" ông hỏi. "Tôi phải ghi ngày vào đây."
-
-Nếu mỗi ngày ông Edmund lát một kiểu thì được hơn 1.254 năm một chút. Ông thư ký ghi lại. Rồi ông chìa bút ra, và khi tòa thị chính điểm mười hai tiếng, ông Edmund ký.
-
-::: verse
-| Tám bước trầm trầm,
-| bốn bước qua giậu,
-| hai bước chầm chậm,
-| một, một, cao vút,
-| mười sáu bước nữa
-| là đến bậc cửa.
-
-*Bà Lommisk hát bài này sau cái giỏ. Cộng các con số lại, bạn được cả quãng đường.*
+| Gặp khi quy tắc bình phương,
+| Trộn đâu cũng hỏng, chớ buồn, bạn ơi.
+| Thử tìm tên khác mà coi:
+| Lối thì chạy vút, viên thời gấp hai.
+| Sơn pha mỗi tối một phai,
+| Đếm xem mấy lít, chẳng sai chút nào.
+| Tìm hoài chẳng thấy thì sao?
+| Thì ta trèo vậy, hai rào chắn bên.
 :::
 
-Từ đó bà không về nhầm nhà nữa. Nói cho đúng thì Chủ nhật vẫn có. Chủ nhật bà đi tay không và cố ý nhầm, vì ở nhà ấy người ta dọn sẵn cho bà một cái đĩa. Bà vẫn khen xúp ngon.
+Trong túi Giáo sư Abel còn một dãy số nữa, bắt đầu bằng 1, 2, 4, 8, 16. Oliver biết ngay số tiếp theo, ông thợ cũng biết, và bác thợ sơn thì gọi to con số ấy qua tường. Giáo sư chỉ xin một cái đĩa tròn và ít chỉ khâu. Nhỡ đâu năm con số vẫn chưa đủ để biết một quy tắc thì sao?
 
 ## Bí mật toán học
 
-Quy tắc mà trong đó một số hạng nhân với chính nó gọi là quy tắc **phi tuyến**. Hôm thứ Hai, ta cộng được hai dãy với nhau, hoặc nhân cả dãy với một số, mà quy tắc vẫn đúng. Ở đây thì không, nên trộn kiểu gì cũng vô ích. Không có cách nào giải được mọi quy tắc phi tuyến. Nhưng có ba việc đáng thử.
+> Một quy tắc là **không tuyến tính** nếu các số đứng trước không chỉ được nhân với số cố định rồi cộng lại, mà chẳng hạn còn bị bình phương. Khi ấy trộn hai dãy nghiệm nói chung không được một dãy nghiệm, và không có cách nào lúc nào cũng giúp được. Đôi khi một **tên gọi mới** (một phép đổi biến) làm cho các số mới theo một quy tắc dễ.
+>
+> $$\begin{aligned}a_{n+1}&=a_n^2,&a_0&=2:&a_n&=2^{2^n}\\x_{n+1}&=\frac{x_n}{1+x_n},&x_0&=1:&x_n&=\frac1{n+1}\\M(n)&=2M\bigl(\tfrac n2\bigr)+n,&M(1)&=0:&M(2^k)&=k\cdot2^k\end{aligned}$$
 
-**Đổi dãy.** Với $a_{n+1} = a_n^2$ và $a_0 = 2$, ta đếm các số hai như Alice đã làm. Nếu $a_n = 2^{e_n}$ thì $e_{n+1} = 2e_n$ và $e_0 = 1$. Đó là quy tắc hôm thứ Hai, vậy
+Ở dòng đầu, tên mới là số mũ. Ở dòng thứ hai, tên mới là $\frac1{x_n}$. Ở dòng thứ ba, đó là số lần nhấc cho một viên, $M(n):n$. Tên thứ nhất gấp đôi, hai tên kia tăng thêm 1.
 
-$$a_n = 2^{2^n}.$$
+## Sổ tay của Alice
 
-Với quy tắc $a_{n+1} = \frac{a_n}{1 + a_n}$ và $a_0 = 1$, ta lật ngược các phân số. Khi ấy $\frac{1}{a_{n+1}} = \frac{1}{a_n} + 1$, vậy $a_n = \frac{1}{n+1}$.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Bình phương là gấp đôi số mũ | Tầng trên là lối, tầng dưới là viên | Thuần hóa quy tắc có bình phương |
+| Lộn ngược phân số | Một lít sơn, nước mỗi tối một nhiều | Thuần hóa $\frac x{1+x}$ |
+| Tính cho một viên | Mỗi lượt viên nào cũng được nhấc một lần | Thuần hóa quy tắc chia đôi |
+| Không trộn được | $5^2$ là 25, không phải 13 | Biết khi nào mẹo cũ hết dùng được |
+| Hai hàng rào | Phiến đá nằm giữa hai trang | Biết cỡ của số mà không cần công thức |
 
-**Đổi cái ta đếm.** Quy tắc của bà Brennisk đi từ một cái dầm đến cái dầm dài gấp đôi. Vậy ta đếm số lần gấp thừng, không đếm bước. Gấp $k$ lần thì dầm có $2^k$ bước, và
+## Thử nghĩ xem
 
-$$b_k = b_{k-1}^2 + 1, \qquad b_0 = 1.$$
+1. Một cuốn sách khác có 2 lối ở bìa, và số lối ở mỗi trang mới là lập phương của số trước, $a_{n+1}=a_n^3$. Hỏi $a_n$ bằng bao nhiêu?
+2. Mỗi tối bác thợ sơn đổ hai lít nước thay vì một lít. Quy tắc cho độ đậm bây giờ là gì, và sau $n$ tối thì độ đậm là bao nhiêu?
+3. Dãy 1, 3, 15, 255 có quy tắc $c_{n+1}=c_n^2+2c_n$. Hãy tìm một tên mới cho các số của dãy. Gợi ý: nhìn lại số lối ở các trang sách.
 
-Máy tính sắp xếp một danh sách $n$ thứ cũng theo lối ấy: sắp xếp từng nửa, rồi trộn hai nửa lại. Việc đó cần $M(n) = 2M(n/2) + n$ bước, với $M(1) = 0$. Nếu $n = 2^k$ thì đây là một quy tắc tuyến tính theo $k$, và đáp số là $n \cdot k$.
-
-**Kẹp nó giữa hai dãy khác.** Cái *thêm một* làm hỏng công thức, nhưng ta vẫn biết các số lớn nhanh đến đâu. Với mọi $k \ge 1$
-
-$$2^{2^{k-1}} \le b_k < 2^{2^k}.$$
-
-Còn có một việc không đáng gì, đó là nhìn vài số đầu rồi tin luôn. Sau 1, 2, 5 thì trong túi ông Edmund là 10, còn trên dầm của bà Brennisk là 26. Công thức khớp với mấy số đầu mới chỉ là lời đoán, cho đến khi có người chứng minh.
-
-::: {.play #middle-saw}
-![](figs/play-still.svg)
-
-**Cưa ở chính giữa.** Chạm vào một tấm ván là nó bị cưa ở chính giữa. Rồi hãy bước qua cái dầm và lắng nghe. Bạn tìm được bao nhiêu kiểu cho dầm bốn bước, và bao nhiêu cho dầm tám bước? *Trên giấy: gấp đôi một băng giấy rồi mở ra, sau đó gấp tiếp một nửa, hoặc cả hai, hoặc không nửa nào. Hãy vẽ mọi kiểu của dầm tám bước mà nửa bên trái để nguyên.*
+::: {.answers}
+**Lời giải.** 1. Mỗi lần, số mũ được nhân với 3, vì $(2^k)^3=2^{3k}$. Vậy $a_n=2^{3^n}$, tức là 2, 8, 512 và 134 217 728. 2. Khi độ đậm là $x$ thì trong thùng có $\frac1x$ lít, và sau khi đổ nước là $\frac1x+2$ lít. Vậy quy tắc là $x_{n+1}=\frac{x_n}{1+2x_n}$, và sau $n$ tối độ đậm là $\frac1{2n+1}$. 3. Đặt $d_n=c_n+1$. Khi ấy $d_{n+1}=c_n^2+2c_n+1=(c_n+1)^2=d_n^2$, và $d_0=2$. Đó chính là cuốn mẫu, nên $c_n=2^{2^n}-1$. Ở đây phần cộng vào giấu được trong một bình phương. Với quy tắc của phiến đá, $b^2+1$, thì không giấu được như thế.
 :::
 
-## Câu đố
+## Ghi chú lịch sử
 
-1. Hãy giải hai quy tắc bằng cách đổi dãy. Trước hết là $a_{n+1} = a_n^3$ với $a_0 = 2$. Rồi $a_{n+1} = \frac{a_n}{1 + 2a_n}$ với $a_0 = 1$.
-2. Bà Brennisk chỉ muốn toàn ván một bước. Với dầm $n$ bước, bà cần một nhát cưa, rồi làm lại như thế cho từng nửa, vậy $M(n) = 2M(n/2) + 1$ với $M(1) = 0$. Dầm 32 bước cần bao nhiêu nhát? Dầm $n$ bước cần bao nhiêu, nếu $n$ là lũy thừa của hai? Bạn có thấy ngay được mà không cần quy tắc nào không?
-3. Quanh một cái sân tròn có mấy cây cọc, và từ mỗi cọc có dây phơi căng đến mọi cọc khác. Không bao giờ có ba dây gặp nhau ở một điểm. Với 1, 2, 3, 4, 5 cọc, dây chia sân thành 1, 2, 4, 8, 16 mảnh. Sáu cọc thì được mấy mảnh? Hãy vẽ rồi hẵng trả lời.
-
-::: answers
-**1.** Đếm các số hai. Mỗi lần chúng nhiều gấp ba, nên $a_n = 2^{3^n}$. Với quy tắc thứ hai thì lật ngược phân số: $\frac{1}{a_{n+1}} = \frac{1}{a_n} + 2$, nên $a_n = \frac{1}{2n+1}$. **2.** 31 nhát, và nói chung là $n - 1$. Mỗi nhát biến một tấm thành hai, tức là thêm được một tấm, nên từ 1 đến $n$ tấm phải mất $n - 1$ nhát, cưa theo thứ tự nào cũng thế. **3.** 31, không phải 32. Lúc đầu có một mảnh. Mỗi dây thêm một mảnh, và mỗi chỗ hai dây cắt nhau thêm một mảnh. Sáu cọc thì có 15 dây và 15 chỗ cắt. Vậy số mảnh là $1 + \binom{n}{2} + \binom{n}{4}$, và nó chỉ trùng với dãy gấp đôi đến năm cọc.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Ván gỗ kê hai đầu thì đúng là càng dài kêu càng trầm. Nhưng nó trầm xuống nhanh hơn dây đàn nhiều. Ngắn đi một nửa thì tần số gấp bốn, tức là cao lên hai quãng tám. Giữa tấm một bước và tấm mười sáu bước của bà Lommisk sẽ là tám quãng tám, rộng hơn cả đàn dương cầm. Các tấm dài sẽ không ngân, chúng chỉ đung đưa. Trò chơi ở trên dùng những nốt dễ nghe hơn.
-
-Và chẳng ai kiếm được cái dầm ba mươi hai bước liền một khối. Bà Brennisk bảo bà có nói bà lấy nó ở đâu đâu.
-
-## Trên bến tàu
-
-Một trăm người đã về hết, hai anh em ngồi trên bậc cửa cũ. Đầu dầm nằm ngay dưới chân họ. Cả tuần nay họ chỉ nhìn xuống đất. Bây giờ Alice ngẩng lên. Trên sân có căng một dây phơi. Nó buộc vào cái móc phía trên cửa, chạy qua bãi cỏ, qua hàng giậu, qua con ngõ, rồi đi mãi giữa các ống khói. Cô đưa mắt tìm đầu dây bên kia.
-
-"Đừng tìm," bà Lommisk nói. "Tôi cũng chưa bao giờ đến được đầu ấy."
-
-Bà lấy tấm khăn trải bàn cuối cùng ra khỏi giỏ, và lần đầu tiên người ta thấy mặt bà. Khuôn mặt ấy hiền, và nó đang nhìn vết bút chì trên tay Oliver.
-
-"Hai đứa là hai đứa hay tính toán đây mà," bà nói. "Thứ Hai sang nhé. Trên dây của bác có một thứ không phải đồ giặt."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Đến mà xem · Những hòn đá biết hát**
-
-Ở Lake District, miền bắc nước Anh, có những hòn đá gõ vào thì ngân như chuông. Năm 1785 Peter Crosthwaite, người lập bảo tàng công cộng đầu tiên ở đó, nhặt được một số hòn ở sông Greta. Khoảng bốn mươi năm sau, Joseph Richardson bắt tay làm cả một nhạc cụ bằng loại đá ấy. Ông mất mười ba năm. Ông cùng các con trai mang nó đi biểu diễn, và họ đã chơi cho Nữ hoàng Victoria nghe. Nhà văn John Ruskin thấy những hòn đá biết kêu năm 1830, lúc mười một tuổi, và viết: "Một thứ na ná như là đàn dương cầm bằng đá!" Một nhạc cụ do gia đình Till làm nay ở Bảo tàng Metropolitan, New York.
-
-*Nguồn: Đại học Leeds, dự án Ruskin Rocks, "History of Musical Stones".*
-:::
-
-::: card
-**Định lý này của ai? · Rốt cuộc vẫn có công thức**
-
-Năm 1973 Alfred Aho và Neil Sloane ở Bell Laboratories viết về những quy tắc kiểu *nhân với chính nó rồi thêm một*. Họ chỉ ra rằng các con số của bà Brennisk có công thức. Có một số $c = 1{,}502837\ldots$, và $b_k$ là phần nguyên của $c$ lũy thừa $2^k$. Với bốn lần gấp ta được 677,00074. Vậy là có mẹo ư? Chính hai tác giả nói rõ: muốn tính $c$ thì phải biết trước các con số ấy. Công thức cho biết chúng lớn nhanh đến đâu, nhưng không bớt được một phép nhân nào. Cũng dãy số này đếm một loại cây trong khoa học máy tính.
+**Công thức phải biết trước đáp số.** Thật ra dãy 1, 2, 5, 26, 677 cũng có một thứ gần như công thức. Năm 1973, Alfred Aho và Neil Sloane ở Phòng thí nghiệm Bell chứng minh rằng có một số $k$, xấp xỉ $1{,}502837$, sao cho $b_n$ luôn là phần nguyên của $k^{2^n}$. Nhưng hai ông nói thêm về cách tìm các chữ số của $k$: cách duy nhất mà hai ông biết là phải tính các số của dãy. Vậy là phải trèo trước đã, rồi mới nhảy được.
 
 *Nguồn: A. V. Aho và N. J. A. Sloane, "Some Doubly Exponential Sequences", The Fibonacci Quarterly 11 (1973).*
-:::
 
-::: links
-**Truyện sau:** 7.1, *Mỗi chiếc kẹp một con số*, khi có một dây phơi không có đầu bên kia, và cả một dãy số được gỡ xuống liền một mảnh.
+**Mười lăm phút.** Số mũ dùng làm tên mới cho một số được gọi là logarit của số ấy. John Napier công bố một bảng logarit vào năm 1614. Mùa hè năm sau, Henry Briggs đi mấy ngày đường từ London đến Edinburgh để gặp ông. Người ta kể rằng khi đứng trước mặt nhau, hai người im lặng ngắm nhau đầy thán phục gần mười lăm phút rồi mới có người mở lời. Sau đó Briggs tính toán nhiều năm liền. Cuốn sách năm 1624 của ông có logarit của 30 000 số, mỗi logarit viết đến 14 chữ số sau dấu phẩy.
 
-**Quay lại:** 6.1, *Viên cuối dài một hay dài hai*, nơi ông Edmund còn tưởng chỉ có vài ba kiểu. Và 6.2, *Đoán một lũy thừa*, để xem cái mẹo không dùng được ở đây, và vì sao ở đó lại được.
-
-**Bưu thiếp từ ga N10** (Hệ động lực): *"Oliver thân mến, chỗ chúng tôi cũng có một quy tắc lấy một số nhân với chính nó. Có số chạy mất dạng, có số ở lại mãi. Chúng tôi đang sơn đường ranh giới. Việc này lâu hơn chúng tôi tưởng. Edmund & Sons, chi nhánh Chạy Mất Dạng."*
-
-**Trong Math3 Handbook:** D1, mục 6.6, các ví dụ `ex:rec-squaring`, `ex:rec-reciprocal` và `ex:rec-merge`, cùng lời cảnh báo `pit:rec-guess` về những cây cọc quanh sân. Hai câu đố đầu lấy từ `chk:rec-nonlinear`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Henry Briggs", MacTutor History of Mathematics.*
