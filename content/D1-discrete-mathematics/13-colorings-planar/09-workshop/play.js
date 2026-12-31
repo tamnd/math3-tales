@@ -37,7 +37,7 @@ Tales.start('first-bucket', (box, lang) => {
   }
   function tell(paint, open) {
     const { aim, at } = MAPS[map], last = order.at(-1), all = order.length === Object.keys(at).length;
-    if (!last) return vi ? `Các đảo còn để trống. Hãy chọn một đảo. Cần mở ${aim} thùng, dù 2 thùng là đủ.` : `All islands are bare. Choose one. Try to open ${aim} buckets, although 2 are enough.`;
+    if (!last) return vi ? `Chưa đảo nào được sơn. Hãy chọn một đảo. Cần mở ${aim} thùng, dù 2 thùng là đủ.` : `All islands are bare. Choose one. Try to open ${aim} buckets, although 2 are enough.`;
     let s = vi ? `Đảo ${last} thành màu ${NAME[paint[last]]}. Thứ tự: ${order.join(', ')}. Đã mở ${open} thùng. ` : `Island ${last} becomes ${NAME[paint[last]]}. Order: ${order.join(', ')}. Buckets open: ${open}. `;
     if (open >= aim) s += map ? (vi ? 'Bạn đã thắng cược!' : 'You have won the bet!') : (vi ? 'Khởi động xong! Bây giờ đến bản đồ tám đảo.' : 'That was the warm-up. Now take the eight islands.');
     else if (all) s += vi ? `Đảo nào cũng sơn xong mà chưa mở đến ${aim} thùng. Hãy lùi lại hoặc làm lại từ đầu.` : `All islands are painted, and the aim was ${aim}. Take a step back, or begin again.`;

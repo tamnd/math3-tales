@@ -15,6 +15,7 @@ def of(folder, *names):
 
 FILL, LETTER, DARK, bucket, chart, spot, painter, greedy, least, ring = of(
     '01-vertex-colorings', 'FILL', 'LETTER', 'DARK', 'bucket', 'chart', 'spot', 'painter', 'greedy', 'least', 'ring')
+TWENTY, THIRTY = of('05-plane-graphs', 'TWENTY', 'THIRTY')
 
 # the two maps of the play; the places are the same in play.js
 TREE = dict(places=dict(A=(170, 40), C=(60, 230), M=(150, 200), G=(250, 130), E=(390, 130), L=(470, 40), K=(490, 200), F=(580, 230)),
@@ -34,7 +35,8 @@ def doodle(n=240):
     return [(350 + 235 * r * cos(3 * t + .4) + 30 * cos(t), 165 + 140 * r * sin(3 * t + .4) + 8 * sin(2 * t)) for r, t in zip(far, turns, strict=True)]
 
 
-def crossings(line):
+def meets(line):
+    """All crossings: the two stretches, how far along each one, and the point."""
     n, found = len(line), []
     for i, j in combinations(range(n), 2):
         if j - i < 2 or j - i == n - 1:
@@ -44,8 +46,29 @@ def crossings(line):
         if det:
             t, u = ((p - a) * (s - q) - (q - b) * (r - p)) / det, ((p - a) * (d - b) - (q - b) * (c - a)) / det
             if 0 <= t < 1 and 0 <= u < 1:
-                found.append((a + t * (c - a), b + t * (d - b)))
+                found.append((i, t, j, u, (a + t * (c - a), b + t * (d - b))))
     return found
+
+
+def crossings(line):
+    return [m[4] for m in meets(line)]
+
+
+def rings(line):
+    """Follow the line with a finger; at a point where it has been before, a ring is closed and taken out."""
+    on = {i: [] for i in range(len(line))}
+    for i, t, j, u, p in meets(line):
+        on[i].append((t, p))
+        on[j].append((u, p))
+    walk = [q for i, p in enumerate(line) for q in [p, *[c for _, c in sorted(on[i])]]]
+    out, way = [], []
+    for p in walk:
+        if p in way:
+            k = way.index(p)
+            out.append(way[k:])
+            del way[k:]
+        way.append(p)
+    return [*out, way]
 
 
 def patches(line, w=700, h=330, step=5):
@@ -114,6 +137,8 @@ if __name__ == '__main__':
         assert v - e + f == 2 and f * p == v * q == 2 * e
     assert {(p, q) for p in range(3, 60) for q in range(3, 60) if 2 * (p + q) > p * q} == {s[3:] for s in SOLIDS.values()}
     assert len(crossings(doodle())) == 8 and len(patches(doodle())) == 10
+    assert len(rings(doodle())) == 3 and not any(crossings(r) for r in rings(doodle()))
+    assert len(TWENTY) == 20 and paintable(TWENTY, THIRTY, 3) and not paintable(TWENTY, THIRTY, 2)
     for name, (v, e, _, _, q) in SOLIDS.items():
         at, sticks = solid(name)
         assert (len(at), len(sticks)) == (v, e) and all(sum(d in s for s in sticks) == q for d in range(v))
