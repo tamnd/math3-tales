@@ -1,232 +1,181 @@
 ---
 title: The Last Cart
+form: 2
+quote: "I do not pull five. I do not pull seven. I am not a balance, I am a donkey."
+by: "The donkey, as the mason translates it"
 ---
 
-::: sofar
-**The story so far.** The wall beside the eighth gate must stand before the frost comes on Saturday night. The foot row lies, and one rod goes into each of its stones, even into the one that nobody could see. For the second foot row forty-seven stones are still missing. The carter is to bring them from the lower heap, and Jorvane has said that he does nothing by halves.
+The donkey in the mason's yard knows one number, and it is six. With six stones on the cart it walks off by itself. With seven it sits down, and with five it turns its head and looks at you until you are ashamed. So the mason loads six stones into each cart, and whatever is left when no cart can be filled any more stays on the ground beside the gate.
+
+One morning $47$ stones had to go to the bridge, and Professor Abel was to lead the donkey. Alice, Oliver and the mason worked out the loads, and before breakfast each of them hung a slip on the gate.
+
+| Slip | Full carts | Stones left over | What it adds up to |
+|---|---:|---:|---|
+| Alice | $7$ | $5$ | $7\cdot6+5=47$ |
+| Oliver | $6$ | $11$ | $6\cdot6+11=47$ |
+| the mason | $8$ | $-1$ | $8\cdot6-1=47$ |
+
+Oliver had been hungry and had stopped counting early. The mason had filled up the eighth cart in his head with a stone that he meant to borrow from his neighbour. The professor added up. All three slips came to $47$. Nobody had made a mistake, and still he could not tell how many times he had to walk to the bridge.
+
+What does a slip need, so that only one of them can be right?
+
+::: {.verse}
+**Three Slips**
+
+| "Seven full carts, and five stones to spare."
+| "Six full carts, and eleven lie there."
+| "Eight full carts, if you lend me one stone."
+| The donkey just counted to six on his own.
 :::
 
-"With five they slide," said the carter.
+![Figure 1. Three slips for 47 stones. Each of them is true.](figs/01-en.svg)
 
-He said it before anybody had asked him, and he pointed to the board on the side of his cart. SIX STONES OR NONE. Under it, smaller: *I mean it.*
+## A rest that deserves its name
 
-"And with four?" asked Oliver.
+If eleven stones are left, one more cart can be filled. So eleven is not yet a rest. And if $-1$ stone is left, nothing is left at all, and something is missing. Alice's slip is the one that nobody can improve. Her rest is not below $0$, and it is too small for a cart.
 
-"With four they slide sooner. Six lie tight. If there's a gap, one of them starts, and then they all want to go." He looked down the hill, where one could see a village and a small church. The church had a new door. "It was a wedding," said the carter. "Nobody was hurt. The cake was."
+So we demand two things of what is left over: it is **at least $0$**, and it is **smaller than one load**. Then the number of full carts is called the **quotient**, and what is left over is called the **remainder**. For $47$ stones and carts of $6$ the quotient is $7$ and the remainder is $5$.
 
-The donkey looked at the ground.
+That sounds like something from the second year at school. But now comes the question of this book. How do we know that there is such a slip for each number of stones, and that there are never two?
 
-It was Wednesday morning. At the lower heap lay forty-seven foot stones, and they were to go to the wall. Jorvane had already written to her sister about it, for she wrote to her every morning before work. *Dear sister, today I'm carting forty-seven stones.* The letter had gone with the milk.
+## There is always one, and there is only one
 
-"So how many carts will that be?" asked the carter, and took out his book. It was thin and greasy, and in it each job had one line.
+Write down what is left after $0$ carts, after $1$ cart, and so on.
 
-![Figure 1. Six lie tight. With five there is a gap, and then they all want to go.](figs/1-six.svg)
+![Figure 2. What is left after 0, 1, 2, ... carts. Each cart takes six away. The orange strip has the six places 0 to 5, and exactly one of the numbers falls into it.](figs/02-en.svg)
 
-## Three right answers
+First, **there is one**. Some of these numbers are not below $0$, for example the $47$ at the start. By Rule 8 from the board in 8.1, one of them is the smallest. Could this smallest one be $6$ or more? Then one more cart could be filled, and what is left would be smaller and still not below $0$. But we have already got the smallest. So it lies below $6$, and it is what we are looking for.
 
-"Six carts," said Oliver at once. "And eleven stones are left over."
+And **there is only one**. Suppose that two people bring two good slips for the same stones. Both remainders lie between $0$ and $5$, so they are less than $6$ apart. But two numbers in the row above are always a whole number of loads apart: $0$, $6$, $12$ and so on. Of these, only $0$ is less than $6$. So the two remainders are equal, and then the numbers of carts are equal too.
 
-"Seven carts," said Alice. "And five are left over."
+Nothing in this depends on $47$ or on $6$. It needs only a start that is not below $0$. For $a\ge0$ stones and carts for $b$ stones it says: there is exactly one $q$ and exactly one $r$ with
 
-"Eight carts," said Jexver, who had thought about it for longer. "And one is missing."
+$$a=q\cdot b+r\qquad\text{and}\qquad 0\le r<b.$$
 
-The carter looked from one to the other. He wrote the three things down on the back of the book, one below the other, and checked them. He checked them twice.
+This is called the **division algorithm**, although it is a theorem. An algorithm is a fixed list of steps. Here the steps are the carts: whoever loads them one after the other finds the two numbers.
 
-$$\begin{aligned}47&=6\cdot6+11\\47&=7\cdot6+5\\47&=8\cdot6-1\end{aligned}$$
+The number of stones may also be small. With $6$ stones and a very large cart for $47$, no cart is filled, and all six are left: $6=0\cdot47+6$. Only one kind of cart is no good. Oliver once harnessed one whose bottom had fallen out. It holds $0$ stones. You load and load, and what is left does not get less. No remainder can be at least $0$ and also smaller than $0$. So $b$ must not be $0$.
 
-"They're all right," he said, and he sounded as if somebody had sold him three left shoes. "That won't do. I've got *one* line."
+## A debt of forty-seven
 
-"Then write mine," said Oliver. "Mine's right."
+A week later it was the other way round. The yard owed the bridge builders $47$ stones, and in the mason's book that is $-47$. Oliver already had the answer. "The same with a minus," he said. "Minus seven carts, remainder minus five." It does add up, since $(-7)\cdot6-5=-47$. But a remainder of $-5$ is a missing remainder, and we have just agreed that this does not count.
 
-"If eleven are left over," said the carter, "what do I do with the eleven?"
-
-"You take six of them, and you drive once more." Oliver stopped. "Oh."
-
-"I can't write that I'm finished when I could still drive," said the carter. "The rest has to be less than one cart. Otherwise it isn't a rest. It's laziness." He crossed out the first line. "And one that's missing, I haven't got. I can't put minus one stone down in the grass. The rest has to be there, or there has to be nothing." He crossed out the third one.
-
-One line was left on the paper. The carter was pleased with it, but Alice was not.
-
-"And how do you know that there's always one left?" she asked. "Only one, I mean. Suppose that somebody else comes with a line, and it's also right, and he's got a small rest too. With another number of carts."
-
-"Who would that be?" asked the carter, and looked round.
-
-"Anybody. You've got seven and five. He's got something else and something else."
-
-Oliver had sat down on the edge of the cart. He was putting pebbles in rows of six, as he liked to do when he was wrong. "Then there are two rests for the same heap," he said. "His one and ours. Both of them are less than six. How far can they be apart?"
-
-"Five at the most," said Alice. "Nought and five."
-
-"But he drives with sixes too. If he's got one cart more than we have, his rest is six less. If he's got two carts more, it's twelve less. It's always whole carts that the rests are apart." He put a pebble down and took it away again. "So they're nought apart or six or twelve. But not more than five."
-
-"So nought," said Alice.
-
-"So it's the same rest. And then it's the same number of carts, and he's only copied from us."
-
-The carter wrote. *47 stones. 7 carts. Rest 5.* Then he blew on it, although it was pencil.
-
-By noon he had driven seven times. The five that were left they rolled over the grass on round sticks, all of them together, and it took as long as the seven carts. Then the second foot row lay on the first, from the old wall to the gate and from the gate to the rock. For the first time it looked like something.
-
-"I could get used to that," said Jorvane.
-
-## A letter that came too soon
-
-The postman came at two. Vernaxa took off her cap, for that was a man on duty.
-
-The letter was yellow, and there were four stamps on it. Jorvane held it far away from her, for she did not have her glasses on, and read it aloud.
-
-*To the Yard. In the winter of the great storm we lent you forty-seven foot stones, so that your roof should stay on. You have not returned them. We note that you have forty-seven stones. Please send them today. We need them to put on the letters, or else the letters blow about. The Post Office.*
-
-And below that, in very small print: *We read everything.*
-
-"I'd forgotten that," said Jorvane. "They're right. The roof did stay on."
-
-"But how do they know that you've got forty-seven?" asked Alice.
-
-Nobody answered. Jorvane looked at the ink on her finger. It was from that morning.
-
-"My letter's to my *sister*," she said.
-
-Behind them the second foot row lay on the first. There were forty-seven stones in it, and apart from those there was one single foot stone left in the yard. It lay beside the donkey, who was scratching himself on it.
-
-The carter opened his book. "Well, then," he said, for a debt is a job like any other. "How many carts?"
-
-"That's the same thing the other way round," said Alice quickly. "It's minus forty-seven. So put a minus in front of it. Minus seven carts, rest five."
-
-She said it so firmly that the carter had already written it. He got as far as the five. Then he stopped, licked the pencil, and began to work it out, for he checked everything. It took a while.
-
-"Minus seven carts, that's forty-two that go away," he said. "And a rest of five, those lie here, I've got those. Forty-two away and five here. That makes thirty-seven that I've delivered." He looked at the letter. "They want forty-seven."
-
-"Then the rest has to be minus five," said Alice.
-
-"I can't put minus five stones down in the grass."
-
-Alice opened her mouth and closed it. She had been so sure of it, and it was such a small minus.
-
-Now you have the pencil. There are to be forty-seven stones at the post office in the evening, not one more and not one less. The carter drives with six or not at all. And what is in the last column has to lie here in the grass, or it has to be nought. How many carts does he need, and what is the rest?
-
-![Figure 2. The line of the carter, with a mark for each full cart. The rest is always measured from the mark on the left.](figs/2-line.svg)
-
-"Seven aren't enough," said Oliver. He had his pebbles again. "After seven, five stones still have to go, and he can't drive with five."
-
-"So he's stuck," said Jexver.
-
-"No. He takes six."
-
-"Then they've got one too many."
-
-"Yes! And he brings it back!" Oliver put the pebble down in front of him in the grass. "Eight carts go down. That's forty-eight, that's one too many, and that one comes home on the donkey. And there it lies. That's the rest! Minus eight carts, rest *one*."
-
-The carter worked it out. Forty-eight away and one here. He nodded, and he crossed out the line and wrote a new one.
+The donkey solved the problem, because it pulls six stones or none. If seven carts go to the bridge, five stones are still owed. So an eighth has to go. Eight carts bring $48$ stones, the debt is paid, and the bridge builders hand one stone back.
 
 $$-47=(-8)\cdot6+1$$
 
-"Eight," said Alice. She was looking at the two lines in the book, one below the other. "With seven for one and eight for the other. And with five here and one there." She thought about it. "It isn't the other way round at all. There it's what stays behind in the grass, and here it's what comes back. But it's always what's lying *here*."
+The remainder is $1$, the stone that came home. But why is the quotient $-8$? Last week carts left the yard for the bridge too, and it was $+7$. The sign does not tell where the carts go. It tells what the number is made of. A heap of $47$ is seven loads of $+6$ and $5$ stones. A debt of $47$ is eight loads of $-6$ and $1$ stone back, and $8\cdot(-6)=(-8)\cdot6$.
 
-"Five and one is six," said Jexver, and wrote it down, for he wrote everything down.
+![Figure 3. A debt of 47 stones. Eight carts bring one stone too many, and that stone comes back.](figs/03-en.svg)
+
+Does every debt have such a slip? The row of rests cannot start at $-47$ and go down, for then no number in it is at least $0$. So first pay in full loads, one after the other:
+
+$$-47,\ -41,\ -35,\ \dots,\ -11,\ -5,\ 1$$
+
+After enough loads the number is no longer below $0$. If it were $6$ or more, we could take loads away again, as before. So a good slip exists here too. The proof that there is only one did not ask about the sign. The theorem holds for **all** integers $a$.
+
+Why is the remainder not $5$ again? On the number line one sees it at once. The quotient belongs to the last multiple of $6$ that is not beyond the number. For $47$ that is $42$, and from there it is $5$ steps to the right. For $-47$ it is $-48$, and from there it is only $1$ step. From $47$ up to $48$ it is $1$ step too, and on the other side of $0$ this same step leads from $-48$ to $-47$. The two remainders $5$ and $1$ add up to a full load.
+
+![Figure 4. The remainder is the way from the last multiple of 6 on the left. It is measured to the right on both sides of 0.](figs/04-en.svg)
+
+| Number | Quotient | Remainder | Check |
+|---:|---:|---:|---|
+| $47$ | $7$ | $5$ | $7\cdot6+5$ |
+| $-47$ | $-8$ | $1$ | $(-8)\cdot6+1$ |
+| $48$ | $8$ | $0$ | $8\cdot6+0$ |
+| $-48$ | $-8$ | $0$ | $(-8)\cdot6+0$ |
+| $4$ | $0$ | $4$ | $0\cdot6+4$ |
+| $0$ | $0$ | $0$ | $0\cdot6+0$ |
+
+If you ask a computer, be careful. In the languages C, Java and Go, what is left of $-47$ after division by $6$ is given as $-5$, as Oliver said. In Python it is $1$. Both slips add up, but they follow different rules, and a programmer has to know which.
+
+## Six drawers for all numbers
+
+Now each integer has exactly one remainder when it is divided by $6$. So one can put all integers into six drawers, with the labels $0$ to $5$. None is left outside, and none lies in two drawers. In drawer $0$ are the numbers that $6$ divides, for "remainder $0$" and "goes in without a rest" are the same thing.
+
+![Figure 5. Six drawers. Each integer lies in exactly one of them, also the numbers below 0.](figs/05-en.svg)
+
+With carts for two stones there are only two drawers. In one lie the numbers $2k$, in the other the numbers $2k+1$. They are the even and the odd numbers. Everybody believes that each number is even or odd and never both. Now it has a reason: there is a remainder, there is only one, and below $2$ there is room only for $0$ and $1$.
+
+The drawers can do more. The customer wants to lay the $47$ stones as a full square, with as many in a row as there are rows. Does that work? One could try. But let us ask for the remainder. Carts for two stones do not help, because $47$ leaves $1$, and so does the square $25$. So take carts for three. The side of a square is $3k$ or $3k+1$ or $3k+2$ stones long. There is no fourth case. For the side $3k+1$ we get
+
+$$(3k+1)(3k+1)=9k^2+6k+1=3\,(3k^2+2k)+1.$$
+
+With $k=1$ this is a square of side $4$, and $16=3\cdot5+1$. The other two cases go in the same way:
+
+| Side | Number of stones in the square | Remainder |
+|---|---|---:|
+| $3k$ | $3\,(3k^2)$ | $0$ |
+| $3k+1$ | $3\,(3k^2+2k)+1$ | $1$ |
+| $3k+2$ | $3\,(3k^2+4k+1)+1$ | $1$ |
+
+So a square of whole stones never leaves the remainder $2$. But $47=3\cdot15+2$. This cannot be a square, and neither can any other number in that drawer, however long it is. Three cases have settled infinitely many squares, because each number lies in one of the three drawers.
+
+![Figure 6. A square of side 5 = 3 + 2. The four pieces have 9, 6, 6 and 4 stones. Only the 4 leaves one over.](figs/06-en.svg)
+
+The professor now accepts a slip only if what is left over is at least $0$ and below $6$. There is one such slip each morning, whoever writes it.
+
+## The road so far
+
+![Figure 7. The theorem rests on the two reasons on top, and the drawers rest on the theorem.](figs/07-en.svg)
+
+The rest used to be the thing that made a stone or a cart fail. Now it is a second answer that belongs to each division, and one can work with it.
+
+::: {.verse}
+**The Last Cart**
+
+| Fill up the carts while a load can be found.
+| The rest is too little, and stays on the ground.
+| If it were as much as a full cart, or more,
+| Another could go where the last went before.
+
+| And if you owe stones, let the carts pay for all.
+| The rest is what comes back again, and it's small.
+:::
+
+One can do the same with a rod and a stone. Lay the rod along the stone as often as it goes. The piece that is left is shorter than the rod. Then it could itself be a rod. Whom could it measure?
 
 ## The mathematical secret
 
-This is called **division with remainder**. Let $a$ be an integer and let $b$ be an integer above nought. Then there are integers $q$ and $r$ with
+> **The division algorithm.** Let $a$ and $b$ be integers with $b>0$. There is exactly one pair of integers $q$ and $r$ with
+>
+> $$a=qb+r\qquad\text{and}\qquad 0\le r<b.$$
+>
+> $q$ is the **quotient** and $r$ is the **remainder** of $a$ on division by $b$. The remainder is also written $a\bmod b$.
+>
+> **Remainder zero.** For $b>0$: $b\mid a$ exactly when $a\bmod b=0$.
+>
+> **Even and odd.** Each integer is $2k$ or $2k+1$ for an integer $k$, and never both.
+>
+> If $b$ is negative, the same is true with $0\le r<\lvert b\rvert$.
 
-$$a=q\cdot b+r\quad\text{and}\quad 0\le r<b,$$
+How to read the signs: $0\le r<b$ says that $r$ is at least $0$ and smaller than $b$, so there are $b$ possible remainders, $0,1,\dots,b-1$. The word "mod" in $47\bmod6=5$ is read "forty-seven modulo six is five". The proof has two halves, and each uses something from 8.1. That there is a pair comes from the smallest number in the row, Rule 8. For a negative $b$ one takes carts for $\lvert b\rvert$ stones and changes the sign of the quotient: $47=7\cdot6+5=(-7)\cdot(-6)+5$. That there is no second pair comes from the fact that no multiple of $b$ lies strictly between $0$ and $b$.
 
-and there is only one such pair. $a$ is the heap, $b$ is what fits on one cart, $q$ is the number of carts, and $r$ is the **remainder**.
+## Alice's notebook
 
-*Why there is such a pair.* Look at all rests that can lie in the grass, that is, at all numbers $a-qb$ that are not below nought. There are some, for one can also send carts away, as many as one needs. By rule 8 of the slate one of them is the smallest one, if it is not nought itself. Could it be $b$ or more? No, for then one could load one more cart, and there would be a smaller one.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| $a=qb+r$ | Full carts and what stays on the ground | Turn a division into an equation |
+| $0\le r<b$ | The coloured strip | Choose the one right slip out of many true ones |
+| Negative numbers | Eight carts, one stone comes back | Get remainders right below $0$ |
+| Drawers | Each number in exactly one | Settle all numbers with a few cases |
 
-*Why there is only one.* That was Oliver on the edge of the cart. Suppose $a=qb+r=q'b+r'$ with two small rests. Then $r-r'=(q'-q)\,b$, so $b$ divides the difference of the rests. But two numbers from $0$ to $b-1$ are less than $b$ apart, and the only multiple of $b$ in that place is $0$. So $r=r'$, and then $q=q'$.
+## Think about it
 
-For a heap below nought the rule is the same, word for word. The line of numbers has a mark at each multiple of $b$. The number $a$ lies on a mark or between two of them. $q$ is the mark on its **left**, and $r$ is how far one still has to go from there to the right:
+1. What are quotient and remainder of $-100$ on division by $7$?
+2. A program tests whether $n$ is odd by asking whether the remainder of $n$ by $2$ equals $1$. It is written in a language that gives $-5$ for $-47$ and $6$. For which $n$ does it go wrong?
+3. In the proof that there is a good slip, where did we use that a cart holds at least one stone?
 
-$$\begin{aligned}47&=7\cdot6+5,&&\text{between }42\text{ and }48,\\-47&=(-8)\cdot6+1,&&\text{between }-48\text{ and }-42.\end{aligned}$$
-
-And the rest is nought exactly if $b$ divides $a$. So the tale of yesterday is one line of the tale of today.
-
-::: {.play #carts-and-rest}
-![](figs/play-still.svg)
-
-**One line in the book.** The carter has six jobs. Send carts, or call carts back, until what lies in the grass is a rest that he accepts. Then write it down. On paper, draw a line from $-50$ to $50$ with a mark at each multiple of 6, and find the marks to the left of 47 and of $-47$.
+::: {.answers}
+**Answers.** 1. $-105=(-15)\cdot7$ is the last multiple that is not beyond $-100$, and from there it is $5$ steps. So the quotient is $-15$ and the remainder is $5$. 2. For the negative odd numbers. For $-3$ this language gives $-1$, and $-1$ is not $1$, so the program says "not odd". One should ask whether the remainder is different from $0$. 3. Where one more cart makes the rest smaller. If a cart holds $0$ stones, the rest stays the same, and the smallest rest does not have to be smaller than a load.
 :::
 
-## Try it at home: what day was it?
+## History notes
 
-What day of the week will it be in 100 days? The weeks are the carts, and seven days go into one. $100=14\cdot7+2$, so fourteen weeks change nothing, and you count two days on from today. Now ask what day it was 100 days *ago*. Most people count two days back, and that is right. But a calendar that only knows how to count on has to do it as the carter does. How many days on does it count? Check it with a real calendar.
+**A slip for the years before 1970.** In 2010 Guido van Rossum, who made the language Python, explained why it rounds a quotient down, so that $-5$ divided by $2$ gives $-3$. In C the same division is cut off toward $0$. One of his examples is about time. Many computers count time in seconds since the start of 1970, and a day has $86\,400$ seconds. So the remainder of the time on division by $86\,400$ tells you how late it is in the day. A moment before 1970 has a negative number. With the remainder that is at least $0$ the answer is still right. With the other kind, he wrote, it would be meaningless.
 
-## Puzzles
+*Source: G. van Rossum, "Why Python's Integer Division Floors", The History of Python, 24 August 2010.*
 
-1. Fill in the line for the carter: $-30$ stones, six on a cart. And what does he write if there are five stones to be moved and nobody has more?
-2. Divide by 3 the square numbers $0,1,4,9,16,25$ and write down the rests. Which rest does not occur? Show that it never occurs: each number is $3k$ or $3k+1$ or $3k+2$.
-3. Jexver divides a number by 6 and has rest 5. Then he divides minus this number by 6. What rest does he get, and why does he not need to know the number?
+**The last day of a long year.** On 31 December 2008, thousands of music players of one kind stopped at the same time. They were the first Zunes with 30 gigabytes, made by Microsoft. The company said that the cause was a fault in the internal clock, in the way in which it dealt with a leap year. The advice to the owners was to let the battery run empty, to charge it, and to switch the player on again the next day. The news did not say more. But one can see why leap years are a trap. A year has $365$ days or $366$. Whoever counts full years from a number of days has carts of two sizes, and has to know before each cart which size comes next.
 
-::: answers
-**1.** $-30=(-5)\cdot6+0$, so five carts go away and nothing comes back. And $5=0\cdot6+5$: no cart, rest 5. That is a line like any other, only the donkey likes it more. **2.** The rests are 0, 1, 1, 0, 1, 1. The rest 2 does not occur. For $(3k)^2=3\cdot3k^2$ has rest 0, $(3k+1)^2=3(3k^2+2k)+1$ has rest 1, and $(3k+2)^2=3(3k^2+4k+1)+1$ has rest 1 as well. **3.** Rest 1. If $a=6q+5$, then $-a=-6q-5=6(-q-1)+1$. Five and one make a full cart.
-:::
-
-## Where the story is not quite true
-
-Not everybody writes the same line for $-47$. Many computers round towards nought, and then they say $-7$ carts and rest $-5$. That is not a wrong sum, it is a different rule, and one has to know which one a machine uses. In the handbook, and in this book, the rest is never below nought. One more thing: six foot stones on a cart with a donkey are too many. It is a strong donkey.
-
-## On the landing
-
-So on Wednesday afternoon they took the second foot row down again.
-
-They did it in good order, from the rock to the gate and from the gate to the old wall. The carter drove. After seven carts five stones were still lying there, and beside them stood the donkey's own stone, which made six. He went down with the eighth cart when it was getting dark. Then he came back, on foot, with one hand on the donkey. The cart had stayed down there, for it does not drive with one. The donkey carried the stone, and he was offended.
-
-They put it down in the grass beside the gate. *Rest 1*, it said in the book.
-
-"And what about the wall?" asked Alice.
-
-It was exactly as high as it had been on Tuesday. Jorvane walked along it, and then along the heaps, and counted with her lips. She did not say anything about the post office. "There are two hundred good ones left," she said. "Maybe. There mustn't be one joint too many. And lime for nine rows, not for ten." She stopped in front of the bundle of rods, and she pulled the one of six out of it and threw it on the grass. "That one's too short. Tomorrow I need the longest one that there is."
-
-"The longest one is sixty," said Jexver.
-
-"The longest one that *fits*," said Jorvane. "On this side, and on that side too."
-
-![Figure 3. Wednesday evening. One stone has come home.](figs/3-back.svg)
-
-At supper nobody said much. Alice wrote the verse on the envelope from the post office, on the inside.
-
-::: verse
-| Now six to a cart, and off down the lane,
-| and six to a cart, and we're loading again.
-| And when it's too few for a cart, let it be:
-| it stays in the grass, and it's easy to see.
-| But if you owe stones, and you're short by a bit,
-| then send one cart more, with the whole lot on it,
-| and wait by the gate till the evening is done:
-| the donkey comes home, and he's carrying one.
-:::
-
-"Are you going to write to your sister tomorrow?" asked Oliver.
-
-"Yes," said Jorvane. She thought about it for a time. "I'll write about the weather."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**At work today · Before 1970**
-
-In the programming language Python $-5$ divided by 2 gives $-3$, if one wants a whole number. In the language C it gives $-2$. Guido van Rossum, who made Python, has explained his choice. Many computers count time in seconds from the beginning of 1970. If one divides such a number by the 86,400 seconds of a day, the remainder is the time of day. For a moment *before* 1970 the number is below nought. With Python's rule the time of day still comes out right. With the other rule, he writes, it "would give a meaningless result".
-
-*Source: Guido van Rossum, "Why Python's Integer Division Floors", The History of Python, 24 August 2010.*
-:::
-
-::: card
-**Somebody was wrong · The 366th day**
-
-On 31 December 2008 thousands of music players of the same kind stopped at the same time, all over the world. They were the first Zune players of Microsoft, the ones with 30 gigabytes. The year 2008 was a leap year, and that day was its day number 366. The company found a fault in the program of the clock, in the place that deals with a leap year. The repair was simple. One had to let the battery run down and wait until the next day was there. Then the players worked again.
-
-*Source: BBC News, 31 December 2008.*
-:::
-
-::: links
-**Next tale:** 8.4, *The Longest Rod That Fits Both*. There are 252 fingers on one side of the gate and 198 on the other. Oliver takes two lists, and Alice takes two cords.
-
-**Look back:** 8.2, *What Goes In without a Rest*, for the case with rest nought. And 6.5, *One Speaker for the Guild*, where the numbers with the same rest were in the same guild.
-
-**A postcard from the station S19** (Trigonometry): *"Dear Alice, a gentleman has turned by minus 400 degrees in our shop, and he asked where he was looking now. We sent him round twice and then on to 320. It is the same place. He is sitting down at the moment. Edmund & Sons, Roundabout Branch."*
-
-**In the Math3 Handbook:** F1, section 8.3, theorem `thm:division-algorithm`, examples `ex:div-quotients` and `ex:div-square-mod-three`, figure `fig:division-line`, and pitfall `pit:div-negative-remainder`.
-:::
+*Source: BBC News, "Microsoft Zune affected by 'bug'", 31 December 2008.*

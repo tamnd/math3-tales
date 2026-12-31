@@ -1,37 +1,39 @@
-"""The sums of F1 6.1: the page of the lane, the letters, the two sides of the table and the puzzles."""
-from itertools import permutations, product
+"""The numbers of F1 6.1: the page of the Book for the first five houses, and the relation "divides" on 1 to 6."""
+from itertools import combinations, product
 
-R = {tuple(p) for p in 'AB AC AD AE BD CA CB DB DE EB EE'.split()}   # the left one knows the right one
-P = 'ABCDE'
-assert len(R) == 11 and len(P)**2 == 25 and 25-11 == 14
+BAKER, DOCTOR, TAILOR, WATCHMAN, SMITH = HOUSES = (1, 2, 3, 4, 5)
+BOOK = {(1, 1), (1, 2), (2, 1), (3, 2), (4, 1), (4, 2), (4, 3), (4, 5), (5, 2), (5, 3)}  # the first knows the second
+CAN = {(1, 'trumpet'), (1, 'drum'), (2, 'drum'), (4, 'triangle'), (5, 'triangle')}
+SUNDAY = {(1, 'trumpet'), (2, 'drum'), (3, 'triangle'), (4, 'triangle'), (5, 'drum')}
+TOOLS = ('trumpet', 'drum', 'triangle')
+DIVIDES = {(a, b) for a in range(1, 7) for b in range(1, 7) if b % a == 0}
 
-# a letter to x may be brought by y if x knows y
-bring = {x: {y for y in P if (x, y) in R} for x in P}
-assert bring == {'A': set('BCDE'), 'B': {'D'}, 'C': set('AB'), 'D': set('BE'), 'E': set('BE')}
-assert ('A', 'B') in R and ('B', 'A') not in R                         # the sweep at the door of the doctor
-assert {x for x in P if (x, 'A') in R} == {'C'}                        # the sweep can knock at one door only
-assert {x for x in P if (x, 'B') in R} == set('ACDE')                  # everybody but the doctor himself knows the doctor
 
-# the other side of the table
-INV = {(b, a) for a, b in R}
-assert len(INV) == 11 and {(b, a) for a, b in INV} == R and INV != R
-assert {frozenset(p) for p in R if p[0] != p[1] and p[::-1] in R} == {frozenset('AC'), frozenset('BD')}
+def inverse(pairs):
+    return {(b, a) for a, b in pairs}
 
-# each of the five carries one letter: two ways, and in one of them the watchman knocks at his own door
-ways = [dict(zip(P, q, strict=True)) for q in permutations(P) if all((x, y) in R for x, y in zip(P, q, strict=True))]   # recipient -> carrier
-assert len(ways) == 2 and all(w['A'] == 'C' and w['C'] == 'A' and w['B'] == 'D' for w in ways) and sum(w['E'] == 'E' for w in ways) == 1
 
-# relations and functions
-assert 2**25 == 33554432 and 2**4 == 16
-two = [set(s) for n in range(16) for s in [[p for i, p in enumerate(product('AB', 'AB')) if n >> i & 1]]]
-assert len(two) == 16 and sum(all(sum(a == x for a, _ in r) == 1 for x in 'AB') for r in two) == 4
+def is_function(pairs, start, end):
+    return all(sum((a, b) in pairs for b in end) == 1 for a in start)
 
-# puzzle 2: divides on 1 to 6
-D = [(a, b) for a in range(1, 7) for b in range(1, 7) if b % a == 0]
-assert len(D) == 14 and sum(a == b for a, b in D) == 6 and [b for a, b in D if a == 2] == [2, 4, 6] and [a for a, b in D if b == 6] == [1, 2, 3, 6]
 
-# the second lane of the play: nobody can bring a letter to C
-R2 = {tuple(p) for p in 'AC AE BA BC DB DC ED EC'.split()}
-assert [x for x in P if not any((x, y) in R2 for y in P)] == ['C'] and all((x, 'C') in R2 for x in 'ABDE')
-assert any(len(set(q)) == 4 for q in product(P, repeat=4) if all((x, y) in R2 for x, y in zip('ABDE', q, strict=True)))
-print('F1 6.1: all sums are right')
+if __name__ == '__main__':
+    everything = set(product(HOUSES, HOUSES))
+    assert len(BOOK) == 10 and everything >= BOOK and len(everything) == 25
+    assert (TAILOR, DOCTOR) in BOOK and (DOCTOR, TAILOR) not in BOOK
+    assert [b for a, b in BOOK if a == DOCTOR] == [BAKER]  # the doctor opens only to the baker
+    assert [a for a, b in BOOK if a == b] == [BAKER]
+    assert sorted(b for a, b in BOOK if a == WATCHMAN) == [1, 2, 3, 5] and not [a for a, b in BOOK if b == WATCHMAN]
+    may_knock = inverse(BOOK)
+    assert sorted(b for a, b in may_knock if a == DOCTOR) == [1, 3, 4, 5]
+    assert sorted(b for a, b in may_knock if a == BAKER) == [1, 2, 4]
+    assert inverse(may_knock) == BOOK and len(may_knock) == 10
+    pairs = list(product((0, 1), (0, 1)))
+    assert sum(1 for k in range(5) for _ in combinations(pairs, k)) == 2 ** 4 == 16
+    assert 2 ** 25 == 33554432 and 2 ** 9 == 512
+    assert not is_function(CAN, HOUSES, TOOLS) and is_function(SUNDAY, HOUSES, TOOLS) and not is_function(inverse(SUNDAY), TOOLS, HOUSES)
+    assert len(DIVIDES) == 14 and [sum(a == n for a, _ in DIVIDES) for n in range(1, 7)] == [6, 3, 2, 1, 1, 1]
+    groups = {a: {a} | {b for x, b in BOOK if x == a} for a in HOUSES}
+    assert all(DOCTOR in g for g in groups.values()) and groups[WATCHMAN] == set(HOUSES)
+    assert {(a, b) for a in (1, 2, 3) for b in (1, 2, 3) if a < b} == {(1, 2), (1, 3), (2, 3)}
+    print('ok')

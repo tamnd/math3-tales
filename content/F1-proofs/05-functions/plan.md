@@ -1,64 +1,74 @@
 # Plan: The Cloakroom of the Opera
 
-F1, Chapter 5, sections 5.1 to 5.7. This page is for writers. It tells the end.
+F1, Chapter 5, sections 5.1 to 5.7 and the workshop. This page is for writers. It tells the end.
 
-| Line | Answer |
-| --- | --- |
-| Trouble | On the last night of May it was so warm that the whole audience went home without coats. The coats lay in Loxenn's house all summer. Now 312 coats are back in one box, there are 312 hooks, and the old attendant has retired and has taken the system along |
-| Clock | The first night of the season is on Saturday. The guests come without coats, for their coats are here. After the last song it is cold, and everybody wants the right coat at once |
-| Mystery | What was the system? And whose is the one coat that no guest brought? The first question is answered on Wednesday. The second one is not answered in this chapter |
-| Low point | 5.5. On Friday evening each coat of the rehearsal goes back to its seat, but the hats do not. The rule for the hats was a good rule, and it cannot be read backwards |
-| Rescue | 5.7. In the rain each guest gets two hooks, and the clerk at the small window says yes: no two tickets agree |
-| Tool | Begin with the coat, not with the hook. Then ask of the rule: does it share a hook, does it leave out a hook, can one read it backwards? |
-| Door riddle | It is printed over 5.1. The answer is a rule that gives each thing exactly one answer, a function |
-| Way out | The rails run across the stage. The fifth gate is the iron door behind it. By order of the fire brigade it opens only when the house is empty, and the house is not empty as long as a coat hangs in it. The last coat goes along on the train |
+The cloakroom of the opera has one simple question: where does this coat hang? Each coat must get exactly one answer. That is a function. The rest of the chapter asks what such a rule keeps and what it loses. The summit is 5.5: a rule can be read backwards only when no hook is shared and no hook is empty, and the reader can say what goes wrong when one of the two fails.
 
-## The chain
+The guest is Loxenn. He is seventy-nine, has a white moustache and has kept the cloakroom for fifty years. This is his last week. The system has always been in his head only, so Alice and Oliver help him to write it down. Loxenn asks short questions and hangs coats back where they belong. There is no long plot, and each tale can be read alone.
 
-| Day | Tale | What happens | Then |
+## The knowledge list
+
+| Section | Idea | Wrong belief | Scene |
 | --- | --- | --- | --- |
-| Monday | 5.1 Each Coat, One Hook | Oliver and Alice write a list from both ends. One coat has two hooks on it, and one coat has none. Oliver wants to forbid the wrong thing: he takes the coats off that share a hook | each coat gets one hook, and hooks may be shared. The coats hang by the first button |
-| Tuesday | 5.2 Whose Coats Hang There? | The director has two lists of hooks in his office. One hook is on both, and so he looks for a Friend of the Opera who writes for the newspaper. There is no such person. Two coats hang on the hook | the director hangs up a second notice and gives his own box away for Saturday. Alice takes a hook as her question and finds a slip in each pocket |
-| Wednesday | 5.3 First the Coat, Then the Number | The slips name the seats. A faint line on the wall names the hook for each seat: twice, and on the left one less. Alice takes away one first and then doubles, and 13 coats have no hook at all | Euclid goes through the flour and under the brush, and then under the brush and through the flour. By evening each coat has a hook, and one coat is left over |
-| Thursday | 5.4 No Hook Shared, No Hook Empty | The fire officer wants no hook shared, the director wants no hook empty. Oliver believes that it is the same wish. There are 311 slips and 312 hooks | the last coat has no slip but an old ticket with a line of chalk. It hangs on the hook that no guest reaches |
-| Friday | 5.5 The Way Back | The dress rehearsal. During the last song the coats are carried from the hooks to the seats. One must read the rule backwards, and the first helper halves too early | the coats come home, the hats do not |
-| Saturday morning | 5.6 The Row That Goes On | The builder is to number the hooks: 1, 2, 3 and so on. He does. At ten o'clock he is on the harbour bridge | Oliver writes "up to" on the slip. The street is full of hooks, and it begins to rain |
-| Saturday evening | 5.7 The Clerk Reads the Tickets | Coat and umbrella: guest $n$ gets the hooks $2n$ and $2n-1$. Oliver must show that no two tickets agree. The clerk says no to examples and yes to two names for one coat | the coats go home. One is left, and the iron door stays shut until Alice takes it to the train |
+| 5.1 | A function gives each input exactly one output. Domain, codomain, value, graph, range, equal functions | Two coats on one hook break the rule | A fur coat hangs over two hooks, a raincoat lies on a chair, and two coats share a hook. Only two of these three are faults |
+| 5.2 | Image and preimage of a set. The preimage keeps "and", "or" and "not". The image keeps "or" only | One hook on both lists means one coat on both lists | Oliver waits for the man who sings and plays the trumpet at the same time |
+| 5.3 | Composition, its order, the brackets that do not matter, the identity | The order of two steps does not matter | Double and take one away, in the wrong order: each coat hangs under the wet umbrella of its neighbour |
+| 5.4 | Injective, surjective, bijective, how to show and how to disprove each, counting, the drawer principle, composites | "No hook shared" and "no hook empty" are one wish | Six guests, seven hooks, no hook shared and no hook empty. So one coat was brought by no guest |
+| 5.5 | Inverse function: both round trips, one inverse at most, bijective if and only if there is an inverse, the reverse order, one-sided inverses | Each rule can be read backwards if one is clever | Hats that share a shelf by colour do not find their owners again |
+| 5.6 | Sequences, finite lists, families, how many functions there are | A row of numbers is the heap of its numbers | The builder gets a slip without the words "up to forty" and numbers hooks as far as the harbour bridge |
+| 5.7 | Functions in Lean, two names for one coat, the backwards proof | Many examples are a proof | The clerk at the small window says "no" to a hundred good tickets. One gentleman stands in a list under two names |
+| Workshop, An Evening behind the Counter | Two faults that come together, two orders of beans, the sum of two dice | One can always have one fault without the other | Three coats on three hooks |
 
-The batons are a button, a slip in a pocket, a coat that is left over, a hook that nobody reaches, a wrong hat, a street full of hooks, and two ladies in a queue.
+## Ideas of each section
 
-## Who finds what
+- 5.1: each input gets a value; only one value; the value lies in the codomain; two inputs may share a value; arrow diagram and graph; the vertical line; range and codomain; equal functions.
+- 5.2: image; preimage; preimage of "and", "or", "not"; image of "and" is only a part; the round trips from both ends; the sign does not promise an inverse; an empty preimage.
+- 5.3: first f, then g, written from the right; the middle must fit; the order; sometimes only one order has a sense; the brackets; the identity; preimages step by step.
+- 5.4: injective with the proof form "same hook, so same coat"; surjective with "for each hook I name a coat"; four cases; one pair or one hook disproves; domain and codomain belong to the question; counting and the drawer principle; endless sets behave in another way; composites.
+- 5.5: the inverse and both checks; the inverse of the rule is found by solving; at most one; bijective in both directions; the last step comes off first; what a shared hook loses and what an empty hook loses; repairs from one side; the square and the square root.
+- 5.6: a sequence is a function on the natural numbers; the row and the set of its values; a finite list and a pair; a family; the number of functions; the empty function; functions without a shared value.
+- 5.7: a function has a type; the three definitions; intro, have, omega; the backwards proof with apply and exact; what the clerk does not know.
 
-| Tale | Who finds the idea | Who is wrong |
-| --- | --- | --- |
-| 5.1 | Alice | Oliver, who forbids the wrong thing |
-| 5.2 | Oliver | The director, who hangs up a notice about a person who does not exist |
-| 5.3 | Oliver, with Euclid | Alice, who takes away one too early |
-| 5.4 | Alice | Oliver, who believes that the two wishes are one |
-| 5.5 | Alice, for the coats. Nobody, for the hats | The second violin, who halves too early, and the director, who loves his shelf |
-| 5.6 | Oliver | The builder, and he is not at fault |
-| 5.7 | Oliver | Oliver himself, who begins with examples |
+## The scenes and the endings
 
-## New people
+| Tale | Way in | Odd event | Last question |
+| --- | --- | --- | --- |
+| 5.1 | A system that lives in one head | A fur coat is pulled in two directions | Who hangs on hook 1? |
+| 5.2 | Two notes that lie on the counter after the last song | The singing trumpeter who does not exist | What if one rule follows another one? |
+| 5.3 | Oliver asks for a number before there is a number | Water runs into the pocket of the neighbour | Can two guests ever get the same hook? |
+| 5.4 | Loxenn makes two wishes in one breath | The seventh coat | Can one go from the hook back to the guest? |
+| 5.5 | The last song is a machine that produces guests | A small gentleman under a large hat | What if the row of hooks has no end? |
+| 5.6 | Three words are missing on a slip | The builder on the harbour bridge | How does one convince somebody who only says yes or no? |
+| 5.7 | A small window with an iron grille | A gentleman who was in the list twice | Can there be one fault and no more? |
+| Workshop | An evening with nothing to do until the last song | Loxenn puts on the seventh coat, and the finished list gets its hook | What if one thing is joined to many, or to itself? |
 
-- **Fovenna** kept the cloakroom for forty-one years and retired on the last day of the season. She is small and straight and has a grey dress with a white collar. She knows each guest by the cough, and she has heard every opera through a wall and has never seen one. Her wish is to see a third act. She writes one postcard, and she comes on Saturday. In Vietnamese she is "bà Fovenna".
-- **The director** of the opera is large and frightened and wears a red scarf. Whoever is frightened writes notices. He stays without a name. In Vietnamese he is "ông giám đốc".
-- **The builder** does what is written on the slip, all of it. He has a hammer and a cart with number plates and stays without a name. In Vietnamese he is "bác thợ".
-- The fire officer and the second violin have one scene each and no names.
+## What must agree
 
-The usual search pages did not answer on 2026-12-29. The search of the English Wikipedia and the catalogue of Open Library know no Fovenna. That is a smaller check than for the other names of this volume.
+- The week goes from Monday (5.1) to Sunday (5.7). The workshop is the last evening, on Sunday.
+- The short rail by the door has six hooks on Monday. On Tuesday evening Loxenn uses it again. On Thursday it has seven hooks, because he has screwed on one more at the end. In each of the small examples the text says how many hooks there are.
+- The long rail has 240 hooks for 120 tickets. The rule is: ticket n has the coat on hook 2n - 1 and the umbrella on hook 2n. The coat rule is "double, then take one away".
+- In the wrong order ticket n gets 2(n - 1). That is the umbrella hook of ticket n - 1, and for ticket 1 it is hook 0, which does not exist.
+- The seventh coat on Thursday is Loxenn's own. The rule is the same in all tales: he hangs it up whenever just one hook is left over. If two or more hooks are empty, they stay empty.
+- The builder works on Saturday. The new rail is in the foyer. He numbers until he stands on the harbour bridge with number 700.
+- Loxenn never says "easy" and never explains first. Professor Abel comes in some tales, asks one question or writes the short sentence at the end of the work.
+- The coats in the cloakroom of Edmund (A1 6.6) belong to another book. This chapter does not use them.
 
-## Things that must agree
+## Words
 
-- There are 312 coats and 312 hooks. The hooks are on 13 rails, A to M, with 24 hooks on each. The hall has 13 rows, A to M, with 12 seats on the left of the aisle and 12 on the right. The seats are counted from the aisle.
-- The rule of Fovenna: the row gives the rail. On the right, seat $k$ has the hook $2k$. On the left, seat $k$ has the hook $2k-1$. The odd hooks are on the left side of each rail, the even ones on the right side.
-- The wrong order gives $2(k-1)$. Then seat 1 on the left gets hook 0, which is not there: 13 coats. The other 143 coats of the left side land on a hook of the right side.
-- There are 311 guests. The seat M right 12 is behind a pillar and has not been sold for years. Its hook is number 24 on rail M, and in 5.6 it gets the number 312.
-- The last coat is small and brown and has a mended pocket. In the pocket is an old ticket, and on it in chalk: "Remember: not both even". Alice copies it, and nobody explains it. The professor says something about a pillar that nobody has told him, and looks at the coat a little too long. That is all. In 12.2 the coat is given back.
-- The builder counts the hooks through: on rail number $r$ the hook $h$ gets $24(r-1)+h$. Inside that is 1 to 312. He stops at 700.
-- On Saturday guest $n$ has the coat on hook $2n$ and the umbrella on hook $2n-1$, for $n$ from 1 to 312. The coats are moved from the end, or hook 2 would not be free. The last one is 624.
-- The rule of the hats is the size. The hats of the rehearsal hang on five hooks, and eleven of them on one.
-- The iron door behind the stage is the fifth gate. Vernaxa punches the fifth hole in 5.7.
-- The cups for the third act come from 4.4. They are broken or blue and never both.
-- The small window opens in 5.7 and only there.
-- Two ladies of the next town stand in the queue at the end. Each says that she is before the other, one by age and one by the time of coming. 6.1 begins in their town.
+| English | Vietnamese |
+| --- | --- |
+| cloakroom, hook, rail | phòng gửi áo, cái móc, thanh treo |
+| ticket | tấm vé |
+| list | danh sách |
+| empty set | tập rỗng |
+| drawer principle | nguyên lý ngăn kéo, nguyên lý Dirichlet |
+| to prove | chứng minh |
+| shared hook, empty hook | móc chung, móc trống |
+| function, domain, codomain, value | hàm, tập xác định, tập đích, giá trị |
+| range | tập giá trị |
+| image, preimage | ảnh, tạo ảnh |
+| composition, identity, inverse | hàm hợp, hàm đồng nhất, hàm ngược |
+| injective, surjective, bijective | đơn ánh, toàn ánh, song ánh |
+| sequence, finite list, indexed family | dãy, bộ, họ tập hợp được đánh chỉ số |
+| Loxenn | ông Loxenn, he calls the two "các cháu" |
+| the builder, the clerk | bác thợ, người thư ký |

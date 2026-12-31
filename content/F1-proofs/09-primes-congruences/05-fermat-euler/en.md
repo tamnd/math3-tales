@@ -1,250 +1,190 @@
 ---
 title: The Step That Comes Home
+form: 2
+quote: "I turned left at every corner and was back in time for my own breakfast."
+by: "A guest of the kingdom, on a postcard to himself"
 ---
 
-::: sofar
-**The story so far.** The ninth gate opens for a letter that anybody may read and only one can understand. The keeper of gate ten once sent an iron box for this, and on its lid stands 3233. On Thursday the children found out that the lid is a clock. Oliver would like to have a smaller one first.
+The crank stood at 3 and the hand at 1. Does the hand come back to 1 if one turns and turns? It does. On Friday morning, before the first parcel, Oliver turned the crank six times. At the sixth turn a small door sprang open above the dial, a wooden bird came out, called "Cuckoo!", and was gone again.
+
+The postmistress put the kettle on. It is a rule of the house, older than the crank, that tea is served when the bird calls. And the bird calls each time the hand comes to the hour 1. Then the hand is "home", as the postmistress says.
+
+What had the hand done until then? Each turn multiplies by 3, and of the result only the hour is kept. So 1 became 3. Then came 9, which is 2 on this clock, then 6, then 18, which is 4, then 12, which is 5, and in the end 15, which is 1.
+
+![Figure 1. The crank is set to 3. The small numbers count the turns. The hand visits all the hours from 1 to 6 and is home after six turns.](figs/01-en.svg)
+
+Oliver said that it had to be six, because the clock has seven hours and nothing ever comes to 0. That was a good guess. But the crank can be set to other numbers too, and Alice tried them.
+
+| Crank | Start | 1 | 2 | 3 | 4 | 5 | 6 |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 1 | 1 | 1 | 1 | 1 | 1 | **1** |
+| 2 | 1 | 2 | 4 | 1 | 2 | 4 | **1** |
+| 3 | 1 | 3 | 2 | 6 | 4 | 5 | **1** |
+| 4 | 1 | 4 | 2 | 1 | 4 | 2 | **1** |
+| 5 | 1 | 5 | 4 | 6 | 2 | 3 | **1** |
+| 6 | 1 | 6 | 1 | 6 | 1 | 6 | **1** |
+
+Some are home earlier and then walk the same round again. But after six turns all are home. Only the 0 is missing in the table. A crank at 0 sends the hand to 0 with the first turn, and there it stays for ever.
+
+In these six rows the bird called fifteen times. The postmistress is a woman who keeps to a rule. She was at her fifteenth cup when Alice, to give her a rest, put another dial on the clock.
+
+## The bird that did not come
+
+It was the dial with ten hours. Oliver expected the bird after nine turns. He set the crank to 2.
+
+The hand went from 1 to 2, to 4, to 8, to 6 and to 2. From there it went round and round through the same four hours, and the 1 was not one of them. Oliver turned a hundred times. The driver came in for his cup and got none.
+
+::: {.verse}
+**No Tea Today**
+
+| We put the dial of ten in place
+|     And set the crank to two.
+| The hand went two, four, eight and six,
+|     And round again it flew.
+|
+| The kettle stood upon the stove,
+|     The cups stood in a row.
+| The bird is waiting for the One,
+|     And there we never go.
 :::
 
-On Friday there was ice on the inside of the windows, and Mr Edmund had a new sign.
+![Figure 2. Ten hours, and the crank is set to 2. The hand leaves the 1 and falls into a round without it.](figs/02-en.svg)
 
-NOBODY CAN TELL FROM OUR TAG WHICH NUMBER YOU CHOSE.
+So Oliver's rule "one turn less than there are hours" is no rule for all clocks. What have seven hours that ten do not have? Seven is a prime. But why should that matter to a crank? Six rows of a table say nothing about a clock with 61 hours, and nobody wants to turn that one sixty times for each number.
 
-Under it stood a row of tea tins. Each of them had a lock with a wheel on it, and a line of small letters on the lid. *11. Multiply ten times. Keep the rest. Write it on the tag.*
+## Six letters change their places
 
-"That's our box!" said Oliver. "Only small!"
+In the wall beside the clock are the pigeonholes. Alice took the holes 1 to 6 and put a letter into each. Then she gave one order to all the letters: multiply the number of your hole by 3, on the clock with seven hours. The letter from hole 1 goes to 3, since $3\cdot1=3$. The letter from hole 2 goes to 6. The letter from hole 3 goes to 2, since $3\cdot3=9$ stands at 2, and so on.
 
-"We have made it handier," said Mr Edmund. "One has seen the big one in the hall, and one has thought about it. Two farthings."
+![Figure 3. Six letters, and each goes to three times its number on the clock. Afterwards each hole has one letter again.](figs/03-en.svg)
 
-Oliver paid, and he carried the tin to the desk with Alice and the boy with the long legs behind him. He thought of the 4 and did not tell anybody. He set the wheel to it and shut the lid. Then he multiplied, on the clock with eleven hours. Four times four is sixteen, that is 5. Times four is twenty, that is 9. Then came 3, then 1, then 4 again. When he had the four ten times, he was standing on the 1. He wrote a 1 on the tag.
+The letters went to 3, 6, 2, 5, 1 and 4. No hole was left empty, and none had two. There are two reasons for this.
 
-"One," read Alice. "Now me." She thought of the 7. She went to the 5, the 2, the 3, the 10, the 4, the 6, the 9 and the 8, all round the hall, and when she had the seven ten times, she was standing on the 1.
+First, no letter gets to 0. For that, 7 would have to go into 3 times the number of the hole. By Euclid's lemma (tale 9.1) it would then go into 3 or into a number from 1 to 6, and it goes into neither. Second, no two letters meet. If 3 times one hole and 3 times another were the same hour, one could cancel the 3, for that is allowed on a prime clock (tale 9.4). So it would have been one hole from the start. Six letters, none at 0 and no two together: the six holes are full again.
 
-"I had the ten," said the boy. "It just hops. Ten, one, ten, one. In the end I've got a one too."
+Now multiply. Before the move the numbers of the full holes have the product $1\cdot2\cdot3\cdot4\cdot5\cdot6=720$. After the move the same six holes are full, so the product of their numbers is 720 again. One can also calculate it letter by letter, and each letter brings a 3 along:
 
-They looked at the three tags. Then they tried all the numbers that were left, from 1 to 10. It was always a 1.
+$$(3\cdot1)\cdot(3\cdot2)\cdot(3\cdot3)\cdot(3\cdot4)\cdot(3\cdot5)\cdot(3\cdot6)=3^6\cdot720.$$
 
-Oliver took the tin back to the counter. "They're all the same!"
+As a number this is much larger than 720, because $3\cdot4$ is 12 and not 5. But on the clock 12 and 5 are the same hour, and one may take remainders before one multiplies. So $3^6\cdot720$ and $720$ stand at the same hour. All the factors of 720 are numbers from 1 to 6, so 7 does not go into 720, and one may cancel it. What remains is
 
-"That is what it says on the sign," said Mr Edmund. "Nobody can tell."
+$$3^6\equiv1\pmod7.$$
 
-"But the one who gets the box can't tell either!"
+So six turns by 3 lead from 1 to 1. The calculation agrees: $3^6=729=104\cdot7+1$.
 
-"No," said Mr Edmund. "That is included."
+May one put other numbers in the place of the 3 and the 7? Of the 3 we used only that 7 does not go into it. Of the 7 we used only that it is a prime, for Euclid's lemma and for the cancelling. So the same letters prove the sentence for each prime clock. If the number of hours is a prime $p$, and if $p$ does not go into $a$, then the hand is home after $p-1$ turns by $a$. The professor, who had come for tea and had stayed for the letters, told them that this is **Fermat's little theorem**.
 
-## All of them home at ten
+On the dial with ten hours the proof breaks at a place one can point to. With the crank at 2 the letters from 1 and from 6 both go to 2, and the letter from 5 goes to 0. No odd hole gets any letter at all. "The same holes as before" is the sentence that is false there.
 
-Oliver was cross about the two farthings. Alice was not. She had written all ten walks below each other, and she had forgotten that it was cold.
+![Figure 4. The same order with ten hours and the crank at 2. Two letters meet in each of the holes 2, 4, 6 and 8, and one lands at 0.](figs/04-en.svg)
 
-"Look," she said. "The ten's home after two steps, and then it sets out again. The four's home after five. The seven needs all ten. They go completely different ways, and some of them go several times. But at ten they're *all* at home."
+## The turn that takes back a turn
 
-"What do you mean, home?"
+Look at the last step before home. By 3 the hand stood at 5, and one more turn brought it to 1. So $5\cdot3\equiv1$. Whoever turns once by 3 and then once by 5 has multiplied by 15, and on this clock that is the same as multiplying by 1. The 5 takes back what the 3 has done.
 
-"On the 1. If I'm on the 1 and multiply by seven, I'm on the seven again, and it all begins from the front."
+Two such numbers are **inverse** to each other. On the clock with seven hours each hour except 0 has its inverse. It is the hour at which the hand stands one step before home.
 
-![Figure 1. Each number multiplies by itself on the clock with eleven hours. Some come to the 1 early. With the tenth step they are all there.](figs/1-walks.svg)
+On the dial with ten hours one must look more closely. There $3\cdot7=21$ stands at 1, and $9\cdot9=81$ too, and $1\cdot1$ anyway. The 2 has no inverse, since each multiple of 2 is even and can never stand at 1. For the 5 it is the same with the fives. But 1, 3, 7 and 9 have no common divisor with 10 except 1, so they may be cancelled (tale 9.4). Put a letter into each of the ten holes and set the crank to one of these four numbers. No two letters meet, so all ten holes are full again. One letter lies in hole 1, and it came from the inverse.
 
-"Eleven hours, and ten steps," said Oliver. "Is it like that with seven hours too?"
+![Figure 5. Who is inverse to whom. With seven hours each hour but 0 has an inverse, with ten hours only 1, 3, 7 and 9.](figs/05-en.svg)
 
-They tried it. With seven hours they were all home after six steps. With thirteen hours it took them until ten o'clock, and then they were all home after twelve.
+Now put letters only into the holes 1, 3, 7 and 9, and leave the crank at one of these four numbers. The four letters change places among themselves. Why does none leave the four holes? None of the four numbers has a factor 2 or a factor 5. Then the product of two of them has none either, and so it stands at 1, 3, 7 or 9 again. No two letters meet, since one may cancel. So the same proof gives home after **four** turns. By 3 the hand goes 1, 3, 9, 7, 1, and the driver got his tea. In general the number of turns is the number of hours that have an inverse. This is **Euler's theorem**. On a prime clock only the 0 is without an inverse, and Euler's theorem is Fermat's.
 
-"One less each time," said the boy.
+## What a round is good for
 
-"I want a because," said Alice.
+Where does the hand stand after a hundred turns by 3 on the clock with seven hours? Six turns are a full round. A hundred turns are sixteen rounds and four turns, and after four turns it stands at 4. So $3^{100}$ leaves the remainder 4, and nobody has seen the number, which has 48 digits.
 
-## Ten letters change places
+There are two clocks here. One shows the hour and has seven hours. The other counts the turns and has only six.
 
-It was Oliver who began to lay letters on the floor. He drew a ring with eleven hours, and he put a letter on each place from the 1 to the 10. The nought stayed empty.
+![Figure 6. The turns have a clock of their own, with six places. A hundred turns end where four turns end.](figs/06-en.svg)
 
-"Yesterday I went in steps of four," he said. "On your clock I came to each place once. So now they *all* go at the same time. The letter on the 1 goes to the 4. The one on the 2 goes to the 8. The one on the 3 goes to twelve, and that's the 1." He crawled round the ring on his knees and pushed letters. "Each one goes to four times its place."
+And can the bird tell us which numbers are prime? Build a clock with $n$ hours, set the crank to 2 and turn $n-1$ times. If the bird does not call at the last turn and $n$ is odd, then $n$ is certainly not prime, for Fermat's theorem would have brought it. For $n=9$ one gets $2^8=256=28\cdot9+4$. No bird, so 9 is composite, and we know this without a divisor.
 
-"And why should there be only one on each?" asked Alice.
+But if the bird calls, take care. For 341 hours $2^{10}=1024=3\cdot341+1$, so the hand is home after 10 turns and therefore also after 340. The bird calls. And yet $341=11\cdot31$.
 
-"Suppose two of them bump into each other. This one, and that one. Then four times this and four times that are on the same place. So eleven goes into four times the *difference*." He sat back on his heels. "And eleven's a grey bag. It can't put a two into the four and the rest somewhere else. It goes into the four, or it goes into the difference, whole or not at all. And both are too small."
+| Hours | Turns by 2 | The hand stands at | The bird | Prime? |
+|---:|---:|---:|---|---|
+| 7 | 6 | 1 | calls | yes |
+| 9 | 8 | 4 | is silent | no, 3 · 3 |
+| 11 | 10 | 1 | calls | yes |
+| 15 | 14 | 4 | is silent | no, 3 · 5 |
+| 341 | 340 | 1 | calls | no, 11 · 31 |
 
-"And ten can do that," said Alice. "Ten splits. It put its two into the four, and its five into the difference between three and eight. That's why there were two bottles!"
+So the bird calls for each odd prime, and now and then for another number.
 
-"So it's because yours was a *prime*."
+## The road so far
 
-They were both quiet for a moment, for that had been bothering them since the day before.
+![Figure 7. What lies on what. The letters need that one may cancel. The two theorems lie on the letters, and Euler's also needs the hours with an inverse.](figs/07-en.svg)
 
-The letters lay there. On each place there was one, just as before. The heap had not changed, only the letters had changed places.
+::: {.verse}
+**Six Letters**
 
-"Now multiply them," said Alice slowly.
+| Six letters moved, and each one found
+|     A pigeonhole its own.
+| The holes were full as they had been,
+|     And nought was left alone.
+|
+| Each letter brought a three along,
+|     The hour stayed the same.
+| So six full turns by three lead home
+|     To One, from which we came.
+|
+| But take a prime to count the hours,
+|     And do not turn by nought,
+| Or else two letters may collide,
+|     And home be vainly sought.
+:::
 
-"Which ones?"
-
-"All ten. The whole ring. Before, that was one times two times three, up to ten. I don't know what that is, and I don't want to know. I call it the heap. And now?"
-
-"Now it's the same heap."
-
-"But there's a four in each of them. You multiplied each letter by four. There are ten fours in it that weren't there before." She had stood up. "Ten fours came into the hall, and the heap didn't notice. So the ten fours together do *nothing*."
-
-"They're a one," said Oliver.
-
-"They're a one! And with the seven it's the same, and with each one that isn't the nought. They *have* to come home at ten. They can't help it."
-
-"And the heap?" asked the boy. "Don't you have to know what it was?"
-
-"One can take it away on both sides. There's no eleven in it. It's made of nothing but numbers that are too small."
-
-![Figure 2. Each letter goes to four times its place on the clock with eleven hours. On each place there is again one letter.](figs/2-letters.svg)
-
-## One try
-
-"Then I know what's wrong with the tin," said Alice.
-
-She borrowed the engraver's file, scratched out the *ten* and wrote *three* over it. "Now go away," she said to the boy. "Put something in, shut it with a number, and write on the tag what comes out. But not nought and not one, they give themselves away."
-
-The boy went behind the pillar. In his pocket he had a piece of gingerbread from Monday, and one could hear it when it fell into the tin. He came back and put the tin on the desk. On the tag was a 2.
-
-"I could just try it," said Oliver. "There are only eleven."
-
-"You get *one* try," said the boy. "It's my gingerbread."
-
-What do you say? The boy has a secret number. He had it three times, and that made 2. On its walk each number has ten stops, and at the tenth it is home and begins again. At which stop is the 2? And if you multiply twos, always one more, at which stops do you get off?
-
-"He's got a walk," said Alice, "and I don't know it. At the first stop there's his number. At the tenth there's the 1. And at the third there's a 2, that's what he told us. If I take the two twice, then I have his number six times. That's the sixth stop. Three times is the ninth."
-
-"Four times is the twelfth."
-
-"There isn't a twelfth. It goes round. The twelfth is the second." She drew ten strokes in a ring. "I always go three stops on. Three, six, nine, two, five, eight, *one*."
-
-She stopped with the chalk on the first stop.
-
-"That's where he lives," said Oliver.
-
-"Seven times! I take the two seven times, and then I'm standing at the first stop, and I still don't know the way there." She multiplied. Two, four, eight. Sixteen, that was the 5. Ten. Twenty, that was the 9. Eighteen, that was the 7.
-
-She set the wheel to 7. The lid flew open and hit the inkpot.
-
-The boy looked at his gingerbread. "I didn't tell anybody," he said.
-
-![Figure 3. The walk of the secret number has ten stops. The tag stands at the third. In steps of three Alice comes to the first after seven tags.](figs/3-stops.svg)
-
-They did it four more times. He took the 5, the 8, the 2 and the 9, and each time she had it before he had put his hands back into his pockets. Then Oliver scratched a 9 on the lid of another tin, and it went wrong. The two was home after six steps and not after eight. The three went to the nought and never came out again.
-
-"Nine splits," said Oliver. "It has to be a prime on the lid."
-
-"With a prime I can open it," said Alice. "Each one, if it's got a prime on it. One takes one less, and goes round in steps, and looks when one comes to the 1." She sat down by the First Reader's stove, because her fingers were stiff, and wrote it all down in her notebook, from the letters on the floor up to the gingerbread, so that anybody could follow it. She had never written anything so tidy. She drew a line under it. Then Oliver called from the hall that the thirteen worked too, and she ran.
-
-## The last line first
-
-When they came back, it was warm at the stove, and Rulvenna was sitting beside it. She had both pairs of glasses on. The notebook lay on her knees.
-
-"*So anybody who can multiply can open any box with a prime on its lid*," she read. "That's how it ends. I always begin with that." She turned back some pages. "And then I read the rest after all. The letters on the floor are good. You write a good hand, my child. One doesn't get lost anywhere."
-
-Alice stood in the door. She had chalk up to her elbows. "That was my notebook," she said.
-
-"It was written, and it was in this house." It did not sound unkind. "I read everything that's written in this house. That's my duty. If I left things out, I'd have to know which."
-
-She got up, went to the shelf, and put the iron box on the table. It was heavy, and the tea glasses clinked. 3233.
-
-"Is that a prime?" asked the boy.
-
-Nobody said anything.
-
-"I tried it once," said Rulvenna. "Thirty years ago, on a wet evening. Two doesn't go into it, and neither does three. Five, seven, eleven, thirteen. I did it up to forty-seven, that's fifteen of them, and not one of them went in. Then the candle was down." She put the glasses for between the lines up on her forehead. "I know how it ends."
-
-"One takes one less," said Oliver in a low voice. "3,232."
-
-"And goes round in steps of seventeen. It's all in here." She closed the notebook and gave it back to Alice, with both hands. "Tomorrow you'll put your letter in it and shut it, as the keeper wants, and tell me what's on the tag. And before the last post goes, I'll have read it. Then two people can understand it. And I don't believe that the gate opens for two."
-
-"Do you *want* that?" asked Alice.
-
-Rulvenna thought about it. She looked like somebody who has been told on the first page who did it.
-
-"Nobody has ever asked me that," she said, and went to put coal on.
-
-![Figure 4. The First Reader with the notebook. She always begins with the last line.](figs/4-reader.svg)
-
-The professor had come in for his tea. He read the page while he was standing, first with his glasses and then without. Oliver watched him. Sometimes he found something.
-
-"It is correct," said the professor.
-
-On other days that had been a nice sentence.
+When the crank was back in the drawer, a boy brought a message from the castle. Something precious was coming to the post office on Saturday, and for the night before it the king was sending his guards. The postmistress had to cook soup and air the beds. The boy did not know how many guards there were. He knew only that they do not let themselves be counted. How does one lay the table for such people?
 
 ## The mathematical secret
 
-Let $n\ge2$. A number $x$ with $ax\equiv1\pmod n$ is an **inverse** of $a$ modulo $n$. It exists exactly when $a$ and $n$ have no common divisor except 1. With an inverse one may cancel: from $ab\equiv ac$ it follows that $b\equiv c$. On a clock with a prime number $p$ of hours this works for each $a$ except the multiples of $p$.
+Here $p\nmid a$ means that $p$ does not divide $a$, and $\gcd(a,n)$ is the greatest common divisor of $a$ and $n$.
 
-> **Fermat's little theorem.** Let $p$ be a prime that does not divide $a$. Then $a^{p-1}\equiv1\pmod p$.
+> **Fermat's little theorem.** Let $p$ be a prime and $a$ an integer with $p\nmid a$. Then $a^{p-1}\equiv1\pmod p$. For each integer $a$, also for a multiple of $p$, one has $a^p\equiv a\pmod p$.
+>
+> **Inverse.** Let $n\ge2$. An integer $a$ has an inverse modulo $n$, that is, a $b$ with $a\cdot b\equiv1\pmod n$, if and only if $\gcd(a,n)=1$. All inverses of $a$ are then congruent modulo $n$.
+>
+> **Euler's theorem.** Let $\varphi(n)$ be the number of the integers from $1$ to $n$ that have no common divisor with $n$ except $1$. If $\gcd(a,n)=1$, then $a^{\varphi(n)}\equiv1\pmod n$.
 
-*Proof.* Look at the numbers $a\cdot1,\ a\cdot2,\ \dots,\ a\cdot(p-1)$. None of them is at 0. No two of them are at the same hour, because one may cancel $a$. So they are at the hours $1,2,\dots,p-1$ in another order. Both lists have the same product: $$a^{p-1}\cdot(p-1)!\equiv(p-1)!\pmod p.$$ The prime $p$ does not divide $(p-1)!$, for it divides none of the factors. Cancel it, and $a^{p-1}\equiv1$ is left.
+One reads $\varphi(n)$ as "phi of $n$". So $\varphi(10)=4$ counts 1, 3, 7 and 9, and for a prime $\varphi(p)=p-1$.
 
-*The tin.* The tag is $t\equiv x^3\pmod{11}$, and $3\cdot7=21=2\cdot10+1$. So $$t^7\equiv x^{21}=(x^{10})^2\cdot x\equiv x.$$
+**Two forms of Fermat's theorem.** If $p$ does not divide $a$, multiply $a^{p-1}\equiv1$ by $a$ to get $a^p\equiv a$. If $p$ divides $a$, then $a^p$ and $a$ both stand at $0$.
 
-*If $n$ splits,* take only the numbers from 1 to $n$ that have no common divisor with $n$. There are $\varphi(n)$ of them, and this is **Euler's phi function**. They change places among themselves in the same way. So $a^{\varphi(n)}\equiv1\pmod n$ for each of them, and this is **Euler's theorem**. For the nine, 1, 2, 4, 5, 7 and 8 are left. So $\varphi(9)=6$, and the two is home after six steps.
+**Why the inverse exists.** If $\gcd(a,n)=1$, there are integers $x$ and $y$ with $xa+yn=1$ (Bézout's identity, Chapter 8). Modulo $n$ this says $xa\equiv1$, and $x$ is the inverse. Euclid's algorithm finds it. For $a=17$ and $n=60$ it gives $53$, and $17\cdot53=901=15\cdot60+1$. The other way round, let $ab-1$ be a multiple of $n$. Then a common divisor of $a$ and $n$ also divides $1$.
 
-::: {.play #tin-tag}
-![](figs/play-still.svg)
+**The letters in general.** Let $r_1,r_2,\dots,r_k$ be the $k=\varphi(n)$ hours with an inverse. No prime divides both $n$ and $a\cdot r_i$, for by Euclid's lemma it would divide $a$ or $r_i$. So each $a\cdot r_i$ stands at one of these hours again. No two of them stand at the same hour, since $a$ may be cancelled. They are the same $k$ hours in another order, and
 
-**The tag on the tin.** You see what is on the lid and what is on the tag. Each press multiplies by the tag once more and takes you some stops further round the ring. When do you hold the secret number in your hand? You have one try for each tin. On the fourth tin the ring tells you something wrong. Can you open it all the same? On paper, take the lid 7, *multiply five times*, and the tag 5.
+$$a^k\cdot r_1r_2\cdots r_k\equiv r_1r_2\cdots r_k\pmod n,$$
+
+and the product $r_1r_2\cdots r_k$ may be cancelled too.
+
+**Large powers.** One need not turn a hundred times. By squaring one gets $3^2\equiv2$, $3^4\equiv4$, $3^8\equiv2$, $3^{16}\equiv4$, $3^{32}\equiv2$ and $3^{64}\equiv4$ modulo $7$. And $100=64+32+4$, so $3^{100}\equiv4\cdot2\cdot4=32\equiv4$. That is eight multiplications in place of 99.
+
+**A warning.** The converse of Fermat's theorem is false. We have $2^{340}\equiv1\pmod{341}$, and $341$ is composite.
+
+## Alice's notebook
+
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Home after $p-1$ turns | The bird that calls for tea | Large powers on a prime clock |
+| The same hours in another order | Six letters that change their holes | The reason for the theorem |
+| No home by 2 on ten hours | The kettle that stays cold | See where the proof needs a prime |
+| Inverse | The 5 takes back what the 3 has done | Divide on a clock |
+| Euler's theorem | Only four letters, in 1, 3, 7 and 9 | Clocks that are not prime |
+
+## Think about it
+
+1. Find the inverse of 4 on a clock with nine hours. Has 6 one there too?
+2. What is the remainder of $5^{100}$ when it is divided by 13?
+3. On a clock with twelve hours 1, 5, 7 and 11 have an inverse. So by Euler the hand is home after four turns. When does it really come home by 5, by 7 and by 11?
+
+::: {.answers}
+**Answers.** 1. $4\cdot7=28=3\cdot9+1$, so the inverse is 7. The 6 has none, because 3 goes into 6 and into 9, and a multiple of 6 can never be 1 more than a multiple of 9. 2. After 12 turns the hand is home. $100=8\cdot12+4$, so $5^4$ is enough. $5^2=25$ stands at 12, which is one step before 13, so at $-1$. Then $5^4$ stands at $(-1)\cdot(-1)=1$. The remainder is 1. 3. After two turns already, since $25$, $49$ and $121$ all leave 1 when divided by 12. Euler's theorem names a turn at which the hand is surely home, but it need not be the first.
 :::
 
-## Puzzles
+## History notes
 
-1. A tin says: *7. Multiply five times.* The tag is 4. Which number is it? How many times do you have to take the tag?
-2. What is the remainder of $5^{100}$ on division by 13?
-3. Mr Edmund also sells a tin that says: *11. Multiply five times.* Which tags are there? Why can nobody open it, not even with a very good notebook?
+**Two, then three, then all.** The theorem has Fermat's name, but the first proof that was printed came from Leonhard Euler. He wrote it in 1736, and it appeared in 1741. He did not take the way with the letters. First he proved the theorem for powers of 2, then for powers of 3, and then he showed that it passes from each number to the next. So he climbed by induction, as in Chapter 7.
 
-::: answers
-**1.** There are six stops, and $5\cdot5=25=4\cdot6+1$. So one takes the tag five times: 4, 2, 1, 4, 2. It is the 2, and $2^5=32=4\cdot7+4$. **2.** It is 1, because $100=8\cdot12+4$ and $5^4=625=48\cdot13+1$. **3.** There are only 1 and 10, and 0 for the nought. Five numbers have the tag 1, namely 1, 3, 4, 5 and 9, and one cannot tell which of them it was. In steps of five one only comes to the stops 5 and 10, never to the first.
-:::
-
-## Where the story is not quite true
-
-The theorem can only be read in one direction. If some number does not come home after $n-1$ steps, then $n$ splits. One knows it then, and one does not know how. But if a number does come home, $n$ need not be a prime. For $341=11\cdot31$ the two is home after 340 steps, although 341 splits. For 561, which is $3\cdot11\cdot17$, this is even so for each number that has no common divisor with 561. Alice wrote "with a prime on its lid", and it was good that she wrote that.
-
-## On the landing
-
-There was half an hour until lunch. They sat on the worn doorstep in front of the flap. The boy had broken the gingerbread into three pieces, and he was singing under his breath, because he always sang when it was quiet.
-
-::: verse
-| Ten walks two, and is home for tea.
-| Four walks five, and is late, like me.
-| Seven walks ten, and it rains, and it's dark.
-| At ten they're all home from the pond and the park.
-:::
-
-"I could look for a mistake again," said Alice.
-
-"There isn't one," said Oliver.
-
-"I know."
-
-"Would you like it better if it was wrong?"
-
-"Yes," said Alice. She thought it over. "No. But I'd like it better if I hadn't written it so well."
-
-Euclid came along the wall. He looked at the three of them, and then he lay down on the notebook, with all four paws under him, so that nobody could read a word of it. He did it very thoroughly. He was an hour late.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · Almost a hundred years without a because**
-
-Pierre de Fermat wrote about his theorem in a letter in 1640, but he did not send a proof with it. In 1736 Leonhard Euler wrote a paper with a Latin title that means "Proof of certain theorems about prime numbers". It was printed in 1741, and in it is the first proof that was ever published. It does not use letters that change places. That proof came later. James Ivory had it, and after him Dirichlet and Binet found it once more, each for himself.
-
-*Source: Euler Archive, E54, Theorematum quorundam ad numeros primos spectantium demonstratio. L. E. Dickson, History of the Theory of Numbers, volume 1, 1919, chapter III.*
-:::
-
-::: card
-**Somebody was wrong · The number 341**
-
-Does $n$ divide the number $2^{n-1}-1$? For each odd prime it does. For the small numbers it looks like a test for primes: 3, 5, 7, 11 and 13 pass, and 9 and 15 fail. About 1819 somebody who did not give a name printed a rule of this kind in a French journal. F. Sarrus answered in the next volume that the rule is wrong, because 341 divides $2^{340}-1$, and 341 is 11 times 31. One can see it on two small clocks. With 11 hours the two is home after ten steps, and with 31 hours after five. After 340 steps it is at home on both.
-
-*Source: L. E. Dickson, History of the Theory of Numbers, volume 1, 1919, chapter III.*
-:::
-
-::: links
-**Next tale:** 9.6, *The Guards Who Would Not Be Counted*. The box is to be watched in the night. The cook wants to know how many bowls of soup, and the guards refuse to be counted.
-
-**Look back:** In 9.4 the steps of four came to each place on one clock and not on the other. In T1 1.7 one learns to double instead of walking, and T1 2.1 tells more about the numbers that come home early.
-
-**A postcard from the station T2** (Algebraic Number Theory): *"Dear Alice, on our clock with seven hours there is a number whose square is 2. It is the 3. With five hours there is none, and we looked twice. Do not promise customers a root. Edmund & Sons, Root Branch."*
-
-**In the Math3 Handbook:** F1, section 9.5, definitions `def:pc-inverse` and `def:euler-phi`, propositions `prop:inverse-mod-n` and `prop:euler-theorem`, the corollary `cor:pc-cancel`, theorem `thm:fermat-little`, algorithm `alg:modpow`, and the warning `pit:pc-fermat-converse`.
-:::
+*Source: The Euler Archive, "Theorematum quorundam ad numeros primos spectantium demonstratio" (E54).*

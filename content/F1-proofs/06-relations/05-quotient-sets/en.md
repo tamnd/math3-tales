@@ -1,234 +1,168 @@
 ---
 title: One Speaker for the Guild
+form: 2
+quote: "I wrote what I knew for certain. Is it my fault that the others live elsewhere?"
+by: "The chimney sweep, with paint on his hands"
 ---
 
-::: sofar
-**The story so far.** The bells are broken, but a cake that was cut in time has given the town its guilds back. Now there are five sheets. At the top of each one Short Sleeves has written the name of one member between two brackets, and he means the whole guild by it. Any member would do as well. On Saturday the guilds will walk to the grille with five banners. Today is Friday, and the banners are still white.
+A whole guild cannot speak at once. It has been tried, and the windows had to be replaced.
+
+So the four guilds did on Friday what every guild does: they sent one member with a pot of paint. By eleven the four banners were hanging in the square, and each guild stood behind its own to see how it looked. For the guild of the houses $3$, $7$ and $11$ the chimney sweep had held the brush. On its banner one could read in capital letters: *WE LIVE AT HOUSE 7*.
+
+It was the truth, and he had painted it well. The tailor from house $3$ and the goose woman from house $11$ stood under it and did not know where to look.
+
+## The town from above
+
+Alice and Oliver saw nothing of this at first. They were climbing the path up the cliff with Professor Abel. From there the lane is as thin as a thread, and one can no longer recognize anybody. In the square there were only four spots of colour.
+
+Here one had to decide what one was looking at. A set of thirteen people? From above there was nothing to be seen of thirteen. It was a set of four things, and each of the four was a whole guild. Such a set, whose elements are the classes, is called the **quotient set**. The word comes from dividing. If one divides twelve eggs into boxes of four, the quotient is the number of boxes. Here one divides a set into its classes, and the quotient is the set of the classes. So it is written like a division as well: $A/{\sim}$ for the set $A$ and the relation $\sim$. It is a common mistake to take it for a smaller set of people, perhaps four chiefs. But no element of it is a person. The baker is in $A$, and $[1]=\{1,5,9\}$ is in $A/{\sim}$.
+
+![Figure 1. Above, the thirteen people. Below, the quotient set with its four elements. Each arrow leads from a person to his guild.](figs/01-en.svg)
+
+An arrow leads from each person to his guild. This function is called the **quotient map**, and it sends $a$ to $[a]$. Each guild is reached by an arrow, because no class is empty. And two people come to the same guild exactly when they belong together.
+
+## Whom does one ask?
+
+When they came down again, the sweep was still explaining himself. He had been asked to write something about the guild. He had taken a member, as one does, he had put a question to that member, and he had painted the answer. The member was himself. If the tailor had held the brush, a $3$ would be there now.
+
+That is the danger. To say something about a class, one picks one of its members and asks him. If the answer depends on whom one has picked, it is his answer and not the answer of the guild. The mayor thought that the only way out was to stop talking about guilds. But not each question goes wrong.
+
+| Question | House 3 | House 7 | House 11 | One answer? |
+| --- | --- | --- | --- | --- |
+| What is your number? | 3 | 7 | 11 | no |
+| Is your number even or odd? | odd | odd | odd | yes |
+| What is left over if you divide it by 3? | 0 | 1 | 2 | no |
+| What is left over if you divide it by 4? | 3 | 3 | 3 | yes |
+
+![Figure 2. Two questions for the same guild. On the left all three members give the same answer, and the guild has an answer. On the right there are three, and the guild has none.](figs/02-en.svg)
+
+One guild with one answer is not enough yet, the other three must pass as well. For "even or odd" there is a reason that serves them all. Within a guild one goes from door to door in steps of $4$ houses, and $4$ is even. Whoever starts at an odd number lands on odd numbers only. For the remainder by $3$ the same step is no help: from $3$ to $7$ the remainder changes from $0$ to $1$.
+
+A rule for classes is called **well defined** if the answer does not depend on which member one asks. In other words: whenever $a\sim b$, the answers for $a$ and for $b$ are the same. This is all one needs. If it holds, each class has exactly one answer. It has one, because there is somebody to ask, and it has no second, because all of them say the same.
+
+::: {.verse}
+**What to Ask a Guild**
+
+| I asked the tailor. He said three.
+|     The sweep said seven, loud.
+| One banner will not do for me
+|     With such a mixed-up crowd.
+|
+| I asked: "An odd one, is it not?"
+|     And each one told me yes.
+| So paint it on with brush and pot:
+|     There's nothing left to guess.
 :::
 
-The paint was the best red in the shop. The man at the Counter had said that it would hold longer than the cloth, and he had said it as a joke.
+## Ten o'clock and four hours
 
-The mayor stood in the big room of the town hall, in an apron, with a brush as broad as her hand. Five white banners hung on the wall. The weaver had needed all winter for them. Professor Abel sat in the only chair without a red spot and drank tea, and Euclid sat next to the bucket and looked into it.
+Can one also calculate with guilds? The clockmaker did not see the difficulty, since he does it all day long. Whoever goes to bed at ten and sleeps four hours wakes at two. Nobody asks at ten of which day. The number $10$ on the clock stands for a whole class, for each hour that has the same remainder by $12$ as $10$, and the sum with $4$ comes out at $2$ each time.
 
-"One line for each guild," said Grovexa. "Something about them, and it must be true. I won't have a lie walking through my town."
+For the four guilds one must first let the lane go on in thought, at both ends and without a last house, because sums soon leave the town. So now there are all whole numbers, and still four classes: $[0]$, $[1]$, $[2]$ and $[3]$. This quotient set is called $\mathbb{Z}_4$. Suppose that one wants to add $[1]$ and $[2]$. One takes a number from each class, adds them, and looks up the class of the sum. Three people did this with three different pairs:
 
-"There are 240 people," said Alice. "Do you want to ask them all?"
+| Numbers | Sum | Class of the sum | Product | Class of the product |
+| --- | --- | --- | --- | --- |
+| 1 and 2 | 3 | [3] | 2 | [2] |
+| 5 and 6 | 11 | [3] | 30 | [2] |
+| 9 and 10 | 19 | [3] | 90 | [2] |
 
-"I have learned something this week." The mayor held up the five sheets. "I need to ask five. *I write one of them, and I mean all of them.* That's what you said, isn't it?"
+The sums are different, and their class is the same. Three good cases are not a proof, but here one can see what lies behind them. If one swaps a number for another one of its class, it changes by a multiple of $4$. Let $a$ become $a+4k$ and $b$ become $b+4m$. Then
 
-"Yes," said Short Sleeves. "But I was talking about ..."
+$$(a+4k)+(b+4m)=(a+b)+4(k+m).$$
 
-"Bring me one from the Mill!"
+The sum also changes only by a multiple of $4$, so it stays in its class. The product is hardly more trouble, for in
 
-## Three banners before lunch
+$$(a+4k)(b+4m)=ab+4(am+kb+4km)$$
 
-From the Mill came the miller's daughter. The mayor asked her when she got up in the morning. At four, she said, and in ten minutes it hung on the wall in letters as long as an arm. WE GET UP AT 4.
+everything new has a $4$ in front. So both rules are well defined, and one may write $[1]+[2]=[3]$ without saying which numbers one means. With $12$, or with any other whole number $n\geq1$ in place of $4$, the two lines work in the same way.
 
-The guild of the Mill was called up from the square, all thirty of them. They looked at their banner and nodded. "That's us," they said.
+![Figure 3. Three sums on the long lane. One starts at the first number and goes on as many houses as the second number says. The numbers are different each time, but one always ends at a house of the class of 3.](figs/03-en.svg)
 
-From the Forge came a smith who had to bend his head under the door. How many people were in his guild? Forty-eight, he said. THERE ARE 48 OF US. The smiths came up and read it, first one, then the next. They were so pleased that they had to hit something.
+![Figure 4. All sums and all products of the four classes. These two small tables hold the sums and products of all whole numbers, as far as their remainder by 4 is concerned.](figs/04-en.svg)
 
-"Two out of two," said the mayor. "This is how to do it! One asks one, and one paints." And she dipped the brush.
+## The cash book of the goose woman
 
-From the Oven came the lady with the floury elbows. She had never been in the town hall before, and she wiped her shoes twice.
+The goose woman listened, and then she took out her cash book. It has two columns, *in* and *out*. She knows only the natural numbers $0$, $1$, $2$ and so on, because one cannot sell fewer than no geese. On Monday $7$ coins had come in and $5$ had gone out. She writes this day as the pair $(7,5)$. Tuesday was $(2,0)$. For her these were two equal days, because on each of them she had gained two coins.
 
-"What can you say about yourself?" asked the mayor. "It must be true."
+She would have liked to write "in minus out". But Wednesday was $(2,7)$, and $2-7$ is not a number in her book. So she compares two days $(a,b)$ and $(c,d)$ without a minus sign, by asking whether $a+d=b+c$. For Monday and Tuesday this is $7+0=5+2$.
 
-The lady thought about it honestly. "I'm sixty-one," she said.
+Is it an equivalence relation? Each day is equal to itself, and it holds both ways, since one only swaps the sides of the equation. For the third question she takes one more day, $(3,1)$. Monday is equal to Tuesday, and Tuesday is equal to this day:
 
-![Figure 1. Friday, eleven o'clock. Three banners are painted. Each time the mayor has asked one person.](figs/1-banners.svg)
+$$7+0=5+2,\qquad 2+1=0+3.$$
 
-The thirty-six people of the Oven stood in front of their banner and said nothing for quite a while. WE ARE 61 YEARS OLD.
+Now add the two left sides, and add the two right sides:
 
-"I'm fourteen," said the apprentice.
+$$7+0+2+1=5+2+0+3.$$
 
-"I'm forty-four," said the master of the Oven, and the pretzel on her chest went up and down, "and I'd like to stay that way for a while."
+The $2$ and the $0$ of Tuesday stand on both sides. Take them away, and $7+1=5+3$ is left. So Monday is equal to the third day. With letters in place of the numbers it goes in the same way, so the relation passes on.
 
-"How old are you, Gavonn?" asked Oliver.
+Now look at one class. If one takes a coin from both columns, the gain stays the same. So one can go down from Monday: $(7,5)$, $(6,4)$, $(5,3)$, $(4,2)$, $(3,1)$, $(2,0)$. There it ends, for one column is empty. All these days say "two more", and for this she has a number, $2$. From Wednesday one comes down to $(0,5)$. All days of this class say "five fewer", and for this she had no number.
 
-"As old as my brother," said Gavonn. "And ten minutes."
+But she has the class. So one takes the class itself as the new number and calls it $-5$. One can do this with each class. **Each whole number, also below zero, is a class of pairs of natural numbers.** Even adding is well defined. One adds column by column, and the gains are added too. If one takes an equal day for one of the days, the gain is the same as before, so the new sum is equal to the old one.
 
-"But it *is* true!" said the lady with the floury elbows, and she was close to tears. "I am!"
+![Figure 5. Each dot is a day with its two columns. The days on one slanting line are equal days, and the line is one whole number.](figs/05-en.svg)
 
-"You are," said the mayor. "And I asked in the proper way." She looked from the third banner to the second and to the first. Then she did what one does when something does not work. She did it again. She pointed the brush at the apprentice. "You're in the Oven too. What do I write?"
+## The road so far
 
-"Fourteen," said the apprentice, "please."
+![Figure 6. What lies on what. A question goes to a member, and the answer belongs to the class only if all members give the same one. In a sum or a product all that is new has a four in front, so the class stays the same.](figs/06-en.svg)
 
-Now she had asked one guild the same question twice, and she had two answers. Both were true. They could not both be painted.
+::: {.verse}
+**Ten and Four**
 
-And here is something that you should think about before you read on. She had done the same three times. Each time she asked one person and wrote down what the person said. Why did it go well with the Mill and with the Forge, and not with the Oven? It was not the lady's fault. Was it luck?
+| I said good night at ten, and slept
+|     Four hours through and through.
+| On any day, the clock I kept
+|     Showed nothing else but two.
+|
+| You take your ten, I take my ten
+|     From any day you please.
+| Both go four hours on, and then
+|     The clock with both agrees.
+:::
 
-## Whom did you ask?
+Towards evening the sweep painted his banner over, and this time he asked all three first. Now one could read: *DIVIDE US BY 4 AND 3 IS LEFT OVER*. It was true for the whole guild, and it sounded a little like a threat.
 
-"It was luck," said Oliver.
-
-The mayor put the brush down.
-
-"It doesn't depend on *whom* you ask," he said. "It depends on *what* you ask. When do you get up? You could have asked any of the thirty, and they'd all have said four. It makes no difference whom you take. So it's really the guild that answers. But *how old are you* ..." He looked at the apprentice, who was looking at the pot of jam. "There it does make a difference. Then you didn't ask the guild. You only asked her."
-
-"Did you ask the Oven," said the doorkeeper from the stairs, "or did you ask somebody who was standing in it?"
-
-"So a question is allowed if everybody in the guild gives the same answer," said Alice slowly. "And otherwise it isn't a bad question. It's only not a question for a guild."
-
-"Then there won't be any left," said the master of the Oven. "Get me two people from my guild who agree about anything."
-
-Oliver turned to the thirty-six. "When do you get up?"
-
-"AT TWO!" said the Oven. It was so loud that a bit of plaster came down. They looked at each other in surprise. It had been there the whole time.
-
-![Figure 2. Two questions to the same guild. On the left all arrows end at one answer. On the right they do not.](figs/2-arrows.svg)
-
-After that the rest was quick. The Wheel was asked who its master was, and what he did. Fifty-four people said that he measured everything twice, and one of the fifty-four was the master, who said it twice. The baker proposed for the Counter: WE GET UP AT 7, AND WE ENJOY IT. The doctor said that he did not enjoy it at all. So the second half was left out.
-
-Four banners were true. The third one hung between them and was red.
-
-## What Short Sleeves does with long sums
-
-"Perhaps we can save it," said the mayor. "We put something in front. *Together* we are so and so many years old. That's true whoever says it."
-
-It was not a stupid idea. Long Sleeves went from one to the next, wrote down thirty-six ages, and added them up, and his sum was as long as a towel. "One thousand four hundred and sixty-two," he said.
-
-Short Sleeves glanced at the towel for as long as one needs to sneeze. "No," he said. "It ends with a six."
-
-"You haven't even added it up!"
-
-"I never do. I only look at the last digits." He went a little red, for in nineteen years he had never told anybody. "Seven and eight, that's fifteen. I keep the five. It doesn't matter to me if it's seven, or twenty-seven, or 1,007. If I add a seven-ender and an eight-ender, a five-ender comes out. Always."
-
-"Like a guild!" said Alice. "All the numbers that end with a seven. And you ask one of them, and you mean all of them."
-
-"How many are in it?" asked the professor. It was the first thing that he had said since breakfast.
-
-"Endlessly many," said Alice, and then she noticed. "Oh. Then he can't have asked them all."
-
-One can ask fifty-four people one after the other. That takes until lunch. But nobody can ask all the numbers that end with a seven. So how did Short Sleeves know that not one of them would answer differently, somewhere far out, behind the millions?
-
-"They differ by whole tens," said Oliver. "Seven and twenty-seven, that's two tens more. Seven and 1,007, that's a hundred tens more. And the other number brings some tens along as well. In the sum there are more tens, then, but tens never reach the last place. So they *can't* change it."
-
-![Figure 3. The numbers from 0 to 39, wound round ten spokes. The guild of the 7 and the guild of the 8 always add up into the guild of the 5.](figs/3-spokes.svg)
-
-"That's what I always thought," said Short Sleeves. "But I didn't know that it was a reason."
-
-Long Sleeves had added again in the meantime. He had left out the apprentice. It was 1,476.
-
-"With people one asks," said Alice to herself, and wrote it down. "With numbers one needs a reason."
-
-## What was in the pot
-
-TOGETHER WE ARE 1,476 YEARS OLD. It would have been a good banner. But for that the old line had to come off, and the old line was the best red in the shop.
-
-They tried soap. They tried sand. The mayor tried it with words. "Give it to me," said Gavonn at last. "I get burnt jam out of pans." He took the banner down to the cellar, put it into the big kettle with a handful of soda, and closed the lid. Then all of them sat on the flour sacks and waited, and it bubbled, and it smelled of wash day.
-
-At six o'clock he lifted the lid.
-
-The man at the Counter had not been joking. The paint had held. Gavonn put in the ladle and brought up a W, as red as on the first day. Then came an E. Then came the six. Every letter was there, not a corner was missing. Only the cloth was not there any more. It had turned into a sort of grey soup.
-
-Nobody said anything. Euclid fished for the O.
-
-"There's no other one," said the mayor. "The weaver has nothing left before spring." She had sat down on the lowest step, in her apron. "I'd only have had to ask *one* more. Before, not after."
-
-"I shouldn't have said it," said the lady with the floury elbows.
-
-"But it was true," said Gavonn. "You were just asked for all of us, and nobody told you."
-
-![Figure 4. The banner of the Oven at six o'clock in the evening. The paint was better than the cloth.](figs/4-kettle.svg)
-
-What was left was the pole, with the crossbar and the four rings that the cloth had hung on. The master of the Oven looked at it for a long time. The Mill would have a banner, and the Forge, and the Wheel, and the Counter. "I'm not going to carry *that*," she said.
-
-"I will," said Gavonn. "There's nothing on it that isn't true."
+So the town was sorted. Inside a guild nobody was more than anybody else. But on Sunday there was to be a procession, and in a procession somebody walks in front. What if a rule does not make people equal, but puts one before the other?
 
 ## The mathematical secret
 
-Let $\sim$ be an equivalence relation on a set $A$. The set of all its classes is called the **quotient set**,
+> **Quotient set.** For an equivalence relation $\sim$ on $A$, the quotient set $A/{\sim}$ is the set of all classes. The quotient map $q(a)=[a]$ reaches each class, and $q(a)=q(b)$ exactly when $a\sim b$.
+>
+> **Well defined.** Let $g$ be a function on $A$ with $g(a)=g(b)$ whenever $a\sim b$. Then there is exactly one function $f$ on $A/{\sim}$ with $f([a])=g(a)$ for each $a\in A$.
+>
+> **Calculating modulo $n$.** $\mathbb{Z}_n$ has the $n$ elements $[0],[1],\dots,[n-1]$. The rules $[a]+[b]=[a+b]$ and $[a]\cdot[b]=[ab]$ are well defined.
+>
+> **Whole numbers from pairs.** For natural numbers let $(a,b)\sim(c,d)$ mean $a+d=b+c$. Each class of this relation is one whole number, and the class of $(a,b)$ stands for $a-b$.
 
-$$A/{\sim}=\{[a] : a\in A\}.$$
+Read $A/{\sim}$ as "$A$ modulo the relation". In the second part $g$ is a question that one asks a person, for example "even or odd?", and $f$ is the answer of the guild. The sweep says $g(7)=\text{odd}$, so his guild says $f([7])=\text{odd}$. The letter $\mathbb{Z}$ stands for the set of all whole numbers.
 
-For the town, $A$ has 240 elements and $A/{\sim}$ has five. Each guild is now *one* thing. The **quotient map** $q(a)=[a]$ sends each person to their guild.
+## Alice's notebook
 
-Often one wants to define a function on the classes, and one does it like the mayor. One takes a class, picks a representative $a$, asks it, and calls the answer the value: $f([a])=g(a)$. This is only a function if the answer does not depend on the pick. Then one says that $f$ is **well defined**. The condition is
+| Idea | Picture to remember | What it is for |
+| --- | --- | --- |
+| Quotient set | Four spots of colour, seen from the cliff | To treat a whole class as one thing |
+| Quotient map | The arrow from each person to his guild | To forget the differences on purpose |
+| Not well defined | *WE LIVE AT HOUSE 7* | To notice a rule that depends on the member |
+| Well defined | Each member gives the same answer | To make a function on the classes |
+| Sums modulo $n$ | Ten o'clock and four hours | To calculate with remainders |
+| Whole numbers from pairs | The cash book with two columns | To build $-5$ from $0,1,2,\dots$ |
 
-$$a\sim a' \ \text{ implies } \ g(a)=g(a').$$
+## Think about it
 
-If it holds, there is exactly one function $f$ on $A/{\sim}$ with $f([a])=g(a)$ for all $a$. If it does not hold, there is none. A rule that is not well defined is not a function with a fault. It is not a function.
+1. Calculate $[5]+[9]$ and $[5]\cdot[9]$ on the clock, that is in $\mathbb{Z}_{12}$. Write each answer with a number from $0$ to $11$.
+2. Take the six classes modulo $6$ and the question "what is left over if you divide by $3$?" Is this well defined? Is "what is left over if you divide by $4$?"
+3. Which pair with a zero is in the same class as $(2,7)$, and which as $(9,12)$? Add the days $(7,5)$ and $(2,7)$ column by column. Then add $(2,0)$ and $(0,5)$. Are the two sums equal days?
 
-The classes of whole numbers whose difference is a multiple of $n$ form the set $\mathbb{Z}_n$. It has $n$ elements, one for each remainder. For the last digits $n=10$, and for the hours on a clock $n=12$. One adds and multiplies like Short Sleeves:
-
-$$[a]+[b]=[a+b],\qquad [a]\cdot[b]=[ab].$$
-
-For this one *has* to check something, since the right side uses representatives. Let $a-a'=nk$ and $b-b'=nl$. Then $(a+b)-(a'+b')=n(k+l)$, which is Oliver's reason. For the product, $ab-a'b'=n(al+kb')$. So both are well defined, and on the clock $[10]+[4]=[2]$.
-
-In this way one can even make new numbers. Suppose that somebody knows only $0,1,2,\dots$ and cannot take five from two. Let them write pairs, so many in and so many out. The pairs $(3,1)$, $(4,2)$ and $(7,5)$ tell the same story, so put $(a,b)\sim(c,d)$ if $a+d=b+c$. Each class is one whole number, and the class of $(0,3)$ is what we call $-3$. Chapter 11 does this with great care.
-
-::: {.play #two-speakers}
-![](figs/play-still.svg)
-
-**Two speakers.** The numbers from 0 to 23 are in six guilds, one for each remainder when one divides by 6. On the left is a question. Choose two numbers from the same guild. If they give different answers, the question is broken, and it is not a question for a guild. If you think that no pair can break it, say so. There are eight questions. On paper, write the numbers in rows of six, so that each column is a guild, and look down the columns.
+::: {.answers}
+**Answers.** 1. $5+9=14$, so $[5]+[9]=[2]$. $5\cdot9=45=3\cdot12+9$, so $[5]\cdot[9]=[9]$. 2. By $3$ yes: two members differ by a multiple of $6$, and that is a multiple of $3$. By $4$ no: $0$ and $6$ are in one class, but $0$ leaves $0$ and $6$ leaves $2$. 3. $(2,7)$ is equal to $(0,5)$ and $(9,12)$ to $(0,3)$. The first sum is $(9,12)$ and the second is $(2,5)$. They are equal days, because $9+5=12+2$.
 :::
 
-## Try it at home: the towel of Short Sleeves
+## History notes
 
-Take a long receipt from the supermarket. Look only at the last digit of each price and add these up. As soon as you get past nine, drop the ten. At the end you have one digit, and it must be the last digit of the total. You can do it faster than somebody else can type the numbers into a telephone. If it does not fit, somebody has made a mistake. If it does fit, that is not a proof. Which mistakes do you not see in this way?
+**Tops and bottoms.** In 1816 the geologist John Farey sent four paragraphs to the Philosophical Magazine. List all fractions from $0$ to $1$ in lowest terms with bottoms up to a given number, by size. Take three that stand side by side, for example $\frac13$, $\frac25$ and $\frac12$. The one in the middle can be made from the other two: add the tops, $1+1=2$, and add the bottoms, $3+2=5$. Farey asked for a proof, and Cauchy gave one. "In lowest terms" is needed. With $\frac24$ in place of $\frac12$ the rule gives $\frac37$, so it is not well defined for fractions. Haros had described such a list in 1802.
 
-## Puzzles
+*Source: J. J. O'Connor and E. F. Robertson, "John Farey", MacTutor History of Mathematics Archive.*
 
-1. The numbers with the same last digit form a guild. The guild of the 4 is $\{4,14,24,34,\dots\}$. Which of these questions may one put to it? Are you even? Can you be divided by 4? What is the last digit of your square? Are you a square number?
-2. Is $f([a])=[2a]$ from $\mathbb{Z}_6$ to $\mathbb{Z}_6$ well defined? Is $h([a])=[a]$ from $\mathbb{Z}_6$ to $\mathbb{Z}_4$?
-3. Take the pairs from the secret, with $(a,b)\sim(c,d)$ if $a+d=b+c$. Which pair of the form $(m,0)$ or $(0,m)$ is in the class of $(2,7)$? And which whole number is that?
+**One letter, two spellings.** For a computer the letter Å can be one sign, or an A followed by a sign for the ring. Both look the same, but bit by bit they are different. The Unicode standard puts such texts into one class and calls them canonically equivalent. Programs that compare texts, it says, "must respect canonical equivalence or problems will result". For this purpose it has rules that turn each text into one agreed member of its class.
 
-::: answers
-**1.** The first and the third. All of them are even, and all the squares end with 6. But 4 can be divided by 4 and 14 cannot, and 4 is a square and 14 is not. **2.** The first one is. If $a-a'=6k$, then $2a-2a'=6\cdot 2k$. The second one is not, for $[0]=[6]$ in $\mathbb{Z}_6$, but 0 and 6 lie in different classes of $\mathbb{Z}_4$. **3.** The pair $(0,5)$, since $2+5=7+0$. That is the number $-5$.
-:::
-
-## Where the story is not quite true
-
-"How old is your master?" would have been a fair question. Each guild has exactly one master, so there is only one answer, though it comes from one single person. That is a common way out. One agrees once and for all who speaks for the class, as with the remainders from 0 to 9. But then one has to stick to it. And the last digits do not find each mistake. If Long Sleeves had left out somebody who is thirty, Short Sleeves would have nodded.
-
-## On the landing
-
-The big clock on the town hall struck nine, and nobody got up.
-
-"You can have half of our banner," said the miller's daughter to the lady with the floury elbows. "You'd only have to get up two hours later."
-
-The mayor was sitting on the edge of the well with a clean sheet on her knees. She had one question left, and this time she had put it to each single person in the five guilds. She had gone from door to door until it was dark. *Whose work must be done before yours can begin?* In each guild they had all given the same answer.
-
-"You see," said Alice. "It works."
-
-"It does," said the mayor. "And now I know the order for tomorrow. I only have to write them down one below the other." She licked her pencil. "That can't be difficult."
-
-::: verse
-| She asked only one, and she painted it red,
-| and thirty-five others stood shaking the head.
-| So ask what they'd answer, whoever you call,
-| or leave the cloth white and write nothing at all.
-:::
-
-Behind the bakery Gavonn was trying out how one holds a pole. Four rings tinkled in the dark. There was a red spot on his nightshirt, just where one would wear a medal, and it never came out again.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**At work today · Two spellings of one letter**
-
-A computer can store the letter A with a small ring on top in two ways. It is one sign, or it is a plain A followed by a ring that is put on top. On the screen both should look the same, for they stand for the same letter. But compared bit by bit they are different. So a program that sorts or searches should not ask "Which bits are you?" The standard for text says that programs which compare texts must respect this equivalence "or problems will result". It also gives rules that turn each text into one agreed form first. Then the bits may be compared.
-
-*Source: Unicode Standard Annex 15, Unicode Normalization Forms.*
-:::
-
-::: card
-**Who was it? · The man who added top to top**
-
-John Farey, born in Woburn in 1766, was a geologist and surveyor. In 1816 he sent a letter of four paragraphs to the Philosophical Magazine. He had looked at tables of fractions and noticed something. Write all the fractions up to a certain denominator in order, in lowest terms. Then each of them comes out of its two neighbours if one adds top to top and bottom to bottom, like $\frac13$ out of $\frac14$ and $\frac25$. The words "in lowest terms" matter. With $\frac28$ in place of $\frac14$ one gets $\frac4{13}$. Farey asked if anybody knew a proof. Cauchy gave one in the same year.
-
-*Source: MacTutor History of Mathematics, University of St Andrews, "John Farey".*
-:::
-
-::: links
-**Next tale:** 6.6, *The Procession Nobody Could Begin*. Two ladies say that they are the first, both have a list, and both are right.
-
-**Look back:** 6.3, *The Twin Who Was Forgotten*. There Short Sleeves put a name between two brackets for the first time, and the mayor remembered only half of what he said.
-
-**A postcard from the station A4** (Rings): *"Dear Mrs Mayor, we engrave a ring once, and the whole guild wears it. Please send us a text that is true on every finger. Edmund & Sons, Engravers."*
-
-**In the Math3 Handbook:** F1, section 6.5, the definitions `def:quotient-set` and `def:int-pair`, the examples `ex:rel-not-well-defined` and `ex:rel-addition-mod-n`, and the propositions `prop:well-defined-quotient-map` and `prop:int-from-pairs`.
-:::
+*Source: Unicode Standard Annex 15, "Unicode Normalization Forms".*

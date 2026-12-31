@@ -1,50 +1,51 @@
-"""Every number and every claim of F1 7.6 that a reader can check."""
-from collections import Counter
-from itertools import product
-from math import comb
+"""The numbers of tale 7.6. The names are for figs.py; run this file to test all of them."""
+from itertools import combinations, permutations, product
+from math import comb, factorial
 
 
-def words(n): return [''.join(w) for w in product('ab', repeat=n)]
+def next_row(row):
+    """Each stone gets the sum of its two neighbours in the row above; outside the triangle there are 0 ways."""
+    return [a + b for a, b in zip([0] + row, row + [0], strict=True)]
 
 
-def count(ws): return [Counter(w.count('b') for w in ws)[k] for k in range(len(ws[0])+1)]
+ROWS = [[1]]
+while len(ROWS) < 11:
+    ROWS.append(next_row(ROWS[-1]))
+WAYS = [''.join(w) for w in product('LR', repeat=4)]
 
 
-# the block: 10 = 6 + 4, three cuts, eight pieces
-a, b = 6, 4
-vol = {w: a**w.count('a')*b**w.count('b') for w in words(3)}
-assert len(vol) == 8 and sum(vol.values()) == 10**3 == 1000 and count(words(3)) == [1, 3, 3, 1]
-assert (vol['aaa'], vol['aab'], vol['abb'], vol['bbb']) == (216, 144, 96, 64) and 216+64 == 280 and 1000-280 == 720 == 3*144+3*96
-assert 720 > 2*280
-# each small cube of the block lies in exactly one piece, and the piece has the size that its word says
-where = Counter(''.join('a' if c < a else 'b' for c in p) for p in product(range(10), repeat=3))
-assert where == Counter(vol)
+def power(n, a, b):
+    """(a + b) to the n, one word of a and b after the other."""
+    total = 0
+    for word in product((a, b), repeat=n):
+        part = 1
+        for x in word:
+            part *= x
+        total += part
+    return total
 
-# four cuts in four directions: from row three to row four
-assert count(words(4)) == [1, 4, 6, 4, 1] and sum(count(words(4))) == 16 == 2**4
-four = [w for w in words(4) if w.count('b') == 2]
-assert sorted(four) == ['aabb', 'abab', 'abba', 'baab', 'baba', 'bbaa'] and sum(w[-1] == 'a' for w in four) == 3 == sum(w[-1] == 'b' for w in four)
-for n in range(1, 11):
-    row = count(words(n))
-    assert row == [comb(n, k) for k in range(n+1)] and sum(row) == 2**n and sum(row[::2]) == sum(row[1::2])
-    up = count(words(n-1)) if n > 1 else [1]
-    assert row == [x+y for x, y in zip([*up, 0], [0, *up], strict=True)]
-for x, y in product(range(-6, 7), repeat=2):
-    for n in range(7): assert (x+y)**n == sum(comb(n, k)*x**(n-k)*y**k for k in range(n+1))
-    assert ((x+y)**2 == x*x+y*y) == (x == 0 or y == 0)
 
-# puzzles: powers of eleven, row five
-assert [11**k for k in range(6)] == [1, 11, 121, 1331, 14641, 161051] and count(words(5)) == [1, 5, 10, 10, 5, 1]
-assert 1*10**5+5*10**4+10*10**3+10*10**2+5*10+1 == 161051
-# puzzle 3: changing the last letter pairs even with odd
-for n in range(1, 9):
-    for w in words(n):
-        v = w[:-1]+('a' if w[-1] == 'b' else 'b')
-        assert (w.count('b')+v.count('b')) % 2 == 1
-# the weight of the block: ten spans of 20 cm, ice of 917 kg per cubic metre
-assert 7000 < 2**3*917 < 7500
-# at home: a block of 5 = 3 + 2
-assert [27, 18, 12, 8] == [27, 3*3*2, 3*2*2, 8] and 27+3*18+3*12+8 == 125
-# the card: 6 cm and 4 cm, three prisms 4*4*6 and three prisms 6*6*4
-assert 6**3+4**3+3*(4*4*6)+3*(6*6*4) == 10**3
-print('sums of 7.6 ok')
+if __name__ == '__main__':
+    assert ROWS[4] == [1, 4, 6, 4, 1] == [sum(w.count('R') == k for w in WAYS) for k in range(5)]
+    assert ROWS[5] == [1, 5, 10, 10, 5, 1] and ROWS[3] == [1, 3, 3, 1] and len(WAYS) == 16
+    assert ROWS[7] == [1, 7, 21, 35, 35, 21, 7, 1] and ROWS[8] == [1, 8, 28, 56, 70, 56, 28, 8, 1]
+    middle = [w for w in WAYS if w.count('R') == 2]
+    assert middle == ['LLRR', 'LRLR', 'LRRL', 'RLLR', 'RLRL', 'RRLL']
+    for n, row in enumerate(ROWS):
+        assert sum(row) == 2 ** n and row == row[::-1] and row == [comb(n, k) for k in range(n + 1)]
+        assert row == [len(list(combinations(range(n), k))) for k in range(n + 1)]
+        assert row == [factorial(n) // (factorial(k) * factorial(n - k)) for k in range(n + 1)]
+        assert n == 0 or sum(row[::2]) == sum(row[1::2])
+        for a, b in ((2, 1), (5, 3), (-4, 7), (0, 3)):
+            assert (a + b) ** n == sum(c * a ** (n - k) * b ** k for k, c in enumerate(row)) == power(n, a, b)
+    # the carpets
+    assert 8 * 8 == 64 and 25 + 9 == 34 and 64 - 34 == 30 == 2 * 5 * 3
+    assert 16 + 4 * 8 + 6 * 4 + 4 * 2 + 1 == 81 == 3 ** 4
+    # jumps
+    assert 5 * 4 // 2 == 10 and 10 * 9 * 8 == 720 and 720 // 6 == 120 == comb(10, 3)
+    assert len(set(permutations((2, 4, 9)))) == 6 and 5 * 4 * 3 * 2 // (3 * 2) == 5 * 4
+    assert 6 * 5 * 4 // 6 == 20 and 2 ** 6 == 64
+    assert (1 + 1) ** 3 == 8
+    for x in range(-5, 9):
+        assert (x + 2) ** 3 == x ** 3 + 6 * x ** 2 + 12 * x + 8
+    print('ok')

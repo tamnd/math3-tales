@@ -1,138 +1,186 @@
-"""The pictures of F1 5.7: coat and umbrella as neighbours, the clerk with two tickets, the cups of the third act, and two umbrellas on the road."""
-from kit import GOLD, INK, PAPER, RED, SKIN, line, person, save, text
+"""The seven pictures of F1 5.7: the small window, a rule with its type, two names on one hook, what rests on what, the way back, two sentences, the road."""
+import sys
+from pathlib import Path
 
-RAIL, WALL, FLOOR, OAK = '#8a5a33', '#e9dcc3', '#b08a5b', '#6b4a32'
-COLS = ['#7a4a3a', '#5b6b4a', '#3f5f8f', '#6b5b8c']
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import SHARED, TRIED, double
 
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cloak import BRASS, RED, TAG, coat, rail, umbrella  # noqa: E402
 
-def hook(x, y, c=INK, s=1.0): return f'<g transform="translate({x} {y}) scale({s})"><path d="M0 0 v7 q0 7 6 7 q6 0 5 -6" fill="none" stroke="{c}" stroke-width="2.6" stroke-linecap="round"/><circle r="2.6" fill="{c}"/></g>'
-
-
-def coat(x, y, s=1.0, c='#7a4a3a', turn=0, pin=False, ink=False, fur=False):
-    """A coat; (x, y) is the loop at its collar, from which it hangs. It is about 60 wide and 100 high."""
-    g = f'<path d="M-9 4 L-24 12 L-31 58 L-20 61 L-15 34 L-19 100 H19 L15 34 L20 61 L31 58 L24 12 L9 4 Q0 12 -9 4 Z" fill="{c}" stroke="{INK}" stroke-width="1.8" stroke-linejoin="round"/><path d="M0 10 V100 M-15 34 L-14 26 M15 34 L14 26" stroke="{INK}" stroke-width="1.2" fill="none"/>'
-    g += ''.join(f'<circle cx="5" cy="{v}" r="2.3" fill="{GOLD}" stroke="{INK}" stroke-width=".8"/>' for v in (30, 46, 62, 78))
-    if fur: g += f'<path d="M-13 6 Q-18 16 -9 20 Q-3 24 0 16 Q3 24 9 20 Q18 16 13 6 Q0 18 -13 6 Z" fill="#efe6d2" stroke="{INK}" stroke-width="1.4"/>'
-    if pin: g += f'<path d="M-9 13 l2 5 l5 .4 l-4 3.4 l1.4 5 l-4.4 -2.8 l-4.4 2.8 l1.4 -5 l-4 -3.4 l5 -.4 Z" fill="#f4f1e8" stroke="{INK}" stroke-width="1"/>'
-    if ink: g += '<path d="M22 49 q5 -4 7 1 q3 3 -1 5 q-4 4 -6 0 q-4 -3 0 -6 Z" fill="#14161c"/>'
-    return f'<g transform="translate({x:.1f} {y:.1f}) rotate({turn}) scale({s})">{g}</g>'
-
-
-def director(x, y, s=1.0, look=1, arm=None):
-    """The director of the opera: large, in black, with a red scarf."""
-    g = person(('bernard', dict(h=140, coat='#33343c', hair='#5a4632')), x, y, s, look, arm)
-    return g+f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M-13 -108 Q0 -98 13 -107 L14 -99 Q0 -90 -13 -100 Z M-10 -101 L-17 -62 L-8 -61 L-3 -98 Z" fill="{RED}" stroke="{INK}" stroke-width="1"/></g>'
-
-
-def fireman(x, y, s=1.0, look=1, arm=None):
-    """The officer of the fire brigade: a dark blue coat, a brass helmet, a whistle on a cord."""
-    g = person(('bernard', dict(h=128, coat='#2f4168', hair='#5a4632')), x, y, s, look, arm)
-    return g+f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M-17 -112 Q-17 -132 3 -132 Q21 -132 21 -112 L26 -108 H-20 Z" fill="{GOLD}" stroke="{INK}" stroke-width="1.6"/><path d="M-12 -128 Q2 -142 18 -126" fill="none" stroke="{INK}" stroke-width="3"/><circle cx="4" cy="-119" r="4" fill="{RED}" stroke="{INK}" stroke-width="1"/></g>'
-
-
-def cup(x, y, s=1.0, c='#fffdf7', broken=False):
-    """A cup on its saucer; a broken one has a crack and no handle."""
-    g = '' if broken else f'<path d="M14 -10 C28 -14 26 8 11 6" fill="none" stroke="{INK}" stroke-width="5.4"/><path d="M14 -10 C28 -14 26 8 11 6" fill="none" stroke="{c}" stroke-width="2.6"/>'
-    top = 'M-16 -14 H16' if not broken else 'M-16 -14 L-6 -14 L-2 -5 L3 -10 L7 -3 L10 -14 L16 -14'
-    g += f'<path d="{top} C15 6 9 14 0 14 C-9 14 -15 6 -16 -14 Z" fill="{c}" stroke="{INK}" stroke-width="1.7" stroke-linejoin="round"/>'
-    if broken: g += f'<path d="M-2 -5 L-5 3 L1 6 L-2 13" fill="none" stroke="{INK}" stroke-width="1.5"/>'
-    return f'<g transform="translate({x} {y}) scale({s})">{g}<ellipse cx="0" cy="16" rx="21" ry="3.6" fill="{c}" stroke="{INK}" stroke-width="1.4"/></g>'
-
-
-def window(x, y, w, h, bars=5, stamp=None):
-    """The small window: a green shade, two hands in grey sleeves, a grille and a slot. stamp = height of the stamp over the desk."""
-    m, d = x+w/2, y+h-14
-    g = f'<rect x="{x-9}" y="{y-9}" width="{w+18}" height="{h+34}" fill="{OAK}" stroke="{INK}" stroke-width="2"/><rect x="{x}" y="{y}" width="{w}" height="{h}" fill="#5d4c33"/>'
-    g += f'<path d="M{m-w*.17} {y+32} L{x+8} {y+h} H{x+w-8} L{m+w*.17} {y+32} Z" fill="#ffe9a8" opacity=".8"/><path d="M{m} {y} V{y+10}" stroke="{INK}" stroke-width="3"/><path d="M{m-w*.12} {y+9} H{m+w*.12} L{m+w*.22} {y+34} H{m-w*.22} Z" fill="#2f7a55" stroke="{INK}" stroke-width="2"/>'
-    g += f'<rect x="{x}" y="{d}" width="{w}" height="14" fill="#8a6242"/>'
-    g += f'<path d="M{x} {d-10} L{m-20} {d-7}" stroke="#8b8f94" stroke-width="19"/><circle cx="{m-15}" cy="{d-7}" r="9" fill="{SKIN}"/>'
-    if stamp is None: g += f'<path d="M{x+w} {d-10} L{m+20} {d-7}" stroke="#8b8f94" stroke-width="19"/><circle cx="{m+15}" cy="{d-7}" r="9" fill="{SKIN}"/>'
-    else:
-        u = d-stamp; g += f'<path d="M{x+w} {d-22} L{m+45} {u-16}" stroke="#8b8f94" stroke-width="19"/><path d="M{m+24} {u} h34 v-10 h-12 v-24 h-10 v24 h-12 Z" fill="{RED}" stroke="{INK}" stroke-width="2"/><circle cx="{m+41}" cy="{u-20}" r="9" fill="{SKIN}"/>'
-    g += ''.join(line(x+w*(k+1)/(bars+1), y, x+w*(k+1)/(bars+1), y+h, '#22262b', 4) for k in range(bars))+line(x, y+h*.5, x+w, y+h*.5, '#22262b', 4)
-    return g+f'<rect x="{m-w*.32}" y="{y+h+7}" width="{w*.64}" height="9" rx="4" fill="#14161a"/>'
+GOOD = '#3f7d5a'
+TEXT = {
+    'en': dict(no='no', yes='yes', into='goes in', out='comes out', number='a natural number', type='type: ℕ → ℕ', names=['Mr a', 'Mr b'], list='the list',
+               so='If no hook is shared:', one='one guest, two names', claim='No two umbrellas share a hook.', note='h: a and b have the same hook.',
+               way=['guest', 'ticket', 'hook'], steps=['first step f', 'second step g'], goal=['same guest', 'same ticket', 'same hook'], enough='enough:', mark=['goal', 'given: h'],
+               wrote='"For each umbrella there is a hook."', meant='"For each hook there is an umbrella."',
+               road=[('Examples', 'a hundred are not all'), ('Language', 'a rule and its type'), ('Two names', 'one hook, one ticket'), ('Proof', 'each line has a reason'),
+                     ('Backwards', 'what would be enough?'), ('Meaning', 'a person must judge')],
+               titles=['Oliver stands before a small window with a grille. Behind it are two grey sleeves, a lamp and a stamp, in front of it a stack of tickets. On a sign stands "no"',
+                       'A box with the rule n goes to 2n. The number 7 goes in, the number 14 comes out. On the box is a tag with the type',
+                       'A list with the names a and b. Two arrows lead to one coat on hook 12, and beside it stands one gentleman',
+                       'Four boxes from top to bottom, joined by arrows: the claim, the note h, the equation 2a = 2b, and at the end a = b',
+                       'Above, two arrows from guest to ticket to hook. Below, two arrows back from the same guest to the same ticket and to the same hook',
+                       'On the left, three umbrellas each have an arrow to a hook. On the right, seven hooks ask for an umbrella, and those with an odd number find none',
+                       'Six steps: examples, language, two names, proof, backwards, meaning']),
+    'vi': dict(no='không', yes='đúng', into='đưa vào', out='cho ra', number='một số tự nhiên', type='kiểu: ℕ → ℕ', names=['ông a', 'ông b'], list='danh sách',
+               so='Nếu không có móc chung:', one='một khách, hai tên', claim='Không có hai chiếc ô nào chung móc.', note='h: a và b có cùng một móc.',
+               way=['khách', 'vé', 'móc'], steps=['bước thứ nhất f', 'bước thứ hai g'], goal=['cùng một khách', 'cùng một vé', 'cùng một móc'], enough='chỉ cần:', mark=['đích', 'đã cho: h'],
+               wrote='"Mỗi chiếc ô đều có một cái móc."', meant='"Mỗi cái móc đều có một chiếc ô."',
+               road=[('Ví dụ', 'một trăm chưa là tất cả'), ('Ngôn ngữ', 'quy tắc và kiểu'), ('Hai cái tên', 'cùng móc thì cùng vé'), ('Chứng minh', 'dòng nào cũng có lý do'),
+                     ('Đi lùi', 'biết điều gì thì đủ?'), ('Ý định', 'con người phải tự xét')],
+               titles=['Oliver đứng trước ô cửa nhỏ có song sắt. Bên trong có hai ống tay áo xám, một ngọn đèn và một con dấu, phía trước là một chồng vé. Trên tấm biển có chữ "không"',
+                       'Một chiếc hộp có quy tắc n ứng với 2n. Số 7 đi vào, số 14 đi ra. Trên hộp có tấm biển ghi kiểu',
+                       'Danh sách có hai tên a và b. Hai mũi tên cùng dẫn đến một chiếc áo ở móc 12, bên cạnh là một vị khách',
+                       'Bốn khung từ trên xuống dưới, nối bằng mũi tên: điều khẳng định, tờ giấy h, đẳng thức 2a = 2b, và cuối cùng là a = b',
+                       'Ở trên, hai mũi tên từ khách đến vé đến móc. Ở dưới, hai mũi tên lùi từ cùng một khách đến cùng một vé đến cùng một móc',
+                       'Bên trái, ba chiếc ô đều có mũi tên đến một cái móc. Bên phải, bảy cái móc đi tìm ô, và các móc số lẻ không tìm được',
+                       'Sáu bước: ví dụ, ngôn ngữ, hai cái tên, chứng minh, đi lùi, ý định']),
+}
 
 
-def closed(x, y, s=1.0, c='#3f5f8f'):
-    """A closed umbrella that hangs from (x, y) by its handle, about 110 long."""
-    return f'<g transform="translate({x:.1f} {y:.1f}) scale({s})"><path d="M-6 14 Q-10 0 0 0 Q9 0 9 12 V44" fill="none" stroke="{RAIL}" stroke-width="5" stroke-linecap="round"/><path d="M9 34 L18 44 L15 96 L9 104 L3 96 L0 44 Z" fill="{c}" stroke="{INK}" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 36 L8 98 M2 70 H16" stroke="{INK}" stroke-width="1.4"/><path d="M9 104 V112" stroke="{INK}" stroke-width="3" stroke-linecap="round"/></g>'
+def window(s, x, y, w, h):
+    """The small window: a lamp, two grey sleeves with hands, a stamp, a grille in front and a slot below."""
+    m, desk = x + w / 2, y + h - 16
+    s.rect(x - 12, y - 12, w + 24, h + 44, '#6b4a32', INK, 2)
+    s.rect(x, y, w, h, '#5d4c33', INK, 1.4)
+    s.poly([(m - 24, y + 36), (x + 10, desk), (x + w - 10, desk), (m + 24, y + 36)], '#ffe9a8', 'none', 0)
+    s.line(m, y, m, y + 12, INK, 3)
+    s.poly([(m - 16, y + 12), (m + 16, y + 12), (m + 32, y + 38), (m - 32, y + 38)], '#2f7a55', INK, 1.8)
+    s.rect(x, desk, w, 16, '#8a6242', INK, 1)
+    for a, b in ((x + 2, m - 28), (x + w - 2, m + 28)):
+        s.line(a, desk - 12, b, desk - 9, '#8b8f94', 19)
+        s.dot(b, desk - 9, kit.SKIN, 9)
+    s.path(f'M{m - 11} {desk - 2}h22v-7h-7v-13h-8v13h-7z', RED, INK, 1.4)
+    for k in range(1, 7):
+        s.line(x + w * k / 7, y, x + w * k / 7, y + h, '#22262b', 3.5)
+    s.line(x, y + h * .5, x + w, y + h * .5, '#22262b', 3.5)
+    s.rect(m - 46, y + h + 10, 92, 9, '#14161a', INK, 1, 4)
 
 
-def opened(x, y, s=1.0, c='#9b2f3f'):
-    """An open umbrella; (x, y) is the hand that holds it."""
-    return f'<g transform="translate({x} {y}) scale({s})"><path d="M0 6 V-62" stroke="{RAIL}" stroke-width="4" stroke-linecap="round"/><path d="M-46 -46 Q-40 -88 0 -92 Q40 -88 46 -46 Q35 -56 23 -46 Q12 -56 0 -46 Q-12 -56 -23 -46 Q-35 -56 -46 -46 Z" fill="{c}" stroke="{INK}" stroke-width="2" stroke-linejoin="round"/><path d="M-23 -46 Q-20 -78 0 -92 Q20 -78 23 -46 M0 -92 V-99" fill="none" stroke="{INK}" stroke-width="1.6"/></g>'
+def ticket(s, x, y, n):
+    s.rect(x - 24, y - 14, 48, 28, TAG, BRASS, 1.5, 4)
+    s.text(x, y + 6, n, bold=True)
 
 
-def ticket(x, y, w, h, n, size): return f'<rect x="{x-w/2}" y="{y-h/2}" width="{w}" height="{h}" rx="3" fill="#f3d9a0" stroke="{INK}" stroke-width="1.8"/>'+text(x, y+size*.35, n, size)
+def visit(t):
+    s = Sheet(700, 310)
+    window(s, 296, 40, 190, 150)
+    s.rect(120, 240, 570, 16, '#8a6242', INK, 1.6)
+    s.rect(136, 256, 538, 40, '#a57f5b', INK, 1.4)
+    s.add(kit.person('oliver', 80, 296, 1.35, 1, 18))
+    for k in range(9):
+        s.rect(196, 232 - 8 * k, 64, 7, TAG, BRASS, 1.2, 2)
+    ticket(s, 228, 150, TRIED)
+    for k, n in enumerate((101, 102, 103)):
+        ticket(s, 560 + 52 * k, 225, n)
+    s.rect(536, 74, 92, 48, '#ffffff', ORANGE, 2.5, 6)
+    s.text(582, 106, t['no'], ORANGE, size=24, bold=True)
+    s.line(499, 98, 536, 98, ORANGE, 2.5)
+    return s
 
 
-def lady(x, y, s, look, arm, c, hair, h=112):
-    """A woman in a plain coat with buttons and a knot of hair."""
-    g = person(('clara', dict(coat=c, hair=hair, h=h)), 0, 0, 1, 1, arm); a, z = 50-h, -h*.14-1
-    g += f'<path d="M-1 {a} L12.6 {a} L15.6 {z+.6:.1f} L-6 {z+.6:.1f} Z" fill="{c}"/>'+''.join(f'<circle cx="8" cy="{a+6+i*14}" r="2" fill="{GOLD}" stroke="{INK}" stroke-width=".7"/>' for i in range(3))
-    return f'<g transform="translate({x} {y}) scale({s*look} {s})">{g}</g>'
+def machine(t):
+    s = Sheet(700, 230)
+    s.rect(240, 66, 220, 116, SAND, BRASS, 2.5, 12)
+    s.text(350, 118, 'double', BLUE, size=22, bold=True)
+    s.text(350, 152, 'n ↦ 2n', size=20)
+    s.rect(272, 34, 156, 34, TAG, BRASS, 1.6, 6)
+    s.text(350, 57, t['type'], bold=True)
+    for x, n, word in ((90, 7, t['into']), (610, double(7), t['out'])):
+        s.dot(x, 124, '#ffffff', 30)
+        s.ring(x, 124, 30, None, BLUE, 2.5, '')
+        s.text(x, 132, n, BLUE, size=22, bold=True)
+        s.text(x, 78, word, bold=True)
+        s.text(x, 184, t['number'], GREY)
+    s.arrow(128, 124, 232, 124, INK, 2.5)
+    s.arrow(468, 124, 572, 124, INK, 2.5)
+    return s
 
 
-if __name__ == '__main__':
-    # ---- 1: neighbours
-    b = [f'<rect width="760" height="390" fill="{WALL}"/><rect x="20" y="84" width="720" height="16" rx="4" fill="{RAIL}" stroke="{INK}" stroke-width="1.8"/>']
-    for i in range(8):
-        x, n = 66+i*90, i//2+1
-        if i % 2 == 0: b.append(f'<rect x="{x-38}" y="112" width="168" height="200" rx="12" fill="{"#f7efdf" if n % 2 else "#dfe6dc"}" stroke="#c4b697" stroke-width="1.6"/>')
-        b += [f'<rect x="{x-24}" y="34" width="48" height="38" rx="5" fill="{PAPER}" stroke="{INK}" stroke-width="2"/>', text(x, 62, i+1, 26), hook(x-5, 98, INK, 2.0)]
-        b.append(coat(x+3, 126, 1.45, COLS[n-1]) if i % 2 else closed(x-5, 122, 1.5, COLS[n-1]))
-        if i % 2 == 0: b += [f'<path d="M{x-36} 322 V332 H{x+128} V322" fill="none" stroke="{INK}" stroke-width="2.4"/>', ticket(x+46, 358, 64, 40, n, 26)]
-    save('1-neighbours.svg', 760, 390, b, 'Eight hooks with the numbers 1 to 8. On 1, 3, 5 and 7 hang umbrellas, on 2, 4, 6 and 8 hang coats. Hooks 1 and 2 belong to guest 1, 3 and 4 to guest 2, 5 and 6 to guest 3, 7 and 8 to guest 4')
+def twice(t):
+    s = Sheet(700, 270)
+    s.rect(24, 46, 150, 160, '#ffffff', GREY, 2, 6)
+    s.text(99, 34, t['list'], bold=True)
+    for y, name in zip((96, 164), t['names'], strict=True):
+        s.line(44, y + 14, 154, y + 14, PALE, 1.5)
+        s.text(99, y + 4, name, BLUE, size=20, bold=True)
+    rail(s, 280, 400, 70, (340,), (SHARED,))
+    coat(s, 340, 88, RED)
+    s.arrow(182, 94, 296, 118, BLUE, 2.6)
+    s.arrow(182, 162, 296, 142, BLUE, 2.6)
+    s.text(486, 98, t['so'], GREY)
+    s.arrow(420, 130, 560, 130, INK, 2.5)
+    s.add(kit.person('dealer', 630, 214, 1.25, -1, -50))
+    s.text(590, 246, t['one'], bold=True)
+    return s
 
-    # ---- 2: ten past six
-    b = [f'<rect width="760" height="430" fill="{WALL}"/><rect y="384" width="760" height="46" fill="{FLOOR}"/>', window(270, 176, 260, 160, 5)]
-    b += [ticket(357, 280, 38, 30, 1, 21), ticket(443, 280, 38, 30, 9, 21)]+[f'<rect x="{x}" y="291" width="6" height="16" fill="#f3d9a0" stroke="{INK}" stroke-width="1.2"/>' for x in (494, 501, 508, 515)]+[f'<path d="M490 302 H525 V326 H490 Z" fill="#8a5a33" stroke="{INK}" stroke-width="1.8"/>']
-    b += [f'<g transform="translate(246 160) rotate(-4)"><path d="M0 0 H262 V-84 H0 Z" fill="#b8651e" stroke="{INK}" stroke-width="2"/><rect x="16" y="-70" width="230" height="54" fill="none" stroke="#ffe9a8" stroke-width="3"/><path d="M50 -28 L58 -56 L72 -40 L86 -60 L100 -40 L114 -56 L122 -28 Z" fill="{GOLD}" stroke="{INK}" stroke-width="1.6"/><path d="M146 -50 H226 M146 -36 H212" stroke="#ffe9a8" stroke-width="5"/></g>']
-    b += [f'<circle cx="82" cy="78" r="44" fill="{PAPER}" stroke="{INK}" stroke-width="4"/>']+[f'<path d="M82 40 V46" transform="rotate({a} 82 78)" stroke="{INK}" stroke-width="3"/>' for a in range(0, 360, 30)]
-    b += [f'<path d="M82 78 V54" transform="rotate(185 82 78)" stroke="{INK}" stroke-width="5" stroke-linecap="round"/><path d="M82 78 V46" transform="rotate(60 82 78)" stroke="{RED}" stroke-width="3.4" stroke-linecap="round"/>']
-    b += [fireman(196, 412, 1.96, 1, 60), person('oliver', 592, 412, 1.62, -1, 24), person('alice', 690, 412, 1.62, -1, 48), director(74, 412, 1.6, 1, -30)]
-    b += [f'<path d="M644 262 l-10 -22" stroke="{GOLD}" stroke-width="5" stroke-linecap="round"/>']
-    save('2-window.svg', 760, 430, b, 'The officer of the fire brigade lifts a poster. Behind it is a small window with a grille and a green lampshade. Two hands in grey sleeves have laid the tickets 1 and 9 side by side. Oliver and Alice stand in front of it, and the clock says ten past six')
 
-    # ---- 3: the third act from the wings
-    b = ['<rect width="760" height="430" fill="#33343c"/><path d="M196 0 H760 V350 H196 Z" fill="#e9d3a0"/><path d="M196 350 H760 V430 H120 Z" fill="#b08a5b"/>', f'<path d="M196 350 H760" stroke="{INK}" stroke-width="2"/>']
-    b += [f'<path d="M{x} 350 V150 Q{x+46} 96 {x+92} 150 V350 Z" fill="#f4e6c4" stroke="#c4a468" stroke-width="3"/>' for x in (230, 340)]
-    # the box of the director, with the red chair
-    b += [f'<rect x="548" y="22" width="196" height="164" rx="8" fill="#6f2230" stroke="{INK}" stroke-width="2"/><rect x="664" y="54" width="62" height="112" rx="16" fill="#c2413f" stroke="{INK}" stroke-width="2"/>']
-    b += [f'<clipPath id="box"><rect x="480" y="0" width="280" height="166"/></clipPath><g clip-path="url(#box)"><g transform="rotate(-16 612 214)">{lady(616, 236, 1.42, -1, 24, "#8d9197", "#dcdcdc", 122)}<path d="M602 116 h26" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/></g></g>']
-    b += [f'<path d="M530 166 H760 V214 H530 Z" fill="#9b2f3f" stroke="{INK}" stroke-width="2"/><path d="M526 158 H760 V172 H526 Z" fill="#c2413f" stroke="{INK}" stroke-width="2"/>']+[f'<circle cx="{x}" cy="193" r="7" fill="{GOLD}" stroke="{INK}" stroke-width="1.4"/>' for x in (560, 610, 660, 710)]
-    # the queen, the crate and the cups
-    q = lady(470, 396, 1.72, -1, 58, '#2f6b5e', '#8a4a2b', 128)
-    b += [q, f'<path d="M448 194 L452 168 L464 184 L474 162 L484 184 L496 168 L498 194 Z" fill="{GOLD}" stroke="{INK}" stroke-width="2"/>']
-    b += [f'<rect x="540" y="322" width="150" height="76" fill="#c99f66" stroke="{INK}" stroke-width="2.4"/><path d="M540 346 H690 M540 372 H690" stroke="#8f6b3c" stroke-width="3"/>']
-    b += [cup(568, 306, 1.0, '#5b86c0'), cup(612, 306, 1.0, '#fffdf7', True), cup(656, 306, 1.0, '#5b86c0')]
-    b += [f'<g transform="rotate(-38 330 176)">{cup(330, 176, 1.25, "#5b86c0")}</g><path d="M372 190 q14 6 22 18 M364 206 q14 6 20 16" fill="none" stroke="{INK}" stroke-width="2" stroke-dasharray="5 5"/>']
-    b += [f'<path d="{d}" fill="{c}" stroke="{INK}" stroke-width="1.6" stroke-linejoin="round"/>' for d, c in (('M250 384 l16 -12 l10 14 Z', '#5b86c0'), ('M292 396 l14 -10 l8 16 l-14 4 Z', '#fffdf7'), ('M330 380 l18 -4 l-6 16 Z', '#5b86c0'), ('M238 408 l12 -6 l6 12 Z', '#fffdf7'), ('M370 404 l12 -12 l8 14 Z', '#fffdf7'))]
-    # the wing, the iron door and the children
-    b += ['<path d="M0 0 H176 L176 366 L112 430 H0 Z" fill="#4a4a55"/><rect x="6" y="66" width="56" height="330" fill="#6b7280" stroke="#14161c" stroke-width="3"/>']+[f'<circle cx="{x}" cy="{y}" r="3" fill="#14161c"/>' for x in (14, 54) for y in range(80, 390, 34)]
-    b += [f'<path d="M176 0 V366" stroke="{RAIL}" stroke-width="9"/>', person('alice', 98, 420, 1.5, 1, 38), person('oliver', 150, 424, 1.5, 1, 20)]
-    save('3-cups.svg', 760, 430, b, 'The stage, seen from the wings. The queen has thrown a blue cup, and more cups stand on a crate beside her. On the right a small woman in grey leans far out of a box with a red chair. Alice and Oliver look on beside the iron door')
+def tower(t):
+    s = Sheet(700, 300)
+    rows = [(t['claim'], 'example', TAG), (t['note'], 'intro', '#ffffff'), ('2a = 2b', 'have', '#ffffff'), ('a = b', 'omega', SAND)]
+    for i, (words, tool, fill) in enumerate(rows):
+        y = 10 + 74 * i
+        s.text(112, y + 29, tool, BLUE, 'end', bold=True)
+        s.rect(130, y, 440, 46, fill, BRASS if i == 0 else GOOD if i == 3 else INK, 2, 8)
+        s.text(350, y + 29, words, bold=i in (0, 3))
+        if i:
+            s.arrow(350, y - 26, 350, y - 4, INK, 2.2)
+    s.path('M588 254l8 10l16 -22', 'none', GOOD, 4)
+    return s
 
-    # ---- 4: the road at night
-    b = ['<rect width="760" height="420" fill="#2b3040"/><path d="M0 214 Q190 170 380 206 T760 190 V420 H0 Z" fill="#363c50"/><path d="M0 330 H760 V420 H0 Z" fill="#4a4a55"/>']
-    b += [f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="#4a5168"/><path d="M{x-6} {y} L{x+w/2} {y-22} L{x+w+6} {y} Z" fill="#5a3f3a"/><rect x="{x+w/2-6}" y="{y+12}" width="12" height="14" fill="#f1d58a"/>' for x, y, w, h in ((572, 152, 44, 52), (630, 140, 52, 60), (696, 150, 46, 50))]
-    # the coach
-    b += [f'<rect x="-20" y="86" width="322" height="238" rx="14" fill="#2f6b3e" stroke="#14161c" stroke-width="4"/><path d="M-20 74 H314 V92 H-20 Z" fill="#22262b"/><rect x="116" y="112" width="160" height="132" rx="6" fill="#ffe9a8" stroke="#14161c" stroke-width="4"/><rect x="8" y="112" width="84" height="200" rx="6" fill="#4d8a5e" stroke="#14161c" stroke-width="3"/><circle cx="80" cy="218" r="5" fill="{GOLD}"/>', f'<path d="M-20 268 H-2 M102 268 H302" stroke="{GOLD}" stroke-width="5"/>']
-    b += [f'<circle cx="{x}" cy="328" r="24" fill="#14161c"/><circle cx="{x}" cy="328" r="9" fill="#6b7280"/>' for x in (60, 238)]+['<path d="M0 354 H760" stroke="#8b8f94" stroke-width="5"/>']
-    b += [f'<path d="M124 128 H268" stroke="{RAIL}" stroke-width="7"/>', hook(150, 130, INK, 1.8), coat(157, 148, .86, '#7a4a3a', 5), '<path d="M167 194 h12 v11 h-12 Z" fill="none" stroke="#4d8a5e" stroke-width="3"/>']
-    b += [f'<circle cx="228" cy="196" r="19" fill="{SKIN}" stroke="{INK}" stroke-width="1.6"/><path d="M208 198 C202 170 246 166 247 192 C236 194 222 188 216 184 Q214 194 208 198 Z" fill="#8a5a2b"/><circle cx="234" cy="196" r="2" fill="{INK}"/><circle cx="242" cy="196" r="2" fill="{INK}"/><path d="M206 243 Q208 218 228 217 Q250 218 252 243 Z" fill="#2f6f8f"/>']
-    for x, c, u, badge in ((470, '#6b5b4a', '#9b2f3f', 'mill'), (598, '#4a5168', '#4d8a9e', 'anvil')):
-        b += [lady(x, 404, 1.42, 1, 38, c, '#dcdcdc'), opened(x+57, 308, 1.12, u)]
-        bx, by = x+12, 306
-        if badge == 'mill': b.append(''.join(f'<path d="M{bx} {by} v-9" transform="rotate({a} {bx} {by})" stroke="#f4f1e8" stroke-width="3.4"/>' for a in range(0, 360, 45))+f'<circle cx="{bx}" cy="{by}" r="6" fill="none" stroke="#f4f1e8" stroke-width="2.6"/>')
-        else: b.append(f'<path d="M{bx-10} {by-7} H{bx+10} Q{bx+8} {by} {bx+3} {by} V{by+4} H{bx+7} V{by+8} H{bx-6} V{by+4} H{bx-3} V{by} Q{bx-8} {by} {bx-10} {by-7} Z" fill="#f4f1e8" stroke="{INK}" stroke-width="1"/>')
-    b += [f'<path d="M{x} {y} l-5 15" stroke="#9db4c4" stroke-width="1.8" opacity=".7"/>' for x, y in ((340, 40), (400, 96), (460, 30), (520, 70), (600, 34), (690, 60), (730, 110), (360, 160), (420, 220), (350, 270), (90, 30), (200, 44), (745, 250), (660, 90), (380, 390), (560, 120), (30, 50), (430, 160))]
-    save('4-road.svg', 760, 420, b, 'A road beside the rails, at night, in the rain. Two old ladies walk exactly side by side under two umbrellas, one with a silver mill wheel and one with a silver anvil. In the lit window of the train beside them hangs a small brown coat, and Oliver looks out')
 
-    # ---- the play, standing still
-    b = [f'<rect width="420" height="236" fill="{WALL}"/>']
-    for i in range(12):
-        x, y = 40+i % 6*68, 24+i//6*112; n = {3: 6, 5: 2}.get(i)
-        b += [f'<circle cx="{x}" cy="{y+18}" r="17" fill="{PAPER}" stroke="{INK}" stroke-width="2"/>', text(x, y+25, i+1, 19), line(x, y+36, x, y+50, INK, 2)]
-        b += [f'<rect x="{x-24}" y="{y+50}" width="48" height="38" rx="5" fill="{"#f3d9a0" if n else "#b9ab8d"}" stroke="{INK}" stroke-width="2"/>', text(x, y+77, n or '?', 22)]
-    save('play-still.svg', 420, 236, b, 'Twelve guests with the numbers 1 to 12, and under each of them a plate. The plates of guest 4 and guest 6 are open and show the hooks 6 and 2, the others show a question mark')
+def back(t):
+    s = Sheet(700, 280)
+    xs = (110, 350, 590)
+    for x, word in zip(xs, t['way'], strict=True):
+        s.rect(x - 60, 40, 120, 44, SAND, BRASS, 2, 10)
+        s.text(x, 68, word, bold=True)
+    for i, word in enumerate(t['steps']):
+        s.arrow(xs[i] + 66, 62, xs[i + 1] - 66, 62, INK, 2.4)
+        s.text((xs[i] + xs[i + 1]) / 2, 28, word, GREY)
+    s.line(30, 118, 670, 118, PALE, 1.6)
+    for i, (x, word) in enumerate(zip(xs, t['goal'], strict=True)):
+        s.rect(x - 80, 172, 160, 46, '#ffffff', (ORANGE, INK, GOOD)[i], 2.4, 10)
+        s.text(x, 201, word, bold=True)
+    for i in (0, 1):
+        s.arrow(xs[i] + 85, 195, xs[i + 1] - 85, 195, ORANGE, 2.6)
+        s.text((xs[i] + xs[i + 1]) / 2, 158, t['enough'], ORANGE)
+        s.text((xs[i] + xs[i + 1]) / 2, 234, ('apply hf', 'apply hg')[i], BLUE, size=14)
+    s.text(xs[0], 246, t['mark'][0], ORANGE, bold=True)
+    s.text(xs[2], 246, t['mark'][1], GOOD, bold=True)
+    return s
+
+
+def sentences(t):
+    s = Sheet(700, 330)
+    for x0, words, answer, colour in ((10, t['wrote'], t['yes'], GOOD), (360, t['meant'], t['no'], ORANGE)):
+        s.rect(x0, 8, 330, 314, '#ffffff', PALE, 1.8, 10)
+        s.text(x0 + 165, 38, words, bold=True)
+        hooks = [x0 + 32 + 44 * k for k in range(7)]
+        rail(s, x0 + 12, x0 + 318, 112, hooks, range(1, 8))
+        for n in (1, 2, 3):
+            x = hooks[double(n) - 1]
+            umbrella(s, x, 214, BLUE, .7)
+            s.text(x + 2, 296, n, BLUE, bold=True)
+            if colour == GOOD:
+                s.arrow(x, 208, x, 142, BLUE, 2.4)
+            else:
+                s.arrow(x, 142, x, 208, BLUE, 2.4)
+        if colour == ORANGE:
+            for x in hooks[::2]:
+                s.arrow(x, 142, x, 190, ORANGE, 2.4)
+                s.text(x, 214, '?', ORANGE, size=20, bold=True)
+        s.text(x0 + 165, 64, answer, colour, size=18, bold=True)
+    return s
+
+
+def draw(lang, t, num):
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    for i, (sheet, title) in enumerate(zip((visit(t), machine(t), twice(t), tower(t), back(t), sentences(t), s), t['titles'], strict=True), 1):
+        sheet.save(f'{i:02d}', lang, title)
+
+
+both(draw, TEXT)
