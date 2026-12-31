@@ -5,17 +5,17 @@ quote: "Please carve no names into the stair. Each stone already knows what it h
 by: "Sign at the top of the harbour stair"
 ---
 
-One night in autumn the sea took a number away from the harbour stair. Alice and Oliver saw the bare stone in the morning, when they came down from the Office of Flags with Professor Abel. In front of it stood the keeper of the stair, an old woman with a broom. This time she also had a chisel, and she did not know what to carve.
+One night in autumn the sea took a number away from the harbour stair. Alice and Oliver saw the bare stone in the morning, when they came down from the Office of Flags with Professor Abel. In front of it stood the keeper of the stair, an old woman with a broom in one hand and a chisel in the other. She did not know what to carve.
 
-The harbour stair of the City of Bridges begins at the upper street with one single stone. The next step has two stones, the next one three, and so it grows wider all the way down to the water. Each stone lies below the gap between two others. So from every stone you can hop to two stones of the next step, one to the left and one to the right. And each stone has a number.
+The harbour stair of the City of Bridges begins at the upper street with one single stone. The next step has two stones, the next one three, and so it grows wider all the way down to the water. From every stone you can hop to two stones of the next step, one to the left and one to the right. And each stone has a number.
 
-![Figure 1. The first six steps of the harbour stair. The orange stone has lost its number.](figs/01-en.svg)
+![Figure 1. The first six steps of the harbour stair. The orange stone has lost its number. The pale zeros at the sides are only imagined.](figs/01-en.svg)
 
-Oliver soon had the pattern. On the two edges there are only ones. Each other number is the sum of the two numbers above it, so $1+3=4$ and $3+3=6$. Above the bare stone lie $4$ and $6$. "Ten," he said, and the keeper put the chisel to the stone.
+Oliver soon had the pattern. Below the top, each number is the sum of the two numbers above it, so $1+3=4$ and $3+3=6$. A stone at the edge has only one stone above it. On the other side one can imagine a zero, and then the rule holds there too: $0+1=1$. Above the bare stone lie $4$ and $6$. "Ten," he said, and the keeper put the chisel to the stone.
 
 "Ten what?" asked Alice.
 
-The keeper put the chisel down again. In forty years she had never carved a number that did not count something.
+The keeper put the chisel down again. She had never yet carved a number without knowing what it counts.
 
 ## Ten ways down
 
@@ -27,7 +27,7 @@ So a way to this stone is a list of five hops, and two of them go to the right. 
 
 ![Figure 2. All ten ways to the bare stone. In the upper row the last hop goes to the left, in the lower row to the right.](figs/02-en.svg)
 
-There are ten. But why does adding give the same number? Look only at the last hop. Whoever arrives comes from one of the two stones above. Four ways lead to the stone with the $4$, and then the last hop goes to the right. Six ways lead to the stone with the $6$, and then it goes to the left. No way is in both groups, and no way is left out. So the sum rule of Chapter 1 gives $4+6=10$, and the same reason works for every stone that has two others above it.
+There are ten. But why does adding give the same number? Look only at the last hop. Whoever arrives comes from one of the two stones above. Four ways lead to the stone with the $4$, and then the last hop goes to the right. Six ways lead to the stone with the $6$, and then it goes to the left. No way is in both groups, and no way is left out. So there are $4+6=10$ ways, and the same reason works for every stone that has two others above it.
 
 Oliver had counted in another way. Each hop has two directions, there are five hops, and $2\cdot2\cdot2\cdot2\cdot2=32$. This sum is right, but it answers another question. These $32$ ways end somewhere on step $5$, and only ten of them end on the bare stone. Together all the stones of the step must give $32$, and they do:
 
@@ -50,7 +50,7 @@ The keeper also has a boat for two, and on the quay sat five rowers who wanted t
 
 $$\text{AB, AC, AD, AE, BC, BD, BE, CD, CE, DE}$$
 
-Ten again. That could be an accident. Many things in the world come in tens, and an equal number proves nothing. Alice wanted to see for each crew which way it was.
+Ten again. That could be an accident, because two equal numbers are not yet a reason. Alice wanted to see for each crew which way it was.
 
 She let the five rowers answer one after the other: do you go in the boat? Yes means a hop to the right, and no means a hop to the left. For the crew BD the answers are no, yes, no, yes, no. That is the way L R L R L, and it ends on the bare stone, because it has two hops to the right.
 
@@ -62,14 +62,14 @@ You can also read it backwards. Take any way to the bare stone, and it says who 
 **Five on the Quay**
 
 | Five sat waiting on the quay.
-| "In the boat?" "No, not today."
+| "In the boat?" "Not I," said he.
 | "You?" "I'm coming!" "You?" "I'm not."
 | "You?" "With pleasure!" "You?" "Too hot."
 |
 | Left and right and left they said,
 | Right and left, and off they sped:
 | Two went rowing out to sea,
-| And the stone knew who they'd be.
+| And the hops said who they'd be.
 :::
 
 ## Ask the last one
@@ -80,13 +80,15 @@ If E goes, one seat is still free, and one of the other four gets it. That makes
 
 ![Figure 4. The ten crews in two heaps. Rower E is in all crews on the left and in none on the right.](figs/04-en.svg)
 
-So the numbers of the crews add up exactly as the stones do. They also begin in the same way. A boat without seats can be filled in one way, with nobody, and a boat with a seat for everyone in one way too. These are the ones at the edges. Two lists that begin alike and always go on alike cannot come apart. The stone on step $n$ at place $k$ has the number of crews of $k$ out of $n$ rowers, on every step.
+So the crews follow the same rule as the stones. Mathematicians call it **Pascal's rule**. The edges agree too: a boat without seats can be filled in one way, with nobody, and a boat with a seat for everyone in one way too. These are the ones at the edges.
+
+Now go down step by step. On step $0$ the stones and the crews agree. Step $1$ is made from step $0$ by the same rule on both sides, so they agree there. Then they agree on step $2$, and so on, as far as the stair goes. The stone on step $n$ at place $k$ has the number of crews of $k$ out of $n$ rowers.
 
 This number is written $\binom nk$, and one says "$n$ choose $k$". For the bare stone
 
 $$\binom52=\binom41+\binom42=4+6=10.$$
 
-If the boat has more seats than there are rowers, no crew can fill it. So $\binom56=0$, and beside the stair one can imagine zeros. Then even the ones at the edge follow the rule, because $1=0+1$.
+If the boat has more seats than there are rowers, no crew can fill it. So $\binom56=0$, and this is the first zero to the right of step $5$ in Figure 1. The zeros on the left say that there is no crew with fewer than nobody.
 
 ## A stone under water
 
@@ -103,15 +105,21 @@ $$\binom{10}4=\frac{10\cdot9\cdot8\cdot7}{4\cdot3\cdot2\cdot1}=\frac{5040}{24}=2
 
 ![Figure 5. The step 10 under water. Its number comes from the crews, so nobody has to dive.](figs/05-en.svg)
 
-The adding does not know that a division is possible, and the division knows nothing about the stair. They agree because both count the same crews. There is a third place where the number appears. If you multiply out $(1+x)^5$, you take either $1$ or $x$ from each of the five brackets, and the number in front of $x^2$ says how often you take $x$ exactly twice. Those are the ten crews again, with brackets in place of rowers.
+Both rows give the same number, because both count the same crews.
+
+The stones also turn up when one multiplies brackets. Take only two brackets first:
+
+$$(1+x)(1+x)=1\cdot1+1\cdot x+x\cdot1+x\cdot x=1+2x+x^2.$$
+
+From each bracket one takes the $1$ or the $x$. The $2$ in front of $x$ is there because the $x$ can come from the first bracket or from the second. The numbers $1$, $2$, $1$ are step $2$. With five brackets, the number in front of $x^2$ says in how many ways one can take the $x$ from exactly two of the five. Those are the ten crews again, with brackets in place of rowers.
 
 ## The road so far
 
-![Figure 6. From a bare stone to a number that counts.](figs/06-en.svg)
+The keeper carved the $10$, blew the dust away and swept it down to the water. Alice sat a little higher and looked along a slanting line of stones: $1$, $3$, $6$, $10$. The next stone on this line is on step $6$, and it says $15$. She added up all five and got $35$. "On step $7$ there is a $35$," said the keeper, who knew the stones under water by heart.
 
-The keeper carved the $10$, blew the dust away and swept it down five steps. The stone now says what it said before: ten ways, or ten crews.
+![Figure 6. Alice's line goes down to the left. From its last stone one hop to the right leads to the 35.](figs/06-en.svg)
 
-Alice sat a little higher and looked along a slanting line of stones: $1$, $3$, $6$, $10$. The next stone on this line is on step $6$, and it says $15$. She added up all five and got $35$. "On step $7$ there is a $35$," said the keeper, who knew the stones under water by heart. From the end of the line it was one hop to the other side. Is that an accident, or is there a crew behind it?
+Is that an accident, or is there a crew behind it?
 
 ## The mathematical secret
 
@@ -148,7 +156,7 @@ Alice sat a little higher and looked along a slanting line of stones: $1$, $3$, 
 ## Think about it
 
 1. Rower E is ill and stays at home. How many crews of two are left, and where on the stair do you find this number?
-2. Why does the stair have no number larger than $32$ on step $5$, even if you do not know a single stone there?
+2. Suppose that you do not know a single stone on step $5$. How can you still be sure that no number there is larger than $32$?
 3. The stones at place $2$ on the steps $5$ and $6$ have the numbers $10$ and $15$. Their sum is $25=5\cdot5$. Why is that no accident? Hint: a table with five rows and five columns has $25$ cells.
 
 ::: {.answers}

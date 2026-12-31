@@ -1,4 +1,4 @@
-"""The pictures of tale 3.1: the stair, the ten ways, a crew as a way, two heaps of crews, a stone under water, the road."""
+"""The pictures of tale 3.1: the stair, the ten ways, a crew as a way, two heaps of crews, a stone under water, the slanting line."""
 from itertools import pairwise
 
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
@@ -7,18 +7,14 @@ from sums import CREWS, STAIR, WAYS, way
 TEXT = {
     'en': dict(
         titles=['The first six steps of the harbour stair with one bare stone', 'The ten ways down to the bare stone', 'The crew BD as a way down',
-                'The ten crews in two heaps, with E and without E', 'Steps 0 to 5 above the water and step 10 below it', 'The road from the bare stone to the crews'],
+                'The ten crews in two heaps, with E and without E', 'Steps 0 to 5 above the water and step 10 below it', 'The stones 1, 3, 6, 10 and 15 on a slanting line, and the 35 one hop below its end'],
         step='step', place='place 2', left='last hop to the left: 6 ways', right='last hop to the right: 4 ways', L='L', R='R', no='no', yes='yes', boat='the boat: B and D',
-        withe='with E: 4 crews', without='without E: 6 crews', water='water', ten='step 10', sea='place 4',
-        road=[('A bare stone', '4 + 6 = 10'), ('Ways down', 'two hops to the right'), ('Crews of two', 'in: right, out: left'), ('Ask one rower', 'with E, without E'),
-              ('Formula', '5040 : 24 = 210')]),
+        withe='with E: 4 crews', without='without E: 6 crews', water='water', ten='step 10', sea='place 4'),
     'vi': dict(
         titles=['Sáu bậc đầu của bậc thang bến cảng, có một viên đá trống', 'Mười đường xuống viên đá trống', 'Đội BD vẽ thành một đường xuống',
-                'Mười đội chèo chia hai nhóm, có E và không có E', 'Các bậc từ 0 đến 5 trên mặt nước và bậc 10 dưới nước', 'Con đường từ viên đá trống đến các đội chèo'],
+                'Mười đội chèo chia hai nhóm, có E và không có E', 'Các bậc từ 0 đến 5 trên mặt nước và bậc 10 dưới nước', 'Các viên đá 1, 3, 6, 10, 15 trên một đường chéo, và số 35 cách một cú nhảy'],
         step='bậc', place='vị trí 2', left='cú nhảy cuối sang trái: 6 đường', right='cú nhảy cuối sang phải: 4 đường', L='T', R='P', no='không', yes='có', boat='trên thuyền: B và D',
-        withe='có E: 4 đội', without='không có E: 6 đội', water='mặt nước', ten='bậc 10', sea='vị trí 4',
-        road=[('Viên đá trống', '4 + 6 = 10'), ('Đường xuống', 'hai cú sang phải'), ('Đội hai người', 'đi: phải, ở: trái'), ('Hỏi một tay chèo', 'có E, không có E'),
-              ('Công thức', '5040 : 24 = 210')]),
+        withe='có E: 4 đội', without='không có E: 6 đội', water='mặt nước', ten='bậc 10', sea='vị trí 4'),
 }
 
 
@@ -34,7 +30,9 @@ def place(n, k, x0=370, y0=34, dx=74, dy=46):
 def stair(t, num):
     s = Sheet(700, 312)
     for n, row in enumerate(STAIR[:6]):
-        s.text(60, place(n, 0)[1] + 6, f"{t['step']} {n}", at='start')
+        s.text(14, place(n, 0)[1] + 6, f"{t['step']} {n}", at='start')
+        for k in (-1, n + 1):
+            s.text(place(n, k)[0], place(n, k)[1] + 6, 0, GREY)
         for k, v in enumerate(row):
             bare = (n, k) == (5, 2)
             stone(s, *place(n, k), '?' if bare else v, fill='#f8d9bd' if bare else SAND, stroke=ORANGE if bare else GREY, bold=bare)
@@ -112,19 +110,34 @@ def deep(t, num):
                 stone(s, x, y, STAIR[n][k], 48, 24, '#f8d9bd' if deep_one else SAND, ORANGE if deep_one else GREY, deep_one)
             else:
                 s.rect(x - 24, y - 12, 48, 24, '#fff', '#b9c6d3', r=6, opacity=.6)
-    s.text(12, place(10, 0, 385, 20, 54, 28)[1] + 6, t['ten'], at='start', size=15)
+    for n in range(5, 11):
+        s.text(12, place(n, 0, 385, 20, 54, 28)[1] + 6, f"{t['step']} {n}", at='start', size=14, bold=n == 10)
     s.text(place(10, 4, 385, 20, 54, 28)[0], 326, t['sea'], size=14)
     return s
 
 
-def road(t, num):
-    s = Sheet(700, 215)
-    s.road(t['road'])
+def line(t, num):
+    s = Sheet(700, 326)
+    s.rect(0, 238, 700, 88, BLUE, opacity=.13)
+    s.line(0, 238, 700, 238, BLUE, 2)
+    s.text(690, 230, t['water'], at='end', size=15)
+    s.line(*place(2, 2, 370, 24, 74, 40), *place(6, 2, 370, 24, 74, 40), ORANGE, 40)
+    for n in range(8):
+        s.text(14, place(n, 0, 370, 24, 74, 40)[1] + 6, f"{t['step']} {n}", at='start', size=15)
+        for k in range(n + 1):
+            on, end = k == 2 and 2 <= n <= 6, (n, k) == (7, 3)
+            if n < 6 or on or end:
+                stone(s, *place(n, k, 370, 24, 74, 40), STAIR[n][k], 58, 28, '#f8d9bd' if on else SAND, ORANGE if on or end else GREY, on or end)
+            else:
+                x, y = place(n, k, 370, 24, 74, 40)
+                s.rect(x - 29, y - 14, 58, 28, '#fff', '#b9c6d3', r=6, opacity=.6)
+    (a, b), (c, d) = place(6, 2, 370, 24, 74, 40), place(7, 3, 370, 24, 74, 40)
+    s.arrow(a + 6, b + 15, c - 8, d - 15, INK, 2.5, head=9)
     return s
 
 
 def draw(lang, t, num):
-    for n, picture in enumerate((stair, ways, crew, heaps, deep, road), 1):
+    for n, picture in enumerate((stair, ways, crew, heaps, deep, line), 1):
         picture(t, num).save(f'{n:02d}', lang, t['titles'][n - 1])
 
 

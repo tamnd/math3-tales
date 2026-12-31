@@ -5,17 +5,17 @@ quote: "Xin đừng khắc tên lên bậc thang. Mỗi viên đá đã có sẵ
 by: "Tấm biển ở đầu bậc thang bến cảng"
 ---
 
-Một đêm mùa thu, biển cuốn mất một con số trên bậc thang bến cảng. Sáng hôm sau, Alice và Oliver cùng giáo sư Abel từ Phòng cờ hiệu đi xuống thì thấy viên đá trơ ra, không còn chữ số nào. Trước viên đá là bà trông bậc thang, một bà cụ lúc nào cũng cầm chổi. Hôm nay bà cầm thêm một cái đục, và bà không biết phải khắc số mấy.
+Một đêm mùa thu, biển cuốn mất một con số trên bậc thang bến cảng. Sáng hôm sau, Alice và Oliver cùng giáo sư Abel từ Phòng cờ hiệu đi xuống thì thấy viên đá trơ ra, không còn chữ số nào. Trước viên đá là bà trông bậc thang, một bà cụ tay chổi tay đục. Bà không biết phải khắc số mấy.
 
-Bậc thang bến cảng của Thành phố những cây cầu bắt đầu từ phố trên bằng đúng một viên đá. Bậc kế tiếp có hai viên, bậc sau nữa có ba viên, cứ thế rộng dần xuống tới mép nước. Mỗi viên đá nằm ngay dưới khe giữa hai viên của bậc trên. Vậy từ viên nào cũng nhảy xuống được hai viên của bậc dưới, một viên bên trái và một viên bên phải. Và trên mỗi viên đá có một con số.
+Bậc thang bến cảng của Thành phố những cây cầu bắt đầu từ phố trên bằng đúng một viên đá. Bậc kế tiếp có hai viên, bậc sau nữa có ba viên, cứ thế rộng dần xuống tới mép nước. Từ viên nào cũng nhảy xuống được hai viên của bậc dưới, một viên bên trái và một viên bên phải. Và trên mỗi viên đá có một con số.
 
-![Hình 1. Sáu bậc đầu tiên của bậc thang bến cảng. Viên đá màu cam bị mất số.](figs/01-vi.svg)
+![Hình 1. Sáu bậc đầu tiên của bậc thang bến cảng. Viên đá màu cam bị mất số. Các số 0 nhạt ở hai bên chỉ là tưởng tượng.](figs/01-vi.svg)
 
-Oliver tìm ra quy luật rất nhanh. Hai bên mép toàn số một. Mỗi số khác bằng tổng hai số nằm ngay trên nó, chẳng hạn $1+3=4$ và $3+3=6$. Phía trên viên đá trống là $4$ và $6$. "Mười," cậu nói, và bà cụ đặt mũi đục lên đá.
+Oliver tìm ra quy luật rất nhanh. Trừ viên trên cùng, mỗi số bằng tổng hai số nằm ngay phía trên, chẳng hạn $1+3=4$ và $3+3=6$. Viên ở mép chỉ có một viên phía trên. Ở phía bên kia, ta tưởng tượng thêm một số $0$ thì quy luật vẫn đúng: $0+1=1$. Phía trên viên đá trống là $4$ và $6$. "Mười," cậu nói, và bà cụ đặt mũi đục lên đá.
 
 "Mười cái gì ạ?" Alice hỏi.
 
-Bà cụ lại hạ cái đục xuống. Bốn mươi năm nay bà chưa từng khắc một con số nào mà chẳng đếm cái gì cả.
+Bà cụ lại hạ cái đục xuống. Bà chưa bao giờ khắc một con số mà không biết số ấy đếm cái gì.
 
 ## Mười đường xuống
 
@@ -27,7 +27,7 @@ Vậy một đường xuống viên đá này là một dãy năm cú nhảy, tr
 
 ![Hình 2. Cả mười đường xuống viên đá trống. Hàng trên: cú nhảy cuối sang trái. Hàng dưới: cú nhảy cuối sang phải.](figs/02-vi.svg)
 
-Có mười đường. Nhưng vì sao phép cộng lại cho ra cùng con số ấy? Chỉ cần nhìn cú nhảy cuối cùng. Ai tới viên đá trống cũng phải từ một trong hai viên ngay trên nó. Có bốn đường xuống viên mang số $4$, rồi cú nhảy cuối sang phải. Có sáu đường xuống viên mang số $6$, rồi cú nhảy cuối sang trái. Không đường nào thuộc cả hai nhóm, cũng không đường nào bị bỏ sót. Theo quy tắc cộng ở chương 1, có $4+6=10$ đường, và lý do ấy đúng cho mọi viên đá có hai viên nằm trên.
+Có mười đường. Nhưng sao phép cộng cũng ra đúng số ấy? Chỉ cần nhìn cú nhảy cuối cùng. Ai tới viên đá trống cũng phải từ một trong hai viên ngay trên nó. Có bốn đường xuống viên mang số $4$, rồi cú nhảy cuối sang phải. Có sáu đường xuống viên mang số $6$, rồi cú nhảy cuối sang trái. Không đường nào thuộc cả hai nhóm, cũng không đường nào bị bỏ sót. Vậy có $4+6=10$ đường, và lý do ấy đúng cho mọi viên đá có hai viên nằm trên.
 
 Oliver thì đếm cách khác. Mỗi cú nhảy có hai hướng, có năm cú nhảy, và $2\cdot2\cdot2\cdot2\cdot2=32$. Phép tính không sai, nhưng trả lời một câu hỏi khác. $32$ đường ấy kết thúc ở đâu đó trên bậc $5$, còn chỉ mười đường kết thúc ở viên đá trống. Cộng mọi viên đá của bậc này lại thì phải được $32$, và quả đúng như vậy:
 
@@ -50,13 +50,13 @@ Bà cụ còn có một chiếc thuyền hai chỗ, và trên bến có năm tay
 
 $$\text{AB, AC, AD, AE, BC, BD, BE, CD, CE, DE}$$
 
-Lại mười. Có thể đó là tình cờ. Trên đời thiếu gì thứ có đủ mười cái, và hai con số bằng nhau thì chưa chứng minh được điều gì. Alice muốn thấy tận mắt mỗi đội chèo là đường xuống nào.
+Lại mười. Có thể đó là tình cờ, vì hai con số bằng nhau thì chưa phải là lý do. Alice muốn thấy tận mắt mỗi đội chèo là đường xuống nào.
 
-Cô cho năm tay chèo lần lượt trả lời: bạn có đi thuyền không? Có thì nhảy sang phải, không thì nhảy sang trái. Với đội BD, các câu trả lời là không, có, không, có, không. Đó là đường T P T P T, và đường này kết thúc ở viên đá trống, vì có hai cú sang phải.
+Cô cho năm tay chèo lần lượt trả lời: có đi thuyền không? Có thì nhảy sang phải, không thì nhảy sang trái. Với đội BD, các câu trả lời là không, có, không, có, không. Đó là đường T P T P T, và đường này kết thúc ở viên đá trống, vì có hai cú sang phải.
 
 ![Hình 3. Đội BD trở thành một đường xuống. Tay chèo A cho cú nhảy đầu, tay chèo E cho cú nhảy cuối.](figs/03-vi.svg)
 
-Đọc ngược lại cũng được. Lấy một đường bất kỳ xuống viên đá trống, ta biết ngay ai ngồi trên thuyền, và số người ấy đúng bằng hai. Vậy mỗi đội có đường riêng, mỗi đường có đội riêng, không bên nào thừa ra ai. Hai nhóm ghép được với nhau như thế thì nhiều bằng nhau, và ta còn chẳng cần đếm. Chương 1 gọi cách ghép ấy là một song ánh.
+Đọc ngược lại cũng được. Lấy một đường bất kỳ xuống viên đá trống, ta biết ngay ai ngồi trên thuyền, và số người ấy đúng bằng hai. Vậy mỗi đội có đường riêng, mỗi đường có đội riêng, không bên nào thừa ra. Hai nhóm ghép được với nhau như thế thì nhiều bằng nhau, và ta còn chẳng cần đếm. Chương 1 gọi cách ghép ấy là một song ánh.
 
 ::: {.verse}
 **Năm người trên bến**
@@ -64,9 +64,9 @@ Cô cho năm tay chèo lần lượt trả lời: bạn có đi thuyền không?
 | Năm người trên bến ngồi trông,
 | "Đi không?" Người lắc: "Tôi không đi thuyền."
 | Người sau gật, đứng lên liền,
-| Kẻ lười ở lại, người hiền bước ra.
-| Người kia chê nắng, ở nhà,
-| Hai người rẽ sóng, cả ba ngồi nhìn.
+| Trái rồi sang phải, tới phiên thứ ba.
+| Hai người rẽ sóng đi xa,
+| Cứ nhìn đường xuống biết là những ai.
 :::
 
 ## Hỏi người cuối cùng
@@ -77,13 +77,15 @@ Nếu E đi, thuyền còn một chỗ, dành cho một trong bốn người kia
 
 ![Hình 4. Mười đội chèo chia làm hai nhóm. Đội nào bên trái cũng có E, còn bên phải không đội nào có E.](figs/04-vi.svg)
 
-Vậy số đội chèo cũng cộng với nhau y như các viên đá. Hai bên lại khởi đầu giống nhau. Thuyền không có chỗ ngồi nào thì chỉ có một cách xếp, là không ai đi. Thuyền đủ chỗ cho tất cả thì cũng chỉ có một cách. Đó là các số một ở hai bên mép. Hai bảng số khởi đầu giống nhau rồi tiếp tục theo cùng một quy tắc thì không bao giờ lệch nhau. Viên đá ở bậc $n$, vị trí $k$ mang đúng số đội $k$ người chọn từ $n$ tay chèo, và ở bậc nào cũng thế.
+Vậy số đội chèo cũng theo đúng quy luật cộng của các viên đá. Các nhà toán học gọi quy luật ấy là **quy tắc Pascal**. Hai bên mép cũng khớp: thuyền không có chỗ ngồi nào thì chỉ có một cách xếp, là không ai đi, còn thuyền đủ chỗ cho tất cả thì cũng chỉ có một cách. Đó là các số một ở mép.
+
+Bây giờ hãy đi xuống từng bậc. Ở bậc $0$, viên đá và số đội chèo khớp nhau. Bậc $1$ làm ra từ bậc $0$ theo cùng một quy tắc ở cả hai bên, nên cũng khớp. Rồi đến bậc $2$, và cứ thế xuống mãi. Viên đá ở bậc $n$, vị trí $k$ mang đúng số đội $k$ người chọn từ $n$ tay chèo.
 
 Số này viết là $\binom nk$, đọc là "tổ hợp chập $k$ của $n$". Với viên đá trống,
 
 $$\binom52=\binom41+\binom42=4+6=10.$$
 
-Nếu thuyền có nhiều chỗ hơn số tay chèo thì không đội nào ngồi kín được. Vậy $\binom56=0$, và ta có thể tưởng tượng bên ngoài bậc thang toàn là số $0$. Khi ấy cả các số một ở mép cũng theo đúng quy luật, vì $1=0+1$.
+Nếu thuyền có nhiều chỗ hơn số tay chèo thì không đội nào ngồi kín được. Vậy $\binom56=0$, và đó là số $0$ đầu tiên bên phải bậc $5$ trong Hình 1. Các số $0$ bên trái cho biết không có đội nào ít hơn không người.
 
 ## Một viên đá dưới nước
 
@@ -100,19 +102,25 @@ $$\binom{10}4=\frac{10\cdot9\cdot8\cdot7}{4\cdot3\cdot2\cdot1}=\frac{5040}{24}=2
 
 ![Hình 5. Bậc 10 nằm dưới nước. Nhờ đếm đội chèo mà biết con số, chẳng ai phải lặn xuống.](figs/05-vi.svg)
 
-Phép cộng không biết là có thể chia, còn phép chia chẳng biết gì về bậc thang. Hai bên khớp nhau vì cùng đếm những đội chèo ấy. Con số này còn xuất hiện ở một nơi thứ ba. Khi nhân hết $(1+x)^5$ ra, ta lấy từ mỗi dấu ngoặc trong năm dấu ngoặc hoặc số $1$ hoặc chữ $x$, và con số đứng trước $x^2$ cho biết có bao nhiêu cách lấy $x$ đúng hai lần. Đó lại là mười đội chèo, chỉ thay tay chèo bằng dấu ngoặc.
+Hai dòng cho cùng một số, vì cả hai cùng đếm những đội chèo ấy.
+
+Các viên đá còn hiện ra khi ta nhân các dấu ngoặc với nhau. Trước hết hãy lấy hai dấu ngoặc thôi:
+
+$$(1+x)(1+x)=1\cdot1+1\cdot x+x\cdot1+x\cdot x=1+2x+x^2.$$
+
+Từ mỗi dấu ngoặc, ta lấy số $1$ hoặc chữ $x$. Trước $x$ có số $2$, vì chữ $x$ có thể lấy từ dấu ngoặc đầu hoặc từ dấu ngoặc sau. Các số $1$, $2$, $1$ chính là bậc $2$. Với năm dấu ngoặc, số đứng trước $x^2$ cho biết có bao nhiêu cách lấy chữ $x$ từ đúng hai trong năm dấu ngoặc. Đó lại là mười đội chèo, chỉ thay tay chèo bằng dấu ngoặc.
 
 ## Con đường đã đi
 
-![Hình 6. Từ một viên đá trống đến một con số biết đếm.](figs/06-vi.svg)
+Bà cụ khắc số $10$, thổi sạch bụi đá, rồi quét bụi xuống tận mép nước. Alice ngồi cao hơn một chút, nhìn dọc theo một đường chéo: $1$, $3$, $6$, $10$. Viên kế tiếp trên đường chéo ấy nằm ở bậc $6$ và mang số $15$. Cô cộng cả năm số lại, được $35$. "Ở bậc $7$ có một viên mang số $35$ đấy," bà cụ nói, vì các viên đá dưới nước bà đều thuộc lòng.
 
-Bà cụ khắc số $10$, thổi sạch bụi đá, rồi quét bụi xuống năm bậc. Viên đá lại nói điều nó vẫn nói xưa nay: mười đường xuống, hay mười đội chèo.
+![Hình 6. Đường chéo của Alice đi xuống về bên trái. Từ viên cuối, một cú nhảy sang phải dẫn tới số 35.](figs/06-vi.svg)
 
-Alice ngồi cao hơn một chút, nhìn dọc theo một hàng đá chạy chéo: $1$, $3$, $6$, $10$. Viên kế tiếp trên hàng chéo ấy nằm ở bậc $6$ và mang số $15$. Cô cộng cả năm số lại, được $35$. "Ở bậc $7$ có một viên mang số $35$ đấy," bà cụ nói, vì các viên đá dưới nước bà đều thuộc lòng. Từ cuối hàng chéo, chỉ cần một cú nhảy sang phía bên kia là tới viên ấy. Đó là tình cờ, hay lại có một đội chèo đứng đằng sau?
+Đó là tình cờ, hay lại có một đội chèo đứng đằng sau?
 
 ## Bí mật toán học
 
-> **Định nghĩa.** Cho $n$ và $k$ là các số tự nhiên, kể từ $0$. **Hệ số nhị thức** $\binom nk$ là số cách chọn $k$ phần tử từ $n$ phần tử khác nhau mà không kể thứ tự. Mỗi cách chọn như vậy là một **tổ hợp chập $k$ của $n$**.
+> **Định nghĩa.** Cho $n$ và $k$ là các số tự nhiên (kể cả $0$). **Hệ số nhị thức** $\binom nk$ là số cách chọn $k$ phần tử từ $n$ phần tử khác nhau mà không kể thứ tự. Mỗi cách chọn như vậy là một **tổ hợp chập $k$ của $n$**.
 >
 > **Quy tắc Pascal.** Với $n\ge1$ và $k\ge1$ ta có
 >
@@ -145,7 +153,7 @@ Alice ngồi cao hơn một chút, nhìn dọc theo một hàng đá chạy ché
 ## Thử nghĩ xem
 
 1. Tay chèo E bị ốm và ở nhà. Còn lại bao nhiêu đội hai người, và con số ấy nằm ở đâu trên bậc thang?
-2. Vì sao trên bậc $5$ không có số nào lớn hơn $32$, dù ta chưa biết một viên đá nào ở đó?
+2. Giả sử chưa biết viên đá nào trên bậc $5$. Làm sao vẫn chắc rằng ở đó không có số nào vượt quá $32$?
 3. Hai viên đá ở vị trí $2$ của bậc $5$ và bậc $6$ mang số $10$ và $15$. Tổng của chúng là $25=5\cdot5$. Vì sao đó không phải là tình cờ? Gợi ý: một bảng năm hàng, năm cột có $25$ ô.
 
 ::: {.answers}
