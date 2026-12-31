@@ -1,119 +1,176 @@
-"""The pictures of F1 3.2. The piles and the tray are the ones of sums.py."""
-from kit import GOLD, INK, PAPER, RED, WOOD, arrow, cat, line, person, save, text
+"""The seven pictures of F1 3.2: two piles, three numbers in pairs, the sum, the two banks, one letter for two piles, the tray, what lies on what."""
+import runpy
+from pathlib import Path
 
-SKY, FOG, ROCK, ROCK2, GRASS, LIT, DECK = '#e4ecef', '#f3f1ea', '#a08f7b', '#7f705e', '#9fae78', '#ffd36b', '#c99f66'
+from kit import cat, person
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
 
+B = runpy.run_path(str(Path(__file__).resolve().parent.parent/'bridge.py'))
+Stack, cliff, grass, ponver, PLANK, EDGE = (B[k] for k in ('Stack', 'cliff', 'grass', 'ponver', 'PLANK', 'EDGE'))
 
-def ponver(x, y, s=1.0, look=1, arm=None):
-    """The builder: broad, a sailcloth apron, a cap, and a pencil in his beard."""
-    g = person(('boris', dict(h=138, coat='#5f7f8c', hair='#9a5a34', legs='#4a4a55')), 0, 0, 1, 1, arm)
-    g += f'<path d="M-6 -94 L14 -94 L17 -28 L-9 -28 Z" fill="#eee3c6" stroke="{INK}" stroke-width=".9"/><path d="M-3 -58 H13 V-44 H-3 Z" fill="none" stroke="{INK}" stroke-width=".9"/>'
-    g += f'<path d="M-17 -127 C-18 -144 12 -146 15 -129 L25 -126 L-17 -124 Z" fill="#6a4a33" stroke="{INK}" stroke-width="1"/><path d="M-3 -104 L17 -109" stroke="{GOLD}" stroke-width="3.4"/><path d="M17 -109 l4 -1" stroke="{INK}" stroke-width="2.4"/>'
-    return f'<g transform="translate({x} {y}) scale({s*look} {s})">{g}</g>'
-
-
-def vernaxa(x, y, s=1.0, look=1, arm=None):
-    """The guard of the train: short, a long green coat, a cap and a whistle."""
-    g = person(('officer', dict(h=108, coat='#2f6b3e', hair='#8a4a2b')), x, y, s, look, arm)
-    return g+f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M3 -74 Q9 -60 12 -52" fill="none" stroke="{PAPER}" stroke-width="1.4"/><rect x="9" y="-54" width="9" height="6" rx="2" fill="{GOLD}" stroke="{INK}" stroke-width=".7"/></g>'
-
-
-def sitting(who, x, y, s, look, arm, hip, legs, seat=0):
-    """A person who sits: the legs are cut off at the hip and drawn forward; seat is the height of the seat, 0 = the floor."""
-    down = f'M2 {-seat-5} H26 V-3 H33' if seat else 'M2 -5 H38 v-7'
-    return f'<clipPath id="sit-{who}"><rect x="-70" y="{-hip-160}" width="140" height="160"/></clipPath><g transform="translate({x} {y}) scale({s*look} {s})"><g transform="translate(0 {hip-seat})"><g clip-path="url(#sit-{who})">{person(who, 0, 0, 1, 1, arm)}</g></g><path d="{down}" fill="none" stroke="{legs}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></g>'
-
-
-def coach(x, y, s=1.0, lit=False):
-    """The end of the last coach with its three steps on the right; (x, y) is the point on the rail under the left end."""
-    g = f'<rect x="-10" y="-176" width="196" height="118" rx="8" fill="#2f6b3e" stroke="{INK}" stroke-width="2"/><path d="M-10 -176 Q88 -206 186 -176 Z" fill="#26402c" stroke="{INK}" stroke-width="2"/><path d="M-10 -92 H186" stroke="{GOLD}" stroke-width="3"/>'
-    g += ''.join(f'<rect x="{k}" y="-156" width="40" height="44" rx="4" fill="{LIT if lit else "#cfe0ea"}" stroke="{INK}"/>' for k in (12, 70, 128))
-    g += f'<rect x="-10" y="-58" width="196" height="10" fill="#3b3a36"/><circle cx="50" cy="-26" r="24" fill="#59636c" stroke="{INK}" stroke-width="3"/><circle cx="50" cy="-26" r="6" fill="{INK}"/>'
-    g += ''.join(f'<rect x="{186+i*16}" y="{-58+i*18}" width="30" height="7" fill="{WOOD}" stroke="{INK}"/>' for i in range(3))
-    return f'<g transform="translate({x} {y}) scale({s})">{g}</g>'
-
-
-def heap(x, y, w, rows, turn=0):
-    """A heap of planks, seen from the side; (x, y) is the left end of its foot."""
-    g = ''
-    for r in range(rows):
-        d = (r*37 % 11)-5
-        g += f'<rect x="{x+d+r*1.5:.1f}" y="{y-(r+1)*8}" width="{w-r*3}" height="8" fill="{("#c99f66", "#bd9058", "#d6b07a")[r % 3]}" stroke="{INK}" stroke-width=".9"/>'
-    return g
+TEXT = {
+    'en': dict(
+        three='3 pairs + 1', four='4 pairs + 1', zero='no pair, no spare', eight='3 + 4 + 1 = 8 pairs', given='GIVEN', wanted='WANTED', integer='m + n = 2 · (an integer)',
+        middle='2k + 1 + 2l + 1 = 2(k + l + 1)', one='The proof says:', in7='In the 7: k = 3', in9='In the 9: k = 4', out='left out',
+        stack=[('m + n is even', 'the claim'), ('m + n = 2(k + l + 1)', None), ('m = 2k + 1', 'm is odd'), ('n = 2l + 1', 'n is odd'), ('"odd"', 'definition'), ('Arithmetic', 'of school'), ('"even"', 'definition')],
+        titles=['Oliver with three pairs of planks and a spare one, Alice with four pairs and a spare one',
+                'Six squares in three pairs, seven squares in three pairs and one alone, and an empty frame for zero',
+                'Three pairs, four pairs, and in the middle a pair that is made of the two spares',
+                'Two cliffs. On the left it is written what is given, on the right what is wanted, and a short plank joins them',
+                'Three pairs and a spare, and four pairs and a spare. The fourth pair stands in a dashed frame',
+                'Five rows of seven biscuits. The first four rows are paired upright, the last row side by side, one biscuit is alone',
+                'The claim lies on the sum and on the definition of even. The sum lies on the two equations and on arithmetic, and these lie on the definition of odd']),
+    'vi': dict(
+        three='3 đôi + 1', four='4 đôi + 1', zero='không đôi, không thừa', eight='3 + 4 + 1 = 8 đôi', given='ĐÃ CHO', wanted='CẦN CÓ', integer='m + n = 2 · (số nguyên)',
+        middle='2k + 1 + 2l + 1 = 2(k + l + 1)', one='Chứng minh viết:', in7='Trong số 7: k = 3', in9='Trong số 9: k = 4', out='bị bỏ sót',
+        stack=[('m + n là số chẵn', 'điều cần chứng minh'), ('m + n = 2(k + l + 1)', None), ('m = 2k + 1', 'm là số lẻ'), ('n = 2l + 1', 'n là số lẻ'), ('"số lẻ"', 'định nghĩa'), ('Số học', 'ở trường'), ('"số chẵn"', 'định nghĩa')],
+        titles=['Oliver có ba đôi ván và một tấm thừa, Alice có bốn đôi và một tấm thừa',
+                'Sáu ô thành ba đôi, bảy ô thành ba đôi và một ô lẻ, và một khung trống cho số 0',
+                'Ba đôi, bốn đôi, và ở giữa là đôi ghép từ hai tấm thừa',
+                'Hai bờ vực. Bên trái ghi điều đã cho, bên phải ghi điều cần có, một tấm ván ngắn nối hai bên',
+                'Ba đôi và một tấm thừa, bốn đôi và một tấm thừa. Đôi thứ tư nằm trong khung nét đứt',
+                'Năm hàng, mỗi hàng bảy cái bánh. Bốn hàng đầu ghép dọc, hàng cuối ghép ngang, còn một cái lẻ',
+                'Điều cần chứng minh nằm trên tổng và trên định nghĩa số chẵn. Tổng nằm trên hai đẳng thức và số học, hai đẳng thức nằm trên định nghĩa số lẻ']),
+}
+W, H = 24, 62
 
 
-def gorge(w, h, top, edge, far, sky=SKY, night=False, steps=((0, 74), (34, 60), (30, 70), (38, 90))):
-    """The gorge: the near side goes from 0 to edge, the far side begins at far; top is the height of the ground."""
-    r1, r2, gr = ('#4a4550', '#393541', '#3f4a40') if night else (ROCK, ROCK2, GRASS)
-    b = [f'<rect width="{w}" height="{h}" fill="{sky}"/>']
-    b += [f'<path d="M{far} {top} L{w} {top-8} V{h} H{far-46} L{far-30} {top+120} L{far-10} {top+56} Z" fill="{r2}"/><path d="M{far-4} {top+3} L{w} {top-8} V{top+4} L{far} {top+9} Z" fill="{gr}"/>']
-    x, y, d = edge, top, f'M0 {top} H{edge}'
-    for a, k in steps: x -= a; y += k; d += f' L{x+a*.75 if a else x:.0f} {y-k:.0f} L{x:.0f} {y-k+6:.0f} L{x-3:.0f} {y:.0f}'
-    b += [f'<path d="{d} L{x-4:.0f} {h} H0 Z" fill="{r1}" stroke="{INK}" stroke-width="1.6"/>', f'<path d="M0 {top} H{edge}" stroke="{gr}" stroke-width="9"/>']
-    b += [f'<path d="M{k} {top+q} l{m} 7 M{k+14} {top+q+22} l{m+8} 5" stroke="{r2 if not night else INK}" stroke-width="2.4" fill="none" stroke-linecap="round"/>' for k, q, m in ((36, 40, 40), (120, 74, 52), (210, 36, 38), (60, 128, 46)) if k < edge-120]
-    return b
+def plank(s, x, y, hot=False):
+    s.rect(x, y, W-3, H, '#f6cfa8' if hot else PLANK, ORANGE if hot else EDGE, 2.5 if hot else 1.6, r=3)
 
 
-def fog(w, h, y, c=FOG, o=.9): return ''.join(f'<path d="M-20 {y+k*20} Q{w*.12:.0f} {y+k*20-20} {w*.27:.0f} {y+k*20} T{w*.55:.0f} {y+k*20} T{w*.82:.0f} {y+k*20} T{w*1.1:.0f} {y+k*20} V{h} H-20 Z" fill="{c}" opacity="{o*(.36+.3*k):.2f}"/>' for k in range(3))
+def pile(s, x, y, n, spare=True, gap=14):
+    """n pairs side by side, then the spare. Returns the right end."""
+    for i in range(n):
+        plank(s, x+i*(2*W+gap), y)
+        plank(s, x+i*(2*W+gap)+W, y)
+    x += n*(2*W+gap)
+    if spare:
+        plank(s, x, y, True)
+        x += W
+    return x
 
 
-def rails(x1, x2, y): return f'<path d="M{x1} {y} H{x2}" stroke="#6b665c" stroke-width="5"/>'+''.join(line(x, y-4, x-5, y+8, '#7d5a34', 6) for x in range(int(x1)+8, int(x2)-10, 28))
+def two(s, t, num):
+    grass(s, 10, 690, 152)
+    s.add(person('oliver', 40, 150, 1, 1))
+    end = pile(s, 82, 88, 3, gap=8)
+    s.text((82+end)/2, 186, f'7 = {t["three"]}', bold=True)
+    end = pile(s, 356, 88, 4, gap=8)
+    s.text((356+end)/2, 186, f'9 = {t["four"]}', bold=True)
+    s.add(person('alice', 652, 150, 1, -1))
 
 
-
-def pair(x, y, w=46, c=DECK, one=False):
-    """Two planks side by side, or one alone, seen from above at an angle; (x, y) is the left end of the front edge."""
-    return ''.join(f'<path d="M{x+j*7} {y-j*8} h{w} l6 -7 h{-w} Z" fill="{c}" stroke="{INK}" stroke-width="1"/>' for j in range(1 if one else 2))
-
-
-# ---- 1: Tuesday morning, two planks are not mentioned
-b = [f'<rect width="760" height="400" fill="{SKY}"/><path d="M0 214 H612 L604 300 L596 306 L588 400 H0 Z" fill="{ROCK}" stroke="{INK}" stroke-width="1.6"/><path d="M0 206 H612 V222 L604 316 H0 Z" fill="{GRASS}"/>']
-b += [heap(300, 214, 96, 13)]
-b += [f'<path d="M{652+i*30} 222 V400" stroke="#8a6a44" stroke-width="9"/>' for i in range(3)]+[line(648, 280, 716, 320, '#8a6a44', 6), f'<rect x="600" y="214" width="160" height="11" fill="{DECK}" stroke="{INK}"/>']
-b += [fog(760, 400, 344)]
-b += [pair(34+(i % 5)*62, 250+(i//5)*28) for i in range(15)]                        # fifteen pairs of Alice
-b += [pair(388+(i % 4)*54, 250+(i//4)*28, 38) for i in range(11)]                   # eleven pairs of Oliver
-b += [f'<rect x="118" y="104" width="13" height="122" fill="#d6b07a" stroke="{INK}" stroke-width="1.2" transform="rotate(4 124 226)"/>', person('alice', 146, 228, 1.08, 1, 8)]
-b += [f'<rect x="446" y="196" width="112" height="11" fill="#d6b07a" stroke="{INK}" stroke-width="1.2"/><path d="M466 207 v18 M540 207 v18" stroke="{WOOD}" stroke-width="8"/>', sitting('oliver', 506, 228, 1.05, -1, -14, 34, '#4a4a55', 24)]
-b += [ponver(692, 214, 1.02, -1, 40), cat(258, 224, .66)]
-save('1-hidden.svg', 760, 400, b, 'On the grass at the edge of the gorge fifteen pairs of planks lie in front of Alice and eleven pairs in front of Oliver; Alice leans on a single plank and hides it, Oliver sits on one, and Ponver calls from the trestle')
+def three(s, t, num):
+    for x, n, words in ((60, 6, '6 = 2 · 3'), (265, 7, '7 = 2 · 3 + 1'), (470, 0, '0 = 2 · 0')):
+        s.rect(x, 20, 170, 140, SAND, r=8)
+        end = n//2
+        for i in range(end):
+            s.rect(x+16+38*i, 36, 28, 28, BLUE, opacity=.5, r=4)
+            s.rect(x+16+38*i, 68, 28, 28, BLUE, opacity=.5, r=4)
+            s.line(x+30+38*i, 50, x+30+38*i, 82, INK, 2)
+        if n % 2:
+            s.rect(x+16+38*end, 36, 28, 28, ORANGE, opacity=.7, r=4)
+        s.text(x+85, 134, words if n else t['zero'], bold=bool(n), size=16)
+        if not n:
+            s.text(x+85, 80, words, bold=True)
 
 
-# ---- 2: the pairs stay pairs, and the two that were alone are a pair
-def bars(x, y, c, one=False): return ''.join(f'<rect x="{x+j*17}" y="{y}" width="13" height="70" rx="2" fill="{c}" stroke="{INK}" stroke-width="1.3"/>' for j in range(1 if one else 2))
+def total(s, t, num):
+    y = 60
+    pile(s, 20, y, 3, False, gap=8)
+    s.text(100, 40, '2k', bold=True)
+    pile(s, 440, y, 4, False, gap=8)
+    s.text(550, 40, '2l', bold=True)
+    s.rect(290, y-14, 74, H+28, '#fff', ORANGE, 3, r=8)
+    plank(s, 304, y, True)
+    plank(s, 304+W, y, True)
+    s.text(327, 36, '1 + 1', bold=True)
+    s.arrow(212, y+H/2, 282, y+H/2, ORANGE)
+    s.arrow(432, y+H/2, 372, y+H/2, ORANGE)
+    s.text(350, 176, t['eight'], bold=True, size=19)
 
 
-OL, AL = '#7fa8cc', '#efc75e'
-b = ['<rect width="740" height="350" fill="#fffdf7"/><rect x="8" y="8" width="338" height="150" rx="10" fill="#e3ebf2"/><rect x="394" y="8" width="338" height="150" rx="10" fill="#f7ecd0"/><rect x="8" y="196" width="724" height="146" rx="10" fill="#efe3cd"/>']
-b += [bars(30+i*52, 28, OL) for i in range(3)]+[text(204, 72, '...', 26), bars(296, 28, OL, True), text(118, 140, '2 · k', 24), text(302, 140, '1', 24), text(240, 140, '+', 24)]
-b += [bars(416+i*52, 28, AL) for i in range(4)]+[text(640, 72, '...', 26), bars(692, 28, AL, True), text(526, 140, '2 · m', 24), text(698, 140, '1', 24), text(640, 140, '+', 24)]
-b += [bars(30+i*52, 212, OL) for i in range(3)]+[text(204, 256, '...', 26)]+[bars(294+i*52, 212, AL) for i in range(4)]+[text(522, 256, '...', 26)]
-b += [f'<rect x="632" y="204" width="56" height="86" rx="8" fill="none" stroke="{RED}" stroke-width="2.6"/>', bars(644, 212, OL, True), bars(661, 212, AL, True)]
-b += [text(118, 324, '2 · k', 24), text(240, 324, '+', 24), text(394, 324, '2 · m', 24), text(580, 324, '+', 24), text(660, 324, '2', 24)]
-b += [f'<path d="M302 162 C310 190 560 176 640 198" fill="none" stroke="{RED}" stroke-width="2.4"/><path d="M698 162 C698 176 690 188 682 198" fill="none" stroke="{RED}" stroke-width="2.4"/>']
-save('2-pairs.svg', 740, 350, b, 'Above on the left k pairs of blue planks and one alone, on the right m pairs of yellow planks and one alone; below all pairs side by side, and the blue one and the yellow one that were alone make one more pair')
+def banks(s, t, num):
+    cliff(s, 10, 120, 210, 150)
+    cliff(s, 480, 120, 210, 150, -1)
+    grass(s, 10, 218, 119)
+    grass(s, 482, 690, 119)
+    s.text(106, 152, t['given'], bold=True)
+    s.text(106, 182, 'm = 2k + 1', size=18)
+    s.text(106, 210, 'n = 2l + 1', size=18)
+    s.text(594, 152, t['wanted'], bold=True)
+    s.text(590, 186, t['integer'], size=15)
+    s.rect(196, 96, 308, 26, PLANK, EDGE, 2, r=3)
+    s.text(350, 115, t['middle'], bold=True, size=16)
+    s.add(ponver(60, 118, .7, 1, -20))
+    s.add(person('alice', 640, 118, .75, -1))
 
-# ---- 3: five rows of seven biscuits
-b = ['<rect width="560" height="330" fill="#fffdf7"/>', f'<rect x="60" y="14" width="440" height="302" rx="16" fill="#c9d3d6" stroke="{INK}" stroke-width="2"/><rect x="72" y="26" width="416" height="278" rx="10" fill="#e8eef0" stroke="{INK}" stroke-width="1"/>']
-b += [f'<rect x="{80+i*116}" y="{33+r*54}" width="106" height="46" rx="23" fill="#7fa8cc" opacity=".55"/>' for r in range(5) for i in range(3)]
-b += [f'<rect x="431" y="{33+i*108}" width="46" height="100" rx="23" fill="#efc75e" opacity=".7"/>' for i in range(2)]+[f'<circle cx="454" cy="272" r="25" fill="none" stroke="{RED}" stroke-width="3"/>']
-b += [f'<circle cx="{104+c*58}" cy="{56+r*54}" r="17" fill="#d9a15f" stroke="{INK}" stroke-width="1.2"/><path d="M{98+c*58} {52+r*54} h.1 M{109+c*58} {54+r*54} h.1 M{102+c*58} {62+r*54} h.1" stroke="#7a4a2b" stroke-width="3" stroke-linecap="round"/>' for r in range(5) for c in range(6)]
-b += [f'<circle cx="454" cy="{56+r*54}" r="17" fill="#d9a15f" stroke="{INK}" stroke-width="1.2"/><path d="M448 {52+r*54} h.1 M459 {54+r*54} h.1 M452 {62+r*54} h.1" stroke="#7a4a2b" stroke-width="3" stroke-linecap="round"/>' for r in range(5)]
-save('3-tray.svg', 560, 330, b, 'A tray with five rows of seven biscuits; in each row three pairs are marked blue, in the last column two pairs are marked yellow, and one biscuit has a red ring')
 
-# ---- 4: Tuesday evening, the needle
-b = ['<defs><linearGradient id="dusk" x2="0" y2="1"><stop offset="0" stop-color="#5c6484"/><stop offset="1" stop-color="#c39a8b"/></linearGradient></defs>', *gorge(760, 460, 330, 210, 690, 'url(#dusk)', True)]
-b += [f'<path d="M430 460 L446 330 L440 250 L454 170 L450 96 H606 L602 180 L616 262 L608 340 L628 460 Z" fill="#6f6470" stroke="{INK}" stroke-width="1.8"/><path d="M470 130 l8 60 M520 150 l-6 90 M572 120 l6 70 M480 260 l10 80 M560 250 l-8 100" stroke="#564d59" stroke-width="3" fill="none"/>']
-b += [f'<path d="M462 96 L496 66 H588 L598 96 Z" fill="#efe9da" stroke="{INK}" stroke-width="1.4"/>', *(line(462+i*9.71, 96, 496+i*6.57, 66, '#8b857a', .6) for i in range(1, 14)), *(line(462+34*t, 96-30*t, 598-10*t, 96-30*t, '#8b857a', .6) for t in (i*1.47/(i*.47+14) for i in range(1, 14)))]
-b += [f'<ellipse cx="{x}" cy="{y}" rx="{w}" ry="{h}" fill="#e9e4e6" opacity=".93"/>' for x, y, w, h in ((388, 84, 74, 26), (330, 66, 60, 24), (420, 122, 50, 18), (664, 88, 60, 24), (716, 62, 60, 26), (640, 126, 44, 16), (440, 30, 90, 20), (620, 24, 90, 18))]
-b += [f'<path d="M{236+i*22} 330 V460" stroke="#8a6a44" stroke-width="8"/>' for i in range(3)]+[line(232, 380, 284, 410, '#8a6a44', 5), line(280, 340, 440, 420, '#8a6a44', 6), f'<rect x="196" y="322" width="250" height="11" fill="{DECK}" stroke="{INK}"/>']
-b += [rails(0, 210, 322), coach(-96, 322, 1, True), person('oliver', 252, 322, .98, 1, 48), person('alice', 212, 322, .98, 1, 30), ponver(318, 322, .98, 1, 10), cat(372, 322, .62)]
-b += [f'<circle cx="730" cy="314" r="22" fill="{LIT}" opacity=".22"/><circle cx="730" cy="314" r="10" fill="{LIT}" opacity=".45"/><circle cx="730" cy="314" r="4" fill="{LIT}"/>', fog(760, 460, 416, '#8d8796', .85)]
-save('4-needle.svg', 760, 460, b, 'Evening at the gorge; the deck reaches a tall tower of rock, the clouds have opened, and on the flat top lies a square floor of pale stones; Oliver, Alice, Ponver and the cat look up, and on the far side burns a small lamp')
+def letter(s, t, num):
+    s.text(20, 34, t['one'], at='start', bold=True)
+    s.text(180, 34, 'm = 2k + 1,   n = 2k + 1', at='start', size=18)
+    s.rect(20, 52, 300, 150, SAND, r=8)
+    s.rect(340, 52, 340, 150, SAND, r=8)
+    pile(s, 46, 70, 3)
+    s.text(170, 172, t['in7'], bold=True)
+    pile(s, 362, 70, 3, False)
+    x = 362+3*(2*W+14)
+    plank(s, x, 70)
+    plank(s, x+W, 70)
+    s.add(f'<rect x="{x-7}" y="62" width="{2*W+11}" height="{H+16}" fill="none" stroke="{ORANGE}" stroke-width="3" stroke-dasharray="7 5"/>')
+    plank(s, x+2*W+14, 70, True)
+    s.text(450, 172, t['in9'], bold=True)
+    s.text(x+W, 172, t['out'], colour=ORANGE, bold=True, size=15)
 
-# ---- the play, standing still
-b = ['<rect width="420" height="236" fill="#e4ecef"/>']
-b += [f'<rect x="{24+i*44+j*16}" y="{24}" width="12" height="62" rx="2" fill="{OL}" stroke="{INK}"/>' for i in range(3) for j in range(2)]+[f'<rect x="{24+3*44}" y="24" width="12" height="62" rx="2" fill="{OL}" stroke="{INK}"/>', text(330, 66, '7', 32)]
-b += [f'<rect x="{24+i*44+j*16}" y="{106}" width="12" height="62" rx="2" fill="{AL}" stroke="{INK}"/>' for i in range(4) for j in range(2)]+[f'<rect x="{24+4*44}" y="106" width="12" height="62" rx="2" fill="{AL}" stroke="{INK}"/>', text(330, 148, '9', 32)]
-b += [line(296, 182, 364, 182, INK, 2), text(330, 218, '?', 32, RED), text(280, 148, '+', 28), arrow(96, 202, 220, 202, INK, 3, 12)]
-save('play-still.svg', 420, 236, b, 'Two piles of planks laid in pairs, seven blue ones and nine yellow ones, each with one plank left over; below stands a question mark for the sum')
+
+def tray(s, t, num):
+    x, y, c = 150, 26, 50
+    s.rect(x-18, y-14, 7*c+36, 5*c+28, '#f4efe4', GREY, 2, r=14)
+    for j in range(7):
+        for i in (0, 2):
+            s.rect(x+j*c+5, y+i*c+5, c-10, 2*c-10, BLUE, r=18, opacity=.25)
+    for j in (0, 2, 4):
+        s.rect(x+j*c+5, y+4*c+5, 2*c-10, c-10, BLUE, r=18, opacity=.25)
+    for i in range(5):
+        for j in range(7):
+            last = i == 4 and j == 6
+            cx, cy = x+(j+.5)*c, y+(i+.5)*c
+            s.add(f'<circle cx="{cx}" cy="{cy}" r="16" fill="{"#f0a35e" if last else "#dcb27a"}" stroke="{ORANGE if last else EDGE}" stroke-width="{4 if last else 1.6}"/>')
+            for a, b in ((-5, -4), (5, -2), (-1, 6)):
+                s.add(f'<circle cx="{cx+a}" cy="{cy+b}" r="1.7" fill="{EDGE}"/>')
+    s.text(x-34, y+2.5*c+6, '5', bold=True, size=20)
+    s.text(x+3.5*c, y+5*c+42, '7', bold=True, size=20)
+    s.add(cat(590, y+5*c+12, .9, look=-1))
+    s.text(590, 120, '35 = 2 · 17 + 1', bold=True, size=18)
+
+
+def lies(s, t, num):
+    p, w = Stack(s), t['stack']
+    p.put('claim', 350, 14, 280, *w[0], kind='top')
+    p.put('sum', 300, 112, 300, *w[1], size=18)
+    p.put('m', 120, 194, 170, *w[2])
+    p.put('n', 330, 194, 170, *w[3])
+    p.put('odd', 225, 292, 270, *w[4], kind='rock')
+    p.put('ar', 460, 292, 130, *w[5], kind='rock')
+    p.put('even', 618, 292, 140, *w[6], kind='rock')
+    p.on('claim', 'sum')
+    p.on('sum', 'm', 'n')
+    p.on('m', 'odd')
+    p.on('n', 'odd')
+    s.path('M432 152 L460 292', stroke=EDGE, width=6)
+    s.path('M470 70 L618 292', stroke=EDGE, width=6)
+    p.draw()
+
+
+PICTURES = [(two, 204), (three, 176), (total, 194), (banks, 286), (letter, 216), (tray, 336), (lies, 362)]
+
+
+def draw(lang, t, num):
+    for n, (picture, high) in enumerate(PICTURES):
+        s = Sheet(700, high)
+        picture(s, t, num)
+        s.save(f'{n+1:02d}', lang, t['titles'][n])
+
+
+both(draw, TEXT)

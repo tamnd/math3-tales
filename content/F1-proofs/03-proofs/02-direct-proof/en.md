@@ -1,236 +1,174 @@
 ---
 title: Two Odd Piles
+form: 2
+quote: "I have never lost a sock. I have only lost its brother."
+by: "The washerman of the gorge"
 ---
 
-::: sofar
-**The story so far.** The rails end at a gorge, and the third gate is a bridge that is not there yet. Ponver builds it. He has until Saturday evening, for then the wind comes. In this gorge a plank holds only if it lies on something, and what it lies on is a reason. The first trestle has been standing since Monday. Today it gets a deck: one plank on the left, one on the right, and nothing may be left over.
+On the second morning Oliver would not take off his jacket. He walked past the breakfast table like somebody who has swallowed a ruler, and when he sat down, something knocked against the bench. Alice did not laugh, because she could not get up herself. She was sitting on hers.
+
+Ponver had asked for planks in pairs. The way over the gorge has two planks side by side, one for the left foot and one for the right, and a single plank lets one foot walk while the other one swims. Oliver had counted his pile and got three pairs and one plank that belonged to nobody. He had counted again, and it was still there. So he had hidden it. Alice had four pairs and one plank too many, and she was just as much ashamed, and each of them thought it was a fault of their own.
+
+Ponver held out one hand to the left and one hand to the right. After a while the two planks came to light. He laid them next to each other on the ground, and there lay a pair.
+
+So $7$ planks and $9$ planks were $16$, and $16$ are eight pairs with nothing left over. Was that luck? Or does it always end like this when two piles are odd?
+
+::: {.verse}
+**The Spare Plank**
+
+| I had one plank without a mate,
+|     I hid it in my sleeve.
+| I stood up very tall and straight
+|     And asked if I might leave.
+|
+| My neighbour, too, stood straight and tall
+|     And would not bend her arm.
+| One spare is awkward, after all.
+|     Two spares do no one harm.
 :::
 
-On Tuesday two people told a small lie, and they told it at the same time.
+![Figure 1. Oliver has three pairs and a spare. Alice has four pairs and a spare.](figs/01-en.svg)
 
-It began with counting. Ponver had pushed one heap of planks to Oliver and one to Alice. "Lay them in pairs," he had said. "One on the left, one on the right. If it comes out, call."
+## What is odd about odd
 
-Oliver was finished first. He had eleven pairs, laid side by side as neatly as knives and forks. And he had one plank.
+One cannot build with the word "odd" as long as it is only a feeling about a number. So Ponver looked it up on the rock, where the definitions are.
 
-He counted again. There were eleven pairs, and there was one plank.
+- A number is **even** if it is two times an integer: $n=2k$.
+- A number is **odd** if it is two times an integer and one more: $n=2k+1$.
 
-He looked over to Alice. She was standing in front of her heap and was looking over to him. She looked away at once, and so did he.
+An integer is a whole number, and it may also be $0$ or negative. The letter $k$ is simply the number of pairs. Whoever says "seven is odd" must therefore be able to name a $k$. It is $3$, because $7=2\cdot3+1$. Such a number that one can put on the table is called a **witness**.
 
-"Does it come out?" Ponver called from the trestle.
+| Number | Written with pairs | The witness $k$ | Name |
+|---:|---|---:|---|
+| 16 | $2\cdot8$ | 8 | even |
+| 7 | $2\cdot3+1$ | 3 | odd |
+| 0 | $2\cdot0$ | 0 | even |
+| $-3$ | $2\cdot(-2)+1$ | $-2$ | odd |
 
-"Yes!" called Oliver, and sat down on the plank.
+Two rows of this table surprise people. An empty pile is even: it has no pairs, but it has no spare plank either, and the definition asks for nothing else. And $-3$, a pile of three planks that one still owes, is odd, because $-4+1=-3$. A half is not a witness. It is true that $7=2\cdot3\tfrac12$, but $3\tfrac12$ is not an integer, so this says nothing about pairs.
 
-"Yes," called Alice. She was leaning on something, and she went on leaning.
+![Figure 2. Six has three pairs. Seven has three pairs and a spare. Zero has no pair and no spare.](figs/02-en.svg)
 
-## The hole in the deck
+## From both ends
 
-They built all the morning. It is pleasant to build a deck when everything fits. One plank left, one plank right, two nails, and the next pair. The professor passed the nails, and he passed each one with the point turned away, like a gentleman. The deck went out from the trestle over the fog, and in front of it, out in the middle of the gorge, stood a tower of rock. Ponver called it the needle. It stood there as if somebody had stuck it in and forgotten it. The top of it was in the clouds.
+Oliver tried a few sums, and they all behaved.
 
-"Why is the fog up there too?" asked Alice.
+| Two odd numbers | Sum | Pairs in the sum |
+|---|---:|---:|
+| 7 and 9 | 16 | 8 |
+| 3 and 5 | 8 | 4 |
+| 1 and 1 | 2 | 1 |
+| 21 and 13 | 34 | 17 |
 
-"Because there is no more room down here," said Vernaxa.
+He knew by now what Ponver would ask, and he asked it himself before the others could. What does it lie on? Not on this table. It has four rows, and the claim speaks of all odd numbers: *if $m$ and $n$ are odd, then $m+n$ is even.*
 
-At noon Ponver was standing at the end of the deck. It did not reach the needle. There was one step missing. It was exactly one pair of planks wide, and through it one could see down for a long way.
+Alice looked across to the far bank, and she could not see how to get there. That was no wonder, because nobody sees the whole way from the edge. A builder does not wait for that. Ponver does two small things first, and he does them every time.
 
-"Two too few," said Ponver.
+**On the near bank he writes out what is given.** The number $m$ is odd. By the definition there is an integer $k$ with $m=2k+1$. The number $n$ is odd too, so there is an integer $l$ with $n=2l+1$.
 
-Nobody said anything. It was one of those silences in which one can hear who is making it.
+**On the far bank he writes out what is wanted.** The sum $m+n$ is to be even. By the definition this means that it must be two times some integer. So the question is only: *which* integer?
 
-"I'm sitting on one," said Oliver at last. His ears were red. "I had eleven pairs, and then there was this one. I counted it four times. I thought I had done something wrong."
+After these two things the gorge is not so wide any more. On one side there are two equations, and on the other side an empty place waits for an integer. Between them there is school arithmetic:
 
-"You too?" said Alice. She stepped aside. Behind her, on end, stood a plank. "I've got fifteen pairs. And her."
+$$\begin{aligned}m+n&=(2k+1)+(2l+1)\\&=2k+2l+2\\&=2(k+l+1).\end{aligned}$$
 
-"Why didn't you say so?"
+The number $k+l+1$ is an integer, since $k$, $l$ and $1$ are. There is the witness, and so $m+n$ is even. For the two piles we have $k=3$ and $l=4$, and $3+4+1=8$ is the number of pairs on the ground. One can even see why there is a $1$ in it: it is the pair that was made of the two spares.
 
-"Because you had said yes!"
+![Figure 3. The two piles together. All pairs stay pairs, and the two spares make one more.](figs/03-en.svg)
 
-"I said yes because you were looking!"
+This way is called a **direct proof**. One starts with what is given, goes step by step, and arrives at what is wanted. The writing begins at the near bank. The *thinking* may begin on both sides, and it mostly does.
 
-Vernaxa opened her notebook. "Two planks," she wrote, "late. Reason: politeness."
+![Figure 4. First write out both banks. Then only the middle is missing.](figs/04-en.svg)
 
-![Figure 1. Tuesday morning. Eleven pairs and fifteen pairs. Two planks are not mentioned.](figs/1-hidden.svg)
+## One letter too few
 
-They carried the two planks to the front. Oliver laid his on the left, Alice laid hers on the right, and Ponver drove in two nails. Then he stepped over to the needle and back again, and he did not say anything, and from him this was a lot.
+Oliver liked it so much that he wrote a proof of his own, and he had found a shorter one. It needed only one letter.
 
-"That was luck," said Alice.
+> The numbers $m$ and $n$ are odd. So $m=2k+1$ and $n=2k+1$. Then $m+n=4k+2=2(2k+1)$, and this is even.
 
-"No," said Oliver.
+The last line is right, and each equation can be checked. Ponver put seven planks on the left side and seven planks on the right side, and Oliver's plank held. Then he put seven on the left and nine on the right, and it broke in the middle.
 
-He was still kneeling in front of the two planks. "Wait," he said. "It wasn't luck. Wait."
+Read it again before you go on. Where is the fault?
 
-Here you may wait with him. Two piles, and in each of them there is one plank left over. You put the piles together. *Must* it come out in pairs now, whatever the piles are? And what would you say to Ponver when he asks what it lies on?
+It is in the second sentence. It says that $m$ is $2k+1$, and it says that $n$ is $2k+1$, with the same $k$. So it says that $m$ and $n$ are the same number, and nobody has given us that. For $7$ the $k$ is $3$ and for $9$ it is $4$, and one letter cannot be both. What Oliver really proved is a smaller sentence: an odd number and *the same* odd number make an even one. This is true, and it is a pity, because it is not the sentence on the plank.
 
-## You and me
+![Figure 5. One letter for two piles. If k is 3, then Alice's fourth pair is not in the proof.](figs/05-en.svg)
 
-"It has nothing to do with eleven," said Oliver. "Look. My pairs are pairs. They were pairs before you came. If I put your heap next to them, they don't stop." He pushed two chips of wood together, and two more. "And your pairs stay pairs too. There can be fifteen of them, or a thousand. One needn't even look at them. So who is left? Only the ones that were left over. That's one from me." He held up his left thumb. "And one from you." He held up the right one. "And *that's a pair*!"
+The witness for $m$ and the witness for $n$ come from two different piles, and nobody knows if they are equal. So each of them gets its own letter. If they are equal by chance, then nothing goes wrong.
 
-"So it comes out," said Alice slowly, "*because* it didn't come out. Twice."
+## The tray
 
-"The pairs are mine, and yours, and one more," said Oliver. "The one more is us."
+There was a tray with biscuits for the afternoon, $5$ rows with $7$ in each. Oliver had become careful. For sums, he said, two odd numbers make an even one, so for products it will be the same. This is a decent guess. Alice paired the biscuits with her finger.
 
-![Figure 2. Each pile has its pairs and one plank alone. Together the pairs stay pairs, and the two that were alone are the last pair.](figs/2-pairs.svg)
+![Figure 6. Five rows of seven biscuits. Everything finds a partner except the last one.](figs/06-en.svg)
 
-"What does it lie on?" asked Ponver.
+The first four rows are two double rows, and there each biscuit has a partner above it or below it. In the fifth row three pairs lie side by side, and then one biscuit is alone. It was $35=2\cdot17+1$. The guess was wrong, and the picture also says what is right: *odd times odd is odd.* Now the same two things on the two banks. Given are $m=2k+1$ and $n=2l+1$. Wanted is an integer that shows that $mn$ is odd.
 
-This time they were quicker than on Monday. The lowest plank was a word, and it lay on rock. *Odd means: a number of pairs, and one more.* "But how do I write *a number of pairs*, if I don't know how many?" asked Oliver.
+$$\begin{aligned}mn&=(2k+1)(2l+1)\\&=4kl+2k+2l+1\\&=2(2kl+k+l)+1.\end{aligned}$$
 
-"Give it a letter," said the professor. "Any one that is not busy."
+The witness is $2kl+k+l$. On the tray $k=2$ and $l=3$, and that gives $12+2+3=17$ pairs and one biscuit, which the cat was given. So $2003\cdot2005$ is odd, and one need not multiply to know it. And if both numbers are the same, we have a corollary that we shall want tomorrow: **the square of an odd number is odd.**
 
-So Oliver wrote with the hot iron: *$k$ is the number of pairs. My pile is $2k+1$.* He was in a good mood, and he went straight on. *Alice's pile is $2k+1$ too. Together they are $4k+2$, and this is $2$ times $2k+1$. It comes out.* He drove in the nails himself.
+When does one choose the direct way? When one can calculate with what is given, as one can with $2k+1$. When the given thing gives nothing to hold, it is better to look for another way.
 
-Ponver read it. He read it twice, and he scratched his beard with the pencil. Then he fetched the next two piles from the sawmill. There were seven planks in the one and seven in the other. He put the fourteen planks on Oliver's plank, and it held.
+## The road so far
 
-"You see?" said Oliver.
+![Figure 7. What the claim lies on. The definition of "odd" is used on the near bank, and the definition of "even" on the far bank.](figs/07-en.svg)
 
-They had lunch on the deck.
+In the evening eight pairs lay over the gorge, and Oliver had taken his jacket off. Ponver was knocking in the last nail, in this beat:
 
-## After lunch
+::: {.verse}
+**From Both Banks**
 
-After lunch there came two more piles, one of seven planks and one of nine. Both were odd. Ponver put them on Oliver's plank, the seven, and then the nine, one after the other.
+| First write out what the words contain,
+| Then write the goal in words as plain.
+| Now look: the gap that was so wide
+| Is one short plank from side to side.
+| And give to every number there
+| A letter that it need not share,
+| For two who go by one same name
+| Will soon be taken for the same.
+:::
 
-At the eighth of the nine it creaked.
-
-At the ninth it broke through the middle. The planks slid into the net that Vernaxa had been stretching since Monday, "because one stretches a net *before*". Only the two halves of the plank fell. One heard them all the time while they were clearing up.
-
-"But it's true!" cried Oliver. "Seven and nine is sixteen! Eight pairs! It *does* come out!"
-
-"I didn't say that it's not true," said Ponver. "I said nothing. The plank did."
-
-Alice was lying on her stomach and looking after it. "What was on it?" she asked. "Say it once more. Exactly."
-
-"My pile is $2k+1$, and yours is $2k+1$."
-
-"And how much is $k$?"
-
-"The number of pairs. For seven it's three."
-
-"And in the nine?"
-
-"Four," said Oliver. "So $k$ is..." He stopped. "It can't be three *and* four."
-
-"You called me $k$," said Alice. "And you're called $k$ already."
-
-Oliver shut his eyes for a moment. "So I was talking about two piles that are equally big. All the time. Seven and seven, that's what it could carry. With twos of a kind it's no art." He looked at his thumbs, the left one and the right one. "I *knew* it was you and me. And then I wrote me and me."
-
-He burnt a new plank. It took longer this time, because he read each word aloud before he wrote it.
-
-*My pile is $2k+1$. Alice's pile is $2m+1$. Nobody has said that $k$ and $m$ are equal. Nobody has said that they are different.*
-
-*Together they are $2k+2m+2$.*
-
-*This is two times $k+m+1$. My pairs, her pairs, and us.*
-
-"And $k+m+1$ is a whole number," said Alice. "Or else it's no number of pairs."
-
-"Who asks such a thing?" said Oliver.
-
-"He does," said Alice, and pointed at Ponver. Ponver nodded, and she got a small plank of her own for it.
-
-It held the seven and the nine. It held eleven and fifteen pairs with their two. In the end Vernaxa drove the handcar over it, loaded with coal, because it was twenty to four.
+Then came an order that looked quite harmless. A square platform was to be laid, as many tiles long as it is wide, and the tiles came out in pairs, with none left over. Now the builder wants to know if one side also has an even number of tiles. Oliver wrote out the near bank: $n^2=2k$. He wanted $n$, so he took the root, and there he stood with $\sqrt{2k}$ in his hand. What can one build on a thing like that?
 
 ## The mathematical secret
 
-The words *even* and *odd* are planks that lie on rock. They are **definitions**:
+> **Definition.** An integer $n$ is **even** if $n=2k$ for some integer $k$. It is **odd** if $n=2k+1$ for some integer $k$.
+>
+> **Theorem.** Let $m$ and $n$ be odd integers. Then $m+n$ is even and $mn$ is odd. So $n^2$ is odd too.
+>
+> **Direct proof of "if P, then Q".** Assume P. Write out what P means. Go on with steps that are allowed, until Q stands there.
 
-$$\begin{gathered}n\text{ is even: } n=2k\text{ for a whole number }k\\n\text{ is odd: } n=2k+1\text{ for a whole number }k\end{gathered}$$
+How to read it: "for some integer $k$" means that there is at least one such integer, and the one we show is the witness. "Assume P" means that we take P as given while we build. We do not claim that P is true for all numbers. If a number is not odd, the theorem says nothing about it.
 
-Whoever wants to show that a number is even has to say how many pairs there are. That is all, and it cannot be done with less.
+Is each integer either even or odd, and never both? Everybody expects it. The definitions do not say so, and it needs a proof of its own. This will be important in 3.7, and the reason stands in Chapter 8, where one divides with a remainder.
 
-What Oliver did in the end is called a **direct proof**. One writes down what is given, in the words of the definition. One writes down what one would like to have, also in the words of the definition. Then one looks for a way from the first to the second. Here it is for the sum: let $a$ and $b$ be odd. Then there are whole numbers $k$ and $m$ with $a=2k+1$ and $b=2m+1$, and
+## Alice's notebook
 
-$$a+b=2k+1+2m+1=2(k+m+1).$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Even and odd | Pairs, or pairs and a spare | To make an equation out of a feeling |
+| Witness | The number that one can put on the table | To show that "there is one" |
+| Direct proof | Write out both banks, then the middle | When one can calculate with what is given |
+| Two letters | Two piles, two numbers of pairs | To avoid saying that two things are equal |
+| Odd plus odd, odd times odd | Two spares on the ground, one biscuit on the tray | To know the last plank without counting |
 
-The two letters are the heart of it. The definition says only that there is *some* number of pairs for $a$, and *some* number for $b$. Nobody has promised that it is the same one. A new thing gets a new letter. If you write the same letter twice, you have proved something about twins.
+## Think about it
 
-And when one does not add but multiplies? Take a tray with five rows of seven biscuits. In each row there are three pairs and one biscuit alone. The five lonely ones stand in the last column, and there they make two pairs, and one is left. One can take any odd number of rows and any odd number of biscuits, and it is always so:
+1. Show with letters that an even number and an odd number make an odd number. How many letters do you need?
+2. Somebody writes: "Let $m$ be even and $n$ odd, so $m=2k$ and $n=2k+1$. Then $m+n=4k+1$. So the sum is always one more than a multiple of $4$." Test it with $2$ and $3$, then with $2$ and $5$. Which line is wrong?
+3. Can seven odd numbers make $100$ together?
 
-$$(2k+1)(2m+1)=2(2km+k+m)+1.$$
-
-**An odd number times an odd number is odd.** Put this plank aside. It will be needed tomorrow.
-
-![Figure 3. Five rows of seven biscuits. The pairs in the rows leave one column, the pairs in the column leave one biscuit.](figs/3-tray.svg)
-
-How does one *find* the line above? Hardly ever from top to bottom. On scratch paper one may begin at the end and write "I want two times something, plus one", and multiply out, and cross out, and come from both sides. The fair copy then goes in one direction only, from what is given to what is wanted. The scratch paper goes into the stove. Do not be frightened by a proof that looks as if somebody had written it down in one go. You have not seen the stove.
-
-::: {.play #two-piles}
-![](figs/play-still.svg)
-
-**Two piles.** Choose how many planks there are in each pile, push them together, and see what is left over. The plank of the morning has one letter, and the plank of the afternoon has two. Which piles can the first one carry? With the other button the piles become the rows and columns of a tray. On paper, take two handfuls of coins, lay each of them in pairs, and only then push them together.
+::: {.answers}
+**Answers.** 1. Two letters: $m=2k$ and $n=2l+1$. Then $m+n=2(k+l)+1$, and $k+l$ is an integer. 2. For $2$ and $3$ the sum is $5=4+1$, and it fits. For $2$ and $5$ it is $7$, and it does not. The first line is wrong, because it uses the same $k$ for both, so it speaks only about an even number and the number after it. 3. No. Take six of them in three groups of two. Each group has an even sum, so the six are even together. The seventh is odd, and by question 1 the whole sum is odd. But $100$ is even.
 :::
 
-## Try it at home: socks
+## History notes
 
-Let everybody in the house look for the socks that are alone. Nobody says how many pairs there are, for that does not matter. If two people have one lonely sock each, then the socks of both together come out in twos. If they do not match, this is not a fault in the proof. It speaks of number only, and it has never said a word about colour.
+**Luck with odd numbers.** In Shakespeare's play "The Merry Wives of Windsor" the fat knight Falstaff has been thrown into the river once and beaten once. In the fifth act he agrees to a third meeting, and he comforts himself with arithmetic: "I hope good luck lies in odd numbers." People say, he adds, that "there is divinity in odd numbers, either in nativity, chance, or death." The third meeting goes badly too. In the forest he is pinched by children who are dressed as fairies.
 
-## Puzzles
+*Source: William Shakespeare, "The Merry Wives of Windsor", act 5, Project Gutenberg, eBook 1517.*
 
-1. Three piles, and each of them is odd. You put them together. Does it come out in pairs, always, or never? And what about a hundred odd piles?
-2. Somebody claims: *the sum of two even numbers can always be divided by 4*. The reason: "The first is $2k$, and the second is $2k$. Together this is $4k$." Find two numbers for which the plank breaks. Then find the word in the reason at which it cracks.
-3. Two odd numbers that are neighbours, like 7 and 9. Show that their sum can always be divided by 4. This time one letter is enough. Why is it allowed here?
+**Spares, two at a time.** The ninth book of Euclid's *Elements* has a row of small theorems about even and odd numbers. Proposition 22 says: if as many odd numbers as we please are added together, and there is an even number of them, then the sum is even. Euclid does what Ponver did. He takes one unit away from each odd number, so that even numbers are left. The units that he took away are even in number, and so the whole is even. He writes no letter for the number of pairs, because he draws the numbers as lines.
 
-::: answers
-**1.** Never. Two of the piles come out in pairs together, and then there is a third one, with one left over. A hundred piles do come out: the lonely ones make fifty pairs. **2.** $2+4=6$, and 6 cannot be divided by 4. It cracks at the second $2k$. This is the letter of the first number, and the second one never agreed to it. With $2k$ and $2m$ one gets $2(k+m)$, and this is even and no more. **3.** The first is $2k+1$. The second is not just any odd number. It is the *next* one, so it is $2k+3$, and we know this because it was given. The sum is $4k+4=4(k+1)$. One letter is allowed when one number is known from the other.
-:::
-
-## Where the story is not quite true
-
-A real plank does not care which letter is written on it. It was a rather attentive plank. In a book nobody hears it creak when somebody uses one letter for two things. The result can even be right, as it was here, and that makes the fault hard to find. Also, no carpenter would build a deck without nails to spare, and he would have asked twice when two children called "yes" with red ears. Ponver says that he had asked himself that. He had wanted to see how long it would take.
-
-## On the landing
-
-In the evening the deck reached as far as the needle. One could put a hand on the rock. It was cold, and it was wet from the cloud, and it went straight up.
-
-::: verse
-| "I've one left over," I didn't say.
-| "So have I," you didn't reply.
-| And so we were hiding, for half of a day,
-| a pair, and we both of us walked right by.
-:::
-
-"I don't mind when one is left over," said Alice. She was sitting on the steps and had her chin on her knees. "I only mind being the only one."
-
-"There were two of us," said Oliver. "That was the trouble."
-
-Across the gorge the small lamp came along the edge. It was later than yesterday, and it went more slowly, as if it had more to carry. It stopped. It went out.
-
-At that moment the cloud over the needle opened, only for as long as one needs to say it. They all saw the top. It was flat. On the top lay a floor of pale stones, a square one, as neat as a chessboard, and on the other side of it the rock went down again.
-
-"Who did *that*?" cried Oliver.
-
-"A mason," said Ponver. "Before my time. The bill is still there." He felt about in his apron and unfolded a piece of paper that had been wet and dry many times. "*One square floor,*" he read. "*So many rows, and in each row as many stones as there are rows. Delivered in pairs. None left over.* The rails must go across the middle."
-
-"And how many rows are there?" asked Alice.
-
-Ponver held the paper against the lantern. In the place where the number had stood there was a hole.
-
-![Figure 4. Tuesday evening. The deck reaches the needle, and for a moment one can see what lies on top of it.](figs/4-needle.svg)
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Where the word comes from · Odd**
-
-The word *odd* came to English from the north. In old Icelandic *oddi* was a tongue of land, and also a triangle. A near relative, *oddr*, was the point of a weapon. A triangle has two corners that stand side by side on the ground, and then there is the third one, which sticks out alone. So, says an old dictionary, *oddi* came to mean the third one, the one without a partner, and in the end each number with one too many. An odd shoe is a shoe without a mate. Around 1430 a book on counting tells its readers to look at a number and find out "yf it be ode or even".
-
-*Source: Webster's Revised Unabridged Dictionary, 1913, "Odd"; J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (O)", MacTutor.*
-:::
-
-::: card
-**In their own words · A lucky number**
-
-In *The Merry Wives of Windsor* by William Shakespeare fat Sir John Falstaff goes to meet a lady for the third time. The first time he was tipped into the river with the dirty washing. The second time he was beaten. But this is the third time, he says, and "I hope good luck lies in odd numbers." And he adds: "They say there is divinity in odd numbers, either in nativity, chance, or death." It does not help him. In the wood at night he is pinched by people who are dressed as fairies. That three is odd has a proof. That it is lucky lies on nothing.
-
-*Source: William Shakespeare, "The Merry Wives of Windsor", act 5, scene 1, Project Gutenberg.*
-:::
-
-::: links
-**Next tale:** 3.3, *The Bridge from the Other Side*. The square lies up there in the cloud, and there is nothing on this side to take hold of.
-
-**Look back:** 2.5, *The One and Only*. There Oliver held up two empty hands, called what was in them left and right, and never said that they were different. Today he forgot it.
-
-**A postcard from the station S2** (Adding and Subtracting): *"Dear Oliver, here the apples walk from basket to basket, and there are always as many as before. One is left over each evening. We eat it, and we call this rounding. Edmund & Sons, Basket Branch."*
-
-**In the Math3 Handbook:** F1, section 3.2, definitions `def:even` and `def:odd`, propositions `prop:sum-of-odds-even` and `prop:pf-odd-product`, and the warning `pit:pf-same-letter`.
-:::
+*Source: David E. Joyce, "Euclid's Elements", Book IX, Proposition 22, Clark University.*
