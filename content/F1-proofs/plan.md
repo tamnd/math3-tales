@@ -15,7 +15,7 @@ The land is the Kingdom of Why. Its gates take no money. A gate opens only for a
 | 3 | The Bridge of Because | Cây cầu Bởi Vì | A gorge, and a bridge in which each plank lies on others | Ponver, the bridge builder | What a proof is, five ways to build one, and how one bad case brings a claim down |
 | 4 | The House of Boxes | Ngôi nhà của những chiếc hộp | A house that moves out, boxes, two rope rings on the floor | Quonna, the packer | What a set is, how to calculate with sets, and why not each description makes a set |
 | 5 | The Cloakroom of the Opera | Phòng gửi áo của nhà hát | Coats, hooks, tickets | Loxenn, who kept the cloakroom for fifty years | What a function is, what it can lose, and when it can be read backwards |
-| 6 | The Town That Sorted Everybody | Thị trấn thích xếp loại | Guilds, a round cake, a procession | The mayor | What a relation is, how "the same in this way" cuts a set into classes, and how an order can leave two things without a comparison |
+| 6 | The Town That Sorted Everybody | Thị trấn thích phân loại | Guilds, a round cake, a procession | The mayor | What a relation is, how "the same in this way" cuts a set into classes, and how an order can leave two things without a comparison |
 | 7 | The Lamp That Lights the Next | Ngọn đèn thắp ngọn đèn sau | A staircase in a cliff with a lamp on each step | The keeper of the lamps | How two small facts prove a claim for all whole numbers, and how a rule can call itself |
 | 8 | The Two Jugs | Hai chiếc bình | A yard of stones, rods, carts, two jugs | The mason | What divides what, how to find the longest common measure, and which amounts two jugs can make |
 | 9 | The Lock That Everyone May Shut | Ổ khóa ai cũng đóng được | A post office, parcels, a clock with seven hours | The postmistress | Why primes are the bricks of the numbers, how to calculate with remainders, and how a lock can be public |
@@ -119,7 +119,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 5.6 | The Row That Goes On | Hàng móc kéo dài mãi | The builder numbers the hooks 1, 2, 3 and so on, and the row itself becomes a rule |
 | 5.7 | The Clerk Reads the Tickets | Người thư ký đọc những tấm vé | Oliver must show that no two tickets agree, and the clerk wants two names for one coat |
 
-### Chapter 6: The Town That Sorted Everybody | Thị trấn thích xếp loại
+### Chapter 6: The Town That Sorted Everybody | Thị trấn thích phân loại
 
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
