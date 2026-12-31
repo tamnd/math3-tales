@@ -33,7 +33,7 @@ For $(a,b)$ and $(c,d)$ one sends $b\cdot d$ children. They pay $a\cdot d$ coins
 
 For our two tickets, $1\cdot6=2\cdot3$. This is the plan of Wednesday once more, with "times" in the place of "plus". And the number is again the whole class, all the tickets with this fare together. We write $\frac12$ for the class of $(1,2)$, and also $\frac36$, since it is the same class. A number that is made in this way is a **rational number**, and most people say **fraction**. As dots on squared paper, the tickets of one fare lie on one ray that starts at the corner.
 
-![Figure 2. Each dot is a ticket. The tickets with the same fare lie on one ray.](figs/02-en.svg)
+![Figure 2. Each dot is a ticket, with the children to the right and the coins upwards. The ticket (3, 6) lies 6 steps to the right and 3 steps up. The tickets with the same fare lie on one ray.](figs/02-en.svg)
 
 ## The ticket for nobody
 
@@ -51,8 +51,8 @@ The conductor tested it against $(1,2)$. He got $0\cdot2=0\cdot1$, so it had the
 |
 | It had the fare of five for one,
 |     And one for five as well.
-| With such a ticket on the run
-|     There is no fare to tell.
+| If that one counts, the fares are done,
+|     And nothing's left to tell.
 |
 | The man looked at it, front and back,
 |     And tore it at the door.
@@ -64,13 +64,13 @@ The conductor tested it against $(1,2)$. He got $0\cdot2=0\cdot1$, so it had the
 
 ![Figure 3. The ticket 0 for 0 sits in the corner. Each ray starts there, so it would belong to all fares.](figs/03-en.svg)
 
-So the lower number of a ticket is never $0$. We do not leave it out because of good manners. If we let it in, all fractions would be equal. The upper number may be $0$, because $(0,2)$ is a free ride for two, and that is a fare like others.
+And *5 coins for 0 children*? This ticket has the same fare as no good ticket, but it is no fare either. It does not say what one child pays, for however many such groups travel, there is never a child in them. And it brings the bad ticket back. If one adds the fare $(5,0)$ to itself by the good rule that comes below, the result is $(0,0)$. So the lower number of a ticket is never $0$. The upper number may be $0$, because $(0,2)$ is a free ride for two, and that is a fare like others.
 
 ## A trip with two trams
 
 The first tram went as far as the pond. A second one went on from there to the station, and it had its own fare: *1 coin for 3 children*. What does a child pay for the whole trip?
 
-Oliver added in the way that lay nearest: $1+1$ coins for $2+3$ children, and so $\frac25$. Alice asked him to put it on the board beside the fare to the pond. Two coins for five is cheaper than one for two, as we have seen. The whole trip would cost less than the first half of it.
+Oliver added in the way that lay nearest: $1+1$ coins for $2+3$ children, and so $\frac25$. Alice asked him to put it on the board beside the fare to the pond. Two coins for five is cheaper than one for two, as we have seen. The whole trip would cost less than its first part.
 
 There was something else. The village school had another ticket for the first tram, say $(2,4)$. With this ticket, the way of Oliver gives $2+1$ coins for $4+3$ children.
 
@@ -79,7 +79,7 @@ There was something else. The village school had another ticket for the first tr
 | $(1,2)$ | $(1,3)$ | $(2,5)$ |
 | $(2,4)$ | $(1,3)$ | $(3,7)$ |
 
-Is $(2,5)$ the same fare as $(3,7)$? We have $2\cdot7=14$ and $5\cdot3=15$, so it is not. The fares were the same, only the paper was another one, and the result has changed. So Oliver's way is not a sum of fares. It is not even a function of the fares, in the sense of Chapter 5. (It does answer something: if two children take the one tram and three others take the other one, five children have paid two coins.)
+Is $(2,5)$ the same fare as $(3,7)$? We have $2\cdot7=14$ and $5\cdot3=15$, so it is not. The same two fares have given two results. So Oliver's way is not a sum of fares, because it depends on the paper. (It does answer something else: if two children take the one tram and three others take the other one, five children have paid two coins.)
 
 The good way is to send the same children on both trams. Six children pay $3$ coins to the pond, and $2$ coins from there to the station. That is $5$ coins for $6$ children.
 
@@ -87,19 +87,19 @@ $$\frac12+\frac13=\frac{1\cdot3+2\cdot1}{2\cdot3}=\frac56$$
 
 ![Figure 4. The same six children ride on both trams. They pay 3 coins and 2 coins.](figs/04-en.svg)
 
-Now show $(2,4)$. Then twelve children travel, and they pay $2\cdot3=6$ and $4\cdot1=4$ coins. That is $(10,12)$, and it is the same fare as $(5,6)$, because $10\cdot6=12\cdot5$. It is so with each other ticket. If one makes a ticket longer, say $k$ times as many coins for $k$ times as many children, then the sum has $k$ times as many coins for $k$ times as many children too. The proof for all pairs is in the secret.
+Now show $(2,4)$. Then twelve children travel, and they pay $2\cdot3=6$ and $4\cdot1=4$ coins. That is $(10,12)$, and it is the same fare as $(5,6)$, because $10\cdot6=12\cdot5$. It is so with each other ticket. If a ticket has $k$ times as many coins for $k$ times as many children, then the sum has $k$ times as many coins for $k$ times as many children too. The proof for all pairs is in the secret.
 
 ![Figure 5. The results of Oliver's way are at two places, and both lie left of 1/2. The good way lands at one place.](figs/05-en.svg)
 
 ## Times, and the ticket turned round
 
-The product comes from two prices, one after the other. The fish shop gives $2$ fish for $3$ coins. The tram takes $1$ coin for $2$ children. How many fish is a ride worth? Six children need $3$ coins, and that is $2$ fish. So it is $2$ fish for $6$ children: upper times upper, lower times lower.
+A product answers a question with two prices, one after the other. The fish shop gives $2$ fish for $3$ coins. The tram takes $1$ coin for $2$ children. How many fish is a ride worth? Six children need $3$ coins, and that is $2$ fish. So it is $2$ fish for $6$ children: upper times upper, lower times lower.
 
 $$\frac23\cdot\frac12=\frac{2\cdot1}{3\cdot2}=\frac26$$
 
-And now turn Oliver's ticket round. *2 children for 1 coin* says how many children one coin takes. Then $\frac12\cdot\frac21=\frac22$, and that is $1$, since two coins for two children is one coin for each. So each fraction $\frac ab$ other than $0$ has a turned ticket $\frac ba$, and the product is $1$. The free ride has none. Turned round, it would have a $0$ below.
+And now turn Oliver's ticket round. *2 children for 1 coin* says how many children one coin takes. Again we put the two prices one after the other. One coin takes two children, and these two children need one coin. So each coin comes out as one coin, and the product should be $1$. The rule agrees: $\frac12\cdot\frac21=\frac22=1$. In the same way each fraction $\frac ab$ other than $0$ has a turned ticket $\frac ba$, and their product is $1$. The free ride has none. Turned round, it would have a $0$ below.
 
-That is what the street of whole numbers could not give. The whole numbers have not been lost, as $3$ is now the fare $\frac31$. And the question of the morning has an answer: twice $\frac12$ is $\frac21\cdot\frac12=\frac22=1$. The half of $1$ is a class of tickets.
+The whole numbers have not been lost. Three coins for each child is the fare $\frac31$, and we write $3$ for it. So $\frac21$ is the old $2$, and now the question of the morning has an answer. Twice $\frac12$ is $\frac21\cdot\frac12=\frac22=1$, so $\frac12$ is the half of $1$.
 
 ## The ticket in the middle
 
@@ -107,7 +107,7 @@ On the way back Oliver wanted to know which fare comes next after $\frac12$. He 
 
 With six children these are $3$ and $4$ coins, and no whole number lies between. But with twelve children they are $6$ and $8$ coins, and $7$ lies between. So $\frac7{12}$ is a fare between the two. This always works. Bring two different fares to the same number of children, and double it. The numbers of coins are then at least two apart, and one more fits between.
 
-![Figure 6. Between 1/2 and 2/3 there is a middle ticket. Between 1/2 and the middle there is one again.](figs/06-en.svg)
+![Figure 6. Between 1/2 and 2/3 there is a middle ticket. Between 1/2 and that ticket, which is 14/24 on the lowest line, there is one again.](figs/06-en.svg)
 
 So no fraction is the next one after $\frac12$. There is no smallest one above $0$ either, because the middle between $0$ and that one would be smaller. On the street each house had a next one. Among the fractions none has.
 
@@ -133,11 +133,11 @@ There a man was measuring the ground for the new railway. He would put a sleeper
 >
 > **Lowest terms.** Each rational number has exactly one pair $(a,b)$ with $b>0$ and $\gcd(a,b)=1$.
 
-How to read the signs: in $ad$ the sign for "times" is left out. $\gcd(a,b)$ is the largest number that divides both, as in Chapter 8. The numbers of a pair may also be debts: $\frac{-1}2$ and $\frac1{-2}$ are the same fraction, since $(-1)\cdot(-2)=2\cdot1$.
+How to read the signs: in $ad$ the sign for "times" is left out. $\gcd(a,b)$ is the largest number that divides both, as in Chapter 8. No fare on the tram was below $0$, but the same rules work for pairs of integers, so the numbers of a pair may also be debts: $\frac{-1}2$ and $\frac1{-2}$ are the same fraction, since $(-1)\cdot(-2)=2\cdot1$.
 
 Why is the sum well defined? Let $(a,b)\sim(p,q)$, so $aq=bp$. We compare $(ad+bc)\cdot qd$ and $bd\cdot(pd+qc)$. The first is $aq\cdot d^2+bq\cdot cd$, and the second is $bp\cdot d^2+bq\cdot cd$. They agree, because $aq=bp$. For the other ticket it goes in the same way.
 
-Why does "same fare" pass on? Let $ad=bc$ and $cf=de$. Then $adf=bcf=bde$, so $d\cdot(af-be)=0$. A product of integers is $0$ only if a factor is $0$. Since $d\ne0$, we get $af=be$. Here one sees again what the ticket $(0,0)$ would do.
+Why does "same fare" pass on? Let $ad=bc$ and $cf=de$. Then $adf=bcf=bde$, so $d\cdot(af-be)=0$. A product of integers is $0$ only if a factor is $0$. Since $d\ne0$, we get $af=be$. Here one sees again what the ticket $(0,0)$ would do. And $(5,0)+(5,0)$ would be $(5\cdot0+0\cdot5,\ 0\cdot0)=(0,0)$.
 
 The lowest terms are taken on trust here. The proof with Chapter 8 is in Section 11.4 of the handbook.
 

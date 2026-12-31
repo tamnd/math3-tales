@@ -16,12 +16,12 @@ TEXT = {
     'vi': dict(coins='đồng xu', kids='trẻ em', one='1 đồng cho 2', three='3 đồng cho 6', nobody='0 cho 0', pond='tới bờ ao', station='ra ga', c3='3 đồng', c2='2 đồng', all='cả thảy 5 đồng cho 6 trẻ em',
                wrong='cách của Oliver', good='cách tốt', two='hai giá vé', k='trẻ em', middle='ở giữa',
                planks=[[(60, 180, 'Số ở giữa', 'không có số kế tiếp'), (260, 180, 'Tổng và tích', 'vé nào cũng ra một số'), (460, 180, 'Vé lật ngược', 'một nửa của 1')],
-                       [(60, 580, 'Lớp', 'một phân số là cả một tia những tấm vé')], [(60, 280, 'Hai tích chéo', 'a · d = b · c'), (360, 280, 'Số ở dưới', 'khác 0')],
-                       [(60, 580, 'Số tự nhiên và những món nợ', 'truyện 11.1 đến 11.3')]],
+                       [(60, 580, 'Lớp', 'một phân số là cả một tia những tấm vé')], [(60, 280, 'Hai tích chéo', 'a · d = b · c'), (360, 280, 'Mẫu số', 'khác 0')],
+                       [(60, 580, 'Số nguyên, kể cả những món nợ', 'truyện 11.1 đến 11.3')]],
                titles=['Hai nhóm. Hai bạn nhỏ với một đồng xu, và sáu bạn nhỏ đứng thành ba cặp, mỗi cặp một đồng', 'Các chấm là những tấm vé: trẻ em sang phải, đồng xu lên trên. Có ba tia, cho 1 phần 2, 1 phần 3 và 1',
                        'Vẫn các tia ấy với tấm vé 0 cho 0 ở góc, nơi mọi tia xuất phát', 'Sáu bạn nhỏ đi tới bờ ao hết 3 đồng, rồi ra ga hết 2 đồng, cả thảy 5 đồng cho 6 trẻ em',
                        'Một đường từ 0 tới 1. Hai kết quả 2 phần 5 và 3 phần 7 nằm bên trái 1 phần 2, còn tổng tốt 5 phần 6 nằm bên phải', 'Ba đường từ 1 phần 2 tới 2 phần 3, cho 6, 12 và 24 trẻ em. Trên mỗi đường mới có một tấm vé ở giữa',
-                       'Những tấm ván: số ở giữa, tổng và tích, vé lật ngược nằm trên lớp. Lớp nằm trên hai tích chéo và trên số ở dưới khác 0']),
+                       'Những tấm ván: số ở giữa, tổng và tích, vé lật ngược dựa trên lớp. Lớp dựa trên hai tích chéo và trên mẫu số khác 0']),
 }
 
 
@@ -63,8 +63,8 @@ def rays(t, num, corner=False):
         s.add('</g>')
     if corner:
         x, y = p(0, 0)
-        s.ring(x, y, 15, colour='#b3261e', width=3, dash='')
-        s.dot(x, y, '#b3261e', 6)
+        s.ring(x, y, 10, colour='#b3261e', width=3, dash='')
+        s.dot(x, y, '#b3261e', 5)
         s.text(x - 18, y + 38, t['nobody'], '#b3261e', at='start', bold=True)
     return s
 
@@ -135,12 +135,13 @@ def middle(t, num):
         s.text(20, y + 6, f'{n} {t["k"]}', at='start')
         s.line(at(*(1, 2)) - 12, y, at(2, 3) + 12, y, INK, 2)
         for a in marks:
-            colour, here = ORANGE if a == new else INK if a * 2 in (n, n * 4 // 3) else GREY, at(a, n)
+            colour, here = ORANGE if a == new or (n, a) == (24, 14) else INK if a * 2 in (n, n * 4 // 3) else GREY, at(a, n)
             s.dot(here, y, colour, 8 if a == new else 6)
-            fraction(s, here, y + 32, a, n, colour if a == new else INK)
+            fraction(s, here, y + 32, a, n, colour if colour == ORANGE else INK)
             if a == new:
                 s.text(here, y - 14, t['middle'], ORANGE, size=15, bold=True)
-    assert same((6, 12), (1, 2)) and same((16, 24), (2, 3))
+    s.line(at(7, 12), 206, at(7, 12), 250, ORANGE, 1.6, '4 4')
+    assert same((6, 12), (1, 2)) and same((16, 24), (2, 3)) and same((7, 12), (14, 24))
     return s
 
 

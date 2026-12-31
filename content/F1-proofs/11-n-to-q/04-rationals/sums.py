@@ -26,6 +26,7 @@ if __name__ == '__main__':
     half, third = (1, 2), (1, 3)
     assert all(same(half, (k, 2 * k)) for k in range(1, 6)) and cheaper((2, 5), half) and 2 * 2 == 4 < 1 * 5
     assert all(same((0, 0), p) for p in (half, third, (5, 1))) and not same(half, third)
+    assert plus((5, 0), (5, 0)) == (0, 0) and not any(same((5, 0), (a, b)) for a in range(9) for b in range(1, 9))
     assert mix(half, third) == (2, 5) and mix((2, 4), third) == (3, 7) and not same((2, 5), (3, 7)) and (2 * 7, 5 * 3) == (14, 15)
     assert cheaper((2, 5), half) and cheaper((3, 7), half)
     assert plus(half, third) == (5, 6) and plus((2, 4), third) == (10, 12) and same((5, 6), (10, 12))
