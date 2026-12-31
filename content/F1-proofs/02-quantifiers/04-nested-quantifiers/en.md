@@ -1,240 +1,153 @@
 ---
 title: The Promise with Two Ends
+form: 2
+quote: "Read before you sign. Then read it again from the other end."
+by: "A notice above the counter, since Thursday evening"
 ---
 
-::: sofar
-**The story so far.** On Saturday at noon the case of the locksmith Kennax is heard. The mayor of the town of doors has bought something from her a year ago, and says that it was one single key for the whole town. Kennax says that she has promised a key for every door, and has kept her word. Each of them has a paper, and both papers are signed. Now it is Thursday, and for the first time the two papers are on the same table.
+Kennax signed both papers, because she took the second one for a copy. They had come on Thursday from the council of the street, which had read her new shop sign and now wished to have it in writing for the five doors at the far end, numbers $8$ to $12$. On the first paper stood *For each door there is a key that opens it.* On the second stood *There is a key that opens each door.* The same words, a little shaken. She put her name under both and the kettle on.
+
+At seven in the evening somebody had to walk to the far end with a lantern and look behind all five doors. Oliver offered to go. He had read the second paper with great attention, so he put a single key into his pocket. It was raining by then.
+
+Shortly after half past seven he stood at door $11$, dripping, and his key did not turn. Had Kennax promised him something else?
+
+## Five locks and five keys
+
+A key of Kennax has three teeth, and each tooth is filed to a height from $1$ to $4$. We write the heights one after the other. So the key $2$-$3$-$4$ has a first tooth of height $2$, then one of height $3$, then one of height $4$. A lock does not look at everything. It checks only some of the teeth.
+
+| Door | What its lock wants |
+|---|---|
+| 8 | first tooth 2 |
+| 9 | second tooth 3 |
+| 10 | third tooth 1 |
+| 11 | first tooth 4 |
+| 12 | second tooth 3 and third tooth 1 |
+
+![Figure 1. The five keys of the far end. The teeth stand behind the bow, and the heights are written beside them.](figs/01-en.svg)
+
+On the nail behind the counter hung five keys for these five doors. Oliver had taken key E. At door $8$ its first tooth fitted, at door $9$ the second one, at door $10$ the third. At door $11$ the first tooth should have been $4$, and it was $2$. He ran back through the rain and took key B in its place. It opened doors $9$, $10$, $11$ and $12$, and it did not open door $8$.
+
+## Two papers, one table
+
+Alice had stayed dry. She drew the five keys as rows and the five doors as columns, and for each pair she wrote down whether the key opens the door.
+
+| Key | 8 | 9 | 10 | 11 | 12 |
+|---|---|---|---|---|---|
+| A: 2-3-4 | yes | yes | no | no | no |
+| B: 4-3-1 | no | yes | yes | yes | yes |
+| C: 2-1-1 | yes | no | yes | no | no |
+| D: 4-2-2 | no | no | no | yes | no |
+| E: 2-3-1 | yes | yes | yes | no | yes |
+
+Now one can see each paper. The first one says: *for each door there is a key.* Take a door, that is a column, and look for a "yes" in it. Column $8$ has one at A. Column $9$ has one at A too, column $10$ at B, column $11$ at B, column $12$ at B. There is a mark in every column, so the first paper is true.
+
+The second one says: *there is a key that opens each door.* This is a question about a row. Is there a row that is full of "yes"? A has three gaps, B has one, C has three, D has four, and E has one. No row is full, so the second paper is false.
+
+![Figure 2. The same table twice. For the first paper there must be a mark in each column. For the second paper one row must be full, and here each row has a gap.](figs/02-en.svg)
+
+In the first paper each door may have *its own* key. In the second a single key has to serve *all* the doors. Both are made of the same pieces, "for each door" and "there is a key", and only the order is different.
+
+One could also have asked for more than these five. Would some other key open all the doors? Door $8$ wants a first tooth of height $2$, and door $11$ wants one of height $4$. One tooth cannot have both. So Kennax had put her name to something that no locksmith can do.
+
+## Who chooses first?
+
+A short game shows why the order matters so much. Alice names the door, and Oliver has to win by opening it.
+
+In the first game Alice begins. She says "door $11$", he hears it, looks through the five keys and lays B on the counter. She says "door $8$", and he lays down A. He wins each time, because he may look before he chooses.
+
+In the second game Oliver begins. He has to lay down his key without knowing the door. If he lays down E, Alice looks at it and says "door $11$". If he lays down B, she says "door $8$". Whatever he does, she has an answer, because this time *she* has seen something.
+
+![Figure 3. The two games. Above, the door is named first, and the key is chosen with open eyes. Below, the key must be on the counter before the door is named.](figs/03-en.svg)
+
+One reads such a sentence from left to right, and each quantifier is one move. Whoever stands further to the right moves later and knows more. "For each door there is a key" leaves the key until last. "There is a key that for each door" puts it first.
+
+::: {.verse}
+**Two Papers**
+
+| "For every door there is a key."
+| A bunch of five will do for me.
+| "There is a key for every door."
+| One key, and not a single more.
+|
+| The seven words are just the same,
+| But someone has to start the game.
+| Who comes in second looks and knows.
+| Who comes in first must guess, and goes.
 :::
 
-It rained. The café owner had come for the key of his new yellow door, and then he had stayed, because it was warm in the shop. The professor sat on a nail box. The mayor had left the paper of the town in the train on the evening before, having only two hands and a lantern in one of them, and Oliver had carried it here under his shirt.
+Daily life is careless here. *There is a doctor on duty every night*, says the card in the hospital. Everybody understands it kindly: for each night there is a doctor. In the other order there would be one doctor who is on duty each night, and one would not like to be treated by him in March.
 
-He put it on the counter. Kennax wiped her fingers on her apron, took her own paper out of a biscuit tin, and put it next to the other one.
+## Numbers play it too
 
-*For every door there is a key*, said the paper of the locksmith.
+Alice and Oliver played it again with whole numbers, also below zero. The sentence is only *$x$ is less than $y$*. Alice says $x$, Oliver says $y$.
 
-*There is a key for every door*, said the paper of the town.
+| Who begins | The sentence | Who wins |
+|---|---|---|
+| Alice with $x$ | For each $x$ there is a $y$ with $x<y$. | Oliver: he says $y=x+1$ |
+| Oliver with $y$ | There is a $y$ such that for each $x$: $x<y$. | Alice: she says $x=y$ |
 
-Oliver counted with his finger. "Seven words," he said. "And here, seven words. *For, every, door, there, is, a, key.* They're the same seven! They've only sat down in different places."
+If Alice says $17$, he says $18$. If she says a million, he says a million and one. His $y$ depends on her $x$, and that is allowed, because he goes second. In the other order he must begin. He says "a million", and she says "a million" too, and a million is not less than a million. The same number that he has chosen beats him.
 
-"That's what I have been saying for a year," said the café owner. "It's the same soup, and the spoon is on the other side."
+![Figure 4. Above, each number has its own larger number. Below, one number would have to be larger than all, and it is not larger than itself.](figs/04-en.svg)
 
-"Who wrote them?" asked Alice.
+If both moves are of the same kind, the order does not matter. "For each door and each key" means all $25$ fields of the table, whichever one reads first.
 
-"We shook hands on it, the mayor and I," said Kennax. "Then each of us wrote down what we had agreed on. We read it aloud, first the one and then the other. It sounded the same. So we both signed both."
+## The strong paper
 
-"But if it's the same," said Alice slowly, "what is the case about?"
+There would be no more running about in the rain, said Kennax. That same night she took the lock out of door $11$ and changed it, so that it now wants a first tooth of height $2$, like door $8$. Look at key E again, $2$-$3$-$1$. It opens $8$, $9$, $10$, $11$ and $12$. A full row!
 
-Nobody had an answer to that, and the café owner looked into his hat.
+![Figure 5. The table after the change at door 11. Row E is full, and a full row puts a mark into each column.](figs/05-en.svg)
 
-## Doors and keys
+Now the second paper is true. And the first? One need not count again. If one row is full, then it has a mark in each column. So for each door there is a key, always the same one: E. That is a reason and not luck, and it holds for every table with a full row. From the strong promise *one for all* there follows the weak one *for each its own*.
 
-One can't stare at fourteen words the whole morning. Oliver sat down on the floor beside the bucket. "I name a door," he said to Alice, "and you find me a key for it."
+It does not work the other way round. The table of the evening had a mark in each column and no full row. That one table is the counterexample.
 
-"Is that allowed?" Alice asked.
+What is the opposite of each paper? On Wednesday "not" turned each quantifier over, and it does so here with both, one after the other. *Not: for each door there is a key* becomes *there is a door that no key opens*. *Not: there is a key that opens each door* becomes *for each key there is a door that it does not open*. In the game the two players change chairs.
 
-"I may not turn a key for anybody," said Kennax. "Nobody has forbidden me to have ears." She knew what each lock in the town wanted, as other people know the birthdays of their aunts. She sat down on her stool to be the judge. She would say *opens*, or she would say *doesn't*, and nothing else.
+## The road so far
 
-"Door 7," said Oliver.
+![Figure 6. What lies on what. The order decides who sees what, and from the strong paper there is a plank to the weak one, but none back.](figs/06-en.svg)
 
-Alice dug in the bucket and held up a key. "Doesn't," said Kennax. Alice held up another one, with a short tooth in front. "Opens."
-
-"Door 12."
-
-That took five keys. "Opens."
-
-"Door 24!" said Oliver, because Kennax had said that this lock was a beast. It took Alice until the rain had changed its direction. "Opens."
-
-After ten doors it stood at ten to nothing, and Oliver had had enough. "It's not fair," he said. "You hear the door, and then you can dig as long as you like. You can't lose! Now I want to win as well. This time you put down the key first, and *then* I name a door."
-
-"All right," said Alice, who had been winning for an hour. She looked for a good one. She remembered the key of the pedlar, and there was one like it in the bucket, 2-3-4, the best key in the town. She put it on the counter.
-
-"Door 12," said Oliver.
-
-"Doesn't," said Kennax.
-
-Alice took one with a five in front.
-
-"Door 7."
-
-"Doesn't."
-
-She took a three. "Door 7." She took a one. "Door 7." She took another two, a prettier one. "Door 12." After the sixth key he no longer looked up. He was drawing a cat on the floor with a wet finger, and he said "seven" or "twelve", and he won every time.
-
-![Figure 1. A wet Thursday in the shop of the locksmith. On the counter are two papers with the same words, and on the floor somebody wins ten times in a row.](figs/1-shop.svg)
-
-"This game is broken," said Alice.
-
-"Before that it was broken as well," said Oliver. "Only you liked it better."
-
-The professor had been so quiet that they had forgotten him. "Who won?" he asked.
-
-"First Alice, and then I."
-
-"I didn't mean the name."
-
-They thought about it. "The one who came second," said Alice. "Each time. The one who could wait and see what the other one did."
-
-Now it is your turn, before Alice goes to the counter. There are two games on the floor, and two papers on the counter. Does one of them belong to the other?
-
-## Reading with a finger
-
-Alice stood up. She put her finger on the first paper and moved it along as slowly as in the first year of school.
-
-"*For every door*," she read. "That's Oliver. He names a door, and he may name any door he likes. *There is a key*. That's me with the bucket. I've already heard the door." She lifted the finger and set it down on the other paper. "*There is a key*. That's me again, but now I'm first. I have to put it down here before anybody has said anything. *For every door*. And now Oliver comes, and he may say any door he likes, and it must still be the same key."
-
-It was so quiet that one could hear the gutter.
-
-"It's not the same soup," said the café owner.
-
-"It's the same words," said Alice, "but the words are moves. And if one swaps the moves, it's another game."
-
-![Figure 2. Left, the paper of the locksmith: first somebody names a door, and then its own key comes. Right, the paper of the town: first the key lies there, and then somebody names a door.](figs/2-games.svg)
-
-"Then I have kept my promise," said Kennax. "Oliver was at all sixty doors. For each of them there was a key."
-
-"You've kept *yours*," said Alice.
-
-Then they all looked at the other paper, and at the name under it.
-
-"Perhaps there is such a key," said Oliver quickly. "We've only tried ten or so! There are 125. If we lay down one after another..."
-
-"What did you say when I put down a two?" asked Alice.
-
-"Twelve."
-
-"And with everything else?"
-
-"Seven." He stopped. "I didn't have to think at all," he said, and he wasn't proud of it. "I only looked at the first tooth. Seven wants a two there. Twelve wants a five. If it's a two, it isn't a five."
-
-"And one tooth can't be both," said Alice. "It doesn't matter who files it. It doesn't matter if it has been cut already. Such a key isn't lost, and it isn't hard to make. There isn't one."
-
-"I could have told you that it isn't in the bucket," said Kennax. She was looking at her black hands. "But I have never asked myself if there could be one. People come in with one door. Only one person has ever come in with all of them, a year ago, and I did not notice."
-
-## Which one is larger
-
-"There's something else that's odd," said Oliver, because he wanted to say something nice. "If there *were* a key like that, one for all, then your paper would be right as well. Every door would have a key. It would be the same one each time, but it would have one."
-
-"So the paper of the town promises more than mine," said Kennax.
-
-"Yes," said Oliver. "Yours follows from it. But it doesn't go back." Then he heard what he had said. It had not become nicer.
-
-He had drawn it on the back of the café owner's bill, with five doors side by side and five keys below one another, and a dot wherever a key opened a door. Every door had a dot somewhere below it. That was the paper of the locksmith. But no key had its whole row full.
-
-![Figure 3. Left, five doors and five keys of the town. There is a dot in each column, but no row is full. Right, a town that has a key for everything. One row is full, and so there is a dot in each column by itself.](figs/3-grid.svg)
-
-The bell over the shop door rang. It was the mayor, dripping, who had come to fetch the paper.
-
-They had to explain it twice. The second time the mayor did not listen any more, but took the largest key out of the full pocket and put it on the counter.
-
-"Door 7," said Oliver, as kindly as he could.
-
-"Doesn't," said Kennax.
-
-The mayor took another one, and one more. The rain ran out of the sleeves on the counter. After the ninth key the mayor sat down on the nail box, and the professor moved up.
-
-"Then I have paid for something that does not exist," said the mayor.
-
-Nobody contradicted.
-
-"And she has sold it to me."
-
-One could see that the mayor was not angry. The mayor looked like somebody who has carried something up a long street because there was said to be a bench at the end. Then the mayor put all the keys back, one by one, and took the paper, and went out crooked into the rain.
-
-"You could say that you didn't mean it like that!" cried Oliver.
-
-"The clerk doesn't ask what I meant," said Kennax. "The clerk asks what is written there." And she fetched a box from the back room, and began to pack her files.
+Oliver hung his coat over the stove and wrote the notice for the counter. Then there was a knock. The gentleman from door $7$ had heard about key E, and it had frightened him. A key that opens so many doors! For his own door he wanted *the* key, he said, exactly one, and nobody should be able to say that there was another. Kennax promised it, because it was late. That there is a key, one can show with the key. But how does one show that there is no second one?
 
 ## The mathematical secret
 
-A door is $d$ and a key is $k$, and $P(k,d)$ means that the key $k$ opens the door $d$. Then the two papers look like this:
+> **Two orders.** Let $P(x,y)$ be a predicate. $\forall x\,\exists y\,P(x,y)$ says: for each $x$ there is a $y$, which may depend on $x$. $\exists y\,\forall x\,P(x,y)$ says: there is one $y$ that works for all $x$.
+>
+> **The strong gives the weak.** If $\exists y\,\forall x\,P(x,y)$ is true, then $\forall x\,\exists y\,P(x,y)$ is true. Proof: let $b$ be such a $y$, and let $a$ be an arbitrary $x$. Then $P(a,b)$ is true. So $b$ is a witness for this $a$.
+>
+> **Not back.** From $\forall x\,\exists y\,P(x,y)$ the other one does not follow. On the whole numbers, $x<y$ is a counterexample.
+>
+> **The opposite.** $\lnot\,\forall x\,\exists y\,P(x,y)$ is the same as $\exists x\,\forall y\,\lnot P(x,y)$, and $\lnot\,\exists y\,\forall x\,P(x,y)$ is the same as $\forall y\,\exists x\,\lnot P(x,y)$.
 
-$$\forall d\;\exists k\;\; P(k,d)\qquad\qquad \exists k\;\forall d\;\; P(k,d)$$
+One reads the signs from the left, one at a time. $\forall x\,\exists y\ (x<y)$ is read "for all $x$ there exists a $y$ such that $x$ is less than $y$". Two quantifiers of the same kind may change places: $\forall x\,\forall y$ is as good as $\forall y\,\forall x$, and $\exists x\,\exists y$ is as good as $\exists y\,\exists x$.
 
-One reads from left to right, and each sign is a move. At $\forall$ somebody else chooses, and will choose the worst thing for you. At $\exists$ you choose yourself, and you know everything that was chosen before. In the first line $k$ comes later, and so it may look at $d$ and be a different one each time. In the second line one $k$ must be enough for every $d$.
+## Alice's notebook
 
-With numbers one can see it without keys. *For every whole number there is a larger one.* This is true. You say $17$, I say $18$, and I always have an answer. *There is a whole number that is larger than every whole number.* This is false. I say a million, you say a million and one.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| For each door a key | A mark in every column | Promise a solution for each case |
+| One key for each door | One full row | Promise one solution for all cases |
+| The order of the moves | Who has seen what? | Read a long sentence from the left |
+| Strong gives weak | A full row touches each column | Get the second paper free |
+| Opposite of both | The players change chairs | Say what is missing |
 
-In one direction it does work. If $\exists k\,\forall d$ is true, then $\forall d\,\exists k$ is true as well: take the same $k$ every time. A full row has a dot in each column. The other way round one may not conclude it, and door 7 and door 12 are the reason.
+## Think about it
 
-Two signs of the same kind may change places. "For every door and every key" is the same as "for every key and every door". Only when a $\forall$ meets an $\exists$ must one ask who goes first.
+1. The domain is the natural numbers $0,1,2,\dots$ Which are true? *There is an $x$ such that for each $y$: $x\le y$.* *For each $y$ there is an $x$ with $x<y$.*
+2. Cover row B of the evening table. Is the first paper still true? And which rows can one cover, one at a time, without harm to it?
+3. On day $n$ Oliver gets a piece of $\frac1n$ of a cake. *For each crumb, however small, there is a day from which on every piece is smaller than the crumb.* Alice names the crumb $\frac1{100}$. Which day can Oliver name? Could he name one day before he knows the crumb?
 
-::: {.play #key-table}
-![](figs/play-still.svg)
-
-**Who goes first?** In the first game the page names a door, and you tap a key that opens it. In the second game you tap a key first, and the page names a door. In the third one you make the table yourself. Tap the dots on and off until the two lamps burn as you are asked. One of the four tasks cannot be done, and you should find out why. On paper, draw five columns and five rows and put coins on them. One player tries to fill a row, and the other one takes a coin away.
+::: {.answers}
+**Answers.** 1. The first is true, with $x=0$. The second is false: for $y=0$ there is no smaller natural number. 2. Yes, it is. Without B there is still A in column $8$ and column $9$, C in column $10$, D in column $11$ and E in column $12$. One can cover any single row, because each door has at least two keys. 3. He can name day $101$: on that day and on all later days the piece is at most $\frac1{101}$, and that is less than $\frac1{100}$. He cannot name the day first. Whatever day he names, his piece on that day has some size, and Alice says a crumb of exactly this size. This sentence, with its three moves, is the way in which mathematicians say that $\frac1n$ tends to $0$.
 :::
 
-## Try it at home: who washes up?
+## History notes
 
-Write two notes. *Every evening somebody washes up. There is somebody who washes up every evening.* Ask everybody at the table which one is true in your home. With the first one people are usually content. With the second one somebody usually stands up and leaves the kitchen.
+**Some of the people, all of the time.** "You can fool all the people some of the time" is a saying that lives on the order of its words. It is often said to be by Abraham Lincoln. Lincoln died in 1865, and the earliest close version that is known, with his name, stands in a letter of 24 August 1885 to a New York newspaper. The site Quote Investigator, which follows such sayings back, thinks that he probably never said it. A forerunner is much older. In 1684 Jacques Abbadie wrote in French that one can deceive some men, or deceive all of them in certain places and at certain times, but not all of them in all places and in all ages.
 
-## Puzzles
+*Source: Quote Investigator, "You Cannot Fool All the People All the Time".*
 
-1. One of these is true and one is false. *For every person there is a day that is their birthday. There is a day that is the birthday of every person.* Which one says who goes first, and why does it matter?
-2. The numbers are $1, 2, 3$ and so on. True or false? (a) For every $n$ there is an $m$ with $n < m$. (b) There is an $m$ such that for every $n$: $m \le n$. (c) For every $n$ there is an $m$ with $m < n$. (d) There is an $m$ such that for every $n$: $n < m$.
-3. Five locks. Door 4 wants a 2 in front and a 4 at the back, door 5 only a 4 at the back, door 7 only a 2 in front, door 8 a 3 in front and a 2 at the back, door 12 only a 5 in front. One key is not enough. How many are?
+**A missing word.** In 1821 Augustin-Louis Cauchy published a theorem on sums that never end. If each part is a curve without a jump, he said, then so is the whole sum. In 1826 Niels Henrik Abel remarked that the theorem "suffers exceptions". In 1853 Cauchy came back to it with a changed condition, and in the new one stood the word *toujours*, always. What must hold always? Scholars have read the sentence in different ways. Today one writes such a condition with quantifiers, and then one can see in it whether a choice may depend on the place or must be the same for all places.
 
-::: answers
-**1.** The first one is true. The person is named first, and then one looks up the day. In the second one the day is named first, and it would have to suit everybody. Two people with different birthdays are enough against it, like door 7 and door 12. **2.** (a) True, take $m=n+1$. (b) True, take $m=1$. (c) False, for $n=1$ there is nothing below. (d) False, for each $m$ take $n=m$. In (b) one number does suit all. The order alone does not decide it, one has to look. **3.** Three. The doors 7, 8 and 12 want a 2, a 3 and a 5 in front, so there must be at least three. And three do it: 2-1-4 for the doors 4, 5 and 7, 3-1-2 for door 8 and 5-1-1 for door 12.
-:::
-
-## Where the story is not quite true
-
-In real life most people would have understood the paper of the town in the way of the locksmith. "There is a coat hook for every child" does not mean that all the coats hang on one hook. Everyday language is generous with the order of its words, and we guess what is meant and are mostly right. Mathematics has given up guessing. It reads from the left, and it does so every time. That is hard on the mayor. But when nobody knows in advance what will come out, one is glad about a rule that does not depend on who is reading.
-
-## On the landing
-
-There was a light in the shop until late. They could see it from the train.
-
-"I found it," said Alice. She had pulled up her knees. "I wanted to find it. And now it's worse than before."
-
-"It was that way before," said Oliver. "Only nobody knew it."
-
-"That's what I mean."
-
-The professor filled her cup, though it was still half full.
-
-::: verse
-| You name the door, I'll find the key:
-| that game was always won by me.
-| I show the key, you name a door:
-| I never won it any more.
-:::
-
-![Figure 4. Thursday evening. The files are in the box already. One key she has not packed.](figs/4-packing.svg)
-
-It was nearly ten when Vernaxa came through the coach with her lamp. She had a form in her hand, and it was damp. "From the small window," she said. "The court has one more question before Saturday. If the locksmith goes away, who can open the gate?" She held the form up to the light and read it out. "*To be shown by Friday evening: for the lock of the gate there is a key, and there is only one.*"
-
-"Only one," said Alice. "How does one show *that*?"
-
-"I don't know," said Vernaxa. "But for my train I should be content with the first half."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Somebody was wrong · All of the people, some of the time**
-
-"You can fool all the people some of the time and some of the people all the time, but you cannot fool all the people all the time." The sentence plays with the order of *all* and *some*, and people like to say that it is by Abraham Lincoln. He died in 1865. The earliest known close match is in a letter of August 1885, in a newspaper of the American prohibitionists, and nobody has found it in anything written in his lifetime. A French book by Jacques Abbadie had said something similar in 1684. So with this sentence one has fooled many people for a long time.
-
-*Source: "You Cannot Fool All the People All the Time", Quote Investigator, 2013, revised 2026.*
-:::
-
-::: card
-**How did it happen? · A theorem that suffers exceptions**
-
-In 1821 Augustin-Louis Cauchy printed a theorem in his textbook. If one adds up infinitely many curves without a jump, he wrote, then the sum has no jump either. In 1826 Niels Henrik Abel remarked that the theorem "suffers exceptions". Cauchy came back to it only in 1853, with one word more: *always*. Today's textbooks tell the two cases apart by the order of the signs. Is there for every place a number of terms that is enough, or is there one number that is enough for every place? Only the second one saves the theorem. What Cauchy himself had meant is still disputed among historians.
-
-*Source: Mikhail G. Katz, "A two-track tour of Cauchy's Cours", 2021, arXiv 2107.00207.*
-:::
-
-::: links
-**Next tale:** 2.5, *The One and Only*, where forty wrong keys are not a reason.
-
-**Look back:** 2.3, *How to Catch a Boaster*. Door 12 was enough against one key there. Here it needs door 7 to help, and then the two are enough against all the keys that can be cut.
-
-**A postcard from the station A3** (Groups): *"Dear Alice, for every dance here there is a dance that undoes it, and each wants its own. But there is one that goes with every dance, before or after. It is standing still. Edmund & Sons, Ballroom Branch."*
-
-**In the Math3 Handbook:** F1, section 2.4, proposition `prop:exists-forall-implies-forall-exists`.
-:::
+*Source: M. G. Katz, "A two-track tour of Cauchy's Cours", 2021, arXiv 2107.00207.*
