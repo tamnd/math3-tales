@@ -15,7 +15,7 @@ Cô bé Alice đã ghi lại số ghế của cả bốn buổi sáng, và cô �
 
 ## Dưới nắp máy
 
-Tối đến, khi tiếng chiêng đã điểm, cả thị trấn đóng cửa và người ta có thì giờ cho những việc như thế, giáo sư Abel rút trong túi áo gi lê ra một cái tua vít rồi mở máy. Bên trong không có tí may rủi nào. Chỉ có một bánh răng nhân với năm, một cái chốt cộng thêm một, và một bánh xe tám răng bỏ đi từng tám đơn vị một, giữ lại phần dư. Con số trên mặt số là tất cả những gì cái máy biết. Có người quay một vòng thì từ số này nó làm ra số kế tiếp.
+Tối đến, khi tiếng cồng đã vang, cả thị trấn đóng cửa và người ta có thì giờ cho những việc như thế, giáo sư Abel rút trong túi áo gi lê ra một cái tua vít rồi mở máy. Bên trong không có tí may rủi nào. Chỉ có một bánh răng nhân với năm, một cái chốt cộng thêm một, và một bánh xe tám răng bỏ đi từng tám đơn vị một, giữ lại phần dư. Con số trên mặt số là tất cả những gì cái máy biết. Có người quay một vòng thì từ số này nó làm ra số kế tiếp.
 
 ![Hình 2. Một vòng quay. Số 6 trên mặt số thành 31, bỏ đi ba lần tám, còn lại 7.](figs/02-vi.svg)
 
@@ -65,7 +65,7 @@ Với quy tắc cuối, cái máy đi hai bước rồi ngồi lì mãi trên ch
 
 Giáo sư bèn lắp vào một bánh xe lớn hơn. Nó có $2\,147\,483\,647$ răng, con số mà người ta tin chứ không ngồi đếm, và quy tắc mới là: nhân với $16\,807$, không cộng gì, rồi bỏ đi những vòng trọn. Với bánh xe này đừng bao giờ bắt đầu từ $0$, vì $0$ sẽ mãi mãi là $0$. Từ mọi số khởi đầu khác, cái máy đi qua tất cả các trạng thái còn lại, cả thảy $2\,147\,483\,646$, rồi mới trở về. Điều này ở đây ta đành tin. Người ta đã tính ở chỗ khác, và cuối truyện sẽ kể thêm về bánh xe ấy. Nếu mỗi giây quay một vòng thì phải $68$ năm mới đi hết chu kỳ.
 
-Chẳng khách nào cần ngồi ghế số $492\,536\,328$. Vì thế ta đem trạng thái chia cho số răng, và kết quả bao giờ cũng nằm giữa $0$ và $1$. Giáo sư chọn số khởi đầu $2100$, vì chiêng điểm lúc chín giờ tối, tức là 21:00.
+Chẳng khách nào cần ngồi ghế số $492\,536\,328$. Vì thế ta đem trạng thái chia cho số răng, và kết quả bao giờ cũng nằm giữa $0$ và $1$. Giáo sư chọn số khởi đầu $2100$, vì tiếng cồng vang lên lúc chín giờ tối, tức là 21:00.
 
 | Vòng quay | Trạng thái | Trạng thái chia cho 2 147 483 647 |
 |---:|---:|---:|
