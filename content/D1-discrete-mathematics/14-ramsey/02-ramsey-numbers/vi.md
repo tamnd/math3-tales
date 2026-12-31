@@ -116,7 +116,7 @@ Bà chủ nhà ghi số "17" vào tờ đơn, rồi ghi thêm "có đệm".
 
 ## Còn nhóm năm người?
 
-"Vậy thì với năm người," Oliver nói, "chắc cũng ra một số nào đó, chỉ mất công thêm một chút." Giáo sư Abel đang đi tìm chiếc găng tay còn lại. Ông bảo người ta đã mất chút công ấy từ trước khi ông ra đời, mà đến nay vẫn chưa ai biết con số.
+"Vậy thì với năm người," Oliver nói, "chắc cũng ra một số nào đó, chỉ mất công thêm một chút." Giáo sư Abel đang đi tìm chiếc găng tay còn lại. Ông bảo người ta đã bỏ chút công ấy suốt cả một đời người, mà đến nay vẫn chưa ai biết con số.
 
 | Nhóm cùng một kiểu | Số khách nhỏ nhất |
 |---|---|

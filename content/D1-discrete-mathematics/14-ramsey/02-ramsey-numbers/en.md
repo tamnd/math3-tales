@@ -78,7 +78,7 @@ Must we test all groups of four? There are 2380 of them. But this table looks th
 
 ![Figure 5. The friends of chair 0, and who of them know each other: a ring of eight and four cross lines.](figs/05-en.svg)
 
-In Figure 5 each of the eight has one line to the left in the ring, one to the right, and one across. A trio would need two neighbours of the ring with a common friend. Two lines of the ring reach a guest two places further on, and no cross line is as short as that. No guest has two cross lines. So there is no trio here, and no four friends anywhere at the table.
+In Figure 5 each of the eight has one line to the left in the ring, one to the right, and one across. A trio would need three lines that close up. Two lines of the ring reach a guest two places further on, and no cross line is as short as that. No guest has two cross lines. So there is no trio here, and no four friends anywhere at the table.
 
 And four strangers? For them there is a pretty trick. Send the guest on chair $x$ to chair $3x$, and when you pass 16, go round again. The distances 1, 2, 4 and 8 turn into 3, 6, 12 and 24, and round the table these are 3, 6, 5 and 7: the distances of the strangers. Those distances turn into 9, 18, 15 and 21, which are 8, 1, 2 and 4 round the table. So this move exchanges friends and strangers. Four strangers would become four friends, and there are none.
 
@@ -111,7 +111,7 @@ The hostess wrote "17" on the line of the form, and then "with cushions".
 
 ## And five of a kind?
 
-"Then for five," said Oliver, "it will be some number with a little more work." The professor, who was looking for his other glove, said that people had been doing that little work since before he was born, and that nobody knew the number.
+"Then for five," said Oliver, "it will be some number with a little more work." The professor, who was looking for his other glove, said that people had been doing that little work for a lifetime, and that nobody knew the number.
 
 | Of one kind | Smallest number of guests |
 |---|---|
