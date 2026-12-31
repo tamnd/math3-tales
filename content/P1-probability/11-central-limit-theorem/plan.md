@@ -48,4 +48,5 @@ The word "spread" is the standard deviation, and the first tale says so. The let
 | 11.8 Berry and Esseen | The largest gap is at most $0.4748\,\rho/(\sigma^3\sqrt n)$ (trust, P3) | "Large n" is enough of an answer | The word "about" on the slate |
 | 11.8 | The lopsided law needs more terms. A rule of thirty can fail | Thirty is always enough | The waiting times at the well |
 | 11.8 | The bound is for the gap and not for the ratio. In the far tail it says nothing | A small gap is a good answer for rare events | One in a hundred, or one in sixty |
-| Workshop | The board with a lopsided pin, dice in the kitchen, strips of paper | | The morning after the fair |
+| Workshop | Bent pins give a hill too, if there are enough rows: 79 for the chance 1/10 | A crooked board makes a crooked heap for ever | The morning after the fair. Coats have bent all the pins |
+| Workshop | The ends of ordered strips draw the hill. Twenty nets for a known truth | One can see which net is wrong | Dice, a washing line, 25 coins in a cup |
