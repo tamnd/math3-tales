@@ -15,23 +15,23 @@ TEXT = {
         road=[('A list as bars', 'areas are shares'), ('Four curves', 'two of them stay'), ('After nine', 'five times as many'),
               ('Across and down', 'made-up guests'), ('Recipes', 'new laws from old ones'), ('A thousand evenings', 'as good as the curve')],
         titles=['The tea mistress and the inspector stand before a long list. A clock on the wall shows nine. Under it stands an empty bench',
-                'The same seven bars four times, each time with another curve: a flat one, a falling one, a symmetric hill, and a hill that leans to the left with a longer end on the right',
+                'The same seven bars four times, each time with another curve, and an arrow to the very low bar of 7 guests over 90 minutes: a flat one, a falling one, a symmetric hill, and a hill that leans to the left with a longer end on the right',
                 'Two falling curves between 85 and 120 minutes. The orange gamma curve lies high above the blue hill, and the areas beyond 90 are coloured',
                 'A curve that climbs from 0 to 1 between 0 and 100 minutes. Ten horizontal lines at equal distances reach it, and from there ten lines go down to 23, 30, 34, 38, 42, 45, 49, 54, 60 and 72',
-                'Two fields of a thousand small squares. In the left one 198 squares are coloured, in the right one 37',
+                'Two fields of a thousand small squares. In the left one 198 squares are coloured, 22 of them dark, in the right one 37',
                 'Six steps: a list as bars, four curves, after nine, across and down, recipes, a thousand evenings']),
     'vi': dict(
         thirty='30 người khách lúc bảy rưỡi', stay='chín giờ ai còn ở đây?', names=['đường phẳng', 'ngọn đèn', 'ngọn đồi', 'gamma'], minutes='phút',
-        beyond='chín giờ vẫn còn ở quán', two=['gamma: 7 trong 1000', 'ngọn đồi: 1,35 trong 1000'], heights='độ cao U', made='lượt khách bịa ra, tính bằng phút',
+        beyond='chín giờ vẫn còn ở quán', two=['gamma: 7 trong 1000', 'ngọn đồi: 1,35 trong 1000'], heights='độ cao U', made='lần ghé quán bịa ra, tính bằng phút',
         grids=['gamma: 198 tối', 'ngọn đồi: 37 tối'],
         road=[('Danh sách thành cột', 'diện tích là tỉ lệ'), ('Bốn đường cong', 'còn lại hai đường'), ('Sau chín giờ', 'nhiều gấp năm lần'),
-              ('Đi ngang, đi xuống', 'những người khách bịa'), ('Công thức nấu ăn', 'phân phối mới từ cũ'), ('Một nghìn buổi tối', 'chỉ tốt bằng đường cong')],
+              ('Đi ngang, đi xuống', 'những người khách bịa'), ('Các cách pha chế', 'thêm nhiều phân phối'), ('Một nghìn buổi tối', 'chỉ tốt bằng đường cong')],
         titles=['Bà chủ quán và ông thanh tra đứng trước một danh sách dài. Đồng hồ trên tường chỉ chín giờ. Phía dưới là chiếc ghế dài trống',
-                'Vẫn bảy cột ấy vẽ bốn lần, mỗi lần với một đường cong khác: đường phẳng, đường đi xuống, ngọn đồi cân đối, và đường cong ngả về trái có đuôi dài bên phải',
+                'Vẫn bảy cột ấy vẽ bốn lần, mỗi lần với một đường cong khác, và một mũi tên chỉ vào cột rất thấp của 7 người quá 90 phút: đường phẳng, đường đi xuống, ngọn đồi cân đối, và đường cong ngả về trái có đuôi dài bên phải',
                 'Hai đường cong đi xuống từ 85 đến 120 phút. Đường gamma màu cam nằm cao hơn hẳn ngọn đồi màu xanh, diện tích từ 90 trở đi được tô màu',
                 'Một đường cong leo từ 0 lên 1 trong khoảng 0 đến 100 phút. Mười đường ngang cách đều nhau chạm vào nó, rồi từ đó mười đường đi xuống 23, 30, 34, 38, 42, 45, 49, 54, 60 và 72',
-                'Hai ô lớn, mỗi ô có một nghìn hình vuông nhỏ. Bên trái có 198 hình được tô màu, bên phải có 37',
-                'Sáu bước: danh sách thành cột, bốn đường cong, sau chín giờ, đi ngang đi xuống, công thức nấu ăn, một nghìn buổi tối']),
+                'Hai ô lớn, mỗi ô có một nghìn hình vuông nhỏ. Bên trái có 198 hình được tô màu, trong đó 22 hình sẫm, bên phải có 37',
+                'Sáu bước: danh sách thành cột, bốn đường cong, sau chín giờ, đi ngang đi xuống, các cách pha chế, một nghìn buổi tối']),
 }
 
 
@@ -81,6 +81,8 @@ def four(t, num):
         for a, c in zip(EDGES, share, strict=True):
             w = 15 if a < 90 else 30
             s.rect(x(a) + .5, y - HIGH * c / 1000 / w, 2.5 * w - 1, HIGH * c / 1000 / w, TEA)
+        s.text(x(105), y - 30, share[-1], size=15, bold=True)
+        s.arrow(x(105), y - 24, x(105), y - 5, INK, 1.5)
         s.curve(path(x, y, HIGH, g, 0, 116, 464), colour, 3)
         s.line(x(0), y, x(120), y, GREY, 2)
         s.text(x(118), y - 104, name, colour, 'end', 17, True)
@@ -136,7 +138,7 @@ def grids(t, num):
     for left, make, name, colour in ((30, visit, t['grids'][0], ORANGE), (370, from_hill, t['grids'][1], BLUE)):
         s.text(left, 34, name, colour, 'start', 16, True)
         for k, c in enumerate(evenings(make)):
-            s.rect(left + 7.5 * (k % 40), 52 + 7.5 * (k // 40), 6.3, 6.3, colour if c else PALE)
+            s.rect(left + 7.5 * (k % 40), 52 + 7.5 * (k // 40), 6.3, 6.3, '#7a2e00' if c > 1 else colour if c else PALE)
     return s
 
 

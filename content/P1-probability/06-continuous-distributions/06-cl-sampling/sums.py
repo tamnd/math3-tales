@@ -108,5 +108,6 @@ if __name__ == '__main__':
     # the inspector: from 8:34 to 21:00
     late = 21 * 60 - (8 * 60 + 34)
     assert late == 746 > 12 * 60 and exp(-late / 5) * sum((late / 5) ** k / factorial(k) for k in range(9)) < 1e-51
+    assert late == 12 * 60 + 26 and f'{exp(-late / 5) * sum((late / 5) ** k / factorial(k) for k in range(9)):.52f}' == '0.' + 51 * '0' + '1'
     # think about it
     assert round(-45 * log(1 - .5), 1) == 31.2 and round(1000 * lamp(15)) == 283 and round(1000 * exp(-2)) == 135

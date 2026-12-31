@@ -5,7 +5,7 @@ quote: "I leave one visit in a thousand before I have come."
 by: "A guest whom the normal law expects"
 ---
 
-Nobody in the tea house is ever asked to go. The tea mistress only writes down how long each guest stayed, and she has done this for a thousand guests. She does it because of the gong. At nine all doors in the town are closed, for the sake of the polite old tiger, and whoever is still in the tea house then sleeps on the bench and needs a blanket.
+Nobody in the tea house is ever asked to go. The tea mistress only writes down how long each guest stayed, and she has done this for a thousand guests. She does it because of the gong. At nine all doors in the town are closed, because the old tiger from Chapter 1 takes his walk then. Whoever is still in the tea house then sleeps on the bench and needs a blanket.
 
 On the evening with music thirty guests come at half past seven. A guest who stays longer than 90 minutes is still there at nine. On average a visit lasts 45 minutes, with a standard deviation of 15. Oliver thought that such a guest is so rare that one need not talk about him. Must there be a blanket in the house?
 
@@ -15,9 +15,9 @@ On the evening with music thirty guests come at half past seven. A guest who sta
 
 The inspector laid the list on the table and sorted the thousand visits into classes of 15 minutes. One draws them as bars, and the *area* of a bar is the share of its guests. Such a picture is called a **histogram**. A density has areas too, and so one can hold it beside the bars. (A computer made this list, with the start number 5.)
 
-This chapter has four curves to offer. Each of them can be set to the mean 45, and three of them also to the standard deviation 15. The flat one then runs from 19 to 71 minutes. The hill is $N(45,\,15^2)$. The gamma law has the mean $\frac r\lambda$ and the variance $\frac r{\lambda^2}$. Divide 45 by 225, and one gets $\lambda=\frac15$, and then $r=9$. For the lamp there is only one number to choose, and with the mean 45 its standard deviation is 45 as well.
+This chapter has four curves to try. Each of them can be set to the mean 45, and three of them also to the standard deviation 15. The flat one then runs from 19 to 71 minutes. The hill is $N(45,\,15^2)$. The gamma law has the mean $\frac r\lambda$ and the variance $\frac r{\lambda^2}$. If one divides the mean by the variance, $r$ drops out and $\lambda$ is left. Here the variance is $15^2=225$, so $\lambda=\frac{45}{225}=\frac15$, and from $\frac r\lambda=45$ comes $r=9$. For the lamp there is only one number to choose, and with the mean 45 its standard deviation is 45 as well.
 
-| Minutes | to 15 | to 30 | to 45 | to 60 | to 75 | to 90 | over 90 |
+| Minutes | 0 to 15 | 15 to 30 | 30 to 45 | 45 to 60 | 60 to 75 | 75 to 90 | over 90 |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | **The list** | **6** | **137** | **393** | **306** | **121** | **30** | **7** |
 | Flat | 0 | 211 | 289 | 289 | 211 | 0 | 0 |
@@ -25,26 +25,26 @@ This chapter has four curves to offer. Each of them can be set to the mean 45, a
 | Hill | 23 | 136 | 341 | 341 | 136 | 21 | 1 |
 | Gamma | 4 | 149 | 392 | 301 | 118 | 30 | 7 |
 
-The flat curve knows no short and no long visits. The lamp says that most guests hardly sit down, because a lamp remembers nothing, not even that it has just begun. Both are out.
+(All numbers are rounded, so a row can add up to 999 or 1001.) The flat curve knows no short and no long visits. The lamp says that most guests hardly sit down, because a lamp remembers nothing, not even that it has just begun. Both are out.
 
 Two are left. The gamma curve is near the list in all classes. The hill is not bad either: it finds a middle, two sides and about the right width, and its largest miss is 52 guests of 1000. Oliver voted for the hill, because everybody knows the hill.
 
-![Figure 2. The same bars four times. The flat curve and the lamp do not fit. The hill and the gamma curve do, at first sight.](figs/02-en.svg)
+![Figure 2. The same bars four times. The flat curve and the lamp do not fit. The hill and the gamma curve do, at first sight. The seven guests over 90 minutes make a bar so low that one hardly sees it.](figs/02-en.svg)
 
-There is a reason to like the gamma curve that has nothing to do with bars. With $r=9$ and $\lambda=\frac15$ it is the wait for the end of nine small things that last five minutes each on average: the greeting, the hat, the first cup, the weather, the second cup, and so on down to the search for the umbrella. That is a story and no proof. But the hill has a story too, and a worse one: it gives the area $0.00135$ to visits shorter than 0 minutes.
+There is a reason to like the gamma curve that has nothing to do with bars. With $r=9$ and $\lambda=\frac15$ it is the wait for the end of nine small things that last five minutes each on average: the greeting, the hat, the first cup, the weather, the second cup, and so on down to the search for the umbrella. That is only a story, but it can be true. The hill does something impossible: it gives the area $0.00135$ to visits shorter than 0 minutes.
 
 ::: {.verse}
 **Two Curves**
 
 | Two curves were laid along the tea,
 |     And both lay smooth and near.
-| How many will stay late? said she.
-|     One curve said: Seven, dear.
+| How many late ones will there be?
+|     The first said: Seven here.
 |
-| The other said: One, if at all,
-|     And one goes home before
-| He comes and hangs upon the wall
-|     His coat beside the door.
+| The other said: One guest, no more.
+|     It also counted one
+| Who took his coat and left before
+|     His visit had begun.
 :::
 
 ## The late hours
@@ -61,9 +61,9 @@ How many evenings with music have a late guest? Assume that the thirty visits ar
 | At least one of thirty | 0.04 | 0.19 |
 | In words | one evening in 25 | about one evening in 5 |
 
-By the hill the blanket can stay in the attic. By the gamma curve it is needed in every fifth week. The list takes sides: it has seven late guests in a thousand. If the hill were right, seven or more of them would have a chance of about 5 in 10,000.
+By the hill the blanket can stay in the attic. By the gamma curve it is needed in every fifth week. The list takes sides: it has seven late guests in a thousand. If the hill were right, one would expect one or two of them. The chance of seven or more is a binomial sum as in Chapter 5, and it is only about 5 in 10,000.
 
-So a curve that fits where most guests are can lie where few are, and nobody sees it from the middle. Whoever asks about a rare thing must look at the end of the curve. There the list is thin, and seven guests are few to judge by. The gamma curve is not proved. It has only not been caught.
+So a curve that fits where most guests are can lie where few are, and nobody sees it from the middle. Whoever asks about a rare thing must look at the end of the curve. There the list is thin, and seven guests are few to judge by. So the gamma curve is not proved, it only fits better so far.
 
 ## Guests who were never there
 
@@ -73,7 +73,7 @@ The tools for chance usually give only one kind of number: $U$, any number betwe
 
 $$T=F^{-1}(U).$$
 
-In words: take a height $U$, go across to the curve, and go down to the time $T$.
+The small $-1$ means here that $F$ is read backwards. It does not mean one divided by $F$. In words: take a height $U$, go across to the curve, and go down to the time $T$.
 
 ![Figure 4. Ten heights at equal distances, and the visits that belong to them. Where the curve is steep, the visits lie close together.](figs/04-en.svg)
 
@@ -81,7 +81,7 @@ In the picture the heights are $0.05,\,0.15,\dots,0.95$, and the visits are 23, 
 
 Why is it right? The made-up visit is at most $t$ exactly when the height $U$ is at most $F(t)$. As $U$ is uniform, the chance of this is the length from 0 to $F(t)$, that is $F(t)$ itself. So the made-up guests have the law that we wanted.
 
-For the lamp one can calculate the way back. From $1-e^{-\lambda T}=U$ comes
+For the lamp one can calculate the way back. From $1-e^{-\lambda T}=U$ comes $e^{-\lambda T}=1-U$, then $-\lambda T=\ln(1-U)$, and so
 
 $$T=-\frac{\ln(1-U)}\lambda.$$
 
@@ -98,8 +98,6 @@ The hill has no formula for the way back. There one searches in the table of are
 | The fifth of nine guests on a day | sort nine numbers $U$, take the fifth |
 | A fine, a steepness, a lump of sugar | $Z^2$, $\ Z_2/Z_1$, $\ e^Z$ |
 
-There is also a way to get two hills without a table. In Tale 6.5 two errors gave a round heap: the square of the distance was a lamp, and all directions were alike. So make up a lamp and a direction, set the drop there, and read off its two errors. Chapter 13 shows why this is allowed.
-
 ## A thousand evenings
 
 Now the computer let 1000 evenings pass, each with 30 made-up guests, once from the gamma curve and once from the hill (start number 1).
@@ -109,9 +107,9 @@ Now the computer let 1000 evenings pass, each with 30 made-up guests, once from 
 | Evenings from the gamma curve | 802 | 176 | 22 | 198 |
 | Evenings from the hill | 963 | 37 | 0 | 37 |
 
-We expected about 190 and 40. Such counts jump by about 12 for the gamma curve, so this agrees. Nothing here is a proof, but one can look at the evenings one by one, and one can ask them things for which one has no formula. For example, how often are two blankets needed?
+We expected about 190 and 40. Such counts jump by about 12 for the gamma curve, so this agrees. One can look at the evenings one by one, and one can ask them things for which one has no formula. For example, how often are two blankets needed? Here it was on 22 evenings of 1000.
 
-![Figure 5. A thousand made-up evenings from each curve, one square for each. The coloured squares are evenings with a late guest.](figs/05-en.svg)
+![Figure 5. A thousand made-up evenings from each curve, one square for each. The coloured squares are evenings with a late guest, and the dark ones are evenings with two.](figs/05-en.svg)
 
 But look at the second row. The computer made no mistake there. With a million evenings from the hill it would give $0.04$ with great care, and the answer would still be wrong for this house. Made-up guests know no more than the curve from which they come. They repair no wrong curve, and they do not know that the baker and his wife always leave together.
 
@@ -135,7 +133,7 @@ But look at the second row. The computer made no mistake there. With a million e
 
 The tea mistress fetched two blankets from the attic. When the gong sounded that night, there was one guest left in the room. It was the inspector, who had come at 8:34 in the morning and had not yet finished his report.
 
-Alice asked the gamma curve about a visit of more than twelve hours. The answer had more than fifty zeros after the point. That says little about him. He had come to work and not for tea, and the curve knows only guests like those in the list.
+Until nine that makes 12 hours and 26 minutes. Alice asked the gamma curve for the chance of a visit as long as this. The answer had 51 zeros after the point before the first other digit. That says little about him. He had come to work and not for tea, and the curve knows only guests like those in the list.
 
 He lay down on the bench, and before he slept he looked up at the lamp and at the candle in the window. In his office, he said, everything is changed before it breaks. For which of the two is that worth the money?
 
@@ -156,7 +154,7 @@ The rule also holds for curves with steps and flat pieces. Then $F^{-1}(u)$ must
 | Idea | Picture to remember | What it is for |
 |---|---|---|
 | Histogram | A thousand visits as bars | Hold a curve beside a list |
-| Set the numbers of a law | $45/225=\frac15$, and then $r=9$ | Get $\lambda$ and $r$ from mean and variance |
+| Set the numbers of a law | $\frac{45}{225}=\frac15$, and then $r=9$ | Get $\lambda$ and $r$ from mean and variance |
 | The end of a curve | Who is still here at nine? | Questions about rare things |
 | Reading backwards | Across to the curve, then down | Made-up values for a law |
 | Recipes | Add lamps, square errors, sort numbers | New laws from old ones |
