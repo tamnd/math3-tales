@@ -143,7 +143,7 @@ def pages(t, num):
 def tree(t, num):
     s = Sheet(700, 440)
     ys = [16 + i * 72 for i in range(6)]
-    x, w = 80, 236
+    x, w = 66, 250
     for y, words in zip(ys, t['tree'], strict=True):
         s.rect(x, y, w, 42, SAND, INK, 1.8, r=8)
         s.text(x + w / 2, y + 27, words, bold=True)

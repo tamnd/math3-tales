@@ -9,7 +9,7 @@ Trong nhà gác có một cái cân dùng để cân thư. Chiều hôm ấy, ng
 
 ![Hình 1. Bên trái là chữ "dễ", bên phải là mẩu giấy trắng. Đòn cân không nhúc nhích.](figs/01-vi.svg)
 
-Đó là chữ ở dòng 6 trên cánh cổng. Buổi sáng, Alice và Oliver đã thấy cả chứng minh treo trên dòng ấy. Dòng ấy nói rằng nếu $a^2$ là số chẵn thì $a$ là số chẵn, và điều này dễ. Bước ấy cần một lý do, mà người viết lại tặng cho một lời khen.
+Đó là chữ ở dòng 6 trên cánh cổng. Buổi sáng, Alice và Oliver đã thấy cả chứng minh treo trên dòng ấy. Dòng ấy nói rằng nếu $a^2$ là số chẵn thì $a$ là số chẵn, và điều này dễ.
 
 Chữ "dễ" có thể giúp được ai? Nếu bước ấy dễ thật thì người đọc tự thấy, chẳng cần ai bảo. Nếu không dễ thì chữ ấy cũng chẳng giúp gì, mà người đọc lại tưởng ai cũng hiểu, chỉ trừ mình. Người gác cổng thả mẩu giấy vào lò sưởi, rồi ba người bắt đầu đi tìm lý do.
 
@@ -19,7 +19,7 @@ Tìm ra lý do theo thứ tự nào thì không cần chép lại theo thứ t�
 
 Oliver bắt đầu từ đầu, tức là từ $a^2$ chẵn, và không đi được bước nào. Cậu biết bình phương ấy chẵn nhưng không có lối nào chui vào bên trong. Alice liền bắt đầu từ cuối. Điều cô bé muốn có là $a$ chẵn. Thế nếu $a$ lẻ thì sao? Cô lấy số $5$, vì đó là số lẻ, lại đủ nhỏ để bày lên bàn.
 
-Trước hết phải nói rõ hai chữ ấy nghĩa là gì. Số viên sỏi là **chẵn** nếu xếp được hết thành từng đôi. Số viên sỏi là **lẻ** nếu xếp xong còn thừa một viên. Vậy số chẵn là $2k$, số lẻ là $2k+1$, trong đó $k$ là số đôi. Với số $5$ ta có $2$ đôi và một viên thừa.
+Trước hết phải nói rõ hai chữ ấy nghĩa là gì. Một đống sỏi có số viên **chẵn** nếu xếp được hết thành từng đôi, và có số viên **lẻ** nếu xếp xong còn thừa một viên. Vậy số chẵn là $2k$, số lẻ là $2k+1$, trong đó $k$ là số đôi. Với số $5$ ta có $2$ đôi và một viên thừa.
 
 Rồi Alice bày bình phương của $5$: năm hàng, mỗi hàng năm viên. Cô đẩy hàng cuối và cột cuối tách ra một chút.
 
@@ -31,41 +31,41 @@ Trong cách làm này không có chỗ nào cần đến riêng số $5$. Số l
 
 $$\begin{gathered}(2k+1)^2=4k^2+2k+2k+1\\=2(2k^2+2k)+1.\end{gathered}$$
 
-Kết quả là hai lần một số tự nhiên, cộng thêm một. Với $k=2$ ta được $2\cdot12+1=25$. Vậy số lẻ nào cũng có bình phương lẻ, nói một lần cho tất cả các số lẻ.
+Kết quả là hai lần một số tự nhiên, rồi cộng thêm một. Với $k=2$ ta được $2\cdot12+1=25$. Vậy số lẻ nào cũng có bình phương lẻ, một lần là xong cho mọi số lẻ.
 
-Điều này cho biết gì về $a$? Bình phương của $a$ là số chẵn. Nếu $a$ lẻ thì bình phương của $a$ lẻ, mà không số nào vừa chẵn vừa lẻ. Vậy $a$ không lẻ, và đã không lẻ thì là chẵn. Đó chính là lý do còn thiếu. Lý do ấy đi vòng ra sau lưng rồi mới bước vào: thay vì "nếu bình phương chẵn thì số ấy chẵn", ta chứng minh "nếu số ấy không chẵn thì bình phương cũng không chẵn". Chương 3 gọi câu thứ hai là **mệnh đề phản đảo**, và hai câu ấy cùng nói một điều.
+Điều này cho biết gì về $a$? Bình phương của $a$ là số chẵn. Nếu $a$ lẻ thì bình phương của $a$ lẻ, mà không số nào vừa chẵn vừa lẻ. Vậy $a$ không lẻ. Xếp đôi xong thì hoặc thừa một viên, hoặc không thừa viên nào, nên đã không lẻ thì là chẵn. Đó chính là lý do còn thiếu. Lý do ấy đi vòng ra sau lưng rồi mới bước vào: thay vì "nếu bình phương chẵn thì số ấy chẵn", ta chứng minh "nếu số ấy không chẵn thì bình phương cũng không chẵn". Chương 3 gọi câu thứ hai là **mệnh đề phản đảo**, và hai câu ấy cùng nói một điều.
 
-Nhờ vậy ta cũng biết số $4$ trong truyện 12.1 thiếu cái gì. Một số không chia hết cho $4$ có thể thừa ra $2$, chẳng hạn số $6$. Bình phương của $6$ là $36=4\cdot9$, và ở góc chẳng còn thừa viên nào.
+Nhờ vậy ta cũng biết số $4$ trong truyện 12.1 thiếu cái gì. Một số không chia hết cho $4$ có thể thừa ra $2$, chẳng hạn $6=4+2$. Khi đó góc hình vuông có $2\cdot2=4$ viên, vừa đủ thêm một nhóm bốn. Vậy $36$ chia hết cho $4$, còn $6$ thì không.
 
 ## Đi xuôi, cho một người không có mặt ở đây
 
 Bây giờ Oliver thuộc lý do ấy đến mức chỉ cần một dòng để viết: *a = 2k + 1, bình phương = 4k² + 4k + 1, lẻ.* Cậu rất tự hào về dòng này. Người gác cổng đeo kính vào.
 
-Xin nói trước rằng người gác cổng chỉ đọc những gì có trên giấy. Ông không đọc điều ta định viết, và ông không đoán hộ. Khi có một chữ cái được giới thiệu đàng hoàng, ông đứng dậy cúi chào như đón khách. Khi một chữ cái tự bước vào mà không ai nói gì, ông ngồi yên nhìn cho tới lúc có người đỏ mặt.
+Người gác cổng chỉ đọc những gì có trên giấy, ông không đoán hộ điều ta định viết. Khi có một chữ cái được giới thiệu đàng hoàng, ông đứng dậy cúi chào như đón khách. Khi một chữ cái tự bước vào mà không ai nói gì, ông ngồi yên nhìn cho tới lúc có người đỏ mặt.
 
 | Oliver viết | Người gác cổng hỏi | Oliver viết lại |
 |---|---|---|
 | a = 2k + 1 | $a$ là ai, còn $k$ là ai? | Gọi $a$ là một số lẻ. Khi đó có một số tự nhiên $k$ sao cho $a=2k+1$ |
 | bình phương = 4k² + 4k + 1 | Bình phương của ai? | Vậy $a^2=4k^2+4k+1$ |
-| lẻ | Cái gì lẻ, và vì sao? | Số này là $2(2k^2+2k)+1$, hai lần một số tự nhiên cộng thêm một. Vậy $a^2$ là số lẻ |
+| lẻ | Cái gì lẻ, và vì sao? | Số này là $2(2k^2+2k)+1$, hai lần một số tự nhiên, rồi cộng thêm một. Vậy $a^2$ là số lẻ |
 
-Một dòng thành ra ba câu, và người gác cổng cúi chào hai lần. Lần thứ hai cũng cần như lần thứ nhất. Chưa biết $k$ là gì thì không ai nói được $2k+1$ là gì. Nếu $k$ bằng $\frac12$ thì $2k+1$ bằng $2$, mà $2$ thì không lẻ chút nào.
+Một dòng thành ra năm câu, và người gác cổng cúi chào hai lần. Lần thứ hai cũng cần như lần thứ nhất. Chưa biết $k$ là gì thì không ai nói được $2k+1$ là gì. Nếu $k$ bằng $\frac12$ thì $2k+1$ bằng $2$, mà $2$ thì không lẻ chút nào.
 
 ::: {.verse}
 **Chữ cái là khách**
 
-| Viết cho người ở nơi xa,
-|     Trong đầu ta nghĩ, người ta chẳng tường.
-| Chữ nào mới bước ra đường,
-|     Xin thưa tên họ, rồi nhường bước sau.
+| Chữ k đẩy cửa bước vào,
+|     Không thưa là số loại nào cho ông.
+| Ông ngồi lặng lẽ mà trông:
+|     Khách chưa rõ loại, ông không đứng mời.
 |
-| Đừng cho hai số chung nhau
-|     Một tên gọi, kẻo về sau lẫn hoài.
-| Bước nào khó, viết cho dài,
-|     Bước nào dễ thật, chẳng ai cần lời.
+| Cô thưa: "Số tự nhiên thôi."
+|     k bèn bỏ mũ mà ngồi xuống đây.
+| Khách sau hãy nhớ điều này:
+|     Chớ trùng tên với khách ngay trước mình.
 :::
 
-Lời khuyên về hai số chung một tên có nguyên do hẳn hoi. Ở cuối trang của Oliver có chỗ cả $a$ lẫn $b$ đều chẵn. Cậu biết chẵn nghĩa là gì, nên cậu viết $a=2k$, rồi viết tiếp $b=2k$. Người gác cổng cúi chào chữ $k$ thứ nhất. Đến chữ $k$ thứ hai, ông nhổm lên, dừng lại, rồi hỏi hình như ta đã gặp nhau rồi thì phải.
+Hai dòng cuối kể lại một tai nạn. Ở cuối trang của Oliver có chỗ cả $a$ lẫn $b$ đều chẵn. Cậu biết chẵn nghĩa là gì, nên cậu viết $a=2k$, rồi viết tiếp $b=2k$. Người gác cổng cúi chào chữ $k$ thứ nhất. Đến chữ $k$ thứ hai, ông nhổm lên, dừng lại, rồi hỏi hình như ta đã gặp nhau rồi thì phải.
 
 ![Hình 3. Một chữ cái cho hai số. Nếu a và b đều là 2k thì hai số ấy bằng nhau.](figs/03-vi.svg)
 
@@ -85,15 +85,15 @@ Ba người xem đến cả những chữ nhỏ. Viết thư cho cô cho dì, ta
 | chỉ cần chứng minh | Đổi đích đến | Vì sao tới đích mới thì cũng tới đích cũ? |
 | trái với | Khép lại thế giới đi mượn | Trái với dòng nào? |
 
-Trong bảng không có chữ *dễ*. Chữ ấy không có việc gì làm.
+Trong bảng không có chữ *dễ*.
 
 ![Hình 4. Giấy nháp và bản sạch. Lúc tìm thì bắt đầu từ đích. Lúc viết thì bắt đầu từ điều đã cho.](figs/04-vi.svg)
 
 ## Viết bao nhiêu thì đủ?
 
-Alice đã thấy một bước bị bỏ sót gây ra chuyện gì, nên cô quyết không bỏ sót điều gì nữa. Trang của cô dài $41$ dòng. Dòng 17 nói rằng $2\cdot2=4$ và giải thích vì sao. Dòng 23 nói rằng dòng 22 chính là dòng 21 đã bỏ ngoặc. Dòng nào cũng đúng. Người gác cổng kiểm tra từng dòng một, và tới cuối trang thì ông không nói được là vừa chứng minh xong điều gì. Đường đi vẫn nằm đâu đó trong trang giấy, như chiếc chìa khóa trong đống rơm.
+Alice đã thấy một bước bị bỏ sót gây ra chuyện gì, nên cô quyết không bỏ sót điều gì nữa. Trang của cô dài $41$ dòng. Dòng 17 nói rằng $2\cdot2=4$ và giải thích vì sao. Dòng 23 nói rằng dòng 22 chính là dòng 21 đã bỏ ngoặc. Dòng nào cũng đúng. Người gác cổng kiểm tra từng dòng một, và tới cuối trang thì ông không nói được là vừa chứng minh xong điều gì. Đường đi vẫn nằm đâu đó trong trang giấy.
 
-Vậy có thể hỏng ở cả hai phía. Viết ít quá thì người đọc phải làm thay việc của người viết. Viết nhiều quá thì người đọc chỉ thấy sỏi mà không thấy đường. Thước đo ở đây là người đọc: một người biết những điều ta đã biết, chịu khó, nhưng không nhìn được vào đầu ta. **Mỗi bước nên vừa đủ để người đọc ấy kiểm tra trong vài giây.** Khi đó $2\cdot2=4$ chẳng cần một dòng nào, còn "$a^2$ chẵn nên $a$ chẵn" thì một dòng không đủ.
+Vậy có thể hỏng ở cả hai phía. Viết ít quá thì người đọc phải làm thay việc của người viết. Viết nhiều quá thì người đọc lạc mất đường. Thước đo ở đây là người đọc: một người biết những điều ta đã biết, chịu khó, nhưng không nhìn được vào đầu ta. **Mỗi bước nên vừa đủ để người đọc ấy kiểm tra trong vài giây.** Khi đó $2\cdot2=4$ chẳng cần một dòng nào, còn "$a^2$ chẵn nên $a$ chẵn" thì một dòng không đủ.
 
 Bước nào cần một chứng minh nho nhỏ của riêng mình thì được một chỗ riêng. Ta viết bước ấy ra trước, có khẳng định hẳn hoi, về sau chỉ cần gọi tên. Khẳng định nhỏ như thế gọi là **bổ đề**. Bổ đề ở đây được dùng hai lần, một lần cho $a$, một lần cho $b$, nên trong bổ đề ta viết một chữ thứ ba là $n$, thay được cho cả hai.
 
@@ -103,11 +103,11 @@ Bước nào cần một chứng minh nho nhỏ của riêng mình thì được
 
 > **Bổ đề.** Cho $n$ là một số tự nhiên. Nếu $n^2$ chẵn thì $n$ chẵn.
 >
-> *Chứng minh.* Ta chỉ ra rằng số lẻ có bình phương lẻ. Gọi $n$ là một số lẻ. Khi đó có một số tự nhiên $k$ sao cho $n=2k+1$. Vậy $n^2=4k^2+4k+1=2(2k^2+2k)+1$, và đây là số lẻ. Do đó, nếu $n^2$ chẵn thì $n$ không lẻ, tức là $n$ chẵn.
+> *Chứng minh.* Ta chỉ ra rằng số lẻ có bình phương lẻ. Giả sử $n$ lẻ. Khi đó có một số tự nhiên $k$ sao cho $n=2k+1$. Vậy $n^2=4k^2+4k+1=2(2k^2+2k)+1$, và đây là số lẻ. Do đó, nếu $n^2$ chẵn thì $n$ không lẻ, tức là $n$ chẵn.
 >
 > **Khẳng định.** Không phân số nào có bình phương bằng $2$.
 >
-> *Chứng minh.* Ta dùng phản chứng. Giả sử có một phân số mà bình phương bằng $2$. Viết phân số ấy ở dạng tối giản là $\frac ab$, với $a$ và $b$ là số tự nhiên, $b$ khác $0$. Khi đó $a^2=2b^2$. Vậy $a^2$ chẵn, và theo bổ đề thì $a$ chẵn. Vậy có một số tự nhiên $c$ sao cho $a=2c$. Thay vào, ta được $4c^2=2b^2$, suy ra $b^2=2c^2$. Vậy $b^2$ chẵn, và theo bổ đề thì $b$ chẵn. Như thế $2$ là ước chung của $a$ và $b$. Điều này trái với việc $\frac ab$ tối giản. Vậy không phân số nào có bình phương bằng $2$.
+> *Chứng minh.* Ta dùng phản chứng. Giả sử có một phân số mà bình phương bằng $2$. Nếu phân số ấy có dấu trừ thì ta bỏ dấu trừ đi, vì bình phương vẫn thế. Viết phân số này ở dạng tối giản là $\frac ab$, với $a$ và $b$ là số tự nhiên, $b$ khác $0$. Khi đó $a^2=2b^2$. Vậy $a^2$ chẵn, và theo bổ đề thì $a$ chẵn. Vậy có một số tự nhiên $c$ sao cho $a=2c$. Thay vào, ta được $4c^2=2b^2$, suy ra $b^2=2c^2$. Vậy $b^2$ chẵn, và theo bổ đề thì $b$ chẵn. Như thế $2$ là ước chung của $a$ và $b$. Điều này trái với việc $\frac ab$ tối giản. Vậy không phân số nào có bình phương bằng $2$.
 
 ## Con đường đã đi
 
@@ -141,7 +141,7 @@ Cách đọc các ký hiệu: $\mathbb N$ là tập hợp các số tự nhiên 
 | Giới thiệu từng chữ cái | Người gác cổng đứng dậy cúi chào | Người đọc biết đang nói về cái gì |
 | Một chữ cái, một thứ | Hai vị khách chung một tên | Hai số không vô tình thành bằng nhau |
 | Viết vừa đủ | Trang giấy 41 dòng không thấy đường | Người đọc kiểm tra được từng bước mà vẫn thấy cả con đường |
-| Bổ đề | Tấm ván có chỗ riêng | Nêu lý do một lần, dùng nhiều lần |
+| Bổ đề | Trang giấy nhỏ đặt cạnh trang giấy lớn | Nêu lý do một lần, dùng nhiều lần |
 | Lẻ nhân lẻ là lẻ | Viên sỏi ở góc | Lý do còn thiếu của dòng 6 |
 
 ## Thử nghĩ xem
