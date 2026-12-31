@@ -5,9 +5,9 @@ quote: "Have you read it? Yes. And did you like it?"
 by: "Loxenn at the small window. The second question is still waiting there"
 ---
 
-The small window was as large as a hymn book, and on Sunday morning there was light behind it. Through the grille one saw two grey sleeves, a lamp and a stamp. These belonged to the clerk. Whatever one pushed through the slot was read line by line, and then came a "yes" or a "no". Nobody had ever got a third word out of him.
+The small window had an iron grille, and on Sunday morning there was light behind it. One saw two grey sleeves, a lamp and a stamp. These belonged to the clerk. Whatever one pushed through the slot was read line by line, and then came a "yes" or a "no". Nobody had ever got a third word out of him.
 
-All rules of the cloakroom had to pass this window before the evening. Loxenn had kept them in his head for fifty years, and this was his last day. Oliver began with the safest one. The umbrella of ticket $n$ hangs on hook $2n$, so no two umbrellas share a hook. He pushed a hundred tickets through the slot, each with the number of its hook, and no hook came twice.
+All rules of the cloakroom had to pass this window before the evening. Until now Loxenn had kept them in his head, and this was his last day. Oliver began with the safest one. The umbrella of ticket $n$ hangs on hook $2n$, so no two umbrellas share a hook. He pushed a hundred tickets through the slot, each with the number of its hook, and no hook came twice.
 
 The clerk read all of them, laid the last one down and said "no". What was wrong with the tickets?
 
@@ -31,10 +31,10 @@ They show that among the first hundred umbrellas no two share a hook. If the rul
 | The clerk read each ticket. The foyer stood still.
 | He put down the last and said "no".
 
-| He found not a fault in the whole of the stack,
+| Each ticket was right, and no fault had he found,
 | but "all" has a much longer tail:
-| the hundred-and-first stood behind at the back,
-| with more than would fit on the rail.
+| for one hundred one he was given no ground,
+| nor for those that come next on the rail.
 :::
 
 What the clerk wants is a **proof**, a text in which each line has its reason in the lines before it or in something that is given. To check such a text one needs patience and no opinion at all, and so a computer can do it. A program of this kind is called a **proof assistant**. The one in this section is called Lean, and the clerk is our picture of it. You need no computer to read on.
@@ -50,7 +50,7 @@ def double : ℕ → ℕ := fun n => 2 * n
 
 The first line gives the rule a name, `double`. After the colon stands its **type**. Here `ℕ → ℕ` says that a natural number goes in and a natural number comes out. These are the domain and the codomain of section 5.1, and Lean wants them for each function. Then comes the rule itself: `fun n => 2 * n` is read "$n$ goes to $2n$".
 
-The two lines with `#eval` ask for a value. Lean writes `double 7` without brackets. What stands behind the two dashes is a note for people, here the result. In the last line a rule has no name at all. It squares its number, and for 7 this gives 49.
+The two lines with `#eval` are not proofs. They ask Lean to calculate a value, and the clerk has nothing to do with it. Lean writes `double 7` without brackets. What stands behind the two dashes is a note for people, here the result. In the last line a rule has no name at all. It squares its number, and for 7 this gives 49.
 
 ![Figure 2. A function with its type. The type says what may go in and what will come out.](figs/02-en.svg)
 
@@ -60,7 +60,9 @@ How can one speak about all numbers in a few lines? Loxenn knew a case. Long ago
 
 ![Figure 3. Two names in the list, one hook. If no hook is shared, then both names belong to one guest.](figs/03-en.svg)
 
-This gives the sentence that the clerk needs. "No hook is shared" means: whenever two names $a$ and $b$ have the same hook, they are two names for the same thing. One need not know which thing, and so the sentence speaks of all things together. In section 5.4 such a function was called injective, and Lean writes it so:
+This gives the sentence that the clerk needs. "No hook is shared" means: whenever two names $a$ and $b$ have the same hook, they are two names for the same thing. One need not know which thing, and so the sentence speaks of all things together. In section 5.4 such a function was called injective.
+
+Lean needs a few signs to write this down. `∀` says "for all", and `∃` says "there is". An arrow between two statements says "if, then", and `∧` says "and". The letters `α` and `β` stand for the domain and the codomain. As a number has the type `ℕ`, so a statement has the type `Prop`. In Lean's library the three words of section 5.4 look like this, a little simplified:
 
 ```lean
 def Function.Injective (f : α → β) : Prop :=
@@ -73,13 +75,13 @@ def Function.Bijective (f : α → β) : Prop :=
   Function.Injective f ∧ Function.Surjective f
 ```
 
-Read the second line aloud: for all $a_1$ and $a_2$, if $f(a_1)=f(a_2)$, then $a_1=a_2$. The sign `∀` says "for all", and an arrow between two statements says "if, then". In the next definition `∃` says "there is": for each hook $b$ there is something that hangs on it, so no hook is empty. The third one joins both with `∧`, which says "and". The letters `α` and `β` stand for the domain and the codomain, and `Prop` is the type of statements. So `Function.Injective f` is a sentence about $f$. It can be true or false, and one can try to prove it.
+Read the second line aloud: for all $a_1$ and $a_2$, if $f(a_1)=f(a_2)$, then $a_1=a_2$. No hook is shared. The next definition says: for each hook $b$ there is something that hangs on it, so no hook is empty. The third one asks for both. We shall need only the first.
 
 ## Three lines at the window
 
 Oliver went back with two names in place of a hundred tickets. He had written: "Let $a$ and $b$ be tickets with the same umbrella hook. So $a$ and $b$ are the same ticket."
 
-It was "no" again. But this time the fault has an address. It sits in the word "so". The second sentence is the very thing that he had to show, and he had given no reason for it. He had not even used how the hooks are found.
+It was "no" again, and this time because of the word "so". The second sentence is what he had to show, and he had given no reason for it. He had not even used how the hooks are found.
 
 If the hooks are the same, then $2a=2b$. If $a$ were smaller than $b$, then $2a$ would be smaller than $2b$. If $a$ were larger, then $2a$ would be larger. Neither is the case, so $a=b$. In Lean this becomes:
 
@@ -94,18 +96,18 @@ example : Function.Injective double := by
 |---|---|---|
 | `example ... := by` | This is the claim, and now come the steps | The umbrella rule is injective |
 | `intro a b h` | Let $a$ and $b$ be two names. The note `h` says that they have the same hook | $a=b$ |
-| `have h2 ... := h` | Written out, the note `h` says $2a=2b$ | $a=b$ |
+| `have h2 ... := h` | By its definition `double a` is $2a$. So the note `h` is already the reason for $2a=2b$ | $a=b$ |
 | `omega` | The rest is calculation | nothing |
 
 The word `omega` calls a helper inside Lean. It decides questions about whole numbers in which the unknown numbers are only added, compared or multiplied by fixed numbers. This is one of them.
 
 The clerk said "yes", in the same voice as before.
 
-![Figure 4. What rests on what. The claim at the top stands on the calculation, and the calculation stands on the note h.](figs/04-en.svg)
+![Figure 4. The claim, and below it the three lines of the proof. Each line uses only what stands above it.](figs/04-en.svg)
 
 ## Backwards from the goal
 
-Alice had a rule made of two steps. Each guest gets a ticket, and no two guests get the same one. Each ticket gets an umbrella hook, and no two tickets get the same one. So no two guests should share a hook. She did not know how to begin, and therefore she began at the end.
+Alice had a rule made of two steps. The first step $f$ gives each guest a ticket, and no two guests get the same one. The second step $g$ gives each ticket an umbrella hook, and no two tickets get the same one. So no two guests should share a hook. She did not know how to begin, and therefore she began at the end.
 
 Let $a$ and $b$ be two names for guests with the same hook. She has to show that they are the same guest. What would be enough for this? The same ticket. And what would be enough for the same ticket? The same hook, and this is given.
 
@@ -116,7 +118,7 @@ Let $a$ and $b$ be two names for guests with the same hook. She has to show that
 | `apply hg` | The second step shares no hook, so the same hook is enough | the same hook |
 | `exact h` | This is exactly the note `h` | nothing |
 
-Here `hf` and `hg` are the two facts that are given: neither step gives one value twice. One may walk backwards like this, because each step says "it is enough". It would be worthless to ask what follows from the goal. The same guest has the same ticket, that is true, but it does not help to show that it is one guest.
+Here `hf` and `hg` are the two given facts: $f$ is injective, and $g$ is injective. With `apply` one uses a known fact, and with `exact` one hands in just what is asked for. One may walk backwards like this, because each step says "it is enough". It would be worthless to ask what follows from the goal. The same guest has the same ticket, that is true, but it does not help to show that it is one guest.
 
 ![Figure 5. Above, the way of a guest to the hook. Below, the way of the proof, from the goal back to what is given.](figs/05-en.svg)
 
@@ -128,9 +130,9 @@ Loxenn looked at the rail and pointed to hook 7. No umbrella belongs there, beca
 
 ![Figure 6. The sentence that Oliver wrote and the sentence that he meant. Only the first one is true.](figs/06-en.svg)
 
-A second trap is of the same sort. In Lean each function must have a value for each input. So on the natural numbers Lean answers `2 - 5` with `0`. Whoever thinks of the subtraction of school can prove something true about another subtraction.
+A second trap is of the same sort. In Lean each function must have a value for each input. So on the natural numbers Lean answers `2 - 5` with `0`. Whoever thinks of the subtraction of school may prove a true sentence, but it is about another subtraction.
 
-So the work is divided. The clerk reads each line, does not get tired and lets no empty "so" pass. If he says "yes" to a proof of three hundred pages, then the reader has to read the claim and the definitions in it, and need not search each page for a hole. But a person must find the claim and the reasons, and a person must judge if the claim says what was meant. For this one reads it aloud, slowly, before one pushes it through the slot.
+So the work is divided. The clerk checks each line. If he says "yes" to a proof of three hundred pages, then the reader has to read the claim and the definitions in it, and need not search each page for a hole. But a person must find the claim and the reasons, and a person must judge if the claim says what was meant. For this one reads it aloud, slowly, before one pushes it through the slot.
 
 ## The road so far
 
@@ -144,13 +146,13 @@ So the work is divided. The clerk reads each line, does not get tired and lets n
 | then strike a name out of the book:
 | two names, one guest. It's done.
 
-| And when you cannot find the way,
-| begin with where it ends.
-| Ask what would be enough, and say
-| on what that step depends.
+| And if the start is hard to see,
+| stand at the goal instead.
+| "What is enough?" will be the key
+| and show the step ahead.
 :::
 
-By evening all rules had passed. The clerk put his stamp into its box and closed the shutter without a word, since neither of his two words means "goodbye". Then Loxenn hung three coats on a small rail with three hooks and gave it to Oliver. On his last evening, he said, he would like to see one fault and no more: one shared hook without an empty one, or one empty hook without a shared one. Can Oliver do him this favour?
+By evening all rules had passed. The clerk put his stamp into its box and closed the shutter without a word. Then Loxenn hung three coats on a small rail with three hooks and gave it to Oliver. On his last evening, he said, he would like to see one fault and no more: one shared hook without an empty one, or one empty hook without a shared one. Can Oliver do him this favour?
 
 ## The mathematical secret
 
@@ -188,7 +190,7 @@ The box writes the proof of the composite forwards, from the given hook to the g
 
 ## History notes
 
-**Nearly four times as long.** In 1973 the Dutch mathematician N. G. de Bruijn described Automath, a language for mathematics so exact that a computer can check it. A whole textbook was translated into it, Landau's *Grundlagen der Analysis*, which builds the numbers from the beginning. De Bruijn saw that such a text gets longer than the book by a factor that stays about the same: "it does not increase if we go further in the book." Later Freek Wiedijk compressed both texts of Landau's book on a computer and compared them. The one for the machine was 3.7 times as long.
+**Nearly four times as long.** From 1968 on the Dutch mathematician N. G. de Bruijn worked on Automath, a language for mathematics so exact that a computer can check it. A whole textbook was translated into it, Landau's *Grundlagen der Analysis*, which builds the numbers from the beginning. De Bruijn saw that such a text gets longer than the book by a factor that stays about the same: "it does not increase if we go further in the book." Later Freek Wiedijk compressed both texts of Landau's book on a computer and compared them. The one for the machine was 3.7 times as long.
 
 *Source: Freek Wiedijk, "The de Bruijn factor", Radboud University Nijmegen. MacTutor, "Nicolaas de Bruijn".*
 

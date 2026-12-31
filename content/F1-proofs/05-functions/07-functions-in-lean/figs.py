@@ -12,8 +12,7 @@ from cloak import BRASS, RED, TAG, coat, rail, umbrella  # noqa: E402
 GOOD = '#3f7d5a'
 TEXT = {
     'en': dict(no='no', yes='yes', into='goes in', out='comes out', number='a natural number', type='type: ℕ → ℕ', names=['Mr a', 'Mr b'], list='the list',
-               so='If no hook is shared:', one='one guest, two names', claim='No two umbrellas share a hook.', same='a and b are the same ticket: a = b',
-               calc='If 2a = 2b, then a = b.', note='h: a and b have the same hook, so 2a = 2b', tools=['intro', 'omega', 'have'],
+               so='If no hook is shared:', one='one guest, two names', claim='No two umbrellas share a hook.', note='h: a and b have the same hook.',
                way=['guest', 'ticket', 'hook'], steps=['first step f', 'second step g'], goal=['same guest', 'same ticket', 'same hook'], enough='enough:', mark=['goal', 'given: h'],
                wrote='"For each umbrella there is a hook."', meant='"For each hook there is an umbrella."',
                road=[('Examples', 'a hundred are not all'), ('Language', 'a rule and its type'), ('Two names', 'one hook, one ticket'), ('Proof', 'each line has a reason'),
@@ -21,21 +20,20 @@ TEXT = {
                titles=['Oliver stands before a small window with a grille. Behind it are two grey sleeves, a lamp and a stamp, in front of it a stack of tickets. On a sign stands "no"',
                        'A box with the rule n goes to 2n. The number 7 goes in, the number 14 comes out. On the box is a tag with the type',
                        'A list with the names a and b. Two arrows lead to one coat on hook 12, and beside it stands one gentleman',
-                       'Four blocks on each other. At the bottom is the note h, above it the calculation, then a = b, and on top the claim',
+                       'Four boxes from top to bottom, joined by arrows: the claim, the note h, the equation 2a = 2b, and at the end a = b',
                        'Above, two arrows from guest to ticket to hook. Below, two arrows back from the same guest to the same ticket and to the same hook',
                        'On the left, three umbrellas each have an arrow to a hook. On the right, seven hooks ask for an umbrella, and those with an odd number find none',
                        'Six steps: examples, language, two names, proof, backwards, meaning']),
-    'vi': dict(no='không', yes='đúng', into='đưa vào', out='nhận ra', number='một số tự nhiên', type='kiểu: ℕ → ℕ', names=['ông a', 'ông b'], list='danh sách',
-               so='Nếu không có móc chung:', one='một khách, hai tên', claim='Không có hai chiếc ô nào chung móc.', same='a và b là cùng một vé: a = b',
-               calc='Nếu 2a = 2b thì a = b.', note='h: a và b có cùng một móc, nên 2a = 2b', tools=['intro', 'omega', 'have'],
+    'vi': dict(no='không', yes='đúng', into='đưa vào', out='cho ra', number='một số tự nhiên', type='kiểu: ℕ → ℕ', names=['ông a', 'ông b'], list='danh sách',
+               so='Nếu không có móc chung:', one='một khách, hai tên', claim='Không có hai chiếc ô nào chung móc.', note='h: a và b có cùng một móc.',
                way=['khách', 'vé', 'móc'], steps=['bước thứ nhất f', 'bước thứ hai g'], goal=['cùng một khách', 'cùng một vé', 'cùng một móc'], enough='chỉ cần:', mark=['đích', 'đã cho: h'],
                wrote='"Mỗi chiếc ô đều có một cái móc."', meant='"Mỗi cái móc đều có một chiếc ô."',
-               road=[('Ví dụ', 'một trăm chưa phải là tất cả'), ('Ngôn ngữ', 'quy tắc và kiểu'), ('Hai cái tên', 'cùng móc thì cùng vé'), ('Chứng minh', 'dòng nào cũng có lý do'),
-                     ('Đi lùi', 'cần gì là đủ?'), ('Ý định', 'con người phải tự xét')],
+               road=[('Ví dụ', 'một trăm chưa là tất cả'), ('Ngôn ngữ', 'quy tắc và kiểu'), ('Hai cái tên', 'cùng móc thì cùng vé'), ('Chứng minh', 'dòng nào cũng có lý do'),
+                     ('Đi lùi', 'biết điều gì thì đủ?'), ('Ý định', 'con người phải tự xét')],
                titles=['Oliver đứng trước ô cửa nhỏ có song sắt. Bên trong có hai ống tay áo xám, một ngọn đèn và một con dấu, phía trước là một chồng vé. Trên tấm biển có chữ "không"',
                        'Một chiếc hộp có quy tắc n ứng với 2n. Số 7 đi vào, số 14 đi ra. Trên hộp có tấm biển ghi kiểu',
                        'Danh sách có hai tên a và b. Hai mũi tên cùng dẫn đến một chiếc áo ở móc 12, bên cạnh là một vị khách',
-                       'Bốn khối chồng lên nhau. Dưới cùng là tờ giấy h, trên đó là phép tính, rồi a = b, và trên cùng là điều khẳng định',
+                       'Bốn khung từ trên xuống dưới, nối bằng mũi tên: điều khẳng định, tờ giấy h, đẳng thức 2a = 2b, và cuối cùng là a = b',
                        'Ở trên, hai mũi tên từ khách đến vé đến móc. Ở dưới, hai mũi tên lùi từ cùng một khách đến cùng một vé đến cùng một móc',
                        'Bên trái, ba chiếc ô đều có mũi tên đến một cái móc. Bên phải, bảy cái móc đi tìm ô, và các móc số lẻ không tìm được',
                        'Sáu bước: ví dụ, ngôn ngữ, hai cái tên, chứng minh, đi lùi, ý định']),
@@ -112,23 +110,24 @@ def twice(t):
     coat(s, 340, 88, RED)
     s.arrow(182, 94, 296, 118, BLUE, 2.6)
     s.arrow(182, 162, 296, 142, BLUE, 2.6)
-    s.text(500, 98, t['so'], GREY)
+    s.text(486, 98, t['so'], GREY)
     s.arrow(420, 130, 560, 130, INK, 2.5)
-    s.add(kit.person(('edmund', dict(coat='#3a4a6b', hair='#8a8f96')), 630, 214, 1.25, -1, -50))
+    s.add(kit.person('dealer', 630, 214, 1.25, -1, -50))
     s.text(590, 246, t['one'], bold=True)
     return s
 
 
 def tower(t):
-    s = Sheet(700, 316)
-    rows = [(150, 400, t['claim'], 'example', TAG), (130, 440, t['same'], t['tools'][0], '#ffffff'), (110, 480, t['calc'], t['tools'][1], '#ffffff'),
-            (90, 520, t['note'], t['tools'][2], SAND)]
-    for i, (x, w, words, tool, fill) in enumerate(rows):
-        y = 16 + 74 * i
-        s.rect(x, y, w, 66, fill, BRASS if i in (0, 3) else INK, 2, 8)
-        s.text(x + 14, y + 22, tool, BLUE, 'start', 14, True)
-        s.text(x + w / 2, y + 44, words, bold=i == 0)
-        s.path(f'M{x + w - 28} {y + 33}l7 8l12 -16', 'none', GOOD, 3.5)
+    s = Sheet(700, 300)
+    rows = [(t['claim'], 'example', TAG), (t['note'], 'intro', '#ffffff'), ('2a = 2b', 'have', '#ffffff'), ('a = b', 'omega', SAND)]
+    for i, (words, tool, fill) in enumerate(rows):
+        y = 10 + 74 * i
+        s.text(112, y + 29, tool, BLUE, 'end', bold=True)
+        s.rect(130, y, 440, 46, fill, BRASS if i == 0 else GOOD if i == 3 else INK, 2, 8)
+        s.text(350, y + 29, words, bold=i in (0, 3))
+        if i:
+            s.arrow(350, y - 26, 350, y - 4, INK, 2.2)
+    s.path('M588 254l8 10l16 -22', 'none', GOOD, 4)
     return s
 
 
@@ -143,10 +142,10 @@ def back(t):
         s.text((xs[i] + xs[i + 1]) / 2, 28, word, GREY)
     s.line(30, 118, 670, 118, PALE, 1.6)
     for i, (x, word) in enumerate(zip(xs, t['goal'], strict=True)):
-        s.rect(x - 72, 172, 144, 46, '#ffffff', (ORANGE, INK, GOOD)[i], 2.4, 10)
+        s.rect(x - 80, 172, 160, 46, '#ffffff', (ORANGE, INK, GOOD)[i], 2.4, 10)
         s.text(x, 201, word, bold=True)
     for i in (0, 1):
-        s.arrow(xs[i] + 78, 195, xs[i + 1] - 78, 195, ORANGE, 2.6)
+        s.arrow(xs[i] + 85, 195, xs[i + 1] - 85, 195, ORANGE, 2.6)
         s.text((xs[i] + xs[i + 1]) / 2, 158, t['enough'], ORANGE)
         s.text((xs[i] + xs[i + 1]) / 2, 234, ('apply hf', 'apply hg')[i], BLUE, size=14)
     s.text(xs[0], 246, t['mark'][0], ORANGE, bold=True)
