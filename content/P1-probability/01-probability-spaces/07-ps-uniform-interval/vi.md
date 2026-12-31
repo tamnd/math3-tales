@@ -1,260 +1,159 @@
 ---
 title: Một khoảnh khắc không nặng gì
+form: 2
+quote: "Phòng này nhìn ra cảnh rất đẹp. Chúng tôi nghe cửa sổ kể thế."
+by: "Tấm thẻ trên cửa căn phòng tốt nhất của khách sạn ông Bodmur"
 ---
 
-::: sofar
-**Chuyện đã qua.** Khách sạn có một chiếc chìa cho mỗi con số, và trên mỗi chìa treo một túi cát: một nửa, một phần sáu, một phần mười hai, một phần hai mươi, cứ thế. Tất cả gộp lại nặng bằng một. Vậy là Bodmur lại được phát chìa, và ngay cả phòng 412 cũng sẽ có ngày có khách. Nhưng Chủ nhật ông mới rút thăm, khi ấm nước hát. Ai nói trước được nó hát vào khoảnh khắc nào thì được căn phòng nhìn ra cảnh đẹp. Ba mươi năm nay chưa ai làm được. Bây giờ là Chủ nhật, tám giờ kém năm.
+Khách sạn của ông Bodmur có một căn phòng nhìn ra cảnh đẹp, và suốt ba mươi năm nay giường trong đó ngày nào cũng thay khăn mới mà chưa có ai nằm. Căn phòng ấy là giải thưởng. Tối nào cái ấm trong bếp cũng reo đúng một lần, vào một lúc nào đó giữa tám giờ và chín giờ, trước tiếng cồng. Ai ghi trước vào tấm thẻ rằng ấm sẽ reo vào khoảnh khắc nào, và ghi đúng y như thế, thì được dọn vào ở.
+
+Khách trọ mê trò này lắm. Thẻ bỏ vào một lọ mứt cạnh bếp lò. Đến chín giờ ông Bodmur lấy ra đọc, buồn bã lắc đầu rồi đưa cho cô đầu bếp nhóm lửa.
+
+"Ba mươi năm thì cũng phải có người gặp may chứ ạ," cậu Oliver nói.
+
+Ông Bodmur cho rằng chuyện này không liên quan đến may rủi. Còn liên quan đến cái gì thì ông chịu.
+
+## Một giờ trên dải ruy băng
+
+Nếu lập tờ khai cho tối nay thì mỗi khoảnh khắc giữa tám giờ và chín giờ là một kết quả. Alice lấy một dải ruy băng dài $1$, ghi *tám giờ* ở đầu bên trái, *chín giờ* ở đầu bên phải, vậy là cái ấm có cả một dải ruy băng để reo. Tiếp theo phải có lý do cho các phần nặng. Cô hỏi khắp bếp, và chưa ai từng thấy cái ấm chuộng phần nào của giờ ấy hơn phần khác. Thế là cô viết ra điều mình giả sử: *hai quãng dài bằng nhau thì có xác suất bằng nhau.*
+
+Một câu ấy làm gần hết mọi việc. Hãy cắt dải ruy băng thành sáu mươi quãng bằng nhau, mỗi quãng một phút. Chúng xung khắc từng đôi, chúng lấp đầy cả giờ, và chúng như nhau, vậy mỗi quãng có xác suất $\tfrac1{60}$. Mười bảy quãng thì được $\tfrac{17}{60}$. Quãng nào có độ dài là phân số cũng tính được như vậy. Còn nếu độ dài không phải là phân số, chẳng hạn $\sqrt{0{,}5}$? Số này nằm giữa $0{,}707$ và $0{,}708$. Vậy quãng ấy chứa một quãng có xác suất $0{,}707$ và nằm gọn trong một quãng có xác suất $0{,}708$. Ta lấy những phân số sát hơn nữa, muốn kẹp chặt đến đâu cũng được. Chỉ một số lọt qua, và đó là chính độ dài. **Xác suất của một quãng là độ dài của nó.**
+
+Oliver đem ra dùng ngay. Tối nay cậu phải bưng đĩa, nên sẽ có mặt trong bếp từ $8$ giờ $06$ đến $8$ giờ $18$, từ $8$ giờ $33$ đến $8$ giờ $36$ và từ $8$ giờ $48$ đến $8$ giờ $57$. Xác suất để chính tai cậu nghe ấm reo là bao nhiêu? Ba lần vào bếp không chồng lên nhau nên cứ việc cộng: $12+3+9$ phút, tất cả là $24$ phút trong $60$ phút. Xác suất là $0{,}4$.
+
+![Hình 1. Một giờ vẽ thành dải ruy băng. Oliver có mặt trong bếp ở những quãng màu xanh, gộp lại dài 0,4.](figs/01-vi.svg)
+
+## Những tấm thẻ trong lọ mứt
+
+Bà khách phòng $19$ lần nào cũng ghi *8 giờ 23*. Nếu bà muốn nói cả phút ấy thì tấm thẻ không tệ chút nào. Cứ khoảng sáu mươi tối thì trúng một tối, và trong ba mươi năm bà đã được ngủ giường đẹp nhiều lần. Nhưng luật chơi ghi là *đúng y như thế*. Càng hiểu mấy chữ này cho nghiêm thì bà còn lại gì?
+
+| Tấm thẻ muốn nói | Dài bao nhiêu | Xác suất |
+|---|---|---:|
+| lúc nào đó trong phút 8 giờ 23 | một phút | 1/60 |
+| lúc nào đó trong giây đầu của phút ấy | một giây | 1/3600 |
+| trong một phần nghìn đầu của giây ấy | một phần nghìn giây | 1/3 600 000 |
+| đúng khoảnh khắc 8 giờ 23 | 0 | 0 |
+
+Khoảnh khắc ấy nằm trong mọi quãng ở các hàng trên. Vậy xác suất của nó nhỏ hơn $\tfrac1{60}$, nhỏ hơn $\tfrac1{3600}$, nhỏ hơn độ dài của bất kỳ quãng nào vẽ quanh nó. Chỉ có $0$ mới nhỏ đến thế. Mà lỗi không phải của riêng $8$ giờ $23$. Khoảnh khắc nào trong giờ ấy cũng có xác suất $0$.
+
+![Hình 2. Bốn lần nhìn cùng một khoảnh khắc, lần sau gần gấp mười lần trước. Quãng ở quanh lúc nào cũng có độ dài, còn khoảnh khắc thì không bao giờ.](figs/02-vi.svg)
+
+Ai tính ngăn nắp sẽ thấy nhẹ cả người. Tám giờ rưỡi thuộc nửa giờ đầu hay nửa giờ sau? Để bên nào cũng được. Hai đầu của một quãng chẳng nặng gì.
+
+Oliver đã gặp chuyện này rồi, hồi nói về những đêm tung đồng xu của người gác cổng. Xác suất $0$ không cấm điều gì xảy ra. Ấm *sẽ* reo, và lúc ấy có một việc xảy ra mà xác suất của nó là $0$. Nhưng cậu sực nhớ tới tấm bảng treo chìa khóa, và cậu nhíu mày. Tấm bảng mà chìa nào cũng nặng $0$ thì cả bảng nặng $0$. Vậy một giờ mà khoảnh khắc nào cũng nặng $0$, sao cả giờ lại không nặng $0$?
+
+"Vì có treo hết lên bảng được đâu," Alice nói chậm rãi. Điều luật thứ ba cộng dọc theo một *danh sách*. Giả sử có người ghi được mọi khoảnh khắc trong giờ ấy thành danh sách, thứ nhất, thứ nhì, thứ ba, thì điều luật sẽ nói đúng: $0+0+0+\cdots=0$, và cái ấm sẽ không reo. Nhưng ấm có reo. Vậy không có danh sách nào như thế cả. Các khoảnh khắc nhiều quá, giống như những đêm không xếp nổi vào cuốn sổ của ông Bodmur, và điều luật thứ ba không hứa gì về những tập hợp không xếp được thành danh sách.
+
+## Mọi tấm thẻ có thể viết
+
+Nếu là tại có quá nhiều khoảnh khắc, thì thử lấy một đám thật đông mà vẫn xếp được thành danh sách xem sao? Oliver chọn mọi khoảnh khắc là phân số của một giờ: một nửa, các phần ba, các phần tư, $\tfrac{17}{60}$ và tiếp tục như vậy. Chúng ở khắp nơi. Trong quãng nào cũng có vô số phân số, dù quãng ấy ngắn hơn một cái chớp mắt. Trông như chúng phủ kín dải ruy băng, và cậu đoán chúng nặng ít nhất một nửa, có khi nặng bằng cả giờ.
+
+![Hình 3. Mọi phân số có mẫu số đến 12, mẫu số càng nhỏ thì vạch càng cao. Thêm mỗi mẫu số, dải ruy băng lại đông hơn.](figs/03-vi.svg)
+
+Nhưng ta ghi được chúng lần lượt, theo mẫu số trước, theo độ lớn sau, cái nào có rồi thì bỏ qua. Không phân số nào bị sót: $\tfrac{17}{60}$ sẽ có mặt khi đến lượt mẫu số $60$.
+
+| Vị trí trong danh sách | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Phần của một giờ | 0 | 1/2 | 1/3 | 2/3 | 1/4 | 3/4 | 1/5 |
+| Trên đồng hồ | 8.00 | 8.30 | 8.20 | 8.40 | 8.15 | 8.45 | 8.12 |
+| Xác suất | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+Đã có danh sách thì điều luật thứ ba lên tiếng, và nó nói $0$. Tất cả các phân số gộp lại chẳng nặng gì. Có mặt ở khắp nơi là một chuyện, có độ dài là chuyện khác. Hầu chắc chắn ấm reo vào một khoảnh khắc không phải là phân số nào của giờ ấy.
+
+Ông Bodmur ngồi phịch xuống thùng than. Khách thì viết được gì lên thẻ? Viết giờ, phút, giây, có khi thêm vài chữ số đằng sau, rồi thế nào cũng đến lúc phải nộp thẻ. Số ấy bao giờ cũng là một phân số của một giờ. Vậy bà khách phòng $19$ có xác suất $0$, và ai cũng thế. Chưa hết: giả sử mọi vị khách trong khách sạn vô hạn của ông đều nộp thẻ, phòng $1$, phòng $2$, phòng $3$ và cứ thế, và cả khách sạn chỉ cần trúng *một* tấm thôi, thì xác suất ấy vẫn là $0$.
+
+"Ba mươi năm nay," ông nói, "tôi thay khăn trải giường cho một tập hợp có độ dài bằng không."
+
+::: {.verse}
+**Hỏi chuyện cái ấm**
+
+| *Ấm ơi, mấy phút thì reo?*
+| *Quãng dài thì nói được theo từng phần.*
+| *Còn như một chấm đem cân,*
+| *Nhẹ như chẳng có, trăm lần như không.*
+| Nói rồi, chẳng đợi ai trông,
+| Ấm reo vào một chấm trong một giờ.
 :::
 
-Gian bếp dài như một con phố. Ở giữa có cái bếp lò, trên bếp lò có cái ấm đồng đủ nước cho tám mươi tách. Bodmur đổ vào một ca nước. Dạo này ít khách.
+## Cây kim trên sàn
 
-Trên chiếc bàn dài có một dải giấy chạy từ đầu này sang đầu kia. Bên trái ghi *8*, bên phải ghi *9*, còn ở giữa chẳng có gì. Một cây kim đồng mảnh đứng ở số 8. Khi đồng hồ trên tường bắt đầu điểm thì cây kim lên đường. Không thấy được là nó chạy. Nhưng nhìn đi chỗ khác rồi nhìn lại thì nó đã ở chỗ khác.
+Còn một câu hỏi nữa, rơi ra từ hộp kim chỉ. Cô đầu bếp đánh rơi một cây kim. Sàn bếp lát ván, mỗi tấm rộng hai đốt ngón tay, còn cây kim dài một đốt. Kim có thể nằm vắt qua khe giữa hai tấm ván, cũng có thể không. *Nếu kim rơi ngẫu nhiên thì xác suất cắt khe là bao nhiêu?*
 
-"Nó nối với đồng hồ," Bodmur nói. "Còn từ nắp ấm có một sợi chỉ chạy đến cây kim. Ấm hát thì nắp nảy lên, và kim đứng lại. Thế là không ai cãi nhau được."
+Cả hai đều đồng ý rằng điểm giữa của kim không chuộng chỗ nào trên tấm ván. Vậy khoảng cách từ điểm ấy đến khe gần nhất là một số từ $0$ đến $1$ đốt, và các quãng dài bằng nhau thì như nhau. Nhưng kim còn chỉ về một hướng nào đó nữa. Alice nói: *mọi hướng như nhau*, tức là góc giữa kim và khe là một góc bất kỳ từ $0$ đến $90$ độ. Oliver nói: *quan trọng là kim chiếm bao nhiêu bề ngang của tấm ván. Nằm dọc thì chiếm $0$, nằm ngang thì chiếm $1$ đốt, và mọi bề ngang như nhau.* Cả hai đều bảo thế là *ngẫu nhiên*. Hai bạn nhờ máy tính thả mười nghìn cây kim theo mỗi cách.
 
-"Thế *lúc nào* nó hát ạ?" Oliver hỏi.
+| Của ai | Cái gì như nhau | Số lần cắt khe trong 10 000 lần | Xác suất |
+|---|---|---:|---:|
+| Alice | mọi góc | 3220 | 1/π, chừng 0,318 |
+| Oliver | mọi bề ngang | 2505 | 1/4 |
 
-"Giữa tám giờ và chín giờ. Còn tùy củi, tùy gió trong ống khói. Ba mươi năm nay tôi đều ghi lại. Phút nào cũng đã đến lượt chừng hai mươi sáu lần. Nó không ưu tiên phút nào cả."
+Máy tính dùng số ngẫu nhiên với hạt giống $7$. Cột cuối thì tính bằng diện tích, như với chiếc đĩa trên khay trà của ông hải quan. Mỗi lần thả là một điểm trong hình chữ nhật: một cạnh ghi kim nằm thế nào, cạnh kia ghi khoảng cách đến khe. Kim cắt khe nếu khoảng cách ấy không quá một nửa bề ngang mà kim chiếm. Theo cách của Oliver, phần ấy là một hình tam giác, bằng một phần tư hình vuông. Theo cách của Alice, đó là quả đồi nằm dưới một đường sin.
 
-Bức tường sau bàn cắm đầy ghim. Cạnh mỗi chiếc ghim là một mẩu giấy có một giờ, một cái tên, và chữ *rất tiếc*.
+![Hình 4. Hai cây kim trên sàn. Cây bên trái có điểm giữa cách khe chưa đến một nửa bề ngang mà kim chiếm, nên kim cắt khe.](figs/04-vi.svg)
 
-"Trước khi ấm hát, các cháu cắm ghim lên dải giấy," Bodmur nói. "Nếu trúng khoảnh khắc ấy thì được căn phòng nhìn ra cảnh đẹp. Có một bà ở dưới bến từng trượt có nửa giây. Chúng tôi đã gửi hoa đến bà."
+![Hình 5. Mỗi lần thả là một điểm. Điểm nằm dưới đường thì kim cắt khe. Quả đồi của Alice chiếm 1/π hình chữ nhật, tam giác của Oliver chiếm 1/4 hình vuông.](figs/05-vi.svg)
 
-## Tám giờ hai mươi ba
+Không ai tính sai cả. Hai bạn đã trả lời hai câu hỏi khác nhau, và chữ *ngẫu nhiên* hợp với cả hai. **Ai nói *ngẫu nhiên* thì phải nói rõ cái gì như nhau.** Toán học không cho biết mô hình nào hợp với một cây kim thật. Cây kim không ai ngắm mà rơi thì chẳng có cớ gì để ý ván lát theo hướng nào, và điều này ủng hộ cách tính theo góc. Kim của Oliver sẽ nằm gần như dọc theo ván quá nhiều lần. Ai không tin thì phải thả kim thật và ngồi đếm.
 
-Oliver cầm một chiếc ghim. "Tám giờ hai mươi ba," cậu nói.
+## Con đường đã đi
 
-"Rồi sao nữa?" Bodmur nói.
+![Hình 6. Từ dải ruy băng đến một chữ cần được giải thích.](figs/06-vi.svg)
 
-"Hết ạ. Tám giờ hai mươi ba."
+Ấm reo lúc mọi người còn đang lúi húi nhặt kim. Khi ấy là $8$ giờ $41$ phút hơn một chút, và trong lọ có một tấm thẻ ghi *8 giờ 41*. Ông Bodmur đọc, buồn bã lắc đầu rồi lên lầu thay khăn trải giường.
 
-"Đó là một phút," Bodmur nhẹ nhàng nói. "Một phút dài lắm. Nó có đầu có đuôi."
-
-"Một phút thì có xác suất bao nhiêu?" Alice hỏi. "Phút nào cũng như phút nào, mà có sáu mươi phút."
-
-"Một phần sáu mươi," Oliver nói. "Được rồi. Vậy thì tám giờ hai mươi ba phút mười bảy giây."
-
-"Đó là một giây."
-
-"Một phần ba nghìn sáu trăm." Oliver cúi xuống dải giấy cho đến khi mũi chạm vào nó. Cậu đã biết chuyện này rồi sẽ thế nào. Giây cũng có đầu có đuôi. Cậu lấy được một phần mười của nó, rồi một phần mười của phần ấy, và mỗi lần thì xác suất chỉ còn một phần mười. Mà khoảnh khắc kia thì nằm trong tất cả những mảnh này.
-
-"Vậy nó nhỏ hơn một phần nghìn," cậu nói. "Và nhỏ hơn một phần triệu. Nó nhỏ hơn bất cứ số nào cháu nói ra được. Nó là *số không*. Khoảnh khắc của cháu được số không!"
-
-"Cái ghim thì được hơn thế," Alice nói. "Nó có bề dày."
-
-"Bề dày của ghim không tính," Bodmur nói. "Trong luật ghi thế. Đúng là phải đúng."
-
-![Hình 1. Một giờ, một phút của nó, một giây của phút ấy. Khoảnh khắc nằm trong cả ba, và nó không có độ dài.](figs/7-zoom.svg)
-
-Alice nhìn bức tường đầy ghim. "Được nói bao nhiêu khoảnh khắc ạ?"
-
-"Bao nhiêu cũng được, miễn là kê thành danh sách," Bodmur nói. "Có lần một ông kê những mười một cái. Ông ấy đi cả gia đình."
-
-"Vậy cháu kê tất cả các phân số," Alice nói. "Một nửa giờ. Một phần ba, hai phần ba giờ. Các phần tư, phần năm, phần sáu, cứ thế, cả danh sách. Chúng nằm khắp dải giấy. Bác đặt ngón tay vào đâu cũng có một cái ở bên cạnh."
-
-Ý ấy hay lắm. Bodmur tái mặt, vì ông chỉ có một căn phòng nhìn ra cảnh đẹp. Nhưng ông khách đã thức dậy trên ghế, và đã theo họ vào bếp cho ấm.
-
-"Thế là nhiều vô hạn," ông nói, "nhưng là một danh sách. Vậy thì được cộng, theo điều luật thứ ba. Không, rồi không, rồi không. Tất cả các phân số gộp lại được số không." Ông ngồi thẳng người lên. "Chuyện này thì bác rành."
-
-Alice viết ra và kiểm tra lại. Ông nói đúng.
-
-## Một phần ba cho con mèo
-
-Trong bếp ấm áp, và đã tám giờ mười. Euclid nhảy lên bàn. Nó tìm chỗ tốt nhất, xoay một vòng, rồi nằm duỗi hết cỡ trên dải giấy, từ 8 giờ 5 đến 8 giờ 25.
-
-"Nó được hai mươi phút," Oliver nói. "Hai mươi trên sáu mươi. *Nó* có một phần ba."
-
-Cậu đứng im phăng phắc, tay vẫn cầm chiếc ghim.
-
-"Nó có nằm ở các khoảnh khắc đâu," cậu nói. "Mình nắm nhầm đầu dây rồi. Trên tường có hàng nghìn chiếc ghim, mà cả đám gộp lại không bằng con mèo này. Nó nằm ở cái *đoạn*. Từ đây đến kia dài bao nhiêu thì xác suất bấy nhiêu. Một chấm thì không dài. Cộng độ dài các chấm lại thì không ra được dải giấy."
-
-"Thế nếu nó nằm thành hai khúc?" Alice hỏi.
-
-"Thì cộng hai khúc lại. Chúng ở đâu cũng được. Chỉ cần biết gộp lại dài bao nhiêu." Cậu nhìn dải giấy từ số 8 sang số 9. "Cả dải là một giờ. Tất cả gộp lại là *một*. Bác Bodmur ơi! Bác rút thăm chìa kiểu gì ạ?"
-
-Bodmur đã nghĩ chuyện này cả đêm, và nhìn ông là biết. Ông đã bỏ bốn mươi túi đầu vào một cái bao to. Các túi nhẹ trôi hết xuống đáy, còn các túi khác thì không nhét vào được nữa. "Tôi sẽ thò tay vào," ông khổ sở nói. "Rồi có lẽ tôi bốc được cát."
-
-"Bác cần gì tay. Bác có *ấm nước* mà," Oliver nói. "Bác rải các túi ra dải giấy! Chìa 1 có một nửa, vậy nó được nửa giờ. Đến tám rưỡi là phần của chìa 1. Rồi một phần sáu, tức là mười phút. Rồi một phần mười hai, năm phút. Túi nặng bao nhiêu thì chìa được đoạn dài bấy nhiêu. Chúng nằm sát nhau, và gộp lại thì vừa kín dải giấy. Kim dừng ở đâu thì là chìa ấy."
-
-Bodmur tìm cây bút chì. Nó gài trên tai ông.
-
-"Tất cả đều vừa cái bàn," ông nói. "Tất cả." Ông kẻ một vạch ở 8 giờ 30, một vạch ở 8 giờ 40, một vạch ở 8 giờ 45, một vạch ở 8 giờ 48, rồi ông phải đi gọt bút.
-
-![Hình 2. Gian bếp sáng Chủ nhật. Mấy chiếc ghim chẳng có cơ hội nào, còn Euclid thì có một phần ba.](figs/7-kitchen.svg)
-
-## Giờ thì nó không hát được nữa
-
-Cây kim trèo qua Euclid, và nó hé một mắt. Tám rưỡi thì kim qua vạch thứ nhất.
-
-"Thế là hết phòng 1," Oliver nói.
-
-Chín giờ kém hai mươi thì hết phòng 2. Chín giờ kém mười lăm là phòng 3. Rồi chúng đi mỗi lúc một nhanh. Cái ấm khe khẽ ngân nga một mình, còn Bodmur bắt đầu chắp hai tay lại. Trọn phút cuối cùng là của phòng 60 và tất cả các phòng sau nó. Phòng 412 có một phần năm mươi giây, ở khoảng chín giây trước chín giờ.
-
-"Vẫn còn kịp," ông thì thầm.
-
-Ông khách đã lấy một tờ giấy trắng. Từ lúc có con mèo ông vẫn ngồi tính, và nếp nhăn trên trán ông mỗi lúc một sâu.
-
-"Bác rất tiếc phải nói điều này," ông mở lời lúc chín giờ kém sáu. "Nhưng nó sẽ không hát đâu."
-
-Họ quay lại nhìn ông.
-
-"Nó phải hát vào *một* khoảnh khắc nào đó. Mà mỗi khoảnh khắc được số không. Cậu bé đã chỉ ra rất gọn. Giờ bác lấy tất cả lại, trọn một giờ, từ tám đến chín. Không, rồi không, rồi không, mãi mãi. Được số không. Vậy xác suất để nó hát là số không." Ông đặt bút xuống. "Bác tiếc thật lòng. Bác đang thèm một tách trà."
-
-Hai tai Euclid quay về phía bếp lò.
-
-Rồi ấm nước hát. Mới đầu nó hát rất trầm, như có ai ngân nga ở phòng bên, rồi lên cao dần, to dần, cái nắp nảy lên, và sợi chỉ giật một cái. Cây kim đứng lại.
-
-Ông khách nhìn cái ấm như người ta nhìn một người đứng dậy nhầm chỗ giữa buổi hòa nhạc.
-
-Giờ đến lượt bạn. Ông chỉ cộng những số không, và cộng theo điều luật thứ ba. Vậy mà ấm nước đã hát. Ông nhầm ở đâu?
-
-## Mấy chữ còn thiếu
-
-"Nhưng với các phân số thì đúng cơ mà!" ông khách nói.
-
-"Các phân số là một *danh sách*," Alice nói chậm rãi. "Có cái thứ nhất, cái thứ hai, cái thứ ba. Điều luật thứ ba dành cho những thứ đếm được lần lượt, dù đếm không bao giờ hết. Với các khoảnh khắc thì không đếm như thế được. Có lần bọn cháu gặp chuyện này ở một nhà đò, với một quyển sổ bến. Bác viết danh sách kiểu gì cũng thiếu mất một chỗ. Ở đó người ta còn bày cái cốc thứ năm để dành cho nó."
-
-"Thiếu nhiều chứ," Oliver nói. "Thiếu gần hết."
-
-Ông khách rút bản chép ba điều luật của mình ra, và lấy ngón tay dò. *Và nhiều vô hạn nhúm cũng thế.* Tấm bảng chỉ nói đến đó. Ông mượn bút chì của Alice và viết thêm đằng sau, chữ nhỏ xíu: *lần lượt từng cái một, như trên danh sách.*
-
-"Vậy là một chuyện có xác suất bằng không vẫn xảy ra được," ông nói.
-
-"Nó vừa xảy ra xong," Alice nói và nhấc ấm khỏi bếp. "Đó là một khoảnh khắc, và khoảnh khắc ấy được số không. Khoảnh khắc nào khác thì cũng số không thôi. Mà phải là một trong số chúng. Số không chẳng có nghĩa là không xảy ra được. Nó chỉ có nghĩa là không cược trước được."
-
-"Vậy bác không được nói là *không thể*."
-
-"Không ạ. Chỉ được nói là *số không*."
-
-"Hai cái đó khác nhau," ông khách nói. Ông ghi lại, rồi xin hai thìa đường.
-
-## Mười bốn giây
-
-Giáo sư bước vào với tờ báo và một cái tách không. Lúc nào có trà là ông biết. Vẫn chưa có ai nhìn cây kim.
-
-Nó đứng tít bên phải, nơi các vạch nằm sát vào nhau. Oliver đặt ngón tay xuống trước nó, thật cẩn thận, rồi đếm các vạch từ bên trái sang. Bodmur cầm đèn soi. Mắt ông nhắm nghiền.
-
-"Tám giờ năm mươi lăm," Oliver nói. "Thêm mười bốn giây, khoảng thế. Phòng 11 hết ở phút năm mươi lăm. Vậy đây là ..."
-
-"Mười hai," Alice nói. "Túi của nó nặng một phần một trăm năm mươi sáu. Vậy nó được hai mươi ba giây, và mình đang ở giữa hai mươi ba giây ấy."
-
-![Hình 3. Các chìa trên dải giấy. Túi nặng bao nhiêu thì đoạn dài bấy nhiêu, và cây kim đứng ở đoạn thứ mười hai.](figs/7-keys.svg)
-
-Bodmur mở mắt ra. Nhìn là biết ông đã mong một con số lớn hơn. Nhưng ông biết cách thua. Ông đi ra tấm bảng, gỡ chiếc chìa số 12 xuống và lau nó vào ống tay áo.
-
-"Hai giường và một ghế sofa," ông nói. "Từ mùa xuân chưa ai ngủ ở đó, nhưng tôi đã mở cửa sổ cho thoáng." Rồi ông chợt nghĩ ra điều gì. Ông nhìn cái ấm, và khuôn mặt buồn của ông dài thêm ra vì vui. "Các ngày khác nó cũng hát mà. Chỉ là chúng tôi chưa bao giờ để ý nghe. Mỗi sáng một chìa!"
-
-"Mai bác sẽ rút," ông khách nói. "Để bác ngủ một đêm cho chắc đã. Cái ghế này rất tốt."
+Đường lên lầu đi ngang hành lang tròn. Người ta coi hành lang này dài $1$, và vì nó chạy vòng tròn nên không ai biết nó bắt đầu từ đâu. Trên tường, điểm nào cũng có một cái đinh. Ngày xưa có vị khách hỏi ông về một tập hợp đinh, và ô ghi xác suất của tập hợp ấy trên tờ khai đến giờ vẫn bỏ trống. Ghi một độ dài thì không khớp, mà ghi $0$ cũng không xong. Tập hợp kiểu gì mà lạ vậy?
 
 ## Bí mật toán học
 
-Hãy coi giờ ấy là khoảng từ 0 đến 1. Ấm nước không ưu tiên phần nào của nó. Khi ấy xác suất của một đoạn là độ dài của đoạn:
+> **Phân phối đều** trên đoạn $[0,1]$ cho mỗi đoạn con xác suất bằng độ dài của nó:
+>
+> $$\mathbb P\big([c,d]\big)=d-c\qquad(0\le c\le d\le1).$$
+>
+> Hợp của hữu hạn khoảng rời nhau, hoặc của một danh sách khoảng rời nhau, có xác suất bằng tổng các độ dài.
+>
+> **Một điểm không nặng gì.** Với mỗi $x$ ta có $\mathbb P(\{x\})=0$. Vì vậy kể hay không kể hai đầu mút đều như nhau.
+>
+> **Một danh sách không nặng gì.** Nếu $x_1,x_2,x_3,\dots$ là một danh sách các điểm thì
+>
+> $$\mathbb P(\{x_1,x_2,x_3,\dots\})=0+0+0+\cdots=0 .$$
+>
+> Tất cả các phân số từ $0$ đến $1$ xếp được thành một danh sách như thế. Cả đoạn $[0,1]$ có xác suất $1$ nên không xếp được.
+>
+> Trên đoạn $[a,b]$ thì xác suất của $[c,d]$ là $\dfrac{d-c}{b-a}$.
+>
+> **Điều ta tạm tin.** Biến cố ở đây là mọi tập hợp làm được từ các khoảng bằng phép *không* và phép *hoặc* dọc theo một danh sách, làm đi làm lại bao nhiêu lần cũng được. Có đúng một xác suất trên tất cả các tập hợp ấy cho mỗi khoảng độ dài của nó: đó là một định lý của lý thuyết độ đo, và ở đây ta chưa chứng minh.
+>
+> **Cây kim.** Nếu kim dài $\ell$, ván rộng $w\ge\ell$, vị trí và góc đều có phân phối đều, thì xác suất để kim cắt khe là
+>
+> $$\frac{2\ell}{\pi w}.$$
 
-$$P([c, d]) = d - c \qquad \text{với } 0 \le c \le d \le 1.$$
+Cách đọc các ký hiệu: $[c,d]$ là quãng từ $c$ đến $d$, kể cả hai đầu, sách gọi là **đoạn**. Bỏ hai đầu đi thì gọi là **khoảng**. $\{x\}$ là tập hợp chỉ có một điểm $x$. *Phân phối đều* nghĩa là độ dài bằng nhau thì xác suất bằng nhau, và lúc nào cũng phải nói thêm: độ dài của cái gì. Khi tính diện tích quả đồi, ta đã dùng mà không chứng minh rằng phần dưới đường sin trong một phần tư vòng có diện tích $1$.
 
-Đây gọi là **xác suất đều** trên khoảng. Nhiều đoạn không chồng lên nhau thì được tổng các độ dài của chúng. Chúng nằm ở đâu cũng được.
+## Sổ tay của Alice
 
-Một khoảnh khắc $x$ là đoạn từ $x$ đến $x$. Vậy
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Độ dài là xác suất | Một giờ trên dải ruy băng | Đọc ngay xác suất của thời điểm và vị trí |
+| Một khoảnh khắc nặng 0 | Tấm thẻ *8 giờ 23*, hiểu ngày càng nghiêm | Hỏi về từng quãng, đừng hỏi về từng điểm |
+| Một danh sách nặng 0 | Mọi phân số của một giờ | Biết rằng đông chưa chắc đã dài |
+| Các khoảnh khắc không xếp được thành danh sách | Rốt cuộc ấm vẫn reo | Thấy chỗ điều luật thứ ba không nói gì |
+| Ngẫu nhiên | Hai đáp số cho một cây kim | Hỏi trước xem cái gì như nhau |
 
-$$P(\{x\}) = x - x = 0.$$
+## Thử nghĩ xem
 
-Và nếu có người kê cả một danh sách khoảnh khắc $x_1, x_2, x_3, \ldots$, thì theo điều luật thứ ba
+1. Cứ hai mươi phút có một chuyến tàu, rất đúng giờ. Bạn ra ga mà không xem bảng giờ tàu, và mọi thời điểm đến trong hai mươi phút ấy như nhau. Xác suất để bạn chờ không quá năm phút là bao nhiêu? Xác suất để bạn chờ *đúng* năm phút là bao nhiêu?
+2. Viết khoảnh khắc ấm reo thành số thập phân của một giờ, $0{,}x_1x_2x_3\ldots$ Xác suất để ba chữ số đầu không có số $7$ nào là bao nhiêu? Còn xác suất để không bao giờ có số $7$?
+3. Kim của Oliver nằm *gần như dọc theo ván* quá nhiều lần. Kim của cậu làm với khe một góc dưới $30$ độ với xác suất bao nhiêu, còn kim của Alice thì sao? (Ở góc $30$ độ, kim chiếm bề ngang bằng nửa chiều dài của mình.)
 
-$$P(\{x_1, x_2, x_3, \ldots\}) = 0 + 0 + 0 + \cdots = 0.$$
-
-Mọi phân số giữa 0 và 1 đều xếp được vào một danh sách. Vậy gộp lại chúng có xác suất bằng không, dù trong đoạn nào, ngắn đến mấy, cũng có một phân số. Còn *tất cả* các điểm của khoảng thì không xếp được vào một danh sách, và điều luật thứ ba không nói gì về chúng. Vì thế chúng có thể có xác suất một.
-
-Ai có một khoảnh khắc đều $u$ thì rút được mọi loại thăm khác. Hãy cắt khoảng thành các đoạn dài $p(1), p(2), p(3), \ldots$, rồi xem $u$ nằm trong đoạn nào. Với các túi của Alice, chìa $n$ được đoạn nằm giữa
-
-$$1 - \frac{1}{n} \qquad \text{và} \qquad 1 - \frac{1}{n+1}.$$
-
-| chìa | 1 | 2 | 3 | 4 | 5 | 12 |
-| --- | --- | --- | --- | --- | --- | --- |
-| từ | 8.00 | 8.30 | 8.40 | 8.45 | 8.48 | 8.55 |
-| đoạn dài | 30 phút | 10 phút | 5 phút | 3 phút | 2 phút | 23 giây |
-
-::: verse
-| Cắm ghim đúng một chấm thôi,
-| ghim dù mảnh mấy vẫn ngồi quá to.
-| Nghìn ghim, vạn chiếc, một kho,
-| đem cân vẫn chẳng nặng cho gam nào.
-|
-| Mèo ta duỗi dọc nằm vào,
-| hai mươi phút chẵn, ngọt ngào ngủ say.
-| Muốn cân, đo đoạn dài này,
-| đừng cân từng chấm, có ngày bạc râu.
-
-*Oliver viết lên một mẩu giấy và ghim vào tường, ngay dưới chữ "rất tiếc".*
+::: {.answers}
+**Lời giải.** 1. $\tfrac5{20}=\tfrac14$, và $0$. 2. Với chữ số đầu, $\tfrac1{10}$ dải ruy băng bị loại. Mỗi quãng trong chín quãng còn lại lại mất một phần mười nữa, và cứ thế. Vậy với ba chữ số, xác suất là $\left(\tfrac9{10}\right)^3=0{,}729$. Với $n$ chữ số là $\left(\tfrac9{10}\right)^n$, và số này chạy tới $0$. Hầu chắc chắn sẽ có số $7$ ở đâu đó, dù vẫn có vô số khoảnh khắc không có số $7$ nào. 3. Góc dưới $30$ độ nghĩa là bề ngang dưới nửa đốt. Với Oliver, xác suất ấy là $\tfrac12$. Với Alice là $\tfrac{30}{90}=\tfrac13$.
 :::
 
-## Thử tại nhà: cái ấm chậm rãi
+## Ghi chú lịch sử
 
-Vẽ một đường dài 60 xăng-ti-mét thay cho một giờ. Nhờ ai đó trong một giờ tới, lúc nào thích thì hô "bây giờ!". Hãy cắm một chiếc ghim vào chỗ bạn đoán, và đặt thêm một cây bút chì nằm đâu đó trên đường. Ghim hay bút chì dễ trúng hơn? Đo cây bút chì là bạn biết xác suất của nó.
+**Cây kim giỏi quá mức.** Nhà tự nhiên học Buffon trình bày bài toán cây kim năm 1777. Vì đáp số có chứa $\pi$ nên người ta có thể ước lượng $\pi$ bằng cách thả kim. Năm 1901, Mario Lazzarini báo cáo $3408$ lần thả với cây kim dài $2{,}5$ cm và các đường kẻ cách nhau $3$ cm, trong đó có $1808$ lần cắt. Kết quả là $\tfrac{355}{113}$, đúng đến sáu chữ số thập phân. Chỉ cần thêm hay bớt một lần cắt là được chừng $3{,}140$ hoặc $3{,}143$. Lee Badger xem lại các con số ấy năm 1994, và nhà toán học Antonio Durán viết rằng hoặc Lazzarini rất may mắn, hoặc, dễ có lý hơn, ông đã gian lận. Công thức thì không cần ông giúp: chỉ cần vị trí và góc đều có phân phối đều.
 
-Nhưng cẩn thận: người ta không hô giống như ấm nước. Hiếm ai hô ngay phút đầu, và cũng hiếm ai đợi đến phút cuối. Làm nhiều lần thì bạn sẽ thấy điều đó trên đường kẻ.
+*Nguồn: J J O'Connor và E F Robertson, "Georges Louis Leclerc Comte de Buffon", MacTutor History of Mathematics Archive, University of St Andrews. Antonio J. Durán, "Lazzarini and Buffon's needle", blog của Instituto de Matemáticas, Universidad de Sevilla, 2019.*
 
-::: {.play #singing-kettle}
-![](figs/play-still.svg)
+**Tích phân, độ dài, diện tích.** Đó là nhan đề luận án mà Henri Lebesgue bảo vệ ở Paris năm 1902, hồi ông còn dạy ở một trường trung học tại Nancy. Luận án dài 130 trang. Lý thuyết độ đo trong đó cho độ dài cả những tập hợp không phải là khoảng, và ngày nay phân phối đều trên $[0,1]$ được xây trên lý thuyết ấy. Ở đó, một điểm cũng có độ dài $0$.
 
-**Ấm nước hát.** Hãy chọn các đoạn của một giờ cho đến khi được đúng xác suất người ta yêu cầu. Rồi ấm nước hát một trăm lần, và bạn thấy bao nhiêu lần rơi vào các đoạn của mình. Ở vòng cuối bạn chỉ còn một chiếc ghim. *Trên giấy: hai đoạn từ 8 giờ 5 đến 8 giờ 20 và từ 8 giờ 50 đến 9 giờ gộp lại dài bao nhiêu, và xác suất của chúng là bao nhiêu?*
-:::
-
-## Câu đố
-
-1. Có hai con mèo nằm trên dải giấy. Một con nằm từ 8 giờ 10 đến 8 giờ 15, con kia từ 8 giờ 40 đến 8 giờ 50. Xác suất để ấm hát dưới một con mèo là bao nhiêu? Còn xác suất để nó hát đúng vào một trong 61 phút tròn từ 8 giờ đến 9 giờ?
-2. Quãng nào của giờ ấy thuộc về chìa 5? Hãy đối chiếu với trọng lượng cái túi của nó.
-3. Viết khoảnh khắc dưới dạng một phần của giờ với vô hạn chữ số, chẳng hạn 0,920555... Xác suất để trong ba chữ số đầu không có số 7 nào là bao nhiêu? Còn xác suất để không bao giờ có số 7?
-
-::: answers
-**1.** Hai đoạn dài 5 phút và 10 phút, 15 trên 60 là một phần tư. Các phút tròn là 61 khoảnh khắc, và gộp lại chúng được số không. **2.** Từ 8 giờ 48 đến 8 giờ 50. Đó là hai phút, một phần ba mươi của giờ, và cái túi nặng 1/(5 · 6) = 1/30. **3.** Ở mỗi chữ số còn lại chín phần mười. Vậy ba chữ số thì được 0,9 · 0,9 · 0,9 = 0,729. Với tất cả các chữ số thì xác suất tiến về không, như lớp hơi nước trên ô cửa. Vậy với xác suất một, sẽ có một số 7 ở đâu đó.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Ấm nước thật thì có giờ ưa thích của nó. Một ca nước trên cùng một cái bếp hôm nay sôi mất chừng bằng hôm qua, và nếu vẽ lại mọi Chủ nhật thì ta được một cái gò chứ không phải một đường bằng phẳng. Chữ "đều" là một giả định về cái ấm này, và Bodmur mới chỉ kiểm tra nó theo từng phút.
-
-Đồng hồ thật cũng không đo được một khoảnh khắc. Nó đo một đoạn rất ngắn. Vậy với đồng hồ thật thì chưa ai thua cược thảm như bức tường nói. Còn việc có thể cho một trọng lượng vào *mọi* tập ghép từ các đoạn là một định lý có chứng minh dài. Nó thuộc về N6, tập sách về độ đo.
-
-## Trên bến tàu
-
-Họ ngồi uống trà trên cầu thang. Trà có vị đồng. Oliver nắm chiếc chìa trong tay, và nó đã ấm lên.
-
-"Để tôi dẫn đường," Bodmur nói. "Lên lối này, rồi vào hành lang tròn. Coi chừng vấp, ở đó có đinh."
-
-"Đinh gì ạ?" Alice hỏi.
-
-"Đinh đồng. Chúng có từ trước thời tôi." Ông xách đèn dừng lại ở cửa, và trông ông như thà nói sang chuyện khác. Rồi ông rút trong áo ra một tờ giấy xám. Nó gập làm tư, và các nếp gập đã gần rách. "Phòng 12 còn một việc nữa. Chỉ là một tờ khai nhỏ thôi. Nó có đúng một ô."
-
-"Khai thì bọn cháu giỏi lắm," Oliver nói.
-
-"Tôi mừng quá," Bodmur nói. "Chưa có ai điền được ô ấy bao giờ."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Hôm nay vẫn dùng · Vì sao ấm nước hát**
-
-Năm 2013, hai nhà nghiên cứu R. H. Henrywood và A. Agarwal công bố cách cái còi của ấm nước hoạt động. Còi có hai tấm nhỏ, mỗi tấm có một lỗ, tấm này đứng sau tấm kia. Khi hơi nước còn chậm, còi kêu như cái chai khi ta thổi ngang miệng, và cao độ gần như giữ nguyên. Khi hơi nước nhanh hơn, những xoáy nhỏ tuôn ra đều nhịp. Hơi càng nhanh thì tiếng càng cao. Vì thế về cuối cái ấm mới leo lên tiếng rít của nó. Cũng loại xoáy ấy xuất hiện quanh dây cáp trong gió mạnh, và có thể làm rung cả một tòa nhà cao.
-
-*Nguồn: "Culinary fluid mechanics and other currents in food science", 2022, arXiv:2201.12128, mục về ấm nước.*
-:::
-
-::: card
-**Có người đã nhầm · Cây kim trúng quá đẹp**
-
-Nếu một cây kim rơi xuống sàn có các vạch song song, thì xác suất để nó cắt một vạch có chứa số π. Vậy ta tìm được π bằng cách ném kim. Năm 1901, Mario Lazzarini báo cáo 3.408 lần ném một cây kim dài 2,5 cm lên các vạch cách nhau 3 cm. Nó cắt vạch 1.808 lần. Kết quả là 355/113 = 3,1415929, đúng đến sáu chữ số thập phân. Đẹp quá mức. Chỉ cần cắt thêm hay bớt một lần thì nhiều nhất hai chữ số thập phân là đúng. Phân số 355/113 khi ấy đã nổi tiếng, và không phân số nào có số nhỏ như thế mà gần π hơn. Năm 1994, nhà toán học Lee Badger xem xét lại "phép gần đúng may mắn" này. Rất khó tin rằng có người ném ngẫu nhiên mà được nó.
-
-*Nguồn: A. J. Durán, "Lazzarini and Buffon's needle", blog của Viện Toán học, Đại học Sevilla, 10 tháng 9 năm 2019.*
-:::
-
-::: links
-**Truyện sau:** 1.8, *Căn phòng không cân được*, nơi có những chiếc đinh đồng trong một hành lang tròn, và một ô trên tờ khai được để trống vì một lý do chính đáng.
-
-**Quay lại:** N1 1.7, *Người khách không có trong danh sách nào*. Ở đó một quyển sổ bến không chứa hết các chỗ trên một sợi dây. Ở đây nhờ thế mà ấm nước hát được.
-
-**Bưu thiếp từ ga N6** (Độ đo): *"Oliver thân mến, ở đây chúng tôi đo tất cả, kể cả bụi. Hôm qua có người mang đến một đám bụi có độ dài. Trong nó chẳng có đoạn nào cả. Mời em đến xem."*
-
-**Trong Math3 Handbook:** P1, mục 1.7, định nghĩa `def:uniform-interval`, định lý `thm:uniform-interval-exists` và mệnh đề `prop:ps-uniform-consequences`.
-:::
+*Nguồn: J J O'Connor và E F Robertson, "Henri Léon Lebesgue", MacTutor History of Mathematics Archive, University of St Andrews.*
