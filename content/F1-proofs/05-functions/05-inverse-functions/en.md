@@ -1,193 +1,168 @@
 ---
 title: The Way Back
+form: 2
+quote: "I asked for my hat, and I was given a dark room."
+by: "A small gentleman, at the counter"
 ---
 
-::: sofar
-**The story so far.** The coats at the opera hang by the rule of the old attendant. The seat gives the hook: *Twice. On the left, one less.* No hook is shared, and none is empty, for the small brown coat without an owner hangs on M24. But on Friday evening is the dress rehearsal, and the director has had an idea. During the last song the coats are to come to the seats. "You only have to read your rule from behind," he said.
+When the last song has ended, an opera house turns into a machine that produces guests. They come down the stairs by the dozen, all at once, and each of them wants a coat before the others. For fifty years Loxenn had met them in the same way. He did not wait to be asked. He walked along the long rail, took one coat after the other from its hook, and called out the number of the ticket to which it belonged.
+
+On Friday evening Oliver walked behind him and listened. "Nineteen!" called the old man at hook 37, and a lady with ticket 19 stepped forward. No list was in his hands. The rule for hanging up says that ticket $n$ goes to hook $2n-1$: double, then take one away. It leads from the ticket to the hook. Loxenn went the other way, and he went fast.
+
+Can every rule be walked backwards like this?
+
+## The last step comes off first
+
+Oliver was allowed to try. He stood at hook 37 and thought: hanging up was "double, then take one away", so taking down is "halve, then add one". Half of 37 is 18.5, and one more makes 19.5. He called for ticket nineteen and a half, in a clear voice, and nobody came.
+
+Both of his steps were right, and their order was wrong. When the coat was hung up, one was taken away **last**. This is the step that lies on top, so it has to come off first. Add one: 38. Then halve: 19.
+
+![Figure 1. The way there above, and the way back below. The last step of the way there is the first one of the way back.](figs/01-en.svg)
+
+| Hook | Halve, then add one | Add one, then halve | Ticket |
+|---:|---:|---:|---:|
+| 5 | 3.5 | $6:2=3$ | 3 |
+| 37 | 19.5 | $38:2=19$ | 19 |
+| 239 | 120.5 | $240:2=120$ | 120 |
+
+With shoes and socks everybody knows this. In the morning the socks go on before the shoes, and in the evening the shoes come off before the socks. Whoever has tried it in the morning's order knows why.
+
+In signs, one asks for the $n$ with $2n-1=h$ and solves: $2n=h+1$, so $n=\frac{h+1}2$. A rule that leads back like this is called the **inverse function**. To be sure of it, one walks both round trips. From the ticket to the hook and back: $\frac{(2n-1)+1}2=n$. From the hook to the ticket and back: $2\cdot\frac{h+1}2-1=h$. One lands where one began, for each ticket from 1 to 120 and for each odd hook from 1 to 239. Only the odd ones count here, since the even hooks are for umbrellas.
+
+## The hats
+
+While the coats went out, Oliver looked for something of his own to do, and he found it in the hats. Five had been left on the counter. He wished to be useful, and so he sorted them by colour. He had four shelves for this: black, brown, grey and white. Each hat got exactly one shelf, so this was a function, and it looked splendid.
+
+Then a small gentleman came and asked for his hat, a black one. Oliver went to the black shelf, and there his way ended, for three hats lay on it. He took the first. It went down over the gentleman's ears, over his eyes and as far as his chin, and from the inside he remarked that it had grown dark early.
+
+![Figure 2. Five hats on four shelves. The black shelf has three hats, and the white shelf has none.](figs/02-en.svg)
+
+::: {.verse}
+**The Small Man and the Large Hat**
+
+| A little man came for his hat.
+| "It's black," was what he said.
+| He got a hat that reached his chin
+| and swallowed all his head.
+
+| The tall man got the smaller one,
+| it sat there like a pea.
+| The shelf remembered only "black",
+| and black were all the three.
 :::
 
-On Friday afternoon the second violin put a coat down between two chairs.
+What had gone wrong here? Not the order of the steps, for there was only one step. The shelf knows the colour. It does not know the size, and it does not know the owner. All this was thrown away when three hats were laid on one shelf, and no cleverness brings it back.
 
-He did it very carefully. The coat had been hanging on hook K21, and now it was lying in row K on the left, one half of it on seat 11 and the other half on seat 12. Next to it lay the one from K19, across the gap between 10 and 11. All along the row the coats lay across the gaps, like people who can't make up their minds. The last one hung over the armrest by the wall, for beyond seat 12 there was nothing any more.
+The white shelf has another fault. If somebody asks which hat belongs to it, there is no answer at all.
 
-"It comes to eleven and a half," said the second violin. "I've worked it out three times."
+| Fault | One asks | What one gets | What the rule has lost |
+|---|---|---|---|
+| shared shelf | whose hat lies here? | too many answers | which of the three it was |
+| empty shelf | whose hat lies here? | no answer | nothing: here one asks for something that never was |
 
-He was helping because the second violins have nothing to do in the last song. There were four of them for three hundred and eleven coats: Oliver, Alice, the second violin, and Vernaxa, who can walk fast. The last song has fourteen verses, and in each verse the hero dies a little more. When he is quite dead, the coats have to be there. So they were practising it with one rail.
+## No hook shared, no hook empty
 
-![Figure 1. Row K on the left, on Friday afternoon.](figs/1-gaps.svg)
+Alice put the two evenings side by side: Loxenn's coats, where the way back works, and Oliver's hats, where it does not. In section 5.4 there were two wishes, no hook shared and no hook empty. They were nice to have. Now one sees what they are good for.
 
-"The right side was fine," said the second violin. "K14, half of it is seven, right seven. It's only the left side that has something against me."
+Suppose that both are true. Then on each hook there hangs exactly one coat. So the question "which coat hangs here?" has exactly one answer for each hook, and this is just what a function needs. It leads back, and both round trips end where they began.
 
-"How do you know which side it is?" asked Oliver.
+Now the other direction. Suppose that somebody has a way back for which both round trips are right. Can two coats have shared a hook? The way back begins at the hook and gives one coat only. Both coats would come home as this one, and for one of them the round trip would be wrong. Can a hook have been empty? The way back sends this hook to some coat, and this coat must lead to the hook again. So something does hang there.
 
-"Odd is left, even is right. I'm not stupid." He pointed at the wall. "It says *twice*, and *on the left, one less*. I have to go back. So I do *half*, and *on the left, one more*. Twenty-one. Half of it is ten and a half. One more is eleven and a half."
+So a rule can be read backwards when no hook is shared and no hook is empty, and only then.
 
-It sounded right. For each thing that Fovenna had done, he did the opposite thing. And there is no seat eleven and a half in any opera in the world. What did he do wrong?
+![Figure 3. If two coats share a hook, one of them comes home as the other. If a hook is empty, its way back ends on a different hook.](figs/03-en.svg)
 
-## Cloth, case and strap
+There is also never more than one way back. If two attendants each know a right one, send them to the same hook. There hangs exactly one coat, and both must name it.
 
-Alice did not find it either, not at once. She sat on seat K left 10 with somebody's fur on her knees and looked at the slip in its pocket. *K left 11.* So it had been eleven, and the eleven had turned into twenty-two, and the twenty-two into twenty-one. And from twenty-one one had to get back.
+## Half a way back
 
-"I have to go and play now," said the second violin. "Just the overture. I'll be back directly." And he took his violin case on his knees and opened the strap.
+Loxenn had taken the hat off the small gentleman. He said that one can live with a broken rule if one knows which half still works.
 
-He opened the strap. He opened the case. He took the violin out and unwrapped it from its cloth.
+A row with an empty hook but without a shared one can be mended for the coats. Each hook with a coat sends back this coat. The empty hook has to send back something too, so let it send any coat at all, the red one for example. All coats come home, for the only wrong answer is given at a hook to which no coat ever leads. There must be at least one coat, or there is nothing to send.
 
-"Wait!" said Alice. "How did you pack that in?"
+A shelf with too many hats, but no empty one beside it, can be mended for the shelves. For each shelf choose one hat, once and for all. If one goes from a shelf to its hat and back, one is on the right shelf again. The other hats must not hope for much.
 
-"The way one packs in a violin. In the cloth, in the case, strap round it."
+| Fault of the rule | Repair | Right round trip | Wrong round trip |
+|---|---|---|---|
+| a hook is empty, none is shared | send it to any coat | coat, hook, coat | hook, coat, hook |
+| a shelf is shared, none is empty | choose one hat for each shelf | shelf, hat, shelf | hat, shelf, hat |
 
-"First the cloth, then the case, then the strap. And now you've done the strap first."
+![Figure 4. Two repairs. On the left the empty hook sends any coat, on the right one hat is chosen for each shelf.](figs/04-en.svg)
 
-"I should hope so!" said the second violin. "I can't get the cloth off through the lid, can I?" He laughed. And then he stopped laughing, and he looked at the coat which was lying between two chairs.
+"Choose one hat for each shelf" sounds harmless, and for four shelves it is. For endlessly many shelves without any rule for the choice, it does not follow from the other basic rules about sets. One has to add it as a rule of its own, the **axiom of choice**. We take this on trust here.
 
-What was done last has to be undone first. "One less" had come last. So first one more, and then half. Twenty-one, twenty-two, eleven.
+## A square and its root
 
-![Figure 2. There and back. On the way back the last step comes first.](figs/2-violin.svg)
+Professor Abel wrote $\sqrt{(-3)^2}$ on the back of his ticket and asked if the root is the way back of the square. Oliver was sure that it was. The square makes 9, and the root of 9 is 3. A minus three had gone in, and a three came home, as if a large hat had been put on it.
 
-They tried it with K5. One more, that is six, half of it is three. The slip in the pocket said *K left 3*. They tried it with all the twelve odd hooks of the rail, and each time the slip said the same as the sum. "One doesn't even have to believe it," said Oliver. "It's written in the pocket."
+By now he saw why. The numbers $-3$ and $3$ share the value 9. Among all numbers the square cannot be read backwards. If one allows only numbers from 0 upwards, on both sides, then no value is shared and none is missed, and the root is the inverse.
 
-In the row behind them somebody cracked a nut. It was the professor. He had bought himself a bag of them, because he was in a theatre. "From the seat to the hook, and back to the same seat," he said. "And from the hook to the seat, and back to the same hook. If both are right, one calls it the *inverse function*. I left my gloves on a tram once, by the way. That was a function too." Nobody knew what to say to that.
+![Figure 5. The square from 0 upwards and its inverse, the root. Each point (a, b) of one curve has the partner (b, a) on the other, on the opposite side of the dashed line.](figs/05-en.svg)
 
-## Fourteen verses
+On a drawing the way back is a mirror. If $a$ leads to $b$, then $b$ leads back to $a$, so the point $(a,b)$ becomes $(b,a)$. The two numbers change places, and the picture is folded over along the line $y=x$.
 
-In the evening it worked.
+Whoever reads a foreign thermometer walks backwards as well. From Celsius to Fahrenheit one multiplies by 1.8 and then adds 32. So from 68 degrees Fahrenheit one first takes 32 away, which gives 36, and then divides by 1.8. That is 20 degrees, a pleasant evening. But a photograph that was made smaller by leaving out details is a black shelf. Two photographs that differ a little can give the same small file, and then no program knows which one it was.
 
-There were only thirty people in the hall, the families of the choir, and they had kept their coats on, because there was no hook free for them. They were sitting all over the place. When the last song began, they heard steps in the dark, and then something warm was laid over the chair next to them, and over the one next to that. One after the other the seats were filled with coats. It smelled of wool and of last winter. In the ninth verse an aunt of a tenor got a strange fur in her lap and kept it there. In the fourteenth verse the hero was quite dead, and Oliver laid the last coat down, A left 1, and the light went on.
+## The road so far
 
-Three hundred and eleven coats were sitting in the opera, each on its own seat.
+![Figure 6. How one finds a way back, and when there is one.](figs/06-en.svg)
 
-Alice went along the rows with the lantern and compared the slips. She did not find a single wrong one. In the cloakroom there was just one coat left, on M24. Nobody had carried it anywhere, and somehow none of them had said anything about it.
+::: {.verse}
+**The Way Back**
 
-"There! You see!" cried the director. "One can read everything backwards!" He was so happy that his scarf had got into his mouth. "And now come and look at the hats!"
+| You put your socks on, then your shoes,
+| and when the day is through,
+| the shoes come off before the socks,
+| whatever else you do.
 
-## Eleven hats
+| One coat, one hook, and none left bare:
+| then back the road will run.
+| But where two coats have shared a hook,
+| the hook can't tell which one.
+:::
 
-The hats were the director's own idea.
-
-Nobody may wear a hat in the hall, or those who sit behind can't see. So the thirty people had handed in their hats at the counter. There was no hook free, and so the director had put up a shelf with five hooks, all by himself, and one of them was even straight. He had also thought of a rule for it, and he had not asked anybody. The rule was the size. Hats of size 1 go to hook 1, hats of size 2 go to hook 2, and so on up to 5.
-
-It was a good rule. You could not go wrong with it. Any child could take a hat, look inside and hang it on the right hook. And it looked so tidy.
-
-Now thirty people were standing at the counter. It was half past ten, and the last tram was leaving at twenty to eleven.
-
-"Size?" said the director.
-
-"Three," said a woman.
-
-"Three!" The director took a hat from hook 3 and gave it to her. It was grey, and it fitted. "Size? Four! Size? Three! You see how it goes?" He handed out hats like rolls. The people put them on and they ran, and he waved after them.
-
-Alice looked at the shelf. Four hats had been hanging on hook 1, seven on hook 2, eleven on hook 3, six on hook 4 and two on hook 5. She thought of twenty-one, and how there had been exactly one seat for it. Then she thought: hook 3. She thought it from behind. "Stop," she said, but she did not say it loudly enough.
-
-![Figure 3. The shelf of the director, at half past ten.](figs/3-hats.svg)
-
-An old man was standing at the counter with a grey hat in his hands. He was turning it round and round.
-
-"This isn't mine," he said. "Mine is grey too. But there's a feather in the band, from a jay. It's a small blue one. My wife found it, the last summer that we..." He looked into the hat again, as if the feather might have slipped inside.
-
-"But it's size three," said the director. His voice had become quite small.
-
-Three hats were still hanging on hook 3. They took them all down. They looked at each of them under the lamp, and there was no feather on any of them. Seven people had left with a grey hat of size 3, and the tram had left with them. They would not even notice it, for the hats fitted.
-
-"Can one not work it out?" asked the director. "You have just worked out three hundred and eleven coats!"
-
-"Hook 21 had one coat," said Alice. "Hook 3 had eleven hats. If I know the hook, I only know that it's one of the eleven. The rest isn't *in* there any more." She was looking at the floor. "We could have put a slip into each hat. It would have taken five minutes."
-
-"You didn't know," said Oliver.
-
-"I had seen the shelf," said Alice.
-
-The old man put the strange hat on. "It fits," he said to them, in a kind voice, and that was the worst thing about the whole evening. Then he went out, on foot.
-
-![Figure 4. Twenty to eleven.](figs/4-street.svg)
+At midnight all coats were gone, and the small gentleman had his hat, because he had tried on all three. The long rail was bare, 240 hooks from the door to the stove. Loxenn went along it with a cloth, up to the last hook, and there he stopped. Tomorrow a builder would come and make a new rail for the foyer. What if a row of hooks has no last one?
 
 ## The mathematical secret
 
-Let $f\colon A\to B$ be a function. A function $g\colon B\to A$ is the **inverse** of $f$ if it goes back, whichever side you begin on:
+> **Inverse function.** Let $f:A\to B$. A function $g:B\to A$ is an inverse of $f$ if $g\circ f=\mathrm{id}_A$ and $f\circ g=\mathrm{id}_B$. In words: $g(f(a))=a$ for each $a\in A$, and $f(g(b))=b$ for each $b\in B$. There is at most one inverse, and it is called $f^{-1}$.
+>
+> **When it exists.** The function $f$ has an inverse if and only if $f$ is bijective. Then $f^{-1}(b)$ is the only $a\in A$ with $f(a)=b$.
+>
+> **At most one.** If $g$ and $k$ are both inverses of $f$, then for each $b\in B$ we have $g(b)=g(f(k(b)))=k(b)$. The first step uses $b=f(k(b))$, and the second uses that $g$ undoes $f$.
+>
+> **Reverse order.** If $f:A\to B$ and $g:B\to C$ are bijective, then $(g\circ f)^{-1}=f^{-1}\circ g^{-1}$.
+>
+> **One side only.** If some $g:B\to A$ has $g\circ f=\mathrm{id}_A$, then $f$ is injective. If some $k:B\to A$ has $f\circ k=\mathrm{id}_B$, then $f$ is surjective. Conversely, an injective $f$ has such a $g$ if $A$ is not empty, and a surjective $f$ has such a $k$. For infinite $B$ the last statement needs the axiom of choice.
 
-$$g(f(a))=a\ \text{ for each }a\in A,\qquad f(g(b))=b\ \text{ for each }b\in B.$$
+The sign $f^{-1}$ has now two uses. With a set, $f^{-1}(T)$ is the preimage, and it exists for each function. With an element, $f^{-1}(b)$ is the value of the inverse, and it exists only if $f$ is bijective. It is never the fraction $\frac1{f(b)}$.
 
-One writes it as $f^{-1}$. For one rail the way there and the way back look like this:
+## Alice's notebook
 
-| | left | right |
-| --- | --- | --- |
-| there: from seat $k$ to the hook | $2k-1$ | $2k$ |
-| back: from hook $h$ to the seat | $h$ odd: $\dfrac{h+1}{2}$ | $h$ even: $\dfrac h2$ |
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Inverse function | Loxenn calls the ticket at the hook | To read a rule backwards |
+| Last step first | Shoes and socks | To undo several steps |
+| Shared hook | Three black hats on one shelf | To see what a rule has thrown away |
+| Empty hook | The white shelf | To see for which places nothing was hung up |
+| Two round trips | Ticket, hook, ticket, and hook, ticket, hook | To check a way back |
 
-If there are several steps, the last one is undone first:
+## Think about it
 
-$$(g\circ f)^{-1}=f^{-1}\circ g^{-1}.$$
+1. Find the inverse of $f(x)=5-2x$ on the real numbers, and check both round trips.
+2. A list gives each day of the year its day of the week. Can one read it backwards? What is lost?
+3. A coat A hangs on hook 1 and a coat B on hook 3, and hook 2 is empty. How many ways back are there for which each coat comes home?
 
-Not every function has a way back. If two things share a value, one cannot know which of them it was. That was hook 3. And if there is a value that nobody has, the way back does not know where to go from there. So **a function has an inverse exactly if it is bijective**, if no hook is shared and none is empty. The two men of Thursday had decided about Friday.
-
-You may also change the room, as in 5.4. From $\mathbb{R}$ to $\mathbb{R}$ there is no way back for $x\mapsto x^2$. From $[0,\infty)$ to $[0,\infty)$ there is one, and it is called $\sqrt{\phantom{x}}$. This is why $\sqrt{(-3)^2}=3$ and not $-3$. The root has never heard of the minus sign.
-
-The rule for the hats is not a bad function. One can say of each hat where it belongs. It only keeps the size and forgets the owner, and whatever a rule forgets, no reading backwards will bring it back. There are $39\,916\,800$ ways of giving eleven hats back to eleven people, and only one of them is right.
-
-::: {.play #undo-it}
-![](figs/play-still.svg)
-
-**Undo it.** Above, a number went through the machines, and you see only what came out. Below, you build the way back, from right to left. There are three jobs. Look carefully at the third one. On paper, choose a number in secret, do three steps with it, and tell someone the steps and the result.
+::: {.answers}
+**Answers.** 1. From $b=5-2x$ follows $2x=5-b$, so $f^{-1}(b)=\frac{5-b}2$. There and back: $\frac{5-(5-2x)}2=x$. Back and there: $5-2\cdot\frac{5-b}2=b$. 2. No. More than fifty days of the year are Mondays, and from "Monday" one does not learn which it was. The date is lost. No day of the week is empty, so one could choose one day for each and have half a way back. 3. Two. Hook 1 must send A and hook 3 must send B. Hook 2 is free and can send A or B.
 :::
 
-## Try it at home: the knot in the order
+## History notes
 
-Write down five things that you do before you leave the house, in the right order: socks, shoes, coat, scarf, gloves, or whatever it is in your house. Now write down the way back, step by step, and try whether it works when you come home. Then look for something in the kitchen for which there is no way back at all, not in any order. An egg is a good beginning.
+**The evening on which all passwords were visible.** In 1966, at the Massachusetts Institute of Technology, an administrator edited two files of a large shared computer at the same moment, and the files were mixed up. From then on each user who logged in was shown the list of all passwords as the greeting of the day. It was five o'clock on a Friday. One user noticed it and crashed the machine on purpose, and all passwords had to be changed. Later one began to store passwords in a changed form, by a rule that is easy to use forwards and that nobody knows how to use backwards. When somebody types a word, the computer uses the rule again and compares.
 
-## Puzzles
+*Source: T. Van Vleck, "The IBM 7094 and CTSS", multicians.org.*
 
-1. Think of a number. Multiply it by 3 and add 2. Somebody gets 20. What was the number? Write the way back as a formula.
-2. Let $f(x)=5-2x$ for all real numbers $x$. Find $f^{-1}(y)$, and check it in both directions.
-3. In a class each child gets a card with the month of its birthday. Can one give the cards back without asking? When does it work?
+**Three letters for one building block.** The living cell reads its plan in groups of three letters, called codons. There are 64 of them. Three are stop signs, and the other 61 name the building blocks of proteins, the amino acids. But there are only 20 of these. So this is a function with many shared hooks: from the codon one always finds the amino acid, and from the amino acid one often cannot tell which codon was there. In 1956 Francis Crick wrote in his notes about proteins and information: "Once information has got into a protein it can't get out again."
 
-::: answers
-**1.** $6$. The way back is $\dfrac{y-2}{3}$: first take away 2, then divide by 3. **2.** $f^{-1}(y)=\dfrac{5-y}{2}$. For $5-(5-2x)=2x$, and half of it is $x$. The other way round, $5-2\cdot\dfrac{5-y}{2}=y$. **3.** It works exactly if no two children were born in the same month. With 13 children or more it never works.
-:::
-
-## Where the story is not quite true
-
-A real cloakroom does it more simply: a number on the hat and the same number in your hand. That is Alice's slip, and it turns the size rule into one that can be read backwards. And one thing is missing in the tale. One may *choose* a hat for each of the five hooks, and then one has a way back that is right for the hooks, though not for the people. With infinitely many hooks it is a serious question whether one may choose infinitely often. Mathematicians have a rule of its own for it, the axiom of choice.
-
-## On the landing
-
-It was raining a little when they came back to the train. Oliver had the director's shelf under his arm. The director had taken it off the wall himself. He had wanted to throw it into the harbour, and then he had not been able to do it.
-
-::: verse
-| First into the cloth, then the case, then the strap.
-| To play it: the strap, then the case, then the wrap.
-| But eleven grey hats that one hook had to hold
-| went home on strange heads through the wind and the cold.
-:::
-
-"Perhaps somebody will bring it back," said Oliver. "The one with the feather."
-
-"Tomorrow they come with *umbrellas*," said the director. He was standing under the last lamp and holding his hand out into the rain. "Three hundred and twelve umbrellas! Where do I put three hundred and twelve umbrellas?" Nobody could tell him. "I need more hooks," he said. "And numbers. Proper numbers, one after the other, with no letters and no left and right. I know a builder. His daughter sings in the choir. He always does exactly what one writes down for him."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**It really happened · Friday, five o'clock**
-
-In 1966 many people shared one large computer at MIT in America. Each had a password, and the passwords stood in a file that nobody was supposed to see. One Friday at five in the afternoon somebody made a mistake, and two files changed places. From then on, whoever logged in was shown the passwords of all the others. A colleague noticed it and crashed the whole computer on purpose. Tom Van Vleck spent several hours changing the passwords. He writes that the idea of keeping them only in a form that nobody can turn back comes from that day.
-
-*Source: Tom Van Vleck, The IBM 7094 and CTSS, multicians.org.*
-:::
-
-::: card
-**In their own words · In, but not out again**
-
-A gene is written in four letters, and the cell reads them three at a time. That gives 64 words. Three of them mean "stop", and each of the other 61 stands for a building block of a protein. But there are only 20 building blocks, so many words have to share one, like the hats on hook 3. Whoever sees only the finished protein can't know which word stood in the gene. In October 1956 the biologist Francis Crick wrote down a rule that says even more: "Once information has got into a protein it can't get out again."
-
-*Source: National Human Genome Research Institute, Talking Glossary, "Codon" and "Amino Acids"; Matthew Cobb, PLOS Biology 15 (9), 2017, with the notes of Crick.*
-:::
-
-::: links
-**Next tale:** 5.6, *The Row That Goes On*. A builder gets a slip on which one word is missing.
-
-**Look back:** 5.3, where the order of two steps went wrong for the first time, on the way there. The cat has forgiven everybody.
-
-**A postcard from the station S18** (Exponentials and Logarithms): *"Dear Alice, here somebody asks all day long: how often do I have to double until it is a thousand? That is doubling, read from behind. We have a counter of our own for it, and it is never empty. Almost ten times, by the way. Edmund & Sons, Returns."*
-
-**In the Math3 Handbook:** F1, section 5.5, the definitions `def:inverse-function` and `def:left-inverse`, the theorem `thm:bijective-iff-inverse`, the example `ex:fun-inverse-root`, and the propositions `prop:fun-inverse-composite` and `prop:left-inverse-injective`.
-:::
+*Source: National Human Genome Research Institute, Talking Glossary, "Codon" and "Amino Acids"; M. Cobb, "60 years ago, Francis Crick changed the logic of biology", PLOS Biology, 2017.*
