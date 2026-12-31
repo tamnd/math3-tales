@@ -76,7 +76,7 @@ TEXT = {
                 'The curve s over 6 minus 5 s: flat at first, then steep, with a tangent of slope 6 at the point 1, 1',
                 'Six boxes: the table, pegs, one function, near s = 0, at s = 1, short form']),
     'vi': dict(
-        hook='một chiếc đinh trống', drawers='4000 ngăn kéo đã đầy', table='bảng mới', two='xúc xắc ở trong, mặt chỉ tổng ở ngoài',
+        hook='đinh móc trống', drawers='4000 ngăn kéo đã đầy', table='bảng mới', two='xúc xắc ở trong, mặt đồng hồ ở ngoài',
         umbrellas='số ô trong một ngày', chance='xác suất', tags=['ô', 'gà mái', 'tàu hỏa', 'găng tay mất'],
         peg='số của mấu', factor='thừa số', ticket='thẻ', at='s = 0,1', digits=['mấu 0', 'mấu 1', 'mấu 2', 'mấu 3'], sum='tổng',
         s='s', g='G(s)', slope='độ dốc 1,5 = kỳ vọng', start='0,2 = xác suất không có ô nào', slope6='độ dốc 6 = kỳ vọng', wall='chuỗi chỉ tới đây: s = 1,2',
@@ -112,7 +112,7 @@ def draw(lang, t, num):
     s.add(kit.person(ARCHIVIST, 330, 292, 1.05, 1))
     s.add(kit.person('alice', 398, 292, .9, -1), kit.person('oliver', 452, 292, .95, -1))
     cupboard(s, 536, 62, 142, 228, 9)
-    s.text(690, 32, t['two'], size=14, at='end')
+    s.text(680, 32, t['two'], size=14, at='end')
     s.save('01', lang, next(names))
 
     s = Sheet(700, 280)
