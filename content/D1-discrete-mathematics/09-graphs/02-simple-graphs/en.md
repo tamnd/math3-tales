@@ -7,7 +7,7 @@ by: "A notice in a garden on Emmisk"
 
 Three brothers on the island of Allisk had not spoken to one another for nine years. Before that they had spoken once too often, about the bridge to Borrisk. Each of them wanted to build it. In the end each of them did, one bridge of stone, one of wood and one of rope, side by side, so that none of the three ever had to say good morning on the way to the baker.
 
-The map clerk had to draw all this. Five small islands lie outside the harbour, Allisk, Borrisk, Cattisk, Dunnisk and Emmisk, and she knew them well. On Emmisk there lives a man who loves bridges and hates to go away, so he has built one that begins in his garden and ends in his garden. Her map of the five islands had eight lines.
+The map clerk had to draw all this. Five small islands lie outside the harbour, Allisk, Borrisk, Cattisk, Dunnisk and Emmisk. On Emmisk there lives a man who loves bridges and hates to go away, so he has built one that begins in his garden and ends in his garden. The map of the five islands had eight lines.
 
 Now a letter had come from the post office. The postmaster was grateful for the lovely map, but he asked one thing only: *between which two islands is there a bridge?* Would she kindly leave out the rest? Oliver sharpened a pencil and Alice took the eraser. What has to stay on such a map, and how many lines can there be at most?
 
@@ -17,7 +17,7 @@ Now a letter had come from the post office. The postmaster was grateful for the 
 
 As in Chapter 9.1, an island becomes a dot and a bridge becomes a line, and where the pencil puts them does not matter. This is a graph. The five dots are called $a,b,c,d,e$, after their first letters.
 
-Alice read the question again. If there is a stone bridge between $a$ and $b$, then the answer for this pair is yes. A wooden one beside it says yes a second time. So two of the three lines went. The bridge on Emmisk begins and ends at $e$, and the postmaster asked about two islands, so this line went too. Five were left: $ab,ac,bc,cd,de$.
+Alice read the question again. If there is a stone bridge between $a$ and $b$, then the answer for this pair is yes. A wooden one beside it says yes a second time. So two of the three lines went. The bridge on Emmisk begins and ends at $e$. Such a line is called a **loop**. The postmaster asked about two islands, so the loop went too. Five were left: $ab,ac,bc,cd,de$.
 
 ::: {.verse}
 **The Three Brothers**
@@ -30,14 +30,14 @@ Alice read the question again. If there is a stone bridge between $a$ and $b$, t
 | "Is there a way?" the postman said.
 |     He asked for nothing more.
 | Two bridges stayed at home in bed,
-|     And one went to the door.
+|     One answered at the door.
 :::
 
 What is left has a short name. It is a **simple graph**: a set $V$ of dots and a set $E$ of pairs, and each pair consists of two different dots. One writes $G=(V,E)$. Here small letters are islands, and capital letters are whole collections:
 
 $$V=\{a,b,c,d,e\},\qquad E=\{ab,ac,bc,cd,de\}$$
 
-The rule "at most one line between two" needs no policeman. A set does not hold the same thing twice, as Chapter 1 told, and so the pair $ab$ is in it or it is not. And a pair of two different dots cannot be $ee$. By the way, $ab$ and $ba$ are the same pair, because a bridge has no front.
+The rule "at most one line between two" is built in. A set does not hold the same thing twice, as Chapter 1 told, and so the pair $ab$ is in it or it is not. And a pair of two different dots cannot be $ee$. By the way, $ab$ and $ba$ are the same pair, because a bridge has no front.
 
 ![Figure 2. The simple graph of the five islands. One line for each pair that is joined.](figs/02-en.svg)
 
@@ -77,7 +77,9 @@ $$\frac{n(n-1)}2$$
 
 pairs. A simple graph with $n$ dots has at most that many lines, because it has no more pairs. If all of them are there, the graph is called **complete**.
 
-![Figure 4. Five dots with all ten lines. Beside each dot stands how many lines were new when it came.](figs/04-en.svg)
+Figure 4 counts the same ten lines in another way. The islands come one after another, and each newcomer is joined to all who are there. The first brings no line, the second one, the third two, then three, then four: $0+1+2+3+4=10$.
+
+![Figure 4. Five dots with all ten lines. Beside each dot stands how many new lines it brought.](figs/04-en.svg)
 
 | Dots $n$ | 2 | 3 | 4 | 5 | 10 | 100 |
 |---|---:|---:|---:|---:|---:|---:|
@@ -97,13 +99,13 @@ Alice looked at the ends of his list. If there are five different numbers, then 
 
 ![Figure 5. An island with 4 neighbours is joined to all. An island with 0 is joined to none. Both cannot be on one map.](figs/05-en.svg)
 
-The first says yes and the second says no. So $0$ and $4$ are never on the same map, at most four of the five numbers can be used, and two of the five islands must share one. (Five letters in four boxes: this is the pigeonhole principle of Chapter 4.) The same reason works for each simple graph with two or more dots. With $n$ dots the numbers go from $0$ to $n-1$, and the first and the last of them shut each other out. A graph with one dot is an exception, for it has nobody to share with.
+The first is joined to everybody, and the second to nobody. That cannot both be true. So $0$ and $4$ are never on the same map. At most four different degrees are left for five islands, and two islands must share one. (Five letters in four boxes: this is the pigeonhole principle of Chapter 4.) The same reason works for each simple graph with two or more dots. With $n$ dots the numbers go from $0$ to $n-1$, and the first and the last of them shut each other out. A graph with one dot is an exception, for it has nobody to share with.
 
-What is the best that Oliver can do? Not five bells. Four is impossible as well. Suppose four islands have a bell. Their numbers are different, and the fifth has none of these numbers, or somebody would lose the bell. But then all five are different again. Three bells are possible: Oliver drew $ab,ac,ad,ae,bc,bd$, and the degrees are $4,3,2,2,1$.
+What is the best that Oliver can do? Not five bells. Four is impossible as well. Suppose four islands have a bell, and look at the fifth. If its number were the same as one of the four, that island would lose its bell. So the fifth number is different from the four others. But then all five are different, and this we have just ruled out. Three bells are possible: Oliver drew $ab,ac,ad,ae,bc,bd$, and the degrees are $4,3,2,2,1$.
 
 ![Figure 6. The best plan: three islands get a bell. The two with the number 2 get none.](figs/06-en.svg)
 
-And if lines may be twins, and if one counts bridges instead of neighbours? Then draw three dots $x,y,z$ with one line $xz$ and two lines $yz$. They have $1$, $2$ and $3$ line ends. All are different, so our sentence was about simple graphs. Perhaps the three brothers had been thinking of a bell.
+And if lines may be twins, and if one counts bridges instead of neighbours? Then draw three dots $x,y,z$ with one line $xz$ and two lines $yz$. They have $1$, $2$ and $3$ line ends. All are different, so our sentence is true for simple graphs only.
 
 ## The list and the map
 
@@ -111,11 +113,11 @@ If one writes the degrees of a graph from large to small, one has its **degree s
 
 ![Figure 7. Two graphs with the list 3, 2, 2, 2, 1. The left one has a ring of three, the right one has a ring of four.](figs/07-en.svg)
 
-At the other end from the contest are graphs where all degrees are equal. They are called **regular**, and no council gives them a bell. In a ring each dot has degree $2$. If people dance in pairs and a line means "dances with", each has degree $1$. The corners and the edges of a die are a graph in which each corner has degree $3$.
+The opposite of the contest are graphs where all degrees are equal. They are called **regular**. In a ring each dot has degree $2$. If people dance in pairs and a line means "dances with", each has degree $1$. The corners and the edges of a die are a graph in which each corner has degree $3$.
 
 ## The road so far
 
-![Figure 8. From eight bridges to the numbers that must repeat.](figs/08-en.svg)
+![Figure 8. Why two of five islands have the same number.](figs/08-en.svg)
 
 The postmaster got his five lines. The council sent out two bells and kept the others in a box. With the plan went a polite letter, and at its foot Alice had written this.
 

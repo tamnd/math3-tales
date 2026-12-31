@@ -8,10 +8,9 @@ from sums import BEST, ISLES, LINES, OLD, SQUARE, degrees, neighbours
 NAMES = ('Allisk', 'Borrisk', 'Cattisk', 'Dunnisk', 'Emmisk')
 TEXT = {
     'en': dict(
-        stone='stone', wood='wood', rope='rope', back='comes back', cent='c', ring='neighbours of c', new='new lines', all='joined to all', none='joined to none', ask='A line here?',
+        stone='stone', wood='wood', rope='rope', back='comes back', cent='c', ring='neighbours of c', new='new lines', one='new line', all='joined to all', none='joined to none', ask='A line here?',
         bell='bell', same='the same number: no bell', three='a ring of three', four='a ring of four',
-        road=[('Eight bridges', 'twins and one that returns'), ('Simple graph', 'a set of pairs'), ('Neighbours', 'one line away'),
-              ('At most n(n − 1)/2', 'each counted twice'), ('0 and n − 1', 'never on one map'), ('Two share', 'a number must repeat')],
+        road=[('0, 1, 2, 3, 4', 'the possible degrees'), ('0 and 4', 'never both on one map'), ('4 for 5 islands', 'so two are equal')],
         titles=['Five islands. Three bridges between Allisk and Borrisk, one each from Allisk and Borrisk to Cattisk, from Cattisk to Dunnisk, from Dunnisk to Emmisk, and one from Emmisk to itself',
                 'Five dots a, b, c, d, e with the lines ab, ac, bc, cd, de',
                 'The same graph. The dots a, b and d have a ring, because they are joined to c',
@@ -19,12 +18,11 @@ TEXT = {
                 'A dot with lines to all four others beside a dot without lines, and a question mark between them',
                 'The lines ab, ac, ad, ae, bc, bd with the degrees 4, 3, 2, 2, 1. Three dots have a bell',
                 'Two graphs with the degrees 3, 2, 2, 2, 1. One has a ring of three dots, the other a ring of four',
-                'Six steps from eight bridges to two islands with the same number']),
+                'Three boxes. The degrees 0, 1, 2, 3, 4 are possible, 0 and 4 are never on one map, and four numbers for five islands make two equal']),
     'vi': dict(
-        stone='đá', wood='gỗ', rope='dây', back='quay về', cent='c', ring='láng giềng của c', new='đường mới', all='nối với tất cả', none='không nối với ai', ask='Có đường ở đây?',
+        stone='đá', wood='gỗ', rope='dây', back='quay về', cent='c', ring='láng giềng của c', new='đường mới', one='đường mới', all='nối với tất cả', none='không nối với ai', ask='Ở đây có đường không?',
         bell='chuông', same='trùng số: không có chuông', three='vòng ba chấm', four='vòng bốn chấm',
-        road=[('Tám cây cầu', 'trùng nhau và quay về'), ('Đơn đồ thị', 'một tập hợp các cặp'), ('Láng giềng', 'cách một đường nối'),
-              ('Tối đa n(n − 1)/2', 'mỗi cầu bị đếm hai lần'), ('0 và n − 1', 'không ở chung bản đồ'), ('Hai đảo trùng', 'phải có số lặp lại')],
+        road=[('0, 1, 2, 3, 4', 'các bậc có thể có'), ('0 và 4', 'không cùng có mặt'), ('4 số, 5 đảo', 'nên có hai đảo trùng')],
         titles=['Năm hòn đảo. Ba cây cầu giữa Allisk và Borrisk, từ Allisk và Borrisk mỗi đảo một cầu sang Cattisk, rồi Cattisk sang Dunnisk, Dunnisk sang Emmisk, và một cầu từ Emmisk về chính nó',
                 'Năm chấm a, b, c, d, e với các đường ab, ac, bc, cd, de',
                 'Vẫn đồ thị ấy. Các chấm a, b và d được khoanh tròn vì nối với c',
@@ -32,7 +30,7 @@ TEXT = {
                 'Một chấm nối với cả bốn chấm kia đứng cạnh một chấm không có đường nào, giữa hai chấm là dấu hỏi',
                 'Các đường ab, ac, ad, ae, bc, bd với các bậc 4, 3, 2, 2, 1. Ba chấm có chuông',
                 'Hai đồ thị cùng có các bậc 3, 2, 2, 2, 1. Một đồ thị có vòng ba chấm, đồ thị kia có vòng bốn chấm',
-                'Sáu bước từ tám cây cầu đến hai đảo trùng số']),
+                'Ba ô. Các bậc có thể có là 0, 1, 2, 3, 4, bậc 0 và bậc 4 không ở chung bản đồ, bốn số cho năm đảo thì có hai đảo trùng']),
 }
 WATER, LAND, WOOD = '#cfe3ee', '#dfe8c8', '#a87b4f'
 AT = {'a': (0, -1), 'b': (0, 1), 'c': (1.5, 0), 'd': (3, 0), 'e': (4.5, 0)}
@@ -69,14 +67,14 @@ def bell(s, x, y):
 def islands(t, num):
     s = Sheet(700, 350)
     s.rect(0, 0, 700, 350, WATER)
-    at = {'a': (105, 80), 'b': (105, 270), 'c': (300, 175), 'd': (450, 175), 'e': (596, 175)}
+    at = {'a': (120, 80), 'b': (120, 270), 'c': (300, 175), 'd': (450, 175), 'e': (596, 175)}
     seen = Counter()
     for x, y in OLD:
         if x == y:
             s.path('M578 152C540 60 652 60 614 152', stroke=INK, width=15)
             s.path('M578 152C540 60 652 60 614 152', stroke=WOOD, width=11)
             continue
-        push = 0 if (x, y) != ('a', 'b') else 34 * (seen[x + y] - 1)
+        push = 0 if (x, y) != ('a', 'b') else (-50, -16, 48)[seen[x + y]]
         seen[x + y] += 1
         (p, q), (u, v) = at[x], at[y]
         colour = (['#b9b4aa', WOOD, '#e3cf9a'][seen['ab'] - 1]) if (x, y) == ('a', 'b') else WOOD
@@ -86,9 +84,9 @@ def islands(t, num):
         x, y = at[v]
         s.add(f'<ellipse cx="{x}" cy="{y}" rx="60" ry="36" fill="{LAND}" stroke="{GREY}" stroke-width="1.5"/>')
         s.text(x, y + 6, name, bold=True)
-    s.text(54, 180, t['stone'], at='end')
-    s.text(150, 180, t['rope'], at='start')
-    s.text(105, 338, t['wood'])
+    s.text(58, 180, t['stone'], at='end')
+    s.text(180, 180, t['rope'], at='start')
+    s.text(133, 180, t['wood'], size=14)
     s.text(596, 66, t['back'])
     return s
 
@@ -126,7 +124,7 @@ def whole(t, num):
     for i, (v, (x, y)) in enumerate(at.items()):
         s.dot(x, y, BLUE, 16, v)
         u, w = [(30, -8), (30, 6), (30, 12), (-30, 12), (-30, 6)][i]
-        s.text(x + u, y + w, f'+{i} {t["new"]}' if i else '0', at='start' if u > 0 else 'end')
+        s.text(x + u, y + w, f'+{i} {t["new" if i > 1 else "one"]}' if i else '0', at='start' if u > 0 else 'end')
     return s
 
 
@@ -178,7 +176,7 @@ def twolists(t, num):
 
 
 def road(t, num):
-    s = Sheet(700, 215)
+    s = Sheet(700, 96)
     s.road(t['road'])
     return s
 

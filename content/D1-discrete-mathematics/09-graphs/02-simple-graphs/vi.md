@@ -7,7 +7,7 @@ by: "Tấm biển trong một khu vườn trên đảo Emmisk"
 
 Ba anh em nhà nọ trên đảo Allisk đã chín năm không nói với nhau câu nào. Trước đó thì họ có nói, và nói hơi quá, về cây cầu sang đảo Borrisk. Ai cũng muốn được xây. Rốt cuộc ai cũng xây thật: một cầu đá, một cầu gỗ và một cầu dây, nằm sát cạnh nhau, để sáng sáng đi mua bánh mì khỏi ai phải chào ai.
 
-Bà giữ bản đồ thì phải vẽ hết những thứ ấy. Ngoài cửa cảng có năm hòn đảo nhỏ là Allisk, Borrisk, Cattisk, Dunnisk và Emmisk, và bà thuộc chúng như lòng bàn tay. Trên Emmisk có một ông rất mê cầu mà lại ghét đi xa, nên ông xây một cây cầu bắt đầu ở vườn nhà mình và kết thúc cũng ở vườn nhà mình. Tấm bản đồ năm đảo của bà vì thế có tám đường.
+Bà giữ bản đồ thì phải vẽ hết những thứ ấy. Ngoài cửa cảng có năm hòn đảo nhỏ là Allisk, Borrisk, Cattisk, Dunnisk và Emmisk. Trên Emmisk có một ông rất mê cầu mà lại ghét đi xa, nên ông xây một cây cầu bắt đầu ở vườn nhà mình và kết thúc cũng ở vườn nhà mình. Tấm bản đồ năm đảo của bà vì thế có tám đường.
 
 Rồi có thư của bưu điện. Ông trưởng bưu điện cảm ơn tấm bản đồ rất đẹp, nhưng ông chỉ hỏi một điều: *giữa hai đảo nào thì có cầu?* Phiền bà bỏ giúp những thứ còn lại. Oliver gọt bút chì, Alice cầm cục tẩy. Trên một tấm bản đồ như vậy phải giữ lại những gì, và nhiều nhất thì có thể có bao nhiêu đường?
 
@@ -15,29 +15,29 @@ Rồi có thư của bưu điện. Ông trưởng bưu điện cảm ơn tấm b
 
 ![Hình 1. Năm hòn đảo với đủ tám cây cầu. Ba anh em xây cầu cạnh nhau, còn cây cầu trên Emmisk thì quay về chỗ cũ.](figs/01-vi.svg)
 
-Như ở Chương 9.1, mỗi đảo thành một dấu chấm, mỗi cây cầu thành một đường nối, còn bút chì đặt chúng ở đâu thì không quan trọng. Đó là một đồ thị. Năm chấm được gọi là $a,b,c,d,e$, theo chữ đầu của tên đảo.
+Như ở truyện 9.1, mỗi đảo thành một dấu chấm, mỗi cây cầu thành một đường nối, còn bút chì đặt chúng ở đâu thì không quan trọng. Đó là một đồ thị. Năm chấm được gọi là $a,b,c,d,e$, theo chữ đầu của tên đảo.
 
-Alice đọc lại câu hỏi. Nếu giữa $a$ và $b$ có cầu đá thì câu trả lời cho hai đảo này là "có". Thêm cầu gỗ bên cạnh thì cũng chỉ là "có" thêm lần nữa. Vậy trong ba đường bỏ được hai. Cây cầu trên Emmisk bắt đầu ở $e$ và kết thúc ở $e$, mà ông trưởng bưu điện hỏi về hai đảo, nên đường này cũng bỏ. Còn lại năm đường: $ab,ac,bc,cd,de$.
+Alice đọc lại câu hỏi. Nếu giữa $a$ và $b$ có cầu đá thì câu trả lời cho hai đảo này là "có". Thêm cầu gỗ bên cạnh thì cũng chỉ là "có" thêm lần nữa. Vậy trong ba đường bỏ được hai. Cây cầu trên Emmisk bắt đầu ở $e$ và kết thúc ở $e$. Đường như thế gọi là **khuyên**. Ông trưởng bưu điện hỏi về hai đảo, nên cái khuyên này cũng bỏ. Còn lại năm đường: $ab,ac,bc,cd,de$.
 
 ::: {.verse}
 **Ba anh em**
 
 | Anh cả xây cầu đá,
-| Anh hai ghép gỗ dày,
+| Anh thứ ghép gỗ dày,
 | Chú út giăng thừng bện
 | Sát ngay hai cầu này.
 |
 | Người đưa thư chỉ hỏi:
 | "Có lối sang kia không?"
 | Một cầu lên tiếng: "Có!"
-| Hai cầu ngủ bên sông.
+| Hai cầu ngủ giấc nồng.
 :::
 
 Thứ còn lại có một cái tên ngắn: **đơn đồ thị**. Nó gồm một tập hợp $V$ các chấm và một tập hợp $E$ các cặp, mỗi cặp là hai chấm khác nhau. Người ta viết $G=(V,E)$. Ở đây chữ thường chỉ các đảo, chữ hoa chỉ cả một tập hợp:
 
 $$V=\{a,b,c,d,e\},\qquad E=\{ab,ac,bc,cd,de\}$$
 
-Luật "giữa hai chấm tối đa một đường" không cần ai đứng canh. Chương 1 đã kể rằng một tập hợp không chứa cùng một thứ hai lần, nên cặp $ab$ hoặc có mặt, hoặc không. Còn cặp gồm hai chấm khác nhau thì không thể là $ee$. Nhân tiện, $ab$ và $ba$ là một cặp, vì cây cầu không có đầu trước đầu sau.
+Luật "giữa hai chấm tối đa một đường" đã có sẵn trong cách viết ấy. Chương 1 đã kể rằng một tập hợp không chứa cùng một thứ hai lần, nên cặp $ab$ hoặc có mặt, hoặc không. Còn cặp gồm hai chấm khác nhau thì không thể là $ee$. Nhân tiện, $ab$ và $ba$ là một cặp, vì cây cầu không có đầu trước đầu sau.
 
 ![Hình 2. Đơn đồ thị của năm hòn đảo. Mỗi cặp được nối có một đường.](figs/02-vi.svg)
 
@@ -45,7 +45,7 @@ Tấm bản đồ cũ không sai. Nó dành cho những câu hỏi khác.
 
 | Câu hỏi | Cần gì |
 |---|---|
-| Thư đi từ $a$ sang $b$ mà không cần thuyền được không? | Một đơn đồ thị |
+| Không có thuyền thì thư có sang được $b$ từ $a$ không? | Một đơn đồ thị |
 | Nếu cầu đá đóng cửa, bên cạnh còn cầu nào không? | Một đồ thị có đường nối trùng nhau |
 | Ai phải trả tiền cho bao nhiêu cây cầu? | Đủ cả tám đường |
 
@@ -77,7 +77,9 @@ $$\frac{n(n-1)}2$$
 
 Một đơn đồ thị có $n$ chấm thì có nhiều nhất ngần ấy đường, vì không còn cặp nào nữa. Khi có đủ tất cả các đường, đồ thị được gọi là **đầy đủ**.
 
-![Hình 4. Năm chấm với đủ mười đường. Số cạnh mỗi chấm cho biết khi chấm ấy đến thì thêm bao nhiêu đường mới.](figs/04-vi.svg)
+Hình 4 đếm mười đường ấy theo một cách khác. Các đảo đến lần lượt, đảo nào mới đến cũng nối với tất cả các đảo đã có mặt. Đảo đầu tiên không đem đến đường nào, đảo thứ hai đem đến một, đảo thứ ba hai, rồi ba, rồi bốn: $0+1+2+3+4=10$.
+
+![Hình 4. Năm chấm với đủ mười đường. Con số ghi bên mỗi chấm cho biết chấm ấy đến thì thêm bao nhiêu đường mới.](figs/04-vi.svg)
 
 | Số chấm $n$ | 2 | 3 | 4 | 5 | 10 | 100 |
 |---|---:|---:|---:|---:|---:|---:|
@@ -85,7 +87,7 @@ Một đơn đồ thị có $n$ chấm thì có nhiều nhất ngần ấy đư�
 
 Con số này xuất hiện ở mọi nơi mà ai cũng gặp mỗi người khác đúng một lần. Mười kỳ thủ, hai người bất kỳ đấu với nhau một ván, cần $45$ ván cờ. Một trăm khách bắt tay nhau đủ lượt là $4950$ cái bắt tay, và chủ nhà đừng nên đợi xong mới dọn xúp.
 
-## Cuộc thi không ai thắng hết
+## Cuộc thi không thể ai cũng thắng
 
 Sau lá thư còn một tờ nữa. Hội đồng cảng treo giải: đảo nào có số láng giềng không trùng với đảo nào khác thì được một chiếc chuông bạc. Hiện giờ các con số là $2,2,3,2,1$. Như thế Cattisk được chuông nhờ số $3$, Emmisk được chuông nhờ số $1$, còn ba đảo kia đành thôi.
 
@@ -97,13 +99,13 @@ Alice nhìn vào hai đầu danh sách của cậu. Nếu có năm số khác nh
 
 ![Hình 5. Đảo có 4 láng giềng nối với tất cả. Đảo có 0 láng giềng không nối với ai. Hai đảo ấy không thể cùng ở trên một bản đồ.](figs/05-vi.svg)
 
-Đảo thứ nhất bảo có, đảo thứ hai bảo không. Vậy $0$ và $4$ không bao giờ ở chung một bản đồ, trong năm số chỉ dùng được nhiều nhất bốn, và hai trong năm đảo phải trùng số. (Năm lá thư bỏ vào bốn hộp: đó là nguyên lý Dirichlet của Chương 4.) Lý do ấy đúng cho mọi đơn đồ thị có từ hai chấm trở lên. Với $n$ chấm, các số chạy từ $0$ đến $n-1$, và số đầu với số cuối luôn loại trừ nhau. Riêng đồ thị một chấm là ngoại lệ, vì chấm ấy không có ai để mà trùng.
+Đảo thứ nhất nối với mọi đảo, đảo thứ hai không nối với đảo nào. Hai điều ấy không thể cùng đúng. Vậy bậc $0$ và bậc $4$ không bao giờ ở chung một bản đồ. Năm đảo chỉ còn nhiều nhất bốn bậc khác nhau để chia, nên phải có hai đảo trùng số. (Năm lá thư bỏ vào bốn hộp: đó là nguyên lý Dirichlet của Chương 4.) Lý do ấy đúng cho mọi đơn đồ thị có từ hai chấm trở lên. Với $n$ chấm, các số chạy từ $0$ đến $n-1$, và số đầu với số cuối luôn loại trừ nhau. Riêng đồ thị một chấm là ngoại lệ, vì chấm ấy không có ai để mà trùng.
 
-Vậy Oliver làm được tốt nhất đến đâu? Năm chuông thì không được. Bốn chuông cũng không. Giả sử bốn đảo có chuông. Bốn số của chúng khác nhau, và số của đảo thứ năm không trùng với số nào trong đó, nếu trùng thì có đảo mất chuông. Nhưng như thế là cả năm số lại khác nhau. Ba chuông thì được: Oliver vẽ $ab,ac,ad,ae,bc,bd$, và các bậc là $4,3,2,2,1$.
+Vậy Oliver làm được tốt nhất đến đâu? Năm chuông thì không được. Bốn chuông cũng không. Giả sử bốn đảo có chuông, và ta nhìn sang đảo thứ năm. Nếu số của nó trùng với số của một trong bốn đảo kia thì đảo kia mất chuông. Vậy số của nó khác cả bốn số kia. Nhưng thế thì cả năm số khác nhau, điều ta vừa thấy là không thể. Ba chuông thì được: Oliver vẽ $ab,ac,ad,ae,bc,bd$, và các bậc là $4,3,2,2,1$.
 
 ![Hình 6. Bản vẽ tốt nhất: ba đảo được chuông. Hai đảo cùng số 2 thì không.](figs/06-vi.svg)
 
-Còn nếu cho phép đường nối trùng nhau, và đếm số cầu thay vì số láng giềng? Khi ấy hãy vẽ ba chấm $x,y,z$ với một đường $xz$ và hai đường $yz$. Số đầu đường nối ở ba chấm là $1$, $2$ và $3$. Ba số đều khác nhau, vậy điều ta vừa chứng minh là chuyện của đơn đồ thị. Biết đâu ngày trước ba anh em cũng đã nghĩ đến một chiếc chuông.
+Còn nếu cho phép đường nối trùng nhau, và đếm số cầu thay vì số láng giềng? Khi ấy hãy vẽ ba chấm $x,y,z$ với một đường $xz$ và hai đường $yz$. Số đầu đường nối ở ba chấm là $1$, $2$ và $3$. Ba số đều khác nhau, vậy điều ta vừa chứng minh chỉ đúng với đơn đồ thị.
 
 ## Danh sách và bản đồ
 
@@ -111,21 +113,21 @@ Viết các bậc của một đồ thị từ lớn đến nhỏ, ta được *
 
 ![Hình 7. Hai đồ thị cùng có danh sách 3, 2, 2, 2, 1. Đồ thị bên trái có một vòng ba chấm, đồ thị bên phải có một vòng bốn chấm.](figs/07-vi.svg)
 
-Ở phía ngược hẳn với cuộc thi là những đồ thị có mọi bậc bằng nhau. Chúng gọi là đồ thị **đều**, và chẳng hội đồng nào trao chuông cho chúng. Trong một chiếc vòng, chấm nào cũng có bậc $2$. Khi mọi người khiêu vũ từng đôi và đường nối nghĩa là "nhảy với", ai cũng có bậc $1$. Các đỉnh và cạnh của một con xúc xắc là một đồ thị trong đó mỗi đỉnh có bậc $3$.
+Trái hẳn với cuộc thi, có những đồ thị mà bậc nào cũng bằng nhau. Chúng gọi là đồ thị **đều**. Trong một chiếc vòng, chấm nào cũng có bậc $2$. Khi mọi người khiêu vũ từng đôi và đường nối nghĩa là "nhảy với", ai cũng có bậc $1$. Các đỉnh và cạnh của một con xúc xắc là một đồ thị trong đó mỗi đỉnh có bậc $3$.
 
 ## Con đường đã đi
 
-![Hình 8. Từ tám cây cầu đến những con số buộc phải trùng.](figs/08-vi.svg)
+![Hình 8. Vì sao trong năm đảo có hai đảo trùng số.](figs/08-vi.svg)
 
 Ông trưởng bưu điện nhận được năm đường của mình. Hội đồng cảng gửi đi hai chiếc chuông, những chiếc kia cất lại vào hộp. Kèm bản vẽ có một lá thư lễ phép, và dưới cùng Alice chép mấy câu này.
 
 ::: {.verse}
 **Năm chiếc chuông**
 
-| Đảo mang số bốn rộng giao,
-|     Đảo không có bạn, chẳng chào một ai.
-| Thử tìm cho đủ cả hai,
-|     Vẽ chung một tấm, vẽ hoài không ra.
+| Đảo này quen khắp, đảo kia
+|     Chẳng quen ai cả, sớm khuya một mình.
+| Vẽ chung vào một tấm hình,
+|     Bút cùn, giấy rách, thình lình hiểu ra:
 |
 | Năm nơi, bốn số thôi mà,
 |     Thế nào cũng có hai nhà trùng nhau.
@@ -151,7 +153,7 @@ $|N(v)|$ là số phần tử của tập hợp $N(v)$. Hai ký hiệu $\delta$ 
 
 | Ý | Hình để nhớ | Dùng để làm gì |
 |---|---|---|
-| Đơn đồ thị | Một cầu trả lời, hai cầu ngủ bên sông | Chỉ hỏi ai nối với ai |
+| Đơn đồ thị | Một cầu trả lời, hai cầu ngủ | Chỉ hỏi ai nối với ai |
 | Láng giềng | Ba vòng khoanh quanh $a$, $b$ và $d$ | Đọc ngay những gì cách một đường nối |
 | Nhiều nhất $n(n-1)/2$ | Mỗi cầu bị đếm ở cả hai bờ | Đếm ván cờ, cái bắt tay, mọi cặp phải thử |
 | Hai bậc bằng nhau | Đảo mang số 4 và đảo mang số 0 | Chứng minh một kế hoạch không thể có |
@@ -169,6 +171,6 @@ $|N(v)|$ là số phần tử của tập hợp $N(v)$. Hai ký hiệu $\delta$ 
 
 ## Ghi chú lịch sử
 
-**Cuốn sách vứt bỏ hình học.** Cuốn giáo trình đầu tiên về đồ thị ra mắt ở Leipzig năm 1936. Tác giả là Dénes Kőnig, dạy học ở Budapest, và nhan đề cho biết sách nói về đồ thị hữu hạn và vô hạn. Trong lời nói đầu ông giải thích cách nhìn của mình. Ông không gán cho đỉnh và cạnh của đồ thị một nội dung hình học nào. Đỉnh là một thứ phân biệt được với các đỉnh khác, còn cạnh chẳng qua là sự hợp lại của hai đầu mút. Đó chính là cạnh hiểu như một cặp, đúng thứ ông trưởng bưu điện cần, không có chiều dài và không có chỗ đứng trên giấy.
+**Cuốn sách vứt bỏ hình học.** Cuốn giáo trình đầu tiên về đồ thị ra mắt ở Leipzig năm 1936. Tác giả là Dénes Kőnig, dạy học ở Budapest, và nhan đề cho biết sách nói về đồ thị hữu hạn và vô hạn. Trong lời nói đầu ông giải thích cách nhìn của mình. Ông không gán cho đỉnh và cạnh của đồ thị một nội dung hình học nào. Đỉnh là một thứ phân biệt được với các đỉnh khác, còn cạnh chẳng qua là hai đầu mút gộp lại. Đó chính là cạnh hiểu như một cặp, đúng thứ ông trưởng bưu điện cần, không có chiều dài và không có chỗ đứng trên giấy.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Dénes König", MacTutor, Đại học St Andrews, đọc ngày 31 tháng 12 năm 2026.*
