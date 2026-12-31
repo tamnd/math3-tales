@@ -148,7 +148,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
 | 8.1 | The Rules of the Yard | Nội quy của bãi đá | The mason has a short list of rules and gets all the others from it, even that nothing lies between 0 and 1 |
-| 8.2 | What Goes In without a Rest | Chia vào không thừa mẩu nào | Which rods fit into the long stone, and what then fits into sums |
+| 8.2 | What Goes In without a Rest | Vừa khít, không thừa mẩu nào | Which rods fit into the long stone, and what then fits into sums |
 | 8.3 | The Last Cart | Chiếc xe cuối cùng | Each load fills some carts and leaves one rest, and the rest is smaller than a cart. Also for debts |
 | 8.4 | The Longest Rod That Fits Both | Cây thước dài nhất vừa cả hai | Alice cuts the short from the long, again and again, and the last piece is the answer |
 | 8.5 | The Two Jugs | Hai chiếc bình | Jugs of 3 and 5 make each litre. Jugs of 6 and 15 never make 4, and nobody has to try |
