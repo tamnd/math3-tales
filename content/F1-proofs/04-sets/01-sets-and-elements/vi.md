@@ -102,7 +102,7 @@ Còn một cách viết thứ hai cũng có vạch đứng, nhưng xếp ngượ
 
 Có những khúc trên trục số hay dùng đến nỗi phải đặt tên riêng. Dấu ngoặc vuông lấy cả đầu mút, dấu ngoặc tròn bỏ đầu mút ra. Lấy cả hai đầu mút thì gọi là **đoạn**, bỏ cả hai thì gọi là **khoảng**, chỉ lấy một thì gọi là **nửa khoảng**.
 
-| Kí hiệu | Số $x$ thuộc tập hợp này khi và chỉ khi | Có số $1$ không? Có số $3$ không? |
+| Ký hiệu | Số $x$ thuộc tập hợp này khi và chỉ khi | Có số $1$ không? Có số $3$ không? |
 |---|---|---|
 | đoạn $[1;3]$ | $1\le x\le3$ | có, có |
 | khoảng $(1;3)$ | $1<x<3$ | không, không |
@@ -115,7 +115,7 @@ Dấu $+\infty$ (dương vô cực) không phải là một số. Nó chỉ báo
 
 ## Chiếc hộp chẳng đựng gì
 
-Dưới đáy tủ, Oliver tìm được một chiếc hộp dẹt màu xám. Danh sách kèm theo là một tờ giấy trắng. Cậu định đem vứt, nhưng Alice hỏi hộp có thìa không, và hộp đáp. Cô hỏi có vịt gỗ không, hộp cũng đáp. Hỏi gì hộp cũng trả lời, và lần nào cũng là không. Ta chỉ được đòi ở một chiếc hộp có thế. Vậy đây cũng là một tập hợp, gọi là **tập rỗng**, kí hiệu $\varnothing$. Cũng có thể tạo ra tập rỗng bằng một câu hỏi không ai đáp là có: $\{x\in\mathbb N\mid x+1=0\}=\varnothing$.
+Dưới đáy tủ, Oliver tìm được một chiếc hộp dẹt màu xám. Danh sách kèm theo là một tờ giấy trắng. Cậu định đem vứt, nhưng Alice hỏi hộp có thìa không, và hộp đáp. Cô hỏi có vịt gỗ không, hộp cũng đáp. Hỏi gì hộp cũng trả lời, và lần nào cũng là không. Ta chỉ được đòi ở một chiếc hộp có thế. Vậy đây cũng là một tập hợp, gọi là **tập rỗng**, ký hiệu $\varnothing$. Cũng có thể tạo ra tập rỗng bằng một câu hỏi không ai đáp là có: $\{x\in\mathbb N\mid x+1=0\}=\varnothing$.
 
 Sợ hộp xám thất lạc, Oliver đặt nó vào một chiếc hộp lớn, một mình nó thôi, rồi viết lên nắp chữ RỖNG. Đó là lỗi thứ hai của cậu trong ngày. Trong hộp lớn bây giờ có một vật, và vật ấy là một chiếc hộp:
 

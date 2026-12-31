@@ -104,7 +104,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 4.3 | The Two Rings on the Floor | Hai chiếc vòng trên sàn | Two rope rings overlap: things of silver, and things for tea. Where does the silver teapot stand? |
 | 4.4 | Neither Broken nor Blue | Không vỡ mà cũng không xanh | The list says "not (broken or blue)", and two helpers sort by two sentences and get the same pile |
 | 4.5 | The Shelf without an End | Cái kệ không có điểm cuối | Boxes numbered 1, 2, 3 and so on, each smaller than the last, and nothing lies in all of them |
-| 4.6 | Every Way to Pack Three Hats | Mọi cách xếp ba chiếc mũ | Three hats give eight boxes, if one counts the empty one. Oliver forgets it |
+| 4.6 | Every Way to Pack Three Hats | Mang theo những chiếc mũ nào? | Three hats give eight boxes, if one counts the empty one. Oliver forgets it |
 | 4.7 | The List That Could Not Be Finished | Bản danh sách không thể viết xong | Shall the list of all lists that do not name themselves name itself? |
 
 ### Chapter 5: The Cloakroom of the Opera | Phòng gửi áo của nhà hát

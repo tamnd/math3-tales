@@ -77,7 +77,7 @@ Với tập hợp thì nghiêm trọng hơn. Thoạt đầu, nhiều người th
 
 $$R=\{x\mid x\notin x\}$$
 
-Đây là tờ giấy của Oliver viết bằng kí hiệu. $x$ là một tập hợp bất kì, và "$x\notin x$" nói rằng $x$ không phải là phần tử của chính nó. Có phải $R\in R$ không? Nếu có thì không. Nếu không thì có. Đó là **nghịch lí Russell**, và nó cho thấy quy tắc thả cửa không thể đúng.
+Đây là tờ giấy của Oliver viết bằng ký hiệu. $x$ là một tập hợp bất kì, và "$x\notin x$" nói rằng $x$ không phải là phần tử của chính nó. Có phải $R\in R$ không? Nếu có thì không. Nếu không thì có. Đó là **nghịch lí Russell**, và nó cho thấy quy tắc thả cửa không thể đúng.
 
 Một bản danh sách có thể ghi tên chính nó. Còn một *chiếc hộp* có thể nằm trong chính nó không? Trong chương này chẳng có hộp nào như thế. $\varnothing$ thì không chứa gì cả, còn các phần tử của $\mathbb N$ là số, không phải là $\mathbb N$. Các quy tắc thường dùng cho tập hợp còn cấm hẳn chuyện ấy. Nhưng như vậy cũng không cứu được quy tắc thả cửa. Nếu không tập hợp nào nằm trong chính nó thì $R$ phải chứa *mọi* tập hợp, tức là phải chứa cả $R$.
 
@@ -101,7 +101,7 @@ Bà Quonna mở cuộn hợp đồng và đọc lại điều 4, như hôm thứ
 
 Bây giờ thì câu hỏi của giáo sư Abel có câu trả lời. Bản mới nằm trên cầu thang, không nằm trong tập hồ sơ. Mà nhan đề bây giờ chỉ nói về các bản trong tập hồ sơ, nên nó chẳng nói gì đến bản mới. Bản mới không ghi tên mình, và cũng không ai đòi phải viết nó vào. Ba cái tên, chấm hết.
 
-Viết bằng kí hiệu: từ một tập hợp $A$ đã có, ta được phép chọn ra theo một tính chất.
+Viết bằng ký hiệu: từ một tập hợp $A$ đã có, ta được phép chọn ra theo một tính chất.
 
 $$R_A=\{x\in A\mid x\notin x\}$$
 
@@ -153,7 +153,7 @@ Bà Quonna buộc tập hồ sơ lại. Bản mới không được cho vào, v�
 >
 > **Hệ quả:** Với mọi tập hợp $A$, tập hợp $\{x\in A\mid x\notin x\}$ không phải là phần tử của $A$. Vậy không có tập hợp của mọi tập hợp.
 
-Kí hiệu $\{x\in A\mid P(x)\}$ đọc là "tập hợp mọi $x$ thuộc $A$ có tính chất $P(x)$". Mấy chữ "thuộc $A$" rất ngắn, nhưng thiếu chúng thì quy tắc không còn an toàn. Một tập hợp nhỏ cũng có thể được viết ra từng phần tử, còn hợp, tập lũy thừa và tích thì làm ra tập hợp mới từ những tập hợp đã có. Các quy tắc khác cho phép những cách làm đó. Những quy tắc đầu tiên như thế gọi là **tiên đề**.
+Ký hiệu $\{x\in A\mid P(x)\}$ đọc là "tập hợp mọi $x$ thuộc $A$ có tính chất $P(x)$". Mấy chữ "thuộc $A$" rất ngắn, nhưng thiếu chúng thì quy tắc không còn an toàn. Một tập hợp nhỏ cũng có thể được viết ra từng phần tử, còn hợp, tập lũy thừa và tích thì làm ra tập hợp mới từ những tập hợp đã có. Các quy tắc khác cho phép những cách làm đó. Những quy tắc đầu tiên như thế gọi là **tiên đề**.
 
 ## Sổ tay của Alice
 

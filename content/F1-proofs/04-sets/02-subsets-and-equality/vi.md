@@ -176,6 +176,6 @@ Dấu $\subseteq$ trông như dấu $\le$ có cái mũi tròn, và nét gạch d
 
 ## Ghi chú lịch sử
 
-**Một chữ cái từ Na Uy.** Kí hiệu $\varnothing$ được in lần đầu năm 1939, trong cuốn sách của một nhóm nhà toán học Pháp cùng kí tên chung là Nicolas Bourbaki. André Weil, một người trong nhóm, kể trong hồi kí rằng ông chịu trách nhiệm về kí hiệu này. Ông viết rằng nó lấy "từ bảng chữ cái Na Uy", và trong nhóm chỉ có ông biết bảng chữ cái ấy. Nhiều năm sau, con gái ông là Nicolette học kí hiệu này ở trường, và ông kể với con rằng chính mình đã đưa nó vào.
+**Một chữ cái từ Na Uy.** Ký hiệu $\varnothing$ được in lần đầu năm 1939, trong cuốn sách của một nhóm nhà toán học Pháp cùng kí tên chung là Nicolas Bourbaki. André Weil, một người trong nhóm, kể trong hồi kí rằng ông chịu trách nhiệm về ký hiệu này. Ông viết rằng nó lấy "từ bảng chữ cái Na Uy", và trong nhóm chỉ có ông biết bảng chữ cái ấy. Nhiều năm sau, con gái ông là Nicolette học ký hiệu này ở trường, và ông kể với con rằng chính mình đã đưa nó vào.
 
 *Nguồn: Earliest Uses of Symbols of Set Theory and Logic, MacTutor, Đại học St Andrews, có trích A. Weil, The Apprenticeship of a Mathematician, 1992.*

@@ -58,7 +58,7 @@ Tờ nhãn ấy không hề vô nghĩa. Nó là lời đáp đúng cho một m�
 
 $$(A\cap B)^c=A^c\cup B^c$$
 
-| Trên giấy viết | Số tách hợp với lời ấy | Kí hiệu |
+| Trên giấy viết | Số tách hợp với lời ấy | Ký hiệu |
 |---|---|---|
 | không (vỡ hoặc xanh) | 5 | $(A\cup B)^c$ |
 | không vỡ và không xanh | 5 | $A^c\cap B^c$ |
@@ -124,7 +124,7 @@ Trên khay còn hai cái tách.
 
 ![Hình 6. Ba cái tách vỡ, rồi tách xanh đến, rồi tách xanh đi. Có một cái đi theo, tuy nó ở đó từ đầu.](figs/06-vi.svg)
 
-Cái tách vừa vỡ vừa xanh ở trên khay từ đầu, và nó đi cùng những cái tách xanh khác. Vì thế $(A\cup B)\setminus B=A$ *không phải* là luật, và một chiếc khay đủ để cho thấy điều đó. Phản ví dụ nhỏ hơn nữa là $A=B=\{1\}$: vế trái chẳng còn gì, vế phải có số $1$. Đẳng thức đúng là $(A\cup B)\setminus B=A\setminus B$. Luật sai kia chỉ thành đúng trong một trường hợp: khi không có cái tách vỡ nào màu xanh, viết bằng kí hiệu là $A\cap B=\varnothing$.
+Cái tách vừa vỡ vừa xanh ở trên khay từ đầu, và nó đi cùng những cái tách xanh khác. Vì thế $(A\cup B)\setminus B=A$ *không phải* là luật, và một chiếc khay đủ để cho thấy điều đó. Phản ví dụ nhỏ hơn nữa là $A=B=\{1\}$: vế trái chẳng còn gì, vế phải có số $1$. Đẳng thức đúng là $(A\cup B)\setminus B=A\setminus B$. Luật sai kia chỉ thành đúng trong một trường hợp: khi không có cái tách vỡ nào màu xanh, viết bằng ký hiệu là $A\cap B=\varnothing$.
 
 ## Con đường đã đi
 

@@ -59,9 +59,9 @@ Trong vòng dây có bảy món. Với người cũng vậy. Ai lấy số hội
 
 Từ cầu thang, bà Quonna gọi xuống: "Mang cho tôi đồ bạc và đồ trà!" Oliver nghe chữ "và", nghĩ ngay đến giao, rồi mang lên hai món: ấm trà và kẹp gắp đường. Bà đang chờ bảy món.
 
-Cậu thuộc kí hiệu rất kĩ mà vẫn mắc, vì trong lời nói hằng ngày chữ "và" làm hai việc. Nó có thể nối hai *đống đồ*, khi ấy phải mang tất cả. Nó cũng có thể nối hai *câu hỏi về cùng một món*, khi ấy chỉ những món đáp "có" cả hai lần mới được mang. Vì thế trước khi chạy đi, nên đổi lời dặn thành câu hỏi dành cho một món.
+Cậu thuộc ký hiệu rất kĩ mà vẫn mắc, vì trong lời nói hằng ngày chữ "và" làm hai việc. Nó có thể nối hai *đống đồ*, khi ấy phải mang tất cả. Nó cũng có thể nối hai *câu hỏi về cùng một món*, khi ấy chỉ những món đáp "có" cả hai lần mới được mang. Vì thế trước khi chạy đi, nên đổi lời dặn thành câu hỏi dành cho một món.
 
-| Bà Quonna gọi | Câu hỏi cho mỗi món | Kí hiệu | Món được mang lên |
+| Bà Quonna gọi | Câu hỏi cho mỗi món | Ký hiệu | Món được mang lên |
 |---|---|---|---|
 | "Đồ bạc và đồ trà!" | Bằng bạc, hoặc để pha trà? | $A\cup B$ | 7 món |
 | "Đồ bạc nào dùng để pha trà!" | Bằng bạc, và để pha trà? | $A\cap B$ | ấm trà, kẹp gắp đường |

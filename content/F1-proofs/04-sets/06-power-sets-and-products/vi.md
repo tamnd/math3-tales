@@ -98,7 +98,7 @@ $$S\in\mathcal P(A)\iff S\subseteq A$$
 
 Hộp $\{2,3\}$ gây phiền ngay cả khi chưa đến thứ Sáu. Ông khách đem ra dùng thử. Trong hai chiếc mũ ấy, ông muốn một chiếc đội ban ngày, một chiếc đội ban đêm. Nhưng hộp chỉ cho biết có những mũ nào, không cho biết chiếc nào dành cho ban ngày. Thế là ông xuống ăn sáng với mũ ngủ trên đầu, còn ban đêm thì đội mũ rơm đi ngủ, và nó đâm vào tai. Chiếc hộp chẳng có lỗi gì, vì $\{2,3\}=\{3,2\}$.
 
-Những lúc như vậy ta cần một **cặp có thứ tự**. Cặp có chỗ thứ nhất và chỗ thứ hai, viết trong ngoặc tròn. $(2;3)$ nghĩa là: ban ngày mũ rơm, ban đêm mũ ngủ. $(3;2)$ là một cặp khác. Hai cặp chỉ bằng nhau khi giống nhau ở chỗ thứ nhất *và* giống nhau ở chỗ thứ hai. Cũng có cặp $(1;1)$: mũ chóp cao, cả ngày lẫn đêm. (Cẩn thận: ở 4.1, chính kí hiệu $(2;3)$ là một khoảng. Chỉ câu văn chung quanh mới cho biết đang nói đến cái nào.)
+Những lúc như vậy ta cần một **cặp có thứ tự**. Cặp có chỗ thứ nhất và chỗ thứ hai, viết trong ngoặc tròn. $(2;3)$ nghĩa là: ban ngày mũ rơm, ban đêm mũ ngủ. $(3;2)$ là một cặp khác. Hai cặp chỉ bằng nhau khi giống nhau ở chỗ thứ nhất *và* giống nhau ở chỗ thứ hai. Cũng có cặp $(1;1)$: mũ chóp cao, cả ngày lẫn đêm. (Cẩn thận: ở 4.1, chính ký hiệu $(2;3)$ là một khoảng. Chỉ câu văn chung quanh mới cho biết đang nói đến cái nào.)
 
 Cặp có phải là một loại đồ mới, khiến bà Quonna phải mua thêm loại hộp mới không? Alice chẳng muốn mua gì cả. Cô đặt hai chiếc hộp vào trong một chiếc hộp. Hộp thứ nhất chỉ có tấm thẻ của mũ ban ngày, hộp thứ hai có cả hai tấm thẻ:
 
@@ -165,7 +165,7 @@ Mỗi lần tìm ghế trong nhà hát là bạn dùng một cặp như thế: h
 >
 > **Tích Descartes:** $A\times B$ là tập hợp gồm mọi cặp $(a;b)$ với $a\in A$ và $b\in B$. Nếu $A$ có $m$ phần tử, $B$ có $n$ phần tử thì $A\times B$ có $m\cdot n$ phần tử.
 
-Kí hiệu $\mathcal P(A)$ đọc là "tập lũy thừa của $A$", và cái tên ấy hợp với các lũy thừa của hai. $A\times B$ đọc là "A nhân B", và số phần tử cũng được nhân với nhau. Và xin nhớ: $\{2,3\}=\{3,2\}$, nhưng $(2;3)\neq(3;2)$.
+Ký hiệu $\mathcal P(A)$ đọc là "tập lũy thừa của $A$", và cái tên ấy hợp với các lũy thừa của hai. $A\times B$ đọc là "A nhân B", và số phần tử cũng được nhân với nhau. Và xin nhớ: $\{2,3\}=\{3,2\}$, nhưng $(2;3)\neq(3;2)$.
 
 ## Sổ tay của Alice
 
@@ -189,6 +189,6 @@ Kí hiệu $\mathcal P(A)$ đọc là "tập lũy thừa của $A$", và cái t�
 
 ## Ghi chú lịch sử
 
-**Hai chiếc hộp trong một chiếc hộp.** Có thể ghép một cặp có thứ tự chỉ bằng tập hợp, thành $\{\{a\},\{a,b\}\}$: Kazimierz Kuratowski viết điều ấy năm 1921. Hồi trẻ ông muốn làm kĩ sư, và tháng 10 năm 1913 ông bắt đầu học ở Glasgow. Trong sổ của trường, ông được ghi tên là Casimir Kuratov. Cuối năm thứ nhất, ông đoạt giải toán của lớp. Ông về Ba Lan nghỉ hè, tháng 8 năm 1914 chiến tranh nổ ra, và ông không quay lại được nữa.
+**Hai chiếc hộp trong một chiếc hộp.** Có thể ghép một cặp có thứ tự chỉ bằng tập hợp, thành $\{\{a\},\{a,b\}\}$: Kazimierz Kuratowski viết điều ấy năm 1921. Hồi trẻ ông muốn làm kỹ sư, và tháng 10 năm 1913 ông bắt đầu học ở Glasgow. Trong sổ của trường, ông được ghi tên là Casimir Kuratov. Cuối năm thứ nhất, ông đoạt giải toán của lớp. Ông về Ba Lan nghỉ hè, tháng 8 năm 1914 chiến tranh nổ ra, và ông không quay lại được nữa.
 
 *Nguồn: Zermelo's Axiomatization of Set Theory, Stanford Encyclopedia of Philosophy; tiểu sử Kazimierz Kuratowski, MacTutor, Đại học St Andrews.*
