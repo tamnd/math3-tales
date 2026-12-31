@@ -39,7 +39,8 @@ if __name__ == '__main__':
     assert abs(sum(max(0, float(garden(F(60 * k, n))) - 6) for k in range(n)) * 60 / n - dig(6)) < 1e-3
     assert [round(x, 2) for x in CALM] == [12.68, 47.32] and all(isclose(x * (60 - x) / 100, 6) for x in CALM)
     # the string at 4.5 and at 6, by hand
-    assert round(sqrt(450), 2) == 21.21 and round(2 * sqrt(450), 2) == 42.43 and round(2 / 3 * 42.43 * 4.5, 1) == 127.3 and round(360 - 127.3, 1) == 232.7 and round(270 - 232.7, 1) == 37.3
+    assert round(sqrt(450), 2) == 21.21 and round(2 * sqrt(450), 2) == 42.43 and round(2 / 3 * 42.43 * 4.5, 1) == 127.3
+    assert round(360 - 127.3, 1) == 232.7 and round(270 - 232.7, 1) == 37.3
     assert all(garden(30 + d) == 9 - F(d * d, 100) for d in range(-30, 31)) and round(sqrt(300), 2) == 17.32 and 1080 - 720 == 360
     # the meadow
     assert whole(0, 100) / 100 == F(160, 3) and round(sqrt(F(10000, 3)), 1) == 57.7 and depth(50) == 45 and isclose(20 + (10000 / 3) / 100, 160 / 3)

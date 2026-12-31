@@ -155,7 +155,7 @@ def low(s, lang, t, num):
     m.road()
     m.marks([0, 10, 20, 30, 40, 50, 60])
     s.rect(600, 250 - 3 * 20, 16, 3 * 20, ORANGE, RUST, 1.5, opacity=.8)
-    s.text(608, 178, t['bar'], bold=True, size=15)
+    s.text(616, 172, t['bar'], bold=True, size=15)
     s.text(310, 298, t['left'], size=15)
 
 
