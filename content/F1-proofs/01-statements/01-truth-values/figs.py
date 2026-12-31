@@ -14,20 +14,20 @@ TEXT = {
         next="and the next?", first="smaller prime", second="other prime",
         hole="A sentence with a hole", put_in="put in", value="value", t="T", f="F",
         liar="This sentence is false.", so_false="It says it is false,|and that is so.", so_true="It says it is false,|and that is not so.",
-        q=["Does it claim|something?", "Is every hole filled|and every word sharp?", "Does it leave its|own truth alone?"],
+        q=["Does it claim|something?", "Is every hole filled|and every word sharp?", "Does it never lead back|to its own truth?"],
         no="no", yes="yes", out=["a question, an order", "x + 1 = 3, a large number", "This sentence is false."],
         st="statement", tray="We do not know which? Then it waits in the tray."),
     "vi": dict(
-        titles=["Trạm gác với chiếc hộp gỗ sồi, thanh chắn trắng và cô trưởng tàu", "Năm thứ được bỏ vào hộp và chỗ đến của từng thứ",
+        titles=["Trạm thu phí với chiếc hộp gỗ sồi, thanh chắn trắng và cô trưởng tàu", "Năm thứ được bỏ vào hộp và chỗ đến của từng thứ",
                 "Các cột cho số chẵn từ 4 đến 26, cột nào cũng ghép từ hai số nguyên tố", "Một câu có lỗ hổng và ba số lấp vào lỗ",
                 "Tờ giấy chạy từ ngăn Đúng sang ngăn Sai rồi quay lại", "Ba câu hỏi dành cho một câu, và hai ngăn kéo ở cuối"],
-        board=["TRẠM GÁC", "Không nhận tiền.", "Mỗi người một câu."], box="hộp", guard="Vernaxa", bar="thanh chắn",
+        board=["TRẠM THU PHÍ", "Không nhận tiền.", "Mỗi người một câu."], box="hộp", guard="Vernaxa", bar="thanh chắn",
         put=["một đồng xu", "Chuyến tàu đêm chạy lúc mấy giờ?", "Mở thanh chắn ra!", "7 là số nguyên tố.", "2 + 2 = 5."],
         back="bị trả lại", true="Đúng", false="Sai", why=["chẳng nói điều gì", "chỉ hỏi", "chỉ ra lệnh", "đúng là như thế", "không phải như thế"],
-        next="còn số sau?", first="số nguyên tố nhỏ", second="số nguyên tố kia",
+        next="còn số sau?", first="số nguyên tố nhỏ hơn", second="số nguyên tố kia",
         hole="Một câu có lỗ hổng", put_in="lấp bằng", value="giá trị", t="Đ", f="S",
         liar="Câu này sai.", so_false="Câu ấy bảo mình sai,|và quả đúng là thế.", so_true="Câu ấy bảo mình sai,|mà không phải thế.",
-        q=["Có khẳng định|điều gì không?", "Lỗ nào cũng đã lấp,|chữ nào cũng rõ?", "Có để yên sự đúng sai|của chính mình không?"],
+        q=["Có khẳng định|điều gì không?", "Lỗ nào cũng đã lấp,|chữ nào cũng rõ?", "Có tránh tự bảo mình đúng,|sai, kể cả nói vòng, không?"],
         no="không", yes="có", out=["câu hỏi, mệnh lệnh", "x + 1 = 3, một số lớn", "Câu này sai."],
         st="mệnh đề", tray="Chưa biết ngăn nào? Vậy thì đợi trong khay."),
 }
@@ -61,10 +61,11 @@ def house(t, num):
     s.text(99, 187, t["board"][2], size=14)
     s.add(person("alice", 222, g, look=1), person("oliver", 282, g, look=1, arm=5))
     s.rect(330, 150, 100, 100, WOOD, INK, 2, r=4)
-    s.rect(350, 164, 60, 7, INK, r=2)
-    for y in (184, 212):
-        s.rect(342, y, 76, 22, "#dcbb87", INK, 1.2, r=2)
-        s.dot(380, y + 11, DARK, 3.5)
+    s.rect(326, 150, 108, 12, "#dcbb87", INK, 1.5, r=3)
+    s.rect(350, 176, 60, 7, INK, r=2)
+    for y in (197, 218):
+        s.line(332, y, 428, y, DARK, 1.5)
+    s.rect(352, 232, 56, 14, DARK, INK, 1.2, r=2)
     s.path("M364 148a16 16 0 0 1 32 0z", "#e3b23c", INK, 1.5)
     s.dot(380, 129, INK, 3)
     s.add(guard(474, g, look=-1, arm=-20))
@@ -178,7 +179,9 @@ def needs(t, num):
         s.text(x + 45, 413, words, bold=True)
     s.rect(300, 388, 386, 38, "#fff", GREY, 1.5, r=4)
     s.text(493, 412, t["tray"], size=14)
-    s.line(264, 407, 296, 407, GREY, 1.5, dash="4 4")
+    s.path("M97 428 V448 H440", stroke=GREY, extra='stroke-dasharray="5 5"')
+    s.path("M213 428 V448", stroke=GREY, extra='stroke-dasharray="5 5"')
+    s.arrow(440, 448, 440, 430, GREY, 2)
     s.add(cat(640, 380, .75))
     return s
 

@@ -13,13 +13,13 @@ Alice and Oliver had come here because of a question. "How can one be sure of so
 
 Now the train stood in front of a white bar. Beside the bar was a small house with a smoking chimney, and in front of the house stood a box of oak with a slot in it and a bell on top. Next to the box stood Vernaxa, the guard of the train. She was short, her green coat reached almost to the ground, and she had a whistle on a string. If you asked her why, she told you the truth.
 
-The gates that want reasons, she said, come later. This was only the toll house. A reason is always a reason for something, so you must first have said something. Here everybody pays with one sentence. You write it on a slip of paper and drop it through the slot. If the box can use it, the bell rings, the bar goes up, and you walk through.
+The gates that want reasons, she said, come later. A reason is always a reason for something, so you must first have said something. This was the toll house, and here everybody pays with one sentence. You write it on a slip of paper and drop it through the slot. If the box can use it, the bell rings, the bar goes up, and you walk through.
 
 ![Figure 1. The toll house, with the box, the bar and the guard of the train.](figs/01-en.svg)
 
 ## Three things come back
 
-Oliver had his coin in the slot before she had finished. The box coughed, and the coin rolled out at the bottom. So he took a slip and wrote, *When does the night train leave?* The slip came out at the bottom too. Then he wrote, *Open the bar!* That one came out a little faster.
+Oliver had his coin in the slot before she had finished. The box coughed, and the coin rolled out at the bottom. So he took a slip and wrote, *When does the night train leave?* The slip came out at the bottom too. Then he wrote, *Open the bar!* That one came out faster.
 
 Alice thought for a moment and wrote, *7 is a prime number.* A prime is a whole number greater than 1 that can be divided without a remainder only by 1 and by itself, and she had tried 2, 3, 4, 5 and 6. The slip fell in. The bell rang, the bar went up, and she walked through.
 
@@ -27,7 +27,7 @@ So the box wants the truth, thought Oliver. But the next passenger was a gentlem
 
 "Why?" said Oliver, who was beginning to feel at home.
 
-Vernaxa opened the lid. There were two drawers in the box. One had the label "True" and the other the label "False". The box asks only one thing of a sentence, that it belongs in one of the two. *2 + 2 = 5* says how something is. It is not so, and therefore it lies in the second drawer, in perfect order. A question does not say how anything is. One can answer it, and one can obey an order, but nobody can call them true or false.
+Vernaxa opened the lid. There were two drawers in the box. One had the label "True" and the other the label "False". The box asks only one thing of a sentence, that it belongs in one of the two. *2 + 2 = 5* says how something is. It is not so, and therefore it lies in the second drawer. A question does not say how anything is. One can answer it, and one can obey an order, but nobody can call them true or false.
 
 ![Figure 2. What happens to the papers and to the coin. Only a sentence that claims something finds a drawer.](figs/02-en.svg)
 
@@ -40,7 +40,7 @@ This is what lay in the drawers after the first half hour:
 | 7 is a prime number | True | None of 2, 3, 4, 5, 6 divides it |
 | $2+2=5$ | False | The sum is 4 |
 | There is a prime number between 90 and 96 | False | $91=7\cdot13$, $93=3\cdot31$, $95=5\cdot19$, and 92 and 94 are even |
-| The square of each real number is at least 0 | True | It is 0, or a product of two numbers with the same sign |
+| The square of each number on the number line is at least 0 | True | It is 0, or a product of two numbers with the same sign, and such a product is positive |
 
 ::: {.verse}
 **The Toll**
@@ -50,10 +50,10 @@ This is what lay in the drawers after the first half hour:
 | It can't be wrong, it can't be right,
 |     And so back out it came.
 |
-| A question only wants to know,
-|     An order wants it done.
-| A claim says: this is how things go.
-|     The box takes every one.
+| A question waits for a reply,
+|     An order wants a deed.
+| The box can only pass them by:
+|     A claim is what you need.
 |
 | The false ones have a drawer as well,
 |     As tidy as the true.
@@ -105,10 +105,10 @@ Then he dropped it in. It said, *This sentence is false.*
 
 The bell rang and the bar went up. Then the bar came down. Then the bell rang again.
 
-| Suppose it belongs in | Then what it says about itself | So it belongs in |
+| Suppose it lies in | What follows | So it belongs in |
 |---|---|---|
-| True | is so: it is false | False |
-| False | is not so: it is not false | True |
+| True | Then what it says is so. It says that it is false. So it is false. | False |
+| False | Then what it says is not so. It says that it is false. So it is not false. | True |
 
 ![Figure 5. The way of the paper through the box. Each drawer sends it to the other one.](figs/05-en.svg)
 
@@ -116,13 +116,13 @@ Up went the bar, and down, and up. The queue understood sooner than the box did.
 
 This is not the same trouble as with the professor's paper. In his case one drawer is right and we do not know which. Here we have tried both, and each of them throws the paper out. So there is no hidden value for some clever person to find. *This sentence is false* looks like a statement and is none. Now go back to Oliver's three lines and look for the bad one. It is the first.
 
-Mathematics protects itself with a rule: no statement may speak about its own truth. How to write down such a rule without a gap is a long story that belongs to books on logic, and we take it on trust here.
+Mathematics protects itself with a rule. No statement may speak about its own truth, and it may not do so by a detour either, through a second sentence that speaks about the first. How to write down such a rule without a gap is a long story that belongs to books on logic, and we take it on trust here.
 
 Vernaxa pulled the paper out with her ticket punch, and the spring went back with a sigh. Oliver had one slip left. He wrote, *This sentence has five words.* It speaks about itself too, but only about its words, and those can be counted. The box counted. The bell rang, and Oliver walked through with his hands in his pockets.
 
 ## The road so far
 
-![Figure 6. What a sentence needs before it has a value. The two last boxes are the drawers, and the tray is only for us.](figs/06-en.svg)
+![Figure 6. What a sentence needs before it has a value. The two last boxes are the drawers. The tray is for the paper whose drawer we do not know.](figs/06-en.svg)
 
 ::: {.verse}
 **Three Papers**
@@ -133,9 +133,9 @@ Vernaxa pulled the paper out with her ticket punch, and the spring went back wit
 |     Fill that, and it is done.
 |
 | The third one runs from side to side,
-|     Each drawer throws it out.
-| It has no secret there to hide,
-|     It only runs about.
+|     For neither drawer will do.
+| There are but two, and both were tried.
+|     It's neither false nor true.
 :::
 
 Alice had been waiting on the other side with the cat Euclid, who had not paid and had not been asked. She had a new idea about the toll. Two passengers could save paper if they wrote on one slip, *7 is a prime number and 2 + 2 = 5.* One half belongs in the first drawer and the other half in the second. But the slip cannot lie in both. Where does it go?
@@ -156,7 +156,7 @@ The line "$p$ has the value T" is read "p is true". The value belongs to the sta
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
-| Statement | A paper that belongs in one of two drawers | Only such a sentence can be proved or refuted |
+| Statement | A paper that belongs in one of two drawers | Only such a sentence can be proved, or shown to be false |
 | False statement | 2 + 2 = 5 rings the bell too | One can speak about a claim before one knows if it is right |
 | Unknown value | The wire tray | An open question stays open, and we go on looking |
 | Open sentence | The stamp WHO IS X? | To see what is missing before one asks "true or false?" |
@@ -170,7 +170,7 @@ The line "$p$ has the value T" is read "p is true". The value belongs to the sta
 3. On the front of a card stands, "The sentence on the back is true." On the back stands, "The sentence on the front is false." Can the box place the two?
 
 ::: {.answers}
-**Answers.** 1. (b) is a statement with the value F, and (d) is a statement with the value T. (a) is a question. (c) has a hole. (e) has a value only after one has agreed how hot "too hot" is, and for whom. 2. A reason for all the numbers behind 1000. There is none, because $2000^2=4\,000\,000$, so the sentence belongs in "False". One exception is enough. 3. No. If the front is true, the back is true, and then the front is false. If the front is false, then the back is not true, and what it says fails, so the front is not false. Both cases destroy themselves, although neither sentence speaks about itself alone.
+**Answers.** 1. (b) is a statement with the value F, and (d) is a statement with the value T. (a) is a question. (c) has a hole. (e) has a value only after one has agreed how hot "too hot" is, and for whom. 2. A reason for all the numbers behind 1000. There is none, because $2000^2=4\,000\,000$, so the sentence belongs in "False". One exception is enough. 3. No. If the front is true, the back is true, and then the front is false. If the front is false, then the back is not true, and what it says fails, so the front is not false. Both cases contradict themselves. Each sentence speaks only about the other one, and so it speaks about itself by a detour.
 :::
 
 ## History notes
