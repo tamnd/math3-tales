@@ -37,6 +37,9 @@ if __name__ == '__main__':
     print(6 * Z, REST, REST**3 / 6, REST**5 / 120)
     assert round(REST, 4) == .5752 and round(-(.5752 - .5752**3 / 6 + .5752**5 / 120), 4) == -.544 == round(sin(10), 4)
     assert 432 < (1000 * log(1000) - lgamma(1001)) / log(10) < 433
+    assert round(1000 / Z, 1) == 636.6
+    # the sums up to pipe 6 and up to pipe 8 for the first estimates of pi
+    assert upto(3.139 / 2, 6) > 0 > upto(3.142 / 2, 8) and upto(3.142 / 2, 6) < 0 < upto(3.139 / 2, 8)
     k = round(1000 / Z)
     assert k == 637 and k % 4 == 1 and round(1000 - k * Z, 4) == -.5973 and round(cos(1000 - k * Z), 4) == round(sin(1000), 4) == .8269
     # answers

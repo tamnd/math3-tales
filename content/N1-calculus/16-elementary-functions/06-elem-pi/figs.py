@@ -6,25 +6,25 @@ from sums import HIGH, LOW, REST, Z, upto
 
 TEXT = {
     'en': dict(
-        x='minutes', y='metres', high='with pipe 4', low='with pipe 2', c='cos x', s='sin x', minute='minute', rest='rest', turns='6 quarter turns', start='start',
+        x='minutes', y='metres', high='with pipe 4', low='with pipe 2', c='cos x', s='sin x', minute='minute', rest='rest', **{'and': 'and'}, turns='6 quarter turns', start='start',
         boxes=dict(zero=('The first zero', 'cos is 0 once'), pi=('The number π', 'twice this zero'), turn=('A quarter turn', '(a, b) → (−b, a)'), period=('The period', '2π, and none smaller'), small=('Small numbers', 'sin 10 = −sin 0.5752'),
                    arc=('The arc', 'on trust until N2')),
-        titles=['The cosine from 0 to 2 lies between two short sums. Their zeros are at 1.4142 and 1.5925, the zero of the cosine is marked between them',
+        titles=['The cosine from 0 to 2 lies between two short sums. Their zeros are at 1.4142 and 1.5925, the zero of the cosine is marked between them at 1.5708',
                 'A circle in four quarters. The soap is right at 0, up at half of pi, left at pi and down at three halves of pi. Four equal arrows run along the quarters',
                 'The waves of sine and cosine from 0 to 4 pi, with marks at the multiples of half of pi',
                 'A circle with one and a half rounds drawn as a spiral, then a short rest of 0.5752 that ends below the line on the left',
                 'The soap at one place of the circle. An arrow of length 1 along the circle is made of a part to the left and a part upwards',
                 'A map: the first zero gives the number pi, and with the rule for adding the quarter turn. From there one road goes to the period and small numbers, a dashed one to the length of the arc']),
     'vi': dict(
-        x='phút', y='mét', high='đến ống 4', low='đến ống 2', c='cos x', s='sin x', minute='phút', rest='còn lại', turns='6 phần tư vòng', start='xuất phát',
-        boxes=dict(zero=('Chỗ bằng 0 đầu tiên', 'cos bằng 0 một lần'), pi=('Số π', 'gấp đôi chỗ ấy'), turn=('Một phần tư vòng', '(a; b) → (−b; a)'), period=('Chu kì', '2π, không nhỏ hơn'), small=('Đưa về số nhỏ', 'sin 10 = −sin 0,5752'),
+        x='phút', y='mét', high='đến ống 4', low='đến ống 2', c='cos x', s='sin x', minute='phút', rest='còn lại', **{'and': 'và'}, turns='6 phần tư vòng', start='xuất phát',
+        boxes=dict(zero=('Nghiệm đầu tiên', 'cos bằng 0 một lần'), pi=('Số π', 'gấp đôi nghiệm ấy'), turn=('Một phần tư vòng', '(a; b) → (−b; a)'), period=('Chu kì', '2π, không nhỏ hơn'), small=('Đưa về số nhỏ', 'sin 10 = −sin 0,5752'),
                    arc=('Độ dài cung', 'tạm tin đến N2')),
-        titles=['Cosin từ 0 đến 2 nằm giữa hai tổng ngắn. Hai tổng ấy bằng 0 tại 1,4142 và 1,5925, chỗ cosin bằng 0 được đánh dấu ở giữa',
+        titles=['Cosin từ 0 đến 2 nằm giữa hai tổng ngắn. Hai tổng ấy bằng 0 tại 1,4142 và 1,5925, nghiệm thật 1,5708 được đánh dấu ở giữa',
                 'Đường tròn chia bốn phần tư. Xà phòng ở bên phải lúc 0, trên cùng lúc nửa pi, bên trái lúc pi, dưới cùng lúc ba phần hai pi. Bốn mũi tên bằng nhau chạy dọc bốn phần tư',
                 'Hai làn sóng sin và cosin từ 0 đến 4 pi, có vạch ở các bội của nửa pi',
                 'Đường tròn với một vòng rưỡi vẽ thành đường xoắn, rồi một đoạn ngắn 0,5752 dừng ở bên trái, dưới đường ngang',
                 'Xà phòng ở một chỗ trên đường tròn. Mũi tên dài 1 dọc theo đường tròn ghép từ một phần sang trái và một phần lên trên',
-                'Sơ đồ: chỗ bằng 0 đầu tiên cho số pi, và cùng với quy tắc cộng cho phần tư vòng. Từ đó một đường dẫn đến chu kì và số nhỏ, một đường đứt nét dẫn đến độ dài cung']),
+                'Sơ đồ: nghiệm đầu tiên cho số pi, và cùng với công thức cộng cho phần tư vòng. Từ đó một đường dẫn đến chu kì và số nhỏ, một đường đứt nét dẫn đến độ dài cung']),
 }
 
 
@@ -75,6 +75,8 @@ def trapped(t, num):
     s.dot(*at(LOW, 0), ORANGE, 4)
     s.dot(*at(Z, 0), INK, 4)
     s.dot(*at(HIGH, 0), ORANGE, 4)
+    s.line(at(Z, 0)[0] + 1, at(0, 0)[1] - 6, at(1.66, 0)[0], at(0, .38)[1], INK, 1.3)
+    s.text(at(1.63, 0)[0], at(0, .42)[1], num(Z, 4), at='start', bold=True)
     s.text(at(LOW, 0)[0] - 8, at(0, 0)[1] + 24, num(LOW, 4), at='end', bold=True)
     s.text(at(HIGH, 0)[0] + 10, at(0, 0)[1] - 12, num(HIGH, 4), at='start', bold=True)
     return s
@@ -94,7 +96,7 @@ def quarters(t, num):
         x, y = x0 + r * cos(q * Z), y0 - r * sin(q * Z)
         s.dot(x, y, ORANGE, 9)
         dx, dy, at = ((20, 0, 'start'), (0, -34, 'middle'), (-20, 0, 'end'), (0, 32, 'middle'))[q]
-        words = f'{name} = {value}' if q else f'0, 2π = {num(2 * pi, 3)}'
+        words = f'{name} = {value}' if q else f"0 {t['and']} 2π = {num(2 * pi, 3)}"
         s.text(x + dx, y + dy + 6, words, at=at, bold=True)
     s.dot(x0, y0, INK, 5)
     return s
@@ -159,7 +161,7 @@ def speed(t, num):
     s.arrow(x, y, u, v, INK, 3.5)
     s.dot(x, y, ORANGE, 10)
     s.dot(x0, y0, INK, 6)
-    s.text((x + u) / 2, y + 24, 'sin x', ORANGE, bold=True)
+    s.text((x + u) / 2, y + 24, '−sin x', ORANGE, bold=True)
     s.text(u - 12, (y + v) / 2 + 6, 'cos x', BLUE, at='end', bold=True)
     s.text((x + u) / 2 + 14, (y + v) / 2 - 8, '1', at='start', bold=True)
     return s
