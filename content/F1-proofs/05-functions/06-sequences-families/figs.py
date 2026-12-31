@@ -11,21 +11,21 @@ from cloak import BRASS, BROWN, GREEN, RED, TAG, coat, rail, umbrella  # noqa: E
 
 BUILDER = ('edmund', dict(coat='#4c6b8a', hair='#6b4a2f'))
 TEXT = {
-    'en': dict(places=['foyer', 'church', 'fish market', 'harbour bridge'], hook='hook', cm='centimetres',
+    'en': dict(places=['foyer', 'church', 'fish market', 'harbour bridge'], slip='hooks 1, 2, 3 and so on', hook='hook', cm='centimetres',
                days=['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], empty='empty',
                road=[('Sequence', 'an answer for each n'), ('Row and heap', 'place by place'), ('Finite list', 'up to forty'), ('Family', 'a set for each tag'),
                      ('Each coat chooses', 'n to the power m'), ('Stay or go home', 'the subsets')],
-               titles=['A rail that starts at the opera, goes past a church and a fish market and ends on a bridge, where the builder stands at hook 700',
+               titles=['A rail that starts at the opera, goes past a church and a fish market and ends on a bridge, where the builder stands at hook 700. Above it is the slip: hooks 1, 2, 3 and so on',
                        'Six single points above the numbers 1 to 6, at the heights 20, 40, 60, 80, 100 and 120',
                        'Two rows of six signs. The upper one is coat, umbrella, coat, umbrella and so on, the lower one begins with the umbrella. The first pair is framed',
                        'Five boxes with the names of the days from Monday to Friday. They hold a glove, nothing, an umbrella and a key, a glove, a hat',
                        'Eight small rails with two hooks. Each shows one way to hang a red, a green and a brown coat',
                        'Six steps: sequence, row and heap, finite list, family, each coat chooses, stay or go home']),
-    'vi': dict(places=['tiền sảnh', 'nhà thờ', 'chợ cá', 'cầu bến cảng'], hook='móc', cm='xentimét',
+    'vi': dict(places=['tiền sảnh', 'nhà thờ', 'chợ cá', 'cầu bến cảng'], slip='móc 1, 2, 3, cứ thế', hook='móc', cm='xentimét',
                days=['thứ Hai', 'thứ Ba', 'thứ Tư', 'thứ Năm', 'thứ Sáu'], empty='trống',
                road=[('Dãy', 'mỗi n một câu trả lời'), ('Hàng và đống', 'so từng chỗ'), ('Bộ hữu hạn', 'đến bốn mươi'), ('Họ tập hợp', 'mỗi biển tên một tập'),
                      ('Mỗi áo tự chọn móc', 'n mũ m'), ('Ở lại hay về nhà', 'các tập con')],
-               titles=['Thanh treo bắt đầu từ nhà hát, qua nhà thờ và chợ cá, kết thúc trên cây cầu, nơi bác thợ đứng ở móc 700',
+               titles=['Thanh treo bắt đầu từ nhà hát, qua nhà thờ và chợ cá, kết thúc trên cây cầu, nơi bác thợ đứng ở móc 700. Phía trên là mẩu giấy: móc 1, 2, 3, cứ thế',
                        'Sáu điểm rời nhau bên trên các số từ 1 đến 6, ở các độ cao 20, 40, 60, 80, 100 và 120',
                        'Hai hàng sáu tấm biển. Hàng trên là áo, ô, áo, ô và tiếp tục như thế, hàng dưới bắt đầu bằng ô. Cặp đầu tiên được đóng khung',
                        'Năm chiếc hộp mang tên các ngày từ thứ Hai đến thứ Sáu. Trong hộp có găng tay, không có gì, ô và chìa khóa, găng tay, mũ',
@@ -58,6 +58,9 @@ def harbour(t):
     for x, n in ((34, 1), (57, 2), (80, 3)):
         s.rect(x - 11, 170, 22, 20, TAG, BRASS, 1, 3)
         s.text(x, 185, n, size=14, bold=True)
+    # the slip, as Oliver wrote it
+    s.poly([(424, 34), (612, 26), (614, 66), (426, 74)], '#ffffff', INK, 1.4)
+    s.text(519, 56, t['slip'], italic=True)
     s.rect(606, 168, 40, 22, TAG, BRASS, 1.4, 3)
     s.text(626, 185, 700, bold=True)
     for x, word in zip((72, 227, 382, 586), t['places'], strict=True):
@@ -110,7 +113,7 @@ def thing(s, what, x, y):
 
 
 def boxes(t):
-    s = Sheet(700, 180)
+    s = Sheet(700, 160)
     for i, (day, things) in enumerate(LOST.items()):
         x = 16 + 136 * i
         s.rect(x, 44, 124, 96, SAND, BRASS, 2, 6)
@@ -122,7 +125,7 @@ def boxes(t):
         if not items:
             assert day == 'Tuesday'
             s.text(x + 62, 104, t['empty'], GREY, italic=True)
-        s.text(x + 62, 168, len(items), GREY)
+
     return s
 
 
