@@ -42,7 +42,7 @@ One reads it from the top. First work out $2^n$, which is the number of stones, 
 
 The rule was the same as before, and only the name of its numbers had changed. If one squares $2^k$, one gets $2^k\cdot2^k=2^{2k}$. So squaring above means doubling below.
 
-![Figure 2. The same three pages, counted twice. Below, the stones double. Above, the paths are squared.](figs/02-en.svg)
+![Figure 2. The cover and the first three pages, counted twice. Below, the stones double. Above, the paths are squared.](figs/02-en.svg)
 
 ## The number on the wall
 

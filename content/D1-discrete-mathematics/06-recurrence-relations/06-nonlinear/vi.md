@@ -42,13 +42,13 @@ Công thức này đọc từ trên xuống. Trước hết tính $2^n$, đó l�
 
 Quy tắc vẫn là quy tắc cũ, chỉ tên gọi của các số là khác. Bình phương số $2^k$ thì được $2^k\cdot2^k=2^{2k}$. Vậy bình phương ở tầng trên cũng là gấp đôi ở tầng dưới.
 
-![Hình 2. Vẫn những trang ấy, đếm theo hai cách. Tầng dưới, số viên gấp đôi. Tầng trên, số lối bình phương lên.](figs/02-vi.svg)
+![Hình 2. Bìa và ba trang đầu, đếm theo hai cách. Tầng dưới, số viên gấp đôi. Tầng trên, số lối bình phương lên.](figs/02-vi.svg)
 
 ## Con số trên tường
 
 Ông thợ bỏ ý định vẽ. Nhưng cuốn sách thì ông không bỏ. Không cho khách xem được các lối thì ít ra cũng cho họ thấy có bao nhiêu lối. Ông định lấy phấn viết lên tường sân, mỗi chữ số rộng mười xăng-ti-mét. Tường dài hai mươi lăm mét, thế là thừa thãi. Con số của trang 5 chỉ chiếm một mét.
 
-Oliver lo việc nhân. Trang 8 có 78 chữ số, trang 9 có 155. Phép nhân cuối cùng mất của cậu hai ngày, và cậu không thích ai hỏi đến chuyện ấy. Kết quả là một số có 309 chữ số. Ông thợ viết từ trưa thứ Bảy cho đến lúc trời tối, lưng quay ra phố, cứ ba chữ số lại dịch chân sang phải một lần. Khi ngẩng lên thì ông đang đứng trước cửa bếp nhà bác thợ sơn. 59 chữ số cuối nằm trên tường nhà bên cạnh, viết ngang qua cả cửa sổ lẫn cửa ra vào, và bác thợ sơn đã bắt đầu tô màu cho chúng.
+Oliver lo việc nhân. Trang 8 có 78 chữ số, trang 9 có 155. Phép nhân cuối cùng mất của cậu hai ngày, và cậu không thích ai hỏi đến chuyện ấy. Kết quả là một số có 309 chữ số. Ông thợ viết từ trưa thứ bảy cho đến lúc trời tối, lưng quay ra phố, cứ ba chữ số lại dịch chân sang phải một lần. Khi ngẩng lên thì ông đang đứng trước cửa bếp nhà bác thợ sơn. 59 chữ số cuối nằm trên tường nhà bên cạnh, viết ngang qua cả cửa sổ lẫn cửa ra vào, và bác thợ sơn đã bắt đầu tô màu cho chúng.
 
 ![Hình 3. Số lối của các trang từ 8 đến 11, viết bằng phấn, mỗi chữ số rộng mười xăng-ti-mét. Tường sân hết ở mét thứ 25.](figs/03-vi.svg)
 
@@ -131,7 +131,7 @@ Ai cần đúng con số thì trèo. Với một quy tắc như thế thì trèo
 | Thì ta trèo vậy, hai rào chắn bên.
 :::
 
-Trong túi Giáo sư Abel còn một dãy số nữa, bắt đầu bằng 1, 2, 4, 8, 16. Oliver biết ngay số tiếp theo, ông thợ cũng biết, và bác thợ sơn thì gọi to con số ấy qua tường. Giáo sư chỉ xin một cái đĩa tròn và ít chỉ khâu. Nhỡ đâu năm con số vẫn chưa đủ để biết một quy tắc thì sao?
+Trong túi giáo sư Abel còn một dãy số nữa, bắt đầu bằng 1, 2, 4, 8, 16. Oliver biết ngay số tiếp theo, ông thợ cũng biết, và bác thợ sơn thì gọi to con số ấy qua tường. Giáo sư chỉ xin một cái đĩa tròn và ít chỉ khâu. Nhỡ đâu năm con số vẫn chưa đủ để biết một quy tắc thì sao?
 
 ## Bí mật toán học
 

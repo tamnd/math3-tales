@@ -109,7 +109,7 @@ And if it goes wrong? With the chalk lines in the yard they had the rule $L_n=L_
 | $a_n=2a_{n-1}+n$ | $c\,n+d$ | no | $-n-2$ |
 | $a_n=2a_{n-1}+3^n$ | $c\cdot3^n$ | no | $3\cdot3^n$ |
 | $L_n=L_{n-1}+n$ | $c\,n+d$ | yes, by the fixed numbers | $\frac12n^2+\frac12n$ |
-| $s_n=2s_{n-1}+2^{n-2}$, the board of 6.3 | $c\cdot2^n$ | yes, by the powers of 2 | $\frac14\,n\,2^n$ |
+| $s_n=2s_{n-1}+2^{n-2}$, the stones of 6.3 | $c\cdot2^n$ | yes, by the powers of 2 | $\frac14\,n\,2^n$ |
 
 ## The road so far
 

@@ -21,7 +21,7 @@ $$\begin{gathered}\varphi=\frac{1+\sqrt5}2=1{,}61803\ldots\\\psi=\frac{1-\sqrt5}
 
 ![Hình 1. Đường cong $x^2$ và đường thẳng $x+1$. Hai đường gặp nhau ở hai chỗ, và chẳng chỗ nào là số nguyên.](figs/01-vi.svg)
 
-Cả hai đều là những con số lẻ. Oliver gọi như thế những số mà sau dấu phẩy các chữ số cứ chạy mãi, chẳng bao giờ quay vòng lặp lại. Lũy thừa của chúng trông cũng chẳng khá hơn: $1{,}618$, $2{,}618$, $4{,}236$, $6{,}854$, $11{,}090$, số nào cũng mới chỉ viết đến ba chữ số. Vậy mà phải lấy những dãy như thế trộn thành số lối đi 1, 2, 3, 5, 8. Oliver không tin nổi. Cậu bảo, trộn hai cái đuôi dài vô tận thì chỉ được cái đuôi thứ ba. Xưa nay chưa ai lát nửa lối đi, càng không ai lát lối đi có dấu căn.
+Cả hai đều là những con số lẻ. Lẻ ở đây không phải như 1, 3, 5. Oliver gọi như thế những số mà sau dấu phẩy các chữ số cứ chạy mãi, chẳng bao giờ quay vòng lặp lại. Lũy thừa của chúng trông cũng chẳng khá hơn: $1{,}618$, $2{,}618$, $4{,}236$, $6{,}854$, $11{,}090$, số nào cũng mới chỉ viết đến ba chữ số. Vậy mà phải lấy những dãy như thế trộn thành số lối đi 1, 2, 3, 5, 8. Oliver không tin nổi. Cậu bảo, trộn hai cái đuôi dài vô tận thì chỉ được cái đuôi thứ ba. Xưa nay chưa ai lát nửa lối đi, càng không ai lát lối đi có dấu căn.
 
 Bà thợ cắt đá đặt chiếc hộp xuống đất. Theo bà thì thế nào cũng có vụn.
 

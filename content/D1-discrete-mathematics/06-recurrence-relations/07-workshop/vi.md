@@ -5,7 +5,7 @@ quote: "Đĩa ấy là quà cưới. Đĩa tròn, xưa nay chưa từng có hìn
 by: "Em gái ông thợ lát đường, nói về chiếc đĩa của mình"
 ---
 
-Cả Chi nhánh lát đường chỉ có một chiếc đĩa tròn, mà lại là của cô em gái ông thợ. Đó là quà cưới, và cô không cho ai mượn. Nhưng nếu được tự tay mang đến và ngồi canh bên cạnh thì cô bằng lòng. Thế là tối Chủ nhật có bảy người quanh bàn bếp: ông thợ lát đường và em gái, bác thợ sơn, bà thợ cắt đá, Giáo sư Abel, Alice và Oliver. Bác đốc công đứng ngoài ngó qua cửa sổ.
+Cả Chi nhánh lát đường chỉ có một chiếc đĩa tròn, mà lại là của cô em gái ông thợ. Đó là quà cưới, và cô không cho ai mượn. Nhưng nếu được tự tay mang đến và ngồi canh bên cạnh thì cô bằng lòng. Thế là tối chủ nhật có bảy người quanh bàn bếp: ông thợ lát đường và em gái, bác thợ sơn, bà thợ cắt đá, giáo sư Abel, Alice và Oliver. Bác đốc công đứng ngoài ngó qua cửa sổ.
 
 Dãy số của giáo sư bắt đầu bằng 1, 2, 4, 8, 16. Bác thợ sơn đã viết sẵn số tiếp theo lên xe kéo. Trang này kể lại những việc họ đã làm, để bạn cũng làm được. Lời giải nằm ở cuối phần câu đố, và trước khi lật đến đó, bạn nên có con số của mình trên giấy.
 

@@ -106,7 +106,7 @@ Nhỡ đoán hỏng thì sao? Với những vạch phấn qua sân, họ có quy
 | $a_n=2a_{n-1}+n$ | $c\,n+d$ | chưa | $-n-2$ |
 | $a_n=2a_{n-1}+3^n$ | $c\cdot3^n$ | chưa | $3\cdot3^n$ |
 | $L_n=L_{n-1}+n$ | $c\,n+d$ | rồi, là các số cố định | $\frac12n^2+\frac12n$ |
-| $s_n=2s_{n-1}+2^{n-2}$, bãi cỏ của bài 6.3 | $c\cdot2^n$ | rồi, là các lũy thừa của 2 | $\frac14\,n\,2^n$ |
+| $s_n=2s_{n-1}+2^{n-2}$, số viên đá ở truyện 6.3 | $c\cdot2^n$ | rồi, là các lũy thừa của 2 | $\frac14\,n\,2^n$ |
 
 ## Con đường đã đi
 
