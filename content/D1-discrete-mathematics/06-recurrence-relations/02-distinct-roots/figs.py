@@ -20,13 +20,13 @@ TEXT = {
         unit='mét', one='mét', divide='chia cho', same='lần nào cũng một câu hỏi', twos='lũy thừa của 2', ones='lũy thừa của −1', total='tổng', rule='Quy tắc ở chỗ thứ 4:',
         blue='hai phần ba của lũy thừa của 2', plus='thêm một phần ba', minus='bớt một phần ba', paths='lối',
         road=[('Hai màu sơn', 'quy tắc mới'), ('Gần gấp đôi', 'nên đoán lũy thừa'), ('Một câu hỏi', 'hai nghiệm: 2 và −1'),
-              ('Trộn hai dãy', 'quy tắc vẫn đúng'), ('Sửa phần đầu', 'nhờ hai số phần'), ('Dài 20 mét', '699 051 lối')],
+              ('Trộn hai dãy', 'quy tắc vẫn đúng'), ('Sửa phần đầu', 'nhờ hai hệ số'), ('Dài 20 mét', '699 051 lối')],
         titles=['Các lối đi có màu: một lối dài một mét, ba lối dài hai mét, năm lối dài ba mét',
                 'Ba dòng 8 = 4 + 2 nhân 2, 16 = 8 + 2 nhân 4, 32 = 16 + 2 nhân 8, chia xong đều thành 4 = 2 + 2',
                 'Các lũy thừa của 2, các lũy thừa của âm một và tổng 1, 5, 7, 17, mỗi dãy kèm quy tắc ở chỗ thứ 4',
                 'Các thanh cho một đến bốn mét: hai phần ba của lũy thừa của 2, bớt hoặc thêm một phần ba, thành 1, 3, 5 và 11',
                 'Các thương 1/2, 3/4, 5/8, 11/16, ... lần lượt nằm dưới và trên mức hai phần ba, mỗi lúc một gần hơn',
-                'Sáu chặng: hai màu, gần gấp đôi, một câu hỏi, trộn hai dãy, hai số phần, hai mươi mét']),
+                'Sáu chặng: hai màu, gần gấp đôi, một câu hỏi, trộn hai dãy, hai hệ số, hai mươi mét']),
 }
 
 

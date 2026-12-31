@@ -45,10 +45,10 @@ Ai làm xong thì có thêm câu hỏi này. Lần chuyển thứ 12 là của �
 
 $$a_n=b\cdot2^n+c\cdot(-1)^n.$$
 
-Từ đó bác đâm mê quy tắc ấy và tự làm thêm những dãy của riêng mình, với các số đầu khác. Bác viết bốn dãy lên bốn tấm bảng, rồi lấy vải che hết, chỉ chừa hai chỗ đầu. Cô em gái ông thợ thì tin rằng bác đã viết sai ở một tấm. *Hãy chọn hai số phần sao cho khớp hai số đầu của từng bảng, nhấc tấm vải lên, và tìm ra tấm bảng không theo đúng quy tắc.* Trước khi bắt đầu, hãy đoán: nếu hai chỗ đầu đã khớp thì trong ba chỗ bị che, dãy trộn sẽ khớp mấy chỗ?
+Từ đó bác đâm mê quy tắc ấy và tự làm thêm những dãy của riêng mình, với các số đầu khác. Bác viết bốn dãy lên bốn tấm bảng, rồi lấy vải che hết, chỉ chừa hai chỗ đầu. Cô em gái ông thợ thì tin rằng bác đã viết sai ở một tấm. *Hãy chọn hai hệ số sao cho khớp hai số đầu của từng bảng, nhấc tấm vải lên, và tìm ra tấm bảng không theo đúng quy tắc.* Trước khi bắt đầu, hãy đoán: nếu hai chỗ đầu đã khớp thì trong ba chỗ bị che, dãy trộn sẽ khớp mấy chỗ?
 
 ::: {.play #painted-boards}
-![Hình 3. Bảng B, ba chỗ cuối bị vải che. Hai số phần là b = 1 và c = 0, tổng chưa khớp.](figs/03-vi.svg)
+![Hình 3. Bảng B, ba chỗ cuối bị vải che. Hai hệ số là b = 1 và c = 0, tổng chưa khớp.](figs/03-vi.svg)
 
 Làm trên giấy: bốn bảng bắt đầu bằng 5 và 7 (bảng A), 4 và 2 (bảng B), 3 và 3 (bảng C), 1 và 3 (bảng D). Hai chỗ đầu của dãy trộn là $2b-c$ và $4b+c$. Cộng lại thì $c$ mất đi, còn $6b$. Vậy lấy tổng của hai số chia cho 6 là được $b$. Rồi tìm $c$ từ chỗ thứ nhất. Hãy tính các chỗ thứ 3, 4 và 5 của dãy trộn, và so với bốn bảng đầy đủ ở cuối phần câu đố.
 :::
@@ -82,7 +82,7 @@ Làm trên giấy: bốn bảng bắt đầu bằng 5 và 7 (bảng A), 4 và 2 
 
 *Các đồng xu.* Từ to đến nhỏ, chúng chuyển 1, 2, 4 và 8 lần. Mỗi khi một đồng chuyển chỗ, đồng nhỏ hơn kế tiếp phải rời khỏi trước, rồi sau đó lại lên trên. Vì vậy mỗi đồng chuyển gấp đôi đồng nằm ngay dưới, và $1+2+4+8=15$. Lần thứ 12 là của đồng to thứ hai. Đồng nhỏ nhất chuyển ở lần 1, 3, 5 và cứ thế, đồng tiếp theo ở lần 2, 6, 10, 14, đồng tiếp nữa ở lần 4 và 12, còn đồng to nhất ở lần 8.
 
-*Bốn tấm bảng.* Hai số phần là 2 và $-1$ cho bảng A, 1 và $-2$ cho bảng B, 1 và $-1$ cho bảng C, $\frac23$ và $\frac13$ cho bảng D. Các bảng đầy đủ là A: 5, 7, 17, 31, 65. B: 4, 2, 10, 14, 34. C: 3, 3, 9, 15, 35. D: 1, 3, 5, 11, 21, chính là số lối đi có màu ở truyện 6.2. Ở các bảng A, B và D, dãy trộn khớp cả ba chỗ bị che. Phải như thế, vì hai số đầu cùng với quy tắc đã định luôn mọi số còn lại. Ở bảng C, dãy trộn cho 33 tại chỗ thứ 5, và quy tắc cũng thế, $15+2\cdot9=33$. Bác thợ sơn lại viết 35.
+*Bốn tấm bảng.* Hai hệ số là 2 và $-1$ cho bảng A, 1 và $-2$ cho bảng B, 1 và $-1$ cho bảng C, $\frac23$ và $\frac13$ cho bảng D. Các bảng đầy đủ là A: 5, 7, 17, 31, 65. B: 4, 2, 10, 14, 34. C: 3, 3, 9, 15, 35. D: 1, 3, 5, 11, 21, chính là số lối đi có màu ở truyện 6.2. Ở các bảng A, B và D, dãy trộn khớp cả ba chỗ bị che. Phải như thế, vì hai số đầu cùng với quy tắc đã định luôn mọi số còn lại. Ở bảng C, dãy trộn cho 33 tại chỗ thứ 5, và quy tắc cũng thế, $15+2\cdot9=33$. Bác thợ sơn lại viết 35.
 :::
 
 ## Sổ tay của cả chương
@@ -92,7 +92,7 @@ Khuya hôm ấy Alice chép cả chương vào một trang giấy. Cô em gái �
 | Truyện | Quy tắc | Ta hỏi gì | Kết quả | Cần để ý |
 |---|---|---|---|---|
 | Viên cuối | $p_n=p_{n-1}+p_{n-2}$ | Ở cuối lối là viên nào? | Số sau tính từ các số trước | Phải có giá trị ban đầu |
-| Hai màu | $a_n=a_{n-1}+2a_{n-2}$ | Lũy thừa nào theo đúng quy tắc? | Dãy trộn từ $2^n$ và $(-1)^n$ | Mỗi giá trị ban đầu cần một số phần |
+| Hai màu | $a_n=a_{n-1}+2a_{n-2}$ | Lũy thừa nào theo đúng quy tắc? | Dãy trộn từ $2^n$ và $(-1)^n$ | Mỗi giá trị ban đầu cần một hệ số |
 | Mọi lối đi | $s_n=4s_{n-1}-4s_{n-2}$ | Nếu chỉ có một nghiệm thì sao? | Dãy thứ hai là $n\,2^n$ | Phải nhân với $n$, nhân với một số thì vô ích |
 | Bác đốc công | $a_n=2a_{n-1}+1$ | Dãy nào hợp với phần thêm? | Một dãy như thế cùng mọi dãy trơn | Ngày thứ nhất để sau cùng |
 | Căn của 5 | $x^2=x+1$ | Vì sao ra số nguyên? | $F_n=(\varphi^n-\psi^n):\sqrt5$ | Muốn đếm chính xác thì cắt ở giữa |

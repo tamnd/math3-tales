@@ -9,7 +9,7 @@ There was a customer who could not decide, and she had a garden ten metres long.
 
 She did not mean only short and long stones. The stones might be as long as one liked, one metre, two metres, three, up to a single stone of ten metres, as long as each length was a whole number of metres. All possible paths were to be laid out side by side on the meadow behind her house. The paver could cut the stones. But he had to order them first, and so he needed to know how many stones that would be, all paths taken together.
 
-He had found a rule for it, too, in his own way. With the new trick from the day before he had asked it for two powers. It had answered 2, and when he asked again, it had answered 2.
+He had found a rule for it, too, in his own way. With the new trick from the day before he had looked for two powers that keep it. The first one belonged to the number 2. He had looked for the second one, and that belonged to the number 2 as well.
 
 ## Every path has two children
 
@@ -51,11 +51,11 @@ Oliver was not worried. The day before they had two roots and two amounts. Today
 
 $$b\cdot2^n+c\cdot2^n=(b+c)\cdot2^n.$$
 
-He looked at the right side for some time. In his pocket he had two keys to his grandmother's garden shed. The second had been filed after the first. One evening the first key had not opened the door, and then he had tried the second, with the same result. He had taken this for bad luck.
+He looked at the right side for some time. In his pocket he had two keys to his grandmother's garden shed. The second one was a copy of the first. One evening the first key had not opened the door, and then he had tried the second, with the same result. He had taken this for bad luck.
 
 It was still only one amount, however one splits it. If it hits the first number, then $2(b+c)=1$, so it is $\frac12$, and the second number becomes $4\cdot\frac12=2$. But it should be 3.
 
-![Figure 3. On the left the expression from yesterday, which is 0 at two places. On the right the one from today, which only touches the line, at 2.](figs/03-en.svg)
+![Figure 3. Across lies the number $x$, and the height of the curve is the value of the expression. A root is a place where this value is 0. The left curve of the day before has two such places, the right one of today has only one.](figs/03-en.svg)
 
 ::: {.verse}
 **Two Keys**
@@ -67,8 +67,8 @@ It was still only one amount, however one splits it. If it hits the first number
 
 | I tried them both, I tried them twice,
 |     I tried them left and right.
-| Two keys, if both are filed the same,
-|     Are one key. And good night.
+| Two keys that have the selfsame teeth
+|     Are only one. Good night.
 :::
 
 ## The missing row
@@ -81,38 +81,46 @@ So one row was missing, and nobody knew where to look for it. Alice looked at th
 | $2^n$ | 2 | 4 | 8 | 16 | 32 | 64 |
 | $s_n:2^n$ | $\frac12$ | $\frac34$ | $1$ | $\frac54$ | $\frac32$ | $\frac74$ |
 
-With the right amount of a single row there would be the same number everywhere. Here it climbs, and each time by a quarter. This is no accident of the first six. Divide the line $s_n=2s_{n-1}+2^{n-2}$ by $2^n$: on the right there is the quotient for one metre less, and a quarter. So the quotient starts with $\frac12$, which is two quarters, and after $n-1$ quarters more it is $\frac{n+1}4$.
+With the right amount of a single row there would be the same number everywhere. Here it climbs, and each time by a quarter. It goes on like that. Take the line $s_n=2s_{n-1}+2^{n-2}$ and divide each piece of it by $2^n$:
+
+$$\frac{s_n}{2^n}=\frac{2s_{n-1}}{2^n}+\frac{2^{n-2}}{2^n}=\frac{s_{n-1}}{2^{n-1}}+\frac14.$$
+
+So each quotient is the one before it and a quarter more. It starts with $\frac12$, which is two quarters, and after $n-1$ quarters more it is $\frac{n+1}4$.
 
 ![Figure 4. The number of stones divided by the power of 2. Each metre adds one quarter.](figs/04-en.svg)
 
 $$s_n=\frac{n+1}4\cdot2^n=\tfrac14\cdot2^n+\tfrac14\cdot n\,2^n$$
 
-There stood the second row. It is $n\,2^n$, or 2, 8, 24, 64: at each place the power of 2 multiplied by the number of the place. It keeps the rule by itself, for instance $4\cdot8-4\cdot2=24$. Why does it do so everywhere? Divide the rule at place $n$ by $2^n$. Then it asks whether
+There stood the second row. It is $n\,2^n$, or 2, 8, 24, 64: at each place the power of 2 multiplied by the number of the place. It keeps the rule by itself, for instance $4\cdot8-4\cdot2=24$. Why does it do so everywhere? At place $n$ the rule asks whether
 
-$$n=2(n-1)-(n-2),$$
+$$n\,2^n=4\,(n-1)\,2^{n-1}-4\,(n-2)\,2^{n-2}.$$
 
-and that is always true. A quarter of each row is enough, and they hit 1 and 3.
+Here $4\cdot2^{n-1}$ is $2\cdot2^n$, and $4\cdot2^{n-2}$ is $2^n$. So after dividing by $2^n$ the question is whether $n=2(n-1)-(n-2)$. The right side is $2n-2-n+2$, and that is $n$, at every place. A quarter of each row is enough, and they hit 1 and 3.
 
 For the garden of ten metres that makes $\frac{11}4\cdot1024=2816$ stones.
 
 ## Where it had been hiding
 
-Oliver was still not content. The day before there were two powers, and now one of the rows had an $n$ in it. Where had the $n$ come from?
+Oliver was still not content. Where had the $n$ come from?
 
-Professor Abel asked him what would happen if his two keys were not quite the same. Suppose the roots are 2 and $2{.}1$. Then there are two rows, and their difference keeps the rule of these two roots as well. The difference is small, because the roots are close together. So let us divide it by their distance $0{.}1$.
+Professor Abel asked him what would happen if his two keys were not quite the same. Take a rule with the roots 2 and $2{.}1$. The powers of $2{.}1$ keep it and the powers of 2 keep it, so the difference of the two rows keeps it too. This difference is small. Divide it by the distance of the roots, which is $0{.}1$. At place 2 that gives
+
+$$\frac{2{.}1^2-2^2}{2{.}1-2}=2{.}1+2=4{.}1,$$
+
+since $(2{.}1-2)(2{.}1+2)=2{.}1^2-2^2$. The result has two pieces, and each is nearly 2. At place 3 one gets $2{.}1^2+2{.}1\cdot2+2^2=12{.}61$, three pieces, and each is nearly 4. At place $n$ there are $n$ pieces, and each is nearly $2^{n-1}$.
 
 | $n$ | 1 | 2 | 3 | 4 |
 |---|---:|---:|---:|---:|
 | $(2{.}1^n-2^n):0{.}1$ | $1$ | $4{.}1$ | $12{.}61$ | $34{.}481$ |
 | $n\cdot2^{n-1}$ | 1 | 4 | 12 | 32 |
 
-At the third place the division gives $2{.}1^2+2{.}1\cdot2+2^2$, which is a sum of three pieces, and each of them is nearly 4. At place $n$ there are $n$ pieces, and each is nearly $2^{n-1}$. The closer the second root moves to 2, the better this fits. If the two roots become one, their difference is gone, but its shape remains: $n$ times a power. This is where the $n$ had been hiding.
+The closer the second root moves to 2, the closer the upper row comes to the lower one. Twice the lower row is 2, 8, 24, 64. This is $n\,2^n$, the row that Alice had found, because $2\cdot2^{n-1}=2^n$. So the $n$ counts the pieces.
 
 With the rule from the day before the $n$ is of no use. There 2 is a root as well, but a single one. The row 2, 8, 24 does not keep the rule $a_n=a_{n-1}+2a_{n-2}$, for $8+2\cdot2$ is 12 and not 24.
 
 ## A second count
 
-2816 is a large number, and the paver wanted to be sure before he signed. So they counted once more, in a different way. A path of ten metres has nine metre marks inside. At each mark there is either a joint between two stones or there is none, and one can choose at each mark freely. So each mark has a joint in exactly half of all paths. On average a path has $\frac92$ joints, and it has one stone more than joints. That makes $5\frac12$ stones per path. There are $2^9=512$ paths, and $512\cdot5\frac12=2816$.
+The paver wanted to be sure before he ordered 2816 stones. So they counted once more, in a different way. A path of ten metres has nine metre marks inside. At each mark there is either a joint between two stones or there is none, and one can choose at each mark freely. So each mark has a joint in exactly half of all paths. On average a path has $\frac92$ joints, and it has one stone more than joints. That makes $5\frac12$ stones per path. There are $2^9=512$ paths, and $512\cdot5\frac12=2816$.
 
 ![Figure 5. The four paths of three metres. At each of the two marks inside, two of the four paths have a joint.](figs/05-en.svg)
 
@@ -132,13 +140,13 @@ On Saturday the meadow was full. The customer walked past 512 paths, took off he
 
 | A quarter more, a quarter more:
 |     The quotients climb a stair.
-| The second row is $n$ times the first,
-|     And it was always there.
+| So multiply the row by $n$:
+|     The second row is there.
 
-| But mind: the root must be a double,
-|     Or it breaks the rule,
-| And if you write it all the same,
-|     You look a perfect fool.
+| But use it only if the root
+|     Has come to you as two.
+| If it came once, then leave the $n$:
+|     The powers alone will do.
 :::
 
 Something was still on Alice's mind. In the first rule of the day a piece was added at each place, and they had got rid of it with a trick, because it doubled. What does one do if something new is added every day, and it will not go away?
@@ -153,14 +161,14 @@ Something was still on Alice's mind. In the first rule of the day a piece was ad
 >
 > If the same root comes three times, $n^2r^n$ is added as a third row, and so on. We take this last sentence on trust.
 
-Read $(b+c\,n)\,r^n$ as "a power whose amount changes by the same number at each place". For a double root $r^2=pr+q$ and $2r=p$, and from this one can check the row $n\,r^n$ as in the tale.
+In $(b+c\,n)\,r^n$ the amount of the power is not fixed. It grows by $c$ from each place to the next. For a double root $r^2=pr+q$ and $2r=p$, and from this one can check the row $n\,r^n$ as in the tale.
 
 ## Alice's notebook
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
 | Children | A new stone, or a longer last stone | To find the rule, and none is forgotten |
-| Double root | Two keys filed after each other | A warning: only one amount |
+| Double root | Two keys, one a copy of the other | A warning: only one amount |
 | Divide by the power | A stair with steps of a quarter | To see what is missing |
 | The row $n\,r^n$ | Two roots that move together | The second row for a double root |
 | Count in two ways | Joint or no joint at each mark | To be sure before one signs |
@@ -177,6 +185,6 @@ Read $(b+c\,n)\,r^n$ as "a power whose amount changes by the same number at each
 
 ## History notes
 
-**A double root in the car.** A car stands on springs. After a bump the springs alone would let it swing up and down for a long time, and so there are shock absorbers, which slow the movement down. If they are too weak, the car goes on swinging. If they are too strong, it comes back slowly, as if through honey. In between lies one strength at which the car returns to rest as fast as possible without swinging. Engineers call this critical damping. The equation of the movement has two roots, just like our rules, and at this one strength the two roots are the same.
+**A double root in the car.** A car stands on springs. After a bump the springs alone would let it swing up and down for a long time, and so there are shock absorbers, which slow the movement down. If they are too weak, the car goes on swinging. If they are too strong, it comes back slowly. In between lies one strength at which the car returns to rest as fast as possible without swinging. Engineers call this critical damping. The equation of the movement has two roots, just like our rules, and at this one strength the two roots are the same.
 
 *Source: OpenStax, University Physics Volume 1, Section 15.5, Damped Oscillations.*

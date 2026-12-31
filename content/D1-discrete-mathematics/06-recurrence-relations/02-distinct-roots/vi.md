@@ -112,8 +112,8 @@ Quy tắc hôm nay dễ tính ở ba điểm. Một là **tuyến tính**: chỉ
 
 | Quy tắc | Thử $r^n$ thì sao | Dùng được mẹo này không? |
 |---|---|---|
-| $a_n=a_{n-1}+2a_{n-2}$ | Một câu hỏi, hai nghiệm | Được, với hai số phần |
-| $a_n=2a_{n-1}+a_{n-2}-2a_{n-3}$ | Một câu hỏi, $r^3=2r^2+r-2$, có nghiệm 1, $-1$ và 2 | Được, với ba số phần |
+| $a_n=a_{n-1}+2a_{n-2}$ | Một câu hỏi, hai nghiệm | Được, với hai hệ số |
+| $a_n=2a_{n-1}+a_{n-2}-2a_{n-3}$ | Một câu hỏi, $r^3=2r^2+r-2$, có nghiệm 1, $-1$ và 2 | Được, với ba hệ số |
 | $a_n=a_{n-1}^2$ | Câu hỏi thay đổi theo $n$ | Không, mà cũng không trộn được hai dãy: $(2+3)^2=25$, còn $2^2+3^2=13$ |
 | $D_n=(n-1)(D_{n-1}+D_{n-2})$, thư lạc phong bì | Thừa số $n-1$ thay đổi theo $n$ | Không. Vẫn trộn được hai dãy, nhưng không lũy thừa nào thỏa mãn quy tắc |
 | $T_n=2T_{n-1}+1$, tòa tháp | Số 1 cũng bị đem chia, nên $n$ vẫn còn trong câu hỏi | Chưa dùng ngay được |
@@ -149,7 +149,7 @@ Quy tắc hôm nay dễ tính ở ba điểm. Một là **tuyến tính**: chỉ
 >
 > và hai số đầu của dãy quyết định $b$ và $c$.
 >
-> Với bậc $k$ và $k$ nghiệm khác nhau thì cũng như vậy, có $k$ số phần và $k$ số đầu. Riêng câu cuối này ta tạm tin, chưa chứng minh.
+> Với bậc $k$ và $k$ nghiệm khác nhau thì cũng như vậy, có $k$ hệ số và $k$ số đầu. Riêng câu cuối này ta tạm tin, chưa chứng minh.
 
 Ký hiệu $r^n$ đọc là "$r$ mũ $n$". Với hai nghiệm thì lúc nào cũng tìm được $b$ và $c$, vì từ hai phương trình $rb+sc=a_1$ và $r^2b+s^2c=a_2$ có thể khử bớt một ẩn. Lấy phương trình thứ hai trừ đi $s$ lần phương trình thứ nhất thì còn $r(r-s)\,b=a_2-s\,a_1$. Hai nghiệm khác nhau và đều khác 0, nên $r(r-s)$ khác 0 và ta chia được.
 
@@ -160,7 +160,7 @@ Ký hiệu $r^n$ đọc là "$r$ mũ $n$". Với hai nghiệm thì lúc nào cũ
 | Đoán một lũy thừa | Chỗ nào cũng một câu hỏi | Một phương trình thay cho vô số |
 | Giữ lại nghiệm kỳ quặc | Số $-1$ từng bị gạch chéo | Một nghiệm thì chưa sửa được phần đầu |
 | Trộn hai dãy | Hai dòng phép tính, cộng lại | Tạo dãy mới vẫn theo đúng quy tắc |
-| Hai số phần | $\frac23$ và $\frac13$ | Để trúng hai số đầu |
+| Hai hệ số | $\frac23$ và $\frac13$ | Để trúng hai số đầu |
 | Nghiệm lớn quyết định | Gần gấp đôi, có chao một chút | Biết dãy lớn nhanh đến đâu |
 
 ## Thử nghĩ xem

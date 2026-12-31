@@ -79,7 +79,7 @@ $$F_n=\frac{\varphi^n-\psi^n}{\sqrt5}.$$
 
 ![Hình 3. Hai dòng của lũy thừa bậc năm. Phần giống nhau mất đi, còn lại một số nguyên lần căn bậc hai của 5.](figs/03-vi.svg)
 
-Công thức đầy dấu căn mà lại cho số nguyên là vì thế. Chẳng có phép màu nào, cũng chẳng có làm tròn. Hiệu của hai lũy thừa chứa căn của 5 một số nguyên lần, rồi ta đem chia cho căn của 5. Nói theo kiểu những viên đá sơn màu thì hai số phần là $\frac1{\sqrt5}$ và $-\frac1{\sqrt5}$.
+Công thức đầy dấu căn mà lại cho số nguyên là vì thế. Chẳng có phép màu nào, cũng chẳng có làm tròn. Hiệu của hai lũy thừa chứa căn của 5 một số nguyên lần, rồi ta đem chia cho căn của 5. Nói theo kiểu những viên đá sơn màu thì hai hệ số là $\frac1{\sqrt5}$ và $-\frac1{\sqrt5}$.
 
 ## Số mười bảy
 
@@ -157,7 +157,7 @@ Ba dấu chấm sau $1{,}61803$ cho biết các chữ số còn kéo dài mãi. 
 3. Vì sao công thức $p_{m+n}=p_mp_n+p_{m-1}p_{n-1}$ không đếm lối nào hai lần, và vì sao không bỏ sót lối nào?
 
 ::: {.answers}
-**Lời giải.** 1. Trong $\varphi+\psi$, hai dấu căn triệt tiêu nhau, và tổng bằng 1. Vì $\varphi^2=\varphi+1$ và $\psi^2=\psi+1$, tổng hai bình phương là $1+2=3$. Vậy cả hai số phần đều bằng 1, và dãy là $\varphi^n+\psi^n$. Đó là các số Lucas. 2. Chúng tiến lại gần $\varphi$. Khi $n$ lớn thì lũy thừa của $\psi$ hầu như không đáng kể, số lối gần bằng $\varphi^{n+1}:\sqrt5$, nên đi từ chỗ này sang chỗ kế tiếp là gần như nhân với $\varphi$. Vì $\psi$ âm nên lũy thừa của $\psi$ lúc cộng vào, lúc trừ đi. Vậy các thương là $1{,}5$, rồi $1{,}667$, rồi $1{,}6$, rồi $1{,}625$. 3. Sau $m$ mét thì hoặc có mạch, hoặc không có, chẳng bao giờ được cả hai, nên không lối nào thuộc cả hai nhóm. Nếu không có mạch thì viên đá nằm ở chỗ ấy phải là viên dài, mỗi bên một mét. Vậy trước viên ấy còn $m-1$ mét, sau viên ấy còn $n-1$ mét, và lối nào cũng thuộc một trong hai nhóm.
+**Lời giải.** 1. Trong $\varphi+\psi$, hai dấu căn triệt tiêu nhau, và tổng bằng 1. Vì $\varphi^2=\varphi+1$ và $\psi^2=\psi+1$, tổng hai bình phương là $1+2=3$. Vậy cả hai hệ số đều bằng 1, và dãy là $\varphi^n+\psi^n$. Đó là các số Lucas. 2. Chúng tiến lại gần $\varphi$. Khi $n$ lớn thì lũy thừa của $\psi$ hầu như không đáng kể, số lối gần bằng $\varphi^{n+1}:\sqrt5$, nên đi từ chỗ này sang chỗ kế tiếp là gần như nhân với $\varphi$. Vì $\psi$ âm nên lũy thừa của $\psi$ lúc cộng vào, lúc trừ đi. Vậy các thương là $1{,}5$, rồi $1{,}667$, rồi $1{,}6$, rồi $1{,}625$. 3. Sau $m$ mét thì hoặc có mạch, hoặc không có, chẳng bao giờ được cả hai, nên không lối nào thuộc cả hai nhóm. Nếu không có mạch thì viên đá nằm ở chỗ ấy phải là viên dài, mỗi bên một mét. Vậy trước viên ấy còn $m-1$ mét, sau viên ấy còn $n-1$ mét, và lối nào cũng thuộc một trong hai nhóm.
 :::
 
 ## Ghi chú lịch sử
