@@ -1,51 +1,52 @@
-"""The numbers of P1 1.4: five signs, five small weights with the sum one, and the rules that follow from three."""
+"""The numbers of P1 1.4: signs together, at least one six, and fifty lamps on a road."""
 from fractions import Fraction as F
 from itertools import product
+from random import Random
 
-fifth = dict.fromkeys('GTKOF', F(1, 5))
-
-
-def P(s): return sum(fifth[k] for k in s)
-
-
-assert P('GTKOF') == 1 and all(P(k) < F(1, 2) and 1 - P(k) == F(4, 5) for k in 'GTKOF')
-assert sum(1 - P(k) for k in 'GTKOF') == 4                        # what is left over on the five strips
-
-# with roof and with water
-roof, water = set('TKF'), set('GF')
-assert P(roof) + P(water) == 1 and P(roof & water) == F(1, 5) and P(roof | water) == F(4, 5)
-assert P(roof | water) == P(roof) + P(water) - P(roof & water) and P(water - roof) == F(1, 5)
-
-# in twentieths: all signs right needs three places at least, and one gate at most can say "probably here"
+PLACES = [F(30, 100), F(25, 100), F(20, 100), F(15, 100), F(10, 100)]  # invented, garden first
+TOGETHER = [1 - sum(PLACES[:k]) for k in range(1, 6)]  # the first k signs are true together
+LAMPS, OUT = 50, F(1, 1000)
 
 
-def ways(n): return [w for w in product(range(10), repeat=n) if sum(w) == 20]
+def six(n):
+    """The chance of at least one six in n throws of a good die, no throw knows the others."""
+    return 1 - F(5, 6) ** n
 
 
-assert ways(1) == [] and ways(2) == [] and len(ways(3)) > 0 and len(ways(5)) > 0
-assert not [w for w in product(range(21), repeat=3) if sum(w) == 20 and sum(x > 10 for x in w) > 1]
-assert [w for w in product(range(21), repeat=5) if sum(w) == 20 and w[2] > 10 and all(w[i] < 10 for i in (0, 1, 3, 4))]
-
-# none of five, by the bound: 1 minus the sum of the five small weights
-assert 1 - sum(fifth.values()) == 0
-
-# puzzles
-assert F(6, 10) + F(5, 10) - F(8, 10) == F(3, 10) and F(6, 10) - F(3, 10) == F(3, 10)
-assert 50 * F(1, 1000) == F(1, 20) and abs(1 - .999**50 - .0488) < 5e-5
-assert 1 - F(5, 6)**4 == F(671, 1296) and abs(671 / 1296 - .518) < 5e-4
-words = list(product(range(6), repeat=4))
-assert sum(5 in w for w in words) == 671
+def pearls(n):
+    return F(n, 6)
 
 
-# the card: six, twelve and eighteen dice
-def binom(n, k):
-    c = 1
-    for i in range(k): c = c * (n - i) // (i + 1)
-    return c
+APART = 1 - (1 - OUT) ** LAMPS
 
-
-def at_least(n, k): return 1 - sum(binom(n, j) * F(1, 6)**j * F(5, 6)**(n - j) for j in range(k))
-
-
-assert [round(float(at_least(6 * k, k)), 3) for k in (1, 2, 3)] == [.665, .619, .597]
-print('P1 1.4: all numbers agree')
+if __name__ == '__main__':
+    assert sum(PLACES) == 1 and all(p < F(1, 2) for p in PLACES)
+    assert TOGETHER == [F(7, 10), F(45, 100), F(1, 4), F(1, 10), 0]
+    # with any five weights below a half and the sum 1: four signs together are below a half
+    r = Random(4)
+    for _ in range(5000):
+        w = [r.random() for _ in range(5)]
+        w = [x / sum(w) for x in w]
+        if max(w) < .5:
+            assert all(sum(w) - sum(w[:j] + w[j + 1:]) < .5 for j in range(5)) and min(1 - x for x in w) > .5
+    # sixes: formula and count of all rows
+    for n in range(1, 7):
+        rows = list(product(range(1, 7), repeat=n))
+        assert six(n) == F(sum(6 in row for row in rows), len(rows))
+    assert six(2) == F(11, 36) and six(4) == F(671, 1296) and six(6) == F(31031, 46656)
+    assert [round(float(six(n)), 3) for n in (1, 2, 4, 6, 7)] == [.167, .306, .518, .665, .721]
+    assert [round(float(pearls(n)), 3) for n in (1, 2, 4, 6, 7)] == [.167, .333, .667, 1, 1.167]
+    # lamps
+    assert LAMPS * OUT == F(1, 20) and round(float(APART), 4) == .0488 and APART < LAMPS * OUT
+    # the first dark lamp gives disjoint pieces
+    assert sum(OUT * (1 - OUT) ** k for k in range(LAMPS)) == APART
+    # three events: numbers 1 to 30 with 2, 3, 5
+    a, b, c = ({n for n in range(1, 31) if n % d == 0} for d in (2, 3, 5))
+    assert [len(x) for x in (a, b, c, a & b, a & c, b & c, a & b & c, a | b | c)] == [15, 10, 6, 5, 3, 2, 1, 22]
+    assert 15 + 10 + 6 - 5 - 3 - 2 + 1 == 22
+    # Pepys and Newton
+    from math import comb
+    def least(n, k):
+        return 1 - sum(comb(n, j) * F(1, 6) ** j * F(5, 6) ** (n - j) for j in range(k))
+    assert [round(float(least(6 * k, k)), 3) for k in (1, 2, 3)] == [.665, .619, .597]
+    print('ok')
