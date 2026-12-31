@@ -11,28 +11,26 @@ from cloak import BRASS, GREEN, LOXENN, RED, coat, rail  # noqa: E402
 
 BEAN = '#8a4f3a'
 TEXT = {
-    'en': dict(shared='shared', empty='empty', double='double', add='add three', red='red', blue='blue', left='function', right='and this?',
-               titles=['Three hooks. The coats A and B hang together on hook 1, hook 2 is empty, and the coat C hangs on hook 3',
+    'en': dict(double='double', add='add three', red='red', blue='blue', left='function', right='and this?',
+               titles=['Three empty hooks on a rail. Below them the coats A, B and C lie on the counter',
                        'Upper row: 4 beans, doubled 8, with three more 11. Lower row: 4 beans, with three more 7, doubled 14',
                        'A square table with the sums of two dice from 2 to 12. The six fields with the sum 7 are coloured',
-                       'On the left three coats with one arrow each to a hook. On the right Loxenn with arrows to several people and one arrow back to himself']),
-    'vi': dict(shared='móc chung', empty='móc trống', double='nhân đôi', add='thêm ba', red='đỏ', blue='xanh', left='hàm', right='còn đây là gì?',
-               titles=['Ba cái móc. Áo A và áo B cùng treo ở móc 1, móc 2 trống, áo C treo ở móc 3',
+                       'On the left three coats with one arrow each to a hook. On the right Loxenn and four other people, with arrows in both directions between those who know each other. From each person one arrow goes back to the same person']),
+    'vi': dict(double='nhân đôi', add='thêm ba', red='đỏ', blue='xanh', left='hàm', right='còn đây là gì?',
+               titles=['Ba cái móc trống trên một thanh treo. Bên dưới, ba chiếc áo A, B và C nằm trên quầy',
                        'Hàng trên: 4 hạt đậu, nhân đôi thành 8, thêm ba thành 11. Hàng dưới: 4 hạt đậu, thêm ba thành 7, nhân đôi thành 14',
                        'Một bảng vuông với tổng của hai con xúc xắc, từ 2 đến 12. Sáu ô có tổng 7 được tô màu',
-                       'Bên trái, ba chiếc áo, mỗi chiếc có một mũi tên đến một cái móc. Bên phải, ông Loxenn có mũi tên đến nhiều người và một mũi tên trở về chính mình']),
+                       'Bên trái, ba chiếc áo, mỗi chiếc có một mũi tên đến một cái móc. Bên phải là ông Loxenn và bốn người khác, giữa những ai quen nhau có mũi tên theo cả hai chiều. Mỗi người có một mũi tên trở về chính mình']),
 }
 
 
 def three(t):
     s = Sheet(700, 270)
     xs = (170, 350, 530)
-    rail(s, 90, 610, 66, xs, (1, 2, 3))
-    coat(s, xs[0] - 32, 84, RED, 'A', 1.35)
-    coat(s, xs[0] + 32, 94, GREEN, 'B', 1.35)
-    coat(s, xs[2], 84, BLUE, 'C', 1.35)
-    s.text(xs[0], 246, t['shared'], ORANGE, bold=True)
-    s.text(xs[1], 246, t['empty'], ORANGE, bold=True)
+    rail(s, 90, 610, 56, xs, (1, 2, 3))
+    for x, colour, name in zip((230, 350, 470), (RED, GREEN, BLUE), 'ABC', strict=True):
+        coat(s, x, 122, colour, name, 1.3)
+    s.rect(90, 236, 520, 18, '#8a6242', INK, 1.6)
     return s
 
 
@@ -90,12 +88,14 @@ def door(t):
     people = [('oliver', 630, 110, .7), ('alice', 540, 122, .7), (('nell', dict(coat='#7a4a72')), 646, 208, .7), (('dealer', dict(coat='#4c6b8a')), 560, 288, .7)]
     for who, x, y, k in people:
         s.add(kit.person(who, x, y, k, -1, -60))
-    for x2, y2 in ((512, 96), (608, 172), (532, 244)):
-        s.arrow(462, 150 + (y2 - 150) * .16, x2, y2, ORANGE, 2.4)
-    s.arrow(558, 90, 606, 86, ORANGE, 2.4)
-    s.arrow(606, 70, 560, 74, ORANGE, 2.4)
+    for x1, y1, x2, y2 in ((462, 141, 512, 96), (462, 154, 608, 172), (462, 165, 532, 244), (560, 80, 606, 76)):
+        s.arrow(x1, y1, x2, y2, ORANGE, 2.4)
+        s.arrow(x2, y2, x1, y1, ORANGE, 2.4)
     s.path('M398 112C330 60 400 34 418 72', 'none', ORANGE, 2.4)
     s.arrow(415, 66, 419, 78, ORANGE, 2.4)
+    for _, x, y, _ in people:  # each of the others knows at least himself or herself
+        s.path(f'M{x + 14} {y - 50}C{x + 62} {y - 48} {x + 52} {y - 94} {x + 22} {y - 80}', 'none', ORANGE, 2.2)
+        s.arrow(x + 26, y - 82, x + 15, y - 76, ORANGE, 2.2)
     return s
 
 
