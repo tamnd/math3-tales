@@ -140,7 +140,7 @@ The hanger of this sum is $0.2+0.4\,s^2+0.1\,s^4+0.3\,s^6$, and it is not the pr
 
 ![Figure 7. From a pair of tickets to the hanger of a sum.](figs/07-en.svg)
 
-Late in the afternoon the hand of the dial stood at $7$. Alice opened the door. Inside lay three angry letters, a jar of plum jam, and a book as thick as a brick. It was the family book of the Quinces. Each generation has one page in it, with the names of all children who carry the name on. The last page was empty, and between the leaves lay a note to the archivist: "How many more pages shall we bind?"
+Late in the afternoon the hand of the dial stood at $7$. Alice opened the door. Inside lay three angry letters, a jar of plum jam, and a book with covers as thick as bricks. It was the family book of the Quinces. Each generation has one page in it, with the names of all children who carry the name on. The last page was empty, and between the leaves lay a note to the archivist: "How many more pages shall we bind?"
 
 He knew how to make a hanger for the children of one Quince. But will there always be a next page, or will one page stay empty for good?
 

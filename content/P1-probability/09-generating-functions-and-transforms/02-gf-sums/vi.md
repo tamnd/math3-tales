@@ -138,7 +138,7 @@ Móc áo của tổng này là $0{,}2+0{,}4\,s^2+0{,}1\,s^4+0{,}3\,s^6$, khác v
 
 ![Hình 7. Từ một cặp thẻ đến móc áo của một tổng.](figs/07-vi.svg)
 
-Xế chiều, kim đồng hồ dừng ở số $7$. Alice mở cánh tủ. Bên trong có ba lá thư giận dữ, một lọ mứt mận, và một cuốn sách dày như viên gạch. Đó là gia phả nhà Quince. Mỗi đời có một trang, ghi tên những người con mang tiếp họ này. Trang cuối cùng còn để trắng, và giữa các trang có kẹp một mẩu giấy gửi ông giữ kho: "Chúng tôi cần đóng thêm bao nhiêu trang nữa?"
+Xế chiều, kim đồng hồ dừng ở số $7$. Alice mở cánh tủ. Bên trong có ba lá thư giận dữ, một lọ mứt mận, và một cuốn sách có bìa dày như viên gạch. Đó là gia phả nhà Quince. Mỗi đời có một trang, ghi tên những người con mang tiếp họ này. Trang cuối cùng còn để trắng, và giữa các trang có kẹp một mẩu giấy gửi ông giữ kho: "Chúng tôi cần đóng thêm bao nhiêu trang nữa?"
 
 Làm móc áo cho số con của một người nhà Quince thì ông biết. Nhưng liệu lúc nào cũng có trang tiếp theo, hay sẽ có một trang để trắng mãi mãi?
 
