@@ -9,7 +9,7 @@ by: "Alice, with a wet sleeve"
 
 The guest looked at his coat, then at Oliver, and asked what number that might be. It was a fair question. A guest has no number. He has a coat, the coat gets a hook, and the hook has a number. Whoever wants the number must first go by way of the coat.
 
-Loxenn, who had kept the cloakroom of the opera for fifty years, said nothing. He took the coat, hung it up, and wrote "5" on a slip of paper. Then he looked out of the window. It had begun to rain, and in one hour a hundred and twenty people would come in with a coat **and** an umbrella each.
+Loxenn, the keeper of the cloakroom, said nothing. He took the coat, hung it up, and wrote "5" on a slip of paper. Then he looked out of the window. It had begun to rain, and in one hour a hundred and twenty people would come in with a coat **and** an umbrella each.
 
 Two steps, one after the other: that sounds like something which cannot go wrong. But does it matter which one is the first?
 
@@ -29,7 +29,7 @@ If one covers the middle column with a hand, there is still a list. It leads fro
 
 For this the middle must fit. Each coat that $f$ hands over must be a coat which $g$ knows. If the painter had come in a tent, the first list would have said "tent", and the second list would have looked the other way.
 
-And here only one order has a sense at all. "First the hook of the guest, then the coat of the number" is not wrong. It is not even a sentence that one can obey, as Oliver had found out.
+And here only one order has a sense at all. Nobody can obey "first the hook, then the coat". The second list knows coats and no guests, so it cannot be asked first, as Oliver had found out.
 
 ## The rule for the long rail
 
@@ -48,9 +48,9 @@ Alice had good reasons to hurry. She thought that she could take the one away at
 | 3 | $6-1=5$ | $2\cdot2=4$ | 6 |
 | 4 | $8-1=7$ | $3\cdot2=6$ | 8 |
 
-The coat of ticket 3 came to hook 4. There the umbrella of ticket 2 was hanging already, and it let its water run into the left pocket. The coat of ticket 4 hung under the umbrella of ticket 3. In the whole row each coat stood in the rain of its neighbour. And with the coat of ticket 1 Alice walked up and down in front of the rail, for she was looking for hook 0. To the left of hook 1 there was a wall.
+The coat of ticket 3 came to hook 4. There the umbrella of ticket 2 was hanging already, and it let its water run into the left pocket. The coat of ticket 4 came to hook 6, to the umbrella of ticket 3. So it went on along the rail: from ticket 2 on, each coat shared a hook with the wet umbrella of the ticket before. And with the coat of ticket 1 Alice walked up and down in front of the rail, for she was looking for hook 0. To the left of hook 1 there was a wall.
 
-![Figure 3. The wrong order. Each coat hangs under the umbrella of the guest before, and for the coat of ticket 1 there is no hook.](figs/03-en.svg)
+![Figure 3. The wrong order. The coats of tickets 2, 3 and 4 share a hook with the umbrella of the ticket before, and for the coat of ticket 1 there is no hook.](figs/03-en.svg)
 
 ::: {.verse}
 **Hook Number Nought**
@@ -60,39 +60,23 @@ The coat of ticket 3 came to hook 4. There the umbrella of ticket 2 was hanging 
 | But Alice took one off at first
 | and doubled that instead.
 
-| The coat of three hung under two's
-| umbrella, black and wet.
-| The coat of one was sent to nought,
-| and hangs on nothing yet.
+| Umbrella one dripped on coat two,
+| and two dripped on coat three.
+| And coat one looked for number nought,
+| a hook that could not be.
 :::
 
 Oliver did not laugh, since it was not his sleeve. He wrote the two ways down for a ticket $n$ and found the place where they part. If one doubles first, one gets $2n$, and then one is taken away: $2n-1$. If one takes the one away first, one gets $n-1$, and then the whole of this is doubled, the missing one too. Now two are missing: $2(n-1)=2n-2$. So Alice was always one hook too far to the left, for each ticket, and she had not made a single mistake in her sums.
 
 ## The cat makes it clear
 
-While they hung the coats up again, the cat Euclid went for a walk. In front of the door was a puddle, and on a chair lay a velvet cape. He stepped into the puddle, and then he lay down on the cape. When they had chased him away and dried the cape, he lay down on it again, slept a little, and then went through the puddle.
+While they hung the coats up again, the cat Euclid went for a walk. In front of the door was a puddle, and on a chair lay a velvet cape. He lay down on the cape, slept a little, and then walked through the puddle. The cape stayed dry. A little later he did it the other way round: he walked through the puddle, and then he lay down on the cape.
 
-![Figure 4. Two steps in two orders. Puddle, then cape: the cape is wet. Cape, then puddle: the cape is dry.](figs/04-en.svg)
+![Figure 4. Two steps in two orders. Cape, then puddle: the cape is dry. Puddle, then cape: the cape is wet.](figs/04-en.svg)
 
-He had done the same two things both times, and the cape could tell the difference. Whoever claims that the order never matters is refuted by one cat.
+He had done the same two things both times, and one could see from the cape in which order. One counterexample is enough, so the sentence "the order never matters" is false.
 
-Sometimes it does not matter. "Add 2" and "add 3" can change places, because both orders add 5. But this is luck of these two rules and no law. With each new pair one has to look again.
-
-There is a sign for "one after the other", a small ring. If $f$ comes first and $g$ second, one writes $g\circ f$ and reads "g after f". The first step stands on the right, and that looks as if somebody had put it the wrong way round. But look at what one does with a ticket: $(g\circ f)(n)=g(f(n))$. The rule $f$ stands closest to the $n$, so it gets the number first and hands its answer to $g$. One reads such a line from the inside to the outside.
-
-With $d$ for "double" and $s$ for "take one away", Loxenn's rule is $s\circ d$. Alice had used $d\circ s$.
-
-## Three steps, no steps, and the way back
-
-Professor Abel came in out of the rain, held out ticket 3, and saw the lists. From him to his ticket was one step, "double" was the second, and "take one away" was the third. He wanted to know whether they would join the first two steps or the last two.
-
-Alice glued the first two together, from the guest to double his number, and then one away. Oliver glued the last two together, from the ticket to the hook. They followed the professor both times and came to 3, to 6 and to 5. Nobody was surprised, for the road was the same, with the same three steps in the same order. The brackets only say which two pieces of paper are glued together first. So one may leave them out and write $s\circ d\circ p$, where $p$ is the first step.
-
-There is also a step that does nothing. In summer, when the opera is closed, the rule of the cloakroom is "each thing stays where it is". This is the **identity**. It sounds lazy, but 0 is lazy too, and nobody wants to add without it. If one has gone there and back, one can say with it: nothing has changed.
-
-And which guests have coats on hooks 5, 6 or 7? Walk back, and undo the last step first. Before one was taken away, the numbers were 6, 7 or 8. Before they were doubled, they were 3 or 4, and for 7 there is nothing, because no ticket number doubled gives 7.
-
-![Figure 5. The way back from the hooks 5, 6 and 7 to the tickets 3 and 4. The last step is undone first.](figs/05-en.svg)
+For some pairs it does not matter. "Add 2" and "add 3" can change places, because both orders add 5. With another pair one has to look again.
 
 In a shop the order can cost money. A thing costs 100 coins, and one has a discount of 20 percent and a voucher for 10 coins.
 
@@ -101,7 +85,25 @@ In a shop the order can cost money. A thing costs 100 coins, and one has a disco
 | discount, then voucher | $100-20=80$ | $80-10=70$ |
 | voucher, then discount | $100-10=90$ | $90-18=72$ |
 
-In the second order the discount is only 20 percent of 90, and this is 18. Both bills are honest, but they are bills for two different rules. Whoever writes a program or a contract must say which step is the first.
+In the second order the discount is only 20 percent of 90, and this is 18. Both bills are correct, each for its own rule. Whoever writes a program or a contract must say which step is the first.
+
+There is a sign for "one after the other", a small ring. If $f$ comes first and $g$ second, one writes $g\circ f$ and reads "g after f". The first step stands on the right, and that looks as if somebody had put it the wrong way round. But look at the two lists of the evening. The hook of the doctor is $g(f(\text{doctor}))=g(\text{black})=5$. The rule $f$ stands closest to the doctor, so it is asked first and hands its answer to $g$. One reads such a line from the inside to the outside.
+
+For the long rail let $d$ be the rule "double" and $s$ the rule "take one away". Then Loxenn's rule is $s\circ d$, and for ticket 3 it gives $s(d(3))=s(6)=5$. Alice had used $d\circ s$.
+
+## Three steps and one that does nothing
+
+Professor Abel came in out of the rain, held out ticket 3, and saw the lists. From him to his ticket was one step, "double" was the second, and "take one away" was the third. He wanted to know whether they would join the first two steps or the last two.
+
+Alice joined the first two into one rule. It led from the professor to 6 at once, and then from 6 to 5. Oliver joined the last two. He went from the professor to 3, and then from 3 to 5 at once. Both came to hook 5, for the road was the same, with the same three steps in the same order. Brackets only say which two steps are joined first. So one may leave them out and write $s\circ d\circ p$, where $p$ is the first step.
+
+There is also a step that does nothing. In summer, when the opera is closed, the rule of the cloakroom is "each thing stays where it is". This is the **identity**. It is for functions what adding 0 is for numbers. One needs it to say that a thing came back unchanged: a guest hands in his coat and gets the same coat again, so the two steps together are the identity.
+
+## The way back
+
+Which guests have coats on hooks 5, 6 or 7? Walk back, and undo the last step first. Before one was taken away, the numbers were 6, 7 or 8. Before they were doubled, they were 3 or 4, and for 7 there is nothing, because no ticket number doubled gives 7.
+
+![Figure 5. The way back from the hooks 5, 6 and 7 to the tickets 3 and 4. The last step is undone first.](figs/05-en.svg)
 
 ## The road so far
 
@@ -110,20 +112,22 @@ In the second order the discount is only 20 percent of 90, and this is 18. Both 
 ::: {.verse}
 **The Puddle and the Cape**
 
-| A puddle first and then the cape:
-| the velvet will be wet.
-| The cape first and the puddle then:
-| the velvet's dry as yet.
+| The cape at first, the puddle next:
+| the velvet cape stays dry.
+| The puddle first, and then the cape:
+| the paw prints tell you why.
 
-| So read the names from right to left,
-| the nearest one goes first,
-| and put the brackets where you like,
-| the road is not reversed.
+| The rule that stands beside the n
+| is always first to go.
+| You may put brackets where you like.
+| The order matters, though.
 :::
 
 At ten o'clock all coats hung on the right hooks, and those that had been wet were nearly dry. Oliver walked along the rail and looked for a hook with two coats, but he found none. Was that luck on this evening? Or can one know, before anybody comes, that two tickets never get the same hook?
 
 ## The mathematical secret
+
+The line $f:A\to B$ says that $f$ sends each element of $A$ to one element of $B$. The set $f^{-1}(T)$ is the preimage of $T$: all elements that $f$ sends into $T$.
 
 > **Composition.** Let $f:A\to B$ and $g:B\to C$ be functions. The composition $g\circ f:A\to C$ is the function with $(g\circ f)(a)=g(f(a))$ for each $a\in A$. First $f$ is used, then $g$.
 >
@@ -135,7 +139,7 @@ At ten o'clock all coats hung on the right hooks, and those that had been wet we
 >
 > **Preimages go backwards.** For $T\subseteq C$ we have $(g\circ f)^{-1}(T)=f^{-1}(g^{-1}(T))$.
 
-The last line says: to find who arrives in $T$, first ask $g$ who comes to $T$, and then ask $f$ who comes to those. The small $-1$ is the sign for the preimage, all elements that are sent into the set.
+The last line is the walk back from hooks 5, 6 and 7. The last step was $s$, so it is asked first: $s^{-1}(\{5,6,7\})=\{6,7,8\}$. Then $d$ is asked: $d^{-1}(\{6,7,8\})=\{3,4\}$. These are the two tickets.
 
 ## Alice's notebook
 
@@ -144,7 +148,7 @@ The last line says: to find who arrives in $T$, first ask $g$ who comes to $T$, 
 | Composition $g\circ f$ | Guest, coat, hook, with a hand over the coat | To make one rule from two |
 | The middle must fit | The painter in a tent | To see if two rules can be joined |
 | Order | A wet cat on a velvet cape | To ask which step is the first |
-| Brackets do not matter | Two ways to glue three strips | To split a long rule where it is convenient |
+| Brackets do not matter | From the professor to 5, in two ways | To split a long rule where it is convenient |
 | Identity | The cloakroom in summer | To say "nothing has changed" |
 
 ## Think about it

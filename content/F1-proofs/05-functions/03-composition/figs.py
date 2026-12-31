@@ -18,8 +18,8 @@ TEXT = {
                      ('Brackets', 'they do not count'), ('The way back', 'last step off first')],
                titles=['Three boxes: doctor, baker, painter, then their coats, then the hooks 5, 2 and 4. A long arrow leads from the first box to the last',
                        'Eight hooks in four pairs. Each pair has a coat with the number of the ticket and an umbrella beside it',
-                       'The same eight hooks. The coats of tickets 2, 3 and 4 hang on hooks 2, 4 and 6 under the umbrellas of tickets 1, 2 and 3. The coat of ticket 1 lies in front of a wall',
-                       'Two rows. Above, a puddle and then a cape with paw prints. Below, a clean cape and then a puddle',
+                       'The same eight hooks. The coats of tickets 2, 3 and 4 hang on hooks 2, 4 and 6 together with the umbrellas of tickets 1, 2 and 3. The coat of ticket 1 lies in front of a wall',
+                       'Two rows. Above, a clean cape and then a puddle. Below, a puddle and then a cape with paw prints',
                        'Three columns: the hooks 5, 6, 7, then 6, 7, 8, then 3, none, 4',
                        'Six steps: two lists, one rule, two orders, wet cape and dry cape, brackets, the way back']),
     'vi': dict(guest=['bác sĩ', 'thợ bánh', 'họa sĩ'], coat=['áo đen', 'áo xanh', 'áo kẻ sọc'], heads=['khách', 'áo', 'móc'], whole='g sau f',
@@ -29,8 +29,8 @@ TEXT = {
                      ('Dấu ngoặc', 'không quan trọng'), ('Đường về', 'gỡ bước cuối trước')],
                titles=['Ba chiếc hộp: bác sĩ, thợ bánh, họa sĩ, rồi áo của họ, rồi các móc 5, 2 và 4. Một mũi tên dài đi từ hộp đầu tới hộp cuối',
                        'Tám cái móc thành bốn đôi. Mỗi đôi có một chiếc áo mang số vé và một chiếc ô bên cạnh',
-                       'Vẫn tám cái móc ấy. Áo của vé 2, 3 và 4 treo ở móc 2, 4 và 6, dưới ô của vé 1, 2 và 3. Áo của vé 1 nằm trước bức tường',
-                       'Hai hàng. Ở trên là vũng nước rồi tới áo choàng có dấu chân. Ở dưới là áo choàng sạch rồi tới vũng nước',
+                       'Vẫn tám cái móc ấy. Áo của vé 2, 3 và 4 treo ở móc 2, 4 và 6, chung với ô của vé 1, 2 và 3. Áo của vé 1 nằm trước bức tường',
+                       'Hai hàng. Ở trên là áo choàng sạch rồi tới vũng nước. Ở dưới là vũng nước rồi tới áo choàng có dấu chân',
                        'Ba cột: các móc 5, 6, 7, rồi 6, 7, 8, rồi 3, chẳng có, 4',
                        'Sáu bước: hai danh sách, một quy tắc, hai thứ tự, áo ướt và áo khô, dấu ngoặc, đường về']),
 }
@@ -73,11 +73,12 @@ def pairs(t, rule, wrong=False):
     for n in range(1, 5):
         h = rule(n)
         if h:
-            coat(s, xs[h] + (16 if wrong else 0), 74, COLOURS[n - 1], n)
+            coat(s, xs[h] + (21 if wrong else 0), 74, COLOURS[n - 1], n)
+    for n in range(1, 5):
         u = umbrella_hook(n)
-        umbrella(s, xs[u] - (30 if wrong else 0), 62, '#4d5663', 1.05)
+        umbrella(s, xs[u] - (4 if wrong else 0), 62, '#4d5663', 1.05)
         if wrong and n < 4:
-            drops(s, xs[u] - 19, 162, 3)
+            drops(s, xs[u] + 4, 166, 3)
     if wrong:
         coat(s, xs[1] + 6, 132, COLOURS[0], 1)
         s.text(xs[1] - 30, 246, t['none'], bold=True, at='start', size=15)
@@ -102,7 +103,7 @@ def cape(s, x, y, wet):
 
 def walks(t):
     s = Sheet(700, 300)
-    for r, wet in enumerate((True, False)):
+    for r, wet in enumerate((False, True)):
         y = 80 + 146 * r
         s.add(kit.cat(66, y + 34, 1.0))
         spots = [(250, 'puddle'), (480, 'cape')] if wet else [(250, 'cape'), (480, 'puddle')]
