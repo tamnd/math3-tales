@@ -71,7 +71,7 @@ def weight(heap):
 
 if __name__ == '__main__':
     # the bucket: always ahead in half of all readings needs three yes for each no
-    assert HANDS == 4 and BEAN_ROW == [1, 7, 8, 9, 4, 3] and READING[-1] == 20 and min(READING) == -2 and READING.index(0, 1) == 22
+    assert HANDS == 4 and BEAN_ROW == [1, 7, 8, 9, 4, 3] and READING[-1] == 20 and min(READING) == -2 and READING.index(0, 1) == 22 and READING[22:27] == [0, -1, -2, -1, 0]
     for n in (4, 8, 10):
         for no in range(n // 2 + n % 2):
             yes = n - no

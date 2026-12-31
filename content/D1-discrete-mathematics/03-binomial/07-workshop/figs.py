@@ -9,11 +9,11 @@ TEXT = {
     'en': dict(
         titles=['A jagged line of one reading of a hundred slips, with a ring at the first tie', 'Five coins and the way they make down to step 5', 'Steps 0 to 5 with remainders on division by 6, step 6 covered',
                 'Six stones around the 10 on step 5', 'A pigeon house with nine dark holes, and one pigeon flying towards it'],
-        ahead='yes is ahead by', end='slip 100', tie='a tie', first='the first tie', step='step', place='place', h='H', t='T', heads='H: heads, right', tails='T: tails, left', covered='?'),
+        ahead='yes is ahead by (votes)', end='slip 100', tie='a tie', first='the first tie', step='step', place='place', h='H', t='T', heads='H: heads, right', tails='T: tails, left', covered='?'),
     'vi': dict(
         titles=['Đường gấp khúc của một lần đọc một trăm lá phiếu, có vòng tròn ở lần hòa đầu tiên', 'Năm đồng xu và đường xuống bậc 5 mà chúng tạo ra', 'Các bậc từ 0 đến 5 với số dư khi chia cho 6, bậc 6 còn che',
                 'Sáu viên đá quanh số 10 ở bậc 5', 'Chuồng bồ câu có chín ô tối, một con bồ câu đang bay về'],
-        ahead='bên thuận hơn', end='lá phiếu thứ 100', tie='hòa', first='lần hòa đầu tiên', step='bậc', place='vị trí', h='N', t='S', heads='N: ngửa, sang phải', tails='S: sấp, sang trái', covered='?'),
+        ahead='bên thuận hơn (số phiếu)', end='lá phiếu thứ 100', tie='hòa', first='lần hòa đầu tiên', step='bậc', place='vị trí', h='N', t='S', heads='N: ngửa, sang phải', tails='S: sấp, sang trái', covered='?'),
 }
 
 

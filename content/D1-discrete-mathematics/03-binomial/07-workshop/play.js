@@ -15,7 +15,7 @@ Tales.start('cat-votes', (box, lang) => {
   function show() {
     const text = (x, y, s, at = 'start') => el('text', { x, y, 'text-anchor': at, 'font-size': 17, fill: INK }, s);
     const kids = [el('line', { x1: X(0), x2: X(ALL), y1: Y(0), y2: Y(0), stroke: GREY, 'stroke-width': 2, 'stroke-dasharray': '7 5' }),
-      text(X(0), 24, vi ? 'phiếu thuận hơn' : 'yes is ahead by'), text(X(ALL), 312, vi ? 'lá phiếu thứ 100' : 'slip 100', 'end'), text(X(0), 312, vi ? 'đường hòa: nét đứt' : 'dashed: a tie'),
+      text(X(0), 24, vi ? 'bên thuận hơn (số phiếu)' : 'yes is ahead by (votes)'), text(X(ALL), 312, vi ? 'lá phiếu thứ 100' : 'slip 100', 'end'), text(X(0), 312, vi ? 'đường hòa: nét đứt' : 'dashed: a tie'),
       ...[0, 40, 80].map(v => text(X(0) - 8, Y(v) + 6, String(v), 'end'))];
     let s = vi ? `Trong xô có ${yes} phiếu thuận và ${ALL - yes} phiếu chống. ` : `The bucket holds ${yes} yes and ${ALL - yes} no. `;
     if (lead) {
@@ -24,7 +24,7 @@ Tales.start('cat-votes', (box, lang) => {
       if (t > 0) kids.push(el('circle', { cx: X(t), cy: Y(lead[t]), r: 9, fill: 'none', stroke: ORANGE, 'stroke-width': 3 }));
       s += t < 0 ? (vi ? 'Lần đọc vừa rồi, bên thuận dẫn trước suốt. ' : 'In the last reading yes was ahead after every slip. ')
         : (vi ? `Lần đọc vừa rồi, sau lá phiếu thứ ${t} bên thuận không dẫn trước. ` : `In the last reading yes was not ahead after slip ${t}. `);
-      s += vi ? `Tính chung: dẫn trước suốt ${good} trên ${readings} lần đọc.` : `All together: always ahead in ${good} of ${readings} readings.`;
+      s += vi ? `Tính chung ${readings} lần đọc: ${good} lần dẫn trước suốt.` : `All together: always ahead in ${good} of ${readings} readings.`;
     } else s += vi ? 'Đoán trước, rồi hãy đọc phiếu.' : 'Guess first, and then read the bucket.';
     svg.replaceChildren(...kids); say.textContent = s;
   }
