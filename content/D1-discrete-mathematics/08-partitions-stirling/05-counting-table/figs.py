@@ -11,14 +11,14 @@ TEXT = {
     'en': dict(
         names='names on', rows=['balls and boxes', 'boxes only', 'balls only', 'neither'], cols=['any number', 'at most one', 'at least one'],
         one='One full bag', two='Two full bags', copies=['3 copies', '6 copies'], ways=['3 ways', '6 ways', '3 ways', '3 ways'],
-        asks=['Have the balls names?', 'Have the boxes names?', 'How many in one box?'], yes='yes', no='no', sizes=['any', '≤ 1', '≥ 1'], given='6 balls, 3 boxes',
+        asks=['Have the balls names?', 'Have the boxes names?', 'How many in one box?'], yes='yes', no='no', sizes=['≥ 0', '≤ 1', '≥ 1'], given='6 balls, 3 boxes',
         steps=[('Boats', '15 crossings of four'), ('Songs', 'which lines rhyme?'), ('Round dances', '24 dances of four'), ('Heaps', '22 with eight crates'), ('The half way', '14 and not 13.5'), ('The chest', '12 full drawers')],
         titles=['The chest with twelve drawers, four of them with a question mark', 'Copies of a way with one full bag and with two full bags', 'Four heaps of buns and fifteen ways with names on the bags',
                 'The full chest for four balls and three boxes', 'A tree of three questions with twelve drawers at the bottom', 'The road of the chapter']),
     'vi': dict(
         names='có tên', rows=['bi và hộp', 'chỉ hộp', 'chỉ bi', 'không gì cả'], cols=['bao nhiêu cũng được', 'nhiều nhất một', 'ít nhất một'],
         one='Một túi có bánh', two='Hai túi có bánh', copies=['3 bản chép', '6 bản chép'], ways=['3 cách', '6 cách', '3 cách', '3 cách'],
-        asks=['Bi có tên không?', 'Hộp có tên không?', 'Một hộp mấy viên?'], yes='có', no='không', sizes=['tùy ý', '≤ 1', '≥ 1'], given='6 viên bi, 3 hộp',
+        asks=['Bi có tên không?', 'Hộp có tên không?', 'Một hộp mấy viên?'], yes='có', no='không', sizes=['≥ 0', '≤ 1', '≥ 1'], given='6 viên bi, 3 hộp',
         steps=[('Thuyền', '15 chuyến của bốn người'), ('Bài hát', 'câu nào vần với câu nào?'), ('Vòng múa', '24 điệu của bốn người'), ('Đống thùng', '22 đống có tám thùng'), ('Nửa cách', '14 chứ không phải 13,5'), ('Cái tủ', '12 ngăn đều đầy')],
         titles=['Cái tủ mười hai ngăn kéo, bốn ngăn có dấu hỏi', 'Các bản chép của một cách có một túi đựng bánh và có hai túi đựng bánh', 'Bốn đống bánh và mười lăm cách khi các túi có tên',
                 'Cái tủ đã đầy, với bốn viên bi và ba cái hộp', 'Cây ba câu hỏi với mười hai ngăn kéo ở dưới cùng', 'Con đường của cả chương']),

@@ -26,7 +26,7 @@ For four balls and three boxes the chest looked like this.
 
 ![Figure 1. The chest from the Office of Flags. Four drawers have only a question mark.](figs/01-en.svg)
 
-The $36$ came from Chapter 5, by taking away the ways with an empty box and giving some back. The numbers $15$ and $3$ are counts with bars from Chapter 2. In the middle column stand zeros, because four balls do not fit one by one into three boxes. And all four empty drawers belong to boxes without names.
+The $36$ came from Chapter 5, by taking away the ways with an empty box and giving some back. The numbers $15$ and $3$ come from Chapter 2, where sweets lay in a row and matchsticks between them marked where the share of one child ended. In the middle column stand zeros, because four balls do not fit one by one into three boxes. And all four empty drawers belong to boxes without names.
 
 ## Where the half way comes from
 
@@ -42,9 +42,9 @@ If two bags are filled, the third is the empty one, and all six orders of the na
 
 The right column adds up to $81$, as it must. Where do the $1$, the $7$ and the $6$ come from? The ferrywoman saw it first, for four buns in bags that look alike are four passengers in boats that look alike. The bags with buns are the boats, and the empty bags stay at the pier. So the numbers are $S(4,1)$, $S(4,2)$ and $S(4,3)$ from 8.1, and the empty drawer gets $1+7+6=14$.
 
-![Figure 2. Give the bags their names back: two or three full bags make six copies, one full bag makes only three. The digits are the numbers of the buns.](figs/02-en.svg)
+![Figure 2. Give the bags their names back: one full bag makes only three copies, two full bags make six. The digits are the numbers of the buns.](figs/02-en.svg)
 
-The next drawer asks for the same buns, but no bag may stay empty. Then only the last line remains, and that is $S(4,3)=6$. Here Oliver's division was right all along: $36/6=6$. Dividing by six is allowed when all six orders of the names can be told apart, and that is so when no bag is empty.
+The next drawer asks for the same buns, but no bag may stay empty. Then only the last line remains, and that is $S(4,3)=6$. Here Oliver's division was right all along: $36/6=6$. Dividing by six is allowed when all six orders of the names can be told apart. Here they can, because no bag is empty and all buns are different.
 
 ::: {.verse}
 **Half a Way**
@@ -54,8 +54,8 @@ The next drawer asks for the same buns, but no bag may stay empty. Then only the
 | "I'd like to see it," she said then.
 | He looked for it, and looked again.
 |
-| When one bag holds all buns there are,
-| The empty two are on a par.
+| One bag is full. The others lie
+| As like as peas before the eye.
 | They change their names and none can see:
 | Not six ways come from this, but three.
 :::
@@ -64,7 +64,7 @@ The next drawer asks for the same buns, but no bag may stay empty. Then only the
 
 Two drawers are left. Now the buns, too, look alike. All one can say is how many are in each bag, and in which order the bags stand does not matter. That is a heap of four crates with at most three rows, as in 8.4: $4$, $3+1$, $2+2$ and $2+1+1$. So the third drawer gets a $4$, and the last one, in which each bag must have a bun, gets a $1$, for only $2+1+1$ has three rows.
 
-Would one get there by dividing the $15$ ways with names on the bags? Also $15/6$ is no whole number, and the reason is not only the empty bags. In $2+2$ two bags are filled, and still there are only three copies, because the two full bags look the same as well.
+Would one get there by dividing the $15$ ways with names on the bags? No, for $15/6$ is no whole number either, and this time the empty bags are not the only reason. In $2+1+1$ no bag is empty, and still there are only three copies, because the two bags with one bun look the same.
 
 | Heap | Ways with names on the bags | How many |
 |---|---|---:|
@@ -75,11 +75,11 @@ Would one get there by dividing the $15$ ways with names on the bags? Also $15/6
 
 ![Figure 3. The four heaps of buns, and the fifteen ways into which they unfold when the bags get names.](figs/03-en.svg)
 
-These are $3+6+3+3=15$. Sorted by the number of copies the sum is right, and divided by one number it is wrong.
+These are $3+6+3+3=15$. The heaps have different numbers of copies, so no single division can lead from $15$ to $4$.
 
 ## The chest is full
 
-Now each drawer can have a rule instead of a number. There are $k$ balls, at least one, and $n$ boxes, also at least one. As in 8.1 and 8.4, $S(k,n)$ counts the ways to divide $k$ people into $n$ boats, and $p_n(k)$ the heaps of $k$ crates in $n$ rows.
+Now each drawer can have a rule instead of a number. Careful, the letters change places: in 8.1 and 8.4 there were $n$ people or crates and $k$ boats or rows. On the chest, as in Chapter 2, there are $k$ balls and $n$ boxes, at least one of each. So here $S(k,n)$ counts the ways to divide $k$ people into $n$ boats, and $p_n(k)$ the heaps of $k$ crates in $n$ rows.
 
 | Names on | Any number | At most one | At least one |
 |---|---|---|---|
@@ -88,11 +88,15 @@ Now each drawer can have a rule instead of a number. There are $k$ balls, at lea
 | balls only | $S(k,1)+\dots+S(k,n)$ | 1 or 0 | $S(k,n)$ |
 | neither | $p_1(k)+\dots+p_n(k)$ | 1 or 0 | $p_n(k)$ |
 
-"1 or 0" means $1$ if there are enough boxes, $k\le n$, and otherwise $0$. If each ball sits alone and the boxes look alike, there is nothing to choose. In the drawer at the top on the right, the long sum of Chapter 5 can now be replaced by $n!\,S(k,n)$: first divide the balls into $n$ groups, then give the groups the names.
+*First row.* Each ball has $n$ boxes to choose from. If a box takes only one ball, each ball has one box less than the ball before. If no box may stay empty, $n!\,S(k,n)$ now replaces the long sum of Chapter 5: first divide the balls into $n$ groups, then give the groups the names of the boxes.
+
+*Second row.* Lay the $k$ balls in a row, and mark the ends of the boxes with $n-1$ matchsticks. Of these $n+k-1$ places one chooses the $k$ for the balls. If a box takes only one ball, one chooses the $k$ boxes that get one. If no box may stay empty, the $n-1$ matchsticks lie in different gaps, and between $k$ balls there are $k-1$ gaps.
+
+*The two lower rows.* These are the boats and the heaps. "1 or 0" means $1$ if there are enough boxes, $k\le n$, and otherwise $0$: if each ball sits alone and the boxes look alike, there is nothing to choose.
 
 ![Figure 4. The chest, full, for four balls and three boxes.](figs/04-en.svg)
 
-What happens if somebody brings more bags? With names on them the number grows and grows. Without names it stops.
+What happens if somebody brings more bags, and a bag may hold any number of buns? With names on the bags the number grows and grows. Without names it stops.
 
 | Bags for four buns | 1 | 2 | 3 | 4 | 5 | 10 |
 |---|---:|---:|---:|---:|---:|---:|
@@ -113,23 +117,23 @@ People do not ask about balls and boxes. They come to the pier with things. The 
 
 *In how many ways can six lines rhyme with exactly three sounds?* The lines are different, the sounds are only groups, and none is empty: $S(6,3)=90$.
 
-![Figure 5. Three questions lead to the drawer. The way of the bookseller is drawn in orange.](figs/05-en.svg)
+![Figure 5. Three questions lead to the drawer. The signs mean any number (≥ 0), at most one (≤ 1) and at least one (≥ 1). The way of the bookseller is drawn in orange.](figs/05-en.svg)
 
-Not everything fits into the chest. If a carton holds at most two books, or if two of the six books are alike and the others are not, none of the twelve drawers will do. But sorting by copies, and a question to the last ball, still help there.
+Not everything fits into the chest. If a carton holds at most two books, or if two of the six books are alike and the others are not, none of the twelve drawers will do. The round dances of 8.3 are not in the chest either: in a ring it matters who stands after whom, and in a box it does not. But sorting by copies, and a question to the last ball, still help there.
 
 ## The road so far
 
 ![Figure 6. The road of the chapter.](figs/06-en.svg)
 
-The boats were boxes all the time. The song, the crates and the bags were boats.
+Most tales of this chapter put balls into boxes. The passengers, the lines of the song, the crates and the buns were the balls. The boats, the rhymes, the rows and the bags were the boxes.
 
 ::: {.verse}
 **Twelve Drawers**
 
 | Do balls have names? Are they the same?
 | And does each box possess a name?
-| Is one box free for all, for one,
-| Or must it not be left with none?
+| What may one box hold? All that come?
+| One at the most? Or always some?
 |
 | Two answers, two, and three at last:
 | Twelve drawers, and the sorting's fast.
@@ -137,7 +141,7 @@ The boats were boxes all the time. The song, the crates and the bags were boats.
 | They're full, because we asked them how.
 :::
 
-The ferrywoman rowed the chest over herself. For the fare she looked into the drawers and saw that not one of them was empty, so it counted as a boat with twelve passengers. Alice kept a copy of the rules, and Oliver kept four cold buns, three bags, eight cards and a handful of coins. What can one find out with these on a kitchen table?
+The ferrywoman rowed the chest over herself. No drawer was empty any more, and that was all she had ever asked of anything that left her pier. Alice kept a copy of the rules, and Oliver kept four cold buns, three bags, eight cards and a handful of coins. What can one find out with these on a kitchen table?
 
 ## The mathematical secret
 
@@ -183,6 +187,6 @@ In each line the three entries stand for any number, at most one, at least one. 
 
 *Source: Robert A. Proctor, "Let's Expand Rota's Twelvefold Way for Counting Partitions!", 2006, arXiv:math/0606404.*
 
-**A mathematician with two chairs.** Gian-Carlo Rota was born in 1932 in Vigevano in Italy. His father was wanted by the death squads of Mussolini, and the family fled over the mountains to Switzerland and later to Ecuador. In the United States he became a professor at the Massachusetts Institute of Technology. There he taught mathematics and also philosophy, and he is the only one who has ever been called there "Professor of Applied Mathematics and Philosophy".
+**A professor of two subjects.** Gian-Carlo Rota was born in 1932 in Vigevano in Italy. His father was wanted by the death squads of Mussolini, and the family fled over the mountains to Switzerland and later to Ecuador. In the United States he became a professor at the Massachusetts Institute of Technology. There he taught mathematics and also philosophy, and he is the only one who has ever been called there "Professor of Applied Mathematics and Philosophy".
 
 *Source: J. J. O'Connor and E. F. Robertson, "Gian-Carlo Rota", MacTutor History of Mathematics Archive.*

@@ -13,11 +13,11 @@ Cậu lấy bốn chiếc bánh và ba cái túi, rồi tìm cái nửa cách ch
 
 ## Ba câu hỏi, mười hai ngăn
 
-Trước hết hãy xem cái tủ được đóng ra sao. Những vật đem xếp ta gọi là "bi", những chỗ chứa ta gọi là "hộp". Khi đó có ba câu hỏi. Các viên bi có tên, hay giống hệt nhau? Các hộp có tên, hay giống hệt nhau? Và một hộp được chứa mấy viên bi: bao nhiêu cũng được, nhiều nhất một, hay ít nhất một? Vậy có $2\cdot2\cdot3=12$ trường hợp, và cả bảng gọi là **mười hai cách đếm**.
+Trước hết hãy xem cái tủ được đóng ra sao. Những vật đem xếp ta gọi là "bi", những chỗ chứa ta gọi là "hộp". Khi đó có ba câu hỏi. Các viên bi có tên, hay giống hệt nhau? Các hộp có tên, hay giống hệt nhau? Và một hộp được chứa mấy viên bi: bao nhiêu cũng được, nhiều nhất một, hay ít nhất một? Vậy có $2\cdot2\cdot3=12$ trường hợp, và cả bảng gọi là **mười hai cách đếm** (tiếng Anh: the Twelvefold Way).
 
 Với bốn viên bi và ba cái hộp, cái tủ lúc ấy như thế này.
 
-| Có tên | Bao nhiêu cũng được | Nhiều nhất một | Ít nhất một |
+| Cái gì có tên? | Bao nhiêu cũng được | Nhiều nhất một | Ít nhất một |
 |---|---:|---:|---:|
 | bi và hộp | 81 | 0 | 36 |
 | chỉ hộp | 15 | 0 | 3 |
@@ -26,11 +26,11 @@ Với bốn viên bi và ba cái hộp, cái tủ lúc ấy như thế này.
 
 ![Hình 1. Cái tủ của Phòng cờ hiệu. Bốn ngăn chỉ có dấu hỏi.](figs/01-vi.svg)
 
-Số $36$ là của chương 5, nhờ bớt đi những cách có hộp trống rồi trả lại một ít. Các số $15$ và $3$ là cách đếm bằng những vạch ngăn ở chương 2. Cột giữa toàn số 0, vì bốn viên bi không thể nằm mỗi viên một hộp trong ba hộp. Còn bốn ngăn trống đều thuộc về những cái hộp không tên.
+Số $36$ là của chương 5, nhờ bớt đi những cách có hộp trống rồi trả lại một ít. Các số $15$ và $3$ là của chương 2, nơi kẹo xếp thành một dãy, và những que diêm cho biết phần của mỗi đứa trẻ hết ở đâu. Cột giữa toàn số 0, vì bốn viên bi không thể nằm mỗi viên một hộp trong ba hộp. Còn bốn ngăn trống đều thuộc về những cái hộp không tên.
 
 ## Nửa cách từ đâu mà ra
 
-Alice lấy một trong $81$ cách: cả bốn chiếc bánh ở trong túi mang tên A, còn túi B và túi C trống. Bây giờ cô cho các tên đổi chỗ. Nếu B và C đổi tên cho nhau thì chẳng có gì xảy ra, vì túi trống nào cũng như túi trống nào. Cách này chỉ có ba bản chép, không phải sáu.
+Alice lấy một trong $81$ cách: cả bốn chiếc bánh ở trong túi mang tên A, còn túi B và túi C trống. Bây giờ cô cho các tên đổi chỗ. Nếu B và C đổi tên cho nhau thì chẳng có gì xảy ra, vì túi trống nào cũng như nhau. Cách này chỉ có ba bản chép, không phải sáu.
 
 Nếu hai túi có bánh thì túi thứ ba là túi trống, và cả sáu thứ tự của các tên cho sáu cách khác nhau. Nếu ba túi đều có bánh thì cũng là sáu. Vậy không được chia tất cả cho cùng một số. Phải phân loại trước đã.
 
@@ -40,11 +40,11 @@ Nếu hai túi có bánh thì túi thứ ba là túi trống, và cả sáu th�
 | 2 | 7 | 6 | 42 |
 | 3 | 6 | 6 | 36 |
 
-Cột bên phải cộng lại được $81$, đúng như phải thế. Còn các số $1$, $7$ và $6$ từ đâu ra? Bà lái đò nhận ra trước tiên, vì bốn chiếc bánh trong những túi giống hệt nhau cũng là bốn người khách trên những chiếc thuyền giống hệt nhau. Túi có bánh là thuyền, còn túi trống ở lại bến. Vậy đó là các số $S(4,1)$, $S(4,2)$ và $S(4,3)$ của 8.1, và ngăn trống nhận được $1+7+6=14$.
+Cột bên phải cộng lại được $81$, vừa khớp. Còn các số $1$, $7$ và $6$ từ đâu ra? Bà lái đò nhận ra trước tiên, vì bốn chiếc bánh trong những túi giống hệt nhau cũng là bốn người khách trên những chiếc thuyền giống hệt nhau. Túi có bánh là thuyền, còn túi trống ở lại bến. Vậy đó là các số $S(4,1)$, $S(4,2)$ và $S(4,3)$ của 8.1, và ngăn trống nhận được $1+7+6=14$.
 
-![Hình 2. Trả lại tên cho các túi: hai hoặc ba túi có bánh thì ra sáu bản, một túi có bánh thì chỉ ra ba. Các chữ số là số hiệu của những chiếc bánh.](figs/02-vi.svg)
+![Hình 2. Trả lại tên cho các túi: một túi có bánh thì chỉ ra ba bản, hai túi có bánh thì ra sáu. Các chữ số là số hiệu của những chiếc bánh.](figs/02-vi.svg)
 
-Ngăn tiếp theo hỏi về cũng những chiếc bánh ấy, nhưng không túi nào được trống. Khi đó chỉ còn dòng cuối của bảng, tức là $S(4,3)=6$. Ở đây phép chia của Oliver đúng ngay từ đầu: $36/6=6$. Được chia cho sáu khi cả sáu thứ tự của các tên đều phân biệt được, và điều đó đúng khi không túi nào trống.
+Ngăn tiếp theo cũng hỏi về mấy chiếc bánh ấy, nhưng không túi nào được trống. Khi đó chỉ còn hàng cuối của bảng, tức là $S(4,3)=6$. Ở đây phép chia của Oliver đúng ngay từ đầu: $36/6=6$. Được chia cho sáu khi cả sáu thứ tự của các tên đều phân biệt được. Ở đây thì được, vì không túi nào trống và các chiếc bánh đều khác nhau.
 
 ::: {.verse}
 **Nửa cách**
@@ -56,14 +56,14 @@ Ngăn tiếp theo hỏi về cũng những chiếc bánh ấy, nhưng không tú
 | Đổi tên, nào khác trước sau,
 | Chỉ ra ba bản, lấy đâu sáu lần.
 | Xếp riêng từng loại, đếm dần,
-| Rồi chia mỗi loại theo phần riêng ra.
+| Loại nào chia nấy, khỏi phân vân gì.
 :::
 
-## Khi chẳng gì có tên
+## Khi chẳng thứ gì có tên
 
 Còn lại hai ngăn. Bây giờ cả những chiếc bánh cũng giống hệt nhau. Ta chỉ còn nói được mỗi túi có mấy chiếc, và các túi đứng theo thứ tự nào thì không quan trọng. Đó là một đống bốn thùng có nhiều nhất ba hàng, như ở 8.4: $4$, $3+1$, $2+2$ và $2+1+1$. Vậy ngăn thứ ba nhận số $4$. Ngăn cuối cùng, nơi túi nào cũng phải có bánh, nhận số $1$, vì chỉ $2+1+1$ có ba hàng.
 
-Lấy $15$ cách khi túi có tên mà chia thì có ra không? Cả $15/6$ cũng không phải số nguyên, và lần này không chỉ tại những túi trống. Trong $2+2$ có hai túi đựng bánh mà vẫn chỉ có ba bản, vì hai túi ấy trông cũng giống hệt nhau.
+Lấy $15$ cách khi túi có tên mà chia thì có ra không? Không, $15/6$ cũng chẳng phải số nguyên, và lần này không chỉ tại những túi trống. Trong $2+1+1$ không túi nào trống mà vẫn chỉ có ba bản, vì hai túi đựng một chiếc bánh trông giống hệt nhau.
 
 | Đống | Các cách khi túi có tên | Bao nhiêu |
 |---|---|---:|
@@ -74,24 +74,28 @@ Lấy $15$ cách khi túi có tên mà chia thì có ra không? Cả $15/6$ cũn
 
 ![Hình 3. Bốn đống bánh, và mười lăm cách mở ra từ đó khi các túi có tên.](figs/03-vi.svg)
 
-Tất cả là $3+6+3+3=15$. Phân loại theo số bản chép thì tổng đúng, còn chia hết cho một số thì sai.
+Tất cả là $3+6+3+3=15$. Các đống có số bản chép khác nhau, nên đem tất cả chia cho cùng một số thì không thể từ $15$ ra $4$.
 
 ## Cái tủ đã đầy
 
-Bây giờ mỗi ngăn có thể nhận một quy tắc thay cho một con số. Có $k$ viên bi, ít nhất một viên, và $n$ cái hộp, cũng ít nhất một. Như ở 8.1 và 8.4, $S(k,n)$ đếm các cách chia $k$ người vào $n$ chiếc thuyền, còn $p_n(k)$ đếm các đống có $k$ thùng xếp thành $n$ hàng.
+Bây giờ mỗi ngăn có thể nhận một quy tắc thay cho một con số. Chú ý, hai chữ đổi vai cho nhau: ở 8.1 và 8.4 có $n$ người hoặc $n$ thùng, và $k$ thuyền hoặc $k$ hàng. Trên cái tủ, như ở chương 2, có $k$ viên bi và $n$ cái hộp, mỗi thứ ít nhất một. Vậy ở đây $S(k,n)$ đếm các cách chia $k$ người vào $n$ chiếc thuyền, còn $p_n(k)$ đếm các đống có $k$ thùng xếp thành $n$ hàng.
 
-| Có tên | Bao nhiêu cũng được | Nhiều nhất một | Ít nhất một |
+| Cái gì có tên? | Bao nhiêu cũng được | Nhiều nhất một | Ít nhất một |
 |---|---|---|---|
 | bi và hộp | $n^k$ | $n(n-1)\cdots(n-k+1)$ | $n!\,S(k,n)$ |
 | chỉ hộp | $\binom{n+k-1}{k}$ | $\binom nk$ | $\binom{k-1}{n-1}$ |
 | chỉ bi | $S(k,1)+\dots+S(k,n)$ | 1 hoặc 0 | $S(k,n)$ |
 | không gì cả | $p_1(k)+\dots+p_n(k)$ | 1 hoặc 0 | $p_n(k)$ |
 
-"1 hoặc 0" nghĩa là $1$ nếu đủ hộp, $k\le n$, còn không thì là $0$. Khi mỗi viên bi nằm riêng một hộp và các hộp giống hệt nhau thì chẳng có gì để chọn. Ở ngăn trên cùng bên phải, cái tổng dài của chương 5 giờ có thể thay bằng $n!\,S(k,n)$: trước hết chia bi thành $n$ nhóm, sau đó đặt tên cho các nhóm.
+*Hàng thứ nhất.* Mỗi viên bi có $n$ hộp để chọn. Nếu mỗi hộp chỉ nhận một viên thì viên sau có ít hơn viên trước một hộp để chọn. Nếu không hộp nào được trống thì $n!\,S(k,n)$ thay cho cái tổng dài của chương 5: trước hết chia bi thành $n$ nhóm, sau đó đặt tên hộp cho các nhóm.
+
+*Hàng thứ hai.* Xếp $k$ viên bi thành một dãy, rồi đặt $n-1$ que diêm để ngăn các hộp. Trong $n+k-1$ chỗ ấy, ta chọn $k$ chỗ cho bi. Nếu mỗi hộp chỉ nhận một viên thì ta chọn $k$ hộp có bi. Nếu không hộp nào được trống thì $n-1$ que diêm phải nằm ở những khe khác nhau, mà giữa $k$ viên bi có $k-1$ khe.
+
+*Hai hàng dưới.* Đó là những chiếc thuyền và những đống thùng. "1 hoặc 0" nghĩa là $1$ nếu đủ hộp, $k\le n$, còn không thì là $0$: khi mỗi viên bi nằm riêng một hộp và các hộp giống hệt nhau thì chẳng có gì để chọn.
 
 ![Hình 4. Cái tủ đã đầy, với bốn viên bi và ba cái hộp.](figs/04-vi.svg)
 
-Nếu có người mang thêm túi đến thì sao? Túi có tên thì con số cứ lớn mãi. Túi không tên thì nó dừng lại.
+Nếu có người mang thêm túi đến, và mỗi túi đựng bao nhiêu bánh cũng được, thì sao? Túi có tên thì con số cứ lớn mãi. Túi không tên thì nó dừng lại.
 
 | Số túi cho bốn chiếc bánh | 1 | 2 | 3 | 4 | 5 | 10 |
 |---|---:|---:|---:|---:|---:|---:|
@@ -112,30 +116,30 @@ Người ta không đến hỏi về bi và hộp. Người ta mang đồ đạc
 
 *Sáu câu hát gieo đúng ba vần thì có mấy cách gieo?* Các câu khác nhau, vần chỉ là nhóm, và không nhóm nào trống: $S(6,3)=90$.
 
-![Hình 5. Ba câu hỏi dẫn đến đúng ngăn. Lối đi của bác hàng sách vẽ màu cam.](figs/05-vi.svg)
+![Hình 5. Ba câu hỏi dẫn đến đúng ngăn. Các dấu nghĩa là bao nhiêu cũng được (≥ 0), nhiều nhất một (≤ 1) và ít nhất một (≥ 1). Lối đi của bác hàng sách vẽ màu cam.](figs/05-vi.svg)
 
-Không phải cái gì cũng vào được tủ. Nếu một thùng chỉ chứa được nhiều nhất hai cuốn, hoặc trong sáu cuốn có hai cuốn giống nhau còn những cuốn khác thì không, thì cả mười hai ngăn đều không hợp. Nhưng phân loại theo số bản chép, và hỏi viên bi cuối cùng, thì vẫn có ích.
+Không phải cái gì cũng vào được tủ. Nếu một thùng chỉ chứa được nhiều nhất hai cuốn, hoặc trong sáu cuốn có hai cuốn giống nhau còn những cuốn khác thì không, thì cả mười hai ngăn đều không hợp. Các vòng múa ở 8.3 cũng không có trong tủ: trong vòng múa thì ai đứng ngay sau ai là quan trọng, còn trong hộp thì không. Nhưng phân loại theo số bản chép, và hỏi viên bi cuối cùng, thì vẫn có ích.
 
 ## Con đường đã đi
 
 ![Hình 6. Con đường của cả chương.](figs/06-vi.svg)
 
-Thuyền từ đầu đã là hộp. Còn bài hát, những thùng hàng và những cái túi đều là thuyền.
+Hầu hết các truyện trong chương này đều xếp bi vào hộp. Hành khách, câu hát, thùng và bánh là bi. Thuyền, vần, hàng và túi là hộp.
 
 ::: {.verse}
 **Mười hai ngăn kéo**
 
 | Bi kia có được đặt tên?
-| Hộp kia có chữ, hay nền trắng trơn?
-| Hộp này chứa một, hay hơn,
-| Hay là chẳng hộp nào còn bỏ không?
+| Hộp kia có chữ, hay quên mất rồi?
+| Bao nhiêu cũng được, một thôi,
+| Hay là chẳng hộp nào ngồi trống không?
 | Ba câu hỏi đáp vừa xong,
 | Mười hai ngăn kéo đứng trong tủ này.
 | Bốn ngăn để trống bao ngày,
-| Hôm nay mỗi chiếc đã đầy câu thưa.
+| Hôm nay quy tắc xếp đầy bên trong.
 :::
 
-Bà lái đò tự tay chèo cái tủ sang sông. Để tính tiền, bà nhìn vào các ngăn, thấy không ngăn nào trống, nên tính nó là một chiếc thuyền chở mười hai khách. Alice giữ lại một bản chép các quy tắc, còn Oliver giữ bốn chiếc bánh nguội, ba cái túi, tám tấm thẻ và một nắm đồng xu. Với những thứ ấy trên bàn bếp thì tìm ra được gì?
+Bà lái đò tự tay chèo cái tủ sang bên kia cảng. Chẳng còn ngăn nào trống, mà bất cứ thứ gì rời bến của bà, bà cũng chỉ đòi có thế. Alice giữ lại một bản chép các quy tắc, còn Oliver giữ bốn chiếc bánh nguội, ba cái túi, tám tấm thẻ và một nắm đồng xu. Với những thứ ấy trên bàn bếp thì tìm ra được gì?
 
 ## Bí mật toán học
 
@@ -148,11 +152,11 @@ Bà lái đò tự tay chèo cái tủ sang sông. Để tính tiền, bà nhìn
 >
 > Chỗ ghi "$1$ hoặc $0$" là $1$ khi $k\le n$ và là $0$ khi $k>n$.
 >
-> **Nhiều hộp.** Với $n\ge k$, số đầu tiên ở dòng thứ ba là số Bell $B_k$, và số đầu tiên ở dòng thứ tư là số tất cả các phân hoạch của số $k$.
+> **Nhiều hộp.** Với $n\ge k$, số đầu tiên ở hàng thứ ba là số Bell $B_k$, và số đầu tiên ở hàng thứ tư là số tất cả các phân hoạch của số $k$.
 >
 > **Phép chia.** Được chia cho $n!$ để bỏ tên của các hộp nếu cả $n!$ thứ tự của các tên cho những cách khác nhau. Khi bi có tên, điều này đúng nếu không hộp nào trống.
 
-Ở mỗi dòng, ba chỗ ứng với bao nhiêu cũng được, nhiều nhất một, ít nhất một. $S(k,n)$ là số phân hoạch của một tập hợp $k$ phần tử thành $n$ khối, còn $p_n(k)$ là số phân hoạch của số $k$ thành $n$ phần.
+Ở mỗi hàng, ba chỗ ứng với bao nhiêu cũng được, nhiều nhất một, ít nhất một. $S(k,n)$ là số phân hoạch của một tập hợp $k$ phần tử thành $n$ khối, còn $p_n(k)$ là số phân hoạch của số $k$ thành $n$ phần.
 
 ## Sổ tay của Alice
 
@@ -161,7 +165,7 @@ Bà lái đò tự tay chèo cái tủ sang sông. Để tính tiền, bà nhìn
 | Ba câu hỏi | Cái tủ mười hai ngăn kéo | Tìm quy tắc trước khi tính |
 | Bản chép | Hai túi trống đổi tên mà chẳng ai thấy | Biết khi nào được chia |
 | Bi có tên, hộp không tên | Khách ngồi trên thuyền | Dùng $S(k,n)$ |
-| Chẳng gì có tên | Thùng xếp thành hàng | Dùng $p_n(k)$ |
+| Chẳng thứ gì có tên | Thùng xếp thành hàng | Dùng $p_n(k)$ |
 | Hộp nhiều hơn bi | Thêm một túi trống | Đi đến $B_k$ |
 | $n!\,S(k,n)$ | Chia nhóm trước, đặt tên sau | Đếm khi không hộp nào được trống |
 
@@ -181,6 +185,6 @@ Bà lái đò tự tay chèo cái tủ sang sông. Để tính tiền, bà nhìn
 
 *Nguồn: Robert A. Proctor, "Let's Expand Rota's Twelvefold Way for Counting Partitions!", 2006, arXiv:math/0606404.*
 
-**Nhà toán học có hai chiếc ghế.** Gian-Carlo Rota sinh năm 1932 ở Vigevano, nước Ý. Cha ông bị các đội tử thần của Mussolini lùng bắt, và cả nhà phải trốn qua núi sang Thụy Sĩ, về sau đến Ecuador. Ở Hoa Kỳ, ông trở thành giáo sư tại Viện Công nghệ Massachusetts. Ở đó ông dạy toán và dạy cả triết học, và cho đến nay chỉ mình ông từng mang chức danh "giáo sư toán ứng dụng và triết học" tại viện này.
+**Giáo sư của hai môn.** Gian-Carlo Rota sinh năm 1932 ở Vigevano, nước Ý. Cha ông bị các đội tử thần của Mussolini lùng bắt, và cả nhà phải trốn qua núi sang Thụy Sĩ, về sau đến Ecuador. Ở Hoa Kỳ, ông trở thành giáo sư tại Viện Công nghệ Massachusetts. Ở đó ông dạy toán và dạy cả triết học, và cho đến nay chỉ mình ông từng mang chức danh "giáo sư toán ứng dụng và triết học" tại viện này.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Gian-Carlo Rota", MacTutor History of Mathematics Archive.*
