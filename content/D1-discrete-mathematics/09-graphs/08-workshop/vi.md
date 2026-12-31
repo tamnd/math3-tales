@@ -87,7 +87,7 @@ Hàng thứ hai thì không cần chơi cũng thấy. Trong sáu hòn đảo, đ
 Mấy câu đầu làm nhanh thôi. Đến câu cuối thì nên lấy một bàn cờ và bốn quân cờ.
 
 1. Hãy nhìn các chữ in hoa E, F, H, T, X và Y. Đặt một chấm ở mỗi đầu nét và ở mỗi chỗ các nét gặp nhau hoặc gãy góc. Khi ấy mỗi chữ là một đồ thị. Hai chữ nào là cùng một đồ thị?
-2. Chuột đã gặm mất một cái bảng gồm các số không và số một. Bảng ấy thuộc về một đơn đồ thị có các chấm $a,b,c,d,e$. Chỉ còn lại tổng của các hàng: $4,2,2,1,1$. Hãy viết lại cái bảng.
+2. Chuột đã gặm mất một cái bảng gồm các số $0$ và số $1$. Bảng ấy thuộc về một đơn đồ thị có các chấm $a,b,c,d,e$. Chỉ còn lại tổng của các hàng: $4,2,2,1,1$. Hãy viết lại cái bảng.
 3. Đường chéo chính của $A^2$ có tổng bằng $14$. Đồ thị có bao nhiêu đường nối? Với một đơn đồ thị khác, có người nói rằng đường chéo chính của $A^3$ có tổng bằng $10$. Bạn nghĩ sao?
 4. Hai đầu của mỗi đường nối trong một đồ thị phải đội mũ khác màu, và chỉ có hai màu mũ. Đồ thị này là đơn đồ thị và có mười chấm. Đồ thị có nhiều nhất bao nhiêu đường nối?
 5. Chiếc vòng năm chấm có cùng hình dạng với đồ thị bù của mình. Còn một loại đồ thị năm chấm nữa cũng làm được như vậy. Hãy tìm loại ấy. Gợi ý: bắt đầu từ một tam giác.

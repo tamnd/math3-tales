@@ -132,7 +132,7 @@ Cô ghi các lý do lên tờ báo cáo thứ tư, và bên dưới viết cho c
 | Tổng mà chẵn, chớ vội cười:
 |     Số nào lớn nhất, xin mời nối ngay.
 | Xếp rồi lại nối, luôn tay,
-|     Đến khi toàn số không này là xong.
+|     Đến khi toàn số 0 này là xong.
 |
 | Còn như thẻ lớn ngóng trông
 |     Mà không đủ bạn, thì không nên hình.

@@ -62,7 +62,7 @@ Cứ thế mà tiếp tục. Cuối cùng họ ghi lại mỗi câu hỏi tốn 
 
 Cả quần đảo có một nghìn hòn đảo và ba nghìn cây cầu. Oliver được làm trước. Cậu kẻ ô nhỏ hết mức mà tay còn viết nổi, mỗi ô rộng một xentimét, cao một xentimét, rồi bắt đầu dán các tờ giấy lại với nhau.
 
-Một nghìn cột, mỗi cột một xentimét, là mười mét. Một nghìn hàng cũng là mười mét. Cái bảng có $1000\cdot1000=1\,000\,000$ ô. Đến trưa, bảng ra khỏi buồng. Hai giờ chiều, bảng xuống hết bậc thềm tòa thị chính. Bốn giờ, ông trưởng bến cho một chú bé lên hỏi xem cái gì đang bò ra bến cảng.
+Một nghìn cột, mỗi cột một xentimét, là mười mét. Một nghìn hàng cũng là mười mét. Cái bảng có $1000\cdot1000=1\,000\,000$ ô. Đến trưa, bảng ra khỏi buồng. Hai giờ chiều, bảng qua khỏi thềm tòa thị chính. Bốn giờ, ông trưởng bến cho một chú bé lên hỏi xem cái gì đang bò ra bến cảng.
 
 ![Hình 2. Bảng của một nghìn hòn đảo trên đường ra bến cảng, bên cạnh là chiếc hộp đựng thẻ.](figs/02-vi.svg)
 
