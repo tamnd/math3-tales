@@ -157,21 +157,21 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 8.1 | One Mean for Each Soil | Mỗi loại đất một trung bình | They sort the trees by soil and take the mean in each group. From the means comes the mean of all |
 | 8.2 | A Slice through the Cloud | Một lát cắt qua đám mây | The blossom weighs exactly 3.2 grams. No tree has exactly that, and they cut a slice all the same |
 | 8.3 | A Guess That Is Itself a Chance | Phỏng đoán cũng là may rủi | Before one looks at the soil, the best guess is not yet a number. It is a rule that waits for the soil |
-| 8.4 | Between the Soils and inside Them | Giữa các loại đất và bên trong | Part of the spread comes from the soils and part from the trees. The two parts add up exactly |
+| 8.4 | Between the Soils and inside Them | Giữa các loại đất và trong từng loại | Part of the spread comes from the soils and part from the trees. The two parts add up exactly |
 | 8.5 | The Buyer Pays for Squares | Người mua trả theo bình phương | They try other rules, and each loses. The best guess is a shadow, as in A1 |
-| 8.6 | The Mean of What You May See | Trung bình của điều được thấy | Now one may only ask certain questions. The best guess is the one that agrees with all sums that these questions can see |
+| 8.6 | The Mean of What You May See | Trung bình theo những gì nhìn thấy | Now one may only ask certain questions. The best guess is the one that agrees with all sums that these questions can see |
 | 8.7 | Nobody Knows How Many Baskets | Chẳng ai biết bao nhiêu giỏ | A sum with an unknown number of terms. The mean number times the mean basket is right, if nobody stops because he has seen the next basket |
 
 ### Chapter 9: The Cupboard with Two Dice | Chiếc tủ hai con xúc xắc
 
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
-| 9.1 | All Chances on One Hanger | Mọi cơ may trên một móc áo | The archivist hangs the whole table on the powers of one letter. The slope at one is the mean |
+| 9.1 | All Chances on One Hanger | Cả bảng xác suất trên một móc áo | The archivist hangs the whole table on the powers of one letter. The slope at one is the mean |
 | 9.2 | Two Dice, One Product | Hai con xúc xắc, một tích | To add two chances, they multiply two hangers. Nobody has to slide anything any more |
 | 9.3 | Will the Name Die Out? | Dòng họ có tắt không? | A family with a chance number of children in each generation. The answer is where a curve meets a line, and at first Oliver takes the wrong meeting |
 | 9.4 | One Curve with All Means | Một đường cong chứa mọi trung bình | For laws without steps they use the exponential function. The first slope is the mean, the second one gives the spread, and it goes on |
-| 9.5 | The Same Sums, as Often | Cùng tổng, cùng độ thường | The two odd dice in the door of the cupboard. The hangers are the same, and so is the law of the sum |
-| 9.6 | How Rare Is That Far? | Xa thật xa thì hiếm đến đâu? | With one curve they bound the chance of values that lie far out. The bound falls much faster than a promise from the mean and the spread |
+| 9.5 | The Same Sums, as Often | Hai con xúc xắc lạ, những tổng quen | The two odd dice in the door of the cupboard. The hangers are the same, and so is the law of the sum |
+| 9.6 | So Far Out, How Rare Is It? | Lệch xa đến thế thì hiếm đến đâu? | With one curve they bound the chance of values that lie far out. The bound falls much faster than a promise from the mean and the spread |
 
 ### Chapter 10: In the Long Run | Về lâu về dài
 
