@@ -1,274 +1,177 @@
 ---
 title: Đủ dùng trước giờ tàu chạy
+form: 2
+quote: "Sáu giờ thì tôi chạy. Có ai bảo tôi là phép tính chưa xong đâu."
+by: "Chuyến tàu sáu giờ"
 ---
 
-::: sofar
-**Chuyện đã qua.** Người gác đêm đã trở lại. Thật ra ông vẫn ở nhà suốt, và chín mươi sáu người cầm đèn đã trèo lên tháp nói cho ông nghe trọn cả câu. Hai câu hỏi của *Tờ khai sự cố* đã có trả lời. Câu thứ ba hỏi khả năng để không lá thư nào đúng chỗ, lấy ba chữ số sau dấu phẩy. Cái tổng để tính ra nó có một trăm sáu mươi mốt số hạng. Hôm nay là thứ Sáu, mà ngày mai tàu thư chạy rồi.
+Năm giờ rưỡi, bao thư đã nằm trên tàu, tàu đã neo ngoài cảng, còn bác phân thư ca đêm thì đứng trên bến, tay không.
+
+Trong bao có một nghìn lá thư. Trên bờ chưa ai xem qua lá nào, mà đường ra tàu thì ướt. Lá nào bị hỏng cũng phải được thay phong bì trước khi tới cảng sau. Phong bì mới đóng thành hộp một trăm cái, và một chiếc thuyền chèo đã chờ sẵn để chở hộp ra. Nhưng chở mấy hộp? Sáu giờ tàu chạy.
+
+Trên tàu có đèn, và bác phân thư cũng có đèn, vì cửa phòng phân thư mở ngay ra bến. Thế là vẫn hỏi được. Thủy thủ đã lục cả bao thư và ghi lại lỗi của từng lá, nên chỉ cần đếm rồi nháy đèn đáp lại một con số. Chỉ vướng cuốn sổ tín hiệu của cảng. Trong sổ có tín hiệu cho câu "Bao nhiêu lá mắc tất cả các lỗi sau đây?", nhưng không có tín hiệu nào cho mấy chữ "ít nhất một".
+
+![Hình 1. Tàu đáp được, nhưng chỉ hiểu một kiểu câu hỏi.](figs/01-vi.svg)
+
+Có năm loại lỗi: ướt, rách, dấu chân, mất tem và nhòe mực. Vậy có $5$ câu hỏi về một lỗi, $10$ câu về hai lỗi cùng lúc, $10$ câu về ba lỗi, $5$ câu về bốn lỗi và $1$ câu về cả năm, tổng cộng $31$ câu. Mỗi câu, cả hỏi lẫn đáp, mất một phút. Bắt đầu lúc năm giờ rưỡi mà hỏi đủ $31$ câu thì sáu giờ một phút mới xong.
+
+## Phép tính dừng quá sớm
+
+Quy tắc ở mục 5.2 đếm những lá lành lặn. Lá bị hỏng là tất cả những lá còn lại, nên với chúng các dấu phải đảo ngược. Ta viết $S_1$ cho tổng các câu trả lời về một lỗi, $S_2$ cho tổng các câu trả lời về hai lỗi, và cứ thế. Khi đó số lá bị hỏng là
+
+$$S_1-S_2+S_3-S_4+S_5$$
+
+Nếu phép tính dừng giữa chừng, phần đã tính được gọi là **tổng riêng**. Bác phân thư ra đứng bên đèn, Oliver ghi sổ. Đến sáu giờ kém năm, hai người đã hỏi được $25$ câu, và thuyền chèo không thể chờ thêm.
+
+| Lúc | Đã hỏi về | Cộng lại | Tính đến đó |
+|---|---|---:|---:|
+| 5:35 | một lỗi | $S_1=608$ | 608 |
+| 5:45 | hai lỗi | $S_2=307$ | 301 |
+| 5:55 | ba lỗi | $S_3=113$ | 414 |
+
+![Hình 2. Ba kết quả trong hai mươi lăm phút. Còn thiếu hai bước.](figs/02-vi.svg)
+
+Oliver cho rằng một phép tính thiếu đoạn cuối thì cũng như cây cầu thiếu đoạn cuối. Bạn nghĩ sao? Ba số $608$, $301$ và $414$ có cho ta biết điều gì không? Và nếu là bạn, bạn gửi mấy hộp?
+
+::: {.verse}
+**Hỏi bằng ánh đèn**
+
+| Đèn hỏi: ướt mấy lá?
+| Tàu đáp: chớp mấy lần.
+| Con hải âu chợt thức,
+| Nghiêng đầu, hơi phân vân.
+|
+| Đèn hỏi: ướt, lại rách?
+| Nước sẫm dần ngoài khơi.
+| Chớp, chớp. Thêm con số,
+| Và tàu sắp sửa rời.
 :::
 
-Thứ Sáu, cái ấm leo lên chín mươi mốt bậc thang.
+## Chuyện xảy ra với một lá thư
 
-Ba anh em khiêng nó, anh cả đi trước, anh hai đỡ vòi, còn cậu út thì gần như nằm hẳn bên dưới. Họ đặt nó lên bếp lò của bưu điện bồ câu, và từ lúc ấy chẳng ai lại gần bếp được nữa. Một con bồ câu đậu lên miệng ấm, nhìn vào trong rồi gù một tiếng, để nghe xem nó vang thế nào.
+Suốt hai mươi lăm phút ấy Alice không ngồi yên. Cô làm lại việc đã giúp cô ở mục 5.2: chọn một lá thư và xem lá ấy đã được đếm bao nhiêu lần.
 
-"Tắm trong này được đấy," anh cả nói.
+Lấy một lá mắc ba lỗi. Lá này có tên trong ba danh sách một lỗi, nên sau bước đầu đã được đếm $3$ lần. Lá này cũng có tên trong ba danh sách hai lỗi, nên sau bước thứ hai chỉ còn $3-3=0$ lần. Sau bước thứ ba là $3-3+1=1$ lần, và từ đó không đổi nữa. Một lần là vừa đúng, vì đây là một lá bị hỏng.
 
-"Nhưng mỗi lần chỉ một người thôi," cậu út nói.
+Cô làm như vậy với từng số lỗi:
 
-Theo sau họ là người gác đêm, tay ôm cái nắp. Ông mặc mỗi áo sơ mi. Ông đã nghĩ kỹ rồi. Nếu ban ngày mà ông mặc áo đỏ ra đường thì người ta sẽ tưởng là sáu giờ tối. Còn mặc áo sơ mi thì ông chẳng là mấy giờ cả.
+| Số lỗi của lá thư | Sau bước 1 | Bước 2 | Bước 3 | Bước 4 và 5 |
+|---:|---:|---:|---:|---|
+| 1 | 1 | 1 | 1 | 1; 1 |
+| 2 | 2 | 1 | 1 | 1; 1 |
+| 3 | 3 | 0 | 1 | 1; 1 |
+| 4 | 4 | −2 | 2 | 1; 1 |
+| 5 | 5 | −5 | 5 | 0; 1 |
 
-![Hình 1. Cái ấm của ba anh em. Người gác đêm đã mang nắp đến, và còn phải xách ba mươi xô nước nữa.](figs/6-kettle.svg)
+Hãy đọc từng cột từ trên xuống. Sau bước 1, không lá nào được đếm dưới một lần. Sau bước 2, không lá nào được đếm quá một lần. Sau bước 3, lại không lá nào dưới một lần. Trong cùng một bước, các lá chỉ lệch về một phía, nên cái sai của lá này không bù được cho lá kia. Nếu mọi lá hỏng đều được đếm ít nhất một lần thì tổng không thể nhỏ hơn số lá hỏng. Nếu mọi lá đều được đếm nhiều nhất một lần thì tổng không thể lớn hơn.
 
-"Bao giờ thì tôi được mở?" ông thì thào.
+Vậy tổng riêng thứ nhất, tức kết quả sau bước 1, quá lớn hoặc vừa đúng, tổng riêng thứ hai quá nhỏ hoặc vừa đúng, rồi cứ thế luân phiên. Nhưng bảng này chỉ xét đến năm lỗi. Có phải lúc nào cũng thế không?
 
-"BAO GIỜ TỜ KHAI KÝ XONG!" Fendrisk gọi từ ngoài cửa. Ông mang theo bảng thủy triều. "MAI TÁM GIỜ NƯỚC LỚN! TÁM GIỜ TÀU CHẠY! THỦY TRIỀU KHÔNG CHỜ GIẤY TỜ!"
+## Hàng ngay phía trên
 
-Ông trưởng bưu điện Gurrisk đếm trên ngón tay. Một trăm sáu mươi phong bì phải mở, một trăm sáu mươi lá thư phải đổi chỗ, rồi còn dán lại, còn hong khô. "Nếu trưa bắt đầu," ông nói, "thì nửa đêm xong."
+Xét lá mắc bốn lỗi. Theo bảng, sau bốn bước đầu, lá này được đếm lần lượt $4$, $-2$, $2$ và $1$ lần. Đáng lẽ phải là một lần. Vậy lúc đầu thừa $3$, rồi thiếu $3$, rồi thừa $1$, rồi thì đúng. Các số $3$, $3$, $1$, $0$ ấy từ đâu ra?
 
-"Thứ Sáu tôi chỉ ký đến mười hai giờ trưa," ông thư ký tòa thị chính nói. Ông đặt tờ khai lên bàn và vặn nắp bút. "Câu ba. Sau dấu phẩy tôi thấy có ba ô. Tôi ghi gì đây?"
+Lá này có tên trong $4$, $6$, $4$ và $1$ danh sách. Thêm số $1$ vào đầu, là một lần mà lá thư cần được đếm, ta được hàng $1$, $4$, $6$, $4$, $1$ của tam giác Pascal. Giờ thì sau mỗi bước ta ghi xem còn thiếu mấy lần:
 
-## Một trăm sáu mươi mốt số hạng
+$$\begin{aligned}1&=1\\1-4&=-3\\1-4+6&=3\\1-4+6-4&=-1\\1-4+6-4+1&=0\end{aligned}$$
 
-Ông thư ký hàng và bà thư ký cột đã mang theo cả bàn riêng. Cái tổng thì có từ hôm thứ Ba. Lấy 1 bớt 1. Rồi trả lại một nửa, bớt đi một phần ba của chỗ ấy, trả lại một phần tư của chỗ ấy, và cứ thế.
+Số $-3$ nghĩa là thừa ba, số $3$ nghĩa là thiếu ba. Bỏ dấu đi thì còn $1$, $3$, $3$, $1$, và cuối cùng là $0$. Đó chính là hàng ngay phía trên trong tam giác.
 
-$$1 - 1 + \tfrac12 - \tfrac16 + \tfrac1{24} - \tfrac1{120} + \dots$$
+Hình 3 cho thấy vì sao. Trong tam giác, mỗi số là tổng của hai số ở ngay trên: $4=1+3$, $6=3+3$. Vậy $1-4$ là $1-(1+3)$, chỉ còn lại $-3$. Tiếp đến là $6=3+3$. Số $3$ thứ nhất khử mất $-3$, số $3$ thứ hai ở lại. Ở mỗi bước, phần dư cũ bị khử hết, và chỉ còn đúng số tiếp theo của hàng trên, mang dấu của bước ấy.
 
-"Cho đến lá thư thứ một trăm sáu mươi," ông thư ký hàng nói. "Ở số hạng cuối phải chia cho một số có 285 chữ số. Chúng tôi lập kế hoạch rồi, có tính cả giờ nghỉ. Sẽ xong vào một ngày thứ Sáu."
+![Hình 3. Tách mỗi số thành hai số ở ngay trên. Tất cả khử nhau, chỉ còn mảnh cuối.](figs/03-vi.svg)
 
-"Hôm nay à?" Gurrisk hỏi.
+Cũng như thế, một lá mắc $m$ lỗi bị đếm thừa sau các bước $1$, $3$, $5$ và bị đếm thiếu sau các bước $2$, $4$, trừ khi đã đúng rồi. Sau bước $t$, phần thừa hay thiếu là số $\binom{m-1}{t}$ của hàng trên. Với lá thư của ta, $m=4$ và $t=2$ thì được $\binom32=3$. Số này bằng $0$ khi $m$ không lớn hơn $t$, nên lá thư ít lỗi thì chỉ vài bước là đã được đếm đúng.
 
-"Không," bà thư ký cột nói. "Nhưng là thứ Sáu."
+Những điều vừa nói về phép tính dở dang có tên là **bất đẳng thức Bonferroni**.
 
-"Có ai cần đến thế đâu ạ," Oliver nói. Cậu đứng sau lưng hai người và nhìn qua vai họ. Cứ xong một số hạng, họ lại ghi xem đang có bao nhiêu. *1. 0. 0,5. 0,3333. 0,375. 0,3667.* "Đấy, nó có động đậy mấy nữa đâu. Mỗi lần nhảy lại ngắn hơn một ít. Là 0,367, thế là xong."
+## Đôi ủng trên vạch phấn
 
-"Anh có chắc không?" Alice hỏi.
+Bây giờ ba con số cho ta biết gì? Nhiều nhất $608$ lá bị hỏng. Ít nhất $301$ lá bị hỏng. Nhiều nhất $414$ lá bị hỏng. Alice kẻ một vạch phấn trên sàn, và bác phân thư đặt một chiếc ủng vào số $301$, chiếc kia vào số $414$. Con số thật phải nằm giữa hai chiếc ủng. Euclid bước tới, ngó chỗ ấy một lát rồi nằm xuống.
 
-"Nếu sai thì anh xách nước cho cái ấm."
+![Hình 4. Mỗi hộp là một trăm. Số thật là bao nhiêu thì cũng nằm giữa hai chiếc ủng.](figs/04-vi.svg)
 
-Ông thư ký tòa thị chính vốn quý những người chắc chắn. Ông viết số 3, số 6 và số 7 vào ba ô. Ông viết bằng mực.
+Để biết số hộp thì thế là đủ. Ba hộp thì thiếu, vì cần ít nhất $301$ phong bì. Năm hộp chắc chắn đủ, vì không cần quá $414$ cái. Bốn hộp thì là đánh cuộc. Sáu giờ kém năm, thuyền chèo chở năm hộp rời bến.
 
-"Thêm một phần bảy trăm hai mươi," bà thư ký cột nói, vì bà không hề ngẩng lên. "0,3681."
+Dù vậy bác phân thư vẫn hỏi tiếp, vì bác muốn biết đoạn cuối. Đến sáu giờ, bác có đủ các câu trả lời về bốn lỗi, $S_4=27$, và kết quả thứ tư là $414-27=387$. Rồi tàu lớn kéo còi và đi. Câu trả lời cuối cùng, $S_5=3$, đến lúc sáu giờ một phút, từ một ngọn đèn đang xa dần. Vậy
 
-Mọi người nhìn số 7.
+$$414-27+3=390$$
 
-"Chỉ có mỗi một tờ khai thôi," Gurrisk nói, giọng yếu hẳn đi.
+Có $390$ lá bị hỏng. Bốn hộp cũng đã đủ, nhưng lúc sáu giờ kém năm thì chưa ai biết được điều đó. Trên tàu thừa $110$ phong bì, và đến tận hôm nay thủy thủ tàu ấy vẫn rất chăm viết thư.
 
-Ông thư ký hàng có một con dao cạo mực. Mười một năm nay ông chưa phải dùng đến nó cho mình lần nào, và ông nói cho mọi người biết điều ấy. Ông cạo cho đến khi hết số 7, rồi cạo thêm một chút cho đẹp. Khi ông thổi bụi đi thì nhìn qua ô thứ ba thấy được cả mặt bàn. Trên giấy có hai lỗ nhỏ, cái trên cái dưới.
+![Hình 5. Cả năm kết quả, lần lượt nằm trên rồi nằm dưới số thật.](figs/05-vi.svg)
 
-"Không ai viết gì vào đấy nữa," ông thư ký tòa thị chính nói, "cho đến khi có người *biết* chắc."
+## Không ai hứa là sẽ gần hơn
 
-Oliver xách hai cái xô lên. Đài phun nước ở mãi dưới sân, mà cái ấm chứa ba mươi xô.
+Với bao thư này, kết quả sau luôn gần số thật hơn kết quả trước. Quy tắc không hứa thế, mà chỉ cho biết kết quả ấy có thể thừa hay có thể thiếu.
 
-## Hai con số sai
+Thử hình dung mười lá thư đi qua một trận mưa đá, và lá nào cũng mắc đủ năm lỗi. Khi đó $S_1=50$, $S_2=100$, $S_3=100$, $S_4=50$, $S_5=10$, và các kết quả lần lượt là $50$, $-50$, $50$, $0$, $10$. Kết quả thứ nhất bảo: trong mười lá, nhiều nhất năm mươi lá bị hỏng. Kết quả thứ hai bảo: ít nhất âm năm mươi lá. Cả hai đều đúng, và chẳng dùng được vào việc gì. Phép tính dở dang chỉ đáng giá khi có ít lá mắc nhiều lỗi. Trong bao thư của ta, một nghìn lá thì chỉ $15$ lá mắc quá ba lỗi, nên kết quả thứ ba chỉ lệch có $24$.
 
-"Vậy bao giờ thì dừng được?" Alice hỏi.
+![Hình 6. Mười lá thư, mỗi lá năm lỗi. Số thật là 10, và kết quả thứ hai còn xa số ấy hơn kết quả thứ nhất.](figs/06-vi.svg)
 
-Cô ngồi xuống bậc thang trên cùng, tay cầm tờ giấy của bà thư ký cột. Bên trái cô viết những số có được sau khi trả lại, bên phải là những số có được sau khi bớt đi.
+Mười phong bì ở mục 5.3 thì thuộc loại dễ chịu. Ở đó ta đếm những cách không có lỗi nào, nên các danh sách một lỗi mang dấu trừ, và tỉ lệ là $1-1+\frac12-\frac16+\cdots$. Quy tắc vẫn thế: sau dấu cộng thì quá lớn hoặc vừa đúng, sau dấu trừ thì quá nhỏ hoặc vừa đúng. Dừng sau $\frac12$ và sau $-\frac16$, ta thấy từ ba lá thư trở lên, tỉ lệ ấy luôn nằm trong khoảng từ $\frac13$ đến $\frac12$. Thêm hai phần nữa thì từ năm lá trở lên, tỉ lệ nằm trong khoảng từ $0{,}3667$ đến $0{,}3750$.
 
-| sau khi trả lại | sau khi bớt đi |
-| --- | --- |
-| 1 | 0 |
-| 0,5 | 0,3333 |
-| 0,375 | 0,3667 |
-| 0,3681 | |
+Kết quả đầu tiên được dùng nhiều nhất, vì chẳng cần hỏi đến cặp nào. Mới sau năm phút, bác phân thư đã biết bảy hộp thì chắc chắn đủ, vì $608$ nhỏ hơn $700$. Với xác suất cũng vậy. Có hai cái chuông báo động, mỗi cái cứ mười đêm lại kêu nhầm một đêm. Thế thì trong mười đêm, nhiều nhất hai đêm có báo động nhầm, và còn ít hơn nếu có đêm cả hai cùng kêu. Điều này gọi là **bất đẳng thức Boole**, hay **chặn hợp**.
 
-Dừng lại đây một chút. Có người cộng đến 0,375 thì bỏ đấy đi ăn trưa. Bạn không biết những số hạng còn chưa đến. Số đúng nhỏ hơn 0,375 hay lớn hơn? Hay là không thể biết được?
+## Con đường đã đi
 
-"Bên trái thì đi xuống," Alice nói, "bên phải thì đi lên. Số hạng nào cũng nhỏ hơn số hạng trước. Vậy tiếp theo có bớt đi bao nhiêu thì về sau cũng không bao giờ trả lại đủ. Mình không lên lại đến 0,375 được nữa. Bên trái lúc nào cũng thừa, còn bên phải lúc nào cũng thiếu."
+![Hình 7. Từ cuốn sổ tín hiệu đến đôi ủng trên vạch phấn.](figs/07-vi.svg)
 
-"Thế là số nào cũng sai," ông thư ký tòa thị chính nói.
+Bác phân thư lấy tay áo xóa vạch phấn và lẩm nhẩm, như nói với chính mình:
 
-"Vâng. Hay là ở chỗ ấy đấy ạ! Một số sai mà không biết sai thế nào thì cháu chẳng dùng được. Nhưng ở đây cháu biết nó sai về phía nào. Cháu lấy một số bên trái, một số bên phải, thì số đúng phải nằm ở giữa." Cô chìa tay về phía bà thư ký cột. "Cho cháu một số hạng nữa ạ."
+::: {.verse}
+**Quá nhiều, quá ít**
 
-Bà thư ký cột bớt đi một phần năm nghìn không trăm bốn mươi. Được 0,3679.
+| Cộng vào thì quá tay rồi,
+| Bớt đi từng cặp, hỡi ôi, thiếu liền.
+| Bộ ba trả lại, tăng lên,
+| Lại thừa, nhưng ít hơn phen ban đầu.
+| Tàu đi, hỏi nữa còn lâu,
+| Vậy con số thật ở đâu bây giờ?
+| Hai con số cuối, đôi bờ,
+| Số kia nằm giữa, khỏi ngờ vực chi.
+:::
 
-"Bây giờ nó nằm giữa 0,3679 và 0,3681," Alice nói. "Còn một trăm năm mươi ba số hạng nữa, mà tất cả gộp lại cũng chỉ đẩy nó qua đẩy nó lại trong chừng này." Cô giơ hai ngón tay cho mọi người thấy là bao nhiêu. Khe ấy nhét một lá thư cũng khó lọt. "Mà lấy ba chữ số thì số này là 0,368, số kia cũng là 0,368. Ở giữa thì chỗ nào cũng vậy."
-
-![Hình 2. Tổng sau mỗi số hạng. Chấm xanh thì thừa, chấm đỏ thì thiếu, cứ lần lượt như thế. Số đúng nằm giữa mỗi chấm và chấm tiếp theo.](figs/6-swing.svg)
-
-Gurrisk tung mũ lên trời, và con chim non bay theo cái mũ.
-
-Nhưng ông thư ký tòa thị chính không viết. Tờ khai của ông đã thủng một chỗ rồi. "Đêm ở trên sân tôi có ghi biên bản," ông nói và giở lại mấy trang. "360 người. Rồi âm mười hai. Rồi 108. Rồi 96, và thế là đúng. Thừa, thiếu, thừa, đúng. Hôm ấy cũng lần lượt như vậy. Nhưng hôm ấy bớt đi 372, mà 372 thì *lớn hơn* số 360 đứng trước. Lý do của cháu lại bảo số hạng nào cũng nhỏ hơn số hạng trước. Vậy đó là lý do, hay là ta gặp may? Tôi không lấy mực ra để viết chữ may."
-
-Alice mở miệng, rồi lại ngậm vào. Đã mười một giờ rưỡi.
-
-## Hai cái đĩa
-
-Oliver xách xô thứ 21 và 22 lên đến nơi. Cậu đặt xuống, ngồi cạnh hai cái xô và nghe kể đầu đuôi. Rồi cậu im lặng một lúc, đúng bằng thời gian để thở lại cho đều.
-
-"Mọi người cứ nhìn cả cái tổng," cuối cùng cậu nói. "Trên cầu thang thì cháu chỉ nghĩ đến một bậc thôi. Mình lấy *một* cách bỏ thư vào phong bì. Lấy một cách không được tính, vì trong đó có năm lá đúng chỗ. Mình đếm nó mấy lần?"
-
-Cậu ra đầu cầu thang lấy hai cái đĩa và móc trong túi ra bảy quả óc chó. Đĩa bên trái là thừa, đĩa bên phải là thiếu.
-
-"Đầu tiên mình đếm tất cả các cách. Vậy nó được đếm một lần." Cậu đặt một quả vào đĩa trái. "Rồi mình bớt các danh sách. Có năm lá đúng, nên nó có tên trong năm danh sách. Nó bị bớt năm lần. Lúc trước nó mới có một, nên bây giờ thiếu bốn." Cậu nhặt quả óc chó kia đi rồi đặt bốn quả vào đĩa phải. "Rồi các cặp được trả lại. Năm lá thì ghép được mười cặp. Trả lại mười, trong đó bù bốn cho chỗ thiếu. Thừa sáu. Rồi đến các bộ ba, mười bộ, bớt. Thiếu bốn. Các bộ bốn, năm bộ, trả lại. Thừa một. Rồi đến cái danh sách duy nhất mà cả năm lá đều đúng."
-
-Cậu nhặt quả óc chó cuối cùng đi. Hai đĩa trống không.
-
-"Bây giờ thì nó không được đếm nữa," cậu nói, "mà đúng là không được đếm."
-
-$$1, \quad -4, \quad 6, \quad -4, \quad 1, \quad 0$$
-
-"Một, bốn, sáu, bốn, một," giáo sư Abel nói. "Bậc thứ năm trên bậc thang lớn đây mà."
-
-"Thế nếu chỉ có ba lá đúng thì sao?" Alice đã làm luôn rồi. "Thừa một, thiếu hai, thừa một, hết. Còn một lá đúng thì thừa một, hết."
-
-![Hình 3. Hai cái đĩa của Oliver, cho một cách có năm lá đúng chỗ. Những số bên trên là số được trả lại hay bị bớt đi.](figs/6-plates.svg)
-
-"Chúng xong không cùng lúc," Oliver nói. "Nhưng cách nào chưa xong thì đều nằm chung một đĩa! Trả lại xong thì tất cả ở bên trái. Bớt xong thì tất cả ở bên phải. Chẳng cách nào kéo ngược về phía kia. Vậy cả đống là thừa, hoặc cả đống là thiếu."
-
-"Còn số hạng to nhỏ thế nào thì mặc kệ," Alice chậm rãi nói.
-
-"Vậy những cách *phải* được đếm thì sao?" ông thư ký tòa thị chính hỏi.
-
-"Trong đó không có lá nào đúng," Oliver nói. "Chúng được đếm một lần lúc đầu, rồi không có tên trong danh sách nào cả. Sau đó chẳng ai động đến nữa."
-
-Ông thư ký tòa thị chính nhìn hai cái đĩa. Ông nhìn mấy quả óc chó, sáu quả đã làm việc còn một quả nằm trong túi suốt từ đầu đến cuối. Rồi ông nhìn đồng hồ, và lúc ấy là mười hai giờ kém tám phút.
-
-"Đó," ông nói, "mới là lý do."
-
-Ông viết số 3, số 6, rồi ở ô thứ ba ông viết một số 8 vòng quanh hai cái lỗ. "Số 8 thì vốn đã có hai lỗ rồi," ông thư ký hàng nói. *Thay mặt thị trưởng*, ông thư ký tòa thị chính viết ở dưới, *hiện đang đi dạo.*
-
-## Hơi nước
-
-Một giờ thì cái ấm bắt đầu hát, và cả bưu điện bồ câu trở nên ấm, ướt và thơm mùi hồ dán.
-
-Ngoài người gác đêm ra chẳng ai mở được phong bì. Ai cũng giật. Còn ông thì giơ từng cái vào hơi nước rồi chờ cho nó tự bong ra, mà chờ thì ông giỏi nhất. Gurrisk đọc tên ghi ngoài phong bì. Alice đọc tên ghi ở đầu lá thư. Còn Fendrisk đứng ngoài cửa, hô kết quả cho cả thành phố nghe.
-
-"SAI!" Fendrisk hô. "SAI! SAI! SAI!"
-
-Lá thư nào ra mà đã có phong bì của mình thì họ đặt hai thứ cạnh nhau trên sàn. Ba anh em dán lại, bác thợ bện thừng treo lên hong. Sáu giờ, người gác đêm mặc áo đỏ vào, để người ta còn biết đang là mấy giờ. Mười giờ ông đổi sang áo xanh. Đến mười một giờ thì trên dây đã có một trăm năm mươi chín lá, và lúc nãy lá nào cũng sai. Fendrisk không còn ra tiếng nữa, mà đã nhiều năm nay ông chưa vui thế bao giờ.
-
-Trên bàn còn một phong bì. Nó màu nâu và cũ hơn tất cả những cái khác. Nó đã nằm sau cái giá cho đến khi cái giá đổ.
-
-"Cái này thì bác không phải mở nữa," Alice nói.
-
-"Tôi lại muốn mở," người gác đêm thì thào.
-
-"Ý cháu là nó đúng rồi! Một trăm năm mươi chín lá kia đã tìm được một trăm năm mươi chín phong bì kia. Chỉ còn một lá thư, và chỉ còn một phong bì. Vậy lá thư ấy nằm ở trong này."
-
-Mọi người im phắc. Người gác đêm giơ phong bì vào hơi nước. Ông chờ. Rồi ông đọc, trước là dòng chữ bên ngoài, sau là dòng chữ ở đầu lá thư.
-
-*Gửi người thu phí qua cầu, ở cây cầu không dính đến Chợ.*
-
-*Gửi người thu phí qua cầu,* lá thư mở đầu như thế.
-
-Gurrisk lấy tay che phần còn lại. "Chỉ đọc tên thôi," ông nói. "Những gì còn lại là của người ta."
-
-"Một lá," người gác đêm thì thào. "Trong bóng tối." Ông thì thào ba lần như thế. Cả tối hôm ấy ông mang nó trên mình như cái mũ thứ năm.
-
-"Ít nhất một lá!" Oliver kêu. "Cháu cược là ít nhất một lá! Cháu *thắng* rồi!"
-
-"KHẢ NĂNG ẤY LÀ GẦN HAI PHẦN BA," Fendrisk khàn khàn nói. "CÓ GÌ MÀ GIỎI." Nhưng cược là cược, một tuần là một tuần. Ông bê chồng đĩa đi rửa. Ở mãi dưới sân cũng nghe thấy ông rửa.
-
-## Cây cầu không dính đến Chợ
-
-"Nhưng gửi nó đi đâu bây giờ?" Gurrisk hỏi. Ba mươi năm nay ông chưa biết người thu phí qua cầu nào.
-
-"Có hai cây cầu không dính đến Chợ ạ," Oliver nói, vì cậu đã đi qua tất cả các cây cầu nhiều hơn mức cậu muốn. "Bảy cây thì năm cây có đầu ở Đảo Chợ. Hai cây kia đi từ Đảo Vườn sang hai bờ."
-
-"Mà ở cả hai cây ấy chẳng có nhà nào để thu phí," Alice nói. "Có thì mình đã thấy rồi."
-
-Người gác đêm cầm đèn lồng giơ lên tường. Có mười cái ô. Bên cạnh ô thứ mười, cái ô nằm sau giá thư cũ, có một tấm biển nhỏ ghi NHÀ THU PHÍ.
-
-Trong ô có một con bồ câu đang ngồi. Nó nhìn lá thư rồi nhìn người gác đêm. Rồi nó nhích sang một bên.
-
-Ông đẩy lá thư vào cạnh nó. "Đêm nào tôi cũng sẽ ngó qua," ông thì thào. "Biết đâu có người đến lấy."
-
-![Hình 4. Cái ô thứ mười. Nó có biển từ lâu lắm rồi, và bây giờ nó có cả thư nữa.](figs/6-tenth.svg)
+Rồi bác pha trà, bày giấy bút lên chiếc bàn dài và mời mọi người tự tay làm thử. Vẫn còn một câu hỏi bỏ ngỏ từ cái đêm tắt đèn. Số của mười lá thư suy ra được từ số của chín lá, chỉ bằng một dòng tính. Có phải lúc nào cũng có một bậc thang như thế, từ số này lên số kế tiếp? Nhưng trước hết, còn ít giấy thừa phải dùng cho hết đã.
 
 ## Bí mật toán học
 
-Có một số vật và mấy danh sách lỗi. Gọi $N$ là số vật không có lỗi nào. $S_0$ là số tất cả các vật, $S_1$ là tổng độ dài các danh sách, $S_2$ là tổng ấy cho mọi cặp danh sách, và cứ thế. Khi ấy $N = S_0 - S_1 + S_2 - \dots$ cho đến hết. Nếu dừng sớm thì **bất đẳng thức Bonferroni** cho biết ta đang ở phía nào:
+> Có một số thứ và một số lỗi. Với mỗi nhóm lỗi, hãy đếm những thứ mắc tất cả các lỗi trong nhóm. $S_j$ là tổng của các số đếm ấy, lấy trên mọi nhóm gồm $j$ lỗi.
+>
+> **Bất đẳng thức Bonferroni:** gọi $D$ là số các thứ mắc ít nhất một lỗi. Khi đó $D\le S_1$, $D\ge S_1-S_2$, $D\le S_1-S_2+S_3$, và cứ thế luân phiên. Dừng sau dấu cộng thì tổng riêng không nhỏ hơn $D$, dừng sau dấu trừ thì tổng riêng không lớn hơn $D$.
+>
+> **Lý do:** sau $t$ bước, một thứ mắc $m\ge1$ lỗi được đếm thừa hoặc thiếu đúng $\binom{m-1}{t}$ lần. Trong cùng một bước, mọi sai lệch đều cùng dấu.
+>
+> **Bất đẳng thức Boole (chặn hợp):** xác suất để ít nhất một trong nhiều biến cố xảy ra không lớn hơn tổng các xác suất của chúng. Đó là $D\le S_1$ đem chia cho số tất cả các trường hợp.
 
-$$\begin{aligned} N &\le S_0, & N &\ge S_0 - S_1, \\ N &\le S_0 - S_1 + S_2, & N &\ge S_0 - S_1 + S_2 - S_3, \end{aligned}$$
+Cách đọc các ký hiệu: $D\le S_1$ nghĩa là $D$ nhiều nhất bằng $S_1$, còn $D\ge S_1-S_2$ nghĩa là $D$ ít nhất bằng $S_1-S_2$. $\binom{m-1}{t}$ là số cách chọn $t$ thứ trong $m-1$ thứ, và bằng $0$ nếu $t$ lớn hơn $m-1$. Biến cố là điều có thể xảy ra hoặc không, còn xác suất là phần mà biến cố ấy chiếm trong các trường hợp có khả năng như nhau.
 
-rồi cứ lần lượt như thế. Lý do là mấy quả óc chó của Oliver. Một vật có $m$ lỗi, với $m \ge 1$, thì phải được đếm 0 lần. Sau bước thứ $t$, nó đang được đếm
+## Sổ tay của Alice
 
-$$1 - \binom{m}{1} + \binom{m}{2} - \dots + (-1)^t \binom{m}{t} = (-1)^t \binom{m-1}{t}$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Tổng riêng | Phép tính bỏ dở vì tàu chạy | Dừng lại mà vẫn biết được điều gì đó |
+| Quá nhiều, quá ít | Đôi ủng trên vạch phấn | Nhốt số thật vào giữa hai số |
+| Hàng ngay phía trên | Mỗi số tách thành hai | Biết từng lá bị đếm lệch bao nhiêu |
+| Không phải lúc nào cũng gần hơn | Mười lá thư qua trận mưa đá | Đừng tin một tổng chỉ vì tổng ấy dài |
+| Bất đẳng thức Boole | $608$, trước khi hỏi về hai lỗi | Có ngay một câu trả lời không bao giờ quá nhỏ |
 
-lần. Dấu chỉ phụ thuộc vào $t$ chứ không phụ thuộc vào $m$. Vì vậy sai số của mọi vật đều nằm về cùng một phía.
+## Thử nghĩ xem
 
-Với thư thì lỗi là nằm đúng chỗ, và tất cả được chia cho số các cách. Vậy khả năng cần tìm nằm giữa hai số bất kỳ đứng cạnh nhau trong dãy $1, 0, \frac12, \frac13, \frac38, \frac{11}{30}, \frac{265}{720}, \frac{1854}{5040}$. Hai số cuối chỉ cách nhau $\frac1{5040}$.
+1. Một trăm lá thư có $S_1=45$ và $S_2=8$, ngoài ra không ai hỏi gì thêm. Bạn biết gì về số lá bị hỏng? Còn số lá lành lặn?
+2. Trong một bao thư, không lá nào mắc quá hai lỗi. Có thể dừng sau bước nào, và vì sao?
+3. Trong phòng có hai mươi ba người. Có $253$ cặp, và với mỗi cặp, xác suất trùng ngày sinh là $\frac1{365}$ nếu mọi ngày đều có khả năng như nhau. Bất đẳng thức Boole nói gì về xác suất để có một cặp trùng ngày sinh?
 
-::: verse
-| Lần đầu thì quá tay rồi,
-| lần sau lại thiếu, cứ ngồi đung đưa.
-| Số kia giấu mặt từ xưa,
-| nằm trong hai số mới vừa viết ra.
-|
-| Trăm sáu mươi nấc còn xa,
-| ba chữ số đúng, thế là ký thôi.
-| Sáng mai tàu đã ra khơi,
-| chẳng chờ ai nữa còn ngồi cộng thêm.
-
-*Bài này treo trong bưu điện bồ câu, cạnh bảng thủy triều. Fendrisk treo nó lên, và ông bảo đó là mệnh lệnh.*
+::: {.answers}
+**Lời giải.** 1. Có nhiều nhất $45$ và ít nhất $45-8=37$ lá bị hỏng. Vậy có ít nhất $55$ và nhiều nhất $63$ lá lành lặn. 2. Sau bước 2. Từ đó trở đi, lá mắc một hay hai lỗi đều được đếm đúng một lần, còn $S_3$ và các tổng sau đều bằng $0$. 3. Xác suất ấy nhiều nhất là $\frac{253}{365}$, khoảng $0{,}69$. Điều này đúng nhưng chưa sát. Xác suất chính xác vào khoảng $0{,}51$, và tập P1 sẽ tính. Bất đẳng thức Boole không cho biết xác suất thật nhỏ hơn bao nhiêu.
 :::
 
-::: {.play #last-two}
-![](figs/play-still.svg)
+## Ghi chú lịch sử
 
-**Dừng đúng lúc.** Chọn một tổng rồi lấy từng số hạng một. Sau mỗi số hạng, hãy nói xem mình đang thừa hay thiếu. Dải màu vàng cho thấy số đúng còn có thể nằm ở đâu. Bao giờ thì nó đủ hẹp để chắc được ba chữ số? Rồi hãy thử với các số đến 1.000. Ở đó các số hạng lúc đầu lại lớn lên, thế mà vẫn cứ lần lượt thừa rồi thiếu. *Trên giấy: hãy lấy hạt đậu mà chơi lại hai cái đĩa của Oliver cho năm lá đúng chỗ.*
-:::
+**Người học đàn tìm ra một lỗi.** Carlo Emilio Bonferroni học piano và chỉ huy dàn nhạc ở nhạc viện Torino, cho đến khi cha ông ghi tên cho ông vào ngành toán. Khi còn là sinh viên, ông tìm thấy một lỗi về bài toán tung đồng xu trong cuốn sách của nhà toán học nổi tiếng Émile Borel. Ông viết thư cho Borel và không được trả lời, nhưng đến lần in thứ hai thì lỗi ấy đã biến mất. Năm 1935 và 1936, ông công bố các bất đẳng thức nay mang tên mình. Riêng bất đẳng thức đầu tiên thì George Boole đã nhận ra từ trước.
 
-## Câu đố
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Carlo Emilio Bonferroni", MacTutor.*
 
-1. Có bao nhiêu số từ 1 đến 1.000 không chia hết cho số nào trong 2, 3, 5 và 7? Tổng là $1000 - 1175 + 478 - 79 + 4$. Sau mỗi số hạng thì bạn biết được gì?
-2. Bà thanh tra viết thư trả lời rằng bà muốn có bốn chữ số. Hai người thư ký cần thêm mấy số hạng nữa?
-3. Trong một cách khác có sáu lá đúng chỗ. Sau mỗi bước, trên hai đĩa của Oliver có gì?
+**Con cá hồi được hỏi ý kiến.** Năm 2009, bốn nhà khoa học đặt một con cá hồi vào máy chụp não rồi cho cá xem ảnh chụp người. Lúc ấy con cá đã chết. Vậy mà $16$ trong $8064$ điểm nhỏ trên ảnh vẫn sáng lên như thể cá đang suy nghĩ. Mỗi điểm được hỏi riêng một lần, và lần nào cũng có một xác suất nhỏ báo động nhầm. Khi các nhà khoa học tính đến số lượng câu hỏi thì không còn điểm nào sáng nữa. Xác suất nhỏ ở từng câu hỏi có thể thành xác suất lớn cho tất cả các câu, và tổng các xác suất cho biết nhiều nhất là lớn đến đâu.
 
-::: answers
-**1.** Lần lượt có 1000, rồi $-175$, 303, 224 và 228. Sau bốn số hạng ta biết nó nằm giữa 224 và 303, và số hạng cuối cho ra 228. Số $-175$ cũng nói đúng, nhưng chẳng giúp được ai. **2.** Một số hạng. Thêm một phần 40.320 thì lại được 0,3679, và bây giờ hai số cạnh nhau giống nhau cả bốn chữ số. **3.** Một quả bên trái, năm quả bên phải, mười bên trái, mười bên phải, năm bên trái, một bên phải, rồi hết. Muốn làm thế Oliver phải có thêm óc chó.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Alice hơi gặp may với các chữ số. Nếu hai số cạnh nhau là 0,3674 và 0,3676 thì chúng cũng gần nhau như thế, vậy mà một số phải ghi là 0,367 còn số kia là 0,368. Khi ấy chỉ có một cách là làm tiếp.
-
-Mà cũng không phải cứ thêm một số hạng là tốt hơn. Có nhiều danh sách dài thì lúc đầu tổng có thể đung đưa mỗi lúc một xa rồi mới quay về. Ở phía nào thì lúc nào ta cũng biết. Còn cách bao xa thì phải nhìn hai số cạnh nhau mới biết.
-
-## Trên bến tàu
-
-Nửa đêm thì dây phơi đã kín. Một trăm năm mươi chín lá thư treo ở đó, lá nào cũng trong đúng phong bì, và treo cuối cùng là tờ khai.
-
-Ở bàn của mình, ông thư ký hàng và bà thư ký cột vẫn còn cộng. Họ đã đến số hạng thứ hai mươi. Họ muốn biết đoạn cuối thế nào.
-
-Ai còn thức thì cầm luôn thư của mình về. Ông Edmund ở chi nhánh Lát Đường có một lá. Ông mở ra. Thư của hiệu giặt.
-
-*Kính gửi chi nhánh Lát Đường,* thư viết. *Lối đi của các vị lối nào cũng giống lối nào. Tôi đã hai lần về nhầm nhà. Lần thứ hai người ta còn dọn sẵn cho tôi một chỗ ở bàn ăn.*
-
-Ông Edmund đọc, rồi đọc lại một lần nữa. Ông vốn hãnh diện về những lối đi của mình.
-
-"Thứ Bảy sau, hiệu giặt sẽ có một lối đi riêng," ông nói. "Và từ nay tôi không bao giờ lát hai lần cùng một kiểu."
-
-"Bác có những gì để lát ạ?" Alice hỏi.
-
-"Viên ngắn và viên dài," ông Edmund nói. "Sao cơ? Thì có được mấy kiểu đâu mà lo?"
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Người ấy là ai? · Người chơi dương cầm viết thư cho Borel**
-
-Carlo Emilio Bonferroni sinh ở Bergamo năm 1892, học dương cầm và chỉ huy dàn nhạc tại nhạc viện Turin. Chính cha ông bảo ông ghi tên học toán. Khi còn là sinh viên, ông tìm ra một chỗ sai về trò tung đồng xu trong sách của Émile Borel nổi tiếng. Ông viết thư cho Borel mà không bao giờ được trả lời. Nhưng đến lần in thứ hai thì chỗ sai ấy đã biến mất. Hai bài báo của ông về các bất đẳng thức này ra năm 1935 và 1936, bài đầu nói về bảo hiểm nhân thọ. Nhiều sách ghi năm 1936 cho cả hai.
-
-*Nguồn: J. J. O'Connor và E. F. Robertson, "Carlo Emilio Bonferroni", MacTutor History of Mathematics.*
-:::
-
-::: card
-**Chuyện xảy ra thế nào? · Con cá hồi xem ảnh**
-
-Bốn nhà nghiên cứu đặt một con cá hồi Đại Tây Dương vào máy chụp não. Nó dài khoảng 46 xăng-ti-mét và "không còn sống vào lúc chụp". Họ cho nó xem ảnh người và hỏi nó xem những người ấy cảm thấy gì. Một lần chụp có 130.000 điểm nhỏ, và mỗi điểm được kiểm tra riêng. Có mấy chỗ trong con cá trông như đang suy nghĩ. Kiểm tra nhiều đến thế thì thế nào cũng có vài lần sai do tình cờ. Khi họ hiệu chỉnh theo số lần kiểm tra thì không còn chỗ nào, kể cả khi nới giới hạn. Cách hiệu chỉnh loại này được biết đến nhiều nhất mang tên Bonferroni.
-
-*Nguồn: Craig M. Bennett, Abigail A. Baird, Michael B. Miller và George L. Wolford, "Neural Correlates of Interspecies Perspective Taking in the Post-Mortem Atlantic Salmon", Journal of Serendipitous and Unexpected Results 1, 2010.*
-:::
-
-::: links
-**Truyện sau:** 6.1, *Viên cuối dài một hay dài hai*, khi ông Edmund bắt đầu lát đá và chẳng mấy chốc thì hết cười.
-
-**Quay lại:** 5.3, *Không lá nào đúng chỗ*, nơi tìm ra cái tổng, và nơi nửa câu nói đi xuống cầu thang. Và 3.1, *Con số trên mỗi viên đá*, cho hàng 1, 4, 6, 4, 1.
-
-**Bưu thiếp từ ga S20** (Cầu thang vô tận): *"Oliver thân mến, ở chỗ chúng tôi, bậc nào cũng cao bằng nửa bậc trước, và không có bậc cuối. Một vị khách hỏi nó cao đến đâu. Chúng tôi để ông ấy trèo mười bậc. Ông ấy hài lòng. Edmund & Sons, chi nhánh Cầu Thang."*
-
-**Trong Math3 Handbook:** D1, mục 5.6, bổ đề `lem:ie-partial-binomial`, định lý `thm:bonferroni` và các ví dụ `ex:ie-bonferroni-primes`, `ex:ie-birthdays`.
-:::
+*Nguồn: C. M. Bennett, A. A. Baird, M. B. Miller và G. L. Wolford, "Neural correlates of interspecies perspective taking in the post-mortem Atlantic Salmon", áp phích hội nghị, 2009.*
