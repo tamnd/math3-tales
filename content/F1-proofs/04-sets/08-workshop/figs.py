@@ -5,8 +5,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from kit import cat, person  # noqa: E402
 from sheet import BLUE, GREY, INK, ORANGE, Sheet, both  # noqa: E402
-from sums import FOUR, OVAL, ROUND, WALK, inside, places  # noqa: E402
-from things import GREEN, RED, block, carton, quonna, thing  # noqa: E402
+from sums import FOUR, OVAL, ROUND, WALK, crossings, inside, places  # noqa: E402
+from things import GREEN, RED, block, card, carton, quonna, signs, thing  # noqa: E402
 
 HATS = {1: 'top', 2: 'straw', 3: 'night'}
 COLOUR = {1: '#4a4a55', 2: '#d9a41c', 3: '#6fa8dc'}
@@ -22,7 +22,7 @@ TEXT = {
                 'Six blocks, from 4.1 at the bottom up to 4.6, with 4.7 at the side']),
     'vi': dict(
         contract='hợp đồng', round='vòng tròn: 14 chỗ', long='vòng dài: 16 chỗ', names=['mũ chóp cao', 'mũ rơm', 'mũ ngủ'], back='rồi trở về chỗ bắt đầu', new='Mới',
-        road=[('4.1 Một chiếc hộp', 'có trong hộp hay không?'), ('4.2 Tập con', 'A ⊆ B, A = B'), ('4.3 và 4.4 Hai chiếc hộp', '∪, ∩, ∖ và các luật'), ('4.5 Nhiều chiếc hộp', 'ít nhất một, mọi'), ('4.6 Mọi tập con, mọi cặp', '𝒫(A), A × B'), ('4.7 Quy tắc', 'chỉ lấy từ hộp đã có')],
+        road=[('4.1 Một hộp', 'có trong hộp hay không?'), ('4.2 Tập con', 'A ⊆ B, A = B'), ('4.3 và 4.4 Gộp và so hai hộp', '∪, ∩, ∖ và các luật'), ('4.5 Nhiều hộp', 'ít nhất một, mọi'), ('4.6 Mọi tập con, mọi cặp', '𝒫(A), A × B'), ('4.7 Quy tắc', 'chỉ lấy từ hộp đã có')],
         titles=['Sảnh trống: bà Quonna trên cuộn hợp đồng, Alice và Oliver, ba chiếc mũ trên bậc thang, dây, hai chiếc tách và con mèo',
                 'Bên trái là bốn vòng tròn có đánh số, bên phải là bốn vòng dài',
                 'Một hình lập phương. Ở các đỉnh là tám tập con của {1, 2, 3}',
@@ -48,7 +48,7 @@ def draw(lang, t, num):
     for i, a in enumerate(HATS.values()):
         thing(s, a, 450 + 62 * i, 249, 1.05)
     s.rect(110, 226, 120, 34, '#fffdf5', INK, 2, r=16)
-    s.text(170, 249, t['contract'], size=15)
+    s.text(170, 254, t['contract'], size=15)
     s.add(quonna(170, 236, 1.05), person('alice', 276, 276, 1.1), person('oliver', 344, 276, 1.1, look=-1), cat(56, 284, .8))
     thing(s, 'string', 226, 290, .8)
     thing(s, 'cup', 388, 292, .75)
@@ -57,15 +57,21 @@ def draw(lang, t, num):
 
     s = Sheet(700, 340)
     colours = (BLUE, RED, GREEN, ORANGE)
-    for rings, x0, y0, k, words in ((ROUND, 170, 158, 1, t['round']), (OVAL, 520, 150, 1.12, t['long'])):
+    for rings, x0, y0, k, words in ((ROUND, 170, 158, 1, t['round']), (OVAL, 520, 158, 1.08, t['long'])):
         for (x, y, rx, ry, turn), colour in zip(rings, colours, strict=True):
             s.ring(x0 + k * x, y0 + k * y, k * rx, k * ry, colour, 4, '', turn)
+        for other in rings[:3] if rings is ROUND else rings[2:3]:
+            for x, y in crossings(rings[3], other):
+                s.dot(x0 + k * x, y0 + k * y, INK, 6.5)
+                s.dot(x0 + k * x, y0 + k * y, '#fff', 4.5)
         # one bean in the middle of the largest free disc of each place
         for key in places(rings, 6):
             x, y = spot(rings, key)
             s.dot(x0 + k * x, y0 + k * y, '#7a4a2b', 5)
         s.text(x0, 330, words, bold=True, size=18)
     for i, (x, y) in enumerate(((52, 48), (288, 48), (298, 292), (42, 292))):
+        s.text(x, y, str(i + 1), colours[i], bold=True, size=20)
+    for i, (x, y) in enumerate(((356, 82), (684, 82), (444, 46), (596, 46))):
         s.text(x, y, str(i + 1), colours[i], bold=True, size=20)
     s.save('02', lang, t['titles'][1])
 
@@ -91,7 +97,7 @@ def draw(lang, t, num):
     for i, (b, (x, y)) in enumerate(zip(WALK, where, strict=True)):
         carton(s, x + 6, y, 136, 58, flaps=False)
         for j, a in enumerate(b):
-            thing(s, HATS[a], x + 74 + (j - (len(b) - 1) / 2) * 44, y + 50, .78)
+            card(s, HATS[a], x + 74 + (j - (len(b) - 1) / 2) * 44, y + 52, .8)
         s.text(x + 74, y + 78, name(b), size=16, bold=True)
         if i < 7:
             x2, y2 = where[i + 1]
@@ -132,6 +138,7 @@ def draw(lang, t, num):
     block(s, 390, 268, 290, *q[5], fill='#dbe8f5')
     for x1, y1, x2, y2 in ((180, 314, 180, 282), (180, 214, 180, 182), (180, 114, 180, 82), (334, 236, 430, 182), (334, 340, 386, 312)):
         s.arrow(x1, y1, x2, y2, INK, 2)
+    signs(s)
     s.save('06', lang, t['titles'][5])
 
 

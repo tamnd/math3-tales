@@ -4,7 +4,7 @@ from math import cos, pi, sin
 
 # rings as (x, y, rx, ry, turn in degrees)
 ROUND = [(-38, -38, 100, 100, 0), (38, -38, 100, 100, 0), (38, 38, 100, 100, 0), (-38, 38, 100, 100, 0)]
-OVAL = [(-51, 34, 119, 68, 135), (51, 34, 119, 68, 45), (0, 0, 112, 51, 135), (0, 0, 112, 51, 45)]
+OVAL = [(-56, 30, 119, 68, 135), (56, 30, 119, 68, 45), (0, 0, 112, 51, 135), (0, 0, 112, 51, 45)]
 WALK = [(), (1,), (1, 2), (2,), (2, 3), (1, 2, 3), (1, 3), (3,)]
 FOUR = {'A': 'B', 'B': 'AB', 'C': 'ACD', 'D': ''}
 
@@ -19,6 +19,14 @@ def inside(ring, x, y):
 
 def places(rings, step=1):
     return {tuple(inside(r, x, y) for r in rings) for x in range(-190, 191, step) for y in range(-190, 191, step)}
+
+
+def crossings(ring, other, n=3600):
+    """The points where the border of a ring goes into the other ring or out of it."""
+    a, b, rx, ry, turn = ring
+    c, s = cos(turn * pi / 180), sin(turn * pi / 180)
+    way = [(a + rx * cos(p) * c + ry * sin(p) * s, b - rx * cos(p) * s + ry * sin(p) * c) for p in (2 * pi * i / n for i in range(n + 1))]
+    return [p for p, q in zip(way, way[1:], strict=False) if inside(other, *p) != inside(other, *q)]
 
 
 def walks(n):
@@ -37,6 +45,7 @@ def walks(n):
 if __name__ == '__main__':
     assert [len(places(ROUND[:k])) for k in (1, 2, 3, 4)] == [2, 4, 8, 14] and len(places(OVAL)) == 16
     assert set(product((True, False), repeat=4)) - places(ROUND) == {(True, False, True, False), (False, True, False, True)}
+    assert [len(crossings(ROUND[3], r)) for r in ROUND[:3]] == [2, 2, 2] and len(crossings(OVAL[3], OVAL[2])) == 4
     most = [2]
     for k in range(1, 5):
         most.append(most[-1] + 2 * k)
@@ -65,3 +74,4 @@ if __name__ == '__main__':
     # puzzle 4 and 5
     assert [x for x in range(200) if all(x % n == 0 for n in range(1, 201))] == [0]
     assert {k for k in range(16) if 18 + 15 - k <= 30} == set(range(3, 16))
+    assert 15 + 3 + 12 == 30 == 3 + 15 + 12 and (15 + 3, 3 + 12) == (18, 15) == (3 + 15, 15)

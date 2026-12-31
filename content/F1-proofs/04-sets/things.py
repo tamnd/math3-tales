@@ -67,6 +67,12 @@ def thing(s, name, x, y, k=1.0, words=None, size=14):
         s.text(x, y + 18, words, size=size)
 
 
+def card(s, name, x, y, k=1.0):
+    """A small card with a thing drawn on it. (x, y) is the middle of its lower side."""
+    s.rect(x - 25.5 * k, y - 50 * k, 51 * k, 53 * k, '#fff', GREY, 1.2, r=2)
+    thing(s, name, x, y - 5 * k, .78 * k)
+
+
 def carton(s, x, y, w, h, words=None, flaps=True, fill=CARD, size=16):
     """An open box seen from the front. (x, y) is the upper left corner of its opening. The words stand on a label at its foot."""
     if flaps:

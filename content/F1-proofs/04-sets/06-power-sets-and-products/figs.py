@@ -6,7 +6,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from kit import person  # noqa: E402
 from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both  # noqa: E402
 from sums import COATS, HATS, boxes  # noqa: E402
-from things import CARD, EDGE, block, thing  # noqa: E402
+from things import CARD, EDGE, block, card, thing  # noqa: E402
 
 GENT = ('edmund', dict(coat='#5b4a6b', hair='#c9c4ba'))
 TEXT = {
@@ -35,12 +35,6 @@ TEXT = {
                 'Bảng ba chiếc mũ và hai chiếc áo khoác với sáu cặp',
                 'Câu hỏi cho từng chiếc mũ dẫn đến dãy câu trả lời và tập lũy thừa. Chỗ thứ nhất và thứ hai dẫn đến tích']),
 }
-
-
-def card(s, a, x, y, k):
-    """A small card with a hat drawn on it. (x, y) is the middle of its lower side."""
-    s.rect(x - 25.5 * k, y - 50 * k, 51 * k, 53 * k, '#fff', GREY, 1.2, r=2)
-    thing(s, a, x, y - 5 * k, .78 * k)
 
 
 def packed(s, box, x, y, w=104, h=46, k=.62, new=None, pile=False):

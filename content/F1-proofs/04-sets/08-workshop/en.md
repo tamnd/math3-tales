@@ -7,7 +7,7 @@ by: "The house, on Saturday"
 
 The gentleman with the three hats had left on Friday with the flat grey box under his arm. The porter had tied a ribbon round it. The three hats lay on the bottom step.
 
-There were also some string, a few cups and a lot of floor. The van was not to come before evening, and Quonna had nothing more to pack, so she stood on her contract and looked unhappy. "Then we can use what is here," said Alice. She meant three experiments, seven puzzles, and one page on which the whole chapter has room.
+There were also some string, a few cups and a lot of floor. The van was to come at six for the boxes, and then the house would get up and walk behind it. Until then Quonna had nothing more to pack, so she stood on her contract and looked unhappy. "Then we can use what is here," said Alice. She meant three experiments, seven puzzles, and one page on which the whole chapter has room.
 
 ![Figure 1. Saturday morning. Everything else is in boxes.](figs/01-en.svg)
 
@@ -21,9 +21,9 @@ In 4.3 three rings cut the floor into eight places, because each thing answers t
 
 Oliver used fourteen, moved a ring, and used thirteen. Then again fourteen. He was sure that he had only been unlucky.
 
-![Figure 2. On the left four round rings with 14 places. On the right four long rings with all 16.](figs/02-en.svg)
+![Figure 2. On the left four round rings with 14 places. On the right four long rings with all 16. White circles: on the left ring 4 crosses the others, on the right rings 3 and 4 cross.](figs/02-en.svg)
 
-It was not bad luck. Two round rings of different size or place cross at two points at most. So the fourth ring meets the other three at six points at most, and these points cut it into at most six pieces. Each piece divides one old place into two. Eight old places and six new ones are fourteen.
+It was not bad luck. Two round rings of different size or place cross at two points at most. So the fourth ring meets the other three at six points at most, and these points cut it into at most six pieces. You can see them on the left as white circles on ring 4. Each piece runs through one old place from edge to edge, as a wall runs through a room, and makes two places of it. Eight old places and six new ones are fourteen.
 
 | Rings | Places that are needed | Most places with round rings |
 |---|---|---|
@@ -33,7 +33,7 @@ It was not bad luck. Two round rings of different size or place cross at two poi
 | $4$ | $16$ | $8+6=14$ |
 | $5$ | $32$ | $14+8=22$ |
 
-But nobody has said that a ring must be round. Pull your loops long, as on the right in the picture. Two long rings can cross at four points, and then all sixteen places are there. The sets were never to blame, only the drawing. A picture with four round rings leaves out two cases without telling you. On the left there is no place for a thing that is in rings 1 and 3 and in no other.
+But nobody has said that a ring must be round. Pull your loops long, as on the right in the picture. Two long rings can cross at four points, as rings 3 and 4 do there, and then there is room for all sixteen places. A picture with four round rings leaves out two cases without telling you. On the left there is no place for a thing that is in rings 1 and 3 and in no other.
 
 ### Second experiment: one hat at a time
 
@@ -58,11 +58,11 @@ From $\{3\}$ one step leads back to $\varnothing$. There is a plan in it. The fi
 
 ![Figure 4. The walk through the eight boxes. Between two neighbours one hat changes.](figs/04-en.svg)
 
-Now a harder question. Can the walk begin with a bare head, meet all eight states, and end with *exactly two* hats? Oliver tried for a quarter of an hour. Alice counted steps. Eight states need seven steps. Each step changes the number of hats by one, so it changes even to odd and odd to even. One begins with $0$, which is even. After seven steps the number is odd, and two is not. No walk does it, not even a clever one.
+Now a harder question. Can the walk begin with a bare head, meet all eight states, and end with *exactly two* hats? Oliver tried for a quarter of an hour. Alice counted steps. Eight states need seven steps. Each step changes the number of hats by one, so even becomes odd and odd becomes even. One begins with $0$, which is even, so after seven steps the number is odd, and two is not. So there is no such walk.
 
 ### Third experiment: the list outside
 
-Take three lists and choose freely which of them names which. Then make the new list by turning the slanting row round, as in 4.7. Try to choose so that the new list is one of the old ones. On a screen, a tap on a place in the table puts a dot there or takes it away.
+Take three or four lists and choose freely which of them names which. Then make the new list by turning the slanting row round, as in 4.7. Try to choose so that the new list is one of the old ones. On paper you need a pencil and a rubber for it. On a screen you tap on a place in the table, and the dot comes or goes.
 
 ::: {.play #own-name}
 ![Figure 5. Four lists and the new one. It differs from each list in the place on the slanting row.](figs/05-en.svg)
@@ -81,9 +81,9 @@ In the picture there are four lists.
 
 The new list names A and D. None of the four does that. You will not succeed with other dots either, for the reason in 4.7: the new list differs from the first in the first place, from the second in the second, and so on to the last.
 
-It was to be expected that *some* list is missing. For four names there are $2^4=16$ possible lists, as with four hats, and only four are in the folder. The slanting row does more. It tells you one that is missing, and you need to look at only four of the sixteen places in the table.
+That *some* list is missing is no wonder: for four names there are $2^4=16$ possible lists, and only four are in the folder. The slanting row does more. It tells you one that is missing, and for that you look at only four places of the table.
 
-Can one repair this and put the new list into the folder? Yes. Then the folder has five lists, the table has a fifth row and a fifth column, and there is again a new list that is not in it. In the play a button does that for you.
+Can one repair this and put the new list into the folder? Yes. Then the table has a fifth row and a fifth column, and there is again a new list that is not in it. On paper you draw the row and the column in, and on a screen a button does it for you.
 
 ## Puzzles
 
@@ -93,10 +93,22 @@ Can one repair this and put the new list into the folder? Yes. Then the folder h
 4. For $n=1,2,3,\ldots$ let $M_n$ be the set of all natural numbers that are multiples of $n$. Find the union and the intersection of all $M_n$.
 5. Of thirty guests, eighteen came with an umbrella and fifteen came in boots. What is the smallest number of guests who had both? What is the largest?
 6. When is $A\times B=B\times A$?
-7. A library has a catalogue of all books in the library that do not mention themselves. The catalogue is a book too. May it stand in the library? And what about a catalogue of all books in the library that *do* mention themselves?
+7. A library has a catalogue of exactly those books in the library that do not mention themselves. The catalogue is a book too. May it stand in the library? And what about a catalogue of exactly those that *do* mention themselves?
 
 ::: {.answers}
-**Answers.** 1. The first, the second, the third and the fifth. The number $1$ and the box $\{1\}$ both lie in $A$, so $\{1\}$ is an element and also a part. The number $2$ does not lie loose in $A$, so the fourth and the sixth are false. 2. Line (d). $x$ can come from $C$ alone. Example: $A=\{1\}$, $B=\varnothing$, $C=\{1\}$. With the second equation it is true. If $x\in A$ is also in $C$, then $x\in A\cap C=B\cap C$, so $x\in B$. If it is not in $C$, line (d) is right. The way from $B$ to $A$ is the same. 3. The first is true: a set is a part of $A$ and a part of $B$ exactly when each of its things is in both. With $\cup$ it is not true for all sets. For $A=\{1\}$ and $B=\{2\}$, the set $\{1,2\}$ is a part of $A\cup B$, but it is not a part of $A$ and not a part of $B$. 4. The union is $\mathbb N$, for $M_1$ is already all of it. The intersection is $\{0\}$: zero is a multiple of each $n$, and a number $x>0$ is not a multiple of $x+1$. 5. $18+15=33$, and there are only thirty guests, so at least three were counted twice. At most fifteen had both, since there were only fifteen pairs of boots. 6. When $A=B$, or when one of the two is empty. If neither is empty, take $a\in A$ and $b\in B$. Then $(a,b)\in B\times A$, so $a\in B$ and $b\in A$. This holds for all $a$ and $b$, so $A=B$. 7. The first may not, or it would be the list of 4.7 again. If it stands in the house next door, all is well. The second may. If it mentions itself, that is right, and if it does not, that is right too. The description does not decide it.
+**Answer 1.** The first, the second, the third and the fifth. The number $1$ and the box $\{1\}$ both lie in $A$, so $\{1\}$ is an element and also a part. The number $2$ does not lie loose in $A$, so the fourth and the sixth are false.
+
+**Answer 2.** Line (d), because $x$ can come from $C$ alone. Example: $A=\{1\}$, $B=\varnothing$, $C=\{1\}$. With the second equation $A=B$ is true. Take $x\in A$. If $x$ is also in $C$, then $x\in A\cap C=B\cap C$, so $x\in B$. If it is not in $C$, line (d) is right. The way from $B$ to $A$ is the same.
+
+**Answer 3.** The first is true: a set is a part of $A$ and a part of $B$ exactly when each of its things is in both. With $\cup$ it is not true for all sets. For $A=\{1\}$ and $B=\{2\}$, the set $\{1,2\}$ is a part of $A\cup B$, but not of $A$ and not of $B$.
+
+**Answer 4.** The union is $\mathbb N$, for $M_1$ is already all of it. The intersection is $\{0\}$. Zero is a multiple of each $n$. But a number $x>0$ is not in $M_{x+1}$, because the smallest multiple of $x+1$ after zero is $x+1$ itself, and that is more than $x$.
+
+**Answer 5.** At least three, for $18+15=33$, and there are only thirty guests. At most fifteen, for no more than that had boots. Both can happen. With three: $15$ guests had only an umbrella, $12$ only boots and $3$ both. With fifteen: $3$ had only an umbrella, $15$ both, and $12$ got wet.
+
+**Answer 6.** When $A=B$, or when one of the two is empty. If neither is empty, take $a\in A$ and $b\in B$. Then $(a,b)\in A\times B=B\times A$, so $a\in B$ and $b\in A$. This holds for all $a$ and $b$, so $A=B$.
+
+**Answer 7.** The first may not, or it would be the list of 4.7 again. If it stands in the house next door, all is well. The second may. If it mentions itself, that is right, and if it does not, that is right too. The description does not decide it.
 :::
 
 ## The notebook of the chapter
@@ -104,8 +116,8 @@ Can one repair this and put the new list into the folder? Yes. Then the folder h
 | Tale | The question | The answer | Be careful |
 |---|---|---|---|
 | 4.1 | What does a box know? | Only whether a thing is in it | Twice on the list is once in the box |
-| 4.2 | Is the button in the chest? | $\in$ asks for a thing, $\subseteq$ for a part | Two sets are equal only if both directions hold |
-| 4.3 | What does one do with two boxes? | Together, common, without | "All that is not in it" needs a universal set |
+| 4.2 | Is the button in the chest? | $\in$ asks about one thing, $\subseteq$ about each thing of a box | Two sets are equal only if both directions hold |
+| 4.3 | What does one do with two boxes? | Put them together, take what is in both, or take one without the other | "All that is not in it" needs a universal set |
 | 4.4 | Why do the laws hold? | Each one is a law of logic about one thing | "Not" turns "or" into "and" |
 | 4.5 | And with infinitely many? | At least one, or each one | Each finite number of boxes can have something in common, and all together nothing |
 | 4.6 | How many parts are there? | $2^n$, and the empty one counts | $\{2,3\}$ forgets the order, $(2,3)$ keeps it |
@@ -131,15 +143,15 @@ Can one repair this and put the new list into the folder? Yes. Then the folder h
 | One nail was there for every box
 |     When they took in the wall.
 |
-| Three hats can travel in eight ways,
-|     And one way is with none.
-| One list was never written down:
-|     It could not have been done.
+| Eight ways there are to pack three hats,
+|     And one is packing none.
+| One list was started, and we know
+|     It never can be done.
 :::
 
 ## The next door
 
-At six the van came. Two boxes were to travel in front beside the driver, because the opera needed them the same evening. In the first were coats. In the second were numbered tickets. Quonna had checked both, and both lists were right.
+At six the van came, and the house shut its windows and stretched its stairs. Two boxes were to travel in front beside the driver, because the opera needed them the same evening. In the first were coats, in the second numbered tickets, and both lists were right.
 
 "And which ticket belongs to which coat?" asked the driver.
 
