@@ -1,205 +1,171 @@
 ---
 title: Khi hai lần đoán trùng nhau
+form: 2
+quote: "Tôi biết ngay mình thích lối nào chứ. Chỉ là tôi muốn xem hết các lối kia đã."
+by: "Bà khách có khu vườn dài"
 ---
 
-::: sofar
-**Chuyện đã qua.** Hôm thứ Hai Oliver và Alice tìm ra một mẹo. Nếu số nào cũng từ những số đứng trước mà ra, thì cứ đoán một lũy thừa, rồi đoán lũy thừa thứ hai, rồi trộn hai dãy cho đến khi chỗ bắt đầu đúng. Giờ tờ khai của tòa thị chính đã có một con số, và ông Edmund vui đến mức đặt làm một tấm bảng mẫu: mọi lối đi dài sáu bước, bằng đá con con dài bao nhiêu cũng có. Đá con con thì ở dưới hầm. Oliver phải mang chúng lên.
+Có một bà khách không bao giờ quyết được việc gì, và bà có một khu vườn dài mười mét. Bà đã trả về bốn người làm vườn và một cái ao. Giờ bà muốn có một lối đi, nhưng trước khi chọn, bà phải xem tất cả các lối khác đã.
+
+Bà không chỉ nói đến viên ngắn và viên dài. Đá dài bao nhiêu cũng được, một mét, hai mét, ba mét, cho đến cả một viên dài mười mét, miễn là chiều dài tính theo mét là số nguyên. Mọi lối đi có thể có phải được lát cạnh nhau trên bãi cỏ sau nhà. Ông thợ lát đường cắt được đá. Nhưng trước hết phải đặt mua, cho nên ông cần biết: gộp mọi lối lại thì hết bao nhiêu viên đá.
+
+Ông còn tự tìm được một quy tắc nữa. Dùng mẹo mới của hôm trước, ông hỏi quy tắc ấy xem hai lũy thừa nào theo được. Lần đầu quy tắc trả lời là 2, và ông hỏi lần nữa thì vẫn là 2.
+
+## Lối nào cũng có hai con
+
+Alice muốn biết quy tắc ấy từ đâu ra. Họ bèn bắt đầu với những khu vườn ngắn. Dài một mét thì có một lối, gồm một viên. Dài hai mét thì có hai lối: hai viên một mét, hoặc một viên hai mét. Dài ba mét thì có bốn lối.
+
+Làm sao đi từ các lối của một chiều dài sang các lối của chiều dài kế tiếp? Lấy một lối bất kỳ. Ta có thể đặt thêm vào cuối một viên mới dài một mét. Hoặc ta bỏ viên cuối đi, thay bằng một viên dài hơn một mét. Vậy lối nào cũng có hai con, và cả hai con đều dài hơn mẹ một mét.
+
+![Hình 1. Một lối dài ba mét và hai con. Một con có thêm viên mới, con kia có viên cuối dài hơn.](figs/01-vi.svg)
+
+Theo cách này, mỗi lối của chiều dài kế tiếp xuất hiện đúng một lần. Vì nhìn lối nào cũng biết được mẹ là ai: cứ cắt bớt một mét ở cuối. Viên cuối dài một mét thì mất hẳn, dài hơn thì ngắn lại. Ngoài ra không còn mẹ nào khác. Vậy cứ thêm một mét thì số lối gấp đôi, 1, 2, 4, 8, và với $n$ mét thì có $2^{n-1}$ lối.
+
+![Hình 2. Gia đình các lối đi dài một, hai và ba mét. Mỗi nét nối một mẹ với một con.](figs/02-vi.svg)
+
+Còn số viên đá? Một con có đúng số viên của mẹ. Con kia hơn mẹ một viên. Vậy tất cả các con cộng lại có gấp đôi số viên của các mẹ, thêm mỗi mẹ một viên nữa. Gọi $s_n$ là số viên đá trong mọi lối dài $n$ mét. Có $2^{n-2}$ mẹ, vì thế
+
+$$s_n=2s_{n-1}+2^{n-2}.$$
+
+| Mét | Số lối | Số viên trong mọi lối |
+|---:|---:|---|
+| 1 | 1 | 1 |
+| 2 | 2 | $2\cdot1+1=3$ |
+| 3 | 4 | $2\cdot3+2=8$ |
+| 4 | 8 | $2\cdot8+4=20$ |
+| 5 | 16 | $2\cdot20+8=48$ |
+
+Ông thợ không ưa cái phần $2^{n-2}$. Mẹo hôm trước chỉ dùng được khi ngoài các số đứng trước ra không cộng thêm gì. Nhưng phần này mỗi lần lại gấp đôi, nên có cách làm cho mất đi. Lấy hai dòng của bốn mét và ba mét:
+
+$$20=2\cdot8+4,\qquad 8=2\cdot3+2.$$
+
+Nhân đôi dòng thứ hai, được $16=4\cdot3+4$, rồi đem dòng thứ nhất trừ đi dòng ấy. Số 4 biến mất, còn lại $20-16=2\cdot8-4\cdot3$, tức là $20=4\cdot8-4\cdot3$. Từ ba mét trở lên, ở chỗ nào cũng làm được như vậy, vì phần cộng thêm luôn gấp đôi phần của lần trước:
+
+$$s_n=4s_{n-1}-4s_{n-2}.$$
+
+Đó chính là quy tắc của ông thợ. Các lũy thừa của $r$ theo đúng quy tắc ấy nếu $r^2=4r-4$. Tức là $r^2-4r+4=0$, hay $(r-2)^2=0$, mà một bình phương chỉ bằng 0 khi chính số ấy bằng 0. Vậy chỉ có một nghiệm, là 2.
+
+## Hai chiếc chìa khóa
+
+Oliver chẳng lo. Hôm trước có hai nghiệm và hai số phần. Hôm nay cũng có hai nghiệm, chỉ là cả hai đều bằng 2. Cậu bèn lấy $b$ phần của dãy thứ nhất và $c$ phần của dãy thứ hai:
+
+$$b\cdot2^n+c\cdot2^n=(b+c)\cdot2^n.$$
+
+Cậu nhìn vế phải một lúc lâu. Trong túi cậu có hai chiếc chìa khóa mở kho dụng cụ của bà ngoại. Chiếc thứ hai được giũa theo chiếc thứ nhất. Có một tối, chiếc thứ nhất không mở được cửa, thế là cậu thử chiếc thứ hai, và kết quả y như vậy. Khi ấy cậu cứ tưởng mình đen đủi.
+
+Dù có tách ra thế nào thì vẫn chỉ là một số phần. Muốn trúng số đầu tiên thì $2(b+c)=1$, nên tổng ấy bằng $\frac12$, và số thứ hai thành $4\cdot\frac12=2$. Nhưng số thứ hai phải là 3.
+
+![Hình 3. Bên trái là biểu thức hôm trước, bằng 0 ở hai chỗ. Bên phải là biểu thức hôm nay, chỉ chạm vào trục ở số 2.](figs/03-vi.svg)
+
+::: {.verse}
+**Hai chiếc chìa khóa**
+
+| Chìa này tra mãi không vào,
+| Lấy ngay chìa khác, thế nào cũng xong!
+| Giũa theo y hệt, uổng công:
+| Chìa kia cũng vậy, đứng trông cửa cài.
+| Tưởng đâu có một thành hai,
+| Hóa ra vẫn một, đứng ngoài tới khuya.
 :::
 
-Thứ Ba, khi hai anh em đến, tấm bảng đã dựa sẵn vào tường, và nó cao bằng cái cửa. Trước bảng có một cái nồi đặt trên ngọn lửa nhỏ, trong nồi là keo.
+## Dãy còn thiếu
 
-"Keo này tốt lắm," ông Edmund nói. "Dính là dính mãi mãi. Nhưng đã đun nóng thì nó chỉ mềm một tiếng thôi. Sau đó thì đi lên trên cũng được." Ông khuấy. "Nên trước khi tôi đổ keo, đá phải ở trên này hết. Hết! Thiếu một viên là bảng của tôi có một cái lỗ, và ông thị trưởng sẽ nhìn đúng cái lỗ."
+Vậy là thiếu một dãy, mà chẳng ai biết tìm ở đâu. Alice nhìn lại những con số đang có. Nếu các lũy thừa của 2 chưa đủ thì ít ra cô cũng muốn biết là thiếu bao nhiêu. Cô đem mỗi số viên đá chia cho lũy thừa của 2 ở cùng chỗ.
 
-"Có bao nhiêu viên ạ?" Oliver hỏi.
+| $n$ | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|---|
+| $s_n$ | 1 | 3 | 8 | 20 | 48 | 112 |
+| $2^n$ | 2 | 4 | 8 | 16 | 32 | 64 |
+| $s_n:2^n$ | $\frac12$ | $\frac34$ | $1$ | $\frac54$ | $\frac32$ | $\frac74$ |
 
-"Cần bao nhiêu có bấy nhiêu," ông Edmund nói.
+Nếu chỉ cần một dãy với số phần thích hợp thì chỗ nào cũng phải ra cùng một số. Đằng này thương cứ tăng dần, mỗi lần đúng một phần tư. Chuyện ấy không phải ngẫu nhiên của sáu số đầu. Chia dòng $s_n=2s_{n-1}+2^{n-2}$ cho $2^n$ thì vế phải là thương của chiều dài ngắn hơn một mét, cộng thêm một phần tư. Vậy thương bắt đầu từ $\frac12$, tức là hai phần tư, và sau $n-1$ lần thêm một phần tư thì bằng $\frac{n+1}4$.
 
-Cầu thang xuống hầm có bốn mươi mốt bậc. Oliver đã đếm, cả lúc xuống lẫn lúc lên. Cậu ngồi xuống bậc trên cùng. "Chưa biết con số thì cháu chưa đi," cậu nói.
+![Hình 4. Số viên đá chia cho lũy thừa của 2. Cứ thêm một mét thì thêm một phần tư.](figs/04-vi.svg)
 
-"Chắc không nhiều đâu," ông Edmund nói. "Một lối đi có hai, ba viên đá. Cứ cho là hai mươi lối đi. Năm mươi viên. Sáu mươi!"
+$$s_n=\frac{n+1}4\cdot2^n=\tfrac14\cdot2^n+\tfrac14\cdot n\,2^n$$
 
-## Lối đi nào cũng có hai con
+Dãy thứ hai hiện ra ngay đó. Đó là $n\,2^n$, tức là 2, 8, 24, 64: ở mỗi chỗ, lấy lũy thừa của 2 nhân với số thứ tự của chỗ ấy. Riêng dãy này cũng theo đúng quy tắc, chẳng hạn $4\cdot8-4\cdot2=24$. Vì sao chỗ nào cũng đúng? Hãy chia quy tắc ở chỗ thứ $n$ cho $2^n$. Khi ấy quy tắc chỉ còn hỏi có phải
 
-Trên quầy có sẵn một nắm đá con con để thử. Đá có sáu cỡ dài, mỗi cỡ một màu. Viên ngắn nhất dài bằng một đốt ngón tay.
+$$n=2(n-1)-(n-2)$$
 
-Họ bắt đầu bằng tấm bảng cho lối đi dài một bước. Có một lối, một viên đá. Hai bước thì có hai lối, một lối hai viên ngắn và một lối một viên dài, vậy là ba viên. Ba bước thì có bốn lối. Alice xếp lối nọ dưới lối kia, còn Oliver đếm đá. "Tám," cậu nói.
+không, mà điều này thì lúc nào cũng đúng. Lấy một phần tư của mỗi dãy là vừa trúng 1 và 3.
 
-"Anh xem chúng từ đâu ra này," Alice nói. Cô lấy một lối dài hai bước và đặt thêm một viên ngắn vào cuối. Rồi cô lấy đúng lối ấy lần nữa và không đặt thêm gì. Cô chỉ đổi viên cuối lấy một viên dài hơn một bước. "Lối nào cũng làm được cả hai cách. Lối đi nào cũng có hai con."
+Với khu vườn mười mét thì cần $\frac{11}4\cdot1024=2816$ viên đá.
 
-"Mà không ai có hai mẹ," Oliver nói. Cậu thử xem. Nếu viên cuối là viên ngắn thì bỏ nó đi. Nếu nó dài hơn thì đổi lấy viên ngắn hơn một bước. Đằng nào cũng chỉ ra đúng một lối đi đã sinh ra nó. "Vậy số lối đi cứ gấp đôi. Một, hai, bốn, tám, mười sáu, ba mươi hai."
+## Dãy ấy trốn ở đâu
 
-"Ba mươi hai," ông Edmund nói. "Thế thì tấm bảng vừa đẹp." Ông khuấy chậm lại một chút.
+Oliver vẫn chưa chịu. Hôm trước có hai lũy thừa, vậy mà hôm nay một dãy lại dính thêm chữ $n$. Chữ $n$ ấy ở đâu chui ra?
 
-![Hình 1. Lối đi nào cũng có hai con. Một con được thêm viên ngắn ở cuối, còn ở con kia thì viên cuối dài ra một bước.](figs/3-children.svg)
+Giáo sư Abel hỏi cậu: nếu hai chiếc chìa khóa không giống hệt nhau thì sao? Giả sử hai nghiệm là 2 và $2{,}1$. Khi ấy có hai dãy, và hiệu của chúng cũng theo đúng quy tắc có hai nghiệm này. Hiệu ấy nhỏ, vì hai nghiệm nằm sát nhau. Vậy hãy chia hiệu cho khoảng cách $0{,}1$.
 
-"Thế còn đá?" Alice hỏi.
+| $n$ | 1 | 2 | 3 | 4 |
+|---|---:|---:|---:|---:|
+| $(2{,}1^n-2^n):0{,}1$ | $1$ | $4{,}1$ | $12{,}61$ | $34{,}481$ |
+| $n\cdot2^{n-1}$ | 1 | 4 | 12 | 32 |
 
-"Đứa con có viên cuối dài ra thì có bao nhiêu viên, đúng bằng mẹ nó," Oliver nói. "Đứa kia hơn một viên. Vậy là hai lần tất cả số đá, rồi thêm mỗi lối đi một viên." Cậu lấy ngón tay tính trên mặt quầy. "Hai lần tám là mười sáu, thêm bốn lối đi. Hai mươi. Rồi bốn mươi tám. Rồi một trăm mười hai."
+Ở chỗ thứ ba, phép chia cho ra $2{,}1^2+2{,}1\cdot2+2^2$, là tổng của ba số hạng, số hạng nào cũng gần bằng 4. Ở chỗ thứ $n$ thì có $n$ số hạng, và số hạng nào cũng gần bằng $2^{n-1}$. Nghiệm thứ hai càng tiến sát số 2 thì càng khớp. Khi hai nghiệm nhập làm một thì hiệu của chúng mất, nhưng hình dạng của hiệu thì còn lại: $n$ nhân với một lũy thừa. Chữ $n$ đã trốn ở đó.
 
-| số bước | 1 | 2 | 3 | 4 | 5 | 6 |
-| --- | --- | --- | --- | --- | --- | --- |
-| lối đi | 1 | 2 | 4 | 8 | 16 | 32 |
-| viên đá | 1 | 3 | 8 | 20 | 48 | 112 |
+Với quy tắc hôm trước thì chữ $n$ chẳng giúp được gì. Ở đó 2 cũng là nghiệm, nhưng chỉ là nghiệm đơn. Dãy 2, 8, 24 không theo đúng quy tắc $a_n=a_{n-1}+2a_{n-2}$, vì $8+2\cdot2$ bằng 12 chứ không phải 24.
 
-"Một trăm mười hai!" ông Edmund nói.
+## Đếm lại lần nữa
 
-"Cháu nghĩ thế ạ," Oliver nói.
+2816 là một số lớn, và ông thợ muốn chắc chắn rồi mới ký. Họ bèn đếm lại theo cách khác. Trong một lối dài mười mét có chín vạch chia mét. Tại mỗi vạch, hoặc có mạch nối giữa hai viên đá, hoặc không có, và ở vạch nào cũng được chọn tùy ý. Vậy mỗi vạch có mạch trong đúng một nửa số lối. Trung bình mỗi lối có $\frac92$ mạch, và số viên đá hơn số mạch một đơn vị. Vậy trung bình mỗi lối có $5\frac12$ viên. Có $2^9=512$ lối, và $512\cdot5\frac12=2816$.
 
-Cậu vẫn chưa đứng lên. Cậu đang nghĩ đến bà thư ký cột. Bà là người cẩn thận nhất thành phố, thế mà hôm qua trên tờ giấy của bà có hai chữ số đổi chỗ cho nhau, và mọi dòng bên dưới đều sai. Đêm qua cậu nằm mơ thấy chuyện ấy. Trong mơ cậu lên khỏi hầm lần cuối cùng, keo đã đổ rồi, và thiếu mất một viên đá.
+![Hình 5. Bốn lối dài ba mét. Tại mỗi vạch trong hai vạch ở giữa, có hai trong bốn lối có mạch.](figs/05-vi.svg)
 
-"Cháu muốn có một dòng để kiểm lại," cậu nói. "Như hôm qua ấy."
+Đến thứ bảy thì bãi cỏ kín đá. Bà khách đi xem hết 512 lối, tháo kính ra, rồi đặt mua sỏi.
 
-## Cái mẹo không chạy
+## Con đường đã đi
 
-"Muốn dùng mẹo hôm qua thì mỗi số phải từ những số đứng trước mà ra," Alice nói. "Chỉ đá thôi. Đằng này lúc nào cũng phải cần đến cả số lối đi."
+![Hình 6. Từ một bà khách đến dãy thứ hai.](figs/06-vi.svg)
 
-Cô nhìn cái bảng một lúc rồi gạch một nét nhỏ dưới từng cặp số cạnh nhau. "Hai lần 3 là 6, mà đây là 8, vậy thừa 2. Hai lần 8 là 16, thừa 4. Hai lần 20 là 40, thừa 8. Phần thừa là số lối đi, và nó cứ gấp đôi." Cô ngẩng lên. "Vậy phần thừa bây giờ bằng hai lần phần thừa lúc trước. Em chẳng cần số lối đi nữa!"
+::: {.verse}
+**Dãy số đi trốn**
 
-Cô viết ra. Bên trái là phần thừa bây giờ, bên phải là hai lần phần thừa trước đó một bước.
-
-$$s_n - 2s_{n-1} = 2\,(s_{n-1} - 2s_{n-2})$$
-
-"Thế là bốn lần số trước, trừ bốn lần số trước nữa," Oliver nói. "Bốn lần 8 trừ bốn lần 3 là 20. Đúng rồi!"
-
-$$s_n = 4s_{n-1} - 4s_{n-2}$$
-
-Giờ thì giống hệt hôm thứ Hai. Oliver nằm ra sàn và đoán một lũy thừa. Số ấy nhân với chính nó phải bằng bốn lần nó, trừ bốn. "Hai," cậu nói ngay. "Bốn bằng tám trừ bốn. Còn số kia?"
-
-Họ đi tìm số kia. Một thì được 0, mà đáng lẽ phải là 1. Ba thì được 8, mà đáng lẽ phải là 9. Bốn thì được 12, mà đáng lẽ phải là 16. Âm một thì được âm 8. Alice thử lệch khỏi số hai một tí về bên này, rồi một tí về bên kia, và lần nào cũng thiếu một chút.
-
-"Số kia cũng là hai," Oliver nói.
-
-"Thế là cháu có một số để dành," ông Edmund nói. "Thế thì tốt."
-
-Nhưng chẳng tốt gì. Oliver đem trộn. Cậu lấy ba lần dãy gấp đôi và năm lần dãy gấp đôi kia, và được tám lần dãy gấp đôi. Lấy kiểu gì thì số nào cũng gấp hai số đứng trước. Mà đá thì bắt đầu bằng 1 và 3. Và 3 không phải là hai lần 1.
-
-"Hôm thứ Hai mình phải làm đúng hai số và có hai dãy để làm," Alice nói. "Giờ mình có hai số mà chỉ có một dãy."
-
-Nồi keo kêu lụp bụp. Ông Edmund vặn nhỏ lửa.
-
-## Còn thiếu cái gì
-
-Oliver cứ nằm trên sàn. Khi chỉ có mỗi một cái thước, cậu nghĩ, thì ít ra mình cũng áp được nó vào và xem nó vênh ở đâu. Cậu viết số đá thành một hàng, viết dãy gấp đôi ở dưới, rồi đem chia, mỗi số cho số ở ngay dưới nó.
-
-| số bước | 1 | 2 | 3 | 4 | 5 | 6 |
-| --- | --- | --- | --- | --- | --- | --- |
-| viên đá | 1 | 3 | 8 | 20 | 48 | 112 |
-| gấp đôi | 2 | 4 | 8 | 16 | 32 | 64 |
-| chia ra | ½ | ¾ | 1 | 1¼ | 1½ | 1¾ |
-
-Bạn có thấy không? Hãy đọc to hàng cuối trước khi xem tiếp, và nói xem số sau là số nào.
-
-"Một nửa, ba phần tư, một," Oliver đọc. "Một và một phần tư. Một rưỡi." Cậu dừng lại, rồi đọc lại từ đầu. "Hai phần tư. *Ba* phần tư. Bốn phần tư, năm, sáu, bảy!" Cậu ngồi bật dậy nhanh đến mức Euclid bỏ ra khỏi phòng. "Không phải lần nào cũng gấp lên bấy nhiêu. Mỗi lần nó thêm một phần tư! Nó *đếm*!"
-
-"Cái gì đếm?" ông Edmund hỏi.
-
-"Dãy thứ hai ạ! Cháu cứ tưởng nó cũng phải là một lũy thừa. Nhưng nó vẫn là dãy gấp đôi, chỉ có điều bên cạnh có người đang đếm. Một lần 2, hai lần 4, ba lần 8, bốn lần 16." Cậu viết ra và hỏi nó đúng câu đã hỏi hôm thứ Hai. Mày có biết quy tắc không? "2, 8, 24, 64. Bốn lần 8 trừ bốn lần 2 là 24. Bốn lần 24 trừ bốn lần 8 là 64." Mặt cậu tái đi. "Nó biết. Nó ở đấy suốt từ đầu, ngay sau lưng dãy kia."
-
-![Hình 2. Số đá chia cho dãy gấp đôi. Mỗi bước thêm một phần tư, nên các điểm nằm trên một đường thẳng.](figs/3-quarters.svg)
-
-Thế là lại có hai dãy, và lần này khác nhau thật. Trộn thì dễ, vì Oliver đọc được ngay trên bảng: một phần tư dãy gấp đôi, và một phần tư dãy biết đếm.
-
-$$s_n = \frac{n+1}{4} \cdot 2^n$$
-
-"Sáu bước," Alice nói. "Bảy phần tư của 64. Tức là bảy lần mười sáu."
-
-"Một trăm mười hai," Oliver nói.
-
-Đến lúc ấy cậu mới cầm giỏ và đi.
-
-Cái giỏ chứa được mười sáu viên, nên phải đi bảy lượt. Điều đó cũng có sẵn trong công thức, ai muốn thì thấy. Alice đứng ở cầu thang và đếm, và vì đếm thì chán nên cô đếm thành vần, cứ mười bậc một câu. Sáu lượt đầu, lên đến nơi là Oliver ăn một quả óc chó. Lượt thứ bảy thì Alice tự đi. Vậy là còn lại một quả, như mọi ngày.
-
-::: verse
-| Một hai, rồi lại hai tư,
-| ba lần tám nữa, từ từ mà lên.
-| Anh em sinh đôi cùng tên,
-| một người biết đếm, một bên thì không.
-
-*Alice đọc bài này ở cầu thang xuống hầm, cả lúc xuống lẫn lúc lên, cho đến khi ông Edmund cũng thuộc.*
+| Một mình dãy cũ loay hoay,
+| Số đầu đã trúng, số này lệch đi.
+| Đem chia, lại thấy lạ kỳ:
+| Phần tư thêm mãi, chẳng khi nào ngừng.
+| Dãy hai đã thấy, xin đừng
+| Đem ra dùng ẩu, coi chừng nghiệm đơn.
 :::
 
-Rồi ông Edmund đổ keo, và cả bốn bàn tay cùng làm thật nhanh. Đến trưa thì tấm bảng đã treo trong cửa sổ: ba mươi hai lối đi, một trăm mười hai viên đá, không có cái lỗ nào. Ông Edmund lau tay.
-
-"Sáu mươi!" ông nói. "Ai bảo sáu mươi ấy nhỉ?"
-
-![Hình 3. Tấm bảng mẫu. Mọi lối đi dài sáu bước, 32 lối với 112 viên đá. Gần như viên nào cũng do Oliver mang lên.](figs/3-board.svg)
+Alice còn băn khoăn một điều. Trong quy tắc đầu tiên của hôm nay, mỗi lần đều có một phần được cộng thêm, và nhờ phần ấy cứ gấp đôi nên mới có mẹo làm cho mất đi. Nếu mỗi ngày lại thêm một thứ mới, mà thứ ấy không chịu biến đi, thì làm thế nào?
 
 ## Bí mật toán học
 
-Quy tắc $s_n = 4s_{n-1} - 4s_{n-2}$ có phương trình $r^2 = 4r - 4$, tức là $(r-2)^2 = 0$. Hai nghiệm đã nhập làm một, gọi là **nghiệm kép**. Khi ấy $2^n$ theo đúng quy tắc, và dãy này cũng vậy:
+> Nếu đa thức đặc trưng của $a_n=p\,a_{n-1}+q\,a_{n-2}$, với $q\neq0$, chỉ có một nghiệm $r$ thì $x^2-p\,x-q=(x-r)^2$, và $r$ được gọi là **nghiệm kép**. Riêng các lũy thừa $r^n$ thì chưa đủ. Dãy thứ hai là $n\,r^n$, và mọi dãy theo đúng quy tắc đều có dạng
+>
+> $$a_n=b\,r^n+c\,n\,r^n=(b+c\,n)\,r^n.$$
+>
+> Hai số đầu của dãy quyết định $b$ và $c$. Với nghiệm không phải nghiệm kép thì $n\,r^n$ không theo đúng quy tắc.
+>
+> Nếu cùng một nghiệm xuất hiện ba lần thì thêm dãy thứ ba là $n^2r^n$, và cứ thế. Gọi chung là **nghiệm bội**. Riêng phần cuối này ta tạm tin, chưa chứng minh.
 
-$$n \cdot 2^n.$$
+Hãy đọc $(b+c\,n)\,r^n$ là "một lũy thừa mà số phần thay đổi đều đặn, mỗi chỗ thêm cùng một lượng". Với nghiệm kép thì $r^2=pr+q$ và $2r=p$, từ đó có thể thử lại dãy $n\,r^n$ như trong truyện.
 
-Ta kiểm được ngay. Quy tắc đòi $4(n-1)2^{n-1} - 4(n-2)2^{n-2}$, và số này bằng $2^n \bigl(2(n-1) - (n-2)\bigr) = n \cdot 2^n$. Vậy mọi dãy theo quy tắc đều có dạng $(b_1 + b_2 n)\, 2^n$. Hai số đầu 1 và 3 cho ta $b_1 = b_2 = \frac{1}{4}$, và
+## Sổ tay của Alice
 
-$$s_n = (n+1)\, 2^{n-2} \quad (n \ge 1).$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Mẹ và con | Thêm viên mới, hoặc viên cuối dài hơn | Tìm quy tắc mà không sót lối nào |
+| Nghiệm kép | Hai chìa khóa giũa theo nhau | Lời nhắc: chỉ có một số phần |
+| Chia cho lũy thừa | Cầu thang, mỗi bậc một phần tư | Thấy được mình còn thiếu gì |
+| Dãy $n\,r^n$ | Hai nghiệm nhích lại gần nhau | Dãy thứ hai khi có nghiệm kép |
+| Đếm theo hai cách | Mỗi vạch có mạch hoặc không | Để chắc chắn trước khi ký |
 
-Số $n$ ấy ở đâu ra? Hãy lấy hai nghiệm chỉ là hàng xóm của nhau, 2 và $2 + h$. Khi ấy cách trộn hai lũy thừa này
+## Thử nghĩ xem
 
-$$\frac{(2+h)^n - 2^n}{h}$$
+1. Một dãy bắt đầu với 3 và 18, có quy tắc $a_n=6a_{n-1}-9a_{n-2}$. Hãy tìm công thức và thử lại ở chỗ thứ ba.
+2. Những dãy theo quy tắc $a_n=2a_{n-1}-a_{n-2}$ trông như thế nào? Hãy thử bắt đầu với 5, 8.
+3. Quy tắc $a_n=6a_{n-1}-12a_{n-2}+8a_{n-3}$ ứng với $(x-2)^3$. Hãy thử dãy $n^2\,2^n$, tức là $2,16,72,256$, ở chỗ thứ tư. Công thức cho quy tắc này có mấy số phần?
 
-theo đúng quy tắc của hai nghiệm đó. Cho $h$ nhỏ dần, nhỏ dần, thì hai lũy thừa càng lúc càng giống nhau. Nhưng hiệu của chúng chia cho $h$ thì không mất đi. Nó tiến đến $n \cdot 2^{n-1}$. Đó là đạo hàm của $x^n$ tại $x = 2$. Khi hai người hàng xóm dọn về ở chung một nhà, ta vẫn còn giữ được hiệu của họ.
-
-Nếu một nghiệm có mặt ba lần thì $r^n$, $n r^n$ và $n^2 r^n$ đều theo đúng quy tắc, và cứ thế tiếp tục.
-
-::: {.play #two-neighbours}
-![](figs/play-still.svg)
-
-**Hai người hàng xóm.** Một nghiệm là 2, nghiệm kia lớn hơn một chút. Bạn thấy hiệu hai lũy thừa của chúng, chia cho khoảng cách. Hãy kéo nghiệm thứ hai lại gần. Khi hai nghiệm trùng nhau thì hàng số thành những số nguyên nào? Hãy đoán số ở cột cuối trước khi xem. *Trên giấy: tính 3 − 2, 9 − 4 và 27 − 8, rồi làm lại với các lũy thừa của 2,5 và chia cho một nửa. Các số đang đi về đâu?*
+::: {.answers}
+**Lời giải.** 1. Phương trình là $(r-3)^2=0$. Từ $3(b+c)=3$ và $9(b+2c)=18$ ta được $b=0$, $c=1$, nên $a_n=n\,3^n$. Số thứ ba là $3\cdot27=81$, còn quy tắc cho $108-27=81$. 2. Ở đây 1 là nghiệm kép, mà $1^n$ luôn bằng 1, nên $a_n=b+c\,n$. Đó là những dãy mà hai số liền nhau luôn cách nhau một khoảng như nhau. Bắt đầu với 5, 8 thì tiếp theo là 11, 14, 17, nên $a_n=2+3n$. 3. $6\cdot72-12\cdot16+8\cdot2=432-192+16=256$, đúng như phải thế. Có ba dãy là $2^n$, $n\,2^n$ và $n^2\,2^n$, nên có ba số phần, và cần ba số đầu.
 :::
 
-## Câu đố
+## Ghi chú lịch sử
 
-1. Một dãy bắt đầu bằng 2 và 3, rồi mỗi số bằng sáu lần số trước trừ chín lần số trước nữa. Hãy tính ba số tiếp theo, rồi tìm công thức. Bước nào là bước đặc biệt?
-2. Alice đứng bên kia đường nhìn tấm bảng đã xong, và bỗng cô thấy ra số 112 mà chẳng cần quy tắc nào. Trong một lối đi dài sáu bước có năm chỗ, chỗ nào cũng hoặc có khe hoặc không. Cô đã đếm thế nào?
-3. Trong một quy tắc, mỗi số bằng hai lần số trước trừ đi số trước nữa. Dãy bắt đầu bằng 5 và 8. Dãy ấy làm gì, và chuyện này liên quan gì đến nghiệm kép?
+**Nghiệm kép trong chiếc ô tô.** Ô tô đứng trên những chiếc lò xo. Qua một chỗ xóc, nếu chỉ có lò xo thì xe sẽ nhún lên nhún xuống rất lâu, vì thế người ta lắp thêm bộ giảm xóc để hãm bớt. Giảm xóc yếu quá thì xe vẫn nhún. Mạnh quá thì xe trở về chậm chạp, như lội trong mật ong. Ở giữa có một mức mà xe trở về vị trí cân bằng nhanh nhất mà không nhún. Kỹ sư gọi đó là tắt dần tới hạn. Phương trình của chuyển động cũng có hai nghiệm như các quy tắc của chúng ta, và đúng ở mức ấy thì hai nghiệm bằng nhau.
 
-::: answers
-**1.** 0, −27, −162. Phương trình là $(r-3)^2 = 0$, và công thức là $(2 - n)\,3^n$. Sau hai bước nó bằng không, và từ đó trở đi nó âm. **2.** Lối đi nào cũng có số viên đá nhiều hơn số khe một đơn vị. Ở mỗi chỗ trong năm chỗ, một nửa của 32 lối đi có khe, vậy có tất cả 5 · 16 = 80 khe. Cộng với 32 viên cuối thì được 112. **3.** Nó đi tiếp 11, 14, 17, lần nào cũng thêm 3: $5 + 3n$. Nghiệm kép là 1, và vì lũy thừa nào của 1 cũng là 1 nên chỉ còn lại việc đếm.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Theo công thức thì tấm bảng cho lối đi *không* bước nào có một phần tư viên đá. Ông Edmund không có bán phần tư viên. Quy tắc với 4 và 4 chỉ bắt đầu từ sau bước thứ nhất, vì lối đi không có đá thì không có viên cuối, nên nó chỉ có một con chứ không phải hai.
-
-Còn loại keo dính mãi mãi thì chưa ai tìm ra. Ông Edmund đã mua nó ba lần rồi.
-
-## Trên bến tàu
-
-Tối thứ Ba Alice sang hiệu giặt với một tấm khăn trải phải giặt vì dính keo. Con ngõ vắng tanh. Cái bao tải vẫn nằm trên lối đi, nhưng nó đã dài ra. Hôm Chủ nhật nó chỉ phủ một viên đá.
-
-Cô nhấc một góc lên.
-
-Bây giờ dưới đó có bảy viên đá, viên nào cũng ngắn, có ba màu. Cô đọc màu từ ngõ vào đến cửa, và vì tính cẩn thận, cô đọc ngược trở ra một lần nữa. Hai chiều giống hệt nhau.
-
-"Đừng nói với ai đấy," ông Edmund nói sau lưng cô. Ông cầm một cây đèn và đúng một viên đá cho ngày mai, viên ấy màu xanh lam. "Mỗi ngày tôi lát lại cả lối đi ấy một lần nữa, ở phía bên kia. Còn ở giữa thì đặt một viên mới. Chỉ một viên thôi!" Ông nhìn khoảng sân dài và tối. "Cũng hơi chậm," ông nói. "Nhưng sẽ chẳng ai nhầm nó với lối nào khác được."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Đang làm việc hôm nay · Chiếc xe đứng yên ngay**
-
-Khi ô tô đi qua chỗ xóc, lò xo của nó cứ muốn nhún lên nhún xuống mãi. Bộ giảm xóc hãm chúng lại. Hãm ít quá thì xe còn nhún tiếp. Hãm nhiều quá thì xe bò về chỗ cũ rất chậm. Ở giữa có đúng một mức vừa phải, và khi ấy xe đứng yên nhanh nhất có thể mà không nhún chút nào. Các kỹ sư gọi đó là tắt dần tới hạn. Phương trình của cái lò xo có hãm có hai nghiệm, và mức tới hạn chính là lúc hai nghiệm trùng nhau. Vì thế trong chuyển động có một lũy thừa, và cũng lũy thừa ấy nhân thêm với thời gian.
-
-*Nguồn: OpenStax, "University Physics", tập 1, mục 15.5, Damped Oscillations.*
-:::
-
-::: card
-**Đọc thêm · Cuốn sách có sinh viên ngồi ở lề**
-
-Cuốn *Concrete Mathematics* của Ronald Graham, Donald Knuth và Oren Patashnik mở đầu bằng một chương về các bài toán truy hồi. Sách ra đời từ một môn học ở Stanford. Các tác giả hỏi ý kiến thật của những sinh viên đầu tiên rồi in ngay ở lề, bên cạnh công thức, như chữ viết trên tường. Có câu nhắc người đọc coi chừng một cái bẫy, có câu vọng lên từ dãy bàn cuối. Lời nói đầu bảo rằng có câu dương, có câu âm, và có câu bằng không. "Sinh viên bao giờ cũng biết rõ hơn thầy", lời nói đầu viết. Còn ai là người đầu tiên tìm ra một lỗi trong sách thì được hứa trả 2,56 đô la.
-
-*Nguồn: R. L. Graham, D. E. Knuth và O. Patashnik, "Concrete Mathematics", ấn bản thứ hai, 1994, lời nói đầu.*
-:::
-
-::: links
-**Truyện sau:** 6.4, *Mỗi ngày thêm một viên*, trong đó có một thứ làm xong sớm mất một ngày.
-
-**Quay lại:** 6.2, *Đoán một lũy thừa*, nơi có cái mẹo hôm nay không chạy. Và 1.4, *Vào hay ra, hỏi từng cái đinh*, nơi người ta đếm bằng cách hỏi có hay không ở từng chỗ.
-
-**Bưu thiếp từ ga N4** (Phương trình vi phân): *"Oliver thân mến, cửa của chúng tôi cánh nào cũng có hai con số, và cánh nào cũng đóng tốt. Có một cánh thì hai số trùng nhau. Đó là cánh tốt nhất, và chẳng ai nghe thấy nó đóng. Edmund & Sons, chi nhánh Cửa Êm."*
-
-**Trong Math3 Handbook:** D1, mục 6.3, định lý `thm:repeated-roots-solution`, với các ví dụ `ex:rec-double-root` và `ex:rec-polynomial-solutions`.
-:::
+*Nguồn: OpenStax, University Physics Volume 1, Mục 15.5, Damped Oscillations.*

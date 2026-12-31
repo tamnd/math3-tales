@@ -1,48 +1,57 @@
-"""The numbers of D1 6.3, worked out again."""
-from fractions import Fraction as F
+"""The numbers of D1 6.3: all paths with stones of any length, all their stones, and the double root 2."""
+from fractions import Fraction
 
 
-def paths(n):
-    """All paths of n steps with stones of any whole length."""
-    return [()] if n == 0 else [(k, *p) for k in range(1, n+1) for p in paths(n-k)]
+def boards(n):
+    """All paths of n metres with stones of 1, 2, 3, ... metres, in the order of the last stone."""
+    if n == 0:
+        return [()]
+    return [w + (last,) for last in range(1, n + 1) for w in boards(n - last)]
 
 
-boards = [paths(n) for n in range(7)]
-stones = [sum(map(len, b)) for b in boards]
-assert [len(b) for b in boards[1:]] == [1, 2, 4, 8, 16, 32]
-assert stones[1:] == [1, 3, 8, 20, 48, 112]
+def children(path):
+    """The two paths of one metre more: a new stone of one metre, or the last stone one metre longer."""
+    return [path + (1,), path[:-1] + (path[-1] + 1,)]
 
-# Two children for each path, and each path is the child of one mother
-for n in range(1, 6):
-    kids = [(*p, 1) for p in boards[n]]+[(*p[:-1], p[-1]+1) for p in boards[n]]
-    assert sorted(kids) == sorted(boards[n+1]) and len(set(kids)) == len(kids)
-    assert stones[n+1] == 2*stones[n]+len(boards[n])
 
-# The rule, the one guess and the twin that counts
-s = stones[:]
-assert all(s[n]-2*s[n-1] == 2*(s[n-1]-2*s[n-2]) and s[n] == 4*s[n-1]-4*s[n-2] for n in range(3, 7))
-assert [r for r in range(-30, 31) if r*r == 4*r-4] == [2] and [4*r-4 for r in (1, 3, 4, -1)] == [0, 8, 12, -8]
-assert all(4*r-4 < r*r for r in range(-30, 31) if r != 2)
-twin = [n*2**n for n in range(9)]
-assert twin[1:5] == [2, 8, 24, 64] and all(twin[n] == 4*twin[n-1]-4*twin[n-2] for n in range(2, 9))
-assert [F(s[n], 2**n) for n in range(1, 7)] == [F(k, 4) for k in range(2, 8)]
-assert all(F(s[n]) == F(n+1, 4)*2**n for n in range(1, 7)) and F(1, 4)*2**0 == F(1, 4)
-assert 7*16 == 112 == 7*F(64, 4)
+S = [None, 1, 3]                       # S[n]: the stones in all paths of n metres together
+while len(S) < 13:
+    S.append(4 * S[-1] - 4 * S[-2])
+SHARES = [None] + [Fraction(S[n], 2**n) for n in range(1, 13)]
 
-# Puzzles
-a = [2, 3]
-while len(a) < 9: a.append(6*a[-1]-9*a[-2])
-assert a[2:5] == [0, -27, -162] and all(v == (2-n)*3**n for n, v in enumerate(a))
-assert sum(len(p)-1 for p in boards[6]) == 80 == 5*16 and 80+32 == 112
-b = [5, 8]
-while len(b) < 9: b.append(2*b[-1]-b[-2])
-assert b[2:5] == [11, 14, 17] and all(v == 5+3*n for n, v in enumerate(b))
 
-# The play: two neighbours
-for h in (F(1), F(1, 2), F(1, 4), F(1, 10), F(1, 100)):
-    row = [((2+h)**n-2**n)/h for n in range(7)]
-    assert all(row[n] == (4+h)*row[n-1]-2*(2+h)*row[n-2] for n in range(2, 7))
-assert [3**n-2**n for n in (1, 2, 3)] == [1, 5, 19]
-assert [round(float(x), 2) for x in row[1:]] == [1, 4.01, 12.06, 32.24, 80.8, 194.42]
-assert [n*2**(n-1) for n in range(1, 7)] == [1, 4, 12, 32, 80, 192]
-print('ok')
+def near(n):
+    """Two roots close together, 2 and 2.1: the difference of the powers, divided by the distance."""
+    return (Fraction(21, 10)**n - 2**n) / Fraction(1, 10)
+
+
+if __name__ == '__main__':
+    assert S[1:7] == [1, 3, 8, 20, 48, 112] and S[10] == 2816 == 11 * 2**8
+    for n in range(1, 11):
+        all_paths = boards(n)
+        assert len(set(all_paths)) == len(all_paths) == 2**(n - 1) and sum(map(len, all_paths)) == S[n]
+        assert Fraction(S[n], 2**(n - 1)) == Fraction(n + 1, 2) and S[n] * 4 == (n + 1) * 2**n
+        if n < 10:
+            made = [c for p in all_paths for c in children(p)]
+            assert sorted(made) == sorted(boards(n + 1)) and S[n + 1] == 2 * S[n] + 2**(n - 1)
+    assert [str(x) for x in SHARES[1:7]] == ['1/2', '3/4', '1', '5/4', '3/2', '7/4']
+    # One amount of 2**n cannot give 1 and 3.
+    assert Fraction(1, 2) != Fraction(3, 4) and 4 * Fraction(1, 2) == 2
+    # n * 2**n keeps the rule of the double root, and not the rule of 6.2.
+    row = [n * 2**n for n in range(1, 9)]
+    assert row[:4] == [2, 8, 24, 64] and all(row[i] == 4 * row[i - 1] - 4 * row[i - 2] for i in range(2, 8))
+    assert row[2] == 24 and row[1] + 2 * row[0] == 12
+    assert [float(near(n)) for n in range(1, 5)] == [1, 4.1, 12.61, 34.481] and [n * 2**(n - 1) for n in range(1, 5)] == [1, 4, 12, 32]
+    assert Fraction(1, 4) * (1 + 1) * 2 == 1 and Fraction(1, 4) * 3 * 4 == 3
+    # Puzzles: 6a - 9b from 3 and 18; root 1 twice; root 2 three times.
+    three = [3, 18]
+    while len(three) < 8:
+        three.append(6 * three[-1] - 9 * three[-2])
+    assert three[:3] == [3, 18, 81] and three == [n * 3**n for n in range(1, 9)]
+    steps = [5, 8]
+    while len(steps) < 6:
+        steps.append(2 * steps[-1] - steps[-2])
+    assert steps == [5, 8, 11, 14, 17, 20]
+    square = [n * n * 2**n for n in range(1, 10)]
+    assert all(square[i] == 6 * square[i - 1] - 12 * square[i - 2] + 8 * square[i - 3] for i in range(3, 9))
+    print('6.3: all numbers are right')
