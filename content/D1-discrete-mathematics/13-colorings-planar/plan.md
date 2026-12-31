@@ -53,6 +53,6 @@ The way to the main result goes from the count in 13.5 to the three houses in 13
 | 13.8 | A colour is a group of pairs that do not touch, so a day of races is a colour | A tournament is about strength | Eight teams, twenty-eight races |
 | 13.8 | A turning polygon gives a plan with n − 1 days for an even number of teams | One finds a plan by trying | Seven cups on the edge of a cake plate and the teapot in the middle |
 | 13.8 | With an odd number of teams one team rests each day, and n days are necessary | An odd number of teams needs fewer days | Five teams, ten races, two each day |
-| 13.8 | If the map has two sides, Δ colours are enough | The extra colour is always possible | Houses and wells again, on trust |
+| 13.8 | If two colours are enough for the islands, Δ colours are enough for the bridges | The extra colour is always possible | Houses and wells again, on trust |
 
 The workshop has three experiments. The first is a play: the reader chooses an order of the islands in which the first free bucket opens four buckets, although two are enough. The second is a line that comes back to its start: its patches need two paints, and there are two more patches than crossings. The third builds the five regular solids from peas and toothpicks and paints the peas. The rule of 13.5 shows that there is no sixth solid.

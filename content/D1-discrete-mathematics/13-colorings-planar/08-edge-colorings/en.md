@@ -5,11 +5,11 @@ quote: "I know every bridge in this town with my feet. The lighthouse stairs I k
 by: "The postman"
 ---
 
-The fog had stayed for three days. On the second evening the postman stood at the painter's door with a bag full of letters and one wet slipper, and he had a proposal. If the bridges had colours, one could tell him the way to the lighthouse in four words: red, blue, red, white. He would not have to see any island. He would only have to see what is in front of his nose.
+The fog had stayed for three days. In the evening the postman stood at the painter's door with a bag full of letters and one wet slipper, and he had a proposal. If the bridges had colours, one could tell him the way to the lighthouse in four words: red, blue, red, white. He would not have to see any island. He would only have to see what is in front of his nose.
 
 This works only if there is never any doubt. If two red bridges begin on an island, "red" is no help there. So two bridges that meet on an island must have different colours. Two bridges that do not meet may well look the same.
 
-On the market island seven bridges begin, more than anywhere else, so the painter needs seven colours for these alone. The woman from the paint shop sold him the violet bucket after all, at the full price, and a green one with it. But the town has many more bridges and many more islands. Are seven buckets enough for all of them, or will he stand in the fog on some bridge and need an eighth?
+The way to the lighthouse goes over the outer islands, which are on none of our maps so far. Between them stand rocks in the water, and each bridge out there goes from an island to a rock. On the island with the fish market seven bridges begin, more than anywhere else out there, so the painter needs seven colours for these alone. The woman from the paint shop sold him the violet bucket after all, at the full price, and a green one with it. But there are many more islands and many more bridges. Are seven buckets enough for all of them, or will he need an eighth?
 
 ![Figure 1. Fog on an island. The postman wants to take the red bridge, and there is only one.](figs/01-en.svg)
 
@@ -32,11 +32,11 @@ In the first line all bridges meet on the market, and so no two may be alike. In
 
 If the island with the most bridges has $\Delta$ of them, one needs at least $\Delta$ buckets. That is one half of the answer. The ring of three shows that $\Delta$ is not always enough. There each island has two bridges, but each bridge touches both of the others, and so one needs three.
 
-And how many are enough in any case? Oliver knows his rule from 13.2, the first free bucket. A bridge has two ends. At each end there are at most $\Delta-1$ other bridges, so at most $2\Delta-2$ buckets are blocked, and $2\Delta-1$ are always enough. For the market town that makes $13$. "Thirteen!" said the painter, and sat down on the seventh bucket.
+And how many are enough in any case? Oliver knows his rule from 13.2, the first free bucket. A bridge has two ends. At each end there are at most $\Delta-1$ other bridges, so at most $2\Delta-2$ buckets are blocked, and $2\Delta-1$ are always enough. For the outer islands that makes $13$. "Thirteen!" said the painter, and sat down on the seventh bucket.
 
-It is much better than that. In 1964 Vadim Vizing proved that **one never needs more than $\Delta+1$ buckets**, if there is at most one bridge between two islands. We take this on trust. So the town needs seven or eight, and only one bucket is still in doubt.
+Far fewer are enough. In 1964 Vadim Vizing proved that **one never needs more than $\Delta+1$ buckets**, if there is at most one bridge between two islands. We take this on trust. So the outer islands need seven or eight, and only one bucket is still in doubt.
 
-There is good news for this town too. Its islands can be painted with two colours, red and white, so that each bridge goes from a red one to a white one. For such maps Dénes Kőnig proved in 1916 that $\Delta$ buckets are enough. This too we take on trust, but one can see it on the meadow. Paint the nine paths from the houses to the wells like this:
+There is good news for the outer islands too. Each bridge there goes from an island to a rock. If one paints all islands red and all rocks white, each bridge has a red end and a white end. So two colours are enough there for islands and rocks. For such maps Dénes Kőnig proved in 1916 that $\Delta$ buckets are enough. This too we take on trust, but one can see it on the meadow. Paint the nine paths from the houses to the wells like this:
 
 | | Well 1 | Well 2 | Well 3 |
 |---|---|---|---|
@@ -44,7 +44,7 @@ There is good news for this town too. Its islands can be painted with two colour
 | House C | white | blue | red |
 | House E | blue | red | white |
 
-In each line and in each column each colour comes once, so three buckets are enough for paths that meet in threes. The town with the market needs exactly seven. The postman went home happy, in both slippers.
+In each row and in each column each colour comes once. So at each house and at each well three paths with three colours meet, and three buckets are enough. The outer islands need exactly seven. The postman went home happy.
 
 ## Eight teams and one week
 
@@ -66,7 +66,7 @@ There were eight races left for two days, and four fit into each day. It looked 
 
 ![Figure 3. What Oliver has left after five days, a ring of three and a ring of five. Two colours do not do for an odd ring.](figs/03-en.svg)
 
-Professor Abel looked at the drawing and asked only, "Which of the first five days would you like to have back?" There was no way to see that. The mistake was in the plan as a whole.
+Professor Abel looked at the drawing and asked only, "Which of the first five days would you like to have back?" One could not say. No single day was wrong. But the eight races that were left form two rings, and in a ring the sixth and the seventh day have to take turns. As with two paints in 13.3, that does not come out in an odd ring. Whether such rings are left at the end depends on all five days together, and Oliver had not looked at that.
 
 ## The cake plate
 
@@ -86,7 +86,9 @@ Then she turned the plate by one place. The strips stay where they are, and the 
 
 ![Figure 4. The cake plate on the first and on the second day. The pairs across the plate stay in place, and the cups move by one place.](figs/04-en.svg)
 
-Each day each team rows once, that can be seen from the strips. But does each pair meet? The teapot meets each cup, because each cup stands at the top once. For two cups count the steps from one to the other around the edge, the shorter way. There are $1$, $2$ or $3$ steps, and for each number there are seven pairs. Now look at the three strips. From 2 to 7 there are two steps, from 3 to 6 three, and from 4 to 5 one. So each distance has exactly one strip. When the plate turns, the distances do not change, and in seven days each strip passes over all seven pairs of its distance. These are $3\cdot7=21$ races, and with the seven of the teapot there are $28$.
+Each day each team rows once, that can be seen from the strips. But does each pair meet? The teapot meets each cup, because each cup stands at the top once. For two cups count the steps from one to the other around the edge, the shorter way. There are $1$, $2$ or $3$ steps. For each of these numbers there are seven pairs, one for each cup from which one starts to count clockwise. Now look at the three strips on the first day. From 7 to 2 there are two steps, from 3 to 6 three, and from 4 to 5 one. So each distance has exactly one strip.
+
+Take the strip with two steps. On the first day 7 and 2 lie on it, on the second day 1 and 3, on the third 2 and 4. Each day both cups are the next ones. The old pair comes back only when the plate has turned all the way round, after seven days. Until then seven different pairs have been there, and there are only seven with two steps. So each of them came exactly once. It is the same for the other two strips. These are $3\cdot7=21$ races, and with the seven of the teapot there are $28$.
 
 The number of cups on the edge only has to be odd. So the plate works for each even number $n$ of teams, and it needs $n-1$ days.
 
@@ -99,7 +101,7 @@ The number of cups on the edge only has to be odd. So the plate works for each e
 | The others have partners across, nice and straight.
 |
 | Then turn it one place, and the pairs are all new.
-| In seven short days every pair has its due.
+| Seven days, and the whole of the racing is through.
 | No race has been doubled and none is forgot,
 | And still there is some of the tea in the pot.
 :::
@@ -130,18 +132,18 @@ On Sunday the last race was over, the fog was gone, and the painter washed his b
 >
 > $$\Delta\le\chi'(G)\le\Delta+1$$
 >
-> **Theorem of Kőnig (on trust):** if $G$ has two sides, then $\chi'(G)=\Delta$.
+> **Theorem of Kőnig (on trust):** if $G$ is bipartite, which means that two colours are enough for its dots (13.3), then $\chi'(G)=\Delta$.
 >
 > **Each against each:** for even $n$ we have $\chi'(K_n)=n-1$, by the turning plate. For odd $n\ge3$ we have $\chi'(K_n)=n$, because one day has at most $\tfrac{n-1}2$ of the $\tfrac{n(n-1)}2$ races.
 
-For the plate with even $n$, the strips have the lengths $2,4,6,\dots,n-2$ if one always goes over the top. The edge has $n-1$ places, an odd number. If a length is more than half of that, the way around the other side is shorter, and it is odd. So each distance from $1$ to $\tfrac{n-2}2$ comes exactly once.
+Why does each distance have exactly one strip, also for other even $n$? Take $n=8$ and count the steps over the top. The three strips have $2$, $4$ and $6$. But the edge has $7$ places, so the other way round $4$ becomes $3$, and $6$ becomes $1$. The shorter ways are $2$, $3$ and $1$. In general the steps over the top are $2,4,6,\dots,n-2$, all even, on an edge with $n-1$ places. Where the other way is shorter, its number of steps is odd, because $n-1$ is odd. So no distance comes twice, and each one from $1$ to $\tfrac{n-2}2$ comes once.
 
 ## Alice's notebook
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
-| Paint bridges | A postman in the fog | Different colours wherever two meet |
-| At least $\Delta$ | Seven bridges on the market | A lower limit at a glance |
+| Paint bridges | A postman in the fog | Know each bridge by its colour where one stands |
+| At least $\Delta$ | Seven bridges at the fish market | A lower limit at a glance |
 | $\Delta$ or $\Delta+1$ | One bucket in doubt | Know the answer almost before one paints |
 | A colour is a day | Boats that do not touch | Make plans for races, games and talks |
 | Turn instead of trying | The cake plate | Each pair once, no day lost |
@@ -150,7 +152,7 @@ For the plate with even $n$, the strips have the lengths $2,4,6,\dots,n-2$ if on
 ## Think about it
 
 1. Make a plan with the plate for four teams, three cups and a teapot. How many days does it take?
-2. Suppose that the town has another island with nine bridges, none has more, and all islands can still be painted red and white. How many buckets do the bridges need now?
+2. Suppose that there is another outer island with nine bridges, that none has more, and that each bridge still goes from an island to a rock. How many buckets do the bridges need now?
 3. Nine teams, each against each, each team at most once a day. How many races are there, and how many days does one need?
 
 ::: {.answers}

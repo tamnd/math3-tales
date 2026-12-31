@@ -75,6 +75,9 @@ if __name__ == '__main__':
         print(r, d)
     steps = [sorted(min((a - b) % 7, (b - a) % 7) for a, b in d[1:]) for d in wheel(8)]
     assert steps == [[1, 2, 3]] * 7
+    assert [d[1] for d in wheel(8)][:3] == [(2, 7), (3, 1), (4, 2)]
+    for n in (6, 8, 10, 12):
+        assert sorted(min(k, n - 1 - k) for k in range(2, n - 1, 2)) == list(range(1, n // 2))
     five = list(combinations(range(5), 2))
     assert len(five) == 10 and 5 // 2 == 2 and fewest(five) == 5
     print([d[1:] + [d[0][1]] for d in wheel(6)])

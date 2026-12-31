@@ -8,20 +8,20 @@ from sums import DARK, FILL, FOUR, LEFT, LETTER, chart, painter, spot, wheel
 SAND, STRIP, GLASS = '#e9dfc4', '#e6c98f', '#eaf3f7'
 TEXT = {
     'en': dict(
-        light='lighthouse', islands='islands painted', bridges='bridges painted', first='sixth day', second='seventh day', day='Day', rest='rests: ', pot='teapot',
-        road=[('Fog', 'one red bridge at most'), ('At least Δ', 'seven at the market'), ('Δ or Δ + 1', 'one bucket in doubt'), ('A colour is a day', '28 races, 4 a day'), ('Turn the plate', 'seven days'), ('Odd number', 'one team rests')],
+        light='lighthouse', islands='islands painted', bridges='bridges painted', six='day 6', seven='day 7', stay='the strips stay, the cups move on', day='Day', rest='rests: ', pot='teapot',
+        road=[('Fog', 'one red bridge at most'), ('At least Δ', 'seven at the fish market'), ('Δ or Δ + 1', 'one bucket in doubt'), ('A colour is a day', '28 races, 4 a day'), ('Turn the plate', 'seven days'), ('Odd number', 'one team rests')],
         titles=['An island in the fog with a red, a white and a blue bridge. The postman with his bag stands on the island, the painter stands behind him, the lighthouse is only a shadow',
                 'Four islands, all joined, drawn twice. On the left the islands have four colours. On the right the six bridges have three colours, two bridges each',
-                'A ring of the teams 1, 2, 3 and a ring of the teams 4 to 8. The lines carry VI or VII by turns, and in each ring one line has a question mark',
+                'A ring of the teams 1, 2, 3 and a ring of the teams 4 to 8. The lines carry day 6 or day 7 by turns, and in each ring one line has a question mark',
                 'Two plates with seven cups on the edge and a teapot in the middle. On the first day cup 1 is at the top, on the second day cup 2. The four strips lie the same way both times',
                 'Five small rings with five teams. Each time another team is at the top and rests, and two strips join the others',
                 'Six boxes: fog, at least delta, delta or delta plus one, a colour is a day, turn the plate, odd number']),
     'vi': dict(
-        light='hải đăng', islands='sơn đảo', bridges='sơn cầu', first='ngày thứ sáu', second='ngày thứ bảy', day='Ngày', rest='nghỉ: ', pot='ấm trà',
-        road=[('Sương mù', 'nhiều nhất một cầu đỏ'), ('Ít nhất Δ', 'bảy cây ở chợ'), ('Δ hoặc Δ + 1', 'một thùng chưa chắc'), ('Mỗi màu một ngày', '28 cuộc, mỗi ngày 4'), ('Xoay cái đĩa', 'bảy ngày'), ('Số đội lẻ', 'một đội nghỉ')],
+        light='hải đăng', islands='sơn đảo', bridges='sơn cầu', six='ngày 6', seven='ngày 7', stay='dải giấy đứng yên, chén chuyển chỗ', day='Ngày', rest='nghỉ: ', pot='ấm trà',
+        road=[('Sương mù', 'nhiều nhất một cầu đỏ'), ('Ít nhất Δ', 'bảy cây ở chợ cá'), ('Δ hoặc Δ + 1', 'một thùng chưa chắc'), ('Mỗi màu một ngày', '28 cuộc, mỗi ngày 4'), ('Xoay cái đĩa', 'bảy ngày'), ('Số đội lẻ', 'một đội nghỉ')],
         titles=['Hòn đảo trong sương mù có một cầu đỏ, một cầu trắng và một cầu xanh. Ông đưa thư đeo túi đứng trên đảo, bác thợ sơn đứng sau, hải đăng chỉ là một cái bóng',
-                'Bốn đảo nối hết với nhau, vẽ hai lần. Bên trái các đảo có bốn màu. Bên phải sáu cây cầu có ba màu, mỗi màu hai cây',
-                'Một vòng gồm các đội 1, 2, 3 và một vòng gồm các đội từ 4 đến 8. Trên các đường lần lượt ghi VI hoặc VII, và mỗi vòng có một đường mang dấu hỏi',
+                'Bốn đảo đôi một nối với nhau, vẽ hai lần. Bên trái các đảo có bốn màu. Bên phải sáu cây cầu có ba màu, mỗi màu hai cây',
+                'Một vòng gồm các đội 1, 2, 3 và một vòng gồm các đội từ 4 đến 8. Trên các đường lần lượt ghi ngày 6 hoặc ngày 7, và mỗi vòng có một đường mang dấu hỏi',
                 'Hai cái đĩa có bảy chén trên mép và ấm trà ở giữa. Ngày thứ nhất chén 1 ở trên cùng, ngày thứ hai là chén 2. Bốn dải giấy cả hai lần đều nằm như nhau',
                 'Năm vòng nhỏ, mỗi vòng năm đội. Mỗi lần một đội khác ở trên cùng và được nghỉ, hai dải giấy nối các đội còn lại',
                 'Sáu ô: sương mù, ít nhất đenta, đenta hoặc đenta cộng một, mỗi màu một ngày, xoay cái đĩa, số đội lẻ']),
@@ -86,19 +86,22 @@ def draw(lang, t, num):
     s.save('02', lang, t['titles'][1])
 
     s = Sheet(700, 290)
-    at = rim(170, 142, 92, 3) | {k + 3: p for k, p in rim(500, 130, 96, 5).items()}
-    marks = ['VI', 'VII', '?', 'VI', 'VII', 'VI', 'VII', '?']
+    at = rim(170, 158, 116, 3) | {k + 3: p for k, p in rim(500, 146, 116, 5).items()}
+    marks = [6, 7, '?', 6, 7, 6, 7, '?']
     for (a, b), m in zip(LEFT, marks, strict=True):
         (x, y), (u, v) = at[a], at[b]
-        s.line(x, y, u, v, {'VI': '#2a6fbb', 'VII': '#7a5a34', '?': ORANGE}[m], 5, {'VI': '', 'VII': '12 5', '?': '3 7'}[m])
-        tag(s, (x + u) / 2, (y + v) / 2, m, '#fff', ORANGE if m == '?' else INK, 15)
+        s.line(x, y, u, v, {6: '#2a6fbb', 7: '#7a5a34', '?': ORANGE}[m], 5, {6: '', 7: '12 5', '?': '3 7'}[m])
+        mx, my = (x + u) / 2, (y + v) / 2
+        if m == '?':
+            tag(s, mx, my, m, '#fff', ORANGE, 15)
+        else:
+            s.rect(mx - 30, my - 13, 60, 26, '#fff', INK, 1.8, r=6)
+            s.text(mx, my + 5, t['six' if m == 6 else 'seven'], bold=True, size=15)
     for d, (x, y) in at.items():
         tag(s, x, y, str(d), SAND, INK, 18)
-    s.text(176, 270, f"VI: {t['first']}", size=15)
-    s.text(500, 270, f"VII: {t['second']}", size=15)
     s.save('03', lang, t['titles'][2])
 
-    s = Sheet(700, 372)
+    s = Sheet(700, 394)
     for x, day in ((176, 1), (524, 2)):
         y = 172
         s.add(f'<circle cx="{x}" cy="{y}" r="150" fill="{GLASS}" stroke="{INK}" stroke-width="2"/><circle cx="{x}" cy="{y}" r="141" fill="none" stroke="#9db6c2" stroke-width="1.5"/>')
@@ -110,6 +113,7 @@ def draw(lang, t, num):
         s.path(f'M{x - 22} {y - 10}C{x - 46} {y - 12} {x - 42} {y + 16} {x - 20} {y + 12}', stroke=INK, width=4)
         tag(s, x, y, '8', '#e3a883', INK, 25)
         s.text(x, 356, f"{t['day']} {day}", bold=True, size=18)
+    s.text(350, 384, t['stay'], size=16)
     path = [(176 + 160 * sin(a * pi / 180), 172 - 160 * cos(a * pi / 180)) for a in range(64, 23, -2)]
     s.poly(path, 'none', ORANGE, 3.5, closed=False)
     s.arrow(*path[-6], *path[-1], ORANGE, 3.5, head=14)
