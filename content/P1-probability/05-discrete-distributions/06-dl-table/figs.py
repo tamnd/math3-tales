@@ -94,7 +94,7 @@ def tree(t, num):
     s.arrow(220, 164, 160, 216, GREY, 1.8, head=9)
     s.text(178, 190, way[2], at='end', size=15)
     s.arrow(286, 164, 340, 336, GREY, 1.8, head=9)
-    s.text(391, 320, way[4], size=15)
+    s.text(396, 320, way[4], size=15)
     s.arrow(340, 164, 468, 336, GREY, 1.8, head=9)
     s.text(414, 246, way[3], at='start', size=15)
     s.arrow(584, 164, 504, 336, GREY, 1.8, head=9)
