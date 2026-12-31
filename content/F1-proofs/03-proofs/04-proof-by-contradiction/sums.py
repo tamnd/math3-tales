@@ -27,5 +27,6 @@ if __name__ == '__main__':
     # a test, not a proof: no fraction with a denominator up to 20 000 has the square 2
     assert all(isqrt(2*q*q)**2 != 2*q*q for q in range(1, 20001))
     assert Fraction(2, 1)**2 == 4 and [(p, q) for q in range(1, 50) for p in range(1, 120) if p*p == 4*q*q and gcd(p, q) == 1] == [(2, 1)]
+    assert all(2*k != 2*j+1 for k in range(-50, 51) for j in range(-50, 51))  # a test, not a proof
     assert 4*(1/2) == 2  # the square on the diagonal is made of four halves of the frame
     print('ok')

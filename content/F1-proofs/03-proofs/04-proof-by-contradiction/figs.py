@@ -15,7 +15,7 @@ TEXT = {
     'en': dict(
         one='1 m', half='½', area='area 4 · ½ = 2', beam='beam', small='too short', large='too long', true='true', bang='impossible!', guest='the guest', out='false!',
         rock='rock', steps='honest steps', walk=['p, q not both even', 'p² = 2q²', 'p is even', 'q² = 2k²', 'q is even'], clash='both even AND, not both even!',
-        for2='The square is 2', for4='The square is 4', left=['p² = 2q²', 'p = 2k', 'q² = 2k²', 'q is even'], right=['p² = 4q²', 'p = 2k', 'q² = k²', 'q is even ?'], nothing='nothing here',
+        for2='The square is 2', for4='The square is 4', left=['p² = 2q²', 'p is even: p = 2k', 'q² = 2k²', 'q is even'], right=['p² = 4q²', 'p is even: p = 2k', 'q² = k²', 'q is even?'], nothing='nothing here',
         stack=[('No fraction has the square 2', 'the theorem'), ('Impossible', 'both even, and not both even'), ('The guest', 'p/q with the square 2'), ('Lowest terms', 'one can cancel'), ('Even square', 'proved in 3.3'), ('Contradiction', 'the rule')],
         titles=['Four square frames with side 1 around one point. The four beams form a square that stands on its corner and has area 2',
                 'A piece of the number line between 1.399 and 1.418 with the square root of 2 and four fractions near it',
@@ -25,8 +25,8 @@ TEXT = {
                 'The theorem lies on the impossible thing and on the rule. Below are the guest, lowest terms and the theorem of 3.3']),
     'vi': dict(
         one='1 m', half='½', area='diện tích 4 · ½ = 2', beam='dầm', small='thiếu', large='thừa', true='đúng', bang='vô lý!', guest='vị khách', out='sai!',
-        rock='đá', steps='bước ngay thẳng', walk=['p, q không cùng chẵn', 'p² = 2q²', 'p chẵn', 'q² = 2k²', 'q chẵn'], clash='cùng chẵn VÀ, không cùng chẵn!',
-        for2='Bình phương bằng 2', for4='Bình phương bằng 4', left=['p² = 2q²', 'p = 2k', 'q² = 2k²', 'q chẵn'], right=['p² = 4q²', 'p = 2k', 'q² = k²', 'q chẵn ?'], nothing='chỗ này trống',
+        rock='đá', steps='bước đúng luật', walk=['p, q không cùng chẵn', 'p² = 2q²', 'p chẵn', 'q² = 2k²', 'q chẵn'], clash='cùng chẵn VÀ, không cùng chẵn!',
+        for2='Bình phương bằng 2', for4='Bình phương bằng 4', left=['p² = 2q²', 'p chẵn: p = 2k', 'q² = 2k²', 'q chẵn'], right=['p² = 4q²', 'p chẵn: p = 2k', 'q² = k²', 'q chẵn?'], nothing='chỗ này trống',
         stack=[('Không phân số nào có bình phương 2', 'định lý'), ('Vô lý', 'cùng chẵn, mà không cùng chẵn'), ('Vị khách', 'p/q có bình phương 2'), ('Phân số tối giản', 'rút gọn được'), ('Bình phương chẵn', 'đã chứng minh ở 3.3'), ('Phản chứng', 'quy tắc')],
         titles=['Bốn khung vuông cạnh 1 quanh một điểm. Bốn thanh dầm quây thành một hình vuông đứng trên góc, diện tích 2',
                 'Một đoạn trục số từ 1,399 đến 1,418 với căn bậc hai của 2 và bốn phân số ở gần',
@@ -67,13 +67,13 @@ def near(s, t, num):
     s.rect(r, y-44, 680-r, 88, ORANGE, opacity=.12)
     s.text(110, y-56, t['small'], bold=True, colour='#2a6fbb')
     s.text(610, y-56, t['large'], bold=True, colour='#b85c05')
-    s.line(r, y-70, r, y+44, RED, 3)
+    s.line(r, y-70, r, y, RED, 2)
     s.text(r, y-82, f'√2 = {num(1.41421, 5)}...', bold=True, colour=RED)
     for p, q in TRIES:
         v = p/q
         x = at(v)
-        s.line(x, y-9, x, y+9, INK, 3)
-    for (p, q), dx, dy in zip(TRIES, (0, 0, -14, 26), (34, 34, 34, 34), strict=True):
+        s.line(x, y, x, y+15, INK, 1.8)
+    for (p, q), dx, dy in zip(TRIES, (0, 0, -14, 26), (36, 36, 36, 36), strict=True):
         s.text(at(p/q)+dx, y+dy, f'{p}/{q}', bold=True)
     s.arrow(150, y+66, r-16, y+66, '#2a6fbb', 3)
     s.arrow(600, y+66, r+16, y+66, '#b85c05', 3)
@@ -119,10 +119,10 @@ def roads(s, t, num):
             s.line(x-10, 206, x, 206, EDGE, 6)
     s.path('M100 156 C116 170 112 204 134 206', stroke=EDGE, width=5)
     s.path('M556 206 C586 204 588 190 590 176', stroke=EDGE, width=5)
-    s.poly([(600+(88 if i % 2 else 70)*cos(pi*i/12), 132+(48 if i % 2 else 36)*sin(pi*i/12)) for i in range(24)], '#fff', RED, 3)
+    s.poly([(596+(98 if i % 2 else 84)*cos(pi*i/12), 132+(48 if i % 2 else 38)*sin(pi*i/12)) for i in range(24)], '#fff', RED, 3)
     words = t['clash'].split(', ')
-    s.text(600, 128, words[0], bold=True, size=14)
-    s.text(600, 148, words[1], bold=True, size=14)
+    s.text(596, 128, words[0], bold=True, size=14)
+    s.text(596, 148, words[1], bold=True, size=14)
 
 
 def roots(s, t, num):
