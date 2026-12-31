@@ -16,7 +16,7 @@ TEXT = {
     'vi': dict(
         titles=['Mười sáu danh sách trên dây', 'Kết quả đung đưa', 'Các danh sách của lá thư số 71', 'Điệu nhảy của tám danh sách', 'Không, đúng một, hay ít nhất một', 'Các số có đủ 1, 2 và 3', 'Con đường đến lý do'],
         faults=('ướt', 'rách', 'dấu chân', 'mất tem'), blank='không tiêu đề', start='tất cả', steps=('− 1 lỗi: 276', '+ 2 lỗi: 184', '− 3 lỗi: 60', '+ 4 lỗi: 8'),
-        on='có tên lá thư số 71', off='không có tên lá thư số 71', add='thêm lỗi A', none='không lỗi nào: 31', some='ít nhất một: 144', one='đúng một: 56', count='số lỗi',
+        on='có tên lá thư số 71', off='không có tên lá thư số 71', add='thêm lỗi A', none='không lỗi: 31', some='ít nhất một: 144', one='đúng một: 56', count='số lỗi',
         bars=('mọi con số', 'thiếu một chữ số', 'thiếu hai chữ số', 'thiếu ba chữ số'), left='còn lại', num='số thư',
         road=[('Bốn danh sách', '175 − 276 = −101'), ('Cặp, bộ ba, cả bốn', '184, 60, 8'), ('Kết quả là 31', 'nhưng vì sao?'), ('Hỏi một lá thư', '1 − 3 + 3 − 1 = 0'), ('Danh sách xếp đôi', 'một cộng, một trừ'), ('Thư lành lặn', 'mỗi lá đếm một lần')]),
 }
@@ -45,9 +45,10 @@ def room(t, num):
         s.rect(x - 3, top(x) - 6, 6, 15, '#c9a66b', INK, 1)
         for k, fault in enumerate(g):
             mark(s, fault, x, top(x) + 25 + 24 * k)
+        s.text(x, top(x) + 133, *SIGN[len(g) % 2 == 0], bold=True, size=20)
     for x, fault, words in zip((70, 220, 370, 540), FAULTS, t['faults'], strict=True):
-        mark(s, fault, x, 196)
-        s.text(x + 16, 201, words, at='start', size=15)
+        mark(s, fault, x, 204)
+        s.text(x + 16, 209, words, at='start', size=15)
     s.add(kit.person(SORTER, 170, 342, .95, 1, -20), kit.person('oliver', 330, 344, .95, 1, 40), kit.person('alice', 470, 344, .95, -1, 45))
     s.path('M198 291 q14 -13 28 0 l9 3 h-37 z', '#3c4f63', INK, 1)
     s.add(kit.cat(590, 344, .85, look=-1))
@@ -100,7 +101,7 @@ def dance(t, num):
             sign, colour = SIGN[len(name) % 2 == 0]
             s.rect(x - 64, y, 128, 48, colour, r=6)
             s.text(x - 52, y + 31, sign, '#fff', bold=True, size=22)
-            s.text(x + 9, y + 30, heading(t, name), '#fff', bold=True, size=16 if name else 14)
+            s.text(x + 12, y + 30, heading(t, name), '#fff', bold=True, size=16 if name else 14)
         s.arrow(x, 66, x, 152, INK, 2.5)
         s.text(x + 10, 114, t['add'], at='start', size=14)
         s.text(x, 228, '1 − 1 = 0' if len(g) % 2 == 0 else '−1 + 1 = 0', size=15)

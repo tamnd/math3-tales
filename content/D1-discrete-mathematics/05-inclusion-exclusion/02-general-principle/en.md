@@ -5,21 +5,33 @@ quote: "I had fewer sound letters than none at all, and I did not know which she
 by: "The night sorter, about the second line of a sum"
 ---
 
-There were minus one hundred and one sound letters in the sorting room. The night sorter read the number twice and took off his cap. In thirty years he had lost three letters and a glove, but never yet more than he had.
+In the second line of the sum there were minus one hundred and one sound letters. The night sorter read the number twice and took off his cap. In thirty years he had lost three letters and a glove, but never more than he had.
 
-It had begun with the stamps. The head office wished to have the letters without a stamp among the damaged ones, and there were $36$ of them. So now there were four lists: wet, torn, paw prints and no stamp. Everybody in the room knew what to do with two lists and with three. You start with all the $175$ letters, and you take the lists away:
+It had begun with the stamps. The head office wished to have the letters without a stamp among the damaged ones, and the list of these had $36$ letters on it. The letters themselves had been delivered long ago, but now there were four lists: wet, torn, paw prints and no stamp. Everybody in the room knew what to do with two lists and with three. You start with all the $175$ letters, and you take the lists away:
 
 $$175-(102+88+50+36)=175-276=-101$$
 
 "That will pass," said Alice. "We've taken some of them away twice, and three times. Now we give back."
 
-They compared the four lists two at a time. With four lists there are six pairs: the first list can be put beside three others, the second beside two more, and the third beside the last. The six pairs had $184$ letters in common, and $-101+184=83$. That was too many again, for a letter on three lists had now been given back too often. So they took away what stands on three lists at once, and at last they gave back what stands on all four.
+They compared the four lists two at a time, which makes six pairs, and then three at a time, which makes four groups.
 
-![Figure 1. The string above the stove is full again. This time the lists hang on it, one for every group of faults.](figs/01-en.svg)
+| On two lists | Letters | On three lists | Letters |
+|---|---:|---|---:|
+| Wet, torn | 60 | Wet, torn, paw prints | 20 |
+| Wet, paw prints | 32 | Wet, torn, no stamp | 18 |
+| Wet, no stamp | 25 | Wet, paw prints, no stamp | 12 |
+| Torn, paw prints | 28 | Torn, paw prints, no stamp | 10 |
+| Torn, no stamp | 23 | | |
+| Paw prints, no stamp | 16 | | |
+| Together | 184 | Together | 60 |
+
+They gave back the pairs, and $-101+184=83$. That was too many again, for a letter on three lists had now been given back too often. So they took away the $60$ on three lists, and at last they gave back the $8$ letters that stood on all four.
+
+![Figure 1. The string above the stove is full again. This time the lists hang on it, one for every group of faults, each with its sign below.](figs/01-en.svg)
 
 ## Sixteen lists
 
-A list with a heading such as "wet, no stamp" holds every letter that is wet and has no stamp. It does not say that the letter has no other fault. A letter that is wet and torn and has no stamp stands on it too. The list asks for certain faults, and it is silent about the rest.
+A list with a heading such as "wet, no stamp" holds every letter that is wet and has no stamp. It does not say that the letter has no other fault. A letter that is wet and torn and has no stamp stands on it too. The list asks for certain faults and says nothing about the others.
 
 The first list has no heading. It asks for nothing, and so every one of the $175$ letters stands on it. Here is the whole string:
 
@@ -31,15 +43,15 @@ The first list has no heading. It asks for nothing, and so every one of the $175
 | Three faults | 4 | $20+18+12+10=60$ | $-$ | 23 |
 | Four faults | 1 | $8$ | $+$ | 31 |
 
-The last line says that $31$ letters are sound. But the table itself is a restless thing. It says $175$, then less than nothing, then $83$, then $23$, and then it stops, and we are asked to believe the number on which it happened to stop.
+The last line says that $31$ letters are sound. But the table is a restless thing. It says $175$, then less than nothing, then $83$, then $23$, and then it stops, and we are asked to believe the number on which it stopped.
 
 ![Figure 2. The sum swings to and fro. After the last list it stands at 31.](figs/02-en.svg)
 
-It worked for two lists and for three. That is a pattern, and a pattern is no reason. Perhaps with four lists some unlucky letter is counted twice, and another one not at all, and the two mistakes cover each other. What would you do to be sure?
+It worked for two lists and for three, but that does not prove it for four. Perhaps with four lists some unlucky letter is counted twice, and another one not at all, and the two mistakes cover each other. What would you do to be sure?
 
 ## One letter goes along the string
 
-Alice did what one does with an unruly crowd. She stopped looking at the crowd and asked one of them.
+Alice stopped looking at the crowd and asked one of them.
 
 She chose letter $71$. It was wet, it had paw prints on it, and it had lost its stamp, but it was not torn. Let us write $A$ for wet, $B$ for torn, $C$ for paw prints and $D$ for no stamp. On how many of the sixteen lists does letter $71$ stand?
 
@@ -51,7 +63,7 @@ Letter $71$ comes into the sum four times with a plus and goes out four times wi
 
 ![Figure 3. The sixteen lists. Letter 71 has the faults A, C and D, and it stands on eight of them, four with a plus and four with a minus.](figs/03-en.svg)
 
-What happens to letters with another number of faults? A letter with two faults stands on $1$ list without a heading, on $2$ with one fault and on $1$ with both. A letter with four faults stands on all sixteen. The numbers of lists are old friends from Chapter 3, the rows of Pascal's triangle, because a heading with two faults out of four is a choice of two things out of four.
+What happens to letters with another number of faults? A letter with two faults stands on $1$ list without a heading, on $2$ with one fault and on $1$ with both. A letter with four faults stands on all sixteen. The numbers of lists are the rows of Pascal's triangle from Chapter 3, because a heading with two faults out of four is a choice of two things out of four.
 
 | Faults of the letter | Lists on which it stands | With their signs | Together |
 |---:|---:|---|---:|
@@ -61,7 +73,7 @@ What happens to letters with another number of faults? A letter with two faults 
 | 3 | 8 | $1-3+3-1$ | 0 |
 | 4 | 16 | $1-4+6-4+1$ | 0 |
 
-Always $0$, except in the first line. For four faults the table is a proof, since every letter of the post has its line in it. But the head office is quite capable of thinking of a fifth fault, and of a sixth. We should like to know why the plus and the minus are always equal.
+Always $0$, except in the first line. With four lists a letter has $0$, $1$, $2$, $3$ or $4$ faults, so every letter belongs to one of these lines, and for four lists the table is a proof. But the head office is quite capable of thinking of a fifth fault, and of a sixth. We should like to know why the plus and the minus are always equal.
 
 ## The dance
 
@@ -69,13 +81,13 @@ The night sorter took letter $71$'s eight lists down from the string and laid th
 
 ![Figure 4. The eight lists of letter 71, two by two. The partners differ only by the fault A, so one has a plus and the other a minus.](figs/04-en.svg)
 
-Look at any of the pairs. The second heading is the first one with "wet" added. Nothing else is different. One of them has one fault more than the other, so if one has an even number of faults, the other has an odd number, and their signs are opposite. In the sum each pair gives $1-1=0$.
+In each pair the second heading is the first one with "wet" added. So if one has an even number of faults, the other has an odd number, and their signs are opposite. In the sum each pair gives $1-1=0$.
 
 Now for the real question: does this work for every damaged letter? Take a letter with any number of faults, but at least one, and pick one of its faults. We call it the dancing fault. Each list on which the letter stands either asks for the dancing fault or it does not. If it does not, add the dancing fault to the heading. The letter has that fault, so it stands on the new list too. If the list does ask for it, strike it out, and the letter still stands on the list, because now less is asked. So every list has a partner, and it is the partner of its partner, and no list is left without one. All pairs give $0$, and the letter is counted $0$ times in the end, whether it has one fault or fifty.
 
-And a letter without a fault? Oliver tried it with letter $12$, which had come through the storm with nothing but a slight look of surprise. He could not begin. There was no fault to dance with. Letter $12$ stands on one list only, the one without a heading, and that list has a plus. On that list, incidentally, Euclid had been asleep for the last hour. So a sound letter is counted once.
+And a letter without a fault? Oliver tried it with letter $12$, which was not on any of the four lists. He could not begin. There was no fault to dance with. Letter $12$ stands only on the list without a heading, on which Euclid had been asleep for the last hour, and that list has a plus. So a sound letter is counted once.
 
-That is the whole secret. Each damaged letter counts $0$ times and each sound letter counts once, so the sum is the number of sound letters. It is $31$, and we no longer have to believe it.
+Each damaged letter counts $0$ times and each sound letter counts once, so the sum is the number of sound letters, and there are $31$ of them.
 
 ::: {.verse}
 **The Dance on the String**
@@ -86,9 +98,9 @@ That is the whole secret. Each damaged letter counts $0$ times and each sound le
 |     Said one. "Your hand in mine!
 |
 | I am a minus, you a plus,
-|     And let us turn and bow,
-| For if you add the two of us
-|     There's nothing left by now."
+|     So turn with me, and bow!
+| Whoever adds the two of us
+|     Gets nothing anyhow."
 |
 | One little letter, clean and dry,
 |     Had not a fault to show.
@@ -107,19 +119,25 @@ A group of faults is a set, and we call it $J$. The number of faults in it is $\
 
 $$\sum_J(-1)^{\lvert J\rvert}\,\lvert A_J\rvert$$
 
-The sign $\sum$ says "add up", here over all groups $J$ of faults. The factor $(-1)^{\lvert J\rvert}$ is the plus or minus: it is $1$ when $\lvert J\rvert$ is even and $-1$ when it is odd. Usually we put the lists with equally many faults together and write $S_1$ for the sum of all lists with one fault, $S_2$ for those with two, and so on. With $N$ things in all:
+The sign $\sum$ says "add up", here over all groups $J$ of faults. The factor $(-1)^{\lvert J\rvert}$ is the plus or minus: it is $1$ when $\lvert J\rvert$ is even and $-1$ when it is odd. Take $J=\{A,B\}$, wet and torn. Here $\lvert J\rvert=2$, so the sign is plus. The set $A_J$ holds the $60$ letters that are wet and torn, whatever else is wrong with them, and so this term is $+60$. For $J=\{A,B,C\}$ the term is $-20$.
+
+Usually we put the lists with equally many faults together and write $S_1$ for the sum of all lists with one fault, $S_2$ for those with two, and so on. With $N$ things in all:
 
 $$\text{none}=N-S_1+S_2-S_3+S_4-\cdots$$
 
-This is the **principle of inclusion and exclusion**. In 5.1 we counted the damaged letters, and here we count the sound ones. It is the same rule, because the damaged ones are the rest: $175-31=144$, and that is $S_1-S_2+S_3-S_4$.
+This is the **principle of inclusion and exclusion**. In 5.1 we counted the damaged letters, and here we count the sound ones. It is the same rule, because the damaged ones are the rest. If we take the whole sum away from $175$, the $175$ in it goes out, and every other sign turns round:
 
-The rule answers one question, "how many have none", and with it "how many have at least one". It is easy to ask it something else by mistake. Oliver took the first two sums, $276-184=92$, and announced that $92$ letters had exactly one fault. But a letter with two faults is in $276$ twice and in $184$ once, so it is still there in the $92$. In fact $56$ letters have exactly one fault.
+$$175-(175-276+184-60+8)=276-184+60-8=144$$
+
+So $S_1-S_2+S_3-S_4$ is the number of damaged letters.
+
+The rule answers one question, "how many have none", and with it "how many have at least one". It is easy to ask it something else by mistake. Oliver took the first two sums, $276-184=92$, and announced that $92$ letters had exactly one fault. But a letter with two faults is in $276$ twice and in $184$ once, so it is still there in the $92$. Somebody had to go through the lists letter by letter. There were $56$ letters that stood on exactly one of them, $52$ on two, $28$ on three and $8$ on four.
 
 ![Figure 5. The same 175 letters by the number of their faults. "None", "at least one" and "exactly one" are three questions.](figs/05-en.svg)
 
-The rule also has its price. Each fault can stand in a heading or not, so with every new fault the number of lists doubles. Four faults need $16$ lists, five need $32$, and ten need $1024$. The string would have to go twice round the harbour.
+The rule also has its price. Each fault can stand in a heading or not, so with every new fault the number of lists doubles. Four faults need $16$ lists, five need $32$, and ten need $1024$.
 
-## When the lists are all alike
+## When the lists are equally long
 
 Sometimes nobody has to write a list at all. The parcels in the sorting room have numbers with five digits, from $00000$ to $99999$. The night sorter once wondered how many of them have a $1$, a $2$ and a $3$ somewhere.
 
@@ -127,9 +145,9 @@ Three questions help with every problem of this kind. What are all the things? H
 
 $$\begin{aligned}&100{,}000-3\cdot59{,}049+3\cdot32{,}768-16{,}807\\&=100{,}000-177{,}147+98{,}304-16{,}807=4350\end{aligned}$$
 
-Can we trust it? Let us ask the same of numbers with three digits, where we know the answer. A number with three digits that has a $1$, a $2$ and a $3$ has nothing else, so there are only $123$, $132$, $213$, $231$, $312$ and $321$. And the rule says $1000-3\cdot729+3\cdot512-343=6$.
+Let us try it with three digits, where we know the answer. A number with three digits that has a $1$, a $2$ and a $3$ has nothing else, so there are only $123$, $132$, $213$, $231$, $312$ and $321$. And the rule says $1000-3\cdot729+3\cdot512-343=6$.
 
-![Figure 6. Numbers with three digits. The bars are the four parts of the sum, and six numbers are left.](figs/06-en.svg)
+![Figure 6. Numbers with three digits. The bars are the four parts of the sum, and six numbers are left. A number without a 1 and without a 2 is in the second bar twice, so this bar can be longer than the first.](figs/06-en.svg)
 
 ## The road so far
 
@@ -145,12 +163,12 @@ It had grown late. The clock over the door, which had been swinging all evening 
 | I swing, and when my swing is done
 | I ask the letters, one by one.
 | Whoever has a fault to show
-| Was counted to, and counted fro:
-| The two are equal, so it's nought.
+| Goes in and out, goes to and fro,
+| And in the end it comes to nought.
 | The sound ones count once, as they ought."
 :::
 
-The third report went off. By the night after, the letters of the next post had dried, but in the damp the glue of their envelopes had given up. The night sorter had ten letters on one side of the table and ten empty envelopes on the other when the lamp went out. He put every letter into an envelope all the same. What are the chances that not one of them is right?
+The fourth report went off. By the night after, the letters of the next post had dried, but in the damp the glue of their envelopes had given up. The night sorter had ten letters on one side of the table and ten empty envelopes on the other when the lamp went out. He put every letter into an envelope all the same. What are the chances that not one of them is right?
 
 ## The mathematical secret
 
