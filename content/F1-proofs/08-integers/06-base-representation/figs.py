@@ -8,8 +8,8 @@ TEXT = {
     'en': dict(
         alice='Alice: tens', oliver='Oliver: dozens', order=['first', 'second', 'third'], right='filled from the right', left='filled from the left', stones='stones',
         divide='divide by 12', back='times 12, plus the digit', digit='remainder = digit', size='size of the pack', sign='digit',
-        boxes=['8.3: one remainder', 'from 0 to b − 1', 'Chapter 7: strong induction', 'from the smaller to the next', 'One last digit', 'and one number of packs', 'Fewer packs than stones', 'so the steps come to an end',
-               'The last digit tells', 'if 2, 3 or 5 fits (8.2)', 'Exactly one list', 'of digits in base b', 'Number of places', 'from the largest pack'],
+        boxes=['8.3: one remainder', 'from 0 to b − 1', 'Chapter 7: strong induction', 'from all smaller numbers to this one', 'One last digit', 'and one number of packs', 'Fewer packs than stones', 'so the steps come to an end',
+               'The last digit tells', 'in tens: if 2 or 5 goes in', 'Exactly one list', 'of digits in base b', 'Number of places', 'from the largest pack'],
         titles=['Alice and Oliver at the two ends of a wall that is full of notches in five long rows',
                 'The 200 notches twice. Alice has 2 large rings with ten rings each. Oliver has 1 large ring with twelve rings, 4 rings and 8 single notches',
                 'The remainders 8, 4, 1. Filled from the right they give 148, which is 200 stones. Filled from the left they give 841, which is 1201 stones',
@@ -17,12 +17,12 @@ TEXT = {
                 'Eight packs of 128, 64, 32, 16, 8, 4, 2 and 1. The packs 128, 64 and 8 are full, the others are empty',
                 'A map: one remainder gives one last digit, strong induction and fewer packs end the steps. Both give exactly one list of digits']),
     'vi': dict(
-        alice='Alice: theo chục', oliver='Oliver: theo tá', order=['thứ nhất', 'thứ nhì', 'thứ ba'], right='điền từ phải sang', left='điền từ trái sang', stones='viên đá',
+        alice='Alice: theo chục', oliver='Oliver: theo tá', order=['thứ nhất', 'thứ nhì', 'thứ ba'], right='điền từ phải sang trái', left='điền từ trái sang phải', stones='viên đá',
         divide='chia cho 12', back='nhân 12, cộng chữ số', digit='số dư = chữ số', size='cỡ của gói', sign='chữ số',
-        boxes=['8.3: có đúng một số dư', 'từ 0 đến b − 1', 'Chương 7: quy nạp mạnh', 'từ các số nhỏ hơn đến số kế tiếp', 'Một chữ số cuối', 'và một số lượng gói', 'Số gói ít hơn số viên', 'nên các bước sẽ dừng',
-               'Chữ số cuối cho biết', '2, 3, 5 có vừa không (8.2)', 'Đúng một dãy', 'chữ số trong cơ số b', 'Độ dài dòng chữ', 'tìm từ gói lớn nhất'],
+        boxes=['8.3: có đúng một số dư', 'từ 0 đến b − 1', 'Chương 7: quy nạp mạnh', 'từ mọi số nhỏ hơn đến số đang xét', 'Chữ số cuối chỉ có một', 'số gói cũng chỉ có một', 'Số gói ít hơn số viên', 'nên các bước sẽ dừng',
+               'Chữ số cuối cho biết', 'cơ số 10: 2, 5 có chia hết không', 'Đúng một dãy', 'chữ số trong cơ số b', 'Độ dài dòng chữ', 'tìm từ gói lớn nhất'],
         titles=['Alice và Oliver ở hai đầu một bức tường khắc kín vạch, xếp thành năm hàng dài',
-                'Hai lần 200 vạch. Alice có 2 vòng lớn, mỗi vòng chứa mười vòng nhỏ. Oliver có 1 vòng lớn chứa mười hai vòng nhỏ, 4 vòng nhỏ và 8 vạch lẻ',
+                'Hai lần 200 vạch. Alice có 2 vòng lớn, mỗi vòng chứa mười vòng nhỏ. Oliver có 1 vòng lớn chứa mười hai vòng nhỏ, 4 vòng nhỏ và 8 vạch rời',
                 'Các số dư 8, 4, 1. Điền từ phải sang thì được 148, tức 200 viên đá. Điền từ trái sang thì được 841, tức 1201 viên đá',
                 'Các số 0, 1, 16, 200 xếp thành hàng. Phép chia đi sang trái, nhân 12 cộng chữ số thì đi sang phải. Ở giữa là các chữ số 1, 4, 8',
                 'Tám gói cỡ 128, 64, 32, 16, 8, 4, 2 và 1. Các gói 128, 64 và 8 đầy, những gói khác trống',
@@ -31,9 +31,9 @@ TEXT = {
 
 
 def notches(s, x, y, n, step=5.0, h=16):
-    """n notches from (x, y) to the right. Each fifth one is not special: this is only a tally."""
+    """n notches from (x, y) to the right, all of them equal."""
     for k in range(n):
-        s.line(x + k * step, y - h / 2 + k * 7 % 3, x + k * step, y + h / 2 - k * 5 % 3, INK, 1.6)
+        s.line(x + k * step, y - h / 2, x + k * step, y + h / 2, INK, 1.6)
 
 
 def wall(t, num):

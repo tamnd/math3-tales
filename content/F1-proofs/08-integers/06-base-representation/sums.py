@@ -55,6 +55,9 @@ if __name__ == '__main__':
     assert digits(131, 12) == [10, 11] and digits(12, 12) == [1, 0] and digits(144, 12) == [1, 0, 0]
     assert digits(45, 2) == [1, 0, 1, 1, 0, 1] and digits(45, 5) == [1, 4, 0] and value([7, 7, 7], 8) == 511 == 8**3 - 1
     assert digits(1000, 7) == [2, 6, 2, 6]
-    assert all((n % 3 == 0) == (digits(n, 12)[-1] % 3 == 0) for n in range(1, 500))
+    # which numbers the last digit tells about: the divisors of the base
+    for base, tell in ((10, {2, 5, 10}), (12, {2, 3, 4, 6, 12})):
+        assert {d for d in range(2, 13) if all((n % d == 0) == (n % base % d == 0) for n in range(1, 500))} == tell
+    assert 200 % 5 == 0 and 8 % 5 and 200 % 4 == 0 == 8 % 4 and 200 % 3 and 8 % 3
     assert all(199 % d for d in range(2, 199))
     assert 2 * 20 + 6 == 46 and digits(2026, 20) == [5, 1, 6] and 60 + 1 == 61
