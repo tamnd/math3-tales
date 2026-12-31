@@ -93,7 +93,7 @@ Nói thành lời thì đây là điều ta đã biết. Một sào hoặc là t
 
 $$\begin{gathered}D^2=1-4xC+4x\cdot xC^2\\=1-4xC+4x\,(C-1)\\=1-4x.\end{gathered}$$
 
-Ở dòng thứ hai ông dùng $xC^2=C-1$, tức là chính phương trình của ta. Ẩn $C$ đã biến mất.
+Ở bước thứ hai ông dùng $xC^2=C-1$, tức là chính phương trình của ta. Ẩn $C$ đã biến mất.
 
 Alice muốn nhìn tận mắt trên các kẹp. Dây $D$ có số $1$ ở kẹp số $0$, sau đó là các số Catalan nhân với $-2$: $1,-2,-2,-4,-10,-28$. Trong $D\cdot D$, kẹp số $1$ có $-2-2=-4$. Kẹp số $2$ có $-2+4-2=0$, kẹp số $3$ có $-4+4+4-4=0$, còn kẹp số $4$ có $-10+8+4+8-10=0$.
 
@@ -161,7 +161,7 @@ Họ cuối cùng được dùng hằng ngày. Nhân các ma trận theo thứ t
 | Đem nhân với chính nó, giờ còn hai:
 | Một rồi trừ bốn, chẳng sai,
 | Các nơi còn lại chẳng ai ghi gì.
-| Căn dài, bình ngắn, lạ kì:
+| Căn dài, tích ngắn, lạ kì:
 | Ngắn thì hai thẻ, dài thì vào sương.
 | Áo trong áo, kể trăm đường,
 | Hỏi căn, căn đáp tỏ tường từng con.

@@ -70,7 +70,7 @@ Alice did not know, so she called the cards of the unknown line $b_0,b_1,b_2,\do
 | 3 | $b_3-b_2-b_1$ | 0 | $b_3=2+1=3$ |
 | 4 | $b_4-b_3-b_2$ | 0 | $b_4=3+2=5$ |
 
-From peg $2$ on, each line of the table says the same: the new card is the sum of the two cards before it. "Those are my cuffs!" cried Oliver. They were indeed the numbers of the paver from Chapter 6, all of them, and the label for them is $\dfrac1{1-x-x^2}$.
+From peg $2$ on, each row of the table says the same: the new card is the sum of the two cards before it. "Those are my cuffs!" cried Oliver. They were indeed the numbers of the paver from Chapter 6, all of them, and the label for them is $\dfrac1{1-x-x^2}$.
 
 ![Figure 3. The unknown line is filled from the window outwards. Each new card needs only cards that already hang there.](figs/03-en.svg)
 
@@ -78,7 +78,7 @@ Nothing in this work is special to $1-x-x^2$. Take any line with cards $a_0,a_1,
 
 $$a_0b_n+\underbrace{a_1b_{n-1}+\cdots+a_nb_0}_{\text{all known by now}}=0.$$
 
-There is one new card $b_n$ in this line, and one may divide by $a_0$. So $b_n$ can always be found, and it has only one possible value. This gives the rule: **a line has an inverse exactly when its card on peg $0$ is not $0$, and then it has only one.** The new cards may be fractions. For $2-x$ they are $\tfrac12,\tfrac14,\tfrac18$ and so on.
+There is one new card $b_n$ in this equation, and one may divide by $a_0$. So $b_n$ can always be found, and it has only one possible value. This gives the rule: **a line has an inverse exactly when its card on peg $0$ is not $0$, and then it has only one.** The new cards may be fractions. For $2-x$ they are $\tfrac12,\tfrac14,\tfrac18$ and so on.
 
 ## Other lines from the same stamp
 

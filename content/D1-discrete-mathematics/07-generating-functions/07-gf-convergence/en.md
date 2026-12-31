@@ -78,7 +78,7 @@ Each line has such a border $R$, even if the quotients go nowhere. For suppose t
 
 ## The border is on the label
 
-Now look at the label of the paver. Its bottom part is $1-x-x^2$, and this is $0$ at $x=0.618\ldots$ There the label itself has no value. So for a fraction one can find the border without a single card: it is the zero of the bottom that is nearest to $0$, once nothing more can be cancelled. Complex zeros count too. The line of $\frac1{1+x^2}$ tears at $1$, although no point of the road makes its bottom $0$. The zeros are $i$ and $-i$, and they also have the distance $1$ from $0$.
+Now look at the label of the paver. Its bottom part is $1-x-x^2$, and this is $0$ at $x=0.618\ldots$ There the label itself has no value. So for a fraction one can find the border without a single card: it is the zero of the bottom that is nearest to $0$, once nothing more can be cancelled. Complex zeros count too. The line of $\frac1{1+x^2}$ tears at $1$, although no real number makes its bottom $0$. The zeros are $i$ and $-i$, and they also have the distance $1$ from $0$.
 
 ![Figure 5. The label of the paver as a curve, and the running totals up to peg 3 and up to peg 8. At 0.618 the curve goes up without end.](figs/05-en.svg)
 

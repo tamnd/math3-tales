@@ -116,7 +116,7 @@ Two pegs give the mixture: $A+B=1$ and $2A+3B=5$, so $B=3$ and $A=-2$. The card 
 
 ![Figure 6. The nine rows of two shirts. Four have no yellow shirt, and five have at least one.](figs/06-en.svg)
 
-The work was the same each time, and it fits into four lines.
+The work was the same each time, and it fits into four steps.
 
 | Step | What one does | For the tower |
 |---|---|---|

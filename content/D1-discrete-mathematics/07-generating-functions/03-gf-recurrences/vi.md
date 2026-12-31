@@ -116,7 +116,7 @@ Hai kẹp cho biết cách pha: $A+B=1$ và $2A+3B=5$, vậy $B=3$ và $A=-2$. T
 
 ![Hình 6. Chín hàng hai chiếc áo. Bốn hàng không có áo vàng, năm hàng có ít nhất một chiếc.](figs/06-vi.svg)
 
-Lần nào cũng làm từng ấy việc, và chúng gói vừa trong bốn dòng.
+Lần nào cũng làm từng ấy việc, và chúng gói vừa trong bốn bước.
 
 | Việc | Cách làm | Với tháp đĩa |
 |---|---|---|

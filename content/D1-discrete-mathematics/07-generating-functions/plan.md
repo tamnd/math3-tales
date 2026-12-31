@@ -35,9 +35,9 @@ The rule for derivatives of the first section of the handbook stands in 7.4, bec
 | 7.5 | The endless product is safe, because the coin k does not touch the pegs before k | | A table that is filled coin by coin |
 | 7.5 | Odd coins and different coins: $1+x^k=\tfrac{1-x^{2k}}{1-x^k}$, and the parts above cancel with parts below | More kinds of coins give more payments | Two rules at the pay table |
 | 7.5 | Glaisher's pairs: two equal coins melt into one. The way back is unique | An equality of two numbers says which thing belongs to which | The little oven |
-| 7.5 | Rows of coins turned over: the largest coin and the number of coins change places | | A tray of coins |
+| 7.5 | Rows of coins turned over: the largest coin and the number of coins change places | | A tray of buttons |
 | 7.6 Exponential generating functions | Things with names: the product must also choose the names, $\binom nk a_kb_{n-k}$ | The old product still counts | Two shirts with names on two rods: 5 or 6? |
-| 7.6 | Divide the card on peg n by $n!$, and the usual product does the choice | | The small weights on the pegs |
+| 7.6 | Divide the card on peg n by $n!$, and the usual product does the choice | | The count is divided before it goes on the card |
 | 7.6 | $E(x)=\sum \tfrac{x^n}{n!}$, $E(ax)E(bx)=E((a+b)x)$ | | Shirts in two and three baskets |
 | 7.6 | No shirt on its own hook: $\tfrac{E(-x)}{1-x}$, and so 9 for 4 shirts | About a half of all orders have no match | The crew of the ferry |
 | 7.6 | No basket empty: $(E-1)^k$ | | 36 ways for 4 shirts and 3 baskets |
@@ -46,4 +46,4 @@ The rule for derivatives of the first section of the handbook stands in 7.4, bec
 | 7.7 | R says how fast the cards grow: their quotients go to 1/R if they go to a number. The nearest zero of the bottom gives R | | The paver's line tears at 0.618 |
 | 7.7 | A line that tears everywhere still counts | | The cards n! |
 | 7.7 | The chance that no shirt is on its own hook goes to 1/e. The sign of the square root of 7.4 comes from peg 0 | | |
-| Workshop | Fold two paper strips, divide a line by a line, paint a second die, melt coins, turn trays, shuffle names | | Sunday in the drying loft |
+| Workshop | Two paper strips and long multiplication, the second die as a division of lines, slips from a hat, nine puzzles | | Sunday in the drying loft |

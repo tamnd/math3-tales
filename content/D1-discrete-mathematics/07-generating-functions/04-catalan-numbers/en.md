@@ -88,7 +88,7 @@ In school one solves such an equation by making a full square. The professor wro
 
 $$\begin{gathered}D^2=1-4xC+4x\cdot xC^2\\=1-4xC+4x\,(C-1)\\=1-4x.\end{gathered}$$
 
-In the second line he used $xC^2=C-1$, which is our equation. The unknown $C$ has dropped out.
+In the second step he used $xC^2=C-1$, which is our equation. The unknown $C$ has dropped out.
 
 Alice wanted to see it on the pegs. In $D$ there is a $1$ on peg $0$, and after it come the Catalan numbers times $-2$: $1,-2,-2,-4,-10,-28$. In $D\cdot D$ there is $-2-2=-4$ on peg $1$. On peg $2$ there is $-2+4-2=0$, on peg $3$ there is $-4+4+4-4=0$, and on peg $4$ there is $-10+8+4+8-10=0$.
 
