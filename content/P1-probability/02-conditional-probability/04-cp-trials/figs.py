@@ -15,13 +15,13 @@ TEXT = {
                 'A strip of length 1 that is cut into a half, a quarter, an eighth and so on', 'The chance of at least one double six against the number of buttons, from 0 to 100. It passes one half between 24 and 25',
                 'Three bars for the chance that good dice fail 24, 100 and 200 times: 0.509, 0.060 and 0.0036', 'Six steps: a row of trials, four tails, the first time, at least one, 24 buttons, a long bad row']),
     'vi': dict(
-        h='N', t='S', good='đồng xu tốt', bent='đồng xu méo, ngửa 1/3', key='N: ngửa, S: sấp', past='bốn lần sấp đã qua', next='lần tung thứ năm', w='nặng 1/32', c='xác suất 1/2',
-        first='ngửa lần đầu ở lần thứ', rest='chưa ngửa: còn 1/64', buttons='số cúc', chance='ít nhất một lần sáu đôi', half='một nửa', b24='24 cúc: 0,491', b25='25 cúc: 0,506', fails='{} lần đều trượt',
+        h='N', t='S', good='đồng xu cân đối', bent='đồng xu méo, ngửa 1/3', key='N: ngửa, S: sấp', past='bốn lần sấp đã qua', next='lần tung thứ năm', w='nặng 1/32', c='xác suất 1/2',
+        first='mặt ngửa đầu tiên ở lần tung thứ', rest='chưa ngửa: còn 1/64', buttons='số cúc', chance='ít nhất một đôi sáu', half='một nửa', b24='24 cúc: 0,491', b25='25 cúc: 0,506', fails='{} lần đều trượt',
         look='xem lại xúc xắc',
-        road=[('Một dãy phép thử', 'nhân các xác suất'), ('Bốn lần sấp', 'lần sau vẫn 1/2'), ('Lần đầu tiên', 'trượt, trượt, trúng'), ('Ít nhất một lần', '1 trừ không lần nào'), ('24 chiếc cúc', 'thiếu mất một'), ('Trượt quá lâu', 'xem lại giả thiết')],
-        titles=['Tám dãy của ba lần tung kèm các thanh. Với đồng xu tốt mọi thanh bằng nhau. Với đồng xu méo, ba lần sấp có thanh dài nhất', 'Bốn lần sấp, rồi hai khả năng: ngửa hoặc sấp, cả hai nặng 1/32',
-                'Một dải dài 1 được cắt thành một nửa, một phần tư, một phần tám và cứ thế', 'Xác suất có ít nhất một lần sáu đôi theo số cúc, từ 0 đến 100. Nó vượt một nửa giữa 24 và 25',
-                'Ba thanh cho xác suất xúc xắc tốt trượt 24, 100 và 200 lần: 0,509, 0,060 và 0,0036', 'Sáu bước: một dãy phép thử, bốn lần sấp, lần đầu tiên, ít nhất một lần, 24 chiếc cúc, trượt quá lâu']),
+        road=[('Một dãy phép thử', 'nhân các xác suất'), ('Bốn lần sấp', 'lần sau vẫn 1/2'), ('Lần đầu tiên', 'trượt, trượt, trúng'), ('Ít nhất một lần', '1 trừ xác suất trượt hết'), ('24 chiếc cúc', 'thiếu mất một'), ('Trượt quá lâu', 'xem lại giả thiết')],
+        titles=['Tám dãy của ba lần tung kèm các thanh. Với đồng xu cân đối mọi thanh bằng nhau. Với đồng xu méo, ba lần sấp có thanh dài nhất', 'Bốn lần sấp, rồi hai khả năng: ngửa hoặc sấp, cả hai nặng 1/32',
+                'Một dải dài 1 được cắt thành một nửa, một phần tư, một phần tám và cứ thế', 'Xác suất có ít nhất một đôi sáu theo số cúc, từ 0 đến 100. Nó vượt một nửa giữa 24 và 25',
+                'Ba thanh cho xác suất xúc xắc cân đối trượt 24, 100 và 200 lần: 0,509, 0,060 và 0,0036', 'Sáu bước: một dãy phép thử, bốn lần sấp, lần đầu tiên, ít nhất một lần, 24 chiếc cúc, trượt quá lâu']),
 }
 
 
@@ -91,7 +91,7 @@ def curve(t, num):
     s.line(x0, y0 - v / 2, x0 + 600, y0 - v / 2, INK, 1.5, '6 5')
     s.text(x0 + 600, y0 - v / 2 + 20, t['half'], at='end', size=15)
     for n in range(1, 101):
-        s.dot(x0 + u * n, y0 - v * float(some(DOUBLE, n)), '#e3a266' if n not in (24, 25) else ORANGE, 2.4 if n not in (24, 25) else 5)
+        s.dot(x0 + u * n, y0 - v * float(some(DOUBLE, n)), {24: BLUE, 25: ORANGE}.get(n, '#e3a266'), 2.4 if n not in (24, 25) else 3.4)
     s.text(x0 + 4, 34, t['chance'], at='start', bold=True)
     s.text(x0 + 600, y0 + 44, t['buttons'], at='end', bold=True)
     s.arrow(x0 + u * 24 - 38, y0 - v * .66, x0 + u * 24 - 4, y0 - v * .491 - 7, INK, 1.5, head=8)

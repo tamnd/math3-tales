@@ -19,7 +19,7 @@ Was it bad luck, or were the dice false? Or was there a mistake in the calculati
 
 First to the thing that was due. Alice asked for a coin, because a coin has only two sides. She threw it three times. There are eight rows that can come out.
 
-What must one assume? That each throw has the same chances, and that no throw knows anything of the others. Such throws are called **independent trials**. The coin has no memory and no plan, so this is a reasonable assumption. Then we may multiply, and with $\frac12$ for each side each row has the weight $\frac12\cdot\frac12\cdot\frac12=\frac18$. Three tails are not less likely than tails, heads, tails. The second row only looks more like chance.
+What must one assume? That each throw has the same chances, and that no throw knows anything of the others. Such throws are called **independent trials**. A coin cannot remember anything, so this is a reasonable assumption. Then we may multiply, and with $\frac12$ for each side each row has the weight $\frac12\cdot\frac12\cdot\frac12=\frac18$. Three tails are not less likely than tails, heads, tails. The second row only looks more like chance.
 
 With a bent coin the weights are not equal. Let heads have the chance $\frac13$ and tails $\frac23$. One still multiplies, throw by throw.
 
@@ -30,7 +30,7 @@ With a bent coin the weights are not equal. Let heads have the chance $\frac13$ 
 | one head, two tails | 1/8 | 4/27 | 3 |
 | three tails | 1/8 | 8/27 | 1 |
 
-In both columns the eight rows together weigh $1$. If heads have the chance $p$ and a row of $n$ throws contains $k$ heads, then it weighs $p^k(1-p)^{n-k}$.
+For example, tails, heads, tails has the weight $\frac23\cdot\frac13\cdot\frac23=\frac4{27}$ with the bent coin. In both columns the eight rows together weigh $1$. It works like this for longer rows too. Let heads have the chance $p$. Each head brings a factor $p$ and each tail a factor $1-p$. So a row of $n$ throws with $k$ heads weighs $p^k(1-p)^{n-k}$.
 
 ![Figure 1. The eight rows of three throws. The bars are their weights, on the left with a good coin, on the right with a bent one.](figs/01-en.svg)
 
@@ -40,7 +40,9 @@ $$\frac{1/32}{1/32+1/32}=\frac12.$$
 
 ![Figure 2. Four tails are behind us. Two rows are left, and they weigh the same.](figs/02-en.svg)
 
-So nothing is due. One feels that a head must come because a row of five tails is rare. It is rare: one of $32$. But four of the five are already paid for. Before the first throw one could be surprised by five tails. After the fourth there is only one throw left to be surprised by. It is the same with the bent coin and with dice, because the weight of the past stands in all the rows that are left, and the division takes it away.
+So nothing is due. One feels that a head must come because a row of five tails is rare. It is rare: one of $32$. But four of the five are already paid for. Before the first throw one could be surprised by five tails. After the fourth there is only one throw left to be surprised by.
+
+And with the bent coin? After four tails the two rows weigh $\left(\frac23\right)^4\cdot\frac13=\frac{16}{243}$ and $\left(\frac23\right)^4\cdot\frac23=\frac{32}{243}$. Divided by their sum $\frac{48}{243}$ this gives $\frac13$ for heads and $\frac23$ for tails, as at the first throw. The weight of the past, $\left(\frac23\right)^4$, stands in both rows, and the division takes it away. It is the same with dice.
 
 ::: {.verse}
 **The Fifth Throw**
@@ -52,7 +54,7 @@ So nothing is due. One feels that a head must come because a row of five tails i
 |
 | It keeps no book, it makes no vow,
 |     It owes no debt to you.
-| The next throw has, like every throw,
+| The next time there will be, as now,
 |     Two sides, and only two.
 :::
 
@@ -69,17 +71,17 @@ $$\mathbb P(\text{first success at throw }n)=(1-p)^{n-1}\,p.$$
 | Heads, p = 1/2 | 1/2 | 1/4 | 1/8 | 1/16 |
 | Double six, p = 1/36 | 0.0278 | 0.0270 | 0.0263 | 0.0255 |
 
-Each number is a little smaller than the one before. So for the first double six the likeliest single throw is the very first one, although this has only the chance $\frac1{36}$.
+Each number is smaller than the one before, because one more failure must come first. So for the first double six the likeliest single throw is the very first one, although this has only the chance $\frac1{36}$.
 
 Can it happen that success never comes? One can write down a row of nothing but tails. But "never" is less likely than "not in the first ten throws", and that is $\frac1{1024}$. It is less likely than "not in the first hundred", and so on. The chances $(1-p)^n$ fall below every number that you can name, so only $0$ is left for "never". The chance $0$ does not mean that a row of nothing but tails cannot be thought of. Chapter 1 has met such events. It means that no positive weight, however small, is left for it.
 
 ![Figure 3. The chance 1 is handed out. The first throw takes a half, the second a quarter, and what is left melts away.](figs/03-en.svg)
 
-One thing here we take on trust. We speak of rows without an end, and there is no list of equal cases for them. That there really is one table of chances which gives every beginning the right weight is proved in the volume N6.
+One thing here we take on trust. We speak of rows without an end, and there is no list of equal cases for them. One can prove that there is exactly one way to give them chances so that every beginning has the weight from above. The proof is in the volume N6.
 
 ## Twenty-four buttons
 
-Now to the calculation of the judge. At least one double six in $24$ throws can happen in very many ways: at the first throw, at the seventh, twice, three times. Nobody wants to add them up. But the opposite can happen in one way only, namely that all $24$ throws fail. A throw fails with $\frac{35}{36}$, and the trials are independent:
+Now to the calculation of the judge. At least one double six in $24$ throws can happen in very many ways: at the first throw, at the seventh, twice, three times. Nobody wants to add them up. But the opposite is one single pattern: all $24$ throws fail. A throw fails with $\frac{35}{36}$, and the trials are independent:
 
 $$1-\left(\frac{35}{36}\right)^{24}\approx1-0.509=0.491.$$
 
@@ -97,7 +99,7 @@ With $25$ buttons he would have had the better half of the chances. His robe was
 
 ![Figure 4. The chance of at least one double six grows with each button. It passes the half between 24 and 25.](figs/04-en.svg)
 
-But why is "six times as rare, so six times as many throws" wrong? Compare one throw of one die with six throws of two dice. The one die shows a six with the chance $\frac16\approx0.167$. The six throws have $\frac1{36}$ each, and six times $\frac1{36}$ is $\frac16$ as well. But chances may only be added if the events exclude each other, and here a double six can come twice in the same six throws. Such an evening would be counted double. The true chance is only $1-\left(\frac{35}{36}\right)^6\approx0.156$. For each group of six throws a little is missing, and four such groups fall below the half.
+But why is "six times as rare, so six times as many throws" wrong? Compare one throw of one die with six throws of two dice. The one die shows a six with the chance $\frac16\approx0.167$. The six throws have $\frac1{36}$ each, and six times $\frac1{36}$ is $\frac16$ as well. But chances may only be added if the events exclude each other, and here a double six can come twice in the same six throws. Such an evening would be counted double. The true chance is only $1-\left(\frac{35}{36}\right)^6\approx0.156$. So six throws of two dice are a little worse than one throw of one die. The $24$ throws are four such groups against four throws of one die, and the loss is enough to bring $0.518$ down to $0.491$.
 
 ::: {.verse}
 **Count the Losers**
@@ -125,9 +127,9 @@ There was still the accusation. Now the court could ask a proper question: how s
 | 100 | 0.060 | a bad week |
 | 200 | 0.0036 | let me see the dice |
 
-![Figure 5. How often good dice fail so long. After 200 failures it is time to look at the dice and not at the sky.](figs/05-en.svg)
+![Figure 5. How often good dice fail so long. After 200 failures it is time to look at the dice.](figs/05-en.svg)
 
-After $200$ failures the calculation is still correct, but one can doubt what we put into it. The $\frac1{36}$ was an assumption. Perhaps one die has two fives and no six. And see what follows from that. If the dice are good, the next throw has $\frac1{36}$ as always. If they are false, it has probably less. In neither case is a double six due. A long row of failures is a reason to look at the dice, and never a reason to bet more.
+Take care with the $0.0036$. It is the chance of the failures, given good dice. It is not the chance that the dice are good, given the failures. For that one would also have to know how common false dice are, as one had to know the number of yellow cabs. But after $200$ failures one can doubt what we put into the calculation. The $\frac1{36}$ was an assumption. Perhaps one die has two fives and no six. Then the next throw has the chance $0$. If the dice are good, it has $\frac1{36}$ as always. In neither case is a double six due, and in neither case should one bet more.
 
 ## The road so far
 
