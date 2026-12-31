@@ -26,5 +26,5 @@ if __name__ == '__main__':
     assert (-3) * (-3) == 9 > -3 and not -3 > 1
     assert [x for x in range(-50, 51) if x * x > x and not x > 1] == list(range(-50, 0))
     assert not [s for s in range(-50, 51) if 0 < s < 1]
-    assert all(b == a * a or a * a < a for a, b in zip(HALVES, HALVES[1:]))
+    assert all(b == a * a or a * a < a for a, b in zip(HALVES[:-1], HALVES[1:], strict=True))
     assert all(0 < s * s < s for s in HALVES)

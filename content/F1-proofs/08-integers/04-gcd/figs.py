@@ -133,7 +133,7 @@ def way_up(t, num):
 
 def wrong_pair(t, num):
     s, u = Sheet(700, 270), 30
-    for x, kept, title, fits, colour in ((40, 3, t['good'], t['fits'][0], BLUE), (380, 8, t['bad'], t['fits'][1], ORANGE)):
+    for x, kept, title, fits in ((40, 3, t['good'], t['fits'][0]), (380, 8, t['bad'], t['fits'][1])):
         s.text(x, 26, title, at='start', bold=True, size=18)
         for j, long in enumerate((8, 3)):
             y = 46 + j * 40

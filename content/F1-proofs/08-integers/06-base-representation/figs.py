@@ -96,10 +96,10 @@ def there_and_back(t, num):
     s, y = Sheet(700, 250), 122
     stops, signs = [0, 1, 16, 200], digits(STONES, 12)
     xs = [60, 252, 444, 636]
-    for x, n in zip(xs, stops):
+    for x, n in zip(xs, stops, strict=True):
         s.rect(x - 42, y - 30, 84, 60, SAND, INK, 1.6, r=10)
         s.text(x, y + 9, n, bold=True, size=24)
-    for a, b, d, k in zip(xs, xs[1:], signs, (2, 1, 0)):
+    for a, b, d, k in zip(xs[:-1], xs[1:], signs, (2, 1, 0), strict=True):
         m = (a + b) / 2
         s.path(f'M{b - 14} {y - 34}Q{m} {y - 82} {a + 20} {y - 40}', stroke=ORANGE, width=2.5)
         s.arrow(a + 26, y - 43, a + 14, y - 34, ORANGE, 2.5)

@@ -71,7 +71,7 @@ def boxes(t, num):
 def steps(t, num):
     s, u, y0 = Sheet(700, 350), 20, 170
     s.line(30, y0, 670, y0, INK, 1.5)
-    for i, (n, value) in enumerate(STEPS):
+    for i, (_, value) in enumerate(STEPS):
         x = 48 + i * 90
         top = y0 - value * u if value > 0 else y0
         if value:

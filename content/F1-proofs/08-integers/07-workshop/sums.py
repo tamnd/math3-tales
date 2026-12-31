@@ -68,4 +68,4 @@ if __name__ == '__main__':
     # the next door
     assert [n for n in RODS if not parts(n)] == [2, 3, 5, 7, 11, 13] and parts(12) == [2, 3, 4, 6] and parts(9) == [3]
     whole = [n for n in RODS if not parts(n)]
-    assert [b - a for a, b in zip(whole, whole[1:])] == [1, 2, 2, 4, 2] and all(13 % k for k in range(2, 7)) and 13 / 7 < 2
+    assert [b - a for a, b in zip(whole[:-1], whole[1:], strict=True)] == [1, 2, 2, 4, 2] and all(13 % k for k in range(2, 7)) and 13 / 7 < 2

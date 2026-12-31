@@ -1,5 +1,5 @@
 """The five pictures of the workshop of F1 Chapter 8: three pairs of jugs, a sheet before and after the cutting, five cups, and the rods of the next chapter."""
-from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
 from sums import CUPS, PAIRS, RODS, SHEET, TUB, cups, parts, squares
 
 WATER, WOOD = '#9cc3e6', '#8a6b45'

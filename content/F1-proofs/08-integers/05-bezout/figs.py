@@ -70,7 +70,7 @@ def yard(t, num):
 
 def four_steps(t, num):
     s = Sheet(700, 250)
-    for i, (step, level) in enumerate(zip(STEPS, LEVELS)):
+    for i, (step, level) in enumerate(zip(STEPS, LEVELS, strict=True)):
         x = 26 + i * 172
         s.text(x + 66, 28, t['inn'] if step > 0 else t['outt'], size=17, bold=True)
         if step > 0:
