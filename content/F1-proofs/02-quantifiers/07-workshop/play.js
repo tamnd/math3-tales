@@ -21,7 +21,7 @@ Tales.start('two-papers', (box, lang) => {
   const count = text(424, 210, '', { 'font-size': 26, 'font-weight': 'bold' }), left = { 'text-anchor': 'start' }, bold = { 'font-weight': 'bold' };
   const a = text(380, 380, '', bold), b = text(380, 406, '', bold);
   svg.append(text(236, 24, vi ? 'cửa' : 'door', { 'font-size': 15 }), text(30, 58, vi ? 'chìa' : 'key', { 'font-size': 15 }), ...heads, ...names, ...cells.flat().map(q => q.g), count, text(424, 234, vi ? 'dấu' : 'dots', { 'font-size': 15 }),
-    text(90, 380, vi ? 'A: cửa nào cũng có chìa' : 'A: each door has a key', left), a, text(90, 406, vi ? 'B: một chìa cho mọi cửa' : 'B: one key for all doors', left), b);
+    text(90, 380, vi ? 'Tờ A: cửa nào cũng có chìa' : 'Paper A: each door has a key', left), a, text(90, 406, vi ? 'Tờ B: một chìa cho mọi cửa' : 'Paper B: one key for all doors', left), b);
   const set = f => () => { dots = dots.map((row, r) => row.map((_, c) => f(r, c))); draw(); };
   const button = (s, f) => el('button', { type: 'button', onclick: set(f) }, s);
   function draw() {
@@ -35,7 +35,7 @@ Tales.start('two-papers', (box, lang) => {
     const door = DOORS[empty.indexOf(true)], key = KEYS[full.indexOf(true)];
     if (isA && !isB) best = Math.max(best, n);
     let words;
-    if (!isA) words = vi ? `Cửa ${door} không có chiếc chìa nào, nên tờ A sai. ` + (n === MOST ? 'Đủ 20 dấu rồi, nhưng các chỗ hở dồn vào một cột.' : 'Hãy chấm một dấu vào cột ấy.') : `Door ${door} has no key, so paper A is false. ` + (n === MOST ? 'There are 20 dots, but all the gaps stand in one column.' : 'Put a dot into its column.');
+    if (!isA) words = vi ? `Cửa ${door} không có chiếc chìa nào, nên tờ A sai. ` + (n === MOST ? 'Đủ 20 dấu rồi, nhưng các chỗ hở dồn vào một cột.' : 'Hãy đặt một dấu vào cột ấy.') : `Door ${door} has no key, so paper A is false. ` + (n === MOST ? 'There are 20 dots, but all the gaps stand in one column.' : 'Put a dot into its column.');
     else if (isB) words = vi ? `Hàng ${key} đầy, nên tờ B đúng. Hãy bớt một dấu ở hàng ấy.` : `Row ${key} is full, so paper B is true. Take a dot out of it.`;
     else if (n === MOST) words = vi ? 'Tờ A đúng, tờ B sai, với 20 dấu. Mỗi hàng còn một chỗ hở. Thêm một dấu nữa thì chuyện gì xảy ra?' : 'Paper A is true and paper B is false, with 20 dots. Each row has one gap left. What happens with one dot more?';
     else words = vi ? `Tờ A đúng, tờ B sai, với ${n} dấu. Nhiều nhất từ đầu đến giờ: ${best}. Còn thêm được không?` : `Paper A is true and paper B is false, with ${n} dots. Your best so far: ${best}. Can you add more?`;

@@ -57,6 +57,10 @@ if __name__ == '__main__':
     assert len(ones) == 3125 and sum(len(set(r)) == 1 for r in ones) == 5
     likes = {('Anna', 'Ben'), ('Ben', 'Cara'), ('Cara', 'Anna')}
     people = ('Anna', 'Ben', 'Cara')
-    assert each_has(lambda x, y: (x, y) in likes, people, people) and not one_for_all(lambda x, y: (x, y) in likes, people, people)
+    arrows = [(x, y) for x in people for y in people if x != y]
+    drawings = [{a for i, a in enumerate(arrows) if m >> i & 1} for m in range(64)]
+    loved = [w for w in drawings if any(all((x, y) in w for x in people if x != y) for y in people)]
+    fine = [w for w in drawings if w not in loved and each_has(lambda x, y, w=w: (x, y) in w, people, people)]
+    assert len(fine) == 2 and likes in fine and {(y, x) for x, y in likes} in fine
     assert all((a + b) % 2 == 0 for a in range(1, 200, 2) for b in range(1, 200, 2)) and [a + b for a, b in PAIRS] == [2, 8, 16, 36]
     print('ok')

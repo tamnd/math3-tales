@@ -4,7 +4,7 @@ from sums import DOORS, HAND, JARS, KEYS, LIDS, PAIRS, RULES, THURSDAY
 
 TEXT = {
     'en': dict(
-        door='door', key='key', a='A: each door has a key', b='B: one key for all doors', yes='true', no='false', dots='13 dots',
+        door='door', key='key', a='Paper A: each door has a key', b='Paper B: one key for all doors', yes='true', no='false', dots='13 dots',
         fits='the lid fits', covers='the lid covers', jar='jar', lid='lid', alice='Alice shows', oliver='Oliver shows', rules=('together there are five', 'the product is 0'), full='full row', each='a mark in each column',
         even='even', beyond='and these?', more='without an end',
         titles=['The table of Thursday evening with 13 dots. Paper A is true and paper B is false',
@@ -12,11 +12,11 @@ TEXT = {
                 'Two tables of six by six hands. On the left the marks run along a slanted line. On the right the first row and the first column are full',
                 'A lantern lights four pairs of odd numbers with even sums. To the right the row goes on into the dark with question marks']),
     'vi': dict(
-        door='cửa', key='chìa', a='A: cửa nào cũng có chìa', b='B: một chìa cho mọi cửa', yes='đúng', no='sai', dots='13 dấu',
-        fits='nắp vặn vừa', covers='nắp đậy kín', jar='lọ', lid='nắp', alice='Alice giơ', oliver='Oliver giơ', rules=('cộng lại được năm', 'tích bằng 0'), full='hàng đầy', each='cột nào cũng có dấu',
-        even='chẵn', beyond='còn đây?', more='đi mãi không hết',
+        door='cửa', key='chìa', a='Tờ A: cửa nào cũng có chìa', b='Tờ B: một chìa cho mọi cửa', yes='đúng', no='sai', dots='13 dấu',
+        fits='nắp vặn vừa', covers='nắp che hết miệng', jar='lọ', lid='nắp', alice='Alice giơ', oliver='Oliver giơ', rules=('cộng lại được năm', 'tích bằng 0'), full='hàng đầy', each='cột nào cũng có dấu',
+        even='chẵn', beyond='còn những cặp này?', more='đi mãi không hết',
         titles=['Bảng tối thứ Năm có 13 dấu. Tờ A đúng, tờ B sai',
-                'Hai bảng gồm ba nắp và ba lọ. Bên trái chỉ có dấu trên đường chéo. Bên phải cái nắp rộng 9 cm đậy được cả ba lọ',
+                'Hai bảng gồm ba nắp và ba lọ. Bên trái chỉ có dấu trên đường chéo. Bên phải cái nắp rộng 9 cm che hết miệng cả ba lọ',
                 'Hai bảng sáu nhân sáu cách giơ tay. Bên trái các dấu nằm trên một đường xiên. Bên phải hàng đầu và cột đầu đều đầy',
                 'Ngọn đèn rọi vào bốn cặp số lẻ có tổng chẵn. Về bên phải dãy ấy đi vào chỗ tối với những dấu hỏi']),
 }
