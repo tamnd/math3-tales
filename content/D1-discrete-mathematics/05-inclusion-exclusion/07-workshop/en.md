@@ -13,7 +13,7 @@ Professor Abel had come in to ask whether there was anything for him, and he sta
 
 ### First experiment: eighteen paper clips
 
-You need twelve old envelopes and six paper clips in each of three colours. A blue clip means "wet", an orange one "torn" and a green one "paw prints". So the blue clips together are the list of the wet envelopes. An envelope can have several clips, but no two of the same colour.
+You need twelve old envelopes and six paper clips in each of three colours. A blue clip means "wet", an orange one "torn" and a purple one "paw prints". So the blue clips together are the list of the wet envelopes. An envelope can have several clips, but no two of the same colour.
 
 There are two rules:
 
@@ -25,27 +25,27 @@ This is what a head office would know: six wet, six torn, six with paw prints, a
 So the question is a different one. *What is the smallest number of damaged envelopes, and what is the greatest?* And before you begin, guess this: if more envelopes have all three colours, are there then fewer damaged ones, or more?
 
 ::: {.play #paper-clips}
-![Figure 1. The start: six envelopes with all three clips. Each list has six, but every two lists share six instead of three.](figs/01-en.svg)
+![Figure 1. The start: six envelopes with all three clips. Each list has six envelopes, but every two lists share six and not yet three.](figs/01-en.svg)
 
-On paper: move the clips one at a time, and keep a small table with six numbers, three for the lists and three for the pairs. When it says 6, 6, 6 and 3, 3, 3, count the envelopes with a clip. Then look for another way. The sum of 5.1 tells you why there is more than one: all its numbers are known but the last.
+On paper: move the clips one at a time, and keep a small table with six numbers, three for the lists and three for the pairs of colours. When each list has 6 and each pair has 3, count the envelopes with a clip. Then look for another way. The sum of 5.1 tells you why there is more than one: all its numbers are known but the last.
 :::
 
 ### Second experiment: cards in the dark
 
 You need five cups in a row, numbered from $1$ to $5$, and five cards with the same numbers. The cups are the envelopes, the cards are the letters. Shuffle the cards with your eyes closed and put one in each cup. Then look how many are right. Write a stroke in a table and begin again.
 
-The five cards can lie in $5!=120$ ways, and all are equally likely. So Alice first counted how often each result occurs among these $120$. For $k$ right cards she chose the $k$ cards and left the others all wrong, as in 5.3. Then they played $120$ rounds. (For this page a computer mixed the cards, with random numbers. Your evening will have other numbers.)
+The five cards can lie in $5!=120$ ways, and all are equally likely. So Alice first counted how often each result occurs among these $120$. For $k$ right cards she chose the $k$ cards and left the others all wrong, as in 5.3. Below that stands one evening of $120$ rounds. The cards for it were mixed by a computer, and your evening will have other numbers.
 
 | Right cards | 0 | 1 | 2 | 3 | 4 | 5 |
 |---|---:|---:|---:|---:|---:|---:|
 | Among the 120 ways | 44 | 45 | 20 | 10 | 0 | 1 |
 | One evening of 120 rounds | 46 | 43 | 21 | 10 | 0 | 0 |
 
-![Figure 2. Five cards, 120 rounds. The outlines are the count of all ways, the full bars are the evening.](figs/02-en.svg)
+![Figure 2. Five cards, 120 rounds. The orange outlines and numbers are the count of all ways, the blue bars and numbers are the evening.](figs/02-en.svg)
 
 The one way with all five right did not turn up, and that is no fault. One in $120$ does not mean once in every $120$ rounds. But the $0$ under the four is of another kind. You can play for a hundred years and never put a stroke there. Do you still know why?
 
-Then the night sorter offered a bet. *You win if not one card is right. You may choose the number of cards yourself, from one to ten. How many do you take?* Oliver took ten, because with ten there is so much that can go wrong. Make your own choice first. On a screen you can play a thousand rounds with one press.
+Then the night sorter offered a bet. *You win if not one card is right. You may choose the number of cards yourself, from one to ten. How many do you take?* Oliver took ten, because with ten there is so much that can go wrong. Make your own choice first.
 
 ::: {.play #dark-cups}
 ![Figure 3. One round with five cards. The third card is right, so this round is lost.](figs/03-en.svg)
@@ -59,7 +59,7 @@ You need squared paper and a dark pencil. Draw four rows of thirty squares. They
 
 Guess first: how many of the $120$ squares stay white? And will they lie about at random?
 
-There are $32$, eight in each row, and they stand below each other like windows. This is so because $30$ is a multiple of $2$, of $3$ and of $5$. If you add $30$ to a number, it keeps each of these divisors, and it gets no new one of them. The eight columns are the numbers up to $30$ that are coprime with $30$, so $\varphi(30)=8$. Now hold the paper up to a mirror. The first row looks the same from the right as from the left, if you leave out its last square. For if $k$ has a divisor in common with $30$, then $30-k$ has it too.
+There are $32$, eight in each row, and they stand below each other like windows. This is so because $30$ is a multiple of $2$, of $3$ and of $5$. If you add $30$ to a number, it keeps each of these divisors, and it gets no new one of them. The eight columns are the numbers up to $30$ that are coprime with $30$, so $\varphi(30)=8$. Now hold the paper up to a mirror. The first row looks the same from the right as from the left, if you leave out its last square. For if a number greater than $1$ divides both $k$ and $30$, then it divides $30-k$ too.
 
 ![Figure 4. Above: white squares after 2, 3 and 5. Below: the multiples of 7 are struck out too, in orange.](figs/04-en.svg)
 
@@ -74,9 +74,9 @@ Now the $7$. It does not fit into rows of thirty, and it hits five white squares
 
 $$120-141+56-8+0=27$$
 
-And what are these $27$? One of them is the number $1$. Each of the others is a **prime**, a number with exactly two divisors. For suppose that one of them is a product of two smaller numbers. Neither of the two can have a divisor $2$, $3$, $5$ or $7$, so both are at least $11$, and the product is at least $121$. The paper stops one square before that.
+And what are these $27$? One of them is the number $1$. Each of the others is a **prime**, which only $1$ and the number itself divide. For suppose that one of them is a product of two smaller numbers. Both of these are greater than $1$, and neither can be a multiple of $2$, $3$, $5$ or $7$. But all the numbers from $2$ to $10$ are multiples of one of these four. So both factors are at least $11$, and the product is at least $121$. The paper stops one square before that.
 
-So there are $26$ primes on white squares, and $2$, $3$, $5$ and $7$ themselves have been blacked out. Together that makes $30$ primes up to $120$. The sum has counted them, and it does not know the name of a single one.
+So there are $26$ primes on white squares, and $2$, $3$, $5$ and $7$ themselves have been blacked out. Together that makes $30$ primes up to $120$. The sum tells us how many there are. Which numbers they are, only the paper shows.
 
 ## Puzzles
 
@@ -103,9 +103,9 @@ So there are $26$ primes on white squares, and $2$, $3$, $5$ and $7$ themselves 
 8. Eight. At most $90-14+3=79$ letters are damaged, and at least $90-14=76$. For each of these numbers one needs eight packets.
 9. $276-368+180-32=56$, as in the table of 5.2. A letter with one fault is counted once. With two: $2-2\cdot1=0$. With three: $3-2\cdot3+3\cdot1=0$. With four: $4-2\cdot6+3\cdot4-4\cdot1=0$. A letter without a fault is on no list.
 
-*The eighteen clips.* The smallest number is $9$, and the greatest is $12$. If $k$ envelopes have all three colours, then $18-9+k=9+k$ envelopes are damaged, and $k$ can be $0$, $1$, $2$ or $3$. With $k=0$ there are three blue and orange, three blue and green, three orange and green. With $k=3$ three envelopes have all colours, and nine have one clip each. So more envelopes with all three colours mean **more** damaged ones. The pairs are used up sooner, and the other clips must lie alone.
+*The eighteen clips.* The smallest number is $9$, and the greatest is $12$. If $k$ envelopes have all three colours, then $18-9+k=9+k$ envelopes are damaged, and $k$ can be $0$, $1$, $2$ or $3$. With $k=0$ there are three blue and orange, three blue and purple, three orange and purple. With $k=3$ three envelopes have all colours, and nine have one clip each. So more envelopes with all three colours mean **more** damaged ones. The pairs are used up sooner, and the other clips must lie alone.
 
-*The bet.* Two cards. Then you win in one round of two. With one card you can never win, and with three you win in one of three. The best after two is four cards with $0.375$. For five the chance is about $0.367$, and for six and for ten about $0.368$. Ten is not bad because there are so many cards. Two is good because the sum stops just after the first part that gives back. And why is there never a stroke under the four? If four cards are right, there is only one cup left for the fifth, and it is its own.
+*The bet.* Two cards. Then you win in one round of two. With one card you can never win, and with three you win in one of three. The best after two is four cards with $0.375$. For five the chance is about $0.367$, and for six and for ten about $0.368$. Look at the sum: after $1-1=0$ the part $\frac12$ is given back, and with two cards the sum ends there. With more cards $\frac16$ is taken away next, and what comes after that never gives it all back. And why is there never a stroke under the four? If four cards are right, there is only one cup left for the fifth, and it is its own.
 :::
 
 ## The notebook of the chapter
@@ -117,11 +117,11 @@ By eleven o'clock the tea was cold. Alice wrote the whole chapter on the back of
 | Wet or torn | How many are on a list? | Wet, torn, paw prints | $\lvert A\rvert+\lvert B\rvert-\lvert A\cap B\rvert$ | Find what "both" means |
 | Take away, give back | How many have no fault? | Any number of faults | $N-S_1+S_2-S_3+\cdots$ | "At least these faults", and not "only these" |
 | Not one is right | How likely is it that all are wrong? | A letter that is right | $D_n=n!\left(1-1+\frac12-\cdots\right)$ | Near $\frac1e$, and never there |
-| Nobody goes without | How many ways leave nobody out? | A tray without a letter | $3^7-3\cdot2^7+3$ | One each and then the rest counts twice |
+| Nobody goes without | How many ways leave nobody out? | A tray without a letter | $3^7-3\cdot2^7+3$ | One each and then the rest counts too often |
 | Sharing nothing | How many labels stay long? | A prime that divides both | $n\left(1-\frac1p\right)\left(1-\frac1q\right)\cdots$ | Primes only, each of them once |
-| The boat | What is an unfinished sum worth? | Any | $S_1-S_2\le D\le S_1$ | The side is sure, but not that it comes nearer |
+| The boat | What is an unfinished sum worth? | Any | $S_1-S_2\le D\le S_1$ | Longer is not always nearer |
 
-Under it she wrote what they have in common. It is easy to ask how many things have at least these faults. It is hard to ask how many have none. The changing signs lead from the easy questions to the hard one.
+In the last row $D$ is the number of damaged letters. Under the table Alice wrote what the six tales have in common. We count how many things have at least certain faults, because for that a look at the lists is enough. Then the changing signs give us the number of things that have none.
 
 ::: {.verse}
 **The Long Table**
@@ -138,8 +138,8 @@ Under it she wrote what they have in common. It is easy to ask how many things h
 |
 | When what is right is hard to find,
 |     Then count what has gone wrong,
-| And keep the changing signs in mind:
-|     They change the whole way long.
+| And keep the changing signs in mind,
+|     Plus, minus, all along.
 :::
 
 At midnight the night sorter remembered that there was something for the professor after all. On the shelf lay an eighth letter without an address, and nobody else had asked for one. The professor read it under the lamp. It was four pages long and all about libraries, and he said that he had seldom agreed so completely with anybody. He went home to answer it.

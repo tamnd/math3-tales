@@ -25,6 +25,12 @@ The place is the sorting room of the post after a storm. The guest is the night 
 - Two faults only: 130 damaged and 45 sound. Three faults: 140 damaged and 35 sound.
 - The sack of 5.6 is another post: 1000 letters and five kinds of damage. The sums are 608, 307, 113, 27, 3, and 390 letters are damaged.
 
+## Things that must agree
+
+- The head office gets four reports: three in 5.1, the fourth in 5.2.
+- In 5.3 the ten people who got a wrong letter come to the sorting room. The lady to whom nobody writes comes along as the eleventh, a neighbour. In 5.4 she cannot come, because one of the ten has asked her to supper.
+- The faults have one name each in Vietnamese: ướt, rách, dấu chân, mất tem. In the pictures wet is blue, torn is orange and paw prints are purple, also for the paper clips.
+
 ## Limits
 
 - Nobody in this chapter says how many letters are right on average. That is tale 15.4.

@@ -1,7 +1,7 @@
 // Two plays: eighteen paper clips on twelve envelopes, and a bet on cards in the dark.
 Tales.start('paper-clips', (box, lang) => {
-  const { el } = Tales, vi = lang === 'vi', INK = '#3b3a36', TINT = ['#2a6fbb', '#d9730d', '#4c8a57'];
-  const NAME = vi ? ['ướt', 'rách', 'vết chân mèo'] : ['wet', 'torn', 'paw prints'], COLOUR = vi ? ['Xanh dương', 'Cam', 'Xanh lá'] : ['Blue', 'Orange', 'Green'];
+  const { el } = Tales, vi = lang === 'vi', INK = '#3b3a36', TINT = ['#2a6fbb', '#d9730d', '#8a4b8f'];
+  const NAME = vi ? ['ướt', 'rách', 'dấu chân'] : ['wet', 'torn', 'paw prints'], COLOUR = vi ? ['Xanh dương', 'Cam', 'Tím'] : ['Blue', 'Orange', 'Purple'];
   const start = () => Array.from({ length: 12 }, (_, i) => [i < 6, i < 6, i < 6]);
   const PAIRS = [[0, 1], [0, 2], [1, 2]], found = new Set();
   let on = start(), hand = 0;

@@ -3,8 +3,8 @@ import kit
 from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
 from sums import EVENING, LAST, TALLY, WHITE
 
-GREEN = '#4c8a57'
-CLIPS = (BLUE, ORANGE, GREEN)
+PLUM = '#8a4b8f'  # the paw prints, as in 5.1
+CLIPS = (BLUE, ORANGE, PLUM)
 
 TEXT = {
     'en': dict(
@@ -12,7 +12,7 @@ TEXT = {
         lists=('wet', 'torn', 'paw prints'), right='right cards', ways='all 120 ways', evening='one evening', five='without the multiples of 2, 3 and 5', seven='and without the multiples of 7'),
     'vi': dict(
         titles=['Sáu phong bì, mỗi cái ba chiếc kẹp', 'Mọi cách và một buổi tối', 'Một lượt với năm tấm thẻ', 'Cái sàng ba mươi cột', 'Lối đi và những viên đá'],
-        lists=('ướt', 'rách', 'vết chân mèo'), right='số thẻ đúng cốc', ways='cả 120 cách', evening='một buổi tối', five='đã bỏ các bội của 2, 3 và 5', seven='bỏ thêm các bội của 7'),
+        lists=('ướt', 'rách', 'dấu chân'), right='số thẻ đúng cốc', ways='cả 120 cách', evening='một buổi tối', five='đã bỏ các bội của 2, 3 và 5', seven='bỏ thêm các bội của 7'),
 }
 
 
@@ -43,7 +43,8 @@ def tally(t, num):
     for k in range(6):
         s.rect(X(k) - 30, Y(EVENING[k]), 60, 4 * EVENING[k], '#9dbfe0')
         s.rect(X(k) - 36, Y(TALLY[k]), 72, 4 * TALLY[k], stroke=ORANGE, width=2.5)
-        s.text(X(k), Y(max(TALLY[k], EVENING[k])) - 9, EVENING[k], INK, bold=True, size=16)
+        for x, n, c in ((X(k) - 16, TALLY[k], ORANGE), (X(k) + 16, EVENING[k], BLUE)):
+            s.text(x, Y(max(TALLY[k], EVENING[k])) - 9, n, c, bold=True, size=16)
         s.text(X(k), 260, k, INK, size=16)
     s.text(X(2.5), 282, t['right'], INK, size=15)
     s.rect(440, 34, 22, 16, stroke=ORANGE, width=2.5)
