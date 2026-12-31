@@ -26,7 +26,10 @@ if __name__ == '__main__':
     assert sum(left(LETTERS, n) for n in range(6)) == 340
     # the first head and the first six
     assert abs(sum(.5 ** (n - 1) for n in range(1, 60)) - 2) < 1e-12 and abs(sum((5 / 6) ** (n - 1) for n in range(1, 400)) - 6) < 1e-12
+    for q in (F(1, 2), F(1, 6), F(1, 50)):                 # each column adds the part q of what is missing to 1/q
+        assert all((1 - q) ** (n - 1) == q * (1 / q - sum((1 - q) ** (j - 1) for j in range(1, n))) for n in range(1, 30))
     # the ferry
+    assert all(abs((60 - x) * (60 - x) / 1800 / 2 - ferry(x)) < 1e-12 for x in range(61))   # half of length times height
     n = 6000
     assert abs(sum(ferry((i + .5) * 60 / n) * 60 / n for i in range(n)) - 20) < 1e-5
     assert [round(ferry(x), 2) for x in (0, 15, 30, 45, 60)] == [1, .56, .25, .06, 0]

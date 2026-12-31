@@ -1,5 +1,5 @@
 ---
-title: Count the Days That Are Left
+title: Count the Letters That Are Left
 form: 2
 quote: "A letter that stays in the bag for five mornings is five letters, if you have to carry it."
 by: "The postman, to Mr Edmund"
@@ -14,7 +14,7 @@ He had written down 100 letters and how many mornings each of them was carried:
 | Letters | 30 | 30 | 20 | 10 | 10 |
 | Mornings times letters | 30 | 60 | 60 | 40 | 50 |
 
-The last line adds up to 240 pennies, so the mean is $2.4$ mornings. This was as it should be, a rod with five hooks. It had taken him an hour, because he had gone through it letter by letter, and twice.
+The last line adds up to 240 pennies, so the mean is $2.4$ mornings. This is correct: it is the rod of 4.1 with five hooks. It had taken him an hour, because he had gone through it letter by letter, and twice.
 
 The postman had taken three minutes. On the first morning, he said, all 100 letters are in the bag. On the second morning 30 are gone, and he carries 70. Then 40, then 20, then 10, and then the bag is empty. He added up: $100+70+40+20+10=240$.
 
@@ -22,9 +22,9 @@ The postman had taken three minutes. On the first morning, he said, all 100 lett
 
 ## The same boxes
 
-It was not. Let Alice draw it. For each letter she puts one small box for each morning that it is carried, all in one row from the left. A letter that is carried 3 mornings has 3 boxes. She writes the long rows at the bottom and the short ones at the top, and there stands a staircase.
+It was not. Let Alice draw it. For each letter she puts one small box for each morning that it is carried, all in one row from the left. A letter that is carried 3 mornings has 3 boxes. She draws the long rows at the bottom and the short ones at the top, and there stands a staircase. A hundred rows need much paper, so in Figure 1 each row stands for ten letters that are carried equally long.
 
-![Figure 1. The boxes of the hundred letters, each row stands for ten letters. On the left the boxes are counted by rows, on the right by columns.](figs/01-en.svg)
+![Figure 1. The boxes of the hundred letters. One box in the picture is ten letters on one morning, that is, 10 pennies. On the left the boxes are counted by rows, on the right by columns.](figs/01-en.svg)
 
 Mr Edmund counts along the **rows**: how long is each letter in the bag? The postman counts down the **columns**: how many letters are there this morning? In the first column stands every letter, in the second every letter that is carried on at least 2 mornings, and so on. Each penny is one box, and both count the same boxes. It is the turned napkin from 4.4 once more.
 
@@ -47,15 +47,15 @@ This is exactly 1 too much. A letter that is carried on 3 mornings has the boxes
 ::: {.verse}
 **Still in the Bag**
 
-| One hundred the first day, and seventy next,
-| Then forty, whose writing had left him perplexed.
-| Then twenty, then ten that nobody would claim.
-| He adds what he carries. The sum is the same.
+| One hundred, then seventy, forty, a score,
+| And ten on the last day, and then there's no more.
+| The postman counts letters, and adds as he goes:
+| The sum is the same that the clerk's paper shows.
 |
 | The clerk takes a letter and asks for its days,
-| The postman a morning and counts what still stays.
-| One goes by the rows, and by columns the other,
-| And each finds the number, not asking his brother.
+| The postman takes mornings and counts what still stays.
+| The boxes they count are the same for the two,
+| And rows give the number that columns give too.
 :::
 
 ## The gentleman at breakfast
@@ -66,29 +66,29 @@ When is he still throwing at the throw $n$? When the first $n-1$ throws were all
 
 $$1+\tfrac12+\tfrac14+\tfrac18+\cdots=2$$
 
-Half of what is missing to 2 is added each time. That was all.
+After the first column 1 is missing to 2, and each new column adds half of what is missing. So the sum comes as near to 2 as we like, and it is 2.
 
-With a die he would throw until the first six. Then the chance to be still throwing shrinks each time to $\frac56$ of what it was. Call the sum $S$. The sum is 1, and then follows the same sum once more, but $\frac56$ as large. Thus $S=1+\frac56S$, and therefore $S=6$. In the same way, if each throw succeeds with the chance $q$, the mean number of throws is $\frac1q$. A thing with a chance of one in fifty lets you wait 50 throws on average.
+With a die he would throw until the first six. Then the chance to be still throwing becomes $\frac56$ as large with each throw, and the columns are $1$, $\frac56$, $\frac{25}{36}$ and so on. Compare the sum with 6. After the first column 5 is missing. The second column adds $\frac56$, one sixth of that. Now $\frac{25}6$ is missing, and the third column adds $\frac{25}{36}$, again one sixth. So the missing part becomes $\frac56$ as large each time. It shrinks to nothing, and the mean is 6 throws. In the same way, if each throw succeeds with the chance $q$, then each column adds the part $q$ of what is missing to $\frac1q$, and the mean number of throws is $\frac1q$. A thing with a chance of one in fifty lets you wait 50 throws on average.
 
 ![Figure 2. The chance that one is still throwing, for the coin and for the die. The columns of the coin have the area 2, and those of the die, without end, the area 6.](figs/02-en.svg)
 
 ## A rod without gaps, once more
 
-For the ferry there are no columns, since its delay may be any number between 0 and 60 minutes. But one can stand at the quay and look at the clock. At each moment $x$ there is a chance that the ferry is still missing. With the board of 4.2 it is
+For the ferry there are no columns, since its delay may be any number between 0 and 60 minutes. But one can stand at the quay and look at the clock. At each moment $x$ there is a chance that the ferry is still missing. The board of 4.2 is a triangle with the length 60 and the area 1. To the right of the moment $x$ lies a smaller triangle of the same shape, with the length $60-x$. At $x=30$ it is half as long and half as high, so its area is $\frac14$. For any $x$ the length and the height are both multiplied by $\frac{60-x}{60}=1-\frac x{60}$, and so the chance is
 
 $$\mathbb{P}(X>x)=\Bigl(1-\frac x{60}\Bigr)^2$$
 
-It begins with 1 and goes down to 0 at 60 minutes. Now make the columns as narrow as you like. What was a staircase becomes a curve, and what was a sum becomes the area below it. This area is the mean:
+It begins with 1 and goes down to 0 at 60 minutes. Now make the columns as narrow as you like. The staircase becomes a curve, and the sum becomes the area below it. This area is the mean. We take it on trust here that nothing is lost on the way, and that a curve of this shape has one third of the rectangle around it below it. N1, the volume on calculus, proves both.
 
 $$\int_0^{60}\Bigl(1-\frac x{60}\Bigr)^2dx=\frac{60}3=20$$
 
-There are the 20 minutes. This way we need no thickness, only the question whether one is still waiting.
+There are the 20 minutes again. The rule asks only for the chance that one is still waiting. Here we got it from the board, but it would also do to stand at the quay for many days and count.
 
 ![Figure 3. The chance that the ferry is still missing after x minutes. The area under the curve is the mean, 20 minutes, as large as the grey rectangle.](figs/03-en.svg)
 
 ## A game that nobody can price
 
-On the last evening a stranger came into the office. He offered no danger, but a game, and asked for its fair price. A coin is thrown until the first head. If the head comes at the first throw, the player gets 2 pennies, at the second 4, at the third 8, and with each further throw the amount doubles.
+On the last evening a stranger came into the office. He did not want to insure anything. He had a game, and asked for its fair price. A coin is thrown until the first head. If the head comes at the first throw, the player gets 2 pennies, at the second 4, at the third 8, and with each further throw the amount doubles.
 
 Mr Edmund took a new sheet.
 
@@ -98,15 +98,15 @@ Mr Edmund took a new sheet.
 | Chance | $\frac12$ | $\frac14$ | $\frac18$ | $\frac1{16}$ | $\frac1{32}$ |
 | Amount times chance | 1 | 1 | 1 | 1 | 1 |
 
-Every hook adds 1 penny, and there is no last hook. The mean is infinite! So by our rule no price is too high. Would you pay 100 pennies? Would you pay 20? In 15 cases of 16 you get at most 16 pennies back.
+Every hook adds 1 penny, and there is no last hook. The mean is infinite, as with the hiccups in 4.1. Whatever the player pays, by this table the game is worth more, and so there is no fair price. But would you pay 100 pennies for it? Would you pay 20? In 15 cases of 16 you get at most 16 pennies back.
 
 ![Figure 4. In the doubling game each hook pulls with the same strength, 1 penny, and there are hooks without end.](figs/04-en.svg)
 
-Mr Edmund did not ask about the coin. He asked about the chest. "How much is in it?" The stranger opened it, and there were 1024 pennies. So he can pay for ten throws, because $2^{10}=1024$, and nobody gets more, however long the coin shows tails. The first ten hooks give 1 penny each. All the rest has the chance $\frac1{1024}$ and pays 1024 pennies, which makes 1 penny more. **The fair price is 11 pennies.** If the chest were a thousand times as large, with $2^{20}$ pennies, the price would be 21.
+Mr Edmund asked about the chest of the stranger. "How much is in it?" The stranger opened it, and there were 1024 pennies. So he can pay for ten throws, because $2^{10}=1024$, and nobody gets more, however long the coin shows tails. The first ten hooks give 1 penny each. One case is left: all ten throws are tails. It has the chance $\frac1{1024}$, and then the stranger pays all that he has, 1024 pennies. That adds $1024\cdot\frac1{1024}=1$ penny more. **The fair price is 11 pennies.** If the chest were a thousand times as large, with $2^{20}$ pennies, the price would be 21.
 
 ![Figure 5. Chests with 32, 1024 and 1,048,576 pennies, not drawn to scale. Each doubling of the chest adds only 1 penny to the price.](figs/05-en.svg)
 
-The infinite price belonged to a chest without a bottom. A mean is as good as the table that it comes from, and in this table stood money that did not exist.
+The first table contained amounts that no chest can pay, and only for this reason its mean was infinite.
 
 ## The road so far
 
@@ -118,6 +118,8 @@ He left the brass rod to Alice and Oliver. The marks had been rubbed off by all 
 
 ## The mathematical secret
 
+> The mean (the expected value) of a random variable that is never below 0 can be found from the chances of "still waiting".
+>
 > **Whole numbers:** if $N$ has only the values $0,1,2,\ldots$, then
 >
 > $$\mathbb{E}[N]=\sum_{n=1}^\infty\mathbb{P}(N\ge n)$$
@@ -153,6 +155,6 @@ The first line says: add the chances that $N$ is at least 1, at least 2, and so 
 
 ## History notes
 
-**The game of St Petersburg.** Nicolaus Bernoulli put the doubling game into a letter to Montmort in 1713. It got its name from the place where Daniel Bernoulli published the best-known answer in 1738: the papers of the academy in St Petersburg. Daniel did not look at the chest but at the player. One more coin is worth much to a poor man and little to a rich one, he assumed, and so the worth of money grows along a curve that becomes flatter and flatter. With this curve, a hill, the mean worth of the game is finite. He used the idea for insurance too.
+**The game of St Petersburg.** Nicolaus Bernoulli put the doubling game into a letter to Montmort in 1713. Today it is called the St Petersburg paradox, after the place where Daniel Bernoulli published the best-known answer in 1738: the papers of the academy in St Petersburg. Daniel did not look at the chest but at the player. One more coin is worth much to a poor man and little to a rich one, he assumed, and so the worth of money grows along a curve that becomes flatter and flatter. With this curve, a hill, the mean worth of the game is finite. He used the idea for insurance too.
 
 *Source: MacTutor, University of St Andrews: Daniel Bernoulli; Earliest Known Uses of Some of the Words of Mathematics, entries "St. Petersburg paradox" and "Moral expectation".*

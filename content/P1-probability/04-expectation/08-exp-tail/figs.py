@@ -5,7 +5,7 @@ from sums import LETTERS, ferry, left, purse
 BRASS, IRON, WOOD = '#c9a24a', '#8d99a6', '#d9b382'
 TEXT = {
     'en': dict(
-        rows='by rows', cols='by columns', sums=['30 + 60 + 60 + 40 + 50 = 240', '100 + 70 + 40 + 20 + 10 = 240'], morning='morning', one='one box = 10 letters',
+        rows='by rows', cols='by columns', sums=['30 + 60 + 60 + 40 + 50 = 240', '100 + 70 + 40 + 20 + 10 = 240'], morning='morning', one='one box = 10 letters', unit='pennies',
         who=['a coin until the first head', 'a die until the first six'], throw='throw', area='area {}',
         still='the chance that the ferry is still missing', minutes='minutes', mean='mean 20',
         hooks='each pull: 1 penny', more='and so on',
@@ -19,7 +19,7 @@ TEXT = {
                 'Three chests with 32, 1024 and 1,048,576 pennies and the prices 6, 11 and 21',
                 'Six steps from two ways of counting to the doubling game']),
     'vi': dict(
-        rows='theo hàng', cols='theo cột', sums=['30 + 60 + 60 + 40 + 50 = 240', '100 + 70 + 40 + 20 + 10 = 240'], morning='buổi thứ', one='một hộp = 10 lá thư',
+        rows='theo hàng', cols='theo cột', sums=['30 + 60 + 60 + 40 + 50 = 240', '100 + 70 + 40 + 20 + 10 = 240'], morning='buổi thứ', one='một hộp = 10 lá thư', unit='xu',
         who=['đồng xu, tới mặt ngửa đầu tiên', 'xúc xắc, tới mặt sáu đầu tiên'], throw='lần', area='diện tích {}',
         still='xác suất để phà vẫn chưa tới', minutes='phút', mean='trung bình 20',
         hooks='sức kéo của mỗi móc: 1 xu', more='và cứ thế',
@@ -52,6 +52,7 @@ def boxes(t, num):
                 own = [i for i, r in enumerate(rows) if r == length]
                 s.text(x0 - 12, 44 + (sum(own) / len(own) + .5) * b + 5, num(length * v), TINT[length - 1], at='end', bold=True)
         s.text(x0 + 75, 356, t['sums'][k], size=15)
+        s.text(x0 - 12, 34 if k == 0 else 324, t['unit'], GREY, at='end', size=14)
     s.text(93, 324, t['morning'], GREY, at='end', size=14)
     s.text(265, 140, t['one'], GREY, at='start', size=14)
     return s
