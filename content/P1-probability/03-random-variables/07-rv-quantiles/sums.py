@@ -1,98 +1,74 @@
-"""The numbers of P1 3.7: heights are thrown, and the two curves are read backwards. Marks 1 to 100 on the lid."""
-import random
-from fractions import Fraction as F
-from math import comb, exp, isclose, log
+"""The numbers of P1 3.7: one fair number on the wheel, and the curve of the lamp ship read backwards."""
+import runpy
+from fractions import Fraction
+from pathlib import Path
+from random import Random
 
-BACK = F(29, 6)                                         # hours from 4.10 to nine o'clock
-STAIRS = [F(sum(comb(8, j) for j in range(k + 1)), 256) for k in range(9)]
-
-
-def rope(t):
-    return F(0) if t < 0 else min((1 + F(t)) / 4, F(1))
-
-
-def ship(mark):
-    """Hours after 4.10, read backwards from the height mark/100."""
-    return max(F(0), 4 * F(mark, 100) - 1)
+lamp = runpy.run_path(str(Path(__file__).parent.with_name('03-rv-distribution-functions') / 'sums.py'))
+mail = runpy.run_path(str(Path(__file__).parent.with_name('05-rv-densities') / 'sums.py'))
+BOOK, F, clock = lamp['BOOK'], lamp['F'], lamp['clock']
+STAIR = [Fraction(n, 8) for n in (1, 4, 7, 8)]
 
 
-def people(mark):
-    return next(n for n, h in enumerate(STAIRS) if h >= F(mark, 100))
+def back(u):
+    """The first time, in hours after 4.10, at which the curve of the lamp ship has the height u."""
+    return max(4 * u - 1, 0)
 
 
-def trips(n, room):
-    return max(1, -(-n // room))
+def queue(u):
+    """The first number of noon passengers at which the stair has the height u."""
+    return next(k for k, h in enumerate(STAIR) if h >= u)
 
 
-def home(mark, crowd, room):
-    """Hours after 4.10 at which the last lamp is back."""
-    return ship(mark) + trips(people(crowd), room)
+def gap(times):
+    """The largest distance between the curve of these ships and the curve of the lamp ship."""
+    xs, n = sorted(times), len(times)
+    dots = sum(x == 0 for x in xs)
+    best = abs(dots / n - .25)
+    for i, x in enumerate(xs[dots:], dots):
+        best = max(best, (i + 1) / n - float(F(x)), float(F(x)) - i / n)
+    return best
 
 
-def clock(hours):
-    m = 250 + int(hours * 60 + F(1, 2))
-    return f'{m//60}.{m%60:02d}'
-
-
-def evenings(seed):
-    r = random.Random(seed)
-    return [(70, 78), (90, 88)] + [(r.randint(1, 100), r.randint(1, 100)) for _ in range(18)]
-
-
-SEED = 567                                              # chosen by the writer: a list like many others, with three late evenings
-MARKS = evenings(SEED)                                  # twenty evenings: mark for the ship, mark for the people
-LATE = {room: [i for i, (a, b) in enumerate(MARKS) if home(a, b, room) > BACK] for room in (2, 4)}
-
-
-def gap(marks):
-    """The largest distance between the stairs of the sample and the rope."""
-    xs, n = sorted(ship(m) for m in marks), len(marks)
-    at = [abs(F(sum(x <= y for x in xs), n) - rope(y)) for y in xs]
-    before = [abs(F(sum(x < y for x in xs), n) - rope(y)) for y in xs if y > 0]
-    return max(at + before)
-
-
-def late(room):
-    """The exact chance to be back after nine."""
-    total = F(0)
-    for n in range(9):
-        w = F(comb(8, n), 256)
-        total += w * (1 - rope(BACK - trips(n, room)))
-    return total
+rng = Random(37)
+SHIPS = [back(rng.random()) for _ in range(200)]
+MADE = [sum(x == 0 for x in SHIPS)] + [sum(k / 2 < x <= (k + 1) / 2 for x in SHIPS) for k in range(6)]
 
 
 if __name__ == '__main__':
-    assert len(MARKS) == 20 and len(LATE[2]) == 3 and LATE[4] == [] and sum(a <= 25 for a, _ in MARKS) == 5 and MARKS[-1][0] == 25
-    # the evenings that the tale tells
-    a, b = MARKS[0]
-    assert (clock(ship(a)), people(b), clock(home(a, b, 2)), clock(home(a, b, 4))) == ('5.58', 5, '8.58', '7.58')
-    a, b = MARKS[1]
-    assert (clock(ship(a)), people(b), clock(home(a, b, 2)), clock(home(a, b, 4))) == ('6.46', 6, '9.46', '8.46')
-    assert clock(ship(19)) == clock(ship(13)) == clock(ship(25)) == '4.10' and clock(ship(26)) == '4.12' and clock(ship(100)) == '7.10'
-    assert [clock(home(*MARKS[i], 2)) for i in LATE[2]] == ['9.46', '9.58', '9.41'] and [clock(home(*MARKS[i], 4)) for i in LATE[2]] == ['8.46', '8.58', '8.41']
-    # the exact chances
-    assert round(float(late(2)), 3) == .135 and round(float(late(4)), 3) == .015 and round(20 * float(late(2)), 1) == 2.7
-    # the real evening: 4.10 and three people
-    assert clock(F(trips(3, 2))) == '6.10' and clock(F(trips(3, 4))) == '5.10'
-    # the marks of the stairs; nobody can never come on this lid, eight only at mark 100
-    counts = [sum(people(k) == n for k in range(1, 101)) for n in range(9)]
-    assert counts == [0, 3, 11, 22, 27, 22, 11, 3, 1] and [round(100 * float(h), 1) for h in STAIRS] == [.4, 3.5, 14.5, 36.3, 63.7, 85.5, 96.5, 99.6, 100]
-    # the switching rule on a grid
-    for k in range(1, 101):
-        for m in range(-30, 200, 3):
-            t = F(m, 60)
-            assert (ship(k) <= t) == (F(k, 100) <= rope(t)) or (k <= 25 and t < 0 and ship(k) > t and F(k, 100) > rope(t))
-        for n in range(9):
-            assert (people(k) <= n) == (F(k, 100) <= STAIRS[n])
-    # medians, and the fourth power of nothing: exponential wait
-    assert ship(50) == 1 and people(50) == 4 and isclose(1 - exp(log(1 - .3)), .3) and round(log(2), 3) == .693
-    # the sample against the rope
-    assert float(gap([a for a, _ in MARKS])) == .09
-    # puzzles: mark 45 and mark 10; a die; the fee of 3.6
-    assert clock(ship(45)) == '4.58' and clock(ship(10)) == '4.10' and people(37) == 4 and people(36) == 3
-    die = [F(k, 6) for k in range(7)]
-    assert [next(k for k in range(1, 7) if die[k] >= u) for u in (F(1, 2), F(51, 100))] == [3, 4]
-    assert isclose(10 * .3 ** 2, .9) and isclose((.9 / 10) ** .5, .3)
-    # the play
-    assert [ship(k) * 60 for k in (55, 80, 15, 25)] == [72, 132, 0, 0] and people(70) == 5
-    print('P1 3.7: all numbers agree')
+    assert [clock(back(Fraction(u))) for u in ('0.1', '0.25', '0.4', '0.5', '0.7', '0.95')] == ['4.10', '4.10', '4.46', '5.10', '5.58', '6.58']
+    assert clock(Fraction(7, 10) * 3) == '6.16' and float(F(Fraction(3, 2))) == .625  # Oliver's first idea, and the middle of the three hours
+    assert clock(back(Fraction(3, 4))) == '6.10' and clock(back(Fraction(9, 10))) == '6.46'
+    assert BOOK == [50] + [25] * 6 and MADE == [55, 20, 18, 35, 29, 21, 22] and sum(MADE) == 200
+    # the first time on a fine grid of minutes, and the switch of the two questions
+    for i in range(1, 100):
+        u = Fraction(i, 100)
+        first = next(Fraction(m, 25) for m in range(-25, 101) if F(Fraction(m, 25)) >= u)
+        assert first == back(u)
+        assert all((back(u) <= Fraction(m, 20)) == (u <= F(Fraction(m, 20))) for m in range(-20, 81))
+        assert all((queue(u) <= k) == (u <= STAIR[k]) for k in range(4))
+    assert [round(float(F(x)), 2) for x in (1, 1.8, 2)] == [.5, .7, .75]
+    # the largest gaps of many ships
+    r = Random(37)
+    assert [round(gap([back(r.random()) for _ in range(n)]), 3) for n in (200, 2000, 20000)] == [.045, .018, .004]
+    # the noon queue: the lengths of the four pieces of the wheel, and the medians from 1 to 2
+    many = [queue(Fraction(2 * i + 1, 1600)) for i in range(800)]
+    assert [many.count(k) for k in range(4)] == [100, 300, 300, 100]
+    assert queue(Fraction(1, 2)) == 1 and STAIR[1] == Fraction(1, 2) and 1 - STAIR[0] == Fraction(7, 8) and 1 - STAIR[1] == Fraction(1, 2)
+    # from the ship back to the wheel: the mail boat has the height 0.3 at about 4.02
+    assert abs(float(mail['F'](-.1367)) - .3) < 2e-4 and round(10 - .1367 * 60) == 2
+    r, G, low = Random(307), mail['F'], 0
+    trips = []
+    while len(trips) < 40000:  # a second way to make mail boats: throw a point under the hill
+        x, y = r.uniform(-.5, .5), r.uniform(0, 1.5)
+        if y <= mail['f'](x):
+            trips.append(float(G(x)))
+    assert all(abs(sum(g <= u for g in trips) / 40000 - u) < .01 for u in (.1, .3, .5, .8))
+    late = [float(F(back(r.random()))) for _ in range(40000)]
+    assert min(late) == .25 and abs(late.count(.25) / 40000 - .25) < .01 and not any(g <= .2 for g in late)
+
+    # Think about it: the target, F(r) = r * r; the die
+    assert Fraction(1, 2) ** 2 == Fraction(1, 4) and round(.5 ** .5, 2) == .71
+    die = lambda u: next(k for k in range(1, 7) if Fraction(k, 6) >= u)
+    assert die(Fraction(4, 10)) == 3 and die(Fraction(1, 2)) == 3 and [k for k in range(1, 7) if k >= 3 and 7 - k >= 3] == [3, 4]
+    print('ok')

@@ -96,10 +96,10 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
 | 3.1 | The Ferryman Asks How Many | Người lái đò chỉ hỏi bao nhiêu | He does not want to know who comes. A rule turns each story into one number |
-| 3.2 | The Same Chances, Another Story | Cùng cơ may, khác câu chuyện | Two queues have nothing to do with each other and have the same table. He uses one ticket roll for both |
-| 3.3 | At Most This Late | Muộn nhất là chừng này | One curve says for each time how likely it is that the ship is in by then. It never goes down, and it may jump |
-| 3.4 | Only Whole People | Chỉ có người nguyên | The count of passengers has bars. Each bar is a jump of the curve |
-| 3.5 | Not a Chance but a Thickness | Không phải cơ may mà là độ dày | How thick is the chance around ten past four? A thickness can be larger than 1, and Oliver writes a complaint |
+| 3.2 | The Same Chances, Another Story | Cùng phân phối, khác câu chuyện | Two queues have nothing to do with each other and have the same table. He uses one ticket roll for both |
+| 3.3 | At Most This Late | Muộn nhất là mấy giờ | One curve says for each time how likely it is that the ship is in by then. It never goes down, and it may jump |
+| 3.4 | Only Whole People | Làm gì có nửa hành khách | The count of passengers has bars. Each bar is a jump of the curve |
+| 3.5 | Not a Chance but a Thickness | Không phải xác suất mà là độ dày | How thick is the chance around ten past four? A thickness can be larger than 1, and Oliver writes a complaint |
 | 3.6 | The Square of a Delay | Bình phương của độ trễ | The harbour fee is the square of the delay. The thin places become thick, and two delays have the same fee |
 | 3.7 | From the Curve Back to a Ship | Từ đường cong ngược về con tàu | They throw one fair number and read the curve backwards. It gives them a ship as late as the real ones |
 
@@ -120,7 +120,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
-| 5.1 | How Often in Thirty Mornings? | Ba mươi sáng được mấy lần? | A street has ten names in the urn. They count how likely each number of crowns in one month is |
+| 5.1 | How Often in Thirty Mornings? | Ba mươi buổi sáng, được mấy lần? | A street has ten names in the urn. They count how likely each number of crowns in one month is |
 | 5.2 | Waiting for the Crown | Đợi vương miện | How long until Oliver is king? The urn does not remember how long he has waited |
 | 5.3 | The Lots Do Not Go Back | Thăm rút rồi không trả lại | For the seven crown bearers they draw seven lots at once. Now one lot changes the next one, and the mean does not mind |
 | 5.4 | The Law of the Rare | Quy luật của những điều hiếm | Many names, a tiny chance for each. They need only one number, the mean, and the whole table is there |
