@@ -35,7 +35,7 @@ Còn về bánh thì ông chẳng biết gì. Thế là Alice và Oliver đi h�
 
 Tất cả là 240 chiếc bánh, vậy trung bình của những khách được hỏi là 2,4. Để có độ lệch chuẩn, ta lấy bình phương các khoảng cách tới 2,4. Tổng của chúng là 224, chia cho 99 rồi lấy căn thì được khoảng 1,5. (Ta chia cho 99 chứ không cho 100, vì số 2,4 cũng do chính những vị khách này làm ra nên nằm hơi gần họ quá. Với một trăm khách thì khó mà thấy khác biệt.)
 
-"Vậy là tớ có đơn hàng," Oliver nói. Mười nghìn khách cần trung bình 24 000 chiếc bánh, và độ lệch chuẩn của tổng là $1{,}5\cdot\sqrt{10\,000}=150$. Dưới ngọn đồi, diện tích bên phải số 1,645 là 5 phần trong 100. Vậy với $24\,000+1{,}645\cdot150=24\,247$ chiếc bánh, trong 100 trường hợp lò bánh yên tâm được 95. Ông quản chợ đã đặt viên phấn lên ô. Rồi ông hỏi con số 2,4 có đúng không.
+"Vậy là có đơn hàng rồi," Oliver nói. Mười nghìn khách cần trung bình 24 000 chiếc bánh, và độ lệch chuẩn của tổng là $1{,}5\cdot\sqrt{10\,000}=150$. Dưới ngọn đồi, diện tích bên phải số 1,645 là 5 phần trong 100. Vậy với $24\,000+1{,}645\cdot150=24\,247$ chiếc bánh, trong 100 trường hợp lò bánh yên tâm được 95. Ông quản chợ đã đặt viên phấn lên ô. Rồi ông hỏi con số 2,4 có đúng không.
 
 Không đúng. Đó là trung bình của một trăm người. Một trăm người khác có thể cho 2,3 hoặc 2,6, và với mười nghìn khách thì một phần mười chiếc bánh là một nghìn chiếc bánh.
 
@@ -43,7 +43,7 @@ Không đúng. Đó là trung bình của một trăm người. Một trăm ngư
 
 Ở đây ngọn đồi giúp ta lần thứ hai. Trung bình của $n$ số độc lập có độ lệch chuẩn nhỏ hơn $\sqrt n$ lần so với một số. Với một trăm khách thì được $1{,}5/10=0{,}15$, gọi là **sai số chuẩn**. Theo định lý, trung bình của những khách được hỏi có phân phối gần với ngọn đồi. Ở giữa ngọn đồi, từ $-1{,}96$ đến $1{,}96$, là diện tích 0,95. Vậy trong khoảng 95 trên 100 trường hợp, trung bình của những khách được hỏi cách trung bình thật, tức là trung bình của toàn bộ khách, không quá $1{,}96\cdot0{,}15=0{,}29$.
 
-Mà nếu tớ đứng cách cậu không quá 0,29 thì cậu cũng đứng cách tớ không quá 0,29. Ta không biết trung bình thật, nhưng ta có thể giăng một tấm lưới quanh trung bình của mình: từ $2{,}4-0{,}29$ đến $2{,}4+0{,}29$, tức là từ 2,11 đến 2,69. Đó là một **khoảng tin cậy** với độ tin cậy 95%.
+Mà nếu tôi đứng cách bạn không quá 0,29 thì bạn cũng đứng cách tôi không quá 0,29. Ta không biết trung bình thật, nhưng ta có thể giăng một tấm lưới quanh trung bình của mình: từ $2{,}4-0{,}29$ đến $2{,}4+0{,}29$, tức là từ 2,11 đến 2,69. Đó là một **khoảng tin cậy** với độ tin cậy 95%.
 
 ![Hình 3. Ở trên, ngọn đồi của mọi trung bình mà một trăm khách có thể cho, quanh trung bình thật. Ở dưới, khoảng quanh trung bình mà họ đã cho. Cả hai cánh tay đều dài 0,29.](figs/03-vi.svg)
 

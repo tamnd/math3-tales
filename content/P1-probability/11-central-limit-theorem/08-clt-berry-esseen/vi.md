@@ -97,7 +97,7 @@ Lời hứa không vì thế mà bị phá vỡ. Với ba mươi người ở gi
 
 Danh sách này không có số ba mươi. Với đồng xu và đoạn giữa của phân phối thì ba mươi là một con số tử tế: độ chênh lớn nhất là 0,072. Với một phân phối lệch lạc và một biến cố hiếm thì ba trăm cũng có thể còn quá ít.
 
-Alice sang chỗ người bán biển và giúp anh sửa cho tấm biển nói đúng. Hai người bắt đầu viết tiếp sau chữ ĐỦ. Đến chiều thì tấm biển ghi: 30 LÀ ĐỦ, VỚI ĐỒNG XU, NẾU ĐỘ CHÊNH 0,09 KHÔNG LÀM BẠN KHÓ CHỊU, VÀ ĐỪNG DÙNG Ở NGOÀI RÌA. Tấm biển giờ dài hơn cả chiếc xe, và chẳng ai muốn mua. Cuối cùng bác thợ làm bánh mua về. Tấm biển ấy làm kệ thì tuyệt.
+Alice sang chỗ người bán biển và giúp anh sửa cho tấm biển nói đúng. Hai người bắt đầu viết tiếp sau chữ ĐỦ. Đến chiều thì tấm biển ghi: 30 LÀ ĐỦ, VỚI ĐỒNG XU, NẾU ĐỘ CHÊNH 0,09 KHÔNG LÀM BẠN KHÓ CHỊU, VÀ ĐỪNG DÙNG Ở NGOÀI RÌA. (Số 0,09 là lời hứa cho ba mươi lần tung đồng xu, đã làm tròn.) Tấm biển giờ dài hơn cả chiếc xe, và chẳng ai muốn mua. Cuối cùng bác thợ làm bánh mua về. Tấm biển ấy làm kệ thì tuyệt.
 
 ![Hình 6. Giờ thì tấm biển nói đúng.](figs/06-vi.svg)
 

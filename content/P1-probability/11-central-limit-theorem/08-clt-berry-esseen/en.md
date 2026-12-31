@@ -97,7 +97,7 @@ The market master wiped the slate and wrote down what he would ask from now on, 
 
 Thirty does not occur in this list. For the coin and the middle of the law, thirty is a decent number: the largest gap is 0.072. For a lopsided law and a rare event, three hundred may be too few.
 
-Alice went to the seller and helped him to make the sign true. They began behind the word ENOUGH. By the evening the sign read: 30 IS ENOUGH, FOR A COIN, IF A GAP OF 0.09 DOES NOT DISTURB YOU, AND NOT AT THE EDGE. It was now longer than the cart, and there was nobody who wanted to have it. Then the baker bought it. It made an excellent shelf.
+Alice went to the seller and helped him to make the sign true. They began behind the word ENOUGH. By the evening the sign read: 30 IS ENOUGH, FOR A COIN, IF A GAP OF 0.09 DOES NOT DISTURB YOU, AND NOT AT THE EDGE. (The 0.09 is the promise for thirty throws of a coin, rounded.) The sign was now longer than the cart, and there was nobody who wanted to have it. Then the baker bought it. It made an excellent shelf.
 
 ![Figure 6. The sign is true now.](figs/06-en.svg)
 

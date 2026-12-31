@@ -55,7 +55,7 @@ Now look at the line of the ends. In the middle it is nearly flat, because many 
 
 ### Third experiment: twenty nets for a truth that you know
 
-You need 25 coins, a cup and squared paper. The clerks of 11.7 threw their nets for a number that nobody knew. In the kitchen we can do better, because we know what they do not: a coin shows heads with the chance 1/2.
+You need 25 coins, a cup and squared paper. In 11.7 the net for the buns was thrown for a number that nobody knew. In the kitchen we can do better, because here we know the truth: a coin shows heads with the chance 1/2.
 
 1. Draw a long line for the numbers of heads from 0 to 25, one square for each. Mark the truth, $12.5$, by a line from top to bottom, and cover it with a strip of paper.
 2. Shake the 25 coins, tip them out and count the heads. The spread of this number is $\sqrt{25}/2=2.5$. So draw a net from $1.96\cdot2.5=4.9$ squares to the left of your number to $4.9$ squares to the right of it.

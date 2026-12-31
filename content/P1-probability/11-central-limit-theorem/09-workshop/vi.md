@@ -51,11 +51,11 @@ Nếu mỗi dải chỉ dùng một viên xúc xắc thì dễ trả lời. Sáu
 
 Ông quản chợ đã đoán dải dài nhất là 58. Muốn có một dải 60 xăng ti mét thì phải được mười mặt sáu, và xác suất của việc ấy là 1 phần 60 466 176. Nếu sáng nào bạn cũng treo ba mươi dải giấy thì trung bình phải đợi khoảng 5500 năm.
 
-Bây giờ hãy nhìn đường viền của các đầu giấy. Ở khoảng giữa, đường ấy gần như nằm ngang, vì rất nhiều dải dài xấp xỉ nhau. Ở hai bên thì cong hẳn đi, vì ở đó các dải thưa hơn và khác nhau nhiều hơn. Đây chính là con dốc của 11.2, nhìn từ một phía khác. Ở đó người ta chọn một độ dài rồi hỏi bao nhiêu phần số dải không dài hơn. Ở đây ta chọn dải thứ mười hay thứ hai mươi rồi đọc độ dài của nó. Thế là một sợi dây phơi cho bạn thấy ngọn đồi mà không cần vẽ cột nào.
+Bây giờ hãy nhìn đường viền của các đầu giấy. Ở khoảng giữa, đường ấy gần như nằm ngang, vì rất nhiều dải dài xấp xỉ nhau. Ở hai bên thì cong hẳn đi, vì ở đó các dải thưa hơn và khác nhau nhiều hơn. Đây chính là con dốc của 11.2, nhìn từ một phía khác. Ở đó người ta chọn một độ dài rồi hỏi bao nhiêu phần số dải không dài hơn. Ở đây ta chọn dải thứ mười hay thứ hai mươi rồi đọc độ dài của dải ấy. Thế là một sợi dây phơi cho bạn thấy ngọn đồi mà không cần vẽ cột nào.
 
 ### Thí nghiệm thứ ba: hai mươi tấm lưới cho một sự thật đã biết
 
-Bạn cần 25 đồng xu, một cái cốc và giấy kẻ ô. Những người thư ký ở 11.7 quăng lưới tìm một con số không ai biết. Trong bếp thì ta sướng hơn họ, vì ta biết trước: đồng xu ra mặt ngửa với xác suất 1/2.
+Bạn cần 25 đồng xu, một cái cốc và giấy kẻ ô. Ở 11.7, tấm lưới cho số bánh được quăng ra để tìm một con số không ai biết. Trong bếp thì ta sướng hơn, vì ta biết trước sự thật: đồng xu ra mặt ngửa với xác suất 1/2.
 
 1. Kẻ một đường dài ghi số mặt ngửa từ 0 đến 25, mỗi số một ô. Vạch một đường dọc từ trên xuống dưới ở chỗ $12{,}5$, đó là sự thật, rồi lấy một dải giấy che đi.
 2. Xóc 25 đồng xu, đổ ra và đếm mặt ngửa. Con số này có độ lệch chuẩn $\sqrt{25}/2=2{,}5$. Vì thế bạn vẽ một tấm lưới từ $1{,}96\cdot2{,}5=4{,}9$ ô bên trái con số của mình đến $4{,}9$ ô bên phải.
@@ -127,9 +127,9 @@ Tấm lưới bắt được sự thật khi có từ 8 đến 17 mặt ngửa. 
 
 ## Cánh cửa tiếp theo
 
-Đến trưa chỉ còn lại người bán biển. Ông vẫn ngồi trên xe. Tối nào ông cũng ghi vào cuốn sổ nhỏ xem hôm ấy là ngày tốt hay ngày xấu, và ông cho Alice xem hai mươi ngày gần nhất. Cô đếm được mười hai ngày tốt và tám ngày xấu. Với ngọn đồi thì biết thế là đủ, vì một tổng không quan tâm các số hạng đến theo thứ tự nào. Ta có thể xáo các lượt quay của vòng quay như xáo bài mà chẳng ai nhận ra.
+Đến trưa chỉ còn lại người bán biển. Anh vẫn ngồi trên xe. Tối nào anh cũng ghi vào cuốn sổ nhỏ xem hôm ấy là ngày tốt hay ngày xấu, và anh cho Alice xem hai mươi ngày gần nhất. Cô đếm được mười hai ngày tốt và tám ngày xấu. Với ngọn đồi thì biết thế là đủ, vì một tổng không quan tâm các số hạng đến theo thứ tự nào. Ta có thể xáo các lượt quay của vòng quay như xáo bài mà chẳng ai nhận ra.
 
-Alice chép những ngày của người bán biển ra giấy rồi xáo lên, và cô nhận ra ngay. Trong sổ, ngày tốt đứng với ngày tốt, ngày xấu đứng với ngày xấu. Sau một ngày tốt thì người ta vui, ông bảo, mà người vui thì bán được hàng. Còn sau một ngày xấu thì chính ông cũng chẳng muốn mua của mình.
+Alice chép những ngày của người bán biển ra giấy rồi xáo lên, và cô nhận ra ngay. Trong sổ, ngày tốt đứng với ngày tốt, ngày xấu đứng với ngày xấu. Sau một ngày tốt thì người ta vui, anh bảo, mà người vui thì bán được hàng. Còn sau một ngày xấu thì chính anh cũng chẳng muốn mua của mình.
 
 ![Hình 5. Hai mươi ngày của người bán biển. Hàng trên là thứ tự trong sổ, hàng dưới là những ngày ấy sau khi xáo. Vòng tròn tô kín là một ngày tốt.](figs/05-vi.svg)
 
