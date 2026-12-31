@@ -1,61 +1,64 @@
-"""The numbers of P1 3.6. The delay X of the salt boat is spread evenly from -1 to 1 hour, and the fee is 10 X^2."""
-from fractions import Fraction as F
-from math import isclose, sqrt
+"""The numbers of P1 3.6: the salt boat, whose fee in sacks is the square of its delay in hours."""
+from fractions import Fraction
+from math import exp, log, sqrt
+from random import Random
 
-COINS = [60 * sqrt(k / 10) for k in range(11)]          # minutes after which the fee is k coins
-STEPS = [round(m) for m in COINS]                       # the same, in whole steps on the quay
-
-
-def below(z):
-    """P(fee <= z)"""
-    return sqrt(min(max(z, 0), 10) / 10)
+BAGS = [100, 41, 32, 27]  # fees of 200 salt boats in Oliver's four boxes
+NOON = [Fraction(n, 8) for n in (1, 3, 3, 1)]
 
 
-def thick(z):
-    """The density of the fee, per coin."""
-    return 1 / (2 * sqrt(10 * z))
+def F(y):
+    """The chance that the fee is at most y sacks."""
+    return 0.0 if y <= 0 else min(sqrt(y), 1.0)
 
 
-def fee(minutes):
-    return 10 * F(minutes, 60) ** 2
+def f(y):
+    """The density of the fee, for y between 0 and 1."""
+    return 1 / (2 * sqrt(y))
 
 
-# The play: the quay in tenths of an hour. Window of the fee, the stretches that belong to it.
-PLAY = [((F(0), F(36, 10)), [(-6, 6)]), ((F(16, 10), F(49, 10)), [(-7, -4), (4, 7)]), ((F(81, 10), F(10)), [(-10, -9), (9, 10)])]
+def moved(bars, g):
+    """The bars of g(X), if X has the bars at 0, 1, 2, ..."""
+    out = {}
+    for k, p in enumerate(bars):
+        out[g(k)] = out.get(g(k), 0) + p
+    return dict(sorted(out.items()))
+
+
+EDGES = [60 * sqrt(k / 4) for k in range(5)]  # delays in minutes with the fees 0, 1/4, 1/2, 3/4, 1
+
 
 if __name__ == '__main__':
-    assert STEPS == [0, 19, 27, 33, 38, 42, 46, 50, 54, 57, 60]
-    assert [STEPS[k + 1] - STEPS[k] for k in range(10)] == [19, 8, 6, 5, 4, 4, 4, 4, 3, 3]
-    # one side only, and both sides
-    assert F(38, 120) < F(1, 3) and F(38, 120) < F(4, 10) and round(38 / 120, 3) == .317
-    assert F(76, 120) < F(2, 3) and round(76 / 120, 3) == .633
-    assert round(below(4), 3) == .632 and round(below(1), 3) == .316 and round(1 - below(9), 3) == .051 and F(6, 120) == F(1, 20) and F(38, 120) == F(19, 60)
-    # a fine grid of delays gives the same
+    assert [round(e, 1) for e in EDGES] == [0, 30, 42.4, 52, 60]
+    both_sides = [2 * (b - a) for a, b in zip(EDGES, EDGES[1:])]
+    assert [round(x, 1) for x in both_sides] == [60, 24.9, 19.1, 16.1] and abs(sum(both_sides) - 120) < 1e-9
+    share = [x / 120 for x in both_sides]
+    assert [round(x, 3) for x in share] == [.5, .207, .159, .134]
+    assert all(abs(s - (F((k + 1) / 4) - F(k / 4))) < 1e-12 for k, s in enumerate(share))
+    assert sum(BAGS) == 200 and [round(200 * s) for s in share] == BAGS and [200 * s for s in share][0] == 100
+    # the thickness of the fee
+    assert f(.25) == 1 and f(1) == .5 and f(1 / 16) == 2 and round(f(.01), 9) == 5
     n = 200000
-    grid = [10 * ((2 * k + 1) / n - 1) ** 2 for k in range(n)]
-    for z in (.1, 1, 4, 9):
-        assert abs(sum(g <= z for g in grid) / n - below(z)) < 1e-4
-    # thickness of a window at the beginning
-    assert isclose(below(1), .3162, abs_tol=1e-4) and isclose(below(.1) / .1, 1) and isclose(below(.001) / .001, 10)
-    assert isclose(60 * sqrt(.1 / 10), 6) and isclose(60 * sqrt(.001 / 10), .6)
-    assert isclose(thick(4), (below(4.0001) - below(3.9999)) / .0002, rel_tol=1e-6) and round(thick(4), 3) == .079 and round(thick(10), 2) == .05
-    # the table
-    assert [round(below(b) - below(a), 3) for a, b in ((0, 1), (1, 2), (3, 4), (6, 7), (9, 10))] == [.316, .131, .085, .062, .051]
-    # the boats: eel half an hour early, salt 57 minutes early
-    assert fee(-30) == F(5, 2) and fee(-57) == 9 + F(1, 40) and 12 * 60 - 57 == 11 * 60 + 3 and 10 + 4 - 9 == 5 and 30 * 52 * 4 == 6240
-    # the mean of the fee, only for the writer: the choice was right
-    assert abs(sum(grid) / n - 10 / 3) < 1e-6
-    # discrete: -2 .. 2
-    sq = [v * v for v in range(-2, 3)]
-    assert [F(sq.count(v), 5) for v in (0, 1, 4)] == [F(1, 5), F(2, 5), F(2, 5)]
-    # puzzles: ten coins per hour; only late; salt cubes with a side from 0 to 2 cm
-    assert F(4, 10) == F(2, 5) and round(sqrt(.4), 3) == .632 and F(1, 2) ** 3 * 8 == 1 and F(1, 2) * F(1, 3) == F(1, 6)
-    # at home: slips from -10 to 10
-    sq = [v * v for v in range(-10, 11)]
-    assert len(sq) == 21 and sum(v <= 50 for v in sq) == 15 and sum(v > 50 for v in sq) == 6
-    # play
-    for (a, b), parts in PLAY:
-        want = {c for c in range(-10, 10) if a <= 10 * F(2 * c + 1, 20) ** 2 <= b}
-        assert want == {c for lo, hi in parts for c in range(lo, hi)}
-    assert [sum(h - lo for lo, h in p) for _, p in PLAY] == [12, 6, 2]
-    print('P1 3.6: all numbers agree')
+    assert abs(sum(f((i + .5) / n) for i in range(n)) / n - 1) < 2e-3  # the area is 1, although f has no bound near 0
+    assert all(abs((F(y + 1e-6) - F(y - 1e-6)) / 2e-6 - f(y)) < 1e-4 for y in (.05, .25, .7))
+    # the short piece of fees from 0.25 to 0.26
+    assert round(sqrt(.26) - .5, 4) == .0099 and round(F(.26) - F(.25), 4) == .0099
+    # the skipper's watch: 2x + 1
+    assert Fraction(1, 2) / 2 == Fraction(1, 4) and [2 * x + 1 for x in (-1, 1)] == [-1, 3] and 4 * Fraction(1, 4) == 1
+    # the second way: 40000 salt boats from a fixed start
+    rng = Random(36)
+    delays = [rng.uniform(-1, 1) for _ in range(40000)]
+    for y in (.01, .25, .5, .75):
+        assert abs(sum(x * x <= y for x in delays) / 40000 - sqrt(y)) < .01
+    # the ferryman's mistake at noon: (x - 1)^2
+    assert moved(NOON, lambda x: (x - 1) ** 2) == {0: Fraction(3, 8), 1: Fraction(4, 8), 4: Fraction(1, 8)}
+    # minus the logarithm of a fair number
+    fair = [1 - rng.random() for _ in range(40000)]
+    for y in (.5, 1, 2):
+        assert abs(sum(-log(u) <= y for u in fair) / 40000 - (1 - exp(-y))) < .01
+    assert round(1 - exp(-1), 2) == .63
+    # Think about it
+    assert [Fraction(k, 4) ** 2 for k in (1, 2, 3)] == [Fraction(1, 16), Fraction(1, 4), Fraction(9, 16)]
+    assert all(abs(F(float(Fraction(k, 4) ** 2)) - k / 4) < 1e-12 for k in (1, 2, 3))
+    assert abs(sum(abs(x) <= .3 for x in delays) / 40000 - .3) < .01
+    print('ok')

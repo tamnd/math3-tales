@@ -1,244 +1,158 @@
 ---
 title: The Square of a Delay
+form: 2
+quote: This week I was half an hour early once and half an hour late once. The office has added it up and says that I was still not on time.
+by: The skipper of the salt boat
 ---
 
-::: sofar
-**The story so far.** Oliver and Alice have ten coins, and that is exactly the lamp of the hotel. The man from the lamp office gets them tomorrow, on Sunday. Today at noon the salt boat is due, and somebody has to sign for its fee. One can pay four coins flat, or ten times the square of the hours that the boat is late. The ferryman has given them four coins for it, and what is left is theirs. The boat drifts with the tide and doesn't prefer any moment. Alice says that the fee doesn't prefer anything either. It is Saturday, half past seven.
+By evening there was salt in Oliver's shoes, and one of his four boxes could no longer be seen under the bags.
+
+The salt boat pays its fee to the harbour in salt. The rule is short: take the delay in hours, multiply it by itself, and bring that many sacks. An hour late makes one sack, half an hour makes $\tfrac12\cdot\tfrac12=\tfrac14$ of a sack. Whoever comes early must pay as well, because then the quay is not free yet. Oliver was to store the fees of the last 200 salt boats, one bag for each boat, and he had built four boxes for them: for fees up to $\tfrac14$ of a sack, up to $\tfrac12$, up to $\tfrac34$ and up to 1. Each box held 50 bags. For the boat comes at any moment between an hour too early and an hour too late, and no moment is better than another. So, he thought, no fee can be better than another.
+
+| Fee in sacks | up to 1/4 | over 1/4, up to 1/2 | over 1/2, up to 3/4 | over 3/4, up to 1 |
+|---|---:|---:|---:|---:|
+| Bags | 100 | 41 | 32 | 27 |
+
+![Figure 1. Oliver's boxes for 50 bags each. The first one gets 100.](figs/01-en.svg)
+
+## Go back to the delays
+
+Nothing was wrong with the boat. But the boat only draws the delay. The fee is made from it afterwards, by a rule in which no chance has a part. So one can go back from each fee to the delays that belong to it.
+
+When does a boat pay at most $\tfrac14$ of a sack? When it is at most half an hour late, or at most half an hour early. That is a whole hour, from 3.40 to 4.40, out of the two hours from 3.10 to 5.10. Half of all the boats go into the first box.
+
+For the second box one needs the delays whose square lies over $\tfrac14$ and is at most $\tfrac12$. The square root of $\tfrac12$ is about 0.707, and 0.707 of an hour is 42.4 minutes. So it is the boats that miss the time by 30 to 42.4 minutes, and that is only 12.4 minutes on each side.
+
+| Fee in sacks | Minutes late or early | Minutes on both sides | Chance |
+|---|---|---:|---:|
+| up to 1/4 | 0 to 30 | 60 | 0.5 |
+| over 1/4, up to 1/2 | 30 to 42.4 | 24.9 | 0.207 |
+| over 1/2, up to 3/4 | 42.4 to 52 | 19.1 | 0.159 |
+| over 3/4, up to 1 | 52 to 60 | 16.1 | 0.134 |
+
+![Figure 2. Above, the two hours in which the boat can come. Below, the fees. Pieces of the same colour belong together: equal pieces of fee come from very unequal pieces of time.](figs/02-en.svg)
+
+Of 200 boats this gives 100, about 41, about 32 and about 27. The boxes had counted correctly.
+
+## The safe way
+
+Now for each fee at once. Let $X$ be the delay in hours and $Y=X^2$ the fee in sacks. Take a number $y$ from 0 to 1 and ask, as in tale 3.3, for the chance of at most $y$. The fee is at most $y$ if the delay lies between $-\sqrt y$ and $\sqrt y$. This piece is $2\sqrt y$ hours long, and the chance lies on it with the thickness $\tfrac12$ for each hour. So the distribution function of the fee is
+
+$$F_Y(y)=2\sqrt y\cdot\tfrac12=\sqrt y$$
+
+![Figure 3. The rule as a curve. Below the height 1/4 lie all the delays from half an hour early to half an hour late.](figs/03-en.svg)
+
+Try it with $y=\tfrac14$: the root is $\tfrac12$, and that is the first box. From tale 3.5 we know how to get the thickness from $F_Y$: it is the slope. The volume N1 gives the slope of $\sqrt y$ as
+
+$$f_Y(y)=\frac1{2\sqrt y}\qquad\text{for } 0<y<1$$
+
+At $y=1$ the thickness is $\tfrac12$ for each sack, at $\tfrac14$ it is 1, at $\tfrac1{100}$ it is already 5. Towards 0 it grows above every number. And still the jar of chance is not used up there, because the area from 0 to $y$ is only $\sqrt y$, and this becomes small together with $y$.
+
+![Figure 4. The thickness of the fee. The dark area up to 1/4 is 1/2, although this piece is only a quarter of the width.](figs/04-en.svg)
+
+The safe way always goes like this: first the question "at most $y$?", then all the $x$ that belong to it, then their chance, and the slope only at the end. For this the set of these $x$ must be one that one can ask about. It is one if the rule makes no jumps, and also if it only ever goes up, or only ever goes down. The handbook proves both.
+
+::: {.verse}
+**Four Boxes**
+
+| He built four boxes, each the same,
+| One for each quarter of the fee.
+| To every box a like share came,
+| He thought, and went to have his tea.
+|
+| Take half an hour, square the half:
+| A quarter sack is what you owe.
+| Be early by as much: the staff
+| Will ask the same. The rule says so.
+|
+| An hour of boats, from left and right,
+| Went to the first and filled it high.
+| One hour was left. He saw that night
+| Three boxes share it, and knew why.
 :::
 
-"The fee lies between nought and ten," said Alice. "Four out of ten is the good part. So in six cases out of ten it costs more than four." She held the form against the wall of the harbour office and looked for a pencil. "We take the four flat, and nothing happens."
+## The short way, and what it loses
 
-"Then nothing is left either," said Oliver.
+Oliver found the safe way too long. A fee $y$ comes from the delay $\sqrt y$. The thickness there is $\tfrac12$. So the thickness of the fee is $\tfrac12$ as well. Finished.
 
-"That's what I mean by nothing."
+There is a quick test for this. The fees run from 0 to 1, and $\tfrac12$ everywhere makes the area $\tfrac12$. Half of the chance is gone. Alice asked where he had put it, and he looked into his shoes.
 
-It was a good argument. Oliver looked for the hole in it and found none. But he had learned this week that a thing may be right and still have two words missing. "Let's walk it once," he said. "It costs nothing."
+He had lost two things. The first is easy to find: the fee $y$ comes from *two* delays, $\sqrt y$ and $-\sqrt y$. He had forgotten all the boats that come too early. But with them he gets 1 everywhere, and the first box would still hold 50 bags. The second loss is better hidden, and to see it we need a watch.
 
-## A hundred and twenty steps
+The skipper of the salt boat has a watch that once fell into the brine. Since then it has run at double speed, and at 4.10 it shows 5.10. For a delay of $x$ hours it shows a delay of $2x+1$. The true loaf goes from $-1$ to 1 and is two hours long. On the watch it goes from $-1$ to 3 and is four hours long. But it is the same jam. On twice the length it lies only half as thick, $\tfrac14$ in place of $\tfrac12$.
 
-Along the harbour office the quay is long and flat. In the middle stands a bollard, and the bollard was noon. To the right it went into *late*, one step for each minute, up to sixty. To the left it went into *early*, sixty steps as well. Oliver drew the whole line with chalk. He made small steps, or he would have fallen into the harbour at ten past one.
+![Figure 5. The same jam on the true loaf and on the loaf of the wet watch. Twice as long, half as thick, the same area.](figs/05-en.svg)
 
-"The boat doesn't prefer any step," he said. "All of them are alike."
+**A rule that stretches makes the jam thinner. A rule that presses together makes it thicker.** The watch stretches everywhere by the same factor. The square does not. Around the delay 0 it presses hard: all the delays up to 6 minutes, a tenth of an hour, have fees up to $\tfrac1{100}$. Far outside it stretches.
 
-"That's what I said."
+![Figure 6. Delays at equal distances and their fees. Near 0 the fees crowd together.](figs/06-en.svg)
 
-"And now the fee." He took the money out of his pocket. "I go into *late* until it costs one coin. There I put down one."
+How much, near the fee $y$? Take a short piece of fees, from 0.25 to 0.26. The delays that belong to it run from 0.5 to 0.5099, a piece of 0.0099. So here one step of fee needs about the same step of delay, and the factor is about 1. In general the factor is the slope of the way back $\sqrt y$, that is $\tfrac1{2\sqrt y}$, and at $\tfrac14$ this is exactly 1. Now nothing is missing, one part for the late boats and one for the early ones:
 
-That took longer than he had thought. After ten steps it was not even a third of a coin. After fifteen it was a little more than half. Only at step nineteen did the fee reach one, and Oliver bent down and laid the first coin on the chalk.
+$$\tfrac12\cdot\tfrac1{2\sqrt y}+\tfrac12\cdot\tfrac1{2\sqrt y}=\tfrac1{2\sqrt y}$$
 
-"Nineteen for one," said Alice. "Then we need a hundred and ninety for ten. You don't have as many as that."
+This is what the safe way said.
 
-"I've got sixty." He went on. The second coin came at step twenty-seven, and that was only eight steps further. The third one came at thirty-three. The fourth one came at thirty-eight. Then he hardly got upright any more. Forty-two, forty-six, fifty, fifty-four. Fifty-seven. Sixty.
+## When each fee has only one delay
 
-They looked back along the line. The coins stood close together at the far end, like people who have all seen the same thing. In front, before the first one, there was a long empty piece. The cat was lying in it, because it was the longest one.
+If a rule $g$ gives different values to different $x$, there is one way back only. Call it $h$. Then the short way becomes one line: the thickness at the place one comes from, times the factor of the way back.
 
-"The first coin is nineteen steps long," said Oliver. "The last one is three. The steps are alike, Alice. The coins aren't."
+$$f_Y(y)=f_X(h(y))\cdot|h'(y)|$$
 
-Alice walked it once more herself. She didn't say anything until she had reached the end. "There are lots of cheap minutes," she said, "and only a few dear ones. I've spread the butter over the coins. But it's lying on the *steps*."
+The bars around $h'(y)$ mean that a minus sign is left out, because a rule may also turn left and right around. For the watch, $h(y)=\tfrac{y-1}2$ has the slope $\tfrac12$, and $\tfrac12\cdot\tfrac12=\tfrac14$. For the square one may use this line only on each side by itself, and then one must add.
 
-![Figure 1. One step for each minute. The coins lie where the fee is one, two, three and so on up to ten. Nobody has walked to the left yet.](figs/6-quay.svg)
+With bars it is easier still. Bars have no width, so nothing can be stretched. For the noon ferry the ferryman once put out exactly one cushion, whoever might come, and Oliver wrote down the square of the mistake, $(x-1)^2$, for $x$ passengers. With 1 passenger it is 0, with 3 passengers it is 4, but 0 passengers and 2 passengers both give 1. These two bars stand on top of each other: $\tfrac18+\tfrac38=\tfrac48$.
 
-## A square has no side
+| Passengers | 0 | 1 | 2 | 3 |
+|---|---:|---:|---:|---:|
+| Chance | 1/8 | 3/8 | 3/8 | 1/8 |
+| Square of the mistake | 1 | 0 | 1 | 4 |
 
-They counted now. From the bollard to the fourth coin it was thirty-eight steps, and the whole line had a hundred and twenty.
+![Figure 7. Bars that arrive at the same number are added.](figs/07-en.svg)
 
-"That isn't even a third," said Oliver.
+## The road so far
 
-"I had four tenths. You've got less." She said it quite kindly, and that made it worse. "So your coins aren't alike, and we still take the four flat."
+![Figure 8. The safe way, and what the short way must not forget.](figs/08-en.svg)
 
-He couldn't say anything against it. He took the form, put it on the bollard and wrote *flat* in the smallest letters he had. He had got as far as the *l* when somebody swore behind him.
+At the end Alice tried a stranger rule. She took a fair number $U$ between 0 and 1, no place better than another, and calculated $-\ln U$, where $\ln$ is the way back of $e^x$. This is at most $y$ if $U$ is at least $e^{-y}$, and that has the chance $1-e^{-y}$. So the even loaf had become the endless one of tale 3.5, with $\lambda=1$, thick at the start and thin far out.
 
-It was the man with the eel boat. He was due at nine, and he had been there since half past eight. In front of the window of the harbour office he counted two coins onto the sill, one after the other, as if each of them hurt. Then he put half a smoked eel next to them.
-
-"Two and a half," said the harbour master. She had weighed the eel before.
-
-"I'm *early*," said the man with the eels. "Half an hour early! And I pay the same as if I'd been half an hour late!"
-
-"You were half an hour away from nine o'clock," said the harbour master. "The square doesn't ask on which side." She shut the window.
-
-Oliver stood there with his pencil on the *l*. He looked along the line to the right, where his ten coins lay. Then he looked along it to the left, where nothing lay, because nobody had gone there.
-
-"Alice," he said. "How much does it cost to be nineteen minutes early?"
-
-"One," said Alice. Then she said, "Oh."
-
-"Early squared is the same as late squared! The minus goes away!" He had already jumped over the bollard. He had no coins left, so he drew them with chalk, nineteen, twenty-seven, thirty-three, thirty-eight. "Thirty-eight here, and thirty-eight there. That's seventy-six out of a hundred and twenty!"
-
-"Nearly two thirds," said Alice slowly. "I had four tenths, you had one third, and now it's nearly two thirds."
-
-"I only walked half of it. I went from the boat to the fee. But when I went back from the fee to the boat, I went only one way, and there are *two*."
-
-Now it is your turn, too. How likely is it that the fee is at most one coin? And how likely is it that it is more than nine? Count the steps on both sides.
-
-"Nineteen and nineteen," said Oliver. "That's nearly one third, for the first coin alone."
-
-"And three and three for the last one. Six out of a hundred and twenty. One in twenty." Alice had got her exercise book out, because something wouldn't leave her alone since yesterday. "How thick does it lie at the very beginning? A tenth of a coin costs six minutes. That's twelve steps, one tenth of everything, for one tenth of a coin. Thickness one per coin. And a thousandth of a coin..." She wrote. "Ten per coin. And it doesn't stop. The nearer I come to nought, the thicker it gets."
-
-"Is that allowed?"
-
-"The pat is still only one," said Alice. "It stands up like a tower, but it's very thin."
-
-![Figure 2. The hundred and twenty steps, sorted by coins. Each column has the width of one coin, and its area is its chance. The dashed line is what Alice had thought.](figs/6-fees.svg)
-
-Oliver crossed out the *fl*. He wrote *square*, and both of them signed. The harbour master read the form from top to bottom.
-
-"Are you certain?" she asked.
-
-"No," said Oliver. "Nearly two thirds."
-
-She looked at him for a moment longer than she needed. Then she stamped it.
-
-## Three minutes past eleven
-
-They had a whole morning now. They bought nothing, but they talked about what they would buy. If the boat came up to nineteen minutes away from noon, three coins would be left. The ferryman walked past with a stool on his shoulder and said that he would have taken the four.
-
-At eleven o'clock Oliver sat down on the bollard, although there was a whole hour left. The water was smooth. Something white came round the end of the long mole, sideways, without any hurry, as if somebody had pushed it and then forgotten it.
-
-"Pretty," said Alice. "What's that?"
-
-Nobody answered. It was white because of the salt.
-
-It touched the quay so softly that the cat didn't get up. The cat was no longer lying in front of the first coin. It lay on the left, far out, and when Oliver walked up to it, he counted the steps. He would have liked to stop counting.
-
-The harbour master was standing there already, with the clock in one hand and the ruler in the other. "Three minutes past eleven," she said. "Fifty-seven minutes." And she did it in her head, and again one could see her lips. "Nine coins and one fortieth."
-
-Oliver put them on the sill of the window. Nine is very long if one has to say every number. In front of the last one he stopped.
-
-"The fortieth I'll let you off," said the harbour master. "I've seen enough fortieths this week."
-
-![Figure 3. Nine coins for a boat that came fifty-seven minutes early. Five are left.](figs/6-nine.svg)
-
-"But we reckoned right," said Oliver.
-
-"Yes," said the harbour master.
-
-"We looked at both sides. It *was* nearly two thirds."
-
-"Yes. I checked it." She opened her large book. On the left she wrote the fee. On the right she wrote a small tick, and he saw that there was a column of its own for it. "The one is what one reckons," she said, "and the other is what comes. If they were the same, I'd need only half the paper."
-
-Then she shut the window, but she did it more quietly than for the man with the eels.
+She turned the pencil in her fingers. If the right rule can make *this* out of a fair number, is there also a rule that makes a lamp ship out of it, with its chain, its fog and its quarter that comes on the dot?
 
 ## The mathematical secret
 
-::: verse
-| Come early, come late, the square cannot see.
-| It asks you how far, and it writes down the fee.
-| But if you go back from the fee to the boat,
-| look left and look right, for two are afloat.
+> Let $X$ be a random variable and $Y=g(X)$, where the rule $g$ is continuous or goes only one way. Then $Y$ is a random variable, and one finds its distribution by
+>
+> $$F_Y(y)=\mathbb P(g(X)\le y).$$
+>
+> 1. If $X$ has a density and $Y=aX+b$ with $a>0$, then $f_Y(y)=\frac1a\,f_X\!\left(\frac{y-b}a\right)$.
+> 2. Let $X$ have a density that is continuous on an open interval $I$ and 0 outside. Let $g$ have a continuous slope on $I$ that is never 0, and let $h$ be the way back. Then $f_Y(y)=f_X(h(y))\,|h'(y)|$ for each $y$ that $g$ reaches from $I$, and 0 for the others.
+> 3. If $X$ is discrete, then $\mathbb P(Y=y)$ is the sum of all $\mathbb P(X=x)$ with $g(x)=y$.
 
-*In chalk on the wall under the window of the harbour office. In the evening it was still there, although the harbour master carries a cloth.*
+How to read the signs: $F_Y$ and $f_Y$ are the distribution function and the density of $Y$, and the small letter below only says whose they are. $|h'(y)|$ is the slope of the way back without its sign. If $g$ reaches a value from several sides, line 2 does not hold. Then use $F_Y$, or cut $I$ into pieces and add.
+
+## Alice's notebook
+
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| A rule changes the thickness | One box overflows, three are half empty | Do not trust "alike" after a calculation |
+| The safe way | A strip of time for each box | Find the distribution for each rule |
+| Two ways back | Half an hour early, half an hour late | Forget no part |
+| Stretching | The wet watch | Longer loaf, thinner jam |
+| Test by the area | Half of the chance is gone | Find a wrong density in one line |
+| Bars that meet | Too many and too few cushions | Do the same for whole numbers |
+
+## Think about it
+
+1. Oliver wants to keep four boxes for 50 bags each. Where must he put the borders between the fees?
+2. The harbour master changes the rule. Now the fee is the delay itself, without its sign: half an hour early or late costs half a sack. Are all fees alike now?
+3. $X$ lies between 0 and 1, and no place is better than another. What is the density of $3X+2$?
+
+::: {.answers}
+**Answers.** 1. Each box shall get a quarter of the boats, so $\sqrt y$ must be $\tfrac14$, $\tfrac12$ and $\tfrac34$. The borders are $\tfrac1{16}$, $\tfrac14$ and $\tfrac9{16}$ of a sack. 2. Yes. At most $y$ means a delay from $-y$ to $y$, and this has the chance $2y\cdot\tfrac12=y$. The slope is 1 everywhere. There are still two ways back, but nothing is stretched or pressed. 3. It lies between 2 and 5, and the loaf is three times as long. So the density is $\tfrac13$ there and 0 elsewhere.
 :::
 
-If $X$ is a random variable and $g$ is a rule, then $Y = g(X)$ is a new random variable. That is certain if $g$ is continuous, or if it only goes up or only goes down. The question is how the chances of $Y$ come from the chances of $X$.
+## History notes
 
-**The safe way.** Ask at most first. To each fee belongs a set of delays, and one only has to measure this set. Let $X$ be the delay in hours, spread evenly from $-1$ to $1$, with the density $\frac12$. For $Y = X^2$ and $0 < y \le 1$ we have
+**Where does the sun shine most?** One can draw the light of the sun as a curve over the wavelength or as a curve over the frequency. The frequency is a fixed number divided by the wavelength, so this is the same light with another rule. For a glowing body at 5800 degrees on the Kelvin scale, about as hot as the surface of the sun, the first curve has its peak at a wavelength of about 500 nanometres, in the middle of the visible light. The second curve has its peak at 880 nanometres, in the infrared, which no eye sees. Both are right. The peak of a density belongs to the unit in which one measures. Only the areas agree.
 
-$$F_Y(y) = P(X^2 \le y) = P(-\sqrt y \le X \le \sqrt y) = \frac{2 \sqrt y}{2} = \sqrt y.$$
-
-The slope gives the density:
-
-$$f_Y(y) = \frac{1}{2 \sqrt y} \qquad \text{for } 0 < y < 1.$$
-
-The fee is $10 Y$. So the chance of a fee of at most $z$ coins is $\sqrt{z/10}$, and for four coins that is $\sqrt{0.4} \approx 0.632$. The steps on the quay said 76 out of 120, and that is 0.633, because Oliver only had whole steps.
-
-| Fee in coins | Chance | What Alice had thought |
-| --- | --- | --- |
-| 0 to 1 | 0.316 | 0.1 |
-| 1 to 2 | 0.131 | 0.1 |
-| 3 to 4 | 0.085 | 0.1 |
-| 6 to 7 | 0.062 | 0.1 |
-| 9 to 10 | 0.051 | 0.1 |
-
-**Another scale.** For $Y = aX + b$ with $a > 0$ the picture gets $a$ times as wide, and so it gets $a$ times as low:
-
-$$f_Y(y) = \frac1a \, f_X\left(\frac{y - b}{a}\right).$$
-
-This is the secret of the three boards of yesterday. From hours to minutes $a$ is 60, and from the thickness $\frac32$ comes $\frac{1}{40}$.
-
-**If the way back is unique.** Let $g$ only go up, or only go down, with a slope that is never nought, and let $h$ be the way back. Then
-
-$$f_Y(y) = f_X(h(y)) \cdot \lvert h'(y) \rvert.$$
-
-The factor $\lvert h'(y) \rvert$ says how many steps go into one coin just there. Where many steps go into one coin, the butter becomes thick.
-
-**If there are two ways back,** then each of them has its own part, and one adds them up. The square has the two ways $\sqrt y$ and $-\sqrt y$, and each one brings $\frac12 \cdot \frac{1}{2 \sqrt y}$. Whoever forgets a way loses half of the chance. Whoever forgets the factor believes that all coins are equally long.
-
-**With bars it is simpler.** There are no lengths, so there is no factor. If $X$ is one of the numbers $-2, -1, 0, 1, 2$, each with the chance $\frac15$, then $X^2$ is 0, 1 or 4, with the chances $\frac15$, $\frac25$ and $\frac25$. Two bars fall onto one place, and they are stacked.
-
-![Figure 4. The square as a machine. A fee between two and four comes from two stretches of time, one early and one late.](figs/6-map.svg)
-
-## Try it at home: two heaps
-
-Write the numbers from $-10$ to $10$ on 21 slips and put them into a bag. Draw one, square it, and put the slip back. The result lies between 0 and 100. If it is at most 50, make a line on the left. If it is more than 50, make a line on the right.
-
-Before you begin, ask somebody how many lines will stand on each side after forty times. Most people say twenty and twenty. Then draw. If you want to know what to expect, lay all the slips on the table and sort them. Only $-10, -9, -8, 8, 9, 10$ go to the right. The other fifteen go to the left.
-
-::: {.play #both-sides}
-![](figs/play-still.svg)
-
-**Back from the fee.** You see the quay, from one hour early to one hour late, and above it the fee. A window of the fee is given. Mark all the delays that belong to it. One stretch may not be enough. Set the two sliders, mark the stretch, and say when that is all. On the last slip there is a new fee. *On paper: draw 20 boxes in a row, 10 on each side of noon. Write into each box the fee at its two ends, and colour the boxes that fit.*
-:::
-
-## Puzzles
-
-1. The harbour master takes ten coins for each hour, without a square, for early and for late alike. The salt boat drifts as before. How likely is a fee of at most four now?
-2. Another boat is never early. Its delay is spread evenly from nought to one hour, and it pays ten times the square. How likely is a fee of at most four? Compare this with the salt boat.
-3. In the salt there are cubes. The length of the side is spread evenly from 0 to 2 centimetres. The largest cube has 8 cubic centimetres. How likely is a cube with at most one cubic centimetre?
-
-::: answers
-**1.** Now 24 minutes on each side belong to it. That is 48 out of 120, so 0.4. For this fee Alice was right. **2.** It is $\sqrt{0.4} \approx 0.632$ again. The salt boat has two sides, and each has half of the weight. This boat has one side with all of the weight. **3.** The side must be at most 1, and that has the chance $\frac12$. Half of the cubes have at most one eighth of the largest volume.
-:::
-
-## Where the story is not quite true
-
-"All moments are alike" is a lot to ask of the tide. A real boat comes more often a little early than an hour early. For such a boat the first coin is even more likely.
-
-And a chance of nearly two thirds does not yet make a good choice. It only says how often the square is cheaper than the four. It doesn't say how much one loses in the other cases. If the harbour master took a thousand times the square and four hundred coins flat, the chance would be the same, and Oliver would have left it alone. For such questions one needs one more number. It has a chapter of its own, and it would have agreed with Oliver.
-
-## On the landing
-
-In the evening five coins lay on the bench. Alice had put them in a row, but five coins make a short row.
-
-"I would have taken the four," said the ferryman.
-
-"We know," said Oliver.
-
-"I've taken it for thirty years. Every Saturday."
-
-"That's more than six thousand coins," said Alice after a while. "How much would it have been with the square?"
-
-The ferryman opened his mouth. One could see that he had never asked himself that, and that he would not sleep well tonight. "Do you know?" he asked.
-
-"No," said Alice. "Not yet."
-
-Professor Abel had been listening. He hadn't said that it was only money, and he hadn't said that one learns from it. He moved up a little on the bench, so that there was room beside him. "And if the salt boat comes again next Saturday?" he asked.
-
-"The square," said Oliver at once. He was angry about it. "It's still the right one! I'd only have liked to have had this Saturday twenty times. *Beforehand.* Then I'd have seen that such a thing happens."
-
-"How does one do that?" asked the professor. It sounded as if he wanted to know.
-
-Nobody answered. The ferryman looked over to the hut, where the rope hung on the wall, and the staircase next to it. "Tomorrow at noon I have to know about the barge," he said.
-
-Alice had picked up one of the coins. She let it stand on its edge and spun it, and she watched it until it fell over. Then she put it back into the row, and she put the chalk into her pocket.
-
-## A card from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · Three right answers**
-
-In 1889 the French mathematician Joseph Bertrand asked: somebody draws a chord into a circle *at random*. How likely is it that it is longer than the side of the equilateral triangle in this circle? If one chooses the ends on the edge, one gets one third. If one chooses the distance from the centre, one gets one half. If one chooses the midpoint in the disc, one gets one quarter. "Among these three answers, which is the true one?" he wrote. "None of the three is false, none is exact, the question is badly posed." What is spread evenly in one measure is not spread evenly in another. One has to say what is thrown.
-
-*Source: J. Bertrand, "Calcul des probabilités", Gauthier-Villars, 1889, pages 4 and 5, scan at archive.org. Translated from the French.*
-:::
-
-::: links
-**Next tale:** 3.7, *From the Curve Back to a Ship*, where Alice has the Sunday twenty times before it happens.
-
-**Look back:** 3.1, *The Ferryman Asks How Many*. The flag was a rule too, and it threw together what the ferryman wanted to keep apart.
-
-**A postcard from the station C9** (Cryptography): *"Dear Oliver, we square as well, but with the remainder of a very large number. Forwards it is quick. Backwards there are often four ways, and whoever finds them all can open our safe. Please look on both sides."*
-
-**In the Math3 Handbook:** P1, section 3.6, proposition `prop:rv-function-of-rv`, the examples `ex:rv-linear` and `ex:rv-square`, theorem `thm:density-transform`, and the pitfall `pit:rv-transform-branches`.
-:::
+*Source: J. M. Marr and F. P. Wilkin, "A better presentation of Planck's radiation law", American Journal of Physics 2012, arXiv:1109.3822, opened on 31 December 2026.*
