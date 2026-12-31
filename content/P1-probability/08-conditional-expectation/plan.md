@@ -51,7 +51,7 @@ P1, Chapter 8, sections 8.1 to 8.7 and the workshop. This page is for writers. T
 | 8.7 | The number of terms may depend on what has been filled (Wald). It must not depend on the next coin | A clever rule for stopping changes the mean for each basket | Oliver rests after an iron basket: 1.75 and 35 |
 | 8.7 | A rule that looks at the coin first breaks the law | It is almost the same rule | 0.875 baskets and 14.875 kilograms |
 | 8.7 | The mean number of terms must be finite | A rule that stops at some time is good enough | "Until we are three kilograms above" |
-| Workshop | No rule for stopping has a mean score above 0 if nobody peeks | To stop when one is ahead is a profit | Up to five baskets, 32 rows, 32,768 rules |
+| Workshop | No rule for stopping has a mean score above 0 if nobody peeks | To stop when one is ahead is a profit | Up to five baskets, 32 rows, 32,768 rules that look only at number and score. On paper three baskets and 8 rows |
 | Workshop | Regression to the mean | Medals make trees lazy | A die for the soil and a die for the luck |
 | Workshop | The tower rule and the two parts of the variance in a new case | The mean is the length that comes most often | A cucumber that is cut twice |
 

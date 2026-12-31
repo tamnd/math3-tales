@@ -75,6 +75,17 @@ if __name__ == '__main__':
             total += 6 * i - 3 * k
         assert total == 0
 
+    # on paper: three baskets at most, stop when the score is above 0
+    small = []
+    for coins in product((3, -3), repeat=3):
+        score = 0
+        for c in coins:
+            if score > 0:
+                break
+            score += c
+        small.append(score)
+    assert sorted(small) == [-9, -3, -3, 3, 3, 3, 3, 3] and sum(small) == 0
+
     # last year's best trees
     assert all(second(f) == F(f, 2) + F(7, 2) for f in range(2, 13))
     assert [float(second(f)) for f in (2, 4, 7, 10, 12)] == [4.5, 5.5, 7, 8.5, 9.5]

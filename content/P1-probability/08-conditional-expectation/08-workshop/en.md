@@ -13,12 +13,14 @@ After the harvest the shed behind the orchard stood open. The rake and the saw h
 
 Alice and Oliver fill baskets again as in Tale 8.7, at most five in one evening. Before each basket they toss a coin. Heads means a basket with iron hoops, which weighs $23$ kilograms, tails means a wicker basket with $17$. The mean is $20$. For each basket that is filled they note its weight minus $20$, which is $+3$ or $-3$, and the sum of these notes is the score of the evening. They may stop whenever they like. You write the rule for it.
 
+Each place in the picture stands for a number of filled baskets and a score. One starts on the left at $0$ and goes one step up or down with each basket. The orange places belong to a rule that serves as an example, "stop after the first iron basket". Under this rule nobody gets as far as $+6$, because the evening is already over at $+3$.
+
 ::: {.play #basket-rules}
 ![](figs/01-en.svg)
 
 **Find a rule for stopping whose mean score is above 0.** Say your guess aloud, whether there is one, then choose the places where you stop, and count after that.
 
-On paper it goes like this. Write down all $32$ rows of five coins, for example H T T H H. They are all equally likely. Now take a rule, for example "stop as soon as the score is above 0", and cross out in each row the coins that are not tossed any more. Work out the score of what is left in each row, add up all $32$ scores and divide by $32$.
+On paper, take at most three baskets an evening. Then there are only $8$ rows of coins, from H H H to T T T, all equally likely. Choose a rule, for example "stop as soon as the score is above 0". In the row T T H the score goes $-3$, $-6$, $-3$, and the evening ends with $-3$. In the row H T T it is over after the first coin with $+3$, and the other two coins are crossed out. Add up the scores of all $8$ rows and divide by $8$. With five baskets it goes in the same way, but there are $32$ rows. The row T H H T H has the scores $-3$, $0$, $+3$, and its last two coins are crossed out.
 :::
 
 ### 2. Medals for trees
@@ -53,7 +55,7 @@ Read this after your three guesses.
 
 The third rule looks like a good one. With it $22$ of the $32$ rows end with $+3$, and that is more than two evenings in three. Together they bring $66$. But the other ten rows are the long, unlucky ones. Five of them end with $-3$, four with $-9$ and one with $-15$, and that is $-66$. The rule wins often, but no more than $3$. When it loses, it loses $6.6$ on average.
 
-One can put stops at $15$ places in the picture, so there are $2^{15}=32768$ rules, and nobody has to try them all. When you decide to go on, the next coin has not been tossed yet. So each basket that is filled adds a mean score of $0$, whatever has come before it. That is Wald's identity from Tale 8.7. The last rule decides after the coin has been tossed, and for such a rule the reason fails.
+One can put stops at $15$ places in the picture. That makes $2^{15}=32768$ rules which look only at the number of baskets and the score, and there are more if a rule may also look at the order of the coins. Nobody has to try them all. When you decide to go on, the next coin has not been tossed yet. So each basket that is filled adds a mean score of $0$, whatever has come before it. That is Wald's identity from Tale 8.7. The last rule decides after the coin has been tossed, and for such a rule the reason fails.
 
 **Medals for trees.** The best trees fall back, and the scolded ones get better.
 
@@ -77,14 +79,14 @@ The length that comes most often is $1$. After each first cut the slip with the 
 
 ![Figure 4. The chance of each last length. The orange line stands at the mean, 6.75.](figs/05-en.svg)
 
-About half of all last pieces are $5$ centimetres or shorter, and a few long ones pull the mean up. As in Tale 8.4, the variance has two parts, $16.9$ inside the second cut and $12.0$ from the first one, and the root of their sum is $5.4$ centimetres. For the mean of ten cucumbers the standard deviation is $5.4/\sqrt{10}\approx1.7$, so a $5$ or an $8$ is no surprise.
+About half of all last pieces are $5$ centimetres or shorter, and a few long ones pull the mean up. As in Tale 8.4, the variance has two parts. The numbers $1$ to $x$ have the variance $(x^2-1)/12$. This is the part from the second cut, and its mean over all $24$ first cuts is about $16.9$. The other part is the variance of the card $(x+1)/2$. The first cut has the variance $(24^2-1)/12\approx47.9$, and because the card halves it, a quarter is left, about $12.0$. The root of the sum is $5.4$ centimetres. For the mean of ten cucumbers the standard deviation is $5.4/\sqrt{10}\approx1.7$, so a $5$ or an $8$ is no surprise.
 
 ## Puzzles
 
-The first four go without paper. For the last ones the workbench has a pencil on a string.
+The first two are short. For the others the workbench has a pencil on a string.
 
 1. Two dice are thrown. You see only that the first one shows $2$. What is the best guess for the sum? Another time you hear only that the sum is $9$. What is the best guess for the first die, and can the die show it?
-2. A hen stands in a yard that is a triangle with the corners $(0,0)$, $(4,0)$ and $(4,4)$, in metres. Each place is equally likely. You learn that she is $3$ metres from the left edge, so $x=3$. What is the best guess for her height $y$ in the drawing? And if you learn $y=1$, what is the best guess for $x$?
+2. A hen stands in a yard that is a triangle with the corners $(0,0)$, $(4,0)$ and $(4,4)$, in metres. Each place is equally likely. You learn only the first coordinate of her place, $x=3$. What is the best guess for the second one, $y$? And if you learn only $y=1$, what is the best guess for $x$?
 3. The cook bakes half of her loaves in the old oven and half in the new one. In the old one they weigh $1000$ grams on average, in the new one $1080$. In both the standard deviation is $30$ grams. What is the standard deviation of all loaves together?
 4. Oliver's card says $4$ for each soil. "On average I miss by $0$", he says, "so my card is the best." The first half is true. Name a question on which his card has the wrong total.
 5. A coin is tossed until heads comes twice in a row. What is the mean number of tosses? Look at the first tosses and begin again where one has to.
@@ -132,7 +134,7 @@ Oliver wanted to begin with something smaller and took the two dice. There are $
 
 ![Figure 5. All pairs of two dice, sorted by their sums, and a cupboard that nobody has opened yet.](figs/06-en.svg)
 
-"In the archive there is a cupboard", said Professor Abel, "with two dice in its door." Alice went to look at once. The cupboard was locked. On one of the two dice she counted eight dots, and she counted again. A sum with many terms is a lot of work. Is there one object that holds all the chances at once, so that one no longer has to go through the pairs?
+"In my archive there is a cupboard", said Professor Abel, the old mathematician, who had come for some apples, "with two dice in its door." Alice went to look at once. The cupboard was locked. On one of the two dice she counted eight dots, and she counted again. A sum with many terms is a lot of work. Is there one object that holds all the chances at once, so that one no longer has to go through the pairs?
 
 ::: {.answers}
 **Answers.**
@@ -141,9 +143,9 @@ Oliver wanted to begin with something smaller and took the two dice. There are $
 2. For $x=3$ the slice goes from $y=0$ to $y=3$, and it is equally thick everywhere. The guess is $1.5$ metres. For $y=1$ the slice goes from $x=1$ to $x=4$, and the guess is $2.5$ metres.
 3. Inside the ovens the variance is $30^2=900$. The two means lie $40$ grams from the common mean $1040$, so the part between is $40^2=1600$. Together that is $2500$, and the standard deviation is $50$ grams.
 4. "Does the tree stand on sand?" There the ten trees have $20$ baskets and his card has $40$. Clay and loam do it as well. A miss of $0$ in the mean is only the test for the question that is always answered with yes.
-5. The mean is $6$. Call it $n$. With the chance $1/2$ the first toss is tails, and one toss is lost. With the chance $1/4$ heads and tails come, and two are lost. With the chance $1/4$ heads comes twice, and one is done after two tosses. So $n=\tfrac12(1+n)+\tfrac14(2+n)+\tfrac14\cdot2=\tfrac32+\tfrac34n$. That the mean is finite one sees by tossing in pairs: a pair of heads comes on average within four pairs.
+5. The mean is $6$. Call it $n$. With the chance $1/2$ the first toss is tails, and one toss is lost. With the chance $1/4$ heads and tails come, and two are lost. With the chance $1/4$ heads comes twice, and one is done after two tosses. So $n=\tfrac12(1+n)+\tfrac14(2+n)+\tfrac14\cdot2=\tfrac32+\tfrac34n$. That the mean is finite one sees by tossing in pairs: two heads in one pair come on average in the fourth pair.
 6. The best guess is $X^2$, without any miss. For a rule $a+bX$ one needs the covariance of Chapter 7. $X$ has the mean $0$, and the products $XY$ have it too, so the covariance is $0$ and with it $b$. Then $a$ is the mean of $Y$, which is $2/3$. The mean square of the miss is $\tfrac13\bigl(\tfrac19+\tfrac49+\tfrac19\bigr)=\tfrac29$.
 7. Alice guesses $2$ or $5$ and has the mean square $2/3$. Oliver guesses $3$ or $4$ and has $8/3$. With both pieces of news the possible numbers are $1$ and $3$, only $2$, only $5$, or $4$ and $6$. The guesses are $2$, $2$, $5$ and $5$, as before. Alice gains nothing here. News can be useless for a guess, but in the mean square a best guess that uses it is not worse for it.
 8. The six comes on average after $6$ throws, and the rule does not peek. So the mean is $6\cdot3.5=21$. The other way: on average there are five throws before the six. Each of them shows $1$ to $5$ with the mean $3$, and $5\cdot3+6=21$. Without the six it is $15$. Whether a throw is counted now depends on that throw itself, and so $3.5$ is wrong and $3$ is right.
-9. By Tale 8.4 $\operatorname{Var}(Y)=E[\operatorname{Var}(Y\mid X)]+\operatorname{Var}(E[Y\mid X])$. The first part is a mean of variances and so at least $0$. The variances are equal if this part is $0$. Then the variance inside the groups is $0$ with the chance $1$, and whoever knows $X$ also knows $Y$.
+9. By Tale 8.4 $\operatorname{Var}(Y)=E[\operatorname{Var}(Y\mid X)]+\operatorname{Var}(E[Y\mid X])$. The first part is a mean of variances and so at least $0$. The variances are equal if this part is $0$. Then the variance inside the groups is $0$ with the chance $1$. So whoever knows $X$ also knows $Y$, again with the chance $1$.
 :::
