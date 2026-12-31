@@ -56,6 +56,8 @@ if __name__ == '__main__':
     assert owed(6) == (260, 440) and owed(60)[0] < 360 < owed(60)[1] and 9 * 40 == 360
     assert areas[0] + areas[1] + areas[2] - 360 == F(14920, 3) and F(16000, 3) + 360 == F(17080, 3)
     assert 360 * 3 / 100 == 10.8 and F(14920, 3) * 3 / 100 == F('149.2')
+    assert all(garden(x) + F(x * x, 100) == F(60 * x, 100) for x in range(61)) and F(60 * 36, 2) - F(60 * 36, 3) == 1080 - 720 == 360
+    assert whole(0, 30) == 600 + 90 and whole(0, 60) == 1200 + 720 and 40 * 40 == 1600 and 104 * 40 == 4160 and far(100) - far(60) == 104
     # the questions
     assert whole(0, 80) - whole(0, 50) == whole(50, 80) == 1890 and 3 * F(1, 3) - 2 * F(1, 2) + 5 == 5 and 20 * 5 - 5 * 20 == 0
     print('ok')

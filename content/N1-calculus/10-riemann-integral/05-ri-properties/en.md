@@ -28,9 +28,11 @@ Now no board and no sheet lies across a cut. Each belongs to one buyer. So Alice
 
 Each column adds up, and it must. The last line is the three heaps pushed together again. This is so for every row that has a post at each cut.
 
-The table tells two things. First, each piece has an area of its own. The doubt of a piece is never larger than the doubt of the whole, because the three doubts add up to it and none of them is less than nothing. Whoever wins the bet for the whole meadow has won it for each piece. Secondly, the three areas together lie between the boards and the sheets of the whole meadow, for every such row. Rows without a post at a cut change nothing, because an extra post makes them only tighter. But one number alone lies between all the boards and all the sheets, and that is the area of the whole meadow. So the three areas make exactly this number.
+The table tells two things. First, each piece has an area of its own. The doubt of a piece is never larger than the doubt of the whole, because the three doubts add up to it and none of them is less than nothing. Whoever wins the bet for the whole meadow has won it for each piece. Secondly, the three areas together lie between the boards and the sheets of the whole meadow, for every such row. What about a row without a post at a cut? Put the missing post in. The boards do not become less by this and the sheets do not become more, so the three areas together lie between the old boards and sheets too. But one number alone lies between all the boards and all the sheets, and that is the area of the whole meadow. So the three areas make exactly this number.
 
 $$690+1230+3413\tfrac13=5333\tfrac13.$$
+
+These numbers come from the cubes of the first tale. Up to the place $x$ the meadow is a rectangle of $20x$ square metres and a crooked corner, and the corner is a third of its box, which is $x$ long and $\frac{x^2}{100}$ deep. Up to $30$ this makes $600+90=690$. Up to $60$ it makes $1200+720=1920$, and so $1230$ are left for the professor.
 
 The baker pays $20.70$ crowns, the sisters pay $102.40$, and the professor's patch has cost him $36.90$. Together this is $160$ crowns. Nothing was lost in the cuts, because a fence that is only a line has no area.
 
@@ -55,11 +57,13 @@ This time nothing adds up. The elder sister's land is shallowest at the far end,
 
 ![Figure 5. The least depths of the two parts are at opposite ends of the strip. Added, they give less than the least depth of the undivided land.](figs/05-en.svg)
 
-So the order is always the same: the boards of both, then the boards of the undivided land, then its sheets, then the sheets of both. The undivided land is squeezed in between. And the sisters' doubts can be made as small as one likes. With $n$ strips it is $\frac{1600}n$ for the elder and $\frac{4160}n$ for the younger, $\frac{5760}n$ together. The sum of the two areas and the area of the undivided land both lie in this gap. So they differ by less than any difference that one can name, and that means that they are equal. **The boards need not add up, but the areas do.** The elder sister has $800$ square metres, the younger $2613\frac13$, and together this is $3413\frac13$. The younger sister had the larger share, and for the rest of the week she said that the geese had misled her.
+So the order is always the same: the boards of both, then the boards of the undivided land, then its sheets, then the sheets of both. The undivided land is squeezed in between. And the sisters' doubts can be made as small as one likes. Each part has an edge that only falls or only rises, so its leftover pieces fit into one crate, $\frac{40}n$ metres wide for $n$ strips. The elder's crate is $40$ metres high, the younger's $120-16=104$. This makes $\frac{1600}n$ and $\frac{4160}n$, together $\frac{5760}n$ square metres. The sum of the two areas and the area of the undivided land both lie in this gap. So they differ by less than any difference that one can name, and that means that they are equal. **The areas of the two parts add up to the area of the whole**, although their boards do not. The elder sister has half a square with sides of $40$ metres, which is $800$ square metres. So $3413\frac13-800=2613\frac13$ are left for the younger. She had complained the most, and her share is the larger one.
 
 ## Land that is owed
 
-Then the miller put his old paper on the table. Whoever owns the meadow owes him the garden across the road. It is $60$ metres long, $\frac{x(60-x)}{100}$ metres deep and has $360$ square metres.
+Then the miller put his paper on the table. The professor had signed it before he bought the meadow. The miller had a right of way through it, and he gave it up for a promise: the professor would get him the garden across the road. The garden still belonged to the Road Office. It is $60$ metres long and $\frac{x(60-x)}{100}$ metres deep.
+
+How large is it? Put beside it a crooked corner that is $\frac{x^2}{100}$ metres deep. At each place the two depths together are $\frac{60x}{100}$ metres, and this is a triangle, $60$ metres long and $36$ metres deep at its end. It has $\frac12\cdot60\cdot36=1080$ square metres. The corner is a third of its box, $\frac13\cdot60\cdot36=720$. By the rule of the two sisters $1080-720=360$ square metres are left for the garden.
 
 Mrs Rood had a rule for such papers. Land between the road and the river counts as something that one has. Land on the other side of the road counts here as something that one owes, and she writes its depth with a minus sign. In the middle of the garden the depth is then not $9$ metres but $-9$.
 
@@ -72,11 +76,11 @@ Something curious happens to the boards and the sheets. With six strips, the boa
 | as land | 260 | 440 | 180 |
 | as a debt | −440 | −260 | 180 |
 
-The two have changed places, and the doubt is as large as before. So a debt can be measured as well as a piece of land, and the bet is won for the one when it is won for the other. The integral of the garden with the minus sign is $-360$. The professor's account for the whole meadow with its debt is therefore
+The two have changed places, and the doubt is as large as before. So a debt can be measured as well as a piece of land, and the bet is won for the one when it is won for the other. The integral of the garden with the minus sign is $-360$. Mrs Rood wrote the professor's account for the day on which he bought the meadow, when all three pieces were his and the garden was owed:
 
 $$5333\tfrac13-360=4973\tfrac13.$$
 
-He bought the garden from the Road Office for $10.80$ crowns, gave it to the miller, and the paper was torn up.
+He bought the garden from the Road Office for $10.80$ crowns, gave it to the miller, and tore up the paper.
 
 But the number $4973\frac13$ must not be given to the man who mows. He has to mow on both sides of the road, and the grass of a debt is as long as any other. For him all depths count without their sign, and he has $5333\frac13+360=5693\frac13$ square metres before him. An account can even come to zero although there is a great deal of land, when one owes just as much as one has.
 
@@ -93,7 +97,7 @@ But the number $4973\frac13$ must not be given to the man who mows. He has to mo
 | The land past the road was a thing to be owed.
 | They wrote it with minus, that side of the road.
 | The biggest of sheets gave the smallest amount,
-| And that was the way of Mrs Rood's account.
+| And minus it stood in the final account.
 :::
 
 ## The road so far
@@ -110,7 +114,7 @@ The professor sat on his patch again. Behind it lies a bank of earth, high in th
 >
 > $$\int_a^b f=\int_a^d f+\int_d^b f.$$
 >
-> **Cut along.** $f+g$ and $cf$ are integrable, and
+> **Cut along, and multiply.** $f+g$ and $cf$ are integrable, and
 >
 > $$\int_a^b(f+g)=\int_a^b f+\int_a^b g,\qquad\int_a^b cf=c\int_a^b f.$$
 >

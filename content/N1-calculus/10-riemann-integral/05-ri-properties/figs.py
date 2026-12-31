@@ -18,7 +18,7 @@ TEXT = {
                flow=[('Cut across', 'at a post'), ('Cut along', 'by a path'), ('Below the road', 'with a minus'), ('Boards add up', 'and sheets too'), ('Boards squeeze', 'and sheets too'), ('Boards and sheets', 'change places'),
                      ('The areas add up', 'a debt counts as minus')]),
     'vi': dict(titles=['Cánh đồng có nhát cắt ở 30 và 60, với tên ba người mua', 'Dải từ 20 đến 40 khi không có và khi có cọc ở 30', 'Ván và vải của ba mảnh, tách rời nhau ra',
-                       'Mảnh từ 60 đến 100 với con đường mòn chạy xiên về phía đường cái', 'Ba hình của cùng một dải: phần thứ nhất, phần thứ hai và mảnh đất không chia', 'Cánh đồng ở trên đường và khu vườn ở dưới đường',
+                       'Mảnh từ 60 đến 100 với con đường mòn chạy xiên về phía con đường', 'Ba hình của cùng một dải: phần thứ nhất, phần thứ hai và mảnh đất không chia', 'Cánh đồng ở trên đường và khu vườn ở dưới đường',
                        'Hai phép tính: sổ sách 5333 1/3 trừ 360, và cỏ phải cắt 5333 1/3 cộng 360', 'Đường đi của câu chuyện: ba cách cắt dẫn đến một quy tắc'],
                river='sông Dài', who=['ông thợ làm bánh', 'giáo sư', 'hai chị em'], road='số mét tính từ cổng', before='trước: 480 và 720', after='sau: 530 và 650', board='ván ở trong', sheet='vải ở ngoài',
                elder='người chị', younger='người em', path='đường mòn', least='sâu ít nhất', undivided='không chia', have='đất mình có', owe='đất mình nợ', posts='{} m', account='sổ sách', mow='người cắt cỏ', meadow='cánh đồng', garden='khu vườn',
@@ -121,7 +121,9 @@ def debt(s, lang, t, num):
     m.road()
     s.text(500, 190, t['have'], bold=True)
     s.text(530, 268, t['owe'], bold=True)
+    s.dot(*(230, 230 + 9 * k), DARK, 5)
     s.text(230, 316, num(-9), DARK, bold=True)
+    key(s, 440, 300, t['board'], t['sheet'])
     s.arrow(612, 222, 612, 180, INK, 2)
     s.text(630, 206, '+', bold=True, size=20)
     s.arrow(632, 244, 632, 286, INK, 2)
@@ -131,16 +133,18 @@ def debt(s, lang, t, num):
 def accounts(s, lang, t, num):
     unit, x0 = .095, 60
     a, g = 5333.33 * unit, 360 * unit
-    for y, name in ((40, t['account']), (150, t['mow'])):
+    for y, name, sign in ((32, t['account'], '\u2212'), (172, t['mow'], '+')):
         s.text(x0, y, name, at='start', bold=True)
-        s.rect(x0, y + 12, a, 40, GRASS, DARK, 1.5)
-        s.text(x0 + a / 2, y + 38, '5333⅓')
-    s.rect(x0 + a - g, 52, g, 40, ROSE, RUST, 1.5)
-    s.text(x0 + a - g / 2, 44, '\u2212360', RUST, bold=True, size=15)
-    s.size(x0, 108, x0 + a - g, 108, '4973⅓')
-    s.rect(x0 + a, 162, g, 40, ROSE, RUST, 1.5)
-    s.text(x0 + a + g / 2, 154, '+360', RUST, bold=True, size=15)
-    s.size(x0, 218, x0 + a + g, 218, '5693⅓')
+        s.line(x0, y + 24, x0 + a, y + 24, INK, 1.5)
+        for x in (x0, x0 + a):
+            s.line(x, y + 18, x, y + 30, INK, 1.5)
+        s.text(x0 + a / 2, y + 16, f'{t["meadow"]} 5333⅓', size=15)
+        s.rect(x0, y + 36, a, 36, GRASS, DARK, 1.5)
+        x = x0 + a - g if sign != '+' else x0 + a
+        s.rect(x, y + 36, g, 36, ROSE, RUST, 1.5)
+        s.text(x0 + a + 8 if sign != '+' else x + g + 6, y + 60, f'{sign}360', RUST, at='start', bold=True, size=15)
+    s.size(x0, 118, x0 + a - g, 118, '4973⅓')
+    s.size(x0, 258, x0 + a + g, 258, '5693⅓')
 
 
 def road(s, lang, t, num):
@@ -150,7 +154,7 @@ def road(s, lang, t, num):
 
 
 def draw(lang, t, num):
-    for i, (picture, h) in enumerate(((cuts, 384), (post, 310), (heaps, 344), (path, 360), (ends, 338), (debt, 330), (accounts, 260), (road, 316))):
+    for i, (picture, h) in enumerate(((cuts, 384), (post, 310), (heaps, 344), (path, 360), (ends, 338), (debt, 356), (accounts, 290), (road, 316))):
         s = Sheet(700, h)
         picture(s, lang, t, num)
         s.save(f'{i + 1:02d}', lang, t['titles'][i])
