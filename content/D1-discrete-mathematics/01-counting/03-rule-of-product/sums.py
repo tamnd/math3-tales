@@ -1,40 +1,38 @@
-"""Every number of D1 1.3 that a reader can check. An outfit is a pair (coat, head)."""
-from itertools import product
-from math import prod
+"""The numbers of D1 1.3: coats, hats and boots, and a lock with three wheels."""
+from itertools import permutations, product
 
-COATS, HATS = ('red', 'blue', 'hooded'), ('cap', 'straw', 'fur', 'tall')
-assert len(COATS) + len(HATS) == 7
-pairs = list(product(COATS, HATS))
-assert len(pairs) == 3 * 4 == 4 + 4 + 4 == 12
-possible = [p for p in pairs if p != ('hooded', 'tall')]
-assert len(possible) == 11
-night = [*possible, ('hooded', 'hood only')]
-options = {c: [h for k, h in night if k == c] for c in COATS}
-assert [len(v) for v in options.values()] == [4, 4, 4] and len(set(night)) == 12
-assert options['hooded'] != options['red']                   # other hats, but as many of them
+COATS, HATS, BOOTS = 3, 4, 2
+WHEELS = 3
+SECONDS = 5
 
-hours = [(h - 1) % 12 + 1 for h in range(18, 30)]            # from six in the evening to five in the morning
-assert hours == [6, 7, 8, 9, 10, 11, 12, 1, 2, 3, 4, 5]
-card = dict(zip(hours, pairs, strict=True))
-assert card[6] == ('red', 'cap') and card[10] == ('blue', 'cap') and card[1] == ('blue', 'tall') and card[5] == ('hooded', 'tall')
-assert hours[7] == 1 and 6 + 7 - 12 == 1                     # with seven things there is nothing left at one o'clock
-assert all(hours.index(h) == 4 * COATS.index(c) + HATS.index(k) for h, (c, k) in card.items())
-assert 3 * 4 * 2 == 24
 
-digits = [n for n in range(1000, 10000) if len(set(str(n))) == 4]
-assert len(digits) == 9 * 9 * 8 * 7 == 4536                  # puzzle 2
-assert 5 + 5 + 4 == 14                                       # puzzle 3, with a bare head for the red and the blue coat
-assert 4 * 3 * 2 == 24 and 6 * 4 * 3 == 72                   # puzzle 1: soups, dishes, puddings
+def numbers(test):
+    """The numbers from 100 to 999 that pass the test. The test gets the three digits as a text."""
+    return [k for k in range(100, 1000) if test(str(k))]
 
-divisors = [d for d in range(1, 361) if 360 % d == 0]        # postcard: 360 = 2^3 * 3^2 * 5
-assert len(divisors) == 4 * 3 * 2 == 24 and 2**3 * 3**2 * 5 == 360
 
-LOOKS = {}                                                   # the play: the largest product for a number of things of four kinds
-for n in range(4, 13):
-    LOOKS[n] = max(prod(p) for p in product(range(1, 10), repeat=4) if sum(p) == n)
-assert (LOOKS[8], LOOKS[9], LOOKS[10], LOOKS[12]) == (16, 24, 36, 81)
-assert max(prod(p) for p in product(range(1, 8), repeat=2) if sum(p) == 7) == 12
-
-assert [7**k for k in range(1, 6)] == [7, 49, 343, 2401, 16807] and sum(7**k for k in range(1, 6)) == 19607 == 7 * 2801
-assert 2801 + 5602 + 11204 == 19607 and 5602 == 2 * 2801 and 11204 == 4 * 2801                # card: the papyrus of Ahmes
-assert 10**14 == 100_000_000_000_000                         # card: ten sonnets of fourteen lines
+if __name__ == '__main__':
+    coats, hats, boots = ['red', 'green', 'grey'], ['top', 'straw', 'cap', 'rain'], ['short', 'long']
+    ways = list(product(coats, hats))
+    assert len(ways) == COATS * HATS == 4 + 4 + 4 == 12 and COATS + HATS == 7
+    assert len(list(product(coats, hats, boots))) == 12 * BOOTS == 24
+    good = [w for w in ways if w != ('red', 'top')]
+    assert [sum(c == x for c, _ in good) for x in coats] == [3, 4, 4] and len(good) == 11
+    assert len(list(permutations(coats, 2))) == 3 * 2 == 6
+    # the lock
+    settings = list(product(range(10), repeat=WHEELS))
+    different = [w for w in settings if len(set(w)) == 3]
+    assert len(settings) == 1000 and len(different) == 10 * 9 * 8 == 720
+    assert sum(w[0] == 0 for w in different) == 9 * 8 == 72
+    assert sum(w[0] > 0 for w in different) == 9 * 9 * 8 == 648 == 720 - 72
+    assert min(numbers(lambda d: len(set(d)) == 3)) == 102
+    # from the right: with the last two digits 2 7 the first wheel has 7 choices, with 0 7 it has 8
+    first = {end: [w[0] for w in different if w[1:] == end and w[0]] for end in ((2, 7), (0, 7))}
+    assert first == {(2, 7): [1, 3, 4, 5, 6, 8, 9], (0, 7): [1, 2, 3, 4, 5, 6, 8, 9]}
+    assert len(numbers(lambda d: len(set(d)) < 3)) == 900 - 648 == 252
+    assert 648 * SECONDS == 3240 == 54 * 60
+    # questions
+    even = numbers(lambda d: len(set(d)) == 3 and int(d) % 2 == 0)
+    assert sum(k % 10 == 0 for k in even) == 9 * 8 == 72 and sum(k % 10 > 0 for k in even) == 4 * 8 * 8 == 256 and len(even) == 328
+    assert len({frozenset(p) for p in permutations(coats, 2)}) == 3
+    assert len(list(product(range(9), 'ab', range(3)))) == 9 * 2 * 3 == 54

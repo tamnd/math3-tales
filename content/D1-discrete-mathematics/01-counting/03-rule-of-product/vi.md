@@ -1,231 +1,160 @@
 ---
 title: Ba áo khoác, bốn mũ
+form: 2
+quote: "Tôi chưa bao giờ đến muộn vì mưa. Tôi chỉ toàn đến muộn vì cái giá treo áo."
+by: "Bà Brennisk, người coi cầu"
 ---
 
-::: sofar
-**Chuyện đã qua.** Oliver và Alice đang đếm mọi thứ trong thị trấn giúp bà Brennisk, và trưa thứ Bảy là phải nộp bản danh sách. Phần ván và phần dây thừng đã vào sổ, viết bằng mực hẳn hoi. Bà thợ bện dây có gửi một đoạn thừng ngắn cho cái tủ áo của người gác đêm. Ông ấy mỗi đêm thay quần áo mười hai lần, và dạo này không còn gì để mặc. Hôm nay là thứ Tư, và bánh mì có chuyện.
+Sở cầu có ba chiếc áo khoác, và chưa bao giờ hai chiếc nào hợp ý nhau về bất cứ chuyện gì. Chiếc đỏ có trùm đầu may liền. Chiếc xanh có túi, và trong túi có một thứ mùi. Chiếc xám thì dài đến nỗi mỗi lần xuống cầu thang phải dặn trước. Trên giá có bốn chiếc mũ: mũ chóp cao màu đen, mũ rơm, mũ lưỡi trai, và mũ đi mưa rộng vành.
+
+Đang là giữa trưa của Ngày đếm hai lần. Đèn và dây thừng đã đếm xong, nồi súp ở bên kia sân, và giữa nồi súp với những người đói là một cơn mưa. "Có bảy cách ăn mặc," Oliver nhắc lại. "Ba với bốn."
+
+"Cậu mặc thử xem nào," Alice nói.
+
+## Hết áo này đến áo khác
+
+Oliver khoác áo xanh rồi đội lần lượt cả bốn chiếc mũ, vừa đội vừa soi mình trong cửa kính. Vậy là đã bốn cách, mà áo đỏ và áo xám còn chưa ai động đến. Cậu ngắm mình thêm lần nữa và thấy bảy có vẻ không đủ.
+
+![Hình 1. Ba áo khoác và bốn mũ. Ở đây có bảy món đồ, nhưng có bao nhiêu cách ăn mặc?](figs/01-vi.svg)
+
+Lúc này phải nói rõ mình đang đếm cái gì. Một cách ăn mặc không phải là một chiếc áo, cũng không phải là một chiếc mũ. Mỗi cách là một cặp: một chiếc áo đi cùng một chiếc mũ. Alice viết các cặp ra sao cho không cặp nào trốn được. Cô bé dành cho mỗi chiếc áo một hàng, cho mỗi chiếc mũ một cột, và mỗi cặp có một ô riêng.
+
+![Hình 2. Mỗi ô là một chiếc áo đi cùng một chiếc mũ. Ba hàng, mỗi hàng bốn ô, được 12 ô.](figs/02-vi.svg)
+
+Có ba hàng, mỗi hàng bốn ô. Không ô nào nằm trong hai hàng, vì trong hình này không ai mặc hai áo cùng lúc. Vậy quy tắc cộng của buổi sáng làm được việc này, $4+4+4$, tức là $3\cdot4$. Gọi $C$ là tập hợp các áo và $H$ là tập hợp các mũ. Tập hợp gồm tất cả các cặp viết là $C\times H$, đọc là "C nhân H":
+
+$$|C\times H|=|C|\cdot|H|=3\cdot4=12$$
+
+Đó là **quy tắc nhân**. Thật ra chẳng có gì mới, chỉ là quy tắc cộng dùng cho những nhóm bằng nhau. Số $7$ của Oliver cũng là một đáp số đúng, nhưng của câu hỏi khác. Đó là số món đồ đang treo ở đấy, và sẽ rất được việc nếu có người hỏi phải ôm bao nhiêu món đi giặt.
+
+## Hai đôi ủng
+
+Cạnh cửa có hai đôi ủng, một đôi thấp cổ và một đôi cao cổ. Mỗi cách trong $12$ cách ăn mặc đều có thể đi tiếp với đôi thấp hoặc đôi cao, nên mỗi cách tách thành hai:
+
+$$3\cdot4\cdot2=12\cdot2=24$$
+
+Với ba bước thì một hình chữ nhật không đủ, nhưng ta có thể vẽ một cái cây. Thoạt tiên cây chia nhánh theo áo, rồi mỗi nhánh lại chia theo mũ, rồi mỗi cành nhỏ chia theo ủng. Mỗi cách ăn mặc là một đường đi từ gốc ra đến một đầu cành.
+
+![Hình 3. Trước là áo, rồi đến mũ, rồi đến ủng. Cây có 24 đầu cành, mỗi đầu cành là một cách ăn mặc.](figs/03-vi.svg)
+
+## Chiếc mũ và cái trùm đầu
+
+Oliver chờ súp đã lâu lắm rồi. Cậu lấy áo đỏ vì đỏ nhất, lấy mũ chóp cao vì cao nhất. Rồi cậu kéo cái trùm đầu lên phủ ngoài mũ, như ai cũng làm khi trời mưa. Cái trùm đầu lên được nửa chừng thì dừng, ngồi trên mũ như cái giỏ ấm đội trên ống khói. Oliver lúc này không còn nhìn thấy gì mấy. Cậu bước ra cửa, và không ra được đến phía bên kia. Mũ đã mắc vào khung cửa. Cái trùm đầu giữ chặt mũ, áo giữ chặt cái trùm đầu, còn Oliver thì ở trong áo.
+
+Đằng sau, ba người ngắm mưa qua khuỷu tay cậu. Bà Brennisk, người coi cầu, vốn phải gõ lên từng tấm ván rồi mới tin, gõ vào khung cửa, rồi gõ vào mũ. Bà bỏ đi, quay lại với một cái cưa, và hỏi trong hai thứ thì thứ nào cần dùng hơn.
+
+::: {.verse}
+**Chiếc mũ và cái trùm đầu**
+
+| Trùm đầu đỏ, mũ đen cao,
+| Đội cùng một lúc, cửa nào cho qua?
+| Kẹt rồi! Mưa tạt vào nhà,
+| Súp chờ bên ấy nguội ba bốn phần.
+| Mười hai cách, bớt một lần,
+| Còn mười một cách chẳng cần cưa khung.
 :::
 
-Bánh mì cứng ngắc. Bảy rưỡi sáng người ta mới ăn, mà bánh ra lò từ hai giờ đêm.
+Mọi người lôi được cậu lùi trở vào, và không phải cưa gì cả. Nhưng áo đỏ với mũ chóp cao thì không đi cùng nhau được. Alice bèn gạch ô ấy đi rồi đếm lại từng hàng.
 
-"Bốn giờ tôi mới nhào bột, xưa nay vẫn thế," ông thợ làm bánh nói rồi ngáp đến méo cả mặt. "Tôi nhìn ra cửa sổ. Người gác đêm mặc áo ngủ đi qua, vậy là bốn giờ. Nhưng từ mùa xuân tới nay, đêm nào cũng bốn giờ suốt cả đêm."
+| Áo | Mũ đi cùng được | Số cách |
+|---|---|---:|
+| Đỏ, có trùm đầu | Mũ rơm, mũ lưỡi trai, mũ đi mưa | 3 |
+| Xanh | Cả bốn | 4 |
+| Xám | Cả bốn | 4 |
+| **Tất cả** | | **11** |
 
-Ở Thành phố Những Cây Cầu, sau khi trời tối không đồng hồ nào điểm chuông. Người ta đã thử, và cả thị trấn mất ngủ. Vì thế mới có người gác đêm. Ông xách đèn đi khắp các phố mà không gây một tiếng động. Cứ đến đầu giờ, ông lại mặc một bộ khác. Ai thức giấc giữa đêm thì nhìn ra cửa sổ và biết được hai điều. Một là có người đang thức. Hai là mấy giờ rồi, nhờ bộ quần áo. Bên mỗi chiếc giường trong thị trấn treo một tấm bảng có mười hai hình nhỏ, từ sáu giờ tối đến năm giờ sáng.
+![Hình 4. Một ô bị gạch đi. Các hàng còn 3, 4 và 4 ô, nên phải cộng.](figs/04-vi.svg)
 
-"Còn ai quên tấm bảng thì sao ạ?" Oliver hỏi.
+Quy tắc nhân cần các hàng dài bằng nhau. Bây giờ chúng không bằng nhau nữa, nên lấy số áo nhân số mũ thì không còn đúng. Quy tắc cộng vẫn dùng được: $3+4+4=11$.
 
-"Thì người ấy được ngắm một ông đội mũ đẹp," Brennisk nói. "Thế cũng đỡ buồn."
+Lại có một trường hợp trông thì nguy hiểm mà thật ra không sao. Alice và Oliver mỗi người cần một chiếc áo, và có ba chiếc. Alice chọn trước, có $3$ cách. Sau đó Oliver còn $2$ cách, và là hai chiếc nào thì tùy Alice. Nếu cô lấy áo đỏ, cậu còn áo xanh và áo xám. Nếu cô lấy áo xám, cậu còn áo đỏ và áo xanh. Mỗi lần là những chiếc áo khác, nhưng lần nào cũng còn đúng hai chiếc. Vậy có $3\cdot2=6$ cách chia áo. Ở mỗi bước chỉ cần hỏi một điều: *số cách* chọn có như nhau không, dù trước đó đã chọn gì?
 
-## Bảy món trên một sợi dây
+## Ổ khóa trên chiếc hòm
 
-Người gác đêm sống trên cái tháp cạnh chợ cá. Ông dài, gầy, và nói thì thào ngay cả ban ngày. Ông dẫn hai anh em tới tủ áo và mở ra. Một con nhậy bay vút ra ngoài. Trông nó béo tốt lắm.
+Súp phải hâm lại mới ăn được. Ăn xong, bà Brennisk đặt lên bàn thợ một chiếc hòm sắt nhỏ. Ổ khóa có ba vòng, mỗi vòng có mười chữ số từ $0$ đến $9$. "Trong này là những cái đinh quý nhất của bà," bà nói. "Bà tự đặt số, rồi bà quên mất. Đấy là một số có ba chữ số đàng hoàng, nên không bắt đầu bằng $0$. Và không chữ số nào có mặt hai lần. Bà chẳng nỡ bắt chữ số nào làm việc hai lượt."
 
-"Tôi từng có mười hai bộ," người gác đêm thì thào. "Mỗi giờ một bộ. Bây giờ tôi có những thứ chúng nó chê."
+Phải thử bao nhiêu số? Oliver giờ đã cẩn thận, cậu đi từng vòng một. Chữ số đầu là gì cũng được trừ $0$, nên có $9$ cách. Chữ số thứ hai được phép là $0$, nhưng không được trùng với chữ số đầu. Mười bớt một, còn $9$ cách. Chữ số thứ ba không được trùng với hai chữ số trước, mà hai chữ số ấy khác nhau, nên còn $8$ cách. Trước đó chọn gì thì chọn, các con số vẫn là $9$, $9$ và $8$:
 
-Hai anh em căng sợi dây của Dallisk lên rồi treo tất cả những gì chưa thủng. Được ba áo khoác và bốn cái mũ. Áo thì một đỏ, một xanh, một vàng để mặc khi trời xấu, có mũ trùm. Mũ thì một mũ lưỡi trai, một mũ rơm, một mũ lông và một mũ chóp cao.
+$$9\cdot9\cdot8=648$$
 
-![Hình 1. Những gì lũ nhậy chừa lại: ba áo khoác và bốn mũ, trên sợi dây của Dallisk.](figs/3-wardrobe.svg)
+![Hình 5. Ba vòng số, từ trái sang phải. Các chữ số bị gạch là không được dùng, ở đây là với số bắt đầu bằng 27.](figs/05-vi.svg)
 
-"Ba với bốn," Oliver nói. "Không món nào vừa là áo vừa là mũ, và không món nào treo hai lần. Vậy là mình được phép cộng." Cậu khá hài lòng về câu ấy. "Bảy."
+Giáo sư Abel thì được $720$, từ phép tính $10\cdot9\cdot8$, và ông muốn biết con số của mình sai ở đâu. Con số ấy có sai đâu. Cũng như số bảy lúc nãy, đó là đáp số của một câu hỏi khác.
 
-"Bảy," người gác đêm thì thào. "Tôi vẫn làm thế đấy. Sáu giờ tôi mặc áo đỏ. Bảy giờ tôi mặc áo xanh. Tám giờ tôi mặc áo vàng. Chín giờ tôi đội mũ lưỡi trai."
+| Đếm cái gì | Vòng đầu | Vòng hai | Vòng ba | Tất cả |
+|---|---:|---:|---:|---:|
+| Mọi cách vặn ba vòng | 10 | 10 | 10 | 1000 |
+| Không chữ số nào lặp lại | 10 | 9 | 8 | 720 |
+| Không lặp lại, và bắt đầu bằng 0 | 1 | 9 | 8 | 72 |
+| Không lặp lại, và không bắt đầu bằng 0 | 9 | 9 | 8 | 648 |
 
-"Chỉ đội mũ thôi ạ?" Alice hỏi.
+Giáo sư đã đếm cả những cách vặn như $027$. Có $72$ cách như thế, và $648+72=720$. Rốt cuộc hai lần đếm vẫn khớp nhau.
 
-"Với cái áo ngủ," người gác đêm nói. "Đến giữa trưa tôi dùng hết... ý tôi là đến nửa đêm tôi dùng hết cái mũ cuối cùng. Một giờ thì chẳng còn gì. Tôi mặc áo ngủ đi ra, rồi hai giờ, ba giờ, bốn giờ, năm giờ lại vẫn áo ngủ đi ra."
+## Bắt đầu từ đầu bên kia
 
-"Vậy bác cần thêm năm món," Oliver nói. "Năm cái mũ! Tiệm Edmund có bày mấy cái ở tủ kính. Cháu thì cháu lấy cái có lông chim."
+Oliver đắc ý lắm, và muốn làm lại lần nữa, lần này đi từ phải sang trái. Vòng cuối có $10$ cách. Vòng giữa có $9$ cách. Còn vòng đầu? Cậu thử. Nếu số trên khóa kết thúc bằng $27$ thì chữ số đầu không được là $0$, $2$ hay $7$, còn $7$ cách. Nếu kết thúc bằng $07$ thì chỉ cấm $0$ và $7$, còn $8$ cách.
 
-Người gác đêm nhìn vào túi tiền rồi khép lại. Tiệm Edmund & Sons, chi nhánh Ban Đêm, bán mũ tính tiền theo giờ.
+![Hình 6. Đi từ phải sang trái thì không nhân được. Vòng đầu có 7 hoặc 8 cách, tùy các chữ số đứng sau.](figs/06-vi.svg)
 
-Bạn hãy dừng ở đây một lát mà ngắm sợi dây. Người gác đêm muốn mặc gì cũng được, nhưng lúc nào ông cũng mặc một áo khoác và đội một cái mũ. Với ba áo khoác và bốn mũ, ông lo được cho bao nhiêu giờ?
+Lại là chuyện chiếc áo đỏ: các hàng không dài bằng nhau. Vẫn là những số ấy, và vẫn có $648$ số, nhưng đi theo thứ tự này thì không thể cứ thế mà nhân. Vậy hãy bắt đầu từ vòng khó tính nhất. Xong vòng ấy rồi, các vòng sau dễ chiều hơn.
 
-## Hình chữ nhật
+Còn bao nhiêu số có ba chữ số mà ít nhất một chữ số bị lặp lại, như $277$, $707$ hay $555$? Có thể chia ra nhiều trường hợp nhỏ mà tìm. Nhưng mỗi số từ $100$ đến $999$ hoặc có ba chữ số khác nhau, hoặc không. Có $999-100+1=900$ số như vậy, và những số ta cần chính là phần còn lại, giống như mấy cái ròng rọc khô:
 
-Alice đã gỡ cái áo đỏ xuống. Cô giơ nó lên rồi đặt cái mũ lưỡi trai lên trên. Sau đó cô bỏ mũ lưỡi trai ra, đặt mũ rơm vào chỗ ấy.
+$$900-648=252$$
 
-"Thành một người khác rồi," cô nói.
+![Hình 7. Tất cả 900 số có ba chữ số. Những số có chữ số lặp lại là phần còn lại.](figs/07-vi.svg)
 
-"Vẫn cái áo ấy mà," Oliver nói.
+## Con đường đã đi
 
-"Nhưng nhìn từ trên giường thì là người khác. Bác ấy chỉ cần có thế." Cô giơ mũ lông lên, rồi tới mũ chóp cao. "Cái áo đỏ là bốn giờ, chứ đâu phải một giờ."
+![Hình 8. Nói rõ một cách là gì, đi từng bước, và xem số cách ở mỗi bước có như nhau không.](figs/08-vi.svg)
 
-Oliver há miệng ra rồi ngậm lại. Nhìn mặt cậu là biết cậu đang đếm lại từ đầu. "Rồi tới lượt áo xanh, nó lại được đủ cả bốn cái mũ," cậu nói. "Anh cứ tưởng mũ nào đội rồi là hết."
+Mỗi số thử mất năm giây thì $648$ số mất $3240$ giây, tức $54$ phút. Alice ngồi xuống trước ổ khóa và bắt đầu từ $102$, số nhỏ nhất có ba chữ số khác nhau. Bên cạnh, Oliver lấy phấn viết lên nắp hòm:
 
-"Mũ có hết đâu," Alice nói. "Chỉ có nhậy mới làm nó hết."
+::: {.verse}
+**Hỏi trước rồi hãy nhân**
 
-Cô lật mặt sau một tờ hóa đơn cũ, kẻ ba hàng, mỗi hàng cho một cái áo. Rồi cô kẻ bốn cột, mỗi cột cho một cái mũ. Ô nào cũng có một người gác đêm đứng.
+| Bước sau mấy cách, hỏi ngay,
+| Lần nào cũng thế thì bày phép nhân.
+| Hàng nào thiếu mũ một phần,
+| Cộng từng hàng lại, chớ nhân mà lầm.
+| Số 0 đứng trước là nhầm:
+| Hỏi ngay vòng ấy, đừng cầm vòng sau.
+:::
 
-![Hình 2. Ba hàng, bốn cột. Mỗi ô là một bộ, bên cạnh ghi giờ mặc bộ ấy.](figs/3-card.svg)
-
-"Bốn, thêm bốn, thêm bốn," cô nói. "Em vẫn được phép cộng. Người mặc áo đỏ thì không phải người mặc áo xanh. Nhưng hàng nào cũng dài như nhau nên làm nhanh hơn được. Ba lần bốn."
-
-"Mười hai," người gác đêm thì thào. Ông đếm giờ trên ngón tay, từ sáu giờ tối đến năm giờ sáng, và ông thiếu mất hai ngón. "Mười hai. Đúng mười hai!" Có lúc ông suýt nói thành tiếng.
-
-Chưa hết, nó còn khéo hơn thế. Hàng thứ nhất là áo đỏ, từ sáu đến chín giờ. Hàng thứ hai là áo xanh, từ mười giờ đến một giờ. Hàng thứ ba là áo vàng, từ hai đến năm giờ. Cái áo cho biết đang là quãng nào của đêm, còn cái mũ cho biết giờ nào trong quãng ấy.
-
-Trên giường sau lưng họ là đống quần áo thủng. Euclid tìm được ở đó ba cái áo cũ. Nó leo lên cái thứ nhất, xoay bốn vòng rồi đứng dậy. Nó leo lên cái thứ hai và xoay bốn vòng. Với cái thứ ba nó cũng làm y như vậy. Xong nó xuống sàn nằm.
-
-"Việc này lấy tiền công được đấy," giáo sư Abel bảo Alice. Nhưng mắt ông vẫn ở trên hình vẽ, và không phải trên cả hình. Ông đang nhìn ô cuối cùng của hàng cuối cùng. "Đã ai mặc thử chưa?" ông hỏi.
-
-Chẳng ai nghe thấy. Họ đang mải chép tấm bảng. Đến tối thì bên mỗi chiếc giường đã có một tấm.
-
-## Năm giờ
-
-Đêm ấy Oliver không ngủ. Cậu lại vừa đi các cây cầu, hai lượt, và trên bậu cửa sổ của cậu có hai quả óc chó. Cậu đang cố đi lại trong đầu. Bên dưới, cứ mỗi giờ lại có một người đi qua không một tiếng động.
-
-Áo đỏ với mũ lưỡi trai. Áo đỏ với mũ rơm. Mọi việc êm xuôi. Khắp thị trấn, người ta trở mình, nhìn ra ngoài, nhìn tấm bảng rồi ngủ tiếp. Áo xanh với mũ lông, nửa đêm. Áo vàng với mũ lưỡi trai, hai giờ, và trời bắt đầu lất phất mưa. Bốn giờ, áo vàng với mũ lông đi qua, và trong lò bánh mì đèn bật sáng.
-
-Năm giờ kém ba phút, có ai ném một viên sỏi vào cửa sổ của Oliver.
-
-Người gác đêm đứng bên dưới, mặc áo vàng. Tay ông cầm mũ chóp cao, và mặt ông thảm lắm. "Nó không vừa!" ông thì thào, to hết mức mà một người có thể thì thào.
-
-Oliver đi tất chạy xuống. Cái áo vàng là áo mặc khi trời xấu. Nhiều năm trước, có người treo nó lên lúc còn ướt, mũ trùm dựng đứng, và nó khô luôn như thế. Cái mũ trùm cứng như ván và nhọn hoắt. Mũ lưỡi trai chụp lên được. Mũ rơm cũng được, mũ lông cũng được. Nhưng mũ chóp cao thì xuống đến cái chóp nhọn là kẹt lại. Người gác đêm vừa bước một bước, nó rơi.
-
-*Tõm.* Nó nằm dưới kênh.
-
-Lúc này Alice cũng đã xuống. Cô nhìn cái mũ bơi đi dưới gầm cầu. "Vậy là chỉ có mười một," cô nói. "Hai hàng bốn và một hàng ba. Có phải hình chữ nhật đâu."
-
-"Hai phút nữa bến cảng dậy," người gác đêm thì thào. "Mà tôi không được để đầu trần. Hợp đồng ghi thế. Vì hai cái tai của tôi."
-
-Oliver nhìn ông. Mưa chảy theo cái mũ trùm và nhỏ giọt ở chỗ nhọn.
-
-"Bác có để đầu trần đâu," Oliver nói.
-
-"Cậu bảo sao?"
-
-"Bác đang đội mũ trùm. Hai cái áo kia không có mũ trùm nên phải đội mũ. Cái này thì không cần. Mũ trùm không thôi trông khác mũ trùm với mũ lưỡi trai, khác mũ trùm với mũ rơm, khác mũ trùm với mũ lông." Cậu đếm lại trên ngón tay. "Lưỡi trai, rơm, lông, không gì cả. Cái áo vàng không có đúng những thứ mà hai áo kia có. Nhưng nó cũng có bốn!"
-
-"Nhưng trên bảng không có hình ấy," Alice nói.
-
-Trên tháp có tiếng *cạch* nho nhỏ. Năm giờ.
-
-"Bác đi đi!" Oliver nói.
-
-![Hình 3. Năm giờ. Mũ chóp cao nằm dưới kênh, và người gác đêm cứ thế mà đi.](figs/3-five.svg)
-
-Người gác đêm đi. Ở căn nhà đầu tiên, một tấm rèm động đậy. Có người nhìn ra, thấy một cái áo vàng có mũ trùm nhọn và không có mũ. Người ấy nhìn tấm bảng, và trên bảng không có hình nào như thế. Một lúc lâu chẳng có gì xảy ra.
-
-Rồi một ngọn đèn sáng lên, rồi một ngọn nữa. Trong nhà nào người ta cũng đang tìm cùng một thứ. Nếu hình này không có trên bảng, thì trên bảng còn hình nào họ chưa thấy? Chỉ còn đúng một.
-
-Năm giờ mười, thuyền ra khơi, và ra đúng giờ. Bảy rưỡi, bánh mì mềm.
-
-## Mười hai từ bảy
-
-Brennisk một tay cầm ổ bánh nóng, một tay viết. *Quần áo của người gác đêm, đếm theo dây: 7. Đếm theo giờ: 12.*
-
-"Hai số không khớp," bà nói, và trông bà như bị đau ở đâu.
-
-"Chúng có cần khớp đâu ạ," Alice nói. "Một số đếm đồ vật. Số kia đếm người."
-
-Brennisk nghĩ một lúc. Rồi bà tách một dòng thành hai. Bà đếm lại đồ vật theo số móc treo, đếm lại các bộ theo hàng, và viết tất cả bằng mực.
-
-Người gác đêm cũng tới để chào, vì đã đến giờ ông đi ngủ. Ông cúi chào Alice, rồi cúi chào Oliver. "Mười hai từ bảy," ông thì thào. "Giá mà tôi có hai cái khăn thì được hai mươi bốn. Tôi làm luôn được cả ban ngày!" Ý nghĩ ấy làm ông mệt đến nỗi phải ngồi xuống. "Còn một chuyện nữa mà bà ấy không bao giờ kể với ai. Sau dãy đèn bà ấy có một cái hộp. Trong đó có mười cái đinh, không cái nào giống cái nào. Tòa thị chính muốn biết có thể bốc ra bao nhiêu nắm đinh khác nhau."
-
-"Tôi nghe thấy đấy nhé," Brennisk nói.
-
-"Mười cái đinh ạ?" Oliver nói. "Thế thì đâu đã gọi là danh sách. Cháu viết hết ra trước bữa tối cho mà xem."
+Cô thử đến số $120$ thì bà Brennisk gõ lên hòm một cái, chỉ để xem hòm có chắc không. Bản lề phía sau rơi ra. Dưới nắp là một cái hộp dẹt đựng mười cái đinh, không cái nào giống cái nào. "Bốc một nắm đi," bà bảo. "Lấy bao nhiêu cũng được. Tự ái thì khỏi lấy cái nào." Từ một hộp mười cái đinh, có bao nhiêu nắm khác nhau? Chắc khoảng một trăm chăng?
 
 ## Bí mật toán học
 
-Chọn một thứ trong $A$ rồi chọn một thứ trong $B$, ta được một cặp. Tập hợp tất cả các cặp như thế viết là $A \times B$. Hãy xếp chúng thành hàng và cột. Mỗi phần tử của $A$ có một hàng, và trong mỗi hàng có $|B|$ cặp. Vậy
+> **Định nghĩa.** **Tích** $A\times B$ của hai tập hợp là tập hợp gồm mọi cặp có phần tử thứ nhất lấy từ $A$ và phần tử thứ hai lấy từ $B$.
+>
+> **Quy tắc nhân cho tập hợp.** Nếu $A$ và $B$ hữu hạn thì $|A\times B|=|A|\cdot|B|$.
+>
+> **Quy tắc nhân cho các bước.** Một việc được làm qua $k$ bước. Bước thứ nhất có $n_1$ cách, bước thứ hai có $n_2$ cách, tiếp tục như vậy đến $n_k$. Số cách ở mỗi bước luôn như nhau, dù trước đó đã chọn gì, và những lựa chọn khác nhau cho kết quả khác nhau. Khi đó có $n_1\cdot n_2\cdots n_k$ kết quả.
 
-$$|A \times B| = |A| \cdot |B|.$$
+Cách đọc các ký hiệu: dấu $\times$ giữa hai tập hợp đọc là "nhân" và tạo ra các cặp. Số nhỏ trong $n_2$ cho biết đó là bước thứ mấy. Quy tắc này suy ra từ quy tắc cộng. Các kết quả có cùng lựa chọn đầu tiên làm thành một nhóm. Không kết quả nào nằm trong hai nhóm, các nhóm có cùng số kết quả, và có $n_1$ nhóm. Rồi trong mỗi nhóm ta lại làm như vậy. Điều kiện cuối cùng cũng quan trọng. Nếu Alice và Oliver chỉ gửi hai chiếc áo đi giặt thì "đỏ rồi xám" và "xám rồi đỏ" là cùng một kết quả, mà phép nhân đếm thành hai.
 
-Đó là **quy tắc nhân**. Nó không phải chuyện mới. Nó chính là quy tắc cộng của hôm qua, với những hàng dài bằng nhau. Ba áo khoác và bốn mũ là $3 + 4$ món, vì mỗi món là áo *hoặc* là mũ. Chúng là $3 \cdot 4$ bộ, vì mỗi bộ gồm áo *và* mũ.
+## Sổ tay của Alice
 
-Quy tắc này dùng cho nhiều bước cũng được. Nếu một lựa chọn gồm $k$ bước, bước thứ nhất có $n_1$ cách, bước thứ hai có $n_2$ cách và cứ thế, thì có
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Cặp | Một ô có một áo và một mũ | Nói rõ mình đếm cái gì |
+| Quy tắc nhân | Ba hàng, mỗi hàng bốn ô | Đếm những thứ làm qua nhiều bước |
+| Số cách như nhau | Áo đỏ chỉ có ba mũ | Biết khi nào phải cộng |
+| Thứ tự các câu hỏi | Vòng đầu không nhận số 0 | Bắt đầu từ chỗ khó tính |
+| Phần còn lại | Những số có chữ số lặp lại | Tránh nhiều trường hợp nhỏ |
 
-$$n_1 \cdot n_2 \cdots n_k$$
+## Thử nghĩ xem
 
-kết quả. Với ba áo khoác, bốn mũ và hai khăn, ta được $3 \cdot 4 \cdot 2 = 24$.
+1. Một quán có $9$ món súp. Mỗi món đựng trong bát nhỏ hoặc bát to, kèm một trong $3$ loại bánh mì. Có bao nhiêu cách gọi món? Nếu bát to không kèm bánh mì thì còn bao nhiêu cách?
+2. Alice và Oliver gửi hai trong ba chiếc áo đi giặt. Vì sao số cách không phải là $6$?
+3. Có bao nhiêu số chẵn gồm ba chữ số khác nhau? Số chẵn kết thúc bằng $0$, $2$, $4$, $6$ hoặc $8$. Lần này vòng nào khó tính?
 
-Lúc năm giờ sáng ta thấy phải kiểm tra điều gì. Ở bước thứ hai, các lựa chọn được phép khác nhau, tùy vào bước thứ nhất. Áo đỏ đi với mũ chóp cao, áo vàng đi với mũ trùm để không. Thứ không được phụ thuộc vào bước thứ nhất là **số** lựa chọn. Khi mũ chóp cao đã mất mà chưa có gì thay vào, các hàng dài 4, 4 và 3. Lúc ấy ta không được nhân, và phải quay về phép cộng.
-
-![Hình 4. Lựa chọn vẽ thành cái cây. Cành cuối của áo vàng kết thúc khác các cành kia, nhưng áo nào cũng có bốn cành.](figs/3-tree.svg)
-
-::: verse
-| Khoác vào một áo, đội thêm
-| một trong bốn mũ, đi đêm một mình.
-| Áo nào cũng bốn dáng hình,
-| ba lần bốn ấy, thình lình mười hai.
-|
-| Hàng nào lỡ ngắn hơn ai
-| thì đừng nhân nữa, cộng hoài cho xong.
-
-*Người gác đêm thì thào mấy câu này trên cầu thang, mỗi tầng một câu.*
+::: {.answers}
+**Lời giải.** 1. Có $9\cdot2\cdot3=54$ cách. Nếu bát to không kèm bánh mì thì bát nhỏ vẫn cho $9\cdot3=27$ cách, còn bát to cho $9$ cách, nên có $27+9=36$ cách. Số cách chọn bánh mì không còn như nhau nữa, nên ta cộng. 2. Đem giặt thì chiếc nào chọn trước cũng vậy. Phép nhân đếm cả "đỏ rồi xám" lẫn "xám rồi đỏ", và với hai chiếc áo nào cũng thế. Một nửa của $6$ là $3$. Dễ hơn nữa là chọn chiếc áo ở lại. 3. Vòng cuối và vòng đầu đều khó tính, nên ta chia hai trường hợp. Nếu số kết thúc bằng $0$ thì có $9\cdot8=72$ số. Nếu kết thúc bằng $2$, $4$, $6$ hoặc $8$ thì chọn chữ số cuối trước ($4$ cách), rồi chữ số đầu khác $0$ và khác chữ số cuối ($8$ cách), rồi chữ số giữa ($8$ cách). Được $4\cdot8\cdot8=256$ số, và tất cả là $328$ số.
 :::
 
-## Thử tại nhà: chín người mười ý
+## Ghi chú lịch sử
 
-Hỏi mọi người quanh bàn ăn xem họ thích bánh mì kẹp gì. Viết ra hai loại bánh, ba thứ nhân và hai loại nước sốt. Nếu mỗi thứ lấy một, có bao nhiêu loại bánh mì kẹp khác nhau? Hãy đoán trước. Rồi viết mỗi loại lên một mẩu giấy nhỏ, và xếp các mẩu giấy sao cho không ai bắt bẻ được rằng bạn còn sót.
+**Cuốn sách không ai đọc hết.** Năm 1961, nhà văn Pháp Raymond Queneau xuất bản cuốn "Cent mille milliards de poèmes", nghĩa là "Một trăm nghìn tỷ bài thơ". Trong sách chỉ có mười bài sonnet, và mỗi bài sonnet có $14$ câu. Nhưng mỗi câu có thể đổi lấy câu ở cùng vị trí trong bất cứ bài nào của chín bài kia. Vậy mỗi câu trong $14$ câu có $10$ cách chọn, dù trước đó đã chọn gì, và tích là $10^{14}$, đúng con số ở tên sách. Một người đọc cả ngày lẫn đêm, không nghỉ ngày nào trong năm, vẫn cần $190\,258\,751$ năm mới hết.
 
-Lúc ấy có người bảo: "Nhưng cá thì không ăn với mứt đâu nhé!" Bây giờ con số của bạn là bao nhiêu, và bạn tính ra nó thế nào?
-
-::: {.play #thrifty-wardrobe}
-![](figs/play-still.svg)
-
-**Tủ áo tiết kiệm.** Lúc nào người gác đêm cũng mặc một áo khoác, đội một mũ, quàng một khăn và đeo một đôi găng. Ông chỉ đủ tiền mua vài món. Hãy chọn sao cho đủ số giờ. Trước khi bắt đầu: bạn sẽ mua thật nhiều mũ, hay mỗi thứ một ít? *Trên giấy: mỗi người nhận mười mẩu giấy, trên mỗi mẩu viết "áo", "mũ", "khăn" hoặc "găng". Ai ghép được nhiều bộ nhất thì thắng. Chơi lại với mười hai mẩu.*
-:::
-
-## Câu đố
-
-1. Một quán trọ có bốn món canh, sáu món chính và ba món tráng miệng. Nếu bỏ tráng miệng thì có bao nhiêu bữa gồm một canh và một món chính? Còn nếu ai cũng phải lấy mỗi thứ một món thì sao?
-2. Trong các số từ 1000 đến 9999, có bao nhiêu số gồm bốn chữ số khác nhau? Hãy bắt đầu từ chữ số đầu tiên. Rồi thử lại, bắt đầu từ chữ số cuối cùng. Vì sao một trong hai cách không dùng được?
-3. Hợp đồng của người gác đêm được sửa, từ nay ông được để đầu trần. Mọi thứ khác giữ nguyên. Bây giờ ông có bao nhiêu bộ? Có được nhân không?
-
-::: answers
-**1.** Không tráng miệng thì có 4 · 6 = 24 bữa, có tráng miệng thì 4 · 6 · 3 = 72. **2.** Chữ số đầu không thể là 0, nên có 9 cách. Chữ số thứ hai được là 0 nhưng không được trùng chữ số đầu, lại 9 cách. Rồi tới 8 và 7. Tất cả là 9 · 9 · 8 · 7 = 4536. Nếu bắt đầu từ cuối, số cách chọn chữ số đầu còn tùy ta đã dùng số 0 hay chưa. Khi thì 7, khi thì 6, nên không được nhân. **3.** Áo đỏ và áo xanh bây giờ có năm cách. Áo vàng vẫn bốn, vì mũ trùm của nó không hạ xuống được. Vậy có 5 + 5 + 4 = 14 bộ, và không phép nhân nào ra ngay con số ấy.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Oliver bảo mũ trùm để không là cách thứ tư. Nói thế đúng chỉ vì thị trấn cần nhìn thấy sự khác nhau. Nếu đếm mũ trong tủ thì chẳng có cái mũ nào mới. Thế nào là "khác nhau" không phải câu hỏi của quy tắc nhân. Phải có người quyết định chuyện đó trước khi bắt đầu đếm.
-
-Người đang ngủ thì không nhìn ra cửa sổ vào mỗi đầu giờ. Nhưng tấm bảng chỉ có ích khi giờ nào nó cũng đúng, vì chẳng ai biết trước mình sẽ thức giấc lúc nào.
-
-Đến thứ Sáu người ta tìm thấy cái mũ chóp cao ở đầu bên kia bến cảng. Có một con cua đang ở trong, nên họ để lại cho nó.
-
-## Trên bến tàu
-
-"Ba," Oliver nói trên bến phà. Lúc ấy là sáng thứ Năm, và cậu đã đi các cây cầu một lượt. Cậu đặt quả óc chó xuống cạnh hai quả kia. "Lúc đầu, từ Đảo Chợ anh có năm lối đi. Rồi anh sang chỗ khác, còn hai lối, hoặc là còn tùy. Tất cả có bao nhiêu cách đi nhỉ?"
-
-"Anh nhân được không?" Alice hỏi.
-
-Oliver nghĩ. "Không," cậu nói. "Còn tùy anh đang ở đâu và đã đi qua những đâu. Có lúc anh có hai lối đi tiếp, có lúc chẳng có lối nào."
-
-"Thường là chẳng có," Alice nói.
-
-"Cuối cùng thì," Oliver nói, "lần nào cũng chẳng có."
-
-Trông cậu mệt đến nỗi giáo sư Abel cho cậu mượn cái mũ của mình.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chưa ai biết · Bảy ngôi nhà, bảy con mèo**
-
-Trên một cuộn giấy cói Ai Cập hơn 3.500 năm tuổi, một người chép sách đã ghi một tờ tính tiền lạ lùng: 7 ngôi nhà, 49 con mèo, 343 con chuột, 2.401 bông lúa, 16.807 đấu thóc. Rồi tới tổng số, 19.607. Không có câu hỏi nào ở đó. Có vẻ mỗi nhà có bảy con mèo, mỗi con mèo ăn bảy con chuột, và cứ thế. Leonardo thành Pisa, một người Ý thời Trung cổ, có một bài toán cùng kiểu trong sách của mình, cũng toàn số bảy. Một bài đồng dao Anh về người đàn ông có bảy bà vợ cũng vậy. Câu đố ấy đã truyền miệng qua ngần ấy thế kỷ, hay có người nghĩ ra nó lần nữa? Năm 1882 một học giả cho rằng nó đã truyền đi. Chưa ai chứng minh được.
-
-*Nguồn: A. B. Chace, "The Rhind Mathematical Papyrus", tập 1, 1927, bài 79.*
-:::
-
-::: card
-**Đến mà xem · Cuốn sách không ai đọc hết**
-
-Năm 1961 nhà văn Pháp Raymond Queneau in một cuốn sách rất mỏng. Trong đó có mười bài thơ, mỗi bài mười bốn câu, và mỗi trang được cắt thành mười bốn dải. Bạn có thể đặt câu đầu của bài này trước câu thứ hai của bài khác, và lần nào cũng vần, lần nào cũng thành câu. Mỗi câu trong mười bốn câu có mười cách chọn. Vậy là mười nhân mười nhân mười, mười bốn lần: một trăm nghìn tỉ bài thơ. Queneau đã tính xem đọc suốt ngày đêm thì bao lâu mới hết. Mất 190.258.751 năm. Gần như tất cả những bài thơ ấy chưa từng có ai đọc.
-
-*Nguồn: Warren Motte, bài điểm sách trong "H-France Review", tập 23, 2023, số 5.*
-:::
-
-::: links
-**Truyện sau:** 1.4, *Vào hay ra, hỏi từng cái đinh*, nơi Oliver đánh cuộc về mười cái đinh.
-
-**Quay lại:** 1.2, *Không ở kệ này thì ở kệ kia*. Ở đó ta cộng các kệ. Ở đây kệ nào cũng dài bằng nhau.
-
-**Bưu thiếp từ ga T1** (Số học sơ cấp): *"Alice thân mến, số 360 có hai mươi tư ước. Chúng tôi không đi tìm. Chúng tôi lấy bốn kiểu số hai, ba kiểu số ba, hai kiểu số năm, rồi mặc vào. Edmund & Sons, chi nhánh vùng Đồi Chuông."*
-
-**Trong Math3 Handbook:** D1, mục 1.3, định lý `thm:product-rule`, ví dụ `ex:cnt-distinct-digits` và cạm bẫy `pit:cnt-varying-options`.
-:::
+*Nguồn: Warren Motte, bài điểm sách trong H-France Review, tập 23, năm 2023, số 5.*
