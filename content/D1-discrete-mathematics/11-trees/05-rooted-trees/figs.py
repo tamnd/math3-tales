@@ -6,29 +6,29 @@ GOLD, DIM, PALE = '#f6c945', '#c4c8ce', '#dbe8f4'
 AT = dict(A=(60, 50), B=(230, 40), C=(420, 40), D=(90, 190), E=(270, 180), F=(410, 170), G=(580, 110))
 TEXT = {
     'en': dict(
-        depth='depth {}', yes='yes', no='no', one="Oliver's plan", half="Alice's plan", questions='{} questions', ends='{} ends', first=('0 questions', '1 end'), second=('1 question', '2 ends'),
-        road=[('Root', 'hang the net at Fyr'), ('List of parents', 'enough for the net'), ('Plan of questions', 'yes left, no right'), ('Room', 'at most double'),
+        depth='depth {}', yes='yes', no='no', one="Oliver's plan", half="Alice's plan", turns='{} turns', ends='{} ends', first=('0 turns', '1 end'), second=('1 turn', '2 ends'),
+        road=[('Root', 'hang the net at Fyr'), ('List of parents', 'enough for the net'), ('Plan of questions', 'yes left, no right'), ('Turns and ends', 'at most double'),
               ('Halve', 'twenty for a million'), ('Count plans', '1, 1, 2, 5, 14')],
         titles=['The net of six cables as a map, and the same net hanging from F: below F are E, C and G, below E are B and D, below B is A',
                 'The net hanging from A: below A is B, then E, then D and F, and below F are C and G',
                 'The cable from E to F is broken, and A, B, D and E are dark',
-                'Two plans of questions for seven islands. One asks for one island after the other and has depth 6, the other halves and has depth 3',
+                'Two plans of questions for seven islands. One asks for one island after the other and needs up to 6 turns, the other halves and needs up to 3',
                 'A binary tree with 1, 2, 4, 8 and 16 dots in its rows',
                 'A plan with comparisons for three ropes and six ends',
-                'The five binary trees with three dots',
-                'Six steps: root, list of parents, plan of questions, room, halve, count plans']),
+                'The five binary trees with three dots, yes to the left and no to the right',
+                'Six steps: root, list of parents, plan of questions, turns and ends, halve, count plans']),
     'vi': dict(
-        depth='độ sâu {}', yes='có', no='không', one='Kế hoạch của Oliver', half='Kế hoạch của Alice', questions='{} câu hỏi', ends='{} đầu cuối', first=('0 câu hỏi', '1 đầu cuối'), second=('1 câu hỏi', '2 đầu cuối'),
-        road=[('Gốc', 'treo lưới vào Fyr'), ('Bảng ghi cha', 'đủ để vẽ lại lưới'), ('Kế hoạch hỏi', '"có" trái, "không" phải'), ('Đủ chỗ', 'nhiều nhất gấp đôi'),
+        depth='độ sâu {}', yes='có', no='không', one='Kế hoạch của Oliver', half='Kế hoạch của Alice', turns='{} lượt hỏi', ends='{} lá', first=('0 lượt hỏi', '1 lá'), second=('1 lượt hỏi', '2 lá'),
+        road=[('Gốc', 'treo lưới vào Fyr'), ('Bảng ghi cha', 'đủ để vẽ lại lưới'), ('Kế hoạch hỏi', '"có" trái, "không" phải'), ('Lượt hỏi và lá', 'nhiều nhất gấp đôi'),
               ('Chia đôi', 'hai mươi câu, một triệu'), ('Đếm kế hoạch', '1, 1, 2, 5, 14')],
         titles=['Tấm lưới sáu sợi cáp trên bản đồ, và cũng tấm lưới ấy treo vào F: dưới F là E, C và G, dưới E là B và D, dưới B là A',
                 'Tấm lưới treo vào A: dưới A là B, rồi đến E, rồi D và F, dưới F là C và G',
                 'Sợi cáp từ E đến F bị đứt, và A, B, D, E tối',
-                'Hai kế hoạch hỏi cho bảy đảo. Một kế hoạch hỏi từng đảo và có độ sâu 6, kế hoạch kia chia đôi và có độ sâu 3',
+                'Hai kế hoạch hỏi cho bảy đảo. Một kế hoạch hỏi từng đảo và cần đến 6 lượt, kế hoạch kia chia đôi và cần đến 3 lượt',
                 'Một cây nhị phân có các hàng gồm 1, 2, 4, 8 và 16 chấm',
-                'Một kế hoạch so ba sợi thừng với sáu đầu cuối',
-                'Năm cây nhị phân có ba chấm',
-                'Sáu bước: gốc, bảng ghi cha, kế hoạch hỏi, đủ chỗ, chia đôi, đếm kế hoạch']),
+                'Một kế hoạch so ba sợi thừng với sáu lá',
+                'Năm cây nhị phân có ba chấm, có sang trái, không sang phải',
+                'Sáu bước: gốc, bảng ghi cha, kế hoạch hỏi, lượt hỏi và lá, chia đôi, đếm kế hoạch']),
 }
 HUNG_F = dict(F=0, E=-90, C=10, G=80, B=-130, D=-50, A=-130)
 HUNG_A = dict(A=0, B=0, E=0, D=-80, F=80, C=30, G=130)
@@ -139,7 +139,7 @@ def doubling(t, num):
     for d in range(5):
         for i in range(2**d):
             isle(s, x(d, i), 32 + 56 * d, r=9)
-        a, b = [t['first'], t['second']][d] if d < 2 else (t['questions'].format(d), t['ends'].format(2**d))
+        a, b = [t['first'], t['second']][d] if d < 2 else (t['turns'].format(d), t['ends'].format(2**d))
         s.text(492, 37 + 56 * d, a, at='start')
         s.text(588, 37 + 56 * d, b, at='start', bold=True)
     return s
@@ -156,7 +156,7 @@ def ropes(t, num):
 
 
 def five(t, num):
-    s = Sheet(700, 180)
+    s = Sheet(700, 204)
 
     def lay(shape, deep=0, start=0):
         """Places from left to right: first the left part, then the root, then the right part."""
@@ -168,7 +168,9 @@ def five(t, num):
         return [me, *a, *b], la + lb + [(me, c[0]) for c in (a, b) if c], stop
     for i, shape in enumerate(shapes(3)):
         x0 = 6 + 139 * i
-        s.rect(x0, 8, 132, 164, SAND, r=9)
+        s.rect(x0, 8, 132, 188, SAND, r=9)
+        s.text(x0 + 14, 186, t['yes'], ORANGE, at='start', size=15, bold=True)
+        s.text(x0 + 118, 186, t['no'], ORANGE, at='end', size=15, bold=True)
         dots, lines, _ = lay(shape)
         place = lambda p, x0=x0: (x0 + 30 + 36 * p[0], 36 + 54 * p[1])  # noqa: E731
         for a, b in lines:
