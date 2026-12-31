@@ -258,7 +258,7 @@ One thing has one name in the whole volume. The words for numbers, sets and peop
 | generating function, moment generating function | hàm sinh xác suất, hàm sinh mômen |
 | branching process | quá trình phân nhánh |
 | convergence in probability, almost sure convergence, convergence in distribution | hội tụ theo xác suất, hội tụ hầu chắc chắn, hội tụ theo phân phối |
-| weak and strong law of large numbers | luật yếu và luật mạnh của số lớn |
+| weak and strong law of large numbers | luật yếu số lớn và luật mạnh số lớn |
 | central limit theorem | định lý giới hạn trung tâm |
 | Markov chain, state, transition matrix | xích Markov, trạng thái, ma trận chuyển |
 | class, period, recurrent, transient | lớp, chu kỳ, hồi quy, không hồi quy |
