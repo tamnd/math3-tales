@@ -8,9 +8,9 @@ TEXT = {
     'en': dict(
         meant='200 was meant', ml='ml', below='below', over='over', tea='millilitres of tea', cups='cups in the class', curve='the curve',
         bands=['683', '954', '997'], steps='steps from the mean', within='of 1000 cups', bend='bend',
-        hills=['N(200, 64)', 'N(240, 64)', 'N(200, 256)'], move='moved by 40', wide='twice as wide, half as high',
+        hills=['N(200, 64)', 'N(240, 64)', 'N(200, 256)'], move='moved by 40', wide=['twice as wide,', 'half as high'],
         hill='the hill', para='the parabola', three='three points in common',
-        two=['Oliver', 'the tea mistress'], day='all cups of the day', wrong='the hill with mean 175', mean='175',
+        two=['Oliver', 'the tea mistress'], day='all the cups', wrong=['the hill with', 'mean 175'], mean='175',
         road=[('A thousand cups', 'few are exactly right'), ('The hill of Z', 'e to the minus z²/2'), ('Bands', '683, 954, 997 of 1000'),
               ('Move and stretch', 'two numbers fix it'), ('The full cup', '2.5 steps, 6 of 1000'), ('Two hands', 'two hills are no hill')],
         titles=['Three glasses with a scale stand on a table. They are filled to 207, 196 and 189, and a dashed line marks 200. Professor Abel looks at them, and the tea mistress holds the pot',
@@ -23,11 +23,11 @@ TEXT = {
     'vi': dict(
         meant='định rót 200', ml='ml', below='dưới', over='trên', tea='số mililít trà', cups='số tách trong nhóm', curve='đường cong',
         bands=['683', '954', '997'], steps='số bước tính từ kỳ vọng', within='trong 1000 tách', bend='đổi chiều cong',
-        hills=['N(200; 64)', 'N(240; 64)', 'N(200; 256)'], move='dời đi 40', wide='rộng gấp đôi, thấp đi một nửa',
+        hills=['N(200; 64)', 'N(240; 64)', 'N(200; 256)'], move='dời đi 40', wide=['rộng gấp đôi,', 'thấp đi một nửa'],
         hill='ngọn đồi', para='parabol', three='ba điểm chung',
-        two=['Oliver', 'bà chủ quán'], day='mọi tách của buổi chiều', wrong='ngọn đồi có kỳ vọng 175', mean='175',
+        two=['Oliver', 'bà chủ quán'], day='tất cả các tách', wrong=['ngọn đồi có', 'kỳ vọng 175'], mean='175',
         road=[('Một nghìn tách trà', 'ít tách đúng hẳn 200'), ('Ngọn đồi của Z', 'e mũ trừ z²/2'), ('Ba dải màu', '683, 954, 997 trên 1000'),
-              ('Dời và kéo giãn', 'hai số là đủ'), ('Tách trà đầy', '2,5 bước, 6 trên 1000'), ('Hai người rót', 'hai đồi không là một đồi')],
+              ('Dời và kéo giãn', 'hai số là đủ'), ('Tách trà đầy', '2,5 bước, 6 trên 1000'), ('Hai người rót', 'hai đồi không thành một')],
         titles=['Ba cốc đong đứng trên bàn, đầy đến 207, 196 và 189, vạch nét đứt chỉ mức 200. Giáo sư Abel ngắm nghía, bà chủ quán cầm ấm',
                 'Sáu cột có 31, 139, 320, 364, 119 và 27 tách, và một ngọn đồi trơn đi gần sát đầu các cột',
                 'Ngọn đồi trên các số từ trừ 4 đến 4 với ba dải màu, mỗi bên rộng một, hai và ba bước. Chỗ đổi chiều cong nằm ở bước thứ nhất',
@@ -45,15 +45,17 @@ def cups(t, num):
     s.rect(180, 222, 340, 12, '#8a6a4a')
     for x in (196, 492):
         s.rect(x, 234, 12, 44, '#8a6a4a')
-    top = lambda v: 222 - (v - 150) * 2.2
+    top = lambda v: 222 - v * .72
     for k, v in enumerate((207, 196, 189)):
         x = 210 + 100 * k
         s.rect(x + 2, top(v), 56, 222 - top(v), TEA, opacity=.75)
         s.path(f'M{x} {top(225)}V222H{x + 60}V{top(225)}', 'none', INK, 2.5)
-        for m in range(160, 225, 10):
-            s.line(x + 2, top(m), x + (16 if m % 20 else 24), top(m), INK, 1.2)
+        for m in range(20, 221, 20):
+            s.line(x + 2, top(m), x + (14 if m % 100 else 26), top(m), INK, 1.2)
         s.text(x + 30, 46, f"{v} {t['ml']}", size=17, bold=True)
-    s.line(186, top(200), 514, top(200), BLUE, 2, '6 5')
+    for m in (0, 100, 200):
+        s.text(204, top(m) + (5 if m else -2), m, at='end', size=14)
+    s.line(212, top(200), 514, top(200), BLUE, 2, '6 5')
     s.text(522, top(200) + 5, t['meant'], BLUE, 'start', 15, True)
     s.add(kit.person('abel', 82, 278, 1.12, 1), kit.person(('clara', dict(coat='#4f6d7a', hair='#5c4a42')), 634, 278, 1.12, -1, -5))
     s.add(f'<g transform="translate(543 206) scale(-.6 .6)"><path d="M-34 0C-46 -14 -38 -46 0 -46C38 -46 46 -14 34 0Z" fill="#c08a57" stroke="{INK}" stroke-width="2.5"/>'
@@ -125,8 +127,9 @@ def three(t, num):
     s.line(50, y, 670, y, GREY, 2)
     s.text(x(200), 34, t['hills'][0], BLUE, size=16, bold=True)
     s.text(x(240), 34, t['hills'][1], ORANGE, size=16, bold=True)
-    s.text(x(180) - 8, 166, t['hills'][2], GREEN, 'end', 16, True)
-    s.text(x(180) - 8, 186, t['wide'], GREEN, 'end', 14)
+    s.text(x(180) - 28, 166, t['hills'][2], GREEN, 'end', 16, True)
+    for k, words in enumerate(t['wide']):
+        s.text(x(180) - 28, 186 + 18 * k, words, GREEN, 'end', 14)
     s.arrow(x(212), 74, x(228), 74, INK, 2)
     s.text(x(220), 64, t['move'], size=14)
     floor(s, x, y, range(160, 281, 20), range(160, 281, 20), t['tea'])
@@ -170,7 +173,8 @@ def hands(t, num):
     s.text(x(150), 50, t['two'][0], size=16, bold=True)
     s.text(x(200), 50, t['two'][1], size=16, bold=True)
     s.text(x(213), 104, t['day'], ORANGE, 'start', 14, True)
-    s.text(x(214), 176, t['wrong'], BLUE, 'start', 14, True)
+    for k, words in enumerate(t['wrong']):
+        s.text(x(216), 158 + 18 * k, words, BLUE, 'start', 14, True)
     floor(s, x, y, (125, 150, 175, 200, 225), (125, 150, 175, 200, 225), t['tea'])
     return s
 

@@ -1,7 +1,7 @@
 ---
 title: Ngọn đồi trong tách trà
 form: 2
-quote: "Tôi chưa bao giờ rót sai tách nào. Chỉ có tách sai với tôi, chừng tám mililít."
+quote: "Tôi chưa bao giờ rót sai tách nào. Chỉ có mấy cái tách là sai, chừng tám mililít."
 by: "Bà chủ quán trà, tay còn cầm ấm"
 ---
 
@@ -9,11 +9,11 @@ Giáo sư Abel đi đâu cũng mang theo một chiếc cốc đong, nên chưa a
 
 Người ta mời bà rót tiếp. Suốt một tuần, tách trà nào cũng phải ghé qua cốc đong rồi mới đến tay khách, và đến cuối tuần thì trà thoang thoảng mùi hình học. Thế là có một nghìn con số. Oliver biết chắc sẽ thấy gì. Người lúc nào cũng định rót 200 thì phần lớn các tách phải là 200, cậu bảo, còn lại là tai nạn.
 
-![Hình 1. Ba tách trà định rót bằng nhau, và lời của chiếc cốc đong.](figs/01-vi.svg)
+![Hình 1. Ba tách trà định rót bằng nhau, và số đo của cốc đong.](figs/01-vi.svg)
 
 ## Một nghìn tách trà
 
-Chỉ có 47 tách chứa 200 mililít, tính tròn đến từng mililít. 953 tách kia thì không. Vậy mà danh sách chẳng lộn xộn chút nào. Hãy xếp các tách vào từng nhóm rộng 8 mililít. (Danh sách này do máy tính tạo ra, số khởi đầu là 5. Hàng cuối là lời của đường cong trong chuyện này, ta sẽ đến đó sau.)
+Chỉ có 47 tách chứa 200 mililít, tính tròn đến từng mililít. 953 tách kia thì không. Vậy mà danh sách chẳng lộn xộn chút nào. Hãy xếp các tách vào từng nhóm rộng 8 mililít. (Danh sách này do máy tính tạo ra, số khởi đầu là 5. Hàng cuối tính theo đường cong của chuyện này, ta sẽ đến đó sau.)
 
 | Mililít | dưới 184 | 184 đến 192 | 192 đến 200 | 200 đến 208 | 208 đến 216 | trên 216 |
 |---|---:|---:|---:|---:|---:|---:|
@@ -30,13 +30,13 @@ Nếu chia nhóm hẹp hơn và rót nhiều tách hơn, các bậc sẽ tan đi
 **Nghìn tách trà**
 
 | Rót bằng mắt, rót nghìn lần,
-| Tách nào cũng muốn một phần như nhau.
+| Tách nào bà cũng định phần như nhau.
 | Tách vơi đứng trước, đầy sau,
 | Xếp theo từng cỡ, rất mau thành đồi.
-| Đỉnh là điều đã ngỏ lời,
+| Đỉnh là mức hẹn bằng lời,
 | Bề ngang là chuyện tay người khẽ lay.
-| Hai con số ấy trong tay,
-| Nghìn sau có rót vẫn ngay đồi này.
+| Hai con số ấy còn đây,
+| Rót thêm nghìn tách, đồi này vẫn nguyên.
 :::
 
 ## Một ngọn đồi cho mọi tách trà
@@ -49,7 +49,7 @@ Ngọn đồi của $Z$ đứng ngay trên số 0, và độ cao của đồi t�
 
 $$\varphi(z)=\frac1{\sqrt{2\pi}}\,e^{-z^2/2}.$$
 
-Công thức trông lạ mắt, nhưng tháo rời ra thì dễ hiểu. Bình phương $z^2$ làm cho hai bên trái phải như nhau. Dấu trừ khiến đường cong xuống ở cả hai phía, lúc đầu chậm, sau nhanh, rồi sát mặt đất đến mức mắt không còn thấy khe hở. Với $z=0,1,2,3,4$, phần $e^{-z^2/2}$ bằng $1$; $0{,}6065$; $0{,}1353$; $0{,}0111$ và $0{,}0003$. Con số đứng trước chỉ có một việc: làm cho cả diện tích bằng 1. Đặt lên mỗi số nguyên một tấm ván rộng 1 thì các tấm ván có diện tích $1+2\,(0{,}6065+0{,}1353+0{,}0111+0{,}0003)=2{,}5064$. Diện tích đúng dưới đường cong là $\sqrt{2\pi}\approx2{,}5066$, ta học điều này ở tập N1, và vì thế phải chia cho số ấy.
+Ký hiệu $\varphi$ là chữ Hy Lạp, đọc là "phi", và $\varphi(z)$ là độ cao của đồi tại $z$. Công thức trông lạ mắt, nhưng tháo rời ra thì dễ hiểu. Bình phương $z^2$ làm cho hai bên trái phải như nhau. Dấu trừ khiến đường cong xuống ở cả hai phía, lúc đầu chậm, sau nhanh, rồi sát mặt đất đến mức mắt không còn thấy khe hở. Với $z=0,1,2,3,4$, phần $e^{-z^2/2}$ bằng $1$; $0{,}6065$; $0{,}1353$; $0{,}0111$ và $0{,}0003$. Con số đứng trước chỉ có một việc: làm cho cả diện tích bằng 1. Riêng $e^{-z^2/2}$ thì diện tích bên dưới là $\sqrt{2\pi}\approx2{,}5066$, như đã thấy ở tập N1, và vì thế phải chia cho số ấy.
 
 | Số bước tính từ kỳ vọng | 0 | 1 | 1,25 | 1,5 | 2 | 2,5 | 3 |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -68,19 +68,19 @@ Muốn từ $Z$ trở về với tách trà thì nhân 8 rồi cộng 200. Cộn
 
 $$\frac1{\sigma}\,\varphi\!\left(\frac{x-\mu}\sigma\right)=\frac1{\sigma\sqrt{2\pi}}\,e^{-\frac{(x-\mu)^2}{2\sigma^2}}.$$
 
-Người ta viết $X\sim N(\mu;\ \sigma^2)$. Hãy cẩn thận: con số thứ hai là phương sai, tức bình phương của độ lệch chuẩn. Các tách trà là $N(200;\ 64)$. Ai viết $N(200;\ 8)$ là đã hứa một bàn tay có độ lệch chuẩn $\sqrt8\approx2{,}8$, mà trong quán chẳng ai có bàn tay như thế.
+Người ta viết $X\sim N(\mu;\ \sigma^2)$. Hãy cẩn thận: con số thứ hai là phương sai, tức bình phương của độ lệch chuẩn. Các tách trà là $N(200;\ 64)$. Viết $N(200;\ 8)$ là nói đến một bàn tay có độ lệch chuẩn $\sqrt8\approx2{,}8$, mà trong quán chẳng ai có bàn tay như thế.
 
 ![Hình 4. Ba ngọn đồi cùng diện tích. Số thứ nhất dời đồi đi. Số thứ hai làm đồi rộng và thấp, hoặc hẹp và cao.](figs/04-vi.svg)
 
-Quy tắc ấy dùng được ở mọi nơi. Tách không nặng 150 gam, một mililít trà nặng chừng một gam, nên các tách đầy trà có ngọn đồi với kỳ vọng 350, còn độ lệch chuẩn vẫn là 8. Nếu đếm bằng thìa 5 mililít thì đồi có kỳ vọng 40 và độ lệch chuẩn 1,6.
+Quy tắc ấy dùng được ở mọi nơi. Chiếc tách rỗng nặng 150 gam, một mililít trà nặng chừng một gam, nên tách đã rót trà theo ngọn đồi có kỳ vọng 350, còn độ lệch chuẩn vẫn là 8. Nếu đếm bằng thìa 5 mililít thì đồi có kỳ vọng 40 và độ lệch chuẩn 1,6.
 
 ## Ông khách mặc quần mới giặt
 
 Tách của quán chứa được 220 mililít. Một ông khách mặc quần mới giặt muốn biết bao lâu thì trà tràn một lần. Chuyện này không cần bảng mới. Miệng tách cao hơn kỳ vọng 20 mililít, tức là $\frac{20}8=2{,}5$ bước. Bảng của $Z$ cho biết $0{,}9938$ diện tích nằm bên trái $2{,}5$. Vậy còn lại $0{,}0062$, chừng 6 tách trong 1000. Trong danh sách có 7 tách.
 
-Một ông khách khác thấy mình bị thiệt nếu tách chưa được 190. Đó là $1{,}25$ bước ở bên trái kỳ vọng, và vì hai bên như nhau, xác suất cũng bằng xác suất vượt quá $1{,}25$ bước ở bên phải. Bảng ghi $0{,}8944$ ở chỗ ấy, nên đáp số là $0{,}1056$, chừng 106 tách trong 1000. Trong danh sách có 119.
+Một ông khách khác thấy mình bị thiệt nếu tách chưa được 190. Đó là $1{,}25$ bước ở bên trái kỳ vọng, và vì đồi đối xứng, xác suất ấy cũng bằng xác suất vượt quá $1{,}25$ bước ở bên phải. Bảng ghi $0{,}8944$ ở chỗ ấy, nên đáp số là $0{,}1056$, chừng 106 tách trong 1000. Trong danh sách có 119.
 
-Thế bảng ấy từ đâu ra? Với phân phối đều và phân phối mũ, diện tích có công thức ngắn. Với ngọn đồi thì không: không một biểu thức nào ghép từ lũy thừa, căn, số $e$, lôgarit và các hàm lượng giác cho được diện tích ấy. Đó là một định lý, ở đây ta tạm tin. Nhưng không có công thức thì vẫn tính được diện tích. Lấy đoạn từ 0 đến 1, đặt lên đó một parabol gặp đường cong ở $0$, $\frac12$ và $1$. Diện tích dưới một parabol ta đã biết từ tập N1: một phần sáu của tổng gồm độ cao đầu, bốn lần độ cao giữa và độ cao cuối.
+Thế bảng ấy từ đâu ra? Với phân phối đều và phân phối mũ, diện tích có công thức ngắn. Với ngọn đồi thì không có công thức nào chỉ dùng những hàm đã học ở trường. Đó là một định lý, ở đây ta tạm tin. Nhưng không có công thức thì vẫn tính được diện tích. Lấy đoạn từ 0 đến 1, đặt lên đó một parabol gặp đường cong ở $0$, $\frac12$ và $1$. Diện tích dưới một parabol ta đã biết từ tập N1: một phần sáu của tổng gồm độ cao đầu, bốn lần độ cao giữa và độ cao cuối.
 
 $$\frac{0{,}3989+4\cdot0{,}3521+0{,}2420}6\approx0{,}342.$$
 
@@ -90,11 +90,11 @@ Giá trị đúng bắt đầu bằng $0{,}341$. Dùng hai parabol ngắn hơn t
 
 ## Khi không phải là đồi
 
-Một buổi chiều, Oliver rót xen kẽ với bà chủ quán, cứ hai tách thì một tách của cậu, và cậu chỉ rót 150 vì sợ tràn. Tay cậu cũng vững như tay bà. Trung bình của buổi ấy là 175, độ lệch chuẩn chừng 26. Một ngọn đồi với hai con số này nói rằng trong 1000 tách có chừng 151 tách từ 170 đến 180. Thực ra chỉ có chừng 6. Buổi ấy có hai ngọn đồi, ở giữa là thung lũng, và trung bình rơi đúng vào thung lũng.
+Một buổi chiều, Oliver rót xen kẽ với bà chủ quán, cứ hai tách thì một tách của cậu, và cậu chỉ rót 150 vì sợ tràn. Tay cậu cũng vững như tay bà. Trung bình của buổi chiều ấy là 175, độ lệch chuẩn chừng 26. Một ngọn đồi với hai con số này nói rằng trong 1000 tách có chừng 151 tách từ 170 đến 180. Thực ra chỉ có chừng 6. Buổi ấy có hai ngọn đồi, ở giữa là thung lũng, và trung bình rơi đúng vào thung lũng.
 
 ![Hình 6. Một buổi chiều có hai người rót. Ngọn đồi nét đứt có đúng kỳ vọng, đúng độ lệch chuẩn, và sai gần như ở khắp nơi.](figs/06-vi.svg)
 
-Vậy hai con số chỉ quyết định được ngọn đồi khi đó *đúng là* một ngọn đồi. Trước hết phải nhìn danh sách đã. Phân phối nào có độ lệch chuẩn cũng giữ được lời hứa ở Chương 4: ít nhất $\frac89\approx0{,}89$ số giá trị nằm trong vòng ba độ lệch chuẩn. Còn $0{,}997$ là đọc từ ngọn đồi, không có đồi thì chẳng ai hứa. Chữ "chuẩn" cũng chỉ là một cái tên. Ấm nước và ngọn đèn theo phân phối khác, và chúng chẳng có gì lệch lạc cả.
+Vậy hai con số chỉ quyết định được ngọn đồi khi đó *đúng là* một ngọn đồi. Trước hết phải nhìn danh sách đã. Không phải đồi thì con số $0{,}997$ có thể sai. Khi ấy vẫn còn đúng quy tắc yếu hơn ở Chương 4: ít nhất $\frac89\approx0{,}89$ số giá trị nằm trong vòng ba độ lệch chuẩn. Chữ "chuẩn" cũng chỉ là một cái tên. Ấm nước và ngọn đèn theo phân phối khác, và chúng chẳng có gì lệch lạc cả.
 
 Ngay với các tách của bà chủ quán, ngọn đồi là một bức vẽ rất giống chứ chưa phải là chính các tách trà. Đường cong không bao giờ chạm đất, kể cả ở nơi tách trà chứa ít hơn 0 mililít. Nơi ấy cách kỳ vọng 25 bước, và diện tích phía ngoài bắt đầu bằng 137 chữ số 0 sau dấu phẩy. Bà chủ quán nói thế thì bà chịu được.
 
@@ -137,7 +137,7 @@ Trong quán chưa có ai. Khách đến tình cờ như tai nạn đến với n
 >
 > **Ba con số:** xác suất để cách kỳ vọng không quá 1, 2 và 3 độ lệch chuẩn là chừng $0{,}683$; $0{,}954$ và $0{,}997$.
 
-Ký hiệu $\Phi$, đọc là "phi hoa", là tên mới của hàng "Diện tích bên trái" trong bảng. Vì hai bên như nhau, $\Phi(-z)=1-\Phi(z)$, nên chỉ cần bảng cho $z$ dương. Còn việc phương sai của $Z$ bằng đúng 1 thì cần một tích phân mà ta bỏ qua ở đây.
+Ký hiệu $\Phi$, đọc là "phi hoa", là tên mới của hàng "Diện tích bên trái" trong bảng. Vì đồi đối xứng, $\Phi(-z)=1-\Phi(z)$, nên chỉ cần bảng cho $z$ dương. Còn việc phương sai của $Z$ bằng đúng 1 thì cần một tích phân mà ta bỏ qua ở đây.
 
 ## Sổ tay của Alice
 

@@ -13,7 +13,7 @@ She was asked to go on. For a week each cup in the house went through the measur
 
 ## A thousand cups
 
-Only 47 cups held 200 millilitres to the nearest millilitre. The other 953 did not. All the same the list is not a mess. Sort the cups into classes that are 8 millilitres wide. (A computer made this list, with the start number 5. The last row shows what the curve of this tale says, and we shall come to it.)
+Only 47 cups held 200 millilitres to the nearest millilitre. The other 953 did not. All the same the list is not a mess. Sort the cups into classes that are 8 millilitres wide. (A computer made this list, with the start number 5. The last row belongs to the curve of this tale, and we shall come to it.)
 
 | Millilitres | below 184 | 184 to 192 | 192 to 200 | 200 to 208 | 208 to 216 | over 216 |
 |---|---:|---:|---:|---:|---:|---:|
@@ -35,7 +35,7 @@ If one makes the bars narrower and the list longer, the steps melt into a smooth
 |     And one a little slight.
 |
 | A thousand cups, a thousand tries,
-|     Not one exactly so.
+|     And few exactly so.
 | But heap them up by class of size
 |     And watch a hill there grow.
 |
@@ -55,7 +55,7 @@ The hill of $Z$ stands over 0, and its height at the place $z$ is
 
 $$\varphi(z)=\frac1{\sqrt{2\pi}}\,e^{-z^2/2}.$$
 
-This formula looks strange until one takes it apart. The square $z^2$ makes left and right equal. The minus sign makes the curve fall on both sides, first slowly, then faster, then so close to the ground that one cannot see the gap. For $z=0,1,2,3,4$ the part $e^{-z^2/2}$ is $1$, $0.6065$, $0.1353$, $0.0111$ and $0.0003$. The number in front has only one task: the whole area must be 1. Put a board of width 1 over each whole number, and the boards have the area $1+2\,(0.6065+0.1353+0.0111+0.0003)=2.5064$. The exact area under the curve is $\sqrt{2\pi}\approx2.5066$, which one learns in Volume N1, and so one divides by it.
+The sign $\varphi$ is the Greek letter phi, and $\varphi(z)$ is the height of the hill over $z$. The formula looks strange until one takes it apart. The square $z^2$ makes left and right equal. The minus sign makes the curve fall on both sides, first slowly, then faster, then so close to the ground that one cannot see the gap. For $z=0,1,2,3,4$ the part $e^{-z^2/2}$ is $1$, $0.6065$, $0.1353$, $0.0111$ and $0.0003$. The number in front has only one task: the whole area must be 1. The area under $e^{-z^2/2}$ alone is $\sqrt{2\pi}\approx2.5066$, as Volume N1 shows, and so one divides by it.
 
 | Steps from the mean | 0 | 1 | 1.25 | 1.5 | 2 | 2.5 | 3 |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -74,7 +74,7 @@ To return from $Z$ to the cups one multiplies by 8 and adds 200. If one adds a n
 
 $$\frac1{\sigma}\,\varphi\!\left(\frac{x-\mu}\sigma\right)=\frac1{\sigma\sqrt{2\pi}}\,e^{-\frac{(x-\mu)^2}{2\sigma^2}}.$$
 
-One writes $X\sim N(\mu,\sigma^2)$. Take care: the second number is the variance, the square of the standard deviation. The cups are $N(200,64)$. Whoever writes $N(200,8)$ has promised a hand with the standard deviation $\sqrt8\approx2.8$, and nobody in the tea house has that.
+One writes $X\sim N(\mu,\sigma^2)$. Take care: the second number is the variance, the square of the standard deviation. The cups are $N(200,64)$. With $N(200,8)$ one describes a hand with the standard deviation $\sqrt8\approx2.8$, and nobody in the tea house has that.
 
 ![Figure 4. Three hills with the same area. The first number moves a hill. The second one makes it wide and low, or narrow and high.](figs/04-en.svg)
 
@@ -86,7 +86,7 @@ A cup of the house holds 220 millilitres. A guest in clean trousers would like t
 
 Another guest feels cheated by less than 190. That is $1.25$ steps below the mean, and by symmetry it is as likely as $1.25$ steps above. The table has $0.8944$ there, so the answer is $0.1056$, about 106 cups of 1000. In the list there were 119.
 
-Where does the table come from? For the uniform and the exponential law the area has a short formula. For the hill it has none: no expression built from powers, roots, $e$, logarithms and the functions of the circle gives it. This is a theorem, and we take it on trust. But an area can be calculated without a formula. Take the piece from 0 to 1, and lay a parabola over it that meets the curve at $0$, $\frac12$ and $1$. The area under a parabola is known from Volume N1: a sixth of the first height, plus four times the middle one, plus the last one.
+Where does the table come from? For the uniform and the exponential law the area has a short formula. For the hill it has none that uses only the functions known from school. This is a theorem, and we take it on trust. But an area can be calculated without a formula. Take the piece from 0 to 1, and lay a parabola over it that meets the curve at $0$, $\frac12$ and $1$. The area under a parabola is known from Volume N1: add the first height, four times the middle one and the last one, and take a sixth of this sum.
 
 $$\frac{0.3989+4\cdot0.3521+0.2420}6\approx0.342.$$
 
@@ -96,11 +96,11 @@ The true value begins with $0.341$. Two shorter parabolas give these three digit
 
 ## When it is no hill
 
-One afternoon Oliver poured every second cup, and he poured 150, because he was afraid of the rim. His hand was as steady as hers. The average of the day was 175 and the standard deviation about 26. A hill with these two numbers says that about 151 cups of 1000 lie between 170 and 180. There were about 6. The day had two hills with a valley between them, and the average stood in the valley.
+One afternoon Oliver poured every second cup, and he poured 150, because he was afraid of the rim. His hand was as steady as hers. The average of the afternoon was 175 and the standard deviation about 26. A hill with these two numbers says that about 151 cups of 1000 lie between 170 and 180. There were about 6. The afternoon had two hills with a valley between them, and the average stood in the valley.
 
-![Figure 6. A day with two hands. The dashed hill has the right mean and the right standard deviation, and it is wrong almost everywhere.](figs/06-en.svg)
+![Figure 6. An afternoon with two hands. The dashed hill has the right mean and the right standard deviation, and it is wrong almost everywhere.](figs/06-en.svg)
 
-So two numbers fix the hill only if it *is* a hill. One must look at the list first. For every law with a standard deviation the promise of Chapter 4 holds, that at least $\frac89\approx0.89$ of the values are within three standard deviations. The $0.997$ was read from the hill, and without the hill nobody promises it. And the name "normal" is only a name. The kettle and the lamp have other laws, and there is nothing wrong with them.
+So two numbers fix the hill only if it *is* a hill. One must look at the list first. Without a hill the number $0.997$ may be wrong. What still holds is the weaker rule of Chapter 4: at least $\frac89\approx0.89$ of the values are within three standard deviations. And the name "normal" is only a name. The kettle and the lamp have other laws, and there is nothing wrong with them.
 
 Even for her own cups the hill is a very good drawing and not the thing itself. The curve never touches the ground, not even where a cup would hold less than nothing. That place is 25 steps away, and the area beyond it begins with 137 zeros after the point. The tea mistress said that she could live with that.
 
@@ -123,10 +123,10 @@ Why does just this curve appear, and not another one? A cup goes wrong through m
 | Two steps, and nineteen are inside
 |     Of twenty cups of tea.
 |
-| Beyond three steps, of all the lot
-|     Three cups are standing still.
-| The curve goes on and touches not
-|     The floor, and never will.
+| A thousand cups: beyond step three
+|     About three cups are found.
+| The curve goes on, too low to see,
+|     And never meets the ground.
 :::
 
 Next morning the measuring glass was put away, and the tea was ordinary tea again. The tea mistress took down the big pot. She puts it on the fire when the fifth guest of the morning has come in, because for fewer it is not worth the wood.
@@ -172,6 +172,6 @@ The sign $\Phi$, read "Phi", is a new name for the row "Area on the left". By sy
 
 *Source: J. J. O'Connor and E. F. Robertson, "Abraham de Moivre", MacTutor History of Mathematics.*
 
-**Who called it normal?** Charles Peirce used the word in 1873, Wilhelm Lexis and Francis Galton in 1877. In 1889 Galton gave a chapter of a book the title "Normal Variability", and he did not explain why he chose the word. Karl Pearson wrote in 1894 that such a curve "will for the remainder of this paper be termed a normal curve". The remainder of the paper has lasted until today.
+**Who called it normal?** Charles Peirce used the word in 1873, Wilhelm Lexis and Francis Galton in 1877. In 1889 Galton gave a chapter of a book the title "Normal Variability", and he did not explain why he chose the word. Karl Pearson wrote in 1894 that such a curve "will for the remainder of this paper be termed a normal curve". The paper ended long ago, and the name has stayed.
 
 *Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (N)", MacTutor.*
