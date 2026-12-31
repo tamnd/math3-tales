@@ -1,251 +1,175 @@
 ---
 title: The Parcels That Would Not Split
+form: 2
+quote: "I have laid out the twenty-three in every way I know. They are still one row, and now they look pleased about it."
+by: "Oliver, in the delivery book"
 ---
 
-::: riddle
-| Set me in rows: there's one row, and that's all.
-| Nothing goes into me, great thing or small,
-| but one and myself. Yet whatever you count,
-| my family makes it, to any amount.
+A mason can cut a rod wherever he likes. Nobody may cut a parcel. Somebody has tied it up with string and written "fragile" on it, and so at the post office of the Kingdom of Why the number alone decides whether a heap goes into equal parts.
 
-*Chapter 9. The Lock That Everyone May Shut*
+The post office was short of hands that week, because half the kingdom was at the apple harvest. Professor Abel had offered his help, and Alice and Oliver had come with him. Euclid the cat had not been asked, and had come first. The postmistress, a small woman with ink on her cuffs, showed them the long table and the rule of the house: parcels lie on the table in equal rows, at least two rows, and at least two parcels in each. A single long row blocks the door.
+
+On Monday morning there were 24 parcels, and Oliver could choose.
+
+| Rows | Parcels in a row | Together |
+|---:|---:|---:|
+| 2 | 12 | 24 |
+| 3 | 8 | 24 |
+| 4 | 6 | 24 |
+
+Whoever walks round to the short side of the table sees 12 rows of 2 instead of 2 rows of 12. So each line of the list stands for two ways to lay them.
+
+![Figure 1. Twenty-four parcels, three tables.](figs/01-en.svg)
+
+Then a farmer came to the counter, gave his reason (in this kingdom one pays with reasons), and carried one parcel home. Now there were 23.
+
+Oliver tried two rows, and one parcel was left over. With three rows 2 were left, with four rows 3, and with five rows 3 again. At last he put six in a row and had three full rows and a fourth with a gap at its end. Euclid looked at the gap, stepped up on the table, turned round once and lay down in it.
+
+![Figure 2. Four rows of six. The last place is taken by a cat.](figs/02-en.svg)
+
+It was the neatest table of the day. The postmistress, who had her reading glasses on for the ink and not for the parcels, weighed the twenty-fourth piece, found it heavy, and stuck a label on its back.
+
+::: {.verse}
+**The Twenty-Fourth Parcel**
+
+| Four rows of six, but one too few:
+|     There was a gap beside the door.
+| The cat lay down, as cats will do,
+|     And filled it up to twenty-four.
+|
+| They weighed him and they wrote his weight,
+|     They stuck "This Side Up" on his fur.
+| He bore it all. He lay quite straight,
+|     And only spoilt it with his purr.
+|
+| But when the string came out, he rose
+|     And walked off with the label, too.
+| The gap came back, and now one knows
+|     That twenty-three is one too few.
 :::
 
-::: sofar
-**The story so far.** Eight gates of the Kingdom of Why are behind them. At the eighth one they built a wall with the mason Jorvane, and on the old piece of it they found the number 3233 in notches. Under the notches hung a note from the post office: whoever finds this should please come. On Sunday they rolled on, and on Monday morning the rails ran straight into a house.
+## Trying is not knowing
+
+Oliver had five failures behind him. Do five failures prove that it cannot be done? Perhaps eleven rows would have worked, and nobody had thought of it.
+
+One could try each number of rows from 2 to 22. That is a real proof, because then no case is missing. But Alice had stopped at four, and she had a reason. Suppose that 23 parcels lie in a proper table. Walk round it until the number of rows is the smaller of the two numbers, or equal to the other. If there were 5 rows, there would be at least 5 parcels in each, and that makes 25. So many parcels are not there. The smaller number can only be 2, 3 or 4.
+
+![Figure 3. Five rows of at least five need 25 parcels. So a table of 23 would have fewer than five rows.](figs/03-en.svg)
+
+The four can be saved as well. Four rows are two double rows, so if two rows leave something over, four rows cannot come out even. There remain two tests: $23=2\cdot11+1$ and $23=3\cdot7+2$. Both fail, and now it is certain for all numbers of rows at once.
+
+A heap that can be laid only as a single row has a number with only two divisors, 1 and itself. (A divisor of a number goes into it without a rest, as in Chapter 8.) Such a number is called **prime**. A number that can be laid as a proper table is called **composite**.
+
+Which ones are prime? Oliver guessed that it must be the odd numbers, because the even ones fall into two rows. But 9 lies in three rows of three, and 15 in three rows of five. And 2 is even, and prime all the same: two parcels make no table with at least two in each row. No other even number is prime.
+
+![Figure 4. The heaps from 1 to 12, each laid as nearly square as it will go. The orange ones are prime.](figs/04-en.svg)
+
+And 1? A single parcel makes no table either. But its two divisors, 1 and itself, are only one divisor, and 1 is counted neither among the primes nor among the composite numbers. This is a choice and no discovery. The reason for the choice will lie in a bowl of stamps in tale 9.3.
+
+For a larger number the test goes in the same way. Take 91. The next square is $10\cdot10=100$, so the smaller side is at most 9. And it is enough to try the primes 2, 3, 5 and 7: if some table has 4, 6, 8 or 9 rows, the rows can be taken together in equal groups, and there is a table with 2 or 3 thick rows too. With 7 it goes, $91=7\cdot13$, although 91 looks as if it had never done such a thing. For 97 all four fail, and 97 is prime.
+
+Whoever wants all the primes up to 100 can save the dividing. The post office has a wall with a hundred pigeonholes. Alice left hole 1 out, put a pea into each second hole after 2, into each third hole after 3, and did the same with 5 and with 7. A hole that still has no pea is prime, for it has a smaller side of more than 10 or no table at all, and the first cannot be with at most 100 parcels. There are 25 of them.
+
+![Figure 5. The wall with a hundred holes. The dark holes got no pea: they are the 25 primes up to 100.](figs/05-en.svg)
+
+This way of sorting is called the **sieve of Eratosthenes**.
+
+## A slip with a blue stain
+
+In the afternoon it rained through the roof, and the drops fell on the delivery slips. On one of them stood: "4 streets, all with the same number of houses, namely", and then came a blue stain. One parcel was meant for each house. At the bottom one could still read: "All bags full." The village used red bags, and a red bag holds 6 parcels.
+
+Oliver thought it through. The number of parcels is 4 times the stain, and 6 goes into it. But 6 does not go into 4. So 6 must go into the stain, and there are 6 houses in a street, or 12, or 18. He told the driver 12.
+
+The driver was back in an hour. There were 36 parcels, he had given 12 to each street, and in the fourth street a lady to whom nothing was left had thrown a slipper at him. She had time to aim. Each street had 9 houses.
+
+| | Four | times nine | makes 36 |
+|---|---|---|---|
+| Does 6 go into it? | no | no | yes, 6 bags |
+| Does 2 go into it? | yes | no | yes |
+| Does 3 go into it? | no | yes | yes |
+
+The word at fault in Oliver's reasoning is "so". The bag of 6 had split up. Its 2 was in the four and its 3 was in the nine, and nobody had noticed, because all bags were full.
+
+![Figure 6. Six goes into four times nine, but into neither of them. The parts of the six are in different places.](figs/06-en.svg)
+
+The next slip had a stain in the same place. Again 4 streets, again one parcel for each house, again all bags full. But these were grey bags, and a grey bag holds 7.
+
+Seven is prime. It cannot split up in this way. Does this mean that 7 goes into the stain? "Cannot split up" is only a manner of speaking, and it had better be a reason. Alice found it with two carts.
+
+Load the parcels of the whole village on a cart. They fill the bags. Load a second cart in the same way, and together there are 8 streets, and the bags are still all full. Now give away 7 of these 8 streets. The parcels of 7 equal streets fill bags as well, as many bags as there are houses in a street: from each house number take the 7 parcels, one from each street, and put them in one bag. Full bags are taken away from full bags, and so full bags are left. But what is left is one street.
+
+![Figure 7. Two villages are 8 streets. Take away 7 streets, and one street remains, still in full bags of 7.](figs/07-en.svg)
+
+So the houses of one street are 7, or 14, or 21. No street in that village has more than a dozen houses, and the driver was sent off with 7 parcels for each. This time he came back with no slipper, and with an apple.
+
+The trick needs only one thing: two times 4 is one more than 7. With 5 streets one would load three villages, since $3\cdot5=15$ is one more than $2\cdot7$, and give away 14 streets. Does it always work? In Chapter 8 we saw when it does. If two numbers have no common divisor except 1, then some multiple of the one is one more than some multiple of the other. Now 7 has only the divisors 1 and 7. If 7 does not go into the number of streets, only the 1 is left as a common divisor, and the trick can begin. The same is true of each prime in the place of the 7.
+
+With the red bags it cannot begin. The multiples of 4 are 4, 8, 12 and so on, those of 6 are 6, 12, 18 and so on, and all of them are even. They never differ by one.
+
+So the rule is this. If a prime goes into a product, it goes into one of the two factors. It may go into both, as 7 does in $7\cdot14$. The "or" of this kingdom allows that. The rule is called **Euclid's lemma**. The cat, who was busy licking off his label, heard his name and looked up.
+
+## The road so far
+
+![Figure 8. What lies on what. The new property of the primes needs their definition and the trick with one more.](figs/08-en.svg)
+
+A composite number breaks the rule each time. If $n=a\cdot b$ is a proper table, then $n$ goes into $a\cdot b$, but it is too large to go into $a$ or into $b$. So the primes are the numbers from 2 up that keep the rule.
+
+::: {.verse}
+**The Blot**
+
+| Now six goes into four times nine,
+|     But not in nine and not in four.
+| The two was here, the three was there,
+|     And six was one whole thing no more.
+|
+| And seven goes in four times what?
+|     The ink has run, and none can see.
+| But seven never breaks in two,
+|     So in the blot it has to be.
 :::
 
-It was the post office of the kingdom, and it had swallowed the railway line.
-
-The train drove in through one wall. Inside there was a hall as big as a field, with a glass roof, and everything in it moved. Bags sailed past under the roof on chains. Parcels rode on belts. Letters fell out of brass pipes into baskets, and people in grey aprons ran between the baskets and did not look up. At the other end the rails ran straight up to a letter flap.
-
-It was of brass, like the one in any front door, but it was as wide as a train and as high as a train. Above it stood LETTERS, and under that there was a sign.
-
-**THIS GATE OPENS FOR A LETTER THAT ANYBODY MAY READ AND ONLY ONE CAN UNDERSTAND. Because.**
-
-"The ninth," said Vernaxa. She looked at the timetable beside it. "The last post to gate ten goes on Saturday at six."
-
-"Oliver, eleven years old, a hole in the left sock," said a voice. "Alice. A professor who writes on his cuffs. And the cat has dug up a foot stone."
-
-A thin woman of about sixty stood on the platform. She had black sleeves over the white ones, against the ink. One pair of glasses sat on her nose and another one on her forehead.
-
-"How do you know that?" asked Oliver. He looked at his sock.
-
-"I'm Rulvenna. I'm the First Reader. All the letters of the kingdom go through my hands, and I read them, for that's my duty." She was holding an open letter while she said it, and it was upside down, but that did not seem to trouble her. "You found the notches on the wall. What do they say?"
-
-"3233," said Alice.
-
-Rulvenna took off her glasses and put them on again. "I've got something to show you," she said. "But not now. Nobody in this house has a hand free today."
-
-"Why?" asked Oliver.
-
-She pointed up. In the glass roof there was a hole.
-
-## Six goes into something
-
-In the night from Saturday to Sunday it had frozen, and on Sunday it had thawed, and then a good deal of the roof had come down on the delivery slips. They hung on a line now, with clothes pegs, and dripped.
-
-"It's the winter candles," said the sorter. She was a large, tired woman with a pencil on a string. "Each house in the kingdom gets one parcel of candles before the snow. One house, one parcel. The parcels are here. The bags are packed and sewn up. And this is what the slips say now."
-
-**District 4. 4 streets. The number of houses in each street: a blue cloud. All bags full.**
-
-"Can't you count the bags?" asked Alice.
-
-"They're all in one heap. All the districts. I need the houses. The man at the belt has to know after how many parcels a new street begins, or the candles of one street are left standing in the next one. I could send a runner. He's back tomorrow at noon."
-
-"What does *all bags full* mean?" asked Oliver.
-
-"There wasn't one parcel over. The First Reader doesn't like bags that are half full. Whole or not at all, she says."
-
-"That's what Jorvane says too," said Oliver.
-
-"Who's Jorvane?" asked Rulvenna. Then she had to go, quite quickly, for somewhere a basket had run over.
-
-District 4 still had the old red bags, and into a red bag went six parcels. Oliver had learned something about that last week.
-
-"Six goes into all the parcels, without a rest," he said. "And all the parcels, that's four times the houses. Now, six doesn't go into four. So it goes into the houses. A street has six houses, or twelve, or eighteen."
-
-"Twelve, then," said the sorter. There was no time, so she set the belt to twelve, and the first cart drove off.
-
-It was back after half an hour. "*Nine*," said the driver. "They've got nine houses. I had three parcels too many in each street, and in the fourth street I had none at all, and a lady there threw a slipper at me."
-
-Oliver worked it out. Four times nine was thirty-six, and that was six bags, all of them full. "But six doesn't go into four," he said. "And it doesn't go into nine!"
-
-"Two goes into four," said Alice after a while, "and three goes into nine. The bag has split up. One half of the work was done here, and the other one there."
-
-## The bag that nobody shares
-
-**District 11. 25 streets. The number of houses in each street: a 2, and a blue cloud. All bags full.**
-
-So there were more than nineteen houses and fewer than thirty. "Not again," said Oliver.
-
-"That one's got the new bags," said the sorter, and pulled down a grey thing from the hook. It was as long as a snake, and not much thicker than a parcel. "There was trouble with the red ones. Two carriers used to take one bag between them, three parcels for you and three for me. Or three carriers, two each. Then they talked, and the parcels got cold. So the First Reader had these made. Twenty-three go in."
-
-"Why twenty-three?" asked Oliver.
-
-"Try to share it," said the sorter.
-
-He tried. He laid out twenty-three parcels on the floor. In two rows it did not come out, and in three rows it did not either. Four, five, six. He got as far as eleven rows, and by then Alice had said twice that he could have stopped long ago. There was one way only, and that was one behind the other.
-
-![Figure 1. Six parcels lie in three ways without a gap, if one counts the long row. With 23 there is only the long row.](figs/1-rows.svg)
-
-Alice held the grey bag against her chin. It reached the floor. "It can't split up," she said slowly. "It can't put one piece into the streets and one piece into the houses. It hasn't got any pieces."
-
-"So it goes into the houses," said Oliver.
-
-"I think so too."
-
-"So did you this morning," said the sorter to Oliver, and she meant it kindly. "I'm not sending a cart until somebody can tell me why."
-
-## The bell
-
-There was a belt with a bell. The parcels came along one by one and dropped into a bag. When the bag was full, it fell down, and the next one swung into its place. After the last parcel of each street lay a red card. And when it happened that a bag was full just when a red card came, the bell in the roof rang. Then the carriers knew that they could make a break there.
-
-"Let it run with the red bags," said Alice. "With the nine houses."
-
-The man at the belt let it run. First street: one bag, and three parcels over. Second street: the bell rang. Third street: nothing. Fourth street: the bell. Fifth nothing, sixth the bell.
-
-"Every second one," said Oliver.
-
-"Will it stay like that?"
-
-"It has to. Look. When it rings, there's an empty bag hanging there, and a new street begins. That's just as it was this morning. The belt doesn't know how late it is! It begins again, and so it needs just as long again."
-
-They tried bags for ten parcels and streets with four houses. The bell rang after five streets, after ten, and after fifteen. There was a first time, and that was the *step*, and from then on the bell rang in that step and never in between.
-
-"And now with twenty-three in a bag," said Alice. "And we don't know how many houses there are. Only that it isn't nought."
-
-"Then we can't let it run."
-
-"No. But we know something. After twenty-five streets it rings. All bags full, that's what the slip says." She had shut her eyes, and it looked as if she was listening. "And I know one more place where it rings. I know it for sure, whatever the number of the houses is."
-
-What do you say? You are sitting beside the belt, and each bag takes twenty-three parcels. Nobody tells you how long the streets are. After which street does the bell ring in any case? And then: which steps could the bell have?
-
-![Figure 2. The bell with a bag for six parcels and streets of nine houses. The step is two.](figs/2-bell.svg)
-
-"After twenty-three streets," said Oliver.
-
-"Why?"
-
-"Because then it's twenty-three streets with so many houses. And that's just as many parcels as so many *bags* with twenty-three in each. You only turn it round." He turned a hand over. "If there were nine houses, nine bags. All full."
-
-"Good," said Alice. "So it rings at twenty-three. And it rings in steps. So you come to twenty-three with even steps, from nought. How long is a step?"
-
-Oliver opened his mouth to begin with two, and shut it again. He looked at the floor. There his parcels still lay from before, one behind the other, twenty-three of them.
-
-"One," he said. "Or twenty-three. There's nothing else."
-
-"And at twenty-five it rings too."
-
-"With steps of twenty-three it doesn't. There it rings at twenty-three and then not before forty-six. So the step is one! It rings after *each* street. After the first one too! So the first street fills its bags all by itself, and nothing's left over."
-
-"So twenty-three goes into the houses."
-
-"And there are more than nineteen and fewer than thirty."
-
-The sorter set the belt to twenty-three houses, and the man at the belt spat in his hands. The bell rang after the first street. It rang after the second one. It rang twenty-five times, and one by one the people in the hall stopped running and looked up, for nobody had heard that before.
-
-The cart came back at four. It was empty, and the driver had been given a cup of tea.
-
-## A slip that says nothing
-
-"Forty-six streets," said the sorter, and took the next one off the line. "Grey bags, and the whole number's gone. So it's twenty-three houses again?"
-
-"Yes," said Oliver.
-
-"No," said Alice. "Wait. Twenty-three goes into forty-six. The streets do it alone. After twenty-three streets it rings in any case, and after forty-six it rings again, and I don't hear anything about the houses."
-
-The sorter nodded. She whistled through her fingers, and a boy with long legs came and tied his shoes. "Now I know why I'm sending you," she told him.
-
-![Figure 3. The step for District 11. Steps of one or of 23 lead to 23, and only the steps of one lead to 25.](figs/3-steps.svg)
+In the evening the postmistress stamped the last letters. She has a stamp with a 2 on it, one with a 3, one with a 5, and on each page of her album is another prime. She has them all, she says. The hundred holes in the wall end at 100, but do the primes end anywhere?
 
 ## The mathematical secret
 
-A natural number $p$ is **prime** if $p\ge2$ and only 1 and $p$ divide it. The parcels of a prime lie without a gap only in one long row. A number from 2 on that is not prime is **composite**.
+> **Prime number.** A natural number $p\ge2$ is prime if its only positive divisors are $1$ and $p$. A number $n\ge2$ that is not prime is composite. Then $n=ab$ with $1<a<n$ and $1<b<n$. The number $1$ is neither.
+>
+> **How far one must test.** If $n$ is composite, then some prime $p$ with $p^2\le n$ divides $n$.
+>
+> **Euclid's lemma.** Let $p$ be a prime. If $p\mid ab$, then $p\mid a$ or $p\mid b$.
 
-To find out if $n$ is prime, one need not go as far as Oliver did. If $n=a\cdot b$, then the smaller one of the two times itself is not more than $n$. So it is enough to try the numbers whose square is at most $n$, and of these only the primes. For 23 these are 2 and 3, for $5\cdot5$ is too many already.
+The sign $p\mid a$ is read "$p$ divides $a$" and means that $p$ goes into $a$ without a rest.
 
-What the bell has shown is called **Euclid's lemma**. If a prime $p$ divides a product $a\cdot b$, then $p$ divides $a$ or $p$ divides $b$.
+The second sentence is Alice's walk round the table. In $n=ab$ let $a$ be the smaller side, or equal to the other. Then $a\cdot a\le a\cdot b=n$. Each number from 2 up has a prime divisor (Chapter 7), so there is a prime $p$ that divides $a$. It divides $n$ too, and $p\cdot p\le a\cdot a\le n$.
 
-*Why.* Here $a$ is the houses in a street and $b$ is the streets. The bell rings after $m$ streets if $p\mid m\cdot a$. Let $d$ be the first $m\ge1$ for which this is so. If it rings after $m$ streets, divide with a rest, $m=kd+r$. Since it rang after $kd$ streets, the $r$ streets behind them fill their bags too. But $r<d$, and so $r=0$. This means that the bell rings only at multiples of $d$. It rings at $p$. So $d\mid p$, and $d$ is 1 or $p$. If $d=1$, then $p\mid a$. If $d=p$, then $p\mid b$, for the bell rings at $b$ too.
+The third sentence is the two carts. If $p$ does not divide $a$, their only common divisor is $1$. So there are whole numbers $x$ and $y$ with $xa=yp+1$ (Bézout's identity, Chapter 8). Multiply by $b$:
 
-The slip with 46 streets shows that the word "or" is meant. And it is a rule for primes only: $6\mid4\cdot9$, but $6\nmid4$ and $6\nmid9$. Each composite number can be caught like this. If $n=a\cdot b$ with both of them smaller than $n$, then $n$ divides $a\cdot b$, and neither $a$ nor $b$.
+$$x\cdot ab-y\cdot p\cdot b=b.$$
 
-With more than two numbers it goes on in the same way. If a prime divides $a_1a_2\cdots a_k$, then it divides one of them at least.
+Now $p$ divides $ab$ and it divides $p\cdot b$. So it divides the difference, and that is $b$. For a product of three or more factors one uses the lemma again and again: if a prime divides a product, it divides one of the factors.
 
-And what about 1? One parcel lies in one row too. But a bag for one parcel is no bag, and 1 is not called prime. On Wednesday a bowl of stamps will give a better reason.
+## Alice's notebook
 
-::: {.play #bell-and-bag}
-![](figs/play-still.svg)
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Prime | A heap that lies only in one row | The numbers from which the others are built |
+| Composite | A heap that makes a proper table | Taking a number apart |
+| Test up to the square root | 25 parcels are too many for 23 | Stop early and still be certain |
+| Sieve | The holes without a pea | All primes up to a limit at once |
+| Euclid's lemma | Two carts, and one street is left | A prime that is in a product is in one of the factors |
 
-**The bell and the bag.** You choose how many houses a street has. The bell shall ring after the fourth street, but not after the first one. With the bag for six parcels this can be done, and with the one for ten too. Try the bag for seven, and the one for 23. If you think that it cannot be done, say so. On paper, write down $a$, $2a$, $3a$, $4a$ and mark the numbers into which the bag goes.
+## Think about it
+
+1. Which of the numbers 51, 53, 57 and 59 are prime?
+2. The number 199 is prime. Which primes do you have to try before you can be sure?
+3. Bags for 10 parcels, 4 streets, all bags full. Oliver says that 10 goes into the number of houses in a street. Find the smallest number of houses that proves him wrong.
+
+::: {.answers}
+**Answers.** 1. $51=3\cdot17$ and $57=3\cdot19$ are composite. For 53 and 59 one tries 2, 3, 5 and 7, all fail, and $11\cdot11=121$ is already larger. So 53 and 59 are prime. 2. The primes 2, 3, 5, 7, 11 and 13. The next one is 17, and $17\cdot17=289$ is larger than 199. 3. Five houses. Then there are $4\cdot5=20$ parcels, two full bags. The 10 has split up: its 2 is in the four and its 5 is the five.
 :::
 
-## Try it at home: the lonely heaps
+## History notes
 
-Take 40 beans and make heaps: 2 beans, 3 beans, 4 beans and so on. From each heap try to lay a rectangle with at least two rows. Write down the heaps with which it does not work. You will get 2, 3, 5, 7, 11 and some more. Which even number is on the list, and why is there only one?
+**Numbers in a straight line.** Long before the word "prime" was used, somebody had the picture of the single row. The Greek writer Iamblichus reports that Thymaridas called a prime number "rectilinear", which means "in a straight line". The reason was that such a number can be shown only in one dimension: a row, and never a rectangle. In English the name "prime number" is found in 1570, in the translation of Euclid by Henry Billingsley. And for a long time books did not agree about the first one. A school algebra by Joseph Ray from 1866 begins its list of the primes with 1, 2, 3, 5.
 
-## Puzzles
-
-1. Which of the numbers 51, 53, 57, 59 and 91 are prime? How many numbers do you have to try for 91?
-2. A bag takes ten parcels. Find a number of streets and a number of houses so that all the bags are full, though ten goes into neither of the two.
-3. A square courtyard is paved with square stones, all of the same size. The number of the stones is a multiple of 7. Why is it even a multiple of 49?
-
-::: answers
-**1.** 53 and 59 are prime. $51=3\cdot17$, $57=3\cdot19$ and $91=7\cdot13$. For 91 one tries 2, 3, 5 and 7, and the fourth one goes in. **2.** For example 4 streets with 5 houses, or 4 with 15, or 6 with 5. One of the two must have the 2 and the other one the 5. **3.** If a side has $a$ stones, there are $a\cdot a$ of them. 7 is prime and divides $a\cdot a$, so it divides $a$ or $a$. Now $a=7k$, and there are $49k^2$ stones.
-:::
-
-## Where the story is not quite true
-
-In no real kingdom have all the streets of a district the same number of houses. Also, for this one slip one need not have any idea at all. There are ten numbers from 20 to 29, and one can try them. The bell is for all the other slips. And a real carrier shares 23 parcels with a friend by taking twelve and giving away eleven.
-
-## On the landing
-
-In the evening the hall was empty. The belts stood still, and under the hole in the roof somebody had put a bucket. The boy with the long legs was waiting beside it for one more slip, and sang.
-
-::: verse
-| Six can be talked to, for six comes apart:
-| two for the streets, and the houses get three.
-| Twenty-three stands like a horse with no cart:
-| "I come in one piece, or you'll never have me."
-:::
-
-"Now," said Rulvenna.
-
-She led them to the end of the rails. In front of the big brass flap lay a doorstep, a narrow one, worn in the middle. On a shelf beside it stood an iron box. It was no larger than a loaf of bread. It had a lock with four wheels of figures, and it stood open and was empty.
-
-"Somebody sent me this thirty years ago," said Rulvenna. "From gate ten. *Whoever wants to write to me may use it.* Anybody can shut it. I've shut it a hundred times. And I read everything in this kingdom, but if somebody shuts this box as it says on the lid, then I'll have a letter in the house which I can't read." She said it as one speaks of a bad tooth.
-
-Oliver bent over the lid. There was a line of small letters on it, and above them, large and deep, a number that they knew.
-
-*3233.*
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Where the word comes from · Numbers in a line**
-
-The Greek writer Iamblichus reports what an older mathematician, Thymaridas, called a prime number. He called it *rectilinear*, that is, "in a straight line". The reason is the one of the grey bag. One can only lay it out in one dimension, as a row, and never as a rectangle. The word did not last. In English the name "prime number" is found in 1570, in Henry Billingsley's translation of Euclid.
-
-*Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", letter P, MacTutor.*
-:::
-
-::: card
-**How it happened · The black cabinet**
-
-There were real First Readers. In France letters of suspected persons were opened and read by officials before they went on their way. Ministers of Louis XIII and of Louis XIV used this often. Under Louis XV it got an office of its own, the *cabinet du secret des postes*. People called it the *cabinet noir*, the black cabinet. It was attacked at the time of the Revolution, but the leaders of the Revolution used it as well, and so did Napoleon. In England the opening of the letters of the Italian Mazzini in 1844 became notorious.
-
-*Source: Encyclopædia Britannica, 11th edition, 1911, article "Cabinet Noir".*
-:::
-
-::: links
-**Next tale:** 9.2, *The Album with a Missing Stamp*. The keeper of the stamps says that he has them all.
-
-**Look back:** 8.2, *What Goes In without a Rest*. There lies a stone into which nothing goes, and nobody wants it. And A1 1.7, for a message to the stars in which 23 has work to do.
-
-**A postcard from the station T2** (Algebraic Number Theory): *"Dear Oliver, here 5 has come apart in two. It was very quiet about it. Other numbers of its kind stay whole. We sell glue for both. Edmund & Sons, Repairs Branch."*
-
-**In the Math3 Handbook:** F1, section 9.1, the definition `def:prime`, the propositions `prop:pc-trial-division` and `thm:euclid-lemma`, the corollary `cor:pc-euclid-many` and the warning `pit:pc-one-not-prime`.
-:::
+*Source: Jeff Miller and contributors, "Earliest Known Uses of Some of the Words of Mathematics (P)", MacTutor History of Mathematics Archive.*
