@@ -5,8 +5,8 @@ TIN = frozenset({'button', 'needle'})
 SHUT = frozenset({'clock', 'lamp', TIN})
 POURED = frozenset({'clock', 'lamp'}) | TIN
 TABLE = [('button' in SHUT, 'button' in POURED), (TIN in SHUT, TIN in POURED), (TIN <= SHUT, TIN <= POURED)]
-SIXES = {n for n in range(0, 25) if n % 6 == 0}
-EVEN = {n for n in range(0, 25) if n % 2 == 0}
+SIXES = {n for n in range(-12, 25) if n % 6 == 0}
+EVEN = {n for n in range(-12, 25) if n % 2 == 0}
 
 if __name__ == '__main__':
     assert TABLE == [(False, True), (True, False), (False, True)]
@@ -15,7 +15,7 @@ if __name__ == '__main__':
     assert len(box) == 2 and frozenset({1}) in box and frozenset({1}) <= box
     assert all(6 * k == 2 * (3 * k) for k in range(-1000, 1001))
     assert SIXES < EVEN and 4 in EVEN - SIXES and all(6 * k != 4 for k in range(-9, 9))
-    assert SIXES == {0, 6, 12, 18, 24}
+    assert SIXES == {-12, -6, 0, 6, 12, 18, 24} and -18 % 6 == 0 == 600 % 6
     grey = frozenset()
     assert all(grey <= box for box in (TIN, SHUT, POURED, grey)) and grey not in SHUT
     # the numbers with a square below 4 are those between -2 and 2, tested on quarters

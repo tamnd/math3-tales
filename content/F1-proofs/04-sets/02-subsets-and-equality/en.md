@@ -5,11 +5,11 @@ quote: "Certainly I rattle. You would rattle too, if you were in a place and not
 by: "A button of a blue jacket"
 ---
 
-Since breakfast Oliver's jacket had been held shut by one button and good manners. The second button had jumped off and had not come back. So when something small rattled in the chest beside the door, he knew at once who it was.
+Since breakfast Oliver's jacket had been held shut by one button and good manners. The second button had jumped off and had not come back. So when something small rattled in the chest beside the door, he had an idea who it might be.
 
 Quonna took out the list of the chest. A clock, a lamp, a small tin: three things, and no button. Then she did what clause 1 allows. She asked the chest whether the button was in it, and the chest said no.
 
-Oliver laid his ear on the lid, and Quonna shook the chest. Tick, tick, tick. The button said yes.
+Oliver laid his ear on the lid, and Quonna shook the chest. Tick, tick, tick. Something in there said yes.
 
 Neither of them was lying. How can that be?
 
@@ -40,9 +40,11 @@ In both cases one might say: "The things of the tin are in the chest." But the a
 | Is the tin in the chest, as one thing? | Yes | No |
 | Is each thing of the tin a thing of the chest? | No | Yes |
 
-The last question is the new one. It is not about one thing. It is about all things of a box, and it asks whether the whole contents of the one box can be found in the other. If so, the first set is a **subset** of the second, or a part of it, and one writes $T\subseteq D$. With the shut tin this fails, and one writes $T\not\subseteq C$: the button is in $T$, but it is not one of the three things of $C$.
+The last question is the new one. It asks about all things of a box at once: can the whole contents of the one box be found in the other? If so, the first set is a **subset** of the second, or a part of it, and one writes $T\subseteq D$. With the shut tin this fails, and one writes $T\not\subseteq C$: the button is in $T$, but it is not one of the three things of $C$.
 
-So on the left of $\in$ stands a thing, and on the left of $\subseteq$ stands a box whose things are looked for one by one. Can both be true at once? Yes, if one packs a thing twice, once loose and once in a small box. In $\{1,\{1\}\}$ the box $\{1\}$ is an element, and it is also a subset, because the $1$ lies there loose as well.
+So on the left of $\in$ stands a thing, and on the left of $\subseteq$ stands a box whose things are looked for one by one. Can both be true at once? Yes, if one packs a thing twice, once loose and once in a small box. The set $\{1,\{1\}\}$ has two elements, the number $1$ and the small box $\{1\}$. So $\{1\}$ is an element. It is also a subset, for its only thing is the number $1$, and this lies there loose as well.
+
+![Figure 3. The large box holds a loose 1 and a small box with a 1 in it. The small box is one of its elements. It is also a subset, because of the loose 1.](figs/03-en.svg)
 
 ::: {.verse}
 **The Button Explains**
@@ -62,7 +64,7 @@ So on the left of $\in$ stands a thing, and on the left of $\subseteq$ stands a 
 
 With a tin and two things one can look. But on the shelf in the corridor stood a box $S$ with all multiples of $6$, and beside it a box $E$ with all even numbers. Is $S$ a part of $E$?
 
-Oliver took out $6$, $12$, $18$ and $600$. All of them were even. He was about to write "yes" when he saw how many were still in the box, and it did not look as if he had taken any out.
+Oliver took out $6$, $12$, $-18$ and $600$. All of them were even. He was about to write "yes" when he saw how many were still in the box, and it did not look as if he had taken any out.
 
 Four numbers are not all numbers, and tomorrow's number may be odd. So Alice did something else. She shut her eyes and took *any* number $n$ out of $S$. She did not know which one it was. She knew one thing about it, because it came from this box: it is $6$ times some integer $k$. That is enough, for then
 
@@ -70,7 +72,7 @@ $$n=6k=2\cdot(3k)$$
 
 and a number that is twice an integer is even. She had used nothing that belongs only to her number. Whoever takes out another one can say the same words over it. So $S\subseteq E$, and this is a proof for the whole box.
 
-![Figure 3. The multiples of 6 among the even numbers up to 24. The picture shows five of them. The reason with 6k holds for all.](figs/03-en.svg)
+![Figure 4. The multiples of 6 among the even numbers from -12 to 24. The picture shows seven of them. The reason with 6k holds for all, also for those below 0.](figs/04-en.svg)
 
 In the other direction, one thing is enough to spoil it. $4$ is in $E$, but it is not in $S$, because it lies between $0$ and $6$, and no multiple of $6$ lies there. So $E\not\subseteq S$. A part that is not the whole box is called a **proper subset**: $S\subsetneq E$.
 
@@ -83,9 +85,9 @@ The number boxes of 4.1 also lie one in the other as parts, and in each step the
 
 $$\mathbb N\subsetneq\mathbb Z\subsetneq\mathbb Q\subsetneq\mathbb R$$
 
-![Figure 4. Each box is a part of the next one. The number outside each ring shows that the next box is larger.](figs/04-en.svg)
+![Figure 5. Each box is a part of the next one. The number outside each ring shows that the next box is larger.](figs/05-en.svg)
 
-Parts pass on what they have. If $A\subseteq B$ and $B\subseteq C$, then $A\subseteq C$: a thing of $A$ is in $B$, and as a thing of $B$ it is in $C$. With $\in$ this goes wrong, and the button is the witness. It is in the tin, and the tin is in the chest $C$, and still it is not one of the things of $C$.
+A part of a part is again a part. If $A\subseteq B$ and $B\subseteq C$, then $A\subseteq C$: a thing of $A$ is in $B$, and as a thing of $B$ it is in $C$. With $\in$ this is not so, and the button is the witness. It is in the tin, and the tin is in the chest $C$, and still it is not one of the things of $C$.
 
 ## What can one take out of an empty box?
 
@@ -93,29 +95,29 @@ Quonna put the flat grey box from the cupboard beside the chest and wrote: "Part
 
 "Then show that I am wrong," said Quonna. For this he had to bring one thing that was in the grey box and not in the chest. Oliver put in his hand up to the wrist. (The box was not deeper than that.) He felt in all four corners, and he brought out his hand.
 
-There is nothing to bring. So the claim cannot be refuted, for this chest or for any other. The sentence "each thing of the grey box is in the chest" is a sentence about no things, and in Chapter 1 we agreed that such an "if" makes no false promise. It is true:
+There is nothing to bring. The sentence "each thing of the grey box is in the chest" is a sentence about no things. It would be false only if some thing of the grey box were missing in the chest, and there is no such thing. So it is true, for this chest and for any other:
 
 $$\varnothing\subseteq A\qquad\text{for every set }A$$
 
 But $\varnothing\in A$ is true only if somebody has put an empty box into $A$. In the chest there was none.
 
-![Figure 5. To refute the claim, Oliver must bring a thing out of the grey box. His hand is empty.](figs/05-en.svg)
+![Figure 6. To refute the claim, Oliver must bring a thing out of the grey box. His hand is empty.](figs/06-en.svg)
 
 ## There and back
 
 When are two boxes the same set? When each thing of the one is in the other, *and* the other way round. This is two jobs. Oliver had written a new list for the chest $D$: clock, lamp, button. He checked it line by line, each of the three was in the chest, and he said that it fitted. That was the first job. For the second one Quonna held up the needle and looked at him through its eye.
 
-With numbers one feels the same draught. Take the set $L=\{x\in\mathbb R\mid x^2<4\}$ and the interval $(-3,3)$. If $x^2$ is less than $4$, it is also less than $9$, so $x$ is between $-3$ and $3$. That is right, but it shows only $L\subseteq(-3,3)$. On the way back $2.5$ gets lost. It lies in the interval, and its square is $6.25$.
+With numbers the second job is forgotten just as easily. Take the set $L=\{x\in\mathbb R\mid x^2<4\}$ and the interval $(-3,3)$. If $x^2$ is less than $4$, it is also less than $9$, so $x$ is between $-3$ and $3$. That is right, but it shows only $L\subseteq(-3,3)$. On the way back $2.5$ gets lost. It lies in the interval, and its square is $6.25$.
 
-![Figure 6. The set L is only a part of the interval from -3 to 3. The number 2.5 shows it.](figs/06-en.svg)
+![Figure 7. The set L is only a part of the interval from -3 to 3. The number 2.5 shows it.](figs/07-en.svg)
 
-The right interval is $(-2,2)$, and now both ways work. If $x$ lies between $-2$ and $2$, then it is less than $2$ away from $0$, and its square is less than $4$. If $x$ does not lie there, it is at least $2$ away from $0$, and its square is at least $4$. So a number of $L$ must lie there. $L=(-2,2)$.
+The right interval is $(-2,2)$, and now both ways work. If $x$ lies between $-2$ and $2$, then it is less than $2$ away from $0$, and its square is less than $4$. So $(-2,2)\subseteq L$. For the other direction it is easier to ask about a number that does *not* lie there. It is at least $2$ away from $0$, so its square is at least $4$, and it is not in $L$. So each number of $L$ must lie between $-2$ and $2$, and $L=(-2,2)$.
 
-And one more thing comes out of this. In the attic they found a second flat box, which was just as empty as the first. Is there more than one empty set? The first is a part of the second, because the empty set is a part of every set. The second is a part of the first for the same reason. So they are equal. There were two pieces of cardboard and only one empty set, and Quonna put one line for it on the bill.
+And one more thing comes out of this. In the attic they found a second flat box, which was just as empty as the first. Is there more than one empty set? The first is a part of the second, because the empty set is a part of every set. The second is a part of the first for the same reason. So they are equal, and Quonna put one line on the bill for both.
 
 ## The road so far
 
-![Figure 7. Two questions about boxes, and what follows from the second one.](figs/07-en.svg)
+![Figure 8. Two questions about boxes, and what follows from the second one.](figs/08-en.svg)
 
 ::: {.verse}
 **How to Be Sure**
@@ -135,10 +137,10 @@ And one more thing comes out of this. In the attic they found a second flat box,
 | So it is a part of each,
 |     Be it large or small.
 |
-| Show it there and show it back,
-|     Do not stop halfway:
-| Then the two are just one set,
-|     Whatever lids may say.
+| Show it there and show it back.
+|     Both ways must be tried.
+| Then the lids may differ, but
+|     It's one set inside.
 :::
 
 With the needle Quonna sewed the button on again, and Oliver could let go of his jacket. In the hall two rope rings already lay on the floor. The one was for the silver, the other for the things that belong to tea. The hall was tidy except for a silver teapot, which was being carried from the one ring to the other and back again. Where does a thing stand that belongs in two places?
