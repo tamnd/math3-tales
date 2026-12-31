@@ -21,14 +21,16 @@ Let $A$ be the set of the silver things, and $B$ the set of the things for tea. 
 
 $$
 \begin{gathered}
+A=\{\text{teapot},\ \text{sugar tongs},\ \text{candlestick},\ \text{bell}\}\\
+B=\{\text{teapot},\ \text{sugar tongs},\ \text{cup},\ \text{cosy},\ \text{strainer}\}\\
 A\cap B=\{\text{teapot},\ \text{sugar tongs}\}\\
 |A|=4,\qquad|B|=5,\qquad|A\cap B|=2
 \end{gathered}
 $$
 
-With the "or" one must take care. At the tea table "milk or lemon?" means one of the two, and whoever takes both gets a cup of cheese. In mathematics "or" means at least one, and both are allowed. If it were otherwise, the teapot would have to leave the union because it belongs there twice.
+(The cosy is the padded coat that keeps the teapot warm.) With the "or" one must take care. At the tea table "milk or lemon?" means one of the two, and whoever takes both gets a cup of curdled milk. In mathematics "or" means at least one, and both are allowed. If it were otherwise, the teapot would have to leave the union because it belongs there twice.
 
-![Figure 2. All ten things in the hall. Seven stand inside the ropes, and three outside.](figs/02-en.svg)
+![Figure 2. All ten things in the hall. Seven stand inside the ropes, and three outside. The frame U is the whole hall.](figs/02-en.svg)
 
 ## Two sheets of paper too many
 
@@ -38,7 +40,7 @@ The mistake sat in the middle. The teapot and the sugar tongs were among the fou
 
 $$|A\cup B|=|A|+|B|-|A\cap B|=4+5-2=7$$
 
-There are seven things inside the ropes. This is no trick for teapots only. Whoever adds up the members of two clubs counts everybody who is in both clubs twice, and orders too many chairs.
+There are seven things inside the ropes. It is the same with people. Whoever adds up the members of two clubs counts everybody who is in both clubs twice, and orders too many chairs.
 
 ::: {.verse}
 **The Teapot Complains**
@@ -46,7 +48,7 @@ There are seven things inside the ropes. This is no trick for teapots only. Whoe
 | I'm silver, so they set me here.
 |     I'm tea, so I go there.
 | My spout is dizzy, and I fear
-|     I'm feeling worse for wear.
+|     I'm quite beyond repair.
 |
 | Then someone pulled a ring of rope
 |     Across the other's floor,
@@ -67,7 +69,7 @@ He had learned the signs well, and he had still been caught, because in daily sp
 | "All silver that is not for tea!" | Are you silver, and not for tea? | $A\setminus B$ | candlestick, bell |
 | "All tea things that are not silver!" | Are you for tea, and not silver? | $B\setminus A$ | cup, cosy, strainer |
 
-The last two lines have a new sign. $A\setminus B$ is the **difference**: one takes $A$ and takes out of it whatever is also in $B$. The order matters. $A\setminus B$ has two things and $B\setminus A$ has three, and no thing is in both. Two sets without a common thing are called **disjoint**, and then $A\cap B=\varnothing$ for these two. The three pieces of floor inside the ropes are disjoint from each other, and so one may add them without fear: $2+2+3=7$.
+The last two lines have a new sign. $A\setminus B$ is the **difference**: one takes $A$ and takes out of it whatever is also in $B$. The order matters. $A\setminus B$ has two things and $B\setminus A$ has three, and no thing is in both. Two sets $C$ and $D$ without a common thing are called **disjoint**: $C\cap D=\varnothing$. The three pieces of floor inside the ropes are disjoint from each other, and so one may add them without fear: $2+2+3=7$.
 
 ![Figure 3. The same two rings four times. The coloured floor is the union, the intersection and the two differences.](figs/03-en.svg)
 
@@ -80,13 +82,13 @@ I\setminus J=[0,2]\qquad J\setminus I=(3,5)
 \end{gathered}
 $$
 
-Why is $3$ in the intersection and $2$ not? $3$ is the last number of $I$, and it lies in the middle of $J$, so it says yes twice. $2$ lies in $I$, but $J$ begins only after it. That is also why $I\setminus J$ may keep its $2$.
+Why is $3$ in the intersection and $2$ not? $3$ is the last number of $I$, and it lies in the middle of $J$, so it says yes twice. $2$ lies in $I$, but $J$ does not take in its end $2$. That is also why $I\setminus J$ may keep its $2$.
 
 ![Figure 4. Two pieces of the number line and what the four signs make of them.](figs/04-en.svg)
 
 ## Everything that is not silver
 
-The next order was: "All that is not silver goes into the green cart." Oliver took the cup, the cosy, the strainer, the boot, the umbrella and the globe. Then he looked out of the window. The apple tree was not silver. The garden gate was not silver. The cat Euclid, who was sleeping on it, was not silver either, and Oliver went to look for a large box.
+The next order was: "All that is not silver goes into the green cart." Oliver took the cup, the cosy, the strainer, the boot, the umbrella and the globe. Then he looked out of the window. The apple tree was not silver. The garden gate was not silver. The cat Euclid, who was sitting under the tree, was not silver either, and Oliver went to look for a large box.
 
 Alice held the door shut. "Not silver" says what is left out, and it does not say where one is looking. Quonna had meant this hall. The set of all things that are under discussion is called the **universal set** $U$. Here $U$ is the set of the ten things in the hall. Only then does "all that is not in $A$" become a set. It is the **complement** of $A$ and is written $A^c$:
 
@@ -94,7 +96,7 @@ $$A^c=U\setminus A$$
 
 It has $10-4=6$ things, the six that Oliver had taken first. In another hall it would be another set. The complement of $\mathbb N$ in $\mathbb Z$ has only $-1,-2,-3$ and so on. In $\mathbb R$ it also has $\tfrac12$ and $\sqrt2$.
 
-Two small rules now need no learning by heart. Whoever is not among the things that are not silver is silver: $(A^c)^c=A$. And "silver and not for tea" is the same as "in $A$ and in the complement of $B$": $A\setminus B=A\cap B^c$.
+Two small rules can now be seen in the hall. Six things are in $A^c$. Which things of the hall are *not* among these six? The four silver ones. So the complement of the complement is the first set again: $(A^c)^c=A$. And "silver and not for tea" is the same as "in $A$ and in the complement of $B$": $A\setminus B=A\cap B^c$. (For $B^c$ the set $B$ must lie in $U$ too.)
 
 ![Figure 5. The complement of the silver is what is left of the hall. The garden does not belong to it.](figs/05-en.svg)
 
@@ -124,8 +126,8 @@ Because of the cart, Quonna laid down a third ring for everything that has a han
 
 | The union is a friendly place:
 |     One ring is all you need.
-| The overlap has smaller space,
-|     Where both rings have agreed.
+| The overlap's a stricter case,
+|     For both must have agreed.
 |
 | Take from the first the second's share,
 |     And see what stays behind.

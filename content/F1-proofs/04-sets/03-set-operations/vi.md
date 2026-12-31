@@ -7,7 +7,7 @@ by: "Chiếc ấm trà bằng bạc"
 
 Oliver lo đồ bạc, Alice lo đồ pha trà. Chia việc thế là công bằng, và mọi chuyện êm đẹp cho đến lúc gặp chiếc ấm trà.
 
-Đó là một chiếc ấm trà bằng bạc. Oliver đặt nó vào vòng bên trái, nơi chân nến và chiếc chuông đã đứng sẵn. Cô bé Alice đi ngang, thấy bộ đồ trà thiếu ấm, liền đặt nó sang vòng bên phải, cạnh cái tách. Oliver quay lại và thấy mất ấm. Đến lượt thứ mười một thì nắp ấm kêu lập cập, còn hai bạn bắt đầu nói "làm ơn" bằng một giọng chẳng thân thiện chút nào.
+Đó là một chiếc ấm trà bằng bạc. Oliver đặt nó vào vòng bên trái, nơi chân nến và chiếc chuông đã đứng sẵn. Alice đi ngang, thấy bộ đồ trà thiếu ấm, liền đặt nó sang vòng bên phải, cạnh cái tách. Oliver quay lại và thấy mất ấm. Đến lượt thứ mười một thì nắp ấm kêu lập cập, còn hai bạn bắt đầu nói "làm ơn" bằng một giọng chẳng thân thiện chút nào.
 
 Trong sảnh có mười món đồ. Trên sàn có hai chiếc vòng bằng dây thừng, vòng trái cho mọi thứ làm bằng bạc, vòng phải cho mọi thứ dùng để pha trà. Một chiếc ấm không thể đứng ở hai nơi. Hay là có thể?
 
@@ -21,35 +21,37 @@ Gọi $A$ là tập hợp các đồ bạc, $B$ là tập hợp các đồ pha t
 
 $$
 \begin{gathered}
+A=\{\text{ấm trà},\ \text{kẹp gắp đường},\ \text{chân nến},\ \text{chuông}\}\\
+B=\{\text{ấm trà},\ \text{kẹp gắp đường},\ \text{tách},\ \text{cái ủ ấm},\ \text{cái lọc trà}\}\\
 A\cap B=\{\text{ấm trà},\ \text{kẹp gắp đường}\}\\
 |A|=4,\qquad|B|=5,\qquad|A\cap B|=2
 \end{gathered}
 $$
 
-Phải cẩn thận với chữ "hoặc". Ở bàn trà, khi được mời "sữa hoặc chanh", ta hiểu là chọn một trong hai. Ai cho cả hai thì được một tách váng sữa. Trong toán học, "hoặc" nghĩa là ít nhất một, có cả hai cũng được. Nếu không thế thì ấm trà sẽ phải rời khỏi hợp, chỉ vì nó thuộc về nơi ấy những hai lần.
+(Cái ủ ấm là chiếc áo bông giữ cho ấm trà khỏi nguội.) Phải cẩn thận với chữ "hoặc". Ở bàn trà, khi được mời "sữa hoặc chanh", ta hiểu là chọn một trong hai. Ai cho cả hai thì được một tách sữa vón cục. Trong toán học, "hoặc" nghĩa là ít nhất một, có cả hai cũng được. Nếu không thế thì ấm trà sẽ phải rời khỏi hợp, chỉ vì nó có tới hai lí do để ở lại.
 
-![Hình 2. Cả mười món trong sảnh. Bảy món đứng trong vòng dây, ba món đứng ngoài.](figs/02-vi.svg)
+![Hình 2. Cả mười món trong sảnh. Bảy món đứng trong vòng dây, ba món đứng ngoài. Khung U là cả cái sảnh.](figs/02-vi.svg)
 
 ## Thừa hai tờ giấy gói
 
-Mỗi món trong vòng dây cần một tờ giấy gói. Oliver đếm được $4$ món bằng bạc và $5$ món pha trà, bèn đi lấy $4+5=9$ tờ. Gói xong tất cả thì còn thừa hai tờ. Cậu đếm lại, và các ngón tay của cậu không hề đếm sai.
+Mỗi món trong vòng dây cần một tờ giấy gói. Oliver đếm được $4$ món bằng bạc và $5$ món pha trà, bèn đi lấy $4+5=9$ tờ. Gói xong tất cả thì còn thừa hai tờ. Cậu đếm lại, vẫn không sai chỗ nào.
 
 Chỗ sai nằm ở giữa. Ấm trà và kẹp gắp đường đã có trong bốn món kia, lại có cả trong năm món này, nên cậu đếm chúng hai lần. Phải bớt đi một lần:
 
 $$|A\cup B|=|A|+|B|-|A\cap B|=4+5-2=7$$
 
-Trong vòng dây có bảy món. Cách này không chỉ dùng cho ấm trà. Ai lấy số hội viên của hai câu lạc bộ cộng lại với nhau là đã đếm hai lần những người có mặt ở cả hai, rồi sẽ thuê thừa ghế.
+Trong vòng dây có bảy món. Với người cũng vậy. Ai lấy số hội viên của hai câu lạc bộ cộng lại với nhau là đã đếm hai lần những người có mặt ở cả hai, rồi sẽ thuê thừa ghế.
 
 ::: {.verse}
 **Ấm trà than thở**
 
-| Rằng tôi bằng bạc, đứng đây,
-|     Rằng tôi đựng nước, nhập bầy bên kia.
-| Nắp rung, quai mỏi, hồn lìa,
-|     Trà chưa ai rót, còn chia đôi bề.
+| Bảo tôi bằng bạc, đứng đây,
+|     Bảo tôi đựng nước, lại bày vòng bên.
+| Nắp rung, quai mỏi, chẳng yên,
+|     Trà chưa ai rót, đảo điên đi về.
 | Vòng này gối mép vòng kề,
-|     Giữa hai vòng, chỗ đề huề cho tôi.
-| Gắp đường cũng lại vào ngồi,
+|     Giữa hai vòng có chỗ về cho tôi.
+| Kẹp đường cũng ghé vào ngồi,
 |     Hai ta chung chỗ, hết trôi dạt rồi.
 :::
 
@@ -64,9 +66,9 @@ Cậu thuộc kí hiệu rất kĩ mà vẫn mắc, vì trong lời nói hằng 
 | "Đồ bạc và đồ trà!" | Bằng bạc, hoặc để pha trà? | $A\cup B$ | 7 món |
 | "Đồ bạc nào dùng để pha trà!" | Bằng bạc, và để pha trà? | $A\cap B$ | ấm trà, kẹp gắp đường |
 | "Đồ bạc nào không dùng để pha trà!" | Bằng bạc, và không để pha trà? | $A\setminus B$ | chân nến, chuông |
-| "Đồ trà nào không bằng bạc!" | Để pha trà, và không bằng bạc? | $B\setminus A$ | tách, mũ ủ ấm, cái lọc trà |
+| "Đồ trà nào không bằng bạc!" | Để pha trà, và không bằng bạc? | $B\setminus A$ | tách, cái ủ ấm, cái lọc trà |
 
-Hai hàng cuối có một dấu mới. $A\setminus B$ là **hiệu** của $A$ và $B$: lấy $A$ rồi bỏ ra những gì cũng có trong $B$. Thứ tự ở đây quan trọng. $A\setminus B$ có hai món, $B\setminus A$ có ba món, và không món nào thuộc cả hai. Hai tập hợp không có phần tử chung gọi là **rời nhau**, giao của chúng là $\varnothing$. Ba mảnh sàn trong vòng dây đôi một rời nhau, nên cứ yên tâm mà cộng: $2+2+3=7$.
+Hai hàng cuối có một dấu mới. $A\setminus B$ là **hiệu** của $A$ và $B$: lấy $A$ rồi bỏ ra những gì cũng có trong $B$. Thứ tự ở đây quan trọng. $A\setminus B$ có hai món, $B\setminus A$ có ba món, và không món nào thuộc cả hai. Hai tập hợp $C$ và $D$ không có phần tử chung gọi là **rời nhau**: $C\cap D=\varnothing$. Ba mảnh sàn trong vòng dây đôi một rời nhau, nên cứ yên tâm mà cộng: $2+2+3=7$.
 
 ![Hình 3. Vẫn hai vòng ấy, vẽ bốn lần. Phần tô màu lần lượt là hợp, giao và hai hiệu.](figs/03-vi.svg)
 
@@ -79,21 +81,21 @@ I\setminus J=[0;2]\qquad J\setminus I=(3;5)
 \end{gathered}
 $$
 
-Vì sao $3$ thuộc giao mà $2$ thì không? $3$ là số cuối cùng của $I$ và nằm ở bên trong $J$, nên $3$ đáp "có" hai lần. $2$ thuộc $I$, nhưng qua khỏi $2$ thì $J$ mới bắt đầu. Cũng vì thế mà $I\setminus J$ được giữ lại số $2$.
+Vì sao $3$ thuộc giao mà $2$ thì không? $3$ là số cuối cùng của $I$ và nằm ở bên trong $J$, nên $3$ đáp "có" hai lần. $2$ thuộc $I$, nhưng $J$ không lấy đầu mút $2$ của mình. Cũng vì thế mà $I\setminus J$ được giữ lại số $2$.
 
 ![Hình 4. Hai khúc của trục số và kết quả của bốn dấu.](figs/04-vi.svg)
 
 ## Mọi thứ không phải bằng bạc
 
-Lời dặn tiếp theo là: "Cái gì không bằng bạc thì cho lên xe màu xanh lá." Oliver mang ra cái tách, mũ ủ ấm, cái lọc trà, chiếc ủng, cái ô và quả địa cầu. Rồi cậu nhìn qua cửa sổ. Cây táo không bằng bạc. Cổng vườn không bằng bạc. Con mèo Euclid đang ngủ trên cổng cũng không bằng bạc nốt, và Oliver đi tìm một chiếc hộp to.
+Lời dặn tiếp theo là: "Cái gì không bằng bạc thì cho lên xe màu xanh lá." Oliver mang ra cái tách, cái ủ ấm, cái lọc trà, chiếc ủng, cái ô và quả địa cầu. Rồi cậu nhìn qua cửa sổ. Cây táo không bằng bạc. Cổng vườn không bằng bạc. Con mèo Euclid ngồi dưới gốc cây cũng không bằng bạc nốt, và Oliver đi tìm một chiếc hộp to.
 
-Alice giữ chặt cửa. "Không bằng bạc" cho biết phải bỏ cái gì, nhưng không cho biết đang tìm ở đâu. Bà Quonna chỉ nói đến cái sảnh này. Tập hợp gồm mọi thứ đang được bàn đến gọi là **tập vũ trụ** $U$. Ở đây $U$ là tập hợp mười món trong sảnh. Có $U$ rồi thì "mọi thứ không thuộc $A$" mới là một tập hợp. Đó là **phần bù** của $A$, viết là $A^c$:
+Alice giữ chặt cửa. "Không bằng bạc" cho biết phải bỏ cái gì, nhưng không cho biết đang tìm ở đâu. Bà Quonna chỉ nói đến cái sảnh này. Tập hợp gồm mọi thứ đang được bàn đến gọi là **tập vũ trụ** $U$. Ở đây $U$ là tập hợp mười món trong sảnh. Có $U$ rồi thì "mọi thứ không thuộc $A$" mới là một tập hợp. Đó là **phần bù** của $A$, viết là $A^c$ (sách ở trường còn viết là $C_UA$):
 
 $$A^c=U\setminus A$$
 
 Phần bù này có $10-4=6$ món, đúng sáu món Oliver đã mang ra lúc đầu. Ở một cái sảnh khác, nó sẽ là một tập hợp khác. Phần bù của $\mathbb N$ trong $\mathbb Z$ chỉ có $-1,-2,-3$ và cứ thế tiếp tục. Trong $\mathbb R$ thì còn có cả $\tfrac12$ và $\sqrt2$.
 
-Có hai quy tắc nhỏ bây giờ chẳng cần học thuộc. Món nào không nằm trong số những món không bằng bạc thì món ấy bằng bạc: $(A^c)^c=A$. Còn "bằng bạc và không để pha trà" cũng là "thuộc $A$ và thuộc phần bù của $B$": $A\setminus B=A\cap B^c$.
+Có hai quy tắc nhỏ, bây giờ nhìn vào sảnh là thấy. $A^c$ có sáu món. Những món nào trong sảnh *không* nằm trong sáu món ấy? Bốn món bằng bạc. Vậy phần bù của phần bù lại là tập hợp ban đầu: $(A^c)^c=A$. Còn "bằng bạc và không để pha trà" cũng là "thuộc $A$ và thuộc phần bù của $B$": $A\setminus B=A\cap B^c$. (Muốn có $B^c$ thì $B$ cũng phải nằm trong $U$.)
 
 ![Hình 5. Phần bù của đồ bạc là những gì còn lại trong sảnh. Khu vườn không tính vào đó.](figs/05-vi.svg)
 
@@ -108,7 +110,7 @@ Có hai quy tắc nhỏ bây giờ chẳng cần học thuộc. Món nào không
 | có | không | có | chuông |
 | có | không | không | chân nến |
 | không | có | có | tách, cái lọc trà |
-| không | có | không | mũ ủ ấm |
+| không | có | không | cái ủ ấm |
 | không | không | có | ô |
 | không | không | không | ủng, quả địa cầu |
 
@@ -126,15 +128,15 @@ Có hai quy tắc nhỏ bây giờ chẳng cần học thuộc. Món nào không
 | Giao chỉ mời món được
 | Cả hai vòng cùng chào.
 |
-| Hiệu lấy vòng thứ nhất,
-| Bớt vòng kia mà ra.
+| Hiệu lấy vòng thứ nhất
+| Rồi bỏ phần chung ra.
 | Đổi chỗ hai vòng ấy,
 | Đồ còn lại khác xa.
 |
 | "Không" cần bốn bức vách,
 | Phải nói sảnh nào đây.
 | Kẻo phải gói cả phố,
-| Cả mèo lẫn cả cây.
+| Cả con mèo, cái cây.
 :::
 
 Ấm trà là món vào hộp sau cùng, và lần đầu tiên từ bữa sáng nó chịu im. Trong phòng ăn còn mười hai cái tách đang chờ. Một quán cà phê bên kia sông muốn lấy một số tách, và họ gửi sang mảnh giấy chỉ có một dòng: "Xin lấy tách không (vỡ hoặc xanh)." Phải gửi những cái nào?

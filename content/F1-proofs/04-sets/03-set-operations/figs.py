@@ -6,7 +6,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from kit import cat  # noqa: E402
 from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both  # noqa: E402
-from things import EDGE, GREEN, block, lens, moon, piece, rope, ruler, thing  # noqa: E402
+from things import EDGE, GREEN, block, lens, moon, piece, rope, ruler, signs, thing  # noqa: E402
 
 TEXT = {
     'en': dict(
@@ -22,12 +22,12 @@ TEXT = {
                 'Three rings with eight places and the things that stand there',
                 'One question at the bottom, four little words above it, and two ways to count']),
     'vi': dict(
-        w=dict(teapot='ấm trà', tongs='kẹp gắp đường', stick='chân nến', bell='chuông', cup='tách', cosy='mũ ủ ấm', strainer='cái lọc trà', boot='ủng', umbrella='ô', globe='quả địa cầu'),
+        w=dict(teapot='ấm trà', tongs='kẹp gắp đường', stick='chân nến', bell='chuông', cup='tách', cosy='cái ủ ấm', strainer='cái lọc trà', boot='ủng', umbrella='ô', globe='quả địa cầu'),
         silver='đồ bạc', tea='đồ pha trà', handle='có tay cầm', before='Lúc trước', after='Lúc sau', hall='cái sảnh U', garden='khu vườn', tree='cũng không bằng bạc', comp='phần bù của A',
         ops=['A ∪ B: 7 món', 'A ∩ B: 2 món', 'A \\ B: 2 món', 'B \\ A: 3 món'], inter=['I = [0; 3]', 'J = (2; 5)', 'I ∪ J = [0; 5)', 'I ∩ J = (2; 3]', 'I \\ J = [0; 2]', 'J \\ I = (3; 5)'],
         road=[('Có trong vòng không?', 'câu hỏi của 4.1'), ('hoặc', 'hợp A ∪ B'), ('và', 'giao A ∩ B'), ('và không', 'hiệu A \\ B'), ('không', 'phần bù, cần có U'), ('Đừng đếm hai lần', '4 + 5 − 2 = 7'), ('Ba chiếc vòng', '2 · 2 · 2 = 8 chỗ')],
         titles=['Hai vòng rời nhau, ấm trà ở giữa, và hai vòng gối lên nhau với ấm trà ở phần chung',
-                'Hai vòng gối lên nhau. Bên trái chỉ có chân nến và chuông, ở giữa có ấm trà và kẹp gắp đường, bên phải chỉ có tách, mũ ủ ấm và cái lọc trà, bên ngoài có ủng, ô và quả địa cầu',
+                'Hai vòng gối lên nhau. Bên trái chỉ có chân nến và chuông, ở giữa có ấm trà và kẹp gắp đường, bên phải chỉ có tách, cái ủ ấm và cái lọc trà, bên ngoài có ủng, ô và quả địa cầu',
                 'Bốn hình vẽ hai vòng: hợp, giao và hai hiệu được tô màu',
                 'Hai khúc của trục số, bên dưới là hợp, giao và hai hiệu, có chấm đặc và chấm rỗng',
                 'Cái sảnh có mười món. Sáu món không bằng bạc nằm trong phần tô màu. Bên ngoài có cây và mèo',
@@ -92,6 +92,7 @@ def draw(lang, t, num):
         s.text(a - 74, y + 6, 'A', size=18, bold=True)
         s.text(b + 74, y + 6, 'B', size=18, bold=True)
         s.text(x, y + 94, words, bold=True, size=17)
+    signs(s)
     s.save('03', lang, t['titles'][2])
 
     s = Sheet(700, 370)
@@ -103,6 +104,7 @@ def draw(lang, t, num):
         y = 36 + 46 * i + (18 if i > 1 else 0)
         s.text(40, y + 6, words, at='start', size=18, bold=True)
         piece(s, place, y, *row, INK if i < 2 else BLUE)
+    signs(s)
     s.save('04', lang, t['titles'][3])
 
     s = Sheet(700, 330)
@@ -111,9 +113,8 @@ def draw(lang, t, num):
     s.add('<circle cx="140" cy="172" r="116" fill="#fff"/>')
     rope(s, 140, 172, 116)
     s.text(48, 74, 'A', size=22, bold=True)
-    for x, x0, y0 in (('teapot', 100, 156), ('tongs', 186, 156), ('stick', 100, 244), ('bell', 184, 244)):
-        thing(s, x, x0, y0, .95, w[x] if x != 'tongs' else None)
-    s.text(192, 174, w['tongs'], size=14) if lang == 'en' else s.text(196, 174, 'kẹp', size=14)
+    for x, x0, y0 in (('teapot', 92, 140), ('tongs', 188, 140), ('stick', 98, 222), ('bell', 186, 222)):
+        thing(s, x, x0, y0, .95, w[x])
     for i, x in enumerate(('cup', 'cosy', 'strainer', 'boot', 'umbrella', 'globe')):
         thing(s, x, 308 + 126 * (i % 2), 126 + 72 * (i // 2), .9, w[x])
     s.text(200, 326, 'Aᶜ = U \\ A: ' + t['comp'], BLUE, bold=True)
@@ -136,7 +137,7 @@ def draw(lang, t, num):
     s.text(62, 54, t['silver'], EDGE, bold=True)
     s.text(574, 54, t['tea'], EDGE, bold=True)
     s.text(530, 440, t['handle'], BLUE, bold=True)
-    for x, x0, y0 in (('stick', 160, 150), ('tongs', 320, 130), ('cosy', 484, 150), ('teapot', 318, 225), ('bell', 206, 268), ('cup', 422, 238), ('strainer', 424, 298), ('umbrella', 320, 430), ('boot', 632, 210), ('globe', 632, 320)):
+    for x, x0, y0 in (('stick', 160, 150), ('tongs', 320, 130), ('cosy', 484, 150), ('teapot', 318, 225), ('bell', 206, 268), ('cup', 416, 243), ('strainer', 424, 298), ('umbrella', 320, 430), ('boot', 632, 210), ('globe', 632, 320)):
         thing(s, x, x0, y0, .95, w[x])
     s.save('06', lang, t['titles'][5])
 
@@ -153,6 +154,7 @@ def draw(lang, t, num):
     s.arrow(250, 114, 216, 82, INK, 2)
     for x0 in (350, 435, 606):
         s.arrow(x0, 114, 470 + (x0 - 350) * .36, 82, INK, 2)
+    signs(s)
     s.save('07', lang, t['titles'][6])
 
 

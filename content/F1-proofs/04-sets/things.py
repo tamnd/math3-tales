@@ -54,6 +54,12 @@ SHAPES = {
 }
 
 
+def signs(s):
+    """Give all signs of union and intersection of a sheet one font, so that they have one size."""
+    for a in '∪∩⋃⋂':
+        s.body = [x.replace(a, f'<tspan font-family="STIX Two Math, Cambria Math, DejaVu Sans, sans-serif">{a}</tspan>') if x.startswith('<text') else x for x in s.body]
+
+
 def thing(s, name, x, y, k=1.0, words=None, size=14):
     """Draw a thing whose foot is at (x, y), and its name below it."""
     s.add(at(x, y, SHAPES[name], k))
@@ -141,4 +147,4 @@ def quonna(x, y, s=1.0, look=1, arm=None):
     return person(who, x, y, s, look, arm) + f'<g transform="translate({x} {y}) scale({s * look} {s})">{pencils}</g>'
 
 
-__all__ = ['BLUE', 'CARD', 'EDGE', 'GREEN', 'GREY', 'INK', 'ORANGE', 'PALE', 'RED', 'SAND', 'SHAPES', 'SILVER', 'TEA', 'WOOD', 'carton', 'at', 'block', 'cup', 'lens', 'moon', 'paper', 'piece', 'quonna', 'rope', 'ruler', 'thing']
+__all__ = ['BLUE', 'CARD', 'EDGE', 'GREEN', 'GREY', 'INK', 'ORANGE', 'PALE', 'RED', 'SAND', 'SHAPES', 'SILVER', 'TEA', 'WOOD', 'carton', 'at', 'block', 'cup', 'lens', 'moon', 'paper', 'piece', 'quonna', 'rope', 'ruler', 'signs', 'thing']
