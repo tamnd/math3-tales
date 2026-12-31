@@ -19,7 +19,7 @@ So twelve was right, and Oliver was angry with himself for a minute. But the rid
 
 Think of a duck that never swims under a bridge. On the plan an island is only a dot, and the duck can go around it if no bridge is in the way. Two spots belong to the same **water** if this duck can swim from one to the other. The open sea around the town is a water too, for the duck does not care that it has no end. Forgetting the sea is the most common mistake, and it always makes the count too small by one.
 
-The duck needs a plan on which no bridge crosses another one. The letter had promised that. A map that can be drawn without crossings is called **planar**. For this it need not be drawn so at the moment. Four islands that are all joined look bad when they stand in a square, because the two long bridges cross. If one moves one island into the middle of the other three, the same six bridges do not cross at all.
+The duck needs a plan on which no bridge crosses another one. The letter had promised that. A map that can be drawn without crossings is called **planar**. The drawing that one has may be a tangle, if only a better one is possible. Four islands that are all joined look bad when they stand in a square, because the two long bridges cross. If one moves one island into the middle of the other three, the same six bridges do not cross at all.
 
 ![Figure 2. Four islands, all joined, drawn in two ways. On the right no bridge crosses another one, and there are four waters.](figs/02-en.svg)
 
@@ -37,13 +37,17 @@ He had once written the numbers of his plans under each other, first the islands
 | Four islands, all joined | $4$ | $6$ | $4$ | $4-6+4=2$ |
 | A small square inside a large one, corners joined | $8$ | $12$ | $6$ | $8-12+6=2$ |
 
-So yesterday he had looked for the number that fits: $20-30$ and how many make $2$? It takes $12$. That was the whole trick.
+So yesterday he had looked for the third number. From twenty islands he took away thirty bridges, $20-30=-10$, and from $-10$ up to $2$ it takes $12$ waters.
 
-Alice liked the table, and she did not trust it. Five plans are five plans. The next one could be the first to come out differently, and forty years are only a long list. She wanted to know what holds the number fast.
+Alice liked the table, and she did not trust it. The sixth plan could be the first to come out differently, and forty years are only a long list. She wanted to know what holds the number fast.
 
 ## A storm on the kitchen table
 
-She drew a small town with five islands, A, C, E, F and K, and six bridges. It has three waters, two triangles and the sea. Then she put three cards beside it, one for the islands, one for the bridges and one for the waters, and played storm. The storm may take away one thing at a time, but the town has to stay in one piece.
+She drew a small town with five islands, A, C, E, F and K, and six bridges. Four bridges make a square, from A to C, to E, to F and back to A. One more goes across from A to E, and the last one leads from E out to K. The town has three waters, two triangles and the sea.
+
+![Figure 3. Alice's small town with its three waters. Number 3 is the sea.](figs/03-en.svg)
+
+Then she put three cards beside it, one for the islands, one for the bridges and one for the waters, and played storm. In each step the storm takes one bridge, or an island together with its only bridge, and what is left has to stay in one piece.
 
 | The storm takes | Islands | Bridges | Waters | Count |
 |---|---|---|---|---|
@@ -57,11 +61,11 @@ She drew a small town with five islands, A, C, E, F and K, and six bridges. It h
 
 All numbers became smaller, and the count in the last column stood still. The storm had done only two kinds of damage, and Alice looked at each of them.
 
-![Figure 3. The two kinds of damage. Above, a bridge of a ring falls, and two waters become one. Below, an end island goes with its bridge, and the waters stay as they were.](figs/03-en.svg)
+![Figure 4. The two kinds of damage. Above, a bridge of a ring falls, and two waters become one. Below, an end island goes with its bridge, and the waters stay as they were.](figs/04-en.svg)
 
 **A bridge of a ring.** A ring is a fence for the duck. A duck inside cannot get out, and one outside cannot get in. So the water on one side of the bridge is another one than the water on the other side. When the bridge falls, the two become one. That is one bridge less and one water less. The town stays in one piece, because one can walk around the rest of the ring.
 
-**An end island.** If there is no ring any more, the town is a tree, as in Chapter 11. A tree with at least one bridge has an island with one bridge only. To find it, walk on without turning back. You never meet an island again, because there is no ring, so at some time you stand at an end. Around the end of this bridge the duck can swim from one side to the other. The same water is on both sides, and no water disappears. That is one island less and one bridge less.
+**An end island.** If there is no ring any more, the town is a tree, as in Chapter 11. A tree with at least one bridge has an island with one bridge only. To find it, walk over the bridges without turning back. You never meet an island again, because there is no ring. So each step brings you to a new island, and the islands run out. At some time you must stop, and there you stand at an end. Around the end of this bridge the duck can swim from one side to the other. The same water is on both sides, and no water disappears. That is one island less and one bridge less.
 
 In the count the islands and the waters are added, and the bridges are taken away. So one bridge less makes the count larger by one, and the lost water or the lost island makes it smaller by one. Together nothing happens.
 
@@ -76,7 +80,7 @@ One thing in this proof we took on trust, namely that a closed line on the paper
 
 | The storm took a bridge, and two waters were one.
 | The storm took an end, and an island was gone.
-| It took all it could until quarter to four,
+| It blew until no bridge was left any more,
 | And the count on the card was the same as before.
 |
 | Then nothing was left but one rock in the blue:
@@ -87,11 +91,11 @@ One thing in this proof we took on trust, namely that a closed line on the paper
 
 ## What the letter had to say
 
-Now one sees why the painter had read the letter twice. It said that one can walk from everywhere to everywhere. Without that, twelve would have been a guess. Two rings of three, far away from each other, have six islands, six bridges and three waters, and $6-6+3=3$.
+Now one sees why the letter had said so carefully that one can walk from everywhere to everywhere. Without that, twelve would have been a guess. Two rings of three, far away from each other, have six islands, six bridges and three waters, and $6-6+3=3$.
 
-![Figure 4. Two rings that are not joined. The sea belongs to both, and the count is three.](figs/04-en.svg)
+![Figure 5. Two rings that are not joined. The sea has the number 3 and belongs to both. With six islands and six bridges the count is $6-6+3$, which is not two.](figs/05-en.svg)
 
-For a town in several pieces there is a rule too. Suppose there are $k$ pieces. Join them with $k-1$ new bridges, each from one piece to another one along the same water. The duck can swim around the piece that is newly joined, so no water is cut in two. The new plan is in one piece and has the count $2$. Without the $k-1$ new bridges the count is larger by $k-1$, so it is $k+1$. For two rings that gives $3$.
+For a town in several pieces there is a rule too. Build one bridge from the left ring to the right one. The duck can still swim around, so there are three waters as before. But now the town is in one piece, and $6-7+3=2$. Without the new bridge the count is larger by one, and that is the $3$. With three pieces one needs two new bridges, and the count is $2+2=4$. In general $k$ pieces need $k-1$ new bridges, each over a water that lies at both pieces, and the count is $2+(k-1)=k+1$.
 
 It said also that no bridge crosses another one. On the left side of Figure 2 the duck finds five waters, and $4-6+5=3$. The rule does not hold there.
 
@@ -101,13 +105,13 @@ The painter had a second way to check a plan before he opened a cup. He goes aro
 
 If the same water is on both sides of a bridge, one meets this bridge twice. In Alice's small town the two triangles have three each. On the way around the sea one passes the four outer bridges and goes along the bridge to K and back again. That is six, and $3+3+6=12=2\cdot6$.
 
-![Figure 5. On the left the large plan with numbers in its twelve waters, and number 12 is the sea. On the right the walk around the sea of the small town. It goes along the bridge to K twice.](figs/05-en.svg)
+![Figure 6. On the left the large plan with numbers in its twelve waters, and number 12 is the sea. On the right the walk around the sea of the small town. It goes along the bridge to K twice.](figs/06-en.svg)
 
-The rule is good for more than towns. Take a football that is sewn from 12 patches with five sides and 20 patches with six. Cut out one patch, pull the hole wide open and lay the rest flat on the floor. The seams are now bridges, the corners are islands, and the patch that you cut out is the open sea. The patches have $12\cdot5+20\cdot6=180$ sides, two at each seam, so there are $90$ seams. Three patches meet at each corner, so there are $180:3=60$ corners. And $60-90+32=2$, as it must be.
+The rule is good for more than towns. Take a football that is sewn from 12 patches with five sides and 20 patches with six. Cut out one patch, pull the hole wide open and lay the rest flat on the floor. The seams are now bridges, the corners are islands, and the patch that you cut out is the open sea. The patches have $12\cdot5+20\cdot6=180$ sides, two at each seam, so there are $90$ seams. Three patches meet at each corner, so there are $180:3=60$ corners. And $60-90+32=2$.
 
 ## The road so far
 
-![Figure 6. The way from the twelve cups to the rule.](figs/06-en.svg)
+![Figure 7. The way from the twelve cups to the rule.](figs/07-en.svg)
 
 At noon the plan was dry, all but one blue paw next to the harbour. Then a smaller job came. On the meadow behind the school there are three houses and three wells. Each house wants its own path to each well, and no path may cross another one, because the three neighbours do not greet each other. That makes nine paths. The painter took a stick to draw them in the grass and said they would be home for supper. Who would like to guess how many paths they had when it got dark?
 

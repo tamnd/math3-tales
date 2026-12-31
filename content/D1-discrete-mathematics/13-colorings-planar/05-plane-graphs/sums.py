@@ -115,7 +115,7 @@ if __name__ == '__main__':
     assert table == [(5, 6, 3), (5, 5, 2), (5, 4, 1), (4, 3, 1), (3, 2, 1), (2, 1, 1), (1, 0, 1)] and list(places) == ['F']
     assert all(a - b + c == 2 for a, b, c in table)
     # two pieces, and a crossing
-    assert count(TWO, ring('abc') + ring('def')) == (6, 6, 3)
+    assert count(TWO, ring('abc') + ring('def')) == (6, 6, 3) and count(TWO, [*ring('abc'), *ring('def'), ('b', 'd')]) == (6, 7, 3)
     square = {k: CUBE[k] for k in 'abcd'}
     assert crossing(square, [*ring('abcd'), ('a', 'c'), ('b', 'd')])
     middle = square | dict(x=(45, 45))

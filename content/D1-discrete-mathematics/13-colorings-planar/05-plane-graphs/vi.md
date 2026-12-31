@@ -17,11 +17,11 @@ Vậy mười hai là đúng, và Oliver tự giận mình mất một phút. Nh
 
 ## Hỏi con vịt thì rõ
 
-Hãy nghĩ đến một con vịt không bao giờ chịu bơi qua gầm cầu. Trên bản đồ, đảo chỉ là một chấm, và vịt bơi vòng quanh đảo được nếu không vướng cây cầu nào. Hai chỗ thuộc cùng một **vùng nước** nếu con vịt này bơi được từ chỗ nọ sang chỗ kia. Biển khơi quanh thị trấn cũng là một vùng nước, vì vịt chẳng bận tâm rằng biển không có bờ bên kia. Quên biển là lỗi hay gặp nhất, và lần nào cũng làm ta đếm thiếu đúng một.
+Hãy nghĩ đến một con vịt không bao giờ chịu bơi qua gầm cầu. Trên bản đồ, đảo chỉ là một chấm, và vịt bơi vòng quanh đảo được nếu không vướng cây cầu nào. Hai chỗ thuộc cùng một **vùng nước** nếu con vịt này bơi được từ chỗ nọ sang chỗ kia. Biển khơi quanh thị trấn cũng là một vùng nước, vì biển có bờ bên kia hay không, vịt cũng mặc. Quên biển là lỗi hay gặp nhất, và lần nào cũng làm ta đếm thiếu đúng một.
 
-Con vịt cần một bản đồ mà không cây cầu nào cắt cây cầu nào. Lá thư đã dặn điều đó. Bản đồ nào vẽ được mà không có chỗ cắt nhau thì gọi là **phẳng**. Không nhất thiết lúc này nó đã được vẽ như thế. Bốn đảo nối hết với nhau trông rất rối khi đứng thành hình vuông, vì hai cây cầu dài cắt nhau. Nếu dời một đảo vào giữa ba đảo kia thì vẫn sáu cây cầu ấy chẳng cắt nhau ở đâu cả.
+Con vịt cần một bản đồ mà không cây cầu nào cắt cây cầu nào. Lá thư đã dặn điều đó. Bản đồ nào vẽ được mà không có chỗ cắt nhau thì gọi là **phẳng**. Bản đang có cứ rối cũng được, miễn là vẽ lại được cho hết rối. Bốn đảo đôi một nối với nhau trông rất rối khi đứng thành hình vuông, vì hai cây cầu dài cắt nhau. Nếu dời một đảo vào giữa ba đảo kia thì vẫn sáu cây cầu ấy chẳng cắt nhau ở đâu cả.
 
-![Hình 2. Bốn đảo nối hết với nhau, vẽ theo hai cách. Ở bên phải không cây cầu nào cắt cây cầu nào, và có bốn vùng nước.](figs/02-vi.svg)
+![Hình 2. Bốn đảo đôi một nối với nhau, vẽ theo hai cách. Ở bên phải không cây cầu nào cắt cây cầu nào, và có bốn vùng nước.](figs/02-vi.svg)
 
 ## Quy tắc bốn mươi năm
 
@@ -34,16 +34,20 @@ Có lần bác đã ghi các con số của những bản đồ mình từng sơ
 | Một đảo đứng riêng | $1$ | $0$ | $1$ | $1-0+1=2$ |
 | Hai đảo có một cây cầu | $2$ | $1$ | $1$ | $2-1+1=2$ |
 | Một vòng ba đảo | $3$ | $3$ | $2$ | $3-3+2=2$ |
-| Bốn đảo nối hết với nhau | $4$ | $6$ | $4$ | $4-6+4=2$ |
-| Hình vuông nhỏ trong hình vuông lớn, nối các góc | $8$ | $12$ | $6$ | $8-12+6=2$ |
+| Bốn đảo đôi một nối với nhau | $4$ | $6$ | $4$ | $4-6+4=2$ |
+| Hình vuông nhỏ trong hình vuông lớn, nối các đỉnh | $8$ | $12$ | $6$ | $8-12+6=2$ |
 
-Vậy hôm qua bác đã đi tìm con số vừa khít: $20-30$ rồi cộng mấy thì được $2$? Phải cộng $12$. Mẹo chỉ có thế.
+Vậy hôm qua bác đã đi tìm con số thứ ba. Lấy hai mươi đảo trừ ba mươi cây cầu, $20-30=-10$, và từ $-10$ lên đến $2$ thì phải thêm $12$ vùng nước.
 
-Alice thích cái bảng, nhưng cô chưa tin. Năm bản đồ thì cũng chỉ là năm bản đồ. Bản đồ sau có thể là bản đồ đầu tiên ra số khác, và bốn mươi năm cũng chỉ là một danh sách dài. Cô muốn biết cái gì giữ cho con số ấy đứng yên.
+Alice thích cái bảng, nhưng cô chưa tin. Biết đâu bản đồ thứ sáu lại ra số khác, và bốn mươi năm cũng chỉ là một danh sách dài. Cô muốn biết cái gì giữ cho con số ấy đứng yên.
 
 ## Cơn bão trên bàn bếp
 
-Cô vẽ một thị trấn nhỏ có năm đảo A, C, E, F, K và sáu cây cầu. Nó có ba vùng nước, là hai tam giác và biển. Rồi cô đặt bên cạnh ba tấm thẻ, một ghi số đảo, một ghi số cầu, một ghi số vùng nước, và chơi trò bão. Mỗi lần bão được lấy đi một thứ, nhưng thị trấn phải còn liền một mảnh.
+Cô vẽ một thị trấn nhỏ có năm đảo A, C, E, F, K và sáu cây cầu. Bốn cây làm thành hình vuông, từ A sang C, sang E, sang F rồi về A. Một cây nữa bắc chéo từ A sang E, và cây cuối cùng từ E ra K. Thị trấn có ba vùng nước, là hai tam giác và biển.
+
+![Hình 3. Thị trấn nhỏ của Alice và ba vùng nước của nó. Số 3 là biển.](figs/03-vi.svg)
+
+Rồi cô đặt bên cạnh ba tấm thẻ, một ghi số đảo, một ghi số cầu, một ghi số vùng nước, và chơi trò bão. Mỗi lần bão lấy đi một cây cầu, hoặc một hòn đảo cùng cây cầu duy nhất của nó, và phần còn lại phải liền một mảnh.
 
 | Bão lấy đi | Đảo | Cầu | Vùng nước | Kết quả |
 |---|---|---|---|---|
@@ -57,11 +61,11 @@ Cô vẽ một thị trấn nhỏ có năm đảo A, C, E, F, K và sáu cây c�
 
 Mọi con số đều nhỏ dần, còn kết quả ở cột cuối đứng yên. Bão chỉ gây ra hai kiểu thiệt hại, và Alice xem xét từng kiểu.
 
-![Hình 3. Hai kiểu thiệt hại. Ở trên, một cây cầu của vòng bị sập, hai vùng nước nhập làm một. Ở dưới, một đảo cuối đường mất cùng cây cầu của nó, các vùng nước vẫn như cũ.](figs/03-vi.svg)
+![Hình 4. Hai kiểu thiệt hại. Ở trên, một cây cầu của vòng bị sập, hai vùng nước nhập làm một. Ở dưới, một đảo cuối đường mất cùng cây cầu của nó, các vùng nước vẫn như cũ.](figs/04-vi.svg)
 
 **Một cây cầu nằm trên vòng.** Với con vịt, vòng là một hàng rào. Vịt ở trong không ra được, vịt ở ngoài không vào được. Vậy vùng nước ở bên này cầu khác với vùng nước ở bên kia. Khi cây cầu sập, hai vùng nhập làm một. Thế là bớt một cây cầu và bớt một vùng nước. Thị trấn vẫn liền một mảnh, vì vẫn đi vòng được theo phần còn lại của vòng.
 
-**Một đảo cuối đường.** Nếu không còn vòng nào thì thị trấn là cây, như ở chương 11. Cây có ít nhất một cây cầu thì có một đảo chỉ còn đúng một cây cầu. Muốn tìm đảo ấy, cứ đi mãi mà không quay đầu lại. Bạn không bao giờ gặp lại một đảo cũ, vì không có vòng, nên sẽ có lúc bạn đứng ở cuối đường. Vịt bơi vòng qua đầu mút ấy là sang được bên kia cầu. Hai bên cầu là cùng một vùng nước, nên không vùng nước nào mất đi. Thế là bớt một đảo và bớt một cây cầu.
+**Một đảo cuối đường.** Nếu không còn vòng nào thì thị trấn là cây, như ở chương 11. Cây có ít nhất một cây cầu thì có một đảo chỉ còn đúng một cây cầu. Muốn tìm đảo ấy, cứ đi mãi mà không quay đầu lại. Bạn không bao giờ gặp lại một đảo cũ, vì không có vòng. Vậy mỗi bước lại đến một đảo mới, mà số đảo thì có hạn. Sẽ có lúc bạn phải dừng, và chỗ ấy là cuối đường. Vịt bơi vòng qua đầu mút ấy là sang được bên kia cầu. Hai bên cầu là cùng một vùng nước, nên không vùng nước nào mất đi. Thế là bớt một đảo và bớt một cây cầu.
 
 Trong phép tính, đảo và vùng nước được cộng vào, còn cầu bị trừ đi. Vì thế bớt một cây cầu làm kết quả tăng một, còn mất một vùng nước hoặc một đảo làm kết quả giảm một. Cộng lại thì không có gì thay đổi.
 
@@ -81,17 +85,17 @@ Trong chứng minh này có một điều ta tạm tin, đó là một đường
 |
 | Cuối cùng trơ một đảo,
 | Không cầu, một biển khơi.
-| Một cộng một, bạn đếm,
+| Đảo cộng với vùng nước,
 | Vẫn là hai đó thôi.
 :::
 
 ## Lá thư phải nói những gì
 
-Giờ thì rõ vì sao bác thợ sơn đọc lá thư hai lần. Trong thư nói rằng từ đâu cũng đi bộ được đến mọi nơi. Không có câu ấy thì mười hai chỉ là đoán mò. Hai vòng ba đảo ở xa nhau có sáu đảo, sáu cây cầu và ba vùng nước, mà $6-6+3=3$.
+Giờ thì rõ vì sao lá thư phải dặn kỹ rằng từ đâu cũng đi bộ được đến mọi nơi. Không có câu ấy thì mười hai chỉ là đoán mò. Hai vòng ba đảo ở xa nhau có sáu đảo, sáu cây cầu và ba vùng nước, mà $6-6+3=3$.
 
-![Hình 4. Hai vòng không nối với nhau. Biển là chung cho cả hai, và kết quả là ba.](figs/04-vi.svg)
+![Hình 5. Hai vòng không nối với nhau. Biển mang số 3 và là chung cho cả hai. Có sáu đảo, sáu cây cầu, nên kết quả là $6-6+3$, không phải hai.](figs/05-vi.svg)
 
-Thị trấn gồm nhiều mảnh rời cũng có quy tắc. Giả sử có $k$ mảnh. Hãy nối chúng bằng $k-1$ cây cầu mới, mỗi cây bắc từ một mảnh sang một mảnh khác bên cùng một vùng nước. Vịt bơi vòng qua mảnh vừa được nối, nên không vùng nước nào bị cắt đôi. Bản đồ mới liền một mảnh và có kết quả $2$. Bỏ $k-1$ cây cầu mới đi thì kết quả tăng thêm $k-1$, vậy thành $k+1$. Với hai vòng, ta được $3$.
+Thị trấn gồm nhiều mảnh rời cũng có quy tắc. Hãy bắc một cây cầu từ vòng bên trái sang vòng bên phải. Vịt vẫn bơi vòng qua được, nên vẫn là ba vùng nước như cũ. Nhưng giờ thị trấn liền một mảnh, và $6-7+3=2$. Bỏ cây cầu mới đi thì kết quả tăng thêm một, và đó chính là số $3$ kia. Có ba mảnh thì cần hai cây cầu mới, và kết quả là $2+2=4$. Nói chung, $k$ mảnh cần $k-1$ cây cầu mới, mỗi cây bắc qua một vùng nước chung của hai mảnh, và kết quả là $2+(k-1)=k+1$.
 
 Trong thư còn nói rằng không cây cầu nào cắt cây cầu nào. Ở bên trái Hình 2, con vịt thấy năm vùng nước, và $4-6+5=3$. Ở đó quy tắc không dùng được.
 
@@ -101,13 +105,13 @@ Bác thợ sơn còn một cách thứ hai để soát lại bản đồ trướ
 
 Nếu hai bên cầu là cùng một vùng nước thì ta gặp cây cầu ấy hai lần. Trong thị trấn nhỏ của Alice, mỗi tam giác có ba cây cầu. Đi quanh biển thì ta qua bốn cây cầu phía ngoài, rồi đi dọc cây cầu ra K và đi ngược trở về. Thế là sáu, và $3+3+6=12=2\cdot6$.
 
-![Hình 5. Bên trái là bản đồ lớn, mười hai vùng nước được đánh số, số 12 là biển. Bên phải là đường đi quanh biển của thị trấn nhỏ. Nó đi dọc cây cầu ra K hai lần.](figs/05-vi.svg)
+![Hình 6. Bên trái là bản đồ lớn, mười hai vùng nước được đánh số, số 12 là biển. Bên phải là đường đi quanh biển của thị trấn nhỏ. Nó đi dọc cây cầu ra K hai lần.](figs/06-vi.svg)
 
-Quy tắc này không chỉ dùng cho thị trấn. Hãy lấy một quả bóng đá khâu từ 12 miếng da năm cạnh và 20 miếng da sáu cạnh. Cắt bỏ một miếng, kéo cái lỗ cho thật rộng rồi trải phần còn lại xuống sàn. Đường khâu giờ là cầu, góc là đảo, còn miếng bị cắt bỏ là biển khơi. Các miếng da có $12\cdot5+20\cdot6=180$ cạnh, mỗi đường khâu hai cạnh, vậy có $90$ đường khâu. Ở mỗi góc có ba miếng gặp nhau, vậy có $180:3=60$ góc. Và $60-90+32=2$, đúng như phải thế.
+Quy tắc này không chỉ dùng cho thị trấn. Hãy lấy một quả bóng đá khâu từ 12 miếng da năm cạnh và 20 miếng da sáu cạnh. Cắt bỏ một miếng, kéo cái lỗ cho thật rộng rồi trải phần còn lại xuống sàn. Đường khâu giờ là cầu, đỉnh là đảo, còn miếng bị cắt bỏ là biển khơi. Các miếng da có $12\cdot5+20\cdot6=180$ cạnh, mỗi đường khâu hai cạnh, vậy có $90$ đường khâu. Ở mỗi đỉnh có ba miếng gặp nhau, vậy có $180:3=60$ đỉnh. Và $60-90+32=2$.
 
 ## Con đường đã đi
 
-![Hình 6. Từ mười hai chén sơn đến quy tắc.](figs/06-vi.svg)
+![Hình 7. Từ mười hai chén sơn đến quy tắc.](figs/07-vi.svg)
 
 Đến trưa bản đồ đã khô, chỉ trừ một dấu chân mèo màu xanh cạnh bến cảng. Rồi có một việc nhỏ hơn. Trên bãi cỏ sau trường có ba ngôi nhà và ba cái giếng. Nhà nào cũng muốn có lối đi riêng đến từng cái giếng, và không lối nào được cắt lối nào, vì ba nhà ấy không chào hỏi nhau. Tất cả là chín lối đi. Bác thợ sơn cầm một cái que để vạch lối trên cỏ, và bảo sẽ về kịp bữa tối. Bạn thử đoán xem, khi trời tối họ đã vạch được mấy lối?
 
@@ -142,18 +146,18 @@ Quy tắc này không chỉ dùng cho thị trấn. Hãy lấy một quả bóng
 
 1. Một bản đồ liền một mảnh, không có chỗ cắt nhau, có mười đảo và mười lăm cây cầu. Bác thợ sơn cần mấy chén xanh?
 2. Oliver bảo cậu đã vẽ một bản đồ liền một mảnh có năm đảo, bốn cây cầu, và đếm được hai vùng nước. Chưa nhìn hình vẽ, bạn nói gì với cậu?
-3. Một người thợ khâu bóng muốn làm quả bóng chỉ gồm những miếng da sáu cạnh, và ở mỗi góc có ba miếng gặp nhau. Hãy lấy $f$ miếng rồi đếm đường khâu và góc. Quy tắc nói gì?
+3. Một người thợ khâu bóng muốn làm quả bóng chỉ gồm những miếng da sáu cạnh, và ở mỗi đỉnh có ba miếng gặp nhau. Hãy lấy $f$ miếng rồi đếm số đường khâu và số đỉnh. Quy tắc nói gì?
 
 ::: {.answers}
-**Lời giải.** 1. $10-15+f=2$, nên $f=7$. Bảy chén, trong đó một chén cho biển. 2. Có một trong ba con số bị sai, hoặc có chỗ cắt nhau, hoặc có thêm một mảnh rời lẫn vào, vì $5-4+2=3$. Năm đảo, bốn cây cầu, liền một mảnh thì có đúng một vùng nước là biển. Bản đồ ấy là cây. 3. Các miếng da có $6f$ cạnh, nên có $3f$ đường khâu và $2f$ góc. Khi ấy $2f-3f+f=0$, mà đáng lẽ phải là $2$. Vậy không có quả bóng nào như thế, dù dùng bao nhiêu miếng.
+**Lời giải.** 1. $10-15+f=2$, nên $f=7$. Bảy chén, trong đó một chén cho biển. 2. Có một trong ba con số bị sai, hoặc có chỗ cắt nhau, hoặc có thêm một mảnh rời lẫn vào, vì $5-4+2=3$. Năm đảo, bốn cây cầu, liền một mảnh thì có đúng một vùng nước là biển. Bản đồ ấy là cây. 3. Các miếng da có $6f$ cạnh, nên có $3f$ đường khâu và $2f$ đỉnh. Khi ấy $2f-3f+f=0$, mà đáng lẽ phải là $2$. Vậy không có quả bóng nào như thế, dù dùng bao nhiêu miếng.
 :::
 
 ## Ghi chú lịch sử
 
-**Một công thức trong thư.** Năm 1750 Leonhard Euler viết thư cho người bạn Christian Goldbach, một phần là về chuyện Goldbach cãi nhau với một người bán sách. Trong chính lá thư ấy có công thức về các khối: số đỉnh trừ số cạnh cộng số mặt bằng hai. Euler in nó năm 1752 trong hai bài báo. Ở bài đầu ông thừa nhận mình chưa chứng minh được, còn ở bài sau ông cắt các khối thành những hình chóp có bốn mặt. Chứng minh ấy còn chỗ hổng, vì ông chỉ nghĩ đến những khối không bị lõm. Năm 1813 Antoine-Jean Lhuilier nhận ra rằng con số ấy thay đổi khi khối có lỗ thủng. Có một lỗ thì nó bằng không, và thêm mỗi lỗ nữa thì nó giảm hai.
+**Một công thức trong thư.** Năm 1750 Leonhard Euler viết thư cho người bạn Christian Goldbach, một phần là về chuyện Goldbach cãi nhau với một người bán sách. Trong chính lá thư ấy có công thức về các khối: số đỉnh trừ số cạnh cộng số mặt bằng hai. Euler in nó năm 1752 trong hai bài báo. Ở bài đầu ông thừa nhận mình chưa chứng minh được, còn ở bài sau ông cắt các khối thành những khối tứ diện. Chứng minh ấy còn chỗ hổng, vì ông chỉ nghĩ đến những khối không bị lõm. Năm 1813 Antoine-Jean Lhuilier nhận ra rằng con số ấy thay đổi khi khối có lỗ thủng. Có một lỗ thì nó bằng không, và thêm mỗi lỗ nữa thì nó giảm hai.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "A history of Topology", MacTutor.*
 
-**Alice và những khối của một không gian khác.** Alicia Boole sinh năm 1860 ở Cork, và bạn bè gọi bà là Alice. Bà chưa từng học đại học. Năm mười tám tuổi, bà được người anh rể cho một bộ khối gỗ nhỏ, và nhờ chúng bà tập nghĩ trong không gian bốn chiều. Ở đó có sáu khối đều, và bà tìm ra cả sáu. Bà dựng mô hình bằng bìa cho các lát cắt của chúng, như ta có thể cho xem một quả táo qua từng lát. Sau khi lấy chồng, bà ít tiền và nhiều việc. Năm 1895 bà gửi ảnh chụp các mô hình cho Pieter Schoute ở Hà Lan, và ông muốn gặp bà ngay. Hai người làm việc cùng nhau gần hai mươi năm, và năm 1914 Đại học Groningen trao cho bà bằng tiến sĩ danh dự.
+**Alice và những khối của một không gian khác.** Alicia Boole sinh năm 1860 ở Cork, và bạn bè gọi bà là Alice. Bà chưa từng học đại học. Năm mười tám tuổi, bà được người anh rể cho một bộ khối lập phương nhỏ bằng gỗ, và nhờ chúng bà tập nghĩ trong không gian bốn chiều. Ở đó có sáu khối đều, và bà tìm ra cả sáu. Bà dựng mô hình bằng bìa cho các lát cắt của chúng, như ta có thể cho xem một quả táo qua từng lát. Lấy chồng rồi, tiền thì ít mà việc thì nhiều. Năm 1895 bà gửi ảnh chụp các mô hình cho Pieter Schoute ở Hà Lan, và ông muốn gặp bà ngay. Hai người làm việc cùng nhau gần hai mươi năm, và năm 1914 Đại học Groningen trao cho bà bằng tiến sĩ danh dự.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Alicia Boole Stott", MacTutor.*
