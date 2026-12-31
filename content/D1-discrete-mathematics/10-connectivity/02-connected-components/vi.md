@@ -15,7 +15,7 @@ Bà Brennisk không muốn cập bến mười lần. Mỗi lần cập bến tr
 
 Trong sổ của bà Brennisk có ghi các cây cầu, và Oliver đọc to lên. Có bảy cây: A với B, B với C, C với D, D với A, E với F, F với G, và H với I. Bến J không có cây cầu nào.
 
-![Hình 1. Mười bến đò và bảy cây cầu. Không cây cầu nào chạm đến J.](figs/01-vi.svg)
+![Hình 1. Mười bến đò và bảy cây cầu giữa những vệt sương. Không cây cầu nào chạm đến J.](figs/01-vi.svg)
 
 Ông gác bến J không coi đó là điều bất hạnh. Cứ thứ Ba, ông gửi cho mình một tấm thiệp mời uống trà, và ông chưa từ chối lần nào. Ta hãy bắt đầu từ ông, vì ông đã nắm được quy tắc thứ nhất của việc thăm hỏi.
 
@@ -29,7 +29,7 @@ Ta nói từ một bến **đi đến được** bến khác nếu có một đ�
 
 ![Hình 2. Ba quy tắc thăm hỏi: đến với chính mình, quay về, và đi qua một người thứ ba.](figs/02-vi.svg)
 
-Chương 2 có một cái tên cho mối quan hệ có đủ ba tính chất ấy, và cũng cho biết hệ quả: mọi vật chia thành từng nhóm, không vật nào ở trong hai nhóm. Ở đây ta thấy ngay lý do. Giả sử có một người gác Y thuộc cả hai nhóm. Khi ấy, ai trong nhóm thứ nhất cũng sang được chỗ Y, rồi từ Y sang được chỗ mọi người trong nhóm thứ hai. Thế thì ngay từ đầu chỉ có một nhóm, chẳng qua có người đếm nhầm.
+Mối quan hệ có đủ ba tính chất ấy gọi là **quan hệ tương đương**. Nó luôn chia mọi vật thành từng nhóm, không vật nào ở trong hai nhóm. Ở đây ta thấy ngay lý do. Giả sử có một người gác Y thuộc cả hai nhóm. Khi ấy, ai trong nhóm thứ nhất cũng sang được chỗ Y, rồi từ Y sang được chỗ mọi người trong nhóm thứ hai. Thế thì ngay từ đầu chỉ có một nhóm.
 
 ## Bốn nhóm
 
@@ -42,13 +42,13 @@ Oliver bắt đầu từ A và ghi lại tất cả những bến đi đến đ�
 | 3 | H, I | 1 | 2 |
 | 4 | J | 0 | 1 |
 
-Mỗi nhóm như vậy gọi là một **thành phần liên thông**, nói gọn là thành phần: một bến cùng với tất cả những bến đi đến được từ bến ấy. Bến không có cầu thì tự làm thành một thành phần. Bến ấy vẫn có tên trên bản đồ, và vẫn nhận bánh như mọi bến khác.
+Mỗi nhóm như vậy gọi là một **thành phần liên thông**, nói gọn là thành phần: một bến cùng với tất cả những bến đi đến được từ bến ấy. Bến không có cầu thì tự làm thành một thành phần.
 
 ![Hình 3. Bốn thành phần, nên thuyền cập bến bốn lần. Trong mỗi thành phần, cập bến nào cũng được.](figs/03-vi.svg)
 
 Vậy là phải cập bến bốn lần. Ba lần thì không đủ, vì sẽ có một nhóm mà thuyền không ghé, và chẳng có cây cầu nào dẫn vào nhóm ấy. Bản đồ chỉ có một thành phần gọi là **liên thông**: tất cả dính liền thành một mảnh, và cập bến một lần là xong.
 
-Cần dặn trước một điều về từ này. Nghe "liên thông", ta dễ nghĩ đến hai phòng có cửa mở thẳng sang nhau. Ở đây, hai bến cùng một thành phần khi có một đường đi nào đó nối chúng, dài bao nhiêu cũng được. A và C ở cùng một mảnh, dù giữa hai bến không có cây cầu nào.
+Từ này dễ gây hiểu lầm. Nghe "liên thông", ta dễ nghĩ đến hai phòng có cửa mở thẳng sang nhau. Ở đây, hai bến cùng một thành phần khi có một đường đi nào đó nối chúng, dài bao nhiêu cũng được. A và C ở cùng một mảnh, dù giữa hai bến không có cây cầu nào.
 
 ## Bà Brennisk xây lại từ đầu
 
@@ -64,9 +64,9 @@ Lúc đầu chưa có cây cầu nào, mỗi bến tự làm một nhóm: mườ
 
 ![Hình 4. Bản đồ sau khi có 0, 3, 4 và 7 cây cầu. Cây thứ tư khép thành một vòng, và số nhóm vẫn là bảy.](figs/04-vi.svg)
 
-Ngoài hai chuyện ấy ra, không thể có chuyện nào khác. Cây cầu mới có hai đầu. Hoặc cả hai đầu nằm trong cùng một nhóm, và số nhóm giữ nguyên. Hoặc hai đầu nằm ở hai nhóm, và hai nhóm ấy nhập làm một. **Mỗi cây cầu mới làm số nhóm giảm đi một, hoặc giữ nguyên.** Chưa ai xây được một cây cầu nhập ba nhóm trong một lần, dù bản vẽ thì đã có người nộp.
+Ngoài hai chuyện ấy ra, không thể có chuyện nào khác. Cây cầu mới có hai đầu. Hoặc cả hai đầu nằm trong cùng một nhóm, và số nhóm giữ nguyên. Hoặc hai đầu nằm ở hai nhóm, và hai nhóm ấy nhập làm một. **Mỗi cây cầu mới làm số nhóm giảm đi một, hoặc giữ nguyên.**
 
-Từ đó, chẳng cần nhìn bản đồ ta cũng biết được một con số. Mười bến, bảy cây cầu: từ mười, mỗi cây cầu chỉ kéo xuống được nhiều nhất một, nên còn lại ít nhất $10-7=3$ nhóm. Thật ra có bốn, vì một trong bảy cây đã dùng để khép vòng. Với $n$ bến, $m$ cây cầu và $c$ nhóm:
+Từ đó, chẳng cần nhìn bản đồ ta cũng biết được một con số. Mười bến, bảy cây cầu: bắt đầu từ mười nhóm, mỗi cây cầu bớt được nhiều nhất một nhóm, nên còn lại ít nhất $10-7=3$ nhóm. Thật ra có bốn, vì một trong bảy cây đã dùng để khép vòng. Với $n$ bến, $m$ cây cầu và $c$ nhóm:
 
 $$c\ge n-m$$
 
@@ -76,11 +76,11 @@ Muốn mười bến dính liền thành một mảnh, số nhóm phải xuống
 
 ![Hình 5. Mười bến, chín cây cầu, mà vẫn có sáu nhóm. Giữa năm bến có chỗ cho mười cây cầu.](figs/05-vi.svg)
 
-Năm bến ấy cầu bắc chằng chịt, còn năm bến kia chẳng có cây nào. Thế là sáu nhóm. Dưới chín cây cầu thì chắc chắn thiếu. Có đúng chín cây thì còn tùy cầu đặt ở đâu. Công thức này biết nói "chắc chắn không", nhưng không biết nói "chắc chắn có".
+Năm bến ấy cầu bắc chằng chịt, còn năm bến kia chẳng có cây nào. Thế là sáu nhóm. Dưới chín cây cầu thì chắc chắn thiếu. Có đúng chín cây thì còn tùy cầu đặt ở đâu. Công thức này chỉ báo được cho ta khi nào một bản đồ chắc chắn không liền một mảnh.
 
 ## Chín tiếng gọi trong sương mù
 
-Đến trưa, ổ bánh cuối cùng đã trao xong, và trên đường về họ lạc lối. Bốn bề xám xịt. Bỗng có tiếng chuông ngay gần đó, và bà Brennisk biết mình đang ở đâu: giữa Chín Đảo. Chín Đảo không có bản đồ, vì những người gác ở đây cãi nhau mãi chưa xong xem mép giấy nào là phía trên. Mỗi đảo có một người gác, giữa hai đảo có nhiều nhất một cây cầu, và không cây nào dẫn ra ngoài. Trên thuyền còn một cái túi, trong có tờ báo mà cả chín người gác chuyền tay nhau đọc. Có thể ném túi cho người gác đầu tiên gặp được, và tin rằng tờ báo sẽ đi khắp chín đảo không?
+Đến trưa, ổ bánh cuối cùng đã trao xong, và trên đường về họ lạc lối. Bốn bề xám xịt. Bỗng có tiếng chuông ngay gần đó, và bà Brennisk biết mình đang ở đâu: giữa Chín Đảo. Chín Đảo không có bản đồ, vì những người gác ở đây cãi nhau mãi chưa xong xem mép giấy nào là phía trên. Mỗi đảo có một người gác, giữa hai đảo có nhiều nhất một cây cầu, và không cây nào dẫn ra ngoài. Trên thuyền còn một cái túi, trong có tờ báo mà cả chín người gác chuyền tay nhau đọc. Nếu bà cứ ném túi cho người gác nào gặp trước, thì có chắc tờ báo đi được khắp chín đảo không?
 
 Bà khum tay quanh miệng, gọi vào sương: "Đảo ông có mấy cây cầu?" Từ chín phía vọng lại chín câu trả lời:
 
@@ -88,19 +88,19 @@ $$4,\ 5,\ 4,\ 4,\ 6,\ 4,\ 4,\ 5,\ 4$$
 
 Chẳng ai xưng tên, cũng chẳng ai nói cầu nhà mình dẫn đi đâu. Theo Oliver, nghe xong chỉ biết được ai đang khản tiếng. Còn Alice nghĩ một lúc về con số bé nhất trong chín số ấy. Rồi cô cầm túi, ném lên cái cọc đầu tiên cô nhìn thấy.
 
-Lý do là thế này. Lấy hai đảo bất kỳ trong chín đảo, gọi là X và Y. Nếu giữa hai đảo có cầu thì cứ việc đi sang. Nếu không có, thì cầu của X dẫn đến ít nhất bốn đảo khác, cầu của Y cũng thế. Trong những đảo ấy không có X, cũng không có Y. Thành ra mọi đầu cầu bên kia đều phải nằm trên bảy đảo còn lại.
+Lý do là thế này. Lấy hai đảo bất kỳ trong chín đảo, gọi là X và Y. Nếu giữa hai đảo có cầu thì cứ việc đi sang. Nếu không có, thì cầu của X dẫn đến ít nhất bốn đảo khác, cầu của Y cũng thế. Trong những đảo ấy không có X, cũng không có Y. Thành ra đầu bên kia của tám cây cầu ấy đều phải nằm trên bảy đảo còn lại.
 
 ![Hình 6. Giữa X và Y không có cầu. Tám đầu cầu nằm trên bảy đảo, nên có một đảo nhận hai đầu cầu.](figs/06-vi.svg)
 
 $$4+4=8>7$$
 
-Tám vị khách mà chỉ có bảy cái ghế: theo nguyên lý Dirichlet ở chương 4, có hai vị ngồi chung một ghế. Đó không thể là hai vị khách của X, vì các cây cầu của X dẫn đến những đảo khác nhau. Vậy một vị là khách của X, một vị là khách của Y, và đảo ấy là hàng xóm của cả hai. Từ X sang đảo ấy, rồi từ đảo ấy sang Y. **Hai đảo bất kỳ trong chín đảo cách nhau nhiều nhất hai cây cầu, dù bản đồ có hình thù ra sao.** Sương mù muốn ở lại bao lâu thì ở.
+Hãy coi tám đầu cầu ấy là tám vị khách, và bảy đảo là bảy cái ghế: theo nguyên lý Dirichlet ở chương 4, có hai vị ngồi chung một ghế. Hai vị ấy không thể cùng là khách của X, vì các cây cầu của X dẫn đến những đảo khác nhau. Vậy một vị là khách của X, một vị là khách của Y, và đảo ấy là hàng xóm của cả hai. Từ X sang đảo ấy, rồi từ đảo ấy sang Y. **Hai đảo bất kỳ trong chín đảo cách nhau nhiều nhất hai cây cầu, dù bản đồ có hình thù ra sao.**
 
-Nếu có mười đảo thì con số bốn không còn đủ. Chia mười đảo thành hai nhóm năm, trong mỗi nhóm hai đảo nào cũng có cầu nối nhau. Mười người gác cũng đáp "bốn" cả mười, mà tờ báo thì mắc lại ở một nửa.
+Nếu có mười đảo thì con số bốn không còn đủ. Chia mười đảo thành hai nhóm, mỗi nhóm năm đảo, và trong mỗi nhóm, hai đảo bất kỳ đều có cầu nối nhau. Mười người gác cũng đáp "bốn" cả mười, mà tờ báo thì mắc lại ở một nửa.
 
 ![Hình 7. Mười đảo, mỗi đảo bốn cây cầu, và hai mảnh. X có bốn hàng xóm, Y có bốn hàng xóm khác.](figs/07-vi.svg)
 
-Ở đây, ngoài X và Y còn tám đảo, và tám vị khách ngồi vừa tám cái ghế. Cho nên quy tắc cần con số chính xác: có $n$ đảo thì mỗi đảo phải có ít nhất $\frac{n-1}2$ cây cầu, tức là nối với một nửa số đảo còn lại.
+Ở đây, ngoài X và Y còn tám đảo, và tám vị khách ngồi vừa tám cái ghế. Nói chung, với $n$ đảo, chỉ cần mỗi đảo có ít nhất $\frac{n-1}2$ cây cầu, tức là nối với ít nhất một nửa số đảo còn lại. Khi ấy X và Y có cả thảy ít nhất $n-1$ vị khách, vì hai lần một nửa của $n-1$ là $n-1$, mà ghế thì chỉ có $n-2$. Với mười đảo, một nửa số đảo còn lại là bốn rưỡi. Không ai xây nửa cây cầu, nên mỗi đảo cần năm cây.
 
 | Số đảo | Số đảo ngoài X và Y | Mỗi đảo cần | Vì sao đủ |
 |---:|---:|---:|---|
@@ -108,7 +108,7 @@ Nếu có mười đảo thì con số bốn không còn đủ. Chia mười đ�
 | 9 | 7 | 4 | 4 + 4 lớn hơn 7 |
 | 10 | 8 | 5 | 5 + 5 lớn hơn 8 |
 
-Nếu có người đáp con số nhỏ hơn thì bản đồ vẫn có thể liền một mảnh. Bốn bến ở nhóm đầu tiên mỗi bến chỉ có hai cây cầu, và các đảo trên một vòng dài cũng vậy. Quy tắc này hứa với ai đủ điều kiện, còn với những người khác thì im lặng.
+Nếu có người đáp con số nhỏ hơn thì bản đồ vẫn có thể liền một mảnh. Sáu đảo xếp thành một vòng thì mỗi đảo chỉ có hai cây cầu, trong khi quy tắc đòi ba, vậy mà cả vòng vẫn liền một mảnh. Đủ điều kiện thì quy tắc bảo đảm. Không đủ thì quy tắc không nói gì.
 
 ## Con đường đã đi
 
@@ -119,16 +119,18 @@ Alice viết bài thơ bằng cây bút chì ướt, trong khi bà Brennisk lắ
 ::: {.verse}
 **Gọi nhau trong sương**
 
-| Sương che kín cả lối về,
+|     Sương che kín cả lối về,
 | Chín người đáp lại, bốn bề vọng sang.
-| Ít thì cũng bốn, rõ ràng,
-| Thế là đủ biết xóm làng liền nhau.
-| Giả như ta chẳng chung cầu,
-| Bốn kia, bốn nọ, đứng đâu cho vừa?
-| Ghế thì chỉ bảy, xin thưa,
-| Có chung một bạn từ xưa đến giờ.
-| Ném đi túi báo, khỏi chờ,
-| Đảo nào cũng đọc một tờ báo chung.
+|     Ít thì cũng bốn cầu ngang,
+| Bốn cầu, bốn đảo, rõ ràng khác nhau.
+|     Hai ta nếu có chung cầu,
+| Bước sang là gặp, chẳng lâu la gì.
+|     Nếu không, cùng đếm thử đi:
+| Tám người hàng xóm, chỗ thì bảy thôi.
+|     Vậy là trùng một người rồi:
+| Bạn chung của bạn và tôi đó mà.
+|     Yên tâm ném báo, về nhà:
+| Chín người lần lượt chuyền qua tay mình.
 :::
 
 Chiều tối thì sương tan. Trên Đảo Cá, giáo sư Abel vẫn đứng với chiếc cần câu. Ông đứng đó từ sáng, và chẳng câu được con nào. Vậy mà sáng hôm sau, khắp các đảo đều bàn tán chuyện ấy. Đảo nào nghe được tin đầu tiên, và đảo nào nghe sau cùng?
@@ -158,7 +160,7 @@ Cách đọc các ký hiệu: $n$ đếm số đảo, $m$ đếm số cây cầu
 | Liên thông | Cập bến một lần là xong | Biết chắc không bỏ sót ai |
 | $c\ge n-m$ | Từ mười đi xuống, mỗi cây cầu một bậc | Nhận ra khi nào quá ít cầu |
 | Cây cầu không bớt được nhóm nào | Vòng A, B, C, D | Đủ số cầu mà vẫn có thể chưa liền |
-| Một nửa số đảo còn lại | Tám vị khách, bảy cái ghế | Biết chắc mà không cần bản đồ |
+| Ít nhất một nửa số đảo còn lại | Tám vị khách, bảy cái ghế | Biết chắc mà không cần bản đồ |
 
 ## Thử nghĩ xem
 

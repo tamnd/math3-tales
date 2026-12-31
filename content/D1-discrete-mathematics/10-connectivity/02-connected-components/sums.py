@@ -72,6 +72,9 @@ if __name__ == '__main__':
                 assert c >= n - len(e)
                 if 2 * min(d) >= n - 1:
                     assert c == 1
+    # a ring of six is in one piece, although each island has only 2 bridges and the rule asks for 3
+    ring = [(i, (i + 1) % 6) for i in range(6)]
+    assert degrees(6, ring) == [2] * 6 and 2 * 2 < 6 - 1 <= 2 * 3 and len(groups(range(6), ring)) == 1
     # question 2: six islands with two bridges each can be two rings
     two = [(0, 1), (1, 2), (2, 0), (3, 4), (4, 5), (5, 3)]
     assert degrees(6, two) == [2] * 6 and len(groups(range(6), two)) == 2

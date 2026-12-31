@@ -15,7 +15,7 @@ Brennisk did not wish to land ten times. Each landing in the fog costs paint, an
 
 Brennisk had the list of the bridges in her notebook, and Oliver read it out. There were seven: A to B, B to C, C to D, D to A, E to F, F to G, and H to I. From stop J there was no bridge at all.
 
-![Figure 1. The ten ferry stops and their seven bridges. No bridge touches J.](figs/01-en.svg)
+![Figure 1. The ten ferry stops and their seven bridges, among streaks of fog. No bridge touches J.](figs/01-en.svg)
 
 The man at J did not think that this was a misfortune. Every Tuesday he sent himself a card and invited himself to tea, and he had never yet refused. This is a good place to begin, for he had understood the first rule of visits.
 
@@ -29,7 +29,7 @@ Let us say that one stop can be **reached** from another, if some walk over the 
 
 ![Figure 2. The three rules of visits: to oneself, back again, and on by way of a third.](figs/02-en.svg)
 
-Chapter 2 had a word for a connection with these three properties, and it also said what follows: all things fall into groups, and nobody stands in two of them. Here one can see why. Suppose that a keeper Y belonged to two groups. Then everyone in the first group could go to Y, and from Y on to everyone in the second. So the two groups were one group from the beginning, and somebody had only counted badly.
+A connection with these three properties is called an **equivalence relation**. It always cuts everything into groups, and nobody stands in two of them. Here one can see why. Suppose that a keeper Y belonged to two groups. Then everyone in the first group could go to Y, and from Y on to everyone in the second. So the two groups were one group from the beginning.
 
 ## The four groups
 
@@ -42,13 +42,13 @@ Oliver began with A and wrote down everyone who can be reached from there: A, B,
 | 3 | H, I | 1 | 2 |
 | 4 | J | 0 | 1 |
 
-Such a group is called a **connected component**, or a component for short: a stop together with everything that can be reached from it. A stop without any bridge makes a component of its own. It is not outside the map. It gets its loaf like everybody else.
+Such a group is called a **connected component**, or a component for short: a stop together with everything that can be reached from it. A stop without any bridge makes a component of its own.
 
 ![Figure 3. Four components, so the boat lands four times. Within one component it does not matter where.](figs/03-en.svg)
 
 So there must be four landings. Three are not enough, because then one group would have no landing, and into that group no bridge leads. If a map has only one component, it is called **connected**: it hangs together in one piece, and a single landing would do.
 
-One warning about the word. In everyday speech "connected" sounds like "there is a wire from this to that". Here two stops are connected if any walk leads from one to the other, however long it is. A and C are in the same piece, although they have no common bridge.
+Any walk from one stop to the other is enough for this, however long it is. A and C are in the same piece, although they have no common bridge.
 
 ## Brennisk builds everything once more
 
@@ -60,13 +60,13 @@ At the beginning there was no bridge, and each stop was a group by itself: ten g
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Groups | 10 | 9 | 8 | 7 | 7 | 6 | 5 | 4 |
 
-At DA the number stands still. When this bridge was built, A and D were already in the same group, by way of B and C. The keepers were pleased with it, for it closes a ring and saves a detour. But it joined nobody who had not been joined before.
+At DA the number stands still. When this bridge was built, A and D were already in the same group, by way of B and C. It closes a ring and saves a detour, but it joins nobody who was not joined before.
 
 ![Figure 4. The map after 0, 3, 4 and 7 bridges. The fourth bridge closes a ring, and the number of groups stays at seven.](figs/04-en.svg)
 
-More cannot happen. A new bridge has two ends. Either both lie in the same group, and then the number of groups stays as it is. Or they lie in two groups, and then these two become one. **A new bridge lowers the number of groups by one or not at all.** Nobody has ever built a bridge that joins three groups at a stroke, although there have been plans.
+More cannot happen. A new bridge has two ends. Either both lie in the same group, and then the number of groups stays as it is. Or they lie in two groups, and then these two become one. **A new bridge lowers the number of groups by one or not at all.**
 
-From this one gets a number without looking at any map. Ten stops and seven bridges: from ten, one can come down by one at most seven times, so at least $10-7=3$ groups are left. Really there are four, because one of the seven went into the ring. With $n$ stops, $m$ bridges and $c$ groups:
+From this one gets a number without looking at any map. Ten stops and seven bridges: we begin with ten groups, and each bridge takes away at most one, so at least $10-7=3$ groups are left. Really there are four, because one of the seven went into the ring. With $n$ stops, $m$ bridges and $c$ groups:
 
 $$c\ge n-m$$
 
@@ -76,31 +76,31 @@ If ten stops are to hang together in one piece, the number must come down from t
 
 ![Figure 5. Ten stops and nine bridges, and still six groups. Among five stops there is room for ten bridges.](figs/05-en.svg)
 
-Five stops sat there with bridges in all directions, and the other five had none. That makes six groups. Fewer than nine bridges are certainly too few. With nine it depends on where they stand. The formula can say "surely not", but never "surely".
+Five stops sat there with bridges in all directions, and the other five had none. That makes six groups. Fewer than nine bridges are certainly too few. With nine it depends on where they stand. So the formula can only tell us that a map is surely not in one piece.
 
 ## Nine voices in the fog
 
-At noon the last loaf had been delivered, and on the way home they lost the way. All around was grey. Then a bell rang close by, and Brennisk knew where they were: among the Nine. There is no map of the Nine, because their keepers cannot agree on which side of the paper should be the top. Each island has a keeper, two islands have at most one bridge between them, and no bridge goes out to anywhere else. In the boat lay one last sack, with one newspaper that all nine keepers read in turn. Could she throw it to the first keeper that came along, and trust that it would go round?
+At noon the last loaf had been delivered, and on the way home they lost the way. All around was grey. Then a bell rang close by, and Brennisk knew where they were: among the Nine. There is no map of the Nine, because their keepers cannot agree on which side of the paper is the top. Each island has a keeper, two islands have at most one bridge between them, and no bridge goes out to anywhere else. In the boat lay one last sack, with one newspaper that all nine keepers read in turn. Could she throw it to the first keeper that came along, and trust that it would go round?
 
 She put her hands to her mouth and called into the fog: "How many bridges have you got?" From nine directions came nine answers:
 
 $$4,\ 5,\ 4,\ 4,\ 6,\ 4,\ 4,\ 5,\ 4$$
 
-Nobody said a name, and nobody said where his bridges lead. Oliver found that they had learned nothing from it, apart from who was hoarse. Alice thought for a while about the smallest of the numbers. Then she took the sack and threw it to the first post that she could see.
+Nobody said a name, and nobody said where his bridges lead. Alice thought for a while about the smallest of the numbers. Then she took the sack and threw it to the first post that she could see.
 
-Here is the reason. Take any two of the nine islands, X and Y. If there is a bridge between them, one can go across. If there is none, then the bridges of X lead to at least four other islands, and the bridges of Y as well. Neither X nor Y is among these. So all these ends must lie on the seven islands that are left.
+Here is the reason. Take any two of the nine islands, X and Y. If there is a bridge between them, one can go across. If there is none, then the bridges of X lead to at least four other islands, and the bridges of Y as well. Neither X nor Y is among these. So the far ends of these eight bridges must lie on the seven islands that are left.
 
-![Figure 6. X and Y have no bridge between them. Eight ends lie on seven islands, so one island gets two of them.](figs/06-en.svg)
+![Figure 6. X and Y have no bridge between them. The far ends of eight bridges lie on seven islands, so one island gets two of them.](figs/06-en.svg)
 
 $$4+4=8>7$$
 
-Eight guests and seven chairs: by the pigeonhole principle of Chapter 4, two sit on one chair. It cannot be two guests of X, because his bridges go to different islands. So it is one of X and one of Y, and this island is a neighbour of both. From X one goes there, and from there to Y. **Any two of the nine islands are at most two bridges apart, whatever the map looks like.** The fog may stay as long as it likes.
+Think of the far ends as eight guests, and of the seven islands as chairs: by the pigeonhole principle of Chapter 4, two sit on one chair. It cannot be two guests of X, because his bridges go to different islands. So it is one of X and one of Y, and this island is a neighbour of both. From X one goes there, and from there to Y. **Any two of the nine islands are at most two bridges apart, whatever the map looks like.**
 
 With ten islands, the number four would no longer be enough. Two groups of five, in which everyone has a bridge to everyone else in his group, also shout "four" ten times, and the newspaper stays in one half.
 
 ![Figure 7. Ten islands with four bridges each, and two pieces. X has four neighbours, Y has four others.](figs/07-en.svg)
 
-Here X and Y leave eight islands over, and eight guests fit on eight chairs. So the rule needs the exact number: with $n$ islands, each must have at least $\frac{n-1}2$ bridges, that is half of all the others.
+Here X and Y leave eight islands over, and eight guests fit on eight chairs. In general, let there be $n$ islands. It is enough if each has at least $\frac{n-1}2$ bridges, that is, bridges to at least half of the others. For then X and Y together have at least $n-1$ guests, two times one half of $n-1$, and there are only $n-2$ chairs. With ten islands half of the others is four and a half. There are no half bridges, so each island needs five.
 
 | Islands | Others for X and Y to share | Needed from each | Why it is enough |
 |---:|---:|---:|---|
@@ -108,7 +108,7 @@ Here X and Y leave eight islands over, and eight guests fit on eight chairs. So 
 | 9 | 7 | 4 | 4 + 4 is more than 7 |
 | 10 | 8 | 5 | 5 + 5 is more than 8 |
 
-Whoever says less may still live on a map in one piece. The four stops of the first group have only two bridges each, and so do the islands of a long ring. The rule promises something to those who fulfil it, and about the others it is silent.
+Whoever says less may still live on a map in one piece. Six islands on a ring have only two bridges each, and the rule asks for three, but a ring is in one piece. When the condition fails, the rule tells us nothing.
 
 ## The road so far
 
@@ -120,9 +120,9 @@ Alice wrote her poem with a wet pencil, while Brennisk listened for the bell of 
 **Through the Fog**
 
 | The fog has taken every door,
-|     And every bridge and tree.
-| Nine voices call, each "four" or more:
-|     That is enough for me.
+|     The bridges all around.
+| Nine voices call, each "four" or more,
+|     And that is solid ground.
 |
 | Perhaps a bridge joins you and me.
 |     Then all is well. If not,
