@@ -1,175 +1,161 @@
 ---
 title: Áo trước, số sau
+form: 2
+quote: "Tôi làm đủ cả hai việc được giao. Còn thứ tự thì có phải việc của tôi đâu."
+by: "Alice, với một ống tay áo ướt sũng"
 ---
 
-::: sofar
-**Chuyện đã qua.** Thứ Bảy này mùa diễn khai mạc, và 312 chiếc áo khoác phải tìm lại được chủ. Bà Fovenna, người trông phòng gửi áo suốt bốn mươi mốt năm, đã về hưu và mang theo cả cách sắp xếp. Hôm thứ Ba, Oliver và Alice thò tay vào túi áo nào cũng gặp một mẩu giấy. Trên mỗi mẩu giấy có một chữ cái, rồi trái hoặc phải, rồi một con số. *C phải 5. K trái 11.* Và trong gian khán phòng tối om sau tấm màn, một chiếc ghế đã tự gập lại.
+"Xin cho biết số ạ!" Oliver nói với vị khách đầu tiên của ngày thứ Tư, khi chưa ai chạm vào chiếc áo của ông. Cậu từng thấy người giữ áo ở những nhà hát lớn đều nói câu ấy, nên cậu cũng muốn nói.
+
+Vị khách nhìn chiếc áo của mình, nhìn Oliver, rồi hỏi đó là số gì. Ông hỏi thế là phải. Khách thì làm gì có số. Khách có áo, áo được treo lên móc, và móc mới có số. Ai muốn biết con số thì phải đi qua chiếc áo trước đã.
+
+Ông Loxenn, người đã giữ phòng gửi áo của nhà hát suốt năm mươi năm, chẳng nói gì. Ông đỡ lấy chiếc áo, treo lên, và ghi số "5" vào một mẩu giấy. Rồi ông nhìn ra cửa sổ. Trời bắt đầu mưa, và một giờ nữa sẽ có một trăm hai mươi người bước vào, mỗi người một chiếc áo **và** một chiếc ô.
+
+Hai bước, xong bước này thì tới bước kia, nghe như chẳng thể nào sai được. Nhưng bước nào làm trước thì có khác gì không?
+
+## Hai quy tắc làm thành một
+
+Có ba vị khách đến sớm: một bác sĩ, một thợ bánh và một họa sĩ. Danh sách thứ nhất, gọi là $f$, cho biết áo nào của khách nào. Danh sách thứ hai, gọi là $g$, cho biết chiếc áo nào treo ở móc nào. Cô bé Alice đặt hai danh sách cạnh nhau.
+
+![Hình 1. Trước hết là f, từ khách đến áo, sau đó là g, từ áo đến móc. Mũi tên dài bên dưới làm cả hai việc một lượt.](figs/01-vi.svg)
+
+| Khách | Áo, theo quy tắc $f$ | Móc, theo quy tắc $g$ |
+|---|---|---|
+| bác sĩ | áo đen | 5 |
+| thợ bánh | áo xanh | 2 |
+| họa sĩ | áo kẻ sọc | 4 |
+
+Lấy tay che cột giữa đi, ta vẫn còn một danh sách. Danh sách ấy đưa thẳng từ mỗi vị khách tới một con số, và chỉ một con số, vì $f$ cho đúng một chiếc áo, và $g$ cho chiếc áo ấy đúng một cái móc. Vậy là hai hàm nối tiếp nhau tạo thành một hàm mới, gọi là **hàm hợp** của hai hàm.
+
+Muốn thế thì khúc giữa phải khớp. Mọi chiếc áo mà $f$ đưa ra đều phải là chiếc áo mà $g$ biết. Giả sử ông họa sĩ khoác lều đến nhà hát, danh sách thứ nhất sẽ ghi "lều", và danh sách thứ hai sẽ làm ngơ.
+
+Ở đây còn có một điều nữa: chỉ một thứ tự là có nghĩa. "Tìm móc của khách trước, rồi tìm áo của con số" chưa hẳn là sai. Câu ấy chỉ không ai làm theo được, như Oliver vừa thấy.
+
+## Quy tắc cho thanh treo dài
+
+Để đón đám đông, phòng gửi áo có thanh treo dài với 240 cái móc cho 120 tấm vé. Các móc đi thành từng đôi. Móc 1 và 2 dành cho vé 1, móc 3 và 4 dành cho vé 2, và tiếp tục như thế. Trong mỗi đôi, áo treo ở móc trước, ô treo ở móc sau, để nước chảy xuống bên cạnh áo.
+
+![Hình 2. Mấy đôi móc đầu tiên của thanh treo dài. Vé n có ô ở móc 2n, và áo ở móc ngay trước đó.](figs/02-vi.svg)
+
+"Ô thì nhân đôi số vé," ông Loxenn dặn. "Áo thì nhân đôi, rồi bớt một." Vé 3 có ô ở móc 6, còn áo ở trước đó một móc, tức là móc 5. Oliver nhận treo ô, Alice nhận treo áo.
+
+Alice có lý do để vội. Cô nghĩ mình có thể bớt một ngay từ đầu, khi con số còn nhỏ, rồi nhân đôi sau. Vẫn hai bước ấy thôi, cô nghĩ, mà đầu đỡ phải nhớ số to.
+
+| Vé | Nhân đôi, rồi bớt một | Bớt một, rồi nhân đôi | Ô |
+|---:|---:|---:|---:|
+| 1 | $2-1=1$ | $0\cdot2=0$ | 2 |
+| 2 | $4-1=3$ | $1\cdot2=2$ | 4 |
+| 3 | $6-1=5$ | $2\cdot2=4$ | 6 |
+| 4 | $8-1=7$ | $3\cdot2=6$ | 8 |
+
+Chiếc áo của vé 3 tới móc 4. Ở đó đã có chiếc ô của vé 2, và ô cứ thế rỏ nước vào túi áo bên trái. Chiếc áo của vé 4 nằm dưới chiếc ô của vé 3. Suốt cả thanh treo, áo người này hứng mưa của người bên cạnh. Còn với chiếc áo của vé 1, Alice cứ đi đi lại lại trước thanh treo, vì cô đang tìm móc số 0. Bên trái móc 1 là bức tường.
+
+![Hình 3. Thứ tự sai. Mỗi chiếc áo nằm dưới chiếc ô của vị khách liền trước, còn áo của vé 1 thì không có móc.](figs/03-vi.svg)
+
+::: {.verse}
+**Bớt trước, nhân sau**
+
+| Nhân đôi rồi mới bớt đi,
+| cô đem bớt trước, có gì khác đâu?
+| Áo ba hứng nước, rầu rầu,
+| nước ô hàng xóm trên đầu nhỏ ra.
+
+| Còn người vé một xót xa:
+| móc 0 đâu có trong nhà mà treo.
 :::
 
-Chiếc ghế ấy là do Euclid. Nó ngủ trên ghế, nó đứng dậy, thế là ghế gập.
+Oliver không cười, vì ống tay ướt không phải của cậu. Cậu viết hai cách làm ra cho vé $n$ và tìm chỗ chúng tách khỏi nhau. Nhân đôi trước thì được $2n$, rồi bớt một: $2n-1$. Bớt một trước thì được $n-1$, rồi tất cả được nhân đôi, kể cả phần đã bớt. Thế là thiếu mất hai: $2(n-1)=2n-2$. Vậy với vé nào Alice cũng treo lệch sang trái một móc, dù cô không tính sai một phép nào.
 
-Đó là chiếc ghế thứ năm bên phải lối đi, ở hàng thứ ba. Sau lưng ghế có một tấm biển đồng nhỏ, trên biển ghi *C 5*. Sáng thứ Tư, khi Alice giơ mẩu giấy lên bên cạnh tấm biển, cô bé chẳng cần nói gì cả.
+## Con mèo giảng lại cho rõ
 
-"Không phải móc," Oliver nói. "Là *ghế*."
+Trong lúc hai bạn treo lại áo, chú mèo Euclid đi dạo. Trước cửa có một vũng nước, trên ghế có một chiếc áo choàng nhung. Chú bước qua vũng nước, rồi nằm lên áo choàng. Người ta đuổi chú đi và hong khô chiếc áo. Chú lại nằm lên, ngủ một lát, rồi mới đi qua vũng nước.
 
-Khán phòng có mười ba hàng ghế, từ A đến M. Chính giữa là lối đi, mỗi bên lối đi có mười hai ghế, và người ta đếm từ lối đi trở ra. Ai đã đi xem nhà hát nhiều năm thì năm nào cũng ngồi đúng một ghế. Bà Fovenna đã bỏ chỗ ngồi vào từng chiếc túi. Chiếc áo có lạc sang tận chỗ ông Loxenn, hay lên cung trăng, thì người ta vẫn biết chủ của nó ngồi đâu.
+![Hình 4. Hai bước theo hai thứ tự. Vũng nước trước, áo choàng sau: áo ướt. Áo choàng trước, vũng nước sau: áo khô.](figs/04-vi.svg)
 
-![Hình 1. Sáng thứ Tư trong khán phòng. Euclid chỉ cho hai đứa trẻ ghế C phải 5.](figs/1-hall.svg)
+Cả hai lần chú làm đúng hai việc ấy, vậy mà chiếc áo choàng phân biệt được. Ai bảo rằng thứ tự không bao giờ quan trọng thì chỉ cần một con mèo là đủ bác bỏ.
 
-"Thế là xong rồi!" Oliver nói. "Người ta đến và đọc số ghế."
+Cũng có khi thứ tự không quan trọng. "Cộng 2" và "cộng 3" đổi chỗ cho nhau được, vì thứ tự nào thì cũng là cộng 5. Nhưng đó là cái may của riêng hai quy tắc này, chưa phải là luật. Gặp một đôi quy tắc khác, ta lại phải xem lại từ đầu.
 
-"Thế chiếc ghế ấy treo ở móc nào?" Alice hỏi.
+Để viết "xong cái này thì tới cái kia", người ta dùng một vòng tròn nhỏ. Nếu $f$ làm trước và $g$ làm sau thì viết $g\circ f$, đọc là "g sau f", hay "g hợp f". Bước đầu tiên lại đứng bên phải, trông như có ai viết ngược. Nhưng hãy xem ta làm gì với một tấm vé: $(g\circ f)(n)=g(f(n))$. Quy tắc $f$ đứng sát $n$ nhất, nên $f$ nhận con số trước rồi đưa câu trả lời cho $g$. Một dòng như thế được đọc từ trong ra ngoài.
 
-## Dòng chữ trên tường
+Gọi $d$ là "nhân đôi" và $s$ là "bớt một" thì quy tắc của ông Loxenn là $s\circ d$. Còn Alice đã dùng $d\circ s$.
 
-Dãy C hẳn là của hàng ghế C, đến đó thì hai đứa tự đoán ra. Có mười ba dãy móc và mười ba hàng ghế. Nhưng trên một dãy móc làm gì có trái với phải, chỉ có các số từ 1 đến 24.
+## Ba bước, bước đứng yên, và đường về
 
-Chúng tìm hết nửa buổi sáng. Chúng tìm dưới quầy, tìm trong chụp đèn, và cuối cùng tìm thấy ở nơi người ta bao giờ cũng nhìn đến sau cùng, vì cả ngày nó cứ ở ngay trước mắt. Nó ở trên tường, cạnh dãy A. Hồi tháng Sáu, thợ sơn đã quét sơn vàng lên trên, và nó lại hiện ra. Nó viết bằng bút chì, chữ nhỏ và thẳng đứng.
+Giáo sư Abel từ ngoài mưa bước vào, chìa ra tấm vé số 3 và trông thấy các danh sách. Từ ông tới tấm vé là một bước, "nhân đôi" là bước thứ hai, "bớt một" là bước thứ ba. Ông muốn biết hai bạn sẽ ghép hai bước đầu với nhau, hay ghép hai bước cuối.
 
-*Gấp đôi. Bên trái, bớt một.*
+Alice dán hai bước đầu làm một, từ khách tới số vé đã nhân đôi, rồi bớt một. Oliver dán hai bước cuối làm một, từ vé tới móc. Hai người dẫn giáo sư đi cả hai lần, và lần nào cũng qua 3, qua 6, rồi đến 5. Chẳng ai ngạc nhiên, vì vẫn là một con đường, với ba bước ấy theo thứ tự ấy. Dấu ngoặc chỉ cho biết hai mảnh giấy nào được dán với nhau trước. Vì thế ta có thể bỏ dấu ngoặc và viết $s\circ d\circ p$, trong đó $p$ là bước đầu tiên.
 
-"Chỉ có thế thôi à?" Oliver nói.
+Lại có một bước chẳng làm gì cả. Mùa hè, khi nhà hát đóng cửa, quy tắc của phòng gửi áo là "cái gì ở đâu cứ để yên đấy". Đó là **hàm đồng nhất**. Nghe thì lười, nhưng số $0$ cũng lười mà có ai làm phép cộng lại muốn thiếu số ấy đâu. Khi đi rồi về tới đúng chỗ cũ, ta có thể dùng hàm này để nói: chẳng có gì thay đổi.
 
-"Bà ấy bảo là đơn giản mà," giáo sư nói. Rồi ông phải ra sân khấu, vì cô ca sĩ muốn biết có được ngất xỉu ở nốt đô cao hay không.
+Còn những vị khách nào có áo ở móc 5, 6 hoặc 7? Hãy đi ngược lại, và gỡ bước cuối cùng ra trước. Trước khi bớt một, các số là 6, 7 hoặc 8. Trước khi nhân đôi, đó là 3 hoặc 4, còn 7 thì chẳng có gì, vì không số vé nào nhân đôi lên lại bằng 7.
 
-Hai đứa chia việc. Alice nhận áo của bên trái, 156 chiếc, còn Oliver nhận áo của bên phải. Với bên phải thì quy tắc rất ngắn: gấp đôi. C phải 5 đi đến móc C10. Alice thì nhiều việc hơn. Cô bé cầm mẩu giấy đầu tiên, *K trái 11*. Bên trái, bớt một, thế là 10. Gấp đôi, thế là 20. Cô bé treo chiếc áo lên K20, và nó nằm ở đó rất đẹp.
+![Hình 5. Đường về từ các móc 5, 6 và 7 tới vé 3 và vé 4. Bước cuối cùng được gỡ ra trước.](figs/05-vi.svg)
 
-Cô bé làm nhanh lắm. Sau một tiếng, cô đã treo xong hết, chỉ trừ mười ba chiếc. Mười ba chiếc ấy nằm trên quầy. Chúng đều thuộc về ghế số 1 bên trái, mỗi hàng ghế một chiếc, và chúng có cái gì đó không ổn. Bớt một từ 1 còn 0, mà gấp đôi của 0 là 0. Cô bé đã xách đèn đi dọc tất cả các dãy, nhưng chẳng có cái móc số 0 nào. "Hay là họ sơn đè lên mất rồi," cô nói.
+Ở cửa hàng, thứ tự có thể đáng giá bằng tiền. Một món hàng giá 100 xu, khách được giảm 20 phần trăm và có thêm một phiếu trừ 10 xu.
 
-Rồi Oliver đến với nửa của mình. Cậu định treo *K phải 10* lên móc K20. Ở đó đã có một chiếc áo. Trên K18 cũng có áo, trên K16 cũng vậy. Cậu đẩy một trăm năm mươi lăm chiếc áo trên xe từ dãy này sang dãy khác, và ở mỗi dãy, trong các móc của cậu chỉ còn đúng một cái trống, cái cuối cùng.
+| Thứ tự | Bước thứ nhất | Bước thứ hai |
+|---|---|---|
+| giảm giá trước, phiếu sau | $100-20=80$ | $80-10=70$ |
+| phiếu trước, giảm giá sau | $100-10=90$ | $90-18=72$ |
 
-"Em chiếm móc của anh rồi," Oliver nói.
+Ở thứ tự sau, phần giảm giá chỉ là 20 phần trăm của 90, tức là 18. Hóa đơn nào cũng trung thực, nhưng đó là hóa đơn của hai quy tắc khác nhau. Ai viết chương trình hay soạn hợp đồng thì phải ghi rõ bước nào làm trước.
 
-"Em làm đúng như trên tường ghi mà!" Alice nói. "Ghi gì em làm nấy!"
+## Con đường đã đi
 
-Mà đúng thế thật. Bạn hãy nhìn lại dòng chữ trên tường, rồi nhìn xem cô bé đã làm gì với ghế 11, và với ghế 1. Cô không bỏ sót gì, cũng không thêm thắt gì. Vậy sai ở chỗ nào?
+![Hình 6. Từ hai danh sách đến một quy tắc, và việc mà thứ tự gây ra.](figs/06-vi.svg)
 
-## Tuyết và bàn chải
+::: {.verse}
+**Mèo, vũng nước và áo nhung**
 
-Đang đứng thế thì phía sau sân khấu có tiếng đổ đánh rầm.
+| Chân qua vũng nước, lên nhung,
+| tấm nhung lãnh đủ một vùng dấu chân.
+| Lên nhung rồi xuống nước gần,
+| nhung khô như cũ, riêng chân ướt mèm.
+:::
 
-Tuyết ở nhà hát làm bằng bột mì. Cạnh cửa vào sân khấu có một cái khay bẹt đựng bột, để dùng cho màn ba, và bên cạnh, chắn ngang lối đi, là một cái bàn chải tròn cao bằng con mèo, cứ kéo dây là quay. Diễn viên chìa giày vào đó trước khi về nhà. Người chơi vĩ cầm thứ hai vừa kéo dây. Và Euclid thì vừa trông thấy một con chuột.
-
-Nó phóng vút qua dưới bàn chải, nhảy lên, và rơi vào giữa khay bột. Lúc chui ra ở đầu bên kia, nó trắng toát. Đó là một con mèo trắng có đôi mắt xanh lá, và trông nó như thể vừa bị ai nói một câu không tử tế. Nó đi thẳng qua mặt quầy, giẫm lên mười ba chiếc áo, và để lại trên mỗi chiếc bốn dấu chân trắng.
-
-"Nhưng nó đã chui qua bàn chải rồi!" người chơi vĩ cầm thứ hai kêu lên. "Chính mắt tôi thấy! Bàn chải để đấy *là để chải* cơ mà!"
-
-"Vâng," Oliver nói. "Nhưng là *trước*."
-
-Cậu đứng im. Rồi cậu nhấc con mèo lên, giơ thẳng hai tay bê nó vòng sang phía bên kia, và thả cho nó chạy ngược trở lại. Bây giờ nó gặp khay bột trước, bàn chải sau. Vẫn cái khay ấy và vẫn cái bàn chải ấy. Euclid chạy qua, và nó chui ra đen tuyền, lông rẽ ngôi giữa.
-
-![Hình 2. Vẫn con mèo ấy, vẫn khay bột ấy và cái bàn chải ấy, hai lần.](figs/2-euclid.svg)
-
-"Lần nào nó cũng qua cả hai," Oliver nói chậm rãi. "Bột trước, bàn chải sau: đen. Bàn chải trước, bột sau: trắng. Chẳng thiếu thứ gì. Chỉ là đổi chỗ cho nhau." Cậu quay sang bức tường. "Trên kia ghi cái gì *trước?*"
-
-"Gấp đôi," Alice đọc. Rồi một lúc sau, rất khẽ: "Ôi."
-
-Gấp đôi trước, rồi mới bớt một. K trái 11 thành 22, rồi 21. Còn trái 1 thành 2, rồi 1. Chưa bao giờ có cái móc số 0 nào cả. Có móc số 1, cái đầu tiên của mỗi dãy, và suốt từ nãy đến giờ cô bé cứ soi đèn lướt qua nó.
-
-"Bây giờ sai bao nhiêu chiếc?" Oliver hỏi.
-
-Cô bé không muốn tính, nhưng phép tính cứ tự nó ra. Gấp đôi rồi bớt một, hay bớt một rồi gấp đôi: hai đằng cách nhau một cái móc, với chiếc áo nào cũng thế. "Sai hết," Alice nói. "Cả một trăm năm mươi sáu chiếc. Mà chiếc nào cũng chỉ sai có một."
-
-![Hình 3. Quy tắc trên tường, và quy tắc mà Alice đã làm theo.](figs/3-orders.svg)
-
-Phải đến tối mới xong. Móc trên mỗi dãy có hai phía, và bây giờ thì hiểu ra vì sao. Móc lẻ quay sang trái, móc chẵn quay sang phải, và hai người ngồi cạnh nhau, chỉ cách một lối đi, thì áo của họ treo lưng tựa lưng, trên móc 1 và móc 2. Mười hai chiếc áo giũ sạch được dấu chân. Chiếc thứ mười ba thì đến hôm nay vẫn còn, nếu ta biết phải nhìn vào đâu.
+Mười giờ tối, chiếc áo nào cũng đã ở đúng móc của mình, và những chiếc bị ướt đã gần khô. Oliver đi dọc thanh treo, tìm xem có móc nào treo hai chiếc áo không, và không thấy. Đó là nhờ may mắn của riêng tối nay? Hay là ngay từ khi chưa có ai đến, ta đã có thể biết chắc rằng hai tấm vé không bao giờ gặp nhau ở một cái móc?
 
 ## Bí mật toán học
 
-Nếu hàm số này cho ra đúng thứ mà hàm số kia cần để bắt đầu, ta có thể làm lần lượt hai hàm. Với $f\colon A\to B$ và $g\colon B\to C$, **hàm hợp** là hàm số
+> **Hàm hợp.** Cho các hàm $f:A\to B$ và $g:B\to C$. Hàm hợp $g\circ f:A\to C$ là hàm có $(g\circ f)(a)=g(f(a))$ với mọi $a\in A$. Dùng $f$ trước, rồi dùng $g$.
+>
+> **Thứ tự.** Nói chung $g\circ f$ và $f\circ g$ là hai hàm khác nhau, và nhiều khi chỉ một trong hai hàm có nghĩa. Một phản ví dụ đủ cho thấy điều đó: với $d(n)=2n$ và $s(n)=n-1$ trên các số nguyên, $(s\circ d)(1)=1$ còn $(d\circ s)(1)=0$.
+>
+> **Dấu ngoặc.** Với $f:A\to B$, $g:B\to C$ và $h:C\to D$ ta có $h\circ(g\circ f)=(h\circ g)\circ f$. Chứng minh: tại mỗi $a\in A$, cả hai vế đều có giá trị $h(g(f(a)))$, mà hai hàm có cùng tập xác định, cùng tập đích và cùng các giá trị thì bằng nhau.
+>
+> **Hàm đồng nhất.** Hàm đồng nhất của $A$ là hàm $\mathrm{id}_A:A\to A$ với $\mathrm{id}_A(a)=a$. Với $f:A\to B$ ta có $f\circ\mathrm{id}_A=f=\mathrm{id}_B\circ f$.
+>
+> **Tạo ảnh đi ngược.** Với $T\subseteq C$ ta có $(g\circ f)^{-1}(T)=f^{-1}(g^{-1}(T))$.
 
-$$g\circ f\colon A\to C,\qquad (g\circ f)(a)=g(f(a)).$$
+Dòng cuối nói rằng: muốn tìm ai tới được $T$, trước hết hãy hỏi $g$ những ai đi vào $T$, rồi hỏi $f$ những ai đi tới những phần tử ấy. Số $-1$ nhỏ là ký hiệu của tạo ảnh, tức là tập hợp mọi phần tử được đưa vào tập hợp đang xét.
 
-Ta đọc là "$g$ tròn $f$", và hiểu là $g$ làm sau $f$. Chữ $f$ đứng bên phải mà lại đi trước, vì nó ở gần $a$ nhất. "Thế thì viết ngược rồi ạ," Oliver nói, khi giáo sư viết công thức ấy lên mặt sau một tờ áp phích. "Ừ," giáo sư nói. "Rồi cũng quen. Không quen hẳn, nhưng gần như thế."
+## Sổ tay của Alice
 
-Với những chiếc áo: gọi $s$ là hàm đưa mỗi chiếc áo đến chỗ ngồi ghi trên mẩu giấy của nó, và $h$ là hàm đưa mỗi chỗ ngồi đến cái móc của nó. Khi đó $h\circ s$ đưa mỗi chiếc áo đến cái móc của nó. Áo trước, số sau. Theo thứ tự ngược lại thì chẳng có gì cả, vì $s$ đòi một chiếc áo, mà $h$ lại đưa cho nó một cái móc.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Hàm hợp $g\circ f$ | Khách, áo, móc, và bàn tay che chiếc áo | Để ghép hai quy tắc thành một |
+| Khúc giữa phải khớp | Ông họa sĩ khoác lều | Để biết hai quy tắc có ghép được không |
+| Thứ tự | Con mèo ướt trên áo choàng nhung | Để luôn hỏi bước nào làm trước |
+| Dấu ngoặc không quan trọng | Hai cách dán ba mảnh giấy | Để cắt một quy tắc dài ở chỗ nào tiện |
+| Hàm đồng nhất | Phòng gửi áo giữa mùa hè | Để nói "chẳng có gì thay đổi" |
 
-Với các con số thì thường làm được cả hai chiều, nhưng kết quả không nhất thiết giống nhau. Cho $d(k)=2k$ và $m(k)=k-1$. Trên tường ghi $m\circ d$. Alice đã làm $d\circ m$:
+## Thử nghĩ xem
 
-| Ghế $k$ bên trái | 1 | 2 | 6 | 12 |
-| --- | --- | --- | --- | --- |
-| gấp đôi trước, bớt một sau: $2k-1$ | 1 | 3 | 11 | 23 |
-| bớt một trước, gấp đôi sau: $2(k-1)$ | 0 | 2 | 10 | 22 |
+1. Quy tắc $t$ nhân với 3, quy tắc $u$ cộng thêm 2. Hãy tính $(u\circ t)(1)$ và $(t\circ u)(1)$. Có số nào mà hai thứ tự cho cùng một kết quả không?
+2. Một hàm cho ứng với mỗi đứa trẻ người mẹ của em, một hàm khác cho ứng với mỗi người năm sinh. Ghép hai hàm theo thứ tự nào thì được, và kết quả cho biết điều gì?
+3. Hãy tách quy tắc $x\mapsto\sqrt{x^2+1}$ thành ba bước và xếp chúng theo thứ tự. Nếu đi ngược lại thì gỡ bước nào ra trước?
 
-Vậy nói chung $g\circ f\neq f\circ g$. Còn dấu ngoặc thì đặt ở đâu cũng được. Với ba bước,
-
-$$h\circ(g\circ f)=(h\circ g)\circ f,$$
-
-vì cả hai vế đều cho $h(g(f(a)))$. Euclid có thể nghỉ trước trạm cuối cùng, hoặc nghỉ sau trạm đầu tiên. Chỉ có điều nó không được đổi thứ tự các trạm.
-
-Và có một bước mà ta chèn vào đâu cũng chẳng ai hay: không làm gì cả. Bước ấy gọi là **hàm đồng nhất**, $\operatorname{id}(a)=a$, và $f\circ\operatorname{id}_A=f=\operatorname{id}_B\circ f$. Oliver đã dùng nó suốt cả ngày. Ở bên phải, ta gấp đôi, rồi đến cái bước mà trên tường không ghi gì.
-
-::: {.play #two-machines}
-![](figs/play-still.svg)
-
-**Hết máy này đến máy kia.** Một con số đi vào từ bên trái. Bạn xếp các máy thành một dãy, sao cho số đi ra ở cuối dãy là số mà ông giám đốc muốn. Có bốn điều ước, và một trong số đó không thể thực hiện được. Trên giấy, hãy viết mỗi máy lên một mẩu giấy, rồi đổi thứ tự các mẩu giấy cho đến khi ra đúng số.
+::: {.answers}
+**Lời giải.** 1. $(u\circ t)(1)=3+2=5$ và $(t\circ u)(1)=3\cdot3=9$. Không có số nào. Theo thứ tự đầu ta được $3x+2$, theo thứ tự sau ta được $3(x+2)=3x+6$, luôn lớn hơn 4 đơn vị. 2. Mẹ trước, năm sinh sau: kết quả là năm sinh của người mẹ. Thứ tự kia không có nghĩa, vì một năm thì không có mẹ. 3. Bình phương trước, rồi cộng 1, rồi lấy căn bậc hai. Khi đi ngược lại, căn bậc hai được gỡ ra trước, vì đó là bước cuối cùng.
 :::
 
-## Thử tại nhà: tờ giấy gấp đôi
+## Ghi chú lịch sử
 
-Bạn cần một tờ giấy, một cái kéo và một cây bút chì. Hãy làm hai việc sau: *gấp đôi tờ giấy* và *cắt đi một góc* (không cắt góc nằm trên nếp gấp). Trước hết làm theo đúng thứ tự ấy, rồi mở tờ giấy ra. Sau đó lấy một tờ mới và làm theo thứ tự ngược lại. Mỗi lần tờ giấy mất mấy góc? Rồi hãy tìm trong bếp hai việc mà làm việc nào trước cũng được, ăn vào chẳng ai biết.
+**Chương trình nối nhau như vòi tưới cây.** Ngày 11 tháng 10 năm 1964, Doug McIlroy ở Bell Laboratories viết một bản ghi nhớ về các chương trình máy tính. Ông viết rằng cần có cách nối các chương trình "như vòi tưới vườn", để vặn thêm một đoạn khi cần xử lý dữ liệu theo một cách khác. Về sau Dennis Ritchie giữ trang giấy ấy trên tường phòng làm việc, gắn bằng một miếng nam châm. Ý tưởng đó sống dậy trong hệ điều hành Unix dưới tên "đường ống": kết quả của chương trình này chảy thẳng vào chương trình kế tiếp. Một dòng lệnh có ba chương trình và hai đường ống chính là một hàm hợp, và ở đó các đoạn cũng phải khớp nhau, thứ tự cũng quan trọng.
 
-## Câu đố
+*Nguồn: D. M. Ritchie, "Prophetic Petroglyphs", Bell Labs, kèm ảnh trang giấy năm 1964.*
 
-1. Cho $f(x)=x+3$ và $g(x)=2x$. Hãy tính $(g\circ f)(4)$ và $(f\circ g)(4)$. Viết công thức của $g\circ f$ và $f\circ g$.
-2. Có người viết $(x+1)^2=x^2+1$. Người ấy đã đổi chỗ hai bước nào? Hãy thử với $x=3$. Có số nào mà công thức ấy tình cờ đúng không?
-3. Trong một gia đình có hàm số *mẹ của*. Làm *mẹ của* rồi lại làm *mẹ của* thì gặp ai? Và *mẹ của* làm sau *cha của* có giống *cha của* làm sau *mẹ của* không?
+**Mũi tên ra đời khoảng năm 1940.** Euler đã dùng ký hiệu $f(x)$ từ năm 1734. Mũi tên trong $f:A\to B$ trẻ hơn chừng hai trăm năm. Năm 1971, Saunders Mac Lane viết rằng mũi tên xuất hiện trong ngành tô pô vào khoảng năm 1940, có lẽ lần đầu trong các bài báo hoặc bài giảng của Witold Hurewicz. Chẳng bao lâu mũi tên thay cho một cách viết thỉnh thoảng gặp trước đó, $f(X)\subset Y$. Mac Lane nhận xét rằng ở đây một ký hiệu, tức mũi tên, đã dẫn tới một khái niệm là phạm trù, một lý thuyết trong đó phép hợp giữ vai chính. Nhờ mũi tên, ta nhìn là biết khúc giữa có khớp không: đầu mũi tên thứ nhất phải chạm chỗ mũi tên thứ hai bắt đầu.
 
-::: answers
-**1.** $14$ và $11$. $(g\circ f)(x)=2(x+3)=2x+6$, còn $(f\circ g)(x)=2x+3$. **2.** Vế trái cộng 1 trước rồi mới bình phương, vế phải thì ngược lại. Với $x=3$, ta được $16$ và $10$. Công thức chỉ đúng khi $x=0$, lúc ấy cả hai vế đều bằng 1. **3.** Mẹ của mẹ là bà ngoại. Mẹ của cha là bà nội, còn cha của mẹ là ông ngoại. Vậy hai cái không giống nhau.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Không phải cặp bước nào cũng khó tính như bột mì với bàn chải. Nhân hai trước rồi nhân ba, hay ngược lại, ta vẫn được cùng một số. Lần nào cũng phải xem lại thì mới biết. Còn một con mèo thật thì đã đi vòng qua cái khay, vòng qua cái bàn chải, và vòng qua cả người chơi vĩ cầm thứ hai.
-
-## Trên bến tàu
-
-Mười giờ tối, các dãy móc trông đúng như dãy móc phải thế: mỗi móc một chiếc áo, hết dãy này đến dãy kia, ở cả hai phía. Oliver xách đèn đi dọc và đếm. Dãy A, dãy B, cứ thế, và tận cùng trong góc là dãy M.
-
-::: verse
-| Mèo lăn bột trước, chải sau,
-| ra ngoài vẫn thấy một màu đen thui.
-| Chải rồi mới bột thì vui:
-| cả nhà phủi bột ngậm ngùi tới đêm.
-:::
-
-"Xong chưa?" ông giám đốc hỏi từ ngoài cửa.
-
-"Gần xong ạ," Oliver nói.
-
-Còn một cái móc không có áo. Đó là M24, ở tận cuối dãy, trong góc. Chuyện ấy vốn chẳng có gì đáng lo, vì cũng còn đúng một chiếc áo không có móc. Nó nằm trên quầy, chỉ có một mình. Nó nhỏ, màu nâu, và một bên túi đã được vá bằng chỉ khác màu.
-
-"Thế thì treo nó vào đấy," ông giám đốc nói, "rồi đi ngủ thôi."
-
-"Nhưng trong túi nó không có mẩu giấy nào cả," Alice nói.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Lời của chính họ · Như cái vòi tưới vườn**
-
-Ngày 11 tháng 10 năm 1964, Doug McIlroy ở Bell Labs, nước Mỹ, viết ra một trang giấy những điều quan trọng nhất. Điều thứ nhất là: "Chúng ta nên có cách nào đó để nối các chương trình với nhau như nối vòi tưới vườn". Ai cần thêm một bước thì vặn thêm một đoạn vào. Mấy năm sau, hệ thống Unix có những đường ống, và chúng làm đúng như thế: chương trình này cho ra cái gì thì cái ấy chảy thẳng vào chương trình kế tiếp. Dennis Ritchie, một trong hai người khởi đầu Unix, giữ trang giấy ấy trên tường văn phòng bằng một miếng nam châm. Theo lời Ritchie, McIlroy suýt nữa đã dùng đến quyền quản lý của mình để có được những đường ống ấy.
-
-*Nguồn: Dennis Ritchie, "Prophetic Petroglyphs", Bell Labs.*
-:::
-
-::: card
-**Chuyện xảy ra thế nào? · Mũi tên còn trẻ lắm**
-
-Euler viết $f(x)$ vào năm 1734. Còn mũi tên trong $f\colon X\to Y$ thì phải đợi thêm hai trăm năm nữa. Theo Saunders Mac Lane, nó xuất hiện trong ngành tôpô vào khoảng năm 1940, có lẽ là trong các bài báo hoặc bài giảng của Witold Hurewicz. Trước đó có người viết $f(X)\subset Y$. Mũi tên lan đi rất nhanh. Nhờ nó, ta vẽ được các hàm số nối tiếp nhau như những ga trên một tuyến đường, và liếc qua là thấy hàm nào ghép được với hàm nào. Mac Lane nói rằng ở đây một cách viết đã dẫn đến một ý tưởng mới: từ những mũi tên đã sinh ra lý thuyết phạm trù.
-
-*Nguồn: Saunders Mac Lane, Categories for the Working Mathematician, 1971, trang 29, theo Jeff Miller, Earliest Uses of Function Symbols.*
-:::
-
-::: links
-**Truyện sau:** 5.4, *Không móc nào chung, không móc nào trống*. Hai người muốn hai điều, và nghe thì như một.
-
-**Quay lại:** 5.1, nơi một chiếc áo bị trả về đống áo rồi được treo lên cái móc thứ hai. Ở đó rắc rối là một chiếc áo có hai câu trả lời. Ở đây thì một câu trả lời cần đến hai bước.
-
-**Bưu thiếp từ ga F6** (Lý thuyết phạm trù): *"Oliver thân mến, ở đây chúng tôi không còn hỏi bên trong các vật có gì. Chúng tôi chỉ nhìn những mũi tên, và xem mũi tên nào ghép được với mũi tên nào. Yên tĩnh lắm. Hôm qua có người dựng lên một mũi tên không làm gì cả, và tất cả chúng tôi đều khá xúc động. Edmund & Sons, phòng Mũi tên."*
-
-**Trong Math3 Handbook:** F1, mục 5.3, các định nghĩa `def:composition` và `def:fun-identity`, các ví dụ `ex:fun-compose-formulas` và `ex:fun-composite-machine`, và mệnh đề `prop:fun-comp-assoc`.
-:::
+*Nguồn: J. Miller, "Earliest Uses of Function Symbols", MacTutor History of Mathematics, trích S. Mac Lane, "Categories for the Working Mathematician", 1971.*
