@@ -1,233 +1,172 @@
 ---
 title: Either on This Shelf or on That
+form: 2
+quote: "My side of the rope is perfectly all right. It is the other side that is making the trouble."
+by: "Oliver, from under the lower shelf"
 ---
 
-::: sofar
-**The story so far.** Oliver and Alice are helping Brennisk, the bridge master, with the list of all things in the town. Each thing is counted twice, in two different ways, and the numbers must agree by Saturday at noon. The planks are done. The lamps and their hooks do not agree, and Brennisk does not like to talk about it. Now it is Tuesday, and there are two ropes too many.
+Of all the things in a store, a rope is the best at being in two places at once. A lamp hangs on its hook, and a bucket stands where you left it, usually in the way. But a rope can lie on a shelf and at the same time lie on the shelf below, and it sees nothing wrong in that.
+
+It was still the Day of the Two Counts, the last day of October, when everything in the store of the bridge office is counted, and then counted again. The lamps were done. The ropes came next. They lay in the darkest corner, some on an upper shelf and some on a lower one. Brennisk, the bridge master, had already knocked on both shelves with her fist, because she trusts nothing that has not been knocked on, and she had nodded.
+
+## Four above, three below
+
+Oliver counted the upper shelf, with a ticket for each rope: $1$, $2$, $3$, $4$. Alice counted the lower shelf in the same way: $1$, $2$, $3$. Then Oliver said "seven", as anybody would.
+
+![Figure 1. Two shelves and two counts. Each rope lies on one shelf only.](figs/01-en.svg)
+
+"Why?" asked Alice. She did not doubt it. She only wanted to see it happen.
+
+To count things means to give each of them a number, starting with $1$, with no number skipped and none used twice. The tickets on the two shelves did not do that, since there were two ropes with the number $1$. But the upper shelf had used the numbers up to $4$. So Alice let her own three tickets begin after that. She added $4$ to each of them, and $1$, $2$, $3$ became $5$, $6$, $7$.
+
+![Figure 2. Alice adds 4 to each of her tickets. Together the two shelves now use each number from 1 to 7 once.](figs/02-en.svg)
+
+Now each rope has one number and the numbers run from $1$ to $7$. This is a correct count of all the ropes together, and it is the reason why one may add. It is called the **sum rule**. If each thing lies in exactly one of two groups, the number of all things is the sum of the two numbers. Let $A$ be the set of the ropes above and $B$ the set of the ropes below. The set of all of them together is written $A\cup B$. It is read "$A$ union $B$", and the sign $\cup$ means "or": a rope belongs to it if it lies above or below.
+
+$$|A\cup B|=|A|+|B|=4+3=7$$
+
+There is a small condition in this rule. It says "in exactly one". Two groups that have no thing in common are called **disjoint**, and Oliver nodded at the word as one nods at a stranger in the street.
+
+## The rope that pulled back
+
+Then there was tea, and after the tea came the second count. It was so dark in the corner that they felt for the ropes with their hands. Oliver found $5$ ropes above. Alice found $4$ below. "Nine," said Oliver. "Two more than before." Ropes come and go in a bridge office, and neither of them thought about it any longer.
+
+"Good," said Brennisk. "I want them all on the bench. Fetch them."
+
+Oliver took his first four ropes to the bench and went back for the fifth. It would not come. He pulled. At the other end of the shelves, on her knees, Alice was pulling at her fourth rope, and it would not come either. It even seemed to pull back, which is not usual in a rope. So Oliver put a foot against the wall and Alice put both of hers against the lowest beam, and they pulled as hard as they could. When Brennisk had nodded at the upper shelf, she had been thinking of ordinary use. It tipped over slowly, and it brought the last of the ropes down with it, and Oliver, and a tin of tar that was fortunately shut.
+
+::: {.verse}
+**The Rope That Pulled Back**
+
+| He had one end, and she the other,
+|     And neither knew, and both held on.
+| "Mine sticks," said he. "Mine pulls," said she.
+|     And then the upper shelf was gone.
+|
+| They'd pulled the way that people pull
+|     Who are quite sure that they are right,
+| Until the shelf came down between
+|     And brought one rope, not two, to light.
 :::
 
-"A rope has two ends," said Dallisk. "That's all I know, and nobody has ever proved me wrong."
+On the bench there were eight ropes and not nine. "Oh, the long one," said Brennisk. "I had it out on the bridge this morning. I put it back while you were at your tea." She had laid one end on the upper shelf and the other end on the lower one, and told nobody. Alice made a table of what had happened to each of them.
 
-Dallisk was the ropemaker of the town. She was large and calm, and when she sat down on a coil of rope, one could no longer see the coil. She had been sitting there since eight o'clock. In fact she had been sitting there since spring, on every Tuesday, because Tuesday is the day on which the town hall pays.
+| Where the ropes lie | Ropes | Counted above | Counted below |
+|---|---:|---:|---:|
+| Only above | 4 | 4 | 0 |
+| Only below | 3 | 0 | 3 |
+| On both shelves | 1 | 1 | 1 |
+| **Together** | **8** | **5** | **4** |
 
-The town hall did not pay her. Dallisk had made nineteen ropes for the bridges, and the bill said nineteen. But the list said that there were twenty-one ropes in the store.
+The two counts of the shelves were both right. There are $5$ ropes that lie above and $4$ that lie below. But $5+4=9$ counts the long rope twice, once for each shelf, so one has to be taken away again:
 
-"I should be pleased," said Brennisk. "I've got more than I ordered. But the town hall says that if there are two too many, they belong to somebody else. So it wrote to the other harbours and asked if anybody misses two ropes."
+$$5+4-1=8$$
 
-"And?" asked Alice.
+![Figure 3. The long rope has a ticket from each shelf. So the sum of the two shelves is one too large.](figs/03-en.svg)
 
-"Eleven harbours said yes."
+What if five ropes had been lying on both? Then five ropes would be counted twice, and one would take away $5$. With more than two shelves it becomes a longer story, with taking away and giving back, and Chapter 5 tells it.
 
-Oliver came in last. He had tried the bridges again before breakfast, and he put one walnut on the table without a word.
+Brennisk knew a shorter way. She put the shelf back, nailed a third one under the other two, and gave it to the long rope. Now every rope lay on exactly one shelf: $4+3+1=8$. For three shelves the sum rule needs no new reason. Think of the first two as one large shelf with $7$ ropes, and add the third shelf to it. With four shelves or forty, you do the same thing again.
 
-## The wall
+## How many squares are in the window?
 
-The rope store is one long room, and in the middle of it stands a wall of boards. It is there because of the list. One person counts the left shelf and one counts the right shelf, and with the wall between them, neither can hear the other. The town hall was very proud of that wall.
+"While you are at it," said Brennisk, "count the squares in that window. The glazier has bet me a pie that I can't."
 
-Right at the bottom it has a hole, because the store has mice, and a cat must be able to get from one side to the other.
+The window had three rows of three panes. Oliver said "nine" at once, and then he looked longer, and saw that four panes together also make a square, and that the whole window is one as well. Squares lay inside other squares and over other squares. It was the long rope again, only worse.
 
-"Left," said Alice, and went left. "Right," said Oliver, and went right. For a time one heard nothing but pencils.
+But now they knew what to do. They needed shelves, and each square had to lie on exactly one of them. Alice sorted the squares by their size.
 
-Then they came out with their slips of paper, and Brennisk read them aloud.
+| Panes along one side | How the square can lie | Squares |
+|---|---|---:|
+| 1 | Each pane is one | 9 |
+| 2 | At the top or at the bottom, and there on the left or on the right | 4 |
+| 3 | Only the whole window | 1 |
 
-*Left shelf: 12 ropes. 1 cat.*
+![Figure 4. One of the nine small squares, all four squares of size 2, and the whole window. A square has only one size, so the three groups are disjoint.](figs/04-en.svg)
 
-*Right shelf: 9 ropes. 1 cat.*
+A square cannot have two sizes, so nothing is counted twice. And the panes along one side can only be $1$, $2$ or $3$, so nothing is left out. That makes $9+4+1=14$, and Brennisk went across the yard to collect her pie.
 
-"Twenty-one ropes," said Brennisk, and she sighed. "And two cats."
+She came back without it. "He says there are twenty," she said.
 
-They all looked at Euclid. He was lying in the hole in the wall. His head was on the left side and his tail was on the right side, and he was asleep in both rooms.
+The glazier had not looked at the panes. He had looked at the lead between them, and at the $16$ points where the lines of lead meet or end, along the frame too. If each of these points is a nail, one can stretch a string around four of them. Then there are also squares that stand on one corner, and no pane is like that.
 
-"How interesting," said Professor Abel. "I had thought that I only brought one."
+![Figure 5. Tilted squares on the sixteen nails. A box of 2 by 2 panes holds one of them, and the box of 3 by 3 panes holds two.](figs/05-en.svg)
 
-![Figure 1. The rope store with the left shelf, the right shelf and the wall between them. At the bottom is the hole for the cat.](figs/2-store.svg)
+Here a whole shelf had been forgotten. How many squares lie on it? Look at Figure 5. Around each tilted square there is an upright box, and in the corners of the box there are four triangles. They are four copies of one triangle, each turned by a quarter turn. So if you walk around the box, each side is cut into the same two pieces, in the same order.
 
-Before you go on, take a moment. Alice counted twelve, and there were twelve. Oliver counted nine, and there were nine. Nobody made a mistake, and twelve and nine are twenty-one. How can there be fewer than twenty-one ropes in the store?
+In a box two panes wide, the pieces can only be $1$ and $1$. That is one square. In the box three panes wide, they can be first $1$ and then $2$, or first $2$ and then $1$. That is two squares. A box one pane wide has no nail inside its sides, so it holds none. There are $4$ boxes of width two and $1$ of width three. So there are $4\cdot1+1\cdot2=6$ tilted squares, and $14+6=20$.
 
-## A rope walks away
+Alice's $14$ was correct for squares made of whole panes, and the glazier's $20$ is correct for squares with corners on nails. Before you add, you must check two things: does anything lie on two shelves, and is there a shelf that one has not seen?
 
-Oliver went back to the right shelf. He wanted to know how long such a rope is. So he took the end of one of them and pulled, and he went on pulling, because it did not stop.
+## The dry pulleys
 
-"Oliver!" called Alice from behind the wall. "One of my ropes is walking away!"
+It was nearly noon, and only one crate was left. It held a hundred pulleys with the numbers from $1$ to $100$. Somebody had oiled every fifth one: number $5$, number $10$ and so on up to number $100$. The form asked for the dry ones.
 
-Oliver let go. Then he lay down on the floor and looked through the hole, past the cat. From the other side Alice was looking at him. Between them, along the floor, three ropes went through.
+Oliver began to count the dry ones, $1$, $2$, $3$, $4$, $6$, and lost his place at once, because the numbers have holes in them. Alice looked at it from the other side. Each pulley is either oiled or dry, and none is both. So the two numbers add up to $100$. The oiled ones are easy: divide their numbers by $5$, and they are paired with the numbers from $1$ to $20$.
 
-![Figure 2. The three long ropes. Each of them lies on the left shelf with one half and on the right shelf with the other half.](figs/2-hole.svg)
+$$100-20=80$$
 
-"They're too long for one shelf," he said. "So somebody has put half on this one, and half on that one. You counted your half, and I counted mine."
+![Figure 6. A hundred pulleys. The 20 oiled ones are easy to count, and the others are the rest.](figs/06-en.svg)
 
-"I don't make half ropes," said Dallisk from her coil.
+This is the sum rule read backwards. But one may only take away what was in the crate. Three more oiled pulleys were hanging out on the bridges that day, and they had nothing to do with this sum.
 
-"No," said Oliver. "But we count them."
+## The road so far
 
-He wanted to be sure. He pulled at each of his nine ropes, one after the other, and each time he called, "Now?" Six times Alice said, "Nothing." Three times something ran away from her.
+![Figure 7. Before you add, ask if something is counted twice and if something is missing.](figs/07-en.svg)
 
-Then he drew it, because he did not trust himself with words. He drew one ring for the left shelf and one ring for the right shelf, and he let the rings overlap.
+Oliver wrote the numbers into the form: $8$ ropes, $80$ dry pulleys, and, although nobody had asked for them, $20$ squares. Alice wrote something else on the side of the empty crate:
 
-![Figure 3. The ring on the left has twelve ropes in it, and the ring on the right has nine. Three ropes lie in both rings.](figs/2-rings.svg)
+::: {.verse}
+**Before You Add**
 
-"Nine are only on the left," he said. "Three are on both. Six are only on the right. Nothing in this picture is in two of these places. Now I'm allowed to add." He added. "Eighteen."
+| One shelf for each, and none on two:
+| Then add the shelves, for that will do.
+| A rope on both gets counted twice.
+| Subtract it once: that is the price.
+| And ask, before you close the book,
+| If there's a shelf where none would look.
+| Six squares were standing on one toe,
+| And did not tell us. Now we know.
+:::
 
-"You can also begin with twenty-one," said Alice. "Three ropes were called twice, and once is enough. So take away three. That's eighteen again. We have done it in two ways, and they agree!" She was already putting on her jacket.
-
-"That's wonderful," said Brennisk. "And the bill says nineteen."
-
-Alice took off her jacket again.
-
-"This morning I made two ropes too few," said Dallisk. "Now I've made one too many. And I haven't stood up."
-
-## The one that nobody asked
-
-"I thought that we had the mistake," said Alice.
-
-"You had *a* mistake," said Brennisk. "People love to stop there. It's such a relief."
-
-Alice counted the shelves again from the other end, and it was eighteen. She looked under the shelves and found a mouse, who had an air of having always been there. Oliver did not count. He sat on the floor beside the cat and thought about how the list was made.
-
-"The list asks each rope a question," he said after a while. "It asks: which shelf are you on? Three ropes gave two answers, and that was too many. But what about a rope that isn't on a shelf at all? It doesn't answer. And nobody has noticed, because a rope that says nothing looks just like no rope."
-
-"Then ask them something else," said the professor.
-
-"It would have to be something that each rope can answer," said Oliver, "and only once."
-
-He looked at Dallisk. Then he asked her what she did with a rope when it was finished.
-
-"I put my seal on it," said Dallisk. "At one end. Red wax, as large as a cherry."
-
-"At one end? Not at both?"
-
-"Why should I?" said Dallisk. "It's one rope."
-
-They started again, and this time they did not look for ropes. They looked for cherries. There was no left and no right any more, and it did not matter how far a rope went, or through what. Where there was a seal, there was a rope. Oliver called out the numbers, and Alice made the marks. Sixteen. Seventeen. Eighteen.
-
-"There's one cherry missing," said Alice.
-
-*Tap,* said something. It was Euclid. He was awake now. He was sitting in front of Brennisk, and with one paw he was hitting something small and red. It swung back, and he hit it again.
-
-It hung from the end of a rope. The rope went once around a set of yellow-green oilskins, and there was a hammer in it.
-
-![Figure 4. The question "Where is your seal?" is answered once by each rope, and also by the one that is on no shelf.](figs/2-belt.svg)
-
-"Nineteen," said Oliver.
-
-Nobody spoke for a moment. Brennisk looked down at herself.
-
-"I've been looking for this rope since April," she said. "I looked everywhere. I had to tie up my coat so that it wouldn't get in the way."
-
-## In ink
-
-Brennisk wrote it into the book. *Ropes, by the maker: 19. Ropes, by the seals: 19.* Then she took the pen, and for the first time that week they heard it scratch.
-
-A boy ran to the town hall, and he came back with an envelope, signed for the mayor. Dallisk counted the money. Then she turned it over and counted the backs.
-
-"What are you going to do with it?" asked Oliver.
-
-"Buy hemp," said Dallisk. "I've been wanting to try something for years. A rope without any ends." She thought about it, and one could see that she found the idea a little shocking. "Don't tell anybody. I have a name in this town."
-
-When they left, she gave them a short rope for the night watch. "Tell him that it's for the wardrobe," she said. "He gets dressed twelve times a night, poor soul, and he says that he has run out of clothes."
-
-"Dressed twelve times?" said Alice. "What for?"
-
-"So that we can sleep," said Dallisk.
+At noon there was a knock at the door. It was only the rain, which had come to see if the roof was tight. The soup was on the other side of the yard, and beside the door hung three coats, with four hats above them. "Three and four," said Oliver, who had learnt a lot about adding that morning. "So there are seven ways to dress for the rain." Are there?
 
 ## The mathematical secret
 
-If a thing is in $A$ or in $B$ and never in both, then you may count $A$, count $B$ and add. This is the **sum rule**:
+> **Definition.** The **union** $A\cup B$ has all elements that are in $A$ or in $B$ or in both. The **intersection** $A\cap B$ has the elements that are in both. Two sets are **disjoint** if $A\cap B=\varnothing$.
+>
+> **Sum rule.** If $A$ and $B$ are finite and disjoint, then $|A\cup B|=|A|+|B|$.
+>
+> If no two of the finite sets $A_1,A_2,\dots,A_k$ have an element in common, then the number of elements in all of them together is $|A_1|+|A_2|+\dots+|A_k|$.
+>
+> **Rest.** If all elements of $A$ are in the finite set $S$, then the number of elements of $S$ that are not in $A$ is $|S|-|A|$.
+>
+> **If the two sets overlap:** $|A\cup B|=|A|+|B|-|A\cap B|$.
 
-$$|A \cup B| = |A| + |B|, \quad \text{if } A \text{ and } B \text{ have no element in common}.$$
+How to read the signs: $A\cup B$ is read "$A$ union $B$", and $\cup$ means "or". $A\cap B$ is read "$A$ intersection $B$", and $\cap$ means "and". $\varnothing$ is the empty set, and $|A|$ is the number of elements of $A$. The small numbers in $A_1$, $A_2$ and so on only give each set a name. The last formula comes from the sum rule. The elements that are only in $A$, only in $B$ and in both are three disjoint groups, and $|A|+|B|$ counts the third group twice. In probability the word **or** has the same meaning: "one or the other or both".
 
-The sign $A \cup B$ stands for everything that is in $A$ or in $B$. The rule is true because of the pairing from yesterday. The things in $A$ get the numbers $1$ to $m$, and the things in $B$ go on with $m + 1$, up to $m + n$. No number is given twice, and nothing in $A$ or $B$ is left without one. In the same way you may add three cases, or a hundred, if no two of them share anything.
+## Alice's notebook
 
-So the rule asks two questions before it lets you add.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Sum rule | Alice's tickets begin after Oliver's | Add groups that share nothing |
+| Counted twice | The rope that pulled back | Take away what both groups have |
+| Count by cases | One shelf for each size of square | Turn a hard count into easy ones |
+| The forgotten case | Squares that stand on a corner | Ask if the cases are complete |
+| Rest | The dry pulleys | Count the other part and take it away |
 
-1. **Is something in two cases?** Then you count it twice. The left shelf and the right shelf had three ropes in common, and the sum was three too large.
-2. **Is something in no case?** Then you do not count it at all. The belt was on no shelf, and so the sum was one too small.
+## Think about it
 
-Together, $21 - 3 + 1 = 19$. The worst list is one with both mistakes of the same size. Its number is right, and everything else about it is wrong.
+1. How many of the numbers from $1$ to $999$ are written with one digit only, like $7$, $44$ or $222$?
+2. A window has only two rows of two panes. How many squares does Alice find, and how many does the glazier find?
+3. The bridge office has $30$ workers. $18$ of them own a hammer, $15$ own a saw, and $7$ own both. How many own neither?
 
-Oliver's way out was to look for a question that each thing answers exactly once. "Which shelf are you on?" is not such a question. "Where is your seal?" is.
-
-You can also turn the rule around. If you know the number of all things, and $B$ is a part of $A$, then the things that are not in $B$ are $|A| - |B|$. There were 19 ropes, and 18 lay on the shelves, so one had to be somewhere else. One can know that before one has found it.
-
-::: verse
-| Lay them on this side or lay them on that,
-| but none on the two, like a rope or a cat.
-| And when you have added, go back and look:
-| what lies on no side is not in your book.
-
-*Dallisk sings it while she walks backwards. Ropemakers walk backwards all day.*
+::: {.answers}
+**Answers.** 1. Sort them by their length. Each length gives $9$ numbers, one for each digit from $1$ to $9$, and no number has two lengths. So there are $9+9+9=27$. 2. Alice finds $4+1=5$. The glazier has $9$ nails and finds one more, with its corners at the middles of the four sides, so he has $6$. 3. The sum $18+15=33$ counts the seven with both tools twice. So $33-7=26$ own at least one tool, and $30-26=4$ own neither.
 :::
 
-## Try it at home: the kitchen table
+## History notes
 
-Put twelve things from the kitchen on a table and give two people a slip of paper each. One counts the things that are made of metal, and the other counts the things that have a handle. Add the two numbers. Is it twelve? Find the things that were counted twice, and then find those that nobody has counted.
-
-Now look for two questions that work. Each thing must say yes to exactly one of them. It is easy to cheat with "metal" and "not metal". Try to find a pair where the second question does not contain the word "not".
-
-::: {.play #store-window}
-![](figs/play-still.svg)
-
-**The window of the rope store.** It has nine panes. How many squares can you find in it? Touch two corners of the window. They are the ends of one side, and the square is drawn for you. Press "That is all" when you have them all. *On paper: draw sixteen dots in four rows of four. Two players take turns, and each one draws a square whose four corners are dots. Whoever finds no new square has lost. Then sort the squares into cases and add.*
-:::
-
-## Puzzles
-
-1. How many of the numbers from 1 to 100 have a 7 in them? There are ten with a 7 at the end and ten with a 7 in front. Why is the answer not twenty? And how many have no 7?
-2. Twenty people work at the harbour. Twelve can sail, nine can swim, and four can do neither. How many can do both?
-3. A window has four rows of four panes. How many squares with upright sides are in it? What are your cases, and how do you know that none of them overlap?
-
-::: answers
-**1.** The number 77 has a 7 in both places, so it was counted twice. There are 10 + 10 − 1 = 19 such numbers, and 100 − 19 = 81 have no 7. **2.** At least one of the two can be done by 20 − 4 = 16 people. But 12 + 9 = 21, and so 21 − 16 = 5 people were counted twice. They can sail and swim. **3.** Take the length of the side as the case: 16 squares of side 1, 9 of side 2, 4 of side 3 and 1 of side 4, together 30. No square has two different side lengths, and each one has some side length.
-:::
-
-## Where the story is not quite true
-
-It was lucky that all three long ropes lay on two shelves and none of them on three. With three shelves, "take away what was counted twice" is not enough, because then you take away too much. How to repair that is the business of Chapter 5, when the letters of the town are lying on the floor.
-
-And a seal at one end is not a proof. Somebody could cut a rope in two, and then there would be a rope without a seal. Dallisk says that nobody in the town would dare.
-
-## On the landing
-
-The rope store has a window with nine panes, three by three. In the evening one sees it from the landing, because Brennisk works late.
-
-"Nine squares," said Oliver, who was lying on his back.
-
-"Fourteen," said Alice. "You've forgotten those that are made of four panes. There are four of them. And the whole window is a square too. Nine and four and one."
-
-"No square has two sizes," said Oliver. "So you're allowed to add." He thought it over and gave her a walnut for it.
-
-"I have twenty," said Professor Abel.
-
-They looked at him. He was looking at the window with his head on one side, like a hen.
-
-Neither of them asked. It was only later, on the way to bed, that Alice stopped on the stairs, went back to the landing and put her head on one side too.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Somebody was wrong · The snail with 113 names**
-
-The rough periwinkle is a sea snail with a proper Latin name, *Littorina saxatilis*. A young scientist gave it this name in 1792. But the snail lives in many places and comes in many colours. So one person after another found a snail that looked new, and named it too. In all, the same species was described and named 113 times. It is not alone. In 2015 the people who keep the World Register of Marine Species had gone through almost 419,000 names of sea creatures. They found that 190,400 of them, nearly half, were second names of a species that already had one.
-
-*Source: World Register of Marine Species, press release of 12 March 2015.*
-:::
-
-::: card
-**It really happened · The census that was almost right**
-
-In 2020 the United States counted all the people who live there. Then the counters checked their own work with a second, smaller count. About 18.8 million people had been missed. But about 18 million entries were also wrong. Some of them were guesses for houses where nobody had answered, and some were people who had been counted twice, for example students who were on the list of their college and on the list of their parents. The two mistakes almost hid each other. The total was too small by only 782,000 people, about one in four hundred. For a town whose people were forgotten, this is no comfort.
+**People with two homes.** In a census a country tries to count each person once. A report on the 2020 census of the United States explains how this can fail. Too many people of $50$ years and older were counted, and the report says that some older adults may have been counted twice, because they had more than one home, such as a holiday house, and were counted in both places. Students could be counted both in their college rooms and at home. Other people were missed. So the same census can have people who are counted twice and people who are not counted at all, and in the total the two mistakes partly hide each other.
 
 *Source: Population Reference Bureau, "How Accurate Was the 2020 Census, and Why Should You Care?"*
-:::
-
-::: links
-**Next tale:** 1.3, *Three Coats and Four Hats*, where somebody gets dressed twelve times a night.
-
-**Look back:** 1.1, *Seven Lamps on Eight Hooks*. There each thing got exactly one number. Here each thing must get exactly one case.
-
-**A postcard from the station P1** (Probability): *"Dear Alice, the chance of rain is one half in the morning and one half in the afternoon. We added, and it was certain. We have sold four hundred umbrellas. It is a lovely day. Edmund & Sons, Kingdom of Chance."*
-
-**In the Math3 Handbook:** D1, section 1.2, theorem `thm:sum-rule`, corollary `cor:cnt-complement` and the pitfalls `pit:cnt-overlap` and `pit:cnt-missing-case`.
-:::

@@ -1,230 +1,157 @@
 ---
 title: Cuốn album luôn thiếu một con tem
+form: 2
+quote: "Bộ sưu tập của tôi đủ cả rồi. Chỉ có cuốn album là hơi mỏng."
+by: "Bà trưởng bưu điện, trước bữa sáng"
 ---
 
-::: sofar
-**Chuyện đã qua.** Cổng thứ chín là một khe thư trên tường nhà bưu điện. Nó chỉ mở cho lá thư ai cũng được đọc mà chỉ một người hiểu, và chuyến thư cuối đi cổng mười là thứ Bảy. Thứ Hai, nến mùa đông đã lên đường, mỗi nhà trong vương quốc một bưu kiện. Sáng thứ Ba, có một bưu kiện quay về.
+Bà trưởng bưu điện không nói "tôi có nhiều tem". Bà nói "tôi có đủ cả", và câu ấy làm Oliver trằn trọc từ tối thứ Hai. Đủ tất cả các số nguyên tố ư? Làm sao người ta biết được một điều như thế?
+
+Sáng thứ Ba, bà giảng cho hai bạn nghe tem dùng để làm gì. Ngày xưa mỗi căn nhà trong vương quốc có một con tem riêng, cho đến hôm cái ngăn kéo đựng tem gãy sập vì nặng. Từ đó người ta chỉ in tem mang số nguyên tố, và lệ là: nhân tất cả các số trên tem của một lá thư với nhau thì được số nhà. Thư gửi nhà số 12 dán các tem 2, 2 và 3. Thư gửi nhà số 35 dán tem 5 và tem 7. Còn bưu điện là nhà số 1, thư của chính bưu điện thì khỏi dán tem.
+
+![Hình 1. Nhân các số trên tem của một lá thư thì được số nhà.](figs/01-vi.svg)
+
+Cách này dùng được cho mọi nhà từ số 2 trở đi, vì số tự nhiên nào từ 2 trở lên cũng là số nguyên tố hoặc tách được thành tích các số nguyên tố (Chương 7). Vậy nếu trong ngăn kéo có đủ mọi số nguyên tố thì gửi thư đến nhà nào cũng được. Cuốn album giữ mỗi loại tem một con, để làm mẫu cho thợ in.
+
+Cô bé Alice xin xem, nhưng bà trưởng bưu điện đặt tay lên bìa. Bà bảo hai bạn mà lật ra thì có khi sẽ thấy thiếu một con. Bà sẽ đặt in con tem ấy rồi dán vào. Đến thứ Tư hai bạn lại thấy thiếu một con khác, rồi thứ Năm lại thế, và rốt cuộc chỉ chứng tỏ rằng bà cẩu thả. Bà muốn biết chuyện khác cơ. Có cuốn album nào đủ được không?
+
+## Một cuốn album nhỏ
+
+Thế là cuốn album vẫn đóng, và hai bạn phải nghĩ về các cuốn album thay vì ngó vào một cuốn. Hãy lấy một cuốn mỏng chỉ có ba con tem 2, 3 và 5. Có nhà nào mà ta không gửi thư đến được bằng ba loại tem ấy, dù mỗi loại được dán bao nhiêu con tùy ý?
+
+Có chứ, nhà số 7. Nhưng số 7 là do nhìn mà thấy. Alice muốn một cách tìm dùng được cho cả album dày. Cô nhân ba con tem với nhau, được 30. Số 30 chia hết cho cả ba. Rồi cô đi thêm một nhà nữa.
+
+| Tem | Chia 30 | Chia 31 thì dư |
+|---:|---|---:|
+| 2 | vừa hết, được 15 | 1 |
+| 3 | vừa hết, được 10 | 1 |
+| 5 | vừa hết, được 6 | 1 |
+
+Không thể khác được. Sau 30, bội tiếp theo của 2 là 32, của 3 là 33, của 5 là 35. Nhà số 31 đứng trước cả ba. Đã không chia hết cho con tem nào trong album thì 31 không thể là tích của những con tem ấy, dù ta dán ba con hay ba trăm con.
+
+![Hình 2. Đến 30, cả ba hàng bước chân cùng đặt vào một căn nhà. Sang nhà kế tiếp thì chưa hàng nào tới.](figs/02-vi.svg)
+
+Nhưng thư gửi nhà số 31 vẫn phải có tem, vì số nào từ 2 trở lên cũng là tích của các số nguyên tố. (Bưu điện gọi các số nguyên tố ấy là công thức của con số, giống như công thức nấu ăn: công thức của 12 là 2, 2, 3. Đừng nhầm với công thức trong sách toán.) Vậy album thiếu một số nguyên tố. Ở đây con tem thiếu chính là 31.
+
+## Oliver nhìn thấy một cỗ máy
+
+Oliver còn thấy nhiều hơn thế. Cứ nhân tất cả các số nguyên tố mình có rồi cộng 1 là được một số nguyên tố mới! Thế thì đây là một cỗ máy làm ra số nguyên tố, và cậu cho máy chạy.
+
+| Album | Tích | Cộng 1 | Số nguyên tố? |
+|---|---:|---:|---|
+| 2, 3 | 6 | 7 | phải |
+| 2, 3, 5 | 30 | 31 | phải |
+| 2, 3, 5, 7 | 210 | 211 | phải |
+| 2, 3, 5, 7, 11 | 2310 | 2311 | phải |
+
+Cậu mất cả một tiếng đồng hồ, vì muốn chắc về 2311 thì phải thử mọi số nguyên tố đến 47. Bốn lần đều phải. Cậu đã tính thuê đóng khung gỗ cho cỗ máy.
+
+Alice xin quay thêm một vòng. Album 2, 3, 5, 7, 11, 13 cho tích 30 030, cộng 1 là 30 031. Sáu con tem trong album thì khỏi thử, vì số nào chia cũng dư 1. Cô thử từ 17, rồi 19, rồi 23, và đến lần thứ mười một thì chia hết: $30\,031=59\cdot509$. Đó không phải số nguyên tố.
+
+![Hình 3. Nhà số 30 031 cần hai con tem, 59 và 509. Cả hai đều không có trong cuốn album sáu trang.](figs/03-vi.svg)
+
+Cỗ máy của Oliver hỏng rồi. Nhưng hãy nhìn hai con tem kia. Cả 59 lẫn 509 đều là số nguyên tố (với 509, ta thử các số nguyên tố đến 19, vì $23\cdot23=529$ đã quá lớn, và lần nào cũng dư), và cả hai đều không có trong album. Chúng không thể có trong album, vì những con tem trong album chia đều dư 1. Vậy lá thư vẫn làm xong việc của mình: dẫn ta đến những số nguyên tố mà album chưa có.
+
+Con tem còn thiếu cũng không nhất thiết lớn hơn những con đã có. Album chỉ có 2 và 7 cho ta $2\cdot7+1=15$, và nhà số 15 cần tem 3 và tem 5. Cả hai đều nằm giữa 2 và 7.
+
+## Lá thư gửi đến căn nhà chưa biết số
+
+Alice lấy một chiếc phong bì và viết, không hề nhìn vào album:
+
+"Kính gửi căn nhà có số bằng tích của tất cả các con tem trong album của bà, cộng thêm 1."
+
+Bà trưởng bưu điện đọc hai lượt. Rồi bà mang album ra sau quầy cho không ai thấy, gọt bút chì và bắt đầu nhân.
+
+Đến trưa thì mặt trước phong bì kín chữ. Bà lật mặt sau. Đến chiều, con số tràn qua mép phong bì, chạy dọc khăn trải bàn, bò sang rèm cửa, leo lên cổ tay áo của bà, và khi con số lên đến tường thì Oliver phải đứng giữ thang. Bà chỉ hé cho biết rằng nhân xong con tem thứ hai mươi lăm thì con số có 37 chữ số, và đó chưa phải con tem cuối.
+
+::: {.verse}
+**Địa chỉ trên phong bì**
+
+| Nhân từ sáng đến xế chiều,
+|     Phong bì kín chữ, bút liều viết thêm.
+| Chữ bò xuống cả chiếc rèm,
+|     Lên bàn, lên vách, lem nhem tay bà.
+|
+| Cuối cùng số một bước ra,
+|     Suýt quên, bé tí như là hạt kê.
+| Số con con thế mà ghê:
+|     Tem trong cuốn ấy đều chê không vừa.
 :::
 
-Nó nằm trên bàn của phòng tem. Ba người đứng quanh, và không ai chạm vào nó.
+![Hình 4. Album vẫn đóng mà thư vẫn viết được. Địa chỉ nói về cuốn album mà không cần biết bên trong có gì.](figs/04-vi.svg)
 
-"Nhà 30 031," cậu bé chân dài nói. "Trên này chẳng có con tem nào, nên cháu không để lại đó được. Quy định thế."
+Trong khi ấy Alice ngồi uống trà. Cô không cần đến con số. Album có những con tem nào cũng được: tích của chúng chia hết cho từng con. Căn nhà kế tiếp chỉ hơn tích ấy 1 đơn vị, nên chia cho con tem nào cũng dư 1. (Số 1 không phải số nguyên tố, nên với con tem nào thì dư 1 cũng là còn dư thật.) Số nhà ấy ít nhất là 2, nên là tích của các số nguyên tố. Trong các số nguyên tố này, không số nào có trong album.
 
-"Làm gì có nhà 30 031," người ngồi sau bàn nói. Chú tròn trịa, cẩn thận, tai gài một cái nhíp. Khi nói chú quay mặt sang bên để khỏi thở vào tem. "Có nhà 30 030. Nhà ấy là cuối cùng. Chuyện này thì tôi phải biết chứ."
+Bà trưởng bưu điện bảo cả vương quốc làm gì có căn nhà nào như thế. Có lẽ vậy. Nhưng con số thì có, mà câu hỏi là về con số.
 
-"Bây giờ đối diện có một nhà rồi," cậu bé nói. "Người ta mới xây. Có khói bay ra, có một bà cụ, và số nhà do bà tự sơn. Bà bảo sau 30 030 là 30 031, ai có ý khác thì đến nói với bà."
+Bà nhìn bức tường một lúc lâu. Rồi bà hỏi, nếu bà tìm ra con tem còn thiếu và dán vào thì sao.
 
-Chú kia lấy cái nhíp trên tai xuống, rồi lại gài lên.
+Thì lá thư lại dùng được lần nữa. Chữ trên phong bì vẫn thế, "tích của tất cả các con tem trong album của bà, cộng thêm 1", nhưng bây giờ những chữ ấy chỉ đến một căn nhà khác, xa hơn nhiều. Và căn nhà ấy cũng cần một con tem không có trong album. Cứ xem cuốn album mỏng thì rõ. Đầu tiên thiếu 31. Dán 31 vào, căn nhà tiếp theo là $30\cdot31+1=931=7\cdot7\cdot19$, và bây giờ thiếu 7, thiếu cả 19.
 
-Chú tên là Rixvane, và chú giữ tem.
+![Hình 5. Sau mỗi trang dán thêm, vẫn lá thư ấy lại đòi một con tem nữa.](figs/05-vi.svg)
 
-## Sáu con tem
+Điều này đúng cho mọi cuốn album có trang cuối. Trang cuối thì liên quan gì ở đây? Không có trang cuối thì phép nhân không bao giờ xong, và không có tích để mà cộng 1. Vậy lá thư chứng minh được chừng này, không hơn: ai viết ra hữu hạn số nguyên tố, dù ít hay nhiều, thì cũng đã bỏ sót một số. Vì thế người ta nói có **vô hạn** số nguyên tố. Nói thế có nghĩa là không danh sách hữu hạn nào là đầy đủ.
 
-"Bảy chấm ba," Oliver nói, vì có lần cậu đã dán tem suốt hai ngày. "Một con cá trích, một con ngỗng. Cộng lại là biết thư đi bao xa. Dễ mà."
+Nhiều người kể chứng minh này theo lối khác: giả sử danh sách đã đủ, rồi đi đến một mâu thuẫn. Như thế cũng được. Nhưng lá thư của Alice không cần giả sử như vậy. Cứ đưa ra một danh sách, đủ hay chưa cũng được, lá thư dẫn ta đến một số nguyên tố nằm ngoài danh sách. Chỉ có điều lá thư không nói ngay đó là số nào. Muốn biết, phải tách một số lớn thành thừa số, và đến truyện 9.7 ta sẽ mừng là việc ấy khó.
 
-"Đó là ở làng," chú Rixvane nói. "Đây là trụ sở chính. Ở đây chúng tôi nhân."
+## Con đường đã đi
 
-Chú kéo ngăn bàn ra. Thư gửi nhà 6 có một con tem hai và một con tem ba. Thư gửi nhà 12 có hai, hai và ba. Người đưa thư nhân những gì mình thấy, và thế là biết nhà nào. Không có con tem sáu, vì hai với ba đã làm thay nó rồi. Con tem nào mà những con khác làm thay được thì chú Rixvane không giữ. Chú chỉ có tem cho những số không chịu tách ra.
+![Hình 6. Điều gì dựa vào điều gì. Lá thư cần hai sự thật, và chỉ một trong hai nói về cuốn album.](figs/06-vi.svg)
 
-"Như mấy cái bao xám," Alice nói.
+::: {.verse}
+**Không có trang cuối**
 
-"Tôi không biết gì về bao bì," chú Rixvane nói. "Tôi có một cuốn album."
+| Nhân tem cả cuốn với nhau,
+|     Con nào cũng khớp, trước sau vẫn vừa.
+| Cộng thêm số một, thử chưa?
+|     Chia đâu cũng thấy còn thừa một đây.
+|
+| Ắt còn thiếu một con này,
+|     Dán vào, nhân lại, cuốn dày thiếu thêm.
+| Dẫu cho dán suốt ngày đêm,
+|     Vẫn còn thiếu một con tem ở ngoài.
+:::
 
-Chú đeo găng trắng rồi mới mở. Cuốn album to bằng cái khay trà, bìa da, và trong đó có sáu con tem. Hai, ba, năm, bảy, mười một và mười ba. Bên dưới chú viết hai chữ, nét đẹp nhất của chú, và chú còn đọc to lên.
-
-"Đủ bộ."
-
-"Sáu con thôi ạ?" Oliver hỏi. "Cho cả vương quốc?"
-
-"Nhà thì nhiều, nhưng bốn mươi năm nay tôi chưa gặp rắc rối gì," chú Rixvane nói. "Trưa nay bà Đọc Thứ Nhất mang sáp đến, và cuốn này được niêm phong. Bác thợ khắc đã gói đồ nghề rồi. Bác về ở với bà chị ngoài biển."
-
-Oliver lần ngón tay theo danh sách số nhà treo trên tường. Mười bốn, mười lăm, mười sáu. Mười tám. Cậu lần ngược lại. "Mười bảy đâu ạ?"
-
-"Chỗ ấy không ai ở," chú Rixvane nói.
-
-"Còn mười chín?"
-
-"Cũng không ai ở." Chú quay mặt sang bên. "Nghe nói đất ẩm."
-
-Alice cũng nhìn danh sách. Hai mươi, hai mươi mốt, hai mươi hai, hai mươi tư. Cô chưa nói gì, nhưng cô ghi lại một điều.
-
-"Và cuối cùng là nhà 30 030," chú Rixvane nói, và bây giờ chú hẳn vui lên. Chú lôi từ gầm bàn ra một phong bì lồng khung kính. "Lá thư trưng bày. Trên đó có đủ các con tem của tôi, mỗi con một lần. Hai nhân ba nhân năm nhân bảy nhân mười một nhân mười ba. Người ta xây ngôi nhà chỉ vì nó. Có một ông đại tá ở đấy. Ông nhận rất nhiều thư mà chẳng bao giờ đọc. Ông ngắm mặt trước."
-
-![Hình 1. Con phố cuối cùng. Trên thư gửi nhà 30 030, mỗi con tem trong album có mặt một lần. Trên thư gửi nhà đối diện thì chưa có con nào.](figs/1-doors.svg)
-
-"Vậy thì," Oliver nói, "ta dán mấy con cho nhà đối diện. Chỉ hơn có một thôi mà."
-
-Cậu bắt đầu với con hai. Không được, vì 30 031 là số lẻ. Chia cho ba thì dư một. Chia cho năm thì dư một. Đến bảy cậu phải viết ra giấy, và dư một. Với mười một cậu tính sai, rồi tính đúng, và dư một.
-
-"Mười ba cũng thế," Alice nói. Cô chẳng viết một phép tính nào.
-
-"Chị biết sao được. Chị đã tính đâu."
-
-"Chị không cần tính. Con mười ba làm gì trên lá thư trưng bày?"
-
-## Hơn tất cả đúng một
-
-Bạn thấy sao? Sáu con tem, và chia cho con nào cũng dư như nhau. Làm sao Alice biết trước khi Oliver tính? Và từ đó suy ra điều gì cho ngôi nhà của bà cụ?
-
-"Nó nằm trên đó," Oliver nói. "Nó chia hết 30 030. Con nào cũng thế. Chính chú ấy dán lên mà." Rồi cậu hiểu ra. "Vậy nhà tiếp theo mà mười ba chia hết thì cách đấy *mười ba* nhà! Với bảy thì cách bảy nhà. Với hai thì cách hai. Mà bà cụ chỉ cách có một nhà. Chẳng con nào chân ngắn đến thế!"
-
-"Chẳng con nào trong album," Alice nói.
-
-![Hình 2. Cũng chuyện ấy, với cuốn album ba con tem. Bước 2, bước 3 và bước 5 cùng gặp nhau ở 30, và không bước nào đặt chân lên 31.](figs/2-steps.svg)
-
-Chú Rixvane đã ngồi xuống. "Vậy tôi không gửi nến cho bà cụ được rồi," chú nói. "Tôi không có con tem nào cho bà ấy."
-
-"Có chứ ạ!" Oliver mừng đến nỗi nhảy lò cò. "Chính số nhà bà ấy là một con tem! Nó không tách ra! Chẳng con nào chia hết nó cả. Vậy 30 031 là số để làm tem, và đó là con chú còn thiếu. Hai, ba, năm, bảy, mười một, mười ba, và ba mươi nghìn không trăm ba mươi mốt!"
-
-Nghe hay đến nỗi chú Rixvane đứng ngay dậy. Chú gọi bác thợ khắc. Bác đến, mũ đội trên đầu, va li xách trong tay, thở dài và lấy ra mũi dao nhỏ nhất, vì khắc năm chữ số lên một con tem đâu phải chuyện đùa. Mười một giờ thì tem in xong. Nó màu tím. Chú Rixvane đặt nó vào album làm con thứ bảy, ở cuối, và ở đó trông nó hơi lạ, như con hươu cao cổ đứng cùng hàng với gà mái.
-
-"Đủ bộ," chú nói. Nhưng chú nói khẽ hơn lúc trước.
-
-Alice vẫn ngồi sát tường, dưới danh sách số nhà. "Oliver," cô nói, "làm sao em biết nó không tách ra?"
-
-"Em thử hết các con tem rồi. Chị thấy mà."
-
-"Hết các con tem *của chú ấy*. Em thử mười bảy chưa?"
-
-"Làm gì có mười bảy."
-
-"Làm gì có con *tem* mười bảy. Vì thế mới không ai ở đấy. Chưa bao giờ có tem, nên chẳng có thư, nên họ dọn đi. Cả mười chín, hai mươi ba, hai mươi chín cũng vậy. Đâu phải tại đất."
-
-Chú Rixvane nhìn danh sách như người ta nhìn cái tủ mà phía sau vừa có gì động đậy.
-
-Họ thử. Họ chia nhau các số, và cậu bé chân dài cũng tính cùng. Mười bảy thì dư chín. Mười chín dư mười một. Hai mươi ba, hai mươi chín, ba mươi mốt, chẳng số nào chia hết. Đồng hồ chỉ mười một rưỡi. Oliver bắt đầu cười trở lại. Ba mươi bảy, bốn mươi mốt, bốn mươi ba, bốn mươi bảy. Năm mươi ba dư ba mươi ba.
-
-"Năm mươi chín," cậu bé nói, rồi im một lúc. "Chia hết. Năm mươi chín nhân năm trăm linh chín."
-
-Oliver tính lại theo cậu ta, hai lần. Rồi cậu lấy con tem tím ra khỏi album. Bác thợ khắc kê nó xuống dưới cái chân bàn bị ngắn, và từ đó cái bàn không khập khiễng nữa.
-
-"Vậy là cháu sai," Oliver nói với bác thợ khắc. "Cháu xin lỗi."
-
-"Em sai ở *con tem*," Alice nói. "Nhưng em đúng ở chỗ còn thiếu một con. Thiếu những hai con kia. Năm mươi chín không có trong album, 509 cũng không. Mà chúng cũng không thể có trong đó. Chẳng con nào trong album chia hết số này. Nên con nào chia hết thì phải là con mới."
-
-"Thế nếu chẳng con nào chia hết thì sao?"
-
-"Thì chính số ấy là con mới. Lúc nào cũng có một con chia hết. Em tách nó ra, rồi tách các mẩu, các mẩu nhỏ dần, và đến một lúc chúng không tách được nữa. Đấy là tem của em."
-
-## Cuốn album tám con tem
-
-Con năm mươi chín in màu xanh lam, con 509 màu xanh lá. Cậu bé đội mũ, kẹp bưu kiện của bà cụ vào nách và chạy. Chú Rixvane dùng nhíp đặt hai con tem vào chỗ, viết, thấm mực, rồi nhắm mắt một lát.
-
-"Tám con tem," chú nói. "Giờ thì đủ bộ."
-
-Không ai đáp. Mười hai giờ kém năm, và trên cầu thang đã nghe tiếng ai đó cầm thỏi sáp đi lên.
-
-"Chú làm được một lá thư trưng bày mới đấy ạ," cuối cùng Alice nói.
-
-"Với cả tám con," chú Rixvane nói. "Ừ, hay đấy. Số ấy sẽ to lắm."
-
-"Còn đối diện thì sao ạ?" Alice hỏi.
-
-Người ta thấy được chú đi tới đó. Trong đầu, chú đi dọc một con phố dài, đến tận ngôi nhà cuối cùng, phong bì của nhà ấy có tám con tem. Rồi chú quay lại, nhìn sang bên kia đường.
-
-"Không," chú nói.
-
-"Ở đấy đâu nhất thiết phải có nhà ạ," Oliver nói, vì cậu muốn an ủi chú.
-
-"Nhưng ở đấy có một *số*," chú Rixvane nói. "Và có con nào đó chia hết nó. Mà con ấy không nằm trong tám con này." Chú đã tháo găng ra. "Rồi nếu tôi cho khắc cả con ấy, thì tôi có chín. Rồi tôi làm lá thư trưng bày."
-
-"Album dày bao nhiêu cũng thế thôi ạ," Alice nói. "Cuốn nào cũng làm vậy được."
-
-Giáo sư từ nãy vẫn đứng cạnh lò sưởi hơ lưng. "Hơn hai nghìn năm trước đã có người viết điều ấy ra," ông nói. "Ông ấy làm với ba con tem rồi dừng. Ông nghĩ với ba con là người ta thấy rồi." Ông nhìn con mèo, kẻ mang tên người ấy.
-
-Lúc đó bà Đọc Thứ Nhất mang sáp bước vào. Bà đang đeo cặp kính để đọc thư, và bà với lấy cuốn album. "Để ta xem nó kết thúc thế nào," bà Rulvenna nói, vì bao giờ bà cũng đọc trang cuối trước. Bà lật ngược cuốn album, mở từ phía sau.
-
-"Tôi xin lỗi," chú Rixvane nói. "Nó không có ạ."
-
-"Không có gì?"
-
-"Trang cuối."
-
-Bà cầm cuốn album lâu hơn mức cần thiết một chút. Rồi bà cất thỏi sáp vào túi, và bà không nói gì về chuyện nó kết thúc ra sao.
-
-![Hình 3. Con đường vòng. Từ album ra một số, từ số ấy ra một con tem mới, và có con tem mới thì có album mới.](figs/3-round.svg)
+Bà trưởng bưu điện gỡ tấm biển "Đủ cả" trên tủ tem xuống, đem treo vào hũ mứt. Rồi bà hơ một chiếc phong bì trên hơi nước của ấm trà để gỡ tem dùng lại, và các con tem lần lượt rơi vào chậu. Nhìn tem thì biết ngay số nhà. Nhưng nếu chỉ thấy số nhà, có chắc biết được trên thư đã dán những con tem nào không?
 
 ## Bí mật toán học
 
-**Có vô hạn số nguyên tố.** Từ ấy to tát quá, và Euclid không dùng nó. Ông nói một điều làm được bằng tay: với mỗi danh sách hữu hạn các số nguyên tố, có một số nguyên tố không nằm trong danh sách.
+> **Định lý.** Có vô hạn số nguyên tố. Nói cách khác: với mỗi danh sách hữu hạn các số nguyên tố $p_1,p_2,\ldots,p_k$, tồn tại một số nguyên tố không có trong danh sách.
+>
+> **Chứng minh.** Đặt $N=p_1\cdot p_2\cdots p_k+1$. Khi đó $N\ge2$, nên có một số nguyên tố $q$ chia hết $N$. Nếu $q$ có trong danh sách thì $q$ cũng chia hết tích $N-1$. Khi ấy $q$ chia hết hiệu $N-(N-1)=1$, mà không số nguyên tố nào chia hết 1. Vậy $q$ không có trong danh sách.
 
-*Vì sao.* Gọi danh sách là $p_1,p_2,\dots,p_k$. Lấy $$N=p_1\cdot p_2\cdots p_k+1.$$ Vì $N\ge2$ nên có một số nguyên tố $q$ chia hết $N$ (7.3). Nếu $q$ nằm trong danh sách thì nó cũng chia hết tích. Khi đó nó chia hết hiệu, mà hiệu là 1. Chẳng số nguyên tố nào làm được thế. Vậy $q$ là số mới.
+Chữ "nếu" trong chứng minh này không giả sử rằng danh sách đã đủ. Số nguyên tố $q$ đã được tìm ra rồi, ta chỉ hỏi số ấy có thể nằm ở đâu.
 
-Chứng minh này **không** nói rằng $N$ nguyên tố. Nó nói rằng số nguyên tố nào chia hết $N$ thì số ấy mới. Các số $2+1$, $2\cdot3+1$, $2\cdot3\cdot5+1$, rồi cả 211 và 2311 đều nguyên tố, nên Oliver nhầm cũng có bạn. Sau đó thì đến $$2\cdot3\cdot5\cdot7\cdot11\cdot13+1=30\,031=59\cdot509.$$
+Các số nhỏ viết ở chân, như trong $p_1$ và $p_2$, chỉ để đánh số các số nguyên tố của danh sách: số thứ nhất, số thứ nhì, cho đến số cuối cùng mang chỉ số $k$. Dấu ba chấm thay cho những số ở giữa. Danh sách cũng có thể trống. Khi ấy tích được coi là 1, và $N=2$ dẫn đến số nguyên tố 2.
 
-Nếu bạn muốn một số nguyên tố lớn hơn số $n$ nào đó, hãy lấy $n!+1$, trong đó $n!=1\cdot2\cdots n$. Chia cho mọi số từ 2 đến $n$ đều dư 1. Vậy số nguyên tố nào chia hết $n!+1$ thì lớn hơn $n$.
+Chứng minh dùng một sự thật của Chương 7: số tự nhiên nào từ 2 trở lên cũng có ước nguyên tố. Chứng minh không hề nói $N$ là số nguyên tố, và cũng không thể nói thế, vì $30\,031=59\cdot509$.
 
-Cũng $n!$ ấy làm được một dãy phố chẳng nhà nào cần tem mới. Số $n!+2$ chia hết cho 2, $n!+3$ chia hết cho 3, cứ thế đến $n!+n$. Đó là $n-1$ số liền nhau mà không có số nguyên tố nào. Nghĩa là số nguyên tố không bao giờ hết, nhưng từ số này sang số kế có khi phải đi xa bao nhiêu cũng có. Đến 100 có 25 số nguyên tố, đến 10 000 có 1 229.
+## Sổ tay của Alice
 
-::: {.play #house-opposite}
-![](figs/play-still.svg)
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Tích cộng 1 | Nhà số 31 ngay sau nhà số 30, và 2, 3, 5 đều chưa bước tới | Một số không chia hết cho số nguyên tố nào trong danh sách |
+| Mỗi danh sách, một số nguyên tố mới | Lá thư gửi cuốn album đóng kín | Không danh sách hữu hạn nào là đầy đủ |
+| Tích cộng 1 có thể là hợp số | Nhà số 30 031 cần tem 59 và tem 509 | Đừng khẳng định nhiều hơn điều đã chứng minh |
+| Số nguyên tố mới có thể nhỏ | Album 2, 7 thiếu 3 và 5 | "Mới" chỉ có nghĩa là "chưa có trong danh sách" |
+| Vô hạn | Cuốn album không có trang cuối | Một câu nói về mọi danh sách hữu hạn, và không phải là một con số |
 
-**Ngôi nhà đối diện.** Bạn chọn những con tem nào nằm trong album. Thư trưng bày dùng mỗi con một lần, và nhà đối diện hơn một. Lần nào cũng hãy đoán trước: số của nó có tách ra không? Rồi trang sẽ mở ra xem. Việc của bạn là tìm ba cuốn album *có* con tem hai mà số ấy tách ra. Trên giấy, hãy bắt đầu với album 2, 7.
+## Thử nghĩ xem
+
+1. Một cuốn album có các tem 2, 3 và 7. Lá thư của Alice đến nhà số mấy, và album thiếu con tem nào? Dán con tem ấy vào rồi viết lại. Bây giờ thiếu những con nào?
+2. Một cuốn album chỉ có tem 3 và tem 5. Số nhà mới là số chẵn. Điều đó có làm hỏng chứng minh không?
+3. Các số nguyên tố có thể cách nhau rất xa. Hãy chứng tỏ mà không cần tính nhiều rằng 122, 123, 124 và 125 đều là hợp số. Gợi ý: $120=1\cdot2\cdot3\cdot4\cdot5$. Làm cách ấy, có tìm được một trăm hợp số liền nhau không?
+
+::: {.answers}
+**Lời giải.** 1. $2\cdot3\cdot7+1=43$, và 43 là số nguyên tố. Album mới 2, 3, 7, 43 cho $1806+1=1807=13\cdot139$, nên thiếu 13 và 139. 2. Không. $3\cdot5+1=16$ cần tem 2, mà tem 2 không có trong album. 3. Số 120 chia hết cho cả 2, 3, 4 và 5. Vậy $120+2$ chia hết cho 2, $120+3$ chia hết cho 3, $120+4$ chia hết cho 4 và $120+5$ chia hết cho 5. Cũng thế, lấy tích của tất cả các số từ 1 đến 101. Cộng tích ấy lần lượt với 2, 3, 4, ..., 101 thì được một trăm hợp số liền nhau. Sau chúng thế nào cũng lại có số nguyên tố, vì số nguyên tố không bao giờ hết.
 :::
 
-## Câu đố
+## Ghi chú lịch sử
 
-1. Album chỉ có 3 và 5. Nhà đối diện mang số mấy, và bạn được con tem mới nào? Ở đây có gì khác với những cuốn album có con 2?
-2. Một người thợ xây muốn một dãy mười nhà liền nhau mà không nhà nào mang số nguyên tố. Hãy chỉ cho người ấy một chỗ. Không cần là chỗ đầu tiên.
-3. "Em lấy thư trưng bày rồi *trừ* một," Oliver nói. "Thế thì khỏi phải sang đường." Có phải lần nào cậu cũng tìm được con tem mới không? Hãy thử với 2, 3, 5 và với 2, 3, 5, 7. Với cuốn album nào thì hỏng?
+**Nhiều hơn mọi số lượng cho trước.** Chứng minh này nằm trong bộ sách "Cơ sở" của Euclid, quyển thứ chín, mệnh đề 20. Euclid không nói "vô hạn". Ông viết rằng các số nguyên tố nhiều hơn mọi số lượng số nguyên tố cho trước. Ai đưa cho ông một danh sách thì nhận lại một số nguyên tố không có trong đó. Trong chứng minh, danh sách gồm ba số nguyên tố, gọi là A, B và C. Ông lấy số nhỏ nhất chia hết cho cả ba rồi cộng thêm một đơn vị. Sau đó ông xét kỹ hai trường hợp: số mới là số nguyên tố, hoặc không phải, và khi ấy có một số nguyên tố khác A, B, C chia hết số mới.
 
-::: answers
-**1.** $3\cdot5+1=16$, và chỉ có 2 chia hết nó. Không có con 2 thì mọi con tem đều lẻ. Khi ấy tích là số lẻ, số đối diện là số chẵn, nên con 2 lần nào cũng hiện ra. **2.** Chẳng hạn các số từ $11!+2$ đến $11!+11$. Có mười số, chia hết lần lượt cho 2, 3, cứ thế đến 11. Sớm hơn nhiều thì có các nhà từ 114 đến 126, và thế là hơn mười. **3.** Có, vì lại lệch một, chỉ là từ phía bên kia. $30-1=29$ nguyên tố, còn $210-1=209=11\cdot19$. Hỏng với cuốn album chỉ có con 2. Ở đó $2-1=1$, và chẳng con nào chia hết 1.
-:::
+*Nguồn: Euclid, "Elements", quyển IX, mệnh đề 20, bản của D. E. Joyce, Đại học Clark.*
 
-## Chỗ câu chuyện nói chưa thật
-
-Chẳng bưu điện nào đem nhân tem với nhau, và nếu thế thì người đưa thư khổ lắm. Với lại, chẳng ai đi tìm số nguyên tố kế tiếp bằng cách này. Số nhà đối diện to ra nhanh quá. Với tám con tem nó đã có chín chữ số. Con đường vòng không giỏi tìm số nguyên tố, nhưng nó cho ta biết rằng chúng không bao giờ cạn. Và người ta không dọn nhà vì chẳng có thư. Có người còn dọn đi để được như thế.
-
-## Trên bến tàu
-
-Chú Rixvane viết bản chỉ dẫn mới cho phòng tem và treo lên phía trên bàn. Bác thợ khắc đọc xong thì dỡ va li ra, và viết cho bà chị rằng chị đến đây thì hơn.
-
-::: verse
-| Tem bao nhiêu cũng nhân vào,
-| thêm cho đúng một, con nào chia xong
-| thì là con mới, đừng mong
-| có trong sổ cũ: in hồng, dán vào.
-:::
-
-Buổi tối họ giúp phết hồ. Oliver lật một tờ tem hai, và ở lưng con cuối cùng có cái gì đó màu trắng, nhỏ đến nỗi cậu tưởng là bụi.
-
-"Phấn đấy," Alice nói.
-
-Cô mượn cặp kính bà Rulvenna đeo trên trán. *Chia cho hai*, trên đó viết. *Rồi q nhân q bằng hai lần r nhân r.*
-
-"Của ai thế ạ?" Oliver hỏi. "Mà q là cái gì?"
-
-Không ai biết. Alice chép nó vào sổ, dưới những dòng trước. Giáo sư nhìn dòng chữ rất lâu, không nói gì, rồi ông hỏi còn trà không.
-
-"Con tem ấy vẫn dán được," chú Rixvane nói. "Mặt trước đâu có sao."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Lời của chính họ · Ba chữ cái là đủ**
-
-Trong bộ *Cơ sở* của Euclid, định lý này là mệnh đề 20 của Quyển IX. Theo bản tiếng Anh của T. L. Heath thì nó nói: các số nguyên tố nhiều hơn bất kỳ lượng số nguyên tố nào được cho trước. Vậy Euclid không nói "vô hạn". Để chứng minh, ông lấy ba số nguyên tố và gọi là A, B và C. Ông lấy số nhỏ nhất mà cả ba cùng đo được, rồi thêm một đơn vị. Sau đó ông viết: "Khi ấy EF hoặc nguyên tố, hoặc không." Ông xét cả hai trường hợp, cái Oliver đã thấy và cái có con năm mươi chín.
-
-*Nguồn: Euclid, "Elements", Quyển IX, mệnh đề 20, bản dịch của T. L. Heath.*
-:::
-
-::: card
-**Đang làm việc hôm nay · Số lớn nhất cho đến giờ**
-
-Ngày 12 tháng 10 năm 2024, một máy tính tìm ra rằng $2^{136\,279\,841}-1$ là số nguyên tố. Số ấy có 41 024 320 chữ số. Người tìm ra là Luke Durant ở San Jose, California, một người tham gia dự án Great Internet Mersenne Prime Search. Trong dự án này, các tình nguyện viên cho máy tính của mình đi tìm số nguyên tố dạng $2^p-1$. Thông báo gọi nó là số nguyên tố lớn nhất từng biết, và nó là số thứ 52 được biết có dạng ấy. Chứng minh của Euclid nói rằng còn có số lớn hơn. Nó không nói ở đâu.
+**Một con tem rất lớn.** Không ai làm xong được cuốn album, nhưng vẫn có người đi tìm những trang thật lớn. Tháng 10 năm 2024, người ta công bố số nguyên tố lớn nhất được biết đến khi ấy. Hãy nhân 136 279 841 thừa số 2 với nhau rồi bớt đi 1. Kết quả có 41 024 320 chữ số. Luke Durant ở San Jose, California, tìm ra số ấy nhờ các bộ xử lý đồ họa của máy tính, trong một dự án có nhiều người tình nguyện cùng tìm kiếm. Theo chứng minh trong truyện này, vẫn còn số nguyên tố lớn hơn.
 
 *Nguồn: Great Internet Mersenne Prime Search, thông cáo ngày 21 tháng 10 năm 2024, mersenne.org.*
-:::
-
-::: links
-**Truyện sau:** 9.3, *Mỗi số một công thức*. Có người mở thư bằng hơi nước, và thế là tem nằm chung cả trong một cái bát.
-
-**Quay lại:** 7.3, *Con tem bốn xu và con tem năm xu*. Ở đó người ta cộng tem, và câu đố thứ ba cho biết vì sao số nào cũng làm từ số nguyên tố.
-
-**Bưu thiếp từ ga F5** (Tính toán được): *"Gửi Oliver, chúng tôi in được danh sách mọi chương trình sẽ có ngày dừng. Chỉ là in mãi không xong. Danh sách những chương trình không bao giờ dừng thì chúng tôi chịu, không in nổi. Edmund & Sons, chi nhánh Danh Sách."*
-
-**Trong Math3 Handbook:** F1, mục 9.2, định lý `thm:infinitely-many-primes`, ví dụ `ex:pc-factorial-plus-one`, mệnh đề `prop:pc-prime-gaps` và lời cảnh báo `pit:pc-euclid-number-prime`.
-:::

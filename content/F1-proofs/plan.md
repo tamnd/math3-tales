@@ -178,7 +178,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 10.6 | The Club That Has No Room | Câu lạc bộ không có phòng | One room for each club of guests? There is a club that no room can have |
 | 10.7 | The Gate with Two Keyholes | Cánh cổng có hai lỗ khóa | Each side fits into a part of the other. The silver key turns in both locks, and the two sides fit exactly |
 | 10.8 | The Question the Hotel Cannot Answer | Câu hỏi khách sạn không trả lời được | Is there a size between the rooms and the drums? The rules of the house do not say, and this has been proved |
-| 10.9 | The Clerk and the Endless List | Người thư ký và danh sách không cuối | A list without an end fits on half a page, if one writes the rule |
+| 10.9 | The Clerk and the Endless List | Người thư ký và danh sách vô tận | A list without an end fits on half a page, if one writes the rule |
 
 ### Chapter 11: The City Built from Nothing | Thành phố dựng từ con số không
 
