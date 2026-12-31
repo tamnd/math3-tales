@@ -55,7 +55,7 @@ def hundred(t, num):
         yy = y + (k + .5) * d
         s.line(x, yy, x + v * u, yy, GLOW if k % 2 else '#e3b52e', 2.2)
         s.dot(x, yy, INK if v == 0 else '#e3b52e', 1.6)
-    for (a, b), words in zip(((0, 20), (20, 70), (70, 100)), t['kinds']):
+    for (a, b), words in zip(((0, 20), (20, 70), (70, 100)), t['kinds'], strict=False):
         s.line(x + 10 * u + 12, y + a * d + 3, x + 10 * u + 12, y + b * d - 3, INK, 1.5)
         s.text(x + 10 * u + 20, y + (a + b) / 2 * d + 5, words, at='start', size=15)
     s.text(x + 10 * u, y + 100 * d + 26, t['hours'], at='end', size=15)

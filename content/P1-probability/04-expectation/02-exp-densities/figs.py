@@ -1,7 +1,7 @@
 """The seven pictures of P1 4.2, drawn from the wedge and the lamp in sums.py."""
-from math import atan, cos, exp, log, log10, pi, radians, sin
+from math import cos, exp, log, log10, radians, sin
 
-from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
 from sums import CROSSINGS, HALF, MEAN, delay, low, running, spot, thick
 
 WOOD, DARK, SKIN = '#d9b382', '#8a5a2b', '#f0c9a4'
@@ -48,7 +48,7 @@ def finger(s, x, y):
 
 def log_and_wedge(t, num):
     s = Sheet(700, 330)
-    p = s.plane(80, 280, 9.3, (0, 60), (0, 1), grid=False, step=10, unit_y=1, numbers=False)
+    s.plane(80, 280, 9.3, (0, 60), (0, 1), grid=False, step=10, unit_y=1, numbers=False)
     v = 7000
     for k, c in enumerate(CROSSINGS):
         h = c / 360 * v
@@ -130,7 +130,7 @@ def boards(t, num):
 
 def lamp(t, num):
     s = Sheet(700, 280)
-    x0, y0, u = 350, 240, 76
+    x0, y0 = 350, 240
     s.rect(14, 44, 672, 15, '#cfc6b4', INK, 1.5)
     for a in range(-75, 76, 15):
         r = radians(a)

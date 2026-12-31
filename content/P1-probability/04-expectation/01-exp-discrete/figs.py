@@ -1,8 +1,8 @@
 """The six pictures of P1 4.1, drawn from the tables in sums.py."""
 from math import cos, radians, sin
 
-from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-from sums import BIG, BOOK, GRAND, MEAN, first_head, hiccups
+from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
+from sums import BIG, BOOK, MEAN, first_head, hiccups
 
 BRASS, SKIN = '#c9a24a', '#f0c9a4'
 TEXT = {

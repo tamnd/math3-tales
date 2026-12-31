@@ -40,7 +40,7 @@ if __name__ == '__main__':
     assert all(MEAN - clock(F(1, 3 ** n)) == F(1, 4) / 3 ** n for n in range(8))
     # the clock with a top mark: at stage n it shows eighths, ... and at most n hours
     stages = [clock(F(1, 2 ** n), n) for n in range(1, 13)]
-    assert all(a <= b for a, b in zip(stages, stages[1:])) and stages[-1] == MEAN - F(1, 4) / 2 ** 12
+    assert all(a <= b for a, b in zip(stages, stages[1:], strict=False)) and stages[-1] == MEAN - F(1, 4) / 2 ** 12
     # one lamp of 1.7 hours through the stages
     assert [min(F(n), F(int(F(17, 10) * 2 ** n), 2 ** n)) for n in range(1, 5)] == [1, F(3, 2), F(13, 8), F(27, 16)]
     # the bet against five hours: gains and losses

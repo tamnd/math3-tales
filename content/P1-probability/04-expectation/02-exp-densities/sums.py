@@ -7,37 +7,30 @@ CROSSINGS = [11, 9, 7, 5, 3, 1]              # 36 crossings, by the delay in pie
 MEAN = 20
 HALF = 60 * (1 - 1 / sqrt(2))                # half of the wood lies on each side of this mark
 
-
 def thick(x):
     """The thickness of the wedge at x minutes, for each minute."""
     return F(60 - x) / 1800
 
-
 def wood(a, b):
     """The chance of a delay between a and b: the area of a slanted piece."""
     return (thick(a) + thick(b)) / 2 * (b - a)
-
 
 def low(h):
     """The mean if each delay is rounded down to a multiple of h minutes."""
     n = int(60 / F(h))
     return sum(k * F(h) * wood(k * F(h), (k + 1) * F(h)) for k in range(n))
 
-
 def pull(a, b):
     """The pull of the stretch from a to b of the wall, a and b >= 0: the integral of x / (pi (1 + x^2))."""
     return log((1 + b * b) / (1 + a * a)) / (2 * pi)
-
 
 def beyond(b):
     """The chance that the spot is farther to the right than b."""
     return .5 - atan(b) / pi
 
-
 def cut(left, right):
     """The balance point times the weight of the board when it is sawn off at -left and at right."""
     return pull(0, right) - pull(0, left)
-
 
 def running(draw, n, seed):
     """The running means of n draws with a fixed start of the generator."""
@@ -47,15 +40,12 @@ def running(draw, n, seed):
         out.append(s / k)
     return out
 
-
 def delay(rng): return 60 * (1 - sqrt(1 - rng.random()))
 def spot(rng): return tan(pi * (rng.random() - .5))
-
 
 def integral(g, a, b, n=20_000):
     h = (b - a) / n
     return h * sum(g(a + (k + .5) * h) for k in range(n))
-
 
 if __name__ == '__main__':
     assert sum(CROSSINGS) == 36 and [F(k, 36) for k in CROSSINGS] == [wood(10 * k, 10 * k + 10) for k in range(6)] and wood(0, 60) == 1
@@ -82,8 +72,10 @@ if __name__ == '__main__':
     a = running(delay, 10_000, 7)
     b = running(spot, 10_000, 7)
     assert abs(a[-1] - 20) < .5
-    print('last running means', round(a[-1], 2), round(b[-1], 2), 'largest jumps of the lamp', round(max(abs(q - p) for p, q in zip(b[99:], b[100:])), 2))
+    jump = max(abs(q - p) for p, q in zip(b[99:], b[100:], strict=False))
+    print('last running means', round(a[-1], 2), round(b[-1], 2), 'largest jumps of the lamp', round(jump, 2))
     # think about it
     assert abs(integral(lambda x: x * x / 1800, 0, 60) - 40) < 1e-6
-    assert abs(integral(lambda x: x * 2 / x ** 3, 1, 1000, 400_000) - 2 * (1 - 1 / 1000)) < 1e-3 and abs(integral(lambda x: 1 / x, 1, 1000, 400_000) - log(1000)) < 1e-3
+    assert abs(integral(lambda x: x * 2 / x ** 3, 1, 1000, 400_000) - 2 * (1 - 1 / 1000)) < 1e-3
+    assert abs(integral(lambda x: 1 / x, 1, 1000, 400_000) - log(1000)) < 1e-3
     print('ok')
