@@ -1,36 +1,57 @@
-"""The numbers of D1 4.2: a hundred pigeons, nine holes, one plank, and the round table."""
+"""The numbers of D1 4.2: a hundred pigeons in nine holes, averages, and ten bags in a ring."""
 from itertools import permutations, product
 from math import ceil
 
-COUNT = (9, 14, 11, 12, 8, 15, 10, 11, 10)
-assert sum(COUNT) == 100 and len(COUNT) == 9 and max(COUNT) == 15 == COUNT[5] and sum(c > 11 for c in COUNT) == 3
-assert ceil(100/9) == 12 and ceil(99/9) == 11 and ceil(10/9) == 2 and 9*11 == 99 and 100 == 9*11+1
-
-# Seven pigeons move, and then the one plank is enough.
-MOVED = (11, 11, 11, 11, 11, 12, 11, 11, 11)
-step = [b-a for a, b in zip(COUNT, MOVED, strict=True)]
-assert step == [2, -3, 0, -1, 3, -3, 1, 0, 1] and sum(d for d in step if d > 0) == 7 and sum(MOVED) == 100 == 8*11+12
-
-# The general form, tried in full for small numbers.
-for n in range(1, 5):
-    for N in range(1, 7):
-        fullest = [max(w.count(b) for b in range(n)) for w in product(range(n), repeat=N)]
-        assert min(fullest) == ceil(N/n) == -(-N//n)
-
-# Twenty peas in six hollows: at least four somewhere, at most three somewhere. The poorest fullest hollow has 4, and then two or more have it.
-assert ceil(20/6) == 4 and 20//6 == 3 and [k for k in range(7) if 4*k+3*(6-k) == 20] == [2]
-
-# Puzzles.
-assert ceil(100/12) == 9 and 12*9+1 == 109 and sum(c*c for c in COUNT) == 1152
-
-# The round table: ten sums, together three times 55. Nobody gets under 18, because without the 1 there are three groups of three.
-assert 3*sum(range(1, 11)) == 165 and ceil(16.5) == 17 and (55-1)/3 == 18
+M, N = 100, 9
+EVEN = [12] + [11] * 8
+NIGHT = [14, 12, 9, 13, 12, 12, 13, 8, 7]
+ALONE = [0, 0, 0, 100, 0, 0, 0, 0, 0]
+ONE_LOW = [12] * 8 + [4]
+CASES = [(10, 3), (10, 9), (99, 9), (100, 9), (100, 12)]
+RING = [10, 1, 4, 9, 5, 3, 7, 8, 2, 6]
+PARCELS = [2.5, 4.0, 3.1]
 
 
-def sums(q):
-    return [q[i]+q[(i+1) % 10]+q[(i+2) % 10] for i in range(10)]
+def threes(ring):
+    return [ring[i] + ring[(i + 1) % len(ring)] + ring[(i + 2) % len(ring)] for i in range(len(ring))]
 
 
-assert max(sums((10, 1, 4, 9, 5, 3, 7, 8, 2, 6))) == 18 and max(sums(tuple(range(1, 11)))) == 27
+def above(row):
+    return sum(x * len(row) > sum(row) for x in row)
+
+
+def best_ring(limit):
+    """Is there an order of the bags 1 to 10 in which no three neighbours weigh more than limit?"""
+    def grow(ring, left):
+        if len(ring) >= 3 and sum(ring[-3:]) > limit:
+            return False
+        if not left:
+            return max(threes(ring)) <= limit
+        return any(grow([*ring, x], left - {x}) for x in left)
+    return grow([10], frozenset(range(1, 10)))
+
+
 if __name__ == '__main__':
-    print(min(max(sums((1, *p))) for p in permutations(range(2, 11))))  # 18
+    assert 9 * 11 == 99 and M == 11 * N + 1 and round(M / N, 2) == 11.11
+    assert [ceil(m / n) for m, n in CASES] == [4, 2, 11, 12, 9]
+    assert [round(m / n, 2) for m, n in CASES] == [3.33, 1.11, 11, 11.11, 8.33]
+    assert all(sum(r) == 100 and len(r) == 9 for r in (EVEN, NIGHT, ALONE, ONE_LOW))
+    assert max(EVEN) == 12 and max(NIGHT) == 14
+    assert [above(r) for r in (EVEN, NIGHT, ALONE, ONE_LOW)] == [1, 6, 1, 8]
+    assert sum(max(0, x - 12) for x in NIGHT) == 4 and [k + 1 for k, x in enumerate(NIGHT) if x > 12] == [1, 4, 7]
+    # the rule on small walls, all ways: m pigeons in n holes, and the promise is reached by some way
+    for n in range(1, 5):
+        for m in range(1, 7):
+            most = [max(w.count(h) for h in range(n)) for w in product(range(n), repeat=m)]
+            assert min(most) == ceil(m / n)
+    assert abs(sum(PARCELS) / 3 - 3.2) < 1e-9 and max(PARCELS) >= 3.2 and min(PARCELS) <= 3.2
+    # the ring
+    assert sorted(RING) == list(range(1, 11)) and sum(RING) == 55 and sum(threes(RING)) == 165
+    assert threes(RING) == [15, 14, 18, 17, 15, 18, 17, 16, 18, 17] and max(threes(RING)) == 18
+    assert not best_ring(17) and best_ring(18)
+    assert 5 * 17 + 5 * 16 == 165
+    # the questions: 30 children and 7 days; five numbers with the average 20; a ring of 1 to 5 with two neighbours
+    assert ceil(30 / 7) == 5 and 4 * 7 == 28 and 7 * 4 + 1 == 29
+    pairs = min(max(p[i] + p[(i + 1) % 5] for i in range(5)) for p in permutations(range(1, 6)))
+    assert pairs == 7 and 2 * 15 / 5 == 6
+    print('ok')

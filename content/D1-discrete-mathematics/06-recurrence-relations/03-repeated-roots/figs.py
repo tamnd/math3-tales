@@ -1,66 +1,134 @@
-"""The pictures of D1 6.3: the two children of a path, the quarters on a line, and the sample board."""
-from kit import BLUE, GOLD, INK, RED, WOOD, cat, line, person, save, text
+"""The pictures of D1 6.3, drawn from the paths with stones of any length and the quotients of sums.py."""
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import SHARES, S, boards, children
 
-GRASS = '#b9cc9c'
-LENGTH = {1: '#d8d0bd', 2: '#8f9ba6', 3: '#c4553b', 4: '#e0b13a', 5: '#6f9a58', 6: '#5a7fb0'}
+LONG, FILL = '#a9c6e4', [SAND, '#a9c6e4', '#b9d3a8', '#e6c3d9']
+TEXT = {
+    'en': dict(
+        parent='parent', new='a new stone of 1 metre', longer='the last stone 1 metre longer', unit='metres', one='metre', paths='paths', yesterday='the day before', today='today',
+        zero='0 at two places', touch='0 only at 2', quarter='one quarter', mark='mark', joints='paths with a joint', of='2 of 4', stones='stones',
+        road=[('All paths at once', 'how many stones?'), ('Two children', 'the rule'), ('Two keys, one lock', 'only the root 2'),
+              ('Divide by 2ⁿ', 'one quarter each time'), ('The second row', 'n times the power'), ('Count again', '2816 stones')],
+        titles=['A path of three metres, 1 and 2, and its two children 1, 2, 1 and 1, 3',
+                'The paths of one, two and three metres with lines from each parent to its two children',
+                'Two curves: x squared minus x minus 2 crosses the axis at minus 1 and 2, x squared minus 4x plus 4 touches it at 2',
+                'A stair of the quotients one half, three quarters, 1, five quarters, three halves, seven quarters',
+                'The four paths of three metres with the two metre marks inside. At each mark two of the four have a joint',
+                'Six steps: all paths, two children, two keys, division by the power of 2, the second row, a second count']),
+    'vi': dict(
+        parent='mẹ', new='thêm viên mới dài 1 mét', longer='viên cuối dài thêm 1 mét', unit='mét', one='mét', paths='lối', yesterday='hôm trước', today='hôm nay',
+        zero='bằng 0 ở hai chỗ', touch='chỉ bằng 0 ở số 2', quarter='một phần tư', mark='vạch', joints='số lối có mạch', of='2 trong 4', stones='viên',
+        road=[('Mọi lối cùng lúc', 'hết bao nhiêu viên?'), ('Mỗi mẹ hai con', 'ra quy tắc'), ('Hai chìa như một', 'chỉ có nghiệm 2'),
+              ('Chia cho 2ⁿ', 'mỗi lần một phần tư'), ('Dãy thứ hai', 'n nhân với lũy thừa'), ('Đếm lại', '2816 viên')],
+        titles=['Một lối dài ba mét gồm viên 1 và viên 2, cùng hai con là 1, 2, 1 và 1, 3',
+                'Các lối dài một, hai và ba mét, có nét nối mỗi mẹ với hai con',
+                'Hai đường cong: x bình trừ x trừ 2 cắt trục ở âm 1 và 2, x bình trừ 4x cộng 4 chạm trục ở 2',
+                'Cầu thang của các thương một phần hai, ba phần tư, 1, năm phần tư, ba phần hai, bảy phần tư',
+                'Bốn lối dài ba mét với hai vạch chia mét ở giữa. Tại mỗi vạch có hai trong bốn lối có mạch',
+                'Sáu chặng: mọi lối, mẹ và con, hai chìa khóa, chia cho lũy thừa của 2, dãy thứ hai, đếm lại']),
+}
 
 
-def paths(n):
-    """All paths of n steps with stones of any whole length."""
-    return [()] if n == 0 else [(k, *p) for k in range(1, n+1) for p in paths(n-k)]
+def path(s, x, y, stones, k, h, strong=False):
+    """A path with its gate. With `strong` the last stone has a heavy frame."""
+    s.line(x - 7, y - 4, x - 7, y + h + 4, INK, 4)
+    for i, length in enumerate(stones):
+        last = strong and i == len(stones) - 1
+        s.rect(x, y, length * k - 2, h, FILL[length - 1], ORANGE if last else INK, 3 if last else 1.4, r=4)
+        x += length * k
 
 
-def path(p, x, y, u, h, edge=1.6):
-    g, at = '', 0
-    for k in p:
-        g += f'<rect x="{x+at*u+1.2:.1f}" y="{y+1.2:.1f}" width="{k*u-2.4:.1f}" height="{h-2.4:.1f}" rx="{min(5, h/4):.1f}" fill="{LENGTH[k]}" stroke="{INK}" stroke-width="{edge}"/>'
-        at += k
-    return g
+def family(t, num):
+    s, k, mother = Sheet(700, 200), 50, (1, 2)
+    path(s, 60, 88, mother, k, 32)
+    s.text(60 + 1.5 * k, 150, t['parent'])
+    for child, y, word in zip(children(mother), (36, 132), (t['new'], t['longer']), strict=True):
+        s.arrow(224, 104, 304, y + 16, GREY)
+        path(s, 330, y, child, k, 32, strong=True)
+        s.text(330 + 2 * k, y + 54, word, size=15)
+    return s
 
 
-if __name__ == '__main__':
-    # ---- 1: the two children of each path
-    U, H, b = 40, 34, []
-    b += [f'<rect x="{x}" y="12" width="{w}" height="366" rx="12" fill="{GRASS}" opacity=".45"/>' for x, w in ((14, 158), (232, 190), (498, 288))]
-    left, mid = [((1,), 178)], [((1, 1), 86), ((2,), 270)]
-    right = [((1, 1, 1), 40), ((1, 2), 132), ((2, 1), 224), ((3,), 316)]
-    kids = lambda p: ((*p, 1), (*p[:-1], p[-1]+1))
-    for (col, x0, u), (nxt, x1, _) in (((left, 73, U), (mid, 287, U)), ((mid, 287, U), (right, 582, U))):
-        for p, y in col:
-            for i, q in enumerate(kids(p)):
-                y1 = dict(nxt)[q]
-                b += [line(x0+sum(p)*u+8, y+H/2, x1-10, y1+H/2, RED if i else BLUE, 3, 'stroke-dasharray="7 5"' if i else '')]
-    for col, x0 in ((left, 73), (mid, 287), (right, 582)):
-        b += [path(p, x0, y, U, H) for p, y in col]
-    b += [text(93, 360, '1', 28), text(327, 360, '3', 28), text(748, 206, '8', 28)]
-    save('3-children.svg', 800, 390, b, 'One path of one step has two children of two steps, and these have four children of three steps. A full line leads to the child with one more short stone, a broken line to the child with a longer last stone. The boards have 1, 3 and 8 stones')
+def tree(t, num):
+    s, k = Sheet(700, 268), 40
+    places, x = {}, (50, 230, 460)
+    for n in range(1, 4):
+        group = [()] if n == 0 else ([(1,)] if n == 1 else [c for p in places[n - 1] for c in children(p)])
+        gap = 208 / len(group)
+        places[n] = {p: 40 + gap * (i + .5) for i, p in enumerate(group)}
+        s.text(x[n - 1] + n * k / 2, 24, f"{n} {t['one'] if n == 1 else t['unit']}", bold=True, size=15)
+    for n in (1, 2):
+        for p, y in places[n].items():
+            for c in children(p):
+                s.line(x[n - 1] + n * k + 6, y, x[n] - 16, places[n + 1][c], GREY, 2)
+    for n in range(1, 4):
+        assert sorted(places[n]) == sorted(boards(n))
+        for p, y in places[n].items():
+            path(s, x[n - 1], y - 14, p, k, 28)
+    return s
 
-    # ---- 2: the quarters
-    X, Y = lambda n: 90+n*98, lambda q: 330-q*37
-    b = ['<rect width="800" height="400" fill="#fffdf7"/>', line(70, 330, 770, 330, INK, 2), line(X(0), 350, X(0), 24, INK, 2)]
-    b += [line(X(0), Y(q), 770, Y(q), '#e4dcc8', 1.2) for q in range(1, 9)]
-    b += [text(58, Y(q)+7, s, 22, '#6b665b') for q, s in ((2, '½'), (4, '1'), (6, '1½'), (8, '2'))]
-    b += [line(X(0), Y(1), X(6.6), Y(7.6), GOLD, 4)]
+
+def touching(t, num):
+    s = Sheet(700, 290)
+    for left, f, roots, name, word, head in ((40, lambda v: v * v - v - 2, (-1, 2), 'x² − x − 2', t['zero'], t['yesterday']),
+                                             (390, lambda v: v * v - 4 * v + 4, (2,), 'x² − 4x + 4', t['touch'], t['today'])):
+        def at(v, w, left=left):
+            return left + 74 + v * 46, 176 - w * 22
+
+        s.line(left, at(0, 0)[1], left + 270, at(0, 0)[1], INK, 2)
+        low, high = (-1.6, 3.35) if len(roots) == 2 else (-.35, 4.1)
+        points = [at(low + i * (high - low) / 60, f(low + i * (high - low) / 60)) for i in range(61)]
+        s.curve([p for p in points if p[1] > 44], BLUE, 3)
+        for r in roots:
+            s.dot(*at(r, 0), ORANGE, 7)
+            s.text(at(r, 0)[0] - (14 if r < 0 else 0), at(0, 0)[1] + 28, num(r), size=17, bold=True)
+        s.text(left + 135, 24, f'{head}: {name}', bold=True)
+        s.text(left + 135, 272, word)
+    return s
+
+
+def stair(t, num):
+    s, k, floor, w = Sheet(700, 270), 104, 224, 86
+    s.line(40, floor, 660, floor, INK, 2)
     for n in range(1, 7):
-        b += [line(X(n), Y(n), X(n), Y(n+1), RED, 4), line(X(n-1), Y(n), X(n), Y(n), RED, 2, 'stroke-dasharray="5 5"')] if n > 1 else []
-        b += [f'<circle cx="{X(n)}" cy="{Y(n+1)}" r="9" fill="{BLUE}" stroke="{INK}" stroke-width="2"/>', text(X(n), 358, n, 22, '#6b665b')]
-        b += [text(X(n)-8, Y(n+1)-18, ('½', '¾', '1', '1¼', '1½', '1¾')[n-1], 26, anchor='end')]
-    b += [text(420, 388, 'n', 20, '#6b665b', extra='font-style="italic"')]
-    save('3-quarters.svg', 800, 400, b, 'Six points at a half, three quarters, one, one and a quarter, one and a half and one and three quarters lie on a straight line. Each step goes up by the same piece')
+        x, h = 60 + (n - 1) * 98, float(SHARES[n]) * k
+        for q in range(n + 1):
+            s.rect(x, floor - (q + 1) * k / 4, w, k / 4, LONG if q < n else '#f7d9bf', INK if q < n else ORANGE, 1.2 if q < n else 2.5)
+        s.text(x + w / 2, floor - h - 10, f'{S[n]}/{2**n}', size=17, bold=True)
+        s.text(x + w / 2, floor + 24, f"{n} {t['one'] if n == 1 else t['unit']}", size=15)
+    s.rect(50, 20, 30, 18, '#f7d9bf', ORANGE, 2.5)
+    s.text(90, 35, t['quarter'], at='start')
+    return s
 
-    # ---- 3: the sample board
-    board = sorted(paths(6), key=lambda p: (len(p), p))
-    assert len(board) == 32 and sum(map(len, board)) == 112
-    b = ['<rect width="800" height="470" fill="#efe4cc"/><rect y="404" width="800" height="66" fill="#d9b98a"/>']
-    b += [f'<rect x="196" y="14" width="410" height="402" rx="5" fill="#6d4f30" stroke="{INK}" stroke-width="2.5"/><rect x="208" y="26" width="386" height="378" fill="#fbf6ea"/>']
-    b += [path(p, 219+(i//16)*190, 34+(i % 16)*23, 29, 19, 1.1) for i, p in enumerate(board)]
-    b += [f'<rect x="20" y="330" width="92" height="12" rx="4" fill="{WOOD}"/><path d="M30 342 V446 M102 342 V446" stroke="{WOOD}" stroke-width="7"/><path d="M40 296 H92 L86 330 H46 Z" fill="#8a8f96" stroke="{INK}" stroke-width="2"/><path d="M40 297 Q66 268 92 297" fill="none" stroke="{INK}" stroke-width="3"/><path d="M66 300 L84 262" stroke="#8a6436" stroke-width="5" stroke-linecap="round"/>']
-    b += [person(('edmund', dict(coat='#4a5560')), 156, 446, 1.2, 1, -46)]
-    b += [person('oliver', 656, 446, 1.2, -1, 8), person('alice', 744, 446, 1.2, -1, -40), cat(560, 456, .8)]
-    b += [f'<path d="M604 384 h46 l-6 28 h-34 Z" fill="#c9a06a" stroke="{INK}" stroke-width="1.8"/><path d="M606 393 h42 M608 402 h38" stroke="#8a6436" stroke-width="1.6"/>']
-    save('3-board.svg', 800, 470, b, 'A board as high as a door with 32 rows of little stones in six colours. Edmund stands on the left beside the glue pot, and Oliver with an empty basket, Alice and the cat on the right')
 
-    # ---- the play, before it starts
-    b = ['<rect width="420" height="150" fill="#fffdf7"/>', line(24, 96, 396, 96, INK, 3), f'<path d="M60 88 V104 M330 88 V104" stroke="{INK}" stroke-width="3"/>', text(60, 132, '2', 28), text(330, 132, '3', 28)]
-    b += [f'<circle cx="60" cy="96" r="13" fill="{BLUE}" stroke="{INK}" stroke-width="2"/><circle cx="222" cy="96" r="13" fill="{RED}" stroke="{INK}" stroke-width="2"/>', line(204, 60, 120, 60, RED, 4), f'<path d="M132 50 L116 60 L132 70" fill="none" stroke="{RED}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>']
-    save('play-still.svg', 420, 150, b, 'A line from 2 to 3. A blue point stands on 2, and a red point moves towards it')
+def joints(t, num):
+    s, k, x = Sheet(700, 270), 96, 200
+    group = sorted(boards(3), key=lambda p: (-len(p), p))
+    for m in (1, 2):
+        s.line(x + m * k - 1, 36, x + m * k - 1, 206, GREY, 2, '6 5')
+        s.text(x + m * k, 26, f"{t['mark']} {m}", size=15)
+        with_joint = [p for p in group if m in (p[0], sum(p[:2])) and m < 3]
+        assert len(with_joint) == 2
+        s.text(x + m * k, 236, t['of'], bold=True)
+    s.text(x - 20, 236, t['joints'] + ':', at='end')
+    for i, p in enumerate(group):
+        y = 48 + i * 40
+        path(s, x, y, p, k, 28)
+        s.text(x + 3 * k + 22, y + 20, f"{len(p)} {t['stones']}" if len(p) > 1 or t['stones'] == 'viên' else '1 stone', at='start', size=15)
+        for m in {p[0], sum(p[:2])} - {3}:
+            s.dot(x + m * k - 1, y + 14, ORANGE, 7)
+    return s
+
+
+def the_road(t, num):
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for i, picture in enumerate((family, tree, touching, stair, joints, the_road)):
+        picture(t, num).save(f'{i + 1:02d}', lang, t['titles'][i])
+
+
+both(draw, TEXT)

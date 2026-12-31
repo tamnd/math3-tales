@@ -1,0 +1,163 @@
+---
+title: Ba người, hai việc
+form: 2
+quote: "Tôi biết một nghề. Chưa ai bảo tôi phải biết thêm nghề thứ hai."
+by: "Cô làm vườn"
+---
+
+Sáng thứ Ba, có ba người ngồi chung một chiếc ghế băng ngắn trong đại sảnh, và không ai chịu nhích sang bên. Bác thợ rèn, cô làm vườn và chú thủy thủ đã đọc dòng chữ của bác thư ký về bốn người lính gác.
+
+"Thế còn chúng tôi thì sao?" chú thủy thủ hỏi.
+
+Cô bé Alice nhìn chiếc ghế băng, rồi nhìn tấm bảng. Cô lấy tay che bác thợ bánh và anh kéo vĩ cầm, chỉ để lại ba người này. Bác thợ rèn biết thắp đèn và treo cờ. Cô làm vườn biết thắp đèn. Chú thủy thủ biết thắp đèn và treo cờ. Alice lần ngón tay theo từng dải ruy băng của họ, và không dải nào ra ngoài hai tấm thẻ ấy, đèn và cờ.
+
+## Một lý do không cần mũ sắt
+
+Ba người ngồi đó, cả thảy biết hai việc. Chẳng cần thử cách nào cũng biết chuyện sẽ ra sao. Nếu mỗi người có một việc riêng thì phải có ba việc khác nhau, mà họ chỉ biết có hai. Thế nào cũng có một người ngồi lại trên ghế.
+
+![Hình 1. Mọi dải ruy băng của ba người trên ghế băng đều dẫn tới hai việc.](figs/01-vi.svg)
+
+Bác thư ký mừng lắm. Lý do này viết vừa một dòng, lại không phải trả tiền giờ cho ai. *Ba người, hai việc.*
+
+Nhưng làm sao tìm ra một nhóm như thế? Oliver có một ý đỡ tốn công. Trước hết xem từng người một, có biết việc nào không. Sau đó xem cả danh sách, tất cả gộp lại có biết đủ số việc không. Nếu cả hai điều đều ổn thì sẽ chia được việc.
+
+| Nhóm trong danh sách thứ Hai | Những việc cả nhóm biết | Có đủ không? |
+| --- | --- | --- |
+| từng người một | ít nhất một việc | đủ |
+| cả năm người | đèn, súp, cờ, ghế, cổng | đủ, năm người năm việc |
+| cô làm vườn, chú thủy thủ | đèn, cờ | đủ, hai người hai việc |
+| bác thợ rèn, cô làm vườn, chú thủy thủ | đèn, cờ | thiếu, ba người hai việc |
+
+Từng người một thì ổn, cả danh sách cũng ổn. Chỗ vướng lại nằm ở khoảng giữa, trong một nhóm ba người. Vậy phải xem *mọi* nhóm, nhóm nhỏ, nhóm lớn và cả những nhóm ở giữa. Với năm người thì có $2^5-1=31$ nhóm, vì mỗi người hoặc ở trong nhóm hoặc không, còn nhóm không có ai thì khỏi phải xem.
+
+## Chú thủy thủ học thêm một việc
+
+Chú thủy thủ bước ra ngoài, rồi người ta nghe một tiếng rầm và một hồi kéo lê ken két. Một giờ sau chú quay lại và bảo rằng bây giờ chú biết xếp ghế.
+
+Alice căng thêm một dải ruy băng từ chú thủy thủ sang thẻ ghế. Oliver xem lại từ đầu đủ 31 nhóm. Lần này không nhóm nào thiếu việc. Nhưng có những nhóm không dư lấy một việc nào. Chúng vừa khít. Có năm nhóm như thế, nhóm này nằm gọn trong nhóm kia.
+
+| Nhóm vừa khít | Số người | Những việc cả nhóm biết |
+| --- | --- | --- |
+| cô làm vườn | 1 | đèn |
+| thêm bác thợ rèn | 2 | thêm cờ |
+| thêm chú thủy thủ | 3 | thêm ghế |
+| thêm bác thợ bánh | 4 | thêm súp |
+| thêm anh kéo vĩ cầm | 5 | thêm cổng |
+
+Cứ nhìn các nhóm ấy là gần như biết phải chia thế nào. Cô làm vườn nhận đèn, vì cô chỉ biết có thế. Đèn mất rồi nên bác thợ rèn nhận cờ, chú thủy thủ nhận ghế, bác thợ bánh nhận súp. Anh kéo vĩ cầm thì còn cái cổng. Cả năm người đều có việc, và không có cách chia nào khác.
+
+![Hình 2. Danh sách thứ Ba xếp theo thứ tự mới. Tính từ trên xuống, nhóm nào cũng vừa khít.](figs/02-vi.svg)
+
+Bác thư ký với lấy con dấu VIỆC NÀY ĐÃ XONG, rồi dừng tay. Một nhóm thiếu việc là một vật cản, và ta nhìn thấy được. Nhưng biết đâu còn những vật cản khác, không ai nhìn thấy? Khi ấy sẽ có danh sách không nhóm nào thiếu mà vẫn không chia nổi việc, và bác chẳng có lý do nào để ghi.
+
+Vậy câu hỏi của ngày thứ Ba là: *nếu không nhóm nào thiếu việc, có phải bao giờ ai cũng có việc không?*
+
+## Nhóm nào cũng dư một việc
+
+Giáo sư Abel bảo rằng với một danh sách dài thì ông chưa biết làm thế nào. Nhưng danh sách chỉ có một người thì dễ. Người ấy không thiếu việc, tức là biết ít nhất một việc, và cứ thế mà nhận. Từ đó ta leo lên như leo cầu thang. Đã đúng với một người thì ta chứng tỏ rằng cũng đúng với hai. Đã đúng với một và hai người thì ta chứng tỏ rằng cũng đúng với ba, cứ thế mãi. Cuốn "Vương quốc Vì Sao" có rất nhiều chứng minh kiểu này. Vậy hãy lấy một danh sách dài bao nhiêu cũng được, và giả sử điều ta muốn đã đúng cho mọi danh sách ngắn hơn. Trong danh sách của ta không nhóm nào thiếu. Làm sao rút ngắn nó mà không làm hỏng điều ấy?
+
+Cách đơn giản nhất là cho một người đi làm một việc người ấy biết. Ta gạch tên người ấy, và gạch luôn cả việc. Những người khác bị thiệt, nhưng thiệt bao nhiêu? Trong số việc mà mỗi nhóm của họ biết, nhiều nhất chỉ mất *một* việc, vì chỉ có một việc bị gạch.
+
+Trước tiên hãy giả sử nhóm nào cũng dư dả, nghĩa là nhóm nào cũng dư ít nhất một việc so với số người. Riêng cả danh sách thì không cần dư, vì khi một người đi rồi ta chỉ còn xét những nhóm nhỏ hơn. Khi ấy mất một việc cũng không sao. Nhóm đã dư một việc mà mất nhiều nhất một việc thì vẫn không thiếu. Phần còn lại là một danh sách ngắn hơn, trong đó không nhóm nào thiếu. Với danh sách ngắn hơn thì ta đã biết rồi, vậy ai trong phần còn lại cũng có việc.
+
+![Hình 3. Trường hợp thứ nhất. Một người và một việc rời đi. Mỗi nhóm khác mất nhiều nhất một việc.](figs/03-vi.svg)
+
+Trong trường hợp này, muốn cho ai nhận việc nào người ấy biết cũng được, không sợ hỏng. Nhưng danh sách trong sảnh thì không như vậy. Cô làm vườn có dư việc nào đâu.
+
+## Có một nhóm vừa khít
+
+Trường hợp thứ hai là khi có một nhóm nhỏ hơn cả danh sách mà vừa khít. Chẳng hạn trong một danh sách dài có năm người, gộp lại biết đúng năm việc. Lỡ tay đem một trong năm việc ấy cho người ngoài là nhóm thiếu ngay. Vì thế phải chia cho nhóm này trước, và chỉ chia trong năm việc của nhóm. Có chia được không? Năm người ấy là một danh sách ngắn hơn, và trong đó không nhóm nào thiếu, vì trong cả danh sách không nhóm nào thiếu. Vậy là chia được. Khi ấy cả năm người có việc, và cả năm việc đều hết.
+
+![Hình 4. Trường hợp thứ hai. Nhóm vừa khít được chia trước, trong những việc của nhóm. Những người khác nhận phần còn lại.](figs/04-vi.svg)
+
+Thế còn những người khác? Rất có thể họ cũng biết vài việc trong năm việc đã hết. Trong số họ có nhóm nào bây giờ bị thiếu không? Giả sử có ba người mà gộp lại chỉ biết hai trong những việc còn lại. Alice cho ba người này ngồi chung với năm người lúc nãy. Tất cả là $3+5=8$ người. Họ biết những việc nào? Năm việc đã hết và hai việc còn lại, vậy là $5+2=7$. Thế thì có một nhóm tám người mà chỉ bảy việc, và nhóm ấy đã thiếu ngay từ đầu. Nhưng lúc đầu không nhóm nào thiếu cả.
+
+![Hình 5. Nếu bây giờ có ba người bị thiếu thì lúc trước đã có tám người bị thiếu.](figs/05-vi.svg)
+
+Đổi sang những con số khác, phép tính vẫn đúng. Nếu có bốn người mà chỉ biết ba trong những việc còn lại thì lúc đầu đã có $4+5=9$ người cho $3+5=8$ việc. Nhóm vừa khít góp vào bao nhiêu người thì cũng góp bấy nhiêu việc, nên gộp thêm nó không làm ai hết thiếu. Nếu bây giờ có một nhóm bị thiếu thì gộp với nhóm vừa khít, nhóm ấy đã thiếu từ trước. Vậy những người còn lại là một danh sách ngắn hơn, trong đó không nhóm nào thiếu, nên ai ở đó cũng có việc.
+
+Không còn trường hợp thứ ba. Hoặc mọi nhóm nhỏ hơn đều dư ít nhất một việc, hoặc có một nhóm vừa khít. Trong cả hai trường hợp, danh sách tách ra thành những danh sách ngắn hơn, và cuối cùng mỗi danh sách chỉ còn một người biết ít nhất một việc. Số việc có thể nhiều hơn số người, khi ấy sẽ thừa ra vài việc. Vậy không có vật cản nào giấu mặt. Nếu một danh sách không chia được việc thì trong đó thế nào cũng có một nhóm bị thiếu, và ta chỉ tay vào được.
+
+::: {.verse}
+**Chiếc ghế băng**
+
+| Ai mà phải ở lại sau
+| Thì đừng đổ lỗi cho nhau, cho trời.
+| Tìm xem trên ghế ai ngồi:
+| Hai người một việc, mười người chín thôi.
+| Thấy ra nhóm thiếu ấy rồi
+| Là ra duyên cớ một người ngồi không.
+| Tìm hoài mà vẫn uổng công
+| Thì ai cũng có việc trong tay mình.
+:::
+
+Bác thư ký đóng dấu VIỆC NÀY ĐÃ XONG rồi phát cho mỗi người một mảnh giấy.
+
+## Một danh sách khỏi phải xem
+
+Ba mươi mốt nhóm thì chưa nhiều. Nhưng danh sách hai mươi người có $2^{20}-1=1\,048\,575$ nhóm, chẳng ai muốn xem nhiều đến thế. Có loại danh sách nào khỏi phải xem từng nhóm không?
+
+Sau bữa tiệc, năm người sẽ còn đến giúp thêm năm buổi tối. Đến lúc đó ai cũng biết cả năm việc, và bác thư ký muốn cho công bằng. Tối nào mỗi người cũng làm một trong năm việc, và không ai làm một việc hai lần. Bác đã viết sẵn hai buổi tối vào sổ, bằng mực, rồi mặt bác tái đi. Lỡ hai dòng đầu viết vụng quá, về sau không viết tiếp được thì sao?
+
+| | Thợ bánh | Thợ rèn | Kéo vĩ cầm | Làm vườn | Thủy thủ |
+| --- | --- | --- | --- | --- | --- |
+| Tối thứ nhất | đèn | súp | cờ | ghế | cổng |
+| Tối thứ hai | cờ | đèn | ghế | cổng | súp |
+
+Alice làm một tấm bảng mới cho tối thứ ba. Bây giờ dải ruy băng có nghĩa là người ấy *chưa* làm việc ấy. Mỗi người đã làm hai việc, nên từ mỗi người có ba dải đi ra. Mỗi việc đã có hai người làm, mỗi tối một người, nên có ba dải dẫn tới mỗi việc.
+
+![Hình 6. Tối thứ ba. Từ mỗi người có ba dải ruy băng đi ra, tới mỗi việc cũng có ba dải. Sáu dải nét đậm của bác thợ bánh và bác thợ rèn dẫn tới bốn việc.](figs/06-vi.svg)
+
+Bây giờ lấy một nhóm bất kỳ, chẳng hạn bốn người. Từ nhóm ấy có $4\cdot3=12$ dải đi ra. Mỗi việc nhận được nhiều nhất ba dải trong số đó. Vậy mười hai dải cần ít nhất bốn việc, và nhóm không thiếu. Nhóm to nhỏ thế nào cũng tính như vậy, nên dòng thứ ba viết được. Sau đó mỗi người và mỗi việc còn hai dải, rồi còn một dải, và phép tính ấy lại dùng được. Bác thư ký cứ việc viết tiếp bằng mực, dù mấy dòng đầu bác đã viết ra sao.
+
+![Hình 7. Bảng phân công của bác thư ký. Dòng nào cũng viết tiếp được dòng sau, cho đến đủ năm dòng.](figs/07-vi.svg)
+
+## Con đường đã đi
+
+![Hình 8. Từ chiếc ghế băng đến một quy tắc không có ngoại lệ.](figs/08-vi.svg)
+
+Buổi chiều bác thư ký mang đến một danh sách khác. Tiệc nào xong cũng phải rửa bát, và cho việc ấy bác có bảy người với bảy việc. Oliver tìm ra chiếc ghế băng ngay, vì trong bảy người có bốn người gộp lại chỉ biết hai việc, là rửa đĩa và rửa thìa. Vậy không phải ai cũng có việc. Nhưng bảy không được thì biết đâu sáu được, hoặc năm. Bác thư ký cần biết con số ấy, vì bác phải đặt may tạp dề. Một danh sách đã hỏng thì hỏng đến mức nào?
+
+## Bí mật toán học
+
+Gọi $X$ là tập hợp những người, $S$ là một nhóm bất kỳ trong đó. $N(S)$ là tập hợp mọi việc mà ít nhất một người trong $S$ biết làm.
+
+> **Định lý Hall:** mỗi người trong $X$ nhận được một việc riêng khi và chỉ khi
+>
+> $$\lvert N(S)\rvert\ge\lvert S\rvert\quad\text{với mọi nhóm }S\text{ trong }X.$$
+>
+> **Vì sao cần:** những người trong $S$ cần $\lvert S\rvert$ việc khác nhau, và mọi việc ấy đều nằm trong $N(S)$.
+>
+> **Vì sao đủ, trường hợp thứ nhất:** nếu mỗi nhóm nhỏ hơn đều dư ít nhất một việc so với số người, hãy cho một người nhận một việc bất kỳ người ấy biết, rồi gạch cả hai.
+>
+> **Vì sao đủ, trường hợp thứ hai:** nếu một nhóm nhỏ hơn $S$ có $\lvert N(S)\rvert=\lvert S\rvert$, hãy chia cho nhóm ấy trước. Khi đó một nhóm $T$ trong những người còn lại vẫn biết ít nhất $\lvert T\rvert$ việc ở ngoài $N(S)$.
+>
+> **Số cạnh đều nhau:** nếu mỗi người biết $k$ việc và mỗi việc có $k$ người biết, với $k\ge1$, thì có ghép cặp hoàn hảo.
+
+$\lvert S\rvert$ đọc là "số phần tử của $S$", còn $N(S)$ đọc là "các đỉnh kề của $S$". Một bảng mà hàng nào cũng gồm đủ cùng $n$ thứ, mỗi thứ một lần, và không cột nào có thứ lặp lại, gọi là **hình chữ nhật Latin**. Theo quy tắc cuối cùng, bao giờ cũng viết thêm được một hàng, cho đến khi đủ $n$ hàng.
+
+## Sổ tay của Alice
+
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+| --- | --- | --- |
+| Nhóm bị thiếu | Ba người trên ghế băng, hai việc | Có lý do gói trong một dòng vì sao không được |
+| Định lý Hall | Không có ghế băng nào thì không ai ở lại | Biết là có cách chia trước khi tìm ra cách chia |
+| Dư một việc | Ai có hai cái áo thì cho đi một cái được | Cho đi một việc mà không hỏng |
+| Vừa khít | Cô làm vườn với mấy ngọn đèn | Thấy ai phải được chia trước |
+| Số dải ruy băng đều nhau | Mười hai dải cần bốn việc | Yên tâm mà khỏi phải xem từng nhóm |
+
+## Thử nghĩ xem
+
+1. Ann biết việc 1 và 2, Ben biết 2 và 3, Carl biết 1 và 3, Dora biết 1, 2 và 3, Emil biết 3, 4 và 5. Có chia được cho mỗi người một việc không? Nếu không, hãy viết lý do trong một dòng.
+2. Có danh sách ba người nào mà hai người bất kỳ gộp lại đều biết ít nhất ba việc, vậy mà vẫn không chia được không?
+3. Trong một buổi khiêu vũ, mỗi bạn nam quen đúng bốn bạn nữ, mỗi bạn nữ quen đúng bốn bạn nam. Số bạn nam có nhất thiết bằng số bạn nữ không? Có thể cho tất cả cùng nhảy một lúc, ai cũng nhảy với người mình quen không?
+
+::: {.answers}
+**Lời giải.** 1. Không. Ann, Ben, Carl và Dora là bốn người mà chỉ biết ba việc 1, 2 và 3. 2. Có. Cho một người không biết việc nào, còn hai người kia cùng biết ba việc như nhau. Khi ấy hai người bất kỳ gộp lại đều biết ba việc, nhưng riêng một người thì thiếu. Phải xem cả những nhóm chỉ có một người. 3. Cả hai câu đều là có. Hãy đếm số cặp quen nhau: mỗi bạn nam góp bốn, mà mỗi bạn nữ cũng góp bốn, nên số bạn nam bằng số bạn nữ. Và theo phép tính với các dải ruy băng thì không nhóm nào thiếu.
+:::
+
+## Ghi chú lịch sử
+
+**Dấu hiệu của sự sống.** Định lý này có từ năm 1935 và mang tên Philip Hall ở Cambridge. Vài năm trước đó, trường của ông đã phải lo cho ông. Năm 1931 người ta báo rằng khó lòng gia hạn chức vụ cho ông lần thứ hai, trừ khi ông tỏ ra có dấu hiệu của sự sống về mặt toán học. Cho đến khi ấy ông mới chỉ có một bài ngắn. Rồi ông cũng cho thấy dấu hiệu ấy, và ông trở thành một trong những nhà đại số có tiếng nhất thời ấy. Ông nhút nhát đến nỗi có lần Olga Taussky-Todd gọi ông là người ẩn dật nhất Cambridge. Ông đáp rằng Turing còn hơn. Trong chiến tranh ông làm việc ở Bletchley Park, giải mật mã của Ý rồi của Nhật, và để làm việc đó ông đã học chừng 1500 chữ Nhật.
+
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Philip Hall", MacTutor History of Mathematics.*
