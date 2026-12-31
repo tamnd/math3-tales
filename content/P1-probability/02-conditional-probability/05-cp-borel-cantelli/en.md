@@ -20,11 +20,11 @@ The judge meant to play both games every evening. The clerk took two new files, 
 | Chance at the bowl | 1 | 1/2 | 1/10 | 1/100 | 1/n |
 | Chance at the board | 1 | 1/4 | 1/100 | 1/10 000 | 1/n² |
 
-Both chances shrink towards $0$. What do you expect? Most people say that both games run dry some day, and that the board only does it sooner. Oliver said so too. Then he played both games in advance, with lots from a hat, for $200$ evenings, and began again twelve times.
+Both chances shrink towards $0$. What do you expect? Oliver said that both games run dry some day, and that the board only does it sooner. Then he played both games in advance, with lots from a hat, for $200$ evenings, and began again twelve times.
 
-![Figure 2. Twelve trials of 200 evenings with each game. Each dot is a win. This is an illustration with a fixed start, and it proves nothing.](figs/02-en.svg)
+![Figure 2. Twelve trials of 200 evenings with each game. Each dot is a win. For the picture a computer drew the lots. It is an example, and it proves nothing.](figs/02-en.svg)
 
-At the board the dots soon stop. At the bowl they get thinner, but here and there one still comes, once even on evening $196$. Does it stop later? No picture can say that, because each picture ends somewhere.
+At the board most rows stop early, though one still has a win on evening $79$. At the bowl they get thinner, but here and there one still comes, once even on evening $196$. Does it stop later? No picture can say that, because each picture ends somewhere.
 
 ## What does "again and again" mean?
 
@@ -38,20 +38,20 @@ If $A_n$ is the event "win on evening $n$", then one writes "infinitely often" l
 
 $$\bigcap_{m\ge1}\,\bigcup_{n\ge m}A_n.$$
 
-The large cup says: on evening $m$ or on some later one there is a win. The large cap says: and this holds for each $m$. It is the sentence with the book, word for word.
+Read it from the inside to the outside. First choose one page $m$. The large cup $\bigcup$ takes the events $A_m$, $A_{m+1}$, $A_{m+2}$ and so on together into one event: at least one of them happens. In our words, there is a win on evening $m$ or later. The large cap $\bigcap$ stands outside and says that this holds for each $m$, so for each page.
 
 ::: {.verse}
 **Again**
 
 | A thousand wins can have a last,
 |     And so can ten times ten.
-| But turn the page, however far:
-|     There stands a win again.
+| When once that final page is turned,
+|     There is no win again.
 |
-| That is the test, and there is none
-|     Who does the test tonight.
-| For every page there has to be
-|     A later one to write.
+| But "without end" says: choose a page,
+|     As far on as you will.
+| Look through the pages after it:
+|     There is a winner still.
 :::
 
 ## The board
@@ -66,11 +66,11 @@ $$\frac1{101\cdot101}<\frac1{100\cdot101}=\frac1{100}-\frac1{101}.$$
 
 The next one is smaller than $\frac1{101}-\frac1{102}$, the one after that smaller than $\frac1{102}-\frac1{103}$. If one adds, each piece that was taken away is given back at once. However long one adds, one stays below $\frac1{100}$.
 
-![Figure 4. The pieces between 1, 1/2, 1/3, 1/4 fill a strip of length 1. In each piece the chance of one evening at the board has room.](figs/04-en.svg)
+![Figure 4. The pieces between 1, 1/2, 1/3, 1/4 fill a strip of length 1. In each piece the chance of one evening at the board has room. In the same way the evenings from 101 on find room between 0 and 1/100.](figs/04-en.svg)
 
 So after evening $100$ the judge ever wins at the board again with a chance below $\frac1{100}$. In the same way it is below $\frac1{1000}$ after evening $1000$, and below $\frac1m$ after evening $m$. Now to "infinitely often". For that a win would have to come after evening $100$, and after evening $1000$, and after each evening. So this event is less likely than $\frac1{100}$, less likely than $\frac1{1000}$, less likely than each $\frac1m$. Only $0$ is left for it. **Almost surely**, that is with the chance $1$, there is a last win at the board.
 
-We have used only that the chances of all evenings together have a finite sum. For then what is still to come after evening $m$ becomes as small as one likes. N1 calls this the tail of a sum. This is the **first lemma of Borel and Cantelli**: if the sum of the chances is finite, then almost surely only finitely many of the events happen. Nobody asked whether the evenings are independent, because adding too much is allowed in any case.
+We have used only that the chances of all evenings together have a finite sum. For then what is still to come after evening $m$ becomes as small as one likes. N1 calls this the tail of a sum. This is the **first lemma of Borel and Cantelli**: if the sum of the chances is finite, then almost surely only finitely many of the events happen. Nobody asked whether the evenings are independent, because adding cases double only makes our upper limit larger, never wrong.
 
 ## The bowl
 
@@ -88,17 +88,17 @@ Each number above the line finds itself again below the line, one fraction earli
 |---|---:|---:|---:|---:|
 | Chance | 1/2 | 1/10 | 1/100 | 1/10 000 |
 
-![Figure 5. The chance that the bowl has given no win since evening 100. Each time the number of the evening doubles, the chance halves.](figs/05-en.svg)
+![Figure 5. The chance that the bowl has given no win after evening 100, up to the evening named. Each time the number of the evening doubles, the chance halves.](figs/05-en.svg)
 
-"Never again after evening $100$" is less likely than each of these numbers, so it has the chance $0$. The same sum with any other evening $m$ instead of $100$ gives $\frac mN$, and this goes to $0$ as well. So the clerk may ask about evening $1$, about evening $2$, about every one of them: "Was that the end?" has each time the chance $0$, and a list of zeros has the sum $0$. Almost surely the wins at the bowl never end. They only let one wait longer and longer.
+"Never again after evening $100$" is less likely than each of these numbers, so it has the chance $0$. The same sum with any other evening $m$ instead of $100$ gives $\frac mN$, and this goes to $0$ as well. Now if there were a last win, it would be on evening $1$, or on evening $2$, or on some other one. For each evening the chance that it brings the last win is $0$, because nothing would come after it. So the chance that there is a last win at all is at most the sum of all these zeros, and that is $0$. Almost surely the wins at the bowl never end. They only let one wait longer and longer.
 
 ## When does this work?
 
-The fractions of the bowl fell away so nicely because they were these fractions. For other chances one needs the curve $e^{-x}$ from N1. The straight line $1-x$ touches it at $0$, and everywhere else it runs below, because the curve always bends upwards. So
+With other chances the fractions do not cancel so nicely. Then there is a short proof with the curve $e^{-x}$ from N1. If you have not met this curve, skip to the words **second lemma** below. The number $e$ is about $2.718$, and $e^{-x}$ is $1$ divided by $e^x$. If one multiplies such powers, the exponents are added: $e^{-a}\cdot e^{-b}=e^{-(a+b)}$. And the straight line $1-x$ touches the curve at $0$. Everywhere else it runs below, because the curve always bends upwards. So
 
 $$1-x\le e^{-x}\quad\text{for each number }x.$$
 
-If the events have the chances $p_1,p_2,p_3$ and so on and are independent, then none of those from $m+1$ to $N$ happens with the chance
+If the events have the chances $p_1,p_2,p_3$ and so on and are independent, then we may multiply the chances that they fail. Each factor $1-p$ is at most $e^{-p}$. So none of the events from $m+1$ to $N$ happens with the chance
 
 $$(1-p_{m+1})\cdots(1-p_N)\le e^{-(p_{m+1}+\cdots+p_N)}.$$
 
@@ -127,9 +127,9 @@ If the sum in the exponent grows above every number, the right side goes to $0$.
 
 Is "independent" only there to please Professor Abel? The hotel gave the answer itself. It has a lazy waiter who does not like to count balls. He wanted to save work. On the first evening he draws one single number between $0$ and $1$, all places alike, and puts the slip in his pocket. On evening $n$ the player wins if the number on the slip is smaller than $\frac1n$.
 
-The notice stays true: on each evening the chance is $\frac1n$, exactly as at the bowl, and the sum is infinite. But suppose that the slip says $0.03$. Then the player wins on the evenings $1$ to $33$, because $\frac1{33}$ is still larger than $0.03$. On evening $34$ he loses, and after that he loses for ever, because $\frac1n$ only becomes smaller. It is like this with every number on the slip except $0$, and exactly $0$ has the chance $0$. Almost surely there is a last win.
+The notice stays true. The numbers below $\frac1n$ fill exactly the $n$th part of the way from $0$ to $1$, so on evening $n$ the chance is $\frac1n$ as at the bowl, and the sum is infinite. But suppose that the slip says $0.03$. Then the player wins on the evenings $1$ to $33$, because $\frac1{33}$ is still larger than $0.03$. On evening $34$ he loses, and after that he loses for ever, because $\frac1n$ only becomes smaller. It is like this with every number on the slip except $0$, and exactly $0$ has the chance $0$. Almost surely there is a last win.
 
-![Figure 7. One slip decides all evenings. With 0.03 the wins end after evening 33.](figs/07-en.svg)
+![Figure 7. One slip decides all evenings. With 0.03 the wins end after evening 33. The first six dots lie higher than the picture.](figs/07-en.svg)
 
 | Game | Sum of the chances | Evenings independent? | Wins |
 |---|---|---|---|
@@ -143,7 +143,7 @@ The notice stays true: on each evening the chance is $\frac1n$, exactly as at th
 
 The clerk now knew what to write. On the board: "To be closed after evening $100$. Chance of a mistake below $\frac1{100}$." On the bowl he wrote nothing, and he put the file beside the ink, where it will stay.
 
-He thought longest about the slip. Bowl and slip had shown the same chance on every evening, and yet one ends and the other does not. So it is not enough to know what one sees. One must know how it has come about. And as if it had waited for this sentence, a new matter was knocking at the door. It was about a breakfast and three doors, and two people were both completely sure. What had they forgotten to ask?
+He thought longest about the slip. Bowl and slip had shown the same chance on every evening, and yet one ends and the other does not. The chance of each single evening is not enough. One must also ask whether the evenings depend on each other. While he was writing this down, somebody knocked with a new matter. It was about a breakfast and three doors, and two people were both completely sure. What had they forgotten to ask?
 
 ## The mathematical secret
 
