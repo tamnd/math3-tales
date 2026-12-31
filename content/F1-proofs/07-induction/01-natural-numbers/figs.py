@@ -8,16 +8,16 @@ TEXT = {
     'en': dict(book='40 lamps burn', dark='41: still dark', this='this step', next='the next step', if_='If this lamp burns,', then='it lights the next one.', arm='the brass arm', wick='wick',
                e3='third evening: nobody lit lamp 0', e4='fourth evening: Euclid sits on the arm of lamp 9', e5='fifth evening: both things are there', more='and so on',
                use='we may use, if lamp k burns', need='we need for lamp k + 1', k1='k + 1', dbl='doubled', two='k + 2', rest='another k',
-               n='n', have='sweets', prom='2n', lit='lit by hand', first='first staircase', second='second staircase', never='no arm leads here',
+               n='n', have='sweets', prom='2n', lit='lit by hand', broken='broken', first='first staircase', second='second staircase', never='no arm leads here',
                a='The base case', a1='Lamp 0 burns.', b='The inductive step', b1='If one burns, so does the next.', c='The whole numbers', c1='Each is reached from 0.', d='Every lamp burns.', d1='The sentence is true for all n.',
-               t1='Oliver sits on step 40 with his book, lamp 41 is dark', t2='The drawing of a lamp whose arm lights the lamp on the next step', t3='Three rows of lamps for three evenings', t4='Bars that show the step of the doubling proof',
+               t1='Oliver stands on step 40 with his book, lamp 41 is dark', t2='The drawing of a lamp whose arm lights the lamp on the next step', t3='Three rows of lamps for three evenings', t4='Bars that show the step of the doubling proof',
                t5='Lamps 0 to 6 for the claim that 2 to the n is more than 2n', t6='Two staircases, and only the first one is lit', t7='Three boxes that carry the result'),
     'vi': dict(book='40 đèn đang cháy', dark='41: vẫn tối', this='bậc này', next='bậc kế', if_='Nếu ngọn này cháy', then='thì ngọn kế được thắp.', arm='cánh tay đồng', wick='bấc',
-               e3='tối ăn xúp mò: chưa ai thắp đèn số 0', e4='tối có mèo: Euclid nằm trên cánh tay của đèn số 9', e5='tối kế đó: có đủ cả hai điều', more='cứ thế mãi',
+               e3='tối thứ ba: chưa ai thắp đèn số 0', e4='tối thứ tư: Euclid ngồi trên cánh tay của đèn số 9', e5='tối thứ năm: có đủ cả hai điều', more='cứ thế mãi',
                use='điều được dùng, nếu đèn số k cháy', need='điều phải có cho đèn số k + 1', k1='k + 1', dbl='gấp đôi', two='k + 2', rest='thêm k nữa',
-               n='n', have='số kẹo', prom='2n', lit='thắp bằng tay', first='cầu thang thứ nhất', second='cầu thang thứ hai', never='không cánh tay nào sang đây',
-               a='Bước cơ sở', a1='Đèn số 0 cháy.', b='Bước quy nạp', b1='Ngọn này cháy thì ngọn kế cháy.', c='Các số tự nhiên', c1='Số nào cũng đến được từ 0.', d='Mọi ngọn đèn đều cháy.', d1='Câu nói đúng với mọi n.',
-               t1='Oliver ngồi ở bậc 40 với cuốn sổ, đèn số 41 vẫn tối', t2='Bản vẽ một ngọn đèn có cánh tay thắp ngọn đèn ở bậc kế', t3='Ba dãy đèn ứng với ba buổi tối', t4='Các thanh cho thấy bước quy nạp của phép gấp đôi',
+               n='n', have='số kẹo', prom='2n', lit='thắp bằng tay', broken='gãy', first='cầu thang thứ nhất', second='cầu thang thứ hai', never='không cánh tay nào sang đây',
+               a='Bước cơ sở', a1='Đèn số 0 cháy.', b='Bước quy nạp', b1='Ngọn này thắp ngọn kế.', c='Các số tự nhiên', c1='Số nào cũng đến được từ 0.', d='Mọi ngọn đèn đều cháy.', d1='Câu nói đúng với mọi n.',
+               t1='Oliver đứng ở bậc 40 với cuốn sổ, đèn số 41 vẫn tối', t2='Bản vẽ một ngọn đèn có cánh tay thắp ngọn đèn ở bậc kế', t3='Ba dãy đèn ứng với ba buổi tối', t4='Các thanh cho thấy bước quy nạp của phép gấp đôi',
                t5='Các đèn từ 0 đến 6 với câu: 2 mũ n lớn hơn 2n', t6='Hai cầu thang, chỉ cầu thang thứ nhất có ánh sáng', t7='Ba ô đỡ lấy kết luận'),
 }
 
@@ -57,6 +57,8 @@ def draw(lang, t, num):
         lamp(s, x, y, n <= 40)
         s.text(x0 + i * w + 26, y + 20, n, bold=True)
     s.add(kit.person('oliver', x0 + 3 * w + 38, y0 - 3 * h, .95, 1, 20))
+    s.rect(442, 166, 24, 17, '#fff', INK, 1.5, r=2)
+    s.line(454, 166, 454, 183, INK, 1.2)
     s.rect(196, 30, 158, 38, '#fff', INK, 1.5, r=6)
     s.text(275, 55, t['book'], bold=True)
     s.line(330, 68, 372, 100, INK, 1.5)
@@ -119,6 +121,10 @@ def draw(lang, t, num):
         s.text(x, 226, 2 * n)
         if n < 6 and n >= START:
             arm(s, x, 140, x + 72, 140, .95, ORANGE, 12)
+        elif n == 0:
+            s.path(f'M{x + 9} 85C{x + 16} 70 {x + 22} 64 {x + 30} 63', stroke=INK, width=3)
+            s.path(f'M{x + 38} 74C{x + 50} 78 {x + 58} 84 {x + 62} 92', stroke=INK, width=3)
+            s.text(x + 36, 44, t['broken'], size=15)
         elif n < 6:
             arm(s, x, 140, x + 72, 140, .95, '#c9c9c9', 12)
     for y, words in ((166, t['n']), (196, t['have']), (226, t['prom'])):

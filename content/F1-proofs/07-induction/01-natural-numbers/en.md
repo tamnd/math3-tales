@@ -7,13 +7,13 @@ by: "The mason, in a letter to the keeper of the lamps"
 
 The keeper of the lamps had never once finished his work. Behind his house a staircase is cut into the cliff, with a lamp on every step, and each evening he had to light them all. He needed two minutes for a lamp. A night of twelve hours has $720$ minutes, so by sunrise he had lit $360$ lamps, and then it was day and he could put them out again.
 
-Above him the steps went on. The staircase has a first step, the flat stone at the foot, and its number is $0$. After each step there is a next one. A last step was never cut. The mason had been asked for one, and had asked back what it was needed for.
+Above him the steps went on. The staircase has a first step, the flat stone at the foot, and its number is $0$. After each step there is a next one, so the steps have the numbers $0$, $1$, $2$ and so on. These are the *whole numbers* of this chapter; numbers below zero are not among them. A last step was never cut. The mason had been asked for one, and had asked back what it was needed for.
 
 The keeper had signed a paper. "All the lamps shall burn," it said, and he had worried about the word "all" for thirty years. How can one be sure of all the lamps, if no life is long enough to visit them?
 
 ## Forty lamps in a book
 
-On the first evening of their visit Oliver went up behind the keeper with a notebook. Lamp $1$ burned, and he wrote it down. Lamp $2$ burned, and so did lamp $3$. At lamp $40$ he had a stitch in his side, so he sat down and closed the book. Forty lamps, and not one exception! On the cover he wrote that all of them burn. One step higher, lamp $41$ was still dark.
+On the first evening of their visit Oliver went up behind the keeper with a notebook. Lamp $1$ burned, and he wrote it down. Lamp $2$ burned, and so did lamp $3$. At lamp $40$ he had a stitch in his side, so he stopped and closed the book. Forty lamps, and not one exception! On the cover he wrote that all of them burn. One step higher, lamp $41$ was still dark.
 
 ![Figure 1. Oliver on step 40. In his book there are forty lamps that burn. The next one is not in it.](figs/01-en.svg)
 
@@ -28,7 +28,7 @@ Professor Abel turned the book over and wrote an old rule on the back. Take a wh
 | $39$ | $1601$ | yes |
 | $40$ | $1681=41\cdot41$ | no |
 
-The rows between them say yes as well. A small program tried all the numbers from $0$ to $39$ for this book. That makes forty good cases, one after the other, and the next one is bad. Good cases help us to guess. About a case that nobody has looked at they say nothing, and on a staircase without a last step there is always such a case.
+The rows between them say yes as well. A small program tried all the numbers from $0$ to $39$ for this book. That makes forty good cases, one after the other, and the next one is bad. Good cases help us to guess. They do not prove anything about a case that nobody has looked at, and here there is always such a case.
 
 ## The box of matches
 
@@ -40,9 +40,9 @@ The keeper had never seen this, because he had always been one minute too quick.
 
 ![Figure 2. The drawing in the keeper's kitchen. There is no number on it, only "this step" and "the next step".](figs/02-en.svg)
 
-In his kitchen hung the drawing from which all the lamps were made. Alice studied it for a long time. It showed one lamp and the lamp after it, and one could see how the arm works. It did not say which lamp it was. So what one learns from it holds for each lamp, also for those that nobody will ever visit: *if this lamp burns, it lights the next one.*
+In his kitchen hung the drawing from which all the lamps were made. It showed a lamp that burns, the lamp after it, and how the arm works. It did not say which lamp it was. So what one learns from it holds for each lamp, also for those that nobody will ever visit: *if this lamp burns, it lights the next one.*
 
-To prove something for all whole numbers in this way, from each one to the next, is called **induction**. The passage from one number to the next is the **inductive step**. Oliver liked the word step, and he thought that this was the whole of it.
+So here is one half of a way to prove something for all whole numbers. This half, the passage from each number to the next, is called the **inductive step**. Oliver liked the word step, and he thought that it was the whole.
 
 ::: {.verse}
 **Thirty Years**
@@ -68,6 +68,8 @@ It became dark. They found the soup by its smell, and Oliver buttered his sleeve
 
 On the fourth evening Oliver did that himself. Now lamps $0$ to $9$ burned, and above them it was dark. On step $9$ sat Euclid the cat, on the warm brass arm, and with a cat on it an arm does not bend.
 
+On the fifth evening Alice put a cushion beside the kitchen stove, and Euclid moved there. Oliver lit lamp $0$ again. After thirty minutes lamp $10$ burned, and they watched the light climb the cliff until it was too small to see.
+
 | Evening | Is lamp $0$ lit? | Does each arm work? | Which lamps get their light? |
 |---|---|---|---|
 | The third | no | yes | none |
@@ -76,7 +78,7 @@ On the fourth evening Oliver did that himself. Now lamps $0$ to $9$ burned, and 
 
 ![Figure 3. Three evenings on the stairs. Only with both things, the first lamp and all the arms, does the light go on and on.](figs/03-en.svg)
 
-Two things are needed, then, and they are different in kind. The first lamp is one fact about one step, and one goes there and looks. The arm is one reason for all steps together. For it one looks at the drawing, once.
+A proof by **induction** has these two parts: it shows the first case, and it gives a reason that leads from each case to the next. To see the first lamp, one goes there. Nobody can visit all the arms, but the drawing shows why each of them works.
 
 The light takes its time. Lamp $5000$ has its turn after $5000\cdot3=15\,000$ minutes, which is more than ten days, so from now on the keeper left the lamps burning by day as well. With sentences instead of lamps nobody has to wait.
 
@@ -91,33 +93,37 @@ Here is one from Oliver. He has one sweet, and each day somebody doubles his swe
 | Sweets $2^n$ | $1$ | $2$ | $4$ | $8$ | $16$ |
 | Promised, $n+1$ | $1$ | $2$ | $3$ | $4$ | $5$ |
 
-Five good cases are no proof, as we know. So we look for the first lamp and the arm. Lamp $0$ burns, because $1$ is at least $1$.
+Five good cases are no proof. Lamp $0$ burns, because $1$ is at least $1$.
 
 For the arm, look at the third day first. There are $8$ sweets, which is at least $4$. Doubling makes them at least twice $4$, that is $8$, and only $5$ were promised for the fourth day. Now without a number: let $k$ be some day, and *if* there are at least $k+1$ sweets on this day, there are at least $2(k+1)$ on the next. That is $k+2$ and another $k$, so it is never less than $k+2$:
 
 $$2^{k+1}=2\cdot2^k\ \ge\ 2(k+1)=(k+2)+k\ \ge\ k+2.$$
 
+The sign $\ge$ is read "is at least".
+
 ![Figure 4. The arm of Oliver's sentence. The upper bars say what we may use, the lower bars what we need.](figs/04-en.svg)
 
 Lamp $0$ burns and the arm works for each $k$, so the sentence is true for all whole numbers.
 
-Alice had a doubt here. *Have we not used the very thing that we wanted to show?* We wanted it for all days. We used it for one day $k$, and only after the word "if". Nobody has said that lamp $k$ burns. We have only said what happens to its neighbour in case it does. This "if" part is called the **induction hypothesis**, and the look at the first lamp is the **base case**.
+Alice had a doubt here. *Have we not used the very thing that we wanted to show?* We wanted it for all days. We used it for one day $k$, and only after the word "if". We have only said what happens to the next lamp in case lamp $k$ burns. This "if" part is called the **induction hypothesis**, and the look at the first lamp is the **base case**.
 
 ## Where the light begins
 
-Oliver now claimed more: after $n$ days there are *more than* $2n$ sweets. Lamp $0$ burns, since $1$ is more than $0$. But on day $1$ there are $2$ sweets, and on day $2$ there are $4$, and neither is more than $2n$. On day $3$ there are $8$, which is more than $6$, and from there the arms work. For if $2^k$ is more than $2k$, its double is more than $4k$, and from $k=1$ on $4k$ is at least $2(k+1)$.
+Oliver now claimed more: after $n$ days there are *more than* $2n$ sweets. Lamp $0$ burns, since $1$ is more than $0$. But on day $1$ there are $2$ sweets, and that is not more than $2$. So lamp $0$ burns and lamp $1$ does not: the arm between them is broken.
 
-![Figure 5. Oliver's second claim. Lamps 1 and 2 stay dark. If one lights lamp 3, all the lamps from 3 on get their light.](figs/05-en.svg)
+All the other arms work. If $2^k$ is more than $2k$, its double is more than $4k$, and $4k=2k+2k$ is at least $2k+2$ as soon as $k$ is at least $1$. But the arms of lamps $1$ and $2$ have no light to hand on, because $4$ is not more than $4$ either. On day $3$ there are $8$ sweets, which is more than $6$. This lamp we can light by hand, and from there the light goes on.
+
+![Figure 5. Oliver's second claim. The arm from 0 to 1 is broken. The arms from 1 and 2 are good, but their lamps are dark. From lamp 3 on every lamp gets its light.](figs/05-en.svg)
 
 So one may light the first lamp higher up. Then one knows the sentence from there on, and about the steps below one has to look by hand.
 
-And here is a proof with something wrong in it. *Every whole number is equal to the next one. For if $k=k+1$, then add $1$ on both sides, and $k+1=k+2$. So it passes on from each number to the next.* Look for the bad line before you read on.
+And here is a proof of something false. *Every whole number is equal to the next one. For if $k=k+1$, then add $1$ on both sides, and $k+1=k+2$. So it passes on from each number to the next.* Where is the mistake?
 
-There is no bad line. Each arm is in perfect order. One line is missing, the one about the first lamp, and it cannot be written, because $0=1$ is false.
+The arm is in order: if the first equation were true, the second would be true as well. But the line about the first lamp is missing, and it cannot be written, because $0=1$ is false.
 
 ## Does the light get everywhere?
 
-One thing we have taken on trust. How do we know that no step is left out? We know it because of what we mean by whole numbers: each of them is reached if one starts at $0$ and goes to the next one often enough. Step $5000$ is reached after $5000$ times. In Chapter 11 the numbers are built, and this property is built into them.
+One thing we have taken on trust. How do we know that no step is left out? We know it because of what we mean by whole numbers: each of them is reached if one starts at $0$ and goes to the next one often enough. In Chapter 11 the numbers are built, and this property is built into them.
 
 It is not true of every collection of numbers. Suppose that a second staircase hung on the cliff, with the steps $\frac12$, $1\frac12$, $2\frac12$ and so on. Its arms work too. Lamp $0$ burns, and still nothing ever happens there, because no way leads to it from $0$.
 
@@ -127,7 +133,7 @@ It is not true of every collection of numbers. Suppose that a second staircase h
 
 ![Figure 7. What lies on what. The light needs two things from us, and one from the numbers.](figs/07-en.svg)
 
-The word "all" had frightened the keeper for thirty years. It takes one match and one look at a drawing.
+The word "all" had frightened the keeper for thirty years. Now he knew how to keep his promise, with one match and one good drawing.
 
 ::: {.verse}
 **Two Things**
@@ -137,8 +143,8 @@ The word "all" had frightened the keeper for thirty years. It takes one match an
 | But if the first is cold and dark,
 |     Then nothing is begun.
 |
-| One burning lamp at number nought,
-|     One arm that will not bend,
+| The lamp is lit at number nought,
+|     But one arm will not bend,
 | And where the cat sits on the brass
 |     The light comes to an end.
 |
@@ -188,7 +194,7 @@ Read $P(n)$ as "P of $n$", the sentence on step $n$. The letter $k$ stands for s
 
 ## History notes
 
-**A name by the way.** The proof is older than its name. In 1838 Augustus De Morgan wrote the article "Induction (Mathematics)" for the *Penny Cyclopaedia*. In it he suggested the name "successive induction". He used the words "mathematical induction" too, but only in passing, and this second name is the one that stayed. In Germany the usual name became "complete induction", after Richard Dedekind had used it in a paper of 1887. All these names contain the word for what Oliver did with his notebook, to guess a rule from many cases. The proof with the first lamp and the arm does something else.
+**A name by the way.** The proof is older than its name. In 1838 Augustus De Morgan wrote the article "Induction (Mathematics)" for the *Penny Cyclopaedia*. In it he suggested the name "successive induction". He used the words "mathematical induction" too, but only in passing, and this second name is the one that stayed. In Germany the usual name became "complete induction", after Richard Dedekind had used it in a paper of 1887. All these names contain the word "induction", and that word used to mean what Oliver did with his notebook, to guess a rule from many cases. The proof with the first lamp and the arm does something else.
 
 *Source: Jeff Miller and contributors, "Earliest Known Uses of Some of the Words of Mathematics (M)", MacTutor History of Mathematics Archive.*
 
