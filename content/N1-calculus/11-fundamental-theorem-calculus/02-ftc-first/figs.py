@@ -11,21 +11,21 @@ from sums import PAGE
 TEXT = {
     'en': dict(titles=['The amount curve, a dashed line from 0 through the point at day 2 with slope 1.5, and a steeper line through the same point with slope 2',
                        'A strip of the flow from day 2 to day 2.5 between a rectangle of height 2 and one of height 2.25',
-                       'Above: the amount curve with short tangents at the days 0 to 4. Below: the flow, whose heights 1, 1.5, 2, 2.5, 3 are these slopes',
+                       'Above: the amount curve with tangents at the days 0 to 3, each drawn one day long. Below: the flow, whose heights 1, 1.5, 2, 2.5, 3 are these slopes',
                        'The amount curve near day 8 with a line of slope 1 on the left and a line of slope minus 1 on the right',
                        'Left: the flow with one dot at 25 above the sheet and a hole at day 3. Right: the amount curve, unchanged',
                        'A map: the last strip, divided by its width, caught between two flows, leads to the slope, and then the road forks into three cases'],
-               days='days', fast='How Fast (million m³ a day)', much='How Much (million m³)', mean='mean: 1.5 a day', now='at day 2: 2 a day', low='lowest flow: 2', high='highest flow: 2.25', wide='h = 0.5',
+               days='days', fast='How Fast (million m³ a day)', much='How Much (million m³)', mean='mean: 1.5 a day', now='at day 2 it climbs by 2 a day', low='lowest flow: 2', high='highest flow: 2.25', wide='h = 0.5',
                slope='slope', left='slope 1', right='slope −1', wrong='25', same='the same curve',
                road=[('The last strip', 'the water in the time h'), ('Divided by h', 'a rate, not an amount'), ('Caught', 'between lowest and highest'), ('h goes to 0', 'what does the slope say?'),
                      ('The flow is continuous', 'the slope is the flow'), ('The flow jumps', 'two slopes, a corner'), ('One wrong entry', 'no trace of it')]),
     'vi': dict(titles=['Đường cong lượng nước, một đường nét đứt từ 0 qua điểm ở ngày 2 với độ dốc 1,5, và một đường dốc hơn qua cùng điểm với độ dốc 2',
                        'Một dải của lưu lượng từ ngày 2 đến ngày 2,5 nằm giữa hình chữ nhật cao 2 và hình chữ nhật cao 2,25',
-                       'Trên: đường cong lượng nước với các mẩu tiếp tuyến ở ngày 0 đến ngày 4. Dưới: lưu lượng, có các độ cao 1, 1,5, 2, 2,5, 3 chính là các độ dốc ấy',
+                       'Trên: đường cong lượng nước với các tiếp tuyến ở ngày 0 đến ngày 3, mỗi đoạn dài một ngày. Dưới: lưu lượng, có các độ cao 1, 1,5, 2, 2,5, 3 chính là các độ dốc ấy',
                        'Đường cong lượng nước gần ngày 8, bên trái có một đường độ dốc 1, bên phải có một đường độ dốc trừ 1',
                        'Trái: lưu lượng có một chấm ở mức 25 phía trên tờ giấy và một lỗ hổng ở ngày 3. Phải: đường cong lượng nước không thay đổi',
                        'Bản đồ: dải cuối cùng, chia cho chiều rộng, bị kẹp giữa hai lưu lượng, dẫn đến độ dốc, rồi đường rẽ thành ba trường hợp'],
-               days='ngày', fast='sổ Nhanh (triệu m³ một ngày)', much='sổ Nhiều (triệu m³)', mean='trung bình: 1,5 một ngày', now='tại ngày 2: 2 một ngày', low='lưu lượng thấp nhất: 2', high='lưu lượng cao nhất: 2,25', wide='h = 0,5',
+               days='ngày', fast='Sổ Nhanh (triệu m³ một ngày)', much='Sổ Nhiều (triệu m³)', mean='trung bình: 1,5 một ngày', now='lúc hết ngày 2: tăng 2 triệu mỗi ngày', low='lưu lượng thấp nhất: 2', high='lưu lượng cao nhất: 2,25', wide='h = 0,5',
                slope='độ dốc', left='độ dốc 1', right='độ dốc −1', wrong='25', same='vẫn đường cong cũ',
                road=[('Dải nước cuối cùng', 'nước trong quãng h'), ('Chia cho h', 'ra tốc độ, không ra lượng'), ('Bị kẹp', 'giữa thấp nhất và cao nhất'), ('h tiến về 0', 'độ dốc cho biết điều gì?'),
                      ('Lưu lượng liên tục', 'độ dốc bằng lưu lượng'), ('Lưu lượng nhảy bậc', 'hai độ dốc, gãy góc'), ('Một số chép sai', 'không để lại dấu vết')]),
@@ -61,7 +61,11 @@ def caught(t, num):
     s.line(*at(a, float(flow(a))), *at(b, float(flow(b))), BLUE, 3.2)
     s.arrow(x0, y0, at(b, 0)[0] + 24, y0, GREY, 1.5, head=8)
     s.text(at(b, 0)[0] + 24, y0 - 9, t['days'], at='end', size=15)
-    s.text(x0, 24, t['fast'], at='start', size=15)
+    s.arrow(x0, y0, x0, 34, GREY, 1.5, head=8)
+    for y in (0, 1, 2):
+        s.line(x0 - 5, at(0, y)[1], x0, at(0, y)[1], GREY, 1.2)
+        s.text(x0 - 10, at(0, y)[1] + 5, num(y), SOFT, at='end', size=14)
+    s.text(x0 + 10, 24, t['fast'], at='start', size=15)
     s.text(x1, y0 + 22, num(2), SOFT, size=15)
     s.text(x2, y0 + 22, num(2.5), SOFT, size=15)
     s.text((x1 + x2) / 2, y0 + 22, t['wide'], bold=True)
@@ -72,22 +76,20 @@ def caught(t, num):
 
 def page(t, num):
     s = Sheet(700, 520)
-    g = Graph(s, 80, 250, 138, 22, (0, 4), (0, 8), (t['days'], t['much']), num, range(5), range(0, 9, 2))
-    h = Graph(s, 80, 482, 138, 48, (0, 4), (0, 3), (t['days'], t['fast']), num, range(5), range(4))
+    g = Graph(s, 80, 270, 138, 28, (0, 4), (0, 8), (t['days'], t['much']), num, range(5), range(0, 9, 2))
+    h = Graph(s, 80, 482, 138, 42, (0, 4), (0, 3), (t['days'], t['fast']), num, range(5), range(4))
     g.curve(amount, 0, 4, ORANGE)
     h.curve(flow, 0, 4)
     for x, y, m in PAGE:
-        d = .34
-        lo, hi = (0 if x == 0 else -d), (0 if x == 4 else d)
-        s.line(*g.at(x + lo, y + lo * m), *g.at(x + hi, y + hi * m), INK, 3)
+        if x < 4:
+            s.line(*g.at(x, y), *g.at(x + 1, y + m), INK, 2.4)
+            s.line(*g.at(x, y), *g.at(x + 1, y), GREY, 1.6, '4 4')
+            s.line(*g.at(x + 1, y), *g.at(x + 1, y + m), INK, 1.6)
+            s.text(g.at(x + 1, 0)[0] + 8, g.at(0, y + m / 2)[1] + 6, num(float(m)), at='start', bold=True)
         g.dot(x, y)
         h.dot(x, m, BLUE)
-        if x == 1:
-            s.text(g.at(x, 0)[0] + 16, g.at(0, y)[1] + 13, f"{t['slope']} {num(float(m))}", at='start', size=15)
-        elif x:
-            s.text(g.at(x, 0)[0] - 14, g.at(0, y)[1] - 12, f"{t['slope']} {num(float(m))}", at='end', size=15)
+        s.text(g.at(x, 0)[0] + (8 if x == 0 else -14), g.at(0, y)[1] - (24 if x == 0 else 12), f"{t['slope']} {num(float(m))}", at='start' if x == 0 else 'end', size=15)
         s.text(h.at(x, 0)[0] + (12 if x == 0 else -4), h.at(0, m)[1] - 12, num(float(m)), at='middle', bold=True)
-    s.text(g.at(0, 0)[0] + 52, g.at(0, 0)[1] - 26, f"{t['slope']} {num(1)}", size=15)
     return s
 
 
@@ -118,7 +120,10 @@ def wrong(t, num):
     g.ring(3, 2.5)
     x = g.at(3, 0)[0]
     s.dot(x, 40, BLUE, 6)
-    s.line(x, 50, x, g.at(0, 2.5)[1] - 9, BLUE, 1.6, '3 5')
+    s.line(x, 50, x, 76, BLUE, 1.6, '3 5')
+    s.line(x, 90, x, g.at(0, 2.5)[1] - 9, BLUE, 1.6, '3 5')
+    for y in (79, 87):
+        s.line(x - 9, y + 4, x + 9, y - 4, INK, 1.8)
     s.text(x + 14, 46, t['wrong'], at='start', bold=True)
     h = Graph(s, 424, 276, 60, 20, (0, 4), (0, 8), (t['days'], t['much']), num, range(5), range(0, 9, 2))
     h.curve(amount, 0, 4, ORANGE)

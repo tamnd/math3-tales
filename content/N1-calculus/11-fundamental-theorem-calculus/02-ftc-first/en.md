@@ -7,13 +7,13 @@ by: "The clerk of the archive, over a page that was perfectly correct"
 
 Cocoa is not ink, but it covers the same amount of paper. The clerk of the archive had gone to lunch, under his third hat, the private one. Alice and Oliver were to watch the pen for him. Oliver watched it with a full cup. When he had put the cup up again, the first page of the book How Fast was brown from day 0 to day 4. Then somebody rang at the front desk. It was a messenger from the lock, and he was in a hurry. "The flow at the end of the second day, please," he said.
 
-It had been on that page. The clerk would be away for an hour. The book How Much lay in the other room, dry and clean, and it knows nothing about flows. It only knows how much water has gone by.
+It had been on that page. The clerk would be away for an hour. The book How Much lay in the other room, dry and clean. But no flow is written in it, only the water that has gone by.
 
 Can one read in How Much what is no longer written in How Fast?
 
 ## Across the corridor
 
-Alice took the wet book under her arm and carried it across the corridor to the west room. In all the years of the archive nobody had done this. One room writes down how fast, the other writes down how much, and the two books had never lain on the same table. Now they did.
+Alice took the wet book under her arm and carried it across the corridor to the west room. In all the years of the archive nobody had done this. Professor Abel had held only copies against his window. Now the two books themselves lay side by side.
 
 The dry page shows the curve of the last tale. Up to the time $x$ the amount $F(x)=x+\frac{x^2}4$ has gone by, in million cubic metres, as long as $x$ is not more than 4.
 
@@ -42,16 +42,16 @@ A table can lead somewhere by accident. So let us look at the last strip itself.
 
 In the half day after day 2 the flow was at least 2 and at most 2.25. So the water in the strip is at least $2\cdot0.5$ and at most $2.25\cdot0.5$. We divide by the width 0.5, and the width drops out. The quotient lies between 2 and 2.25. The table says 2.125.
 
-It is the same with each width. The water divided by $h$ is caught between the lowest and the highest flow of the strip. If the strip gets thinner, these two come together, because near day 2 the flow is near 2. You name an error, say 0.01. I answer with 0.02 days, about half an hour: in this time the flow changes by $\frac{0.02}2=0.01$. So for strips no wider than that, to the right or to the left of day 2, the quotient misses 2 by at most 0.01.
+It is the same with each width. The water divided by $h$ is caught between the lowest and the highest flow of the strip. If the strip gets thinner, these two come together, because near day 2 the flow is near 2. You name an error, say 0.01. The flow is $1+\frac t2$, so it changes by half of the time that passes. I answer with 0.02 days, about half an hour, because in this time the flow changes by $\frac{0.02}2=0.01$. So for strips no wider than that, to the right or to the left of day 2, the quotient misses 2 by at most 0.01.
 
 This is the whole reason, and it needs no straight line. It only needs that the flow near a place is near the flow at this place. That is what **continuous** means.
 
 ::: {.verse}
 **How Much Explains Itself**
 
-| "How large I am," said old How Much,
-|     "The days gone by must say.
-| How fast I grow, I ask the drop
+| "The days gone by have made me large,"
+|     The old How Much would say.
+| "How fast I grow, I ask the drop
 |     That passes here today.
 |
 | "It may be large, it may be small,
@@ -62,17 +62,17 @@ This is the whole reason, and it needs no straight line. It only needs that the 
 
 ## The whole page
 
-If this works at day 2, it works at each other place of the brown page. We take any time $x$ in the first four days and a short time $h$. The water of the strip is
+If this works at day 2, it works at each other place of the brown page. We take any time $x$ in the first four days and a short time $h$. Until $x+h$ the amount is $x+h+\frac{(x+h)^2}4$, and $(x+h)^2$ is $x^2+2xh+h^2$. Take away the amount until $x$, which is $x+\frac{x^2}4$. The water of the strip remains:
 
 $$F(x+h)-F(x)=h+\frac{2xh+h^2}4$$
 
-and divided by $h$ this is $1+\frac x2+\frac h4$. When $h$ goes to 0, there remains
+Divided by $h$ this is $1+\frac x2+\frac h4$. When $h$ goes to 0, there remains
 
 $$F'(x)=1+\frac x2$$
 
 This is the page that the cocoa had covered. Oliver took a clean sheet, a ruler and the clerk's pen, and wrote it all down again.
 
-![Figure 3. Above, the page of How Much with short pieces of its tangents. Below, the page of How Fast that Oliver wrote again. The slope above is the height below.](figs/03-en.svg)
+![Figure 3. Above, the page of How Much. From a dot the tangent goes one day to the right, and it climbs by the slope. Below, the page of How Fast that Oliver wrote again. The slope above is the height below.](figs/03-en.svg)
 
 | End of day | How Much | Slope there | Written again in How Fast |
 |---:|---:|---:|---:|
@@ -82,7 +82,7 @@ This is the page that the cocoa had covered. Oliver took a clean sheet, a ruler 
 | 3 | 5.25 | 2.5 | 2.5 |
 | 4 | 8 | 3 | 3 |
 
-At the end of day 4 he looked only back, because the next days are on another page. That page was dry, and it says that from the right the slope is 3 too.
+For the end of day 4 this page has only the water before. The water after it stands on the next page, which was dry, and there the slope at day 4 comes out as 3 too.
 
 ## What How Much cannot say
 
@@ -92,9 +92,7 @@ Would it work on every page? They tried the last one, where the water turned bac
 
 There is a mistake that How Much does not even notice. In his hurry Oliver had written the 2.5 at the end of day 3 without its point. For one instant, on paper, the river flowed at 25. Alice worked out what this changes in How Much. One instant has the width 0, and 0 times 25 is 0. So nothing changes, and the slope at day 3 is 2.5, whatever the ink says. Oliver put the point in.
 
-![Figure 5. One wrong entry, at one instant. How Fast shows a dot at 25, far above the sheet. How Much is the same curve as before.](figs/05-en.svg)
-
-Where How Fast is continuous, though, the rule holds for any curve, also for one that no pen of ours has drawn. Take $f(t)=\sqrt{1+t^4}$. For its area from 0 to $x$ there is no formula made of the functions that we know. We take this on trust, because the proof is long. But we know how fast the area grows: at $x=1$ at the rate $\sqrt2$, about 1.41. Each continuous function is the speed at which some amount grows, namely its own integral function. That is why one can work with such an area without a formula, for example to find where it grows fastest.
+![Figure 5. One wrong entry, at one instant. How Fast shows a dot at 25. This is far above the sheet, so the line to it is broken. How Much is the same curve as before.](figs/05-en.svg)
 
 ## The road so far
 
@@ -103,26 +101,26 @@ Where How Fast is continuous, though, the rule holds for any curve, also for one
 ::: {.verse}
 **Two Exceptions**
 
-| But if How Fast should jump a step,
-|     My curve is bent instead.
+| "When How Fast jumps," said old How Much,
+|     "My curve is bent instead.
 | One slope is for the drop behind,
 |     And one for that ahead.
 |
-| And if one entry, only one,
+| "And if one entry, only one,
 |     Is wrong by any sum,
 | I never know, for in no time
-|     No water here can come.
+|     No water here can come."
 :::
 
 The clerk came back from lunch and changed his hat. He went through the clean page from top to bottom, and he found every number right. Then he took out his glasses and went through it a second time. It was correct, he said, but it was not his. His twos have no tail. Oliver looked at his shoes, and there was cocoa on them too.
 
-The clerk was not angry. But the total of the whole of March was due, and he put a box of pencils before Oliver, thirty-one of them, one for each day of strips. Oliver sharpened the first one slowly. Now we know that How Much has the flow as its slope. Must one still cut a month into strips to know what it adds up to?
+The clerk was not angry. But the total of the whole of March was due, and he put a box of pencils before Oliver, thirty-one of them, one for each day of strips. Oliver sharpened the first one slowly and looked across the corridor. Perhaps the dry book knew something about sums as well.
 
 ## The mathematical secret
 
 > **First part of the fundamental theorem of calculus.** Let $f$ be integrable on $[a,b]$ and $\displaystyle F(x)=\int_a^x f(t)\,dt$. If $f$ is continuous at the place $c$ in $[a,b]$, then $F$ is differentiable at $c$, and $F'(c)=f(c)$. At the ends $a$ and $b$ this means the derivative from one side.
 >
-> **For a continuous function.** If $f$ is continuous on $[a,b]$, then $F'(x)=f(x)$ for each $x$ in $[a,b]$. So each continuous function is the derivative of a function.
+> **For a continuous function.** If $f$ is continuous on $[a,b]$, then $F'(x)=f(x)$ for each $x$ in $[a,b]$. So each continuous function is the derivative of a function, its own integral function.
 >
 > **Other ends.** If $f$ is continuous, then the integral from $x$ to $b$ has the derivative $-f(x)$. If the upper end is $u(x)$ and $u$ is differentiable, then the integral from $a$ to $u(x)$ has the derivative $f(u(x))\cdot u'(x)$.
 
@@ -130,7 +128,9 @@ How to read the signs: **differentiable** at $c$ means that the quotient $\frac{
 
 Why this is true: let $\varepsilon>0$ be an error. Because $f$ is continuous at $c$, there is a $\delta>0$ such that $f(t)$ differs from $f(c)$ by at most $\varepsilon$ for all $t$ in $[a,b]$ that are nearer to $c$ than $\delta$. For $0<h<\delta$ the strip from $c$ to $c+h$ then lies between $(f(c)-\varepsilon)h$ and $(f(c)+\varepsilon)h$. Divide by $h$: the quotient differs from $f(c)$ by at most $\varepsilon$. For $-\delta<h<0$ take the strip from $c+h$ to $c$. Its width is $-h$, and $F(c+h)-F(c)$ is minus its area. The two minus signs cancel, and the result is the same.
 
-For the other ends: the integral from $x$ to $b$ is $F(b)-F(x)$, and the first term is a fixed number. The integral from $a$ to $u(x)$ is $F(u(x))$, and the chain rule of Chapter 7 gives its derivative.
+For the other ends: the integral from $x$ to $b$ is $F(b)-F(x)$, and the first term is a fixed number. The integral from $a$ to $u(x)$ is $F(u(x))$. The chain rule of Chapter 7 says that a function inside a function has the outer slope times the inner slope, and this gives the rule. For example, let the end be $2x$. When $x$ grows by $h$, the end moves on by $2h$, so the new strip is twice as wide. The amount grows at the rate $f(2x)\cdot2$.
+
+The theorem also helps where no formula does. Take $f(t)=\sqrt{1+t^4}$. For its area from 0 to $x$ there is no formula made of the functions that we know. We take this on trust, because the proof is long. But we know how fast the area grows: at $x=1$ at the rate $\sqrt2$, about 1.41.
 
 If $f$ is not continuous at $c$, then the theorem says nothing there. $F$ may have a corner, as at day 8. It may also have a derivative that is not $f(c)$, as at the wrong entry.
 
