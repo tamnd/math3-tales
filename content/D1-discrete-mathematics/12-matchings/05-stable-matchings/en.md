@@ -114,7 +114,7 @@ Is that always so? Call a player *possible* for a singer if the two are together
 
 First, P is possible for S. So there is a stable plan in which S and P are together. In that plan T has another player, and this other one is possible for T.
 
-Second, T has not yet heard a no from any possible player, because the no to S was the first of this kind. T goes down the list and has come to P. So T likes P better than the other one.
+Second, T has not yet heard a no from any possible player, because the no to S was the first of this kind. T goes down the list and has come to P without a no from the other one. So T likes P better than the other one.
 
 Third, P likes T better than S. So in that plan T and P would run away together, and it was not stable at all. Therefore the first no of this kind never comes. Those who knock get the best that a stable plan can give them.
 

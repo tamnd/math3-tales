@@ -114,7 +114,7 @@ Có phải bao giờ cũng thế không? Ta nói một người đệm ở *tron
 
 Thứ nhất, P ở trong tầm với của S. Vậy có một kế hoạch ổn định trong đó S và P ở cùng nhau. Trong kế hoạch ấy T đi với một người đệm khác, và người này ở trong tầm với của T.
 
-Thứ hai, T chưa bị người đệm nào trong tầm với từ chối, vì câu "không" với S là câu đầu tiên thuộc loại này. T đi xuống theo danh sách của mình và bây giờ đã đến P. Vậy T thích P hơn người đệm khác kia.
+Thứ hai, T chưa bị người đệm nào trong tầm với từ chối, vì câu "không" với S là câu đầu tiên thuộc loại này. T đi xuống theo danh sách của mình và bây giờ đã đến P mà chưa bị người đệm khác kia từ chối. Vậy T thích P hơn người đệm khác kia.
 
 Thứ ba, P quý T hơn S. Thế thì trong kế hoạch ấy T và P sẽ bỏ đi với nhau, và nó chẳng ổn định chút nào. Vậy câu "không" đầu tiên thuộc loại này không bao giờ có. Người đi gõ cửa được phần tốt nhất mà một kế hoạch ổn định có thể cho mình.
 
