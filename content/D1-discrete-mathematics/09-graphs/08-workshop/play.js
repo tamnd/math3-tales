@@ -48,7 +48,7 @@ Tales.start('moving-pins', (box, lang) => {
     if (tried) {
       const top = best();
       s += vi ? ` Trong cả 720 cách đặt ghim, nhiều nhất là ${top} sợi khớp.` : ` Among all 720 ways to place the pins the best has ${top} good threads.`;
-      s += top === 7 ? (vi ? ' Tấm này làm xong được.' : ' This plate can be finished.') : (vi ? ' Tấm này không bao giờ xong. Hãy tìm một tam giác trong các sợi dây.' : ' This plate can never be finished. Look for a triangle of threads.');
+      s += top === 7 ? (vi ? ' Tấm này làm xong được.' : ' This plate can be finished.') : (vi ? ' Tấm này không bao giờ xong. Bạn thử tìm một tam giác trong các sợi chỉ.' : ' This plate can never be finished. Look for a triangle of threads.');
     }
     say.textContent = s;
   }
