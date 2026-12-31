@@ -46,4 +46,5 @@ if __name__ == '__main__':
     assert recipe(2024) == [2, 2, 2, 11, 23] and len(divisors(2024)) == 16
     for n in range(1, 500):  # the square of a number has each prime an even number of times, and twice a square has the 2 an odd number of times
         assert all(k % 2 == 0 for k in Counter(recipe(n * n)).values()) and Counter(recipe(2 * n * n))[2] % 2 == 1
+    assert gcd(24, 36) == 12 == 2 ** 2 * 3 and 24 * 36 // 12 == 72 == 2 ** 3 * 3 ** 2 and 4 * 9 == 36 and recipe(24) == [2, 2, 2, 3]
     print('ok')

@@ -17,7 +17,7 @@ TEXT = {
                ('One recipe for each', 'number from 2 up'), ('Each divisor', 'is a choice of stamps')]),
     'vi': dict(
         titles=['Ba lá thư đến nhà số 12', 'Hai con đường từ 360 đi xuống', 'Hai chậu có tích bằng nhau', 'Nhà số 60 ở Phố Chẵn', 'Tem của 360 chia làm hai phần', 'Điều gì dựa vào điều gì trong truyện 9.3'],
-        house='nhà số {}', street='Phố Chẵn', o='Oliver', a='Alice', same='vẫn sáu mảnh ấy', left='chậu trái', right='chậu phải', out='ra cùng nhau', stay='hai tích vẫn bằng nhau',
+        house='nhà số {}', street='Phố Chẵn', o='Oliver', a='Alice', same='vẫn sáu mảnh ấy', left='chậu trái', right='chậu phải', out='cùng rời chậu', stay='hai tích vẫn bằng nhau',
         boxes=[('Bổ đề Euclid', 'từ truyện 9.1'), ('Có công thức', 'từ Chương 7'), ('Không có công thức thứ hai', 'tem rời chậu từng đôi'),
                ('Mỗi số từ 2 trở lên', 'có một công thức duy nhất'), ('Mỗi ước', 'là một cách chọn tem')]),
 }
@@ -66,10 +66,11 @@ def ways(t, num):
 
 def bowls(t, num):
     s = Sheet(700, 270)
-    for x, name, rest in ((30, 'left', ('?', '?', '?')), (430, 'right', ('?', '?', '?'))):
+    for x, name, rest in ((30, 'left', 2), (430, 'right', 3)):
         s.path(f'M{x} 96C{x + 10} 236 {x + 230} 236 {x + 240} 96Z', SAND, INK, 2.5)
-        for i, words in enumerate(rest):
-            stamp(s, x + 32 + 62 * i, 114, words, 52, 42, BLUE)
+        for i in range(rest):
+            stamp(s, x + 30 + 48 * i, 114, '?', 42, 38, BLUE)
+        s.text(x + 48 + 48 * rest, 140, '. . .', size=22, bold=True)
         s.text(x + 120, 236, t[name], size=18, bold=True)
     stamp(s, 214, 28, 7, 52, 42, ORANGE)
     stamp(s, 434, 28, 7, 52, 42, ORANGE)

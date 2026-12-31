@@ -20,7 +20,7 @@ His aunt lives in house 12, and he wanted to send her a letter that looked like 
 | They changed the house by not one door,
 |     However many there.
 | And so he stuck on twenty more
-|     With all the greater care.
+|     And left no corner bare.
 |
 | The letter stood up, stiff and proud,
 |     But no one knows to whom,
@@ -28,9 +28,9 @@ His aunt lives in house 12, and he wanted to send her a letter that looked like 
 |     The address has no room.
 :::
 
-![Figure 1. All these letters go to house 12. Only the first one is a recipe that tells something.](figs/01-en.svg)
+![Figure 1. All these letters go to house 12, but the third has no room left for the number. Only the first shows the recipe with nothing to spare.](figs/01-en.svg)
 
-She put the letter over the steam, and it took her an hour. Then she threw the rest of the sheet into the stove. If stamps with a 1 are allowed, no house has one recipe. It has a recipe with no one, a recipe with one one, with two, with sixty. That is the reason why 1 is not called a prime. It is nothing against the number 1. One only wants to be able to say "the recipe of 12", and mean one thing.
+She put the letter over the steam, and it took her an hour. Then she threw the rest of the sheet into the stove. If stamps with a 1 are allowed, no house has one recipe. It has a recipe with no one, a recipe with one one, with two, with sixty. That is the reason why 1 is not called a prime. One wants to be able to say "the recipe of 12" and mean one thing.
 
 But was it now one thing? The ones were burnt, and the question from last night was still there. Suppose one sees only the number of the house. Is it certain which primes were on the letter?
 
@@ -51,27 +51,27 @@ Alice began with $360=8\cdot45$. Her 8 became $2\cdot2\cdot2$, and her 45 became
 
 After the first step they had not one number in common. At the end both had three twos, two threes and one five.
 
-Oliver found this natural. A thing falls into its smallest parts, and what the smallest parts are does not depend on who drops it. That sounds good. But it is a comparison with a plate, and not a reason. And one house of all houses proves nothing for the others.
+Oliver found this natural. A plate that falls breaks into pieces, and which pieces they are does not depend on who dropped it. Does it not? At home he had seen two plates of the same set break in two different ways. So the plate proves nothing, and house 360 proves nothing for the other houses.
 
-So he looked for a counterexample, which was fair of him, for he believed that there was none. He wanted two letters with different primes to the same house. He got near. The stamps 19 and 29 lead to house 551, and the stamps 2, 5, 5 and 11 lead to house 550, next door. The stamps 7, 11 and 13 lead to 1001, and 17 and 59 to 1003. Often he missed by one or two. Why does one never hit?
+So he looked for a counterexample, although he believed that there was none. He wanted two letters with different primes to the same house. He got near. The stamps 19 and 29 lead to house 551, and the stamps 2, 5, 5 and 11 lead to house 550, next door. The stamps 7, 11 and 13 lead to 1001, and 17 and 59 to 1003. Often he missed by one or two. Why does one never hit?
 
 ## Two bowls
 
 Alice set two bowls on the table. In each of them, she said, let there be the stamps of a letter, all primes, and let both letters go to the same house. We do not know the house, and we do not know the stamps. We take one stamp out of the left bowl. Say that it is a 7.
 
-What do we know of the right bowl? The 7 goes into the product of the left bowl, since it is one of its factors. The product of the right bowl is the same number, so 7 goes into that product too. On Monday (tale 9.1) they had seen what a prime does then: it goes into one of the factors. So 7 goes into one of the stamps on the right. But that stamp is a prime as well. Its only divisors are 1 and itself, and 7 is not 1. So that stamp is a 7.
+What do we know of the right bowl? The 7 goes into the product of the left bowl, since it is one of its factors. The product of the right bowl is the same number, so 7 goes into that product too. On Monday (tale 9.1) they had seen what a prime does then: it goes into one of the factors. There it was a product of two factors, and here there may be more, say $a\cdot b\cdot c$. But then 7 goes into $a$ or into $b\cdot c$, and in the second case into $b$ or into $c$. With still more factors one goes on in the same way. So 7 goes into one of the stamps on the right. But that stamp is a prime as well. Its only divisors are 1 and itself, and 7 is not 1. So that stamp is a 7.
 
 Take both sevens away. Each product is now a seventh of what it was, and so the two are equal again. The game can go on with the next stamp.
 
-![Figure 3. Two bowls with the same product. Each stamp on the left has a partner on the right, and they leave together.](figs/03-en.svg)
+![Figure 3. Two bowls with the same product. How many stamps lie in each, nobody knows yet. The two sevens leave together.](figs/03-en.svg)
 
 In this way the stamps leave in pairs, until one bowl is empty. The product of an empty bowl counts as 1, for that is what is left when the last stamp has been divided out. Then the other bowl has the product 1 too. Can there be a stamp in it? No, since each stamp is at least 2. So both bowls become empty at the same time, and each stamp had its partner. The two letters had the same stamps, each of them equally often.
 
-This is the sentence on which the whole of arithmetic with primes stands. Each number from 2 up is a product of primes, and in one way only, if one does not count the order. It is called the **fundamental theorem of arithmetic**. That a recipe exists was known from Chapter 7. That there is no second one was Alice's part.
+This sentence is called the **fundamental theorem of arithmetic**. Each number from 2 up is a product of primes, and in one way only, if one does not count the order. That there is a recipe was known from Chapter 7, and Alice's bowls showed that there is no second one.
 
 ## Even Street
 
-Where in this proof was the plate that falls to pieces? Nowhere. The proof needed Euclid's lemma, and without it the sentence is false. The postmistress knew a place where one can see it.
+The proof with the bowls did not need the plate. It needed Euclid's lemma. Suppose that there were a place where this lemma does not hold. Could a house there have two recipes? The postmistress knew such a place.
 
 At the edge of the town lies Even Street. Its houses have only even numbers, its people know no other numbers, and they have their own printer. He prints a stamp for each even number that is not a product of two even numbers. So there is a stamp 2, a stamp 6, a stamp 10 and also a stamp 30, because $2\cdot15$, $3\cdot10$ and $5\cdot6$ all need an odd number, and there are none in Even Street. For the people there, these stamps cannot be taken apart. They are their primes.
 
@@ -81,7 +81,7 @@ And how does one write to house 60?
 
 With 2 and 30, or with 6 and 10. All four stamps are smallest parts, and still there are two recipes. The mail to house 60 is a matter of dispute there.
 
-Where does the game with the two bowls stop? Take the 2 out of the left bowl. It goes into the product 60 on the right, because $60=2\cdot30$, and 30 is even. But it goes neither into 6 nor into 10, since for that one would need the numbers 3 and 5. A factor that is in the product and in none of the parts, that was the bag of six on Monday. So "cannot be taken apart" is not enough. What makes the recipe certain is the other property: a prime that goes into a product goes into one of the factors.
+Where does the game with the two bowls stop? Take the 2 out of the left bowl. It goes into the product 60 on the right, because $60=2\cdot30$, and 30 is even. But it goes neither into 6 nor into 10, since for that one would need the numbers 3 and 5. So the 2 goes into the product and into none of its factors. The bag of six on Monday did the same with $4\cdot9$. So "cannot be taken apart" is not enough. What makes the recipe certain is the other property: a prime that goes into a product goes into one of the factors.
 
 ## What one can read from the stamps
 
@@ -102,19 +102,19 @@ So one gets each divisor by choosing some of these stamps. One takes no 2, one, 
 
 There are $4\cdot3\cdot2=24$ divisors, none is missing, and none stands twice. Without the theorem nobody could promise the last two things.
 
-There is a price. One has to have the stamps first. For 360 this takes a minute. For a number with many hundreds of digits it can be hopeless. No fast way is known that works for all of them. One knows only that the one recipe exists. In tale 9.7 somebody will make good use of this.
+There is a price. One has to have the stamps first. For 360 this takes a minute. For a number with many hundreds of digits it can be hopeless. With the machines that exist, nobody knows a fast way that works for all of them. One knows only that the one recipe exists. In tale 9.7 somebody will make good use of this.
 
 ## The road so far
 
-![Figure 6. What lies on what. Two reasons meet in the theorem: one says that there is a recipe, the other that there is no second one.](figs/06-en.svg)
+![Figure 6. What lies on what. Two reasons meet in the theorem, one from Chapter 7 and one from the bowls.](figs/06-en.svg)
 
 ::: {.verse}
 **Two Bowls**
 
 | Two bowls lead to the same front door,
 |     A seven lies in one.
-| The second holds a seven, or
-|     The thing cannot be done.
+| The other has one too in store,
+|     And so the game's begun.
 |
 | Take both away. What's left agrees.
 |     Take two, and two again.
@@ -127,14 +127,14 @@ In the evening they put the last stamps in order, and the postmistress wound up 
 ## The mathematical secret
 
 > **Fundamental theorem of arithmetic.** Each natural number $n\ge2$ is a product of primes. The product is unique up to the order of the factors.
->
-> With equal primes collected one writes $n=p_1^{a_1}\cdot p_2^{a_2}\cdots p_k^{a_k}$, where $p_1<p_2<\ldots<p_k$ are primes and the exponents $a_1,\ldots,a_k$ are at least $1$.
 
-An exponent says how often a prime occurs, so $360=2^3\cdot3^2\cdot5$ stands for three twos, two threes and one five.
+An exponent says how often a prime occurs, so $360=2^3\cdot3^2\cdot5$ stands for three twos, two threes and one five. In letters:
+
+> With equal primes collected one writes $n=p_1^{a_1}\cdot p_2^{a_2}\cdots p_k^{a_k}$, where $p_1<p_2<\ldots<p_k$ are primes and the exponents $a_1,\ldots,a_k$ are at least $1$.
 
 **Proof of uniqueness.** Let $p_1\cdots p_r=q_1\cdots q_s$ with primes on both sides. Then $p_1$ divides the right side, and by Euclid's lemma it divides one of the $q$. Both are primes, so $p_1$ is equal to that $q$. Divide both sides by it and go on in the same way. If one side has no factor left, it is $1$, and then the other side has none left either, because each prime is at least $2$.
 
-**What it gives.** The number $n=p_1^{a_1}\cdots p_k^{a_k}$ has $(a_1+1)(a_2+1)\cdots(a_k+1)$ positive divisors. In the greatest common divisor of two numbers each prime stands with the smaller of its two exponents, and in the least common multiple with the larger one.
+**What it gives.** The number $n=p_1^{a_1}\cdots p_k^{a_k}$ has $(a_1+1)(a_2+1)\cdots(a_k+1)$ positive divisors. Take also $24=2^3\cdot3$ and $36=2^2\cdot3^2$. A common divisor has at most two twos, because 36 has no more, and at most one three, because 24 has no more. So the greatest one is $2^2\cdot3=12$. In general each prime stands in the greatest common divisor with the smaller of its two exponents. In the least common multiple it stands with the larger one, here $2^3\cdot3^2=72$.
 
 ## Alice's notebook
 
@@ -142,7 +142,7 @@ An exponent says how often a prime occurs, so $360=2^3\cdot3^2\cdot5$ stands for
 |---|---|---|
 | One recipe for each number | Two ways down from 360, the same six stamps | One may say "the" primes of a number |
 | Why there is no second one | Two bowls, and the stamps leave in pairs | The proof with Euclid's lemma |
-| 1 is not a prime | A letter with sixty useless stamps | Without this the sentence would be false |
+| 1 is not a prime | A letter with sixty useless stamps | Otherwise 12 would have endless recipes |
 | It can fail | House 60 in Even Street | "Cannot be taken apart" is not enough |
 | Divisors are choices of stamps | 4 times 3 times 2 for 360 | Count and find all divisors |
 
