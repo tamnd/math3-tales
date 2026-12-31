@@ -16,7 +16,7 @@ def hill(x):
 
 def biscuits(t, num):
     s = Sheet(700, 300)
-    for i, (count, words) in enumerate(zip((3, 4, 5), t['count'])):
+    for i, (count, words) in enumerate(zip((3, 4, 5), t['count'], strict=True)):
         x0 = 30 + i * 226
         s.text(x0 + 95, 34, words, size=16, bold=True)
         for j, row in enumerate(sorted((r for r in rows(5) if len(r) == count), reverse=True)):
@@ -75,7 +75,7 @@ def taps(t, num):
     s = Sheet(700, 300)
     for r in range(6):
         cuts = [10] + [x for x in range(10 + 45 * (r % 2), 690, 90) if x > 10] + [690]
-        for a, b in zip(cuts, cuts[1:]):
+        for a, b in zip(cuts, cuts[1:], strict=False):
             s.rect(a, 14 + r * 45, b - a, 45, SAND, 'white', 3)
     s.line(40, 90, 660, 90, GREY, 12)
     for i in range(4):

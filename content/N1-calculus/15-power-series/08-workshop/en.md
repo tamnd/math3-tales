@@ -72,7 +72,7 @@ On a screen each handle is a slider, and below the wall stands the largest dista
 ::: {.play #lamp-handles}
 ![Figure 3. The hill (dashed) and the light of the lamp for the labels 1, 0, −1. In the middle they agree very well, and at the marks −1 and 1 they are half a span apart.](figs/03-en.svg)
 
-On paper: the hill has at the marks $0$, $0.25$, $0.5$, $0.75$ and $1$ the heights $1$, $0.94$, $0.8$, $0.64$ and $0.5$, and to the left it is the same. Choose three labels, calculate the five heights of your lamp and look for the largest difference. With $1,0,-1$ the heights are $1$, $0.94$, $0.75$, $0.44$ and $0$, so at mark $1$ you are $0.5$ away. Change one label after the other.
+On paper: the hill has at the marks $0$, $0.25$, $0.5$, $0.75$ and $1$ the heights $1$, $0.94$, $0.8$, $0.64$ and $0.5$, and to the left it is the same. Choose three labels, calculate the five heights of your lamp and look for the largest difference. With $1,0,-1$ the heights are $1$, $0.94$, $0.75$, $0.44$ and $0$, so at mark $1$ you are $0.5$ away. If the label of wick $1$ is not $0$, calculate the marks on the left too. Change one label after the other.
 :::
 
 ## Puzzles

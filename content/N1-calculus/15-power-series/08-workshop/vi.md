@@ -72,7 +72,7 @@ Trên màn hình, mỗi tay quay là một thanh trượt, và dưới bức tư
 ::: {.play #lamp-handles}
 ![Hình 3. Ngọn đồi (nét đứt) và ánh sáng của đèn khi các nhãn là 1, 0, −1. Ở giữa thì rất khớp, còn ở vạch −1 và 1 thì cách nhau nửa gang.](figs/03-vi.svg)
 
-Trên giấy: ở các vạch $0$; $0{,}25$; $0{,}5$; $0{,}75$ và $1$, ngọn đồi cao $1$; $0{,}94$; $0{,}8$; $0{,}64$ và $0{,}5$, bên trái cũng vậy. Chọn ba nhãn, tính năm độ cao của đèn bạn, rồi tìm chỗ chênh nhiều nhất. Với $1,0,-1$ thì các độ cao là $1$; $0{,}94$; $0{,}75$; $0{,}44$ và $0$, nên ở vạch $1$ bạn lệch $0{,}5$. Hãy đổi từng nhãn một.
+Trên giấy: ở các vạch $0$; $0{,}25$; $0{,}5$; $0{,}75$ và $1$, ngọn đồi cao $1$; $0{,}94$; $0{,}8$; $0{,}64$ và $0{,}5$, bên trái cũng vậy. Chọn ba nhãn, tính năm độ cao của đèn bạn, rồi tìm chỗ chênh nhiều nhất. Với $1,0,-1$ thì các độ cao là $1$; $0{,}94$; $0{,}75$; $0{,}44$ và $0$, nên ở vạch $1$ bạn lệch $0{,}5$. Nếu nhãn của sợi số $1$ khác $0$ thì tính cả các vạch bên trái. Hãy đổi từng nhãn một.
 :::
 
 ## Câu đố

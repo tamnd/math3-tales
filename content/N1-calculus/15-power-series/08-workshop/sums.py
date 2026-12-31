@@ -39,11 +39,15 @@ if __name__ == '__main__':
     for _ in range(5):
         power = times(power, SHORT)
         table.append((power + [0] * 6)[1:6])
-    assert table == [[1, 1, 0, 0, 0], [0, 1, 2, 1, 0], [0, 0, 1, 3, 3], [0, 0, 0, 1, 4], [0, 0, 0, 0, 1]] and [sum(c) for c in zip(*table)] == [1, 2, 3, 5, 8]
+    assert table == [[1, 1, 0, 0, 0], [0, 1, 2, 1, 0], [0, 0, 1, 3, 3], [0, 0, 0, 1, 4], [0, 0, 0, 0, 1]]
+    assert [sum(c) for c in zip(*table, strict=True)] == [1, 2, 3, 5, 8]
     assert str(10 ** 27 // 998998999)[:19] == '1001002004007013024'
     # the hill lamp near mark 0 and at the edge
-    assert [f'{float(4 * v):.6f}' for v in NEAR] == ['3.183264', '3.140597', '3.141621', '3.141592'] and [f'{float(4 * v):.3f}' for v in EDGE] == ['4.000', '2.667', '3.467', '2.895']
-    assert f'{pi:.6f}' == '3.141593' and abs(float(4 * NEAR[3]) - pi) < 1.2e-6 and [f'{float(x):.7f}' for x in (F(1, 5), F(1, 375), F(1, 15625), F(1, 546875), F(1, 239))] == ['0.2000000', '0.0026667', '0.0000640', '0.0000018', '0.0041841']
+    assert [f'{float(4 * v):.6f}' for v in NEAR] == ['3.183264', '3.140597', '3.141621', '3.141592']
+    assert [f'{float(4 * v):.3f}' for v in EDGE] == ['4.000', '2.667', '3.467', '2.895']
+    assert f'{pi:.6f}' == '3.141593' and abs(float(4 * NEAR[3]) - pi) < 1.2e-6
+    assert [f'{float(x):.7f}' for x in (F(1, 5), F(1, 375), F(1, 15625), F(1, 546875), F(1, 239))] == [
+        '0.2000000', '0.0026667', '0.0000640', '0.0000018', '0.0041841']
     assert F(1, 3 * 239 ** 3) < F(1, 40 * 10 ** 6) and 2 * 200000 + 1 > 4 * 10 ** 5
     assert 24 * 3.125 == 75 and round(76 / 24, 2) == 3.17 and round(75 / 24, 2) == 3.12
     # the lamp with handles

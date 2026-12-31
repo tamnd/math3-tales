@@ -30,7 +30,7 @@ Tales.start('lamp-handles', (box, lang) => {
     const w = worst(1), near = worst(.3);
     c.forEach((v, i) => { shown[i].textContent = num(v, 2); sliders[i].value = Math.round(v * 20); sliders[i].setAttribute('aria-valuetext', num(v, 2)); });
     let s = vi ? `Lệch nhiều nhất ${num(w.far, 3)} gang, ở vạch ${num(w.at, 2)}. ` : `Largest distance ${num(w.far, 3)} spans, at mark ${num(w.at, 2)}. `;
-    s += vi ? `Từ −0,3 đến 0,3 chỉ lệch nhiều nhất ${num(near.far, 3)}. ` : `From −0.3 to 0.3 it is at most ${num(near.far, 3)}. `;
+    s += vi ? `Từ −0,3 đến 0,3 lệch nhiều nhất ${num(near.far, 3)}. ` : `From −0.3 to 0.3 it is at most ${num(near.far, 3)}. `;
     if (w.far <= .05 + SMALL) s += vi ? 'Đến 1/20 gang rồi! Với các nấc này thì không thể gần hơn. Giờ thử bấm "Nhãn của ngọn đồi" và so hai con số.' : 'That is 1/20! With these steps nobody comes nearer. Now press "Labels of the hill" and compare both numbers.';
     else if (w.far <= .1 + SMALL) s += vi ? 'Tới đích. Có đến gần được 1/20 không?' : 'You have reached the goal. Can you come as near as 1/20?';
     else if (c[0] === 1 && c[1] === 0 && c[2] === -1) s += vi ? 'Đây là các nhãn thật của ngọn đồi: rất khớp ở giữa, nhưng lệch ở hai đầu.' : 'These are the true labels of the hill: very good in the middle, but not at the ends.';
