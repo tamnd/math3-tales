@@ -130,7 +130,7 @@ In the orchard $p(\text{loam},5)=1/20$ and $p_X(\text{loam})=1/4$, so $p(5\mid\t
 ## Think about it
 
 1. In a school, $12$ children in the first class have on average $3$ pencils each, and $4$ children in the second class have on average $7$. What is the mean number of pencils of all children? What would Oliver say?
-2. The gardener's one word for Alice is "clay". What are the chances of $4$, $5$ and $6$ baskets? Work out her best guess from these chances.
+2. Another guest hears the word "clay". What are the chances of $4$, $5$ and $6$ baskets? Work out the best guess from these chances.
 3. Three trees gave six baskets, two on clay and one on loam. The gardener says "six" and nothing else. What is the chance that the tree stands on loam?
 
 ::: {.answers}

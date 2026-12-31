@@ -125,7 +125,7 @@ Trong vườn táo, $p(\text{đất thịt};5)=1/20$ và $p_X(\text{đất thị
 ## Thử nghĩ xem
 
 1. Lớp Một có $12$ em, trung bình mỗi em $3$ cây bút chì. Lớp Hai có $4$ em, trung bình mỗi em $7$ cây. Tính chung cả hai lớp thì trung bình mỗi em có mấy cây? Oliver sẽ nói bao nhiêu?
-2. Lời mách cho Alice là "đất sét". Xác suất của $4$, $5$ và $6$ giỏ là bao nhiêu? Hãy tính phỏng đoán tốt nhất từ các xác suất ấy.
+2. Một người khách khác được mách là "đất sét". Xác suất của $4$, $5$ và $6$ giỏ là bao nhiêu? Hãy tính phỏng đoán tốt nhất từ các xác suất ấy.
 3. Có ba cây cho sáu giỏ, hai cây trên đất sét và một cây trên đất thịt. Bác làm vườn chỉ nói "sáu". Xác suất để cây ấy mọc trên đất thịt là bao nhiêu?
 
 ::: {.answers}
