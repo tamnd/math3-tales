@@ -24,7 +24,7 @@ A tale tells again what it needs from this table.
 | 11.1 | In a tree there is exactly one way between each two islands | There is always another way round | Two ways that part and meet again make a ring |
 | 11.1 | A tree is on the edge from both sides: one cable less and it falls apart, one more and it has a ring | One can save one cable somewhere | A cable is cut, and a cable is added |
 | 11.1 | Of "one piece", "no ring" and "one less" any two give the third, and one alone gives nothing | n - 1 cables are enough | Six cables, seven islands and four dark ones |
-| 11.1 | The cheapest net is not the safest one | A ring is always a mistake | The mayors vote about a storm |
+| 11.1 | A spare cable guards its own ring against one break, and no other cable | A spare cable makes the whole net safe | The mayors vote about a storm |
 | 11.2 | A leaf is a dot with one line. Each tree with two or more dots has at least two leaves | A net could have no end | The longest walk stops at both ends |
 | 11.2 | A tree without a leaf is a tree again | One may begin anywhere | Oliver winds up a cable in the middle, and four islands are dark |
 | 11.2 | So one can prove things about trees by taking leaves away: count of lines, two colours | One must build trees up to prove something | Red and white lamps |
@@ -47,9 +47,9 @@ A tale tells again what it needs from this table.
 | 11.5 | A root gives each dot a parent, a depth and children | A tree has its own top | One net held up at two islands |
 | 11.5 | The list of parents is enough to store the tree | One needs a drawing | The list on the wall of the light works |
 | 11.5 | Binary tree: left and right are different places | A left child and a right child are the same drawing | Two plans with two questions |
-| 11.5 | At most 2^d dots at depth d. Twenty questions tell 1 048 576 things apart, and no plan does better | More cleverness beats the count | Dallisk has a whole number up to a million in her mind |
+| 11.5 | At most 2^d dots at depth d. Twenty turns tell 1 048 576 things apart, and no plan does better | More cleverness beats the count | Dallisk has a whole number up to a million in her mind |
 | 11.5 | A question is good if it cuts in half | A lucky guess is a plan | Oliver asks for one island after the other |
-| 11.5 | Sorting needs at least as many comparisons as the depth of a tree with n! ends | Three ropes need two comparisons | Three ropes that all look the same |
+| 11.5 | Sorting needs at least as many comparisons as the depth of a tree with n! ends. For four ropes five are needed, and five are enough | Three ropes need two comparisons | Three ropes that all look the same |
 | 11.5 | Binary trees with n dots: split at the root, and get 1, 1, 2, 5, 14 | One counts them by drawing | Five plans with three questions |
 | 11.6 | Trees with names: two nets are equal when they have the same list of cables | One counts shapes | Sixteen nets, two shapes |
 | 11.6 | The code: take away the smallest leaf, write its neighbour, stop at two | A net needs all its cables in the telegram | A telegraph office where each number costs |
@@ -81,6 +81,11 @@ A tale tells again what it needs from this table.
 | --- | --- |
 | net, "tấm lưới" | A tree or a set of cables, before the word tree comes. Never a fishing net |
 | part, "mảng" | A connected component |
+| question, "câu hỏi", and turn, "lượt hỏi" | In 11.5 a question stands on the plan, and a turn is one question asked and answered |
+| end, "lá" | An end of a plan in 11.5 |
+| star, "ngôi sao", and row, "dãy" | The nets with the most and the fewest leaves |
+| model net, "tấm lưới mẫu" | A cheapest net that the proof of 11.4 holds in mind |
+| to close a bridge, "bỏ cầu", and to pull it tight, "kéo sát" | Deletion and contraction in 11.7. "Đóng cầu" could mean to build a bridge |
 | ring, "vòng" | A cycle |
 | leaf, "lá" | A dot of degree 1. The Vietnamese tale of the codes has telegrams ("bức điện") and no letters ("lá thư"), so that "lá" has one meaning |
 | cable, "sợi cáp" | A line of the net. A bridge between islands is "chiếc cầu", and "cây" alone is always a tree |
@@ -89,4 +94,4 @@ The title of 11.6 differs from the plan of the volume: "A Telegram for Each Tree
 
 ## The workshop
 
-Three experiments: a ring game with eight peas and toothpicks (parts, cables, rings), the cheapest net on a new map with thirteen bridges (price 47, 308 nets), and a game with telegrams for two people. Two plays: the reader buys a net on the new map, and the reader writes a telegram for a wish and sees the net. Then come nine puzzles, one table and one poem. The door leads to the dance of Chapter 12, where each person needs one partner.
+Three experiments: a ring game with eight peas and toothpicks (parts, cables, rings), the cheapest net on a new map with thirteen bridges (price 47, 308 nets), and a game with telegrams for two people. Two plays: the reader buys a net on the new map, and the reader writes a telegram for a wish and sees the net. Then come eight puzzles, one table and one poem. The door leads to the dance of Chapter 12, where each person needs one partner.

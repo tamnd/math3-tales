@@ -91,7 +91,6 @@ if __name__ == '__main__':
     assert [leaves.count(k) for k in range(2, 6)] == [360, 720, 210, 6]
     assert sum(degrees(read(w))[1] == 4 for w in words) == 20 == 4 * 5
     assert all(leaves[i] == 6 - len(set(w)) for i, w in enumerate(words))
-    assert 6 * 5 * 4 * 3 == 360
 
     # The puzzles
     assert 2 - 8 + 9 == 3

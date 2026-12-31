@@ -12,17 +12,17 @@ TABLE = {1: (30, 34), 2: (92, 28), 3: (178, 42), 4: (46, 100), 5: (118, 166), 6:
 TEXT = {
     'en': dict(
         after='toothpicks: {}',
-        titles=['Eight peas after one, three and five toothpicks. In the last picture three parts are left',
+        titles=['Eight peas after one, three and five toothpicks',
                 'The map with the islands P to W and thirteen bridges with prices from 2 to 15',
                 'The islands 1 to 6 round a circle without cables, and beside them four empty places',
-                'Five islands like a house: the roof A over B and C, and D and E at the bottom',
+                'Five islands like a house: the roof A over B and C, and D and E at the bottom. The bridge from B to C is orange',
                 'The net of the seven islands. The cables from Arn to Bor and from Dun to Eld are orange']),
     'vi': dict(
         after='số que tăm: {}',
-        titles=['Tám hạt đậu sau một, ba và năm que tăm. Ở hình cuối còn ba mảng',
+        titles=['Tám hạt đậu sau một, ba và năm que tăm',
                 'Bản đồ với các đảo từ P đến W và mười ba chiếc cầu giá từ 2 đến 15',
                 'Các đảo từ 1 đến 6 quanh một đường tròn, chưa có cáp, bên cạnh là bốn chỗ trống',
-                'Năm hòn đảo thành hình ngôi nhà: nóc A ở trên B và C, D và E ở dưới cùng',
+                'Năm hòn đảo thành hình ngôi nhà: nóc A ở trên B và C, D và E ở dưới cùng. Cầu từ B đến C màu cam',
                 'Tấm lưới của bảy hòn đảo. Cáp từ Arn đến Bor và từ Dun đến Eld màu cam']),
 }
 

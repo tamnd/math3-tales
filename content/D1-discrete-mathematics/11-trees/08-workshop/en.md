@@ -7,33 +7,25 @@ by: "The biggest pea"
 
 Dallisk had put peas into water for the soup of the seven mayors, and she had put in far too many, because she measures everything by the bucket. In the morning they were fat and soft. She set the bowl on the kitchen table of the ropewalk, and beside it a box of toothpicks. A pea, she said, is an island that does not talk back.
 
-So this page has no light works and no machine. What Alice and Oliver tried at that table, you can try at yours.
+On this page the islands are peas, so find a bowl of peas and a box of toothpicks for yourself. Two of the experiments can also be done on a screen, but paper is enough.
 
 ## The laboratory
 
 ### First experiment: who closes the ring?
 
-You need eight dried peas that have been in water for a night, and a box of toothpicks. Two people play. The peas are islands, and the toothpicks are cables. As always, only the list of joined peas counts, and the drawing does not matter.
+You need eight dried peas that have been in water for a night, and a box of toothpicks. Two people play. The peas are islands, and the toothpicks are cables. As always, only the list of joined peas counts.
 
 1. Put the eight peas on the table. Nothing is joined yet.
 2. Take turns. Each time, join two peas with one toothpick. You may move the peas if they are too far apart. Two peas never get a second toothpick.
 3. Whoever closes a ring has lost.
 
-This is how one evening began. After each toothpick Alice counted the parts. A pea that is not joined to anything is a part too.
-
-| Toothpick | Laid by | Parts |
-|---:|---|---:|
-| 1 | Alice | 7 |
-| 2 | Oliver | 6 |
-| 3 | Alice | 5 |
-| 4 | Oliver | 4 |
-| 5 | Alice | 3 |
+This is how one evening began. Alice laid the first, the third and the fifth toothpick, and Oliver laid the second and the fourth. How many parts are there in each picture? A pea that is not joined to anything is a part too.
 
 ![Figure 1. The eight peas after one, three and five toothpicks.](figs/01-en.svg)
 
 Oliver looked at the table for a long time and wanted to think of a trick. Before you read on, guess: who will lose if neither of them makes a silly mistake? Can Oliver do anything about it? Then play it three times, and each time join quite different peas. Play it also with seven peas. Would you like to begin or not?
 
-When a game is over, take away the last toothpick, the one that closed the ring. What is left on the table is a net. Now take it apart from the ends: look for a pea with only one toothpick, and take away the pea and its toothpick. Is there always such a pea? How many of them can a net of eight peas have at the most, and how many at the least? Build both nets.
+When a game is over, take away the last toothpick, the one that closed the ring. If all eight peas still hang together, you have a net. If they do not, somebody closed a ring too early, so join the parts, without a ring, until there is only one. Now take the net apart from its leaves: look for a pea with only one toothpick, and take away the pea and its toothpick. Is there always such a pea? How many of them can a net of eight peas have at the most, and how many at the least? Build both nets.
 
 ### Second experiment: a map that nobody has seen
 
@@ -59,7 +51,7 @@ On a screen press the bridges to buy a cable or to give it back. The machine say
 On paper: copy the map, write each price on a slip of paper and lay the slips in a row by price. Take them one after the other. Lay a toothpick on the bridge, except if it would close a ring. Then do it a second time in another way: begin on W and always take the cheapest bridge that leads from the part of W to an island outside. Compare the two nets.
 :::
 
-If your net is done and somebody says that there must be a cheaper one, what do you answer? Take one of your cables, for example the one from T to V. Without it the net falls into two parts. Look at all bridges that go from one part to the other. If your cable is the cheapest of them, nobody can replace it by a cheaper one. Do this for each of your seven cables.
+If your net is done and somebody says that there must be a cheaper one, what do you answer? Take one of your cables, for example the one from T to V. Without it the net falls into two parts. Look at all bridges that go from one part to the other. If your cable is the cheapest of them, it belongs to the cheapest net, as we saw at the borders of tale 11.4. Do this for each of your seven cables. If all seven pass, then all seven belong to the cheapest net, and since that net has only seven cables, it is yours.
 
 ### Third experiment: a net by telegram
 
@@ -78,24 +70,23 @@ Write down a telegram before you draw anything. On a screen the machine draws th
 ::: {.play #four-numbers}
 ![Figure 3. Six islands wait for a telegram. The four places are still empty.](figs/03-en.svg)
 
-On paper: put the six numbers round a circle. Read your telegram as above and draw the five cables. Then count the leaves. Try the same four numbers in another order as well. What changes, and what stays the same?
+On paper: put the six numbers round a circle. Read your telegram as above and draw the five cables. Then count the leaves. Try the same four numbers in another order as well. Is it the same net? Count again how many cables each island has.
 :::
 
-And a last trick for bad days: change one number in a telegram before you hand it over. Will the other player notice it?
+And a last trick for bad days: before you hand a telegram over, change one of its numbers into another number from 1 to 6. Will the other player notice it?
 
 ## Puzzles
 
-1. On a table lie eight peas with nine toothpicks, and they form two parts. How many toothpicks can one take away without breaking a part in two?
+1. On a table lie eight peas with nine toothpicks, and they form two parts. How many toothpicks can one take away, if there are to be only two parts at the end as well?
 2. A net has twelve peas. In two of them there are four toothpicks each, in one there are three, and in each of the others there are one or two. How many leaves are there?
 3. On the map of the second experiment the bridge from T to V is closed after the cheapest net has been hung. Which bridge takes its place in the cheapest net now?
 4. Oliver goes to each of the eight islands on that map and buys the cheapest bridge that starts there. Does each of these cables belong to the cheapest net? Does he get a whole net in this way?
 5. Under one of twenty peas lies a coin. You may ask questions that are answered with yes or no. How many do you need, if you are never to need more? And why is it not possible with fewer?
 6. Forty children play a tournament. In each match two children play, and the loser goes home. How many matches are there until one child is left? Does it matter how the plan is made?
-7. On which day would the clerk of the telegraph office notice that a net telegram has a wrong number in it? What could one add to the telegram, so that one wrong number is always noticed?
-8. How many nets on the six islands have only two leaves?
-9. The "house" in the picture has five islands: A is the top of the roof, B and C are the two ends of the bridge under it, D and E are at the bottom. How many nets has it? Close the bridge from B to C once, and once pull it tight.
+7. In a telegram for six islands one of the four numbers is wrong, but it is still a number from 1 to 6. Can the clerk who receives it notice this? What could one add to the telegram, so that one wrong number is always noticed?
+8. The "house" in the picture has five islands and six bridges. How many nets has it? First close the orange bridge from B to C and count, then pull it tight and count again.
 
-![Figure 4. The house with its six bridges.](figs/04-en.svg)
+![Figure 4. The house. The orange bridge is the one that is closed first and then pulled tight.](figs/04-en.svg)
 
 ::: {.answers}
 **Answers.**
@@ -106,9 +97,8 @@ And a last trick for bad days: change one number in a telegram before you hand i
 4. Yes, each one belongs to it. Draw a border round one single island: the cheapest bridge across the border is always right, and the prices are all different. But it is not always a whole net. Q and T choose the same bridge, and so do R and U. So he has six cables, and there are two parts. The bridge from Q to R is still missing.
 5. Five. With each question halve the heap as well as you can: 20, 10, 5, 3, 2, 1. Four questions have only $2^4=16$ different rows of answers, and that is too few for twenty peas.
 6. Thirty-nine. Each match sends exactly one child home, and thirty-nine have to go. The plan does not matter.
-7. Never, for each row of four numbers from 1 to 6 is the telegram of some net. One can send the sum as a fifth number. If just one number is wrong, the sum does not fit.
-8. A net has two leaves if four different numbers stand in the telegram. There are $6\cdot5\cdot4\cdot3=360$ such telegrams.
-9. Eleven. If the bridge is closed, a ring of five is left, and it has $5$ nets. If it is pulled tight, B and C are one island. The roof becomes two bridges side by side, from A to this island, and below it there is a ring of three. That makes $2\cdot3=6$ nets. Together there are $5+6=11$.
+7. No, for each row of four numbers from 1 to 6 is the telegram of some net. One can send the sum as a fifth number. If just one number is wrong, the sum does not fit.
+8. Eleven. If the bridge is closed, a ring of five is left, and it has $5$ nets. If it is pulled tight, B and C are one island. The roof becomes two bridges side by side, from A to this island, and below it there is a ring of three. That makes $2\cdot3=6$ nets. Together there are $5+6=11$.
 
 *Who closes the ring?* With eight peas Oliver loses, whatever he does. Each toothpick that closes no ring makes one part less. After seven of them there is one part, and then each further one closes a ring. Alice lays the first, third, fifth and seventh toothpick, and Oliver has to lay the eighth. With seven peas there are six harmless toothpicks, and the player who begins loses. A pea with only one toothpick can always be found. In a row there are two of them, and that is the least. If seven peas are all joined to the eighth, there are seven, and that is the most.
 
@@ -124,10 +114,10 @@ While the soup was on the fire, Alice wrote the whole chapter on the back of the
 | Tale | The question | What one does | Take care |
 |---|---|---|---|
 | 11.1 | How many cables are needed? | Count: parts are islands less cables plus spare cables | The number alone does not say that there is no ring |
-| 11.2 | Where can one begin? | Take a leaf away, and a smaller net is left | Go down from a net, do not build up |
+| 11.2 | Where can one begin? | Take a leaf away, and a smaller net is left | First take the given net down, then put it back |
 | 11.3 | Which bridges can do without? | Open the rings, or let a net grow | Without a connected map there is no net for all |
 | 11.4 | Which net is the cheapest? | Take the cheapest first, except if it closes a ring | A greedy rule needs a reason: the border |
-| 11.5 | How many questions are enough? | Halve the heap; $d$ questions have at most $2^d$ ends | Each answer must tell something |
+| 11.5 | How many turns are enough? | Halve the heap; $d$ turns have at most $2^d$ ends | Each answer must tell something |
 | 11.6 | How many nets, if every bridge is allowed? | Write each net as $n-2$ numbers: $n^{n-2}$ | Nets with numbers are counted, not forms |
 | 11.7 | How many nets, if only some bridges exist? | Strike out one island and take the determinant | The whole table always gives 0 |
 
@@ -141,13 +131,13 @@ While the soup was on the fire, Alice wrote the whole chapter on the back of the
 
 | The cheapest cable goes up first,
 |     Unless it makes a round.
-| Across whatever border drawn,
+| Of all that cross a border line
 |     The cheapest one is sound.
 
-| A no will send one half away.
-|     Five numbers hold a net.
-| Strike out one island, turn the crank:
-|     The count is what you get.
+| For seven isles five numbers tell
+|     Which net it was you drew.
+| Strike out one isle and turn the crank,
+|     And all are counted too.
 :::
 
 Then the eight islands went into the pot, and the toothpicks went back into their box, all but one. The mayor of Cal found it in his soup and asked if it was a spare one.
