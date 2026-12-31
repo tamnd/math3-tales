@@ -12,7 +12,7 @@ TEXT = {
     'en': dict(
         bell='the bell', book='the family book', bread='the sandwich', wrong='wrong by (minutes)', factor='factor', chance='chance',
         x='hours', thick='thickness', before='area under blue: 1', after='whole area under orange: 2', steps='slope 3 = the mean', wall='here the curve ends: t = 1/3', t='t', m='M(t)',
-        one='area 1', big='whole area under orange: about 1.65', move='moved by 1', days='days', tail='after the factor',
+        one='area 1', big=('whole area under', 'orange: about 1.65'), move='moved by 1', days='days', tail='after the factor',
         road=[('A rail', 'any value, factor e to the tx'), ('Thickness', 'an integral adds the strips'), ('Slopes at 0', 'all means of the powers'),
               ('The series', 'the same without integrals'), ('Sums', 'the functions multiply'), ('A thick tail', 'infinite: nothing to read')],
         titles=['The archivist with a sandwich, Alice and Oliver at a table with a closed book, and a bell on the wall beside the door',
@@ -25,7 +25,7 @@ TEXT = {
     'vi': dict(
         bell='chuông', book='cuốn gia phả', bread='bánh mì', wrong='sai số (phút)', factor='thừa số', chance='xác suất',
         x='giờ', thick='độ dày', before='diện tích dưới đường xanh: 1', after='toàn bộ diện tích dưới đường cam: 2', steps='độ dốc 3 = kỳ vọng', wall='đường cong dừng ở đây: t = 1/3', t='t', m='M(t)',
-        one='diện tích 1', big='toàn bộ dưới đường cam: khoảng 1,65', move='dời đi 1', days='ngày', tail='sau khi nhân thừa số',
+        one='diện tích 1', big=('toàn bộ diện tích dưới', 'đường cam: khoảng 1,65'), move='dời đi 1', days='ngày', tail='sau khi nhân thừa số',
         road=[('Thanh trượt', 'mọi giá trị, thừa số e mũ tx'), ('Độ dày', 'tích phân cộng các dải'), ('Độ dốc tại 0', 'kỳ vọng của mọi lũy thừa'),
               ('Chuỗi', 'không cần tích phân nữa'), ('Tổng', 'nhân các hàm với nhau'), ('Đuôi dày', 'vô hạn, không đọc được')],
         titles=['Ông giữ kho cầm bánh mì, Alice và Oliver bên bàn có cuốn sách đã gấp lại, chiếc chuông trên tường cạnh cửa',
@@ -142,7 +142,8 @@ def draw(lang, t, num):
     s.arrow(*q(0, .72), *q(1, .72), INK, 2)
     s.text(q(.5, 0)[0], q(0, .75)[1], t['move'], size=15)
     s.text(q(-1.3, 0)[0], q(0, .33)[1], t['one'], at='end', bold=True)
-    s.text(q(1.75, 0)[0], q(0, .56)[1], t['big'], at='start', bold=True)
+    for i, words in enumerate(t['big']):
+        s.text(q(1.9, 0)[0], q(0, .56)[1] + 20 * i, words, at='start', bold=True)
     s.save('05', lang, next(names))
 
     s = Sheet(700, 310)
