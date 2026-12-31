@@ -37,7 +37,7 @@ $$\operatorname{Cov}(X,Y)=E\bigl[(X-E[X])(Y-E[Y])\bigr].$$
 
 If it is positive, the two go up together on the whole. If it is negative, the one goes up when the other goes down. If one puts $X$ in the place of $Y$, all rectangles are blue squares, and out comes the variance of Chapter 4.
 
-Oliver's 17.2 was not for nothing. Multiply the bracket out. There are four parts, $XY$, then $-X\cdot E[Y]$ and $-E[X]\cdot Y$, and $+E[X]E[Y]$. The mean of each of the two middle ones is $-E[X]E[Y]$, so one of the three products stays with a minus:
+Oliver's 17.2 is of use too. Multiply the bracket out. There are four parts, $XY$, then $-X\cdot E[Y]$ and $-E[X]\cdot Y$, and $+E[X]E[Y]$. Take the mean of each. The two middle parts give $-E[X]E[Y]$ each, and the last one gives $+E[X]E[Y]$. Twice minus and once plus is once minus:
 
 $$\operatorname{Cov}(X,Y)=E[XY]-E[X]\,E[Y].$$
 
@@ -55,11 +55,11 @@ $$\rho(X,Y)=\frac{\operatorname{Cov}(X,Y)}{\sqrt{\operatorname{Var}(X)\operatorn
 
 The letter is the Greek "rho", and the number is the **correlation**. In metres there is a 10 above and a 10 below, and it stays 0.64.
 
-It can never be larger than 1 or smaller than $-1$. To see it, try to guess the deviation of the height from that of the wind by a line through the cross, with the slope $t$. Write $U$ for the deviation of $X$ and $V$ for that of $Y$. The mean square of the error is
+It can never be larger than 1 or smaller than $-1$. To see it, guess the height from the wind with a line. The guess has an error, and the mean square of an error is never below 0. This is all that the proof needs. The line goes through the cross with the slope $t$. Write $U$ for the deviation of $X$ and $V$ for that of $Y$. The mean square of the error is
 
 $$\begin{aligned}E[(tU-V)^2]&=t^2\operatorname{Var}(X)\\&\quad{}-2t\operatorname{Cov}(X,Y)+\operatorname{Var}(Y).\end{aligned}$$
 
-A mean of squares is not negative, whatever $t$ is. Take $t=\frac{\operatorname{Cov}(X,Y)}{\operatorname{Var}(X)}$. Then the right side is $\operatorname{Var}(Y)-\frac{\operatorname{Cov}(X,Y)^2}{\operatorname{Var}(X)}$. If this is not negative, then $\operatorname{Cov}(X,Y)^2$ is at most $\operatorname{Var}(X)\operatorname{Var}(Y)$, and that means $\rho^2\le1$. It is 1 only if the error is always 0, so that all points lie on a line.
+This holds for every slope. Take $t=\frac{\operatorname{Cov}(X,Y)}{\operatorname{Var}(X)}$. Then the right side is $\operatorname{Var}(Y)-\frac{\operatorname{Cov}(X,Y)^2}{\operatorname{Var}(X)}$. This too is a mean of squares, so it is not negative. Then $\operatorname{Cov}(X,Y)^2$ is at most $\operatorname{Var}(X)\operatorname{Var}(Y)$, and that means $\rho^2\le1$. It is 1 only if the error is always 0, so that all points lie on a line.
 
 ![Figure 3. Three clouds of 120 points. The correlation says how close they lie to a line and if it rises or falls.](figs/03-en.svg)
 
@@ -67,11 +67,11 @@ How steep the line is, the correlation does not say. If a second kite always fli
 
 ## What the hook had felt
 
-Now to the question with which Alice had come. Two small kites hang on one hook, each with a flat pull between 0 and 1. The variance of the sum is the mean of the square of $U+V$, and this square is $U^2+V^2+2UV$. So
+Now to the question with which Alice had come. Two small kites hang on one hook, each with a flat pull between 0 and 1. With the deviations $U$ and $V$ again, the variance of the sum is the mean of the square of $U+V$, and this square is $U^2+V^2+2UV$. So
 
 $$\begin{aligned}\operatorname{Var}(X+Y)&=\operatorname{Var}(X)+\operatorname{Var}(Y)\\&\quad{}+2\operatorname{Cov}(X,Y).\end{aligned}$$
 
-A flat pull has $E[X^2]=\frac13$ and the mean $\frac12$, so its variance is $\frac13-\frac14=\frac1{12}$.
+A flat pull has $E[X^2]=\int_0^1x^2\,dx=\frac13$ and the mean $\frac12$, so its variance is $\frac13-\frac14=\frac1{12}$.
 
 | The winds | The pair | Covariance | Variance of the sum |
 |---|---|---:|---:|
@@ -79,9 +79,11 @@ A flat pull has $E[X^2]=\frac13$ and the mean $\frac12$, so its variance is $\fr
 | separate | independent | 0 | $\frac2{12}$ |
 | opposite | $Y=1-X$ | $-\frac1{12}$ | 0 |
 
-The wild day of the hook, the usual one and the dull one differ only in the covariance.
+So only the covariance makes the difference between a wild day of the hook and a dull one.
 
-The kite maker found a use for it at once. She measures each spar four times and takes the mean. If the four errors are independent, each with the variance $v$, then their sum has the variance $4v$. The mean is a quarter of the sum, and a square makes $\frac1{16}$ of this quarter, so its variance is $\frac{4v}{16}=\frac v4$. The standard deviation is halved. But if her measuring tape is too long, all four errors are the same number, and then even a hundred measurements do not help.
+The kite maker found a use for it at once. She measures each spar four times and takes the mean. If the four errors are independent, each with the variance $v$, then their sum has the variance $4v$. The mean is a quarter of the sum. A quarter of a number has a quarter of the deviation, and the square of this is a sixteenth, so the variance of the mean is $\frac{4v}{16}=\frac v4$. The standard deviation is halved.
+
+But suppose that she takes a tape at random from a drawer in which some tapes are a little too long and others a little too short, and that the error comes only from the tape. If she uses this tape four times, she makes the same error four times. The mean has this error too, with the variance $v$, and even a hundred measurements with this tape do not help.
 
 ![Figure 4. The same two kites. The bars show the variance of the sum in twelfths.](figs/04-en.svg)
 
@@ -95,7 +97,7 @@ The mean of $X$ is 0. The product $XY$ is $-1$, 0 or 1, each with the chance $\f
 
 $$\operatorname{Cov}(X,Y)=0-0\cdot\tfrac23=0.$$
 
-They looked at it for some time. On the left the kite says that a larger $X$ goes with a smaller $Y$, and on the right that it goes with a larger one. Both rectangles have the same area, one blue and one orange, and they cancel.
+They looked at it for some time. On the left the kite says that a larger $X$ goes with a smaller $Y$, and on the right that it goes with a larger one. The cross stands at $(0,\frac23)$, so both rectangles are 1 wide and $\frac13$ high. One is orange and one is blue, and they cancel.
 
 ![Figure 5. The drift and the distance. The best line through the three points is level, and yet the drift tells the distance.](figs/05-en.svg)
 
@@ -104,22 +106,22 @@ Independent they are not. The kite stands in the middle with the chance $\frac13
 ::: {.verse}
 **Left and Right**
 
-| It stood to the left, and the master wrote one.
-|     It stood to the right, and he wrote it again.
-| It stood in the middle, and there he wrote none.
-|     I knew what he wrote from the place of it then.
+| It hung on the left, and the master wrote one.
+|     It hung on the right, and a one it was still.
+| It hung in the middle, the distance was none.
+|     Each time I knew well what would come from his quill.
 |
 | We cut out the left side, an orange one came,
 |     We cut out the right side, and that one was blue.
 | We laid them together, their size was the same,
-|     And nothing was left of the two.
+|     So blue minus orange was nought for the two.
 :::
 
 ## Kites and lemonade
 
-At the pier there is a stall with lemonade. On days with many kites it sells much, and on days with few kites little. The correlation is about as large as one likes. Oliver wanted to let up more kites, for the good of the stall. But neither does a kite make thirsty, nor does lemonade fly. On fine days in summer people come to the pier, and they bring kites and thirst.
+At the pier there is a stall with lemonade. On days with many kites it sells much, and on days with few kites little. The correlation is close to 1. Oliver wanted to let up more kites, for the good of the stall. But a kite makes nobody thirsty, and lemonade does not lift a kite. On fine days in summer people come to the pier, and they bring kites and thirst.
 
-A correlation says that two rows go together. Why they do so it does not say. It can be the first that moves the second, or the second the first, or a third thing that moves both, and in a few days it can be chance.
+A correlation says that two rows go together. Why they do so it does not say. It can be the first that moves the second, or the second the first, or something else that moves both, and with only a few days it can be chance.
 
 ## The road so far
 
@@ -141,11 +143,11 @@ In the evening the round table was full of paper, so the kite maker took the bro
 >
 > $$\rho(X,Y)=\frac{\operatorname{Cov}(X,Y)}{\sqrt{\operatorname{Var}(X)\operatorname{Var}(Y)}},\qquad-1\le\rho\le1.$$
 >
-> It is 1 or $-1$ exactly if almost surely all points $(X,Y)$ lie on one line that rises or falls.
+> It is 1 or $-1$ exactly if $(X,Y)$ lies almost surely (with the chance 1) on one line that rises or falls.
 >
 > **One way only:** if $X$ and $Y$ are independent, then $\operatorname{Cov}(X,Y)=0$. From $\operatorname{Cov}(X,Y)=0$ it does not follow that they are independent.
 
-The finite means are needed so that all these numbers exist. The bound $\rho^2\le1$ is the inequality of Cauchy and Schwarz from A1, with the covariance in the place of the dot product. For more than two numbers the variance of the sum is the sum of all variances and twice the covariance of each pair.
+The finite means are needed so that all these numbers exist. The bound $\rho^2\le1$ is the inequality of Cauchy and Schwarz from the volume on linear algebra (A1), with the covariance in the place of the dot product. For more than two numbers the variance of the sum is the sum of all variances and twice the covariance of each pair.
 
 ## Alice's notebook
 
@@ -156,7 +158,7 @@ The finite means are needed so that all these numbers exist. The bound $\rho^2\l
 | Correlation | Deviations measured by what is usual | Compare without units |
 | Variance of a sum | A hook in the same wind and in opposite winds | See when errors shrink |
 | Covariance 0 | A kite that moves aside, left or right | Do not take it for independence |
-| Not a reason | Kites and lemonade | Look for the third thing |
+| Not a reason | Kites and lemonade | Look for a common cause |
 
 ## Think about it
 
@@ -170,6 +172,6 @@ The finite means are needed so that all these numbers exist. The bound $\rho^2\l
 
 ## History notes
 
-**The cubit and the stature.** In December 1888 Francis Galton reported on about 350 men whom he had measured in his laboratory in South Kensington. If a man's stature is one unit from the middle, his cubit, the length from the elbow to the finger tips, is on the average 0.26 units from its middle. In the other direction it is 2.5 units of stature for one unit of cubit. The two numbers differ because the two lengths have different spreads. So he measured each length in units of its own spread, and then he got 0.8 both times. He called this co-relation. The product $0.26\cdot2.5=0.65$ is nearly the square of 0.8.
+**The cubit and the stature.** In December 1888 Francis Galton reported on about 350 men whom he had measured in his laboratory in South Kensington. If a man's stature is one unit from the median, the value in the middle, his cubit, the length from the elbow to the finger tips, is on the average 0.26 units from its median. In the other direction it is 2.5 units of stature for one unit of cubit. The two numbers differ because the two lengths have different spreads. So he measured each length in units of its own spread, and then he got 0.8 both times. He called this co-relation. The product $0.26\cdot2.5=0.65$ is nearly the square of 0.8.
 
 *Source: F. Galton, "Co-relations and their Measurement, chiefly from Anthropometric Data", Proceedings of the Royal Society of London 45, 1888, pages 135 to 145.*
