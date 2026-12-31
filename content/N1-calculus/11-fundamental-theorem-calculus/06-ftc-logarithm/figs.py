@@ -15,16 +15,16 @@ TEXT = {
                        'The land from 1 to x for two fields: the curve for 1/x passes 1 at e, about 2.718, the curve for 1/x squared stays below 1',
                        'The curve 1/x from 1/8 to 2 with four pieces: 1/8 to 1/4, 1/4 to 1/2, 1/2 to 1 and 1 to 2',
                        'A map: the land from 1 to x forks into the slope and the stretch. The stretch gives times becomes plus, then no end. Both roads meet at the place e'],
-               x='x, hundreds of steps along the road', depth='depth 1/x', bank='the bank', heirs=['the eldest', 'the second', 'the youngest'], units='{} each', land='land from 1 to x', one='1/x: no end', two='1/x²: below 1', stretch='stretched by 2',
+               x='x, hundreds of steps along the road', depth='depth 1/x', bank='the river bank', heirs=['the eldest', 'the second', 'the youngest'], units='each of the four pieces: {}', land='land from 1 to x', one='1/x: no end', two='1/x²: below 1', stretch='stretched by 2',
                road=[('The land from 1 to x', 'called ℓ(x)'), ('It has the slope 1/x', 'so it is the missing page'), ('The stretch', 'twice as long, half as deep'), ('Times becomes plus', 'ℓ(ab) = ℓ(a) + ℓ(b)'), ('No end', 'each doubling adds 0.693'), ('Each size at one place', 'size 1 at e')]),
     'vi': dict(titles=['Đường cong 1/x từ 1 đến 8 với ba phần: 1 đến 2, 2 đến 4 và 4 đến 8',
-                       'Bốn tấm ván dưới 1/x từ 1 đến 2 và bốn tấm từ 2 đến 4. Các tấm sau dài gấp đôi và sâu bằng nửa',
+                       'Bốn tấm ván dưới 1/x từ 1 đến 2 và bốn tấm từ 2 đến 4. Các tấm sau dài gấp đôi và rộng bằng nửa',
                        'Phần đất dưới 1/x từ 1 đến 6: 0,693 từ 1 đến 2 và 1,099 từ 2 đến 6. Bên cạnh là phần đất từ 1 đến 3 với 1,099',
                        'Phần đất từ 1 đến x của hai thửa ruộng: đường của 1/x đi qua 1 tại e, khoảng 2,718, đường của 1/x bình phương luôn dưới 1',
                        'Đường cong 1/x từ 1/8 đến 2 với bốn phần: 1/8 đến 1/4, 1/4 đến 1/2, 1/2 đến 1 và 1 đến 2',
                        'Bản đồ: phần đất từ 1 đến x rẽ thành độ dốc và phép kéo dài. Phép kéo dài cho nhân thành cộng, rồi không có điểm dừng. Hai nhánh gặp nhau ở chỗ e'],
-               x='x, trăm bước dọc theo con đường', depth='độ sâu 1/x', bank='bờ sông', heirs=['con cả', 'con thứ', 'con út'], units='mỗi phần {}', land='đất từ 1 đến x', one='1/x: không dừng', two='1/x²: luôn dưới 1', stretch='kéo dài gấp 2',
-               road=[('Phần đất từ 1 đến x', 'gọi là ℓ(x)'), ('Có độ dốc 1/x', 'nên là trang còn thiếu'), ('Kéo dài', 'dài gấp đôi, sâu bằng nửa'), ('Nhân thành cộng', 'ℓ(ab) = ℓ(a) + ℓ(b)'), ('Không có điểm dừng', 'gấp đôi thì thêm 0,693'), ('Mỗi diện tích một chỗ', 'diện tích 1 tại e')]),
+               x='x, trăm bước dọc theo con đường', depth='bề rộng 1/x', bank='bờ sông', heirs=['con cả', 'con thứ', 'con út'], units='mỗi phần trong bốn phần: {}', land='đất từ 1 đến x', one='1/x: không dừng', two='1/x²: luôn dưới 1', stretch='kéo dài gấp 2',
+               road=[('Phần đất từ 1 đến x', 'gọi là ℓ(x)'), ('Có độ dốc 1/x', 'nên là trang còn thiếu'), ('Kéo dài', 'dài gấp đôi, rộng bằng nửa'), ('Nhân thành cộng', 'ℓ(ab) = ℓ(a) + ℓ(b)'), ('Không có điểm dừng', 'gấp đôi thì thêm 0,693'), ('Mỗi diện tích một chỗ', 'diện tích 1 tại e')]),
 }
 
 
@@ -42,7 +42,8 @@ def field(t, num):
         s.text(x, 246 if a > 1 else 236, who, size=14, bold=True)
     s.line(*g.at(8, 0), *g.at(8, 1 / 8), BLUE, 1.6)
     g.curve(bank, 1, 8, BLUE)
-    s.text(*g.at(3.1, .47), t['bank'], at='start', size=15)
+    s.line(*g.at(3.35, .5), *g.at(3.05, .345), INK, 1.4)
+    s.text(*g.at(3.4, .52), t['bank'], at='start', size=15)
     s.text(g.at(4, 0)[0], 300, t['x'], size=15)
     return s
 
@@ -97,15 +98,15 @@ def growing(t, num):
 
 def landing(t, num):
     s = Sheet(700, 372)
-    g = Graph(s, 80, 316, 270, 34, (0, 2), (0, 8), ('', t['depth']), num, (0, .5, 1, 2), (0, 1, 2, 4, 8))
+    g = Graph(s, 80, 316, 270, 34, (0, 2), (0, 8), ('', t['depth']), num, (0, 1, 2), (0, 1, 2, 4, 8))
     for a, shade in ((1 / 8, .5), (1 / 4, .38), (1 / 2, .28), (1, .18)):
         g.land(bank, a, 2 * a, BLUE, shade)
         s.line(*g.at(a, 0), *g.at(a, 1 / a), BLUE, 1.6)
     s.line(*g.at(2, 0), *g.at(2, .5), BLUE, 1.6)
     g.curve(bank, 1 / 8, 2, BLUE)
-    s.text(g.at(1 / 4, 0)[0], 337, '1/4', SOFT, size=14)
-    s.text(g.at(1 / 8, 0)[0], 337, '1/8', SOFT, size=14)
-    s.text(*g.at(1.1, 3), t['units'].format(num(.693, 3)), at='start', bold=True)
+    for x, words, shift in ((1 / 2, '1/2', 0), (1 / 4, '1/4', 4), (1 / 8, '1/8', -5)):
+        s.text(g.at(x, 0)[0] + shift, 337, words, SOFT, size=14)
+    s.text(*g.at(.75, 3), t['units'].format(num(.693, 3)), at='start', bold=True)
     s.text(g.at(1, 0)[0], 362, 'x', size=15)
     return s
 
