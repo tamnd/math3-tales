@@ -39,7 +39,7 @@ The question of the chapter: which laws describe waiting and measuring, and what
 | 6.4 | The place of the fifth of nine guests on the day has a curve between 0 and 1 | The one in the middle comes at noon | Nine guests on a stick |
 | 6.4 | Two numbers bend the beta curve: flat, slope, hump, bowl | All shares are alike or make a hill | The share of the guests before noon |
 | 6.5 Laws derived from the normal law | The square of a standard error has a curve that rises without limit at 0. The mean is 1 | The square of a hill is a hill | The fine for an error |
-| 6.5 | Two independent squares give the exponential law. The chi-squared laws are gamma laws | Squares of errors need a new theory | The drop beside the cup |
+| 6.5 | Two independent squares give the exponential law. The chi-squared laws are gamma laws | Squares of errors need a new theory | The last drop on the painted flower |
 | 6.5 | One error divided by another has no mean, and the average of many does not settle | Each law has a mean | The steepness of the line to the drop |
 | 6.5 | $e$ to a normal power has its mean above its median | The mean is in the middle | The sugar loaf |
 | 6.6 Drawing samples | A histogram has areas, and a curve can be held beside it | The curve that fits in the middle is right | The list of a thousand visits |
