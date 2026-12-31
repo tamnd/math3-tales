@@ -9,7 +9,7 @@ The clerk of the town hall had never crossed anything out in his life. He owned 
 
 This Monday was one of them. On Saturday the town would hold its feast in the great hall, and at six o'clock five jobs had to be done at the same moment. Somebody had to light the lamps, stir the soup, hang the flags, set out the chairs and open the gate. Five people had offered to help, which sounds like a happy ending. But each job needed one person, no person could be in two places at six o'clock, and not everybody could do everything.
 
-On the desk lay two stamps. One said THIS IS DONE. The other said THIS CANNOT BE DONE, and there was a rule about it: whoever uses this stamp writes the reason beneath it, on one line. In eleven years the clerk had not found a reason that was short enough. He sent for Alice and Oliver, who had good eyes, and for Professor Abel, who had the key to the cupboard with the pins. Euclid came because of the ribbon.
+On the desk lay two stamps. One said THIS IS DONE. The other said THIS CANNOT BE DONE, and there was a rule about it: whoever uses this stamp writes the reason beneath it, on one line. In eleven years the clerk had not found a reason that was short enough. He sent for Alice and Oliver, who had good eyes, and for Professor Abel, who had the key to the cupboard with the pins. The cat Euclid came because of the ribbon.
 
 ## What could be, and what is
 
@@ -25,9 +25,9 @@ The clerk had asked each of the five what they could do.
 
 Alice wrote each person and each job on a card. She pinned the people on the left side of a board and the jobs on the right side. Where a person could do a job, she stretched a ribbon from the one card to the other. That took ten ribbons.
 
-![Figure 1. The board. A ribbon joins a person and a job that this person can do.](figs/01-en.svg)
+![Figure 1. The board, with the clerk beside it. A ribbon joins a person and a job that this person can do.](figs/01-en.svg)
 
-Dots and lines of this kind are a **graph**, the map without distances of Chapter 9. Only the list of the lines counts, and the drawing does not matter. The clerk proved this without meaning to. He took down the job cards and pinned them up again in the order of the alphabet, because he slept better that way. The ribbons now ran quite differently, but each of them still had the same two ends.
+Dots and lines of this kind are a **graph**, a map without distances, as in Chapter 9. Only the list of the lines counts, and the drawing does not matter. The clerk proved this without meaning to. He took down the job cards and pinned them up again in the order of the alphabet. The ribbons now ran quite differently, but each of them still had the same two ends.
 
 ![Figure 2. The same graph again. The jobs stand in another order, and the list of lines is the same.](figs/02-en.svg)
 
@@ -35,9 +35,9 @@ Then Alice cut out ten small paper hands and gave one to each card. A ribbon say
 
 ## Oliver is stuck at three
 
-Oliver began at the top, because that is where lists begin. The baker took the lamps. The smith could have had the lamps too, but they were gone, so he took the flags. The fiddler took the soup. The gardener could light lamps and nothing else, and somebody was already holding them. For the sailor the lamps were gone, and the flags as well.
+Oliver began at the top. The baker took the lamps. The smith could have had the lamps too, but they were gone, so he took the flags. The fiddler took the soup. The gardener could light lamps and nothing else, and somebody was already holding them. For the sailor the lamps were gone, and the flags as well.
 
-![Figure 3. Oliver's three pairs. All ribbons of the gardener and of the sailor end at a hand that is taken.](figs/03-en.svg)
+![Figure 3. Oliver's three pairs. All ribbons of the gardener and of the sailor end at a job that is taken.](figs/03-en.svg)
 
 "Three," said Oliver. "Nobody can be added, so that is the most."
 
@@ -45,7 +45,7 @@ The first half of this was true. No pair could be *added*. But he had not shown 
 
 ![Figure 4. On the left nothing can be added. On the right there is one pair more.](figs/04-en.svg)
 
-How bad can it be to take whatever is free, as Oliver did? He is never worse than half as good as the best. Compare his pairs with the pairs of any other plan. If one of those had both hands free in Oliver's plan, he could have added it. So each pair of the other plan uses at least one hand that Oliver has already taken. With three pairs he has taken six hands, and one hand belongs to only one pair of the other plan. So no other plan has more than six pairs.
+How bad can it be to take whatever is free, as Oliver did? He always gets at least half of the most pairs. Think of a large board on which he is stuck with six pairs, and compare them with the pairs of any other plan. If one of those had both hands free in Oliver's plan, he could have added it. So each pair of the other plan uses at least one hand that Oliver has already taken. With six pairs he has taken twelve hands, and one hand belongs to at most one pair of the other plan. So the other plan can have twelve pairs, but never thirteen.
 
 Now Alice did for the whole board what she had done under her sleeve. The baker went to the soup, the gardener took the lamps, and the fiddler had to give up the soup and was pleased with the chairs. The smith kept the flags. Four pairs held hands. Only the sailor was left over, and the gate.
 
@@ -65,15 +65,15 @@ Now Alice did for the whole board what she had done under her sleeve. The baker 
 
 ## Four pairs, but are there five?
 
-Was four the most? The clerk could not write "Alice did not find any more". One can say that about lost gloves.
+Was four the most? "Alice did not find any more" is not a reason.
 
-One could try everything. If all five people could do all five jobs, the first person would have $5$ jobs to choose from, the next one $4$, and so on. That makes $5\cdot4\cdot3\cdot2\cdot1=120$ plans. For ten people and ten jobs there are $3\,628\,800$, and the feast is on Saturday. When there are no two sides, there are fewer plans, but still too many. Suppose that six dancers all like to dance with each other. The first dancer chooses one of $5$ partners. The next one without a partner chooses one of $3$, and then two are left. So there are $5\cdot3\cdot1=15$ ways to make three pairs. With four dancers there are $3$, and one can draw them all.
+One could try everything. If all five people could do all five jobs, the first person would have $5$ jobs to choose from, the next one $4$, and so on. That makes $5\cdot4\cdot3\cdot2\cdot1=120$ plans. For ten people and ten jobs there are $3\,628\,800$, and the feast is on Saturday. Without two sides one counts in another way. Suppose that six dancers all like to dance with each other. The first dancer chooses one of $5$ partners. The next one without a partner chooses one of $3$, and then two are left. So there are $5\cdot3\cdot1=15$ ways to make three pairs. With four dancers there are $3$, and one can draw them all.
 
 ![Figure 5. Four dancers and all three ways to form two pairs.](figs/05-en.svg)
 
 A plan in which every hand is taken is called a **perfect matching**. It needs an even number of dancers, and it needs as many people as jobs if there are two sides. Alice's plan was not perfect, because the sailor's hand and the hand of the gate were free.
 
-It was Euclid who brought the matter forward. He had been watching the ribbons for some time, and now he chose one and pulled. The clerk called for guards. The town had some, with helmets, and it had to pay them by the hour, so he wanted as few as possible. A guard sits on one card, on a person or on a job, and watches all ribbons that end at this card. The cat must not find a ribbon without a guard at one of its ends.
+Then Euclid chose a ribbon and pulled. The clerk called for guards. The town had some, with helmets, and it had to pay them by the hour, so he wanted as few as possible. A guard sits on one card, on a person or on a job, and watches all ribbons that end at this card. The cat must not find a ribbon without a guard at one of its ends.
 
 ## A few guards at the right places
 
@@ -89,11 +89,11 @@ Oliver put a guard on each person. Then each ribbon was watched, since each one 
 
 ![Figure 6. Four guards watch all ten ribbons. The thick lines are Alice's four pairs, and each of them has one guard.](figs/06-en.svg)
 
-Such a set of cards, which touches each line of the graph, is called a **vertex cover**. A vertex is a dot, and here the dots are the cards. Alice looked at her four guards and at her four pairs, and put down the scissors.
+Such a set of cards, which touches each line of the graph, is called a **vertex cover**. A vertex is a dot, and here the dots are the cards.
 
 Take any plan at all, not only hers. Its pairs are ribbons, so each of them must be watched. Can one guard watch two of the pairs? He watches only what ends at his own card, and in a matching no card belongs to two pairs. So each pair needs a guard of its own. A plan with five pairs would need five guards. But four guards were sitting there, and they watched everything. So nobody will ever find five pairs on this board, however long they look.
 
-That is the general rule: the number of pairs is at most the number of guards, for each plan and for each way to place the guards. Alice's two numbers were both $4$. When they meet, both searches are over at once. No plan has more pairs, because four guards are enough. And no smaller number of guards is enough, because four pairs need four of them. Each number is the reason for the other one.
+That is the general rule: the number of pairs is at most the number of guards, for each plan and for each way to place the guards. Alice's two numbers were both $4$. When they meet, both searches are over at once. No plan has more pairs, because four guards are enough. And no smaller number of guards is enough, because four pairs need four of them. So each number proves that the other one is the best.
 
 ## When the numbers do not meet
 
@@ -103,7 +103,7 @@ On the stairs outside five children were standing in a ring, and each was willin
 
 ![Figure 7. Five in a ring. There are at most two pairs, but it takes three guards.](figs/07-en.svg)
 
-So here the most pairs are $2$ and the fewest guards are $3$. This does not break the rule, because $2$ is at most $3$. But the numbers do not meet, so in the ring the guards cannot prove that two pairs are the most. One needs another reason, as Alice had one when she counted the children. The board in the hall had two sides, people and jobs. The ring had no sides at all. She made a note of that.
+This does not break the rule, because $2$ is at most $3$. But the numbers do not meet, and the guards cannot prove that two pairs are the most. One needs another reason, and Alice found one when she counted the children. The board in the hall had two sides, people and jobs. The ring had no sides at all.
 
 ## The road so far
 
@@ -115,7 +115,7 @@ So here the most pairs are $2$ and the fewest guards are $3$. This does not brea
 | A ribbon says that two could meet,
 |     A pair says that they do.
 | And every card has just one hand,
-|     Which is not much for two.
+|     And cannot pair with two.
 |
 | A guard may watch a dozen lines
 |     From where he has his chair,
@@ -130,7 +130,7 @@ So here the most pairs are $2$ and the fewest guards are $3$. This does not brea
 
 The clerk took the second stamp out of its box and breathed on it. *Five jobs for these five people: THIS CANNOT BE DONE.* Under it he wrote, on one line: *Four guards watch every ribbon.* It was his first reason in eleven years, and he let it dry before he closed the book.
 
-But it did not please the three people at the lower end of the board. The smith, the gardener and the sailor had come to help, and now they read that the trouble was a matter of helmets. They looked at each other, and then at the lamps and the flags. Is there a way to see at one glance who stands in whose way, without any guards? And if one sees nobody, does everybody get a job?
+But it did not please the three people at the lower end of the board. The smith, the gardener and the sailor had come to help, and now they read that the trouble was a matter of helmets. Is there a way to see at one glance who stands in whose way, without any guards? And if one sees nobody, does everybody get a job?
 
 ## The mathematical secret
 
@@ -160,10 +160,10 @@ If everybody can go with everybody, there are $n!=n(n-1)\cdots2\cdot1$ perfect m
 
 1. The gardener learns to open the gate. How many pairs are possible now, and how do you prove that there are no more?
 2. Seven dancers all like to dance with each other. What is the largest number of pairs? How many guards does one need, if each two of them have a ribbon?
-3. Can it happen that one plan has six pairs, that no pair can be added, and that another plan has thirteen?
+3. On a large board there is a plan with thirteen pairs. Oliver takes what is free until he is stuck. What is the smallest number of pairs that he can have?
 
 ::: {.answers}
-**Answers.** 1. Five. The gardener takes the gate, the sailor the lamps, and the other three keep the soup, the flags and the chairs. There are only five people, so there cannot be more, and a guard on each person is the proof. 2. Three pairs, and one dancer sits down. Six guards: if two dancers had no guard, the ribbon between these two would be free for the cat. 3. No. Six pairs take twelve hands, and each pair of the other plan needs at least one of these twelve. So the other plan has at most twelve pairs.
+**Answers.** 1. Five. The gardener takes the gate, the sailor the lamps, and the other three keep the soup, the flags and the chairs. There are only five people, so there cannot be more, and a guard on each person is the proof. 2. Three pairs, and one dancer sits down. Six guards: if two dancers had no guard, the ribbon between these two would be free for the cat. 3. Seven. With six pairs he would have taken twelve hands, and then no other plan could have more than twelve pairs. Seven can happen: let the board consist of six small boards as in Figure 4, on each of which he is stuck with one pair, and of one more pair.
 :::
 
 ## History notes

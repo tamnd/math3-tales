@@ -61,6 +61,7 @@ if __name__ == '__main__':
     assert all(len(set(GUARDS) & set(line)) == 1 for line in ALICE)  # each pair has one guard of its own
     assert stuck(LINES) == {3, 4} and min(stuck(LINES)) * 2 >= pairs(LINES)
     assert stuck(CHAIN) == {1, 2}
+    assert (6 * 1 + 1, 6 * 2 + 1) == (7, 13) and 2 * 6 < 13  # question 3: six chains and one line beside them
     assert (pairs(RING), guards(RING)) == (2, 3)
     assert factorial(5) == 120 and factorial(10) == 3628800
     assert [perfect(n) for n in (2, 4, 6)] == [1, 3, 15] == [1, 3 * 1, 5 * 3 * 1] and 7 * 5 * 3 == 105

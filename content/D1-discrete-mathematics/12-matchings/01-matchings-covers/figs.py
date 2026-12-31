@@ -9,7 +9,7 @@ CLERK = ('abel', dict(coat='#3d5a50', hair='#6b4a2b'))
 TEXT = {
     'en': dict(
         names=dict(baker='baker', smith='smith', fiddler='fiddler', gardener='gardener', sailor='sailor', lamps='lamps', soup='soup', flags='flags', chairs='chairs', gate='gate'),
-        order=['chairs', 'flags', 'gate', 'lamps', 'soup'], can='people', do='jobs', stuck='no hand is free', one='one pair', two='two pairs',
+        order=['chairs', 'flags', 'gate', 'lamps', 'soup'], can='people', do='jobs', stuck='their jobs are taken', one='one pair', two='two pairs',
         ways=['first way', 'second way', 'third way'], pair='a pair', guard='a guard',
         road=[('Five offers', 'who can do what'), ('Ribbons', 'a graph with two sides'), ('Pairs', 'one hand for each card'),
               ('Stuck at three', 'not yet the best'), ('Guards', 'each pair needs its own'), ('Four and four', 'no more is possible')],
@@ -22,19 +22,19 @@ TEXT = {
                 'Five children in a ring, with two pairs and three shields',
                 'Six steps: offers, ribbons, pairs, stuck at three, guards, four and four']),
     'vi': dict(
-        names=dict(baker='thợ bánh', smith='thợ rèn', fiddler='nhạc công', gardener='làm vườn', sailor='thủy thủ', lamps='đèn', soup='súp', flags='cờ', chairs='ghế', gate='cổng'),
-        order=['flags', 'gate', 'lamps', 'chairs', 'soup'], can='người', do='việc', stuck='không còn tay trống', one='một cặp', two='hai cặp',
+        names=dict(baker='thợ bánh', smith='thợ rèn', fiddler='vĩ cầm', gardener='làm vườn', sailor='thủy thủ', lamps='đèn', soup='súp', flags='cờ', chairs='ghế', gate='cổng'),
+        order=['gate', 'flags', 'lamps', 'chairs', 'soup'], can='người', do='việc', stuck='việc đã có người', one='một cặp', two='hai cặp',
         ways=['cách thứ nhất', 'cách thứ hai', 'cách thứ ba'], pair='một cặp', guard='một lính gác',
-        road=[('Năm người xin giúp', 'ai biết làm việc gì'), ('Ruy băng', 'đồ thị có hai bên'), ('Các cặp', 'mỗi thẻ một bàn tay'),
+        road=[('Năm người giúp', 'ai biết làm việc gì'), ('Ruy băng', 'đồ thị có hai bên'), ('Các cặp', 'mỗi thẻ một bàn tay'),
               ('Tắc ở số ba', 'chưa phải nhiều nhất'), ('Lính gác', 'mỗi cặp một lính riêng'), ('Bốn và bốn', 'không thể nhiều hơn')],
         titles=['Tấm bảng có năm người bên trái, năm việc bên phải và mười dải ruy băng. Bác thư ký đứng cạnh, con mèo ngồi dưới',
                 'Vẫn tấm bảng ấy. Các việc xếp theo thứ tự chữ cái, ruy băng bắt chéo kiểu khác',
-                'Ba nét đậm: thợ bánh với đèn, thợ rèn với cờ, nhạc công với súp. Người làm vườn và thủy thủ chưa có cặp',
+                'Ba nét đậm: thợ bánh với đèn, thợ rèn với cờ, anh kéo vĩ cầm với súp. Người làm vườn và thủy thủ chưa có cặp',
                 'Hai tấm bảng nhỏ, mỗi bảng hai người hai việc: bên trái một cặp, bên phải hai cặp',
                 'Bốn người khiêu vũ trong ba hình vuông, mỗi hình có hai cặp',
-                'Tấm bảng với bốn cặp, và khiên ở thợ bánh, nhạc công, đèn và cờ',
+                'Tấm bảng với bốn cặp, và khiên ở thợ bánh, anh kéo vĩ cầm, đèn và cờ',
                 'Năm em nhỏ thành vòng tròn, có hai cặp và ba chiếc khiên',
-                'Sáu bước: xin giúp, ruy băng, các cặp, tắc ở số ba, lính gác, bốn và bốn']),
+                'Sáu bước: xung phong, ruy băng, các cặp, tắc ở số ba, lính gác, bốn và bốn']),
 }
 
 
