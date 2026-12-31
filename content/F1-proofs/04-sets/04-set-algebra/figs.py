@@ -1,108 +1,173 @@
-"""The pictures of F1 4.4. The four kinds of cup and what each sentence lets through are as in sums.py."""
-from kit import GOLD, GREEN, INK, PAPER, RED, arrow, cat, line, person, save, text
+"""The seven pictures of F1 4.4: twelve cups, a note, a label, and what rings say about both."""
+import sys
+from math import cos, pi, sin
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from kit import person  # noqa: E402
+from sheet import GREY, INK, ORANGE, SAND, Sheet, both  # noqa: E402
+from sums import CUPS  # noqa: E402
+from things import EDGE, at, block, carton, cup, lens, paper  # noqa: E402
+
+SKY, MARK = '#6fa8dc', '#9fc3e6'
+
+TEXT = {
+    'en': dict(
+        kinds=['broken and blue: 1', 'broken and white: 2', 'whole and blue: 4', 'whole and white: 5'],
+        note=['Not (broken or blue),', 'please.'], away='away: broken or blue', left='left: 5', ask=['Whole?', 'Not blue?'], yes='yes both times: 5',
+        label='not broken or not blue', inn='11 cups', stay='1 cup stays', says=['not (A or B)', 'not (A and B)'],
+        steps=['A: the broken cups, 3', 'the blue ones come: 7', 'the blue ones go: 2'],
+        road=[('or, and, not', 'the laws of Chapter 1'), ('∪, ∩, complement', 'the signs of 4.3'), ('De Morgan', '"not" turns the word over'), ('Distributive laws', 'eight kinds, eight places'), ('First laws', 'order, brackets, ∅'), ('Not a law', '(A ∪ B) \\ B = A')],
+        titles=['Twelve cups in four groups: one broken blue, two broken white, four whole blue, five whole white. Four cups have a gold rim',
+                'On the left Alice with seven cups pushed away and five left. On the right Oliver with two questions and the same five cups',
+                'A crate with eleven cups under a label, and one broken blue cup beside it',
+                'Two pictures of two rings in a rectangle. On the left all outside the rings is coloured, on the right all but the common part',
+                'Two pictures of three rings. On the left the part of A that is in B or C, on the right all of A and the common part of B and C',
+                'A tray three times: three broken cups, seven cups, two cups',
+                'Three words at the bottom, the signs above them, and the laws on top. One false law stands aside']),
+    'vi': dict(
+        kinds=['vỡ và xanh: 1', 'vỡ và trắng: 2', 'lành và xanh: 4', 'lành và trắng: 5'],
+        note=['Xin lấy tách', 'không (vỡ hoặc xanh).'], away='bỏ ra: vỡ hoặc xanh', left='còn lại: 5', ask=['Lành không?', 'Không xanh?'], yes='hai lần có: 5',
+        label='không vỡ hoặc không xanh', inn='11 cái tách', stay='1 cái ở lại', says=['không (A hoặc B)', 'không (A và B)'],
+        steps=['A: các tách vỡ, 3 cái', 'tách xanh đến: 7 cái', 'tách xanh đi: 2 cái'],
+        road=[('hoặc, và, không', 'các luật của Chương 1'), ('∪, ∩, phần bù', 'các dấu của 4.3'), ('De Morgan', '"không" lật chữ ở giữa'), ('Luật phân phối', 'tám loại, tám chỗ'), ('Các luật đầu tiên', 'thứ tự, dấu ngoặc, ∅'), ('Không phải luật', '(A ∪ B) \\ B = A')],
+        titles=['Mười hai cái tách chia bốn nhóm: một vỡ xanh, hai vỡ trắng, bốn lành xanh, năm lành trắng. Bốn cái có viền vàng',
+                'Bên trái Alice đẩy bảy cái tách ra, còn năm cái. Bên phải Oliver hỏi hai câu và được đúng năm cái ấy',
+                'Chiếc thùng dán nhãn có mười một cái tách, bên cạnh là một cái tách xanh bị vỡ',
+                'Hai hình vẽ hai vòng trong hình chữ nhật. Bên trái tô mọi chỗ ngoài các vòng, bên phải tô mọi chỗ trừ phần chung',
+                'Hai hình vẽ ba vòng. Bên trái tô phần của A thuộc B hoặc C, bên phải tô cả A và phần chung của B và C',
+                'Chiếc khay ba lần: ba cái tách vỡ, bảy cái tách, hai cái tách',
+                'Ba chữ ở dưới cùng, các dấu ở trên, trên nữa là các luật. Một luật sai đứng riêng']),
+}
 
 
-def loxenn(x, y, s=1.0, look=1, arm=None, skates=False):
-    """The keeper of the house: seventy-nine, a brown house coat, a white moustache, and often a pair of roller skates round his neck."""
-    g = person(('edmund', dict(h=124, coat='#7d5a3c', hair='#f3f0e6')), x, y, s, look, arm)
-    g += f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M0 -88 H14 L17 -14 H-7 Z" fill="#7d5a3c"/><path d="M4 -88 L6 -20" stroke="#5f4526" stroke-width="1.6"/><path d="M7 -103 C2 -105 -5 -101 -8 -92 C0 -92 6 -96 8 -99 C11 -96 17 -92 23 -93 C21 -101 14 -105 7 -103 Z" fill="#fbfaf5" stroke="#a9a498" stroke-width=".9"/><path d="M-16 -104 C-22 -114 -16 -124 -7 -120 L-9 -108 Z" fill="#fbfaf5" stroke="#a9a498" stroke-width=".9"/></g>'
-    if arm is not None: g += f'<g transform="translate({x} {y}) scale({s*look} {s}) rotate({-arm} 7 -82)"><path d="M7 -82 H49" stroke="{PAPER}" stroke-width="11" stroke-linecap="round"/><path d="M7 -82 H49" stroke="#7d5a3c" stroke-width="8" stroke-linecap="round"/><circle cx="49" cy="-82" r="4.6" fill="#f0cba8"/></g>'
-    if skates: g += f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M-7 -88 Q-6 -70 -7 -62 M8 -88 Q9 -70 8 -62" fill="none" stroke="{INK}" stroke-width="1.6"/>{skate(-7, -48, .62)}{skate(8, -48, .62)}</g>'
-    return g
+def one(s, c, x, y, k=.85):
+    """A cup of the list CUPS: broken, blue, with a gold rim."""
+    body = cup(SKY if c[1] else '#fff', c[0])
+    if c[2] and not c[0]:
+        body += '<path d="M-14 -27 H14" stroke="#d99a16" stroke-width="4" fill="none"/>'
+    elif c[2]:
+        body += '<path d="M4 -27 H14" stroke="#d99a16" stroke-width="4" fill="none"/>'
+    s.add(at(x, y, body, k))
 
 
-def quonna(x, y, s=1.0, look=1, arm=None):
-    """The packer: a brick red work dress, dark hair, and a pencil behind each ear."""
-    g = person(('nell', dict(h=130, coat='#a5482f', hair='#2f2320')), x, y, s, look, arm)
-    return g+f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M-15 -124 L6 -112" stroke="{GOLD}" stroke-width="4" stroke-linecap="round"/><path d="M6 -112 l4 2" stroke="{INK}" stroke-width="2.4" stroke-linecap="round"/></g>'
+def draw(lang, t, num):
+    groups = [sorted(c for c in CUPS if c[:2] == kind) for kind in ((True, True), (True, False), (False, True), (False, False))]
+    bad, good = groups[0] + groups[1] + groups[2], groups[3]
+
+    s = Sheet(700, 290)
+    s.rect(20, 196, 660, 12, '#b98a4e', EDGE, 1.5, r=3)
+    x = 44
+    for group, words in zip(groups, t['kinds'], strict=True):
+        w = 44 * len(group)
+        for i, c in enumerate(group):
+            one(s, c, x + 20 + 44 * i, 194, .92)
+        a, b = words.split(': ')
+        s.text(x + w / 2, 236, b, size=20, bold=True)
+        first, second = a.split(' ', 1)
+        s.text(x + w / 2, 258, first, size=14)
+        s.text(x + w / 2, 276, second, size=14)
+        x += w + 28
+    paper(s, 236, 22, 228, t['note'], size=17, step=28)
+    s.save('01', lang, t['titles'][0])
+
+    s = Sheet(700, 330)
+    s.line(350, 14, 350, 316, GREY, 1, '4 5')
+    s.add(person('alice', 52, 190, .82))
+    s.rect(100, 20, 226, 130, SAND, GREY, 1.5, r=6)
+    s.text(213, 44, t['away'], bold=True)
+    for i, c in enumerate(bad):
+        one(s, c, 130 + 52 * (i % 4) + 26 * (i // 4), 90 + 48 * (i // 4), .8)
+    s.arrow(206, 168, 206, 196, INK, 2)
+    s.add(person('oliver', 646, 190, .82, -1))
+    for i, words in enumerate(t['ask']):
+        s.rect(386, 24 + 62 * i, 190, 44, '#fff', INK, 1.5, r=20)
+        s.text(481, 52 + 62 * i, words, bold=True, size=18)
+    s.arrow(481, 146, 481, 196, INK, 2)
+    for x0, words in ((86, t['left']), (372, t['yes'])):
+        s.rect(x0, 206, 244, 66, '#fdf6e3', ORANGE, 2.5, r=6)
+        for i, c in enumerate(good):
+            one(s, c, x0 + 28 + 46 * i, 254, .85)
+        s.text(x0 + 122, 298, words, ORANGE, bold=True)
+    s.save('02', lang, t['titles'][1])
+
+    s = Sheet(700, 290)
+    carton(s, 60, 60, 420, 200, None)
+    row = groups[1] + groups[2] + groups[3]
+    for i, c in enumerate(row):
+        one(s, c, 98 + 64 * (i % 6) + 32 * (i // 6), 118 + 60 * (i // 6), .95)
+    s.rect(120, 204, 300, 42, '#fffdf5', GREY, 1.5, r=3)
+    s.text(270, 231, t['label'], bold=True, size=19)
+    s.text(270, 30, t['inn'], bold=True, size=18)
+    one(s, groups[0][0], 598, 200, 1.7)
+    s.line(530, 204, 670, 204, EDGE, 5)
+    s.text(600, 240, t['stay'], bold=True, size=18)
+    s.save('03', lang, t['titles'][2])
+
+    s = Sheet(700, 290)
+    for i in range(2):
+        x0, y, r = 14 + 346 * i, 122, 76
+        a, b = x0 + 120, x0 + 206
+        s.rect(x0, 12, 326, 220, MARK, INK, 2, r=4)
+        if i:
+            s.path(lens(a, b, y, r), '#fff')
+        else:
+            for c in (a, b):
+                s.add(f'<circle cx="{c}" cy="{y}" r="{r}" fill="#fff"/>')
+        for c in (a, b):
+            s.ring(c, y, r, None, INK, 2, '')
+        s.text(a - 34, y + 7, 'A', bold=True, size=20)
+        s.text(b + 34, y + 7, 'B', bold=True, size=20)
+        s.text(x0 + 308, 36, 'U', bold=True, size=18)
+        s.text(x0 + 163, 260, ('(A ∪ B)ᶜ = Aᶜ ∩ Bᶜ', '(A ∩ B)ᶜ = Aᶜ ∪ Bᶜ')[i], bold=True, size=18)
+        s.text(x0 + 163, 282, t['says'][i], size=15)
+    s.save('04', lang, t['titles'][3])
+
+    s = Sheet(700, 330)
+    for i in range(2):
+        cx, cy, r, d = 176 + 348 * i, 146, 82, 52
+        mid = [(cx + d * cos(v), cy - d * sin(v)) for v in (5 * pi / 6, pi / 6, -pi / 2)]
+        disc = [f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}"' for x, y in mid]
+        s.rect(cx - 162, 12, 324, 278, '#fff', INK, 2, r=4)
+        clips = ''.join(f'<clipPath id="k{i}{j}">{disc[j]}/></clipPath>' for j in range(3))
+        s.add(f'<defs>{clips}</defs>')
+        if i == 0:
+            s.add(f'<g clip-path="url(#k{i}0)">{disc[1]} fill="{MARK}"/>{disc[2]} fill="{MARK}"/></g>')
+        else:
+            s.add(f'{disc[0]} fill="{MARK}"/><g clip-path="url(#k{i}1)">{disc[2]} fill="{MARK}"/></g>')
+        for (x, y), name, (u, v) in zip(mid, 'ABC', ((-46, -14), (46, -14), (0, 52)), strict=True):
+            s.ring(x, y, r, None, INK, 2, '')
+            s.text(x + u, y + v, name, bold=True, size=20)
+        s.text(cx, 314, ('A ∩ (B ∪ C)', 'A ∪ (B ∩ C)')[i], bold=True, size=19)
+    s.save('05', lang, t['titles'][4])
+
+    s = Sheet(700, 230)
+    both_, red, blue = groups[0], groups[1], groups[2]
+    for i, row in enumerate((both_ + red, both_ + red + blue, red)):
+        x0 = 14 + 230 * i
+        for j, c in enumerate(row):
+            one(s, c, x0 + 36 + 46 * (j % 4), 154 - 50 * (j // 4), .85)
+        s.path(f'M{x0} 148 L{x0 + 10} 164 H{x0 + 196} L{x0 + 206} 148', 'none', '#8a6a3b', 5)
+        s.text(x0 + 103, 200, t['steps'][i], bold=True, size=15)
+        if i:
+            s.arrow(x0 - 20, 112, x0 + 2, 112, ORANGE, 3)
+    s.save('06', lang, t['titles'][5])
+
+    s = Sheet(700, 290)
+    q = t['road']
+    block(s, 40, 218, 260, *q[0], fill='#dbe8f5')
+    block(s, 400, 218, 260, *q[1], fill='#dbe8f5')
+    s.arrow(304, 248, 394, 248, INK, 2)
+    for i in range(3):
+        x0 = 12 + 232 * i
+        block(s, x0, 112, 212, *q[2 + i])
+        s.arrow(480 + 50 * i, 214, x0 + 116 + 20 * i, 178, INK, 2)
+    s.rect(224, 16, 252, 60, '#fff', ORANGE, 2, r=9)
+    s.text(350, 42, q[5][0], ORANGE, bold=True)
+    s.text(350, 63, q[5][1], ORANGE, size=15)
+    s.line(262, 58, 438, 58, ORANGE, 2)
+    s.save('07', lang, t['titles'][6])
 
 
-def skate(x, y, s=1.0, c=RED):
-    """One roller skate; (x, y) is the middle of its sole."""
-    return f'<g transform="translate({x} {y}) scale({s})"><path d="M-14 -4 V-24 H-3 L0 -13 L15 -10 V-4 Z" fill="{c}" stroke="{INK}" stroke-width="1.6" stroke-linejoin="round"/><rect x="-16" y="-4" width="33" height="4" fill="#59636c" stroke="{INK}"/><circle cx="-10" cy="5" r="5" fill="{GOLD}" stroke="{INK}" stroke-width="1.6"/><circle cx="11" cy="5" r="5" fill="{GOLD}" stroke="{INK}" stroke-width="1.6"/></g>'
-
-
-def crate(x, y, w, h, inside='', c='#c99f66', dark='#8f6b3c', lid=0, sheet=None):
-    """An open box that one sees from the front, a little from above; (x, y) is the left lower corner of the front. The front is as low as a tray, so that one sees what is in it."""
-    d = 16
-    g = f'<path d="M{x} {y} L{x+d} {y-h} H{x+w-d} L{x+w} {y} Z" fill="{dark}" stroke="{INK}" stroke-width="1.6" stroke-linejoin="round"/>'
-    if lid: g += f'<path d="M{x+d} {y-h} L{x+d+lid*.25} {y-h-lid} H{x+w-d+lid*.25} L{x+w-d} {y-h} Z" fill="{c}" stroke="{INK}" stroke-width="1.6" stroke-linejoin="round"/>'
-    g += inside+f'<rect x="{x}" y="{y-h*.3:.1f}" width="{w}" height="{h*.3+10:.1f}" fill="{c}" stroke="{INK}" stroke-width="1.6"/>'
-    return g+(f'<path d="M{x+w*.5:.1f} {y-h*.3+4:.1f} v6" stroke="{INK}"/>' if sheet is None else sheet)
-
-
-def cup(x, y, s=1.0, c='#fffdf7', broken=False):
-    """A cup on its saucer; a broken one has a crack and no handle."""
-    g = '' if broken else f'<path d="M14 -10 C28 -14 26 8 11 6" fill="none" stroke="{INK}" stroke-width="5.4"/><path d="M14 -10 C28 -14 26 8 11 6" fill="none" stroke="{c}" stroke-width="2.6"/>'
-    top = 'M-16 -14 H16' if not broken else 'M-16 -14 L-6 -14 L-2 -5 L3 -10 L7 -3 L10 -14 L16 -14'
-    g += f'<path d="{top} C15 6 9 14 0 14 C-9 14 -15 6 -16 -14 Z" fill="{c}" stroke="{INK}" stroke-width="1.7" stroke-linejoin="round"/>'
-    if broken: g += f'<path d="M-2 -5 L-5 3 L1 6 L-2 13" fill="none" stroke="{INK}" stroke-width="1.5"/>'
-    return f'<g transform="translate({x} {y}) scale({s})">{g}<ellipse cx="0" cy="16" rx="21" ry="3.6" fill="{c}" stroke="{INK}" stroke-width="1.4"/></g>'
-
-
-def tick(x, y, s=1.0): return f'<path d="M{x-9*s:.1f} {y} l{7*s:.1f} {8*s:.1f} l{13*s:.1f} {-18*s:.1f}" fill="none" stroke="{GREEN}" stroke-width="{5*s:.1f}" stroke-linecap="round" stroke-linejoin="round"/>'
-
-
-def cross(x, y, s=1.0): return line(x-8*s, y-8*s, x+8*s, y+8*s, RED, 5*s)+line(x+8*s, y-8*s, x-8*s, y+8*s, RED, 5*s)
-
-
-WHITE, BLU = '#fffdf7', '#3f6fa8'
-KINDS = [(WHITE, False), (BLU, False), (WHITE, True), (BLU, True)]
-
-
-def kind(k, x, y, s=1.0): return cup(x, y, s, KINDS[k][0], KINDS[k][1])
-
-
-# ---- 1: the table of floor 5 with two people, two ways, and Oliver
-b = ['<rect width="760" height="430" fill="#e4d6bb"/><rect y="292" width="760" height="138" fill="#b08a5b"/>']
-b += [f'<path d="M0 {y} H760" stroke="#96713f" stroke-width="1.6"/>' for y in (330, 372)]
-b += [f'<rect x="596" y="36" width="120" height="130" fill="#bfe0e8" stroke="{INK}" stroke-width="3"/><path d="M656 36 V166 M596 100 H716" stroke="{INK}" stroke-width="3"/><rect x="584" y="166" width="144" height="12" fill="#8a5a33" stroke="{INK}" stroke-width="1.6"/>', cup(656, 148, 1.0, BLU), '<path d="M648 128 q-7 -9 0 -18 q7 -9 0 -18 M662 128 q-7 -9 0 -18 q7 -9 0 -18" fill="none" stroke="#8b8476" stroke-width="2.4"/>']
-b += [f'<rect x="52" y="40" width="128" height="252" fill="#8a5a33" stroke="{INK}" stroke-width="2.4"/><rect x="66" y="56" width="100" height="222" fill="none" stroke="#5f4526" stroke-width="2"/><circle cx="166" cy="186" r="5" fill="{GOLD}" stroke="{INK}"/>', f'<g transform="rotate(-5 90 96)"><path d="M60 74 H114 L108 88 L118 98 L110 118 H60 Z" fill="{WHITE}" stroke="{INK}" stroke-width="2"/><path d="M68 88 H100 M68 98 H106 M68 108 H98" stroke="#8b8476" stroke-width="2.6"/></g><g transform="rotate(6 146 96)"><path d="M124 74 H174 V118 H120 L128 98 L118 88 Z" fill="{WHITE}" stroke="{INK}" stroke-width="2"/><path d="M134 88 H166 M136 98 H160 M134 108 H164" stroke="#8b8476" stroke-width="2.6"/></g>']
-b += [quonna(152, 322, 1.12, 1, 6), loxenn(618, 322, 1.12, -1, 6, skates=True), f'<rect x="196" y="246" width="376" height="16" rx="3" fill="#8a5a33" stroke="{INK}" stroke-width="2"/><path d="M212 262 V350 M556 262 V350" stroke="{INK}" stroke-width="9"/><path d="M212 262 V350 M556 262 V350" stroke="#8a5a33" stroke-width="6"/>']
-for i, k in enumerate((0, 0, 0, 1, 2, 0, 1, 0, 0)): b.append(kind(k, 222+i*40.5, 227, .86))
-for i in (0, 1, 2): b.append(f'<circle cx="{222+i*40.5:.1f}" cy="254" r="4" fill="#fff" stroke="{INK}"/>')
-for i in (7, 8): b.append(f'<path d="M{241+i*40.5:.1f} 218 q9 6 3 14 q-5 8 3 14" fill="none" stroke="{RED}" stroke-width="2.6"/>')
-b += [crate(330, 414, 150, 74, inside=kind(1, 372, 376, .9)+kind(2, 410, 376, .9)+kind(1, 446, 376, .9)), person('oliver', 298, 420, 1.0, 1, 26), cup(352, 330, .9, BLU), cat(560, 412, .9, look=-1)]
-save('1-table.svg', 760, 430, b, 'A long table with cups. At the left end Quonna puts a dot of chalk under the cups that are left, at the right end Loxenn ties a red thread round the handles. In front Oliver is already packing blue cups and a broken one into a box. In the window stands a dark blue cup, and it is steaming. On the door hangs a sign in two pieces')
-
-# ---- 2: four cups, three sentences
-b = ['<rect width="760" height="430" fill="#efe8d8"/><rect x="150" y="18" width="590" height="96" rx="6" fill="#c9b48e" stroke="#8a5a33" stroke-width="2"/>']
-b += [kind(k, 226+k*146, 64, 1.7) for k in range(4)]
-LETS = [{0}, {0}, {0, 1, 2}]
-for r in range(3):
-    y = 126+r*100; b.append(f'<rect x="20" y="{y}" width="720" height="92" rx="6" fill="{["#f3dccf", "#f3dccf", "#d9e4f0"][r]}" stroke="{INK}" stroke-width="1.4"/>')
-    b.append(f'<clipPath id="r{r}"><rect x="21" y="{y}" width="122" height="92"/></clipPath><g clip-path="url(#r{r})">'+[quonna, loxenn, lambda x, y, s, look: person('oliver', x, y, s, look)][r](84, y+[150, 146, 136][r], 1.1, 1)+'</g>')
-    b += [tick(226+k*146, y+48, 1.6) if k in LETS[r] else cross(226+k*146, y+48, 1.6) for k in range(4)]
-save('2-four.svg', 760, 430, b, 'A table with four cups at the top: white, blue, white and broken, blue and broken. Below there are three rows. In the row of Quonna and in the row of Loxenn there is a tick only at the first cup. In the row of Oliver there is a tick at the first three cups and a cross only at the last one')
-
-# ---- 3: in with the blue ones, out with the blue ones
-b = ['<rect width="760" height="330" fill="#efe8d8"/><rect y="244" width="760" height="86" fill="#b9a27c"/>']
-W, Q = [(30, 0), (68, 0), (106, 0), (49, -34), (87, -34)], (144, 0)
-def full(x, blue, both):
-    g = ''.join(kind(2, x+20+u, 236+v, .92) for u, v in W)+(kind(3, x+20+Q[0], 236+Q[1], .92) if both else '')
-    return g+(''.join(kind(1, x+20+u, 236+v, .92) for u, v in ((125, -34), (68, -68), (106, -68))) if blue else '')
-for i, (blue, both) in enumerate(((0, 1), (1, 1), (0, 0))): b.append(crate(14+i*252, 284, 214, 92, inside=full(14+i*252, blue, both)))
-b += [arrow(196, 92, 252, 92, INK, 4, 14), ''.join(kind(1, 128+i*34, 60-(i % 2)*6, .72) for i in range(3)), arrow(500, 92, 556, 92, INK, 4, 14), ''.join(kind(1, 568+i*36, 60-(i % 2)*6, .72) for i in range(3)), kind(3, 706, 60, .78), f'<circle cx="706" cy="60" r="27" fill="none" stroke="{RED}" stroke-width="3.4"/>']
-save('3-back.svg', 760, 330, b, 'Three times the same box. First there are white broken cups in it, and one that is blue and broken. Then three blue ones have been put in. At the end all that is blue has been taken out, and the blue broken cup has gone with it, in a red circle')
-
-# ---- 4: the two laws
-b = ['<rect width="760" height="330" fill="#efe8d8"/>']
-COL, CAP, CUP = '#e8a13a', 'M7 8 V-2 a7 7 0 0 0 -14 0 V8', 'M7 -9 V1 a7 7 0 0 1 -14 0 V-9'
-for side, x in enumerate((14, 390)):
-    cx, y, r, d, h = x+178, 124, 82, 44, 69.2
-    b.append(f'<rect x="{x}" y="16" width="356" height="216" fill="{COL}"/><circle cx="{cx-d}" cy="{y}" r="{r}" fill="{COL if side else WHITE}"/><circle cx="{cx+d}" cy="{y}" r="{r}" fill="{COL if side else WHITE}"/><path d="M{cx} {y-h} A{r} {r} 0 0 1 {cx} {y+h} A{r} {r} 0 0 1 {cx} {y-h} Z" fill="{WHITE}"/>')
-    b.append(f'<rect x="{x}" y="16" width="356" height="216" fill="none" stroke="{INK}" stroke-width="2"/><circle cx="{cx-d}" cy="{y}" r="{r}" fill="none" stroke="{INK}" stroke-width="2.6"/><circle cx="{cx+d}" cy="{y}" r="{r}" fill="none" stroke="{INK}" stroke-width="2.6"/>')
-    b += [text(x+34, 48, 'A', 22, extra='font-style="italic"'), text(x+322, 48, 'B', 22, extra='font-style="italic"'), kind(2, cx-d-32, y+2, 1.0), kind(1, cx+d+30, y+2, 1.0), kind(3, cx, y+2, 1.0), kind(0, x+36, 204, 1.0)]
-    it = lambda u, s, z=25, v=284: text(cx+u, v, s, z, extra='font-style="italic"')
-    op = lambda u, p: f'<path d="{p}" transform="translate({cx+u} 276)" fill="none" stroke="{INK}" stroke-width="2.2"/>'
-    b += [text(cx-140, 285, '(', 27), it(-120, 'A'), op(-94, CAP if side else CUP), it(-68, 'B'), text(cx-51, 285, ')', 27), it(-39, 'c', 17, 271), text(cx-5, 284, '=', 25), it(30, 'A'), it(46, 'c', 17, 271), op(74, CUP if side else CAP), it(104, 'B'), it(120, 'c', 17, 271)]
-save('4-laws.svg', 760, 330, b, 'Two pictures with the rings A for broken and B for blue. On the left everything outside both rings is coloured, and only the white whole cup stands there. On the right everything except the middle is coloured, and only the broken blue cup stands in the middle. Below are the two laws of De Morgan')
-
-# ---- the play, standing still
-b = ['<rect width="420" height="236" fill="#efe3cb"/><rect y="170" width="420" height="66" fill="#b08a5b"/>']
-for t, (on, off) in enumerate((((0,), (1, 2, 3)), ((0, 1, 2), (3,)))):
-    x = 10+t*206
-    b.append(f'<path d="M{x+12} 126 V214 M{x+182} 126 V214" stroke="{INK}" stroke-width="7"/><rect x="{x}" y="114" width="194" height="14" rx="3" fill="#8a5a33" stroke="{INK}" stroke-width="1.6"/><path d="M{x+24} 226 L{x+32} 184 H{x+162} L{x+170} 226 Z" fill="#c99f66" stroke="{INK}" stroke-width="1.6"/>')
-    b += [kind(k, x+32+48*i, 95, .92) for i, k in enumerate(on)]+[kind(k, x+52+30*i, 196, .62) for i, k in enumerate(off)]
-b += [f'<rect x="{x}" y="16" width="110" height="38" rx="4" fill="{WHITE}" stroke="{INK}" stroke-width="1.6"/><path d="M{x+12} 30 H{x+98} M{x+12} 41 H{x+74}" stroke="#8b8476" stroke-width="3"/>' for x in (52, 258)]
-save('play-still.svg', 420, 236, b, 'Two tables with a slip of paper above each. On the left table stands one white cup, and three cups lie in the box below. On the right table stand three cups, and only the broken blue one lies in the box below')
+if __name__ == '__main__':
+    both(draw, TEXT)

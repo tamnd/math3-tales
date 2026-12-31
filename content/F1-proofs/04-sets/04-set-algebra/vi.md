@@ -1,196 +1,190 @@
 ---
 title: Không vỡ mà cũng không xanh
+form: 2
+quote: "Miệng tôi có một vết mẻ nhỏ, và tôi có rất nhiều thời gian rảnh."
+by: "Một chiếc tách không được chọn"
 ---
 
-::: sofar
-**Chuyện đã qua.** Đến sáu giờ chiều thứ Bảy, ngôi nhà của ông Loxenn phải trống không. Hai tầng đã dọn xong, và dưới sảnh đã thấy được mảnh sàn cũ đầu tiên. Oliver, Alice và cô Quonna xếp đồ đạc nhờ hai vòng dây thừng: vật thì ở vòng này, vật thì ở vòng kia, vật ở cả hai, vật không ở vòng nào. Tối thứ Tư, quán cà phê ở nhà hát xin tách. "Nhưng đừng gửi cái nào vỡ hoặc xanh," mảnh giấy viết thế. Cô Quonna và ông Loxenn đều thấy rõ như ban ngày, và mỗi người nghĩ đến một cách làm khác nhau.
+Quán cà phê bên kia sông viết thư ngắn lắm. Mảnh giấy ghim trên chiếc thùng rỗng chỉ có một dòng: "Xin lấy tách không (vỡ hoặc xanh)."
+
+Trên bàn trong phòng ăn có mười hai cái tách. Cô bé Alice và Oliver định xếp xong thùng này trước bữa trưa, nên mỗi người bắt đầu từ một đầu bàn. Được một phút thì cả hai dừng tay, tròn mắt nhìn nhau. Alice đang *bỏ* tách *ra*. Oliver đang *cho* tách *vào*.
+
+"Cậu làm ngược rồi!" hai bạn cùng kêu lên.
+
+Một mảnh giấy, hai người, hai cách làm khác hẳn nhau. Đến cuối cùng, trong thùng có đúng những cái tách mà quán muốn không?
+
+## Hai người, một chồng tách
+
+Trên bàn có bốn loại tách. Một cái vừa vỡ vừa xanh. Hai cái vỡ và trắng. Bốn cái lành và xanh. Năm cái lành và trắng.
+
+![Hình 1. Mười hai cái tách. Bốn cái có viền vàng, nhưng lúc này chưa ai hỏi đến chuyện ấy.](figs/01-vi.svg)
+
+Alice bắt đầu từ trong ngoặc. Trước hết cô tìm mọi cái "vỡ hoặc xanh" rồi đẩy hết vào sát tường. Có $1+2+4=7$ cái như thế. Thứ quán muốn là phần còn lại: $12-7=5$.
+
+Oliver thì không xếp riêng thứ mình không cần. Cậu cầm từng cái tách lên và hỏi hai câu. Cậu có lành không? Cậu có phải là không xanh không? Cái nào đáp "có" cả hai lần mới được vào thùng. Cậu cũng được năm cái.
+
+Hai bạn đem ra so từng cái một. Năm cái này chính là năm cái kia.
+
+![Hình 2. Alice đẩy cả một đống ra. Oliver hỏi mỗi cái tách hai câu. Còn lại vẫn là năm cái tách ấy.](figs/02-vi.svg)
+
+Gọi $A$ là tập hợp các tách vỡ, $B$ là tập hợp các tách xanh, còn mười hai cái tách trên bàn là tập vũ trụ $U$. Alice đã lập phần bù của một hợp. Oliver đã lập giao của hai phần bù:
+
+$$(A\cup B)^c=A^c\cap B^c$$
+
+Hãy nhìn cái dấu nhỏ ở giữa. Bên trái là "hoặc", bên phải là "và". Đó là **luật De Morgan** thứ nhất.
+
+## Tờ nhãn dán thùng
+
+Oliver hài lòng lắm, liền viết một tờ nhãn để cậu bé giao hàng kiểm lại. Dòng chữ của quán có dấu ngoặc, mà Oliver thì không thích dấu ngoặc trên nhãn. Cậu viết: *không vỡ hoặc không xanh*. Cậu nghe hai câu thấy giống nhau.
+
+Cậu bé giao hàng là người cẩn thận. Cậu ta đọc nhãn, nhìn vào thùng, thấy thùng vơi quá. Cậu ta cầm một cái tách trắng bị nứt lên. Nó không vỡ, hoặc không xanh? Nó không xanh. Cho vào. Cậu ta cầm một cái tách xanh còn lành. Nó không vỡ. Cho vào. Lúc xe chạy, trong thùng có mười một cái tách, trên bàn còn một. Đó là cái duy nhất vừa vỡ *vừa* xanh.
+
+![Hình 3. Những gì tờ nhãn cho vào thùng: mười một cái tách. Chỉ cái vừa vỡ vừa xanh ở lại nhà.](figs/03-vi.svg)
+
+::: {.verse}
+**Chiếc tách nứt**
+
+| Tách kia trắng muốt, nứt đôi,
+|     Bảo: "Tôi đâu có màu trời mà lo."
+| Quán đem pha một ấm to,
+|     Trà vừa rót xuống đã mò xuống khăn.
+| Khách nhìn tách, khách nhìn chân,
+|     Đôi giày biết trước, ướt dần từ lâu.
+| Chỉ vì chữ "hoặc" giữa câu,
+|     Cả trà lẫn khách âu sầu một phen.
 :::
 
-Mười giờ mười lăm, mấy cái tách quay về.
+Tờ nhãn ấy không hề vô nghĩa. Nó là lời đáp đúng cho một mảnh giấy khác: *không (vỡ và xanh)*. Chỉ có một cái vừa vỡ vừa xanh, tất cả những cái khác đều được đi. Đó là luật thứ hai:
 
-Chúng về trong đúng chiếc hộp đã chở chúng đi lúc tám giờ. Trong hộp có một bức thư, và trên bức thư có một vòng tròn do đáy tách cà phê in lại. *Kính gửi ngôi nhà, chúng tôi xin những cái tách không vỡ hoặc xanh. Quý nhà gửi cho mười bốn cái. Năm cái bị vỡ. Sáu cái màu xanh. Ba cái còn lại thì vừa ý, chúng tôi xin giữ. T.B. Bên sân khấu cũng xin một ít tách cho màn ba, để ném. Tách vỡ cũng được, tách xanh cũng được. Chỉ xin đừng có cái nào vừa vỡ vừa xanh. Lần trước, một bà trên ban công kêu lên: "Kìa, con chim bói cá!", thế là hỏng cả màn.*
+$$(A\cap B)^c=A^c\cup B^c$$
 
-"Ai xếp hộp này?" cô Quonna hỏi.
+| Trên giấy viết | Số tách hợp với lời ấy | Kí hiệu |
+|---|---|---|
+| không (vỡ hoặc xanh) | 5 | $(A\cup B)^c$ |
+| không vỡ và không xanh | 5 | $A^c\cap B^c$ |
+| không (vỡ và xanh) | 11 | $(A\cap B)^c$ |
+| không vỡ hoặc không xanh | 11 | $A^c\cup B^c$ |
 
-Oliver xếp. Cậu mở nắp ra để nhìn tận mắt. Đây là năm cái vỡ, còn đây là sáu cái xanh. Nhưng trong đám xanh bây giờ có một cái đã thành hai mảnh.
+Hai luật có chung một quy tắc. Chữ "không" đi vào trong ngoặc, bám vào từng phần, còn chữ ở giữa thì lật lại: "hoặc" thành "và", "và" thành "hoặc".
 
-"Gần cái giếng bơm có một hòn đá giữa đường," người đánh xe nói. "Hôm qua chưa có."
+## Mười hai cái tách chưa phải là chứng minh
 
-Ông Loxenn bước xuống mấy bậc cuối cùng, cúi xuống hộp và nhặt hai mảnh lên. Ông ghép chúng lại. Vừa khít. Đó là một cái tách to, màu xanh thẫm, và trên quai có một chỗ đã nhẵn bóng vì ngón tay cái.
+Chiếc thùng quay về, và lần này năm cái tách cần gửi đã được gửi đi. Giáo sư Abel đọc mảnh giấy, tờ nhãn và lá thư phàn nàn, rồi ông có một câu hỏi. Các luật kia đã khớp với mười hai cái tách. Tuần sau, ở một ngôi nhà khác, sẽ có những cái tách khác. Làm sao biết các luật vẫn khớp?
 
-"Cái này ai mang đến ạ?" Alice hỏi và lấy sổ ra.
+Alice muốn thử thêm nhiều tách nữa. Oliver bảo không cần, và cậu nghĩ ra cách hay hơn. Một cái tách mới có thể có hoa văn mới, chủ mới, vết nứt mới, nhưng hai mảnh giấy chẳng hỏi gì về những thứ ấy. Chúng chỉ hỏi tách có vỡ không và có xanh không. Với hai câu hỏi thì có bốn cặp câu trả lời, trong nhà này cũng như trong mọi nhà khác.
 
-"Chẳng ai mang đến cả," ông Loxenn nói. "Của tôi đấy. Tôi vẫn uống cà phê bằng nó."
+| Cái tách | thuộc $A\cup B$? | thuộc $(A\cup B)^c$? | thuộc $A^c$? | thuộc $B^c$? | thuộc $A^c\cap B^c$? |
+|---|---|---|---|---|---|
+| vỡ, xanh | có | không | không | không | không |
+| vỡ, không xanh | có | không | không | có | không |
+| lành, xanh | có | không | có | không | không |
+| lành, không xanh | không | có | có | có | có |
 
-## Ba câu
+Cột thứ ba và cột cuối giống nhau ở cả bốn hàng. Mỗi cái tách trên đời đều thuộc về một trong bốn hàng này, nên luật ấy dùng được cho mọi cái tách. Như thế *mới là* chứng minh. Mười hai cái tách kia chỉ là một lần thử. Còn nếu có loại nào không xuất hiện thì cũng chẳng sao, vì ở hàng ấy không có cái tách nào để gây rắc rối.
 
-Vậy mà lúc đầu mọi việc suôn sẻ biết mấy. Tầng 5 là tầng của tách. Người ta gửi đồ bạc thì có ngày quay lại, chứ chưa ai quay lại vì một cái tách, nên ở đó có hàng trăm cái, bày trên một cái bàn dài bằng cả căn phòng. Trên cửa treo tấm biển mới. Nó đến theo chuyến thư sớm, gãy làm hai, và ông Loxenn đã đóng hai mảnh cạnh nhau. TẤM BIỂN NÀY KHÔNG GÃY HOẶC NÓ GÃY.
+![Hình 4. Cũng chuyện ấy, vẽ bằng hai vòng. Bên trái tô phần bù của hợp, bên phải tô phần bù của giao.](figs/04-vi.svg)
 
-"Tôi đi dọc bàn và cất hết những cái vỡ hoặc xanh," cô Quonna đã nói. "Cái nào còn lại thì được đi." Rồi cô bắt đầu từ đầu bàn bên trái, và chấm một chấm phấn dưới mỗi cái tách còn lại.
+Không cần bảng, ta cũng viết được chứng minh ấy cho một phần tử $x$ của $U$, thành một chuỗi "khi và chỉ khi":
 
-"Tôi thì xem từng cái một," ông Loxenn đã nói. "Nó phải không vỡ, *và* nó phải không xanh. Được cả hai điều ấy thì nó đi." Rồi ông bắt đầu từ đầu bàn bên phải, và buộc một sợi chỉ vào quai mỗi cái tách được đi.
+$$
+\begin{aligned}
+x\in(A\cup B)^c&\iff\text{không }(x\in A\text{ hoặc }x\in B)\\
+&\iff x\notin A\text{ và }x\notin B\\
+&\iff x\in A^c\cap B^c
+\end{aligned}
+$$
 
-Họ rất lịch sự với nhau. Ai cũng tin chắc là người kia sẽ làm sai.
+Bước đầu và bước cuối chỉ nói lại nghĩa của các dấu. Bước giữa là một luật về mệnh đề, bạn đã gặp ở Chương 1. Mọi luật về tập hợp đều như thế: đằng sau $\cup$ là "hoặc", đằng sau $\cap$ là "và", đằng sau phần bù là "không". Cứ mỗi luật về ba chữ này, ta được tặng thêm một luật về tập hợp.
 
-Oliver thì không muốn đợi. Xe đang đứng dưới nhà, và cậu muốn có một hộp trên xe trước khi hai người kia kịp gặp nhau ở giữa bàn. Cậu bèn ghi lời dặn lên nắp hộp theo cách của mình, gọn hơn một chút, vì đang vội: *không vỡ hoặc không xanh*. Rồi cậu cầm từng cái tách lên. Nó không vỡ, hoặc không xanh à? Cái này xanh, nhưng không vỡ. Vào hộp. Cái này vỡ, nhưng không xanh. Vào hộp.
+Thang máy cũng biết luật này. Thang không được chạy nếu cửa mở hoặc chở quá nặng. Vậy khi nào nó được chạy? Khi cửa đóng *và* không chở quá nặng. Người thợ nào viết nhầm chữ "hoặc" vào đó sẽ có một chiếc thang để cửa mở mà vẫn chạy, miễn là trong thang ít người.
 
-Và cạnh cửa sổ có một cái tách xanh thẫm, không vỡ, còn hơi âm ấm.
+## Những luật được tặng thêm
 
-![Hình 1. Tám giờ sáng thứ Năm. Một cái bàn, hai người, hai cách làm, và người thứ ba thì nhanh hơn.](figs/1-table.svg)
+Buổi chiều có một bà đến gõ cửa. Bà ghép tranh bằng mảnh sứ, và muốn lấy những cái tách vỡ mà xanh hoặc có viền vàng. Gọi $C$ là tập hợp các tách có viền vàng. Có thể gom "xanh hoặc viền vàng" lại trước, rồi tìm cái vỡ trong đó. Cũng có thể lấy những cái vỡ và xanh, lấy những cái vỡ và có viền vàng, rồi dồn vào nhau. Cách nào cũng ra hai cái tách ấy.
 
-## Bốn cái tách trên cầu thang
+$$A\cap(B\cup C)=(A\cap B)\cup(A\cap C)$$
 
-Oliver xin lỗi. Cậu xin lỗi hai lần, ông Loxenn gật đầu hai lần, rồi gói hai mảnh vỡ vào khăn tay. Sau đó thì hai chữ ấy cũng chẳng làm được gì hơn.
+Trông nó giống $2\cdot(3+4)=2\cdot3+2\cdot4$, nên người ta gọi nó là **luật phân phối**. Nhưng tập hợp còn hơn số một bậc. Với tập hợp, đổi chỗ hai dấu cho nhau thì luật vẫn đúng:
 
-Oliver ngồi xuống cầu thang. Cậu không cần biết lỗi tại ai, vì điều đó cậu biết rồi. Cậu muốn biết câu của mình đã làm gì. Alice ngồi xuống cạnh cậu và không nói.
+$$A\cup(B\cap C)=(A\cup B)\cap(A\cup C)$$
 
-"Nó gần như là cùng một câu," một lúc sau cậu nói. "Anh chỉ bỏ bớt có một tí." Rồi cậu hỏi: "Có mấy loại tách nhỉ?"
+Thử làm thế với số xem: $2+3\cdot4=14$, còn $(2+3)\cdot(2+4)=30$.
 
-"Hàng trăm," Alice nói.
+![Hình 5. Hai luật phân phối. Mỗi chỗ trong tám chỗ hoặc được tô theo cả hai cách, hoặc để trắng theo cả hai cách.](figs/05-vi.svg)
 
-"Với câu ấy thì không. Nó có thấy hoa vẽ trên tách đâu. Nó chỉ hỏi hai điều. Vỡ không? Xanh không?" Cậu đứng dậy. "Vậy thì chỉ có bốn loại."
+Ba câu hỏi cho tám loại, và ba vòng vẽ được đủ tám loại. Vì thế ở đây hình vẽ cũng là một chứng minh, nếu ta xem đủ cả tám chỗ. Với bốn tập hợp thì hết cách. Có $16$ loại, mà bốn hình tròn không bao giờ chia được quá $14$ chỗ: hình tròn thứ tư cắt mỗi hình kia ở nhiều nhất hai điểm, nên nhiều nhất sáu điểm ấy chia nó thành nhiều nhất sáu cung, và mỗi cung cắt một chỗ thành hai. Tất cả được nhiều nhất $8+6=14$. Còn chuỗi "khi và chỉ khi" thì chẳng bận tâm có bao nhiêu vòng.
 
-Cậu đi lấy và đặt chúng cạnh nhau trên bậc thang. Một cái trắng còn lành. Một cái xanh còn lành. Một cái trắng bị vỡ. Loại thứ tư thì cả nhà chỉ có đúng một cái. Cậu hỏi mượn, và ông Loxenn mở khăn tay đưa cho cậu.
+## Một luật không phải là luật
 
-Bây giờ đến lượt bạn. Có bốn cái tách trên bậc thang và ba câu: *không (vỡ hoặc xanh)*, theo cách của cô Quonna. *Không vỡ, và không xanh*, theo cách của ông Loxenn. *Không vỡ, hoặc không xanh*, như Oliver đã viết. Câu nào cho những cái tách nào đi qua? Hãy lấy bút chì, và đừng tin vào tai mình.
+Trên khay có ba cái tách vỡ. Oliver đặt thêm cả năm cái tách xanh lên, rồi lại nhấc tất cả tách xanh xuống. "Tớ thêm $B$ vào, rồi bớt $B$ đi," cậu nói, "thế là lại còn $A$."
 
-"Cô Quonna," Oliver nói, và cất những cái vỡ hoặc xanh đi. Còn lại cái thứ nhất.
+Trên khay còn hai cái tách.
 
-"Ông Loxenn." Cậu hỏi riêng từng cái. Cái thứ nhất không vỡ và không xanh. Mấy cái kia thì cái nào cũng vướng một điều. Còn lại cái thứ nhất.
+![Hình 6. Ba cái tách vỡ, rồi tách xanh đến, rồi tách xanh đi. Có một cái đi theo, tuy nó ở đó từ đầu.](figs/06-vi.svg)
 
-"Giống nhau!" Alice nói. "Thế thì cô ấy với ông ấy khỏi phải cãi nhau."
+Cái tách vừa vỡ vừa xanh ở trên khay từ đầu, và nó đi cùng những cái tách xanh khác. Khay không nhớ ai đến trước. Vì thế $(A\cup B)\setminus B=A$ *không phải* là luật, và một chiếc khay đủ để cho thấy điều đó. Phản ví dụ nhỏ hơn nữa là $A=B=\{1\}$: vế trái chẳng còn gì, vế phải có số $1$. Đẳng thức đúng là $(A\cup B)\setminus B=A\setminus B$. Luật sai kia chỉ thành đúng trong một trường hợp: khi không cái tách vỡ nào màu xanh, viết bằng kí hiệu là $A\cap B=\varnothing$.
 
-"Không *thể* nào khác nhau được," Oliver nói. "Với mấy cái này không, mà với cái bàn trên kia cũng không. Làm gì có loại thứ năm." Nhưng giọng cậu không vui, vì bây giờ đến lượt chính cậu. "Cái thứ nhất không vỡ. Qua. Cái thứ hai không vỡ. Qua. Cái thứ ba không xanh. Qua." Cậu cầm cái thứ tư lên, cả hai mảnh. Nó vỡ, và nó xanh. "Chỉ có nó," cậu nói. "Cả thế giới này chỉ có loại tách này là câu của anh giữ lại nhà. Mà lúc anh xếp nó vào hộp thì nó chưa phải loại ấy."
+## Con đường đã đi
 
-Một lúc lâu không ai nói gì. Rồi Alice nhặt bức thư dưới đất lên và lật sang mặt sau.
+![Hình 7. Các luật về tập hợp đứng trên ba chữ nhỏ.](figs/07-vi.svg)
 
-"Nhưng đây đúng là cái mà *sân khấu* cần," cô nói. "Đừng vừa vỡ vừa xanh. Không (vỡ *và* xanh). Câu của anh đấy, Oliver. Nó có sai đâu. Nó chỉ đến nhầm người thôi."
+::: {.verse}
+**Khi chữ "không" vào ngoặc**
 
-Cậu đọc dòng T.B., rồi đọc lại. Cậu nhìn dọc bốn cái tách. Alice nói đúng. Cả hai lần, chữ *không* đều từ bên ngoài đi vào. Gặp chữ *hoặc* thì nó đổi thành *và*, gặp chữ *và* thì nó đổi thành *hoặc*.
+| Chữ "không" xin vào ngoặc,
+| Bước vào thì tách đôi.
+| Một nửa đi với "vỡ",
+| Nửa kia "xanh" giữ rồi.
+|
+| Chữ "hoặc" đang đứng giữa
+| Liền đổi áo thành "và".
+| Nếu "và" đang đứng đó,
+| Thành "hoặc" lúc bước ra.
+|
+| Ai quên thay chữ giữa
+| Sẽ gửi tách vỡ đi.
+| Quán bên sông rót nước,
+| Chẳng ai uống được gì.
+:::
 
-"Anh bỏ mất cái ngoặc," Oliver nói.
-
-![Hình 2. Bốn cái tách và ba câu. Hai câu đầu cho cùng một cái tách đi qua. Câu thứ ba chỉ giữ chim bói cá ở nhà.](figs/2-four.svg)
-
-Trên tầng 5, cô Quonna và ông Loxenn đã gặp nhau ở giữa bàn. Họ lật từng cái tách lên, xem từng cái quai. Cái nào có sợi chỉ thì dưới đáy có chấm phấn, và cái nào có chấm phấn thì ở quai có sợi chỉ. Họ xem một lượt đi, rồi một lượt về. Cả hai đều hơi thất vọng.
-
-Đến trưa thì quán cà phê có tách, còn sân khấu được cả một thùng, đậy bằng đúng cái nắp hộp của Oliver.
-
-## Y như trước
-
-Alice đã nấu hồ, bằng bột mì và nước. Hồ phải nguội đã, nên đến hai giờ mới xong. Ông Loxenn đã đặt chiếc khăn tay có hai mảnh vỡ vào hộp dành cho những cái vỡ, để không ai giẫm phải. Hộp ấy ở dưới nhà, cạnh xe.
-
-Trong hộp có tám cái tách. Cái nào cũng trắng.
-
-"Lúc nãy có chín," Oliver nói.
-
-"Trưa nay bác lẫn một tí," người đánh xe nói. "Bác đổ đám xanh vào nhầm hộp, đổ ngay lên đám vỡ. Nhưng bác sửa rồi. Bác lại lấy hết những cái xanh ra. Thế là y như trước."
-
-"Hết những cái xanh," Oliver nói.
-
-"Hết sạch. Cháu cứ xem đi. Bác cho đám xanh vào, rồi bác lấy đám xanh ra."
-
-Oliver không cần xem. Cậu thấy nó ngay trước mắt: hai cái vòng trên tấm thảm, và chiếc lá ở giữa. Trong chiếc lá có một cái tách. Nó đã ở trong hộp từ trước khi đám xanh vào, và nó đi ra cùng đám xanh, vì nó cũng xanh.
-
-"Bây giờ đám xanh ở đâu ạ?" Alice hỏi.
-
-"Ngoài cảng xin rồi. Cho cái tàu thủy." Người đánh xe nhìn hết người nọ đến người kia. "Tàu chạy lúc một giờ. Sao thế? Bác nói gì sai à?"
-
-![Hình 3. Cho đám xanh vào, lấy đám xanh ra. Chiếc hộp không còn y như trước.](figs/3-back.svg)
-
-Không ai giận người đánh xe. Oliver tự đi nói với ông Loxenn, và ông Loxenn nghe đến hết. Rồi ông đậy nắp nồi hồ lại, vì hồ thì nhanh khô lắm.
+Bà ghép tranh xin luôn cả tờ nhãn, vì bà thích màu của nó. Việc tiếp theo, bà Quonna bảo, là cái kệ dài ngoài hành lang. Các hộp trên kệ mang số $1$, $2$, $3$ và cứ thế tiếp tục, hộp sau nhỏ hơn hộp trước. Alice đi trước để tìm chiếc hộp cuối cùng, và đến bữa tối vẫn chưa thấy về. Có thứ gì nằm trong *tất cả* những chiếc hộp ấy không?
 
 ## Bí mật toán học
 
-Gọi $A$ là tập hợp những cái tách vỡ, $B$ là tập hợp những cái tách xanh, và $X$ là tập hợp tất cả tách trên bàn. Chữ *không* của quán cà phê là phần bù. Hai luật **De Morgan** nói chữ ấy biến thành gì khi ta mở ngoặc:
+> Cho các tập hợp $A$, $B$, $C$.
+>
+> **Luật De Morgan**, với $A,B\subseteq U$: $(A\cup B)^c=A^c\cap B^c$ và $(A\cap B)^c=A^c\cup B^c$.
+>
+> **Luật phân phối:** $A\cap(B\cup C)=(A\cap B)\cup(A\cap C)$ và $A\cup(B\cap C)=(A\cup B)\cap(A\cup C)$.
+>
+> **Các luật đầu tiên:** $A\cup B=B\cup A$, $(A\cup B)\cup C=A\cup(B\cup C)$, $A\cup A=A$, và cũng như thế với $\cap$. Ngoài ra $A\cup\varnothing=A$, $A\cap\varnothing=\varnothing$ và $A\cap B\subseteq A\subseteq A\cup B$.
+>
+> **Viết quan hệ tập con thành đẳng thức:** $A\subseteq B$ khi và chỉ khi $A\cap B=A$.
 
-$$(A\cup B)^c=A^c\cap B^c,\qquad (A\cap B)^c=A^c\cup B^c.$$
+Các luật đầu tiên nói rằng thứ tự và dấu ngoặc không quan trọng, chừng nào mọi dấu còn giống nhau. Khi $\cup$ và $\cap$ đứng chung một dòng thì phải có ngoặc. Luật cuối cùng, nói bằng tách, là thế này: câu "mọi cái tách vỡ đều xanh" đúng khi và chỉ khi ta đi qua các tách vỡ, chỉ giữ lại cái xanh, mà không mất cái nào.
 
-Luật thứ nhất là cô Quonna và ông Loxenn. Luật thứ hai là sân khấu và Oliver. Mỗi bên được một chữ *không* của riêng mình, còn dấu ở giữa thì lật ngược lại.
+## Sổ tay của Alice
 
-Vì sao điều này đúng với mọi tập hợp chứ không riêng gì tách? Vì đối với $A$ và $B$, một vật chỉ có bốn cách đứng: không thuộc tập nào, chỉ thuộc $B$, chỉ thuộc $A$, thuộc cả hai. Nếu hai vế của một đẳng thức trả lời giống nhau với cả bốn loại ấy thì chúng là một tập hợp. Với ba tập hợp thì có tám loại để thử. Làm như thế ta tìm được chẳng hạn các **luật phân phối**
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| $(A\cup B)^c=A^c\cap B^c$ | Hai người, năm cái tách | Đưa chữ "không" vào trong ngoặc |
+| $(A\cap B)^c=A^c\cup B^c$ | Mười một cái tách, một cái ở nhà | Hiểu tờ nhãn ngắn thật ra nói gì |
+| Bảng các loại | Bốn hàng cho mọi cái tách trên đời | Chứng minh bằng một số hữu hạn trường hợp |
+| Chuỗi "khi và chỉ khi" | Chữ ở giữa lật lại | Chứng minh cho tập hợp lớn nhỏ tùy ý |
+| $(A\cup B)\setminus B=A\setminus B$ | Chiếc khay không nhớ | Coi chừng những quy tắc mượn của phép cộng |
 
-$$A\cap(B\cup C)=(A\cap B)\cup(A\cap C),\qquad A\cup(B\cap C)=(A\cup B)\cap(A\cup C).$$
+## Thử nghĩ xem
 
-Và ta cũng tìm ra cái gì *không* phải là luật. "Cho $B$ vào rồi lấy $B$ ra" không trả lại $A$:
+1. Trên cửa có tấm biển "Không dành cho (chó hoặc xe đạp)". Hãy nói lại mà không dùng dấu ngoặc. Ai được vào?
+2. Thử cả hai luật De Morgan với $U=\{1,\ldots,8\}$, $A=\{1,2,3\}$ và $B=\{3,4\}$.
+3. Có phải $A\setminus(B\setminus C)=(A\setminus B)\setminus C$ với mọi tập hợp không? Hãy thử $A=B=C=\{1\}$.
 
-$$(A\cup B)\setminus B=A\setminus B.$$
-
-Cái gì thuộc cả hai thì đã mất. Chỉ khi $A$ và $B$ không có gì chung thì mới y như trước.
-
-![Hình 4. Hai luật. Bên trái là mọi thứ không nằm trong vòng nào, bên phải là mọi thứ không nằm trong cả hai vòng.](figs/4-laws.svg)
-
-::: {.play #two-tables}
-![](figs/play-still.svg)
-
-**Hai cái bàn.** Chọn một câu cho bàn bên trái và một câu cho bàn bên phải. Hãy nói trước xem hai câu có cho cùng những cái tách đi qua không. Rồi bốn cái tách mới đến và được phân loại. Trong sáu câu có ba cặp lúc nào cũng giống nhau. Bạn có tìm được cả ba không, và có tìm được mà không đoán sai lần nào không? Trên giấy thì một người viết một câu bằng các chữ *vỡ*, *xanh*, *không*, *và*, *hoặc*, còn người kia viết một câu khác cho đúng những cái tách ấy đi qua.
+::: {.answers}
+**Lời giải.** 1. "Không dành cho chó và không dành cho xe đạp". Theo luật thứ nhất, ai không phải là chó mà cũng không phải là xe đạp thì được vào. 2. $A\cup B=\{1,2,3,4\}$, phần bù là $\{5,6,7,8\}$. $A^c=\{4,5,6,7,8\}$ và $B^c=\{1,2,5,6,7,8\}$ có chung đúng các số $5,6,7,8$. $A\cap B=\{3\}$, phần bù là $\{1,2,4,5,6,7,8\}$, và đó cũng là $A^c\cup B^c$. 3. Không. Ở vế trái, $B\setminus C=\varnothing$ và $A\setminus\varnothing=\{1\}$. Ở vế phải, $A\setminus B=\varnothing$, bớt nữa thì vẫn rỗng.
 :::
 
-## Thử tại nhà: ngăn kéo đựng tất
+## Ghi chú lịch sử
 
-Lấy mười chiếc tất trong ngăn kéo, trong đó có chiếc kẻ sọc và có chiếc thủng. Nếu không có chiếc nào thủng thì hỏi người lớn. Rồi viết ba mảnh giấy: *không (kẻ sọc hoặc thủng)*, *không kẻ sọc và không thủng*, *không kẻ sọc hoặc không thủng*. Ba người mỗi người nhận một mảnh, lần lượt đến chỗ đống tất, chọn những chiếc mà câu của mình cho qua, đếm, rồi trả lại chỗ cũ. Chưa đếm xong cả ba người thì không ai được nói. Số của ai giống nhau? Và chiếc tất nào là chim bói cá?
+**Luật cũ, tên trẻ.** Hai luật về chữ "không" có trước Augustus De Morgan (1806 đến 1871), người mà chúng mang tên. Các nhà logic thời Trung Cổ đã biết chúng, và chúng được viết ra trong cuốn *Summa Totius Logicae* của William xứ Ockham, sống khoảng từ năm 1287 đến năm 1347. De Morgan tìm lại được chúng. Năm 1850, ông viết rằng cái trái ngược với một "tổ hợp" là cái "ghép" của những cái trái ngược với từng phần. "Tổ hợp" của ông là chữ "hoặc", "ghép" là chữ "và". Đến năm 1918, C. I. Lewis đã gọi đó là "định lí De Morgan".
 
-## Câu đố
-
-1. Hãy nói lại mà không dùng ngoặc: *không (mệt và đói)*. *Không (đỏ hoặc tròn)*. *Không (không ướt hoặc lạnh)*.
-2. Ở vòng quay lớn có dòng chữ: *Ai dưới mười hai tuổi hoặc đi một mình thì không được lên.* Vậy ai được lên?
-3. Cho $A=\{1,2,3\}$ và $B=\{3,4\}$. Hãy tính $(A\cup B)\setminus B$ và $(A\setminus B)\cup B$. Tập nào là $A$?
-
-::: answers
-**1.** Không mệt hoặc không đói. Không đỏ và không tròn. Ướt và không lạnh. **2.** Người từ mười hai tuổi trở lên và không đi một mình. **3.** $\{1,2\}$ và $\{1,2,3,4\}$. Không tập nào cả. Lấy $B$ ra trước rồi mới cho $B$ vào thì được $A\cup B$.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Khi nói chuyện, người ta bỏ ngoặc suốt. Câu "không vỡ hoặc xanh" trên mảnh giấy của quán cà phê nghĩa là *không (vỡ hoặc xanh)*, và ai cũng hiểu, vì chẳng ai đi xin tách vỡ. Trong toán học thì phải viết ngoặc ra, vì ở đó không ai biết quán cà phê là gì. Tập hợp cũng chẳng mất gì khi xe vấp phải đá. Cái tách lành lúc tám giờ và vỡ lúc mười giờ, đối với câu kia, là hai cái tách khác nhau. Đối với ông Loxenn thì chỉ là một.
-
-## Trên bến tàu
-
-Oliver không ăn tối. Ông Loxenn uống cà phê buổi tối bằng cái cốc đánh răng và bảo là vị vẫn thế. Ông nói dối không giỏi.
-
-Khi đèn đã tắt, có tiếng nói từ giường dưới. "Em làm cho anh cái này," Alice nói. "Để dành cho lần sau. Để lúc vội anh có sẵn mà dùng."
-
-::: verse
-| *Vỡ* cùng *xanh*, giữa *hoặc* ngồi,
-| chữ *không* gõ cửa: "Cho tôi vào nhà."
-| *Không* chia mỗi phía, ấy là
-| *hoặc* ngồi ở giữa hóa ra *và* rồi.
-| Lần sau có vội, anh ơi,
-| nhớ khi bỏ ngoặc, đổi lời giữa đôi.
-:::
-
-Oliver nhẩm lại một lần, không thành tiếng. "Thế còn cái tách?" cậu hỏi trong bóng tối.
-
-"Về cái tách thì em không có câu thơ nào," Alice nói.
-
-Ô ở các tầng 7, 6 và 4 đã đi hết từ chiều. Với ô thì chẳng ai cần đến hai câu. Nhưng trên kia vẫn còn tiếng bước chân. Cô Quonna đã lên tầng 3 để đếm những chiếc hộp trên một cái kệ. Đó là một cái kệ nhỏ, dài đúng một bước chân. Cô đếm đã hai tiếng đồng hồ rồi.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Định lý này của ai? · Già hơn cái tên của nó năm trăm tuổi**
-
-Hai luật này mang tên Augustus De Morgan. Ông cho in chúng năm 1850, và phải đọc chậm mới hiểu: "Cái trái ngược với một tổng là phức hợp những cái trái ngược với các phần của tổng; cái trái ngược với một phức hợp là tổng những cái trái ngược với các thành phần của nó." Nhưng William xứ Ockham, sống từ khoảng năm 1287 đến năm 1347, đã viết chúng ra trong cuốn sách lớn về logic của mình, và các thầy dạy logic thời Trung cổ đã biết chúng. De Morgan tìm lại được chúng. Trong một cuốn sách năm 1918, C. I. Lewis gọi chúng là "định lý De Morgan". Còn cái tên người ta dùng ngày nay, "các luật De Morgan", thì trong một kho tạp chí lớn mãi đến năm 1945 mới thấy lần đầu.
-
-*Nguồn: Jeff Miller, Earliest Known Uses of Some of the Words of Mathematics, mục "De Morgan's laws", MacTutor.*
-:::
-
-::: card
-**Có thật đấy · Bốn nghìn lần không này, không kia**
-
-Chiếc máy tính bay lên Mặt Trăng cùng các phi hành đoàn Apollo là một cái hộp dài 61 xen-ti-mét, rộng 32 xen-ti-mét, dày 15 xen-ti-mét, nặng gần 32 ki-lô-gam. Bản thiết kế đầu tiên ra đời ở MIT năm 1962, dùng mạch tích hợp, thứ hồi ấy còn mới. Mỗi hệ thống dùng khoảng 4.000 mạch, tất cả cùng một loại. Mỗi mạch là một cái cổng có ba dây đi vào, và nó chỉ nói *có* khi cả ba dây đều nói *không*: không dây thứ nhất, không dây thứ hai, cũng không dây thứ ba. Đó là cổng NOR. Nhờ các luật De Morgan, chỉ với những cổng như thế cũng lắp được mọi chữ *và*, mọi chữ *hoặc*, mọi chữ *không*. Tính đến năm 1965, không khách hàng nào trên thế giới dùng nhiều mạch tích hợp hơn.
-
-*Nguồn: Computer History Museum, The Silicon Engine, bài "Aerospace systems are the first applications for ICs in computers"; NASA, Computers in Spaceflight, chương 2.*
-:::
-
-::: links
-**Truyện sau:** 4.5, *Cái kệ không có điểm cuối*. Một cái kệ dài một bước chân, và những chiếc hộp trên đó thì không bao giờ hết.
-
-**Quay lại:** 1.4, *Hai tấm biển, một ý nghĩa*. Ở đó người ta đã tìm ra chính điều này với những ngọn đèn. Một tập hợp là một câu mà ta có thể bỏ đồ vào.
-
-**Bưu thiếp từ ga P1** (Xác suất): *"Oliver thân mến, dự báo ngày mai không mưa mà cũng không gió. Vì vậy chúng tôi đã viết lên bảng: KHÔNG MƯA HOẶC KHÔNG GIÓ. Trời đang mưa, ai cũng cáu, nhưng tấm bảng thì đúng. Edmund & Sons, chi nhánh Thời tiết."*
-
-**Trong Math3 Handbook:** F1, mục 4.4, định lý `thm:de-morgan-sets`, các mệnh đề `prop:sets-basic-laws` và `prop:distributive-sets`, và luật sai đứng sau `prop:sets-subset-intersection`.
-:::
+*Nguồn: Earliest Known Uses of Some of the Words of Mathematics (D), MacTutor, Đại học St Andrews.*
