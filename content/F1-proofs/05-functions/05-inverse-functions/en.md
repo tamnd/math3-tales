@@ -5,7 +5,7 @@ quote: "I asked for my hat, and I was given a dark room."
 by: "A small gentleman, at the counter"
 ---
 
-When the last song has ended, an opera house turns into a machine that produces guests. They come down the stairs by the dozen, all at once, and each of them wants a coat before the others. For fifty years Loxenn had met them in the same way. He did not wait to be asked. He walked along the long rail, took one coat after the other from its hook, and called out the number of the ticket to which it belonged.
+When the last song has ended, the guests of an opera house come down the stairs all at once, and each of them wants a coat before the others. Loxenn met them as he always did. He did not wait to be asked. He walked along the long rail, took one coat after the other from its hook, and called out the number of the ticket to which it belonged.
 
 On Friday evening Oliver walked behind him and listened. "Nineteen!" called the old man at hook 37, and a lady with ticket 19 stepped forward. No list was in his hands. The rule for hanging up says that ticket $n$ goes to hook $2n-1$: double, then take one away. It leads from the ticket to the hook. Loxenn went the other way, and he went fast.
 
@@ -21,9 +21,9 @@ Both of his steps were right, and their order was wrong. When the coat was hung 
 
 | Hook | Halve, then add one | Add one, then halve | Ticket |
 |---:|---:|---:|---:|
-| 5 | 3.5 | $6:2=3$ | 3 |
-| 37 | 19.5 | $38:2=19$ | 19 |
-| 239 | 120.5 | $240:2=120$ | 120 |
+| 5 | 3.5 | $\frac62=3$ | 3 |
+| 37 | 19.5 | $\frac{38}2=19$ | 19 |
+| 239 | 120.5 | $\frac{240}2=120$ | 120 |
 
 With shoes and socks everybody knows this. In the morning the socks go on before the shoes, and in the evening the shoes come off before the socks. Whoever has tried it in the morning's order knows why.
 
@@ -33,7 +33,7 @@ In signs, one asks for the $n$ with $2n-1=h$ and solves: $2n=h+1$, so $n=\frac{h
 
 While the coats went out, Oliver looked for something of his own to do, and he found it in the hats. Five had been left on the counter. He wished to be useful, and so he sorted them by colour. He had four shelves for this: black, brown, grey and white. Each hat got exactly one shelf, so this was a function, and it looked splendid.
 
-Then a small gentleman came and asked for his hat, a black one. Oliver went to the black shelf, and there his way ended, for three hats lay on it. He took the first. It went down over the gentleman's ears, over his eyes and as far as his chin, and from the inside he remarked that it had grown dark early.
+Then a small gentleman came and asked for his hat, a black one. Oliver went to the black shelf, and there his way ended, for three hats lay on it. He took the first. It went down over the gentleman's ears, over his eyes and as far as his chin, and from the inside he remarked that it had grown dark early. The tall man next to him was given the smallest of the three.
 
 ![Figure 2. Five hats on four shelves. The black shelf has three hats, and the white shelf has none.](figs/02-en.svg)
 
@@ -48,10 +48,10 @@ Then a small gentleman came and asked for his hat, a black one. Oliver went to t
 | The tall man got the smaller one,
 | it sat there like a pea.
 | The shelf remembered only "black",
-| and black were all the three.
+| and that was true of three.
 :::
 
-What had gone wrong here? Not the order of the steps, for there was only one step. The shelf knows the colour. It does not know the size, and it does not know the owner. All this was thrown away when three hats were laid on one shelf, and no cleverness brings it back.
+What had gone wrong here? Not the order of the steps, for there was only one step. The shelf knows the colour, but neither the size nor the owner. This was lost when three hats were laid on one shelf, and no cleverness brings it back.
 
 The white shelf has another fault. If somebody asks which hat belongs to it, there is no answer at all.
 
@@ -76,24 +76,24 @@ There is also never more than one way back. If two attendants each know a right 
 
 ## Half a way back
 
-Loxenn had taken the hat off the small gentleman. He said that one can live with a broken rule if one knows which half still works.
+Loxenn had taken the hat off the small gentleman. He said that one can live with a broken rule if one knows which of the two round trips still works.
 
-A row with an empty hook but without a shared one can be mended for the coats. Each hook with a coat sends back this coat. The empty hook has to send back something too, so let it send any coat at all, the red one for example. All coats come home, for the only wrong answer is given at a hook to which no coat ever leads. There must be at least one coat, or there is nothing to send.
+Take a row with an empty hook but without a shared one. Here each coat can still come home. Each hook with a coat sends back this coat. The empty hook must answer too, for a way back is a function, and a function has an answer for each hook. So let it send any coat at all, the red one for example. This answer does no harm, since no coat ever leads to that hook. There must be at least one coat, or there is nothing to send.
 
-A shelf with too many hats, but no empty one beside it, can be mended for the shelves. For each shelf choose one hat, once and for all. If one goes from a shelf to its hat and back, one is on the right shelf again. The other hats must not hope for much.
+Now take shelves of which none is empty, but one has too many hats. Here each shelf can still be found again. For each shelf choose one hat, once and for all. If one goes from a shelf to its hat and back, one is on the right shelf. The hats that were not chosen do not come home.
 
-| Fault of the rule | Repair | Right round trip | Wrong round trip |
+| Fault of the rule | Way out | Right round trip | Wrong round trip |
 |---|---|---|---|
 | a hook is empty, none is shared | send it to any coat | coat, hook, coat | hook, coat, hook |
 | a shelf is shared, none is empty | choose one hat for each shelf | shelf, hat, shelf | hat, shelf, hat |
 
-![Figure 4. Two repairs. On the left the empty hook sends any coat, on the right one hat is chosen for each shelf.](figs/04-en.svg)
+![Figure 4. Two ways out. On the left the empty hook 3 sends any coat, here the red one, and both coats still come home. On the right one hat is chosen for the shelf.](figs/04-en.svg)
 
 "Choose one hat for each shelf" sounds harmless, and for four shelves it is. For endlessly many shelves without any rule for the choice, it does not follow from the other basic rules about sets. One has to add it as a rule of its own, the **axiom of choice**. We take this on trust here.
 
 ## A square and its root
 
-Professor Abel wrote $\sqrt{(-3)^2}$ on the back of his ticket and asked if the root is the way back of the square. Oliver was sure that it was. The square makes 9, and the root of 9 is 3. A minus three had gone in, and a three came home, as if a large hat had been put on it.
+Professor Abel wrote $\sqrt{(-3)^2}$ on the back of his ticket and asked if the root is the way back of the square. Oliver was sure that it was. The square makes 9, and the root of 9 is 3. A minus three had gone in, and a three came home.
 
 By now he saw why. The numbers $-3$ and $3$ share the value 9. Among all numbers the square cannot be read backwards. If one allows only numbers from 0 upwards, on both sides, then no value is shared and none is missed, and the root is the inverse.
 
@@ -125,6 +125,8 @@ At midnight all coats were gone, and the small gentleman had his hat, because he
 
 ## The mathematical secret
 
+The sign $f^{-1}$ has two uses, and one has to look at what stands behind it. With a set, $f^{-1}(T)$ is the preimage from section 5.2, and it exists for each function. With an element, $f^{-1}(b)$ is the value of the inverse, and it exists only if $f$ is bijective. It is never the fraction $\frac1{f(b)}$. The function $\mathrm{id}_A$ is the identity of section 5.3, which leaves each element of $A$ where it is.
+
 > **Inverse function.** Let $f:A\to B$. A function $g:B\to A$ is an inverse of $f$ if $g\circ f=\mathrm{id}_A$ and $f\circ g=\mathrm{id}_B$. In words: $g(f(a))=a$ for each $a\in A$, and $f(g(b))=b$ for each $b\in B$. There is at most one inverse, and it is called $f^{-1}$.
 >
 > **When it exists.** The function $f$ has an inverse if and only if $f$ is bijective. Then $f^{-1}(b)$ is the only $a\in A$ with $f(a)=b$.
@@ -133,9 +135,7 @@ At midnight all coats were gone, and the small gentleman had his hat, because he
 >
 > **Reverse order.** If $f:A\to B$ and $g:B\to C$ are bijective, then $(g\circ f)^{-1}=f^{-1}\circ g^{-1}$.
 >
-> **One side only.** If some $g:B\to A$ has $g\circ f=\mathrm{id}_A$, then $f$ is injective. If some $k:B\to A$ has $f\circ k=\mathrm{id}_B$, then $f$ is surjective. Conversely, an injective $f$ has such a $g$ if $A$ is not empty, and a surjective $f$ has such a $k$. For infinite $B$ the last statement needs the axiom of choice.
-
-The sign $f^{-1}$ has now two uses. With a set, $f^{-1}(T)$ is the preimage, and it exists for each function. With an element, $f^{-1}(b)$ is the value of the inverse, and it exists only if $f$ is bijective. It is never the fraction $\frac1{f(b)}$.
+> **One side only.** If some $g:B\to A$ has $g\circ f=\mathrm{id}_A$, then $f$ is injective. If some $k:B\to A$ has $f\circ k=\mathrm{id}_B$, then $f$ is surjective. The other way round, if $f$ is injective and $A$ is not empty, then there is such a $g$. If $f$ is surjective, then there is such a $k$. For infinite $B$ this last statement needs the axiom of choice.
 
 ## Alice's notebook
 
@@ -159,7 +159,7 @@ The sign $f^{-1}$ has now two uses. With a set, $f^{-1}(T)$ is the preimage, and
 
 ## History notes
 
-**The evening on which all passwords were visible.** In 1966, at the Massachusetts Institute of Technology, an administrator edited two files of a large shared computer at the same moment, and the files were mixed up. From then on each user who logged in was shown the list of all passwords as the greeting of the day. It was five o'clock on a Friday. One user noticed it and crashed the machine on purpose, and all passwords had to be changed. Later one began to store passwords in a changed form, by a rule that is easy to use forwards and that nobody knows how to use backwards. When somebody types a word, the computer uses the rule again and compares.
+**The evening on which all passwords were visible.** In 1966, at the Massachusetts Institute of Technology, an administrator edited two files of a large shared computer at the same moment, and the files were mixed up. From then on each user who logged in was shown the list of all passwords as the greeting of the day. It was five o'clock on a Friday. One user noticed it and crashed the machine on purpose, and all passwords had to be changed. Later one began to store passwords in a changed form, by a rule that is easy to use forwards and that nobody knows how to use backwards. When somebody types a word, the computer uses the rule again and compares. A weak password is still not safe, for one can use the rule on all common words and compare as well.
 
 *Source: T. Van Vleck, "The IBM 7094 and CTSS", multicians.org.*
 
