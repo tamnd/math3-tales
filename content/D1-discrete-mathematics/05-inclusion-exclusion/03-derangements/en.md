@@ -1,234 +1,197 @@
 ---
 title: Not One Is Right
+form: 2
+quote: "Every letter is in an envelope. Whether it is the right one is a question for another department."
+by: "The night sorter, when the lamp was lit again"
 ---
 
-::: sofar
-**The story so far.** In the dark the night watch put a hundred and sixty letters into a hundred and sixty envelopes, one into each, and he read no name. The envelopes are shut until the *Report of a Misfortune* is complete. Two of its questions are answered. The third one says: *How great is the chance that not one letter is in its right envelope? Three places after the point.* Oliver bets a week of washing-up that at least one is right. Fendrisk, the officer of the flags, bets that none is.
-:::
+It is not difficult to put ten letters into ten envelopes in the dark. It is only difficult to put them into the right ones.
 
-On Tuesday one could not get up the stairs of the pigeon post, because the town was sitting on them.
+When the lamp burned again, ten envelopes lay on the table, all of them full and neatly closed. The night sorter was a tidy man, and he had glued them down as he went along. Now the regulations of the post say that a closed letter may be opened by nobody but the person whose name is on it. So there he sat, in front of ten letters of which he knew the outsides by heart and the insides not at all.
 
-It sat in two columns. On the left, next to the wall, sat those who were on Oliver's side. On the right, next to the rail, sat those who were on Fendrisk's. The baker went up and down between them with a basket and sold rolls to both.
+"At least one of them will be right," he told Alice and Oliver when they came. "Won't it? By accident?"
 
-"One is right," said the left side. "There are a hundred and sixty letters. That's a hundred and sixty tries. If you try a thing a hundred and sixty times, it works once. That's what trying is for."
+Oliver was sure of it. Each letter had its chance, and there were ten of them. With ten thousand letters he would be surer still, for among so many some must surely land where they belong.
 
-"NOT ONE!" said the right side. It was mostly Fendrisk. He stood right at the bottom by the door, because that was the farthest away from everybody. "THERE ARE A HUNDRED AND SIXTY ENVELOPES. THE LETTER WANTS ONE OF THEM. A HUNDRED AND FIFTY-NINE ARE WRONG. OVER."
+Alice was not so sure. There are ten envelopes, so a letter has only one chance in ten to find its own. With ten thousand letters it would have one chance in ten thousand, which is next to nothing. The more letters there are, the more hopeless it is for each of them.
 
-![Figure 1. The stairs of the pigeon post on Tuesday. On the left are those who say that at least one is right, on the right those who say that none is.](figs/3-stairs.svg)
+![Figure 1. Ten letters, ten closed envelopes, and a lamp that came back too late.](figs/01-en.svg)
 
-"And what does the office say?" asked Alice.
+Both of them sound reasonable, and they cannot both be right. Make your own guess before you go on. That not one letter is in its own envelope, is this more likely with ten letters or with ten thousand?
 
-Postmaster Gurrisk sat on the top step in his cap, and the chick sat on it. "I'm hoping," he said, "that perhaps only one is wrong. That would be a small misfortune."
+## Two letters, three letters, four
 
-Alice thought about it. "And into whose envelope did it go?" she asked.
+First we have to know what we are counting. The night sorter saw nothing at all, so no arrangement had any advantage over another. All the ways to put the letters into the envelopes are equally likely. The first letter can go into any of ten envelopes, the second into any of the nine that are left, and so on, so there are $10!=3{,}628{,}800$ ways. The question is in how many of them every letter is wrong, and what share of all the ways that is.
 
-Gurrisk opened his mouth. If one letter lies in a wrong envelope, then it lies where another one should be. "Oh," he said. So there are none wrong, or at least two, but never one.
+A way to put the letters into the envelopes is an order, or **permutation**, of the numbers $1$ to $10$. A letter in its own envelope is called a **fixed point**. A permutation without a fixed point is called a **derangement**, and the number of derangements of $n$ things is written $D_n$.
 
-## Two good reasons
+One letter is always right, so $D_1=0$. Two letters are both right or they have changed places, so $D_2=1$, and that is half of the ways. With three letters, two of the six ways have everything wrong.
 
-"Both sides are right," said Professor Abel.
+![Figure 2. All ways for two letters and for three. The box is the envelope, the number in it is the letter. A letter in its own envelope is orange.](figs/02-en.svg)
 
-This was not well received.
+For four letters Alice drew all $24$ ways. She drew them carefully, because a drawing can be counted.
 
-"Each letter is right with a chance of one in a hundred and sixty," he said. "That's little. Fendrisk says so. But there are a hundred and sixty of them. That's much. Oliver says so. The more letters there are, the more tries you have, and the worse each single one gets. Both of you are pulling at the same rope." He sat down between them. "I only want to know who pulls harder."
+![Figure 3. The 24 ways for four letters. In the nine ways with a blue frame no letter is right.](figs/03-en.svg)
 
-"With a thousand letters I'd pull harder," said Oliver.
-
-"WITH TEN THOUSAND I WOULD," said Fendrisk.
-
-Stop here for a moment and take a side. When more and more letters are put into envelopes in the dark, the chance that not one is right goes somewhere. Does it go down to nothing, as Oliver says? Does it go up to certainty, as Fendrisk says? Or does it stay somewhere in between?
-
-"One doesn't know that before one has tried it," said Fendrisk, and for once he said it quite softly. So they tried it.
-
-## Four hats and a mailbag
-
-They could not try it with letters, because of the inspector. They did it with hats. Four people from the stairs threw their hats into a mailbag. Gurrisk shook it, held it shut in front so that one could not look in, and each of them took one hat out and put it on. If nobody had their own hat, the right side cheered. If somebody had it, the left side cheered. Then all the hats went back into the bag.
-
-The ropemaker Dallisk looked good in the cap of the baker. The baker was not allowed to be seen in the hat of the pilot. After sixty rounds they had to stop, because somebody had sat down on the bag.
-
-"Thirty-seven times somebody was right," said Alice, who had made the strokes. "Twenty-three times nobody."
-
-"So I win," said Oliver.
-
-"More often," said Alice. "But not always. Not nearly."
-
-She did not trust hats. A bag can lie. She sat down on the landing, half way up, where there was room, and began with the smallest case that there was. With one letter there is one way, and it is right. With two letters there are two ways: both right, or both wrong. With three there are six ways, and two of them have nobody in the right place.
-
-For four letters she needed the whole landing. There were twenty-four ways, and she wrote each one on its own slip. Oliver had enough of those. He sorted them.
-
-![Figure 2. All the ways to put four letters into four envelopes. A green square is a letter that is right. Nine of the twenty-four ways have no green at all.](figs/3-ways.svg)
-
-"One way with four right," he said. "Six with two right. Eight with one. None with three, we've had that." He put his hand on the last pile. "And nine with none. Nine of twenty-four."
-
-| letters | all ways | not one right | the chance |
-| --- | --- | --- | --- |
+| Letters | All ways | All wrong | Share |
+|---:|---:|---:|---:|
 | 1 | 1 | 0 | 0 |
 | 2 | 2 | 1 | 0.5 |
-| 3 | 6 | 2 | 0.333 |
-| 4 | 24 | 9 | 0.375 |
+| 3 | 6 | 2 | 0.3333 |
+| 4 | 24 | 9 | 0.3750 |
 
-"First it goes up, then down, then up again," said Alice. "Like somebody who can't find the light switch."
+Oliver had been hoping that the share would go down, and Alice that it would go up. It does neither. It goes up and down.
 
-Nobody wanted to do the slips for five letters. For a hundred and sixty letters the number of ways has 285 digits. There was not enough paper for that in the City of Bridges, nor anywhere else.
+## For once, the right letter is the fault
 
-## Today it is a fault to be right
+For ten letters nobody can draw all the ways. But in 5.2 we learned to count things without any fault, and here we want the ways in which no letter is right. So for this one evening we must turn the world round: a letter in its own envelope is a fault. The night sorter asked us to say this quietly.
 
-It was Alice who looked up at the wall. The fifteen nails of yesterday were still there.
+With four letters there are four possible faults: letter $1$ is right, letter $2$ is right, and so on. How many ways have at least the fault "letter $1$ is right"? Letter $1$ is where it belongs, and the other three may lie as they like, in $3!=6$ ways. If two chosen letters are right, the other two have $2!=2$ ways, and there are $6$ choices of two letters. With three chosen letters there is $1!=1$ way for the last one, and there are $4$ choices. For all four there is one way. So the rule gives
 
-"We don't have to look at all of them," she said slowly. "We did that yesterday too. We counted the letters with no fault, and for this we only needed the lists of the faults."
+$$24-4\cdot6+6\cdot2-4\cdot1+1=24-24+12-4+1=9$$
 
-"Which fault?" asked Oliver. "Wet?"
+and these are the nine ways of Figure 3.
 
-"Being right." She was already looking for a pencil. "Today it's a fault to be right. The first list has all the ways in which letter 1 is right. The second has those in which letter 2 is right. And we want the ways that are on no list at all."
+Now for $n$ letters. We choose the $j$ letters that are to be right, and the other $n-j$ letters have $(n-j)!$ ways. In Chapter 2 we counted the choices of $j$ things out of $n$: there are $\dfrac{n!}{j!\,(n-j)!}$. When we multiply the two numbers, $(n-j)!$ cancels, and something very simple is left:
 
-"And how long is such a list?"
+$$S_j=\frac{n!}{j!\,(n-j)!}\cdot(n-j)!=\frac{n!}{j!}$$
 
-"If letter 1 is right, then the other three can lie as they like. That's six. And it's six for each letter." She wrote it down. "Four lists with six ways each. Then the pairs. If two are right, the other two can still change places, and that makes two ways. There are six pairs. Then the threes, there are four of them with one way each. And then all four."
+Every part of the sum contains $n!$, so we can take it outside:
 
-$$24 - 4 \cdot 6 + 6 \cdot 2 - 4 \cdot 1 + 1 = 9$$
+$$D_n=n!\left(1-\frac1{1!}+\frac1{2!}-\frac1{3!}+\cdots+(-1)^n\frac1{n!}\right)$$
 
-Oliver looked at his pile of nine slips and then at the line. The line had taken Alice less time than the pile had taken him. "Do five," he said.
+There are $n!$ ways in all. So the bracket is the share of the ways in which not one letter is right.
 
-She did five. All the ways were 120. Five lists with 24 ways each, ten pairs with 6, ten threes with 2, five fours with 1, and one for all.
+## Where the number of letters has gone
 
-$$120 - 120 + 60 - 20 + 5 - 1 = 44$$
+Look at the bracket. It begins $1-1+\frac12-\frac16+\frac1{24}$, and it begins like this for four letters, for ten letters and for ten thousand. The number of letters does not change the parts. It only says where the sum stops.
 
-"Forty-four of a hundred and twenty," said Oliver. "Is that more or less than nine of twenty-four?" It is annoying to compare such things. So he did what one does then, and he divided each piece of the line by 120. He did the same for the line with four letters, by 24. He wrote them one under the other. Then he was quiet for quite a long time, and with Oliver one notices that.
+![Figure 4. The share goes up and down, but each step is smaller than the one before. From seven letters on it hardly moves.](figs/04-en.svg)
 
-$$\begin{aligned} \text{4: } & 1 - 1 + \tfrac12 - \tfrac16 + \tfrac1{24} \\ \text{5: } & 1 - 1 + \tfrac12 - \tfrac16 + \tfrac1{24} - \tfrac1{120} \end{aligned}$$
+And the steps shrink in a great hurry. The fifth is $\frac1{120}$, the sixth is $\frac1{720}$. Because the sum goes in turn up and down and each step is smaller than the last, it can never again leave the gap between two places where it has just been. After ten letters the next step would be $\frac1{11!}$, which is one part in $39{,}916{,}800$. So the share for ten thousand letters differs from the share for ten by less than that.
 
-"It's the same," he said. "It's the same line. With five letters it's only one piece longer."
+| Letters | All wrong | Share |
+|---:|---:|---:|
+| 5 | 44 | 0.3667 |
+| 6 | 265 | 0.3681 |
+| 7 | 1854 | 0.3679 |
+| 10 | 1,334,961 | 0.3679 |
+| 10,000 | a number with more than 35,000 digits | 0.3679 |
 
-"Is that always so?" asked the professor.
+So neither of them had guessed it. With ten letters or with ten thousand, the share is a little more than one third, and it is the same to seven digits. Oliver's reason is true, for there are more letters. Alice's reason is true, for each of them has less hope. The two pull in opposite directions, and as we have just calculated, they hold each other almost perfectly still.
 
-"Always! Look, here. More lists, but each one is a smaller part of everything. That's the rope! The one side pulls more, and the other pulls just as much." He pointed with the pencil, and it left a stroke on the wall. "The pairs are always a half of all the ways. With four letters, with five, with ten thousand. The threes are always a sixth. A letter more never changes what's already there. It only puts one more crumb at the end, and the crumbs get so small that nobody can see them."
+::: {.verse}
+**A Letter to Somebody Else**
 
-Alice did six letters to be sure: 265 ways of 720. Then she put a stroke under the table and wrote down the chances once more, and one could see how the light switch was found.
+| I was for someone's aunt, and now
+|     I've come to someone's son.
+| I do not know exactly how:
+|     The lamp went out at one.
+|
+| She has a letter, so I've heard,
+|     About a broken gate,
+| And he who waited for that word
+|     Is asked to supper, late.
+|
+| All ten of us have gone astray,
+|     And no one has come right.
+| More than a third, the sorters say,
+|     Go wrong like that by night.
+:::
 
-$$0, \quad 0.5, \quad 0.333, \quad 0.375, \quad 0.367, \quad 0.368$$
+## The number behind it
 
-![Figure 3. The chance that not one letter is right, for one letter to ten letters. From six letters on, one no longer sees it move.](figs/3-chance.svg)
+Where is the share going, if the letters never end? If the sum in the bracket is continued for ever, its value is $\dfrac1e$, about $0.36787944$. Here $e$ is the number that turns up when money or a forest grows at every moment. We take this from Chapter 16 of the volume N1, where the endless sum is explained.
 
-"So for a hundred and sixty..." said Gurrisk.
+The share for ten letters is $0.36787946$. It is not $\frac1e$, only a close neighbour. And no number of letters will ever hit it. A share is a fraction of two whole numbers, $D_n$ divided by $n!$, and $e$ cannot be written as such a fraction, which is also shown in Chapter 16 of N1. So then $\frac1e$ cannot be one either.
 
-"It's the same as for ten," said Oliver. "And the same as for ten thousand. It doesn't go to nothing, and it doesn't go to certainty. It stays."
+![Figure 5. The digits that agree with one divided by e are dark. From five letters to ten the agreement grows from two digits to seven, and yet it never becomes complete.](figs/05-en.svg)
 
-Down by the door Fendrisk had listened with his mouth open. "THEN WE HAVE BOTH LOST," he said, and he sounded rather pleased, because now there was something that he and somebody else had in common.
+The bracket hides one more thing. When we go from nine letters to ten, everything is multiplied by $10$, and one new part is added at the end, $10!\cdot\frac1{10!}=1$. So $D_{10}=10\cdot D_9+1$, and from $D_9=133{,}496$ we get $1{,}334{,}961$ in one line. In general,
 
-"Read it out," said Gurrisk. "So that they hear it on the stairs too."
+$$D_n=n\cdot D_{n-1}+(-1)^n$$
 
-Professor Abel stood up in the open door of the pigeon post. He has a good voice for stairs. "The chance is a little more than one in three," he said, "that not one letter is right."
+## Exactly one is wrong
 
-## The door
+"Then perhaps only one of them is wrong," said the night sorter, who was looking for something to hold on to.
 
-It was quiet for a moment. Then the left side and the right side began to eat their rolls together.
+That is the one thing that can never happen. If nine letters lie in their own envelopes, only one envelope is left for the tenth, and it is its own. Alice counted her $24$ drawings again, this time by the number of right letters. To have exactly $k$ right, we choose those $k$ letters, and all the others must be wrong.
 
-Alice was looking down the stairs. On the third step from the top, behind the open door where nobody could see him, there had been somebody. It is not possible to hear him come, and so it is not possible to hear how long he has stood there. She saw only the hat. It was the tall one. It went down the stairs, close to the wall, past the bakers and the pilots and the people with rolls. People moved their feet to one side without looking up.
+| Right letters out of four | Ways | How to count them |
+|---:|---:|---|
+| 0 | 9 | $D_4$ |
+| 1 | 8 | 4 choices, and $D_3=2$ for the rest |
+| 2 | 6 | 6 choices, and $D_2=1$ for the rest |
+| 3 | 0 | 4 choices, and $D_1=0$ for the rest |
+| 4 | 1 | everything is right |
 
-"Wasn't that the night watch?" she said.
+![Figure 6. The 24 ways by the number of right letters. There is a gap at three.](figs/06-en.svg)
 
-On the third step lay a small bag of corn with a bow round it.
+Then they drank their tea by the light of the lamp. When the cups were empty, it turned out that Oliver had drunk Alice's, Alice had drunk the night sorter's, and the night sorter had drunk Oliver's. Euclid had taken the milk jug, which did not belong to him either.
 
-"What did he hear?" asked Oliver.
+The ten letters went out in the morning. In the evening somebody knocked at the door of the sorting room. In all his thirty years this had never happened. A lady stood outside with a letter about a broken gate, and behind her stood a gentleman with an invitation, and behind him eight more people, and they were looking at one another's envelopes and laughing. There were ten of them. The night sorter counted twice, and then he put the kettle on.
 
-Alice said it over to herself, as one hears it through a door that is half closed. *A little more than one in three. That not one letter is right.* The first half one would perhaps not hear at all.
+## The road so far
 
-"But that isn't what it says!" said Oliver. "It says that nearly two times out of three at least one of them is right! It says that nobody in the world would have done it better in the dark, not with ten letters and not with..."
+![Figure 7. From the dark table to the number behind it.](figs/07-en.svg)
 
-"You're saying it to me," said Alice. "Somebody should have said it to him."
+When all the guests had gone, the lamp was still thinking about the matter:
 
-They ran down the ninety-one steps, and that takes longer than one thinks. On the lowest step stood the lantern. It was not lit, and it had been put down carefully, with the handle to the wall, so that nobody would fall over it.
+::: {.verse}
+**The Lamp's Account**
 
-![Figure 4. The lowest step in the evening. The lantern of the night watch stands there, and he does not.](figs/3-lantern.svg)
+| Take one from one, and that is nought.
+| Then add a half, as you've been taught.
+| A sixth goes out, and then comes in
+| One twenty-fourth, already thin.
+| The steps grow smaller, left and right,
+| Until they vanish from our sight.
+| Ten letters, or ten thousand more:
+| They stop at almost the same door.
+:::
 
-They ran to the tower over the fish market. The window in which one can see at each hour what time it is was dark. They called up. They called once more and listened, but nobody answered, or in any case nobody did it loudly.
-
-"He's gone," said Oliver. "He's gone away with the evening ferry. I would."
+One of the guests had said that she would have liked a letter very much, even a wrong one, since nobody ever wrote to her. The night sorter thought about this for a long time. There were still seven letters on the shelf whose addresses had been washed away. If they were given to people who never get any, in how many ways could it be done so that nobody goes home without one?
 
 ## The mathematical secret
 
-An arrangement in which nothing is in its own place is called a **derangement**. $D_n$ is the number of derangements of $n$ things. If you choose $k$ things that are to be right, there are $\binom{n}{k}$ choices, and the rest can lie in $(n-k)!$ ways. The product is always
+> A **permutation** of $n$ things is one of their $n!$ orders. A **fixed point** is a thing in its own place. A **derangement** is a permutation without a fixed point, and $D_n$ is the number of derangements of $n$ things.
+>
+> **The number:** $D_n=n!\left(1-\dfrac1{1!}+\dfrac1{2!}-\cdots+(-1)^n\dfrac1{n!}\right)$.
+>
+> **From $n-1$ to $n$:** $D_n=n\cdot D_{n-1}+(-1)^n$.
+>
+> **The share:** if all $n!$ orders are equally likely, there is no fixed point with probability $\dfrac{D_n}{n!}$. This differs from $\dfrac1e\approx0.3679$ by less than $\dfrac1{(n+1)!}$, and it is never equal to $\dfrac1e$.
+>
+> **Exactly $k$ fixed points:** choose the $k$ things that are right, and multiply by $D_{n-k}$. Here $D_0=1$.
 
-$$\binom{n}{k} (n-k)! = \frac{n!}{k!}.$$
+How to read the signs: $n!$ is $1\cdot2\cdot3\cdots n$. The factor $(-1)^n$ is $1$ when $n$ is even and $-1$ when $n$ is odd. A probability is a share of the ways, when all the ways are equally likely. We set $D_0=1$ because with no letters there is one way, to do nothing, and no letter is in its own envelope then.
 
-This is Oliver's crumb. The principle of yesterday puts the signs in front:
+## Alice's notebook
 
-$$D_n = n! \left( 1 - \frac1{1!} + \frac1{2!} - \frac1{3!} + \dots + (-1)^n \frac1{n!} \right).$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Name the fault | A right letter is the fault, for one evening | Use the rule of 5.2 |
+| Derangement | Nine blue frames among 24 | Count orders in which nothing is right |
+| The steps shrink | A share that hardly moves after seven letters | See that ten and ten thousand agree |
+| Close to $\frac1e$ | Digits that agree, and never all of them | Estimate at once |
+| Never exactly one wrong | The gap at three | Find a mistake in a guess |
 
-The chance is $D_n / n!$, if all orders are equally likely. That is the sum in the brackets. It goes to $1/e = 0.36787\dots$, where $e = 2.71828\dots$ is the number of growth. The distance is never greater than $\frac{1}{(n+1)!}$, and for ten letters that is already less than one in thirty-nine million.
+## Think about it
 
-For the number itself there is a short way: $D_n = n \, D_{n-1} + (-1)^n$. So one gets $0, 1, 2, 9, 44, 265, 1854$, each from the one before.
+1. Five letters are put into their envelopes in the dark. In how many ways is exactly one letter right? Is this more than the number of ways in which none is right?
+2. Calculate $5!/e$ on a calculator. What is the nearest whole number? Why must it be $D_5$?
+3. Would the answer still be $0.3679$ if the night sorter had felt that one envelope was much thicker than the others?
 
-::: verse
-| "More letters, more chances!" says one on the stairs.
-| "More ways to go wrong!" says his friend.
-| And both of them pull at the number like bears,
-| and it stands nearly still in the end.
-|
-| For ten or ten thousand that lie in the dark
-| the answer is nearly the same:
-| a little bit over one third is the mark
-| that not one lies under its name.
-
-*They sang it on the stairs in the afternoon, the left side and the right side in turn. In the evening nobody sang it.*
+::: {.answers}
+**Answers.** 1. There are $5$ choices for the right letter, and $D_4=9$ ways for the other four, so $45$ ways. None is right in $D_5=5\cdot9-1=44$ ways. So exactly one is possible in one way more. 2. $5!/e$ is about $44.15$, and the nearest whole number is $44=D_5$. The share differs from $1/e$ by less than $1/6!$. Multiplied by $5!$, the difference is less than $1/6$, and that is less than a half. 3. Not with certainty. Our count says that all ways are equally likely, because he knew nothing. If he can feel which letter is long and which envelope is thick, some ways become more likely than others, and we would need another count.
 :::
 
-::: {.play #dark-post}
-![](figs/play-still.svg)
+## History notes
 
-**Not one at home.** Four letters lie in four envelopes. Tap two letters, and they change places. Look for all the ways in which not one is right. There are nine of them. Then let the night watch do it: choose how many letters there are, and let him work a hundred nights. *On paper: take the ace to the ten of two suits, shuffle both, and turn them over in pairs. How often is there no pair at all in twenty rounds?*
-:::
+**A game of thirteen.** In 1708 Pierre Rémond de Montmort printed a book about games of chance. One of them was called Treize, which is French for thirteen. A dealer turns over thirteen cards and calls "one", "two", "three" up to "thirteen", and he wins if a card is ever the one that he is calling. The full rules, with a new hand after each win, were so tangled that Jean Bernoulli wrote to Montmort in 1710 that a lifetime would not be enough to finish the calculation. In our time a computer has done it. Montmort began with simpler questions, and the first of them is the question about our ten letters.
 
-## Puzzles
+*Source: P. G. Doyle and C. M. Grinstead, "Solution of Montmort's Problème du Treize", 2010.*
 
-1. With four letters, which is more likely: that none is right, or that exactly one is? And with five letters?
-2. There are 265 ways for six letters with none right. Find the number for seven letters without a list.
-3. Five people each take a coat from the hook in the dark. In how many ways do exactly two of them get their own?
+**A machine that could not say A for A.** In the Second World War, German messages were scrambled on a machine called Enigma. You pressed a key, and another sign of the alphabet lit up. Because of the way the current ran through the machine and back, the sign that lit up was never the one on the key. Tony Sale, who wrote about the machine and the people who broke its messages, called it "a very grave mistake in the design". Whatever the setting of the machine was, the alphabet that came out was a derangement of the alphabet that went in.
 
-::: answers
-**1.** With four letters it is none, with 9 ways against 8. With five it is exactly one, with 45 ways against 44, because you choose the one that is right in 5 ways and the other four must all be wrong, and that goes in 9 ways. The two take turns being in front, always by one way. **2.** $7 \cdot 265 - 1 = 1854$. **3.** In 20 ways. There are 10 choices for the two who are right, and the other three can all be wrong in 2 ways.
-:::
-
-## Where the story is not quite true
-
-The whole sum stands on one word: in the dark. It means that each of the ways is as likely as each other one. A storm is good at mixing, but not perfect. If letters lie next to their envelopes when they fall down, then somebody who puts in the nearest one is right more often. Alice was right not to trust the bag. The bag was right to be a bag: after sixty rounds one is close to the chance, but one is not there yet.
-
-And a chance says nothing about this one night. A hundred and sixty letters lie in a hundred and sixty envelopes, and either one of them is right or none is. That was decided long before anybody did a sum. Only nobody knows it.
-
-## On the landing
-
-There were three plates. Oliver washed them, for he had lost, and nobody made a joke about it.
-
-At six o'clock no red coat went by. At seven o'clock no blue one went by either. People stood at their windows with the card in their hand and looked at the street. It lay there and was empty. Later the lights went out, one after the other, but nobody slept well, for if you wake up in the night, you would like to see that somebody is awake.
-
-Oliver woke up. It was dark. He looked out of the window, and he did not know if it was one o'clock or five. Outside it was so quiet as if somebody were going by.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · A game that would take a lifetime**
-
-In France people once played a card game with the name *Treize*, thirteen. The dealer turns over cards and counts aloud from one to thirteen. If he names a card just when it comes, he wins. If he gets to thirteen without that, he pays. Pierre Rémond de Montmort described it in a book on games of chance in 1708, and he asked how great the advantage of the dealer is. Jean Bernoulli wrote back to him on 17 March 1710 that the sum would be too long, and that "a lifetime would not suffice to complete it". Three hundred years later two mathematicians gave the sum to a computer, and it was complete.
-
-*Source: Peter G. Doyle and Charles M. Grinstead, "Solution of Montmort's Problême du Treize", draft of 2010.*
-:::
-
-::: card
-**Somebody was wrong · The letter that is never itself**
-
-The Enigma was a machine that German soldiers used in the Second World War to make messages secret. You pressed a key, and another letter lit up. A part in the machine, the reflector, sent the current back through the wheels, and because of it a letter could never become itself. That looks like a good thing, for what is changed is hidden. But it told the other side something about each message: if they guessed a word, and one letter of it stood in its own place, the guess was wrong there. "This was a very grave mistake in the design," writes Tony Sale, who explained the machine wheel by wheel.
-
-*Source: Tony Sale, "The components of the Enigma machine", Codes and Ciphers.*
-:::
-
-::: links
-**Next tale:** 5.4, *Nobody Goes Home without a Letter*, for the baker begins at four when he sees the night watch, and there was nobody to see.
-
-**Look back:** 1.3, *Three Coats and Four Hats*, where the night watch had seven things on a rope and twelve hours to fill.
-
-**A postcard from the station S13** (Data and Chance): *"Dear Oliver, at our party forty guests brought forty presents, and we handed them out in the dark. Two guests got their own back and were delighted. We don't know what this means. Edmund & Sons, Branch for Presents."*
-
-**In the Math3 Handbook:** D1, section 5.3, the definition `def:derangement`, the theorem `thm:derangement-count`, the propositions `prop:ie-derangement-step` and `prop:ie-derangement-limit` and the example `ex:ie-fixed-points`.
-:::
+*Source: T. Sale, "The components of the Enigma machine", codesandciphers.org.uk.*
