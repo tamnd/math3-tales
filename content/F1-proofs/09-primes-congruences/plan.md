@@ -53,6 +53,6 @@ Sunday. The guards have left, the postmistress sleeps, and Oliver tries a lock t
 | 2. Five beans in a row | The rows with both colours fall into groups of p, so p divides a^p - a. A second proof of Fermat's theorem | A row can come back early for each length |
 | 3. The number in your friend's head | 70, 21, 15, and at most twice 105 is taken away | The trick needs the table with 105 boxes |
 
-The picture of the play begins with one turn, which brings back nine messages. The answer is not on the page before the question.
+The picture of the play begins with one turn, which brings back nine messages. The answer comes in a fourth part, after the beans and the trick, so that nobody sees it below the question.
 
 The last page numbers the stamps 1, 2, 3 and so on, and a postcard comes from a hotel that is full. This opens Chapter 10.

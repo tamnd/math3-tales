@@ -13,11 +13,11 @@ from sums import TRICK, back, groups
 RED = '#b4432e'
 TEXT = {
     'en': dict(
-        titles=['The 55 messages after one turn', 'Necklaces of five beans and one of four', 'Three sums and three numbers'],
-        by5='by 5', by11='remainder by 11', yes='comes back', no='does not', four='four beans: back after two moves', five='five beans: back after five moves', says='he says', take='105'),
+        titles=['The 55 messages after one turn', 'Necklaces of five beans and a row of four', 'Three sums and three numbers'],
+        by5='remainder by 5', by11='remainder by 11', yes='comes back', no='does not', four='four beans: back after two moves', five='five beans: back after five moves', says='he says', take='105'),
     'vi': dict(
-        titles=['55 lời nhắn sau một vòng quay', 'Các chuỗi năm hạt và một chuỗi bốn hạt', 'Ba tổng và ba số'],
-        by5='chia 5', by11='số dư khi chia cho 11', yes='trở lại', no='không trở lại', four='bốn hạt: trở lại sau hai lần chuyển', five='năm hạt: trở lại sau năm lần chuyển', says='bạn ấy nói', take='105'),
+        titles=['55 lời nhắn sau một vòng quay', 'Các chuỗi năm hạt và một hàng bốn hạt', 'Ba tổng và ba số'],
+        by5='dư khi chia cho 5', by11='dư khi chia cho 11', yes='trở lại', no='không trở lại', four='bốn hạt: trở lại sau hai lần chuyển', five='năm hạt: trở lại sau năm lần chuyển', says='bạn ấy nói', take='105'),
 }
 
 
@@ -25,7 +25,7 @@ def boxes(t, num):
     s, w, h, x0, y0 = Sheet(700, 312), 54, 40, 86, 60
     good = set(back(1))
     s.text(x0 + 11 * w / 2, 22, t['by11'], size=16, bold=True)
-    s.text(40, 48, t['by5'], size=16, bold=True)
+    s.text(8, 22, t['by5'], at='start', size=16, bold=True)
     for c in range(11):
         s.text(x0 + w * (c + .5), 48, c, SOFT, size=16)
     for r in range(5):
