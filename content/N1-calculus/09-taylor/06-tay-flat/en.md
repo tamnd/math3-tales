@@ -1,278 +1,177 @@
 ---
 title: The Curve That Fooled the Copyist
+form: 2
+quote: "I danced with everybody that night. It could not be avoided."
+by: "A lady, about the Harvest Ball"
 ---
 
-::: sofar
-**The story so far.** Today at noon the post comes down from the mountain. The copyist Quilsev has drawn the way under the snow for her once more. Forty-seven poles stand on it with their tops in one line, and the last thirteen are to be done before breakfast. For those there is an old yellow sheet called the pond. It has a corner with noughts, a level line, and below it the words *wrong by at most nought*.
+By ten o'clock every evening all the dancers were in the middle. They began along the walls, as is proper, and nobody pushed. But waltz after waltz they came nearer to each other, and with the last one forty couples stood in the space of six. The chairs came after them, and the lemonade had been there since nine.
+
+The landlord of the dance hall blamed the copyist. In spring he had ordered the drawing of his floor, and it hung in the entrance: one straight line, forty metres long. The scrap from the nail in the middle of the old plan had shown a height of zero, a slope of zero and a bend of zero, and every number after that, down to the edge of the paper, was zero too. So each copy, with two numbers or with twenty, was the same level line. Only the corner where the promise belongs had stayed empty, and an empty corner is not noticed by anybody.
+
+Now she stood in the hall with Alice, Oliver and a spirit level. Had she calculated wrong?
+
+## What the spirit level said
+
+In the middle of the hall the floor was level. Two metres away it was level. Oliver was already putting the instrument back into its case when Alice laid a long lath from the middle to the wall and looked underneath.
+
+| Distance from the middle | Height of the floor |
+|---|---:|
+| 2 m | 0.000 000 000 01 m |
+| 3 m | 0.015 mm |
+| 5 m | 18 mm |
+| 10 m | 37 cm |
+| 20 m, at the wall | 78 cm |
+
+![Figure 1. The hall from one wall to the other, with the heights drawn ten times too large. The dashed line is the copy. In the middle no eye can part the two. The dancers are not drawn to scale.](figs/01-en.svg)
+
+The landlord was not surprised. Everybody walked uphill to the walls, he said, and everybody thought that the floor was old. But why did the drawing not show it? He brought the old plan from the cellar, or what the mice had left of its edge. There the builder had written down how high the floor is at the distance $x$. One unit of $x$ is ten metres, and the height is in metres:
+
+$$f(x)=e^{-\frac1{x^2}}\quad\text{for }x\ne0,\qquad f(0)=0.$$
+
+A minus in the exponent means one divided by the power. So $e^{-\frac1{x^2}}$ is $1$ divided by $e^{\frac1{x^2}}$. At ten metres, $x=1$, this is $\frac1e$, about $0.37$. At two metres, $x=0.2$, it is $1$ divided by $e^{25}$, and that is a number with eleven digits.
+
+Below the formula stood in small letters: *So that they find each other.*
+
+## The zeros were right
+
+Oliver took it for certain that the copyist had read the scrap badly. A floor that climbs $37$ centimetres must have a number somewhere that is not zero. So they went through the numbers one by one.
+
+The height in the middle is $0$. The slope there is what "height divided by distance" settles at. This is a question for the baskets of the last tale: is the height small beside $x$? And beside $x^2$, and beside $x^4$? They divided.
+
+| Distance | $f(x)$ divided by $x^2$ | divided by $x^4$ | divided by $x^{10}$ |
+|---|---:|---:|---:|
+| 5 m, $x=0.5$ | 0.07 | 0.29 | 19 |
+| 3 m, $x=0.3$ | 0.0002 | 0.002 | 3 |
+| 2 m, $x=0.2$ | 0.0000000003 | 0.000000009 | 0.0001 |
+
+The tenth power is already tiny there, and five metres out the floor is nineteen times as high as it. But at two metres the floor is far lower than this power too. Near enough to the middle it is lower than each power, however large, and the reason stands in the horn. The horn $e^t$ is the sum of all its pieces, and for positive $t$ all of them are positive. So $e^t$ is greater than each single one of them, for example greater than $\frac{t^6}{720}$. Now put $t=\frac1{x^2}$ and turn both sides upside down. The greater one becomes the smaller one:
+
+$$e^{\frac1{x^2}}>\frac1{720\,x^{12}},\qquad\text{so}\qquad f(x)<720\,x^{12}.$$
+
+Beside $x^{10}$ that is at most $720x^2$, and this goes to zero. For the hundredth power one takes a later piece of the horn. So there is a curve that rises, and near the middle it is lower than every power.
+
+![Figure 2. The floor beside x squared and x to the fourth, up to ten metres. All three begin level. The floor stays down longest.](figs/02-en.svg)
+
+From this the zeros follow. The height divided by $x$ goes to zero, so the slope in the middle is $0$. Outside the middle we use the chain rule. The slope of $-\frac1{x^2}$ is $\frac2{x^3}$, so the slope of the floor is $\frac2{x^3}\,f(x)$. To find the bend in the middle, one divides this by $x$. Now $f(x)$ is divided by $x$ four times, three times in the slope and once more here. But $f(x)$ divided by $x^4$ goes to zero, so the bend is $0$. Each further derivative only divides by $x$ a few times more, and $f$ is lower than every power. All numbers in the middle are zero. The copyist had read correctly.
+
+::: {.verse}
+**The Snail**
+
+| The height was nought, the slope was nought,
+|     The bend was nought again.
+| So all of it was flat, she thought,
+|     And drew it with a pen.
+|
+| But nought was nought beneath the nail.
+|     Ten metres from the place
+| The floor, as quiet as a snail,
+|     Had climbed, and left no trace.
 :::
 
-"They're growing," said the long digger.
+## Why more zeros do not help
 
-It was half past eight on Saturday, and the last thirteen poles stood in the snow. Each was three metres long, because on the yellow sheet the ground is level there, one metre below the sill. Each stood on hard ground. And each should have looked out of the snow by half a metre.
+With the horn it was so simple. With each further number the mistake shrank, and after fourteen numbers the engraver could begin. Alice put the horn at its mouth and the floor at ten metres side by side.
 
-The first five did, if one did not look too closely. After that they climbed. The rope on their tops went up like a handrail, and the last pole, beside the hut, stuck out by more than a metre.
+| Copy | Mistake for the horn | Mistake for the floor |
+|---|---:|---:|
+| $T_1$ | 0.7183 | 0.37 |
+| $T_3$ | 0.0516 | 0.37 |
+| $T_5$ | 0.0016 | 0.37 |
+| $T_9$ | 0.0000003 | 0.37 |
 
-"We dug right down," said the short one. "There just wasn't as much snow as on the other holes. By weight it was a bad morning."
+Each new piece for the floor is $0$. The copies $0$, $0+0$, $0+0+0$ settle down at once, as well as one can wish, only not at the floor. The remainder is the whole floor, and it stays $37$ centimetres.
 
-"Poles don't grow," said Oliver.
+![Figure 3. The mistake of the first ten copies. For the horn at its mouth it dies away. For the floor at ten metres it never moves.](figs/03-en.svg)
 
-"Then it's the ground," said Alice. "It goes up there. Fifty-five centimetres, at the last one."
+Two questions had looked like one to all of them. Do the copies settle down? And do they settle down at the curve? The second question has only one judge, the remainder. The copies go to the curve at the place $x$ exactly when the remainder $R_n(x)$ goes to zero.
 
-Everybody looked at the copyist. She had come up the way in her sleeve protectors, with one hand on the rope.
+And the empty corner? The formula of Lagrange says that the mistake is the next piece, with its derivative taken somewhere on the way. For the floor at $x=1$ this mistake is $0.37$. So somewhere between the middle and there, the derivative of order $n+1$ is as large as $0.37\cdot(n+1)!$. A cap must be at least so large. For $T_1$ this is $0.7$, for $T_5$ it is $265$, and for $T_9$ it is $1.3$ million. For the horn one cap was good for all derivatives, and the factorial below it grew without end. Here every cap grows at least as fast as the factorial, and the promise can never fall below $37$ centimetres. In spring the copyist had found no cap that she could sign, and had blamed it on the late hour.
 
-"It's level there," said Quilsev. "I signed it."
+## Two curves with one scrap
 
-![Figure 1. Saturday morning, cut open. The snow is level on top. The broken line is the ground on the yellow sheet, and below the rope one sees the ground that is really there.](figs/1-climb.svg)
+It gets worse, and the professor would have been pleased. Lay the floor on top of the horn: $e^x+f(x)$. In the middle the floor has only zeros to add. So this new curve has the same height as the horn there, the same slope, and all other numbers are the same as well. It would leave the same scrap under the nail. At ten metres one curve is $2.718$ high and the other $3.086$.
 
-## A week of noughts
+![Figure 4. The horn, and the horn with the floor on top. Under the nail both have the same numbers, and all their copies are the same.](figs/04-en.svg)
 
-"It doesn't matter for walking," said the baker, when they stood round his oven. "She'll hold on a bit higher, that's all."
+So nobody can tell from a scrap alone to which curve it belongs. The copyist had restored the horn correctly, but the scrap was not the only reason. She also knew that it was the horn, and the horn keeps its derivatives under a cap.
 
-"It matters for the sheet," said Quilsev. She had laid it on the bread table. "It says *nought* there, and it's half a metre."
+The theorem about the copies was not broken by this. It promised that near the nail the copy $T_n$ leaves less than each share of $x^n$, and at two metres from the middle nobody could wish for more. It never spoke about the walls.
 
-"How did you get the noughts?" asked Alice.
+## A seam that nobody feels
 
-"In the summer thirty years ago. I sat down in the hollow, at pole forty-seven, and I measured at that one place, as I always do. Height above the hollow, nought. Slope, nought. Bend, nought. So I went on down the stairs. I was down there for a week. On every floor there was a door, and on every door there was a nought." She smoothed the sheet. "Then I thought, now I know it. I came up, and I drew the line."
+The copyist offered to have the floor planed. The landlord was already thinking of something else. Behind the hall he wanted a ramp for the wheelchairs and the barrels, starting from level ground, and every ramp he had seen so far began with a jolt.
 
-"Perhaps you only need more lines," said Oliver. "On Monday each line bought us thirty metres." He sat down and wrote.
+For this the curve is made. Leave the ground level to the left of the nail, and let it be $f$ to the right. At the seam the heights agree, the slopes, the bends, and every number after that. Two rails can meet like this too, better than with the piece of track in the fourth tale. Whoever joins a level line to $x^2$ has a jump in the bend, and with $x^3$ a jump in the third number. With $f$ there is no jump at all.
 
-$$0+0\,x+0\,x^2+0\,x^3+0\,x^4+0\,x^5$$
+One can do it on both sides. Then one gets a hill that stands on a level plain, is exactly zero beyond its foot, and has no seam anywhere.
 
-He wrote for quite a while. "I could do a hundred," he said at last, "and I still wouldn't have bought anything."
+![Figure 5. Left: level ground that becomes a ramp without a seam. The ramp rises from the nail on, but at first too little for the eye. Right: a hill that is exactly level beyond its foot.](figs/05-en.svg)
 
-Mr Edmund was standing in the door with his hat in his hand. "A mistake of *nought*," he said softly. "For thirty years. If it had been one of ours, madam, that would now be five hundred and twenty-five thousand nine hundred and sixty half hours."
+The curves of this kind have work everywhere where something must be switched on softly: a motor, a tone, a force. The landlord took the ramp, and he left the hall as it was. But he moved the lemonade to the middle himself and doubled its price.
 
-This time nobody said "Out."
+## The road so far
 
-Quilsev looked up at the ceiling. Behind it, under the roof, hung all her curves. "If one nought is false," she said, "what are the others worth?" And she, who had never in her life said a number without its mistake, did not say one.
+How much of a curve is hidden in one of its points? If it is a polynomial, all of it. If its remainders go to zero, as with the horn and the wave, all of it too, but one must know this about the curve and cannot read it from the scrap. In general the scrap says only what happens near the nail, and not how far this reaches. In the evening the copyist wrote a second line under her sign: *Please say what kind of curve it was.*
 
-At noon the clerk had to hang the chart at the gate. There was a form for that, and the form had a line for the largest mistake. It was ten past nine.
+![Figure 6. The way of this chapter. The numbers at one point give the copies, and the remainder decides which way it goes from there.](figs/06-en.svg)
 
-Can there be a curve like that? At one place it has a nought on every floor, and still it walks away from its level line. On Thursday the first number that was not nought decided everything, and here there is none. How small would such a curve have to be beside $x^2$? And beside $x^3$, and beside $x^{100}$? Think about it before you read on.
+::: {.verse}
+**What One Point Knows**
 
-## Thirteen pieces of wood
-
-The diggers did what diggers do. They sawed off whatever stuck out above the line, so that the tops were straight again. Professor Abel came down with the pieces in the bread basket, and the baker already had the oven door open.
-
-"Not those!" cried Alice.
-
-She took the basket out of the professor's hands. She stood the pieces side by side on the bread table, in the order of the poles. The first three poles had given nothing. The fourth had given a shaving, and the fifth a slice as thick as a finger. Then came pieces like corks, like cups and like bottles, and the last one was as long as Oliver's leg.
-
-Nobody said a word. It was a curve. It stood on the table, and it was made of wood.
-
-![Figure 2. What the saw took away. The pieces stand in the order of the poles, and together they show how wrong the yellow sheet is.](figs/2-pieces.svg)
-
-"So that's the pond," said Quilsev. "I've never seen it."
-
-Oliver went along the table with a ruler.
-
-| Pole of the pond | 4 | 5 | 6 | 8 | 10 | 13 |
-|---|---|---|---|---|---|---|
-| Centimetres | 0.2 | 1.8 | 6.2 | 21.0 | 36.8 | 55.3 |
-
-"Pole ten is one rope from the hollow," he said. "0.368 of a metre. I know that one from somewhere." He divided one by it, just to see, and got 2.717. Then he shouted. "It's Kolumm's number, upside down! And the rest is the ruler!"
-
-"And at half a rope?" asked Alice.
-
-"0.018. That's one over fifty-five, more or less." He multiplied on the edge of the table. "Kolumm's number, times itself, four times. That's fifty-four and a half."
-
-"Half as far, and it's in there four times," said Alice. "Then at a third of a rope it's in there nine times. One over $x$, times one over $x$."
-
-$$\text{height}=\frac{1}{e^{\,1/x^2}}=e^{-1/x^2}$$
-
-"What's the $e$?" asked the baker.
-
-"That's Kolumm," said the copyist.
-
-Oliver went the other way, towards the hollow. "At the first pole it's in there a hundred times," he said, and he reckoned, and his pencil went on and on to the right. "Nought point, then forty-three more noughts, and then a three."
-
-"Centimetres?" asked the short digger.
-
-"Metres," said Oliver. "It doesn't make any difference now."
-
-## The paws
-
-Alice was looking at the floor. By the back door, where the flour lay, there was a row of small paws.
-
-"The dust," she said. "It's the *dust!* It fell through all three sieves, and we said it's nothing. And then Euclid walked through it, and one could see where he'd been. You can't leave paws in nought."
-
-The copyist raised her head. "Through all three," she said. "But I spoke of *every* sieve. I'd like to see that. $x^{10}$."
-
-"Stay nearer than a tenth of a rope," said Oliver at once. That was yesterday's bet, and he liked it. "There it's a crumb of $x^{10}$ already."
-
-"$x^{100}$."
-
-That took him half a sheet. "Nearer than a hundredth."
-
-"$x^{1000}$."
-
-"Nearer than a thousandth. You first, then I. The sieve can be as fine as you like, this one goes through."
-
-"Then I understand the doors," said Quilsev slowly. "On a corner stands only what stays in a sieve. This stays in none. So there's a nought on each floor. And it isn't nought anywhere, except at one single place."
-
-"Where was that?" asked the clerk, who had to write it down.
-
-"Where I was sitting," said the copyist.
-
-Euclid jumped onto the table and lay down between piece nine and piece ten.
-
-"But then it's worse," said Oliver. He had gone pale. "One can put this on top of any other curve, and the corner doesn't notice! On the sine, on everything. Under each sheet in your attic there could be..."
-
-"Not under Monday's," said Alice. "We had the stamp there. *No floor over 1.* Whoever has that on the back can't do such things. The corner never promised us anything. It was always the stamp."
-
-It was quiet in the bakery. Upstairs a curve rustled on its line.
-
-"So the others are worth what's stamped on the back," said Quilsev. She thought about it. "Then I can live with them." And she turned the yellow sheet over.
-
-## What had been on the back
-
-Nobody had looked at the back for thirty years. It had one stamp, and it was very pale.
-
-*FIRST FLOOR: NOT OVER 1.*
-
-"That's all?" asked the clerk.
-
-"That's a lot!" said Oliver. "On one rope it can't climb by more than one metre. So after $x$ ropes your line is wrong by at most $x$ metres. At the last pole that's a metre and thirty. And it was only fifty-five centimetres. It's *true!* You had a true signature the whole time. You only wrote a different one."
-
-"A metre and thirty," said Quilsev, and she shut her eyes for a moment. "With that I wouldn't have sawn a single pole."
-
-"No," said Oliver. "But you'd have known that you shouldn't."
-
-It was ten to eleven. One could not hang up a metre and thirty at the gate, because the post reads such things out loud.
-
-Alice was pushing the pieces of wood apart, until there was a hand's breadth between each two. "You always sit at *one* place," she said. "And you go down and down. But now we've been at thirteen places, and only on the top floor. At each pole we know the ground. The poles have measured it."
-
-"And between them?" asked the clerk.
-
-"Between them it can do what it likes. But not for long." She put her finger between two pieces. "From there to the nearest pole it's never more than two metres."
-
-"That's a twentieth of a rope!" said Oliver. "And there it can't climb by more than a twentieth of a metre. Five centimetres. Everywhere, whatever it does!"
-
-"And the saw?" said the short digger. "A saw takes a millimetre or two."
-
-"Six," said the copyist. "I round up. Always up."
-
-She took a fresh sheet. She drew a dot for each pole, a curve through the dots, and a band round the curve. Then she read the stamp out loud, twice, and only after that did she dip the pen.
-
-*This copy is wrong by at most* six centimetres. *Signed:* Quilsev, who was at thirteen places.
-
-![Figure 3. The pond, with $x$ in ropes and the height in metres. The straight slope is the old signature that nobody had read. The narrow band is the new one. At the bottom lies the level line.](figs/3-band.svg)
-
-::: {.play #flat-but-not-level}
-![](figs/play-still.svg)
-
-**Is there a sieve that holds it?** You choose the sieve, as fine as you like. Then you walk towards the hollow, each time half as far away. The red curve is the pond, and the blue one shows how wide the holes are. Does the red curve ever stay above? On paper, take $e^{-1/x^2}$ and the holes $x^4$ and $x^8$, and compare them at 1, at $\frac12$ and at $\frac14$.
+| One point can tell you how a curve
+|     Sets out, and how it bends.
+| But will the same few numbers serve
+|     Wherever it extends?
+|
+| For horn and wave the cap held tight,
+|     The copies found their way.
+| The floor had every number right
+|     And still it went astray.
 :::
+
+From the back door of the hall one looks out on a meadow, where the guests leave their carriages. Three of its sides are straight, and the fourth follows a brook. The landlord wanted to know how many carriages it holds. How large is a meadow, if one of its sides is crooked?
 
 ## The mathematical secret
 
-> **When the copy becomes the curve.** Let $f$ have derivatives of all orders at $a$. The Taylor polynomials $T_n(x)$ tend to $f(x)$ exactly when the remainder $R_n(x)$ tends to 0.
+> **The flat function.** Let $f(x)=e^{-1/x^2}$ for $x\ne0$ and $f(0)=0$. Then $f$ has derivatives of all orders at each real $x$, and $f^{(k)}(0)=0$ for all $k\ge0$. All its Taylor polynomials with the nail at $0$ are $0$, and $f(x)>0$ for all $x\ne0$.
+>
+> **Why.** For each $m\ge0$ and each $x\ne0$, $0<e^{-1/x^2}<m!\,x^{2m}$.
+>
+> **When the series gives the curve.** Let $f$ have derivatives of all orders at $a$. Then $\sum_{k=0}^\infty\frac{f^{(k)}(a)}{k!}(x-a)^k=f(x)$ exactly when $R_n(x)\to0$ as $n\to\infty$.
+>
+> **Enough for this:** one number $M$ with $|f^{(n)}(t)|\le M$ for all $n$ and all $t$ between $a$ and $x$.
 
-So the remainder has to be asked, each time.
+For $x\ne0$ each derivative of $f$ is $f$ times a polynomial in $\frac1x$. The first is $\frac2{x^3}f(x)$, the second $\bigl(\frac4{x^6}-\frac6{x^4}\bigr)f(x)$. A finite sum of such pieces, divided by $x$, still goes to zero at $0$. So from each zero at the nail the next one follows.
 
-> **The flat function.** Let $f(x)=e^{-1/x^2}$ for $x\ne0$, and $f(0)=0$. Then $f$ has derivatives of all orders everywhere, and at 0 all of them are 0.
+The infinite sum is the Taylor series of $f$. Chapter 15 is about such series. How far the zoo of smooth curves goes is told by a theorem of Borel, which we only name here and take on trust: for each list of numbers there is a curve with derivatives of all orders that has exactly these numbers at the nail.
 
-The reason is one line from the lamp of 9.3. For $s>0$ we have $e^s>\frac{s^m}{m!}$, because that is only one term of the sum. Put $s=\frac1{x^2}$ and turn it over:
+## Alice's notebook
 
-$$e^{-1/x^2}<m!\;x^{2m}\qquad\text{for each }m$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Zeros at one point do not make a curve level | The dancers at ten o'clock | Do not conclude from a point to a whole curve |
+| $e^{-1/x^2}$ is below each power | At two metres it has beaten $x^{10}$ | Know why all numbers are zero |
+| The remainder is the judge | $0+0+0$ beside $37$ centimetres | Ask where the copies settle down |
+| One scrap, many curves | The horn with the floor on top | Say what else must be known |
+| Joining without a seam | The ramp behind the hall | Switch something on softly |
 
-So $f$ falls through every sieve. Its derivatives are $f$ times a sum of powers of $\frac1x$. For example $f'(x)=\frac2{x^3}\,e^{-1/x^2}$. Such powers grow near 0, but $f$ goes down faster than each of them can go up.
+## Think about it
 
-So each copy $T_n$ is the level line, and $R_n(x)=f(x)$ does not get smaller at all. Where does the signature of 9.2 fail? It is still true. But it needs the highest value on the floor $n+1$, and these are the floors here:
+1. Which numbers under the nail does the curve $x^2+f(x)$ have? Is the middle a hollow?
+2. The floor has bend $0$ in the middle, and all later numbers are $0$ too. So the rule of the first number from the fourth tale is silent. Is the middle a hollow, a hill or a shelf?
+3. The copies of $\frac1{1-x}$ with the nail at $0$ and the copies of the floor both fail at $x=2$. What is the difference?
 
-| Floor | 1 | 2 | 3 | 4 | 5 | 6 |
-|---|---|---|---|---|---|---|
-| Highest value, about | 0.82 | 3.0 | 21 | 239 | 5,253 | 141,572 |
-
-They grow even faster than $(n+1)!$, and so no line buys anything.
-
-## Puzzles
-
-1. Let $g(x)=e^x+e^{-1/x^2}$, with $g(0)=1$. Which corner has $g$ at 0? Do its copies tend to $g(1)$?
-2. The new signature came from a pole every four metres. The town wants the ground between the poles to within one centimetre, with the same stamp. How far apart may the poles be?
-3. Let $h(x)=e^{-1/x}$ for $x>0$, and $h(x)=0$ for all other $x$. Where is $h(x)\cdot h(1-x)$ greater than 0? How does it look from far away?
-
-::: answers
-**1.** The same corner as $e^x$, only ones. The copies tend to $e$, but $g(1)=e+\frac1e$. **2.** One centimetre is a hundredth of a metre, so the nearest pole may be a hundredth of a rope away. That is 40 centimetres, and so there must be a pole every 80 centimetres. **3.** Only between 0 and 1. It is a single hill on a level field, and it begins without an edge.
+::: {.answers}
+**Answers.** 1. Bend $2$, and all the others are $0$, just like $x^2$ alone. The bend is positive, so it is a hollow. 2. A hollow, because $f(0)=0$ and $f(x)>0$ everywhere else. The rule says nothing here, but the curve itself does. 3. The copies of $\frac1{1-x}$ do not settle down at $2$ at all, they grow without end. The copies of the floor settle down at $0$, but the floor is $0.78$ there.
 :::
 
-## Where the story is not quite true
+## History notes
 
-No ground follows a formula to the forty-third nought. Those numbers are much smaller than an atom, and snow knows nothing about them. And nobody can go down *all* the stairs in one week. Quilsev had seen many noughts, and she took them for all of them. Here she was even right, but that is shown by the secret and not by her week. A true mistake of nought does exist, by the way. If somebody knows that the ground is a polynomial of degree at most 5, six numbers on the corner are enough. Then the stamp says: *sixth floor, nought everywhere*.
+**With all respect.** The book of the famous Lagrange built the whole of calculus on the Taylor series. In 1823 Augustin-Louis Cauchy published his lectures at the École Polytechnique and wrote in the foreword that he would not follow, "despite all the respect that so great an authority commands". The series of a function may converge, he said, and its sum may still be essentially different from the function. At the end of lesson 38 he gives the example: $e^{-1/x^2}$, and also $e^{-x^2}+e^{-1/x^2}$, which has the same series as $e^{-x^2}$ alone.
 
-## On the landing
+*Source: A.-L. Cauchy, "Résumé des leçons données à l'École royale polytechnique sur le calcul infinitésimal", Paris 1823, foreword and lesson 38.*
 
-At five to twelve the whole town stood at the upper gate. The chart hung there, and it was not quite dry. Up on the slope a door opened.
+**A soft beginning for black holes.** When two black holes circle each other and merge, a detector on the earth may catch only the last few turns. To find them, one compares what the detector heard with a calculated signal. If the calculated signal begins and ends with a hard edge, the edge itself disturbs the search, and there are more false alarms. In 2010 McKechan, Robinson and Sathyaprakash proposed switching the signal on and off softly. Their curve for this contains the exponential function with a fraction in the exponent, and so its flat parts join on without a seam.
 
-The post came down with one hand on the rope. She did not hurry, and she did not look at her feet. When she was there, she put down her bag and read the chart from top to bottom, down to the last line.
-
-"Six centimetres," she said out loud. "Good." Then she looked at the curve once more. "So it goes up behind the hollow. My knees have known that for thirty years. Nobody ever asked me."
-
-Quilsev turned red up to her hair. Then she laughed, and nobody in Nearly had ever heard that.
-
-That evening a new sheet hung on the stairs above the bakery, beside the others.
-
-::: verse
-| I went downstairs, and each door said
-| *nought*, and the next one too.
-| I drew a level line instead
-| of looking out at you.
-|
-| And you had risen, soft as bread,
-| while I was down there still.
-| A week of noughts was in my head,
-| and at the door a hill.
-|
-| So ask the stairs, for they go deep,
-| and write down what they say.
-| Then go outside, where it is steep,
-| and walk there anyway.
-:::
-
-"I've something for you two as well," said the post. She sat by the oven with her boots off. The letter had no sender, and they knew the writing. There was one sentence in it.
-
-*And how much has gone by?*
-
-"How much of *what?*" asked Oliver. He turned the sheet over. There was nothing on the back, not even a stamp. "The water? The winter?"
-
-Alice did not know, either. But one does not leave a thing like that lying about in Nearly. She took the pencil and wrote below it: *We don't know yet. At least nothing, and at most all of it.*
-
-"On Monday you could help me with something," said the clerk. "Behind the bakery there's a meadow, and it's for sale by the square metre. Three sides are straight, and the fourth one is the river. I'd like to know how big it is. So far everybody who measures it gets something different."
-
-But Oliver was looking at the post's boots, and at the wet snow that was melting off them. "Is there a stake up there?" he asked. "Beside your hut?"
-
-"Since the autumn," said the post. "I don't know who put it there. It has a number and nothing else."
-
-"What number?"
-
-"Two hundred and fifty-six," said the post.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Somebody was wrong · With all respect**
-
-Lagrange wanted to build the whole calculus on Taylor's series, without limits. In 1823 Cauchy objected, in the foreword to his lessons at the École polytechnique, "in spite of all the respect that so great an authority commands". A series can have a sum, he wrote, and still that sum can be another function. At the end of lesson 38 stands his example: $e^{-1/x^2}$. All its derivatives at 0 are 0. If one adds it to $e^{-x^2}$, the series does not notice, and it gives back only $e^{-x^2}$. One small curve is enough for that.
-
-*Source: A.-L. Cauchy, Résumé des leçons données à l'École royale polytechnique sur le calcul infinitésimal, Paris 1823, pp. v, vi and 152, our translation.*
-:::
-
-::: card
-**Still in use · A soft edge for black holes**
-
-When two black holes circle each other and melt together, space trembles a little. To find that in the noise, one compares the data with reckoned patterns. But a pattern must begin and end somewhere, and a hard cut makes false tones. In 2010 three physicists in Cardiff proposed a soft edge. It rises from 0 to 1 and is made from the exponential function, with a fraction inside it that grows beyond all bounds at both ends. So it is flat there in every way, and nobody can see a seam. They tried it on old data of the LIGO detectors. Of each 100 alarms at a single detector only 84 were left.
-
-*Source: D. J. A. McKechan, C. Robinson and B. S. Sathyaprakash, "A tapering window for time-domain templates and simulated signals in the detection of gravitational waves from coalescing compact binaries", 2010, arXiv:1003.2939.*
-:::
-
-::: links
-**Next tale:** 10.1, *From Inside and from Outside*. A meadow with one crooked side, two honest measures, and they do not agree.
-
-**Look back:** 9.2, *How Wrong Can It Be?*, where the yellow sheet was put back into the drawer. And 9.5, *Smaller than Small*, where the dust fell through.
-
-**A postcard from the station N7** (The Ocean of Functions): *"Dear Alice, we now sell hills that begin without a beginning. The customers go round them with a lens and look for the seam. We charge for the lens, by the half hour. Edmund & Sons, Lens Hire."*
-
-**In the Math3 Handbook:** N1, section 9.6, lemma `lem:tay-exp-small`, example `ex:tay-flat`, exercises `exr:tay-bump` and `exr:tay-borel`.
-:::
+*Source: D. J. A. McKechan, C. Robinson and B. S. Sathyaprakash, "A tapering window for time-domain templates and simulated signals in the detection of gravitational waves from coalescing compact binaries", arXiv:1003.2939.*
