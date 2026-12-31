@@ -31,7 +31,7 @@ Tales.start('caught-sum', (box, lang) => {
     const n = count(), t = total();
     let s = vi ? `Sau ${n} bậc: tổng riêng ${num(t, 4)}. ` : n === 1 ? `After 1 step: the sum is ${num(t, 4)}. ` : `After ${n} steps: the sum is ${num(t, 4)}. `;
     if (p === 1) {
-      s += vi ? 'Cầu trượt 1/x không có giá, nên không có mốc nào ở trên. ' : 'The slide 1/x has no price, so there is no mark above. ';
+      s += vi ? 'Cầu trượt 1/x không có tổng, nên không có mốc nào ở trên. ' : 'The slide 1/x has no total, so there is no mark above. ';
       s += n < 32 ? (vi ? 'Đi tiếp vài chục bậc xem tổng có đứng lại không.' : 'Go on for some tens of steps. Does the sum come to rest?') : (vi ? 'Tổng không đứng lại, và cũng không có gì giữ lại từ phía trên.' : 'The sum does not come to rest, and nothing holds it from above.');
     } else {
       const [a, b] = marks(n), d = b - a;

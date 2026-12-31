@@ -1,21 +1,21 @@
 """The four pictures of the workshop N1 12.8, drawn from the functions in sums.py."""
-from math import comb, cos, exp, pi
+from math import comb, exp, pi, sin
 
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
 from sums import marks, total
 
 TEXT = {
-    'en': dict(cut='one straight cut', rim='rim 6.9 cm', high='2.2 cm', wave='one wave', half='half of the area', heads='number of heads', ways='ways out of 1024', five='252 of 1024', step='steps n', true='1.6449', sums='sums without the slide', two='the two marks',
-               time='time in hours', speed='speed in km an hour', q='area = distance = ?',
-               titles=['A candle in paper with a slanted cut, and the unrolled paper whose edge is a wave. The part below the wave is half of the rectangle',
+    'en': dict(cut='one straight cut', rim='rim 6.9 cm', high='2.2 cm', wave='one wave', up='upper piece', down='lower piece', bell='a bell', zoom='steps 6 to 10, ten times taller', heads='number of heads', ways='ways out of 1024', five='252 of 1024', step='steps n', true='1.6449', sums='sums without the slide', two='the two marks',
+               time='time in hours', speed='speed in km/h', q='area = distance = ?',
+               titles=['A candle in paper with a slanted cut, and the unrolled paper whose edge is a wave. The wave cuts its rectangle into two equal pieces',
                        'Eleven bars for 0 to 10 heads: 1, 10, 45, 120, 210, 252 and back, with a bell above them',
-                       'For the steps 1 to 10 an upright stroke between the two marks, and a dot for the sum. The strokes shrink towards 1.6449',
+                       'For the steps 1 to 10 an upright stroke between the two marks, and a dot for the sum. The strokes shrink towards 1.6449. A box shows the last five strokes ten times taller',
                        'Seven points for the speed of a train in the first hour, with no curve between them']),
-    'vi': dict(cut='một nhát cắt thẳng', rim='chu vi 6,9 phân', high='2,2 phân', wave='một con sóng', half='nửa diện tích', heads='số mặt ngửa', ways='số cách trong 1024', five='252 trong 1024', step='số bậc n', true='1,6449', sums='tổng riêng khi không có cầu trượt', two='hai mốc',
-               time='thời gian, giờ', speed='vận tốc, km một giờ', q='diện tích = quãng đường = ?',
-               titles=['Cây nến bọc giấy với nhát cắt chếch, và tờ giấy mở ra có mép là một con sóng. Phần dưới sóng bằng nửa hình chữ nhật',
+    'vi': dict(cut='một nhát cắt thẳng', rim='chu vi 6,9 cm', high='2,2 cm', wave='một con sóng', up='mảnh trên', down='mảnh dưới', bell='quả chuông', zoom='bậc 6 đến 10, cao gấp mười', heads='số mặt ngửa', ways='số cách trong 1024', five='252 trong 1024', step='số bậc n', true='1,6449', sums='tổng riêng khi không có cầu trượt', two='hai mốc',
+               time='thời gian, giờ', speed='vận tốc, km/h', q='diện tích = quãng đường = ?',
+               titles=['Cây nến bọc giấy với nhát cắt chếch, và tờ giấy mở ra có mép là một con sóng. Con sóng cắt hình chữ nhật thành hai mảnh bằng nhau',
                        'Mười một cột cho 0 đến 10 mặt ngửa: 1, 10, 45, 120, 210, 252 rồi giảm lại, với quả chuông phía trên',
-                       'Với các bậc 1 đến 10 có vạch đứng giữa hai mốc và dấu chấm cho tổng riêng. Các vạch thu nhỏ về 1,6449',
+                       'Với các bậc 1 đến 10 có vạch đứng giữa hai mốc và dấu chấm cho tổng riêng. Các vạch thu nhỏ về 1,6449. Một khung vẽ năm vạch cuối cao gấp mười lần',
                        'Bảy điểm ghi vận tốc của đoàn tàu trong giờ đầu tiên, không có đường cong nào ở giữa']),
 }
 
@@ -47,13 +47,16 @@ def candle(t, num):
     s.arrow(205, 180, 250, 180, INK, 2)
     x0, w = 285, 2.2 * pi * u
     X = lambda i, k=0: x0 + w * (i / 60 + k)
-    y = lambda i: 130 + r * cos(2 * pi * i / 60)
+    y = lambda i: 130 - r * sin(2 * pi * i / 60)
     pts = [(X(i), y(i)) for i in range(61)]
     s.poly([(x0, low), *pts, (x0 + w, low)], SAND, INK, 2)
     s.poly([*pts, (x0 + w, 130 + r), (x0, 130 + r)], BLUE, opacity=.35)
+    s.poly([*pts, (x0 + w, 130 - r), (x0, 130 - r)], ORANGE, opacity=.2)
     s.rect(x0, 130 - r, w, 2 * r, 'none', GREY, 1.5)
     s.curve(pts, ORANGE, 3)
-    s.text(x0 + w / 2, 140, t['half'], INK, bold=True)
+    s.dot(x0 + w / 2, 130, INK, 5)
+    s.text(x0 + w * .75, 112, t['up'], INK, bold=True)
+    s.text(x0 + w * .25, 158, t['down'], INK, bold=True)
     s.text(x0 + w / 2, 72, t['wave'], ORANGE, bold=True)
     s.size(x0, low + 14, x0 + w, low + 14)
     s.text(x0 + w / 2, low + 36, t['rim'], INK)
@@ -69,6 +72,7 @@ def coins(t, num):
     for k in range(11):
         s.rect(X(k) - 19, Y(comb(10, k)), 38, 270 - Y(comb(10, k)), ORANGE if k == 5 else BLUE, INK, 1.2, opacity=.5)
     s.curve([(X(i / 10), Y(1024 * exp(-(i / 10 - 5) ** 2 / 5) / (5 * pi) ** .5)) for i in range(-5, 106)], INK, 2)
+    s.text(X(3), Y(158), t['bell'], INK, 'end', bold=True)
     s.text(X(6.1), Y(229), t['five'], ORANGE, 'start', bold=True)
     return s
 
@@ -81,8 +85,15 @@ def caught(t, num):
     s.text(X(10.6) + 6, Y(pi ** 2 / 6) + 5, t['true'], INK, 'start', size=14, bold=True)
     for n in range(1, 11):
         a, b = marks(n)
-        s.line(X(n), Y(a), X(n), Y(b), ORANGE, 7)
+        s.line(X(n), Y(a), X(n), Y(b), ORANGE, 6)
         s.dot(X(n), Y(total(n)), BLUE, 5)
+    s.rect(X(5.55), 36, 270, 74, 'white', GREY, 1.3, r=4)
+    s.text(X(5.55) + 135, 28, t['zoom'], INK, size=14)
+    Z = lambda v: 75 - (v - pi ** 2 / 6) * 2050
+    s.line(X(5.55), 75, X(5.55) + 270, 75, INK, 1.3, '6 5')
+    for n in range(6, 11):
+        a, b = marks(n)
+        s.line(X(n), Z(a), X(n), Z(b), ORANGE, 6)
     s.text(X(2.3), Y(1.86), t['two'], ORANGE, 'start', bold=True)
     s.text(X(3.2), Y(1.22), t['sums'], BLUE, 'start', bold=True)
     return s

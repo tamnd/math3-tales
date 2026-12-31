@@ -28,6 +28,8 @@ if __name__ == '__main__':
     assert isclose(area(lambda t: sin(t) ** 2, 0, pi), pi / 2, rel_tol=1e-6) and round(pi / 2, 3) == 1.571
     assert isclose(sin(.7) ** 2, .5 - .5 * cos(1.4))
     # the coins
+    assert 10 * 9 * 8 * 7 * 6 == 30240 == 252 * 120
+    assert isclose(sqrt(4 * pi * 7) / (2 * pi * 7), 1 / sqrt(7 * pi))
     assert comb(10, 5) == factorial(10) // factorial(5) ** 2 == 252 and 2 ** 10 == 1024
     assert round(share(5), 3) == .246 and round(1 / sqrt(5 * pi), 3) == .252 and round(60 * share(5)) == 15
     assert [round(1 / (5 * (h / 60) ** 2), 2) for h in (13, 15, 17)] == [4.26, 3.2, 2.49]
