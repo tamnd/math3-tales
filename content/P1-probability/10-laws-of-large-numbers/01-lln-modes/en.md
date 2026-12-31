@@ -15,7 +15,7 @@ The anchorage, said the card, is one mile long, and one flash comes every minute
 
 ![Figure 1. The ferry lies at anchor somewhere in the mile. A flash finds it only if it lies in the piece that is lit.](figs/01-en.svg)
 
-"Then it goes out," said Oliver. "Slowly." Alice was not sure, and Arthur wished to know what "it goes out" meant. This seemed a small question. It lasted until the morning.
+"Then it goes out," said Oliver. "Slowly." Alice was not sure, and Arthur wished to know what "it goes out" meant. The question lasted until the morning.
 
 ## The night in rounds
 
@@ -62,7 +62,7 @@ One ferry is not enough to judge a chance. So Alice drew sixteen of them on squa
 
 Oliver laid his finger on the row of one ferry and went to the right. In each round there was a yellow square, because the pieces of a round fill the whole mile, so one of them must hold the ferry. The next round fills it again, and there is always a next round. In Oliver's sense the lamp does not go out, and this is true for each place where the anchor can lie.
 
-What Oliver asked has a name. Write $X_n=1$ if minute $n$ is light for the ferry and $X_n=0$ if it is dark. One place of the anchor gives one whole row $X_1,X_2,X_3,\dots$ of numbers. If the chance is $1$ to get a row that settles down to its limit, one says that the $X_n$ **converge almost surely** to this limit. A row of zeros and ones settles down to $0$ only if after some moment nothing but zeros comes. Here no row does this, so the chance is $0$ instead of $1$.
+What Oliver asked has a name. Write $X_n=1$ if minute $n$ is light for the ferry and $X_n=0$ if it is dark. One place of the anchor gives one whole row $X_1,X_2,X_3,\dots$ of numbers. The $X_n$ **converge almost surely** to a limit if the rows that settle down to this limit have together the chance $1$. A row of zeros and ones settles down to $0$ only if after some moment nothing but zeros comes. Here no row does this, so for the limit $0$ the chance is $0$, and it should be $1$.
 
 ## Alice reads down a column
 
@@ -72,11 +72,11 @@ Tell her how small a chance you call small, and she can say from which round on 
 
 ![Figure 4. The chance of light in each of the first 62 minutes. Each round makes it half as large. In Alice's sense the lamp goes out.](figs/04-en.svg)
 
-This too has a name. The $X_n$ **converge in probability** to a limit if, for each distance that one fixes, the chance that $X_n$ is farther than this distance from the limit goes to $0$. With light and dark the only possible distance is $1$, so here it is the chance of light, and this goes to $0$.
+This too has a name. First fix a distance. Then ask in each minute $n$ for the chance that $X_n$ is farther than this from the limit. If this chance goes to $0$, whatever distance was fixed, the $X_n$ **converge in probability** to the limit. A light minute is $1$ away from "dark" and a dark minute is $0$ away. So here one asks for the chance of light, and this goes to $0$.
 
-So Oliver said no, Alice said yes, and both had read the same sheet of paper. How can that be? In a late minute only a few ferries have light, but in the next minute it is the turn of others, and in the course of a round it is the turn of all. Few at each time does not mean the same few each time.
+So Oliver said no, Alice said yes, and both had read the same sheet of paper. How can that be? In a late minute only a few ferries have light, but in the next minute it is the turn of others, and in the course of a round it is the turn of all.
 
-The other way round there is no such trouble. Suppose that almost every row settles down to $0$. Take a late minute $n$ and gather all the ferries that will still see light in it or after it. As $n$ grows, some of them drop out and nobody joins, and in the end nobody is left, except perhaps ferries whose places have together the chance $0$. So the chance of this group goes to $0$, by the rule for shrinking events of tale 1.5. The ferries with light in minute $n$ itself are a part of this group. If Oliver is content, then Alice is too.
+The other way round there is no such trouble. Suppose that almost every row settles down to $0$. Take a late minute $n$ and gather all the ferries that will still see light in it or after it. As $n$ grows, some of them drop out and nobody joins, and in the end nobody is left, except perhaps ferries whose places have together the chance $0$. So the chance of this group goes to $0$. This is the rule for shrinking events of tale 1.5: when a group only loses members, its chance goes to the chance of those who never leave. The ferries with light in minute $n$ itself are a part of this group. If Oliver is content, then Alice is too.
 
 ## A lamp that pleases Oliver
 
@@ -88,11 +88,11 @@ From minute 2 on we have $\frac1{n\cdot n}<\frac1{(n-1)\cdot n}=\frac1{n-1}-\fra
 
 Now think of the mean number of flashes that a ferry sees. It is the sum of the chances, as in Chapter 4, so it is at most $2$. If one ferry in a hundred saw flashes without end, then these ferries alone would pull the mean above $2$, and above any other number. The same holds for one in a million. So the ferries with flashes without end have together the chance $0$. For almost every place there is a last flash.
 
-That is a useful test. **If the chances to be off by more than a fixed distance have a finite sum, for each distance, then the numbers converge almost surely.** It is the first lemma of Borel and Cantelli from tale 2.5. The first lamp fails the test, because each of its rounds adds $1$ and there is no last round.
+This gives a test. **If the chances to be off by more than a fixed distance have a finite sum, for each distance, then the numbers converge almost surely.** It is the first lemma of Borel and Cantelli from tale 2.5. The test works in one direction only. A finite sum promises an end. An infinite sum promises nothing: the first lamp has one and never goes out, but question 1 below has a lamp with an infinite sum that does go out.
 
 ## Arthur looks at the list
 
-Arthur had not looked out of the window at all. He kept a list of chances. For minute 408 it says: dark $255/256$, light $1/256$. The list of a lamp that is out says: dark $1$, light $0$. The two lists come nearer and nearer to each other, and that was good enough for Arthur.
+Arthur had noted each light, but he did not want to know which ferry had it. He kept a list of chances. For minute 408 it says: dark $255/256$, light $1/256$. The list of a lamp that is out says: dark $1$, light $0$. The two lists come nearer and nearer to each other, and that was good enough for Arthur.
 
 His way asks for very little, and he showed this himself. He laid his coin on the glass table of the cabin. From above he saw heads. Oliver lay on the floor, looked up through the glass and saw tails.
 
@@ -103,13 +103,13 @@ His way asks for very little, and he showed this himself. He laid his coin on th
 | What Arthur sees from above | 1/2 | 1/2 |
 | What Oliver sees from below | 1/2 | 1/2 |
 
-They threw it all through the second hour. The lists agreed perfectly, and Arthur and Oliver did not agree once. Two numbers can have the same list and still be far apart each time. Alice and Oliver had to ask about one ferry on one night. Arthur can compare lists of things that happen in different towns.
+They threw it all through the second hour. The lists agreed perfectly, and Arthur and Oliver did not agree once. Two numbers can have the same list and still be far apart each time. Oliver and Alice have to know both numbers for the same ferry on the same night, or they cannot say how far apart they are. Arthur can compare lists of things that happen in different towns.
 
 For numbers of any size the list becomes the distribution function of Chapter 3: $F(x)$ is the chance to get at most $x$. The $X_n$ **converge in distribution** to $X$ if the values $F_n(x)$ go to $F(x)$ at each place $x$ where $F$ has no jump.
 
-Why is a jump excused? The clock in the cabin was one minute late on the first night, half a minute on the second, a third of a minute on the third, and $\frac1n$ of a minute on night $n$. It will be right in the end, and everybody would say that its lateness goes to $0$. But ask at $x=0$ for the chance to be late by at most $0$. It is $0$ on each night, because the clock is always a little late, and it is $1$ for a perfect clock. At the jump the two functions never meet. At any other place they do. At $x=0.1$ for example they agree from night 10 on.
+Why is a jump excused? The clock in the cabin was $\frac1n$ of a minute late on night $n$, so its lateness goes to $0$. But what is the chance to be late by at most $0$? It is $0$ on each night, because the clock is always a little late, and it is $1$ for a perfect clock. At $x=0$ the values never come near. At any other place they do: at $x=0.1$ they agree from night 10 on.
 
-![Figure 7. The clock on nights 1, 2 and 5, and the perfect clock. Each step moves to the left. Only at 0 itself, where the perfect clock jumps, the values do not come near.](figs/07-en.svg)
+![Figure 7. The clock on nights 1, 2 and 5, and the perfect clock. Each line jumps from height 0 to height 1 and stays there, so the lines lie on each other at the top. At 0 the filled circle is the value of the perfect clock, and the open circle is the height that it leaves.](figs/07-en.svg)
 
 ## The road so far
 
@@ -126,8 +126,8 @@ The last arrow of the map needs a reason. If $X_n$ is nearly always close to $X$
 | And counts all the boats that the lamplight still sees.
 | Arthur looks neither at boat nor at lamp:
 | He reads lists of chances, safe out of the damp.
-| If Oliver's right, then so Alice must be,
-| And Arthur's list follows, and that makes it three.
+| If Oliver's right, so must Alice then be,
+| And if she is right, Arthur's lists will agree.
 | But the road does not always lead back, if you try:
 | One lamp and one coin on a table say why.
 :::
@@ -148,9 +148,9 @@ At twelve minutes to four, in minute 408, the cabin was golden for one moment. O
 >
 > **A test:** if $\displaystyle\sum_{n=1}^\infty\mathbb P\bigl(|X_n-X|>\varepsilon\bigr)<\infty$ for each $\varepsilon>0$, then $X_n\to X$ almost surely.
 
-How to read the signs: $X_n\to X$ says that the numbers $X_n$ come as near to $X$ as one likes and stay there. $\mathbb P(\dots)$ is the chance of what stands in the brackets. The Greek letter $\varepsilon$, epsilon, is the distance that one fixes first. $|X_n-X|$ is the distance between the two numbers. $F_n$ and $F$ are the distribution functions of $X_n$ and $X$. A sum that is $<\infty$ stays below some fixed number, however many terms one adds.
+How to read the signs: "on one probability space" says that one act of chance, here the place of the anchor, fixes all the numbers at once. $X_n\to X$ says that the numbers $X_n$ come as near to $X$ as one likes and stay there. $\mathbb P(\dots)$ is the chance of what stands in the brackets. The Greek letter $\varepsilon$, epsilon, is the distance that one fixes first. $|X_n-X|$ is the distance between the two numbers. $F_n$ and $F$ are the distribution functions of $X_n$ and $X$. A sum that is $<\infty$ stays below some fixed number, however many terms one adds.
 
-For the third way the $X_n$ need not live on one space, because only their lists are compared. If the limit is one fixed number, as "dark" was here, then the third way says as much as the second.
+For the third way the $X_n$ need not live on one space, because only their lists are compared. If the limit is one fixed number, as "dark" was here, then the third way says as much as the second: the list of $X_n$ alone already tells the chance to be far from this number.
 
 ## Alice's notebook
 
