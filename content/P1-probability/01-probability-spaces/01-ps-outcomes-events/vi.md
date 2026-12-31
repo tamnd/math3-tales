@@ -1,309 +1,164 @@
 ---
 title: Tờ khai ở trạm hải quan
+form: 2
+quote: "Voi được phép qua. Điều bất ngờ phải khai trước."
+by: "Tấm bảng treo trên quầy hải quan"
 ---
 
-::: riddle
-| Chưa bằng "có", đã hơn "không",
-| tôi treo năm chốn, ai trông cũng tường.
-| Ai dùng tôi đúng lẽ thường
-| biết mình chưa biết, khiêm nhường ghi ra.
+Ông hải quan của thị trấn sương mù sẵn lòng cho một con voi đi qua, miễn là con voi có tên trong tờ khai. Đã có hai con đi qua như thế, con nào cũng rất trật tự. Thứ duy nhất ông không cho qua là điều bất ngờ, vì suốt bao nhiêu năm đứng quầy, ông chưa thấy ai điền nổi tờ khai cho nó.
 
-*Chương 1. Bạn chắc đến đâu?*
+Cô bé Alice và cậu Oliver đứng trước quầy với ba chiếc va li. Ngoài cửa sổ chỉ có sương. Trên tường treo bảng giờ tàu: "Tàu đến lúc 4 giờ 10, có lẽ." Ngay sau hai chữ cuối có ghi một con số nhỏ. Ở thị trấn này người ta ghi một con số bên cạnh mỗi điều còn ngờ, giống như nơi khác ghi giá bên cạnh miếng pho mát. Không ai ở đây phật lòng vì một chút nghi ngờ. Nhưng ai nói chắc như đinh đóng cột mà không nêu được lý do thì được mời ra ngoài đứng đợi.
+
+Trong túi Oliver, ông hải quan tìm thấy hai con xúc xắc, một con đỏ, một con trắng. Ông gieo thử con đỏ lên mặt quầy, nhìn nó dừng lại, rồi cau mày. Ông đưa cho Oliver một tờ khai. Dòng đầu tiên hỏi: *Gieo vật này thì có thể xảy ra những gì?* Oliver nghĩ rất lâu. Cuối cùng cậu viết *Một điều gì đó*, ký tên và xách va li lên.
+
+Rồi cậu lại phải đặt va li xuống. Tờ khai này không dễ như cậu tưởng.
+
+## Một danh sách không bỏ sót gì
+
+Ông hải quan chỉ có một phép kiểm tra cho mọi danh sách. Gieo xúc xắc và chờ cho nó nằm yên. Một người đọc to từng dòng, dòng nào đúng thì dòng ấy giơ tay. Phải có một cánh tay giơ lên, và chỉ một mà thôi. Oliver phải viết đến lần thứ tư.
+
+| Oliver khai cho con xúc xắc đỏ | Ông hải quan nhận xét |
+|---|---|
+| Một điều gì đó | Lần nào cũng có đúng cánh tay ấy giơ lên. Danh sách hợp lệ, nhưng chẳng trả lời được câu hỏi nào |
+| 1, 2, 3, 4, 5 | Xúc xắc ra mặt 6, không cánh tay nào giơ lên |
+| 1, 2, 3, 4, 5, 6, một số chẵn | Xúc xắc ra mặt 6, hai cánh tay cùng giơ lên |
+| 1, 2, 3, 4, 5, 6 | Lần nào cũng đúng một cánh tay. Đóng dấu |
+
+Ở danh sách thứ hai, Oliver không hề có ý khai gian. Chẳng qua cậu ít khi gieo được mặt 6 nên quên mất.
+
+![Hình 1. Xúc xắc ra mặt 6. Trong một danh sách tốt, đúng một dòng giơ tay.](figs/01-vi.svg)
+
+Mỗi lần gieo như thế gọi là một **phép thử**, dù chẳng ai phải mặc áo choàng trắng. Mỗi dòng của một danh sách tốt là một **kết quả**. Còn cả danh sách, trên đó mỗi lần gieo có đúng một dòng thành sự thật, gọi là **không gian mẫu**.
+
+## Mười một dòng và một vụ cá cược
+
+Tiếp theo, ông hải quan cần một tờ khai cho cả hai con xúc xắc gieo cùng lúc. Oliver đã rút được kinh nghiệm. Cậu quyết định ghi tổng số chấm, vì khi gieo hai con xúc xắc ai chẳng nhìn vào tổng. Tổng nhỏ nhất là $2$, lớn nhất là $12$, vậy danh sách có mười một dòng, và mỗi lần gieo có đúng một dòng đúng. Tờ khai được đóng dấu.
+
+Cạnh mỗi dòng còn một ô trống để điền số. Ở thị trấn này, tất cả những gì có thể xảy ra gộp lại nặng đúng $1$, và mỗi dòng được chia một phần. Phần đó cho biết dòng ấy dễ xảy ra đến đâu, và tên của nó là **xác suất**. Oliver có mười một dòng. Cậu chia thật đều và ghi $\tfrac1{11}$ vào từng ô.
+
+Ông hải quan nhìn các con số rồi rủ cậu cá một ván. Hai người sẽ gieo cả hai con xúc xắc cho đến khi ra tổng $2$ hoặc tổng $7$. Ra $2$ thì ông rửa hết tách trà của trạm hải quan, ra $7$ thì Oliver rửa. Theo đúng những con số Oliver vừa ghi, không ván cá nào công bằng hơn.
+
+Oliver đã rửa mười bốn cái tách. Dĩ nhiên thua một ván thì chưa chứng tỏ được gì, vì ván cá công bằng đến mấy cũng phải có một người đứng bên chậu nước. Nhưng Alice đứng lau tách bên cạnh, và trong lúc lau, cô nghĩ về màu của hai con xúc xắc.
+
+Muốn có tổng $2$, con đỏ phải ra $1$ và con trắng cũng phải ra $1$. Không còn cách nào khác. Muốn có tổng $3$ thì có hai cách: đỏ $1$ trắng $2$, hoặc đỏ $2$ trắng $1$. Nhìn lên mặt bàn, đó là hai cảnh khác nhau, chỉ riêng cái tổng là không phân biệt được. Khi cộng hai số lại, Oliver đã đánh rơi một điều mà không hay biết.
+
+![Hình 2. Tổng 2 chỉ có một cách. Tổng 3 có hai cách.](figs/02-vi.svg)
+
+## Tấm bản đồ ba mươi sáu ô
+
+Alice bèn lấy một tờ khai mới và vẽ lên đó một tấm bản đồ. Mỗi hàng ứng với một số của con đỏ, mỗi cột ứng với một số của con trắng. Mỗi ô là một cách nằm của hai con xúc xắc, và cô viết nó thành một cặp số, số của con đỏ đứng trước. Ô $(1,2)$ và ô $(2,1)$ chạm nhau ở góc, nhưng là hai ô khác nhau. Có tất cả $6\cdot6=36$ ô.
+
+Mỗi ô nặng bao nhiêu? Chỗ này phải nêu được lý do. Một con xúc xắc cân đối thì không thiên vị mặt nào, và con đỏ không hề biết con trắng đang ra số mấy. Vì thế không ô nào có cớ để đòi nặng hơn ô khác, mỗi ô được $\tfrac1{36}$. Đây là một giả định về hai con xúc xắc, nên Alice ghi nó thật rõ ở cuối tờ khai: *cả hai con đều cân đối, không con nào nghe ngóng con nào.* Với hai con xúc xắc khác, bản đồ vẫn thế, chỉ các phần nặng là khác.
+
+![Hình 3. Bản đồ của hai con xúc xắc. Con số nhỏ trong mỗi ô là tổng. Các ô có tổng 7 nằm trên một đường chéo.](figs/03-vi.svg)
+
+Giờ thì thấy ngay ai phải rửa tách. Trên đường chéo của tổng $7$ có sáu ô: $(1,6)$, $(2,5)$, $(3,4)$, $(4,3)$, $(5,2)$ và $(6,1)$. Tổng $2$ chỉ có một ô nằm trơ trọi trong góc. Có bảy ô làm ván cá kết thúc, và sáu ô trong số đó bắt Oliver ra chậu nước.
+
+![Hình 4. Số ô của từng tổng. Cộng lại được 36.](figs/04-vi.svg)
+
+Vậy danh sách của Oliver có sai không? Lần gieo nào cũng có đúng một cánh tay giơ lên, nên con dấu vẫn giữ nguyên. Chỗ sai là các phần nặng. Cạnh số $2$ phải ghi $\tfrac1{36}$, cạnh số $3$ ghi $\tfrac2{36}$, cứ thế theo số ô trong hình 4, thì mười một dòng của cậu sẽ tả đúng hai con xúc xắc ấy. Có điều một danh sách ngắn hay quên. Thử hỏi danh sách của Oliver xem con đỏ dễ ra mặt 6 đến đâu, nó sẽ ngước nhìn trần nhà, vì màu sắc đã bị bỏ đi ngay từ đầu. Cho nên chọn danh sách nào cũng là một phần của việc suy nghĩ: danh sách phải đủ chi tiết cho những câu hỏi sẽ đến. Và ai muốn chia đều thì cũng phải nêu được lý do.
+
+Trong lúc chờ tách khô, Alice treo một tờ giấy lên trên quầy:
+
+::: {.verse}
+**Cách điền tờ khai**
+
+| Việc gì có thể xảy ra,
+| Bỏ rơi một việc, thế là sai ngay.
+| Gieo xong, xúc xắc nằm đây,
+| Một dòng duy nhất giơ tay trả lời.
+| Chia đều? Khoan đã, bạn ơi:
+| Nêu ra lý lẽ rồi ngồi mà chia.
 :::
 
-::: sofar
-**Chuyện đã qua.** Đàn thú đã vào thung lũng lặng gió cuối cùng, và từ trên vành núi Oliver và Alice nghe thấy một tiếng cồng, vọng lên từ tít dưới đồng bằng. Dân chăn thú chẳng lạ gì tiếng cồng ấy. Tối nào nó cũng điểm lúc chín giờ, dành cho một con cọp chưa ai từng thấy. Thế là hai anh em xuống biển, lên chuyến tàu gần nhất. Hôm nay là thứ Hai cuối cùng của tháng Sáu, và họ sắp đến kinh đô Vương quốc May Rủi. Có lẽ vậy.
-:::
+## Được phép hỏi những gì
 
-Oliver mang theo một con cá trích hun khói cho con cọp.
+Trang thứ hai của tờ khai dành cho các câu hỏi, và ông hải quan sưu tầm chúng rất kỹ. Câu nào được ghi vào trang này thì phải đúng hẳn hoặc sai hẳn ngay khi hai con xúc xắc nằm yên, chẳng hạn "Tổng bằng bảy".
 
-Cậu gói nó trong ba lớp giấy báo, nhét xuống tận đáy va li, và tin rằng không ai ngửi thấy. Con mèo thì từ trưa đến giờ chưa rời cái va li nửa bước.
+Bạn hãy cầm bút màu, đem một câu như thế đi dọc tấm bản đồ, tới ô nào câu ấy đúng thì tô ô ấy. Tô xong, những ô có màu biết hết mọi điều câu nói kia biết. Bạn có thể bỏ câu nói đi và giữ lại các ô. Một tập hợp kết quả như vậy là một **biến cố**. Biến cố xảy ra khi kết quả của lần gieo là một ô nằm trong nó. Biến cố nặng bằng tổng các phần nặng của những ô trong nó.
 
-"Mình đang ở đâu vậy bác?" cậu hỏi.
+| Câu nói | Các ô của nó | Số ô | Xác suất |
+|---|---|---:|---:|
+| Tổng bằng 7 | Đường chéo | 6 | 6/36 |
+| Con đỏ ra mặt 6 | Hàng dưới cùng | 6 | 6/36 |
+| Không con nào ra quá 3 | Một hình vuông 3 nhân 3 | 9 | 9/36 |
+| Tổng ít nhất là 2 | Cả tấm bản đồ | 36 | 1 |
+| Tổng bằng 1 | Không có ô nào | 0 | 0 |
 
-"Trong cảng," thuyền trưởng nói, "tám phần mười."
+Hai câu cuối cũng hợp lệ. Cả tấm bản đồ thì lần gieo nào cũng xảy ra, đó là **biến cố chắc chắn**. Biến cố không có ô nào thì không bao giờ xảy ra, đó là **biến cố không thể**.
 
-Chẳng thấy cảng đâu. Mũi tàu cũng chẳng thấy nốt. Sương xuống từ lúc sáu giờ, và nó lấy đi biển trước, rồi đến cột buồm, rồi đến thuyền trưởng từ thắt lưng trở xuống.
+Ở đây mọi ô nặng như nhau nên chỉ cần đếm ô rồi chia cho $36$. Trên một tấm bản đồ có ô nặng ô nhẹ thì đếm chẳng ích gì, phải cộng chính các phần nặng lại.
 
-"Thế còn hai phần kia ạ?" Alice hỏi.
+Vậy xác suất $\tfrac6{36}$ nói gì về những lần gieo thật? Gieo hai con xúc xắc thật nhiều lần thì tổng bảy ra trong chừng một phần sáu số lần, tức là khoảng $1000$ lần trong $6000$ lần gieo. Vì sao gieo lâu thì tỉ lệ bám sát xác suất là chuyện của Chương 10, từ giờ đến đó ta tạm tin. Còn gieo ít thì chẳng có gì được hứa trước. Sáu lần gieo tới có thể không lần nào ra bảy, cũng có thể ra tới ba lần.
 
-"Nếu rơi vào hai phần kia," thuyền trưởng nói và chỉ tẩu thuốc về phía một cái gì to và tối, "thì đằng ấy không phải là trạm hải quan."
+Còn một điều phải nói cho rõ. Câu "Tổng bằng hai" chỉ có một ô, nên Oliver định ghi rằng kết quả và biến cố là một. Nhưng ô $(1,1)$ là một cách nằm của hai con xúc xắc, còn biến cố là cái tập hợp chứa ô ấy và không chứa ô nào khác, cũng như cái hộp đựng một quả trứng đâu phải là quả trứng.
 
-Con tàu chạm khẽ vào thứ gì đó.
+## Và, hoặc, không
 
-"Chín phần," thuyền trưởng nói.
+Ở một thị trấn hay ngờ, người ta thích ghép các câu hỏi với nhau, và chỉ cần ba từ nhỏ là ghép được hết. Alice tô "tổng bằng bảy" màu xanh và "con đỏ ra mặt 6" màu cam, cả hai trên cùng một tấm bản đồ.
 
-Euclid đứng dậy khỏi cái va li, đi dọc lan can rồi bước hẳn ra ngoài sương. Mọi người lắng tai nghe. Không có tiếng rơi tõm nào.
+![Hình 5. Hai biến cố trên một tấm bản đồ. Ô (6,1) thuộc về cả hai.](figs/05-vi.svg)
 
-"Mười," thuyền trưởng nói, và cho hạ cầu ván.
+Từ *và* đòi những ô có đủ hai màu. Chỉ có ô $(6,1)$, nên xác suất là $\tfrac1{36}$.
 
-![Hình 1. Con tàu trong sương. Con mèo đã biết ở đó có gì.](figs/1-ship.svg)
+Từ *hoặc* đòi những ô có ít nhất một màu. Trên tờ khai này, "hoặc" luôn gồm cả trường hợp xảy ra cả hai. Oliver lấy $6+6$ và ghi $12$. Alice chỉ tay đếm từng ô và được $11$. Ô $(6,1)$ vừa nằm trên hàng dưới cùng vừa nằm trên đường chéo, và Oliver đã đếm nó hai lần. Vậy thì cứ cộng, rồi bớt đi một lần phần chung: $6+6-1=11$.
 
-Trên bến có một tấm bảng. *Tàu cập bến lúc 4 giờ 10, có lẽ thế,* bảng viết bằng sơn trắng, và bên cạnh có người ghi thêm bằng phấn: *0,7.* Một người đàn ông tay áo ướt sũng đang lau số 7 đi.
+Từ *không* đòi phần còn lại của bản đồ. Tổng khác bảy ở $36-6=30$ ô.
 
-"Bảy giờ hai mươi rồi mà bác," Oliver nói.
+![Hình 6. "Và" là phần chung, "hoặc" là mọi ô có màu, "không" là phần còn lại. Hai biến cố không có ô chung thì cứ việc cộng.](figs/06-vi.svg)
 
-"Thì thế tôi mới lau," người ấy nói. "Mai nó sẽ kém bảy phần mười một chút. Ở đây chúng tôi chính xác lắm."
+Có khi hai biến cố chẳng có ô nào chung. Một lần gieo không thể vừa ra tổng $7$ vừa ra tổng $4$. Hai biến cố như vậy gọi là **xung khắc**. Chỉ khi hai biến cố xung khắc, ta mới được cộng ngay mà khỏi nhìn lại: "bảy hoặc bốn" có $6+3=9$ ô. Cũng có khi một biến cố nằm gọn trong biến cố khác. Hễ tổng bằng mười hai thì con đỏ phải ra mặt 6, nên ô của câu trước cũng là ô của câu sau. Biến cố lớn có đủ mọi ô của biến cố nhỏ và thêm vài ô nữa, mà không ô nào nặng dưới $0$. Vì thế biến cố nhỏ không bao giờ có xác suất lớn hơn: ở đây là $\tfrac1{36}$ so với $\tfrac6{36}$.
 
-## Một chuyện gì đó
+## Con đường đã đi
 
-Trạm hải quan chỉ có một gian phòng dài, một ngọn đèn vàng, một cái quầy và ba băng ghế. Trên băng ghế thứ ba có một ông khách ngồi, mũ đặt trên đầu gối. Trông ông như đã ngồi đó khá lâu.
+![Hình 7. Từ một điều chưa ai biết đến một con số ghi bên cạnh.](figs/07-vi.svg)
 
-Sau quầy là cô nhân viên hải quan. Cô mặc đồng phục xám, trên vành tai gài một cây bút chì đỏ.
+Tờ khai nhận con dấu cuối cùng. Ông hải quan thổi cho mực khô, trông gần như vui vẻ. Ở cửa, người khuân hành lý của khách sạn đã đến để xách va li. Ông cầm trong tay một đồng xu. Ông giải thích: lệ của khách sạn là tung đồng xu, bao giờ ra mặt ngửa mới xách. Ông hải quan thở dài và đẩy một tờ khai trống qua quầy.
 
-Oliver đưa hộ chiếu cho cô.
-
-"Cảm ơn," cô nói rồi trả lại. "Em là ai thì đó là việc của em. Việc của tôi là chuyện gì có thể xảy ra với em."
-
-Cô đặt lên quầy một tờ khai. Trên cùng là một câu hỏi, bên dưới là hai cột, cột trái rộng, cột phải hẹp.
-
-> **Ở đây chuyện gì có thể xảy ra với bạn, và bạn chắc đến đâu về mỗi chuyện?**
-
-"Khách sạn ở trên đồi," cô nói. "Không có dấu của tôi thì họ không nhận khách. Hồi trước họ từng cho một ông vào mà ông ấy không hề nghĩ là trời có thể mưa. Ông ấy phàn nàn suốt một tuần."
-
-Oliver cầm bút. Cậu đang đói, và muốn năm phút nữa đã ở trên đồi. Cậu viết vào cột trái: *Một chuyện gì đó.*
-
-Cô hải quan đọc rất kỹ.
-
-"Đúng," cô nói. "Mà cũng chẳng dùng được vào việc gì."
-
-Oliver lấy tờ khác và nghĩ lâu hơn. *Trời mưa. Mình gặp con cọp. Mình đói. Mình mất mũ. Không có chuyện gì xảy ra.*
-
-Cây bút chì đỏ rời khỏi vành tai. "Tối mai tôi sẽ đánh một dấu chéo vào dòng đã xảy ra," cô nói. "Giả sử trời mưa và em đói. Dấu chéo của tôi đặt vào đâu?"
-
-"Cả hai dòng ạ," Oliver nói.
-
-"Tôi chỉ có một dấu chéo. Còn nếu trời nắng, em đã ăn no, và mũ vẫn ở trên đầu?"
-
-"Thì không có chuyện gì xảy ra. Đó là dòng cuối."
-
-"Lúc nào cũng có chuyện xảy ra," cô nói và ghi điều ấy ra lề bằng bút đỏ. "Tôi cần một danh sách mà đúng một dòng trở thành sự thật. Không phải hai, cũng không phải không dòng nào. Là dòng nào thì hôm nay tôi chưa biết được. Nhưng chỉ có *một* dòng, thì hôm nay tôi muốn biết."
-
-## Mở va li của ai?
-
-Lúc này người ta đã phải xếp hàng, vì sương mù vừa đưa thêm một con tàu vào bến. Cô hải quan nhìn ba cái va li trên quầy, rồi nhìn đồng hồ.
-
-"Tôi không mở hết được," cô nói. "Tôi cũng không chọn, vì chọn thì người ta tự ái. Tôi gieo xúc xắc."
-
-Cô lấy trong túi ra hai con xúc xắc, một xám một tím, rồi gỡ trên tường xuống một tờ thông báo nhỏ lồng trong khung.
-
-> *Nếu tổng hai con là bảy, mở va li của người lớn tuổi nhất.*
->
-> *Nếu con tím ra sáu, mở va li của đứa trẻ cao nhất.*
->
-> *Nếu tổng là bảy và hai con ra cùng một số, khám con mèo.*
-
-Người lớn tuổi nhất là giáo sư Abel. Đứa trẻ cao nhất là Oliver. Cậu nghĩ đến con cá trích.
-
-"Có khi nào cô ấy mở cả hai không?" cậu hỏi nhỏ Alice.
-
-"Có, khi ra một và sáu," Alice nói. Cô đã bắt đầu vẽ. "Con tím là sáu. Lúc ấy tổng cũng là bảy."
-
-Cô vẽ một hình vuông có sáu hàng và sáu cột. Mỗi hàng là một số của con xám, mỗi cột là một số của con tím. Vậy mỗi ô nhỏ là một lần gieo, không còn gì bỏ ngỏ.
-
-"Ba mươi sáu ô," cô nói. "Cô hải quan chắc sẽ thích. Đúng một ô trong số này thành sự thật, và em không biết trước là ô nào."
-
-"Bốn với ba thì có khác gì ba với bốn đâu?" Oliver hỏi.
-
-"Khác chứ, vì có một con màu tím," Alice nói.
-
-![Hình 2. Mỗi ô là một lần gieo. Ô xám: tổng bằng bảy. Ô tím: con tím ra sáu. Có một ô thuộc về cả hai.](figs/1-squares.svg)
-
-Oliver đếm rất nhanh. "Tổng bằng bảy có sáu ô. Con tím ra sáu cũng có sáu ô. Vậy trong 36 ô có mười hai ô mà cô ấy sẽ mở một thứ gì đó."
-
-Bạn hãy lấy một tờ giấy và nhìn lại các ô trước khi đọc tiếp. Có bao nhiêu ô khiến ít nhất một trong hai cái va li bị mở?
-
-Alice đặt ngón tay lên ô ở góc, xám một, tím sáu. "Ô này anh đếm hai lần rồi," cô nói. "Một lần cho giáo sư, một lần cho anh. Nhưng cô ấy chỉ gieo ra nó một lần thôi."
-
-"Mười một," Oliver nói.
-
-"Mười một. Và trong hai mươi lăm ô còn lại, cô ấy chẳng mở gì cả."
-
-Cô hải quan đã thôi xếp mấy con dấu. "Em hỏi bằng ngón tay đấy nhỉ," cô bảo Alice.
-
-Alice nhìn xuống tờ giấy. Đúng thật. *Tổng có bằng bảy không?* là một nhúm ô. *Con tím có ra sáu không?* là một nhúm khác. Muốn hỏi chuyện này **hoặc** chuyện kia thì gom ô của cả hai nhúm, không ô nào lấy hai lần. Muốn hỏi chuyện này **và** chuyện kia thì chỉ lấy những ô nằm trong cả hai. Còn **không** là tất cả những ô ở ngoài.
-
-"Một câu hỏi là một nhúm ô," Alice nói.
-
-"Ở nhà này thì đúng thế," cô hải quan nói. "Sau đó tôi gieo, rồi xem ô của tôi có nằm trong nhúm ấy không."
-
-"Thế còn con mèo ạ?" Oliver hỏi.
-
-Alice tìm một ô có tổng bằng bảy mà hai số giống nhau. Cô dò dọc theo cả con dốc những ô có tổng bằng bảy. Rồi cô dò lại lần nữa, vì thương con mèo. Nó đang ngồi trên va li của Oliver, mắt nhắm nghiền.
-
-"Không có ô nào," cô nói. "Đây là một nhúm chẳng có gì bên trong."
-
-"Đó là quy định tốt nhất của chúng tôi," cô hải quan nói. "Chưa từng có ai khiếu nại."
-
-Cô gieo. Con xám ra bốn. Con tím lăn một vòng quanh lọ mực rồi ra ba.
-
-Giáo sư mở va li. Bên trong có một chiếc áo sơ mi sạch, một hộp lưỡi câu và một cái ngăn kéo. Nguyên cả một cái ngăn kéo gỗ đầy những tấm thẻ, mà không có cái bàn nào bao quanh.
-
-"Những gì viết ở đây có thật không ạ?" cô hải quan hỏi, tay cầm một tấm thẻ.
-
-"Trên thẻ thì có," giáo sư nói.
-
-Cô cất tấm thẻ về chỗ, hết sức cẩn thận. Rồi cô nhìn sang cái va li kia và con mèo ngồi bên trên. Con mèo đang hít vào, thật chậm và thật chăm chú.
-
-"Xúc xắc bảo rằng tôi không biết trong đó có gì," cô nói. "Vậy thì tôi không biết. Mời người tiếp theo."
-
-![Hình 3. Bốn câu hỏi về cùng một lần gieo: tổng bằng bảy, con tím ra sáu, ít nhất một trong hai, không điều nào cả. Hình cuối có 25 ô.](figs/1-questions.svg)
-
-## Danh sách cho đêm nay
-
-Cạnh cửa có một tờ cáo thị đóng dấu của hội đồng. Oliver đọc to lên cho cả hàng người cùng nghe.
-
-> *Ngày cuối cùng của tháng Chín, hội đồng sẽ bỏ phiếu về cái cồng. Một thành viên mới của hội đồng cho rằng chẳng có con cọp nào, rằng cái cồng tốn dây thừng và dầu đèn, và rằng một thành phố không thể đi ngủ vì một thứ có khi không tồn tại.*
->
-> *Hội đồng sẽ giữ lại cái cồng nếu có người đã thấy con cọp. Hội đồng cũng sẽ giữ nếu có người nói được một cách thành thật rằng ta có thể chắc đến đâu, và vì sao ta biết thế.*
-
-"Chưa ai thấy nó ạ?" Oliver hỏi. "Chưa bao giờ ạ?"
-
-"Chín giờ cồng điểm," cô hải quan nói. "Lúc ấy chúng tôi đóng cửa, vì đêm là của con cọp. Chẳng ai ngó ra ngoài. Làm thế thì bất lịch sự."
-
-"Nó có nguy hiểm không ạ?"
-
-"Nó chưa làm hại ai bao giờ. Nó già lắm rồi." Cô gọt cây bút chì đỏ. "Sáng ra có một dấu chân. Có hôm trong vườn, có hôm ở quán trà, gác diều, vườn quả hoặc bến phà. Cổng của cả năm nơi đều treo cùng một tấm biển. *Con cọp có lẽ không ở đây.*"
-
-"Cả năm nơi ạ?" Alice hỏi.
-
-"Tất nhiên là cả năm," cô hải quan nói.
-
-Tâm trí Oliver đã ở tận đâu đâu. Cậu thấy mình đứng trước toàn thể hội đồng, bên cạnh là con cọp đang ngồi ăn cá trích. "Cháu sẽ gặp được nó," cậu nói.
-
-Những người đang xếp hàng quay lại. Họ không giận. Họ nhìn cậu như nhìn một người lỡ đi dép trong nhà ra phố.
-
-"Mấy phần mười?" cô hải quan ân cần hỏi.
-
-Oliver há miệng. Trước giờ chưa ai hỏi cậu câu ấy.
-
-"Em cũng muốn biết điều đó," Alice nói. "Không phải là có gặp hay không. Mà là khả năng gặp được nó lớn đến đâu." Cô lấy một tờ khai mới, và không viết gì về mưa hay mũ. Cô viết năm dòng.
-
-![Hình 4. Tờ khai với danh sách cho đêm nay. Cột bên trái đã kín.](figs/1-form.svg)
-
-Cô hải quan dò danh sách bằng đuôi bút chì. "Mỗi sáng một dấu chân," cô nói. "Không bao giờ có hai?"
-
-"Cô vừa bảo là một mà."
-
-"Cũng không bao giờ thiếu?"
-
-"Điều ấy cô cũng bảo rồi ạ."
-
-"Vậy đúng một dòng thành sự thật." Cô hải quan xoay đầu bút lại, rồi lại xoay về như cũ. Chẳng có gì để ghi. "Thế nếu em còn muốn biết trời có mưa không?"
-
-"Thì em cần mười dòng," Alice nói. "Vườn có mưa, vườn không mưa, cứ thế. Mình muốn hỏi kỹ đến đâu thì danh sách phải kỹ đến đấy."
-
-"Tốt," cô hải quan nói. "Tôi ít nói chữ ấy lắm. Chừng ba mươi lần mới có một lần." Cô gõ vào cột hẹp bên phải. Cột ấy trống từ trên xuống dưới. "Còn em chắc đến đâu về mỗi dòng?"
+Có thể xảy ra những gì? Người khuân hành lý viết $1$, nghĩa là ngửa ngay lần tung đầu. Bên dưới ông viết $2$, rồi $3$, rồi $4$. Một lúc sau ông xin thêm giấy. Tờ khai này cần bao nhiêu dòng?
 
 ## Bí mật toán học
 
-Trước khi nói một chuyện dễ xảy ra đến đâu, phải nói được những gì có thể xảy ra. Tập hợp mọi điều có thể xảy ra gọi là **không gian mẫu**, ký hiệu là $\Omega$. Mỗi phần tử của nó là một **kết quả**. Quy tắc duy nhất cho danh sách chính là quy tắc của cô hải quan: khi mọi chuyện đã xong, có đúng một kết quả xảy ra. Với hai con xúc xắc thì
+> **Không gian mẫu** $\Omega$ là tập hợp tất cả các kết quả. Mỗi lần thực hiện phép thử cho đúng một kết quả $\omega\in\Omega$.
+>
+> **Biến cố** $A$ là một tập hợp các kết quả, $A\subseteq\Omega$. Biến cố $A$ xảy ra nếu kết quả $\omega$ nằm trong $A$.
+>
+> **Các từ nhỏ:** "$A$ và $B$" là $A\cap B$, "$A$ hoặc $B$" là $A\cup B$, "không $A$" là biến cố đối $A^{\mathsf c}$. Biến cố không thể là $\varnothing$, biến cố chắc chắn là $\Omega$, và $A,B$ xung khắc nếu $A\cap B=\varnothing$.
+>
+> **Mô hình hữu hạn:** mỗi kết quả $\omega$ có một trọng số $p_\omega\ge0$, tổng các trọng số bằng $1$, và
+>
+> $$\mathbb P(A)=\sum_{\omega\in A}p_\omega .$$
+>
+> Khi các kết quả **đồng khả năng**, tức là có trọng số bằng nhau, thì $\mathbb P(A)=\dfrac{|A|}{|\Omega|}$.
 
-$$\Omega = \{(g, v) : g, v \in \{1, 2, 3, 4, 5, 6\}\}, \qquad |\Omega| = 36.$$
+Cách đọc các ký hiệu: $\Omega$ là chữ Hy Lạp, đọc là ô-mê-ga hoa, còn $\omega$ là ô-mê-ga thường. Dấu $\in$ đọc là "thuộc", dấu $\subseteq$ đọc là "nằm trong". $\mathbb P(A)$ đọc là "xác suất của $A$". Trọng số là tên trong sách của "phần nặng". Dấu $\sum$ bảo ta cộng: ở đây là cộng trọng số $p_\omega$ của mọi kết quả $\omega$ nằm trong $A$. Nếu $A$ là "tổng bằng ba" thì các kết quả của nó là $(1,2)$ và $(2,1)$, và $\mathbb P(A)=\tfrac1{36}+\tfrac1{36}$. Tổng không có số hạng nào thì bằng $0$. Hai vạch trong $|A|$ chỉ số kết quả của $A$. Trong truyện, $\Omega$ là tấm bản đồ $36$ ô, còn một $\omega$ là một ô, chẳng hạn $(6,1)$.
 
-**Biến cố** là một câu hỏi có câu trả lời "có" hoặc "không". Trong toán học, nó là một tập hợp: tập mọi kết quả cho câu trả lời "có". Vậy biến cố $A$ là một tập con của $\Omega$, và $A$ xảy ra khi kết quả nằm trong $A$. Những chữ nối các câu hỏi trở thành những dấu nối các tập hợp.
+## Sổ tay của Alice
 
-| Bằng lời | Bằng ký hiệu | Ở trạm hải quan |
-| --- | --- | --- |
-| A và B | $A \cap B$ | 1 ô |
-| A hoặc B, hoặc cả hai | $A \cup B$ | 11 ô |
-| không A | $A^c$ | 30 ô |
-| không thể xảy ra | $\emptyset$ | khám con mèo |
-| nhất định xảy ra | $\Omega$ | 36 ô |
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Không gian mẫu | Một cánh tay giơ lên, chỉ một | Nói điều gì có thể xảy ra trước khi nói dễ hay khó |
+| Trọng số | Mười một dòng chưa phải mười một phần bằng nhau | Biến một danh sách thành các xác suất |
+| Biến cố | Những ô tô màu thay cho một câu nói | Biến câu hỏi thành thứ đếm được |
+| Và, hoặc, không | Phần chung, mọi ô có màu, phần còn lại | Ghép câu hỏi lớn từ những câu hỏi nhỏ |
+| Xung khắc | Một lần gieo không ra cả bảy lẫn bốn | Biết khi nào được cộng ngay |
 
-Ở đây $A$ là "tổng bằng bảy" và $B$ là "con tím ra sáu". Cô hải quan mở ít nhất một trong hai cái va li ở $6 + 6 - 1 = 11$ ô, vì ô $(1, 6)$ nằm trong cả hai biến cố.
+## Thử nghĩ xem
 
-Đừng lẫn một ô với một nhúm ô. $(1, 6)$ là một kết quả. Còn biến cố "xám ra một và tím ra sáu" là tập $\{(1, 6)\}$, một nhúm chỉ có một ô. Nghe như lời bắt bẻ của một cô hải quan khó tính, nhưng rồi đây các quả cân sẽ được đặt lên những nhúm ô.
+1. Con xúc xắc đỏ của Oliver tróc hết sơn, giờ cả hai con đều trắng. Tổng $3$ có khó ra hơn không?
+2. Hãy tô biến cố "số lớn hơn trong hai số đúng bằng $3$". Cả hai con cùng ra $3$ thì cũng tính. Biến cố ấy có bao nhiêu ô?
+3. Một lá thư có thể đến hôm nay, đến ngày mai hoặc không bao giờ đến. Danh sách này đã tốt chưa? Có được ghi $\tfrac13$ bên cạnh mỗi dòng không?
 
-Danh sách là do ta chọn. Ai chỉ muốn biết tổng thì có thể viết $2, 3, \ldots, 12$. Đúng một trong mười một dòng ấy thành sự thật, nên đó cũng là một danh sách tốt. Có điều, khi ấy không ai hỏi về con tím được nữa.
-
-::: verse
-| Chuyện hay, chuyện dở, chuyện thường,
-| kể ra cho hết mọi đường xảy ra.
-| Cuối ngày soát lại gần xa,
-| đúng một dòng trúng, đừng ba, đừng hai.
-
-*Mấy câu này lồng trong khung, treo sau quầy. Cô hải quan tự viết, và đang đợi có người hỏi.*
+::: {.answers}
+**Lời giải.** 1. Không. Hai con xúc xắc vẫn là hai vật riêng, và con bên trái ra $1$, con bên phải ra $2$ vẫn là một cách nằm khác với con bên trái ra $2$, con bên phải ra $1$. Chỉ mắt ta khó phân biệt hơn mà thôi. Vẫn là $2$ ô trong $36$ ô. 2. Năm ô: $(3,1)$, $(3,2)$, $(3,3)$, $(2,3)$ và $(1,3)$. Hình vuông "không quá $3$" có chín ô, hình vuông "không quá $2$" có bốn ô, và $9-4=5$. 3. Danh sách còn thiếu. Thư cũng có thể đến vào ngày kia. Thêm dòng thứ tư, "muộn hơn", thì danh sách tốt. Số dòng không cho ta lý do nào để chia đều, dù là $\tfrac13$ hay $\tfrac14$.
 :::
 
-## Thử tại nhà: danh sách bữa sáng
+## Ghi chú lịch sử
 
-Buổi tối, bạn hãy viết ra những gì có thể xảy ra trong bữa sáng hôm sau. Đúng một dòng phải thành sự thật. Đưa danh sách cho một người thích bắt bẻ. Người ấy tìm xem có bữa sáng nào phải đánh hai dấu chéo, hoặc không đánh được dấu nào. Sửa danh sách cho đến khi không bắt bẻ được nữa. Thường thì danh sách đầu có mười dòng, còn danh sách cuối chỉ có hai ba dòng ngắn.
+**Cùng sáu cách ghép mà vẫn khác nhau.** Những người chơi ba con xúc xắc ở Ý qua kinh nghiệm lâu năm biết rằng tổng $10$ dễ ra hơn tổng $9$ một chút. Vậy mà mỗi tổng đều ghép được từ sáu bộ ba số, chẳng hạn $9=1+2+6$ và $10=1+3+6$. Có người đem chuyện này hỏi Galileo Galilei, và ông viết một bài ngắn để trả lời. Ông đếm các cách gieo của ba con xúc xắc riêng biệt, tất cả là $216$ cách. Bộ $3,3,3$ chỉ rơi theo một cách, bộ có hai số bằng nhau và một số khác rơi theo ba cách, bộ ba số khác nhau rơi theo sáu cách. Kết quả là tổng $9$ có $25$ cách gieo, còn tổng $10$ có $27$.
 
-::: {.play #suitcase-squares}
-![](figs/play-still.svg)
+*Nguồn: Galileo Galilei, "Sopra le scoperte dei dadi", bản tiếng Anh của E. H. Thorne trong F. N. David, "Games, Gods and Gambling"; văn bản trên trang của Khoa Toán, Đại học York.*
 
-**Những câu hỏi của cô hải quan.** Cô hỏi một câu về con xám và con tím. Hãy chạm vào mọi ô thuộc về câu hỏi ấy rồi báo là đã đủ. Sau đó bạn được ném xúc xắc. *Trên giấy: kẻ 36 ô và đặt một chiếc cúc lên mỗi ô thuộc về câu hỏi. Rồi ném hai con xúc xắc khác màu, xem ô của bạn có cúc hay không.*
-:::
+**Bộ bách khoa và đồng xu.** Năm 1754, bộ Bách khoa toàn thư lớn của Pháp có một mục về trò sấp ngửa do Jean d'Alembert viết. Tung hai lần thì khả năng có ít nhất một lần ngửa là bao nhiêu? Theo ông, mọi tác giả đều đếm bốn trường hợp, trong đó ba trường hợp thắng. Ông hỏi lại xem như thế đã đúng chưa. Ngửa ngay lần đầu thì ván chơi đã xong, nên ông chỉ thấy ba trường hợp: ngửa luôn, sấp rồi ngửa, và hai lần sấp. Ông kết luận: $2$ phần thắng, $1$ phần thua. Ba dòng của ông là một danh sách tốt, nhưng dòng đầu nặng bằng hai dòng kia cộng lại, nên đúng ra phải là $3$ phần thắng, $1$ phần thua.
 
-## Câu đố
-
-1. Với những chiếc mũ, quy định của cô hải quan là: nếu tổng hai con xúc xắc không quá bốn thì xem bên trong mũ. Biến cố này có bao nhiêu ô trong 36 ô? Còn biến cố ngược lại?
-2. Ném ba đồng xu, một nhỏ, một vừa, một to. Danh sách mọi kết quả có bao nhiêu dòng? Bao nhiêu dòng có đúng hai mặt ngửa?
-3. Có người viết danh sách cho ngày mai như sau: "Trời mưa. Hôm ấy là thứ Ba. Không điều nào cả." Ngày nào cô hải quan sẽ phải dùng hai dấu chéo? Hãy sửa lại danh sách.
-
-::: answers
-**1.** Các ô ấy là (1, 1), (1, 2), (2, 1), (1, 3), (3, 1) và (2, 2). Vậy có 6 ô, và biến cố ngược lại có 36 − 6 = 30 ô. **2.** Mỗi đồng xu có hai mặt, nên có 2 · 2 · 2 = 8 dòng. Đúng hai mặt ngửa nghĩa là có một đồng sấp, và đồng ấy có thể là một trong 3 đồng. **3.** Một ngày thứ Ba có mưa. Danh sách tốt có bốn dòng: thứ Ba có mưa, thứ Ba không mưa, ngày khác có mưa, ngày khác không mưa.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Con xúc xắc có thể lăn xuống gầm tủ. Khi ấy cô hải quan gieo lại, và cô không ghi chuyện đó thành dòng thứ 37. Danh sách nào cũng bỏ bớt một thứ gì đó, và bỏ gì là do người viết quyết định. Ta chỉ có thể đòi người ấy nói cho mình biết.
-
-Danh sách cho đêm nay dựa vào lời của cô hải quan: mỗi sáng một dấu chân, không bao giờ hai, không bao giờ thiếu. Nếu lời ấy sai thì danh sách sai, và không phép tính nào nhận ra được.
-
-Và tối nay chưa có ai nói đến một khả năng nào cả. Mười một ô trong 36 ô mới chỉ là số ô. Nó thành khả năng khi có người nói rằng ô nào cũng nặng như nhau.
-
-## Trên bến tàu
-
-Còn mười lăm phút, mọi người ra ngồi trên bậc thềm trạm hải quan. Giáo sư đã thả câu. Ông không thấy phao, không thấy nước, cũng không thấy đầu cần.
-
-"Có cá cắn câu không ạ?" Oliver hỏi.
-
-"Ông đang có một danh sách hai dòng," giáo sư nói.
-
-Alice đặt tờ khai trên đầu gối. *Vườn, quán trà, gác diều, vườn quả, bến phà.* Cô cầm bút chì trên cột còn trống, và con số nào nghĩ ra cũng giống một lời nói dối.
-
-Rồi nó đến. Tận trên đồi, sau lớp sương, chỉ một tiếng duy nhất. Tiếng ấy không to. Nghe như có ai vừa đặt xuống một vật rất lớn, thật nhẹ tay, để khỏi đánh thức mọi người. Dưới cảng một cánh cửa khép lại, rồi thêm một cánh nữa, rồi tất cả.
-
-"Chín giờ," cô hải quan nói. Cô giữ cửa cho họ vào rồi gỡ một trong hai ngọn đèn xuống. "Mọi người có thể ngủ trên băng ghế. Băng ghế thì không phải là giường. Tôi đã tra rồi."
-
-Ở băng ghế thứ ba, ông khách dời cái mũ sang bên để nhường chỗ. "Đêm đầu tiên của cháu à?" ông hỏi, rất lịch sự.
-
-"Vâng ạ," Alice nói. "Còn bác ạ?"
-
-"Không," ông khách nói.
-
-Sáng hôm sau tờ khai nằm trên quầy. Ngoài lề có một dòng bút chì đỏ. Dòng ấy chẳng hỏi gì về con cọp.
-
-*Thế các bạn ở lại bao lâu?*
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có thật đấy · Một khả năng nghiêm trọng**
-
-Tháng 3 năm 1951, các chuyên gia của chính phủ Mỹ viết một bản báo cáo. Theo họ, một cuộc tấn công vào Nam Tư trong năm ấy phải được coi là "một khả năng nghiêm trọng". Mấy hôm sau, một người đọc hỏi Sherman Kent, người tham gia viết báo cáo, rằng ông nghĩ đến tỉ lệ nào. Khoảng 65 trên 35 là sẽ có tấn công, Kent đáp. Người kia giật mình, vì đã hiểu là thấp hơn nhiều. Kent bèn đi hỏi những người từng đồng ý với câu chữ ấy. Có người nghĩ là 20 trên 80, có người nghĩ là 80 trên 20, số còn lại nằm ở giữa. Về sau Kent lập hẳn một bảng, cho mỗi từ như thế một con số.
-
-*Nguồn: Sherman Kent, "Words of Estimative Probability", Cơ quan Tình báo Trung ương Mỹ, cia.gov.*
-:::
-
-::: card
-**Có người đã nhầm · Đếm cọp bằng dấu chân**
-
-Từ năm 1966, Ấn Độ đếm cọp bằng dấu chân. Mỗi năm một hai tuần, hàng nghìn người đi khắp các khu rừng tìm dấu vết, rồi đổ khuôn thạch cao hoặc đồ lại bàn chân sau bên trái. Các chuyên gia sẽ nói những dấu nào là của cùng một con. Đến thập niên 1980, nhà sinh vật học Ullas Karanth làm một phép thử. Ông cho mấy con cọp trong vườn thú đi lại để lấy dấu chân, và ông biết rõ có bao nhiêu con. Các chuyên gia được hỏi con số ấy, và họ không trả lời đúng được. Dấu chân cho biết đã có cọp ở đó. Nó không cho biết là con nào. Năm 2005 phương pháp này bị bỏ.
-
-*Nguồn: "Imaginary tigers", Down To Earth, 15.3.2005; K. U. Karanth và J. D. Nichols (chủ biên), "Methods For Monitoring Tiger And Prey Populations", 2017.*
-:::
-
-::: links
-**Truyện sau:** 1.2, *Đồng xu không buộc phải dừng*, nơi một người khuân vác chỉ xách va li khi đồng xu cho phép.
-
-**Quay lại:** D1 1.2, *Không ở kệ này thì ở kệ kia*. Ở đó có sợi dây nằm trên hai kệ nên bị đếm hai lần. Ở đây là một ô vuông, và nó nằm trong hai câu hỏi.
-
-**Bưu thiếp từ ga P3** (Lý thuyết xác suất): *"Alice thân mến, danh sách cho đêm nay của chúng tôi có một dòng cho mỗi đường bay của con muỗi từ giờ đến sáng. Danh sách khá dài. Đúng một dòng thành sự thật, và dòng ấy biết đốt."*
-
-**Trong Math3 Handbook:** P1, mục 1.1, định nghĩa `def:ps-sample-space`, các ví dụ `ex:ps-sample-spaces` và `ex:ps-dice-worked`, và cạm bẫy `pit:ps-outcome-vs-event`.
-:::
+*Nguồn: Jean d'Alembert, mục "Croix ou pile", Encyclopédie, tập IV, tháng 10 năm 1754, bản tiếng Anh của Richard J. Pulskamp, Đại học Xavier.*
