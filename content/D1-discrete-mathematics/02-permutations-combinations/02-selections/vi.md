@@ -122,7 +122,7 @@ Có 210 đội, vì 5040 danh sách nằm thành những chồng bằng nhau, m�
 
 Cuối cùng ông Fendrisk cũng cho thử hết các đội, mất 35 giờ. Đội nhanh nhất trong 210 đội là đội của bác thợ bánh, bác hoa tiêu, Edmund và Oliver. Chẳng ai ngạc nhiên, vì các đội kia mới chèo một lượt, còn đội này đã chèo 24 lượt.
 
-Mười người trên bến đều có số trên mũ, và mỗi người là một người riêng, không lẫn vào ai được. Còn phần thưởng dành cho mấy đứa trẻ mang cờ lại là bảy chiếc kẹo cùng một loại, đựng trong túi giấy. Làm sao đếm được số cách chia những thứ mà không ai phân biệt nổi cái này với cái kia?
+Mười người trên bến đều có số trên mũ, và mỗi người là một người riêng, không lẫn vào ai được. Còn phần thưởng dành cho mấy đứa trẻ mang cờ lại là bảy viên kẹo cùng một loại, đựng trong túi giấy. Làm sao đếm được số cách chia những thứ mà không ai phân biệt nổi cái này với cái kia?
 
 ## Bí mật toán học
 
