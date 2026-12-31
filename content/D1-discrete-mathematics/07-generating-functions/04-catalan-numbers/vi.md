@@ -52,7 +52,7 @@ Cộng lại được $14+5+4+5+14=42$, chứ không phải $41$.
 
 Đúng lúc ấy Oliver chui ra từ sau mấy chiếc giỏ, tay cầm bốn mươi mốt bức vẽ. Cậu bảo đã tìm khắp rồi, không còn cách nào nữa. Alice lật từng tờ. Thiếu mất cách mà cả năm chiếc áo lồng hết vào nhau. Giáo sư Abel liền bảo Oliver bỏ tấm chăn ra. Trên gác lạnh quá, và cách thứ bốn mươi hai thì cậu đang mặc trên người.
 
-Một dãy số khớp được một lúc chưa phải là lí do. Chiếc áo đầu hàng mới là lí do, vì có bao nhiêu áo thì cách tách ấy vẫn dùng được. Các số $1,1,2,5,14,42,\dots$ gọi là **số Catalan**, và ta viết $C_n$ cho số cách treo $n$ chiếc áo. Có $n+1$ chiếc thì khi treo chiếc đầu hàng rồi, còn lại $n$ chiếc:
+Một dãy số khớp được một lúc chưa phải là lý do. Chiếc áo đầu hàng mới là lý do, vì có bao nhiêu áo thì cách tách ấy vẫn dùng được. Các số $1,1,2,5,14,42,\dots$ gọi là **số Catalan**, và ta viết $C_n$ cho số cách treo $n$ chiếc áo. Có $n+1$ chiếc thì khi treo chiếc đầu hàng rồi, còn lại $n$ chiếc:
 
 $$C_{n+1}=C_0C_n+C_1C_{n-1}+\cdots+C_nC_0.$$
 
@@ -161,7 +161,7 @@ Họ cuối cùng được dùng hằng ngày. Nhân các ma trận theo thứ t
 | Đem nhân với chính nó, giờ còn hai:
 | Một rồi trừ bốn, chẳng sai,
 | Các nơi còn lại chẳng ai ghi gì.
-| Căn dài, tích ngắn, lạ kì:
+| Căn dài, tích ngắn, lạ kỳ:
 | Ngắn thì hai thẻ, dài thì vào sương.
 | Áo trong áo, kể trăm đường,
 | Hỏi căn, căn đáp tỏ tường từng con.
@@ -204,7 +204,7 @@ Cả ngày hôm ấy, thứ tự từ trái sang phải là chuyện quan trọn
 
 ## Ghi chú lịch sử
 
-**Euler viết thư cho bạn.** Tháng 9 năm 1751, từ Berlin, Leonhard Euler viết cho Christian Goldbach về việc cắt đa giác thành tam giác bằng các đường chéo. Ông đã đếm số cách và đoán ra một công thức. Ông cũng cho biết tổng của chuỗi vô hạn bắt đầu bằng $1+2x+5x^2+14x^3$, trong đó có căn bậc hai của $1-4x$. Ít lâu sau, Johann Segner cũng nghiên cứu những đa giác ấy. Ông tìm ra quy tắc tách đa giác ở một tam giác và dùng nó để lập bảng, nhưng một lỗi tính đã làm sai các số về sau. Bản tóm tắt in kèm bài của ông khen ngợi ông và đưa ra các số đúng. Bản ấy không kí tên, nhưng người viết là Euler.
+**Euler viết thư cho bạn.** Tháng 9 năm 1751, từ Berlin, Leonhard Euler viết cho Christian Goldbach về việc cắt đa giác thành tam giác bằng các đường chéo. Ông đã đếm số cách và đoán ra một công thức. Ông cũng cho biết tổng của chuỗi vô hạn bắt đầu bằng $1+2x+5x^2+14x^3$, trong đó có căn bậc hai của $1-4x$. Ít lâu sau, Johann Segner cũng nghiên cứu những đa giác ấy. Ông tìm ra quy tắc tách đa giác ở một tam giác và dùng nó để lập bảng, nhưng một lỗi tính đã làm sai các số về sau. Bản tóm tắt in kèm bài của ông khen ngợi ông và đưa ra các số đúng. Bản ấy không ký tên, nhưng người viết là Euler.
 
 **Một cái tên đến muộn.** Ở Trung Quốc, Ming Antu gặp chính những con số này vào những năm 1730, khi ông tìm các chuỗi cho hàm sin. Sách của ông mãi đến năm 1839 mới được in, và đến năm 1988 người ta mới nhận ra các con số ấy trong sách. Tên gọi ngày nay lấy từ Eugène Catalan, nhà toán học quê ở Bruges, người viết về chúng năm 1838.
 

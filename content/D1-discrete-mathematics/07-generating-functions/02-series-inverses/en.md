@@ -17,28 +17,28 @@ On a nail beside the window hung a second line of the same kind, rolled up. Alic
 
 ![Figure 1. The line of ones, the same line one peg later, and what is left when the second is taken from the first.](figs/01-en.svg)
 
-On peg $1$ she had $1-1=0$, and on peg $2$ again, and on each later peg, because out there each line has a $1$. Only peg $0$ has no twin. There $1-0=1$ is left. If we call the line of ones $S$, all this work is one short sentence:
+On peg $1$ she had $1-1=0$, and on peg $2$ again, and on each later peg, because out there each line has a $1$. Only peg $0$ has no twin. There $1-0=1$ is left. If we call the line of ones $S$, all this work is one short sentence, $S-xS=1$. The upper line is $S$ taken once, and the lower one is $S$ taken $x$ times. So together we have taken $S$ exactly $1-x$ times:
 
-$$S-xS=1,\qquad\text{or}\qquad(1-x)\cdot S=1.$$
+$$(1-x)\cdot S=1.$$
 
 So the line $1-x$, which has a $1$ on peg $0$, a $-1$ on peg $1$ and zeros after that, makes the line $1$ out of the line of ones. (A card may well be negative. The laundress uses such cards for things that she owes.) A line $B$ with $A\cdot B=1$ is called the **inverse** of $A$, and one writes $\dfrac1A$ for it. The label says exactly this: hung here is the line that gives $1$ when it is multiplied by $1-x$:
 
 $$\frac1{1-x}=1+x+x^2+x^3+\cdots.$$
 
-The fraction bar is no division of numbers, for $x$ is still only a name. It asks a question, and the endless line is the answer.
+The fraction bar is no division of numbers, for $x$ is still only a name. In the same way $\dfrac CA$ is the line that gives $C$ when it is multiplied by $A$. It is $C$ times the inverse of $A$.
 
 ::: {.verse}
 **The Line Without Its Twin**
 
 | A line of ones runs out of sight,
 |     Its twin hangs one peg on.
-| Take twin from line with all your might
-|     And see what is not gone.
+| Go peg by peg from left to right,
+|     And pair by pair is gone.
 |
-| On peg eleven, one less one,
-|     On peg eighteen as well.
-| Wherever both the twins can run
-|     There's nothing left to tell.
+| Peg eight has one less one, so none,
+|     Peg eighteen has the same.
+| The pegs fall empty, one by one,
+|     Where line and twin both came.
 |
 | But at the window, left to wait,
 |     One card hangs on its own.
@@ -82,11 +82,11 @@ There is one new card $b_n$ in this equation, and one may divide by $a_0$. So $b
 
 ## Other lines from the same stamp
 
-One stamp makes many others. We put $2x$ where the label has $x$. Then $x^n$ becomes $(2x)^n=2^nx^n$, and the card on peg $n$ becomes $2^n$:
+One stamp makes many others. We put $2x$ where the label has $x$. This is allowed: write $2x$ for each $x$ in the line and in its twin, and the same pairs still cancel. Then $x^n$ becomes $(2x)^n=2^nx^n$, and the card on peg $n$ becomes $2^n$:
 
 $$\frac1{1-2x}=1+2x+4x^2+8x^3+\cdots.$$
 
-One can test it without trust. In the product with $1-2x$, peg $n$ holds $2^n-2\cdot2^{n-1}=0$, for each $n$ from $1$ on. In the same way any number $c$ in place of the $2$ gives the cards $1,c,c^2,c^3,\dots$
+One can also test it. In the product with $1-2x$, peg $n$ holds $2^n-2\cdot2^{n-1}=0$, for each $n$ from $1$ on. In the same way any number $c$ in place of the $2$ gives the cards $1,c,c^2,c^3,\dots$
 
 | In the place of $x$ | Label | Cards on the line |
 |---|---|---|
@@ -96,7 +96,7 @@ One can test it without trust. In the product with $1-2x$, peg $n$ holds $2^n-2\
 
 ![Figure 4. Three lines from the line of ones: doubled at each peg, with changing signs, and with every second peg empty.](figs/04-en.svg)
 
-Oliver wrote $1+x$ in the place of $x$ and found that it was forbidden. In $1+(1+x)+(1+x)^2+\cdots$ each bracket puts a $1$ on peg $0$. The card there would have to be $1+1+1+\cdots$ without an end, and no such number exists. With $2x$ or $x^2$ this cannot happen, because the higher powers start further and further away from the window. Peg $n$ gets something only from the first few powers. So one may put a line in the place of $x$ if its card on peg $0$ is $0$, and not otherwise.
+Oliver wrote $1+x$ in the place of $x$ and found that it was forbidden. In $1+(1+x)+(1+x)^2+\cdots$ each bracket puts a $1$ on peg $0$. The card there would have to be $1+1+1+\cdots$ without an end, and no such number exists. With $2x$ or $x^2$ this cannot happen, because the higher powers start further and further away from the window. Peg $n$ gets something only from the first few powers. So this is the rule for an outer line without an end, such as the line of ones: one may put a line in the place of its $x$ if the card of that line on peg $0$ is $0$, and not otherwise. If the outer line has an end, every sum has an end too, and any line may go in. For example, $1+x$ in the place of $x$ makes $1+(1+x)^2=2+2x+x^2$ out of $1+x^2$.
 
 ![Figure 5. With 1 + x in the place of x, every power adds a 1 on peg 0, and the sum never stops. With 2x, only one power reaches each peg.](figs/05-en.svg)
 
@@ -112,7 +112,7 @@ The meter stood at $14$. **To divide a line by $1-x$ is to make its running tota
 
 ![Figure 6. The water of each day and the running totals on the meter. One way is a division by 1 - x, the way back is a multiplication.](figs/06-en.svg)
 
-Many things are kept in two ways like this: the steps of a walker and the way so far, the coins of a day and the sum in the box, the births of each year and all the children born so far.
+Money is often kept in two ways like this: the coins of each day, and the sum in the box.
 
 ## Shirts of three colours
 
@@ -143,8 +143,8 @@ Oliver asked for a new shirt with the label $\dfrac1{1-x-x^2}$ sewn into the cuf
 | One minus x, and let it go.
 | Put in two x, the cards will double.
 | Put in one plus x, and there's trouble.
-| And if the card at first is nought,
-| No label for it can be bought.
+| But x itself comes to a halt:
+| The card it needs hangs by the salt.
 :::
 
 The label in the cuff says all the numbers of the paver. But the paver himself wants to know what hangs on peg $50$, and he has no wish to walk past forty-nine others. Can one read a single card far out on the line, straight from the label?
@@ -161,9 +161,9 @@ The label in the cuff says all the numbers of the paver. But the paver himself w
 >
 > **Powers:** for $k\ge1$ the coefficient of $x^n$ in $\dfrac1{(1-x)^k}$ is $\binom{n+k-1}{k-1}$.
 >
-> **Putting in:** a series $G(x)$ may stand in the place of $x$ if its coefficient of $x^0$ is $0$.
+> **Putting in:** a series $G(x)$ may stand in the place of $x$ if its coefficient of $x^0$ is $0$. If the outer series has only finitely many terms, any $G(x)$ may stand there.
 
-Read $\frac CA$ as "the line that gives $C$ when it is multiplied by $A$". It is $C$ times the inverse of $A$. In school one learns $1+x+x^2+\cdots=\frac1{1-x}$ for numbers $x$ between $-1$ and $1$. Here no such condition is needed, because no number is put in.
+In school one learns $1+x+x^2+\cdots=\frac1{1-x}$ for numbers $x$ between $-1$ and $1$. Here no such condition is needed, because no number is put in.
 
 ## Alice's notebook
 

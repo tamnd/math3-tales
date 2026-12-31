@@ -67,25 +67,25 @@ Bốn với bốn. Cô đếm thêm cho những hóa đơn nhỏ khác.
 | Chỉ xu lẻ | 1 | 1 | 2 | 2 | 3 | 4 | 5 | 6 |
 | Không xu nào lặp | 1 | 1 | 2 | 2 | 3 | 4 | 5 | 6 |
 
-Oliver ngờ rằng hai ông bà đã bàn trước với nhau. Nhưng từ hôm thứ Tư, cậu không còn coi tám tấm thẻ là một lí do nữa. Có phải hóa đơn nào cũng vậy không?
+Oliver ngờ rằng hai ông bà đã bàn trước với nhau. Nhưng từ hôm thứ Tư, cậu không còn coi tám tấm thẻ là một lý do nữa. Có phải hóa đơn nào cũng vậy không?
 
-Hãy nhìn một dấu ngoặc. $(1+x^k)(1-x^k)=1-x^{2k}$, vì hai số hạng ở giữa triệt tiêu nhau. Vậy
+Hãy nhìn một ngoặc. $(1+x^k)(1-x^k)=1-x^{2k}$, vì hai số hạng ở giữa triệt tiêu nhau. Vậy
 
 $$1+x^k=\frac{1-x^{2k}}{1-x^k}.$$
 
-Viết điều này cho các đồng từ $1$ đến $6$ rồi nhân lại. Trên tử có các dấu ngoặc với $2,4,6,8,10,12$. Dưới mẫu có các dấu ngoặc với $1,2,3,4,5,6$. Những dấu ngoặc với $2$, $4$ và $6$ có cả ở trên lẫn ở dưới, nên gạch đi được:
+Viết điều này cho các đồng từ $1$ đến $6$ rồi nhân lại. Trên tử có các ngoặc với $2,4,6,8,10,12$. Dưới mẫu có các ngoặc với $1,2,3,4,5,6$. Những ngoặc với $2$, $4$ và $6$ có cả ở trên lẫn ở dưới, nên gạch đi được:
 
 $$(1+x)(1+x^2)\cdots(1+x^6)=\frac{(1-x^8)(1-x^{10})(1-x^{12})}{(1-x)(1-x^3)(1-x^5)}.$$
 
-![Hình 5. Các dấu ngoặc với 2, 4 và 6 có cả ở trên lẫn ở dưới. Dưới mẫu chỉ còn số lẻ.](figs/05-vi.svg)
+![Hình 5. Các ngoặc với 2, 4 và 6 có cả ở trên lẫn ở dưới. Dưới mẫu chỉ còn số lẻ.](figs/05-vi.svg)
 
 Phần mẫu là dây của ông nội với các đồng $1,3,5$. Phần tử là $1$ rồi không có gì cho đến kẹp số $8$, nên nó không thay đổi tấm thẻ nào trước kẹp số $8$. Hóa đơn không quá $6$ xu thì không cần đồng nào lớn hơn $6$. Vậy với mọi hóa đơn ấy, hai mảnh giấy cho cùng một số cách trả.
 
-Với hóa đơn $n$ lớn hơn, ta lấy các đồng từ $1$ đến $n$ thay cho từ $1$ đến $6$. Dấu ngoặc chẵn nào ở dưới thì cũng có ở trên. Những dấu ngoặc còn lại ở trên đều mang số lớn hơn $n$, nên chúng không đụng đến các kẹp từ $0$ đến $n$. Vậy **với mỗi hóa đơn, hai mảnh giấy cho cùng một số cách trả**.
+Với hóa đơn $n$ lớn hơn, ta lấy các đồng từ $1$ đến $n$ thay cho từ $1$ đến $6$. Ngoặc chẵn nào ở dưới thì cũng có ở trên. Những ngoặc còn lại ở trên đều mang số lớn hơn $n$, nên chúng không đụng đến các kẹp từ $0$ đến $n$. Vậy **với mỗi hóa đơn, hai mảnh giấy cho cùng một số cách trả**.
 
 ## Cái lò nhỏ
 
-Người làm xà phòng chưa chịu. Ông thấy rõ là mỗi bên có bốn cách, nhưng cách nào ứng với cách nào? Mấy dấu ngoặc không nói gì về chuyện ấy.
+Người làm xà phòng chưa chịu. Ông thấy rõ là mỗi bên có bốn cách, nhưng cách nào ứng với cách nào? Mấy ngoặc không nói gì về chuyện ấy.
 
 Bà thợ giặt mở cái lò mà bà vẫn dùng để nung bàn là. Có hai đồng xu giống nhau nằm cạnh nhau, bà bảo, thì đem nấu chảy thành một. Hai đồng $3$ thành một đồng $6$, còn hai đồng $6$ thì sẽ thành một đồng $12$. Giá trị vẫn giữ nguyên, số đồng xu thì ít đi, nên việc này phải có lúc dừng. Nó dừng khi không còn hai đồng nào giống nhau, và khi ấy bà nội hài lòng.
 
@@ -173,7 +173,7 @@ Các phần chính là những đồng xu trong truyện. Muốn đọc một th
 
 ## Ghi chú lịch sử
 
-**Euler và những phần không bằng nhau.** Trong cuốn *Nhập môn giải tích các đại lượng vô hạn*, Leonhard Euler dành riêng một chương cho việc phân hoạch các số. Ở đó ông nhân các dấu ngoặc $1+x$, $1+x^2$, $1+x^3$ và cứ thế tiếp, rồi chỉ ra rằng mỗi số có bao nhiêu phân hoạch thành các phần khác nhau thì có bấy nhiêu phân hoạch thành các phần lẻ. Cũng trong chương ấy, ông hỏi một người buôn cần những quả cân nào. Chỉ cần mỗi loại $1$, $2$, $4$, $8$ và cứ thế tiếp một quả là cân được mọi số nguyên, và mỗi số chỉ có một cách.
+**Euler và những phần không bằng nhau.** Trong cuốn *Nhập môn giải tích các đại lượng vô hạn*, Leonhard Euler dành riêng một chương cho việc phân hoạch các số. Ở đó ông nhân các ngoặc $1+x$, $1+x^2$, $1+x^3$ và cứ thế tiếp, rồi chỉ ra rằng mỗi số có bao nhiêu phân hoạch thành các phần khác nhau thì có bấy nhiêu phân hoạch thành các phần lẻ. Cũng trong chương ấy, ông hỏi một người buôn cần những quả cân nào. Chỉ cần mỗi loại $1$, $2$, $4$, $8$ và cứ thế tiếp một quả là cân được mọi số nguyên, và mỗi số chỉ có một cách.
 
 **Một cái bảng dài.** Percy MacMahon, người mà các bạn toán học gọi là đại úy, công bố số phân hoạch của $200$ số nguyên đầu tiên. Cái bảng ấy có người dùng thật. Srinivasa Ramanujan nhìn các con số trong bảng rồi đoán ra những tính chất mới của $p(n)$, và ông chứng minh được một số trong đó. Cùng với Godfrey Hardy, ông còn tìm ra một công thức cho giá trị gần đúng của $p(n)$.
 

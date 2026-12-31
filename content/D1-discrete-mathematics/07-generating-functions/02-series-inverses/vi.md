@@ -1,7 +1,7 @@
 ---
 title: Sợi dây toàn số một
 form: 2
-quote: "Nhãn này dài hơn vẻ ngoài của nó. Xin đừng là."
+quote: "Nhãn trông ngắn thế thôi chứ dài lắm. Xin đừng là ủi."
 by: "Lời dặn khi giặt, bà thợ giặt khâu vào mép vải"
 ---
 
@@ -9,7 +9,7 @@ Trên nhãn ghi $\dfrac1{1-x}$, và Oliver lật mặt sau để tìm phần cò
 
 Không có phần còn lại nào. Mặt sau chỉ có một ít hồ dán. Vậy mà sợi dây khăn chạy qua cửa sổ, qua sân, qua con kênh rồi vào sương mù, kẹp nào cũng có thẻ, và thẻ nào cũng ghi số $1$. Bà thợ giặt đang ăn trưa nên chẳng hỏi ai được. Alice soi cái nhãn lên ánh sáng, còn Oliver đếm các số $1$ ra đến tận bờ kênh.
 
-Làm sao năm kí hiệu trên một con tem lại nói hết được những gì treo trên một sợi dây không có đầu cuối?
+Làm sao năm ký hiệu trên một con tem lại nói hết được những gì treo trên một sợi dây dài vô tận?
 
 ## Sợi dây và bản sao
 
@@ -17,15 +17,15 @@ Trên chiếc đinh cạnh cửa sổ treo một cuộn dây thứ hai cùng lo�
 
 ![Hình 1. Dây toàn số một, chính dây ấy treo chậm một kẹp, và phần còn lại khi lấy dây trên trừ dây dưới.](figs/01-vi.svg)
 
-Ở kẹp số $1$ cô được $1-1=0$, ở kẹp số $2$ cũng thế, và ở mọi kẹp sau cũng thế, vì ngoài ấy dây nào cũng có số $1$. Chỉ kẹp số $0$ là không có bạn. Ở đó còn lại $1-0=1$. Gọi dây toàn số một là $S$ thì cả công việc vừa rồi gói trong một câu ngắn:
+Ở kẹp số $1$ cô được $1-1=0$, ở kẹp số $2$ cũng thế, và ở mọi kẹp sau cũng thế, vì ngoài ấy dây nào cũng có số $1$. Chỉ kẹp số $0$ là không có bạn. Ở đó còn lại $1-0=1$. Gọi dây toàn số một là $S$ thì cả công việc vừa rồi gói trong một câu ngắn, $S-xS=1$. Dây trên là một lần $S$, dây dưới là $x$ lần $S$. Lấy một lần trừ đi $x$ lần thì còn $1-x$ lần $S$:
 
-$$S-xS=1,\qquad\text{hay là}\qquad(1-x)\cdot S=1.$$
+$$(1-x)\cdot S=1.$$
 
-Vậy dây $1-x$, có $1$ ở kẹp số $0$, có $-1$ ở kẹp số $1$ và sau đó toàn số $0$, đã biến dây toàn số một thành dây $1$. (Thẻ ghi số âm cũng được. Bà thợ giặt dùng thẻ âm cho những món bà còn nợ.) Dây $B$ thỏa mãn $A\cdot B=1$ gọi là **nghịch đảo** của $A$, và viết là $\dfrac1A$. Cái nhãn nói đúng điều ấy: ở đây treo sợi dây mà nhân với $1-x$ thì được $1$:
+Vậy dây $1-x$, có $1$ ở kẹp số $0$, có $-1$ ở kẹp số $1$ và sau đó toàn số $0$, đã biến dây toàn số một thành dây $1$. (Thẻ ghi số âm cũng được. Bà thợ giặt dùng thẻ âm cho những món bà còn nợ.) Dây $B$ thỏa mãn $A\cdot B=1$ gọi là **nghịch đảo** của $A$, và viết là $\dfrac1A$. Cái nhãn nói đúng điều ấy: dây treo ở đây đem nhân với $1-x$ thì được $1$:
 
 $$\frac1{1-x}=1+x+x^2+x^3+\cdots.$$
 
-Dấu gạch phân số ở đây không phải là phép chia hai số, vì $x$ vẫn chỉ là một cái tên. Dấu gạch đặt ra một câu hỏi, và sợi dây dài vô tận kia là câu trả lời.
+Dấu gạch phân số ở đây không phải là phép chia hai số, vì $x$ vẫn chỉ là một cái tên. Cũng như vậy, $\dfrac CA$ là dây mà nhân với $A$ thì được $C$. Dây ấy bằng $C$ nhân với nghịch đảo của $A$.
 
 ::: {.verse}
 **Dây trừ dây**
@@ -70,11 +70,11 @@ Alice chưa biết. Cô gọi các thẻ của dây cần tìm là $b_0,b_1,b_2,
 | 3 | $b_3-b_2-b_1$ | 0 | $b_3=2+1=3$ |
 | 4 | $b_4-b_3-b_2$ | 0 | $b_4=3+2=5$ |
 
-Từ kẹp số $2$ trở đi, hàng nào của bảng cũng nói một điều: thẻ mới bằng tổng của hai thẻ đứng ngay trước. "Cổ tay áo của tớ đây mà!" Oliver kêu lên. Đúng là các con số của người lát đường trong Chương 6, đủ hết, và nhãn của chúng là $\dfrac1{1-x-x^2}$.
+Từ kẹp số $2$ trở đi, hàng nào của bảng cũng nói cùng một điều: thẻ mới bằng tổng của hai thẻ đứng ngay trước. "Cổ tay áo của tớ đây mà!" Oliver kêu lên. Đúng là các con số của người lát đường trong Chương 6, đủ hết, và nhãn của chúng là $\dfrac1{1-x-x^2}$.
 
 ![Hình 3. Sợi dây cần tìm được điền dần từ cửa sổ trở ra. Mỗi thẻ mới chỉ cần đến những thẻ đã treo.](figs/03-vi.svg)
 
-Cách làm này chẳng có gì riêng cho $1-x-x^2$. Lấy một dây bất kì có các thẻ $a_0,a_1,a_2,\dots$ với $a_0\ne0$. Ở kẹp số $0$ ta cần $a_0b_0=1$, vậy $b_0=\tfrac1{a_0}$. Ở mỗi kẹp số $n$ sau đó ta cần
+Cách làm này chẳng có gì riêng cho $1-x-x^2$. Lấy một dây bất kỳ có các thẻ $a_0,a_1,a_2,\dots$ với $a_0\ne0$. Ở kẹp số $0$ ta cần $a_0b_0=1$, vậy $b_0=\tfrac1{a_0}$. Ở mỗi kẹp số $n$ sau đó ta cần
 
 $$a_0b_n+\underbrace{a_1b_{n-1}+\cdots+a_nb_0}_{\text{đến lúc này đã biết hết}}=0.$$
 
@@ -82,11 +82,11 @@ Trong đẳng thức này chỉ có một thẻ mới là $b_n$, và ta chia đ�
 
 ## Những sợi dây khác từ cùng một con tem
 
-Từ một con tem ta làm được nhiều con khác. Hãy đặt $2x$ vào chỗ của $x$ trên nhãn. Khi ấy $x^n$ thành $(2x)^n=2^nx^n$, và thẻ ở kẹp số $n$ thành $2^n$:
+Từ một con tem ta làm được nhiều con khác. Hãy đặt $2x$ vào chỗ của $x$ trên nhãn. Làm vậy được, vì nếu cả trong dây lẫn trong bản sao, chỗ nào có $x$ ta cũng viết $2x$, thì vẫn những cặp ấy trừ hết cho nhau. Khi ấy $x^n$ thành $(2x)^n=2^nx^n$, và thẻ ở kẹp số $n$ thành $2^n$:
 
 $$\frac1{1-2x}=1+2x+4x^2+8x^3+\cdots.$$
 
-Không cần tin, cứ thử lại là biết. Trong tích với $1-2x$, kẹp số $n$ có $2^n-2\cdot2^{n-1}=0$, với mọi $n$ từ $1$ trở đi. Cũng như vậy, thay $2$ bằng một số $c$ bất kì thì được các thẻ $1,c,c^2,c^3,\dots$
+Chưa tin thì cứ thử lại. Trong tích với $1-2x$, kẹp số $n$ có $2^n-2\cdot2^{n-1}=0$, với mọi $n$ từ $1$ trở đi. Cũng như vậy, thay $2$ bằng một số $c$ bất kỳ thì được các thẻ $1,c,c^2,c^3,\dots$
 
 | Đặt vào chỗ của $x$ | Nhãn | Các thẻ trên dây |
 |---|---|---|
@@ -96,7 +96,7 @@ Không cần tin, cứ thử lại là biết. Trong tích với $1-2x$, kẹp s
 
 ![Hình 4. Ba sợi dây sinh ra từ dây toàn số một: cứ mỗi kẹp lại gấp đôi, dấu đổi luân phiên, và cách một kẹp lại có số 0.](figs/04-vi.svg)
 
-Oliver đặt $1+x$ vào chỗ của $x$, và hóa ra việc ấy không được phép. Trong $1+(1+x)+(1+x)^2+\cdots$, mỗi dấu ngoặc đều bỏ một số $1$ vào kẹp số $0$. Thẻ ở đó sẽ phải là $1+1+1+\cdots$ không bao giờ dứt, mà chẳng có số nào như thế. Với $2x$ hay $x^2$ thì chuyện này không xảy ra, vì lũy thừa càng cao thì càng bắt đầu xa cửa sổ, nên kẹp số $n$ chỉ nhận được thẻ từ một số lũy thừa đầu tiên. Vậy ta được phép đặt một sợi dây vào chỗ của $x$ nếu thẻ ở kẹp số $0$ của dây ấy là $0$, còn nếu khác $0$ thì không được.
+Oliver đặt $1+x$ vào chỗ của $x$, và hóa ra việc ấy không được phép. Trong $1+(1+x)+(1+x)^2+\cdots$, mỗi ngoặc đều bỏ một số $1$ vào kẹp số $0$. Thẻ ở đó sẽ phải là $1+1+1+\cdots$ không bao giờ dứt, mà chẳng có số nào như thế. Với $2x$ hay $x^2$ thì chuyện này không xảy ra, vì lũy thừa càng cao thì càng bắt đầu xa cửa sổ, nên kẹp số $n$ chỉ nhận được thẻ từ một số lũy thừa đầu tiên. Vậy với một dây ngoài dài vô tận như dây toàn số một, quy tắc là: ta được phép đặt một sợi dây vào chỗ của $x$ nếu thẻ ở kẹp số $0$ của dây đặt vào là $0$, còn nếu khác $0$ thì không được. Nếu dây ngoài có hạn thì tổng nào cũng có hạn, và đặt dây nào vào cũng được. Chẳng hạn, đặt $1+x$ vào chỗ của $x$ thì $1+x^2$ thành $1+(1+x)^2=2+2x+x^2$.
 
 ![Hình 5. Đặt 1 + x vào chỗ của x thì lũy thừa nào cũng thêm một số 1 vào kẹp số 0, và tổng không bao giờ dừng. Với 2x thì mỗi kẹp chỉ nhận từ một lũy thừa.](figs/05-vi.svg)
 
@@ -112,7 +112,7 @@ $$3,\quad 3+1=4,\quad 4+4=8,\quad 8+1=9,\quad 9+5=14.$$
 
 ![Hình 6. Lượng nước mỗi ngày và tổng dồn trên đồng hồ. Chiều đi là chia cho 1 - x, chiều về là nhân.](figs/06-vi.svg)
 
-Có nhiều thứ được ghi theo hai cách như vậy: số bước mỗi giờ và quãng đường đã đi, tiền thu trong ngày và tiền trong két, số trẻ sinh mỗi năm và số trẻ đã sinh từ trước đến nay.
+Tiền nong cũng hay được ghi theo hai cách như vậy: tiền thu mỗi ngày và tiền đang có trong két.
 
 ## Áo ba màu
 
@@ -120,7 +120,7 @@ Dây toàn số một cũng có tổng dồn của nó. Đó là $1,2,3,4,\dots$
 
 $$\frac1{(1-x)^2}=1+2x+3x^2+4x^3+\cdots,\qquad\frac1{(1-x)^3}=1+3x+6x^2+10x^3+\cdots.$$
 
-Đây không phải là chuyện tình cờ. Mỗi màu cho một dây toàn số một, vì với mỗi cỡ thì chỉ có một bó toàn áo trắng, một bó toàn áo xanh, một bó toàn áo vàng. Phép nhân đếm số cách ghép các bó ấy lại. Vậy thẻ ở kẹp số $n$ của $\frac1{(1-x)^k}$ cho biết có bao nhiêu bó $n$ áo với $k$ màu, nếu ta chỉ để ý mỗi màu có mấy chiếc. Chương 2 đã đếm việc này bằng que: xếp $n$ chiếc áo thành một hàng rồi đặt $k-1$ cái que để ngăn các màu. Có $n+k-1$ chỗ, và ta chọn chỗ cho các que. Vậy thẻ ấy là
+Không phải tình cờ. Mỗi màu cho một dây toàn số một, vì với mỗi cỡ thì chỉ có một bó toàn áo trắng, một bó toàn áo xanh, một bó toàn áo vàng. Phép nhân đếm số cách ghép các bó ấy lại. Vậy thẻ ở kẹp số $n$ của $\frac1{(1-x)^k}$ cho biết có bao nhiêu bó $n$ áo với $k$ màu, nếu ta chỉ để ý mỗi màu có mấy chiếc. Chương 2 đã đếm việc này bằng que: xếp $n$ chiếc áo thành một hàng rồi đặt $k-1$ cái que để ngăn các màu. Có $n+k-1$ chỗ, và ta chọn chỗ cho các que. Vậy thẻ ấy là
 
 $$\binom{n+k-1}{k-1}.$$
 
@@ -137,14 +137,20 @@ Oliver xin một chiếc áo mới có khâu nhãn $\dfrac1{1-x-x^2}$ ở cổ t
 ::: {.verse}
 **Vừa một con tem**
 
-| Dây toàn số một chạy dài,
-| Cuộn vào tem nhỏ, gọn hai dòng này.
-| Muốn nhân thử, cứ thử ngay:
-| Kẹp đầu còn một, sau đầy số không.
-| Dây nào cũng ngỏ lời mong,
-| Số không đứng trước, đừng hòng có tem.
-| Nhưng đầu là một, xin thêm:
-| Thẻ sau tính được nhờ xem thẻ đầu.
+| Cả sợi dây số một
+| Nằm vừa một con tem:
+| Một, trên một trừ x,
+| Chưa tin, cứ nhân xem.
+|
+| Thay x bằng hai x,
+| Thẻ cứ thế gấp đôi.
+| Thay bằng một cộng x,
+| Kẹp đầu cộng không thôi.
+|
+| Dây x thì đành chịu,
+| Không tem nào cho đâu:
+| Thẻ cần treo trong bếp,
+| Chỗ để muối từ lâu.
 :::
 
 Cái nhãn ở cổ tay áo nói hết mọi con số của người lát đường. Nhưng chính người lát đường lại muốn biết kẹp số $50$ treo số nào, mà ông chẳng muốn đi bộ qua ngần ấy chiếc kẹp đứng trước. Có thể đọc riêng một tấm thẻ ở tít ngoài xa, ngay từ cái nhãn không?
@@ -155,15 +161,15 @@ Cái nhãn ở cổ tay áo nói hết mọi con số của người lát đư�
 >
 > $$b_0=\frac1{a_0},\qquad b_n=-\frac{a_1b_{n-1}+a_2b_{n-2}+\cdots+a_nb_0}{a_0}\quad(n\ge1).$$
 >
-> **Chuỗi hình học (cấp số nhân):** $\dfrac1{1-x}=1+x+x^2+\cdots$, và với mỗi số $c$, hệ số của $x^n$ trong $\dfrac1{1-cx}$ là $c^n$.
+> **Chuỗi hình học (tổng của cấp số nhân vô hạn):** $\dfrac1{1-x}=1+x+x^2+\cdots$, và với mỗi số $c$, hệ số của $x^n$ trong $\dfrac1{1-cx}$ là $c^n$.
 >
 > **Tổng dồn:** hệ số của $x^n$ trong $\dfrac{A(x)}{1-x}$ là $a_0+a_1+\cdots+a_n$.
 >
 > **Lũy thừa:** với $k\ge1$, hệ số của $x^n$ trong $\dfrac1{(1-x)^k}$ là $\binom{n+k-1}{k-1}$.
 >
-> **Phép thế:** được phép thay $x$ bằng một chuỗi $G(x)$ nếu hệ số của $x^0$ trong $G(x)$ bằng $0$.
+> **Phép thế:** được phép thay $x$ bằng một chuỗi $G(x)$ nếu hệ số của $x^0$ trong $G(x)$ bằng $0$. Nếu chuỗi ngoài chỉ có hữu hạn số hạng thì thay bằng $G(x)$ nào cũng được.
 
-Đọc $\frac CA$ là "dây mà nhân với $A$ thì được $C$". Dây ấy bằng $C$ nhân với nghịch đảo của $A$. Ở trường, ta học $1+x+x^2+\cdots=\frac1{1-x}$ với các số $x$ nằm giữa $-1$ và $1$. Ở đây không cần điều kiện ấy, vì ta không thay số nào vào.
+Ở trường, ta học $1+x+x^2+\cdots=\frac1{1-x}$ với các số $x$ nằm giữa $-1$ và $1$. Ở đây không cần điều kiện ấy, vì ta không thay số nào vào.
 
 ## Sổ tay của Alice
 

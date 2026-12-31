@@ -5,7 +5,7 @@ quote: "We never lose a sock. We only hang it further out than anyone cares to w
 by: "Notice in the window of the wash-house"
 ---
 
-An endless row of numbers does not fit into a hand, and Oliver had tried. He had begun to write the numbers of the paver on his cuffs. When the cuffs were full he had gone on to the sleeves, and now his shirt needed a wash.
+An endless row of numbers does not fit into a hand, and Oliver had tried. He had begun to write the numbers of the paver from Chapter 6 on his cuffs: $1$, $1$, $2$, $3$, $5$, $8$, each one the sum of the two before it. When the cuffs were full he had gone on to the sleeves, and now his shirt needed a wash.
 
 The wash-house stands on the island behind the yard of the paver. Several washing lines begin at its window. They cross the yard and the canal, and then they go into the mist. Nobody has seen their other end. The laundress never hangs any washing on them. She has a drying loft for that. The lines are her account book.
 
@@ -17,7 +17,7 @@ How many different parcels could she send?
 
 Alice looked at the two lowest lines. The pegs were numbered with paint, from the window outwards: $0$, $1$, $2$, $3$ and so on. A card hung on each peg, and on the card stood another number.
 
-The number of the peg is the size of a bundle. The number on the card says how many bundles of this size there are. So the card $3$ on peg $3$ of the shirt line says: three bundles with three shirts in each. On peg $4$ hung a card with $0$, and from there on a zero hung on each peg into the mist.
+The number of the peg is the size of a bundle. The number on the card says how many bundles of this size there are. So the card $2$ on peg $1$ of the shirt line says: two bundles with one shirt in each. The card $1$ on peg $2$ says: one bundle with two shirts. On peg $4$ hung a card with $0$, and from there on a zero hung on each peg into the mist.
 
 ![Figure 1. The two lines on Monday. The peg gives the size, and the card gives the number of bundles.](figs/01-en.svg)
 
@@ -30,7 +30,7 @@ It takes a long time to say "a card with a $2$ on peg $1$". The laundress writes
 
 $$A=2x+x^2+3x^3,\qquad B=x+2x^2+x^4.$$
 
-A line that is written in this way is called the **generating function** of the numbers on its cards. The number on a card is called a **coefficient**. "Function" is an old name here and promises too much, for nobody will put a number in the place of $x$ today. The sign $x^n$ is only the name of peg $n$, as "Bridge Street $5$" is the name of a house. Two lines are equal if the cards agree on each peg, and only then.
+A line that is written in this way is called the **generating function** of the numbers on its cards. The number on a card is called a **coefficient**. The word "function" is only an old habit here, for nobody will put a number in the place of $x$ today. The sign $x^n$ is only the name of peg $n$, as "Bridge Street $5$" is the name of a house. Two lines are equal if the cards agree on each peg, and only then.
 
 ## Twenty-four parcels on the floor
 
@@ -40,7 +40,7 @@ Oliver looked for a short way to the answer, and he found one before he had look
 
 "Two parcels with one piece in them," read Alice. "Which piece?"
 
-Oliver took a bundle with one shirt and a bundle with one towel, tied them together, and counted. There were two pieces. His card $2\cdot1$ was right, but it hung on the wrong peg.
+Oliver took a bundle with one shirt and a bundle with one towel, tied them together, and counted. There were two pieces. The two parcels were there, but they belonged to peg $2$, and he had hung them on peg $1$.
 
 ![Figure 2. Oliver multiplies along the pegs. But one shirt and one towel are two pieces, so this product belongs to peg 2.](figs/02-en.svg)
 
@@ -63,10 +63,10 @@ There are two ways to come to five. A bundle of $1$ shirt goes with the bundle o
 | No bundle of three towels was tied,
 |     Just one and two and four.
 |
-| Two ones could take the single four,
-|     Three threes had two ways each.
-| So there were two, and then six more,
-|     And eight within her reach.
+| Each of the ones could take the four,
+|     Each three could choose a two.
+| That made two parcels, then six more,
+|     Eight parcels that would do.
 :::
 
 ## Turn one line round
@@ -89,7 +89,7 @@ To find the parcels with $6$ pieces she pulled the lower line one peg further, s
 | Products | $2\cdot1$ | $2\cdot2+1\cdot1$ | $1\cdot2+3\cdot1$ | $2\cdot1+3\cdot2$ | $1\cdot1$ | $3\cdot1$ |
 | Card on the third line | 2 | 5 | 5 | 8 | 1 | 3 |
 
-The cards add up to $2+5+5+8+1+3=24$. No parcel is lost, and none is counted twice.
+The cards add up to $2+5+5+8+1+3=24$. So each parcel is on the line once.
 
 The third line is called the **product** of the two lines. If the cards of the first line are $a_0,a_1,a_2,\dots$ and those of the second are $b_0,b_1,b_2,\dots$, then the card on peg $n$ of the product is
 
@@ -119,9 +119,9 @@ Take shirts that are white or blue, and let a bundle be known only by how many o
 
 Parcels with $3$ pieces need the pegs $0$ to $3$ of both lines and no others, because a parcel of three has no room for four shirts. So the sum has four terms, $1\cdot1+2\cdot1+3\cdot1+4\cdot1=10$, whatever hangs out there in the mist.
 
-![Figure 6. Shirts times towels, for the endless lines. Each slanting stripe collects the pairs whose pegs have the same sum: 1, 3, 6, 10.](figs/06-en.svg)
+![Figure 6. Shirts times towels, for the endless lines. The pegs of the coloured squares add up to 3, and their products add up to 10.](figs/06-en.svg)
 
-It is the same for each peg $n$: only the pegs $0$ to $n$ take part, and the sum has $n+1$ terms. This is the reason why nobody has to walk to the end of the line. The cards may even grow as fast as $1,1,2,6,24,120$ and so on. Since $x$ is only a name and no number, nobody adds up the whole line, and the question of what this endless sum "comes to" is never asked.
+It is the same for each peg $n$: only the pegs $0$ to $n$ take part, and the sum has $n+1$ terms. This is the reason why nobody has to walk to the end of the line. The cards may even grow as fast as $1,1,2,6,24,120$ and so on. Since $x$ is only a name and no number, nobody adds up the whole line, and nobody asks today what this endless sum "comes to".
 
 A line of this kind, with or without an end, is called a **formal power series**. "Formal" means that we work with the written signs and put in no number.
 
@@ -137,13 +137,13 @@ $$1,\ 2,\ 3,\ 4,\ 5,\ 6,\ 5,\ 4,\ 3,\ 2,\ 1.$$
 
 ![Figure 7. The line D times D. The card on peg 7 is the largest: 6 of the 36 throws give 7.](figs/07-en.svg)
 
-If all $36$ throws are equally likely, the sum $7$ has the chance $\tfrac{6}{36}$, and the sum $12$ has only $\tfrac1{36}$.
+If all $36$ throws are equally likely, the chance of a sum is its share of the throws. For $7$ this is $\tfrac{6}{36}$, and for $12$ it is only $\tfrac1{36}$.
 
 Chapter 3 is on the line too. A thing that you may take or leave is the line $1+x$: one way to take nothing, one way to take one. For two things the product is $(1+x)(1+x)=1+2x+x^2$, and for four things
 
 $$(1+2x+x^2)(1+2x+x^2)=1+4x+6x^2+4x^3+x^4.$$
 
-The card $6$ comes from $1\cdot1+2\cdot2+1\cdot1$, and it is $\binom42$, the number of ways to choose $2$ of $4$ things. In general the card on peg $k$ of $(1+x)^n$ is $\binom nk$.
+The card $6$ comes from $1\cdot1+2\cdot2+1\cdot1$, and it is $\binom42$, the number of ways to choose $2$ of $4$ things. It is the same for $n$ things. To get $x^k$ from the $n$ brackets of $(1+x)^n$ one chooses the $k$ brackets that give their $x$, and all others give their $1$. So the card on peg $k$ is $\binom nk$.
 
 ## The road so far
 
@@ -155,9 +155,9 @@ The laundress tied a ribbon round the parcel for the inn and hung the third line
 **Peg and Card**
 
 | Look at the peg to know the size,
-|     The card to know how many.
-| The line runs on beyond all eyes
-|     And does not cost a penny.
+|     The card for the amount.
+| Though more may hang beyond all eyes,
+|     For five, just six pegs count.
 |
 | Now turn one line and let it slide
 |     Until the pegs make five.
@@ -171,7 +171,7 @@ But the endless lines troubled Oliver again. On paper he had written $1+x+x^2+x^
 
 > **Formal power series:** $A(x)=a_0+a_1x+a_2x^2+\cdots$ is another way to write the endless row of numbers $a_0,a_1,a_2,\dots$ The sign $x^n$ marks place $n$. Here $x$ is not a number.
 >
-> **Coefficient:** $[x^n]A(x)=a_n$. Two series are equal exactly when all their coefficients are equal. $A(x)$ is also called the **ordinary generating function** of the numbers $a_n$.
+> **Coefficient:** $[x^n]A(x)=a_n$. Read this as "the card on peg $n$ of the line $A$ is $a_n$". Two series are equal exactly when all their coefficients are equal. $A(x)$ is also called the **ordinary generating function** of the numbers $a_n$.
 >
 > **Sum:** $[x^n](A+B)=a_n+b_n$.
 >
@@ -179,7 +179,7 @@ But the endless lines troubled Oliver again. On paper he had written $1+x+x^2+x^
 >
 > **Counting:** if $a_n$ things of the first kind have size $n$ and $b_n$ things of the second kind have size $n$, then $[x^n](AB)$ is the number of pairs with one thing of each kind whose sizes add up to $n$.
 
-Read $[x^n]A(x)$ as "the card on peg $n$ of the line $A$". The product obeys the rules of school: $AB=BA$, $(AB)C=A(BC)$, $A(B+C)=AB+AC$ and $1\cdot A=A$. A sum of two lines counts something else than a product. It counts single things that are of the first kind or of the second.
+The product obeys the rules of school: $AB=BA$, $(AB)C=A(BC)$, $A(B+C)=AB+AC$ and $1\cdot A=A$. A sum of two lines counts something else than a product. It counts single things that are of the first kind or of the second.
 
 ## Alice's notebook
 

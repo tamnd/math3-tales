@@ -37,7 +37,7 @@ Hãy tìm năm tổng ấy trước khi đọc tiếp. Rồi viết chúng thàn
 
 Viết từ tổng cuối cùng trở lên thì được $2$, $3$, $8$, $5$, $6$. Mà $213\cdot112=23\,856$. Oliver lật hai dải giấy lên xem ai đã mách cho chúng.
 
-Lí do nằm ngay trên dải thứ nhất. Số $213$ gồm ba đơn vị, một chục và hai trăm. Đó là dây $3+x+2x^2$ tại $x=10$, còn $112$ là dây $2+x+x^2$ tại $x=10$. Hai dải giấy cho ra tích của hai dây, và tại $x=10$ thì giá trị của tích ấy bằng tích của hai số. Ở đây không dây nào đứt được, vì dây nào cũng có đầu cuối. Ai đã học đặt tính nhân ở trường thì từ bấy đến nay vẫn nhân những sợi dây mà không biết.
+Lý do nằm ngay trên dải thứ nhất. Số $213$ gồm ba đơn vị, một chục và hai trăm. Đó là dây $3+x+2x^2$ tại $x=10$, còn $112$ là dây $2+x+x^2$ tại $x=10$. Hai dải giấy cho ra tích của hai dây, và tại $x=10$ thì giá trị của tích ấy bằng tích của hai số. Ở đây không dây nào đứt được, vì dây nào cũng có đầu cuối. Ai đã học đặt tính nhân ở trường thì từ bấy đến nay vẫn nhân những sợi dây mà không biết.
 
 Ở trường còn thêm một việc. Số trên thẻ có thể lớn hơn $9$, còn một chữ số thì không. Lấy $14\cdot27$. Hai dây là $4+x$ và $7+2x$, và tích có các thẻ $28$, $15$ và $2$. Mười đơn vị là một chục, nên thẻ $28$ giữ lại $8$ và gửi $2$ sang kẹp kế tiếp. Ở đó $15+2=17$, giữ lại $7$ và gửi đi $1$. Cuối cùng là $2+1=3$. Kết quả là $378$.
 
@@ -100,7 +100,7 @@ Bây giờ hãy đếm gộp tất cả các lá đúng chỗ. Tối hôm ấy, 
 3. Các kẹp có $0,1,4,9,16$. Ở kẹp số $1$ chỉ có số $1$. Từ kẹp số $2$ trở đi, thẻ ở kẹp số $n$ là tổng của hai thẻ trên dây $\frac1{(1-x)^3}$, ở các kẹp số $n-2$ và $n-1$: đầu tiên là $1+3$, rồi $3+6$, rồi $6+10$. Thẻ của $\frac1{(1-x)^3}$ ở kẹp số $n$ có công thức $\binom{n+2}2$, nên tổng ấy là $\frac{n(n-1)}2+\frac{(n+1)n}2=n^2$. Chia thêm một lần cho $1-x$ thì được tổng dồn của các số chính phương, $0,1,5,14,30$.
 4. Lấy sợi dây, bớt đi $4x$ lần chính nó rồi cộng thêm $3x^2$ lần chính nó, thì chỉ còn số $1$ ở kẹp số $1$. Vậy nhãn là $\frac{x}{1-4x+3x^2}=\frac{x}{(1-x)(1-3x)}$. Với dây pha $A\cdot3^n+B$, kẹp số $0$ và số $1$ cho $A+B=0$ và $3A+B=1$, nên $A=\frac12$ và $B=-\frac12$. Thẻ ở kẹp số $n$ là $\frac{3^n-1}2$. Ở kẹp số $10$ là $29\,524$.
 5. Lần lượt có $5$, $5$, $3$ và $1$ cách, tất cả là $14$. Một chiếc áo treo trên sào, kể cả mọi thứ lồng trong nó, là dây $xC$. Hai chiếc như thế cạnh nhau là $x^2C^2$, và ở kẹp số $4$ của dây này có tấm thẻ ở kẹp số $2$ của $C\cdot C$, tức là $1\cdot2+1\cdot1+2\cdot1=5$.
-6. Có, mỗi mảnh cho bảy cách. Mảnh thứ nhất cho phép $5+1$, $4+2$, $4+1+1$, $2+2+2$, $2+2+1+1$, $2+1+1+1+1$ và sáu đồng $1$. Mảnh thứ hai cho phép $6$, $5+1$, $4+2$, $4+1+1$, $3+3$, $3+2+1$ và $2+2+1+1$. Với hóa đơn nào cũng thế. Theo mảnh thứ hai, dây của đồng $k$ là $1+x^k+x^{2k}=\frac{1-x^{3k}}{1-x^k}$. Các dấu ngoặc với $3$, $6$, $9$ và cứ thế tiếp có cả ở trên lẫn ở dưới, nên triệt tiêu. Ở đây cái lò phải nấu ba đồng giống nhau thành một.
+6. Có, mỗi mảnh cho bảy cách. Mảnh thứ nhất cho phép $5+1$, $4+2$, $4+1+1$, $2+2+2$, $2+2+1+1$, $2+1+1+1+1$ và sáu đồng $1$. Mảnh thứ hai cho phép $6$, $5+1$, $4+2$, $4+1+1$, $3+3$, $3+2+1$ và $2+2+1+1$. Với hóa đơn nào cũng thế. Theo mảnh thứ hai, dây của đồng $k$ là $1+x^k+x^{2k}=\frac{1-x^{3k}}{1-x^k}$. Các ngoặc với $3$, $6$, $9$ và cứ thế tiếp có cả ở trên lẫn ở dưới, nên triệt tiêu. Ở đây cái lò phải nấu ba đồng giống nhau thành một.
 7. Một giỏ có số chẵn áo thì chỉ giữ lại các thẻ ở kẹp chẵn của dây $E$. Đó là $\frac12(E(x)+E(-x))$, vì các thẻ ở kẹp lẻ triệt tiêu. Hai giỏ kia gộp lại là $E(2x)$. Tích là $\frac12(E(3x)+E(x))$, nên có $\frac{3^4+1}2=41$ cách.
 8. Đó là dây $\frac x{(1-x)^2}$. Nó giữ được với $x$ nằm giữa $-1$ và $1$, và tại $\frac1{10}$ giá trị của nó là $\frac1{10}:\frac{81}{100}=\frac{10}{81}$. Thẻ ở kẹp số $n$ rơi vào chữ số thứ $n$ sau dấu phẩy. Kẹp số $10$ có số $10$, không vừa một chữ số, nên nó gửi $1$ sang chữ số đứng trước. Ở đó là số $9$. Nó thành $10$, giữ lại $0$ và gửi $1$ sang số $8$. Vậy số $8$ vẫn còn đó, nhưng trên máy tính nó đã thành số $9$.
 9. Với hai con thường loại này, các tổng từ $2$ đến $8$ ra trong $1,2,3,4,3,2,1$ của $16$ cách gieo. Con đã sơn là $x+2x^2+x^3$. Chia ra thì được $x+2x^3+x^5$. Vậy con thứ hai có các mặt $1,3,3,5$.
@@ -115,10 +115,10 @@ Năm giờ chiều, Alice chép cả tuần lên một dải giấy, và dải g
 | Truyện | Câu hỏi | Viết ra điều gì | Rồi sẽ ra sao | Cẩn thận |
 |---|---|---|---|---|
 | Hai bó | Có bao nhiêu cặp cỡ $n$? | Mỗi kẹp một thẻ, $a_0+a_1x+a_2x^2+\cdots$ | Tích: kẹp thì cộng, thẻ thì nhân | Đừng nhân dọc theo từng kẹp |
-| Con tem | Dây không có đầu cuối sao nằm vừa một cái nhãn? | $(1-x)(1+x+x^2+\cdots)=1$ | $\frac1{1-x}$, và phép chia cho tổng dồn | Thẻ $0$ ở kẹp số $0$: không có nghịch đảo |
-| Kẹp năm mươi | Ngoài xa có số mấy? | Dây trừ đi các bản dời của nó | Một phân số, tách theo các dấu ngoặc | Dấu ngoặc xuất hiện hai lần thì thêm thừa số $n+1$ |
+| Con tem | Dây dài vô tận sao nằm vừa một cái nhãn? | $(1-x)(1+x+x^2+\cdots)=1$ | $\frac1{1-x}$, và phép chia cho tổng dồn | Thẻ $0$ ở kẹp số $0$: không có nghịch đảo |
+| Kẹp năm mươi | Ngoài xa có số mấy? | Dây trừ đi các bản dời của nó | Một phân số, tách theo các ngoặc | Ngoặc lặp hai lần thì thêm thừa số $n+1$ |
 | Áo trong áo | Nếu một vật gồm hai vật nhỏ hơn cùng loại? | $C=1+xC^2$ | Một căn bậc hai, và $\frac1{n+1}\binom{2n}n$ | Đoán từ bốn số đầu thì đến năm chiếc áo có thể sai |
-| Ngày trả công | Có mấy cách trả $n$ xu? | Mỗi đồng một thừa số $\frac1{1-x^k}$ | Dấu ngoặc triệt tiêu, hai số cách bằng nhau | $5+1$ và $1+5$ là một cách trả |
+| Ngày trả công | Có mấy cách trả $n$ xu? | Mỗi đồng một thừa số $\frac1{1-x^k}$ | Ngoặc triệt tiêu, hai số cách bằng nhau | $5+1$ và $1+5$ là một cách trả |
 | Bốn cái móc | Nếu các vật có tên? | Các thẻ $\frac{a_n}{n!}$ | Phép nhân cũ tự chọn luôn các tên | Cuối cùng nhân với $n!$ |
 | Tay quay | $x$ có thể là một số không? | Ranh giới $R$ | Bên trong, nhãn cho đúng giá trị | Bên ngoài, dây đứt |
 

@@ -60,7 +60,7 @@ Có thể đọc thấy mấy tấm thẻ đầu ngay trong các chữ số. Nh�
 
 Điều quyết định là trọng lượng thay đổi thế nào từ kẹp này sang kẹp sau. Trọng lượng ở kẹp số $n+1$ bằng trọng lượng ở kẹp số $n$ nhân với $\frac{a_{n+1}}{a_n}\cdot x$. Giả sử càng ra xa, các thương $\frac{a_{n+1}}{a_n}$ càng tiến tới một số $L$. Khi ấy ở ngoài xa, mỗi thẻ nặng gần bằng $Lx$ lần thẻ đứng trước. Nếu $Lx$ nằm giữa $-1$ và $1$ thì sợi dây cư xử như dây toàn số một khi ta quay ít, và nó giữ được. Nếu $Lx$ lớn hơn $1$ hoặc nhỏ hơn $-1$ thì các trọng lượng lớn lên, và nó đứt. Ranh giới là ở $|x|=\frac1L$.
 
-Với người lát đường, các thương là $1;\ 2;\ 1{,}5;\ 1{,}667;\ 1{,}6;\ 1{,}625$, và theo 7.3 chúng tiến tới tỉ lệ vàng $1{,}618\ldots$ Vậy dây của ông giữ được cho đến $\frac1{1{,}618\ldots}=0{,}618\ldots$
+Với người lát đường, các thương là $1;\ 2;\ 1{,}5;\ 1{,}667;\ 1{,}6;\ 1{,}625$, và theo 7.3 chúng tiến tới tỉ số vàng $1{,}618\ldots$ Vậy dây của ông giữ được cho đến $\frac1{1{,}618\ldots}=0{,}618\ldots$
 
 Dây nào cũng có một ranh giới $R$ như thế, dù các thương chẳng tiến tới đâu cả. Thật vậy, giả sử tại một số $r$ nào đó mọi trọng lượng đều không vượt quá một mức cố định $K$. Với $x$ gần $0$ hơn, tấm thẻ ở kẹp số $n$ nặng nhiều nhất là $K$ lần $\left(\frac{|x|}r\right)^n$, và đó là những trọng lượng như của dây toàn số một ở bên trong ranh giới của nó. Vậy ở đó sợi dây cũng giữ được. Ranh giới $R$ gọi là **bán kính hội tụ**: dây giữ được với mọi $|x|<R$, và đứt với mọi $|x|>R$. Còn ngay tại $R$ và $-R$ thì không có quy tắc chung.
 

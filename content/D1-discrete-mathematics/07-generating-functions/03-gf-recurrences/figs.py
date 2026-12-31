@@ -33,14 +33,14 @@ TEXT = {
         first='dây thứ nhất: 0,724 · 1,618ⁿ', second='dây thứ hai, vẽ cao gấp 20 lần', peg='kẹp',
         places=['cổng ở trước', 'cổng ở giữa', 'cổng ở sau'], yes='có áo vàng: 5', no='không có: 4',
         road=[('Quy tắc', 'thẻ sau tính từ thẻ trước'), ('Trừ đi bản sao', 'chỉ còn vài thẻ'), ('Cái nhãn', 'một phân số'),
-              ('Tách dấu ngoặc', 'phân thức đơn giản'), ('Bạn cũ', 'lũy thừa của một số'), ('Thẻ ở kẹp n', 'không phải đi bộ')],
+              ('Tách ngoặc', 'phân thức đơn giản'), ('Bạn cũ', 'lũy thừa của một số'), ('Thẻ ở kẹp n', 'không phải đi bộ')],
         titles=['Năm cách lát lối đi bốn bước bằng đá ngắn và đá dài',
                 'Ba sợi dây: 0, 1, 3, 7, 15; rồi 0, 0, 2, 6, 14; và hiệu của chúng 0, 1, 1, 1, 1',
                 'Các số của t bình trừ t trừ 1 và của 1 trừ x trừ x bình xếp theo thứ tự ngược nhau',
                 'Hai biểu đồ cột. Cột của dây thứ nhất tăng từ 0,724 đến 8,025. Cột của dây thứ hai đổi dấu và nhỏ dần',
                 'Mười hai hình gồm hai viên đá và một cái cổng: ba chỗ đặt cổng, bốn cách tô màu',
                 'Chín hàng hai chiếc áo trắng, xanh, vàng. Năm hàng có áo vàng',
-                'Sáu bước: quy tắc, trừ đi bản sao, cái nhãn, tách dấu ngoặc, bạn cũ, thẻ ở kẹp n']),
+                'Sáu bước: quy tắc, trừ đi bản sao, cái nhãn, tách ngoặc, bạn cũ, thẻ ở kẹp n']),
 }
 
 

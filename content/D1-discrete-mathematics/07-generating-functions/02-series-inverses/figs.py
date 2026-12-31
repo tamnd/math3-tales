@@ -6,13 +6,13 @@ from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
 from sums import CHANGE, DOUBLE, FIB, ONES, PATTERNS, SECOND, TOTALS, UNIT, WATER
 
 sys.path.append(str(Path(__file__).parents[1]))
-from washing import washing
+from washing import key, washing
 
 GREEN, GOLD = '#398d76', '#e3b62f'
 TEXT = {
     'en': dict(
         ones='line S', twin='line xS', rest='S − xS', kitchen='kitchen', salt='salt', b='line B', xb='line x · B', always='always 0', need='1 is needed here',
-        step='peg {}', known='already there', new='new', signs=['2x', '−x', 'x²'], places='in the place of x:',
+        step='step {}', today='new on this day', before='from the days before', known='already there', new='new', signs=['2x', '−x', 'x²'], places='in the place of x:',
         zero='peg 0', bad='1 + x in the place of x', good='2x in the place of x', noend='no end',
         days=['Thu', 'Fri', 'Sat', 'Sun', 'Mon'], each='each day', meter='on the meter', go='divide by 1 − x', back='multiply by 1 − x',
         colours=['white', 'blue', 'yellow'],
@@ -28,9 +28,9 @@ TEXT = {
                 'Six steps: the twin, the label, peg by peg, put in 2x, running totals, k colours']),
     'vi': dict(
         ones='dây S', twin='dây xS', rest='S − xS', kitchen='bếp', salt='muối', b='dây B', xb='dây x · B', always='luôn là 0', need='ở đây cần số 1',
-        step='kẹp {}', known='đã có', new='mới', signs=['2x', '−x', 'x²'], places='đặt vào chỗ của x:',
+        step='bước {}', today='thêm trong ngày', before='từ những ngày trước', known='đã có', new='mới', signs=['2x', '−x', 'x²'], places='đặt vào chỗ của x:',
         zero='kẹp 0', bad='đặt 1 + x vào chỗ của x', good='đặt 2x vào chỗ của x', noend='không dứt',
-        days=['Năm', 'Sáu', 'Bảy', 'CN', 'Hai'], each='mỗi ngày', meter='trên đồng hồ', go='chia cho 1 − x', back='nhân với 1 − x',
+        days=['T5', 'T6', 'T7', 'CN', 'T2'], each='mỗi ngày', meter='trên đồng hồ', go='chia cho 1 − x', back='nhân với 1 − x',
         colours=['trắng', 'xanh', 'vàng'],
         road=[('Dây và bản sao', 'chỉ còn một tấm thẻ'), ('Nhãn 1/(1 − x)', 'nghịch đảo'), ('Từng kẹp một', 'nếu thẻ đầu khác 0'),
               ('Thay x bằng 2x', 'các lũy thừa của 2'), ('Chia cho 1 − x', 'tổng dồn'), ('Làm k lần', 'áo có k màu')],
@@ -78,9 +78,9 @@ def kitchen(t, num):
 
 
 def filling(t, num):
-    s = Sheet(700, 340)
+    s = Sheet(700, 376)
     for row in range(4):
-        y = 40 + row * 78
+        y = 40 + row * 91
         cards = FIB[:row + 1] + ['?'] * (4 - row)
         hot = (row,)
         at = washing(s, 210, y, cards, 88, hot=hot, hot_colour=ORANGE, dim=tuple(range(row + 1, 5)))
@@ -123,7 +123,7 @@ def powers(t, num):
 
 
 def water(t, num):
-    s = Sheet(700, 330)
+    s = Sheet(700, 350)
     base, u = 262, 14
     for x0, values, head, colour in ((40, WATER, t['each'], BLUE), (430, TOTALS, t['meter'], ORANGE)):
         s.text(x0 + 110, 28, head, bold=True)
@@ -137,6 +137,8 @@ def water(t, num):
                 s.rect(x + 2, base - v * u, 36, v * u, colour, opacity=.85)
             s.text(x + 20, base - v * u - 8, v, bold=True)
             s.text(x + 20, base + 22, t['days'][k], size=14)
+    key(s, 440, 314, ORANGE, t['today'], .85)
+    key(s, 440, 338, ORANGE, t['before'], .35)
     s.arrow(290, 128, 412, 128, INK, 2)
     s.text(350, 114, t['go'], size=14)
     s.arrow(412, 188, 290, 188, INK, 2)

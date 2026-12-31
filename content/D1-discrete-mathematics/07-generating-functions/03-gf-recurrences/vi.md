@@ -33,7 +33,7 @@ Một quy tắc dài vô tận đã thành một phân số ngắn. Làm đượ
 
 ## Hai thẻ trên một kẹp
 
-Bây giờ Alice nhìn mẫu số của cái nhãn. Ở đó có hai dấu ngoặc, và cả hai cô đều đã gặp hôm trước. $\dfrac1{1-2x}$ là dây $1,2,4,8,\dots$, còn $\dfrac1{1-x}$ là dây toàn số một. Biết đâu dây của tháp đĩa pha từ hai dây ấy, gồm $A$ lần dây thứ nhất và $B$ lần dây thứ hai?
+Bây giờ Alice nhìn mẫu số của cái nhãn. Ở đó có hai ngoặc, và cả hai cô đều đã gặp hôm trước. $\dfrac1{1-2x}$ là dây $1,2,4,8,\dots$, còn $\dfrac1{1-x}$ là dây toàn số một. Biết đâu dây của tháp đĩa pha từ hai dây ấy, gồm $A$ lần dây thứ nhất và $B$ lần dây thứ hai?
 
 Muốn tìm $A$ và $B$ thì chỉ cần hai kẹp. Ở kẹp số $0$, dây pha có $A+B$, và số này phải bằng $0$. Ở kẹp số $1$ nó có $2A+B$, và số này phải bằng $1$. Số sau lớn hơn số trước đúng $A$, vậy $A=1$ và $B=-1$. Hai kẹp đầu thế là khớp, nhưng các kẹp khác thì chưa nói lên điều gì. Cho nên cô cộng hai phân số như ở trường, bằng cách quy đồng mẫu số:
 
@@ -43,7 +43,7 @@ Cùng một nhãn thì cùng một dây, ở mọi kẹp. Mà thẻ của dây p
 
 $$T_n=2^n-1.$$
 
-Với $n=4$ thì được $16-1=15$, đúng như trên. Với $50$ đĩa thì được $2^{50}-1$, và không ai phải nhấc một chiếc đĩa nào. Viết một phân số thành tổng của những phân số mà mỗi mẫu chỉ có một dấu ngoặc gọi là tách thành **phân thức đơn giản**.
+Với $n=4$ thì được $16-1=15$, đúng như trên. Với $50$ đĩa thì được $2^{50}-1$, và không ai phải nhấc một chiếc đĩa nào. Viết một phân số thành tổng của những phân số mà mỗi mẫu chỉ có một ngoặc gọi là tách thành **phân thức đơn giản**.
 
 ::: {.verse}
 **Hai thẻ một kẹp**
@@ -58,9 +58,9 @@ Với $n=4$ thì được $16-1=15$, đúng như trên. Với $50$ đĩa thì đ
 | Hai người bạn cũ nấp vào bên trong.
 :::
 
-## Dấu ngoặc của người lát đường
+## Hai ngoặc của người lát đường
 
-Người lát đường cũng muốn dây của mình được tách ra như thế. Nhưng mẫu số trên nhãn của ông không có dấu ngoặc nào. Ở đó chỉ có $1-x-x^2$, và Oliver nói ngay là không tách được, vì chẳng có hai số nguyên nào hợp.
+Người lát đường cũng muốn dây của mình được tách ra như thế. Nhưng mẫu số trên nhãn của ông không có ngoặc nào. Ở đó chỉ có $1-x-x^2$, và Oliver nói ngay là không tách được, vì chẳng có hai số nguyên nào hợp.
 
 Đâu cần phải là số nguyên. Ta tìm hai số $g$ và $h$ sao cho $(1-gx)(1-hx)=1-x-x^2$. Nhân ra thì ở kẹp số $1$ có $-(g+h)$, ở kẹp số $2$ có $gh$. Vậy ta cần
 
@@ -70,7 +70,7 @@ Thay $h=1-g$ vào đẳng thức thứ hai: $g(1-g)=-1$, tức là $g^2=g+1$. Đ
 
 $$g=\frac{1+\sqrt5}2\approx1{,}618,\qquad h=\frac{1-\sqrt5}2\approx-0{,}618.$$
 
-Đây không phải là cuộc gặp tình cờ. Với quy tắc "mỗi thẻ bằng tổng hai thẻ đứng trước", Chương 6 viết $t^2-t-1$, còn trên nhãn là $1-x-x^2$. Vẫn là các số $1,-1,-1$ ấy, chỉ xếp theo thứ tự ngược lại, và vì thế dấu ngoặc $t-g$ ở bên kia thành dấu ngoặc $1-gx$ ở bên này.
+Đây không phải là cuộc gặp tình cờ. Với quy tắc "mỗi thẻ bằng tổng hai thẻ đứng trước", Chương 6 viết $t^2-t-1$, còn trên nhãn là $1-x-x^2$. Vẫn là các số $1,-1,-1$ ấy, chỉ xếp theo thứ tự ngược lại, và vì thế ngoặc $t-g$ ở bên kia thành ngoặc $1-gx$ ở bên này.
 
 ![Hình 3. Đa thức của Chương 6 và mẫu số trên nhãn có cùng những con số, xếp ngược thứ tự.](figs/03-vi.svg)
 
@@ -90,9 +90,9 @@ Trên cả hai dây không có lấy một số nguyên, vậy mà ở kẹp nà
 
 Ở kẹp số $10$, cách này cho $88{,}998$, vậy thẻ ghi $89$. Ở kẹp số $50$, Oliver hỏi chiếc máy tính bỏ túi, và nó trả lời $20\,365\,011\,074$. Người lát đường phải ngồi xuống. Ông bảo nếu mỗi giây xem một cách lát thì ông khách sẽ ngồi chọn hơn sáu trăm năm.
 
-## Một dấu ngoặc xuất hiện hai lần
+## Một ngoặc lặp hai lần
 
-Với tháp đĩa và với người lát đường, mẫu số có hai dấu ngoặc khác nhau. Nếu hai dấu ngoặc giống hệt nhau thì sao?
+Với tháp đĩa và với người lát đường, mẫu số có hai ngoặc khác nhau. Nếu hai ngoặc giống hệt nhau thì sao?
 
 Người lát đường có sẵn một dây mẫu cho chuyện này. Ông xếp $n$ viên đá thành một hàng, mỗi viên màu đỏ hoặc màu xanh, rồi đặt một cái cổng vào trước, vào sau, hoặc vào giữa hai viên nào đó. Có $2^n$ cách chọn màu và $n+1$ chỗ đặt cổng. Vậy các thẻ là $(n+1)2^n$: $1,4,12,32$ và cứ thế tiếp. Trên dây thì ta thấy điều ấy như sau: trước cổng là một hàng đá màu, sau cổng là một hàng nữa, và hai độ dài cộng lại bằng $n$. Vậy dây này là một tích,
 
@@ -100,7 +100,7 @@ $$\frac1{1-2x}\cdot\frac1{1-2x}=\frac1{(1-2x)^2}.$$
 
 ![Hình 5. Hai viên đá, đỏ hoặc xanh, và một cái cổng: 3 chỗ đặt cổng nhân 4 cách tô màu là 12 hàng.](figs/05-vi.svg)
 
-Oliver pha như lúc nãy: $A$ lần $\frac1{1-2x}$ và $B$ lần $\frac1{1-2x}$. Nhưng thế thì cũng chỉ là $(A+B)$ lần của một dây duy nhất. Nếu ở kẹp số $0$ nó có $1$ thì ở kẹp số $1$ nó có $2$, chứ không có $4$. Dấu ngoặc kép cần thêm một người bạn cũ nữa, chính là dây $\frac1{(1-2x)^2}$. Các thẻ của dây ấy có được từ $1+2x+3x^2+\cdots=\frac1{(1-x)^2}$ khi đặt $2x$ vào chỗ của $x$. Vậy **dấu ngoặc $1-cx$ xuất hiện hai lần thì trong phép pha có cả thẻ $c^n$ lẫn thẻ $(n+1)c^n$**.
+Oliver pha như lúc nãy: $A$ lần $\frac1{1-2x}$ và $B$ lần $\frac1{1-2x}$. Nhưng thế thì cũng chỉ là $(A+B)$ lần của một dây duy nhất. Nếu ở kẹp số $0$ nó có $1$ thì ở kẹp số $1$ nó có $2$, chứ không có $4$. Ngoặc lặp hai lần cần thêm một người bạn cũ nữa, chính là dây $\frac1{(1-2x)^2}$. Các thẻ của dây ấy có được từ $1+2x+3x^2+\cdots=\frac1{(1-x)^2}$ khi đặt $2x$ vào chỗ của $x$. Vậy **ngoặc $1-cx$ xuất hiện hai lần thì trong phép pha có cả thẻ $c^n$ lẫn thẻ $(n+1)c^n$**.
 
 ## Ít nhất một chiếc áo vàng
 
@@ -122,7 +122,7 @@ Lần nào cũng làm từng ấy việc, và chúng gói vừa trong bốn bư�
 |---|---|---|
 | 1 | Trừ đi các bản sao đã dời, theo đúng quy tắc | $T-2xT=x+x^2+\cdots$ |
 | 2 | Viết cái nhãn | $\dfrac{x}{(1-x)(1-2x)}$ |
-| 3 | Tách nhãn theo các dấu ngoặc | $\dfrac1{1-2x}-\dfrac1{1-x}$ |
+| 3 | Tách nhãn theo các ngoặc | $\dfrac1{1-2x}-\dfrac1{1-x}$ |
 | 4 | Đọc thẻ ở kẹp số $n$ | $2^n-1$ |
 
 ## Con đường đã đi
@@ -152,11 +152,11 @@ Những quy tắc hôm nay đều hiền lành. Mỗi thẻ chỉ tính từ m�
 >
 > **Hàm sinh của dãy là một phân thức:** $\displaystyle\sum_{n\ge0}a_nx^n=\frac{P(x)}{1-c_1x-c_2x^2-\cdots-c_kx^k}$, trong đó $P$ chỉ có các số hạng đứng trước $x^k$. Tử $P$ do $k$ số đầu tiên $a_0,\dots,a_{k-1}$ quyết định. Ngược lại, mỗi phân thức như vậy cho một dãy số thỏa mãn hệ thức truy hồi này.
 >
-> **Phân thức đơn giản:** nếu mẫu là $(1-r_1x)\cdots(1-r_kx)$ với các số $r_1,\dots,r_k$ khác nhau thì $a_n=A_1r_1^n+\cdots+A_kr_k^n$. Nếu dấu ngoặc $1-rx$ xuất hiện $m$ lần thì phần của nó là $r^n$ nhân với một đa thức theo $n$ có bậc nhỏ hơn $m$.
+> **Phân thức đơn giản:** nếu mẫu là $(1-r_1x)\cdots(1-r_kx)$ với các số $r_1,\dots,r_k$ khác nhau thì $a_n=A_1r_1^n+\cdots+A_kr_k^n$. Nếu ngoặc $1-rx$ xuất hiện $m$ lần thì phần của nó là $r^n$ nhân với một đa thức theo $n$ có bậc nhỏ hơn $m$.
 >
 > **Số Fibonacci:** các hệ số của $\dfrac1{1-x-x^2}$ là $\dfrac{g^{n+1}-h^{n+1}}{\sqrt5}$ với $g=\dfrac{1+\sqrt5}2$ và $h=\dfrac{1-\sqrt5}2$.
 
-Đọc kí hiệu lớn $\sum_{n\ge0}$ là "các thẻ ở mọi kẹp từ $0$ trở đi, buộc lại với nhau". Mẫu của phân thức là đa thức đặc trưng của Chương 6 viết ngược lại, và các số $r_i$ là nghiệm của đa thức ấy. Mẫu như vậy lúc nào cũng tách được thành các dấu ngoặc, nếu cho phép dùng số phức. Đó là một định lí của đại số mà ở đây ta tạm tin. Hệ thức có thêm một số hạng phụ thì nhãn có thêm một phân thức. Số $g$ là tỉ số vàng.
+Đọc ký hiệu lớn $\sum_{n\ge0}$ là "các thẻ ở mọi kẹp từ $0$ trở đi, buộc lại với nhau". Mẫu của phân thức là đa thức đặc trưng của Chương 6 viết ngược lại, và các số $r_i$ là nghiệm của đa thức ấy. Mẫu như vậy lúc nào cũng tách được thành các ngoặc, nếu cho phép dùng số phức. Đó là một định lý của đại số mà ở đây ta tạm tin. Hệ thức có thêm một số hạng phụ thì nhãn có thêm một phân thức. Số $g$ là tỉ số vàng.
 
 ## Sổ tay của Alice
 
@@ -166,7 +166,7 @@ Những quy tắc hôm nay đều hiền lành. Mỗi thẻ chỉ tính từ m�
 | Phân thức đơn giản | Hai thẻ trên mỗi kẹp | Đọc một tấm thẻ ở xa |
 | Hai kẹp là đủ | $A+B$ và $2A+B$ | Tìm cách pha |
 | Mẫu số và đa thức đặc trưng | Cùng các con số, đọc ngược lại | Nối Chương 6 với sợi dây này |
-| Dấu ngoặc kép | Cái cổng trong hàng đá màu | Hiểu thừa số $n+1$ |
+| Ngoặc lặp hai lần | Cái cổng trong hàng đá màu | Hiểu thừa số $n+1$ |
 | Số hạng phụ | Ít nhất một chiếc áo vàng | Giải những quy tắc có đuôi |
 
 ## Thử nghĩ xem

@@ -26,14 +26,14 @@ TEXT = {
         ones='đồng 1', twos='đồng 2', both='đồng 1, 2', few='nhiều nhất hai đồng', low='chỉ có đồng 1 và đồng 2',
         odd='chỉ xu lẻ', once='không xu nào lặp', top='trên', bottom='dưới', melt='nấu', saw='cưa',
         road=[('Một cách trả', 'không kể thứ tự'), ('Mỗi loại xu một dây', '1/(1 − x³) cho đồng 3'), ('Điền bảng', 'mỗi thẻ một phép cộng'),
-              ('Cái khay', 'hàng thành cột'), ('Các dấu ngoặc', 'gạch hết số chẵn'), ('Cái lò', 'ai ghép với ai')],
+              ('Cái khay', 'hàng thành cột'), ('Các ngoặc', 'gạch hết số chẵn'), ('Cái lò', 'ai ghép với ai')],
         titles=['Mười một hàng xu có tổng 6, từ một đồng 6 đến sáu đồng 1',
                 'Ba sợi dây: 1, 1, 1, 1, 1, 1, 1; rồi 1, 0, 1, 0, 1, 0, 1; và tích của chúng 1, 1, 2, 2, 3, 3, 4',
                 'Bốn khay khuy áo có một hoặc hai hàng, bên dưới là các khay ấy với hàng đổi thành cột',
                 'Hai danh sách, mỗi bên bốn cách trả 6 xu. Chỉ xu lẻ: 5+1, 3+3, 3+1+1+1, sáu đồng 1. Không xu nào lặp: 6, 5+1, 4+2, 3+2+1',
-                'Các dấu ngoặc với 2, 4, 6, 8, 10, 12 trên một vạch và với 1 đến 6 dưới vạch. Các dấu ngoặc với 2, 4 và 6 bị gạch',
+                'Các ngoặc với 2, 4, 6, 8, 10, 12 trên một vạch và với 1 đến 6 dưới vạch. Các ngoặc với 2, 4 và 6 bị gạch',
                 'Các đồng 5, 3, 3, 1, 1, 1, 1 nấu chảy thành 6, 5, 4',
-                'Sáu bước: một cách trả, mỗi loại xu một dây, điền bảng, cái khay, các dấu ngoặc, cái lò']),
+                'Sáu bước: một cách trả, mỗi loại xu một dây, điền bảng, cái khay, các ngoặc, cái lò']),
 }
 
 
