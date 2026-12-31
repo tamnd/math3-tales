@@ -1,40 +1,54 @@
-"""Checks each number of P1 2.2: the thirty cabs, the witness, the bill, the puzzles, the play and the question on the card."""
+"""The numbers of P1 2.2: the baker calls a cab yellow. All chances are exact, and one long row of evenings checks them."""
+import random
 from fractions import Fraction as F
 
-
-def says(yellow, k, cabs=30, of=10):
-    """Evenings on which the witness says "yellow": those with a yellow cab, those with a blue one."""
-    return yellow * k, (cabs - yellow) * (of - k)
-
-
-def sure(yellow, k, cabs=30, of=10):
-    a, b = says(yellow, k, cabs, of)
-    return F(a, a + b)
+TOWN = {'yellow': 10, 'blue': 90}
+# the chance that a witness says "yellow", given the colour of the cab
+BAKER = {'yellow': F(4, 5), 'blue': F(1, 5)}
+LAMPLIGHTER = {'yellow': F(9, 10), 'blue': F(3, 10)}
+POST = {'yellow': F(7, 10), 'blue': F(1, 10)}
+SHARES = (1, 10, 20, 50)
+PEOPLE, ILL, FOUND, FALSE = 1000, 20, F(95, 100), F(5, 100)
 
 
-def bayes(prior, hit, false):
-    return prior * hit / (prior * hit + (1 - prior) * false)
+def table(before, says):
+    """Four steps: the share before, times how often each kind makes him say it, the sum, and each part over the sum."""
+    parts = {k: before[k] * says[k] for k in before}
+    total = sum(parts.values())
+    return parts, total, {k: v / total for k, v in parts.items()}
+
+
+def town(yellow):
+    return {'yellow': F(yellow), 'blue': F(100 - yellow)}
 
 
 if __name__ == '__main__':
-    # the test in the morning: 25 yellow cards and 25 blue ones, 20 right of each
-    assert F(20, 25) == F(40, 50) == F(4, 5)
-    # the middle of a sixth and four fifths
-    assert (F(1, 6) + F(4, 5)) / 2 == F(29, 60) < F(1, 2)
-    # the thirty evenings
-    assert (5 * F(4, 5), 25 * F(1, 5), 25 * F(4, 5), 5 * F(1, 5)) == (4, 5, 20, 1)
-    assert sure(5, 8) == F(4, 9) == bayes(F(1, 6), F(4, 5), F(1, 5)) < F(1, 2)
-    assert F(4 + 20, 30) == F(4, 5) and F(20, 21) == 1 - bayes(F(1, 6), F(1, 5), F(4, 5)) and F(1, 21) < F(1, 20)
-    assert F(1, 6) * F(4, 5) == F(4, 30) and F(1, 6) * F(4, 5) + F(5, 6) * F(1, 5) == F(9, 30) == F(3, 10)
-    assert F(4, 30) / F(9, 30) == F(4, 9) and F(1, 6) < F(4, 9) and 2 * F(5, 9) > 1
-    # puzzles
-    assert bayes(F(1, 4), F(9, 10), F(1, 10)) == F(3, 4) and 40 * F(1, 4) * F(9, 10) == 9 and 40 * F(3, 4) * F(1, 10) == 3
-    assert bayes(F(1, 100), F(99, 100), F(1, 100)) == F(1, 2) and 10000 * F(1, 100) * F(99, 100) == 99 == 10000 * F(99, 100) * F(1, 100)
-    # the play
-    assert [y for y in range(31) if sure(y, 8) > F(1, 2)][0] == 7 and sure(6, 8) == F(1, 2)
-    assert [y for y in range(1, 31) if sure(y, 9) < F(1, 2)] == [1, 2] and sure(3, 9) == F(1, 2)
-    assert [k for k in range(11) if sure(5, k) == F(1, 6)] == [5] and sure(5, 0) == 0 and sure(5, 10) == 1
-    assert [k for k in range(11) if sure(5, k) in (0, 1)] == [0, 10]
-    # the card
-    assert round(float(bayes(F(15, 100), F(4, 5), F(1, 5))), 2) == .41
-    print('P1 2.2: all numbers agree')
+    parts, total, after = table(TOWN, BAKER)
+    assert parts == {'yellow': 8, 'blue': 18} and total == 26 and after == {'yellow': F(4, 13), 'blue': F(9, 13)}
+    assert round(4 / 13, 2) == .31 and round(9 / 13, 2) == .69 and round(4 / 13, 3) == .308
+    # when he says blue
+    parts, total, after = table(TOWN, {k: 1 - v for k, v in BAKER.items()})
+    assert parts == {'yellow': 2, 'blue': 72} and total == 74 and round(72 / 74, 2) == .97 and 8 + 72 == 80
+    # with chances instead of cabs
+    parts, total, after = table({'yellow': F(1, 10), 'blue': F(9, 10)}, BAKER)
+    assert parts['yellow'] == F(8, 100) and parts['blue'] == F(18, 100) and total == F(26, 100) and after['yellow'] == F(4, 13)
+    # other towns
+    got = [table(town(n), BAKER) for n in SHARES]
+    assert [g[0]['yellow'] for g in got] == [F(4, 5), 8, 16, 40] and [g[0]['blue'] for g in got] == [F(99, 5), 18, 16, 10]
+    assert [g[2]['yellow'] for g in got] == [F(4, 103), F(4, 13), F(1, 2), F(4, 5)] and round(4 / 103, 2) == .04 and F(4, 5) + F(99, 5) == F(103, 5)
+    # other witnesses
+    assert table(TOWN, LAMPLIGHTER)[0] == {'yellow': 9, 'blue': 27} and table(TOWN, LAMPLIGHTER)[2]['yellow'] == F(1, 4)
+    assert table(TOWN, POST)[0] == {'yellow': 7, 'blue': 9} and table(TOWN, POST)[2]['yellow'] == F(7, 16) and round(7 / 16, 2) == .44
+    # the test: 1000 people
+    ill, well = ILL * FOUND, (PEOPLE - ILL) * FALSE
+    assert ill == 19 and well == 49 and ill + well == 68 and round(19 / 68, 2) == .28 and 980 - 49 == 931 and 931 + 1 == 932
+    # three companies: a partition with three cases (think about it)
+    three = table({'yellow': 10, 'blue': 60, 'green': 30}, {'yellow': F(4, 5), 'blue': F(1, 5), 'green': F(1, 5)})
+    assert three[2]['yellow'] == F(4, 13)
+    # an estimate as a second way: 200000 evenings, fixed start
+    rng, said, right = random.Random(22), 0, 0
+    for _ in range(200_000):
+        yellow = rng.random() < .1
+        if rng.random() < (.8 if yellow else .2):
+            said, right = said + 1, right + yellow
+    assert abs(right / said - 4 / 13) < .008
