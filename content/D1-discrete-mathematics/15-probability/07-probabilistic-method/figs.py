@@ -1,25 +1,27 @@
-"""The six pictures of D1 15.7, drawn from the numbers of sums.py."""
+"""The seven pictures of D1 15.7, drawn from the numbers of sums.py."""
 from itertools import combinations
 from math import cos, log10, pi, sin
 
 from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
-from sums import DULL, GOOD, QUARRELS, SIZES, SPLIT, mean_dull
+from sums import CLUBS, DULL, GOOD, QUARRELS, SIZES, SPLIT, mean_dull
 
 TEXT = {
     'en': dict(seat='number of seatings', parted='quarrels parted', mean='mean', table=['this table', 'the other table'], plans='number of plans', dull='dull groups of four',
                weather='weather', fish='fish', bad='one dull group', good='no dull group', group='guests in a group', number='mean number of dull groups', must='a plan must exist', silent='the method says nothing',
-               road=[('The mean', 'not all lie below it'), ('Quarrels', 'at least 4 of 7'), ('Dull groups', 'mean 0.47: some plan has 0'),
-                     ('23 guests', 'mean 0.234: a plan exists'), ('253 coins', 'a likely plan, not checked'), ('Mean above 1', 'no answer at all')],
+               road=[('The mean', 'at least 4 of 7 quarrels'), ('Dull groups', 'mean 0.47: some plan has 0'), ('23 guests', 'mean 0.234: a plan exists'),
+                     ('253 coins', 'a likely plan, not checked'), ('Mean above 1', 'no answer at all'), ('Four clubs', 'a good plan, and checked')],
                titles=['Columns 2, 2, 12, 12, 18, 18 for 0 to 5 parted quarrels, with the mean 3.5', 'Six musicians at two tables; five quarrels go across, two stay at one table',
                        'Columns for 0, 1, 2 and more dull groups; the column at 0 has 22484 plans', 'Six guests with 15 lines in two colours: left four guests joined by blue lines only, right two threes',
-                       'Dots on a ladder of powers of ten for groups of 4 to 8; 7 and 8 lie below 1', 'Six boxes with arrows: the mean, quarrels, dull groups, 23 guests, 253 coins, mean above 1']),
+                       'Dots on a ladder of powers of ten for groups of 4 to 8; 7 and 8 lie below 1', 'Four circles with 6, 6, 6 and 5 guests, marked fish, and six lines between the circles, marked weather',
+                       'Six boxes with arrows: the mean, dull groups, 23 guests, 253 coins, mean above 1, four clubs']),
     'vi': dict(seat='số cách xếp chỗ', parted='số mối bất hòa được tách', mean='trung bình', table=['bàn này', 'bàn kia'], plans='số sơ đồ', dull='số nhóm tẻ bốn người',
                weather='thời tiết', fish='giá cá', bad='một nhóm tẻ', good='không có nhóm tẻ', group='số người trong nhóm', number='số nhóm tẻ trung bình', must='phải có sơ đồ', silent='cách làm này không nói gì',
-               road=[('Trung bình', 'không thể đều ở dưới'), ('Mối bất hòa', 'ít nhất 4 trong 7'), ('Nhóm tẻ', '0,47: có sơ đồ được 0'),
-                     ('23 khách', '0,234: phải có sơ đồ'), ('253 đồng xu', 'dễ tốt, chưa kiểm tra'), ('Lớn hơn 1', 'chẳng có câu trả lời')],
+               road=[('Trung bình', 'ít nhất 4 trong 7 mối'), ('Nhóm tẻ', '0,47: có sơ đồ được 0'), ('23 khách', '0,234: phải có sơ đồ'),
+                     ('253 đồng xu', 'dễ tốt, chưa kiểm tra'), ('Lớn hơn 1', 'chẳng có câu trả lời'), ('Bốn hội', 'tốt, và đã kiểm tra')],
                titles=['Các cột 2, 2, 12, 12, 18, 18 cho 0 đến 5 mối bất hòa được tách, trung bình là 3,5', 'Sáu nhạc công ở hai bàn; năm mối bất hòa bắc ngang, hai mối còn chung bàn',
                        'Các cột cho 0, 1, 2 nhóm tẻ và nhiều hơn; cột ở số 0 có 22484 sơ đồ', 'Sáu khách với 15 đoạn nối hai màu: bên trái bốn khách chỉ nối bằng nét xanh, bên phải là hai bộ ba',
-                       'Các chấm trên thang lũy thừa của mười cho nhóm 4 đến 8 người; 7 và 8 nằm dưới 1', 'Sáu ô nối bằng mũi tên: trung bình, mối bất hòa, nhóm tẻ, 23 khách, 253 đồng xu, lớn hơn 1']),
+                       'Các chấm trên thang lũy thừa của mười cho nhóm 4 đến 8 người; 7 và 8 nằm dưới 1', 'Bốn vòng tròn có 6, 6, 6 và 5 khách, ghi giá cá, và sáu đoạn nối giữa các vòng, ghi thời tiết',
+                       'Sáu ô nối bằng mũi tên: trung bình, nhóm tẻ, 23 khách, 253 đồng xu, lớn hơn 1, bốn hội']),
 }
 
 
@@ -102,8 +104,8 @@ def six(t, num):
 def ladder(t, num):
     s = Sheet(700, 370)
     X, Y = (lambda k: 130 + (k - 4) * 80), (lambda m: 180 - 48 * log10(m))
-    s.rect(90, 180, 400, 130, BLUE, None, opacity=.14)
-    s.line(90, 180, 490, 180, INK, 2)
+    s.rect(90, 180, 430, 130, BLUE, None, opacity=.14)
+    s.line(90, 180, 520, 180, INK, 2)
     s.line(90, 44, 90, 310, INK, 1.5)
     for m, w in ((100, '100'), (10, '10'), (1, '1'), (.1, num(.1, 1)), (.01, num(.01, 2))):
         s.line(85, Y(m), 90, Y(m), INK, 1.2)
@@ -111,12 +113,32 @@ def ladder(t, num):
     for k in SIZES:
         m = float(mean_dull(23, k))
         s.dot(X(k), Y(m), INK if m > 1 else BLUE, 7)
-        s.text(X(k) + 13, Y(m) + (-6 if m > 1 else 18 if k == 7 else -8), num(m, 1 if m > 1 else 3 if m > .1 else 4), at='start' if k < 8 else 'end', size=15, bold=True)
+        s.text(X(k) + 14, Y(m) + (-6 if m > 1 else 18 if k == 7 else 5), num(m, 1 if m > 1 else 3 if m > .1 else 4), at='start', size=15, bold=True)
         s.text(X(k), 333, num(k), bold=True)
     s.text(290, 360, t['group'], size=15)
     s.text(20, 24, t['number'], at='start', size=15)
     s.text(505, 120, t['silent'], at='start', size=15)
-    s.text(505, 250, t['must'], at='start', bold=True)
+    s.text(532, 250, t['must'], at='start', bold=True)
+    return s
+
+
+def clubs(t, num):
+    s = Sheet(700, 400)
+    C = [(210, 105), (490, 105), (490, 295), (210, 295)]
+    for (x1, y1), (x2, y2) in combinations(C, 2):
+        s.line(x1, y1, x2, y2, BLUE, 4)
+    for (x, y), n in zip(C, CLUBS, strict=True):
+        s.dot(x, y, INK, 80)
+        s.dot(x, y, SAND, 78)
+        P = [(x + 56 * sin(2 * pi * i / n), y - 56 * cos(2 * pi * i / n)) for i in range(n)]
+        for a, b in combinations(P, 2):
+            s.line(*a, *b, ORANGE, 1.6, dash='6 4')
+        for p in P:
+            s.dot(*p, INK, 8)
+    s.text(350, 92, t['weather'], bold=True, size=17)
+    for x, at in ((118, 'end'), (582, 'start')):
+        for y in (110, 300):
+            s.text(x, y, t['fish'], at=at, bold=True, size=17)
     return s
 
 
@@ -127,7 +149,7 @@ def road(t, num):
 
 
 def draw(lang, t, num):
-    for n, (picture, title) in enumerate(zip((seatings, tables, plans, six, ladder, road), t['titles'], strict=True), 1):
+    for n, (picture, title) in enumerate(zip((seatings, tables, plans, six, ladder, clubs, road), t['titles'], strict=True), 1):
         picture(t, num).save(f'{n:02d}', lang, title)
 
 

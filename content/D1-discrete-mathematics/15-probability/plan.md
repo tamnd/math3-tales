@@ -29,13 +29,14 @@ The question of the chapter: what is a chance, what does a new fact do to it, an
 | 15.5 | Markov and Chebyshev: bounds that hold for each distribution | Without the full distribution one knows nothing | How often can there be 20 millimetres? |
 | 15.5 | The mean of n independent days has a deviation that is smaller by the square root of n | Twice the days, twice the accuracy | How good is the keeper's one in ten? |
 | 15.6 Birthdays and coupons | With 23 people a common birthday has the chance 0.507, because there are 253 pairs | 23 of 365 is about 6 in 100 | One cake and two names |
-| 15.6 | The waiting time has the mean 1/q | After ten packets the picture is due | The cloud that does not come |
+| 15.6 | The waiting time has the mean 1/q | After ten packets the picture is due | The mackerel card that does not come |
 | 15.6 | A full set of n takes n times the sum 1 + 1/2 + ... + 1/n | The last picture costs as much as the first | Oliver drinks tea until three in the morning |
 | 15.6 | The binomial distribution: how many times in n trials | One in ten means once in each ten | Ten packets of tea |
 | 15.7 Probabilistic method | Some outcome is at least the mean and some outcome is at most the mean | To prove that a thing exists one must show it | Seven quarrels and two tables |
 | 15.7 | A count with a mean below 1 is 0 somewhere | A random plan is no argument | A coin for each pair of guests |
 | 15.7 | A mean above 1 says nothing. The plan can exist or not | No proof means that there is no plan | Groups of four and five among 23 guests |
 | 15.7 | To exist, to find and to check are three things | A proof gives the plan | 68 hours of checking before breakfast |
+| 15.7 | The proof does not say that a plan is hard to find. Four clubs of 6, 6, 6 and 5 give one with a simple pattern | A plan from a proof with chances must be found by chance | The four sheets of paper of the cook |
 
 ## The scenes and the endings
 
@@ -47,9 +48,9 @@ The question of the chapter: what is a chance, what does a new fact do to it, an
 | 15.4 | Wednesday evening | A hat stand beside a window | Councillors whose heads changed size | What does an average hide? |
 | 15.5 | Thursday | Two letters with one average | The postman of Dray swims | How many guests make two birthdays on one day likely? |
 | 15.6 | Friday | A cake with two names | Oliver cannot sleep for tea | Is there a plan of the table at which nobody is bored? |
-| 15.7 | Saturday, six o'clock | A proof and no plan | Oliver throws 253 coins | Will it rain? |
+| 15.7 | Saturday, six o'clock | A proof and no plan | Oliver throws 253 coins, and the cook needs none | Will it rain? |
 | Workshop | Saturday, later | A medal | The keeper keeps nine tenths of it | Does a correct method finish before dark? |
 
 ## Facts that all tales share
 
-The keeper writes one word at seven each morning. The book has 1000 mornings: sun 400, cloud 300, fog 200, rain 100. The needle of the barometer had fallen on the evening before 90 of the 100 mornings with rain and before 180 of the 900 others. It says something about the next morning only. The breakfast on the bridge is on Saturday at eight. There are 23 guests at the head table. The mayor stays in his letters.
+The keeper writes one word at seven each morning. The book has 1000 mornings: sun 400, cloud 300, fog 200, rain 100. The needle of the barometer had fallen on the evening before 90 of the 100 mornings with rain and before 180 of the 900 others. It says something about the next morning only. The breakfast on the bridge is on Saturday at eight. There are 23 guests at the head table. The plan of the head table is a list: it says for each two guests what they talk about, the weather or fish. It is not a plan of the seats. There are two plans at the end: the cook takes her four clubs to the bridge, and Oliver keeps the plan of the coins and checks it in the workshop. The mayor stays in his letters.
