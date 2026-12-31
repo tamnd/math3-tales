@@ -23,9 +23,9 @@ It was two o'clock. Three names, Oliver thought, and then there will be tea. At 
 | hat list | three hats | no |
 | list of the lists with a coffee stain | kitchen list, list of all lists | no |
 | list of all lists in the folder | all five lists | yes |
-| list of things made of paper | all five lists, the wrapping paper | yes |
+| list of things made of paper | all five lists, the wrapping paper, the contract | yes |
 
-Most lists do not name themselves. The kitchen list is not a kettle. But some do, and there is nothing wrong with it. A list of things made of paper would even be false if it left itself out.
+Most lists do not name themselves. The kitchen list is not a kettle. But some do, and there is nothing wrong with it. A list of things made of paper has to name itself, because it is made of paper.
 
 So Oliver wrote on the clean sheet: kitchen list, hat list, list of the lists with a coffee stain. He put a full stop after it and stood up.
 
@@ -48,7 +48,7 @@ It would be possible that he was only clumsy, and that somebody with a better ru
 | It names itself | Only lists that do not name themselves are on it, so it is not on it | It does not name itself |
 | It does not name itself | All lists that do not name themselves are on it, so it is on it | It names itself |
 
-Each answer brings its own opposite with it. A third answer does not exist. So the supposition was wrong, and the supposition was that there is such a list. This is a proof by contradiction, as in Chapter 3. Thinking longer does not help, and a better rubber does not help. *There is no such list*.
+Each answer brings its own opposite with it. A third answer does not exist. So the supposition was wrong, and the supposition was that there is such a list. This is a proof by contradiction, as in Chapter 3. A better rubber would not have helped. *There is no such list*.
 
 ![Figure 3. Both ways lead to the opposite of where they began.](figs/03-en.svg)
 
@@ -67,18 +67,20 @@ Alice knew the riddle in another coat. In a village there is a barber, himself a
 |     And let the neighbours in.
 |
 | At night he stood before the glass
-|     And held the brush, and stopped.
-| For if he shaved, he must not shave,
-|     And must, once it was dropped.
+|     And did not know his part:
+| For if he shaves, he must not shave,
+|     And if he stops, must start.
 :::
 
 Here nobody is frightened. One says that there is no such barber, and that the sign is a joke. A sign can promise something that no man can keep.
 
-With sets it was more serious. For a long time people had believed that every description makes a set: you say a property, and all things with this property are a set. It is a free rule, without a box from which one takes the things:
+With sets it was more serious. At first many people thought it clear that every description makes a set: you say a property, and all things with this property are a set. It is a free rule, without a box from which one takes the things:
 
 $$R=\{x\mid x\notin x\}$$
 
 This is Oliver's sheet in signs. $x$ is any set, and "$x\notin x$" says that $x$ is not one of its own elements. Is $R\in R$? If yes, then no. If no, then yes. This is **Russell's paradox**, and it shows that the free rule cannot be right.
+
+A list can name itself. Can a *box* lie in itself? None of the boxes in this chapter does. $\varnothing$ has nothing in it at all, and the things in $\mathbb N$ are numbers, not $\mathbb N$. The usual rules for sets even forbid it. But that does not save the free rule. If no set lies in itself, then $R$ has to hold *all* sets, and so it has to hold $R$ too.
 
 One might say that this is one bad case, and one simply never asks about $R$. But a contradiction does not stay where it is. Whoever has both "$P$" and "not $P$" can get any sentence out of them, for example $1=2$. First: $P$ is true, so "$P$ or $1=2$" is true. Second: $P$ is not true, so it must be the other part. With such rules everything can be proved, and then a proof is worth nothing.
 
@@ -98,19 +100,24 @@ Oliver was right about one thing: he *had* written a list with three names, and 
 
 Quonna unrolled her contract and read clause 4 aloud once more, as on Monday: "A new box is filled only from a box that is there already." Then she took the pencil from behind her left ear, and in the title she put three words between: *List of all lists **in the folder** that do not name themselves.*
 
-Now the question of Professor Abel has an answer. The new list lies on the stairs and not in the folder. So it need not be on its own sheet, although it does not name itself. Three names, full stop, done.
+Now the question of Professor Abel has an answer. The new list lies on the stairs and not in the folder. But the title now speaks only about lists in the folder, and so it says nothing at all about the new one. It does not name itself, and nobody asks for it to be written in. Three names, full stop, done.
 
 In signs: from a set $A$ that is there already, one may pick out by a property.
 
 $$R_A=\{x\in A\mid x\notin x\}$$
 
-This is a set, and there is no contradiction. The old reasoning does not break anything now, it teaches something: if $R_A$ were an element of $A$, the paradox would be back. So $R_A\notin A$. For *each* set $A$ there is something that is not in it. Therefore there is no set of all sets, and no box for everything. That was still open since the shelf in 4.5.
+This is a set, and there is no contradiction. But is $R_A$ itself one of the things in $A$? Suppose that it is. Then there are two cases again.
+
+- If $R_A\in R_A$, it has the property of all things in $R_A$, and that is $R_A\notin R_A$.
+- If $R_A\notin R_A$, it is a thing in $A$ with the property, so it was picked out: $R_A\in R_A$.
+
+Both cases break. So it was wrong to suppose that $R_A$ is in $A$, and we have $R_A\notin A$. For *each* set $A$ there is something that is not in it. Therefore there is no set of all sets, and no box for everything. That was still open since the shelf in 4.5.
 
 ![Figure 5. The new list is made of things in the folder, and it lies outside.](figs/05-en.svg)
 
-There is a second way out, and some computer programs that check proofs go this way. You can picture such a program as a clerk behind a small window, who reads each step and says yes or no. For each thing the clerk wants to know first what kind of thing it is. One kind is *natural number*. Another is *set of natural numbers*, in the language of the clerk `Set ℕ`, and a set of this kind takes in only numbers. Then $x\in x$ is neither true nor false. It cannot be handed in, because $x$ would have to be a number and a set of numbers at once. Such a kind is called a **type**. It is also the reason why many programming languages refuse to run before they start, if you put a word where a number has to stand.
+There is a second way out, and some computer programs that check proofs go this way. Think of a clerk behind a small window, who asks first of each thing what kind it is. Is $7$ in $\{1,7,9\}$? On the left stands a number, on the right a set of numbers. The clerk takes this question, and the answer is yes. Is $\{1,7,9\}$ in $\{1,7,9\}$? Now a set stands where a number has to stand. The question comes back, and there is no yes and no no. So $x\in x$ can never be asked. Such a kind is called a **type**.
 
-![Figure 6. At the window with types. A number fits into a set of numbers. A set does not fit into itself.](figs/06-en.svg)
+![Figure 6. Two questions at the window. The clerk looks at the types first, and only the upper question gets an answer.](figs/06-en.svg)
 
 ## The road so far
 
@@ -147,7 +154,7 @@ On Saturday the house was empty except for some string, a few cups and three hat
 >
 > **What follows:** For each set $A$, the set $\{x\in A\mid x\notin x\}$ is not an element of $A$. So there is no set of all sets.
 
-The sign $\{x\in A\mid P(x)\}$ is read "the set of all $x$ in $A$ with the property $P(x)$". The words "in $A$" look small, and the whole building stands on them. All sets of this chapter were made in this way or from sets that were there: by union, by power set, by product. That these are allowed is written down in further rules, which are called **axioms**.
+The sign $\{x\in A\mid P(x)\}$ is read "the set of all $x$ in $A$ with the property $P(x)$". The words "in $A$" are short, but without them the rule is not safe. A small set can also be written down thing by thing, and union, power set and product make new sets out of sets that are there. That all this is allowed is written down in further rules. Such first rules are called **axioms**.
 
 ## Alice's notebook
 
@@ -157,7 +164,7 @@ The sign $\{x\in A\mid P(x)\}$ is read "the set of all $x$ in $A$ with the prope
 | "$P$ exactly when not $P$" | The barber's sign | It is false for each $P$, so something supposed was wrong |
 | Diagonal argument | The slanting row, turned round | To make something that is not in the table |
 | $\{x\in A\mid P(x)\}$ | Three more words in the title | The safe rule |
-| Types | The clerk who asks what kind it is | Some questions cannot be handed in |
+| Types | The clerk who asks what kind it is | Some questions are sent back without an answer |
 
 ## Think about it
 

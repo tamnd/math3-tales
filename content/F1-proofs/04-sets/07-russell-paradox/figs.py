@@ -11,31 +11,31 @@ from things import CARD, EDGE, GREEN, RED, block, paper  # noqa: E402
 TEXT = {
     'en': dict(
         names=['Kitchen', 'Hats', 'Coffee stain', 'All lists', 'Paper things'], kitchen=['kettle', 'spoon', 'string', 'duck', 'candle'], hats=['top hat', 'straw hat', 'nightcap'],
-        wrap='wrapping paper', own='names itself', new='New list', add='It does not name itself: write it in!', rub='It names itself: rub it out!', folder='the folder', outside='outside',
+        wrap='wrapping paper', roll='contract', own='names itself', new='New list', add='It does not name itself: write it in!', rub='It names itself: rub it out!', folder='the folder', outside='outside',
         suppose=('Suppose the list is there', 'Is its own name on it?'), ways=[('Yes, it is', 'Only those that do not name'), ('No, it is not', 'All those that do not name')], more='themselves stand here.',
         ends=['So it is not.', 'So it is.'], stop='Both ways break. There is no such list.', turned='turned round',
-        kinds=['a number', 'a set of numbers', 'goes in: yes or no', 'does not go in'], numbers='set of numbers',
-        road=[('The free rule', 'each description makes a set'), ('Contradiction', 'R ∈ R exactly when R ∉ R'), ('Only from a set A', '{x ∈ A | P(x)}'), ('Types', 'x ∈ x cannot be handed in'), ('No set of all sets', 'something is always outside')],
+        kinds=['a number', 'a set of numbers'], answer=['yes', 'comes back'],
+        road=[('The free rule', 'each description makes a set'), ('Contradiction', 'R ∈ R exactly when R ∉ R'), ('Only from a set A', '{x ∈ A | P(x)}'), ('Types', 'x ∈ x is sent back'), ('No set of all sets', 'something is always outside')],
         titles=['Five lists in a folder. The list of all lists and the list of paper things have their own name on them',
                 'Oliver between two sheets of paper: he writes the name in and rubs it out, round and round',
                 'A fork with two ways. From yes comes no, from no comes yes, and both end at: there is no such list',
                 'A table with five rows and five columns. The five places from top left to bottom right are marked, and below is a new row with the opposite in each place',
                 'A folder with five lists, and next to it the new list with three names',
-                'A clerk behind a window. A ball fits into the round hole of a box, a box does not',
+                'A clerk behind a window and two questions. A number in a set of numbers gets the answer yes. A set of numbers in a set of numbers is sent back',
                 'Five blocks: the free rule, the contradiction above it, two ways out, and above the first way: no set of all sets']),
     'vi': dict(
         names=['Đồ bếp', 'Mũ', 'Vết cà phê', 'Mọi bản', 'Đồ bằng giấy'], kitchen=['ấm đun nước', 'thìa', 'cuộn dây', 'vịt gỗ', 'nến'], hats=['mũ chóp cao', 'mũ rơm', 'mũ ngủ'],
-        wrap='giấy gói', own='ghi tên mình', new='Bản mới', add='Nó không ghi tên mình: viết vào!', rub='Nó ghi tên mình: xóa đi!', folder='tập hồ sơ', outside='ở ngoài',
+        wrap='giấy gói', roll='cuộn hợp đồng', own='ghi tên mình', new='Bản mới', add='Nó không ghi tên mình: viết vào!', rub='Nó ghi tên mình: xóa đi!', folder='tập hồ sơ', outside='ở ngoài',
         suppose=('Giả sử có bản danh sách ấy', 'Trên đó có tên của nó không?'), ways=[('Có', 'Ở đây chỉ có những bản'), ('Không', 'Ở đây có mọi bản')], more='không ghi tên mình.',
         ends=['Vậy là không.', 'Vậy là có.'], stop='Cả hai đường đều hỏng. Không có bản nào như thế.', turned='lật ngược',
-        kinds=['một số', 'một tập hợp số', 'vào được: có hoặc không', 'không vào được'], numbers='tập hợp số',
-        road=[('Quy tắc thả cửa', 'mô tả nào cũng cho tập hợp'), ('Mâu thuẫn', 'R ∈ R khi và chỉ khi R ∉ R'), ('Chỉ lấy từ một tập hợp A', '{x ∈ A | P(x)}'), ('Kiểu', 'x ∈ x không nộp vào được'), ('Không có tập hợp của mọi tập hợp', 'luôn có thứ ở ngoài')],
+        kinds=['một số', 'một tập hợp số'], answer=['có', 'bị trả lại'],
+        road=[('Quy tắc thả cửa', 'mô tả nào cũng cho tập hợp'), ('Mâu thuẫn', 'R ∈ R khi và chỉ khi R ∉ R'), ('Chỉ lấy từ một tập hợp A', '{x ∈ A | P(x)}'), ('Kiểu', 'x ∈ x bị trả lại'), ('Không có tập hợp của mọi tập hợp', 'luôn có thứ ở ngoài')],
         titles=['Năm bản danh sách trong tập hồ sơ. Danh sách mọi bản và danh sách đồ bằng giấy có ghi tên chính mình',
                 'Oliver ngồi giữa hai tờ giấy: viết tên vào rồi lại xóa đi, cứ thế quay vòng',
                 'Một ngã rẽ hai đường. Từ có ra không, từ không ra có, và cả hai đều dừng ở: không có bản nào như thế',
                 'Một cái bảng năm hàng năm cột. Năm ô từ góc trên bên trái xuống góc dưới bên phải được đánh dấu, bên dưới là hàng mới ngược lại ở từng ô',
                 'Tập hồ sơ có năm bản danh sách, bên cạnh là bản mới với ba cái tên',
-                'Viên thư kí sau ô cửa. Quả bóng lọt qua lỗ tròn của chiếc hộp, chiếc hộp thì không lọt',
+                'Viên thư kí sau ô cửa và hai câu hỏi. Một số trong một tập hợp số thì được trả lời là có. Một tập hợp số trong một tập hợp số thì bị trả lại',
                 'Năm khối: quy tắc thả cửa, bên trên là mâu thuẫn, hai lối ra, và bên trên lối thứ nhất: không có tập hợp của mọi tập hợp']),
 }
 
@@ -56,25 +56,24 @@ def draw(lang, t, num):
 
     s = Sheet(700, 300)
     folder(s, 6, 34, 688, 250, t['folder'])
-    lines = [t['kitchen'], t['hats'], [n[0], n[3]], n, [*n, t['wrap']]]
+    lines = [t['kitchen'], t['hats'], [n[0], n[3]], n, [*n, t['wrap'], t['roll']]]
     for i, words in enumerate(lines):
         x = 16 + 135 * i
         if i > 2:
             s.text(x + 64, 272, t['own'], RED, bold=True, size=15)
-        paper(s, x, 50, 128, words, n[i], mark=(i,) if i > 2 else (), h=200, size=14)
+        paper(s, x, 50, 128, words, n[i], mark=(i,) if i > 2 else (), h=200, size=14, step=22)
         if i in (0, 3):
-            stain(s, x + 98, 222)
+            stain(s, x + 102, 228)
     s.save('01', lang, t['titles'][0])
 
     s = Sheet(700, 330)
     paper(s, 20, 76, 170, n[:3], t['new'], step=28)
     paper(s, 510, 76, 170, [*n[:3], t['new']], t['new'], step=28, mark=(3,))
-    s.add(person('oliver', 350, 300, 1.25))
+    s.add(person('oliver', 350, 276, 1.2))
     s.path('M196 96 C260 38 440 38 498 90', stroke=GREEN, width=3)
     s.arrow(488, 81, 504, 96, GREEN, 3)
     s.text(350, 34, t['add'], GREEN, bold=True)
-    s.path('M504 226 C480 262 440 282 402 284', stroke=RED, width=3)
-    s.path('M298 284 C250 280 216 254 198 222', stroke=RED, width=3)
+    s.path('M504 226 C470 306 230 306 200 224', stroke=RED, width=3)
     s.arrow(205, 236, 194, 212, RED, 3)
     s.text(350, 322, t['rub'], RED, bold=True)
     s.save('02', lang, t['titles'][1])
@@ -128,26 +127,22 @@ def draw(lang, t, num):
     s.save('05', lang, t['titles'][4])
 
     s = Sheet(700, 310)
-    s.rect(20, 20, 190, 250, '#d9cdb8', EDGE, 3, r=4)
-    s.rect(44, 44, 142, 166, '#fffdf5', EDGE, 3)
-    s.add(person('officer', 115, 268, 1.45))
-    s.rect(22, 212, 186, 57, '#d9cdb8')
-    for i in range(5):
-        s.line(62 + 26 * i, 46, 62 + 26 * i, 208, '#8a939c', 2)
-    s.rect(34, 208, 162, 12, EDGE)
-    for y, k in ((30, 0), (170, 1)):
-        s.rect(480, y, 130, 100, CARD, EDGE, 3, r=3)
-        s.add(f'<circle cx="480" cy="{y + 50}" r="21" fill="#3b3a36"/>')
-        s.text(558, y + 124, t['numbers'], size=15)
-        if k:
-            s.rect(270, y + 6, 114, 88, CARD, EDGE, 3, r=3)
-            s.add(f'<circle cx="270" cy="{y + 50}" r="18" fill="#3b3a36"/>')
-        else:
-            s.add(f'<circle cx="326" cy="{y + 50}" r="17" fill="{BLUE}"/>')
-            s.text(326, y + 56, '7', '#fff', bold=True, size=18)
-        s.arrow(394 if k else 352, y + 50, 450, y + 50, RED if k else GREEN, 3.5)
-        s.text(326, y + (124 if k else 94), t['kinds'][k], size=15)
-        s.text(650, y + 62, '✗' if k else '✓', RED if k else GREEN, bold=True, size=36)
+    s.rect(14, 20, 170, 250, '#d9cdb8', EDGE, 3, r=4)
+    s.rect(34, 44, 130, 166, '#fffdf5', EDGE, 3)
+    s.add(person('officer', 99, 268, 1.45))
+    s.rect(16, 212, 166, 57, '#d9cdb8')
+    s.rect(26, 208, 146, 12, EDGE)
+    for y, k in ((20, 0), (164, 1)):
+        colour = RED if k else GREEN
+        s.rect(206, y, 330, 118, '#fffdf5', GREY, 1.5, r=4)
+        s.text(371, y + 42, ('7 ∈ {1, 7, 9} ?', '{1, 7, 9} ∈ {1, 7, 9} ?')[k], bold=True, size=22)
+        for x, w, words, tint in ((214, 146, t['kinds'][k], '#fbd9d3' if k else '#dbe8f5'), (382, 146, t['kinds'][1], '#dbe8f5')):
+            s.rect(x, y + 68, w, 36, tint, RED if k and x < 300 else INK, 1.5, r=16)
+            s.text(x + w / 2, y + 91, words, size=15)
+        s.text(371, y + 92, '∈', bold=True, size=20)
+        s.arrow(544, y + 58, 574, y + 58, colour, 3.5)
+        s.text(634, y + 54, '✗' if k else '✓', colour, bold=True, size=34)
+        s.text(634, y + 84, t['answer'][k], colour, bold=True, size=16)
     s.save('06', lang, t['titles'][5])
 
     s = Sheet(700, 380)

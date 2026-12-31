@@ -3,7 +3,7 @@ from itertools import product
 
 LISTS = ('kitchen', 'hats', 'stain', 'all', 'paper')
 NAMES = {'kitchen': {'kettle', 'spoon', 'string', 'duck', 'candle'}, 'hats': {'top', 'straw', 'night'}, 'stain': {'kitchen', 'all'},
-         'all': set(LISTS), 'paper': {*LISTS, 'wrapping paper'}}
+         'all': set(LISTS), 'paper': {*LISTS, 'wrapping paper', 'contract'}}
 TABLE = [[b in NAMES[a] for b in LISTS] for a in LISTS]
 NEW = {a for a in LISTS if a not in NAMES[a]}
 
@@ -24,6 +24,7 @@ if __name__ == '__main__':
     for a in (e, one, both, frozenset({both, e})):
         r = frozenset(x for x in a if x not in x)
         assert r not in a and r == a
+    assert 7 in {1, 7, 9}
     # question 1: a folder with three lists
     t = {'a': {'a', 'b'}, 'b': {'a'}, 'c': {'c'}}
     assert {k for k in t if k not in t[k]} == {'b'} and {'b'} not in t.values()
