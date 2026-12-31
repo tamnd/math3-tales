@@ -39,6 +39,9 @@ if __name__ == '__main__':
     assert round(ten, 5) == 1.54977 and round(ten + 1 / 11, 5) == 1.64068 and round(ten + 1 / 10, 5) == 1.64977
     assert round(pi ** 2 / 6, 5) == 1.64493 and ten + 1 / 11 < pi ** 2 / 6 < ten + 1 / 10
     assert Q(1, 10) - Q(1, 11) == Q(1, 110)
+    assert (round(4 * (ten + 1 / 11), 3), round(4 * (ten + 1 / 10), 3), round(4 / 110, 3)) == (6.563, 6.599, .036)
+    assert Q(4, 20 * 21) < Q(1, 100) < Q(4, 19 * 20)
+    assert all(0 < 1 / k - log((k + 1) / k) for k in range(1, 500)) and all(log((n + 1) / n) < 1 / n for n in range(1, 500))
     assert pi ** 2 / 6 - stairs(99, 2) > .01 > pi ** 2 / 6 - stairs(100, 2)
     # the stairs of the neighbour
     for n, h, lg, d in ((10, 2.929, 2.303, .626), (100, 5.187, 4.605, .582), (1000, 7.485, 6.908, .578), (10000, 9.788, 9.210, .577)):
