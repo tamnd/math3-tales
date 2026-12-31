@@ -1,43 +1,46 @@
-"""The sums of F1 6.5: the ages of the Oven, the last digits, the eight questions of the play, the remainders and the pairs."""
+"""The numbers of F1 6.5: questions for a guild, sums and products of classes, and whole numbers from pairs."""
 from fractions import Fraction
-from itertools import product
-from math import gcd, isqrt
+
+GUILDS = [(0, 4, 8, 12), (1, 5, 9), (2, 6, 10), (3, 7, 11)]
+QUESTIONS = {'number': lambda n: n, 'odd': lambda n: n % 2 == 1, 'by3': lambda n: n % 3, 'by4': lambda n: n % 4}
+ADD = [[(a + b) % 4 for b in range(4)] for a in range(4)]
+MUL = [[a * b % 4 for b in range(4)] for a in range(4)]
 
 
-def well(g, n, top=600):
-    """Does the question g give one answer in each class modulo n?"""
-    seen = {}
-    return all(seen.setdefault(a % n, g(a)) == g(a) for a in range(top))
+def fit(question):
+    return all(len({question(n) for n in g}) == 1 for g in GUILDS)
 
 
-# the Oven: 36 people, among them 61, 14, 44 and Gavonn with 53, together 1476. Long Sleeves left out the apprentice
-ages = [61, 14, 44, 53, 19, 22, 23, 25, 27, 28, 30, 31, 33, 35, 36, 37, 38, 39, 40, 41, 42, 43, 45, 46, 47, 48, 49, 50, 51, 52, 54, 55, 56, 58, 59, 45]
-assert len(ages) == 36 and sum(ages) == 1476 and sum(ages)-14 == 1462 and sum(ages) % 10 == 6 != 1462 % 10
-s = 0
-for a in ages: s = (s+a) % 10  # what Short Sleeves does
-assert s == 6 and 30 in ages and (sum(ages)-30) % 10 == 6  # somebody who is thirty would not be missed
-# last digits: a 7 and an 8 give a 5, and tens never reach the last place
-assert all((a+b) % 10 == 5 for a in range(7, 2000, 10) for b in range(8, 2000, 10))
-for n in range(1, 13):
-    for a, b, k, m in product(range(n), range(n), range(-2, 3), range(-2, 3)):
-        x, y = a+n*k, b+n*m
-        assert (x+y-a-b) % n == 0 and (x*y-a*b) % n == 0 and x*y-a*b == n*(x*m+k*b)
-assert (10+4) % 12 == 2 and len({a % 12 for a in range(-50, 50)}) == 12
-# the pairs
-P = list(product(range(9), repeat=2)); same = lambda p, q: p[0]+q[1] == p[1]+q[0]
-assert same((3, 1), (4, 2)) and same((4, 2), (7, 5)) and all(same(p, q) == (p[0]-p[1] == q[0]-q[1]) for p in P for q in P)
-assert all(sum(1 for m in range(9) for q in {(m, 0), (0, m)} if same(p, q)) == 1 for p in P)
-# puzzle 1: the four questions to the numbers that end with 4
-G = range(4, 1000, 10); square = lambda a: isqrt(a)**2 == a
-assert {a % 2 for a in G} == {0} and {a*a % 10 for a in G} == {6} and len({a % 4 == 0 for a in G}) == 2 and square(4) and not square(14)
-# puzzle 2 and 3
-assert well(lambda a: 2*a % 6, 6) and not well(lambda a: a % 4, 6) and 0 % 6 == 6 % 6 and 0 % 4 != 6 % 4
-assert [q for m in range(1, 9) for q in ((m, 0), (0, m)) if same((2, 7), q)] == [(0, 5)] and 2-7 == -5
-# the play: eight questions to the numbers 0 to 23 in six guilds. Four can be put to a guild and four cannot
-Q = [(lambda a: a % 2, True), (lambda a: a % 4 == 0, False), (lambda a: a % 3, True), (lambda a: len(str(a)), False),
-     (lambda a: 2*a % 6, True), (square, False), (lambda a: a*a % 6, True), (lambda a: a//2 % 6, False)]
-for g, ok in Q: assert well(g, 6, 24) == ok == well(g, 6)
-# the card: in the fifth row of Farey 1/4, 1/3 and 2/5 are neighbours, and with 2/8 one gets 4/13
-F5 = sorted({Fraction(a, b) for b in range(1, 6) for a in range(b+1) if gcd(a, b) == 1}); i = F5.index(Fraction(1, 3))
-assert F5[i-1:i+2] == [Fraction(1, 4), Fraction(1, 3), Fraction(2, 5)] and Fraction(1+2, 4+5) == Fraction(1, 3) != Fraction(2+2, 8+5) == Fraction(4, 13)
-print('F1 6.5: all sums are right')
+def alike(p, q):
+    return p[0] + q[1] == p[1] + q[0]
+
+
+def short(p):
+    m = min(p)
+    return p[0] - m, p[1] - m
+
+
+if __name__ == '__main__':
+    assert [fit(QUESTIONS[k]) for k in ('number', 'odd', 'by3', 'by4')] == [False, True, False, True]
+    assert [[QUESTIONS[k](n) for n in GUILDS[3]] for k in ('number', 'odd', 'by3', 'by4')] == [[3, 7, 11], [True] * 3, [0, 1, 2], [3] * 3]
+    assert [(a + b, (a + b) % 4, a * b, a * b % 4) for a, b in ((1, 2), (5, 6), (9, 10))] == [(3, 3, 2, 2), (11, 3, 30, 2), (19, 3, 90, 2)]
+    for n in range(1, 9):
+        for a in range(-9, 10):
+            for b in range(-9, 10):
+                for k in range(-2, 3):
+                    assert ((a + n * k) + (b + n) - (a + b)) % n == 0 == ((a + n * k) * (b + n) - a * b) % n
+    assert (10 + 4) % 12 == (22 + 4) % 12 == (34 + 16) % 12 == 2 and (5 + 9) % 12 == 2 and 5 * 9 == 45 and 45 % 12 == 9
+    grid = [(a, b) for a in range(8) for b in range(8)]
+    for p in grid:
+        assert alike(p, p) and alike(p, short(p)) and 0 in short(p)
+        for q in grid:
+            assert alike(p, q) == alike(q, p) == (p[0] - p[1] == q[0] - q[1])
+            assert alike((p[0] + 7, p[1] + 1), (p[0] + 6, p[1]))
+    assert alike((7, 5), (2, 0)) and alike((2, 7), (0, 5)) and short((2, 7)) == (0, 5) and 7 + 0 == 5 + 2 and 2 + 5 == 7 + 0
+    assert (7 + 2, 5 + 7) == (9, 12) and short((9, 12)) == (0, 3) == short((2 + 0, 0 + 5))
+    assert {a % 4 for a in (0, 6, 12)} == {0, 2} and all((a + 6) % 3 == a % 3 for a in range(20)) and all(2 * (a + 6) % 6 == 2 * a % 6 for a in range(20))
+    assert Fraction(1 + 1, 3 + 2) == Fraction(2, 5) and Fraction(1 + 2, 3 + 4) == Fraction(3, 7)
+    five = sorted({Fraction(a, b) for b in range(1, 6) for a in range(b + 1)})
+    for x, y, z in zip(five, five[1:], five[2:], strict=False):
+        assert y == Fraction(x.numerator + z.numerator, x.denominator + z.denominator)
+    print('ok')

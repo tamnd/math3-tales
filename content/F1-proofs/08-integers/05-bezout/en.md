@@ -1,238 +1,190 @@
 ---
 title: The Two Jugs
+form: 2
+quote: "I still measure four litres. I just do not keep them for long."
+by: "The can with the hole in it"
 ---
 
-::: sofar
-**The story so far.** Tomorrow night the frost comes, and by then the wall beside the eighth gate must stand. The two hundred stones lie ready, all of the same length, for eight rows. Beside the shed there are nine sacks of lime. Each sack needs four litres of water, not three and not five. And since last night one can see the lamp through the can for four litres.
+The mason's mortar has to be mixed with exactly four litres of water. With three it crumbles, and with five it runs away. For this he had a can with marks on its side, and one morning the can had a hole, a small round one, just below the lowest mark. What was left in the yard was a pump, a large tub, and two jugs without any marks. One held $3$ litres and the other $5$.
+
+"Then we take the jug of five and pour a little away," said Oliver.
+
+"How much is a little?" asked the mason, and to that there was no answer.
+
+Can one measure $4$ litres with such jugs? And which other amounts?
+
+![Figure 1. All that is left: a pump, a tub, and jugs of 3 and 5 litres. The can does not count any more.](figs/01-en.svg)
+
+## A jug can say only one thing
+
+A jug without marks knows one amount for certain, and it knows it only when it is full to the brim. So two things are allowed. One can pour a full jug **into the tub**. And one can fill a jug **from the tub** and tip it out on the grass. The first adds $3$ or $5$ litres, and the second takes $3$ or $5$ away. Pouring from one jug into the other is not allowed here, because the balance is easier to keep without it. The history notes tell of two men who did it.
+
+Alice poured in the small jug three times. Then she filled the large one from the tub and tipped it out.
+
+$$3\cdot3-1\cdot5=4$$
+
+![Figure 2. The water in the tub after each step: 3, 6, 9 and then 4 litres.](figs/02-en.svg)
+
+In the end only the balance counts: how many jugs of each kind went in, less those that came out. A number that is made in this way from $a$ and $b$ is called an **integer combination** of $a$ and $b$. It has the form $a\cdot x+b\cdot y$, and $x$ and $y$ are whole numbers. If one of them is negative, more of these jugs came out than went in. So $4$ is an integer combination of $3$ and $5$, with $x=3$ and $y=-1$. One pours in first and takes out afterwards, because a tub cannot owe anybody water.
+
+Alice went on, and wrote down what she got.
+
+| Litres | Jugs of $3$ | Jugs of $5$ |
+|---:|---:|---:|
+| $1$ | $2$ | $-1$ |
+| $2$ | $-1$ | $1$ |
+| $3$ | $1$ | $0$ |
+| $4$ | $3$ | $-1$ |
+| $5$ | $0$ | $1$ |
+| $6$ | $2$ | $0$ |
+| $7$ | $4$ | $-1$ |
+| $8$ | $1$ | $1$ |
+
+She could have stopped after the first line. Two small jugs in and one large jug out leave **one litre**. Whoever can make one litre can make it again, and again, and so each whole number of litres comes about, as far as the tub is large enough. A hundred litres are $200$ small jugs in and $100$ large ones out. There are shorter ways, but we only asked whether it can be done.
+
+![Figure 3. Two small jugs in and one large jug out, again and again. After each round there is one litre more.](figs/03-en.svg)
+
+## Oliver's wet shoes
+
+On the next day the mason took the two jugs with him to the bridge. In the shed there were two others, for $6$ and for $15$ litres. Oliver wanted to have the four litres ready before anybody came back. He poured in and took out, and after each step he wrote down what was in the tub:
+
+$$6,\ 12,\ 18,\ 3,\ 9,\ 24,\ 18,\ 3,\ 9,\ \dots$$
+
+::: {.verse}
+**Sixty Pourings**
+
+| A fifteen went in, and a six was poured out.
+| Some stayed in the tub, and some wandered about.
+| At sixty he stopped, for his shoes were afloat.
+| "Not four yet," was all that the wet pencil wrote.
 :::
 
-They put a cork into the hole. The water found another one.
+There were sixty numbers on his list, and no $4$. "I haven't found it yet," he said, and he wanted to go on.
 
-"That can's older than I am," said Jorvane. "It was allowed to do that."
+Is it only a matter of patience? The list does not answer that. Sixty attempts without a $4$ prove nothing about the sixty-first. But one look at the jugs does. $3$ divides $6$, and $3$ divides $15$. As we saw in 8.2, it then divides each sum and each difference of them, however many of each one takes:
 
-So on Friday morning she went into the kitchen, and she came back with two jugs. They were made of clay, brown, and without any mark, as jugs are if they are only for milk. "This one's three litres," she said, "and this one's five." She put them down beside the tub. Then she looked at the sun, at the sacks, and at the stones, and then she looked at the bigger jug.
+$$6x+15y=3\cdot(2x+5y)$$
 
-"Five," said Jorvane, "is nearly four."
+So whatever Oliver pours, the number of litres is a multiple of $3$. $4$ is not one. He can empty the pump, and he will never have four litres in the tub. Nobody has to try any longer.
 
-Nobody said anything. Alice thought about it later, again and again, that nobody had said anything.
+![Figure 4. With jugs of 6 and 15 only the multiples of 3 can come. Oliver's numbers all lie on the large marks.](figs/04-en.svg)
 
-They stirred it together, a sack of lime, sand, and five litres of water. It was grey and it shone, and one could spread it nicely. Too nicely. By nine o'clock the first new row lay on the left and on the right, twenty-five stones, and it looked good. At half past nine it looked as if it were crying. The mortar ran out of all the joints, slowly and evenly, down over the foot row and into the grass. Then the stones settled, one a little and the next one a little more, and the row was no longer a row.
+And do all multiples of $3$ come? They do, because $3$ itself comes: two sixes out of one fifteen leave $15-2\cdot6=3$. Repeat this, and you have $6$, $9$, $12$ and so on.
 
-![Figure 1. Friday morning, half past nine. Five is not nearly four.](figs/1-tub.svg)
+## The smallest amount
 
-Jorvane took them all down again. She washed each one. It took until eleven, and she did not let anybody help her.
+With the first jugs the smallest amount was $1$, and everything was a multiple of $1$. With the second it was $3$, and everything was a multiple of $3$. The same happens with any two jugs that hold whole litres.
 
-"That was me," she said when she had finished. "I've been saying *whole or not at all* for forty years. And today I said *nearly*." She turned the empty sack over, and there was nothing in it. "Eight sacks. Eight rows. There isn't one left over now."
+To see why, let us suppose that somebody is wrong about the smallest amount. He has not seen the first line of the table and says that with $3$ and $5$ it is $2$ litres, because $5-3=2$. Then measure the jug of $5$ with this amount. It goes in twice, and something is left: $5=2\cdot2+1$. But what is left can be made too. One pours in a five and takes the two litres out again two times. To take out two litres means to do the recipe backwards, so that a five comes out and a three goes in.
 
-The postman came by and brought a yellow card. *We note that the weather is damp. Please close your windows. The Post Office.* This time Jorvane did not even look at her finger.
+$$5-2\cdot(5-3)=2\cdot3-5=1$$
 
-## Three and five
+So $2$ was not the smallest amount. **What gives it away is the remainder.**
 
-"Then we need four," said Oliver. "Exactly four. And we've got three and five."
+Now for any two jugs. Let $d$ be the smallest amount above $0$ that can be made with them. There is one, by Rule 8 from the board in 8.1, for each full jug is already such an amount. Take any other amount $m$ that can be made, and measure it with $d$. By 8.3 it goes in $q$ times and leaves a remainder $r$ that is smaller than $d$. But the remainder is $m-q\cdot d$. That is: make $m$, and then do the recipe for $d$ backwards, $q$ times. So $r$ can be made as well. If it were above $0$, it would be an amount that can be made and is smaller than the smallest one. There is no such thing. So $r=0$, and $d$ goes into $m$ without a rest.
 
-"Three and then one more," said Jexver.
+![Figure 5. On top the jug of 5, measured with 2 litres. Below any amount m, measured with d. The orange remainder can be made too, and it is smaller.](figs/05-en.svg)
 
-"And how do I get one?"
+**The smallest amount divides every amount that can be made.** In particular it divides the two jugs themselves, for a full jug is an amount as well. So $d$ is a common divisor of the two jugs. Could there be a larger one? Each number that divides both jugs divides each combination of them, and so it divides $d$. Then it is not larger than $d$. So the smallest amount that two jugs can make is their greatest common divisor, and Alice knew from 8.4 how to find that with two cords.
 
-Behind the shed there was a spring, and it had enough water for a whole kingdom. That was not the trouble. One could fill the jugs as often as one liked. One could pour them out into the grass, too. But if a jug was half full, nobody could say if it was half or a bit more than half. There was only full, and there was empty. And one could pour from one jug into the other, until the one was empty or the other was full.
+| Jugs | Smallest amount | Recipe | What can be made |
+|---|---:|---|---|
+| $3$ and $5$ | $1$ | $2\cdot3-1\cdot5$ | every whole number of litres |
+| $6$ and $15$ | $3$ | $-2\cdot6+1\cdot15$ | the multiples of $3$ |
+| $4$ and $6$ | $2$ | $-1\cdot4+1\cdot6$ | the multiples of $2$ |
+| $5$ and $10$ | $5$ | $1\cdot5+0\cdot10$ | the multiples of $5$ |
 
-"And the four have to go into the tub all at once," said Jorvane. "If I give it water in two goes, I get lumps."
+In the first line the smallest amount is $1$. Two numbers with the greatest common divisor $1$ are called **coprime**. $4$ and $9$ are coprime too, for $1=9-2\cdot4$. Such a pair of jugs can make every whole number of litres.
 
-Oliver carried both jugs to the spring. He filled the five. Then he poured from the five into the three until the three was full, for he only wanted to see what would happen.
+## Where the recipe comes from
 
-"Now there's two in here," he said, and looked into the big jug. "Five take away three. I didn't measure that. It just came out." He held the jug on his knees. "Two is good. Two is half."
+That the smallest amount can be made is now certain. But how? With $252$ and $198$ one would not like to look for a recipe by pouring. One does not have to, for the scissors of 8.4 have written it down. Each remainder there was made from the two cords before it, and so in the end from the first two.
 
-"Twice two," said Alice.
+The first remainder is made from the two cords at once:
 
-"Yes, but where do I put it, in the meantime?"
+$$54=252-198$$
 
-He looked at the big jug with the two litres in it, and at the small one, which was full, and at the spring. If you have a pencil, or a kitchen and somebody who does not mind, then do it now, before he does. Two jugs, of three litres and of five. As much water as you like. How do you get exactly four litres into one jug?
+The second was $36=198-3\cdot54$. Put $252-198$ in the place of $54$:
 
-Oliver emptied the small jug into the grass.
+$$36=198-3\cdot252+3\cdot198$$
 
-"In here," he said, and he poured the two litres into it. "They're only waiting." Now the big jug was empty, and he filled it again. Five. And two in the small one. He put one jug against the other, and then he stopped. "There's room for just one more in the small one," he said slowly.
+$$36=4\cdot198-3\cdot252$$
 
-"Then pour," said Jexver.
+There was one $198$, and three more have come. The third was $18=54-36$. Here both are replaced:
 
-"Yes, I'm pouring. But look! I'm pouring *one* litre away out of *five*!"
+$$18=(252-198)-(4\cdot198-3\cdot252)$$
 
-He poured until the small jug was full. Not one drop more. Then he put it down and held up the big jug with both arms, like a cup that one has won, and it slopped over his collar.
+$$18=4\cdot252-5\cdot198$$
 
-"Careful!" said everybody.
+Here $-(-3\cdot252)$ is $+3\cdot252$, by the rule from 8.1. So there are $1+3=4$ long cords, and $1+4=5$ short ones are taken away. The test: $4\cdot252=1008$, $5\cdot198=990$, and the difference is $18$.
 
-![Figure 2. Oliver's six steps. On the left stands the small jug, on the right the big one.](figs/2-six-steps.svg)
+There is more than one recipe. Take five small jugs out and pour three large ones in. This changes nothing, because $3\cdot5-5\cdot3=0$. If one adds it to $3\cdot3-5$, one gets $2\cdot5-2\cdot3$, and that is $4$ litres too.
 
-It was four litres. They stirred it together, and it was grey and did not shine at all. Jorvane put the trowel into it and turned it upside down. The mortar stayed where it was.
+## The same in two tubs
 
-"That," she said, "is four."
+Alice now took a tub for herself and poured in only the jug of $6$. Oliver took another one and poured in only the jug of $15$. When did both tubs hold the same?
 
-## What Jexver wrote
+In hers there were $6,12,18,24,30$ litres, one after the other, and in his $15$ and $30$. So it was at $30$ for the first time, and it would be so again at $60$, at $90$ and so on. A number that both $a$ and $b$ divide is a common multiple of them. The smallest one above $0$ is their **least common multiple**, and for $6$ and $15$ it is $30$.
 
-Jexver had written down each step. After the second tub he had an idea, and he began to add up.
+## The road so far
 
-"You filled the big one twice," he said. "That's ten litres from the spring. And the small one was full twice, and that went into the grass. That's six. Ten take away six." He looked at it for a while. "It doesn't matter in which order. I can just count how often."
+![Figure 6. There cannot be a remainder, so the smallest amount is a common divisor. Each common divisor divides it, so it is the greatest.](figs/06-en.svg)
 
-$$2\cdot5-2\cdot3=4$$
+Oliver had wanted to find out by pouring what cannot be made. Now one looks for the greatest common divisor of the two jugs, and knows it for all amounts at once. His shoes stood on the wall to dry.
 
-"Then I can do one as well," said Alice. "The small one twice, and the big one away once. Six take away five."
+::: {.verse}
+**The Smallest Amount**
 
-They sat down on the empty sack and made a list, while the third tub was drying in the wall.
+| "I'm the least," said the least, "and I fit in each jug.
+| For suppose I left something, a drop for a mug:
+| You could measure that drop, and it's smaller than me,
+| And smaller than least is what nothing can be."
 
-$$\begin{aligned}1&=2\cdot3-1\cdot5\\2&=1\cdot5-1\cdot3\\4&=2\cdot5-2\cdot3\\7&=2\cdot5-1\cdot3\end{aligned}$$
+| With six and fifteen you can pour till you drop.
+| There's never a four, so you may as well stop.
+:::
 
-"And once you've got one," said Oliver, "you've got everything. For five hundred you do it five hundred times."
-
-"Not today," said Jorvane.
-
-## The good jugs
-
-By evening four rows stood, and nothing ran out of them. But it was slow. For each sack somebody had to go to the spring and pour six times and count aloud, and when Oliver had to sneeze in the fourth tub, they had to begin that one again.
-
-Then the carter came with a lantern. He had heard about it. In the village one always heard about everything, he said, and he had thought of something. He had borrowed two jugs from the inn. They were large and white, and each had a handle on which one could have hung a coat. "Six litres," he said. "And fifteen. With those you're finished sooner."
-
-"Now that's a jug," said Jexver.
-
-He took them at once, and he took the lamp and his notebook. "You go and eat," he said. "I'll find the way to four, and then tomorrow we'll only need half the time." He had done nothing but carry since Monday, and he wanted to have found something too.
-
-After supper Alice went to fetch him. He was standing at the spring in water up to his ankles. He had filled two pages. "I've had nine," he said. "And three. And twelve, twice. And then six again. Three's good, isn't it? Three's nearly..."
-
-He looked round for Jorvane, and he did not finish the sentence.
-
-"How long are you going to go on?" asked Alice.
-
-"Till I've got it. If I do all of them, it has to turn up some time." His teeth were chattering. "I'm thorough."
-
-Alice sat down on the edge of the spring and put her hand into the big white jug, and thought of cords. "Nine," she said. "Three. Twelve. Six." Then she said, "Jexver, have you got the rod of three with you?"
-
-He always had all the rods with him.
-
-"It goes into the six," said Alice. "Twice. And it goes into the fifteen, five times. So if you fill one, it goes into what you've got. If you pour one out, there's nothing, and it goes into that. And if you pour from one into the other until it's full, then what's left is one thing take away another thing."
-
-"The hidden stone," said Jexver.
-
-"The hidden stone. It goes into the one and into the other, and so it goes into what's left. So whatever you've got in your jug, at any time, the rod of three goes into it. Tonight and tomorrow, and if you do it till spring." She waited a moment. "Does it go into four?"
-
-Jexver did not need the rod. "Rest one," he said.
-
-The water ran over his boots. He looked at his two pages, and at the good white jugs. "So I needn't try," he said. "Not because it's difficult. Because there isn't any four in there."
-
-"No," said Alice.
-
-He wrote it down with a star, *not tried, but known*. Then he shut the notebook and went to bed. It was the first time since Monday that Jexver had stopped in the middle of something, and Alice told him so. "I didn't stop," said Jexver. "It's finished."
-
-Oliver was still standing there. "And with three and five?" he asked. "Which rod goes into both of those?"
-
-They thought about it for quite a while. "Only the little block," said Alice. "The one that the children play shop with."
-
-"And that's one. And with the little block one can do everything." Oliver looked at the brown jugs and then at the white ones. "What was the smallest one that he had, with the white ones?"
-
-"Three," said Alice. Then she turned round to the shed, where the bundle of rods was leaning, and she did not say anything for a moment. "The *longest* rod for both of them," she said, "and the *smallest* drop that one can measure. That's the same number."
-
-"Is that always so?" asked Oliver.
-
-The professor took one scarf from his mouth. "Do you still have your cords?" he asked Alice.
+The mason came back from the bridge. He never writes down how many stones he brings into the shed. For each stone he cuts a notch in the wall, and the wall is nearly full. How does one write a large number so that it fits on a wall?
 
 ## The mathematical secret
 
-Let $a$ and $b$ be two integers above nought. If one fills and empties jugs of $a$ and of $b$ litres, then what one has at the end is a number of the form
+> **Bézout's identity.** Let $a$ and $b$ be integers, not both $0$. The smallest positive number of the form $ax+by$ with integers $x$ and $y$ is $\gcd(a,b)$. So there are integers $x$ and $y$ with
+>
+> $$ax+by=\gcd(a,b).$$
+>
+> **What can be made.** $ax+by=c$ has a solution in integers exactly when $\gcd(a,b)\mid c$.
+>
+> **Coprime.** $a$ and $b$ are **coprime** if $\gcd(a,b)=1$. This holds exactly when $ax+by=1$ has a solution in integers. If $a$ and $b$ are coprime and $a\mid bc$, then $a\mid c$.
+>
+> **Least common multiple.** For $a,b>0$ let $m$ be the smallest positive number that both $a$ and $b$ divide. Each common multiple is a multiple of $m$, and $\gcd(a,b)\cdot m=a\cdot b$.
 
-$$a\cdot x+b\cdot y,$$
+How to read the signs: $ax+by$ is an amount in the tub, $x$ counts the jugs of $a$ litres and $y$ those of $b$ litres. Why does $a\mid c$ follow from $a\mid bc$, if $a$ and $b$ are coprime? Take $a=5$ and $b=3$. From $1=2\cdot3-5$ we get $c=2\cdot3c-5c$. If $5$ divides $3c$, it divides both parts, and so it divides $c$. For common multiples the reason is the same as for the smallest amount: a remainder would be a smaller common multiple. The last equation is taken on trust here. For $6$ and $15$ it says $3\cdot30=90=6\cdot15$. The proof is in the handbook that goes with this volume, in its Section 8.5.
 
-where $x$ and $y$ are integers. A plus means "filled at the spring", and a minus means "poured into the grass". **The smallest number above nought that one can get in this way is the greatest common divisor of $a$ and $b$.** So there are always integers $x$ and $y$ with
+## Alice's notebook
 
-$$ax+by=\gcd(a,b).$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Integer combination $ax+by$ | Full jugs in, full jugs out | Describe all that two numbers can make |
+| What divides both divides all | The large marks at the multiples of $3$ | Know at once what cannot be made |
+| The smallest amount | A remainder that would be too small | See why the gcd can be made |
+| The recipe | The scissors, written down | Find $x$ and $y$ without trying |
 
-This is called **Bézout's identity**.
+## Think about it
 
-*It cannot be smaller.* That was Alice at the spring. The number $g=\gcd(a,b)$ divides $a$ and $b$, so it divides everything of the form $ax+by$. And nothing between $0$ and $g$ is divided by $g$.
+1. With jugs of $3$ and $4$ litres one can make $2\cdot3-4=2$. Does that mean that $2$ is the greatest common divisor of $3$ and $4$?
+2. $8$ divides $6\cdot4$, but it divides neither $6$ nor $4$. Why does this not contradict the sentence about coprime numbers?
+3. What is the least common multiple of $4$ and $6$? Multiply it by their greatest common divisor. What do you get, and why is $4\cdot6$ not the least common multiple?
 
-*And $g$ itself can always be made.* For that one needs the cords of yesterday. Each cord that Alice had in her hand was made by cutting from the two first ones. So one can say of each cord what it is made of:
-
-$$\begin{aligned}54&=252-198\\36&=198-3\cdot54\\18&=54-36\end{aligned}$$
-
-Now read it from the bottom to the top, and put in for each cord what it was made of:
-
-$$\begin{aligned}18&=54-(198-3\cdot54)\\&=4\cdot54-198\\&=4\cdot(252-198)-198\\&=4\cdot252-5\cdot198.\end{aligned}$$
-
-So Euclid's algorithm not only finds the rod. It also says how one makes it out of the two sides.
-
-If one can make $g$, one can make each multiple of it, for one does the same thing several times. And others cannot be made at all. So the equation $ax+by=c$ has a solution in integers **exactly if $\gcd(a,b)$ divides $c$**. If $\gcd(a,b)=1$, then *each* integer can be made. Two such numbers are called **coprime**. That is what the jugs of three and five are, and the white ones are not.
-
-::: {.play #exact-litres}
-![](figs/play-still.svg)
-
-**Not one drop more.** You have a spring, two jugs without marks, and five orders. Fill, pour out, pour over, until the right number of litres is in one of the jugs. For some orders there is no way at all. If you think so, say so, before your feet get cold. On paper, write down two numbers after each step, one for each jug.
+::: {.answers}
+**Answers.** 1. No. If $2$ can be made, one only knows that the greatest common divisor divides $2$. Here it is $1$, because $4-3=1$. Only the smallest amount is the greatest common divisor. 2. The sentence is only for numbers that are coprime. But $8$ and $6$ have the common divisor $2$, and $8$ and $4$ have the common divisor $4$. One litre cannot be made from $8$ and $6$, so the recipe is missing. 3. It is $12$, for the multiples of $6$ begin with $6$ and $12$, and $4$ does not divide $6$. The greatest common divisor is $2$, and $2\cdot12=24=4\cdot6$. $24$ is a common multiple as well, but $12$ is smaller.
 :::
 
-## Try it at home: five on and three back
+## History notes
 
-Look for a floor with tiles or a path with slabs, and stand on one of them. This one is nought. You may take leaps of five tiles and leaps of three tiles, forward and back, as many as you like. Can you land on the tile right next to the one where you began? And on each other tile? Then change the rule: only leaps of four and leaps of six. Now let somebody else choose a tile for you to land on. For half of all the tiles you need not even begin to leap. Which ones are they?
+**Two jugs against a bomb.** In the film "Die Hard: With a Vengeance" of 1995, two men stand at a public fountain. They must have exactly $4$ gallons of water, and they have only a jug for $5$ gallons and a jug for $3$. If they do not manage it, a bomb will go off. They have no tub, so the water stands in the jugs themselves, and they pour from one jug into the other. But it is counted in the same way: full jugs that come from the fountain, less those that are poured away. $5+5-3-3=4$. With jugs of $6$ and $15$ gallons the film would have been much shorter.
 
-## Puzzles
+*Source: E. W. Weisstein, "Three Jug Problem", MathWorld.*
 
-1. You have a jug of four litres and a jug of seven litres, and a spring. How do you get exactly one litre?
-2. In a country there are only coins of 6 and of 10, and everybody has enough of them. You buy a bun, and the baker can give change. Can you pay a price of 8? And a price of 15?
-3. Find integers $x$ and $y$ with $17x+5y=1$, with Alice's cords read from the bottom to the top. And for $3x+5y=1$ one knows $x=2$, $y=-1$. Find two more solutions.
+**A book of pleasant problems.** Pouring puzzles are old. In 1612 the Frenchman Claude Gaspar Bachet brought out a collection of "pleasant and delectable problems which are made with numbers". One of them asks for $24$ ounces of a liquid to be shared in three equal parts, and one has only vessels for $5$, $11$ and $13$ ounces. The book was printed again and again, the last time in 1959. The equation in the box has the name of another Frenchman, Étienne Bézout, who wrote textbooks for the navy and the artillery. Any two of Bachet's numbers $5$, $11$ and $13$ are coprime.
 
-::: answers
-**1.** Fill the four, pour it into the seven, fill the four again, and pour until the seven is full. That takes three litres, and one stays in the four: $2\cdot4-7=1$. **2.** Yes: you give three coins of 6 and get one coin of 10 back, for $3\cdot6-10=8$. A price of 15 cannot be paid, for $\gcd(6,10)=2$ and 15 is odd. **3.** $17=3\cdot5+2$ and $5=2\cdot2+1$. So $1=5-2\cdot2=5-2\cdot(17-3\cdot5)=7\cdot5-2\cdot17$, that is $x=-2$, $y=7$. For the second one: $x=7$, $y=-4$ and $x=-3$, $y=2$. One can always add five to $x$ and take three from $y$, or the other way round.
-:::
-
-## Where the story is not quite true
-
-How much water mortar needs depends on the sand, on the lime and on the weather, and a real mason sees it on the trowel. Nobody has to pour six times. A little water also stays in each jug when one pours it out, so after many steps four litres are no longer quite four litres. And lime mortar does not become hard in one day. It takes weeks. But this gate does not ask for hard, only for standing.
-
-## On the landing
-
-Four rows stood in the moonlight. The professor had gone to bed with a hot stone, and the carter was driving the good white jugs back to the inn, slowly, because of the handles.
-
-Jexver was asleep on the four sacks that were left. He had not got as far as his bed.
-
-"He'll be white all over," said Alice.
-
-"That's all right," said Jorvane. "I was too, at his age." She had the brown jug of five litres on her knees and was turning it round. "This was my mother's," she said. "Forty years I've had milk in it. I never knew that there was a four in there."
-
-![Figure 3. Friday night. Four rows stand, four sacks are left, and Jexver is asleep on them.](figs/3-night.svg)
-
-She looked for a while at the old piece of wall on the left, where it was quite dark, behind the last heap. "Somebody ought to clear that away some time," she said. "I haven't been behind there since the storm." Then she went in. Alice wrote the verse on the sack that had been empty since the morning.
-
-::: verse
-| Fill up the five. Now pour it in three.
-| What stays in the big one? It's two, as you see.
-| Tip out the small one, and there let them wait,
-| the two little litres. Now don't hesitate:
-| fill up the five, and then pour, just a drop,
-| until the small jug is quite full to the top.
-| You wanted a four, and there wasn't one there.
-| It stood between three and the five, in the air.
-:::
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · The name on the door**
-
-Étienne Bézout lived in France from 1730 to 1783 and wrote textbooks for the future officers of the navy and the artillery. The identity has his name. But for whole numbers it was proved long before he was born. Claude Gaspar Bachet de Méziriac, a man who collected puzzles, did it in the second edition of his book of "pleasant and delectable" number problems, in 1624. He began with Euclid's algorithm and went back, as Alice did. One of his examples is $43\cdot67=48\cdot60+1$.
-
-*Source: Leonard E. Dickson, History of the Theory of Numbers, volume II, chapter II; biographies in MacTutor.*
-:::
-
-::: card
-**Go and see · Two jugs and a hurry**
-
-In the film *Die Hard: With a Vengeance*, from 1995, two men called John McClane and Zeus Carver need exactly four gallons of water. If they do not get them, a bomb may go off. They have a public fountain, a jug for three gallons, a jug for five, and no time. They are played by Bruce Willis and Samuel L. Jackson. If you watch it now, you can be ready before they are. The gallon is an American measure of almost four litres. For the solution that does not matter at all.
-
-*Source: Eric W. Weisstein, "Three Jug Problem", MathWorld.*
-:::
-
-::: links
-**Next tale:** 8.6, *The Tally on the Wall*. Two people count the same wall, and one gets 148 and the other 200. And somebody clears away the last heap.
-
-**Look back:** 8.4, *The Longest Rod That Fits Both*, for the cords. And 8.2, *What Goes In without a Rest*, for the stone that nobody could see.
-
-**A postcard from the station A4** (Rings): *"Dear Alice, one can cut other things too. A customer laid $x^2-1$ beside $x^3-1$ and cut until nothing stuck out. He was left with $x-1$, and it goes into both. He is very proud. Edmund & Sons, Twin Mills Branch."*
-
-**In the Math3 Handbook:** F1, section 8.5, theorem `thm:bezout`, algorithm `alg:extended-euclid`, proposition `prop:div-linear-solvable`, definition `def:coprime`, figure `fig:bezout-line`, and pitfall `pit:div-bezout-converse`.
-:::
+*Source: MacTutor, "Claude Gaspar Bachet de Méziriac" and "Étienne Bézout".*

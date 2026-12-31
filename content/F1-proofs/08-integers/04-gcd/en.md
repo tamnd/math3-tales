@@ -1,230 +1,160 @@
 ---
 title: The Longest Rod That Fits Both
+form: 2
+quote: "Lost: 414 fingers of good cord. The finder is asked to get off it."
+by: "A note beside the basket of the cat"
 ---
 
-::: sofar
-**The story so far.** The wall beside the eighth gate must stand before the frost comes on Saturday night. Yesterday it was two rows high, and then the post office wanted its forty-seven stones back. Now there is one row at the foot, two hundred good stones in the yard, and lime for nine rows. Jorvane has thrown away the rod of six, because it is too short.
+The new gate in the mason's wall was a success, apart from the hole on each side of it. On the left, between the old wall and the gatepost, $252$ fingers of wall were missing. On the right, between the other post and the rock, it was $198$. The mason wanted to close both gaps with stones that all had the same length, and he wanted only whole stones, because a stone that is cut at the last moment is always cut on the wrong side. The stones had to be as long as possible too. Each joint between two stones eats lime and lets in the wind. In his sums he leaves the joints out, for he makes each stone a hair shorter than the rod.
+
+"Rod 1 fits both gaps," he said. "But a wall of stones one finger long is called gravel."
+
+Which is the longest rod that fits both gaps, and how does one find it?
+
+![Figure 1. The new gate. One rod must fit both gaps without a rest.](figs/01-en.svg)
+
+Oliver knew how. You try them all. A rod that is longer than $198$ fingers cannot fit the gap on the right, so only $198$ rods are left, and each has to be tried in both gaps. That makes $396$ trials. He took rod 1 under his arm and went off.
+
+::: {.verse}
+**Oliver's List**
+
+| He took the first rod from the pile by the door.
+| At ninety-nine rods there were ninety-nine more.
+| The sun had gone down, and the last rod of all
+| Was exactly as long as a gap in the wall.
 :::
 
-On Thursday Professor Abel was allowed out of bed.
+## The piece that sticks out
 
-He had caught a cold on the lit staircase, and since Monday Vernaxa had given him nothing but onion soup and no news. So he came across the field in two scarves, looked at the wall, and counted the rows.
+Alice did not touch a rod. She stretched a cord across the left gap and cut it off, and then a second one across the right gap. She laid the two cords on the grass, side by side, with their left ends together. The long one stuck out by $252-198=54$ fingers.
 
-"One," he said. "I had thought that you began on Monday."
+She did not know the rod yet. But she knew something about it. If a rod fits both cords, it also fits the difference of the two, as we saw in 8.2. So **it fits the piece that sticks out**. And it works the other way round as well. If a rod fits the short cord and the piece that sticks out, it fits the two of them in one row, and that row is the long cord.
 
-"We had two," said Oliver. "But it's a long story, and we're not allowed to write it to anybody."
+So the rods that fit $252$ and $198$ are exactly the rods that fit $198$ and $54$. The long cord is no longer needed. Alice cut it where the short one ended, kept the piece of $54$, and dropped the other one.
 
-Jorvane stood in front of the gate with her arms folded. She was not looking at the wall but at the places where there was none. On the left, between the old wall and the gatepost, there were two hundred and fifty-two fingers of nothing. On the right, between the gate and the rock, there were a hundred and ninety-eight.
+![Figure 2. The first cut. The same rods fit the two cords above and the two cords below.](figs/02-en.svg)
 
-"Eight rows," she said. "Then it's as high as the gate. And each stone the same length as every other one, on this side and on that. I'm going to be laying them in the dark, and in the dark I don't ask a stone where it belongs." She kicked the short rod. "With six fingers that's six hundred stones."
+The cat Euclid caught it before it touched the ground, and carried it to his basket.
 
-"You've got two hundred," said Alice.
+Now the question was the same as before, only with shorter cords. So Alice did the same again: lay the long one beside the short one, cut, keep the short one and what sticks out. In the second cut the piece of $144$ is longer than the short cord of $54$. So in the next line it is the long cord.
 
-"And each joint eats lime, and each joint lets the winter in. So I want them long. I can make a long stone shorter. I've never yet made a short one longer." She held up her thumb, as if there were a scratch on it. "Whole or not at all. On the left, *and* on the right. What's the longest rod that there is for that?"
+| Cut | Long cord | Short cord | Sticks out | The cat gets |
+|---:|---:|---:|---:|---:|
+| 1 | $252$ | $198$ | $54$ | $198$ |
+| 2 | $198$ | $54$ | $144$ | $54$ |
+| 3 | $144$ | $54$ | $90$ | $54$ |
+| 4 | $90$ | $54$ | $36$ | $54$ |
+| 5 | $54$ | $36$ | $18$ | $36$ |
+| 6 | $36$ | $18$ | $18$ | $18$ |
 
-"And if it's too short?" asked Oliver.
+After six cuts she held two cords of $18$ fingers, and nothing stuck out any more. Which is the longest rod that fits both of them? It is $18$ itself. And because the rods have stayed the same with each cut, $18$ is also the longest rod for the two gaps.
 
-Jorvane looked at the sky. It was clear right down to the edge, and that was not good news in the week of the frost.
+A number that divides both $a$ and $b$ is called a **common divisor** of the two. The largest of them is their **greatest common divisor**, for short $\gcd(a,b)$. So $\gcd(252,198)=18$. The way with the scissors is called **Euclid's algorithm**, after a man who wrote it down about $2300$ years ago. The cat has the same name, and believes that the man was called after him.
 
-## Two lists
+![Figure 3. All six cuts. Blue is what Alice keeps, grey is what the cat gets.](figs/03-en.svg)
 
-Oliver went to work as one goes to work at school.
+## Two halves of one reason
 
-A rod that is to fit has to go into 252 without a rest, and it has to go into 198 without a rest. So he wanted all rods for the one and all rods for the other, and then he would look which ones were in both lists. He took a stone that was nice and flat, and a piece of chalk. "One," he wrote. "Two. Three. Four. Five, no."
+The reason has two halves, and each does its own work.
 
-"How far do you have to go?" asked Alice.
+**On the way down** nothing gets lost. Each rod that fits both gaps also fits the next piece, and the next, down to $18$. A rod that fits $18$ is not longer than $18$. So no rod longer than $18$ fits both gaps. But does $18$ fit them? This half does not say so.
 
-"To the end," said Oliver. "Otherwise I don't know that I've got the longest one."
+**On the way up** nothing false is added. $18$ fits $18$ and $36$. So it fits $36+18=54$. So it fits $3\cdot54+36=198$. So it fits $198+54=252$. One can try it with the pieces that the cat has. Each of them is a whole number of rods.
 
-"To two hundred and fifty-two?"
+![Figure 4. The way up. A rod of 18 fits the last two cords, and so it fits each cord from which they were cut.](figs/04-en.svg)
 
-"And then to a hundred and ninety-eight." He sounded rather brave. "Six. Seven. Oh, seven's good. Eight, no."
+Professor Abel came by at noon and wanted to try it too. He took cords of $8$ and $3$ fingers and cut $3$ away twice, so $2$ were left. Then he went on with $8$ and $2$, because it was a pity, he said, to throw away the best cord. Rod 2 fits both, and he took it for the answer. But rod 2 does not fit $3$. The right pair is $3$ and $2$, the short cord and the rest, and only rod 1 fits these. The way up needs the short cord, because without it nobody can put the long one together again.
 
-Alice stayed for a while. At seventeen she went away.
+![Figure 5. After the cut, the short cord has to stay. Whoever keeps the long one forgets the 3.](figs/05-en.svg)
 
-## Two cords
+## Three cuts are one division
 
-She did not have a plan. She only wanted to know how long two hundred and fifty-two fingers are, for she could not think about a thing that she had not had in her hand.
+In cuts 2, 3 and 4 the same $54$ was taken away from $198$, until less than $54$ was left. We know this from 8.3. It is loading carts, and one line does it: $198=3\cdot54+36$. So one replaces the long cord at once by the remainder.
 
-![Figure 1. Thursday morning. On the left 252 fingers are missing, and on the right 198.](figs/1-gap.svg)
+| Long | Short | Goes in | Remainder | As an equation |
+|---:|---:|---:|---:|---|
+| $252$ | $198$ | $1$ | $54$ | $252=1\cdot198+54$ |
+| $198$ | $54$ | $3$ | $36$ | $198=3\cdot54+36$ |
+| $54$ | $36$ | $1$ | $18$ | $54=1\cdot36+18$ |
+| $36$ | $18$ | $2$ | $0$ | $36=2\cdot18+0$ |
 
-She got a ball of cord from Jexver. One end she tied to the old wall, and she went to the gatepost with the other one, pulled it tight, and cut. That was the left side. Then she did the same on the right, from the gate to the rock. She carried both cords into the grass and laid them down beside each other, with the ends together.
+The short number and the remainder of one line are the two numbers of the next line. When the remainder is $0$, one stops. Each rod fits $0$, so for $18$ and $0$ the longest rod is $18$. **The last remainder that is not $0$ is the answer.** If the first division already comes out even, the short number is the answer.
 
-The left one was longer. Of course it was. It stuck out by a piece.
+And must a remainder of $0$ come at some time? Each remainder is smaller than the one before it, and all are whole numbers that are not below $0$. Such a row cannot go down for ever, by Rule 8 from the board in 8.1. Sometimes it goes all the way down to $1$. From $21$ and $13$ one gets $8,5,3,2,1$ and then $0$. Only rod 1 fits there, and the mason would have to build with gravel.
 
-"Suppose that there's a rod," she said to Euclid, who had come because of the cord. "I don't know how long it is. It goes into the short one, and it's whole. And it goes into the long one, and it's whole. Then what about the piece that sticks out?"
+## Why it is so quick
 
-Euclid lay down on the piece that stuck out.
+For $252$ and $198$ one can wait until Oliver is back. With two numbers of $50$ digits nobody would live long enough to try all rods. And the scissors?
 
-"Exactly," said Alice slowly. "That's the hidden stone. The whole row and the part that one can see. It goes into both, so it goes into the piece as well." She got out the scissors, and she cut the long cord at the place where the short one ended.
+The remainder is always **less than half of the long cord**. There are two cases. If the short cord is at most half as long as the long one, the remainder is smaller still, because it is smaller than the short cord. If the short cord is longer than half, it goes in once, and less than half sticks out.
 
-"Hey!" said Jexver. "That was the *left side*!"
+![Figure 6. Both cases. The orange remainder never reaches the middle of the long cord.](figs/06-en.svg)
 
-"I know."
+Now follow the remainder $54$ in the table above. It comes from the first line, where the long cord is $252$. In the second line it is the short cord, and in the third it is the long one. It is always so: two lines later the remainder is the long cord. So after two divisions the long cord is less than half as long.
 
-"Now you haven't got it any more!"
+How often can one halve a number of $50$ digits? It is smaller than $10^{50}$. Since $10$ is less than $16=2^4$, this is less than $2^{4\cdot50}=2^{200}$. If one halves it $200$ times, less than $1$ is left, and the only such number here is $0$. So at most $2\cdot200=400$ divisions are enough. A computer needs less time for that than you need to say "gcd".
 
-"I don't need it any more," said Alice. "I've got the short one, and I've got the piece. If a rod goes into the left and the right, it goes into these two. So I only have to look at these two, and they're shorter."
+Shortening a fraction is the same task. In $\frac{198}{252}$ one looks for the longest rod that fits above and below. It is $18$, and since $198=11\cdot18$ and $252=14\cdot18$, the fraction is $\frac{11}{14}$. For the wall this means $11$ stones on the right and $14$ on the left, $25$ in each row.
 
-Jexver went pale. He knew that kind of sentence. On Tuesday he had read one of them the wrong way round, and it had cost him two stars. "And the other way?" he asked. "If you find a rod for *these two*. Who says that it goes into the left side? You've cut it up. You can't try it."
+Oliver came back in the evening with two lists. The rods $1,2,3,6,9$ and $18$ were in both. The longest one was $18$, as Alice had known since the morning. The cat was asleep on $414$ fingers of cord.
 
-Alice looked at the scissors.
+## The road so far
 
-On the grass lay the short cord and a small piece. The long cord did not exist any more. Stop here, for you know as much as she does. Can a rod fit these two and still not fit the left side? If not, what will she do next? And how does she notice that she has finished?
+![Figure 7. The method rests on two facts: the rods stay the same, and the cords become shorter.](figs/07-en.svg)
 
-![Figure 2. Alice cuts the short cord off the long one. Each line shows the two cords that are left, and what has been cut away is drawn thin.](figs/2-cords.svg)
+To find something that fits two things, one may replace the longer one by what sticks out. The numbers become small, and the rods that fit stay the same.
 
-"The left side was the short one and the piece," said Alice. "One behind the other. If the rod goes into the short one, it ends at a scratch. Then it goes into the piece, and that ends at a scratch too. So it goes into the whole thing. It doesn't matter that I've cut it up. I know what it was made of."
+::: {.verse}
+**What the Cat Took**
 
-Jexver thought about it from the left and from the right. "Both ways," he said. "So the rods for the old two and the rods for the new two are the same rods. Not one more and not one less." He made two stars, one for each direction, and drew a box round them.
+| Lay short beside long, and then cut where it ends.
+| The short and the rest are the next pair of friends.
+| A rod that fits both of them fits the new two.
+| When nothing sticks out, then the answer's in view.
 
-"And what now?" he asked.
+| The cat has the cuttings, and sleeps on the lot.
+| The rod fits them too, if he likes it or not.
+:::
 
-"The same thing again," said Alice.
-
-Now the small piece was the short cord, and the cord from the right side was the long one. She laid them together and cut. It stuck out again, and she cut again, and once more. Three times the piece went into it, and then what was left was shorter than the piece. So they changed places. She laid them together and cut. Now there was a very short one, and a longer one. She laid them together and cut.
-
-Then nothing stuck out.
-
-She pushed the two ends together with her thumb, and then the other two. Two little cords lay in the grass, and they were the same length.
-
-"Now it can't go on," said Jexver.
-
-"It doesn't have to," said Alice. "What's the longest rod that fits these two?"
-
-Jexver opened his mouth to say that he would get the bundle and try. Then he shut it again. He took one of the two little cords between his fingers and held it up.
-
-"This," he said. "It *is* the rod."
-
-## Good news in twenty-five pieces
-
-They took the little cord to the bundle and held it against one rod after another. The rod was as long as eighteen blocks of the smallest kind.
-
-At noon Oliver came round the corner. He was white with chalk up to his elbows, and he had used eleven stones. "I've got it!" he called. "Eighteen rods go into the left side, and twelve go into the right side, and six of them are in both. One, two, three, six, nine, and eighteen! The longest one is..." He saw the little cord in Jexver's hand, and the rod beside it. "Eighteen," he said.
-
-"Eighteen," said Alice.
-
-"How long have you known that?"
-
-"Since half past nine," said Jexver, who could not lie.
-
-Oliver sat down on his last stone. Then he looked at the scissors, and at the pieces of cord in the grass, and he wanted to know everything about it. He made her do it again with his shoelaces.
-
-"That is a very old piece of work," said the professor from inside his scarves. "It's at the beginning of the seventh book."
-
-"Who found it?" asked Oliver.
-
-"Euclid," said the professor.
-
-They all looked at the cat. He was sitting among the pieces of cord with the end of one of them in his mouth, and he did not deny it.
-
-Jorvane was the only one who had not said anything. She had taken the rod of eighteen, and she had walked with it along the left side and along the right side, and her lips were moving. "Fourteen," she said. "And eleven over there. That's twenty-five in a row." She stopped. "And eight rows. What are eight times twenty-five?"
-
-"Two hundred," said Alice and Oliver.
-
-"I've got two hundred," said Jorvane.
-
-She sat down as well. It was the first time that anybody had seen her do it. "Not a hundred and ninety-nine," she said after a while, "and not two hundred and one." She looked at the bits of cord in the grass. There was not a piece left with which one could have tied up a parcel. "That was a good cord," she said.
-
-"I'm sorry," said Alice.
-
-"I said that it was a *good* cord."
+Out of $252$ and $198$ Alice has made $54$, then $36$, then $18$, and she has done nothing but take one length away from another. What else could one make from two lengths, if one may add them and take them away as often as one likes?
 
 ## The mathematical secret
 
-A number that divides both $a$ and $b$ is a **common divisor** of them. The largest one is called the **greatest common divisor**, and one writes $\gcd(a,b)$. So $\gcd(252,198)=18$.
+> **Definition.** Let $a$ and $b$ be integers, not both $0$. The **greatest common divisor** $\gcd(a,b)$ is the largest integer that divides both $a$ and $b$. One also sets $\gcd(0,0)=0$.
+>
+> **Euclid's step.** If $a=qb+r$, then $a$ and $b$ have the same common divisors as $b$ and $r$. So
+>
+> $$\gcd(a,b)=\gcd(b,r).$$
+>
+> **Euclid's algorithm.** Let $a\ge0$ and $b\ge0$. As long as $b$ is not $0$, replace the pair $a,b$ by the pair $b,\ a\bmod b$. This stops after at most $b$ divisions, and then the first number is $\gcd(a,b)$.
 
-Oliver has used the definition. For 252 and 198 that takes a morning. But if the two numbers have fifty digits each, nobody will ever finish the lists.
+How to read the signs: $\gcd(252,198)=18$ is read "the gcd of 252 and 198 is 18". There is always a largest common divisor, because $1$ is a common divisor and none is larger than $\lvert a\rvert$, if $a$ is not $0$. Signs do not matter, so $\gcd(-252,198)=18$ too. For $0$ and $0$ each number is a common divisor, and there is no largest one. That is why the value $0$ is agreed there. In the step, $a-qb=r$ is the way down and $qb+r=a$ is the way up. The first remainder is below $b$, and each of the others is smaller than the one before. So $0$ comes after at most $b$ divisions.
 
-Alice has used one single step. Let $a=q\cdot b+r$, as in the book of the carter. **Then $a$ and $b$ have the same common divisors as $b$ and $r$.** For if $d$ divides $a$ and $b$, then it divides $r=a-qb$. And if $d$ divides $b$ and $r$, then it divides $a=qb+r$. Those are the two stars of Jexver. If two pairs have the same common divisors, they also have the same greatest one:
+## Alice's notebook
 
-$$\gcd(a,b)=\gcd(b,r).$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Common divisor | A rod that fits both gaps | Measure two things with one measure |
+| Euclid's step | Keep the short cord and what sticks out | Make the numbers small, keep the question |
+| Way down, way up | Nothing is lost, nothing false is added | Know that the answer is right |
+| Halving | The remainder does not reach the middle | Know that it is quick |
 
-One does this step again and again. It is called **Euclid's algorithm**. If one divides instead of cutting, four lines are enough:
+## Think about it
 
-$$\begin{aligned}252&=1\cdot198+54\\198&=3\cdot54+36\\54&=1\cdot36+18\\36&=2\cdot18+0\end{aligned}$$
+1. What happens if one starts the algorithm with the smaller number first, with $198$ and $252$?
+2. Oliver found six rods that fit both gaps: $1,2,3,6,9,18$. They are exactly the rods that fit $18$. Why is that no accident?
+3. In a third gap $120$ fingers are missing. How does one find the longest rod for all three gaps, without starting again?
 
-From line to line, the divisor and the rest move one place to the left. When the rest is nought, the last divisor is the answer. It must come to an end, for the rests become smaller each time and never go below nought. That is rule 8 of the slate again.
-
-And it ends soon. Take $a\ge b$, and divide. The rest is always less than *half* of $a$. If $b$ is at most half of $a$, then the rest is still smaller than $b$. If $b$ is more than half, then it goes in once, and what is left is less than the other half. So after two lines the numbers have become less than half as large. That is why fifty digits are nothing for this way of working: it needs at most a few hundred lines, and a computer does that before you have let go of the key.
-
-::: {.play #cut-and-claim}
-![](figs/play-still.svg)
-
-**Two cords.** Cut the short cord off the long one as often as you like. When you think that one of the two cords on the table is the longest rod that fits both sides, say so. You have five pairs. Can you manage with as few cuts as possible? On paper, take 30 and 12, then 85 and 51, and write the two numbers down after each cut.
+::: {.answers}
+**Answers.** 1. The first line is $198=0\cdot252+198$. The next pair is $252$ and $198$, so the first division only changes the order. 2. The rods stay the same with each step, down to the pair $18$ and $0$. Each rod fits $0$, so only those that fit $18$ are left. This holds for any two numbers: the common divisors are the divisors of the greatest one. 3. A rod that fits the first two gaps is a rod that fits $18$. So one looks for the longest rod for $18$ and $120$: $120=6\cdot18+12$, $18=1\cdot12+6$, $12=2\cdot6+0$. It is rod 6.
 :::
 
-## Try it at home: a sheet of paper gives in
+## History notes
 
-Take a normal A4 sheet. It is 297 millimetres long and 210 wide. Fold it so that a square is formed, as large as possible, and cut the square off. A strip is left. Cut off the largest square again, and once more if there is room for it. Then do it with the strip that is left now, and so on, until your scissors do not want to any more. Write down how many squares there are of each size. You will get one large one, and after that always the same number of each. Then work it out with the millimetres. How large is the last square of all, the one that fits into the whole sheet without a rest?
+**The scissors of Euclid.** The cutting stands at the start of Book VII of Euclid's Elements, in the first two propositions. The smaller number is taken away again and again from the larger one. There are two propositions where we need one, because for the Greeks a unit was not a number, so the end at $1$ was a case of its own. In Book X Euclid does the same with lengths that are not counted in whole units. If the piece that is left never measures the one before it, he says, the two lengths have no common measure at all. Then the scissors never stop.
 
-## Puzzles
+*Source: Euclid, Elements, VII.1, VII.2 and X.2, with the guide of D. E. Joyce, Clark University.*
 
-1. A floor is 30 feet long and 12 feet wide. You want to cover it with square tiles that are all the same size, and none may be cut. What is the largest tile, and how many do you need?
-2. What is the greatest common divisor of two numbers that are next to each other, such as 251 and 252? And what about two numbers with one number between them?
-3. Alice has a cord of 21 and a cord of 13. How many cuts are there until both are equal? Look at the numbers on the way. Why is it so slow, although the cords are so short?
+**The slowest pair.** How long can Euclid's algorithm take? Gabriel Lamé answered this in 1844: the number of divisions is never more than five times the number of digits of the smaller number. The worst pairs are neighbours in the row $1,2,3,5,8,13,21,\dots$, in which each number is the sum of the two before it. There the short cord goes in only once in each line but the last, so as little as possible is cut away. The row has the name of Fibonacci, and Lamé's proof is often called its first practical use. With $21$ and $13$ you have seen such a pair.
 
-::: answers
-**1.** Six feet, for $\gcd(30,12)=6$. That makes $5\cdot2=10$ tiles. **2.** If $d$ divides $n$ and $n+1$, then it divides the difference, and that is 1. So it is always 1. For $n$ and $n+2$ the difference is 2, so the answer is 1 or 2. It is 2 if both are even. **3.** The pairs are 21 and 13, 8 and 13, 8 and 5, 3 and 5, 3 and 2, 1 and 2, 1 and 1. That is six cuts. The short cord never fits into the long one twice, except at the very end, so each cut takes away as little as possible. The numbers 1, 2, 3, 5, 8, 13, 21 are the ones where each is the sum of the two before it.
-:::
-
-## Where the story is not quite true
-
-A cord stretches, and scissors do not cut at a point. After six cuts a real cord would have been wrong by half a finger, and nobody would have known if the last two pieces were equal or nearly equal. With numbers that cannot happen. And a real mason does not put joint above joint, as one has to do with stones that are all the same. In each second row she begins with half a stone. Jorvane knows that. She says that the gate is not that particular.
-
-## On the landing
-
-They worked until one could not see the scratches any more. Jexver marked eighteen fingers on each stone, and Jorvane struck off what was too much. She struck once. Oliver and Alice carried the stones to the wall and laid them in the grass, eight heaps of fourteen on the left and eight heaps of eleven on the right. Nobody dropped one.
-
-![Figure 3. Thursday evening. Eight heaps of fourteen, eight heaps of eleven, and not one stone more.](figs/3-heaps.svg)
-
-The professor was allowed to hold the lamp. Euclid had one of the two little cords and killed it several times.
-
-"Tomorrow is mortar," said Jorvane. She put the hammer down and counted the sacks of lime beside the shed. There were nine, one for each row and one too many. "One sack, and four litres of water to it. Not three and not five. With three it crumbles, and with five it runs out." She took the can from its nail. It was a beautiful old can, and exactly at the edge it held four litres. She held it against the lamp, as she did every evening.
-
-One could see the lamp through it.
-
-"Oh," said Jorvane.
-
-Alice had written the verse on the shed in the meantime, with what was left of Oliver's chalk.
-
-::: verse
-| Two cords in the grass, and the one is too long:
-| so snip off the short one, you cannot go wrong.
-| What's over is little. Now lay it once more
-| beside the one there, and then snip as before.
-| They're shorter and shorter. You think: it'll all
-| be gone in a minute, there's nothing so small.
-| Then two of them lie there, and neither's ahead,
-| and that is the answer. The cat's gone to bed.
-:::
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**At work today · A drum that Euclid plays**
-
-How does one spread three strokes as evenly as possible over eight beats? The computer scientist Godfried Toussaint noticed that Euclid's algorithm can do it. One begins with three strokes and five rests, and puts the shorter row under the longer one, again and again. The result is `x . . x . . x .`, and that is one of the best-known rhythms in the world. In Cuba it is called *tresillo*. It is also in the bass of Elvis Presley's "Hound Dog". The same method had been used before to spread the pulses in a machine for nuclear physics.
-
-*Source: Godfried Toussaint, "The Euclidean Algorithm Generates Traditional Musical Rhythms".*
-:::
-
-::: card
-**Where the word comes from · Algorithm**
-
-The word hides a person. Muhammad ibn Musa al-Khwarizmi was a mathematician and astronomer. He lived from about 780 to about 850, and his last name means "the man from Khwarazm". He wrote about calculating. In the twelfth century Robert of Chester put that into Latin, and there the book was called *Algoritmi de numero indorum*. So the author had become the first word of a title. For a long time the word meant only arithmetic, or the ten digits themselves. Today the word means any list of steps that leads to an answer without anybody having to have an idea on the way.
-
-*Source: Jeff Miller, Earliest Known Uses of Some of the Words of Mathematics, letter A.*
-:::
-
-::: links
-**Next tale:** 8.5, *The Two Jugs*. The can has a hole, and there are two jugs without marks, one for three litres and one for five.
-
-**Look back:** 8.2, *What Goes In without a Rest*, for the hidden stone. And 7.4, *The Smallest Culprit*, for why a thing that gets smaller and smaller must stop.
-
-**A postcard from the station T1** (Elementary Number Theory): *"Dear Alice, a customer wants the longest rod that fits the side of a square and also its diagonal. We have been cutting since Tuesday, and each piece looks like the one before. Please send more cord. Edmund & Sons, Bottomless Branch."*
-
-**In the Math3 Handbook:** F1, section 8.4, definition `def:gcd`, lemma `lem:gcd-step`, algorithm `alg:euclid`, theorem `thm:euclid-algorithm`, figures `fig:euclid-table` and `fig:euclid-rectangle`, proposition `prop:div-euclid-halving`, and pitfall `pit:div-euclid-wrong-pair`.
-:::
+*Source: MacTutor, "Gabriel Lamé"; A. Bogomolny, "Lamé's Theorem", Cut the Knot; E. W. Weisstein, "Euclidean Algorithm", MathWorld.*
