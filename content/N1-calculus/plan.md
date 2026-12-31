@@ -144,10 +144,10 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | --- | --- | --- | --- |
 | 7.1 | The Cork and the Stopwatch | Nút bấc và chiếc đồng hồ bấm giờ | Ten metres, one metre, a hand's breadth. In one instant the cork goes nowhere, and still it has a speed |
 | 7.2 | Under the Strong Glass | Dưới tấm kính lúp mạnh | The nearer they look, the straighter the river line gets |
-| 7.3 | The Corner on the Wheel | Chỗ gãy trên bánh xe | A smooth line has no break, but a line without a break can have a corner |
+| 7.3 | The Corner on the Wheel | Cú giật của bánh xe | A smooth line has no break, but a line without a break can have a corner |
 | 7.4 | The Wheels That Drive Wheels | Bánh xe kéo bánh xe | If the first wheel turns the second and the second the third, the speeds multiply |
-| 7.5 | The Miller Reads It Backwards | Người thợ xay đọc ngược | How much time for one more sack? The slope is turned over, and at one place this is not possible |
-| 7.6 | How Fast the Fast Gets Faster | Nhanh lên nhanh đến mức nào | The speed has a speed too. |
+| 7.5 | The Miller Reads It Backwards | Bà thợ xay đọc ngược | How much time for one more sack? The slope is turned over, and at one place this is not possible |
+| 7.6 | How Fast the Fast Gets Faster | Tốc độ của tốc độ | The speed has a speed too. |
 
 ### Chapter 8: The Fine without a Witness | Khoản phạt không có nhân chứng
 
