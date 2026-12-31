@@ -87,7 +87,7 @@ def tree(t, num):
         s.text((x1 + x2) / 2, (y1 + y2) / 2 + (-12 if up else 24), label, size=15)
     branch(92, 165, 236, 85, rain, num(rain), True)
     branch(92, 165, 236, 245, 1 - rain, num(1 - rain), False)
-    for y0, first, part, colour in ((85, rain, wet, BLUE), (245, 1 - rain, dry, GREY)):
+    for y0, first, part in ((85, rain, wet), (245, 1 - rain, dry)):
         branch(336, y0, 450, y0 - 45, part, num(part), True)
         branch(336, y0, 450, y0 + 45, 1 - part, num(1 - part), False)
         for y, p, words, fallen in ((y0 - 45, part, t['fell'], True), (y0 + 45, 1 - part, t['up'], False)):

@@ -124,7 +124,7 @@ def many(t, num):
     s = Sheet(700, 320)
     x = lambda v: 330 + (v - 2) * 34
     s.line(x(2), 24, x(2), 250, GREY, 1.5, dash='5 5')
-    for i, (n, w) in enumerate(zip(t['days'], SPREAD)):
+    for i, (n, w) in enumerate(zip(t['days'], SPREAD, strict=True)):
         y = 38 + i * 54
         s.text(20, y + 20, n, at='start', bold=True)
         s.rect(x(2 - w), y, 2 * w * 34, 28, BLUE, INK, 1.2, r=3, opacity=.4)
