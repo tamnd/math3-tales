@@ -1,61 +1,38 @@
-# Plan: The Bridge of Because
+# Knowledge list: The Bridge of Because
 
-F1, Chapter 3, sections 3.1 to 3.7. This page is for writers. It tells the end.
+This page is for writers. It has one line for each idea that a reader can explain after a tale. The place is a gorge in the Kingdom of Why, with a bridge in which each plank lies on others. The people are Alice, Oliver, Professor Abel and Ponver, the bridge builder.
 
-| Line | Answer |
-| --- | --- |
-| Trouble | The rails end at a gorge. The third gate is the bridge, and the bridge is not there yet. In this gorge a plank holds only if it lies on something, and what it lies on is a reason |
-| Clock | On Saturday evening the wind comes up the gorge and takes each plank that nothing holds. The train must be over before that |
-| Mystery | Each evening a small lamp goes along the edge on the far side. It stops opposite the train, and then it goes out |
-| Low point | 3.6. Forty planks have held, Oliver steps on the next one, and it breaks. The nails fall into the gorge with it |
-| Rescue | 3.7. One nail is missing on Wednesday's plank, and nobody has seen it. The last nail of the week is the one from the plank that fell |
-| Tool | Ask at each plank: what does it lie on? |
-| Door riddle | It is printed over 3.1. The answer is a proof |
-| Way out | The bridge holds the train. The carter with the lamp buys the leftover planks and asks for hands for a house that must be empty in a week. This opens Chapter 4 |
+The facts that all tales share: Ponver builds alone from the near bank, and he asks of each thing what it lies on. A sentence is burnt into each plank, and a plank holds only if its sentence has a reason. The rock carries the definitions and the rules that all have agreed on. The travellers stay one week, one tale for each day. The rope of the ferry, and the basket on it, go to the far side. The small window is in the toll house at the end of the bridge. The program `bridge.py` has the drawings that the tales share.
 
-## The chain
-
-| Day | Tale | What happens | Then |
+| Section | Idea | Wrong belief | Scene |
 | --- | --- | --- | --- |
-| Monday | 3.1 A Plank Lies on Two Planks | Oliver lays the last sentence first, and it falls. Alice lays two planks that lie on each other, and they fall together. The first trestle needs three legs of $n$, $n+1$ and $n+2$ planks, and planks come in bundles of three. Eleven examples stand well and reach nowhere. Alice moves one plank from the longest leg to the shortest | so there is a stack of six planks on rock, and the first trestle stands. Now the deck needs planks in pairs |
-| Tuesday | 3.2 Two Odd Piles | Oliver and Alice each count a pile, and each hides that one plank is left over. Two planks of the deck are missing. The two left over make a pair | the span reaches the needle, a tower of rock in the middle. Its top is in the fog |
-| Wednesday | 3.3 The Bridge from the Other Side | On the needle lies a square of $n$ by $n$ stones, and it comes out in pairs. The rails need a joint in the middle, so $n$ must be even. There is no way to get a hold on this side. Alice goes in the basket and builds from the "not" | the rails lie on the needle. One small step was taken with nobody asking, and this is the missing nail of 3.7 |
-| Thursday | 3.4 The Fraction That Could Not Stay | The brace is the diagonal of a square, and the saw cuts only fractions. Oliver is off by one each time. At night he sits on the chair of the fraction and answers for it, and he has to leave | the brace is cut without a number. Now the last span |
-| Friday morning | 3.5 The Fork without a Third Road | $n$ rows of $n+1$ planks must come out in pairs, and nobody knows $n$. Oliver has a way for the even numbers and Alice has one for the odd ones | both ways together are enough, because there is no third kind of number. Now only the deck of the last span is missing |
-| Friday afternoon | 3.6 Forty Good Planks | The last planks have $n\cdot n+n+41$ fibres, and a plank splits if this number is not a prime. The planks 0 to 39 hold. Oliver steps on number 40 | he hangs on the rope, the bag of nails is gone, and he has a tag with a 40 in his hand |
-| Saturday | 3.7 The Missing Nail | The clerk at the small window reads the whole bridge and says "no" at Wednesday's plank. Alice asks at each line what it lies on, and finds the line that nobody wrote | the nail from tag 40 goes in, the clerk says "yes", the train is over, and the wind finds nothing to take |
-
-The batons are a thing that is needed (planks in pairs), a place (the needle in the fog), a thing that does not fit (the brace), an unknown number (the gorge breathes), a last short piece that looks harmless, and a loss (the nails).
-
-## Who finds what
-
-| Tale | Who finds the idea | Who is wrong |
-| --- | --- | --- |
-| 3.1 | Alice | Oliver, who begins at the end, and then Alice, who builds a circle |
-| 3.2 | Oliver | Both, who hide the plank that is left over. In the evening Oliver, who uses one letter for two piles |
-| 3.3 | Alice | Oliver, who shows the way back in place of the way there. And everybody, but nobody notices |
-| 3.4 | Oliver | Ponver, who believes that each length has a number on the saw |
-| 3.5 | Both, one half each | Each of them, who thinks that one half is the whole |
-| 3.6 | Alice finds number 41, Oliver finds number 40 with his foot | Oliver, and it costs the nails |
-| 3.7 | Alice | All of them, since Wednesday |
-
-## New people
-
-- **Ponver** builds the bridge. He is as broad as a door and wears a canvas apron, and his pencil lives in his beard. He asks only one question: "What does it lie on?" His wish is one night of wind in which he hears nothing fall. A search of the web on 2026-12-29 found no figure with this name, only a rare surname. The letters of his name also make another word of this chapter. No tale says so. In Vietnamese he is "ông Ponver".
-- **The carter** has only a trade, and is the lamp on the far side. The wish of the carter is a load that is not too heavy for the horse.
-
-The clerk at the small window is the one of Chapters 1 and 2. The clerk says "yes" or "no" and nothing else.
-
-## Things that must agree
-
-- A plank is a sentence, and the sentence is written on it. A plank holds if it lies on planks that hold, and the lowest ones lie on rock. There are three kinds of rock: what is given, what a word means, and what has been shown before.
-- A nail goes through a plank into the one below. A nail is a reason.
-- On the underside of a plank stands the same sentence from the other side, with two nots. One can see it only from the basket.
-- What falls into the gorge is heard for a long time. The pebble of Saturday night lands on Monday at breakfast, after thirty-four hours. Plank number 40 falls on Friday at three and lands on Saturday night.
-- One plank lay over the edge before Ponver came. On its underside is the chalk line of this chapter: "Multiply. Then p times p is twice q times q". Alice reads it from the basket in 3.3. Nobody explains it, and nobody thinks of it in 3.4.
-- The six planks of 3.1: (1) the legs have $n$, $n+1$ and $n+2$ planks, rock. (2) Who moves a plank changes no number, rock. (3) After one move each leg has $n+1$, on 1. (4) There are three times $n+1$ planks, on 2 and 3. (5) "In bundles of three" means "three times a whole number", rock. (6) The legs come out in bundles of three, on 4 and 5.
-- The saw cuts fractions of a rod. For the brace of a square with side 1, Oliver tries $3/2$, $7/5$, $17/12$ and $41/29$. The squares are off by one each time: 9 and 8, 49 and 50, 289 and 288, 1681 and 1682.
-- The missing nail of Wednesday is the step from "not even" to "odd". Friday's plank "each whole number is even or odd" is the reason for it.
-- Plank number $n$ has $n\cdot n+n+41$ fibres. Number 40 has $1681=41\cdot 41$, and Oliver knows this number from Thursday.
-- The plank that fell comes back in 7.1. What stays in Oliver's pocket is its tag, a small piece of tin with a 40.
-- 12.3 looks back at six faults of this chapter: the end first, the circle, examples as a reason, one letter for two things, the way back in place of the way there, and the missing case.
+| 3.1 | A proof is a finite list of sentences. Each one is given, or stands on the rock, or follows from earlier ones by a rule, and the last one is the claim | A sentence is proved when it sounds right | Oliver lays the plank "This bridge holds" first |
+| 3.1 | A circle of reasons carries nothing | Two reasons that support each other are two reasons | Two planks lean on each other like playing cards |
+| 3.1 | The chain must start: axioms are accepted, definitions give a meaning to a word | One must prove everything, or nothing is certain | The rock at the edge of the gorge |
+| 3.1 | Examples give a guess, and they do not carry a claim about all numbers | Four good rows are enough for all rows | The deck of 7 by 7 with two holes |
+| 3.1 | Each step lies on two things: the earlier line and a rule. Take one away and see what falls | Small rules are not used | The square of a sum in five planks |
+| 3.1 | Theorem, lemma and corollary say how important a plank is, not how true | A lemma is only half true | The names on the back of the planks |
+| 3.1 | Most claims have the form "if P, then Q", and there are four ways across | There is one way to prove a thing | The table at the bridge head |
+| 3.2 | Even means 2 times an integer, odd means 2 times an integer and one more. To show it, name the integer | Odd is a feeling about a number | Piles of planks in pairs |
+| 3.2 | A direct proof writes the given words out, writes the goal out, and joins them | One must see the whole way before the first step | Two spare planks make a pair |
+| 3.2 | Two unknown numbers need two letters | The letter k is the word for "half of it" | A plank that holds 7 and 7, and breaks under 7 and 9 |
+| 3.2 | Odd times odd is odd, so the square of an odd number is odd | What holds for sums holds for products | A tray with 5 rows of 7 biscuits |
+| 3.2 | 0 and negative numbers are even or odd too, and a half is not a witness | 0 is neither even nor odd | An empty pile, and three planks owed |
+| 3.3 | "If P, then Q" and "if not Q, then not P" say the same | To turn a sentence round is always allowed | Wet deck and rain |
+| 3.3 | Use the other side when "not Q" gives more to hold | A proof must begin with what is given | A square platform with an even number of tiles |
+| 3.3 | The converse is another sentence and needs its own proof | The way back is the way there | Oliver builds a good bridge to the wrong bank |
+| 3.3 | "Or" becomes "and" under "not", so the other side can have two holds | The opposite of "one of them is long" is "one of them is short" | Two ropes that must make 2 metres |
+| 3.4 | Let the opposite in, and follow it to something impossible | One must search all fractions to show that none fits | The guest who says that he is the largest number |
+| 3.4 | No fraction has the square 2 | A better saw would find it | The brace of a square frame, and the near misses 7/5 and 17/12 |
+| 3.4 | A proof about one general fraction speaks about all | The proof threw out only one guest | The chair at the table |
+| 3.4 | The proof stops for 4, and one can name the line | The same words throw out each square root | Oliver throws out the root of 4 |
+| 3.5 | Cases may be proved one by one if together they leave nobody out | Two proofs that need more than is given are two failures | n rows of n + 1 planks |
+| 3.5 | Finitely many cases that cover all are a proof | To check examples and to check all cases is the same thing | The ten last digits of a square |
+| 3.5 | The fault hides in the case that nobody named | Positive and negative are all numbers | Zero at the fork |
+| 3.6 | One counterexample is enough against "for all" | An exception proves the rule | Plank number 40 |
+| 3.6 | A counterexample keeps the "if" part and breaks the "then" part | Each strange thing is a counterexample | 4 and 9 at the door of the odd primes |
+| 3.6 | Look at the edge, at 0, 1, 2, at negative numbers and at fractions | One must be lucky | A list of suspects |
+| 3.6 | A broken claim can often be repaired by an honest hypothesis | A broken claim is worth nothing | The new label "from 0 to 39" |
+| 3.7 | A program can read a proof step by step and say yes or no | The program knows if the thing is important | The clerk at the small window |
+| 3.7 | A step that all people see can still be missing from the page | What everybody knows is written | "Not even" and "odd" |
+| 3.7 | The clerk checks the proof, and people must check that the claim says what they mean | A yes means that the claim is useful | A true sentence about numbers that do not exist |

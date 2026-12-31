@@ -1,138 +1,226 @@
-"""The pictures of F1 3.1. The planks and what they lie on are the ones of sums.py."""
-from kit import BLUE, GOLD, INK, PAPER, RED, WOOD, arrow, cat, line, person, save, text
+"""The seven pictures of F1 3.1: three beginnings, the deck with two holes, the five planks, what falls, the corollary, the ways across and the road."""
+import runpy
+from pathlib import Path
 
-SKY, FOG, ROCK, ROCK2, GRASS, LIT, DECK = '#e4ecef', '#f3f1ea', '#a08f7b', '#7f705e', '#9fae78', '#ffd36b', '#c99f66'
+from kit import person
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import falls
 
+B = runpy.run_path(str(Path(__file__).resolve().parent.parent/'bridge.py'))
+Stack, cliff, grass, ponver, PLANK, EDGE, STONE, DARK = (B[k] for k in ('Stack', 'cliff', 'grass', 'ponver', 'PLANK', 'EDGE', 'STONE', 'DARK'))
 
-def ponver(x, y, s=1.0, look=1, arm=None):
-    """The builder: broad, a sailcloth apron, a cap, and a pencil in his beard."""
-    g = person(('boris', dict(h=138, coat='#5f7f8c', hair='#9a5a34', legs='#4a4a55')), 0, 0, 1, 1, arm)
-    g += f'<path d="M-6 -94 L14 -94 L17 -28 L-9 -28 Z" fill="#eee3c6" stroke="{INK}" stroke-width=".9"/><path d="M-3 -58 H13 V-44 H-3 Z" fill="none" stroke="{INK}" stroke-width=".9"/>'
-    g += f'<path d="M-17 -127 C-18 -144 12 -146 15 -129 L25 -126 L-17 -124 Z" fill="#6a4a33" stroke="{INK}" stroke-width="1"/><path d="M-3 -104 L17 -109" stroke="{GOLD}" stroke-width="3.4"/><path d="M17 -109 l4 -1" stroke="{INK}" stroke-width="2.4"/>'
-    return f'<g transform="translate({x} {y}) scale({s*look} {s})">{g}</g>'
-
-
-def vernaxa(x, y, s=1.0, look=1, arm=None):
-    """The guard of the train: short, a long green coat, a cap and a whistle."""
-    g = person(('officer', dict(h=108, coat='#2f6b3e', hair='#8a4a2b')), x, y, s, look, arm)
-    return g+f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M3 -74 Q9 -60 12 -52" fill="none" stroke="{PAPER}" stroke-width="1.4"/><rect x="9" y="-54" width="9" height="6" rx="2" fill="{GOLD}" stroke="{INK}" stroke-width=".7"/></g>'
-
-
-def sitting(who, x, y, s, look, arm, hip, legs, seat=0):
-    """A person who sits: the legs are cut off at the hip and drawn forward; seat is the height of the seat, 0 = the floor."""
-    down = f'M2 {-seat-5} H26 V-3 H33' if seat else 'M2 -5 H38 v-7'
-    return f'<clipPath id="sit-{who}"><rect x="-70" y="{-hip-160}" width="140" height="160"/></clipPath><g transform="translate({x} {y}) scale({s*look} {s})"><g transform="translate(0 {hip-seat})"><g clip-path="url(#sit-{who})">{person(who, 0, 0, 1, 1, arm)}</g></g><path d="{down}" fill="none" stroke="{legs}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></g>'
-
-
-def coach(x, y, s=1.0, lit=False):
-    """The end of the last coach with its three steps on the right; (x, y) is the point on the rail under the left end."""
-    g = f'<rect x="-10" y="-176" width="196" height="118" rx="8" fill="#2f6b3e" stroke="{INK}" stroke-width="2"/><path d="M-10 -176 Q88 -206 186 -176 Z" fill="#26402c" stroke="{INK}" stroke-width="2"/><path d="M-10 -92 H186" stroke="{GOLD}" stroke-width="3"/>'
-    g += ''.join(f'<rect x="{k}" y="-156" width="40" height="44" rx="4" fill="{LIT if lit else "#cfe0ea"}" stroke="{INK}"/>' for k in (12, 70, 128))
-    g += f'<rect x="-10" y="-58" width="196" height="10" fill="#3b3a36"/><circle cx="50" cy="-26" r="24" fill="#59636c" stroke="{INK}" stroke-width="3"/><circle cx="50" cy="-26" r="6" fill="{INK}"/>'
-    g += ''.join(f'<rect x="{186+i*16}" y="{-58+i*18}" width="30" height="7" fill="{WOOD}" stroke="{INK}"/>' for i in range(3))
-    return f'<g transform="translate({x} {y}) scale({s})">{g}</g>'
-
-
-def plank(x, y, w, turn=0, h=12, c=DECK, ink=True):
-    """A plank with burnt letters on its side; (x, y) is the left end of its upper edge."""
-    g = f'<rect x="0" y="0" width="{w}" height="{h}" fill="{c}" stroke="{INK}" stroke-width="1.2"/>'
-    if ink: g += f'<path d="M{w*.12:.1f} {h*.62:.1f} q3 -5 6 0 t6 0 t6 0 M{w*.12+26:.1f} {h*.62:.1f} q3 -5 6 0 t6 0 t6 0 t6 0" fill="none" stroke="#6b4423" stroke-width="1.5"/>' if w > 90 else ''
-    return f'<g transform="translate({x} {y}) rotate({turn})">{g}</g>'
+TEXT = {
+    'en': dict(
+        air='lies on nothing', circle='lie on each other', rock='lie on rock', holds='THIS BRIDGE HOLDS',
+        m3='3 m', m4='4 m', open='open', square='what "square" means', brackets='rule for brackets', swap='ba = ab', twice='what "twice" means',
+        gone='ba = ab is gone', direct='Direct', other='From the other side', contra='Contradiction', cases='Cases', nq='not Q', np='not P', bang='impossible!',
+        road=[('Rock', 'axioms, definitions'), ('Given', 'any a and any b'), ('Rules', 'one for each step'), ('Planks 1 to 4', 'each on two things'), ('Plank 5', 'the claim, at the end')],
+        titles=['Left: a plank tips into the gorge. Middle: two planks lean on each other and fall. Right: two planks lie on rock, and Ponver stands beside them',
+                'A square of 7 by 7 places. A square of 9 and a square of 16 are filled, and two rectangles of 12 are open',
+                'Five planks in a stack. Each lies on the one below, and on a rule in the rock at its side',
+                'The same stack without the rule ba = ab: planks 4 and 5 are drawn as falling, planks 1 to 3 stay',
+                'A square of side 21, cut into a square of 400, two strips of 20 and one panel',
+                'Four small pictures: from P to Q, from not Q to not P, P and not Q lead to something impossible, and a road with two branches to Q',
+                'Rock, what is given and the rules carry planks 1 to 4, and these carry plank 5']),
+    'vi': dict(
+        air='không nằm trên gì', circle='tựa vào nhau', rock='nằm trên đá', holds='CẦU NÀY VỮNG',
+        m3='3 m', m4='4 m', open='hở', square='nghĩa "bình phương"', brackets='quy tắc phá ngoặc', swap='ba = ab', twice='nghĩa "hai lần"',
+        gone='ba = ab đã bị rút', direct='Trực tiếp', other='Từ bờ bên kia', contra='Phản chứng', cases='Theo trường hợp', nq='không Q', np='không P', bang='vô lý!',
+        road=[('Đá', 'tiên đề, định nghĩa'), ('Điều đã cho', 'a và b bất kỳ'), ('Quy tắc', 'mỗi bước một quy tắc'), ('Tấm 1 đến tấm 4', 'mỗi tấm nằm trên hai thứ'), ('Tấm 5', 'điều cần chứng minh')],
+        titles=['Bên trái: một tấm ván chúi xuống vực. Ở giữa: hai tấm ván tựa vào nhau cùng rơi. Bên phải: hai tấm ván nằm trên đá, bác Ponver đứng cạnh',
+                'Hình vuông 7 nhân 7 ô. Một hình vuông 9 ô và một hình vuông 16 ô đã lát kín, hai hình chữ nhật 12 ô còn hở',
+                'Năm tấm ván xếp chồng. Mỗi tấm nằm trên tấm dưới và trên một quy tắc trong đá ở bên cạnh',
+                'Chồng ván ấy khi thiếu quy tắc ba = ab: tấm 4 và tấm 5 rơi, tấm 1 đến tấm 3 ở lại',
+                'Hình vuông cạnh 21 cắt thành một hình vuông 400 ô, hai dải 20 ô và một ô lẻ',
+                'Bốn hình nhỏ: từ P đến Q, từ không Q đến không P, P và không Q dẫn đến điều vô lý, và một con đường có hai nhánh cùng đến Q',
+                'Đá, điều đã cho và các quy tắc đỡ tấm 1 đến tấm 4, và bốn tấm ấy đỡ tấm 5']),
+}
 
 
-def heap(x, y, w, rows, turn=0):
-    """A heap of planks, seen from the side; (x, y) is the left end of its foot."""
-    g = ''
-    for r in range(rows):
-        d = (r*37 % 11)-5
-        g += f'<rect x="{x+d+r*1.5:.1f}" y="{y-(r+1)*8}" width="{w-r*3}" height="8" fill="{("#c99f66", "#bd9058", "#d6b07a")[r % 3]}" stroke="{INK}" stroke-width=".9"/>'
-    return g
+def tilted(s, x, y, w, turn, words=''):
+    s.add(f'<g transform="rotate({turn} {x} {y})"><rect x="{x-w/2}" y="{y-9}" width="{w}" height="18" rx="3" fill="{PLANK}" stroke="{EDGE}" stroke-width="2"/></g>')
 
 
-def tree(x, y, s=1.0, c='#7f9a5c'): return f'<rect x="{x-1.5*s:.1f}" y="{y-10*s:.1f}" width="{3*s:.1f}" height="{10*s:.1f}" fill="{WOOD}"/>'+''.join(f'<circle cx="{x+a*s:.1f}" cy="{y-b*s:.1f}" r="{r*s:.1f}" fill="{c}"/>' for a, b, r in ((-5, 13, 6), (5, 13, 6), (0, 19, 7)))
+def edge(s, t, num):
+    for x, words in ((120, t['air']), (350, t['circle']), (580, t['rock'])):
+        s.text(x, 286, words, bold=True)
+    cliff(s, 10, 120, 80, 140)
+    grass(s, 10, 88, 119)
+    s.add(person('oliver', 48, 118, .8, 1, -10))
+    tilted(s, 136, 168, 108, 38)
+    s.path('M150 96 q26 12 30 40', stroke=GREY, width=2, extra='stroke-dasharray="5 6"')
+    cliff(s, 238, 120, 58, 140)
+    grass(s, 238, 294, 119)
+    s.add(person('alice', 264, 118, .8, 1, -10))
+    tilted(s, 340, 182, 100, -62)
+    tilted(s, 388, 182, 100, 62)
+    for x in (322, 406):
+        s.path(f'M{x} 100 v18', stroke=GREY, width=2, extra='stroke-dasharray="5 6"')
+    s.poly([(470, 150), (560, 150), (560, 200), (690, 200), (690, 260), (470, 260)], STONE, DARK, 2)
+    grass(s, 470, 556, 149)
+    s.add(ponver(506, 148, .82, 1, -20))
+    for x in (580, 668):
+        s.rect(x-9, 168, 18, 32, EDGE)
+    s.rect(556, 150, 134, 18, PLANK, EDGE, 2, r=3)
+    s.rect(574, 128, 104, 18, PLANK, EDGE, 2, r=3)
+    s.rect(596, 146, 12, 4, EDGE)
+    s.rect(646, 146, 12, 4, EDGE)
 
 
-def gorge(w, h, top, edge, far, sky=SKY, night=False, steps=((0, 74), (34, 60), (30, 70), (38, 90))):
-    """The gorge: the near side goes from 0 to edge, the far side begins at far; top is the height of the ground."""
-    r1, r2, gr = ('#4a4550', '#393541', '#3f4a40') if night else (ROCK, ROCK2, GRASS)
-    b = [f'<rect width="{w}" height="{h}" fill="{sky}"/>']
-    b += [f'<path d="M{far} {top} L{w} {top-8} V{h} H{far-46} L{far-30} {top+120} L{far-10} {top+56} Z" fill="{r2}"/><path d="M{far-4} {top+3} L{w} {top-8} V{top+4} L{far} {top+9} Z" fill="{gr}"/>']
-    x, y, d = edge, top, f'M0 {top} H{edge}'
-    for a, k in steps: x -= a; y += k; d += f' L{x+a*.75 if a else x:.0f} {y-k:.0f} L{x:.0f} {y-k+6:.0f} L{x-3:.0f} {y:.0f}'
-    b += [f'<path d="{d} L{x-4:.0f} {h} H0 Z" fill="{r1}" stroke="{INK}" stroke-width="1.6"/>', f'<path d="M0 {top} H{edge}" stroke="{gr}" stroke-width="9"/>']
-    b += [f'<path d="M{k} {top+q} l{m} 7 M{k+14} {top+q+22} l{m+8} 5" stroke="{r2 if not night else INK}" stroke-width="2.4" fill="none" stroke-linecap="round"/>' for k, q, m in ((36, 40, 40), (120, 74, 52), (210, 36, 38), (60, 128, 46)) if k < edge-120]
-    return b
+def deck(s, t, num):
+    x, y, c = 210, 40, 38
+    s.rect(x, y, 7*c, 7*c, '#fff', INK, 2)
+    for i in range(7):
+        for j in range(7):
+            here = (i < 3 and j < 3, i >= 3 and j >= 3)
+            if any(here):
+                s.rect(x+j*c+1.5, y+i*c+1.5, c-3, c-3, BLUE if here[0] else ORANGE, r=3, opacity=.35)
+            else:
+                s.rect(x+j*c+3, y+i*c+3, c-6, c-6, '#fff', GREY, 1.2, r=3)
+    s.size(x, y-12, x+3*c, y-12)
+    s.text(x+1.5*c, y-20, t['m3'], size=15)
+    s.size(x+3*c, y-12, x+7*c, y-12)
+    s.text(x+5*c, y-20, t['m4'], size=15)
+    s.size(x-14, y, x-14, y+3*c)
+    s.text(x-26, y+1.5*c+5, t['m3'], at='end', size=15)
+    s.size(x-14, y+3*c, x-14, y+7*c)
+    s.text(x-26, y+5*c+5, t['m4'], at='end', size=15)
+    for cx, cy, words in ((1.5, 1.5, '9'), (5, 5, '16'), (5, 1.5, f'12 {t["open"]}'), (1.5, 5, f'12 {t["open"]}')):
+        w = 34 if len(words) < 3 else 78
+        s.rect(x+cx*c-w/2, y+cy*c-15, w, 30, '#fff', r=6)
+        s.text(x+cx*c, y+cy*c+6, words, bold=True, size=18)
 
 
-def fog(w, h, y, c=FOG, o=.9): return ''.join(f'<path d="M-20 {y+k*20} Q{w*.12:.0f} {y+k*20-20} {w*.27:.0f} {y+k*20} T{w*.55:.0f} {y+k*20} T{w*.82:.0f} {y+k*20} T{w*1.1:.0f} {y+k*20} V{h} H-20 Z" fill="{c}" opacity="{o*(.36+.3*k):.2f}"/>' for k in range(3))
+ROWS = {1: '(a + b)² = (a + b)(a + b)', 2: '= a(a + b) + b(a + b)', 3: '= aa + ab + ba + bb', 4: '= a² + ab + ab + b²', 5: '= a² + 2ab + b²'}
 
 
-def rails(x1, x2, y): return f'<path d="M{x1} {y} H{x2}" stroke="#6b665c" stroke-width="5"/>'+''.join(line(x, y-4, x-5, y+8, '#7d5a34', 6) for x in range(int(x1)+8, int(x2)-10, 28))
+def stack(s, t, gone=None):
+    down = falls(gone) if gone else []
+    p = Stack(s)
+    left, right = 110, 590
+    for k in ROWS:
+        y = 412-72*k
+        if k in down:
+            continue
+        p.put(k, 350, y, 250, f'{k}.  {ROWS[k]}', kind='top' if k == 5 else 'wood')
+    base = 400
+    s.poly([(20, base), (680, base), (680, base+46), (20, base+46)], STONE, DARK, 2)
+    pillars = [(right, 1, 'square'), (left, 2, 'brackets'), (right, 4, 'swap'), (left, 5, 'twice')]
+    for x, k, name in pillars:
+        lost = name == gone
+        s.line(x, 412-72*k+34, x, base, '#bdb6aa', 26 if not lost else 2, '' if not lost else '5 7')
+    # the rules stand in the rock and reach up to their plank
+    for x, k, name in pillars:
+        y, lost = 412-72*k, name == gone
+        if lost:
+            s.add(f'<rect x="{x-82}" y="{y+4}" width="164" height="32" fill="#fff" stroke="{GREY}" stroke-width="2" stroke-dasharray="6 5"/>')
+            s.text(x, y+26, t['gone'], size=15)
+        else:
+            s.rect(x-82, y+4, 164, 32, STONE, DARK, 2)
+            s.text(x, y+26, t[name], size=15)
+
+    def arm(x, k):
+        y = 412-72*k+20
+        if k not in down:
+            s.line(x+82 if x < 350 else x-82, y, 225 if x < 350 else 475, y, EDGE, 6)
+    for x, k in ((right, 1), (left, 2), (right, 4), (left, 5)):
+        if k not in down:
+            arm(x, k)
+    # plank 3 uses the brackets again
+    if 3 not in down:
+        s.line(left+70, 412-140, 225, 412-216+26, EDGE, 6)
+    for k in ROWS:
+        if k > 1 and k not in down:
+            s.line(350, 412-72*k+40, 350, 412-72*(k-1), EDGE, 6)
+    p.draw()
+    s.text(350, base+30, t['road'][0][0], bold=True)
+    for k in down:
+        y, turn = (150, 9) if k == 4 else (70, -7)
+        s.add(f'<g transform="rotate({turn} 350 {y})"><rect x="225" y="{y-20}" width="250" height="40" rx="5" fill="#fff" stroke="{ORANGE}" stroke-width="3" stroke-dasharray="7 5"/>'
+              f'<text x="350" y="{y+6}" text-anchor="middle" font-size="16" font-weight="600" fill="{INK}">{k}.  {ROWS[k]}</text></g>')
+        s.arrow(492, y-16, 492, y+22, ORANGE, 2.5)
 
 
-# ---- 1: Monday morning at the edge
-b = gorge(760, 430, 262, 430, 640)
-b += [tree(x, 256, s) for x, s in ((664, .7), (682, .9), (704, .75), (728, 1), (748, .8))]
-b += [f'<path d="M-6 262 H350 L350 250 H-6 Z" fill="{GRASS}"/>', rails(0, 446, 254), coach(-70, 254, .98)]
-b += [heap(214, 250, 128, 17), vernaxa(170, 262, 1.02, 1, 12), f'<circle cx="215" cy="180" r="8" fill="{GOLD}" stroke="{INK}"/><path d="M215 180 v-5 M215 180 l4 2" stroke="{INK}" stroke-width="1.4"/>']
-b += [ponver(372, 262, 1.02, 1, -48), person('oliver', 418, 262, 1.04, 1, 14), person('alice', 306, 262, 1.04, 1, 20)]
-b += [plank(500, 262, 118, 62, 13), *(f'<path d="M{x} {y} q{k} -16 {k*2.2:.0f} -34" fill="none" stroke="{INK}" stroke-width="1.6" stroke-dasharray="3 6"/>' for x, y, k in ((500, 246, -8), (520, 238, -7)))]
-b += [plank(396, 257, 58, 0, 7, '#b5a283', False), fog(760, 430, 372), cat(118, 262, .62)]
-save('1-edge.svg', 760, 430, b, 'A deep gorge with fog at the bottom; on the left stand the last coach of the train, the guard with her watch, a high heap of planks, a broad man with a beard and an apron, Alice, and Oliver at the edge with his hands stretched out; a plank tips and falls into the gorge; the trees on the far side are as small as parsley')
+def whole(s, t, num):
+    stack(s, t)
 
 
-# ---- 2: one plank walks
-def lump(x, y, c='#fffdf7'): return f'<path d="M{x} {y-20} l7 -6 h26 l-7 6 Z" fill="#fff" stroke="{INK}"/><path d="M{x+26} {y-20} l7 -6 v20 l-7 6 Z" fill="#e2dccb" stroke="{INK}"/><rect x="{x}" y="{y-20}" width="26" height="20" fill="{c}" stroke="{INK}"/>'
+def pulled(s, t, num):
+    stack(s, t, 'swap')
 
 
-b = ['<rect width="740" height="360" fill="#fffdf7"/><rect x="8" y="8" width="352" height="344" rx="10" fill="#efe3cd"/><rect x="372" y="8" width="360" height="344" rx="10" fill="#dde4e4"/>', f'<rect x="20" y="292" width="328" height="12" fill="{WOOD}" stroke="{INK}"/>']
-for i, k in enumerate((4, 5, 6)): b += [lump(34+i*44, 292-j*20, '#f3d58a' if j == 5 else PAPER) for j in range(k)]+[text(48+i*44, 330, str(k), 22)]
-for i in range(3): b += [lump(214+i*44, 292-j*20, '#f3d58a' if (i, j) == (0, 4) else PAPER) for j in range(5)]+[text(228+i*44, 330, '5', 22)]
-b += [f'<path d="M136 160 C126 122 62 122 52 192" fill="none" stroke="{RED}" stroke-width="3"/><polygon points="51,200 44,186 59,187" fill="{RED}"/>', arrow(174, 240, 204, 240, INK, 3, 12)]
-for i in range(3):
-    x = 396+i*52
-    b += [f'<rect x="{x}" y="{178-i*17+j*17}" width="40" height="17" fill="{"#f3d58a" if i == 2 and j == 0 else DECK}" stroke="{INK}"/>' for j in range(10+i)]
-    x = 570+i*52
-    b += [f'<rect x="{x}" y="{161+j*17}" width="40" height="17" fill="{"#f3d58a" if i == 0 and j == 0 else DECK}" stroke="{INK}"/>' for j in range(11)]
-b += [f'<path d="M520 138 C508 96 426 98 416 162" fill="none" stroke="{RED}" stroke-width="3"/><polygon points="415,171 408,157 423,158" fill="{RED}"/>', line(562, 160, 724, 160, BLUE, 2.4, 'stroke-dasharray="6 5"'), arrow(548, 200, 566, 200, INK, 3, 11)]
-b += ['<clipPath id="right"><rect x="372" y="8" width="360" height="344" rx="10"/></clipPath><g clip-path="url(#right)"><g transform="translate(366 0)">'+fog(372, 360, 262, '#eef1f0', 1)+'</g></g>']
-b += [text(416, 60, 'n', 21, extra='font-style="italic"')]
-b += [text(x, 60, s, 21) for x, s in ((468, 'n+1'), (520, 'n+2'))]+[text(590+i*52, 60, 'n+1', 21) for i in range(3)]
-save('2-legs.svg', 740, 360, b, 'On the left three towers of sugar lumps with 4, 5 and 6 lumps; the top lump of the third walks to the first, and then each tower has 5; on the right the same with three heaps of planks whose feet are in the fog, n, n+1 and n+2, and afterwards n+1 three times')
+def corollary(s, t, num):
+    x, y, c = 90, 40, 12
+    a = 20*c
+    s.rect(x, y, a, a, BLUE, INK, 1.5, opacity=.25)
+    s.rect(x+a, y, 26, a, ORANGE, INK, 1.5, opacity=.35)
+    s.rect(x, y+a, a, 26, ORANGE, INK, 1.5, opacity=.35)
+    s.rect(x+a, y+a, 26, 26, '#fff', INK, 1.5)
+    s.text(x+a/2, y+a/2+7, '20 · 20 = 400', bold=True, size=20)
+    s.text(x+a/2, y+a+19, '20 · 1 = 20', size=15)
+    s.add(f'<text transform="translate({x+a+19} {y+a/2}) rotate(-90)" text-anchor="middle" font-size="15" fill="{INK}">20 · 1 = 20</text>')
+    s.text(x+a+13, y+a+19, '1', bold=True)
+    s.size(x, y-12, x+a, y-12)
+    s.text(x+a/2, y-20, '20', size=15)
+    s.size(x+a, y-12, x+a+26, y-12)
+    s.text(x+a+13, y-20, '1', size=15)
+    for i, words in enumerate(('(20 + 1)²', '= 20² + 2 · 20 + 1', '= 400 + 40 + 1', '= 441')):
+        s.text(430, 120+34*i, words, at='start', size=20, bold=i == 3)
 
 
-# ---- 3: the six planks
-def board(x, y, w, n, inside):
-    """A numbered plank of the stack; (x, y) is its upper left corner."""
-    return f'<rect x="{x}" y="{y}" width="{w}" height="44" fill="{DECK}" stroke="{INK}" stroke-width="1.6"/><path d="M{x+44} {y+38} H{x+w-10} M{x+50} {y+6} H{x+w-30}" stroke="#b58a50" stroke-width="1.4"/><circle cx="{x+22}" cy="{y+22}" r="14" fill="{PAPER}" stroke="{INK}"/>{text(x+22, y+28, str(n), 18)}{inside}'
+def ways(s, t, num):
+    def bank(x, y, words, w=54):
+        s.rect(x, y, w, 40, STONE, DARK, 2)
+        s.text(x+w/2, y+26, words, bold=True)
+    for x, y, name in ((20, 20, 'direct'), (360, 20, 'other'), (20, 170, 'contra'), (360, 170, 'cases')):
+        s.rect(x, y, 320, 134, SAND, r=9)
+        s.text(x+16, y+28, t[name], at='start', bold=True)
+    bank(40, 74, 'P')
+    bank(266, 74, 'Q')
+    s.arrow(100, 94, 260, 94, BLUE, 6, head=16)
+    bank(374, 74, t['np'], 78)
+    bank(588, 74, t['nq'], 78)
+    s.arrow(582, 94, 458, 94, ORANGE, 6, head=16)
+    bank(34, 212, 'P')
+    bank(34, 256, t['nq'], 78)
+    s.arrow(94, 232, 186, 244, BLUE, 5, head=14)
+    s.arrow(118, 276, 186, 258, ORANGE, 5, head=14)
+    pts = []
+    from math import cos, pi, sin
+    for i in range(24):
+        r = 62 if i % 2 else 48
+        pts.append((256+r*1.15*cos(pi*i/12), 250+r*.72*sin(pi*i/12)))
+    s.poly(pts, '#fff', ORANGE, 2.5)
+    s.text(256, 256, t['bang'], bold=True)
+    bank(376, 230, 'P', 48)
+    bank(612, 230, 'Q', 48)
+    s.path('M428 250 C470 250 470 218 520 218 S570 250 604 250', stroke=BLUE, width=6)
+    s.path('M428 250 C470 250 470 282 520 282 S570 250 604 250', stroke=BLUE, width=6)
 
 
-def nail(x, y): return f'<path d="M{x} {y+3} V{y+66}" stroke="#4b5258" stroke-width="3.4"/><path d="M{x-6} {y+2} H{x+6}" stroke="#4b5258" stroke-width="4"/>'
+def road(s, t, num):
+    p = Stack(s)
+    r = t['road']
+    p.put('a', 130, 210, 210, *r[0], kind='rock', h=62)
+    p.put('b', 350, 210, 200, *r[1], kind='rock', h=62)
+    p.put('c', 570, 210, 210, *r[2], kind='rock', h=62)
+    p.put('d', 350, 112, 420, *r[3], h=62)
+    p.put('e', 350, 14, 260, *r[4], kind='top', h=62)
+    p.on('d', 'a', x=200)
+    p.on('d', 'b')
+    p.on('d', 'c', x=500)
+    p.on('e', 'd')
+    p.draw()
 
 
-def bars(x, y, ks): return ''.join(f'<rect x="{x+i*13}" y="{y-k*3.4:.1f}" width="9" height="{k*3.4:.1f}" fill="{PAPER}" stroke="{INK}" stroke-width=".9"/>' for i, k in enumerate(ks))
+PICTURES = [(edge, 300), (deck, 320), (whole, 460), (pulled, 460), (corollary, 320), (ways, 318), (road, 288)]
 
 
-b = ['<rect width="740" height="360" fill="#e4ecef"/>', f'<path d="M0 294 H300 V250 H520 V206 H740 V360 H0 Z" fill="{ROCK}" stroke="{INK}" stroke-width="2"/>', *(f'<path d="M{x} {y} l34 7 m-20 12 l40 5" stroke="{ROCK2}" stroke-width="2.4" fill="none"/>' for x, y in ((60, 334), (210, 332), (360, 280), (460, 312), (580, 226), (660, 262), (560, 316)))]
-b += [board(36, 250, 252, 1, text(180, 279, 'n,  n+1,  n+2', 21)), board(66, 206, 224, 3, text(221, 234, 'n+1, n+1, n+1', 18))]
-b += [board(312, 206, 198, 2, bars(388, 242, (4, 7))+bars(440, 242, (5, 6))+f'<path d="M404 215 q-6 -4 -10 5" fill="none" stroke="{RED}" stroke-width="2.4"/>'+text(429, 238, '=', 20))]
-b += [board(118, 162, 382, 4, text(320, 191, '3 · (n+1)', 22)), board(530, 162, 186, 5, ''.join(f'<rect x="588" y="{172+j*8}" width="38" height="6" fill="{PAPER}" stroke="{INK}" stroke-width=".9"/>' for j in range(3))+text(662, 191, '3 · k', 21))]
-b += [board(230, 118, 448, 6, ''.join(f'<rect x="{318+i*44}" y="{128+j*8}" width="32" height="6" fill="{PAPER}" stroke="{INK}" stroke-width=".9"/>' for i in range(5) for j in range(3))+text(560, 147, '+ ...', 22))]
-b += [nail(276, 112), nail(633, 112), nail(160, 160), nail(478, 160), nail(284, 202)]
-save('3-stack.svg', 740, 360, b, 'Six numbered planks on a rock with three steps; the planks 1, 2 and 5 lie on the rock; 3 lies on 1, 4 lies on 2 and 3, and 6 lies on 4 and 5; nails go through each plank into the ones below it')
+def draw(lang, t, num):
+    for n, (picture, high) in enumerate(PICTURES):
+        s = Sheet(700, high)
+        picture(s, t, num)
+        s.save(f'{n+1:02d}', lang, t['titles'][n])
 
-# ---- 4: Monday evening
-b = gorge(760, 400, 262, 420, 640, '#2b3350', True)
-b += [f'<circle cx="{x}" cy="{y}" r="1.6" fill="#e8e6da"/>' for x, y in ((420, 40), (470, 92), (530, 34), (590, 76), (640, 28), (700, 60), (740, 110), (560, 130), (450, 150), (350, 30))]
-b += [rails(0, 436, 254), coach(-20, 254, 1.16, True), f'<circle cx="668" cy="238" r="26" fill="{LIT}" opacity=".18"/><circle cx="668" cy="238" r="12" fill="{LIT}" opacity=".4"/><circle cx="668" cy="238" r="4.4" fill="{LIT}"/>']
-b += [f'<path d="M{434+i*26} 262 V400" stroke="#8a6a44" stroke-width="9"/>' for i in range(3)]+[line(430, 300, 492, 330, '#8a6a44', 6), line(430, 340, 492, 312, '#8a6a44', 6), f'<rect x="396" y="254" width="104" height="11" fill="{DECK}" stroke="{INK}"/>']
-b += [sitting('alice', 214, 260, 1.05, 1, 12, 34, '#7a4a2b', 58), sitting('oliver', 252, 258, 1.05, 1, -30, 40, '#4a4a55', 34), person('abel', 300, 260, 1.04, 1, 6)]
-b += [heap(336, 252, 52, 6), ponver(408, 256, .98, -1, -18), cat(476, 254, .62), fog(760, 400, 352, '#5a6078', .8)]
-save('4-lamp.svg', 760, 400, b, 'Night at the gorge; Oliver and Alice sit on the steps of the coach, the professor stands beside them, Ponver counts planks beside the first trestle, whose feet are in the fog, and the cat sits at the end of it; on the far side burns one tiny light')
 
-# ---- the play, standing still
-b = ['<rect width="420" height="236" fill="#e4ecef"/>', f'<path d="M0 196 H150 V170 H420 V236 H0 Z" fill="{ROCK}" stroke="{INK}" stroke-width="1.6"/>']
-for x, y, w, n in ((14, 170, 128, 'C'), (30, 144, 116, 'E'), (158, 144, 116, 'A'), (62, 118, 200, 'F'), (290, 144, 116, 'D')):
-    b.append(f'<rect x="{x}" y="{y}" width="{w}" height="26" fill="{DECK}" stroke="{INK}" stroke-width="1.4"/><circle cx="{x+15}" cy="{y+13}" r="9.5" fill="{PAPER}" stroke="{INK}"/>'+text(x+15, y+18, n, 14)+f'<path d="M{x+34} {y+16} q4 -7 8 0 t8 0 t8 0 t8 0 t8 0" fill="none" stroke="#6b4423" stroke-width="1.6"/>')
-b += [f'<g transform="translate(150 64) rotate(-7)"><rect width="206" height="26" fill="#f3d58a" stroke="{INK}" stroke-width="1.4"/><circle cx="15" cy="13" r="9.5" fill="{PAPER}" stroke="{INK}"/>{text(15, 18, "B", 14)}<path d="M36 16 q4 -7 8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0" fill="none" stroke="#6b4423" stroke-width="1.6"/></g><path d="M206 0 V58 M206 0" stroke="{WOOD}" stroke-width="3"/>', text(320, 112, '?', 30, RED)]
-save('play-still.svg', 420, 236, b, 'Planks with the letters A to F; five of them lie on a rock or on each other, and the plank B hangs on a rope above them with a question mark')
+both(draw, TEXT)
