@@ -52,7 +52,7 @@ Bây giờ hãy tính $2\cdot3$. Đặt hai dải sát mép nhau, đẩy dải d
 
 ![Hình 2. Dải dưới bắt đầu ở dưới số 2. Phía trên số 3 của dải dưới là số 6, phía trên số 4 là số 8.](figs/02-vi.svg)
 
-Thử tiếp $2\cdot4$, $3\cdot3$ và $2\cdot5$. Với $4\cdot5$ thì dải giấy không đủ dài: số 5 nằm ra ngoài số 10. Khi ấy hãy đẩy theo chiều ngược lại, cho đến khi số *10* của dải dưới nằm dưới số 4. Phía trên số 5 bây giờ là số 2, và gấp mười lần số ấy là đáp số. Còn muốn chia, chẳng hạn $8:4$, thì làm thế nào? Chắc bạn đã nhận ra các khoảng cách ấy từ đâu mà có. Số $n$ nằm ở $10\ln n$ xentimét. Đẩy dải này dọc theo dải kia là cộng độ dài, mà với logarit thì cộng độ dài nghĩa là nhân số: $6{,}9+11{,}0=17{,}9$. Các kĩ sư từng mang trong túi những cây thước tính như thế, bằng gỗ, cho đến khi có máy tính bỏ túi.
+Thử tiếp $2\cdot4$, $3\cdot3$ và $2\cdot5$. Với $4\cdot5$ thì dải giấy không đủ dài: số 5 nằm ra ngoài số 10. Khi ấy hãy đẩy theo chiều ngược lại, cho đến khi số *10* của dải dưới nằm dưới số 4. Phía trên số 5 bây giờ là số 2, và gấp mười lần số ấy là đáp số. Còn muốn chia, chẳng hạn $8:4$, thì làm thế nào? Chắc bạn đã nhận ra các khoảng cách ấy từ đâu mà có. Số $n$ nằm ở $10\ln n$ xentimét. Đẩy dải này dọc theo dải kia là cộng độ dài, mà với logarit thì cộng độ dài nghĩa là nhân số: $6{,}9+11{,}0=17{,}9$. Các kỹ sư từng mang trong túi những cây thước tính như thế, bằng gỗ, cho đến khi có máy tính bỏ túi.
 
 Còn một câu hỏi nữa về hai dải giấy. Các vạch càng lúc càng sát nhau, vậy mà bước từ 1 đến 2 dài bằng bước từ 2 đến 4 và từ 4 đến 8. Vì sao?
 

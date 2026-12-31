@@ -1,207 +1,176 @@
 ---
 title: Mỗi chiếc áo một cái móc
+form: 2
+quote: "Người ta từng hỏi tôi một chiếc găng trái, hỏi mấy giờ, có lần hỏi cả một ông chồng. Nhưng chưa ai hỏi xin tôi hai cái móc."
+by: "Ông Loxenn, sau năm mươi năm đứng quầy"
 ---
 
-::: riddle
-| Hỏi tôi, tôi đáp một câu,
-| hỏi đi hỏi lại, trước sau một lời.
-| Hai người chung đáp, được thôi,
-| một người hai đáp thì tôi không làm.
+Suốt năm mươi năm, cách sắp xếp của phòng gửi áo nhà hát chỉ nằm ở một chỗ duy nhất: trong đầu ông Loxenn. Ông bảy mươi chín tuổi, có bộ ria bạc rộng đến nỗi mỗi lần đi giữa hai dãy kệ, ông phải hơi nghiêng người. Chủ nhật này ông nghỉ hưu, và cái đầu dĩ nhiên sẽ về theo ông. Vì thế hôm thứ Hai, nhà hát rất lễ phép xin ông viết lại tất cả ra giấy.
 
-*Chương 5. Phòng gửi áo của nhà hát*
+Ông Loxenn treo áo trong bóng tối cũng được, nhưng bút thì ông ngại. Ông nhờ cô bé Alice và cậu bạn Oliver viết giúp. Tối ấy vắng khách, chỉ có năm chiếc áo, treo trên thanh treo ngắn cạnh cửa, nơi có sáu cái móc bằng đồng. Oliver ghi từ đầu bên trái, Alice ghi từ đầu bên phải, và hai người gặp nhau ở giữa, trước một chiếc áo lông.
+
+Chiếc áo lông to lắm. Áo có hai cái quai, nên vắt luôn lên cả móc 3 lẫn móc 4, như một vị khách ngồi hai ghế. Oliver ghi số 3, Alice ghi số 4, rồi hai người ghép hai tờ giấy làm một mà không đọc lại. Cũng chẳng ai để ý rằng chiếc áo mưa xanh đã tuột khỏi móc và đang nằm trên ghế.
+
+Bài hát cuối cùng vừa dứt, năm người khách bước xuống cầu thang và hỏi áo của mình. Một bản danh sách phải như thế nào thì mới trả lời được cho từng người?
+
+## Buổi tối của chiếc áo lông
+
+![Hình 1. Thanh treo ngắn vào tối thứ Hai. Áo lông vắt lên hai móc, áo mưa nằm trên ghế, còn hai chiếc áo treo chung móc 1.](figs/01-vi.svg)
+
+"Cho tôi xin chiếc áo lông," một bà khách nói. Oliver chạy tới móc 3, Alice chạy tới móc 4, và cả hai cùng kéo. Chiếc áo lông ra về theo hai hướng. Cả đời áo chưa bị ai bắt làm thế bao giờ, nên áo kêu lên một tiếng ở đường may sau lưng.
+
+Một ông khách hỏi chiếc áo mưa xanh. Hai bạn dò danh sách từ trên xuống dưới, và danh sách chẳng nói gì về chiếc áo ấy. Ông khách đứng đợi. Ông lịch sự đến mức có lẽ bây giờ vẫn còn đứng đó, nếu Alice không ngồi phải chiếc áo của ông.
+
+::: {.verse}
+**Áo lông và áo mưa**
+
+| Áo lông ghi móc số ba,
+| lại ghi móc bốn, thế là giằng co.
+| Bên này kéo lại bếp lò,
+| bên kia ra cửa, toạc cho một đường.
+
+| Áo mưa nằm ghế, thấy thương:
+| chủ tra sổ mãi, không tường áo đâu.
+| Riêng đôi đỏ, xám bên nhau,
+| chung luôn một móc vẫn mau về nhà.
 :::
 
-::: sofar
-**Chuyện đã qua.** Oliver, Alice, giáo sư Abel và con mèo Euclid muốn đến dòng sông không bao giờ dừng, mà đường tàu duy nhất tới đó chạy xuyên qua Vương quốc Vì Sao. Trong mười hai cánh cổng, bốn cánh đã ở sau lưng họ. Tối thứ Bảy, đoàn tàu rời nhà ông Loxenn, chở theo chiếc hộp to nhất tuần. Trong hộp có 312 chiếc áo khoác phải đưa đến nhà hát. Không ai biết áo nào vào hộp trước, áo nào vào sau, vì chiếc hộp có nhớ chuyện ấy đâu.
+Khi sảnh đã vắng, Oliver nghiêm mặt đọc lại danh sách. Cậu tìm ra ba lỗi: áo lông có mặt hai lần, áo mưa vắng mặt, còn áo đỏ và áo xám thì cùng ghi móc 1. Oliver là người thấy gì hỏng thì sửa ngay, nên cậu gạch số 1 bên cạnh áo xám và viết số 2.
+
+Ông Loxenn đứng nhìn. Rồi ông cầm lấy bút chì, cầm như người ta cầm một con cá, và sửa số 2 trở lại thành số 1.
+
+## Ai hỏi, và ai trả lời
+
+"Lúc chủ chiếc áo xám đến lấy áo," ông Loxenn hỏi, "danh sách có bắt người ta phải đợi không?"
+
+Không hề. Áo xám ở móc 1, và danh sách ghi như thế. Áo đỏ cũng treo ở đó thì có phiền gì đến ai. Alice bèn làm như ông Loxenn vừa làm: cô hỏi danh sách về từng chiếc áo một, rồi đếm số câu trả lời.
+
+| Câu hỏi | Danh sách trả lời | Số câu trả lời |
+|---|---|---:|
+| Áo đỏ ở đâu? | móc 1 | 1 |
+| Áo xám ở đâu? | móc 1 | 1 |
+| Áo lông ở đâu? | móc 3, móc 4 | 2 |
+| Áo mưa ở đâu? | không có | 0 |
+| Áo nâu ở đâu? | móc 6 | 1 |
+
+![Hình 2. Cùng một câu hỏi cho từng chiếc áo. Danh sách tốt trả lời đúng một lần.](figs/02-vi.svg)
+
+Chỉ có hai hàng sai, là hàng có số 2 và hàng có số 0. Danh sách không được cho một chiếc áo hai cái móc, vì khi ấy chẳng ai biết phải đi đâu. Danh sách cũng không được bỏ quên chiếc áo nào, vì khi ấy chẳng ai biết gì cả. Nhưng hai chiếc áo có cùng một câu trả lời thì chẳng sao. Oliver đã đi hỏi thăm xem các cái móc có buồn không, mà danh sách đâu được viết ra để trả lời câu ấy. Danh sách trả lời câu hỏi bắt đầu từ một chiếc áo.
+
+Hai bạn viết lại danh sách cho lần sau. Áo lông được móc 3 và đành bằng lòng với một cái quai, áo mưa được móc 5, ba chiếc kia giữ nguyên. Bây giờ mỗi chiếc áo có đúng một cái móc. Một quy tắc như thế gọi là **hàm**: với mỗi phần tử của tập hợp thứ nhất, hàm cho đúng một phần tử của tập hợp thứ hai. Hai chữ "đúng một" gói hai lời hứa vào làm một: có ít nhất một câu trả lời, và có nhiều nhất một câu trả lời.
+
+## Hai chiếc hộp và mấy mũi tên
+
+![Hình 3. Danh sách đã sửa. Từ mỗi chiếc áo có đúng một mũi tên đi ra, còn ở một cái móc có thể có hai mũi tên, một mũi tên, hoặc chẳng có mũi tên nào đi tới.](figs/03-vi.svg)
+
+Tập hợp của những câu hỏi, ở đây là năm chiếc áo, gọi là **tập xác định**. Tập hợp chứa mọi câu trả lời được phép, ở đây là sáu cái móc, gọi là **tập đích**. Nếu đặt tên hàm là $f$ thì cái móc của áo đỏ được viết là $f(\text{đỏ})$, đọc là "f của đỏ". Vậy là $f(\text{đỏ})=1$ và $f(\text{lông})=3$. Câu trả lời ấy còn gọi là **giá trị** của $f$ tại áo đỏ.
+
+Danh sách mới không nhắc đến móc 2 và móc 4. Oliver muốn bỏ hai cái móc ấy khỏi hình vẽ, vì chẳng có mũi tên nào bay tới. Nhưng một vị khách không đến thì thanh treo đâu có rụng mất cái móc nào, và tối hôm sau thế nào cũng có người hỏi móc nào còn trống. Vì vậy cả sáu cái móc đều thuộc tập đích. Những móc được danh sách nhắc tới, ở đây là 1, 3, 5 và 6, làm thành một tập hợp nhỏ hơn, gọi là **tập giá trị**. Tập đích cho biết những câu trả lời nào được phép. Tập giá trị cho biết những câu trả lời nào có xuất hiện.
+
+Cũng danh sách ấy có thể vẽ như một tấm bản đồ. Áo xếp dọc cạnh dưới, móc xếp dọc cạnh bên, và mỗi hàng của danh sách trở thành một chấm.
+
+![Hình 4. Đồ thị của danh sách. Trong cột của mỗi chiếc áo có đúng một chấm. Trong một hàng ngang có thể có hai chấm, hoặc chẳng có chấm nào.](figs/04-vi.svg)
+
+Hình này là **đồ thị** của hàm. Đó là một tập hợp gồm các cặp, trong mỗi cặp chiếc áo đứng trước và cái móc của nó đứng sau. Bây giờ chỉ cần dùng mắt là kiểm tra được: đi qua từng cột, và mỗi cột phải có đúng một chấm. Các hàng ngang thì khỏi phải nhìn.
+
+## Cũng phép thử ấy, với những con số
+
+Lúc ấy giáo sư Abel ghé vào lấy mũ, rồi ở lại, như mọi lần ông trông thấy một bản danh sách. Ông đặt lên quầy một tấm thẻ có bốn quy tắc, trong đó mỗi câu hỏi là một con số. Số tự nhiên là các số $0,1,2,3,\dots$, còn số thực là mọi số trên trục số, kể cả số âm và phân số. "Quy tắc nào giữ được cả hai lời hứa?" ông hỏi, rồi không nói gì thêm.
+
+Oliver thử quy tắc thứ nhất với 1, với 2, rồi với một triệu, lần nào cũng có câu trả lời. Nghe thật yên tâm. Nhưng số thì nhiều vô tận, chẳng ai thử hết được, mà chỉ một con số không có câu trả lời là đủ làm hỏng lời hứa. Hai bạn đi tìm chính con số ấy.
+
+| Quy tắc | Con số dùng để thử | Có phải hàm? |
+|---|---|---|
+| Mỗi số thực ứng với 1 chia cho số ấy | $0$ không có câu trả lời, vì chẳng ai chia được cho $0$ | không phải |
+| Mỗi số tự nhiên $n$ ứng với số tự nhiên $n-5$ | 2 cho ra $-3$, và đây không phải số tự nhiên | không phải |
+| Mỗi số $x\ge0$ ứng với một số có bình phương bằng $x$ | 4 cho ra 2, mà cũng cho ra $-2$ | không phải |
+| Mỗi số tự nhiên $n$ ứng với $n^2$ | tìm mãi không thấy | phải |
+
+Quy tắc thứ nhất bỏ quên một chiếc áo. Quy tắc thứ hai gửi áo tới một cái móc không có trong nhà. Quy tắc thứ ba treo một chiếc áo lên hai móc, y như chiếc áo lông. Quy tắc nào cũng sửa được: ta bỏ số $0$ khỏi tập xác định, hoặc cho phép câu trả lời là số âm, hoặc nói rõ lấy căn nào trong hai căn, chẳng hạn "căn không âm".
+
+Còn vì sao quy tắc thứ tư thì yên tâm được? Mười phút tìm mà không thấy số nào hỏng thì chưa phải lý do. Lý do là: $n^2$ nghĩa là $n\cdot n$, và phép nhân hai số tự nhiên bao giờ cũng cho một kết quả duy nhất, lại là một số tự nhiên. Lý do này nói về tất cả các số $n$ cùng một lúc.
+
+Nếu các con số lấp đầy cả một trục, những chấm của đồ thị có thể nối thành một đường cong, và các cột trở thành những đường thẳng đứng. Khi đưa một đường thẳng đứng quét ngang qua hình, ở chỗ nào nó cũng phải gặp đường cong đúng một lần.
+
+![Hình 5. Bên trái: đường cong của x². Mỗi đường thẳng đứng gặp đường cong một lần, nên mỗi x ứng với một độ cao. Bên phải: đường thẳng đứng tại 3 gặp đường tròn ở 4 và ở −4, nên đường tròn không phải là đồ thị của một hàm theo x.](figs/05-vi.svg)
+
+## Hai câu nói, một hàm
+
+Trước khi khóa cửa, Alice và Oliver mỗi người viết ra một quy tắc cho các số $0,1,2,3,\dots$ và thấy hai tờ giấy chẳng giống nhau. Quy tắc của Alice là "cộng thêm một, rồi nhân kết quả với chính nó". Quy tắc của Oliver là "nhân số ấy với chính nó, cộng số ấy hai lần, rồi cộng một".
+
+| Con số | Alice | Oliver |
+|---:|---|---|
+| $0$ | $1\cdot1=1$ | $0+0+1=1$ |
+| 1 | $2\cdot2=4$ | $1+2+1=4$ |
+| 2 | $3\cdot3=9$ | $4+4+1=9$ |
+| 3 | $4\cdot4=16$ | $9+6+1=16$ |
+
+![Hình 6. Hình vuông cạnh n + 1 gồm hình vuông cạnh n, hai dải dài và một ô vuông nhỏ. Vì thế hai quy tắc luôn cho cùng một số.](figs/06-vi.svg)
+
+Bốn con số không nói thay được cho tất cả, nhưng Hình 6 thì được: $(n+1)^2=n^2+2n+1$ với mọi $n$. Hai câu nói khác nhau, còn câu trả lời thì giống nhau ở mọi câu hỏi. Khi ấy ta nói rằng đó là cùng một hàm. Hàm không nhớ người ta đã giảng về mình bằng những lời nào. Hàm chỉ gồm tập xác định, tập đích và các câu trả lời. Phải kể cả tập đích, vì có biết tập đích mới biết móc nào bị bỏ trống.
+
+Năm chiếc áo đã về nhà, nhưng phép thử ấy thì ngày nào cũng có người dùng. Bệnh viện có một danh sách ghi nhóm máu của từng bệnh nhân. Nhiều bệnh nhân chung một nhóm máu thì không sao. Nhưng một bệnh nhân bị ghi hai nhóm máu, hoặc bị bỏ trống, thì rất nguy hiểm, nên một chương trình tốt sẽ từ chối dòng ấy trước khi có ai kịp lưu lại. Mã của một gói hàng dẫn tới một địa chỉ, mã vạch trong cửa hàng dẫn tới một giá tiền. Ở đâu cũng vậy, phải có người lo để không câu hỏi nào có hai câu trả lời, và không câu hỏi nào bị bỏ trống.
+
+## Con đường đã đi
+
+![Hình 7. Từ chiếc áo lông đến phép thử cho mọi quy tắc.](figs/07-vi.svg)
+
+::: {.verse}
+**Mỗi áo một mũi tên**
+
+| Từ mỗi chiếc áo treo
+| bay ra một mũi tên.
+| Chẳng áo nào hai mũi,
+| chẳng áo nào bị quên.
+
+| Còn móc thì tùy móc:
+| móc nhiều áo chen nhau,
+| móc suốt đêm để trống,
+| danh sách chẳng sai đâu.
 :::
 
-Trưa thứ Hai, cô ca sĩ quấn chăn mà hát.
-
-Đó là một cái chăn nâu mượn trên tàu. Cô đang tập màn một, trong màn ấy là tháng Năm và ai cũng đang yêu, thế mà giữa hai bài hát, người ta nghe thấy răng cô đánh lập cập. Phía sau sân khấu có một cánh cửa sắt cao bằng cả ngôi nhà, và gió lùa vào qua khe dưới cửa.
-
-"Áo của cô ở đây," cô nói với hai đứa trẻ, rất lịch sự. "Cô biết là nó ở đây. Các cháu vừa treo lên xong. Áo xanh lam, cổ lông. Lấy giúp cô được không?"
-
-"Cô đợi cháu một tẹo," Oliver nói và nhìn vào bản danh sách.
-
-Lúc ấy là mười hai giờ. Đến một giờ, cô vẫn còn quấn chăn.
-
-## Ba trăm mười hai cái móc
-
-Lỗi là tại một buổi tối ấm trời. Đêm cuối cùng của tháng Năm, trời dễ chịu đến nỗi khán giả bước ra khỏi nhà hát, ngước nhìn sao rồi đi bộ về nhà, tất cả đều thế, và không một ai nhớ đến cái áo khoác. Tháng Sáu, phòng gửi áo phải sơn lại. Thế là áo được gửi sang nhà ông Loxenn, gửi đến mai thôi, rồi nằm luôn ở đó cả mùa hè. Thứ Bảy này nhà hát lại mở màn. Người ta sẽ đến mà không mặc áo khoác, vì áo của họ ở đây. Họ sẽ ngồi trong ấm ba tiếng đồng hồ. Rồi bài hát cuối cùng sẽ dứt, ngoài trời sẽ lạnh, và ai cũng muốn lấy đúng áo của mình ngay lập tức.
-
-"Thế ai biết áo nào của ai?" tối Chủ nhật giáo sư đã hỏi.
-
-"Bà Fovenna," ông giám đốc nói. Ông to lớn, quàng khăn đỏ, và lúc nào trông cũng như vừa sực nhớ ra mình để quên nồi canh trên bếp. "Bà ấy giữ phòng gửi áo bốn mươi mốt năm. Có cách sắp xếp hẳn hoi. Tháng Năm bà ấy về hưu. Tiệc chia tay vui lắm."
-
-"Thế còn cách sắp xếp?"
-
-Ông giám đốc chỉ lên cửa phòng gửi áo. Trên cửa ghim một mảnh giấy, chữ nhỏ và thẳng đứng. *Cách sắp xếp rất đơn giản. Tôi mang nó theo rồi, vì chẳng thấy ai hỏi.*
-
-Sau quầy, móc áo xếp thành mười ba dãy, từ A đến M, mỗi dãy hai mươi tư cái. Chưa bước hẳn vào Oliver đã nhẩm xong. "Ba trăm mười hai. Vừa bằng số áo! Còn đòi gì hơn nữa."
-
-Và sau những dãy móc, sau sân khấu, đường ray chạy tới tận cánh cửa sắt. Đó là cánh cổng thứ năm. "Sao nó đóng thế ạ?" Alice đã hỏi. "Vì nó là cửa chống cháy," cô Vernaxa nói. "Khi nào trong nhà không còn gì thì nó mở." Cô thổi còi, dù chẳng có việc gì để thổi. "Mà còn một chiếc áo treo đây thì nhà chưa hết."
-
-![Hình 1. Sáng thứ Hai. Oliver bắt đầu từ dãy A, Alice bắt đầu từ dãy M, mỗi người một bản danh sách.](figs/1-cloakroom.svg)
-
-## Bản danh sách rất đúng
-
-Họ bắt đầu lúc tám giờ. Họ đổ chiếc hộp ra giữa phòng, và thế là có một quả đồi bằng áo. Oliver lấy áo ở sườn đồi bên trái, treo từ dãy A trở đi. Alice lấy áo ở sườn bên phải, bắt đầu từ dãy M. Treo chiếc nào, họ ghi chiếc ấy cùng với cái móc của nó. Khi quả đồi không còn gì, họ ghép hai bản danh sách lại và đếm số dòng. Có 312 dòng.
-
-"Ba trăm mười hai dòng, ba trăm mười hai chiếc áo," Oliver đã nói, rồi đi báo cho cô ca sĩ.
-
-Và bây giờ cậu đứng trước móc A7. *Xanh lam, cổ lông: A7.* Danh sách ghi thế, bằng chính chữ của cậu. Nhưng trên A7 không có gì cả.
-
-Cậu nhìn xuống sàn. Cậu nhìn sang A6 và A8. Cậu soát hết dãy A, rồi hết dãy B, và ở đó cậu phát hiện một điều cậu không thích chút nào. Trên B2 có hai chiếc áo. Trên B5 có hai chiếc áo. Cậu đếm. Có mười một cái móc mà lúc khoảng chín rưỡi cậu đã treo thêm một chiếc áo đè lên chiếc trước, vì quả đồi thì cao quá, còn mấy cái móc đầu thì gần quá.
-
-"Đây rồi," cậu nói. "Lỗi ở đây. Một móc, một áo! Thảo nào chẳng ai tìm được cái gì." Thế là ở cả mười một cái móc, cậu gỡ chiếc áo bên ngoài ra, đặt xuống sàn, để từ chỗ ấy làm lại.
-
-Đã hai giờ chiều. Trên sân khấu vẫn là tháng Năm.
-
-## Ba bản danh sách tí hon
-
-Alice không giúp anh. Cô bé ngồi trên quầy, hai bản danh sách để trên đầu gối, và đọc chúng như đọc thư.
-
-"Ông nói tên một chiếc áo đi ạ," cô bảo giáo sư.
-
-"Chiếc đỏ có miếng vá," giáo sư nói, vì ông đã thấy nó đi ngang qua.
-
-"B2," Alice đọc. "Còn chiếc nằm dưới nó: xanh lá, cúc gỗ dài. Cũng B2." Cô bé ngẩng lên. "Cả hai chiếc em đều tìm được. Em cứ đến B2 là thấy cả hai. Cho đến lúc nãy."
-
-Oliver đứng đó, trên tay vắt một chiếc áo xanh lá.
-
-"Ông nói thêm một chiếc nữa đi ạ," Alice nói.
-
-"Chiếc mà Euclid đang nằm lên," giáo sư nói.
-
-Euclid nằm trong góc chiếc hộp đã rỗng, và trong hộp không chỉ có nó. Dưới bụng nó là một cái gì màu xám. Alice dò hết bản danh sách này rồi đến bản kia, đến tận dòng cuối. Không có chiếc áo xám nào. Nó nằm đấy từ tám giờ sáng, và chẳng ai nỡ làm phiền con mèo.
-
-"Nhưng đủ 312 dòng cơ mà!" Oliver nói. "Nếu thiếu một chiếc thì phải có chiếc khác bị ghi hai lần."
-
-"Vâng," Alice nói rồi chỉ cho anh xem. *Xanh lam, cổ lông: A7*, chữ của cậu. *Xanh lam, cổ lông: J6*, chữ của cô.
-
-Bây giờ thì ai cũng hiểu chuyện gì đã xảy ra. Lúc mười giờ, ở A7 có một cái tay áo quệt xuống đất, và giáo sư, người đã được dặn là đừng động vào cái gì, liền gỡ chiếc áo xuống, gấp ngay ngắn, đặt lại lên quả đồi. Ở sườn bên kia.
-
-![Hình 2. Ba bản danh sách tí hon. Trong bản nào thì áo nào cũng biết móc của mình?](figs/2-three.svg)
-
-Cô bé lật tờ giấy, vẽ ba bản danh sách tí hon, mỗi bản chỉ có bốn chiếc áo và bốn cái móc. Ở bản thứ nhất, có một chiếc áo mà hai mũi tên cùng đi ra. Ở bản thứ hai, có một chiếc áo mà không mũi tên nào đi ra. Ở bản thứ ba, có hai mũi tên cùng chỉ vào một móc, và thừa ra một cái móc chẳng mũi tên nào chỉ đến. "Người ta sẽ đến và nói tên một chiếc áo," Alice nói. "Ai cũng thế, hết người này đến người khác. Và ai cũng muốn biết mình phải đi đến đâu."
-
-Bạn thử đứng sau quầy xem sao. Bản nào trả lời được cho mọi người khách, mỗi người đúng một câu? Hãy nghĩ đến từng người khách, đừng nghĩ đến những cái móc.
-
-Oliver lấy ngón tay dò từng bản. Với bản thứ nhất, cậu phải chạy đến hai cái móc, trong đó một lần chạy uổng công. Với bản thứ hai, có một người khách đứng đó mà không được trả lời. Với bản thứ ba, cậu đi tìm chỗ sai, và tìm khá lâu.
-
-"Không có chỗ nào sai," cậu nói. "Ai cũng lấy được áo."
-
-"Thế mà trông nó lộn xộn nhất," Alice nói.
-
-"Anh cứ nhìn theo móc," Oliver nói chậm rãi. "Phải nhìn theo áo mới đúng. Một chiếc áo không treo được trên hai cái móc. Nhưng hai chiếc áo thì treo chung một móc được." Cậu nhìn mười một chiếc áo trên sàn. Rồi cậu nhặt lên từng chiếc, treo lại đúng chỗ cũ.
-
-Hai giờ mười, cô ca sĩ có áo. Cô mặc nó ra ngoài cái chăn.
-
-## Theo chiếc cúc trên cùng
-
-"Nhưng không thể cứ thế này mãi được," Oliver nói. "Danh sách chẳng ăn thua gì. Nó cháy một cái là mất sạch. Hoặc là giáo sư dọn dẹp một cái."
-
-"Thế cháu muốn có cái gì?" giáo sư hỏi. Ông đang ngồi lên hai bàn tay mình.
-
-"Cháu muốn nhìn chiếc áo là nó tự bảo cháu treo ở móc nào."
-
-Người nghĩ đến những chiếc cúc là Alice. Dân đi xem hát hãnh diện về cúc áo lắm. Có cúc sừng, cúc đồng, cúc thủy tinh, cúc hình mỏ neo, lại có một chiếc áo mà cúc là những con cú tí xíu. Cô bé xếp lên quầy mỗi loại một chiếc, được sáu mươi mốt loại. Mỗi loại được chia một cái móc. Thế là chỉ còn một quy tắc: *Nhìn chiếc cúc trên cùng, và treo vào chỗ của loại cúc ấy.*
-
-Chẳng cần danh sách nào nữa. Việc nhanh gấp đôi buổi sáng, và cuối cùng áo nào cũng có chỗ, cả chiếc áo xám. Mười bốn chiếc có cúc sừng đen. Chúng treo chung một móc, chiếc nọ đè lên chiếc kia, nhìn từ phía trước như một chiếc áo khổng lồ có mười bốn cái cổ. Cái móc kêu kẽo kẹt, và chịu được. Còn 251 cái móc khác thì không có gì.
-
-"Trông phát sợ," Oliver nói, đi dọc theo các dãy. "Nhưng em cứ hỏi anh đi."
-
-"Chiếc xanh lá có cúc gỗ dài," Alice nói.
-
-"Gỗ thì C4," Oliver nói. Cậu còn chẳng cần nhìn.
-
-![Hình 3. Tối thứ Hai. Áo nào cũng có một cái móc. Còn móc nào có gì thì là chuyện khác.](figs/3-buttons.svg)
+Ông Loxenn đọc bản danh sách mới hai lần rồi treo lên một cái đinh. Danh sách trả lời được mọi câu hỏi bắt đầu từ một chiếc áo. Đến lúc ấy Alice mới nghĩ tới đầu kia của những mũi tên. Nếu có người đặt ngón tay lên một cái móc và hỏi áo của ai treo ở đó, danh sách sẽ nói gì?
 
 ## Bí mật toán học
 
-Thứ Alice tìm ra là một **hàm số**, gọi tắt là hàm. Một hàm $f$ từ tập $A$ đến tập $B$ cho mỗi phần tử $a$ của $A$ đúng một phần tử của $B$, và phần tử ấy được viết là $f(a)$. Ta viết
+> **Hàm.** Hàm $f$ từ tập hợp $A$ đến tập hợp $B$, viết là $f:A\to B$, cho ứng với mỗi phần tử $a$ của $A$ đúng một phần tử của $B$. Phần tử ấy viết là $f(a)$ và gọi là giá trị của $f$ tại $a$. Tập hợp $A$ là tập xác định, $B$ là tập đích. Từ "ánh xạ" cũng có nghĩa như từ "hàm". Khi các giá trị là số, ta thường nói "hàm số".
+>
+> **Hai lời hứa.** Mỗi $a\in A$ đều có giá trị, và không $a\in A$ nào có hai giá trị khác nhau. Ta không hứa gì về các phần tử của $B$: một phần tử của $B$ có thể là giá trị tại một phần tử của $A$, tại nhiều phần tử, hoặc không là giá trị tại phần tử nào.
+>
+> **Đồ thị.** Đồ thị của $f$ là tập hợp mọi cặp $(a,f(a))$ với $a\in A$. Một tập hợp $G$ gồm các cặp $(a,b)$, với $a\in A$ và $b\in B$, là đồ thị của một hàm từ $A$ đến $B$ khi và chỉ khi mỗi $a\in A$ đứng ở vị trí thứ nhất của đúng một cặp trong $G$. Đây chính là phép thử với các cột.
+>
+> **Tập giá trị.** Tập giá trị của $f$ là tập hợp mọi giá trị $f(a)$. Đó là một tập con của tập đích, và có thể nhỏ hơn tập đích.
+>
+> **Bằng nhau.** Hai hàm bằng nhau khi và chỉ khi chúng có cùng tập xác định, cùng tập đích, và cùng giá trị tại mỗi phần tử của tập xác định.
 
-$$f\colon A\to B.$$
+Mũi tên có gạch ở đuôi, $\mapsto$, kể chuyện của một phần tử: $n\mapsto n^2$ đọc là "n biến thành n bình phương". Mũi tên $\to$ thì đứng giữa hai tập hợp.
 
-Ở đây $A$ là tập những chiếc áo, gọi là **miền xác định**. $B$ là tập những cái móc, gọi là **miền đích**. $f(\text{áo xám})$ là cái móc duy nhất mà chiếc áo xám treo ở đó. *Đúng một* nghĩa là hai điều: không được thiếu, và không được hai. Định nghĩa không đòi gì ở các phần tử của $B$. Một cái móc có thể được một mũi tên chỉ đến, hoặc mười bốn mũi tên, hoặc không mũi tên nào. Những cái móc được chỉ đến làm thành **tập giá trị** của $f$. Tối thứ Hai, miền đích có 312 phần tử, còn tập giá trị có 61.
+## Sổ tay của Alice
 
-Một bản danh sách là một tập các cặp (áo, móc). Có thể vẽ nó lên giấy kẻ ô: áo xếp theo chiều ngang, móc xếp theo chiều dọc, mỗi cặp một dấu gạch chéo. Hình ấy gọi là **đồ thị**. Nó là đồ thị của một hàm khi *mỗi cột* có đúng một dấu. Mỗi hàng có bao nhiêu dấu thì không quan trọng.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Hàm | Từ mỗi chiếc áo có đúng một mũi tên đi ra | Để biết chắc mỗi câu hỏi có một câu trả lời rõ ràng |
+| Tập xác định, tập đích | Hộp đựng áo, và hộp đựng tất cả các móc | Để nói rõ được hỏi gì và được trả lời gì |
+| Tập giá trị | Những cái móc có tên trong danh sách | Để thấy câu trả lời nào có xuất hiện |
+| Đồ thị | Mỗi cột một chấm | Để dùng mắt kiểm tra một quy tắc |
+| Hai hàm bằng nhau | Hai câu nói đưa mỗi chiếc áo tới cùng một móc | Để thay một quy tắc dài bằng một quy tắc ngắn |
 
-![Hình 4. Vẫn ba bản danh sách ấy, trên giấy kẻ ô. Hãy nhìn các cột.](figs/4-graph.svg)
+## Thử nghĩ xem
 
-Còn khi nào thì hai hàm là một? Khi chúng có cùng miền xác định, cùng miền đích, và ở mỗi chỗ cho cùng một giá trị. Nói quy tắc ấy bằng lời lẽ nào thì cũng thế. "Nhìn chiếc cúc" và một bản danh sách 312 dòng là cùng một hàm, nếu áo nào hỏi cả hai cũng được chỉ đến cùng một cái móc.
+1. Một danh sách ghi số ngày của mỗi tháng, trong một năm không nhuận. Danh sách ấy có phải là hàm không? Có những giá trị nào, và có những tháng nào chung một giá trị không?
+2. Có người lật ngược danh sách ấy và nói: "Mỗi số ngày ứng với tháng có chừng ấy ngày." Nếu các số ngày là 28, 29, 30 và 31 thì quy tắc này làm hỏng lời hứa nào?
+3. Oliver có một quy tắc cho giá trị $0$ tại $0$, tại 1 và tại 2. Cậu nói: "Vậy đây là quy tắc luôn cho giá trị $0$." Đó có phải là một lý do không?
 
-::: {.play #first-shift}
-![](figs/play-still.svg)
-
-**Ca trực đầu tiên của bạn.** Năm người khách đang đợi, và bạn có bốn cái móc. Chạm vào một chiếc áo rồi chạm vào một cái móc, mũi tên sẽ hiện ra hoặc biến mất. Sau đó rung chuông: khách lần lượt đến hỏi áo. Có bốn việc phải làm. Người gác đêm bảo rằng có một việc không làm được. Đó là việc nào? Trên giấy thì bạn vẽ năm chiếc áo với bốn cái móc, rồi nhờ người khác đóng vai khách.
+::: {.answers}
+**Lời giải.** 1. Có, vì mỗi tháng có đúng một số ngày. Các giá trị là 28, 30 và 31. Bảy tháng có chung giá trị 31, bốn tháng có chung giá trị 30, và điều đó được phép. 2. Cả hai lời hứa đều hỏng. Số 29 không có tháng nào, còn số 31 có tới bảy tháng. Chỉ riêng số 28 có đúng một câu trả lời, là tháng Hai. 3. Không. Quy tắc $n\mapsto n(n-1)(n-2)$ cho giá trị $0$ tại $0$, 1 và 2, nhưng tại 3 lại cho $3\cdot2\cdot1=6$. Hai hàm chỉ bằng nhau khi chúng cho cùng giá trị tại mỗi phần tử của tập xác định.
 :::
 
-## Thử tại nhà: quy tắc chiếc cúc
+## Ghi chú lịch sử
 
-Càng đông người càng vui, và cần một cánh cửa dán vài tờ giấy. Mỗi tờ viết một chữ, chẳng hạn *thứ Hai*, *thứ Ba*, cứ thế đến *Chủ nhật*. Quy tắc là: hãy đứng dưới cái thứ mà mình ra đời, ai không biết thì chọn cái thứ của ngày sinh nhật sắp tới. Đó có phải là một hàm không? Hãy hỏi người, đừng hỏi giấy. Rồi thử quy tắc khác: *đứng dưới một thứ mà mình thích*. Lần này hỏng ở chỗ nào?
+**Một từ từng có nghĩa là công việc.** Tháng 8 năm 1673, Leibniz viết về những đường thẳng "thực hiện một chức năng nào đó" trong một hình cho trước. Ở đó từ "function" vẫn mang nghĩa thường ngày: các đường ấy có việc phải làm. Năm 1698, Johann Bernoulli dùng từ này cho những đại lượng dựng nên từ độ cao của một đường cong, và Leibniz viết cho ông rằng mình vui vì Bernoulli dùng từ ấy theo nghĩa của mình. Năm 1748, Euler giải thích hàm là một "biểu thức giải tích", tức là một công thức. Năm 1755 ông đưa ra một định nghĩa rộng hơn, trong đó một đại lượng phụ thuộc vào những đại lượng khác. Định nghĩa ngày nay không đòi hỏi công thức nào, cũng như chiếc áo và cái móc của nó chẳng cần công thức.
 
-## Câu đố
+*Nguồn: J. J. O'Connor và E. F. Robertson, "The function concept", MacTutor History of Mathematics, 2005.*
 
-1. Cái nào sau đây là hàm từ những người trong nhà bạn đến các số: *số tuổi*, *số tuổi của con vật mà người ấy nuôi*, *một cỡ giày đi vừa*?
-2. Trên giấy kẻ ô có dấu ở $(1,2)$, $(2,2)$, $(3,1)$ và $(4,2)$. Miền xác định là $\{1,2,3,4\}$, miền đích là $\{1,2,3\}$. Đây có phải là một hàm không? Tập giá trị của nó là gì?
-3. Ở câu 2, hãy xóa đi một dấu hoặc thêm vào một dấu để nó không còn là hàm nữa. Có bao nhiêu cách?
+**Một quy tắc không ai vẽ nổi.** Các nhà toán học đã tranh cãi rất lâu xem cái gì được coi là hàm. D'Alembert viết về một sợi dây đàn đang rung, và ông đòi hình dạng của dây phải cho bởi một công thức duy nhất. Euler không chấp nhận giới hạn ấy, vì người ta có thể kéo dây thành những hình khác. Năm 1829, Dirichlet nêu một quy tắc mà không cây bút chì nào vẽ theo được: giá trị là một số cố định nếu $x$ hữu tỉ, tức là viết được thành phân số của hai số nguyên, và là một số cố định khác nếu $x$ vô tỉ. Giữa hai số bất kỳ thuộc loại này luôn có những số thuộc loại kia. Nhưng mỗi số hoặc hữu tỉ hoặc vô tỉ, và không bao giờ là cả hai. Vì thế quy tắc cho mỗi số đúng một giá trị, và đó là một hàm.
 
-::: answers
-**1.** Cái thứ nhất. Có người không nuôi con vật nào, có người nuôi hai con, và có thể đi vừa hai cỡ giày. **2.** Phải, mỗi cột có đúng một dấu. Tập giá trị là $\{1,2\}$. **3.** Mười hai cách. Có thể xóa một trong bốn dấu. Hoặc có thể thêm một dấu vào một trong $12-4=8$ ô trống, khi ấy cột đó có hai dấu.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Một chiếc áo mỗi lúc chỉ ở một chỗ vì nó là một đồ vật. Hàm số không phải đồ vật, và chẳng có gì treo trên nó cả. Cái luật *đúng một* là điều mà người ta đã thỏa thuận với nhau, vì như thế thì "cái móc của chiếc áo này" mới là tên của một thứ duy nhất. Trong sách cũ có những "hàm số" nhiều giá trị, và mỗi lần nhắc đến lại phải nói rõ là giá trị nào. Mà $f(a)$ cũng không cần ai mang đến đó. Hàm số là toàn bộ các cặp, và tất cả các cặp có mặt cùng một lúc.
-
-## Trên bến tàu
-
-Đoàn tàu đỗ trong kho phông màn, giữa một khu rừng vẽ và nửa tòa lâu đài. Ông giám đốc đi dép lê, xách đèn đến đếm áo. Ông đếm những cái móc có treo đồ, được 61, và phải ngồi xuống.
-
-"Đủ cả mà ông," Alice nói. "Ông phải hỏi áo cơ."
-
-"Tôi không nói chuyện với áo," ông giám đốc nói, giọng yếu hẳn đi. Nhưng ông vẫn cầm tờ giấy cô bé đưa và ghim lên cửa, ngay dưới mảnh giấy của bà Fovenna.
-
-::: verse
-| Áo nào hỏi cũng đáp ngay
-| tên một cái móc, chẳng hai, chẳng không.
-| Móc thì treo một, treo đông,
-| hay là để trống, cũng không hề gì.
-:::
-
-"À này," ông nói. "Sáng mai tôi cần hai bản danh sách. Không cần tên áo. Chỉ cần tên móc. Tôi muốn biết Hội Bạn của Nhà hát treo ở những đâu. Và dân nhà báo treo ở những đâu."
-
-"Để làm gì ạ?" Oliver hỏi.
-
-"Ồ," ông giám đốc nói và quấn khăn chặt thêm một vòng. "Vì ở đây có gián điệp."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Từ này ở đâu ra? · Một đường thẳng có việc làm**
-
-Tháng Tám năm 1673, Leibniz viết bằng tiếng La-tinh về những đường cong, và về những đường đi kèm với đường cong, chẳng hạn đường thẳng chạm vào nó. Ông viết về những đường mà "trong một hình cho trước, làm một chức năng nào đó". Hồi ấy *function* là một từ thường ngày, nghĩa là công việc hay chức vụ, và ông hiểu đúng như thế: đường thẳng ấy có việc của nó. Từ thì còn lại, nghĩa thì đi dần sang chỗ khác. Năm 1698, Johann Bernoulli dùng nó cho những đại lượng được tạo thành từ các đại lượng khác. Leibniz viết thư trả lời rằng ông rất vui. Năm 1734, Euler lần đầu viết chữ $f$ kèm dấu ngoặc, gần như ta viết ngày nay.
-
-*Nguồn: MacTutor, "The function concept"; Jeff Miller, Earliest Uses of Function Symbols, theo Cajori.*
-:::
-
-::: card
-**Chuyện xảy ra thế nào? · Cuộc cãi nhau về một sợi dây**
-
-Năm 1746, Jean d'Alembert tính được một sợi dây đàn rung như thế nào khi có người gảy. Ông khăng khăng rằng hình dạng sợi dây lúc đầu phải viết được bằng một công thức duy nhất. Ba năm sau, Euler phản đối. Vì những lý do vật lý, ông nói, phải cho phép nhiều hình dạng hơn thế. Cuộc cãi nhau kéo dài nhiều năm, và có thêm người khác nhảy vào. Cái gì thì được gọi là hàm số? Năm 1837, Dirichlet đưa ra một ví dụ mà không ai gảy nổi. Giá trị của nó là 0 ở mỗi phân số, và là 1 ở mỗi số không phải phân số. Mỗi số nhận đúng một giá trị, và thế là đủ.
-
-*Nguồn: MacTutor, "The function concept".*
-:::
-
-::: links
-**Truyện sau:** 5.2, *Áo của ai treo ở đó?* Ông giám đốc có hai bản danh sách và một mối nghi ngờ.
-
-**Quay lại:** 4.1, *Chiếc hộp không nhớ thứ tự*. Ở đó cũng có một bản danh sách đủ số dòng mà vẫn sai.
-
-**Bưu thiếp từ ga S14** (Hàm số bậc nhất): *"Oliver thân mến, lên taxi của chúng tôi, khách nói chỗ muốn đến và đồng hồ hiện số tiền. Có một bà phàn nàn rằng hai phố khác nhau mà cùng một giá. Tôi bảo như thế thì được. Không được là một phố mà hai giá. Chúng tôi đã bị như thế cho đến hôm thứ Năm. Edmund & Sons, chi nhánh Taxi."*
-
-**Trong Math3 Handbook:** F1, mục 5.1, các định nghĩa `def:function`, `def:graph-of-function` và `def:fun-range`, các ví dụ `ex:fun-not-functions` và `ex:fun-range-examples`, và mệnh đề `prop:fun-equal-functions`.
-:::
+*Nguồn: O'Connor và Robertson, "The function concept"; P. G. Lejeune Dirichlet, bài báo về chuỗi lượng giác trên tạp chí Crelle, tập 4, 1829, chép lại ở arXiv:0806.1294.*

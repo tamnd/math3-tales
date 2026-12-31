@@ -1,171 +1,73 @@
 # Plan: The City of Bridges
 
-D1, 16 chapters, 103 tales. This page is for writers. It tells the end. Several writers can work at the same time, because this page fixes the joints between the chapters.
+D1 has 16 chapters and 103 sections. This page is for writers. It says what each chapter is about, so that several writers can work at the same time. The chapters share the world, the people and the voice of the author's drafts. They share no plot. How to write a chapter is in [chapter.md](../../docs/chapter.md).
 
-## The wish
+The two questions of the volume: how many ways are there, and who is joined to whom?
 
-They want to walk over each bridge of the old town exactly once. Whoever does it is mayor for a day at the feast in November. The town has had no mayor for a hundred years. Each paper is signed "for the mayor, who is out for a walk".
+The place is a town on islands in the Archipelago of Bridges. Everything here comes in single pieces: lamps, flags, letters, boats, islands. Nothing flows, and nothing is cut in half. So one can count it, and one can draw a line between two things that belong together. The people of the town are proud of their bridges. They have never agreed on how many there are.
 
-In 9.1 they learn that nobody can do it, and why. In 10.5 they do it all the same, because the town has one bridge more than the map. Then the wish changes. A mayor for a day has a feast to prepare: light, helpers, a timetable, tables and the weather. In the end the mayor must greet all the twenty outer islands before dark and come to none of them twice.
+## The chapters
 
-## The town
+| Chapter | Title | Vietnamese title | Place and main objects | Guest | What the reader can explain afterwards |
+| --- | --- | --- | --- | --- | --- |
+| 1 | The Town That Counts Twice | Thị trấn đếm hai lần | The store of the bridge office: lamps on hooks, shelves, coats, a table with two edges | Brennisk, the bridge master | What it means to count, when one adds and when one multiplies, and how two counts of one table prove something |
+| 2 | The Office of Flags | Phòng cờ hiệu | A mast, a drawer of flags, rowers, sweets, a round table | Fendrisk, officer of the flags | How many arrangements and selections there are, with and without order, with and without repetition |
+| 3 | The Stair of Adding Stones | Bậc thang của những viên đá biết cộng | An old harbour stair, with a number on each stone | The keeper of the harbour stair | Why Pascal's triangle counts choices and paths, and which patterns it hides |
+| 4 | One Hole Too Few | Thiếu một ô chuồng | A pigeon house with nine holes, a lighthouse, a queue | Gurrisk, postmaster of the pigeons | Why too many things in too few places must share, and how to find the places |
+| 5 | The Wrong Envelopes | Thư lạc phong bì | A sorting room after a storm: wet, torn and wrong letters | The night sorter | How to count when the groups overlap, by taking away and giving back |
+| 6 | The Paving Branch | Chi nhánh lát đường | A yard with short and long stones, paths, a tower of discs | The paver | How each number can come from the numbers before it, and how one finds a formula for it |
+| 7 | The Endless Washing Line | Dây phơi không có đầu cuối | A line with one number on each peg | The laundress | How a whole sequence becomes one object, and what one can do with it |
+| 8 | Who Shares a Boat | Ai đi chung thuyền | Boats, a song of four lines, round dances, crates | The ferrywoman | How many ways there are to sort things into groups, rings and heaps |
+| 9 | The Map without Distances | Tấm bản đồ không có khoảng cách | The map room: dots, lines, plates with pins | The map clerk | What a graph is, what it leaves out, and when two drawings are the same graph |
+| 10 | The Lowest Tide | Con nước ròng nhất năm | The old town on foot: bridges, fog, a thread | Brennisk, the bridge master | How to find a way, the shortest way, the way over each bridge once, and why the way to each island once is so hard |
+| 11 | The Cheapest Light | Ánh sáng rẻ nhất | Cables between islands, a net without a ring | Dallisk, the ropemaker | What a tree is, how to find the cheapest one, and how many there are |
+| 12 | A Job for Everybody | Việc cho mọi người | A hall before a feast: people, jobs, guards, rowing boats | The clerk of the town hall | When everybody can get a partner, and what stands in the way when not |
+| 13 | The Painters' Timetable | Thời khóa biểu của thợ sơn | Buckets of paint, exams, houses and wells | The painter of the islands | How few colours are enough, and what one can draw without a crossing |
+| 14 | The Table for Six | Chiếc bàn sáu chỗ | A dinner table, guests who know each other or do not, numbered plates | The hostess | Why there is always some order in a large enough group, and how little is known about "large enough" |
+| 15 | Will It Rain on Saturday? | Thứ Bảy có mưa không? | A weather house, a barometer, coins, hats | The keeper of the weather house | What a chance is, what a new fact does to it, and what one may expect |
+| 16 | The Round before Dark | Một vòng trước khi tối | The harbour in the evening: lists, piles, a pilot boat | The harbour pilot | How to measure the work of a method, and why some questions are easy to check and hard to solve |
 
-The old town lies in the middle of the archipelago and has four parts. The names and the seven bridges are fixed.
+The people are described in [the world](../../docs/world.md). A tale says again in a few words who its guest is. A tale needs only one guest. A guest without a name stays without one.
 
-| Part | Bridges to | Bridges on the map | With the eighth one |
-| --- | --- | --- | --- |
-| Market Isle | two to the Upper Bank, two to the Lower Bank, one to the Garden Isle | 5 | 5 |
-| Upper Bank | two to the Market Isle, one to the Garden Isle | 3 | 4 |
-| Lower Bank | two to the Market Isle, one to the Garden Isle | 3 | 4 |
-| Garden Isle | one to each of the other three parts | 3 | 3 |
+There is no draft of the author for D1 in the repository. The level is that of A1 and G1, and the handbook decides what is true.
 
-This is the graph of Königsberg, and a card in 9.1 tells about Euler and the real town. The eighth bridge goes from the Upper Bank to the Lower Bank. With it only the Market Isle and the Garden Isle have an odd number, so a walk must begin at one of them and end at the other. The walk in 10.5 is: Market, Upper, Market, Lower, Market, Garden, Upper, Lower, Garden. In "Upper, Lower" they go over the eighth bridge.
+## The doors between the chapters
 
-Around the old town lie twenty outer islands with thirty bridges, and each island has three. Each has a sign over its landing: Heron, Salt, Ladder, Pear, Anchor, Owl, Kettle, Rope, Fox, Lamp, Drum, Wheat, Snail, Key, Umbrella, Crab, Violin, Goat, Needle, Moon. In this order each one has a bridge to the next, and the Moon has one to the Heron. The other ten bridges are: Heron and Drum, Salt and Fox, Ladder and Kettle, Pear and Moon, Anchor and Goat, Owl and Crab, Rope and Umbrella, Lamp and Key, Wheat and Needle, Snail and Violin. This is the graph of the dodecahedron, and it is the game of Hamilton from 10.6. A ferry goes from the old town to each of the islands.
+The workshop of a chapter opens the next chapter with this question.
 
-## The autumn
-
-One chapter is one week. Week 1 begins on the first Monday of August, two days after the bells. Week 16 ends with the feast, on a Saturday in the second half of November.
-
-| Week | Chapter | Name of the adventure | Where |
-| --- | --- | --- | --- |
-| 1 | 1 Counting principles | The Town That Counts Twice | The store of the bridge master |
-| 2 | 2 Permutations and combinations | The Office of Flags | A signal tower on the Market Isle |
-| 3 | 3 Binomial coefficients | The Stair of Adding Stones | A wide stair in the shape of a triangle |
-| 4 | 4 The pigeonhole principle | One Hole Too Few | The pigeon post |
-| 5 | 5 Inclusion and exclusion | The Wrong Envelopes | The sorting room of the post |
-| 6 | 6 Recurrences | The Paving Branch | The shop of Edmund & Sons, and a path that must be paved |
-| 7 | 7 Generating functions | The Endless Washing Line | The town laundry |
-| 8 | 8 Set partitions and Stirling numbers | Who Shares a Boat | The boat houses, before a trip |
-| 9 | 9 Graphs | The Map without Distances | The map room of the town hall |
-| 10 | 10 Walks, paths and connectivity | The Lowest Tide | The old town, over all its bridges |
-| 11 | 11 Trees | The Cheapest Light | The outer islands, in the dark |
-| 12 | 12 Matchings | A Job for Everybody | The hiring hall |
-| 13 | 13 Colorings and planar graphs | The Painters' Timetable | The school and the paint shop |
-| 14 | 14 A little Ramsey theory | The Table for Six | The kitchen of the town hall |
-| 15 | 15 Discrete probability | Will It Rain on Saturday? | The weather house |
-| 16 | 16 Asymptotics and algorithms | The Round before Dark | The office of the mayor, and all the islands |
-
-## The secret of the volume
-
-There are two secrets. The first one runs through Chapters 1 to 9 and is the eighth bridge. The second one runs through Chapters 11 to 15 and is the round of the islands.
-
-**The eighth bridge.** The First Surveyors laid it as a row of stones between the two banks. A hundred years ago the planks were taken off for a ship that was too tall, and nobody put them back. Since that day nobody has done the walk, and since that day the town has had no mayor. Each last scene from Chapter 1 to Chapter 9 has one small sign.
-
-| Chapter | The sign |
-| --- | --- |
-| 1 | In the store there are seven bridge lamps on eight hooks |
-| 2 | One flag in the drawer has no meaning in the book. The old hand beside it says: "The bridge between the banks is shut" |
-| 3 | On the Upper Bank a stair goes down to the water and ends there |
-| 4 | One old pigeon hole has the name of a toll house that nobody knows |
-| 5 | An undelivered letter is for the toll keeper "at the bridge without the Market" |
-| 6 | An old bill of the Paving Branch is for planks for eight bridges. The eight has been changed to a seven in other ink |
-| 7 | The washerwomen have a counting rhyme for the bridges. It has eight lines, and they leave out the last one because it does not fit |
-| 8 | On the Lower Bank, just across from the first one, another stair goes into the water |
-| 9 | Under the oldest map stand four stones with notches: five, four, four, three. Alice adds them. Sixteen, and each bridge has two ends |
-
-After 9.3 a reader can know that there are eight bridges, which two parts have one more, and that the walk is possible.
-
-**The round of the islands.** In 10.5 the bridge master hands over the chain of the mayor. It is only a clasp. The other five pieces are with the trades that prepare the feast, and each one comes back at the end of a chapter. On each piece are four islands.
-
-| Chapter | The piece of the chain | Who had it |
+| From | To | The question |
 | --- | --- | --- |
-| 11 | Drum, Wheat, Snail, Key | The lamplighters |
-| 12 | Heron, Salt, Ladder, Pear | The hiring hall |
-| 13 | Violin, Goat, Needle, Moon | The painters |
-| 14 | Anchor, Owl, Kettle, Rope | The cooks |
-| 15 | Umbrella, Crab, Fox, Lamp | The weather house |
+| 1 | 2 | Ten people can be counted. In how many ways can they stand in a row, or make a crew of four? |
+| 2 | 3 | The number of crews has a sign of its own. Where do all these numbers live together? |
+| 3 | 4 | So far they counted what is there. What can one be sure of without knowing where it is? |
+| 4 | 5 | A letter lay in one hole. What if it belongs in two groups at once? |
+| 5 | 6 | The number for ten letters came from the number for nine. Can one always climb like that? |
+| 6 | 7 | Each number comes from those before it. Can one hold the whole endless row in one hand? |
+| 7 | 8 | The line counted shirts with names. How many ways are there to put people with names into groups? |
+| 8 | 9 | They have asked who sits together. How does one draw who is joined to whom? |
+| 9 | 10 | The map is finished. Where can one go on it? |
+| 10 | 11 | Some bridges have no way around, and some are not needed. How few lines hold everything together? |
+| 11 | 12 | All the islands are joined. Now each person needs one partner. When does that work? |
+| 12 | 13 | Two who are joined must be kept apart. How many colours does that take? |
+| 13 | 14 | With enough colours one can keep every pair in order. With two colours, does order come by itself? |
+| 14 | 15 | A good plan must exist, because the bad ones are too few. Can one calculate with "few" and "likely"? |
+| 15 | 16 | A method is right. Does it also finish before dark? |
+| 16 | | The boat is back. The last page looks back at all the chapters |
 
-The last piece has been mended wrongly, so it must be opened: Fox and Lamp belong before the Drum, and Umbrella and Crab belong before the Violin. In 16.7 Alice sees that neighbours on the chain are neighbours on the water. The chain is the round: all twenty islands, each one once, and back to the clasp. It is hard to find such a round, and it takes only a minute to check one.
+## What the chapters share
 
-## The joints
-
-A writer may invent everything between the two ends of a chapter. The ends are fixed. The last scene of a chapter happens as this table says, and the next chapter starts from there. The signs of the two tables above belong to each last scene.
-
-| Chapter | It begins with | The trouble and the clock | It ends with |
-| --- | --- | --- | --- |
-| 1 | Monday. The ferry lands at the Market Isle. Oliver starts his walk at once and misses one bridge, and then another one. Brennisk, the bridge master, says that he may try each day, and that she needs two people who can count | The list of all things in the town is due on Saturday. Each thing must be counted in two ways, and the two numbers must agree | Saturday. All numbers agree but one: seven lamps and eight hooks. Brennisk writes "one hook too many". From the signal tower somebody waves flags at them |
-| 2 | Monday. The flag officer needs a signal for each boat in the parade, and the drawer has only six flags | The parade of boats is on Saturday. No two boats may have the same signal, and the officer wants to know before the sewing if there are enough | Saturday. The boats go by, and each signal is read correctly. The first and the last crew arrive at the same time, so one rows out and one rows home. A notice says that the harbour needs a captain, and the votes are counted on the great stair |
-| 3 | Monday. On each stone of the stair is a number, and it is the sum of the two above it. It says in how many ways a child can hop down to it | Two people want to be the captain of the harbour. The votes are read out one by one on Saturday, and one of the two bets on being ahead all the time | Saturday. The bet is lost, and Oliver could say before how often such a bet is won. A storm warning comes. All the pigeons of the post fly home at once |
-| 4 | Monday. The pigeon post has one hole less than it has pigeons | Each evening they come home, and each evening two sit in one hole. The inspector comes on Saturday and wants to see that this never happens | Saturday. The inspector has a proof that it must happen, and signs. But in the storm of Friday the letters and the envelopes were blown through the room |
-| 5 | Sunday. All letters and all envelopes lie on the floor. A helper has put each letter into some envelope | The mail boat leaves on Saturday. They want to know how bad it is before they open them all. What is the chance that not one letter is right? | Friday. A little more than one in three. All letters are in the right envelopes. One letter is for the Paving Branch, and it is a complaint |
-| 6 | Saturday. Edmund & Sons have promised to pave a path with stones of length one and two, and never to use the same pattern twice | The path to the laundry must be ready on the next Saturday. Edmund wants to know if he has patterns enough for a hundred paths | Saturday. He has enough for longer than the town will stand. The path ends at the laundry, and over its yard hangs a line without an end |
-| 7 | Monday. The washerwomen hang numbers on the line, one on each peg. When they fold two lines together, a new one comes out | The laundry has the money of the whole town in small coins. By Saturday they must say in how many ways each bill can be paid | Saturday. The line has answered questions that they had not asked it. The washerwomen are going on a trip and argue about the boats |
-| 8 | Sunday. Nobody asks which boat, but only who sits with whom | The trip starts on Saturday. Each day somebody wants a different group, and the list of all the ways gets longer than the week | Saturday. The boats have left. Oliver tries his walk for the fiftieth time and misses one bridge. Brennisk takes pity on them and opens the map room |
-| 9 | Monday. The old map has no distances and no corners, only four dots and seven lines. Alice needs one look | They want to know if the map is right. The town hall takes the oldest maps away on Saturday. The gate of the last room has two plates, and nobody has a key for it | Saturday. The walk is impossible on the map of today. The silver key has opened the last room. There are four stones with notches, and the sum is sixteen |
-| 10 | Sunday. Eight bridges, and they know seven. The tide table says: the lowest water of the year is on Saturday, an hour before sunset | They must find where the bridge is, and have a walk ready that begins at the right place. The stones will be dry for one hour | Saturday. They have done it, all the eight. The bells ring, and the town has a mayor for a day, and as there are two of them, they share it. Brennisk gives them the clasp of a chain. Then somebody asks who will pay for the light |
-| 11 | Monday. The outer islands are dark. On the evening of the feast each one must have light, and a cable costs so much per metre | The money of the town is enough for one cable less than Oliver wants. The cable boat goes out on Saturday | Saturday. There is light on all the islands, and there is no ring in the net. In the hiring hall a hundred people wait, and each one can do only some of the jobs |
-| 12 | Monday. People on the left, jobs on the right, and a line for each "I can do this" | On Saturday each job must have somebody. Some of them say that it cannot be done and must show why | Saturday. Each job has somebody, and no two people would like to swap. The painters are first in line, and two of them cannot work next to each other |
-| 13 | Monday. The school gives its rooms for the feast, but it has six exams in that week. Islands that are joined are to have different colours | On Saturday the timetable goes to the printer, and the paint is ordered, by the bucket | Saturday. Few colours were enough. In the kitchen the cook has put six plates on a table and says that there will be trouble |
-| 14 | Monday. The cook knows: with six guests there are always three who know each other or three who do not. The cook wants neither | The seating plan is due on Saturday, and the guest list gets longer each day | Saturday. The cook gives up looking for a table without a pattern and puts the three together on purpose. It begins to drizzle |
-| 15 | Monday. The weather house writes down each morning. Will it rain on Saturday next week? | The tent must be ordered this Saturday. It costs much, and it is not needed if the sky is clear | Saturday. They say "one in five" and order a small tent. The last piece of the chain is in the drawer with the forecasts. It has been mended, but somebody was in a hurry |
-| 16 | Sunday. The office has a mountain of papers, and there are six days. The mayor must sort them, answer them and find the round of the islands | On Saturday the sun sets early. The mayor must have been on all the twenty islands before that, and on none of them twice | Saturday. The chain is closed, and it is the round. It rains a little, and the tent is large enough. Late in the evening a gong sounds over the water from the Kingdom of Chance (P1). In the post are a letter from A2 and a token for the Contest Arcade (D11). Brennisk hangs an eighth lamp on the eighth hook |
-
-## The silver key
-
-It opens the last room in 9.6. The gate has two plates with five pins each. On the left plate five threads run around the ring from pin to pin. On the right plate five threads make a star. Oliver sees a ring and a star and says that they are different. Alice moves the pins of the star and does not take off one thread, and the star is a ring. The key turns when each pin on the left has found its partner on the right. In the City of Bridges, two things are the same if the same ones are joined to the same ones.
-
-In 9.6 there is also a gate with six pins, and there the key does not turn. On one plate is a ring of six, on the other one are two triangles. Each pin has two threads on both plates, and this is not enough.
-
-In Chapter 1 they pair things off all the time. This is the lock of F1 10, and the key has opened it already. The professor says so in one sentence.
-
-## People
-
-Only the people of [the world](../../docs/world.md) go from chapter to chapter, and with them one person of this volume. A chapter may have at most three new people of its own, and its plan names them. The name of a new person begins with a letter of this table and is made from the roots of the land, or the person has only a trade. Search for each name before you use it.
-
-| Chapter | Letters | Chapter | Letters |
-| --- | --- | --- | --- |
-| 1 | D | 9 | none |
-| 2 | F | 10 | none |
-| 3 | P, X | 11 | V |
-| 4 | G | 12 | J |
-| 5 | I | 13 | Q |
-| 6 | L | 14 | Y |
-| 7 | K | 15 | U |
-| 8 | R | 16 | Z |
-
-**Brennisk** is the bridge master. She is small and quick, wears oilskins in any weather and has a hammer in her belt, with which she knocks on each plank that she walks on. Her wish: she wants a book in which all numbers agree. For twenty years one hook has been too many. A search of the web on 2026-12-29 found no person or figure with this name.
-
-**The clerk of the town hall** signs each paper "for the mayor, who is out for a walk", and is the only one who is a little sad in 10.5, because now there is somebody who can sign.
-
-Boris and Bernard of the village do not come to this volume, because their names begin like the name of the bridge master.
-
-The Edmund of this land has the Paving Branch. He keeps rabbits, and he does not know where they all come from. His postcard is in A1 8.7.
-
-## Objects
-
-| Object | It appears in | What the later chapters must know |
-| --- | --- | --- |
-| The eighth hook | 1.1 | It stays empty until 16.7 |
-| The six flags | 2.1 | Their order is the signal. In 12 they hang over the jobs |
-| The stair of adding stones | 3.1 | Each stone is the sum of the two above it. It comes back in 7.2 and 8.1 |
-| The empty pigeon hole | 4.1 | There is none. The word "hole" stands for the box in the proofs of 14 |
-| The washing line | 7.1 | One number on each peg. It comes back in 15.6 |
-| The four stones with notches | 9.3 | Five, four, four, three |
-| The chain of the mayor | 10.5 | A clasp and five pieces. See the secret |
-| The cable plan | 11.4 | It has no ring. In 16.6 Alice puts it beside the plan of the shortest ways, and the two are not the same |
-| The weather table | 15.1 | Each morning has a weight, and the weights add up to one. It goes with them to P1 |
-| The five-litre jug from F1 | 9.7 | It holds the pencils of the map room |
-
-## The ladder of the volume
-
-The question is always the same: who is joined to whom?
-
-| Station | What the reader sees | What it is |
-| --- | --- | --- |
-| S21 | A masked ball, and who meets whom | Pairs and tables |
-| F1 6 | A town where everybody belongs to one guild | A relation |
-| D1 9 | Four dots and seven lines | A graph |
-| D1 10 | A walk over eight bridges | An Eulerian trail |
-| D3 | Dots, lines, and guests who quarrel | Graph theory |
-| C7 | The best round trip, and nearly the best in time | An approximation |
-| D7 | Enough guests, and three know each other or three do not | Ramsey theory |
-
-A second ladder asks how many ways there are. It goes from S21 through D1 1 and the washing line of D1 7 to the Arrangers' Guild in D2.
+- **First say what is counted.** A tale names the set of things before it gives a number. Most wrong counts are right counts of something else. Show at least one of them, and the exact place where it goes wrong.
+- **Small numbers that one can see.** Each formula comes from a case that is drawn completely, for example all 6 rows of three flags. The reader sees the heap, then the reason, and then the formula.
+- **A reason, not a pattern.** A list that continues well proves nothing. A tale that guesses from a list says so, and then gives the reason.
+- **A proof by a story of two counts.** If two people count the same table in two ways, their numbers agree. This picture comes back in many chapters: name the table each time.
+- **A graph is dots and lines, and the drawing does not matter.** Say this again in each chapter from 9 to 14, in one sentence, with an example.
+- **A guard for "it cannot be better".** Many tales look for the best: most pairs, fewest colours, cheapest cable. A tale shows a good answer, and then it shows the reason why no better one exists. These are two different things.
+- **The method, step by step.** A tale on an algorithm shows each step in a table or in a row of small pictures, says why the method ends, and says why its answer is right. Code of a program is not needed.
+- **Notation.** The handbook decides. A symbol comes after the reader has the idea, and the tale reads it aloud once in words. In this volume $[n]$ is the set of the numbers from 1 to $n$.
 
 ## The tales
 
-The English and the Vietnamese titles are a proposal. The writer of a chapter may change them. The scene is one line, and the plan of the chapter says the rest.
+The titles and the scenes are proposals. The writer of a chapter may change them, and the plan of the chapter says the rest. A tale stands alone: if it uses an object of another tale, it says in one sentence what the object is.
 
 ### Chapter 1: The Town That Counts Twice | Thị trấn đếm hai lần
 
@@ -174,9 +76,9 @@ The English and the Vietnamese titles are a proposal. The writer of a chapter ma
 | 1.1 | Seven Lamps on Eight Hooks | Bảy ngọn đèn, tám cái móc | They hang one lamp on each hook and need no numbers to see that one hook is left |
 | 1.2 | Either on This Shelf or on That | Không ở kệ này thì ở kệ kia | A thing lies on one shelf only, so the shelves can be added. The rope that lies on two of them spoils the sum |
 | 1.3 | Three Coats and Four Hats | Ba áo khoác, bốn mũ | How many ways to dress for the rain? Oliver adds, and Alice hangs them in a rectangle |
-| 1.4 | In or Out, for Each Nail | Vào hay ra, hỏi từng cái đinh | Each nail of the box is asked one question. Ten nails give more than a thousand handfuls |
+| 1.4 | In or Out, for Each Nail | Vào hay ra, hỏi từng cái đinh | Each nail of the box is asked one question. Ten nails give 1024 handfuls, with the empty one |
 | 1.5 | Count the Rows, Count the Columns | Đếm theo hàng, đếm theo cột | Two clerks count the same table in two directions, and if they do not agree, one of them is asleep |
-| 1.6 | Nine People and an Odd Number of Hands | Chín người và số bàn tay lẻ | Nine guests each say that they have shaken three hands. Brennisk knows without asking that one of them is wrong |
+| 1.6 | Nine People and an Odd Number of Hands | Chín người và số bàn tay lẻ | Nine guests each say that they have shaken three hands. Brennisk knows without asking that somebody is wrong |
 
 ### Chapter 2: The Office of Flags | Phòng cờ hiệu
 
@@ -193,7 +95,7 @@ The English and the Vietnamese titles are a proposal. The writer of a chapter ma
 
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
-| 3.1 | The Number on Each Stone | Con số trên mỗi viên đá | It says how many ways lead down to it, and it also says how many crews there are. Why the same number? |
+| 3.1 | The Number on Each Stone | Con số trên mỗi viên đá | It says how many ways lead down to it, and it also says how many crews one can choose. Why is it the same number? |
 | 3.2 | The Hockey Stick | Cây gậy khúc côn cầu | A row of stones going down, and its sum lies one step to the side. Two ways to choose a crew explain it |
 | 3.3 | A Whole Step at Once | Cộng cả bậc một lúc | Alice puts a one into the formula, and the whole step adds up. Then she puts in minus one |
 | 3.4 | The Largest Stone in the Middle | Viên đá lớn nhất ở giữa | Exactly half heads: it is the likeliest case and still a rare one |
@@ -207,9 +109,9 @@ The English and the Vietnamese titles are a proposal. The writer of a chapter ma
 | 4.1 | Ten Pigeons, Nine Holes | Mười bồ câu, chín ô chuồng | They try for an evening to get around it. It is not the fault of the pigeons |
 | 4.2 | Somebody Is at Least Average | Có người ít nhất cũng bằng mức trung bình | A hundred pigeons and nine holes, and one hole has at least twelve in it. Nobody can say which |
 | 4.3 | What the Hole Is | Cái gì là ô chuồng | Points on a stamp, sums of coins, days in a row. The trick is always to find the holes |
-| 4.4 | A Fraction by the Post | Phân số gửi qua bưu điện | A clock that is a little wrong strikes almost at noon within a few days. The holes are pieces of the hour |
+| 4.4 | The Lighthouse That Came Back | Ngọn hải đăng quay về | The lamp turns by the same crooked angle each minute. Within ten minutes it points almost where it began, and the holes are pieces of the circle |
 | 4.5 | The Queue for the Ferry | Hàng người chờ phà | Ten people in a row. Four of them get taller or four of them get shorter, whatever the row is |
-| 4.6 | Pigeons without End | Bồ câu nhiều vô tận | Endlessly many come home to nine holes, and one hole will never be at rest |
+| 4.6 | Pigeons without End | Bồ câu nhiều vô tận | Endlessly many come home to nine holes, and in one hole there are endlessly many |
 
 ### Chapter 5: The Wrong Envelopes | Thư lạc phong bì
 
@@ -217,21 +119,21 @@ The English and the Vietnamese titles are a proposal. The writer of a chapter ma
 | --- | --- | --- | --- |
 | 5.1 | Wet or Torn or Both | Ướt, rách, hoặc cả hai | They count the wet letters and the torn ones, and there are more than letters in the room |
 | 5.2 | Take Away, Give Back, Take Away | Bớt đi, trả lại, rồi lại bớt | With four kinds of damage the sum swings to and fro, and at the end each letter counts exactly once |
-| 5.3 | Not One Is Right | Không lá nào đúng chỗ | The chance is a little more than one third, for ten letters as for ten thousand |
+| 5.3 | Not One Is Right | Không lá nào đúng chỗ | Each letter lies in a wrong envelope. The share of such cases is a little more than one third, for ten letters as for ten thousand |
 | 5.4 | Nobody Goes Home without a Letter | Không ai ra về tay không | Seven letters for three people, and each one is to get something |
-| 5.5 | The Clerk from the Bell Hills | Người thư ký từ vùng đồi chuông | He counts the numbers that share no divisor with 360, and it is the same trick |
+| 5.5 | The Numbers That Share Nothing | Những con số chẳng có gì chung | Which numbers up to 360 have no divisor in common with 360? The night sorter crosses out letters by their numbers, and it is the same trick |
 | 5.6 | Good Enough before the Boat Leaves | Đủ dùng trước giờ tàu chạy | They stop in the middle of the sum. Too much, too little, and the truth is between |
 
 ### Chapter 6: The Paving Branch | Chi nhánh lát đường
 
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
-| 6.1 | The Last Stone Is One or Two | Viên cuối dài một hay dài hai | The number for each path is the sum of the two before it. In the yard the rabbits do the same |
+| 6.1 | The Last Stone Is One or Two | Viên cuối dài một hay dài hai | A path of short and long stones, a tower of discs, a yard cut by straight lines. Each time the next number comes from the one or two before it |
 | 6.2 | Guess a Power | Đoán một lũy thừa | They try if a power fits the rule. Two of them do, and a mixture of the two hits the first two paths |
 | 6.3 | When Both Guesses Are the Same | Khi hai lần đoán trùng nhau | Oliver's trick needs two answers and finds only one. The second one was hidden beside it |
-| 6.4 | One Extra Stone Each Day | Mỗi ngày thêm một viên | Something is added at each step. A tower of discs in Edmund's window has the same rule |
+| 6.4 | One Extra Stone Each Day | Mỗi ngày thêm một viên | Something is added at each step. One answer that fits, and then all the answers of the rule without the extra |
 | 6.5 | Whole Numbers out of a Crooked One | Số nguyên từ một con số lẻ | A formula full of the root of five, and out come 1, 1, 2, 3, 5 without a fraction |
-| 6.6 | The Rule That Runs Away | Quy tắc chạy mất dạng | Squaring at each step. For most of these rules there is no trick, and Edmund is allowed to say so |
+| 6.6 | The Rule That Runs Away | Quy tắc chạy mất dạng | Squaring at each step. A few of these rules become tame with a new name for the numbers. For most there is no trick, and the paver is allowed to say so |
 
 ### Chapter 7: The Endless Washing Line | Dây phơi không có đầu cuối
 
@@ -239,10 +141,10 @@ The English and the Vietnamese titles are a proposal. The writer of a chapter ma
 | --- | --- | --- | --- |
 | 7.1 | One Number on Each Peg | Mỗi chiếc kẹp một con số | The line holds a whole sequence. Two lines are folded together, and the pegs multiply |
 | 7.2 | The Line of Ones | Sợi dây toàn số một | One on each peg for ever, and it is short to write down. All other lines are made from it |
-| 7.3 | Read It off the Line | Đọc ngay trên dây | The paths of the Paving Branch hang here too. They take the line apart, and each part is an old friend |
+| 7.3 | Read It off the Line | Đọc ngay trên dây | The paths of the paver hang here too. They take the line apart, and each part is an old friend |
 | 7.4 | Shirts within Shirts | Áo lồng trong áo | In how many ways can things be put one inside the other? The line answers with a square root |
 | 7.5 | Only Odd Coins, or No Coin Twice | Chỉ xu lẻ, hay không xu nào lặp | Two rules for paying, and for each bill they allow the same number of ways |
-| 7.6 | The Line for Things with Names | Sợi dây cho những thứ có tên | If each shirt has a name, the pegs need another weight. The wrong envelopes come back |
+| 7.6 | The Line for Things with Names | Sợi dây cho những thứ có tên | If each shirt has a name, the pegs need another weight. In how many ways can no shirt hang on its own peg? |
 | 7.7 | May One Put a Number In? | Có được thay số vào không? | So far the line was only a line. Now they ask when it is also a function, and when it tears |
 
 ### Chapter 8: Who Shares a Boat | Ai đi chung thuyền
@@ -253,7 +155,7 @@ The English and the Vietnamese titles are a proposal. The writer of a chapter ma
 | 8.2 | The Song with Four Lines | Bài hát bốn câu | Which lines rhyme with which? There are fifteen ways, as many as for four friends in boats |
 | 8.3 | Round Dances on the Pier | Những vòng múa trên cầu tàu | Everybody takes one hand, and the pier falls into rings. They count the ways by the number of rings |
 | 8.4 | Turn the Heap on Its Side | Lật nghiêng đống hàng | Crates in rows, the longest below. Seen from the side it is another heap, with as many crates |
-| 8.5 | The Last Drawers | Những ngăn kéo cuối cùng | In the office of flags the twelve drawers are full at last |
+| 8.5 | The Last Drawers | Những ngăn kéo cuối cùng | Balls and boxes, alike or not: a chest with twelve drawers, one for each case, is full at last |
 
 ### Chapter 9: The Map without Distances | Tấm bản đồ không có khoảng cách
 
@@ -261,11 +163,11 @@ The English and the Vietnamese titles are a proposal. The writer of a chapter ma
 | --- | --- | --- | --- |
 | 9.1 | Four Dots, Seven Lines | Bốn chấm, bảy đường | Alice leaves everything out but who is joined to whom. Then she knows why nobody has ever done it |
 | 9.2 | At Most One Line between Two | Giữa hai chấm tối đa một đường | For most questions a second bridge changes nothing, and they agree on a plain kind of map |
-| 9.3 | The Odd Ones Come in Pairs | Những bậc lẻ đi thành đôi | Each line has two ends. A map with one odd dot has a mistake in it, and Brennisk has a stack of them |
+| 9.3 | The Odd Ones Come in Pairs | Những bậc lẻ đi thành đôi | Each line has two ends. A map with one odd dot has a mistake in it, and the map clerk has a stack of them |
 | 9.4 | A Shelf of Old Friends | Kệ bạn cũ | All joined to all, a ring, a path, two sides, a cube. They will meet each of them again |
 | 9.5 | The Map of the Missing Bridges | Bản đồ những cây cầu không có | Alice draws exactly the lines that are not there, and this is a map as well |
-| 9.6 | The Ring and the Star | Chiếc vòng và ngôi sao | Two plates with five pins. Nobody takes off a thread, and the silver key turns |
-| 9.7 | Two Ways to Keep a Map | Hai cách cất một tấm bản đồ | A large table with many zeros, or a list of neighbours for each dot. The clerk wants to know which is faster |
+| 9.6 | The Ring and the Star | Chiếc vòng và ngôi sao | Two plates with five pins. Nobody takes off a thread, and still they are the same graph. Two others have equal numbers everywhere and are different |
+| 9.7 | Two Ways to Keep a Map | Hai cách cất một tấm bản đồ | A large table with many zeros, or a list of neighbours for each dot. Which one is better depends on what one asks |
 
 ### Chapter 10: The Lowest Tide | Con nước ròng nhất năm
 
@@ -275,7 +177,7 @@ The English and the Vietnamese titles are a proposal. The writer of a chapter ma
 | 10.2 | What Hangs Together | Những gì dính liền nhau | The ferry does not run in the fog, and the islands fall into groups. Who can still visit whom? |
 | 10.3 | Rings around the Stone | Những vòng sóng quanh hòn đá | One bridge away, two bridges away, three. A rumour travels in just this way |
 | 10.4 | The Bridge That Must Not Break | Cây cầu không được phép gãy | Alice goes as deep as she can with a thread, turns back, and finds the bridges without a way around |
-| 10.5 | All of Them, Once | Tất cả, mỗi cây một lần | The water goes down, and stones come up between the two banks. They start at the right place |
+| 10.5 | All of Them, Once | Tất cả, mỗi cây một lần | With seven bridges it cannot be done. At the lowest tide stones come up between the two banks, and now they can, if they start at the right place |
 | 10.6 | Twenty Islands, None Twice | Hai mươi đảo, không đảo nào hai lần | It sounds like the same question, but now it is about the islands and not about the bridges, and nobody has a rule |
 | 10.7 | Two Kinds of Landings | Hai loại bến | Red, white, red, white. It works along each way, unless somewhere there is a round trip of odd length |
 
@@ -288,8 +190,8 @@ The English and the Vietnamese titles are a proposal. The writer of a chapter ma
 | 11.3 | The Net inside the Net | Tấm lưới trong tấm lưới | From all the bridges they keep just enough to get everywhere |
 | 11.4 | Always the Cheapest One | Lúc nào cũng chọn sợi rẻ nhất | Oliver is greedy and takes the cheapest cable that closes no ring. For once greed is right |
 | 11.5 | The Tree of Questions | Cái cây câu hỏi | Yes to the left, no to the right. With twenty questions one finds one island in a million |
-| 11.6 | A Letter for Each Tree | Mỗi cây một lá thư | Four islands have sixteen nets. Alice writes each one as a word of two letters and can read it back |
-| 11.7 | The Machine That Counts Trees | Cỗ máy đếm cây | A postcard from the red brick shed: put the bridges into a table, and one number tells how many nets there are |
+| 11.6 | A Letter for Each Tree | Mỗi cây một lá thư | Four islands have sixteen nets. Alice writes each one as a word of two island names and can read it back |
+| 11.7 | The Machine That Counts Trees | Cỗ máy đếm cây | Put the bridges into a table, strike one row and one column, and one number tells how many nets there are |
 
 ### Chapter 12: A Job for Everybody | Việc cho mọi người
 
@@ -310,7 +212,7 @@ The English and the Vietnamese titles are a proposal. The writer of a chapter ma
 | 13.2 | The First Free Bucket | Thùng sơn đầu tiên còn dùng được | Oliver paints island by island and takes the first colour that fits. It works, but the order decides the bill |
 | 13.3 | Red and White, or Not at All | Đỏ trắng, hoặc không xong | On an odd ring the last island stands between a red one and a white one |
 | 13.4 | One Colour Saved | Bớt được một màu | They can always save one bucket, but not for an odd ring and not if all are joined to all |
-| 13.5 | Islands Minus Bridges Plus Waters | Đảo trừ cầu cộng vùng nước | 20 minus 30 plus 12. The painter does it for each map, and the answer is always two |
+| 13.5 | Islands Minus Bridges Plus Waters | Đảo trừ cầu cộng vùng nước | 20 minus 30 plus 12. The painter does it for each map in one piece, and the answer is always two |
 | 13.6 | Three Houses and Three Wells | Ba ngôi nhà, ba cái giếng | Nine paths, and none may cross another. They try it all evening, and then they count |
 | 13.7 | Five Buckets for Any Map | Năm thùng sơn cho mọi bản đồ | With five the painter can always swap a colour out of the way. With four it is also possible, and that is a long story |
 | 13.8 | Paint the Bridges | Sơn những cây cầu | No two of the same colour at one landing. It is also the plan for a tournament |
@@ -320,7 +222,7 @@ The English and the Vietnamese titles are a proposal. The writer of a chapter ma
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
 | 14.1 | Three Who Know Each Other | Ba người quen nhau | With five guests it can be avoided, and the plan is a ring and a star. With six it cannot |
-| 14.2 | Eighteen Guests | Mười tám vị khách | For four of a kind one needs eighteen. For five of a kind nobody in the world knows the number |
+| 14.2 | Eighteen Guests | Mười tám vị khách | For four of a kind one needs eighteen. For five of a kind nobody knows the number |
 | 14.3 | Friends, Strangers and Cousins | Bạn, người lạ và họ hàng | A third colour comes to the table, and there is still a number that is large enough |
 | 14.4 | A Good Plan That Nobody Has Seen | Một sơ đồ tốt mà chưa ai thấy | They count all plans and all bad ones, and some must be left over. Nobody can show one |
 | 14.5 | One Plate Plus Another Plate | Một đĩa cộng một đĩa khác | Numbered plates in two colours. By five at the latest there are a, b and their sum in one colour |
@@ -335,26 +237,91 @@ The English and the Vietnamese titles are a proposal. The writer of a chapter ma
 | 15.3 | What the Coin Does Not Know | Điều đồng xu không biết | Does the wind on Monday tell anything about Friday? Three things can be strangers in pairs and not all together |
 | 15.4 | What One May Expect | Có thể trông đợi bao nhiêu | How many hats get back to their owners? One, on average, and the sum does not care who knows whom |
 | 15.5 | How Far from the Middle | Cách mức giữa bao xa | Two islands have the same mean rain, and on one of them nobody needs a coat |
-| 15.6 | Twenty-Three Birthdays | Hai mươi ba ngày sinh | Two guests with the same birthday, and a set of pictures of which the last one never comes |
-| 15.7 | It Must Exist, Because the Chance Is Not Zero | Phải tồn tại, vì cơ hội không bằng không | They throw a coin for each plan of the table and prove with it that a good one exists |
+| 15.6 | Twenty-Three Birthdays | Hai mươi ba ngày sinh | Two guests with the same birthday, and a set of pictures of which the last one takes so long to come |
+| 15.7 | It Must Exist, Because the Chance Is Not Zero | Phải tồn tại, vì xác suất khác 0 | They throw a coin for each pair of guests and prove with it that a good plan of the table exists |
 
 ### Chapter 16: The Round before Dark | Một vòng trước khi tối
 
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
-| 16.1 | Steps, Not Minutes | Tính bước, không tính phút | The clerk is fast and Oliver is slow, so they count steps. Alice finds a name with ten looks |
+| 16.1 | Steps, Not Minutes | Tính bước, không tính phút | The clerk is fast and Oliver is slow, so they count steps. Alice finds one name among a thousand with ten looks |
 | 16.2 | Up to a Factor | Sai khác một hệ số | Three times as fast is a present for today. Another power is a present for ever |
 | 16.3 | Who Wins in the Long Run | Về lâu dài ai thắng | They let the ways race against each other, and the one that led for a whole morning comes in last |
 | 16.4 | Two Piles in Order | Hai chồng đã xếp thứ tự | Two sorted piles become one in a single go. So they split the mountain until it is all small piles |
 | 16.5 | Half the Work, Twice | Nửa công việc, hai lần | Where does the time go: into the many small jobs, or into the one large one? |
 | 16.6 | The Shortest Way to Each Island | Đường ngắn nhất tới từng đảo | They always settle the nearest island that is still open. The plan is not the one of the cables |
-| 16.7 | The Chain of the Mayor | Sợi dây chuyền của thị trưởng | Hard to find, quick to check. The chain closes, and the mayors are back before dark |
+| 16.7 | Hard to Find, Quick to Check | Khó tìm, dễ kiểm | A round trip to twenty islands, none twice. Whoever has one can show it in a minute, and nobody knows a fast way to find one |
 
-## What a writer must not do
+## Vietnamese words
 
-- No tale before 10.5 says that there is an eighth bridge. After 9.3 Alice may say "sixteen" and look at the water.
-- Oliver tries the walk in many chapters. He misses exactly one bridge or more each time, and he never gets all seven. A tale that lets somebody do it on the map of seven is wrong.
-- No tale says that a fast way for the round of 16.7 does not exist. Nobody knows one, and nobody has shown that there is none.
-- 13.7 says about four colours only that it has been proved with the help of a computer, and that the story goes on in D3.
-- 14.2 gives a date with its number for five of a kind, because the bounds still move.
-- The rain in 15 and 16 is a chance and not a fault of the weather house. "One in five" was right, and it rained.
+One thing has one name in the whole volume. The words for numbers, sets and people are those of A1 and F1.
+
+| Idea | Write |
+| --- | --- |
+| count, number of elements | đếm, số phần tử |
+| sum rule, product rule | quy tắc cộng, quy tắc nhân |
+| double counting | đếm bằng hai cách |
+| bijection | song ánh |
+| permutation, arrangement of k out of n | hoán vị, chỉnh hợp chập $k$ của $n$ |
+| combination, combination with repetition | tổ hợp chập $k$ của $n$, tổ hợp lặp |
+| multiset, falling factorial, factorial | đa tập hợp, giai thừa giảm, giai thừa |
+| multinomial coefficient | hệ số đa thức |
+| stars and bars | phương pháp vách ngăn (the picture: kẹo và vách ngăn) |
+| twelvefold way | mười hai cách đếm |
+| binomial coefficient, Pascal's triangle | hệ số nhị thức, tam giác Pascal |
+| lattice path, reflection principle, ballot problem | đường đi trên lưới, nguyên lý đối xứng gương, bài toán bỏ phiếu |
+| pigeonhole principle | nguyên lý Dirichlet (say once: also "nguyên lý chuồng bồ câu") |
+| monotone subsequence | dãy con đơn điệu |
+| inclusion and exclusion | nguyên lý bao hàm và loại trừ |
+| derangement, fixed point | hoán vị không có điểm cố định, điểm cố định |
+| surjection | toàn ánh |
+| Euler's phi function | hàm phi Euler |
+| recurrence, linear recurrence, start values | hệ thức truy hồi, hệ thức truy hồi tuyến tính, giá trị ban đầu |
+| characteristic polynomial, repeated root | đa thức đặc trưng, nghiệm bội |
+| homogeneous, particular solution | thuần nhất, nghiệm riêng |
+| golden ratio, Fibonacci number | tỉ số vàng, số Fibonacci |
+| generating function, exponential generating function | hàm sinh, hàm sinh mũ |
+| formal power series, coefficient | chuỗi lũy thừa hình thức, hệ số |
+| Catalan number | số Catalan |
+| partition of a set, partition of a number | phân hoạch của tập hợp, phân hoạch của số nguyên |
+| Stirling number of the first, second kind, Bell number | số Stirling loại một, loại hai, số Bell |
+| cycle of a permutation | chu trình của hoán vị |
+| graph, vertex, edge, degree | đồ thị, đỉnh, cạnh, bậc |
+| simple graph, multigraph | đơn đồ thị, đa đồ thị |
+| complete graph, bipartite graph, hypercube | đồ thị đầy đủ, đồ thị hai phía, siêu lập phương |
+| subgraph, induced subgraph, complement | đồ thị con, đồ thị con cảm sinh, đồ thị bù |
+| isomorphic, invariant | đẳng cấu, bất biến |
+| adjacency list, adjacency matrix | danh sách kề, ma trận kề |
+| walk, trail, path, cycle | đường đi bất kỳ, đường đi không lặp cạnh, đường đi đơn, chu trình |
+| connected, component, bridge | liên thông, thành phần liên thông, cầu |
+| breadth-first search, depth-first search | tìm kiếm theo chiều rộng, tìm kiếm theo chiều sâu |
+| Eulerian trail, Eulerian circuit | đường đi Euler, chu trình Euler |
+| Hamiltonian cycle | chu trình Hamilton |
+| tree, forest, leaf, spanning tree | cây, rừng, lá, cây khung |
+| minimum spanning tree | cây khung nhỏ nhất |
+| rooted tree, binary tree | cây có gốc, cây nhị phân |
+| matching, perfect matching, vertex cover | ghép cặp, ghép cặp hoàn hảo, phủ đỉnh |
+| augmenting path, stable matching | đường tăng, ghép cặp ổn định |
+| coloring, chromatic number, edge coloring | tô màu, sắc số, tô màu cạnh |
+| planar graph, plane graph, face | đồ thị phẳng, đồ thị vẽ trên mặt phẳng, miền |
+| Ramsey number, monochromatic | số Ramsey, cùng một màu |
+| probability, event, outcome | xác suất, biến cố, kết quả |
+| conditional probability, independent | xác suất có điều kiện, độc lập |
+| random variable, expectation, variance | biến ngẫu nhiên, kỳ vọng, phương sai |
+| algorithm, step, running time | thuật toán, bước, thời gian chạy |
+| at most of the order of g | không vượt quá cỡ $g$ (the sign $O(g)$ is read "O lớn của g") |
+| divide and conquer, sort, binary search | chia để trị, sắp xếp, tìm kiếm nhị phân |
+
+A bridge of the town is "cây cầu", and a bridge of a graph (an edge that nothing replaces) is "cầu" too: where a tale has both, it writes "cạnh cầu" for the second. "Cây" is a tree and also the word that counts bridges, "lá" is a leaf and also counts flags and letters, and "đường" is a road, a line and sugar: read each such sentence twice. "Bậc" is the degree of a dot and also a stair: chapters 3 and 9 must not mix them. "Tổ hợp" is a selection, never a heap.
+
+## Facts that a writer must not change
+
+- The old town has four parts. The Market Isle has two bridges to the Upper Bank, two to the Lower Bank and one to the Garden Isle. The Garden Isle has one more bridge to each bank. That makes seven, with 5, 3, 3 and 3 bridges at the four parts. It is the graph of Königsberg.
+- On this map nobody can walk over each of the seven bridges exactly once. No tale lets anybody do it. An eighth way between the two banks makes it possible, because then only two parts have an odd number. Such a walk starts at the Market Isle and ends at the Garden Isle, or the other way round.
+- Two colours on the lines between six guests always give a triangle of one colour, and five guests are not enough. For four of a kind the number is 18. For five of a kind the handbook gives only that it lies from 43 to 46: write the date of the source with it, because the bounds move.
+- Four colours are enough for each map in the plane. All known proofs use a computer. The tale proves five.
+- With 23 people two birthdays agree with a chance of about 0.507, if all 365 days are equally likely.
+- The chance that no letter lies in its own envelope is close to $1/e$, about 0.368, but it is not equal to it for any number of letters.
+- Nobody knows a fast method for a round trip that visits each island once, and nobody has proved that there is none. A tale never says that it is impossible.
+- "The largest" and "the smallest" need a proof that there is no better one. A picture of a good answer is not such a proof.
+- Everything that is said about a real person or a real town stands in the history notes with its source.

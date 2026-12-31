@@ -91,7 +91,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 3.2 | Two Odd Piles | Hai chồng ván lẻ | Two piles with one plank left over each, and together nothing is left over. This holds for all piles |
 | 3.3 | The Bridge from the Other Side | Cây cầu bắc từ bờ bên kia | They cannot get a hold on this side, so they build from the "not" on the other side |
 | 3.4 | The Fraction That Could Not Stay | Phân số không thể ở lại | The brace of the bridge is the diagonal of a square. They let the fraction in politely, and it throws itself out |
-| 3.5 | The Fork without a Third Road | Ngã ba không có lối thứ ba | Either the number is even or it is odd. Two short bridges do the work of one long one |
+| 3.5 | The Fork without a Third Road | Ngã rẽ không có lối thứ ba | Either the number is even or it is odd. Two short bridges do the work of one long one |
 | 3.6 | Forty Good Planks | Bốn mươi tấm ván tốt | A rule gives a prime forty times, from 0 to 39. Oliver steps on number 40 |
 | 3.7 | The Missing Nail | Chiếc đinh còn thiếu | The clerk says "no" to a proof which all of them believe, and Alice finds the step that nobody wrote |
 
@@ -136,7 +136,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
 | 7.1 | The First Lamp and the Next | Ngọn đèn đầu và ngọn đèn kế | Two things are needed, and Oliver has only one of them. Lamps 1 to 40 burn, and this says nothing about lamp 41 |
-| 7.2 | The Floor with One Tile Missing | Sàn nhà thiếu một viên gạch | Two equal staircases make a rectangle and give a sum. Then a landing of 8 by 8 with one hole is laid with corners of three tiles, whichever tile is missing |
+| 7.2 | The Floor with One Tile Missing | Cái sàn thiếu một ô | Two equal staircases make a rectangle and give a sum. Then a landing of 8 by 8 with one hole is laid with corners of three tiles, whichever tile is missing |
 | 7.3 | Stamps of Four and Five | Con tem bốn xu và con tem năm xu | From 12 on, each postage can be made. The step looks back four amounts and not one, so it needs four beginnings |
 | 7.4 | The Smallest Culprit | Thủ phạm nhỏ nhất | If a step were dark, one of them would be the lowest dark step, and it has a lit one below it |
 | 7.5 | The Rule That Calls Itself | Quy tắc tự gọi tên mình | A letter says "do what the letter below says, twice". Oliver copies it for each step and runs out of paper |
