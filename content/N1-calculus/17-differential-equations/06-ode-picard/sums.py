@@ -36,6 +36,7 @@ if __name__ == '__main__':
     # guesses at t = 1
     assert [round(guess(n, 1), 4) for n in range(6)] == [1, 2, 2.5, 2.6667, 2.7083, 2.7167]
     assert round(exp(1), 4) == 2.7183
+    assert [round(guess(n + 1, 1) - guess(n, 1), 4) for n in range(4)] == [1, .5, .1667, .0417]
     # two corks 20 cm apart after 3 m, with the rope 1
     assert round(.2 * exp(3), 1) == 4
     # the box around the start (0, 1), one wide and one high: the rule is at most 4 there

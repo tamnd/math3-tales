@@ -77,6 +77,8 @@ def buckets(t, num):
 def films(t, num):
     s = Sheet(700, 380)
     at = frame(s, num, (80, 46, 540, 270), (0, 2, 4, 6, 8, 10), (0, 9, 18, 27, 36), t['back'], t['y'])
+    for start, colour, down in ((STARTS['abel'], INK, 0), (STARTS['oliver'], ORANGE, -5)):
+        s.line(at(0, 0)[0], at(0, 0)[1] + down, at(start, 0)[0], at(0, 0)[1] + down, colour, 4)
     for name, start, colour in zip(t['names'], STARTS.values(), (BLUE, ORANGE, INK), strict=True):
         s.curve(graph(at, lambda u, start=start: film(u, start), start, start + 6), colour, 4)
         s.text(at(start + 5.1, 0)[0] - 12, at(0, 30)[1], name, colour, at='end', bold=True)
@@ -91,6 +93,7 @@ def rope(t, num):
     for a, b in ((.6, 1.5), (2.2, 3.4)):
         s.line(*at(a, a), *at(b, a), GREY, 1.8)
         s.line(*at(b, a), *at(b, b), ORANGE, 3)
+    s.text(at(2.5, 0)[0], at(0, 1.4)[1], 'L = 1', ORANGE, at='start', bold=True, size=15)
     s.text(185, 24, t['withrope'], bold=True)
     at = frame(s, num, (420, 72, 250, 210), (0, 1, 2, 3, 4), (0, 1, 2, 3, 4), t['height'], t['rule'])
     for y in (4, 1, .2):

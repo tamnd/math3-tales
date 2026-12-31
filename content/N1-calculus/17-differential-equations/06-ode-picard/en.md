@@ -5,9 +5,9 @@ quote: "I accuse nobody. I only want to know where the water was at a quarter to
 by: "Professor Abel, chairman of the inquiry"
 ---
 
-The bucket stood on a chair in the middle of the wash house, because it was the only one that had been there all the time. In the morning it had been full, 36 centimetres high. At six in the evening it was empty, and the plug from the hole in its bottom lay beside it. When did it run dry? Professor Abel opened the inquiry, and he had a rule with which he hoped to close it soon.
+They had carried the bucket from the shore and put it on a chair in the middle of the wash house, because it was the only one that had seen everything. In the morning the water in it had stood 36 centimetres high. At six in the evening they had found it empty. The plug from the hole in its bottom lay beside it, and the stones around it were still wet. When did it run dry? Professor Abel opened the inquiry, and he had a rule with which he hoped to close it soon.
 
-The water in a hole is pressed out by the water above it. The higher the water, the faster it goes, and the speed belongs to the square root of the height. Torricelli found this, and we take it on trust. For this bucket with its straight walls, the height $h$ in centimetres and the time $t$ in minutes, it gives
+The water in a hole is pressed out by the water above it. The higher the water, the faster it goes, and the speed is in proportion to the square root of the height. Torricelli found this, and we take it on trust. For this bucket with its straight walls, the height $h$ in centimetres and the time $t$ in minutes, it gives
 
 $$h'=-2\sqrt h.$$
 
@@ -34,7 +34,7 @@ Alice, Oliver and the professor each worked out what the film shows, and each of
 
 By Alice's report the bucket ran dry exactly at six. By Oliver's it was two minutes earlier, and by the professor's four. The chairman asked which report was wrong, and he tested them one by one. Alice's curve is $t^2$. It has the slope $2t$, and this is twice the root of $t^2$. Oliver's curve is 0 up to minute 2 and then $(t-2)^2$. Up to minute 2 the slope is 0 and twice the root of 0 is 0. After that it is $2(t-2)$, as the rule wants. Where the two pieces meet, both have the height 0 and the slope 0, so there is no corner. The professor's own report passes in the same way. All three start with an empty bucket at six, and all three obey the rule at every moment.
 
-![Figure 2. Three films that begin with the same empty bucket. The water may start to rise at any minute, and the rule has no objection.](figs/02-en.svg)
+![Figure 2. Three films that begin with the same empty bucket at six. By Oliver's the height stays at 0 for two minutes more, by the professor's for four. The big dots show where the water starts to rise.](figs/02-en.svg)
 
 One could hand in a fourth report with 10 minutes, or with 200. There is even one in which the bucket was never full. The rule is exact and so is the start, and still they do not fix the curve. One says that the solution is not **unique**.
 
@@ -44,17 +44,17 @@ One could hand in a fourth report with 10 minutes, or with 200. There is even on
 | The bucket stands there, dry and still,
 |     I run the film from end to start.
 | The water comes back when it will
-|     And climbs the wall and plays its part.
+|     The rule can't tell the times apart.
 |
-| When does it start? At five to ten,
-|     At ten, at half past ten, at one.
-| The rule has looked, and looked again,
-|     And finds that nothing wrong was done.
+| Does it begin at five, at three,
+|     At half past two, at two, at one?
+| I ask the rule. It answers me
+|     That all these films are rightly run.
 :::
 
 ## The rope that was not there
 
-What did the snow have that the bucket lacks? For the snow the difference of two solutions decided it. If two heaps differ by 1 tonne, the rule tells them speeds that differ by a tenth of a tonne per day. The rule can treat two neighbours differently, but only as far as a short rope allows, and the rope is as long as a tenth of their distance.
+What did the snow have that the bucket lacks? If two heaps of snow differ by 1 tonne, their speeds differ by a tenth of a tonne per day. If they differ by 0.01 tonnes, their speeds differ by 0.001. It is as if the two speeds were tied together with a rope, and the nearer the heaps are to each other, the shorter is the rope. Here it is always one tenth of the difference of the heaps.
 
 In the bucket we compare the height 0 with a small height $y$.
 
@@ -64,13 +64,13 @@ In the bucket we compare the height 0 with a small height $y$.
 | 0.01 | 0 | 0.2 | 20 |
 | 0.0001 | 0 | 0.02 | 200 |
 
-The last column grows without end. Near the dry bucket the rule treats two heights quite differently that can hardly be told apart, and so a film can leave the 0 without a push. If there is one fixed number $L$ such that the rules for two heights never differ by more than $L$ times the difference of the heights, we say that the rule has a rope of the strength $L$. The usual name is **Lipschitz condition**.
+The last column grows without end. No fixed number is large enough for all rows, so there is no such rope, and a film can leave the 0 without a push. If there is one fixed number $L$ such that the rules for two heights never differ by more than $L$ times the difference of the heights, we say that the rule has a rope with the number $L$. The usual name is **Lipschitz condition**, and $L$ is the **Lipschitz constant**. For the snow it is $\frac1{10}$.
 
-![Figure 3. On the left a rule with a rope: no line between two points of the curve is steeper than L. On the right the lines get steeper and steeper towards 0.](figs/03-en.svg)
+![Figure 3. On the left a rule with a rope: no line between two points of the curve is steeper than L, and here L is 1. On the right the lines get steeper and steeper towards 0.](figs/03-en.svg)
 
-With a rope there is at most one solution, and the proof is the glass of 17.2. Let $d$ be the difference of two solutions and $D=d^2$. The slope of $D$ is $2dd'$, and because of the rope it is at most $2LD$. Now multiply by the glass $e^{-2Lt}$. The product rule gives $De^{-2Lt}$ a slope that is at most 0. So this product never grows. It starts at 0, and as a square times something positive it cannot get below 0. So it stays 0, and the two solutions are one.
+With a rope there is at most one solution, and the proof is like the one with the glass in 17.2. Let $d$ be the difference of two solutions and $D=d^2$. The slope of $D$ is $2dd'$, and because of the rope it is at most $2LD$. The glass of 17.2 had to grow, because the snow shrank. Here $D$ might grow, so we multiply by a glass that shrinks, $e^{-2Lt}$. The product rule gives $De^{-2Lt}$ a slope that is at most 0. So this product never grows. It starts at 0, and as a square times something positive it cannot get below 0. So it stays 0, and the two solutions are one.
 
-The same line tells more. If two solutions start at the distance $d$, then after the time $t$ they are at most $d\,e^{Lt}$ apart. The two corks of 17.1 had the rope 1 and started 20 centimetres apart. After 3 metres the bound is $0.2\cdot e^3$, about 4 metres, and they were exactly that far apart.
+The same line tells more. If two solutions start apart, then after the time $t$ their distance is at most $e^{Lt}$ times as large as at the start. The two corks of 17.1 had a rope with $L=1$ and started 20 centimetres apart. After 3 metres the bound is $0.2\cdot e^3$, about 4 metres, and they were exactly that far apart.
 
 ## Guess, and put it in
 
@@ -90,13 +90,13 @@ The solution $e^t$ has the value 2.7183 there. The series from the wall of taps 
 
 ![Figure 4. The guesses for y' = y. Each one is better than the last and holds on to the solution for longer.](figs/04-en.svg)
 
-Why do the guesses settle? With each round the rope makes the change at most $L$ times as large, and the adding up divides by a number that grows by 1 each time. So the changes are at most like $t,\frac{t^2}2,\frac{t^3}6$, with powers of $L$ before them. Their sum has an end, and the guesses converge uniformly in the sense of Chapter 14. Therefore one may put the limit itself into the rule, and what comes out is the limit again. A curve that comes out as it went in is a solution.
+Why do the guesses settle? At $t=1$ they change by 1, then by 0.5, then by 0.1667, then by 0.0417. Each change is the one before divided by 2, by 3, by 4. This comes from the adding up, which makes $\frac{t^2}2$ out of $t$ and $\frac{t^3}6$ out of $\frac{t^2}2$. For another rule with a rope each round may also multiply the change by $L$, but $L$ stays the same and the divisor grows, so the divisor wins. The changes have a finite sum, and it is largest at the end of the time. So one bound holds for all moments together, and this is uniform convergence as in Chapter 14. It allows us to put the limit itself into the rule. The next guess after the limit is the limit again, and a curve that comes out as it went in is a solution.
 
 ## Only inside the box
 
-One thing must be watched. The rope often holds only in a box around the start. The snowball rule $y'=y^2$ of 17.3 has no rope for all heights together. We take the start $y=1$ and a box that reaches 1 up, 1 down and 1 to the side. In it $y$ is at most 2, so the slope is at most 4. To get out at the top, a curve must climb by 1, and for this it needs at least a quarter of the time unit. For so long all guesses stay in the box, and for so long the solution is certain. In truth it lives until $t=1$. The theorem promises less than there is, but one may put a new box round the last point and go on.
+One thing must be watched. The rope often holds only in a box around the start. The snowball rule $y'=y^2$ of 17.3 has no rope for all heights together. We take the start $y=1$ and a box that reaches 1 up, 1 down and 1 to each side. In it $y$ is at most 2, so the slope is at most 4. To get out at the top, a curve must climb by 1, and for this it needs at least a quarter of the time unit. For so long all guesses stay in the box, and for so long the solution is certain. In truth it lives until $t=1$. Here the theorem promises less than there is, but one may put a new box round the last point and go on.
 
-![Figure 5. The box around the start. With slopes of at most 4 no curve can leave it at the top or the bottom before a quarter.](figs/05-en.svg)
+![Figure 5. The box around the start. With slopes of at most 4 no curve can leave it at the top or the bottom before a quarter of the time unit.](figs/05-en.svg)
 
 And without a rope? If the rule is only continuous, at least one solution still exists near the start. This is a theorem of Peano, and we take it on trust. The bucket shows that there can be more.
 
@@ -104,29 +104,29 @@ And without a rope? If the rule is only continuous, at least one solution still 
 
 ![Figure 6. A continuous rule has a solution. Only the rope makes it the only one. Without it the bucket is possible.](figs/06-en.svg)
 
-So the inquiry had to end without a verdict. The rule could not tell the time, for it knows nothing of wet stones. Stones in this wind dry in about half an hour, said Lummane, and that was the only evidence of the day. The professor closed the file and opened another. It held a rule for the lake, into which all the snow runs. This one had a rope in every box, so there is exactly one tomorrow. Whether the water in it reaches the doorstep, one would like to know. But the professor had tried everything in this book, and no formula had come out. How does one get a number from a tomorrow that is certain and that nobody can write down?
+So the inquiry had to end without a verdict. The rule could not tell the time. Only the wet stones could, a little: in this wind they dry in about half an hour, said Lummane, so the water had not been gone for longer than that. The professor closed the file and opened another. It held a rule for the lake, into which all the snow runs. This one had a rope in every box, so there is exactly one tomorrow. Whether the water in it reaches the doorstep, one would like to know. But the professor had tried everything in this book, and no formula had come out. How does one get a number from a tomorrow that is certain and that nobody can write down?
 
 ## The mathematical secret
 
 > **Lipschitz condition.** A function $f(x,y)$ satisfies it in $y$ on a set $R$ if there is a number $L\ge0$ with $|f(x,y)-f(x,z)|\le L\,|y-z|$ for all $(x,y)$ and $(x,z)$ in $R$.
 >
-> **Theorem (Picard and Lindelöf).** Let $R$ be the rectangle $|x-x_0|\le a$, $|y-y_0|\le b$. Let $f$ be continuous on $R$ with $|f|\le M$, $M>0$, and with a Lipschitz condition in $y$. Let $h=\min\left(a,\frac bM\right)$. Then
+> **Theorem (Picard and Lindelöf).** Let $R$ be the rectangle $|x-x_0|\le a$, $|y-y_0|\le b$. Let $f$ be continuous on $R$ with $|f|\le M$, $M>0$, and with a Lipschitz condition in $y$. Let $c=\min\left(a,\frac bM\right)$. Then
 > $$y'=f(x,y),\qquad y(x_0)=y_0$$
-> has exactly one solution for $|x-x_0|\le h$.
+> has exactly one solution for $|x-x_0|\le c$.
 >
 > **Picard iteration.** The functions $\varphi_0=y_0$ and $\varphi_{n+1}(x)=y_0+\int_{x_0}^xf(t,\varphi_n(t))\,dt$ converge uniformly to it.
 >
 > **Two starts.** For two solutions $y$ and $z$ in $R$ one has $|y(x)-z(x)|\le|y(x_0)-z(x_0)|\,e^{L|x-x_0|}$.
 
-How to read the signs: $\varphi_n$ is guess number $n$. $M$ is the greatest slope in the box, $L$ is the strength of the rope, and $h$ is how far the promise reaches. If the slope of $f$ in the direction of $y$ is never larger in size than $L$, there is a rope of strength $L$, by the mean value theorem of Chapter 8.
+How to read the signs: $\varphi_n$ is guess number $n$. $M$ is the greatest slope in the box, $L$ is the number of the rope, and $c$ is how far the promise reaches. If the slope of $f$ in the direction of $y$ (the partial derivative) is never larger in size than $L$, there is a rope with this $L$, by the mean value theorem of Chapter 8.
 
 *Proof.* We take $x\ge x_0$. The other side follows by a reflection. A continuous $y$ is a solution exactly when $y(x)=y_0+\int_{x_0}^xf(t,y(t))\,dt$, by the main theorem of Chapter 11.
 
-The guesses stay in $R$, for $|\varphi_{n+1}(x)-y_0|\le M(x-x_0)\le Mh\le b$. For their changes one has
+The guesses stay in $R$, for $|\varphi_{n+1}(x)-y_0|\le M(x-x_0)\le Mc\le b$. For their changes one has
 
 $$|\varphi_{n+1}(x)-\varphi_n(x)|\le\frac{ML^n(x-x_0)^{n+1}}{(n+1)!}.$$
 
-For $n=0$ this was just shown. From $n$ to $n+1$ one puts it into the integral, with $L$ in front. The sum of these bounds converges, like the series of $e^{Lh}$. So $\varphi_n$ converges uniformly to a continuous function $y$. By the rope $f(t,\varphi_n(t))$ converges uniformly to $f(t,y(t))$, so the limit may go under the integral, and $y$ is a solution.
+For $n=0$ this was just shown. From $n$ to $n+1$ one puts it into the integral, with $L$ in front. The sum of these bounds converges, like the series of $e^{Lc}$. So $\varphi_n$ converges uniformly to a continuous function $y$. By the rope $f(t,\varphi_n(t))$ converges uniformly to $f(t,y(t))$, so the limit may go under the integral, and $y$ is a solution.
 
 For two solutions let $D=(y-z)^2$. Then $D'=2(y-z)(f(x,y)-f(x,z))\le2LD$, so $\bigl(De^{-2L(x-x_0)}\bigr)'\le0$ and $D(x)\le D(x_0)e^{2L(x-x_0)}$. The root of this is the last statement, and for equal starts it gives $y=z$. This is a simple case of an inequality of Grönwall.
 
@@ -135,10 +135,10 @@ For two solutions let $D=(y-z)^2$. Then $D'=2(y-z)(f(x,y)-f(x,z))\le2LD$, so $\b
 | Idea | Picture to remember | What it is for |
 |---|---|---|
 | Not unique | Three films that start with one empty bucket | A warning before "the solution" |
-| Lipschitz condition | A rope between two neighbours | Exactly one tomorrow |
+| Lipschitz condition | A rope that ties two speeds together | Exactly one tomorrow |
 | The glass again | A square that starts at 0 and cannot grow | Proof that there is only one |
 | Picard iteration | A lazy guess that is put into the rule | Builds the solution without a formula |
-| The box | A curve that cannot get out before a quarter | How long the promise holds |
+| The box | A curve that cannot get out before a quarter of the time unit | How long the promise holds |
 
 ## Think about it
 
@@ -147,7 +147,7 @@ For two solutions let $D=(y-z)^2$. Then $D'=2(y-z)(f(x,y)-f(x,z))\le2LD$, so $\b
 3. For $y'=1+y^2$ with $y(0)=0$ take the box with $a=b=1$. How far does the theorem reach? The solution is $\tan x$. How far does it really go?
 
 ::: {.answers}
-**Answers.** 1. They are $1+x^2$, then $1+x^2+\frac{x^4}2$, then $1+x^2+\frac{x^4}2+\frac{x^6}6$. They approach $e^{x^2}$. 2. Yes, with $L=1$, for $\bigl||y|-|z|\bigr|\le|y-z|$. The root has none, for between 0 and $y$ the ratio is $\frac1{\sqrt{|y|}}$, and near 0 it exceeds every bound. 3. In the box $1+y^2\le2$, so $M=2$ and $h=\frac12$. The tangent goes on up to $\frac\pi2\approx1.57$.
+**Answers.** 1. They are $1+x^2$, then $1+x^2+\frac{x^4}2$, then $1+x^2+\frac{x^4}2+\frac{x^6}6$. They approach $e^{x^2}$. 2. Yes, with $L=1$, for $\bigl||y|-|z|\bigr|\le|y-z|$. The root has none, for between 0 and $y$ the ratio is $\frac1{\sqrt{|y|}}$, and near 0 it exceeds every bound. 3. In the box $1+y^2\le2$, so $M=2$ and $c=\frac12$. The tangent goes on up to $\frac\pi2\approx1.57$.
 :::
 
 ## History notes
