@@ -73,7 +73,7 @@ Quy tắc chung cho mọi hàm có bên trong là $ax+b$, với $a$ khác $0$: n
 
 ## Hàm có bạn đi kèm
 
-Tờ phiếu thứ ba ghi $\frac x{1+x^2}$, sâu một mét. Bên trong bây giờ là $1+x^2$. Đồ thị của nó không thẳng, và đạo hàm là $2x$ chứ không phải một con số cố định. Nhưng thử nhìn lên trên vạch phân số: có một chữ $x$ đứng đó. Hàm này đã dắt theo đạo hàm của phần bên trong, hay ít ra là một nửa.
+Tờ phiếu thứ ba ghi $\frac x{1+x^2}$, sâu một mét. Bên trong bây giờ là $1+x^2$. Đồ thị của hàm này không thẳng, và đạo hàm là $2x$ chứ không phải một con số cố định. Nhưng thử nhìn lên trên vạch phân số: có một chữ $x$ đứng đó. Hàm này đã dắt theo đạo hàm của phần bên trong, hay ít ra là một nửa.
 
 Thế là dùng được một món rút ra từ quy tắc hàm hợp. Nếu $g(x)$ là một hàm dương thì $\ln g(x)$ có đạo hàm $\frac{g'(x)}{g(x)}$. Với $g(x)=1+x^2$, đó là $\frac{2x}{1+x^2}$, gấp đôi hàm trên phiếu. Vậy lấy một nửa:
 
@@ -110,7 +110,7 @@ Oliver đặt $-1$ và $1$ vào, được $\ln1-\ln1=0$, một cái giếng khô
 
 ![Hình 5. Bên trái và bên phải đều có dụng cụ. Không hóa đơn nào được bắc qua chỗ đứt ở số 0.](figs/05-vi.svg)
 
-Rồi đến tờ phiếu ghi $e^{-x^2}$. Bàn tay thò vào ngăn, sờ soạng một hồi lâu, rồi trở ra tay không. Diện tích thì có thật: đường cong không đứt chỗ nào, và cắt lớp mỏng từ $0$ đến $1$ thì được khoảng $0{,}747$. Diện tích từ $0$ đến $x$ còn là một nguyên hàm hẳn hoi, như Chương 11 đã chỉ ra. Nhưng không có công thức nào cho nó, nếu chỉ được ghép từ những hàm ta quen: lũy thừa, căn, $e^x$, $\ln x$, sin, cosin và các hàm ngược của chúng. Với $\frac{\sin x}x$ và $\frac1{\ln x}$ cũng thế. Điều này đã được chứng minh từ thế kỷ mười chín, ở đây ta xin tin. Tìm lâu hơn cũng không ra.
+Rồi đến tờ phiếu ghi $e^{-x^2}$. Bàn tay thò vào ngăn, sờ soạng một hồi lâu, rồi trở ra tay không. Diện tích thì có thật: đường cong không đứt chỗ nào, và cắt lớp mỏng từ $0$ đến $1$ thì được khoảng $0{,}747$. Diện tích từ $0$ đến $x$ còn là một nguyên hàm hẳn hoi, như Chương 11 đã chỉ ra. Nhưng không có công thức nào cho nguyên hàm ấy, nếu chỉ được ghép từ những hàm ta quen: lũy thừa, căn, $e^x$, $\ln x$, sin, cosin và các hàm ngược của chúng. Với $\frac{\sin x}x$ và $\frac1{\ln x}$ cũng thế. Điều này đã được chứng minh từ thế kỷ mười chín, ở đây ta xin tin. Tìm lâu hơn cũng không ra.
 
 ## Con đường đã đi
 

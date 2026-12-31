@@ -103,7 +103,7 @@ Tờ phiếu cuối cùng là của một cái bơm: $e^x\sin x$, từ $0$ đế
 
 $$I=e^\pi+1-I,\qquad\text{nên}\qquad I=\frac{e^\pi+1}2\approx12{,}07 .$$
 
-Giả sử nó về với dấu cộng thì ta chỉ được $0=0$, và phải bắt đầu lại bằng cách khác.
+Giả sử $I$ về với dấu cộng thì ta chỉ được $0=0$, và phải bắt đầu lại bằng cách khác.
 
 ## Con đường đã đi
 

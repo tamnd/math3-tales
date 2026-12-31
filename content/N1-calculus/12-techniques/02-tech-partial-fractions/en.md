@@ -35,7 +35,7 @@ But this was the wrong way round. We knew the pieces and made the pot. The slip 
 
 First, where are the seams? The digger held the slip against the light and pointed to the places where the bottom is $0$: at $x=1$ and at $x=-2$. No well goes there, but the formula does not know that.
 
-Now look at the neighbourhood of $1$. There $x-1$ is tiny, so the piece with $x-1$ below is enormous. The other piece, near $1$, is an ordinary number near $1$. So close to its own seam one piece does nearly all the work, and that is the place to ask for its number. But one must first take away the thing that makes it enormous. The digger did it with his thumb. He laid it on the factor $x-1$ and read what was left: $\frac{5x+1}{x+2}$.
+Now look at the neighbourhood of $1$. There $x-1$ is tiny, so the piece with $x-1$ below is enormous. The other piece is an ordinary number there. So close to its own seam one piece does nearly all the work, and that is the place to ask for its number. But one must first take away the thing that makes it enormous. The digger did it with his thumb. He laid it on the factor $x-1$ and read what was left: $\frac{5x+1}{x+2}$.
 
 | $x$ | $1.1$ | $1.01$ | $1.001$ | $1$ |
 |---|---:|---:|---:|---:|

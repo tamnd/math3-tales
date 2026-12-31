@@ -104,7 +104,7 @@ The last slip came from a pump: $e^x\sin x$, from $0$ to $\pi$, a handle that sw
 
 $$I=e^\pi+1-I,\qquad\text{so}\qquad I=\frac{e^\pi+1}2\approx12.07 .$$
 
-If it had come back with a plus sign, the line would say $0=0$, and one would have to begin in another way.
+If $I$ had come back with a plus sign, the line would say $0=0$, and one would have to begin in another way.
 
 ## The road so far
 
