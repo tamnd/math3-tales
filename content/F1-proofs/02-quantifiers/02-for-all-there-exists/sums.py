@@ -1,30 +1,44 @@
-"""Every number of F1 2.2 that a reader can check: Oliver's day, the staircases, the puzzles, the talk of Cole and the play."""
-DOORS = range(1, 61)
-start = 8*60
-done = {d: start+10*d for d in DOORS}                        # minutes after midnight, ten minutes for each door
-assert done[24] == 12*60 and done[59] == 17*60+50 and done[60] == 18*60 and len(DOORS) == 60
-assert 10*60 == 10*len(DOORS) and 60//10 == 6                # ten hours, six doors in each
+"""The bells, the cat flaps, the forty primes and the doors without colour of F1 tale 2.2."""
+from fractions import Fraction as F
 
-for n in range(1, 200):                                      # the staircases: row i has i blue squares and n+1-i yellow ones
-    blue = sum(range(1, n+1)); yellow = sum(n+1-i for i in range(1, n+1))
-    assert blue == yellow and blue+yellow == n*(n+1) and n*(n+1) % 2 == 0
-assert [n*(n+1) for n in range(1, 6)] == [2, 6, 12, 20, 30]
-
-months = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]    # puzzle 1
-assert any(m >= 28 for m in months) and all(m >= 28 for m in months)
-assert [x for x in DOORS if x+1 not in DOORS] == [60]        # puzzle 3
-assert [x for x in range(1, 62) if x+1 not in range(1, 62)] == [61]
-
-assert 2**67-1 == 147573952589676412927 == 761838257287*193707721
+DOORS = list(range(1, 13))
+FLAPS = [3, 7, 9, 10]
+BLUE = [3, 9]
+YELLOW = []
+TEA = 40                                                   # minutes at one door
+START = 10 * 60
 
 
-# The play: what the opened doors settle, against every way to fill the shut ones
-def settled(kind, seen, n=8):
-    shut = n-len(seen)
-    ends = {(any if kind == 'some' else all)(seen+[bool(k >> i & 1) for i in range(shut)]) for k in range(2**shut)}
-    return ends.pop() if len(ends) == 1 else None
+def clock(k):
+    """The time at which bell k rings. Bell 13 would be the end of the last visit."""
+    m = START + (k - 1) * TEA
+    return f'{m // 60}:{m % 60:02d}'
 
 
-assert settled('some', [True]) is True and settled('every', [False]) is False
-assert settled('some', [False]*7) is settled('every', [True]*7) is None
-assert settled('some', [False]*8) is False and settled('every', [True]*8) is True
+def euler(n):
+    return n * n + n + 41
+
+
+def prime(n):
+    return n > 1 and all(n % d for d in range(2, int(n ** 0.5) + 1))
+
+
+if __name__ == '__main__':
+    assert 12 * TEA == 480 == 8 * 60 and clock(13) == '18:00'
+    assert [clock(k) for k in (1, 2, 11, 12)] == ['10:00', '10:40', '16:40', '17:20']
+    # forty primes in a row, and then not one
+    assert [euler(n) for n in (0, 1, 2, 3, 39, 40)] == [41, 43, 47, 53, 1601, 1681]
+    assert all(prime(euler(n)) for n in range(40)) and not prime(euler(40)) and 41 * 41 == 1681 == 40 * 41 + 41
+    # the square is not smaller than the number: tested here, proved in the tale
+    assert all(n * n >= n for n in range(2000)) and F(1, 2) ** 2 == F(1, 4) < F(1, 2)
+    # "if" goes with "for all", "and" goes with "there is"
+    assert all(d not in BLUE or d in FLAPS for d in DOORS) and not all(d in BLUE and d in FLAPS for d in DOORS)
+    assert all(d not in YELLOW or d in FLAPS for d in DOORS) and all(d not in YELLOW or d not in FLAPS for d in DOORS)
+    assert not any(d in YELLOW and d in FLAPS for d in DOORS) and any(d not in YELLOW or d in FLAPS for d in DOORS)
+    # the questions
+    assert all(n + 1 > n for n in range(100)) and not any(x * x == 2 for x in range(-9, 10))
+    assert F(1, 2) ** 3 < F(1, 2) and [x for x in (1, 2, 3, 4) if x * x == x + 2] == [2]
+    assert not all(d in FLAPS for d in DOORS) and any(d in FLAPS for d in DOORS)
+    # History: the two factors of Cole
+    assert 2 ** 67 - 1 == 147573952589676412927 == 193707721 * 761838257287
+    print('ok')
