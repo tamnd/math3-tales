@@ -136,7 +136,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
 | 7.1 | The First Lamp and the Next | Ngọn đèn đầu và ngọn đèn kế | Two things are needed, and Oliver has only one of them. Lamps 1 to 40 burn, and this says nothing about lamp 41 |
-| 7.2 | The Floor with One Tile Missing | Sàn nhà thiếu một viên gạch | Two equal staircases make a rectangle and give a sum. Then a landing of 8 by 8 with one hole is laid with corners of three tiles, whichever tile is missing |
+| 7.2 | The Floor with One Tile Missing | Cái sàn thiếu một ô | Two equal staircases make a rectangle and give a sum. Then a landing of 8 by 8 with one hole is laid with corners of three tiles, whichever tile is missing |
 | 7.3 | Stamps of Four and Five | Con tem bốn xu và con tem năm xu | From 12 on, each postage can be made. The step looks back four amounts and not one, so it needs four beginnings |
 | 7.4 | The Smallest Culprit | Thủ phạm nhỏ nhất | If a step were dark, one of them would be the lowest dark step, and it has a lit one below it |
 | 7.5 | The Rule That Calls Itself | Quy tắc tự gọi tên mình | A letter says "do what the letter below says, twice". Oliver copies it for each step and runs out of paper |
