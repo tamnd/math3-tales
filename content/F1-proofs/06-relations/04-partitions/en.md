@@ -19,7 +19,7 @@ Meanwhile the twin had carried in the cake. It was a present for all thirteen, l
 
 He needed four plans. In the first he had left a small strip between two pieces, and on it stood the twin, who had been forgotten again. In the second two pieces overlapped, and the knife would have gone through the tailor. In the third everything was in order, but there was also a narrow fifth piece on which nobody stood. The mayor wanted to keep it as a reserve.
 
-Oliver asked what harm there was in an empty piece. There is this harm. Nobody can say whose it is, and if one empty piece is allowed, nobody can say any more how many pieces the cake has. Professor Abel wrote down what a clean cut must do:
+Oliver asked what harm there was in an empty piece. Professor Abel asked him whose guild it was. The baker has a guild, and so has the tailor, but an empty piece is the guild of nobody. No rule about people can ever lead to it. If somebody makes a rule from the cake and then cuts a second cake by this rule, the empty piece is missing. Then he wrote down what a clean cut must do:
 
 | What must not be | What it did to the cake | What the clean cut does |
 | --- | --- | --- |
@@ -34,13 +34,13 @@ A division of a set with these three conditions is called a **partition**. The f
 
 | I leave no figure on the tray,
 |     I cut no figure through,
-| I never give a slice away
-|     With nobody in view.
+| And every slice I give away
+|     Has someone on it, too.
 |
-| Then who belongs with whom, you say,
+| Then who belongs with whom today,
 |     Now that the rule is gone?
-| Just look, on this or any day,
-|     Which slice you're standing on.
+| Go round the cake and look, and say
+|     Which slice they're standing on.
 :::
 
 ## From the rule to the cut
@@ -63,23 +63,25 @@ She took the spoon and pointed at two figures, then at two others. For each two 
 
 Look at the third line slowly. The baker and the smith are on one piece. The smith and the clockmaker are on one piece. Why should these two pieces be one? Because the smith stands on both, and different pieces have nobody in common. So the baker and the clockmaker are on the same piece.
 
-Where groups overlap, just this goes wrong. In this town there is a choir and there is a fire brigade, and the smith is in both. The baker is in a club with the smith, and the smith is in a club with the teacher. But the baker and the teacher have no club in common, since he only sings and she only pumps.
+Where groups overlap, just this goes wrong. In this town there is a choir and there is a fire brigade, and the smith is in both. Say that two people belong together if they are in the same club. Then the baker belongs with the smith, and the smith with the teacher. But the baker and the teacher have no club in common, since he only sings and she only pumps.
 
-![Figure 2. Two clubs that overlap in the smith, number 5. The relation "in the same club" leads from 1 to 5 and from 5 to 6, but not from 1 to 6.](figs/02-en.svg)
+![Figure 2. Two clubs that overlap in the smith, number 5. The relation "in the same club" leads from 1 to 5 and from 5 to 6, but not from 1 to 6. The clockmaker, 9, only sings, and the doctor, 2, only pumps.](figs/02-en.svg)
 
-So a rule had been in the cake all the time: *Two people belong together if they are on the same piece.* The mayor wanted to know whether this was the old rule or only a substitute. In words they are different. The old one speaks of steps and the new one of cake. But a relation is a set of pairs, no matter how one came by them, and both rules say yes for the same pairs. For two people had the same class exactly when they belonged together under the old rule, and the pieces are these classes.
+So a rule had been in the cake all the time: *Two people belong together if they are on the same piece.* The mayor wanted to know whether this was the old rule or only a substitute. In words they are different. The old one speaks of steps and the new one of cake. So take some pairs. The baker and the smith live four houses apart, so the old rule says yes. They are in the same guild, so they stand on the same piece, and the new rule says yes too. The baker and the teacher are five houses apart, and the old rule says no. They are in different guilds and on different pieces, and the new rule says no too.
 
-It works from the other side as well. Take any clean cut, make the rule "on the same piece" from it, and collect the class of each person. The class of the baker is everybody on the baker's piece. So it is the baker's piece. And no piece is left over, because no piece is empty: there is always somebody on it whose class it is. Rule to cut and cut to rule undo each other. They are two ways to say one thing.
+It is like this for every pair, because on Wednesday two people had the same class exactly when they belonged together. A relation is a set of pairs, no matter how one came by them. Both rules have the same pairs, so they are the same relation.
+
+It works from the other side as well. Take any clean cut, make the rule "on the same piece" from it, and collect the class of each person. The class of the baker is everybody on the baker's piece, so it is this piece. And no piece gets lost, because on each piece stands somebody whose class it is. Here one needs that no piece is empty. Rule to cut and cut to rule undo each other.
 
 ![Figure 3. There and back. On the left the rule of the four steps, as lines between those who belong together. On the right the four pieces. No information gets lost on either way.](figs/03-en.svg)
 
 ## Squares in the table
 
-Oliver wanted to see it in a table with $0$ and $1$, as in the Book of Monday. With thirteen people the table has $13\cdot13=169$ cells. In the order of the houses it looked like striped cloth. Then he wrote the people in the order of the cake, guild after guild, and the ones moved together into four squares along the diagonal. A piece with four figures gives $4\cdot4$ ones, and a piece with three gives $3\cdot3$. Together that is
+Oliver wanted to see it in a table with $0$ and $1$, as in the Book of Monday. In the order of the houses the $13\cdot13=169$ cells looked like striped cloth. Then he wrote the people in the order of the cake, guild after guild, and the ones moved together into four squares along the diagonal. A piece with four figures gives $4\cdot4$ ones, and a piece with three gives $3\cdot3$. Together that is
 
 $$4\cdot4+3\cdot3+3\cdot3+3\cdot3=43$$
 
-ones. Nothing in the relation had changed, only the order in which the people were written.
+ones. The relation was still the same. Only the order of the names had changed.
 
 ![Figure 4. The same relation twice. On the left the people stand in the order of the houses. On the right they stand guild by guild, and each guild is a full square.](figs/04-en.svg)
 
@@ -93,7 +95,7 @@ If the largest piece has one figure, all three are alone, and there is one way. 
 
 Now remember how many relations there are on three people. There are $3\cdot3=9$ pairs, each can be in the Book or not, and that gives $2^9=512$ relations. How many of them are equivalence relations? One could put three questions to each of the $512$. But an equivalence relation is the same as a cut, and there are five cuts. So there are five.
 
-For four people there are $15$ cuts, and for five people $52$. These numbers are called **Bell numbers**. For all thirteen the professor had to calculate for some time. The answer is $27\,644\,437$. The mayor asked for a list.
+For four people there are $15$ cuts, and we shall count them in the workshop. For five there are $52$, and for all thirteen there are $27\,644\,437$. These two you must take on trust here. Such numbers are called **Bell numbers**. The mayor asked for a list.
 
 ## The road so far
 
@@ -156,6 +158,6 @@ A partition is written as a set of sets, for example $\{\{1,2\},\{3\}\}$. Read t
 
 *Source: X. Dou, H.-K. Hwang and C.-Y. Li, "Bell numbers in Matsunaga's and Arima's Genjikō combinatorics", arXiv:2110.01156.*
 
-**The brook that divides.** In the Rocky Mountains, at Two-Ocean Pass, the water of one brook goes partly to the Atlantic Ocean and partly to the Pacific. When the guide Jim Bridger told of it, his friends did not believe him. In 1891 Barton Evermann, who wanted to know how the trout had come into Yellowstone Lake, lay down there on the rocks and drank water that was on its way to the Pacific. Then he bent a little to the left and drank from the part that was "just deciding to go east". He also threw chips into the water, two at a time and close together, and often the two were parted.
+**The brook that divides.** In the Rocky Mountains, at Two-Ocean Pass, the water of one brook goes partly to the Atlantic Ocean and partly to the Pacific. When the guide Jim Bridger told of it, his friends did not believe him. In 1891 Barton Evermann, who wanted to know how the trout had come into Yellowstone Lake, lay down there on the rocks and drank water that was on its way to the Pacific. Then he bent a little to the left and drank from the part that was "just deciding to go east". He also threw chips into the water, two at a time and close together, and often the two were parted. Two oceans divide the rain of a whole continent like a cake. In this brook, nobody can say yet on which piece a drop stands.
 
 *Source: B. W. Evermann, "Two-Ocean Pass", Popular Science Monthly 47, June 1895.*

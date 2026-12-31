@@ -9,23 +9,23 @@ Quy tắc chia phường bị ăn mất vào thứ Năm, lúc mười giờ rư�
 
 Chẳng ai có lỗi cả. Người anh em song sinh của người thợ bánh được làm dân thị trấn từ chiều hôm trước. Ông muốn cảm ơn ông thị trưởng nên mang đến một chiếc bánh mì phết mật ong. Bánh phết mật thì phải gói, và ông gói bằng tờ giấy mỏng nhất tìm thấy trong túi áo. Ông thị trưởng vừa ăn vừa đọc thư. Mãi đến lúc muốn lau tay, ông mới biết mình vừa ăn cái gì.
 
-Thế là bản quy tắc duy nhất đi đời. Trẻ con vẫn thuộc lòng trò chơi của chúng, nhưng ở thị trấn này quy tắc nào còn đọc được thì mới còn hiệu lực, mà quy tắc này thì hết đọc được rồi. Chỉ còn lại tấm bảng ở sảnh, trên có bốn nhóm tên, tức là bốn phường. Ông thị trưởng nhìn lên bảng và thấy toàn những cái tên chẳng có lý do gì. Thị trấn vẫn còn được xếp loại, hay chỉ trông có vẻ thế thôi?
+Thế là bản quy tắc duy nhất đi đời. Trẻ con vẫn thuộc lòng trò chơi của chúng, nhưng ở thị trấn này quy tắc nào còn đọc được thì mới còn hiệu lực, mà quy tắc này thì hết đọc được rồi. Chỉ còn lại tấm bảng ở sảnh, trên có bốn nhóm tên, tức là bốn phường. Ông thị trưởng nhìn lên bảng và thấy toàn những cái tên chẳng có lý do gì. Dân thị trấn vẫn còn được phân loại, hay chỉ trông có vẻ thế thôi?
 
 ## Bốn lần vạch trên lớp kem
 
-Trong lúc ấy, người thợ bánh kia bưng vào một chiếc bánh kem, quà của ông tặng cả mười ba người. Bánh to và tròn, trên mặt kem có mười ba hình người bằng đường đứng thành vòng, mỗi người dân một hình. Bác gác đêm bằng đường đang nhắm mắt. Ông thị trưởng tươi tỉnh hẳn lên và cầm lấy một cái thìa gỗ, vì bánh cũng là thứ chia loại được. Mỗi phường một miếng. Ông lấy cán thìa vạch trước lên mặt kem, vì vạch sai thì xoa kem đi là lại phẳng.
+Trong lúc ấy, người thợ bánh kia bưng vào một chiếc bánh kem, quà của ông tặng cả mười ba người. Bánh to và tròn, trên mặt kem có mười ba hình người bằng đường đứng thành vòng, mỗi người dân một hình. Bác gác đêm bằng đường đang nhắm mắt. Ông thị trưởng tươi tỉnh hẳn lên và cầm lấy một cái thìa gỗ, vì bánh cũng là thứ chia phần được. Mỗi phường một miếng. Ông lấy cán thìa vạch trước lên mặt kem, vì vạch sai thì xoa kem đi là lại phẳng.
 
-![Hình 1. Bốn lần vạch bánh. Lần đầu có một hình không đứng trên miếng nào, lần thứ hai có một hình đứng trên hai miếng, lần thứ ba có một miếng không có hình nào. Lần thứ tư thì sạch.](figs/01-vi.svg)
+![Hình 1. Bốn lần vạch bánh. Lần đầu có một hình không đứng trên miếng nào, lần thứ hai có một hình đứng trên hai miếng, lần thứ ba có một miếng không có hình nào. Lần thứ tư thì đúng cách.](figs/01-vi.svg)
 
 Phải vạch đến bốn lần. Lần đầu ông chừa một dải hẹp giữa hai miếng, và đứng trên dải ấy là người thợ bánh kia, lại bị bỏ quên. Lần thứ hai có hai miếng lấn lên nhau, và lưỡi dao sẽ đi xuyên qua anh thợ may. Lần thứ ba thì đâu vào đấy cả, chỉ có điều thừa ra một miếng thứ năm hẹp tí, trên đó không có ai. Ông thị trưởng muốn giữ miếng ấy để dành.
 
-Oliver hỏi một miếng không người thì có hại gì đâu. Có hại đấy. Chẳng ai nói được nó là của ai, và đã cho phép một miếng như thế thì cũng chẳng ai nói được chiếc bánh có tất cả mấy miếng nữa. Giáo sư Abel ghi lại một lần cắt cho sạch thì phải thế nào:
+Oliver hỏi một miếng không người thì có hại gì đâu. Giáo sư Abel hỏi lại: thế miếng ấy là phường của ai? Thợ bánh có phường của mình, thợ may cũng có, còn miếng rỗng là phường của không ai cả. Không quy tắc nào về con người lại dẫn đến nó. Nếu có người nhìn chiếc bánh này mà đặt ra quy tắc, rồi theo quy tắc ấy cắt chiếc bánh thứ hai, thì miếng rỗng sẽ mất. Rồi ông ghi lại thế nào là cắt đúng cách:
 
-| Điều phải tránh | Nó làm gì chiếc bánh | Cắt sạch thì |
+| Điều phải tránh | Chuyện đã xảy ra trên bánh | Cắt đúng cách thì |
 | --- | --- | --- |
 | Có kẽ hở | Người thợ bánh kia không ở miếng nào | Hình nào cũng đứng trên một miếng nào đó |
 | Lấn lên nhau | Anh thợ may ở hai miếng | Hai miếng khác nhau không có hình nào chung |
-| Có miếng rỗng | Một miếng chẳng cho ai | Miếng nào cũng có ít nhất một hình |
+| Có miếng rỗng | Một miếng không dành cho ai | Miếng nào cũng có ít nhất một hình |
 
 Một cách chia tập hợp có đủ ba điều kiện ấy gọi là một **phân hoạch**. Hai điều kiện đầu gộp lại nói rằng mỗi phần tử ở trong đúng một miếng. Miếng to miếng nhỏ không quan trọng. Để nguyên cả chiếc bánh cũng được, mà cắt thành mười ba miếng cho mười ba người đang giận nhau cũng được.
 
@@ -33,24 +33,24 @@ Một cách chia tập hợp có đủ ba điều kiện ấy gọi là một **
 **Lời hứa của con dao**
 
 | Dao này chẳng bỏ sót ai,
-| Chẳng đem ai cắt làm hai nửa người.
-| Miếng nào cũng có người ngồi,
-| Không ai thì chẳng cắt rời làm chi.
+| Một hình chẳng cắt làm hai bao giờ.
+| Miếng không người đứng, bơ vơ,
+| Dao không cắt tới: để chờ làm chi?
 | Luật kia dù mất, lo gì:
-| Cùng chung một miếng, ấy thì đi chung.
+| Ai chung một miếng là đi một phường.
 :::
 
-## Từ quy tắc đến nhát cắt
+## Từ quy tắc đến cách cắt
 
-Lần vạch thứ tư là theo tấm bảng. Nó sạch là nhờ may chăng? Không, quy tắc cũ đã lo chuyện đó từ lúc chưa ai nghĩ đến bánh. Đó là một quan hệ tương đương, và hôm thứ Tư cả thị trấn đã biết hai điều về các lớp của nó. Mỗi người ở trong lớp của chính mình. Vậy không ai đứng trong kẽ hở, và không lớp nào rỗng. Còn hai lớp có chung một người thì là một. Vậy hai lớp khác nhau không lấn lên nhau.
+Lần vạch thứ tư là theo tấm bảng. Nó đúng cách là nhờ may chăng? Không, quy tắc cũ đã lo chuyện đó từ lúc chưa ai nghĩ đến bánh. Đó là một quan hệ tương đương, và hôm thứ Tư cả thị trấn đã biết hai điều về các lớp của nó. Mỗi người ở trong lớp của chính mình. Vậy không ai đứng trong kẽ hở, và không lớp nào rỗng. Còn hai lớp có chung một người thì là một. Vậy hai lớp khác nhau không lấn lên nhau.
 
 Chứng minh chỉ có thế, và nó không hề dùng đến những bước dài bốn nhà. Nó chỉ dùng ba chữ "có" mà thôi. Cho nên các lớp của quan hệ tương đương *nào* cũng làm thành một phân hoạch.
 
-## Từ nhát cắt về lại quy tắc
+## Từ cách cắt về lại quy tắc
 
 "Thế chiều ngược lại?" Alice hỏi. "Nếu trong tay chỉ có mấy miếng bánh thôi thì sao?"
 
-Cô cầm cái thìa, chỉ vào hai hình này rồi lại chỉ sang hai hình kia. Với hai hình bất kỳ, chẳng cần quy tắc nào ta cũng nhìn ra ngay một điều: chúng đứng cùng một miếng, hay không. Thế cũng là một quan hệ rồi. Nhưng biết đâu đó lại là một quan hệ chẳng ra gì, nên cô dẫn nó đến trước ba câu hỏi của hôm thứ Ba.
+Cô cầm cái thìa, chỉ vào hai hình này rồi lại chỉ sang hai hình kia. Với hai hình bất kỳ, chẳng cần quy tắc nào ta cũng nhìn ra ngay một điều: chúng đứng cùng một miếng, hay không. Thế cũng là một quan hệ. Nhưng chưa chắc đó là một quan hệ tốt, nên cô dẫn nó đến trước ba câu hỏi của hôm thứ Ba.
 
 | Câu hỏi | "Đứng cùng một miếng" trả lời | Nhờ đâu |
 | --- | --- | --- |
@@ -60,23 +60,25 @@ Cô cầm cái thìa, chỉ vào hai hình này rồi lại chỉ sang hai hình
 
 Dòng thứ ba nên đọc chậm. Thợ bánh và thợ rèn ở cùng một miếng. Thợ rèn và thợ đồng hồ ở cùng một miếng. Vì sao hai miếng ấy lại là một? Vì bác thợ rèn đứng trên cả hai, mà hai miếng khác nhau thì không có ai chung. Vậy thợ bánh và thợ đồng hồ ở cùng một miếng.
 
-Hễ các nhóm lấn lên nhau là hỏng đúng chỗ này. Thị trấn có một đội hát và một đội chữa cháy, bác thợ rèn ở cả hai. Thợ bánh cùng đội với thợ rèn, thợ rèn cùng đội với cô giáo. Nhưng thợ bánh và cô giáo chẳng chung đội nào, vì một bên chỉ hát, một bên chỉ bơm nước.
+Hễ các nhóm lấn lên nhau là hỏng đúng chỗ này. Thị trấn có một đội hát và một đội chữa cháy, bác thợ rèn ở cả hai. Giả sử hai người đi với nhau nếu họ cùng đội. Thế thì thợ bánh đi với thợ rèn, thợ rèn đi với cô giáo. Nhưng thợ bánh và cô giáo chẳng chung đội nào, vì một bên chỉ hát, một bên chỉ bơm nước.
 
-![Hình 2. Hai đội cùng có bác thợ rèn, số 5. Quan hệ "cùng đội" đi được từ 1 đến 5 và từ 5 đến 6, nhưng không đi được từ 1 đến 6.](figs/02-vi.svg)
+![Hình 2. Hai đội cùng có bác thợ rèn, số 5. Quan hệ "cùng đội" đi được từ 1 đến 5 và từ 5 đến 6, nhưng không đi được từ 1 đến 6. Thợ đồng hồ, số 9, chỉ hát, còn bác sĩ, số 2, chỉ bơm nước.](figs/02-vi.svg)
 
-Vậy ra trong chiếc bánh vẫn có một quy tắc: *Hai người đi với nhau nếu họ đứng cùng một miếng.* Ông thị trưởng muốn biết đây là chính quy tắc cũ hay chỉ là đồ thay thế. Nói bằng lời thì khác nhau, bên kia nói chuyện bước chân, bên này nói chuyện bánh. Nhưng quan hệ là một tập hợp các cặp, bất kể ta tìm ra các cặp ấy bằng cách nào, và hai quy tắc này nói "có" với đúng những cặp như nhau. Vì hai người có cùng một lớp khi và chỉ khi họ đi với nhau theo quy tắc cũ, mà mấy miếng bánh chính là các lớp ấy.
+Vậy ra trong chiếc bánh vẫn có một quy tắc: *Hai người đi với nhau nếu họ đứng cùng một miếng.* Ông thị trưởng muốn biết đây là chính quy tắc cũ hay chỉ là đồ thay thế. Nói bằng lời thì khác nhau, bên kia nói chuyện bước chân, bên này nói chuyện bánh. Ta thử vài cặp xem sao. Thợ bánh và thợ rèn ở cách nhau bốn nhà, quy tắc cũ nói "có". Họ cùng phường nên đứng cùng một miếng, quy tắc mới cũng nói "có". Thợ bánh và cô giáo ở cách nhau năm nhà, quy tắc cũ nói "không". Họ khác phường nên đứng ở hai miếng khác nhau, quy tắc mới cũng nói "không".
 
-Đi từ đầu kia cũng thế. Lấy một cách cắt sạch bất kỳ, lập từ nó quy tắc "đứng cùng một miếng", rồi gom lớp của từng người. Lớp của thợ bánh là tất cả những ai ở miếng của thợ bánh, tức là chính miếng ấy. Cũng không miếng nào bị sót, vì không miếng nào rỗng: trên miếng nào cũng có một người để nó làm lớp của người ấy. Từ quy tắc ra nhát cắt, rồi từ nhát cắt về quy tắc: đi hết hai chiều là về đúng chỗ cũ. Đó là hai cách nói về một điều.
+Cặp nào cũng như thế cả, vì hôm thứ Tư ta đã biết hai người có cùng một lớp khi và chỉ khi họ đi với nhau. Quan hệ là một tập hợp các cặp, bất kể ta tìm ra các cặp ấy bằng cách nào. Hai quy tắc có cùng các cặp, vậy chúng là cùng một quan hệ.
+
+Đi từ đầu kia cũng thế. Lấy một cách cắt đúng bất kỳ, lập từ nó quy tắc "đứng cùng một miếng", rồi gom lớp của từng người. Lớp của thợ bánh là tất cả những ai ở miếng của thợ bánh, tức là chính miếng ấy. Cũng không miếng nào bị mất, vì miếng nào cũng có người, và miếng ấy chính là lớp của người đó. Chính ở chỗ này ta cần điều kiện không có miếng rỗng. Từ quy tắc ra cách cắt, rồi từ cách cắt về quy tắc: đi hết hai chiều là về đúng chỗ cũ.
 
 ![Hình 3. Đi rồi về. Bên trái là quy tắc bước bốn nhà, vẽ bằng những đoạn nối người đi với nhau. Bên phải là bốn miếng bánh. Đi chiều nào cũng không mất mát gì.](figs/03-vi.svg)
 
 ## Những hình vuông trong bảng
 
-Oliver muốn xem chuyện ấy trong một cái bảng toàn số $0$ và số $1$, như bảng của cuốn Sổ hôm thứ Hai. Với mười ba người thì bảng có $13\cdot13=169$ ô. Viết tên theo thứ tự nhà, bảng trông như một mảnh vải kẻ sọc. Cậu bèn viết lại theo thứ tự trên bánh, hết phường này đến phường kia, và các số $1$ dồn về thành bốn hình vuông nằm dọc đường chéo. Miếng có bốn hình cho $4\cdot4$ số $1$, miếng có ba hình cho $3\cdot3$ số $1$. Cộng lại là
+Oliver muốn xem chuyện ấy trong một cái bảng toàn số $0$ và số $1$, như bảng của cuốn Sổ hôm thứ Hai. Viết tên theo thứ tự nhà, cái bảng $13\cdot13=169$ ô trông như một mảnh vải kẻ sọc. Cậu bèn viết lại theo thứ tự trên bánh, hết phường này đến phường kia, và các số $1$ dồn về thành bốn hình vuông nằm dọc đường chéo. Miếng có bốn hình cho $4\cdot4$ số $1$, miếng có ba hình cho $3\cdot3$ số $1$. Vậy số các số $1$ là
 
-$$4\cdot4+3\cdot3+3\cdot3+3\cdot3=43$$
+$$4\cdot4+3\cdot3+3\cdot3+3\cdot3=43.$$
 
-số $1$. Quan hệ thì vẫn y nguyên, chỉ có thứ tự viết tên là đổi.
+Quan hệ vẫn y nguyên, chỉ có thứ tự viết tên là đổi.
 
 ![Hình 4. Một quan hệ, hai cái bảng. Bên trái viết tên theo thứ tự nhà. Bên phải viết tên theo từng phường, và mỗi phường là một hình vuông kín.](figs/04-vi.svg)
 
@@ -90,11 +92,11 @@ Nếu miếng đông nhất có một hình thì ai cũng ở riêng, có một 
 
 Hãy nhớ lại xem trên ba người có bao nhiêu quan hệ. Có $3\cdot3=9$ cặp, mỗi cặp hoặc có trong Sổ, hoặc không, nên có $2^9=512$ quan hệ. Bao nhiêu trong số đó là quan hệ tương đương? Đem ba câu ra hỏi từng quan hệ một trong $512$ quan hệ thì cũng được thôi. Nhưng mỗi quan hệ tương đương là một cách cắt, mà cắt thì có năm cách. Vậy có năm.
 
-Bốn người thì có $15$ cách chia, năm người thì có $52$ cách. Những số này gọi là **số Bell**. Còn cho cả mười ba người thì giáo sư phải ngồi tính một lúc lâu. Kết quả là $27\,644\,437$. Ông thị trưởng xin một bản danh sách đầy đủ.
+Bốn người thì có $15$ cách chia, và ta sẽ đếm chúng trong xưởng. Năm người có $52$ cách, còn cả mười ba người có $27\,644\,437$ cách. Hai số này, ở đây bạn đành tin lời tôi. Những số như thế gọi là **số Bell**. Ông thị trưởng xin một bản danh sách đầy đủ.
 
 ## Con đường đã đi
 
-![Hình 6. Cái gì dựa vào cái gì. Mỗi điều kiện của nhát cắt cho quan hệ một thứ. Không kẽ hở thì phản xạ, không lấn nhau thì bắc cầu, còn không có miếng rỗng thì miếng nào cũng là lớp của một người nào đó.](figs/06-vi.svg)
+![Hình 6. Cái gì dựa vào cái gì. Mỗi điều kiện của cách cắt cho quan hệ một thứ. Không kẽ hở thì phản xạ, không lấn nhau thì bắc cầu, còn không có miếng rỗng thì miếng nào cũng là lớp của một người nào đó.](figs/06-vi.svg)
 
 ::: {.verse}
 **Đi rồi về**
@@ -102,7 +104,7 @@ Bốn người thì có $15$ cách chia, năm người thì có $52$ cách. Nh�
 | Tôi theo luật, cắt bánh ra,
 | Luật rơi đâu mất, hỏi là bánh khai.
 | Bánh đây, đặt luật chẳng sai:
-| Cùng chung một miếng, là hai đứa mình.
+| Hễ cùng một miếng là hai đứa mình.
 | Rồi theo luật cắt thật tinh,
 | Lại ra bánh cũ, nguyên hình như xưa.
 :::
@@ -128,7 +130,7 @@ Phân hoạch được viết như một tập hợp gồm những tập hợp, 
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 | --- | --- | --- |
 | Phân hoạch | Chiếc bánh không kẽ hở, không lấn nhau, không miếng rỗng | Chia tập hợp sao cho mỗi phần tử ở đúng một chỗ |
-| Quan hệ thành phân hoạch | Các lớp là các miếng | Chia loại bằng một quy tắc |
+| Quan hệ thành phân hoạch | Các lớp là các miếng | Phân loại bằng một quy tắc |
 | Phân hoạch thành quan hệ | "Đứng cùng một miếng" | Có nhóm rồi thì có quy tắc |
 | Lấn lên nhau | Bác thợ rèn ở hai đội | Thấy vì sao tính bắc cầu bị hỏng |
 | Hình vuông trên đường chéo | Bảng viết theo thứ tự trên bánh | Nhìn một cái là thấy các lớp |
@@ -150,6 +152,6 @@ Phân hoạch được viết như một tập hợp gồm những tập hợp, 
 
 *Nguồn: X. Dou, H.-K. Hwang và C.-Y. Li, "Bell numbers in Matsunaga's and Arima's Genjikō combinatorics", arXiv:2110.01156.*
 
-**Con suối tự chia đôi.** Trong dãy núi Rocky, ở đèo Two-Ocean Pass, nước của một con suối chảy một phần ra Đại Tây Dương, một phần ra Thái Bình Dương. Người dẫn đường Jim Bridger kể chuyện ấy mà bạn bè không ai tin. Năm 1891, Barton Evermann đi tìm xem cá hồi vào hồ Yellowstone bằng lối nào. Đến đây, ông nằm xuống đá uống dòng nước đang chảy ra Thái Bình Dương. Rồi ông nghiêng người sang trái một chút và uống phần nước mà theo lời ông là vừa mới định chảy về phía đông. Ông còn thả xuống suối những mẩu gỗ, mỗi lần hai mẩu sát nhau, và nhiều lần chúng trôi về hai ngả.
+**Con suối tự chia đôi.** Trong dãy núi Rocky, ở đèo Two-Ocean Pass, nước của một con suối chảy một phần ra Đại Tây Dương, một phần ra Thái Bình Dương. Người dẫn đường Jim Bridger kể chuyện ấy mà bạn bè không ai tin. Năm 1891, Barton Evermann đi tìm xem cá hồi vào hồ Yellowstone bằng lối nào. Đến đây, ông nằm xuống đá uống dòng nước đang chảy ra Thái Bình Dương. Rồi ông nghiêng người sang trái một chút và uống phần nước mà theo lời ông là vừa mới định chảy về phía đông. Ông còn thả xuống suối những mẩu gỗ, mỗi lần hai mẩu sát nhau, và nhiều lần chúng trôi về hai ngả. Hai đại dương chia nhau nước mưa của cả một lục địa như chia một chiếc bánh. Còn ở con suối này, chưa ai nói được một giọt nước đang đứng trên miếng nào.
 
 *Nguồn: B. W. Evermann, "Two-Ocean Pass", Popular Science Monthly 47, tháng 6 năm 1895.*
